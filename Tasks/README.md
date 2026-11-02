@@ -1,23 +1,23 @@
-# Tasks — the board
+# Tasks — Bảng theo dõi công việc (The Board)
 
-The work of the YouTube Plan project: proposals waiting for a decision, epics and standalone tasks. Each row is one line; the details are in the linked file. Kept by hand and updated in the same pull request as the work it shows.
+Toàn bộ công việc của dự án YouTube Plan: các proposal chờ phê duyệt, các Epic và các Standalone Task. Mỗi dòng đại diện cho một hạng mục; chi tiết xem tại file liên kết. Cập nhật đồng bộ trong cùng Pull Request với công việc được thực hiện.
 
-How the work is organised (folders, IDs, how decisions are made): [PRO-001](proposal/PRO-001.md). The project documents (charter, gates, risks, decisions) are indexed in [Docs/README.md](../Docs/README.md).
+Quy định tổ chức công việc (cấu trúc thư mục, quy tắc đặt ID, quy trình ra quyết định): xem [PRO-001](proposal/PRO-001.md). Toàn bộ tài liệu dự án (Charter, Gates, Risks, Decisions) được lập chỉ mục tại [Docs/README.md](../Docs/README.md).
 
 ## Proposals
 
 | Id | Proposal | Status | Decided |
 | :--- | :--- | :--- | :--- |
-| [PRO-001](proposal/PRO-001.md) | One project-management process for this repository | ✅ Accepted | 2026-10-29 |
+| [PRO-001](proposal/PRO-001.md) | Thống nhất quy trình quản lý dự án cho repository này | ✅ Accepted | 2026-10-29 |
 
 ## Epics
 
 | Id | Epic | Status | Next |
 | :--- | :--- | :--- | :--- |
-| [EPIC-001](epics/EPIC-001_project-start/README.md) | Start the project: Gates 1 to 4 | 🟡 Gate 2 Discover in progress (EPIC-001B1 done) | Slice EPIC-001B2 (AI Tools) |
+| [EPIC-001](epics/EPIC-001_project-start/README.md) | Khởi động dự án: Gates 1 đến 4 | 🟡 Gate 2 Discover in progress (EPIC-001B1 done) | Chia nhỏ EPIC-001B2 (AI Tools) |
 
 ## Standalone tasks
 
 | Id | Task | Priority | Status |
 | :--- | :--- | :-: | :--- |
-| [TASK-001](backlog/TASK-001_process-guard.md) | Every session follows the process; a broken rule is caught automatically | P1 | ✅ Done (2026-10-30) |
+| [TASK-001](backlog/TASK-001_process-guard.md) | Mọi session đều tuân thủ quy trình; tự động phát hiện vi phạm quy tắc | P1 | ✅ Done (2026-10-30) |

@@ -1,16 +1,16 @@
-# Stakeholders
+# Stakeholders (Các bên liên quan)
 
 ## At a glance
-| Item | Content |
+| Mục | Nội dung |
 | :--- | :--- |
-| Approvers | **The owner**: the owner (SH-1) approves every gate and every decision that only the owner makes ([Approach §3](Initiation-phase/Approach.md#3-who-decides), Clarify C7). |
-| Open | None. |
+| Approvers | **The owner**: chủ sở hữu (SH-1) phê duyệt toàn bộ gate và mọi quyết định thuộc thẩm quyền của owner ([Approach §3](Initiation-phase/Approach.md#3-who-decides), Clarify C7). |
+| Open | Không có. |
 
-| ID | Stakeholder | Role or interest | Influence | Source |
+| ID | Stakeholder | Vai trò hoặc Quyền lợi | Mức độ ảnh hưởng | Nguồn |
 | :--- | :--- | :--- | :--- | :--- |
-| SH-1 | The owner (GitHub `anhembedded`) | Runs the project, produces the videos, approves all gates and owner decisions | Decides alone | Fact, SRC-1, amended 2026-11-02 by the owner |
-| SH-2 | YouTube | Sets the rules for monetization, copyright and AI content (Clarify C5) | Rules the project must follow | Fact: the channel is on YouTube |
-| SH-3 | Viewers | Decide whether the channel grows and is monetized (O1) | Indirect, through views and watch time | Assumption: the audience is set in Discover (G2) |
-| SH-4 | Creators of the source stories | Affected when their stories are remade; may file claims (R-2) | Can block videos | Assumption: checked in Discover (A2) |
+| SH-1 | The owner (GitHub `anhembedded`) | Điều hành dự án, trực tiếp sản xuất video, phê duyệt mọi gate và quyết định của owner | Quyết định độc lập | Fact, SRC-1, cập nhật 2026-11-02 |
+| SH-2 | YouTube | Thiết lập các chính sách về Monetization, Copyright và AI content (Clarify C5) | Quy định dự án bắt buộc phải tuân theo | Fact: channel hoạt động trên YouTube |
+| SH-3 | Viewers (Khán giả) | Quyết định sự tăng trưởng và khả năng bật kiếm tiền của channel (O1) | Gián tiếp qua lượt view và watch time | Assumption: tệp audience được xác định trong Discover (G2) |
+| SH-4 | Creators của source stories | Bị ảnh hưởng khi câu chuyện được remake; có thể gửi khiếu nại (R-2) | Có thể khiếu nại chặn video | Assumption: kiểm chứng trong Discover (A2) |
 
-No personal data is recorded.
+Không lưu trữ dữ liệu cá nhân nhạy cảm trong tài liệu này.

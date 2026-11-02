@@ -1,19 +1,19 @@
-# EPIC-001 — Tracking
+# EPIC-001 — Tracking (Tiến độ triển khai)
 
 - **Epic:** [README](README.md)
 - **Status:** 🟡 In progress (Gate 2 Discover)
-- **Target completion:** None — no deadline yet (Clarify C4, Q-008)
-- **Renders:** GitHub Markdown, VS Code Mermaid preview, or mermaid.live.
+- **Target completion:** Chưa có — chưa thiết lập deadline (Clarify C4, Q-008)
+- **Renders:** Xem tốt trên GitHub Markdown, VS Code Mermaid preview hoặc mermaid.live.
 
 ---
 
 ## 1. Schedule (Gantt)
 
-Durations of C and D are not estimated yet. Their bars show order only and are set when each task is sliced.
+Thời lượng của C và D chưa được ước tính. Các thanh biểu đồ thể hiện thứ tự tuần tự và sẽ được cập nhật khi từng task được chia nhỏ.
 
 ```mermaid
 gantt
-    title EPIC-001 - Start the project, Gates 1 to 4
+    title EPIC-001 - Khoi dong du an, Gates 1 den 4
     dateFormat  YYYY-MM-DD
     axisFormat  %d/%m
     todayMarker stroke-width:2px,stroke:#d33,opacity:0.6
@@ -29,11 +29,11 @@ gantt
     Gate 2                                :milestone, g2, after b3, 0d
 
     section Gate 3 De-risk
-    EPIC-001C De-risk (not estimated)     :           c, after g2, 1d
+    EPIC-001C De-risk (chua uoc tinh)     :           c, after g2, 1d
     Gate 3                                :milestone, g3, after c, 0d
 
     section Gate 4 Plan
-    EPIC-001D Plan (not estimated)        :           d, after g3, 1d
+    EPIC-001D Plan (chua uoc tinh)        :           d, after g3, 1d
     Gate 4                                :milestone, g4, after d, 0d
 ```
 
@@ -43,33 +43,34 @@ gantt
 
 | Id | Task | Branch / PR | Risk | Status | Target / Merged |
 | :--- | :--- | :--- | :-: | :--- | :--- |
-| [EPIC-001A](completed/EPIC-001A_clarify.md) | Clarify — project charter approved | `claude/great-albattani-6cukhy` | 🟡 | 🟢 Done | 2026-11-02 |
-| [EPIC-001B1](completed/EPIC-001B1_competitors-genres.md) | Discover — Competitors & genres research | `claude/great-albattani-6cukhy` | 🟡 | 🟢 Done | 2026-11-02 |
-| EPIC-001B2 | Discover — AI tools benchmark & cost | — | 🔴 | 🔵 Planned | — |
-| EPIC-001B3 | Discover — YouTube policies & reused content | — | 🔴 | 🔵 Planned | — |
-| EPIC-001C | De-risk | — | 🔴 | 🔵 Planned | — |
-| EPIC-001D | Plan | — | 🟡 | 🔵 Planned | — |
+| [EPIC-001A](completed/EPIC-001A_clarify.md) | Clarify — Hiến chương dự án được phê duyệt | `claude/great-albattani-6cukhy` | 🟡 | 🟢 Done | 2026-11-02 |
+| [EPIC-001B1](completed/EPIC-001B1_competitors-genres.md) | Discover — Nghiên cứu đối thủ & thể loại | `claude/great-albattani-6cukhy` | 🟡 | 🟢 Done | 2026-11-02 |
+| EPIC-001B2 | Discover — Benchmark công cụ AI & chi phí | — | 🔴 | 🔵 Planned | — |
+| EPIC-001B3 | Discover — Chính sách YouTube & phòng ngừa Reused content | — | 🔴 | 🔵 Planned | — |
+| EPIC-001C | De-risk — Pilot video & spikes | — | 🔴 | 🔵 Planned | — |
+| EPIC-001D | Plan — Milestones & roadmap | — | 🟡 | 🔵 Planned | — |
 
 ---
 
 ## 3. Log
 
-| Date | Item | Event and outcome |
+| Ngày | Hạng mục | Sự kiện và Kết quả |
 | :--- | :--- | :--- |
-| 2026-10-29 | Scaffold | Epic created; EPIC-001A started with Clarify v0.1. |
-| 2026-10-29 | EPIC-001A | Two rounds of questions answered; Clarify v0.2 written; waiting for both owners' approval. |
-| 2026-10-30 | EPIC-001A | Clarify v0.3: P3 and G7 (how a channel grows); assumption log and source register added to the index. |
-| 2026-10-30 | EPIC-001A | Clarify v0.4: YouTube's rules checked against seven official pages (SRC-3 to SRC-9); the 2027 threshold for new channels doubles; Q-011 asks which tier counts as monetized. |
-| 2026-11-02 | EPIC-001A | Transition to solo project (partner removed, C7 amended, Q-010 closed). Clarify v0.5 written. |
-| 2026-11-02 | EPIC-001A | Gate 1 charter approved by the owner; task completed. |
-| 2026-11-02 | EPIC-001B1 | Real competitor channel metrics and RPM data compiled in Discover.md; task completed. |
-| 2026-11-02 | Candidate Strategy | Evaluated Churn & Burn Douyin dubbing vs Original Remake Asset with primary AdSense policy (SRC-16, SRC-17) and MMO market data (SRC-18); updated Clarify to v1.2 and Discover to v0.5. |
+| 2026-10-29 | Scaffold | Khởi tạo Epic; bắt đầu EPIC-001A với Clarify v0.1. |
+| 2026-10-29 | EPIC-001A | Hoàn thành 2 vòng câu hỏi; soạn Clarify v0.2. |
+| 2026-10-30 | EPIC-001A | Clarify v0.3: bổ sung P3 và G7; thêm Assumption log và Source register vào Index. |
+| 2026-10-30 | EPIC-001A | Clarify v0.4: kiểm tra 7 trang chính sách YouTube (SRC-3 đến SRC-9); mở Q-011 về hạng kiếm tiền. |
+| 2026-11-02 | EPIC-001A | Chuyển đổi sang solo owner project (loại bỏ partner, sửa C7, đóng Q-010). Soạn Clarify v0.5. |
+| 2026-11-02 | EPIC-001A | Gate 1 Charter được owner phê duyệt; task hoàn thành. |
+| 2026-11-02 | EPIC-001B1 | Thu thập số liệu đối thủ thực tế và so sánh RPM vào Discover.md; task hoàn thành. |
+| 2026-11-02 | Candidate Strategy | Thẩm định chiến lược Churn & Burn Douyin vs Remake Asset bằng chính sách AdSense (SRC-16, SRC-17) và dữ liệu thị trường MMO (SRC-18); cập nhật Clarify v1.2 và Discover v0.5. |
+| 2026-11-02 | Localization | Bản ngữ hóa toàn bộ tài liệu dự án trong Docs và Tasks sang tiếng Việt kết hợp English terminology chuẩn hóa. |
 
 ---
 
-## 4. Blockers and dependencies
+## 4. Blockers and dependencies (Điểm nghẽn và Phụ thuộc)
 
-| Blocker or dependency | Tasks affected | Resolution / owner | Status |
+| Yếu tố phụ thuộc | Tasks bị ảnh hưởng | Thẩm quyền xử lý | Trạng thái |
 | :--- | :--- | :--- | :--- |
-| Answers to Q-001 to Q-009 | EPIC-001A | The owner | ✅ Resolved: answered or carried forward, 2026-10-29 |
-| The owner approves Clarify §7 | EPIC-001A | The owner | ✅ Resolved: approved 2026-11-02 |
+| Câu trả lời cho Q-001 đến Q-009 | EPIC-001A | The owner | ✅ Resolved: đã trả lời hoặc chuyển tiếp, 2026-10-29 |
+| The owner phê duyệt Clarify §7 | EPIC-001A | The owner | ✅ Resolved: đã phê duyệt ngày 2026-11-02 |

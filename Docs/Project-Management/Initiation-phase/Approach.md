@@ -1,68 +1,76 @@
-# Approach — how the project is run
+# Approach — Phương thức vận hành dự án
 
 ## At a glance
-| Item | Content |
+| Mục | Nội dung |
 | :--- | :--- |
-| Method | Six gates: Clarify, Discover, De-risk, Plan, Implement, Validate. Evidence before commitment; one pilot video before any batch. |
-| Where we are | Gate 1 passed; Gate 2, Discover, in progress. |
-| Biggest risk | R-1: the channel is refused for monetization because its videos count as reused or inauthentic content. |
-| Next | Discover research (Gate 2, EPIC-001B). |
+| Method | Quy trình 6 gates: Clarify, Discover, De-risk, Plan, Implement, Validate. Dữ liệu thực tế đi trước cam kết; thực hiện 1 pilot video trước khi sản xuất hàng loạt. |
+| Where we are | Gate 1 đã pass; Gate 2 (Discover) đang được thực hiện. |
+| Biggest risk | R-1: Channel bị từ chối bật kiếm tiền do video bị đánh giá là Reused Content hoặc Inauthentic Content. |
+| Next | Nghiên cứu thị trường và đối thủ trong Discover (Gate 2, EPIC-001B). |
 
-| Field | Value |
+| Trường | Giá trị |
 | :--- | :--- |
-| Version | 0.4 (Approved baseline) |
+| Version | 0.5 (Tiếng Việt & thuật ngữ chuẩn hóa) |
 | Date | 2026-11-02 |
-| Change from 0.1 | Two approvers (§3); Gate 1 needs both; R-5 no longer tied to an income target; R-7 and R-8 added |
-| Change from 0.2 | R-1, R-6 and R-7 restated from YouTube's official pages, checked 2026-10-30 (Clarify C5) |
-| Change from 0.3 | Solo owner project: Approvals and decision rights belong to the owner alone (§3); Gate 1 needs the owner's approval; R-3 updated to the owner's hours |
+| Lịch sử thay đổi | v0.1: Bản thảo ban đầu; v0.2: Cập nhật chính sách YouTube C5; v0.3: Chuyển sang solo owner project (quyền phê duyệt thuộc về owner SH-1); v0.4: Baseline được duyệt; v0.5: Bản ngữ hóa tiếng Việt kết hợp English terminology. |
 
 ---
 
 ## 1. Principles
-1. **No commitment before evidence.** No tool, budget split or schedule is fixed before the uncertainty behind it is reduced. Before Gate 3, only the next gate is planned in detail.
-2. **Riskiest assumption first.** Work is ordered by Impact × Uncertainty (§7), not by what is easiest.
-3. **Smallest end to end first.** One pilot video, from story to upload, before any batch, series, second language or second channel.
-4. **Facts are labelled.** Every statement is a Fact (with source and date), an Assumption (with how it is checked) or an Open question (with who answers).
-5. **Remake, never copy** ([Clarify C1](Clarify/Clarify.md#51-constraints)).
+1. **Không cam kết khi chưa có dữ liệu (No commitment before evidence):** Không cố định công cụ, ngân sách hay timeline trước khi các ẩn số được giải quyết. Trước Gate 3, chỉ lập kế hoạch chi tiết cho gate kế tiếp.
+2. **Ưu tiên giả định rủi ro nhất (Riskiest assumption first):** Thứ tự công việc được sắp xếp theo công thức `Impact × Uncertainty` (§7), không làm việc dễ trước.
+3. **Thực hiện vòng lặp nhỏ nhất trước (Smallest end-to-end first):** Sản xuất 1 pilot video hoàn chỉnh (từ khâu chọn story đến khi upload thành công) trước khi làm hàng loạt, làm series hay mở rộng ngôn ngữ/kênh thứ hai.
+4. **Minh bạch nhãn dữ liệu (Facts are labelled):** Mọi phát biểu đều phải phân định rõ là Fact (kèm nguồn và ngày kiểm chứng), Assumption (kèm phương pháp verify) hoặc Open question (kèm người chịu trách nhiệm trả lời).
+5. **Remake, không bao giờ copy (Remake, never copy):** Tuân thủ tuyệt đối [Clarify C1](Clarify/Clarify.md#51-constraints).
 
-The method behind the gates is in [Project-Process](../../Project-Process/Thinking%20New%20project.md).
+Quy trình chi tiết của các gate được mô tả trong [Project-Process](../../Project-Process/Thinking%20New%20project.md).
 
 ## 2. How the work is organised
-The repository layout, the IDs, the decision process and the flow from idea to epic to task are in [PRO-001](../../../Tasks/proposal/PRO-001.md). Project documents live in `Docs/`; the work is tracked in `Tasks/`, on the [board](../../../Tasks/README.md).
+Cấu trúc repository, quy tắc định danh ID, quy trình ra quyết định và luồng chuyển đổi từ ý tưởng sang Epic và Task được quy định tại [PRO-001](../../../Tasks/proposal/PRO-001.md). Tài liệu dự án được lưu trữ tại thư mục `Docs/`; tiến độ công việc được theo dõi tại `Tasks/` trên [Board](../../../Tasks/README.md).
 
 ## 3. Who decides
-**The owner** (`anhembedded`) decides anything that spends money, picks a tool or provider, creates an account, publishes, uses someone else's material, or changes scope, acceptance criteria, budget or deadline ([Clarify C7](Clarify/Clarify.md#51-constraints)). Every other choice is recorded in a decision record and reported to the owner. Approvals are recorded in the [index](../../README.md#3-approvals). Stakeholders are in [Stakeholders](../Stakeholders.md).
+**The owner** (`anhembedded`) là người duy nhất có quyền quyết định mọi vấn đề liên quan đến: chi tiêu ngân sách, lựa chọn công cụ/dịch vụ, khởi tạo tài khoản, xuất bản nội dung, sử dụng tư liệu của bên thứ ba, hoặc thay đổi scope, Acceptance Criteria, ngân sách hay deadline ([Clarify C7](Clarify/Clarify.md#51-constraints)). Mọi lựa chọn kỹ thuật khác được ghi lại trong Decision Record và báo cáo cho owner. Danh sách phê duyệt được lưu tại [Docs/README.md#3-approvals](../../README.md#3-approvals). Danh sách các bên liên quan xem tại [Stakeholders](../Stakeholders.md).
 
 ## 4. Life cycle
-Incremental. Gates 1–4 are tracked as [EPIC-001](../../../Tasks/epics/EPIC-001_project-start/README.md). Gate 4 (Plan) writes the epic roadmap for Gates 5 and 6 (`TODO → Plan phase`).
+Vòng đời phát triển theo mô hình tiệm tiến (Incremental). Gates 1–4 được quản lý và theo dõi trong [EPIC-001](../../../Tasks/epics/EPIC-001_project-start/README.md). Gate 4 (Plan) sẽ xây dựng roadmap các Epic cho Gates 5 và 6 (`TODO → Plan phase`).
 
 ## 5. Gates and exit criteria
-A gate is passed only when its exit criterion is met and the evidence is linked in the [index](../../README.md). Merged work alone does not pass a gate.
+Một gate chỉ được coi là hoàn thành (passed) khi thỏa mãn Exit Criterion và có bằng chứng (evidence) được liên kết tại [Docs/README.md](../../README.md). Việc merge code/task đơn thuần không đồng nghĩa với việc pass gate.
 
-| Gate | Step | Exit criterion | Evidence | Time-box or stop rule |
+| Gate | Bước | Exit criterion | Evidence | Time-box hoặc Stop rule |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | Clarify | Clarify covers why, what, scope, constraints and done; every owner question is answered or carried as an Open question; the owner approves Clarify §7. | Clarify §7 and the approvals table | Two rounds of questions to the owner (done 2026-10-29); what is still open is carried forward |
-| 2 | Discover | Every `TODO → Discover phase` item has a finding with sources and dates, or is passed to De-risk. | The Discover document | `TODO → Plan phase` (set when EPIC-001B is sliced) |
-| 3 | De-risk | Every high-priority risk in §7 has a spike verdict, or an accepted response. | The De-risk document and spike files | Each spike has its own time-box |
-| 4 | Plan | Milestones and an epic roadmap exist, with scope, schedule and resources stated, from the Gate 3 evidence. | The Plan document | `TODO → Plan phase` |
-| 5 | Implement | Each epic of the roadmap meets its exit criteria. | Epic README and tracking files | Set per epic |
-| 6 | Validate | The acceptance criteria of [Clarify §6.1](Clarify/Clarify.md#61-acceptance-criteria) are met. | Measurements against each criterion | `TODO → Plan phase` |
+| 1 | Clarify | Charter làm rõ why, what, scope, constraints và done; mọi câu hỏi của owner đã được giải đáp hoặc chuyển thành Open question; owner phê duyệt Clarify §7. | Clarify §7 và bảng approvals | 2 vòng câu hỏi với owner (hoàn thành 2026-10-29); các mục chưa rõ chuyển tiếp |
+| 2 | Discover | Mọi mục `TODO → Discover phase` đều có kết quả nghiên cứu kèm source và date, hoặc được chuyển giao sang De-risk. | Tài liệu Discover | `TODO → Plan phase` (xác định khi chia nhỏ EPIC-001B) |
+| 3 | De-risk | Mọi rủi ro ưu tiên cao trong §7 đều có kết luận từ spike hoặc phương án xử lý được phê duyệt. | Tài liệu De-risk và các file spike | Mỗi spike có time-box riêng |
+| 4 | Plan | Đã thiết lập các Milestones và roadmap chi tiết các Epic với scope, schedule, resources từ dữ liệu Gate 3. | Tài liệu Plan | `TODO → Plan phase` |
+| 5 | Implement | Mỗi Epic trong roadmap đều đạt các exit criteria đề ra. | File README và tracking của từng Epic | Thiết lập riêng cho từng Epic |
+| 6 | Validate | Đạt toàn bộ các Acceptance Criteria nêu tại [Clarify §6.1](Clarify/Clarify.md#61-acceptance-criteria). | Số liệu đo đạc thực tế đối chiếu từng tiêu chí | `TODO → Plan phase` |
 
 ## 6. Reporting
-Each status report leads with the conclusion. It then covers where we are (gate and step), what blocks the next gate and who can unblock it, what was done since the last report, new or changed risks, and the next step and who must act.
+Mọi status report đều phải mở đầu bằng kết luận (Lead with the conclusion). Sau đó trình bày vị trí hiện tại (Gate và step), các yếu tố đang chặn gate tiếp theo (blockers) và ai có thẩm quyền xử lý, những việc đã hoàn thành, các rủi ro mới xuất hiện hoặc thay đổi, và bước hành động kế tiếp.
 
 ## 7. Risk register
-Priority = Impact × Uncertainty. Every risk is an Assumption until a spike or a measurement closes it.
+Mức độ ưu tiên (Priority) = Impact × Uncertainty. Mọi rủi ro được coi là Assumption cho đến khi có kết quả từ spike hoặc số liệu đo đạc thực tế để đóng lại.
 
-| ID | Risk statement | Impact | Uncertainty | Priority | Response | Action | Status |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| R-1 | If YouTube judges the videos as readings of material the channel did not create, or as mass-produced template content (Clarify C5 b, c), monetization is refused, so O1 fails. | High | High | 🔥 Very high | Mitigate | Discover: how far a remake must depart from its source, from cases and guidance; De-risk: the pilot checked against C5 b and c (A1) | Open |
-| R-2 | If source creators or platforms file copyright claims, videos are blocked or the channel gets strikes. | High | High | 🔥 Very high | Mitigate | Discover: copyright and platform rules (A2); keep C1 on every video | Open |
-| R-3 | If one video takes more hours than the owner has (C3), the channel cannot publish regularly. | High | High | 🔥 Very high | Mitigate | De-risk: a pilot video with hours recorded (A3) | Open |
-| R-4 | If the tools cost more than the budget (C2), the workflow must change. | Medium | High | 🟠 High | Mitigate | Discover: tool prices with dates; De-risk: real cost of the pilot | Open |
-| R-5 | If the chosen language and audience pay little per view, the monetized channel earns little for the same work (P1). | High | Medium | 🟠 High | Mitigate | Discover: revenue per 1,000 views by language and country, with sources | Open |
-| R-6 | If YouTube's rules on AI-made content change, a working channel can lose monetization. The rules did change twice in 15 months (2025-07-15, 2027-02-01; Clarify C5). | High | High | 🔥 Very high | Accept, and monitor | Re-check C5 at every gate and record the date checked | Open |
-| R-7 | If a new channel cannot reach the threshold for new applicants (8,000 watch hours in 365 days or 20 million Shorts views in 90 days, from 2027-02-01; Clarify C5 a), AC1 is not met. | High | High | 🔥 Very high | Mitigate | Discover: what growth such channels reach and in how long; De-risk: the pilot's numbers (A5) | Open |
-| R-8 | If machine translation loses the meaning of a Chinese story, the remake is weak or wrong. | Medium | High | 🟠 High | Mitigate | Discover: compare translation tools on sample stories (A4); De-risk: check the pilot story | Open |
+| ID | Phát biểu rủi ro (Risk statement) | Priority | Response | Status |
+| :--- | :--- | :--- | :--- | :--- |
+| R-1 | Nếu YouTube đánh giá video là đọc lại tài liệu có sẵn hoặc nội dung sản xuất hàng loạt theo mẫu (Clarify C5 b, c), channel bị từ chối bật kiếm tiền, dẫn đến O1 thất bại. | 🔥 Very high (Impact: High, Uncertainty: High) | Mitigate | Open |
+| R-2 | Nếu các tác giả gốc hoặc nền tảng gửi khiếu nại bản quyền, video bị chặn hoặc channel bị dính Copyright Strike. | 🔥 Very high (Impact: High, Uncertainty: High) | Mitigate | Open |
+| R-3 | Nếu thời gian làm một video vượt quá quỹ thời gian hàng tuần của owner (C3), channel không thể xuất bản đều đặn. | 🔥 Very high (Impact: High, Uncertainty: High) | Mitigate | Open |
+| R-4 | Nếu chi phí công cụ vượt quá ngân sách của owner (C2), bắt buộc phải thay đổi quy trình sản xuất. | 🟠 High (Impact: Medium, Uncertainty: High) | Mitigate | Open |
+| R-5 | Nếu ngôn ngữ và tệp khán giả mục tiêu có RPM quá thấp, channel bật kiếm tiền xong nhưng thu nhập không đáng kể (P1). | 🟠 High (Impact: High, Uncertainty: Medium) | Mitigate | Open |
+| R-6 | Nếu chính sách của YouTube về nội dung AI thay đổi, channel đang hoạt động có thể bị tắt kiếm tiền đột ngột (từng đổi 2 lần trong 15 tháng: 2025-07-15 và 2027-02-01; Clarify C5). | 🔥 Very high (Impact: High, Uncertainty: High) | Accept, monitor | Open |
+| R-7 | Nếu channel mới không đạt được ngưỡng điều kiện YPP mới từ 2027-02-01 (8.000 watch hours trong 365 ngày hoặc 20M Shorts views trong 90 ngày; Clarify C5 a), tiêu chí AC1 thất bại. | 🔥 Very high (Impact: High, Uncertainty: High) | Mitigate | Open |
+| R-8 | Nếu công cụ dịch tự động làm sai lệch ý nghĩa của câu chuyện tiếng Trung, kịch bản remake sẽ bị yếu hoặc sai lệch logic. | 🟠 High (Impact: Medium, Uncertainty: High) | Mitigate | Open |
 
-**Next:** after the owner approves Clarify, Discover takes R-1, R-2, R-7, R-4, R-5 and R-8 first.
+### Chi tiết kế hoạch hành động xử lý rủi ro (Action plans):
+- **R-1:** Discover nghiên cứu ranh giới biên tập kịch bản so với bản gốc qua case studies; De-risk kiểm tra pilot video đối chiếu C5 b và c (A1).
+- **R-2:** Discover nghiên cứu luật bản quyền và chính sách nền tảng (A2); áp dụng quy tắc C1 trên từng video.
+- **R-3:** De-risk đo đạc số giờ sản xuất thực tế trên pilot video (A3).
+- **R-4:** Discover lập bảng giá công cụ cập nhật theo ngày; De-risk tính toán chi phí thực tế của pilot video.
+- **R-5:** Discover so sánh doanh thu trên 1.000 lượt xem (RPM) theo từng ngôn ngữ và quốc gia kèm nguồn dẫn (SRC-12, SRC-13).
+- **R-6:** Kiểm tra lại quy định C5 tại mỗi gate và cập nhật ngày kiểm tra vào tài liệu.
+- **R-7:** Discover nghiên cứu lộ trình tăng trưởng của các kênh tương tự; De-risk đối chiếu số liệu pilot video (A5).
+- **R-8:** Discover so sánh chất lượng các công cụ dịch trên mẫu chuyện thực tế (A4); De-risk kiểm duyệt độ chính xác của câu chuyện trong pilot video.
+
+**Next:** Sau khi owner phê duyệt Clarify, giai đoạn Discover ưu tiên giải quyết các rủi ro R-1, R-2, R-7, R-4, R-5 và R-8.

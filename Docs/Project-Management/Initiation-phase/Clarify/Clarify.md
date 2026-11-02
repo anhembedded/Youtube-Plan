@@ -1,150 +1,151 @@
-# Clarify — the project charter
+# Clarify — the project charter (Hiến chương dự án)
 
 ## At a glance
-| Item | Content |
+| Mục | Nội dung |
 | :--- | :--- |
-| Problem | The owner wants an income from a YouTube channel. He has not yet decided what to publish, in which language or format, or with which tools, and does not yet know how a channel grows on YouTube. |
-| Objective | A new channel, monetized, that publishes Chinese stories remade with an original script and an AI voice, produced by a repeatable workflow (§2.2). |
-| Not done | Re-uploading or lightly editing other people's videos; storing videos in this repository; growing the income after monetization, which is ongoing operation (§4). |
-| Limits | Remake, never copy (C1); the owner approves (C7); YouTube's rules, checked 2026-10-30: a new channel applying from 2027-02-01 needs 8,000 watch hours in 365 days or 20 million Shorts views in 90 days, and readings of material the channel did not create are not monetized (C5); budget, time and deadline are still to be set by the owner (C2–C4). |
-| Done when | The channel is accepted into the YouTube Partner Program (ad-revenue tier) and the production workflow is written and repeatable: AC1, AC3 and AC4 (§6.1). |
-| Waiting for | None — charter is approved; Q-005 and Q-009 stay open ([register](../../../README.md#5-open-question-register)). |
-| Next | Discover (Gate 2) — research G1–G7, C5, A1, A2, A4, A5. |
+| Problem | Owner muốn tạo ra nguồn thu nhập từ một YouTube channel mới. Owner chưa quyết định thể loại nội dung, ngôn ngữ, đối tượng khán giả, định dạng video hay công cụ sản xuất, và chưa nắm rõ cách một channel tăng trưởng trên YouTube. |
+| Objective | Một channel mới được bật kiếm tiền (monetized), xuất bản các câu chuyện mạng xã hội Trung Quốc được làm lại với original script và AI voice, vận hành bằng một quy trình sản xuất có thể lặp lại (§2.2). |
+| Not done | Re-upload hoặc chỉ cắt ghép chỉnh sửa sơ sài video của người khác; lưu trữ file video trong repository này; mở rộng doanh thu sau khi đã bật kiếm tiền (thuộc giai đoạn ongoing operation, §4). |
+| Limits | Remake, không bao giờ copy (C1); Owner là người phê duyệt duy nhất (C7); Tuân thủ quy định YouTube (kiểm tra ngày 2026-10-30): channel mới nộp đơn từ 2027-02-01 cần 8.000 qualified watch hours trong 365 ngày hoặc 20M Shorts views trong 90 ngày, và nội dung chỉ đơn thuần đọc lại tài liệu không tự tạo sẽ không được kiếm tiền (C5); Ngân sách, thời gian và deadline do owner quyết định (C2–C4). |
+| Done when | Channel được chấp thuận vào YouTube Partner Program (nhóm ad-revenue) và quy trình sản xuất được văn bản hoá rõ ràng, có tính lặp lại: AC1, AC3 và AC4 (§6.1). |
+| Waiting for | Không có — Charter đã được phê duyệt; Q-005 và Q-009 tiếp tục mở ([register](../../../README.md#5-open-question-register)). |
+| Next | Discover (Gate 2) — nghiên cứu G1–G7, C5, A1, A2, A4, A5. |
 
-| Field | Value |
+| Trường | Giá trị |
 | :--- | :--- |
-| Version | 1.2 (Evaluated candidate strategies documented, Q-011 resolved) |
-| Origin | The owner, 2026-10-29: *"I want to make money by creating a youtube channel, the content i want to post is AI story copy from some social media on China."* Refined the same day: the stories are remade with the owner's own script and an AI voice, not copied (answer "(c)"). Re-evaluated 2026-11-02: Churn & Burn re-up dubbing formally compared as candidate strategy. |
+| Version | 1.3 (Bản ngữ hóa tiếng Việt kết hợp English terminology, Q-011 đã giải quyết) |
+| Origin | Owner, ngày 2026-10-29: *"I want to make money by creating a youtube channel, the content i want to post is AI story copy from some social media on China."* Tinh chỉnh cùng ngày: cốt truyện được remake lại bằng kịch bản riêng của owner và đọc bằng AI voice, không copy (lựa chọn "(c)"). Tái thẩm định ngày 2026-11-02: Bổ sung so sánh mô hình Churn & Burn re-up lồng tiếng. |
 
-**Revision history**
+**Revision history (Lịch sử sửa đổi)**
 
-| Version | Date | Author | Description |
+| Version | Ngày | Tác giả | Mô tả |
 | :--- | :--- | :--- | :--- |
-| 0.1 | 2026-10-29 | Assistant, for the owner | First draft from the owner's confirmed answers; open items registered as Q-001 to Q-009 |
-| 0.2 | 2026-10-29 | Assistant, for the owner | The owner's two rounds of answers: a partner who approves equally (C7), budget, time and deadline left to the owners (C2–C4), the end of the project set to monetization plus a repeatable workflow (AC2 withdrawn), translation needed (A4), a new channel (DL1, A5) |
-| 0.3 | 2026-10-30 | Assistant, for the owner | The owners do not yet know how a channel grows on YouTube (P3, G7); facts cite the source register, and every assumption is in the assumption log of the index |
-| 0.4 | 2026-10-30 | Assistant, for the owner | YouTube's rules checked against official pages (SRC-3 to SRC-9): C5 stated as facts; A1, A2 and A5 sharpened; the tier that counts as "monetized" asked (Q-011) |
-| 0.5 | 2026-11-02 | Assistant, for the owner | Project updated to solo owner: removed the partner; updated C7 (owner approves alone); closed Q-010; updated A3, A4, A5, and §7 |
-| 1.0 | 2026-11-02 | Assistant, for the owner | Approved by the owner (Gate 1 passed) |
-| 1.1 | 2026-11-02 | Assistant, for the owner | Q-011 closed: ad-revenue tier confirmed for AC1 |
-| 1.2 | 2026-11-02 | Assistant, for the owner | Explicit candidate strategy comparison added in §2.1 and §4 (Strategy 1: Original Remake Asset vs Strategy 2: Direct Re-up Churn & Burn) per owner review to evaluate with market data in Discover |
+| 0.1 | 2026-10-29 | Assistant, cho owner | Bản thảo đầu tiên từ các câu trả lời của owner; ghi nhận Q-001 đến Q-009 |
+| 0.2 | 2026-10-29 | Assistant, cho owner | Cập nhật 2 vòng phản hồi của owner: cơ chế đồng thuận đối tác (C7), ngân sách/thời gian/deadline để ngỏ (C2–C4), mục tiêu kết thúc dự án là bật kiếm tiền + quy trình lặp lại (rút AC2), cần dịch thuật (A4), channel mới hoàn toàn (DL1, A5) |
+| 0.3 | 2026-10-30 | Assistant, cho owner | Bổ sung thực tế owner chưa rõ thuật toán YouTube (P3, G7); dẫn nguồn Fact từ source register và ghi nhận Assumption log |
+| 0.4 | 2026-10-30 | Assistant, cho owner | Kiểm tra quy định YouTube chính thức (SRC-3 đến SRC-9): C5 thành Fact; làm sắc nét A1, A2, A5; mở Q-011 hỏi về hạng kiếm tiền |
+| 0.5 | 2026-11-02 | Assistant, cho owner | Cập nhật dự án solo owner: loại bỏ partner; cập nhật C7 (owner tự duyệt); đóng Q-010; cập nhật A3, A4, A5 và §7 |
+| 1.0 | 2026-11-02 | Assistant, cho owner | Owner chính thức phê duyệt (Gate 1 passed) |
+| 1.1 | 2026-11-02 | Assistant, cho owner | Đóng Q-011: xác nhận chọn hạng chia sẻ doanh thu quảng cáo (ad-revenue tier) cho AC1 |
+| 1.2 | 2026-11-02 | Assistant, cho owner | Bổ sung phân tích so sánh 2 chiến lược ứng viên trong §2.1 và §4 (Chiến lược 1: Original Remake Asset vs Chiến lược 2: Disposable Churn & Burn) |
+| 1.3 | 2026-11-02 | Assistant, cho owner | Bản ngữ hóa toàn bộ sang tiếng Việt kết hợp English terminology chuẩn xác |
 
-**How to read this document.** Every statement is a **Fact** (with its source), an **Assumption** (with how it will be checked) or an **Open question** (with who answers). A `TODO` with no phase is decided now, in Clarify, by the owner. A `TODO → Discover phase`, `→ De-risk phase` or `→ Plan phase` is answered later, in that phase. Targets marked *e.g.* are examples until the owner confirms them. **The owner** means GitHub `anhembedded` ([Stakeholders](../../Stakeholders.md)). A fact cites its source by ID (SRC-n) from the [source register](../../../README.md#7-source-register); every assumption is also listed in the [assumption log](../../../README.md#6-assumption-log).
+**Cách đọc tài liệu này:** Mỗi phát biểu đều là **Fact** (kèm nguồn dẫn), **Assumption** (kèm phương pháp kiểm chứng) hoặc **Open question** (kèm người giải quyết). Mục `TODO` không có phase sẽ do owner quyết định ngay trong Clarify. Mục `TODO → Discover phase`, `→ De-risk phase` hoặc `→ Plan phase` sẽ được giải quyết ở giai đoạn tương ứng. Các chỉ số ví dụ (*e.g.*) chỉ mang tính minh họa cho đến khi owner chốt. **The owner** là GitHub `anhembedded` ([Stakeholders](../../Stakeholders.md)). Fact dẫn nguồn bằng mã (SRC-n) từ [Source register](../../../README.md#7-source-register); mỗi Assumption đều nằm trong [Assumption log](../../../README.md#6-assumption-log).
 
 ---
 
 ## 1. Problem
 
 ### 1.1 Background
-The owner wants to start a new YouTube channel to earn money (Fact, SRC-1: "Start from zero", amended 2026-11-02: solo project, partner removed). The content is stories found on Chinese social media, remade in the owner's own words and voiced by an AI voice (Fact, SRC-1). The owner does not read Chinese, so every story is read through translation (Fact, SRC-1: "No, translation needed"). This repository manages the project: plans, decisions, research and tracking. It holds no videos (Fact, SRC-1). How the work is organised is set out in [PRO-001](../../../../Tasks/proposal/PRO-001.md).
+Owner muốn khởi tạo một YouTube channel mới để tạo ra nguồn thu nhập (Fact, SRC-1: "Bắt đầu từ số 0", cập nhật 2026-11-02: solo project). Nội dung video là các câu chuyện khai thác từ mạng xã hội Trung Quốc, được viết lại bằng văn phong của owner và đọc bằng AI voice (Fact, SRC-1). Do owner không đọc được tiếng Trung, toàn bộ source story được xử lý qua công cụ dịch thuật (Fact, SRC-1: "Không, cần dịch thuật"). Repository này dùng để quản lý toàn bộ kế hoạch, quyết định, nghiên cứu và theo dõi dự án; không lưu trữ file video (Fact, SRC-1). Cơ chế tổ chức công việc xem tại [PRO-001](../../../../Tasks/proposal/PRO-001.md).
 
 ### 1.2 Pains
-| ID | Pain | Evidence |
+| ID | Nỗi đau (Pain) | Bằng chứng (Evidence) |
 | :--- | :--- | :--- |
-| P1 | The owner has no income from YouTube and wants one. | Fact, SRC-1 |
-| P2 | The owner has not decided the story genre, the language and audience, or the video format, so there is nothing concrete to produce yet. | Fact, SRC-1: "Not decided" to each |
-| P3 | The owner does not yet know how a channel grows on YouTube: which signals make YouTube recommend a video, and what makes a video succeed. | Fact, SRC-2 |
+| P1 | Owner chưa có thu nhập từ YouTube và đang muốn tạo ra dòng tiền từ nền tảng này. | Fact, SRC-1 |
+| P2 | Owner chưa quyết định story genre, ngôn ngữ, đối tượng khán giả (audience) hay định dạng video, do đó chưa có nội dung cụ thể để bắt tay sản xuất. | Fact, SRC-1: Trả lời "Chưa quyết định" cho từng mục |
+| P3 | Owner chưa nắm được cơ chế tăng trưởng của một channel trên YouTube: tín hiệu nào khiến thuật toán đề xuất video, và công thức thành công của một video là gì. | Fact, SRC-2 |
 
 ## 2. Objectives
 
 ### 2.1 Requirement versus solution
-The overarching requirement is **a monetized YouTube channel leveraging stories from Chinese social media to generate ongoing income for the owner (Fact, SRC-1)**.
+Yêu cầu cốt lõi là **một YouTube channel được bật kiếm tiền, khai thác các câu chuyện mạng xã hội Trung Quốc, với một quy trình sản xuất có thể lặp lại để mang lại thu nhập đều đặn cho owner (Fact, SRC-1)**.
 
-To fulfill this requirement, two candidate strategic models exist:
+Để giải quyết yêu cầu này, có 2 mô hình chiến lược ứng viên:
 - **Strategy 1: Original Remake Asset (Original Script & AI Voiceover)**
-  - *Mechanism:* Source stories serve as story ideas only. The script is 100% original, voiced by an AI narrator, and accompanied by newly generated visual assets without reusing source video footage (Constraint C1).
-  - *Goal:* Build an enduring digital asset in full compliance with YouTube Partner Program rules (C5) and safe from account suspension.
+  - *Cơ chế:* Source story chỉ đóng vai trò là ý tưởng cốt truyện. Script được viết lại nguyên bản 100%, đọc bằng giọng AI voice, và dựng bằng visual assets hoàn toàn mới, không tái sử dụng footage video gốc (Ràng buộc C1).
+  - *Mục tiêu:* Xây dựng một tài sản số bền vững, tuân thủ tuyệt đối quy định YouTube Partner Program (C5) và bảo vệ an toàn danh tính AdSense.
 - **Strategy 2: Disposable Churn & Burn (Douyin/Kuaishou Re-up & Fast Dubbing)**
-  - *Mechanism:* Download viral Chinese clips, apply mirror/speed/re-color filters, overlay localized AI/manual dubbing, upload at high frequency to harvest AdSense payouts before automated strikes/bans hit, and recycle accounts.
-  - *Goal:* Short-term cash extraction before channel termination.
-  - *Scope & evaluation status:* Strategy 2 is excluded from active execution by Constraint C1 ("Remake, never copy") and YouTube's monetization rules (C5 b, c). However, to prevent dogmatic assumptions and verify real-world financial viability (e.g. claims of rapid 200 million VND earnings by Month 3), Strategy 2 is carried into Discover for rigorous data-backed evaluation against YouTube payout policies, survival rates, and capital requirements (Discover §5).
+  - *Cơ chế:* Tải video ngắn Douyin/Kuaishou có sẵn, áp dụng các thủ thuật lật gương/tăng tốc/đổi màu, lồng tiếng AI cấp tốc, đăng tải liên tục để đón sóng đề xuất nhằm hốt tiền AdSense trước khi kênh bị quét/ban, sau đó đổi tài khoản mới.
+  - *Mục tiêu:* Khai thác dòng tiền nhanh trước khi kênh bị khai tử.
+  - *Trạng thái đánh giá:* Strategy 2 bị loại khỏi phạm vi triển khai chính bởi Ràng buộc C1 ("Remake, never copy") và chính sách chống Reused Content / Inauthentic Content của YouTube (C5 b, c). Tuy nhiên, để kiểm chứng thực tế và không phỏng đoán chủ quan (đối chiếu các tuyên bố kiếm 200 triệu vào tháng thứ 3), Strategy 2 được đưa vào Discover để thẩm định toàn diện bằng dữ liệu thị trường và chính sách AdSense (Discover §5).
 
 ### 2.2 Objectives
-| ID | Objective (outcome) | Measure and target | Addresses |
+| ID | Mục tiêu (Outcome) | Đo lường và Chỉ tiêu | Giải quyết |
 | :--- | :--- | :--- | :--- |
-| O1 | The channel is monetized. | Monetization status. Target: accepted into the YouTube Partner Program with ad revenue (Fact, SRC-1: "Monetized + repeatable", confirmed Q-011). By when: `TODO` — the owner (Q-008). | P1, P3 |
-| O2 | Videos are produced by a repeatable workflow that fits the owner's time and budget. | Hours and cost per video. Target: within C2 and C3; real values `TODO → De-risk phase` (pilot video). | P1 |
-| O3 | Genre, language, format and tools are chosen on evidence, not guessed. | Number of the grey areas G1–G4 settled by an accepted decision record. Target: 4 of 4 before production starts. | P2 |
+| O1 | Channel được bật kiếm tiền (Monetized). | Trạng thái kiếm tiền. Chỉ tiêu: Được duyệt vào YouTube Partner Program nhóm ad-revenue (Fact, SRC-1: "Bật kiếm tiền + lặp lại", xác nhận Q-011). Deadline: `TODO` — owner (Q-008). | P1, P3 |
+| O2 | Video được sản xuất bằng một quy trình lặp lại, phù hợp với thời gian và ngân sách của owner. | Số giờ và chi phí sản xuất mỗi video. Chỉ tiêu: Nằm trong hạn mức C2 và C3; giá trị đo thực tế `TODO → De-risk phase` (pilot video). | P1 |
+| O3 | Story genre, ngôn ngữ, định dạng và công cụ được lựa chọn dựa trên dữ liệu thực tế, không phỏng đoán. | Số lượng các vùng chưa rõ G1–G4 được chốt bằng Decision Record. Chỉ tiêu: 4/4 mục trước khi sản xuất hàng loạt. | P2 |
 
-Income after monetization is tracked during ongoing operation; it is not a target of this project (Fact, SRC-1).
+Doanh thu sau khi bật kiếm tiền sẽ được theo dõi trong giai đoạn ongoing operation; đây không phải mục tiêu đo lường của dự án này (Fact, SRC-1).
 
 ## 3. Deliverables
-| ID | Deliverable | Objective |
+| ID | Deliverable | Mục tiêu phục vụ |
 | :--- | :--- | :--- |
-| DL1 | A new YouTube channel, set up and publishing, accepted into the Partner Program. | O1 |
-| DL2 | A written production workflow (story → translation → script → voice → visuals → edit → upload) with a checklist per video. | O2 |
-| DL3 | Decision records for genre, language and audience, format, and tools. | O3 |
+| DL1 | Một YouTube channel mới, đã thiết lập hoàn chỉnh, đang xuất bản nội dung và được duyệt vào Partner Program. | O1 |
+| DL2 | Quy trình sản xuất video bằng văn bản (story → translation → script → voice → visuals → edit → upload) kèm checklist cho từng video. | O2 |
+| DL3 | Các Decision Records cho story genre, ngôn ngữ & tệp audience, định dạng video và bộ công cụ sản xuất. | O3 |
 
 ## 4. Scope and grey areas
-**In scope:**
-- Choosing the channel's genre, language, audience, format and tools, on evidence.
-- Benchmarking candidate models (Strategy 1 Remake vs Strategy 2 Churn & Burn) against live market data in Discover.
-- Creating the new channel and the production workflow.
-- Producing and publishing videos until the channel is accepted into the Partner Program.
-- Managing the project in this repository.
+**In scope (Thuộc phạm vi dự án):**
+- Lựa chọn story genre, ngôn ngữ, đối tượng khán giả, định dạng video và bộ công cụ dựa trên dữ liệu kiểm chứng.
+- Thẩm định so sánh mô hình vận hành (Strategy 1 Remake Asset vs Strategy 2 Churn & Burn) dựa trên số liệu nền tảng thực tế trong Discover.
+- Thiết lập channel mới và hoàn thiện quy trình sản xuất (workflow).
+- Sản xuất và xuất bản video đều đặn cho đến khi channel được duyệt vào Partner Program.
+- Quản lý toàn diện dự án trong repository này.
 
-**Out of scope:**
-- Re-uploading, translating or lightly editing someone else's video (C1; Strategy 2 execution).
-- Storing videos, audio or project files of the videos in this repository (C6); they live in the owner's own storage.
-- Growing the income after monetization. That is ongoing operation, which starts when this project ends.
+**Out of scope (Ngoài phạm vi dự án):**
+- Re-upload, dịch thô hoặc chỉ chỉnh sửa sơ sài video của người khác (C1; loại bỏ việc thực thi Strategy 2).
+- Lưu trữ video hoàn chỉnh, file âm thanh hay project file dựng phim trong repository này (C6); lưu trên bộ nhớ riêng của owner.
+- Mở rộng quy mô doanh thu sau khi đã bật kiếm tiền. Đó là giai đoạn ongoing operation, bắt đầu khi dự án này kết thúc.
 
-| ID | Grey area (open choice) | Candidates | Settled by |
+| ID | Vùng chưa rõ (Grey area) | Các ứng viên xem xét | Phương án giải quyết |
 | :--- | :--- | :--- | :--- |
-| G1 | Story genre | e.g. folk tales and history, family drama, horror and mystery, romance and fantasy | `TODO → Discover phase, then De-risk phase` |
-| G2 | Video language and target audience | e.g. English, Vietnamese, Chinese, several | `TODO → Discover phase` |
-| G3 | Video format | Long videos, Shorts, or both | `TODO → Discover phase, then De-risk phase` |
-| G4 | Tools for translation, script, voice, visuals and editing | To be listed in Discover | `TODO → Discover phase, then De-risk phase` |
-| G5 | Source platforms for stories | e.g. Douyin, Bilibili, Kuaishou, Xiaohongshu, Weibo | `TODO → Discover phase` |
-| G6 | Income streams | Ads (Partner Program), sponsorship, affiliate links, other platforms | `TODO → Discover phase` |
-| G7 | How the channel grows: the signals YouTube uses to recommend videos, and which of them limits this channel | A growth model (impressions → click-through rate → watch time and retention → recommendations → subscribers and watch hours), each link a hypothesis checked against YouTube's published guidance, then measured on the channel's own videos. YouTube names viewing behaviour, likes, dislikes, subscriptions and satisfaction-survey feedback, and weighs a channel's standing and quality; it publishes no weights and does not mention click-through rate (Fact, SRC-7) | `TODO → Discover phase, then De-risk phase` |
+| G1 | Story genre | Truyện dân gian & dã sử, drama gia đình, trinh thám kỳ án, ngôn tình & huyền huyễn | `TODO → Discover phase, then De-risk phase` |
+| G2 | Ngôn ngữ video và target audience | Tiếng Anh, tiếng Việt, tiếng Trung, hoặc đa ngôn ngữ | `TODO → Discover phase` |
+| G3 | Định dạng video (Video format) | Long-form video, Shorts, hoặc kết hợp cả hai | `TODO → Discover phase, then De-risk phase` |
+| G4 | Công cụ dịch, viết script, tạo voice, tạo visual và dựng phim | Khảo sát và benchmark trong Discover | `TODO → Discover phase, then De-risk phase` |
+| G5 | Nền tảng khai thác source story | Douyin, Bilibili, Kuaishou, Xiaohongshu, Weibo | `TODO → Discover phase` |
+| G6 | Nguồn thu nhập (Income streams) | Quảng cáo AdSense (YPP), tài trợ (sponsorship), affiliate links, các nền tảng khác | `TODO → Discover phase` |
+| G7 | Cơ chế tăng trưởng: các tín hiệu thuật toán YouTube dùng để đề xuất video, và đâu là rào cản chính | Growth model (Impressions → CTR → Watch time & Retention → Recommendations → Subscribers & Watch hours); đo đạc thực tế trên video của channel (Fact, SRC-7) | `TODO → Discover phase, then De-risk phase` |
 
 ## 5. Constraints and assumptions
 
 ### 5.1 Constraints
-| ID | Constraint | Source | Affects |
+| ID | Ràng buộc (Constraint) | Nguồn dẫn | Ảnh hưởng tới |
 | :--- | :--- | :--- | :--- |
-| C1 | **Remake, never copy.** A source story is used only as an idea. The script is original, the voice is an AI voice, and the source's footage, images, voice, music and text are not reused. The source of every story is recorded. | Fact, SRC-1 (answer "(c)") | O2, DL2, G5, A1, A2, R-1, R-2, Q-009 |
-| C2 | Budget per month for tools: not set. The owner sets it; until then no money is spent (C7). | SRC-1: "Not decided yet" (Q-002). Owner to decide, at the latest at the Plan gate. | O2, G4, R-4 |
-| C3 | The owner's time per week: not set. The pilot video measures the real hours per video. | SRC-1: "Not decision" (Q-003). Owner to decide, at the latest at the Plan gate. | O2, A3, R-3 |
-| C4 | Deadline for the project: none yet. Every gate has its own time-box or stop rule instead ([Approach §5](../Approach.md#5-gates-and-exit-criteria)). | SRC-1: "Not decided yet" (Q-008). Owner to decide, at the latest at the Plan gate. | O1, AC1 |
-| C5 | YouTube's rules for monetization: the thresholds a new channel must reach, reused content, inauthentic content, and disclosure of AI-made content. Details below the table. | Fact, SRC-3 to SRC-6, checked 2026-10-30 | O1, DL1, A1, A5, R-1, R-6, R-7, Q-005, Q-009, Q-011 |
-| C6 | This repository holds project management only; no videos. | Fact, SRC-1 | DL2 |
-| C7 | **The owner approves.** The owner approves every gate and every decision that spends money, creates an account, publishes, uses someone else's material, or changes scope, acceptance, budget or deadline. | Fact, SRC-1, amended 2026-11-02: solo project | §7, AC1, C2 |
+| C1 | **Remake, không bao giờ copy.** Source story chỉ dùng làm ý tưởng cốt truyện. Script là nguyên bản 100%, giọng đọc là AI voice, và footage, hình ảnh, giọng đọc, âm nhạc, text của nguồn gốc tuyệt đối không được tái sử dụng. Nguồn gốc của mọi câu chuyện đều được lưu trữ nhật ký. | Fact, SRC-1 (lựa chọn "(c)") | O2, DL2, G5, A1, A2, R-1, R-2, Q-009 |
+| C2 | Ngân sách công cụ hàng tháng: Chưa thiết lập. Owner sẽ chốt con số; trước đó không chi tiền (C7). | SRC-1: "Chưa quyết định" (Q-002). Owner quyết định muộn nhất tại Plan gate. | O2, G4, R-4 |
+| C3 | Quỹ thời gian hàng tuần của owner: Chưa thiết lập. Pilot video sẽ đo đạc số giờ thực tế để sản xuất một video. | SRC-1: "Chưa quyết định" (Q-003). Owner quyết định muộn nhất tại Plan gate. | O2, A3, R-3 |
+| C4 | Deadline hoàn thành dự án: Chưa thiết lập. Mỗi gate có time-box hoặc stop rule riêng ([Approach §5](../Approach.md#5-gates-and-exit-criteria)). | SRC-1: "Chưa quyết định" (Q-008). Owner quyết định muộn nhất tại Plan gate. | O1, AC1 |
+| C5 | Quy định bật kiếm tiền của YouTube: các ngưỡng điều kiện, chính sách Reused Content, Inauthentic Content và khai báo nội dung AI. Chi tiết bên dưới bảng. | Fact, SRC-3 đến SRC-6, kiểm tra 2026-10-30 | O1, DL1, A1, A5, R-1, R-6, R-7, Q-005, Q-009, Q-011 |
+| C6 | Repository này chỉ lưu trữ tài liệu quản lý dự án; không lưu file video. | Fact, SRC-1 | DL2 |
+| C7 | **The owner phê duyệt.** Owner phê duyệt mọi gate và mọi quyết định chi tiền, khởi tạo tài khoản, xuất bản, sử dụng tư liệu bên ngoài, hoặc thay đổi scope, nghiệm thu, ngân sách, deadline. | Fact, SRC-1, cập nhật 2026-11-02: solo project | §7, AC1, C2 |
 
-**C5 in detail** (YouTube's official pages, all checked 2026-10-30; re-checked at every gate because the rules change):
-- **a. Thresholds.** Ad revenue today needs 1,000 subscribers plus 4,000 qualified watch hours in 12 months or 10 million qualified Shorts views in 90 days (Fact, SRC-3). For channels applying for the first time from 2027-02-01, the bar is 8,000 qualified watch hours in 365 days or 20 million qualified Shorts views in 90 days; channels already in the program keep their status (Fact, SRC-4). A lower tier of 500 subscribers, 3 public uploads in 90 days and 3,000 watch hours (or 3 million Shorts views) unlocks fan funding and shopping but no ad revenue, in some countries (Fact, SRC-9). Meeting a threshold does not guarantee acceptance; review takes about a month (Fact, SRC-3).
-- **b. Reused content.** Not monetized: content repurposed from YouTube or another source without significant original commentary or change, including *"content that exclusively features readings of other materials you did not originally create"* and *"short videos you compiled from other social media websites"*; this applies *"even if you have permission from the original creator"* (Fact, SRC-5). This bears directly on how far a remake must depart from its source story (A1, R-1).
-- **c. Inauthentic content** (renamed from "repetitious content" on 2025-07-15). Not monetized: repetitive or mass-produced content, including *"AI-generated content made with generic or unoriginal templates giving the impression of mass production"* (Fact, SRC-5).
-- **d. AI disclosure.** Realistic AI-made content must be disclosed at upload; non-realistic content (animation, fantasy) and AI help with scripts, titles or thumbnails need no disclosure; repeated failure to disclose can bring removal or suspension from the program (Fact, SRC-6). Whether an AI narration voice must be disclosed is not stated (Open question, Q-009).
+**Chi tiết quy định C5** (Cập nhật từ các trang chính thức của YouTube ngày 2026-10-30; rà soát lại ở mỗi gate):
+- **a. Ngưỡng điều kiện (Thresholds):** Hiện tại cần 1.000 subscribers kèm 4.000 qualified watch hours trong 12 tháng hoặc 10M qualified Shorts views trong 90 ngày (Fact, SRC-3). Đối với các channel mới nộp đơn lần đầu từ ngày **2027-02-01**, điều kiện tăng lên **8.000 qualified watch hours trong 365 ngày hoặc 20M qualified Shorts views trong 90 ngày**; các channel đã bật kiếm tiền trước đó được giữ nguyên trạng thái (Fact, SRC-4). Nhóm điều kiện thấp hơn (500 sub, 3 video trong 90 ngày, 3.000 watch hours hoặc 3M Shorts views) chỉ mở tính năng Fan Funding và Shopping, không có doanh thu quảng cáo (Fact, SRC-9). Thời gian xét duyệt thường kéo dài khoảng 1 tháng (Fact, SRC-3).
+- **b. Reused content (Nội dung tái sử dụng):** Không được kiếm tiền: nội dung lấy lại từ YouTube hoặc nền tảng khác mà không có sự biên tập/bình luận mang tính sáng tạo đáng kể, bao gồm *"nội dung chỉ đơn thuần đọc lại tài liệu mà bạn không tự sáng tạo ra"* và *"video ngắn tổng hợp từ các mạng xã hội khác"*; quy định này áp dụng *"ngay cả khi bạn đã có sự cho phép của tác giả gốc"* (Fact, SRC-5). Điều này ảnh hưởng trực tiếp đến việc kịch bản remake phải biến đổi khác biệt bao xa so với câu chuyện gốc (A1, R-1).
+- **c. Inauthentic content (Nội dung không trung thực):** Đổi tên từ "repetitious content" ngày 2025-07-15. Không được kiếm tiền: nội dung lặp đi lặp lại hoặc sản xuất hàng loạt, bao gồm *"nội dung tạo bằng AI từ các template chung chung hoặc thiếu tính độc đáo, tạo ấn tượng về việc sản xuất hàng loạt"* (Fact, SRC-5).
+- **d. Khai báo AI (AI disclosure):** Nội dung AI mô phỏng hiện thực (realistic) bắt buộc phải khai báo khi upload; nội dung hoạt họa, kỳ ảo hoặc dùng AI hỗ trợ viết script/thumbnail/tiêu đề không cần khai báo; cố tình không khai báo nhiều lần có thể bị đình chỉ khỏi YPP (Fact, SRC-6). Việc giọng đọc thuyết minh bằng AI có bắt buộc phải khai báo hay không chưa được quy định rõ (Open question, Q-009).
 
 ### 5.2 Assumptions
-| ID | Assumption | How it is verified | Status |
+| ID | Giả định (Assumption) | Phương pháp kiểm chứng | Trạng thái |
 | :--- | :--- | :--- | :--- |
-| A1 | Videos of remade stories with an original script and an AI voice are not judged as "readings of other materials" or as mass-produced template content (C5 b, c), and can be accepted for monetization. | The policy text is known (SRC-5). Discover: how channels of this kind are judged in practice. De-risk and production: the outcome of a real review. | Open |
-| A2 | Using a story as an idea only, and remaking it under C1, does not lead to copyright claims. | Partly supported: ideas are not protected by copyright (SRC-8); credit or permission guarantee nothing (SRC-5, SRC-8). Discover: how close a retelling may follow a story. Later: claims received. | Open |
-| A3 | One video can be produced within the owner's weekly time (C3). | De-risk: a pilot video, with hours and cost recorded. | Open |
-| A4 | Machine translation keeps enough of a Chinese story's meaning to remake it well, since the owner does not read Chinese. | Discover: compare translation tools on sample stories. De-risk: the pilot video's story checked for meaning. | Open |
-| A5 | A new channel can reach the ad-revenue threshold for new applicants (C5 a: 1,000 subscribers and 8,000 watch hours in 365 days, or 20 million Shorts views in 90 days) with the owner's time and the chosen format. | Thresholds known (SRC-3, SRC-4). De-risk: the pilot's numbers. Production: the channel's real growth. | Open |
+| A1 | Video kể chuyện được remake với original script và AI voice không bị đánh giá là "chỉ đọc lại tài liệu" hay "nội dung template hàng loạt" (C5 b, c), và có thể được duyệt bật kiếm tiền. | Văn bản chính sách đã nắm rõ (SRC-5). Discover: khảo sát cách thức xét duyệt thực tế trên các kênh tương tự. De-risk & Production: kết quả xét duyệt channel thật. | Open |
+| A2 | Sử dụng cốt truyện làm ý tưởng và remake theo C1 sẽ không dẫn đến các khiếu nại bản quyền. | Được hỗ trợ một phần: ý tưởng không thuộc phạm vi bảo hộ bản quyền (SRC-8); ghi nguồn không đảm bảo miễn trừ (SRC-5, SRC-8). Discover: xác định mức độ bám sát kịch bản an toàn. Production: ghi nhận các claim thực tế nếu có. | Open |
+| A3 | Một video có thể được sản xuất trọn vẹn trong quỹ thời gian hàng tuần của owner (C3). | De-risk: sản xuất 1 pilot video, ghi nhận chính xác số giờ và chi phí. | Open |
+| A4 | Công cụ dịch máy giữ được đầy đủ ý nghĩa và sắc thái của câu chuyện tiếng Trung để remake hiệu quả, vì owner không biết tiếng Trung. | Discover: so sánh đối chiếu các công cụ dịch trên các truyện mẫu. De-risk: thẩm định nội dung truyện của pilot video. | Open |
+| A5 | Channel mới có thể đạt được ngưỡng điều kiện bật kiếm tiền (từ 2027-02-01: 1.000 sub và 8.000 watch hours trong 365 ngày, hoặc 20M Shorts views trong 90 ngày) trong quỹ thời gian của owner và định dạng video đã chọn. | Nắm rõ các ngưỡng (SRC-3, SRC-4). De-risk: số liệu thực tế của pilot. Production: tốc độ tăng trưởng thực của channel. | Open |
 
 ## 6. Acceptance
 
 ### 6.1 Acceptance criteria
-The project is done when AC1, AC3 and AC4 are met (Fact, SRC-1: "Monetized + repeatable").
+Dự án được nghiệm thu hoàn thành khi đạt đồng thời AC1, AC3 và AC4 (Fact, SRC-1: "Bật kiếm tiền + quy trình lặp lại").
 
-| ID | Criterion | Metric | Target | How measured |
+| ID | Tiêu chí (Criterion) | Chỉ số đo lường (Metric) | Chỉ tiêu (Target) | Phương pháp đo |
 | :--- | :--- | :--- | :--- | :--- |
-| AC1 | The channel is monetized. | Partner Program status | Accepted with ad revenue (1,000 sub + 8,000 watch hours or 20M Shorts views; confirmed Q-011). By when: `TODO` — the owner (Q-008) | YouTube Studio |
-| AC2 | *Withdrawn in v0.2:* an income target. Income is tracked during ongoing operation instead (§2.2). | — | — | — |
-| AC3 | Videos can be produced end to end with a written, repeatable workflow, within the limits. | Hours and cost per video; the workflow and checklist exist (DL2) | Within C2 and C3 | The production log of the pilot video and later videos |
-| AC4 | The channel's main choices are made on evidence. | G1–G4 settled by accepted decision records | 4 of 4 | Decision log in the [index](../../../README.md#4-decision-log) |
+| AC1 | Channel được bật kiếm tiền. | Trạng thái Partner Program | Được duyệt nhóm chia sẻ doanh thu quảng cáo (1.000 sub + 8.000 watch hours hoặc 20M Shorts views; xác nhận Q-011). Deadline: `TODO` — owner (Q-008) | YouTube Studio |
+| AC2 | *Rút lại từ v0.2:* Chỉ tiêu doanh thu. Doanh thu được theo dõi trong giai đoạn ongoing operation (§2.2). | — | — | — |
+| AC3 | Video có thể sản xuất trọn vẹn end-to-end với quy trình lặp lại bằng văn bản, nằm trong các hạn mức. | Số giờ và chi phí mỗi video; workflow và checklist hoàn chỉnh (DL2) | Nằm trong hạn mức C2 và C3 | Nhật ký sản xuất của pilot video và các video sau |
+| AC4 | Các lựa chọn cốt lõi của channel được quyết định dựa trên dữ liệu thực tế. | G1–G4 được chốt bằng Decision Records được phê duyệt | Đạt 4/4 mục | Nhật ký quyết định tại [Docs/README.md#4-decision-log](../../../README.md#4-decision-log) |
 
-**Trace.** P1, P3 → O1 → DL1 → AC1. P1 → O2 → DL2 → AC3. P2 → O3 → DL3 → AC4.
+**Truy vết (Trace):** P1, P3 → O1 → DL1 → AC1. P1 → O2 → DL2 → AC3. P2 → O3 → DL3 → AC4.
 
 ## 7. Approval
-Approval of the scope and constraints, to proceed to Discover. It is not a choice of genre, language, format or tool. The owner approves (C7).
+Phê duyệt scope và constraints để tiến vào giai đoạn Discover. Đây chưa phải quyết định chốt thể loại, ngôn ngữ, định dạng hay công cụ. The owner phê duyệt (C7).
 
-| Name | Role | Decision | Date |
+| Tên | Vai trò | Quyết định | Ngày |
 | :--- | :--- | :--- | :--- |
-| The owner (GitHub `anhembedded`) | Owner | Approved | 2026-11-02 |
+| The owner (GitHub `anhembedded`) | Chủ sở hữu dự án | Approved (Đã duyệt) | 2026-11-02 |
 
-**Next:** after the owner's approval, Discover (Gate 2) researches G1–G7, C5, A1, A2, A4 and A5. It is planned as the next task of [EPIC-001](../../../../Tasks/epics/EPIC-001_project-start/README.md).
+**Next:** Sau khi owner phê duyệt, giai đoạn Discover (Gate 2) sẽ nghiên cứu G1–G7, C5, A1, A2, A4 và A5. Kế hoạch được theo dõi trong [EPIC-001](../../../../Tasks/epics/EPIC-001_project-start/README.md).

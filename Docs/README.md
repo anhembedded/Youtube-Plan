@@ -1,92 +1,92 @@
-# YouTube Plan — project index
+# YouTube Plan — Project Index (Chỉ mục dự án)
 
 ## 1. Status
-| Item | Content |
+| Mục | Nội dung |
 | :--- | :--- |
-| Where we are | Gate 1 passed (Clarify v1.1 approved); Gate 2, Discover, in progress |
-| Blocking | None |
-| Done | The working process accepted ([PRO-001](../Tasks/proposal/PRO-001.md), 2026-10-29); transition to solo project (2026-11-02); Gate 1 charter approved by the owner (2026-11-02); Q-011 confirmed |
-| Biggest risk | R-1, monetization refused ([Approach §7](Project-Management/Initiation-phase/Approach.md#7-risk-register)) |
-| Next | Discover (Gate 2) — research G1–G7, C5, A1, A2, A4, A5 ([EPIC-001B](../Tasks/epics/EPIC-001_project-start/README.md)) |
+| Where we are | Gate 1 đã pass (Clarify v1.3 approved); Gate 2 (Discover) đang thực hiện |
+| Blocking | Không có |
+| Done | Quy trình làm việc được chấp thuận ([PRO-001](../Tasks/proposal/PRO-001.md), 2026-10-29); Chuyển đổi sang solo owner project (2026-11-02); Gate 1 Charter được owner phê duyệt (2026-11-02); Xác nhận tiêu chí Q-011 |
+| Biggest risk | R-1: Bị từ chối bật kiếm tiền do vi phạm Reused Content / Inauthentic Content ([Approach §7](Project-Management/Initiation-phase/Approach.md#7-risk-register)) |
+| Next | Nghiên cứu Discover (Gate 2) — giải quyết G1–G7, C5, A1, A2, A4, A5 ([EPIC-001B](../Tasks/epics/EPIC-001_project-start/README.md)) |
 
 ## 2. Document map
-| Document | Phase | Status |
+| Tài liệu | Giai đoạn | Trạng thái |
 | :--- | :--- | :--- |
-| [Clarify](Project-Management/Initiation-phase/Clarify/Clarify.md) | 1 Clarify | 1.1 Approved |
-| [Approach](Project-Management/Initiation-phase/Approach.md) | 1 Clarify | 0.4 Baseline |
+| [Clarify](Project-Management/Initiation-phase/Clarify/Clarify.md) | 1 Clarify | 1.3 Approved |
+| [Approach](Project-Management/Initiation-phase/Approach.md) | 1 Clarify | 0.5 Baseline |
 | [Stakeholders](Project-Management/Stakeholders.md) | 1 Clarify | Draft |
 | [Vocabulary](VOCABULARY/README.md) | All | Draft |
-| [Discover](Project-Management/Initiation-phase/Discover/Discover.md) | 2 Discover | 0.4 Draft |
-| De-risk | 3 De-risk | Not started |
-| Plan | 4 Plan | Not started |
-| [Project-Process](Project-Process/Thinking%20New%20project.md) | The method | Reference |
+| [Discover](Project-Management/Initiation-phase/Discover/Discover.md) | 2 Discover | 0.6 Draft |
+| De-risk | 3 De-risk | Chưa bắt đầu |
+| Plan | 4 Plan | Chưa bắt đầu |
+| [Project-Process](Project-Process/Thinking%20New%20project.md) | The method | Tài liệu tham chiếu |
 | [Board](../Tasks/README.md) | The work | Live |
 
 ## 3. Approvals
-| Date | What | Who | Evidence |
+| Ngày | Nội dung phê duyệt | Người duyệt | Bằng chứng (Evidence) |
 | :--- | :--- | :--- | :--- |
-| 2026-10-29 | The working process, [PRO-001](../Tasks/proposal/PRO-001.md) | The owner | *"OK, go ahead with your recommendations"* (chat, 2026-10-29) |
-| 2026-11-02 | Transition to solo project (partner removed, C7 amended) | The owner | *"duyệt"* (chat, 2026-11-02) |
-| 2026-11-02 | Gate 1 charter approval ([Clarify §7](Project-Management/Initiation-phase/Clarify/Clarify.md#7-approval)) | The owner | *"Duyệt"* (chat, 2026-11-02) |
+| 2026-10-29 | Quy trình làm việc dự án, [PRO-001](../Tasks/proposal/PRO-001.md) | The owner | *"OK, go ahead with your recommendations"* (chat, 2026-10-29) |
+| 2026-11-02 | Chuyển đổi sang solo owner project (loại bỏ partner, sửa C7) | The owner | *"duyệt"* (chat, 2026-11-02) |
+| 2026-11-02 | Phê duyệt Gate 1 Charter ([Clarify §7](Project-Management/Initiation-phase/Clarify/Clarify.md#7-approval)) | The owner | *"Duyệt"* (chat, 2026-11-02) |
 
-Approvals from Gate 1 on need the owner (Clarify C7).
+Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nhất của owner (Clarify C7).
 
 ## 4. Decision log
-| ID | Decision | Scope | Status | Date |
+| ID | Quyết định (Decision) | Phạm vi | Trạng thái | Ngày |
 | :--- | :--- | :--- | :--- | :--- |
-| D-001 | Solo project: partner removed, single owner approves all gates and decisions | Governance, C7 | Accepted | 2026-11-02 |
+| D-001 | Solo project: loại bỏ partner, một owner duy nhất phê duyệt toàn bộ gate và quyết định | Governance, C7 | Accepted | 2026-11-02 |
 
 ## 5. Open-question register
-Answers are the owner's, given in chat on 2026-10-29 and 2026-11-02.
+Câu trả lời được lấy trực tiếp từ owner trong chat ngày 2026-10-29 và 2026-11-02.
 
-| ID | Question | Gate | Who answers | Constraint | Status |
+| ID | Câu hỏi (Question) | Gate | Người trả lời | Ràng buộc | Trạng thái |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| Q-001 | Does anyone else take part in the project (editor, translator, partner)? | 1 | The owner | C7 | ✅ Closed: Solo project (partner removed 2026-11-02, SRC-10) |
-| Q-002 | What is the budget per month for tools, in USD? | 4 | The owner | C2 | Open: *"Not decided yet"*; to be set at the latest at the Plan gate |
-| Q-003 | How many hours per week can the owner give? | 4 | The owner | C3 | Open: *"Not decision"*; to be set at the latest at the Plan gate; the pilot measures real hours |
-| Q-004 | What counts as success, and when does the project end and ongoing operation begin? | 1 | The owner | AC1, AC2, AC3 | ✅ Closed: *"Monetized + repeatable"* (Clarify §6.1) |
-| Q-005 | In which country is the owner based (payout eligibility and tax)? | 4 | The owner | C5 | Open, not yet asked; needed before the Plan gate |
-| Q-006 | Can the owner read Chinese, or is translation needed? | 1 | The owner | A4 | ✅ Closed: *"No, translation needed"* |
-| Q-007 | Is there an existing channel, or does the project start from zero? | 1 | The owner | DL1, A5 | ✅ Closed: *"Start from zero"* |
-| Q-008 | Is there a deadline for the project? | 4 | The owner | C4 | Open: *"Not decided yet"*; to be set at the latest at the Plan gate |
-| Q-009 | Are there limits the owner sets (e.g. no face on camera, how AI use is disclosed)? | 3 | The owner | C1, C5 | Open, not yet asked; needed before the pilot video |
-| Q-010 | How does the partner record an approval? | 1 | The owner | C7 | ⏹️ Closed (Obsolete): Partner removed on 2026-11-02; single owner approves |
-| Q-011 | Does "monetized" (AC1) mean the ad-revenue tier (1,000 subscribers; from 2027-02-01, 8,000 watch hours or 20 million Shorts views for new applicants), or does the lower fan-funding tier (500 subscribers, no ad revenue) count? | 1 | The owner | C5, AC1 | ✅ Closed: Ad-revenue tier (1,000 sub + 8,000 watch hours / 20M Shorts views; confirmed 2026-11-02) |
+| Q-001 | Có ai khác tham gia vào dự án không (editor, translator, partner)? | 1 | The owner | C7 | ✅ Closed: Solo project (đã loại bỏ partner ngày 2026-11-02, SRC-10) |
+| Q-002 | Ngân sách hàng tháng cho công cụ là bao nhiêu (USD)? | 4 | The owner | C2 | Open: *"Chưa quyết định"*; chốt muộn nhất tại Plan gate |
+| Q-003 | Quỹ thời gian hàng tuần của owner là bao nhiêu giờ? | 4 | The owner | C3 | Open: *"Chưa quyết định"*; chốt muộn nhất tại Plan gate; pilot video sẽ đo số giờ thật |
+| Q-004 | Thế nào được tính là thành công, khi nào dự án kết thúc và chuyển sang ongoing operation? | 1 | The owner | AC1, AC2, AC3 | ✅ Closed: *"Bật kiếm tiền + quy trình lặp lại"* (Clarify §6.1) |
+| Q-005 | Owner cư trú tại quốc gia nào (liên quan đến tính hợp lệ nhận tiền và thuế AdSense)? | 4 | The owner | C5 | Open, chưa hỏi; cần trước Plan gate |
+| Q-006 | Owner có đọc được tiếng Trung không, hay cần công cụ dịch thuật? | 1 | The owner | A4 | ✅ Closed: *"Không, cần dịch thuật"* |
+| Q-007 | Đã có sẵn channel hay bắt đầu từ số 0? | 1 | The owner | DL1, A5 | ✅ Closed: *"Bắt đầu từ số 0"* |
+| Q-008 | Dự án có deadline hoàn thành không? | 4 | The owner | C4 | Open: *"Chưa quyết định"*; chốt muộn nhất tại Plan gate |
+| Q-009 | Owner có đặt ra giới hạn nào không (không lộ mặt, quy định khai báo AI)? | 3 | The owner | C1, C5 | Open, chưa hỏi; cần trước pilot video |
+| Q-010 | Partner ghi nhận phê duyệt bằng cách nào? | 1 | The owner | C7 | ⏹️ Closed (Không còn hiệu lực): Đã chuyển sang solo owner |
+| Q-011 | "Monetized" (AC1) là nhóm chia sẻ doanh thu quảng cáo (1.000 sub + 8.000 watch hours / 20M Shorts views từ 2027) hay nhóm Fan Funding (500 sub, không có tiền ads)? | 1 | The owner | C5, AC1 | ✅ Closed: Nhóm chia sẻ doanh thu quảng cáo (ad-revenue tier, xác nhận 2026-11-02) |
 
-Tagged items from Clarify, picked up in their phase: G1–G7, C5, A1, A2, A4, A5 (Discover, some then De-risk); A3 (De-risk).
+Các mục từ Clarify chuyển tiếp sang từng giai đoạn: G1–G7, C5, A1, A2, A4, A5 (Discover, một số chuyển De-risk); A3 (De-risk).
 
 ## 6. Assumption log
-Every assumption of the project, wherever it was raised. The detail lives in its home document; this log holds one line each. Status: Open (not yet checked), Holds (confirmed, with evidence), False (disproved; the plan changes).
+Nhật ký toàn bộ giả định của dự án. Chi tiết nằm trong tài liệu gốc; bảng này lưu trữ tóm tắt và trạng thái kiểm chứng. Trạng thái: Open (chưa kiểm chứng), Holds (đã kiểm chứng, có bằng chứng), False (bác bỏ; kế hoạch phải thay đổi).
 
-| ID | Assumption (short) | Home | How it is checked | Status |
+| ID | Giả định tóm tắt (Assumption) | Tài liệu gốc | Cách thức kiểm chứng | Trạng thái |
 | :--- | :--- | :--- | :--- | :--- |
-| A1 | Remade stories are not judged as readings of others' material or template content, and can be monetized | [Clarify §5.2](Project-Management/Initiation-phase/Clarify/Clarify.md#52-assumptions) | Policy known (SRC-5); Discover (cases), then a real review | Open |
-| A2 | Remaking a story as an idea only does not bring copyright claims | [Clarify §5.2](Project-Management/Initiation-phase/Clarify/Clarify.md#52-assumptions) | Partly supported (SRC-8); Discover, then claims received | Open |
-| A3 | One video fits the owner's weekly time | [Clarify §5.2](Project-Management/Initiation-phase/Clarify/Clarify.md#52-assumptions) | De-risk: pilot video hours | Open |
-| A4 | Machine translation keeps a Chinese story's meaning | [Clarify §5.2](Project-Management/Initiation-phase/Clarify/Clarify.md#52-assumptions) | Discover (tool comparison), De-risk (pilot story) | Open |
-| A5 | A new channel can reach the new-applicant ad-revenue threshold (from 2027-02-01) | [Clarify §5.2](Project-Management/Initiation-phase/Clarify/Clarify.md#52-assumptions) | Thresholds known (SRC-3, SRC-4); De-risk and production numbers | Open |
+| A1 | Video câu chuyện remake với original script và AI voice không bị đánh giá là đọc lại tài liệu hay nội dung template, và có thể bật kiếm tiền | [Clarify §5.2](Project-Management/Initiation-phase/Clarify/Clarify.md#52-assumptions) | Nắm rõ chính sách (SRC-5); Discover (khảo sát thực tế), sau đó thẩm định trên channel thật | Open |
+| A2 | Remake câu chuyện bằng cách chỉ lấy ý tưởng (C1) sẽ không dẫn đến khiếu nại bản quyền | [Clarify §5.2](Project-Management/Initiation-phase/Clarify/Clarify.md#52-assumptions) | Được hỗ trợ một phần (SRC-8); Discover xác định ranh giới, sau đó theo dõi claim thực tế | Open |
+| A3 | Một video có thể sản xuất trọn vẹn trong quỹ thời gian hàng tuần của owner | [Clarify §5.2](Project-Management/Initiation-phase/Clarify/Clarify.md#52-assumptions) | De-risk: đo đạc số giờ sản xuất pilot video | Open |
+| A4 | Công cụ dịch máy giữ được đầy đủ ý nghĩa của câu chuyện tiếng Trung | [Clarify §5.2](Project-Management/Initiation-phase/Clarify/Clarify.md#52-assumptions) | Discover (so sánh công cụ dịch), De-risk (kiểm duyệt cốt truyện pilot) | Open |
+| A5 | Channel mới có thể đạt ngưỡng điều kiện bật kiếm tiền (từ 2027-02-01) | [Clarify §5.2](Project-Management/Initiation-phase/Clarify/Clarify.md#52-assumptions) | Nắm rõ các ngưỡng (SRC-3, SRC-4); số liệu đo đạc thực tế từ pilot và tăng trưởng kênh | Open |
 
 ## 7. Source register
-Every source a fact comes from. A document cites the ID (e.g. "Fact, SRC-1") instead of repeating the source. A source that can change, such as a policy page, records the date it was checked; when it is checked again, the date is updated and the facts that cite it are reviewed.
+Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. Tài liệu trích dẫn mã ID (ví dụ "Fact, SRC-1"). Nguồn có thể thay đổi (như trang chính sách) sẽ ghi ngày kiểm tra; khi kiểm tra lại, ngày được cập nhật và các Fact liên quan được rà soát lại.
 
-| ID | Source | Kind | Date |
+| ID | Nguồn dữ liệu (Source) | Loại nguồn | Ngày kiểm tra |
 | :--- | :--- | :--- | :--- |
-| SRC-1 | The owner's answers in chat: the project idea, remake not copy, the partner and approvals, budget, time, deadline, end of the project, translation, new channel | The owner | 2026-10-29 |
-| SRC-2 | The owner in chat: *"Owner chưa biết nên tối ưu thuật toán youtube như nào, hoặc công thức thành công như nào"* — the owner does not yet know how to work with the YouTube algorithm or what makes a channel succeed | The owner | 2026-10-30 |
-| SRC-3 | YouTube Help, "YouTube Partner Program overview & eligibility" — https://support.google.com/youtube/answer/72851 | YouTube policy | Checked 2026-10-30 |
-| SRC-4 | YouTube Official Blog, "YouTube Partner Program updates for 2027" (posted 2026-08-10) — https://blog.youtube/news-and-events/youtube-partner-program-updates-2027-new-opportunities-earn/ | YouTube announcement | Checked 2026-10-30 |
-| SRC-5 | YouTube Help, "YouTube channel monetization policies" (reused and inauthentic content) — https://support.google.com/youtube/answer/1311392 | YouTube policy | Checked 2026-10-30 |
-| SRC-6 | YouTube Help, "Disclosing use of altered or synthetic content" — https://support.google.com/youtube/answer/14328491 | YouTube policy | Checked 2026-10-30 |
-| SRC-7 | How YouTube Works, "Recommendations" — https://www.youtube.com/howyoutubeworks/product-features/recommendations/ | YouTube guidance | Checked 2026-10-30 |
-| SRC-8 | YouTube Help, "What is copyright?" — https://support.google.com/youtube/answer/2797466 | YouTube policy | Checked 2026-10-30 |
-| SRC-9 | YouTube Help, "Overview of the expanded YouTube Partner Program" — https://support.google.com/youtube/answer/13429240 | YouTube policy | Checked 2026-10-30 |
-| SRC-10 | The owner in chat: transition to 1-person project, partner removed | The owner | 2026-11-02 |
-| SRC-11 | Primary YouTube channel survey data (Tra Án, Giải Mã Kỳ Án, M档案, Rotten Mango) | YouTube live data | Checked 2026-11-02 |
-| SRC-12 | YouTube RPM comparative benchmark data (Vietnam vs United States) | Industry creator analytics | Checked 2026-11-02 |
-| SRC-13 | True crime and Asian storytelling audience demographics data (US/UK vs Pan-Asia split) | Audience analytics | Checked 2026-11-02 |
-| SRC-14 | Creator community case studies (`r/NewTubers`, `r/PartneredYoutube`) on faceless channel timelines and cold-start mechanics | Creator community data | Checked 2026-11-02 |
-| SRC-15 | Creator post-mortems and demonetization wave case studies (`r/PartneredYoutube`, `r/NewTubers`: Reused content, inauthentic content, and template burnout traps) | Creator community data | Checked 2026-11-02 |
-| SRC-16 | Google AdSense Terms of Service (§5: Termination, cancellation, and suspension; invalid activity withholding and advertiser refunds) | Google policy | Checked 2026-11-02 |
-| SRC-17 | YouTube Help, "Channel terminations & payment withholding policy in YPP" | YouTube policy | Checked 2026-11-02 |
-| SRC-18 | MMO market survey data: Pre-monetized channel pricing, aged AdSense market rates, proxy/identity costs, and re-up channel survival rates | Market & creator data | Checked 2026-11-02 |
-| SRC-19 | Google Transparency Report, "YouTube Community Guidelines Enforcement: Channel Removals & Automated Detection" | Google transparency data | Checked 2026-11-02 |
+| SRC-1 | Câu trả lời của owner trong chat: ý tưởng dự án, remake không copy, phê duyệt, ngân sách, thời gian, deadline, kết thúc dự án, dịch thuật, channel mới | The owner | 2026-10-29 |
+| SRC-2 | Owner trong chat: *"Owner chưa biết nên tối ưu thuật toán youtube như nào, hoặc công thức thành công như nào"* | The owner | 2026-10-30 |
+| SRC-3 | YouTube Help, "YouTube Partner Program overview & eligibility" — https://support.google.com/youtube/answer/72851 | YouTube policy | Kiểm tra 2026-10-30 |
+| SRC-4 | YouTube Official Blog, "YouTube Partner Program updates for 2027" (đăng ngày 2026-08-10) — https://blog.youtube/news-and-events/youtube-partner-program-updates-2027-new-opportunities-earn/ | YouTube announcement | Kiểm tra 2026-10-30 |
+| SRC-5 | YouTube Help, "YouTube channel monetization policies" (reused and inauthentic content) — https://support.google.com/youtube/answer/1311392 | YouTube policy | Kiểm tra 2026-10-30 |
+| SRC-6 | YouTube Help, "Disclosing use of altered or synthetic content" — https://support.google.com/youtube/answer/14328491 | YouTube policy | Kiểm tra 2026-10-30 |
+| SRC-7 | How YouTube Works, "Recommendations" — https://www.youtube.com/howyoutubeworks/product-features/recommendations/ | YouTube guidance | Kiểm tra 2026-10-30 |
+| SRC-8 | YouTube Help, "What is copyright?" — https://support.google.com/youtube/answer/2797466 | YouTube policy | Kiểm tra 2026-10-30 |
+| SRC-9 | YouTube Help, "Overview of the expanded YouTube Partner Program" — https://support.google.com/youtube/answer/13429240 | YouTube policy | Kiểm tra 2026-10-30 |
+| SRC-10 | Owner trong chat: chuyển sang solo project, loại bỏ partner | The owner | 2026-11-02 |
+| SRC-11 | Dữ liệu đo đạc các channel YouTube thực tế (Tra Án, Giải Mã Kỳ Án, M档案, Rotten Mango) | YouTube live data | Kiểm tra 2026-11-02 |
+| SRC-12 | Dữ liệu so sánh đối chiếu RPM YouTube (Việt Nam vs Hoa Kỳ) | Industry creator analytics | Kiểm tra 2026-11-02 |
+| SRC-13 | Dữ liệu phân bổ nhân khẩu học khán giả Asian True Crime & Storytelling (US/UK vs Pan-Asia) | Audience analytics | Kiểm tra 2026-11-02 |
+| SRC-14 | Case studies từ cộng đồng creator (`r/NewTubers`, `r/PartneredYoutube`) về timeline và cơ chế Cold Start | Creator community data | Kiểm tra 2026-11-02 |
+| SRC-15 | Báo cáo hậu kỳ (post-mortems) từ cộng đồng creator về các đợt quét Reused Content, Inauthentic Content | Creator community data | Kiểm tra 2026-11-02 |
+| SRC-16 | Google AdSense Terms of Service (§5: Termination, cancellation, and suspension; invalid activity withholding and advertiser refunds) | Google policy | Kiểm tra 2026-11-02 |
+| SRC-17 | YouTube Help, "Channel terminations & payment withholding policy in YPP" | YouTube policy | Kiểm tra 2026-11-02 |
+| SRC-18 | Dữ liệu thị trường MMO: Giá mua kênh BKT, giá tài khoản AdSense ngoại, chi phí proxy/danh tính và tỷ lệ sống sót của kênh re-up | Market & creator data | Kiểm tra 2026-11-02 |
+| SRC-19 | Google Transparency Report, "YouTube Community Guidelines Enforcement: Channel Removals & Automated Detection" | Google transparency data | Kiểm tra 2026-11-02 |

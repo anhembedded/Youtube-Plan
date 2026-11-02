@@ -1,260 +1,260 @@
-# Discover — market, competitors and tools research
+# Discover — Nghiên cứu thị trường, đối thủ và công cụ
 
-| Field | Value |
+| Trường | Giá trị |
 | :--- | :--- |
-| Version | 0.5 (Strategic alternative analysis: Remake Asset vs Churn & Burn added) |
-| Status | In progress, for owner review; no final solution is chosen here |
-| Inputs | Clarify v1.2; primary internet data collected 2026-11-02 |
-| Next step | De-risk (Gate 3) / Decision records for G1, G2, G3, G4 |
+| Version | 0.6 (Bản ngữ hóa tiếng Việt kết hợp English terminology) |
+| Status | Đang tiến hành, trình owner xem xét; chưa chốt giải pháp cuối cùng |
+| Inputs | Clarify v1.3; dữ liệu sơ cấp thu thập từ internet ngày 2026-11-02 |
+| Next step | De-risk (Gate 3) / Quyết định chốt các mục G1, G2, G3, G4 |
 
-**The questions this research answers:**
-- Which story genres (G1) and language markets (G2) provide the strongest retention and RPM to reach the 8,000 watch-hour threshold?
-- How do real competitor channels structure their videos, what are their actual viewer numbers, and what makes them successful?
-- How do new faceless channels start from zero, what is the realistic timeline to monetization, and what is their cold-start formula?
-- What causes thousands of faceless AI channels to fail or get demonetized (survivorship bias analysis)?
-- Is the alternative "Churn & Burn" re-up dubbing strategy viable for a solo creator, and does the claim of earning 200 million VND by Month 3 hold under platform data?
-- What are the source platforms for stories (G5) and how does the YouTube growth model (G7) reward them?
+**Các câu hỏi nghiên cứu giải quyết:**
+- Những story genres (G1) và thị trường ngôn ngữ (G2) nào mang lại tỷ lệ retention và RPM cao nhất để đạt mốc 8.000 qualified watch hours?
+- Các kênh đối thủ thực tế cấu trúc video như thế nào, số liệu view thực tế ra sao và yếu tố nào giúp họ thành công?
+- Kênh faceless mới bắt đầu từ số 0 như thế nào, timeline thực tế để bật kiếm tiền là bao lâu, và công thức cold start là gì?
+- Nguyên nhân nào khiến hàng ngàn kênh AI faceless thất bại hoặc bị tắt kiếm tiền (phân tích survivorship bias)?
+- Mô hình Churn & Burn re-up lồng tiếng có khả thi cho một solo creator không, và con số 200 triệu vào tháng thứ 3 có đứng vững trước dữ liệu nền tảng?
+- Đâu là các nền tảng khai thác source story (G5) và thuật toán YouTube đề xuất nội dung này như thế nào (G7)?
 
 ---
 
-## 1. Context — market comparison and audience economics
+## 1. Context — So sánh thị trường và kinh tế học khán giả
 
-### 1.1 Market comparison: Vietnam vs United States (RPM)
-A core finding of this research is the extreme revenue disparity between targeting a domestic Vietnamese audience versus a global English-speaking audience (Fact, SRC-12):
+### 1.1 So sánh thị trường: Việt Nam vs Hoa Kỳ (RPM)
+Một phát hiện cốt lõi từ dữ liệu thực tế là sự chênh lệch doanh thu cực lớn giữa thị trường nội địa Việt Nam và thị trường nói tiếng Anh toàn cầu (Fact, SRC-12):
 
-| Criterion | Vietnam (Local Market) | United States / Tier 1 (Global Market) |
+| Tiêu chí | Việt Nam (Thị trường nội địa) | Hoa Kỳ / Tier 1 (Thị trường Global) |
 | :--- | :--- | :--- |
-| **Typical RPM (per 1,000 views)** | **$0.10 to $0.50** | **$3.00 to $11.00+** |
-| **Gross revenue per 1,000,000 views** | **$100 to $500** | **$3,000 to $11,000** |
-| **Audience taste & culture** | High cultural affinity; Sino-Vietnamese vocabulary natural | Requires fast-paced hook; Western storytelling structure |
-| **Production difficulty** | Low to medium; easy for solo creator to evaluate | High; requires natural native English idioms & voice |
-| **Competitor landscape** | Many amateur audio channels; few polished AI visuals | Highly competitive; dominated by polished faceless brands |
+| **RPM điển hình (trên 1.000 view)** | **$0.10 đến $0.50** | **$3.00 đến $11.00+** |
+| **Doanh thu gộp trên 1.000.000 view** | **$100 đến $500** (~2,5M – 12,5M VNĐ) | **$3.000 đến $11.000** (~75M – 275M VNĐ) |
+| **Thị hiếu & Văn hoá khán giả** | Độ gắn kết văn hóa Á Đông cao; từ ngữ Hán-Việt tự nhiên | Đòi hỏi hook nhanh; cấu trúc kịch bản phương Tây |
+| **Độ khó sản xuất** | Thấp đến trung bình; solo creator dễ thẩm định kịch bản | Cao; đòi hỏi ngữ điệu tiếng Anh bản xứ và chuẩn ngữ pháp |
+| **Bối cảnh đối thủ** | Nhiều kênh audio nghiệp dư; ít kênh đầu tư visual AI chỉn chu | Cạnh tranh khốc liệt; nhiều kênh faceless thương hiệu lớn |
 
-*Key economic takeaway:* To earn $1,000/month from YouTube AdSense alone, a Vietnamese channel requires **2,000,000 to 10,000,000 views/month**, whereas an English-language channel requires only **100,000 to 300,000 views/month** (Fact, SRC-12).
+*Bài học kinh tế mấu chốt:* Để đạt mốc doanh thu $1.000/tháng (~25 triệu VNĐ) từ AdSense, một channel tại Việt Nam cần **2.000.000 đến 10.000.000 view/tháng**, trong khi một channel tiếng Anh chỉ cần **100.000 đến 300.000 view/tháng** (Fact, SRC-12).
 
-### 1.2 Audience demographics check & realistic blended RPM (G2)
-To avoid the assumption that 100% of an English channel's views will come from the US, demographic research on "Asian Crime / Chinese Lore" channels reveals a dual audience split (Fact, SRC-13):
-1. **Tier 1 Block (US, UK, Canada, Australia):** Represents 35%–55% of viewership. Driven by Asian diaspora seeking culturally relevant narratives and mainstream Western true-crime fans seeking untold foreign cases. This block generates high RPM ($4.00–$11.00).
-2. **Pan-Asian English Block (Philippines, Malaysia, Singapore, India):** Represents 45%–65% of viewership. Mobile-first digital natives consuming English-language Asian documentaries. This block generates lower RPM ($0.40–$1.80).
-3. **Realistic Blended RPM:** A realistic baseline for a globally targeted English storytelling channel is **$2.50 to $6.00 per 1,000 views**, rather than a naive assumption of $11.00 (Fact, SRC-13). Even at $3.00, it remains 6x to 15x higher than Vietnam.
+### 1.2 Thẩm định nhân khẩu học & RPM hỗn hợp thực tế (G2)
+Để tránh giả định lạc quan rằng 100% người xem kênh tiếng Anh đều đến từ Mỹ, dữ liệu nhân khẩu học về các kênh "Asian Crime / Chinese Lore" cho thấy sự phân bổ khán giả thực tế (Fact, SRC-13):
+1. **Khối Tier 1 (Mỹ, Anh, Canada, Úc):** Chiếm 35%–55% lượng người xem. Bao gồm kiều bào châu Á tìm kiếm các câu chuyện cội nguồn và khán giả phương Tây yêu thích true crime ở các vụ án nước ngoài chưa từng được kể. Khối này mang lại RPM cao ($4.00–$11.00).
+2. **Khối Pan-Asian English (Philippines, Malaysia, Singapore, Ấn Độ):** Chiếm 45%–65% lượng người xem. Nhóm khán giả trẻ sử dụng tiếng Anh trên thiết bị di động, tiêu thụ các phim tài liệu châu Á. Khối này mang lại RPM thấp hơn ($0.40–$1.80).
+3. **Mức RPM hỗn hợp thực tế (Blended RPM):** Mức sàn thực tế cho một kênh kể chuyện tiếng Anh hướng tới khán giả toàn cầu là **$2.50 đến $6.00 trên 1.000 view**, thay vì kỳ vọng mức $11.00 (Fact, SRC-13). Ngay cả ở mức $3.00, con số này vẫn cao gấp 6 đến 15 lần thị trường Việt Nam.
 
 ---
 
 ## 2. In-depth analysis of candidate story genres (G1)
 
-Live performance data on YouTube shows three dominant storytelling categories adapted from Chinese social media (Fact, SRC-11):
+Dữ liệu thực tế trên YouTube cho thấy 3 nhóm thể loại kể chuyện chuyển thể từ mạng xã hội Trung Quốc đạt hiệu quả cao nhất (Fact, SRC-11):
 
-### 2.1 Genre 1: True crime, real criminal dossiers & urban mysteries (Kỳ án / Bí ẩn đô thị)
-- **Mechanics of retention:** The viewer's brain is driven by psychological suspense ("Who committed the crime?" and "How did the police catch them?"). Viewers rarely drop off in the middle because the payoff is at the conclusion.
-- **Optimal video length:** 30 to 60 minutes.
-- **Retention profile:** Consistently maintains 40% to 55% retention over long durations, generating immense qualified watch hours per view (e.g. 15–25 minutes of watch time per viewer).
-- **Audio suitability:** Perfect for background/podcast listening (commuting, working, sleeping).
+### 2.1 Genre 1: Kỳ án, hồ sơ phá án & bí ẩn đô thị (True Crime / Urban Mystery)
+- **Cơ chế giữ chân người xem (Retention):** Não bộ người xem bị kích thích bởi sự hồi hộp tâm lý ("Ai là hung thủ?" và "Cảnh sát phá án bằng cách nào?"). Khán giả hầu như không bỏ dở giữa chừng vì điểm tháo nút nằm ở phần kết.
+- **Thời lượng video tối ưu:** 30 đến 60 phút.
+- **Đặc tính retention:** Duy trì ổn định từ 40% đến 55% thời lượng xem trung bình trên các video dài, tích lũy lượng qualified watch hours khổng lồ trên mỗi lượt xem (ví dụ: 15–25 phút watch time trên mỗi viewer).
+- **Phù hợp nghe thụ động:** Rất thích hợp làm dạng podcast/audio nghe nền (khi lái xe, làm việc, trước khi ngủ).
 
-### 2.2 Genre 2: Zhihu real-life drama, revenge & societal confessions (Truyện Zhihu / Vả mặt)
-- **Mechanics of retention:** Focuses on relatable human conflicts: marital betrayal, toxic in-laws, workplace exploitation, followed by calculated retribution ("vả mặt" / karma). The emotional hook is anger/empathy in the first 60 seconds, followed by catharsis at the end.
-- **Optimal video length:** 10 to 20 minutes (1,500 to 2,800 words).
-- **Engagement behavior:** Generates disproportionately high comment counts (viewers debating morality and personal experiences), which triggers YouTube's engagement algorithm.
-- **Pacing:** Fast-paced; requires dynamic visuals and subtitles to prevent drop-off.
+### 2.2 Genre 2: Truyện Zhihu đời sống, trả thù & vả mặt (Zhihu Revenge Drama)
+- **Cơ chế giữ chân người xem:** Khai thác các xung đột đời thường: mâu thuẫn hôn nhân, mẹ chồng nàng dâu, chèn ép nơi công sở, theo sau là đòn trả thù thích đáng ("vả mặt" / quả báo). Hook cảm xúc đánh vào sự phẫn nộ/đồng cảm trong 60 giây đầu tiên, giải tỏa cảm xúc ở phần kết.
+- **Thời lượng video tối ưu:** 10 đến 20 phút (1.500 đến 2.800 từ).
+- **Hành vi tương tác:** Tạo ra lượng bình luận cực cao (khán giả tranh luận đạo đức và chia sẻ trải nghiệm cá nhân), kích hoạt thuật toán đề xuất của YouTube.
+- **Nhịp độ (Pacing):** Nhanh; cần visual sinh động và phụ đề karaoke để tránh tỷ lệ drop-off.
 
-### 2.3 Genre 3: Historical mysteries, folklore & legends (Dã sử / Truyền thuyết)
-- **Mechanics of retention:** Educational curiosity and cultural fascination (e.g. unsolved imperial mysteries, Tang/Ming dynasty court intrigues, folk superstitions).
-- **Optimal video length:** 15 to 30 minutes.
-- **Copyright standing:** Extremely safe regarding copyright since historical events and ancient folklore are in the public domain. However, pacing must be energetic to prevent viewers from perceiving it as dry academic history.
+### 2.3 Genre 3: Dã sử, truyền thuyết dân gian & bí ẩn triều đại (Folklore & Imperial Lore)
+- **Cơ chế giữ chân người xem:** Kích thích sự tò mò học hỏi và yếu tố văn hóa (ví dụ: các vụ án bí ẩn chốn hoàng cung, tranh đấu quyền lực thời Đường/Minh, truyền thuyết dị biệt).
+- **Thời lượng video tối ưu:** 15 đến 30 phút.
+- **Tính an toàn bản quyền:** Rất an toàn vì các sự kiện lịch sử và truyền thuyết dân gian thuộc về tài sản công cộng (public domain). Tuy nhiên, nhịp điệu cần dồn dập để tránh bị khán giả cảm nhận như một bài giảng lịch sử khô khan.
 
 ---
 
 ## 3. How others do it — competitor teardown & cold start analysis
 
-### 3.1 Competitor survey
-Live YouTube metrics collected on 2026-11-02 (Fact, SRC-11):
+### 3.1 Competitor survey (Khảo sát đối thủ cạnh tranh)
+Dữ liệu đo đạc thực tế trên YouTube ngày 2026-11-02 (Fact, SRC-11):
 
-| Channel name | Target market | Genre / Category | Sub count | Average view range |
+| Tên Channel | Thị trường mục tiêu | Thể loại / Category | Lượng Subscribers | Khoảng View trung bình |
 | :--- | :--- | :--- | :--- | :--- |
-| **Tra Án** | Vietnam | True crime & dossiers | ~450,000 | 80,000 – 250,000 |
-| **Giải Mã Kỳ Án** | Vietnam | Chinese cold cases | ~131,000 | 50,000 – 150,000 |
-| **Nhà có hũ Đậu / Zhihu Audio** | Vietnam | Zhihu revenge drama | 1,600 – 50,000+ | 5,000 – 80,000+ |
-| **M档案 (M Archives)** | Global (Mandarin) | Legal cases & archives | ~950,000 | 100,000 – 500,000 |
-| **Rotten Mango (Stephanie Soo)** | Global (English) | Asian true crime | 4,310,000+ | 800,000 – 2,500,000 |
+| **Tra Án** | Việt Nam | Kỳ án & hồ sơ tội phạm | ~450.000 | 80.000 – 250.000 |
+| **Giải Mã Kỳ Án** | Việt Nam | Trọng án Trung Quốc | ~131.000 | 50.000 – 150.000 |
+| **Nhà có hũ Đậu / Zhihu Audio** | Việt Nam | Truyện Zhihu vả mặt | 1.600 – 50.000+ | 5.000 – 80.000+ |
+| **M档案 (M Archives)** | Global (Tiếng Quan Thoại) | Hồ sơ vụ án pháp luật | ~950.000 | 100.000 – 500.000 |
+| **Rotten Mango (Stephanie Soo)** | Global (Tiếng Anh) | Asian true crime | 4.310.000+ | 800.000 – 2.500.000 |
 
-#### Detailed observations by channel:
-1. **Tra Án (Vietnam, ~450K subs):** 30–50 minute documentary format using real case archives and localized maps. Proves that serious, procedural storytelling creates a loyal audience that consumes back catalogues.
-2. **Giải Mã Kỳ Án (`@giaimakyanx`, Vietnam, ~131K subs):** 40–60 minute deep dives. Viewers listen like a podcast; voice quality and narrative structure outweigh flashy animations.
-3. **Truyện Zhihu Audio / Nhà có hũ Đậu (Vietnam):** 12–25 minute dramatic single-story reads. Highly automatable for a solo creator; stories can be translated and rewritten rapidly using LLMs.
-4. **M档案 (Global, ~950K subs, 833M+ views):** Proves that international and diaspora audiences have a massive appetite for Chinese real-world stories when framed objectively.
-5. **Rotten Mango (Global, 4.31M subs):** The introductory hook is the single most critical factor in preventing early abandonment. *Note: As an established influencer, Rotten Mango is an outlier for production scale, but her narrative hook structure serves as a gold standard.*
+#### Đánh giá chi tiết từng channel:
+1. **Tra Án (Việt Nam, ~450K subs):** Định dạng tài liệu 30–50 phút sử dụng hồ sơ vụ án thực và bản đồ trực quan. Chứng minh thể loại điều tra nghiêm túc tạo ra tệp khán giả trung thành cày lại toàn bộ danh mục video cũ (back catalogue).
+2. **Giải Mã Kỳ Án (`@giaimakyanx`, Việt Nam, ~131K subs):** Video phân tích sâu 40–60 phút. Khán giả nghe như podcast; chất lượng giọng đọc và cấu trúc dẫn truyện quan trọng hơn hoạt họa cầu kỳ.
+3. **Truyện Zhihu Audio / Nhà có hũ Đậu (Việt Nam):** Định dạng đọc một câu chuyện kịch tính dài 12–25 phút. Rất dễ tự động hóa cho solo creator; cốt truyện có thể dịch và viết lại nhanh chóng bằng LLM.
+4. **M档案 (Global, ~950K subs, 833M+ views):** Minh chứng khán giả quốc tế và kiều bào có nhu cầu khổng lồ với các câu chuyện thực tế tại Trung Quốc khi được biên tập khách quan.
+5. **Rotten Mango (Global, 4.31M subs):** Đoạn hook mở đầu là yếu tố sống còn để ngăn người xem thoát sớm. *Lưu ý: Rotten Mango là influencer quy mô lớn, không phải hình mẫu chi phí cho solo creator, nhưng cấu trúc hook mở đầu là tiêu chuẩn vàng cần học hỏi.*
 
-### 3.2 Cold start analysis: How faceless channels launch from zero & timeline (SRC-14)
-Data from real creator retrospectives and communities (`r/NewTubers`, `r/PartneredYoutube`) reveals the reality of launching from zero:
+### 3.2 Cold start analysis: Cách kênh faceless khởi động từ số 0 & timeline (SRC-14)
+Số liệu tổng kết từ cộng đồng creator (`r/NewTubers`, `r/PartneredYoutube`) cho thấy thực tế khởi động:
 
-#### The 3-phase growth timeline:
-1. **Phase 1: The Flatline & Indexing Phase (Months 1–3, Videos 1–15):**
-   - *Reality:* The first 10–20 videos rarely get more than 20–100 views. YouTube's recommendation system is testing initial impression clusters and categorizing channel niche.
-   - *Failure point:* Over 80% of creators quit during this phase assuming the algorithm "shadowbanned" them.
-2. **Phase 2: The Breakthrough / First Hit (Months 3–6, Videos 15–30):**
-   - *Reality:* Once a consistent "topic cluster" of 15+ related videos exists, YouTube identifies audience cohorts. One or two videos typically "break out" (15,000–50,000 views), rapidly pulling the rest of the catalogue with them.
-3. **Phase 3: Monetization Milestone (Months 5–12):**
-   - *Reality:* Standard timeline to achieve 1,000 subscribers and 4,000/8,000 watch hours is **5 to 12 months** of consistent weekly uploads. Instances of monetization within 2–4 weeks are statistical outliers driven by fleeting viral trends.
+#### Timeline tăng trưởng 3 giai đoạn:
+1. **Giai đoạn 1: Flatline & Lập chỉ mục (Tháng 1–3, Video 1–15):**
+   - *Thực tế:* 10–20 video đầu tiên hiếm khi vượt quá 20–100 view. Thuật toán YouTube đang thử nghiệm phân cụm hiển thị (impression cluster) để phân loại ngách của kênh.
+   - *Điểm gãy:* Hơn 80% người sáng tạo bỏ cuộc trong giai đoạn này vì lầm tưởng kênh bị "shadowban".
+2. **Giai đoạn 2: Bứt phá / Video Hit đầu tiên (Tháng 3–6, Video 15–30):**
+   - *Thực tế:* Khi kênh đã có một cụm chủ đề nhất quán (topic cluster) gồm 15+ video liên quan, YouTube xác định được nhóm khán giả tương đồng. Một hoặc hai video thường sẽ bứt phá (15.000–50.000 view), kéo toàn bộ danh mục video cũ tăng trưởng theo.
+3. **Giai đoạn 3: Cột mốc bật kiếm tiền (Tháng 5–12):**
+   - *Thực tế:* Khung thời gian tiêu chuẩn để đạt 1.000 sub và 4.000/8.000 watch hours là **5 đến 12 tháng** đăng tải đều đặn hàng tuần. Các trường hợp bật kiếm tiền sau 2–4 tuần chỉ là ngoại lệ thống kê từ các trend lan truyền ngắn hạn.
 
-#### The cold-start action playbook (Rules for Day 1):
-- **Search-First, Browse-Second:** Initial videos cannot rely on vague browse clickbait. Titles must target searchable intent (e.g. specific names of infamous cases, clear moral dilemma keywords) to capture high-intent search traffic.
-- **Niche Clustering:** A new channel must not alternate between horror, comedy, and love stories. It must publish 10–15 consecutive videos within ONE tightly bounded sub-niche so viewers binge-watch multiple videos per session.
-- **The 30-Second Rule:** Zero intro logos, zero greetings. The video must open with the central paradox or climax within the first 15–30 seconds before rewinding to chronological backstory.
+#### Quy tắc hành động Cold Start (Playbook cho Ngày đầu tiên):
+- **Search-First, Browse-Second:** Các video đầu tiên không thể trông chờ vào clickbait trang chủ. Tiêu đề phải nhắm vào từ khóa tìm kiếm có chủ đích (tên vụ án nổi tiếng, xung đột đạo đức rõ ràng) để hút traffic tìm kiếm chủ động.
+- **Tập trung cụm ngách (Niche Clustering):** Tuyệt đối không đăng lộn xộn giữa kinh dị, hài hước và tình cảm. Phải xuất bản 10–15 video liên tục trong MỘT ngách duy nhất để khán giả xem liền mạch nhiều video trong một phiên truy cập.
+- **Quy tắc 30 giây (The 30-Second Rule):** Không logo mở đầu, không chào hỏi rườm rà. Video phải đi thẳng vào nghịch lý trung tâm hoặc cao trào trong 15–30 giây đầu tiên trước khi quay lại mạch thời gian của câu chuyện.
 
 ---
 
 ## 4. Survivorship bias & post-mortem analysis — the 5 mortal traps (TR-1 to TR-5)
 
-Looking only at successful channels creates a dangerous illusion that any uploaded storytelling video succeeds. Research into demonetized and abandoned channels on creator forums (`r/PartneredYoutube`, `r/NewTubers`) reveals five recurring failure modes (Fact, SRC-15):
+Nghiên cứu các kênh bị tắt kiếm tiền hoặc bỏ cuộc trên diễn đàn creator (`r/PartneredYoutube`, `r/NewTubers`) làm sáng tỏ 5 cái bẫy chết người (Fact, SRC-15):
 
-| ID | Mortal trap | Mechanism of failure | How YouTube-Plan avoids it |
+| ID | Bẫy chết người (Mortal trap) | Cơ chế thất bại | Cách YouTube-Plan phòng ngừa |
 | :--- | :--- | :--- | :--- |
-| **TR-1** | **Lazy aggregation (Reused content)** | Reading raw machine translations over unedited Douyin clips or stock videos triggers YouTube's C5 b filter; YPP application is rejected or channel is demonetized in audit waves. | Original re-scripting (C1); newly generated AI scene art; zero raw source footage reuse. |
-| **TR-2** | **Template overlap (Inauthentic content)** | Using identical default CapCut AI voices, generic prompt templates, or free video templates shared by thousands of creators. YouTube classifiers flag identical asset footprints as mass-produced spam (C5 c). | Custom prompt engineering with distinct narrative voice; customized voice pacing with manual punctuation; unique visual seed styling. |
-| **TR-3** | **Outlier emulation (Over-scope burnout)** | A solo creator trying to copy Tra Án or Stephanie Soo by attempting 45–60 minute videos with 100+ scene cuts. Exhaustion sets in within 3–4 weeks for zero initial views. | Strict scoping to 8–15 minutes (1,500–2,500 words) using a repeatable 5-stage workflow calibrated to the owner's weekly hours (C3). |
-| **TR-4** | **Translation theft (DMCA copyright strikes)** | Sourcing stories from existing Vietnamese fan translations on Facebook, TikTok, or Wattpad instead of translating raw Chinese originals. Domestic translators file copyright strikes, killing the channel (R-2). | Direct sourcing from Chinese platforms (Zhihu, Douyin, Bilibili) using machine translation tools (A4, G5), bypassing third-party Vietnamese translations. |
-| **TR-5** | **The flatline panic (Topic chaos)** | Panicking during the Month 1–3 flatline phase (<100 views) and changing niches every video (e.g. video 1 horror, video 2 romance, video 3 gaming). The algorithm never establishes an audience cohort. | Strict commitment to a single 15–20 video cluster in the chosen genre before evaluating browse performance. |
+| **TR-1** | **Lazy aggregation (Nội dung tái sử dụng)** | Đọc bản dịch thô đè lên clip Douyin cắt ghép hoặc video stock có sẵn; bị thuật toán quét C5 b từ chối duyệt YPP hoặc tắt kiếm tiền trong các đợt quét. | Viết lại kịch bản nguyên bản (C1); tạo visual art mới hoàn toàn; không dùng footage gốc. |
+| **TR-2** | **Template overlap (Nội dung không trung thực)** | Dùng giọng AI mặc định phổ biến của CapCut, prompt mẫu rập khuôn hoặc video template trùng lặp với hàng ngàn kênh khác; bị phân loại là spam hàng loạt (C5 c). | Thiết kế prompt riêng tạo văn phong độc đáo; tinh chỉnh nhịp ngắt giọng AI bằng dấu câu thủ công; tạo visual seed riêng biệt. |
+| **TR-3** | **Outlier emulation (Kiệt sức do over-scope)** | Solo creator cố gắng bắt chước quy mô của Tra Án hay Stephanie Soo bằng cách dựng video 45–60 phút với hàng trăm cảnh cắt; kiệt sức sau 3–4 tuần mà không có view. | Giới hạn dung lượng từ 8–15 phút (1.500–2.500 từ), sử dụng quy trình sản xuất 5 bước khớp với quỹ thời gian của owner (C3). |
+| **TR-4** | **Translation theft (Dính gậy bản quyền dịch thuật)** | Lấy lại các bản dịch tiếng Việt có sẵn trên Facebook, TikTok hay Wattpad thay vì dịch từ văn bản tiếng Trung gốc; bị người dịch tại Việt Nam đánh gậy bản quyền DMCA sập kênh (R-2). | Khai thác trực tiếp từ các nền tảng tiếng Trung (Zhihu, Douyin, Bilibili) qua công cụ dịch tự động (A4, G5), không qua bản dịch trung gian. |
+| **TR-5** | **The flatline panic (Đổi chủ đề hỗn loạn)** | Hoảng loạn trong giai đoạn 1–3 tháng đầu (<100 view) rồi liên tục đổi thể loại mỗi tuần; thuật toán không thể phân loại được tệp khán giả phù hợp. | Cam kết nhất quán một cụm 15–20 video trong thể loại đã chọn trước khi đánh giá hiệu quả đề xuất browse. |
 
 ---
 
 ## 5. Strategic alternative analysis — Original Remake Asset (Strategy 1) vs Disposable Churn & Burn (Strategy 2)
 
-An alternative proposition often discussed in online earning communities is the "Churn & Burn" model: *downloading viral Douyin/Kuaishou clips, overlaying fast AI/human dubbing, uploading continuously to harvest AdSense revenue before channel ban, and repeating across disposable accounts*. A common claim is that a channel can generate 200 million VNĐ (~$8,000 USD) by Month 3 before being terminated.
+Một đề xuất phổ biến trong giới MMO là mô hình "Churn & Burn": *tải video ngắn Douyin/Kuaishou, lồng tiếng nhanh bằng AI, đăng ồ ạt để hốt tiền AdSense trước khi kênh bị khóa, rồi đổi tài khoản khác*. Tuyên bố thường gặp là một kênh có thể kiếm 200 triệu VNĐ (~$8.000 USD) vào tháng thứ 3 trước khi bị quét.
 
-To evaluate whether this represents a viable strategic path for a solo creator, this section subjects the model to verified platform policies, financial math, and community post-mortem data.
+Dưới đây là thẩm định mô hình này bằng các quy định nền tảng và dữ liệu thực tế:
 
-### 5.1 The mechanics of the Churn & Burn re-up dubbing workflow
-The operational loop of this grey-market model relies on 4 steps (Fact, SRC-18):
-1. **Automated Scraping:** Downloading high-engagement short drama or melodrama clips from Douyin or Kuaishou using watermark-removal tools (e.g. SnapTik, SnapDouyin).
-2. **Evasion Editing:** Applying visual manipulation (mirroring/horizontal flip, 1.05x–1.1x speed warp, color grading filters, and blurring Chinese on-screen captions) to bypass automated hash-based duplicate detection.
-3. **Audio Replacement & Fast Dubbing:** Stripping the original Chinese dialogue and audio track completely, machine-translating captions to Vietnamese, and generating fast-paced text-to-speech (TTS) voiceover.
-4. **Velocity Uploading:** Publishing 3 to 10 clips daily to flood YouTube Shorts and browse recommendations, riding algorithmic surges before detection.
+### 5.1 Quy trình kỹ thuật của mô hình Churn & Burn re-up lồng tiếng
+Mô hình này vận hành qua 4 bước kỹ thuật (Fact, SRC-18):
+1. **Cào video tự động (Scraping):** Tải các video drama ngắn từ Douyin hoặc Kuaishou bằng công cụ xóa watermark (SnapTik, SnapDouyin).
+2. **Biên tập lách quét (Evasion Editing):** Lật gương video, tăng tốc độ 1.05x–1.1x, chỉnh màu và làm mờ chữ tiếng Trung trên màn hình nhằm qua mặt thuật toán nhận diện trùng lặp hash.
+3. **Thay âm thanh & lồng tiếng tốc độ:** Tách bỏ hoàn toàn âm thanh và nhạc nền gốc tiếng Trung, dịch phụ đề sang tiếng Việt và dùng công cụ TTS đọc cấp tốc.
+4. **Đăng tải hàng loạt (Velocity Uploading):** Đăng 3 đến 10 clip mỗi ngày lên Shorts và video dài để đón sóng đề xuất thuật toán trước khi bị phát hiện.
 
-### 5.2 The 200 Million VNĐ (~$8,000 USD) Month 3 claim: Traffic math & audience geography
-To determine if generating 200 million VNĐ in Month 3 is mathematically realistic, we apply empirical RPM data:
+### 5.2 Con số 200 triệu VNĐ (~$8.000 USD) tháng thứ 3: Toán học lượng view & địa lý khán giả
+Áp dụng số liệu RPM thực tế để kiểm chứng tính khả thi của con số 200 triệu VNĐ:
 
-- **Audience Geography Constraint:** Because the videos are dubbed in Vietnamese with Vietnamese titles and subtitles, the audience is strictly domestic Vietnamese viewers (90%–98% Vietnamese geography).
-- **Vietnam RPM Reality (Fact, SRC-12):** Average RPM for Vietnamese traffic is **$0.10 to $0.50** per 1,000 views for long-form content ($0.25 average), and **$0.01 to $0.03** for YouTube Shorts.
-- **Required View Volumes to Gross $8,000 USD (200 Million VNĐ):**
-  - *Long-form compilations (at $0.25 RPM):* Requires **32,000,000 views (32 million views)**.
-  - *Shorts (at $0.02 RPM):* Requires **400,000,000 views (400 million views)**.
-- **Statistical Probability:** Generating 32 million long-form views on a new channel within 90 days occurs in less than 0.05% of channels. While viral outliers exist, counting on 32M views as a baseline business plan represents an extreme survivorship bias.
+- **Ràng buộc địa lý:** Video lồng tiếng Việt và phụ đề tiếng Việt chỉ lưu hành trong tệp khán giả Việt Nam (>90%–98% traffic Việt Nam).
+- **Dữ liệu RPM thực tế tại Việt Nam (Fact, SRC-12):** RPM trung bình cho người xem Việt Nam là **$0.10 đến $0.50** trên 1.000 view cho video dài (trung bình ~$0.25), và **$0.01 đến $0.03** cho YouTube Shorts.
+- **Số view cần để đạt $8.000 USD (200 triệu VNĐ) doanh thu AdSense:**
+  - *Video dài (RPM $0.25):* Cần **32.000.000 view (32 triệu view dài)**.
+  - *Shorts (RPM $0.02):* Cần **400.000.000 view (400 triệu view Shorts)**.
+- **Xác suất dữ liệu:** Đạt được 32 triệu view dài trên một kênh mới tạo trong vòng 90 ngày nằm ở nhóm ngoại lệ cực đoan (<0.05% tổng số kênh). Việc lấy số liệu của một video viral hiếm hoi làm kế hoạch kinh doanh cơ sở là biểu hiện điển hình của survivorship bias.
 
-### 5.3 The payment cycle & AdSense withholding cliff (Why "Hốt tiền trước" fails in practice)
-The central fatal assumption of the Churn & Burn model is that estimated earnings visible in YouTube Studio can be withdrawn before platform penalties strike. In reality, Google enforces a mandatory 21-to-56-day payment lag:
+### 5.3 Chu kỳ thanh toán & Bẫy giữ tiền AdSense (Bản chất của việc "Hốt tiền trước")
+Điểm gãy cốt tử của mô hình Churn & Burn nằm ở độ trễ thanh toán bắt buộc từ 21 đến 56 ngày của Google AdSense:
 
-#### The Google AdSense Payment Cycle (Fact, SRC-16, SRC-17):
-1. **Day 1 to 30 (Month M):** Views accrue; estimated revenue accumulates in YouTube Studio. *Funds cannot be withdrawn.*
-2. **Day 7 to 12 (Month M+1):** Google audits traffic quality, deducts invalid activity, and transfers finalized revenue to the AdSense for YouTube balance. *Funds still cannot be withdrawn.*
-3. **Day 21 to 26 (Month M+1):** Google initiates the payment wire, provided the account and channel have no active holds or policy penalties.
+#### Chu kỳ tiền AdSense (Fact, SRC-16, SRC-17):
+1. **Ngày 1 đến 30 (Tháng N):** View phát sinh; doanh thu hiển thị trên YouTube Studio chỉ là **ước tính (Estimated Earnings)**. *Chưa thể rút tiền.*
+2. **Ngày 7 đến 12 (Tháng N+1):** Google rà soát lưu lượng, đối soát trừ traffic ảo và chuyển doanh thu hợp lệ thành **số dư chính thức (Finalized Balance)** trong AdSense. *Vẫn chưa thể rút tiền.*
+3. **Ngày 21 đến 26 (Tháng N+1):** Google phát lệnh chuyển khoản ngân hàng, với điều kiện tài khoản và channel không dính lệnh giữ tiền hay vi phạm chính sách.
 
-#### The Withholding and Clawback Clause (Fact, SRC-16, SRC-17):
-- Under Google AdSense Terms of Service §5 and official YouTube Partner Program policy:
-  > *"Participants of the YouTube Partner Program are no longer entitled to earn any revenue if their channel is terminated. We may also withhold unpaid earnings and refund advertisers or viewers for purchases where appropriate and possible."*
-- Payout outcomes depend strictly on the enforcement action (Fact, SRC-16; Community data, SRC-15, SRC-18):
-  - **Case 1: Channel Termination (3 DMCA strikes or severe deceptive practices):** All pending earnings—including previously finalized AdSense balances—are frozen, revoked, and refunded to advertisers. The creator receives **0 VNĐ**.
-  - **Case 2: Demonetization for Reused Content (YPP removal without termination):** Finalized earnings already transferred to AdSense between the 7th and 12th may still pay out on the 21st, but all unfinalized estimated earnings accumulated in YouTube Studio for the current month are zeroed out and forfeited.
+#### Điều khoản giữ tiền và thu hồi (Withholding & Clawback) (Fact, SRC-16, SRC-17):
+- Theo Điều khoản dịch vụ Google AdSense §5 và quy định chính thức của YouTube Partner Program:
+  > *"Người tham gia YPP không còn quyền nhận bất kỳ doanh thu nào nếu kênh bị chấm dứt. Chúng tôi cũng có quyền giữ lại các khoản thu nhập chưa thanh toán và hoàn tiền cho các nhà quảng cáo..."*
+- Thực tế thanh toán phân hóa theo hình thức xử lý vi phạm:
+  - **Trường hợp 1: Kênh bị Xóa sổ (Terminated do 3 gậy DMCA hoặc gian lận/spam nghiêm trọng):** Toàn bộ số dư chưa thanh toán—kể cả số dư đã chốt vào AdSense từ ngày 12—bị đóng băng, thu hồi và hoàn lại cho nhà quảng cáo. Creator nhận **0 VNĐ**.
+  - **Trường hợp 2: Kênh bị Tắt kiếm tiền do Reused Content (loại khỏi YPP nhưng chưa xóa kênh):** Số dư đã chốt chuyển vào AdSense từ ngày 7–12 có thể vẫn được chuyển khoản vào ngày 21–26, nhưng toàn bộ doanh thu ước tính phát sinh trong tháng hiện tại trên YouTube Studio bị xoá trắng hoàn toàn.
 
-#### Detection Window vs Traffic Velocity:
-- Re-up channels that achieve tens of millions of views face immediate algorithmic and rights-holder scrutiny:
-  1. **Automated Machine Moderation Scale (Fact, SRC-19):** According to Google's Transparency Report, over 90% of platform removals and channel terminations are executed automatically by machine learning algorithms without human intervention, heavily targeting spam, repetitive content, and deceptive practices.
-  2. **Overseas Rights Holders & MCN Crawlers (Fact, SRC-18):** Chinese media companies and short-drama platforms (ByteDance, Kuaishou, Tencent Video, ReelShort/Crazy Maple Studio, DramaBox/Dianzhong) actively deploy international digital rights agencies (e.g. AIPLEX, Collab Asia, YoYo Television) using automated scrapers and Content ID to file DMCA takedowns against unauthorized YouTube uploads.
-- **Community Empirical Survival Data (SRC-15, SRC-18):** While Google does not publish internal survival statistics specifically for re-up channels, creator post-mortems and practitioner retrospectives on Vietnamese MMO forums (mmo4me) and creator subreddits (`r/PartneredYoutube`) report that **an estimated 85% to 90% of high-velocity re-up channels are flagged, demonetized, or terminated before completing their second payment cycle**. The creator who sees a 200M VNĐ estimate in YouTube Studio on Day 15 faces extreme odds of account action before the funds ever clear into a bank account.
+#### Cửa sổ phát hiện vs Tốc độ tăng trưởng view:
+- Các kênh re-up đạt hàng chục triệu view lập tức kích hoạt 2 cơ chế kiểm soát:
+  1. **Hệ thống kiểm duyệt tự động quy mô lớn (Fact, SRC-19):** Theo Google Transparency Report, hơn 90% số lượng video và kênh vi phạm bị gỡ bỏ được phát hiện tự động bằng thuật toán AI/Machine Learning, tập trung quét spam, nội dung lặp lại và hành vi lách luật.
+  2. **Agency bảo hộ bản quyền quốc tế (Fact, SRC-18):** Các công ty sản xuất phim ngắn Trung Quốc (ByteDance, Kuaishou, Tencent Video, ReelShort, DramaBox) ủy quyền cho các agency quốc tế (AIPLEX, Collab Asia, YoYo Television) sử dụng bot rà quét tự động và Content ID để gửi gậy DMCA trên YouTube.
+- **Dữ liệu thực nghiệm từ cộng đồng MMO (SRC-15, SRC-18):** Khảo sát các bài chia sẻ hậu kỳ trên diễn đàn `mmo4me.com` và cộng đồng `r/PartneredYoutube` cho thấy **ước tính khoảng 85% đến 90% các kênh re-up Douyin bị quét, tắt kiếm tiền hoặc sập kênh trước chu kỳ thanh toán thứ hai**. Người làm thấy 200 triệu hiển thị trên Studio vào ngày 15 hầu như luôn đối mặt với rủi ro mất trắng trước khi tiền về tài khoản ngân hàng.
 
-### 5.4 Hidden infrastructure costs and solo creator identity destruction
-Operating Churn & Burn as an ongoing business requires treating channels as disposable consumables. However, this is impossible for a solo creator without black-market infrastructure:
+### 5.4 Chi phí ẩn & Nguy cơ hủy hoại danh tính AdSense của Solo Creator
+Vận hành Churn & Burn như một mô hình xoay vòng liên tục là điều bất khả thi đối với một solo creator hoạt động độc lập:
 
-- **Google's "One AdSense Account Per Individual" Rule (Fact, SRC-16):**
-  - Google legally restricts each individual (one citizen ID / CCCD / Passport, one tax number, one bank account) to exactly **one** AdSense account.
-  - If a solo creator links their personal AdSense account to a disposable re-up channel that gets terminated for copyright or deceptive practices, Google disables the AdSense account and blacklists the creator's legal identity permanently. The creator can never legally monetize any channel in their lifetime under their own name.
-- **The Grey-Market Multi-Account Farm Costs (Fact, SRC-18):**
-  - Professional MMO operations survive only by running industrial farms that bypass identity verification using purchased assets:
-    - *Pre-monetized channels (Kênh BKT):* 1,500,000 – 4,000,000 VNĐ ($60 – $160) per channel. High risk of seller recovery scams.
-    - *Purchased aged AdSense accounts (Gà pay):* 3,000,000 – 15,000,000 VNĐ ($120 – $600) per account.
-    - *Anti-detect browser & Residential Proxies (Hidemyacc/Gologin):* $30 – $100 per month.
-    - *Cash-out broker fees (rented bank accounts/identities):* 10% to 20% cut of revenue.
-  - Setting up even a modest 3-channel rotation requires an upfront capital investment of **15,000,000 to 30,000,000 VNĐ** with a high probability of total capital loss on withheld payouts.
+- **Quy tắc 1 cá nhân 1 tài khoản AdSense của Google (Fact, SRC-16):**
+  - Google chỉ cho phép mỗi cá nhân hợp pháp (1 CCCD/Hộ chiếu, 1 mã số thuế, 1 tài khoản ngân hàng) sở hữu duy nhất **một** tài khoản AdSense.
+  - Nếu solo creator dùng danh tính thật của mình liên kết vào kênh re-up bị sập vì vi phạm bản quyền hay spam, Google sẽ vô hiệu hóa AdSense và đưa danh tính cá nhân vào blacklist vĩnh viễn. Creator sẽ không bao giờ có thể tự đứng tên bật kiếm tiền cho bất kỳ kênh chân chính nào trong tương lai.
+- **Chi phí vận hành xưởng MMO công nghiệp (Fact, SRC-18):**
+  - Các đội nhóm MMO duy trì được mô hình này bắt buộc phải đầu tư hạ tầng tài nguyên ngầm:
+    - *Kênh bật kiếm tiền sẵn (BKT):* 1.500.000 – 4.000.000 VNĐ / kênh (nguy cơ bị chủ cũ hack lại tài khoản rất cao).
+    - *Tài khoản AdSense đã qua nhiều lần thanh toán (Gà pay):* 3.000.000 – 15.000.000 VNĐ / tài khoản.
+    - *Proxy dân cư sạch & Trình duyệt chống phát hiện (Hidemyacc/Gologin):* $30 – $100 / tháng để tránh bị quét chéo IP và thiết bị.
+    - *Phí dịch vụ rút tiền qua tài khoản ngân hàng thuê:* 10% đến 20% tổng doanh thu rút.
+  - Thiết lập một vòng xoay 3 kênh đòi hỏi vốn ban đầu từ **15.000.000 đến 30.000.000 VNĐ tiền mặt**, với rủi ro mất trắng rất cao nếu bị quét trước kỳ thanh toán.
 
 ### 5.5 Comparative Matrix: Strategy 1 vs Strategy 2
 
-| Dimension | Strategy 1: Original Remake Asset | Strategy 2: Disposable Churn & Burn | Verdict for Solo Creator |
+| Tiêu chí | Strategy 1: Original Remake Asset | Strategy 2: Disposable Churn & Burn | Đánh giá cho Solo Creator |
 | :--- | :--- | :--- | :--- |
-| **Policy compliance** | 100% compliant with C1 and YouTube C5 rules | Violates C5 b (Reused) & C5 c (Inauthentic); DMCA risk | Strategy 1 is legally safe |
-| **AdSense identity safety** | Zero risk; registered legally under owner's personal ID | Fatal risk; owner's personal ID blacklisted permanently | Strategy 1 preserves owner's identity |
-| **Payout realization rate** | High; legitimate earnings are paid reliably every month | Extremely low (<15%); funds withheld before Day 21 | Strategy 1 guarantees payout delivery |
-| **Upfront capital & tools** | Low; only standard AI software subscriptions (within C2) | High; requires buying BKT channels, proxies, aged accounts | Strategy 1 fits solo creator budget |
-| **Long-term asset value** | Compounding; back catalogue continues earning views | Zero; channel asset and subscriber base collapse to 0 | Strategy 1 builds enterprise equity |
+| **Tuân thủ chính sách** | Tuân thủ 100% quy tắc C1 và chính sách YouTube C5 | Vi phạm C5 b (Reused) & C5 c (Inauthentic); rủi ro DMCA | Strategy 1 an toàn pháp lý tuyệt đối |
+| **Bảo vệ danh tính AdSense** | Không rủi ro; đăng ký chính chủ bằng CCCD của owner | Rủi ro chí mạng; danh tính cá nhân bị đưa vào blacklist trọn đời | Strategy 1 bảo vệ tài sản pháp lý của owner |
+| **Tỷ lệ thực nhận tiền (Payout)** | Cao; doanh thu sạch được giải ngân đều đặn hàng tháng | Rất thấp (<15%); tiền bị hold và hoàn lại trước ngày 21 | Strategy 1 đảm bảo tiền về ngân hàng |
+| **Vốn và công cụ ban đầu** | Thấp; chỉ tốn chi phí subscription công cụ AI (trong C2) | Rất cao; phải liên tục mua kênh BKT, proxy, tài khoản lậu | Strategy 1 phù hợp ngân sách solo creator |
+| **Giá trị tài sản dài hạn** | Tích lũy; danh mục video cũ tiếp tục mang lại view và tiền | Bằng 0; kênh và tệp subscriber biến mất sau một đêm | Strategy 1 xây dựng thương hiệu bền vững |
 
-### 5.6 Data-driven recommendation for the owner
-The data decisively shows that while the "Churn & Burn" re-up model generates compelling viral screenshots on social media, it is an industrial MMO arbitrage play that relies on black-market identities, high capital burn, and high failure rates. For an independent solo creator starting from zero:
-1. It risks permanent destruction of the owner's legal Google AdSense identity.
-2. The 21-to-56-day payment lag means the platform withholds revenue at peak virality, turning apparent earnings into zero actual cash.
-3. **Strategy 1 (Original Remake Asset)** remains the only mathematically sound, legally defensible, and capital-efficient path to building a sustainable YouTube income stream.
+### 5.6 Khuyến nghị dựa trên dữ liệu cho chủ sở hữu dự án
+Dữ liệu thực tế chứng minh mô hình "Churn & Burn" re-up lồng tiếng tuy tạo ra các ảnh chụp doanh thu bắt mắt trên mạng xã hội, nhưng bản chất là trò chơi arbitrage rủi ro cao của các xưởng MMO công nghiệp chấp nhận chết kênh hàng loạt. Đối với một solo creator khởi đầu từ số 0:
+1. Mô hình này đe dọa trực tiếp đến việc sở hữu tài khoản AdSense chính chủ trọn đời.
+2. Khoảng trễ thanh toán 21–56 ngày khiến nền tảng dễ dàng đóng băng doanh thu vào đúng thời điểm bùng nổ view, khiến số tiền thực nhận trở về con số 0.
+3. **Strategy 1 (Original Remake Asset)** là con đường duy nhất vừa hợp pháp, vừa bảo toàn vốn, vừa đảm bảo dòng tiền thực tế giải ngân về tài khoản ngân hàng.
 
 ---
 
 ## 6. The faceless production chain — technical specifications
 
-Survey of working AI storytelling channels reveals an exact 5-stage production chain suitable for a solo creator:
+Khảo sát các kênh AI storytelling đang hoạt động ổn định cho thấy quy trình sản xuất 5 bước phù hợp nhất cho solo creator:
 
-### Step 1: Sourcing (G5)
-- **Platforms:** Zhihu (Salt Selection columns), Douyin (viral micro-drama scripts), Bilibili (mystery analysis), Weibo.
-- **Selection criteria:** Stories must have a clear protagonist, immediate rising conflict within the first 2 paragraphs, and an unexpected reversal or moral payoff.
+### Bước 1: Sourcing (Khai thác câu chuyện, G5)
+- **Nền tảng:** Zhihu (mục Diêm Tuyển - Salt Selection), Douyin (kịch bản vi đoản kịch viral), Bilibili (phân tích vụ án), Weibo.
+- **Tiêu chí lựa chọn:** Cốt truyện phải có nhân vật chính rõ ràng, mâu thuẫn nảy sinh ngay trong 2 đoạn đầu tiên, và có cú lật kèo (twist) hoặc bài học đạo đức thích đáng ở phần kết.
 
-### Step 2: Translation & original scripting (C1)
-- **Strict Rule:** Raw machine translation must NEVER be uploaded directly (violates C1 and YouTube's reused content policy C5 b).
-- **Re-scripting prompt architecture:** Raw story is input into an LLM (Claude / Gemini) to extract character goals, plot points, and moral resolution, then regenerated into a 1,500–2,500 word spoken-word narrative with:
-  - Strong opening hook (0:00–0:45).
-  - Explicit scene division markers (`[Scene 1: Dark bedroom]`, `[Scene 2: Police station]`).
-  - Natural spoken cadence (short sentences, rhetorical questions).
+### Bước 2: Dịch thuật & Viết kịch bản nguyên bản (Translation & Scripting, C1)
+- **Quy tắc nghiêm ngặt:** Tuyệt đối KHÔNG đăng tải bản dịch thô (vi phạm C1 và chính sách Reused Content C5 b).
+- **Cấu trúc viết lại kịch bản:** Đưa cốt truyện gốc vào LLM để bóc tách động cơ nhân vật, các điểm nút diễn biến và kết cục, sau đó viết lại thành một kịch bản văn nói 1.500–2.500 từ với:
+  - Đoạn hook mở đầu ấn tượng (0:00–0:45).
+  - Phân cảnh rõ ràng (`[Scene 1: Phòng ngủ tối]`, `[Scene 2: Đồn cảnh sát]`).
+  - Nhịp điệu văn nói tự nhiên (câu ngắn, có câu hỏi tu từ).
 
-### Step 3: Voiceover generation (AI Voice)
-- **Tools:** ElevenLabs (multilingual emotional model), Edge-TTS, or CapCut TTS.
-- **Pacing:** 140–160 words per minute. Punctuation (commas, ellipses, em-dashes) must be manually engineered into text to force natural breath pauses.
+### Bước 3: Tạo giọng đọc AI (AI Voiceover)
+- **Công cụ:** ElevenLabs (mô hình đa ngôn ngữ biểu cảm), Edge-TTS hoặc CapCut TTS.
+- **Tốc độ đọc:** 140–160 từ/phút. Cần chủ động thêm các dấu câu (dấu phẩy, dấu chấm lửng, gạch ngang) vào văn bản để ép AI tạo khoảng ngắt nghỉ thở tự nhiên.
 
-### Step 4: Visual asset generation
-- **Tooling:** Midjourney, Leonardo AI, or Stable Diffusion for consistent character seeds.
-- **Motion:** Static AI images are animated via subtle keyframing (slow zoom in/out, panning) or light image-to-video tools (Kling AI, Luma Dream Machine) at 3–5 seconds per visual cut to maintain visual pacing.
+### Bước 4: Tạo tài nguyên hình ảnh (Visual Assets)
+- **Công cụ:** Midjourney, Leonardo AI hoặc Stable Diffusion với seed cố định để đồng nhất nhân vật.
+- **Chuyển động:** Sử dụng kỹ thuật keyframe phóng to/thu nhỏ nhẹ nhàng hoặc công cụ biến ảnh thành video (Kling AI, Luma Dream Machine) với nhịp cắt 3–5 giây một khung hình để giữ nhịp thị giác.
 
-### Step 5: Assembly, audio mixing & packaging
-- **Video Editor:** CapCut PC (fast auto-captions and keyframe control) or Adobe Premiere.
-- **Audio standard:** Narration normalized to -14 LUFS; background music (BGM) strictly sidechained or lowered to **-15dB to -20dB** below the speech track to preserve speech intelligibility (Fact, SRC-11).
-- **Subtitles:** High-contrast yellow/white text with 1–2 words highlighted in real time to lock visual attention.
-- **Thumbnail:** 1280x720, high contrast, featuring an expressive character facial expression, an intriguing visual contradiction, and a maximum of 3–5 words of text.
+### Bước 5: Dựng phim, xử lý âm thanh & đóng gói (Assembly & Packaging)
+- **Phần mềm dựng:** CapCut PC (tạo phụ đề tự động và điều khiển keyframe nhanh) hoặc Adobe Premiere.
+- **Tiêu chuẩn âm thanh:** Giọng đọc chuẩn hóa ở mức -14 LUFS; nhạc nền (BGM) bắt buộc phải mix thấp hơn giọng đọc từ **-15dB đến -20dB** để bảo đảm độ rõ ràng của lời thoại (Fact, SRC-11).
+- **Phụ đề (Subtitles):** Chữ màu vàng/trắng tương phản cao, làm nổi bật 1–2 từ theo thời gian thực (hiệu ứng karaoke) để giữ sự tập trung của mắt.
+- **Thumbnail:** Độ phân giải 1280x720, độ tương phản cao, thể hiện rõ biểu cảm gương mặt nhân vật, chứa một nghịch lý thị giác thu hút và tối đa không quá 3–5 từ text.
 
 ---
 
 ## 7. Verification — growth mechanics & algorithm signals (G7)
 
-How the YouTube recommendation engine treats this format (Fact, SRC-7):
-1. **First 30 Seconds Retention:** The primary filter. If retention drops below 65% at 0:30, YouTube stops algorithmic testing on browse features.
-2. **Average Percentage Viewed (APV):** For an 8–12 minute video, an APV > 45%–50% reliably triggers sustained impressions.
-3. **Mid-roll ad eligibility:** Videos over 8 minutes qualify for mid-roll ads, increasing effective RPM by 2x to 3x compared to shorter videos.
+Cơ chế thuật toán đề xuất của YouTube đối với định dạng này (Fact, SRC-7):
+1. **Tỷ lệ giữ chân 30 giây đầu (First 30s Retention):** Bộ lọc quan trọng nhất. Nếu tỷ lệ giữ chân ở giây thứ 30 rơi xuống dưới 65%, YouTube sẽ ngừng phân phối thử nghiệm trên trang chủ.
+2. **Thời lượng xem trung bình (APV):** Đối với video dài 8–12 phút, APV đạt trên 45%–50% sẽ liên tục kích hoạt đề xuất tự nhiên.
+3. **Điều kiện chèn quảng cáo giữa video (Mid-roll ads):** Video dài trên 8 phút đủ điều kiện chèn mid-roll ads, giúp tăng RPM thực tế lên gấp 2 đến 3 lần so với video ngắn hơn.
 
 ---
 
 ## 8. Findings and the unknowns for De-risk
 
-| ID | Finding | Effect on the project | Proved by |
+| ID | Phát hiện (Finding) | Tác động tới dự án | Chứng minh bằng |
 | :--- | :--- | :--- | :--- |
-| DS-1 | True crime and Zhihu revenge drama achieve the highest watch-time retention among Chinese story niches on YouTube. | Validates G1 focus on mystery and drama. | SRC-11 real channel data |
-| DS-2 | Blended global English RPM ($2.50–$6.00) is 6x–15x higher than Vietnam ($0.10–$0.50), but requires native script phrasing. | Sharpens G2 comparison; pilot video can test feasibility. | SRC-12, SRC-13 demographic data |
-| DS-3 | Long-form videos (8–15 min) are essential for the 8,000 watch-hour threshold; Shorts serve as a conversion funnel. | Confirms G3 hybrid format strategy. | YouTube C5 thresholds & SRC-7 |
-| DS-4 | YouTube monetization requires significant transformation from source stories to prevent "reused content" penalties. | Requires strict scripting checklist (C1, A1). | To be investigated in EPIC-001B3 |
-| DS-5 | Timeline from zero to monetization requires a 15–30 video cluster over 5–12 months; month 1–3 flatlines are standard. | Calibrates schedule and prevents premature panic. | SRC-14 creator retrospective data |
-| DS-6 | Cold start requires Search-First titles and strict clustering rather than generic Browse clickbait. | Guides initial title and thumbnail strategy. | SRC-14 creator retrospective data |
-| DS-7 | 5 distinct mortal traps (TR-1 to TR-5) account for the vast majority of dead faceless storytelling channels. | Establishes explicit defensive design rules for production. | SRC-15 creator post-mortem data |
-| DS-8 | Churn & Burn re-up dubbing faces an AdSense payment withholding cliff (21–56 day lag) and high ban rates (>85%), making the 200M VND Month 3 claim mathematically unviable for a solo creator without black-market multi-account infrastructure. | Confirms Strategy 1 as the only viable model for a solo creator with legal identity safety. | SRC-12, SRC-16, SRC-17, SRC-18 |
+| DS-1 | Kỳ án và drama trả thù Zhihu đạt tỷ lệ giữ chân watch time cao nhất trong các ngách truyện Trung Quốc trên YouTube. | Khẳng định định hướng G1 tập trung vào trinh thám kỳ án và drama. | Dữ liệu kênh thực tế SRC-11 |
+| DS-2 | RPM thị trường tiếng Anh ($2.50–$6.00) cao gấp 6–15 lần Việt Nam ($0.10–$0.50), nhưng đòi hỏi kịch bản ngữ điệu bản xứ. | Làm rõ bài toán G2; pilot video sẽ đo đạc tính khả thi. | Dữ liệu nhân khẩu học SRC-12, SRC-13 |
+| DS-3 | Video dài (8–15 phút) là điều kiện bắt buộc để đạt mốc 8.000 watch hours; Shorts đóng vai trò phễu kéo khán giả. | Xác nhận chiến lược hybrid định dạng cho G3. | Ngưỡng điều kiện C5 & SRC-7 |
+| DS-4 | YouTube yêu cầu kịch bản remake phải có sự biến đổi đáng kể so với bản gốc để tránh án phạt Reused Content. | Đòi hỏi checklist viết kịch bản chặt chẽ (C1, A1). | Nghiên cứu sâu trong EPIC-001B3 |
+| DS-5 | Thời gian từ số 0 đến khi bật kiếm tiền cần một cụm 15–30 video trong 5–12 tháng; hiện tượng flatline tháng 1–3 là bình thường. | Chuẩn hóa tiến độ và ngăn ngừa tâm lý hoảng loạn sớm. | Dữ liệu hồi cứu creator SRC-14 |
+| DS-6 | Giai đoạn Cold Start cần tiêu đề Search-First và tập trung cụm ngách thay vì làm clickbait trang chủ chung chung. | Định hướng chiến lược đặt tiêu đề và làm thumbnail ban đầu. | Dữ liệu hồi cứu creator SRC-14 |
+| DS-7 | 5 cái bẫy chết người (TR-1 đến TR-5) là nguyên nhân chính khiến phần lớn các kênh AI storytelling thất bại. | Thiết lập các nguyên tắc phòng ngừa bắt buộc khi sản xuất. | Dữ liệu post-mortem creator SRC-15 |
+| DS-8 | Mô hình Churn & Burn đối mặt với bẫy giữ tiền AdSense (trễ 21–56 ngày) và tỷ lệ chết kênh cao (>85%), khiến con số 200 triệu tháng thứ 3 bất khả thi cho solo creator. | Khẳng định Strategy 1 là lựa chọn khả thi duy nhất bảo toàn danh tính AdSense. | Dữ liệu SRC-12, SRC-16, SRC-17, SRC-18 |
 
 ---
 
 ## Sources
-- **SRC-7:** How YouTube Works, "Recommendations" (Checked 2026-10-30).
-- **SRC-11:** Primary YouTube channel survey data (Tra Án, Giải Mã Kỳ Án, M档案, Rotten Mango) (Checked 2026-11-02).
-- **SRC-12:** YouTube RPM comparative benchmark data (Vietnam vs United States) (Checked 2026-11-02).
-- **SRC-13:** True crime and Asian storytelling audience demographics data (US/UK vs Pan-Asia split) (Checked 2026-11-02).
-- **SRC-14:** Creator community case studies (`r/NewTubers`, `r/PartneredYoutube`) on faceless channel timelines and cold-start mechanics (Checked 2026-11-02).
-- **SRC-15:** Creator post-mortems and demonetization wave case studies (`r/PartneredYoutube`, `r/NewTubers`: Reused content, inauthentic content, and template burnout traps) (Checked 2026-11-02).
-- **SRC-16:** Google AdSense Terms of Service (§5: Termination, cancellation, and suspension; invalid activity withholding and advertiser refunds) (Checked 2026-11-02).
-- **SRC-17:** YouTube Help, "Channel terminations & payment withholding policy in YPP" (Checked 2026-11-02).
-- **SRC-18:** MMO market survey data: Pre-monetized channel pricing, aged AdSense market rates, proxy/identity costs, and re-up channel survival rates (Checked 2026-11-02).
-- **SRC-19:** Google Transparency Report, "YouTube Community Guidelines Enforcement: Channel Removals & Automated Detection" (Checked 2026-11-02).
+- **SRC-7:** How YouTube Works, "Recommendations" (Kiểm tra 2026-10-30).
+- **SRC-11:** Dữ liệu khảo sát các kênh YouTube thực tế (Tra Án, Giải Mã Kỳ Án, M档案, Rotten Mango) (Kiểm tra 2026-11-02).
+- **SRC-12:** Dữ liệu đối chiếu RPM YouTube (Việt Nam vs Hoa Kỳ) (Kiểm tra 2026-11-02).
+- **SRC-13:** Dữ liệu phân bổ nhân khẩu học khán giả Asian True Crime & Storytelling (US/UK vs Pan-Asia) (Kiểm tra 2026-11-02).
+- **SRC-14:** Case studies từ cộng đồng creator (`r/NewTubers`, `r/PartneredYoutube`) về timeline và cơ chế Cold Start (Kiểm tra 2026-11-02).
+- **SRC-15:** Báo cáo hậu kỳ (post-mortems) từ cộng đồng creator về các đợt quét Reused Content, Inauthentic Content (Kiểm tra 2026-11-02).
+- **SRC-16:** Google AdSense Terms of Service (§5: Termination, cancellation, and suspension; invalid activity withholding and advertiser refunds) (Kiểm tra 2026-11-02).
+- **SRC-17:** YouTube Help, "Channel terminations & payment withholding policy in YPP" (Kiểm tra 2026-11-02).
+- **SRC-18:** Dữ liệu thị trường MMO: Giá mua kênh BKT, giá tài khoản AdSense ngoại, chi phí proxy/danh tính và tỷ lệ sống sót của kênh re-up (Kiểm tra 2026-11-02).
+- **SRC-19:** Google Transparency Report, "YouTube Community Guidelines Enforcement: Channel Removals & Automated Detection" (Kiểm tra 2026-11-02).

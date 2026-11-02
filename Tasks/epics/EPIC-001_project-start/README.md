@@ -1,53 +1,53 @@
-# EPIC-001 — Start the project: Gates 1 to 4
+# EPIC-001 — Khởi động dự án: Gates 1 đến 4
 
-- **Status:** 🟡 Phase 2 (Discover) in progress
-- **Origin:** [PRO-001](../../proposal/PRO-001.md) §4.6, accepted by the owner on 2026-10-29
-- **North star:** the project documents in [`Docs/`](../../../Docs/README.md); this epic tracks the work that writes them and does not repeat them
-- **Phases:** Charter, Discover and De-risk folders skipped — the project's own [Clarify](../../../Docs/Project-Management/Initiation-phase/Clarify/Clarify.md), Discover and De-risk documents are those phases
+- **Status:** 🟡 Phase 2 (Discover) đang thực hiện
+- **Origin:** [PRO-001](../../proposal/PRO-001.md) §4.6, owner chấp thuận ngày 2026-10-29
+- **North star:** Toàn bộ tài liệu cấp dự án trong [`Docs/`](../../../Docs/README.md); Epic này chỉ theo dõi công việc tạo ra các tài liệu đó, không sao chép lại nội dung
+- **Phases:** Không tạo các thư mục con Charter, Discover, De-risk trong Epic — tài liệu [Clarify](../../../Docs/Project-Management/Initiation-phase/Clarify/Clarify.md), Discover và De-risk cấp dự án chính là các phase này
 - **Tracking:** [TRACKING.md](TRACKING.md)
-- **Decisions:** none yet
-- **Dependencies:** None
+- **Decisions:** Chưa có
+- **Dependencies:** Không có
 
 ---
 
-## 1. Decisions already made
-1. Gates 1–4 are tracked as this epic ([PRO-001](../../proposal/PRO-001.md) §5, decision 2).
+## 1. Decisions already made (Quyết định đã chốt)
+1. Quản lý và theo dõi Gates 1–4 dưới dạng Epic này ([PRO-001](../../proposal/PRO-001.md) §5, quyết định 2).
 
-## 2. Goals — measurable
-| Metric | Today (measured 2026-11-02) | When the epic is done |
+## 2. Goals — measurable (Mục tiêu đo lường được)
+| Chỉ số (Metric) | Hiện tại (2026-11-02) | Khi Epic hoàn thành |
 | :-- | :-: | :-: |
-| Gates passed | 1 of 4 | 4 of 4 |
-| Owner questions open for Gate 1 | 0 | 0 |
-| Grey areas G1–G7 with evidence | 3 of 7 (G1, G2, G7 drafted) | 7 of 7 |
-| Epic roadmap for Gates 5–6 | None | Written in the Plan document |
+| Số Gate đã pass | 1 / 4 | 4 / 4 |
+| Câu hỏi của owner còn mở cho Gate 1 | 0 | 0 |
+| Vùng chưa rõ G1–G7 có dữ liệu kiểm chứng | 3 / 7 (G1, G2, G7 đã phác thảo) | 7 / 7 |
+| Roadmap các Epic cho Gates 5–6 | Chưa có | Đã viết trong tài liệu Plan |
 
-On 2026-10-29, after two rounds of answers, the Gate 1 questions are answered or carried forward to the gate that needs them (Q-005, Q-009). On 2026-11-02, the project transitioned to solo owner; Q-010 closed as obsolete. On 2026-11-02, Gate 1 (Clarify) was approved by the owner; Q-011 closed with ad-revenue tier.
+Ngày 2026-10-29, qua 2 vòng trả lời của owner, các câu hỏi cho Gate 1 đã được giải quyết hoặc chuyển tiếp sang gate phù hợp (Q-005, Q-009). Ngày 2026-11-02, dự án chuyển sang solo owner; đóng Q-010. Ngày 2026-11-02, Gate 1 (Clarify) được owner phê duyệt; Q-011 chốt chọn nhóm ad-revenue.
 
-## 3. Child tasks, ordered by risk
-Only the next gate is planned in detail. B, C and D are sliced when the gate before them passes.
+## 3. Child tasks, ordered by risk (Danh sách Task con sắp xếp theo rủi ro)
+Chỉ lập kế hoạch chi tiết cho gate kế tiếp. B, C và D được chia nhỏ khi gate phía trước hoàn thành.
 
-| Id | Task | Depends on | Risk | Status |
+| Id | Task | Phụ thuộc vào | Mức độ rủi ro | Trạng thái |
 | :--- | :--- | :--- | :-: | :--- |
-| [EPIC-001A](completed/EPIC-001A_clarify.md) | Clarify — project charter approved (Gate 1) | None | 🟡 | ✅ Done (2026-11-02) |
-| [EPIC-001B1](completed/EPIC-001B1_competitors-genres.md) | Discover — Competitors & genres research (G1, G2, G5, G7) | EPIC-001A | 🟡 | ✅ Done (2026-11-02) |
-| EPIC-001B2 | Discover — AI tools benchmark & cost (G4, C2, A4) | EPIC-001B1 | 🔴 | Planned, next to slice |
-| EPIC-001B3 | Discover — YouTube policies & reused content mitigation (C5, A1, A2) | EPIC-001B2 | 🔴 | Planned |
-| EPIC-001C | De-risk — pilot video and other spikes (Gate 3) | EPIC-001B3 | 🔴 | Planned, not sliced |
-| EPIC-001D | Plan — milestones and epic roadmap (Gate 4) | EPIC-001C | 🟡 | Planned, not sliced |
+| [EPIC-001A](completed/EPIC-001A_clarify.md) | Clarify — Hiến chương dự án được phê duyệt (Gate 1) | Không | 🟡 | ✅ Done (2026-11-02) |
+| [EPIC-001B1](completed/EPIC-001B1_competitors-genres.md) | Discover — Nghiên cứu đối thủ & thể loại câu chuyện (G1, G2, G5, G7) | EPIC-001A | 🟡 | ✅ Done (2026-11-02) |
+| EPIC-001B2 | Discover — Benchmark công cụ AI & chi phí (G4, C2, A4) | EPIC-001B1 | 🔴 | Planned, chuẩn bị chia nhỏ |
+| EPIC-001B3 | Discover — Chính sách YouTube & phòng ngừa Reused Content (C5, A1, A2) | EPIC-001B2 | 🔴 | Planned |
+| EPIC-001C | De-risk — Sản xuất pilot video và các spike kỹ thuật (Gate 3) | EPIC-001B3 | 🔴 | Planned, chưa chia nhỏ |
+| EPIC-001D | Plan — Xác lập milestones và roadmap các Epic (Gate 4) | EPIC-001C | 🟡 | Planned, chưa chia nhỏ |
 
-## 4. Phase exit criteria
-| Phase | Required outcome | Evidence required to close |
+## 4. Phase exit criteria (Tiêu chí thoát giai đoạn)
+| Phase | Kết quả bắt buộc | Bằng chứng yêu cầu để đóng |
 | :--- | :--- | :--- |
-| Gate 1 Clarify | The owner approves the charter | [Approach §5](../../../Docs/Project-Management/Initiation-phase/Approach.md#5-gates-and-exit-criteria), Gate 1 row; the approvals table |
-| Gate 2 Discover | Every Discover item has a finding or is passed to De-risk | Approach §5, Gate 2 row |
-| Gate 3 De-risk | Every very-high risk has a spike verdict or an accepted response | Approach §5, Gate 3 row |
-| Gate 4 Plan | Milestones and epic roadmap written from the Gate 3 evidence | Approach §5, Gate 4 row |
+| Gate 1 Clarify | The owner phê duyệt Charter | [Approach §5](../../../Docs/Project-Management/Initiation-phase/Approach.md#5-gates-and-exit-criteria), dòng Gate 1; bảng Approvals |
+| Gate 2 Discover | Mọi Discover item đều có kết luận hoặc chuyển giao sang De-risk | Approach §5, dòng Gate 2 |
+| Gate 3 De-risk | Mọi rủi ro mức độ Very High đều có kết luận từ spike hoặc phương án xử lý được phê duyệt | Approach §5, dòng Gate 3 |
+| Gate 4 Plan | Đã thiết lập Milestones và roadmap các Epic dựa trên dữ liệu Gate 3 | Approach §5, dòng Gate 4 |
 
 ## 5. Out of scope
-Producing videos for publication, setting up the channel and the production workflow: these belong to the epics that Gate 4 plans.
+Sản xuất video xuất bản chính thức, thiết lập channel và vận hành quy trình sản xuất hàng loạt: các công việc này thuộc về các Epic do Gate 4 lập kế hoạch.
 
-## Notes (newest first)
-- **2026-11-02** — EPIC-001B1 completed: real competitor metrics and RPM comparison documented in Discover.md.
-- **2026-11-02** — Gate 1 passed: Clarify charter approved by the owner; EPIC-001A marked done.
-- **2026-11-02** — Transitioned to solo owner; partner removed, Q-010 closed as obsolete.
-- **2026-10-29** — Epic created; EPIC-001A started.
+## Notes (Ghi chú, mới nhất lên đầu)
+- **2026-11-02** — Hoàn thành EPIC-001B1: Dữ liệu thực tế về kênh đối thủ và so sánh RPM đã được ghi vào Discover.md.
+- **2026-11-02** — Gate 1 đã pass: Hiến chương Clarify được owner phê duyệt; EPIC-001A đánh dấu hoàn thành.
+- **2026-11-02** — Chuyển đổi sang solo owner; loại bỏ partner, đóng Q-010.
+- **2026-10-29** — Khởi tạo Epic; bắt đầu EPIC-001A.
