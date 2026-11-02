@@ -92,3 +92,4 @@ Your immediate task is to guide and assist the Owner in generating the **Real Ph
    - Tables in `Docs/` MUST have $\le 5$ columns.
 5. **Approvals Register:**
    - Any Tier C choice (scope, tools, gate approvals) MUST be approved by the owner and recorded in [Docs/README.md §3](Docs/README.md#3-approvals).
+
