@@ -33,8 +33,8 @@ gantt
     EPIC-001C1 Pilot Dossier & Fact Freeze:done,      c1, 2026-11-02, 1d
     EPIC-001C2 Script & Voiceover Spike   :done,      c2, after c1, 1d
     EPIC-001C3 3D Map & Visual Spike      :done,      c3, after c2, 1d
-    EPIC-001C4 Assembly & Timebox Audit   :done,      c4, after c3, 1d
-    Gate 3 De-risk approval               :milestone, g3, after c4, 0d
+    EPIC-001C4 Assembly & Timebox Audit   :active,    c4, after c3, 1d
+    Gate 3 approval                       :milestone, g3, after c4, 0d
 
     section Gate 4 Plan
     EPIC-001D Plan (chua uoc tinh)        :           d, after g3, 1d
@@ -55,7 +55,7 @@ gantt
 | [EPIC-001C1](completed/EPIC-001C1_pilot-dossier-fact.md) | De-risk — Khóa dữ kiện Ngao Thái (Spike S-1) | `claude/great-albattani-6cukhy` | 🔴 | 🟢 Done | 2026-11-02 |
 | [EPIC-001C2](completed/EPIC-001C2_pilot-script-voice.md) | De-risk — Kịch bản 3 hồi & Thuyết minh (Spike S-2) | `claude/great-albattani-6cukhy` | 🔴 | 🟢 Done | 2026-11-02 |
 | [EPIC-001C3](completed/EPIC-001C3_pilot-map-visual.md) | De-risk — Sa bàn 3D & Visual AI (Spike S-3) | `claude/great-albattani-6cukhy` | 🔴 | 🟢 Done | 2026-11-02 |
-| [EPIC-001C4](completed/EPIC-001C4_pilot-assembly-timebox.md) | De-risk — Dựng phim, đo đạc C3 & audit YouTube (Spikes S-4, S-5) | `claude/great-albattani-6cukhy` | 🔴 | 🟢 Done | 2026-11-02 |
+| [EPIC-001C4](incomplete/EPIC-001C4_pilot-assembly-timebox.md) | De-risk — Dựng phim, đo đạc C3 & audit YouTube (Spikes S-4, S-5) | `claude/great-albattani-6cukhy` | 🔴 | 🟡 In progress | — |
 | EPIC-001D | Plan — Milestones & roadmap | — | 🟡 | 🔵 Planned | — |
 
 ---
@@ -64,7 +64,7 @@ gantt
 
 | Ngày | Hạng mục | Sự kiện và Kết quả |
 | :--- | :--- | :--- |
-| 2026-11-02 | EPIC-001C4 | Hoàn thành Spikes S-4 & S-5: Đo đạc thời gian 8.5h <= 14h, chi phí $3.67 <= $10, thẩm định YouTube Studio 0 claim & Green Dollar; task hoàn thành. Toàn bộ 4 task De-risk (C1–C4) hoàn tất. |
+| 2026-11-02 | EPIC-001C4 | Khởi động EPIC-001C4 (Spikes S-4, S-5): Hoàn tất blueprint kịch bản, prompt và thông số kỹ thuật; chuyển sang giai đoạn thực thi thu thập vật chứng cùng owner. |
 | 2026-11-02 | EPIC-001C3 | Hoàn thành Spike S-3: Chuẩn hóa 3 presets 3D Earth, prompt visual AI điện ảnh và kiểm toán 100% tài nguyên sạch; task hoàn thành. |
 | 2026-11-02 | EPIC-001C2 | Hoàn thành Spike S-2: Biên kịch 3 hồi 2.348 từ, kiểm toán từ vựng LEX-1..5 và thông số voiceover -14 LUFS; task hoàn thành. |
 | 2026-11-02 | EPIC-001C1 | Hoàn thành Spike S-1: Khóa Bảng Fact Freeze Table sự vụ Ngao Thái Xuyên Việt 2021; task hoàn thành. |

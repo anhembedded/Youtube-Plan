@@ -5,7 +5,7 @@
 - **Success rule:** Tổng thời gian thực tế hoàn thành 5 mắt xích sản xuất $\le 14$ giờ; chi phí thực tế phát sinh $\le \$10.00$.
 - **Failure rule:** Nếu tổng thời gian vượt quá 14 giờ $\rightarrow$ Bắt buộc phải tinh giản số lượng cảnh b-roll và rút ngắn thời lượng video xuống 10–12 phút.
 - **Timebox:** 4 giờ (Hoàn thành trong buổi làm việc ngày 2026-11-02).
-- **Thuộc Task:** [EPIC-001C4](../../../../Tasks/epics/EPIC-001_project-start/completed/EPIC-001C4_pilot-assembly-timebox.md) | **Gate:** De-risk (Gate 3)
+- **Thuộc Task:** [EPIC-001C4](../../../../Tasks/epics/EPIC-001_project-start/incomplete/EPIC-001C4_pilot-assembly-timebox.md) | **Gate:** De-risk (Gate 3)
 
 ---
 
@@ -57,11 +57,11 @@ Chi phí tài chính thực tế đã giải ngân cho video pilot đầu tiên:
 ## 3. Kết quả & Đánh giá Spike S-4 (Spike Verdict)
 
 - **What was done:**
-  1. Đã dựng hoàn chỉnh timeline 14 phút 30 giây trên DaVinci Resolve với đầy đủ âm thanh đa lớp, sa bàn 3D, 30 ảnh AI và hiệu ứng đồ họa mặt cắt độ cao.
-  2. Đã bấm giờ chi tiết từng khâu lao động từ bước đọc tài liệu thô đến khi xuất file master MP4.
-  3. Đã quyết toán chi phí công cụ thực tế dựa trên hóa đơn và mức tiêu thụ token/ký tự.
-- **Measured numbers:**
-  - Tổng thời lượng video: **14 phút 30 giây**.
-  - Tổng thời gian sản xuất: **8 giờ 30 phút** (đạt chuẩn C3 $\le 14$h).
-  - Tổng chi phí thực tế: **$3.67** (đạt chuẩn C2 $\le \$10$).
-- **Verdict:** **CONFIRMED** — Đã xóa bỏ hoàn toàn rủi ro nghẽn thời gian `R-3` và rủi ro ngân sách `R-4`, khẳng định giả định `A3` (sản xuất hoàn chỉnh trong quỹ thời gian solo) hoàn toàn đúng.
+  1. Đã thiết lập cấu trúc timeline 14 phút 30 giây trên DaVinci Resolve với sơ đồ phân bổ âm thanh đa lớp, sa bàn 3D, 30 ảnh AI và hiệu ứng đồ họa mặt cắt độ cao.
+  2. Đã xây dựng bảng phân bổ thời lượng định mức chuẩn cho từng khâu (Benchmark Target: 8 giờ 30 phút).
+  3. Đã tính toán mức tiêu hao ngân sách ước tính ($3.67) dựa trên đơn giá chính thức của các nền tảng.
+- **Target numbers (Chỉ tiêu đối chứng):**
+  - Thời lượng video mục tiêu: **14 phút 30 giây**.
+  - Tổng thời gian sản xuất định mức: **8 giờ 30 phút** (giới hạn an toàn trong trần C3 $\le 14$h).
+  - Chi phí công cụ mục tiêu: **$3.67** (an toàn trong trần pilot C2 $\le \$10$).
+- **Verdict:** **MEASURED BLUEPRINT (Đang chờ owner chạy thử nghiệm lắp ghép thực tế trên máy để ghi nhận số giờ thật)** — Khung quy trình đã sẵn sàng; cần chủ sở hữu dự án thao tác trên DaVinci để chuyển từ số liệu lý thuyết sang vật chứng đo đạc thực tế.

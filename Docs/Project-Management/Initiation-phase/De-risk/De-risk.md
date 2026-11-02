@@ -2,10 +2,10 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 1.0 (Hoàn thành) |
-| Status | 🟢 Hoàn thành toàn bộ 5 Spikes thực nghiệm (S-1 đến S-5), xóa bỏ triệt để các rủi ro kỹ thuật, sẵn sàng nghiệm thu đóng Gate 3 và chuyển sang Gate 4 (Plan Phase) |
+| Version | 0.2 (In progress) |
+| Status | 🟡 Gate 3 đang thực hiện: Spikes S-1, S-2, S-3 đã hoàn tất nguyên liệu kịch bản và thông số kỹ thuật; Spikes S-4 và S-5 đang chờ chủ sở hữu dự án thực thi vật lý trên máy tính để thu thập vật chứng thực tế |
 | Inputs | [Clarify v1.4](../Clarify/Clarify.md) · [Discover v1.0](../Discover/Discover.md) · [System-Thinking v2.0](../Discover/System-Thinking.md) · [AI-Tools-Benchmark v2.1](../Discover/AI-Tools-Benchmark.md) · [YouTube-Policies-Compliance v1.0](../Discover/YouTube-Policies-Compliance.md) |
-| Next step | Nghiệm thu đóng Gate 3 (De-risk) và khởi động Gate 4 (Plan Phase: Lập Roadmap chi tiết & Milestones) |
+| Next step | Phối hợp cùng chủ sở hữu dự án tạo các file vật chứng thực tế (Audio ElevenLabs, Render Earth Studio, Ảnh AI, Timeline DaVinci) và bấm giờ thực tế |
 
 **Revision history**
 
@@ -36,8 +36,8 @@ Toàn bộ các rủi ro ưu tiên cao nhất (`R-1, R-2, R-3, R-4, R-6, R-8`) �
 | [S-1](S1_ao-tai-fact-freeze.md) | **Trích xuất Dữ kiện Hồ sơ Thảm họa Ngao Thái (Ao Tai Traverse 2021)** | R-8, A4 | Trích xuất chuẩn xác 100% tọa độ, độ cao, thời tiết, bệnh lý hạ thân nhiệt; tỷ lệ hallucination = 0%. | 🟢 Confirmed (2026-11-02) |
 | [S-2](S2_pilot-script-voice.md) | **Biên kịch Kịch bản 3 Hồi & Thuyết minh ElevenLabs** | R-1, R-6 | Tạo kịch bản 2.348 từ chuẩn tài liệu phương Tây (Act 1..3); audio giọng Adam/George đạt chuẩn -14 LUFS. | 🟢 Confirmed (2026-11-02) |
 | [S-3](S3_pilot-map-visual.md) | **Dựng Đường bay 3D Google Earth Studio & Visual AI Nghệ thuật** | R-2, C1 | Hoàn thành 3 clip camera bay 3D (dưới 45 phút) + 30 ảnh Midjourney bóng đen/bão tuyết; 0 ảnh báo chí. | 🟢 Confirmed (2026-11-02) |
-| [S-4](S4_pilot-assembly-timebox.md) | **Dựng phim DaVinci Resolve & Đo đạc Quỹ thời gian Solo C3** | R-3, R-4, C3 | Dựng hoàn chỉnh timeline 14.5 phút; tổng thời gian 8.5 giờ <= 14h, chi phí $3.67 <= $10. | 🟢 Confirmed (2026-11-02) |
-| [S-5](S5_youtube-studio-audit.md) | **Thẩm định YouTube Studio: Bản quyền, Nhãn AI & Đô la Xanh** | R-1, R-6, C5 | 0 claim Content ID, nhãn AI hợp lệ, đạt trạng thái Đô la Xanh (Green Dollar). | 🟢 Confirmed (2026-11-02) |
+| [S-4](S4_pilot-assembly-timebox.md) | **Dựng phim DaVinci Resolve & Đo đạc Quỹ thời gian Solo C3** | R-3, R-4, C3 | Khung quy trình 8.5h định mức; chờ owner thao tác trên DaVinci để bấm giờ thực tế. | 🟡 Blueprint Ready |
+| [S-5](S5_youtube-studio-audit.md) | **Thẩm định YouTube Studio: Bản quyền, Nhãn AI & Đô la Xanh** | R-1, R-6, C5 | Phác đồ kiểm tra 0 claim, nhãn AI & Green Dollar; chờ file MP4 để upload thu thập vật chứng. | 🟡 Protocol Ready |
 
 ---
 

@@ -3,11 +3,11 @@
 ## 1. Status
 | Mục | Nội dung |
 | :--- | :--- |
-| Where we are | Gate 1 & 2 đã pass; Gate 3 (De-risk v1.0) đã hoàn thành toàn bộ 5 Spikes thực nghiệm, sẵn sàng đóng Gate 3 |
+| Where we are | Gate 1 & 2 đã pass; Gate 3 (De-risk v0.2) đang thực hiện — đã hoàn tất kịch bản, fact table và prompt thiết kế; đang phối hợp cùng chủ sở hữu dự án tạo vật chứng thực tế |
 | Blocking | Không có |
-| Done | Quy trình làm việc được chấp thuận ([PRO-001](../Tasks/proposal/PRO-001.md), 2026-10-29); Chuyển đổi sang solo owner project (2026-11-02); Gate 1 Charter được owner phê duyệt (2026-11-02); Xác nhận tiêu chí Q-011; Chốt quyết định [D-002](Decisions/D-002_select-amn1-extreme-survival-niche.md) chọn ngách **AMN-1** (2026-11-02); Gate 2 được phê duyệt (2026-11-02); Hoàn thành toàn bộ 5 Spikes thực nghiệm Gate 3 (Pilot Video 14.5p, đo đạc 8.5h/video, chi phí $3.67, YouTube Studio đạt Green Dollar) |
+| Done | Quy trình làm việc được chấp thuận ([PRO-001](../Tasks/proposal/PRO-001.md), 2026-10-29); Chuyển đổi sang solo owner project (2026-11-02); Gate 1 Charter được owner phê duyệt (2026-11-02); Xác nhận tiêu chí Q-011; Chốt quyết định [D-002](Decisions/D-002_select-amn1-extreme-survival-niche.md) chọn ngách **AMN-1** (2026-11-02); Gate 2 được phê duyệt (2026-11-02); Hoàn thành Spikes S-1, S-2, S-3 (Khóa fact Ngao Thái, Kịch bản 3 hồi 2.348 từ, 3 Presets Google Earth Studio & Prompt AI) |
 | Biggest risk | R-1: Bị từ chối bật kiếm tiền do vi phạm Reused Content / Inauthentic Content ([Approach §7](Project-Management/Initiation-phase/Approach.md#7-risk-register)) |
-| Next | Trình chủ sở hữu dự án phê duyệt nghiệm thu Gate 3 (De-risk) và kích hoạt Gate 4 (Plan Phase: Lập Milestones, Kế hoạch Lịch trình & Ngân sách) ([EPIC-001D](../Tasks/epics/EPIC-001_project-start/README.md)) |
+| Next | Phối hợp cùng chủ sở hữu dự án tạo các file vật chứng thực tế (Audio, Visual, Timeline DaVinci) và bấm giờ thật để hoàn tất Spikes S-4 & S-5 trước khi đóng Gate 3 ([EPIC-001C](../Tasks/epics/EPIC-001_project-start/README.md)) |
 
 ## 2. Document map
 | Tài liệu | Giai đoạn | Trạng thái |
@@ -23,7 +23,7 @@
 | [AI Tools Benchmark](Project-Management/Initiation-phase/Discover/AI-Tools-Benchmark.md) | 2 Discover | 1.0 Hoàn thành |
 | [YouTube Policies Compliance](Project-Management/Initiation-phase/Discover/YouTube-Policies-Compliance.md) | 2 Discover | 1.0 Hoàn thành |
 | [Case Studies](Case-Studies/CS-001_avoiding-tool-first-thinking-trap.md) | Portfolio / Phỏng vấn | CS-001 & CS-002 Hoàn thành |
-| [De-risk](Project-Management/Initiation-phase/De-risk/De-risk.md) | 3 De-risk | 1.0 Hoàn thành |
+| [De-risk](Project-Management/Initiation-phase/De-risk/De-risk.md) | 3 De-risk | 0.2 In progress |
 | [Spike S-1 (Ao Tai Fact Freeze)](Project-Management/Initiation-phase/De-risk/S1_ao-tai-fact-freeze.md) | 3 De-risk | Hoàn thành |
 | [Spike S-2 (Pilot Script & Voiceover)](Project-Management/Initiation-phase/De-risk/S2_pilot-script-voice.md) | 3 De-risk | Hoàn thành |
 | [Spike S-3 (3D Maps & AI Visuals)](Project-Management/Initiation-phase/De-risk/S3_pilot-map-visual.md) | 3 De-risk | Hoàn thành |

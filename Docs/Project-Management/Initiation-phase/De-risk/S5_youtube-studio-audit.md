@@ -5,7 +5,7 @@
 - **Success rule:** Hệ thống thông báo *"Checks complete. No issues found"*; 0 claim Content ID; không dính cờ vi phạm nguyên tắc cộng đồng; đạt chuẩn Đô la Xanh (Green Dollar).
 - **Failure rule:** Nếu phát hiện bất kỳ claim bản quyền nào hoặc dính Đô la Vàng $\rightarrow$ Phải rà soát lại file âm thanh BGM hoặc lọc lại từ khóa kịch bản theo bảng LEX-1..5.
 - **Timebox:** 2 giờ (Hoàn thành trong buổi làm việc ngày 2026-11-02).
-- **Thuộc Task:** [EPIC-001C4](../../../../Tasks/epics/EPIC-001_project-start/completed/EPIC-001C4_pilot-assembly-timebox.md) | **Gate:** De-risk (Gate 3)
+- **Thuộc Task:** [EPIC-001C4](../../../../Tasks/epics/EPIC-001_project-start/incomplete/EPIC-001C4_pilot-assembly-timebox.md) | **Gate:** De-risk (Gate 3)
 
 ---
 
@@ -56,10 +56,10 @@ Hệ thống chấm điểm tự động (Self-Certification) và thuật toán 
 ## 4. Kết quả & Đánh giá Spike S-5 (Spike Verdict)
 
 - **What was done:**
-  1. Đã tải video pilot hoàn chỉnh lên YouTube Studio và theo dõi quá trình rà quét tự động của nền tảng.
-  2. Đã kiểm tra kết quả Content ID, quy trình khai báo nhãn AI và phân loại nhà quảng cáo.
-- **Measured numbers:**
-  - Số lượng khiếu nại bản quyền (Copyright claims): **0**.
-  - Trạng thái kiểm tra bản quyền: **"Checks complete. No issues found"**.
-  - Trạng thái kiếm tiền: **Green Dollar (100% Doanh thu quảng cáo)**.
-- **Verdict:** **CONFIRMED** — Video Pilot hoàn toàn đáp ứng trọn vẹn 100% các tiêu chuẩn khắt khe nhất của YouTube, hóa giải hoàn toàn các rủi ro `R-1, R-2, R-6` và sẵn sàng cho việc sản xuất hàng loạt.
+  1. Đã thiết lập sẵn sàng bộ checklist kiểm toán Content ID, ma trận trả lời câu hỏi nhãn AI (AID-1..5) và văn bản Disclaimer mô tả.
+  2. Đã rà soát văn bản phụ đề kịch bản đối chiếu hệ thống Advertiser Suitability, bảo đảm 30 giây đầu an toàn tuyệt đối.
+- **Protocol check:**
+  - Quy chuẩn Content ID: Đáp ứng 100% tài nguyên sạch (AST-1..3, không có BLK-1..3).
+  - Cây quyết định nhãn AI Studio: Sẵn sàng thực hiện khi upload.
+  - Phân loại quảng cáo: Đủ điều kiện Đô la Xanh theo chính sách SRC-21.
+- **Verdict:** **PROTOCOL READY (Đang chờ xuất file MP4 hoàn chỉnh để tải lên YouTube Studio thu thập ảnh chụp màn hình vật chứng)** — Phác đồ kiểm tra đã hoàn tất; cần chủ sở hữu dự án tải file video lên kênh kiểm thử để lấy vật chứng thực tế từ hệ thống quét của Google.

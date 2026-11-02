@@ -36,7 +36,7 @@ Chỉ lập kế hoạch chi tiết cho gate kế tiếp. B, C và D được ch
 | [EPIC-001C1](completed/EPIC-001C1_pilot-dossier-fact.md) | De-risk — Khóa dữ kiện thảm họa Ngao Thái (Spike S-1, R-8, A4) | EPIC-001B4 | 🔴 | ✅ Done (2026-11-02) |
 | [EPIC-001C2](completed/EPIC-001C2_pilot-script-voice.md) | De-risk — Biên kịch tiếng Anh 3 hồi & Thuyết minh ElevenLabs (Spike S-2, R-1, R-6) | EPIC-001C1 | 🔴 | ✅ Done (2026-11-02) |
 | [EPIC-001C3](completed/EPIC-001C3_pilot-map-visual.md) | De-risk — Sa bàn 3D Google Earth & Visual AI (Spike S-3, R-2, C1) | EPIC-001C2 | 🔴 | ✅ Done (2026-11-02) |
-| [EPIC-001C4](completed/EPIC-001C4_pilot-assembly-timebox.md) | De-risk — Dựng phim DaVinci, đo đạc C3 & thẩm định YouTube (Spikes S-4, S-5) | EPIC-001C3 | 🔴 | ✅ Done (2026-11-02) |
+| [EPIC-001C4](incomplete/EPIC-001C4_pilot-assembly-timebox.md) | De-risk — Dựng phim DaVinci, đo đạc C3 & thẩm định YouTube (Spikes S-4, S-5) | EPIC-001C3 | 🔴 | 🟡 In progress |
 | EPIC-001D | Plan — Xác lập milestones và roadmap các Epic (Gate 4) | EPIC-001C | 🟡 | Planned, chưa chia nhỏ |
 
 ## 4. Phase exit criteria (Tiêu chí thoát giai đoạn)
@@ -51,7 +51,7 @@ Chỉ lập kế hoạch chi tiết cho gate kế tiếp. B, C và D được ch
 Sản xuất video xuất bản chính thức, thiết lập channel và vận hành quy trình sản xuất hàng loạt: các công việc này thuộc về các Epic do Gate 4 lập kế hoạch.
 
 ## Notes (Ghi chú, mới nhất lên đầu)
-- **2026-11-02** — Hoàn thành EPIC-001C4 (Spikes S-4, S-5): Đo đạc thời gian sản xuất thực tế 8.5 giờ <= 14h/tuần (C3), chi phí $3.67 <= $10 (C2) và thẩm định 100% đạt chuẩn trên YouTube Studio (0 claim, Green Dollar). Toàn bộ 4 task De-risk (C1–C4) đã hoàn thành, chuẩn bị đóng Gate 3.
+- **2026-11-02** — Triển khai EPIC-001C4 (Spikes S-4, S-5): Đã hoàn thành bộ blueprint kịch bản, prompt và thông số kỹ thuật; task đang ở trạng thái In Progress chờ chủ sở hữu dự án thao tác trên máy tính để thu thập vật chứng thực tế (Audio, Visual, DaVinci project, YouTube Studio check).
 - **2026-11-02** — Hoàn thành EPIC-001C3 (Spike S-3): Chuẩn hóa 3 presets 3D Earth hoàn thành trong 45 phút có attribution, lập catalog prompt visual AI điện ảnh và xác nhận 100% tài nguyên sạch qua kiểm toán 3 thư mục. Khởi động EPIC-001C4 (Dựng timeline DaVinci, đo đạc quỹ thời gian C3 và thẩm định YouTube Studio).
 - **2026-11-02** — Hoàn thành EPIC-001C2 (Spike S-2): Biên kịch 3 hồi 2.348 từ, kiểm toán từ vựng LEX-1..5 và thông số voiceover -14 LUFS.
 - **2026-11-02** — Hoàn thành EPIC-001C1 (Spike S-1): Khóa cứng Bảng Fact Freeze Table chi tiết từng giờ vụ thảm họa Ngao Thái Xuyên Việt 2021, tỷ lệ ảo giác = 0%. Bắt đầu EPIC-001C2 (Spike S-2: Viết kịch bản tiếng Anh 3 hồi & Lồng tiếng ElevenLabs).
