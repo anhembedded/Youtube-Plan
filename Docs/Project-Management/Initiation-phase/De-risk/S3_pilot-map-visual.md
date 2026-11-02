@@ -70,6 +70,7 @@ Timeline chỉ chứa tệp từ ba nguồn sạch: bản đồ Earth Studio (AS
 ## 4. Kết quả và đánh giá
 
 - **Đã làm (bản giấy):** thiết kế ba góc máy và sáu cảnh, bám S-1 v3 và S-2 v2.
-- **Chưa có vật chứng:** chưa có clip, chưa có ảnh, chưa có thời gian làm thật. Toạ độ và tham số camera còn `TODO`.
+- **Đã có (owner, 2026-11-02):** đã xin được quyền dùng Earth Studio; đã dựng thử một clip "Test" bằng kết xuất trên đám mây (H.264 .mp4, xếp hàng rồi xong); file kết xuất **có logo Google** (theo lời owner). Chưa kiểm tra dòng ghi nguồn dữ liệu (Landsat/Copernicus...) có trong video không, và chưa ai kiểm tra clip này có đủ yêu cầu ghi nguồn của Google trong suốt thời lượng không.
+- **Chưa có vật chứng:** ba clip chính thức, sáu ảnh, thời gian làm thật. Toạ độ và tham số camera còn `TODO`.
 - **Rủi ro biết trước:** điều kiện sử dụng của Earth Studio và của công cụ tạo ảnh chưa kiểm tra lại; chưa chọn công cụ ảnh.
 - **Verdict:** **BLUEPRINT READY.** Chỉ chuyển sang Confirmed khi owner tạo ba clip và sáu ảnh thật, bấm giờ và kiểm tra theo §2.1 (EPIC-001C4).
