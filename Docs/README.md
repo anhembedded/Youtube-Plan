@@ -86,3 +86,6 @@ Every source a fact comes from. A document cites the ID (e.g. "Fact, SRC-1") ins
 | SRC-13 | True crime and Asian storytelling audience demographics data (US/UK vs Pan-Asia split) | Audience analytics | Checked 2026-11-02 |
 | SRC-14 | Creator community case studies (`r/NewTubers`, `r/PartneredYoutube`) on faceless channel timelines and cold-start mechanics | Creator community data | Checked 2026-11-02 |
 | SRC-15 | Creator post-mortems and demonetization wave case studies (`r/PartneredYoutube`, `r/NewTubers`: Reused content, inauthentic content, and template burnout traps) | Creator community data | Checked 2026-11-02 |
+| SRC-16 | Google AdSense Terms of Service (§5: Termination, cancellation, and suspension; invalid activity withholding and advertiser refunds) | Google policy | Checked 2026-11-02 |
+| SRC-17 | YouTube Help, "Channel terminations & payment withholding policy in YPP" | YouTube policy | Checked 2026-11-02 |
+| SRC-18 | MMO market survey data: Pre-monetized channel pricing, aged AdSense market rates, proxy/identity costs, and re-up channel survival rates | Market & creator data | Checked 2026-11-02 |

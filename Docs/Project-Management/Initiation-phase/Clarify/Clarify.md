@@ -13,8 +13,8 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 1.1 (Approved baseline, Q-011 resolved) |
-| Origin | The owner, 2026-10-29: *"I want to make money by creating a youtube channel, the content i want to post is AI story copy from some social media on China."* Refined the same day: the stories are remade with the owner's own script and an AI voice, not copied (answer "(c)"). |
+| Version | 1.2 (Evaluated candidate strategies documented, Q-011 resolved) |
+| Origin | The owner, 2026-10-29: *"I want to make money by creating a youtube channel, the content i want to post is AI story copy from some social media on China."* Refined the same day: the stories are remade with the owner's own script and an AI voice, not copied (answer "(c)"). Re-evaluated 2026-11-02: Churn & Burn re-up dubbing formally compared as candidate strategy. |
 
 **Revision history**
 
@@ -27,6 +27,7 @@
 | 0.5 | 2026-11-02 | Assistant, for the owner | Project updated to solo owner: removed the partner; updated C7 (owner approves alone); closed Q-010; updated A3, A4, A5, and §7 |
 | 1.0 | 2026-11-02 | Assistant, for the owner | Approved by the owner (Gate 1 passed) |
 | 1.1 | 2026-11-02 | Assistant, for the owner | Q-011 closed: ad-revenue tier confirmed for AC1 |
+| 1.2 | 2026-11-02 | Assistant, for the owner | Explicit candidate strategy comparison added in §2.1 and §4 (Strategy 1: Original Remake Asset vs Strategy 2: Direct Re-up Churn & Burn) per owner review to evaluate with market data in Discover |
 
 **How to read this document.** Every statement is a **Fact** (with its source), an **Assumption** (with how it will be checked) or an **Open question** (with who answers). A `TODO` with no phase is decided now, in Clarify, by the owner. A `TODO → Discover phase`, `→ De-risk phase` or `→ Plan phase` is answered later, in that phase. Targets marked *e.g.* are examples until the owner confirms them. **The owner** means GitHub `anhembedded` ([Stakeholders](../../Stakeholders.md)). A fact cites its source by ID (SRC-n) from the [source register](../../../README.md#7-source-register); every assumption is also listed in the [assumption log](../../../README.md#6-assumption-log).
 
@@ -47,7 +48,16 @@ The owner wants to start a new YouTube channel to earn money (Fact, SRC-1: "Star
 ## 2. Objectives
 
 ### 2.1 Requirement versus solution
-The requirement is **a monetized YouTube channel built on remade Chinese stories, with a way of producing them that the owner can repeat**. The genre, language, format, tools and income streams are candidate solutions. They are examined in Discover and De-risk; none is chosen here (§4).
+The overarching requirement is **a monetized YouTube channel leveraging stories from Chinese social media to generate ongoing income for the owner (Fact, SRC-1)**.
+
+To fulfill this requirement, two candidate strategic models exist:
+- **Strategy 1: Original Remake Asset (Original Script & AI Voiceover)**
+  - *Mechanism:* Source stories serve as story ideas only. The script is 100% original, voiced by an AI narrator, and accompanied by newly generated visual assets without reusing source video footage (Constraint C1).
+  - *Goal:* Build an enduring digital asset in full compliance with YouTube Partner Program rules (C5) and safe from account suspension.
+- **Strategy 2: Disposable Churn & Burn (Douyin/Kuaishou Re-up & Fast Dubbing)**
+  - *Mechanism:* Download viral Chinese clips, apply mirror/speed/re-color filters, overlay localized AI/manual dubbing, upload at high frequency to harvest AdSense payouts before automated strikes/bans hit, and recycle accounts.
+  - *Goal:* Short-term cash extraction before channel termination.
+  - *Scope & evaluation status:* Strategy 2 is excluded from active execution by Constraint C1 ("Remake, never copy") and YouTube's monetization rules (C5 b, c). However, to prevent dogmatic assumptions and verify real-world financial viability (e.g. claims of rapid 200 million VND earnings by Month 3), Strategy 2 is carried into Discover for rigorous data-backed evaluation against YouTube payout policies, survival rates, and capital requirements (Discover §5).
 
 ### 2.2 Objectives
 | ID | Objective (outcome) | Measure and target | Addresses |
@@ -68,12 +78,13 @@ Income after monetization is tracked during ongoing operation; it is not a targe
 ## 4. Scope and grey areas
 **In scope:**
 - Choosing the channel's genre, language, audience, format and tools, on evidence.
+- Benchmarking candidate models (Strategy 1 Remake vs Strategy 2 Churn & Burn) against live market data in Discover.
 - Creating the new channel and the production workflow.
 - Producing and publishing videos until the channel is accepted into the Partner Program.
 - Managing the project in this repository.
 
 **Out of scope:**
-- Re-uploading, translating or lightly editing someone else's video (C1).
+- Re-uploading, translating or lightly editing someone else's video (C1; Strategy 2 execution).
 - Storing videos, audio or project files of the videos in this repository (C6); they live in the owner's own storage.
 - Growing the income after monetization. That is ongoing operation, which starts when this project ends.
 
