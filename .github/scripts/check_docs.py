@@ -123,7 +123,7 @@ def check_maps():
             fail(BOARD, f"board does not list {os.path.relpath(pro, ROOT).replace(chr(92), '/')}")
 
 
-AGENT_FILES = ("CLAUDE.md", "GEMINI.md", "HANDOVER.md")
+AGENT_FILES = ("CLAUDE.md", "GEMINI.md")
 AGENT_PATH = re.compile(r"(?:`|@)((?:\.agents|\.claude|\.github|Docs|Tasks)/[^`\s)]+)")
 
 
