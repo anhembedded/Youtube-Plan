@@ -144,19 +144,21 @@ Dựa trên tâm lý học tiến hóa (Evolutionary Psychology), sự chú ý d
 
 #### Nhóm B: Các "Ngách trong ngách Bất đối xứng" (Asymmetric Micro-Niches — Nguồn Á Đông độc quyền + Đóng gói Global Tier 1)
 
-##### 1. AMN-1: Extreme Survival & Uncharted Disasters (Hồ sơ Thảm họa Sinh tồn & Những Chuyến Thám hiểm Tử thần Có thật)
-- **Khái niệm:** Tái hiện từng giờ các vụ tai nạn thám hiểm, mắc kẹt hang động ngầm, lạc trên núi tuyết tử thần (như cung đường cấm Ngao Thái - Ao-Tai Line ở Tần Lĩnh nơi hàng chục phượt thủ bỏ mạng, vùng đất chết Khả Khả Tây Lý, thảm họa hầm mỏ/lặn sâu) dựa trên biên bản cứu hộ và hồi ký người sống sót.
+##### 1. [AMN-1: Extreme Survival & Uncharted Disasters](AMN-1_Extreme-Survival-Disasters.md) (Hồ sơ Thảm họa Sinh tồn & Những Chuyến Thám hiểm Tử thần Có thật)
+- **Hồ sơ chuyên sâu (Sourcing Spike & Competitor Teardown):** Xem chi tiết tại **[AMN-1_Extreme-Survival-Disasters.md](AMN-1_Extreme-Survival-Disasters.md)**.
+- **Khái niệm:** Tái hiện từng giờ các vụ tai nạn thám hiểm, mắc kẹt hang động ngầm, lạc trên núi tuyết tử thần (như cung đường cấm Ngao Thái - Ao-Tai Line ở Tần Lĩnh nơi hàng chục phượt thủ bỏ mạng, thảm họa Ultra-Marathon Bạch Ngân, tai nạn lặn hang Karst Quảng Tây) dựa trên biên bản cứu hộ và hồi ký người sống sót (Fact, SRC-24).
 - **Nguồn tư liệu đầu vào (Sourcing = 9.5/10):** Kho tư liệu khổng lồ, chi tiết từng phút trên **diễn đàn 8264.com (cộng đồng outdoor lớn nhất Trung Quốc), Zhihu, Bilibili** hoàn toàn chưa từng được dịch sang tiếng Anh.
-- **Tâm lý học con người (Psychology = 9.5/10):** Đánh trực diện vào **Bản năng Sinh tồn Nguyên thủy (Primal Survival Instinct)**. Khán giả bị cuốn vào từng quyết định sống còn (*"Nếu rẽ trái ở phút thứ 15, họ đã không chết cóng"*). Các kênh tương tự ở phương Tây (*Scary Interesting*, *Fatal Breakdown*) đạt hàng triệu view đều đặn với retention >55%.
+- **Tâm lý học con người (Psychology = 9.5/10):** Đánh trực diện vào **Bản năng Sinh tồn Nguyên thủy (Primal Survival Instinct)**. Khán giả bị cuốn vào từng quyết định sống còn (*"Nếu rẽ trái ở phút thứ 15, họ đã không chết cóng"*). Các kênh tương tự ở phương Tây (*Scary Interesting* 2.05M sub, *Fatal Breakdown* 249K sub) đạt hàng trăm triệu view với retention >55%.
 - **An toàn Quảng cáo & Sản xuất AI (Solo = 9.0/10):**
   - **100% Green Dollar (Đô la xanh tuyệt đối):** Vì là thảm họa thiên nhiên và nghị lực sinh tồn (không phải giết người máu me hay tình dục), các nhãn hàng lớn cực kỳ ưa chuộng, RPM đạt **$5.00 – $9.50 / 1.000 view**.
   - **Visual AI hoàn hảo:** Midjourney / Flux vẽ cảnh núi tuyết bão bùng, hang động tối tăm, bản đồ địa hình 3D và bóng người mặc đồ bảo hộ từ phía sau đẹp tuyệt đối mà **không bao giờ lộ lỗi giải phẫu khuôn mặt của AI**! Thời gian sản xuất chỉ 6–8 giờ/video.
 
-##### 2. AMN-2: Dark Asian Investigative Archives (Hồ sơ Điều tra & Những Vụ việc Kỳ dị Có thật tại Châu Á)
-- **Khái niệm:** Không làm tin án mạng thông thường, mà tập trung vào **những vụ án tâm lý học kỳ dị, những vụ mất tích bí ẩn không lời giải, các giáo phái ngầm, hoặc các sự kiện xã hội chấn động bị che giấu tại Trung Quốc/Châu Á**, được kể theo phong cách phim tài liệu điều tra phương Tây (*Western Noir Documentary*).
-- **Nguồn tư liệu đầu vào (Sourcing = 9.5/10):** Hàng chục ngàn hồ sơ phóng sự điều tra dài trên **Zhihu, Bilibili (như M档案), The Paper, Caixin** được cập nhật mới mỗi tuần.
-- **Tâm lý học con người (Psychology = 9.5/10):** Kích hoạt sự tò mò về "Bức màn bí mật phương Đông" kết hợp với tâm lý giải mã tội ác. Tệp khán giả True Crime / Mystery Âu Mỹ (độ tuổi 25–54) có thói quen cày video dài 20–40 phút mỗi tối.
-- **Sản xuất AI & Kinh tế (Solo = 8.5/10):** Kịch bản có sẵn sườn sự thật, LLM chỉ việc chuyển ngữ và viết lại theo cấu trúc điều tra; visual dùng phong cách hồ sơ lưu trữ, ảnh hiện trường phục dựng ánh sáng mờ ảo (Noir style). RPM đạt **$4.50 – $8.50 / 1.000 view**.
+##### 2. [AMN-2: Dark Asian Investigative Archives](AMN-2_Dark-Asian-Investigative.md) (Hồ sơ Điều tra & Những Vụ việc Kỳ dị Có thật tại Châu Á)
+- **Hồ sơ chuyên sâu (Sourcing Spike & Competitor Teardown):** Xem chi tiết tại **[AMN-2_Dark-Asian-Investigative.md](AMN-2_Dark-Asian-Investigative.md)**.
+- **Khái niệm:** Không làm tin án mạng thông thường, mà tập trung vào **những vụ án tâm lý học kỳ dị, những vụ mất tích bí ẩn không lời giải, các vụ án truy lùng bằng đột phá pháp y DNA kéo dài hàng chục năm tại Trung Quốc/Đông Á**, được kể theo phong cách phim tài liệu điều tra phương Tây (*Western Noir Documentary*) (Fact, SRC-25).
+- **Nguồn tư liệu đầu vào (Sourcing = 9.5/10):** Hàng chục ngàn hồ sơ phóng sự điều tra dài trên **Jizhou Studio (极昼工作室), Sanlian Lifeweek (三联生活周刊), 剥洋葱, Zhihu, Bilibili (M档案, 脑洞乌托邦)** được cập nhật mới mỗi tuần.
+- **Tâm lý học con người (Psychology = 9.5/10):** Kích hoạt sự tò mò về "Bức màn bí mật phương Đông" kết hợp với tâm lý giải mã tội ác (*Dark Asia with Megan* 1.29M sub, *KyotoRobato* 220K sub faceless). Tệp khán giả True Crime / Mystery Âu Mỹ (độ tuổi 25–54) có thói quen cày video dài 20–40 phút mỗi tối.
+- **Sản xuất AI & Kinh tế (Solo = 8.5/10):** Kịch bản có sẵn sườn sự thật, LLM chỉ việc chuyển ngữ và viết lại theo cấu trúc điều tra; visual dùng phong cách hồ sơ lưu trữ, ảnh hiện trường phục dựng ánh sáng mờ ảo (Noir Silhouette style). RPM đạt **$4.50 – $8.50 / 1.000 view**.
 
 ##### 3. AMN-3: Oriental Rules Horror & Cursed Urban Lore (Truyền thuyết "Quy tắc Quái đản" & Kinh dị Logic Phương Đông xuất khẩu Global)
 - **Khái niệm:** Khai thác trào lưu **Guize Guaitan (规则怪谈 — Kinh dị Quy tắc)** đang làm mưa làm gió tại Trung Quốc: Nhân vật tỉnh dậy ở một nơi bình thường (chuyến tàu đêm, bệnh viện, sở thú) và phát hiện một tờ giấy ghi các quy tắc sinh tồn kỳ quái mang tính sống còn và mâu thuẫn logic với nhau.
@@ -428,3 +430,5 @@ Cơ chế thuật toán đề xuất của YouTube đối với định dạng n
 - **SRC-21:** YouTube Advertiser-Friendly Content Guidelines, "Sexually suggestive content, adult themes and yellow dollar monetization" (Kiểm tra 2026-11-02).
 - **SRC-22:** YouTube Spam, Deceptive Practices & Scams Policies, "Misleading metadata, clickbait penalty and inauthentic engagement" (Kiểm tra 2026-11-02).
 - **SRC-23:** Dữ liệu thực nghiệm các kênh Sci-Fi Lore & Micro-Niches (Alt Shift X, The Exploring Series, Kane Pixels, Mystery FleshPit) về RPM, Retention và thời gian sản xuất AI (Kiểm tra 2026-11-02).
+- **SRC-24:** Khảo sát thực địa nguồn tư liệu sinh tồn Trung Quốc (`8264.com`, `Zhihu`, Báo cáo tai nạn Ngao Thái, Bạch Ngân, Mai Lý Tuyết Sơn) và kênh đối thủ Global (*Scary Interesting*, *Fatal Breakdown*) (Kiểm tra 2026-11-02).
+- **SRC-25:** Khảo sát thực địa nguồn phóng sự điều tra Trung Quốc (*Jizhou Studio 极昼工作室*, *Sanlian Lifeweek 三联生活周刊*, *剥洋葱*, *脑洞乌托邦*, *M档案*) và kênh đối thủ Global (*Dark Asia with Megan*, *KyotoRobato*) (Kiểm tra 2026-11-02).

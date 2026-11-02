@@ -17,6 +17,8 @@
 | [Stakeholders](Project-Management/Stakeholders.md) | 1 Clarify | Draft |
 | [Vocabulary](VOCABULARY/README.md) | All | Draft |
 | [Discover](Project-Management/Initiation-phase/Discover/Discover.md) | 2 Discover | 0.8 Draft |
+| [AMN-1 Extreme Survival](Project-Management/Initiation-phase/Discover/AMN-1_Extreme-Survival-Disasters.md) | 2 Discover (Sourcing Spike) | 1.0 Hoàn thành |
+| [AMN-2 Dark Investigative](Project-Management/Initiation-phase/Discover/AMN-2_Dark-Asian-Investigative.md) | 2 Discover (Sourcing Spike) | 1.0 Hoàn thành |
 | [System Thinking](Project-Management/Initiation-phase/Discover/System-Thinking.md) | 2 Discover | 1.1 Hoàn thành |
 | [Case Studies](Case-Studies/CS-001_avoiding-tool-first-thinking-trap.md) | Portfolio / Phỏng vấn | CS-001 & CS-002 Hoàn thành |
 | De-risk | 3 De-risk | Chưa bắt đầu |
@@ -96,6 +98,8 @@ Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. T
 | SRC-21 | YouTube Advertiser-Friendly Content Guidelines, "Sexually suggestive content, adult themes and yellow dollar monetization" | YouTube policy | Kiểm tra 2026-11-02 |
 | SRC-22 | YouTube Spam, Deceptive Practices & Scams Policies, "Misleading metadata, clickbait penalty and inauthentic engagement" | YouTube policy | Kiểm tra 2026-11-02 |
 | SRC-23 | Dữ liệu thực nghiệm các kênh Sci-Fi Lore & Micro-Niches (Alt Shift X, The Exploring Series, Kane Pixels, Mystery FleshPit) về RPM, Retention và thời gian sản xuất AI | Creator & market data | Kiểm tra 2026-11-02 |
+| SRC-24 | Khảo sát thực địa nguồn tư liệu sinh tồn Trung Quốc (`8264.com`, `Zhihu`, Báo cáo tai nạn Ngao Thái, Bạch Ngân, Mai Lý Tuyết Sơn) và kênh đối thủ Global (*Scary Interesting*, *Fatal Breakdown*) | Primary source & competitor data | Kiểm tra 2026-11-02 |
+| SRC-25 | Khảo sát thực địa nguồn phóng sự điều tra Trung Quốc (*Jizhou Studio 极昼工作室*, *Sanlian Lifeweek 三联生活周刊*, *剥洋葱*, *脑洞乌托邦*, *M档案*) và kênh đối thủ Global (*Dark Asia with Megan*, *KyotoRobato*) | Primary source & competitor data | Kiểm tra 2026-11-02 |
 
 ## 8. Case studies (Hồ sơ tình huống thực chiến)
 Nhật ký các tình huống phân tích đánh đổi chiến lược, quản trị rủi ro chính sách và xử lý bài toán kiến trúc thực tế. Được cấu trúc theo chuẩn STAR (Situation - Task - Action - Result) phục vụ portfolio chuyên môn và phỏng vấn nghề nghiệp (Senior PM / Product Lead).

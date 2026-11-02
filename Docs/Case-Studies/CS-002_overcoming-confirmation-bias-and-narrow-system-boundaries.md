@@ -112,3 +112,4 @@ Khung trả lời dành cho các câu hỏi phỏng vấn cấp cao về: **Self
 
 ### Q2: *"Làm thế nào bạn thiết kế quy trình để ngăn bản thân và đội ngũ tái phạm lỗi Confirmation Bias trong các quyết định tiếp theo?"*
 - **Trả lời:** *"Tôi áp dụng nguyên tắc **Pre-Mortem & Falsification của Karl Popper** vào quy trình phê duyệt. Trước khi bất kỳ ma trận quyết định nào được thông qua, người đề xuất không được phép chỉ trình bày 'Tại sao phương án hạng 1 lại tốt', mà bắt buộc phải trả lời 3 câu hỏi kiểm toán: (1) Biên giới hệ thống đã bao gồm đầu vào thượng nguồn và tâm lý người dùng cuối chưa? (2) Giả sử phương án hạng 1 thất bại thảm hại sau 6 tháng, nguyên nhân số 1 là gì và nguyên nhân đó đang chiếm bao nhiêu % trọng số trong bảng? (3) Có bằng chứng thực tế nào trên thị trường bác bỏ phương án này không? Việc biến phản biện thành một bước bắt buộc trong checklist giúp khử thiên kiến một cách có hệ thống thay vì phụ thuộc vào sự tỉnh táo ngẫu nhiên của cá nhân."*
+
