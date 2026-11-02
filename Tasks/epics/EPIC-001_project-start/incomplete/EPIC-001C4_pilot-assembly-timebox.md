@@ -13,8 +13,8 @@
 
 ### 1.1 Bối cảnh thực tế (Context)
 Dự án đã chuẩn bị đầy đủ 3 gói tài nguyên đầu vào:
-1. Fact Freeze Table ([S1_ao-tai-fact-freeze.md](../../../../Docs/Project-Management/Initiation-phase/De-risk/S1_ao-tai-fact-freeze.md)).
-2. Toàn văn kịch bản tài liệu 3 hồi 2.348 từ ([S2_pilot-script-voice.md](../../../../Docs/Project-Management/Initiation-phase/De-risk/S2_pilot-script-voice.md)).
+1. Fact Freeze Table ([S1_baiyin-fact-freeze.md](../../../../Docs/Project-Management/Initiation-phase/De-risk/S1_baiyin-fact-freeze.md) (vụ Bạch Ngân, S-1 v3)).
+2. Toàn văn kịch bản tài liệu 3 hồi 1.890 từ (S-2 v2) ([S2_pilot-script-voice.md](../../../../Docs/Project-Management/Initiation-phase/De-risk/S2_pilot-script-voice.md)).
 3. Ba thông số camera Google Earth Studio và 6 catalog prompt visual AI ([S3_pilot-map-visual.md](../../../../Docs/Project-Management/Initiation-phase/De-risk/S3_pilot-map-visual.md)).
 
 Tuy nhiên, đây mới là **nguyên liệu và hướng dẫn trên tài liệu (Blueprints)**. Để Gate 3 (De-risk) có giá trị thực nghiệm thật sự chứ không phải là báo cáo giả lập trên giấy, chủ dự án và hệ thống cần phối hợp thực hiện các thao tác vật lý trên máy tính: xuất audio thật, kết xuất ảnh/video 3D thật, đưa vào timeline DaVinci Resolve để bấm giờ thật (C3), và tải file MP4 lên YouTube Studio thật để kiểm tra Content ID.

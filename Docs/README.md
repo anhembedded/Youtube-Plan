@@ -28,8 +28,8 @@
 | [Spike S-1 v1–v2 (Ao Tai, lịch sử)](Project-Management/Initiation-phase/De-risk/S1_ao-tai-fact-freeze.md) | 3 De-risk | Đã bỏ (D-004) |
 | [Spike S-2 (Pilot Script & Voiceover)](Project-Management/Initiation-phase/De-risk/S2_pilot-script-voice.md) | 3 De-risk | Blueprint Ready (v2 cho vụ Bạch Ngân) — chưa có file audio |
 | [Spike S-3 (3D Maps & AI Visuals)](Project-Management/Initiation-phase/De-risk/S3_pilot-map-visual.md) | 3 De-risk | Blueprint Ready (v2 cho vụ Bạch Ngân) — chưa có clip/ảnh thật |
-| [Spike S-4 (Pilot Assembly & Timebox)](Project-Management/Initiation-phase/De-risk/S4_pilot-assembly-timebox.md) | 3 De-risk | Blueprint Ready — chờ owner bấm giờ |
-| [Spike S-5 (YouTube Studio Audit)](Project-Management/Initiation-phase/De-risk/S5_youtube-studio-audit.md) | 3 De-risk | Protocol Ready — chờ file MP4 |
+| [Spike S-4 (Pilot Assembly & Timebox)](Project-Management/Initiation-phase/De-risk/S4_pilot-assembly-timebox.md) | 3 De-risk | Protocol Ready (v2 cho vụ Bạch Ngân) — chờ owner bấm giờ |
+| [Spike S-5 (YouTube Studio Audit)](Project-Management/Initiation-phase/De-risk/S5_youtube-studio-audit.md) | 3 De-risk | Protocol Ready (v2 cho vụ Bạch Ngân) — chờ file MP4 |
 | Plan | 4 Plan | Chưa bắt đầu |
 | [Project-Process](Project-Process/Thinking%20New%20project.md) | The method | Tài liệu tham chiếu |
 | [Board](../Tasks/README.md) | The work | Live |

@@ -3,7 +3,7 @@
 | Field | Value |
 | :--- | :--- |
 | Version | 0.6 (In progress) |
-| Status | 🟡 Gate 3 đang thực hiện: owner duyệt vụ Bạch Ngân 22/5/2021 (D-005); S-1 v3 là bảng dữ kiện có nguồn (Sourced Draft), chờ owner đối chiếu bản gốc; S-2 đến S-5 chỉ có blueprint cũ cho vụ Ngao Thái, phải làm lại; không spike nào có vật chứng thật |
+| Status | 🟡 Gate 3 đang thực hiện: owner duyệt vụ Bạch Ngân 22/5/2021 (D-005); S-1 v3 là bảng dữ kiện có nguồn (Sourced Draft), chờ owner đối chiếu bản gốc; S-2 đến S-5 đã viết lại cho vụ Bạch Ngân, phải làm lại; không spike nào có vật chứng thật |
 | Inputs | [Clarify v1.4](../Clarify/Clarify.md) · [Discover v1.0](../Discover/Discover.md) · [System-Thinking v2.0](../Discover/System-Thinking.md) · [AI-Tools-Benchmark v2.1](../Discover/AI-Tools-Benchmark.md) · [YouTube-Policies-Compliance v1.0](../Discover/YouTube-Policies-Compliance.md) |
 | Next step | (1) Owner mở bản gốc báo cáo (SRC-45) và xác nhận các dòng nêu ở S-1 v3 §1; (2) xem video của Fascinating Horror để kiểm tra mức trùng lặp; (3) xem kịch bản S-2 v2 và thiết kế S-3 v2, nghe thử và quyết định có cắt đoạn lặp ý không; (4) owner tạo file thật và bấm giờ cho S-2 đến S-4 |
 
@@ -40,8 +40,8 @@ Toàn bộ các rủi ro ưu tiên cao nhất (`R-1, R-2, R-3, R-4, R-6, R-8`) �
 | [S-1](S1_baiyin-fact-freeze.md) | **Bảng dữ kiện có nguồn: giải chạy 100 km Hoàng Hà Thạch Lâm, Bạch Ngân, 22/5/2021** (v1–v2 vụ Ngao Thái: [lịch sử](S1_ao-tai-fact-freeze.md)) | R-8, A4, R-1 | Mỗi dòng dữ kiện có nhãn và mã nguồn; số liệu chính khớp giữa báo cáo và ít nhất một nguồn độc lập; mâu thuẫn được liệt kê. | 🟡 Sourced Draft — chờ owner đối chiếu bản gốc |
 | [S-2](S2_pilot-script-voice.md) | **Kịch bản tiếng Anh 3 hồi cho vụ Bạch Ngân (v2) và thông số giọng đọc** | R-1, R-6 | Kịch bản 1.890 từ (ước tính 13,0 phút), có bảng đối chiếu F-nn; chưa có audio, chưa đo LUFS | Blueprint Ready |
 | [S-3](S3_pilot-map-visual.md) | **Ba góc máy bản đồ và sáu cảnh ảnh AI cho vụ Bạch Ngân (v2)** | R-2, C1 | Chưa có clip hay ảnh thật; toạ độ camera còn TODO | Blueprint Ready |
-| [S-4](S4_pilot-assembly-timebox.md) | **Dựng phim DaVinci Resolve & Đo đạc Quỹ thời gian Solo C3** | R-3, R-4, C3 | Khung quy trình 8.5h định mức; chờ owner thao tác trên DaVinci để bấm giờ thực tế. | 🟡 Blueprint Ready |
-| [S-5](S5_youtube-studio-audit.md) | **Thẩm định YouTube Studio: Bản quyền, Nhãn AI & Đô la Xanh** | R-1, R-6, C5 | Phác đồ kiểm tra 0 claim, nhãn AI & Green Dollar; chờ file MP4 để upload thu thập vật chứng. | 🟡 Protocol Ready |
+| [S-4](S4_pilot-assembly-timebox.md) | **Quy trình đo giờ dựng phim và chi phí thật (v2, vụ Bạch Ngân)** | R-3, R-4, C3 | Bảng đo để trống; chưa có số giờ hay số tiền thật | 🟡 Protocol Ready |
+| [S-5](S5_youtube-studio-audit.md) | **Kiểm tra trước khi đăng và rà quét YouTube Studio (v2, vụ Bạch Ngân)** | R-1, R-6, C5 | Kiểm tra từ khóa trên văn bản S-2 v2 đạt (0 từ cấm); kết quả YouTube Studio để trống chờ owner | 🟡 Protocol Ready |
 
 ---
 
