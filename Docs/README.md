@@ -143,6 +143,7 @@ Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. R
 | SRC-49 | Claude pricing — https://claude.com/pricing | AI platform pricing | Kiểm tra 2026-11-02 |
 | SRC-50 | Owner trong chat: *"tôi đã mua elevenlabs, 1.1usd"* — duyệt và mua ElevenLabs Starter; số tiền theo lời owner, chưa có hóa đơn | The owner's words | 2026-11-02 |
 | SRC-51 | Wikipedia, Jingtai County (toạ độ thị trấn huyện: 37°11′02″B 104°03′50″Đ) — https://en.wikipedia.org/wiki/Jingtai_County | Reference (secondary) | Kiểm tra 2026-11-02 (qua kết quả tìm kiếm, chưa mở trang) |
+| SRC-52 | Ảnh chụp màn hình Google Earth Studio do owner gửi trong chat (2026-11-02): nhãn Plus Code `V8VC+F78` (Cảnh Thái, Bạch Ngân), Longwan Theater, Shilin Hotel, Panlong Cave; toạ độ do trợ lý giải mã từ Plus Code | Owner screenshot + derived | 2026-11-02 |
 
 ## 8. Case studies (Hồ sơ tình huống thực chiến)
 Nhật ký các tình huống phân tích đánh đổi chiến lược, quản trị rủi ro chính sách và xử lý bài toán kiến trúc thực tế. Được cấu trúc theo chuẩn STAR (Situation - Task - Action - Result) phục vụ portfolio chuyên môn và phỏng vấn nghề nghiệp (Senior PM / Product Lead).

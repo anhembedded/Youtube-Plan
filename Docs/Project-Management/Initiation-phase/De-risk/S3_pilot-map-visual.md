@@ -17,7 +17,7 @@ Chỉ dùng ba góc máy dựng sẵn để tránh bẫy sa đà chi tiết (TR-
 
 | Mã | Góc máy | Địa điểm và độ cao tham chiếu | Dùng ở | Tham số camera |
 | :--- | :--- | :--- | :--- | :--- |
-| CAM-1 | Bay xuống từ trên cao | Khu thắng cảnh Hoàng Hà Thạch Lâm, huyện Cảnh Thái (F-15) | Act 0, đầu Act 1 | Điểm khởi đầu tìm kiếm: thị trấn huyện Cảnh Thái khoảng 37,184°B 104,064°Đ (SRC-51); khu thắng cảnh nằm về phía đông nam. Toạ độ chính xác `TODO`: owner tìm "Yellow River Stone Forest" trong Earth Studio và tự đặt camera |
+| CAM-1 | Bay xuống từ trên cao | Khu thắng cảnh Hoàng Hà Thạch Lâm, huyện Cảnh Thái (F-15) | Act 0, đầu Act 1 | Điểm khởi đầu tìm kiếm: thị trấn huyện Cảnh Thái khoảng 37,184°B 104,064°Đ (SRC-51); khu thắng cảnh nằm về phía đông nam. **Đã xác định vị trí (2026-11-02, SRC-52):** thôn Long Loan (Longwan), sát sông Hoàng Hà, khoảng 36,894°B 104,321°Đ (đổi từ Plus Code `V8VC+F78` trong ảnh chụp màn hình của owner); các nhãn trên bản đồ là Longwan Theater, Shilin Hotel và Panlong Cave. Độ cao và góc camera do owner đọc từ Earth Studio sau khi đặt |
 | CAM-2 | Bám tuyến chạy | Từ điểm xuất phát (1.595 m) lên CP3 (2.230 m) rồi về đích (1.358 m) (F-18, F-19) | Act 1 | Toạ độ các điểm kiểm soát chưa có nguồn công khai trong tài liệu của ta (S-1 v3 chỉ có số km và độ cao). Không đoán vị trí: nếu owner không tìm được tuyến chính thức, bay dọc hẻm sông Hoàng Hà từ cổng khu thắng cảnh, không ghim số hiệu CP |
 | CAM-3 | Zoom đoạn CP2 đến CP4 | Đoạn 14 km, cao nhất 2.230 m, CP3 không có điểm tiếp tế (F-20) | Act 2, Act 3 | `TODO` vị trí CP3 lấy từ bản đồ tuyến của giải hoặc báo cáo; chưa có thì bay cảnh rộng vùng cao, không chỉ vào một điểm cụ thể |
 
