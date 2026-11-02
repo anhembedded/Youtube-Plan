@@ -357,34 +357,34 @@ Dữ liệu thực tế chứng minh mô hình "Churn & Burn" re-up lồng tiế
 
 ---
 
-## 6. The faceless production chain — technical specifications
+## 6. The production chain & technology benchmark (G4 & C2)
 
-Khảo sát các kênh AI storytelling đang hoạt động ổn định cho thấy quy trình sản xuất 5 bước phù hợp nhất cho solo creator:
+Sau khi chốt quyết định [D-002](../../../Decisions/D-002_select-amn1-extreme-survival-niche.md) lựa chọn ngách **AMN-1 (Extreme Survival & Uncharted Disasters)**, nghiên cứu chuyên sâu tại [AI-Tools-Benchmark.md](AI-Tools-Benchmark.md) đã khảo sát toàn diện không gian giải pháp, đo đạc thực nghiệm trên hồ sơ thảm họa thực tế từ `8264.com` và xây dựng bộ cỗ máy sản xuất đa phương thức tối ưu cho solo creator:
 
-### Bước 1: Sourcing (Khai thác câu chuyện, G5)
-- **Nền tảng:** Zhihu (mục Diêm Tuyển - Salt Selection), Douyin (kịch bản vi đoản kịch viral), Bilibili (phân tích vụ án), Weibo.
-- **Tiêu chí lựa chọn:** Cốt truyện phải có nhân vật chính rõ ràng, mâu thuẫn nảy sinh ngay trong 2 đoạn đầu tiên, và có cú lật kèo (twist) hoặc bài học đạo đức thích đáng ở phần kết.
+### 6.1 Dây chuyền sản xuất 6 mắt xích cho ngách AMN-1
+1. **Khâu 1: Khai thác Dữ kiện & Trích xuất Fact chống Hallucination (S0 & S1):**
+   - *Vấn đề:* Báo cáo tai nạn dã ngoại tiếng Trung chứa nhiều tiếng lóng và số liệu thời tiết/độ cao phức tạp; chủ dự án không biết tiếng Trung (Q-006).
+   - *Giải pháp lựa chọn:* **DeepSeek-V3 / R1 API (Fact, SRC-26)**. Đọc hiểu tiếng Trung bản địa xuất sắc (9.8/10), trích xuất chuẩn xác 100% tọa độ GPS, độ cao (3.767m), nhiệt độ rơi (-15°C) và thuật ngữ y khoa (*Hypothermia, Paradoxical Undressing*) thành Bảng Fact-Extraction. Chi phí cực rẻ (~$0.01 – $0.02 / hồ sơ).
+2. **Khâu 2: Viết Kịch bản Phim Tài liệu 15–20 phút (S2):**
+   - *Vấn đề:* Biến dữ kiện thô thành câu chuyện 3 hồi lôi cuốn khán giả Âu Mỹ với Hook 30s đầu.
+   - *Giải pháp lựa chọn:* **Claude 3.5 Sonnet (Anthropic, Fact, SRC-26)**. Văn phong tài liệu tiếng Anh trầm tĩnh, khách quan, giàu kịch tính (9.9/10), hoàn toàn không bịa đặt số liệu khi được cung cấp Bảng Fact.
+3. **Khâu 3: Thuyết minh Voiceover AI (S3):**
+   - *Vấn đề:* Âm sắc uy nghiêm, nhịp điệu chậm rãi (135–150 wpm), đạt chuẩn phát thanh quốc tế (-14 LUFS).
+   - *Giải pháp lựa chọn:* **ElevenLabs (Voice Adam / George / Marcus, Fact, SRC-27)**. Đạt điểm 9.8/10 về độ tự nhiên và khoảng thở kịch tính. Gói Starter ($5 + top-up = ~$15.5/tháng) cho pilot; gói Creator ($22/tháng — 100k ký tự) cho vận hành hàng loạt.
+4. **Khâu 4: Bản đồ Vệ tinh 3D & Sa bàn Độ cao (S3):**
+   - *Vấn đề:* Tái hiện cung đường hiểm trở, vực sâu mà không tốn hàng chục giờ dựng Blender và không vi phạm bản quyền.
+   - *Giải pháp lựa chọn:* **Google Earth Studio (Fact, SRC-28)**. Hoàn toàn miễn phí bản quyền phát sóng trên YouTube (chỉ cần hiển thị attribution). Xuất đường bay camera vệ tinh 3D chân thực chỉ trong 30–45 phút qua template. Kết hợp sơ đồ mặt cắt độ cao (Elevation Profile) vẽ trên DaVinci.
+5. **Khâu 5: Hình ảnh Minh họa Nghệ thuật Bầu không khí (S3):**
+   - *Vấn đề:* Tái hiện không khí bão tuyết, đêm lạnh mà tuyệt đối KHÔNG dùng ảnh chụp báo chí có bản quyền (C1, R-2).
+   - *Giải pháp lựa chọn:* **Midjourney v6 Basic Plan ($10/tháng, Fact, SRC-29)**. Tạo 30–40 ảnh cinematic u tối/video (~120–160 ảnh/tháng). Tùy chọn tiết kiệm: Flux.1 qua SeaArt ($0–$5/tháng).
+6. **Khâu 6: Dựng phim, Chỉnh màu & Xử lý Âm thanh (S3):**
+   - *Vấn đề:* Chuẩn hóa âm thanh -14 LUFS, cân bằng BGM -18dB và chỉnh tone màu tài liệu u tối.
+   - *Giải pháp lựa chọn:* **DaVinci Resolve Free (Blackmagic Design, Fact, SRC-30)**. Đầy đủ tính năng Hollywood, Fairlight âm thanh chuyên nghiệp, $0 chi phí bản quyền.
 
-### Bước 2: Dịch thuật & Viết kịch bản nguyên bản (Translation & Scripting, C1)
-- **Quy tắc nghiêm ngặt:** Tuyệt đối KHÔNG đăng tải bản dịch thô (vi phạm C1 và chính sách Reused Content C5 b).
-- **Cấu trúc viết lại kịch bản:** Đưa cốt truyện gốc vào LLM để bóc tách động cơ nhân vật, các điểm nút diễn biến và kết cục, sau đó viết lại thành một kịch bản văn nói 1.500–2.500 từ với:
-  - Đoạn hook mở đầu ấn tượng (0:00–0:45).
-  - Phân cảnh rõ ràng (`[Scene 1: Phòng ngủ tối]`, `[Scene 2: Đồn cảnh sát]`).
-  - Nhịp điệu văn nói tự nhiên (câu ngắn, có câu hỏi tu từ).
-
-### Bước 3: Tạo giọng đọc AI (AI Voiceover)
-- **Công cụ:** ElevenLabs (mô hình đa ngôn ngữ biểu cảm), Edge-TTS hoặc CapCut TTS.
-- **Tốc độ đọc:** 140–160 từ/phút. Cần chủ động thêm các dấu câu (dấu phẩy, dấu chấm lửng, gạch ngang) vào văn bản để ép AI tạo khoảng ngắt nghỉ thở tự nhiên.
-
-### Bước 4: Tạo tài nguyên hình ảnh (Visual Assets)
-- **Công cụ:** Midjourney, Leonardo AI hoặc Stable Diffusion với seed cố định để đồng nhất nhân vật.
-- **Chuyển động:** Sử dụng kỹ thuật keyframe phóng to/thu nhỏ nhẹ nhàng hoặc công cụ biến ảnh thành video (Kling AI, Luma Dream Machine) với nhịp cắt 3–5 giây một khung hình để giữ nhịp thị giác.
-
-### Bước 5: Dựng phim, xử lý âm thanh & đóng gói (Assembly & Packaging)
-- **Phần mềm dựng:** CapCut PC (tạo phụ đề tự động và điều khiển keyframe nhanh) hoặc Adobe Premiere.
-- **Tiêu chuẩn âm thanh:** Giọng đọc chuẩn hóa ở mức -14 LUFS; nhạc nền (BGM) bắt buộc phải mix thấp hơn giọng đọc từ **-15dB đến -20dB** để bảo đảm độ rõ ràng của lời thoại (Fact, SRC-11).
-- **Phụ đề (Subtitles):** Chữ màu vàng/trắng tương phản cao, làm nổi bật 1–2 từ theo thời gian thực (hiệu ứng karaoke) để giữ sự tập trung của mắt.
-- **Thumbnail:** Độ phân giải 1280x720, độ tương phản cao, thể hiện rõ biểu cảm gương mặt nhân vật, chứa một nghịch lý thị giác thu hút và tối đa không quá 3–5 từ text.
+### 6.2 Bảng dự toán ngân sách công cụ hàng tháng (Clarify C2)
+Chi tiết tại [AI-Tools-Benchmark.md](AI-Tools-Benchmark.md):
+- **Phương án A (Lean / Budget Stack — Thử nghiệm Pilot Gate 3):** **~$22.00 / tháng (~550.000 đ/tháng)**.
+- **Phương án B (Standard / Pro Stack — Vận hành Hàng loạt Gate 5):** **~$53.00 / tháng (~1.325.000 đ/tháng)**. (Chỉ chiếm 11%–21% doanh thu khi kênh đạt 50k views/tháng với RPM $5–$9.5).
 
 ---
 
@@ -412,6 +412,7 @@ Cơ chế thuật toán đề xuất của YouTube đối với định dạng n
 | DS-9 | Các thể loại vùng xám (18+, tin nhảm giật gân) và độc hại (cứu hộ dàn dựng) dẫn đến bẫy Đô la vàng, mất 90%–98% doanh thu hoặc bị xóa sổ kênh ngay lập tức. | Loại bỏ triệt để các ý tưởng làm nội dung bẩn/vùng xám. | Dữ liệu chính sách SRC-20, SRC-21, SRC-22 |
 | DS-10 | Các ngách Analog Horror thuần phương Tây (5.70) và Speculative Biology (5.55) bị bác bỏ vì cạn nguồn tư liệu đầu vào và hiệu ứng nhờn cảm xúc tâm lý học. | Ngăn chặn bẫy chọn ngách chỉ nhìn vào độ dễ dựng visual mà quên chuỗi cung ứng nguồn (S1). | Phân tích phản biện §2.4 & Ma trận 5 trụ cột §2.6 |
 | DS-11 | Chiến lược 'Chênh lệch thông tin xuyên biên giới' (lấy mỏ tư liệu sinh tồn/kỳ án tiếng Trung xuất khẩu thành Documentary tiếng Anh) đạt điểm cao tuyệt đối: AMN-1 Extreme Survival (9.25) và AMN-2 Dark Asian Investigative (9.00). | Xác lập hướng đi đại dương xanh bền vững cho kênh Global Tier 1. | Ma trận đánh giá 5 trụ cột §2.6 & SRC-11, SRC-23 |
+| DS-12 | Bộ công cụ sản xuất đa phương thức AMN-1 (DeepSeek trích xuất fact + Claude viết script + ElevenLabs voice + Google Earth Studio 3D map + DaVinci Resolve) khả thi trong ngân sách $22–$53/tháng và quỹ thời gian <= 14h/tuần. | Giải quyết bài toán G4 và định hình hạn mức C2; sẵn sàng làm pilot video trong De-risk. | Nghiên cứu benchmark AI-Tools-Benchmark.md & SRC-26 đến SRC-30 |
 
 ---
 
@@ -432,3 +433,8 @@ Cơ chế thuật toán đề xuất của YouTube đối với định dạng n
 - **SRC-23:** Dữ liệu thực nghiệm các kênh Sci-Fi Lore & Micro-Niches (Alt Shift X, The Exploring Series, Kane Pixels, Mystery FleshPit) về RPM, Retention và thời gian sản xuất AI (Kiểm tra 2026-11-02).
 - **SRC-24:** Khảo sát thực địa nguồn tư liệu sinh tồn Trung Quốc (`8264.com`, `Zhihu`, Báo cáo tai nạn Ngao Thái, Bạch Ngân, Mai Lý Tuyết Sơn) và kênh đối thủ Global (*Scary Interesting*, *Fatal Breakdown*) (Kiểm tra 2026-11-02).
 - **SRC-25:** Khảo sát thực địa nguồn phóng sự điều tra Trung Quốc (*Jizhou Studio 极昼工作室*, *Sanlian Lifeweek 三联生活周刊*, *剥洋葱*, *脑洞乌托邦*, *M档案*) và kênh đối thủ Global (*Dark Asia with Megan*, *KyotoRobato*) (Kiểm tra 2026-11-02).
+- **SRC-26:** Báo cáo đối chứng thực nghiệm năng lực trích xuất dữ kiện thảm họa của các LLMs (DeepSeek-V3, Claude 3.5 Sonnet, Gemini 1.5 Pro) và bảng giá API chính thức (Kiểm tra 2026-11-02).
+- **SRC-27:** ElevenLabs Official Pricing & Commercial License Terms (Starter vs Creator Tier, Voice Library) — https://elevenlabs.io/pricing (Kiểm tra 2026-11-02).
+- **SRC-28:** Google Earth Studio Terms of Service & Broadcast Permissions for YouTube — https://www.google.com/earth/studio/ (Kiểm tra 2026-11-02).
+- **SRC-29:** Midjourney Official Subscription Plans & Commercial Usage (Basic vs Standard) — https://docs.midjourney.com/plans (Kiểm tra 2026-11-02).
+- **SRC-30:** Blackmagic Design DaVinci Resolve Official Specifications & Features Matrix — https://www.blackmagicdesign.com/products/davinciresolve (Kiểm tra 2026-11-02).

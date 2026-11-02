@@ -20,6 +20,7 @@
 | [AMN-1 Extreme Survival](Project-Management/Initiation-phase/Discover/AMN-1_Extreme-Survival-Disasters.md) | 2 Discover (Sourcing Spike) | 1.0 Hoàn thành |
 | [AMN-2 Dark Investigative](Project-Management/Initiation-phase/Discover/AMN-2_Dark-Asian-Investigative.md) | 2 Discover (Sourcing Spike) | 1.0 Hoàn thành |
 | [System Thinking](Project-Management/Initiation-phase/Discover/System-Thinking.md) | 2 Discover | 2.0 Hoàn thành |
+| [AI Tools Benchmark](Project-Management/Initiation-phase/Discover/AI-Tools-Benchmark.md) | 2 Discover | 1.0 Hoàn thành |
 | [Case Studies](Case-Studies/CS-001_avoiding-tool-first-thinking-trap.md) | Portfolio / Phỏng vấn | CS-001 & CS-002 Hoàn thành |
 | De-risk | 3 De-risk | Chưa bắt đầu |
 | Plan | 4 Plan | Chưa bắt đầu |
@@ -102,6 +103,11 @@ Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. T
 | SRC-23 | Dữ liệu thực nghiệm các kênh Sci-Fi Lore & Micro-Niches (Alt Shift X, The Exploring Series, Kane Pixels, Mystery FleshPit) về RPM, Retention và thời gian sản xuất AI | Creator & market data | Kiểm tra 2026-11-02 |
 | SRC-24 | Khảo sát thực địa nguồn tư liệu sinh tồn Trung Quốc (`8264.com`, `Zhihu`, Báo cáo tai nạn Ngao Thái, Bạch Ngân, Mai Lý Tuyết Sơn) và kênh đối thủ Global (*Scary Interesting*, *Fatal Breakdown*) | Primary source & competitor data | Kiểm tra 2026-11-02 |
 | SRC-25 | Khảo sát thực địa nguồn phóng sự điều tra Trung Quốc (*Jizhou Studio 极昼工作室*, *Sanlian Lifeweek 三联生活周刊*, *剥洋葱*, *脑洞乌托邦*, *M档案*) và kênh đối thủ Global (*Dark Asia with Megan*, *KyotoRobato*) | Primary source & competitor data | Kiểm tra 2026-11-02 |
+| SRC-26 | Báo cáo đối chứng thực nghiệm năng lực trích xuất dữ kiện thảm họa của các LLMs (DeepSeek-V3, Claude 3.5 Sonnet, Gemini 1.5 Pro) và bảng giá API chính thức | AI platform pricing & benchmark | Kiểm tra 2026-11-02 |
+| SRC-27 | ElevenLabs Official Pricing & Commercial License Terms (Starter vs Creator Tier, Voice Library) — https://elevenlabs.io/pricing | Platform policy & pricing | Kiểm tra 2026-11-02 |
+| SRC-28 | Google Earth Studio Terms of Service & Broadcast Permissions for YouTube — https://www.google.com/earth/studio/ | Platform license & guidelines | Kiểm tra 2026-11-02 |
+| SRC-29 | Midjourney Official Subscription Plans & Commercial Usage (Basic vs Standard) — https://docs.midjourney.com/plans | Platform policy & pricing | Kiểm tra 2026-11-02 |
+| SRC-30 | Blackmagic Design DaVinci Resolve Official Specifications & Features Matrix — https://www.blackmagicdesign.com/products/davinciresolve | Software specifications | Kiểm tra 2026-11-02 |
 
 ## 8. Case studies (Hồ sơ tình huống thực chiến)
 Nhật ký các tình huống phân tích đánh đổi chiến lược, quản trị rủi ro chính sách và xử lý bài toán kiến trúc thực tế. Được cấu trúc theo chuẩn STAR (Situation - Task - Action - Result) phục vụ portfolio chuyên môn và phỏng vấn nghề nghiệp (Senior PM / Product Lead).
