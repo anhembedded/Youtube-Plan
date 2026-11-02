@@ -150,16 +150,15 @@ The central fatal assumption of the Churn & Burn model is that estimated earning
 #### The Withholding and Clawback Clause (Fact, SRC-16, SRC-17):
 - Under Google AdSense Terms of Service §5 and official YouTube Partner Program policy:
   > *"Participants of the YouTube Partner Program are no longer entitled to earn any revenue if their channel is terminated. We may also withhold unpaid earnings and refund advertisers or viewers for purchases where appropriate and possible."*
-- If a channel receives 3 copyright strikes, is terminated, or is demonetized for Reused Content (C5 b) or Inauthentic Content (C5 c) before the 21st of the payout month:
-  - Estimated earnings for the current month are immediately zeroed out.
-  - Finalized unpaid earnings from the previous month are frozen, withheld, and refunded to advertisers.
-  - The creator receives **0 VNĐ**.
+- Payout outcomes depend strictly on the enforcement action (Fact, SRC-16; Community data, SRC-15, SRC-18):
+  - **Case 1: Channel Termination (3 DMCA strikes or severe deceptive practices):** All pending earnings—including previously finalized AdSense balances—are frozen, revoked, and refunded to advertisers. The creator receives **0 VNĐ**.
+  - **Case 2: Demonetization for Reused Content (YPP removal without termination):** Finalized earnings already transferred to AdSense between the 7th and 12th may still pay out on the 21st, but all unfinalized estimated earnings accumulated in YouTube Studio for the current month are zeroed out and forfeited.
 
 #### Detection Window vs Traffic Velocity:
-- Re-up channels that achieve tens of millions of views do not fly under the radar. High traffic automatically triggers two lethal detection mechanisms:
-  1. **Automated Monthly YPP Audits:** YouTube algorithms re-evaluate monetized channels using advanced machine-learning vision models that detect reused video fragments regardless of mirror flips or speed warps (Fact, SRC-5, SRC-15).
-  2. **Overseas MCN Copyright Crawlers:** Chinese production houses and short-drama creators (e.g. Kuaishou Drama, Tencent, Douyin agencies) partner with international rights agencies (e.g. Collab Asia, Believe) that actively crawl YouTube to issue automated DMCA takedowns (Fact, SRC-18).
-- Community post-mortem data indicates that **over 85% to 90% of Douyin re-upload channels are caught and terminated before completing their second payment cycle** (Fact, SRC-15, SRC-18). The creator holding 200M VNĐ on screen on Day 15 almost invariably loses everything on Day 18.
+- Re-up channels that achieve tens of millions of views face immediate algorithmic and rights-holder scrutiny:
+  1. **Automated Machine Moderation Scale (Fact, SRC-19):** According to Google's Transparency Report, over 90% of platform removals and channel terminations are executed automatically by machine learning algorithms without human intervention, heavily targeting spam, repetitive content, and deceptive practices.
+  2. **Overseas Rights Holders & MCN Crawlers (Fact, SRC-18):** Chinese media companies and short-drama platforms (ByteDance, Kuaishou, Tencent Video, ReelShort/Crazy Maple Studio, DramaBox/Dianzhong) actively deploy international digital rights agencies (e.g. AIPLEX, Collab Asia, YoYo Television) using automated scrapers and Content ID to file DMCA takedowns against unauthorized YouTube uploads.
+- **Community Empirical Survival Data (SRC-15, SRC-18):** While Google does not publish internal survival statistics specifically for re-up channels, creator post-mortems and practitioner retrospectives on Vietnamese MMO forums (mmo4me) and creator subreddits (`r/PartneredYoutube`) report that **an estimated 85% to 90% of high-velocity re-up channels are flagged, demonetized, or terminated before completing their second payment cycle**. The creator who sees a 200M VNĐ estimate in YouTube Studio on Day 15 faces extreme odds of account action before the funds ever clear into a bank account.
 
 ### 5.4 Hidden infrastructure costs and solo creator identity destruction
 Operating Churn & Burn as an ongoing business requires treating channels as disposable consumables. However, this is impossible for a solo creator without black-market infrastructure:
@@ -258,3 +257,4 @@ How the YouTube recommendation engine treats this format (Fact, SRC-7):
 - **SRC-16:** Google AdSense Terms of Service (§5: Termination, cancellation, and suspension; invalid activity withholding and advertiser refunds) (Checked 2026-11-02).
 - **SRC-17:** YouTube Help, "Channel terminations & payment withholding policy in YPP" (Checked 2026-11-02).
 - **SRC-18:** MMO market survey data: Pre-monetized channel pricing, aged AdSense market rates, proxy/identity costs, and re-up channel survival rates (Checked 2026-11-02).
+- **SRC-19:** Google Transparency Report, "YouTube Community Guidelines Enforcement: Channel Removals & Automated Detection" (Checked 2026-11-02).
