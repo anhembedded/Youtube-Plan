@@ -16,30 +16,23 @@ Sau khi chủ dự án ban hành quyết định [D-002](../../../../Docs/Decisi
 
 Tuy nhiên, chủ dự án bắt đầu từ con số 0, vận hành một mình (Solo Owner) và chưa từng thiết lập dây chuyền sản xuất video tài liệu này bao giờ. Vùng chưa rõ **G4 (Bộ công cụ sản xuất)** và ràng buộc **C2 (Ngân sách công cụ hàng tháng)** hiện vẫn đang để ngỏ.
 
-### 1.2 Bóc tách 5 vấn đề cốt lõi cần giải quyết (The Core Problems)
-Để biến hồ sơ thảm họa thám hiểm thành video tài liệu hoàn chỉnh, chủ dự án đối mặt với 5 rào cản kỹ thuật và vận hành:
-1. **Rào cản Bất đồng Ngôn ngữ & Nguy cơ Bịa đặt Số liệu (Translation & Hallucination Problem):**
-   - *Vấn đề:* Chủ dự án không biết tiếng Trung ([Clarify Q-006](../../../../Docs/README.md#5-open-question-register)), trong khi tài liệu gốc từ `8264.com` chứa nhiều từ lóng dã ngoại, báo cáo khí tượng phức tạp và địa danh địa phương.
-   - *Nguy cơ:* Khán giả Âu Mỹ cực kỳ khắt khe về tính chân thực. Nếu công cụ dịch làm sai lệch hoặc tự bịa (hallucinate) độ cao ngọn núi, tọa độ, nhiệt độ hoặc thuật ngữ y khoa sinh tồn (*Hypothermia, Paradoxical Undressing*), kênh sẽ mất uy tín và thất bại ngay lập tức ([Approach R-8](../../../../Docs/Project-Management/Initiation-phase/Approach.md#7-risk-register), [Clarify A4](../../../../Docs/Project-Management/Initiation-phase/Clarify/Clarify.md#52-assumptions)).
-2. **Yêu cầu Kể chuyện Chuyên nghiệp Phương Tây (Narrative Gap):**
-   - *Vấn đề:* Báo cáo điều tra tai nạn gốc chỉ là biên bản kỹ thuật khô khan. Để giữ chân người xem suốt 15–20 phút (đạt AVD $\ge 8$–10 phút), kịch bản phải được tái cấu trúc thành một câu chuyện kịch tính 3 hồi chuẩn văn phong tài liệu phương Tây, có Hook 30 giây đầu đánh vào bản năng sinh tồn.
-3. **Bài toán Tái hiện Không gian Hiểm trở & Bẫy Bản quyền Hình ảnh (Visual & Copyright Problem):**
-   - *Vấn đề:* Các vụ thảm họa leo núi, lặn hang động hay vượt sa mạc xảy ra ở nơi hiểm trở, không có sẵn video hiện trường. Nếu lấy ảnh chụp báo chí hay ảnh cứu hộ trên mạng, kênh sẽ bị dính khiếu nại bản quyền hoặc bị xóa kênh ([Approach R-2](../../../../Docs/Project-Management/Initiation-phase/Approach.md#7-risk-register), vi phạm [Clarify C1](../../../../Docs/Project-Management/Initiation-phase/Clarify/Clarify.md#51-constraints)).
-   - *Thách thức:* Phải tìm giải pháp hiển thị địa hình 3D và không khí hiểm nguy một cách trực quan, sinh động mà tuyệt đối an toàn 100% về mặt bản quyền.
-4. **Nút thắt Quỹ Thời gian Solo Creator (Solo Capacity Bottleneck):**
-   - *Vấn đề:* Chủ dự án chỉ có quỹ thời gian giới hạn $\le 14$ giờ/tuần ([Clarify C3](../../../../Docs/Project-Management/Initiation-phase/Clarify/Clarify.md#51-constraints)). Nếu chọn các công cụ quá phức tạp (như tự học dựng 3D Blender/Unreal, tự cắt gọt thủ công hàng trăm giờ), hệ thống sẽ bị vỡ trận vì kiệt sức ([System-Thinking v2.0](../../../../Docs/Project-Management/Initiation-phase/Discover/System-Thinking.md)).
-5. **Giới hạn Ngân sách Vận hành Hàng tháng (Budget Constraint):**
-   - *Vấn đề:* Kênh mới bắt đầu từ số 0, chưa có doanh thu. Ngân sách công cụ hàng tháng (C2) chưa được thiết lập và không được phép chi tiêu lãng phí vào các phần mềm đắt đỏ vượt quá khả năng tài chính của chủ dự án.
+### 1.2 Bóc tách 5 vấn đề cốt lõi cần giải quyết (The 5 Core Problems — PRB)
+Toàn bộ rào cản kỹ thuật và vận hành được định danh từ `PRB-1` đến `PRB-5`:
+1. **PRB-1 (Bất đồng Ngôn ngữ & Chống Bịa số liệu):** Chủ dự án không biết tiếng Trung (Q-006). Tài liệu `8264.com` nhiều tiếng lóng dã ngoại, báo cáo khí tượng. Nếu dịch sai hoặc bịa số liệu độ cao, tọa độ, nhiệt độ hoặc triệu chứng sốc nhiệt/hạ thân nhiệt (*Hypothermia, Paradoxical Undressing*), kênh sẽ mất uy tín (R-8, A4).
+2. **PRB-2 (Tái cấu trúc Kịch bản Kể chuyện):** Báo cáo điều tra tai nạn chỉ là biên bản sự vụ khô khan. Cần chuyển hóa thành kịch bản tài liệu 15–20 phút (2.200–2.800 từ) có cấu trúc 3 hồi chặt chẽ, nhịp độ dồn dập (pacing 135–150 wpm) và Hook 30s đầu giữ chân người xem đạt AVD $\ge 8$–10 phút (O1, AC1, A1).
+3. **PRB-3 (Tái hiện Không gian 3D & Bản quyền Visual):** Thảm họa xảy ra ở nơi hiểm trở, không có video ghi hình. Nếu lấy ảnh báo chí/cứu hộ trên mạng sẽ dính Copyright Strike hoặc vi phạm chính sách hiển thị tai nạn phản cảm (C1, R-2). Phải tái hiện không gian 3D và không khí hiểm trở an toàn bản quyền 100%.
+4. **PRB-4 (Âm thanh Thuyết minh Phim Tài liệu):** Phim tài liệu sinh tồn đòi hỏi giọng đọc trang nghiêm, trầm ấm, có khoảng lặng kịch tính, phát âm chuẩn địa danh và đạt chuẩn phát thanh quốc tế (-14 LUFS). Giọng đọc robot thiếu cảm xúc sẽ khiến khán giả thoát video ngay phút đầu (A1, O1).
+5. **PRB-5 (Nút thắt Quỹ Thời gian Solo C3 & Ngân sách C2):** Chủ dự án chỉ có tối đa 14 giờ/tuần (C3). Nếu quy trình dựng phim đòi hỏi 25–30 giờ/video, dự án sẽ vỡ trận. Đồng thời, ngân sách hàng tháng (C2) chưa xác lập, không được phép chi tiêu lãng phí trước khi có doanh thu.
 
 ---
 
-## 2. Tiêu chí Đánh giá Lựa chọn Giải pháp (Evaluation Criteria)
-Mọi giải pháp công nghệ được đưa vào khảo sát bắt buộc phải được cân đo theo 5 tiêu chí nhất quán:
-1. **Độ chính xác kỹ thuật (Accuracy & Anti-Hallucination):** Khả năng giữ đúng 100% số liệu thực tế từ hồ sơ gốc.
-2. **Chất lượng biểu đạt (Aesthetic & Production Value):** Đạt chuẩn tài liệu quốc tế về âm thanh (-14 LUFS), văn phong tiếng Anh tự nhiên và hình ảnh điện ảnh.
-3. **Hiệu suất thời gian solo (Time-to-Produce):** Giúp hoàn thành video trong quỹ thời gian $\le 14$ giờ/tuần.
-4. **An toàn bản quyền & Pháp lý (Copyright & Policy Compliance):** Tuân thủ 100% quy định thương mại của YouTube, không vi phạm Reused Content hay bản quyền bên thứ ba.
-5. **Chi phí hàng tháng (Cost & ROI):** Tối ưu hóa giữa chi phí bỏ ra và giá trị thu lại, có lộ trình từ tiết kiệm sang nâng cao.
+## 2. Tiêu chí Đánh giá Lựa chọn Giải pháp (The 5 Evaluation Criteria — CR)
+Mọi giải pháp công nghệ được đưa vào khảo sát bắt buộc phải được cân đo theo 5 tiêu chí định danh `CR-1` đến `CR-5`:
+1. **CR-1 (Độ chính xác kỹ thuật — Accuracy & Anti-Hallucination):** Tỷ lệ % số liệu kỹ thuật (độ cao, tọa độ, nhiệt độ, bệnh lý) trùng khớp hoàn toàn với hồ sơ thực địa; tỷ lệ bịa đặt số liệu = 0%.
+2. **CR-2 (Chuẩn mực biểu đạt — Aesthetic & Production Value):** Đạt chuẩn tài liệu quốc tế về âm thanh (-14 LUFS), văn phong tiếng Anh tự nhiên và hình ảnh điện ảnh.
+3. **CR-3 (Hiệu suất thời gian solo — Time Efficiency):** Giúp hoàn thành video trong quỹ thời gian $\le 14$ giờ/tuần của chủ dự án.
+4. **CR-4 (An toàn bản quyền & Pháp lý — Compliance & Legal):** Tuân thủ 100% quy định thương mại của YouTube, không vi phạm Reused Content hay bản quyền bên thứ ba.
+5. **CR-5 (Tính bền vững chi phí — Cost Viability & Budget C2):** Tối ưu hóa giữa chi phí bỏ ra và giá trị thu lại, có lộ trình từ tiết kiệm sang nâng cao.
 
 ---
 
