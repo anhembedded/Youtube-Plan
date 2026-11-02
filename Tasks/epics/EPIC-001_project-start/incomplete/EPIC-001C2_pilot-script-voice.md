@@ -12,7 +12,7 @@
 ## 1. Context and problem (Bối cảnh và Vấn đề)
 
 ### 1.1 Bối cảnh thực tế (Context)
-Dự án đã khóa cứng dữ kiện kỹ thuật và dòng thời gian thảm họa Ngao Thái Xuyên Việt tháng 5/2021 tại [S1_ao-tai-fact-freeze.md](../../../../Docs/Project-Management/Initiation-phase/De-risk/S1_ao-tai-fact-freeze.md) (Spike S-1).
+Bảng dữ kiện có nguồn của vụ Bạch Ngân 22/5/2021 nằm ở [S1_baiyin-fact-freeze.md](../../../../Docs/Project-Management/Initiation-phase/De-risk/S1_baiyin-fact-freeze.md) (Spike S-1 v3, Sourced Draft). Kịch bản v2 đã viết từ bảng đó.
 
 Bước tiếp theo của Pilot Video là chuyển hóa bảng số liệu thô này thành **Kịch bản Phim Tài liệu Tiếng Anh Hoàn chỉnh** (thời lượng 12–15 phút, ~2.200–2.500 từ) và sản xuất bản thu âm thuyết minh Voiceover chất lượng cao.
 
@@ -31,7 +31,7 @@ Bước tiếp theo của Pilot Video là chuyển hóa bảng số liệu thô 
 ---
 
 ## 3. Acceptance criteria (Tiêu chí nghiệm thu task)
-- [x] **Tiêu chí 1 (Kịch bản 3 hồi hoàn chỉnh):** Soạn thảo kịch bản tiếng Anh 12–15 phút (~2.200–2.500 từ) vụ thảm họa Ngao Thái 2021 dựa trên Fact Freeze Table.
+- [x] **Tiêu chí 1 (Kịch bản 3 hồi v2):** Soạn thảo kịch bản tiếng Anh vụ Bạch Ngân 2021 dựa trên S-1 v3. Kết quả: 1.043 từ (đếm thật), khoảng 7 phút ở 145 từ/phút (ước tính), ngắn hơn mục tiêu 12–15 phút cũ; owner quyết định có mở rộng không.
 - [x] **Tiêu chí 2 (Kiểm toán Từ vựng An toàn & Hook 30s):** Rà soát kịch bản đối chiếu Bảng từ khóa LEX-1..5; đảm bảo 30 giây đầu không chứa từ cấm kỵ.
 - [ ] **Tiêu chí 3 (Bản thu âm Voiceover ElevenLabs):** Thiết lập thông số Stability (0.45), Clarity (0.75), chèn dấu ngắt thở và xuất file audio hoàn chỉnh đạt chuẩn -14 LUFS.
 - [x] **Tiêu chí 4 (Tài liệu hóa Spike S-2):** Ban hành tài liệu `Docs/Project-Management/Initiation-phase/De-risk/S2_pilot-script-voice.md`, cập nhật `De-risk.md` và bảo đảm `python .github/scripts/check_docs.py` đạt 0 lỗi.

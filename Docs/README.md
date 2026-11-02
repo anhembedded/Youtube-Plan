@@ -7,7 +7,7 @@
 | Blocking | Không có |
 | Done | Quy trình làm việc được chấp thuận ([PRO-001](../Tasks/proposal/PRO-001.md), 2026-10-29); Chuyển đổi sang solo owner project (2026-11-02); Gate 1 Charter được owner phê duyệt (2026-11-02); Xác nhận tiêu chí Q-011; Chốt quyết định [D-002](Decisions/D-002_select-amn1-extreme-survival-niche.md) chọn ngách **AMN-1** (2026-11-02); Gate 2 được phê duyệt (2026-11-02); Bản nháp Spikes S-1 đến S-3 (bảng dữ kiện, kịch bản, preset và prompt) — chưa có vật chứng thật; C3 = 14 giờ/tuần (2026-11-02) |
 | Biggest risk | R-1: Bị từ chối bật kiếm tiền do vi phạm Reused Content / Inauthentic Content ([Approach §7](Project-Management/Initiation-phase/Approach.md#7-risk-register)) |
-| Next | (1) Owner mở bản gốc báo cáo (SRC-45) để xác nhận S-1 v3; (2) kiểm tra trùng lặp với các video đã có (S-1 v3 §4); (3) viết lại kịch bản S-2 và preset S-3 cho vụ mới; (4) owner tạo file thật và bấm giờ (EPIC-001C). Chi tiền cho công cụ cần owner duyệt và chốt C2 (Q-002) |
+| Next | (1) Owner mở bản gốc báo cáo (SRC-45) để xác nhận S-1 v3; (2) kiểm tra trùng lặp với các video đã có (S-1 v3 §4); (3) duyệt kịch bản S-2 v2 và thiết kế S-3 v2 (đã viết, Blueprint Ready); (4) owner tạo file thật và bấm giờ (EPIC-001C). Chi tiền cho công cụ cần owner duyệt và chốt C2 (Q-002) |
 
 ## 2. Document map
 | Tài liệu | Giai đoạn | Trạng thái |
@@ -26,8 +26,8 @@
 | [De-risk](Project-Management/Initiation-phase/De-risk/De-risk.md) | 3 De-risk | 0.2 In progress |
 | [Spike S-1 (Baiyin Fact Freeze v3)](Project-Management/Initiation-phase/De-risk/S1_baiyin-fact-freeze.md) | 3 De-risk | Sourced Draft — chờ owner đối chiếu bản gốc (SRC-45) |
 | [Spike S-1 v1–v2 (Ao Tai, lịch sử)](Project-Management/Initiation-phase/De-risk/S1_ao-tai-fact-freeze.md) | 3 De-risk | Đã bỏ (D-004) |
-| [Spike S-2 (Pilot Script & Voiceover)](Project-Management/Initiation-phase/De-risk/S2_pilot-script-voice.md) | 3 De-risk | Blueprint Ready — chưa có file audio |
-| [Spike S-3 (3D Maps & AI Visuals)](Project-Management/Initiation-phase/De-risk/S3_pilot-map-visual.md) | 3 De-risk | Blueprint Ready — chưa có clip/ảnh thật |
+| [Spike S-2 (Pilot Script & Voiceover)](Project-Management/Initiation-phase/De-risk/S2_pilot-script-voice.md) | 3 De-risk | Blueprint Ready (v2 cho vụ Bạch Ngân) — chưa có file audio |
+| [Spike S-3 (3D Maps & AI Visuals)](Project-Management/Initiation-phase/De-risk/S3_pilot-map-visual.md) | 3 De-risk | Blueprint Ready (v2 cho vụ Bạch Ngân) — chưa có clip/ảnh thật |
 | [Spike S-4 (Pilot Assembly & Timebox)](Project-Management/Initiation-phase/De-risk/S4_pilot-assembly-timebox.md) | 3 De-risk | Blueprint Ready — chờ owner bấm giờ |
 | [Spike S-5 (YouTube Studio Audit)](Project-Management/Initiation-phase/De-risk/S5_youtube-studio-audit.md) | 3 De-risk | Protocol Ready — chờ file MP4 |
 | Plan | 4 Plan | Chưa bắt đầu |

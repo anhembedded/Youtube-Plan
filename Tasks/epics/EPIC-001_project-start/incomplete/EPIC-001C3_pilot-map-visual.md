@@ -31,9 +31,9 @@ Dự án đã có Fact Freeze Table ([S1_ao-tai-fact-freeze.md](../../../../Docs
 ---
 
 ## 3. Acceptance criteria (Tiêu chí nghiệm thu task)
-- [ ] **Tiêu chí 1 (Template 3 Đường bay Google Earth Studio):** Xuất 3 video 3D sa bàn: (1) Toàn cảnh dãy Tần Lĩnh; (2) Bay bám sống núi Liangtou Shan; (3) Zoom điểm tai nạn dốc đá Ta'erhuang Scree Slope có attribution.
-- [ ] **Tiêu chí 2 (Bộ Prompt Mẫu & Thư viện Visual AI):** Thiết lập công thức prompt chuẩn phong cách Dark Cinematic Concept Art và tạo bộ 30 ảnh minh họa cho kịch bản.
-- [ ] **Tiêu chí 3 (Kiểm toán Thư mục Tài nguyên Sạch):** Xác nhận 100% file visual nằm trong 2 thư mục nội bộ `01_GE_Renders` và `02_AI_Visuals`, không có bất kỳ file ảnh tải từ internet.
+- [ ] **Tiêu chí 1 (Template 3 Đường bay Google Earth Studio):** Xuất 3 video 3D sa bàn: (1) Bay xuống khu thắng cảnh Hoàng Hà Thạch Lâm; (2) Bám tuyến chạy từ xuất phát qua CP3 tới đích; (3) Zoom đoạn CP2 đến CP4; có ghi nguồn dữ liệu. Thiết kế ở S-3 v2.
+- [ ] **Tiêu chí 2 (Bộ Prompt Mẫu & Thư viện Visual AI):** Thiết lập công thức prompt chuẩn phong cách Dark Cinematic Concept Art và tạo 6 ảnh minh họa cho kịch bản v2 (S-3 v2 §2.3).
+- [ ] **Tiêu chí 3 (Kiểm toán Thư mục Tài nguyên Sạch):** Xác nhận 100% file visual nằm trong các thư mục tự tạo (AST-1, AST-2), không có bất kỳ file ảnh tải từ internet.
 - [x] **Tiêu chí 4 (Tài liệu hóa Spike S-3):** Ban hành tài liệu `Docs/Project-Management/Initiation-phase/De-risk/S3_pilot-map-visual.md`, cập nhật `De-risk.md` và bảo đảm `python .github/scripts/check_docs.py` đạt 0 lỗi.
 
 ---
