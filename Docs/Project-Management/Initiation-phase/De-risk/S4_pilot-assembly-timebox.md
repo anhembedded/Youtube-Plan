@@ -35,13 +35,13 @@ Việc mua gói, tạo tài khoản và chọn công cụ là quyết định c�
 | Khâu | Việc cụ thể | Phút thực tế (owner) | Chờ máy (phút) | Ghi chú |
 | :--- | :--- | :---: | :---: | :--- |
 | 1 | Đọc lại S-1 v3 và S-2 v2, sửa câu sai nếu có | | | |
-| 2 | Tạo giọng đọc (có thể theo từng câu để tránh tạo lại cả bài) | | | |
+| 2 | Tạo giọng đọc (có thể theo từng câu để tránh tạo lại cả bài) | 17 | dưới 1 | Owner tự ước, 2026-11-02: 5 phút tạo cả bài và 12 phút nghe lại toàn bộ để kiểm tra. Chờ máy: dưới 30 giây mỗi lần tạo theo lời owner |
 | 3 | Dựng ba clip bản đồ theo S-3 v2 §1 | | | |
 | 4 | Tạo và chọn sáu ảnh theo S-3 v2 §2 | | | |
 | 5 | Lắp timeline: giọng, bản đồ, ảnh, nhạc nền, phụ đề | | | |
 | 6 | Chỉnh âm thanh, đo độ ồn, xuất MP4 | | | |
 | 7 | Kiểm tra lần cuối theo [S-5 v2](S5_youtube-studio-audit.md) §1 | | | |
-| **Tổng** | | | | So với C3: 14 giờ = 840 phút |
+| **Tổng** | | | | So với C3: 14 giờ = 840 phút. Mới có khâu 2 (17 phút); các khâu khác để trống |
 
 Từ tổng này, owner kết luận hai điều: video đầu mất bao lâu, và video thứ hai ước mất bao lâu (sau khi biết khâu nào chậm). Chỉ số của video thứ hai là ước tính của owner, ghi nhãn Assumption.
 
@@ -66,6 +66,6 @@ Từ tổng này, owner kết luận hai điều: video đầu mất bao lâu, v
 ## 4. Kết quả và đánh giá
 
 - **Đã làm (bản giấy):** quy trình đo, bảng ghi trống, điều kiện bắt đầu, quy tắc cắt khi vượt 14 giờ.
-- **Số đo thật:** chưa có. Không có số giờ hay số tiền nào trong tệp này là số đo.
+- **Số đo thật:** mới có khâu 2 (giọng đọc): 17 phút theo ước tính của owner (5 tạo + 12 nghe lại). Các khâu khác chưa có. Không có số giờ hay số tiền nào trong tệp này là số đo.
 - **Rủi ro biết trước:** chưa chọn và chưa mua công cụ nào; toạ độ camera còn TODO; DaVinci Free chưa thử với yêu cầu âm thanh.
 - **Verdict:** **PROTOCOL READY.** Chỉ chuyển sang Confirmed khi owner điền hai bảng ở §2 và §3 bằng số thật và có file MP4 hoàn chỉnh.
