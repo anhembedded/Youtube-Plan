@@ -5,7 +5,7 @@
 | Version | 0.6 (In progress) |
 | Status | 🟡 Gate 3 đang thực hiện: owner duyệt vụ Bạch Ngân 22/5/2021 (D-005); S-1 v3 là bảng dữ kiện có nguồn (Sourced Draft), chờ owner đối chiếu bản gốc; S-2 đến S-5 chỉ có blueprint cũ cho vụ Ngao Thái, phải làm lại; không spike nào có vật chứng thật |
 | Inputs | [Clarify v1.4](../Clarify/Clarify.md) · [Discover v1.0](../Discover/Discover.md) · [System-Thinking v2.0](../Discover/System-Thinking.md) · [AI-Tools-Benchmark v2.1](../Discover/AI-Tools-Benchmark.md) · [YouTube-Policies-Compliance v1.0](../Discover/YouTube-Policies-Compliance.md) |
-| Next step | (1) Owner mở bản gốc báo cáo (SRC-45) và xác nhận các dòng nêu ở S-1 v3 §1; (2) xem video của Fascinating Horror để kiểm tra mức trùng lặp; (3) xem kịch bản S-2 v2 và thiết kế S-3 v2, quyết định có mở rộng kịch bản lên 13–15 phút không; (4) owner tạo file thật và bấm giờ cho S-2 đến S-4 |
+| Next step | (1) Owner mở bản gốc báo cáo (SRC-45) và xác nhận các dòng nêu ở S-1 v3 §1; (2) xem video của Fascinating Horror để kiểm tra mức trùng lặp; (3) xem kịch bản S-2 v2 và thiết kế S-3 v2, nghe thử và quyết định có cắt đoạn lặp ý không; (4) owner tạo file thật và bấm giờ cho S-2 đến S-4 |
 
 **Revision history**
 
@@ -38,7 +38,7 @@ Toàn bộ các rủi ro ưu tiên cao nhất (`R-1, R-2, R-3, R-4, R-6, R-8`) �
 | Mã Spike | Tên Thử nghiệm Kỹ thuật (Spike) | Rủi ro liên kết | Mục tiêu đo đạc & Tiêu chuẩn thành công | Trạng thái |
 | :---: | :--- | :---: | :--- | :---: |
 | [S-1](S1_baiyin-fact-freeze.md) | **Bảng dữ kiện có nguồn: giải chạy 100 km Hoàng Hà Thạch Lâm, Bạch Ngân, 22/5/2021** (v1–v2 vụ Ngao Thái: [lịch sử](S1_ao-tai-fact-freeze.md)) | R-8, A4, R-1 | Mỗi dòng dữ kiện có nhãn và mã nguồn; số liệu chính khớp giữa báo cáo và ít nhất một nguồn độc lập; mâu thuẫn được liệt kê. | 🟡 Sourced Draft — chờ owner đối chiếu bản gốc |
-| [S-2](S2_pilot-script-voice.md) | **Kịch bản tiếng Anh 3 hồi cho vụ Bạch Ngân (v2) và thông số giọng đọc** | R-1, R-6 | Kịch bản 1.043 từ, có bảng đối chiếu F-nn; chưa có audio, chưa đo LUFS | Blueprint Ready |
+| [S-2](S2_pilot-script-voice.md) | **Kịch bản tiếng Anh 3 hồi cho vụ Bạch Ngân (v2) và thông số giọng đọc** | R-1, R-6 | Kịch bản 1.890 từ (ước tính 13,0 phút), có bảng đối chiếu F-nn; chưa có audio, chưa đo LUFS | Blueprint Ready |
 | [S-3](S3_pilot-map-visual.md) | **Ba góc máy bản đồ và sáu cảnh ảnh AI cho vụ Bạch Ngân (v2)** | R-2, C1 | Chưa có clip hay ảnh thật; toạ độ camera còn TODO | Blueprint Ready |
 | [S-4](S4_pilot-assembly-timebox.md) | **Dựng phim DaVinci Resolve & Đo đạc Quỹ thời gian Solo C3** | R-3, R-4, C3 | Khung quy trình 8.5h định mức; chờ owner thao tác trên DaVinci để bấm giờ thực tế. | 🟡 Blueprint Ready |
 | [S-5](S5_youtube-studio-audit.md) | **Thẩm định YouTube Studio: Bản quyền, Nhãn AI & Đô la Xanh** | R-1, R-6, C5 | Phác đồ kiểm tra 0 claim, nhãn AI & Green Dollar; chờ file MP4 để upload thu thập vật chứng. | 🟡 Protocol Ready |

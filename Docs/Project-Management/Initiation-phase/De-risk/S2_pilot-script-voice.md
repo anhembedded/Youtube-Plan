@@ -40,19 +40,29 @@ And yet, by noon the next day, twenty-one of those runners would not come home.
 
 This is the story of those warnings... and of one checkpoint, high on the route, that had no supply point and almost no one to help.
 
-### ACT 1 — The race and the route
+Stay with it to the end. Because the question at the heart of this story is not "what happened". It is "who could have stopped it, and when".
+
+### ACT 1 — The race, and the people behind it
 
 *(Hình: preset CAM-1 rồi CAM-2 theo hồ sơ S-3. Đồ họa mặt cắt độ cao.)*
 
-The race was held in the Yellow River Stone Forest scenic area, in Jingtai County, in the city of Baiyin. It was a local sports event, run by a company working with the scenic area and the local government.
+The race was held in the Yellow River Stone Forest scenic area, in Jingtai County, in the city of Baiyin.
+
+It is worth understanding who stood behind it, because that is where the story ends up.
+
+On paper, the race had several layers. The city's party committee and government were the host. The city sports bureau and the county government took charge of it. The scenic area's management office carried it out on the ground. And the day-to-day operator was a private sports and culture company.
+
+Hold on to that list. When the investigators later asked who was responsible, it would be a long answer.
 
 Across three events, nearly two thousand people took part. In the one-hundred-kilometre race, one hundred and eighty-seven people signed up, and one hundred and seventy-two started.
 
-The official course measured just over ninety-six kilometres. It started at fifteen hundred and ninety-five metres above sea level, climbed through nine checkpoints, and finished at a square at thirteen hundred and fifty-eight metres.
+The official course measured just over ninety-six kilometres. It began at fifteen hundred and ninety-five metres above sea level, passed through nine checkpoints, and finished in a square at thirteen hundred and fifty-eight metres.
 
 Most of the route was not remarkable. But one stretch was.
 
-Between the second and the fourth checkpoint, the course ran fourteen kilometres, and its highest point reached twenty-two hundred and thirty metres. The checkpoint in the middle of that stretch, checkpoint three, was the only one on the whole route with no supply point.
+Between the second and the fourth checkpoint, the course ran fourteen kilometres, and its highest point reached twenty-two hundred and thirty metres. The second checkpoint sat at about thirteen hundred metres. The third, in the middle of that stretch, stood at twenty-two hundred.
+
+So the runners had to climb nearly a kilometre in altitude between two checkpoints. And checkpoint three, at the top, was the only one on the whole route with no supply point.
 
 Remember that number: fourteen kilometres. We will come back to it.
 
@@ -68,51 +78,108 @@ But an official investigation, published afterwards, found a clear problem. The 
 
 And the rules of the race made it worse. Windproof and warm clothing were not on the mandatory gear list, even though this was a high-altitude race. Most runners wore short sleeves and shorts. Most carried nothing to keep warm.
 
-At about ten-thirty, it began to rain. The temperature fell. On the higher stretch, the wind averaged force six to seven, with gusts of force eight to nine. And the report notes that the felt temperature, with wind and rain on wet skin, dropped to between minus five and minus three degrees Celsius around noon.
+Think about what that means. The people who knew the forecast were not on the mountain. The people on the mountain had been given no reason to carry anything for it.
+
+At nine, the race began. At about ten-thirty, it began to rain.
+
+The temperature fell by four to eight degrees. The strongest rain came between eleven and twelve. On the higher stretch, the wind averaged force six to seven, with gusts of force eight to nine. And the report notes that the felt temperature, with wind and rain on wet skin, dropped to between minus five and minus three degrees Celsius around noon.
 
 Here, the report is careful. It does not call this extreme weather. It says the weather did not meet the standard for an extreme weather event... but that it had a major impact on a race like this one.
 
 That is the point of this story. Not a rare storm, but ordinary mountain weather meeting a race that was not ready for it.
 
-By late morning, one hundred and thirty-one runners were on that fourteen-kilometre stretch, with no supply point.
+Between ten and just after eleven, all one hundred and seventy-two runners passed the first checkpoint. Then, between ten forty-two and eleven forty-six, one hundred and thirty-one of them passed the second, and turned onto that fourteen-kilometre stretch.
+
+One hundred and thirty-one people. Fourteen kilometres. Rain, wind, and thin clothing. And no supply point at the top.
 
 At eleven fifty, a runner's GPS sent a call for help. Nobody answered.
 
-At about twelve seventeen, the organisers began to receive calls. At twelve fifty-six, the county emergency line received one too.
+At twelve seventeen, the organisers began to receive calls for help. At twelve thirty, a photograph appeared of ten people huddled together to keep warm. At twelve fifty-six, the county emergency line received a call from a runner.
 
-By about two in the afternoon, many runners were quitting. The race was disrupted. But no announcement was ever made to stop it.
+So by one in the afternoon, the organisers knew. The police knew. A photograph of runners huddling together for warmth was already out.
+
+Around ten past one, a volunteer rescuer lost body heat on the mountain, and was himself rescued by someone else. Think about that for a moment. Even the people sent to help were now in danger.
+
+At about two o'clock, many runners began to quit. The race was disrupted. But no announcement was ever made to stop it.
 
 From two twenty-seven until sixteen eighteen, only four runners passed checkpoint three.
 
+Four runners, in nearly two hours, where earlier the stream of runners had been continuous.
+
 *(Âm thanh: ngắt một nhịp, im lặng khoảng hai giây.)*
 
-### ACT 3 — The search, and what the report found
+### INTERLUDE — Stop the clock at one o'clock
+
+*(Hình: đồng hồ dừng ở 13:00, danh sách chữ trắng hiện từng dòng trên nền bản đồ.)*
+
+Let us stop the clock at one in the afternoon, and list what was known.
+
+A runner's GPS had sent a call for help more than an hour earlier. The organisers had been receiving calls for forty minutes. The county emergency line had taken a call. A photograph of ten people huddled together was online. Rain had been falling for two and a half hours.
+
+Near the third checkpoint, the air temperature was about four degrees Celsius. And remember, the report separates two numbers: the air temperature, and the felt temperature, which takes wind and rain on wet skin into account. Around noon, between the second and third checkpoints, that felt temperature had fallen to between minus five and minus three.
+
+On the lower part of the course, the wind averaged force four to six, gusting to seven or eight. Higher up, it was stronger, as we heard. The strongest rain fell between eleven and noon, and one station recorded seven point two millimetres. Along the high stretch, between three and five millimetres had fallen in total.
+
+None of those numbers sounds like a disaster. A cold, wet, windy day.
+
+And that is exactly what makes this story hard to forget. Every single piece of information on that list was already available at one o'clock. The race was not stopped at one o'clock. It was not stopped at two. The report says: not in time.
+
+What would you have needed to see, to stop it?
+
+
+### ACT 3 — The search
 
 *(Hình: bản đồ, các mũi tên cứu hộ. Không ảnh người thật.)*
 
 At about three-ten in the afternoon, a local resident reported that two runners had collapsed. At fifteen thirty-four, firefighters set out.
 
-The county party secretary asked for a helicopter. But the helicopter that would normally be available had been sent to an earthquake zone in a neighbouring province. At sixteen fifty, the province arranged a military helicopter... but the weather did not allow it to fly.
+Around the same time, the people in charge were looking for something that could fly.
 
-So the first help came on foot. Around five o'clock, the county party secretary himself led nine villagers up toward the third checkpoint, carrying warm clothing. With firefighters, they found three runners about a kilometre from the checkpoint.
+At sixteen twenty-three, the county party secretary asked for a helicopter. But the helicopter that would normally be available had been sent to an earthquake zone in a neighbouring province. At sixteen fifty, the province arranged a military helicopter... but the weather did not allow it to fly.
 
-By seven in the evening, one hundred and thirty-nine people were safe, and thirty-three were out of contact.
+So the first help came on foot.
 
-The search lasted through the night. Army helicopters began to fly at about six the next morning, and flew twelve sorties. At nine ten, the last missing runner was found. At noon, the rescue was declared over. More than sixteen hundred people had taken part.
+Around five o'clock, the county party secretary himself led nine villagers up toward the third checkpoint, carrying warm clothing. With firefighters, they found three runners about a kilometre from the checkpoint.
+
+By seven in the evening, one hundred and thirty-nine people were safe, and thirty-three were out of contact. At nine twenty-six, firefighters rescued four people near the third checkpoint: three had not survived, and one was injured. At ten twenty, the provincial leaders arrived and set up a command post on site.
+
+The search lasted through the night. At one-thirty in the morning, four more runners were found between the second and third checkpoints. They had not survived. Around two-thirty, an injured runner was found, leaving one person still missing.
+
+Army helicopters began to fly at about six, and flew twelve sorties. At nine ten, the last missing runner was found. At noon, the rescue was declared over.
+
+More than sixteen hundred people had taken part, with more than two hundred vehicles and nine thousand pieces of equipment.
 
 In the end, of the one hundred and seventy-two who started, one hundred and fifty-one were safe or brought back. Twenty-one did not survive, and eight were injured. The report says several of them succumbed to hypothermia, in thin clothes, against wind and rain.
 
+### ACT 4 — What the report found
+
+*(Hình: bản đồ và danh sách chữ trắng trên nền tối. Không ảnh người thật.)*
+
 Then came the question of why.
 
-The investigation named direct failures. Warm gear was not required. Checkpoint three had only two staff, no medical personnel, no rescue equipment, no supply point. Communication was poor. Emergency planning was thin. Warnings were received, and not acted on. Calls for help, and mass withdrawals, did not lead to a decision to stop the race.
+The investigation named direct failures. Warm gear was not required. Checkpoint three had only two staff, no medical personnel, no rescue equipment, no supply point. Communication was poor. Emergency planning was thin. Warnings were received, and not acted on. Calls for help, and mass withdrawals, did not lead to a decision to stop the race in time.
 
-It named deeper causes too. A plan that was rushed and copied from elsewhere. Weak supervision. Volunteer rescue groups called up by verbal agreement. And stretches of the route with weak or no phone signal, and no radio relay.
+It named deeper causes too. A plan that was rushed and copied from elsewhere. Weak supervision after an earlier approval step had been dropped. Volunteer rescue groups called up by verbal agreement. And stretches of the route with weak or no phone signal, and no radio relay.
+
+Read those two lists again, and notice something. None of them is about the weather.
+
+The weather decided the day. But the failures were decided long before: in the rules, in the plan, in the staffing, and in the moments when a message arrived and nobody stopped the race.
 
 The company that ran the race was held directly responsible. Five of its staff were detained, and twenty-seven public officials were disciplined.
+
+Now go back to the list we heard at the start: the city, the county, the sports bureau, the scenic area, the operating company. Five names on one organisation chart.
+
+That is the quiet lesson of the report. When many parties share a race, it is easy for each to assume that someone else is watching the sky, someone else is counting the runners at the top, someone else has the authority to say stop. On the afternoon of the twenty-second of May, the investigators found, nobody did it in time.
+
+The report's findings point at the plan, not at the mountain.
 
 ### Closing
 
 So, three warnings. One checkpoint. And a race that did not stop.
+
+If you remember only numbers, remember these. Fourteen kilometres without a supply point. One hundred and thirty-one runners on that stretch. And nearly four hours between the first call for help, at eleven fifty, and the moment firefighters set out, at three thirty-four.
+
+That gap is the story.
 
 If you ever run, climb, or hike somewhere high, ask four questions before the start. Is warm and waterproof gear required, or only suggested? What is the highest point on the course, and what is there? Who is at that point, and how do they call for help? And who has the power to stop the event... and what makes them do it?
 
@@ -126,6 +193,16 @@ None of these questions are about being brave. They are about being ready.
 | :--- | :--- | :--- |
 | 172 người xuất phát, 9:00, 22/5/2021, 100 km | F-15, F-17, F-25 | |
 | Ba cảnh báo: 16:49, 21:50, 22:16 | F-21 | "26 phút sau" tính từ 21:50 đến 22:16 |
+| Các đơn vị chủ trì, đảm nhận, thực hiện, điều hành | F-16 | Chỉ nêu vai trò, không tên |
+| 10:00 đến 11:03 qua CP1; 10:42 đến 11:46 qua CP2 | F-31, F-32 | |
+| CP2 cao 1.347 m ("khoảng 1.300"), CP3 2.230 m ("2.200") | F-19 | Làm tròn trong lời kể |
+| Nhiệt độ giảm 4 đến 8°C; mưa mạnh nhất 11:00 đến 12:00; trạm đo 7,2 mm; 3 đến 5 mm đoạn cao; gió đoạn thấp cấp 4 đến 6 | F-26, F-27, F-28 | Trạm Thạch Môn; kịch bản chỉ nói "một trạm" |
+| 13:00 gần CP3 khoảng 4°C | F-26 | |
+| 12:30 ảnh mười người ôm nhau | F-34 | |
+| 13:10 một đội viên cứu hộ tình nguyện bị mất nhiệt và được cứu | F-36 | |
+| 21:26 cứu hỏa cứu 4 người; 22:20 lãnh đạo tỉnh lập sở chỉ huy; 1:30 4 người; 2:30 một người bị thương | F-42, F-43 | |
+| "Gần bốn giờ" từ 11:50 đến 15:34 | F-33, F-39 | Tính: 3 giờ 44 phút; dùng giờ của báo cáo |
+| Chuỗi đơn vị cùng chịu trách nhiệm "không ai kịp dừng" | F-16, F-48 | Phần diễn giải của biên kịch, không phải dữ kiện |
 | Cấp cảnh báo thấp nhất (xanh lam) | F-21 | Nguồn SRC-44 cho "thấp nhất" |
 | 187 đăng ký; tuyến 96,07 km; 1.595 m → 1.358 m; 9 điểm kiểm soát | F-17, F-18 | |
 | Đoạn CP2 đến CP4 dài 14 km, cao nhất 2.230 m; CP3 không có điểm tiếp tế | F-20 | |
@@ -166,7 +243,7 @@ Chưa có file audio nào. Mọi giá trị dưới đây là **giá trị thi�
 ## 5. Kết quả và đánh giá
 
 - **Đã làm (bản giấy):** kịch bản 3 hồi và phần kết, dựa hoàn toàn vào S-1 v3, có bảng đối chiếu ở §3.
-- **Số đo thật:** số từ của kịch bản (đếm bằng `wc -w` trên văn bản §2): **1043 từ**. Thời lượng ước tính ở 145 từ/phút: **7.2 phút** (ước tính, chưa đo).
+- **Số đo thật:** số từ của kịch bản (đếm bằng `wc -w` trên văn bản §2): **1890 từ**. Thời lượng ước tính ở 145 từ/phút: **13.0 phút** (ước tính, chưa đo).
 - **Chưa có vật chứng:** chưa có file audio, chưa có LUFS, chưa có thời gian làm thật, chưa ai khác ngoài trợ lý rà soát từ vựng. Kịch bản thừa hưởng độ tin cậy của S-1 v3, là Sourced Draft và owner đã miễn việc đối chiếu bản gốc (SRC-45).
-- **Rủi ro biết trước:** nhiều đoạn dựa vào bản đọc qua công cụ tóm tắt; F-39 và F-29 có nguồn mâu thuẫn; kịch bản dài chưa đạt mục tiêu 13 đến 15 phút nếu số từ thấp hơn mức đó (xem số đo ở trên) — owner quyết định có mở rộng không.
+- **Rủi ro biết trước:** nhiều đoạn dựa vào bản đọc qua công cụ tóm tắt; F-39 và F-29 có nguồn mâu thuẫn; phần mở rộng (Act 1 về các đơn vị chủ trì, Interlude lúc 13:00, đoạn cuối Act 4) dùng thêm dòng F có sẵn và diễn giải của biên kịch, không thêm dữ kiện mới; nếu thấy lặp ý, owner cắt bớt thay vì thêm chi tiết chưa có nguồn.
 - **Verdict:** **BLUEPRINT READY.** Chỉ chuyển sang Confirmed khi owner tạo file audio thật, đo LUFS, nghe thử và ghi thời gian làm thật (EPIC-001C4).
