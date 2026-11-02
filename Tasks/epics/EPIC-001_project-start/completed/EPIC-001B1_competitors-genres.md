@@ -39,4 +39,8 @@ The charter ([Clarify v1.1](../../../../Docs/Project-Management/Initiation-phase
 | 4 | `python .github/scripts/check_docs.py` passes with 0 findings | Done 2026-11-02: verified |
 
 ## Notes (written when done)
-Real data from live YouTube channels was collected and documented in `Discover.md`. True crime / procedural mysteries and Zhihu drama deliver the highest view-to-retention ratios. US market provides 10x-20x higher RPM ($3-$11+) compared to Vietnam ($0.10-$0.50).
+Real data from live YouTube channels was collected and documented in `Discover.md` v0.2:
+- **Key findings:**
+  1. *RPM comparison:* Vietnam RPM is $0.10–$0.50 ($100–$500 per 1M views) vs US RPM of $3.00–$11.00+ ($3,000–$11,000 per 1M views). To reach a $1,000/mo income milestone, a Vietnamese channel needs 2M–10M views/month, whereas a US channel needs only 100K–300K views/month (SRC-12).
+  2. *Top genres:* True Crime / Criminal Cases (Tra Án, Giải Mã Kỳ Án) deliver the highest AVD (40–60 min videos, 50K–250K views/video). Zhihu Revenge Drama delivers the highest comment engagement and viral distribution.
+  3. *5-stage production flow:* Documented technical specifications for solo creator operation (1,500–2,500 word scripts, 30s hook requirement, -15dB to -20dB BGM level below voice, high-contrast karaoke subtitles).
