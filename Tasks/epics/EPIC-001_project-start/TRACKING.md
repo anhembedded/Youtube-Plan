@@ -52,7 +52,7 @@ gantt
 | [EPIC-001B2](completed/EPIC-001B2_system-thinking.md) | Discover — System Thinking: Toàn cảnh 2 chiến lược | `claude/great-albattani-6cukhy` | 🟡 | 🟢 Done | 2026-11-02 |
 | [EPIC-001B3](completed/EPIC-001B3_ai-tools.md) | Discover — Benchmark công cụ AI & chi phí cho AMN-1 | `claude/great-albattani-6cukhy` | 🔴 | 🟢 Done | 2026-11-02 |
 | [EPIC-001B4](completed/EPIC-001B4_youtube-policies.md) | Discover — Chính sách YouTube, Bản quyền & Nhãn AI | `claude/great-albattani-6cukhy` | 🔴 | 🟢 Done | 2026-11-02 |
-| [EPIC-001C1](incomplete/EPIC-001C1_pilot-dossier-fact.md) | De-risk — Khóa dữ kiện Ngao Thái (Spike S-1) | `claude/great-albattani-6cukhy` | 🔴 | 🟡 In progress (mở lại) | — |
+| [EPIC-001C1](incomplete/EPIC-001C1_pilot-dossier-fact.md) | De-risk — Bảng dữ kiện có nguồn vụ Bạch Ngân (Spike S-1 v3) | `claude/great-albattani-6cukhy` | 🔴 | 🟡 In progress (mở lại) | — |
 | [EPIC-001C2](incomplete/EPIC-001C2_pilot-script-voice.md) | De-risk — Kịch bản 3 hồi & Thuyết minh (Spike S-2) | `claude/great-albattani-6cukhy` | 🔴 | 🟡 In progress (mở lại) | — |
 | [EPIC-001C3](incomplete/EPIC-001C3_pilot-map-visual.md) | De-risk — Sa bàn 3D & Visual AI (Spike S-3) | `claude/great-albattani-6cukhy` | 🔴 | 🟡 In progress (mở lại) | — |
 | [EPIC-001C4](incomplete/EPIC-001C4_pilot-assembly-timebox.md) | De-risk — Dựng phim, đo đạc C3 & audit YouTube (Spikes S-4, S-5) | `claude/great-albattani-6cukhy` | 🔴 | 🟡 In progress | — |
@@ -64,6 +64,7 @@ gantt
 
 | Ngày | Hạng mục | Sự kiện và Kết quả |
 | :--- | :--- | :--- |
+| 2026-11-02 | EPIC-001C1 | Owner duyệt vụ Bạch Ngân (D-005); lập S-1 v3, 37 dòng dữ kiện có nguồn; chờ owner đối chiếu bản gốc. |
 | 2026-11-02 | EPIC-001C1 | Owner đổi vụ (D-004 thay D-003); đề xuất vụ Bạch Ngân 22/5/2021 có báo cáo chính thức, chờ Q-013. |
 | 2026-11-02 | EPIC-001C1 | Đối chiếu nguồn: bảng S-1 mâu thuẫn với báo chí 2021 → S-1 Failed, A4 False; chờ Q-012. |
 | 2026-11-02 | Rà soát Gate 3 | Mở lại EPIC-001C1..C3: chưa có vật chứng thật cho S-1..S-3; C3 = 14 giờ/tuần được owner xác nhận. |
@@ -95,4 +96,5 @@ gantt
 | Câu trả lời cho Q-001 đến Q-009 | EPIC-001A | The owner | ✅ Resolved: đã trả lời hoặc chuyển tiếp, 2026-10-29 |
 | The owner phê duyệt Clarify §7 | EPIC-001A | The owner | ✅ Resolved: đã phê duyệt ngày 2026-11-02 |
 | Owner chọn hướng cho pilot (Q-012) | EPIC-001C1, C2 | The owner | ✅ Resolved: đổi vụ (D-004), 2026-11-02 |
-| Owner duyệt vụ Bạch Ngân 22/5/2021 làm pilot (Q-013) | EPIC-001C1..C4 | The owner | 🟡 Open |
+| Owner duyệt vụ Bạch Ngân làm pilot (Q-013) | EPIC-001C1..C4 | The owner | ✅ Resolved: D-005, 2026-11-02 |
+| Owner mở bản gốc báo cáo (SRC-45) và xem video tham khảo | EPIC-001C1 | The owner | 🟡 Open |

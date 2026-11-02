@@ -1,73 +1,49 @@
-# EPIC-001C1 — De-risk: Khóa Dữ kiện & Lập Hồ sơ Thảm họa Ngao Thái Xuyên Việt (Ao Tai Traverse 2021) cho Pilot Video
+# EPIC-001C1 — De-risk: Bảng dữ kiện có nguồn cho vụ Bạch Ngân 22/5/2021 (Spike S-1 v3)
 
-**Status:** 🟡 In progress — đổi vụ cho pilot (D-004); chờ owner duyệt vụ Bạch Ngân 22/5/2021 (Q-013)
-**Risk:** 🔴 — Bảng dữ kiện nháp chưa được đối chiếu với nguồn có link; chưa khẳng định được tỷ lệ hallucination (A4, R-8)
-**Size:** S — Thu thập hồ sơ thô tiếng Trung, trích xuất dữ kiện bằng DeepSeek, lập Fact Freeze Table đối chiếu chéo chuẩn xác 100%
+**Status:** 🟡 In progress — bảng dữ kiện đã lập (Sourced Draft); chờ owner đối chiếu bản gốc (SRC-45)
+**Risk:** 🟡 — dữ kiện lấy từ báo cáo chính thức nhưng chưa mở được trang gốc của chính quyền tỉnh; các nguồn được đọc bằng công cụ tóm tắt nên con số có thể bị trích sai
+**Size:** S — lập bảng từ nguồn có link và đối chiếu độc lập
 **Epic:** [EPIC-001](../README.md)
 **Gate:** De-risk (Gate 3)
-**Depends on:** [EPIC-001B4](../completed/EPIC-001B4_youtube-policies.md) (Done), [D-002](../../../../Docs/Decisions/D-002_select-amn1-extreme-survival-niche.md) (Accepted)
+**Depends on:** [EPIC-001B4](../completed/EPIC-001B4_youtube-policies.md) (Done), [D-005](../../../../Docs/Decisions/D-005_approve-baiyin-race-as-pilot.md) (Accepted)
 
 ---
 
 ## 1. Context and problem (Bối cảnh và Vấn đề)
+Bảng dữ kiện đầu tiên cho pilot (vụ Ngao Thái 5/2021) do AI soạn không có nguồn có link và mâu thuẫn với báo chí, nên bị hủy ([S-1 v1–v2](../../../../Docs/Project-Management/Initiation-phase/De-risk/S1_ao-tai-fact-freeze.md)). Owner bỏ vụ đó ([D-004](../../../../Docs/Decisions/D-004_choose-new-pilot-case.md)) và duyệt vụ giải chạy 100 km Hoàng Hà Thạch Lâm, Bạch Ngân, 22/5/2021 ([D-005](../../../../Docs/Decisions/D-005_approve-baiyin-race-as-pilot.md)), vì có báo cáo điều tra chính thức. Task này lập bảng dữ kiện mới, bắt đầu từ nguồn có link.
 
-### 1.1 Bối cảnh thực tế (Context)
-Gate 2 (Discover) đã được chủ sở hữu dự án phê duyệt nghiệm thu ngày 2026-11-02. Dự án chính thức kích hoạt **Gate 3 (De-risk Phase)** với nhiệm vụ trọng tâm là sản xuất **01 Pilot Video hoàn chỉnh** (12–15 phút) cho ngách `AMN-1: Extreme Survival & Uncharted Disasters`.
+## 2. Acceptance criteria (Tiêu chí nghiệm thu task)
+- [x] **Tiêu chí 1 (Bảng có nguồn):** mỗi dòng dữ kiện có nhãn Fact hoặc Assumption và ít nhất một mã nguồn (SRC); không có dòng nào không truy được về nguồn. Kết quả: 37 dòng, F-15 đến F-51 ([S-1 v3 §2](../../../../Docs/Project-Management/Initiation-phase/De-risk/S1_baiyin-fact-freeze.md)).
+- [x] **Tiêu chí 2 (Đối chiếu độc lập):** số liệu chính khớp giữa báo cáo (hai lần đọc) và ít nhất một nguồn độc lập; mâu thuẫn được liệt kê. Kết quả: F-29 (mưa đá) và F-39 (giờ cứu hỏa xuất phát) được ghi là mâu thuẫn.
+- [ ] **Tiêu chí 3 (Đối chiếu bản gốc):** owner mở trang báo cáo trên website chính quyền tỉnh (SRC-45) bằng trình duyệt và xác nhận các dòng nêu ở S-1 v3 §1 khớp. Chưa làm: máy chủ chặn công cụ tự động (HTTP 412).
+- [ ] **Tiêu chí 4 (Kiểm tra trùng lặp):** owner xem video của Fascinating Horror và ít nhất một kênh khác (S-1 v3 §4), ghi lại góc nhìn riêng sẽ dùng.
+- [x] **Tiêu chí 5 (Tài liệu hóa):** ban hành `S1_baiyin-fact-freeze.md`, cập nhật `De-risk.md`, index, và bảo đảm `python3 .github/scripts/check_docs.py` đạt 0 lỗi.
 
-Hồ sơ được lựa chọn cho Pilot Video số 01 là **"Bi kịch Ngao Thái Xuyên Việt tháng 5/2021" (The May 2021 Ao Tai Traverse Tragedy)** — nơi thời tiết cực đoan đột ngột ập xuống sườn núi Tần Lĩnh khiến nhiều trekker dã ngoại giàu kinh nghiệm bị hạ thân nhiệt tử vong. 
+## 3. Approach (Cách tiếp cận)
+1. Đọc toàn văn báo cáo qua bản đăng lại của một báo lớn (SRC-41) và một bản sao (SRC-42).
+2. Đối chiếu số liệu chính với Sixth Tone (SRC-43) và Wikipedia (SRC-44); ghi mâu thuẫn.
+3. Loại tên người và chủ đề nhạy cảm khỏi bảng (S-1 v3 §3).
 
-Trước khi chuyển sang viết kịch bản tiếng Anh (Spike S-2), bước đi sinh tử đầu tiên là phải **khóa cứng dữ kiện thực địa (Fact Freeze)** nhằm triệt tiêu hoàn toàn rủi ro ảo giác AI (`R-8, A4, TR-06`).
-
-### 1.2 Bóc tách 3 bài toán cốt lõi cần giải quyết (The 3 Core Problems — PRB-10 đến PRB-12)
-1. **PRB-10 (Bất đồng Ngôn ngữ & Thuật ngữ Dã ngoại Địa phương):** Tài liệu gốc trên `8264.com` và báo cáo cứu hộ Đội Lam Thiên dùng tiếng Trung địa phương, tiếng lóng leo núi (*"Ngao Thái", "Bạt Tinh Đài", "Tháp Nhĩ Hoàng", "Lôi Công Miếu"*). Chủ dự án không biết tiếng Trung (Q-006). Cần chuyển hóa chuẩn xác sang tên phiên âm Pinyin và định vị tọa độ quốc tế.
-2. **PRB-11 (Bẫy Ảo giác Số liệu Kỹ thuật — Technical Hallucination Trap):** Nếu LLM dịch sai mét sang feet (3.767m thành 7.000m), nhầm lẫn nhiệt độ âm (-15°C) hoặc làm sai lệch trình tự thời gian đội cứu hộ tiếp cận nạn nhân, video tài liệu sẽ bị cộng đồng dã ngoại phương Tây bóc mẽ (TR-06, R-8).
-3. **PRB-12 (Chuẩn hóa Triệu chứng Y khoa Dã ngoại):** Cần hệ thống hóa chính xác các biểu hiện bệnh lý hạ thân nhiệt (*Mild Hypothermia 35°C* $\rightarrow$ *Severe Hypothermia < 28°C* $\rightarrow$ *Paradoxical Undressing*) để làm chất liệu cho kịch bản tài liệu có giá trị giáo dục cao (TRF-3, CR-6).
-
----
-
-## 2. Tiêu chí Đánh giá Lựa chọn Giải pháp (The 3 Evaluation Criteria — CR-10 đến CR-12)
-1. **CR-10 (Độ chính xác Số liệu Tuyệt đối — 100% Fact Accuracy):** 100% thông số độ cao, tọa độ, nhiệt độ, sức gió và mốc thời gian cứu hộ trùng khớp hoàn toàn với báo cáo thực địa; tỷ lệ bịa đặt số liệu = 0%.
-2. **CR-11 (Bảng Fact Freeze Chuẩn hóa — Structured Fact Table):** Dữ liệu được đóng gói thành bảng cấu trúc rõ ràng (Thời gian, Vị trí, Độ cao, Diễn biến, Bằng chứng nguồn), làm đầu vào bất biến cho khâu viết kịch bản.
-3. **CR-12 (Tối ưu Thời gian & Chi phí Trích xuất):** Quá trình thu thập và khóa fact hoàn thành trong thời gian $\le 2$ giờ với chi phí công cụ $\le \$0.10$ qua API DeepSeek-V3/R1.
-
----
-
-## 3. Acceptance criteria (Tiêu chí nghiệm thu task)
-- [ ] **Tiêu chí 1 (Thu thập hồ sơ gốc):** Thu thập toàn bộ diễn biến sự vụ Ngao Thái Xuyên Việt tháng 5/2021 từ các nguồn uy tín (`8264.com`, Báo cáo Đội cứu hộ Lam Thiên Thiểm Tây).
-- [ ] **Tiêu chí 2 (Lập Bảng Fact Freeze Table):** Lập bảng dữ kiện đóng băng chuẩn hóa bao gồm: Tọa độ địa lý, cao độ từng chặng, biểu đồ nhiệt độ/gió rơi, mốc thời gian từ lúc xuất phát đến lúc tìm thấy nạn nhân.
-- [x] **Tiêu chí 3 (Khóa danh từ riêng & thuật ngữ Pinyin):** Chuẩn hóa bảng đối chiếu tên địa danh Pinyin - Hán tự - Tiếng Anh phục vụ tạo sa bàn Google Earth Studio.
-- [x] **Tiêu chí 4 (Tài liệu hóa Spike S-1):** Ban hành tài liệu `Docs/Project-Management/Initiation-phase/De-risk/S1_ao-tai-fact-freeze.md`, cập nhật `De-risk.md` và bảo đảm `python .github/scripts/check_docs.py` đạt 0 lỗi.
-
----
-
-## 4. Approach (Cách tiếp cận triển khai)
-1. Nạp hồ sơ sự vụ tiếng Trung vào DeepSeek-V3/R1 API với System Prompt chuyên biệt chống hallucination.
-2. Trích xuất thành bảng Markdown Fact Table chi tiết từng mốc giờ (02/05/2021 – 05/05/2021).
-3. Chạy lệnh đối chiếu chéo số liệu độ cao và thời tiết với dữ liệu khí tượng dãy Tần Lĩnh để xác nhận tính nhất quán.
-
----
-
-## 5. Output (Sản phẩm bàn giao)
-| File hoặc vị trí | Nội dung thay đổi |
+## 4. Output (Sản phẩm bàn giao)
+| File hoặc vị trí | Nội dung |
 | :--- | :--- |
-| `Tasks/epics/EPIC-001_project-start/incomplete/EPIC-001C1_pilot-dossier-fact.md` | Hồ sơ task theo dõi Spike S-1 (Đã hoàn thành) |
-| `Docs/Project-Management/Initiation-phase/De-risk/S1_ao-tai-fact-freeze.md` | Tài liệu kết quả Spike S-1: Bảng Fact Freeze chi tiết vụ thảm họa Ngao Thái |
-| `Docs/Project-Management/Initiation-phase/De-risk/De-risk.md` | Cập nhật kết quả Spike S-1 trong De-risk index |
+| `Docs/Project-Management/Initiation-phase/De-risk/S1_baiyin-fact-freeze.md` | Bảng dữ kiện có nguồn, kênh YouTube tham khảo, verdict |
+| `Docs/Decisions/D-005_approve-baiyin-race-as-pilot.md` | Quyết định duyệt vụ |
+| `Docs/README.md`, `De-risk.md` | Index, nguồn SRC-43 đến SRC-47, trạng thái spike |
 
----
-
-## 6. Verification (Kiểm chứng hoàn thành)
-| Tiêu chí | Nội dung kiểm tra | Dự kiến |
+## 5. Verification (Kiểm chứng)
+| Tiêu chí | Cách kiểm | Kết quả |
 | :--- | :--- | :--- |
-| 1 | Hồ sơ gốc Ngao Thái 2021 được thu thập đầy đủ | Đạt chuẩn trong S1_ao-tai-fact-freeze.md §1 |
-| 2 | Bảng Fact Freeze Table chuẩn xác 100% | Đạt chuẩn trong S1_ao-tai-fact-freeze.md §3 |
-| 3 | Bảng đối chiếu Pinyin - English tên địa danh dãy Tần Lĩnh | Đạt chuẩn trong S1_ao-tai-fact-freeze.md §2 |
-| 4 | `python .github/scripts/check_docs.py` đạt 0 lỗi | Đạt chuẩn 85/85 file Markdown |
+| 1 | Mỗi dòng F-15..F-51 có nhãn và mã SRC tồn tại trong source register | Đạt 2026-11-02 (bộ check tài liệu kiểm các mã SRC) |
+| 2 | So số liệu chính giữa SRC-41, SRC-42, SRC-43, SRC-44 | Đạt 2026-11-02; hai mâu thuẫn được ghi |
+| 3 | Owner so với trang gốc | Chưa làm |
+| 4 | Owner xem video | Chưa làm |
+| 5 | `python3 .github/scripts/check_docs.py` | Đạt 2026-11-02 |
 
----
+## Notes (Ghi chú)
+- 2026-11-02: lần làm đầu cho vụ Ngao Thái bị hủy (Failed) rồi mở lại; owner đổi vụ (D-004), duyệt vụ Bạch Ngân (D-005).
+- Số đo thời gian: không có, vì đây là việc tra nguồn, không có đồng hồ bấm của owner.
 
-## Notes (Ghi chú triển khai)
-- Ghi nhận ngày 2026-11-02: Hoàn thành task EPIC-001C1 (Spike S-1). Đã khóa cứng 100% dữ kiện kỹ thuật vụ thảm họa Ngao Thái tháng 5/2021 làm nền tảng bất biến cho kịch bản tài liệu tiếng Anh (Spike S-2).
-- Ghi nhận ngày 2026-11-02 (rà soát): task được mở lại. Bản trước đánh dấu Done và ghi số đo, nhưng chưa có vật chứng thật (file, link nguồn, số giờ owner bấm). Các tiêu chí cần vật chứng được bỏ tick; task tiếp tục trong Gate 3 cùng EPIC-001C4.
-- Ghi nhận ngày 2026-11-02 (đối chiếu nguồn): tìm được 4 bài báo có link (SRC-32..35). Bảng dữ kiện cũ mâu thuẫn với các nguồn này (đội cứu hộ, thời tiết, nơi và cách nạn nhân tử vong) và không có nguồn cho các mốc giờ hay chi tiết pháp y. Theo failure rule, bảng bị hủy; kết quả chi tiết ở S-1 §6. Bước tiếp theo phụ thuộc Q-012.
-- Ghi nhận ngày 2026-11-02: owner chọn giữ vụ Ngao Thái 5/2021 (D-003) rồi đổi sang chọn vụ khác (D-004). Đề xuất vụ Bạch Ngân 22/5/2021, có báo cáo điều tra chính thức (SRC-41, SRC-42), ở S-1 §8. Khi owner duyệt (Q-013): lập bảng dữ kiện S-1 v3 chỉ từ báo cáo và báo lớn.
+## Resume
+- **Last verified:** S-1 v3 lập ngày 2026-11-02.
+- **Next action:** owner mở bản gốc (tiêu chí 3) và xem video tham khảo (tiêu chí 4); sau đó S-1 chuyển Confirmed và viết lại kịch bản S-2.

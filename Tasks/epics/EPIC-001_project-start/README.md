@@ -33,7 +33,7 @@ Chỉ lập kế hoạch chi tiết cho gate kế tiếp. B, C và D được ch
 | [EPIC-001B2](completed/EPIC-001B2_system-thinking.md) | Discover — System Thinking: Toàn cảnh kiến trúc hệ thống 2 chiến lược | EPIC-001B1 | 🟡 | ✅ Done (2026-11-02) |
 | [EPIC-001B3](completed/EPIC-001B3_ai-tools.md) | Discover — Benchmark công cụ AI & chi phí cho ngách AMN-1 (G4, C2, A4) | EPIC-001B2 | 🔴 | ✅ Done (2026-11-02) |
 | [EPIC-001B4](completed/EPIC-001B4_youtube-policies.md) | Discover — Chính sách YouTube, Bản quyền & Nhãn AI (C5, A1, A2, R-2) | EPIC-001B3 | 🔴 | ✅ Done (2026-11-02) |
-| [EPIC-001C1](incomplete/EPIC-001C1_pilot-dossier-fact.md) | De-risk — Khóa dữ kiện thảm họa Ngao Thái (Spike S-1, R-8, A4) | EPIC-001B4 | 🔴 | 🟡 Đổi vụ (D-004) — chờ owner duyệt vụ mới (Q-013) |
+| [EPIC-001C1](incomplete/EPIC-001C1_pilot-dossier-fact.md) | De-risk — Bảng dữ kiện có nguồn vụ Bạch Ngân 22/5/2021 (Spike S-1 v3, R-8, A4) | EPIC-001B4 | 🔴 | 🟡 In progress — Sourced Draft, chờ owner đối chiếu |
 | [EPIC-001C2](incomplete/EPIC-001C2_pilot-script-voice.md) | De-risk — Biên kịch tiếng Anh 3 hồi & Thuyết minh ElevenLabs (Spike S-2, R-1, R-6) | EPIC-001C1 | 🔴 | 🟡 In progress — chờ file audio thật |
 | [EPIC-001C3](incomplete/EPIC-001C3_pilot-map-visual.md) | De-risk — Sa bàn 3D Google Earth & Visual AI (Spike S-3, R-2, C1) | EPIC-001C2 | 🔴 | 🟡 In progress — chờ clip/ảnh thật |
 | [EPIC-001C4](incomplete/EPIC-001C4_pilot-assembly-timebox.md) | De-risk — Dựng phim DaVinci, đo đạc C3 & thẩm định YouTube (Spikes S-4, S-5) | EPIC-001C3 | 🔴 | 🟡 In progress |
@@ -51,6 +51,7 @@ Chỉ lập kế hoạch chi tiết cho gate kế tiếp. B, C và D được ch
 Sản xuất video xuất bản chính thức, thiết lập channel và vận hành quy trình sản xuất hàng loạt: các công việc này thuộc về các Epic do Gate 4 lập kế hoạch.
 
 ## Notes (Ghi chú, mới nhất lên đầu)
+- **2026-11-02** — Owner duyệt vụ Bạch Ngân (D-005). Lập S-1 v3: 37 dòng dữ kiện có nguồn từ báo cáo điều tra chính thức, đối chiếu với Sixth Tone và Wikipedia. Chờ owner mở bản gốc và xem video tham khảo. Kịch bản S-2 và preset S-3 làm lại cho vụ mới.
 - **2026-11-02** — Owner bỏ vụ Ngao Thái 5/2021 (D-004 thay D-003). Đề xuất vụ Bạch Ngân 22/5/2021 (báo cáo điều tra chính thức của tỉnh Cam Túc) ở S-1 §8; chờ duyệt (Q-013). Kịch bản S-2 và bản đồ S-3 sẽ phải làm lại cho vụ mới.
 - **2026-11-02** — Đối chiếu S-1 với 4 bài báo 2021 (SRC-32..35): bảng dữ kiện mâu thuẫn với nguồn, S-1 Failed, A4 False. Kịch bản S-2 phải viết lại phần sự vụ. Chờ owner chọn: giữ vụ này với dữ kiện thật hay đổi vụ khác (Q-012).
 - **2026-11-02** — Rà soát: mở lại EPIC-001C1, C2, C3. Spike S-1 hạ về Inconclusive (bảng dữ kiện chưa đối chiếu nguồn có link); S-2, S-3 hạ về Blueprint Ready (chưa có file thật; các "số đo" trước đó là ước lượng). C3 = 14 giờ/tuần được owner xác nhận.

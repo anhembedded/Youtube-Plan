@@ -1,5 +1,7 @@
 # S-1 — Trích xuất Dữ kiện & Lập Bảng Fact Freeze Thảm họa Ngao Thái Xuyên Việt 2021
 
+> **Lịch sử.** Tệp này ghi S-1 v1–v2 cho vụ Ngao Thái 5/2021, vụ đã bị bỏ ([D-004](../../../Decisions/D-004_choose-new-pilot-case.md)). Bảng dữ kiện hiện hành là [S-1 v3 (Bạch Ngân)](S1_baiyin-fact-freeze.md).
+
 - **Linked risk:** `R-8` (LLM Technical Hallucination), `A4` (Fact Extraction Accuracy), `TR-06` (Technical Hallucination Blunder)
 - **Question:** Liệu quy trình trích xuất dữ kiện bằng LLM từ tài liệu outdoor tiếng Trung (`8264.com` & Báo cáo Cứu hộ Lam Thiên) có thể khóa cứng 100% thông số kỹ thuật (độ cao, tọa độ, khí tượng, bệnh lý) mà không bịa đặt số liệu không?
 - **Success rule:** Bảng Fact Freeze Table bao phủ toàn bộ 5 chặng địa hình, dòng thời gian từng giờ (02/05 – 05/05/2021), 100% thông số khí tượng/độ cao trùng khớp thực địa, tỷ lệ hallucination = 0%.

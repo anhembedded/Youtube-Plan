@@ -1,5 +1,7 @@
 # S-5 — Thẩm định Rà quét Kiểm duyệt YouTube Studio (Bản quyền, Nhãn AI & Đô la Xanh)
 
+> **Cập nhật 2026-11-02:** owner đã bỏ vụ Ngao Thái 5/2021 ([D-004](../../../Decisions/D-004_choose-new-pilot-case.md)) và duyệt vụ Bạch Ngân ([D-005](../../../Decisions/D-005_approve-baiyin-race-as-pilot.md)). Nội dung về địa hình Tần Lĩnh và vụ Ngao Thái trong tệp này không còn áp dụng; phần khung quy trình và tiêu chí đo vẫn dùng được. Làm lại cho vụ mới sau khi có [S-1 v3](S1_baiyin-fact-freeze.md).
+
 - **Linked risk:** `R-1` (Reused Content), `R-2` (Copyright Strike), `R-6` (AI Synthetic Disclosure), `C1` (No third-party content), `C5` (Monetization & Disclosure Policies)
 - **Question:** Khi tải video pilot hoàn chỉnh lên YouTube Studio (chế độ Riêng tư / Không công khai), các hệ thống rà quét tự động (Content ID, Video Frame Classifier, NLP Transcript Analyzer, Advertiser Suitability) có phê duyệt video đạt chuẩn 100% (0 khiếu nại bản quyền, nhãn AI hợp lệ, bảo toàn Đô la Xanh) không?
 - **Success rule:** Hệ thống thông báo *"Checks complete. No issues found"*; 0 claim Content ID; không dính cờ vi phạm nguyên tắc cộng đồng; đạt chuẩn Đô la Xanh (Green Dollar).

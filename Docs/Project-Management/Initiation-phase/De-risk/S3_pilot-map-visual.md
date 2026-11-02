@@ -1,5 +1,7 @@
 # S-3 — Thiết kế Sa bàn 3D Google Earth Studio & Bộ ảnh Minh họa AI Nghệ thuật
 
+> **Cập nhật 2026-11-02:** owner đã bỏ vụ Ngao Thái 5/2021 ([D-004](../../../Decisions/D-004_choose-new-pilot-case.md)) và duyệt vụ Bạch Ngân ([D-005](../../../Decisions/D-005_approve-baiyin-race-as-pilot.md)). Nội dung về địa hình Tần Lĩnh và vụ Ngao Thái trong tệp này không còn áp dụng; phần khung quy trình và tiêu chí đo vẫn dùng được. Làm lại cho vụ mới sau khi có [S-1 v3](S1_baiyin-fact-freeze.md).
+
 - **Linked risk:** `R-2` (Copyright Strike), `C1` (Zero Press Photos), `C3` (Solo 14h/week), `TR-07` (3D Mapping Perfectionism), `TR-08` (Uncanny Valley & Visual Inconsistency)
 - **Question:** Liệu quy trình dựng bản đồ 3D Google Earth Studio có thể hoàn thành trong 45 phút bằng 3 presets chuẩn mà không làm vỡ trần 14h/tuần, đồng thời hệ thống prompt Visual AI có tạo ra 30 bức ảnh tài liệu nhất quán mà không dính bẫy ảnh giả trân/bản quyền không?
 - **Success rule:** 3 clip camera 3D đạt chuẩn phát sóng YouTube (có attribution Landsat/Copernicus đầy đủ theo AST-1), thời gian dựng/xuất $\le 45$ phút; bộ 30 ảnh AI phong cách Dark Atmospheric Realism (Zero Gore, Zero Close-up Faces theo VCR-1/VCR-2, 0 ảnh báo chí).

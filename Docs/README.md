@@ -3,11 +3,11 @@
 ## 1. Status
 | Mục | Nội dung |
 | :--- | :--- |
-| Where we are | Gate 1 & 2 đã pass; Gate 3 (De-risk v0.3) đang thực hiện — mới có bản giấy (bảng dữ kiện nháp, kịch bản, preset, prompt, protocol); **chưa spike nào có vật chứng thật** |
+| Where we are | Gate 1 & 2 đã pass; Gate 3 (De-risk v0.6) đang thực hiện — owner duyệt vụ Bạch Ngân 22/5/2021 (D-005); S-1 v3 đã có bảng dữ kiện có nguồn; **chưa spike nào có vật chứng thật** |
 | Blocking | Không có |
 | Done | Quy trình làm việc được chấp thuận ([PRO-001](../Tasks/proposal/PRO-001.md), 2026-10-29); Chuyển đổi sang solo owner project (2026-11-02); Gate 1 Charter được owner phê duyệt (2026-11-02); Xác nhận tiêu chí Q-011; Chốt quyết định [D-002](Decisions/D-002_select-amn1-extreme-survival-niche.md) chọn ngách **AMN-1** (2026-11-02); Gate 2 được phê duyệt (2026-11-02); Bản nháp Spikes S-1 đến S-3 (bảng dữ kiện, kịch bản, preset và prompt) — chưa có vật chứng thật; C3 = 14 giờ/tuần (2026-11-02) |
 | Biggest risk | R-1: Bị từ chối bật kiếm tiền do vi phạm Reused Content / Inauthentic Content ([Approach §7](Project-Management/Initiation-phase/Approach.md#7-risk-register)) |
-| Next | (1) Đối chiếu bảng dữ kiện S-1 với nguồn có link; (2) owner tạo file thật (audio, clip 3D, ảnh AI, timeline DaVinci) và bấm giờ cho S-2 đến S-4; (3) upload thử cho S-5 ([EPIC-001C](../Tasks/epics/EPIC-001_project-start/README.md)). Chi tiền cho công cụ cần owner duyệt và chốt C2 (Q-002) |
+| Next | (1) Owner mở bản gốc báo cáo (SRC-45) để xác nhận S-1 v3; (2) kiểm tra trùng lặp với các video đã có (S-1 v3 §4); (3) viết lại kịch bản S-2 và preset S-3 cho vụ mới; (4) owner tạo file thật và bấm giờ (EPIC-001C). Chi tiền cho công cụ cần owner duyệt và chốt C2 (Q-002) |
 
 ## 2. Document map
 | Tài liệu | Giai đoạn | Trạng thái |
@@ -24,7 +24,8 @@
 | [YouTube Policies Compliance](Project-Management/Initiation-phase/Discover/YouTube-Policies-Compliance.md) | 2 Discover | 1.0 Hoàn thành |
 | [Case Studies](Case-Studies/CS-001_avoiding-tool-first-thinking-trap.md) | Portfolio / Phỏng vấn | CS-001 & CS-002 Hoàn thành |
 | [De-risk](Project-Management/Initiation-phase/De-risk/De-risk.md) | 3 De-risk | 0.2 In progress |
-| [Spike S-1 (Ao Tai Fact Freeze)](Project-Management/Initiation-phase/De-risk/S1_ao-tai-fact-freeze.md) | 3 De-risk | Failed; đề xuất vụ mới ở §8, chờ owner duyệt (Q-013) |
+| [Spike S-1 (Baiyin Fact Freeze v3)](Project-Management/Initiation-phase/De-risk/S1_baiyin-fact-freeze.md) | 3 De-risk | Sourced Draft — chờ owner đối chiếu bản gốc (SRC-45) |
+| [Spike S-1 v1–v2 (Ao Tai, lịch sử)](Project-Management/Initiation-phase/De-risk/S1_ao-tai-fact-freeze.md) | 3 De-risk | Đã bỏ (D-004) |
 | [Spike S-2 (Pilot Script & Voiceover)](Project-Management/Initiation-phase/De-risk/S2_pilot-script-voice.md) | 3 De-risk | Blueprint Ready — chưa có file audio |
 | [Spike S-3 (3D Maps & AI Visuals)](Project-Management/Initiation-phase/De-risk/S3_pilot-map-visual.md) | 3 De-risk | Blueprint Ready — chưa có clip/ảnh thật |
 | [Spike S-4 (Pilot Assembly & Timebox)](Project-Management/Initiation-phase/De-risk/S4_pilot-assembly-timebox.md) | 3 De-risk | Blueprint Ready — chờ owner bấm giờ |
@@ -51,6 +52,7 @@ Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nh�
 | D-002 | Chọn ngách AMN-1 (Extreme Survival & Uncharted Disasters, Tiếng Anh Global Tier 1) — [chi tiết](Decisions/D-002_select-amn1-extreme-survival-niche.md) | G1, G2, G3, G5, O3, AC4 | Accepted | 2026-11-02 |
 | D-003 | Pilot video giữ vụ Ngao Thái dịp 1/5/2021, chỉ dùng dữ kiện có nguồn (S-1 §7) — [chi tiết](Decisions/D-003_keep-ao-tai-2021-sourced-facts.md) | Gate 3, Q-012 | Superseded by D-004 | 2026-11-02 |
 | D-004 | Không làm vụ Ngao Thái 5/2021; chọn một vụ có báo cáo điều tra chính thức cho pilot — [chi tiết](Decisions/D-004_choose-new-pilot-case.md) | Gate 3, Q-012 | Accepted | 2026-11-02 |
+| D-005 | Duyệt giải chạy 100 km Hoàng Hà Thạch Lâm (Bạch Ngân, 22/5/2021) làm đề tài pilot — [chi tiết](Decisions/D-005_approve-baiyin-race-as-pilot.md) | Gate 3, Q-013 | Accepted | 2026-11-02 |
 
 ## 5. Open-question register
 Câu trả lời được lấy trực tiếp từ owner trong chat ngày 2026-10-29 và 2026-11-02.
@@ -69,7 +71,7 @@ Câu trả lời được lấy trực tiếp từ owner trong chat ngày 2026-1
 | Q-010 | Partner ghi nhận phê duyệt bằng cách nào? | 1 | The owner | C7 | ⏹️ Closed (Không còn hiệu lực): Đã chuyển sang solo owner |
 | Q-011 | "Monetized" (AC1) là nhóm chia sẻ doanh thu quảng cáo (1.000 sub + 8.000 watch hours / 20M Shorts views từ 2027) hay nhóm Fan Funding (500 sub, không có tiền ads)? | 1 | The owner | C5, AC1 | ✅ Closed: Nhóm chia sẻ doanh thu quảng cáo (ad-revenue tier, xác nhận 2026-11-02) |
 | Q-012 | Pilot video: giữ vụ Ngao Thái 5/2021 và viết lại chỉ từ dữ kiện có nguồn, hay chọn một vụ khác có hồ sơ chính thức đầy đủ hơn? | 3 | The owner | C1, A4 | ✅ Closed: ban đầu *"chọn a"* (SRC-39, D-003), rồi đổi sang **(b)** cùng ngày (SRC-40, [D-004](Decisions/D-004_choose-new-pilot-case.md)) |
-| Q-013 | Owner có duyệt vụ Bạch Ngân 22/5/2021 (giải chạy 100 km Hoàng Hà Thạch Lâm, có báo cáo điều tra chính thức) làm đề tài pilot không? Đề xuất ở S-1 §8 | 3 | The owner | C1, A1 | Open |
+| Q-013 | Owner có duyệt vụ Bạch Ngân 22/5/2021 (giải chạy 100 km Hoàng Hà Thạch Lâm, có báo cáo điều tra chính thức) làm đề tài pilot không? | 3 | The owner | C1, A1 | ✅ Closed: *"duyệt, lập bảng S-1 v3 đi"* (SRC-46, [D-005](Decisions/D-005_approve-baiyin-race-as-pilot.md)) |
 
 Các mục từ Clarify chuyển tiếp sang từng giai đoạn: G1–G7, C5, A1, A2, A4, A5 (Discover, một số chuyển De-risk); A3 (De-risk).
 
@@ -131,6 +133,11 @@ Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. R
 | SRC-40 | Owner trong chat: *"Tôi đồng ý với đánh giá của bạn và chọn phương án (b) cho Q-012. Không làm vụ Ngao Thái 5/2021 nữa vì tư liệu rời rạc và không thống nhất."* | The owner | 2026-11-02 |
 | SRC-41 | Báo cáo điều tra chính thức 白银景泰"5·22"黄河石林百公里越野赛公共安全责任事件调查报告 (Tổ điều tra liên hợp tỉnh Cam Túc, ký 2021-06-24), toàn văn do 澎湃新闻 đăng lại 2021-06-26 — https://m.thepaper.cn/newsDetail_forward_13321554 | Official report (via major media) | Kiểm tra 2026-11-02 |
 | SRC-42 | Cùng báo cáo, toàn văn đăng lại trên aqscls.com (trang của một luật sư an toàn sản xuất), 2021-06-26 — https://www.aqscls.com/2398.html | Official report (mirror) | Kiểm tra 2026-11-02 |
+| SRC-43 | Sixth Tone, "Gansu Ultramarathon Tragedy Blamed on 'Unprofessional Operations'", 2021-06-28 — https://www.sixthtone.com/news/1007850/gansu-ultramarathon-tragedy-blamed-on-unprofessional-operations- | News report (international) | Kiểm tra 2026-11-02 |
+| SRC-44 | Wikipedia, "Gansu ultramarathon disaster" — https://en.wikipedia.org/wiki/Gansu_ultramarathon_disaster | Encyclopedia (secondary; dùng đối chiếu hoặc nhãn Assumption) | Kiểm tra 2026-11-02 |
+| SRC-45 | Trang báo cáo trên website chính quyền tỉnh Cam Túc — http://www.gansu.gov.cn/gsszf/c100002/c100010/202106/1643566.shtml (URL lấy từ Wikipedia) | Official report (original) | ⚠️ Chưa mở được 2026-11-02: HTTP 412; owner cần mở bằng trình duyệt |
+| SRC-46 | Owner trong chat: *"duyệt, lập bảng S-1 v3 đi. cho tui link của 1 kênh làm vụ này"* — duyệt vụ Bạch Ngân (Q-013) | The owner | 2026-11-02 |
+| SRC-47 | Video YouTube về vụ Bạch Ngân; tên kênh và link kênh xác nhận bằng oEmbed của YouTube: Fascinating Horror (https://www.youtube.com/watch?v=QZyAi93IBH0), Dark Records (https://www.youtube.com/watch?v=CqnCxxtS2II), Dark Historian (https://www.youtube.com/watch?v=GexeS4WMcps), True Crime China (https://www.youtube.com/watch?v=Cg2nMMpTOD8) | Competitor channels (chưa xem nội dung) | Kiểm tra 2026-11-02 |
 
 ## 8. Case studies (Hồ sơ tình huống thực chiến)
 Nhật ký các tình huống phân tích đánh đổi chiến lược, quản trị rủi ro chính sách và xử lý bài toán kiến trúc thực tế. Được cấu trúc theo chuẩn STAR (Situation - Task - Action - Result) phục vụ portfolio chuyên môn và phỏng vấn nghề nghiệp (Senior PM / Product Lead).

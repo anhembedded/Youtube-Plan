@@ -14,7 +14,7 @@ Quy định tổ chức công việc (cấu trúc thư mục, quy tắc đặt I
 
 | Id | Epic | Status | Next |
 | :--- | :--- | :--- | :--- |
-| [EPIC-001](epics/EPIC-001_project-start/README.md) | Khởi động dự án: Gates 1 đến 4 | 🟡 Gate 3 De-risk: đổi vụ cho pilot (D-004) | Owner duyệt vụ Bạch Ngân 22/5/2021 (Q-013) |
+| [EPIC-001](epics/EPIC-001_project-start/README.md) | Khởi động dự án: Gates 1 đến 4 | 🟡 Gate 3 De-risk: S-1 v3 (vụ Bạch Ngân) là Sourced Draft | Owner mở bản gốc báo cáo và xem video tham khảo; viết lại kịch bản S-2 |
 
 ## Standalone tasks
 

@@ -2,10 +2,10 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.5 (In progress) |
-| Status | 🟡 Gate 3 đang thực hiện: S-1 có bảng dữ kiện nháp chưa đối chiếu nguồn (Inconclusive); S-2 đến S-5 mới có blueprint/protocol, chưa có vật chứng thật. Không spike nào được tính là Confirmed cho tới khi có file thật và số đo thật của owner |
+| Version | 0.6 (In progress) |
+| Status | 🟡 Gate 3 đang thực hiện: owner duyệt vụ Bạch Ngân 22/5/2021 (D-005); S-1 v3 là bảng dữ kiện có nguồn (Sourced Draft), chờ owner đối chiếu bản gốc; S-2 đến S-5 chỉ có blueprint cũ cho vụ Ngao Thái, phải làm lại; không spike nào có vật chứng thật |
 | Inputs | [Clarify v1.4](../Clarify/Clarify.md) · [Discover v1.0](../Discover/Discover.md) · [System-Thinking v2.0](../Discover/System-Thinking.md) · [AI-Tools-Benchmark v2.1](../Discover/AI-Tools-Benchmark.md) · [YouTube-Policies-Compliance v1.0](../Discover/YouTube-Policies-Compliance.md) |
-| Next step | Phối hợp cùng chủ sở hữu dự án tạo các file vật chứng thực tế (Audio ElevenLabs, Render Earth Studio, Ảnh AI, Timeline DaVinci) và bấm giờ thực tế |
+| Next step | (1) Owner mở bản gốc báo cáo (SRC-45) và xác nhận các dòng nêu ở S-1 v3 §1; (2) xem video của Fascinating Horror để kiểm tra mức trùng lặp; (3) viết lại kịch bản S-2 và preset S-3 cho vụ Bạch Ngân; (4) owner tạo file thật và bấm giờ cho S-2 đến S-4 |
 
 **Revision history**
 
@@ -15,6 +15,7 @@
 | 0.3 | 2026-11-02 | Hạ S-1 xuống Inconclusive và S-2, S-3 xuống Blueprint Ready: các "số đo" trước đó là ước lượng của trợ lý AI, chưa có vật chứng. C3 = 14 giờ/tuần được owner xác nhận (SRC-31); chi phí mỗi video là ước lượng cho tới khi C2 được chốt |
 | 0.4 | 2026-11-02 | Đối chiếu S-1 với báo chí 2021 (SRC-32..35): bảng dữ kiện mâu thuẫn với nguồn, S-1 chuyển Failed; A4 False; kịch bản S-2 phải viết lại phần sự vụ |
 | 0.5 | 2026-11-02 | Owner bỏ vụ Ngao Thái 5/2021 (D-004 thay D-003); đề xuất vụ Bạch Ngân 22/5/2021 có báo cáo điều tra chính thức (S-1 §8), chờ owner duyệt (Q-013) |
+| 0.6 | 2026-11-02 | Owner duyệt vụ Bạch Ngân (D-005). Lập S-1 v3: 37 dòng dữ kiện có nguồn (F-15..F-51), kênh YouTube tham khảo; S-1 chuyển Sourced Draft |
 
 ---
 
@@ -36,7 +37,7 @@ Toàn bộ các rủi ro ưu tiên cao nhất (`R-1, R-2, R-3, R-4, R-6, R-8`) �
 
 | Mã Spike | Tên Thử nghiệm Kỹ thuật (Spike) | Rủi ro liên kết | Mục tiêu đo đạc & Tiêu chuẩn thành công | Trạng thái |
 | :---: | :--- | :---: | :--- | :---: |
-| [S-1](S1_ao-tai-fact-freeze.md) | **Trích xuất Dữ kiện Hồ sơ Thảm họa Ngao Thái (Ao Tai Traverse 2021)** | R-8, A4 | Trích xuất chuẩn xác 100% tọa độ, độ cao, thời tiết, bệnh lý hạ thân nhiệt; tỷ lệ hallucination = 0%. | 🔴 Failed (vụ cũ); vụ mới đề xuất ở S-1 §8, chờ owner duyệt (Q-013) |
+| [S-1](S1_baiyin-fact-freeze.md) | **Bảng dữ kiện có nguồn: giải chạy 100 km Hoàng Hà Thạch Lâm, Bạch Ngân, 22/5/2021** (v1–v2 vụ Ngao Thái: [lịch sử](S1_ao-tai-fact-freeze.md)) | R-8, A4, R-1 | Mỗi dòng dữ kiện có nhãn và mã nguồn; số liệu chính khớp giữa báo cáo và ít nhất một nguồn độc lập; mâu thuẫn được liệt kê. | 🟡 Sourced Draft — chờ owner đối chiếu bản gốc |
 | [S-2](S2_pilot-script-voice.md) | **Biên kịch Kịch bản 3 Hồi & Thuyết minh ElevenLabs** | R-1, R-6 | Tạo kịch bản 2.348 từ chuẩn tài liệu phương Tây (Act 1..3); audio giọng Adam/George đạt chuẩn -14 LUFS. | 🟡 Blueprint Ready — chưa có file audio |
 | [S-3](S3_pilot-map-visual.md) | **Dựng Đường bay 3D Google Earth Studio & Visual AI Nghệ thuật** | R-2, C1 | Hoàn thành 3 clip camera bay 3D (dưới 45 phút) + 30 ảnh Midjourney bóng đen/bão tuyết; 0 ảnh báo chí. | 🟡 Blueprint Ready — chưa có clip/ảnh thật |
 | [S-4](S4_pilot-assembly-timebox.md) | **Dựng phim DaVinci Resolve & Đo đạc Quỹ thời gian Solo C3** | R-3, R-4, C3 | Khung quy trình 8.5h định mức; chờ owner thao tác trên DaVinci để bấm giờ thực tế. | 🟡 Blueprint Ready |
@@ -44,21 +45,19 @@ Toàn bộ các rủi ro ưu tiên cao nhất (`R-1, R-2, R-3, R-4, R-6, R-8`) �
 
 ---
 
-## 3. Lựa chọn Hồ sơ Thảm họa cho Pilot Video: Vụ án Ngao Thái Xuyên Việt 2021
+## 3. Đề tài Pilot Video: giải chạy 100 km Hoàng Hà Thạch Lâm, Bạch Ngân, 22/5/2021
 
-Để tiến hành thử nghiệm, dự án lựa chọn hồ sơ **"Bi kịch Ngao Thái Xuyên Việt tháng 5/2021" (The May 2021 Ao Tai Traverse Tragedy)** làm đề tài cho Pilot Video số 01:
-- **Lý do lựa chọn:**
-  1. *Độ kịch tính và bài học sinh tồn kinh điển:* Cung đường tử thần dãy Tần Lĩnh (độ cao 3.767m), bão tuyết ập đến trong vòng 2 giờ vào đầu mùa hè, nhiệt độ rơi từ +15°C xuống -10°C kèm gió giật cấp 9.
-  2. *Hiện tượng y khoa dã ngoại điển hình:* Xuất hiện đầy đủ các hiện tượng *Hypothermia (Hạ thân nhiệt)*, *Paradoxical Undressing (Cởi đồ do ảo giác nhiệt)* và *Terminal Burrowing*.
-  3. *Tài liệu đối chiếu dồi dào:* Có báo cáo cứu hộ chính thức từ Đội Cứu hộ Lam Thiên (Blue Sky Rescue) và phân tích địa hình chi tiết trên diễn đàn `8264.com` (Fact, SRC-24).
-  4. *Độ an toàn bản quyền:* Toàn bộ dữ kiện là sự kiện lịch sử công cộng; toàn bộ hình ảnh tái hiện qua bản đồ vệ tinh dãy Tần Lĩnh và ảnh nghệ thuật bão tuyết.
+Owner duyệt vụ này ngày 2026-11-02 ([D-005](../../../Decisions/D-005_approve-baiyin-race-as-pilot.md)), sau khi bỏ vụ Ngao Thái 5/2021 vì tư liệu rời rạc ([D-004](../../../Decisions/D-004_choose-new-pilot-case.md)).
+- **Lý do chọn:** có báo cáo điều tra chính thức của tổ điều tra liên hợp tỉnh Cam Túc (Fact, SRC-41, SRC-42, SRC-45), dòng thời gian theo phút, số liệu đo thời tiết và độ cao, và con số 21 người chết thống nhất ở mọi nguồn.
+- **Cần lưu ý:** là giải chạy có tổ chức chứ không phải nhóm trekking tự phát; vụ đã có ít nhất bốn video tiếng Anh (S-1 v3 §4), nên cần góc nhìn riêng (R-1, A1).
+- **Đầu vào kịch bản:** [S-1 v3](S1_baiyin-fact-freeze.md), không dùng tên người.
 
 ---
 
 ## 4. Kế hoạch Triển khai Gate 3 (Next Actions)
 
-1. **Khởi động Spike S-1:** Lập Bảng Fact Freeze Table đối chiếu chéo số liệu kỹ thuật vụ Ngao Thái 2021 bằng DeepSeek-V3/R1.
-2. **Khởi động Spike S-2:** Biên tập kịch bản tiếng Anh 3 hồi bằng Claude 3.5 Sonnet và sinh file âm thanh giọng đọc ElevenLabs.
-3. **Khởi động Spike S-3:** Thiết lập template Google Earth Studio và kết xuất bộ ảnh visual Midjourney/Flux.
-4. **Khởi động Spike S-4:** Dựng timeline trên DaVinci Resolve và bấm giờ chi tiết từng khâu để chốt số liệu quỹ thời gian `Clarify C3`.
-
+1. **S-1 v3:** owner mở bản gốc trên website chính quyền tỉnh (SRC-45) và xác nhận; sau đó S-1 mới là Confirmed.
+2. **Kiểm tra trùng lặp:** xem video của Fascinating Horror và ít nhất một kênh khác (S-1 v3 §4), chọn góc nhìn riêng.
+3. **S-2:** viết lại kịch bản tiếng Anh 3 hồi chỉ từ S-1 v3 và sinh audio thật.
+4. **S-3:** làm preset bản đồ và prompt ảnh cho địa hình Hoàng Hà Thạch Lâm, xuất file thật.
+5. **S-4, S-5:** dựng timeline, bấm giờ thật (so với 14 giờ/tuần của C3), tải bản thử lên YouTube Studio ở chế độ riêng tư.

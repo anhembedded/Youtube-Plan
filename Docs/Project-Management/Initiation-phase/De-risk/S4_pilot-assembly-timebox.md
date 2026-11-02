@@ -1,5 +1,7 @@
 # S-4 — Dựng phim DaVinci, Đo đạc Quỹ thời gian Solo C3 & Quyết toán Chi phí C2
 
+> **Cập nhật 2026-11-02:** owner đã bỏ vụ Ngao Thái 5/2021 ([D-004](../../../Decisions/D-004_choose-new-pilot-case.md)) và duyệt vụ Bạch Ngân ([D-005](../../../Decisions/D-005_approve-baiyin-race-as-pilot.md)). Nội dung về địa hình Tần Lĩnh và vụ Ngao Thái trong tệp này không còn áp dụng; phần khung quy trình và tiêu chí đo vẫn dùng được. Làm lại cho vụ mới sau khi có [S-1 v3](S1_baiyin-fact-freeze.md).
+
 - **Linked risk:** `R-3` (Solo Time Bottleneck), `R-4` (Tool Budget Viability), `C3` (Solo 14h/week), `C2` (Monthly Budget), `A3` (Production within weekly capacity)
 - **Question:** Liệu một video tài liệu sinh tồn 14 phút 30 giây ngách `AMN-1` có thể sản xuất trọn vẹn trong quỹ thời gian $\le 14$ giờ/tuần của solo creator và ngân sách thực tế $\le \$10.00$ cho video pilot không?
 - **Success rule:** Tổng thời gian thực tế hoàn thành 5 mắt xích sản xuất $\le 14$ giờ; chi phí thực tế phát sinh $\le \$10.00$.

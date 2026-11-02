@@ -27,7 +27,7 @@
 | :---: | :--- | :---: | :--- |
 | **Gate 1** | **Clarify** | 🟢 **PASSED** | Charter approved; now [Clarify v1.5](Docs/Project-Management/Initiation-phase/Clarify/Clarify.md), Q-001..Q-011 recorded, constraints C1..C7 defined). |
 | **Gate 2** | **Discover** | 🟢 **PASSED** | Niche `AMN-1` selected ([D-002](Docs/Decisions/D-002_select-amn1-extreme-survival-niche.md)), [System-Thinking v2.0](Docs/Project-Management/Initiation-phase/Discover/System-Thinking.md), [AI-Tools-Benchmark v2.1](Docs/Project-Management/Initiation-phase/Discover/AI-Tools-Benchmark.md) ($22–$53/mo), [YouTube-Policies-Compliance v1.0](Docs/Project-Management/Initiation-phase/Discover/YouTube-Policies-Compliance.md). Approved by owner. |
-| **Gate 3** | **De-risk** | 🟡 **IN PROGRESS** | Producing Pilot Video #01 (**"The May 2021 Ao Tai Traverse Tragedy"**, 14.5 mins). Spikes `S-1`..`S-3` exist on paper only (S-1 Inconclusive, S-2/S-3 Blueprint Ready); no spike has physical evidence yet. Spike `S-4` & `S-5` active in [EPIC-001C4](Tasks/epics/EPIC-001_project-start/incomplete/EPIC-001C4_pilot-assembly-timebox.md). |
+| **Gate 3** | **De-risk** | 🟡 **IN PROGRESS** | Producing Pilot Video #01 (**the Baiyin Yellow River Stone Forest 100 km race, 22 May 2021** (D-005)). Spikes `S-1`..`S-3` exist on paper only (S-1 Inconclusive, S-2/S-3 Blueprint Ready); no spike has physical evidence yet. Spike `S-4` & `S-5` active in [EPIC-001C4](Tasks/epics/EPIC-001_project-start/incomplete/EPIC-001C4_pilot-assembly-timebox.md). |
 | **Gate 4** | **Plan** | 🔵 **WAITING** | Roadmaps & Milestones for Phase 5 (Implement) will be scheduled once Gate 3 passes. |
 
 ---
@@ -44,13 +44,13 @@
 
 ## 4. De-risk Gate 3: Detailed Status of the 5 Spikes
 
-Pilot Video Topic: **The May 2021 Ao Tai Traverse Tragedy (Bi kịch Ngao Thái Xuyên Việt 2021)** — 14.5 minutes, altitude 3,767m, severe hypothermia, paradoxical undressing.
+Pilot Video Topic: **the Baiyin Yellow River Stone Forest 100 km race, 22 May 2021** (21 runners dead; D-005). The earlier Ao Tai 2021 topic was dropped (D-004).
 
 | Spike ID | Spike Name | Status | Artifact / Deliverable Location |
 | :---: | :--- | :---: | :--- |
-| **S-1** | **Fact Freeze Table** | 🔴 **FAILED → new case** | [S1_ao-tai-fact-freeze.md](Docs/Project-Management/Initiation-phase/De-risk/S1_ao-tai-fact-freeze.md): the Ao Tai 2021 table contradicted its sources (§6) and the case was dropped (D-004). §8 proposes the Baiyin 22 May 2021 race, with an official report; waiting on the owner (Q-013). |
-| **S-2** | **Documentary Script & Audio Specs** | 🟡 **BLUEPRINT READY** | [S2_pilot-script-voice.md](Docs/Project-Management/Initiation-phase/De-risk/S2_pilot-script-voice.md): 2,348-word script and ElevenLabs settings. No audio file exists yet; -14 LUFS is a target, not a measurement. |
-| **S-3** | **3D Maps & AI Visuals Catalog** | 🟡 **BLUEPRINT READY** | [S3_pilot-map-visual.md](Docs/Project-Management/Initiation-phase/De-risk/S3_pilot-map-visual.md): presets `CAM-1..3` and prompt templates. No clip or image exists yet; Midjourney needs the owner's approval to pay (C2 open, Q-002). |
+| **S-1** | **Fact table (v3, Baiyin 2021)** | 🟡 **SOURCED DRAFT** | [S1_baiyin-fact-freeze.md](Docs/Project-Management/Initiation-phase/De-risk/S1_baiyin-fact-freeze.md): 37 sourced rows from the official investigation report (via The Paper and a mirror), cross-checked with Sixth Tone and Wikipedia. Confirmed only after the owner checks the original page (SRC-45). The Ao Tai v1–v2 table is history ([S1_ao-tai-fact-freeze.md](Docs/Project-Management/Initiation-phase/De-risk/S1_ao-tai-fact-freeze.md)). |
+| **S-2** | **Documentary Script & Audio Specs** | 🟡 **BLUEPRINT (old case) — REDO** | [S2_pilot-script-voice.md](Docs/Project-Management/Initiation-phase/De-risk/S2_pilot-script-voice.md): 2,348-word script and ElevenLabs settings. No audio file exists yet; -14 LUFS is a target, not a measurement. | Written for the dropped Ao Tai case; redo for the Baiyin race.
+| **S-3** | **3D Maps & AI Visuals Catalog** | 🟡 **BLUEPRINT (old case) — REDO** | [S3_pilot-map-visual.md](Docs/Project-Management/Initiation-phase/De-risk/S3_pilot-map-visual.md): presets `CAM-1..3` and prompt templates. No clip or image exists yet; Midjourney needs the owner's approval to pay (C2 open, Q-002). | Written for the dropped Ao Tai case; redo for the Baiyin race.
 | **S-4** | **DaVinci Timeline Assembly & Stopwatch** | 🟡 **IN PROGRESS** | [S4_pilot-assembly-timebox.md](Docs/Project-Management/Initiation-phase/De-risk/S4_pilot-assembly-timebox.md): Benchmark target is 8.5h ($\le 14$h/week for C3) and \$3.67 ($\le \$10$ for C2). **Waiting for physical execution with owner.** |
 | **S-5** | **YouTube Studio Verification** | 🟡 **IN PROGRESS** | [S5_youtube-studio-audit.md](Docs/Project-Management/Initiation-phase/De-risk/S5_youtube-studio-audit.md): Protocol for Content ID zero-claim check, Altered/Synthetic Media disclosure (`AID-1..5`), and Green Dollar confirmation. **Waiting for video upload.** |
 
@@ -60,7 +60,7 @@ Pilot Video Topic: **The May 2021 Ao Tai Traverse Tragedy (Bi kịch Ngao Thái 
 
 Your immediate task is to guide and assist the Owner in generating the **Real Physical Artifacts** for [EPIC-001C4](Tasks/epics/EPIC-001_project-start/incomplete/EPIC-001C4_pilot-assembly-timebox.md):
 
-0. **Step 0 — Pilot story (Q-013):** the owner dropped the May 2021 Ao Tai case (D-004). Proposed instead: the Baiyin Yellow River Stone Forest 100 km race, 22 May 2021 (21 dead), which has a full official investigation report (SRC-41, SRC-42; proposal in S-1 §8). Once the owner approves, build the S-1 v3 fact table only from that report and major media, without victims' names; then redo the S-2 script and S-3 map presets for the new terrain.
+0. **Step 0 — Pilot story (decided):** the owner dropped the Ao Tai 2021 case (D-004) and approved the Baiyin Yellow River Stone Forest 100 km race of 22 May 2021 (D-005). Its sourced fact table is S-1 v3 (`S1_baiyin-fact-freeze.md`, 37 rows F-15..F-51). Before scripting: the owner opens the original report page (SRC-45, blocked to automated tools) and watches a competitor video (S-1 v3 §4). No victim names in any output. Then redo the S-2 script and S-3 map presets for the new terrain.
 1. **Step 1 — Produce Physical Voiceover:**
    - Text is ready in [S2_pilot-script-voice.md](Docs/Project-Management/Initiation-phase/De-risk/S2_pilot-script-voice.md#2-toàn-văn-kịch-bản-phim-tài-liệu-pilot-full-master-script).
    - Ask the owner to generate the audio on ElevenLabs (Voice: Adam or George, Stability 0.45, Clarity 0.75) and save the file to `assets/pilot/audio/`.
