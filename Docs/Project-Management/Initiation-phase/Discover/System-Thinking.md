@@ -15,20 +15,18 @@
 
 Sau khi chủ dự án ban hành quyết định [D-002](../../../Decisions/D-002_select-amn1-extreme-survival-niche.md), dự án chính thức thoát khỏi giai đoạn ý tưởng trừu tượng để bước vào một cấu trúc vận hành chuyên biệt: **Kênh tài liệu điều tra thảm họa thám hiểm và sinh tồn khắc nghiệt (Extreme Survival & Uncharted Disasters)**, xuất bản bằng **Tiếng Anh hướng tới thị trường Global Tier 1 (US, UK, CA, AU)**, định dạng **Long-form Documentary 15–20 phút kết hợp Shorts dẫn phễu**.
 
-```
-[Mỏ dữ liệu thô Trung Quốc (8264/Zhihu)]
-                  │
-                  ▼
-[Trích xuất dữ kiện & Chống Hallucination (S1/S2)]
-                  │
-                  ▼
-[Sản xuất Đồ họa 3D, Bản đồ & Visual AI (S3)] ──(Giới hạn thời gian Solo C3)
-                  │
-                  ▼
-[Phân phối YouTube & Kích hoạt Bản năng Khán giả (S7/S4)]
-                  │
-                  ▼
-[Tích lũy 8.000 Giờ xem & Bật Kiếm tiền YPP AdSense (S5)]
+```mermaid
+flowchart TB
+    A["Mỏ dữ liệu thô Trung Quốc<br/>(8264 / Zhihu)"]
+        --> B["Trích xuất dữ kiện &<br/>Chống Hallucination<br/>(S1 / S2)"]
+
+    B --> C["Sản xuất Đồ họa 3D,<br/>Bản đồ & Visual AI<br/>(S3)"]
+
+    C --> D["Phân phối YouTube &<br/>Kích hoạt Bản năng Khán giả<br/>(S7 / S4)"]
+
+    D --> E["Tích lũy 8.000 Giờ xem &<br/>Bật Kiếm tiền YPP AdSense<br/>(S5)"]
+
+    C -.-> F["Giới hạn thời gian<br/>Solo Creator (C3)"]
 ```
 
 ### Các quyết định hạ nguồn cần mô hình hệ thống này soi chiếu:
@@ -66,62 +64,161 @@ Sau khi chủ dự án ban hành quyết định [D-002](../../../Decisions/D-00
 
 ---
 
-## 3. Kiến trúc 8 Hệ thống con tương hỗ (Subsystems Map)
+## 3. Kiến trúc 8 Phân hệ tương hỗ (Subsystems Architecture)
 
-Ngách `AMN-1` vận hành thông qua sự tương tác nhịp nhàng giữa **8 Hệ thống con (Subsystems)**:
+Để tránh hiện tượng sơ đồ quá tải thông tin ("Spaghetti Architecture") và phản ánh đúng chuẩn kiến trúc hệ thống phức tạp, toàn bộ cỗ máy **AMN-1** được cấu trúc theo 2 tầng:
+1. **Sơ đồ Điều hành Tổng quan (Executive System Map):** Phản ánh dòng chảy vĩ mô xuyên suốt từ Mỏ dữ liệu (`S0`) đến Doanh thu (`S5`) dưới sự điều tiết của Quản trị (`S6`).
+2. **Sơ đồ Chi tiết từng Phân hệ (Subsystem Deep-Dives):** Bóc tách chi tiết các mắt xích, điều kiện biên và luồng dữ liệu nội bộ của từng cụm phân hệ.
+
+---
+
+### 3.1 Sơ đồ Điều hành Tổng quan (Executive System Map)
 
 ```mermaid
-flowchart TD
-    subgraph S0["0. Upstream Content Reservoir (Mỏ nguyên liệu 8264 & Zhihu)"]
-        Raw["Hồ sơ tai nạn dã ngoại thô (8264.com / Zhihu)"]
-        Arb["Lợi thế chênh lệch thông tin (Information Arbitrage)"]
+flowchart LR
+    S0["0. Content Reservoir<br/>(8264.com / Zhihu)"]
+        --> S1["1. Fact Extraction<br/>& Verification"]
+
+    S1 --> S2["2. Narrative Engine<br/>(3-Act Script & Hook)"]
+
+    S2 --> S3["3. Production Pipeline<br/>(3D Maps, Voice & Visual)"]
+
+    S3 --> S7["7. Audience Retention<br/>(Limbic Survival Trigger)"]
+
+    S7 --> S4["4. Distribution Engine<br/>(YouTube Browse / Suggested)"]
+
+    S4 --> S5["5. Monetization<br/>(8.000 Watch Hours & YPP)"]
+
+    S6["6. Governance & Constraints<br/>(Capacity <= 14h & Policy Shield)"]
+        -.-> S3
+
+    S6
+        -.-> S4
+
+    S6
+        -.-> S5
+```
+
+---
+
+### 3.2 Phân hệ 1: Content Intelligence & Narrative Pipeline (S0 → S1 → S2)
+Dây chuyền chuyển đổi từ nguồn tư liệu dã ngoại thô sang kịch bản tài liệu tiếng Anh chuẩn xác, kiểm soát triệt để lỗi hallucination thông số kỹ thuật:
+
+```mermaid
+flowchart LR
+    subgraph S0["0. Upstream Content Reservoir"]
+        Raw["Hồ sơ tai nạn dã ngoại thô<br/>(8264.com / Zhihu)"]
+        Arb["Lợi thế chênh lệch thông tin<br/>(Information Arbitrage)"]
         Raw --> Arb
     end
 
-    subgraph S1["1. Fact-Extraction & Verification Engine"]
-        Table["Bảng trích xuất dữ kiện (Độ cao, Tọa độ, Nhiệt độ, Y khoa)"]
-        CrossCheck["Kiểm chứng chéo đa nguồn chống LLM Hallucination"]
+    subgraph S1["1. Fact Extraction & Verification"]
+        Table["Bảng trích xuất dữ kiện<br/>(Tọa độ, Độ cao, Y khoa)"]
+        CrossCheck["Kiểm chứng chéo đa nguồn<br/>chống LLM Hallucination"]
         Arb --> Table --> CrossCheck
     end
 
-    subgraph S2["2. Narrative & Adaptation Engine"]
-        ScriptEng["Kịch bản tiếng Anh chuẩn tài liệu (Cấu trúc 3 hồi)"]
-        HookDesign["Thiết kế Hook 30s đầu: Bản năng sinh tồn & Hiểm họa"]
+    subgraph S2["2. Narrative & Adaptation"]
+        ScriptEng["Kịch bản tài liệu tiếng Anh<br/>(Cấu trúc 3 hồi)"]
+        HookDesign["Thiết kế Hook 30 giây đầu<br/>(Bản năng sinh tồn)"]
         CrossCheck --> ScriptEng --> HookDesign
     end
+```
+
+---
+
+### 3.3 Phân hệ 2: Dây chuyền Sản xuất Đa phương tiện (Production Pipeline — S3)
+Quy trình lắp ráp video 15–20 phút từ kịch bản, kết hợp giọng đọc AI, bản đồ 3D và đồ họa minh họa u tối:
+
+```mermaid
+flowchart TD
+    Hook["Hook & Story Structure (Từ S2)"]
 
     subgraph S3["3. Multimodal Production Pipeline"]
-        VoiceSub["Giọng đọc ElevenLabs (Trầm ấm, nghiêm cẩn, -14 LUFS)"]
-        Map3D["Bản đồ 3D Google Earth Studio & Sơ đồ mặt cắt kỹ thuật"]
-        VisualAI["Ảnh AI tái hiện không khí (Không dùng ảnh báo chí gốc)"]
-        EditSub["Dựng DaVinci Resolve: Nhịp cắt 12-15 cuts/min, BGM -18dB"]
-        HookDesign --> VoiceSub & Map3D & VisualAI --> EditSub
+        VoiceSub["ElevenLabs Voiceover<br/>(Trầm ấm, nghiêm cẩn, -14 LUFS)"]
+        Map3D["Google Earth Studio<br/>(Bản đồ 3D & Sơ đồ mặt cắt)"]
+        VisualAI["AI Visual Recreation<br/>(Ảnh nghệ thuật không khí)"]
+        EditSub["DaVinci Resolve Editing<br/>(Nhịp cắt 12-15 cuts/min, BGM -18dB)"]
     end
 
-    subgraph S7["7. Evolutionary Psychology & Audience Retention"]
-        Survival["Kích hoạt phản xạ sinh tồn (Limbic System)"]
-        AVD["Tỷ lệ giữ chân người xem (AVD > 50%, 8-10 phút)"]
-        EditSub --> Survival --> AVD
-    end
+    Hook --> VoiceSub
+    Hook --> Map3D
+    Hook --> VisualAI
 
-    subgraph S4["4. Distribution & Algorithm Engine"]
-        Pack["Bao bì: Title tìm kiếm + Thumbnail bản đồ vệ tinh/ảnh AI"]
-        Browse["Thuật toán phân phối: Đề xuất Browse & Suggested"]
-        AVD --> Pack --> Browse
-    end
+    VoiceSub --> EditSub
+    Map3D --> EditSub
+    VisualAI --> EditSub
+```
 
-    subgraph S5["5. Monetization & Cashflow Subsystem"]
-        YPPReq["Tích lũy 8.000 Giờ xem hợp lệ (Qualified Watch Hours)"]
-        GreenAd["AdSense Green Dollar (RPM $5.00 - $9.50)"]
-        Browse --> YPPReq --> GreenAd
-    end
+---
 
-    subgraph S6["6. Governance & Solo Capacity Isolation"]
-        CapLimit["Giới hạn thời gian Solo Owner (C3 <= 14h/tuần)"]
-        PolicyCheck["Kiểm soát Reused Content (C5 b) & Gắn nhãn AI (C5 d)"]
-        CapLimit -. Điều tiết công suất .-> S3
-        PolicyCheck -. Bảo vệ an toàn .-> S4 & S5
-    end
+### 3.4 Phân hệ 3: Cơ chế Giữ chân Khán giả & Tâm lý học Tiến hóa (Audience Retention Engine — S7)
+Kích hoạt vùng não nguyên thủy (Limbic System) thông qua nỗi sợ và bài học kinh nghiệm, duy trì sự chú ý kéo dài:
+
+```mermaid
+flowchart LR
+    EditSub["Video hoàn chỉnh 15-20p<br/>(Từ S3)"]
+
+    Survival["Kích hoạt phản xạ sinh tồn<br/>(Limbic System & Simulation)"]
+
+    AVD["Audience Retention<br/>(AVD > 50%, 8-10 phút xem)"]
+
+    EditSub --> Survival --> AVD
+```
+
+---
+
+### 3.5 Phân hệ 4: Cỗ máy Thuật toán & Phân phối (Distribution Engine — S4)
+Chuyển hóa tín hiệu xem video chất lượng cao thành các đợt bùng nổ hiển thị trên trang chủ và đề xuất:
+
+```mermaid
+flowchart LR
+    AVD["Audience Retention<br/>(Từ S7)"]
+
+    Pack["Bao bì nội dung<br/>(Title gây tò mò + Thumbnail vệ tinh/AI)"]
+
+    Browse["Thuật toán phân phối YouTube<br/>(Browse Features & Suggested Videos)"]
+
+    AVD --> Pack --> Browse
+```
+
+---
+
+### 3.6 Phân hệ 5: Hệ thống Kiếm tiền & Dòng vốn (Monetization System — S5)
+Quy trình tích lũy tài sản vô hình và dòng tiền thụ động từ lượt xem chất lượng cao:
+
+```mermaid
+flowchart LR
+    Browse["Lưu lượng phân phối YouTube<br/>(Từ S4)"]
+
+    YPPReq["Tích lũy 8.000 Giờ xem hợp lệ<br/>(Qualified Watch Hours)"]
+
+    GreenAd["AdSense Green Dollar<br/>(RPM $5.00 - $9.50)"]
+
+    Browse --> YPPReq --> GreenAd
+```
+
+---
+
+### 3.7 Phân hệ 6: Quản trị, Rào chắn Pháp lý & Giới hạn Công suất (Governance & Constraints — S6)
+Bộ điều tốc và lá chắn bảo vệ hệ thống khỏi kiệt sức vận hành và rủi ro chính sách nền tảng:
+
+```mermaid
+flowchart TB
+    CapLimit["Giới hạn thời gian Solo Owner<br/>(C3 <= 14h/tuần)"]
+
+    PolicyCheck["Kiểm soát Reused Content (C5 b)<br/>Gắn nhãn Altered AI (C5 d)"]
+
+    Production["Dây chuyền Sản xuất (S3)"]
+
+    Distribution["Thuật toán Phân phối (S4)"]
+
+    Monetization["Hệ thống Kiếm tiền (S5)"]
+
+    CapLimit -. Điều tiết công suất .-> Production
+
+    PolicyCheck -. Compliance .-> Distribution
+    PolicyCheck -. Compliance .-> Monetization
 ```
 
 ---
@@ -147,16 +244,43 @@ flowchart TD
 
 Hệ thống của kênh `AMN-1` được điều tiết bởi 5 Stocks cốt lõi:
 
-```
-[Mỏ dữ liệu 8264/Zhihu] ──(Inflow: Khai thác)──► [Stock 1: Fact Dossiers Backlog] ──(Outflow: Viết kịch bản)──► [Kịch bản hoàn tất]
+```mermaid
+flowchart LR
 
-[Quy trình sản xuất S3] ──(Inflow: Đăng video)──► [Stock 2: Evergreen Video Catalogue] (Tích lũy tài sản vĩnh viễn)
+    A["Mỏ dữ liệu<br/>8264 / Zhihu"]
+    B["Stock 1<br/>Fact Dossiers Backlog"]
+    C["Kịch bản hoàn tất"]
 
-[Lưu lượng người xem] ──(Inflow: View x AVD)──► [Stock 3: Qualified Watch Hours] ──(Outflow: Quá hạn 365 ngày)──► [Bật YPP]
+    A -- "Inflow: Khai thác" --> B
+    B -- "Outflow: Viết kịch bản" --> C
 
-[Khán giả mới] ──(Inflow: Chuyển đổi Sub)──► [Stock 4: Subscriber Base] ──(Outflow: Hủy đăng ký tự nhiên)──► [Tệp Fan nòng cốt]
+    D["Quy trình sản xuất S3"]
+    E["Stock 2<br/>Evergreen Video Catalogue"]
+    F["Tích lũy tài sản vĩnh viễn"]
 
-[Nghỉ ngơi / Hồi phục] ──(Inflow: Năng lượng)──► [Stock 5: Owner Weekly Energy] ──(Outflow: Dựng 3D/AI/Edit)──► [Cạn kiệt / Đạt hạn]
+    D -- "Inflow: Đăng video" --> E
+    E --> F
+
+    G["Lưu lượng người xem"]
+    H["Stock 3<br/>Qualified Watch Hours"]
+    I["Bật YPP"]
+
+    G -- "Inflow: View × AVD" --> H
+    H -- "Outflow: Quá hạn 365 ngày" --> I
+
+    J["Khán giả mới"]
+    K["Stock 4<br/>Subscriber Base"]
+    L["Tệp Fan nòng cốt"]
+
+    J -- "Inflow: Chuyển đổi Sub" --> K
+    K -- "Outflow: Hủy đăng ký tự nhiên" --> L
+
+    M["Nghỉ ngơi / Hồi phục"]
+    N["Stock 5<br/>Owner Weekly Energy"]
+    O["Cạn kiệt / Đạt hạn"]
+
+    M -- "Inflow: Năng lượng" --> N
+    N -- "Outflow: Dựng 3D / AI / Edit" --> O
 ```
 
 ### Bóc tách các thông số Stocks & Flows:
