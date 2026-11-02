@@ -20,7 +20,7 @@
 | [AMN-1 Extreme Survival](Project-Management/Initiation-phase/Discover/AMN-1_Extreme-Survival-Disasters.md) | 2 Discover (Sourcing Spike) | 1.0 Hoàn thành |
 | [AMN-2 Dark Investigative](Project-Management/Initiation-phase/Discover/AMN-2_Dark-Asian-Investigative.md) | 2 Discover (Sourcing Spike) | 1.0 Hoàn thành |
 | [System Thinking](Project-Management/Initiation-phase/Discover/System-Thinking.md) | 2 Discover | 2.0 Hoàn thành |
-| [AI Tools Benchmark](Project-Management/Initiation-phase/Discover/AI-Tools-Benchmark.md) | 2 Discover | 1.0 Hoàn thành |
+| [AI Tools Benchmark](Project-Management/Initiation-phase/Discover/AI-Tools-Benchmark.md) | 2 Discover | 2.2 Giá đã kiểm tra lại; các đánh giá chất lượng chưa đo |
 | [YouTube Policies Compliance](Project-Management/Initiation-phase/Discover/YouTube-Policies-Compliance.md) | 2 Discover | 1.0 Hoàn thành |
 | [Case Studies](Case-Studies/CS-001_avoiding-tool-first-thinking-trap.md) | Portfolio / Phỏng vấn | CS-001 & CS-002 Hoàn thành |
 | [De-risk](Project-Management/Initiation-phase/De-risk/De-risk.md) | 3 De-risk | 0.2 In progress |
@@ -118,8 +118,8 @@ Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. R
 | SRC-25 | Khảo sát thực địa nguồn phóng sự điều tra Trung Quốc (*Jizhou Studio 极昼工作室*, *Sanlian Lifeweek 三联生活周刊*, *剥洋葱*, *脑洞乌托邦*, *M档案*) và kênh đối thủ Global (*Dark Asia with Megan*, *KyotoRobato*) — ⚠️ **Chưa có link**: chưa kiểm chứng được; cần bổ sung link trước khi dùng làm Fact | Primary source & competitor data | Kiểm tra 2026-11-02 |
 | SRC-26 | Báo cáo đối chứng thực nghiệm năng lực trích xuất dữ kiện thảm họa của các LLMs (DeepSeek-V3, Claude 3.5 Sonnet, Gemini 1.5 Pro) và bảng giá API chính thức — ⚠️ **Chưa có link**: chưa kiểm chứng được; cần bổ sung link trước khi dùng làm Fact | AI platform pricing & benchmark | Kiểm tra 2026-11-02 |
 | SRC-27 | ElevenLabs Official Pricing & Commercial License Terms (Starter vs Creator Tier, Voice Library) — https://elevenlabs.io/pricing | Platform policy & pricing | Kiểm tra 2026-11-02 |
-| SRC-28 | Google Earth Studio Terms of Service & Broadcast Permissions for YouTube — https://www.google.com/earth/studio/ | Platform license & guidelines | Kiểm tra 2026-11-02 |
-| SRC-29 | Midjourney Official Subscription Plans & Commercial Usage (Basic vs Standard) — https://docs.midjourney.com/plans | Platform policy & pricing | Kiểm tra 2026-11-02 |
+| SRC-28 | Google Earth Studio FAQ https://www.google.com/earth/studio/faq/ và Hướng dẫn nội dung Google Earth (geo guidelines) https://about.google/brand-resource-center/products-and-services/geo-guidelines/ | Platform license & guidelines | Kiểm tra 2026-11-02 |
+| SRC-29 | Midjourney Official Subscription Plans & Commercial Usage — https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans (trang trả 403 khi tải trực tiếp; số liệu lấy qua tìm kiếm trên docs.midjourney.com) | Platform policy & pricing | Kiểm tra 2026-11-02 |
 | SRC-30 | Blackmagic Design DaVinci Resolve Official Specifications & Features Matrix — https://www.blackmagicdesign.com/products/davinciresolve | Software specifications | Kiểm tra 2026-11-02 |
 | SRC-31 | Owner trong chat: *"14h/tuần là đúng"* — quỹ thời gian 14 giờ/tuần (C3) | The owner | 2026-11-02 |
 | SRC-32 | 羊城晚报 (ycwb.com), "驴友穿越鳌太线遇难…", 2021-05-06 — https://ycpai.ycwb.com/ycppad/content/2021-05/06/content_1642970.html | News report | Kiểm tra 2026-11-02 |
@@ -138,6 +138,8 @@ Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. R
 | SRC-45 | Trang báo cáo trên website chính quyền tỉnh Cam Túc — http://www.gansu.gov.cn/gsszf/c100002/c100010/202106/1643566.shtml (URL lấy từ Wikipedia) | Official report (original) | ⚠️ Chưa mở được 2026-11-02: HTTP 412; owner cần mở bằng trình duyệt |
 | SRC-46 | Owner trong chat: *"duyệt, lập bảng S-1 v3 đi. cho tui link của 1 kênh làm vụ này"* — duyệt vụ Bạch Ngân (Q-013) | The owner | 2026-11-02 |
 | SRC-47 | Video YouTube về vụ Bạch Ngân; tên kênh và link kênh xác nhận bằng oEmbed của YouTube: Fascinating Horror (https://www.youtube.com/watch?v=QZyAi93IBH0), Dark Records (https://www.youtube.com/watch?v=CqnCxxtS2II), Dark Historian (https://www.youtube.com/watch?v=GexeS4WMcps), True Crime China (https://www.youtube.com/watch?v=Cg2nMMpTOD8) | Competitor channels (chưa xem nội dung) | Kiểm tra 2026-11-02 |
+| SRC-48 | DeepSeek API pricing — https://api-docs.deepseek.com/quick_start/pricing | AI platform pricing | Kiểm tra 2026-11-02 |
+| SRC-49 | Claude pricing — https://claude.com/pricing | AI platform pricing | Kiểm tra 2026-11-02 |
 
 ## 8. Case studies (Hồ sơ tình huống thực chiến)
 Nhật ký các tình huống phân tích đánh đổi chiến lược, quản trị rủi ro chính sách và xử lý bài toán kiến trúc thực tế. Được cấu trúc theo chuẩn STAR (Situation - Task - Action - Result) phục vụ portfolio chuyên môn và phỏng vấn nghề nghiệp (Senior PM / Product Lead).
