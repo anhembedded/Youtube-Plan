@@ -4,13 +4,13 @@
 | Item | Content |
 | :--- | :--- |
 | Method | Six gates: Clarify, Discover, De-risk, Plan, Implement, Validate. Evidence before commitment; one pilot video before any batch. |
-| Where we are | Gate 1, Clarify, in progress. |
+| Where we are | Gate 1 passed; Gate 2, Discover, in progress. |
 | Biggest risk | R-1: the channel is refused for monetization because its videos count as reused or inauthentic content. |
-| Next | The owner approves [Clarify](Clarify/Clarify.md); then Discover. |
+| Next | Discover research (Gate 2, EPIC-001B). |
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.4 (Draft, for approval) |
+| Version | 0.4 (Approved baseline) |
 | Date | 2026-11-02 |
 | Change from 0.1 | Two approvers (§3); Gate 1 needs both; R-5 no longer tied to an income target; R-7 and R-8 added |
 | Change from 0.2 | R-1, R-6 and R-7 restated from YouTube's official pages, checked 2026-10-30 (Clarify C5) |

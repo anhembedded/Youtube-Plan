@@ -14,7 +14,7 @@ How the work is organised (folders, IDs, how decisions are made): [PRO-001](prop
 
 | Id | Epic | Status | Next |
 | :--- | :--- | :--- | :--- |
-| [EPIC-001](epics/EPIC-001_project-start/README.md) | Start the project: Gates 1 to 4 | 🟡 Clarify v0.5, waiting for approval | The owner approves Clarify |
+| [EPIC-001](epics/EPIC-001_project-start/README.md) | Start the project: Gates 1 to 4 | 🟡 Gate 1 passed; Gate 2 (Discover) next | Slice EPIC-001B (Discover) |
 
 ## Standalone tasks
 

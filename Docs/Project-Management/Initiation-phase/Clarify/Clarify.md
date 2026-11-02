@@ -8,12 +8,12 @@
 | Not done | Re-uploading or lightly editing other people's videos; storing videos in this repository; growing the income after monetization, which is ongoing operation (§4). |
 | Limits | Remake, never copy (C1); the owner approves (C7); YouTube's rules, checked 2026-10-30: a new channel applying from 2027-02-01 needs 8,000 watch hours in 365 days or 20 million Shorts views in 90 days, and readings of material the channel did not create are not monetized (C5); budget, time and deadline are still to be set by the owner (C2–C4). |
 | Done when | The channel is accepted into the YouTube Partner Program and the production workflow is written and repeatable: AC1, AC3 and AC4 (§6.1). |
-| Waiting for | The owner's approval of this charter (§7); Q-005, Q-009 and Q-011 stay open ([register](../../../README.md#5-open-question-register)). |
-| Next | Discover (Gate 2), after the owner approves. |
+| Waiting for | None — charter is approved; Q-005, Q-009 and Q-011 stay open ([register](../../../README.md#5-open-question-register)). |
+| Next | Discover (Gate 2) — research G1–G7, C5, A1, A2, A4, A5. |
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.5 (Draft, for approval) |
+| Version | 1.0 (Approved) |
 | Origin | The owner, 2026-10-29: *"I want to make money by creating a youtube channel, the content i want to post is AI story copy from some social media on China."* Refined the same day: the stories are remade with the owner's own script and an AI voice, not copied (answer "(c)"). |
 
 **Revision history**
@@ -25,6 +25,7 @@
 | 0.3 | 2026-10-30 | Assistant, for the owner | The owners do not yet know how a channel grows on YouTube (P3, G7); facts cite the source register, and every assumption is in the assumption log of the index |
 | 0.4 | 2026-10-30 | Assistant, for the owner | YouTube's rules checked against official pages (SRC-3 to SRC-9): C5 stated as facts; A1, A2 and A5 sharpened; the tier that counts as "monetized" asked (Q-011) |
 | 0.5 | 2026-11-02 | Assistant, for the owner | Project updated to solo owner: removed the partner; updated C7 (owner approves alone); closed Q-010; updated A3, A4, A5, and §7 |
+| 1.0 | 2026-11-02 | Assistant, for the owner | Approved by the owner (Gate 1 passed) |
 
 **How to read this document.** Every statement is a **Fact** (with its source), an **Assumption** (with how it will be checked) or an **Open question** (with who answers). A `TODO` with no phase is decided now, in Clarify, by the owner. A `TODO → Discover phase`, `→ De-risk phase` or `→ Plan phase` is answered later, in that phase. Targets marked *e.g.* are examples until the owner confirms them. **The owner** means GitHub `anhembedded` ([Stakeholders](../../Stakeholders.md)). A fact cites its source by ID (SRC-n) from the [source register](../../../README.md#7-source-register); every assumption is also listed in the [assumption log](../../../README.md#6-assumption-log).
 
@@ -132,6 +133,6 @@ Approval of the scope and constraints, to proceed to Discover. It is not a choic
 
 | Name | Role | Decision | Date |
 | :--- | :--- | :--- | :--- |
-| The owner (GitHub `anhembedded`) | Owner | Pending | Pending |
+| The owner (GitHub `anhembedded`) | Owner | Approved | 2026-11-02 |
 
 **Next:** after the owner's approval, Discover (Gate 2) researches G1–G7, C5, A1, A2, A4 and A5. It is planned as the next task of [EPIC-001](../../../../Tasks/epics/EPIC-001_project-start/README.md).

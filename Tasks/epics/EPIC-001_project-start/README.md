@@ -1,6 +1,6 @@
 # EPIC-001 — Start the project: Gates 1 to 4
 
-- **Status:** 🟡 Phase 1 (Clarify) in progress
+- **Status:** 🟡 Phase 2 (Discover) in progress
 - **Origin:** [PRO-001](../../proposal/PRO-001.md) §4.6, accepted by the owner on 2026-10-29
 - **North star:** the project documents in [`Docs/`](../../../Docs/README.md); this epic tracks the work that writes them and does not repeat them
 - **Phases:** Charter, Discover and De-risk folders skipped — the project's own [Clarify](../../../Docs/Project-Management/Initiation-phase/Clarify/Clarify.md), Discover and De-risk documents are those phases
@@ -14,22 +14,22 @@
 1. Gates 1–4 are tracked as this epic ([PRO-001](../../proposal/PRO-001.md) §5, decision 2).
 
 ## 2. Goals — measurable
-| Metric | Today (measured 2026-10-29) | When the epic is done |
+| Metric | Today (measured 2026-11-02) | When the epic is done |
 | :-- | :-: | :-: |
-| Gates passed | 0 of 4 | 4 of 4 |
-| Owner questions open for Gate 1 | 9 (Q-001 to Q-009) | 0 |
+| Gates passed | 1 of 4 | 4 of 4 |
+| Owner questions open for Gate 1 | 0 | 0 |
 | Grey areas G1–G7 with evidence | 0 of 7 | 7 of 7 |
 | Epic roadmap for Gates 5–6 | None | Written in the Plan document |
 
-On 2026-10-29, after two rounds of answers, the Gate 1 questions are answered or carried forward to the gate that needs them (Q-005, Q-009). On 2026-11-02, the project transitioned to solo owner; Q-010 is closed as obsolete.
+On 2026-10-29, after two rounds of answers, the Gate 1 questions are answered or carried forward to the gate that needs them (Q-005, Q-009). On 2026-11-02, the project transitioned to solo owner; Q-010 closed as obsolete. On 2026-11-02, Gate 1 (Clarify) was approved by the owner.
 
 ## 3. Child tasks, ordered by risk
 Only the next gate is planned in detail. B, C and D are sliced when the gate before them passes.
 
 | Id | Task | Depends on | Risk | Status |
 | :--- | :--- | :--- | :-: | :--- |
-| [EPIC-001A](incomplete/EPIC-001A_clarify.md) | Clarify — project charter approved (Gate 1) | None | 🟡 | In progress |
-| EPIC-001B | Discover — research G1–G7, C5, A1, A2, A4, A5 (Gate 2) | EPIC-001A | 🔴 | Planned, not sliced |
+| [EPIC-001A](completed/EPIC-001A_clarify.md) | Clarify — project charter approved (Gate 1) | None | 🟡 | ✅ Done (2026-11-02) |
+| EPIC-001B | Discover — research G1–G7, C5, A1, A2, A4, A5 (Gate 2) | EPIC-001A | 🔴 | Planned, next to slice |
 | EPIC-001C | De-risk — pilot video and other spikes (Gate 3) | EPIC-001B | 🔴 | Planned, not sliced |
 | EPIC-001D | Plan — milestones and epic roadmap (Gate 4) | EPIC-001C | 🟡 | Planned, not sliced |
 
@@ -45,5 +45,6 @@ Only the next gate is planned in detail. B, C and D are sliced when the gate bef
 Producing videos for publication, setting up the channel and the production workflow: these belong to the epics that Gate 4 plans.
 
 ## Notes (newest first)
+- **2026-11-02** — Gate 1 passed: Clarify charter approved by the owner; EPIC-001A marked done.
 - **2026-11-02** — Transitioned to solo owner; partner removed, Q-010 closed as obsolete.
 - **2026-10-29** — Epic created; EPIC-001A started.

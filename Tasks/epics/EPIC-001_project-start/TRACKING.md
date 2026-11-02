@@ -1,7 +1,7 @@
 # EPIC-001 — Tracking
 
 - **Epic:** [README](README.md)
-- **Status:** 🟡 In progress
+- **Status:** 🟡 In progress (Gate 2 Discover next)
 - **Target completion:** None — no deadline yet (Clarify C4, Q-008)
 - **Renders:** GitHub Markdown, VS Code Mermaid preview, or mermaid.live.
 
@@ -19,19 +19,19 @@ gantt
     todayMarker stroke-width:2px,stroke:#d33,opacity:0.6
 
     section Gate 1 Clarify
-    EPIC-001A Clarify (end not estimated) :active,  a, 2026-10-29, 3d
-    Gate 1 approval                       :milestone, g1, after a, 0d
+    EPIC-001A Clarify                     :done,      a, 2026-10-29, 2026-11-02
+    Gate 1 approval                       :milestone, g1, 2026-11-02, 0d
 
     section Gate 2 Discover
-    EPIC-001B Discover (not estimated)    :         b, after g1, 1d
+    EPIC-001B Discover (not estimated)    :active,    b, after g1, 3d
     Gate 2                                :milestone, g2, after b, 0d
 
     section Gate 3 De-risk
-    EPIC-001C De-risk (not estimated)     :         c, after g2, 1d
+    EPIC-001C De-risk (not estimated)     :           c, after g2, 1d
     Gate 3                                :milestone, g3, after c, 0d
 
     section Gate 4 Plan
-    EPIC-001D Plan (not estimated)        :         d, after g3, 1d
+    EPIC-001D Plan (not estimated)        :           d, after g3, 1d
     Gate 4                                :milestone, g4, after d, 0d
 ```
 
@@ -41,7 +41,7 @@ gantt
 
 | Id | Task | Branch / PR | Risk | Status | Target / Merged |
 | :--- | :--- | :--- | :-: | :--- | :--- |
-| [EPIC-001A](incomplete/EPIC-001A_clarify.md) | Clarify — project charter approved | `claude/great-albattani-6cukhy` | 🟡 | 🟡 Active | — |
+| [EPIC-001A](completed/EPIC-001A_clarify.md) | Clarify — project charter approved | `claude/great-albattani-6cukhy` | 🟡 | 🟢 Done | 2026-11-02 |
 | EPIC-001B | Discover | — | 🔴 | 🔵 Planned | — |
 | EPIC-001C | De-risk | — | 🔴 | 🔵 Planned | — |
 | EPIC-001D | Plan | — | 🟡 | 🔵 Planned | — |
@@ -57,6 +57,7 @@ gantt
 | 2026-10-30 | EPIC-001A | Clarify v0.3: P3 and G7 (how a channel grows); assumption log and source register added to the index. |
 | 2026-10-30 | EPIC-001A | Clarify v0.4: YouTube's rules checked against seven official pages (SRC-3 to SRC-9); the 2027 threshold for new channels doubles; Q-011 asks which tier counts as monetized. |
 | 2026-11-02 | EPIC-001A | Transition to solo project (partner removed, C7 amended, Q-010 closed). Clarify v0.5 written. |
+| 2026-11-02 | EPIC-001A | Gate 1 charter approved by the owner; task completed. |
 
 ---
 
@@ -65,4 +66,4 @@ gantt
 | Blocker or dependency | Tasks affected | Resolution / owner | Status |
 | :--- | :--- | :--- | :--- |
 | Answers to Q-001 to Q-009 | EPIC-001A | The owner | ✅ Resolved: answered or carried forward, 2026-10-29 |
-| The owner approves Clarify §7 | EPIC-001A | The owner | 🟡 Open |
+| The owner approves Clarify §7 | EPIC-001A | The owner | ✅ Resolved: approved 2026-11-02 |

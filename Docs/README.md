@@ -3,20 +3,20 @@
 ## 1. Status
 | Item | Content |
 | :--- | :--- |
-| Where we are | Gate 1, Clarify: v0.5 written, waiting for the owner's approval ([EPIC-001A](../Tasks/epics/EPIC-001_project-start/incomplete/EPIC-001A_clarify.md)) |
-| Blocking | The owner's approval of [Clarify §7](Project-Management/Initiation-phase/Clarify/Clarify.md#7-approval) |
-| Done | The working process accepted ([PRO-001](../Tasks/proposal/PRO-001.md), 2026-10-29); two rounds of Clarify questions answered (2026-10-29); partner removed (solo project, 2026-11-02) |
+| Where we are | Gate 1 passed (Clarify v1.0 approved); Gate 2, Discover, in progress |
+| Blocking | None |
+| Done | The working process accepted ([PRO-001](../Tasks/proposal/PRO-001.md), 2026-10-29); transition to solo project (2026-11-02); Gate 1 charter approved by the owner (2026-11-02) |
 | Biggest risk | R-1, monetization refused ([Approach §7](Project-Management/Initiation-phase/Approach.md#7-risk-register)) |
-| Next | Discover (Gate 2), after the owner's approval |
+| Next | Discover (Gate 2) — research G1–G7, C5, A1, A2, A4, A5 ([EPIC-001B](../Tasks/epics/EPIC-001_project-start/README.md)) |
 
 ## 2. Document map
 | Document | Phase | Status |
 | :--- | :--- | :--- |
-| [Clarify](Project-Management/Initiation-phase/Clarify/Clarify.md) | 1 Clarify | 0.5 Draft, for approval |
-| [Approach](Project-Management/Initiation-phase/Approach.md) | 1 Clarify | 0.4 Draft, for approval |
+| [Clarify](Project-Management/Initiation-phase/Clarify/Clarify.md) | 1 Clarify | 1.0 Approved |
+| [Approach](Project-Management/Initiation-phase/Approach.md) | 1 Clarify | 0.4 Baseline |
 | [Stakeholders](Project-Management/Stakeholders.md) | 1 Clarify | Draft |
 | [Vocabulary](VOCABULARY/README.md) | All | Draft |
-| Discover | 2 Discover | Not started |
+| Discover | 2 Discover | In progress |
 | De-risk | 3 De-risk | Not started |
 | Plan | 4 Plan | Not started |
 | [Project-Process](Project-Process/Thinking%20New%20project.md) | The method | Reference |
@@ -27,6 +27,7 @@
 | :--- | :--- | :--- | :--- |
 | 2026-10-29 | The working process, [PRO-001](../Tasks/proposal/PRO-001.md) | The owner | *"OK, go ahead with your recommendations"* (chat, 2026-10-29) |
 | 2026-11-02 | Transition to solo project (partner removed, C7 amended) | The owner | *"duyệt"* (chat, 2026-11-02) |
+| 2026-11-02 | Gate 1 charter approval ([Clarify §7](Project-Management/Initiation-phase/Clarify/Clarify.md#7-approval)) | The owner | *"Duyệt"* (chat, 2026-11-02) |
 
 Approvals from Gate 1 on need the owner (Clarify C7).
 
