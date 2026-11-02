@@ -18,7 +18,7 @@
 | :-- | :-: | :-: |
 | Số Gate đã pass | 1 / 4 | 4 / 4 |
 | Câu hỏi của owner còn mở cho Gate 1 | 0 | 0 |
-| Vùng chưa rõ G1–G7 có dữ liệu kiểm chứng | 3 / 7 (G1, G2, G7 đã phác thảo) | 7 / 7 |
+| Vùng chưa rõ G1–G7 có dữ liệu kiểm chứng | 7 / 7 (G1–G7 có kết luận đầy đủ) | 7 / 7 |
 | Roadmap các Epic cho Gates 5–6 | Chưa có | Đã viết trong tài liệu Plan |
 
 Ngày 2026-10-29, qua 2 vòng trả lời của owner, các câu hỏi cho Gate 1 đã được giải quyết hoặc chuyển tiếp sang gate phù hợp (Q-005, Q-009). Ngày 2026-11-02, dự án chuyển sang solo owner; đóng Q-010. Ngày 2026-11-02, Gate 1 (Clarify) được owner phê duyệt; Q-011 chốt chọn nhóm ad-revenue.
@@ -31,8 +31,8 @@ Chỉ lập kế hoạch chi tiết cho gate kế tiếp. B, C và D được ch
 | [EPIC-001A](completed/EPIC-001A_clarify.md) | Clarify — Hiến chương dự án được phê duyệt (Gate 1) | Không | 🟡 | ✅ Done (2026-11-02) |
 | [EPIC-001B1](completed/EPIC-001B1_competitors-genres.md) | Discover — Nghiên cứu đối thủ & thể loại câu chuyện (G1, G2, G5, G7) | EPIC-001A | 🟡 | ✅ Done (2026-11-02) |
 | [EPIC-001B2](completed/EPIC-001B2_system-thinking.md) | Discover — System Thinking: Toàn cảnh kiến trúc hệ thống 2 chiến lược | EPIC-001B1 | 🟡 | ✅ Done (2026-11-02) |
-| [EPIC-001B3](incomplete/EPIC-001B3_ai-tools.md) | Discover — Benchmark công cụ AI & chi phí (G4, C2, A4) | EPIC-001B2 | 🔴 | 🟡 In progress |
-| EPIC-001B4 | Discover — Chính sách YouTube & phòng ngừa Reused Content (C5, A1, A2) | EPIC-001B3 | 🔴 | Planned |
+| [EPIC-001B3](completed/EPIC-001B3_ai-tools.md) | Discover — Benchmark công cụ AI & chi phí cho ngách AMN-1 (G4, C2, A4) | EPIC-001B2 | 🔴 | ✅ Done (2026-11-02) |
+| [EPIC-001B4](completed/EPIC-001B4_youtube-policies.md) | Discover — Chính sách YouTube, Bản quyền & Nhãn AI (C5, A1, A2, R-2) | EPIC-001B3 | 🔴 | ✅ Done (2026-11-02) |
 | EPIC-001C | De-risk — Sản xuất pilot video và các spike kỹ thuật (Gate 3) | EPIC-001B4 | 🔴 | Planned, chưa chia nhỏ |
 | EPIC-001D | Plan — Xác lập milestones và roadmap các Epic (Gate 4) | EPIC-001C | 🟡 | Planned, chưa chia nhỏ |
 
@@ -48,6 +48,8 @@ Chỉ lập kế hoạch chi tiết cho gate kế tiếp. B, C và D được ch
 Sản xuất video xuất bản chính thức, thiết lập channel và vận hành quy trình sản xuất hàng loạt: các công việc này thuộc về các Epic do Gate 4 lập kế hoạch.
 
 ## Notes (Ghi chú, mới nhất lên đầu)
+- **2026-11-02** — Hoàn thành EPIC-001B4: Thiết lập Quy chuẩn chuyển hóa 4 lớp, Kỷ luật 3 nguồn tài nguyên sạch, Ma trận nhãn AI và Sổ tay từ khóa an toàn bảo vệ Đô la Xanh. Toàn bộ 4 task Discover (B1–B4) đã hoàn thành, chuẩn bị đóng Gate 2.
+- **2026-11-02** — Hoàn thành EPIC-001B3: Benchmark 25 giải pháp AI, giải quyết 5 bài toán cốt lõi, dự toán chi phí Lean ($22/tháng) vs Pro ($53/tháng) và thiết lập 6 phác đồ TR-06 đến TR-11. Khởi động EPIC-001B4 về chính sách YouTube & bản quyền.
 - **2026-11-02** — Hoàn thành EPIC-001B1: Dữ liệu thực tế về kênh đối thủ và so sánh RPM đã được ghi vào Discover.md.
 - **2026-11-02** — Gate 1 đã pass: Hiến chương Clarify được owner phê duyệt; EPIC-001A đánh dấu hoàn thành.
 - **2026-11-02** — Chuyển đổi sang solo owner; loại bỏ partner, đóng Q-010.

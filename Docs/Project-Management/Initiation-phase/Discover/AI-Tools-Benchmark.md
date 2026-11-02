@@ -4,7 +4,7 @@
 | :--- | :--- |
 | Version | 2.1 (Bổ sung mã định danh chuẩn hóa ID cho Vấn đề PRB, Tiêu chí CR, Giải pháp ứng viên SL và Tùy chọn OPT) |
 | Phase | Gate 2 — Discover |
-| Thuộc Task | [EPIC-001B3](../../../../Tasks/epics/EPIC-001_project-start/incomplete/EPIC-001B3_ai-tools.md) |
+| Thuộc Task | [EPIC-001B3](../../../../Tasks/epics/EPIC-001_project-start/completed/EPIC-001B3_ai-tools.md) |
 | Quyết định liên quan | [D-002](../../../Decisions/D-002_select-amn1-extreme-survival-niche.md) (Chốt ngách AMN-1: Sinh tồn khắc nghiệt & Thảm họa thám hiểm) |
 | Ràng buộc & Giả định | [Clarify C2](../Clarify/Clarify.md#51-constraints) (Ngân sách công cụ), [Approach R-8](../Approach.md#7-risk-register) (Sai lệch dịch thuật), [Clarify A4](../Clarify/Clarify.md#52-assumptions) (Độ chính xác dữ kiện) |
 

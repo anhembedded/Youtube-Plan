@@ -397,7 +397,27 @@ Cơ chế thuật toán đề xuất của YouTube đối với định dạng n
 
 ---
 
-## 8. Findings and the unknowns for De-risk
+## 8. YouTube policies, copyright & AI disclosure compliance (C5, A1, A2, R-2)
+
+Chi tiết quy chuẩn tuân thủ chính sách nền tảng xem tại [YouTube-Policies-Compliance.md](YouTube-Policies-Compliance.md). Để hóa giải triệt để các rủi ro bị từ chối kiếm tiền (R-1), ăn gậy bản quyền (R-2), và dính Đô la vàng (SRC-21) trong ngách `AMN-1`, dự án thiết lập 4 trụ cột tuân thủ:
+
+1. **Quy chuẩn Chuyển hóa 4 Lớp (Transformative Protocol chống Reused Content):**
+   - *Lớp 1:* Kịch bản tiếng Anh viết mới 100% theo cấu trúc 3 hồi tài liệu kịch tính.
+   - *Lớp 2:* Mô phỏng không gian sa bàn 3D bằng Google Earth Studio và sơ đồ mặt cắt độ cao.
+   - *Lớp 3:* Phân tích khoa học sinh tồn & bệnh học dã ngoại (*Hypothermia, Paradoxical Undressing*).
+   - *Lớp 4:* Thuyết minh điện ảnh bespoke (ElevenLabs) kết hợp thiết kế âm trường đa tầng.
+2. **Kỷ luật Thép 3 Nguồn Tài nguyên Hợp pháp (Zero External Images & Zero Copyright Strike):**
+   - Chỉ sử dụng 3 nguồn: (1) Google Earth Studio có hiển thị attribution; (2) AI Visuals (Midjourney/Flux) có bản quyền thương mại; (3) SFX/BGM bản quyền sạch từ YouTube Library và DaVinci Fairlight.
+   - Cấm tuyệt đối tải ảnh báo chí, ảnh cứu hộ Weibo/Baidu hoặc video hiện trường của bên thứ ba.
+3. **Chiến lược Khai báo Nhãn AI Minh bạch (Artistic Framing & Studio Disclosure):**
+   - Định vị phong cách hình ảnh là *Dark Cinematic Concept Art*, kết hợp tuyên bố miễn trừ trách nhiệm (Disclaimer) minh bạch trong phần mô tả video. Không giả mạo ảnh chụp hiện trường, không kích hoạt nhãn cảnh báo nặng nề của YouTube.
+4. **Cẩm nang Bảo vệ Đô la Xanh (Green Dollar Preservation):**
+   - Áp dụng *Quy tắc 30 giây đầu* (tuyệt đối không nhắc từ ngữ chết chóc, tử vong trong 30s đầu).
+   - Sử dụng Sổ tay từ vựng khoa học dã ngoại thay thế từ ngữ nhạy cảm và áp dụng bộ lọc hình ảnh không máu me rùng rợn.
+
+---
+
+## 9. Findings and the unknowns for De-risk
 
 | ID | Phát hiện (Finding) | Tác động tới dự án | Chứng minh bằng |
 | :--- | :--- | :--- | :--- |
@@ -413,6 +433,7 @@ Cơ chế thuật toán đề xuất của YouTube đối với định dạng n
 | DS-10 | Các ngách Analog Horror thuần phương Tây (5.70) và Speculative Biology (5.55) bị bác bỏ vì cạn nguồn tư liệu đầu vào và hiệu ứng nhờn cảm xúc tâm lý học. | Ngăn chặn bẫy chọn ngách chỉ nhìn vào độ dễ dựng visual mà quên chuỗi cung ứng nguồn (S1). | Phân tích phản biện §2.4 & Ma trận 5 trụ cột §2.6 |
 | DS-11 | Chiến lược 'Chênh lệch thông tin xuyên biên giới' (lấy mỏ tư liệu sinh tồn/kỳ án tiếng Trung xuất khẩu thành Documentary tiếng Anh) đạt điểm cao tuyệt đối: AMN-1 Extreme Survival (9.25) và AMN-2 Dark Asian Investigative (9.00). | Xác lập hướng đi đại dương xanh bền vững cho kênh Global Tier 1. | Ma trận đánh giá 5 trụ cột §2.6 & SRC-11, SRC-23 |
 | DS-12 | Bộ công cụ sản xuất đa phương thức AMN-1 (DeepSeek trích xuất fact + Claude viết script + ElevenLabs voice + Google Earth Studio 3D map + DaVinci Resolve) khả thi trong ngân sách $22–$53/tháng và quỹ thời gian <= 14h/tuần. | Giải quyết bài toán G4 và định hình hạn mức C2; sẵn sàng làm pilot video trong De-risk. | Nghiên cứu benchmark AI-Tools-Benchmark.md & SRC-26 đến SRC-30 |
+| DS-13 | Quy chuẩn chuyển hóa 4 lớp, kỷ luật 3 nguồn tài nguyên sạch và cẩm nang từ khóa dã ngoại bảo đảm an toàn 100% trước rủi ro Reused Content, Zero Copyright Strike và bảo vệ Đô la Xanh. | Hoàn thành rà soát chính sách C5, A1, A2, R-2; sẵn sàng áp dụng vào kịch bản Pilot. | Nghiên cứu YouTube-Policies-Compliance.md, SRC-5, SRC-6, SRC-8, SRC-21 |
 
 ---
 

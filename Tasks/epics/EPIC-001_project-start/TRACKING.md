@@ -25,9 +25,9 @@ gantt
     section Gate 2 Discover
     EPIC-001B1 Competitors & Genres       :done,      b1, 2026-11-02, 1d
     EPIC-001B2 System Thinking            :done,      b2, after b1, 1d
-    EPIC-001B3 AI Tools Benchmark         :active,    b3, after b2, 1d
-    EPIC-001B4 YouTube Policies           :           b4, after b3, 1d
-    Gate 2                                :milestone, g2, after b4, 0d
+    EPIC-001B3 AI Tools Benchmark         :done,      b3, after b2, 1d
+    EPIC-001B4 YouTube Policies           :done,      b4, after b3, 1d
+    Gate 2 Discover approval              :milestone, g2, after b4, 0d
 
     section Gate 3 De-risk
     EPIC-001C De-risk (chua uoc tinh)     :           c, after g2, 1d
@@ -47,8 +47,8 @@ gantt
 | [EPIC-001A](completed/EPIC-001A_clarify.md) | Clarify — Hiến chương dự án được phê duyệt | `claude/great-albattani-6cukhy` | 🟡 | 🟢 Done | 2026-11-02 |
 | [EPIC-001B1](completed/EPIC-001B1_competitors-genres.md) | Discover — Nghiên cứu đối thủ & thể loại | `claude/great-albattani-6cukhy` | 🟡 | 🟢 Done | 2026-11-02 |
 | [EPIC-001B2](completed/EPIC-001B2_system-thinking.md) | Discover — System Thinking: Toàn cảnh 2 chiến lược | `claude/great-albattani-6cukhy` | 🟡 | 🟢 Done | 2026-11-02 |
-| [EPIC-001B3](incomplete/EPIC-001B3_ai-tools.md) | Discover — Benchmark công cụ AI & chi phí cho AMN-1 | `claude/great-albattani-6cukhy` | 🔴 | 🟡 In progress | — |
-| EPIC-001B4 | Discover — Chính sách YouTube & phòng ngừa Reused content | — | 🔴 | 🔵 Planned | — |
+| [EPIC-001B3](completed/EPIC-001B3_ai-tools.md) | Discover — Benchmark công cụ AI & chi phí cho AMN-1 | `claude/great-albattani-6cukhy` | 🔴 | 🟢 Done | 2026-11-02 |
+| [EPIC-001B4](completed/EPIC-001B4_youtube-policies.md) | Discover — Chính sách YouTube, Bản quyền & Nhãn AI | `claude/great-albattani-6cukhy` | 🔴 | 🟢 Done | 2026-11-02 |
 | EPIC-001C | De-risk — Pilot video & spikes | — | 🔴 | 🔵 Planned | — |
 | EPIC-001D | Plan — Milestones & roadmap | — | 🟡 | 🔵 Planned | — |
 
@@ -58,6 +58,8 @@ gantt
 
 | Ngày | Hạng mục | Sự kiện và Kết quả |
 | :--- | :--- | :--- |
+| 2026-11-02 | EPIC-001B4 | Hoàn thành bộ quy chuẩn biên tập chuyển hóa 4 lớp, checklist bản quyền sạch 3 nguồn, ma trận nhãn AI và sổ tay từ khóa an toàn; task hoàn thành. Toàn bộ 4 task Discover (B1–B4) hoàn tất. |
+| 2026-11-02 | EPIC-001B3 | Hoàn thành benchmark 25 giải pháp AI, giải quyết PRB-1..5 theo CR-1..5, dự toán ngân sách OPT-A ($22) vs OPT-B ($53) và 6 phác đồ TR-06..11; task hoàn thành. |
 | 2026-10-29 | Scaffold | Khởi tạo Epic; bắt đầu EPIC-001A với Clarify v0.1. |
 | 2026-10-29 | EPIC-001A | Hoàn thành 2 vòng câu hỏi; soạn Clarify v0.2. |
 | 2026-10-30 | EPIC-001A | Clarify v0.3: bổ sung P3 và G7; thêm Assumption log và Source register vào Index. |

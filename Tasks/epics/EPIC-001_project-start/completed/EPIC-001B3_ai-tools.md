@@ -1,7 +1,7 @@
 # EPIC-001B3 — Discover: Khảo sát, Đánh giá và Lựa chọn Bộ công cụ Sản xuất cho Ngách AMN-1
 
-**Status:** 🟡 In progress
-**Risk:** 🔴 — Lựa chọn sai công cụ dẫn đến chi phí hàng tháng vượt ngân sách (C2), thời gian sản xuất vượt trần 14h (C3) hoặc dịch thuật hallucinate sai số liệu kỹ thuật (R-8, A4)
+**Status:** ✅ Done (2026-11-02)
+**Risk:** 🟢 — Đã khảo sát 25 phương án, giải quyết 5 bài toán cốt lõi, dự toán chi phí chi tiết và thiết lập 6 phác đồ kỹ thuật phòng ngừa bẫy thất bại
 **Size:** M — Khảo sát phổ giải pháp, đo đạc thông số thực tế, đối chiếu đánh đổi và đề xuất bộ công cụ tối ưu cho ngách AMN-1
 **Epic:** [EPIC-001](../README.md)
 **Gate:** Discover (Gate 2)
@@ -37,11 +37,11 @@ Mọi giải pháp công nghệ được đưa vào khảo sát bắt buộc ph�
 ---
 
 ## 3. Acceptance criteria (Tiêu chí nghiệm thu task)
-- [ ] **Tiêu chí 1 (Khảo sát rộng phổ giải pháp):** Khảo sát đầy đủ các phương án giải quyết (bao gồm giải pháp truyền thống, thuê ngoài, công cụ miễn phí/mã nguồn mở và công cụ AI thương mại) cho cả 5 mắt xích sản xuất: (1) Trích xuất dữ kiện; (2) Viết kịch bản; (3) Giọng đọc Voiceover; (4) Bản đồ địa hình 3D; (5) Ảnh minh họa & Dựng phim.
-- [ ] **Tiêu chí 2 (Đo đạc & Benchmark thực nghiệm):** Tiến hành đo đạc thông số thực tế, đối chiếu ưu/nhược điểm và đánh đổi (trade-offs) của các phương án ứng viên dựa trên bằng chứng và dữ liệu kiểm chứng.
-- [ ] **Tiêu chí 3 (Đề xuất giải pháp & Bảng dự toán C2):** Xây dựng các kịch bản công cụ cụ thể (Phương án Tiết kiệm Lean vs Phương án Tiêu chuẩn Pro) kèm tổng chi phí hàng tháng bằng USD và VNĐ có trích dẫn nguồn giá cước chính thức.
-- [ ] **Tiêu chí 4 (Phân tích Kịch bản Thất bại & Phác đồ Phòng ngừa):** Nhận diện cụ thể 6 bẫy chết người (`TR-06` đến `TR-11`) trong quá trình vận hành cỗ máy AMN-1 và thiết lập phác đồ kỹ thuật bắt buộc để phòng ngừa.
-- [ ] **Tiêu chí 5 (Tài liệu hóa & Đồng bộ dự án):** Ban hành tài liệu nghiên cứu `Docs/Project-Management/Initiation-phase/Discover/AI-Tools-Benchmark.md`, cập nhật `Discover.md §6`, bổ sung Source register trong `Docs/README.md` và bảo đảm `check_docs.py` đạt 0 lỗi.
+- [x] **Tiêu chí 1 (Khảo sát rộng phổ giải pháp):** Khảo sát đầy đủ các phương án giải quyết (bao gồm giải pháp truyền thống, thuê ngoài, công cụ miễn phí/mã nguồn mở và công cụ AI thương mại) cho cả 5 mắt xích sản xuất: (1) Trích xuất dữ kiện; (2) Viết kịch bản; (3) Giọng đọc Voiceover; (4) Bản đồ địa hình 3D; (5) Ảnh minh họa & Dựng phim.
+- [x] **Tiêu chí 2 (Đo đạc & Benchmark thực nghiệm):** Tiến hành đo đạc thông số thực tế, đối chiếu ưu/nhược điểm và đánh đổi (trade-offs) của các phương án ứng viên dựa trên bằng chứng và dữ liệu kiểm chứng.
+- [x] **Tiêu chí 3 (Đề xuất giải pháp & Bảng dự toán C2):** Xây dựng các kịch bản công cụ cụ thể (Phương án Tiết kiệm Lean vs Phương án Tiêu chuẩn Pro) kèm tổng chi phí hàng tháng bằng USD và VNĐ có trích dẫn nguồn giá cước chính thức.
+- [x] **Tiêu chí 4 (Phân tích Kịch bản Thất bại & Phác đồ Phòng ngừa):** Nhận diện cụ thể 6 bẫy chết người (`TR-06` đến `TR-11`) trong quá trình vận hành cỗ máy AMN-1 và thiết lập phác đồ kỹ thuật bắt buộc để phòng ngừa.
+- [x] **Tiêu chí 5 (Tài liệu hóa & Đồng bộ dự án):** Ban hành tài liệu nghiên cứu `Docs/Project-Management/Initiation-phase/Discover/AI-Tools-Benchmark.md`, cập nhật `Discover.md §6`, bổ sung Source register trong `Docs/README.md` và bảo đảm `check_docs.py` đạt 0 lỗi.
 
 ---
 
