@@ -5,7 +5,7 @@
 | Version | 0.6 (In progress) |
 | Status | 🟡 Gate 3 đang thực hiện: owner duyệt vụ Bạch Ngân 22/5/2021 (D-005); S-1 v3 là bảng dữ kiện có nguồn (Sourced Draft), chờ owner đối chiếu bản gốc; S-2 đến S-5 đã viết lại cho vụ Bạch Ngân, phải làm lại; không spike nào có vật chứng thật |
 | Inputs | [Clarify v1.4](../Clarify/Clarify.md) · [Discover v1.0](../Discover/Discover.md) · [System-Thinking v2.0](../Discover/System-Thinking.md) · [AI-Tools-Benchmark v2.1](../Discover/AI-Tools-Benchmark.md) · [YouTube-Policies-Compliance v1.0](../Discover/YouTube-Policies-Compliance.md) |
-| Next step | (1) Owner mở bản gốc báo cáo (SRC-45) và xác nhận các dòng nêu ở S-1 v3 §1; (2) xem video của Fascinating Horror để kiểm tra mức trùng lặp; (3) xem kịch bản S-2 v2 và thiết kế S-3 v2, nghe thử và quyết định có cắt đoạn lặp ý không; (4) owner tạo file thật và bấm giờ cho S-2 đến S-4 |
+| Next step | (1) Owner đã miễn đối chiếu bản gốc (SRC-45); (2) xem video của Fascinating Horror để kiểm tra mức trùng lặp; (3) xem kịch bản S-2 v2 và thiết kế S-3 v2, nghe thử và quyết định có cắt đoạn lặp ý không; (4) owner tạo file thật và bấm giờ cho S-2 đến S-4 |
 
 **Revision history**
 
