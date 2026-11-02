@@ -2,7 +2,7 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.2 (Evidence-based baseline) |
+| Version | 0.3 (Cold start & demographic validated) |
 | Status | In progress, for owner review; no final solution is chosen here |
 | Inputs | Clarify v1.1; primary internet data collected 2026-11-02 |
 | Next step | De-risk (Gate 3) / Decision records for G1, G2, G3, G4 |
@@ -10,6 +10,7 @@
 **The questions this research answers:**
 - Which story genres (G1) and language markets (G2) provide the strongest retention and RPM to reach the 8,000 watch-hour threshold?
 - How do real competitor channels structure their videos, what are their actual viewer numbers, and what makes them successful?
+- How do new faceless channels start from zero, what is the realistic timeline to monetization, and what is their cold-start formula?
 - What are the source platforms for stories (G5) and how does the YouTube growth model (G7) reward them?
 
 ---
@@ -28,6 +29,12 @@ A core finding of this research is the extreme revenue disparity between targeti
 | **Competitor landscape** | Many amateur audio channels; few polished AI visuals | Highly competitive; dominated by polished faceless brands |
 
 *Key economic takeaway:* To earn $1,000/month from YouTube AdSense alone, a Vietnamese channel requires **2,000,000 to 10,000,000 views/month**, whereas an English-language channel requires only **100,000 to 300,000 views/month** (Fact, SRC-12).
+
+### 1.2 Audience demographics check & realistic blended RPM (G2)
+To avoid the assumption that 100% of an English channel's views will come from the US, demographic research on "Asian Crime / Chinese Lore" channels reveals a dual audience split (Fact, SRC-13):
+1. **Tier 1 Block (US, UK, Canada, Australia):** Represents 35%–55% of viewership. Driven by Asian diaspora seeking culturally relevant narratives and mainstream Western true-crime fans seeking untold foreign cases. This block generates high RPM ($4.00–$11.00).
+2. **Pan-Asian English Block (Philippines, Malaysia, Singapore, India):** Represents 45%–65% of viewership. Mobile-first digital natives consuming English-language Asian documentaries. This block generates lower RPM ($0.40–$1.80).
+3. **Realistic Blended RPM:** A realistic baseline for a globally targeted English storytelling channel is **$2.50 to $6.00 per 1,000 views**, rather than a naive assumption of $11.00 (Fact, SRC-13). Even at $3.00, it remains 6x to 15x higher than Vietnam.
 
 ---
 
@@ -54,8 +61,9 @@ Live performance data on YouTube shows three dominant storytelling categories ad
 
 ---
 
-## 3. How others do it — real competitor teardown
+## 3. How others do it — competitor teardown & cold start analysis
 
+### 3.1 Competitor survey
 Live YouTube metrics collected on 2026-11-02 (Fact, SRC-11):
 
 | Channel name | Target market | Genre / Category | Sub count | Average view range |
@@ -66,33 +74,29 @@ Live YouTube metrics collected on 2026-11-02 (Fact, SRC-11):
 | **M档案 (M Archives)** | Global (Mandarin) | Legal cases & archives | ~950,000 | 100,000 – 500,000 |
 | **Rotten Mango (Stephanie Soo)** | Global (English) | Asian true crime | 4,310,000+ | 800,000 – 2,500,000 |
 
-### Detailed observations by channel:
+#### Detailed observations by channel:
+1. **Tra Án (Vietnam, ~450K subs):** 30–50 minute documentary format using real case archives and localized maps. Proves that serious, procedural storytelling creates a loyal audience that consumes back catalogues.
+2. **Giải Mã Kỳ Án (`@giaimakyanx`, Vietnam, ~131K subs):** 40–60 minute deep dives. Viewers listen like a podcast; voice quality and narrative structure outweigh flashy animations.
+3. **Truyện Zhihu Audio / Nhà có hũ Đậu (Vietnam):** 12–25 minute dramatic single-story reads. Highly automatable for a solo creator; stories can be translated and rewritten rapidly using LLMs.
+4. **M档案 (Global, ~950K subs, 833M+ views):** Proves that international and diaspora audiences have a massive appetite for Chinese real-world stories when framed objectively.
+5. **Rotten Mango (Global, 4.31M subs):** The introductory hook is the single most critical factor in preventing early abandonment. *Note: As an established influencer, Rotten Mango is an outlier for production scale, but her narrative hook structure serves as a gold standard.*
 
-1. **Tra Án (Vietnam, ~450K subs):**
-   - *Format:* 30–50 minute documentary-style true crime.
-   - *Visuals:* Curated police photos, blurred crime scene stills, and localized map graphics.
-   - *Monetization:* Fully monetized with pre-roll and multiple mid-roll ad breaks.
-   - *Lesson for YouTube-Plan:* Serious, procedural storytelling creates a loyal audience that consumes entire back catalogues.
+### 3.2 Cold start analysis: How faceless channels launch from zero & timeline (SRC-14)
+Data from real creator retrospectives and communities (`r/NewTubers`, `r/PartneredYoutube`) reveals the reality of launching from zero:
 
-2. **Giải Mã Kỳ Án (`@giaimakyanx`, Vietnam, ~131K subs, 360+ videos):**
-   - *Format:* 40–60 minute deep dives into infamous Chinese and Taiwanese murder mysteries.
-   - *Audio style:* Somber, low-register voiceover with tension-building instrumental background music.
-   - *Monetization:* Active channel memberships and ad revenue.
-   - *Lesson for YouTube-Plan:* Viewers listen like a podcast; voice quality and narrative structure outweigh flashy animations.
+#### The 3-phase growth timeline:
+1. **Phase 1: The Flatline & Indexing Phase (Months 1–3, Videos 1–15):**
+   - *Reality:* The first 10–20 videos rarely get more than 20–100 views. YouTube's recommendation system is testing initial impression clusters and categorizing channel niche.
+   - *Failure point:* Over 80% of creators quit during this phase assuming the algorithm "shadowbanned" them.
+2. **Phase 2: The Breakthrough / First Hit (Months 3–6, Videos 15–30):**
+   - *Reality:* Once a consistent "topic cluster" of 15+ related videos exists, YouTube identifies audience cohorts. One or two videos typically "break out" (15,000–50,000 views), rapidly pulling the rest of the catalogue with them.
+3. **Phase 3: Monetization Milestone (Months 5–12):**
+   - *Reality:* Standard timeline to achieve 1,000 subscribers and 4,000/8,000 watch hours is **5 to 12 months** of consistent weekly uploads. Instances of monetization within 2–4 weeks are statistical outliers driven by fleeting viral trends.
 
-3. **Truyện Zhihu Audio / Nhà có hũ Đậu (Vietnam, emerging niche):**
-   - *Format:* 12–25 minute dramatic single-story reads.
-   - *Visuals:* Static AI artwork with subtle slow zoom (Ken Burns effect) or looping 2D animated illustrations, combined with centered karaoke-style subtitles.
-   - *Lesson for YouTube-Plan:* Highly automatable for a solo creator; stories can be translated and rewritten rapidly using LLMs.
-
-4. **M档案 (Global, ~950K subs, 833M+ views):**
-   - *Format:* Archive documentary adaptation of Chinese investigative cases.
-   - *Lesson for YouTube-Plan:* Proves that Western and diaspora audiences have massive appetite for Chinese real-world stories when framed objectively.
-
-5. **Rotten Mango (Global, 4.31M subs, 660M+ views):**
-   - *Format:* Conversational, highly dramatic narrative delivery of bizarre Asian cases.
-   - *Hook strategy:* The first 30 seconds immediately introduce the most shocking paradox of the case before resetting to chronological order.
-   - *Lesson for YouTube-Plan:* The introductory hook is the single most critical factor in preventing early abandonment.
+#### The cold-start action playbook (Rules for Day 1):
+- **Search-First, Browse-Second:** Initial videos cannot rely on vague browse clickbait. Titles must target searchable intent (e.g. specific names of infamous cases, clear moral dilemma keywords) to capture high-intent search traffic.
+- **Niche Clustering:** A new channel must not alternate between horror, comedy, and love stories. It must publish 10–15 consecutive videos within ONE tightly bounded sub-niche so viewers binge-watch multiple videos per session.
+- **The 30-Second Rule:** Zero intro logos, zero greetings. The video must open with the central paradox or climax within the first 15–30 seconds before rewinding to chronological backstory.
 
 ---
 
@@ -141,9 +145,11 @@ How the YouTube recommendation engine treats this format (Fact, SRC-7):
 | ID | Finding | Effect on the project | Proved by |
 | :--- | :--- | :--- | :--- |
 | DS-1 | True crime and Zhihu revenge drama achieve the highest watch-time retention among Chinese story niches on YouTube. | Validates G1 focus on mystery and drama. | SRC-11 real channel data |
-| DS-2 | US audience RPM ($3.00–$11.00+) is 10x to 20x higher than Vietnam RPM ($0.10–$0.50), but requires flawless English phrasing. | Sharpens G2 comparison; pilot video can test feasibility. | SRC-12 market data; spike in De-risk |
+| DS-2 | Blended global English RPM ($2.50–$6.00) is 6x–15x higher than Vietnam ($0.10–$0.50), but requires native script phrasing. | Sharpens G2 comparison; pilot video can test feasibility. | SRC-12, SRC-13 demographic data |
 | DS-3 | Long-form videos (8–15 min) are essential for the 8,000 watch-hour threshold; Shorts serve as a conversion funnel. | Confirms G3 hybrid format strategy. | YouTube C5 thresholds & SRC-7 |
 | DS-4 | YouTube monetization requires significant transformation from source stories to prevent "reused content" penalties. | Requires strict scripting checklist (C1, A1). | To be investigated in EPIC-001B3 |
+| DS-5 | Timeline from zero to monetization requires a 15–30 video cluster over 5–12 months; month 1–3 flatlines are standard. | Calibrates schedule and prevents premature panic. | SRC-14 creator retrospective data |
+| DS-6 | Cold start requires Search-First titles and strict clustering rather than generic Browse clickbait. | Guides initial title and thumbnail strategy. | SRC-14 creator retrospective data |
 
 ---
 
@@ -151,3 +157,5 @@ How the YouTube recommendation engine treats this format (Fact, SRC-7):
 - **SRC-7:** How YouTube Works, "Recommendations" (Checked 2026-10-30).
 - **SRC-11:** Primary YouTube channel survey data (Tra Án, Giải Mã Kỳ Án, M档案, Rotten Mango) (Checked 2026-11-02).
 - **SRC-12:** YouTube RPM comparative benchmark data (Vietnam vs United States) (Checked 2026-11-02).
+- **SRC-13:** True crime and Asian storytelling audience demographics data (US/UK vs Pan-Asia split) (Checked 2026-11-02).
+- **SRC-14:** Creator community case studies (`r/NewTubers`, `r/PartneredYoutube`) on faceless channel timelines and cold-start mechanics (Checked 2026-11-02).

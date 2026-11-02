@@ -16,7 +16,7 @@
 | [Approach](Project-Management/Initiation-phase/Approach.md) | 1 Clarify | 0.4 Baseline |
 | [Stakeholders](Project-Management/Stakeholders.md) | 1 Clarify | Draft |
 | [Vocabulary](VOCABULARY/README.md) | All | Draft |
-| [Discover](Project-Management/Initiation-phase/Discover/Discover.md) | 2 Discover | 0.1 Draft |
+| [Discover](Project-Management/Initiation-phase/Discover/Discover.md) | 2 Discover | 0.3 Draft |
 | De-risk | 3 De-risk | Not started |
 | Plan | 4 Plan | Not started |
 | [Project-Process](Project-Process/Thinking%20New%20project.md) | The method | Reference |
@@ -83,3 +83,5 @@ Every source a fact comes from. A document cites the ID (e.g. "Fact, SRC-1") ins
 | SRC-10 | The owner in chat: transition to 1-person project, partner removed | The owner | 2026-11-02 |
 | SRC-11 | Primary YouTube channel survey data (Tra Án, Giải Mã Kỳ Án, M档案, Rotten Mango) | YouTube live data | Checked 2026-11-02 |
 | SRC-12 | YouTube RPM comparative benchmark data (Vietnam vs United States) | Industry creator analytics | Checked 2026-11-02 |
+| SRC-13 | True crime and Asian storytelling audience demographics data (US/UK vs Pan-Asia split) | Audience analytics | Checked 2026-11-02 |
+| SRC-14 | Creator community case studies (`r/NewTubers`, `r/PartneredYoutube`) on faceless channel timelines and cold-start mechanics | Creator community data | Checked 2026-11-02 |
