@@ -73,4 +73,4 @@ Mức độ ưu tiên (Priority) = Impact × Uncertainty. Mọi rủi ro đượ
 - **R-7:** Tận dụng lợi thế thời lượng 15–20 phút của AMN-1 (chỉ cần ~48.000–60.000 lượt xem chất lượng ở mức trung bình 8–10 phút/view để đạt 8.000 giờ xem); De-risk đối chiếu số liệu pilot video (A5).
 - **R-8:** Discover (`EPIC-001B3`) thiết kế quy trình dịch và trích xuất dữ kiện 2 bước (Fact-Extraction Table đối chiếu chéo số liệu độ cao, nhiệt độ, mốc thời gian trước khi viết script tiếng Anh) để chống LLM hallucination (A4); De-risk kiểm duyệt độ chính xác của pilot video.
 
-**Next:** Sau khi chốt `D-002` và tái đánh giá rủi ro/giả định, giai đoạn Discover tiếp tục thực hiện `EPIC-001B3` (Benchmark bộ công cụ AI & chi phí chuyên biệt cho AMN-1) và `EPIC-001B4` (Thiết lập quy trình biên tập chống Reused Content, bản quyền hình ảnh và gắn nhãn AI).
+**Next:** Sau khi Gate 2 (Discover) được chủ sở hữu dự án phê duyệt nghiệm thu (2026-11-02), dự án chính thức bước vào Gate 3 (De-risk Phase): Sản xuất Pilot Video số 01 cho ngách AMN-1 nhằm kiểm chứng thực nghiệm các rủi ro Very High (R-1, R-3, R-6) và đo đạc quỹ thời gian solo C3 thực tế.

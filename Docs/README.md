@@ -3,11 +3,11 @@
 ## 1. Status
 | Mục | Nội dung |
 | :--- | :--- |
-| Where we are | Gate 1 đã pass (Clarify v1.4 approved); Gate 2 (Discover) đã hoàn tất toàn bộ 4 task nghiên cứu (B1–B4), sẵn sàng đóng Gate 2 |
+| Where we are | Gate 2 đã pass (Discover v1.0 approved); bắt đầu Gate 3 (De-risk Phase) |
 | Blocking | Không có |
-| Done | Quy trình làm việc được chấp thuận ([PRO-001](../Tasks/proposal/PRO-001.md), 2026-10-29); Chuyển đổi sang solo owner project (2026-11-02); Gate 1 Charter được owner phê duyệt (2026-11-02); Xác nhận tiêu chí Q-011; Chốt quyết định [D-002](Decisions/D-002_select-amn1-extreme-survival-niche.md) chọn ngách **AMN-1** (2026-11-02); Hoàn thành System Thinking v2.0, AI Tools Benchmark ($22–$53/tháng) và Bộ quy chuẩn chính sách YouTube |
+| Done | Quy trình làm việc được chấp thuận ([PRO-001](../Tasks/proposal/PRO-001.md), 2026-10-29); Chuyển đổi sang solo owner project (2026-11-02); Gate 1 Charter được owner phê duyệt (2026-11-02); Xác nhận tiêu chí Q-011; Chốt quyết định [D-002](Decisions/D-002_select-amn1-extreme-survival-niche.md) chọn ngách **AMN-1** (2026-11-02); Hoàn thành toàn bộ 4 task Discover (B1–B4) và Gate 2 được owner phê duyệt (2026-11-02) |
 | Biggest risk | R-1: Bị từ chối bật kiếm tiền do vi phạm Reused Content / Inauthentic Content ([Approach §7](Project-Management/Initiation-phase/Approach.md#7-risk-register)) |
-| Next | Trình chủ sở hữu dự án phê duyệt nghiệm thu Gate 2 (Discover) và chuyển giao sang Gate 3 (De-risk: Sản xuất Pilot Video & đo đạc quỹ thời gian C3 thực tế) |
+| Next | Triển khai Gate 3 (De-risk) — Sản xuất Pilot Video số 01 cho ngách AMN-1 và đo đạc thực nghiệm các rủi ro R-1, R-3, R-4, R-6, R-8 ([EPIC-001C](../Tasks/epics/EPIC-001_project-start/README.md)) |
 
 ## 2. Document map
 | Tài liệu | Giai đoạn | Trạng thái |
@@ -23,7 +23,7 @@
 | [AI Tools Benchmark](Project-Management/Initiation-phase/Discover/AI-Tools-Benchmark.md) | 2 Discover | 1.0 Hoàn thành |
 | [YouTube Policies Compliance](Project-Management/Initiation-phase/Discover/YouTube-Policies-Compliance.md) | 2 Discover | 1.0 Hoàn thành |
 | [Case Studies](Case-Studies/CS-001_avoiding-tool-first-thinking-trap.md) | Portfolio / Phỏng vấn | CS-001 & CS-002 Hoàn thành |
-| De-risk | 3 De-risk | Chưa bắt đầu |
+| [De-risk](Project-Management/Initiation-phase/De-risk/De-risk.md) | 3 De-risk | 0.1 Draft |
 | Plan | 4 Plan | Chưa bắt đầu |
 | [Project-Process](Project-Process/Thinking%20New%20project.md) | The method | Tài liệu tham chiếu |
 | [Board](../Tasks/README.md) | The work | Live |
@@ -35,6 +35,7 @@
 | 2026-11-02 | Chuyển đổi sang solo owner project (loại bỏ partner, sửa C7) | The owner | *"duyệt"* (chat, 2026-11-02) |
 | 2026-11-02 | Phê duyệt Gate 1 Charter ([Clarify §7](Project-Management/Initiation-phase/Clarify/Clarify.md#7-approval)) | The owner | *"Duyệt"* (chat, 2026-11-02) |
 | 2026-11-02 | Phê duyệt chọn ngách AMN-1 (Extreme Survival & Uncharted Disasters) và thực thi [D-002](Decisions/D-002_select-amn1-extreme-survival-niche.md) | The owner | *"tôi chọn AMN-1"*, *"tui duyệt thực hiện bước 1"* (chat, 2026-11-02) |
+| 2026-11-02 | Phê duyệt nghiệm thu Gate 2 (Discover Phase) và cho phép chuyển sang Gate 3 (De-risk) | The owner | *"đánh ID vào ní, tui duyệt, sau đó làm gate 3"* (chat, 2026-11-02) |
 
 Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nhất của owner (Clarify C7).
 

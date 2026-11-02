@@ -1,6 +1,6 @@
 # EPIC-001 — Khởi động dự án: Gates 1 đến 4
 
-- **Status:** 🟡 Phase 2 (Discover) đang thực hiện
+- **Status:** 🟡 Phase 3 (De-risk) đang thực hiện
 - **Origin:** [PRO-001](../../proposal/PRO-001.md) §4.6, owner chấp thuận ngày 2026-10-29
 - **North star:** Toàn bộ tài liệu cấp dự án trong [`Docs/`](../../../Docs/README.md); Epic này chỉ theo dõi công việc tạo ra các tài liệu đó, không sao chép lại nội dung
 - **Phases:** Không tạo các thư mục con Charter, Discover, De-risk trong Epic — tài liệu [Clarify](../../../Docs/Project-Management/Initiation-phase/Clarify/Clarify.md), Discover và De-risk cấp dự án chính là các phase này
@@ -16,7 +16,7 @@
 ## 2. Goals — measurable (Mục tiêu đo lường được)
 | Chỉ số (Metric) | Hiện tại (2026-11-02) | Khi Epic hoàn thành |
 | :-- | :-: | :-: |
-| Số Gate đã pass | 1 / 4 | 4 / 4 |
+| Số Gate đã pass | 2 / 4 (Gate 1 & Gate 2 đã pass) | 4 / 4 |
 | Câu hỏi của owner còn mở cho Gate 1 | 0 | 0 |
 | Vùng chưa rõ G1–G7 có dữ liệu kiểm chứng | 7 / 7 (G1–G7 có kết luận đầy đủ) | 7 / 7 |
 | Roadmap các Epic cho Gates 5–6 | Chưa có | Đã viết trong tài liệu Plan |
@@ -39,8 +39,8 @@ Chỉ lập kế hoạch chi tiết cho gate kế tiếp. B, C và D được ch
 ## 4. Phase exit criteria (Tiêu chí thoát giai đoạn)
 | Phase | Kết quả bắt buộc | Bằng chứng yêu cầu để đóng |
 | :--- | :--- | :--- |
-| Gate 1 Clarify | The owner phê duyệt Charter | [Approach §5](../../../Docs/Project-Management/Initiation-phase/Approach.md#5-gates-and-exit-criteria), dòng Gate 1; bảng Approvals |
-| Gate 2 Discover | Mọi Discover item đều có kết luận hoặc chuyển giao sang De-risk | Approach §5, dòng Gate 2 |
+| Gate 1 Clarify | The owner phê duyệt Charter | [Approach §5](../../../Docs/Project-Management/Initiation-phase/Approach.md#5-gates-and-exit-criteria), dòng Gate 1; bảng Approvals (Passed 2026-11-02) |
+| Gate 2 Discover | Mọi Discover item đều có kết luận hoặc chuyển giao sang De-risk | [Docs/README.md#3-approvals](../../../Docs/README.md#3-approvals) (Passed 2026-11-02) |
 | Gate 3 De-risk | Mọi rủi ro mức độ Very High đều có kết luận từ spike hoặc phương án xử lý được phê duyệt | Approach §5, dòng Gate 3 |
 | Gate 4 Plan | Đã thiết lập Milestones và roadmap các Epic dựa trên dữ liệu Gate 3 | Approach §5, dòng Gate 4 |
 
@@ -48,6 +48,7 @@ Chỉ lập kế hoạch chi tiết cho gate kế tiếp. B, C và D được ch
 Sản xuất video xuất bản chính thức, thiết lập channel và vận hành quy trình sản xuất hàng loạt: các công việc này thuộc về các Epic do Gate 4 lập kế hoạch.
 
 ## Notes (Ghi chú, mới nhất lên đầu)
+- **2026-11-02** — Gate 2 (Discover) đã pass: Chủ sở hữu dự án phê duyệt nghiệm thu toàn bộ 4 task Discover (B1–B4); chính thức kích hoạt Gate 3 (De-risk Phase).
 - **2026-11-02** — Hoàn thành EPIC-001B4: Thiết lập Quy chuẩn chuyển hóa 4 lớp, Kỷ luật 3 nguồn tài nguyên sạch, Ma trận nhãn AI và Sổ tay từ khóa an toàn bảo vệ Đô la Xanh. Toàn bộ 4 task Discover (B1–B4) đã hoàn thành, chuẩn bị đóng Gate 2.
 - **2026-11-02** — Hoàn thành EPIC-001B3: Benchmark 25 giải pháp AI, giải quyết 5 bài toán cốt lõi, dự toán chi phí Lean ($22/tháng) vs Pro ($53/tháng) và thiết lập 6 phác đồ TR-06 đến TR-11. Khởi động EPIC-001B4 về chính sách YouTube & bản quyền.
 - **2026-11-02** — Hoàn thành EPIC-001B1: Dữ liệu thực tế về kênh đối thủ và so sánh RPM đã được ghi vào Discover.md.

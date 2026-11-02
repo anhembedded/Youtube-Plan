@@ -37,6 +37,10 @@ A reader must not need the context of the conversation to understand a document:
 | SL-1 | Solution candidate (a niche, format or tool option) | Discover, solution landscape |
 | OPT-A | Solution option / bundle | Discover, Decisions or Benchmark proposals |
 | TR-1 | Trap (a way the project fails) | Discover, solution landscape |
+| TRF-1 | Transformation layer / protocol | Discover, policy compliance |
+| AST-1 | Asset compliance source / standard | Discover, policy compliance |
+| AID-1 | AI disclosure decision rule | Discover, policy compliance |
+| LEX-1 | Safe narrative lexicon term | Discover, policy compliance |
 | SRC-1 | Source (the owners' words, a policy page, article, competitor channel, source story) | `Docs/README.md` §7, the only source register |
 | S-1 | Spike (a timeboxed experiment) | De-risk (project or epic), one file each |
 | Q-001 | Open question | `Docs/README.md` §5, the only register |

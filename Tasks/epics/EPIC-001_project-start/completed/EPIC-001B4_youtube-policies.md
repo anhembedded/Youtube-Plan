@@ -22,21 +22,21 @@ Tuy nhiên, đặc thù của ngách `AMN-1` là:
 
 Đây là giao điểm của 4 vùng kiểm soát nghiêm ngặt nhất của YouTube trong giai đoạn 2024–2026: Reused Content, Copyright Strike, Altered/Synthetic Media Disclosure và Advertiser-Friendly Guidelines. Nếu không xây dựng hành lang chính sách rõ ràng trước khi sản xuất Pilot Video (Gate 3), dự án đối mặt với nguy cơ bị từ chối YPP hoặc chết kênh ngay từ đầu.
 
-### 1.2 Bóc tách 4 vấn đề cốt lõi cần giải quyết (The 4 Core Problems — PRB)
-Toàn bộ rào cản chính sách và pháp lý được định danh từ `PRB-1` đến `PRB-4`:
-1. **PRB-1 (Nguy cơ bị từ chối YPP do Reused & Inauthentic Content):** Thuật toán YouTube quét transcript và audio. Các kênh tóm tắt vụ án hoặc đọc lại tài liệu bằng giọng máy thường bị gắn cờ *"Reused Content"* (nội dung tái sử dụng không có giá trị gia tăng đáng kể) hoặc *"Inauthentic Content"* (SRC-5, R-1). Cần thiết lập ranh giới chuyển hóa sáng tạo (Significant Transformative Value) rõ ràng.
-2. **PRB-2 (Bẫy Gậy Bản quyền Hình ảnh Báo chí & Tư liệu Thực địa — Zero Copyright Strike):** Các vụ tai nạn dã ngoại thường có phóng sự ảnh của cơ quan báo chí Trung Quốc hoặc bài đăng của đội cứu hộ. Nếu chủ dự án tải ảnh thực tế chèn vào video, bot bản quyền hoặc agency giữ bản quyền sẽ khiếu nại Copyright Strike (SRC-8, R-2). Kênh bắt buộc phải hoạt động theo nguyên tắc **Zero External Images** (C1).
-3. **PRB-3 (Tranh chấp Quy tắc Khai báo Nhãn AI — Synthetic Content Disclosure):** Theo chính sách của YouTube từ tháng 3/2024 (SRC-6), nhà sáng tạo bắt buộc phải khai báo nếu nội dung sử dụng AI tạo sinh có tính chất thực tế (realistic-looking). Nếu không khai báo, kênh có thể bị phạt hoặc đình chỉ; nếu khai báo bừa bãi, video có nguy cơ bị thuật toán dán nhãn cảnh báo gây giảm CTR và AVD. Cần một ma trận quyết định chính xác: khâu nào bắt buộc khai báo, khâu nào không.
-4. **PRB-4 (Bẫy Đô la Vàng do Yếu tố Sinh tử & Tử vong — Advertiser-Friendly Guidelines):** Phim tài liệu sinh tồn bắt buộc phải kể về cái chết, sự lạnh cóng, triệu chứng hạ thân nhiệt (*Paradoxical Undressing* - cởi quần áo do ảo giác nhiệt), và sự hoảng loạn. Nếu dùng từ ngữ quá trần trụi hoặc hình ảnh phản cảm, video sẽ bị dán nhãn **Limited Ads (Đô la vàng)** hoặc giới hạn độ tuổi 18+ (SRC-21), phá vỡ mục tiêu doanh thu (O1).
+### 1.2 Bóc tách 4 vấn đề cốt lõi cần giải quyết (The 4 Core Problems — PRB-6 đến PRB-9)
+Toàn bộ rào cản chính sách và pháp lý được định danh từ `PRB-6` đến `PRB-9` (tiếp nối `PRB-1` đến `PRB-5` của benchmark công cụ):
+1. **PRB-6 (Nguy cơ bị từ chối YPP do Reused & Inauthentic Content):** Thuật toán YouTube quét transcript và audio. Các kênh tóm tắt vụ án hoặc đọc lại tài liệu bằng giọng máy thường bị gắn cờ *"Reused Content"* (nội dung tái sử dụng không có giá trị gia tăng đáng kể) hoặc *"Inauthentic Content"* (SRC-5, R-1). Cần thiết lập ranh giới chuyển hóa sáng tạo (Significant Transformative Value) rõ ràng.
+2. **PRB-7 (Bẫy Gậy Bản quyền Hình ảnh Báo chí & Tư liệu Thực địa — Zero Copyright Strike):** Các vụ tai nạn dã ngoại thường có phóng sự ảnh của cơ quan báo chí Trung Quốc hoặc bài đăng của đội cứu hộ. Nếu chủ dự án tải ảnh thực tế chèn vào video, bot bản quyền hoặc agency giữ bản quyền sẽ khiếu nại Copyright Strike (SRC-8, R-2). Kênh bắt buộc phải hoạt động theo nguyên tắc **Zero External Images** (C1).
+3. **PRB-8 (Tranh chấp Quy tắc Khai báo Nhãn AI — Synthetic Content Disclosure):** Theo chính sách của YouTube từ tháng 3/2024 (SRC-6), nhà sáng tạo bắt buộc phải khai báo nếu nội dung sử dụng AI tạo sinh có tính chất thực tế (realistic-looking). Nếu không khai báo, kênh có thể bị phạt hoặc đình chỉ; nếu khai báo bừa bãi, video có nguy cơ bị thuật toán dán nhãn cảnh báo gây giảm CTR và AVD. Cần một ma trận quyết định chính xác: khâu nào bắt buộc khai báo, khâu nào không.
+4. **PRB-9 (Bẫy Đô la Vàng do Yếu tố Sinh tử & Tử vong — Advertiser-Friendly Guidelines):** Phim tài liệu sinh tồn bắt buộc phải kể về cái chết, sự lạnh cóng, triệu chứng hạ thân nhiệt (*Paradoxical Undressing* - cởi quần áo do ảo giác nhiệt), và sự hoảng loạn. Nếu dùng từ ngữ quá trần trụi hoặc hình ảnh phản cảm, video sẽ bị dán nhãn **Limited Ads (Đô la vàng)** hoặc giới hạn độ tuổi 18+ (SRC-21), phá vỡ mục tiêu doanh thu (O1).
 
 ---
 
-## 2. Tiêu chí Đánh giá Lựa chọn Giải pháp (The 4 Evaluation Criteria — CR)
-Mọi quy chuẩn biên tập và vận hành phải đáp ứng 4 tiêu chí định danh `CR-1` đến `CR-4`:
-1. **CR-1 (Chuẩn mực Chuyển hóa & Tính Nguyên bản — Transformative Rigor):** Kịch bản tiếng Anh viết mới 100%, cấu trúc phân tích 4 lớp, tỷ lệ trùng lặp văn bản/transcript với nguồn thô < 5%, đủ điều kiện vượt qua vòng duyệt YPP người thật và máy quét tự động.
-2. **CR-2 (Miễn nhiễm Bản quyền Tuyệt đối — Zero Copyright Claims):** 100% tài nguyên xuất hiện trên timeline (bản đồ, hình ảnh AI, âm thanh, hiệu ứng) đều có giấy phép thương mại hợp lệ và tuân thủ attribution; số lượng Copyright Strike = 0.
-3. **CR-3 (Chuẩn hóa Nhãn AI Hợp lệ — Synthetic Media Compliance):** Tuân thủ 100% quy định khai báo altered/synthetic content của YouTube (SRC-6) mà không làm suy giảm hiệu suất phân phối thuật toán.
-4. **CR-4 (Bảo toàn Trạng thái Đô la Xanh — Green Dollar Preservation):** Toàn bộ video trong kênh đạt 100% trạng thái monetized xanh, không dính giới hạn 18+ và không bị hạn chế nhà quảng cáo.
+## 2. Tiêu chí Đánh giá Lựa chọn Giải pháp (The 4 Evaluation Criteria — CR-6 đến CR-9)
+Mọi quy chuẩn biên tập và vận hành phải đáp ứng 4 tiêu chí định danh `CR-6` đến `CR-9`:
+1. **CR-6 (Chuẩn mực Chuyển hóa & Tính Nguyên bản — Transformative Rigor):** Kịch bản tiếng Anh viết mới 100%, cấu trúc phân tích 4 lớp (TRF-1 đến TRF-4), tỷ lệ trùng lặp văn bản/transcript với nguồn thô < 5%, đủ điều kiện vượt qua vòng duyệt YPP người thật và máy quét tự động.
+2. **CR-7 (Miễn nhiễm Bản quyền Tuyệt đối — Zero Copyright Claims):** 100% tài nguyên xuất hiện trên timeline (AST-1 đến AST-3, loại trừ BLK-1 đến BLK-3) đều có giấy phép thương mại hợp lệ và tuân thủ attribution; số lượng Copyright Strike = 0.
+3. **CR-8 (Chuẩn hóa Nhãn AI Hợp lệ — Synthetic Media Compliance):** Tuân thủ 100% quy định khai báo altered/synthetic content của YouTube (SRC-6) theo ma trận AID-1 đến AID-5 mà không làm suy giảm hiệu suất phân phối thuật toán.
+4. **CR-9 (Bảo toàn Trạng thái Đô la Xanh — Green Dollar Preservation):** Toàn bộ video trong kênh đạt 100% trạng thái monetized xanh nhờ cẩm nang từ vựng LEX-1 đến LEX-5 và bộ lọc hình ảnh VCR-1/VCR-2, không dính giới hạn 18+ và không bị hạn chế nhà quảng cáo.
 
 ---
 
