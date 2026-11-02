@@ -2,7 +2,7 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.3 (Cold start & demographic validated) |
+| Version | 0.4 (Survivorship bias & post-mortem added) |
 | Status | In progress, for owner review; no final solution is chosen here |
 | Inputs | Clarify v1.1; primary internet data collected 2026-11-02 |
 | Next step | De-risk (Gate 3) / Decision records for G1, G2, G3, G4 |
@@ -11,6 +11,7 @@
 - Which story genres (G1) and language markets (G2) provide the strongest retention and RPM to reach the 8,000 watch-hour threshold?
 - How do real competitor channels structure their videos, what are their actual viewer numbers, and what makes them successful?
 - How do new faceless channels start from zero, what is the realistic timeline to monetization, and what is their cold-start formula?
+- What causes thousands of faceless AI channels to fail or get demonetized (survivorship bias analysis)?
 - What are the source platforms for stories (G5) and how does the YouTube growth model (G7) reward them?
 
 ---
@@ -100,7 +101,21 @@ Data from real creator retrospectives and communities (`r/NewTubers`, `r/Partner
 
 ---
 
-## 4. The faceless production chain — technical specifications
+## 4. Survivorship bias & post-mortem analysis — the 5 mortal traps (TR-1 to TR-5)
+
+Looking only at successful channels creates a dangerous illusion that any uploaded storytelling video succeeds. Research into demonetized and abandoned channels on creator forums (`r/PartneredYoutube`, `r/NewTubers`) reveals five recurring failure modes (Fact, SRC-15):
+
+| ID | Mortal trap | Mechanism of failure | How YouTube-Plan avoids it |
+| :--- | :--- | :--- | :--- |
+| **TR-1** | **Lazy aggregation (Reused content)** | Reading raw machine translations over unedited Douyin clips or stock videos triggers YouTube's C5 b filter; YPP application is rejected or channel is demonetized in audit waves. | Original re-scripting (C1); newly generated AI scene art; zero raw source footage reuse. |
+| **TR-2** | **Template overlap (Inauthentic content)** | Using identical default CapCut AI voices, generic prompt templates, or free video templates shared by thousands of creators. YouTube classifiers flag identical asset footprints as mass-produced spam (C5 c). | Custom prompt engineering with distinct narrative voice; customized voice pacing with manual punctuation; unique visual seed styling. |
+| **TR-3** | **Outlier emulation (Over-scope burnout)** | A solo creator trying to copy Tra Án or Stephanie Soo by attempting 45–60 minute videos with 100+ scene cuts. Exhaustion sets in within 3–4 weeks for zero initial views. | Strict scoping to 8–15 minutes (1,500–2,500 words) using a repeatable 5-stage workflow calibrated to the owner's weekly hours (C3). |
+| **TR-4** | **Translation theft (DMCA copyright strikes)** | Sourcing stories from existing Vietnamese fan translations on Facebook, TikTok, or Wattpad instead of translating raw Chinese originals. Domestic translators file copyright strikes, killing the channel (R-2). | Direct sourcing from Chinese platforms (Zhihu, Douyin, Bilibili) using machine translation tools (A4, G5), bypassing third-party Vietnamese translations. |
+| **TR-5** | **The flatline panic (Topic chaos)** | Panicking during the Month 1–3 flatline phase (<100 views) and changing niches every video (e.g. video 1 horror, video 2 romance, video 3 gaming). The algorithm never establishes an audience cohort. | Strict commitment to a single 15–20 video cluster in the chosen genre before evaluating browse performance. |
+
+---
+
+## 5. The faceless production chain — technical specifications
 
 Survey of working AI storytelling channels reveals an exact 5-stage production chain suitable for a solo creator:
 
@@ -131,7 +146,7 @@ Survey of working AI storytelling channels reveals an exact 5-stage production c
 
 ---
 
-## 5. Verification — growth mechanics & algorithm signals (G7)
+## 6. Verification — growth mechanics & algorithm signals (G7)
 
 How the YouTube recommendation engine treats this format (Fact, SRC-7):
 1. **First 30 Seconds Retention:** The primary filter. If retention drops below 65% at 0:30, YouTube stops algorithmic testing on browse features.
@@ -140,7 +155,7 @@ How the YouTube recommendation engine treats this format (Fact, SRC-7):
 
 ---
 
-## 6. Findings and the unknowns for De-risk
+## 7. Findings and the unknowns for De-risk
 
 | ID | Finding | Effect on the project | Proved by |
 | :--- | :--- | :--- | :--- |
@@ -150,6 +165,7 @@ How the YouTube recommendation engine treats this format (Fact, SRC-7):
 | DS-4 | YouTube monetization requires significant transformation from source stories to prevent "reused content" penalties. | Requires strict scripting checklist (C1, A1). | To be investigated in EPIC-001B3 |
 | DS-5 | Timeline from zero to monetization requires a 15–30 video cluster over 5–12 months; month 1–3 flatlines are standard. | Calibrates schedule and prevents premature panic. | SRC-14 creator retrospective data |
 | DS-6 | Cold start requires Search-First titles and strict clustering rather than generic Browse clickbait. | Guides initial title and thumbnail strategy. | SRC-14 creator retrospective data |
+| DS-7 | 5 distinct mortal traps (TR-1 to TR-5) account for the vast majority of dead faceless storytelling channels. | Establishes explicit defensive design rules for production. | SRC-15 creator post-mortem data |
 
 ---
 
@@ -159,3 +175,4 @@ How the YouTube recommendation engine treats this format (Fact, SRC-7):
 - **SRC-12:** YouTube RPM comparative benchmark data (Vietnam vs United States) (Checked 2026-11-02).
 - **SRC-13:** True crime and Asian storytelling audience demographics data (US/UK vs Pan-Asia split) (Checked 2026-11-02).
 - **SRC-14:** Creator community case studies (`r/NewTubers`, `r/PartneredYoutube`) on faceless channel timelines and cold-start mechanics (Checked 2026-11-02).
+- **SRC-15:** Creator post-mortems and demonetization wave case studies (`r/PartneredYoutube`, `r/NewTubers`: Reused content, inauthentic content, and template burnout traps) (Checked 2026-11-02).
