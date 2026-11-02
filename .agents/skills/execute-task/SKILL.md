@@ -1,6 +1,6 @@
 ---
 name: execute-task
-description: Do or resume an agreed task or epic child task in this repository, from acceptance criteria through verification, board update and pull request. Use when asked to do, continue or finish a task; not for review-only, proposal-only or status-only requests.
+description: Do or resume an agreed task or epic child task in this repository, from acceptance criteria through verification, board update and a commit to `main`. Use when asked to do, continue or finish a task; not for review-only, proposal-only or status-only requests.
 ---
 
 # SYSTEM PROMPT: TASK EXECUTION
@@ -23,7 +23,7 @@ flowchart TD
     Work --> Check["4. Check each acceptance criterion against evidence"]
     Check --> Ok{"All criteria met?"}
     Ok -- No --> Fix["Fix the cause, not the symptom"] --> Check
-    Ok -- Yes --> Close["5. Close<br/>completed/, board, Gantt, index, one pull request"]
+    Ok -- Yes --> Close["5. Close<br/>completed/, board, Gantt, index, commit to main"]
     Close --> Done(["Done"])
 ```
 
@@ -63,7 +63,7 @@ flowchart TD
 
 ## 7. Close & Hand Off
 - Move the task to `completed/` (epic child) or set its status in `Tasks/backlog/` (standalone), set `✅ Done (YYYY-MM-DD)`, and write the implementation notes.
-- **Epic child:** in the same pull request update the epic README row and `TRACKING.md` (the bar becomes `done` with real dates, dependent bars move, the matrix and log gain the pull request), per section 7.1 of `.agents/skills/create-epic/SKILL.md`. Starting a child marks its bar `active` the same way.
+- **Epic child:** in the same commit update the epic README row and `TRACKING.md` (the bar becomes `done` with real dates, dependent bars move, the matrix and log gain the commit), per section 7.1 of `.agents/skills/create-epic/SKILL.md`. Starting a child marks its bar `active` the same way.
 - Update `Tasks/README.md` and, when a document, question or decision changed, `Docs/README.md`.
-- One branch and one pull request per task (or per small batch inside one epic). Never push to `main`. The owner reviews and merges.
+- No pull requests (owner's decision, 2026-11-02). Commit and push straight to `main`, one commit per task or small batch.
 - Report in the format of `.agents/skills/Project-Manager/framework.md` §4, conclusion first.

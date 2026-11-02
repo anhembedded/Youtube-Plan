@@ -112,6 +112,8 @@ Tên kênh và link kênh được xác nhận bằng dịch vụ oEmbed của Y
 | [Dark Historian](https://www.youtube.com/@TheDarkHistorian1) | [How 21 Runners Died in One Race](https://www.youtube.com/watch?v=GexeS4WMcps) | |
 | [True Crime China](https://www.youtube.com/@TrueCrimeChina) | [100 Kilometers, 21 dead. The Gansu Ultra-Marathon Disaster.](https://www.youtube.com/watch?v=Cg2nMMpTOD8) | |
 
+**Tóm tắt video Fascinating Horror (owner dán từ công cụ tóm tắt, 2026-11-02; chưa được xem trực tiếp):** bối cảnh 172 vận động viên, thời tiết đổi đột ngột, thiếu đồ giữ ấm và mất sóng, cứu hộ do Blue Sky Rescue và người chăn cừu, 21 người chết, 5 người tổ chức bị kết án. Video theo trình tự diễn biến; góc "chuỗi cảnh báo bị bỏ qua" bên dưới vẫn khác. Bản tóm tắt nói "mưa đá", trái với F-29, và nêu tên nạn nhân, không dùng trong kịch bản của ta.
+
 **Hệ quả cho R-1:** vụ này đã có ít nhất bốn video tiếng Anh nên kênh cần góc nhìn riêng. Đề xuất (chưa quyết định): kể theo **chuỗi quyết định và cảnh báo bị bỏ qua** (F-21 đến F-23, F-37, F-40, F-48), tức là bài học để người chạy tự bảo vệ mình, thay vì chỉ kể lại diễn biến. Owner nên xem ít nhất video của Fascinating Horror để kiểm tra mức trùng lặp trước khi viết kịch bản.
 
 ## 5. Kết quả & Đánh giá Spike S-1 v3 (Spike Verdict)
@@ -119,5 +121,5 @@ Tên kênh và link kênh được xác nhận bằng dịch vụ oEmbed của Y
 - **Đã làm được:** bảng 37 dòng dữ kiện có nguồn (F-15 đến F-51), mỗi dòng có nhãn và mã nguồn; số liệu chính khớp giữa hai lần đọc độc lập của báo cáo và hai nguồn độc lập khác; các mâu thuẫn được liệt kê (F-29, F-39).
 - **Chưa làm được:** mở trang gốc của chính quyền tỉnh (SRC-45); đối chiếu bản án của tòa (F-51); xem nội dung bốn video của các kênh khác.
 - **Số đo thật:** không có (đây là spike về nguồn, không có thời gian hay chi phí để đo). Thời gian lập bảng không được ghi vì không có đồng hồ bấm.
-- **Verdict:** **SOURCED DRAFT** — bảng đủ để viết kịch bản nháp. S-1 chỉ chuyển sang Confirmed khi owner mở bản gốc (SRC-45) và xác nhận các dòng nêu ở §1 khớp.
+- **Verdict:** **SOURCED DRAFT** — bảng đủ để viết kịch bản nháp. Owner đã miễn việc mở bản gốc (SRC-45) ngày 2026-11-02, nên S-1 không thể là Confirmed theo tiêu chí đối chiếu bản gốc; dùng được cho kịch bản nháp.
 - **Tác động tới dự án:** A4 vẫn False cho cách làm cũ (LLM tự trích dữ kiện); cách làm mới là lấy dữ kiện từ văn bản chính thức rồi đối chiếu độc lập. Kịch bản S-2 và preset bản đồ S-3 phải viết lại cho vụ này.

@@ -15,7 +15,7 @@ Bảng dữ kiện đầu tiên cho pilot (vụ Ngao Thái 5/2021) do AI soạn 
 ## 2. Acceptance criteria (Tiêu chí nghiệm thu task)
 - [x] **Tiêu chí 1 (Bảng có nguồn):** mỗi dòng dữ kiện có nhãn Fact hoặc Assumption và ít nhất một mã nguồn (SRC); không có dòng nào không truy được về nguồn. Kết quả: 37 dòng, F-15 đến F-51 ([S-1 v3 §2](../../../../Docs/Project-Management/Initiation-phase/De-risk/S1_baiyin-fact-freeze.md)).
 - [x] **Tiêu chí 2 (Đối chiếu độc lập):** số liệu chính khớp giữa báo cáo (hai lần đọc) và ít nhất một nguồn độc lập; mâu thuẫn được liệt kê. Kết quả: F-29 (mưa đá) và F-39 (giờ cứu hỏa xuất phát) được ghi là mâu thuẫn.
-- [ ] **Tiêu chí 3 (Đối chiếu bản gốc):** owner mở trang báo cáo trên website chính quyền tỉnh (SRC-45) bằng trình duyệt và xác nhận các dòng nêu ở S-1 v3 §1 khớp. Chưa làm: máy chủ chặn công cụ tự động (HTTP 412).
+- [ ] **Tiêu chí 3 (Đối chiếu bản gốc) — owner miễn kiểm tra (chat 2026-11-02, "ko cần check SRC-45"); chưa có ai đối chiếu, các dòng giữ nhãn Sourced Draft:** owner mở trang báo cáo trên website chính quyền tỉnh (SRC-45) bằng trình duyệt và xác nhận các dòng nêu ở S-1 v3 §1 khớp. Chưa làm: máy chủ chặn công cụ tự động (HTTP 412).
 - [ ] **Tiêu chí 4 (Kiểm tra trùng lặp):** owner xem video của Fascinating Horror và ít nhất một kênh khác (S-1 v3 §4), ghi lại góc nhìn riêng sẽ dùng.
 - [x] **Tiêu chí 5 (Tài liệu hóa):** ban hành `S1_baiyin-fact-freeze.md`, cập nhật `De-risk.md`, index, và bảo đảm `python3 .github/scripts/check_docs.py` đạt 0 lỗi.
 
