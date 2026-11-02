@@ -17,9 +17,11 @@ Chỉ dùng ba góc máy dựng sẵn để tránh bẫy sa đà chi tiết (TR-
 
 | Mã | Góc máy | Địa điểm và độ cao tham chiếu | Dùng ở | Tham số camera |
 | :--- | :--- | :--- | :--- | :--- |
-| CAM-1 | Bay xuống từ trên cao | Khu thắng cảnh Hoàng Hà Thạch Lâm, huyện Cảnh Thái (F-15) | Act 0, đầu Act 1 | `TODO` toạ độ và độ cao camera: owner đặt khi mở Earth Studio |
-| CAM-2 | Bám tuyến chạy | Từ điểm xuất phát (1.595 m) lên CP3 (2.230 m) rồi về đích (1.358 m) (F-18, F-19) | Act 1 | `TODO` toạ độ các điểm; đặt các mốc CP1, CP2, CP3, CP6 theo F-18, F-19 |
-| CAM-3 | Zoom đoạn CP2 đến CP4 | Đoạn 14 km, cao nhất 2.230 m, CP3 không có điểm tiếp tế (F-20) | Act 2, Act 3 | `TODO` toạ độ CP3; vị trí chính xác chỉ lấy từ nguồn, không đoán |
+| CAM-1 | Bay xuống từ trên cao | Khu thắng cảnh Hoàng Hà Thạch Lâm, huyện Cảnh Thái (F-15) | Act 0, đầu Act 1 | Điểm khởi đầu tìm kiếm: thị trấn huyện Cảnh Thái khoảng 37,184°B 104,064°Đ (SRC-51); khu thắng cảnh nằm về phía đông nam. Toạ độ chính xác `TODO`: owner tìm "Yellow River Stone Forest" trong Earth Studio và tự đặt camera |
+| CAM-2 | Bám tuyến chạy | Từ điểm xuất phát (1.595 m) lên CP3 (2.230 m) rồi về đích (1.358 m) (F-18, F-19) | Act 1 | Toạ độ các điểm kiểm soát chưa có nguồn công khai trong tài liệu của ta (S-1 v3 chỉ có số km và độ cao). Không đoán vị trí: nếu owner không tìm được tuyến chính thức, bay dọc hẻm sông Hoàng Hà từ cổng khu thắng cảnh, không ghim số hiệu CP |
+| CAM-3 | Zoom đoạn CP2 đến CP4 | Đoạn 14 km, cao nhất 2.230 m, CP3 không có điểm tiếp tế (F-20) | Act 2, Act 3 | `TODO` vị trí CP3 lấy từ bản đồ tuyến của giải hoặc báo cáo; chưa có thì bay cảnh rộng vùng cao, không chỉ vào một điểm cụ thể |
+
+**Điều kiện dùng Earth Studio (Fact, SRC-28, kiểm tra 2026-11-02):** cần tài khoản Google, chỉ chạy trên trình duyệt Chrome, và phải **gửi biểu mẫu xin quyền truy cập, nhận email chấp nhận hoặc từ chối**. Thời gian duyệt chưa biết, đây là điểm có thể chặn khâu bản đồ; không có tài khoản được duyệt thì dùng phương án dự phòng: chụp màn hình Google Earth Pro có ghi nguồn, kiểm tra lại điều khoản trước. Tạo tài khoản là việc của owner.
 
 **Nguồn dữ liệu bản đồ:** giữ nguyên logo Google và dòng ghi nguồn mặc định của Earth Studio ở góc màn hình, như quy định ở AST-1 ([Chính sách YouTube](../Discover/YouTube-Policies-Compliance.md)). Điều kiện sử dụng hiện hành của Google Earth Studio là Fact cần kiểm tra lại trước khi xuất bản, `TODO → De-risk phase`.
 
