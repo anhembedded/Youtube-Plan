@@ -86,6 +86,7 @@ Do the rows it cannot judge by reading. Report each finding as a table row (loca
 | Links | A link to a file or heading that does not exist |
 | Triple constraint | A plan or scope change that does not state its effect on scope, schedule and resources (§6) |
 | End condition | A gate or step with neither a time-box nor a stop rule (§6) |
+| System boundary & bias | A decision matrix or strategic evaluation that omits upstream supply (`S0/S1`), human psychology (`S7`), or falsification (confirmation-bias check) |
 
 ## 6. What a project is, and the triple constraint
 

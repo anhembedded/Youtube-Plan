@@ -17,8 +17,8 @@
 | [Stakeholders](Project-Management/Stakeholders.md) | 1 Clarify | Draft |
 | [Vocabulary](VOCABULARY/README.md) | All | Draft |
 | [Discover](Project-Management/Initiation-phase/Discover/Discover.md) | 2 Discover | 0.8 Draft |
-| [System Thinking](Project-Management/Initiation-phase/Discover/System-Thinking.md) | 2 Discover | 1.0 Hoàn thành |
-| [Case Studies](Case-Studies/CS-001_avoiding-tool-first-thinking-trap.md) | Portfolio / Phỏng vấn | CS-001 Hoàn thành |
+| [System Thinking](Project-Management/Initiation-phase/Discover/System-Thinking.md) | 2 Discover | 1.1 Hoàn thành |
+| [Case Studies](Case-Studies/CS-001_avoiding-tool-first-thinking-trap.md) | Portfolio / Phỏng vấn | CS-001 & CS-002 Hoàn thành |
 | De-risk | 3 De-risk | Chưa bắt đầu |
 | Plan | 4 Plan | Chưa bắt đầu |
 | [Project-Process](Project-Process/Thinking%20New%20project.md) | The method | Tài liệu tham chiếu |
@@ -103,4 +103,5 @@ Nhật ký các tình huống phân tích đánh đổi chiến lược, quản 
 | ID | Tiêu đề Case Study | Chủ đề / Trọng tâm | Trạng thái | Ngày |
 | :--- | :--- | :--- | :--- | :--- |
 | [CS-001](Case-Studies/CS-001_avoiding-tool-first-thinking-trap.md) | Vượt qua bẫy "Solutioning & Tool-First Thinking" bằng Tư duy Hệ thống | Quản trị dự án: Kéo phanh premature solutioning, áp dụng Systems Thinking trước khi benchmark công cụ AI | Hoàn thành | 2026-11-02 |
+| [CS-002](Case-Studies/CS-002_overcoming-confirmation-bias-and-narrow-system-boundaries.md) | Khắc phục bẫy "Confirmation Bias & Narrow System Boundary" trong Decision Matrix | Quản trị quyết định: Kiểm toán biên giới hệ thống (Upstream S0 & Psychology S7) và dùng Falsification lật ngược kết quả ma trận bị nhiễu thiên kiến | Hoàn thành | 2026-11-02 |
 
