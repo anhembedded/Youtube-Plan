@@ -247,3 +247,245 @@ Chưa có file audio nào. Mọi giá trị dưới đây là **giá trị thi�
 - **Chưa có vật chứng:** chưa có file audio, chưa có LUFS, chưa có thời gian làm thật, chưa ai khác ngoài trợ lý rà soát từ vựng. Kịch bản thừa hưởng độ tin cậy của S-1 v3, là Sourced Draft và owner đã miễn việc đối chiếu bản gốc (SRC-45).
 - **Rủi ro biết trước:** nhiều đoạn dựa vào bản đọc qua công cụ tóm tắt; F-39 và F-29 có nguồn mâu thuẫn; phần mở rộng (Act 1 về các đơn vị chủ trì, Interlude lúc 13:00, đoạn cuối Act 4) dùng thêm dòng F có sẵn và diễn giải của biên kịch, không thêm dữ kiện mới; nếu thấy lặp ý, owner cắt bớt thay vì thêm chi tiết chưa có nguồn.
 - **Verdict:** **BLUEPRINT READY.** Chỉ chuyển sang Confirmed khi owner tạo file audio thật, đo LUFS, nghe thử và ghi thời gian làm thật (EPIC-001C4).
+
+---
+
+## 6. Đoạn để tạo giọng đọc
+Văn bản §2 đã cắt thành đoạn để dán vào công cụ giọng đọc từng phần, mỗi đoạn kèm số ký tự (đếm cả khoảng trắng, đo bằng chương trình trên văn bản). Bỏ các chỉ dẫn hình và âm thanh trong ngoặc. Dấu `...` giữ nguyên làm điểm ngắt. Nếu một câu đọc sai, chỉ tạo lại đoạn chứa câu đó.
+**Thử trước:** Đoạn 01 (ngắn nhất ở Act 0) để xem công cụ trừ bao nhiêu credit cho số ký tự đã biết; từ đó suy ra một credit bằng bao nhiêu ký tự (chưa kiểm tra, SRC-27) và biết 30.000 credit đủ cho mấy lần tạo.
+
+### ACT 0 — Cold open
+**Đoạn 01** — 535 ký tự
+
+```text
+On the morning of May twenty-second, twenty twenty-one, one hundred and seventy-two runners crossed a start line in the mountains of Gansu, in northwest China.
+
+The race was one hundred kilometres long. It began at nine in the morning.
+
+But the story of this race does not begin at nine.
+
+It begins the evening before, at sixteen forty-nine, when a local weather station sent a special bulletin to the organisers. Five hours later, a city weather station issued a wind warning. Twenty-six minutes after that, the county issued another.
+```
+**Đoạn 02** — 421 ký tự
+
+```text
+Three alerts. All of them reached the people running this race.
+
+And yet, by noon the next day, twenty-one of those runners would not come home.
+
+This is the story of those warnings... and of one checkpoint, high on the route, that had no supply point and almost no one to help.
+
+Stay with it to the end. Because the question at the heart of this story is not "what happened". It is "who could have stopped it, and when".
+```
+
+### ACT 1 — The race, and the people behind it
+**Đoạn 03** — 495 ký tự
+
+```text
+The race was held in the Yellow River Stone Forest scenic area, in Jingtai County, in the city of Baiyin.
+
+It is worth understanding who stood behind it, because that is where the story ends up.
+
+On paper, the race had several layers. The city's party committee and government were the host. The city sports bureau and the county government took charge of it. The scenic area's management office carried it out on the ground. And the day-to-day operator was a private sports and culture company.
+```
+**Đoạn 04** — 520 ký tự
+
+```text
+Hold on to that list. When the investigators later asked who was responsible, it would be a long answer.
+
+Across three events, nearly two thousand people took part. In the one-hundred-kilometre race, one hundred and eighty-seven people signed up, and one hundred and seventy-two started.
+
+The official course measured just over ninety-six kilometres. It began at fifteen hundred and ninety-five metres above sea level, passed through nine checkpoints, and finished in a square at thirteen hundred and fifty-eight metres.
+```
+**Đoạn 05** — 586 ký tự
+
+```text
+Most of the route was not remarkable. But one stretch was.
+
+Between the second and the fourth checkpoint, the course ran fourteen kilometres, and its highest point reached twenty-two hundred and thirty metres. The second checkpoint sat at about thirteen hundred metres. The third, in the middle of that stretch, stood at twenty-two hundred.
+
+So the runners had to climb nearly a kilometre in altitude between two checkpoints. And checkpoint three, at the top, was the only one on the whole route with no supply point.
+
+Remember that number: fourteen kilometres. We will come back to it.
+```
+
+### ACT 2 — The warnings, and the afternoon
+**Đoạn 06** — 640 ký tự
+
+```text
+Let us return to the warnings.
+
+The first was a special bulletin from a county weather station. The second and third were wind warnings, and both were the lowest level in the system, a blue alert. That matters. Nobody was told that a disaster was coming.
+
+But an official investigation, published afterwards, found a clear problem. The organisers had received the weather warnings and had no effective response.
+
+And the rules of the race made it worse. Windproof and warm clothing were not on the mandatory gear list, even though this was a high-altitude race. Most runners wore short sleeves and shorts. Most carried nothing to keep warm.
+```
+**Đoạn 07** — 580 ký tự
+
+```text
+Think about what that means. The people who knew the forecast were not on the mountain. The people on the mountain had been given no reason to carry anything for it.
+
+At nine, the race began. At about ten-thirty, it began to rain.
+
+The temperature fell by four to eight degrees. The strongest rain came between eleven and twelve. On the higher stretch, the wind averaged force six to seven, with gusts of force eight to nine. And the report notes that the felt temperature, with wind and rain on wet skin, dropped to between minus five and minus three degrees Celsius around noon.
+```
+**Đoạn 08** — 583 ký tự
+
+```text
+Here, the report is careful. It does not call this extreme weather. It says the weather did not meet the standard for an extreme weather event... but that it had a major impact on a race like this one.
+
+That is the point of this story. Not a rare storm, but ordinary mountain weather meeting a race that was not ready for it.
+
+Between ten and just after eleven, all one hundred and seventy-two runners passed the first checkpoint. Then, between ten forty-two and eleven forty-six, one hundred and thirty-one of them passed the second, and turned onto that fourteen-kilometre stretch.
+```
+**Đoạn 09** — 560 ký tự
+
+```text
+One hundred and thirty-one people. Fourteen kilometres. Rain, wind, and thin clothing. And no supply point at the top.
+
+At eleven fifty, a runner's GPS sent a call for help. Nobody answered.
+
+At twelve seventeen, the organisers began to receive calls for help. At twelve thirty, a photograph appeared of ten people huddled together to keep warm. At twelve fifty-six, the county emergency line received a call from a runner.
+
+So by one in the afternoon, the organisers knew. The police knew. A photograph of runners huddling together for warmth was already out.
+```
+**Đoạn 10** — 497 ký tự
+
+```text
+Around ten past one, a volunteer rescuer lost body heat on the mountain, and was himself rescued by someone else. Think about that for a moment. Even the people sent to help were now in danger.
+
+At about two o'clock, many runners began to quit. The race was disrupted. But no announcement was ever made to stop it.
+
+From two twenty-seven until sixteen eighteen, only four runners passed checkpoint three.
+
+Four runners, in nearly two hours, where earlier the stream of runners had been continuous.
+```
+
+### INTERLUDE — Stop the clock at one o'clock
+**Đoạn 11** — 700 ký tự
+
+```text
+Let us stop the clock at one in the afternoon, and list what was known.
+
+A runner's GPS had sent a call for help more than an hour earlier. The organisers had been receiving calls for forty minutes. The county emergency line had taken a call. A photograph of ten people huddled together was online. Rain had been falling for two and a half hours.
+
+Near the third checkpoint, the air temperature was about four degrees Celsius. And remember, the report separates two numbers: the air temperature, and the felt temperature, which takes wind and rain on wet skin into account. Around noon, between the second and third checkpoints, that felt temperature had fallen to between minus five and minus three.
+```
+**Đoạn 12** — 681 ký tự
+
+```text
+On the lower part of the course, the wind averaged force four to six, gusting to seven or eight. Higher up, it was stronger, as we heard. The strongest rain fell between eleven and noon, and one station recorded seven point two millimetres. Along the high stretch, between three and five millimetres had fallen in total.
+
+None of those numbers sounds like a disaster. A cold, wet, windy day.
+
+And that is exactly what makes this story hard to forget. Every single piece of information on that list was already available at one o'clock. The race was not stopped at one o'clock. It was not stopped at two. The report says: not in time.
+
+What would you have needed to see, to stop it?
+```
+
+### ACT 3 — The search
+**Đoạn 13** — 526 ký tự
+
+```text
+At about three-ten in the afternoon, a local resident reported that two runners had collapsed. At fifteen thirty-four, firefighters set out.
+
+Around the same time, the people in charge were looking for something that could fly.
+
+At sixteen twenty-three, the county party secretary asked for a helicopter. But the helicopter that would normally be available had been sent to an earthquake zone in a neighbouring province. At sixteen fifty, the province arranged a military helicopter... but the weather did not allow it to fly.
+```
+**Đoạn 14** — 562 ký tự
+
+```text
+So the first help came on foot.
+
+Around five o'clock, the county party secretary himself led nine villagers up toward the third checkpoint, carrying warm clothing. With firefighters, they found three runners about a kilometre from the checkpoint.
+
+By seven in the evening, one hundred and thirty-nine people were safe, and thirty-three were out of contact. At nine twenty-six, firefighters rescued four people near the third checkpoint: three had not survived, and one was injured. At ten twenty, the provincial leaders arrived and set up a command post on site.
+```
+**Đoạn 15** — 524 ký tự
+
+```text
+The search lasted through the night. At one-thirty in the morning, four more runners were found between the second and third checkpoints. They had not survived. Around two-thirty, an injured runner was found, leaving one person still missing.
+
+Army helicopters began to fly at about six, and flew twelve sorties. At nine ten, the last missing runner was found. At noon, the rescue was declared over.
+
+More than sixteen hundred people had taken part, with more than two hundred vehicles and nine thousand pieces of equipment.
+```
+**Đoạn 16** — 262 ký tự
+
+```text
+In the end, of the one hundred and seventy-two who started, one hundred and fifty-one were safe or brought back. Twenty-one did not survive, and eight were injured. The report says several of them succumbed to hypothermia, in thin clothes, against wind and rain.
+```
+
+### ACT 4 — What the report found
+**Đoạn 17** — 660 ký tự
+
+```text
+Then came the question of why.
+
+The investigation named direct failures. Warm gear was not required. Checkpoint three had only two staff, no medical personnel, no rescue equipment, no supply point. Communication was poor. Emergency planning was thin. Warnings were received, and not acted on. Calls for help, and mass withdrawals, did not lead to a decision to stop the race in time.
+
+It named deeper causes too. A plan that was rushed and copied from elsewhere. Weak supervision after an earlier approval step had been dropped. Volunteer rescue groups called up by verbal agreement. And stretches of the route with weak or no phone signal, and no radio relay.
+```
+**Đoạn 18** — 586 ký tự
+
+```text
+Read those two lists again, and notice something. None of them is about the weather.
+
+The weather decided the day. But the failures were decided long before: in the rules, in the plan, in the staffing, and in the moments when a message arrived and nobody stopped the race.
+
+The company that ran the race was held directly responsible. Five of its staff were detained, and twenty-seven public officials were disciplined.
+
+Now go back to the list we heard at the start: the city, the county, the sports bureau, the scenic area, the operating company. Five names on one organisation chart.
+```
+**Đoạn 19** — 390 ký tự
+
+```text
+That is the quiet lesson of the report. When many parties share a race, it is easy for each to assume that someone else is watching the sky, someone else is counting the runners at the top, someone else has the authority to say stop. On the afternoon of the twenty-second of May, the investigators found, nobody did it in time.
+
+The report's findings point at the plan, not at the mountain.
+```
+
+### Closing
+**Đoạn 20** — 765 ký tự
+
+```text
+So, three warnings. One checkpoint. And a race that did not stop.
+
+If you remember only numbers, remember these. Fourteen kilometres without a supply point. One hundred and thirty-one runners on that stretch. And nearly four hours between the first call for help, at eleven fifty, and the moment firefighters set out, at three thirty-four.
+
+That gap is the story.
+
+If you ever run, climb, or hike somewhere high, ask four questions before the start. Is warm and waterproof gear required, or only suggested? What is the highest point on the course, and what is there? Who is at that point, and how do they call for help? And who has the power to stop the event... and what makes them do it?
+
+None of these questions are about being brave. They are about being ready.
+```
+
+### Tổng hợp
+
+| Đoạn | Phần | Số ký tự |
+| :--- | :--- | ---: |
+| 01 | ACT 0 | 535 |
+| 02 | ACT 0 | 421 |
+| 03 | ACT 1 | 495 |
+| 04 | ACT 1 | 520 |
+| 05 | ACT 1 | 586 |
+| 06 | ACT 2 | 640 |
+| 07 | ACT 2 | 580 |
+| 08 | ACT 2 | 583 |
+| 09 | ACT 2 | 560 |
+| 10 | ACT 2 | 497 |
+| 11 | INTERLUDE | 700 |
+| 12 | INTERLUDE | 681 |
+| 13 | ACT 3 | 526 |
+| 14 | ACT 3 | 562 |
+| 15 | ACT 3 | 524 |
+| 16 | ACT 3 | 262 |
+| 17 | ACT 4 | 660 |
+| 18 | ACT 4 | 586 |
+| 19 | ACT 4 | 390 |
+| 20 | Closing | 765 |
+| **Tổng** | | **11073** |
+
+Tổng 11.073 tính mỗi chỗ xuống đoạn trong một đoạn là 2 ký tự. Nếu coi mỗi chỗ xuống đoạn là 1 khoảng trắng thì đúng 11.045, khớp số ở [D-006](../../../Decisions/D-006_use-elevenlabs-starter-for-pilot.md) (đã kiểm tra bằng chương trình).
