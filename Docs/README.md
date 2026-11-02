@@ -19,7 +19,7 @@
 | [Discover](Project-Management/Initiation-phase/Discover/Discover.md) | 2 Discover | 0.8 Draft |
 | [AMN-1 Extreme Survival](Project-Management/Initiation-phase/Discover/AMN-1_Extreme-Survival-Disasters.md) | 2 Discover (Sourcing Spike) | 1.0 Hoàn thành |
 | [AMN-2 Dark Investigative](Project-Management/Initiation-phase/Discover/AMN-2_Dark-Asian-Investigative.md) | 2 Discover (Sourcing Spike) | 1.0 Hoàn thành |
-| [System Thinking](Project-Management/Initiation-phase/Discover/System-Thinking.md) | 2 Discover | 1.1 Hoàn thành |
+| [System Thinking](Project-Management/Initiation-phase/Discover/System-Thinking.md) | 2 Discover | 2.0 Hoàn thành |
 | [Case Studies](Case-Studies/CS-001_avoiding-tool-first-thinking-trap.md) | Portfolio / Phỏng vấn | CS-001 & CS-002 Hoàn thành |
 | De-risk | 3 De-risk | Chưa bắt đầu |
 | Plan | 4 Plan | Chưa bắt đầu |

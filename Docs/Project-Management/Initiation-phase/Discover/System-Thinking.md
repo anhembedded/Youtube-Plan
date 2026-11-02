@@ -1,246 +1,328 @@
-# System Thinking — Toàn cảnh kiến trúc hệ thống 2 chiến lược
+# Phân tích Tư duy Hệ thống — Ngách AMN-1: Extreme Survival & Uncharted Disasters
 
 | Trường | Giá trị |
 | :--- | :--- |
-| Version | 1.1 (Mở rộng biên giới hệ thống S0 & S7, bổ sung vòng lặp cạn nguồn/nhờn tâm lý & chống Confirmation Bias) |
+| Version | 2.0 (Mô hình hóa toàn diện hệ thống cụ thể sau quyết định D-002 chốt ngách AMN-1) |
 | Phase | Gate 2 — Discover |
 | Thuộc Task | [EPIC-001B2](../../../../Tasks/epics/EPIC-001_project-start/completed/EPIC-001B2_system-thinking.md) |
-| Phương pháp luận | Systems Thinking (Tư duy hệ thống 4 trụ cột) |
-| Mục tiêu | Mô hình hóa toàn cảnh, phát hiện điểm mù, điểm nghẽn và xác lập tiêu chuẩn kỹ thuật cho công cụ |
+| Quyết định nền tảng | [D-002](../../../Decisions/D-002_select-amn1-extreme-survival-niche.md) (AMN-1: Sinh tồn khắc nghiệt & Thảm họa thám hiểm, Tiếng Anh Global Tier 1) |
+| Phương pháp luận | Systems Thinking Framework (15 bước phân tích hệ thống phức tạp) |
+| Mục tiêu | Làm rõ cấu trúc nhân quả, động lực hành vi, điểm đòn bẩy và thiết lập thông số kỹ thuật cho bộ công cụ AI (EPIC-001B3) |
 
 ---
 
-## 1. Giới thiệu: Tại sao cần Tư duy hệ thống (Systems Thinking)?
+## 1. Định nghĩa bài toán và Quyết định cần hỗ trợ
 
-Khi lựa chọn chiến lược phát triển kênh YouTube bắt đầu từ số 0, sai lầm phổ biến nhất là **Tối ưu hóa cục bộ (Local Optimization)** và **Tư duy hướng công cụ (Tool-First Thinking)** — tập trung so sánh Midjourney hay Flux, ElevenLabs hay CapCut mà không hiểu cỗ máy tổng thể vận hành ra sao.
+Sau khi chủ dự án ban hành quyết định [D-002](../../../Decisions/D-002_select-amn1-extreme-survival-niche.md), dự án chính thức thoát khỏi giai đoạn ý tưởng trừu tượng để bước vào một cấu trúc vận hành chuyên biệt: **Kênh tài liệu điều tra thảm họa thám hiểm và sinh tồn khắc nghiệt (Extreme Survival & Uncharted Disasters)**, xuất bản bằng **Tiếng Anh hướng tới thị trường Global Tier 1 (US, UK, CA, AU)**, định dạng **Long-form Documentary 15–20 phút kết hợp Shorts dẫn phễu**.
 
-Áp dụng mô hình **Systems Thinking** dựa trên 4 trụ cột cốt lõi:
-1. **Interconnectedness (Tính tương hỗ):** Các hệ thống con (Subsystems) liên kết và tác động qua lại lẫn nhau như thế nào?
-2. **Feedback Loops (Các vòng phản hồi):** Đâu là vòng lặp củng cố tích lũy tài sản (Reinforcing Loop) và đâu là vòng lặp hủy diệt (Death Loop)?
-3. **Causality & Delays (Quan hệ nhân quả và Độ trễ):** Các độ trễ phi tuyến (dòng tiền, thuật toán, bản quyền) bẻ gãy các suy luận logic thông thường ra sao?
-4. **Stocks and Flows (Tích trữ và Dòng chảy):** Dự án đang tích lũy tài sản vô hình (Asset Stocks) hay chỉ đang khai thác dòng tiền chộp giật (Disposable Flows)?
+```
+[Mỏ dữ liệu thô Trung Quốc (8264/Zhihu)]
+                  │
+                  ▼
+[Trích xuất dữ kiện & Chống Hallucination (S1/S2)]
+                  │
+                  ▼
+[Sản xuất Đồ họa 3D, Bản đồ & Visual AI (S3)] ──(Giới hạn thời gian Solo C3)
+                  │
+                  ▼
+[Phân phối YouTube & Kích hoạt Bản năng Khán giả (S7/S4)]
+                  │
+                  ▼
+[Tích lũy 8.000 Giờ xem & Bật Kiếm tiền YPP AdSense (S5)]
+```
 
-Tài liệu này đặt 2 chiến lược ứng viên lên bàn cân hệ thống:
-- **Strategy 1: Original Remake Asset** (Kịch bản gốc, hình ảnh AI tự tạo, xây dựng tài sản số tích lũy dài hạn).
-- **Strategy 2: Disposable Churn & Burn** (Re-up video ngắn Douyin/Kuaishou, lồng tiếng AI cấp tốc, đón sóng browse rồi vứt bỏ kênh).
+### Các quyết định hạ nguồn cần mô hình hệ thống này soi chiếu:
+1. **Lựa chọn Tech Stack AI (`EPIC-001B3` / G4):** Lựa chọn công cụ dịch thuật, viết kịch bản, giọng đọc AI và đồ họa dựa trên yêu cầu đặc thù của ngách `AMN-1` (độ chính xác số liệu, bản đồ địa hình 3D, chi phí).
+2. **Thiết lập Quy chuẩn Biên tập & Pháp lý (`EPIC-001B4`):** Quy định ranh giới giữa tổng hợp dữ kiện lịch sử với bản quyền hình ảnh báo chí, cơ chế gắn nhãn nội dung AI (*Altered/Synthetic Content* theo SRC-6).
+3. **Thiết kế Vòng lặp Sản xuất Thử nghiệm (Gate 3 De-risk):** Bảo đảm quy trình sản xuất một video tài liệu 15–20 phút nằm gọn trong quỹ thời gian của solo creator ([Clarify C3](../Clarify/Clarify.md#51-constraints) $\le 14$ giờ/tuần).
 
 ---
 
-## 2. Trụ cột 1: Interconnectedness (Tính tương hỗ & Biên giới hệ thống toàn diện)
+## 2. Mục đích, Stakeholders và Ranh giới hệ thống (Boundary)
 
-Một lỗ hổng phổ biến khi lập mô hình hệ thống là **Biên giới hệ thống quá hẹp (Narrow System Boundary)** — chỉ nhìn vào dây chuyền sản xuất nội bộ (`S1` đến `S6`) mà quên mất **Mỏ nguyên liệu đầu vào thượng nguồn (`S0`)** và **Tâm lý học tiến hóa của khán giả hạ nguồn (`S7`)**. Một hệ thống kênh YouTube hoàn chỉnh bắt buộc phải bao quát sự tương tác giữa **8 Hệ thống con (Subsystems)**:
+### 2.1 Mục đích hệ thống
+- **Mục đích dự kiến (Stated Goal):** Xây dựng một kênh YouTube tài liệu sinh tồn đạt điều kiện bật kiếm tiền YPP (8.000 giờ xem hợp lệ + 1.000 subscriber theo mốc 2027 của SRC-4) và tạo dòng tiền thụ động ổn định với RPM cao (\$5.00–\$9.50) thông qua quy trình bán tự động có thể lặp lại.
+- **Mục tiêu ưu tiên thực tế (System Operational Priority):** Tối ưu hóa **Average View Duration (AVD $\ge 8$–10 phút)** và **Thời lượng phiên xem (Session Watch Time)** của khán giả Âu Mỹ thông qua tính chính xác của dữ kiện thám hiểm và độ kịch tính của cấu trúc kịch bản 3 hồi.
+
+### 2.2 Các bên tham gia (Stakeholders & Actors)
+| Stakeholder | Vai trò trong hệ thống | Động cơ & Tiêu chí thành công | Xung đột hệ thống tiềm ẩn |
+| :--- | :--- | :--- | :--- |
+| **Solo Owner** (`anhembedded`) | Vận hành toàn diện, phê duyệt duy nhất (C7) | Tối ưu hóa thời gian ($\le 14$h/tuần), bảo vệ danh tính AdSense | Dễ bị quá tải khi dựng đồ họa 3D phức tạp |
+| **Khán giả Global Tier 1** | Người tiêu thụ nội dung, cấp Watch Hours | Thỏa mãn tò mò sinh tồn, học bài học kinh nghiệm | Rất khắt khe; rời video ngay nếu phát hiện số liệu sai |
+| **Thuật toán YouTube** | Cỗ máy phân phối hiển thị (Impressions) | Tối đa hóa thời gian giữ chân người dùng trên nền tảng | Thử nghiệm phân cụm chậm trong 1–2 tháng đầu |
+| **Mỏ dữ liệu gốc Trung Quốc** | Cung cấp hồ sơ tai nạn, báo cáo thực địa | Chia sẻ kinh nghiệm dã ngoại phi lợi nhuận | Bị khóa sau rào cản tiếng Trung và tường lửa |
+| **Nhà quảng cáo (Brands)** | Trả tiền tài trợ và chi trả CPM AdSense | Tìm kiếm môi trường an toàn thương hiệu (Brand-safe) | Cắt giảm chi tiêu nếu nội dung dính máu me/tội phạm |
+
+### 2.3 Ranh giới hệ thống (System Boundary)
+- **Nằm trong ranh giới (In-boundary):**
+  - Khâu khai thác hồ sơ tai nạn dã ngoại (`8264.com`, `Zhihu`, `Jizhou Studio`).
+  - Quy trình trích xuất thông số kỹ thuật (độ cao, tọa độ, nhiệt độ, timeline cứu hộ) và viết kịch bản tiếng Anh.
+  - Quy trình sản xuất media: bản đồ địa hình 3D (Google Earth Studio), sơ đồ mặt cắt, ảnh minh họa AI không khí (Midjourney/Flux), voiceover tài liệu (ElevenLabs).
+  - Thuật toán phân phối YouTube, tâm lý học giữ chân khán giả, cơ chế tích lũy giờ xem và dòng tiền AdSense.
+- **Nằm ngoài ranh giới (Out-of-boundary / Exogenous):**
+  - Thay đổi chính sách thuế hoặc chính sách vĩ mo của Google ngoài thẩm quyền.
+  - Sự thay đổi hạ tầng truy cập mạng tại Trung Quốc (phải dùng giải pháp VPN ngoại vi).
+  - Biến động thị trường quảng cáo toàn cầu ảnh hưởng đến CPM chung của YouTube.
+
+---
+
+## 3. Kiến trúc 8 Hệ thống con tương hỗ (Subsystems Map)
+
+Ngách `AMN-1` vận hành thông qua sự tương tác nhịp nhàng giữa **8 Hệ thống con (Subsystems)**:
 
 ```mermaid
 flowchart TD
-    subgraph S0["0. Upstream Content Reservoir (Mỏ Nguyên liệu & Chênh lệch Ngôn ngữ)"]
-        Res["Trữ lượng cốt truyện thô & Tốc độ tái tạo tự nhiên"]
-        Arb["Rào cản ngôn ngữ độc quyền (Cross-Border Information Arbitrage)"]
-        Res --> Arb
+    subgraph S0["0. Upstream Content Reservoir (Mỏ nguyên liệu 8264 & Zhihu)"]
+        Raw["Hồ sơ tai nạn dã ngoại thô (8264.com / Zhihu)"]
+        Arb["Lợi thế chênh lệch thông tin (Information Arbitrage)"]
+        Raw --> Arb
     end
 
-    subgraph S1["1. Sourcing & Trend Intelligence"]
-        Src["Khai thác nền tảng gốc (Zhihu / Bilibili / 8264 / Caixin)"]
-        Filter["Bộ lọc chủ đề (Real Human Stakes / Survival / Conflict)"]
-        Arb --> Src --> Filter
+    subgraph S1["1. Fact-Extraction & Verification Engine"]
+        Table["Bảng trích xuất dữ kiện (Độ cao, Tọa độ, Nhiệt độ, Y khoa)"]
+        CrossCheck["Kiểm chứng chéo đa nguồn chống LLM Hallucination"]
+        Arb --> Table --> CrossCheck
     end
 
-    subgraph S2["2. Transformation & Narrative Engine"]
-        Trans["Chuyển ngữ & Thích nghi văn hóa (Western Documentary)"]
-        Script["Viết lại kịch bản nguyên bản 100% (Hook 30s)"]
-        Filter --> Trans --> Script
+    subgraph S2["2. Narrative & Adaptation Engine"]
+        ScriptEng["Kịch bản tiếng Anh chuẩn tài liệu (Cấu trúc 3 hồi)"]
+        HookDesign["Thiết kế Hook 30s đầu: Bản năng sinh tồn & Hiểm họa"]
+        CrossCheck --> ScriptEng --> HookDesign
     end
 
-    subgraph S3["3. Media Generation Pipeline"]
-        Voice["Tạo giọng đọc AI (Pacing, LUFS)"]
-        Visual["Sinh visual art đồng nhất (Seed / Atmospheric)"]
-        Edit["Dựng video, BGM (-18dB) & Phụ đề"]
-        Script --> Voice & Visual --> Edit
+    subgraph S3["3. Multimodal Production Pipeline"]
+        VoiceSub["Giọng đọc ElevenLabs (Trầm ấm, nghiêm cẩn, -14 LUFS)"]
+        Map3D["Bản đồ 3D Google Earth Studio & Sơ đồ mặt cắt kỹ thuật"]
+        VisualAI["Ảnh AI tái hiện không khí (Không dùng ảnh báo chí gốc)"]
+        EditSub["Dựng DaVinci Resolve: Nhịp cắt 12-15 cuts/min, BGM -18dB"]
+        HookDesign --> VoiceSub & Map3D & VisualAI --> EditSub
     end
 
-    subgraph S7["7. Human Psychology & Evolutionary Demand (Tâm lý học Khán giả)"]
-        Limbic["Kích hoạt não bản năng (Sinh tồn, Tội ác, Sự thật, Đồng cảm)"]
-        Hab["Độ bền cảm xúc (Chống nhờn cảm xúc / Anti-Habituation)"]
-        Edit --> Limbic --> Hab
+    subgraph S7["7. Evolutionary Psychology & Audience Retention"]
+        Survival["Kích hoạt phản xạ sinh tồn (Limbic System)"]
+        AVD["Tỷ lệ giữ chân người xem (AVD > 50%, 8-10 phút)"]
+        EditSub --> Survival --> AVD
     end
 
     subgraph S4["4. Distribution & Algorithm Engine"]
-        Thumb["Thumbnail & Title (Search-First & Curiosity Gap)"]
-        Algo["Thuật toán YouTube: Retention & APV"]
-        Hab --> Thumb --> Algo
+        Pack["Bao bì: Title tìm kiếm + Thumbnail bản đồ vệ tinh/ảnh AI"]
+        Browse["Thuật toán phân phối: Đề xuất Browse & Suggested"]
+        AVD --> Pack --> Browse
     end
 
     subgraph S5["5. Monetization & Cashflow Subsystem"]
-        YPP["Chương trình Đối tác YouTube (YPP)"]
-        AdSense["Google AdSense (Đối soát & Giải ngân)"]
-        Algo --> YPP --> AdSense
+        YPPReq["Tích lũy 8.000 Giờ xem hợp lệ (Qualified Watch Hours)"]
+        GreenAd["AdSense Green Dollar (RPM $5.00 - $9.50)"]
+        Browse --> YPPReq --> GreenAd
     end
 
-    subgraph S6["6. Governance & Risk Isolation"]
-        ID["Danh tính cá nhân (CCCD, Thuế, Bank)"]
-        Policy["Chính sách Reused Content (C5 b), Advertiser-Friendly & DMCA"]
-        Policy -. Giám sát .-> S4 & S5
-        ID -. Bảo vệ .-> S5
-    end
-```
-
-### Bóc tách các mối liên kết tương hỗ sống còn:
-1. **Liên kết Thượng nguồn (`S0` $\rightarrow$ `S1` $\rightarrow$ `S2`):** Nếu mỏ nguyên liệu đầu vào (`S0`) nhỏ hẹp, không tự tái tạo hàng ngày hoặc không có rào cản ngôn ngữ bảo vệ (như việc lấy nguồn SCP/Backrooms tiếng Anh đã bị cày nát), khâu `S1` sẽ cạn kiệt sau 20–30 video. Khi đó, creator buộc phải dùng AI tự bịa chuyện từ con số 0 tại `S2`, sinh ra kịch bản rỗng tuếch ("AI Slop") làm sụp đổ toàn bộ hệ thống.
-2. **Liên kết Tâm lý học và Thuật toán (`S3` $\rightarrow$ `S7` $\rightarrow$ `S4`):** Thuật toán YouTube (`S4`) không tự xem video; nó chỉ đo lường phản ứng sinh học của con người (`S7`). Nếu sản phẩm từ `S3` chỉ có hiệu ứng bề nổi (như nhiễu sóng VHS) mà thiếu nhân vật con người thật và số phận thật (`Limbic System`), khán giả sẽ bị nhờn cảm xúc tại `S7`, kéo tụt Retention tại `S4`.
-3. **Liên kết giữa Kịch bản (`S2`) và Chính sách (`S6`):** Nếu khâu Transformation (`S2`) chỉ dịch thô hoặc làm nội dung vùng xám (18+, giật gân lừa dối), hệ thống lập tức kích hoạt bộ lọc Reused Content hoặc Đô la vàng tại `S6`, làm tê liệt khâu kiếm tiền (`S5`).
-4. **Liên kết giữa Phân phối (`S4`) và Danh tính (`S6`):** Traffic tăng vọt đột biến kéo theo sự chú ý của bot kiểm duyệt tự động và agency bản quyền $\rightarrow$ Nếu vi phạm chính sách, án phạt tại `S6` sẽ thiêu rụi tài khoản danh tính tại `S5`.
-
----
-
-## 3. Trụ cột 2: Feedback Loops (Các vòng phản hồi)
-
-Bản chất thành bại của một chiến lược hay một ngách nội dung nằm ở sự tương tác giữa **Vòng lặp củng cố (Reinforcing Loop)** và **3 Vòng lặp cân bằng/hủy diệt (Balancing & Death Loops)**:
-
-### 3.1 Chiến lược 1 (Remake Asset): Vòng lặp củng cố tích lũy tài sản (Reinforcing Loop R1)
-
-```mermaid
-flowchart TD
-    A["Video kịch bản gốc chất lượng cao (Nguồn S0 dồi dào)"] --> B["Kích hoạt tâm lý bản năng S7: Retention 30s > 65% & APV > 50%"]
-    B --> C["YouTube mở rộng phân phối Browse & Search"]
-    C --> D["Tăng trưởng Subscriber trung thành"]
-    D --> E["Khán giả cày lại danh mục video cũ (Back Catalogue)"]
-    E --> F["Tích lũy Watch Hours & Tăng Trust Score của Channel"]
-    F --> G["Doanh thu AdSense sạch (Green Dollar) thanh toán đều đặn"]
-    G --> H["Tái đầu tư vào công cụ AI & tối ưu quy trình"]
-    H --> A
-
-    class A,B,C,D,E,F,G,H loop;
-```
-
-- **Cơ chế vận hành:** Mỗi video mới được xuất bản không chỉ tự kiếm view cho chính nó mà còn kéo view cho toàn bộ thư viện video cũ đã đăng. Channel càng hoạt động lâu, doanh thu thụ động càng dày và rủi ro bị khóa tài khoản tiệm cận về 0.
-
-### 3.2 Ba Vòng lặp Cân bằng Sinh tử (Balancing Loops B1, B2, B3)
-Một hệ thống chỉ nhìn vào `R1` mà bỏ qua 3 vòng lặp cân bằng dưới đây sẽ chết bất đắc kỳ tử:
-1. **Balancing Loop B1 — Giới hạn Công suất Solo (Solo Capacity Loop):** Quỹ thời gian hàng tuần của owner ([C3](../Clarify/Clarify.md#51-constraints) $\le 14$h/tuần) đóng vai trò bộ điều tốc. Nếu chọn ngách đòi hỏi 15–30h làm visual/video (như hoạt họa *All Tomorrows*), vòng lặp B1 sẽ gây kiệt sức (burnout) và làm đứt gãy lịch đăng video.
-2. **Balancing Loop B2 — Vòng lặp Cạn kiệt Nguồn tư liệu (Upstream Source Depletion Loop):** Khi tốc độ xuất bản video hàng tuần lớn hơn tốc độ sinh mới của mỏ tư liệu gốc (`S0`) $\rightarrow$ Sau 20–30 video, các chủ đề hay nhất bị khai thác hết $\rightarrow$ Creator phải vét các chủ đề nhạt nhẽo hoặc dùng AI tự bịa chuyện $\rightarrow$ Chất lượng kịch bản rơi tự do, chặn đứng đà tăng trưởng của kênh.
-3. **Balancing Loop B3 — Vòng lặp Nhờn cảm xúc Tâm lý (Psychological Habituation Loop):** Khi nội dung dựa vào mánh khóe thị giác lặp đi lặp lại mà không có câu chuyện số phận con người thật (như Analog Horror VHS thuần túy) $\rightarrow$ Não bộ khán giả quen dần với kích thích sau 2–3 video $\rightarrow$ Sự tò mò biến thành sự nhàm chán $\rightarrow$ Tỷ lệ xem hết video (AVD) suy giảm không phanh.
-
----
-
-### 3.3 Chiến lược 2 (Churn & Burn): Vòng lặp tự hủy diệt dòng tiền (Death Loop D1)
-
-```mermaid
-flowchart TD
-    A2["Tải video Douyin & Lồng tiếng AI hàng loạt"] --> B2["Đăng tải 5-10 video/ngày (Bùng nổ view ngắn hạn)"]
-    B2 --> C2["Doanh thu ước tính (Estimated) nhảy cao trên Studio"]
-    C2 --> D2["Lượng view lớn kích hoạt Bot AI YouTube & Agency MCN"]
-    D2 --> E2["Kênh bị gắn cờ Reused Content hoặc 3 gậy DMCA"]
-    E2 --> F2["Kênh bị Terminated trước ngày 21 giải ngân"]
-    F2 --> G2["Google AdSense áp dụng ToS §5: Withhold 100% tiền, hoàn nhà QC"]
-    G2 --> H2["Creator nhận 0 VNĐ nhưng cạn vốn mua kênh BKT và Proxy mới"]
-    H2 --> I2["Hệ thống sụp đổ / Cháy tài nguyên & Blacklist danh tính"]
-
-    class A2,B2,C2,D2,E2,F2,G2,H2,I2 death;
-```
-
-- **Cơ chế vận hành:** Sự thành công về mặt hiển thị view của Churn & Burn lại chính là nguyên nhân kích hoạt sự sụp đổ của nó. Càng viral nhanh bao nhiêu thì thời gian sống sót của kênh càng bị rút ngắn bấy nhiêu.
-
----
-
-## 4. Trụ cột 3: Causality & Delays (Quan hệ nhân quả và Độ trễ phi tuyến)
-
-Trong các hệ thống số, nguyên nhân và kết quả thường bị ngăn cách bởi các khoảng trễ thời gian (Time Delays). Đánh giá sai độ trễ là nguyên nhân dẫn đến 90% các quyết định đầu tư sai lầm:
-
-```mermaid
-sequenceDiagram
-    autonumber
-    actor Creator as Solo Creator
-    participant Studio as YouTube Studio (Views/Stats)
-    participant AdSense as Google AdSense Engine
-    participant Bank as Tài khoản Ngân hàng
-    participant Bot as AI Scanner & MCN Bots
-
-    Note over Creator,Studio: Giai đoạn 1: Tháng N (Ngày 1 - 30)
-    Creator->>Studio: Xuất bản video hàng ngày
-    Studio->>Studio: View tăng mạnh, hiển thị Doanh thu ước tính (Estimated)
-    Note over Studio: Tiền chỉ là con số trên màn hình, CHƯA THỂ RÚT
-
-    Note over Studio,AdSense: Giai đoạn 2: Tháng N+1 (Ngày 7 - 12)
-    AdSense->>Studio: Rà soát lưu lượng ảo (Invalid Traffic audit)
-    AdSense->>AdSense: Chốt sang số dư chính thức (Finalized Balance)
-    Note over AdSense: Vẫn chưa thể rút, chờ cửa sổ thanh toán
-
-    Note over Creator,Bank: Giai đoạn 3: CỬA SỔ TỬ THẦN (Ngày 13 - 21)
-    alt Kịch bản Churn & Burn (Bị quét)
-        Bot->>Studio: Phát hiện Reused Content / DMCA Strike
-        Studio->>AdSense: Kênh bị Terminated / Vô hiệu hóa
-        AdSense->>AdSense: Kích hoạt ToS §5: Withhold & Clawback toàn bộ tiền
-        AdSense-->>Bank: Không chuyển tiền (Thực nhận = 0 VNĐ)
-        Note over Creator: Mất trắng doanh thu tháng N và N+1
-    else Kịch bản Remake Asset (Hợp lệ)
-        AdSense->>Bank: Phát lệnh chuyển khoản Wire/EFT (Ngày 21 - 26)
-        Bank-->>Creator: Tiền về tài khoản an toàn 100%
+    subgraph S6["6. Governance & Solo Capacity Isolation"]
+        CapLimit["Giới hạn thời gian Solo Owner (C3 <= 14h/tuần)"]
+        PolicyCheck["Kiểm soát Reused Content (C5 b) & Gắn nhãn AI (C5 d)"]
+        CapLimit -. Điều tiết công suất .-> S3
+        PolicyCheck -. Bảo vệ an toàn .-> S4 & S5
     end
 ```
 
-### 3 Độ trễ cốt tử trong hệ thống:
-1. **Độ trễ thanh toán AdSense (21 đến 56 ngày):** View phát sinh vào ngày 1 của tháng N phải đợi đến ngày 21 của tháng N+1 mới về ngân hàng (độ trễ 51 ngày). Mô hình Churn & Burn ảo tưởng có thể "hốt tiền trước khi bị ban", nhưng thực tế kênh hầu như luôn bị trảm trong khoảng trễ 21 ngày này.
-2. **Độ trễ lập chỉ mục Cold Start (1 đến 3 tháng):** Thuật toán YouTube cần thời gian thử nghiệm phân cụm hiển thị (Impression testing) trên 15–20 video đầu tiên để hiểu tệp khán giả. Đây là độ trễ sinh học tự nhiên của cỗ máy Machine Learning; nôn nóng đổi chủ đề trong giai đoạn này (Trap TR-5) sẽ reset thuật toán về số 0.
-3. **Độ trễ quét bản quyền (Copyright Sweep Latency):** Các agency bản quyền (AIPLEX, Collab Asia) không quét kênh khi còn vài chục view. Họ quét theo đợt và nhắm vào các video có lưu lượng lớn. Sự yên bình trong 2–4 tuần đầu của kênh re-up chỉ là do độ trễ của hệ sinh thái bản quyền, không phải vì kênh đã "an toàn".
-
 ---
 
-## 5. Trụ cột 4: Stocks and Flows (Tích trữ và Dòng chảy)
+## 4. Các biến số then chốt (Key Variables)
 
-Mô hình quản trị tài nguyên thượng nguồn, tâm lý học và tài sản tài chính của hệ thống:
-
-| Thành phần hệ thống | Strategy 1: Original Remake Asset | Strategy 2: Disposable Churn & Burn | Đánh giá hệ thống |
+| Tên biến số | Đơn vị / Cách đo | Ý nghĩa hệ thống | Chiều tác động tích cực |
 | :--- | :--- | :--- | :--- |
-| **Upstream Stock (Mỏ tư liệu S0)** | Mỏ văn bản tiếng Trung khổng lồ, tự tái tạo mỗi ngày | Phụ thuộc clip viral ngắn hạn; không có chiều sâu cốt truyện | Chiến lược 1 đảm bảo nguồn cung vô tận |
-| **Psychological Stock (Vốn đồng cảm S7)**| Câu chuyện số phận con người thật (Sinh tồn/Kỳ án), không nhờn | Kích thích thị giác chớp nhoáng, khán giả mau chán | Chiến lược 1 giữ chân khán giả nhiều năm |
-| **Asset Stock 1 (Uy tín kênh)** | Tích lũy liên tục; Trust Score tăng dần theo thời gian | Reset về 0 định kỳ sau mỗi đợt quét | Chiến lược 1 tạo giá trị lũy kế |
-| **Asset Stock 2 (Thư viện video)** | Evergreen Catalogue: Video cũ tiếp tục kiếm view 24/7 | Bị xóa sổ hoàn toàn khi kênh chết | Chiến lược 1 tạo dòng tiền thụ động |
-| **Asset Stock 3 (Danh tính AdSense)** | 100% hợp pháp, sạch, đứng tên chính chủ owner | Bị đưa vào blacklist vĩnh viễn của Google | Chiến lược 1 bảo vệ tài sản pháp lý |
-| **Cash Inflow (Dòng tiền vào)** | Dòng tiền thực nhận đều đặn vào ngày 21–26 hàng tháng | Dòng tiền ảo trên màn hình; thực nhận <15% | Chiến lược 1 đảm bảo thanh khoản thật |
-| **Capital Outflow (Dòng vốn chi ra)** | Chi phí phần mềm AI thông thường ($30–$60/tháng) | Chi phí mua kênh BKT, mua AdSense, thuê proxy ($600–$1.200) | Chiến lược 1 tiết kiệm vốn cho solo |
+| `Upstream_Raw_Dossiers` | Số lượng hồ sơ | Kho dữ liệu tai nạn thám hiểm tiếng Trung đã thu thập | Càng nhiều càng đảm bảo nguồn cung bền vững (+) |
+| `Fact_Extraction_Accuracy` | Tỷ lệ % (0–100%) | Mức độ chính xác của thông số độ cao, tọa độ, bệnh lý | Càng cao càng củng cố uy tín và giữ chân khán giả (+) |
+| `Script_Pacing_Index` | Số từ / phút (wpm) | Nhịp điệu kịch bản kể chuyện (chuẩn: 135–150 wpm) | Duy trì căng thẳng, tránh khán giả buồn ngủ (+) |
+| `Spatial_Visual_Density` | Tỷ lệ cảnh bản đồ / tổng thời lượng | Thời lượng hiển thị bản đồ 3D và sa bàn độ cao | Giúp khán giả hình dung không gian hiểm trở (+) |
+| `Solo_Hours_Per_Video` | Giờ / video | Tổng thời gian owner hoàn thành 1 video tài liệu | Càng thấp càng bền vững, không vượt trần 14h (−) |
+| `Hook_Retention_30s` | Tỷ lệ % người xem | Tỷ lệ khán giả còn xem tiếp sau 30 giây đầu | Cần $\ge 65\%$ để thuật toán kích hoạt đề xuất (+) |
+| `Average_View_Duration (AVD)` | Phút / lượt xem | Thời lượng xem trung bình của video 15–20 phút | Cần đạt 8–10 phút để tối ưu hóa Session Time (+) |
+| `Watch_Hour_Accumulation_Rate`| Giờ / tuần | Tốc độ tích lũy giờ xem hướng tới ngưỡng 8.000h | Đo lường tiến độ cán đích tiêu chí AC1 (+) |
+| `Monetization_Safety_Score` | Điểm rủi ro (1–10) | Mức độ độc lập với ảnh báo chí và dịch thuật thô | Đạt 10/10 khi 100% đồ họa 3D/AI và kịch bản gốc (+) |
+| `Effective_RPM` | USD / 1.000 view | Doanh thu thực nhận sau khi kênh bật kiếm tiền | Đạt \$5.00–\$9.50 nhờ tệp khán giả Âu Mỹ sạch quảng cáo (+) |
 
 ---
 
-## 6. Điểm đòn bẩy hệ thống (Leverage Points) cho Solo Creator
+## 5. Phân tích Tích trữ và Dòng chảy (Stocks and Flows)
 
-Theo lý thuyết Tư duy hệ thống của Donella Meadows, để can thiệp hiệu quả vào một hệ thống phức tạp, solo creator cần tác động vào các **Điểm đòn bẩy cao nhất (Highest Leverage Points)** thay vì tốn sức vào những chi tiết vụn vặt:
+Hệ thống của kênh `AMN-1` được điều tiết bởi 5 Stocks cốt lõi:
 
-1. **Leverage Point 1: Chênh lệch Thông tin Xuyên biên giới & Bản năng Con người (`S0` + `S7`):**
-   - *Tác động:* Khai thác mỏ tư liệu có thật về sinh tồn/điều tra đang bị khóa sau rào cản tiếng Trung (`S0`) và đóng gói thành Documentary tiếng Anh đánh trúng bản năng sinh tồn (`S7`). Đây là đòn bẩy gốc rễ giúp kênh vừa không bao giờ cạn nguồn vừa không phải cạnh tranh trực diện trên nguồn tiếng Anh đã bão hòa.
-2. **Leverage Point 2: Cấu trúc Hook 30 giây đầu tiên (Nguyên tắc giữ chân tại `S4`):**
-   - *Tác động:* Tăng tỷ lệ giữ chân từ 50% lên >65% ở 0:30 sẽ mở khóa đề xuất tự nhiên của YouTube với chi phí bằng **0 VNĐ**.
-3. **Leverage Point 3: Gom cụm chủ đề nhất quán (Niche Clustering):**
-   - *Tác động:* Xuất bản 15–20 video trong cùng 1 ngách giúp kích hoạt vòng phản hồi củng cố R1, rút ngắn thời gian Cold Start từ 6 tháng xuống còn 3 tháng.
-4. **Leverage Point 4: Tách bạch tuyệt đối Kịch bản gốc với Cốt truyện (C1 Transformation tại `S2`):**
-   - *Tác động:* Bẻ gãy hoàn toàn rủi ro Reused Content (C5 b) ngay từ khâu đầu vào, vô hiệu hóa mối đe dọa của các đợt quét thuật toán.
+```
+[Mỏ dữ liệu 8264/Zhihu] ──(Inflow: Khai thác)──► [Stock 1: Fact Dossiers Backlog] ──(Outflow: Viết kịch bản)──► [Kịch bản hoàn tất]
+
+[Quy trình sản xuất S3] ──(Inflow: Đăng video)──► [Stock 2: Evergreen Video Catalogue] (Tích lũy tài sản vĩnh viễn)
+
+[Lưu lượng người xem] ──(Inflow: View x AVD)──► [Stock 3: Qualified Watch Hours] ──(Outflow: Quá hạn 365 ngày)──► [Bật YPP]
+
+[Khán giả mới] ──(Inflow: Chuyển đổi Sub)──► [Stock 4: Subscriber Base] ──(Outflow: Hủy đăng ký tự nhiên)──► [Tệp Fan nòng cốt]
+
+[Nghỉ ngơi / Hồi phục] ──(Inflow: Năng lượng)──► [Stock 5: Owner Weekly Energy] ──(Outflow: Dựng 3D/AI/Edit)──► [Cạn kiệt / Đạt hạn]
+```
+
+### Bóc tách các thông số Stocks & Flows:
+1. **Stock 1: Fact Dossiers Backlog (Hồ sơ dữ kiện đã thẩm định):**
+   - *Inflow:* Tốc độ đọc và trích xuất dữ kiện từ `8264.com` (mục tiêu: 2–3 hồ sơ/tuần).
+   - *Outflow:* Tốc độ viết kịch bản (1 hồ sơ/tuần).
+   - *Cơ chế điều tiết:* Duy trì lượng tồn kho an toàn $\ge 5$ hồ sơ để tránh tình trạng "đói kịch bản".
+2. **Stock 2: Evergreen Video Catalogue (Kho video tài liệu vĩnh cửu):**
+   - *Inflow:* 1 video chất lượng cao (15–20 phút) xuất bản mỗi 7–10 ngày.
+   - *Outflow:* 0 (Nội dung tài liệu lịch sử không bị lỗi thời, tiếp tục kiếm view sau nhiều năm).
+3. **Stock 3: Qualified Watch Hours (Giờ xem hợp lệ tích lũy):**
+   - *Inflow:* `Views hàng tuần × AVD (giờ)`. Ví dụ: 5.000 views × 0.15 giờ (9 phút) = 750 giờ/tuần.
+   - *Outflow:* Giờ xem bị loại bỏ khi vượt quá cửa sổ trượt 365 ngày ([Clarify C5 a](../Clarify/Clarify.md#51-constraints)).
+   - *Điểm tới hạn:* Cần tích lũy đủ 8.000 giờ trước khi outflow của chu kỳ 365 ngày bắt đầu trừ bớt.
+4. **Stock 5: Owner Weekly Energy & Time (Quỹ năng lượng & thời gian hàng tuần của Owner):**
+   - *Hạn mức cố định:* 12–14 giờ/tuần ([Clarify C3](../Clarify/Clarify.md#51-constraints)).
+   - *Cảnh báo nghẽn:* Nếu khâu dựng bản đồ 3D ngốn quá 8 giờ, tổng thời gian sản xuất sẽ vượt 14 giờ $\rightarrow$ Stock bị âm $\rightarrow$ Kiệt sức (Burnout).
 
 ---
 
-## 7. Yêu cầu kỹ thuật hệ thống cho bước Benchmark công cụ AI (`EPIC-001B3`)
+## 6. Các vòng phản hồi cốt lõi (Feedback Loops) và Độ trễ (Delays)
 
-Từ bản đồ hệ thống trên, chúng ta rút ra bộ thông số kỹ thuật chuẩn xác (System Specifications) để tiến hành benchmark công cụ AI ở task kế tiếp mà không bị lãng phí:
+Thành bại của kênh `AMN-1` được quyết định bởi cuộc chiến giữa **2 Vòng lặp Củng cố (Reinforcing Loops)** và **3 Vòng lặp Cân bằng (Balancing Loops)**:
 
-| Mắt xích hệ thống | Yêu cầu kỹ thuật bắt buộc từ System Map | Tiêu chí đánh giá công cụ |
+### 6.1 Vòng lặp Củng cố R1: Tuyết lăn Uy tín Tài liệu (Authority Snowball Loop)
+- **Chuỗi nhân quả:** Kịch bản chính xác thông số kỹ thuật (`Fact_Extraction_Accuracy` cao) $\rightarrow$ Khán giả cộng đồng thám hiểm/outdoor Âu Mỹ nể phục, để lại bình luận phân tích chuyên sâu $\rightarrow$ Gia tăng tín hiệu tương tác chất lượng cao (High-value Engagement) $\rightarrow$ Thuật toán YouTube nhận diện video uy tín $\rightarrow$ Mở rộng phân phối trên trang chủ (Browse Features) $\rightarrow$ Tăng lượt xem và người đăng ký mới $\rightarrow$ Thúc đẩy động lực sản xuất nội dung chuẩn xác hơn.
+- **Tính chất:** Tạo đà tăng trưởng lũy tiến (Compounding Growth).
+
+### 6.2 Vòng lặp Củng cố R2: Lũy tiến Danh mục Video Cũ (Catalogue Compounding Loop)
+- **Chuỗi nhân quả:** Khán giả bị cuốn hút bởi 1 video thảm họa thám hiểm $\rightarrow$ YouTube gợi ý các video thảm họa tương tự trong cùng kênh ở cột bên phải (Suggested Videos) $\rightarrow$ Khán giả xem liền tù tì 2–3 video (Binge-watching) $\rightarrow$ Tăng vọt Session Watch Time toàn kênh $\rightarrow$ Điểm uy tín của kênh (Channel Trust Score) tăng mạnh $\rightarrow$ Thuật toán tăng tần suất hiển thị cho toàn bộ danh mục video cũ $\rightarrow$ Giờ xem tích lũy tăng phi mã.
+
+### 6.3 Vòng lặp Cân bằng B1: Điểm nghẽn Công suất Solo Creator (Solo Bottleneck Loop)
+- **Chuỗi nhân quả:** Video càng dài và chi tiết $\rightarrow$ Thời gian làm bản đồ 3D, sơ đồ kỹ thuật và chọn lọc ảnh AI càng tăng $\rightarrow$ `Solo_Hours_Per_Video` tăng vượt trần 14 giờ/tuần $\rightarrow$ Solo creator kiệt sức, giảm tần suất xuất bản video $\rightarrow$ Thuật toán giảm nhịp đề xuất do kênh gián đoạn $\rightarrow$ Tốc độ tăng trưởng bị hãm lại.
+- **Giải pháp cân bằng:** Bắt buộc phải chuẩn hóa Template hóa bản đồ Google Earth Studio và quy trình prompt ảnh hàng loạt ở `EPIC-001B3`.
+
+### 6.4 Vòng lặp Cân bằng B2: Án phạt Sai lệch Thông số Kỹ thuật (Technical Hallucination Penalty Loop)
+- **Chuỗi nhân quả:** Nôn nóng đẩy nhanh tiến độ $\rightarrow$ Bỏ qua bước kiểm chứng chéo số liệu thảm họa, để AI tự dịch và bịa số liệu $\rightarrow$ Khán giả bản xứ phát hiện sai sót (nhầm độ cao ngọn núi, nhầm triệu chứng hạ thân nhiệt) $\rightarrow$ Tỷ lệ Dislike và bình luận bóc mẽ tiêu cực tăng $\rightarrow$ Khán giả thoát video sớm $\rightarrow$ `AVD` sụt giảm nghiêm trọng $\rightarrow$ Thuật toán cắt đứt đề xuất.
+
+### 6.5 Vòng lặp Cân bằng B3: Bẫy Bản quyền Hình ảnh Báo chí (Copyright Strike Trap Loop)
+- **Chuỗi nhân quả:** Cố tìm ảnh chụp hiện trường thực tế để tăng tính chân thật $\rightarrow$ Vô tình tải và dùng ảnh thuộc sở hữu của phóng viên hoặc cơ quan cứu nạn Trung Quốc $\rightarrow$ Video viral thu hút sự chú ý của các agency bản quyền xuyên biên giới $\rightarrow$ Kênh nhận Copyright Strike $\rightarrow$ Đình chỉ kiếm tiền hoặc bị xóa kênh.
+- **Giải pháp cân bằng:** Áp dụng kỷ luật thép "Zero Copyrighted Footage" — 100% visual là bản đồ 3D + sơ đồ tự vẽ + ảnh AI minh họa nghệ thuật.
+
+```mermaid
+flowchart LR
+    subgraph R1["Reinforcing Loop R1 (Authority Snowball)"]
+        direction TB
+        F1["Chính xác thông số kỹ thuật"] --> E1["Bình luận chuyên sâu từ cộng đồng Outdoor"]
+        E1 --> A1["Thuật toán mở rộng đề xuất Browse"]
+        A1 --> V1["Tăng View & Watch Hours"]
+        V1 --> F1
+    end
+
+    subgraph B1["Balancing Loop B1 (Solo Bottleneck)"]
+        direction TB
+        L1["Video 15-20p nhiều bản đồ 3D"] --> T1["Thời gian sản xuất > 14h/tuần"]
+        T1 --> K1["Kiệt sức & Chậm lịch ra video"]
+        K1 --> D1["Mất nhịp phân phối thuật toán"]
+        D1 -. Giảm áp lực .-> L1
+    end
+```
+
+### 6.6 Các độ trễ hệ thống cốt tử (Critical System Delays)
+1. **Độ trễ Thuật toán Gom cụm Khán giả (Audience Clustering Delay: 4–8 tuần):** Thuật toán cần tối thiểu 8–12 video tài liệu sinh tồn đầu tiên để nhận diện chính xác tập người xem Âu Mỹ ưa thích thể loại này. Trong 30–45 ngày đầu, view có thể lẹt đẹt dưới 500 view/video. Đây là độ trễ tự nhiên, không được sốt ruột đổi chủ đề.
+2. **Độ trễ Tích lũy Giờ xem (Watch Hours Accumulation Delay: 3–5 tháng):** 8.000 giờ xem là một khối lượng lớn. Dòng tích lũy này diễn ra rất chậm ở 10 video đầu, nhưng sẽ bùng nổ theo hàm mũ khi đạt điểm uốn (Inflection Point) tại video thứ 15–20.
+3. **Độ trễ Thanh toán AdSense (Payment Window Latency: 21–51 ngày):** Doanh thu phát sinh trong tháng N chỉ được Google thanh toán vào ngày 21 tháng N+1 sau khi đã rà soát lưu lượng hợp lệ.
+
+---
+
+## 7. Động lực Cấu trúc & Phân tích Archetypes (System Archetypes)
+
+### 7.1 Archetype 1: Giới hạn của Tăng trưởng (Limits to Growth)
+- **Cấu trúc thực tế:** Động cơ tăng trưởng của kênh là chất lượng kịch bản và visual cuốn hút (Vòng lặp R1). Tuy nhiên, giới hạn tự nhiên kìm hãm hệ thống chính là **Năng lực thời gian của Solo Creator (Vòng lặp B1)**.
+- **Cảnh báo thất bại:** Nếu cố gắng làm visual hoạt họa điện ảnh phức tạp như kênh lớn có studio 10 người, creator sẽ gục ngã vì kiệt sức trước khi chạm mốc 8.000 giờ xem.
+- **Can thiệp đòn bẩy:** Giới hạn công nghệ ở mức **Visual tối giản nhưng giàu tính thông tin (Informative & Atmospheric Minimalist)**: Tập trung vào Bản đồ 3D Google Earth vệ tinh (vốn làm rất nhanh qua keyframe) + sơ đồ mặt cắt trực quan + ảnh AI tĩnh có chuyển động giả (Ken Burns 2.5D), tuyệt đối không làm hoạt họa animation từng cử động.
+
+### 7.2 Archetype 2: Chuyển gánh nặng (Shifting the Burden)
+- **Cấu trúc thực tế:** Khi bí hình ảnh minh họa cho các đoạn hiểm trở hiểm hóc:
+  - *Giải pháp tình thế (Symptomatic Fix):* Lên Baidu/Weibo tải ảnh chụp thực tế của nạn nhân hoặc báo chí đưa vào video.
+  - *Hệ quả phụ (Side Effect):* Tiềm ẩn nguy cơ vi phạm bản quyền hình ảnh báo chí (R-2) và vi phạm chính sách hiển thị thi thể/tai nạn rùng rợn của YouTube (C5).
+  - *Giải pháp nền tảng (Fundamental Fix):* Sử dụng Google Earth Studio bay dọc theo đường GPS của nạn nhân, kết hợp mô hình hóa thời tiết tuyết rơi/sương mù bằng hiệu ứng dựng phim và ảnh AI tái hiện bầu không khí nghệ thuật.
+
+---
+
+## 8. Minh bạch Fact, Inference, Hypothesis, Assumption và Unknown
+
+Nhằm tuân thủ nguyên tắc khách quan và loại bỏ thiên kiến nhận thức, các yếu tố của hệ thống `AMN-1` được phân loại minh bạch:
+
+| Phân loại | Nội dung cụ thể | Cơ sở / Bằng chứng kiểm chứng | Mức tin cậy |
+| :--- | :--- | :--- | :--- |
+| **Fact** | Ngưỡng YPP mới áp dụng từ 2027-02-01: 8.000 watch hours trong 365 ngày | Thông báo chính thức của YouTube (SRC-4) | Tuyệt đối (100%) |
+| **Fact** | Dữ kiện lịch sử, tọa độ địa lý, độ cao, thời tiết không thuộc phạm vi bảo hộ bản quyền | Luật bản quyền Hoa Kỳ & YouTube Copyright Policy (SRC-8) | Tuyệt đối (100%) |
+| **Fact** | Thể loại sinh tồn thám hiểm hướng tới US/UK đạt RPM \$5.00–\$9.50 | Dữ liệu đối thủ thực tế: *Scary Interesting*, *Fatal Breakdown* (SRC-24) | Cao |
+| **Fact** | Trữ lượng hồ sơ tai nạn dã ngoại tại Trung Quốc cực kỳ đồ sộ và tự sinh mới | Khảo sát thực địa kho lưu trữ `8264.com` (hàng ngàn hồ sơ chi tiết) | Cao |
+| **Inference** | Video 15–20 phút với AVD 8–10 phút giúp đạt 8.000 giờ xem nhanh gấp 3 lần video ngắn | Tính toán toán học: 50.000 views dài = 8.000h vs 160.000 views ngắn | Cao |
+| **Hypothesis** | Khán giả phương Tây tò mò về địa danh hiểm trở bí ẩn của Trung Quốc (Ngao Thái, Lop Nor) | Thành công bước đầu của kênh *Dark Asia with Megan* khi làm về châu Á | Trung bình |
+| **Assumption** | Bộ công cụ AI hiện nay đủ năng lực hỗ trợ solo creator sản xuất video trong $\le 14$ giờ | Cần kiểm chứng qua benchmark (`EPIC-001B3`) và pilot video (Gate 3) | Đang kiểm chứng |
+| **Unknown** | Tốc độ bắt nhịp chính xác của thuật toán YouTube đối với channel mới tạo từ số 0 | Phụ thuộc vào dữ liệu thực tế khi xuất bản video đầu tiên | Chưa rõ |
+
+---
+
+## 9. Các điểm đòn bẩy hệ thống (Leverage Points) theo Donella Meadows
+
+Để hệ thống `AMN-1` vận hành tự động và hiệu quả, solo creator cần tác động vào **3 Điểm đòn bẩy cấp cao nhất**:
+
+### 9.1 Điểm đòn bẩy 1: Cấu trúc Luồng Thông tin (Structure of Information Flows) — Bảng Trích xuất Dữ kiện 2 Bước
+- **Vị trí can thiệp:** Nằm ở mắt xích chuyển tiếp giữa `S1` (Hồ sơ thô) và `S2` (Kịch bản).
+- **Cơ chế can thiệp:** Thiết lập quy trình bắt buộc: Trước khi viết kịch bản, phải lập **Bảng Trích xuất Dữ kiện (Fact-Extraction Table)** bao gồm: (1) Tọa độ & Độ cao chính xác; (2) Trục mốc thời gian (Timeline); (3) Điều kiện thời tiết & Nhiệt độ; (4) Thuật ngữ y khoa/sinh tồn chuẩn xác (*Hypothermia, Paradoxical Undressing, Pulmonary Edema*).
+- **Tác động hệ thống:** Triệt tiêu hoàn toàn rủi ro LLM hallucination (R-8), bảo vệ uy tín kênh tuyệt đối trước khán giả Âu Mỹ, khóa chặt Vòng lặp Củng cố R1.
+
+### 9.2 Điểm đòn bẩy 2: Quy tắc Hệ thống (System Rules) — Kỷ luật Visual "Zero Press Photo"
+- **Vị trí can thiệp:** Nằm ở ranh giới giữa `S3` (Media Pipeline) và `S6` (Bảo vệ Pháp lý).
+- **Cơ chế can thiệp:** Đặt ra quy tắc bất di bất dịch: Tuyệt đối không sử dụng ảnh chụp báo chí, ảnh hiện trường có bản quyền. 100% visual của video phải được tạo từ: (1) Google Earth Studio (Bản đồ vệ tinh 3D); (2) Sơ đồ mặt cắt địa hình tự vẽ; (3) Ảnh AI phong cách hội họa không khí u tối (Atmospheric Illustration).
+- **Tác động hệ thống:** Bẻ gãy hoàn toàn rủi ro bản quyền hình ảnh (R-2), miễn nhiễm với các agency quét bản quyền tự động, bảo vệ an toàn vĩnh viễn cho tài khoản AdSense.
+
+### 9.3 Điểm đòn bẩy 3: Quản trị Bộ đệm (Buffer Management) — Duy trì 3 Kịch bản Gối đầu
+- **Vị trí can thiệp:** Quản lý kho tồn trữ `Stock 1` (Fact Dossiers & Scripts).
+- **Cơ chế can thiệp:** Luôn hoàn thành trước 3 kịch bản đã qua kiểm duyệt dữ kiện trước khi bước vào khâu sản xuất video.
+- **Tác động hệ thống:** Triệt tiêu áp lực thời gian của solo creator, ngăn chặn đứt gãy lịch đăng video khi có sự cố cá nhân đột xuất, duy trì đà phân phối ổn định của thuật toán YouTube.
+
+---
+
+## 10. Thông số kỹ thuật bắt buộc cho Bộ công cụ AI (`EPIC-001B3`)
+
+Từ mô hình hệ thống cụ thể của `AMN-1`, bộ tiêu chí kỹ thuật chuẩn xác (System Specifications) được xác lập để phục vụ công tác benchmark công cụ tại `EPIC-001B3`:
+
+| Hạng mục công cụ | Yêu cầu kỹ thuật bắt buộc từ Hệ thống AMN-1 | Tiêu chí đánh giá lựa chọn |
 | :--- | :--- | :--- |
-| **Translation Engine (S2)** | Khả năng dịch ngữ cảnh giữ được sắc thái Hán-Việt hoặc tiếng Anh tự nhiên; context window đủ lớn cho truyện 2.000–4.000 từ. | Đánh giá Claude 3.5 Sonnet vs Gemini 1.5 Pro vs DeepSeek. |
-| **Scripting Engine (S2)** | Khả năng trích xuất cấu trúc 3 hồi, tự động chèn Hook cao trào vào 30s đầu và ngắt cảnh chi tiết `[Scene n]`. | Đánh giá prompt template và độ nhất quán văn phong kể chuyện. |
-| **AI Voice / TTS (S3)** | Khả năng kiểm soát tốc độ (140–160 wpm), hỗ trợ chèn dấu câu ngắt thở, âm sắc truyền cảm không đều đều robot. | Đánh giá ElevenLabs vs Edge-TTS vs CapCut TTS (Tiếng Việt & Tiếng Anh). |
-| **Visual Art Engine (S3)** | Khả năng giữ nhất quán gương mặt nhân vật hoặc bối cảnh thiên nhiên/điều tra qua Seed / Image Reference; chi phí 25–40 ảnh/video. | Đánh giá Midjourney vs Leonardo AI vs Flux (Freepik / SeaArt). |
-| **Editing & Audio (S3)** | Tự động tạo phụ đề karaoke tương phản cao; hỗ trợ chuẩn hóa âm thanh -14 LUFS và sidechaining BGM tự động. | Đánh giá CapCut PC (Free/Pro) vs Premiere Pro. |
+| **Công cụ Dịch thuật & Trích xuất dữ kiện (S1)** | Khả năng đọc hiểu văn bản tiếng Trung chuyên ngành dã ngoại/cứu hộ; trích xuất bảng biểu thông số kỹ thuật không sai lệch số liệu. | DeepSeek V3 vs Claude 3.5 Sonnet vs Gemini 1.5 Pro. |
+| **Công cụ Viết kịch bản tiếng Anh (S2)** | Văn phong tài liệu phương Tây (Documentary tone: nghiêm cẩn, khách quan, giàu kịch tính); thành thạo cấu trúc 3 hồi và cài cắm Hook 30s. | Claude 3.5 Sonnet vs GPT-4o (đánh giá qua Prompt Template chuẩn). |
+| **Công cụ Giọng đọc AI / TTS (S3)** | Giọng đọc nam/nữ trầm ấm, truyền cảm, nhịp điệu tự nhiên (pacing 135–150 wpm); xuất âm thanh đạt chuẩn phát thanh quốc tế (-14 LUFS). | ElevenLabs (Voice tài liệu chuyên biệt) vs các giải pháp mã nguồn mở. |
+| **Công cụ Bản đồ Địa hình 3D (S3)** | Khả năng dựng chuyển động camera 3D bay dọc theo cung đường thám hiểm hiểm trở, hiển thị rõ độ cao và địa hình vệ tinh chân thực. | Google Earth Studio (Tiêu chuẩn vàng) + After Effects / DaVinci Resolve. |
+| **Công cụ Tạo ảnh AI Minh họa (S3)** | Tạo hình ảnh phong cách cinematic u tối, bão tuyết, hang động; kiểm soát độ nhất quán thẩm mỹ mà không cần vẽ chi tiết mặt nhân vật. | Midjourney v6 vs Flux.1 (chạy qua Freepik / SeaArt để tối ưu chi phí). |
+| **Phần mềm Dựng phim & Xử lý Âm thanh (S3)** | Hỗ trợ biên tập nhanh, template hóa chuyển động bản đồ 3D, tự động tạo phụ đề và chuẩn hóa âm lượng BGM (-18dB). | DaVinci Resolve (Bản miễn phí / Studio) vs CapCut PC. |
 
 ---
 
-## 8. Kiểm soát Thiên kiến Nhận thức (Cognitive Bias Safeguards — Chống Confirmation Bias & Narrow Boundary)
+## 11. Đánh giá Hệ quả ngoài dự kiến và Cơ chế Theo dõi (Metrics)
 
-Bài học thực tiễn trong quá trình phân tích dự án cho thấy: Ngay cả khi đã áp dụng Systems Thinking, người lập kế hoạch vẫn có thể rơi vào **Confirmation Bias (Thiên kiến xác nhận)** và **Streetlight Effect (Hiệu ứng tìm chìa khóa dưới ánh đèn đường)** nếu biên giới hệ thống bị vẽ thiếu!
+### 11.1 Hệ quả ngoài dự kiến (Unintended Consequences) & Phương án xử lý
+1. **Bẫy Sa đà vào Bản đồ 3D (Map Perfectionism Trap):** Solo creator có thể mất cả ngày để trau chuốt từng góc cua camera trên Google Earth Studio, làm nổ tung quỹ thời gian 14h.
+   - *Phương án xử lý:* Chuẩn hóa sẵn 3 góc máy mẫu (Top-down bay tổng quan, Perspective bay bám theo sườn núi, Zoom cận cảnh điểm tai nạn). Mỗi phân đoạn bản đồ chỉ cho phép làm tối đa trong 45 phút.
+2. **Xung đột Thuật toán giữa Long-form và Shorts (Algorithmic Audience Cannibalization):** Nếu đăng Shorts bừa bãi câu view, kênh sẽ thu hút tập khán giả thiếu kiên nhẫn, làm kéo tụt `AVD` khi họ bấm vào video dài.
+   - *Phương án xử lý:* Shorts chỉ đóng vai trò là "Teaser Trailer" (45–60s) trích đúng đoạn cao trào nhất và đặt link điều hướng trực tiếp sang video dài; không làm Shorts nội dung độc lập tạp nham.
 
-### 8.1 Giải phẫu cơ chế phát sinh lỗi Confirmation Bias trong phân tích hệ thống
-Khi nảy ra một ý tưởng có vẻ hấp dẫn bề nổi (ví dụ: *"Làm Analog Horror VHS hoặc Sci-Fi Lore bằng tiếng Anh vì dễ dựng visual và RPM cao"*), thiên kiến xác nhận sẽ thao túng quá trình phân tích qua 3 bước:
-1. **Thu hẹp biên giới hệ thống (Boundary Truncation):** Vô tình cắt bỏ `S0 (Trữ lượng nguồn tư liệu)` và `S7 (Tâm lý học con người)` khỏi sơ đồ hệ thống, chỉ giữ lại khâu `S3 (Dựng video)` và `S5 (RPM lý thuyết)`.
-2. **Thiết kế trọng số thiên vị (Biased Matrix Weighting):** Đặt trọng số cực lớn cho tiêu chí "Tốc độ dựng visual" (35%) và "RPM lý thuyết" (25%) — vốn là 2 điểm mạnh nhất của phương án ưa thích — trong khi trọng số cho "Độ dồi dào nguồn tư liệu" và "Độ bền tâm lý khán giả" bằng **0%**.
-3. **Bỏ qua bằng chứng bác bỏ (Ignoring Disconfirming Evidence):** Không đặt câu hỏi tại sao các kênh thành công trong ngách đó phải mất hàng tháng dựng 3D thủ công, hoặc nguồn tư liệu lấy ở đâu sau video thứ 20.
+### 11.2 Bộ chỉ số Cân bằng (Balanced Metrics Dashboard)
+- **Chỉ số Kết quả (Outcome Metrics):**
+  - Tổng số giờ xem hợp lệ tích lũy (`Qualified_Watch_Hours` $\rightarrow$ Đạt 8.000h).
+  - Trạng thái phê duyệt YPP nhóm chia sẻ quảng cáo (AC1).
+- **Chỉ số Dẫn dắt (Leading Indicators):**
+  - `Hook_Retention_30s` $\ge 65\%$.
+  - `Average_View_Duration (AVD)` $\ge 8$–10 phút (tương đương $\ge 50\%$ thời lượng).
+  - Tần suất xuất bản: Đều đặn 1 video / 7–10 ngày.
+- **Chỉ số Rào chắn Bảo vệ (Guardrail Metrics):**
+  - `Solo_Hours_Per_Video` $\le 14$ giờ (không được vượt hạn mức C3).
+  - Số gậy bản quyền (Copyright Strikes) = 0.
+  - Tỷ lệ nội dung sử dụng ảnh báo chí có bản quyền = 0%.
 
-### 8.2 Giao thức Kiểm toán Bắt buộc (Mandatory Falsification & Red-Team Protocol)
-Để ngăn chặn vĩnh viễn lỗi Confirmation Bias trong mọi quyết định chọn ngách, chọn công cụ hoặc thiết kế quy trình, mọi Ma trận Quyết định trong dự án bắt buộc phải vượt qua **3 Câu hỏi Bác bỏ (Falsification Questions)**:
-1. **Kiểm toán Thượng nguồn (`S0/S1` Upstream Audit):** *"Ở video thứ 50, nguyên liệu thô lấy từ đâu? Mỏ nguyên liệu đó có tự sinh mới hàng ngày không, và tại sao các đối thủ bản xứ lại chưa cày nát nó?"* (Nếu phải dùng AI tự bịa chuyện từ con số 0 $\rightarrow$ Bác bỏ ngay lập tức).
-2. **Kiểm toán Tâm lý học Bản năng (`S7` Limbic Audit):** *"Nội dung này đánh vào bản năng tiến hóa nào của con người (Sinh tồn, Tội ác, Sự thật, Công lý)? Có nhân vật con người cụ thể và số phận thật để khán giả đồng cảm không, hay chỉ là hiệu ứng thị giác dễ gây nhờn cảm xúc sau 3 video?"*
-3. **Kiểm toán Phản chứng (Pre-Mortem Falsification):** *"Giả sử 6 tháng nữa phương án này thất bại thảm hại, nguyên nhân số 1 giết chết nó là gì? Nguyên nhân đó đã được gắn trọng số bao nhiêu phần trăm trong ma trận đánh giá?"*
+---
+
+## 12. Kết luận và Bước chuyển tiếp
+
+Phân tích Tư duy Hệ thống chuyên sâu cho ngách **`AMN-1`** chứng minh rằng: Đây là một cỗ máy có cấu trúc cực kỳ vững chắc nhờ **Lợi thế chênh lệch thông tin xuyên biên giới (`S0`)** và **Bản năng sinh tồn tiến hóa của con người (`S7`)**, bảo đảm không bao giờ cạn nguồn và đạt RPM vượt trội (\$5.00–\$9.50). 
+
+Điểm nghẽn sống còn duy nhất của toàn bộ cỗ máy nằm ở **Công suất thời gian của Solo Creator (`S6` / C3)** và **Độ chính xác dữ kiện chống Hallucination (`S1`)**.
+
+**Bước chuyển tiếp:**
+Mô hình hệ thống này cung cấp toàn bộ thông số đầu vào chuẩn xác để kích hoạt ngay:
+1. **`EPIC-001B3`:** Tiến hành benchmark thực nghiệm bộ công cụ AI (DeepSeek vs Claude cho dữ kiện; ElevenLabs cho voice; Google Earth Studio cho bản đồ 3D; Midjourney/Flux cho visual) và tính toán chi phí hàng tháng tối ưu cho owner.
+2. **`EPIC-001B4`:** Thiết lập quy chuẩn biên tập, bản quyền visual và quy định gắn nhãn AI trước khi bước vào sản xuất pilot video tại Gate 3 (De-risk).
