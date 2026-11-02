@@ -13,7 +13,7 @@ The AI rules, skills and templates live in `.agents/` and are shared with other 
 - **Decisions.** A choice between alternatives → a decision record `D-nnn` in `Docs/Decisions/`, logged in `Docs/README.md` §4. Tier C needs the owner.
 - **Every statement** is a Fact citing a source ID (`SRC-n`, `Docs/README.md` §7), an Assumption (`A-n`, logged in §6) or an Open question (`Q-nnn`, §5). Rules: `.agents/rules/document-rules.md`.
 - **Evidence.** A spike or task is Confirmed or Done only with real artifacts or the owner's own measurements. A blueprint written by an assistant is "Blueprint ready", never "Confirmed", and an estimate is never written as a measurement.
-- **Delivery.** One branch and one pull request per task; never push to `main`; the owner merges. Project documents and the board change in the same pull request as the work.
+- **Delivery.** No pull requests (owner's decision, 2026-11-02). Commit and push straight to `main`. Project documents and the board change in the same commit as the work.
 
 ## Before finishing any change
-Run `python3 .github/scripts/check_docs.py` and fix every finding; the same check runs on every pull request (`.github/workflows/docs-check.yml`). Then do the checks it cannot do, by reading (framework §5). Validate each Mermaid block you change (`.agents/skills/execute-task/references/mermaid-validation.md`).
+Run `python3 .github/scripts/check_docs.py` and fix every finding; the same check runs on every push to `main` (`.github/workflows/docs-check.yml`). Then do the checks it cannot do, by reading (framework §5). Validate each Mermaid block you change (`.agents/skills/execute-task/references/mermaid-validation.md`).
