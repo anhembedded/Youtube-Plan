@@ -19,19 +19,38 @@ description: The format of a Discover document — the project Discover (Docs/Pr
 ## 1. Context — where does the problem live?
 {Audience, platform, market and rules that frame the choice (e.g. who watches, which countries pay, what the monetization policy allows).}
 
-## 2. Structure — how is it organised?
-{The parts the choice depends on (e.g. the production chain: story → script → voice → visuals → edit → upload).}
+## 2. Problem decomposition and evaluation criteria
+<!-- Rule 12a: Never name or pre-bake tools/solutions in the problem statement. Decompose into PRB-n and CR-n before looking at solutions. -->
+### 2.1 Core problems (PRB-1, PRB-2...)
+| ID | Problem statement | Root cause / Failure mode | Affects |
+| :--- | :--- | :--- | :--- |
+| PRB-1 | {Specific hurdle or pain} | {Technical obstacle or root cause} | {R-n, C-n} |
 
-## 3. How it works — one flow traced end to end
-{One real example followed step by step (e.g. one competitor's video, one tool's real output), with what it shows.}
+### 2.2 Evaluation criteria (CR-1, CR-2...)
+| ID | Criterion | Definition & Metric | Addresses |
+| :--- | :--- | :--- | :--- |
+| CR-1 | {Criterion name} | {How it is measured objectively} | {PRB-n} |
 
-## 4. Verification — how would we know it works?
+## 3. Solution landscape and candidate options (SL-01, SL-02...)
+<!-- Broad exploration across manual, outsourcing, open-source, and commercial AI -->
+| Stage / Area | Candidate solution | Pros & Cons | Trade-off against CR |
+| :--- | :--- | :--- | :--- |
+| {Pipeline stage} | SL-01: {Candidate option} | {Key strengths & weaknesses} | {CR-1 to CR-5} |
+
+## 4. Empirical evaluation and trade-offs
+<!-- Test data, benchmarks, cost calculations, and comparison tables -->
+{Empirical test results comparing candidates against CR-n.}
+
+## 5. Proposed solution bundles / options (OPT-A, OPT-B...)
+| Option ID | Name | Configuration / Candidate stack | Cost & Viability | Target phase |
+| :--- | :--- | :--- | :--- | :--- |
+| OPT-A | {Lean option} | {SL-xx + SL-yy} | {Monthly cost} | {Pilot / De-risk} |
+| OPT-B | {Pro option} | {SL-xx + SL-zz} | {Monthly cost} | {Production / Gate 5} |
+
+## 6. Verification — how would we know it works?
 {The measures that would prove the outcome (e.g. click-through rate, average view duration, revenue per 1,000 views); what can be measured today, what cannot.}
 
-## 5. How others do it (optional)
-{Comparable channels or published guidance, with sources.}
-
-## 6. Findings and the unknowns for De-risk
+## 7. Findings and the unknowns for De-risk
 | ID | Finding or unknown | Effect on the charter | Proved by |
 | :--- | :--- | :--- | :--- |
 | DS-1 | {…} | {G… holds / changes} | {De-risk S-n / not needed} |

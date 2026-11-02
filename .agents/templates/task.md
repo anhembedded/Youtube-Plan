@@ -18,21 +18,37 @@ description: The format of a standalone task (Tasks/backlog/TASK-nnn_slug.md) or
 ---
 
 ## 1. Context and problem
+
+### 1.1 Context
 {The real situation with evidence: a link, a quoted source with the date checked, the owner's answer. Why now.}
 
-## 2. Acceptance criteria
-- [ ] {An observable outcome: a document section filled, a decision recorded, a number measured.}
-- [ ] {A boundary or failure outcome; omit if not applicable.}
+### 1.2 Core problems (PRB-1, PRB-2...)
+<!-- Rule 12a: Never name or pre-bake tools/solutions in the problem statement. State the obstacles, hurdles, constraints, and risks without jumping to tools. Give each problem a permanent ID: PRB-1, PRB-2... -->
+| ID | Problem statement | Root cause / Failure mode | Affects |
+| :--- | :--- | :--- | :--- |
+| PRB-1 | {Specific hurdle or pain} | {Technical obstacle or root cause} | {R-n, C-n, A-n} |
 
-## 3. Approach
+## 2. Evaluation criteria (CR-1, CR-2...)
+<!-- Define measurable criteria with permanent IDs before surveying solutions. -->
+| ID | Criterion | Target & Measurement | Addresses |
+| :--- | :--- | :--- | :--- |
+| CR-1 | {Measurable criterion} | {Target metric and scale} | {PRB-n} |
+
+## 3. Acceptance criteria
+<!-- The observable deliverables of this specific task, numbered 1, 2, 3... -->
+- [ ] 1. {An observable outcome: a document section filled, a decision recorded, a number measured.}
+- [ ] 2. {A boundary or failure outcome; omit if not applicable.}
+
+## 4. Approach
+<!-- Survey broad solution space (SL-01, SL-02...), evaluate trade-offs against CR-n, and propose options (OPT-A, OPT-B...). Choices that need the owner (Tier C) are listed here as waiting. -->
 {How the task will be done and why; the options considered for any non-obvious choice. A choice that needs the owner (Constitution §2, Tier C) is listed here as waiting.}
 
-## 4. Output
+## 5. Output
 | File or place | Change |
 | :--- | :--- |
 | {path, or an outside place such as the YouTube channel, by name} | {what, and why} |
 
-## 5. Verification
+## 6. Verification
 {Each acceptance criterion with how it is checked and the expected result. Record checks not yet done as Not done.}
 
 ## Notes (written when done)

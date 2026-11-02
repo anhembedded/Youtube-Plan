@@ -23,6 +23,8 @@ A reader must not need the context of the conversation to understand a document:
 | ID format | Item | Home |
 |--------|------|------|
 | P1 | Pain | Clarify §1.2 (or an epic charter) |
+| PRB-1 | Sub-problem / Technical hurdle | Discover, Benchmark or Task problem decomposition |
+| CR-1 | Evaluation criterion | Discover, Benchmark or Task evaluation framework |
 | O1 | Objective | Clarify §2.2 (or an epic charter) |
 | DL1 | Deliverable | Clarify §3 (or an epic charter) |
 | G1 | Grey area | Clarify §4 (or an epic charter) |
@@ -33,6 +35,7 @@ A reader must not need the context of the conversation to understand a document:
 | SH-1 | Stakeholder | Stakeholders |
 | DS-1 | Discover item (finding or unknown) | Discover (project or epic) |
 | SL-1 | Solution candidate (a niche, format or tool option) | Discover, solution landscape |
+| OPT-A | Solution option / bundle | Discover, Decisions or Benchmark proposals |
 | TR-1 | Trap (a way the project fails) | Discover, solution landscape |
 | SRC-1 | Source (the owners' words, a policy page, article, competitor channel, source story) | `Docs/README.md` §7, the only source register |
 | S-1 | Spike (a timeboxed experiment) | De-risk (project or epic), one file each |
@@ -56,6 +59,11 @@ A reader must not need the context of the conversation to understand a document:
 10. **Every tagged item is picked up** in the document of its phase (for Discover, `Docs/Project-Management/Discover/Discover.md`) and, if it is a question, in the register.
 11. **Targets are examples until confirmed.** Mark them `e.g.` and tag the phase that sets them. Do not invent numbers or dates (subscribers, views, income). If a deadline or budget does not exist, say so and cite where it is recorded.
 12. **A requirement states an outcome, not a solution.** Candidate solutions (a niche, a tool, a format) are options in a decision record, not part of an objective.
+12a. **Problem-Criteria-Solution Separation & ID Rigor:** Never introduce, name or pre-bake tools/solutions inside the problem statement. In every research, task, benchmark, discover, or decision document:
+    - (a) Decompose problems into explicit permanent IDs (`PRB-1`, `PRB-2`...) stating only the pain, hurdle, technical obstacle or risk.
+    - (b) Establish measurable evaluation criteria with permanent IDs (`CR-1`, `CR-2`...) BEFORE surveying tools or answers.
+    - (c) Survey a broad solution space across manual, outsourcing, open-source, and commercial AI with permanent IDs (`SL-01`, `SL-02`...).
+    - (d) Evaluate trade-offs objectively against `CR-n` before selecting or proposing bundles/options (`OPT-A`, `OPT-B`...).
 
 ## 4. Presentation
 
