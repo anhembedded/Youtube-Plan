@@ -30,7 +30,7 @@ The rules behind these terms are stated, with sources and dates, in Clarify C5. 
 ## 3. Project terms
 | Term | Meaning |
 | :--- | :--- |
-| **The owners** | The owner and the partner, who approve together (Clarify C7). "The owner" alone means SH-1. See [Stakeholders](../Project-Management/Stakeholders.md). |
+| **The owner** | The single project owner (GitHub `anhembedded`, SH-1), who approves all gates and decisions alone (Clarify C7). See [Stakeholders](../Project-Management/Stakeholders.md). |
 | **Gate** | A checkpoint at the end of a step (Clarify, Discover, De-risk, Plan, Implement, Validate). See [Approach §5](../Project-Management/Initiation-phase/Approach.md#5-gates-and-exit-criteria). |
 | **Growth model** | The chain of signals by which a video reaches viewers: impressions → click-through rate → watch time and retention → recommendations → subscribers and watch hours. Each link is a hypothesis until measured on the channel (Clarify G7). |
 | **Source register** | The list of every source a fact comes from (SRC-n), in the [index](../README.md#7-source-register). |
@@ -42,4 +42,6 @@ The rules behind these terms are stated, with sources and dates, in Clarify C5. 
 | **Proposal** | A request for new scope that waits for the owner's yes or no (PRO-nnn). |
 
 ## 4. Retired terms
-None yet.
+| Term | Retired date | Why retired | Replacement |
+| :--- | :--- | :--- | :--- |
+| **The owners** | 2026-11-02 | Transitioned from 2-person project to solo owner project (D-001) | The owner |

@@ -21,7 +21,7 @@
 | Grey areas G1–G7 with evidence | 0 of 7 | 7 of 7 |
 | Epic roadmap for Gates 5–6 | None | Written in the Plan document |
 
-On 2026-10-29, after two rounds of answers, the Gate 1 questions are answered or carried forward to the gate that needs them (Q-005, Q-009); Q-010 (how the partner approves) is new.
+On 2026-10-29, after two rounds of answers, the Gate 1 questions are answered or carried forward to the gate that needs them (Q-005, Q-009). On 2026-11-02, the project transitioned to solo owner; Q-010 is closed as obsolete.
 
 ## 3. Child tasks, ordered by risk
 Only the next gate is planned in detail. B, C and D are sliced when the gate before them passes.
@@ -36,7 +36,7 @@ Only the next gate is planned in detail. B, C and D are sliced when the gate bef
 ## 4. Phase exit criteria
 | Phase | Required outcome | Evidence required to close |
 | :--- | :--- | :--- |
-| Gate 1 Clarify | Both owners approve the charter | [Approach §5](../../../Docs/Project-Management/Initiation-phase/Approach.md#5-gates-and-exit-criteria), Gate 1 row; the approvals table |
+| Gate 1 Clarify | The owner approves the charter | [Approach §5](../../../Docs/Project-Management/Initiation-phase/Approach.md#5-gates-and-exit-criteria), Gate 1 row; the approvals table |
 | Gate 2 Discover | Every Discover item has a finding or is passed to De-risk | Approach §5, Gate 2 row |
 | Gate 3 De-risk | Every very-high risk has a spike verdict or an accepted response | Approach §5, Gate 3 row |
 | Gate 4 Plan | Milestones and epic roadmap written from the Gate 3 evidence | Approach §5, Gate 4 row |
@@ -45,4 +45,5 @@ Only the next gate is planned in detail. B, C and D are sliced when the gate bef
 Producing videos for publication, setting up the channel and the production workflow: these belong to the epics that Gate 4 plans.
 
 ## Notes (newest first)
+- **2026-11-02** — Transitioned to solo owner; partner removed, Q-010 closed as obsolete.
 - **2026-10-29** — Epic created; EPIC-001A started.

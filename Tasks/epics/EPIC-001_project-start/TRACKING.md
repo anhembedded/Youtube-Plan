@@ -56,6 +56,7 @@ gantt
 | 2026-10-29 | EPIC-001A | Two rounds of questions answered; Clarify v0.2 written; waiting for both owners' approval. |
 | 2026-10-30 | EPIC-001A | Clarify v0.3: P3 and G7 (how a channel grows); assumption log and source register added to the index. |
 | 2026-10-30 | EPIC-001A | Clarify v0.4: YouTube's rules checked against seven official pages (SRC-3 to SRC-9); the 2027 threshold for new channels doubles; Q-011 asks which tier counts as monetized. |
+| 2026-11-02 | EPIC-001A | Transition to solo project (partner removed, C7 amended, Q-010 closed). Clarify v0.5 written. |
 
 ---
 
@@ -64,4 +65,4 @@ gantt
 | Blocker or dependency | Tasks affected | Resolution / owner | Status |
 | :--- | :--- | :--- | :--- |
 | Answers to Q-001 to Q-009 | EPIC-001A | The owner | ✅ Resolved: answered or carried forward, 2026-10-29 |
-| Both owners approve Clarify §7; how the partner records it (Q-010) | EPIC-001A | The owner and the partner | 🟡 Open |
+| The owner approves Clarify §7 | EPIC-001A | The owner | 🟡 Open |

@@ -35,7 +35,7 @@ def read(path):
 def md_files(*patterns):
     out = []
     for p in patterns:
-        out += [os.path.relpath(f, ROOT) for f in glob.glob(os.path.join(ROOT, p), recursive=True)]
+        out += [os.path.relpath(f, ROOT).replace("\\", "/") for f in glob.glob(os.path.join(ROOT, p), recursive=True)]
     return sorted(set(out))
 
 
@@ -63,7 +63,7 @@ def check_links(files):
         for target, anchor in re.findall(r"\]\(([^)#\s]*)(#[^)\s]*)?\)", text):
             if target.startswith(("http://", "https://", "mailto:")) or "{" in target:
                 continue
-            dest = os.path.normpath(os.path.join(os.path.dirname(f), urllib.parse.unquote(target))) if target else f
+            dest = os.path.normpath(os.path.join(os.path.dirname(f), urllib.parse.unquote(target))).replace("\\", "/") if target else f
             if not os.path.exists(os.path.join(ROOT, dest)):
                 fail(f, f"broken link -> {target}")
             elif anchor and dest.endswith(".md") and anchor[1:] not in anchors(dest):
@@ -109,18 +109,18 @@ def check_assumption_log():
 def check_maps():
     index = read(INDEX)
     for f in md_files("Docs/Project-Management/**/*.md", "Docs/Decisions/**/*.md", "Docs/VOCABULARY/*.md"):
-        rel = os.path.relpath(f, "Docs").replace(" ", "%20")
+        rel = os.path.relpath(os.path.join(ROOT, f), os.path.join(ROOT, "Docs")).replace("\\", "/").replace(" ", "%20")
         if f"({rel})" not in index and f"({rel}#" not in index:
             fail(INDEX, f"document map or decision log does not link {f}")
     board = read(BOARD)
     for epic in sorted(glob.glob(os.path.join(ROOT, "Tasks/epics/EPIC-*/README.md"))):
-        rel = os.path.relpath(epic, os.path.join(ROOT, "Tasks"))
+        rel = os.path.relpath(epic, os.path.join(ROOT, "Tasks")).replace("\\", "/")
         if f"({rel})" not in board:
-            fail(BOARD, f"board does not list {os.path.relpath(epic, ROOT)}")
+            fail(BOARD, f"board does not list {os.path.relpath(epic, ROOT).replace(chr(92), '/')}")
     for pro in sorted(glob.glob(os.path.join(ROOT, "Tasks/proposal/PRO-*.md")) + glob.glob(os.path.join(ROOT, "Tasks/backlog/TASK-*.md"))):
-        rel = os.path.relpath(pro, os.path.join(ROOT, "Tasks"))
+        rel = os.path.relpath(pro, os.path.join(ROOT, "Tasks")).replace("\\", "/")
         if f"({rel})" not in board:
-            fail(BOARD, f"board does not list {os.path.relpath(pro, ROOT)}")
+            fail(BOARD, f"board does not list {os.path.relpath(pro, ROOT).replace(chr(92), '/')}")
 
 
 AI_WORDS = re.compile(r"\b(constitution|tier [abc]|skills?|hats?|invariant)\b", re.I)
@@ -174,7 +174,7 @@ def main():
     parser.add_argument("--extract-mermaid", metavar="DIR", help="also write every Mermaid block to DIR for rendering")
     args = parser.parse_args()
 
-    all_md = md_files("Docs/**/*.md", "Tasks/**/*.md", ".claude/**/*.md", "*.md")
+    all_md = md_files("Docs/**/*.md", "Tasks/**/*.md", ".claude/**/*.md", ".agents/**/*.md", "*.md")
     # Project documents: written for people; the method notes in Project-Process are generic reference.
     project = [f for f in md_files("Docs/**/*.md", "Tasks/**/*.md") if not f.startswith("Docs/Project-Process/")]
 

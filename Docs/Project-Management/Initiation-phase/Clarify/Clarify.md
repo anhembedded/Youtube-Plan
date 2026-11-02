@@ -3,17 +3,17 @@
 ## At a glance
 | Item | Content |
 | :--- | :--- |
-| Problem | The owners want an income from a YouTube channel. They have not yet decided what to publish, in which language or format, or with which tools, and do not yet know how a channel grows on YouTube. |
+| Problem | The owner wants an income from a YouTube channel. He has not yet decided what to publish, in which language or format, or with which tools, and does not yet know how a channel grows on YouTube. |
 | Objective | A new channel, monetized, that publishes Chinese stories remade with an original script and an AI voice, produced by a repeatable workflow (§2.2). |
 | Not done | Re-uploading or lightly editing other people's videos; storing videos in this repository; growing the income after monetization, which is ongoing operation (§4). |
-| Limits | Remake, never copy (C1); both owners approve (C7); YouTube's rules, checked 2026-10-30: a new channel applying from 2027-02-01 needs 8,000 watch hours in 365 days or 20 million Shorts views in 90 days, and readings of material the channel did not create are not monetized (C5); budget, time and deadline are still to be set by the owners (C2–C4). |
+| Limits | Remake, never copy (C1); the owner approves (C7); YouTube's rules, checked 2026-10-30: a new channel applying from 2027-02-01 needs 8,000 watch hours in 365 days or 20 million Shorts views in 90 days, and readings of material the channel did not create are not monetized (C5); budget, time and deadline are still to be set by the owner (C2–C4). |
 | Done when | The channel is accepted into the YouTube Partner Program and the production workflow is written and repeatable: AC1, AC3 and AC4 (§6.1). |
-| Waiting for | Both owners' approval of this charter (§7); Q-005, Q-009, Q-010 and Q-011 stay open ([register](../../../README.md#5-open-question-register)). |
-| Next | Discover (Gate 2), after both owners approve. |
+| Waiting for | The owner's approval of this charter (§7); Q-005, Q-009 and Q-011 stay open ([register](../../../README.md#5-open-question-register)). |
+| Next | Discover (Gate 2), after the owner approves. |
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.4 (Draft, for approval) |
+| Version | 0.5 (Draft, for approval) |
 | Origin | The owner, 2026-10-29: *"I want to make money by creating a youtube channel, the content i want to post is AI story copy from some social media on China."* Refined the same day: the stories are remade with the owner's own script and an AI voice, not copied (answer "(c)"). |
 
 **Revision history**
@@ -24,33 +24,34 @@
 | 0.2 | 2026-10-29 | Assistant, for the owner | The owner's two rounds of answers: a partner who approves equally (C7), budget, time and deadline left to the owners (C2–C4), the end of the project set to monetization plus a repeatable workflow (AC2 withdrawn), translation needed (A4), a new channel (DL1, A5) |
 | 0.3 | 2026-10-30 | Assistant, for the owner | The owners do not yet know how a channel grows on YouTube (P3, G7); facts cite the source register, and every assumption is in the assumption log of the index |
 | 0.4 | 2026-10-30 | Assistant, for the owner | YouTube's rules checked against official pages (SRC-3 to SRC-9): C5 stated as facts; A1, A2 and A5 sharpened; the tier that counts as "monetized" asked (Q-011) |
+| 0.5 | 2026-11-02 | Assistant, for the owner | Project updated to solo owner: removed the partner; updated C7 (owner approves alone); closed Q-010; updated A3, A4, A5, and §7 |
 
-**How to read this document.** Every statement is a **Fact** (with its source), an **Assumption** (with how it will be checked) or an **Open question** (with who answers). A `TODO` with no phase is decided now, in Clarify, by the owners. A `TODO → Discover phase`, `→ De-risk phase` or `→ Plan phase` is answered later, in that phase. Targets marked *e.g.* are examples until the owners confirm them. **The owners** means the owner and the partner together ([Stakeholders](../../Stakeholders.md)). A fact cites its source by ID (SRC-n) from the [source register](../../../README.md#7-source-register); every assumption is also listed in the [assumption log](../../../README.md#6-assumption-log).
+**How to read this document.** Every statement is a **Fact** (with its source), an **Assumption** (with how it will be checked) or an **Open question** (with who answers). A `TODO` with no phase is decided now, in Clarify, by the owner. A `TODO → Discover phase`, `→ De-risk phase` or `→ Plan phase` is answered later, in that phase. Targets marked *e.g.* are examples until the owner confirms them. **The owner** means GitHub `anhembedded` ([Stakeholders](../../Stakeholders.md)). A fact cites its source by ID (SRC-n) from the [source register](../../../README.md#7-source-register); every assumption is also listed in the [assumption log](../../../README.md#6-assumption-log).
 
 ---
 
 ## 1. Problem
 
 ### 1.1 Background
-The owner and a partner want to start a new YouTube channel to earn money (Fact, SRC-1: "Me + a partner", "Equal partner, both approve", "Start from zero"). The content is stories found on Chinese social media, remade in the owners' own words and voiced by an AI voice (Fact, SRC-1). Neither owner reads Chinese, so every story is read through translation (Fact, SRC-1: "No, translation needed"). This repository manages the project: plans, decisions, research and tracking. It holds no videos (Fact, SRC-1). How the work is organised is set out in [PRO-001](../../../../Tasks/proposal/PRO-001.md).
+The owner wants to start a new YouTube channel to earn money (Fact, SRC-1: "Start from zero", amended 2026-11-02: solo project, partner removed). The content is stories found on Chinese social media, remade in the owner's own words and voiced by an AI voice (Fact, SRC-1). The owner does not read Chinese, so every story is read through translation (Fact, SRC-1: "No, translation needed"). This repository manages the project: plans, decisions, research and tracking. It holds no videos (Fact, SRC-1). How the work is organised is set out in [PRO-001](../../../../Tasks/proposal/PRO-001.md).
 
 ### 1.2 Pains
 | ID | Pain | Evidence |
 | :--- | :--- | :--- |
-| P1 | The owners have no income from YouTube and want one. | Fact, SRC-1 |
-| P2 | The owners have not decided the story genre, the language and audience, or the video format, so there is nothing concrete to produce yet. | Fact, SRC-1: "Not decided" to each |
-| P3 | The owners do not yet know how a channel grows on YouTube: which signals make YouTube recommend a video, and what makes a video succeed. | Fact, SRC-2 |
+| P1 | The owner has no income from YouTube and wants one. | Fact, SRC-1 |
+| P2 | The owner has not decided the story genre, the language and audience, or the video format, so there is nothing concrete to produce yet. | Fact, SRC-1: "Not decided" to each |
+| P3 | The owner does not yet know how a channel grows on YouTube: which signals make YouTube recommend a video, and what makes a video succeed. | Fact, SRC-2 |
 
 ## 2. Objectives
 
 ### 2.1 Requirement versus solution
-The requirement is **a monetized YouTube channel built on remade Chinese stories, with a way of producing them that the owners can repeat**. The genre, language, format, tools and income streams are candidate solutions. They are examined in Discover and De-risk; none is chosen here (§4).
+The requirement is **a monetized YouTube channel built on remade Chinese stories, with a way of producing them that the owner can repeat**. The genre, language, format, tools and income streams are candidate solutions. They are examined in Discover and De-risk; none is chosen here (§4).
 
 ### 2.2 Objectives
 | ID | Objective (outcome) | Measure and target | Addresses |
 | :--- | :--- | :--- | :--- |
-| O1 | The channel is monetized. | Monetization status. Target: accepted into the YouTube Partner Program (Fact, SRC-1: "Monetized + repeatable"). By when: `TODO` — the owners (Q-008). | P1, P3 |
-| O2 | Videos are produced by a repeatable workflow that fits the owners' time and budget. | Hours and cost per video. Target: within C2 and C3; real values `TODO → De-risk phase` (pilot video). | P1 |
+| O1 | The channel is monetized. | Monetization status. Target: accepted into the YouTube Partner Program (Fact, SRC-1: "Monetized + repeatable"). By when: `TODO` — the owner (Q-008). | P1, P3 |
+| O2 | Videos are produced by a repeatable workflow that fits the owner's time and budget. | Hours and cost per video. Target: within C2 and C3; real values `TODO → De-risk phase` (pilot video). | P1 |
 | O3 | Genre, language, format and tools are chosen on evidence, not guessed. | Number of the grey areas G1–G4 settled by an accepted decision record. Target: 4 of 4 before production starts. | P2 |
 
 Income after monetization is tracked during ongoing operation; it is not a target of this project (Fact, SRC-1).
@@ -71,7 +72,7 @@ Income after monetization is tracked during ongoing operation; it is not a targe
 
 **Out of scope:**
 - Re-uploading, translating or lightly editing someone else's video (C1).
-- Storing videos, audio or project files of the videos in this repository (C6); they live in the owners' own storage.
+- Storing videos, audio or project files of the videos in this repository (C6); they live in the owner's own storage.
 - Growing the income after monetization. That is ongoing operation, which starts when this project ends.
 
 | ID | Grey area (open choice) | Candidates | Settled by |
@@ -90,12 +91,12 @@ Income after monetization is tracked during ongoing operation; it is not a targe
 | ID | Constraint | Source | Affects |
 | :--- | :--- | :--- | :--- |
 | C1 | **Remake, never copy.** A source story is used only as an idea. The script is original, the voice is an AI voice, and the source's footage, images, voice, music and text are not reused. The source of every story is recorded. | Fact, SRC-1 (answer "(c)") | O2, DL2, G5, A1, A2, R-1, R-2, Q-009 |
-| C2 | Budget per month for tools: not set. The owners set it; until then no money is spent (C7). | SRC-1: "Not decided yet" (Q-002). Owners to decide, at the latest at the Plan gate. | O2, G4, R-4 |
-| C3 | The owners' time per week: not set. The pilot video measures the real hours per video. | SRC-1: "Not decision" (Q-003). Owners to decide, at the latest at the Plan gate. | O2, A3, R-3 |
-| C4 | Deadline for the project: none yet. Every gate has its own time-box or stop rule instead ([Approach §5](../Approach.md#5-gates-and-exit-criteria)). | SRC-1: "Not decided yet" (Q-008). Owners to decide, at the latest at the Plan gate. | O1, AC1 |
+| C2 | Budget per month for tools: not set. The owner sets it; until then no money is spent (C7). | SRC-1: "Not decided yet" (Q-002). Owner to decide, at the latest at the Plan gate. | O2, G4, R-4 |
+| C3 | The owner's time per week: not set. The pilot video measures the real hours per video. | SRC-1: "Not decision" (Q-003). Owner to decide, at the latest at the Plan gate. | O2, A3, R-3 |
+| C4 | Deadline for the project: none yet. Every gate has its own time-box or stop rule instead ([Approach §5](../Approach.md#5-gates-and-exit-criteria)). | SRC-1: "Not decided yet" (Q-008). Owner to decide, at the latest at the Plan gate. | O1, AC1 |
 | C5 | YouTube's rules for monetization: the thresholds a new channel must reach, reused content, inauthentic content, and disclosure of AI-made content. Details below the table. | Fact, SRC-3 to SRC-6, checked 2026-10-30 | O1, DL1, A1, A5, R-1, R-6, R-7, Q-005, Q-009, Q-011 |
 | C6 | This repository holds project management only; no videos. | Fact, SRC-1 | DL2 |
-| C7 | **Both owners approve.** The owner and the partner both approve every gate and every decision that spends money, creates an account, publishes, uses someone else's material, or changes scope, acceptance, budget or deadline. | Fact, SRC-1: "Equal partner, both approve" | §7, AC1, C2, Q-010 |
+| C7 | **The owner approves.** The owner approves every gate and every decision that spends money, creates an account, publishes, uses someone else's material, or changes scope, acceptance, budget or deadline. | Fact, SRC-1, amended 2026-11-02: solo project | §7, AC1, C2 |
 
 **C5 in detail** (YouTube's official pages, all checked 2026-10-30; re-checked at every gate because the rules change):
 - **a. Thresholds.** Ad revenue today needs 1,000 subscribers plus 4,000 qualified watch hours in 12 months or 10 million qualified Shorts views in 90 days (Fact, SRC-3). For channels applying for the first time from 2027-02-01, the bar is 8,000 qualified watch hours in 365 days or 20 million qualified Shorts views in 90 days; channels already in the program keep their status (Fact, SRC-4). A lower tier of 500 subscribers, 3 public uploads in 90 days and 3,000 watch hours (or 3 million Shorts views) unlocks fan funding and shopping but no ad revenue, in some countries (Fact, SRC-9). Meeting a threshold does not guarantee acceptance; review takes about a month (Fact, SRC-3).
@@ -108,9 +109,9 @@ Income after monetization is tracked during ongoing operation; it is not a targe
 | :--- | :--- | :--- | :--- |
 | A1 | Videos of remade stories with an original script and an AI voice are not judged as "readings of other materials" or as mass-produced template content (C5 b, c), and can be accepted for monetization. | The policy text is known (SRC-5). Discover: how channels of this kind are judged in practice. De-risk and production: the outcome of a real review. | Open |
 | A2 | Using a story as an idea only, and remaking it under C1, does not lead to copyright claims. | Partly supported: ideas are not protected by copyright (SRC-8); credit or permission guarantee nothing (SRC-5, SRC-8). Discover: how close a retelling may follow a story. Later: claims received. | Open |
-| A3 | One video can be produced within the owners' weekly time (C3). | De-risk: a pilot video, with hours and cost recorded. | Open |
-| A4 | Machine translation keeps enough of a Chinese story's meaning to remake it well, since neither owner reads Chinese. | Discover: compare translation tools on sample stories. De-risk: the pilot video's story checked for meaning. | Open |
-| A5 | A new channel can reach the ad-revenue threshold for new applicants (C5 a: 1,000 subscribers and 8,000 watch hours in 365 days, or 20 million Shorts views in 90 days) with the owners' time and the chosen format. | Thresholds known (SRC-3, SRC-4). De-risk: the pilot's numbers. Production: the channel's real growth. | Open |
+| A3 | One video can be produced within the owner's weekly time (C3). | De-risk: a pilot video, with hours and cost recorded. | Open |
+| A4 | Machine translation keeps enough of a Chinese story's meaning to remake it well, since the owner does not read Chinese. | Discover: compare translation tools on sample stories. De-risk: the pilot video's story checked for meaning. | Open |
+| A5 | A new channel can reach the ad-revenue threshold for new applicants (C5 a: 1,000 subscribers and 8,000 watch hours in 365 days, or 20 million Shorts views in 90 days) with the owner's time and the chosen format. | Thresholds known (SRC-3, SRC-4). De-risk: the pilot's numbers. Production: the channel's real growth. | Open |
 
 ## 6. Acceptance
 
@@ -119,7 +120,7 @@ The project is done when AC1, AC3 and AC4 are met (Fact, SRC-1: "Monetized + rep
 
 | ID | Criterion | Metric | Target | How measured |
 | :--- | :--- | :--- | :--- | :--- |
-| AC1 | The channel is monetized. | Partner Program status | Accepted with ad revenue (the tier is to be confirmed: Q-011). By when: `TODO` — the owners (Q-008) | YouTube Studio |
+| AC1 | The channel is monetized. | Partner Program status | Accepted with ad revenue (the tier is to be confirmed: Q-011). By when: `TODO` — the owner (Q-008) | YouTube Studio |
 | AC2 | *Withdrawn in v0.2:* an income target. Income is tracked during ongoing operation instead (§2.2). | — | — | — |
 | AC3 | Videos can be produced end to end with a written, repeatable workflow, within the limits. | Hours and cost per video; the workflow and checklist exist (DL2) | Within C2 and C3 | The production log of the pilot video and later videos |
 | AC4 | The channel's main choices are made on evidence. | G1–G4 settled by accepted decision records | 4 of 4 | Decision log in the [index](../../../README.md#4-decision-log) |
@@ -127,11 +128,10 @@ The project is done when AC1, AC3 and AC4 are met (Fact, SRC-1: "Monetized + rep
 **Trace.** P1, P3 → O1 → DL1 → AC1. P1 → O2 → DL2 → AC3. P2 → O3 → DL3 → AC4.
 
 ## 7. Approval
-Approval of the scope and constraints, to proceed to Discover. It is not a choice of genre, language, format or tool. Both owners approve (C7); how the partner records the approval is Q-010.
+Approval of the scope and constraints, to proceed to Discover. It is not a choice of genre, language, format or tool. The owner approves (C7).
 
 | Name | Role | Decision | Date |
 | :--- | :--- | :--- | :--- |
-| The owner | Owner | Pending | Pending |
-| The partner | Owner (equal partner) | Pending | Pending |
+| The owner (GitHub `anhembedded`) | Owner | Pending | Pending |
 
-**Next:** after both approvals, Discover (Gate 2) researches G1–G7, C5, A1, A2, A4 and A5. It is planned as the next task of [EPIC-001](../../../../Tasks/epics/EPIC-001_project-start/README.md).
+**Next:** after the owner's approval, Discover (Gate 2) researches G1–G7, C5, A1, A2, A4 and A5. It is planned as the next task of [EPIC-001](../../../../Tasks/epics/EPIC-001_project-start/README.md).
