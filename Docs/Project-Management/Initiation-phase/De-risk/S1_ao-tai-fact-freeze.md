@@ -73,7 +73,7 @@ Dữ liệu khoa học bắt buộc tích hợp vào lớp chuyển hóa `TRF-3`
 
 ## 6. Kết quả đối chiếu nguồn (2026-11-02)
 
-**Nguồn tìm được** (đăng ký trong source register, `Docs/README.md` §7):
+**Nguồn tìm được** (đăng ký trong source register, `Docs/README.md` §7). Báo chí trước, diễn đàn 8264.com sau:
 - SRC-32: Dương Thành Vãn Báo (羊城晚报, ycwb.com), 2021-05-06 — https://ycpai.ycwb.com/ycppad/content/2021-05/06/content_1642970.html
 - SRC-33: Hoa Thương Võng (华商网, hsw.cn), 2021-05-06 — https://news.hsw.cn/system/2021/0506/1321179.shtml
 - SRC-34: Sina Thiểm Tây (新浪陕西), 2021-05-07 — https://sx.sina.cn/news/xian/2021-05-07/detail-ikmyaawc3810169.d.html
@@ -87,19 +87,27 @@ Dữ liệu khoa học bắt buộc tích hợp vào lớp chuyển hóa `TRF-3`
 
 **Một nguồn khác nói** (Fact, SRC-34, SRC-35): hai trekker Nội Mông xuất phát ngày 2/5 từ Lão Huyện Thành, huyện Chu Chí, gặp thời tiết cực đoan ở **Nhị Gia Hải** (二爷海) trên núi Thái Bạch; **một người chết do mất nhiệt**.
 
-**Chưa thống nhất:** số người chết (1 hay 2), quê quán, và hai trường hợp trên có phải là một hay không. Chưa tìm được thông báo chính thức của chính quyền huyện Thái Bạch hay biên bản của đội cứu hộ.
+**Diễn đàn 8264.com nói** (bài của người dùng, đọc nguyên văn bản GBK ngày 2026-11-02; đây là lời kể lại, không phải báo cáo chính thức):
+- SRC-36 — bài tổng hợp ngày 2021-05-12 (https://bbs.8264.com/thread-5646728-1-1.html): *"2021年五一期间，目前已确认多人死亡，仍有人员处于失联。以上信息均来源于网络"* (dịp 1/5/2021 đã xác nhận nhiều người chết, vẫn có người mất liên lạc; thông tin lấy từ mạng). Bài cũng ghi độ cao: điểm xuất phát huyện Thái Bạch **1.740 m**, tháp mốc Ngao Sơn **3.475 m**, Thái Bạch Lương **3.523 m**, Bạt Tiên Đài **3.767 m**.
+- SRC-37 — nhật ký chuyến đi 23–26/5/2021 của *夜色-无边*, đăng 2021-10-26 (https://www.8264.com/youji/5666164.html): *"今年五一又有三位驴友在鳌太穿越中遇难，其中2800下撤溺水一人，拔仙台滑坠一人，徒步途中失温一人"* (dịp 1/5 năm nay có **3 người chết**: một người **chết đuối khi xuống từ trại 2800**, một người **trượt ngã ở Bạt Tiên Đài**, một người **mất nhiệt trên đường đi**); thêm một người Thượng Hải lạc trong sương mù trên tuyến Quang Lộc Bào Băng và mất liên lạc. Phần nhật ký ghi thời tiết **ngày 25/5** (không phải 2/5): mưa, tuyết, mưa đá và gió mạnh làm rách lều.
+- SRC-38 — bài của *xtnu2003*, đăng 2022-08-03 (https://www.8264.com/youji/5685356.html): *"2021年5月2日，两名来自内蒙古包头的驴友在秦岭鳌太线遭遇极端恶劣天气，其中一人不幸遇难。同一天，一名来自北京的女驴友穿越鳌太线时失温，下撤过河途中遇难。5月3日，一支13人的驴友队在穿越鳌太线时，一人失联，找到时已遇难。"* (ngày 2/5: hai người Bao Đầu gặp thời tiết cực xấu, một người chết; cùng ngày một nữ trekker Bắc Kinh mất nhiệt, chết khi qua sông lúc xuống núi; ngày 3/5: nhóm 13 người có một người mất liên lạc, khi tìm thấy đã chết).
+- Bài tổng hợp tai nạn dã ngoại năm 2021 của 8264 (thread 5670896) đòi đăng nhập, chưa đọc được.
+
+**Bức tranh ghép từ các nguồn** (Assumption, cần một nguồn chính thức để thành Fact): nhiều khả năng có **3 người chết** dịp 1/5/2021 — (1) một người Nội Mông/Bao Đầu mất nhiệt khoảng ngày 2/5 (báo ghi ở Nhị Gia Hải); (2) một nữ trekker Bắc Kinh mất nhiệt rồi bị nước cuốn khi qua sông lúc xuống núi, thi thể tìm thấy sáng 5/5; (3) một thành viên nhóm 13 người mất liên lạc từ 3/5, sau được tìm thấy đã chết (một nguồn 8264 nói là trượt ngã ở Bạt Tiên Đài). Không nguồn nào trong số này có bão tuyết -12°C, chôn vùi trong tuyết, hốc đá hay đội Lam Thiên.
+
+**Chưa thống nhất:** số người chết (báo 1–2, diễn đàn 3), quê quán, và cách chết của người thứ ba. Chưa tìm được thông báo chính thức của chính quyền huyện Thái Bạch hay biên bản của đội cứu hộ.
 
 **Đối chiếu từng mục của bảng cũ:**
 
 | Mục trong bảng cũ | Kết quả | Ghi chú |
 | :--- | :--- | :--- |
 | Vụ việc tháng 5/2021 trên tuyến Ngao Thái, có người chết | ✅ Khớp | SRC-32..35 |
-| Đỉnh Thái Bạch (Bạt Tiên Đài) 3.767 m; Ngao Sơn 3.475 m | 🟡 Gần đúng | Báo ghi Ngao Sơn **3.477 m**, Thái Bạch 3.767 m (SRC-32) |
+| Độ cao: xuất phát 1.740 m; Ngao Sơn 3.475 m; Bạt Tiên Đài 3.767 m | ✅ Khớp | Khớp bài 8264 (SRC-36). Báo ghi đỉnh Ngao Sơn 3.477 m (SRC-32): 3.475 m là tháp mốc |
 | Đội Cứu hộ **Lam Thiên** (Blue Sky) | ❌ Mâu thuẫn | Báo ghi **Đội cứu hộ Thự Quang** (SRC-32, SRC-33) |
 | Bão tuyết -12°C, tuyết dày 30 cm, gió cấp 9 | ❌ Không có nguồn | Báo chỉ ghi mưa đá và sương mù |
 | Dòng thời gian từng giờ (08:00, 14:30, 18:00, 22:00…) | ❌ Không có nguồn | Không nguồn nào có mốc giờ này |
 | "Tháp Nhĩ Hoàng" (塔儿黄) là tâm điểm thảm họa | ❌ Không có nguồn | Báo nêu **sông Thái Bạch** và **Nhị Gia Hải** |
-| 2 thi thể vùi trong tuyết (4/5) và nạn nhân thứ 3 trong hốc đá (5/5) | ❌ Mâu thuẫn | Báo: một nữ chết do bị nước cuốn khi qua sông, tìm thấy sáng 5/5; tổng 1–2 người chết |
+| 2 thi thể vùi trong tuyết (4/5) và nạn nhân thứ 3 trong hốc đá (5/5) | ❌ Mâu thuẫn | Số 3 người chết có thể đúng (SRC-37, SRC-38), nhưng cách chết khác hẳn: mất nhiệt, bị nước cuốn khi qua sông, trượt ngã — không ai bị vùi trong tuyết hay chui vào hốc đá |
 | "Biên bản pháp y", cởi đồ do ảo giác nhiệt, trốn hốc đá | ❌ Không có nguồn | Không nguồn nào nhắc tới; không được dùng như dữ kiện của vụ này |
 | Đại Gia Hải (大爷海) thuộc Ngao Sơn | ❌ Sai địa lý | Đại Gia Hải nằm gần đỉnh Thái Bạch, không thuộc Ngao Sơn — cần kiểm tra lại cả bảng §2 |
 | Bảng §4 (các giai đoạn hạ thân nhiệt) | 🟡 Kiến thức y khoa chung | Có thể dùng như phần giải thích chung nếu có nguồn y khoa; **không** được gán cho nạn nhân vụ này |
