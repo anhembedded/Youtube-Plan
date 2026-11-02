@@ -25,7 +25,8 @@
 - Chi phí thật đầu tiên của dự án: $1,1 (theo lời owner), ghi vào [S-4 §3](../Project-Management/Initiation-phase/De-risk/S4_pilot-assembly-timebox.md).
 - **Việc phải nhớ:** gói tự gia hạn thành $6 mỗi tháng sau tháng đầu nếu không hủy (theo giá niêm yết, SRC-27; chính sách gia hạn chưa kiểm tra). Owner quyết định giữ hay hủy sau pilot.
 - Kịch bản [S-2 v2](../Project-Management/Initiation-phase/De-risk/S2_pilot-script-voice.md) dài 11.045 ký tự (đếm cả khoảng trắng, đo trên văn bản kịch bản). Gói có 30.000 credit; một credit bằng bao nhiêu ký tự chưa kiểm tra, nên chưa biết gói có đủ cho vài lần thử hay không. Quy tắc: không tạo lại cả bài, chỉ tạo lại câu sai (TR-11).
-- Ảnh chụp màn hình của owner cho thấy sau lần thử đầu còn **39.042 credit**, mỗi lần tạo tối đa **10.000 ký tự**, và lần thử gồm Đoạn 01 và 02 (958 ký tự). Số credit trước khi thử chưa biết, nên chưa tính được một credit bằng bao nhiêu ký tự; số dư 39.042 cũng lớn hơn 30.000 trong giá niêm yết, lý do chưa rõ. `TODO → De-risk phase`: owner đọc số dư trước và sau một lần tạo.
+- **Quan sát đầu tiên (owner, 2026-11-02):** owner dán phần Act 0 của kịch bản (958 ký tự, gồm Đoạn 01 và 02 ở S-2 §6) và bấm tạo một lần; công cụ trả về hai bản mẫu (Generation 1 và 2). Số dư credit lúc đầu là khoảng 40.000 (theo lời owner, nhiều hơn 30.000 trong giá niêm yết, lý do chưa rõ), sau đó còn **39.042** (ảnh chụp màn hình). Phép tính: 40.000 − 39.042 = 958, đúng bằng số ký tự đã dán. Vậy **1 ký tự trừ 1 credit** ở model Eleven v4, và hai bản mẫu chỉ bị trừ một lần. Đây là **một phép đo**, và số dư đầu 40.000 là lời owner nhớ, chưa có ảnh chụp trước khi tạo; cần đo lại ở đoạn sau. Mỗi lần tạo tối đa 10.000 ký tự.
+- **Đánh giá của owner:** giọng Adam đọc ổn; bản Generation 1 được ưa hơn bản 2.
 - Công cụ ảnh và các công cụ khác vẫn chưa được duyệt.
 
 ## 4. Open questions

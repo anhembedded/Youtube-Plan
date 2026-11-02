@@ -55,7 +55,7 @@ Từ tổng này, owner kết luận hai điều: video đầu mất bao lâu, v
 | :--- | :--- | :---: | :--- | :--- |
 | Dịch và trích xuất dữ kiện | | | | |
 | Viết hoặc rà soát kịch bản | | | | |
-| Giọng đọc | ElevenLabs Starter (D-006) | 1,10 (theo lời owner, SRC-50) | chưa có hóa đơn trong repo | Ghi số credit đã dùng trên 30.000 credit của gói |
+| Giọng đọc | ElevenLabs Starter (D-006) | 1,10 (theo lời owner, SRC-50) | chưa có hóa đơn trong repo | Lần thử đầu: 958 ký tự trừ 958 credit (D-006); số dư còn 39.042, ghi tiếp số dư sau mỗi đoạn |
 | Bản đồ 3D (Earth Studio) | | | | |
 | Ảnh AI | | | | |
 | Phần mềm dựng | | | | |
