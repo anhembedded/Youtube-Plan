@@ -2,7 +2,7 @@
 
 - **Scope:** Project ([EPIC-001](../../Tasks/epics/EPIC-001_project-start/README.md), Gate 3 De-risk)
 - **Date:** 2026-11-02
-- **Status:** Accepted
+- **Status:** Superseded by [D-004](D-004_choose-new-pilot-case.md) (owner đổi sang phương án B cùng ngày)
 - **Decided by:** The owner (*"chọn a"*, chat 2026-11-02, SRC-39 — bản dịch: *"choose (a)"*)
 - **Answers:** Q-012
 
@@ -24,7 +24,7 @@
 | B. Chọn vụ khác có báo cáo chính thức đầy đủ hơn | Dữ kiện chắc hơn | Phải tìm và đối chiếu lại từ đầu | — |
 
 ## 3. Decision (Quyết định)
-🟢 Phương án A. Đầu vào duy nhất cho kịch bản là [S-1 §7](../Project-Management/Initiation-phase/De-risk/S1_ao-tai-fact-freeze.md#7-bảng-dữ-kiện-có-nguồn-v2-2026-11-02--đầu-vào-duy-nhất-cho-kịch-bản). Dữ kiện có nhãn Assumption chỉ được dùng kèm cách nói rõ mức chắc chắn; điều gì không có trong bảng thì không được khẳng định.
+🟢 Phương án A. Đầu vào duy nhất cho kịch bản là [S-1 §7](../Project-Management/Initiation-phase/De-risk/S1_ao-tai-fact-freeze.md) §7. Dữ kiện có nhãn Assumption chỉ được dùng kèm cách nói rõ mức chắc chắn; điều gì không có trong bảng thì không được khẳng định.
 
 ## 4. Consequences (Hệ quả)
 - Kịch bản S-2 phải viết lại phần sự vụ theo §7; cấu trúc 3 hồi và thông số âm thanh giữ nguyên.

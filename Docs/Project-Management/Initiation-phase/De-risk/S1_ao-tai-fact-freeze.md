@@ -114,9 +114,11 @@ Dữ liệu khoa học bắt buộc tích hợp vào lớp chuyển hóa `TRF-3`
 
 **Bước tiếp theo:** owner chọn một trong hai hướng (Q-012): (a) giữ vụ tháng 5/2021 và viết lại kịch bản chỉ từ các dữ kiện có nguồn ở trên (câu chuyện thật ít "điện ảnh" hơn: mưa đá, sương mù, một người mất nhiệt bị nước cuốn khi qua sông); hoặc (b) chọn một vụ khác có hồ sơ chính thức đầy đủ hơn, và lập bảng dữ kiện mới bắt đầu từ link nguồn.
 
-## 7. Bảng dữ kiện có nguồn (v2, 2026-11-02) — đầu vào duy nhất cho kịch bản
+## 7. Bảng dữ kiện có nguồn (v2, 2026-11-02) — vụ Ngao Thái 5/2021 (không dùng nữa, xem D-004)
 
-Owner chọn giữ vụ dịp 1/5/2021 và chỉ dùng dữ kiện có nguồn (Q-012, [D-003](../../../Decisions/D-003_keep-ao-tai-2021-sourced-facts.md)). Quy ước:
+> Owner ban đầu chọn giữ vụ này ([D-003](../../../Decisions/D-003_keep-ao-tai-2021-sourced-facts.md)), rồi đổi sang chọn vụ khác cùng ngày ([D-004](../../../Decisions/D-004_choose-new-pilot-case.md)). Bảng giữ lại làm lịch sử và làm mẫu cho cách lập bảng có nguồn.
+
+Quy ước:
 - **Fact** — có ít nhất một bài báo có link, hoặc hai nguồn độc lập nói giống nhau.
 - **Assumption** — chỉ có lời kể trên diễn đàn, hoặc các nguồn mâu thuẫn. Kịch bản được dùng nhưng phải nói rõ là "theo lời kể" hay "các báo cáo khác nhau".
 - Thứ không có trong bảng này thì kịch bản **không được khẳng định** là đã xảy ra.
@@ -141,3 +143,29 @@ Owner chọn giữ vụ dịp 1/5/2021 và chỉ dùng dữ kiện có nguồn (
 **Không có trong bảng (không được dùng):** mốc giờ cụ thể, nhiệt độ cụ thể, độ dày tuyết, tên hay tuổi nạn nhân, chi tiết pháp y, lời nói của nạn nhân, đội Lam Thiên, "Tháp Nhĩ Hoàng".
 
 **Còn thiếu để bảng chắc hơn:** thông báo chính thức của huyện Thái Bạch hoặc Chu Chí, và báo cáo của đội Thự Quang. Nếu tìm được, F-09, F-11 và F-12 có thể chuyển thành Fact.
+
+## 8. Đề xuất vụ mới cho pilot (2026-11-02) — chờ owner duyệt (Q-013)
+
+**Đề xuất: Thảm kịch giải chạy việt dã 100 km Hoàng Hà Thạch Lâm, Bạch Ngân, Cam Túc, ngày 22/5/2021** (白银景泰"5·22"黄河石林百公里越野赛).
+
+**Vì sao chọn vụ này:**
+- Có **báo cáo điều tra chính thức đầy đủ** của Tổ điều tra liên hợp Tỉnh ủy và Chính quyền tỉnh Cam Túc, ký ngày 24/6/2021, đăng trên website chính quyền tỉnh ngày 25/6/2021 (Fact, SRC-41, SRC-42). Báo cáo có 6 phần: thông tin giải, diễn biến (thời tiết, chuẩn bị, sự việc, cứu hộ), nguyên nhân, trách nhiệm, bài học, kiến nghị.
+- Dòng thời gian tính đến **từng phút**: xuất phát 9:00; mưa bắt đầu khoảng 10:30; tín hiệu cầu cứu GPS đầu tiên 11:50; khoảng 14:10 nhiều VĐV bỏ cuộc; 19:00 có 139 người an toàn và 33 người mất liên lạc; người cuối cùng được tìm thấy lúc 9:10 ngày 23/5 (Fact, SRC-41).
+- Có **số liệu đo được**: 172 VĐV xuất phát; **21 người chết, 8 người bị thương**, 151 người được đưa về; độ cao từng điểm kiểm soát (CP3 ở 2.230 m); gió giật cấp 8–9 ở đoạn CP2–CP3; nhiệt độ cảm nhận -5 đến -3°C quanh 12:00 (Fact, SRC-41, SRC-42).
+- Câu chuyện có chiều sâu ngoài thời tiết: báo cáo kết luận thời tiết **"chưa đạt tiêu chuẩn thời tiết cực đoan"** nhưng là "thời tiết ảnh hưởng lớn" với một cuộc đua 100 km; phần lớn VĐV mặc áo cộc tay, quần đùi; CP3 không có y tế và tiếp tế. Đây là bài học sinh tồn rõ ràng và có giá trị giáo dục.
+
+**So với phương án còn lại:**
+
+| Tiêu chí | Bạch Ngân 5/2021 (đề xuất) | Ngao Thái 5/2017 |
+| :--- | :--- | :--- |
+| Báo cáo chính thức | ✅ Báo cáo điều tra đầy đủ của tỉnh Cam Túc | ❌ Chưa tìm thấy; chỉ có thống kê chung 2012–2017 của hiệp hội leo núi |
+| Dòng thời gian | ✅ Từng phút | 🟡 Theo báo chí và diễn đàn |
+| Số người chết | ✅ 21, thống nhất | 🟡 Báo chí ghi 3 |
+| Rủi ro | 🟡 Vụ rất nổi tiếng: đã có nhiều video tiếng Anh, cần một góc nhìn riêng | 🟡 Nguồn rời rạc, giống vụ 5/2021 |
+
+**Lưu ý khi làm:**
+- Báo cáo có tên thật của nạn nhân và cán bộ. Bảng dữ kiện và kịch bản **không dùng tên nạn nhân** (tôn trọng người đã mất và gia đình) và không ghi dữ liệu cá nhân.
+- Vụ này là một **giải chạy có tổ chức**, không phải nhóm trekking tự phát. Nó vẫn nằm trong ngách AMN-1 (thảm họa sinh tồn), nhưng owner nên xác nhận.
+- Đã có nhiều kênh nói về vụ này, nên cần kiểm tra thêm ở bước Plan về mức độ trùng lặp nội dung (A1, R-1).
+
+**Nếu owner duyệt:** lập bảng dữ kiện mới (S-1 v3) chỉ từ báo cáo chính thức và các báo lớn, rồi làm lại kịch bản S-2 và bản đồ S-3 cho địa hình Hoàng Hà Thạch Lâm.

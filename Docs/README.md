@@ -24,7 +24,7 @@
 | [YouTube Policies Compliance](Project-Management/Initiation-phase/Discover/YouTube-Policies-Compliance.md) | 2 Discover | 1.0 Hoàn thành |
 | [Case Studies](Case-Studies/CS-001_avoiding-tool-first-thinking-trap.md) | Portfolio / Phỏng vấn | CS-001 & CS-002 Hoàn thành |
 | [De-risk](Project-Management/Initiation-phase/De-risk/De-risk.md) | 3 De-risk | 0.2 In progress |
-| [Spike S-1 (Ao Tai Fact Freeze)](Project-Management/Initiation-phase/De-risk/S1_ao-tai-fact-freeze.md) | 3 De-risk | Failed (bảng cũ); bảng dữ kiện có nguồn v2 ở §7 |
+| [Spike S-1 (Ao Tai Fact Freeze)](Project-Management/Initiation-phase/De-risk/S1_ao-tai-fact-freeze.md) | 3 De-risk | Failed; đề xuất vụ mới ở §8, chờ owner duyệt (Q-013) |
 | [Spike S-2 (Pilot Script & Voiceover)](Project-Management/Initiation-phase/De-risk/S2_pilot-script-voice.md) | 3 De-risk | Blueprint Ready — chưa có file audio |
 | [Spike S-3 (3D Maps & AI Visuals)](Project-Management/Initiation-phase/De-risk/S3_pilot-map-visual.md) | 3 De-risk | Blueprint Ready — chưa có clip/ảnh thật |
 | [Spike S-4 (Pilot Assembly & Timebox)](Project-Management/Initiation-phase/De-risk/S4_pilot-assembly-timebox.md) | 3 De-risk | Blueprint Ready — chờ owner bấm giờ |
@@ -49,7 +49,8 @@ Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nh�
 | :--- | :--- | :--- | :--- | :--- |
 | D-001 | Solo project: loại bỏ partner, một owner duy nhất phê duyệt toàn bộ gate và quyết định — [chi tiết](Decisions/D-001_solo-owner.md) | Governance, C7 | Accepted | 2026-11-02 |
 | D-002 | Chọn ngách AMN-1 (Extreme Survival & Uncharted Disasters, Tiếng Anh Global Tier 1) — [chi tiết](Decisions/D-002_select-amn1-extreme-survival-niche.md) | G1, G2, G3, G5, O3, AC4 | Accepted | 2026-11-02 |
-| D-003 | Pilot video giữ vụ Ngao Thái dịp 1/5/2021, chỉ dùng dữ kiện có nguồn (S-1 §7) — [chi tiết](Decisions/D-003_keep-ao-tai-2021-sourced-facts.md) | Gate 3, Q-012 | Accepted | 2026-11-02 |
+| D-003 | Pilot video giữ vụ Ngao Thái dịp 1/5/2021, chỉ dùng dữ kiện có nguồn (S-1 §7) — [chi tiết](Decisions/D-003_keep-ao-tai-2021-sourced-facts.md) | Gate 3, Q-012 | Superseded by D-004 | 2026-11-02 |
+| D-004 | Không làm vụ Ngao Thái 5/2021; chọn một vụ có báo cáo điều tra chính thức cho pilot — [chi tiết](Decisions/D-004_choose-new-pilot-case.md) | Gate 3, Q-012 | Accepted | 2026-11-02 |
 
 ## 5. Open-question register
 Câu trả lời được lấy trực tiếp từ owner trong chat ngày 2026-10-29 và 2026-11-02.
@@ -67,7 +68,8 @@ Câu trả lời được lấy trực tiếp từ owner trong chat ngày 2026-1
 | Q-009 | Owner có đặt ra giới hạn nào không (không lộ mặt, quy định khai báo AI)? | 3 | The owner | C1, C5 | Open, chưa hỏi; cần trước pilot video |
 | Q-010 | Partner ghi nhận phê duyệt bằng cách nào? | 1 | The owner | C7 | ⏹️ Closed (Không còn hiệu lực): Đã chuyển sang solo owner |
 | Q-011 | "Monetized" (AC1) là nhóm chia sẻ doanh thu quảng cáo (1.000 sub + 8.000 watch hours / 20M Shorts views từ 2027) hay nhóm Fan Funding (500 sub, không có tiền ads)? | 1 | The owner | C5, AC1 | ✅ Closed: Nhóm chia sẻ doanh thu quảng cáo (ad-revenue tier, xác nhận 2026-11-02) |
-| Q-012 | Pilot video: giữ vụ Ngao Thái 5/2021 và viết lại chỉ từ dữ kiện có nguồn (S-1 §6), hay chọn một vụ khác có hồ sơ chính thức đầy đủ hơn? | 3 | The owner | C1, A4 | ✅ Closed: *"chọn a"* (SRC-39, 2026-11-02) — giữ vụ này, chỉ dùng dữ kiện có nguồn ([D-003](Decisions/D-003_keep-ao-tai-2021-sourced-facts.md)) |
+| Q-012 | Pilot video: giữ vụ Ngao Thái 5/2021 và viết lại chỉ từ dữ kiện có nguồn, hay chọn một vụ khác có hồ sơ chính thức đầy đủ hơn? | 3 | The owner | C1, A4 | ✅ Closed: ban đầu *"chọn a"* (SRC-39, D-003), rồi đổi sang **(b)** cùng ngày (SRC-40, [D-004](Decisions/D-004_choose-new-pilot-case.md)) |
+| Q-013 | Owner có duyệt vụ Bạch Ngân 22/5/2021 (giải chạy 100 km Hoàng Hà Thạch Lâm, có báo cáo điều tra chính thức) làm đề tài pilot không? Đề xuất ở S-1 §8 | 3 | The owner | C1, A1 | Open |
 
 Các mục từ Clarify chuyển tiếp sang từng giai đoạn: G1–G7, C5, A1, A2, A4, A5 (Discover, một số chuyển De-risk); A3 (De-risk).
 
@@ -126,6 +128,9 @@ Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. R
 | SRC-37 | 8264.com, nhật ký chuyến 23–26/5/2021 của 夜色-无边, đăng 2021-10-26 — https://www.8264.com/youji/5666164.html | Forum post (firsthand trip; secondhand on May Day deaths) | Kiểm tra 2026-11-02 |
 | SRC-38 | 8264.com, bài của xtnu2003 "二人完美穿越鳌太线", đăng 2022-08-03 — https://www.8264.com/youji/5685356.html | Forum post (secondhand) | Kiểm tra 2026-11-02 |
 | SRC-39 | Owner trong chat: *"chọn a"* — giữ vụ Ngao Thái 5/2021, chỉ dùng dữ kiện có nguồn (Q-012) | The owner | 2026-11-02 |
+| SRC-40 | Owner trong chat: *"Tôi đồng ý với đánh giá của bạn và chọn phương án (b) cho Q-012. Không làm vụ Ngao Thái 5/2021 nữa vì tư liệu rời rạc và không thống nhất."* | The owner | 2026-11-02 |
+| SRC-41 | Báo cáo điều tra chính thức 白银景泰"5·22"黄河石林百公里越野赛公共安全责任事件调查报告 (Tổ điều tra liên hợp tỉnh Cam Túc, ký 2021-06-24), toàn văn do 澎湃新闻 đăng lại 2021-06-26 — https://m.thepaper.cn/newsDetail_forward_13321554 | Official report (via major media) | Kiểm tra 2026-11-02 |
+| SRC-42 | Cùng báo cáo, toàn văn đăng lại trên aqscls.com (trang của một luật sư an toàn sản xuất), 2021-06-26 — https://www.aqscls.com/2398.html | Official report (mirror) | Kiểm tra 2026-11-02 |
 
 ## 8. Case studies (Hồ sơ tình huống thực chiến)
 Nhật ký các tình huống phân tích đánh đổi chiến lược, quản trị rủi ro chính sách và xử lý bài toán kiến trúc thực tế. Được cấu trúc theo chuẩn STAR (Situation - Task - Action - Result) phục vụ portfolio chuyên môn và phỏng vấn nghề nghiệp (Senior PM / Product Lead).
