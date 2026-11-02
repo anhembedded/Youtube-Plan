@@ -1,7 +1,7 @@
 # EPIC-001 — Tracking
 
 - **Epic:** [README](README.md)
-- **Status:** 🟡 In progress (Gate 2 Discover next)
+- **Status:** 🟡 In progress (Gate 2 Discover)
 - **Target completion:** None — no deadline yet (Clarify C4, Q-008)
 - **Renders:** GitHub Markdown, VS Code Mermaid preview, or mermaid.live.
 
@@ -9,7 +9,7 @@
 
 ## 1. Schedule (Gantt)
 
-Durations of B, C and D are not estimated yet. Their bars show order only and are set when each task is sliced.
+Durations of C and D are not estimated yet. Their bars show order only and are set when each task is sliced.
 
 ```mermaid
 gantt
@@ -23,8 +23,10 @@ gantt
     Gate 1 approval                       :milestone, g1, 2026-11-02, 0d
 
     section Gate 2 Discover
-    EPIC-001B Discover (not estimated)    :active,    b, after g1, 3d
-    Gate 2                                :milestone, g2, after b, 0d
+    EPIC-001B1 Competitors & Genres       :done,      b1, 2026-11-02, 1d
+    EPIC-001B2 AI Tools Benchmark         :active,    b2, after b1, 1d
+    EPIC-001B3 YouTube Policies           :           b3, after b2, 1d
+    Gate 2                                :milestone, g2, after b3, 0d
 
     section Gate 3 De-risk
     EPIC-001C De-risk (not estimated)     :           c, after g2, 1d
@@ -42,7 +44,9 @@ gantt
 | Id | Task | Branch / PR | Risk | Status | Target / Merged |
 | :--- | :--- | :--- | :-: | :--- | :--- |
 | [EPIC-001A](completed/EPIC-001A_clarify.md) | Clarify — project charter approved | `claude/great-albattani-6cukhy` | 🟡 | 🟢 Done | 2026-11-02 |
-| EPIC-001B | Discover | — | 🔴 | 🔵 Planned | — |
+| [EPIC-001B1](completed/EPIC-001B1_competitors-genres.md) | Discover — Competitors & genres research | `claude/great-albattani-6cukhy` | 🟡 | 🟢 Done | 2026-11-02 |
+| EPIC-001B2 | Discover — AI tools benchmark & cost | — | 🔴 | 🔵 Planned | — |
+| EPIC-001B3 | Discover — YouTube policies & reused content | — | 🔴 | 🔵 Planned | — |
 | EPIC-001C | De-risk | — | 🔴 | 🔵 Planned | — |
 | EPIC-001D | Plan | — | 🟡 | 🔵 Planned | — |
 
@@ -58,6 +62,7 @@ gantt
 | 2026-10-30 | EPIC-001A | Clarify v0.4: YouTube's rules checked against seven official pages (SRC-3 to SRC-9); the 2027 threshold for new channels doubles; Q-011 asks which tier counts as monetized. |
 | 2026-11-02 | EPIC-001A | Transition to solo project (partner removed, C7 amended, Q-010 closed). Clarify v0.5 written. |
 | 2026-11-02 | EPIC-001A | Gate 1 charter approved by the owner; task completed. |
+| 2026-11-02 | EPIC-001B1 | Real competitor channel metrics and RPM data compiled in Discover.md; task completed. |
 
 ---
 

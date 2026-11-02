@@ -18,10 +18,10 @@
 | :-- | :-: | :-: |
 | Gates passed | 1 of 4 | 4 of 4 |
 | Owner questions open for Gate 1 | 0 | 0 |
-| Grey areas G1–G7 with evidence | 0 of 7 | 7 of 7 |
+| Grey areas G1–G7 with evidence | 3 of 7 (G1, G2, G7 drafted) | 7 of 7 |
 | Epic roadmap for Gates 5–6 | None | Written in the Plan document |
 
-On 2026-10-29, after two rounds of answers, the Gate 1 questions are answered or carried forward to the gate that needs them (Q-005, Q-009). On 2026-11-02, the project transitioned to solo owner; Q-010 closed as obsolete. On 2026-11-02, Gate 1 (Clarify) was approved by the owner.
+On 2026-10-29, after two rounds of answers, the Gate 1 questions are answered or carried forward to the gate that needs them (Q-005, Q-009). On 2026-11-02, the project transitioned to solo owner; Q-010 closed as obsolete. On 2026-11-02, Gate 1 (Clarify) was approved by the owner; Q-011 closed with ad-revenue tier.
 
 ## 3. Child tasks, ordered by risk
 Only the next gate is planned in detail. B, C and D are sliced when the gate before them passes.
@@ -29,8 +29,10 @@ Only the next gate is planned in detail. B, C and D are sliced when the gate bef
 | Id | Task | Depends on | Risk | Status |
 | :--- | :--- | :--- | :-: | :--- |
 | [EPIC-001A](completed/EPIC-001A_clarify.md) | Clarify — project charter approved (Gate 1) | None | 🟡 | ✅ Done (2026-11-02) |
-| EPIC-001B | Discover — research G1–G7, C5, A1, A2, A4, A5 (Gate 2) | EPIC-001A | 🔴 | Planned, next to slice |
-| EPIC-001C | De-risk — pilot video and other spikes (Gate 3) | EPIC-001B | 🔴 | Planned, not sliced |
+| [EPIC-001B1](completed/EPIC-001B1_competitors-genres.md) | Discover — Competitors & genres research (G1, G2, G5, G7) | EPIC-001A | 🟡 | ✅ Done (2026-11-02) |
+| EPIC-001B2 | Discover — AI tools benchmark & cost (G4, C2, A4) | EPIC-001B1 | 🔴 | Planned, next to slice |
+| EPIC-001B3 | Discover — YouTube policies & reused content mitigation (C5, A1, A2) | EPIC-001B2 | 🔴 | Planned |
+| EPIC-001C | De-risk — pilot video and other spikes (Gate 3) | EPIC-001B3 | 🔴 | Planned, not sliced |
 | EPIC-001D | Plan — milestones and epic roadmap (Gate 4) | EPIC-001C | 🟡 | Planned, not sliced |
 
 ## 4. Phase exit criteria
@@ -45,6 +47,7 @@ Only the next gate is planned in detail. B, C and D are sliced when the gate bef
 Producing videos for publication, setting up the channel and the production workflow: these belong to the epics that Gate 4 plans.
 
 ## Notes (newest first)
+- **2026-11-02** — EPIC-001B1 completed: real competitor metrics and RPM comparison documented in Discover.md.
 - **2026-11-02** — Gate 1 passed: Clarify charter approved by the owner; EPIC-001A marked done.
 - **2026-11-02** — Transitioned to solo owner; partner removed, Q-010 closed as obsolete.
 - **2026-10-29** — Epic created; EPIC-001A started.

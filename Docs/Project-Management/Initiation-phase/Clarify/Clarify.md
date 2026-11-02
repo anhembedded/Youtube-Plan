@@ -7,13 +7,13 @@
 | Objective | A new channel, monetized, that publishes Chinese stories remade with an original script and an AI voice, produced by a repeatable workflow (§2.2). |
 | Not done | Re-uploading or lightly editing other people's videos; storing videos in this repository; growing the income after monetization, which is ongoing operation (§4). |
 | Limits | Remake, never copy (C1); the owner approves (C7); YouTube's rules, checked 2026-10-30: a new channel applying from 2027-02-01 needs 8,000 watch hours in 365 days or 20 million Shorts views in 90 days, and readings of material the channel did not create are not monetized (C5); budget, time and deadline are still to be set by the owner (C2–C4). |
-| Done when | The channel is accepted into the YouTube Partner Program and the production workflow is written and repeatable: AC1, AC3 and AC4 (§6.1). |
-| Waiting for | None — charter is approved; Q-005, Q-009 and Q-011 stay open ([register](../../../README.md#5-open-question-register)). |
+| Done when | The channel is accepted into the YouTube Partner Program (ad-revenue tier) and the production workflow is written and repeatable: AC1, AC3 and AC4 (§6.1). |
+| Waiting for | None — charter is approved; Q-005 and Q-009 stay open ([register](../../../README.md#5-open-question-register)). |
 | Next | Discover (Gate 2) — research G1–G7, C5, A1, A2, A4, A5. |
 
 | Field | Value |
 | :--- | :--- |
-| Version | 1.0 (Approved) |
+| Version | 1.1 (Approved baseline, Q-011 resolved) |
 | Origin | The owner, 2026-10-29: *"I want to make money by creating a youtube channel, the content i want to post is AI story copy from some social media on China."* Refined the same day: the stories are remade with the owner's own script and an AI voice, not copied (answer "(c)"). |
 
 **Revision history**
@@ -26,6 +26,7 @@
 | 0.4 | 2026-10-30 | Assistant, for the owner | YouTube's rules checked against official pages (SRC-3 to SRC-9): C5 stated as facts; A1, A2 and A5 sharpened; the tier that counts as "monetized" asked (Q-011) |
 | 0.5 | 2026-11-02 | Assistant, for the owner | Project updated to solo owner: removed the partner; updated C7 (owner approves alone); closed Q-010; updated A3, A4, A5, and §7 |
 | 1.0 | 2026-11-02 | Assistant, for the owner | Approved by the owner (Gate 1 passed) |
+| 1.1 | 2026-11-02 | Assistant, for the owner | Q-011 closed: ad-revenue tier confirmed for AC1 |
 
 **How to read this document.** Every statement is a **Fact** (with its source), an **Assumption** (with how it will be checked) or an **Open question** (with who answers). A `TODO` with no phase is decided now, in Clarify, by the owner. A `TODO → Discover phase`, `→ De-risk phase` or `→ Plan phase` is answered later, in that phase. Targets marked *e.g.* are examples until the owner confirms them. **The owner** means GitHub `anhembedded` ([Stakeholders](../../Stakeholders.md)). A fact cites its source by ID (SRC-n) from the [source register](../../../README.md#7-source-register); every assumption is also listed in the [assumption log](../../../README.md#6-assumption-log).
 
@@ -51,7 +52,7 @@ The requirement is **a monetized YouTube channel built on remade Chinese stories
 ### 2.2 Objectives
 | ID | Objective (outcome) | Measure and target | Addresses |
 | :--- | :--- | :--- | :--- |
-| O1 | The channel is monetized. | Monetization status. Target: accepted into the YouTube Partner Program (Fact, SRC-1: "Monetized + repeatable"). By when: `TODO` — the owner (Q-008). | P1, P3 |
+| O1 | The channel is monetized. | Monetization status. Target: accepted into the YouTube Partner Program with ad revenue (Fact, SRC-1: "Monetized + repeatable", confirmed Q-011). By when: `TODO` — the owner (Q-008). | P1, P3 |
 | O2 | Videos are produced by a repeatable workflow that fits the owner's time and budget. | Hours and cost per video. Target: within C2 and C3; real values `TODO → De-risk phase` (pilot video). | P1 |
 | O3 | Genre, language, format and tools are chosen on evidence, not guessed. | Number of the grey areas G1–G4 settled by an accepted decision record. Target: 4 of 4 before production starts. | P2 |
 
@@ -121,7 +122,7 @@ The project is done when AC1, AC3 and AC4 are met (Fact, SRC-1: "Monetized + rep
 
 | ID | Criterion | Metric | Target | How measured |
 | :--- | :--- | :--- | :--- | :--- |
-| AC1 | The channel is monetized. | Partner Program status | Accepted with ad revenue (the tier is to be confirmed: Q-011). By when: `TODO` — the owner (Q-008) | YouTube Studio |
+| AC1 | The channel is monetized. | Partner Program status | Accepted with ad revenue (1,000 sub + 8,000 watch hours or 20M Shorts views; confirmed Q-011). By when: `TODO` — the owner (Q-008) | YouTube Studio |
 | AC2 | *Withdrawn in v0.2:* an income target. Income is tracked during ongoing operation instead (§2.2). | — | — | — |
 | AC3 | Videos can be produced end to end with a written, repeatable workflow, within the limits. | Hours and cost per video; the workflow and checklist exist (DL2) | Within C2 and C3 | The production log of the pilot video and later videos |
 | AC4 | The channel's main choices are made on evidence. | G1–G4 settled by accepted decision records | 4 of 4 | Decision log in the [index](../../../README.md#4-decision-log) |

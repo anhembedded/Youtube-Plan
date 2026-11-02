@@ -14,7 +14,7 @@ How the work is organised (folders, IDs, how decisions are made): [PRO-001](prop
 
 | Id | Epic | Status | Next |
 | :--- | :--- | :--- | :--- |
-| [EPIC-001](epics/EPIC-001_project-start/README.md) | Start the project: Gates 1 to 4 | 🟡 Gate 1 passed; Gate 2 (Discover) next | Slice EPIC-001B (Discover) |
+| [EPIC-001](epics/EPIC-001_project-start/README.md) | Start the project: Gates 1 to 4 | 🟡 Gate 2 Discover in progress (EPIC-001B1 done) | Slice EPIC-001B2 (AI Tools) |
 
 ## Standalone tasks
 
