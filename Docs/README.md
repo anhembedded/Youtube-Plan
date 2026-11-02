@@ -16,7 +16,7 @@
 | [Approach](Project-Management/Initiation-phase/Approach.md) | 1 Clarify | 0.5 Baseline |
 | [Stakeholders](Project-Management/Stakeholders.md) | 1 Clarify | Draft |
 | [Vocabulary](VOCABULARY/README.md) | All | Draft |
-| [Discover](Project-Management/Initiation-phase/Discover/Discover.md) | 2 Discover | 0.7 Draft |
+| [Discover](Project-Management/Initiation-phase/Discover/Discover.md) | 2 Discover | 0.8 Draft |
 | [System Thinking](Project-Management/Initiation-phase/Discover/System-Thinking.md) | 2 Discover | 1.0 Hoàn thành |
 | [Case Studies](Case-Studies/CS-001_avoiding-tool-first-thinking-trap.md) | Portfolio / Phỏng vấn | CS-001 Hoàn thành |
 | De-risk | 3 De-risk | Chưa bắt đầu |
