@@ -4,13 +4,13 @@ description: Rules the AI follows when writing or revising project documents und
 
 # Document rules — how project documents are written
 
-Apply these rules when writing or revising any project document (Clarify, Discover, De-risk, Plan and later phases) and any work file under `Tasks/` (proposals, epics, tasks), so each one is right from the first draft. Templates are in `.claude/templates/`.
+Apply these rules when writing or revising any project document (Clarify, Discover, De-risk, Plan and later phases) and any work file under `Tasks/` (proposals, epics, tasks), so each one is right from the first draft. Templates are in `.agents/templates/`.
 Phases and gates are in [Framework](../skills/Project-Manager/framework.md); terms are in [Vocabulary](../../Docs/VOCABULARY/README.md).
 A reader must not need the context of the conversation to understand a document: say it in the document.
 
 ## 1. Structure and level
 
-0. **Two layers.** Documents under `Docs/` (the project) and `Tasks/` (the work) are for the people on the project: they describe the project, never how the AI works. Rules for the AI, skills, the Constitution and AI-only terms live under `.claude/`. Background written for the AI, such as the project context, lives in `.claude/rules/project-context.md`.
+0. **Two layers.** Documents under `Docs/` (the project) and `Tasks/` (the work) are for the people on the project: they describe the project, never how the AI works. Rules for the AI, skills, the Constitution and AI-only terms live under `.agents/`. Background written for the AI, such as the project context, lives in `.agents/rules/project-context.md`.
 1. **Lead with the conclusion.** Put an "At a glance" block at the top: problem, objective, what is not done, limits, done when, waiting for, next. The summary the framework asks for at the end of a phase goes at the top, not the bottom.
 2. **One level of abstraction per document.** A charter states why, what, scope, constraints and done. It does not hold candidate niches or tools, production design, worked examples or research data.
 3. **Move detail out and leave a link.** Examples go to their own file, research data to the Discover document, candidate solutions to a decision record (`Docs/Decisions/`). Leave a one- or two-line summary and a link where the content was.
@@ -60,7 +60,7 @@ A reader must not need the context of the conversation to understand a document:
 
 8. **Label every statement** as a Fact (citing its source ID, e.g. "Fact, SRC-1"), an Assumption (with an A ID and a way to validate it) or an Open question (with a Q ID and a person who can answer). A new source gets an SRC row in `Docs/README.md` §7, with the date checked for anything that can change; a new assumption gets a row in the assumption log, §6; both in the same change.
 9. **Name the phase of every deferred item.** Write `TODO → Discover phase`, `TODO → De-risk phase` or `TODO → Plan phase`, and both when needed (`TODO → Discover phase, then De-risk phase`). Say what is to be found out. An untagged `TODO` is decided in Clarify by the owner. Do not leave the phase for the reader to guess.
-10. **Every tagged item is picked up** in the document of its phase (for Discover, `Docs/Project-Management/Discover/Discover.md`) and, if it is a question, in the register.
+10. **Every tagged item is picked up** in the document of its phase (for Discover, `Docs/Project-Management/Initiation-phase/Discover/Discover.md`) and, if it is a question, in the register.
 11. **Targets are examples until confirmed.** Mark them `e.g.` and tag the phase that sets them. Do not invent numbers or dates (subscribers, views, income). If a deadline or budget does not exist, say so and cite where it is recorded.
 12. **A requirement states an outcome, not a solution.** Candidate solutions (a niche, a tool, a format) are options in a decision record, not part of an objective.
 12a. **Problem-Criteria-Solution Separation & ID Rigor:** Never introduce, name or pre-bake tools/solutions inside the problem statement. In every research, task, benchmark, discover, or decision document:

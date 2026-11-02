@@ -34,7 +34,7 @@ description: The format of a decision record (ADR, Nygard 2011) — Docs/Decisio
 
 ## 3a. Constitution check (assistant decisions only)
 <!-- Required when Decided by is the assistant; delete otherwise. Any ❌ means the decision goes to the owner. -->
-| Invariant (`.claude/CONSTITUTION.md` §5) | Passes? | Evidence |
+| Invariant (`.agents/rules/constitution.md` §5) | Passes? | Evidence |
 | :--- | :--- | :--- |
 | 1 Evidence over assertion | {✅ / ❌} | {…} |
 | 2 One source of truth | {✅ / ❌} | {…} |

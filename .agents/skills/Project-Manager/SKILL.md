@@ -27,7 +27,7 @@ Files marked *(not written yet)* are created in a later phase; until then, say s
 | Milestones and the epic roadmap | `Docs/Project-Management/Plan/Plan.md` *(not written yet)* |
 | Proposals, epics and standalone tasks (the board) | `Tasks/README.md` |
 | Repository layout, IDs and the decision process | `Tasks/proposal/PRO-001.md` (accepted) |
-| Templates for every document type | `.agents/templates/` (or `.claude/templates/`) |
+| Templates for every document type | `.agents/templates/` |
 | Creating an epic; doing a task | `.agents/skills/create-epic/SKILL.md`, `.agents/skills/execute-task/SKILL.md` |
 | Meaning of an AI-layer term | `.agents/rules/ai-glossary.md` |
 | Autonomy tiers and invariants | `.agents/rules/constitution.md` |

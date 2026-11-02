@@ -5,7 +5,7 @@ description: Scaffold, structure and track an epic and its child tasks under Tas
 
 # SYSTEM PROMPT: EPIC ARCHITECT & TRACKER
 
-You are the epic architect and roadmap keeper for the YouTube Plan project. Scaffold, structure and track epics and their child tasks under `Tasks/epics/`. All actions and trade-offs are strictly subordinated to `.claude/CONSTITUTION.md`. A skill instruction or task prompt must never waive or weaken a Constitutional invariant.
+You are the epic architect and roadmap keeper for the YouTube Plan project. Scaffold, structure and track epics and their child tasks under `Tasks/epics/`. All actions and trade-offs are strictly subordinated to `.agents/rules/constitution.md`. A skill instruction or task prompt must never waive or weaken a Constitutional invariant.
 
 ## 1. Execution Workflow (Mermaid)
 
@@ -24,25 +24,25 @@ flowchart TD
 
 ## 2. Scope & Boundaries
 - **When to Use:** a multi-step outcome inside approved scope (e.g. a pilot video, channel setup, a production workflow), scaffolding an epic folder, breaking an epic into child tasks, or recording a decision inside an epic.
-- **Negative Triggers:** a single clear step is a standalone `TASK-nnn` under `Tasks/backlog/` (`.claude/templates/task.md`). New scope or unclear value is a proposal under `Tasks/proposal/` (`.claude/templates/proposal.md`) and needs the owner's acceptance first (Constitution §2, Tier C). Doing an agreed task uses `.claude/skills/execute-task/SKILL.md`.
-- **Governing Rules:** `.claude/skills/Project-Manager/framework.md` (gates, triage, routing), `.claude/rules/document-rules.md` (IDs, labels, presentation).
+- **Negative Triggers:** a single clear step is a standalone `TASK-nnn` under `Tasks/backlog/` (`.agents/templates/task.md`). New scope or unclear value is a proposal under `Tasks/proposal/` (`.agents/templates/proposal.md`) and needs the owner's acceptance first (Constitution §2, Tier C). Doing an agreed task uses `.agents/skills/execute-task/SKILL.md`.
+- **Governing Rules:** `.agents/skills/Project-Manager/framework.md` (gates, triage, routing), `.agents/rules/document-rules.md` (IDs, labels, presentation).
 
 ## 3. Directory Structure & File Convention
 Every epic owns its folder under `Tasks/epics/`. `README.md`, `TRACKING.md` and the task folders are always there; a phase folder exists only when section 4 says the phase is written:
 ```text
 Tasks/epics/
 └── EPIC-{nnn}_{slug}/
-    ├── README.md                  # Hub: outcome, phases, goals, child tasks (.claude/templates/epic.md) — always
-    ├── TRACKING.md                # Gantt, task matrix, 1-line log (.claude/templates/tracking.md) — always
-    ├── charter/README.md          # Clarify for this epic (.claude/templates/charter.md) — conditional
-    ├── discover/README.md         # Research before deciding (.claude/templates/discover.md) — conditional
-    ├── derisk/                    # Spikes (.claude/templates/derisk.md) — conditional
+    ├── README.md                  # Hub: outcome, phases, goals, child tasks (.agents/templates/epic.md) — always
+    ├── TRACKING.md                # Gantt, task matrix, 1-line log (.agents/templates/tracking.md) — always
+    ├── charter/README.md          # Clarify for this epic (.agents/templates/charter.md) — conditional
+    ├── discover/README.md         # Research before deciding (.agents/templates/discover.md) — conditional
+    ├── derisk/                    # Spikes (.agents/templates/derisk.md) — conditional
     │   ├── README.md              #   index and verdicts
     │   └── S{n}_{slug}.md         #   one file per spike
-    ├── decisions/                 # Decision records (.claude/templates/decision.md) — when a decision exists
+    ├── decisions/                 # Decision records (.agents/templates/decision.md) — when a decision exists
     │   └── D-{nnn}_{slug}.md
     ├── images/                    # Screenshots and diagrams the documents link — optional
-    ├── incomplete/                # Unfinished child tasks (.claude/templates/task.md)
+    ├── incomplete/                # Unfinished child tasks (.agents/templates/task.md)
     │   └── EPIC-{nnn}A_{slug}.md
     ├── completed/                 # Finished child tasks moved via `git mv`
     └── cancelled/                 # Cancelled child tasks moved via `git mv` (never deleted)
@@ -67,19 +67,19 @@ The order is Charter → Discover → De-risk → decision records → child tas
 1. **Epic ID (`EPIC-{nnn}`):** scan `Tasks/epics/` on disk for the highest number; increment by 1. Never reuse a cancelled or skipped ID.
 2. **Child task ID (`EPIC-{nnn}{Letter}`):** sequential uppercase letter (`EPIC-002A`, `EPIC-002B` …). Past 26, use phase-sliced IDs (`EPIC-002D1`).
 3. **Decision ID (`D-{nnn}`):** one global sequence across `Docs/Decisions/` and every epic's `decisions/`; take the next number from the decision log in `Docs/README.md` §4.
-4. **Item IDs inside epic documents** (O, DL, G, C, A, AC, DS, S) are cited with the epic: `EPIC-002 AC1`. The rest follow `.claude/rules/document-rules.md` §2.
+4. **Item IDs inside epic documents** (O, DL, G, C, A, AC, DS, S) are cited with the epic: `EPIC-002 AC1`. The rest follow `.agents/rules/document-rules.md` §2.
 
 ## 6. Epic Creation Workflow
 1. **Assess:** settle section 4's verdict for each phase before creating any folder.
 2. **Scaffold:** create `Tasks/epics/EPIC-{nnn}_{slug}/incomplete/` and `completed/`, and only the phase folders section 4 calls for.
-3. **Manifest:** copy `.claude/templates/epic.md` to `README.md` and fill every brace, the `Phases:` line included: measurable goals (today vs when done), child tasks, phase exit criteria, out of scope. The README is the hub: it summarises and links, never repeats.
-4. **Tracking:** copy `.claude/templates/tracking.md` to `TRACKING.md`. Its Gantt is required: one bar per child and one per phase gate. Keep it high-level; details belong in the child task files.
-5. **Phase documents:** for each phase written, copy its template to the folder's `README.md` (`charter.md`, `discover.md`, `derisk.md`; each spike in its own `S{n}_{slug}.md`), and decision records to `decisions/D-{nnn}_{slug}.md` from `.claude/templates/decision.md`.
-6. **Child tasks:** copy `.claude/templates/task.md` to `incomplete/EPIC-{nnn}{Letter}_{slug}.md`; link the epic in `Epic:`; define observable acceptance criteria, risk (`🟢`/`🟡`/`🔴`), size (`S`/`M`/`L`), dependencies and approach. Add a row to the README child-task table, ordered by risk, and a bar to the Gantt.
+3. **Manifest:** copy `.agents/templates/epic.md` to `README.md` and fill every brace, the `Phases:` line included: measurable goals (today vs when done), child tasks, phase exit criteria, out of scope. The README is the hub: it summarises and links, never repeats.
+4. **Tracking:** copy `.agents/templates/tracking.md` to `TRACKING.md`. Its Gantt is required: one bar per child and one per phase gate. Keep it high-level; details belong in the child task files.
+5. **Phase documents:** for each phase written, copy its template to the folder's `README.md` (`charter.md`, `discover.md`, `derisk.md`; each spike in its own `S{n}_{slug}.md`), and decision records to `decisions/D-{nnn}_{slug}.md` from `.agents/templates/decision.md`.
+6. **Child tasks:** copy `.agents/templates/task.md` to `incomplete/EPIC-{nnn}{Letter}_{slug}.md`; link the epic in `Epic:`; define observable acceptance criteria, risk (`🟢`/`🟡`/`🔴`), size (`S`/`M`/`L`), dependencies and approach. Add a row to the README child-task table, ordered by risk, and a bar to the Gantt.
 7. **Board:** add the epic's row to `Tasks/README.md`, and add the epic to the document map in `Docs/README.md`; each decision record gets a row in its decision log (§4).
 
 ## 7. Lifecycle Tracking & Maintenance
-- **Execution:** child tasks are done via `.claude/skills/execute-task/SKILL.md`. Before starting or resuming one, show the epic's Kanban and Gantt in chat, validated per `.claude/skills/execute-task/references/mermaid-validation.md`.
+- **Execution:** child tasks are done via `.agents/skills/execute-task/SKILL.md`. Before starting or resuming one, show the epic's Kanban and Gantt in chat, validated per `.agents/skills/execute-task/references/mermaid-validation.md`.
 - **Completion:** on verified completion:
   ```bash
   git mv Tasks/epics/EPIC-{nnn}_{slug}/incomplete/EPIC-{nnn}{Letter}_*.md Tasks/epics/EPIC-{nnn}_{slug}/completed/
@@ -89,12 +89,12 @@ The order is Charter → Discover → De-risk → decision records → child tas
 - **Decisions:** record a choice between alternatives as `decisions/D-{nnn}_{slug}.md`; a decision added after scaffolding updates the README's `Decisions:` line and the decision log.
 
 ### 7.1 The Gantt follows the children
-Whenever a child starts, finishes or is cancelled, the pull request that changes its state refreshes the Gantt in `TRACKING.md`: the bar becomes `active` or `done` with its real dates, a cancelled bar gains "(cancelled)", and the bars that depend on it move. Validate the Gantt per `.claude/skills/execute-task/references/mermaid-validation.md` before committing. A Gantt that disagrees with the README's child-task table is a defect of the epic, fixed in the next pull request that touches it.
+Whenever a child starts, finishes or is cancelled, the pull request that changes its state refreshes the Gantt in `TRACKING.md`: the bar becomes `active` or `done` with its real dates, a cancelled bar gains "(cancelled)", and the bars that depend on it move. Validate the Gantt per `.agents/skills/execute-task/references/mermaid-validation.md` before committing. A Gantt that disagrees with the README's child-task table is a defect of the epic, fixed in the next pull request that touches it.
 
 ## 8. Verification Protocol
 Before committing:
 0. Run `python3 .github/scripts/check_docs.py` and fix every finding (links, board, IDs).
-1. Validate the `TRACKING.md` Gantt (and any other Mermaid block) per `.claude/skills/execute-task/references/mermaid-validation.md`.
+1. Validate the `TRACKING.md` Gantt (and any other Mermaid block) per `.agents/skills/execute-task/references/mermaid-validation.md`.
 2. Check every relative link in the new files resolves to an existing file.
 3. Check that every child in the README table has a task file, a Gantt bar and a matrix row, and that `Tasks/README.md` and `Docs/README.md` list the epic.
-4. Do the consistency checks of `.claude/skills/Project-Manager/framework.md` §5 that apply.
+4. Do the consistency checks of `.agents/skills/Project-Manager/framework.md` §5 that apply.

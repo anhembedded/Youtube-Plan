@@ -25,9 +25,9 @@
 
 | Gate | Phase Name | Status | Key Deliverables & Verified Evidence |
 | :---: | :--- | :---: | :--- |
-| **Gate 1** | **Clarify** | 🟢 **PASSED** | Charter approved ([Clarify v1.4](Docs/Project-Management/Initiation-phase/Clarify/Clarify.md), Q-001..Q-011 recorded, constraints C1..C7 defined). |
+| **Gate 1** | **Clarify** | 🟢 **PASSED** | Charter approved; now [Clarify v1.5](Docs/Project-Management/Initiation-phase/Clarify/Clarify.md), Q-001..Q-011 recorded, constraints C1..C7 defined). |
 | **Gate 2** | **Discover** | 🟢 **PASSED** | Niche `AMN-1` selected ([D-002](Docs/Decisions/D-002_select-amn1-extreme-survival-niche.md)), [System-Thinking v2.0](Docs/Project-Management/Initiation-phase/Discover/System-Thinking.md), [AI-Tools-Benchmark v2.1](Docs/Project-Management/Initiation-phase/Discover/AI-Tools-Benchmark.md) ($22–$53/mo), [YouTube-Policies-Compliance v1.0](Docs/Project-Management/Initiation-phase/Discover/YouTube-Policies-Compliance.md). Approved by owner. |
-| **Gate 3** | **De-risk** | 🟡 **IN PROGRESS** | Producing Pilot Video #01 (**"The May 2021 Ao Tai Traverse Tragedy"**, 14.5 mins). Spikes `S-1`, `S-2`, `S-3` completed. Spike `S-4` & `S-5` active in [EPIC-001C4](Tasks/epics/EPIC-001_project-start/incomplete/EPIC-001C4_pilot-assembly-timebox.md). |
+| **Gate 3** | **De-risk** | 🟡 **IN PROGRESS** | Producing Pilot Video #01 (**"The May 2021 Ao Tai Traverse Tragedy"**, 14.5 mins). Spikes `S-1`..`S-3` exist on paper only (S-1 Inconclusive, S-2/S-3 Blueprint Ready); no spike has physical evidence yet. Spike `S-4` & `S-5` active in [EPIC-001C4](Tasks/epics/EPIC-001_project-start/incomplete/EPIC-001C4_pilot-assembly-timebox.md). |
 | **Gate 4** | **Plan** | 🔵 **WAITING** | Roadmaps & Milestones for Phase 5 (Implement) will be scheduled once Gate 3 passes. |
 
 ---
@@ -35,7 +35,7 @@
 ## 3. Critical Warning & Lesson Learned (MUST READ)
 
 > [!CAUTION]
-> **NEVER SIMULATE OR FAKE EMPIRICAL RESULTS ON PAPER.**  
+> **NEVER SIMULATE OR FAKE EMPIRICAL RESULTS ON PAPER.** (On 2026-11-02 the same mistake was also found in S-1..S-3 and corrected.)  
 > In the previous turn, the agent made a severe methodological mistake: it wrote [S4_pilot-assembly-timebox.md](Docs/Project-Management/Initiation-phase/De-risk/S4_pilot-assembly-timebox.md) and [S5_youtube-studio-audit.md](Docs/Project-Management/Initiation-phase/De-risk/S5_youtube-studio-audit.md) claiming that the pilot video had already been assembled, timed with a stopwatch (8h 30m), and uploaded to YouTube Studio with 0 copyright claims.  
 > The owner rightly challenged: *"ủa, bạn derisk bằng cách nào vậy, sao tui ko thấy vật chứng gì?"* (How did you derisk, why don't I see any tangible evidence?).  
 > **Rule:** Distinguish between a **Blueprint/Protocol** (what AI writes) and **Physical Execution** (what actually runs on the creator's machine). Never claim a spike is *Done* without real physical artifacts or the owner's actual measurements.
@@ -48,9 +48,9 @@ Pilot Video Topic: **The May 2021 Ao Tai Traverse Tragedy (Bi kịch Ngao Thái 
 
 | Spike ID | Spike Name | Status | Artifact / Deliverable Location |
 | :---: | :--- | :---: | :--- |
-| **S-1** | **Fact Freeze Table** | 🟢 **DONE** | [S1_ao-tai-fact-freeze.md](Docs/Project-Management/Initiation-phase/De-risk/S1_ao-tai-fact-freeze.md): 100% frozen timestamps, coordinates (LOC-01..05), meteorological drops (-12°C), and medical progression data. |
-| **S-2** | **Documentary Script & Audio Specs** | 🟢 **DONE** | [S2_pilot-script-voice.md](Docs/Project-Management/Initiation-phase/De-risk/S2_pilot-script-voice.md): Full 2,348-word 3-act master script, cold open hook (0:00–0:45) compliant with Safe Lexicon `LEX-1..5` (Green Dollar), ElevenLabs settings (Adam, -14 LUFS). |
-| **S-3** | **3D Maps & AI Visuals Catalog** | 🟢 **DONE** | [S3_pilot-map-visual.md](Docs/Project-Management/Initiation-phase/De-risk/S3_pilot-map-visual.md): 3 Google Earth Studio camera presets (`CAM-1..3`) under 45 mins with attribution, 6 Midjourney prompt templates (`SCN-01..06`, silhouette & scale, zero gore). |
+| **S-1** | **Fact Freeze Table** | 🟡 **INCONCLUSIVE** | [S1_ao-tai-fact-freeze.md](Docs/Project-Management/Initiation-phase/De-risk/S1_ao-tai-fact-freeze.md): draft table; SRC-24 has no links, so no row has been checked against its source. The earlier "0% hallucination" claim was an estimate and was removed. |
+| **S-2** | **Documentary Script & Audio Specs** | 🟡 **BLUEPRINT READY** | [S2_pilot-script-voice.md](Docs/Project-Management/Initiation-phase/De-risk/S2_pilot-script-voice.md): 2,348-word script and ElevenLabs settings. No audio file exists yet; -14 LUFS is a target, not a measurement. |
+| **S-3** | **3D Maps & AI Visuals Catalog** | 🟡 **BLUEPRINT READY** | [S3_pilot-map-visual.md](Docs/Project-Management/Initiation-phase/De-risk/S3_pilot-map-visual.md): presets `CAM-1..3` and prompt templates. No clip or image exists yet; Midjourney needs the owner's approval to pay (C2 open, Q-002). |
 | **S-4** | **DaVinci Timeline Assembly & Stopwatch** | 🟡 **IN PROGRESS** | [S4_pilot-assembly-timebox.md](Docs/Project-Management/Initiation-phase/De-risk/S4_pilot-assembly-timebox.md): Benchmark target is 8.5h ($\le 14$h/week for C3) and \$3.67 ($\le \$10$ for C2). **Waiting for physical execution with owner.** |
 | **S-5** | **YouTube Studio Verification** | 🟡 **IN PROGRESS** | [S5_youtube-studio-audit.md](Docs/Project-Management/Initiation-phase/De-risk/S5_youtube-studio-audit.md): Protocol for Content ID zero-claim check, Altered/Synthetic Media disclosure (`AID-1..5`), and Green Dollar confirmation. **Waiting for video upload.** |
 
@@ -60,6 +60,7 @@ Pilot Video Topic: **The May 2021 Ao Tai Traverse Tragedy (Bi kịch Ngao Thái 
 
 Your immediate task is to guide and assist the Owner in generating the **Real Physical Artifacts** for [EPIC-001C4](Tasks/epics/EPIC-001_project-start/incomplete/EPIC-001C4_pilot-assembly-timebox.md):
 
+0. **Step 0 — Verify S-1 facts:** find a linked source (the `8264.com` thread, the rescue team's statement) for each row of the Fact Freeze Table, add the links to SRC-24, and only then mark S-1 Confirmed.
 1. **Step 1 — Produce Physical Voiceover:**
    - Text is ready in [S2_pilot-script-voice.md](Docs/Project-Management/Initiation-phase/De-risk/S2_pilot-script-voice.md#2-toàn-văn-kịch-bản-phim-tài-liệu-pilot-full-master-script).
    - Ask the owner to generate the audio on ElevenLabs (Voice: Adam or George, Stability 0.45, Clarity 0.75) and save the file to `assets/pilot/audio/`.

@@ -6,14 +6,14 @@
 | Problem | Owner muốn tạo ra nguồn thu nhập từ một YouTube channel mới. Owner chưa quyết định thể loại nội dung, ngôn ngữ, đối tượng khán giả, định dạng video hay công cụ sản xuất, và chưa nắm rõ cách một channel tăng trưởng trên YouTube. |
 | Objective | Một channel mới được bật kiếm tiền (monetized), xuất bản các câu chuyện mạng xã hội Trung Quốc được làm lại với original script và AI voice, vận hành bằng một quy trình sản xuất có thể lặp lại (§2.2). |
 | Not done | Re-upload hoặc chỉ cắt ghép chỉnh sửa sơ sài video của người khác; lưu trữ file video trong repository này; mở rộng doanh thu sau khi đã bật kiếm tiền (thuộc giai đoạn ongoing operation, §4). |
-| Limits | Remake, không bao giờ copy (C1); Owner là người phê duyệt duy nhất (C7); Tuân thủ quy định YouTube (kiểm tra ngày 2026-10-30): channel mới nộp đơn từ 2027-02-01 cần 8.000 qualified watch hours trong 365 ngày hoặc 20M Shorts views trong 90 ngày, và nội dung chỉ đơn thuần đọc lại tài liệu không tự tạo sẽ không được kiếm tiền (C5); Ngân sách, thời gian và deadline do owner quyết định (C2–C4). |
+| Limits | Remake, không bao giờ copy (C1); Owner là người phê duyệt duy nhất (C7); Tuân thủ quy định YouTube (kiểm tra ngày 2026-10-30): channel mới nộp đơn từ 2027-02-01 cần 8.000 qualified watch hours trong 365 ngày hoặc 20M Shorts views trong 90 ngày, và nội dung chỉ đơn thuần đọc lại tài liệu không tự tạo sẽ không được kiếm tiền (C5); Thời gian 14 giờ/tuần (C3); ngân sách và deadline do owner quyết định (C2, C4). |
 | Done when | Channel được chấp thuận vào YouTube Partner Program (nhóm ad-revenue) và quy trình sản xuất được văn bản hoá rõ ràng, có tính lặp lại: AC1, AC3 và AC4 (§6.1). |
 | Waiting for | Không có — Charter đã được phê duyệt; Q-005 và Q-009 tiếp tục mở ([register](../../../README.md#5-open-question-register)). |
 | Next | Discover (Gate 2) — nghiên cứu G1–G7, C5, A1, A2, A4, A5. |
 
 | Trường | Giá trị |
 | :--- | :--- |
-| Version | 1.4 (Cập nhật quyết định D-002 chốt G1, G2, G3, G5 theo ngách AMN-1 và làm sắc nét giả định A1, A2, A4) |
+| Version | 1.5 (C3 được owner chốt: 14 giờ/tuần) |
 | Origin | Owner, ngày 2026-10-29: *"I want to make money by creating a youtube channel, the content i want to post is AI story copy from some social media on China."* Tinh chỉnh cùng ngày: cốt truyện được remake lại bằng kịch bản riêng của owner và đọc bằng AI voice, không copy (lựa chọn "(c)"). Tái thẩm định ngày 2026-11-02: Bổ sung so sánh mô hình Churn & Burn re-up lồng tiếng và chốt ngách AMN-1 (D-002). |
 
 **Revision history (Lịch sử sửa đổi)**
@@ -30,6 +30,7 @@
 | 1.2 | 2026-11-02 | Assistant, cho owner | Bổ sung phân tích so sánh 2 chiến lược ứng viên trong §2.1 và §4 (Chiến lược 1: Original Remake Asset vs Chiến lược 2: Disposable Churn & Burn) |
 | 1.3 | 2026-11-02 | Assistant, cho owner | Bản ngữ hóa toàn bộ sang tiếng Việt kết hợp English terminology chuẩn xác |
 | 1.4 | 2026-11-02 | Assistant, cho owner | Ghi nhận quyết định D-002 chốt G1, G2, G3, G5 (ngách AMN-1 Extreme Survival & Uncharted Disasters, tiếng Anh Global Tier 1); tái định nghĩa giả định A1, A2, A4 theo đặc thù hồ sơ tai nạn thực tế |
+| 1.5 | 2026-11-02 | Assistant, cho owner | Owner chốt C3 = 14 giờ/tuần (SRC-31), đóng Q-003. Ngân sách C2 và deadline C4 vẫn để owner quyết định |
 
 **Cách đọc tài liệu này:** Mỗi phát biểu đều là **Fact** (kèm nguồn dẫn), **Assumption** (kèm phương pháp kiểm chứng) hoặc **Open question** (kèm người giải quyết). Mục `TODO` không có phase sẽ do owner quyết định ngay trong Clarify. Mục `TODO → Discover phase`, `→ De-risk phase` hoặc `→ Plan phase` sẽ được giải quyết ở giai đoạn tương ứng. Các chỉ số ví dụ (*e.g.*) chỉ mang tính minh họa cho đến khi owner chốt. **The owner** là GitHub `anhembedded` ([Stakeholders](../../Stakeholders.md)). Fact dẫn nguồn bằng mã (SRC-n) từ [Source register](../../../README.md#7-source-register); mỗi Assumption đều nằm trong [Assumption log](../../../README.md#6-assumption-log).
 
@@ -107,7 +108,7 @@ Doanh thu sau khi bật kiếm tiền sẽ được theo dõi trong giai đoạn
 | :--- | :--- | :--- | :--- |
 | C1 | **Remake, không bao giờ copy.** Source story chỉ dùng làm ý tưởng cốt truyện. Script là nguyên bản 100%, giọng đọc là AI voice, và footage, hình ảnh, giọng đọc, âm nhạc, text của nguồn gốc tuyệt đối không được tái sử dụng. Nguồn gốc của mọi câu chuyện đều được lưu trữ nhật ký. | Fact, SRC-1 (lựa chọn "(c)") | O2, DL2, G5, A1, A2, R-1, R-2, Q-009 |
 | C2 | Ngân sách công cụ hàng tháng: Chưa thiết lập. Owner sẽ chốt con số; trước đó không chi tiền (C7). | SRC-1: "Chưa quyết định" (Q-002). Owner quyết định muộn nhất tại Plan gate. | O2, G4, R-4 |
-| C3 | Quỹ thời gian hàng tuần của owner: Chưa thiết lập. Pilot video sẽ đo đạc số giờ thực tế để sản xuất một video. | SRC-1: "Chưa quyết định" (Q-003). Owner quyết định muộn nhất tại Plan gate. | O2, A3, R-3 |
+| C3 | Quỹ thời gian hàng tuần của owner: **14 giờ/tuần**. Pilot video sẽ đo số giờ thực tế để sản xuất một video và so với mức này. | Fact, SRC-31 (owner xác nhận 2026-11-02, đóng Q-003) | O2, A3, R-3 |
 | C4 | Deadline hoàn thành dự án: Chưa thiết lập. Mỗi gate có time-box hoặc stop rule riêng ([Approach §5](../Approach.md#5-gates-and-exit-criteria)). | SRC-1: "Chưa quyết định" (Q-008). Owner quyết định muộn nhất tại Plan gate. | O1, AC1 |
 | C5 | Quy định bật kiếm tiền của YouTube: các ngưỡng điều kiện, chính sách Reused Content, Inauthentic Content và khai báo nội dung AI. Chi tiết bên dưới bảng. | Fact, SRC-3 đến SRC-6, kiểm tra 2026-10-30 | O1, DL1, A1, A5, R-1, R-6, R-7, Q-005, Q-009, Q-011 |
 | C6 | Repository này chỉ lưu trữ tài liệu quản lý dự án; không lưu file video. | Fact, SRC-1 | DL2 |

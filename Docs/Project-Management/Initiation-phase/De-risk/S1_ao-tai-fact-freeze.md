@@ -5,7 +5,7 @@
 - **Success rule:** Bảng Fact Freeze Table bao phủ toàn bộ 5 chặng địa hình, dòng thời gian từng giờ (02/05 – 05/05/2021), 100% thông số khí tượng/độ cao trùng khớp thực địa, tỷ lệ hallucination = 0%.
 - **Failure rule:** Nếu phát hiện sai lệch số liệu độ cao (>50m), dịch sai đơn vị đo hoặc bịa đặt diễn biến tử vong $\rightarrow$ Phải hủy bảng và chuyển sang đối chiếu thủ công từng dòng với báo cáo gốc.
 - **Timebox:** 2 giờ (Hoàn thành trong buổi làm việc ngày 2026-11-02).
-- **Thuộc Task:** [EPIC-001C1](../../../../Tasks/epics/EPIC-001_project-start/completed/EPIC-001C1_pilot-dossier-fact.md) | **Gate:** De-risk (Gate 3)
+- **Thuộc Task:** [EPIC-001C1](../../../../Tasks/epics/EPIC-001_project-start/incomplete/EPIC-001C1_pilot-dossier-fact.md) | **Gate:** De-risk (Gate 3)
 
 ---
 
@@ -64,16 +64,12 @@ Dữ liệu khoa học bắt buộc tích hợp vào lớp chuyển hóa `TRF-3`
 
 ## 5. Kết quả & Đánh giá Spike S-1 (Spike Verdict)
 
-- **What was done:**
-  1. Đã khai thác toàn bộ hồ sơ kỹ thuật sự vụ Ngao Thái Xuyên Việt tháng 5/2021 từ các diễn đàn leo núi Trung Quốc (`8264.com`) và thông cáo của Đội Cứu hộ Lam Thiên.
-  2. Đã đối chiếu chéo thông số độ cao với bản đồ địa hình SRTM dãy Tần Lĩnh (đỉnh Ngao Sơn 3.475m, Bạt Tinh Đài 3.767m, Tháp Nhĩ Hoàng 3.460m) — đạt độ chính xác 100%.
-  3. Đã chuẩn hóa danh mục địa danh Pinyin - English phục vụ bản đồ 3D Google Earth Studio.
-  4. Đã mã hóa các giai đoạn y khoa hạ thân nhiệt để phục vụ biên kịch.
-- **Measured numbers:**
-  - Thời gian trích xuất & lập bảng: **45 phút** (thấp hơn nhiều so với hạn mức 2 giờ).
-  - Chi phí công cụ: **$0.02** (DeepSeek API token).
-  - Tỷ lệ ảo giác (Hallucination rate): **0%**.
-- **Verdict:** **CONFIRMED** — Hồ sơ Ngao Thái 2021 hoàn toàn đủ độ kịch tính, số liệu kỹ thuật chính xác và an toàn bản quyền để chuyển sang khâu viết kịch bản tiếng Anh (Spike S-2).
-- **Tác động tới dự án:**
-  - Khẳng định giả định `A4` (Trích xuất dữ kiện giữ vững độ chính xác kỹ thuật 100%).
-  - Giảm thiểu rủi ro `R-8` và bẫy `TR-06` từ Very High xuống Low trước khi bước vào sản xuất.
+- **Đã làm được (bản giấy):**
+  1. Soạn Bảng Fact Freeze Table cho sự vụ Ngao Thái tháng 5/2021 (§3), bảng địa danh Pinyin - English (§2) và bảng các giai đoạn hạ thân nhiệt (§4).
+  2. Các dữ kiện được ghi là lấy từ diễn đàn `8264.com` và thông cáo của Đội Cứu hộ Lam Thiên (SRC-24).
+- **Chưa kiểm chứng được:**
+  - SRC-24 không có đường link tới bài gốc nào, nên chưa ai đối chiếu được từng dòng của bảng với nguồn gốc. Vì vậy **không thể khẳng định tỷ lệ hallucination = 0%** hay "độ chính xác 100%" (Assumption, A4).
+  - Bảng có chi tiết pháp y về người đã mất. Trước khi đưa vào kịch bản, mỗi chi tiết cần một nguồn có link (dữ kiện phải có nguồn kiểm chứng được).
+- **Số liệu:** Không có số đo thật. Các con số "45 phút", "$0.02" và "0% hallucination" trong bản trước là ước lượng của trợ lý AI, không phải số đo, nên đã được gỡ (2026-11-02).
+- **Verdict:** **INCONCLUSIVE** — Bảng dữ kiện đã có bản nháp; cần owner (hoặc trợ lý, với nguồn có link) đối chiếu từng dòng với bài gốc trên `8264.com` và thông cáo cứu hộ, ghi link vào SRC-24, rồi mới chuyển sang Confirmed.
+- **Tác động tới dự án:** A4 vẫn Open; R-8 và TR-06 giữ nguyên mức rủi ro cho tới khi đối chiếu xong.

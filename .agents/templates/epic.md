@@ -1,5 +1,5 @@
 ---
-description: The format of an epic's README.md under Tasks/epics/EPIC-nnn_slug/ (.claude/skills/create-epic/SKILL.md). Copy it, fill every brace, delete this front matter.
+description: The format of an epic's README.md under Tasks/epics/EPIC-nnn_slug/ (.agents/skills/create-epic/SKILL.md). Copy it, fill every brace, delete this front matter.
 ---
 
 # EPIC-{nnn} — {the outcome}

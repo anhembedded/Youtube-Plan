@@ -5,7 +5,7 @@
 **Size:** M — Hướng dẫn và phối hợp cùng solo owner lắp ghép video pilot trên DaVinci Resolve, ghi nhận số giờ thật và upload file MP4 lên YouTube Studio kiểm tra
 **Epic:** [EPIC-001](../README.md)
 **Gate:** De-risk (Gate 3)
-**Depends on:** [EPIC-001C3](../completed/EPIC-001C3_pilot-map-visual.md) (Done)
+**Depends on:** [EPIC-001C3](../incomplete/EPIC-001C3_pilot-map-visual.md) (Done)
 
 ---
 

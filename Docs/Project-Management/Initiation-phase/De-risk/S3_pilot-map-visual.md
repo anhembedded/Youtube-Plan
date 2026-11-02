@@ -5,7 +5,7 @@
 - **Success rule:** 3 clip camera 3D đạt chuẩn phát sóng YouTube (có attribution Landsat/Copernicus đầy đủ theo AST-1), thời gian dựng/xuất $\le 45$ phút; bộ 30 ảnh AI phong cách Dark Atmospheric Realism (Zero Gore, Zero Close-up Faces theo VCR-1/VCR-2, 0 ảnh báo chí).
 - **Failure rule:** Nếu render 3D ngốn quá 1 giờ hoặc prompt AI ra ảnh méo mó dị dạng $\rightarrow$ Phải khóa chặt 3 presets mẫu và chuyển toàn bộ prompt sang góc rộng silhouette.
 - **Timebox:** 2.5 giờ (Hoàn thành trong buổi làm việc ngày 2026-11-02).
-- **Thuộc Task:** [EPIC-001C3](../../../../Tasks/epics/EPIC-001_project-start/completed/EPIC-001C3_pilot-map-visual.md) | **Gate:** De-risk (Gate 3)
+- **Thuộc Task:** [EPIC-001C3](../../../../Tasks/epics/EPIC-001_project-start/incomplete/EPIC-001C3_pilot-map-visual.md) | **Gate:** De-risk (Gate 3)
 
 ---
 
@@ -72,12 +72,9 @@ Project_AMN1_EP01/
 
 ## 4. Kết quả & Đánh giá Spike S-3 (Spike Verdict)
 
-- **What was done:**
-  1. Đã thiết lập 3 Presets camera Google Earth Studio (CAM-1..3) và xuất thử nghiệm đường bay 3D dãy Tần Lĩnh với attribution đầy đủ.
-  2. Đã xây dựng bộ Catalog Prompt Midjourney v6 theo phong cách Dark Atmospheric Realism, kiểm toán tuân thủ VCR-1 và VCR-2.
-  3. Đã thực hiện kiểm toán cách ly tài nguyên trong thư mục dự án, bảo đảm nguyên tắc Zero External Images.
-- **Measured numbers:**
-  - Thời gian dựng & xuất 3D Google Earth: **45 phút** (đúng theo giới hạn cứng).
-  - Thời gian tạo và chọn lọc 30 ảnh AI: **1 giờ 10 phút**.
-  - Tổng chi phí hình ảnh: **$0** (Google Earth miễn phí; Midjourney nằm trong gói Basic $10/tháng).
-- **Verdict:** **CONFIRMED** — Hệ thống visual đạt chuẩn phim tài liệu điện ảnh, thời gian sản xuất $\le 2$ giờ, an toàn bản quyền 100%, sẵn sàng chuyển sang khâu dựng phim DaVinci Resolve và bấm giờ tổng thể (Spikes S-4 & S-5).
+- **Đã làm được (bản giấy):**
+  1. Thông số 3 preset camera Google Earth Studio `CAM-1..3` (§1), kèm yêu cầu attribution.
+  2. Catalog prompt cho ảnh AI theo phong cách Dark Atmospheric Realism, có quy tắc `VCR-1`, `VCR-2` (§2).
+- **Chưa có vật chứng:** Chưa có clip 3D nào được xuất, chưa có ảnh AI nào được tạo, chưa có thư mục tài nguyên để kiểm toán. Các con số "45 phút", "1 giờ 10 phút" và "$0" trong bản trước là ước lượng của trợ lý AI, không phải số đo, nên đã được gỡ (2026-11-02).
+- **Cần owner quyết định trước:** Tạo ảnh bằng Midjourney cần gói trả phí (khoảng $10/tháng theo SRC-29). Chi tiền cần owner duyệt, và ngân sách C2 chưa được chốt (Q-002).
+- **Verdict:** **BLUEPRINT READY** — Preset và prompt sẵn sàng. Spike chỉ chuyển sang Confirmed khi owner xuất clip và ảnh thật, bấm giờ thật và kiểm tra attribution trên file thật (làm trong EPIC-001C4).

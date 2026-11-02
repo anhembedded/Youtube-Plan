@@ -24,7 +24,7 @@ State only what the owner confirmed; do not fill gaps with assumptions.
 ## Not decided yet
 
 - Story genre, video language and target audience, format, tools: from Discover and De-risk.
-- Budget per month, hours per week, deadline: the owner decides, at the latest at the Plan gate.
+- Hours per week: 14 (C3, confirmed by the owner 2026-11-02, SRC-31). Budget per month and deadline: the owner decides, at the latest at the Plan gate (Q-002, Q-008).
 
 ## Still to ask
 

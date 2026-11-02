@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Mechanical checks for the project documents (Docs/, Tasks/, .claude/).
+"""Mechanical checks for the project documents (Docs/, Tasks/, .agents/).
 
 Enforces the rules that can be checked without judgement: links and anchors,
 IDs cited but never defined, the assumption log and the source register,
 the document map and the board, project documents free of AI-process words,
 and no secrets. Exit code 1 lists every finding; 0 means all checks passed.
-Rules: .claude/rules/document-rules.md; checks: .claude/skills/Project-Manager/framework.md §5.
+Rules: .agents/rules/document-rules.md; checks: .agents/skills/Project-Manager/framework.md §5.
 
 Usage: python3 .github/scripts/check_docs.py [--extract-mermaid DIR]
 """
@@ -123,6 +123,24 @@ def check_maps():
             fail(BOARD, f"board does not list {os.path.relpath(pro, ROOT).replace(chr(92), '/')}")
 
 
+AGENT_FILES = ("CLAUDE.md", "GEMINI.md", "HANDOVER.md")
+AGENT_PATH = re.compile(r"(?:`|@)((?:\.agents|\.claude|\.github|Docs|Tasks)/[^`\s)]+)")
+
+
+def check_agent_paths():
+    """Paths that assistant instruction files point to must exist; a broken one means rules or skills are not loaded."""
+    for f in AGENT_FILES + tuple(md_files(".agents/rules/*.md")):
+        if not os.path.exists(os.path.join(ROOT, f)):
+            continue
+        for n, line in enumerate(read(f).splitlines(), 1):
+            for path in AGENT_PATH.findall(line):
+                path = path.rstrip(".,;:")
+                if any(c in path for c in "<>{}*"):
+                    continue
+                if not os.path.exists(os.path.join(ROOT, path)):
+                    fail(f, f"line {n}: path does not exist: {path}")
+
+
 AI_WORDS = re.compile(r"\b(constitution|tier [abc]|skills?|hats?|invariant)\b", re.I)
 
 # Known exceptions, each with its reason. This list may only shrink: a listed file
@@ -174,7 +192,8 @@ def main():
     parser.add_argument("--extract-mermaid", metavar="DIR", help="also write every Mermaid block to DIR for rendering")
     args = parser.parse_args()
 
-    all_md = md_files("Docs/**/*.md", "Tasks/**/*.md", ".claude/**/*.md", ".agents/**/*.md", "*.md")
+    # .claude is a symlink to .agents; scan .agents only, so no file is checked twice.
+    all_md = md_files("Docs/**/*.md", "Tasks/**/*.md", ".agents/**/*.md", "*.md")
     # Project documents: written for people; the method notes in Project-Process are generic reference.
     project = [f for f in md_files("Docs/**/*.md", "Tasks/**/*.md") if not f.startswith("Docs/Project-Process/")]
 
@@ -184,6 +203,7 @@ def main():
     check_maps()
     check_two_layers(project)
     check_secrets(all_md)
+    check_agent_paths()
     if args.extract_mermaid:
         extract_mermaid(all_md, args.extract_mermaid)
 

@@ -14,7 +14,7 @@ Quy định tổ chức công việc (cấu trúc thư mục, quy tắc đặt I
 
 | Id | Epic | Status | Next |
 | :--- | :--- | :--- | :--- |
-| [EPIC-001](epics/EPIC-001_project-start/README.md) | Khởi động dự án: Gates 1 đến 4 | 🟡 Gate 2 Discover in progress (EPIC-001B1 done) | Chia nhỏ EPIC-001B2 (AI Tools) |
+| [EPIC-001](epics/EPIC-001_project-start/README.md) | Khởi động dự án: Gates 1 đến 4 | 🟡 Gate 3 De-risk: chưa có vật chứng thật | Đối chiếu nguồn S-1; owner tạo file thật và bấm giờ (EPIC-001C1..C4) |
 
 ## Standalone tasks
 

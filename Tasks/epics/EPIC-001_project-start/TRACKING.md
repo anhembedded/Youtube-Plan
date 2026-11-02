@@ -1,7 +1,7 @@
 # EPIC-001 — Tracking (Tiến độ triển khai)
 
 - **Epic:** [README](README.md)
-- **Status:** 🟡 In progress (Gate 2 Discover)
+- **Status:** 🟡 In progress (Gate 3 De-risk)
 - **Target completion:** Chưa có — chưa thiết lập deadline (Clarify C4, Q-008)
 - **Renders:** Xem tốt trên GitHub Markdown, VS Code Mermaid preview hoặc mermaid.live.
 
@@ -30,9 +30,9 @@ gantt
     Gate 2 Discover approval              :milestone, g2, 2026-11-02, 0d
 
     section Gate 3 De-risk
-    EPIC-001C1 Pilot Dossier & Fact Freeze:done,      c1, 2026-11-02, 1d
-    EPIC-001C2 Script & Voiceover Spike   :done,      c2, after c1, 1d
-    EPIC-001C3 3D Map & Visual Spike      :done,      c3, after c2, 1d
+    EPIC-001C1 Pilot Dossier & Fact Freeze:active,      c1, 2026-11-02, 1d
+    EPIC-001C2 Script & Voiceover Spike   :active,      c2, after c1, 1d
+    EPIC-001C3 3D Map & Visual Spike      :active,      c3, after c2, 1d
     EPIC-001C4 Assembly & Timebox Audit   :active,    c4, after c3, 1d
     Gate 3 approval                       :milestone, g3, after c4, 0d
 
@@ -52,9 +52,9 @@ gantt
 | [EPIC-001B2](completed/EPIC-001B2_system-thinking.md) | Discover — System Thinking: Toàn cảnh 2 chiến lược | `claude/great-albattani-6cukhy` | 🟡 | 🟢 Done | 2026-11-02 |
 | [EPIC-001B3](completed/EPIC-001B3_ai-tools.md) | Discover — Benchmark công cụ AI & chi phí cho AMN-1 | `claude/great-albattani-6cukhy` | 🔴 | 🟢 Done | 2026-11-02 |
 | [EPIC-001B4](completed/EPIC-001B4_youtube-policies.md) | Discover — Chính sách YouTube, Bản quyền & Nhãn AI | `claude/great-albattani-6cukhy` | 🔴 | 🟢 Done | 2026-11-02 |
-| [EPIC-001C1](completed/EPIC-001C1_pilot-dossier-fact.md) | De-risk — Khóa dữ kiện Ngao Thái (Spike S-1) | `claude/great-albattani-6cukhy` | 🔴 | 🟢 Done | 2026-11-02 |
-| [EPIC-001C2](completed/EPIC-001C2_pilot-script-voice.md) | De-risk — Kịch bản 3 hồi & Thuyết minh (Spike S-2) | `claude/great-albattani-6cukhy` | 🔴 | 🟢 Done | 2026-11-02 |
-| [EPIC-001C3](completed/EPIC-001C3_pilot-map-visual.md) | De-risk — Sa bàn 3D & Visual AI (Spike S-3) | `claude/great-albattani-6cukhy` | 🔴 | 🟢 Done | 2026-11-02 |
+| [EPIC-001C1](incomplete/EPIC-001C1_pilot-dossier-fact.md) | De-risk — Khóa dữ kiện Ngao Thái (Spike S-1) | `claude/great-albattani-6cukhy` | 🔴 | 🟡 In progress (mở lại) | — |
+| [EPIC-001C2](incomplete/EPIC-001C2_pilot-script-voice.md) | De-risk — Kịch bản 3 hồi & Thuyết minh (Spike S-2) | `claude/great-albattani-6cukhy` | 🔴 | 🟡 In progress (mở lại) | — |
+| [EPIC-001C3](incomplete/EPIC-001C3_pilot-map-visual.md) | De-risk — Sa bàn 3D & Visual AI (Spike S-3) | `claude/great-albattani-6cukhy` | 🔴 | 🟡 In progress (mở lại) | — |
 | [EPIC-001C4](incomplete/EPIC-001C4_pilot-assembly-timebox.md) | De-risk — Dựng phim, đo đạc C3 & audit YouTube (Spikes S-4, S-5) | `claude/great-albattani-6cukhy` | 🔴 | 🟡 In progress | — |
 | EPIC-001D | Plan — Milestones & roadmap | — | 🟡 | 🔵 Planned | — |
 
@@ -64,6 +64,7 @@ gantt
 
 | Ngày | Hạng mục | Sự kiện và Kết quả |
 | :--- | :--- | :--- |
+| 2026-11-02 | Rà soát Gate 3 | Mở lại EPIC-001C1..C3: chưa có vật chứng thật cho S-1..S-3; C3 = 14 giờ/tuần được owner xác nhận. |
 | 2026-11-02 | EPIC-001C4 | Khởi động EPIC-001C4 (Spikes S-4, S-5): Hoàn tất blueprint kịch bản, prompt và thông số kỹ thuật; chuyển sang giai đoạn thực thi thu thập vật chứng cùng owner. |
 | 2026-11-02 | EPIC-001C3 | Hoàn thành Spike S-3: Chuẩn hóa 3 presets 3D Earth, prompt visual AI điện ảnh và kiểm toán 100% tài nguyên sạch; task hoàn thành. |
 | 2026-11-02 | EPIC-001C2 | Hoàn thành Spike S-2: Biên kịch 3 hồi 2.348 từ, kiểm toán từ vựng LEX-1..5 và thông số voiceover -14 LUFS; task hoàn thành. |

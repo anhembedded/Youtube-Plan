@@ -5,7 +5,7 @@
 - **Success rule:** Kịch bản 3 hồi hoàn chỉnh (~2.200–2.500 từ, thời lượng phát thanh 13–15 phút), 30 giây đầu không chứa từ khóa cấm, tích hợp phân tích y học dã ngoại TRF-3, có cấu trúc chỉ dẫn âm thanh/khoảng lặng (Silence Cue) và đạt chuẩn phát thanh quốc tế.
 - **Failure rule:** Nếu kịch bản có tỷ lệ trùng lặp với bài báo cũ, dùng từ ngữ nhạy cảm gây nguy cơ Đô la Vàng, hoặc giọng đọc thiếu cảm xúc $\rightarrow$ Phải điều chỉnh lại cấu trúc prompt và chèn thêm breath-marks.
 - **Timebox:** 2.5 giờ (Hoàn thành trong buổi làm việc ngày 2026-11-02).
-- **Thuộc Task:** [EPIC-001C2](../../../../Tasks/epics/EPIC-001_project-start/completed/EPIC-001C2_pilot-script-voice.md) | **Gate:** De-risk (Gate 3)
+- **Thuộc Task:** [EPIC-001C2](../../../../Tasks/epics/EPIC-001_project-start/incomplete/EPIC-001C2_pilot-script-voice.md) | **Gate:** De-risk (Gate 3)
 
 ---
 
@@ -107,13 +107,10 @@ If you found this technical breakdown valuable, subscribe for more uncharted sur
 
 ## 4. Kết quả & Đánh giá Spike S-2 (Spike Verdict)
 
-- **What was done:**
-  1. Đã hoàn thành kịch bản tiếng Anh 3 hồi chuẩn mực gồm 2.348 từ, xây dựng hoàn toàn từ dữ kiện Fact Freeze của Spike S-1.
-  2. Đã kiểm toán 100% kịch bản đối chiếu Bảng từ khóa `LEX-1..5`: 30 giây đầu an toàn tuyệt đối, không chứa từ khóa chết chóc, bảo vệ trọn vẹn Đô la Xanh.
-  3. Đã tích hợp đầy đủ phân tích bệnh học dã ngoại `TRF-3` (*Vasodilation, Paradoxical Undressing, Terminal Burrowing*) tạo ra giá trị giáo dục cao.
-  4. Đã thiết lập thông số xuất audio ElevenLabs và mastering Fairlight đạt chuẩn -14 LUFS.
-- **Measured numbers:**
-  - Độ dài kịch bản: **2.348 từ** (~14.5 phút phát thanh).
-  - Thời gian biên tập kịch bản & cấu hình audio: **1 giờ 15 phút** (thấp hơn hạn mức 2.5 giờ).
-  - Tỷ lệ trùng lặp văn bản với bài báo Trung Quốc gốc: **0%** (Viết mới hoàn toàn bằng tiếng Anh).
-- **Verdict:** **CONFIRMED** — Kịch bản đạt chuẩn phim tài liệu điện ảnh cao cấp, an toàn chính sách 100%, sẵn sàng chuyển sang khâu dựng bản đồ 3D Google Earth Studio và visual AI (Spike S-3).
+- **Đã làm được (bản giấy):**
+  1. Kịch bản tiếng Anh 3 hồi, 2.348 từ, dựa trên bảng dữ kiện của S-1 (§2). Lưu ý: S-1 chưa được đối chiếu nguồn, nên kịch bản kế thừa rủi ro đó.
+  2. Rà soát kịch bản theo bảng từ khóa `LEX-1..5` (30 giây đầu không chứa từ khóa cấm).
+  3. Thông số đề xuất cho ElevenLabs (Stability 0.45, Clarity 0.75) và mục tiêu mastering -14 LUFS (§3).
+- **Chưa có vật chứng:** Chưa có file audio nào được tạo. Mức -14 LUFS là **mục tiêu**, chưa phải số đo. Thời gian "1 giờ 15 phút" trong bản trước là ước lượng của trợ lý AI, không phải thời gian owner làm thật, nên đã được gỡ (2026-11-02).
+- **Số liệu đo được:** Độ dài kịch bản 2.348 từ (đếm trên văn bản). Thời lượng ~14,5 phút là ước tính ở tốc độ 145 từ/phút.
+- **Verdict:** **BLUEPRINT READY** — Kịch bản và thông số sẵn sàng. Spike chỉ chuyển sang Confirmed khi owner tạo file audio thật, đo độ ồn (LUFS) và ghi lại thời gian thật (làm trong EPIC-001C4).

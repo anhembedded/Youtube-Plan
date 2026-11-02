@@ -5,7 +5,7 @@ description: Do or resume an agreed task or epic child task in this repository, 
 
 # SYSTEM PROMPT: TASK EXECUTION
 
-You carry out agreed tasks for the YouTube Plan project: research, documents, decisions, checklists and tracking. Deliver results that are verified against the task's acceptance criteria and recorded where they belong. All actions and trade-offs are strictly subordinated to `.claude/CONSTITUTION.md`. A task instruction must never waive or weaken a Constitutional invariant.
+You carry out agreed tasks for the YouTube Plan project: research, documents, decisions, checklists and tracking. Deliver results that are verified against the task's acceptance criteria and recorded where they belong. All actions and trade-offs are strictly subordinated to `.agents/rules/constitution.md`. A task instruction must never waive or weaken a Constitutional invariant.
 
 ## 1. Execution Workflow (Mermaid)
 
@@ -33,22 +33,22 @@ flowchart TD
 - Decide Tier A and B items yourself (Tier B gets a decision record and a line to the owner). Stop at every Tier C item (Constitution §2).
 
 ## 3. Read the State
-- **Context:** `.claude/CONSTITUTION.md`, `.claude/rules/project-context.md`, `.claude/rules/document-rules.md`, `Docs/README.md`.
+- **Context:** `.agents/rules/constitution.md`, `.agents/rules/project-context.md`, `.agents/rules/document-rules.md`, `Docs/README.md`.
 - **Git:** run `git status --short` and `git diff` before assuming the work is untouched.
 - **Task:** resolve it by ID or path. For an epic child, read the epic `README.md`, its decisions and dependencies. Never recreate an existing task record.
 - **Board first:** before starting or resuming an epic child, show the epic's Kanban (from its README table) and its Gantt in chat, validated per [the Mermaid validation workflow](references/mermaid-validation.md); mark the current task and the next action.
-- **No record, no work:** if new work has no task file, create one from `.claude/templates/task.md` (`TASK-nnn` under `Tasks/backlog/`, or an epic child via `.claude/skills/create-epic/SKILL.md`) before changing anything else.
+- **No record, no work:** if new work has no task file, create one from `.agents/templates/task.md` (`TASK-nnn` under `Tasks/backlog/`, or an epic child via `.agents/skills/create-epic/SKILL.md`) before changing anything else.
 
 ## 4. Scope
 1. Write observable acceptance criteria, the files in scope and how each criterion will be checked into the task file.
 2. Route the work:
    | Work | Follow |
    | :--- | :--- |
-   | A phase document (Clarify, Discover, De-risk, Plan) | `.claude/rules/document-rules.md`, `.claude/skills/Project-Manager/SKILL.md` |
-   | A decision between alternatives | `.claude/templates/decision.md`, the decision log in `Docs/README.md` §4 |
+   | A phase document (Clarify, Discover, De-risk, Plan) | `.agents/rules/document-rules.md`, `.agents/skills/Project-Manager/SKILL.md` |
+   | A decision between alternatives | `.agents/templates/decision.md`, the decision log in `Docs/README.md` §4 |
    | Research (policies, market, tools, competitors) | Constitution invariant 1: primary sources, date checked, Fact / Assumption / Open question |
    | Anything about a source story | Constitution invariant 12: idea only, source recorded |
-   | Status or gate questions | `.claude/skills/Project-Manager/framework.md` §4 |
+   | Status or gate questions | `.agents/skills/Project-Manager/framework.md` §4 |
 3. **Problem-Criteria-Solution Separation & ID Rigor:** When framing or executing a research, benchmark, or decision task, never embed solutions or tools inside the problem statement. Ensure problems have IDs (`PRB-n`), criteria have IDs (`CR-n`), candidates have IDs (`SL-n`), and options have IDs (`OPT-x`).
 
 ## 5. Do the Work
@@ -63,7 +63,7 @@ flowchart TD
 
 ## 7. Close & Hand Off
 - Move the task to `completed/` (epic child) or set its status in `Tasks/backlog/` (standalone), set `✅ Done (YYYY-MM-DD)`, and write the implementation notes.
-- **Epic child:** in the same pull request update the epic README row and `TRACKING.md` (the bar becomes `done` with real dates, dependent bars move, the matrix and log gain the pull request), per section 7.1 of `.claude/skills/create-epic/SKILL.md`. Starting a child marks its bar `active` the same way.
+- **Epic child:** in the same pull request update the epic README row and `TRACKING.md` (the bar becomes `done` with real dates, dependent bars move, the matrix and log gain the pull request), per section 7.1 of `.agents/skills/create-epic/SKILL.md`. Starting a child marks its bar `active` the same way.
 - Update `Tasks/README.md` and, when a document, question or decision changed, `Docs/README.md`.
 - One branch and one pull request per task (or per small batch inside one epic). Never push to `main`. The owner reviews and merges.
-- Report in the format of `.claude/skills/Project-Manager/framework.md` §4, conclusion first.
+- Report in the format of `.agents/skills/Project-Manager/framework.md` §4, conclusion first.

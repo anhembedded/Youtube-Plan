@@ -4,7 +4,7 @@ description: The format of a charter (Clarify) — the project Clarify (Docs/Pro
 
 # Charter — {the project, or EPIC-{nnn} short title}
 
-<!-- An epic writes one only when create-epic §4 calls for it; an accepted PRO-nnn replaces it. IDs follow .claude/rules/document-rules.md §2; in an epic they are cited with the epic (EPIC-nnn AC1). -->
+<!-- An epic writes one only when create-epic §4 calls for it; an accepted PRO-nnn replaces it. IDs follow .agents/rules/document-rules.md §2; in an epic they are cited with the epic (EPIC-nnn AC1). -->
 ## At a glance
 | Item | Content |
 | :--- | :--- |

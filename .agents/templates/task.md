@@ -4,7 +4,7 @@ description: The format of a standalone task (Tasks/backlog/TASK-nnn_slug.md) or
 
 # {task id} — {the outcome, not the activity}
 
-<!-- TASK-nnn for a standalone task, EPIC-nnnA for an epic child. Choose one value for status, risk and size. Remove optional fields that do not apply. Done through .claude/skills/execute-task/SKILL.md. -->
+<!-- TASK-nnn for a standalone task, EPIC-nnnA for an epic child. Choose one value for status, risk and size. Remove optional fields that do not apply. Done through .agents/skills/execute-task/SKILL.md. -->
 **Status:** {🔵 Backlog / 🟡 In progress / ✅ Done (YYYY-MM-DD) / ❌ Cancelled (YYYY-MM-DD; reason)}
 **Priority:** {optional, standalone only: P1 / P2 / P3}
 **Board:** {standalone only: the one line Tasks/README.md shows — the outcome while open, the result once Done. An epic child has none: its epic README row is its board.}

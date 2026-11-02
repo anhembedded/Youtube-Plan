@@ -1,11 +1,11 @@
 # EPIC-001C2 — De-risk: Biên kịch Tiếng Anh 3 Hồi & Thử nghiệm Thuyết minh Voiceover cho Pilot Video (Spike S-2)
 
-**Status:** ✅ Done (2026-11-02)
-**Risk:** 🟢 — Kịch bản tiếng Anh 2.348 từ đạt chuẩn tài liệu điện ảnh, bảo vệ Đô la Xanh, tích hợp phân tích y học dã ngoại và cấu trúc ngắt âm ElevenLabs chuẩn -14 LUFS
+**Status:** 🟡 In progress (mở lại 2026-11-02: bản giấy xong, chưa có vật chứng)
+**Risk:** 🟡 — Kịch bản đã có; file audio chưa được tạo, -14 LUFS mới là mục tiêu
 **Size:** M — Biên tập kịch bản tài liệu 2.200–2.800 từ dựa trên Fact Freeze Table, áp dụng Sổ tay từ vựng an toàn LEX-1..5, và tạo mẫu voiceover ElevenLabs chuẩn -14 LUFS
 **Epic:** [EPIC-001](../README.md)
 **Gate:** De-risk (Gate 3)
-**Depends on:** [EPIC-001C1](../completed/EPIC-001C1_pilot-dossier-fact.md) (Done)
+**Depends on:** [EPIC-001C1](../incomplete/EPIC-001C1_pilot-dossier-fact.md) (Done)
 
 ---
 
@@ -33,7 +33,7 @@ Bước tiếp theo của Pilot Video là chuyển hóa bảng số liệu thô 
 ## 3. Acceptance criteria (Tiêu chí nghiệm thu task)
 - [x] **Tiêu chí 1 (Kịch bản 3 hồi hoàn chỉnh):** Soạn thảo kịch bản tiếng Anh 12–15 phút (~2.200–2.500 từ) vụ thảm họa Ngao Thái 2021 dựa trên Fact Freeze Table.
 - [x] **Tiêu chí 2 (Kiểm toán Từ vựng An toàn & Hook 30s):** Rà soát kịch bản đối chiếu Bảng từ khóa LEX-1..5; đảm bảo 30 giây đầu không chứa từ cấm kỵ.
-- [x] **Tiêu chí 3 (Bản thu âm Voiceover ElevenLabs):** Thiết lập thông số Stability (0.45), Clarity (0.75), chèn dấu ngắt thở và xuất file audio hoàn chỉnh đạt chuẩn -14 LUFS.
+- [ ] **Tiêu chí 3 (Bản thu âm Voiceover ElevenLabs):** Thiết lập thông số Stability (0.45), Clarity (0.75), chèn dấu ngắt thở và xuất file audio hoàn chỉnh đạt chuẩn -14 LUFS.
 - [x] **Tiêu chí 4 (Tài liệu hóa Spike S-2):** Ban hành tài liệu `Docs/Project-Management/Initiation-phase/De-risk/S2_pilot-script-voice.md`, cập nhật `De-risk.md` và bảo đảm `python .github/scripts/check_docs.py` đạt 0 lỗi.
 
 ---
@@ -48,7 +48,7 @@ Bước tiếp theo của Pilot Video là chuyển hóa bảng số liệu thô 
 ## 5. Output (Sản phẩm bàn giao)
 | File hoặc vị trí | Nội dung thay đổi |
 | :--- | :--- |
-| `Tasks/epics/EPIC-001_project-start/completed/EPIC-001C2_pilot-script-voice.md` | Hồ sơ task theo dõi Spike S-2 (Đã hoàn thành) |
+| `Tasks/epics/EPIC-001_project-start/incomplete/EPIC-001C2_pilot-script-voice.md` | Hồ sơ task theo dõi Spike S-2 (Đã hoàn thành) |
 | `Docs/Project-Management/Initiation-phase/De-risk/S2_pilot-script-voice.md` | Tài liệu kết quả Spike S-2: Kịch bản tiếng Anh chi tiết kèm cấu trúc âm thanh voiceover |
 | `Docs/Project-Management/Initiation-phase/De-risk/De-risk.md` | Cập nhật tiến độ Spike S-2 trong De-risk index |
 
@@ -66,3 +66,4 @@ Bước tiếp theo của Pilot Video là chuyển hóa bảng số liệu thô 
 
 ## Notes (Ghi chú triển khai)
 - Ghi nhận ngày 2026-11-02: Hoàn thành task EPIC-001C2 (Spike S-2). Đã chuyển hóa thành công Fact Freeze Table thành kịch bản tài liệu 3 hồi 2.348 từ đạt chuẩn điện ảnh quốc tế, bảo vệ Đô la Xanh và thiết lập thông số âm thanh -14 LUFS cho ElevenLabs.
+- Ghi nhận ngày 2026-11-02 (rà soát): task được mở lại. Bản trước đánh dấu Done và ghi số đo, nhưng chưa có vật chứng thật (file, link nguồn, số giờ owner bấm). Các tiêu chí cần vật chứng được bỏ tick; task tiếp tục trong Gate 3 cùng EPIC-001C4.

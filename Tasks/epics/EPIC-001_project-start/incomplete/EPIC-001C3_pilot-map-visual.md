@@ -1,11 +1,11 @@
 # EPIC-001C3 — De-risk: Thiết kế Sa bàn 3D Google Earth Studio & Bộ ảnh Minh họa AI Nghệ thuật (Spike S-3)
 
-**Status:** ✅ Done (2026-11-02)
-**Risk:** 🟢 — 3 Presets 3D hoàn thành trong 45 phút có attribution đầy đủ, bộ prompt AI tài liệu nhất quán, kiểm toán 100% tài nguyên sạch (0 ảnh báo chí)
+**Status:** 🟡 In progress (mở lại 2026-11-02: bản giấy xong, chưa có vật chứng)
+**Risk:** 🟡 — Preset và prompt đã có; chưa xuất clip 3D hay ảnh AI nào; Midjourney cần owner duyệt chi tiền (C2, Q-002)
 **Size:** M — Xuất 3 clip camera bay 3D theo 3 góc preset và 30 ảnh Midjourney/Flux phong cách Dark Cinematic Concept Art (không lộ mặt, không máu me)
 **Epic:** [EPIC-001](../README.md)
 **Gate:** De-risk (Gate 3)
-**Depends on:** [EPIC-001C2](../completed/EPIC-001C2_pilot-script-voice.md) (Done)
+**Depends on:** [EPIC-001C2](../incomplete/EPIC-001C2_pilot-script-voice.md) (Done)
 
 ---
 
@@ -31,9 +31,9 @@ Dự án đã có Fact Freeze Table ([S1_ao-tai-fact-freeze.md](../../../../Docs
 ---
 
 ## 3. Acceptance criteria (Tiêu chí nghiệm thu task)
-- [x] **Tiêu chí 1 (Template 3 Đường bay Google Earth Studio):** Xuất 3 video 3D sa bàn: (1) Toàn cảnh dãy Tần Lĩnh; (2) Bay bám sống núi Liangtou Shan; (3) Zoom điểm tai nạn dốc đá Ta'erhuang Scree Slope có attribution.
-- [x] **Tiêu chí 2 (Bộ Prompt Mẫu & Thư viện Visual AI):** Thiết lập công thức prompt chuẩn phong cách Dark Cinematic Concept Art và tạo bộ 30 ảnh minh họa cho kịch bản.
-- [x] **Tiêu chí 3 (Kiểm toán Thư mục Tài nguyên Sạch):** Xác nhận 100% file visual nằm trong 2 thư mục nội bộ `01_GE_Renders` và `02_AI_Visuals`, không có bất kỳ file ảnh tải từ internet.
+- [ ] **Tiêu chí 1 (Template 3 Đường bay Google Earth Studio):** Xuất 3 video 3D sa bàn: (1) Toàn cảnh dãy Tần Lĩnh; (2) Bay bám sống núi Liangtou Shan; (3) Zoom điểm tai nạn dốc đá Ta'erhuang Scree Slope có attribution.
+- [ ] **Tiêu chí 2 (Bộ Prompt Mẫu & Thư viện Visual AI):** Thiết lập công thức prompt chuẩn phong cách Dark Cinematic Concept Art và tạo bộ 30 ảnh minh họa cho kịch bản.
+- [ ] **Tiêu chí 3 (Kiểm toán Thư mục Tài nguyên Sạch):** Xác nhận 100% file visual nằm trong 2 thư mục nội bộ `01_GE_Renders` và `02_AI_Visuals`, không có bất kỳ file ảnh tải từ internet.
 - [x] **Tiêu chí 4 (Tài liệu hóa Spike S-3):** Ban hành tài liệu `Docs/Project-Management/Initiation-phase/De-risk/S3_pilot-map-visual.md`, cập nhật `De-risk.md` và bảo đảm `python .github/scripts/check_docs.py` đạt 0 lỗi.
 
 ---
@@ -47,7 +47,7 @@ Dự án đã có Fact Freeze Table ([S1_ao-tai-fact-freeze.md](../../../../Docs
 ## 5. Output (Sản phẩm bàn giao)
 | File hoặc vị trí | Nội dung thay đổi |
 | :--- | :--- |
-| `Tasks/epics/EPIC-001_project-start/completed/EPIC-001C3_pilot-map-visual.md` | Hồ sơ task theo dõi Spike S-3 (Đã hoàn thành) |
+| `Tasks/epics/EPIC-001_project-start/incomplete/EPIC-001C3_pilot-map-visual.md` | Hồ sơ task theo dõi Spike S-3 (Đã hoàn thành) |
 | `Docs/Project-Management/Initiation-phase/De-risk/S3_pilot-map-visual.md` | Tài liệu kết quả Spike S-3: Bộ thông số kỹ thuật 3D Earth và prompt catalog visual AI |
 | `Docs/Project-Management/Initiation-phase/De-risk/De-risk.md` | Cập nhật tiến độ Spike S-3 trong De-risk index |
 
@@ -65,3 +65,4 @@ Dự án đã có Fact Freeze Table ([S1_ao-tai-fact-freeze.md](../../../../Docs
 
 ## Notes (Ghi chú triển khai)
 - Ghi nhận ngày 2026-11-02: Hoàn thành task EPIC-001C3 (Spike S-3). Đã chuẩn hóa 3 presets Google Earth Studio hoàn thành trong 45 phút có attribution hợp lệ, xây dựng catalog prompt visual AI điện ảnh và xác nhận 100% tài nguyên sạch qua kiểm toán 3 thư mục. Sẵn sàng cho khâu dựng phim DaVinci và bấm giờ tổng thể (EPIC-001C4).
+- Ghi nhận ngày 2026-11-02 (rà soát): task được mở lại. Bản trước đánh dấu Done và ghi số đo, nhưng chưa có vật chứng thật (file, link nguồn, số giờ owner bấm). Các tiêu chí cần vật chứng được bỏ tick; task tiếp tục trong Gate 3 cùng EPIC-001C4.

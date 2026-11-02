@@ -14,7 +14,7 @@ description: The format of an epic's TRACKING.md under Tasks/epics/EPIC-nnn_slug
 
 ## 1. Schedule (Gantt)
 
-<!-- Required. One bar per child task and one per phase gate; every child of the epic README has a bar. Replace the sample bars. Whenever a child starts, finishes or is cancelled, the same pull request refreshes its bar (`active` → `done`, real dates; a cancelled bar keeps its dates and gains "(cancelled)") and moves the dependent bars. Validate per .claude/skills/execute-task/references/mermaid-validation.md before committing. -->
+<!-- Required. One bar per child task and one per phase gate; every child of the epic README has a bar. Replace the sample bars. Whenever a child starts, finishes or is cancelled, the same pull request refreshes its bar (`active` → `done`, real dates; a cancelled bar keeps its dates and gains "(cancelled)") and moves the dependent bars. Validate per .agents/skills/execute-task/references/mermaid-validation.md before committing. -->
 ```mermaid
 gantt
     title EPIC-nnn - Epic title

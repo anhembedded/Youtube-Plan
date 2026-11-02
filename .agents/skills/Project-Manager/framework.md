@@ -48,7 +48,7 @@ Each rule, spec or definition lives in one place (Constitution invariant 2).
 | a word or its meaning | `Docs/VOCABULARY/README.md` |
 | status, registers, approvals | `Docs/README.md` |
 | order of work, milestones, the epic roadmap | `Docs/Project-Management/Plan/Plan.md` |
-| new scope or work of unclear value | a proposal in `Tasks/proposal/` (`.claude/templates/proposal.md`) |
+| new scope or work of unclear value | a proposal in `Tasks/proposal/` (`.agents/templates/proposal.md`) |
 | the state of an epic or a task | the epic's `README.md` and `TRACKING.md`, the task file, and `Tasks/README.md` |
 
 Changing scope or acceptance criteria, spending money, choosing a tool or provider, publishing, and using third-party material are
@@ -120,4 +120,4 @@ The four phases of a project and where they sit here (PMBOK 6 names in brackets)
 3. **Each step states:** goal, output, exit criterion, time-box or stop rule, owner, and what blocks it (Q and D IDs).
 4. **Sequence by risk, not by ease.** Do first the step whose answer is most likely to change a major decision (e.g. whether remade AI-voice story videos can be monetized at all).
 5. **Close the plan.** Include what closing needs: acceptance against Clarify §6, lessons learned, and what happens after the project ends.
-6. **Where the plan is kept:** the milestones and the epic roadmap in `Docs/Project-Management/Plan/Plan.md`; the work itself as epics and tasks in `Tasks/` (`.claude/skills/create-epic/SKILL.md`), shown on `Tasks/README.md`. Gates 1–4 are tracked as EPIC-001, whose phase folders are skipped because the project documents are those phases.
+6. **Where the plan is kept:** the milestones and the epic roadmap in `Docs/Project-Management/Plan/Plan.md`; the work itself as epics and tasks in `Tasks/` (`.agents/skills/create-epic/SKILL.md`), shown on `Tasks/README.md`. Gates 1–4 are tracked as EPIC-001, whose phase folders are skipped because the project documents are those phases.
