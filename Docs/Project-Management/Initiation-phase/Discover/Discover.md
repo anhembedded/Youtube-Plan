@@ -118,6 +118,8 @@ Nghiên cứu các kênh bị tắt kiếm tiền hoặc bỏ cuộc trên diễ
 
 ## 5. Strategic alternative analysis — Original Remake Asset (Strategy 1) vs Disposable Churn & Burn (Strategy 2)
 
+*Bản phân tích toàn cảnh kiến trúc 4 trụ cột (Interconnectedness, Feedback Loops, Causality & Delays, Stocks and Flows) xem chi tiết tại [System Thinking](System-Thinking.md).*
+
 Một đề xuất phổ biến trong giới MMO là mô hình "Churn & Burn": *tải video ngắn Douyin/Kuaishou, lồng tiếng nhanh bằng AI, đăng ồ ạt để hốt tiền AdSense trước khi kênh bị khóa, rồi đổi tài khoản khác*. Tuyên bố thường gặp là một kênh có thể kiếm 200 triệu VNĐ (~$8.000 USD) vào tháng thứ 3 trước khi bị quét.
 
 Dưới đây là thẩm định mô hình này bằng các quy định nền tảng và dữ liệu thực tế:

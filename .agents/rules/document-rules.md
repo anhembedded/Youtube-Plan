@@ -38,6 +38,7 @@ A reader must not need the context of the conversation to understand a document:
 | S-1 | Spike (a timeboxed experiment) | De-risk (project or epic), one file each |
 | Q-001 | Open question | `Docs/README.md` §5, the only register |
 | D-001 | Decision record | `Docs/Decisions/` or an epic's `decisions/`; one global sequence, logged in `Docs/README.md` §4 |
+| CS-001 | Case study | `Docs/Case-Studies/`; logged in `Docs/README.md` |
 | PRO-001 | Proposal | `Tasks/proposal/` |
 | EPIC-001 | Epic | `Tasks/epics/` |
 | EPIC-001A | Epic child task | the epic's `incomplete/`, `completed/` or `cancelled/` |

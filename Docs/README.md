@@ -17,6 +17,8 @@
 | [Stakeholders](Project-Management/Stakeholders.md) | 1 Clarify | Draft |
 | [Vocabulary](VOCABULARY/README.md) | All | Draft |
 | [Discover](Project-Management/Initiation-phase/Discover/Discover.md) | 2 Discover | 0.6 Draft |
+| [System Thinking](Project-Management/Initiation-phase/Discover/System-Thinking.md) | 2 Discover | 1.0 Hoàn thành |
+| [Case Studies](Case-Studies/CS-001_churn-and-burn-vs-remake-asset.md) | Portfolio / Phỏng vấn | CS-001 Hoàn thành |
 | De-risk | 3 De-risk | Chưa bắt đầu |
 | Plan | 4 Plan | Chưa bắt đầu |
 | [Project-Process](Project-Process/Thinking%20New%20project.md) | The method | Tài liệu tham chiếu |
@@ -90,3 +92,11 @@ Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. T
 | SRC-17 | YouTube Help, "Channel terminations & payment withholding policy in YPP" | YouTube policy | Kiểm tra 2026-11-02 |
 | SRC-18 | Dữ liệu thị trường MMO: Giá mua kênh BKT, giá tài khoản AdSense ngoại, chi phí proxy/danh tính và tỷ lệ sống sót của kênh re-up | Market & creator data | Kiểm tra 2026-11-02 |
 | SRC-19 | Google Transparency Report, "YouTube Community Guidelines Enforcement: Channel Removals & Automated Detection" | Google transparency data | Kiểm tra 2026-11-02 |
+
+## 8. Case studies (Hồ sơ tình huống thực chiến)
+Nhật ký các tình huống phân tích đánh đổi chiến lược, quản trị rủi ro chính sách và xử lý bài toán kiến trúc thực tế. Được cấu trúc theo chuẩn STAR (Situation - Task - Action - Result) phục vụ portfolio chuyên môn và phỏng vấn nghề nghiệp (Senior PM / Product Lead).
+
+| ID | Tiêu đề Case Study | Chủ đề / Trọng tâm | Trạng thái | Ngày |
+| :--- | :--- | :--- | :--- | :--- |
+| [CS-001](Case-Studies/CS-001_churn-and-burn-vs-remake-asset.md) | Đánh đổi giữa Churn & Burn Arbitrage và Original Remake Asset | Quản trị rủi ro thanh toán AdSense, bẫy survivorship bias và bài toán solo creator | Hoàn thành | 2026-11-02 |
+

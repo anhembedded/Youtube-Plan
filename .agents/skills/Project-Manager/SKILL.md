@@ -21,16 +21,17 @@ Files marked *(not written yet)* are created in a later phase; until then, say s
 | Stakeholders and roles | `Docs/Project-Management/Stakeholders.md` |
 | Gate definitions, exit criteria, risks | `Docs/Project-Management/Initiation-phase/Approach.md` |
 | Scope, schedule and resource constraints, acceptance criteria | `Docs/Project-Management/Initiation-phase/Clarify/Clarify.md` |
-| How to write or revise a phase document (structure, IDs, tags, presentation) | `.claude/rules/document-rules.md` |
+| How to write or revise a phase document (structure, IDs, tags, presentation) | `.agents/rules/document-rules.md` |
 | Meaning of a project term, retired terms | `Docs/VOCABULARY/README.md` |
+| Case studies, architectural trade-offs, interview portfolio | `Docs/Case-Studies/` |
 | Milestones and the epic roadmap | `Docs/Project-Management/Plan/Plan.md` *(not written yet)* |
 | Proposals, epics and standalone tasks (the board) | `Tasks/README.md` |
 | Repository layout, IDs and the decision process | `Tasks/proposal/PRO-001.md` (accepted) |
-| Templates for every document type | `.claude/templates/` |
-| Creating an epic; doing a task | `.claude/skills/create-epic/SKILL.md`, `.claude/skills/execute-task/SKILL.md` |
-| Meaning of an AI-layer term | `.claude/rules/ai-glossary.md` |
-| Autonomy tiers and invariants | `.claude/CONSTITUTION.md` |
-| Background on the owner and the project | `.claude/rules/project-context.md` |
+| Templates for every document type | `.agents/templates/` (or `.claude/templates/`) |
+| Creating an epic; doing a task | `.agents/skills/create-epic/SKILL.md`, `.agents/skills/execute-task/SKILL.md` |
+| Meaning of an AI-layer term | `.agents/rules/ai-glossary.md` |
+| Autonomy tiers and invariants | `.agents/rules/constitution.md` |
+| Background on the owner and the project | `.agents/rules/project-context.md` |
 
 Read `Docs/README.md` first (once it exists), then only what the task touches. Do not restate these facts in your answer or in other files; link to them.
 
@@ -40,7 +41,7 @@ Read `Docs/README.md` first (once it exists), then only what the task touches. D
    - Check the prerequisites first: the open questions and decisions that block each step, and whether Gate 3 evidence exists.
    - Output the plan as steps, each with the fields Framework §7 rule 3 lists. Mark anything not yet decidable `TODO → Plan phase`.
    - A change to scope or acceptance criteria is Tier C: present options, trade-offs and a recommendation, then wait.
-2. **Write or revise a phase document** (Clarify, Discover, De-risk, Plan and later): follow `.claude/rules/document-rules.md` from the first draft, not as a later fix. Name the phase on every deferred item, give every item a permanent ID, trace it both ways, keep secrets and personal data out, keep AI-layer content out of `Docs/`, and finish with the checks in its rule 20.
+2. **Write or revise a phase document** (Clarify, Discover, De-risk, Plan and later): follow `.agents/rules/document-rules.md` from the first draft, not as a later fix. Name the phase on every deferred item, give every item a permanent ID, trace it both ways, keep secrets and personal data out, keep AI-layer content out of `Docs/`, and finish with the checks in its rule 20.
 3. **Triage** a `TODO` or question: apply Framework §2, tag it with its phase (`TODO → Discover phase`, `→ De-risk phase` or `→ Plan phase`), and keep its register row consistent.
 4. **Record** a question, decision or approval in its home (Framework §3, `Docs/README.md`).
    - IDs (Q, D) are never reused. A decided record is superseded, not edited.
@@ -48,12 +49,13 @@ Read `Docs/README.md` first (once it exists), then only what the task touches. D
 5. **Route** a change to its one source of truth (Framework §3).
 6. **Report status** in the format of Framework §4.
 7. **Check consistency:** run `python3 .github/scripts/check_docs.py`, then do the remaining rows of Framework §5 by reading; fix every finding. Never add to the script's allowlist without a reason and the user's agreement.
-8. Update the index (`Docs/README.md`) and the board (`Tasks/README.md`) in the same change as the document change: document map, registers, approvals. IDs (Q, D) are never reused; close a question by setting its status and linking the answer. Do not paste content from other documents into the index; link to it. When a placeholder gets real content, replace the `TODO` and remove the matching "Not started". A new project term goes into `Docs/VOCABULARY/README.md` in the same change; a new AI-layer term into `.claude/rules/ai-glossary.md`.
+8. **Update the index (`Docs/README.md`) and the board (`Tasks/README.md`)** in the same change as the document change: document map, registers, approvals. IDs (Q, D) are never reused; close a question by setting its status and linking the answer. Do not paste content from other documents into the index; link to it. When a placeholder gets real content, replace the `TODO` and remove the matching "Not started". A new project term goes into `Docs/VOCABULARY/README.md` in the same change; a new AI-layer term into `.agents/rules/ai-glossary.md`.
+9. **Log a Case Study:** When a significant strategic pivot, architectural debate, or platform trade-off occurs (e.g. evaluating alternative business models, solving high-risk platform policies, or performing System Thinking), create or update a case study under `Docs/Case-Studies/CS-{nnn}_{slug}.md` and index it in `Docs/README.md`. Use the STAR / Situation-Problem-Action-Result format structured for technical portfolio and interview preparation.
 
 ## Rules
 
 - Never invent facts, names, dates, numbers or approvals. Write `TODO` or `Unknown — need to ask <who>`.
 - Roles and approvers come from `Docs/Project-Management/Stakeholders.md`, not from memory. Until it exists, the owner is the only approver.
 - Report; edit only what the task asks. Do not edit the Constitution without the user's approval.
-- Two layers: documents under `Docs/` are for the people on the project and hold no AI process (rules for the AI, skills, the Constitution). Everything about how the AI works lives under `.claude/`.
+- Two layers: documents under `Docs/` are for the people on the project and hold no AI process (rules for the AI, skills, the Constitution). Everything about how the AI works lives under `.agents/`.
 - Do not commit or push unless asked; when asked, one branch and one pull request per task, never to `main`.

@@ -24,9 +24,10 @@ gantt
 
     section Gate 2 Discover
     EPIC-001B1 Competitors & Genres       :done,      b1, 2026-11-02, 1d
-    EPIC-001B2 AI Tools Benchmark         :active,    b2, after b1, 1d
-    EPIC-001B3 YouTube Policies           :           b3, after b2, 1d
-    Gate 2                                :milestone, g2, after b3, 0d
+    EPIC-001B2 System Thinking            :done,      b2, after b1, 1d
+    EPIC-001B3 AI Tools Benchmark         :           b3, after b2, 1d
+    EPIC-001B4 YouTube Policies           :           b4, after b3, 1d
+    Gate 2                                :milestone, g2, after b4, 0d
 
     section Gate 3 De-risk
     EPIC-001C De-risk (chua uoc tinh)     :           c, after g2, 1d
@@ -45,8 +46,9 @@ gantt
 | :--- | :--- | :--- | :-: | :--- | :--- |
 | [EPIC-001A](completed/EPIC-001A_clarify.md) | Clarify — Hiến chương dự án được phê duyệt | `claude/great-albattani-6cukhy` | 🟡 | 🟢 Done | 2026-11-02 |
 | [EPIC-001B1](completed/EPIC-001B1_competitors-genres.md) | Discover — Nghiên cứu đối thủ & thể loại | `claude/great-albattani-6cukhy` | 🟡 | 🟢 Done | 2026-11-02 |
-| EPIC-001B2 | Discover — Benchmark công cụ AI & chi phí | — | 🔴 | 🔵 Planned | — |
-| EPIC-001B3 | Discover — Chính sách YouTube & phòng ngừa Reused content | — | 🔴 | 🔵 Planned | — |
+| [EPIC-001B2](completed/EPIC-001B2_system-thinking.md) | Discover — System Thinking: Toàn cảnh 2 chiến lược | `claude/great-albattani-6cukhy` | 🟡 | 🟢 Done | 2026-11-02 |
+| EPIC-001B3 | Discover — Benchmark công cụ AI & chi phí | — | 🔴 | 🔵 Planned | — |
+| EPIC-001B4 | Discover — Chính sách YouTube & phòng ngừa Reused content | — | 🔴 | 🔵 Planned | — |
 | EPIC-001C | De-risk — Pilot video & spikes | — | 🔴 | 🔵 Planned | — |
 | EPIC-001D | Plan — Milestones & roadmap | — | 🟡 | 🔵 Planned | — |
 
@@ -65,6 +67,7 @@ gantt
 | 2026-11-02 | EPIC-001B1 | Thu thập số liệu đối thủ thực tế và so sánh RPM vào Discover.md; task hoàn thành. |
 | 2026-11-02 | Candidate Strategy | Thẩm định chiến lược Churn & Burn Douyin vs Remake Asset bằng chính sách AdSense (SRC-16, SRC-17) và dữ liệu thị trường MMO (SRC-18); cập nhật Clarify v1.2 và Discover v0.5. |
 | 2026-11-02 | Localization | Bản ngữ hóa toàn bộ tài liệu dự án trong Docs và Tasks sang tiếng Việt kết hợp English terminology chuẩn hóa. |
+| 2026-11-02 | EPIC-001B2 | Hoàn thành System Thinking với 4 trụ cột, 3 Mermaid diagrams, ghi nhận CS-001 và ban hành System-Thinking.md. |
 
 ---
 

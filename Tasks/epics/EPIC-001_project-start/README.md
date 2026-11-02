@@ -30,9 +30,10 @@ Chỉ lập kế hoạch chi tiết cho gate kế tiếp. B, C và D được ch
 | :--- | :--- | :--- | :-: | :--- |
 | [EPIC-001A](completed/EPIC-001A_clarify.md) | Clarify — Hiến chương dự án được phê duyệt (Gate 1) | Không | 🟡 | ✅ Done (2026-11-02) |
 | [EPIC-001B1](completed/EPIC-001B1_competitors-genres.md) | Discover — Nghiên cứu đối thủ & thể loại câu chuyện (G1, G2, G5, G7) | EPIC-001A | 🟡 | ✅ Done (2026-11-02) |
-| EPIC-001B2 | Discover — Benchmark công cụ AI & chi phí (G4, C2, A4) | EPIC-001B1 | 🔴 | Planned, chuẩn bị chia nhỏ |
-| EPIC-001B3 | Discover — Chính sách YouTube & phòng ngừa Reused Content (C5, A1, A2) | EPIC-001B2 | 🔴 | Planned |
-| EPIC-001C | De-risk — Sản xuất pilot video và các spike kỹ thuật (Gate 3) | EPIC-001B3 | 🔴 | Planned, chưa chia nhỏ |
+| [EPIC-001B2](completed/EPIC-001B2_system-thinking.md) | Discover — System Thinking: Toàn cảnh kiến trúc hệ thống 2 chiến lược | EPIC-001B1 | 🟡 | ✅ Done (2026-11-02) |
+| EPIC-001B3 | Discover — Benchmark công cụ AI & chi phí (G4, C2, A4) | EPIC-001B2 | 🔴 | Planned |
+| EPIC-001B4 | Discover — Chính sách YouTube & phòng ngừa Reused Content (C5, A1, A2) | EPIC-001B3 | 🔴 | Planned |
+| EPIC-001C | De-risk — Sản xuất pilot video và các spike kỹ thuật (Gate 3) | EPIC-001B4 | 🔴 | Planned, chưa chia nhỏ |
 | EPIC-001D | Plan — Xác lập milestones và roadmap các Epic (Gate 4) | EPIC-001C | 🟡 | Planned, chưa chia nhỏ |
 
 ## 4. Phase exit criteria (Tiêu chí thoát giai đoạn)
