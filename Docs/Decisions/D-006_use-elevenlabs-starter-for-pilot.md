@@ -19,12 +19,13 @@
 - Owner đã tự mua gói và báo trong chat khoản $1,1. Chưa có hóa đơn trong repo. Chênh lệch $0,10 so với giá niêm yết chưa được giải thích (có thể là thuế hoặc phí; owner xác nhận từ hóa đơn).
 
 ## 2. Decision (Quyết định)
-🟢 Dùng ElevenLabs Starter làm công cụ giọng đọc cho video pilot. Chọn giọng và thử nghiệm do owner làm khi tạo audio.
+🟢 Dùng ElevenLabs Starter làm công cụ giọng đọc cho video pilot. Giọng đã chọn: **Adam – Distinct, Deep and Engaging** (owner chọn và thử Đoạn 01 cùng Đoạn 02 ngày 2026-11-02, chat và ảnh chụp màn hình).
 
 ## 3. Consequences (Hệ quả)
 - Chi phí thật đầu tiên của dự án: $1,1 (theo lời owner), ghi vào [S-4 §3](../Project-Management/Initiation-phase/De-risk/S4_pilot-assembly-timebox.md).
 - **Việc phải nhớ:** gói tự gia hạn thành $6 mỗi tháng sau tháng đầu nếu không hủy (theo giá niêm yết, SRC-27; chính sách gia hạn chưa kiểm tra). Owner quyết định giữ hay hủy sau pilot.
 - Kịch bản [S-2 v2](../Project-Management/Initiation-phase/De-risk/S2_pilot-script-voice.md) dài 11.045 ký tự (đếm cả khoảng trắng, đo trên văn bản kịch bản). Gói có 30.000 credit; một credit bằng bao nhiêu ký tự chưa kiểm tra, nên chưa biết gói có đủ cho vài lần thử hay không. Quy tắc: không tạo lại cả bài, chỉ tạo lại câu sai (TR-11).
+- Ảnh chụp màn hình của owner cho thấy sau lần thử đầu còn **39.042 credit**, mỗi lần tạo tối đa **10.000 ký tự**, và lần thử gồm Đoạn 01 và 02 (958 ký tự). Số credit trước khi thử chưa biết, nên chưa tính được một credit bằng bao nhiêu ký tự; số dư 39.042 cũng lớn hơn 30.000 trong giá niêm yết, lý do chưa rõ. `TODO → De-risk phase`: owner đọc số dư trước và sau một lần tạo.
 - Công cụ ảnh và các công cụ khác vẫn chưa được duyệt.
 
 ## 4. Open questions

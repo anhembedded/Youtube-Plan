@@ -234,6 +234,7 @@ Câu hỏi bốn ý ở phần kết là lời khuyên do biên kịch viết d�
 Chưa có file audio nào. Mọi giá trị dưới đây là **giá trị thiết kế**, không phải số đo.
 
 - **Công cụ:** ElevenLabs là ứng viên từ Discover (EPIC-001B3); chọn và mua là quyết định của owner, chưa duyệt.
+- **Giọng đã chọn (owner, 2026-11-02, D-006):** Adam. Mỗi lần tạo tối đa 10.000 ký tự (ảnh chụp màn hình của owner), nên cả bài 11.045 ký tự phải tạo ít nhất hai lần; các đoạn ở §6 đã nhỏ hơn mức đó.
 - **Tham số khởi điểm:** Stability 0,45; Clarity 0,75; Style 0,10; giọng trầm, kể chuyện. Chỉnh theo tai nghe của owner.
 - **Mastering:** mục tiêu −14 LUFS và true peak −1 dBFS; nhạc nền hạ −18 dB khi có giọng đọc. Đây là mục tiêu, cần đo trên file thật.
 - **Nhãn AI:** giọng tổng hợp và cảnh dựng bằng AI phải được khai báo khi tải lên (R-6); quy tắc ở Discover.
