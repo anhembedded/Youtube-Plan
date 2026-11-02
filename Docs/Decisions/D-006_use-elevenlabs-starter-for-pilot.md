@@ -1,0 +1,31 @@
+# D-006 — Dùng ElevenLabs gói Starter để tạo giọng đọc cho video pilot
+
+- **Scope:** Project ([EPIC-001C4](../../Tasks/epics/EPIC-001_project-start/incomplete/EPIC-001C4_pilot-assembly-timebox.md), Gate 3 De-risk)
+- **Date:** 2026-11-02
+- **Status:** Accepted
+- **Decided by:** The owner (*"tôi đã mua elevenlabs, 1.1usd"*, chat 2026-11-02, SRC-50 — bản dịch: *"I have bought ElevenLabs, 1.1 USD"*)
+- **Answers:** một phần Q-002 (chi tiêu đầu tiên cho công cụ). Ngân sách hàng tháng vẫn chưa chốt.
+
+| Nhãn (Label) | Ý nghĩa |
+| :--- | :--- |
+| ✅ Fact | Dữ kiện đã được kiểm chứng từ nguồn định danh kèm ngày kiểm tra |
+| 🟢 Owner decision | Quyết định chính thức của chủ dự án (The owner) |
+
+---
+
+## 1. Context (Bối cảnh)
+- [Benchmark](../Project-Management/Initiation-phase/Discover/AI-Tools-Benchmark.md) đề xuất ElevenLabs cho giọng đọc (SL-13), chờ owner duyệt.
+- Giá niêm yết kiểm tra 2026-11-02: Starter tháng đầu $1, sau đó $6 mỗi tháng, 30.000 credit (Fact, SRC-27).
+- Owner đã tự mua gói và báo trong chat khoản $1,1. Chưa có hóa đơn trong repo. Chênh lệch $0,10 so với giá niêm yết chưa được giải thích (có thể là thuế hoặc phí; owner xác nhận từ hóa đơn).
+
+## 2. Decision (Quyết định)
+🟢 Dùng ElevenLabs Starter làm công cụ giọng đọc cho video pilot. Chọn giọng và thử nghiệm do owner làm khi tạo audio.
+
+## 3. Consequences (Hệ quả)
+- Chi phí thật đầu tiên của dự án: $1,1 (theo lời owner), ghi vào [S-4 §3](../Project-Management/Initiation-phase/De-risk/S4_pilot-assembly-timebox.md).
+- **Việc phải nhớ:** gói tự gia hạn thành $6 mỗi tháng sau tháng đầu nếu không hủy (theo giá niêm yết, SRC-27; chính sách gia hạn chưa kiểm tra). Owner quyết định giữ hay hủy sau pilot.
+- Kịch bản [S-2 v2](../Project-Management/Initiation-phase/De-risk/S2_pilot-script-voice.md) dài 11.045 ký tự (đếm cả khoảng trắng, đo trên văn bản kịch bản). Gói có 30.000 credit; một credit bằng bao nhiêu ký tự chưa kiểm tra, nên chưa biết gói có đủ cho vài lần thử hay không. Quy tắc: không tạo lại cả bài, chỉ tạo lại câu sai (TR-11).
+- Công cụ ảnh và các công cụ khác vẫn chưa được duyệt.
+
+## 4. Open questions
+Hóa đơn thật của khoản $1,1 và chính sách gia hạn; `TODO → De-risk phase`.

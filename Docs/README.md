@@ -53,6 +53,7 @@ Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nh�
 | D-003 | Pilot video giữ vụ Ngao Thái dịp 1/5/2021, chỉ dùng dữ kiện có nguồn (S-1 §7) — [chi tiết](Decisions/D-003_keep-ao-tai-2021-sourced-facts.md) | Gate 3, Q-012 | Superseded by D-004 | 2026-11-02 |
 | D-004 | Không làm vụ Ngao Thái 5/2021; chọn một vụ có báo cáo điều tra chính thức cho pilot — [chi tiết](Decisions/D-004_choose-new-pilot-case.md) | Gate 3, Q-012 | Accepted | 2026-11-02 |
 | D-005 | Duyệt giải chạy 100 km Hoàng Hà Thạch Lâm (Bạch Ngân, 22/5/2021) làm đề tài pilot — [chi tiết](Decisions/D-005_approve-baiyin-race-as-pilot.md) | Gate 3, Q-013 | Accepted | 2026-11-02 |
+| D-006 | Dùng ElevenLabs gói Starter để tạo giọng đọc cho video pilot — [chi tiết](Decisions/D-006_use-elevenlabs-starter-for-pilot.md) | Gate 3, Q-002 | Accepted | 2026-11-02 |
 
 ## 5. Open-question register
 Câu trả lời được lấy trực tiếp từ owner trong chat ngày 2026-10-29 và 2026-11-02.
@@ -140,6 +141,7 @@ Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. R
 | SRC-47 | Video YouTube về vụ Bạch Ngân; tên kênh và link kênh xác nhận bằng oEmbed của YouTube: Fascinating Horror (https://www.youtube.com/watch?v=QZyAi93IBH0), Dark Records (https://www.youtube.com/watch?v=CqnCxxtS2II), Dark Historian (https://www.youtube.com/watch?v=GexeS4WMcps), True Crime China (https://www.youtube.com/watch?v=Cg2nMMpTOD8) | Competitor channels (chưa xem nội dung) | Kiểm tra 2026-11-02 |
 | SRC-48 | DeepSeek API pricing — https://api-docs.deepseek.com/quick_start/pricing | AI platform pricing | Kiểm tra 2026-11-02 |
 | SRC-49 | Claude pricing — https://claude.com/pricing | AI platform pricing | Kiểm tra 2026-11-02 |
+| SRC-50 | Owner trong chat: *"tôi đã mua elevenlabs, 1.1usd"* — duyệt và mua ElevenLabs Starter; số tiền theo lời owner, chưa có hóa đơn | The owner's words | 2026-11-02 |
 
 ## 8. Case studies (Hồ sơ tình huống thực chiến)
 Nhật ký các tình huống phân tích đánh đổi chiến lược, quản trị rủi ro chính sách và xử lý bài toán kiến trúc thực tế. Được cấu trúc theo chuẩn STAR (Situation - Task - Action - Result) phục vụ portfolio chuyên môn và phỏng vấn nghề nghiệp (Senior PM / Product Lead).
