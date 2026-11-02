@@ -9,7 +9,7 @@
 
 ---
 
-## 1. Bối cảnh Sự vụ: Bi kịch Tuyến Ngao Thái Tháng 5/2021 (The Incident Background)
+## 1. Bối cảnh Sự vụ (bản cũ — ĐÃ HỦY, xem §7)
 
 - **Địa điểm:** Tuyến xuyên việt Ngao Thái (Ao-Tai Traverse), Dãy núi Tần Lĩnh (Qinling Mountains), Tỉnh Thiểm Tây, Trung Quốc (Fact, SRC-24).
 - **Tọa độ địa lý:** 33°57' N đến 34°02' N, 107°30' E đến 107°51' E.
@@ -33,9 +33,9 @@ Phục vụ việc dựng camera bay 3D trên Google Earth Studio (Spike S-3) m�
 
 ---
 
-## 3. Bảng Dữ kiện Đóng băng Chi tiết theo Mốc Thời gian (The Fact Freeze Timeline)
+## 3. Bảng Dữ kiện theo Mốc Thời gian (bản cũ — ĐÃ HỦY, xem §7)
 
-Toàn bộ diễn biến thảm kịch được khóa cứng, biên kịch kịch bản tiếng Anh bắt buộc phải tuân thủ 100% dòng thời gian này:
+> ⚠️ Bảng dưới đây đã bị hủy sau khi đối chiếu nguồn (§6). Giữ lại làm lịch sử; **không được dùng cho kịch bản**.
 
 | Mốc thời gian | Vị trí địa lý & Độ cao | Điều kiện khí tượng thực tế | Diễn biến sự kiện then chốt | Bằng chứng kiểm chứng |
 | :--- | :--- | :--- | :--- | :--- |
@@ -49,7 +49,7 @@ Toàn bộ diễn biến thảm kịch được khóa cứng, biên kịch kịc
 
 ---
 
-## 4. Bảng Dữ liệu Y khoa & Diễn tiến Bệnh lý Hạ thân nhiệt (Forensic Science Data)
+## 4. Các giai đoạn hạ thân nhiệt (kiến thức chung — chưa có nguồn y khoa; không gán cho nạn nhân vụ này)
 
 Dữ liệu khoa học bắt buộc tích hợp vào lớp chuyển hóa `TRF-3` của kịch bản:
 
@@ -113,3 +113,31 @@ Dữ liệu khoa học bắt buộc tích hợp vào lớp chuyển hóa `TRF-3`
 | Bảng §4 (các giai đoạn hạ thân nhiệt) | 🟡 Kiến thức y khoa chung | Có thể dùng như phần giải thích chung nếu có nguồn y khoa; **không** được gán cho nạn nhân vụ này |
 
 **Bước tiếp theo:** owner chọn một trong hai hướng (Q-012): (a) giữ vụ tháng 5/2021 và viết lại kịch bản chỉ từ các dữ kiện có nguồn ở trên (câu chuyện thật ít "điện ảnh" hơn: mưa đá, sương mù, một người mất nhiệt bị nước cuốn khi qua sông); hoặc (b) chọn một vụ khác có hồ sơ chính thức đầy đủ hơn, và lập bảng dữ kiện mới bắt đầu từ link nguồn.
+
+## 7. Bảng dữ kiện có nguồn (v2, 2026-11-02) — đầu vào duy nhất cho kịch bản
+
+Owner chọn giữ vụ dịp 1/5/2021 và chỉ dùng dữ kiện có nguồn (Q-012, [D-003](../../../Decisions/D-003_keep-ao-tai-2021-sourced-facts.md)). Quy ước:
+- **Fact** — có ít nhất một bài báo có link, hoặc hai nguồn độc lập nói giống nhau.
+- **Assumption** — chỉ có lời kể trên diễn đàn, hoặc các nguồn mâu thuẫn. Kịch bản được dùng nhưng phải nói rõ là "theo lời kể" hay "các báo cáo khác nhau".
+- Thứ không có trong bảng này thì kịch bản **không được khẳng định** là đã xảy ra.
+
+| ID | Dữ kiện | Nhãn | Nguồn |
+| :--- | :--- | :--- | :--- |
+| F-01 | Tuyến Ngao Thái nối Ngao Sơn (đỉnh 3.477 m; tháp mốc 3.475 m) với Bạt Tiên Đài, đỉnh Thái Bạch, cao nhất Tần Lĩnh (3.767 m); được gọi là "xương sống rồng Trung Hoa" (中华龙脊) | Fact | SRC-32, SRC-36 |
+| F-02 | Điểm xuất phát phía huyện Thái Bạch ở độ cao khoảng 1.740 m; tuyến dài khoảng 80 km, thường đi 6–7 ngày | Assumption (một bài diễn đàn) | SRC-36 |
+| F-03 | Ngày 16/4/2018, Ban quản lý Khu bảo tồn quốc gia Thái Bạch Sơn và Phân cục 2 Công an lâm nghiệp Thiểm Tây cấm đi xuyên tuyến; phạt hành chính 3.000 tệ | Fact | SRC-32, SRC-33 |
+| F-04 | Năm 2018 có báo đưa tin 46 người mất tích hoặc chết trên tuyến trong 5 năm (2012–2017) | Fact (con số do báo dẫn lại) | SRC-32, SRC-38 |
+| F-05 | Ngày 2/5/2021 tuyến gặp mưa đá và sương mù dày đột ngột; cả nước có giông và mưa lớn | Fact | SRC-32, SRC-33 |
+| F-06 | Ngày 4/5/2021, Đội cứu hộ Thự Quang Thiểm Tây (陕西曙光救援队) nhận nhiều cuộc gọi cầu cứu và vào núi ngay tối đó; thư ký trưởng Trần Hú Đồng (陈昫同) nói đội tham gia 3 vụ cứu hộ | Fact | SRC-32, SRC-33 |
+| F-07 | Nguyên nhân theo đội cứu hộ: thời tiết, và nhiều nhóm "không có kinh nghiệm, chuẩn bị không đủ" (好多队伍没有经验，准备不充分) | Fact (lời trích) | SRC-32, SRC-33 |
+| F-08 | Nạn nhân A: một nữ trekker đi cùng 3 người bị mất nhiệt; hai người đi tiếp, một nam ở lại đưa cô xuống; khi qua sông Thái Bạch (太白河) cô bị nước cuốn; thi thể tìm thấy dưới lòng sông sáng 5/5 | Fact | SRC-32, SRC-33 |
+| F-09 | Nạn nhân A đến từ Bắc Kinh | Assumption (một báo dẫn lại và một bài diễn đàn) | SRC-33, SRC-38 |
+| F-10 | Nạn nhân B: một trong hai người Nội Mông (Bao Đầu) xuất phát ngày 2/5 từ Lão Huyện Thành, huyện Chu Chí; gặp thời tiết cực xấu ở Nhị Gia Hải (二爷海), chết do mất nhiệt | Fact (nơi chết và nguyên nhân); Assumption (quê Bao Đầu) | SRC-34, SRC-35; SRC-38 |
+| F-11 | Nạn nhân C: ngày 3/5 một nhóm 13 người có một người mất liên lạc, khi tìm thấy đã chết | Assumption (chỉ có diễn đàn) | SRC-38 |
+| F-12 | Tổng số người chết dịp 1/5/2021: báo ghi 1–2, diễn đàn ghi 3 (chết đuối khi xuống từ trại 2800, trượt ngã ở Bạt Tiên Đài, mất nhiệt) | Assumption (các nguồn mâu thuẫn) | SRC-32..38 |
+| F-13 | Cũng dịp đó, một trekker Thượng Hải lạc trong sương mù trên tuyến Quang Lộc Bào Băng (光鹿跑冰) và mất liên lạc hơn 20 ngày | Assumption (một bài diễn đàn) | SRC-37 |
+| F-14 | Dù có lệnh cấm, người đi vẫn dùng đường mòn tự mở hoặc thuê dân địa phương dẫn đường | Fact | SRC-32, SRC-33 |
+
+**Không có trong bảng (không được dùng):** mốc giờ cụ thể, nhiệt độ cụ thể, độ dày tuyết, tên hay tuổi nạn nhân, chi tiết pháp y, lời nói của nạn nhân, đội Lam Thiên, "Tháp Nhĩ Hoàng".
+
+**Còn thiếu để bảng chắc hơn:** thông báo chính thức của huyện Thái Bạch hoặc Chu Chí, và báo cáo của đội Thự Quang. Nếu tìm được, F-09, F-11 và F-12 có thể chuyển thành Fact.

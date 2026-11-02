@@ -42,6 +42,7 @@ A reader must not need the context of the conversation to understand a document:
 | AID-1 | AI disclosure decision rule | Discover, policy compliance |
 | LEX-1 | Safe narrative lexicon term | Discover, policy compliance |
 | SRC-1 | Source (the owners' words, a policy page, article, competitor channel, source story) | `Docs/README.md` §7, the only source register |
+| F-01 | Sourced fact in a pilot fact table (Fact or Assumption, each with its SRC IDs) | the De-risk spike file that holds the table, e.g. S-1 §7 |
 | S-1 | Spike (a timeboxed experiment) | De-risk (project or epic), one file each |
 | Q-001 | Open question | `Docs/README.md` §5, the only register |
 | D-001 | Decision record | `Docs/Decisions/` or an epic's `decisions/`; one global sequence, logged in `Docs/README.md` §4 |
