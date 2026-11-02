@@ -93,6 +93,15 @@ Quy ước nhãn: **Fact** = báo cáo chính thức nói rõ, kèm ít nhất m
 | F-50 | Công ty điều hành "chịu trách nhiệm trực tiếp"; 5 nhân viên công ty bị bắt giữ; 27 công chức bị xử lý | Fact | SRC-41, SRC-43 |
 | F-51 | Năm người tổ chức bị tòa Bạch Ngân tuyên 3 đến 5,5 năm tù; hai cán bộ bị tòa Lan Châu tuyên 4 năm 10 tháng và 3,5 năm | Assumption | SRC-44 |
 
+### G. Bản đồ tuyến (bổ sung 2026-11-02)
+
+| ID | Dữ kiện | Nhãn | Nguồn |
+| :--- | :--- | :--- | :--- |
+| F-52 | Bản đồ tuyến mang tiêu đề "2021 (4th) Yellow River Stone Forest 100km Trailrun, 22-23 May 2021" ghi khoảng cách và giờ đóng cửa từng điểm: CP1 13 km 11:00; CP2 24 km 12:30; CP3 32,5 km 16:00; CP4 38 km 17:00; SP 45 km; CP5 54,5 km 20:00; CP6 62,4 km 21:30; CP7 75,5 km 24:00; CP8 82,5 km 1:30; CP9 91,5 km 3:30; đích đóng cửa 5:00; xuất phát 9:00 | Assumption (giờ đóng cửa và CP4, CP5, CP7, CP8, CP9 chỉ có ở bản đồ; các số km của CP1, CP2, CP3, SP, CP6 và giờ xuất phát khớp F-18, F-19, F-25) | SRC-53 |
+| F-53 | Trên bản đồ, đoạn tô đen ghi "事故发生地段 / Accident" nằm giữa CP2 và CP3, ở phía đông bắc vòng chạy, gần sông | Assumption (bản đồ chưa rõ đơn vị phát hành; khớp F-41, F-43) | SRC-53, SRC-42 |
+
+Bản đồ do owner gửi trong chat dưới dạng ảnh, chưa rõ ai phát hành; không có link. Để thành Fact cần tìm bản gốc từ ban tổ chức hoặc báo cáo.
+
 ## 3. Không đưa vào kịch bản
 
 - **Tên người** (vận động viên, nạn nhân, người cứu hộ, cán bộ): báo cáo có tên thật, nhưng bảng này chỉ dùng vai trò. Nếu muốn nhắc tên một người cứu hộ công khai, owner phải duyệt riêng.
