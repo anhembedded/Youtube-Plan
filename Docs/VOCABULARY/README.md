@@ -1,0 +1,56 @@
+# Vocabulary (Từ điển thuật ngữ dự án)
+
+Mỗi thuật ngữ có một cách viết (tiếng Anh) và một ngữ nghĩa thống nhất trong toàn bộ dự án. Các thuật ngữ không dịch sang tiếng Việt mà giữ nguyên tiếng Anh trong các tài liệu dự án để đảm bảo tính chuẩn xác kỹ thuật.
+
+## 1. Channel và Content
+| Thuật ngữ | Ý nghĩa trong dự án |
+| :--- | :--- |
+| **Source story** | Câu chuyện gốc tìm thấy trên social media Trung Quốc (Zhihu, Douyin, Bilibili) làm cơ sở cho video. Chỉ dùng làm ý tưởng kịch bản (Clarify C1). |
+| **Remake Asset** | Mô hình xây dựng tài sản số dài hạn: video mới được tạo ra từ cốt truyện ý tưởng, với original script, AI voice và hình ảnh tự tạo/licensed. Tuyệt đối không re-upload footage gốc. |
+| **Churn & Burn** | Mô hình re-up video ngắn (Douyin/Kuaishou) lồng tiếng tốc độ cao để hốt tiền AdSense nhanh trước khi kênh bị quét/ban, sau đó đổi tài khoản khác. |
+| **Faceless Channel** | Kênh YouTube không lộ mặt người sáng tạo, sử dụng AI voiceover, tư liệu hình ảnh AI hoặc motion graphics để kể chuyện. |
+| **Cold Start** | Giai đoạn khởi động kênh từ số 0 (tháng 1–3) khi thuật toán YouTube chưa xác định được tệp khán giả mục tiêu, lượt view thường flatline (<100 view/video). |
+| **Niche** | Ngách nội dung chuyên biệt mà channel xuất bản (ví dụ: Zhihu drama, Kỳ án có thật), nhắm đến một tệp khán giả nhất định. |
+| **Long video** | Video dài từ 8 đến 15+ phút xuất bản trên feed chính của channel, phục vụ tích luỹ watch hours và chèn mid-roll ads. |
+| **Shorts** | Định dạng video ngắn dọc (<60 giây) của YouTube, dùng làm phễu kéo sub và nhận diện thương hiệu. |
+| **AI voice / TTS** | Giọng đọc thuyết minh tự động được tạo bởi các công cụ Text-to-Speech (ElevenLabs, Edge-TTS, CapCut TTS). |
+| **Hook** | Phần mở đầu 15–30 giây đầu tiên của video, tạo mâu thuẫn hoặc điểm cao trào để giữ chân người xem không lướt qua. |
+| **BGM (Background Music)** | Nhạc nền trong video; phải được mix thấp hơn giọng đọc từ -15dB đến -20dB để đảm bảo độ rõ của lời thoại. |
+| **LUFS** | Đơn vị đo độ lớn âm thanh tiêu chuẩn; narration của video thường chuẩn hóa ở mức -14 LUFS theo khuyến nghị của YouTube. |
+
+## 2. Thuật ngữ YouTube & Kiếm tiền (Monetization)
+| Thuật ngữ | Ý nghĩa trong dự án |
+| :--- | :--- |
+| **YouTube Partner Program (YPP)** | Chương trình Đối tác YouTube chia sẻ doanh thu quảng cáo cho channel khi đạt đủ ngưỡng điều kiện và vượt qua xét duyệt (SRC-3). |
+| **Qualified watch hours** | Số giờ xem hợp lệ trên các video dài công khai; lượt xem Shorts, video riêng tư, unlisted hoặc chạy ads không được tính (SRC-3). |
+| **Reused content** | Chính sách nội dung tái sử dụng của YouTube: nội dung lấy từ nguồn khác mà không có sự biên tập/bình luận mang tính sáng tạo đáng kể; không được bật kiếm tiền (SRC-5). |
+| **Inauthentic content** | Chính sách nội dung không trung thực/hàng loạt (tên cũ là "repetitious content"): nội dung sản xuất hàng loạt bằng template tự động hoặc AI rác; không được bật kiếm tiền (SRC-5). |
+| **Copyright claim / Content ID** | Khiếu nại bản quyền tự động qua hệ thống Content ID, có thể chặn video hoặc chuyển doanh thu cho chủ sở hữu bản quyền. |
+| **Copyright strike** | Gậy bản quyền trực tiếp từ chủ sở hữu; kênh tích lũy đủ 3 gậy trong 90 ngày sẽ bị xóa sổ vĩnh viễn (channel termination). |
+| **Estimated Earnings** | Doanh thu ước tính hiển thị trên YouTube Studio theo thời gian thực; chưa thể rút và có thể bị khấu trừ do traffic ảo. |
+| **Finalized Balance** | Số dư doanh thu chính thức được Google đối soát và chuyển vào tài khoản AdSense từ ngày 7 đến ngày 12 hàng tháng. |
+| **Payment withholding / Clawback** | Hành vi Google đóng băng, giữ lại tiền chưa thanh toán hoặc thu hồi hoàn tiền cho nhà quảng cáo khi kênh bị terminated (SRC-16, SRC-17). |
+| **CTR (Click-Through Rate)** | Tỷ lệ phần trăm người xem nhấp vào video sau khi nhìn thấy thumbnail trên trang chủ hoặc tìm kiếm. |
+| **APV (Average Percentage Viewed)** | Tỷ lệ phần trăm thời lượng trung bình mà khán giả xem video; chỉ số quyết định thuật toán có đề xuất tiếp hay không. |
+| **RPM (Revenue Per Mille)** | Doanh thu thực tế kênh nhận được trên mỗi 1.000 lượt xem (sau khi YouTube đã trừ phần chia sẻ). |
+
+## 3. Thuật ngữ Quản lý dự án (Project Management)
+| Thuật ngữ | Ý nghĩa trong dự án |
+| :--- | :--- |
+| **The owner** | Chủ sở hữu dự án duy nhất (GitHub `anhembedded`, SH-1), người phê duyệt toàn bộ gate và quyết định cốt lõi một mình (Clarify C7). Xem [Stakeholders](../Project-Management/Stakeholders.md). |
+| **Charter** | Văn bản hiến chương dự án ([Clarify](../Project-Management/Initiation-phase/Clarify/Clarify.md)), định nghĩa vấn đề, mục tiêu, deliverables, ràng buộc và tiêu chí nghiệm thu. |
+| **Gate** | Điểm chốt kiểm soát ở cuối mỗi giai đoạn (Clarify, Discover, De-risk, Plan, Implement, Validate). Phải có approval của owner mới qua giai đoạn tiếp theo. |
+| **Triple Constraint** | Tam giác ràng buộc quản lý dự án gồm Scope/Quality, Cost (ngân sách C2) và Time (thời gian hàng tuần C3, deadline C4). |
+| **Growth model** | Mô hình chuỗi tín hiệu tăng trưởng video: Impressions → CTR → Watch time & Retention → Recommendations → Subscribers & Watch hours (Clarify G7). |
+| **Source register** | Danh mục đăng ký nguồn dữ liệu chính thức (SRC-n) tại [Docs/README.md](../README.md#7-source-register). |
+| **Assumption log** | Nhật ký theo dõi các giả định (A-n) và trạng thái kiểm chứng tại [Docs/README.md](../README.md#6-assumption-log). |
+| **Pilot video** | Video sản xuất thử nghiệm đầu tiên từ A-Z để đo đạc thời gian thực tế, chi phí và chất lượng trước khi sản xuất hàng loạt. |
+| **Spike** | Thử nghiệm có giới hạn thời gian (time-box) nhằm giải quyết một ẩn số kỹ thuật cụ thể (S-n). |
+| **Grey area** | Điểm chưa ngã ngũ trong Clarify (G-n), cần giải quyết bằng dữ liệu ở các giai đoạn sau. |
+| **Epic** | Một nhóm các công việc lớn hướng tới một outcome đo lường được (EPIC-nnn). |
+| **Proposal** | Đề xuất bổ sung scope hoặc thay đổi quy trình cần owner phê duyệt (PRO-nnn). |
+
+## 4. Thuật ngữ đã ngừng sử dụng (Retired terms)
+| Thuật ngữ | Ngày ngừng | Lý do | Thay thế bằng |
+| :--- | :--- | :--- | :--- |
+| **The owners** | 2026-11-02 | Chuyển từ dự án 2 người sang dự án 1 người (solo owner) theo quyết định D-001 | The owner |

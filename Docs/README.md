@@ -1,0 +1,142 @@
+# YouTube Plan — Project Index (Chỉ mục dự án)
+
+## 1. Status
+| Mục | Nội dung |
+| :--- | :--- |
+| Where we are | Gate 1 & 2 đã pass; Gate 3 (De-risk v0.3) đang thực hiện — mới có bản giấy (bảng dữ kiện nháp, kịch bản, preset, prompt, protocol); **chưa spike nào có vật chứng thật** |
+| Blocking | Không có |
+| Done | Quy trình làm việc được chấp thuận ([PRO-001](../Tasks/proposal/PRO-001.md), 2026-10-29); Chuyển đổi sang solo owner project (2026-11-02); Gate 1 Charter được owner phê duyệt (2026-11-02); Xác nhận tiêu chí Q-011; Chốt quyết định [D-002](Decisions/D-002_select-amn1-extreme-survival-niche.md) chọn ngách **AMN-1** (2026-11-02); Gate 2 được phê duyệt (2026-11-02); Bản nháp Spikes S-1 đến S-3 (bảng dữ kiện, kịch bản, preset và prompt) — chưa có vật chứng thật; C3 = 14 giờ/tuần (2026-11-02) |
+| Biggest risk | R-1: Bị từ chối bật kiếm tiền do vi phạm Reused Content / Inauthentic Content ([Approach §7](Project-Management/Initiation-phase/Approach.md#7-risk-register)) |
+| Next | (1) Đối chiếu bảng dữ kiện S-1 với nguồn có link; (2) owner tạo file thật (audio, clip 3D, ảnh AI, timeline DaVinci) và bấm giờ cho S-2 đến S-4; (3) upload thử cho S-5 ([EPIC-001C](../Tasks/epics/EPIC-001_project-start/README.md)). Chi tiền cho công cụ cần owner duyệt và chốt C2 (Q-002) |
+
+## 2. Document map
+| Tài liệu | Giai đoạn | Trạng thái |
+| :--- | :--- | :--- |
+| [Clarify](Project-Management/Initiation-phase/Clarify/Clarify.md) | 1 Clarify | 1.4 Approved |
+| [Approach](Project-Management/Initiation-phase/Approach.md) | 1 Clarify | 0.6 Baseline |
+| [Stakeholders](Project-Management/Stakeholders.md) | 1 Clarify | Draft |
+| [Vocabulary](VOCABULARY/README.md) | All | Draft |
+| [Discover](Project-Management/Initiation-phase/Discover/Discover.md) | 2 Discover | 0.8 Draft |
+| [AMN-1 Extreme Survival](Project-Management/Initiation-phase/Discover/AMN-1_Extreme-Survival-Disasters.md) | 2 Discover (Sourcing Spike) | 1.0 Hoàn thành |
+| [AMN-2 Dark Investigative](Project-Management/Initiation-phase/Discover/AMN-2_Dark-Asian-Investigative.md) | 2 Discover (Sourcing Spike) | 1.0 Hoàn thành |
+| [System Thinking](Project-Management/Initiation-phase/Discover/System-Thinking.md) | 2 Discover | 2.0 Hoàn thành |
+| [AI Tools Benchmark](Project-Management/Initiation-phase/Discover/AI-Tools-Benchmark.md) | 2 Discover | 1.0 Hoàn thành |
+| [YouTube Policies Compliance](Project-Management/Initiation-phase/Discover/YouTube-Policies-Compliance.md) | 2 Discover | 1.0 Hoàn thành |
+| [Case Studies](Case-Studies/CS-001_avoiding-tool-first-thinking-trap.md) | Portfolio / Phỏng vấn | CS-001 & CS-002 Hoàn thành |
+| [De-risk](Project-Management/Initiation-phase/De-risk/De-risk.md) | 3 De-risk | 0.2 In progress |
+| [Spike S-1 (Ao Tai Fact Freeze)](Project-Management/Initiation-phase/De-risk/S1_ao-tai-fact-freeze.md) | 3 De-risk | Failed; đề xuất vụ mới ở §8, chờ owner duyệt (Q-013) |
+| [Spike S-2 (Pilot Script & Voiceover)](Project-Management/Initiation-phase/De-risk/S2_pilot-script-voice.md) | 3 De-risk | Blueprint Ready — chưa có file audio |
+| [Spike S-3 (3D Maps & AI Visuals)](Project-Management/Initiation-phase/De-risk/S3_pilot-map-visual.md) | 3 De-risk | Blueprint Ready — chưa có clip/ảnh thật |
+| [Spike S-4 (Pilot Assembly & Timebox)](Project-Management/Initiation-phase/De-risk/S4_pilot-assembly-timebox.md) | 3 De-risk | Blueprint Ready — chờ owner bấm giờ |
+| [Spike S-5 (YouTube Studio Audit)](Project-Management/Initiation-phase/De-risk/S5_youtube-studio-audit.md) | 3 De-risk | Protocol Ready — chờ file MP4 |
+| Plan | 4 Plan | Chưa bắt đầu |
+| [Project-Process](Project-Process/Thinking%20New%20project.md) | The method | Tài liệu tham chiếu |
+| [Board](../Tasks/README.md) | The work | Live |
+
+## 3. Approvals
+| Ngày | Nội dung phê duyệt | Người duyệt | Bằng chứng (Evidence) |
+| :--- | :--- | :--- | :--- |
+| 2026-10-29 | Quy trình làm việc dự án, [PRO-001](../Tasks/proposal/PRO-001.md) | The owner | *"OK, go ahead with your recommendations"* (chat, 2026-10-29) |
+| 2026-11-02 | Chuyển đổi sang solo owner project (loại bỏ partner, sửa C7) | The owner | *"duyệt"* (chat, 2026-11-02) |
+| 2026-11-02 | Phê duyệt Gate 1 Charter ([Clarify §7](Project-Management/Initiation-phase/Clarify/Clarify.md#7-approval)) | The owner | *"Duyệt"* (chat, 2026-11-02) |
+| 2026-11-02 | Phê duyệt chọn ngách AMN-1 (Extreme Survival & Uncharted Disasters) và thực thi [D-002](Decisions/D-002_select-amn1-extreme-survival-niche.md) | The owner | *"tôi chọn AMN-1"*, *"tui duyệt thực hiện bước 1"* (chat, 2026-11-02) |
+| 2026-11-02 | Phê duyệt nghiệm thu Gate 2 (Discover Phase) và cho phép chuyển sang Gate 3 (De-risk) | The owner | *"đánh ID vào ní, tui duyệt, sau đó làm gate 3"* (chat, 2026-11-02) |
+
+Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nhất của owner (Clarify C7).
+
+## 4. Decision log
+| ID | Quyết định (Decision) | Phạm vi | Trạng thái | Ngày |
+| :--- | :--- | :--- | :--- | :--- |
+| D-001 | Solo project: loại bỏ partner, một owner duy nhất phê duyệt toàn bộ gate và quyết định — [chi tiết](Decisions/D-001_solo-owner.md) | Governance, C7 | Accepted | 2026-11-02 |
+| D-002 | Chọn ngách AMN-1 (Extreme Survival & Uncharted Disasters, Tiếng Anh Global Tier 1) — [chi tiết](Decisions/D-002_select-amn1-extreme-survival-niche.md) | G1, G2, G3, G5, O3, AC4 | Accepted | 2026-11-02 |
+| D-003 | Pilot video giữ vụ Ngao Thái dịp 1/5/2021, chỉ dùng dữ kiện có nguồn (S-1 §7) — [chi tiết](Decisions/D-003_keep-ao-tai-2021-sourced-facts.md) | Gate 3, Q-012 | Superseded by D-004 | 2026-11-02 |
+| D-004 | Không làm vụ Ngao Thái 5/2021; chọn một vụ có báo cáo điều tra chính thức cho pilot — [chi tiết](Decisions/D-004_choose-new-pilot-case.md) | Gate 3, Q-012 | Accepted | 2026-11-02 |
+
+## 5. Open-question register
+Câu trả lời được lấy trực tiếp từ owner trong chat ngày 2026-10-29 và 2026-11-02.
+
+| ID | Câu hỏi (Question) | Gate | Người trả lời | Ràng buộc | Trạng thái |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| Q-001 | Có ai khác tham gia vào dự án không (editor, translator, partner)? | 1 | The owner | C7 | ✅ Closed: Solo project (đã loại bỏ partner ngày 2026-11-02, SRC-10) |
+| Q-002 | Ngân sách hàng tháng cho công cụ là bao nhiêu (USD)? | 4 | The owner | C2 | Open: *"Chưa quyết định"*; chốt muộn nhất tại Plan gate |
+| Q-003 | Quỹ thời gian hàng tuần của owner là bao nhiêu giờ? | 4 | The owner | C3 | ✅ Closed: *"14h/tuần là đúng"* (SRC-31, 2026-11-02); pilot video sẽ đo số giờ thật |
+| Q-004 | Thế nào được tính là thành công, khi nào dự án kết thúc và chuyển sang ongoing operation? | 1 | The owner | AC1, AC2, AC3 | ✅ Closed: *"Bật kiếm tiền + quy trình lặp lại"* (Clarify §6.1) |
+| Q-005 | Owner cư trú tại quốc gia nào (liên quan đến tính hợp lệ nhận tiền và thuế AdSense)? | 4 | The owner | C5 | Open, chưa hỏi; cần trước Plan gate |
+| Q-006 | Owner có đọc được tiếng Trung không, hay cần công cụ dịch thuật? | 1 | The owner | A4 | ✅ Closed: *"Không, cần dịch thuật"* |
+| Q-007 | Đã có sẵn channel hay bắt đầu từ số 0? | 1 | The owner | DL1, A5 | ✅ Closed: *"Bắt đầu từ số 0"* |
+| Q-008 | Dự án có deadline hoàn thành không? | 4 | The owner | C4 | Open: *"Chưa quyết định"*; chốt muộn nhất tại Plan gate |
+| Q-009 | Owner có đặt ra giới hạn nào không (không lộ mặt, quy định khai báo AI)? | 3 | The owner | C1, C5 | Open, chưa hỏi; cần trước pilot video |
+| Q-010 | Partner ghi nhận phê duyệt bằng cách nào? | 1 | The owner | C7 | ⏹️ Closed (Không còn hiệu lực): Đã chuyển sang solo owner |
+| Q-011 | "Monetized" (AC1) là nhóm chia sẻ doanh thu quảng cáo (1.000 sub + 8.000 watch hours / 20M Shorts views từ 2027) hay nhóm Fan Funding (500 sub, không có tiền ads)? | 1 | The owner | C5, AC1 | ✅ Closed: Nhóm chia sẻ doanh thu quảng cáo (ad-revenue tier, xác nhận 2026-11-02) |
+| Q-012 | Pilot video: giữ vụ Ngao Thái 5/2021 và viết lại chỉ từ dữ kiện có nguồn, hay chọn một vụ khác có hồ sơ chính thức đầy đủ hơn? | 3 | The owner | C1, A4 | ✅ Closed: ban đầu *"chọn a"* (SRC-39, D-003), rồi đổi sang **(b)** cùng ngày (SRC-40, [D-004](Decisions/D-004_choose-new-pilot-case.md)) |
+| Q-013 | Owner có duyệt vụ Bạch Ngân 22/5/2021 (giải chạy 100 km Hoàng Hà Thạch Lâm, có báo cáo điều tra chính thức) làm đề tài pilot không? Đề xuất ở S-1 §8 | 3 | The owner | C1, A1 | Open |
+
+Các mục từ Clarify chuyển tiếp sang từng giai đoạn: G1–G7, C5, A1, A2, A4, A5 (Discover, một số chuyển De-risk); A3 (De-risk).
+
+## 6. Assumption log
+Nhật ký toàn bộ giả định của dự án. Chi tiết nằm trong tài liệu gốc; bảng này lưu trữ tóm tắt và trạng thái kiểm chứng. Trạng thái: Open (chưa kiểm chứng), Holds (đã kiểm chứng, có bằng chứng), False (bác bỏ; kế hoạch phải thay đổi).
+
+| ID | Giả định tóm tắt (Assumption) | Tài liệu gốc | Cách thức kiểm chứng | Trạng thái |
+| :--- | :--- | :--- | :--- | :--- |
+| A1 | Video tài liệu sinh tồn (AMN-1) tổng hợp đa nguồn (`8264.com` + `Zhihu`), viết lại kịch bản tiếng Anh nguyên bản, kết hợp bản đồ địa hình 3D, sơ đồ mặt cắt và AI voice không bị đánh giá là đọc lại tài liệu hay nội dung template, và đủ điều kiện bật kiếm tiền | [Clarify §5.2](Project-Management/Initiation-phase/Clarify/Clarify.md#52-assumptions) | Chính sách (SRC-5) & kênh đối chứng (SRC-24); Discover (EPIC-001B4), sau đó thẩm định trên channel thật | Open |
+| A2 | Khai thác dữ kiện lịch sử/địa lý của các vụ tai nạn thám hiểm có thật (không thuộc phạm vi bảo hộ bản quyền theo SRC-8), kết hợp viết lại 100% kịch bản tiếng Anh từ 2–3 nguồn và dùng 100% visual AI/3D tự tạo (không dùng ảnh báo chí gốc) theo C1 sẽ không dẫn đến khiếu nại bản quyền | [Clarify §5.2](Project-Management/Initiation-phase/Clarify/Clarify.md#52-assumptions) | Luật bản quyền dữ kiện lịch sử (SRC-8); Discover (EPIC-001B4) thiết lập quy tắc visual, sau đó theo dõi claim thực tế | Open |
+| A3 | Một video tài liệu sinh tồn 15–20 phút (kèm 2–3 Shorts cắt từ cao trào) có thể sản xuất trọn vẹn trong quỹ thời gian hàng tuần của owner | [Clarify §5.2](Project-Management/Initiation-phase/Clarify/Clarify.md#52-assumptions) | De-risk: đo đạc số giờ sản xuất từng khâu trên pilot video AMN-1 | Open |
+| A4 | Quy trình dịch thuật và trích xuất dữ kiện bằng LLM giữ được độ chính xác tuyệt đối về thông số kỹ thuật, địa danh địa lý, thuật ngữ y khoa/sinh tồn và trình tự thời gian từ hồ sơ tiếng Trung, không bị hallucination số liệu | [Clarify §5.2](Project-Management/Initiation-phase/Clarify/Clarify.md#52-assumptions) | Discover (EPIC-001B3 benchmark LLM kèm bảng Fact-Extraction), De-risk (kiểm duyệt dữ kiện pilot) | **False** (2026-11-02): bảng S-1 do LLM lập mâu thuẫn với báo chí (S-1 §6); mọi dữ kiện sự vụ phải có nguồn kèm link do người đối chiếu |
+| A5 | Channel mới ngách AMN-1 có thể đạt ngưỡng điều kiện bật kiếm tiền (từ 2027-02-01: 8.000 watch hours hoặc 20M Shorts views) nhờ thời lượng 15–20 phút/video và tỷ lệ giữ chân cao | [Clarify §5.2](Project-Management/Initiation-phase/Clarify/Clarify.md#52-assumptions) | Nắm rõ các ngưỡng (SRC-3, SRC-4) & benchmark đối thủ (SRC-24); số liệu thực tế từ pilot và tăng trưởng kênh | Open |
+
+## 7. Source register
+Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. Rà soát 2026-11-02: các nguồn đánh dấu ⚠️ chưa có link nên mọi Fact dựa trên chúng thực chất mới là Assumption cho tới khi bổ sung link. Tài liệu trích dẫn mã ID (ví dụ "Fact, SRC-1"). Nguồn có thể thay đổi (như trang chính sách) sẽ ghi ngày kiểm tra; khi kiểm tra lại, ngày được cập nhật và các Fact liên quan được rà soát lại.
+
+| ID | Nguồn dữ liệu (Source) | Loại nguồn | Ngày kiểm tra |
+| :--- | :--- | :--- | :--- |
+| SRC-1 | Câu trả lời của owner trong chat: ý tưởng dự án, remake không copy, phê duyệt, ngân sách, thời gian, deadline, kết thúc dự án, dịch thuật, channel mới | The owner | 2026-10-29 |
+| SRC-2 | Owner trong chat: *"Owner chưa biết nên tối ưu thuật toán youtube như nào, hoặc công thức thành công như nào"* | The owner | 2026-10-30 |
+| SRC-3 | YouTube Help, "YouTube Partner Program overview & eligibility" — https://support.google.com/youtube/answer/72851 | YouTube policy | Kiểm tra 2026-10-30 |
+| SRC-4 | YouTube Official Blog, "YouTube Partner Program updates for 2027" (đăng ngày 2026-08-10) — https://blog.youtube/news-and-events/youtube-partner-program-updates-2027-new-opportunities-earn/ | YouTube announcement | Kiểm tra 2026-10-30 |
+| SRC-5 | YouTube Help, "YouTube channel monetization policies" (reused and inauthentic content) — https://support.google.com/youtube/answer/1311392 | YouTube policy | Kiểm tra 2026-10-30 |
+| SRC-6 | YouTube Help, "Disclosing use of altered or synthetic content" — https://support.google.com/youtube/answer/14328491 | YouTube policy | Kiểm tra 2026-10-30 |
+| SRC-7 | How YouTube Works, "Recommendations" — https://www.youtube.com/howyoutubeworks/product-features/recommendations/ | YouTube guidance | Kiểm tra 2026-10-30 |
+| SRC-8 | YouTube Help, "What is copyright?" — https://support.google.com/youtube/answer/2797466 | YouTube policy | Kiểm tra 2026-10-30 |
+| SRC-9 | YouTube Help, "Overview of the expanded YouTube Partner Program" — https://support.google.com/youtube/answer/13429240 | YouTube policy | Kiểm tra 2026-10-30 |
+| SRC-10 | Owner trong chat: chuyển sang solo project, loại bỏ partner | The owner | 2026-11-02 |
+| SRC-11 | Dữ liệu đo đạc các channel YouTube thực tế (Tra Án, Giải Mã Kỳ Án, M档案, Rotten Mango) — ⚠️ **Chưa có link**: chưa kiểm chứng được; cần bổ sung link trước khi dùng làm Fact | YouTube live data | Kiểm tra 2026-11-02 |
+| SRC-12 | Dữ liệu so sánh đối chiếu RPM YouTube (Việt Nam vs Hoa Kỳ) — ⚠️ **Chưa có link**: chưa kiểm chứng được; cần bổ sung link trước khi dùng làm Fact | Industry creator analytics | Kiểm tra 2026-11-02 |
+| SRC-13 | Dữ liệu phân bổ nhân khẩu học khán giả Asian True Crime & Storytelling (US/UK vs Pan-Asia) — ⚠️ **Chưa có link**: chưa kiểm chứng được; cần bổ sung link trước khi dùng làm Fact | Audience analytics | Kiểm tra 2026-11-02 |
+| SRC-14 | Case studies từ cộng đồng creator (`r/NewTubers`, `r/PartneredYoutube`) về timeline và cơ chế Cold Start — ⚠️ **Chưa có link**: chưa kiểm chứng được; cần bổ sung link trước khi dùng làm Fact | Creator community data | Kiểm tra 2026-11-02 |
+| SRC-15 | Báo cáo hậu kỳ (post-mortems) từ cộng đồng creator về các đợt quét Reused Content, Inauthentic Content — ⚠️ **Chưa có link**: chưa kiểm chứng được; cần bổ sung link trước khi dùng làm Fact | Creator community data | Kiểm tra 2026-11-02 |
+| SRC-16 | Google AdSense Terms of Service (§5: Termination, cancellation, and suspension; invalid activity withholding and advertiser refunds) — https://adsense.google.com/adsense/terms (link mở được 2026-11-02; nội dung §5 chưa đối chiếu lại) | Google policy | Kiểm tra 2026-11-02 |
+| SRC-17 | YouTube Help, "Channel terminations & payment withholding policy in YPP" — ⚠️ **Chưa có link**: chưa kiểm chứng được; cần bổ sung link trước khi dùng làm Fact | YouTube policy | Kiểm tra 2026-11-02 |
+| SRC-18 | Dữ liệu thị trường MMO: Giá mua kênh BKT, giá tài khoản AdSense ngoại, chi phí proxy/danh tính và tỷ lệ sống sót của kênh re-up — ⚠️ **Chưa có link**: chưa kiểm chứng được; cần bổ sung link trước khi dùng làm Fact | Market & creator data | Kiểm tra 2026-11-02 |
+| SRC-19 | Google Transparency Report, "YouTube Community Guidelines Enforcement: Channel Removals & Automated Detection" — https://transparencyreport.google.com/youtube-policy/removals (link mở được 2026-11-02; số liệu trên trang chưa đối chiếu) | Google transparency data | Kiểm tra 2026-11-02 |
+| SRC-20 | YouTube Community Guidelines, "Animal cruelty policy & Staged rescue enforcement" — ⚠️ **Chưa có link**: chưa kiểm chứng được; cần bổ sung link trước khi dùng làm Fact | YouTube policy | Kiểm tra 2026-11-02 |
+| SRC-21 | YouTube Advertiser-Friendly Content Guidelines, "Sexually suggestive content, adult themes and yellow dollar monetization" — https://support.google.com/youtube/answer/6162278 (đã xác nhận trang "Advertiser-friendly content guidelines", 2026-11-02) | YouTube policy | Kiểm tra 2026-11-02 |
+| SRC-22 | YouTube Spam, Deceptive Practices & Scams Policies, "Misleading metadata, clickbait penalty and inauthentic engagement" — https://support.google.com/youtube/answer/2801973 (đã xác nhận trang "Spam Policy", 2026-11-02) | YouTube policy | Kiểm tra 2026-11-02 |
+| SRC-23 | Dữ liệu thực nghiệm các kênh Sci-Fi Lore & Micro-Niches (Alt Shift X, The Exploring Series, Kane Pixels, Mystery FleshPit) về RPM, Retention và thời gian sản xuất AI — ⚠️ **Chưa có link**: chưa kiểm chứng được; cần bổ sung link trước khi dùng làm Fact | Creator & market data | Kiểm tra 2026-11-02 |
+| SRC-24 | Khảo sát thực địa nguồn tư liệu sinh tồn Trung Quốc (`8264.com`, `Zhihu`, Báo cáo tai nạn Ngao Thái, Bạch Ngân, Mai Lý Tuyết Sơn) và kênh đối thủ Global (*Scary Interesting*, *Fatal Breakdown*) — ⚠️ **Chưa có link; nội dung về vụ Ngao Thái 5/2021 mâu thuẫn với SRC-32..35** (S-1 §6) — không dùng làm nguồn | Primary source & competitor data | Kiểm tra 2026-11-02 |
+| SRC-25 | Khảo sát thực địa nguồn phóng sự điều tra Trung Quốc (*Jizhou Studio 极昼工作室*, *Sanlian Lifeweek 三联生活周刊*, *剥洋葱*, *脑洞乌托邦*, *M档案*) và kênh đối thủ Global (*Dark Asia with Megan*, *KyotoRobato*) — ⚠️ **Chưa có link**: chưa kiểm chứng được; cần bổ sung link trước khi dùng làm Fact | Primary source & competitor data | Kiểm tra 2026-11-02 |
+| SRC-26 | Báo cáo đối chứng thực nghiệm năng lực trích xuất dữ kiện thảm họa của các LLMs (DeepSeek-V3, Claude 3.5 Sonnet, Gemini 1.5 Pro) và bảng giá API chính thức — ⚠️ **Chưa có link**: chưa kiểm chứng được; cần bổ sung link trước khi dùng làm Fact | AI platform pricing & benchmark | Kiểm tra 2026-11-02 |
+| SRC-27 | ElevenLabs Official Pricing & Commercial License Terms (Starter vs Creator Tier, Voice Library) — https://elevenlabs.io/pricing | Platform policy & pricing | Kiểm tra 2026-11-02 |
+| SRC-28 | Google Earth Studio Terms of Service & Broadcast Permissions for YouTube — https://www.google.com/earth/studio/ | Platform license & guidelines | Kiểm tra 2026-11-02 |
+| SRC-29 | Midjourney Official Subscription Plans & Commercial Usage (Basic vs Standard) — https://docs.midjourney.com/plans | Platform policy & pricing | Kiểm tra 2026-11-02 |
+| SRC-30 | Blackmagic Design DaVinci Resolve Official Specifications & Features Matrix — https://www.blackmagicdesign.com/products/davinciresolve | Software specifications | Kiểm tra 2026-11-02 |
+| SRC-31 | Owner trong chat: *"14h/tuần là đúng"* — quỹ thời gian 14 giờ/tuần (C3) | The owner | 2026-11-02 |
+| SRC-32 | 羊城晚报 (ycwb.com), "驴友穿越鳌太线遇难…", 2021-05-06 — https://ycpai.ycwb.com/ycppad/content/2021-05/06/content_1642970.html | News report | Kiểm tra 2026-11-02 |
+| SRC-33 | 华商网 (hsw.cn), "驴友穿越'鳌太线'遇难 官方：禁止公告下仍有多人非法穿越", 2021-05-06 — https://news.hsw.cn/system/2021/0506/1321179.shtml | News report | Kiểm tra 2026-11-02 |
+| SRC-34 | 新浪陕西 (sina.cn), "驴友非法穿越'鳌太线'遇难", 2021-05-07 — https://sx.sina.cn/news/xian/2021-05-07/detail-ikmyaawc3810169.d.html | News report | Kiểm tra 2026-11-02 |
+| SRC-35 | Sohu, bài đăng lại từ 光明网 về các vụ trên tuyến Ngao Thái, 2026-01-08 — https://www.sohu.com/a/973726881_162758 | News report | Kiểm tra 2026-11-02 |
+| SRC-36 | 8264.com, bài tổng hợp "鳌太！生死鳌太！", 2021-05-12 — https://bbs.8264.com/thread-5646728-1-1.html | Forum post (secondhand) | Kiểm tra 2026-11-02 |
+| SRC-37 | 8264.com, nhật ký chuyến 23–26/5/2021 của 夜色-无边, đăng 2021-10-26 — https://www.8264.com/youji/5666164.html | Forum post (firsthand trip; secondhand on May Day deaths) | Kiểm tra 2026-11-02 |
+| SRC-38 | 8264.com, bài của xtnu2003 "二人完美穿越鳌太线", đăng 2022-08-03 — https://www.8264.com/youji/5685356.html | Forum post (secondhand) | Kiểm tra 2026-11-02 |
+| SRC-39 | Owner trong chat: *"chọn a"* — giữ vụ Ngao Thái 5/2021, chỉ dùng dữ kiện có nguồn (Q-012) | The owner | 2026-11-02 |
+| SRC-40 | Owner trong chat: *"Tôi đồng ý với đánh giá của bạn và chọn phương án (b) cho Q-012. Không làm vụ Ngao Thái 5/2021 nữa vì tư liệu rời rạc và không thống nhất."* | The owner | 2026-11-02 |
+| SRC-41 | Báo cáo điều tra chính thức 白银景泰"5·22"黄河石林百公里越野赛公共安全责任事件调查报告 (Tổ điều tra liên hợp tỉnh Cam Túc, ký 2021-06-24), toàn văn do 澎湃新闻 đăng lại 2021-06-26 — https://m.thepaper.cn/newsDetail_forward_13321554 | Official report (via major media) | Kiểm tra 2026-11-02 |
+| SRC-42 | Cùng báo cáo, toàn văn đăng lại trên aqscls.com (trang của một luật sư an toàn sản xuất), 2021-06-26 — https://www.aqscls.com/2398.html | Official report (mirror) | Kiểm tra 2026-11-02 |
+
+## 8. Case studies (Hồ sơ tình huống thực chiến)
+Nhật ký các tình huống phân tích đánh đổi chiến lược, quản trị rủi ro chính sách và xử lý bài toán kiến trúc thực tế. Được cấu trúc theo chuẩn STAR (Situation - Task - Action - Result) phục vụ portfolio chuyên môn và phỏng vấn nghề nghiệp (Senior PM / Product Lead).
+
+| ID | Tiêu đề Case Study | Chủ đề / Trọng tâm | Trạng thái | Ngày |
+| :--- | :--- | :--- | :--- | :--- |
+| [CS-001](Case-Studies/CS-001_avoiding-tool-first-thinking-trap.md) | Vượt qua bẫy "Solutioning & Tool-First Thinking" bằng Tư duy Hệ thống | Quản trị dự án: Kéo phanh premature solutioning, áp dụng Systems Thinking trước khi benchmark công cụ AI | Hoàn thành | 2026-11-02 |
+| [CS-002](Case-Studies/CS-002_overcoming-confirmation-bias-and-narrow-system-boundaries.md) | Khắc phục bẫy "Confirmation Bias & Narrow System Boundary" trong Decision Matrix | Quản trị quyết định: Kiểm toán biên giới hệ thống (Upstream S0 & Psychology S7) và dùng Falsification lật ngược kết quả ma trận bị nhiễu thiên kiến | Hoàn thành | 2026-11-02 |
+
