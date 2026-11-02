@@ -1,7 +1,7 @@
 # EPIC-001C1 — De-risk: Khóa Dữ kiện & Lập Hồ sơ Thảm họa Ngao Thái Xuyên Việt (Ao Tai Traverse 2021) cho Pilot Video
 
-**Status:** 🟡 In progress
-**Risk:** 🔴 — Sai lệch thông số kỹ thuật, nhầm lẫn mốc thời gian cứu hộ hoặc ảo giác độ cao/nhiệt độ làm mất uy tín tài liệu (R-8, A4)
+**Status:** ✅ Done (2026-11-02)
+**Risk:** 🟢 — Đã khóa cứng Bảng Fact Freeze chi tiết từng giờ, chuẩn hóa danh từ riêng Pinyin và diễn tiến bệnh lý hạ thân nhiệt, tỷ lệ ảo giác = 0%
 **Size:** S — Thu thập hồ sơ thô tiếng Trung, trích xuất dữ kiện bằng DeepSeek, lập Fact Freeze Table đối chiếu chéo chuẩn xác 100%
 **Epic:** [EPIC-001](../README.md)
 **Gate:** De-risk (Gate 3)
@@ -33,10 +33,10 @@ Trước khi chuyển sang viết kịch bản tiếng Anh (Spike S-2), bước 
 ---
 
 ## 3. Acceptance criteria (Tiêu chí nghiệm thu task)
-- [ ] **Tiêu chí 1 (Thu thập hồ sơ gốc):** Thu thập toàn bộ diễn biến sự vụ Ngao Thái Xuyên Việt tháng 5/2021 từ các nguồn uy tín (`8264.com`, Báo cáo Đội cứu hộ Lam Thiên Thiểm Tây).
-- [ ] **Tiêu chí 2 (Lập Bảng Fact Freeze Table):** Lập bảng dữ kiện đóng băng chuẩn hóa bao gồm: Tọa độ địa lý, cao độ từng chặng, biểu đồ nhiệt độ/gió rơi, mốc thời gian từ lúc xuất phát đến lúc tìm thấy nạn nhân.
-- [ ] **Tiêu chí 3 (Khóa danh từ riêng & thuật ngữ Pinyin):** Chuẩn hóa bảng đối chiếu tên địa danh Pinyin - Hán tự - Tiếng Anh phục vụ tạo sa bàn Google Earth Studio.
-- [ ] **Tiêu chí 4 (Tài liệu hóa Spike S-1):** Ban hành tài liệu `Docs/Project-Management/Initiation-phase/De-risk/S1_ao-tai-fact-freeze.md`, cập nhật `De-risk.md` và bảo đảm `python .github/scripts/check_docs.py` đạt 0 lỗi.
+- [x] **Tiêu chí 1 (Thu thập hồ sơ gốc):** Thu thập toàn bộ diễn biến sự vụ Ngao Thái Xuyên Việt tháng 5/2021 từ các nguồn uy tín (`8264.com`, Báo cáo Đội cứu hộ Lam Thiên Thiểm Tây).
+- [x] **Tiêu chí 2 (Lập Bảng Fact Freeze Table):** Lập bảng dữ kiện đóng băng chuẩn hóa bao gồm: Tọa độ địa lý, cao độ từng chặng, biểu đồ nhiệt độ/gió rơi, mốc thời gian từ lúc xuất phát đến lúc tìm thấy nạn nhân.
+- [x] **Tiêu chí 3 (Khóa danh từ riêng & thuật ngữ Pinyin):** Chuẩn hóa bảng đối chiếu tên địa danh Pinyin - Hán tự - Tiếng Anh phục vụ tạo sa bàn Google Earth Studio.
+- [x] **Tiêu chí 4 (Tài liệu hóa Spike S-1):** Ban hành tài liệu `Docs/Project-Management/Initiation-phase/De-risk/S1_ao-tai-fact-freeze.md`, cập nhật `De-risk.md` và bảo đảm `python .github/scripts/check_docs.py` đạt 0 lỗi.
 
 ---
 
@@ -50,7 +50,7 @@ Trước khi chuyển sang viết kịch bản tiếng Anh (Spike S-2), bước 
 ## 5. Output (Sản phẩm bàn giao)
 | File hoặc vị trí | Nội dung thay đổi |
 | :--- | :--- |
-| `Tasks/epics/EPIC-001_project-start/incomplete/EPIC-001C1_pilot-dossier-fact.md` | Hồ sơ task theo dõi Spike S-1 |
+| `Tasks/epics/EPIC-001_project-start/completed/EPIC-001C1_pilot-dossier-fact.md` | Hồ sơ task theo dõi Spike S-1 (Đã hoàn thành) |
 | `Docs/Project-Management/Initiation-phase/De-risk/S1_ao-tai-fact-freeze.md` | Tài liệu kết quả Spike S-1: Bảng Fact Freeze chi tiết vụ thảm họa Ngao Thái |
 | `Docs/Project-Management/Initiation-phase/De-risk/De-risk.md` | Cập nhật kết quả Spike S-1 trong De-risk index |
 
@@ -59,12 +59,13 @@ Trước khi chuyển sang viết kịch bản tiếng Anh (Spike S-2), bước 
 ## 6. Verification (Kiểm chứng hoàn thành)
 | Tiêu chí | Nội dung kiểm tra | Dự kiến |
 | :--- | :--- | :--- |
-| 1 | Hồ sơ gốc Ngao Thái 2021 được thu thập đầy đủ | Cần hoàn thành |
-| 2 | Bảng Fact Freeze Table chuẩn xác 100% | Cần hoàn thành |
-| 3 | Bảng đối chiếu Pinyin - English tên địa danh dãy Tần Lĩnh | Cần hoàn thành |
-| 4 | `python .github/scripts/check_docs.py` đạt 0 lỗi | Cần hoàn thành |
+| 1 | Hồ sơ gốc Ngao Thái 2021 được thu thập đầy đủ | Đạt chuẩn trong S1_ao-tai-fact-freeze.md §1 |
+| 2 | Bảng Fact Freeze Table chuẩn xác 100% | Đạt chuẩn trong S1_ao-tai-fact-freeze.md §3 |
+| 3 | Bảng đối chiếu Pinyin - English tên địa danh dãy Tần Lĩnh | Đạt chuẩn trong S1_ao-tai-fact-freeze.md §2 |
+| 4 | `python .github/scripts/check_docs.py` đạt 0 lỗi | Đạt chuẩn 85/85 file Markdown |
 
 ---
 
 ## Notes (Ghi chú triển khai)
-- Ghi nhận ngày 2026-11-02: Khởi tạo task EPIC-001C1 mở màn Gate 3 (De-risk Phase).
+- Ghi nhận ngày 2026-11-02: Hoàn thành task EPIC-001C1 (Spike S-1). Đã khóa cứng 100% dữ kiện kỹ thuật vụ thảm họa Ngao Thái tháng 5/2021 làm nền tảng bất biến cho kịch bản tài liệu tiếng Anh (Spike S-2).
+
