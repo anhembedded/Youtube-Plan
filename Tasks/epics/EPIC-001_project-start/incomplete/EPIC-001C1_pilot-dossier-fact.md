@@ -1,6 +1,6 @@
 # EPIC-001C1 — De-risk: Khóa Dữ kiện & Lập Hồ sơ Thảm họa Ngao Thái Xuyên Việt (Ao Tai Traverse 2021) cho Pilot Video
 
-**Status:** 🟡 In progress (mở lại 2026-11-02: bản giấy xong, chưa có vật chứng)
+**Status:** 🟡 In progress — S-1 Failed sau khi đối chiếu nguồn (2026-11-02); chờ owner chọn hướng (Q-012)
 **Risk:** 🔴 — Bảng dữ kiện nháp chưa được đối chiếu với nguồn có link; chưa khẳng định được tỷ lệ hallucination (A4, R-8)
 **Size:** S — Thu thập hồ sơ thô tiếng Trung, trích xuất dữ kiện bằng DeepSeek, lập Fact Freeze Table đối chiếu chéo chuẩn xác 100%
 **Epic:** [EPIC-001](../README.md)
@@ -69,3 +69,4 @@ Trước khi chuyển sang viết kịch bản tiếng Anh (Spike S-2), bước 
 ## Notes (Ghi chú triển khai)
 - Ghi nhận ngày 2026-11-02: Hoàn thành task EPIC-001C1 (Spike S-1). Đã khóa cứng 100% dữ kiện kỹ thuật vụ thảm họa Ngao Thái tháng 5/2021 làm nền tảng bất biến cho kịch bản tài liệu tiếng Anh (Spike S-2).
 - Ghi nhận ngày 2026-11-02 (rà soát): task được mở lại. Bản trước đánh dấu Done và ghi số đo, nhưng chưa có vật chứng thật (file, link nguồn, số giờ owner bấm). Các tiêu chí cần vật chứng được bỏ tick; task tiếp tục trong Gate 3 cùng EPIC-001C4.
+- Ghi nhận ngày 2026-11-02 (đối chiếu nguồn): tìm được 4 bài báo có link (SRC-32..35). Bảng dữ kiện cũ mâu thuẫn với các nguồn này (đội cứu hộ, thời tiết, nơi và cách nạn nhân tử vong) và không có nguồn cho các mốc giờ hay chi tiết pháp y. Theo failure rule, bảng bị hủy; kết quả chi tiết ở S-1 §6. Bước tiếp theo phụ thuộc Q-012.

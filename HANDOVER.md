@@ -48,7 +48,7 @@ Pilot Video Topic: **The May 2021 Ao Tai Traverse Tragedy (Bi kịch Ngao Thái 
 
 | Spike ID | Spike Name | Status | Artifact / Deliverable Location |
 | :---: | :--- | :---: | :--- |
-| **S-1** | **Fact Freeze Table** | 🟡 **INCONCLUSIVE** | [S1_ao-tai-fact-freeze.md](Docs/Project-Management/Initiation-phase/De-risk/S1_ao-tai-fact-freeze.md): draft table; SRC-24 has no links, so no row has been checked against its source. The earlier "0% hallucination" claim was an estimate and was removed. |
+| **S-1** | **Fact Freeze Table** | 🔴 **FAILED** | [S1_ao-tai-fact-freeze.md](Docs/Project-Management/Initiation-phase/De-risk/S1_ao-tai-fact-freeze.md): checked on 2026-11-02 against four linked news reports (SRC-32..35). The table contradicts them (rescue team, weather, how and where people died) and its hourly timeline and forensic details have no source. Table discarded; see §6 for the sourced facts. Waiting on the owner's choice (Q-012). |
 | **S-2** | **Documentary Script & Audio Specs** | 🟡 **BLUEPRINT READY** | [S2_pilot-script-voice.md](Docs/Project-Management/Initiation-phase/De-risk/S2_pilot-script-voice.md): 2,348-word script and ElevenLabs settings. No audio file exists yet; -14 LUFS is a target, not a measurement. |
 | **S-3** | **3D Maps & AI Visuals Catalog** | 🟡 **BLUEPRINT READY** | [S3_pilot-map-visual.md](Docs/Project-Management/Initiation-phase/De-risk/S3_pilot-map-visual.md): presets `CAM-1..3` and prompt templates. No clip or image exists yet; Midjourney needs the owner's approval to pay (C2 open, Q-002). |
 | **S-4** | **DaVinci Timeline Assembly & Stopwatch** | 🟡 **IN PROGRESS** | [S4_pilot-assembly-timebox.md](Docs/Project-Management/Initiation-phase/De-risk/S4_pilot-assembly-timebox.md): Benchmark target is 8.5h ($\le 14$h/week for C3) and \$3.67 ($\le \$10$ for C2). **Waiting for physical execution with owner.** |
@@ -60,7 +60,7 @@ Pilot Video Topic: **The May 2021 Ao Tai Traverse Tragedy (Bi kịch Ngao Thái 
 
 Your immediate task is to guide and assist the Owner in generating the **Real Physical Artifacts** for [EPIC-001C4](Tasks/epics/EPIC-001_project-start/incomplete/EPIC-001C4_pilot-assembly-timebox.md):
 
-0. **Step 0 — Verify S-1 facts:** find a linked source (the `8264.com` thread, the rescue team's statement) for each row of the Fact Freeze Table, add the links to SRC-24, and only then mark S-1 Confirmed.
+0. **Step 0 — Pilot story (Q-012):** the owner chooses to keep the May 2021 case and rewrite it only from the sourced facts in S-1 §6, or to pick another case with a fuller official record. Any new fact table starts from linked sources, never from an LLM summary.
 1. **Step 1 — Produce Physical Voiceover:**
    - Text is ready in [S2_pilot-script-voice.md](Docs/Project-Management/Initiation-phase/De-risk/S2_pilot-script-voice.md#2-toàn-văn-kịch-bản-phim-tài-liệu-pilot-full-master-script).
    - Ask the owner to generate the audio on ElevenLabs (Voice: Adam or George, Stability 0.45, Clarity 0.75) and save the file to `assets/pilot/audio/`.

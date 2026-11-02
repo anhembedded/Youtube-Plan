@@ -113,4 +113,5 @@ If you found this technical breakdown valuable, subscribe for more uncharted sur
   3. Thông số đề xuất cho ElevenLabs (Stability 0.45, Clarity 0.75) và mục tiêu mastering -14 LUFS (§3).
 - **Chưa có vật chứng:** Chưa có file audio nào được tạo. Mức -14 LUFS là **mục tiêu**, chưa phải số đo. Thời gian "1 giờ 15 phút" trong bản trước là ước lượng của trợ lý AI, không phải thời gian owner làm thật, nên đã được gỡ (2026-11-02).
 - **Số liệu đo được:** Độ dài kịch bản 2.348 từ (đếm trên văn bản). Thời lượng ~14,5 phút là ước tính ở tốc độ 145 từ/phút.
+- **Cảnh báo (2026-11-02):** bảng dữ kiện S-1 mà kịch bản dựa vào đã bị đối chiếu và **Failed** (S-1 §6). Mọi chi tiết về sự vụ trong kịch bản (mốc giờ, bão tuyết -12°C, ba nạn nhân, chi tiết pháp y, đội Lam Thiên) không có nguồn và phải viết lại trước khi dùng. Cấu trúc 3 hồi và thông số âm thanh vẫn dùng được.
 - **Verdict:** **BLUEPRINT READY** — Kịch bản và thông số sẵn sàng. Spike chỉ chuyển sang Confirmed khi owner tạo file audio thật, đo độ ồn (LUFS) và ghi lại thời gian thật (làm trong EPIC-001C4).

@@ -64,6 +64,7 @@ gantt
 
 | Ngày | Hạng mục | Sự kiện và Kết quả |
 | :--- | :--- | :--- |
+| 2026-11-02 | EPIC-001C1 | Đối chiếu nguồn: bảng S-1 mâu thuẫn với báo chí 2021 → S-1 Failed, A4 False; chờ Q-012. |
 | 2026-11-02 | Rà soát Gate 3 | Mở lại EPIC-001C1..C3: chưa có vật chứng thật cho S-1..S-3; C3 = 14 giờ/tuần được owner xác nhận. |
 | 2026-11-02 | EPIC-001C4 | Khởi động EPIC-001C4 (Spikes S-4, S-5): Hoàn tất blueprint kịch bản, prompt và thông số kỹ thuật; chuyển sang giai đoạn thực thi thu thập vật chứng cùng owner. |
 | 2026-11-02 | EPIC-001C3 | Hoàn thành Spike S-3: Chuẩn hóa 3 presets 3D Earth, prompt visual AI điện ảnh và kiểm toán 100% tài nguyên sạch; task hoàn thành. |
@@ -92,3 +93,4 @@ gantt
 | :--- | :--- | :--- | :--- |
 | Câu trả lời cho Q-001 đến Q-009 | EPIC-001A | The owner | ✅ Resolved: đã trả lời hoặc chuyển tiếp, 2026-10-29 |
 | The owner phê duyệt Clarify §7 | EPIC-001A | The owner | ✅ Resolved: đã phê duyệt ngày 2026-11-02 |
+| Owner chọn hướng cho pilot: giữ vụ Ngao Thái 5/2021 với dữ kiện thật hay đổi vụ khác (Q-012) | EPIC-001C1, C2 | The owner | 🟡 Open |

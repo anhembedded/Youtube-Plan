@@ -14,7 +14,7 @@ Quy định tổ chức công việc (cấu trúc thư mục, quy tắc đặt I
 
 | Id | Epic | Status | Next |
 | :--- | :--- | :--- | :--- |
-| [EPIC-001](epics/EPIC-001_project-start/README.md) | Khởi động dự án: Gates 1 đến 4 | 🟡 Gate 3 De-risk: chưa có vật chứng thật | Đối chiếu nguồn S-1; owner tạo file thật và bấm giờ (EPIC-001C1..C4) |
+| [EPIC-001](epics/EPIC-001_project-start/README.md) | Khởi động dự án: Gates 1 đến 4 | 🟡 Gate 3 De-risk: S-1 Failed sau đối chiếu nguồn | Owner trả lời Q-012 (giữ hay đổi vụ cho pilot) |
 
 ## Standalone tasks
 
