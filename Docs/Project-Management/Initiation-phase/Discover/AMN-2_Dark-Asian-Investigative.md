@@ -114,3 +114,4 @@ Dữ liệu đo đạc các kênh đang khai thác ngách Asian True Crime & Inv
 | **1. Ở video thứ 50–100, nguồn lấy ở đâu?** | Kho phóng sự *Jizhou, Sanlian, 剥洋葱, Zhihu* và hơn 8.000 tập *今日说法* cung cấp nguồn tư liệu có thật đủ làm liên tục trong 5–10 năm. | ✅ Vượt qua hoàn toàn |
 | **2. Khán giả có bị nhờn cảm xúc sau 3 video không?** | Không. True Crime & Investigative Mystery là một trong 3 thể loại có tỷ lệ giữ chân và nghe lặp lại cao nhất lịch sử Podcast/YouTube toàn cầu. | ✅ Vượt qua hoàn toàn |
 | **3. Làm sao tránh bị Đô la vàng (Yellow Dollar) vì chủ đề tội phạm?** | Tuyệt đối không mô tả chi tiết hành vi bạo lực; sử dụng từ ngữ pháp y/báo chí trung lập (*Forensic terminology*) và tập trung vào giải mã bí ẩn, tìm kiếm công lý (giống cách *KyotoRobato* và *Dark Asia with Megan* bật kiếm tiền 100%). | ✅ Đã có chốt chặn kỹ thuật |
+

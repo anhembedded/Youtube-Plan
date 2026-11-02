@@ -115,3 +115,4 @@ Dữ liệu đo đạc các kênh đang khai thác ngách Sinh tồn & Thảm h�
 | **1. Ở video thứ 50–100, nguồn lấy ở đâu?** | Riêng `8264.com` và `Zhihu` có >4.500 hồ sơ tai nạn núi, hang động, thảm họa tàu biển/hầm mỏ châu Á chưa dịch sang tiếng Anh. | ✅ Vượt qua hoàn toàn |
 | **2. Khán giả có bị nhờn cảm xúc sau 3 video không?** | Không. Bản năng sinh tồn và nỗi sợ không gian hẹp/độ cao là phản xạ sinh học vĩnh cửu của não người (*Scary Interesting* đã ra >300 video vẫn giữ 500K view/tập). | ✅ Vượt qua hoàn toàn |
 | **3. Có rủi ro Đô la vàng hoặc sập kênh không?** | Nội dung giáo dục an toàn sinh tồn và phân tích tai nạn thiên nhiên đạt 100% chuẩn Advertiser-Friendly; nguyên liệu là sự kiện thực tế không dính bản quyền cốt truyện. | ✅ An toàn tuyệt đối |
+

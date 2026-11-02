@@ -10,9 +10,9 @@
 
 | Trường | Giá trị |
 | :--- | :--- |
-| Version | 0.5 (Tiếng Việt & thuật ngữ chuẩn hóa) |
+| Version | 0.6 (Tái đánh giá Risk Register §7 sau quyết định D-002 chốt ngách AMN-1) |
 | Date | 2026-11-02 |
-| Lịch sử thay đổi | v0.1: Bản thảo ban đầu; v0.2: Cập nhật chính sách YouTube C5; v0.3: Chuyển sang solo owner project (quyền phê duyệt thuộc về owner SH-1); v0.4: Baseline được duyệt; v0.5: Bản ngữ hóa tiếng Việt kết hợp English terminology. |
+| Lịch sử thay đổi | v0.1: Bản thảo ban đầu; v0.2: Cập nhật chính sách YouTube C5; v0.3: Chuyển sang solo owner project (quyền phê duyệt thuộc về owner SH-1); v0.4: Baseline được duyệt; v0.5: Bản ngữ hóa tiếng Việt kết hợp English terminology; v0.6: Tái đánh giá rủi ro R-1, R-2, R-5, R-6, R-8 sau khi chốt ngách AMN-1 (D-002). |
 
 ---
 
@@ -50,27 +50,27 @@ Một gate chỉ được coi là hoàn thành (passed) khi thỏa mãn Exit Cri
 Mọi status report đều phải mở đầu bằng kết luận (Lead with the conclusion). Sau đó trình bày vị trí hiện tại (Gate và step), các yếu tố đang chặn gate tiếp theo (blockers) và ai có thẩm quyền xử lý, những việc đã hoàn thành, các rủi ro mới xuất hiện hoặc thay đổi, và bước hành động kế tiếp.
 
 ## 7. Risk register
-Mức độ ưu tiên (Priority) = Impact × Uncertainty. Mọi rủi ro được coi là Assumption cho đến khi có kết quả từ spike hoặc số liệu đo đạc thực tế để đóng lại.
+Mức độ ưu tiên (Priority) = Impact × Uncertainty. Mọi rủi ro được coi là Assumption cho đến khi có kết quả từ spike hoặc số liệu đo đạc thực tế để đóng lại. (Cập nhật ngày 2026-11-02 sau khi chốt quyết định [D-002](../../Decisions/D-002_select-amn1-extreme-survival-niche.md) lựa chọn ngách **AMN-1: Extreme Survival & Uncharted Disasters**).
 
 | ID | Phát biểu rủi ro (Risk statement) | Priority | Response | Status |
 | :--- | :--- | :--- | :--- | :--- |
-| R-1 | Nếu YouTube đánh giá video là đọc lại tài liệu có sẵn hoặc nội dung sản xuất hàng loạt theo mẫu (Clarify C5 b, c), channel bị từ chối bật kiếm tiền, dẫn đến O1 thất bại. | 🔥 Very high (Impact: High, Uncertainty: High) | Mitigate | Open |
-| R-2 | Nếu các tác giả gốc hoặc nền tảng gửi khiếu nại bản quyền, video bị chặn hoặc channel bị dính Copyright Strike. | 🔥 Very high (Impact: High, Uncertainty: High) | Mitigate | Open |
-| R-3 | Nếu thời gian làm một video vượt quá quỹ thời gian hàng tuần của owner (C3), channel không thể xuất bản đều đặn. | 🔥 Very high (Impact: High, Uncertainty: High) | Mitigate | Open |
-| R-4 | Nếu chi phí công cụ vượt quá ngân sách của owner (C2), bắt buộc phải thay đổi quy trình sản xuất. | 🟠 High (Impact: Medium, Uncertainty: High) | Mitigate | Open |
-| R-5 | Nếu ngôn ngữ và tệp khán giả mục tiêu có RPM quá thấp, channel bật kiếm tiền xong nhưng thu nhập không đáng kể (P1). | 🟠 High (Impact: High, Uncertainty: Medium) | Mitigate | Open |
-| R-6 | Nếu chính sách của YouTube về nội dung AI thay đổi, channel đang hoạt động có thể bị tắt kiếm tiền đột ngột (từng đổi 2 lần trong 15 tháng: 2025-07-15 và 2027-02-01; Clarify C5). | 🔥 Very high (Impact: High, Uncertainty: High) | Accept, monitor | Open |
-| R-7 | Nếu channel mới không đạt được ngưỡng điều kiện YPP mới từ 2027-02-01 (8.000 watch hours trong 365 ngày hoặc 20M Shorts views trong 90 ngày; Clarify C5 a), tiêu chí AC1 thất bại. | 🔥 Very high (Impact: High, Uncertainty: High) | Mitigate | Open |
-| R-8 | Nếu công cụ dịch tự động làm sai lệch ý nghĩa của câu chuyện tiếng Trung, kịch bản remake sẽ bị yếu hoặc sai lệch logic. | 🟠 High (Impact: Medium, Uncertainty: High) | Mitigate | Open |
+| R-1 | Nếu YouTube đánh giá video tài liệu sinh tồn (AMN-1) là đọc lại tài liệu có sẵn hoặc sản xuất hàng loạt theo template AI (Clarify C5 b, c), channel bị từ chối bật kiếm tiền, dẫn đến O1 thất bại. | 🔥 Very high (Impact: High, Uncertainty: High) | Mitigate | Open |
+| R-2 | Nếu sử dụng trực tiếp bài báo đơn lẻ mà không tổng hợp đa nguồn, hoặc vô tình sử dụng ảnh hiện trường/cứu hộ có bản quyền trong video AMN-1, channel có thể bị khiếu nại bản quyền hoặc Copyright Strike. (Rủi ro bản quyền cốt truyện giảm nhờ dữ kiện lịch sử không bị bảo hộ theo SRC-8, nhưng rủi ro bản quyền hình ảnh cần kiểm soát chặt). | 🟡 Medium (Impact: High, Uncertainty: Low) | Mitigate | Open |
+| R-3 | Nếu thời gian làm một video tài liệu sinh tồn 15–20 phút (kèm bản đồ 3D, sơ đồ mặt cắt và AI visuals) vượt quá quỹ thời gian hàng tuần của owner (C3), channel không thể xuất bản đều đặn. | 🔥 Very high (Impact: High, Uncertainty: High) | Mitigate | Open |
+| R-4 | Nếu chi phí công cụ (AI voice, tạo ảnh/video AI, bản đồ 3D) vượt quá ngân sách của owner (C2), bắt buộc phải thay đổi quy trình sản xuất. | 🟠 High (Impact: Medium, Uncertainty: High) | Mitigate | Open |
+| R-5 | Nếu ngôn ngữ và tệp khán giả mục tiêu có RPM quá thấp, channel bật kiếm tiền xong nhưng thu nhập không đáng kể (P1). | 🟢 Low (Impact: High, Uncertainty: Low — Đã giảm thiểu bởi D-002) | Mitigate | Mitigated (D-002: Tiếng Anh Global Tier 1, RPM \$5.00–\$9.50, 100% Green Dollar theo SRC-24) |
+| R-6 | Nếu chính sách của YouTube về nội dung AI thay đổi hoặc video tái hiện thảm họa có thật bằng AI bị phạt do không gắn nhãn *Altered/Synthetic Content* đúng quy định (Clarify C5 d, SRC-6), channel đang hoạt động có thể bị tắt kiếm tiền đột ngột. | 🔥 Very high (Impact: High, Uncertainty: High) | Mitigate, monitor | Open |
+| R-7 | Nếu channel mới không đạt được ngưỡng điều kiện YPP mới từ 2027-02-01 (8.000 watch hours trong 365 ngày hoặc 20M Shorts views trong 90 ngày; Clarify C5 a), tiêu chí AC1 thất bại. | 🟠 High (Impact: High, Uncertainty: Medium — Giảm nhờ thời lượng 15–20p và Retention 50–65% của AMN-1) | Mitigate | Open |
+| R-8 | Nếu công cụ dịch/LLM làm sai lệch hoặc tự bịa (hallucinate) các thông số kỹ thuật, tọa độ địa lý, độ cao, nhiệt độ, tên địa danh tiếng Trung hoặc thuật ngữ y khoa/sinh tồn (*Hypothermia, Paradoxical Undressing, Trimix*), video tài liệu sẽ mất uy tín nghiêm trọng với khán giả Âu Mỹ. | 🟠 High (Impact: High, Uncertainty: Medium) | Mitigate | Open |
 
 ### Chi tiết kế hoạch hành động xử lý rủi ro (Action plans):
-- **R-1:** Discover nghiên cứu ranh giới biên tập kịch bản so với bản gốc qua case studies; De-risk kiểm tra pilot video đối chiếu C5 b và c (A1).
-- **R-2:** Discover nghiên cứu luật bản quyền và chính sách nền tảng (A2); áp dụng quy tắc C1 trên từng video.
-- **R-3:** De-risk đo đạc số giờ sản xuất thực tế trên pilot video (A3).
-- **R-4:** Discover lập bảng giá công cụ cập nhật theo ngày; De-risk tính toán chi phí thực tế của pilot video.
-- **R-5:** Discover so sánh doanh thu trên 1.000 lượt xem (RPM) theo từng ngôn ngữ và quốc gia kèm nguồn dẫn (SRC-12, SRC-13).
-- **R-6:** Kiểm tra lại quy định C5 tại mỗi gate và cập nhật ngày kiểm tra vào tài liệu.
-- **R-7:** Discover nghiên cứu lộ trình tăng trưởng của các kênh tương tự; De-risk đối chiếu số liệu pilot video (A5).
-- **R-8:** Discover so sánh chất lượng các công cụ dịch trên mẫu chuyện thực tế (A4); De-risk kiểm duyệt độ chính xác của câu chuyện trong pilot video.
+- **R-1:** Discover (`EPIC-001B4`) thiết lập quy chuẩn biên tập AMN-1 (tổng hợp 2–3 nguồn, kết hợp bản đồ địa hình 3D + sơ đồ mặt cắt + nhịp dựng kịch tính để tạo giá trị gia tăng rõ rệt theo SRC-5); De-risk kiểm tra pilot video đối chiếu C5 b và c (A1).
+- **R-2:** Áp dụng quy tắc bắt buộc cho AMN-1 (`EPIC-001B4`): (1) Tổng hợp dữ kiện lịch sử từ tối thiểu 2 nguồn (`8264.com` + `Zhihu`) và viết lại 100% bằng tiếng Anh; (2) Tuyệt đối không dùng ảnh chụp báo chí/hiện trường có bản quyền — 100% visual phải là ảnh AI minh họa bầu không khí (atmospheric reconstruction) + bản đồ 3D Google Earth Studio + sơ đồ kỹ thuật tự vẽ (A2, C1).
+- **R-3:** De-risk đo đạc số giờ sản xuất thực tế cho từng khâu (trích xuất dữ kiện, viết script, tạo bản đồ 3D, tạo ảnh AI, dựng phim) trên pilot video AMN-1 (A3).
+- **R-4:** Discover (`EPIC-001B3`) lập bảng benchmark giá và chất lượng công cụ AI chuyên biệt cho AMN-1; De-risk tính toán chi phí thực tế của pilot video.
+- **R-5:** Đã giải quyết ở cấp độ chiến lược thông qua [D-002](../../Decisions/D-002_select-amn1-extreme-survival-niche.md): Chọn tiếng Anh hướng tới khán giả Global Tier 1 (US/UK/CA/AU) với chủ đề sinh tồn thám hiểm sạch 100% quảng cáo (RPM \$5.00–\$9.50, Fact SRC-24). Tiếp tục kiểm chứng RPM thực tế khi kênh bật kiếm tiền.
+- **R-6:** Discover (`EPIC-001B4`) xác định rõ quy tắc gắn nhãn *Altered or Synthetic Content* (Clarify C5 d, SRC-6) đối với video AMN-1 kể về sự kiện/địa danh có thật dùng hình ảnh AI minh họa; kiểm tra lại quy định C5 tại mỗi gate.
+- **R-7:** Tận dụng lợi thế thời lượng 15–20 phút của AMN-1 (chỉ cần ~48.000–60.000 lượt xem chất lượng ở mức trung bình 8–10 phút/view để đạt 8.000 giờ xem); De-risk đối chiếu số liệu pilot video (A5).
+- **R-8:** Discover (`EPIC-001B3`) thiết kế quy trình dịch và trích xuất dữ kiện 2 bước (Fact-Extraction Table đối chiếu chéo số liệu độ cao, nhiệt độ, mốc thời gian trước khi viết script tiếng Anh) để chống LLM hallucination (A4); De-risk kiểm duyệt độ chính xác của pilot video.
 
-**Next:** Sau khi owner phê duyệt Clarify, giai đoạn Discover ưu tiên giải quyết các rủi ro R-1, R-2, R-7, R-4, R-5 và R-8.
+**Next:** Sau khi chốt `D-002` và tái đánh giá rủi ro/giả định, giai đoạn Discover tiếp tục thực hiện `EPIC-001B3` (Benchmark bộ công cụ AI & chi phí chuyên biệt cho AMN-1) và `EPIC-001B4` (Thiết lập quy trình biên tập chống Reused Content, bản quyền hình ảnh và gắn nhãn AI).

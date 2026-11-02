@@ -13,8 +13,8 @@
 
 | Trường | Giá trị |
 | :--- | :--- |
-| Version | 1.3 (Bản ngữ hóa tiếng Việt kết hợp English terminology, Q-011 đã giải quyết) |
-| Origin | Owner, ngày 2026-10-29: *"I want to make money by creating a youtube channel, the content i want to post is AI story copy from some social media on China."* Tinh chỉnh cùng ngày: cốt truyện được remake lại bằng kịch bản riêng của owner và đọc bằng AI voice, không copy (lựa chọn "(c)"). Tái thẩm định ngày 2026-11-02: Bổ sung so sánh mô hình Churn & Burn re-up lồng tiếng. |
+| Version | 1.4 (Cập nhật quyết định D-002 chốt G1, G2, G3, G5 theo ngách AMN-1 và làm sắc nét giả định A1, A2, A4) |
+| Origin | Owner, ngày 2026-10-29: *"I want to make money by creating a youtube channel, the content i want to post is AI story copy from some social media on China."* Tinh chỉnh cùng ngày: cốt truyện được remake lại bằng kịch bản riêng của owner và đọc bằng AI voice, không copy (lựa chọn "(c)"). Tái thẩm định ngày 2026-11-02: Bổ sung so sánh mô hình Churn & Burn re-up lồng tiếng và chốt ngách AMN-1 (D-002). |
 
 **Revision history (Lịch sử sửa đổi)**
 
@@ -29,6 +29,7 @@
 | 1.1 | 2026-11-02 | Assistant, cho owner | Đóng Q-011: xác nhận chọn hạng chia sẻ doanh thu quảng cáo (ad-revenue tier) cho AC1 |
 | 1.2 | 2026-11-02 | Assistant, cho owner | Bổ sung phân tích so sánh 2 chiến lược ứng viên trong §2.1 và §4 (Chiến lược 1: Original Remake Asset vs Chiến lược 2: Disposable Churn & Burn) |
 | 1.3 | 2026-11-02 | Assistant, cho owner | Bản ngữ hóa toàn bộ sang tiếng Việt kết hợp English terminology chuẩn xác |
+| 1.4 | 2026-11-02 | Assistant, cho owner | Ghi nhận quyết định D-002 chốt G1, G2, G3, G5 (ngách AMN-1 Extreme Survival & Uncharted Disasters, tiếng Anh Global Tier 1); tái định nghĩa giả định A1, A2, A4 theo đặc thù hồ sơ tai nạn thực tế |
 
 **Cách đọc tài liệu này:** Mỗi phát biểu đều là **Fact** (kèm nguồn dẫn), **Assumption** (kèm phương pháp kiểm chứng) hoặc **Open question** (kèm người giải quyết). Mục `TODO` không có phase sẽ do owner quyết định ngay trong Clarify. Mục `TODO → Discover phase`, `→ De-risk phase` hoặc `→ Plan phase` sẽ được giải quyết ở giai đoạn tương ứng. Các chỉ số ví dụ (*e.g.*) chỉ mang tính minh họa cho đến khi owner chốt. **The owner** là GitHub `anhembedded` ([Stakeholders](../../Stakeholders.md)). Fact dẫn nguồn bằng mã (SRC-n) từ [Source register](../../../README.md#7-source-register); mỗi Assumption đều nằm trong [Assumption log](../../../README.md#6-assumption-log).
 
@@ -91,11 +92,11 @@ Doanh thu sau khi bật kiếm tiền sẽ được theo dõi trong giai đoạn
 
 | ID | Vùng chưa rõ (Grey area) | Các ứng viên xem xét | Phương án giải quyết |
 | :--- | :--- | :--- | :--- |
-| G1 | Story genre | Truyện dân gian & dã sử, drama gia đình, trinh thám kỳ án, ngôn tình & huyền huyễn | `TODO → Discover phase, then De-risk phase` |
-| G2 | Ngôn ngữ video và target audience | Tiếng Anh, tiếng Việt, tiếng Trung, hoặc đa ngôn ngữ | `TODO → Discover phase` |
-| G3 | Định dạng video (Video format) | Long-form video, Shorts, hoặc kết hợp cả hai | `TODO → Discover phase, then De-risk phase` |
-| G4 | Công cụ dịch, viết script, tạo voice, tạo visual và dựng phim | Khảo sát và benchmark trong Discover | `TODO → Discover phase, then De-risk phase` |
-| G5 | Nền tảng khai thác source story | Douyin, Bilibili, Kuaishou, Xiaohongshu, Weibo | `TODO → Discover phase` |
+| G1 | Story genre | Truyện dân gian & dã sử, drama gia đình, trinh thám kỳ án, ngôn tình & huyền huyễn, sinh tồn & thảm họa thám hiểm | ✅ Chốt tại Discover ([D-002](../../../Decisions/D-002_select-amn1-extreme-survival-niche.md)): **AMN-1 (Extreme Survival & Uncharted Disasters)**; kiểm chứng thực nghiệm tại `De-risk phase` |
+| G2 | Ngôn ngữ video và target audience | Tiếng Anh, tiếng Việt, tiếng Trung, hoặc đa ngôn ngữ | ✅ Chốt tại Discover ([D-002](../../../Decisions/D-002_select-amn1-extreme-survival-niche.md)): **Tiếng Anh — Global Tier 1** (Mỹ, Anh, Canada, Úc; RPM \$5.00–\$9.50, Fact SRC-24) |
+| G3 | Định dạng video (Video format) | Long-form video, Shorts, hoặc kết hợp cả hai | ✅ Chốt tại Discover ([D-002](../../../Decisions/D-002_select-amn1-extreme-survival-niche.md)): **Hybrid** (Long-form Documentary 15–20 phút làm trụ cột + Shorts 45–60s cắt từ cao trào làm phễu); kiểm chứng tại `De-risk phase` |
+| G4 | Công cụ dịch, viết script, tạo voice, tạo visual và dựng phim | Khảo sát và benchmark trong Discover chuyên biệt cho AMN-1 | `TODO → Discover phase (EPIC-001B3), then De-risk phase` |
+| G5 | Nền tảng khai thác source story | Douyin, Bilibili, Kuaishou, Xiaohongshu, Weibo, diễn đàn chuyên ngành `8264.com`, `Zhihu`, tạp chí điều tra | ✅ Chốt tại Discover ([D-002](../../../Decisions/D-002_select-amn1-extreme-survival-niche.md)): **`8264.com` (事故报告), `Zhihu`, `Jizhou Studio (极昼工作室)`, `Sanlian Lifeweek`, `Bilibili`** (Fact, SRC-24) |
 | G6 | Nguồn thu nhập (Income streams) | Quảng cáo AdSense (YPP), tài trợ (sponsorship), affiliate links, các nền tảng khác | `TODO → Discover phase` |
 | G7 | Cơ chế tăng trưởng: các tín hiệu thuật toán YouTube dùng để đề xuất video, và đâu là rào cản chính | Growth model (Impressions → CTR → Watch time & Retention → Recommendations → Subscribers & Watch hours); đo đạc thực tế trên video của channel (Fact, SRC-7) | `TODO → Discover phase, then De-risk phase` |
 
@@ -121,11 +122,11 @@ Doanh thu sau khi bật kiếm tiền sẽ được theo dõi trong giai đoạn
 ### 5.2 Assumptions
 | ID | Giả định (Assumption) | Phương pháp kiểm chứng | Trạng thái |
 | :--- | :--- | :--- | :--- |
-| A1 | Video kể chuyện được remake với original script và AI voice không bị đánh giá là "chỉ đọc lại tài liệu" hay "nội dung template hàng loạt" (C5 b, c), và có thể được duyệt bật kiếm tiền. | Văn bản chính sách đã nắm rõ (SRC-5). Discover: khảo sát cách thức xét duyệt thực tế trên các kênh tương tự. De-risk & Production: kết quả xét duyệt channel thật. | Open |
-| A2 | Sử dụng cốt truyện làm ý tưởng và remake theo C1 sẽ không dẫn đến các khiếu nại bản quyền. | Được hỗ trợ một phần: ý tưởng không thuộc phạm vi bảo hộ bản quyền (SRC-8); ghi nguồn không đảm bảo miễn trừ (SRC-5, SRC-8). Discover: xác định mức độ bám sát kịch bản an toàn. Production: ghi nhận các claim thực tế nếu có. | Open |
-| A3 | Một video có thể được sản xuất trọn vẹn trong quỹ thời gian hàng tuần của owner (C3). | De-risk: sản xuất 1 pilot video, ghi nhận chính xác số giờ và chi phí. | Open |
-| A4 | Công cụ dịch máy giữ được đầy đủ ý nghĩa và sắc thái của câu chuyện tiếng Trung để remake hiệu quả, vì owner không biết tiếng Trung. | Discover: so sánh đối chiếu các công cụ dịch trên các truyện mẫu. De-risk: thẩm định nội dung truyện của pilot video. | Open |
-| A5 | Channel mới có thể đạt được ngưỡng điều kiện bật kiếm tiền (từ 2027-02-01: 1.000 sub và 8.000 watch hours trong 365 ngày, hoặc 20M Shorts views trong 90 ngày) trong quỹ thời gian của owner và định dạng video đã chọn. | Nắm rõ các ngưỡng (SRC-3, SRC-4). De-risk: số liệu thực tế của pilot. Production: tốc độ tăng trưởng thực của channel. | Open |
+| A1 | Video tài liệu sinh tồn (AMN-1) tổng hợp từ đa nguồn (`8264.com` + `Zhihu`), tái cấu trúc bằng kịch bản tiếng Anh nguyên bản, kết hợp bản đồ địa hình 3D, sơ đồ mặt cắt và AI voice chất lượng cao không bị đánh giá là "đọc lại tài liệu" hay "nội dung template hàng loạt" (C5 b, c), và đủ điều kiện bật kiếm tiền. | Văn bản chính sách đã nắm rõ (SRC-5) và đối chứng các kênh *Scary Interesting*, *Fatal Breakdown* (SRC-24). Discover (EPIC-001B4): thiết lập checklist biên tập. De-risk & Production: kết quả xét duyệt channel thật. | Open |
+| A2 | Khai thác dữ kiện lịch sử/địa lý của các vụ tai nạn thám hiểm có thật (tọa độ, độ cao, nhiệt độ, timeline cứu hộ — vốn không thuộc phạm vi bảo hộ bản quyền theo SRC-8), kết hợp viết lại 100% kịch bản tiếng Anh từ 2–3 nguồn và sử dụng 100% visual AI/3D tự tạo (tuyệt đối không dùng ảnh báo chí/cứu hộ gốc có bản quyền) theo C1 sẽ không dẫn đến khiếu nại bản quyền. | Được hỗ trợ bởi luật bản quyền đối với dữ kiện lịch sử (SRC-8). Discover (EPIC-001B4): quy định quy trình tổng hợp đa nguồn và cấm dùng ảnh báo chí gốc. Production: ghi nhận các claim thực tế nếu có. | Open |
+| A3 | Một video tài liệu sinh tồn 15–20 phút (kèm 2–3 Shorts cắt từ cao trào) có thể được sản xuất trọn vẹn trong quỹ thời gian hàng tuần của owner (C3). | De-risk: sản xuất 1 pilot video AMN-1 hoàn chỉnh, ghi nhận chính xác số giờ và chi phí từng khâu. | Open |
+| A4 | Quy trình dịch thuật và trích xuất dữ kiện bằng LLM giữ được độ chính xác tuyệt đối về thông số kỹ thuật, địa danh địa lý, thuật ngữ y khoa/sinh tồn (*Hypothermia, Paradoxical Undressing, Pulmonary Edema, Trimix*) và trình tự thời gian từ hồ sơ tiếng Trung, không bị hallucination số liệu dù owner không biết tiếng Trung. | Discover (EPIC-001B3): benchmark các LLM trên hồ sơ tai nạn thực tế (`8264.com`) với prompt kiểm chứng chéo số liệu. De-risk: thẩm định độ chính xác dữ kiện của pilot video. | Open |
+| A5 | Channel mới ngách AMN-1 có thể đạt được ngưỡng điều kiện bật kiếm tiền (từ 2027-02-01: 1.000 sub và 8.000 watch hours trong 365 ngày, hoặc 20M Shorts views trong 90 ngày) nhờ thời lượng 15–20 phút/video và tỷ lệ giữ chân cao của dòng nội dung sinh tồn. | Nắm rõ các ngưỡng (SRC-3, SRC-4) và benchmark đối thủ (SRC-24). De-risk: số liệu thực tế của pilot. Production: tốc độ tăng trưởng thực của channel. | Open |
 
 ## 6. Acceptance
 

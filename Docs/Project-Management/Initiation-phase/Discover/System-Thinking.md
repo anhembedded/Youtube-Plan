@@ -108,7 +108,6 @@ flowchart TD
     G --> H["Tái đầu tư vào công cụ AI & tối ưu quy trình"]
     H --> A
 
-    classDef loop fill:#e1f5fe,stroke:#0288d1,stroke-width:2px;
     class A,B,C,D,E,F,G,H loop;
 ```
 
@@ -135,7 +134,6 @@ flowchart TD
     G2 --> H2["Creator nhận 0 VNĐ nhưng cạn vốn mua kênh BKT và Proxy mới"]
     H2 --> I2["Hệ thống sụp đổ / Cháy tài nguyên & Blacklist danh tính"]
 
-    classDef death fill:#ffebee,stroke:#d32f2f,stroke-width:2px;
     class A2,B2,C2,D2,E2,F2,G2,H2,I2 death;
 ```
 

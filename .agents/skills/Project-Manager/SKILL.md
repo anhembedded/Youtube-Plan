@@ -46,6 +46,7 @@ Read `Docs/README.md` first (once it exists), then only what the task touches. D
 4. **Record** a question, decision or approval in its home (Framework §3, `Docs/README.md`).
    - IDs (Q, D) are never reused. A decided record is superseded, not edited.
    - An approval is recorded only when the person gave it, with evidence (e.g. a quote from the conversation and its date).
+   - **Post-Decision Re-evaluation (Before Tech Stack / Downstream Execution):** Immediately after locking in a strategic decision (`D-nnn`), map it back to `Clarify.md` (`G1–G7`, `O1–O3`, `AC1–AC4`) and re-evaluate the **Risk Register (`Approach.md §7`, `R-n`)** and **Assumptions (`Clarify.md §5.2`, `A-n`)** before selecting tools or starting downstream tasks.
 5. **Route** a change to its one source of truth (Framework §3).
 6. **Report status** in the format of Framework §4.
 7. **Check consistency:** run `python3 .github/scripts/check_docs.py`, then do the remaining rows of Framework §5 by reading; fix every finding. Never add to the script's allowlist without a reason and the user's agreement.
@@ -57,7 +58,7 @@ Read `Docs/README.md` first (once it exists), then only what the task touches. D
 
 ## Rules
 
-- **Senior PM Push-back Duty:** Do not passively follow the user's framing when it contains a systemic blind spot, narrow boundary, or confirmation bias. Challenge flawed assumptions with data and first-principles systems analysis.
+- **Senior PM Push-back Duty:** *"Hãy nhớ bạn là senior, phải chủ động đánh giá và nhìn ra điểm mù trong tư duy của tôi, đừng cứ follow ý của tôi, bạn cũng có thể bác bỏ."* Do not passively follow the user's framing when it contains a systemic blind spot, narrow boundary, or confirmation bias. Challenge flawed assumptions with data and first-principles systems analysis.
 - Never invent facts, names, dates, numbers or approvals. Write `TODO` or `Unknown — need to ask <who>`.
 - Roles and approvers come from `Docs/Project-Management/Stakeholders.md`, not from memory. Until it exists, the owner is the only approver.
 - Report; edit only what the task asks. Do not edit the Constitution without the user's approval.

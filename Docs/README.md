@@ -3,17 +3,17 @@
 ## 1. Status
 | Mục | Nội dung |
 | :--- | :--- |
-| Where we are | Gate 1 đã pass (Clarify v1.3 approved); Gate 2 (Discover) đang thực hiện |
+| Where we are | Gate 1 đã pass (Clarify v1.4 approved); Gate 2 (Discover) đã hoàn tất chọn ngách AMN-1 (D-002) và tái đánh giá rủi ro/giả định |
 | Blocking | Không có |
-| Done | Quy trình làm việc được chấp thuận ([PRO-001](../Tasks/proposal/PRO-001.md), 2026-10-29); Chuyển đổi sang solo owner project (2026-11-02); Gate 1 Charter được owner phê duyệt (2026-11-02); Xác nhận tiêu chí Q-011 |
+| Done | Quy trình làm việc được chấp thuận ([PRO-001](../Tasks/proposal/PRO-001.md), 2026-10-29); Chuyển đổi sang solo owner project (2026-11-02); Gate 1 Charter được owner phê duyệt (2026-11-02); Xác nhận tiêu chí Q-011; Chốt quyết định [D-002](Decisions/D-002_select-amn1-extreme-survival-niche.md) chọn ngách **AMN-1 (Extreme Survival & Uncharted Disasters, Tiếng Anh Global Tier 1)** (2026-11-02) |
 | Biggest risk | R-1: Bị từ chối bật kiếm tiền do vi phạm Reused Content / Inauthentic Content ([Approach §7](Project-Management/Initiation-phase/Approach.md#7-risk-register)) |
-| Next | Nghiên cứu Discover (Gate 2) — giải quyết G1–G7, C5, A1, A2, A4, A5 ([EPIC-001B](../Tasks/epics/EPIC-001_project-start/README.md)) |
+| Next | Nghiên cứu Discover (Gate 2) — thực hiện `EPIC-001B3` (Benchmark công cụ AI & chi phí cho AMN-1) và `EPIC-001B4` (Quy chuẩn biên tập chống Reused Content & bản quyền hình ảnh) ([EPIC-001B](../Tasks/epics/EPIC-001_project-start/README.md)) |
 
 ## 2. Document map
 | Tài liệu | Giai đoạn | Trạng thái |
 | :--- | :--- | :--- |
-| [Clarify](Project-Management/Initiation-phase/Clarify/Clarify.md) | 1 Clarify | 1.3 Approved |
-| [Approach](Project-Management/Initiation-phase/Approach.md) | 1 Clarify | 0.5 Baseline |
+| [Clarify](Project-Management/Initiation-phase/Clarify/Clarify.md) | 1 Clarify | 1.4 Approved |
+| [Approach](Project-Management/Initiation-phase/Approach.md) | 1 Clarify | 0.6 Baseline |
 | [Stakeholders](Project-Management/Stakeholders.md) | 1 Clarify | Draft |
 | [Vocabulary](VOCABULARY/README.md) | All | Draft |
 | [Discover](Project-Management/Initiation-phase/Discover/Discover.md) | 2 Discover | 0.8 Draft |
@@ -32,6 +32,7 @@
 | 2026-10-29 | Quy trình làm việc dự án, [PRO-001](../Tasks/proposal/PRO-001.md) | The owner | *"OK, go ahead with your recommendations"* (chat, 2026-10-29) |
 | 2026-11-02 | Chuyển đổi sang solo owner project (loại bỏ partner, sửa C7) | The owner | *"duyệt"* (chat, 2026-11-02) |
 | 2026-11-02 | Phê duyệt Gate 1 Charter ([Clarify §7](Project-Management/Initiation-phase/Clarify/Clarify.md#7-approval)) | The owner | *"Duyệt"* (chat, 2026-11-02) |
+| 2026-11-02 | Phê duyệt chọn ngách AMN-1 (Extreme Survival & Uncharted Disasters) và thực thi [D-002](Decisions/D-002_select-amn1-extreme-survival-niche.md) | The owner | *"tôi chọn AMN-1"*, *"tui duyệt thực hiện bước 1"* (chat, 2026-11-02) |
 
 Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nhất của owner (Clarify C7).
 
@@ -39,6 +40,7 @@ Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nh�
 | ID | Quyết định (Decision) | Phạm vi | Trạng thái | Ngày |
 | :--- | :--- | :--- | :--- | :--- |
 | D-001 | Solo project: loại bỏ partner, một owner duy nhất phê duyệt toàn bộ gate và quyết định | Governance, C7 | Accepted | 2026-11-02 |
+| D-002 | Chọn ngách AMN-1 (Extreme Survival & Uncharted Disasters, Tiếng Anh Global Tier 1) — [chi tiết](Decisions/D-002_select-amn1-extreme-survival-niche.md) | G1, G2, G3, G5, O3, AC4 | Accepted | 2026-11-02 |
 
 ## 5. Open-question register
 Câu trả lời được lấy trực tiếp từ owner trong chat ngày 2026-10-29 và 2026-11-02.
@@ -64,11 +66,11 @@ Nhật ký toàn bộ giả định của dự án. Chi tiết nằm trong tài 
 
 | ID | Giả định tóm tắt (Assumption) | Tài liệu gốc | Cách thức kiểm chứng | Trạng thái |
 | :--- | :--- | :--- | :--- | :--- |
-| A1 | Video câu chuyện remake với original script và AI voice không bị đánh giá là đọc lại tài liệu hay nội dung template, và có thể bật kiếm tiền | [Clarify §5.2](Project-Management/Initiation-phase/Clarify/Clarify.md#52-assumptions) | Nắm rõ chính sách (SRC-5); Discover (khảo sát thực tế), sau đó thẩm định trên channel thật | Open |
-| A2 | Remake câu chuyện bằng cách chỉ lấy ý tưởng (C1) sẽ không dẫn đến khiếu nại bản quyền | [Clarify §5.2](Project-Management/Initiation-phase/Clarify/Clarify.md#52-assumptions) | Được hỗ trợ một phần (SRC-8); Discover xác định ranh giới, sau đó theo dõi claim thực tế | Open |
-| A3 | Một video có thể sản xuất trọn vẹn trong quỹ thời gian hàng tuần của owner | [Clarify §5.2](Project-Management/Initiation-phase/Clarify/Clarify.md#52-assumptions) | De-risk: đo đạc số giờ sản xuất pilot video | Open |
-| A4 | Công cụ dịch máy giữ được đầy đủ ý nghĩa của câu chuyện tiếng Trung | [Clarify §5.2](Project-Management/Initiation-phase/Clarify/Clarify.md#52-assumptions) | Discover (so sánh công cụ dịch), De-risk (kiểm duyệt cốt truyện pilot) | Open |
-| A5 | Channel mới có thể đạt ngưỡng điều kiện bật kiếm tiền (từ 2027-02-01) | [Clarify §5.2](Project-Management/Initiation-phase/Clarify/Clarify.md#52-assumptions) | Nắm rõ các ngưỡng (SRC-3, SRC-4); số liệu đo đạc thực tế từ pilot và tăng trưởng kênh | Open |
+| A1 | Video tài liệu sinh tồn (AMN-1) tổng hợp đa nguồn (`8264.com` + `Zhihu`), viết lại kịch bản tiếng Anh nguyên bản, kết hợp bản đồ địa hình 3D, sơ đồ mặt cắt và AI voice không bị đánh giá là đọc lại tài liệu hay nội dung template, và đủ điều kiện bật kiếm tiền | [Clarify §5.2](Project-Management/Initiation-phase/Clarify/Clarify.md#52-assumptions) | Chính sách (SRC-5) & kênh đối chứng (SRC-24); Discover (EPIC-001B4), sau đó thẩm định trên channel thật | Open |
+| A2 | Khai thác dữ kiện lịch sử/địa lý của các vụ tai nạn thám hiểm có thật (không thuộc phạm vi bảo hộ bản quyền theo SRC-8), kết hợp viết lại 100% kịch bản tiếng Anh từ 2–3 nguồn và dùng 100% visual AI/3D tự tạo (không dùng ảnh báo chí gốc) theo C1 sẽ không dẫn đến khiếu nại bản quyền | [Clarify §5.2](Project-Management/Initiation-phase/Clarify/Clarify.md#52-assumptions) | Luật bản quyền dữ kiện lịch sử (SRC-8); Discover (EPIC-001B4) thiết lập quy tắc visual, sau đó theo dõi claim thực tế | Open |
+| A3 | Một video tài liệu sinh tồn 15–20 phút (kèm 2–3 Shorts cắt từ cao trào) có thể sản xuất trọn vẹn trong quỹ thời gian hàng tuần của owner | [Clarify §5.2](Project-Management/Initiation-phase/Clarify/Clarify.md#52-assumptions) | De-risk: đo đạc số giờ sản xuất từng khâu trên pilot video AMN-1 | Open |
+| A4 | Quy trình dịch thuật và trích xuất dữ kiện bằng LLM giữ được độ chính xác tuyệt đối về thông số kỹ thuật, địa danh địa lý, thuật ngữ y khoa/sinh tồn và trình tự thời gian từ hồ sơ tiếng Trung, không bị hallucination số liệu | [Clarify §5.2](Project-Management/Initiation-phase/Clarify/Clarify.md#52-assumptions) | Discover (EPIC-001B3 benchmark LLM kèm bảng Fact-Extraction), De-risk (kiểm duyệt dữ kiện pilot) | Open |
+| A5 | Channel mới ngách AMN-1 có thể đạt ngưỡng điều kiện bật kiếm tiền (từ 2027-02-01: 8.000 watch hours hoặc 20M Shorts views) nhờ thời lượng 15–20 phút/video và tỷ lệ giữ chân cao | [Clarify §5.2](Project-Management/Initiation-phase/Clarify/Clarify.md#52-assumptions) | Nắm rõ các ngưỡng (SRC-3, SRC-4) & benchmark đối thủ (SRC-24); số liệu thực tế từ pilot và tăng trưởng kênh | Open |
 
 ## 7. Source register
 Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. Tài liệu trích dẫn mã ID (ví dụ "Fact, SRC-1"). Nguồn có thể thay đổi (như trang chính sách) sẽ ghi ngày kiểm tra; khi kiểm tra lại, ngày được cập nhật và các Fact liên quan được rà soát lại.
