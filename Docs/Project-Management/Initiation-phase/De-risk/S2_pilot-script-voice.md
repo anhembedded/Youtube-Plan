@@ -490,3 +490,36 @@ None of these questions are about being brave. They are about being ready.
 | **Tổng** | | **11073** |
 
 Tổng 11.073 tính mỗi chỗ xuống đoạn trong một đoạn là 2 ký tự. Nếu coi mỗi chỗ xuống đoạn là 1 khoảng trắng thì đúng 11.045, khớp số ở [D-006](../../../Decisions/D-006_use-elevenlabs-starter-for-pilot.md) (đã kiểm tra bằng chương trình).
+
+---
+
+## 7. Bản có tag giọng đọc (do công cụ tự gắn, owner duyệt)
+
+Owner dùng chức năng Auto-tag của công cụ giọng đọc, nghe thử và nhận xét: *"Giọng đọc ổn, tag có tác dụng… tag auto hết, thấy ổn và hợp lý"* (chat 2026-11-02). Văn bản dưới đây là Act 1 đúng như đã tạo; bỏ các tag trong ngoặc vuông thì trùng từng chữ với §2 (đã kiểm tra bằng chương trình). Phần tag thêm **80 ký tự** (1.685 so với 1.605), và tag bị tính credit như ký tự (D-006).
+
+- **Act 0:** tạo không có tag (958 ký tự), giọng ổn.
+- **Act 1:** có tag, ở dưới.
+- **Các phần còn lại:** owner tạo xong thì dán bản có tag vào đây, theo đúng văn bản đã dùng. Bản §2 giữ nguyên không tag; nếu sửa chữ trong §2 phải sửa cả bản có tag.
+- **Giới hạn:** nhận xét "tag có tác dụng" là cảm nhận của owner, chưa so sánh hai bản cùng đoạn; chưa phải số đo.
+
+```text
+[somber] The race was held in the Yellow River Stone Forest scenic area, in Jingtai County, in the city of Baiyin.
+
+It is worth understanding who stood behind it, [slowly] because that is where the story ends up.
+
+On paper, the race had several layers. The city's party committee and government were the host. The city sports bureau and the county government took charge of it. The scenic area's management office carried it out on the ground. And the day-to-day operator was a private sports and culture company.
+
+[thoughtfully] Hold on to that list. When the investigators later asked who was responsible, [short pause] it would be a long answer.
+
+Across three events, nearly two thousand people took part. In the one-hundred-kilometre race, one hundred and eighty-seven people signed up, and one hundred and seventy-two started.
+
+The official course measured just over ninety-six kilometres. It began at fifteen hundred and ninety-five metres above sea level, passed through nine checkpoints, and finished in a square at thirteen hundred and fifty-eight metres.
+
+Most of the route was not remarkable. [quietly] But one stretch was.
+
+Between the second and the fourth checkpoint, the course ran fourteen kilometres, and its highest point reached twenty-two hundred and thirty metres. The second checkpoint sat at about thirteen hundred metres. The third, in the middle of that stretch, stood at twenty-two hundred.
+
+So the runners had to climb nearly a kilometre in altitude between two checkpoints. And checkpoint three, at the top, was the only one on the whole route with no supply point.
+
+[firmly] Remember that number: fourteen kilometres. [short pause] We will come back to it.
+```
