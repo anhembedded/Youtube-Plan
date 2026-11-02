@@ -18,7 +18,7 @@
 | [Vocabulary](VOCABULARY/README.md) | All | Draft |
 | [Discover](Project-Management/Initiation-phase/Discover/Discover.md) | 2 Discover | 0.6 Draft |
 | [System Thinking](Project-Management/Initiation-phase/Discover/System-Thinking.md) | 2 Discover | 1.0 Hoàn thành |
-| [Case Studies](Case-Studies/CS-001_churn-and-burn-vs-remake-asset.md) | Portfolio / Phỏng vấn | CS-001 Hoàn thành |
+| [Case Studies](Case-Studies/CS-001_avoiding-tool-first-thinking-trap.md) | Portfolio / Phỏng vấn | CS-001 Hoàn thành |
 | De-risk | 3 De-risk | Chưa bắt đầu |
 | Plan | 4 Plan | Chưa bắt đầu |
 | [Project-Process](Project-Process/Thinking%20New%20project.md) | The method | Tài liệu tham chiếu |
@@ -98,5 +98,5 @@ Nhật ký các tình huống phân tích đánh đổi chiến lược, quản 
 
 | ID | Tiêu đề Case Study | Chủ đề / Trọng tâm | Trạng thái | Ngày |
 | :--- | :--- | :--- | :--- | :--- |
-| [CS-001](Case-Studies/CS-001_churn-and-burn-vs-remake-asset.md) | Đánh đổi giữa Churn & Burn Arbitrage và Original Remake Asset | Quản trị rủi ro thanh toán AdSense, bẫy survivorship bias và bài toán solo creator | Hoàn thành | 2026-11-02 |
+| [CS-001](Case-Studies/CS-001_avoiding-tool-first-thinking-trap.md) | Vượt qua bẫy "Solutioning & Tool-First Thinking" bằng Tư duy Hệ thống | Quản trị dự án: Kéo phanh premature solutioning, áp dụng Systems Thinking trước khi benchmark công cụ AI | Hoàn thành | 2026-11-02 |
 

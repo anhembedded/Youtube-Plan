@@ -33,6 +33,7 @@ Chủ sở hữu yêu cầu áp dụng **Systems Thinking** dựa trên mô hìn
 | File hoặc vị trí | Nội dung thay đổi |
 | :--- | :--- |
 | `Docs/Project-Management/Initiation-phase/Discover/System-Thinking.md` | Tài liệu phân tích chuyên sâu Systems Thinking 4 trụ cột |
+| `Docs/Case-Studies/CS-001_avoiding-tool-first-thinking-trap.md` | Case study CS-001 chuẩn STAR về bẫy Tool-First Thinking phục vụ phỏng vấn Senior PM |
 | `Docs/Project-Management/Initiation-phase/Discover/Discover.md` | Cập nhật §5 và §8, liên kết chéo tới System-Thinking.md |
 | `Tasks/epics/EPIC-001_project-start/TRACKING.md` | Cập nhật tiến độ task và biểu đồ Gantt |
 
@@ -46,3 +47,4 @@ Chủ sở hữu yêu cầu áp dụng **Systems Thinking** dựa trên mô hìn
 ## Notes (Ghi chú hoàn thành)
 - Phân tích Systems Thinking đã làm sáng tỏ 3 điểm đòn bẩy (Leverage Points) then chốt cho solo creator: Hook 30s đầu, gom cụm ngách (Niche Clustering) và biến đổi kịch bản gốc (C1 Transformation).
 - Toàn bộ yêu cầu kỹ thuật chi tiết cho công cụ dịch, voice AI, sinh ảnh và dựng video đã được xác lập, sẵn sàng làm đầu vào cho task benchmark công cụ AI (`EPIC-001B3`).
+
