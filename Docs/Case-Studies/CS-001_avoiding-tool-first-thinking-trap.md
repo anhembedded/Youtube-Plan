@@ -111,3 +111,4 @@ Khung trả lời chuẩn bị cho các câu hỏi phỏng vấn cấp cao về:
 ### Q3: *"Sự khác biệt lớn nhất giữa một PM trung cấp (Mid-level PM) và một PM cấp cao (Senior/Staff PM) trong tình huống này là gì?"*
 - **Trả lời:** *"Một Mid-level PM sẽ đóng vai trò **Facilitator**: thấy team muốn benchmark AI tool thì lập ngay bảng so sánh tính năng của từng tool, ghi nhận ý kiến của mọi người và tổng hợp điểm. 
 Còn một Senior/Staff PM sẽ đóng vai trò **Architect & Gatekeeper**: đặt câu hỏi phản biện về bản chất bài toán, nhận diện bẫy 'Tool-First Thinking', kéo team lùi lại một bước để nhìn toàn cảnh hệ thống, và thiết lập các tiêu chí đánh giá xuất phát từ chiến lược kinh doanh và kiến trúc tổng thể trước khi bất kỳ ai mở bảng so sánh công cụ."*
+

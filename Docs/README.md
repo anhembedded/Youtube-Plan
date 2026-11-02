@@ -16,7 +16,7 @@
 | [Approach](Project-Management/Initiation-phase/Approach.md) | 1 Clarify | 0.5 Baseline |
 | [Stakeholders](Project-Management/Stakeholders.md) | 1 Clarify | Draft |
 | [Vocabulary](VOCABULARY/README.md) | All | Draft |
-| [Discover](Project-Management/Initiation-phase/Discover/Discover.md) | 2 Discover | 0.6 Draft |
+| [Discover](Project-Management/Initiation-phase/Discover/Discover.md) | 2 Discover | 0.7 Draft |
 | [System Thinking](Project-Management/Initiation-phase/Discover/System-Thinking.md) | 2 Discover | 1.0 Hoàn thành |
 | [Case Studies](Case-Studies/CS-001_avoiding-tool-first-thinking-trap.md) | Portfolio / Phỏng vấn | CS-001 Hoàn thành |
 | De-risk | 3 De-risk | Chưa bắt đầu |
@@ -92,6 +92,10 @@ Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. T
 | SRC-17 | YouTube Help, "Channel terminations & payment withholding policy in YPP" | YouTube policy | Kiểm tra 2026-11-02 |
 | SRC-18 | Dữ liệu thị trường MMO: Giá mua kênh BKT, giá tài khoản AdSense ngoại, chi phí proxy/danh tính và tỷ lệ sống sót của kênh re-up | Market & creator data | Kiểm tra 2026-11-02 |
 | SRC-19 | Google Transparency Report, "YouTube Community Guidelines Enforcement: Channel Removals & Automated Detection" | Google transparency data | Kiểm tra 2026-11-02 |
+| SRC-20 | YouTube Community Guidelines, "Animal cruelty policy & Staged rescue enforcement" | YouTube policy | Kiểm tra 2026-11-02 |
+| SRC-21 | YouTube Advertiser-Friendly Content Guidelines, "Sexually suggestive content, adult themes and yellow dollar monetization" | YouTube policy | Kiểm tra 2026-11-02 |
+| SRC-22 | YouTube Spam, Deceptive Practices & Scams Policies, "Misleading metadata, clickbait penalty and inauthentic engagement" | YouTube policy | Kiểm tra 2026-11-02 |
+| SRC-23 | Dữ liệu thực nghiệm các kênh Sci-Fi Lore & Micro-Niches (Alt Shift X, The Exploring Series, Kane Pixels, Mystery FleshPit) về RPM, Retention và thời gian sản xuất AI | Creator & market data | Kiểm tra 2026-11-02 |
 
 ## 8. Case studies (Hồ sơ tình huống thực chiến)
 Nhật ký các tình huống phân tích đánh đổi chiến lược, quản trị rủi ro chính sách và xử lý bài toán kiến trúc thực tế. Được cấu trúc theo chuẩn STAR (Situation - Task - Action - Result) phục vụ portfolio chuyên môn và phỏng vấn nghề nghiệp (Senior PM / Product Lead).
