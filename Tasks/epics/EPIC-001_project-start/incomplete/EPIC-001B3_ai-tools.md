@@ -40,7 +40,8 @@ Mọi giải pháp công nghệ được đưa vào khảo sát bắt buộc ph�
 - [ ] **Tiêu chí 1 (Khảo sát rộng phổ giải pháp):** Khảo sát đầy đủ các phương án giải quyết (bao gồm giải pháp truyền thống, thuê ngoài, công cụ miễn phí/mã nguồn mở và công cụ AI thương mại) cho cả 5 mắt xích sản xuất: (1) Trích xuất dữ kiện; (2) Viết kịch bản; (3) Giọng đọc Voiceover; (4) Bản đồ địa hình 3D; (5) Ảnh minh họa & Dựng phim.
 - [ ] **Tiêu chí 2 (Đo đạc & Benchmark thực nghiệm):** Tiến hành đo đạc thông số thực tế, đối chiếu ưu/nhược điểm và đánh đổi (trade-offs) của các phương án ứng viên dựa trên bằng chứng và dữ liệu kiểm chứng.
 - [ ] **Tiêu chí 3 (Đề xuất giải pháp & Bảng dự toán C2):** Xây dựng các kịch bản công cụ cụ thể (Phương án Tiết kiệm Lean vs Phương án Tiêu chuẩn Pro) kèm tổng chi phí hàng tháng bằng USD và VNĐ có trích dẫn nguồn giá cước chính thức.
-- [ ] **Tiêu chí 4 (Tài liệu hóa & Đồng bộ dự án):** Ban hành tài liệu nghiên cứu `Docs/Project-Management/Initiation-phase/Discover/AI-Tools-Benchmark.md`, cập nhật `Discover.md §6`, bổ sung Source register trong `Docs/README.md` và bảo đảm `check_docs.py` đạt 0 lỗi.
+- [ ] **Tiêu chí 4 (Phân tích Kịch bản Thất bại & Phác đồ Phòng ngừa):** Nhận diện cụ thể 6 bẫy chết người (`TR-06` đến `TR-11`) trong quá trình vận hành cỗ máy AMN-1 và thiết lập phác đồ kỹ thuật bắt buộc để phòng ngừa.
+- [ ] **Tiêu chí 5 (Tài liệu hóa & Đồng bộ dự án):** Ban hành tài liệu nghiên cứu `Docs/Project-Management/Initiation-phase/Discover/AI-Tools-Benchmark.md`, cập nhật `Discover.md §6`, bổ sung Source register trong `Docs/README.md` và bảo đảm `check_docs.py` đạt 0 lỗi.
 
 ---
 
@@ -71,10 +72,11 @@ Mọi giải pháp công nghệ được đưa vào khảo sát bắt buộc ph�
 ## 6. Verification (Kiểm chứng hoàn thành)
 | Tiêu chí | Nội dung kiểm tra | Dự kiến |
 | :--- | :--- | :--- |
-| 1 | Khảo sát đủ các phương án ứng viên (truyền thống, thủ công, AI) cho 5 mắt xích | Cần hoàn thành |
-| 2 | Đánh giá đối chiếu đánh đổi dựa trên số liệu thực tế | Cần hoàn thành |
-| 3 | Bảng dự toán chi phí hàng tháng có trích dẫn nguồn giá cước và ngày kiểm tra | Cần hoàn thành |
-| 4 | `python .github/scripts/check_docs.py` đạt 0 lỗi | Cần hoàn thành |
+| 1 | Khảo sát đủ các phương án ứng viên (truyền thống, thủ công, AI) cho 5 mắt xích | Đạt chuẩn trong AI-Tools-Benchmark.md §2 (SL-01 đến SL-25) |
+| 2 | Đánh giá đối chiếu đánh đổi dựa trên số liệu thực tế | Đạt chuẩn trong AI-Tools-Benchmark.md §3 đến §8 |
+| 3 | Bảng dự toán chi phí hàng tháng có trích dẫn nguồn giá cước và ngày kiểm tra | Đạt chuẩn trong AI-Tools-Benchmark.md §9 (OPT-A và OPT-B) |
+| 4 | Phân tích 6 kịch bản thất bại TR-06 đến TR-11 và phác đồ phòng ngừa | Đạt chuẩn trong AI-Tools-Benchmark.md §10 |
+| 5 | `python .github/scripts/check_docs.py` đạt 0 lỗi | Đạt chuẩn 80/80 file |
 
 ---
 

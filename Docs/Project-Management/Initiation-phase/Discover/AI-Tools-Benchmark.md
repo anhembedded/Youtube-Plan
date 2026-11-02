@@ -181,13 +181,28 @@ Loại bỏ giới hạn hạn mức, tối đa hóa tốc độ làm việc đ�
 
 ---
 
-## 10. Đánh giá Hiệu quả Kinh tế & Khuyến nghị Hành động
+## 10. Các Kịch bản Thất bại & Giao thức Phòng ngừa Bắt buộc (Failure Modes, Traps & Prevention Protocols)
 
-### 10.1 Phân tích Điểm Hòa vốn & Tỷ suất Lợi nhuận (ROI Analysis)
+Thực hiện phân tích tiền tử thi (Pre-Mortem Analysis): *"Giả sử 6 tháng nữa cỗ máy sản xuất AMN-1 này sụp đổ, nguyên nhân gì đã giết chết nó?"*. Sáu cái bẫy chết người (định danh từ `TR-06` đến `TR-11`) được bóc tách cùng cơ chế phát hiện sớm và phác đồ xử lý bắt buộc:
+
+| Mã bẫy | Tên kịch bản thất bại (Failure Trap) | Cơ chế phát sinh & Hậu quả | Dấu hiệu cảnh báo sớm | Phác đồ phòng ngừa bắt buộc (Safeguard) |
+| :---: | :--- | :--- | :--- | :--- |
+| **TR-06** | **Thảm họa Bịa đặt Thông số Kỹ thuật (Technical Hallucination Blunder)** | AI dịch sai mét sang feet, nhầm độ cao 3.767m thành 7.000m, hoặc bịa nạn nhân chết vì phù phổi thay vì hạ thân nhiệt. Khán giả dã ngoại US/UK bóc mẽ, comment chửi rủa, AVD sụt giảm. | Người xem để lại comment sửa số liệu kỹ thuật | **Quy trình Kiểm chứng 2 Bước:** Lập Bảng Fact Table cứng trước khi viết script; chạy script đối chiếu chéo số liệu; khóa chết thuật ngữ chuyên môn. |
+| **TR-07** | **Bẫy Sa đà Bản đồ 3D gây Kiệt sức (3D Mapping Perfectionism)** | Owner cố gắng chỉnh góc cua camera, mây trời trong Google Earth Studio cho giống phim điện ảnh Hollywood, mất 8–10h/video. Làm vỡ trần 14h/tuần (C3), kiệt sức bỏ kênh sau 2 video. | Dựng bản đồ 3D ngốn quá 1 giờ trong buổi làm việc | **Kỷ luật 3 Presets & Giới hạn 45 Phút:** Chỉ dùng 3 góc máy mẫu (Bay tổng quan, Bám sườn núi, Zoom điểm tai nạn). Quá 45 phút lập tức dừng và chuyển đoạn. |
+| **TR-08** | **Bẫy Ảnh AI "Giả trân" & Không nhất quán (Uncanny Valley & Visual Inconsistency)** | Midjourney/Flux vẽ mặt nạn nhân méo mó, biến dạng kính tuyết, hoặc áo khoác đổi màu liên tục giữa các cảnh. Khán giả thấy "AI slop", mất cảm xúc, drop video sau 2 phút. | AVD rớt mạnh ở các đoạn chuyển đổi visual nhân vật | **Quy tắc Bóng đen & Khung cảnh Hùng vĩ:** Không bao giờ prompt cận cảnh mặt nạn nhân. Chỉ prompt góc rộng (wide-shot), quay lưng, bóng đen (silhouette) và cảnh thiên nhiên giận dữ. |
+| **TR-09** | **Đứt gãy Cảm xúc do Giọng đọc Đều đều (Monotone Audio & Pacing Collapse)** | Kịch bản nạp vào ElevenLabs thành đoạn dài không ngắt câu; AI đọc quá nhanh (170 wpm), giọng đều đều như đọc tin tức. Khán giả mất cảm giác hồi hộp sinh tồn. | Hook retention ở 0:30 rơi xuống dưới 60% | **Bơm Dấu Ngắt thở & Cắt Nhạc:** Chèn dấu chấm lửng (`...`) và gạch ngang (`—`) ép AI dừng 1–2s ở các đoạn bi kịch. Tắt hẳn nhạc nền (BGM) ở khoảnh khắc sinh tử. |
+| **TR-10** | **Rò rỉ Ảnh Báo chí dẫn đến Gậy Bản quyền (Press Photo Copyright Strike)** | Khi bí hình ảnh trực quan, owner tiện tay tải ảnh cứu hộ thực tế trên Weibo/Baidu đưa vào timeline. Bot agency bản quyền quét trúng, kênh bị ăn gậy Strike (R-2), tắt kiếm tiền. | Xuất hiện file ảnh không rõ nguồn gốc trong timeline | **Kỷ luật Thép 3 Thư mục:** Timeline chỉ được chứa file từ 3 nguồn: (A) Render Google Earth; (B) Render Midjourney; (C) Sơ đồ tự vẽ DaVinci. Cấm tuyệt đối ảnh web. |
+| **TR-11** | **Bùng nổ Chi phí Ẩn do Sinh lại Audio (ElevenLabs Credit Blowout)** | Khi phát hiện 1 từ đọc sai, owner sinh lại cả đoạn audio 15 phút, ngốn hết 100k ký tự trong tuần thứ 2. Chi phí công cụ vọt từ \$53 lên \$150/tháng trước khi có doanh thu. | Ký tự ElevenLabs cạn quá 30% sau 1 video | **Quy tắc Thay thế Cấp độ Câu (Sentence-Level):** Không bao giờ sinh lại cả bài. Chỉ sinh đúng 1 câu có từ sai và cắt ghép đè vào timeline DaVinci. Soát kỹ kịch bản trước khi bấm generate. |
+
+---
+
+## 11. Đánh giá Hiệu quả Kinh tế & Khuyến nghị Hành động
+
+### 11.1 Phân tích Điểm Hòa vốn & Tỷ suất Lợi nhuận (ROI Analysis)
 - Với mức RPM \$5.00 – \$9.50 của ngách sinh tồn tiếng Anh Global Tier 1 ([Clarify G2](../Clarify/Clarify.md#4-scope-and-grey-areas), Fact SRC-24):
   - Kênh chỉ cần đạt **6.000 – 10.000 lượt xem / tháng** là đã hoàn toàn hòa vốn chi phí công cụ (\$53/tháng).
   - Khi kênh đạt mức lưu lượng khiêm tốn **50.000 view / tháng**, doanh thu đạt **\$250 – \$475 / tháng** (~6,2M – 11,8M VNĐ). Chi phí công cụ chỉ chiếm **11% – 21% doanh thu**, mang lại tỷ suất lợi nhuận ròng $\ge 80\%$.
 
-### 10.2 Khuyến nghị Trình Chủ Dự án Phê duyệt
+### 11.2 Khuyến nghị Trình Chủ Dự án Phê duyệt
 1. **Đối với Gate 3 (De-risk — Sản xuất Pilot Video):** Phê duyệt áp dụng **Tùy chọn OPT-A kết hợp dùng thử (Trial)**. Chi phí thực tế cho 1 pilot video chỉ tốn khoảng **\$6 – \$10** (nhờ khuyến mãi tháng đầu \$1 của ElevenLabs Starter và bản dùng thử Claude/Flux).
 2. **Đối với Gate 5 (Triển khai Sản xuất Hàng loạt):** Nâng cấp lên **Tùy chọn OPT-B (\$53/tháng)** để tối đa hóa tốc độ sản xuất, giúp solo creator hoàn thành mỗi video trong phạm vi quỹ thời gian 14 giờ/tuần.
