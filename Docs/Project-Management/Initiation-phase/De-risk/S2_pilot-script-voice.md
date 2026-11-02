@@ -501,7 +501,7 @@ Owner dùng chức năng Auto-tag của công cụ giọng đọc, nghe thử v�
 - **Act 1:** có tag, ở khối đầu tiên dưới đây.
 - **Act 2:** có tag, ở khối thứ hai. Ban đầu có 17 tag (3.052 ký tự); owner không chấp nhận `[inhales deeply]`, `[sighs]` và `[annoyed]`, nên đã chạy công cụ bên dưới để gỡ 5 tag đó (còn 12 tag, 3.001 ký tự). Văn bản dán từ chat không giữ chỗ xuống đoạn; các chữ vẫn trùng §2 (kiểm tra bằng chương trình). Các tag cảm xúc khác như `[sad]` và `[tense]` owner chấp nhận.
 - **Các phần còn lại (Interlude, Act 3, Act 4, kết):** owner tạo xong thì dán bản có tag vào đây, theo đúng văn bản đã dùng. Bản §2 giữ nguyên không tag; nếu sửa chữ trong §2 phải sửa cả bản có tag.
-- **Công cụ gỡ tag:** `python3 .github/scripts/strip_voice_tags.py FILE --markdown --in-place` gỡ mọi tag trong danh sách `BANNED_TAGS` (đầu tệp `.github/scripts/strip_voice_tags.py`; hiện có `inhales deeply`, `sighs`, `annoyed`). Muốn cấm thêm tag, thêm tên vào danh sách đó; `--check` trả mã lỗi 1 nếu còn tag cấm. Bản có tag mới dán vào đây thì chạy lại lệnh này.
+- **Công cụ gỡ tag:** `python3 .github/scripts/strip_voice_tags.py FILE --markdown --in-place` gỡ mọi tag trong danh sách `BANNED_TAGS` (đầu tệp `.github/scripts/strip_voice_tags.py`; hiện có `inhales deeply`, `sighs`, `annoyed`, `serious`). Muốn cấm thêm tag, thêm tên vào danh sách đó; `--check` trả mã lỗi 1 nếu còn tag cấm. Bản có tag mới dán vào đây thì chạy lại lệnh này.
 - **Giới hạn:** nhận xét "tag có tác dụng" là cảm nhận của owner, chưa so sánh hai bản cùng đoạn; chưa phải số đo.
 
 ```text

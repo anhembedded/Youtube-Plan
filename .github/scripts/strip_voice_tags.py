@@ -23,6 +23,7 @@ BANNED_TAGS = [
     "inhales deeply",
     "sighs",
     "annoyed",
+    "serious",
 ]
 
 
