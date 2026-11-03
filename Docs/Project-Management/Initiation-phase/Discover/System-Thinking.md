@@ -371,7 +371,7 @@ Nhằm tuân thủ nguyên tắc khách quan và loại bỏ thiên kiến nhậ
 | Phân loại | Nội dung cụ thể | Cơ sở / Bằng chứng kiểm chứng | Mức tin cậy |
 | :--- | :--- | :--- | :--- |
 | **Fact** | Ngưỡng YPP mới áp dụng từ 2027-02-01: 8.000 watch hours trong 365 ngày | Thông báo chính thức của YouTube (SRC-4), kiểm tra 2026-10-30; chính sách có thể đổi | Cao nhưng cần kiểm tra lại tại mỗi gate |
-| **Fact** | Dữ kiện lịch sử, tọa độ địa lý, độ cao, thời tiết thường không thuộc phạm vi bảo hộ bản quyền, còn cách diễn đạt thì được bảo hộ | Nguyên tắc pháp lý chung; SRC-8 (trang "What is copyright?" của YouTube) không nêu điều này, nên chưa có nguồn pháp lý trực tiếp | Assumption, chưa kiểm chứng; `TODO → De-risk phase`: tìm nguồn pháp lý hoặc hỏi người có chuyên môn |
+| **Fact** | Dữ kiện lịch sử, tọa độ địa lý, độ cao, thời tiết thường không thuộc phạm vi bảo hộ bản quyền, còn cách diễn đạt thì được bảo hộ | Cơ quan Bản quyền Hoa Kỳ: "Copyright does not protect facts, ideas, systems, or methods of operation" (SRC-54, kiểm tra 2026-11-03). SRC-8 không nêu điều này | Cao với luật Hoa Kỳ; không phải tư vấn pháp lý, chưa xét luật nước owner ở (Q-005); cách diễn đạt vẫn được bảo hộ |
 | **Fact** | Thể loại sinh tồn thám hiểm hướng tới US/UK đạt RPM \$5.00–\$9.50 | Dữ liệu đối thủ thực tế: *Scary Interesting*, *Fatal Breakdown* (SRC-24) | Cao |
 | **Fact** | Trữ lượng hồ sơ tai nạn dã ngoại tại Trung Quốc cực kỳ đồ sộ và tự sinh mới | Khảo sát thực địa kho lưu trữ `8264.com` (hàng ngàn hồ sơ chi tiết) | Cao |
 | **Inference** | Video 15–20 phút với AVD 8–10 phút giúp đạt 8.000 giờ xem nhanh gấp 3 lần video ngắn | Tính toán toán học: 50.000 views dài = 8.000h vs 160.000 views ngắn | Cao |

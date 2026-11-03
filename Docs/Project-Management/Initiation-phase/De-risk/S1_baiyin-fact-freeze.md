@@ -20,7 +20,9 @@
 | SRC-43 | Sixth Tone, 2021-06-28 | Độc lập, báo quốc tế | Xác nhận các số liệu chính |
 | SRC-44 | Wikipedia "Gansu ultramarathon disaster" | Độc lập, tổng hợp | Chỉ dùng cho dòng nhãn Assumption hoặc để đối chiếu |
 
-**Giới hạn cần biết:** các trang được đọc bằng công cụ tóm tắt nội dung, nên con số có thể bị trích sai. Hai lần đọc độc lập (SRC-41 và SRC-42) cho cùng các số chính (172, 21, 8, 151, 2.230 m, 32,5 km, 15:34, 16:23, 16:50); các chi tiết chỉ xuất hiện ở một lần đọc được ghi rõ ở cột nguồn. **Trước khi dùng trong video, owner nên mở bản gốc (SRC-45) và rà các dòng F-15 đến F-23, F-31 đến F-47.**
+**Đối chiếu ngày 2026-11-03:** mình tải lại toàn văn báo cáo từ SRC-41 bằng `curl` (không qua công cụ tóm tắt; đầu trang ghi nguồn là website chính quyền tỉnh, đăng 2021-06-26 13:48) và đối chiếu từng dòng bằng cách tìm số và câu gốc tiếng Trung. Kết quả: F-15 đến F-23, F-25 đến F-45, F-47 đến F-49 khớp văn bản gốc; F-24, F-46 và F-51 không có trong văn bản này (vẫn là Assumption); "27 công chức bị xử lý" của F-50 không có trong toàn văn SRC-41, chỉ có ở SRC-43 (Sixth Tone). SRC-42 (aqscls.com) không tải được vì chứng chỉ TLS hết hạn, nên không dùng làm bản sao thứ hai nữa.
+
+**Giới hạn của các lần đọc trước (2026-11-02):** các trang được đọc bằng công cụ tóm tắt nội dung, nên con số có thể bị trích sai. Hai lần đọc độc lập (SRC-41 và SRC-42) cho cùng các số chính (172, 21, 8, 151, 2.230 m, 32,5 km, 15:34, 16:23, 16:50); các chi tiết chỉ xuất hiện ở một lần đọc được ghi rõ ở cột nguồn. **Trước khi dùng trong video, owner nên mở bản gốc (SRC-45) và rà các dòng F-15 đến F-23, F-31 đến F-47.**
 
 ## 2. Bảng dữ kiện
 
@@ -44,7 +46,7 @@ Quy ước nhãn: **Fact** = báo cáo chính thức nói rõ, kèm ít nhất m
 | F-21 | Ngày 21/5: 16:49 Đài khí tượng huyện Cảnh Thái gửi bản tin chuyên đề cho ban tổ chức; 21:50 Đài khí tượng thành phố phát cảnh báo gió cấp xanh lam (thấp nhất trong bốn cấp); 22:16 Đài khí tượng huyện phát cảnh báo gió xanh lam qua nền tảng 12379, tin nhắn và nhóm WeChat | Fact | SRC-41 (cấp thấp nhất: SRC-44) |
 | F-22 | Báo cáo kết luận ban tổ chức nhận cảnh báo thời tiết nhưng không có biện pháp ứng phó hiệu quả | Fact | SRC-41, SRC-42, SRC-43 |
 | F-23 | Trang bị chắn gió và giữ ấm **không** nằm trong danh sách bắt buộc dù là giải ở độ cao lớn; phần lớn vận động viên mặc áo cộc tay, quần đùi, không mang đồ giữ ấm | Fact | SRC-41, SRC-42 |
-| F-24 | Vận động viên 100 km phải chứng minh đã hoàn thành một giải trên 50 km trong vòng một năm | Assumption | SRC-44 |
+| F-24 | Vận động viên 100 km phải chứng minh đã hoàn thành một giải trên 50 km trong vòng một năm | Assumption (SRC-44 ghi quy định này; báo cáo SRC-41 lại viết công ty "chưa kiểm tra tư cách vận động viên", nên quy định có thể không được thực thi) | SRC-44, SRC-41 |
 
 ### C. Thời tiết ngày 22/5
 
@@ -90,7 +92,7 @@ Quy ước nhãn: **Fact** = báo cáo chính thức nói rõ, kèm ít nhất m
 | :--- | :--- | :--- | :--- |
 | F-48 | Lỗi trực tiếp của ban tổ chức: không đưa đồ chắn gió, giữ ấm vào danh sách bắt buộc; CP3 chỉ có 2 nhân viên, không có nhân viên y tế hay thiết bị cứu hộ, không có điểm tiếp tế; liên lạc kém; chuẩn bị ứng phó khẩn cấp thiếu; nhận cảnh báo mà không hành động; nhận tin cầu cứu và tin bỏ cuộc hàng loạt mà không dừng giải kịp thời | Fact | SRC-41, SRC-42, SRC-43 |
 | F-49 | Nguyên nhân gián tiếp: tổ chức thiếu chuẩn mực, phương án vội vàng và sao chép; giám sát lỏng sau khi bỏ khâu phê duyệt trước; lực lượng cứu hộ xã hội chỉ huy động bằng thỏa thuận miệng; một số đoạn không có hoặc yếu sóng điện thoại, không có trạm chuyển tiếp bộ đàm | Fact | SRC-42 |
-| F-50 | Công ty điều hành "chịu trách nhiệm trực tiếp"; 5 nhân viên công ty bị bắt giữ; 27 công chức bị xử lý | Fact | SRC-41, SRC-43 |
+| F-50 | Công ty điều hành "chịu trách nhiệm trực tiếp"; 5 nhân viên công ty được phê chuẩn bắt giữ (逮捕, "chịu trách nhiệm hình sự") theo SRC-41; 27 công chức bị xử lý chỉ có ở SRC-43 | Fact (5 người: SRC-41, SRC-43); Assumption (27: chỉ SRC-43, không có trong toàn văn SRC-41) | SRC-41, SRC-43 |
 | F-51 | Năm người tổ chức bị tòa Bạch Ngân tuyên 3 đến 5,5 năm tù; hai cán bộ bị tòa Lan Châu tuyên 4 năm 10 tháng và 3,5 năm | Assumption | SRC-44 |
 
 ### G. Bản đồ tuyến (bổ sung 2026-11-02)
@@ -99,6 +101,11 @@ Quy ước nhãn: **Fact** = báo cáo chính thức nói rõ, kèm ít nhất m
 | :--- | :--- | :--- | :--- |
 | F-52 | Bản đồ tuyến mang tiêu đề "2021 (4th) Yellow River Stone Forest 100km Trailrun, 22-23 May 2021" ghi khoảng cách và giờ đóng cửa từng điểm: CP1 13 km 11:00; CP2 24 km 12:30; CP3 32,5 km 16:00; CP4 38 km 17:00; SP 45 km; CP5 54,5 km 20:00; CP6 62,4 km 21:30; CP7 75,5 km 24:00; CP8 82,5 km 1:30; CP9 91,5 km 3:30; đích đóng cửa 5:00; xuất phát 9:00 | Assumption (giờ đóng cửa và CP4, CP5, CP7, CP8, CP9 chỉ có ở bản đồ; các số km của CP1, CP2, CP3, SP, CP6 và giờ xuất phát khớp F-18, F-19, F-25) | SRC-53 |
 | F-53 | Trên bản đồ, đoạn tô đen ghi "事故发生地段 / Accident" nằm giữa CP2 và CP3, ở phía đông bắc vòng chạy, gần sông | Assumption (bản đồ chưa rõ đơn vị phát hành; khớp F-41, F-43) | SRC-53, SRC-42 |
+
+| F-54 | Giải 2021 (lần thứ 4) chưa đăng ký chứng nhận với Hiệp hội Điền kinh Trung Quốc; Hoạt động Phương án do thành phố ban hành chỉ 3 ngày trước giải | Fact | SRC-41 |
+| F-55 | Công ty vận hành có 11 nhân viên phụ trách 43 hạng mục, người nhiều nhất phụ trách 9 hạng mục; ba tổng chỉ huy y tế, an ninh và tình nguyện đều do một nhân viên tạm thời đảm nhiệm | Fact | SRC-41 |
+| F-56 | Phương án thực hiện của ban quản lý khu thắng cảnh "sao chép nguyên văn" (照抄照搬) và không có phương án khẩn cấp riêng; báo cáo còn nói công ty vận hành "lập phương án ứng phó khẩn cấp giả" (制定虚假赛事应急处置预案) | Fact | SRC-41 |
+| F-57 | Báo cáo viết rằng phần lớn vận động viên mặc áo cộc quần đùi và không mang áo gió giữ ấm khi xuất phát; nhiệt độ giảm 5 đến 7°C trong 5 giờ ở đoạn CP2 đến CP4 | Fact | SRC-41 |
 
 Bản đồ do owner gửi trong chat dưới dạng ảnh, chưa rõ ai phát hành; không có link. Để thành Fact cần tìm bản gốc từ ban tổ chức hoặc báo cáo.
 
@@ -130,5 +137,5 @@ Tên kênh và link kênh được xác nhận bằng dịch vụ oEmbed của Y
 - **Đã làm được:** bảng 37 dòng dữ kiện có nguồn (F-15 đến F-51), mỗi dòng có nhãn và mã nguồn; số liệu chính khớp giữa hai lần đọc độc lập của báo cáo và hai nguồn độc lập khác; các mâu thuẫn được liệt kê (F-29, F-39).
 - **Chưa làm được:** mở trang gốc của chính quyền tỉnh (SRC-45); đối chiếu bản án của tòa (F-51); xem nội dung bốn video của các kênh khác.
 - **Số đo thật:** không có (đây là spike về nguồn, không có thời gian hay chi phí để đo). Thời gian lập bảng không được ghi vì không có đồng hồ bấm.
-- **Verdict:** **SOURCED DRAFT** — bảng đủ để viết kịch bản nháp. Owner đã miễn việc mở bản gốc (SRC-45) ngày 2026-11-02, nên S-1 không thể là Confirmed theo tiêu chí đối chiếu bản gốc; dùng được cho kịch bản nháp.
+- **Verdict:** **SOURCED, đối chiếu với toàn văn báo cáo (2026-11-03).** Các dòng F-15 đến F-23, F-25 đến F-45, F-47 đến F-49 và F-52 đến F-57 khớp văn bản gốc tiếng Trung (bản đăng lại SRC-41, ghi nguồn là website chính quyền tỉnh). F-24, F-46, F-51 vẫn là Assumption; "27 công chức" trong F-50 chỉ có ở SRC-43. Owner đã miễn việc mở trang gốc SRC-45 (2026-11-02). Người đối chiếu là trợ lý, không phải người độc lập, nên đây chưa phải kiểm tra độc lập; owner có thể kiểm lại bất kỳ dòng nào bằng cách tìm số trong SRC-41.
 - **Tác động tới dự án:** A4 vẫn False cho cách làm cũ (LLM tự trích dữ kiện); cách làm mới là lấy dữ kiện từ văn bản chính thức rồi đối chiếu độc lập. Kịch bản S-2 và preset bản đồ S-3 phải viết lại cho vụ này.

@@ -165,7 +165,7 @@ Read those two lists again, and notice something. None of them is about the weat
 
 The weather decided the day. But the failures were decided long before: in the rules, in the plan, in the staffing, and in the moments when a message arrived and nobody stopped the race.
 
-The company that ran the race was held directly responsible. Five of its staff were detained, and twenty-seven public officials were disciplined.
+The company that ran the race was held directly responsible. Five of its staff were arrested, and twenty-seven public officials were disciplined.
 
 Now go back to the list we heard at the start: the city, the county, the sports bureau, the scenic area, the operating company. Five names on one organisation chart.
 
@@ -221,7 +221,7 @@ None of these questions are about being brave. They are about being ready.
 | 6:00 trực thăng lục quân, 12 chuyến; 9:10 người cuối; 12:00 kết thúc; hơn 1.680 lượt người | F-43, F-47 | Kịch bản nói "hơn 1.600" (làm tròn xuống) |
 | 151 an toàn, 21 tử vong, 8 bị thương; hạ thân nhiệt | F-44, F-45 | "succumbed to" theo LEX-1 |
 | Lỗi trực tiếp và gián tiếp | F-48, F-49 | |
-| Công ty chịu trách nhiệm; 5 bị bắt giữ; 27 công chức bị xử lý | F-50 | Không nêu án tù (F-51 là Assumption) |
+| Công ty chịu trách nhiệm; 5 người bị bắt (逮捕); 27 công chức bị xử lý | F-50 | Không nêu án tù (F-51 là Assumption). "27" chỉ có ở SRC-43, không có trong toàn văn báo cáo; xem F-50 |
 
 Câu hỏi bốn ý ở phần kết là lời khuyên do biên kịch viết dựa trên F-20, F-23, F-48 và F-37; không phải dữ kiện và không phải lời khuyên y tế.
 
@@ -436,7 +436,7 @@ Read those two lists again, and notice something. None of them is about the weat
 
 The weather decided the day. But the failures were decided long before: in the rules, in the plan, in the staffing, and in the moments when a message arrived and nobody stopped the race.
 
-The company that ran the race was held directly responsible. Five of its staff were detained, and twenty-seven public officials were disciplined.
+The company that ran the race was held directly responsible. Five of its staff were arrested, and twenty-seven public officials were disciplined.
 
 Now go back to the list we heard at the start: the city, the county, the sports bureau, the scenic area, the operating company. Five names on one organisation chart.
 ```
