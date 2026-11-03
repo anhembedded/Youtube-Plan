@@ -20,14 +20,14 @@ AMN-2 và DS-14 (kiểu kênh "án Châu Á") có cùng loại hình ảnh: vụ
 
 | Mã | Loại hình ảnh | Đại diện cho | Nội dung 2 phút |
 | :--- | :--- | :--- | :--- |
-| T-A | Địa điểm, địa hình, tuyến đường, số liệu hiện trường | AMN-1 | Đoạn lời đã có của pilot Baiyin ([S-2 §6](../../../Niches/AMN-1_Extreme-Survival/Videos/baiyin-2021/S2_pilot-script-voice.md)), đề xuất bắt đầu từ Đoạn 03 |
+| T-A | (Đã gỡ 2026-11-03, D-011: thử nghiệm của ngách AMN-1 đã bỏ.) | — | — |
 | T-B | Vụ án, người, tài liệu, dòng thời gian điều tra | AMN-2, DS-14 | Vụ Hugjiltu (Hohhot, 1996 đến 2014), nguồn chính thức SRC-69; bản dữ kiện và lời đọc ở [Facts-and-Script (Hugjiltu)](../../../Niches/AMN-2_Dark-Asian-Investigative/Videos/hugjiltu-1996-2014/Facts-and-Script.md) |
 
 ## 2. Quy tắc chung (để hai thử nghiệm so sánh được)
 1. **Cùng độ dài:** lời đọc đã có tệp âm thanh; độ dài đo bằng tệp thật, mục tiêu 2 phút, chấp nhận 1:45 đến 2:15. Với T-A, owner lấy các đoạn liên tiếp (03, 04, 05, 06 tổng cộng 2.241 ký tự là điểm xuất phát), nghe độ dài thật rồi thêm hoặc bớt đoạn.
-2. **Cùng giọng và công cụ:** giọng Adam đã mua ([D-006](../../../Decisions/D-006_use-elevenlabs-starter-for-pilot.md)); dựng bằng DaVinci Resolve; hình tạo bằng công cụ đã có (Earth Studio, đồ họa tự vẽ, chữ và biểu đồ). Công cụ mới hay trả phí cần owner duyệt trước.
+2. **Cùng giọng và công cụ:** giọng Adam đã mua ([D-006](../../../Decisions/D-006_use-elevenlabs-starter-for-pilot.md)); dựng bằng DaVinci Resolve; hình tạo bằng công cụ đã có (đồ họa tự vẽ, chữ và biểu đồ). Công cụ mới hay trả phí cần owner duyệt trước.
 3. **Không tư liệu bên thứ ba:** không ảnh báo chí, không video người khác, không ảnh của nạn nhân hay nghi phạm, không nhạc. Hình là tự tạo hoặc dữ liệu vệ tinh thật (SRC-6 yêu cầu khai báo hình AI trông như thật về sự kiện có thật nên không dùng).
-4. **Không cần toạ độ chính xác:** nếu cảnh đòi toạ độ mà ta không có, cảnh đó dùng đồ họa thay thế. Cảnh Earth Studio cỡ thành phố hoặc tỉnh có thể thử, vì không cần ghim đúng một điểm; đây là giả thuyết, đo bằng chính thử nghiệm này.
+4. **Không cần toạ độ chính xác:** nếu cảnh đòi toạ độ mà ta không có, cảnh đó dùng đồ họa thay thế. Bản đồ cỡ vùng hoặc thành phố có thể thử, vì không cần ghim đúng một điểm; đây là giả thuyết, đo bằng chính thử nghiệm này.
 5. **Mỗi câu có hình:** lập bảng hình theo từng đoạn lời (thời điểm, hình, cách tạo), giống [Pilot brief §4](../../../Niches/AMN-1_Extreme-Survival/Videos/baiyin-2021/Pilot-Brief.md).
 6. **Không dừng giữa chừng:** làm hết rồi mới ghi kết quả; ghi cả lần làm lại.
 7. **Thứ tự và học hỏi:** lần làm thứ hai thường nhanh hơn vì quen công cụ. Ghi thứ tự và nhớ rằng mỗi thử nghiệm chỉ một lần đo (n = 1).
@@ -48,7 +48,7 @@ AMN-2 và DS-14 (kiểu kênh "án Châu Á") có cùng loại hình ảnh: vụ
 ## 5. Bảng kết quả (để trống tới khi owner đo)
 | Mã | Phút bạn tạo hình | Phút bạn dựng | Phút máy chờ | Phút trợ lý tạo sẵn | USD thật |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| T-A | | | | | |
+| T-A | (Đã gỡ 2026-11-03, D-011: thử nghiệm của ngách AMN-1 đã bỏ.) | — | — |
 | T-B | | | | | |
 
 Ghi thêm cho mỗi thử nghiệm: độ dài tệp âm thanh thật; số cảnh khác loại (ví dụ biểu đồ, bản đồ, dòng thời gian, chữ); thời gian dài nhất một hình đứng yên. Không điền số ước tính vào bảng.
