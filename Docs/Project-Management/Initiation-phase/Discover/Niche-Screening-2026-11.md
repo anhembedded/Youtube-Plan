@@ -1,6 +1,6 @@
 # Sàng lọc sơ bộ 4 hướng ngách mới (2026-11-03)
 
-**Phiên bản:** 0.5 (thêm hai hướng Việt Nam; 6 cách tiếp cận mới thời AI, §2.7; video ngủ về chiến tranh Việt Nam, §2.8; chủ đề chưa có theo nhu cầu, §2.9) · **Task:** [TASK-002](../../../../Tasks/backlog/TASK-002_screen-four-niche-directions.md), [TASK-003](../../../../Tasks/backlog/TASK-003_screen-vietnamese-directions.md), [TASK-004](../../../../Tasks/backlog/TASK-004_screen-ai-era-approaches.md), [TASK-005](../../../../Tasks/backlog/TASK-005_screen-vietnam-war-sleep.md), [TASK-006](../../../../Tasks/backlog/TASK-006_demand-led-topics.md) · **Khung:** [Discover §2](Discover.md) (ma trận 5 trụ cột, TR-1 đến TR-5, ba bẫy hệ thống)
+**Phiên bản:** 0.6 (§2.10 dự đoán sáng tạo); (thêm hai hướng Việt Nam; 6 cách tiếp cận mới thời AI, §2.7; video ngủ về chiến tranh Việt Nam, §2.8; chủ đề chưa có theo nhu cầu, §2.9) · **Task:** [TASK-002](../../../../Tasks/backlog/TASK-002_screen-four-niche-directions.md), [TASK-003](../../../../Tasks/backlog/TASK-003_screen-vietnamese-directions.md), [TASK-004](../../../../Tasks/backlog/TASK-004_screen-ai-era-approaches.md), [TASK-005](../../../../Tasks/backlog/TASK-005_screen-vietnam-war-sleep.md), [TASK-006](../../../../Tasks/backlog/TASK-006_demand-led-topics.md) · **Khung:** [Discover §2](Discover.md) (ma trận 5 trụ cột, TR-1 đến TR-5, ba bẫy hệ thống)
 
 ## At a glance
 | | |
@@ -150,6 +150,23 @@ Tiêu chí và nhu cầu có nguồn: [Demand-Criteria](Demand-Criteria.md) (ND-
 - **C6 Chuyện tử tế:** báo và phim chiếm; nguồn là bài báo có bản quyền.
 
 **Gợi ý ghép (giả thuyết):** C1 làm chính, C5 và C4 làm các loạt bên trong: "đời sống thường ngày của người Việt xưa, kể chậm cho người lớn", phục vụ nhu cầu hoài niệm, thư giãn, tìm cội nguồn; nối được với AMN-5 (truyện cổ) và AMN-6 (du ký cổ) như nguồn. Không dự báo được bùng nổ; chỉ bài thử mới đo được.
+
+### 2.10 Dự đoán sáng tạo: chủ đề và định dạng chưa có (owner hỏi 2026-11-03; chưa đo)
+Owner làm rõ: muốn **dự đoán và sáng tạo**, không chỉ tìm cái đã có. Các ý dưới đây là giả thuyết của trợ lý, suy từ nhu cầu có nguồn ([Demand-Criteria](Demand-Criteria.md) ND-1 đến ND-6) và từ việc thời AI làm tràn nội dung hàng loạt (SRC-89, SRC-90). Chưa ý nào được đo.
+
+| Mã | Ý tưởng | Vì sao có thể lớn lên | Rủi ro chính |
+| :--- | :--- | :--- | :--- |
+| P1 | **Bản gốc và bản phổ biến:** mỗi video so một truyền thuyết nổi tiếng với văn bản cổ nhất còn lại, kể chậm | Tò mò về khoảng trống thông tin; video AI hàng loạt kể lại bản phổ biến, còn đây là thứ họ không làm được. Đã có ví dụ thật: *Sự tích trầu cau* lệch ở chi tiết chính (EPIC-003 §4.5) | Cần đọc Hán văn (R-8); khán giả ngủ có muốn so dị bản không |
+| P2 | **Người kể cố định:** một nhân vật hư cấu (ví dụ ông lái đò sông Hồng) mỗi đêm kể một chuyện có thật của Việt Nam xưa | Nhu cầu gắn kết và cô đơn (ND-2, ND-3): khán giả quay lại với một "người" quen; kênh AI hàng loạt thường không giữ được một nhân vật nhất quán | Phải nói rõ là nhân vật hư cấu; không giả người thật |
+| P3 | **Đi bộ chậm qua phố xưa:** Hà Nội, Huế, Sài Gòn khoảng 1900 đến 1950, kể bằng lời và ảnh cũ | Hoài niệm (ND-4) cộng thư giãn (ND-6); kể bằng lời nên không cần toạ độ chính xác | Quyền của ảnh cũ phải kiểm từng ảnh |
+| P4 | **Cuộc đời một người cụ của bạn:** dựng lại đời sống điển hình theo vùng và thập niên (một nông dân Nam Định 1930, một tiểu thương Chợ Lớn 1960) cho thế hệ thứ hai ở nước ngoài | Tìm bản thân và cội nguồn (ND-1); người xem bình luận quê mình, thành chuỗi theo tỉnh | Quy mô khán giả chưa có số; dễ khái quát hóa |
+| P5 | **Buổi tối trước khi có màn hình:** người xưa làm gì từ hoàng hôn tới lúc ngủ | Mệt mỏi màn hình và lo về AI (ND-5) cộng hoài niệm; hợp định dạng ngủ | Nguồn rời rạc; dễ thành chung chung |
+| P6 | **Lịch theo mùa:** mỗi dịp âm lịch (Tết, Thanh minh, Vu Lan, Trung thu) một video giải thích phong tục và nguồn gốc | Nhu cầu tìm hiểu lặp lại hàng năm (giả định); tài sản dài hạn | Chỉ vài dịp mỗi năm; đã có nội dung giới thiệu chung |
+| P7 | **Lời khuyên của tổ tiên cho lo âu hôm nay:** ghép thư, gia huấn, ca dao có nguồn với nỗi lo hiện đại (mất việc vì AI, cô đơn) | ND-3, ND-5; nguồn Việt và Hán làm khác các kênh triết lý chữa lành | Dễ rơi vào mảng chữa lành rập khuôn (TR-2) |
+
+**Ba ý mạnh nhất theo tiêu chí (nhận định):** P1 (lợi thế kiểm chứng là thứ khó sao chép nhất), P2 cộng P3 (gắn kết và hoài niệm, hợp video ngủ), P4 (cội nguồn cho thế hệ thứ hai). Có thể ghép: một người kể cố định (P2) dẫn khán giả qua phố xưa (P3) và các truyện có so bản gốc (P1).
+
+**Không dự đoán được "bùng nổ":** không có nguồn nào cho phép nói một chủ đề sẽ bùng nổ. Cách duy nhất là đăng thử một vài video và đo chỉ số "Intro", thời lượng xem và lượt quay lại.
 
 ## 3. Kết luận sơ bộ
 - **Chủ đề chưa có theo nhu cầu (§2.9):** đời thường Việt Nam và châu Á xưa (C1), cùng hai loạt con (nghề đã mất, phong tục cho thế hệ thứ hai), đạt nhiều tiêu chí nhất; kết quả đầu của truy vấn đúng chủ đề đều lạc đề.
