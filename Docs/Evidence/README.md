@@ -48,6 +48,9 @@ Các trang web dùng làm nguồn (`Docs/README.md` §7) được tải về ng�
 | SRC-70 | https://www.hurriyetdailynews.com/executed-chinese-teenager-found-innocent-18-years-on-75633 | 200 | .txt + .html | 9d563c8c05d28bf6 |
 | SRC-71 | https://en.wikipedia.org/wiki/Huugjilt | 200 | .txt + .html | ea2201c8753127d0 |
 | SRC-72 | https://en.wikipedia.org/wiki/Hohhot | 200 | .txt (HTML bỏ vì lớn, chỉ lưu hash) | 6c234acab24346b3 |
+| SRC-73 | https://support.google.com/youtube/answer/6162278?hl=en | 200 | .txt (HTML bỏ vì lớn, chỉ lưu hash) | eece2ce688729f5e |
+| SRC-74 | https://podcastor.ai/blog/how-to-start-a-true-crime-youtube-channel | 200 | .txt + .html | a57b23e5c6843159 |
+| SRC-75 | https://fluxnote.io/blog/true-crime-youtube-channel-guide-2026 | 200 | .txt + .html | d5cea6acef30a9b6 |
 
 **Không tải được:** SRC-61 (Bigsby, HTTP 403), SRC-63 (Oosterwijk, bị chặn), SRC-16 (AdSense Terms: chỉ có bộ chọn quốc gia), SRC-19 (Transparency Report: chỉ có khung JavaScript), SRC-29 (Midjourney: HTTP 403). Các nguồn này vẫn chỉ là link trong sổ nguồn; xem lại bằng trình duyệt.
 

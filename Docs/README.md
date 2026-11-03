@@ -25,6 +25,7 @@
 | [CR-22 Đề bài đoạn thử 2 phút](Project-Management/Initiation-phase/Discover/CR-22_Visual-Cost-Test.md) | 2 Discover (mở lại, D-010) | 0.1 Đề bài; bảng kết quả để trống |
 | [T-B Vụ Hugjiltu: dữ kiện và lời đọc](Videos/hugjiltu-1996-2014/Facts-and-Script.md) | 2 Discover (mở lại, D-010) | 0.1 16 dòng dữ kiện, lời đọc 2 phút; chưa có giọng đọc |
 | [Dự án video (mỗi video một thư mục)](Videos/README.md) | 3 De-risk | Quy ước thư mục; Hugjiltu có dữ kiện, lời đọc và [lời nhắc hình](Videos/hugjiltu-1996-2014/Visual-Prompts.md) |
+| [Ngách án: nguồn hình và quy tắc C1](Project-Management/Initiation-phase/Discover/Crime-Niche-Visual-Sourcing.md) | 2 Discover (mở lại, D-010) | 0.1 Chính sách đã đọc; thông lệ ngách là Assumption |
 | [Evidence (bản lưu các trang nguồn)](Evidence/README.md) | Mọi gate | Bản tải ngày 2026-11-03 của các nguồn có link, kèm hash; chỉ để kiểm chứng |
 | [Case Studies](Case-Studies/CS-001_avoiding-tool-first-thinking-trap.md) | Portfolio / Phỏng vấn | CS-001 & CS-002 Hoàn thành |
 | [De-risk](Project-Management/Initiation-phase/De-risk/De-risk.md) | 3 De-risk | 0.2 In progress |
@@ -182,6 +183,9 @@ Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. R
 | SRC-70 | AFP qua Hürriyet Daily News, "Executed Chinese teenager found innocent 18 years on", 2014-12-15 — https://www.hurriyetdailynews.com/executed-chinese-teenager-found-innocent-18-years-on-75633 | Báo quốc tế, độc lập với SRC-69 | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-70.txt) |
 | SRC-71 | Wikipedia "Huugjilt" — https://en.wikipedia.org/wiki/Huugjilt | Tổng hợp, không chính thức | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-71.txt); chỉ để đối chiếu, có chỗ lệch với SRC-69 (ngày sơ thẩm) |
 | SRC-72 | Wikipedia "Hohhot", tọa độ trung tâm thành phố 40,842° N, 111,749° E (nguồn Gaode) — https://en.wikipedia.org/wiki/Hohhot | Tổng hợp, không chính thức | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-72.txt); Assumption, dùng ở cỡ thành phố |
+| SRC-73 | YouTube Help, "Advertiser-friendly content guidelines" — https://support.google.com/youtube/answer/6162278?hl=en | Chính sách YouTube | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-73.txt) (HTML bỏ vì lớn); mục "crime scenes or accident photos with little to no context" và ví dụ "Documentaries about crime" |
+| SRC-75 | Fluxnote, "True Crime YouTube Channel Guide 2026" — https://fluxnote.io/blog/true-crime-youtube-channel-guide-2026 | Hướng dẫn của công ty bán công cụ (Assumption) | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-75.txt); liệt kê nguồn hình của ngách án |
+| SRC-74 | Podcastor, "How to Start a True Crime YouTube Channel" — https://podcastor.ai/blog/how-to-start-a-true-crime-youtube-channel | Hướng dẫn của công ty bán công cụ (Assumption) | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-74.txt); nguồn an toàn hơn và cảnh báo AP, Reuters |
 
 ## 8. Case studies (Hồ sơ tình huống thực chiến)
 Nhật ký các tình huống phân tích đánh đổi chiến lược, quản trị rủi ro chính sách và xử lý bài toán kiến trúc thực tế. Được cấu trúc theo chuẩn STAR (Situation - Task - Action - Result) phục vụ portfolio chuyên môn và phỏng vấn nghề nghiệp (Senior PM / Product Lead).
