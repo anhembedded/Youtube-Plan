@@ -231,6 +231,8 @@ Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. R
 | SRC-108 | Wikipedia "Uses and gratifications theory" — https://en.wikipedia.org/wiki/Uses_and_gratifications_theory | Tổng hợp | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-108.txt) |
 | SRC-109 | Wikipedia "Self-determination theory" — https://en.wikipedia.org/wiki/Self-determination_theory | Tổng hợp | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-109.txt) |
 | SRC-110 | Kết quả tìm kiếm công khai của YouTube cho 18 truy vấn về 6 chủ đề thiết kế từ nhu cầu — https://www.youtube.com/results | Số đo của trợ lý | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-110.txt) |
+| SRC-111 | Pew Research Center, "About 1 in 5 U.S. workers now use AI in their job, up since last year", 6/10/2025 — https://www.pewresearch.org/short-reads/2025/10/06/about-1-in-5-us-workers-now-use-ai-in-their-job-up-since-last-year/ : 21% (16% năm trước); 65% hầu như không dùng | Khảo sát | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-111.txt) |
+| SRC-112 | Kết quả tìm kiếm công khai của YouTube cho 12 truy vấn về nghề trước và sau AI — https://www.youtube.com/results | Số đo của trợ lý | Đo 2026-11-03; [bản lưu](Evidence/SRC-112.txt) |
 | SRC-74 | Podcastor, "How to Start a True Crime YouTube Channel" — https://podcastor.ai/blog/how-to-start-a-true-crime-youtube-channel | Hướng dẫn của công ty bán công cụ (Assumption) | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-74.txt); nguồn an toàn hơn và cảnh báo AP, Reuters |
 
 ## 8. Case studies (Hồ sơ tình huống thực chiến)

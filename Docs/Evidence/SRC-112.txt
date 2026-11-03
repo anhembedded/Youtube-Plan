@@ -1,0 +1,240 @@
+URL: https://www.youtube.com/results?hl=en&gl=US&search_query=<query>
+Retrieved: 2026-11-03
+Note: 12 truy vấn về cách làm nghề trước và sau AI; công cụ .github/scripts/youtube_search.py; kết quả bị cá nhân hóa.
+Truy vấn:
+how jobs changed before and after AI
+how AI is changing jobs
+a day in the life before and after AI
+how professions worked before computers
+how work was done before computers documentary
+how translators work now with AI
+how designers use AI at work
+how doctors use AI today
+how teachers use AI in the classroom
+how journalists use AI in newsrooms
+jobs in Vietnam before and after AI
+how work changed in Vietnam over 30 years
+---
+query	rank	title	length	channel	views	published	id
+how jobs changed before and after AI	1	MIT Just Discovered What Jobs AI Actually Killed	17:44	Dylan John	609,484 views	1mo ago	UGVz615AQLA
+how jobs changed before and after AI	2	How AI Is Changing the Working World	12:32	DW Shift	81,241 views	2w ago	bWAXazCVi6A
+how jobs changed before and after AI	3	Economist explains what happens after AI takes all jobs	22:41	Future of Life Institute	587,547 views	8mo ago	qflh4GKbmVQ
+how jobs changed before and after AI	4	If AI Takes All Of Our Jobs... Who's Going To Buy Everything?	12:59	How Money Works	3,246,909 views	2y ago	MYB0SVTGRj4
+how jobs changed before and after AI	5	Jobs Replaced by AI Every Year: Data from 2021 to 2050	4:25	Data Is Beautiful	54,034 views	2w ago	WxCTBbJ4SeY
+how jobs changed before and after AI	6	AI Experts: These Are The Only 5 Jobs That Will Remain in 2030!	14:55	Motivation2Study	1,488,774 views	1y ago	GCjmK66x_Yk
+how jobs changed before and after AI	7	AI vibe coding changes a local man’s life path	3:20	CTV News	133,276 views	1d ago	qvOxAbC3d0U
+how jobs changed before and after AI	8	How AI Changes Everything by 2030	19:38	Future Business Tech	92,261 views	2mo ago	-Ft_YovLV8U
+how jobs changed before and after AI	9	AI Layoffs Are Finally Showing the Truth	14:07	The Infographics Show	955,585 views	1mo ago	k8pTfkA6sio
+how jobs changed before and after AI	10	Researchers studied AI layoffs. Here's their warning.	10:18	BBC Global	1,969,572 views	3mo ago	O3gYyCB2n9o
+how jobs changed before and after AI	11	Top 20 Jobs AI Will Replace	20:16	The Infographics Show	304,150 views	1y ago	nzAG99YVd14
+how jobs changed before and after AI	12	High-Paying Careers of the Future: What AI Won’t Take Over	9:43	Jean Lee	1,073,173 views	1y ago	U5XS7_FqL9k
+how jobs changed before and after AI	13	Jobs AI Will Never Replace, Study Finds	8:16	Economy Media	409,879 views	1y ago	p1yCOdp2vs0
+how jobs changed before and after AI	14	What Careers Are Safe from AI	6:42	Career Transformation Hub	92,923 views	1y ago	YCXlA0GYuks
+how jobs changed before and after AI	15	Every Generation Thinks This Time Is Different: The AI Job Myth	12:46	IBM Technology	113,133 views	3w ago	wSuWuPUTC10
+how jobs changed before and after AI	16	I Was Replaced by AI | My Story of Losing My Job in China	7:25	Luna lives in China 	273,723 views	2w ago	TM77n5emF1o
+how AI is changing jobs	1	MIT Just Discovered What Jobs AI Actually Killed	17:44	Dylan John	609,484 views	1mo ago	UGVz615AQLA
+how AI is changing jobs	2	How AI is changing the job market - What in the World podcast, BBC World Service	13:56	BBC World Service	761,186 views	1y ago	p_kF_SDB0-c
+how AI is changing jobs	3	How AI Is Changing the Working World	12:32	DW Shift	81,241 views	2w ago	bWAXazCVi6A
+how AI is changing jobs	4	How AI is changing job hunting	4:59	ABC News	8,960 views	2mo ago	LiLeW23RsZo
+how AI is changing jobs	5	Give me 58 seconds… I’ll DELETE the fear of AI replacing you	0:58	James Blue	17,230 views	8mo ago	3JSq1uHiuM8
+how AI is changing jobs	6	Economist explains what happens after AI takes all jobs	22:41	Future of Life Institute	587,547 views	8mo ago	qflh4GKbmVQ
+how AI is changing jobs	7	How will AI impact the jobs market? | BBC News	18:51	BBC News and BBC Politics	345,326 views	5mo ago	fpHOCyFesxI
+how AI is changing jobs	8	Eye on AI: How artificial intelligence will change jobs and the future of work	6:01	CBS Chicago	1,939 views	8mo ago	2RquO_UKrbk
+how AI is changing jobs	9	Worried About AI Replacing You? Here's how to future-proof your job | DW News	3:33	DW News	17,665 views	1y ago	RDG4agaTIbE
+how AI is changing jobs	10	The AI Safety Expert: These Are The Only 5 Jobs That Will Remain In 2030! - Dr. Roman Yampolskiy	1:27:38	The Diary Of A CEO and The Roman Forum with Roman Yampolskiy	24,458,609 views	1y ago	UclrVWafRAI
+how AI is changing jobs	11	AI is Coming for Your Job. Now What? | Vlad Tenev | TED	15:28	TED	176,366 views	9mo ago	cJfKqKEyw1o
+how AI is changing jobs	12	AI Just Took Your Job... How to survive the AI age.	9:37	TechLead	58,227 views	3mo ago	bNeSvw9Xvqs
+how AI is changing jobs	13	15 Jobs AI Will Replace by 2030 Explained — The Real List	12:34	Mr. Harris	997,811 views	3mo ago	IFW1f6iDd4E
+how AI is changing jobs	14	AI won’t steal your job: Andrew Ng interview | The Economist	7:07	The Economist	220,620 views	2w ago	J-sMqnzHwI0
+how AI is changing jobs	15	WTF Is Happening To The Job Market	15:04	Tech Unicorn	275,047 views	5d ago	5jYD7ZRMJ5I
+how AI is changing jobs	16	How AI is causing an unemployment crisis among middle aged job seekers | 60 Minutes Australia	25:42	60 Minutes Australia	1,125,498 views	3w ago	DA_IhG1ZFl4
+how AI is changing jobs	17	Worried About A.I. Taking Your Job? This Is for You.	5:14	New York Times Opinion and The New York Times	76,599 views	6d ago	XuH0k7nGqw4
+how AI is changing jobs	18	AI Layoffs Are Finally Showing the Truth	14:07	The Infographics Show	955,585 views	1mo ago	k8pTfkA6sio
+how AI is changing jobs	19	The AI Jobs Apocalypse Is Here (Just Not Where You Think)	7:03	Econ Nerds	90,714 views	7d ago	2eXfqovkim4
+how AI is changing jobs	20	How AI Became More Expensive Than The Workers It Replaced	11:16	Economy Media	3,272,562 views	4mo ago	cfaZZPjA3g0
+a day in the life before and after AI	1	Day in the Life at a AI Startup | San Francisco	11:02	Sarah Li	113,515 views	2d ago	lWmXkb9JDQQ
+a day in the life before and after AI	2	Day in the Life of an AI Engineer	4:56	Springboard	62,377 views	3y ago	4kXecGkdw4E
+a day in the life before and after AI	3	The Hard Truth About Being a New Grad SWE in the AI Era | day in my life @ Amazon	13:31	Maddy Kim	21,713 views	1d ago	CoYw11wLMSc
+a day in the life before and after AI	4	Day in the Life of a Software Engineer | Will AI Replace Us?	12:28	Erik Cupsa	55,496 views	1y ago	gaKUpWq5Qas
+a day in the life before and after AI	5	Life Before AI vs After AI | How Humans Worked & What the Future Holds by 2050#comedy #music 	2:25	UrbanUSAStories	355 views	10mo ago	PIBJYkpe4dY
+a day in the life before and after AI	6	A Human's Daily Life in the Year 5000  | AI Future Concept	3:32	BeyondReality 4U	4,408 views	4mo ago	iT5Kkkyp8r4
+a day in the life before and after AI	7	The REAL Day In The Life of an AI Engineer (No One Shows You This)	9:01	IT Career Guide	2,228 views	7mo ago	vpWzr48p9nQ
+a day in the life before and after AI	8	Layoffs and AI | Day in the Life of an AGI Software Engineer at Amazon	9:17	Dan & Jun	31,687 views	5mo ago	HldBK0TZG1A
+a day in the life before and after AI	9	Life After AI Takes Our Jobs: The Rocky Road to 2035 (Complete Timeline)	8:05	Julia McCoy	91,075 views	1y ago	wLh-krOwNaE
+a day in the life before and after AI	10	A Day in my Life as an AI Engineer in NYC	6:17	Ritesh Verma	27,567 views	3y ago	ufTRL1Ci0Qo
+a day in the life before and after AI	11	What Daily Life Actually Looks Like After AI Takes Over	7:42	Mind Orbit	116 views	3w ago	Hx-T9kjbMsY
+a day in the life before and after AI	12	A Day in the Life (Lennon/McCartney0 - THE BEATLES - AI GENERATED VIDEO	5:11	 AI Generated Videos by ROBLOP Experience	266,302 views	2y ago	KyDwcE6qW1M
+a day in the life before and after AI	13	A Day in My Life Building a $20k/month AI Business at 17	11:08	Zach Sells AI	795 views	4mo ago	MxKN_F-wJdo
+a day in the life before and after AI	14	7 Life-Changing Uses of AI I Wish I Knew Earlier	14:29	Kevin Stratvert	100,910 views	1y ago	mWRe8w6YjO0
+how professions worked before computers	1	Work Before Computers – How Offices Functioned Without Software	24:22	Everyday America	620 views	9mo ago	q62ULGbIs-k
+how professions worked before computers	2	before you code, learn how computers work	7:05	Low Level	1,368,984 views	2y ago	97i2BAUw5Xc
+how professions worked before computers	3	Why Did Scientists Hire Rooms Full of Women to Be Their Computers?	25:40	Before The Machine	55 views	13d ago	caBSyvY9iyg
+how professions worked before computers	4	Before Computers Were Machines, They Were People	13:48	Vanished Professions	358 views	13d ago	cjl13j77AFo
+how professions worked before computers	5	Watch This if You Want to Work in I.T.	5:00	IT Career Questions	171,271 views	6y ago	MNi0lCIYJN8
+how professions worked before computers	6	The 150 Year Rise and Fall of The Office Job	20:58	How Business Worked	60,905 views	1y ago	coGkBDKCyt4
+how professions worked before computers	7	Why The First Computers Were Made Out Of Light Bulbs	18:56	Veritasium	8,789,444 views	3y ago	FU_YFpfDqqA
+how professions worked before computers	8	The Women Who Were Called Computers	4:57	TimeShift	30 views	3w ago	XVlsGXbBy64
+how professions worked before computers	9	15 Tech Skills From 2000 That Are Now USELESS (Entire Careers Vanished)	30:20	Before WiFi	29,449 views	8mo ago	dxnSIeyKEiM
+how professions worked before computers	10	Technology is replacing jobs. Are you ready?	5:45	CNN Business	329,052 views	10y ago	opdc8hQN0ew
+how professions worked before computers	11	Even back in 1968, workers were worried about being replaced by technology | RetroFocus	44:30	ABC News In-depth	140,401 views	8y ago	qKKMTm-ixZE
+how professions worked before computers	12	The AMAZING History of Computers, Programming, and Coding	45:27	Fresh and Felicia	630,339 views	7y ago	M4d3FXu9-3I
+how professions worked before computers	13	#61: He Built Apple's First Computers for $3 an Hour. Steve Jobs Never Gave Him Stock	59:26	Divot	4,539 views	2mo ago	_FBOYdbUdLs
+how professions worked before computers	14	1980: Will TECHNOLOGY put an END to JOBS? | General Studies | Predicting the Future | BBC Archive	24:50	BBC Archive	110,440 views	1y ago	jRTv9S8ufBw
+how professions worked before computers	15	The Man Who Invented the Computer Before Computers Existed! | Charles Babbage🔥 #Technology #trending	14:31	Mr World Stories	24 views	4w ago	5KjmD6-D-5Q
+how professions worked before computers	16	How People Searched For Jobs Before The Internet	6:39	SamHistory	14 views	2w ago	v9ZnIOAAn50
+how professions worked before computers	17	Forgotten Jobs That Kept American Cities Running Before Modern Technology	19:40	Forgotten American Stories	88 views	5d ago	c2vmp72H0UM
+how work was done before computers documentary	1	Animation Before Computers - Fleischer Studios Documentary  - 1939	6:12	DOOZY Animation Studios	19,042 views	5y ago	KEIHJjRhSeA
+how work was done before computers documentary	2	Why The First Computers Were Made Out Of Light Bulbs	18:56	Veritasium	8,789,444 views	3y ago	FU_YFpfDqqA
+how work was done before computers documentary	3	Animation Before Computers	18:17	TheOdd1sOut	14,125,485 views	2y ago	6ecTO22ulRM
+how work was done before computers documentary	4	How Computers Changed the World for Kids | Fun Technology History Documentary	7:08	Telling The History	299 views	5mo ago	cRwuBSZl1ZU
+how work was done before computers documentary	5	Movie SPECIAL EFFECTS before computers | Film History Video Essay	6:40	Reel Old Reviews	108 views	1y ago	YmPEWuSgGR8
+how work was done before computers documentary	6	Before the Internet: How Humans Lived and Connected | Tech Before Touch	8:59	Tech Before Touch	2,495 views	9mo ago	gxZpRhNLDwg
+how work was done before computers documentary	7	How do computers work? (from scratch, no prior knowledge needed)	11:54:41	Milen Patel	914,595 views	8mo ago	rl0jkP9kOMw
+how work was done before computers documentary	8	before you code, learn how computers work	7:05	Low Level	1,368,984 views	2y ago	97i2BAUw5Xc
+how work was done before computers documentary	9	Literally Everything About How Computers Think (Full Documentary)	1:58:18	Explore the Infinite	66 views	3mo ago	BQBwkhHBzVw
+how work was done before computers documentary	10	The AMAZING History of Computers, Programming, and Coding	45:27	Fresh and Felicia	630,339 views	7y ago	M4d3FXu9-3I
+how work was done before computers documentary	11	The Secret History of the First Computers | Full Documentary	10:05	GONE BY	64 views	2w ago	EN9HJmcszlQ
+how work was done before computers documentary	12	How a Computer Works - from silicon to apps	42:32	Improbable Matter	2,228,455 views	5y ago	5f3NJnvnk7k
+how work was done before computers documentary	13	Before Computers Were Machines, They Were People	13:48	Vanished Professions	358 views	13d ago	cjl13j77AFo
+how work was done before computers documentary	14	What Happened to the 10 GHz Chip? Intel Promised It to America—Then Hit a Wall It Could Never Break	43:23	What Powered America	6,056 views	1d ago	ewgWqdrqmxE
+how work was done before computers documentary	15	🔥 The History of Computers: From ENIAC to AI | Animated Documentary 🌍	10:18	Pars History	374 views	3d ago	NJ5gS_tRCCo
+how work was done before computers documentary	16	Before Modern Computers: The Technology That Changed Everything	21:58	Beyond The Machine	51 views	9d ago	1CigkajDUwc
+how work was done before computers documentary	17	The History of Technology: From The Wheel To The Internet | 4K Documentary	55:46	Ominous History	31,347 views	1y ago	B-KGFGxkIyA
+how translators work now with AI	1	Staying Ahead with AI: Why Translators Are Here to Stay	1:24	Terra	1,102 views	1y ago	fz_F2rzxJ4c
+how translators work now with AI	2	Can AI be used for real-time interpretation work in the EU?	3:57	CNA	4,349 views	2y ago	NsA0blwULE8
+how translators work now with AI	3	Will AI Replace Human Translators?	1:37	Middlebury Institute of International Studies	8,308 views	2y ago	Nrn5vDXLJos
+how translators work now with AI	4	Pro Interpreters vs. AI Challenge: Who Translates Faster and Better? | WIRED	10:20	WIRED	225,875 views	3y ago	pwOxlpGYJAY
+how translators work now with AI	5	Leveraging AI translation with TED Translators	1:46	TED Translators	5,036 views	3y ago	u5yVbTZ-Tqg
+how translators work now with AI	6	Why AI Translation Is Not That Simple	15:43	wxrks	2,920 views	1y ago	iqYdj0MqntM
+how translators work now with AI	7	AI took my job as a translator. I'm starting over at 39	11:19	Midlife Crisis Diaries	308,994 views	8mo ago	OovTIngZtCY
+how translators work now with AI	8	Live demo of GPT-4o realtime translation	1:26	OpenAI	689,726 views	2y ago	c2DFg53Zhvw
+how translators work now with AI	9	Must Watch Before Buying The FunnyPanda AI Language Translator !!	2:32	Epic Reviewz	2,078 views	4mo ago	VKHo3GcbLZw
+how translators work now with AI	10	Real-Time AI Translation with Talo, first demo	1:42	Talo - Real-Time AI Translation for Video-Calls	11,704 views	1y ago	KFbV1dg8p5s
+how translators work now with AI	11	THE TRANSLATION PROFESSION IN 2035 (Freelance Translator)	21:57	Freelanceverse - Adrian Probst	3,791 views	1y ago	GjvxkCEvMqs
+how translators work now with AI	12	AI and the Future of Translation and Interpretation - Part 1 of 2	51:05	Middlebury Institute of International Studies	7,199 views	2y ago	GiqQP03YbDw
+how translators work now with AI	13	ChatGPT’s New Live Translation Update - Does It Work?	3:58	Charlotte Jade	7,062 views	3mo ago	ji92xp0_neQ
+how translators work now with AI	14	I Built a Translator With AI. Then We Tried It.	7:23	What If We Tried	11 views	6d ago	_V9osIbumQc
+how translators work now with AI	15	AI Is Already Changing Interpreting: Here’s What I’m Doing	8:16	Interpreting & Language Learning with Alhan	5,143 views	5mo ago	TAMSTXG3Aao
+how translators work now with AI	16	I Lost My Job as a Translator Thanks to AI	4:48	Bullen The Bun	29,851 views	6mo ago	XV54mhzefMw
+how translators work now with AI	17	S85 AI Translator Device Review - Is This ChatGPT 138 Languages Translator Worth It?	2:26	Scamadviser	24,026 views	1y ago	FWHyy9OmAD0
+how translators work now with AI	18	AI Translator Device 2026 🔥 No WiFi Needed | 150 Languages Instant Two-Way Translation	2:44	zaptech reviews	1,529 views	7mo ago	7OeTOFdeRVo
+how translators work now with AI	19	10 COMMON AI TRANSLATION MISTAKES (Freelance Translator)	16:45	Freelanceverse - Adrian Probst	1,564 views	7mo ago	FJS9N9EMmB8
+how translators work now with AI	20	AI and Large Language Models Boost Language Translation	6:19	IBM Technology	27,671 views	2y ago	TabyC8otFY8
+how designers use AI at work	1	Use AI Like a Senior Designer (3 Workflows)	14:19	UI Collective	71,155 views	2mo ago	Oo-5AWdQAt8
+how designers use AI at work	2	How I use AI to design faster (my complete workflow)	5:46	Rachel How	114,308 views	1y ago	ni19lPH_wy0
+how designers use AI at work	3	How I use (and don’t use) AI to design better in 2026	21:33	Aliena Cai	67,990 views	7mo ago	2u6bH17NIQk
+how designers use AI at work	4	AI Will Replace These Designers – Will You Be One of Them?	16:35	Bring Your Own Laptop	120,614 views	1y ago	5x-JzSkrdrI
+how designers use AI at work	5	Figma Weave: for Designers Who Don’t Want AI to Design	7:13	Will Paterson	24,812 views	3d ago	Qcr9e_3Cp2c
+how designers use AI at work	6	Design with AI - Full Guide (Tools, Workflows, Design Systems)	1:51:40	UI Collective	109,612 views	1mo ago	r-MPiu0E4W4
+how designers use AI at work	7	AI + Design Systems in 2026: The Workflow I Actually Use	31:50	UI Collective	63,644 views	9mo ago	XfezMs8B-O8
+how designers use AI at work	8	Outcome-Oriented Design: The Era of AI Design	3:33	NNgroup	352,769 views	7mo ago	orvtAMGBgPE
+how designers use AI at work	9	Design.md: How to make your design system work with AI	16:06	The Design Project	20,750 views	4mo ago	5VgnHOiOUyc
+how designers use AI at work	10	Is graphic design a good career in the age of AI?	8:49	Janelle Hugel	9,984 views	1y ago	Bybj-SmE-P8
+how designers use AI at work	11	How I'm Using AI To 10x My Graphic Design Workflow In 2026!	11:37	Satori Graphics	38,584 views	10mo ago	WpkOJ-4sTlw
+how designers use AI at work	12	How AI is Saving Design (and Designers)	16:26	Bring Your Own Laptop	53,052 views	1y ago	m0tNtwkvM68
+how designers use AI at work	13	My AI Design Workflow (It's Like Cheating)	12:09	CharleyPangus	7,516 views	1y ago	AfmFnzg6pZ0
+how designers use AI at work	14	How Designers Use AI in Their Real Workflows — 5 Live Demos	1:05:49	DesignX: Design Leadership & Community	733 views	7mo ago	LRhStOQthnU
+how designers use AI at work	15	How I Built an AI Agent That Designs Like Me	22:11	Tommy Geoco	10,331 views	6mo ago	LP7ywsMuxmc
+how designers use AI at work	16	How Designers Are using Ai to Work 10x Faster	6:36	Anik Jain	7,917 views	1y ago	eGcb32roJSA
+how designers use AI at work	17	AI Tools for UX Designers: My Complete 2026 Design Workflow	5:30	Griffin Wooldridge	47,601 views	10mo ago	1ClbYm_mgpk
+how designers use AI at work	18	I tested 19 ways to use AI as a product designer — here’s what ACTUALLY works	25:06	Inès Mir	2,842 views	1y ago	2zqHBC6AnQo
+how designers use AI at work	19	My AI Design Process (What Actually Works)	30:13	UI Collective	42,574 views	8mo ago	BLW5NLtQVHM
+how designers use AI at work	20	Here’s How AI Completely Changed My Workflow as a UX Designer (Real Workflow Breakdown)	17:41	yobi321	63,116 views	10mo ago	lnkhMDX-fvg
+how doctors use AI today	1	How AI is Revolutionizing Medicine	7:51	Bloomberg Originals	373,255 views	1y ago	FqsvgFTQv8w
+how doctors use AI today	2	How The Top Doctors Actually Use ChatGPT Now	9:17	Evolving Medic, MD	4,409 views	3mo ago	3Zee6tYVhNY
+how doctors use AI today	3	AI is Changing What It Means to Be a Doctor: Are We Ready | Marc Triola, MD | TEDxNYU Langone Health	9:07	TEDx Talks	221,405 views	2mo ago	c55CBQuGvnc
+how doctors use AI today	4	How AI is transforming healthcare across the country	4:08	NBC News	56,273 views	11mo ago	5kwyuYJ2xEA
+how doctors use AI today	5	How AI is changing the way doctors treat their patients | 7.30	9:02	ABC News In-depth	59,517 views	1y ago	lMNDDvNoc-k
+how doctors use AI today	6	ChatGPT Tutorial: Must-Know Prompts for Doctors	13:10	Benjamin Tran, MD	50,073 views	3y ago	SsBq-hmPYeU
+how doctors use AI today	7	How AI Is Transforming Healthcare, Biotech and the Future of Medicine	25:57	Forbes	24,627 views	4mo ago	nTpnCZvBmFc
+how doctors use AI today	8	How AI can heal healthcare | Edmund Jackson | TEDxNashville	12:42	TEDx Talks	361,169 views	2y ago	7ZsyYCZB3Nw
+how doctors use AI today	9	Elon Says AI Will Replace Doctors (Here's the Truth)	18:05	Kevin Jubbal, M.D.	67,777 views	9mo ago	JtmpzoigMYs
+how doctors use AI today	10	How AI is changing medical diagnosis inside China’s hospitals	6:35	ShanghaiEye魔都眼	40,245 views	8mo ago	wxx-i_H_WZI
+how doctors use AI today	11	The Practical AI Skills Every Clinician Needs	16:10	Paul Del Prado MD	1,523 views	10mo ago	xxIRuMOlfZM
+how doctors use AI today	12	10 Game-Changing AI Tools for Doctors !	7:54	Dr. TJ Ahn Show	29,374 views	1y ago	UZwnWutilq0
+how doctors use AI today	13	How electronic health record AI is changing medical summaries for doctors and helping patients	13:31	American Medical Association (AMA)	8,000 views	1y ago	chR4bHRCxeo
+how doctors use AI today	14	Top 15 New Discoveries MADE By AI in Medicine (Doctors Are Stunned)	13:06	AI Uncovered	9,378 views	7mo ago	-Y9ODW6Chho
+how doctors use AI today	15	Doctors seek help from AI in medical diagnosis	5:58	NBC News	30,696 views	1y ago	C5euaa4p4Pk
+how doctors use AI today	16	From Notes to Discharge: AI Workflow for Doctors (Feat. Practical Tools You Can Use Today)	12:22	Prerak Juthani - MD, MBA	2,328 views	6mo ago	WnWo9sO_EL8
+how doctors use AI today	17	Patients Compare Using AI Versus Doctors for Medical Advice	5:20	TODAY	31,673 views	4mo ago	gK0tuEgEh5Y
+how doctors use AI today	18	AI in Medicine: Researcher Shreya Johri on How Technology Is Revolutionizing Patient Care	13:15	Democracy Now!	55,667 views	2mo ago	I8wyuEPWP50
+how doctors use AI today	19	AI is Coming for Every Medical Specialty (Yes, Even Yours)	13:50	Kevin Jubbal, M.D.	133,052 views	1y ago	yGZECHPriW0
+how doctors use AI today	20	Artificial intelligence in healthcare: opportunities and challenges | Navid Toosi Saidy | TEDxQUT	8:37	TEDx Talks	350,759 views	4y ago	uvqDTbusdUU
+how teachers use AI in the classroom	1	How to Use AI in the Classroom (Time-Saving Tips for Teachers)	3:07	Challenge Innovate Grow: Teacher &  Learner Centre	11,488 views	1y ago	vnXoIDw6tXU
+how teachers use AI in the classroom	2	ChatGPT for Teachers: 7 Time-Saving Hacks You Need to Know	10:21	Teach Your Class Off	33,771 views	1y ago	cLUMay1wDgM
+how teachers use AI in the classroom	3	How AI is impacting teachers and students in the classroom	4:10	CBS Mornings	104,506 views	1y ago	lhztjC99R6k
+how teachers use AI in the classroom	4	AI in Classrooms Explained | Pros & Cons of Artificial Intelligence in Education (2025)	2:44	CatTube	11,309 views	1y ago	ktSD_3TOtjw
+how teachers use AI in the classroom	5	Using AI in the Classroom: Tips and Tricks From Two Teachers	3:54	Education Week	32,346 views	2y ago	Z0e4eYVb6Cc
+how teachers use AI in the classroom	6	Reinventing Teaching After The Introduction Of AI | Amy Bruckman | TEDxWeber School Youth	13:55	TEDx Talks	176,116 views	4mo ago	sI6LBouiIZo
+how teachers use AI in the classroom	7	How AI Could Save (Not Destroy) Education | Sal Khan | TED	15:37	TED	2,319,026 views	3y ago	hJP5GqnTrNo
+how teachers use AI in the classroom	8	✨ Google Classroom + Gemini AI = Teaching MAGIC! ✨	7:49	Teacher's Tech	30,945 views	1y ago	38hPJthAMp8
+how teachers use AI in the classroom	9	AI in the classroom: How it's impacting teachers and students	2:29	WTHR	7,759 views	1y ago	0DY3GQvaiDA
+how teachers use AI in the classroom	10	How China Is Using Artificial Intelligence in Classrooms | WSJ	5:44	The Wall Street Journal	4,729,055 views	7y ago	JMLsHI8aV0g
+how teachers use AI in the classroom	11	AI & Education: Generative AI & the Future of Critical Thinking	16:02	IBM Technology	350,912 views	9mo ago	k7PvscqGD24
+how teachers use AI in the classroom	12	How Teachers Can Create Interactive Classroom Activities with AI (Claude Artefacts Tutorial)	25:55	RoarTech Education	20,950 views	9mo ago	LHSt4lhpxf4
+how teachers use AI in the classroom	13	School introduces UK's first 'teacherless' classroom using artificial intelligence	2:37	Sky News	167,393 views	2y ago	MHFCVbUcwIE
+how teachers use AI in the classroom	14	15 AI Time-Saving Tips for Teachers	8:21	ClassPoint	23,361 views	1y ago	pDk90s_ifCo
+how teachers use AI in the classroom	15	How AI is impacting college classrooms	9:03	ABC News	16,401 views	2mo ago	ZM90FAzzxUg
+how teachers use AI in the classroom	16	This Is How Kids Should Be Learning with AI | Priya Lakhani | TED	10:59	TED	136,136 views	9mo ago	YBH8rQv4aTQ
+how teachers use AI in the classroom	17	How AI is Ruining Education For Everyone	24:51	Cole Hastings	525,850 views	1y ago	GwEjuhpo26o
+how teachers use AI in the classroom	18	Students are using AI like mad and educators are racing to come up with rules	2:21	CBC News: The National	10,516 views	9mo ago	BVeUa8qzJ8o
+how teachers use AI in the classroom	19	How to use Magic School AI - Free AI Tool Every Teacher Needs	3:20	RunaTek	12,999 views	1y ago	YzfbQ-yuhfg
+how teachers use AI in the classroom	20	No teachers, no homework: School solely uses AI to teach students	4:42	TODAY	375,589 views	2y ago	wJsnlSiyH3Y
+how journalists use AI in newsrooms	1	Journalism and AI | LSE	2:37	LSE	8,901 views	3y ago	0nIXLZh23Fw
+how journalists use AI in newsrooms	2	AI Tools for Journalists & Newsrooms training course Masterclass	2:59	Dean Arnett	816 views	1y ago	9g52wypPJ6E
+how journalists use AI in newsrooms	3	Artificial intelligence and the future of journalism • FRANCE 24 English	13:24	FRANCE 24 English	8,995 views	1y ago	BmRcF1zCPZ0
+how journalists use AI in newsrooms	4	How Journalists Can Use Artificial Intelligence	4:49	NBCU Academy	20,502 views	2y ago	3Jopz-V-IRQ
+how journalists use AI in newsrooms	5	How do we use AI in journalism? BBC Africa	5:37	BBC News Africa	1,009 views	3mo ago	xL2cc2ifjvg
+how journalists use AI in newsrooms	6	Reporters discuss the use of AI in journalism	1:34	WCPO 9	1,289 views	8mo ago	SGQ6fx0Y7qM
+how journalists use AI in newsrooms	7	AI IN JOURNALISM: OPPORTUNITY, CHALLENGE OR THREAT?	10:33	Trevor Lwangu 	42 views	1mo ago	SJN54HaxPc4
+how journalists use AI in newsrooms	8	AI in Journalism: Breakthrough or Breakdown?	42:01	DW Global Media Forum	567 views	4mo ago	76EbChCzJOU
+how journalists use AI in newsrooms	9	How Can Journalists Use AI Safely and Responsibly	31:07	AImpactful	167 views	10d ago	DbOOA48_kAA
+how journalists use AI in newsrooms	10	How Journalists Adapt To The AI Revolution with Bahareh Heravi	48:02	Yumi Wilson	204,283 views	11mo ago	Mi2D-EZk3Yg
+how journalists use AI in newsrooms	11	Journalism in the Era of AI | Asif Bin Ali | TEDxBashundharaRd	9:44	TEDx Talks	7,392 views	3y ago	2uLdB4kFzfk
+how journalists use AI in newsrooms	12	How Newsrooms are Really Using AI	39:35	The Media Copilot	151 views	11mo ago	3Kk2CxkosPM
+how journalists use AI in newsrooms	13	AI tools for journalists, with Chris Stokel-Walker	1:09:42	Civic Journalism Lab	1,974 views	8mo ago	6fPCf7k69oM
+how journalists use AI in newsrooms	14	How are newsrooms using generative AI for journalism?	7:58	Center for Cooperative Media	6,589 views	3y ago	dZdUYZaFBrQ
+how journalists use AI in newsrooms	15	What concerns does the use of AI in news raise? | The Stream	25:14	Al Jazeera English	5,102 views	1y ago	sUPNFUqaR0g
+how journalists use AI in newsrooms	16	AI in Journalism: How Artificial Intelligence is Changing the News Industry	1:06	AI Future Insights	78 views	1y ago	dsXdfLc8v-s
+how journalists use AI in newsrooms	17	AI in the Newsroom: The Future of Journalism Revealed!	9:19	Purposefully AI	966 views	2y ago	SXOdxBAC-zY
+how journalists use AI in newsrooms	18	Co-Opting AI: Journalism	1:32:20	NYU Institute for Public Knowledge	237 views	Streamed 6y ago	RqP0j0f-WjY
+how journalists use AI in newsrooms	19	USA TODAY brings AI into real newsroom workflows	4:06	Microsoft in Business	272 views	5mo ago	LtB1wPIzbkQ
+how journalists use AI in newsrooms	20	#EBUAcademy | A Journalist’s Guide to Using AI in the Newsroom	1:17	European Broadcasting Union	217 views	2y ago	9sJ9gTQ2eqM
+jobs in Vietnam before and after AI	1	I Lost My Job to AI in Vietnam... Now What?	20:02	Han Life 	32,863 views	1d ago	qIaoieoCS-c
+jobs in Vietnam before and after AI	2	Side hustles enter the AI era | Vietnam Today	3:13	Vietnam Today	1,168 views	7d ago	qaihN9KWwfQ
+jobs in Vietnam before and after AI	3	AI Training Jobs in Vietnam (Remote, 27 Open Jobs)	1:26	AI Trainer Jobs	22 views	2w ago	8U3_9k8HSMg
+jobs in Vietnam before and after AI	4	Vietnamese businesses put agentic AI to work | Vietnam Today	3:32	Vietnam Today	930 views	2w ago	oE6vCy934FI
+jobs in Vietnam before and after AI	5	Replaced by AI: How My 10-Year Career Vanished Overnight | Real Life in Vietnam	10:58	Hey Vivi	814 views	12d ago	cXlnymXS9-4
+jobs in Vietnam before and after AI	6	How Much Can You Earn From AI Training in Vietnam? (2026, in dong)	1:43	AI Trainer Jobs	No views	5d ago	BlY-sjnCiV0
+jobs in Vietnam before and after AI	7	Replaced by AI at 39: How I Survive Unemployed Life in Vietnam 🇻🇳	7:43	SomeRandomNguyen	1,198 views	4mo ago	y3UYgPeGN_M
+jobs in Vietnam before and after AI	8	Career guidance in the AI era | Vietnam Today	3:15	Vietnam Today	605 views	2mo ago	ScNjIOKr4lk
+jobs in Vietnam before and after AI	9	I Lost My Job to AI at 26 | No Family, No Savings, Starting Over in Vietnam	28:29	Nhu in Vietnam	578 views	3h ago	5GasoznyQcs
+jobs in Vietnam before and after AI	10	Artificial intelligence redraws employment map | Vietnam Today	7:33	Vietnam Today	1,972 views	10mo ago	9LfH3zt9qxw
+jobs in Vietnam before and after AI	11	Future of Work 2026: The Only Jobs That Will Survive the AI Era	25:12	Silicon Valley Girl	379,758 views	11mo ago	l6d_0PB0Pbg
+jobs in Vietnam before and after AI	12	AI boosts solopreneurship in Việt Nam | Vietnam Today	3:10	Vietnam Today	83,145 views	3mo ago	GGBCasPSmqo
+jobs in Vietnam before and after AI	13	AI Training Jobs in Vietnam: 53 Companies Hiring Remote AI Trainers (2026)	1:02	AI Trainer Jobs	4 views	8d ago	HaDOFTF_u-c
+jobs in Vietnam before and after AI	14	Will AI Take Vietnamese Jobs? ILO: 11.5 Million Affected, Only 2% at High Risk | What's Up, Vietnam?	1:03	Workation Lab 工作生活研究室	2 views	5d ago	lVA8o3yX3lY
+jobs in Vietnam before and after AI	15	Viet Nam turns AI into economic value | Vietnam Today	3:14	Vietnam Today	933 views	6d ago	VpxadQ5HkQc
+jobs in Vietnam before and after AI	16	Why Vietnam Is Trying To Be The Next China In The AI Race	9:26	BetterWay	1,187 views	3mo ago	Aoay_LUMSMY
+jobs in Vietnam before and after AI	17	Businesses boost productivity with AI | Vietnam Today	2:21	Vietnam Today	393 views	3mo ago	1iwqpQ8byzE
+jobs in Vietnam before and after AI	18	Vietnamese AI Training Jobs: 51 Remote Jobs, $6–110/hr (2026)	0:37	AI Trainer Jobs	9 views	12d ago	GxE5xnsPcDw
+jobs in Vietnam before and after AI	19	Vietnamese AI Training Jobs (Remote, 42 Open Jobs, $6–65/hr)	1:20	AI Trainer Jobs	6 views	2w ago	2d4ad04Fn8s
+how work changed in Vietnam over 30 years	1	How Vietnam Completely Changed After the American War?	28:22	Beyond Economy	1,039 views	5mo ago	bNCgDDEiP50
+how work changed in Vietnam over 30 years	2	Working in Vietnam HAS CHANGED in 2025! (The 'UGLY' side Nobody's Talking About!)	13:57	Duong Global Business Consulting Group	36,457 views	1y ago	OdnQ6SxqucY
+how work changed in Vietnam over 30 years	3	30 years of Vietnam – U.S. relations | Vietnam Today	2:19	Vietnam Today	1,232 views	11mo ago	tC92QbyoO9o
+how work changed in Vietnam over 30 years	4	Why 80% Of Growing Companies In Vietnam Hit A Hard Wall | Vietnam Decoded	8:20	Vietnam Innovators Digest	45,013 views	13d ago	fJIrld90Nio
+how work changed in Vietnam over 30 years	5	I Lost My Job to AI in Vietnam... Now What?	20:02	Han Life 	32,863 views	1d ago	qIaoieoCS-c
+how work changed in Vietnam over 30 years	6	The Miracle Plan That Built Vietnam's Economy	10:16	Behind Asia	103,955 views	3y ago	VxzSXOHU9hY
+how work changed in Vietnam over 30 years	7	Moving Out of Hanoi After 11 Years. Lost My Job at 30 | Living In Vietnam	6:48	Chang in Vietnam	2,387 views	1d ago	2OdXQDY2HBM
+how work changed in Vietnam over 30 years	8	30 Years Old, No Job, Huge Debt | Real Life in Vietnam	21:32	Hey Vivi	339 views	1d ago	aMSG4JqbB5c
+how work changed in Vietnam over 30 years	9	Is It Getting Harder to Work in Vietnam? The 2026 Permit Changes Explained	13:42	The Story of KT	522 views	7mo ago	WX67yK0XUl4
+how work changed in Vietnam over 30 years	10	A Day at Work in Vietnam | Daily Life of a 30-Year-Old	20:42	Vy life	No views	3w ago	GZZBS6KG8JQ
+how work changed in Vietnam over 30 years	11	50 Years After the Vietnam War: What's Left? How Has Vietnam Changed?	9:15	Andy From Vietnam	63 views	2w ago	cTSunHyOejQ
+how work changed in Vietnam over 30 years	12	I Lost My Job to AI at 26 | No Family, No Savings, Starting Over in Vietnam	28:29	Nhu in Vietnam	578 views	3h ago	5GasoznyQcs
+how work changed in Vietnam over 30 years	13	Lost My Job, Unmarried at 30 in Vietnam | Should I Leave Hanoi?	14:02	Chang in Vietnam	10,998 views	2w ago	9NOvl9hPOjQ
+how work changed in Vietnam over 30 years	14	How Vietnam Became An Economic Miracle?	13:07	AltSimplified	423,081 views	5y ago	yqerP_TOS0c
+how work changed in Vietnam over 30 years	15	How Vietnam Became a Manufacturing Alternative to China	23:05	How The World Works	3 views	4d ago	rsnVkXlaNeQ
+how work changed in Vietnam over 30 years	16	Rapid changes in the labour market | Vietnam Today	6:17	Vietnam Today	1,902 views	8mo ago	Rqk2gegnrP8
+how work changed in Vietnam over 30 years	17	How Do Artists Keep Vietnam’s Soul Alive in a Changing World? | Documentary - HR	43:32	GO Asia	951 views	1y ago	vvIQRtY_OTU
+how work changed in Vietnam over 30 years	18	What Does the Future of Jobs in Vietnam Look Like?	2:21	World Bank Group	5,118 views	8y ago	6UMLY8maB3o
+how work changed in Vietnam over 30 years	19	Kind Veteran Changes the Future of a 17-Year-Old Single Mother and Her Baby!	3:21:43	Triệu Tử Anh	3,064 views	4h ago	-bGAFoF3PiA

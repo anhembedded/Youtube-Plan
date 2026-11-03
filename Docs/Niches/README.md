@@ -47,6 +47,7 @@
 | TP-4 Phong tục Việt cho thế hệ thứ hai | Trợ lý, 2026-11-03 | Cung trống; quy mô khán giả chưa biết | [Sàng lọc §2.9](../Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md) |
 | TP-5 Nghề đã mất của Việt Nam, Trung Hoa xưa | Trợ lý, 2026-11-03 | Cung trống; có thể là loạt con của C1 | [Sàng lọc §2.9](../Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md) |
 | TP-6 Chuyện tử tế có thật | Trợ lý, 2026-11-03 | Báo và phim chiếm | [Sàng lọc §2.9](../Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md) |
+| TP-7 Nghề trước và sau AI (một nghề, ba thời kỳ) | Owner, 2026-11-03 | Sàng lọc: chủ đề chung đông, dạng ba thời kỳ còn trống | [Sàng lọc §2.11](../Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md) |
 | DT-1 Bản gốc và bản phổ biến của truyền thuyết | Trợ lý (dự đoán), 2026-11-03 | Giả thuyết, chưa đo | [Sàng lọc §2.10](../Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md) |
 | DT-2 Người kể cố định kể chuyện Việt Nam xưa | Trợ lý (dự đoán), 2026-11-03 | Giả thuyết, chưa đo | [Sàng lọc §2.10](../Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md) |
 | DT-3 Đi bộ chậm qua phố xưa | Trợ lý (dự đoán), 2026-11-03 | Giả thuyết, chưa đo | [Sàng lọc §2.10](../Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md) |

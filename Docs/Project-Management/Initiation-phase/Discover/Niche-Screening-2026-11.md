@@ -1,6 +1,6 @@
 # Sàng lọc sơ bộ 4 hướng ngách mới (2026-11-03)
 
-**Phiên bản:** 0.6 (§2.10 dự đoán sáng tạo); (thêm hai hướng Việt Nam; 6 cách tiếp cận mới thời AI, §2.7; video ngủ về chiến tranh Việt Nam, §2.8; chủ đề chưa có theo nhu cầu, §2.9) · **Task:** [TASK-002](../../../../Tasks/backlog/TASK-002_screen-four-niche-directions.md), [TASK-003](../../../../Tasks/backlog/TASK-003_screen-vietnamese-directions.md), [TASK-004](../../../../Tasks/backlog/TASK-004_screen-ai-era-approaches.md), [TASK-005](../../../../Tasks/backlog/TASK-005_screen-vietnam-war-sleep.md), [TASK-006](../../../../Tasks/backlog/TASK-006_demand-led-topics.md) · **Khung:** [Discover §2](Discover.md) (ma trận 5 trụ cột, TR-1 đến TR-5, ba bẫy hệ thống)
+**Phiên bản:** 0.7 (§2.10 dự đoán sáng tạo; §2.11 nghề trước và sau AI); (thêm hai hướng Việt Nam; 6 cách tiếp cận mới thời AI, §2.7; video ngủ về chiến tranh Việt Nam, §2.8; chủ đề chưa có theo nhu cầu, §2.9) · **Task:** [TASK-002](../../../../Tasks/backlog/TASK-002_screen-four-niche-directions.md), [TASK-003](../../../../Tasks/backlog/TASK-003_screen-vietnamese-directions.md), [TASK-004](../../../../Tasks/backlog/TASK-004_screen-ai-era-approaches.md), [TASK-005](../../../../Tasks/backlog/TASK-005_screen-vietnam-war-sleep.md), [TASK-006](../../../../Tasks/backlog/TASK-006_demand-led-topics.md), [TASK-007](../../../../Tasks/backlog/TASK-007_work-before-after-ai.md) · **Khung:** [Discover §2](Discover.md) (ma trận 5 trụ cột, TR-1 đến TR-5, ba bẫy hệ thống)
 
 ## At a glance
 | | |
@@ -168,7 +168,46 @@ Owner làm rõ: muốn **dự đoán và sáng tạo**, không chỉ tìm cái �
 
 **Không dự đoán được "bùng nổ":** không có nguồn nào cho phép nói một chủ đề sẽ bùng nổ. Cách duy nhất là đăng thử một vài video và đo chỉ số "Intro", thời lượng xem và lượt quay lại.
 
+### 2.11 Nghề trước và sau AI: người ta đã làm thế nào, và giờ làm thế nào với AI (owner đề xuất 2026-11-03; TP-7)
+**Bối cảnh có nguồn (Fact, SRC-111, Pew, khảo sát 9/2025):** 21% người lao động Mỹ nói ít nhất một phần công việc của họ làm bằng AI, tăng từ 16% khoảng một năm trước; 65% vẫn nói hầu như không dùng AI trong công việc. Lo lắng về AI nói chung: ND-5 ([Demand-Criteria](Demand-Criteria.md)). Báo cáo Future of Jobs 2025 của WEF chưa đọc được (trang chặn truy cập tự động), nên không dùng số của nó.
+
+**Đo (SRC-112), 12 truy vấn, video dài:**
+
+| Truy vấn | Video dài | Trung vị | Cao nhất |
+| :--- | :-: | :-: | :--- |
+| how AI is changing jobs | 12 | 685.335 | 24.458.609 (The Diary Of A CEO, phỏng vấn chuyên gia) |
+| how jobs changed before and after AI | 10 | 598.516 | 3.246.909 (How Money Works) |
+| a day in the life before and after AI | 5 | 55.496 | 113.515 (vlog ở công ty AI, lạc đề) |
+| how professions worked before computers | 12 | 16.994 | 8.789.444 (Veritasium, về máy tính đèn, lạc đề) |
+| how translators work now with AI | 6 | 5.495 | 308.994 (một người kể mất việc dịch) |
+| how designers use AI at work | 14 | 47.813 | 120.614 |
+| how doctors use AI today | 10 | 37.350 | 361.169 (TEDx) |
+| how teachers use AI in the classroom | 7 | 176.116 | 2.319.026 (TED, Sal Khan) |
+| how journalists use AI in newsrooms | 9 | 567 | 204.283 |
+| jobs in Vietnam before and after AI | 4 | 16.838 | 379.758 (video chung về việc làm tương lai, lạc đề) |
+| how work changed in Vietnam over 30 years | 13 | 1.039 | 423.081 (video kinh tế chung, lạc đề) |
+
+**Đọc kết quả:**
+- **Chủ đề chung "AI và việc làm" rất đông:** trung vị trên 600.000 lượt; do người có tên tuổi và podcast phỏng vấn chuyên gia chiếm. Một kênh giọng AI không mặt khó cạnh tranh ở đây (CR-37).
+- **Dạng cụ thể còn trống:** so một nghề qua các thời kỳ (trước máy tính, trước AI, với AI) gần như không có video đúng chủ đề; các truy vấn này ra video lạc đề. Góc Việt Nam cũng không có video đúng chủ đề.
+- **Hình tự tạo được:** owner có thể quay màn hình chính mình dùng công cụ AI: đây là hình gốc, không là tư liệu bên thứ ba. Phần "ngày xưa" cần ảnh miền công cộng.
+
+**Chấm theo tiêu chí (nhận định):**
+| Tiêu chí | Kết quả |
+| :--- | :--- |
+| CR-30 nhu cầu | Đạt: lo lắng và muốn kiểm soát AI (ND-5, SRC-106), năng lực (ND-2), hoài niệm ở phần "ngày xưa" (ND-4) |
+| CR-31 cung đúng chủ đề | Đạt cho dạng so một nghề qua các thời kỳ; không đạt cho chủ đề chung |
+| CR-32 nhu cầu kế bên | Đạt: chủ đề chung có video hàng triệu lượt |
+| CR-33 lợi thế owner | Yếu, trừ góc Việt Nam (owner hỏi được người làm nghề ở Việt Nam bằng tiếng Việt, cần họ đồng ý) |
+| CR-34 nguồn | Phần "ngày xưa" lâu bền; phần "với AI" cũ nhanh vì công cụ thay đổi liên tục |
+| CR-35 hình | Đạt: quay màn hình tự làm, ảnh miền công cộng |
+| CR-36 chính sách | Rủi ro nói sai khả năng của AI; không có quy tắc cấm |
+| CR-37 một người, giọng AI | Vừa: người xem có thể muốn nghe người làm nghề thật hơn là giọng AI |
+
+**Kết luận sơ bộ:** hợp nhất ở dạng "một nghề, ba thời kỳ" và ghép được với TP-5 (nghề đã mất). Điểm yếu là phần "với AI" cũ nhanh và cần độ tin cậy về chuyên môn.
+
 ## 3. Kết luận sơ bộ
+- **Nghề trước và sau AI (§2.11, TP-7):** chủ đề chung rất đông, nhưng dạng "một nghề, ba thời kỳ" gần như chưa có; ghép được với nghề đã mất (TP-5).
 - **Chủ đề chưa có theo nhu cầu (§2.9):** đời thường Việt Nam và châu Á xưa (TP-1), cùng hai loạt con (nghề đã mất, phong tục cho thế hệ thứ hai), đạt nhiều tiêu chí nhất; kết quả đầu của truy vấn đúng chủ đề đều lạc đề.
 - **Video ngủ về chiến tranh Việt Nam (§2.8):** nhu cầu và hình tốt hơn truyện cổ, nhưng đông hơn, có rủi ro chính trị chưa đo và giới hạn quảng cáo với lời kể bạo lực.
 - **Cách tiếp cận mới (§2.7):** N1 (video dài để ngủ) ghép với truyện Việt Nam (§2.6) và N6 (du ký cổ) là hai giả thuyết đáng đo kỹ nhất; N2 (hiện vật) cần đo góc Trung Hoa, Việt Nam; N3, N4 yếu.
