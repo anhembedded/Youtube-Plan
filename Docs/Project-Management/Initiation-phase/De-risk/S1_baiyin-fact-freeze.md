@@ -110,6 +110,8 @@ Quy ước nhãn: **Fact** = báo cáo chính thức nói rõ, kèm ít nhất m
 | F-58 | Độ cao các điểm trên tuyến theo báo cáo: xuất phát 1.595 m; CP1 (13 km) 1.589 m; CP2 (24 km) 1.347 m; **CP3 (32,5 km) 2.230 m**; CP4 (38 km) 1.932 m; SP (45 km) 2.285 m; CP5 (54,5 km) 1.852 m; CP6 (62,4 km) 1.679 m; CP7 (75,5 km) 1.861 m; CP8 (82,5 km) 1.886 m; đích 1.358 m (F-18) | Fact (CP9 chưa lấy) | SRC-41 |
 | F-59 | Mỗi điểm CP1, CP2, CP4, SP, CP5, CP6 và CP7 có 3 nhân viên y tế và 1 xe cứu thương; **CP3 chỉ có 2 tình nguyện viên** | Fact | SRC-41 |
 
+| F-60 | Wikipedia ghi toạ độ của vụ việc là 36,99500°B 104,28861°Đ (36°59′42″B 104°17′19″Đ), tại đồi Mễ Gia Sơn (Mijiashan), khu Hoàng Hà Thạch Lâm | Assumption (nguồn thứ cấp; không nói rõ điểm đó đại diện cho vị trí nào) | SRC-44 |
+
 Bản đồ do owner gửi trong chat dưới dạng ảnh, chưa rõ ai phát hành; không có link. Để thành Fact cần tìm bản gốc từ ban tổ chức hoặc báo cáo.
 
 ## 3. Không đưa vào kịch bản

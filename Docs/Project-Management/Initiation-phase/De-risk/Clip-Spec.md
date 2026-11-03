@@ -39,6 +39,15 @@
 | CP4 | 38 km, 1.932 m | (−7,0; +16,9) | 37,046; 104,242 |
 | Đích | 96,07 km, 1.358 m | (−0,9; +1,7) | 36,909; 104,311 |
 
+**Điểm neo có nguồn (mới, 2026-11-03):** Wikipedia ghi toạ độ vụ việc là **36,995°B 104,2886°Đ** tại đồi Mễ Gia Sơn (F-60, SRC-44). Điểm này cách trung điểm đoạn CP2 đến CP3 (theo ước lượng ở bảng trên) khoảng **1,3 km**, và nằm giữa hai điểm đó đúng như bản đồ tuyến (đoạn "Accident"). Vậy ước lượng ở trên khớp một nguồn độc lập ở mức vài km, và hướng bắc ở trên là hợp lý. Vẫn chỉ là nguồn thứ cấp.
+
+**Khi không có toạ độ chính xác, làm thế nào (xếp theo độ tin cậy):**
+1. **Dùng điểm neo có nguồn làm tâm cho CAM-3** (36,995; 104,2886) thay vì ghim CP. Bay quanh vùng đó, vẫn đúng với đoạn CP2 đến CP3.
+2. **Phủ ảnh bản đồ tuyến lên Google Earth Pro** (bản máy tính, miễn phí): Add, Image Overlay, chọn ảnh SRC-53, chỉnh độ mờ, kéo góc cho dòng sông xanh trên bản đồ trùng sông Hoàng Hà trong ảnh vệ tinh, rồi đặt dấu tại từng CP và đọc toạ độ. Cách này chính xác hơn bảng ước lượng, nhưng độ chính xác phụ thuộc cách bạn căn.
+3. **Tìm theo độ cao:** CP3 là điểm cao 2.230 m, CP2 thấp 1.347 m ở mép sông (F-58). Google Earth Pro hiện độ cao tại con trỏ ở thanh dưới; di chuột quanh vùng ước lượng tới khi thấy đúng con số. Mình chưa kiểm cách đọc này trên bản của bạn.
+4. **Tìm tệp GPX hoặc quỹ đạo của giải** (trên ứng dụng chạy bộ Trung Quốc hoặc kênh của ban tổ chức). Mình đã tìm bằng tiếng Trung và tiếng Anh và **không thấy**; nếu bạn có tài khoản các nền tảng đó thì thử tìm "黄河石林 百公里".
+5. **Không cần toạ độ chính xác để làm video.** Câu chuyện cần "đoạn cao, trơ trọi giữa CP2 và CP3", không cần sai số dưới 200 m. Chữ CP, km và độ cao thêm bằng chữ trên màn hình lúc dựng (đặt bằng mắt, ghi "vị trí tương đối"), không ghim số hiệu CP vào bản đồ; lời đọc cũng không nêu toạ độ.
+
 **Cách kiểm lại (bắt buộc trước khi dùng):**
 1. Bay tới toạ độ CP2 và CP3 rồi nhìn địa hình. CP2 nằm **ở mép sông Hoàng Hà, thấp** (1.347 m); CP3 nằm **trên sườn hoặc đỉnh cao** (2.230 m). Nếu thấy ngược lại, hướng bắc trên bản đồ không phải trục chính, hãy dò lại.
 2. Nếu Google Earth hay Earth Studio cho đọc độ cao mặt đất tại một điểm, độ cao phải gần 1.347 m và 2.230 m. Mình chưa biết giao diện có chỗ đọc này.
@@ -80,7 +89,7 @@
 | Thời điểm | Vị trí | Độ cao | Độ nghiêng | Hướng |
 | :--- | :--- | :--- | :--- | :--- |
 | 0 giây | CP2 (36,988; 104,321) | khoảng 2.500 m | khoảng 55° | khoảng 310° |
-| 20 giây | giữa CP2 và CP3 | khoảng 3.000 m | khoảng 50° | khoảng 310° |
+| 20 giây | điểm neo có nguồn (36,995; 104,2886) | khoảng 3.000 m | khoảng 50° | khoảng 310° |
 | 35 giây | CP3 (37,021; 104,272) | khoảng 3.200 m | khoảng 45° | khoảng 317° (nhìn tiếp về phía CP4) |
 
 - **Gợi ý chồng chữ khi dựng:** mốc giờ lên màn hình theo bảng hình ảnh trong [Pilot brief §4](Pilot-Brief.md) (không đặt trong Earth Studio).
