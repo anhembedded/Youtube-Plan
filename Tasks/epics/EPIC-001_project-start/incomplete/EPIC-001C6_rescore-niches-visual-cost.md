@@ -1,0 +1,41 @@
+# EPIC-001C6 — Discover: Chấm lại ngách theo chi phí hình ảnh mỗi video (CR-22)
+
+**Status:** 🔵 Ready (chờ owner dựng thử đoạn 2 phút, đo giờ thật)
+**Risk:** 🔴 — Nếu chi phí hình ảnh mỗi video vượt hạn mức C3 hoặc C2, kênh không sản xuất lặp lại được (AC3) và ngách đã chọn phải đổi
+**Size:** M — Ba lần dựng thử 2 phút, một bảng chấm lại, cập nhật D-002 nếu ngách đổi
+**Epic:** [EPIC-001](../README.md)
+**Gate:** Discover (Gate 2, mở lại một phần theo D-010)
+**Depends on:** [D-010](../../../../Docs/Decisions/D-010_reopen-niche-choice-on-visual-cost.md); [D-009](../../../../Docs/Decisions/D-009_pilot-visuals-data-graphics-first.md)
+
+---
+
+## 1. Context and problem
+
+### 1.1 Bối cảnh
+Pilot Baiyin không dựng được clip bản đồ CAM-2, CAM-3 vì không xác định được toạ độ ([Clip-Spec](../../../../Docs/Project-Management/Initiation-phase/De-risk/Clip-Spec.md)). Mọi video AMN-1 gắn với địa điểm thật nên vấn đề lặp lại. Con số "6–8 giờ mỗi video" của D-002 dựa trên SRC-24, nguồn chưa kiểm chứng (DS-15).
+
+### 1.2 Vấn đề
+- **PRB-25:** chi phí hình ảnh mỗi video của từng ngách chưa có số đo, nên điểm ngách (AMN-1 9,25; AMN-2 9,00) không phản ánh được rủi ro này.
+
+## 2. Tiêu chí đánh giá
+[CR-22](../../../../Docs/Project-Management/Initiation-phase/Discover/Discover.md#91-tiêu-chí-bổ-sung-cr-22-mở-lại-chấm-ngách-d-010): giờ và USD mỗi video khi không có toạ độ chính xác và không dùng tư liệu bên thứ ba.
+
+## 3. Acceptance criteria
+- [ ] **Tiêu chí 1 (Đoạn thử):** mỗi ngách (AMN-1, AMN-2, DS-14) có một đoạn 2 phút dựng thử bằng hình tự tạo hoặc đồ họa tự vẽ, không dùng tư liệu bên thứ ba.
+- [ ] **Tiêu chí 2 (Số đo):** owner ghi giờ thật và chi phí thật cho từng đoạn; số nhân ra cả video ghi là ước tính.
+- [ ] **Tiêu chí 3 (Chấm lại):** bảng chấm lại ba ngách theo CR-22 trong Discover, kèm kết luận giữ hay đổi ngách.
+- [ ] **Tiêu chí 4 (Quyết định):** nếu ngách đổi, ghi decision record mới thay D-002 (cần owner duyệt); nếu giữ, ghi lý do vào D-010.
+
+## 4. Approach
+1. Với DS-14 (kênh Tra Án), trợ lý nói rõ phần chưa biết (ngôn ngữ, cách làm) trước khi dựng thử; không suy diễn.
+2. Owner dựng thử, trợ lý chỉ chuẩn bị đề bài và bảng ghi giờ.
+3. Không dùng công cụ trả phí mới khi chưa có owner duyệt.
+
+## 5. Output
+| File | Thay đổi |
+| :--- | :--- |
+| `Docs/Project-Management/Initiation-phase/Discover/Discover.md` | Bảng chấm lại theo CR-22 |
+| `Docs/Decisions/D-010_reopen-niche-choice-on-visual-cost.md` | Kết luận giữ hay đổi ngách |
+
+## 6. Resume
+Việc tiếp theo: trợ lý soạn đề bài đoạn thử 2 phút cho ba ngách, owner chọn ngách dựng trước.

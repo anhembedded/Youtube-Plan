@@ -35,6 +35,7 @@ gantt
     EPIC-001C3 3D Map & Visual Spike      :active,      c3, after c2, 1d
     EPIC-001C5 Pilot brief va doi chieu S-2:done,     c5, after c3, 1d
     EPIC-001C4 Assembly & Timebox Audit   :active,    c4, after c5, 1d
+    EPIC-001C6 Rescore niches (CR-22)     :active,    c6, 2026-11-03, 1d
     Gate 3 approval                       :milestone, g3, after c4, 0d
 
     section Gate 4 Plan
@@ -58,6 +59,7 @@ gantt
 | [EPIC-001C3](incomplete/EPIC-001C3_pilot-map-visual.md) | De-risk — Sa bàn 3D & Visual AI (Spike S-3) | `claude/great-albattani-6cukhy` | 🔴 | 🟡 In progress (mở lại) | — |
 | [EPIC-001C5](completed/EPIC-001C5_pilot-brief-and-script-audit.md) | De-risk — Pilot brief và đối chiếu kịch bản S-2 | `claude/great-albattani-6cukhy` | 🟠 | 🟢 Done | 2026-11-03 |
 | [EPIC-001C4](incomplete/EPIC-001C4_pilot-assembly-timebox.md) | De-risk — Dựng phim, đo đạc C3 & audit YouTube (Spikes S-4, S-5) | `claude/great-albattani-6cukhy` | 🔴 | 🟡 In progress | — |
+| [EPIC-001C6](incomplete/EPIC-001C6_rescore-niches-visual-cost.md) | Discover — Chấm lại ngách theo CR-22 | `claude/great-albattani-6cukhy` | 🔴 | 🔵 Ready | — |
 | EPIC-001D | Plan — Milestones & roadmap | — | 🟡 | 🔵 Planned | — |
 
 ---
@@ -66,6 +68,7 @@ gantt
 
 | Ngày | Hạng mục | Sự kiện và Kết quả |
 | :--- | :--- | :--- |
+| 2026-11-03 | EPIC-001C6 | Owner đề nghị quay lại chọn ngách vì không có toạ độ; ghi D-010, thêm CR-22 vào Discover, lập EPIC-001C6. |
 | 2026-11-03 | EPIC-001C5 | Owner duyệt Pilot brief; lập Clip-Spec (chi tiết ba clip). Task hoàn thành. |
 | 2026-11-03 | EPIC-001C5 | Owner chỉ ra chưa có quy trình làm video; lập EPIC-001C5 (pilot brief, đối chiếu S-2). Ghi D-007 (độ dài pilot 13–15 phút) và Q-015 (TRF-3). |
 | 2026-11-02 | EPIC-001C1 | Owner duyệt vụ Bạch Ngân (D-005); lập S-1 v3, 37 dòng dữ kiện có nguồn; chờ owner đối chiếu bản gốc. |

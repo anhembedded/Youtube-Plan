@@ -437,6 +437,16 @@ Chi tiết quy chuẩn tuân thủ chính sách nền tảng xem tại [YouTube-
 | DS-12 | Bộ công cụ sản xuất đa phương thức AMN-1 (DeepSeek trích xuất fact + Claude viết script + ElevenLabs voice + Google Earth Studio 3D map + DaVinci Resolve) được đề xuất với chi phí ước tính $12,5–$53/tháng (Benchmark §9, một phần là ước tính) và quỹ thời gian <= 14h/tuần là mục tiêu; chưa được kiểm chứng, chờ số đo ở De-risk (S-4). | Giải quyết bài toán G4 và định hình hạn mức C2; sẵn sàng làm pilot video trong De-risk. | Nghiên cứu benchmark AI-Tools-Benchmark.md & SRC-26 đến SRC-30 |
 | DS-13 | Quy chuẩn chuyển hóa 4 lớp, kỷ luật 3 nguồn tài nguyên sạch và cẩm nang từ khóa dã ngoại nhằm giảm rủi ro Reused Content và Copyright Strike và hỗ trợ giữ Đô la Xanh; không bảo đảm tuyệt đối, kết quả thật chỉ có ở S-5. | Hoàn thành rà soát chính sách C5, A1, A2, R-2; sẵn sàng áp dụng vào kịch bản Pilot. | Nghiên cứu YouTube-Policies-Compliance.md, SRC-5, SRC-6, SRC-8, SRC-21 |
 | DS-14 | Ngách dự phòng kiểu "án Châu Á" (như AMN-2, ví dụ kênh Tra Án mà owner nêu 2026-11-03): chưa đủ bằng chứng để chọn; mình không đọc được trang kênh (YouTube chỉ trả tên), nên chưa biết ngôn ngữ, số liệu hay cách làm của kênh đó. Rủi ro riêng so với AMN-1: người thật bị nêu tên (nạn nhân, nghi phạm), chính sách bạo lực và "emotionally manipulative formulas" (SRC-5, SRC-21), tin vụ án do AI bịa (một bản tin năm 2025 chỉ qua kết quả tìm kiếm, chưa mở). Ưu điểm: dùng được cùng quy trình, công cụ và cách lập bảng dữ kiện. Đề xuất: giữ AMN-1 làm chính; dự phòng gần nhất là cùng ngách nhưng khác vụ (có báo cáo chính thức); chỉ mở De-risk cho ngách án khi có điều kiện chuyển (xem AMN-2 và Plan). | Giữ nguyên tắc làm nhỏ trước, không mở ngách thứ hai khi chưa có lý do đo được; cần kênh mẫu được owner xem và ghi lại nguồn của họ | Quan sát của owner 2026-11-03; SRC-5, SRC-21 |
+| DS-15 | Chi phí hình ảnh mỗi video chưa từng được đo: con số "6–8 giờ mỗi video, bản đồ 3D" của D-002 dựa trên SRC-24 (chưa kiểm chứng). Pilot Baiyin cho thấy ngược lại ở một điểm: không có toạ độ chính xác thì không dựng được CAM-2, CAM-3. | Điểm 9,25/10 của AMN-1 chưa có tiêu chí chi phí hình ảnh đã đo; mở lại việc chấm ngách ở phạm vi hẹp ([D-010](../../../Decisions/D-010_reopen-niche-choice-on-visual-cost.md)). | Quan sát của owner 2026-11-03; D-002; D-009 |
+
+
+### 9.1 Tiêu chí bổ sung CR-22 (mở lại chấm ngách, D-010)
+
+| ID | Tiêu chí | Đơn vị và ngưỡng | Cách đo |
+| :--- | :--- | :--- | :--- |
+| CR-22 | Chi phí hình ảnh mỗi video khi không có toạ độ chính xác và không dùng ảnh hay video của bên thứ ba | Giờ và USD mỗi video; ngưỡng: tổng thời gian cả video vẫn trong C3 (14 giờ/tuần) và chi phí trong C2, cả hai `TODO → Plan phase` | Dựng thử một đoạn 2 phút cho mỗi ngách (AMN-1, AMN-2, DS-14), owner ghi giờ thật; nhân suy ra cả video chỉ là ước tính, ghi rõ là ước tính |
+
+Tiêu chí này được thêm sau khi các ngách đã được chấm; điểm cũ (AMN-1 9,25; AMN-2 9,00) không có tiêu chí này nên không so sánh trực tiếp. Việc chấm lại do [EPIC-001C6](../../../../Tasks/epics/EPIC-001_project-start/incomplete/EPIC-001C6_rescore-niches-visual-cost.md) thực hiện.
 
 ---
 
