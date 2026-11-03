@@ -1,6 +1,6 @@
 # Pilot brief — video số 01 (vụ Bạch Ngân 2021)
 
-- **Version:** 0.1, 2026-11-03 | **Thuộc task:** [EPIC-001C5](../../../../Tasks/epics/EPIC-001_project-start/incomplete/EPIC-001C5_pilot-brief-and-script-audit.md) | **Gate:** De-risk (Gate 3)
+- **Version:** 0.1, 2026-11-03, **owner đã duyệt** (chat 2026-11-03) | **Thuộc task:** [EPIC-001C5](../../../../Tasks/epics/EPIC-001_project-start/completed/EPIC-001C5_pilot-brief-and-script-audit.md) | **Gate:** De-risk (Gate 3)
 - **Cách dùng:** đây là bản yêu cầu chung cho kịch bản [S-2](S2_pilot-script-voice.md), hình ảnh [S-3](S3_pilot-map-visual.md), dựng phim [S-4](S4_pilot-assembly-timebox.md) và kiểm tra trước khi đăng [S-5](S5_youtube-studio-audit.md). Mỗi yêu cầu giữ ID gốc và dẫn link, không chép lại nội dung. Quy trình sản xuất thật (DL2 trong Clarify) viết sau pilot, từ những gì pilot cho thấy.
 
 ## At a glance
@@ -11,6 +11,7 @@
 | Objective | Một bản yêu cầu ngắn, mỗi yêu cầu có nguồn và cách kiểm, kèm bảng đối chiếu S-2 và S-3 |
 | Not done | Quy trình sản xuất đầy đủ (DL2); tiêu đề và hình thu nhỏ cuối cùng; nhạc nền; ảnh và clip thật |
 | Done when | Mọi yêu cầu ở §2 có trạng thái; chỗ thiếu có việc cần làm; owner duyệt |
+| Waiting for | Owner dựng clip theo [Clip-Spec](Clip-Spec.md); đọc thời lượng audio |
 | Next | Làm các việc ở §8; sau pilot, viết DL2 |
 
 ## 1. Khán giả và lời hứa

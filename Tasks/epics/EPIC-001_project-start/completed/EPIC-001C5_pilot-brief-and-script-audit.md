@@ -1,11 +1,11 @@
 # EPIC-001C5 — De-risk: Pilot brief và đối chiếu kịch bản S-2 với các yêu cầu đã có
 
-**Status:** 🟡 In progress: brief v0.1 đã viết (2026-11-03), chờ owner duyệt và các việc ở brief §6
+**Status:** ✅ Done (2026-11-03): Pilot brief v0.1 được owner duyệt ("duyệt brief"); các việc thực thi còn lại ở brief §6 thuộc EPIC-001C3 và EPIC-001C4
 **Risk:** 🟠 — Nếu không có brief, kịch bản và hình ảnh của pilot không được viết theo cùng một bộ yêu cầu; pilot có thể đo sai thứ cần đo
 **Size:** S — Một tài liệu 1 đến 2 trang và một bảng đối chiếu
 **Epic:** [EPIC-001](../README.md)
 **Gate:** De-risk (Gate 3)
-**Depends on:** [EPIC-001C3](EPIC-001C3_pilot-map-visual.md); ảnh hưởng [EPIC-001C2](EPIC-001C2_pilot-script-voice.md) và [EPIC-001C4](EPIC-001C4_pilot-assembly-timebox.md)
+**Depends on:** [EPIC-001C3](../incomplete/EPIC-001C3_pilot-map-visual.md); ảnh hưởng [EPIC-001C2](../incomplete/EPIC-001C2_pilot-script-voice.md) và [EPIC-001C4](../incomplete/EPIC-001C4_pilot-assembly-timebox.md)
 
 ---
 
@@ -30,7 +30,7 @@ Owner chỉ ra (2026-11-03): **chưa có quy trình làm video.** Kịch bản S
 1. (Bỏ) Không hỏi ý muốn của owner: quyết định dựa trên bằng chứng (chat 2026-11-03).
 2. Trợ lý gom yêu cầu vào brief; mỗi yêu cầu giữ ID gốc, không chép lại nội dung, chỉ dẫn link.
 3. Đối chiếu S-2 và S-3, sửa kịch bản hoặc ghi lý do; nếu kịch bản đổi nhiều thì giọng đọc cần tạo lại một phần (owner còn khoảng 34.000 credit; chi phí tính ở D-006).
-4. Owner duyệt brief.
+4. Owner duyệt brief (đã duyệt 2026-11-03).
 
 ## 4. Notes
 - Ghi nhận 2026-11-03 theo yêu cầu của owner để việc này không bị quên.

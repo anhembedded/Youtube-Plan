@@ -1,6 +1,6 @@
 # D-007 — Video pilot dài khoảng 12–15 phút, trong khuôn khổ định dạng long-form của D-002 (cập nhật 2026-11-03)
 
-- **Scope:** Project ([EPIC-001C5](../../Tasks/epics/EPIC-001_project-start/incomplete/EPIC-001C5_pilot-brief-and-script-audit.md), Gate 3 De-risk)
+- **Scope:** Project ([EPIC-001C5](../../Tasks/epics/EPIC-001_project-start/completed/EPIC-001C5_pilot-brief-and-script-audit.md), Gate 3 De-risk)
 - **Date:** 2026-11-03
 - **Status:** Accepted (quyết định mức B: trợ lý chọn, ghi lại và báo owner; owner có thể bác bỏ)
 - **Decided by:** Trợ lý, dựa trên yêu cầu của owner (*"mở rộng kịch bản S-2 lên 13-15 phút đi"*, chat 2026-11-02) và D-002

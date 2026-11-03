@@ -13,6 +13,8 @@
 
 ## 1. Ba góc máy bản đồ
 
+> **Chi tiết từng clip (độ dài, tham số camera, toạ độ ước lượng, các bước làm, cách kiểm) nằm ở [Clip-Spec](Clip-Spec.md).** Bảng dưới đây là tóm tắt.
+
 Chỉ dùng ba góc máy dựng sẵn để tránh bẫy sa đà chi tiết (TR-07). Độ cao địa hình lấy từ S-1 v3; **độ cao camera và toạ độ là tham số thiết kế, chưa thử trong Google Earth Studio**.
 
 | Mã | Góc máy | Địa điểm và độ cao tham chiếu | Dùng ở | Tham số camera |

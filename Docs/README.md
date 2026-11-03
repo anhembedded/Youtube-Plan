@@ -32,6 +32,7 @@
 | [Spike S-4 (Pilot Assembly & Timebox)](Project-Management/Initiation-phase/De-risk/S4_pilot-assembly-timebox.md) | 3 De-risk | Protocol Ready (v2 cho vụ Bạch Ngân) — chờ owner bấm giờ |
 | [Spike S-5 (YouTube Studio Audit)](Project-Management/Initiation-phase/De-risk/S5_youtube-studio-audit.md) | 3 De-risk | Protocol Ready (v2 cho vụ Bạch Ngân) — chờ file MP4 |
 | [Pilot brief (video số 01)](Project-Management/Initiation-phase/De-risk/Pilot-Brief.md) | 3 De-risk | 0.1: yêu cầu chung cho S-2 đến S-5, kèm đối chiếu; chờ owner duyệt |
+| [Đặc tả ba clip bản đồ 3D](Project-Management/Initiation-phase/De-risk/Clip-Spec.md) | 3 De-risk | 0.1: thiết kế chi tiết CAM-1..3; toạ độ CP là ước lượng (A7) |
 | Plan | 4 Plan | Chưa bắt đầu |
 | [Project-Process](Project-Process/Thinking%20New%20project.md) | The method | Tài liệu tham chiếu |
 | [Board](../Tasks/README.md) | The work | Live |
@@ -46,6 +47,7 @@
 | 2026-11-02 | Phê duyệt nghiệm thu Gate 2 (Discover Phase) và cho phép chuyển sang Gate 3 (De-risk) | The owner | *"đánh ID vào ní, tui duyệt, sau đó làm gate 3"* (chat, 2026-11-02) |
 | 2026-11-03 | Thêm động cơ MV-4 (bài học cho khán giả) vào Clarify: P4, O4, AC5, A6 (thay đổi tiêu chí nghiệm thu) | The owner | *"thêm MV-4 vào Clarify"* (chat, 2026-11-03) |
 | 2026-11-03 | Duyệt danh sách kiểm tra bài học L-1 đến L-5 cho AC5 ([System Thinking §3.4](Project-Management/Initiation-phase/Discover/System-Thinking.md)); chưa cần sửa đoạn kết của S-2 | The owner | *"duyệt L-1 đến L-5, chưa cần sửa đoạn kết"* (chat, 2026-11-03) |
+| 2026-11-03 | Duyệt Pilot brief v0.1 (Gate 3, EPIC-001C5) | The owner | *"duyệt brief"* (chat, 2026-11-03) |
 
 Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nhất của owner (Clarify C7).
 
@@ -95,6 +97,7 @@ Nhật ký toàn bộ giả định của dự án. Chi tiết nằm trong tài 
 | A4 | Quy trình dịch thuật và trích xuất dữ kiện bằng LLM giữ được độ chính xác tuyệt đối về thông số kỹ thuật, địa danh địa lý, thuật ngữ y khoa/sinh tồn và trình tự thời gian từ hồ sơ tiếng Trung, không bị hallucination số liệu | [Clarify §5.2](Project-Management/Initiation-phase/Clarify/Clarify.md#52-assumptions) | Discover (EPIC-001B3 benchmark LLM kèm bảng Fact-Extraction), De-risk (kiểm duyệt dữ kiện pilot) | **False** (2026-11-02): bảng S-1 do LLM lập mâu thuẫn với báo chí (S-1 §6); mọi dữ kiện sự vụ phải có nguồn kèm link do người đối chiếu |
 | A5 | Channel mới ngách AMN-1 có thể đạt ngưỡng điều kiện bật kiếm tiền (từ 2027-02-01: 8.000 watch hours hoặc 20M Shorts views) nhờ thời lượng 15–20 phút/video và tỷ lệ giữ chân cao | [Clarify §5.2](Project-Management/Initiation-phase/Clarify/Clarify.md#52-assumptions) | Nắm rõ các ngưỡng (SRC-3, SRC-4) & benchmark đối thủ (SRC-24); số liệu thực tế từ pilot và tăng trưởng kênh | Open |
 | A6 | Khán giả muốn rút ra bài học áp dụng được (MV-4) ngoài việc thỏa mãn tò mò, và điều này tăng thời gian xem hoặc khả năng quay lại | [Clarify §5.2](Project-Management/Initiation-phase/Clarify/Clarify.md#52-assumptions) | Đọc bình luận và biểu đồ giữ chân của video thử (SRC-56) | Open |
+| A7 | Vị trí các điểm trên tuyến suy ra từ ảnh bản đồ tuyến (SRC-53) với giả định bắc ở trên và xuất phát tại điểm gốc thôn Long Loan; sai số khoảng 2 km | [Clarify §5.2](Project-Management/Initiation-phase/Clarify/Clarify.md#52-assumptions) | Bay tới điểm trong Earth Studio và kiểm địa hình (CP2 thấp ở mép sông, CP3 cao trên sườn) và độ cao mặt đất; chi tiết ở [Clip-Spec §2](Project-Management/Initiation-phase/De-risk/Clip-Spec.md) | Open |
 
 ## 7. Source register
 Bản lưu của các nguồn có link (tải 2026-11-03, kèm hash) nằm ở [Evidence](Evidence/README.md); các nguồn không tải được ghi ở đó.

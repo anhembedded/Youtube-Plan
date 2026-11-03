@@ -1,6 +1,6 @@
 # D-008 — Định nghĩa lại TRF-3: từ "bệnh học sinh tồn" thành "phân tích nguyên nhân có nguồn, mỗi video một góc khác"
 
-- **Scope:** Project ([EPIC-001C5](../../Tasks/epics/EPIC-001_project-start/incomplete/EPIC-001C5_pilot-brief-and-script-audit.md), Gate 3 De-risk)
+- **Scope:** Project ([EPIC-001C5](../../Tasks/epics/EPIC-001_project-start/completed/EPIC-001C5_pilot-brief-and-script-audit.md), Gate 3 De-risk)
 - **Date:** 2026-11-03
 - **Status:** Accepted (quyết định mức B, dựa trên bằng chứng; owner dặn quyết định phải dựa trên bằng chứng, không hỏi ý muốn, chat 2026-11-03)
 - **Answers:** Q-015
