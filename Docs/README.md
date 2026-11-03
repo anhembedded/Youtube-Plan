@@ -16,7 +16,12 @@
 | [Approach](Project-Management/Initiation-phase/Approach.md) | 1 Clarify | 0.6 Baseline |
 | [Stakeholders](Project-Management/Stakeholders.md) | 1 Clarify | Draft |
 | [Vocabulary](VOCABULARY/README.md) | All | Draft |
-| [Discover](Project-Management/Initiation-phase/Discover/Discover.md) | 2 Discover | 0.9 Đã rà soát 2026-11-03: dữ kiện dựa trên nguồn ⚠️ là Assumption; điểm ma trận là nhận định chủ quan |
+| [Discover](Project-Management/Initiation-phase/Discover/Discover.md) | 2 Discover | 1.0 Tài liệu tổng kết: câu hỏi, nơi trả lời, sổ phát hiện DS; chi tiết ở Frameworks/ và Research/ |
+| [Thị trường, thể loại, ngách trong ngách (2026-11-02)](Project-Management/Initiation-phase/Discover/Research/Market-and-Genres-2026-11-02.md) | 2 Discover | 1.0 Chuyển từ Discover §1, §2; lịch sử |
+| [Bẫy thất bại (ba bẫy hệ thống, TR-1 đến TR-5)](Project-Management/Initiation-phase/Discover/Frameworks/Failure-Traps.md) | 2 Discover | 1.0 Chuyển từ Discover §2.4, §4 |
+| [Đối thủ và khởi động](Project-Management/Initiation-phase/Discover/Research/Competitors-and-Cold-Start.md) | 2 Discover | 1.0 Chuyển từ Discover §3 |
+| [Strategy 1 và 2](Project-Management/Initiation-phase/Discover/Research/Strategy-Original-vs-Churn-and-Burn.md) | 2 Discover | 1.0 Chuyển từ Discover §5 |
+| [Tín hiệu tăng trưởng](Project-Management/Initiation-phase/Discover/Research/Growth-Signals.md) | 2 Discover | 1.0 Chuyển từ Discover §7 |
 | [AMN-1 Extreme Survival](Niches/AMN-1_Extreme-Survival/Niche.md) | 2 Discover (Sourcing Spike) | 1.1 Đã rà soát: số liệu SRC-24 là Assumption |
 | [AMN-2 Dark Investigative](Niches/AMN-2_Dark-Asian-Investigative/Niche.md) | 2 Discover (Sourcing Spike) | 1.1 Đã rà soát; không được chọn (D-002) |
 | [System Thinking](Project-Management/Initiation-phase/Discover/Frameworks/System-Thinking.md) | 2 Discover | 2.1 Đã rà soát: gỡ diễn đạt tuyệt đối |

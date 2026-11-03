@@ -6,7 +6,7 @@
 | Điểm Ma trận 5 Trụ cột | **9.25 / 10 (Hạng 1 — Quán quân Chiến lược)** |
 | Thị trường Mục tiêu | Global Tier 1 (Mỹ, Anh, Canada, Úc — Ngôn ngữ: Tiếng Anh) |
 | Lợi thế Cốt lõi | Mỏ tư liệu sinh tồn tiếng Trung độc quyền + chủ đề có thể ít bị giới hạn quảng cáo (giả định) + Visual thiên nhiên tối ưu cho AI |
-| Tài liệu Cha | [Discover §2.5](../../Project-Management/Initiation-phase/Discover/Discover.md#25-bàn-mổ-xẻ-2-nhóm-micro-niches-thuần-phương-tây-vs-bất-đối-xứng-xuyên-biên-giới) & [System Thinking](../../Project-Management/Initiation-phase/Discover/Frameworks/System-Thinking.md) |
+| Tài liệu Cha | [Discover §2.5](../../Project-Management/Initiation-phase/Discover/Research/Market-and-Genres-2026-11-02.md#25-bàn-mổ-xẻ-2-nhóm-micro-niches-thuần-phương-tây-vs-bất-đối-xứng-xuyên-biên-giới) & [System Thinking](../../Project-Management/Initiation-phase/Discover/Frameworks/System-Thinking.md) |
 
 ---
 

@@ -1,6 +1,6 @@
 # Bộ tiêu chí chọn ngách (nguồn duy nhất)
 
-**Phiên bản:** 1.0 (2026-11-03) · **Thay cho:** các tiêu chí rải rác ở [Discover §2.6](../Discover.md) (ma trận 5 trụ cột), [Discover §9.1](../Discover.md) (CR-22), [Niche-Red-Team §4](../Research/Niche-Red-Team.md) (CR-23, CR-24) và [Demand-Criteria](Demand-Criteria.md) (CR-30 đến CR-37)
+**Phiên bản:** 1.0 (2026-11-03) · **Thay cho:** các tiêu chí rải rác ở [ma trận 5 trụ cột cũ](../Research/Market-and-Genres-2026-11-02.md), Discover §9.1 cũ (CR-22), [Niche-Red-Team §4](../Research/Niche-Red-Team.md) (CR-23, CR-24) và [Demand-Criteria](Demand-Criteria.md) (CR-30 đến CR-37)
 
 ## At a glance
 | | |
@@ -16,7 +16,7 @@
 | :--- | :--- | :--- | :--- |
 | CR-36 | An toàn chính sách và người thật | Không phụ thuộc nội dung không có quảng cáo (bạo lực gây sốc, kể cả lời kể, SRC-73), không bị coi là made for kids (SRC-86, SRC-95), không rập khuôn (SRC-5); không gây hại người thật còn sống (R-9) | Chính sách YouTube; ngách án |
 | CR-35 | Hình không cần dữ liệu khó | Không cần toạ độ chính xác hay tư liệu chưa có giấy phép; đo bằng CR-22 | AMN-1 bị bỏ (D-011) |
-| CR-40 | Remake, không copy | Câu chuyện chỉ là ý; kịch bản và hình là của mình; không phải chiếu clip của người khác để kể được (Clarify C1; [Discover §5](../Discover.md), Strategy 1) | Quy tắc gốc của dự án; hướng react, reup |
+| CR-40 | Remake, không copy | Câu chuyện chỉ là ý; kịch bản và hình là của mình; không phải chiếu clip của người khác để kể được (Clarify C1; [Strategy 1](../Research/Strategy-Original-vs-Churn-and-Burn.md)) | Quy tắc gốc của dự án; hướng react, reup |
 | CR-41 | Owner kiểm chứng được nguồn | Nguồn chính bằng ngôn ngữ owner đọc được (tiếng Việt, tiếng Anh), hoặc phần không đọc được nhỏ và có trợ lý đối chiếu (R-8, Q-006) | Ngách lịch sử Trung Quốc, mạng Trung Quốc |
 
 ### Lớp 1 — Phân biệt: chọn giữa các ứng viên qua cổng
@@ -40,8 +40,8 @@
 
 ### Lớp 3 — Phản chứng (bắt buộc trước khi đề xuất)
 1. **Ba câu hỏi bác bỏ:** video số 50 lấy nguyên liệu ở đâu; khán giả có nhờn sau 3 video không; biến số nào bị bỏ sót có thể giết ngách.
-2. **Ba bẫy hệ thống** ([Discover §2.4](../Discover.md)): đứt nguồn, nhờn cảm xúc, mất lợi thế bất đối xứng.
-3. **Năm bẫy chết người TR-1 đến TR-5** ([Discover §4](../Discover.md)): kiểm cho định dạng của ngách, ghi cách phòng.
+2. **Ba bẫy hệ thống** ([Failure-Traps](Failure-Traps.md)): đứt nguồn, nhờn cảm xúc, mất lợi thế bất đối xứng.
+3. **Năm bẫy chết người TR-1 đến TR-5** ([Failure-Traps](Failure-Traps.md)): kiểm cho định dạng của ngách, ghi cách phòng.
 
 ## 2. Cách chấm và ghi kết quả
 - Mỗi ô một mức: ✅ đạt, 🟡 một phần hoặc có rủi ro, ❌ không đạt, ❔ chưa đo. Ô dựa trên số đo phải có nguồn; ô dựa trên nhận định ghi là nhận định.
