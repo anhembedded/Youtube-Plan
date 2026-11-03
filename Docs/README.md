@@ -22,6 +22,7 @@
 | [System Thinking](Project-Management/Initiation-phase/Discover/System-Thinking.md) | 2 Discover | 2.1 Đã rà soát: gỡ diễn đạt tuyệt đối |
 | [AI Tools Benchmark](Project-Management/Initiation-phase/Discover/AI-Tools-Benchmark.md) | 2 Discover | 2.2 Giá đã kiểm tra lại; các đánh giá chất lượng chưa đo |
 | [YouTube Policies Compliance](Project-Management/Initiation-phase/Discover/YouTube-Policies-Compliance.md) | 2 Discover | 1.1 Sửa điều khoản Earth Studio và Midjourney theo nguồn đã đọc |
+| [CR-22 Đề bài đoạn thử 2 phút](Project-Management/Initiation-phase/Discover/CR-22_Visual-Cost-Test.md) | 2 Discover (mở lại, D-010) | 0.1 Đề bài; bảng kết quả để trống |
 | [Evidence (bản lưu các trang nguồn)](Evidence/README.md) | Mọi gate | Bản tải ngày 2026-11-03 của các nguồn có link, kèm hash; chỉ để kiểm chứng |
 | [Case Studies](Case-Studies/CS-001_avoiding-tool-first-thinking-trap.md) | Portfolio / Phỏng vấn | CS-001 & CS-002 Hoàn thành |
 | [De-risk](Project-Management/Initiation-phase/De-risk/De-risk.md) | 3 De-risk | 0.2 In progress |
