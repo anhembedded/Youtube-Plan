@@ -15,6 +15,7 @@
 | [AMN-4_Chinese-History-Retold](AMN-4_Chinese-History-Retold/Niche.md) | Lịch sử Trung Quốc kể lại (chính sử, chương chưa có tiếng Anh) | [EPIC-002](../../Tasks/epics/EPIC-002_discover-chinese-history/README.md) | Discover tạm dừng; số đo cho thấy ngách đông |
 | [AMN-5_Vietnamese-Legends-for-Sleep](AMN-5_Vietnamese-Legends-for-Sleep/Niche.md) | Truyền thuyết và truyện cổ Việt Nam kể cho người lớn nghe trước khi ngủ | [EPIC-003](../../Tasks/epics/EPIC-003_discover-vietnamese-legends-sleep/README.md) | Đang làm Discover (ứng viên 1) |
 | [AMN-6_Asia-Through-Old-Travelogues](AMN-6_Asia-Through-Old-Travelogues/Niche.md) | Việt Nam và Trung Hoa qua du ký cổ | Chưa tạo | Chờ (ứng viên 2, làm sau AMN-5) |
+| [AMN-7_Vietnam-War-for-Sleep](AMN-7_Vietnam-War-for-Sleep/Niche.md) | Chiến tranh Việt Nam kể chậm để nghe trước khi ngủ | Chưa tạo | Mới sàng lọc; chờ owner quyết có làm Discover kỹ |
 | (chưa có thư mục) | AMN-3 Oriental Rules Horror, Zhihu Drama, MN-1, MN-2, MN-3 | — | Đã chấm thấp hơn hoặc bị bác ở [Discover §2.6](../Project-Management/Initiation-phase/Discover/Discover.md) |
 | (chưa có thư mục) | Ngách dự phòng kiểu "án Châu Á" (DS-14) | — | Chưa đủ bằng chứng; xem DS-14 trong Discover |
 
@@ -39,6 +40,7 @@
 | N1 Video dài để ngủ (lịch sử, truyện) | Trợ lý, 2026-11-03 | Sàng lọc: định dạng lớn lên cùng AI, đông kênh AI; ngách truyện Việt và Trung để ngủ còn ít | [Sàng lọc §2.7](../Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md) |
 | AMN-5 Truyện cổ Việt Nam để nghe trước khi ngủ (ghép §2.6 và N1) | Owner chọn, 2026-11-03 | Ứng viên 1, đang Discover (EPIC-003) | [Niche.md](AMN-5_Vietnamese-Legends-for-Sleep/Niche.md) |
 | AMN-6 Việt Nam và Trung Hoa qua du ký cổ (N6) | Owner chọn, 2026-11-03 | Ứng viên 2, chờ | [Niche.md](AMN-6_Asia-Through-Old-Travelogues/Niche.md) |
+| AMN-7 Chiến tranh Việt Nam để nghe trước khi ngủ | Owner, 2026-11-03 | Sàng lọc: nhu cầu và hình tốt, đông, rủi ro chính trị chưa đo | [Sàng lọc §2.8](../Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md) |
 | N2 Câu chuyện một hiện vật bảo tàng | Trợ lý, 2026-11-03 | Sàng lọc: nhu cầu cao, kênh lớn có sẵn; góc hiện vật Trung, Việt chưa đo | [Sàng lọc §2.7](../Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md) |
 | N3 Nguồn gốc chữ Hán | Trợ lý, 2026-11-03 | Sàng lọc: không hợp (kênh học tiếng chiếm, owner không đọc tiếng Trung) | [Sàng lọc §2.7](../Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md) |
 | N4 Nguồn gốc thành ngữ | Trợ lý, 2026-11-03 | Sàng lọc: cung mỏng, hợp Shorts hơn | [Sàng lọc §2.7](../Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md) |

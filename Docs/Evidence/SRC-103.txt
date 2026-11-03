@@ -1,0 +1,227 @@
+URL: https://www.youtube.com/results?hl=en&gl=US&search_query=<query>
+Retrieved: 2026-11-03
+Note: 11 truy vấn về chiến tranh Việt Nam và video ngủ chủ đề chiến tranh; truy vấn "Vietnam War North Vietnamese soldier story" trả 0 kết quả ở lần đầu, chạy lại được 16; công cụ .github/scripts/youtube_search.py; kết quả bị cá nhân hóa.
+Truy vấn:
+Vietnam War for sleep
+Vietnam War history to fall asleep to
+military history for sleep
+World War 2 history for sleep
+Vietnam War documentary
+Vietnam War from the Vietnamese perspective
+Vietnam War North Vietnamese soldier story
+Battle of Dien Bien Phu documentary
+Ho Chi Minh trail documentary
+Tet Offensive documentary
+North Vietnamese soldier memoir
+---
+query	rank	title	length	channel	views	published	id
+Vietnam War for sleep	1	The Vietnam War Explained Slowly and Calmly | Relaxing History for Sleep | No Adverts	2:36:41	Sleepy History Channel	94,430 views	8mo ago	-ASJBiDkIAE
+Vietnam War for sleep	2	Vietnam War from the North Vietnamese Perspective | war history for sleep	1:46:00	war historian sleepy	29,587 views	11mo ago	fO_LoZZhqBk
+Vietnam War for sleep	3	Vietnam War Stories Told to the Sound of Rain | Relax and Fall Asleep Quickly Vol. 4 | Black Screen	3:33:34	War Stories For Sleeping	1,172 views	1y ago	asy4uwKNZQM
+Vietnam War for sleep	4	The Complete History of the Vietnam War | Sleep Documentary | Relaxing History	1:08:23	The Quiet Conquest	2,491 views	1y ago	w1JFxNWAZZ4
+Vietnam War for sleep	5	What Really Happened at Vietnam’s Hamburger Hill? | war history for sleep	3:00:26	war historian sleepy and Historian Sleepy	144,810 views	10mo ago	BsODgPW_4fU
+Vietnam War for sleep	6	How Grunts Slept in Vietnam — and Why Some Never Slept Right Again	19:31	The Quartermaster Files and The Footlocker Files	18,209 views	3mo ago	3tzcZ8bTf-A
+Vietnam War for sleep	7	What It Was REALLY Like to Be a Navy SEAL in the Vietnam War | History For Sleep	2:27:07	History For Lunatics by Daniel	16,126 views	1y ago	pVdVNtYLaAI
+Vietnam War for sleep	8	Boring History For Sleep | Why You Wouldn't Last a Day in the Vietnam War and more	2:49:27	Forgotten Vietnam	237 views	4mo ago	s6j0DxrchRI
+Vietnam War for sleep	9	What It Was Really Like to Be a Sniper in the Vietnam War | History For Sleep	2:26:37	History For Lunatics by Daniel	19,755 views	1y ago	pBuh0Y65xLA
+Vietnam War for sleep	10	What It Was REALLY Like to Be a U.S. Green Beret in the Vietnam War | History For Sleep	2:59:01	History For Lunatics by Daniel	6,152 views	1y ago	wcR3t6tLrxA
+Vietnam War for sleep	11	Fall Asleep to the ENTIRE History of the Vietnam War (1955–1975) | Calm War Documentary	3:01:01	Lullaby of empires	1,065 views	1y ago	U-L41rroztY
+Vietnam War for sleep	12	The Vietnam War Explained	40:45	Mr. Beat	2,754,383 views	2y ago	LwQRfckSANI
+Vietnam War for sleep	13	Fall Asleep To | The ENTIRE 77-Day Siege of Khe Sanh	2:01:24	The Long Watch	188,736 views	3mo ago	Xzeqotpfp30
+Vietnam War for sleep	14	2 Hours Of Facts About The Vietnam War	2:08:49	War Stories	82,007 views	1y ago	mCFBoLBlr-c
+Vietnam War for sleep	15	Fall Asleep To | A Day in the Life of a Vietnam Grunt | War Documentary	2:02:09	pruittbailey2	1,567 views	1mo ago	dXoMeYza_0g
+Vietnam War for sleep	16	Fall Asleep To | The Deadliest American Unit of the Vietnam War | MACV-SOG | Vietnam Documentary	2:38:00	pruittbailey2	704 views	2mo ago	5VG84c_HXdw
+Vietnam War for sleep	17	Fall Asleep to the ENTIRE History of the Vietnam War | Cold War Documentary	3:42:08	Historic Feed	11,074 views	1y ago	nBHNhIuzEwE
+Vietnam War for sleep	18	Fall Asleep To | The ENTIRE 26-Day Battle of Hue | Vietnam War Documentary	1:51:36	pruittbailey2	462 views	2mo ago	WGMiJMJNCV4
+Vietnam War for sleep	19	Vietnam Sleep Setup: Simple Survival in the Jungle #vietnamwar #survival #army #militaryhistory	1:50	Eager Beaver Outdoors	27,715 views	1y ago	KFObmkWF3hk
+Vietnam War for sleep	20	The Vietnam War Explained In 2 Hours	2:09:26	All Out Warfare	281,040 views	1y ago	aIo1YLSlca0
+Vietnam War history to fall asleep to	1	The Vietnam War Explained Slowly and Calmly | Relaxing History for Sleep | No Adverts	2:36:41	Sleepy History Channel	94,430 views	8mo ago	-ASJBiDkIAE
+Vietnam War history to fall asleep to	2	Vietnam War from the North Vietnamese Perspective | war history for sleep	1:46:00	war historian sleepy	29,587 views	11mo ago	fO_LoZZhqBk
+Vietnam War history to fall asleep to	3	Fall Asleep to the ENTIRE History of the Vietnam War | Cold War Documentary	3:42:08	Historic Feed	11,074 views	1y ago	nBHNhIuzEwE
+Vietnam War history to fall asleep to	4	The ENTIRE History of THE VIETNAM WAR | How Did America Lose This War? | Fall Sleep To	3:00:25	World War I Archives	77,612 views	1y ago	MYt54iiqpjE
+Vietnam War history to fall asleep to	5	The ENTIRE History of The Vietnam War | 1862 - 1975 (Documentary)	2:23:37	The Entire History	1,134,296 views	1y ago	KNQuS8GoD0o
+Vietnam War history to fall asleep to	6	What Really Happened at Vietnam’s Hamburger Hill? | war history for sleep	3:00:26	war historian sleepy and Historian Sleepy	144,810 views	10mo ago	BsODgPW_4fU
+Vietnam War history to fall asleep to	7	Fall Asleep to the ENTIRE History of the Vietnam War (1955–1975) | Calm War Documentary	3:01:01	Lullaby of empires	1,065 views	1y ago	U-L41rroztY
+Vietnam War history to fall asleep to	8	Why You’d Regret Being a Flamethrower Operator In the Vietnam War | History For Sleep	2:22:11	History For Lunatics by Daniel	1,252 views	1y ago	B1I2X9QHg-o
+Vietnam War history to fall asleep to	9	What It Was REALLY Like to Be a U.S. Green Beret in the Vietnam War | History For Sleep	2:59:01	History For Lunatics by Daniel	6,152 views	1y ago	wcR3t6tLrxA
+Vietnam War history to fall asleep to	10	What It Was REALLY Like to Be a Navy SEAL in the Vietnam War | History For Sleep	2:27:07	History For Lunatics by Daniel	16,126 views	1y ago	pVdVNtYLaAI
+Vietnam War history to fall asleep to	11	Boring History For Sleep | Why You Wouldn't Last a Day in the Vietnam War and more	2:49:27	Forgotten Vietnam	237 views	4mo ago	s6j0DxrchRI
+Vietnam War history to fall asleep to	12	Boring History for Sleep | The History of Vietnam: From Myths to Modern Times	1:15:17	Dreamy History Tales	261 views	9mo ago	tqLEUFnfLEw
+Vietnam War history to fall asleep to	13	What It Was Really Like to Be a Sniper in the Vietnam War | History For Sleep	2:26:37	History For Lunatics by Daniel	19,755 views	1y ago	pBuh0Y65xLA
+Vietnam War history to fall asleep to	14	Fall Asleep To | The Deadliest American Unit of the Vietnam War | MACV-SOG | Vietnam Documentary	2:38:00	pruittbailey2	704 views	2mo ago	5VG84c_HXdw
+Vietnam War history to fall asleep to	15	Fall Asleep To | The ENTIRE 26-Day Battle of Hue | Vietnam War Documentary	1:51:36	pruittbailey2	462 views	2mo ago	WGMiJMJNCV4
+Vietnam War history to fall asleep to	16	Fall Asleep To | A Day in the Life of a Vietnam Grunt | War Documentary	2:02:09	pruittbailey2	1,567 views	1mo ago	dXoMeYza_0g
+Vietnam War history to fall asleep to	17	Ho Chi Minh: The Peasant Who Defeated an Empire | A History Documentary	1:41:03	History After Dark	297,334 views	6mo ago	i45CUvshZ1g
+Vietnam War history to fall asleep to	18	The Complete History of the Vietnam War | Sleep Documentary | Relaxing History	1:08:23	The Quiet Conquest	2,491 views	1y ago	w1JFxNWAZZ4
+Vietnam War history to fall asleep to	19	Why You Wouldn’t Last In the Vietnam War as a U.S. Soldier | Boring History For Sleep	2:44:31	History For Lunatics by Daniel	38,797 views	1y ago	kZkNkgFrjJE
+Vietnam War history to fall asleep to	20	Nam Sense – Arthur Wiknik Jr. | Brotherhood, Survival, and the Vietnam War | Audiobook - History	10:59:56	野生大脸猫	2,151 views	2mo ago	HKww4PGQ84Q
+military history for sleep	1	The Vietnam War Explained Slowly and Calmly | Relaxing History for Sleep | No Adverts	2:36:41	Sleepy History Channel	94,430 views	8mo ago	-ASJBiDkIAE
+military history for sleep	2	Why Operation Bagration Was Germany’s Worst Defeat| war history for sleep	2:07:03	war historian sleepy and Historian Sleepy	68,035 views	10mo ago	13XKmJNC1hc
+military history for sleep	3	100 Sleepy Facts About America’s Nuclear Submarines — Fall Asleep to History — No Adverts	2:24:33	Sleepy History Channel	123,521 views	6mo ago	Ah58uaESJzc
+military history for sleep	4	The Incredible Stories of Military History | Relaxing History for Sleep	2:23:03	Sleepy History Channel	36,193 views	1y ago	01bwE2gLFhg
+military history for sleep	5	The Incredible Story of World War II Told Gently | Fall Asleep to History | No Adverts	2:00:14	Sleepy History Channel	284,888 views	1y ago	xJIM0U9yE4c
+military history for sleep	6	World War I Explained Calmly | History for Deep Sleep	2:17:41	Sleepy History Channel	40,115 views	9mo ago	jHmYNmzWwIs
+military history for sleep	7	100 Greatest Armies in History — Fall Asleep to History — No Adverts	2:31:41	Sleepy History Channel	25,625 views	2mo ago	keqvFm9BWgA
+military history for sleep	8	100 Sleepy Facts About the Cold War — Fall Asleep to History — No Adverts	2:28:01	Sleepy History Channel	65,177 views	6mo ago	ajzXBd38NXQ
+military history for sleep	9	What It Was Like to Be a Fighter Pilot in World War 2 | Boring History For Sleep	2:04:24	Historian Sleepy	60,615 views	1y ago	Vy6_Qp5YxJM
+military history for sleep	10	What Was it Really Like as a Soldier in WWI? | Sleepy History | No Ads	2:20:21	Sleepy History Channel	9,631 views	3mo ago	e74UkJId81E
+military history for sleep	11	What Really Happened at Vietnam’s Hamburger Hill? | war history for sleep	3:00:26	war historian sleepy and Historian Sleepy	144,810 views	10mo ago	BsODgPW_4fU
+military history for sleep	12	3+ Hours Of WW2 Facts To Fall Asleep To	3:25:32	Timeline - World History Documentaries	12,425,602 views	2y ago	HA-iJ7sB7m4
+military history for sleep	13	Stalingrad: The Deadliest Battle in History | war history for sleep	1:45:43	war historian sleepy	141,059 views	11mo ago	Q0hJL_dwgVk
+military history for sleep	14	Boring History For Sleep | What did WWII Soldiers Eat and more	2:12:54	Sleepless Historian	210,721 views	1y ago	QqBSI5EHyT4
+military history for sleep	15	What It Was Like To Be a Trench Soldier in WWI | war history for sleep	2:53:13	war historian sleepy and Historian Sleepy	157,678 views	10mo ago	cZv4ND_TitA
+military history for sleep	16	Why it sucked to be a soldier in Napoleon's Army | Boring History For Sleep	2:29:07	Historian Sleepy	47,204 views	1y ago	Li6uw4p1aIA
+military history for sleep	17	How did WWII Soldiers Survive Winter Without Proper Gear? | war history for sleep	2:34:59	war historian sleepy and Historian Sleepy	223,607 views	10mo ago	2A0Xe8nJ0lk
+military history for sleep	18	3+ Hours Of Astonishing WW2 Facts	3:25:32	All Out History - Premium History Documentaries 	1,078,799 views	2y ago	pCEcOj7xff4
+military history for sleep	19	100 Fascinating World War II Facts to Fall Asleep To — No Adverts	2:22:23	Sleepy History Channel	26,185 views	1mo ago	VKErGB28YHQ
+World War 2 history for sleep	1	The Incredible Story of World War II Told Gently | Fall Asleep to History | No Adverts	2:00:14	Sleepy History Channel	284,888 views	1y ago	xJIM0U9yE4c
+World War 2 history for sleep	2	World War II | Six Years That Changed the World Forever | World History	3:55:32	Bedtime & Historian 	384,460 views	8mo ago	Vut8ddhx3jc
+World War 2 history for sleep	3	3+ Hours Of WW2 Facts To Fall Asleep To	3:25:32	Timeline - World History Documentaries	12,425,602 views	2y ago	HA-iJ7sB7m4
+World War 2 history for sleep	4	4 Hours Of WW2 Facts To Fall Asleep To	4:17:03	Timeline - World History Documentaries	1,938,376 views	2y ago	PEROLnZA6p8
+World War 2 history for sleep	5	D-Day From the German Perspective | war history for sleep	1:54:06	war historian sleepy	290,063 views	1y ago	-1SlxAIZJwA
+World War 2 history for sleep	6	5+ Hours of WW2 Facts to Fall Asleep To | True War Stories	5:36:49	True War Stories 	202,083 views	2y ago	jUkZjSaq5Js
+World War 2 history for sleep	7	What Daily Life Was REALLY Like in World War II America | Boring History For Sleep	3:11:11	Calm History Tales	1,321 views	7mo ago	-UYe57i7lmw
+World War 2 history for sleep	8	Fall Asleep To | The ENTIRE History of the Eastern Front | WWII | WW2 War | Relaxing Documentary	3:46:38	Pillows of the Past	12,139 views	1y ago	8dalxq7AzZU
+World War 2 history for sleep	9	How Close Nazi Germany Came To Conquering Europe | WW2 in Color	3:28:20	Real History	2,678,031 views	2y ago	ndTET8Y4GNU
+World War 2 history for sleep	10	4 More Hours Of Astonishing WW2 Facts	4:17:03	All Out History - Premium History Documentaries 	405,369 views	1y ago	0KbPmawkPac
+World War 2 history for sleep	11	WW2 History For Sleep : What They Never Told You About the Eastern Front in WW2	1:58:31	Sleep Through History	791 views	1y ago	vI0lJ7KOcwY
+World War 2 history for sleep	12	What It Was Like to Be a Fighter Pilot in World War 2 | Boring History For Sleep	2:04:24	Historian Sleepy	60,615 views	1y ago	Vy6_Qp5YxJM
+World War 2 history for sleep	13	3 Hours Of WW2 Facts To Fall Asleep To	3:25:40	Timeline - World History Documentaries	4,639,863 views	2y ago	ewOA0MxJfsU
+World War 2 history for sleep	14	Fall Asleep To | The ENTIRE History of Nazi Germany’s Rise and Fall | WW2 War Relaxing Documentary	4:05:37	Pillows of the Past	26,147 views	1y ago	NwRR9idVj6g
+World War 2 history for sleep	15	What Happened to German Soldiers After WW2? | war history for sleep	1:47:03	war historian sleepy	69,857 views	1y ago	-VVoOhbUSy4
+World War 2 history for sleep	16	4 Hours Of Decisive Battles That Brought WW2 To An End	4:17:03	War Stories	681,118 views	1y ago	2zV6gnZNcO0
+World War 2 history for sleep	17	What It Was Like to Fight in the Battle of Normandy  | Boring History For Sleep	2:49:15	Historian Sleepy	101,201 views	1y ago	0iNEaEnkug0
+World War 2 history for sleep	18	Fall Asleep To | The ENTIRE Battle of the Bulge | Ardennes Snow Offensive | WW2 War Documentary	3:39:44	Pillows of the Past	247,896 views	1y ago	_x1R-amChkk
+World War 2 history for sleep	19	Another 3+ Hours Of Astonishing WW2 Facts	3:25:45	All Out History - Premium History Documentaries 	1,168,191 views	2y ago	wFZGoUcsusI
+World War 2 history for sleep	20	3 Hours Of WW2 Facts To Fall Asleep To	3:22:17	Timeline - World History Documentaries	9,988,064 views	1y ago	_jX6NdiDElM
+Vietnam War documentary	1	The Vietnam War | All Episodes | Free Documentary History	2:07:25	Free Documentary - History	448,343 views	2mo ago	-dAB72gsIiE
+Vietnam War documentary	2	The ENTIRE History of The Vietnam War | 1862 - 1975 (Documentary)	2:23:37	The Entire History	1,134,296 views	1y ago	KNQuS8GoD0o
+Vietnam War documentary	3	The Vietnam War 1955-1975 (Full Documentary)	2:42:30	Real Time History	5,670,348 views	2y ago	hSDAj550YQw
+Vietnam War documentary	4	The Untold Story Of America's Defeat In Vietnam | Our History	42:06	Our History	3,361,310 views	2y ago	LQN09dzXWEY
+Vietnam War documentary	5	The Vietnam War | Part 1 | Vietnam and the War | Free Documentary History	42:43	Free Documentary - History	3,711,093 views	4y ago	Z_YkVo0qEAA
+Vietnam War documentary	6	The Vietnam War - Full Documentary	41:30	Coffee Films	7,617 views	7mo ago	MTX7T7y5PkI
+Vietnam War documentary	7	The Vietnam War: Before, During and After	2:08:32	Best Documentary	3,763,094 views	1y ago	9tvITHleQgc
+Vietnam War documentary	8	Vietnam war documentary history channel full (Part 08/12)	58:18	Viet Nam The War	16,995 views	11y ago	Q-kQg0g5tf4
+Vietnam War documentary	9	How 1968 Became the Worst Year of the Vietnam War	1:03:13	TalesFromNam	4,222 views	15h ago	ZnJ3fIayJuI
+Vietnam War documentary	10	The Vietnam War Explained In 25 Minutes | Vietnam War Documentary	28:36	The Life Guide	14,051,112 views	7y ago	7tNTh6KlXXU
+Vietnam War documentary	11	How America's Deadliest Mistake Began: The Full Story of the Vietnam War | UNCENSORED	42:58	World at War	4,099,307 views	7mo ago	JslGeRB-X84
+Vietnam War documentary	12	vietnam war documentary [full documentary]	1:58:26	great documentaries	762,904 views	12y ago	mLXoeelZ7XA
+Vietnam War documentary	13	The Vietnam War Explained In 2 Hours	2:09:26	All Out Warfare	281,040 views	1y ago	aIo1YLSlca0
+Vietnam War documentary	14	Battlefield: Vietnam (Part 8/12) - War on the DMZ	58:19	Peeta	183,198 views	12y ago	r2ULCLnM3CI
+Vietnam War documentary	15	Battlefield: Vietnam Full HD Documentary Series | Season 3	11:20:09	Necromantix	112,493 views	4y ago	1JOT2RqeZns
+Vietnam War documentary	16	Vietnam war documentary history channel full (Part 04/12)	58:18	Viet Nam The War	69,416 views	11y ago	6dN0oJf1lqE
+Vietnam War documentary	17	A TIME FOR WAR: The United States and Vietnam 1941-1975	42:12	Thema Documentaries	987 views	9mo ago	N0LJZLWGHhM
+Vietnam War documentary	18	Vietnam War Documentary - First Kill	1:12:58	Docs Fil	663,532 views	13y ago	m0m573MxXXw
+Vietnam War documentary	19	2 Hours Of Facts About The Vietnam War	2:08:49	War Stories	82,007 views	1y ago	mCFBoLBlr-c
+Vietnam War documentary	20	The Valley in Vietnam That Ate Every Operation Whole	52:34	TalesFromNam	356,401 views	1mo ago	lqd406dFBjk
+Vietnam War from the Vietnamese perspective	1	Vietnam War from the North Vietnamese Perspective | Animated History	19:36	The Armchair Historian	6,158,279 views	5y ago	_pgcFqraekE
+Vietnam War from the Vietnamese perspective	2	Vietnam War from a REAL North Vietnamese Perspective | Armchair Historian Animated History DEBUNKED	35:22	Luna oi!	254,123 views	5y ago	Di7BLBlNFX0
+Vietnam War from the Vietnamese perspective	3	Vietnam War: The Face of the Enemy (Vietnamese Perspective)	2:16:34	Ezgi Cihan	259,266 views	10y ago	PdTx6zLY0Zk
+Vietnam War from the Vietnamese perspective	4	The Brutal Bombing of Hanoi | Vietnam War from a North Vietnamese Perspective	23:18	Luna oi!	13,603 views	4y ago	LcqGo-SxKY8
+Vietnam War from the Vietnamese perspective	5	Vietnam War Memories from the Communist Side	22:09	Luna oi!	29,053 views	4y ago	f4-GYxZ_9Pw
+Vietnam War from the Vietnamese perspective	6	The ENTIRE History of The Vietnam War | 1862 - 1975 (Documentary)	2:23:37	The Entire History	1,134,296 views	1y ago	KNQuS8GoD0o
+Vietnam War from the Vietnamese perspective	7	NVA Veterans discuss fighting Americans during the Vietnam War	1:09	BoredRabbit	349,587 views	14y ago	IQ_MyvD9SJU
+Vietnam War from the Vietnamese perspective	8	Vietnam War from the North Vietnamese Perspective | war history for sleep	1:46:00	war historian sleepy	29,587 views	11mo ago	fO_LoZZhqBk
+Vietnam War from the Vietnamese perspective	9	The Vietnam War from the NORTH VIETNAMESE PERSPECTIVE	8:21	Military History	3,810 views	4y ago	Af2ARBRCIYk
+Vietnam War from the Vietnamese perspective	10	The Vietnam War Explained	40:45	Mr. Beat	2,754,383 views	2y ago	LwQRfckSANI
+Vietnam War from the Vietnamese perspective	11	VIETNAM	25:22	GDF	1,699,193 views	3y ago	cDk8Fo8ss8M
+Vietnam War from the Vietnamese perspective	12	Vietnam War: Short Stories from the NVA and VietCong (Educational)	15:23	Battles and Beers: War Stories 	47,317 views	2y ago	6Fff3E41uOk
+Vietnam War from the Vietnamese perspective	13	1960s North Vietnamese Soldiers Training, Vietnam War in Color | Kinolibrary	2:42	Kinolibrary	1,010,605 views	8y ago	IvSHwDWFWh0
+Vietnam War from the Vietnamese perspective	14	The Vietnam War Explained In 25 Minutes | Vietnam War Documentary	28:36	The Life Guide	14,051,112 views	7y ago	7tNTh6KlXXU
+Vietnam War from the Vietnamese perspective	15	The Vietnam War as seen from the North Vietnamese (Marine reacts)	27:09	Combat Arms Channel	130,759 views	5y ago	Eh9r3QakNpc
+Vietnam War from the Vietnamese perspective	16	Vietnam War - Oversimplified INSPIRED (Part 1)	4:13	AlbertHistory	705,918 views	3y ago	Oa4uquS8Wco
+Vietnam War from the Vietnamese perspective	17	Vietnam: 50 Years of Forgetting | Featured Documentary	47:39	Al Jazeera English	227,179 views	1y ago	PBgVf57aWtU
+Vietnam War from the Vietnamese perspective	18	Why didn't the USA invade North Vietnam? (Short Animated Documentary)	3:48	History Matters	1,595,999 views	3y ago	c7o-RV4jFjQ
+Vietnam War from the Vietnamese perspective	19	What Was It Really Like to Live Through the Vietnam War?	30:55	DW History and Culture	49,960 views	6mo ago	F870Reo0O2Y
+Battle of Dien Bien Phu documentary	1	Why France Lost The Battle of Dien Bien Phu 1954 (4K Documentary)	22:49	Real Time History	2,052,734 views	3y ago	dZUmgavuC68
+Battle of Dien Bien Phu documentary	2	Dien Bien Phu: The Battle that Ended French Indochina - W2W 45	21:29	TimeGhost History	78,921 views	1y ago	y7skgKWnZnc
+Battle of Dien Bien Phu documentary	3	Vietnam: The Ten Thousand Day War - Dien Bien Phu [2/13]	48:09	The Vietnam War	126,854 views	12y ago	QGS9D85mpb8
+Battle of Dien Bien Phu documentary	4	The French Disaster at Dien Bien Phu 1954 (Documentary)	22:45	Forge Of Conflict	13,482 views	2w ago	9y9_Bt0cMtU
+Battle of Dien Bien Phu documentary	5	Battlefield Vietnam - Part 01: Dien Bien Phu   The Legacy	58:24	Tội ác Mỹ ngụy	1,137,818 views	15y ago	eQdFGr7NQ4o
+Battle of Dien Bien Phu documentary	6	Battle of Dien Bien Phu Vietnam and the Fall of French Indochina	8:46	History on Maps	150,853 views	5y ago	Yi8Av0e0T4Y
+Battle of Dien Bien Phu documentary	7	Dien Bien Phu — Chronicle of a Forgotten Battle (Full Movie)	54:33	Souvenir Français (souvenir74.fr)	267,452 views	3y ago	8Fhp_lbDcjI
+Battle of Dien Bien Phu documentary	8	The Indochina War 1945-1954 (Full Documentary)	57:51	Real Time History	1,573,371 views	2y ago	JlirH5pq040
+Battle of Dien Bien Phu documentary	9	FRENCH INVOLVEMENT IN VIETNAM & DIEN BIEN PHU 72662	26:07	PeriscopeFilm	620,841 views	11y ago	XWY9KbIXpdI
+Battle of Dien Bien Phu documentary	10	Dien Bien Phu French Defeat in Vietnam.	13:29	ColdWarWarriors	1,325,602 views	16y ago	tG3mifrpGp0
+Battle of Dien Bien Phu documentary	11	The Epic Battle for Dien Bien Phu: How Vietnam SHOCKED the World! 💥	49:12	Kings of Docs	36,892 views	2y ago	8I-HK1Zv8v4
+Battle of Dien Bien Phu documentary	12	Documentaire   Les grandes Batailles   La bataille de Dien Bien Phu	56:59	Alex Lum	25,209 views	5y ago	bl44slVQVug
+Battle of Dien Bien Phu documentary	13	Opening Barrage at Dien Bien Phu	2:00	Clark Savage	31,513 views	2y ago	kCHXb9j0yL4
+Battle of Dien Bien Phu documentary	14	Viêt Nam - Dien Bien Phu - A People's War in Colour (5of6)	9:01	joe101394	126,355 views	16y ago	mO9hoROD8q4
+Battle of Dien Bien Phu documentary	15	The Battle That Ended French Rule in Vietnam — Dien Bien Phu Explained	1:16:46	Global Wars Explained	767 views	3mo ago	IIKOwBMIFh4
+Battle of Dien Bien Phu documentary	16	The Battle of Dien Bien Phu (ft. Overly Sarcastic Productions) | Animated History	15:05	The Armchair Historian	1,054,834 views	7y ago	vAVYfh2_GTE
+Battle of Dien Bien Phu documentary	17	Dien Bien Phu Documentary - (Remastered)	12:14	sinclair50	991 views	2y ago	3w3nLquAWFc
+Battle of Dien Bien Phu documentary	18	Destruction of French Rule in Vietnam - Battle of Điện Biên Phủ	15:30	Historigraph	266,609 views	2y ago	_URAD-6aD1U
+Battle of Dien Bien Phu documentary	19	The Vietnam War: Battle of Dien Bien Phu	3:14	Chicken Scratch Publishing	4,611 views	5y ago	54TtSv3IV1I
+Ho Chi Minh trail documentary	1	The infamous and ingenious Ho Chi Minh Trail - Cameron Paterson	3:55	TED-Ed	1,089,835 views	13y ago	poE_nNW9-yk
+Ho Chi Minh trail documentary	2	Ho Chi Minh Trail: The Top Secret Bombing Of North Vietnamese Supply Lines	57:39	War Stories	276,781 views	2y ago	fKZDpDrDS5Q
+Ho Chi Minh trail documentary	3	The Ho Chi Minh Trail: From the North Vietnamese Perspective	49:26	The Other Side Of History	615 views	1y ago	5laJneh-3V4
+Ho Chi Minh trail documentary	4	Ho Chi Minh | The Untold Story of Vietnam’s Women Heroes	51:40	World at War	462,727 views	1y ago	ouse55nZExQ
+Ho Chi Minh trail documentary	5	Ho Chi Minh: The Price of Freedom | Historical Documentary | Lucasfilm	30:59	Lucasfilm	495,677 views	1y ago	tKXbK2YZ5Uw
+Ho Chi Minh trail documentary	6	The Ho Chi Minh Trail: How the Vietnam War was Won	16:48	Megaprojects	156,159 views	5y ago	SkzNqLO-nxM
+Ho Chi Minh trail documentary	7	Ho Chi Minh Trail Explained | The Secret Lifeline of the Vietnam War (Stickman Documentary)	20:01	Mắt kính TV	573 views	9mo ago	nPv0eHbaHRc
+Ho Chi Minh trail documentary	8	The Ho Chi Minh Trail | The Secret Air War in Vietnam | Full Documentary	57:41	THE WAR ZONE	3,875 views	2w ago	gYC7GdYFNuU
+Ho Chi Minh trail documentary	9	By train through Vietnam - From Hanoi to Ho Chi Minh City | DW Documentary	42:26	DW Documentary	1,694,934 views	2y ago	mzSxHe-hRho
+Ho Chi Minh trail documentary	10	How the US Bombed the Ho Chi Minh Trail and Failed	1:04:23	TalesFromNam	65,301 views	3w ago	DpCLDsQgTqA
+Ho Chi Minh trail documentary	11	The Valley in Vietnam That Ate Every Operation Whole	52:34	TalesFromNam	356,401 views	1mo ago	lqd406dFBjk
+Ho Chi Minh trail documentary	12	Ho Chi Minh Trail: Crossing the Unforgiving Lò Xo Pass & Skull Hill 🇻🇳	38:16	RenOverSea ⛵️Travel Journeys 📚	238 views	1y ago	6f1Kim5DF6k
+Ho Chi Minh trail documentary	13	why bombing failed against the ho chi minh trail last breath lab	13:47	Last Breath Lab	252 views	4mo ago	8z4RxN6bE4w
+Ho Chi Minh trail documentary	14	The Most Dangerous Mission in Vietnam? Flying the F-100 Over North Vietnam	57:39	Real History	137,714 views	11mo ago	xLdWz1zNl30
+Ho Chi Minh trail documentary	15	Vietnam War, the Last Secrets	52:04	Best Documentary	8,167,259 views	2y ago	2DjH7IiO10g
+Ho Chi Minh trail documentary	16	What Life Was Really Like on the Ho Chi Minh Trail | Vietnam War History for Sleep	3:04:06	pruittbailey2	689 views	1mo ago	3DjhUuzDLzk
+Ho Chi Minh trail documentary	17	Warriors Behind The Lines	44:20	WAR	289,141 views	10y ago	bIY9oNlUD5A
+Ho Chi Minh trail documentary	18	Ho Chi Minh Trail Documentary Part 1	43:01	Indochina Productions	3,400 views	9y ago	qTrDJjE26Ds
+Ho Chi Minh trail documentary	19	Secrets of the Ho Chi Minh Trail Today	25:26	Dr. Paul T. Carter	281,713 views	4mo ago	8RCz54J0Ddo
+Ho Chi Minh trail documentary	20	Misty Experiment: The Secret Battle for the Ho Chi Minh Trail	57:41	History & Warfare Now	53,746 views	2y ago	CuzpJ74OSWs
+Tet Offensive documentary	1	Tet Offensive Documentary	1:00:33	ShockandAweUSA	45,954 views	8y ago	RpKO39EUZJ0
+Tet Offensive documentary	2	Why The Tet Offensive Was A Turning Point In The Vietnam War	42:37	The World History Channel	17,969 views	1y ago	keeT9bRe3IQ
+Tet Offensive documentary	3	Vietnam in HD E03 The Tet Offensive 1968 720P HD	1:15:05	Mark Byrd	130,966 views	8y ago	wZUnMr0PBBk
+Tet Offensive documentary	4	Battlefield Vietnam - Part 06: The Tet Offensive	58:20	Tội ác Mỹ ngụy	387,370 views	15y ago	BE6FEKJhwg8
+Tet Offensive documentary	5	Vietnam  A Television History Part 7 - 'Tet 1968' ✪ War Documentary Channel	55:41	War Documentary Channel	728 views	9y ago	7DADPY980M0
+Tet Offensive documentary	6	The Marines Went Into Hue With a Gas Station Map	55:40	TalesFromNam	58,506 views	3w ago	jyAe2uYS1Ow
+Tet Offensive documentary	7	"The Tet Offensive" 1968 - Vietnam Remembered Series	15:59	LionHeart FilmWorks	136,034 views	6y ago	YURYNFHz2MI
+Tet Offensive documentary	8	The Tactical Mistake That Doomed Vietnam in 1968 | Full Documentary	42:15	Thema Documentaries	250 views	9mo ago	6vkb4gdYDC4
+Tet Offensive documentary	9	How The Tet Offensive Changed The Vietnam War | History	5:19	HISTORY	557,272 views	8y ago	BPgWqgpgVRc
+Tet Offensive documentary	10	Deadliest Year in Vietnam: The Tet Offensive | Animated History	21:20	The Armchair Historian	685,618 views	2y ago	5br932qRVb0
+Tet Offensive documentary	11	Vietnam in HD Episode 3: The Tet Offensive (1968)	43:45	Hella History	1,575 views	10mo ago	D1COM-W3RWc
+Tet Offensive documentary	12	Tet Offensive | Dramatic Combat Footage of Vietnam War Turning Point (1968)	27:03	Frontline by ITN	626,893 views	9mo ago	DkkWTjMBGEw
+Tet Offensive documentary	13	20th Century Battlefields   1968 Vietnam	58:47	BlueCrystalGem	225,033 views	13y ago	5SjD279yvLU
+Tet Offensive documentary	14	Operation Rolling Thunder: The Rapid Escalation Of The Vietnam War	42:37	War Stories	112,017 views	1y ago	E70bwkFMZEY
+Tet Offensive documentary	15	Battlefield: Vietnam Full HD Documentary Series | Season 3	11:20:09	Necromantix	112,493 views	4y ago	1JOT2RqeZns
+Tet Offensive documentary	16	"Vietnam: 50 Years Remembered" Series - "The Tet Offensive" Complete Episode Four	48:19	LionHeart FilmWorks	164,851 views	2y ago	L04PctT-Mho
+Tet Offensive documentary	17	Tet Offensive Reshapes the Vietnam War | Flashback | History	2:54	HISTORY	65,385 views	8y ago	nsb0BgKbjdE
+Tet Offensive documentary	18	Battlefield Vietnam - Siege At Khe Sanh	58:18	War Documents	279,054 views	11y ago	sb1YDpO2f9I
+Vietnam War North Vietnamese soldier story	1	Vietnam War from the North Vietnamese Perspective | Animated History	19:36	The Armchair Historian	6,158,279 views	5y ago	_pgcFqraekE
+Vietnam War North Vietnamese soldier story	2	Vietnam War from a REAL North Vietnamese Perspective | Armchair Historian Animated History DEBUNKED	35:22	Luna oi!	254,123 views	5y ago	Di7BLBlNFX0
+Vietnam War North Vietnamese soldier story	3	Vietnam War: The Face of the Enemy (Vietnamese Perspective)	2:16:34	Ezgi Cihan	259,266 views	10y ago	PdTx6zLY0Zk
+Vietnam War North Vietnamese soldier story	4	1960s North Vietnamese Soldiers Training, Vietnam War in Color | Kinolibrary	2:42	Kinolibrary	1,010,605 views	8y ago	IvSHwDWFWh0
+Vietnam War North Vietnamese soldier story	5	Uncut interview with North Vietnamese soldier platoon leader Lê Đình Chiên (Tiếng Anh và tiếng Việt)	1:31:08	Back in Nam	6,166 views	4y ago	fVJb1vzjQ7g
+Vietnam War North Vietnamese soldier story	6	The 173rd Walked Into the Worst Fight of Their War	28:09	TalesFromNam	168,616 views	4mo ago	W8xfZD_ZYpE
+Vietnam War North Vietnamese soldier story	7	How Vietnamese Tunnels Outsmarted the U.S. Military	20:02	Atrium 	2,994,911 views	1y ago	h98cRTd9eZQ
+Vietnam War North Vietnamese soldier story	8	The Most Terrifying Woman of The Vietnam War	17:00	Incredible Stories	1,485,411 views	1y ago	0TPvN83vYmI
+Vietnam War North Vietnamese soldier story	9	Returning to the Vietnam Battlefield: 101st LRRP Vet meets the NVA and VC he fought against	6:44	Global Gab Trek	119,948 views	9y ago	j0oiEoyNFUk
+Vietnam War North Vietnamese soldier story	10	The ENTIRE History of The Vietnam War | 1862 - 1975 (Documentary)	2:23:37	The Entire History	1,134,296 views	1y ago	KNQuS8GoD0o
+Vietnam War North Vietnamese soldier story	11	What Viet Cong Wrote In Their Diaries After Facing US Soldiers	14:44	Vietnam War Uncovered	93,295 views	6mo ago	Md_G9eGlsBg
+Vietnam War North Vietnamese soldier story	12	The Untold Story Of America's Defeat In Vietnam | Our History	42:06	Our History	3,361,310 views	2y ago	LQN09dzXWEY
+Vietnam War North Vietnamese soldier story	13	Vietnam War: Short Stories from the NVA and VietCong (Educational)	15:23	Battles and Beers: War Stories 	47,317 views	2y ago	6Fff3E41uOk
+Vietnam War North Vietnamese soldier story	14	The Vietnam War 1955-1975 (Full Documentary)	2:42:30	Real Time History	5,670,348 views	2y ago	hSDAj550YQw
+Vietnam War North Vietnamese soldier story	15	The Front in Vietnam That Just Kept Getting Worse	52:19	TalesFromNam	187,966 views	1mo ago	nmjb1gJbops
+Vietnam War North Vietnamese soldier story	16	Vietnam War from the North Vietnamese Perspective | war history for sleep	1:46:00	war historian sleepy	29,587 views	11mo ago	fO_LoZZhqBk
+North Vietnamese soldier memoir	1	Vietnam War from the North Vietnamese Perspective | Animated History	19:36	The Armchair Historian	6,158,279 views	5y ago	_pgcFqraekE
+North Vietnamese soldier memoir	2	Vietnam War: The Face of the Enemy (Vietnamese Perspective)	2:16:34	Ezgi Cihan	259,266 views	10y ago	PdTx6zLY0Zk
+North Vietnamese soldier memoir	3	Eyes of the Eagle – Gary A. Linderer | Elite Soldiers Behind Enemy Lines | Audiobook - Vietnam War	9:15:09	逍遥菌呀	3,540 views	3mo ago	nqN2FSZdD08
+North Vietnamese soldier memoir	4	Eyes Behind the Lines – Gary A. Linderer | Behind Enemy Lines in Vietnam | Audiobook - Vietnam War	10:23:05	逍遥菌呀	15,986 views	3mo ago	wMt7IsKBTC8
+North Vietnamese soldier memoir	5	Uncut interview with North Vietnamese soldier platoon leader Lê Đình Chiên (Tiếng Anh và tiếng Việt)	1:31:08	Back in Nam	6,166 views	4y ago	fVJb1vzjQ7g
+North Vietnamese soldier memoir	6	NVA Veterans discuss fighting Americans during the Vietnam War	1:09	BoredRabbit	349,590 views	14y ago	IQ_MyvD9SJU
+North Vietnamese soldier memoir	7	Book Examines Vietnam War from Viet Cong's Point of View	7:49	PBS NewsHour	7,550 views	16y ago	IG7rrDnJm_8
+North Vietnamese soldier memoir	8	Vietnam War from a REAL North Vietnamese Perspective | Armchair Historian Animated History DEBUNKED	35:22	Luna oi!	254,123 views	5y ago	Di7BLBlNFX0
+North Vietnamese soldier memoir	9	An NVA soldier and his son hid in the jungle for 40 years thinking the Vietnam War was still ongoing	7:41	Simple History	662,159 views	4y ago	NHwKS__MVMY
+North Vietnamese soldier memoir	10	Nam Sense – Arthur Wiknik Jr. | Brotherhood, Survival, and the Vietnam War | Audiobook - History	10:59:56	野生大脸猫	2,151 views	2mo ago	HKww4PGQ84Q
+North Vietnamese soldier memoir	11	A Vietnam Veterans Song: Memoir of a Marine	4:06	Corinne Ford	152,440 views	13y ago	Wwf6shlhapY
+North Vietnamese soldier memoir	12	Vietnam War: Short Stories from the NVA and VietCong (Educational)	15:23	Battles and Beers: War Stories 	47,317 views	2y ago	6Fff3E41uOk
+North Vietnamese soldier memoir	13	Company Commander – Charles B. MacDonald | A Legendary WWII Combat Memoir | Audiobook - Vietnam War	11:36:51	逍遥菌呀	1,435 views	3mo ago	oDxaBU3G4aI
+North Vietnamese soldier memoir	14	5 Books about The Vietnam War	10:41	The unabashed reader	513 views	6mo ago	gBzpOitqhoE
+North Vietnamese soldier memoir	15	19 Minutes to Live – Lew Jennings | Elite Soldier's Vietnam War Survival Story | Audiobook - History	9:12:57	鹏程万里࿆	289 views	3mo ago	csXaBRO3gXY
+North Vietnamese soldier memoir	16	1960s North Vietnamese Soldiers Training, Vietnam War in Color | Kinolibrary	2:42	Kinolibrary	1,010,605 views	8y ago	IvSHwDWFWh0
+North Vietnamese soldier memoir	17	To the Limit – Tom A. Johnson #1 | Elite Soldiers on the Edge of Survival | Audiobook - Vietnam War	6:18:08	逍遥菌呀	284 views	3mo ago	uAVqhijQPvI
+North Vietnamese soldier memoir	18	Behind the Book: Vikings in Vietnam and The Fighting Fathers	3:39	Schiffer Military History	233 views	2y ago	xfP-91SZ_fQ
+North Vietnamese soldier memoir	19	Best nonfiction books on vietnam war	1:00	Conflict & Canvas	478 views	2y ago	fR1q3rEVXBw

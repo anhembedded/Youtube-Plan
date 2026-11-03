@@ -1,6 +1,6 @@
 # Sàng lọc sơ bộ 4 hướng ngách mới (2026-11-03)
 
-**Phiên bản:** 0.3 (thêm hai hướng Việt Nam; thêm 6 cách tiếp cận mới thời AI, §2.7) · **Task:** [TASK-002](../../../../Tasks/backlog/TASK-002_screen-four-niche-directions.md), [TASK-003](../../../../Tasks/backlog/TASK-003_screen-vietnamese-directions.md), [TASK-004](../../../../Tasks/backlog/TASK-004_screen-ai-era-approaches.md) · **Khung:** [Discover §2](Discover.md) (ma trận 5 trụ cột, TR-1 đến TR-5, ba bẫy hệ thống)
+**Phiên bản:** 0.4 (thêm hai hướng Việt Nam; 6 cách tiếp cận mới thời AI, §2.7; video ngủ về chiến tranh Việt Nam, §2.8) · **Task:** [TASK-002](../../../../Tasks/backlog/TASK-002_screen-four-niche-directions.md), [TASK-003](../../../../Tasks/backlog/TASK-003_screen-vietnamese-directions.md), [TASK-004](../../../../Tasks/backlog/TASK-004_screen-ai-era-approaches.md), [TASK-005](../../../../Tasks/backlog/TASK-005_screen-vietnam-war-sleep.md) · **Khung:** [Discover §2](Discover.md) (ma trận 5 trụ cột, TR-1 đến TR-5, ba bẫy hệ thống)
 
 ## At a glance
 | | |
@@ -103,7 +103,34 @@ So sánh để đọc: ở ngách lịch sử, 58% video dài dưới 1.000 lư�
 
 **Cách ghép có vẻ hợp nhất với dự án (giả thuyết, chưa đo):** định dạng mà thời AI làm lớn (N1, video dài để ngủ) cộng nguồn kiểm chứng được, thứ kênh AI hàng loạt thiếu, cộng lợi thế đọc tiếng Việt của owner. Ví dụ: truyền thuyết và truyện cổ Việt Nam kể lại cho người lớn để nghe trước khi ngủ, mỗi truyện có nguồn. Cách khác: N6 (Việt Nam và Trung Hoa qua du ký cổ) vì nguồn tiếng Anh owner tự đọc được.
 
+### 2.8 Video ngủ về chiến tranh Việt Nam (owner hỏi 2026-11-03; [AMN-7](../../../Niches/AMN-7_Vietnam-War-for-Sleep/Niche.md))
+**Đo (SRC-103), video dài từ 10 phút:**
+
+| Truy vấn | Video dài | Trung vị lượt xem | Từ 100.000 | Từ 1 giờ | Cao nhất |
+| :--- | :-: | :-: | :-: | :-: | :--- |
+| Vietnam War for sleep | 19 | 16.126 | 4 | 17 | 2.754.383 (Mr. Beat, 41 phút, không phải video ngủ) |
+| Vietnam War history to fall asleep to | 20 | 8.613 | 3 | 20 | 1.134.296 (The Entire History, 2 giờ 24 phút) |
+| military history for sleep | 19 | 94.430 | 9 | 19 | 12.425.602 (Timeline, 3 giờ 26 phút) |
+| World War 2 history for sleep | 20 | 287.476 | 14 | 20 | 12.425.602 (Timeline) |
+| Vietnam War documentary | 20 | 402.372 | 14 | 10 | 14.051.112 (The Life Guide) |
+| Vietnam War from the Vietnamese perspective | 14 | 240.651 | 9 | 3 | 14.051.112 (The Life Guide) |
+| Vietnam War North Vietnamese soldier story | 14 | 256.694 | 10 | 5 | 6.158.279 (The Armchair Historian) |
+| North Vietnamese soldier memoir | 12 | 4.853 | 3 | 8 | 6.158.279 (The Armchair Historian) |
+| Battle of Dien Bien Phu documentary | 15 | 266.609 | 9 | 1 | 2.052.734 (Real Time History) |
+| Ho Chi Minh trail documentary | 19 | 137.714 | 10 | 2 | 8.167.259 (Best Documentary) |
+| Tet Offensive documentary | 16 | 121.730 | 10 | 3 | 685.618 (The Armchair Historian) |
+
+**Đọc kết quả:**
+- **Chủ đề rất đông bằng tiếng Anh:** phim tài liệu về chiến tranh Việt Nam có trung vị 402.372 lượt; nhiều kênh lớn (The Armchair Historian, Real Time History, Best Documentary).
+- **Video ngủ về chiến tranh Việt Nam đã có người làm:** "war historian sleepy", The Sleepy History Channel ("The Vietnam War Explained Slowly and Calmly", 94.430), The Long Watch (siege Khe Sanh để ngủ, 188.736), History After Dark (Hồ Chí Minh, 297.334). Trung vị của truy vấn ngủ thấp (8.613 đến 16.126): có chỗ, nhưng không trống.
+- **Góc nhìn phía Việt Nam bằng tiếng Anh có nhu cầu** (trung vị 240.651 đến 256.694), nhưng truy vấn hồi ký người lính miền Bắc có trung vị chỉ 4.853: lời kể dựa trên nguồn tiếng Việt còn ít. Đây là chỗ owner có lợi thế ngôn ngữ.
+- **Chính sách quảng cáo (Fact, SRC-73):** "Non-graphic educational coverage or discussion of war" có thể kiếm tiền; phim chiến tranh thật không có bối cảnh giáo dục bị hạn chế quảng cáo; "graphic images or accounts of shootings, explosions, executions, or bombings" và cảnh chiến tranh có thương tích, chết chóc không có quảng cáo. Nghĩa là **lời kể** chi tiết về bắn giết cũng bị tính, không chỉ hình.
+- **Hình (Fact, SRC-104):** tác phẩm do chính phủ Mỹ làm không được bảo hộ bản quyền theo luật Mỹ; nhiều ảnh và phim của quân đội Mỹ thời chiến có thể dùng, nhưng phải kiểm từng tư liệu (không phải mọi tư liệu trong kho lưu trữ đều do chính phủ làm) và vẫn có thể bị Content ID khiếu nại nhầm (Assumption).
+- **Rủi ro chưa biết:** đây là chủ đề chính trị nhạy cảm; rủi ro với owner phụ thuộc nơi owner sống và luật ở đó (Q-005, chưa trả lời; mình chưa đọc quy định nào nên không kết luận); cựu chiến binh và gia đình còn sống (R-9); nguồn tiếng Việt hiện đại có bản quyền.
+- **Kết luận sơ bộ:** khả thi hơn truyện cổ về hình và nhu cầu, nhưng đông hơn nhiều, có rủi ro chính trị chưa đo, và bị chặn quảng cáo nếu kể chi tiết bạo lực. Chỗ đứng có thể có là "góc nhìn từ nguồn tiếng Việt, kể chậm, không bạo lực".
+
 ## 3. Kết luận sơ bộ
+- **Video ngủ về chiến tranh Việt Nam (§2.8):** nhu cầu và hình tốt hơn truyện cổ, nhưng đông hơn, có rủi ro chính trị chưa đo và giới hạn quảng cáo với lời kể bạo lực.
 - **Cách tiếp cận mới (§2.7):** N1 (video dài để ngủ) ghép với truyện Việt Nam (§2.6) và N6 (du ký cổ) là hai giả thuyết đáng đo kỹ nhất; N2 (hiện vật) cần đo góc Trung Hoa, Việt Nam; N3, N4 yếu.
 0. **Truyện dân gian và văn học Việt Nam bằng tiếng Anh (§2.6):** đứng đầu vì owner đọc được nguồn và nguồn cung tiếng Anh mỏng; cần đo nhu cầu theo từng truyện và rủi ro "made for kids".
 1. **Phật giáo, góc Thiền tông Trung Hoa và văn hóa Phật giáo đại chúng:** hợp nhất với ràng buộc (hình, nguồn, bài học, an toàn người thật) và còn tín hiệu khoảng trống ở góc Trung Hoa. Rủi ro chính là bị trùng với kênh AI chữa lành.

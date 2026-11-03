@@ -33,6 +33,7 @@
 | [EPIC-003 Discover truyện cổ Việt Nam để ngủ](../Tasks/epics/EPIC-003_discover-vietnamese-legends-sleep/discover/README.md) | 2 Discover (EPIC-003) | 0.1 Độ phủ 20 truyện, mảng video để ngủ |
 | [AMN-5 Vietnamese Legends for Sleep](Niches/AMN-5_Vietnamese-Legends-for-Sleep/Niche.md) | 2 Discover | 0.1 Ứng viên 1 |
 | [AMN-6 Asia Through Old Travelogues](Niches/AMN-6_Asia-Through-Old-Travelogues/Niche.md) | 2 Discover | 0.1 Ứng viên 2, chờ |
+| [AMN-7 Vietnam War for Sleep](Niches/AMN-7_Vietnam-War-for-Sleep/Niche.md) | 2 Discover | 0.1 Mới sàng lọc |
 | [Evidence (bản lưu các trang nguồn)](Evidence/README.md) | Mọi gate | Bản tải ngày 2026-11-03 của các nguồn có link, kèm hash; chỉ để kiểm chứng |
 | [Case Studies](Case-Studies/CS-001_avoiding-tool-first-thinking-trap.md) | Portfolio / Phỏng vấn | CS-001 & CS-002 Hoàn thành |
 | [De-risk](Project-Management/Initiation-phase/De-risk/De-risk.md) | 3 De-risk | 0.2 In progress |
@@ -221,6 +222,8 @@ Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. R
 | SRC-100 | Wikisource tiếng Trung, *Lĩnh Nam chích quái*, truyện 檳榔傳 (Hán văn gốc, Vũ Quỳnh hiệu đính, Kiều Phú san định) — https://zh.wikisource.org/wiki/%E5%B6%BA%E5%8D%97%E6%91%AD%E6%80%AA/%E6%AA%B3%E6%A6%94%E5%82%B3 | Văn bản gốc, miền công cộng | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-100.txt) |
 | SRC-101 | Trang video công khai của 8 kênh video để ngủ trên YouTube (30 video mới nhất mỗi kênh) — https://www.youtube.com/@<kênh>/videos | Số đo của trợ lý | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-101.txt) |
 | SRC-102 | Kết quả truy vấn The Met Collection API v1.1 cho "Vietnam" và "Vietnamese" (ảnh miền công cộng) | Số đo của trợ lý | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-102.txt) |
+| SRC-103 | Kết quả tìm kiếm công khai của YouTube cho 11 truy vấn về chiến tranh Việt Nam và video ngủ chủ đề chiến tranh — https://www.youtube.com/results | Số đo của trợ lý | Đo 2026-11-03; [bản lưu](Evidence/SRC-103.txt) |
+| SRC-104 | 17 U.S. Code § 105 (Cornell LII) — https://www.law.cornell.edu/uscode/text/17/105 : tác phẩm của chính phủ Mỹ không được bảo hộ bản quyền theo luật này | Văn bản luật | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-104.txt) |
 | SRC-74 | Podcastor, "How to Start a True Crime YouTube Channel" — https://podcastor.ai/blog/how-to-start-a-true-crime-youtube-channel | Hướng dẫn của công ty bán công cụ (Assumption) | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-74.txt); nguồn an toàn hơn và cảnh báo AP, Reuters |
 
 ## 8. Case studies (Hồ sơ tình huống thực chiến)

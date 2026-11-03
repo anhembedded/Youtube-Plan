@@ -26,3 +26,4 @@ Quy định tổ chức công việc (cấu trúc thư mục, quy tắc đặt I
 | [TASK-002](backlog/TASK-002_screen-four-niche-directions.md) | Sàng lọc sơ bộ 4 hướng ngách bằng số đo YouTube | P1 | ✅ Done (2026-11-03) |
 | [TASK-003](backlog/TASK-003_screen-vietnamese-directions.md) | Sàng lọc hai hướng Việt Nam; sổ mọi hướng ngách | P1 | ✅ Done (2026-11-03) |
 | [TASK-004](backlog/TASK-004_screen-ai-era-approaches.md) | Sàng lọc 6 cách tiếp cận mới thời AI | P1 | ✅ Done (2026-11-03) |
+| [TASK-005](backlog/TASK-005_screen-vietnam-war-sleep.md) | Sàng lọc hướng video ngủ về chiến tranh Việt Nam | P1 | ✅ Done (2026-11-03) |
