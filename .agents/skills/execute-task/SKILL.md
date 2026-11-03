@@ -37,6 +37,7 @@ flowchart TD
 - **Git:** run `git status --short` and `git diff` before assuming the work is untouched.
 - **Task:** resolve it by ID or path. For an epic child, read the epic `README.md`, its decisions and dependencies. Never recreate an existing task record.
 - **Board first:** before starting or resuming an epic child, show the epic's Kanban (from its README table) and its Gantt in chat, validated per [the Mermaid validation workflow](references/mermaid-validation.md); mark the current task and the next action.
+- **Niche folders:** work on one candidate niche stays in `Docs/Niches/<niche>/` and its Discover epic (`.agents/skills/Project-Manager/framework.md` §3). Before moving or deleting a file, list what links to it; the guard reports broken links.
 - **No record, no work:** if new work has no task file, create one from `.agents/templates/task.md` (`TASK-nnn` under `Tasks/backlog/`, or an epic child via `.agents/skills/create-epic/SKILL.md`) before changing anything else.
 
 ## 4. Scope

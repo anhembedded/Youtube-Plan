@@ -25,6 +25,7 @@ Files marked *(not written yet)* are created in a later phase; until then, say s
 | Meaning of a project term, retired terms | `Docs/VOCABULARY/README.md` |
 | Case studies, architectural trade-offs, interview portfolio | `Docs/Case-Studies/` |
 | Milestones and the epic roadmap | `Docs/Project-Management/Plan/Plan.md` *(not written yet)* |
+| Candidate niches, their folders, their videos and Discover epics | `Docs/Niches/README.md` |
 | Proposals, epics and standalone tasks (the board) | `Tasks/README.md` |
 | Repository layout, IDs and the decision process | `Tasks/proposal/PRO-001.md` (accepted) |
 | Templates for every document type | `.agents/templates/` |
@@ -56,6 +57,12 @@ Read `Docs/README.md` first (once it exists), then only what the task touches. D
     - **End-to-End Boundary Check:** Verify that the System Thinking model (`System-Thinking.md`) and the evaluation criteria cover all 3 layers: (1) **Upstream Supply (`S0/S1`)** — raw material reservoir volume, replenishment rate, and cross-border information arbitrage; (2) **Midstream Production (`S2/S3`)** — solo capacity fit and AI transformation viability; (3) **Downstream Demand, Psychology & Cashflow (`S4/S5/S6/S7`)** — evolutionary human psychology (limbic triggers vs habituation), algorithmic retention, advertiser safety, and payment delays.
     - **Mandatory Falsification (Anti-Confirmation Bias):** Never weight a matrix solely around downstream ease (e.g. fast visual rendering or theoretical RPM) to justify a favored idea. Always run the 3 Falsification Questions: *"Where does raw material come from at video #50?"*, *"Does this trigger primal human psychology or will viewers habituate after 3 videos?"*, and *"What single omitted variable would kill this option?"*
 
+11. **Niche and video work:** every candidate niche has its own folder `Docs/Niches/AMN-n_slug/` and its own Discover epic `Tasks/epics/EPIC-nnn_discover-<slug>/` (`.agents/skills/create-epic/SKILL.md` §3.1), so the owner can drop one niche and start another without touching the first.
+    - Write the niche file from `.agents/templates/niche.md`; put a document that concerns only that niche inside its folder, and a framework, criterion or tool shared by all niches in the gate folder (framework §3).
+    - Each video gets `Videos/<topic>-<year>/` under its niche (`Facts-and-Script.md`, `Visual-Prompts.md`, later `Results.md`).
+    - Evaluate a niche with the project's existing Discover framework first (the five-pillar matrix, TR-1 to TR-5, the three system traps, Strategy 1, the compliance principles). Add a criterion only for a lesson that framework lacks, and write it into the shared framework, not into a parallel document.
+    - Dropping a niche is a decision record, a status change in `Docs/Niches/README.md` and a paused or cancelled epic. The folder stays: its measurements and lessons are reusable.
+
 ## Rules
 
 - **Senior PM Push-back Duty:** *"Hãy nhớ bạn là senior, phải chủ động đánh giá và nhìn ra điểm mù trong tư duy của tôi, đừng cứ follow ý của tôi, bạn cũng có thể bác bỏ."* Do not passively follow the user's framing when it contains a systemic blind spot, narrow boundary, or confirmation bias. Challenge flawed assumptions with data and first-principles systems analysis.
@@ -63,5 +70,7 @@ Read `Docs/README.md` first (once it exists), then only what the task touches. D
 - **Problem-Solution Separation & ID Rigor:** Never introduce, name or pre-bake tools/solutions inside the problem statement. When analyzing, scoping or benchmarking tasks: (1) Decompose problems into explicit permanent IDs (`PRB-1`, `PRB-2`...); (2) Establish measurable evaluation criteria with permanent IDs (`CR-1`, `CR-2`...) BEFORE looking at tools; (3) Survey a broad solution space across traditional, open-source, and commercial options with permanent IDs (`SL-01`, `SL-02`...); (4) Evaluate trade-offs objectively against `CR-n` before selecting or bundling options (`OPT-A`, `OPT-B`...). Challenge any pre-baked solutioning immediately.
 - Roles and approvers come from `Docs/Project-Management/Stakeholders.md`, not from memory. Until it exists, the owner is the only approver.
 - Report; edit only what the task asks. Do not edit the Constitution without the user's approval.
+- When the owner says to remove criteria or content from a document, edit that content. Delete or move a file only when asked to, and look at what depends on it first. If a request could mean either, take the narrow reading and say which one you took.
+- "Dir" and "folder" mean a directory in the repository, never a git branch.
 - Two layers: documents under `Docs/` are for the people on the project and hold no AI process (rules for the AI, skills, the Constitution). Everything about how the AI works lives under `.agents/`.
 - Do not commit or push unless asked. Delivery follows `CLAUDE.md`: no pull requests, push straight to `main` (owner's decision, 2026-11-02).

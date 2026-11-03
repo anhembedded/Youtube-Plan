@@ -46,6 +46,8 @@ Each rule, spec or definition lives in one place (Constitution invariant 2).
 | method, gates, risks | `Docs/Project-Management/Initiation-phase/Approach.md` |
 | a choice between alternatives | `Docs/Decisions/` (from `_template.md`) |
 | a word or its meaning | `Docs/VOCABULARY/README.md` |
+| research, notes or a video of one candidate niche | that niche's folder `Docs/Niches/AMN-n_slug/` (`Niche.md`, its own documents, `Videos/<topic>-<year>/`), listed in `Docs/Niches/README.md` |
+| a framework, criterion or tool used by every niche | the gate folder (e.g. `Docs/Project-Management/Initiation-phase/Discover/`), never a niche folder |
 | status, registers, approvals | `Docs/README.md` |
 | order of work, milestones, the epic roadmap | `Docs/Project-Management/Plan/Plan.md` |
 | new scope or work of unclear value | a proposal in `Tasks/proposal/` (`.agents/templates/proposal.md`) |
