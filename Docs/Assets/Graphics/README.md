@@ -12,3 +12,5 @@ Năm ảnh 1920x1080 do trợ lý vẽ bằng chương trình `make_graphics.py`
 
 **Giới hạn:** đường nối trong đồ thị độ cao chỉ nối các độ cao điểm kiểm soát, không phải địa hình thật (đã ghi trên ảnh). Bảng nhân sự chỉ có các điểm mà báo cáo nêu (không có CP8, CP9). Bản xem thử có trình chiếu: [Pilot Data Graphics](https://claude.ai/artifact/7EawxMg7j1SnT1EwifXHKh) (riêng tư).
 Hình vẽ này dùng chữ tiếng Anh vì khán giả của video là người nói tiếng Anh.
+
+Nếu muốn tạo thêm slide trên claude.ai: [lời nhắc](Claude-Slides-Prompt.md).
