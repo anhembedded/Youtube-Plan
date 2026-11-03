@@ -34,4 +34,4 @@ Dùng lại công cụ đo; chọn cách tiếp cận theo ba câu hỏi: địn
 Từng số đối chiếu với SRC-88 đến SRC-90; đã kiểm 2026-11-03.
 
 ## Notes (written when done)
-Truy vấn "Linh Nam chich quai Vietnamese legends" trả 0 kết quả. Ước tính ký tự cho video 2 giờ dựa trên tỷ lệ S-2 và D-007, chưa đo.
+Truy vấn về *Lĩnh Nam chích quái* trả 0 kết quả ở cả ba lần chạy (kể cả truy vấn ngắn); có thể là lỗi đọc trang, không dùng làm bằng chứng. Ước tính ký tự cho video 2 giờ dựa trên tỷ lệ S-2 và D-007, chưa đo.
