@@ -4,7 +4,7 @@
 | :--- | :--- |
 | Version | 0.3 (Draft, 2026-11-03): thêm kho truyện (§4.1b), nhịp đăng (§4.2b), chính sách (§4.3), chi phí giọng (§4.4), kiểm chứng (§4.5), hình (§4.6) |
 | Status | Đang làm; chưa chọn giải pháp; owner duyệt hoặc loại ở cuối epic |
-| Inputs | [Sàng lọc §2.6, §2.7](../../../../Docs/Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md); [Niche.md](../../../../Docs/Niches/AMN-5_Vietnamese-Legends-for-Sleep/Niche.md); số đo 2026-11-03 |
+| Inputs | [Sàng lọc §2.6, §2.7](../../../../Docs/Project-Management/Initiation-phase/Discover/Research/Niche-Screening-2026-11.md); [Niche.md](../../../../Docs/Niches/AMN-5_Vietnamese-Legends-for-Sleep/Niche.md); số đo 2026-11-03 |
 | Next step | Hoàn thành EPIC-003C đến G |
 
 **Câu hỏi nghiên cứu:** *Kể truyền thuyết và truyện cổ Việt Nam bằng tiếng Anh, dạng video dài để người lớn nghe trước khi ngủ, có chỗ đứng không, khi biết kho truyện, đối thủ, chính sách và chi phí?*

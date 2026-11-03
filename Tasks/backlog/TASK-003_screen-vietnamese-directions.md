@@ -18,7 +18,7 @@ Như [TASK-002](TASK-002_screen-four-niche-directions.md).
 
 ## 3. Acceptance criteria
 - [x] 1. Đo và lưu (SRC-85); đọc trang "made for kids" (SRC-86) và *Truyện Kiều* (SRC-87).
-- [x] 2. Đánh giá hai hướng trong [Sàng lọc §2.5, §2.6](../../Docs/Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md).
+- [x] 2. Đánh giá hai hướng trong [Sàng lọc §2.5, §2.6](../../Docs/Project-Management/Initiation-phase/Discover/Research/Niche-Screening-2026-11.md).
 - [x] 3. Sổ mọi hướng ngách ở [Docs/Niches/README.md](../../Docs/Niches/README.md).
 
 ## 4. Approach
@@ -27,7 +27,7 @@ Dùng lại công cụ đo; sửa công cụ để mã hóa đúng truy vấn c�
 ## 5. Output
 | File or place | Change |
 | :--- | :--- |
-| `Docs/Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md` | §2.5, §2.6, thứ tự mới |
+| `Docs/Project-Management/Initiation-phase/Discover/Research/Niche-Screening-2026-11.md` | §2.5, §2.6, thứ tự mới |
 | `Docs/Niches/README.md` | Sổ các hướng ngách |
 | `.github/scripts/youtube_search.py` | Mã hóa URL cho truy vấn có dấu |
 

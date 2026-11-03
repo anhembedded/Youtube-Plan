@@ -1,7 +1,7 @@
 # EPIC-003 — Discover ngách Truyền thuyết và truyện cổ Việt Nam để nghe trước khi ngủ (AMN-5)
 
 - **Status:** 🟡 Discover đang thực hiện
-- **Origin:** Owner, 2026-11-03: *"Note 2 ứng viên này ... làm từng cái 1"*; ứng viên rút ra từ [Sàng lọc §2.7](../../../Docs/Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md)
+- **Origin:** Owner, 2026-11-03: *"Note 2 ứng viên này ... làm từng cái 1"*; ứng viên rút ra từ [Sàng lọc §2.7](../../../Docs/Project-Management/Initiation-phase/Discover/Research/Niche-Screening-2026-11.md)
 - **North star:** [Discover của epic](discover/README.md); hồ sơ ngách [Niche.md](../../../Docs/Niches/AMN-5_Vietnamese-Legends-for-Sleep/Niche.md); khung chung [Discover §2](../../../Docs/Project-Management/Initiation-phase/Discover/Discover.md)
 - **Phases:** Charter: skipped — Clarify G1 và D-011 cho phạm vi · Discover: written · De-risk: skipped lúc này, mở epic riêng nếu owner duyệt ngách · Decisions: một decision record cuối epic
 - **Tracking:** [TRACKING.md](TRACKING.md)

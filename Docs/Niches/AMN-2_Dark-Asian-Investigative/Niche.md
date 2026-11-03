@@ -6,7 +6,7 @@
 | Điểm Ma trận 5 Trụ cột | **9.00 / 10 (Hạng 2 — Á quân Chiến lược)** |
 | Thị trường Mục tiêu | Global Tier 1 (Mỹ, Anh, Canada, Úc — Ngôn ngữ: Tiếng Anh) |
 | Lợi thế Cốt lõi | Kho phóng sự điều tra dài kỳ tiếng Trung khổng lồ + Tệp khán giả True Crime Âu Mỹ trung thành nhất YouTube |
-| Tài liệu Cha | [Discover §2.5](../../Project-Management/Initiation-phase/Discover/Discover.md#25-bàn-mổ-xẻ-2-nhóm-micro-niches-thuần-phương-tây-vs-bất-đối-xứng-xuyên-biên-giới) & [System Thinking](../../Project-Management/Initiation-phase/Discover/System-Thinking.md) |
+| Tài liệu Cha | [Discover §2.5](../../Project-Management/Initiation-phase/Discover/Discover.md#25-bàn-mổ-xẻ-2-nhóm-micro-niches-thuần-phương-tây-vs-bất-đối-xứng-xuyên-biên-giới) & [System Thinking](../../Project-Management/Initiation-phase/Discover/Frameworks/System-Thinking.md) |
 
 ---
 

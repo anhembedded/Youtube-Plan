@@ -1,6 +1,6 @@
 # Sàng lọc sơ bộ 4 hướng ngách mới (2026-11-03)
 
-**Phiên bản:** 0.7 (§2.10 dự đoán sáng tạo; §2.11 nghề trước và sau AI); (thêm hai hướng Việt Nam; 6 cách tiếp cận mới thời AI, §2.7; video ngủ về chiến tranh Việt Nam, §2.8; chủ đề chưa có theo nhu cầu, §2.9) · **Task:** [TASK-002](../../../../Tasks/backlog/TASK-002_screen-four-niche-directions.md), [TASK-003](../../../../Tasks/backlog/TASK-003_screen-vietnamese-directions.md), [TASK-004](../../../../Tasks/backlog/TASK-004_screen-ai-era-approaches.md), [TASK-005](../../../../Tasks/backlog/TASK-005_screen-vietnam-war-sleep.md), [TASK-006](../../../../Tasks/backlog/TASK-006_demand-led-topics.md), [TASK-007](../../../../Tasks/backlog/TASK-007_work-before-after-ai.md) · **Khung:** [Discover §2](Discover.md) (ma trận 5 trụ cột, TR-1 đến TR-5, ba bẫy hệ thống)
+**Phiên bản:** 0.7 (§2.10 dự đoán sáng tạo; §2.11 nghề trước và sau AI); (thêm hai hướng Việt Nam; 6 cách tiếp cận mới thời AI, §2.7; video ngủ về chiến tranh Việt Nam, §2.8; chủ đề chưa có theo nhu cầu, §2.9) · **Task:** [TASK-002](../../../../../Tasks/backlog/TASK-002_screen-four-niche-directions.md), [TASK-003](../../../../../Tasks/backlog/TASK-003_screen-vietnamese-directions.md), [TASK-004](../../../../../Tasks/backlog/TASK-004_screen-ai-era-approaches.md), [TASK-005](../../../../../Tasks/backlog/TASK-005_screen-vietnam-war-sleep.md), [TASK-006](../../../../../Tasks/backlog/TASK-006_demand-led-topics.md), [TASK-007](../../../../../Tasks/backlog/TASK-007_work-before-after-ai.md) · **Khung:** [Discover §2](../Discover.md) (ma trận 5 trụ cột, TR-1 đến TR-5, ba bẫy hệ thống)
 
 ## At a glance
 | | |
@@ -12,7 +12,7 @@
 | Tiếp theo | Owner chọn hướng để mở thư mục ngách và epic Discover riêng |
 
 ## 1. Cách đo
-10 truy vấn tiếng Anh mỗi hướng, đặt trước khi đo; tối đa 20 kết quả mỗi truy vấn trên trang tìm kiếm YouTube (SRC-84, công cụ [youtube_search.py](../../../../.github/scripts/youtube_search.py)). Chỉ số tính trên video dài từ 10 phút. Truy vấn chung thường trả về video phổ biến nhất, nên số này đo **có nhu cầu hay không và ai đang chiếm**, không đo khoảng trống chi tiết như ở ngách lịch sử (SRC-81).
+10 truy vấn tiếng Anh mỗi hướng, đặt trước khi đo; tối đa 20 kết quả mỗi truy vấn trên trang tìm kiếm YouTube (SRC-84, công cụ [youtube_search.py](../../../../../.github/scripts/youtube_search.py)). Chỉ số tính trên video dài từ 10 phút. Truy vấn chung thường trả về video phổ biến nhất, nên số này đo **có nhu cầu hay không và ai đang chiếm**, không đo khoảng trống chi tiết như ở ngách lịch sử (SRC-81).
 
 | Hướng | Kết quả | Video dài | Trung vị lượt xem (video dài) | Dưới 1.000 | Từ 100.000 | Từ 1 triệu | Đăng dưới 12 tháng |
 | :--- | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
@@ -53,8 +53,8 @@ So sánh để đọc: ở ngách lịch sử, 58% video dài dưới 1.000 lư�
 - **Rủi ro:** muốn giải thích một video lan truyền thì phải chiếu nó, tức tư liệu bên thứ ba (C1, R-2); chủ đề chính trị nhạy cảm; người thật bị nêu tên (R-9); owner không đọc tiếng Trung (R-8); tin thời sự nhanh cũ.
 
 ### 2.5 Video xã hội và trend Việt Nam, dịch lại, nhắm Việt kiều (owner hỏi 2026-11-03)
-- **Dùng clip gốc (react hoặc reup):** chính sách nội dung tái sử dụng cho phép "Reaction videos where you comment on the original video", nhưng ghi rõ các chính sách khác như bản quyền vẫn áp dụng (Fact, SRC-5). Mỗi clip của người khác có thể bị Content ID khiếu nại hoặc bị gậy. Quy tắc của dự án không cho dùng lại footage của nguồn (Clarify C1); làm react là đổi quy tắc gốc, cần owner quyết. Rủi ro mất tài khoản AdSense chính chủ: [Discover §5](Discover.md).
-- **Nhắm Việt kiều:** YouTube phân phối theo ngôn ngữ và sở thích, không theo ý người làm; video tiếng Việt nhiều khả năng chủ yếu được xem ở Việt Nam, nơi RPM được ghi là thấp ([Discover §1](Discover.md), Assumption, SRC-12 chưa kiểm). Tỷ lệ Việt kiều trong khán giả không có số công khai (Unknown, chỉ đo được sau khi đăng).
+- **Dùng clip gốc (react hoặc reup):** chính sách nội dung tái sử dụng cho phép "Reaction videos where you comment on the original video", nhưng ghi rõ các chính sách khác như bản quyền vẫn áp dụng (Fact, SRC-5). Mỗi clip của người khác có thể bị Content ID khiếu nại hoặc bị gậy. Quy tắc của dự án không cho dùng lại footage của nguồn (Clarify C1); làm react là đổi quy tắc gốc, cần owner quyết. Rủi ro mất tài khoản AdSense chính chủ: [Discover §5](../Discover.md).
+- **Nhắm Việt kiều:** YouTube phân phối theo ngôn ngữ và sở thích, không theo ý người làm; video tiếng Việt nhiều khả năng chủ yếu được xem ở Việt Nam, nơi RPM được ghi là thấp ([Discover §1](../Discover.md), Assumption, SRC-12 chưa kiểm). Tỷ lệ Việt kiều trong khán giả không có số công khai (Unknown, chỉ đo được sau khi đăng).
 - **Điểm cộng:** owner đọc được tiếng Việt và hiểu văn hóa, giải được R-8.
 - **Điểm trừ:** trend nhanh cũ, không thành tài sản dài hạn; người thường bị nêu tên (R-9).
 - **Kết luận sơ bộ:** không làm react hay reup. Kể lại bằng kịch bản và hình của mình thì chưa đo.
@@ -103,7 +103,7 @@ So sánh để đọc: ở ngách lịch sử, 58% video dài dưới 1.000 lư�
 
 **Cách ghép có vẻ hợp nhất với dự án (giả thuyết, chưa đo):** định dạng mà thời AI làm lớn (N1, video dài để ngủ) cộng nguồn kiểm chứng được, thứ kênh AI hàng loạt thiếu, cộng lợi thế đọc tiếng Việt của owner. Ví dụ: truyền thuyết và truyện cổ Việt Nam kể lại cho người lớn để nghe trước khi ngủ, mỗi truyện có nguồn. Cách khác: N6 (Việt Nam và Trung Hoa qua du ký cổ) vì nguồn tiếng Anh owner tự đọc được.
 
-### 2.8 Video ngủ về chiến tranh Việt Nam (owner hỏi 2026-11-03; [AMN-7](../../../Niches/AMN-7_Vietnam-War-for-Sleep/Niche.md))
+### 2.8 Video ngủ về chiến tranh Việt Nam (owner hỏi 2026-11-03; [AMN-7](../../../../Niches/AMN-7_Vietnam-War-for-Sleep/Niche.md))
 **Đo (SRC-103), video dài từ 10 phút:**
 
 | Truy vấn | Video dài | Trung vị lượt xem | Từ 100.000 | Từ 1 giờ | Cao nhất |
@@ -130,7 +130,7 @@ So sánh để đọc: ở ngách lịch sử, 58% video dài dưới 1.000 lư�
 - **Kết luận sơ bộ:** khả thi hơn truyện cổ về hình và nhu cầu, nhưng đông hơn nhiều, có rủi ro chính trị chưa đo, và bị chặn quảng cáo nếu kể chi tiết bạo lực. Chỗ đứng có thể có là "góc nhìn từ nguồn tiếng Việt, kể chậm, không bạo lực".
 
 ### 2.9 Chủ đề chưa có, thiết kế từ nhu cầu (owner hỏi 2026-11-03)
-Tiêu chí và nhu cầu có nguồn: [Demand-Criteria](Demand-Criteria.md) (ND-1 đến ND-6, CR-30 đến CR-37). Số đo: SRC-110 (18 truy vấn, chỉ tính kết quả tiêu đề tiếng Anh).
+Tiêu chí và nhu cầu có nguồn: [Demand-Criteria](../Frameworks/Demand-Criteria.md) (ND-1 đến ND-6, CR-30 đến CR-37). Số đo: SRC-110 (18 truy vấn, chỉ tính kết quả tiêu đề tiếng Anh).
 
 | Mã | Chủ đề | Nhu cầu chạm (CR-30) | Kết quả đầu có đúng chủ đề không (CR-31) | Nhu cầu kế bên (CR-32) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -152,7 +152,7 @@ Tiêu chí và nhu cầu có nguồn: [Demand-Criteria](Demand-Criteria.md) (ND-
 **Gợi ý ghép (giả thuyết):** TP-1 làm chính, TP-5 và TP-4 làm các loạt bên trong: "đời sống thường ngày của người Việt xưa, kể chậm cho người lớn", phục vụ nhu cầu hoài niệm, thư giãn, tìm cội nguồn; nối được với AMN-5 (truyện cổ) và AMN-6 (du ký cổ) như nguồn. Không dự báo được bùng nổ; chỉ bài thử mới đo được.
 
 ### 2.10 Dự đoán sáng tạo: chủ đề và định dạng chưa có (owner hỏi 2026-11-03; chưa đo)
-Owner làm rõ: muốn **dự đoán và sáng tạo**, không chỉ tìm cái đã có. Các ý dưới đây là giả thuyết của trợ lý, suy từ nhu cầu có nguồn ([Demand-Criteria](Demand-Criteria.md) ND-1 đến ND-6) và từ việc thời AI làm tràn nội dung hàng loạt (SRC-89, SRC-90). Chưa ý nào được đo.
+Owner làm rõ: muốn **dự đoán và sáng tạo**, không chỉ tìm cái đã có. Các ý dưới đây là giả thuyết của trợ lý, suy từ nhu cầu có nguồn ([Demand-Criteria](../Frameworks/Demand-Criteria.md) ND-1 đến ND-6) và từ việc thời AI làm tràn nội dung hàng loạt (SRC-89, SRC-90). Chưa ý nào được đo.
 
 | Mã | Ý tưởng | Vì sao có thể lớn lên | Rủi ro chính |
 | :--- | :--- | :--- | :--- |
@@ -169,7 +169,7 @@ Owner làm rõ: muốn **dự đoán và sáng tạo**, không chỉ tìm cái �
 **Không dự đoán được "bùng nổ":** không có nguồn nào cho phép nói một chủ đề sẽ bùng nổ. Cách duy nhất là đăng thử một vài video và đo chỉ số "Intro", thời lượng xem và lượt quay lại.
 
 ### 2.11 Nghề trước và sau AI: người ta đã làm thế nào, và giờ làm thế nào với AI (owner đề xuất 2026-11-03; TP-7)
-**Bối cảnh có nguồn (Fact, SRC-111, Pew, khảo sát 9/2025):** 21% người lao động Mỹ nói ít nhất một phần công việc của họ làm bằng AI, tăng từ 16% khoảng một năm trước; 65% vẫn nói hầu như không dùng AI trong công việc. Lo lắng về AI nói chung: ND-5 ([Demand-Criteria](Demand-Criteria.md)). Báo cáo Future of Jobs 2025 của WEF chưa đọc được (trang chặn truy cập tự động), nên không dùng số của nó.
+**Bối cảnh có nguồn (Fact, SRC-111, Pew, khảo sát 9/2025):** 21% người lao động Mỹ nói ít nhất một phần công việc của họ làm bằng AI, tăng từ 16% khoảng một năm trước; 65% vẫn nói hầu như không dùng AI trong công việc. Lo lắng về AI nói chung: ND-5 ([Demand-Criteria](../Frameworks/Demand-Criteria.md)). Báo cáo Future of Jobs 2025 của WEF chưa đọc được (trang chặn truy cập tự động), nên không dùng số của nó.
 
 **Đo (SRC-112), 12 truy vấn, video dài:**
 

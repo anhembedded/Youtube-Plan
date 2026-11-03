@@ -49,7 +49,7 @@ Từ tổng này, owner kết luận hai điều: video đầu mất bao lâu, v
 
 ## 3. Chi phí thật
 
-Điền từ hóa đơn hoặc màn hình thanh toán. Giá niêm yết đã kiểm tra nằm ở [Benchmark](../../../../Project-Management/Initiation-phase/Discover/AI-Tools-Benchmark.md) (SRC-27, SRC-29, SRC-30, SRC-48, SRC-49); đó là giá tham chiếu, không phải chi phí đã trả.
+Điền từ hóa đơn hoặc màn hình thanh toán. Giá niêm yết đã kiểm tra nằm ở [Benchmark](../../../../Project-Management/Initiation-phase/Discover/Research/AI-Tools-Benchmark.md) (SRC-27, SRC-29, SRC-30, SRC-48, SRC-49); đó là giá tham chiếu, không phải chi phí đã trả.
 
 | Hạng mục | Gói đã chọn | Số tiền thật (USD) | Chứng từ | Ghi chú |
 | :--- | :--- | :---: | :--- | :--- |

@@ -4,9 +4,9 @@
 | :--- | :--- |
 | Version | 2.2 (2026-11-02: gỡ điểm số và "thử nghiệm" không có bằng chứng; kiểm tra lại giá trên trang chính thức; bỏ vụ Ngao Thái) |
 | Phase | Gate 2 — Discover |
-| Thuộc Task | [EPIC-001B3](../../../../Tasks/epics/EPIC-001_project-start/completed/EPIC-001B3_ai-tools.md) |
-| Quyết định liên quan | [D-011](../../../Decisions/D-011_drop-amn1-and-reopen-niche-selection.md) (bỏ AMN-1: các phần riêng của ngách đó đã gỡ khỏi tài liệu này; chuỗi chờ ngách mới); [D-006](../../../Decisions/D-006_use-elevenlabs-starter-for-pilot.md) (ElevenLabs) |
-| Ràng buộc & Giả định | [Clarify C2](../Clarify/Clarify.md#51-constraints) (Ngân sách công cụ), [Approach R-8](../Approach.md#7-risk-register) (Sai lệch dịch thuật), [Clarify A4](../Clarify/Clarify.md#52-assumptions) (Độ chính xác dữ kiện) |
+| Thuộc Task | [EPIC-001B3](../../../../../Tasks/epics/EPIC-001_project-start/completed/EPIC-001B3_ai-tools.md) |
+| Quyết định liên quan | [D-011](../../../../Decisions/D-011_drop-amn1-and-reopen-niche-selection.md) (bỏ AMN-1: các phần riêng của ngách đó đã gỡ khỏi tài liệu này; chuỗi chờ ngách mới); [D-006](../../../../Decisions/D-006_use-elevenlabs-starter-for-pilot.md) (ElevenLabs) |
+| Ràng buộc & Giả định | [Clarify C2](../../Clarify/Clarify.md#51-constraints) (Ngân sách công cụ), [Approach R-8](../../Approach.md#7-risk-register) (Sai lệch dịch thuật), [Clarify A4](../../Clarify/Clarify.md#52-assumptions) (Độ chính xác dữ kiện) |
 
 > **Độ tin cậy của tài liệu (2026-11-02).** Chỉ **giá, gói cước và điều khoản** ở dưới là Fact, mỗi mục kèm nguồn có link và ngày kiểm tra (SRC-27, SRC-28, SRC-29, SRC-30, SRC-48, SRC-49). Các cột "Đánh giá CR-1 / CR-2 / CR-3" là **nhận định của trợ lý, chưa chạy thử và chưa đo**; không có điểm số nào ở bản trước là kết quả thử nghiệm. Vì vậy mọi lựa chọn dưới đây là **đề xuất** chờ owner duyệt, và được kiểm chứng thật ở Gate 3 (De-risk).
 
@@ -15,7 +15,7 @@
 ## 1. Bối cảnh, Vấn đề Cốt lõi & Tiêu chí Đánh giá (Problem Definition & Evaluation Criteria)
 
 ### 1.1 Bối cảnh thực tế (Context)
-Kênh YouTube sản xuất video tài liệu dài bằng tiếng Anh hướng tới khán giả Global Tier 1 (US, UK, CA, AU); ngách cụ thể đang được chọn lại sau [D-011](../../../Decisions/D-011_drop-amn1-and-reopen-niche-selection.md). Dự án do một Solo Owner vận hành, bắt đầu từ con số 0. Để xây dựng quy trình sản xuất có thể lặp lại ([Clarify O2](../Clarify/Clarify.md#22-objectives)), chủ dự án phải giải quyết các bài toán kỹ thuật và vận hành dưới đây mà không rơi vào bẫy "thấy công cụ nào nổi tiếng là mua công cụ đó".
+Kênh YouTube sản xuất video tài liệu dài bằng tiếng Anh hướng tới khán giả Global Tier 1 (US, UK, CA, AU); ngách cụ thể đang được chọn lại sau [D-011](../../../../Decisions/D-011_drop-amn1-and-reopen-niche-selection.md). Dự án do một Solo Owner vận hành, bắt đầu từ con số 0. Để xây dựng quy trình sản xuất có thể lặp lại ([Clarify O2](../../Clarify/Clarify.md#22-objectives)), chủ dự án phải giải quyết các bài toán kỹ thuật và vận hành dưới đây mà không rơi vào bẫy "thấy công cụ nào nổi tiếng là mua công cụ đó".
 
 ### 1.2 Bóc tách 5 Bài toán Kỹ thuật & Vận hành (The 5 Core Problems — PRB)
 Toàn bộ các khó khăn và rào cản được định danh bằng mã `PRB-1` đến `PRB-5`:
@@ -193,7 +193,7 @@ Thực hiện phân tích tiền tử thi (Pre-Mortem Analysis): *"Giả sử 6 
 ## 11. Đánh giá Hiệu quả Kinh tế & Khuyến nghị Hành động
 
 ### 11.1 Phân tích Điểm Hòa vốn & Tỷ suất Lợi nhuận (ROI Analysis)
-- **Assumption, chưa có nguồn hợp lệ:** RPM \$5.00 – \$9.50 từng được giả định cho ngách cũ; con số này không còn áp dụng ([Clarify G2](../Clarify/Clarify.md#4-scope-and-grey-areas)). SRC-24, nguồn cũ của số này, đã bị gắn cờ chưa có link và mâu thuẫn; `TODO → De-risk phase`: tìm nguồn có link hoặc lấy số đo từ analytics thật. Kênh cũng chưa có doanh thu quảng cáo cho đến khi vào Chương trình Đối tác YouTube, nên chi phí công cụ phát sinh trước doanh thu. Phép tính dưới đây chỉ là ví dụ số học:
+- **Assumption, chưa có nguồn hợp lệ:** RPM \$5.00 – \$9.50 từng được giả định cho ngách cũ; con số này không còn áp dụng ([Clarify G2](../../Clarify/Clarify.md#4-scope-and-grey-areas)). SRC-24, nguồn cũ của số này, đã bị gắn cờ chưa có link và mâu thuẫn; `TODO → De-risk phase`: tìm nguồn có link hoặc lấy số đo từ analytics thật. Kênh cũng chưa có doanh thu quảng cáo cho đến khi vào Chương trình Đối tác YouTube, nên chi phí công cụ phát sinh trước doanh thu. Phép tính dưới đây chỉ là ví dụ số học:
   - Kênh chỉ cần đạt **6.000 – 10.000 lượt xem / tháng** là đã hoàn toàn hòa vốn chi phí công cụ (\$53/tháng).
   - Khi kênh đạt mức lưu lượng khiêm tốn **50.000 view / tháng**, doanh thu đạt **\$250 – \$475 / tháng** (~6,2M – 11,8M VNĐ). Chi phí công cụ chỉ chiếm **11% – 21% doanh thu**, mang lại tỷ suất lợi nhuận ròng $\ge 80\%$.
 

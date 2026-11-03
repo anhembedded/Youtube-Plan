@@ -12,7 +12,7 @@
 ## 1. Context and problem (Bối cảnh và Vấn đề)
 
 ### 1.1 Bối cảnh thực tế (Context)
-Dự án đã lựa chọn ngách **AMN-1: Extreme Survival & Uncharted Disasters** ([D-002](../../../../Docs/Decisions/D-002_select-amn1-extreme-survival-niche.md)) và định hình bộ công cụ sản xuất tối ưu ([AI-Tools-Benchmark.md](../../../../Docs/Project-Management/Initiation-phase/Discover/AI-Tools-Benchmark.md)). 
+Dự án đã lựa chọn ngách **AMN-1: Extreme Survival & Uncharted Disasters** ([D-002](../../../../Docs/Decisions/D-002_select-amn1-extreme-survival-niche.md)) và định hình bộ công cụ sản xuất tối ưu ([AI-Tools-Benchmark.md](../../../../Docs/Project-Management/Initiation-phase/Discover/Research/AI-Tools-Benchmark.md)). 
 
 Tuy nhiên, đặc thù của ngách `AMN-1` là:
 1. Nguồn cốt truyện xuất phát từ các vụ tai nạn có thật tại Trung Quốc được đăng tải trên mạng xã hội (`8264.com`, `Zhihu`, diễn đàn dã ngoại).
@@ -46,7 +46,7 @@ Mọi quy chuẩn biên tập và vận hành phải đáp ứng 4 tiêu chí đ
 - [x] **Tiêu chí 3 (Quy chế Quản lý Bản quyền Tài nguyên — Asset Compliance Checklist):** Thiết lập quy định ghi nguồn bản đồ Google Earth Studio chuẩn xác, bản quyền hình ảnh Midjourney/Flux thương mại và kho âm thanh bản quyền sạch.
 - [x] **Tiêu chí 4 (Ma trận Quyết định Khai báo Nhãn AI — Synthetic Content Matrix):** Xây dựng cây quyết định hướng dẫn chủ dự án khi upload video lên YouTube Studio (tích chọn mục nào, trường hợp nào dán nhãn, trường hợp nào miễn trừ).
 - [x] **Tiêu chí 5 (Sổ tay Từ vựng An toàn & Tránh Đô la Vàng — Safe Narrative Lexicon):** Lập bảng chuyển đổi từ khóa nhạy cảm (tử vong, tai nạn, thi thể, ảo giác) sang thuật ngữ khoa học tài liệu được YouTube chấp thuận.
-- [x] **Tiêu chí 6 (Tài liệu hóa & Đồng bộ dự án):** Ban hành tài liệu `Docs/Project-Management/Initiation-phase/Discover/YouTube-Policies-Compliance.md`, cập nhật `Discover.md §8`, cập nhật Assumption log và bảo đảm `python .github/scripts/check_docs.py` đạt 0 lỗi.
+- [x] **Tiêu chí 6 (Tài liệu hóa & Đồng bộ dự án):** Ban hành tài liệu `Docs/Project-Management/Initiation-phase/Discover/Frameworks/YouTube-Policies-Compliance.md`, cập nhật `Discover.md §8`, cập nhật Assumption log và bảo đảm `python .github/scripts/check_docs.py` đạt 0 lỗi.
 
 ---
 
@@ -61,7 +61,7 @@ Mọi quy chuẩn biên tập và vận hành phải đáp ứng 4 tiêu chí đ
 | File hoặc vị trí | Nội dung thay đổi |
 | :--- | :--- |
 | `Tasks/epics/EPIC-001_project-start/completed/EPIC-001B4_youtube-policies.md` | Hồ sơ task theo dõi tiến độ khảo sát chính sách YouTube (Đã hoàn thành) |
-| `Docs/Project-Management/Initiation-phase/Discover/YouTube-Policies-Compliance.md` | Tài liệu nghiên cứu chi tiết: quy chuẩn chuyển hóa 4 lớp, checklist bản quyền, ma trận nhãn AI và sổ tay từ khóa an toàn |
+| `Docs/Project-Management/Initiation-phase/Discover/Frameworks/YouTube-Policies-Compliance.md` | Tài liệu nghiên cứu chi tiết: quy chuẩn chuyển hóa 4 lớp, checklist bản quyền, ma trận nhãn AI và sổ tay từ khóa an toàn |
 | `Docs/Project-Management/Initiation-phase/Discover/Discover.md` | Cập nhật §8 phản ánh kết quả khảo sát chính sách YouTube |
 | `Docs/README.md` | Cập nhật Document map và trạng thái tiến độ |
 | `Tasks/epics/EPIC-001_project-start/TRACKING.md` | Cập nhật trạng thái Gantt và bảng ma trận task |

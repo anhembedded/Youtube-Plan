@@ -37,7 +37,7 @@ flowchart TD
 - **Git:** run `git status --short` and `git diff` before assuming the work is untouched.
 - **Task:** resolve it by ID or path. For an epic child, read the epic `README.md`, its decisions and dependencies. Never recreate an existing task record.
 - **Board first:** before starting or resuming an epic child, show the epic's Kanban (from its README table) and its Gantt in chat, validated per [the Mermaid validation workflow](references/mermaid-validation.md); mark the current task and the next action.
-- **Niche folders:** work on one candidate niche stays in `Docs/Niches/<niche>/` and its Discover epic (`.agents/skills/Project-Manager/framework.md` §3). Before moving or deleting a file, list what links to it; the guard reports broken links.
+- **Niche folders:** work on one candidate niche stays in `Docs/Niches/<niche>/` and its Discover epic (`.agents/skills/Project-Manager/references/framework.md` §3). Before moving or deleting a file, list what links to it; the guard reports broken links.
 - **No record, no work:** if new work has no task file, create one from `.agents/templates/task.md` (`TASK-nnn` under `Tasks/backlog/`, or an epic child via `.agents/skills/create-epic/SKILL.md`) before changing anything else.
 
 ## 4. Scope
@@ -49,7 +49,7 @@ flowchart TD
    | A decision between alternatives | `.agents/templates/decision.md`, the decision log in `Docs/README.md` §4 |
    | Research (policies, market, tools, competitors) | Constitution invariant 1: primary sources, date checked, Fact / Assumption / Open question |
    | Anything about a source story | Constitution invariant 12: idea only, source recorded |
-   | Status or gate questions | `.agents/skills/Project-Manager/framework.md` §4 |
+   | Status or gate questions | `.agents/skills/Project-Manager/references/framework.md` §4 |
 3. **Problem-Criteria-Solution Separation & ID Rigor:** When framing or executing a research, benchmark, or decision task, never embed solutions or tools inside the problem statement. Ensure problems have IDs (`PRB-n`), criteria have IDs (`CR-n`), candidates have IDs (`SL-n`), and options have IDs (`OPT-x`).
 
 ## 5. Do the Work
@@ -67,4 +67,4 @@ flowchart TD
 - **Epic child:** in the same commit update the epic README row and `TRACKING.md` (the bar becomes `done` with real dates, dependent bars move, the matrix and log gain the commit), per section 7.1 of `.agents/skills/create-epic/SKILL.md`. Starting a child marks its bar `active` the same way.
 - Update `Tasks/README.md` and, when a document, question or decision changed, `Docs/README.md`.
 - No pull requests (owner's decision, 2026-11-02). Commit and push straight to `main`, one commit per task or small batch.
-- Report in the format of `.agents/skills/Project-Manager/framework.md` §4, conclusion first.
+- Report in the format of `.agents/skills/Project-Manager/references/framework.md` §4, conclusion first.

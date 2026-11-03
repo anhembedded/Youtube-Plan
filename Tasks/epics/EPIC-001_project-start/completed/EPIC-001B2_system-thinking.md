@@ -20,7 +20,7 @@ Chủ sở hữu yêu cầu áp dụng **Systems Thinking** dựa trên mô hìn
 - [x] **Trụ cột 3 (Causality & Delays):** Bóc tách mối quan hệ nhân quả phi tuyến và các độ trễ chí mạng: độ trễ thanh toán AdSense 21–56 ngày, độ trễ lập chỉ mục Cold Start 1–3 tháng, và độ trễ quét bản quyền của MCN.
 - [x] **Trụ cột 4 (Stocks and Flows):** Bảng định lượng tích trữ (Stocks) và dòng chảy (Flows) so sánh tài sản số dài hạn vs dòng tiền chộp giật.
 - [x] **System Specifications for AI Tools:** Xác định rõ bộ tiêu chí kỹ thuật đầu vào làm căn cứ chuẩn xác cho task benchmark công cụ AI (`EPIC-001B3`).
-- [x] Toàn bộ tài liệu phân tích được hoàn thiện tại `Docs/Project-Management/Initiation-phase/Discover/System-Thinking.md` và liên kết trong `Discover.md`.
+- [x] Toàn bộ tài liệu phân tích được hoàn thiện tại `Docs/Project-Management/Initiation-phase/Discover/Frameworks/System-Thinking.md` và liên kết trong `Discover.md`.
 
 ## 3. Approach (Cách tiếp cận triển khai)
 1. Bóc tách 6 subsystem tạo nên chuỗi giá trị sản xuất video và kiếm tiền từ YouTube.
@@ -32,7 +32,7 @@ Chủ sở hữu yêu cầu áp dụng **Systems Thinking** dựa trên mô hìn
 ## 4. Output (Sản phẩm bàn giao)
 | File hoặc vị trí | Nội dung thay đổi |
 | :--- | :--- |
-| `Docs/Project-Management/Initiation-phase/Discover/System-Thinking.md` | Tài liệu phân tích chuyên sâu Systems Thinking 4 trụ cột |
+| `Docs/Project-Management/Initiation-phase/Discover/Frameworks/System-Thinking.md` | Tài liệu phân tích chuyên sâu Systems Thinking 4 trụ cột |
 | `Docs/Case-Studies/CS-001_avoiding-tool-first-thinking-trap.md` | Case study CS-001 chuẩn STAR về bẫy Tool-First Thinking phục vụ phỏng vấn Senior PM |
 | `Docs/Project-Management/Initiation-phase/Discover/Discover.md` | Cập nhật §5 và §8, liên kết chéo tới System-Thinking.md |
 | `Tasks/epics/EPIC-001_project-start/TRACKING.md` | Cập nhật tiến độ task và biểu đồ Gantt |

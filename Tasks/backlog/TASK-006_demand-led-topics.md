@@ -14,11 +14,11 @@
 Owner muốn tìm chủ đề chưa có người làm, đi từ nhu cầu của con người và xã hội, với tiêu chí viết trước.
 
 ## 2. Evaluation criteria
-[Demand-Criteria](../../Docs/Project-Management/Initiation-phase/Discover/Demand-Criteria.md) CR-30 đến CR-37.
+[Demand-Criteria](../../Docs/Project-Management/Initiation-phase/Discover/Frameworks/Demand-Criteria.md) CR-30 đến CR-37.
 
 ## 3. Acceptance criteria
 - [x] 1. Tiêu chí viết trước khi đo, mỗi nhu cầu có nguồn đã lưu (SRC-105 đến SRC-109).
-- [x] 2. Đo 6 chủ đề (SRC-110) và chấm ở [Sàng lọc §2.9](../../Docs/Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md).
+- [x] 2. Đo 6 chủ đề (SRC-110) và chấm ở [Sàng lọc §2.9](../../Docs/Project-Management/Initiation-phase/Discover/Research/Niche-Screening-2026-11.md).
 - [x] 3. Ghi vào sổ ý tưởng.
 
 ## 4. Approach
@@ -27,8 +27,8 @@ Owner muốn tìm chủ đề chưa có người làm, đi từ nhu cầu của 
 ## 5. Output
 | File or place | Change |
 | :--- | :--- |
-| `Docs/Project-Management/Initiation-phase/Discover/Demand-Criteria.md` | Tiêu chí mới |
-| `Docs/Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md` | §2.9 |
+| `Docs/Project-Management/Initiation-phase/Discover/Frameworks/Demand-Criteria.md` | Tiêu chí mới |
+| `Docs/Project-Management/Initiation-phase/Discover/Research/Niche-Screening-2026-11.md` | §2.9 |
 | `.agents/rules/document-rules.md` | Tiền tố ND-1 |
 
 ## 6. Verification

@@ -1,6 +1,6 @@
 # Vụ Hugjiltu (Hohhot, 1996 đến 2014): bản dữ kiện và lời đọc 2 phút (thử nghiệm T-B)
 
-**Phiên bản:** 0.1 (2026-11-03) · **Thuộc:** [Đề bài CR-22](../../../../Project-Management/Initiation-phase/Discover/CR-22_Visual-Cost-Test.md) §3 · **Task:** [EPIC-001C6](../../../../../Tasks/epics/EPIC-001_project-start/cancelled/EPIC-001C6_rescore-niches-visual-cost.md)
+**Phiên bản:** 0.1 (2026-11-03) · **Thuộc:** [Đề bài CR-22](../../../../Project-Management/Initiation-phase/Discover/Frameworks/CR-22_Visual-Cost-Test.md) §3 · **Task:** [EPIC-001C6](../../../../../Tasks/epics/EPIC-001_project-start/cancelled/EPIC-001C6_rescore-niches-visual-cost.md)
 
 ## At a glance
 | | |
@@ -13,7 +13,7 @@
 | Tiếp theo | Owner tạo giọng đọc, đo độ dài tệp; dựng hình theo [Visual-Prompts](Visual-Prompts.md) và ghi giờ vào bảng của đề bài |
 
 ## 1. Vì sao chọn vụ này
-Tiêu chí lấy từ [đề bài §3](../../../../Project-Management/Initiation-phase/Discover/CR-22_Visual-Cost-Test.md): có nguồn công khai chính thức, và không lẫn với pilot.
+Tiêu chí lấy từ [đề bài §3](../../../../Project-Management/Initiation-phase/Discover/Frameworks/CR-22_Visual-Cost-Test.md): có nguồn công khai chính thức, và không lẫn với pilot.
 - **Có nguồn chính thức đọc được:** trang của Tòa án nhân dân tối cao có đủ ngày, số hiệu bản án và ba lý do tuyên vô tội (SRC-69, đã lưu ở [Evidence](../../../../Evidence/README.md)).
 - **Khác pilot:** vụ ở Hohhot (Nội Mông), không phải Bạch Ngân. Nếu dùng vụ án Bạch Ngân năm 1988 đến 2002, T-A và T-B cùng một thành phố và có thể dùng chung hình, làm sai phép so sánh.
 - **Chứa đủ loại hình ảnh của ngách án:** dòng thời gian, tài liệu và lý lẽ chứng cứ, địa điểm cỡ thành phố. Không cần ảnh người thật.
@@ -56,7 +56,7 @@ Nhãn: **Fact** = bài chính thức nói rõ; **Fact (2 nguồn)** = có thêm 
 **Đã tránh:** tên nạn nhân (bài chỉ ghi họ), tên nhân chứng và tên cha mẹ (không cần cho nội dung), mô tả bạo lực chi tiết.
 
 ## 4. Lời đọc (tiếng Anh)
-Đo độ dài bằng tệp âm thanh thật; mục tiêu 2 phút, chấp nhận 1:45 đến 2:15 ([đề bài §2](../../../../Project-Management/Initiation-phase/Discover/CR-22_Visual-Cost-Test.md)). Nếu lệch, cắt hoặc thêm cả câu, không đổi dữ kiện.
+Đo độ dài bằng tệp âm thanh thật; mục tiêu 2 phút, chấp nhận 1:45 đến 2:15 ([đề bài §2](../../../../Project-Management/Initiation-phase/Discover/Frameworks/CR-22_Visual-Cost-Test.md)). Nếu lệch, cắt hoặc thêm cả câu, không đổi dữ kiện.
 
 ```text
 On the night of the ninth of April, 1996, in the city of Hohhot, in northern China, a young woman left a restaurant at about a quarter to eight. At a quarter past nine, she was found in a public women's toilet near a wool mill's dormitories. She did not survive. The autopsy would later give the cause: strangulation.

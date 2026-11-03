@@ -12,7 +12,7 @@
 ## 1. Context and problem (Bối cảnh và Vấn đề)
 
 ### 1.1 Bối cảnh thực tế (Context)
-Sau khi chủ dự án ban hành quyết định [D-002](../../../../Docs/Decisions/D-002_select-amn1-extreme-survival-niche.md) lựa chọn ngách **AMN-1 (Extreme Survival & Uncharted Disasters)** và hoàn thiện mô hình [System-Thinking v2.0](../../../../Docs/Project-Management/Initiation-phase/Discover/System-Thinking.md), dự án đã xác định rõ sản phẩm đầu ra là các video tài liệu dài 15–20 phút (kèm Shorts dẫn phễu) xuất bản bằng tiếng Anh cho thị trường Global Tier 1.
+Sau khi chủ dự án ban hành quyết định [D-002](../../../../Docs/Decisions/D-002_select-amn1-extreme-survival-niche.md) lựa chọn ngách **AMN-1 (Extreme Survival & Uncharted Disasters)** và hoàn thiện mô hình [System-Thinking v2.0](../../../../Docs/Project-Management/Initiation-phase/Discover/Frameworks/System-Thinking.md), dự án đã xác định rõ sản phẩm đầu ra là các video tài liệu dài 15–20 phút (kèm Shorts dẫn phễu) xuất bản bằng tiếng Anh cho thị trường Global Tier 1.
 
 Tuy nhiên, chủ dự án bắt đầu từ con số 0, vận hành một mình (Solo Owner) và chưa từng thiết lập dây chuyền sản xuất video tài liệu này bao giờ. Vùng chưa rõ **G4 (Bộ công cụ sản xuất)** và ràng buộc **C2 (Ngân sách công cụ hàng tháng)** hiện vẫn đang để ngỏ.
 
@@ -41,7 +41,7 @@ Mọi giải pháp công nghệ được đưa vào khảo sát bắt buộc ph�
 - [x] **Tiêu chí 2 (Đo đạc & Benchmark thực nghiệm):** Tiến hành đo đạc thông số thực tế, đối chiếu ưu/nhược điểm và đánh đổi (trade-offs) của các phương án ứng viên dựa trên bằng chứng và dữ liệu kiểm chứng.
 - [x] **Tiêu chí 3 (Đề xuất giải pháp & Bảng dự toán C2):** Xây dựng các kịch bản công cụ cụ thể (Phương án Tiết kiệm Lean vs Phương án Tiêu chuẩn Pro) kèm tổng chi phí hàng tháng bằng USD và VNĐ có trích dẫn nguồn giá cước chính thức.
 - [x] **Tiêu chí 4 (Phân tích Kịch bản Thất bại & Phác đồ Phòng ngừa):** Nhận diện cụ thể 6 bẫy chết người (`TR-06` đến `TR-11`) trong quá trình vận hành cỗ máy AMN-1 và thiết lập phác đồ kỹ thuật bắt buộc để phòng ngừa.
-- [x] **Tiêu chí 5 (Tài liệu hóa & Đồng bộ dự án):** Ban hành tài liệu nghiên cứu `Docs/Project-Management/Initiation-phase/Discover/AI-Tools-Benchmark.md`, cập nhật `Discover.md §6`, bổ sung Source register trong `Docs/README.md` và bảo đảm `check_docs.py` đạt 0 lỗi.
+- [x] **Tiêu chí 5 (Tài liệu hóa & Đồng bộ dự án):** Ban hành tài liệu nghiên cứu `Docs/Project-Management/Initiation-phase/Discover/Research/AI-Tools-Benchmark.md`, cập nhật `Discover.md §6`, bổ sung Source register trong `Docs/README.md` và bảo đảm `check_docs.py` đạt 0 lỗi.
 
 ---
 
@@ -62,7 +62,7 @@ Mọi giải pháp công nghệ được đưa vào khảo sát bắt buộc ph�
 | File hoặc vị trí | Nội dung thay đổi |
 | :--- | :--- |
 | `Tasks/epics/EPIC-001_project-start/incomplete/EPIC-001B3_ai-tools.md` | Hồ sơ task theo dõi tiến độ benchmark công cụ AI |
-| `Docs/Project-Management/Initiation-phase/Discover/AI-Tools-Benchmark.md` | Tài liệu nghiên cứu chi tiết: bóc tách bài toán, khảo sát phổ giải pháp, phân tích đánh đổi và dự toán chi phí |
+| `Docs/Project-Management/Initiation-phase/Discover/Research/AI-Tools-Benchmark.md` | Tài liệu nghiên cứu chi tiết: bóc tách bài toán, khảo sát phổ giải pháp, phân tích đánh đổi và dự toán chi phí |
 | `Docs/Project-Management/Initiation-phase/Discover/Discover.md` | Cập nhật §6 và §8 phản ánh kết quả benchmark |
 | `Docs/README.md` | Bổ sung các nguồn dữ liệu giá cước vào Source register và cập nhật Document map |
 | `Tasks/epics/EPIC-001_project-start/TRACKING.md` | Cập nhật trạng thái Gantt và ma trận task |

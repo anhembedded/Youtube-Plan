@@ -14,7 +14,7 @@
 ---
 
 ## 1. Context (Bối cảnh)
-- [Benchmark](../Project-Management/Initiation-phase/Discover/AI-Tools-Benchmark.md) đề xuất ElevenLabs cho giọng đọc (SL-13), chờ owner duyệt.
+- [Benchmark](../Project-Management/Initiation-phase/Discover/Research/AI-Tools-Benchmark.md) đề xuất ElevenLabs cho giọng đọc (SL-13), chờ owner duyệt.
 - Giá niêm yết kiểm tra 2026-11-02: Starter tháng đầu $1, sau đó $6 mỗi tháng, 30.000 credit (Fact, SRC-27).
 - Owner đã tự mua gói và báo trong chat khoản $1,1. Chưa có hóa đơn trong repo. Chênh lệch $0,10 so với giá niêm yết chưa được giải thích (có thể là thuế hoặc phí; owner xác nhận từ hóa đơn).
 

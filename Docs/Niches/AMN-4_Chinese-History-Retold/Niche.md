@@ -14,12 +14,12 @@
 | Đạt ở đâu | Kho nguồn lớn và có số (SRC-79); lợi thế "bức tường ngôn ngữ" có cơ sở vì chỉ một trong 24 bộ sử đang được dịch trọn sang tiếng Anh (SRC-79); không cần toạ độ chính xác của sự kiện; nhân vật đã mất nên ít rủi ro với người thật |
 | Chưa đạt hoặc chưa biết | Độ phủ tiếng Anh theo từng chủ đề, đối thủ, RPM, giờ làm mỗi video, khả năng dịch Hán văn cổ bằng công cụ, và nguồn ảnh (cần owner duyệt tư liệu bên thứ ba) |
 | Điều cần owner duyệt | Chọn ngách (đổi thể loại); dùng ảnh miền công cộng CC0 của The Met (SRC-76) làm tư liệu bên thứ ba (Clarify C1, C7) |
-| Bước tiếp | Owner duyệt hoặc loại; nếu duyệt, soạn bài thử 2 phút theo khuôn [CR-22](../../Project-Management/Initiation-phase/Discover/CR-22_Visual-Cost-Test.md) |
+| Bước tiếp | Owner duyệt hoặc loại; nếu duyệt, soạn bài thử 2 phút theo khuôn [CR-22](../../Project-Management/Initiation-phase/Discover/Frameworks/CR-22_Visual-Cost-Test.md) |
 
 ## 1. Định vị và tâm lý học khán giả (S7)
 - **Định vị:** "ngách trong ngách" nghĩa là một vòng sự kiện cụ thể, không phải "lịch sử Trung Quốc" chung chung: ví dụ một cuộc đảo chính, một cuộc vây thành hay một vụ án triều đình trong một bộ sử. Kênh phải giữ một cụm 15 đến 20 video trong cùng một vòng (TR-5, [Discover §3.2](../../Project-Management/Initiation-phase/Discover/Discover.md)).
 - **Khán giả:** người nói tiếng Anh thích lịch sử và tài liệu dài; cùng nhóm khán giả "audio-first" mà [Discover §2.2.3](../../Project-Management/Initiation-phase/Discover/Discover.md) mô tả cho thể loại này (15 đến 30 phút). Chưa có số liệu về khán giả riêng của ngách này.
-- **Tâm lý học:** khung "limbic" trong Discover đã bị đánh giá lại là lỗi thời ([System Thinking §3.4](../../Project-Management/Initiation-phase/Discover/System-Thinking.md), PSY-1, PSY-2). Cái còn dùng được: nhân vật thật với quyết định và hậu quả (xem PSY-6 về hindsight bias), tò mò về kết cục. Lịch sử có đủ yếu tố này; mức hấp dẫn so với kể chuyện về người đương thời không được đo.
+- **Tâm lý học:** khung "limbic" trong Discover đã bị đánh giá lại là lỗi thời ([System Thinking §3.4](../../Project-Management/Initiation-phase/Discover/Frameworks/System-Thinking.md), PSY-1, PSY-2). Cái còn dùng được: nhân vật thật với quyết định và hậu quả (xem PSY-6 về hindsight bias), tò mò về kết cục. Lịch sử có đủ yếu tố này; mức hấp dẫn so với kể chuyện về người đương thời không được đo.
 - **Bài học cho khán giả (MV-4, AC5):** chính sử sẵn có phần đánh giá nguyên nhân thành bại, có thể làm nguồn chính thức cho bài học theo L-1 đến L-5, thay vì tự nghĩ.
 
 ## 2. Sourcing Spike: mỏ nguyên liệu (S0, S1)
@@ -55,7 +55,7 @@
 2. *Sau 3 video khán giả có nhờn không?* Không đo được trước khi đăng.
 3. *Biến số nào bị bỏ sót có thể giết ngách này?* Khả năng dịch Hán văn cổ và đối chiếu; nhãn "inauthentic content" do kênh lịch sử bằng AI đã đông (chưa đo, SRC-5 mô tả tiêu chí); khoảng trống tiếng Anh nhỏ hơn dự đoán.
 
-## 6. Đối chiếu ma trận 5 trụ cột (lịch sử; tiêu chí hiện hành ở [Niche-Criteria](../../Project-Management/Initiation-phase/Discover/Niche-Criteria.md), theo đó AMN-4 rớt ở cổng CR-41 vì nguồn chính bằng tiếng Trung) ([Discover §2.6](../../Project-Management/Initiation-phase/Discover/Discover.md))
+## 6. Đối chiếu ma trận 5 trụ cột (lịch sử; tiêu chí hiện hành ở [Niche-Criteria](../../Project-Management/Initiation-phase/Discover/Frameworks/Niche-Criteria.md), theo đó AMN-4 rớt ở cổng CR-41 vì nguồn chính bằng tiếng Trung) ([Discover §2.6](../../Project-Management/Initiation-phase/Discover/Discover.md))
 Không cho điểm số: các điểm ở Discover là chủ quan và ngách này chưa có số đo; điểm mới không so được với 9,25 và 9,00. Ghi mức bằng chứng:
 
 | Trụ cột | Mức hiện tại | Bằng chứng |
@@ -64,7 +64,7 @@ Không cho điểm số: các điểm ở Discover là chủ quan và ngách nà
 | C2 Tâm lý và độ sâu thị trường (25%) | Chưa biết | Không có số liệu khán giả; PSY-1, PSY-2 gỡ khẳng định cũ |
 | C3 Khả thi solo, ≤ 14 giờ mỗi tuần (20%) | Chưa biết | Hình: có nguồn ảnh (SRC-76, SRC-77). Giờ: chưa đo; Hán văn cổ làm khâu 1 khó hơn |
 | C4 RPM và an toàn quảng cáo (15%) | RPM chưa biết; an toàn có thể tốt | RPM chỉ có ước lượng từ trang bán công cụ, chưa kiểm. Chính sách bạo lực: bối cảnh giáo dục được tính, không có mục riêng cho lịch sử (SRC-73) |
-| C5 Giữ chân và tài sản dài hạn (15%) | Tiềm năng có | Tính "evergreen" và tìm theo tên nhân vật là hợp lý nhưng chưa đo nhu cầu tìm kiếm; R2 trong [System Thinking](../../Project-Management/Initiation-phase/Discover/System-Thinking.md) |
+| C5 Giữ chân và tài sản dài hạn (15%) | Tiềm năng có | Tính "evergreen" và tìm theo tên nhân vật là hợp lý nhưng chưa đo nhu cầu tìm kiếm; R2 trong [System Thinking](../../Project-Management/Initiation-phase/Discover/Frameworks/System-Thinking.md) |
 
 ## 7. Năm bẫy chết người (TR-1 đến TR-5)
 | Bẫy | Rủi ro ở ngách này | Phòng ngừa |
@@ -82,7 +82,7 @@ Không cho điểm số: các điểm ở Discover là chủ quan và ngách nà
 | O2, AC3 (quy trình lặp lại, ≤ C3, C2) | Chưa đo; khâu 1 khó hơn, khâu 4 và 5 dễ hơn AMN-1 |
 | O4, AC5 (bài học) | Phù hợp: sử liệu có phần đánh giá nguyên nhân |
 | C1 (remake, không copy) | Phù hợp: lịch sử là sự kiện, không là văn bản của người khác; nhưng ảnh CC0 là tư liệu bên thứ ba, cần ngoại lệ |
-| C5 và [chính sách YouTube](../../Project-Management/Initiation-phase/Discover/YouTube-Policies-Compliance.md) | Áp dụng nguyên tắc chuyển hóa, khai báo AI và quảng cáo ở [Discover §8](../../Project-Management/Initiation-phase/Discover/Discover.md); quy chuẩn chi tiết đặt sau khi chọn ngách |
+| C5 và [chính sách YouTube](../../Project-Management/Initiation-phase/Discover/Frameworks/YouTube-Policies-Compliance.md) | Áp dụng nguyên tắc chuyển hóa, khai báo AI và quảng cáo ở [Discover §8](../../Project-Management/Initiation-phase/Discover/Discover.md); quy chuẩn chi tiết đặt sau khi chọn ngách |
 | R-9 (người thật) | Thấp: nhân vật đã mất nhiều thế kỷ; vẫn nêu rõ chỗ sử liệu mâu thuẫn |
 
 ## 9. Kết luận và bước tiếp

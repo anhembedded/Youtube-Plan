@@ -17,7 +17,7 @@
 
 ## 1. Context (Bối cảnh & Các lực tác động)
 - **Bài toán ([Clarify §1](../Project-Management/Initiation-phase/Clarify/Clarify.md#1-problem)):** Chủ dự án muốn xây dựng một kênh YouTube mới bắt đầu từ số 0 (`P1`), khai thác tư liệu từ internet Trung Quốc bằng kịch bản viết lại nguyên bản 100% và giọng đọc AI (`C1`), hướng tới mục tiêu bật kiếm tiền YouTube Partner Program nhóm chia sẻ doanh thu quảng cáo (`O1`, `AC1`, `Q-011`) bằng một quy trình lặp lại phù hợp với quỹ thời gian cá nhân (`O2`, `C3`).
-- **Ràng buộc Hệ thống ([System Thinking v1.1](../Project-Management/Initiation-phase/Discover/System-Thinking.md)):**
+- **Ràng buộc Hệ thống ([System Thinking v1.1](../Project-Management/Initiation-phase/Discover/Frameworks/System-Thinking.md)):**
   - Qua hai vòng phân tích và kiểm toán biên giới hệ thống ([CS-001](../Case-Studies/CS-001_avoiding-tool-first-thinking-trap.md) và [CS-002](../Case-Studies/CS-002_overcoming-confirmation-bias-and-narrow-system-boundaries.md)), một ngách nội dung muốn sống sót và sinh lời bền vững cho solo creator bắt buộc phải thỏa mãn đồng thời 5 trụ cột: (1) **Mỏ tư liệu thượng nguồn (`S0/S1`) dồi dào và có rào cản ngôn ngữ bảo vệ**, (2) **Tâm lý học bản năng (`S7`) chống nhờn cảm xúc**, (3) **Khả thi sản xuất solo (`S2/S3`, `C3` $\le 14$h/tuần)**, (4) **RPM thị trường Global cao & An toàn Đô la xanh (`S5/S6`)**, và (5) **Tỷ lệ giữ chân tích lũy tài sản (`S4`)**.
 
 ---

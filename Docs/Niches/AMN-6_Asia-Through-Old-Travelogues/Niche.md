@@ -5,7 +5,7 @@
 | Phiên bản | 0.1 (2026-11-03) |
 | Trạng thái | Ứng viên, **chờ**: owner yêu cầu làm từng ứng viên một, AMN-5 trước |
 | Epic Discover | Chưa tạo; tạo khi bắt đầu |
-| Nối với | [Sàng lọc §2.7](../../Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md) (N6) |
+| Nối với | [Sàng lọc §2.7](../../Project-Management/Initiation-phase/Discover/Research/Niche-Screening-2026-11.md) (N6) |
 
 ## At a glance
 | | |

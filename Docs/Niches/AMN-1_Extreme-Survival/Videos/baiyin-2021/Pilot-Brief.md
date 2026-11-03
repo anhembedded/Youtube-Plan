@@ -34,7 +34,7 @@ Trạng thái ghi theo bảng đối chiếu ngày 2026-11-03: **Đạt** (có b
 | PB-5 | Mỗi chi tiết sự kiện truy được về dòng F-nn | S-1 v3; S-2 §3 | Bảng đối chiếu trong S-2 | Đạt |
 | PB-6 | Không tên người; không lời nói hay suy nghĩ của người đã mất | S-1 §3; D-005 | Tìm tên riêng trong kịch bản | Đạt |
 | PB-7 | Từ ngữ theo LEX-1..5; không nhắc "mưa đá" hay "thời tiết cực đoan" như sự thật | Policies §6; F-29, F-30 | Quét từ khóa (S-5 §1) | Đạt |
-| PB-8 | Bài học L-1 đến L-5 | [System Thinking §3.4](../../../../Project-Management/Initiation-phase/Discover/System-Thinking.md); owner duyệt 2026-11-03 | Danh sách kiểm L-1..L-5 | Chưa đạt L-1: đoạn kết do trợ lý nghĩ ra; owner hoãn sửa |
+| PB-8 | Bài học L-1 đến L-5 | [System Thinking §3.4](../../../../Project-Management/Initiation-phase/Discover/Frameworks/System-Thinking.md); owner duyệt 2026-11-03 | Danh sách kiểm L-1..L-5 | Chưa đạt L-1: đoạn kết do trợ lý nghĩ ra; owner hoãn sửa |
 | PB-9 | Hình ảnh chỉ từ ba nguồn sạch (AST-1..3), theo VCR-1/2; ảnh rộng, không mặt | SAF-2; S-3 | Kiểm từng tệp trước khi vào timeline | Một phần: CAM-1 và năm đồ họa dữ liệu (D-009); CAM-2, CAM-3 và ảnh AI là tùy chọn |
 | PB-10 | Bản đồ có ghi nguồn đúng quy định, chỉ dùng cho nội dung giải trí hoặc giáo dục, không quảng bá | SRC-28, SRC-55 | Xem clip: logo và dòng ghi nguồn có trong suốt clip | Chờ: mới có clip thử, đã có logo |
 | PB-11 | Nhãn nội dung AI trả lời theo câu hỏi thật của YouTube Studio | SRC-6; S-5 §2 | Ảnh chụp màn hình biểu mẫu | Chờ |

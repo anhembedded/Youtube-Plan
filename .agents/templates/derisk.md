@@ -4,7 +4,7 @@ description: The format of a De-risk index — the project De-risk (Docs/Project
 
 # De-risk — {the project, or EPIC-{nnn} short title}
 
-<!-- An epic writes one only when create-epic §4 calls for it. This file is the index; each spike is its own S{n}_{slug}.md beside it, in the format below. A spike has one question, a success rule, a failure rule and a timebox (Docs/Project-Process/Technical Spike Template.md). A spike that spends money or publishes needs the owner's approval first. -->
+<!-- An epic writes one only when create-epic §4 calls for it. This file is the index; each spike is its own S{n}_{slug}.md beside it, in the format below. A spike has one question, a success rule, a failure rule and a timebox (Docs/Project-Process/Templates/Technical Spike Template.md). A spike that spends money or publishes needs the owner's approval first. -->
 | Field | Value |
 | :--- | :--- |
 | Version | {0.1} ({Draft / Complete}) |

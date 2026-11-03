@@ -12,7 +12,7 @@
 ## 1. Context and problem (Bối cảnh và Vấn đề)
 
 ### 1.1 Bối cảnh thực tế
-Owner chỉ ra (2026-11-03): **chưa có quy trình làm video.** Kịch bản S-2 được viết từ bảng dữ kiện S-1 v3 và phán đoán của trợ lý, không từ một bản yêu cầu. Các yêu cầu có sẵn nằm rải rác: TRF, SAF, LEX, VCR, AST, AID ([Chính sách YouTube](../../../../Docs/Project-Management/Initiation-phase/Discover/YouTube-Policies-Compliance.md)), MV, PSY, L-1 đến L-5 và TR-12 đến TR-22 ([System Thinking §3.4](../../../../Docs/Project-Management/Initiation-phase/Discover/System-Thinking.md)), và các bẫy TR-1 đến TR-11. Quy trình sản xuất bằng văn bản (DL2 trong Clarify) chưa viết; đúng ra viết sau khi pilot chạy xong, vì pilot dạy ta quy trình.
+Owner chỉ ra (2026-11-03): **chưa có quy trình làm video.** Kịch bản S-2 được viết từ bảng dữ kiện S-1 v3 và phán đoán của trợ lý, không từ một bản yêu cầu. Các yêu cầu có sẵn nằm rải rác: TRF, SAF, LEX, VCR, AST, AID ([Chính sách YouTube](../../../../Docs/Project-Management/Initiation-phase/Discover/Frameworks/YouTube-Policies-Compliance.md)), MV, PSY, L-1 đến L-5 và TR-12 đến TR-22 ([System Thinking §3.4](../../../../Docs/Project-Management/Initiation-phase/Discover/Frameworks/System-Thinking.md)), và các bẫy TR-1 đến TR-11. Quy trình sản xuất bằng văn bản (DL2 trong Clarify) chưa viết; đúng ra viết sau khi pilot chạy xong, vì pilot dạy ta quy trình.
 
 Đối chiếu nhanh S-2 với các yêu cầu cho thấy: TRF-3 (phân tích khoa học sinh tồn) và TRF-4 (âm trường) chưa có; độ dài khoảng 13 phút lệch với 15–20 phút của D-002; L-1 đến L-5 chưa áp dụng.
 

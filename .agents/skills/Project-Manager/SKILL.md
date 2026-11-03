@@ -14,9 +14,9 @@ Files marked *(not written yet)* are created in a later phase; until then, say s
 
 | Need | Read |
 |------|------|
-| Steps, gates, triage rule, routing, report format, checks | `framework.md` (this skill folder) §1 to §5 |
-| What a project is, triple constraint, phases, planning rules | `framework.md` §6, §7 |
-| The method behind the steps | `Docs/Project-Process/Thinking New project.md` and the step notes beside it |
+| Steps, gates, triage rule, routing, report format, checks | `references/framework.md` (this skill folder) §1 to §5 |
+| What a project is, triple constraint, phases, planning rules | `references/framework.md` §6, §7 |
+| The method behind the steps | `Docs/Project-Process/Guide/Thinking New project.md` and the step notes beside it |
 | Status, document map, decision log, open-question register, approvals | `Docs/README.md` |
 | Stakeholders and roles | `Docs/Project-Management/Stakeholders.md` |
 | Gate definitions, exit criteria, risks | `Docs/Project-Management/Initiation-phase/Approach.md` |
@@ -60,7 +60,7 @@ Read `Docs/README.md` first (once it exists), then only what the task touches. D
 11. **Niche and video work:** every candidate niche has its own folder `Docs/Niches/AMN-n_slug/` and its own Discover epic `Tasks/epics/EPIC-nnn_discover-<slug>/` (`.agents/skills/create-epic/SKILL.md` §3.1), so the owner can drop one niche and start another without touching the first.
     - Write the niche file from `.agents/templates/niche.md`; put a document that concerns only that niche inside its folder, and a framework, criterion or tool shared by all niches in the gate folder (framework §3).
     - Each video gets `Videos/<topic>-<year>/` under its niche (`Facts-and-Script.md`, `Visual-Prompts.md`, later `Results.md`).
-    - Evaluate a niche only against `Docs/Project-Management/Initiation-phase/Discover/Niche-Criteria.md`, the single source of niche criteria: apply its four layers in order (layer 0 gates, layer 1 differentiators, layer 2 sustainability, layer 3 falsification) and record each cell as ✅, 🟡, ❌ or ❔ with its evidence. Never define a niche criterion in any other document; a new lesson becomes a new CR row there (next free number, with the lesson that produced it), and other documents cite the ID.
+    - Evaluate a niche only against `Docs/Project-Management/Initiation-phase/Discover/Frameworks/Niche-Criteria.md`, the single source of niche criteria: apply its four layers in order (layer 0 gates, layer 1 differentiators, layer 2 sustainability, layer 3 falsification) and record each cell as ✅, 🟡, ❌ or ❔ with its evidence. Never define a niche criterion in any other document; a new lesson becomes a new CR row there (next free number, with the lesson that produced it), and other documents cite the ID.
     - Keep the comparison of open candidates in one table (`Candidate-Comparison-*.md`, at most five columns per part) and refresh it when a candidate or criterion changes.
     - Dropping a niche is a decision record, a status change in `Docs/Niches/README.md` and a paused or cancelled epic. The folder stays: its measurements and lessons are reusable.
 

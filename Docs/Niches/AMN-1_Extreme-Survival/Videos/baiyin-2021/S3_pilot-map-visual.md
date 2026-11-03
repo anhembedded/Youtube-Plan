@@ -25,7 +25,7 @@ Chỉ dùng ba góc máy dựng sẵn để tránh bẫy sa đà chi tiết (TR-
 
 **Điều kiện dùng Earth Studio (Fact, SRC-28, kiểm tra 2026-11-02):** cần tài khoản Google, chỉ chạy trên trình duyệt Chrome, và phải **gửi biểu mẫu xin quyền truy cập, nhận email chấp nhận hoặc từ chối**. Thời gian duyệt chưa biết, đây là điểm có thể chặn khâu bản đồ; không có tài khoản được duyệt thì dùng phương án dự phòng: chụp màn hình Google Earth Pro có ghi nguồn, kiểm tra lại điều khoản trước. Tạo tài khoản là việc của owner.
 
-**Nguồn dữ liệu bản đồ:** giữ nguyên logo Google và dòng ghi nguồn mặc định của Earth Studio ở góc màn hình, như quy định ở AST-1 ([Chính sách YouTube](../../../../Project-Management/Initiation-phase/Discover/YouTube-Policies-Compliance.md)). Điều kiện sử dụng hiện hành của Google Earth Studio là Fact cần kiểm tra lại trước khi xuất bản, `TODO → De-risk phase`.
+**Nguồn dữ liệu bản đồ:** giữ nguyên logo Google và dòng ghi nguồn mặc định của Earth Studio ở góc màn hình, như quy định ở AST-1 ([Chính sách YouTube](../../../../Project-Management/Initiation-phase/Discover/Frameworks/YouTube-Policies-Compliance.md)). Điều kiện sử dụng hiện hành của Google Earth Studio là Fact cần kiểm tra lại trước khi xuất bản, `TODO → De-risk phase`.
 
 **Độ phân giải:** 1920x1080, 30 fps, MP4. Đây là cấu hình đề xuất.
 
@@ -65,7 +65,7 @@ Mỗi ảnh phải được owner xem và loại nếu có mặt người, chữ
 
 ## 3. Phân thư mục tài nguyên
 
-Timeline chỉ chứa tệp từ ba nguồn sạch: bản đồ Earth Studio (AST-1), ảnh AI (AST-2) và âm thanh/nhạc (AST-3), theo SAF-2 ([Chính sách YouTube §4](../../../../Project-Management/Initiation-phase/Discover/YouTube-Policies-Compliance.md)). Các thư mục chưa tồn tại và chưa có tệp nào; owner tạo khi làm thật.
+Timeline chỉ chứa tệp từ ba nguồn sạch: bản đồ Earth Studio (AST-1), ảnh AI (AST-2) và âm thanh/nhạc (AST-3), theo SAF-2 ([Chính sách YouTube §4](../../../../Project-Management/Initiation-phase/Discover/Frameworks/YouTube-Policies-Compliance.md)). Các thư mục chưa tồn tại và chưa có tệp nào; owner tạo khi làm thật.
 
 ---
 

@@ -5,7 +5,7 @@ description: Rules the AI follows when writing or revising project documents und
 # Document rules — how project documents are written
 
 Apply these rules when writing or revising any project document (Clarify, Discover, De-risk, Plan and later phases) and any work file under `Tasks/` (proposals, epics, tasks), so each one is right from the first draft. Templates are in `.agents/templates/`.
-Phases and gates are in [Framework](../skills/Project-Manager/framework.md); terms are in [Vocabulary](../../Docs/VOCABULARY/README.md).
+Phases and gates are in [Framework](../skills/Project-Manager/references/framework.md); terms are in [Vocabulary](../../Docs/VOCABULARY/README.md).
 A reader must not need the context of the conversation to understand a document: say it in the document.
 
 ## 1. Structure and level
@@ -13,6 +13,7 @@ A reader must not need the context of the conversation to understand a document:
 0. **Two layers.** Documents under `Docs/` (the project) and `Tasks/` (the work) are for the people on the project: they describe the project, never how the AI works. Rules for the AI, skills, the Constitution and AI-only terms live under `.agents/`. Background written for the AI, such as the project context, lives in `.agents/rules/project-context.md`.
 1. **Lead with the conclusion.** Put an "At a glance" block at the top: problem, objective, what is not done, limits, done when, waiting for, next. The summary the framework asks for at the end of a phase goes at the top, not the bottom.
 2. **One level of abstraction per document.** A charter states why, what, scope, constraints and done. It does not hold candidate niches or tools, production design, worked examples or research data.
+2a. **One abstraction level per folder.** Files at different levels never share a folder. Levels, from high to low: the project and its gates (charter, approach, a phase summary such as `Discover.md`); shared frameworks, criteria, rules and test protocols (`Discover/Frameworks/`); research and analyses that apply them (`Discover/Research/`); one niche (`Docs/Niches/<niche>/Niche.md`, its own studies in `Research/`); one video (`Videos/<topic>-<year>/`); raw evidence (`Docs/Evidence/`). Guides, references and templates also get separate folders (e.g. `Docs/Project-Process/Guide/`, `Reference/`, `Templates/`). A new file goes into the folder of its level; if no such folder exists, create it rather than mixing.
 3. **Move detail out and leave a link.** Examples go to their own file, research data to the Discover document, candidate solutions to a decision record (`Docs/Decisions/`). Leave a one- or two-line summary and a link where the content was.
 4. **End with the next phase.** Every document says what comes next and who must approve.
 
@@ -86,6 +87,6 @@ A reader must not need the context of the conversation to understand a document:
 
 ## 5. Keeping documents consistent
 
-18. **One source of truth.** A rule, spec or definition lives in one place; others link ([Framework §3](../skills/Project-Manager/framework.md)).
+18. **One source of truth.** A rule, spec or definition lives in one place; others link ([Framework §3](../skills/Project-Manager/references/framework.md)).
 19. **Update the index and the board in the same change:** `Docs/README.md` (document map, registers, approvals) and `Tasks/README.md` (proposals, epics, standalone tasks).
-20. **Check before finishing:** run `python3 .github/scripts/check_docs.py` (it also runs on every pull request), then do the rest of [Framework §5](../skills/Project-Manager/framework.md) by reading; fix every finding.
+20. **Check before finishing:** run `python3 .github/scripts/check_docs.py` (it also runs on every pull request), then do the rest of [Framework §5](../skills/Project-Manager/references/framework.md) by reading; fix every finding.

@@ -2,7 +2,7 @@ name: docs-check
 
 # Mechanical checks of the project documents on every pull request and push to main.
 # What is checked: .github/scripts/check_docs.py (header) and
-# .agents/skills/Project-Manager/framework.md §5.
+# .agents/skills/Project-Manager/references/framework.md §5.
 
 on:
   pull_request:

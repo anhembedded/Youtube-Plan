@@ -119,7 +119,7 @@ Khi đánh giá các ngách trỗi sinh từ thời đại AI (như *Analog Horr
   - **Giới hạn của AI (LLM):** AI cực kỳ xuất sắc trong việc **Dịch thuật, Bóc tách cấu trúc và Viết lại (Transformation)** từ một cốt truyện hay có sẵn; nhưng AI cực kỳ tệ khi phải **Tự bịa hoàn toàn một cốt truyện mới từ con số 0 (Zero-shot Fiction)**. Kịch bản do AI tự bịa sẽ rơi vào lối mòn sáo rỗng ("AI Slop"), bị khán giả Âu Mỹ phát hiện và thoát video ngay trong 30 giây đầu.
 
 #### 2. Bẫy Nhờn Cảm Xúc trong Tâm lý học Con người (Psychological Desensitization)
-Đánh giá lại 2026-11-03: hai "tầng" dưới đây là giả thuyết của người soạn; mô hình "limbic" đã lỗi thời và "không bao giờ chán" không suy ra được (xem [System Thinking §3.4](System-Thinking.md), PSY-1 và PSY-2). Phân chia sự chú ý dài hạn của con người thành 2 tầng:
+Đánh giá lại 2026-11-03: hai "tầng" dưới đây là giả thuyết của người soạn; mô hình "limbic" đã lỗi thời và "không bao giờ chán" không suy ra được (xem [System Thinking §3.4](Frameworks/System-Thinking.md), PSY-1 và PSY-2). Phân chia sự chú ý dài hạn của con người thành 2 tầng:
 - **Tầng Nhận thức Trừu tượng (Sci-Fi Lore / Hiệu ứng hù dọa VHS):** Kích thích sự tò mò trí tuệ ban đầu nhưng **thiếu nhân vật con người cụ thể (No Human Protagonist)** và **thiếu số phận thật**. Khán giả bị nhờn cảm xúc rất nhanh sau 2–3 video nhiễu sóng VHS giống nhau. Thực tế, trào lưu Analog Horror đã đạt đỉnh vào giai đoạn 2021–2023 và đang thoái trào mạnh.
 - **Tầng Bản năng Sinh tồn & Xã hội Nguyên thủy (Limbic System — Sự thật, Sinh tồn, Tội ác, Công lý, Điều cấm kỵ):** Não bộ con người tiến hóa hàng trăm ngàn năm để luôn bị ám ảnh bởi các câu hỏi: *"Làm sao họ sống sót qua thảm họa đó?", "Kẻ thủ ác giấu mặt là ai?", "Chuyện kinh khủng gì đã thực sự xảy ra?"*. Đây là lý do các câu chuyện **Có thật về Con người (Real Human Stakes)** có quy mô khán giả (TAM) khổng lồ và người xem có thể nghe hàng ngày suốt nhiều năm không chán.
 
@@ -164,7 +164,7 @@ Ngách này bị bỏ theo [D-011](../../../Decisions/D-011_drop-amn1-and-reopen
 
 ### 2.6 Ma trận Đánh giá Có Trọng số Toàn diện (5 Trụ cột: Bổ sung Nguồn tư liệu & Tâm lý học)
 
-> **Cập nhật 2026-11-03:** tiêu chí chọn ngách nay ở một chỗ duy nhất, [Niche-Criteria](Niche-Criteria.md). Ma trận dưới đây giữ làm lịch sử; năm trụ cột đã được tách vào các tiêu chí CR ở đó (Niche-Criteria §3).
+> **Cập nhật 2026-11-03:** tiêu chí chọn ngách nay ở một chỗ duy nhất, [Niche-Criteria](Frameworks/Niche-Criteria.md). Ma trận dưới đây giữ làm lịch sử; năm trụ cột đã được tách vào các tiêu chí CR ở đó (Niche-Criteria §3).
 
 > **Lưu ý về độ tin cậy (rà soát 2026-11-02):** mọi điểm trong ma trận dưới đây là **nhận định chủ quan của người soạn**, chưa có phương pháp chấm và chưa đo. Trọng số 25% cho Nguồn và 25% cho Tâm lý cũng là lựa chọn của người soạn. Chênh lệch giữa AMN-1 (9.25) và AMN-2 (9.00) quá nhỏ để chứng minh thứ hạng. Quyết định chọn ngách thuộc về owner ([D-002](../../../Decisions/D-002_select-amn1-extreme-survival-niche.md)); cơ sở của nó là các nhận định này và các nguồn ⚠️, nên cần được kiểm chứng ở De-risk bằng số đo thật.
 
@@ -221,7 +221,7 @@ AMN-1 bị bỏ vì hình ảnh cần toạ độ chính xác ([D-011](../../../
 | Ứng viên | Hồ sơ | Kết quả đối chiếu |
 | :--- | :--- | :--- |
 | **AMN-4 Chinese History Retold** (Dã sử và bí ẩn triều đại ở §2.2.3, nay làm thành ngách trong ngách: một vòng sự kiện trong chính sử) | [Niche.md](../../../Niches/AMN-4_Chinese-History-Retold/Niche.md) | Đạt ở nguồn (3.213 quyển, SRC-79), bức tường ngôn ngữ (chỉ *Sử ký* đang được dịch trọn, SRC-79, SRC-80), an toàn người thật, tài sản dài hạn. Chưa biết: độ phủ tiếng Anh theo chủ đề, đối thủ, RPM, giờ làm mỗi video, dịch Hán văn cổ. Nguồn ảnh miền công cộng có sẵn (CC0 của The Met, SRC-76); dùng tư liệu bên thứ ba vẫn cần owner duyệt (Clarify C1, C7) |
-| AMN-2 Dark Asian Investigative | [Niche.md](../../../Niches/AMN-2_Dark-Asian-Investigative/Niche.md) | Dự phòng; rủi ro người thật và quảng cáo ([Crime-Niche-Visual-Sourcing](../../../Niches/AMN-2_Dark-Asian-Investigative/Crime-Niche-Visual-Sourcing.md)); bài thử T-B đã soạn |
+| AMN-2 Dark Asian Investigative | [Niche.md](../../../Niches/AMN-2_Dark-Asian-Investigative/Niche.md) | Dự phòng; rủi ro người thật và quảng cáo ([Crime-Niche-Visual-Sourcing](../../../Niches/AMN-2_Dark-Asian-Investigative/Research/Crime-Niche-Visual-Sourcing.md)); bài thử T-B đã soạn |
 
 Điểm số cũ (§2.6) không áp dụng cho AMN-4: chủ quan và chưa có số đo. Quyết định chọn ngách là việc của owner.
 
@@ -282,7 +282,7 @@ Nghiên cứu các kênh bị tắt kiếm tiền hoặc bỏ cuộc trên diễ
 
 ## 5. Strategic alternative analysis — Original Remake Asset (Strategy 1) vs Disposable Churn & Burn (Strategy 2)
 
-*Bản phân tích toàn cảnh kiến trúc 4 trụ cột (Interconnectedness, Feedback Loops, Causality & Delays, Stocks and Flows) xem chi tiết tại [System Thinking](System-Thinking.md).*
+*Bản phân tích toàn cảnh kiến trúc 4 trụ cột (Interconnectedness, Feedback Loops, Causality & Delays, Stocks and Flows) xem chi tiết tại [System Thinking](Frameworks/System-Thinking.md).*
 
 Một đề xuất phổ biến trong giới MMO là mô hình "Churn & Burn": *tải video ngắn Douyin/Kuaishou, lồng tiếng nhanh bằng AI, đăng ồ ạt để hốt tiền AdSense trước khi kênh bị khóa, rồi đổi tài khoản khác*. Tuyên bố thường gặp là một kênh có thể kiếm 200 triệu VNĐ (~$8.000 USD) vào tháng thứ 3 trước khi bị quét.
 
@@ -360,7 +360,7 @@ Dữ liệu từ các nguồn chưa kiểm chứng (SRC-15, SRC-18 ⚠️) gợi
 
 ## 6. The production chain & technology benchmark (G4 & C2)
 
-Chuỗi sản xuất cũ gắn với ngách AMN-1 (bản đồ vệ tinh, sa bàn độ cao, ảnh bão tuyết, dự toán ngân sách theo chuỗi đó) đã bị gỡ theo [D-011](../../../Decisions/D-011_drop-amn1-and-reopen-niche-selection.md). Chuỗi cho ngách mới sẽ được đặt sau khi owner chọn ngách. Những phần không phụ thuộc ngách vẫn dùng: giọng đọc ElevenLabs Starter (giọng Adam, owner đã mua, [D-006](../../../Decisions/D-006_use-elevenlabs-starter-for-pilot.md)), dựng bằng DaVinci Resolve Free (SRC-30), giá công cụ ở [AI-Tools-Benchmark.md](AI-Tools-Benchmark.md). Mọi công cụ khác chờ owner duyệt (Q-002).
+Chuỗi sản xuất cũ gắn với ngách AMN-1 (bản đồ vệ tinh, sa bàn độ cao, ảnh bão tuyết, dự toán ngân sách theo chuỗi đó) đã bị gỡ theo [D-011](../../../Decisions/D-011_drop-amn1-and-reopen-niche-selection.md). Chuỗi cho ngách mới sẽ được đặt sau khi owner chọn ngách. Những phần không phụ thuộc ngách vẫn dùng: giọng đọc ElevenLabs Starter (giọng Adam, owner đã mua, [D-006](../../../Decisions/D-006_use-elevenlabs-starter-for-pilot.md)), dựng bằng DaVinci Resolve Free (SRC-30), giá công cụ ở [AI-Tools-Benchmark.md](Research/AI-Tools-Benchmark.md). Mọi công cụ khác chờ owner duyệt (Q-002).
 
 ---
 
@@ -375,7 +375,7 @@ Rà soát 2026-11-03: bản trước ghi ba "cơ chế" là Fact, SRC-7, nhưng 
 
 ## 8. YouTube policies, copyright & AI disclosure compliance (C5, A1, A2, R-2)
 
-Chi tiết các quy định nền tảng xem tại [YouTube-Policies-Compliance.md](YouTube-Policies-Compliance.md). Các quy chuẩn riêng của AMN-1 (lớp phân tích sinh tồn, bản đồ 3D, quy tắc "3 nguồn tài nguyên", từ vựng dã ngoại) đã bị gỡ khỏi mục này theo [D-011](../../../Decisions/D-011_drop-amn1-and-reopen-niche-selection.md). Những nguyên tắc không phụ thuộc ngách vẫn áp dụng:
+Chi tiết các quy định nền tảng xem tại [YouTube-Policies-Compliance.md](Frameworks/YouTube-Policies-Compliance.md). Các quy chuẩn riêng của AMN-1 (lớp phân tích sinh tồn, bản đồ 3D, quy tắc "3 nguồn tài nguyên", từ vựng dã ngoại) đã bị gỡ khỏi mục này theo [D-011](../../../Decisions/D-011_drop-amn1-and-reopen-niche-selection.md). Những nguyên tắc không phụ thuộc ngách vẫn áp dụng:
 1. **Chuyển hóa, không sao chép:** kịch bản tiếng Anh viết mới 100% theo cấu trúc tài liệu 3 hồi; thuyết minh riêng (C1, SRC-5).
 2. **Không dùng tư liệu bên thứ ba khi chưa được duyệt:** ảnh, video, nhạc, giọng và văn bản của người khác cần owner duyệt (Clarify C1, C7) và giấy phép đã kiểm.
 3. **Khai báo nội dung AI trung thực:** theo câu hỏi thật của YouTube Studio (SRC-6).
@@ -404,13 +404,13 @@ Quy chuẩn chi tiết cho ngách mới (nguồn hình, từ vựng, bộ lọc 
 | DS-13 | (Đã gỡ 2026-11-03, D-011: quy chuẩn tuân thủ riêng của AMN-1.) | — | — |
 | DS-14 | Ngách dự phòng kiểu "án Châu Á" (như AMN-2, ví dụ kênh Tra Án mà owner nêu 2026-11-03): chưa đủ bằng chứng để chọn; mình không đọc được trang kênh (YouTube chỉ trả tên), nên chưa biết ngôn ngữ, số liệu hay cách làm của kênh đó. Rủi ro riêng so với AMN-1: người thật bị nêu tên (nạn nhân, nghi phạm), chính sách bạo lực và "emotionally manipulative formulas" (SRC-5, SRC-21), tin vụ án do AI bịa (một bản tin năm 2025 chỉ qua kết quả tìm kiếm, chưa mở). Ưu điểm: dùng được cùng quy trình, công cụ và cách lập bảng dữ kiện. Đề xuất: giữ AMN-1 làm chính; dự phòng gần nhất là cùng ngách nhưng khác vụ (có báo cáo chính thức); chỉ mở De-risk cho ngách án khi có điều kiện chuyển (xem AMN-2 và Plan). | Giữ nguyên tắc làm nhỏ trước, không mở ngách thứ hai khi chưa có lý do đo được; cần kênh mẫu được owner xem và ghi lại nguồn của họ | Quan sát của owner 2026-11-03; SRC-5, SRC-21 |
 | DS-15 | Chi phí hình ảnh mỗi video chưa từng được đo: con số "6–8 giờ mỗi video, bản đồ 3D" của D-002 dựa trên SRC-24 (chưa kiểm chứng). Pilot Baiyin cho thấy ngược lại ở một điểm: không có toạ độ chính xác thì không dựng được CAM-2, CAM-3. | Điểm 9,25/10 của AMN-1 chưa có tiêu chí chi phí hình ảnh đã đo; mở lại việc chấm ngách ở phạm vi hẹp ([D-010](../../../Decisions/D-010_reopen-niche-choice-on-visual-cost.md)). | Quan sát của owner 2026-11-03; D-002; D-009 |
-| DS-16 | Quy tắc C1 (không hình của bên thứ ba) chặt hơn thông lệ của ngách án: chính sách YouTube không cấm hình vụ án có ngữ cảnh, và hai hướng dẫn ngách nêu nhiều nguồn hình hợp pháp (Assumption). | T-B chỉ đo một loại hình (slide chữ); cần owner quyết có ngoại lệ C1 hay không ([phân tích](../../../Niches/AMN-2_Dark-Asian-Investigative/Crime-Niche-Visual-Sourcing.md)). | SRC-73; SRC-74, SRC-75 (Assumption) |
-| DS-17 | Kho nguồn và khoảng trống thông tin sang tiếng Anh của từng ngách chưa được đếm; ">4.500 hồ sơ" là giả định (SRC-24). | Có thể làm cạn kho trước video số 50 (R-10); cần đếm CR-23, CR-24 ([Niche-Red-Team §4](Niche-Red-Team.md)). | SRC-24 (Assumption); SRC-43, SRC-44 (vụ pilot đã có bài tiếng Anh) |
+| DS-16 | Quy tắc C1 (không hình của bên thứ ba) chặt hơn thông lệ của ngách án: chính sách YouTube không cấm hình vụ án có ngữ cảnh, và hai hướng dẫn ngách nêu nhiều nguồn hình hợp pháp (Assumption). | T-B chỉ đo một loại hình (slide chữ); cần owner quyết có ngoại lệ C1 hay không ([phân tích](../../../Niches/AMN-2_Dark-Asian-Investigative/Research/Crime-Niche-Visual-Sourcing.md)). | SRC-73; SRC-74, SRC-75 (Assumption) |
+| DS-17 | Kho nguồn và khoảng trống thông tin sang tiếng Anh của từng ngách chưa được đếm; ">4.500 hồ sơ" là giả định (SRC-24). | Có thể làm cạn kho trước video số 50 (R-10); cần đếm CR-23, CR-24 ([Niche-Red-Team §4](Research/Niche-Red-Team.md)). | SRC-24 (Assumption); SRC-43, SRC-44 (vụ pilot đã có bài tiếng Anh) |
 | DS-18 | Ứng viên AMN-4 (lịch sử Trung Quốc) thỏa phần lớn khung đánh giá của §2 ở các trụ cột nguồn, an toàn và tài sản dài hạn; chưa biết ở độ phủ tiếng Anh, đối thủ, RPM và giờ mỗi video (§2.8). | Cần bài thử 2 phút theo khuôn CR-22 và đếm độ phủ tiếng Anh trên mẫu 20 chủ đề trước khi owner duyệt. | SRC-76, SRC-77, SRC-79, SRC-80 |
 
 
 ### 9.1 Tiêu chí bổ sung
-Định nghĩa CR-22 và mọi tiêu chí chọn ngách khác: [Niche-Criteria](Niche-Criteria.md).
+Định nghĩa CR-22 và mọi tiêu chí chọn ngách khác: [Niche-Criteria](Frameworks/Niche-Criteria.md).
 
 ## Sources
 > Nguồn đánh dấu ⚠️ chưa có link nên mọi dữ kiện dựa trên chúng là Assumption (xem `Docs/README.md` §7).

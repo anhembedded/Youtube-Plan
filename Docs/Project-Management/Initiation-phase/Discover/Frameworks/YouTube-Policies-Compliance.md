@@ -1,12 +1,12 @@
 # YouTube Policies, Copyright & AI Disclosure Framework
 
-> **Cập nhật 2026-11-03:** tài liệu này được viết khi ngách còn là AMN-1. Theo [D-011](../../../Decisions/D-011_drop-amn1-and-reopen-niche-selection.md), mọi quy chuẩn riêng của ngách đó (bản đồ 3D, quy tắc "3 nguồn tài nguyên", từ vựng dã ngoại, phân tích sinh tồn) đã được gỡ. Còn lại là khung chung về chính sách YouTube; quy chuẩn chi tiết cho ngách mới được viết sau khi ngách được chọn (`TODO → Plan phase`). Các mã đã gỡ vẫn giữ chỗ để không dùng lại số.
+> **Cập nhật 2026-11-03:** tài liệu này được viết khi ngách còn là AMN-1. Theo [D-011](../../../../Decisions/D-011_drop-amn1-and-reopen-niche-selection.md), mọi quy chuẩn riêng của ngách đó (bản đồ 3D, quy tắc "3 nguồn tài nguyên", từ vựng dã ngoại, phân tích sinh tồn) đã được gỡ. Còn lại là khung chung về chính sách YouTube; quy chuẩn chi tiết cho ngách mới được viết sau khi ngách được chọn (`TODO → Plan phase`). Các mã đã gỡ vẫn giữ chỗ để không dùng lại số.
 
 > **At a glance:**  
 > - **Chủ đề:** quy chuẩn biên tập chuyển hóa chống Reused Content, kiểm soát bản quyền, khai báo nhãn AI và giữ trạng thái quảng cáo cho kênh tài liệu tiếng Anh Global Tier 1.  
 > - **Vấn đề cốt lõi:** nếu không kiểm soát chặt, kênh dính án phạt Reused Content (SRC-5), gậy bản quyền (SRC-8, R-2) hoặc bị bóp tương tác do nhãn AI (SRC-6).  
 > - **Mục tiêu:** vượt kiểm duyệt YPP, 0 gậy bản quyền, giữ trạng thái kiếm tiền đầy đủ.  
-> - **Thuộc Task:** [EPIC-001B4](../../../../Tasks/epics/EPIC-001_project-start/completed/EPIC-001B4_youtube-policies.md) | **Gate:** Discover (Gate 2)  
+> - **Thuộc Task:** [EPIC-001B4](../../../../../Tasks/epics/EPIC-001_project-start/completed/EPIC-001B4_youtube-policies.md) | **Gate:** Discover (Gate 2)  
 > - **Tiếp theo:** quy chuẩn chi tiết cho ngách được chọn.
 
 ---
@@ -43,8 +43,8 @@ Trong giai đoạn 2024–2026, thuật toán kiểm duyệt của YouTube vận
 | :---: | :--- | :--- | :--- |
 | **TRF-1** | **Tái cấu trúc cốt truyện (cấu trúc 3 hồi)** | Viết lại 100% kịch bản tiếng Anh theo cấu trúc kể chuyện tài liệu có mở, phát triển và kết. | Biến tư liệu khô thành trải nghiệm kể chuyện; hook đầu video giữ chân người xem. |
 | **TRF-2** | (Đã gỡ 2026-11-03, D-011: mô phỏng bản đồ 3D của ngách cũ.) | — | — |
-| **TRF-3** | **Phân tích nguyên nhân và giá trị giáo dục có nguồn** ([D-008](../../../Decisions/D-008_redefine-trf3-as-sourced-cause-analysis.md); nội dung cụ thể theo ngách được chọn) | Mỗi nhận định phân tích có nguồn đã kiểm, không do trợ lý tự nghĩ. | Giá trị giáo dục mà nhân viên duyệt YPP tìm kiếm. |
-| **TRF-4** | **Giọng đọc và âm thanh riêng** | Thuyết minh tiếng Anh bằng giọng AI đã chọn (ElevenLabs, giọng Adam, [D-006](../../../Decisions/D-006_use-elevenlabs-starter-for-pilot.md)), ngắt nghỉ có chủ ý. | Giá trị sản xuất; tránh cảm giác đọc máy rập khuôn. |
+| **TRF-3** | **Phân tích nguyên nhân và giá trị giáo dục có nguồn** ([D-008](../../../../Decisions/D-008_redefine-trf3-as-sourced-cause-analysis.md); nội dung cụ thể theo ngách được chọn) | Mỗi nhận định phân tích có nguồn đã kiểm, không do trợ lý tự nghĩ. | Giá trị giáo dục mà nhân viên duyệt YPP tìm kiếm. |
+| **TRF-4** | **Giọng đọc và âm thanh riêng** | Thuyết minh tiếng Anh bằng giọng AI đã chọn (ElevenLabs, giọng Adam, [D-006](../../../../Decisions/D-006_use-elevenlabs-starter-for-pilot.md)), ngắt nghỉ có chủ ý. | Giá trị sản xuất; tránh cảm giác đọc máy rập khuôn. |
 
 ---
 

@@ -3,7 +3,7 @@
 | Trường | Giá trị |
 | :--- | :--- |
 | Phiên bản | 0.1 (2026-11-03) |
-| Trạng thái | Ứng viên, mới sàng lọc ([Sàng lọc §2.8](../../Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md)); chưa có epic Discover |
+| Trạng thái | Ứng viên, mới sàng lọc ([Sàng lọc §2.8](../../Project-Management/Initiation-phase/Discover/Research/Niche-Screening-2026-11.md)); chưa có epic Discover |
 | Nối với | [AMN-5](../AMN-5_Vietnamese-Legends-for-Sleep/Niche.md) (cùng định dạng video ngủ, khác chủ đề) |
 
 ## At a glance

@@ -1,6 +1,6 @@
 # Bộ tiêu chí chọn ngách (nguồn duy nhất)
 
-**Phiên bản:** 1.0 (2026-11-03) · **Thay cho:** các tiêu chí rải rác ở [Discover §2.6](Discover.md) (ma trận 5 trụ cột), [Discover §9.1](Discover.md) (CR-22), [Niche-Red-Team §4](Niche-Red-Team.md) (CR-23, CR-24) và [Demand-Criteria](Demand-Criteria.md) (CR-30 đến CR-37)
+**Phiên bản:** 1.0 (2026-11-03) · **Thay cho:** các tiêu chí rải rác ở [Discover §2.6](../Discover.md) (ma trận 5 trụ cột), [Discover §9.1](../Discover.md) (CR-22), [Niche-Red-Team §4](../Research/Niche-Red-Team.md) (CR-23, CR-24) và [Demand-Criteria](Demand-Criteria.md) (CR-30 đến CR-37)
 
 ## At a glance
 | | |
@@ -8,7 +8,7 @@
 | Mục đích | Một chỗ duy nhất định nghĩa cách chấm một ngách ứng viên. Tài liệu khác chỉ trích mã ở đây, không định nghĩa lại |
 | Cách dùng | Áp theo thứ tự 4 lớp (§1): lớp 0 loại ngay, lớp 1 phân biệt, lớp 2 bền vững, lớp 3 phản chứng. Không cộng điểm |
 | Thêm tiêu chí | Chỉ thêm ở đây, lấy mã CR tiếp theo, ghi bài học nào sinh ra nó |
-| Không thuộc đây | Tiêu chí chọn công cụ (CR-1 đến CR-5, [AI-Tools-Benchmark](AI-Tools-Benchmark.md)), tiêu chí tuân thủ của từng video (CR-6 đến CR-9, [chính sách](YouTube-Policies-Compliance.md)), chất lượng nội dung (PSY, L-1 đến L-5, [System Thinking](System-Thinking.md)), nghiệm thu dự án (AC1 đến AC5, [Clarify](../Clarify/Clarify.md)) |
+| Không thuộc đây | Tiêu chí chọn công cụ (CR-1 đến CR-5, [AI-Tools-Benchmark](../Research/AI-Tools-Benchmark.md)), tiêu chí tuân thủ của từng video (CR-6 đến CR-9, [chính sách](YouTube-Policies-Compliance.md)), chất lượng nội dung (PSY, L-1 đến L-5, [System Thinking](System-Thinking.md)), nghiệm thu dự án (AC1 đến AC5, [Clarify](../../Clarify/Clarify.md)) |
 
 ## 1. Bốn lớp
 ### Lớp 0 — Cổng: không đạt một tiêu chí là loại
@@ -16,7 +16,7 @@
 | :--- | :--- | :--- | :--- |
 | CR-36 | An toàn chính sách và người thật | Không phụ thuộc nội dung không có quảng cáo (bạo lực gây sốc, kể cả lời kể, SRC-73), không bị coi là made for kids (SRC-86, SRC-95), không rập khuôn (SRC-5); không gây hại người thật còn sống (R-9) | Chính sách YouTube; ngách án |
 | CR-35 | Hình không cần dữ liệu khó | Không cần toạ độ chính xác hay tư liệu chưa có giấy phép; đo bằng CR-22 | AMN-1 bị bỏ (D-011) |
-| CR-40 | Remake, không copy | Câu chuyện chỉ là ý; kịch bản và hình là của mình; không phải chiếu clip của người khác để kể được (Clarify C1; [Discover §5](Discover.md), Strategy 1) | Quy tắc gốc của dự án; hướng react, reup |
+| CR-40 | Remake, không copy | Câu chuyện chỉ là ý; kịch bản và hình là của mình; không phải chiếu clip của người khác để kể được (Clarify C1; [Discover §5](../Discover.md), Strategy 1) | Quy tắc gốc của dự án; hướng react, reup |
 | CR-41 | Owner kiểm chứng được nguồn | Nguồn chính bằng ngôn ngữ owner đọc được (tiếng Việt, tiếng Anh), hoặc phần không đọc được nhỏ và có trợ lý đối chiếu (R-8, Q-006) | Ngách lịch sử Trung Quốc, mạng Trung Quốc |
 
 ### Lớp 1 — Phân biệt: chọn giữa các ứng viên qua cổng
@@ -40,13 +40,13 @@
 
 ### Lớp 3 — Phản chứng (bắt buộc trước khi đề xuất)
 1. **Ba câu hỏi bác bỏ:** video số 50 lấy nguyên liệu ở đâu; khán giả có nhờn sau 3 video không; biến số nào bị bỏ sót có thể giết ngách.
-2. **Ba bẫy hệ thống** ([Discover §2.4](Discover.md)): đứt nguồn, nhờn cảm xúc, mất lợi thế bất đối xứng.
-3. **Năm bẫy chết người TR-1 đến TR-5** ([Discover §4](Discover.md)): kiểm cho định dạng của ngách, ghi cách phòng.
+2. **Ba bẫy hệ thống** ([Discover §2.4](../Discover.md)): đứt nguồn, nhờn cảm xúc, mất lợi thế bất đối xứng.
+3. **Năm bẫy chết người TR-1 đến TR-5** ([Discover §4](../Discover.md)): kiểm cho định dạng của ngách, ghi cách phòng.
 
 ## 2. Cách chấm và ghi kết quả
 - Mỗi ô một mức: ✅ đạt, 🟡 một phần hoặc có rủi ro, ❌ không đạt, ❔ chưa đo. Ô dựa trên số đo phải có nguồn; ô dựa trên nhận định ghi là nhận định.
 - Một ❌ ở lớp 0 là loại. Giữa các ứng viên còn lại, ưu tiên ứng viên đạt cả CR-31 và CR-33.
-- Bảng so sánh chia thành nhiều phần, mỗi phần tối đa 5 cột. Bảng hiện hành: [Candidate-Comparison](Candidate-Comparison-2026-11.md).
+- Bảng so sánh chia thành nhiều phần, mỗi phần tối đa 5 cột. Bảng hiện hành: [Candidate-Comparison](../Research/Candidate-Comparison-2026-11.md).
 
 ## 3. Tiêu chí cũ đi đâu
 | Tiêu chí cũ | Ở đâu | Nay là |
@@ -56,7 +56,7 @@
 | Trụ cột 3 "Khả thi solo" (20%) | Discover §2.6 | CR-35, CR-37, CR-22 |
 | Trụ cột 4 "RPM và an toàn quảng cáo" (15%) | Discover §2.6 | CR-38, CR-36 |
 | Trụ cột 5 "Giữ chân và tài sản dài hạn" (15%) | Discover §2.6 | CR-39 |
-| Trọng số và điểm số 1 đến 10 | Discover §2.6 | Bỏ: điểm là chủ quan, không phương pháp ([Niche-Red-Team §3](Niche-Red-Team.md)) |
+| Trọng số và điểm số 1 đến 10 | Discover §2.6 | Bỏ: điểm là chủ quan, không phương pháp ([Niche-Red-Team §3](../Research/Niche-Red-Team.md)) |
 | CR-22 chi phí hình | Discover §9.1 | Giữ, ở lớp 2; là cách đo của CR-35 và CR-37 |
 | CR-23 kho nguồn, CR-24 khoảng trống tiếng Anh | Niche-Red-Team §4 | Giữ, ở lớp 2; CR-24 là dạng đo của CR-31 |
 | CR-30 đến CR-37 | Demand-Criteria §2 | Giữ, chia vào lớp 0, 1, 2 |

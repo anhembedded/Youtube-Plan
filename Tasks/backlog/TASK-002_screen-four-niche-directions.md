@@ -27,7 +27,7 @@ Dùng lại công cụ đo của EPIC-002A; đọc chính sách đã lưu (SRC-7
 ## 5. Output
 | File or place | Change |
 | :--- | :--- |
-| `Docs/Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md` | Tài liệu sàng lọc |
+| `Docs/Project-Management/Initiation-phase/Discover/Research/Niche-Screening-2026-11.md` | Tài liệu sàng lọc |
 | `Docs/Evidence/SRC-84.txt` | Kết quả 40 truy vấn |
 
 ## 6. Verification

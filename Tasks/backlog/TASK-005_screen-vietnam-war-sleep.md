@@ -18,7 +18,7 @@ Như [TASK-002](TASK-002_screen-four-niche-directions.md), cộng thêm: chính 
 
 ## 3. Acceptance criteria
 - [x] 1. Đo và lưu (SRC-103); đọc chính sách (SRC-73) và luật (SRC-104).
-- [x] 2. Đánh giá ở [Sàng lọc §2.8](../../Docs/Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md); hồ sơ ngách [AMN-7](../../Docs/Niches/AMN-7_Vietnam-War-for-Sleep/Niche.md).
+- [x] 2. Đánh giá ở [Sàng lọc §2.8](../../Docs/Project-Management/Initiation-phase/Discover/Research/Niche-Screening-2026-11.md); hồ sơ ngách [AMN-7](../../Docs/Niches/AMN-7_Vietnam-War-for-Sleep/Niche.md).
 
 ## 4. Approach
 Cùng cách đo với các hướng trước.
@@ -26,7 +26,7 @@ Cùng cách đo với các hướng trước.
 ## 5. Output
 | File or place | Change |
 | :--- | :--- |
-| `Docs/Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md` | §2.8 |
+| `Docs/Project-Management/Initiation-phase/Discover/Research/Niche-Screening-2026-11.md` | §2.8 |
 | `Docs/Niches/AMN-7_Vietnam-War-for-Sleep/Niche.md` | Hồ sơ ngách mới |
 
 ## 6. Verification

@@ -5,7 +5,7 @@ Enforces the rules that can be checked without judgement: links and anchors,
 IDs cited but never defined, the assumption log and the source register,
 the document map and the board, project documents free of AI-process words,
 and no secrets. Exit code 1 lists every finding; 0 means all checks passed.
-Rules: .agents/rules/document-rules.md; checks: .agents/skills/Project-Manager/framework.md §5.
+Rules: .agents/rules/document-rules.md; checks: .agents/skills/Project-Manager/references/framework.md §5.
 
 Usage: python3 .github/scripts/check_docs.py [--extract-mermaid DIR]
 """

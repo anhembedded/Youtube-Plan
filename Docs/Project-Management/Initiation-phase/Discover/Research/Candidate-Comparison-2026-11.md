@@ -1,6 +1,6 @@
 # So sánh mọi ứng viên ngách theo tiêu chí nhu cầu (2026-11-03)
 
-**Phiên bản:** 0.2 (thêm phần 3: CR-38 đến CR-41) · **Tiêu chí:** [Niche-Criteria](Niche-Criteria.md) · **Nguồn đánh giá:** [Sàng lọc](Niche-Screening-2026-11.md), [EPIC-002](../../../../Tasks/epics/EPIC-002_discover-chinese-history/discover/README.md), [EPIC-003](../../../../Tasks/epics/EPIC-003_discover-vietnamese-legends-sleep/discover/README.md), [Sổ ngách](../../../Niches/README.md)
+**Phiên bản:** 0.2 (thêm phần 3: CR-38 đến CR-41) · **Tiêu chí:** [Niche-Criteria](../Frameworks/Niche-Criteria.md) · **Nguồn đánh giá:** [Sàng lọc](Niche-Screening-2026-11.md), [EPIC-002](../../../../../Tasks/epics/EPIC-002_discover-chinese-history/discover/README.md), [EPIC-003](../../../../../Tasks/epics/EPIC-003_discover-vietnamese-legends-sleep/discover/README.md), [Sổ ngách](../../../../Niches/README.md)
 
 ## At a glance
 | | |
@@ -16,17 +16,17 @@
 | Ứng viên | CR-30 Nhu cầu | CR-31 Cung trống | CR-32 Cầu kế bên | CR-33 Lợi thế owner |
 | :--- | :-: | :-: | :-: | :-: |
 | [TP-1 Đời thường Việt Nam xưa](Niche-Screening-2026-11.md) (gồm TP-4, TP-5, DT-3, DT-4, DT-5) | ✅ | ✅ | ✅ | ✅ |
-| [AMN-5 Truyện cổ Việt Nam để ngủ](../../../Niches/AMN-5_Vietnamese-Legends-for-Sleep/Niche.md) (gồm DT-1, DT-2, N5) | ✅ | ✅ | ✅ | ✅ |
+| [AMN-5 Truyện cổ Việt Nam để ngủ](../../../../Niches/AMN-5_Vietnamese-Legends-for-Sleep/Niche.md) (gồm DT-1, DT-2, N5) | ✅ | ✅ | ✅ | ✅ |
 | [TP-7 Nghề trước và sau AI](Niche-Screening-2026-11.md) | ✅ | ✅ | ✅ | 🟡 |
 | [Dữ liệu tự đo](Niche-Screening-2026-11.md) | ✅ | 🟡 | ✅ | ✅ |
 | [N2 Câu chuyện một hiện vật bảo tàng](Niche-Screening-2026-11.md) | ✅ | 🟡 | ✅ | 🟡 |
-| [AMN-6 Du ký cổ](../../../Niches/AMN-6_Asia-Through-Old-Travelogues/Niche.md) | ✅ | 🟡 | ✅ | 🟡 |
-| [AMN-7 Chiến tranh Việt Nam để ngủ](../../../Niches/AMN-7_Vietnam-War-for-Sleep/Niche.md) | ✅ | 🟡 | ✅ | ✅ |
+| [AMN-6 Du ký cổ](../../../../Niches/AMN-6_Asia-Through-Old-Travelogues/Niche.md) | ✅ | 🟡 | ✅ | 🟡 |
+| [AMN-7 Chiến tranh Việt Nam để ngủ](../../../../Niches/AMN-7_Vietnam-War-for-Sleep/Niche.md) | ✅ | 🟡 | ✅ | ✅ |
 | [Phật giáo, góc Thiền tông](Niche-Screening-2026-11.md) | ✅ | 🟡 | ✅ | 🟡 |
 | [TP-2 Thư và nhật ký người thường](Niche-Screening-2026-11.md) | ✅ | 🟡 | ✅ | ❔ |
-| [AMN-4 Lịch sử Trung Quốc](../../../Niches/AMN-4_Chinese-History-Retold/Niche.md) | 🟡 | 🟡 | ✅ | 🟡 |
+| [AMN-4 Lịch sử Trung Quốc](../../../../Niches/AMN-4_Chinese-History-Retold/Niche.md) | 🟡 | 🟡 | ✅ | 🟡 |
 | [DT-6 Lịch theo mùa âm lịch](Niche-Screening-2026-11.md) | ✅ | ❔ | ❔ | ✅ |
-| [AMN-2 Vụ án châu Á](../../../Niches/AMN-2_Dark-Asian-Investigative/Niche.md) | 🟡 | ❔ | 🟡 | 🟡 |
+| [AMN-2 Vụ án châu Á](../../../../Niches/AMN-2_Dark-Asian-Investigative/Niche.md) | 🟡 | ❔ | 🟡 | 🟡 |
 | [Hiện tượng mạng Trung Quốc](Niche-Screening-2026-11.md) | ✅ | 🟡 | ✅ | ❌ |
 | [Kiểm chứng tin lan truyền](Niche-Screening-2026-11.md) | ✅ | ❌ | ✅ | 🟡 |
 | [TP-3 AI giải thích bình tĩnh](Niche-Screening-2026-11.md) | ✅ | ❌ | ✅ | ❌ |

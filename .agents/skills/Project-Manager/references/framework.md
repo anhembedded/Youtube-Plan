@@ -2,11 +2,11 @@
 
 The steps the project follows and the rules for moving work between them. It applies the owner's project-management framework
 (Clarify, Discover, De-risk, Plan, Implement, Validate) to the YouTube Plan project. Gate definitions and exit criteria will live in
-[Approach §5](../../../Docs/Project-Management/Initiation-phase/Approach.md#5-gates-and-exit-criteria); this file adds only the mapping and the working rules.
-Terms are defined in [Vocabulary](../../../Docs/VOCABULARY/README.md). Status, registers and approvals are in [Docs/README.md](../../../Docs/README.md).
+[Approach §5](../../../../Docs/Project-Management/Initiation-phase/Approach.md#5-gates-and-exit-criteria); this file adds only the mapping and the working rules.
+Terms are defined in [Vocabulary](../../../../Docs/VOCABULARY/README.md). Status, registers and approvals are in [Docs/README.md](../../../../Docs/README.md).
 
-Source of the framework: [Docs/Project-Process](../../../Docs/Project-Process/Thinking%20New%20project.md).
-The repository layout and the decision process were accepted in [PRO-001](../../../Tasks/proposal/PRO-001.md).
+Source of the framework: [Docs/Project-Process](../../../../Docs/Project-Process/Guide/Thinking%20New%20project.md).
+The repository layout and the decision process were accepted in [PRO-001](../../../../Tasks/proposal/PRO-001.md).
 
 ## 1. Steps and gates
 
@@ -47,7 +47,7 @@ Each rule, spec or definition lives in one place (Constitution invariant 2).
 | a choice between alternatives | `Docs/Decisions/` (from `_template.md`) |
 | a word or its meaning | `Docs/VOCABULARY/README.md` |
 | research, notes or a video of one candidate niche | that niche's folder `Docs/Niches/AMN-n_slug/` (`Niche.md`, its own documents, `Videos/<topic>-<year>/`), listed in `Docs/Niches/README.md` |
-| a criterion for choosing a niche | `Docs/Project-Management/Initiation-phase/Discover/Niche-Criteria.md` only; other documents cite its CR IDs |
+| a criterion for choosing a niche | `Docs/Project-Management/Initiation-phase/Discover/Frameworks/Niche-Criteria.md` only; other documents cite its CR IDs |
 | a framework, criterion or tool used by every niche | the gate folder (e.g. `Docs/Project-Management/Initiation-phase/Discover/`), never a niche folder |
 | status, registers, approvals | `Docs/README.md` |
 | order of work, milestones, the epic roadmap | `Docs/Project-Management/Plan/Plan.md` |
@@ -78,6 +78,7 @@ Do the rows it cannot judge by reading. Report each finding as a table row (loca
 
 | Check | Looks for |
 |-------|-----------|
+| Abstraction per folder | Files of different abstraction levels in the same folder ([Document rules](../../../rules/document-rules.md) rule 2a): gate summary, frameworks and criteria, research, one niche, one video, evidence |
 | Single source | A rule, spec or definition copied into a second document |
 | Retired terms | Any term listed in Vocabulary §4 still in use |
 | Vocabulary | A term used in documents but missing from Vocabulary |
@@ -85,7 +86,7 @@ Do the rows it cannot judge by reading. Report each finding as a table row (loca
 | Labels | A statement that is not a Fact (with source), an Assumption (with a way to validate) or an Open question (with an owner) |
 | Index drift | A document missing from the map, a decision missing from the log, an assumption missing from the assumption log, a fact whose SRC ID is not in the source register, a register row that disagrees with its source |
 | Traceability | A pain (P#) with no objective, constraint or gate addressing it and not marked "not addressed"; an objective (O#) that cites no pain; a deliverable (DL#) that serves no objective; a constraint (C#) whose "Affects" cell is empty or cites an ID that does not exist; a Q or D whose link to a C# does not agree in both directions |
-| Document rules | A rule in [Document rules](../../rules/document-rules.md) broken: no At a glance block, a tag without its phase, a SMART table, a table wider than five columns, a secret or personal data, an ID prefix that collides |
+| Document rules | A rule in [Document rules](../../../rules/document-rules.md) broken: no At a glance block, a tag without its phase, a SMART table, a table wider than five columns, a secret or personal data, an ID prefix that collides |
 | Links | A link to a file or heading that does not exist |
 | Triple constraint | A plan or scope change that does not state its effect on scope, schedule and resources (§6) |
 | End condition | A gate or step with neither a time-box nor a stop rule (§6) |

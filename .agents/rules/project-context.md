@@ -13,7 +13,7 @@ State only what the owner confirmed; do not fill gaps with assumptions.
 
 - The owner (GitHub `anhembedded`, the user in chat) runs the project alone (solo project). The owner approves every gate and every Tier C item (Clarify C7).
 - This repository is used for project management of the channel: plans, decisions, research and checklists. It holds no videos.
-- The owner's method is in [Docs/Project-Process](../../Docs/Project-Process/Thinking%20New%20project.md) (Clarify, Discover, De-risk, Plan, Implement, Validate).
+- The owner's method is in [Docs/Project-Process](../../Docs/Project-Process/Guide/Thinking%20New%20project.md) (Clarify, Discover, De-risk, Plan, Implement, Validate).
 
 ## Why the project exists
 

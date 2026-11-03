@@ -11,7 +11,7 @@
 | 🔵 Proposed | Lựa chọn của trợ lý dựa trên bằng chứng, owner có thể bác bỏ |
 
 ## 1. Vấn đề
-TRF-3 ([Chính sách YouTube §3.1](../Project-Management/Initiation-phase/Discover/YouTube-Policies-Compliance.md)) yêu cầu mỗi video có "phân tích khoa học sinh tồn và bệnh học dã ngoại" (ví dụ *Paradoxical Undressing*, *Terminal Burrowing*). Lý do ghi trong tài liệu: đó là giá trị giáo dục mà nhân viên duyệt YPP "luôn tìm kiếm". Kịch bản S-2 không có phần này, và L-2 cấm chỉ dẫn y tế không có nguồn.
+TRF-3 ([Chính sách YouTube §3.1](../Project-Management/Initiation-phase/Discover/Frameworks/YouTube-Policies-Compliance.md)) yêu cầu mỗi video có "phân tích khoa học sinh tồn và bệnh học dã ngoại" (ví dụ *Paradoxical Undressing*, *Terminal Burrowing*). Lý do ghi trong tài liệu: đó là giá trị giáo dục mà nhân viên duyệt YPP "luôn tìm kiếm". Kịch bản S-2 không có phần này, và L-2 cấm chỉ dẫn y tế không có nguồn.
 
 ## 2. Bằng chứng
 - **Điều YouTube yêu cầu** (Fact, SRC-5, bản lưu [Evidence](../Evidence/SRC-5.txt), kiểm tra 2026-11-03): nội dung phải "your original creation", không "mass-produced, generic, repetitive, or manipulative", làm ra "for the enjoyment or education of viewers"; "the substance of each video should be materially varied and deliver creative, educational, or other value". Reused content là nội dung "without adding significant original commentary, substantive modifications, or educational or entertainment value". Nếu dùng công cụ tự động hoặc khuôn mẫu, sản phẩm cuối vẫn phải "demonstrate your creative vision and provide educational or entertainment value".

@@ -46,7 +46,7 @@ Thay vì để team lao vào so sánh tính năng công cụ, PM đã áp dụng
 ### Bước 2: Thể chế hóa "Systems Thinking" thành một Task chính thức
 Để tránh việc phân tích bị trôi thành tranh luận lý thuyết suông, PM đã đưa Tư duy Hệ thống vào cấu trúc quản lý dự án (WBS):
 - Khởi tạo task chính thức: **[EPIC-001B2](../../Tasks/epics/EPIC-001_project-start/completed/EPIC-001B2_system-thinking.md) — System Thinking: Toàn cảnh 2 chiến lược**.
-- Triển khai tài liệu kiến trúc [System-Thinking.md](../Project-Management/Initiation-phase/Discover/System-Thinking.md) áp dụng mô hình 4 trụ cột hệ thống:
+- Triển khai tài liệu kiến trúc [System-Thinking.md](../Project-Management/Initiation-phase/Discover/Frameworks/System-Thinking.md) áp dụng mô hình 4 trụ cột hệ thống:
   1. **Interconnectedness (Tính tương hỗ):** Vẽ toàn bộ 6 hệ thống con (Sourcing $\rightarrow$ Transformation $\rightarrow$ Media Generation $\rightarrow$ Distribution $\rightarrow$ Monetization $\rightarrow$ Risk Isolation) và ma trận tương tác chéo.
   2. **Feedback Loops (Các vòng phản hồi):** Nhận diện Vòng lặp củng cố giá trị tài sản (**R1**) của việc làm kịch bản gốc và Vòng lặp tử thần (**D1**) của việc làm chộp giật.
   3. **Causality & Delays (Quan hệ nhân quả và Độ trễ):** Lập biểu đồ trình tự thời gian, vạch trần độ trễ dòng tiền AdSense (21–56 ngày) khiến mô hình re-up chộp giật bị sụp đổ vì rủi ro giữ tiền.

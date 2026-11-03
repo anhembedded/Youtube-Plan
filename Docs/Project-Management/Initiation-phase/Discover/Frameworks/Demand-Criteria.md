@@ -1,6 +1,6 @@
 # Nhu cầu có nguồn và cách đo cung chủ đề (dùng chung cho mọi ngách)
 
-**Phiên bản:** 0.1 (2026-11-03) · **Dùng ở:** [Sàng lọc §2.9](Niche-Screening-2026-11.md) · **Bổ sung cho:** ma trận 5 trụ cột ở [Discover §2.6](Discover.md)
+**Phiên bản:** 0.1 (2026-11-03) · **Dùng ở:** [Sàng lọc §2.9](../Research/Niche-Screening-2026-11.md) · **Bổ sung cho:** ma trận 5 trụ cột ở [Discover §2.6](../Discover.md)
 
 ## At a glance
 | | |
@@ -26,7 +26,7 @@ Mô hình "limbic" và các khẳng định tâm lý cũ của dự án đã b�
 CR-30 đến CR-37 nay được định nghĩa ở [Niche-Criteria](Niche-Criteria.md) (lớp 0, 1, 2). Tài liệu này giữ danh sách nhu cầu có nguồn (§1) và cách đo (§3).
 
 ## 3. Cách đo
-1. Mỗi chủ đề ứng viên: 3 truy vấn tiếng Anh đúng chủ đề, chạy bằng [youtube_search.py](../../../../.github/scripts/youtube_search.py).
+1. Mỗi chủ đề ứng viên: 3 truy vấn tiếng Anh đúng chủ đề, chạy bằng [youtube_search.py](../../../../../.github/scripts/youtube_search.py).
 2. Đọc tiêu đề các kết quả đầu: nếu video nhiều lượt xem nhất **lạc đề** (ví dụ hỏi "đời sống làng Việt 1930" mà ra video du lịch), đó là dấu hiệu cung đúng chủ đề còn trống (CR-31).
 3. Ghi nhu cầu kế bên có nguồn (CR-32).
 4. Chấm từng tiêu chí: đạt, chưa đạt, chưa biết; không cộng điểm.

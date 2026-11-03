@@ -18,12 +18,12 @@ Pilot Baiyin không dựng được clip bản đồ CAM-2, CAM-3 vì không xá
 - **PRB-25:** chi phí hình ảnh mỗi video của từng ngách chưa có số đo, nên điểm ngách (AMN-1 9,25; AMN-2 9,00) không phản ánh được rủi ro này.
 
 ## 2. Tiêu chí đánh giá
-[CR-22](../../../../Docs/Project-Management/Initiation-phase/Discover/Niche-Criteria.md): giờ và USD mỗi video khi không có toạ độ chính xác và không dùng tư liệu bên thứ ba.
+[CR-22](../../../../Docs/Project-Management/Initiation-phase/Discover/Frameworks/Niche-Criteria.md): giờ và USD mỗi video khi không có toạ độ chính xác và không dùng tư liệu bên thứ ba.
 
 ## 3. Acceptance criteria
-- [ ] **Tiêu chí 1 (Đoạn thử):** hai đoạn 2 phút dựng thử theo [đề bài](../../../../Docs/Project-Management/Initiation-phase/Discover/CR-22_Visual-Cost-Test.md): T-A (địa điểm, AMN-1) và T-B (vụ án, đại diện AMN-2 và DS-14, vì cùng loại hình ảnh), không dùng tư liệu bên thứ ba.
+- [ ] **Tiêu chí 1 (Đoạn thử):** hai đoạn 2 phút dựng thử theo [đề bài](../../../../Docs/Project-Management/Initiation-phase/Discover/Frameworks/CR-22_Visual-Cost-Test.md): T-A (địa điểm, AMN-1) và T-B (vụ án, đại diện AMN-2 và DS-14, vì cùng loại hình ảnh), không dùng tư liệu bên thứ ba.
 - [ ] **Tiêu chí 2 (Số đo):** owner ghi giờ thật và chi phí thật cho từng đoạn; số nhân ra cả video ghi là ước tính.
-- [ ] **Tiêu chí 2a (Đếm nguồn, trợ lý làm):** hai bảng 20 vụ ứng viên (AMN-1, AMN-2) với liên kết nguồn, đếm CR-23 (kho nguồn) và CR-24 (khoảng trống tiếng Anh), theo [Niche-Red-Team §4](../../../../Docs/Project-Management/Initiation-phase/Discover/Niche-Red-Team.md).
+- [ ] **Tiêu chí 2a (Đếm nguồn, trợ lý làm):** hai bảng 20 vụ ứng viên (AMN-1, AMN-2) với liên kết nguồn, đếm CR-23 (kho nguồn) và CR-24 (khoảng trống tiếng Anh), theo [Niche-Red-Team §4](../../../../Docs/Project-Management/Initiation-phase/Discover/Research/Niche-Red-Team.md).
 - [ ] **Tiêu chí 3 (Chấm lại):** bảng chấm lại ba ngách theo CR-22, CR-23 và CR-24 trong Discover, kèm kết luận giữ hay đổi ngách.
 - [ ] **Tiêu chí 4 (Quyết định):** nếu ngách đổi, ghi decision record mới thay D-002 (cần owner duyệt); nếu giữ, ghi lý do vào D-010.
 

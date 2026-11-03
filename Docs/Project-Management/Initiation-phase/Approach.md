@@ -23,7 +23,7 @@
 4. **Minh bạch nhãn dữ liệu (Facts are labelled):** Mọi phát biểu đều phải phân định rõ là Fact (kèm nguồn và ngày kiểm chứng), Assumption (kèm phương pháp verify) hoặc Open question (kèm người chịu trách nhiệm trả lời).
 5. **Remake, không bao giờ copy (Remake, never copy):** Tuân thủ tuyệt đối [Clarify C1](Clarify/Clarify.md#51-constraints).
 
-Quy trình chi tiết của các gate được mô tả trong [Project-Process](../../Project-Process/Thinking%20New%20project.md).
+Quy trình chi tiết của các gate được mô tả trong [Project-Process](../../Project-Process/Guide/Thinking%20New%20project.md).
 
 ## 2. How the work is organised
 Cấu trúc repository, quy tắc định danh ID, quy trình ra quyết định và luồng chuyển đổi từ ý tưởng sang Epic và Task được quy định tại [PRO-001](../../../Tasks/proposal/PRO-001.md). Tài liệu dự án được lưu trữ tại thư mục `Docs/`; tiến độ công việc được theo dõi tại `Tasks/` trên [Board](../../../Tasks/README.md).
@@ -62,8 +62,8 @@ Mức độ ưu tiên (Priority) = Impact × Uncertainty. Mọi rủi ro đượ
 | R-6 | Nếu chính sách của YouTube về nội dung AI thay đổi hoặc video tái hiện thảm họa có thật bằng AI bị phạt do không gắn nhãn *Altered/Synthetic Content* đúng quy định (Clarify C5 d, SRC-6), channel đang hoạt động có thể bị tắt kiếm tiền đột ngột. | 🔥 Very high (Impact: High, Uncertainty: High) | Mitigate, monitor | Open |
 | R-7 | Nếu channel mới không đạt được ngưỡng điều kiện YPP mới từ 2027-02-01 (8.000 watch hours trong 365 ngày hoặc 20M Shorts views trong 90 ngày; Clarify C5 a), tiêu chí AC1 thất bại. | 🟠 High (Impact: High, Uncertainty: Medium — Giảm nhờ thời lượng 15–20p và Retention 50–65% của AMN-1) | Mitigate | Open |
 | R-8 | Nếu công cụ dịch/LLM làm sai lệch hoặc tự bịa (hallucinate) các thông số kỹ thuật, tọa độ địa lý, độ cao, nhiệt độ, tên địa danh tiếng Trung hoặc thuật ngữ y khoa/sinh tồn (*Hypothermia, Paradoxical Undressing, Trimix*), video tài liệu sẽ mất uy tín nghiêm trọng với khán giả Âu Mỹ. | 🟠 High (Impact: High, Uncertainty: Medium) | Mitigate | **Đã xảy ra trên giấy** (2026-11-02, De-risk S-1 §6): bảng dữ kiện LLM mâu thuẫn với nguồn; biện pháp mới: mọi dữ kiện sự vụ cần nguồn có link do người đối chiếu |
-| R-9 | Nếu video nêu tên nạn nhân hay nghi phạm thật và kể lại bi kịch theo cách khai thác (kịch hóa, chi tiết gây sốc, quy lỗi cho cá nhân), channel gây hại cho người thật và có thể mất kiếm tiền hoặc bị khiếu nại. | 🟠 High (Impact: High, Uncertainty: Medium — [System Thinking §3.4](Discover/System-Thinking.md): vùng xám G-1 đến G-7, bẫy TR-12 đến TR-22) | Mitigate | Open |
-| R-10 | Nếu số vụ có nguồn chính thức đọc được và còn khoảng trống tiếng Anh quá ít (hoặc làm hình mỗi vụ quá tốn), kho nguyên liệu cạn trước video số 50 và quy trình không lặp lại được (AC3). | 🔥 Very high (Impact: High, Uncertainty: High — chưa ai đếm số vụ; [Niche-Red-Team](Discover/Niche-Red-Team.md), CR-23, CR-24) | Mitigate | Open |
+| R-9 | Nếu video nêu tên nạn nhân hay nghi phạm thật và kể lại bi kịch theo cách khai thác (kịch hóa, chi tiết gây sốc, quy lỗi cho cá nhân), channel gây hại cho người thật và có thể mất kiếm tiền hoặc bị khiếu nại. | 🟠 High (Impact: High, Uncertainty: Medium — [System Thinking §3.4](Discover/Frameworks/System-Thinking.md): vùng xám G-1 đến G-7, bẫy TR-12 đến TR-22) | Mitigate | Open |
+| R-10 | Nếu số vụ có nguồn chính thức đọc được và còn khoảng trống tiếng Anh quá ít (hoặc làm hình mỗi vụ quá tốn), kho nguyên liệu cạn trước video số 50 và quy trình không lặp lại được (AC3). | 🔥 Very high (Impact: High, Uncertainty: High — chưa ai đếm số vụ; [Niche-Red-Team](Discover/Research/Niche-Red-Team.md), CR-23, CR-24) | Mitigate | Open |
 
 ### Chi tiết kế hoạch hành động xử lý rủi ro (Action plans):
 - **R-1:** Discover (`EPIC-001B4`) thiết lập quy chuẩn biên tập AMN-1 (tổng hợp 2–3 nguồn, kết hợp bản đồ địa hình 3D + sơ đồ mặt cắt + nhịp dựng kịch tính để tạo giá trị gia tăng rõ rệt theo SRC-5); De-risk kiểm tra pilot video đối chiếu C5 b và c (A1).
@@ -74,7 +74,7 @@ Mức độ ưu tiên (Priority) = Impact × Uncertainty. Mọi rủi ro đượ
 - **R-6:** Discover (`EPIC-001B4`) xác định rõ quy tắc gắn nhãn *Altered or Synthetic Content* (Clarify C5 d, SRC-6) đối với video AMN-1 kể về sự kiện/địa danh có thật dùng hình ảnh AI minh họa; kiểm tra lại quy định C5 tại mỗi gate.
 - **R-7:** Tận dụng lợi thế thời lượng 15–20 phút của AMN-1 (chỉ cần ~48.000–60.000 lượt xem chất lượng ở mức trung bình 8–10 phút/view để đạt 8.000 giờ xem); De-risk đối chiếu số liệu pilot video (A5).
 - **R-8:** Discover (`EPIC-001B3`) thiết kế quy trình dịch và trích xuất dữ kiện 2 bước (Fact-Extraction Table đối chiếu chéo số liệu độ cao, nhiệt độ, mốc thời gian trước khi viết script tiếng Anh) để chống LLM hallucination (A4); De-risk kiểm duyệt độ chính xác của pilot video.
-- **R-9:** giữ danh sách L-1 đến L-5 và quy tắc không đổ lỗi cá nhân ([System Thinking §3.4](Discover/System-Thinking.md)); chỉ nêu tên người mà nguồn chính thức đã nêu; không mô tả bạo lực chi tiết.
-- **R-10:** đếm kho nguồn và độ phủ tiếng Anh trước khi cam kết ngách (CR-23, CR-24 trong [Niche-Red-Team §4](Discover/Niche-Red-Team.md)); đo chi phí hình mỗi vụ (CR-22).
+- **R-9:** giữ danh sách L-1 đến L-5 và quy tắc không đổ lỗi cá nhân ([System Thinking §3.4](Discover/Frameworks/System-Thinking.md)); chỉ nêu tên người mà nguồn chính thức đã nêu; không mô tả bạo lực chi tiết.
+- **R-10:** đếm kho nguồn và độ phủ tiếng Anh trước khi cam kết ngách (CR-23, CR-24 trong [Niche-Red-Team §4](Discover/Research/Niche-Red-Team.md)); đo chi phí hình mỗi vụ (CR-22).
 
 **Next:** Sau khi Gate 2 (Discover) được chủ sở hữu dự án phê duyệt nghiệm thu (2026-11-02), dự án chính thức bước vào Gate 3 (De-risk Phase): Sản xuất Pilot Video số 01 cho ngách AMN-1 nhằm kiểm chứng thực nghiệm các rủi ro Very High (R-1, R-3, R-6) và đo đạc quỹ thời gian solo C3 thực tế.

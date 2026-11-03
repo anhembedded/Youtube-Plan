@@ -25,7 +25,7 @@ flowchart TD
 ## 2. Scope & Boundaries
 - **When to Use:** a multi-step outcome inside approved scope (e.g. a pilot video, channel setup, a production workflow), scaffolding an epic folder, breaking an epic into child tasks, or recording a decision inside an epic.
 - **Negative Triggers:** a single clear step is a standalone `TASK-nnn` under `Tasks/backlog/` (`.agents/templates/task.md`). New scope or unclear value is a proposal under `Tasks/proposal/` (`.agents/templates/proposal.md`) and needs the owner's acceptance first (Constitution §2, Tier C). Doing an agreed task uses `.agents/skills/execute-task/SKILL.md`.
-- **Governing Rules:** `.agents/skills/Project-Manager/framework.md` (gates, triage, routing), `.agents/rules/document-rules.md` (IDs, labels, presentation).
+- **Governing Rules:** `.agents/skills/Project-Manager/references/framework.md` (gates, triage, routing), `.agents/rules/document-rules.md` (IDs, labels, presentation).
 
 ## 3. Directory Structure & File Convention
 Every epic owns its folder under `Tasks/epics/`. `README.md`, `TRACKING.md` and the task folders are always there; a phase folder exists only when section 4 says the phase is written:
@@ -51,7 +51,7 @@ Tasks/epics/
 - An epic never restates a project document under `Docs/`; it links it as its north star.
 
 ### 3.1 One Discover epic per candidate niche
-When the epic researches one candidate niche, name it `EPIC-{nnn}_discover-{niche-slug}` and write its `discover/README.md`, scoring the niche against `Docs/Project-Management/Initiation-phase/Discover/Niche-Criteria.md` (never a criteria list of its own) (Discover phase written; Charter skipped when Clarify and the dropping decision already set the scope). The niche's folder `Docs/Niches/AMN-{n}_{slug}/Niche.md` links the epic, and the epic's `North star:` links the niche file; both are listed in `Docs/Niches/README.md`. A second candidate gets a new epic with the next number and its own niche folder; never reuse or rewrite the first epic for it. Dropping a niche pauses or cancels its epic with `git mv` to `cancelled/` and the reason at the top.
+When the epic researches one candidate niche, name it `EPIC-{nnn}_discover-{niche-slug}` and write its `discover/README.md`, scoring the niche against `Docs/Project-Management/Initiation-phase/Discover/Frameworks/Niche-Criteria.md` (never a criteria list of its own) (Discover phase written; Charter skipped when Clarify and the dropping decision already set the scope). The niche's folder `Docs/Niches/AMN-{n}_{slug}/Niche.md` links the epic, and the epic's `North star:` links the niche file; both are listed in `Docs/Niches/README.md`. A second candidate gets a new epic with the next number and its own niche folder; never reuse or rewrite the first epic for it. Dropping a niche pauses or cancels its epic with `git mv` to `cancelled/` and the reason at the top.
 
 ## 4. Assessing the Phases (proportionality)
 Write a phase only when the epic needs it; a document written for form is noise the next reader has to rule out. Decide each phase from the evidence in hand and record the verdict on the README's `Phases:` line — written, or skipped with its reason — so a missing folder reads as a decision, not an omission.
@@ -100,4 +100,4 @@ Before committing:
 1. Validate the `TRACKING.md` Gantt (and any other Mermaid block) per `.agents/skills/execute-task/references/mermaid-validation.md`.
 2. Check every relative link in the new files resolves to an existing file.
 3. Check that every child in the README table has a task file, a Gantt bar and a matrix row, and that `Tasks/README.md` and `Docs/README.md` list the epic.
-4. Do the consistency checks of `.agents/skills/Project-Manager/framework.md` §5 that apply.
+4. Do the consistency checks of `.agents/skills/Project-Manager/references/framework.md` §5 that apply.

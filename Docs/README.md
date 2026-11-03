@@ -19,24 +19,24 @@
 | [Discover](Project-Management/Initiation-phase/Discover/Discover.md) | 2 Discover | 0.9 Đã rà soát 2026-11-03: dữ kiện dựa trên nguồn ⚠️ là Assumption; điểm ma trận là nhận định chủ quan |
 | [AMN-1 Extreme Survival](Niches/AMN-1_Extreme-Survival/Niche.md) | 2 Discover (Sourcing Spike) | 1.1 Đã rà soát: số liệu SRC-24 là Assumption |
 | [AMN-2 Dark Investigative](Niches/AMN-2_Dark-Asian-Investigative/Niche.md) | 2 Discover (Sourcing Spike) | 1.1 Đã rà soát; không được chọn (D-002) |
-| [System Thinking](Project-Management/Initiation-phase/Discover/System-Thinking.md) | 2 Discover | 2.1 Đã rà soát: gỡ diễn đạt tuyệt đối |
-| [AI Tools Benchmark](Project-Management/Initiation-phase/Discover/AI-Tools-Benchmark.md) | 2 Discover | 2.2 Giá đã kiểm tra lại; các đánh giá chất lượng chưa đo |
-| [YouTube Policies Compliance](Project-Management/Initiation-phase/Discover/YouTube-Policies-Compliance.md) | 2 Discover | 1.1 Sửa điều khoản Earth Studio và Midjourney theo nguồn đã đọc |
-| [CR-22 Đề bài đoạn thử 2 phút](Project-Management/Initiation-phase/Discover/CR-22_Visual-Cost-Test.md) | 2 Discover (mở lại, D-010) | 0.1 Đề bài; bảng kết quả để trống |
+| [System Thinking](Project-Management/Initiation-phase/Discover/Frameworks/System-Thinking.md) | 2 Discover | 2.1 Đã rà soát: gỡ diễn đạt tuyệt đối |
+| [AI Tools Benchmark](Project-Management/Initiation-phase/Discover/Research/AI-Tools-Benchmark.md) | 2 Discover | 2.2 Giá đã kiểm tra lại; các đánh giá chất lượng chưa đo |
+| [YouTube Policies Compliance](Project-Management/Initiation-phase/Discover/Frameworks/YouTube-Policies-Compliance.md) | 2 Discover | 1.1 Sửa điều khoản Earth Studio và Midjourney theo nguồn đã đọc |
+| [CR-22 Đề bài đoạn thử 2 phút](Project-Management/Initiation-phase/Discover/Frameworks/CR-22_Visual-Cost-Test.md) | 2 Discover (mở lại, D-010) | 0.1 Đề bài; bảng kết quả để trống |
 | [T-B Vụ Hugjiltu: dữ kiện và lời đọc](Niches/AMN-2_Dark-Asian-Investigative/Videos/hugjiltu-1996-2014/Facts-and-Script.md) | 2 Discover (mở lại, D-010) | 0.1 16 dòng dữ kiện, lời đọc 2 phút; chưa có giọng đọc |
 | [Ngách và video (mỗi ngách một thư mục)](Niches/README.md) | 2 đến 3 | Hai ngách AMN-1 và AMN-2, mỗi ngách có `Niche.md` và `Videos/`; quy ước thư mục |
-| [Ngách án: nguồn hình và quy tắc C1](Niches/AMN-2_Dark-Asian-Investigative/Crime-Niche-Visual-Sourcing.md) | 2 Discover (mở lại, D-010) | 0.1 Chính sách đã đọc; thông lệ ngách là Assumption |
-| [Phản biện ngách đã chọn (ba câu hỏi bác bỏ)](Project-Management/Initiation-phase/Discover/Niche-Red-Team.md) | 2 Discover (mở lại, D-010) | 0.1 Kiểm tra ba tầng, ma trận, CR-23, CR-24; R-9, R-10 thêm vào Approach |
+| [Ngách án: nguồn hình và quy tắc C1](Niches/AMN-2_Dark-Asian-Investigative/Research/Crime-Niche-Visual-Sourcing.md) | 2 Discover (mở lại, D-010) | 0.1 Chính sách đã đọc; thông lệ ngách là Assumption |
+| [Phản biện ngách đã chọn (ba câu hỏi bác bỏ)](Project-Management/Initiation-phase/Discover/Research/Niche-Red-Team.md) | 2 Discover (mở lại, D-010) | 0.1 Kiểm tra ba tầng, ma trận, CR-23, CR-24; R-9, R-10 thêm vào Approach |
 | [AMN-4 Chinese History Retold](Niches/AMN-4_Chinese-History-Retold/Niche.md) | 2 Discover (mở lại, D-011) | 0.2 Đối chiếu ma trận 5 trụ cột, TR-1 đến TR-5, ba bẫy hệ thống; chờ owner duyệt |
 | [EPIC-002 Discover ngách lịch sử](../Tasks/epics/EPIC-002_discover-chinese-history/discover/README.md) | 2 Discover (EPIC-002) | 0.1 Độ phủ tiếng Anh 20 chủ đề, quy mô kênh; các mục còn lại đang làm |
-| [Sàng lọc 4 hướng ngách mới](Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md) | 2 Discover | 0.1 Phật giáo, kiểm chứng tin, dữ liệu tự đo, mạng Trung Quốc; thứ tự đề xuất |
+| [Sàng lọc 4 hướng ngách mới](Project-Management/Initiation-phase/Discover/Research/Niche-Screening-2026-11.md) | 2 Discover | 0.1 Phật giáo, kiểm chứng tin, dữ liệu tự đo, mạng Trung Quốc; thứ tự đề xuất |
 | [EPIC-003 Discover truyện cổ Việt Nam để ngủ](../Tasks/epics/EPIC-003_discover-vietnamese-legends-sleep/discover/README.md) | 2 Discover (EPIC-003) | 0.1 Độ phủ 20 truyện, mảng video để ngủ |
 | [AMN-5 Vietnamese Legends for Sleep](Niches/AMN-5_Vietnamese-Legends-for-Sleep/Niche.md) | 2 Discover | 0.1 Ứng viên 1 |
 | [AMN-6 Asia Through Old Travelogues](Niches/AMN-6_Asia-Through-Old-Travelogues/Niche.md) | 2 Discover | 0.1 Ứng viên 2, chờ |
 | [AMN-7 Vietnam War for Sleep](Niches/AMN-7_Vietnam-War-for-Sleep/Niche.md) | 2 Discover | 0.1 Mới sàng lọc |
-| [Bộ tiêu chí chọn ngách (nguồn duy nhất)](Project-Management/Initiation-phase/Discover/Niche-Criteria.md) | 2 Discover | 1.0 Bốn lớp: cổng, phân biệt, bền vững, phản chứng; gom tiêu chí cũ |
-| [Nhu cầu có nguồn và cách đo cung chủ đề](Project-Management/Initiation-phase/Discover/Demand-Criteria.md) | 2 Discover | 0.2 ND-1 đến ND-6; định nghĩa tiêu chí chuyển sang Niche-Criteria |
-| [So sánh mọi ứng viên ngách](Project-Management/Initiation-phase/Discover/Candidate-Comparison-2026-11.md) | 2 Discover | 0.1 16 ứng viên, 8 tiêu chí; đề xuất nhóm 1 (TP-1 gộp AMN-5) |
+| [Bộ tiêu chí chọn ngách (nguồn duy nhất)](Project-Management/Initiation-phase/Discover/Frameworks/Niche-Criteria.md) | 2 Discover | 1.0 Bốn lớp: cổng, phân biệt, bền vững, phản chứng; gom tiêu chí cũ |
+| [Nhu cầu có nguồn và cách đo cung chủ đề](Project-Management/Initiation-phase/Discover/Frameworks/Demand-Criteria.md) | 2 Discover | 0.2 ND-1 đến ND-6; định nghĩa tiêu chí chuyển sang Niche-Criteria |
+| [So sánh mọi ứng viên ngách](Project-Management/Initiation-phase/Discover/Research/Candidate-Comparison-2026-11.md) | 2 Discover | 0.1 16 ứng viên, 8 tiêu chí; đề xuất nhóm 1 (TP-1 gộp AMN-5) |
 | [Evidence (bản lưu các trang nguồn)](Evidence/README.md) | Mọi gate | Bản tải ngày 2026-11-03 của các nguồn có link, kèm hash; chỉ để kiểm chứng |
 | [Case Studies](Case-Studies/CS-001_avoiding-tool-first-thinking-trap.md) | Portfolio / Phỏng vấn | CS-001 & CS-002 Hoàn thành |
 | [De-risk](Project-Management/Initiation-phase/De-risk/De-risk.md) | 3 De-risk | 0.2 In progress |
@@ -50,7 +50,7 @@
 | [Đặc tả ba clip bản đồ 3D](Niches/AMN-1_Extreme-Survival/Videos/baiyin-2021/Clip-Spec.md) | 3 De-risk | 0.1: thiết kế chi tiết CAM-1..3; toạ độ CP là ước lượng (A7) |
 | [Đồ họa dữ liệu cho video pilot](Niches/AMN-1_Extreme-Survival/Videos/baiyin-2021/Graphics/README.md) | 3 De-risk | 5 ảnh 1920x1080 vẽ từ bảng dữ kiện; thay CAM-2 và CAM-3 (D-009) |
 | Plan | 4 Plan | Chưa bắt đầu |
-| [Project-Process](Project-Process/Thinking%20New%20project.md) | The method | Tài liệu tham chiếu |
+| [Project-Process](Project-Process/Guide/Thinking%20New%20project.md) | The method | Tài liệu tham chiếu |
 | [Board](../Tasks/README.md) | The work | Live |
 
 ## 3. Approvals
@@ -62,7 +62,7 @@
 | 2026-11-02 | Phê duyệt chọn ngách AMN-1 (Extreme Survival & Uncharted Disasters) và thực thi [D-002](Decisions/D-002_select-amn1-extreme-survival-niche.md) | The owner | *"tôi chọn AMN-1"*, *"tui duyệt thực hiện bước 1"* (chat, 2026-11-02) |
 | 2026-11-02 | Phê duyệt nghiệm thu Gate 2 (Discover Phase) và cho phép chuyển sang Gate 3 (De-risk) | The owner | *"đánh ID vào ní, tui duyệt, sau đó làm gate 3"* (chat, 2026-11-02) |
 | 2026-11-03 | Thêm động cơ MV-4 (bài học cho khán giả) vào Clarify: P4, O4, AC5, A6 (thay đổi tiêu chí nghiệm thu) | The owner | *"thêm MV-4 vào Clarify"* (chat, 2026-11-03) |
-| 2026-11-03 | Duyệt danh sách kiểm tra bài học L-1 đến L-5 cho AC5 ([System Thinking §3.4](Project-Management/Initiation-phase/Discover/System-Thinking.md)); chưa cần sửa đoạn kết của S-2 | The owner | *"duyệt L-1 đến L-5, chưa cần sửa đoạn kết"* (chat, 2026-11-03) |
+| 2026-11-03 | Duyệt danh sách kiểm tra bài học L-1 đến L-5 cho AC5 ([System Thinking §3.4](Project-Management/Initiation-phase/Discover/Frameworks/System-Thinking.md)); chưa cần sửa đoạn kết của S-2 | The owner | *"duyệt L-1 đến L-5, chưa cần sửa đoạn kết"* (chat, 2026-11-03) |
 | 2026-11-03 | Duyệt Pilot brief v0.1 (Gate 3, EPIC-001C5) | The owner | *"duyệt brief"* (chat, 2026-11-03) |
 | 2026-11-03 | Bỏ ngách AMN-1, chọn ngách mới theo quy trình ([D-011](Decisions/D-011_drop-amn1-and-reopen-niche-selection.md)) | The owner | *"tui quyết định bỏ nó rồi"*, *"làm 1 quá trình project, chọn 1 ngách khác"* (chat, 2026-11-03) |
 

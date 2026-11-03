@@ -50,7 +50,7 @@ Owner muốn khởi tạo một YouTube channel mới để tạo ra nguồn thu
 | P1 | Owner chưa có thu nhập từ YouTube và đang muốn tạo ra dòng tiền từ nền tảng này. | Fact, SRC-1 |
 | P2 | Owner chưa quyết định story genre, ngôn ngữ, đối tượng khán giả (audience) hay định dạng video, do đó chưa có nội dung cụ thể để bắt tay sản xuất. | Fact, SRC-1: Trả lời "Chưa quyết định" cho từng mục |
 | P3 | Owner chưa nắm được cơ chế tăng trưởng của một channel trên YouTube: tín hiệu nào khiến thuật toán đề xuất video, và công thức thành công của một video là gì. | Fact, SRC-2 |
-| P4 | Owner chưa biết khán giả của ngách sinh tồn muốn gì ngoài việc thỏa mãn tò mò: nếu video chỉ kể lại diễn biến, khán giả có thể không có lý do xem hết hoặc quay lại. Việc khán giả muốn rút ra bài học áp dụng được là giả định (A6), chưa có nguồn. | Assumption, A6; xem [System Thinking §2.4](../Discover/System-Thinking.md) (MV-3, MV-4) |
+| P4 | Owner chưa biết khán giả của ngách sinh tồn muốn gì ngoài việc thỏa mãn tò mò: nếu video chỉ kể lại diễn biến, khán giả có thể không có lý do xem hết hoặc quay lại. Việc khán giả muốn rút ra bài học áp dụng được là giả định (A6), chưa có nguồn. | Assumption, A6; xem [System Thinking §2.4](../Discover/Frameworks/System-Thinking.md) (MV-3, MV-4) |
 
 ## 2. Objectives
 

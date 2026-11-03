@@ -4,8 +4,8 @@
 | :--- | :--- |
 | Version | 2.1 (2026-11-03: gỡ các tiêu chí riêng của AMN-1 theo D-011; phần còn lại là khung chờ ngách mới) |
 | Phase | Gate 2 — Discover |
-| Thuộc Task | [EPIC-001B2](../../../../Tasks/epics/EPIC-001_project-start/completed/EPIC-001B2_system-thinking.md) |
-| Quyết định nền tảng | [D-011](../../../Decisions/D-011_drop-amn1-and-reopen-niche-selection.md) (bỏ AMN-1, chọn ngách mới); [D-002](../../../Decisions/D-002_select-amn1-extreme-survival-niche.md) đã bị thay thế phần thể loại |
+| Thuộc Task | [EPIC-001B2](../../../../../Tasks/epics/EPIC-001_project-start/completed/EPIC-001B2_system-thinking.md) |
+| Quyết định nền tảng | [D-011](../../../../Decisions/D-011_drop-amn1-and-reopen-niche-selection.md) (bỏ AMN-1, chọn ngách mới); [D-002](../../../../Decisions/D-002_select-amn1-extreme-survival-niche.md) đã bị thay thế phần thể loại |
 | Phương pháp luận | Systems Thinking Framework (15 bước phân tích hệ thống phức tạp) |
 | Mục tiêu | Làm rõ cấu trúc nhân quả, động lực hành vi, điểm đòn bẩy và thiết lập thông số kỹ thuật cho bộ công cụ AI (EPIC-001B3) |
 
@@ -13,7 +13,7 @@
 
 ## 1. Định nghĩa bài toán và Quyết định cần hỗ trợ
 
-Mô hình này được dựng khi ngách còn là AMN-1. Theo [D-011](../../../Decisions/D-011_drop-amn1-and-reopen-niche-selection.md), các tiêu chí và quy chuẩn riêng của ngách đó đã được gỡ; phần khung (mục đích, bên liên quan, stocks và flows, vòng phản hồi, đòn bẩy) giữ lại để dùng cho ngách mới, và cần chấm lại sau khi owner chọn ngách. Định hướng chung còn lại: kênh tài liệu bằng tiếng Anh, giọng AI, định dạng dài kết hợp Shorts.
+Mô hình này được dựng khi ngách còn là AMN-1. Theo [D-011](../../../../Decisions/D-011_drop-amn1-and-reopen-niche-selection.md), các tiêu chí và quy chuẩn riêng của ngách đó đã được gỡ; phần khung (mục đích, bên liên quan, stocks và flows, vòng phản hồi, đòn bẩy) giữ lại để dùng cho ngách mới, và cần chấm lại sau khi owner chọn ngách. Định hướng chung còn lại: kênh tài liệu bằng tiếng Anh, giọng AI, định dạng dài kết hợp Shorts.
 
 ```mermaid
 flowchart TB
@@ -32,7 +32,7 @@ flowchart TB
 ### Các quyết định hạ nguồn cần mô hình hệ thống này soi chiếu:
 1. **Lựa chọn Tech Stack AI (`EPIC-001B3` / G4):** Lựa chọn công cụ dịch thuật, viết kịch bản, giọng đọc AI và hình minh họa dựa trên yêu cầu của ngách được chọn (độ chính xác số liệu, chi phí).
 2. **Thiết lập Quy chuẩn Biên tập & Pháp lý (`EPIC-001B4`):** Quy định ranh giới giữa tổng hợp dữ kiện lịch sử với bản quyền hình ảnh báo chí, cơ chế gắn nhãn nội dung AI (*Altered/Synthetic Content* theo SRC-6).
-3. **Thiết kế Vòng lặp Sản xuất Thử nghiệm (Gate 3 De-risk):** Bảo đảm quy trình sản xuất một video tài liệu 15–20 phút nằm gọn trong quỹ thời gian của solo creator ([Clarify C3](../Clarify/Clarify.md#51-constraints) $\le 14$ giờ/tuần).
+3. **Thiết kế Vòng lặp Sản xuất Thử nghiệm (Gate 3 De-risk):** Bảo đảm quy trình sản xuất một video tài liệu 15–20 phút nằm gọn trong quỹ thời gian của solo creator ([Clarify C3](../../Clarify/Clarify.md#51-constraints) $\le 14$ giờ/tuần).
 
 ---
 
@@ -74,11 +74,11 @@ Mỗi động cơ hoặc tiêu chí thành công có mã `MV-n` để truy vết
 
 | ID | Đáp ứng bằng gì trong thiết kế hiện tại | Đo bằng gì | Tình trạng |
 | :--- | :--- | :--- | :--- |
-| MV-1 | Bảng đo giờ ở [S-4](../../../Niches/AMN-1_Extreme-Survival/Videos/baiyin-2021/S4_pilot-assembly-timebox.md); vòng cân bằng B1 | Phút do owner tự bấm | Đang đo: mới có khâu giọng đọc, 17 phút |
-| MV-2 | Quy tắc tư liệu bên thứ ba (Clarify C1, C7), R-2; kiểm tra ở [S-5](../../../Niches/AMN-1_Extreme-Survival/Videos/baiyin-2021/S5_youtube-studio-audit.md) | Kết quả kiểm tra bản quyền của YouTube Studio | Có quy tắc; chưa có kết quả thật |
+| MV-1 | Bảng đo giờ ở [S-4](../../../../Niches/AMN-1_Extreme-Survival/Videos/baiyin-2021/S4_pilot-assembly-timebox.md); vòng cân bằng B1 | Phút do owner tự bấm | Đang đo: mới có khâu giọng đọc, 17 phút |
+| MV-2 | Quy tắc tư liệu bên thứ ba (Clarify C1, C7), R-2; kiểm tra ở [S-5](../../../../Niches/AMN-1_Extreme-Survival/Videos/baiyin-2021/S5_youtube-studio-audit.md) | Kết quả kiểm tra bản quyền của YouTube Studio | Có quy tắc; chưa có kết quả thật |
 | MV-3 | Cold open và cấu trúc kể chuyện của kịch bản (chưa viết cho ngách mới) | Chỉ số "Intro" (còn xem sau 30 giây) và thời lượng xem trong báo cáo Audience retention (SRC-56) | Có giả thuyết; chưa đo; chưa có ngưỡng có nguồn |
 | MV-4 | Chỉ có bốn câu hỏi ở phần kết của S-2 (do trợ lý thêm 2026-11-03). Không có trong Clarify, Approach hay các phân hệ | Chưa có | **Đã thêm vào Clarify 2026-11-03 (P4, O4, AC5, A6); thiết kế cụ thể còn phải viết** |
-| MV-5 | Bảng dữ kiện có nguồn ([S-1 v3](../../../Niches/AMN-1_Extreme-Survival/Videos/baiyin-2021/S1_baiyin-fact-freeze.md)), đối chiếu với toàn văn báo cáo | Bình luận sửa số liệu; đối chiếu độc lập (chưa có) | Đã đối chiếu bởi trợ lý, chưa có người độc lập |
+| MV-5 | Bảng dữ kiện có nguồn ([S-1 v3](../../../../Niches/AMN-1_Extreme-Survival/Videos/baiyin-2021/S1_baiyin-fact-freeze.md)), đối chiếu với toàn văn báo cáo | Bình luận sửa số liệu; đối chiếu độc lập (chưa có) | Đã đối chiếu bởi trợ lý, chưa có người độc lập |
 | MV-6 | Không có thiết kế riêng cho thuật toán; dựa vào MV-3 và tiêu đề, hình thu nhỏ | CTR, Intro, thời lượng xem trong YouTube Analytics | Chưa đo; tiêu đề và hình thu nhỏ chưa được thiết kế |
 | MV-7 | Bảng từ vựng LEX và bộ lọc hình ảnh VCR; kiểm tra ở S-5 | Trạng thái kiếm tiền hiển thị trên video | Chưa kiểm chứng |
 | MV-8 | Không có | Không có | Assumption; chưa có cách kiểm tra, chưa hỏi ai |
@@ -181,7 +181,7 @@ Bản trước viết rằng phân hệ này "kích hoạt hệ limbic bằng n�
 
 Thang đánh giá: **Có cơ sở** (nhiều bằng chứng và đồng thuận), **Có cơ sở nhưng vừa phải** (có thật, hiệu ứng nhỏ hoặc tùy bối cảnh), **Yếu hoặc gây tranh cãi** (kết quả không nhất quán hoặc hiệu ứng gần bằng 0), **Sai hoặc không suy ra được** (mô hình lỗi thời hoặc lập luận không đứng vững).
 
-**Cập nhật sau khi tìm nguồn (2026-11-03):** mình đã tìm và đọc các bài tổng hợp (meta-analysis) cho từng nhận định; nhiều đánh giá ở bản trước đã đổi. Các nghiên cứu này đo thuyết phục, hành vi sức khỏe hoặc thương cảm, **không đo thời gian xem video**, nên chỉ là cơ sở cho giả thuyết thiết kế (xem TR-13 ở §3.4.2). Nguồn dưới dạng bản lưu trong [Evidence](../../../Evidence/README.md); các nguồn lấy qua kết quả tìm kiếm mà chưa mở được trang gốc được ghi rõ.
+**Cập nhật sau khi tìm nguồn (2026-11-03):** mình đã tìm và đọc các bài tổng hợp (meta-analysis) cho từng nhận định; nhiều đánh giá ở bản trước đã đổi. Các nghiên cứu này đo thuyết phục, hành vi sức khỏe hoặc thương cảm, **không đo thời gian xem video**, nên chỉ là cơ sở cho giả thuyết thiết kế (xem TR-13 ở §3.4.2). Nguồn dưới dạng bản lưu trong [Evidence](../../../../Evidence/README.md); các nguồn lấy qua kết quả tìm kiếm mà chưa mở được trang gốc được ghi rõ.
 
 | ID | Nhận định trong tài liệu | Đánh giá sau khi tìm nguồn | Dùng trong thiết kế như thế nào |
 | :--- | :--- | :--- | :--- |
@@ -390,10 +390,10 @@ flowchart LR
    - *Outflow:* 0 (Nội dung tài liệu lịch sử không bị lỗi thời, tiếp tục kiếm view sau nhiều năm).
 3. **Stock 3: Qualified Watch Hours (Giờ xem hợp lệ tích lũy):**
    - *Inflow:* `Views hàng tuần × AVD (giờ)`. Ví dụ: 5.000 views × 0.15 giờ (9 phút) = 750 giờ/tuần.
-   - *Outflow:* Giờ xem bị loại bỏ khi vượt quá cửa sổ trượt 365 ngày ([Clarify C5 a](../Clarify/Clarify.md#51-constraints)).
+   - *Outflow:* Giờ xem bị loại bỏ khi vượt quá cửa sổ trượt 365 ngày ([Clarify C5 a](../../Clarify/Clarify.md#51-constraints)).
    - *Điểm tới hạn:* Cần tích lũy đủ 8.000 giờ trước khi outflow của chu kỳ 365 ngày bắt đầu trừ bớt.
 4. **Stock 5: Owner Weekly Energy & Time (Quỹ năng lượng & thời gian hàng tuần của Owner):**
-   - *Hạn mức cố định:* 12–14 giờ/tuần ([Clarify C3](../Clarify/Clarify.md#51-constraints)).
+   - *Hạn mức cố định:* 12–14 giờ/tuần ([Clarify C3](../../Clarify/Clarify.md#51-constraints)).
    - *Cảnh báo nghẽn:* Nếu khâu dựng hình minh họa ngốn quá 8 giờ, tổng thời gian sản xuất sẽ vượt 14 giờ $\rightarrow$ Stock bị âm $\rightarrow$ Kiệt sức (Burnout).
 
 ---

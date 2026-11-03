@@ -18,7 +18,7 @@ Như [TASK-002](TASK-002_screen-four-niche-directions.md), cộng thêm: định
 
 ## 3. Acceptance criteria
 - [x] 1. Đọc và lưu nguồn về nội dung AI trên YouTube (SRC-89, SRC-90).
-- [x] 2. Đo 6 cách tiếp cận (SRC-88) và đánh giá ở [Sàng lọc §2.7](../../Docs/Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md).
+- [x] 2. Đo 6 cách tiếp cận (SRC-88) và đánh giá ở [Sàng lọc §2.7](../../Docs/Project-Management/Initiation-phase/Discover/Research/Niche-Screening-2026-11.md).
 - [x] 3. Ghi vào sổ ý tưởng ([Docs/Niches/README.md](../../Docs/Niches/README.md)).
 
 ## 4. Approach
@@ -27,7 +27,7 @@ Dùng lại công cụ đo; chọn cách tiếp cận theo ba câu hỏi: địn
 ## 5. Output
 | File or place | Change |
 | :--- | :--- |
-| `Docs/Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md` | §2.7 |
+| `Docs/Project-Management/Initiation-phase/Discover/Research/Niche-Screening-2026-11.md` | §2.7 |
 | `Docs/Niches/README.md` | 6 dòng N1 đến N6 |
 
 ## 6. Verification

@@ -4,7 +4,7 @@
 | :--- | :--- |
 | Version | 0.6 (In progress) |
 | Status | 🟡 Gate 3 đang thực hiện: owner duyệt vụ Bạch Ngân 22/5/2021 (D-005); S-1 v3 là bảng dữ kiện có nguồn (Sourced Draft), chờ owner đối chiếu bản gốc; S-2 đến S-5 đã viết lại cho vụ Bạch Ngân, phải làm lại; không spike nào có vật chứng thật |
-| Inputs | [Clarify v1.4](../Clarify/Clarify.md) · [Discover v1.0](../Discover/Discover.md) · [System-Thinking v2.0](../Discover/System-Thinking.md) · [AI-Tools-Benchmark v2.1](../Discover/AI-Tools-Benchmark.md) · [YouTube-Policies-Compliance v1.0](../Discover/YouTube-Policies-Compliance.md) |
+| Inputs | [Clarify v1.4](../Clarify/Clarify.md) · [Discover v1.0](../Discover/Discover.md) · [System-Thinking v2.0](../Discover/Frameworks/System-Thinking.md) · [AI-Tools-Benchmark v2.1](../Discover/Research/AI-Tools-Benchmark.md) · [YouTube-Policies-Compliance v1.0](../Discover/Frameworks/YouTube-Policies-Compliance.md) |
 | Pilot brief (2026-11-03) | Đã có [Pilot brief](../../../Niches/AMN-1_Extreme-Survival/Videos/baiyin-2021/Pilot-Brief.md) v0.1 gom yêu cầu và đối chiếu S-2, S-3; mâu thuẫn TRF-3 và độ dài đã giải quyết ở D-008 và D-007. Quy trình sản xuất (DL2) viết sau pilot. Việc còn lại ở brief §6 |
 | Next step | (1) Owner đã miễn đối chiếu bản gốc (SRC-45); (2) xem video của Fascinating Horror để kiểm tra mức trùng lặp; (3) xem kịch bản S-2 v2 và thiết kế S-3 v2, nghe thử và quyết định có cắt đoạn lặp ý không; (4) owner tạo file thật và bấm giờ cho S-2 đến S-4 |
 
