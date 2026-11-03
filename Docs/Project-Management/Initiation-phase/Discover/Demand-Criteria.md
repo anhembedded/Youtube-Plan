@@ -1,4 +1,4 @@
-# Tiêu chí tìm chủ đề theo nhu cầu (dùng chung cho mọi ngách)
+# Nhu cầu có nguồn và cách đo cung chủ đề (dùng chung cho mọi ngách)
 
 **Phiên bản:** 0.1 (2026-11-03) · **Dùng ở:** [Sàng lọc §2.9](Niche-Screening-2026-11.md) · **Bổ sung cho:** ma trận 5 trụ cột ở [Discover §2.6](Discover.md)
 
@@ -23,16 +23,7 @@
 Mô hình "limbic" và các khẳng định tâm lý cũ của dự án đã bị đánh giá lại ([System Thinking §3.4](System-Thinking.md)); bảng trên chỉ dùng những gì có nguồn.
 
 ## 2. Tiêu chí
-| ID | Tiêu chí | Đạt khi | Đo bằng |
-| :--- | :--- | :--- | :--- |
-| CR-30 | Chạm một nhu cầu có nguồn | Chủ đề phục vụ ít nhất một ND-1 đến ND-6, nói rõ cái nào | Lập luận, đối chiếu §1 |
-| CR-31 | Cung đúng chủ đề còn trống | Truy vấn đúng chủ đề cho kết quả lạc đề hoặc ít video dài liên quan | YouTube (công cụ đo), đọc tiêu đề kết quả |
-| CR-32 | Nhu cầu kế bên đã được chứng minh | Chủ đề gần kề (cùng nhu cầu, khác nội dung) có video trên 100.000 lượt | YouTube |
-| CR-33 | Lợi thế khó sao chép của owner | Owner đọc được nguồn mà đa số kênh tiếng Anh không đọc được, hoặc có góc nhìn người trong cuộc | Lập luận |
-| CR-34 | Kho nguồn và quyền | Đủ nguồn cho ít nhất vài chục video; quyền đọc được (miền công cộng hoặc chỉ dùng dữ kiện) | Đếm, đọc giấy phép |
-| CR-35 | Hình không cần tư liệu khó | Không cần toạ độ chính xác hay ảnh của người khác chưa có giấy phép | Lập luận, nguồn hình |
-| CR-36 | An toàn chính sách và người thật | Không vướng made for kids, nội dung rập khuôn, bạo lực, người thật còn sống bị hại | SRC-5, SRC-6, SRC-73, SRC-86 |
-| CR-37 | Hợp năng lực một người, giọng AI | Làm được trong C3; người xem không đòi mặt người hay chuyên gia có tên tuổi | Lập luận; đo ở De-risk |
+CR-30 đến CR-37 nay được định nghĩa ở [Niche-Criteria](Niche-Criteria.md) (lớp 0, 1, 2). Tài liệu này giữ danh sách nhu cầu có nguồn (§1) và cách đo (§3).
 
 ## 3. Cách đo
 1. Mỗi chủ đề ứng viên: 3 truy vấn tiếng Anh đúng chủ đề, chạy bằng [youtube_search.py](../../../../.github/scripts/youtube_search.py).

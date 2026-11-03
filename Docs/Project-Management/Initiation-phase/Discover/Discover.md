@@ -164,6 +164,8 @@ Ngách này bị bỏ theo [D-011](../../../Decisions/D-011_drop-amn1-and-reopen
 
 ### 2.6 Ma trận Đánh giá Có Trọng số Toàn diện (5 Trụ cột: Bổ sung Nguồn tư liệu & Tâm lý học)
 
+> **Cập nhật 2026-11-03:** tiêu chí chọn ngách nay ở một chỗ duy nhất, [Niche-Criteria](Niche-Criteria.md). Ma trận dưới đây giữ làm lịch sử; năm trụ cột đã được tách vào các tiêu chí CR ở đó (Niche-Criteria §3).
+
 > **Lưu ý về độ tin cậy (rà soát 2026-11-02):** mọi điểm trong ma trận dưới đây là **nhận định chủ quan của người soạn**, chưa có phương pháp chấm và chưa đo. Trọng số 25% cho Nguồn và 25% cho Tâm lý cũng là lựa chọn của người soạn. Chênh lệch giữa AMN-1 (9.25) và AMN-2 (9.00) quá nhỏ để chứng minh thứ hạng. Quyết định chọn ngách thuộc về owner ([D-002](../../../Decisions/D-002_select-amn1-extreme-survival-niche.md)); cơ sở của nó là các nhận định này và các nguồn ⚠️, nên cần được kiểm chứng ở De-risk bằng số đo thật.
 
 Ma trận mới được nâng cấp lên **5 tiêu chí** nhằm bổ sung hai điểm mù thượng nguồn và tâm lý học:
@@ -407,15 +409,8 @@ Quy chuẩn chi tiết cho ngách mới (nguồn hình, từ vựng, bộ lọc 
 | DS-18 | Ứng viên AMN-4 (lịch sử Trung Quốc) thỏa phần lớn khung đánh giá của §2 ở các trụ cột nguồn, an toàn và tài sản dài hạn; chưa biết ở độ phủ tiếng Anh, đối thủ, RPM và giờ mỗi video (§2.8). | Cần bài thử 2 phút theo khuôn CR-22 và đếm độ phủ tiếng Anh trên mẫu 20 chủ đề trước khi owner duyệt. | SRC-76, SRC-77, SRC-79, SRC-80 |
 
 
-### 9.1 Tiêu chí bổ sung CR-22 (mở lại chấm ngách, D-010)
-
-| ID | Tiêu chí | Đơn vị và ngưỡng | Cách đo |
-| :--- | :--- | :--- | :--- |
-| CR-22 | Chi phí hình ảnh mỗi video khi không có toạ độ chính xác và không dùng ảnh hay video của bên thứ ba | Giờ và USD mỗi video; ngưỡng: tổng thời gian cả video vẫn trong C3 (14 giờ/tuần) và chi phí trong C2, cả hai `TODO → Plan phase` | Dựng thử một đoạn 2 phút cho mỗi ngách (AMN-1, AMN-2, DS-14), owner ghi giờ thật; nhân suy ra cả video chỉ là ước tính, ghi rõ là ước tính |
-
-Tiêu chí này được thêm sau khi các ngách đã được chấm; điểm cũ (AMN-1 9,25; AMN-2 9,00) không có tiêu chí này nên không so sánh trực tiếp. Việc chấm lại do [EPIC-001C6](../../../../Tasks/epics/EPIC-001_project-start/cancelled/EPIC-001C6_rescore-niches-visual-cost.md) thực hiện.
-
----
+### 9.1 Tiêu chí bổ sung
+Định nghĩa CR-22 và mọi tiêu chí chọn ngách khác: [Niche-Criteria](Niche-Criteria.md).
 
 ## Sources
 > Nguồn đánh dấu ⚠️ chưa có link nên mọi dữ kiện dựa trên chúng là Assumption (xem `Docs/README.md` §7).

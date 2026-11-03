@@ -55,7 +55,7 @@
 2. *Sau 3 video khán giả có nhờn không?* Không đo được trước khi đăng.
 3. *Biến số nào bị bỏ sót có thể giết ngách này?* Khả năng dịch Hán văn cổ và đối chiếu; nhãn "inauthentic content" do kênh lịch sử bằng AI đã đông (chưa đo, SRC-5 mô tả tiêu chí); khoảng trống tiếng Anh nhỏ hơn dự đoán.
 
-## 6. Đối chiếu ma trận 5 trụ cột ([Discover §2.6](../../Project-Management/Initiation-phase/Discover/Discover.md))
+## 6. Đối chiếu ma trận 5 trụ cột (lịch sử; tiêu chí hiện hành ở [Niche-Criteria](../../Project-Management/Initiation-phase/Discover/Niche-Criteria.md), theo đó AMN-4 rớt ở cổng CR-41 vì nguồn chính bằng tiếng Trung) ([Discover §2.6](../../Project-Management/Initiation-phase/Discover/Discover.md))
 Không cho điểm số: các điểm ở Discover là chủ quan và ngách này chưa có số đo; điểm mới không so được với 9,25 và 9,00. Ghi mức bằng chứng:
 
 | Trụ cột | Mức hiện tại | Bằng chứng |

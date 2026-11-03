@@ -45,13 +45,7 @@
 - Kết luận: điểm cũ không dùng để chọn giữa AMN-1 và AMN-2; chọn dựa trên số đo của CR-22, CR-23, CR-24.
 
 ## 4. Tiêu chí bổ sung
-| ID | Tiêu chí | Đơn vị | Cách đo |
-| :--- | :--- | :--- | :--- |
-| CR-22 | Chi phí hình ảnh mỗi video khi không có toạ độ chính xác | Giờ, USD | Đã có, [CR-22 test](CR-22_Visual-Cost-Test.md) |
-| CR-23 | Kho nguồn: số vụ có văn bản chính thức hoặc ít nhất hai nguồn đọc được, và đủ dữ liệu để làm hình không cần tư liệu bên thứ ba | Số vụ, trên 20 vụ ứng viên mỗi ngách | Mình liệt kê 20 vụ ứng viên mỗi ngách từ tìm kiếm có nguồn, kiểm từng vụ, ghi bảng; đếm vụ đạt |
-| CR-24 | Khoảng trống tiếng Anh: tỷ lệ vụ chưa có bài tiếng Anh dài hơn một đoạn | Phần trăm trên cùng tập vụ ở CR-23 | Tìm tiếng Anh cho từng vụ; ghi liên kết hoặc "không tìm thấy" |
-
-CR-23 và CR-24 đo chiều "thượng nguồn" mà ma trận chấm bằng cảm tính.
+CR-22, CR-23 và CR-24 nay được định nghĩa ở [Niche-Criteria](Niche-Criteria.md) (lớp 2).
 
 ## 5. Rủi ro mới (đã thêm vào [Approach §7](../Approach.md#7-risk-register))
 - R-9: khai thác bi kịch của người thật.

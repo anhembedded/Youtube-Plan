@@ -18,7 +18,7 @@ Pilot Baiyin không dựng được clip bản đồ CAM-2, CAM-3 vì không xá
 - **PRB-25:** chi phí hình ảnh mỗi video của từng ngách chưa có số đo, nên điểm ngách (AMN-1 9,25; AMN-2 9,00) không phản ánh được rủi ro này.
 
 ## 2. Tiêu chí đánh giá
-[CR-22](../../../../Docs/Project-Management/Initiation-phase/Discover/Discover.md#91-tiêu-chí-bổ-sung-cr-22-mở-lại-chấm-ngách-d-010): giờ và USD mỗi video khi không có toạ độ chính xác và không dùng tư liệu bên thứ ba.
+[CR-22](../../../../Docs/Project-Management/Initiation-phase/Discover/Niche-Criteria.md): giờ và USD mỗi video khi không có toạ độ chính xác và không dùng tư liệu bên thứ ba.
 
 ## 3. Acceptance criteria
 - [ ] **Tiêu chí 1 (Đoạn thử):** hai đoạn 2 phút dựng thử theo [đề bài](../../../../Docs/Project-Management/Initiation-phase/Discover/CR-22_Visual-Cost-Test.md): T-A (địa điểm, AMN-1) và T-B (vụ án, đại diện AMN-2 và DS-14, vì cùng loại hình ảnh), không dùng tư liệu bên thứ ba.

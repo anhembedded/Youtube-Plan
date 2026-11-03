@@ -1,6 +1,6 @@
 # So sánh mọi ứng viên ngách theo tiêu chí nhu cầu (2026-11-03)
 
-**Phiên bản:** 0.1 · **Tiêu chí:** [Demand-Criteria](Demand-Criteria.md) CR-30 đến CR-37 · **Nguồn đánh giá:** [Sàng lọc](Niche-Screening-2026-11.md), [EPIC-002](../../../../Tasks/epics/EPIC-002_discover-chinese-history/discover/README.md), [EPIC-003](../../../../Tasks/epics/EPIC-003_discover-vietnamese-legends-sleep/discover/README.md), [Sổ ngách](../../../Niches/README.md)
+**Phiên bản:** 0.2 (thêm phần 3: CR-38 đến CR-41) · **Tiêu chí:** [Niche-Criteria](Niche-Criteria.md) · **Nguồn đánh giá:** [Sàng lọc](Niche-Screening-2026-11.md), [EPIC-002](../../../../Tasks/epics/EPIC-002_discover-chinese-history/discover/README.md), [EPIC-003](../../../../Tasks/epics/EPIC-003_discover-vietnamese-legends-sleep/discover/README.md), [Sổ ngách](../../../Niches/README.md)
 
 ## At a glance
 | | |
@@ -51,6 +51,33 @@
 | Kiểm chứng tin | ✅ | ❌ | 🟡 | ❌ |
 | TP-3 AI bình tĩnh | 🟡 | ✅ | 🟡 | ❌ |
 | TP-6 Chuyện tử tế | ❌ | ❌ | 🟡 | 🟡 |
+
+## 2b. Bảng so sánh, phần 3 (CR-38 đến CR-41; thêm khi gom tiêu chí vào Niche-Criteria)
+CR-40 và CR-41 là cổng (lớp 0): một ❌ là loại.
+
+| Ứng viên | CR-38 Doanh thu | CR-39 Lâu bền | CR-40 Remake, không copy | CR-41 Owner kiểm chứng được |
+| :--- | :-: | :-: | :-: | :-: |
+| TP-1 Đời thường Việt Nam xưa | ❔ | ✅ | 🟡 | ✅ |
+| AMN-5 Truyện cổ Việt Nam để ngủ | ❔ | ✅ | ✅ | 🟡 |
+| TP-7 Nghề trước và sau AI | ❔ | 🟡 | ✅ | 🟡 |
+| Dữ liệu tự đo | ❔ | 🟡 | ✅ | ✅ |
+| N2 Hiện vật bảo tàng | ❔ | ✅ | ✅ | ✅ |
+| AMN-6 Du ký cổ | ❔ | ✅ | ✅ | ✅ |
+| AMN-7 Chiến tranh Việt Nam để ngủ | ❔ | ✅ | 🟡 | ✅ |
+| Phật giáo, góc Thiền tông | ❔ | ✅ | ✅ | 🟡 |
+| TP-2 Thư và nhật ký | ❔ | ✅ | 🟡 | ❔ |
+| AMN-4 Lịch sử Trung Quốc | ❔ | ✅ | ✅ | ❌ |
+| DT-6 Lịch theo mùa | ❔ | ✅ | ✅ | ✅ |
+| AMN-2 Vụ án châu Á | ❔ | ✅ | 🟡 | 🟡 |
+| Hiện tượng mạng Trung Quốc | ❔ | ❌ | ❌ | ❌ |
+| Kiểm chứng tin | ❔ | ❌ | ❌ | 🟡 |
+| TP-3 AI bình tĩnh | ❔ | ❌ | ✅ | 🟡 |
+| TP-6 Chuyện tử tế | ❔ | 🟡 | ❌ | ✅ |
+
+- CR-38: không ứng viên nào có RPM đo thật; mọi ô là ❔.
+- CR-40 🟡 ở TP-1, TP-2, AMN-7: cần ảnh cũ hoặc tư liệu lưu trữ, phải kiểm giấy phép từng tư liệu. ❌ ở mạng Trung Quốc, kiểm chứng tin, chuyện tử tế: phải chiếu clip hoặc dùng bài báo của người khác.
+- CR-41 ❌ ở lịch sử Trung Quốc và mạng Trung Quốc: nguồn chính bằng tiếng Trung. 🟡 ở AMN-5 và Phật giáo: phần Hán văn cần trợ lý đối chiếu.
+- **Kết quả không đổi so với phần 1 và 2:** nhóm 1 vẫn là TP-1 và AMN-5; AMN-4 và mạng Trung Quốc rớt ở cổng CR-41.
 
 **Lý do của các ô quan trọng nhất** (chi tiết ở tài liệu đánh giá):
 - TP-1 CR-31 ✅: truy vấn đúng chủ đề cho kết quả đầu lạc đề (SRC-110). CR-34 ❔: quyền của ảnh cũ và hồi ký chưa đọc.

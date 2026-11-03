@@ -19,8 +19,8 @@ description: The format of a niche file (Docs/Niches/AMN-n_slug/Niche.md). Copy 
 ## 4. Quy trình sản xuất đối chiếu với chuỗi sản xuất chung
 ## 5. Kiểm toán phản chứng
 <!-- Ba bẫy hệ thống của Discover §2.4 và ba câu hỏi bác bỏ: video số 50 lấy nguyên liệu ở đâu; khán giả có nhờn sau 3 video không; biến số nào bị bỏ sót có thể giết ngách. -->
-## 6. Đối chiếu ma trận 5 trụ cột của Discover §2.6
-<!-- Không cho điểm số khi chưa có số đo; ghi mức bằng chứng từng trụ cột. -->
+## 6. Đối chiếu bộ tiêu chí chọn ngách
+<!-- Chấm theo Docs/Project-Management/Initiation-phase/Discover/Niche-Criteria.md, bốn lớp theo thứ tự; mỗi ô ✅, 🟡, ❌ hoặc ❔ kèm bằng chứng. Không cho điểm số. -->
 ## 7. Năm bẫy chết người (TR-1 đến TR-5)
 ## 8. Đối chiếu Clarify và chính sách
 ## 9. Kết luận và bước tiếp

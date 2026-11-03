@@ -8,7 +8,7 @@
 | | |
 | :--- | :--- |
 | Vấn đề | Chi phí hình ảnh mỗi video chưa từng được đo; pilot Baiyin không dựng được clip bản đồ vì thiếu toạ độ |
-| Mục tiêu | Có số giờ và số tiền thật để dựng hình cho 2 phút video ở hai loại ngách, rồi chấm theo [CR-22](Discover.md#91-tiêu-chí-bổ-sung-cr-22-mở-lại-chấm-ngách-d-010) |
+| Mục tiêu | Có số giờ và số tiền thật để dựng hình cho 2 phút video ở hai loại ngách, rồi chấm theo [CR-22](Niche-Criteria.md) |
 | Chưa làm | Chưa có số đo nào. Bảng §5 để trống cho tới khi owner đo |
 | Giới hạn | Không dùng ảnh, video, nhạc hay giọng của bên thứ ba; không công cụ trả phí mới; không cần toạ độ chính xác |
 | Xong khi | Hai dòng trong bảng §5 có số đo của owner và §6 cho kết luận theo quy tắc đã đặt trước |

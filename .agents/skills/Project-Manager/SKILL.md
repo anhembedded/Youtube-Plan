@@ -60,7 +60,8 @@ Read `Docs/README.md` first (once it exists), then only what the task touches. D
 11. **Niche and video work:** every candidate niche has its own folder `Docs/Niches/AMN-n_slug/` and its own Discover epic `Tasks/epics/EPIC-nnn_discover-<slug>/` (`.agents/skills/create-epic/SKILL.md` §3.1), so the owner can drop one niche and start another without touching the first.
     - Write the niche file from `.agents/templates/niche.md`; put a document that concerns only that niche inside its folder, and a framework, criterion or tool shared by all niches in the gate folder (framework §3).
     - Each video gets `Videos/<topic>-<year>/` under its niche (`Facts-and-Script.md`, `Visual-Prompts.md`, later `Results.md`).
-    - Evaluate a niche with the project's existing Discover framework first (the five-pillar matrix, TR-1 to TR-5, the three system traps, Strategy 1, the compliance principles). Add a criterion only for a lesson that framework lacks, and write it into the shared framework, not into a parallel document.
+    - Evaluate a niche only against `Docs/Project-Management/Initiation-phase/Discover/Niche-Criteria.md`, the single source of niche criteria: apply its four layers in order (layer 0 gates, layer 1 differentiators, layer 2 sustainability, layer 3 falsification) and record each cell as ✅, 🟡, ❌ or ❔ with its evidence. Never define a niche criterion in any other document; a new lesson becomes a new CR row there (next free number, with the lesson that produced it), and other documents cite the ID.
+    - Keep the comparison of open candidates in one table (`Candidate-Comparison-*.md`, at most five columns per part) and refresh it when a candidate or criterion changes.
     - Dropping a niche is a decision record, a status change in `Docs/Niches/README.md` and a paused or cancelled epic. The folder stays: its measurements and lessons are reusable.
 
 ## Rules
