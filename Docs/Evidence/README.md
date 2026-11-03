@@ -60,6 +60,9 @@ Các trang web dùng làm nguồn (`Docs/README.md` §7) được tải về ng�
 | SRC-82 | https://www.youtube.com/results (tìm kênh) | 200 | .txt | xem đầu tệp |
 | SRC-83 | https://wikimedia.org/api/rest_v1/metrics/pageviews | 200 | .txt | xem đầu tệp |
 | SRC-84 | https://www.youtube.com/results (40 truy vấn) | 200 | .txt | xem đầu tệp |
+| SRC-85 | https://www.youtube.com/results (16 truy vấn) | 200 | .txt | xem đầu tệp |
+| SRC-86 | https://support.google.com/youtube/answer/9528076 | 200 | .txt (HTML bỏ vì lớn, chỉ lưu hash) | 1f071bb217c72fde |
+| SRC-87 | https://en.wikipedia.org/wiki/The_Tale_of_Kieu | 200 | .txt + .html | 52a07d12f447eec0 |
 
 **Không tải được:** SRC-61 (Bigsby, HTTP 403), SRC-63 (Oosterwijk, bị chặn), SRC-16 (AdSense Terms: chỉ có bộ chọn quốc gia), SRC-19 (Transparency Report: chỉ có khung JavaScript), SRC-29 (Midjourney: HTTP 403). Các nguồn này vẫn chỉ là link trong sổ nguồn; xem lại bằng trình duyệt.
 

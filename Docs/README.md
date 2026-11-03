@@ -200,6 +200,9 @@ Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. R
 | SRC-82 | Kết quả tìm kiếm kênh công khai của YouTube (số người đăng ký) cho 16 kênh lịch sử | Số đo của trợ lý | Đo 2026-11-03; [bản lưu](Evidence/SRC-82.txt); một kết quả khớp nhầm kênh |
 | SRC-83 | Wikimedia Pageviews API: lượt xem bài Wikipedia tiếng Anh 2025-10 đến 2026-09 cho 12 trên 20 chủ đề — https://wikimedia.org/api/rest_v1/metrics/pageviews | Số đo của trợ lý | Đo 2026-11-03; [bản lưu](Evidence/SRC-83.txt); chỉ báo gián tiếp của nhu cầu |
 | SRC-84 | Kết quả tìm kiếm công khai của YouTube cho 40 truy vấn sàng lọc 4 hướng ngách — https://www.youtube.com/results | Số đo của trợ lý | Đo 2026-11-03; [bản lưu](Evidence/SRC-84.txt); truy vấn chung, kết quả cá nhân hóa |
+| SRC-85 | Kết quả tìm kiếm công khai của YouTube cho 16 truy vấn về truyện dân gian và văn học Việt Nam — https://www.youtube.com/results | Số đo của trợ lý | Đo 2026-11-03; [bản lưu](Evidence/SRC-85.txt) |
+| SRC-86 | YouTube Help, "Determining if your content is made for kids" — https://support.google.com/youtube/answer/9528076 | Chính sách YouTube | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-86.txt) |
+| SRC-87 | Wikipedia "The Tale of Kieu" — https://en.wikipedia.org/wiki/The_Tale_of_Kieu : in 1820, 3.254 câu, dựa trên tiểu thuyết Trung Quốc *Kim Vân Kiều* | Tổng hợp | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-87.txt) |
 | SRC-74 | Podcastor, "How to Start a True Crime YouTube Channel" — https://podcastor.ai/blog/how-to-start-a-true-crime-youtube-channel | Hướng dẫn của công ty bán công cụ (Assumption) | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-74.txt); nguồn an toàn hơn và cảnh báo AP, Reuters |
 
 ## 8. Case studies (Hồ sơ tình huống thực chiến)

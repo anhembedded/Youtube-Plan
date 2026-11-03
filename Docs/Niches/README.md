@@ -16,6 +16,25 @@
 | (chưa có thư mục) | AMN-3 Oriental Rules Horror, Zhihu Drama, MN-1, MN-2, MN-3 | — | Đã chấm thấp hơn hoặc bị bác ở [Discover §2.6](../Project-Management/Initiation-phase/Discover/Discover.md) |
 | (chưa có thư mục) | Ngách dự phòng kiểu "án Châu Á" (DS-14) | — | Chưa đủ bằng chứng; xem DS-14 trong Discover |
 
+## Sổ các hướng ngách đã nêu (mọi ý tưởng, kể cả đã loại)
+| Hướng | Nêu bởi, ngày | Trạng thái | Đánh giá ở |
+| :--- | :--- | :--- | :--- |
+| AMN-1 Sinh tồn và thảm họa | Discover, 2026-11-02 | Bị bỏ (D-011) | [Niche.md](AMN-1_Extreme-Survival/Niche.md) |
+| AMN-2 Vụ án và điều tra châu Á | Discover, 2026-11-02 | Dự phòng | [Niche.md](AMN-2_Dark-Asian-Investigative/Niche.md) |
+| AMN-3 Kinh dị "quy tắc" phương Đông | Discover, 2026-11-02 | Chấm thấp hơn, chưa đo | [Discover §2.5](../Project-Management/Initiation-phase/Discover/Discover.md) |
+| AMN-4 Lịch sử Trung Quốc kể lại | Owner, 2026-11-03 | Đang Discover (EPIC-002); số đo cho thấy đông | [Niche.md](AMN-4_Chinese-History-Retold/Niche.md) |
+| MN-1 Analog horror, MN-2 Speculative biology, MN-3 Nghịch lý khoa học | Discover, 2026-11-02 | Bị bác (nguồn cạn) | [Discover §2.5](../Project-Management/Initiation-phase/Discover/Discover.md) |
+| Drama Zhihu tiếng Việt | Discover, 2026-11-02 | Bị bác (RPM thấp, chưa kiểm) | [Discover §2.2](../Project-Management/Initiation-phase/Discover/Discover.md) |
+| Ngách "án Châu Á" kiểu Tra Án (DS-14) | Owner, 2026-11-03 | Chưa đủ bằng chứng | [Discover §9](../Project-Management/Initiation-phase/Discover/Discover.md) |
+| Câu hỏi "ngớ ngẩn" trả lời bằng khoa học | Owner, 2026-11-03 | Đánh giá trong chat: thể loại cũ và đông, hình tốn công; chưa đo | — |
+| Phật giáo đại chúng, so với triết lý khác | Owner, 2026-11-03 | Sàng lọc: hợp ràng buộc, góc Thiền tông còn khoảng trống | [Sàng lọc §2.1](../Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md) |
+| Kiểm chứng tin lan truyền và nội dung AI giả | Trợ lý, 2026-11-03 | Sàng lọc: đứng cuối | [Sàng lọc §2.2](../Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md) |
+| Dữ liệu tự đo cho câu hỏi tò mò | Trợ lý, 2026-11-03 | Sàng lọc: có lợi thế, rời rạc | [Sàng lọc §2.3](../Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md) |
+| Hiện tượng mạng Trung Quốc cho người nói tiếng Anh | Trợ lý, 2026-11-03 | Sàng lọc: nhu cầu lớn, vướng tư liệu bên thứ ba | [Sàng lọc §2.4](../Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md) |
+| Nội dung về chính AI | Trợ lý, 2026-11-03 | Không khuyên (thay đổi nhanh, cần chuyên môn); chưa đo | — |
+| Video xã hội và trend Việt Nam (react, reup), nhắm Việt kiều | Owner, 2026-11-03 | Không làm react hay reup (bản quyền, C1); kể lại chưa đo | [Sàng lọc §2.5](../Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md) |
+| Truyện dân gian, ngụ ngôn, văn học Việt Nam bằng tiếng Anh | Owner, 2026-11-03 | Sàng lọc: đứng đầu (owner đọc được nguồn, cung tiếng Anh mỏng) | [Sàng lọc §2.6](../Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md) |
+
 ## Quy ước thư mục
 ```text
 Docs/Niches/<mã ngách>_<tên>/

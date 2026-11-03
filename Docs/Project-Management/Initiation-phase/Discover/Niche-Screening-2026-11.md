@@ -1,13 +1,13 @@
 # Sàng lọc sơ bộ 4 hướng ngách mới (2026-11-03)
 
-**Phiên bản:** 0.1 · **Task:** [TASK-002](../../../../Tasks/backlog/TASK-002_screen-four-niche-directions.md) · **Khung:** [Discover §2](Discover.md) (ma trận 5 trụ cột, TR-1 đến TR-5, ba bẫy hệ thống)
+**Phiên bản:** 0.2 (thêm hai hướng Việt Nam) · **Task:** [TASK-002](../../../../Tasks/backlog/TASK-002_screen-four-niche-directions.md), [TASK-003](../../../../Tasks/backlog/TASK-003_screen-vietnamese-directions.md) · **Khung:** [Discover §2](Discover.md) (ma trận 5 trụ cột, TR-1 đến TR-5, ba bẫy hệ thống)
 
 ## At a glance
 | | |
 | :--- | :--- |
 | Câu hỏi | Bốn hướng owner thấy hợp (Phật giáo đại chúng, kiểm chứng tin lan truyền và nội dung AI giả, dữ liệu tự đo cho câu hỏi tò mò, giải thích hiện tượng mạng Trung Quốc) có nhu cầu, đối thủ và rủi ro ra sao? |
 | Kết quả | Cả 4 hướng đều có nhu cầu thật trên YouTube và đều có người lớn chiếm chỗ. Khoảng trống chỉ thấy ở các chủ đề hẹp: Thiền tông Trung Hoa trong hướng Phật giáo, các câu hỏi dữ liệu cụ thể, hiện tượng mạng Trung Quốc mới. Kiểm chứng tin bị chiếm bởi kênh có thương hiệu và người thật; hợp với kênh giọng AI kém nhất |
-| Thứ tự đề xuất để làm Discover kỹ | 1. Phật giáo, góc Thiền tông và văn hóa đại chúng. 2. Hiện tượng mạng Trung Quốc. 3. Dữ liệu tự đo. 4. Kiểm chứng tin (để sau) |
+| Thứ tự đề xuất để làm Discover kỹ | 1. Truyện dân gian và văn học Việt Nam kể bằng tiếng Anh cho người lớn (§2.6). 2. Phật giáo, góc Thiền tông. 3. Hiện tượng mạng Trung Quốc. 4. Dữ liệu tự đo. 5. Kiểm chứng tin (để sau). Không làm react hay reup clip mạng xã hội Việt Nam (§2.5) |
 | Giới hạn | 10 truy vấn chung mỗi hướng, không phải chủ đề cụ thể; tìm kiếm YouTube bị cá nhân hóa và ưu tiên video phổ biến; chưa đo nhu cầu tìm kiếm, RPM, giờ làm |
 | Tiếp theo | Owner chọn hướng để mở thư mục ngách và epic Discover riêng |
 
@@ -52,7 +52,32 @@ So sánh để đọc: ở ngách lịch sử, 58% video dài dưới 1.000 lư�
 - **Hợp với ý ban đầu:** đúng "truyện từ mạng xã hội Trung Quốc" và lợi thế ngôn ngữ của dự án.
 - **Rủi ro:** muốn giải thích một video lan truyền thì phải chiếu nó, tức tư liệu bên thứ ba (C1, R-2); chủ đề chính trị nhạy cảm; người thật bị nêu tên (R-9); owner không đọc tiếng Trung (R-8); tin thời sự nhanh cũ.
 
+### 2.5 Video xã hội và trend Việt Nam, dịch lại, nhắm Việt kiều (owner hỏi 2026-11-03)
+- **Dùng clip gốc (react hoặc reup):** chính sách nội dung tái sử dụng cho phép "Reaction videos where you comment on the original video", nhưng ghi rõ các chính sách khác như bản quyền vẫn áp dụng (Fact, SRC-5). Mỗi clip của người khác có thể bị Content ID khiếu nại hoặc bị gậy. Quy tắc của dự án không cho dùng lại footage của nguồn (Clarify C1); làm react là đổi quy tắc gốc, cần owner quyết. Rủi ro mất tài khoản AdSense chính chủ: [Discover §5](Discover.md).
+- **Nhắm Việt kiều:** YouTube phân phối theo ngôn ngữ và sở thích, không theo ý người làm; video tiếng Việt nhiều khả năng chủ yếu được xem ở Việt Nam, nơi RPM được ghi là thấp ([Discover §1](Discover.md), Assumption, SRC-12 chưa kiểm). Tỷ lệ Việt kiều trong khán giả không có số công khai (Unknown, chỉ đo được sau khi đăng).
+- **Điểm cộng:** owner đọc được tiếng Việt và hiểu văn hóa, giải được R-8.
+- **Điểm trừ:** trend nhanh cũ, không thành tài sản dài hạn; người thường bị nêu tên (R-9).
+- **Kết luận sơ bộ:** không làm react hay reup. Kể lại bằng kịch bản và hình của mình thì chưa đo.
+
+### 2.6 Truyện dân gian, ngụ ngôn và văn học Việt Nam, kể bằng tiếng Anh
+**Đo (SRC-85):** 12 truy vấn tiếng Anh, 4 tiếng Việt.
+
+| Nhóm | Video dài | Trung vị lượt xem | Dưới 1.000 | Từ 100.000 |
+| :--- | :-: | :-: | :-: | :-: |
+| Truy vấn tiếng Anh | 96 | 13.186 | 34 | 21 |
+| Truy vấn tiếng Việt | 57 | 99.966 | 1 | 28 |
+
+- **Nguồn cung tiếng Anh mỏng:** "Vietnamese folk tales in English" chỉ có 2 video dài, cao nhất 282 lượt; "Vietnamese proverbs and fables explained" video dài cao nhất 7.460. Nhiều truy vấn tiếng Anh trả về kênh thiếu nhi tiếng Việt (THVL Kids, BHMEDIA, iPhim TV), nghĩa là ít video tiếng Anh cạnh tranh.
+- **Có tín hiệu nhu cầu tiếng Anh:** "Vietnamese ghost stories folklore" có video 1,31 triệu (Nutty History); "Vietnamese legends explained" có video 2,79 triệu (một kênh danh sách tổng hợp). Mức nhu cầu cho từng truyện chưa đo.
+- **Thị trường tiếng Việt đã bão hòa:** kênh cổ tích thiếu nhi tiếng Việt có video hàng triệu lượt (Câu chuyện cổ tích việt nam, Vạn Tích, Vietnamese Fairy Tales, Muôn Màu Cuộc Sống). Làm tiếng Việt là vào chỗ đông nhất và RPM thấp.
+- **Nguồn và quyền:** truyện dân gian không có tác giả riêng; *Truyện Kiều* in năm 1820, 3.254 câu lục bát, dựa trên cốt truyện tiểu thuyết Trung Quốc thế kỷ 17 *Kim Vân Kiều* (Fact, SRC-87), nối lại với ý ban đầu về truyện Trung Quốc. Bản dịch tiếng Anh hiện đại có bản quyền; ta kể lại bằng lời của mình. Số truyện trong các tuyển tập cổ (ví dụ *Lĩnh Nam chích quái*, *Truyền kỳ mạn lục*) chưa đếm.
+- **Rủi ro "made for kids" (Fact, SRC-86):** video có thể bị coi là dành cho trẻ em khi trẻ em là khán giả chính, hoặc khi nội dung có "stories" hay nhân vật cho thấy ý định nhắm trẻ em. Ngụ ngôn và cổ tích dễ rơi vào nhóm này; phải định vị cho người lớn (bối cảnh lịch sử, ý nghĩa, so sánh). Hệ quả cụ thể của nhãn này chưa đọc (`TODO → Discover phase`).
+- **Hợp ràng buộc:** owner đọc được nguồn gốc (giải R-8), là người trong văn hóa; không cần toạ độ; bài học (MV-4) nằm sẵn trong ngụ ngôn.
+- **Điểm trừ:** hình nhân vật cần hình minh họa (công cụ ảnh AI cần owner duyệt, hoặc nguồn ảnh miền công cộng Việt Nam chưa khảo sát); nhu cầu tiếng Anh có thể nhỏ; đổi phạm vi từ truyện Trung Quốc sang Việt Nam là việc owner quyết.
+- **Kết luận sơ bộ:** lợi thế của owner rõ nhất trong các hướng đã xét; nguồn cung tiếng Anh mỏng; nhu cầu chưa đo theo truyện cụ thể.
+
 ## 3. Kết luận sơ bộ
+0. **Truyện dân gian và văn học Việt Nam bằng tiếng Anh (§2.6):** đứng đầu vì owner đọc được nguồn và nguồn cung tiếng Anh mỏng; cần đo nhu cầu theo từng truyện và rủi ro "made for kids".
 1. **Phật giáo, góc Thiền tông Trung Hoa và văn hóa Phật giáo đại chúng:** hợp nhất với ràng buộc (hình, nguồn, bài học, an toàn người thật) và còn tín hiệu khoảng trống ở góc Trung Hoa. Rủi ro chính là bị trùng với kênh AI chữa lành.
 2. **Hiện tượng mạng Trung Quốc:** nhu cầu lớn nhất và đúng ý ban đầu, nhưng vướng tư liệu bên thứ ba và chính trị.
 3. **Dữ liệu tự đo:** có lợi thế khó bắt chước, nhưng xa ý ban đầu và rời rạc.

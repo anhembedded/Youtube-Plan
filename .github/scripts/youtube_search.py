@@ -6,10 +6,10 @@ public search page with curl (TLS verification stays on) and parses the embedded
 ytInitialData. Output columns: query, rank, title, length, channel, views, published, id.
 Usage: youtube_search.py QUERIES.txt OUT.tsv [N]
 """
-import json, re, subprocess, sys, time
+import json, re, subprocess, sys, time, urllib.parse
 
 def fetch(q):
-    url = "https://www.youtube.com/results?hl=en&gl=US&search_query=" + q.replace(" ", "+")
+    url = "https://www.youtube.com/results?hl=en&gl=US&search_query=" + urllib.parse.quote_plus(q)
     out = subprocess.run(["curl", "-sS", "-L", "-m", "40", "-A",
         "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/120 Safari/537.36",
         "-H", "Accept-Language: en-US,en;q=0.9", url], capture_output=True, text=True).stdout

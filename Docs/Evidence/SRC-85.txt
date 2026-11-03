@@ -1,0 +1,319 @@
+URL: https://www.youtube.com/results?hl=en&gl=US&search_query=<query>
+Retrieved: 2026-11-03
+Note: 16 truy vấn về truyện dân gian và văn học Việt Nam (12 tiếng Anh, 4 tiếng Việt), tối đa 20 kết quả mỗi truy vấn, công cụ .github/scripts/youtube_search.py (bản sửa mã hóa URL cho chữ có dấu). Kết quả bị cá nhân hóa.
+Truy vấn:
+Vietnamese folk tales in English
+Vietnamese legends explained
+Vietnamese mythology explained
+Tam Cam Vietnamese fairy tale English
+Son Tinh Thuy Tinh legend English
+Thanh Giong legend Vietnam
+Lac Long Quan Au Co legend
+Vietnamese ghost stories folklore
+The Tale of Kieu explained
+Nguyen Du Truyen Kieu summary English
+Vietnamese literature explained
+Vietnamese proverbs and fables explained
+truyện cổ tích Việt Nam
+truyện ngụ ngôn Việt Nam
+Truyện Kiều phân tích
+truyền thuyết Việt Nam
+---
+query	rank	title	length	channel	views	published	id
+Vietnamese folk tales in English	1	The Starfruit Tree | A Vietnamese Folk Tale in English	2:56	Vietnam Folk Tales	163 views	9mo ago	UWgH-LEhcwI
+Vietnamese folk tales in English	2	Vietnamese folk tales reimagined through art | Vietnam Today	3:03	Vietnam Today	919 views	10d ago	eYj7pWk3mgU
+Vietnamese folk tales in English	3	The Legend of the Hoan Kiem Lake Turtle – Le Loi’s Returned Sword Story | Vietnamese Myth & History	4:16	Baroque Melodies	626 views	11mo ago	ai--taU2EB4
+Vietnamese folk tales in English	4	The Legend of Son Tinh and Thuy Tinh | Vietnamese Fairy Tale for Kids | Animated Story	3:12	Miu Ji Studio English	712 views	1y ago	SKMnEoojm0k
+Vietnamese folk tales in English	5	[English Story] MAI AN TIEM - A Vietnamese Fairy Tale (Easy-to-Listen English Voiceover Version)	2:30	English Story	6,152 views	3y ago	oIOD-RpObEc
+Vietnamese folk tales in English	6	The Legend of Hai Bà Trưng | A Vietnamese Folk Tale	1:56	Tales From Vietnam	116 views	1mo ago	nK3DmImNK_4
+Vietnamese folk tales in English	7	The Legend of Moon Lady and Cuoi 🌕✨ | Vietnamese Folktale Animated for Kids	4:36	Miu Ji Studio English	4,283 views	1y ago	cX39FvIT530
+Vietnamese folk tales in English	8	Con Rồng cháu Tiên - The Dragon and the Fairy | Vietnamese Folk Tales #7 | Animated Book	6:17	VI-EN Folk Tales	49 views	2mo ago	BENoaiFoecY
+Vietnamese folk tales in English	9	The Hundred-Knot Bamboo – A Vietnamese Folk Tale About Honesty, Karma, and True Love	3:47	Legend Stories Channel	50 views	1y ago	y3TnXhy2NF4
+Vietnamese folk tales in English	10	The Stone Wife: A Vietnamese Folk Tale of Love and Sacrifice	7:39	Vietnamese Fairy Tales And Legends	7 views	5d ago	TtidX_kbfb0
+Vietnamese folk tales in English	11	Vietnamese Folktale-The Starfruit Tree	6:52	sophia528white	121,688 views	13y ago	hDn5IijV6k0
+Vietnamese folk tales in English	12	The Legend of Tam and Cam | A Vietnamese Cinderella Tale (Animated Story)	12:53	Baroque Melodies	282 views	10mo ago	bjzUA7Ujc5U
+Vietnamese folk tales in English	13	Vietnamese Folk Tale: The Power of Togetherness	5:57	Vietnamese Fairy Tales And Legends	7 views	10d ago	EPHsWNLiVqI
+Vietnamese folk tales in English	14	Tam and Cam | A Vietnamese Folk Tale of Justice and Perseverance | A Simple Tale	8:34	Simple Tales	138 views	4mo ago	Uu6Eiz6IqnE
+Vietnamese folk tales in English	15	The Watermelon Island 🍉 A Vietnamese Folk Tale	10:06	Lumi Storyland	15 views	3mo ago	NuHSJLjqjZk
+Vietnamese folk tales in English	16	The Story of Tich Chu | Vietnamese Fairy Tale | Easy English Listening Practice	2:38	Ink Explainer Human	26 views	2w ago	1MTBqiM_RLE
+Vietnamese folk tales in English	17	The Legend of Thach Sanh | Vietnamese Fairy Tale | English Storytelling with Subtitles#ThachSanh	5:27	TinyTales	69 views	1y ago	a6rShfmdB9M
+Vietnamese folk tales in English	18	Lấy vợ Cóc - The Toad Wife | Vietnamese Folk Tales #31 | Animated Book	7:37	VI-EN Folk Tales	2 views	3w ago	Vt0LJIxvo04
+Vietnamese legends explained	1	The Legend Of Lê Lợi, His Magical Sword & The Golden Turtle God #funfact	2:28	Doug Sharpe	14,855 views	3y ago	lYK0uLSWtgg
+Vietnamese legends explained	2	Top 10 Scary Vietnamese Urban Legends	15:27	Yeah Matt Smith	425,307 views	1y ago	3iFPk_N7pek
+Vietnamese legends explained	3	Vietnamese Myth: One Year in Fairyland, 80 Years on Earth	4:56	Vietnam Myths	15 views	10d ago	F7NK_6Iixgc
+Vietnamese legends explained	4	Top 10 Scary Vietnamese Urban Legends	12:25	MostAmazingTop10	2,787,523 views	8y ago	rct-tM9zEvc
+Vietnamese legends explained	5	Vietnamese Legend: The Sword a Turtle Took Back	4:26	Vietnam Myths	9 views	2w ago	1Ns-W_ah7f4
+Vietnamese legends explained	6	Vietnamese Legend: The Baby Who Grew Into an Iron Giant	3:50	Vietnam Myths	17 views	3w ago	mQFHE916KrY
+Vietnamese legends explained	7	Vietnamese Mythology | Myths of Life, Death & Rebirth in Vietnamese Folklore | Complete Documentary	5:19:13	Historical Spark	899 views	1y ago	aGPvANgSyCE
+Vietnamese legends explained	8	Vietnam Explained in 19 Minutes | History, Geography, Culture	19:14	Opentiera	49,519 views	1y ago	wW-3PwDQ_vE
+Vietnamese legends explained	9	Vietnamese Myth: The Man Trapped on the Moon Forever	4:34	Vietnam Myths	2 views	4d ago	Txuh_ZLgkuc
+Vietnamese legends explained	10	History of Vietnam explained in 8 minutes (All Vietnamese dynasties)	8:10	Epimetheus	2,814,533 views	8y ago	u8R9MtM42P8
+Vietnamese legends explained	11	The Legend of the Hoan Kiem Lake Turtle – Le Loi’s Returned Sword Story | Vietnamese Myth & History	4:16	Baroque Melodies	626 views	11mo ago	ai--taU2EB4
+Vietnamese legends explained	12	The Mountain God and the Water God — Vietnam's Great Flood Legend	5:51	Vietnamese FolkTales	No views	2h ago	t_3BrQowbgY
+Vietnamese legends explained	13	Son Tinh & Thuy Tinh - The Mountain God vs The Lord of Waters -  Vietnamese - Extra Mythology	8:01	Extra History	198,832 views	5y ago	esQpgZwtzTA
+Vietnamese legends explained	14	The Sacred Sword That Saved Vietnam | Legend of Hoan Kiem Lake	6:38	LegendAI	179 views	4mo ago	mUYHIbjlRNI
+Vietnamese legends explained	15	Vietnam’s Ghost Folklore Explained for Outsiders	5:19	Night Whispers TV	630 views	9mo ago	D5YrKviFG1g
+Vietnamese legends explained	16	Vietnamese Legend: Twin Brothers, One Bride, Three Deaths	4:35	Vietnam Myths	1 view	7d ago	cwJcpv1_hzU
+Vietnamese mythology explained	1	The Ultimate Guide to Vietnamese Mythology (9-Minute Cinematic Summary)	9:37	Bảo Khanh 	50 views	4mo ago	iMsO3M87vbk
+Vietnamese mythology explained	2	Vietnamese Mythology | Myths of Life, Death & Rebirth in Vietnamese Folklore | Complete Documentary	5:19:13	Historical Spark	899 views	1y ago	aGPvANgSyCE
+Vietnamese mythology explained	3	The Dragon and the Fairy – Origins of the Vietnamese People	4:13	Legends & Tales of Vietnam	528 views	11mo ago	Y19GfkGxrOs
+Vietnamese mythology explained	4	History of Vietnam explained in 8 minutes (All Vietnamese dynasties)	8:10	Epimetheus	2,814,533 views	8y ago	u8R9MtM42P8
+Vietnamese mythology explained	5	Son Tinh & Thuy Tinh - The Mountain God vs The Lord of Waters -  Vietnamese - Extra Mythology	8:01	Extra History	198,832 views	5y ago	esQpgZwtzTA
+Vietnamese mythology explained	6	Trang Quynh: The Vietnamese Folk Hero Who Tricked Gods	4:31	The Tea Garden	5,141 views	7y ago	b_F5Na80gM4
+Vietnamese mythology explained	7	The Legend Of Lê Lợi, His Magical Sword & The Golden Turtle God #funfact	2:28	Doug Sharpe	14,855 views	3y ago	lYK0uLSWtgg
+Vietnamese mythology explained	8	What Temples & Shrines REVEAL About Vietnam	10:48	Hal On Earth 	47,723 views	1y ago	FoeDMHXWuoQ
+Vietnamese mythology explained	9	Vietnam Explained in 19 Minutes | History, Geography, Culture	19:14	Opentiera	49,519 views	1y ago	wW-3PwDQ_vE
+Vietnamese mythology explained	10	Vietnamese Mythology: The Dragon Lord and the Mountain Fairy	5:43	Vietnam Myths	22 views	4w ago	iqHf549lxQ8
+Vietnamese mythology explained	11	Vietnamese Human Creation Myth 👨‍👩‍👦‍👦📜	8:56	Lyssisters	12,911 views	5y ago	rvxM_3ZMv4k
+Vietnamese mythology explained	12	Vietnamese Gods and Goddesses	8:34	Dennis Acosta	6,843 views	2y ago	wV_DxQT03NQ
+Vietnamese mythology explained	13	Mythical Creatures Of Vietnam Explained	2:48:15	Historical Spark	1,223 views	1y ago	84HJHbIIz00
+Vietnamese mythology explained	14	Trung Sisters Rebellion History of Ancient Vietnam	8:01	Epimetheus	284,353 views	7y ago	wh-u5lyJVLg
+Vietnamese mythology explained	15	The Legend of Lac Long Quan and Au Co | Vietnamese Folklore	3:31	Shevin	34 views	2w ago	pElILtKqSPU
+Vietnamese mythology explained	16	The Most Powerful Gods and Deities of Vietnam | FHM	16:17	Facts, History & More	905 views	1mo ago	komixaVAEvw
+Tam Cam Vietnamese fairy tale English	1	Tấm Cám | Vietnamese Fairy Tale in English | Phụ đề Anh–Việt	6:49	Thuận Nguyễn Chính	4 views	22h ago	WjhFUqmSmGI
+Tam Cam Vietnamese fairy tale English	2	🌿 Tam Cam – Vietnamese Fairy Tale | Chibi Storytelling 🎭✨	7:28	Vietnamese Old Stories	47 views	1y ago	1joh7YLrU3Q
+Tam Cam Vietnamese fairy tale English	3	The story of Tam and Cam ( Middlings and Bran ) | Vietnamese Fairy Tales | Bedtime Stories TV	9:04	Bedtime Stories TV	24,085 views	5y ago	cbcUh7_ZyRE
+Tam Cam Vietnamese fairy tale English	4	"The Story of Tam and Cam – A Vietnamese Cinderella Tale 🇻🇳✨"	3:03	Vietnam Fairy Tales Project	23 views	1y ago	mEY6HqD-Uhg
+Tam Cam Vietnamese fairy tale English	5	The Story of Tam and Cam | An Animated Vietnamese Cinderella Fairy Tale	8:52	Miu Ji Studio English	1,619 views	1y ago	vCbDymtAWfo
+Tam Cam Vietnamese fairy tale English	6	The Legend of Tam and Cam | A Vietnamese Cinderella Tale (Animated Story)	12:53	Baroque Melodies	282 views	10mo ago	bjzUA7Ujc5U
+Tam Cam Vietnamese fairy tale English	7	Tấm Cám | Vietnamese Fairy Tale | English Translation (A1–B1 level)	4:26	VIETGLISH	212 views	6mo ago	vnDoEmmsGek
+Tam Cam Vietnamese fairy tale English	8	The Story of Tam and Cam | Tales of Vietnam	5:36	Tales of Vietnam	932 views	1y ago	LAmNOgZcG24
+Tam Cam Vietnamese fairy tale English	9	|GHIỀN ENGLISH| - THE STORY OF TẤM AND CÁM - CỔ TÍCH TIẾNG ANH - VIETNAMESE FAIRY TALE	10:45	GHIỀN ENGLISH	592 views	6y ago	KeCZr0M65Go
+Tam Cam Vietnamese fairy tale English	10	Tam Cam – The Vietnamese Cinderella | A Magical Folktale of Jealousy and Justice#VietnameseFolktale	11:46	TinyTales	211 views	1y ago	U1BEnEW2pCk
+Tam Cam Vietnamese fairy tale English	11	TAM CAM | Vietnamese Fairy Tale | Bedtime Story 🌙	14:24	CALMLIFESTORIESTV	104 views	10mo ago	uIAy-WMJOW8
+Tam Cam Vietnamese fairy tale English	12	Tấm Cám: The Lost Slipper & the Kind Heart ✨ Vietnamese Fairy Tale	3:05	Vitamin	1 view	1mo ago	1h4HYFwm6x4
+Tam Cam Vietnamese fairy tale English	13	TAM CAM – The Legendary Vietnamese Fairy Tale in English 🇻🇳✨	2:41	Bài giảng Hoa Sen	505 views	1y ago	T5BTjXEtubA
+Tam Cam Vietnamese fairy tale English	14	Tam Cam: The Untold Story (FULL MOVIE)	1:55:31	FREE MOVIES	1,696,332 views	5y ago	y09YuHEmzG4
+Tam Cam Vietnamese fairy tale English	15	Truyện cổ tích Tấm Cám - Tiếng Anh (The story of Tam and Cam)	5:06	VietTale - Truyện Cổ Tích Việt Nam Song Ngữ	8 views	7d ago	EMnHE8yXjAA
+Tam Cam Vietnamese fairy tale English	16	Vietnamese Fairy Tales – Episode 1: The Story of Tấm Cám	17:05	Hidden Truths Explained	108 views	11mo ago	so5DL0cG_GY
+Tam Cam Vietnamese fairy tale English	17	Tấm Cám (Vietnamese Fairy Tails)-Truyện cổ tích bằng tiếng Anh - Luyện nghe tiếng Anh	17:23	Petrichor_Luyện nghe tiếng Anh	430 views	4y ago	4qA1h0HktfI
+Tam Cam Vietnamese fairy tale English	18	Tấm Cám 👑  Vietnamese Cinderella  Bedtime Story for Kids  Fairy Tale for Sleep	12:58	Goodnight Tales	52 views	1y ago	xD9rB541gSM
+Tam Cam Vietnamese fairy tale English	19	Tấm Cám: Vietnam's Haunting Answer to Cinderella	2:06	I Love Vietnam	183 views	3y ago	bUSEu9CGYdY
+Tam Cam Vietnamese fairy tale English	20	Tam Cam The Untold Story FULL MOVIE	1:55:31	Roytimelinestudios	91 views	2mo ago	EN_CbUriwjo
+Son Tinh Thuy Tinh legend English	1	LUYỆN NGHE TIẾNG ANH QUA TRUYỆN CỔ TÍCH "SƠN TINH THỦY TINH" | Tiếng Anh trẻ em	6:59	BingGo Leaders	58,912 views	3y ago	CCF7QK7XVfE
+Son Tinh Thuy Tinh legend English	2	The Legend of Son Tinh and Thuy Tinh | 3D Animated Vietnamese Mythology Movie	7:18	Dino Land TV	127 views	11mo ago	9th9G6x0SmM
+Son Tinh Thuy Tinh legend English	3	Son Tinh & Thuy Tinh - The Mountain God vs The Lord of Waters -  Vietnamese - Extra Mythology	8:01	Extra History	198,832 views	5y ago	esQpgZwtzTA
+Son Tinh Thuy Tinh legend English	4	The Legend of Son Tinh and Thuy Tinh | Vietnamese Fairy Tale for Kids | Animated Story	3:12	Miu Ji Studio English	712 views	1y ago	SKMnEoojm0k
+Son Tinh Thuy Tinh legend English	5	The Mountain King vs The Ocean Lord (English Version-Sơn Tinh Thủy Tinh)	4:21	Hope Your Day Rules	3,682 views	11y ago	DZFkbVeVXMI
+Son Tinh Thuy Tinh legend English	6	The Legend of Son Tinh and Thuy Tinh | Truyện cực hay giúp dễ học tiếng Anh!	3:16	Alex's Friends	238 views	1y ago	ORXQprW0C6Q
+Son Tinh Thuy Tinh legend English	7	Listen to Vietnamese Legend | Sơn Tinh Thủy Tinh | English Translation (A1–B1 level)	6:35	VIETGLISH	73 views	5mo ago	E3ho13eZgCU
+Son Tinh Thuy Tinh legend English	8	Sơn Tinh & Thủy Tinh – The Legend Behind Vietnam’s Floods | Learn English in 2 Minutes	2:16	Vietnam in 2 Minutes	189 views	1y ago	I-i7A6L_9dQ
+Son Tinh Thuy Tinh legend English	9	Kể chuyện Sơn Tinh, Thủy Tinh bằng Tiếng Anh | Học từ vựng Tiếng Anh qua câu chuyện cổ tích	4:35	Pasal English	159,815 views	4y ago	HtzrpXRqapI
+Son Tinh Thuy Tinh legend English	10	SƠN TINH THỦY TINH | Bí mật đằng sau những trận lũ hằng năm -  Đom Đóm Diệu Kỳ	15:35	Đom Đóm Diệu Kỳ	272,899 views	3mo ago	ewmfAIZPTvQ
+Son Tinh Thuy Tinh legend English	11	Truyện cổ tích Sơn Tinh Thủy Tinh Song Ngữ Anh Việt | Sương Phạm	5:39	Level Up - Tiếng Anh Song Ngữ	533 views	1y ago	YP1Wt3Ujuu4
+Son Tinh Thuy Tinh legend English	12	The Legend of Son Tinh, Thuy Tinh	12:12	Queen Of The Night	226 views	6y ago	KgL80jcg4ZY
+Son Tinh Thuy Tinh legend English	13	🌟 The Legend of Sơn Tinh and Thủy Tinh | Vietnamese Myth for Kids | Animated Folktale	2:48	LittleFunimals	82 views	1y ago	jPsmAOSkDjI
+Son Tinh Thuy Tinh legend English	14	The Legend of Son Tinh and Thuy Tinh – Learn English Through Vietnamese Folktales	3:50	Little English Studio	56 views	1y ago	nH1KU0j4Yig
+Son Tinh Thuy Tinh legend English	15	Sơn Tinh – Thủy Tinh | Truyện Song Ngữ Việt - Anh | Học Tiếng Anh Qua Câu Chuyện Cổ Tích	1:45	Fluffy Cat Lofi	1,143 views	1y ago	eazUX3rJ0eM
+Son Tinh Thuy Tinh legend English	16	The Legend of Son Tinh and Thuy Tinh | Vietnamese Fairy Tale in English#VietnameseLegend #FairyTale	10:11	TinyTales	159 views	1y ago	pua_0LcJo0o
+Son Tinh Thuy Tinh legend English	17	The Legend of Son Tinh and Thuy Tinh | The Eternal Battle of Mountain and Sea	4:48	Legends & Tales of Vietnam	210 views	1y ago	7e4-U2kwPbs
+Son Tinh Thuy Tinh legend English	18	The Epic Legend of Sơn Tinh and Thủy Tinh | Vietnamese Mythology	2:54	Rhinoceros6688	511 views	2y ago	hhg3iV8C9TE
+Son Tinh Thuy Tinh legend English	19	SON TINH - THUY TINH | FULL | VIETNAMESE FAIRY TALE	34:39	THVL Kids	743,798 views	2y ago	wIDbN1LZ8oI
+Son Tinh Thuy Tinh legend English	20	SON TINH THUY TINH parody	10:37	HOẠT HÌNH CHẾ	90,254 views	1y ago	qhZe4I104TQ
+Thanh Giong legend Vietnam	1	𝐓𝐡𝐞 𝐋𝐞𝐠𝐞𝐧𝐝 𝐨𝐟 𝐒𝐚𝐢𝐧𝐭 𝐆𝐢𝐨𝐧𝐠 - 𝙁𝙪𝙡𝙡 𝙀𝙥𝙞𝙨𝙤𝙙𝙚	1:06:00	TonyTV	1,989,729 views	9mo ago	PXkp8jO5LyU
+Thanh Giong legend Vietnam	2	[Thần thoại sử Việt] - Truyền thuyết Thánh Gióng	5:43	Vạn Tích	7,929,641 views	8y ago	W7n0A0ei0h4
+Thanh Giong legend Vietnam	3	Lịch sử Việt Nam: Thánh Gióng Phù Đổng Thiên Vương lãnh đạo tộc Việt đánh giặc Ân?	45:03	Sử thoại	6,854 views	1y ago	AqQk4Y0PKw0
+Thanh Giong legend Vietnam	4	THÁNH GIÓNG defeats the Yin invaders | DẠI VIỆT THIÊN THU KÝ - Episode 2	31:31	iPhim TV	2,714,770 views	7mo ago	OD8GCKjyUYU
+Thanh Giong legend Vietnam	5	Thánh Gióng - Bài 6: Chuyện kể về những người anh hùng | Ngữ văn 6	4:27	Ngữ Văn VN	71 views	1mo ago	ozmq1ITtNAs
+Thanh Giong legend Vietnam	6	𝐓𝐨𝐧𝐲 | GIONG GOD - Episode 1: The Fated Child	27:00	TonyTV	2,347,235 views	1y ago	oqq3--GGScI
+Thanh Giong legend Vietnam	7	Thánh Gióng LÀ AI hay chỉ là Phù Đổng Thiên Vương Trong Truyền Thuyết?	56:20	PTA Let's go	286,209 views	3y ago	frPNkYAqz-U
+Thanh Giong legend Vietnam	8	Legend - SAINT GIONG defeats the foreign invaders	13:41	Hồn Việt Kỳ Sử	54,766 views	3mo ago	X_QEgZsb9Ls
+Thanh Giong legend Vietnam	9	🇻🇳 THE LEGEND OF SAINT GIÓNG | Vietnamese Folklore Animation	5:22	Moonlit Legends	35 views	2mo ago	6vE15O0D8UA
+Thanh Giong legend Vietnam	10	Bất ngờ với Tượng Thánh Gióng Khổng Lồ cổ nhất Việt Nam lại có hình dáng như này #hnp	17:32	Hà Nội Phố	77,548 views	4y ago	ktLdCHQTRZA
+Thanh Giong legend Vietnam	11	CHÀNG GIÓNG (Truyền thuyết Thánh Gióng) - LÊ TỰ HÀO | Official Visual	2:54	Lê Tự Hào	1,312 views	2w ago	6oMBbP86vsk
+Thanh Giong legend Vietnam	12	The Legend of Thánh Gióng: The Boy Who Became a Hero | A Vietnamese Legend	1:55	Tales From Vietnam	22 views	1mo ago	AZxS6m2usXc
+Thanh Giong legend Vietnam	13	VIETNAMESE FOLK TALES | SAINT GIONG	10:32	Truyện Cổ Tích Việt Nam	56,044 views	8mo ago	zQKH_U8AF2Y
+Thanh Giong legend Vietnam	14	Saint Giong Ascends to Heaven on Horseback | Vietnamese Legend Animation | R-KID	7:43	R-KID	76,494 views	2w ago	yLroHGytP78
+Thanh Giong legend Vietnam	15	THE LEGEND OF SAINT GIONG – THE MYTH OF PHU DONG HEAVENLY KING | AI Film [12+]	13:03	ĐÌNH THƯỢNG CẦM	92,382 views	5mo ago	jxdlzKvlcto
+Thanh Giong legend Vietnam	16	THÁNH GIÓNG – VỊ ANH HÙNG DÂN TỘC | Phim Hoạt Hình 3D AI Việt Nam	18:42	Chuyện Xưa TV	78,370 views	1mo ago	d6-KAHnXCgM
+Thanh Giong legend Vietnam	17	THÁNH GIÓNG – NGỰA SẮT LÊN TRỜI | Huyền Thoại Anh Hùng Việt Nam | Epic Historical Music | Vml VũTông	3:30	Vml Vũ Tông	10,733 views	9mo ago	Ga3_EcaF4Nk
+Thanh Giong legend Vietnam	18	THÁNH GIÓNG, HUYỀN THOẠI TRẤN BIÊN | Đại Việt sử ký	10:42	Minh Khang 68 Channel	8,125 views	1mo ago	72vEkjA887o
+Thanh Giong legend Vietnam	19	The Boy Who Couldn't Speak Became A GIANT Hero | Thanh Giong - Vietnamese Legends Ep.1	0:57	Clay craft Handmade	2 views	5d ago	jOMQ15hs4zs
+Thanh Giong legend Vietnam	20	Viết bài văn giới thiệu về nhân vật Thánh Gióng - Tiếng Việt lớp 5	1:15	KẾT NỐI TRI THỨC VỚI CUỘC SỐNG 2018	2,666 views	11mo ago	8XtwfzfyMng
+Lac Long Quan Au Co legend	1	Lạc Long Quân - Âu Cơ Và Nguồn Gốc Người Việt	7:44	Dòng Máu Việt	344,831 views	4y ago	IIu0G7uxCAc
+Lac Long Quan Au Co legend	2	Truyền Thuyết Lạc Long Quân Theo Góc Nhìn Lịch Sử | Việt Sử Toàn Thư	21:25	Việt Sử Toàn Thư	9,442 views	2y ago	2WJ6zrnlRAY
+Lac Long Quan Au Co legend	3	Văn Dâng Quốc Tổ Lạc Long Quân | Cội Nguồn Con Rồng Cháu Tiên | Hát Văn Sử Thi	41:18	Phật Giáo Làng Sen	22,206 views	5mo ago	93KgL1IKoZY
+Lac Long Quan Au Co legend	4	Sự Tích Con Rồng Cháu Tiên - Lạc Long Quân và Âu Cơ | Cổ Tích Việt Nam 3D | Ngày Xửa Ngày Xưa	3:02	Ngày Xửa Ngày Xưa	9,934 views	9mo ago	XgNo8idnEOM
+Lac Long Quan Au Co legend	5	Phim Hoạt Hình Hay Nhất - Truyền Thuyết Con Rồng Cháu Tiên - Hoạt Hình Cổ Tích Việt Nam	21:52	Kênh Thiếu Nhi - BHMEDIA	5,382,915 views	6y ago	bMZVnWhGGZY
+Lac Long Quan Au Co legend	6	SỰ TÍCH LẠC LONG QUÂN VÀ ÂU CƠ | LỊCH SỬ VUA HÙNG I DỖ TỔ MÙNG 10/3| Cổ Tích Việt Nam Mới Nhất 2025	7:34	Cô Bé Nón Xanh	1,548 views	1y ago	IZhrI9EG9FM
+Lac Long Quan Au Co legend	7	Vietnam Origin Story Explained - Children of Dragon and Fairy  | Lạc Long Quân & Âu Cơ Fairytale	4:51	Custom Asia Travel	867 views	7mo ago	ihIrK3T5Aj0
+Lac Long Quan Au Co legend	8	The Legend of Lạc Long Quân and Âu Cơ	3:28	Children's Discovery Museum of San Jose	8,598 views	4y ago	AxEy9swQQ6s
+Lac Long Quan Au Co legend	9	Lac Long Quan and Au Co: The Truth Behind the Vietnamese Legend of the Hundred-Egg Birth	17:28	Giải Mã 	264 views	1mo ago	6lJw6NCF8Ns
+Lac Long Quan Au Co legend	10	CON RỒNG CHÁU TIÊN: LẠC LONG QUÂN DIỆT TAM YÊU | Truyền Thuyết Việt Nam | Phim Trọn Bộ 2026 | 4K	59:37	Huyền Sử Việt	23,983 views	3mo ago	lcoiQLXgxFw
+Lac Long Quan Au Co legend	11	Hùng Vương và Nguồn Gốc Dân Tộc: Từ Lạc Long Quân - Âu Cơ đến 4000 Năm Văn Minh Lạc Việt	1:26:38	Ngẫm Lại Sử	24,838 views	6mo ago	fCKdUxC5BN8
+Lac Long Quan Au Co legend	12	Con Rồng Cháu Tiên | Lạc Long Quân và Âu Cơ | Thần Thoại	3:35	Việt Sử Kiêu Hùng	87,167 views	3y ago	ESFY3Xifu1Q
+Lac Long Quan Au Co legend	13	The Legend of Lac Long Quan and Au Co: Birth of the Vietnamese Nation | Timeless History	7:20	Timeless History	365 views	1y ago	h_MjMLnFzfE
+Lac Long Quan Au Co legend	14	Lạc Long Quân và Âu Cơ | Nguồn gốc thiêng liêng của người Việt	28:31	Chia Sẻ Kiến Thức Thú vị 	11,031 views	11mo ago	_3al-WXZUPQ
+Lac Long Quan Au Co legend	15	Phim CON RỒNG CHÁU TIÊN | Huyền sử Lạc Long Quân và Âu Cơ | ĐẠI VIỆT THIÊN THU KÝ - Tập 1	20:42	iPhim TV	680,476 views	8mo ago	yPuFZWYWlSQ
+Lac Long Quan Au Co legend	16	Chuyện Tình Lạc Long Quân Âu Cơ (NSƯT Võ Minh Lâm và NSƯT Tâm Tâm)	6:34	PHAN THÀNH TRÍ	3,123 views	2y ago	gTD-IjudPZA
+Lac Long Quan Au Co legend	17	THE LEGEND OF LAC LONG QUAN AND AU CO (Listen to a Great Story)	10:02	NGHE KỂ CHUYỆN HAY	82,498 views	5y ago	KvUbZVXp5TE
+Lac Long Quan Au Co legend	18	Lạc Long Quân và Âu Cơ -  Sự Tích Trăm Trứng | Lịch Sử Việt Nam | Việt Sử Truyện | Việt Sử Kiêu Hùng	3:21	Việt Sử Truyện	18,450 views	4y ago	MkB3HVcD08M
+Lac Long Quan Au Co legend	19	Truyền Thuyết Con Rồng Cháu Tiên - Lạc Long Quân & Âu Cơ Sinh Trăm Trứng | Huyền Sử Việt | Việt Xưa	23:34	Việt Xưa	4,028 views	5mo ago	wbsvurUCo6w
+Lac Long Quan Au Co legend	20	Truyền thuyết Lạc Long Quân và Âu Cơ	1:06	Sev Huynh	119 views	6d ago	DaMlTmxtOlg
+Vietnamese ghost stories folklore	1	True Vietnamese Ghost Story | Cursed Spirits Beneath the Ancient Grove	55:55	Whispers of Old Vietnam	258 views	10mo ago	CWOYCGpWrX0
+Vietnamese ghost stories folklore	2	10 Most Haunted Places in Vietnam | Terrifying Horror Stories & Dark Legends	20:55	True Creepy Experiences	26,268 views	1y ago	iQJlp7giNnQ
+Vietnamese ghost stories folklore	3	Vietnamese Mythology | Myths of Life, Death & Rebirth in Vietnamese Folklore | Complete Documentary	5:19:13	Historical Spark	899 views	1y ago	aGPvANgSyCE
+Vietnamese ghost stories folklore	4	The Disturbing Internet Horrors of Vietnam [Vol.1]	27:39	Question	22,692 views	8mo ago	1K772pI_0ao
+Vietnamese ghost stories folklore	5	Top 1 horror story in Vietnam - My hometown is cursed land|No Sleep Narratives	49:36	No Sleep Narratives	75 views	1y ago	paulWYsn7BE
+Vietnamese ghost stories folklore	6	Ma Da (Ghost of the River) | Haunting Vietnamese Folklore	6:29	Tru Terror Stories	357 views	2y ago	FzqBJCZjqvY
+Vietnamese ghost stories folklore	7	Nearly 2 Hours of Vietnamese Ghost Stories to Fall Asleep To | Quy Nhap Trang (Full Saga)	1:51:19	GHOSTS OF VIETNAM 369	58 views	2mo ago	QCYdELLI3cg
+Vietnamese ghost stories folklore	8	VietnamEazy - Trami's Monday Ma-dness: Vietnamese Ghosts Stories	58:38	Chopsticks Alley Art	514 views	6y ago	UOzkb9svDfk
+Vietnamese ghost stories folklore	9	Ma Da: The Drowning Ghost of Vietnam | Vietnamese Ghost Stories	12:32	Vietnam Ghost Stories	357 views	1y ago	7KWhLCYZ69I
+Vietnamese ghost stories folklore	10	3 Terrifying Vietnamese Ghost Stories | The Woman by the Road, Minh's Haunting, & The 3AM Lady	11:54	Silent Crypt	448 views	1y ago	oWiNUijBais
+Vietnamese ghost stories folklore	11	"Creepy" Mysteries of Vietnam	10:58	Nutty History	1,307,733 views	4y ago	3C7PZ_o-E_8
+Vietnamese ghost stories folklore	12	Vietnamese Horror Story | Official Trailer | Horror Brains	1:37	Horror Brains	13,961 views	3y ago	gMoTN0S6Yi0
+Vietnamese ghost stories folklore	13	👻 TRUE Ghost Stories from My Vietnamese Grandparents | scary ghost folklore	22:16	The Tale Master	23,191 views	6y ago	U1O6Tyo_T8k
+Vietnamese ghost stories folklore	14	The Water Ghost of Vietnam: Ma Da Needs a Replacement | Vietnamese Folklore Horror	20:44	The Gloam Hour	43 views	13d ago	xoaXhkM-sZs
+Vietnamese ghost stories folklore	15	Vietnamese Ghost Stories: The True Horror of Folklore	9:00	Redacted Realms	4 views	11mo ago	38lkLjCmMUY
+Vietnamese ghost stories folklore	16	"The Only Vietnam Story I’ve Never Told" Creepypasta Scary Story	27:14	Creepy Ghost Stories	41,950 views	2y ago	OI5CXxiOOeQ
+Vietnamese ghost stories folklore	17	My Aunt was Hexed | True Vietnamese horror story| Stories With Sapphire Podcast	9:43	Sapphire Sandalo	25,531 views	1y ago	LmPEdgK4AE4
+Vietnamese ghost stories folklore	18	‘Vietnamese Horror Story’ Anthology Now Streaming on SCREAMBOX! Watch the Trailer!	1:36	Bloody Disgusting Horror	5,267 views	3y ago	e4TfSZS_ZLs
+Vietnamese ghost stories folklore	19	Can Ghosts Live Underwater? - Ma Da: Vietnamese Urban Legend // Something Scary | Snarled	6:26	SNARLED	75,406 views	3y ago	WemtIzXukqw
+Vietnamese ghost stories folklore	20	Urban Legend Horror | The Haunted Votive Altar at the End of the Alley | Vietnamese Ghost Story	1:15:52	Stillness After Midnight	46 views	1y ago	LsIUaonvgv4
+The Tale of Kieu explained	1	The Tale of Kieu by Ngyuen Du Summary and Analysis (A Vietnamese Classic)	15:53	Fiction Beast	13,827 views	5y ago	uSwhzd9HlNE
+The Tale of Kieu explained	2	Nguyễn Du's The Song of Kiều [Truyện Kiều] (1820) | Book Review and Analysis	16:49	Jorge's Corner	618 views	6mo ago	HGvAFbEjMLo
+The Tale of Kieu explained	3	The Tale of Kieu: A Guide to Resilience and Forgiveness	7:12	Stories and Travels  That Inspire	706 views	1y ago	Wuxo4JzLS_4
+The Tale of Kieu explained	4	What is The Tale of Kieu?, Explain The Tale of Kieu, Define The Tale of Kieu	2:20	Audioversity	4,761 views	7y ago	5HK6gkdrR0o
+The Tale of Kieu explained	5	The impact of "The Tale of Kieu" on Vietnamese culture and art | Part 1 | Literature Life	4:58	Literary Life	510 views	3y ago	AiSommNhq9I
+The Tale of Kieu explained	6	The Complete Tale of Kieu | Nguyen Du	10:38	Anh Kiệt Đọc Sách	786,206 views	1y ago	R3QzNIzqSn0
+The Tale of Kieu explained	7	True Virtue in "The Tale of Kieu" by Nguyen Du - Essay Example	5:53	Essay Zone	356 views	3y ago	P0DrcAK4S8c
+The Tale of Kieu explained	8	"The Tale of Kieu" in Puppetry (part 1) | VTV World	5:01	Vietnam Today	2,104 views	6y ago	kWulChOBMlw
+The Tale of Kieu explained	9	The impact of "The Tale of Kieu" on Vietnamese culture and art | Part 2 | Literature Life	4:58	Literary Life	275 views	3y ago	rbqgYefmSnI
+The Tale of Kieu explained	10	The tale of Kieu, a traditional Vietnamese Poetry staged	3:02	VrichikaA_Anantha	43 views	1y ago	irU8yHrK0UA
+The Tale of Kieu explained	11	U.S PRESIDENT OBAMA IMPRESSES VIETNAMESE AUDIENCES BY CITING THE TALE OF KIEU	2:18	ULI - Universal Language Institute	2,169 views	10y ago	WfEEAA0OI_0
+The Tale of Kieu explained	12	The Tale of Kieu Musical Documentary Fifteen min	14:54	worldwidestage	1,091 views	16y ago	YKdG7-ZkHtA
+The Tale of Kieu explained	13	Truyen Ky Man Luc (The Tale of Kieu) by Nguyen Du[ Full Audiobook Free ]	4:12	Book Nova	30 views	1mo ago	Ha1JxWN-83U
+The Tale of Kieu explained	14	[FULL] Tóm Tắt Kim Vân Kiều Truyện | Khác Xa Truyện Kiều của Nguyễn Du???	1:34:44	Tóm Tắt Gọn	114,072 views	8mo ago	Gz0wUzSF4KQ
+The Tale of Kieu explained	15	The Tale of Kieu movie-10a13 version	26:23	Hải Thụy Nguyễn	729 views	11y ago	z09cvluMR1U
+The Tale of Kieu explained	16	Tale of Kieu revived with rare paintings | Vietnam Today	2:51	Vietnam Today	553 views	9mo ago	NbfH96uYXIA
+The Tale of Kieu explained	17	"The Tale of Kieu" in Puppetry (part 2) | VTV World	1:56	Vietnam Today	294 views	6y ago	jXa91S9leR0
+The Tale of Kieu explained	18	The Tale of Kieu - a Moving Poetry Animation	1:24	Đào Sơn Tùng	600 views	2y ago	CBrAXjdS6-s
+The Tale of Kieu explained	19	The Tale of Kiều, in English. Because.	1:16	Vu Do Math	954 views	3y ago	Dks_k-8ApgQ
+The Tale of Kieu explained	20	Truyện Kiều – Nguyễn Du bằng tiếng Anh – Tale of Kieu in English	2:35	Steve Ping	712 views	4y ago	kH_Dmc9tdBg
+Nguyen Du Truyen Kieu summary English	1	The Tale of Kieu by Ngyuen Du Summary and Analysis (A Vietnamese Classic)	15:53	Fiction Beast	13,827 views	5y ago	uSwhzd9HlNE
+Nguyen Du Truyen Kieu summary English	2	Truyện Kiều – Nguyễn Du bằng tiếng Anh – Tale of Kieu in English	2:35	Steve Ping	712 views	4y ago	kH_Dmc9tdBg
+Nguyen Du Truyen Kieu summary English	3	Nguyễn Du's The Song of Kiều [Truyện Kiều] (1820) | Book Review and Analysis	16:49	Jorge's Corner	618 views	6mo ago	HGvAFbEjMLo
+Nguyen Du Truyen Kieu summary English	4	The Complete Tale of Kieu | Nguyen Du	10:38	Anh Kiệt Đọc Sách	786,206 views	1y ago	R3QzNIzqSn0
+Nguyen Du Truyen Kieu summary English	5	TOÀN BỘ TRUYỆN KIỀU – Nguyễn Du | 15 Năm Lưu Lạc Của Thúy Kiều Được Kể Lại Trong 34 Phút	34:46	Anh Chàng IT	564,243 views	2mo ago	VeRKluv7D8g
+Nguyen Du Truyen Kieu summary English	6	Toàn bộ Truyện Kiều của Nguyễn Du trong 19 phút | Văn học Việt Nam	19:18	Bảnh Tỏn	173,560 views	1mo ago	UKPgKBoagC8
+Nguyen Du Truyen Kieu summary English	7	What is The Tale of Kieu?, Explain The Tale of Kieu, Define The Tale of Kieu	2:20	Audioversity	4,761 views	7y ago	5HK6gkdrR0o
+Nguyen Du Truyen Kieu summary English	8	Toàn Bộ Truyện Kiều Trong Vòng 54 Phút.	54:07	Truyện Giấu Mặt	107,648 views	1mo ago	xn35Ax56Ybg
+Nguyen Du Truyen Kieu summary English	9	TRUYỆN KIỀU| NGUYỄN DU| Phân Tích Truyện Kiều| Trọn Bộ| Thúy Vân - Thúy Kiều| Vietnamcogi	15:05	Việt Nam có gì?	76,230 views	6y ago	sCP5-KWc4fc
+Nguyen Du Truyen Kieu summary English	10	True Virtue in "The Tale of Kieu" by Nguyen Du - Essay Example	5:53	Essay Zone	356 views	3y ago	P0DrcAK4S8c
+Nguyen Du Truyen Kieu summary English	11	TRUYỆN KIỀU (Đại Thi Hào Nguyễn Du) - Phân Tích Tác Phẩm - Văn Học Học Đường - Mưa Radio	4:27:24	Mưa Radio	104,390 views	1y ago	9cxrSASJrZA
+Nguyen Du Truyen Kieu summary English	12	Truyện Kiều của Nguyễn Du — bản kể minh họa (Classic Vietnamese Literature Illustrated Audiobook)	29:43	Trâu Thầy    (BuffaloTeacher)	269 views	3w ago	dW_SniBkOZ0
+Nguyen Du Truyen Kieu summary English	13	Detailed summary of the story Kieu by the great poet Nguyen Du	14:28	Nam Cánh Cam	90,241 views	1y ago	3sIxF7ErqBk
+Nguyen Du Truyen Kieu summary English	14	Truyện Kiều – Nguyễn Du 📜 Tóm Tắt Dễ Hiểu Bằng Hoạt Hình | Chữ Tâm Kia Mới Bằng Ba Chữ Tài	17:56	Anh Giáo Kể Chuyện	2,763 views	3w ago	PBRn9zqpMDo
+Nguyen Du Truyen Kieu summary English	15	THE MEANINGS WITHIN NGUYEN DU'S TALE OF KIEU: PART 1	18:09	DÃ SỬ & SỬ THI TRẦN MINH	35,940 views	4y ago	nz--ov5HYFI
+Nguyen Du Truyen Kieu summary English	16	Nguyễn Du và Truyện Kiều với giá trị trường tồn vượt thời gian	5:22	Báo Nhân Dân	16,087 views	5y ago	sgNLS15YK2A
+Nguyen Du Truyen Kieu summary English	17	Summary of The Tale of Kieu by Nguyen Du	3:31	Nam Cánh Cam	31,735 views	3y ago	W47CjuUBHy8
+Nguyen Du Truyen Kieu summary English	18	15 phút tóm tắt hết Truyện Kiều - Nguyễn Du	17:00	Học văn dễ ợt !	12,546 views	4y ago	ajNK7_NmMgM
+Nguyen Du Truyen Kieu summary English	19	Tóm tắt truyện Kiều của Nguyễn Du	11:32	Nam Cánh Cam	15,721 views	2y ago	gA4dVXiAD8s
+Nguyen Du Truyen Kieu summary English	20	The Tale of Kieu: A Guide to Resilience and Forgiveness	7:12	Stories and Travels  That Inspire	706 views	1y ago	Wuxo4JzLS_4
+Vietnamese literature explained	1	[SMEC] TOP 5 TYPICAL POETS OF VIETNAMESE LITERATURE	7:37	Sac Mau English Club Official	235 views	3y ago	AtPwbKfJj_Y
+Vietnamese literature explained	2	GROUP 9-VIETNAMESE LITERATURE 	20:41	Jellian Descartin	2 views	2d ago	hvsW8CO0Emc
+Vietnamese literature explained	3	Vietnamese used to look very different…	7:01	keit stuff	666,413 views	3y ago	Pot8-i1Xp5U
+Vietnamese literature explained	4	The Tale of Kieu by Ngyuen Du Summary and Analysis (A Vietnamese Classic)	15:53	Fiction Beast	13,827 views	5y ago	uSwhzd9HlNE
+Vietnamese literature explained	5	Vietnam Types of Literature	7:45	Fatee Life updates	674 views	4y ago	sAD65M4kLnc
+Vietnamese literature explained	6	Lecture on Vietnamese Literature | UGC NET ENGLISH LITERATURE PREP 	17:53	Janvi 	425 views	1mo ago	uj4B83gSa-0
+Vietnamese literature explained	7	Characteristics of Vietnamese Literature	6:21	Charles gil Kun	1,389 views	5y ago	CntXV0_PeX4
+Vietnamese literature explained	8	448 - What Is Chữ Nôm? Premodern Vietnamese Hip Hop? Viet Origins with Professor John Phan	1:03:48	The Vietnamese with Kenneth Nguyen	2,405 views	1y ago	xxV7budpmu4
+Vietnamese literature explained	9	Why Vietnam Ditched Chinese Characters	14:45	Julesy	230,150 views	6d ago	2HsdTKO6Mek
+Vietnamese literature explained	10	Vietnam Literature The Things They Carried / Afro-Asian Literature	51:39	Teacher A	239 views	4y ago	NnoiBMBYGLE
+Vietnamese literature explained	11	Why Does Vietnam Use the Latin Alphabet When All Its Neighbours Don't?	14:04	The Script Map	1,413 views	8d ago	QVsbsyEjLyg
+Vietnamese literature explained	12	Literature in Vietnam	56:54	CEC	1,313 views	7y ago	QwCR1i4yOLQ
+Vietnamese literature explained	13	TOP 3 VIETNAMESE BOOKS (That Are Translated in English)	6:21	Đừng Nghi Ngờ	1,873 views	7y ago	NPDpFrA6X3w
+Vietnamese literature explained	14	Language Review: Vietnamese	20:58	Language Simp	519,838 views	9mo ago	JObczAf5BVk
+Vietnamese literature explained	15	The Truth: Vietnamese Writing Was NOT Created by One Person	5:08	Nguyen Duc Hanh	113 views	5mo ago	sfNovVJXexk
+Vietnamese literature explained	16	Reporting from Vietnam - Mary McCarthy (Summary)	2:30	Dani's Revision Channel	1,092 views	11y ago	MPXc5TfV9Rs
+Vietnamese literature explained	17	432 - Is Vietnamese Just the New Chinese Language? Ancient Vietnam with Prof. John Phan	1:02:48	The Vietnamese with Kenneth Nguyen	20,676 views	1y ago	u2qSk9YXYzg
+Vietnamese literature explained	18	Vietnam Explained in 19 Minutes | History, Geography, Culture	19:14	Opentiera	49,519 views	1y ago	wW-3PwDQ_vE
+Vietnamese literature explained	19	About the Vietnamese language	18:51	JuLingo	95,378 views	6mo ago	yaoLxcmh0Y0
+Vietnamese proverbs and fables explained	1	These Secret Vietnamese Proverbs Are Life Changing	4:30	Quotation	652 views	3y ago	yAm1dVtPS1E
+Vietnamese proverbs and fables explained	2	Short but Wise Vietnamese Proverbs and Sayings That Teach Timeless Wisdom	8:18	Wisdom of The Ages	655 views	7mo ago	k2SNqw9JrLM
+Vietnamese proverbs and fables explained	3	Why must you learn Vietnamese idioms and proverbs?!?|Explained by a learner.	2:45	Vietnamese with V4U - Vietnamese Pho You	745 views	5y ago	7K7YM9u3bBo
+Vietnamese proverbs and fables explained	4	Vietnamese Proverbs: Timeless Life Lessons You Should Know	11:52	Best Quotes	371 views	2y ago	k2JCWYFHnrY
+Vietnamese proverbs and fables explained	5	Wise Vietnamese Proverbs and Sayings | The wisdom of the people.	8:12	Quotes of the Great	82,835 views	4y ago	FyWnIZ_0xOc
+Vietnamese proverbs and fables explained	6	Vietnamese Proverbs and Sayings by SAPIENT LIFE	8:06	SAPIENT LIFE	7,409 views	4y ago	nt1uaCC_WYM
+Vietnamese proverbs and fables explained	7	Wise Vietnamese Proverbs and Sayings | Vietnamese Quotes	5:28	Famous Quotes	231 views	4y ago	O2G61MqDfsA
+Vietnamese proverbs and fables explained	8	Vietnamese Proverbs	1:04	Learning Vietnamese	223 views	9y ago	x6kpV7xpXSU
+Vietnamese proverbs and fables explained	9	Vietnamese Proverbs And Sayings, Quotes, Sayings, Wisdom Of Life In Vietnam	13:13	TRUTHS CODED	7,460 views	4y ago	M6XP8rvwy1E
+Vietnamese proverbs and fables explained	10	Famous Vietnamese Proverbs and Sayings You Should Know	11:33	Learn Vietnamese with VietnamesePod101.com	4,405 views	5y ago	ehIzFvAl5Yg
+Vietnamese proverbs and fables explained	11	Vietnamese Proverbs	2:00	Pleasing Proverbs	49 views	1mo ago	X-J0P4q_Hgk
+Vietnamese proverbs and fables explained	12	Vietnamese Proverbs	2:01	Pleasing Proverbs	314 views	1y ago	AadH6hZ34Mc
+Vietnamese proverbs and fables explained	13	Top 10 Inspirational Vietnamese Proverbs | Vietnamese Quotes and Sayings	2:12	I Can I Will	3,791 views	8y ago	HiwpmoPCuQ4
+Vietnamese proverbs and fables explained	14	Vietnamese folk tales - Shepherd boy - Baby Speaks English	4:13	Baby-Speaks English	2,533 views	3y ago	2uBvoqx8_l8
+Vietnamese proverbs and fables explained	15	111 Best Vietnamese Proverbs and Sayings about Love, Woman, Life That Surprise With Their Wisdom!	11:59	Quotes & Motivation	385 views	4y ago	cWcLY_3v664
+Vietnamese proverbs and fables explained	16	Vietnamese Wisdom - Reflecting on Life through Ancient Proverbs	1:09	WittyWordWonders	200 views	2y ago	XJYFLBP_7FM
+truyện cổ tích Việt Nam	1	GẬY ÔNG ĐẬP LƯNG ÔNG - TRUYỆN CỔ TÍCH VIỆT NAM - QUÀ TẶNG CUỘC SỐNG ĐẶC BIỆT - HOẠT HÌNH MỚI NHẤT	29:10	Vầng Trăng Cổ Tích	18,638 views	1d ago	ZCXvnqB643Y
+truyện cổ tích Việt Nam	2	THAO TÚNG TÂM LÝ - TRUYỆN CỔ TÍCH VIỆT NAM - QUÀ TẶNG CUỘC SỐNG ĐẶC BIỆT 2026 - HOẠT HÌNH MỚI NHẤT	25:30	Vầng Trăng Cổ Tích	25,033 views	12h ago	1vsxvggxxhE
+truyện cổ tích Việt Nam	3	ĂN CƯỚP CÒN LA LÀNG | Truyện Cổ Tích Việt Nam 2026 - Bài Học Cuộc Sống - Phim Hoạt Hình Mới Nhất	38:02	Bài Học Cuộc sống	5,129 views	6h ago	K1UgjVVcStw
+truyện cổ tích Việt Nam	4	NẰM CHỜ ĂN SẴN - TRUYỆN CỔ TÍCH VIỆT NAM - QUÀ TẶNG CUỘC SỐNG ĐẶC BIỆT - HOẠT HÌNH MỚI NHẤT	32:19	Vầng Trăng Cổ Tích	239,695 views	7d ago	mepz6W1TClI
+truyện cổ tích Việt Nam	5	ĐÃI QUAN ĂN DƯỚI ĐẤT | CỔ TÍCH VIỆT NAM 2026 | CỔ TÍCH VIỆT NAM HAY NHẤT | CỔ TÍCH ĐẤT VIỆT	2:12:18	Cổ Tích Đất Việt	1,747 views	6h ago	iY6-gcjiL-M
+truyện cổ tích Việt Nam	6	ANH EM THÔNG MINH | CỔ TÍCH VIỆT NAM MỚI 2026	2:33:25	Mê Cổ Tích	5,642 views	12h ago	T7ORR_Gesn0
+truyện cổ tích Việt Nam	7	GIẢ NGHÈO THỬ VỢ NGHÈO | CỔ TÍCH VIỆT NAM 2026 | CỔ TÍCH VIỆT NAM HAY NHẤT | CỔ TÍCH ĐẤT VIỆT	2:29:36	Cổ Tích Đất Việt	5,686 views	1d ago	u5RVC2VpKBc
+truyện cổ tích Việt Nam	8	SÔNG SÂU TĨNH LẶNG | Truyện Cổ Tích Việt Nam 2026 - Bài Học Cuộc Sống - Phim Hoạt Hình Mới Nhất	42:55	Bài Học Cuộc sống	2,505 views	12h ago	VRiRVgGhT3A
+truyện cổ tích Việt Nam	9	CẢ ĐỜI TIẾT KIỆM - TRUYỆN CỔ TÍCH - Truyện Cổ Tích Hay Nhất - Phim hoạt hình	14:09	Điều Kỳ Diệu	1,388,028 views	3y ago	3kRM8pQ_-7s
+truyện cổ tích Việt Nam	10	Truyện Cổ Tích Việt Nam 2026 | ƯỚC GÌ ĐƯỢC NẤY - Bài Học Cuộc Sống - Phim Hoạt Hình Mới Nhất	27:02	Bài Học Cuộc sống	99,966 views	3mo ago	zFdYrXTTHOk
+truyện cổ tích Việt Nam	11	Truyện cổ tích Việt Nam - THÁNH GIÓNG - Truyện cổ tích - Phim hoạt hình - Chuyện cổ tích	14:35	Muôn Màu Cuộc Sống	6,065,939 views	6y ago	StVtgRslWYU
+truyện cổ tích Việt Nam	12	GIẢ VỜ HIẾU THẢO - TRUYỆN CỔ TÍCH VIỆT NAM - QUÀ TẶNG CUỘC SỐNG ĐẶC BIỆT - HOẠT HÌNH MỚI NHẤT	39:21	Vầng Trăng Cổ Tích	25,925 views	2d ago	rWY2dfPAfVA
+truyện cổ tích Việt Nam	13	VƯƠNG QUỐC THUỶ TINH | The Kingdom of Glass Story | Truyện cổ tích việt nam @VietnameseFairyTales	14:17	Vietnamese Fairy Tales	1,497,400 views	5y ago	l_12xuUAnUk
+truyện cổ tích Việt Nam	14	CỔ TÍCH XIN Ở NHÀ RẮN | CỔ TÍCH VIỆT NAM | PHIM TRUYỆN CỔ TÍCH HAY NHẤT 2026 | GHIỀN CỔ TÍCH	2:32:59	Ghiền Cổ Tích	63,301 views	6d ago	WsDtcT03Ysk
+truyện cổ tích Việt Nam	15	NÔNG DÂN LƯỜI BIẾNG - Phim hoạt hình dân gian hay nhất - Truyện cổ tích - Quà tặng cuộc sống	55:06	Quà tặng cuộc sống SR	609,041 views	6mo ago	8l-SXF-LFHs
+truyện cổ tích Việt Nam	16	CÁ VÀNG CỨU CẢ LÀNG🔥CỔ TÍCH VIỆT NAM 2026🔥CỔ TÍCH HAY NHẤT🔥PHIM TRUYỆN CỔ TÍCH 2026🔥CỔ TÍCH VIỆT🔥	2:39:18	Yêu Cổ Tích	444 views	3h ago	1g9X8-2gMuQ
+truyện cổ tích Việt Nam	17	CỔ TÍCH CÂY XOÀI CỨU ĐÓI | CỔ TÍCH VIỆT NAM | PHIM TRUYỆN CỔ TÍCH HAY NHẤT 2026 | GHIỀN CỔ TÍCH	3:04:07	Ghiền Cổ Tích	57,689 views	3w ago	XZW_b3uif5Y
+truyện cổ tích Việt Nam	18	CỔ TÍCH CÂY ME CHUA | CỔ TÍCH VIỆT NAM MỚI NHẤT 2024 | PHIM CỔ TÍCH HAY NHẤT 2024 | GHIỀN CỔ TÍCH	3:07:49	Ghiền Cổ Tích	1,626,421 views	2y ago	qUm0ETTNRuw
+truyện ngụ ngôn Việt Nam	1	Cò và Cua | The Crane and The Crab in Vietnam | Truyện cổ tích việt nam @VietnameseFairyTales	7:42	Vietnamese Fairy Tales	6,266,405 views	8y ago	cbwEhur_syg
+truyện ngụ ngôn Việt Nam	2	Truyện ngụ ngôn Chú Dê Đen | Kể chuyện ngụ ngôn hay | Truyện cổ tích Việt Nam	2:15	Little & Little	227,131 views	5y ago	ZBdVt0wlxcc
+truyện ngụ ngôn Việt Nam	3	Truyện Trí Khôn Của Ta Đây ┃ Truyện ngụ ngôn Tại sao con Hổ có vằn ┃Kể chuyện dân gian Việt Nam	4:48	Truyện Cổ Tích Xưa	76,867 views	3y ago	DG5dsNERKnk
+truyện ngụ ngôn Việt Nam	4	Top truyện ngụ ngôn thâm thúy, ý nghĩa - Bài học Cuộc sống quanh ta.	1:30:50	JahJahDream	95,994 views	7y ago	gh46T5kggzk
+truyện ngụ ngôn Việt Nam	5	TRẠNG QUỲNH GIẢ NGU VÀ CÁI KẾT	1:46:44	Truyện Dân Gian Quê Mình	1,164,217 views	1y ago	oWqlvtG5OZk
+truyện ngụ ngôn Việt Nam	6	Trí khôn của ta đây | Truyện Ngụ Ngôn Việt Nam Hay Nhất Cho Bé Yêu	5:44	Kênh Thiếu Nhi - BHMEDIA	2,455,183 views	12y ago	wUMg3fLfrcg
+truyện ngụ ngôn Việt Nam	7	CON CÁ và CẦN CÂU | TRUYỆN NGỤ NGÔN VIỆT NAM | LE KIDs Official	5:48	CRAAT STUDIO OFFICIAL	3,401 views	5y ago	mCzCXVpZ0IA
+truyện ngụ ngôn Việt Nam	8	100 Câu chuyện ngụ ngôn - Nói về việc đời nhằm dẫn đến những đạo lý, kinh nghiệm sống.	1:17:16	Audiobooks - Cổ học	20,643 views	3y ago	UKhaLFxDM2o
+truyện ngụ ngôn Việt Nam	9	Late-Night Storytelling for Peace of Mind, Like Childhood Memories | Better Sleep Aid | VOVLive	1:13:49	VOV Live - Đọc Truyện	494,591 views	1y ago	_d6bXwHj0HM
+truyện ngụ ngôn Việt Nam	10	CHÚ THỎ TINH KHÔN| Truyện ngụ ngôn| Truyện cổ tích| Kể chuyện cổ tích	2:04	Little & Little	87,108 views	4y ago	48ZDhsHtE9M
+truyện ngụ ngôn Việt Nam	11	Cóc kiện trời và hai câu truyện CỔ TÍCH VIỆT NAM trước giờ ngủ cho bé | AI for kids	45:01	AI for Kids	478,038 views	1y ago	82GFoWXQAE4
+truyện ngụ ngôn Việt Nam	12	THÀNH KIẾN  |  TRUYỆN NGỤ NGÔN VIỆT NAM | LE KIDs OFFICIAL	2:17	CRAAT STUDIO OFFICIAL	208 views	5y ago	h57nG2KP7Yc
+truyện ngụ ngôn Việt Nam	13	Truyện ngụ ngôn | Giọt Nước Tí Xíu | Truyện cổ tích Việt Nam | Bài học cuộc sống	4:02	Little & Little	257,441 views	6y ago	ucDAsnQ9B9c
+truyện ngụ ngôn Việt Nam	14	SỰ TÍCH CÂY XẤU HỔ - Truyện cổ tích - Phim hoạt hình - Tổng hợp phim hoạt hình hay	27:47	Sắc Màu Cuộc Sống	2,822,233 views	4y ago	6zC9S6hlrRo
+truyện ngụ ngôn Việt Nam	15	Truyện ngụ ngôn Việt Nam: Cây Bút Chì	1:49	Tích Tắc Radio	115 views	4y ago	nj-tFbjQH5Q
+truyện ngụ ngôn Việt Nam	16	Ếch ngồi đáy giếng - Ngữ văn 7 | Hoc10	1:07	Học 1 biết 10	176,006 views	4y ago	4z8753FDc2c
+truyện ngụ ngôn Việt Nam	17	NHỮNG TRUYỆN NGỤ NGÔN HAY NHẤT CỦA AESOP _ PHẦN 1 | SÁCH NÓI | AUDIO BOOK	32:50	KỆ SÁCH của MIN	2,902 views	3y ago	leZmxp0WLqU
+truyện ngụ ngôn Việt Nam	18	Truyện ngụ ngôn Đôi Bạn Tốt | Kể chuyện ngụ ngôn hay | Truyện cổ tích Việt Nam	3:07	Little & Little	123,534 views	5y ago	x2_pHhSTssY
+truyện ngụ ngôn Việt Nam	19	Rùa và Thỏ | Truyện cổ tích việt nam	8:02	Câu chuyện cổ tích việt nam	8,743,839 views	8y ago	ghPvityad-s
+Truyện Kiều phân tích	1	TRUYỆN KIỀU (Đại Thi Hào Nguyễn Du) - Phân Tích Tác Phẩm - Văn Học Học Đường - Mưa Radio	4:27:24	Mưa Radio	104,390 views	1y ago	9cxrSASJrZA
+Truyện Kiều phân tích	2	TRUYỆN KIỀU| NGUYỄN DU| Phân Tích Truyện Kiều| Trọn Bộ| Thúy Vân - Thúy Kiều| Vietnamcogi	15:05	Việt Nam có gì?	76,230 views	6y ago	sCP5-KWc4fc
+Truyện Kiều phân tích	3	Chết cười với thầy giáo dạy toán phân tích truyện Kiều	2:53	Dòng Máu Lạc Hồng	59,230 views	8y ago	UmM8KhTvTJY
+Truyện Kiều phân tích	4	The Complete Tale of Kieu | Nguyen Du	10:38	Anh Kiệt Đọc Sách	786,206 views	1y ago	R3QzNIzqSn0
+Truyện Kiều phân tích	5	TOÀN BỘ TRUYỆN KIỀU – Nguyễn Du | 15 Năm Lưu Lạc Của Thúy Kiều Được Kể Lại Trong 34 Phút	34:46	Anh Chàng IT	564,243 views	2mo ago	VeRKluv7D8g
+Truyện Kiều phân tích	6	Analysis of The Tale of Kieu – Part 1: Thuy Kieu's Family Background	14:32	Nam Cánh Cam	3,097 views	10mo ago	FKufDO2qNVo
+Truyện Kiều phân tích	7	Với Truyện Kiều, ngôn ngữ Tiếng Việt đẹp như thế này đây! | Diễn Giả Phan Đăng	1:26:20	Diễn Giả PHAN ĐĂNG	55,482 views	9mo ago	U2Mvaz-F3Bk
+Truyện Kiều phân tích	8	Toàn bộ Truyện Kiều của Nguyễn Du trong 19 phút | Văn học Việt Nam	19:18	Bảnh Tỏn	173,590 views	1mo ago	UKPgKBoagC8
+Truyện Kiều phân tích	9	[FULL] Tóm Tắt Kim Vân Kiều Truyện | Khác Xa Truyện Kiều của Nguyễn Du???	1:34:44	Tóm Tắt Gọn	114,072 views	8mo ago	Gz0wUzSF4KQ
+Truyện Kiều phân tích	10	Yêu như Thúc Sinh - Thuý Kiều mới là yêu! | TS Bùi Trân Phượng  | Diễn giả Phan Đăng	1:07:44	Diễn Giả PHAN ĐĂNG	73,387 views	2y ago	cGE4WtEEdVk
+Truyện Kiều phân tích	11	Detailed summary of the story Kieu by the great poet Nguyen Du	14:28	Nam Cánh Cam	90,241 views	1y ago	3sIxF7ErqBk
+Truyện Kiều phân tích	12	TS Bùi Trân Phượng: Tính cách Việt Nam trong thế giới Truyện Kiều | Diễn Giả Phan Đăng	1:30:13	Diễn Giả PHAN ĐĂNG	27,788 views	9mo ago	yq0b7yvMMWM
+Truyện Kiều phân tích	13	Truyện Kiều: Giải Đáp Những Thắc Mắc Khiến Nhiều Người Hiểu Nhầm	20:00	Anh Chàng IT	44,298 views	1mo ago	LNyVzWVos-k
+Truyện Kiều phân tích	14	YÊU KIỀU | Truyện Kiều phiên bản hoạt hình - Tập 01/3 - DeeDee Animation Studio	4:40	DeeDee Animation Originals	856,967 views	6y ago	osReBaVL1jg
+Truyện Kiều phân tích	15	NHỮNG NHÂN VẬT TIÊU BIỂU CỦA TRUYỆN KIỀU - NHÀ GIÁO NGUYỄN ĐÌNH ĐẠI	56:32	NGUYỄN THỊ SƠN	165,132 views	4y ago	8clZBdb8jok
+Truyện Kiều phân tích	16	Kim Trọng đốn tim Thuý Kiều bằng 3 mũi giáp công này - TS Bùi Trân Phượng | Diễn Giả Phan Đăng	1:32:35	Diễn Giả PHAN ĐĂNG	36,275 views	1y ago	MRHF21pRfCI
+Truyện Kiều phân tích	17	The Tale of Kieu - Nguyen Du Part 1 - Ms. Nguyen Thu Hoa	47:09	Tuyensinh247 - Học trực tuyến	390,090 views	11y ago	ufy_M8Pxliw
+Truyện Kiều phân tích	18	Ghen như Hoạn Thư, phụ nữ hôm nay học được gì? | TS Bùi Trân Phượng | Diễn giả Phan Đăng	59:37	Diễn Giả PHAN ĐĂNG	66,896 views	2y ago	ekM_77GEU-Y
+truyền thuyết Việt Nam	1	SỰ TÍCH HỒ BA BỂ | Bà Lão Ăn Mày Và Đại Nạn Nhấn Chìm Cả Ngôi Làng (Phim AI 13+)	18:13	Dấu Tích Đất Việt	242,104 views	1mo ago	NOGzNccMW-o
+truyền thuyết Việt Nam	2	Người Đỗ Đầu Khoa Thi Đầu Tiên Của Nước Việt Bị Kéo Lên Từ Hồ Tây Trong Lốt Hổ	15:51	Hồ Sơ Truyền Thuyết Việt	26,424 views	1mo ago	BTpwA9FZvX8
+truyền thuyết Việt Nam	3	Cố Đô Hoa Lư: 42 Năm, 3 Cái Chết Và 99 Ngôi Mộ Giả	16:29	Hồ Sơ Truyền Thuyết Việt	89,192 views	2mo ago	bL31EnGIB3U
+truyền thuyết Việt Nam	4	Đứa Trẻ Bị Truất Ngôi Thái Tử Vì Tính Nết Của Mẹ Nó — Hai Mươi Năm Sau Nó Trèo Tường Cung Cấm	16:00	Hồ Sơ Truyền Thuyết Việt	16,325 views	1mo ago	7F3wVthpWUc
+truyền thuyết Việt Nam	5	5 Ác Thú Khét Tiếng Trong Truyền Thuyết Việt Nam 	21:25	Thỏ Đêm	815,711 views	6mo ago	edPEtbWKtOI
+truyền thuyết Việt Nam	6	Truyền Thuyết Thạch Sanh | Phim Hoạt Hình 3D Cổ Tích Việt Nam Đặc Sắc Nhất	10:26	Cổ tích Việt and Cổ Tích thời 4.0	107,551 views	8mo ago	V8GZX7air-w
+truyền thuyết Việt Nam	7	Sự Tích Yết Kiêu – Người Anh Hùng Dưới Biển | Cổ Tích Việt Nam.	11:25	Cổ Tích Diệu Kỳ	394,573 views	9mo ago	i-sMun7tnAE
+truyền thuyết Việt Nam	8	Thánh Mẫu Liễu Hạnh Là Ai? Truyền Thuyết Về 3 Lần Giáng Trần | Truyền Thuyết Việt Nam	36:32	Giấc Mơ Thứ Bảy	42,752 views	1y ago	lmFNYpZ91gc
+truyền thuyết Việt Nam	9	Sự Tích Núi Bà Đen Tây Ninh – Câu Chuyện Có Thật Về Người Con Gái Hiếu Thảo	38:50	Lịch Sử Đất Việt	439,844 views	7mo ago	P7hS8XM7ExQ
+truyền thuyết Việt Nam	10	8 TRUYỀN THUYẾT KỲ BÍ NHẤT AN GIANG | Những Câu Chuyện Huyền Bí Vùng Bảy Núi	1:01:28	Truyện Ngắn Dân Gian	56,558 views	2mo ago	E6b7T1DV9Io
+truyền thuyết Việt Nam	11	3 Cái Cây Kỳ Lạ Ở Lam Kinh — Nơi 600 Năm Không Ai Dám Chặt | Hồ Sơ Truyền Thuyết Việt	14:36	Hồ Sơ Truyền Thuyết Việt	239,904 views	2mo ago	Umb9JgEtaz4
+truyền thuyết Việt Nam	12	[Thần thoại sử Việt] - Truyền thuyết Thánh Gióng	5:43	Vạn Tích	7,929,641 views	8y ago	W7n0A0ei0h4
+truyền thuyết Việt Nam	13	TRUYỀN THUYẾT NÚI CẤM – Bí Ẩn Thiên Cấm Sơn | Ngọn Núi Linh Thiêng Bí Ẩn Nhất Miền Tây	52:47	Lịch Sử Đất Việt	104,553 views	7mo ago	YUn7WbAXYA0
+truyền thuyết Việt Nam	14	Truyền Thuyết Tứ Đại Yêu Quái Việt Nam - Lĩnh Nam Chích Quái | Tìm Hiểu Quanh Ta	12:10	TÌM HIỂU QUANH TA	598,270 views	4y ago	7vxAOPDEk-g
+truyền thuyết Việt Nam	15	Lạnh Gáy Với 4 Truyền Thuyết Đô Thị Bí Ẩn Ở Việt Nam: Số 2 CÓ THẬT Ngoài Đời??? - Top 1 Khám Phá	18:49	TOP 1 Khám Phá	689,613 views	8mo ago	gODjQ1D4Yq8
+truyền thuyết Việt Nam	16	3 Chuyện Bí Ẩn Ở Miền Bắc	15:44	Hồ Sơ Truyền Thuyết Việt	363,201 views	2mo ago	kmTavI-fzZg
+truyền thuyết Việt Nam	17	[FULL] Tóm tắt: Các triều đại phong kiến Việt Nam | Tóm tắt lịch sử Việt Nam	2:00:58	Sử Lược - Tóm Tắt Lịch Sử and Dòng Chảy Lịch Sử	2,842,015 views	2y ago	QGhQeuZqmyo

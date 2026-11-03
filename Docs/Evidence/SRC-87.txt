@@ -1,0 +1,1246 @@
+URL: https://en.wikipedia.org/wiki/The_Tale_of_Kieu
+Retrieved: 2026-11-03
+Raw: 297347 bytes, SHA-256 52a07d12f447eec0dc47464a5e2f34a16d9abc4227d3b94878d9959a543bc539
+Note: văn bản trích tự động; chỉ để kiểm chứng.
+---
+
+The Tale of Kieu - Wikipedia
+Jump to content
+Main menu
+Main menu
+move to sidebar
+hide
+		Navigation
+Main page
+Contents
+Current events
+Random article
+About Wikipedia
+Contact us
+		Contribute
+Help
+Learn to edit
+Community portal
+Recent changes
+Upload file
+Special pages
+Search
+Search
+Appearance
+Donate
+Create account
+Log in
+Personal tools
+Donate
+Create account
+Log in
+Contents
+move to sidebar
+hide
+(Top)
+1
+Background
+Toggle Background subsection
+1.1
+Depiction of sex work
+2
+Plot
+3
+English translations
+4
+Comparison with Jin Yun Qiao
+5
+Text comparisons
+Toggle Text comparisons subsection
+5.1
+Original text
+5.2
+English translations
+6
+Artistic adaptations
+7
+Notes
+8
+References
+9
+Further reading
+10
+External links
+Toggle the table of contents
+The Tale of Kieu
+17 languages
+Català
+Čeština
+Esperanto
+Español
+Suomi
+Français
+Italiano
+日本語
+한국어
+Latina
+Nederlands
+Norsk bokmål
+اردو
+Tiếng Việt
+文言
+粵語
+中文
+Edit links
+Article
+Talk
+English
+Read
+Edit
+View history
+Save
+Tools
+Tools
+move to sidebar
+hide
+		Actions
+Read
+Edit
+View history
+Save
+		General
+What links here
+Related changes
+Upload file
+Permanent link
+Page information
+Cite this page
+Get shortened URL
+Switch to legacy parser
+		Print/export
+Download as PDF
+Printable version
+		In other projects
+Wikimedia Commons
+Wikiquote
+Wikidata item
+Appearance
+move to sidebar
+hide
+From Wikipedia, the free encyclopedia
+Vietnamese epic poem
+\n","href":"./Template:Infobox_medieval_text"},"params":{"name":{"wt":"The Tale of Kiều"},"alternative title(s)":{"wt":"Truyện Kiều\n<!----------Image---------->"},"image":{"wt":"Kim Vân Kiều tân truyện.jpg"},"width":{"wt":"250px"},"caption":{"wt":"A 1932 copy of Kim Vân Kiều tân truyện published in Hanoi, is better known as Truyện Kiều (Tale of Kiều)."},"original title":{"wt":"{{langx|vi|Đoạn Trường Tân Thanh}}<br>[[Chữ Hán]]: {{Vi-nom|斷腸新聲}}"},"also known as":{"wt":"{{langx|vi|Truyện Kiều}}<br>[[Chữ Hán]]: {{Vi-nom|傳翹}}"},"author(s)":{"wt":"[[Nguyễn Du]]"},"ascribed to":{"wt":""},"compiled by":{"wt":""},"illustrated by":{"wt":""},"patron":{"wt":""},"dedicated to":{"wt":""},"audience":{"wt":""},"language":{"wt":"[[Vietnamese language|Vietnamese]]<br />(written in [[Chữ Nôm]])"},"date":{"wt":""},"date of issue":{"wt":"1820"},"provenance":{"wt":""},"state of existence":{"wt":""},"authenticity":{"wt":"remake"},"series":{"wt":""},"manuscript(s)":{"wt":""},"first printed edition":{"wt":"<!----------Form and content---------->"},"verse form":{"wt":"[[lục bát]] (6/8)"},"length":{"wt":"3,254 verses"},"illustration(s)":{"wt":""},"genre":{"wt":"[[epic poem]]"},"subject":{"wt":""},"setting":{"wt":""},"period covered":{"wt":""},"personages":{"wt":"Thúy Kiều"},"personages (long list)":{"wt":""},"sources":{"wt":"[[Jin Yun Qiao]]"},"below":{"wt":""}},"i":0}}]}'>
+The Tale of Kiều
+Truyện Kiều
+A 1932 copy of Kim Vân Kiều tân truyện published in Hanoi, is better known as Truyện Kiều (Tale of Kiều).
+Original title
+Vietnamese
+: 
+Đoạn Trường Tân Thanh
+Chữ Hán
+: 
+斷腸新聲
+Also known as
+Vietnamese
+: 
+Truyện Kiều
+Chữ Hán
+: 
+傳翹
+Author(s)
+Nguyễn Du
+Language
+Vietnamese
+(written in 
+Chữ Nôm
+)
+Date of issue
+1820
+Authenticity
+remake
+Genre
+epic poem
+Verse form
+lục bát
+ (6/8)
+Length
+3,254 verses
+Personages
+Thúy Kiều
+Sources
+Jin Yun Qiao
+This article contains 
+Vietnamese
+ text.
+ Without proper 
+rendering support
+, you may see 
+question marks, boxes, or other symbols
+instead of 
+Vietnamese scripts
+.
+The Tale of Kiều
+ is an 
+epic
+poem
+ in 
+Vietnamese
+ written by 
+Nguyễn Du
+ (1765–1820), well known in 
+Vietnamese literature
+.
+[
+1
+]
+[
+2
+]
+[
+3
+]
+[
+4
+]
+ The original title in Vietnamese is 
+Đoạn Trường Tân Thanh
+ (
+斷腸新聲
+, "A New Cry From a Broken Heart"), but it is better known as 
+Truyện Kiều
+ (
+傳翹
+, 
+IPA:
+[
+t͡ɕwiən˧˨ʔ
+kiəw˨˩
+]
+ⓘ
+, lit. "Tale of Kiều").
+In 3,254 verses, written in 
+lục bát
+ ("six–eight") meter, the poem recounts the life, trials and tribulations of Thúy Kiều, a beautiful and talented young woman, who has to sacrifice herself to save her family. To save her father and younger brother from prison, she sells herself into marriage with a middle-aged man, not knowing that he is a 
+pimp
+, and is 
+forced into prostitution
+. While modern interpretations vary, some post-colonial writers have interpreted it as a critical, allegorical reflection on the rise of the 
+Nguyễn dynasty
+.
+[
+5
+]
+The work is famous for its humane meaning and was translated into 20 languages, such as English, French, Japanese, and Korean.
+[
+6
+]
+Background
+[
+edit
+]
+Illustration of Thúy Kiều meeting Kim Trọng (19th century painting)
+1894 Royal Manuscript of "Truyện Kiều".
+Nguyễn Du made use of the plot of a seventeenth-century Chinese novel, 
+Jīn Yún Qiào
+ (
+Chinese
+:
+金雲翹
+), known in Vietnamese pronunciation of Chinese characters as 
+Kim Vân Kiều
+. The original, written by an unknown writer under the 
+pseudonym
+Qīngxīn Cáirén
+ (
+Chinese
+:
+青心才人
+ "Pure-Hearted Man of Talent"), was a straightforward romance, but Nguyễn Du chose it to convey the social and political upheavals at the end of the 18th century in Vietnam.
+[
+7
+]
+Vietnam at that time was ruled nominally by the 300-year-old 
+Lê dynasty
+, but real power rested in the 
+Trịnh lords
+ in the north and the 
+Nguyễn lords
+ in the south. While the Trịnh and the Nguyễn were fighting against each other, the 
+Tây Sơn rebels
+ overthrew both the Nguyễn and then the Trịnh over the span of a decade. Nguyễn Du was loyal to the Lê Dynasty and hoped for the return of the Lê emperor. In 1802 the Nguyễn lord Nguyễn Ánh conquered all of Vietnam forming the new 
+Nguyễn dynasty
+. Nguyễn Ánh, now Emperor 
+Gia Long
+, summoned Nguyễn Du to join the new government and, with some reluctance, he did so. Nguyễn Du's situation in terms of conflicting loyalties between the previous Lê king and the current Nguyễn emperor is partially analogous to the situation of the main character in 
+The Tale of Kiều
+ who submitted to circumstances but her heart longed for her first love.
+Depiction of sex work
+[
+edit
+]
+Main article: 
+Prostitution in Vietnam §
+Đại Việt period
+It is believed that 
+The Tale of 
+Kiều
+ contains the earliest depiction or mention of 
+sex work in Vietnam
+. The poem depicts a form of sex work that resembles 
+Chinese courtesan culture
+. Although the poem is fictional, it reveals a view of sex work in 19th century Vietnam as a kind of performative and 
+affective
+, not simply sexual, labor.
+[
+8
+]
+Plot
+[
+edit
+]
+Painting depicting scenes of Thúy Kiều and Thúy Vân in Tết Thanh Minh (
+Qingming Festival
+)
+A painting depicting a scene from The Tale of Kieu at the 
+Independence Palace
+The story takes place during the reign of the 
+Jiajing Emperor
+ in 
+Ming China
+.
+[
+9
+]
+ The entire plot in the Tale of Kiều spans over fifteen years. At the beginning of the story, set in 
+Peking
+, 
+Vương Thuý Kiều
+—a beautiful and educated girl—visits her ancestors' graves with her younger sister Thuý Vân (
+王翠雲
+) and brother Vương Quan (
+王觀
+). On the way, she identifies with the grave of a dead performer—Đạm Tiên (
+淡仙
+), who was said to be as beautiful and talented as she is but lived a life full of grief. There, she meets and later promises to marry Kim Trọng (
+金重
+), a young and promising scholar, but their marriage is delayed because Trọng has to go back home to mourn his uncle for half a year.
+During that time misfortune begins to befall Kiều. Her family is framed by a silk dealer and has all their wealth taken away by the government: her father and brother are facing imprisonment. Kiều decides to sell herself to Scholar Mã (Mã giám sinh; 
+馬監生
+) to free her family, while asking Thúy Vân to fulfil the marital promise with Trọng. Mã turns out to be a pimp who is in charge of finding girls for a 
+brothel
+ run by Madam Tú (Tú Bà; 
+秀婆
+). He rapes Kiều and takes her back to the brothel in Lin-Tzu (modern day Xindian in 
+Shandong
+), but she refuses to serve any guests and attempts to commit suicide when she is forced to do so. Madam Tú concocts a plan to crush Kiều's dignity by hiring Sở Khanh, a playboy and con artist, to meet Kiều and coerce her into eloping with him, and then lead her to Tú. With nothing left to hold on to, Kiều finally submits and becomes a prostitute. Kiều's beauty attracts many men, including Student Thúc (Thúc Sinh; 
+束生
+), who uses his wealth to buy Kiều out of the brothel and marry her, although he already has a wife named Lady Hoạn (Hoạn Thư; 
+宦姐
+), who is the daughter of prime minister Hoạn. Upon learning of this, Hoạn burns up with jealousy and secretly tells her henchmen to kidnap and force Kiều to become a slave in her house when Thúc is on the way to visit her. Thúc is shocked at the sight of Kiều as a slave, but never dares to reach out to her in front of his first wife.
+Kiều runs away from the estate, stealing some valuable decorations on the altar in the process. She goes to a Buddhist temple, where nun Giác Duyên (
+覺緣
+) graciously accepts her. However, after realizing that Kiều is carrying stolen property, Giác Duyên sends Kiều to Madam Bạc's (Tú Bạc; 
+薄婆
+), whom Giác Duyên thinks Kiều will be safe with. However, it turns out that Madam Bạc runs a brothel, so Kiều gets tricked into the brothel again where she meets 
+Từ Hải
+, leader of a revolutionany army. Từ Hải and Kiều get married and live together for five years, together reigning over a temporary kingdom. Later tricked by 
+Hồ Tôn Hiến
+, Kiều convinces her husband to surrender all in favor of amnesty. This eventually leads to the invasion of Từ Hải's kingdom, and the death of Từ Hải himself. Mesmerized by Kiều's beauty, Hồ Tôn Hiến forces her to perform in his victory banquet, where he falls in love with her. To avoid bad rumors, he hurriedly marries Kiều off to a local official. Feeling devastated, she throws herself into the 
+Qiantang River
+. Once again, Giác Duyên saves her, as she knew about Kiều's fate when she consulted with Tam Hợp, who is believed to be able to see into the future, long ago. Meanwhile, Kim Trọng, Kiều's first love, becomes an official and provides housing for Kiều's parents. He has been searching for Kiều, and eventually finds her with the Buddhist nun Giác Duyên. Kiều is reunited with her first love and her family, thus ending her cycle of bad karma. She is married to Kim Trọng, but refuses to have a physical relationship with him, finally honoring all her vows of young age.
+English translations
+[
+edit
+]
+There have been at least five English translations of the work in the last half century. 
+Kim Van Kieu
+[
+10
+]
+ by Lê Xuân Thuy, presenting the work in the form of a 
+novelette
+, was widely available in Vietnam in the 1960s. 
+The Tale of Kiều
+, a scholarly annotated blank verse version by 
+Huỳnh Sanh Thông
+ (1926–2008), was first published in the US in 1983.
+[
+11
+]
+ In 2008, a translation by Arno Abbey, based on the French translation by 
+Nguyễn Khắc Viện
+ (1913–1997), was published in the US.
+[
+12
+]
+There have also been two verse translations in recent years. One of these, another bilingual edition called simply 
+Kiều
+ published by 
+Thế Giới Publishers
+, 
+Hanoi
+, in 1994, with a verse translation by Michael Counsell
+[
+13
+]
+ (born 1935), is currently the English version most widely available in Vietnam itself, and the English version alone, called 
+Kieu, The Tale of a Beautiful and Talented Girl, by Nguyễn Du
+, is now available worldwide. A second verse translation, 
+The Kim Vân Kiều of Nguyễn Du (1765–1820)
+, by Vladislav Zhukov (born 1941), was published by Pandanus books in 2004.
+[
+14
+]
+[
+a
+]
+A new translation by Timothy Allen of the opening section of the poem was awarded one of 
+The Times
+Stephen Spender
+ prizes for Poetry Translation
+[
+15
+]
+ in 2008; further extracts from Allen's translation have appeared in 
+Cosmopolis
+,
+[
+16
+]
+ (the Summer 2009 edition of 
+Poetry Review
+.
+[
+17
+]
+) and in 
+Transplants
+, the Spring 2010 edition of 
+Modern Poetry in Translation
+.
+[
+18
+]
+ Allen's translation was published in its entirety in 2019 as 
+The Song of Kieu
+.
+[
+19
+]
+An English translation by Dương Tường, which took more than two years, was published in 2020 by Nhã Nam.
+[
+20
+]
+ In 2021, a translation by twenty-year-old Nguyễn Bình from the Vietnamese into 
+heroic couplets
+ was published by the 
+Vietnamese Writers' Association Publishing House
+. A student pursuing an 
+astronomy
+ degree in the United States, Bình cited 
+homesickness
+ as a motivation for the translation and cited being influenced by English translations of Greco-Roman epics by 
+Alexander Pope
+ and 
+John Dryden
+.
+[
+21
+]
+[
+22
+]
+ In January 2022, the translation won first prize in the Young Authors' Award of the Vietnamese Writers' Association in the Translation category.
+[
+23
+]
+Comparison with Jin Yun Qiao
+[
+edit
+]
+The Tale of Kiều
+ adapted the Chinese novel 
+Jin Yun Qiao
+ into Vietnamese 
+lục bát
+ verses. Thus, there has been many works that compare the two in both Vietnamese and Chinese. The first person to do the work is 
+Đào Duy Anh
+, who wrote in his book:
+[
+24
+]
+ "Nguyễn Du preserved the Chinese story without cutting or adding anything. But the original is redundant, detailed, presented in a simple way, while Nguyễn Du calculated and rearranged [the story] to be more organized and coherent." Researcher Phạm Đan Quế said: "...Nguyễn Du's story, characters, order of events, morality, philosophy and even details are mostly from the original by Qingxin-caizi. However, he selected main events and cut redundant parts, and sometime summarized long paragraphs into a few sentences. The main different is that: the events in Jin Yun Qiao are analytical, while [the events] in Tale of Kiều are organic [...] Through comparisons, we can see that Nguyễn Du preserved the order of events from the original story. However he cut the entirety of chapter 5 and 6, and instead scatter them between previous chapters. It's worth noting that Nguyễn Du told chapter 20, which is about the reunion with Kim Trọng, in 526 sentences, equal to 1/6 of the work." However Nguyễn Hữu Sơn noted that what Đào and Phạm believed to be "redundant" in 
+Jin Yun Qiao
+ is actually its strong point, as prose requires different storytelling technique from rhymed poetry. He also believes that the Tale of Kiều is more emotional than the original.
+[
+25
+]
+Text comparisons
+[
+edit
+]
+The original text was written in Vietnamese using the vernacular 
+chữ Nôm
+ script. Below are the first six lines of the prologue written in modern 
+Vietnamese alphabet
+ and several translations into English.
+Original text
+[
+edit
+]
+Recitation of the first six lines of 
+The Tale of Kieu
+Problems playing this file? See 
+media help
+.
+The first six lines of the prologue.
+[
+26
+]
+1)
+𤾓
+Trăm
+𢆥
+năm
+𥪞
+trong
+𡎝
+cõi
+𠊛
+người
+些，
+ta,
+𤾓
+𢆥
+𥪞
+𡎝
+𠊛
+些，
+Trăm năm trong cõi người ta,
+A hundred years in the realm of humanity,
+2)
+𡨸
+Chữ
+才
+tài
+𡨸
+chữ
+命
+mệnh
+窖
+khéo
+𱺵
+là
+恄
+ghét
+𠑬。
+nhau.
+𡨸
+才
+𡨸
+命
+窖
+𱺵
+恄
+𠑬。
+Chữ tài chữ mệnh khéo là ghét nhau.
+Talent and destiny resent each other.
+3)
+𣦰
+Trải
+戈
+qua
+𠬠
+một
+局
+cuộc
+𣷭
+bể
+𪳫，
+dâu,
+𣦰
+戈
+𠬠
+局
+𣷭
+𪳫，
+Trải qua một cuộc bể dâu,
+The sea turning into the mulberry fields,
+4)
+仍
+Những
+調
+điều
+𪱯
+trông
+𧡊
+thấy
+𦓡
+mà
+𤴬
+đau
+疸
+đớn
+𢚸。
+lòng.
+[
+b
+]
+仍
+調
+𪱯
+𧡊
+𦓡
+𤴬
+疸
+𢚸。
+Những điều trông thấy mà đau đớn lòng.
+All of these deeds seen, brings pain to your heart.
+5)
+𡆗
+Lạ
+咦
+gì
+彼
+bỉ
+嗇
+sắc
+斯
+tư
+豐，
+phong,
+𡆗
+咦
+彼
+嗇
+斯
+豐，
+Lạ gì bỉ sắc tư phong,
+It's not strange that we cannot have it both ways,
+6)
+𡗶
+Trời
+𩇢
+xanh
+悁
+quen
+𠑉
+thói
+𦟐
+má
+紅
+hồng
+𢱏
+đánh
+慳。
+ghen.
+[
+c
+]
+𡗶
+𩇢
+悁
+𠑉
+𦟐
+紅
+𢱏
+慳。
+Trời xanh quen thói má hồng đánh ghen.
+Being jealous of the beauty is the blue sky's habit.
+English translations
+[
+edit
+]
+From Lê Xuân Thuy's 
+Kim Vân Kiều
+:
+[
+27
+]
+Within the span of hundred years of human existence,
+what a bitter struggle is waged between genius and destiny!
+How many harrowing events have occurred while mulberries cover the conquered sea!
+Rich in beauty, unlucky in life!
+Strange indeed, but little wonder,
+since casting hatred upon rosy cheeks is a habit of the 
+Blue Sky
+.
+Blank verse
+ translation by Huỳnh Sanh Thông (1983):
+[
+28
+]
+A hundred years—in this life span on earth,
+talent and destiny are apt to feud.
+You must go through a play of ebb and flow
+and watch such things as make you sick at heart.
+Is it so strange that losses balance gains?
+Blue Heaven's wont to strike a rose from spite.
+English translation by Michael Counsell (1994):
+[
+29
+]
+What tragedies take place
+within each circling space of years!
+'Rich in good looks' appears
+to mean poor luck and tears of woe;
+which may sound strange, I know,
+but is not really so, I swear,
+since Heaven everywhere
+seems jealous of the fair of face.
+English translation by Vladislav Zhukov (2004):
+[
+30
+]
+Were full five-score the years allotted to born man,
+How oft his qualities might yield within that span to fate forlorn!
+In time the mulberry reclaims the sunk sea-bourn,
+And what the gliding eye may first find fair weighs mournful on the heart.
+Uncanny? Nay—lack ever proved glut's counterpart,
+And mindful are the gods on rosy cheeks to dart celestial spite...
+English translation by Phan Huy MPH (2010):
+In the hundred-year span of a human life,
+Talent and fate are always apt to strife.
+Through experience of a harrowing change,
+What we witnessed filled our hearts with tearing pain.
+‘Tis not a wonder that Heaven gives then takes,
+And with the fair sex He used to be jealous.
+English translation by Timothy Allen (2019):
+It's an old story: good luck and good looks 
+don't always mix. 
+Tragedy is circular and infinite. 
+The plain never believe it, 
+but good-looking people meet with hard times too. 
+It's true. 
+Our ending is inevitable: 
+long years betray the beautiful.
+Heroic couplet
+ translation by Nguyễn Bình (2021):
+[
+31
+]
+A hundred years alive in Man's demesne, 
+'Tween Fate and Talent hatred seems to reign. 
+Of oceans changed to various berry plains, 
+The sight imbues the heart with cruel pains. 
+It is not strange that no one's rich in all, 
+That rosy cheeks cause envious Heav'n to brawl.
+English translation by Vuong Thanh (2022):
+Within a hundred-year lifespan in this earthly world, 
+Genius and Destiny have a tendency to oppose each other.
+A turbulent mulberry-field-covered-by-sea period had passed.
+The things that we saw still deeply pain our hearts.
+It’s not strange that beauty may beget misery.
+The jealous gods tend to heap spites on rosy-cheeked beauties.
+Artistic adaptations
+[
+edit
+]
+Recitation of a portion of the poem from a 1931 recording.
+A pamphlet for the 1924 film 
+Kim Vân Kiều
+ (金雲翹).
+A scene from the film 
+Kim Vân Kiều
+ (金雲翹) in 1924.
+As an integral part of Vietnamese literature for 200 years, 
+The Tale of Kiều
+ had been the inspiration for numerous works. The poem had been adapted into numerous other art forms, including 
+cải lương
+, 
+chèo
+, pantomime and Western-style operas.
+[
+32
+]
+The first theatrical film created in Vietnam, in 1924, was 
+Kim Vân Kiều
+[
+vi
+]
+. The film followed closely the plot of the poem. The 30 or so actors in the film were 
+traditional opera
+ performers, and so the film was not a critical or commercial success.
+[
+33
+]
+The musician 
+Phạm Duy
+ adapted 
+The Tale of Kiều
+ into an epic song cycle entitled 
+Minh họa Kiều
+ ("Illustrating Kieu") in 1997.
+The Tale of Kieu
+ was the inspiration for the 2007 movie 
+Saigon Eclipse
+, which moved the storyline into a modern Vietnamese setting with a modern-day immigrant Kiều working in the massage parlor industry in San Francisco's Mission District to support her family back in Vietnam. Additionally, Burton Wolfe directed a musical adaptation which premiered September 10, 2010 in Houston.
+[
+34
+]
+Trịnh Thăng Bình
+[
+vi
+]
+'s 2020 music video entitled 
+Bức bình phong
+ ("
+Folding screen
+") is set in a researcher of ancient works living in modern times, while reading The Tale of Kiều, happened to be lost in Wang Cuiqiao's timeline.
+[
+35
+]
+A film released in April 2021, entitled 
+Kiều
+[
+vi
+]
+, generated controversies when it released its first teaser clip in September 2020. At issue was the use of the modern Latin-based 
+Vietnamese alphabet
+ in signage in a film based on a poem written in 
+chữ Nôm
+ and set in 
+Ming China
+.
+[
+36
+]
+ Near the official premiere date, the film has been evaluated as a disaster, "ruined" 
+The Tale of Kieu
+.
+[
+37
+]
+[
+38
+]
+ The film performed poorly at the box office, grossing only 
+VND
+ 2,696,659,000 (USD 107,444) and later turned into a web film.
+[
+39
+]
+[
+40
+]
+Notes
+[
+edit
+]
+↑
+Zhukov's patronymic is sometimes incorrectly given as 'Borisovich'. His full and correct name is Vladislav Vitalyevich Zhukov.
+↑
+In older publications, 
+mà
+𦓡
+ is written as 
+đã
+㐌
+ instead.
+↑
+In older publications, 
+thói
+𠑉
+ is written as 
+với
+貝
+ instead.
+References
+[
+edit
+]
+↑
+Huỳnh Sanh Thông (1983). 
+The Tale of Kieu: A Bilingual Edition of Nguyen Du's Truyen Kieu
+. Yale University Press. p.
+xx. 
+ISBN
+0300040512
+. 
+A perfect example of the long narrative poem in six-eight verse, it has also stood unchallenged since its publication and dissemination in the second decade of the nineteenth century as the supreme masterwork of Vietnamese literature.
+↑
+John Balaban. 
+"Vietnamese literature"
+. Encyclopedia Britannica
+. Retrieved 
+25 September
+ 2020
+. 
+Perhaps the greatest of these statesmen-poets was Nguyen Du in the 19th century. His Truyen Kieu (The Tale of Kieu), or Kim Van Kieu, is generally considered the pinnacle of Vietnamese literature.
+↑
+"An Introduction to Truyện Kiều - An electronic version"
+. 
+Nôm Foundation
+. Retrieved 
+26 September
+ 2020
+. 
+The Truyện Kiều, The Story of Kiều, by Nguyễn Du (1765-1820) is the great classical poem of Vietnam.
+↑
+Hoàng Nhật (7 June 2020). 
+"Nguyễn Du và Truyện Kiều: Từ những điều trông thấy đến những điều mơ ước"
+. 
+Kinh tế & Đô thị
+ (in Vietnamese). People's Committee of Hanoi
+. Retrieved 
+26 September
+ 2020
+. 
+Cho đến nay, trong văn học Việt Nam chưa có ai sánh được với Nguyễn Du và Truyện Kiều. [As of now, in Vietnamese literature nobody can compare to Nguyễn Du and 
+The Tale of Kieu
+.]
+↑
+Patricia M. Pelley 
+Postcolonial Vietnam: New Histories of the National Past
+ 2002 Page 126 "Many postcolonial critics who focused on the 
+masterpiece
+ of Vietnamese literature — Nguyễn Du's narrative poem The Tale of Kiều — were tempted to interpret it as a critical, allegorical reflection on the rise of the Nguyễn dynasty."
+↑
+"The translation of Kieu, an expedition into Vietnam's literature"
+. 
+THE VOICE OF VIETNAM
+. 15 August 2015
+. Retrieved 
+29 January
+ 2025
+.
+↑
+"Tale of Kieu"
+. 
+Southeast Asia Library Group (SEALG)
+. 28 March 2013.
+↑
+Hoang, Kimberly Kay (2011). 
+New Economies of Sex and Intimacy in Vietnam
+ (PhD). University of California, Berkeley. pp.
+16–
+19.
+↑
+Nguyễn Du (1983). 
+The Tale of Kieu: A Bilingual Edition of Nguyen Du's Truyen Kieu
+. Translated by Huỳnh Sanh Thông. Yale University Press. p.
+3. 
+ISBN
+0300040512
+. 
+Lines 9-10: Under the Jia-ching reign when Ming held sway,/ all lived at peace—both capitals stood strong.
+↑
+Kim Van Kieu
+ (
+ISBN
+1-59654-350-7
+) is an annotated prose translation, comprising 27 chapters and an epilogue, by Le-Xuan-Thuy, first published in Saigon in 1964 and reprinted by Silk Pagoda in 2006
+↑
+Nguyễn, Du
+; 
+Huỳnh, Sanh Thông
+ (1983). 
+The Tale of Kieu
+. Yale University Press. 
+ISBN
+978-0-300-04051-7
+.
+↑
+Abbey, Arno (2008). 
+Kieu: An English Version Adapted from Nguyen Khac Vien's French Translation
+. AuthorHouse. 
+ISBN
+978-1-4343-8684-7
+.
+↑
+Michael Counsell's personal site
+↑
+Zhukov, Vladislav (2004). 
+The Kim Van Kieu
+. Pandanus Books, Research School of Pacific and Asian Studies, Australian National University. 
+ISBN
+1-74076-127-8
+.
+↑
+"Timothy Allen's version of the opening sixty lines, alongside the Vietnamese original"
+.
+↑
+"Poetry Review for Summer 2009, containing extract from 
+Kiều
+"
+. Archived from 
+the original
+ on 28 June 2009.
+↑
+"Poetry Review home page"
+.
+↑
+"The 
+Transplants
+ edition of 
+Modern Poetry in Translation
+"
+.
+[
+dead link
+]
+↑
+Kaye, David (27 March 2019). 
+"From Playing Around To A Penguin Classic: Tim Allen's The Song of Kiều"
+. 
+Vietcetera
+. Retrieved 
+13 January
+ 2022
+.
+↑
+"Veteran translator releases English version of Kiều"
+. 
+Vietnamnews
+. 30 March 2020
+. Retrieved 
+22 October
+ 2022
+.
+↑
+Trang Anh. 
+"Tái hiện vẻ đẹp thi ca của Truyện Kiều bằng tiếng Anh"
+. Nhân Dân
+. Retrieved 
+9 January
+ 2022
+.
+↑
+"Dịch giả tuổi 20 chuyển ngữ "Truyện Kiều" sang tiếng Anh"
+. 
+An Ninh Thủ Đô
+. 21 December 2021
+. Retrieved 
+9 January
+ 2022
+.
+↑
+"Dịch giả chuyển ngữ Truyện Kiều nhận giải Tác giả trẻ của Hội Nhà văn"
+. 
+Thanh Niên
+. 7 January 2022
+. Retrieved 
+9 January
+ 2022
+.
+↑
+Đào Duy Anh (1943). 
+"Khảo luận về Kim Vân Kiều (Examining Jin Yun Qiao/Kim Vân Kiều)"
+.
+↑
+Nguyễn Hữu Sơn (2005). 
+"So sánh Truyện Kiều với Kim Vân Kiều truyện (Comparing the Tale of Kiều with the Tale of Jin Yun Qiao)"
+.
+↑
+"Tale of Kiều version 1902"
+. Vietnamese Nôm Preservation Foundation
+. Retrieved 
+6 November
+ 2012
+.
+↑
+Lê, Xuân Thuy (1968). 
+Kim Vân Kiều, Second Edition
+. p.
+19.
+↑
+Huỳnh Sanh Thông (1983). 
+The Tale of Kieu: A Bilingual Edition of Nguyen Du's Truyen Kieu
+. Yale University Press.
+↑
+Counsell, Michael (2013). 
+Kieu by Nguyen Du
+. Amazon. 
+ISBN
+9781482617269
+.
+↑
+Zhukov, Vladislav (2004). 
+The Kim Vân Kiều of Nguyen Du (1765–1820)
+. Pandanus Books.
+↑
+Nguyễn Bình (2021). 
+The Tale of Kiều: A New Cry of Heart-Rending Pain
+. Writers' Association Publishing House.
+↑
+"Vietnam National Drama Theatre stages The Tale of Kieu"
+. 
+Hanoi Times
+. Hanoi People's Committee
+. Retrieved 
+25 September
+ 2020
+.
+↑
+Băng Nữ Tuyết (30 July 2011). 
+"Đưa "Truyện Kiều" lên phim"
+[
+Putting Kieu on Film
+]
+. 
+Thanh Niên
+ (in Vietnamese)
+. Retrieved 
+25 September
+ 2020
+.
+↑
+"Webpage of the musical version of 
+The Tale of Kieu
+"
+. 
+taleofkieu
+. Archived from 
+the original
+ on 3 June 2010.
+↑
+"Trịnh Thăng Bình làm Sở Khanh trong MV mới, say đắm "nàng Kiều" Helly Tống"
+. 
+VOV.VN
+ (in Vietnamese). 16 December 2020
+. Retrieved 
+10 May
+ 2021
+.
+↑
+Đình Dy (26 September 2020). 
+"Phim dựa theo Truyện Kiều có cảnh dùng chữ quốc ngữ: Nhà sản xuất nói gì?"
+[
+Film based on The Tale of Kieu has a scene with 
+quốc ngữ
+: What do the producers say?
+]
+. 
+Lao Động
+ (in Vietnamese)
+. Retrieved 
+26 September
+ 2020
+.
+↑
+Ly, Mỵ (9 April 2021). 
+"Đừng khóc Nguyễn Du bằng một bộ phim dở tệ"
+[
+Don't cry for Nguyễn Du with a bad film
+]
+. 
+Tuổi Trẻ Online
+ (in Vietnamese)
+. Retrieved 
+28 April
+ 2021
+.
+↑
+Hoàng, Phượng (9 April 2021). 
+"
+'Kiều' - biến tấu thảm họa với câu chuyện tình tay ba sống sượng"
+. 
+zingnews.vn
+. Retrieved 
+28 April
+ 2021
+.
+↑
+VnExpress. 
+"Phim 'Kiều' lỗ"
+. 
+vnexpress.net
+ (in Vietnamese)
+. Retrieved 
+12 May
+ 2021
+.
+↑
+"Phim "Kiều" thua lỗ nặng nề phải chuyển sang chiếu online, Mai Thu Huyền: "Tôi rất buồn"
+"
+. 
+YAN
+ (in Vietnamese). 28 April 2021
+. Retrieved 
+12 May
+ 2021
+.
+Sources
+Renowned Vietnamese Intellectuals prior to the 20th Century
+ (essay on Nguyễn Du by the Vietnamese historian Nguyen Khac) published by The Gioi Publishers, 2004.
+Further reading
+[
+edit
+]
+Conrad Schirokauer (2011) Reading and Teaching The Tale of Kieu in 
+Finding Wisdom in East Asian Classics
+ by Theodore de Bary 
+ISBN
+9780231153973
+External links
+[
+edit
+]
+Wikiquote has quotations related to 
+The Tale of Kieu
+.
+Wikimedia Commons has media related to 
+The Tale of Kieu
+.
+Truyện Kiều – An electronic version
+, Vietnamese Nôm Preservation Foundation, including editions of 1866, 1870, 1871, 1872, and 1902.
+Kim Vân Kiều tân truyện
+, a royal manuscript from 1894, with annotations by 
+Paul Pelliot
+, 
+British Library
+ Or. 14844, digitized at the Library of Congress website.
+Authority control databases
+International
+VIAF
+Other
+Open Library
+Retrieved from "
+https://en.wikipedia.org/w/index.php?title=The_Tale_of_Kieu&oldid=1354053086
+"
+Categories
+: 
+19th-century poems
+Vietnamese poems
+Epic poems
+Hidden categories: 
+Articles with short description
+Short description is different from Wikidata
+Use dmy dates from November 2021
+Articles containing Vietnamese-language text
+Pages using the Phonos extension
+Pages with Vietnamese IPA
+Pages including recorded pronunciations
+CS1 Vietnamese-language sources (vi)
+Articles containing Chinese-language text
+All articles with dead external links
+Articles with dead external links from December 2016
+Articles with hAudio microformats
+Commons category link from Wikidata
+ This page was last edited on 14 May 2026, at 01:18
+ (UTC)
+.
+Page was rendered with 
+Parsoid
+.
+Text is available under the 
+Creative Commons Attribution-ShareAlike 4.0 License
+;
+additional terms may apply. By using this site, you agree to the 
+Terms of Use
+ and 
+Privacy Policy
+. Wikipedia® is a registered trademark of the 
+Wikimedia Foundation, Inc.
+, a non-profit organization.
+Privacy policy
+About Wikipedia
+Disclaimers
+Contact Wikipedia
+Legal & safety contacts
+Code of Conduct
+Developers
+Statistics
+Cookie statement
+Mobile view
+Search
+Search
+Toggle the table of contents
+The Tale of Kieu
+17 languages
+Add topic
