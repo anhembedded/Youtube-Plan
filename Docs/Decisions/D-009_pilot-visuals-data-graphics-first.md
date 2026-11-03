@@ -27,6 +27,13 @@ CAM-2 và CAM-3 cần toạ độ mà ta chưa có (xem [Clip-Spec §2](../Proje
 - **Tùy chọn:** ảnh chụp màn hình Earth Studio ở vài góc khác (cùng vùng), và tối đa vài ảnh AI kiểu minh họa nghệ thuật, chỉ khi owner duyệt công cụ. CAM-2 và CAM-3 giữ làm tùy chọn khi owner có thời gian.
 - **Cách giảm đơn điệu:** hiện từng sự kiện theo lời đọc, phóng to chậm vào đoạn đang nói, cắt giữa các đồ họa; không để một hình đứng yên quá lâu. Đây là giả thuyết, đo bằng biểu đồ giữ chân của pilot.
 
+## 3a. Video do AI tạo (bổ sung 2026-11-03)
+Owner hỏi có dùng video AI (mỗi clip khoảng 10 giây) cho CAM-2 và CAM-3 không. Đánh giá:
+- **Không dùng cho cảnh địa điểm hay tuyến chạy.** Video AI bịa địa hình; với một địa điểm có thật, đó là hình ảnh không có thật. Trang SRC-6 yêu cầu khai báo nội dung tạo ra cảnh trông như thật nhưng không xảy ra, và liệt kê "một mô tả chân thực về thời tiết đang tiến về một thành phố thật nhưng chưa từng xảy ra" là ví dụ phải khai báo. Clip Earth Studio là dữ liệu vệ tinh thật; hai thứ không thay thế nhau.
+- **Chất lượng:** 10 giây mỗi clip nghĩa là hàng chục clip cho vài phút hình; khó giữ nhất quán, tốn thời gian và tiền (công cụ cần owner duyệt).
+- **Chỉ có thể dùng** làm hình nền không gian trừu tượng (mưa trên đá, mây), kiểu minh họa không giả như thật, tối đa vài clip lặp; khai báo nhãn AI theo câu hỏi thật của Studio (S-5 §2).
+- **Cách tạo chuyển động mà không cần AI:** hiện từng mốc của đồ họa theo lời đọc, phóng to chậm vào đoạn đang nói, và dùng ảnh chụp màn hình Earth Studio ở vài góc khác (cùng vùng) với chuyển động chậm trong DaVinci.
+
 ## 4. Consequences
 - Brief PB-9 đổi trạng thái và bảng hình ảnh ở [Pilot brief §4](../Project-Management/Initiation-phase/De-risk/Pilot-Brief.md) được cập nhật.
 - Nếu biểu đồ giữ chân cho thấy tụt ở các đoạn chỉ có đồ họa, thêm clip hoặc ảnh (cần duyệt công cụ) ở video sau.
