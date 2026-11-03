@@ -33,7 +33,7 @@ gantt
     EPIC-001C1 Pilot Dossier & Fact Freeze:active,      c1, 2026-11-02, 1d
     EPIC-001C2 Script & Voiceover Spike   :active,      c2, after c1, 1d
     EPIC-001C3 3D Map & Visual Spike      :active,      c3, after c2, 1d
-    EPIC-001C5 Pilot brief va doi chieu S-2:         c5, after c3, 1d
+    EPIC-001C5 Pilot brief va doi chieu S-2:active,   c5, after c3, 1d
     EPIC-001C4 Assembly & Timebox Audit   :active,    c4, after c5, 1d
     Gate 3 approval                       :milestone, g3, after c4, 0d
 
@@ -56,7 +56,7 @@ gantt
 | [EPIC-001C1](incomplete/EPIC-001C1_pilot-dossier-fact.md) | De-risk — Bảng dữ kiện có nguồn vụ Bạch Ngân (Spike S-1 v3) | `claude/great-albattani-6cukhy` | 🔴 | 🟡 In progress (mở lại) | — |
 | [EPIC-001C2](incomplete/EPIC-001C2_pilot-script-voice.md) | De-risk — Kịch bản 3 hồi & Thuyết minh (Spike S-2) | `claude/great-albattani-6cukhy` | 🔴 | 🟡 In progress (mở lại) | — |
 | [EPIC-001C3](incomplete/EPIC-001C3_pilot-map-visual.md) | De-risk — Sa bàn 3D & Visual AI (Spike S-3) | `claude/great-albattani-6cukhy` | 🔴 | 🟡 In progress (mở lại) | — |
-| [EPIC-001C5](incomplete/EPIC-001C5_pilot-brief-and-script-audit.md) | De-risk — Pilot brief và đối chiếu kịch bản S-2 | `claude/great-albattani-6cukhy` | 🟠 | 🔵 Planned | — |
+| [EPIC-001C5](incomplete/EPIC-001C5_pilot-brief-and-script-audit.md) | De-risk — Pilot brief và đối chiếu kịch bản S-2 | `claude/great-albattani-6cukhy` | 🟠 | 🟡 In progress (brief v0.1) | — |
 | [EPIC-001C4](incomplete/EPIC-001C4_pilot-assembly-timebox.md) | De-risk — Dựng phim, đo đạc C3 & audit YouTube (Spikes S-4, S-5) | `claude/great-albattani-6cukhy` | 🔴 | 🟡 In progress | — |
 | EPIC-001D | Plan — Milestones & roadmap | — | 🟡 | 🔵 Planned | — |
 
@@ -101,4 +101,4 @@ gantt
 | Owner chọn hướng cho pilot (Q-012) | EPIC-001C1, C2 | The owner | ✅ Resolved: đổi vụ (D-004), 2026-11-02 |
 | Owner duyệt vụ Bạch Ngân làm pilot (Q-013) | EPIC-001C1..C4 | The owner | ✅ Resolved: D-005, 2026-11-02 |
 | Owner mở bản gốc báo cáo (SRC-45) và xem video tham khảo | EPIC-001C1 | The owner | ⏹️ Owner miễn SRC-45 (2026-11-02); video tham khảo còn mở |
-| Owner đồng ý hướng pilot brief; quyết định Q-015 (TRF-3) | EPIC-001C5 | The owner | 🟡 Open |
+| Owner duyệt pilot brief; duyệt dùng nhạc nền (nếu muốn) | EPIC-001C5 | The owner | 🟡 Open |

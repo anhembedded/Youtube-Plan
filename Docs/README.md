@@ -31,6 +31,7 @@
 | [Spike S-3 (3D Maps & AI Visuals)](Project-Management/Initiation-phase/De-risk/S3_pilot-map-visual.md) | 3 De-risk | Blueprint Ready (v2 cho vụ Bạch Ngân) — chưa có clip/ảnh thật |
 | [Spike S-4 (Pilot Assembly & Timebox)](Project-Management/Initiation-phase/De-risk/S4_pilot-assembly-timebox.md) | 3 De-risk | Protocol Ready (v2 cho vụ Bạch Ngân) — chờ owner bấm giờ |
 | [Spike S-5 (YouTube Studio Audit)](Project-Management/Initiation-phase/De-risk/S5_youtube-studio-audit.md) | 3 De-risk | Protocol Ready (v2 cho vụ Bạch Ngân) — chờ file MP4 |
+| [Pilot brief (video số 01)](Project-Management/Initiation-phase/De-risk/Pilot-Brief.md) | 3 De-risk | 0.1: yêu cầu chung cho S-2 đến S-5, kèm đối chiếu; chờ owner duyệt |
 | Plan | 4 Plan | Chưa bắt đầu |
 | [Project-Process](Project-Process/Thinking%20New%20project.md) | The method | Tài liệu tham chiếu |
 | [Board](../Tasks/README.md) | The work | Live |
@@ -57,7 +58,8 @@ Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nh�
 | D-004 | Không làm vụ Ngao Thái 5/2021; chọn một vụ có báo cáo điều tra chính thức cho pilot — [chi tiết](Decisions/D-004_choose-new-pilot-case.md) | Gate 3, Q-012 | Accepted | 2026-11-02 |
 | D-005 | Duyệt giải chạy 100 km Hoàng Hà Thạch Lâm (Bạch Ngân, 22/5/2021) làm đề tài pilot — [chi tiết](Decisions/D-005_approve-baiyin-race-as-pilot.md) | Gate 3, Q-013 | Accepted | 2026-11-02 |
 | D-006 | Dùng ElevenLabs gói Starter để tạo giọng đọc cho video pilot — [chi tiết](Decisions/D-006_use-elevenlabs-starter-for-pilot.md) | Gate 3, Q-002 | Accepted | 2026-11-02 |
-| D-007 | Pilot dài 13–15 phút trong khuôn khổ long-form của D-002 (quyết định mức B, owner có thể đổi) — [chi tiết](Decisions/D-007_pilot-length-13-15-minutes.md) | Gate 3, G3 | Accepted | 2026-11-03 |
+| D-007 | Pilot dài khoảng 12–15 phút trong khuôn khổ long-form của D-002 (quyết định mức B, owner có thể đổi) — [chi tiết](Decisions/D-007_pilot-length-13-15-minutes.md) | Gate 3, G3 | Accepted | 2026-11-03 |
+| D-008 | Định nghĩa lại TRF-3: phân tích nguyên nhân có nguồn, mỗi video một góc khác (quyết định mức B dựa trên SRC-5) — [chi tiết](Decisions/D-008_redefine-trf3-as-sourced-cause-analysis.md) | Gate 3, Q-015 | Accepted | 2026-11-03 |
 
 ## 5. Open-question register
 Câu trả lời được lấy trực tiếp từ owner trong chat ngày 2026-10-29 và 2026-11-02.
@@ -78,7 +80,7 @@ Câu trả lời được lấy trực tiếp từ owner trong chat ngày 2026-1
 | Q-012 | Pilot video: giữ vụ Ngao Thái 5/2021 và viết lại chỉ từ dữ kiện có nguồn, hay chọn một vụ khác có hồ sơ chính thức đầy đủ hơn? | 3 | The owner | C1, A4 | ✅ Closed: ban đầu *"chọn a"* (SRC-39, D-003), rồi đổi sang **(b)** cùng ngày (SRC-40, [D-004](Decisions/D-004_choose-new-pilot-case.md)) |
 | Q-013 | Owner có duyệt vụ Bạch Ngân 22/5/2021 (giải chạy 100 km Hoàng Hà Thạch Lâm, có báo cáo điều tra chính thức) làm đề tài pilot không? | 3 | The owner | C1, A1 | ✅ Closed: *"duyệt, lập bảng S-1 v3 đi"* (SRC-46, [D-005](Decisions/D-005_approve-baiyin-race-as-pilot.md)) |
 | Q-014 | Hook 30 giây đầu: nêu mức đặt cược của câu chuyện ngay (ví dụ 21 người không về) để giữ chân, hay tránh từ khóa nhạy cảm trong 30 giây đầu để giữ quảng cáo? Cold open hiện nêu mức đặt cược ở khoảng giây 41 | 3 | The owner | C5, MV-3, MV-7 | Open; `TODO → De-risk phase`: quyết định sau khi có số Intro của video thử |
-| Q-015 | TRF-3 (phân tích khoa học sinh tồn và bệnh học) là lớp bắt buộc của SAF-1 nhưng mâu thuẫn với L-2 (không chỉ dẫn y tế không có nguồn) và kịch bản S-2 chưa có. Giữ, bỏ, hay thay bằng "phân tích nguyên nhân từ báo cáo" (đề xuất của trợ lý)? Bỏ một lớp của checklist chất lượng cần owner duyệt | 3 | The owner | C5, AC5 | Open; `TODO → De-risk phase`, xem EPIC-001C5 |
+| Q-015 | TRF-3 (phân tích khoa học sinh tồn và bệnh học) mâu thuẫn với L-2 và S-2 chưa có | 3 | The owner | C5, AC5 | ✅ Closed bằng quyết định dựa trên bằng chứng: [D-008](Decisions/D-008_redefine-trf3-as-sourced-cause-analysis.md) (2026-11-03) |
 
 Các mục từ Clarify chuyển tiếp sang từng giai đoạn: G1–G7, C5, A1, A2, A4, A5 (Discover, một số chuyển De-risk); A3 (De-risk).
 
@@ -166,6 +168,7 @@ Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. R
 | SRC-64 | Kellogg School of Management, trang về hindsight bias (dẫn Roese và Vohs 2012) — https://www.kellogg.northwestern.edu/academics-research/research/detail/2012/hindsight-bias/ | Review (summary page) | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-64.txt) |
 | SRC-65 | Butts, Lunt, Freling, Gabriel 2019, bài tổng hợp 41 nghiên cứu về compassion fade, Organizational Behavior and Human Decision Processes — https://experts.arizona.edu/en/publications/helping-one-or-helping-many-a-theoretical-integration-and-meta-an/ | Meta-analysis (abstract page) | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-65.txt) |
 | SRC-66 | Huang và cộng sự, bài tổng hợp ba cấp về niềm tin vào thế giới công bằng và trừng phạt bên thứ ba (r = 0,08) — https://psych.chinaxiv.org/abs/202605.00114?locale=en | Meta-analysis (preprint server) | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-66.txt); không đo đổ lỗi nạn nhân trực tiếp |
+| SRC-68 | YouTube Help, "Use music and sound effects from the Audio Library" — https://support.google.com/youtube/answer/3376882 : nhạc và hiệu ứng tải từ Audio Library dùng được để kiếm tiền trong YPP và không bị Content ID khiếu nại; nhạc Creative Commons phải ghi tác giả trong mô tả | YouTube Help | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-68.txt) |
 
 ## 8. Case studies (Hồ sơ tình huống thực chiến)
 Nhật ký các tình huống phân tích đánh đổi chiến lược, quản trị rủi ro chính sách và xử lý bài toán kiến trúc thực tế. Được cấu trúc theo chuẩn STAR (Situation - Task - Action - Result) phục vụ portfolio chuyên môn và phỏng vấn nghề nghiệp (Senior PM / Product Lead).

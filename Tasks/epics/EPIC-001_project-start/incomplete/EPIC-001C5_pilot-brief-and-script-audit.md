@@ -1,6 +1,6 @@
 # EPIC-001C5 — De-risk: Pilot brief và đối chiếu kịch bản S-2 với các yêu cầu đã có
 
-**Status:** 🔵 Planned (ghi 2026-11-03 để không quên; chưa bắt đầu, chờ owner đồng ý hướng làm)
+**Status:** 🟡 In progress: brief v0.1 đã viết (2026-11-03), chờ owner duyệt và các việc ở brief §6
 **Risk:** 🟠 — Nếu không có brief, kịch bản và hình ảnh của pilot không được viết theo cùng một bộ yêu cầu; pilot có thể đo sai thứ cần đo
 **Size:** S — Một tài liệu 1 đến 2 trang và một bảng đối chiếu
 **Epic:** [EPIC-001](../README.md)
@@ -21,13 +21,13 @@ Owner chỉ ra (2026-11-03): **chưa có quy trình làm video.** Kịch bản S
 - **PRB-24:** các yêu cầu mâu thuẫn nhau chưa được giải quyết (TRF-3 so với L-2; 15–20 phút so với 13–15 phút).
 
 ## 2. Acceptance criteria (Tiêu chí nghiệm thu task)
-- [ ] **Tiêu chí 1 (Pilot brief):** một tài liệu ngắn nêu khán giả và lời hứa của video, độ dài (D-007), cấu trúc, giọng điệu, cái phải đạt (gom từ TRF, SAF, LEX, VCR, AST, AID, L-1 đến L-5), cái phải tránh (TR-1 đến TR-22, G-1 đến G-7), cách mô tả hình ảnh (bảng cảnh gắn mốc thời gian của kịch bản), âm thanh, tiêu đề và hình thu nhỏ.
-- [ ] **Tiêu chí 2 (Bảng đối chiếu):** mỗi yêu cầu có dòng cho biết S-2 và S-3 đáp ứng, chưa đáp ứng hay cần quyết định; chỗ thiếu được sửa hoặc ghi rõ lý do hoãn.
-- [ ] **Tiêu chí 3 (Mâu thuẫn được giải quyết):** TRF-3 (Q-015) và độ dài (D-007) có quyết định ghi lại.
-- [ ] **Tiêu chí 4 (Nối với DL2):** brief ghi rõ phần nào sẽ trở thành quy trình sản xuất (DL2) sau khi pilot chạy xong.
+- [x] **Tiêu chí 1 (Pilot brief):** một tài liệu ngắn nêu khán giả và lời hứa của video, độ dài (D-007), cấu trúc, giọng điệu, cái phải đạt (gom từ TRF, SAF, LEX, VCR, AST, AID, L-1 đến L-5), cái phải tránh (TR-1 đến TR-22, G-1 đến G-7), cách mô tả hình ảnh (bảng cảnh gắn mốc thời gian của kịch bản), âm thanh, tiêu đề và hình thu nhỏ.
+- [x] **Tiêu chí 2 (Bảng đối chiếu):** mỗi yêu cầu có dòng cho biết S-2 và S-3 đáp ứng, chưa đáp ứng hay cần quyết định; chỗ thiếu được sửa hoặc ghi rõ lý do hoãn.
+- [x] **Tiêu chí 3 (Mâu thuẫn được giải quyết):** TRF-3 (Q-015) và độ dài (D-007) có quyết định ghi lại.
+- [x] **Tiêu chí 4 (Nối với DL2):** brief ghi rõ phần nào sẽ trở thành quy trình sản xuất (DL2) sau khi pilot chạy xong.
 
 ## 3. Approach
-1. Owner đồng ý hướng làm (chưa có).
+1. (Bỏ) Không hỏi ý muốn của owner: quyết định dựa trên bằng chứng (chat 2026-11-03).
 2. Trợ lý gom yêu cầu vào brief; mỗi yêu cầu giữ ID gốc, không chép lại nội dung, chỉ dẫn link.
 3. Đối chiếu S-2 và S-3, sửa kịch bản hoặc ghi lý do; nếu kịch bản đổi nhiều thì giọng đọc cần tạo lại một phần (owner còn khoảng 34.000 credit; chi phí tính ở D-006).
 4. Owner duyệt brief.
