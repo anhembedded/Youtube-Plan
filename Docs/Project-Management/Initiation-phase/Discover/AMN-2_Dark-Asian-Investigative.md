@@ -22,7 +22,7 @@ Thay vì làm tin tức tội phạm đẫm máu (dễ dính Đô la vàng), kê
 - Các sự kiện xã hội kỳ dị, lừa đảo tâm lý quy mô lớn hoặc bí ẩn đô thị có thật tại Trung Quốc và Đông Á.
 
 ### 1.2 Giải phẫu Tâm lý học Tiến hóa (Why Viewers Binge-Watch)
-- **Hiệu ứng Zeigarnik (Nỗi ám ảnh về câu đố chưa có lời giải):** Não bộ con người không thể ngừng suy nghĩ khi đứng trước một nghịch lý điều tra (*"Tại sao một sinh viên biến mất trong phòng kín không có camera nào ghi lại?"*). Khán giả buộc phải xem đến phút cuối cùng để biết chân tướng, đẩy Average Percentage Viewed (APV) lên mức 50%–65%.
+- **Hiệu ứng Zeigarnik (nỗi ám ảnh về câu đố chưa có lời giải; đánh giá lại 2026-11-03: phát hiện gốc gây tranh cãi, đừng dựa vào nó, xem System Thinking PSY-7):** Não bộ con người không thể ngừng suy nghĩ khi đứng trước một nghịch lý điều tra (*"Tại sao một sinh viên biến mất trong phòng kín không có camera nào ghi lại?"*). Khán giả buộc phải xem đến phút cuối cùng để biết chân tướng, đẩy Average Percentage Viewed (APV) lên mức 50%–65%.
 - **Sự tò mò về "Bức màn bí mật phương Đông" (The Forbidden Curtain):** Khán giả phương Tây đã quá quen thuộc với các vụ án ở Mỹ (Ted Bundy, Zodiac Killer), nhưng lại hoàn toàn xa lạ và cực kỳ hiếu kỳ trước cách xã hội, văn hóa và hệ thống điều tra tại các siêu đô thị tỷ dân châu Á vận hành.
 - **Thói quen Nghe thụ động (Audio-First Consumption):** Tệp khán giả True Crime / Mystery tại Mỹ và Anh (độ tuổi 25–54, sức mua cao) có thói quen bật danh sách phát (Playlist) dài 20–45 phút để nghe khi lái xe, làm việc hoặc trước khi ngủ, giúp kênh tích lũy hàng chục ngàn giờ xem cực nhanh.
 

@@ -119,7 +119,7 @@ Khi đánh giá các ngách trỗi sinh từ thời đại AI (như *Analog Horr
   - **Giới hạn của AI (LLM):** AI cực kỳ xuất sắc trong việc **Dịch thuật, Bóc tách cấu trúc và Viết lại (Transformation)** từ một cốt truyện hay có sẵn; nhưng AI cực kỳ tệ khi phải **Tự bịa hoàn toàn một cốt truyện mới từ con số 0 (Zero-shot Fiction)**. Kịch bản do AI tự bịa sẽ rơi vào lối mòn sáo rỗng ("AI Slop"), bị khán giả Âu Mỹ phát hiện và thoát video ngay trong 30 giây đầu.
 
 #### 2. Bẫy Nhờn Cảm Xúc trong Tâm lý học Con người (Psychological Desensitization)
-Dựa trên tâm lý học tiến hóa (Evolutionary Psychology), sự chú ý dài hạn của con người phân thành 2 tầng:
+Đánh giá lại 2026-11-03: hai "tầng" dưới đây là giả thuyết của người soạn; mô hình "limbic" đã lỗi thời và "không bao giờ chán" không suy ra được (xem [System Thinking §3.4](System-Thinking.md), PSY-1 và PSY-2). Phân chia sự chú ý dài hạn của con người thành 2 tầng:
 - **Tầng Nhận thức Trừu tượng (Sci-Fi Lore / Hiệu ứng hù dọa VHS):** Kích thích sự tò mò trí tuệ ban đầu nhưng **thiếu nhân vật con người cụ thể (No Human Protagonist)** và **thiếu số phận thật**. Khán giả bị nhờn cảm xúc rất nhanh sau 2–3 video nhiễu sóng VHS giống nhau. Thực tế, trào lưu Analog Horror đã đạt đỉnh vào giai đoạn 2021–2023 và đang thoái trào mạnh.
 - **Tầng Bản năng Sinh tồn & Xã hội Nguyên thủy (Limbic System — Sự thật, Sinh tồn, Tội ác, Công lý, Điều cấm kỵ):** Não bộ con người tiến hóa hàng trăm ngàn năm để luôn bị ám ảnh bởi các câu hỏi: *"Làm sao họ sống sót qua thảm họa đó?", "Kẻ thủ ác giấu mặt là ai?", "Chuyện kinh khủng gì đã thực sự xảy ra?"*. Đây là lý do các câu chuyện **Có thật về Con người (Real Human Stakes)** có quy mô khán giả (TAM) khổng lồ và người xem có thể nghe hàng ngày suốt nhiều năm không chán.
 

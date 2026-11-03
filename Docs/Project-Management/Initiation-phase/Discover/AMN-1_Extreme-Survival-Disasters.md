@@ -20,8 +20,8 @@ Thay vì làm tin tức thiên tai chung chung, kênh định vị như một **
 - **Điểm khác biệt độc tôn:** Khai thác các vụ việc chấn động có thật tại Trung Quốc và châu Á — nơi có địa hình khắc nghiệt bậc nhất thế giới (Hy Mã Lạp Sơn, Tần Lĩnh, Karst Quảng Tây/Quý Châu, Khương Đường) và theo khảo sát của người soạn phần lớn hồ sơ chưa được dịch sang tiếng Anh (Assumption, SRC-24 ⚠️; con số 95% không có nguồn).
 
 ### 1.2 Giải phẫu Tâm lý học Tiến hóa (Why Viewers Binge-Watch)
-- **Kích hoạt Bản năng Sinh tồn Nguyên thủy (Limbic Survival Drive):** Khi nghe câu chuyện một nhóm phượt thủ bị kẹt trong bão tuyết ở độ cao 3.500m với nhiệt độ $-20^\circ\text{C}$, não bộ người xem tự động đặt mình vào vị trí nạn nhân: *"Nếu là mình, mình có đốt lều để sưởi ấm không? Tại sao họ lại tự cởi quần áo trước khi đóng băng?"*.
-- **Không bao giờ bị Nhờn cảm xúc (Zero Habituation):** Mỗi hồ sơ là một địa hình mới, một chuỗi sai lầm chiến thuật mới của con người thật.
+- **Chú ý đến thông tin nguy hiểm (đánh giá lại 2026-11-03, xem [System Thinking §3.4](System-Thinking.md): PSY-1, PSY-3; bản trước gọi là "Limbic Survival Drive", mô hình đã lỗi thời):** Khi nghe câu chuyện một nhóm phượt thủ bị kẹt trong bão tuyết ở độ cao 3.500m với nhiệt độ $-20^\circ\text{C}$, não bộ người xem tự động đặt mình vào vị trí nạn nhân: *"Nếu là mình, mình có đốt lều để sưởi ấm không? Tại sao họ lại tự cởi quần áo trước khi đóng băng?"*.
+- **Nhờn cảm xúc (đánh giá lại 2026-11-03, PSY-2):** bản trước viết "không bao giờ nhờn"; điều này không suy ra được từ nguồn gốc tiến hóa. Mỗi hồ sơ là một địa hình và chuỗi quyết định mới, có thể làm chậm sự nhàm chán nhưng chưa được chứng minh; đo ở pilot.
 - **An toàn quảng cáo (giả định, chưa kiểm chứng):** không có hành vi giết người man rợ, tình dục hay chính trị, nên nhiều khả năng ít bị giới hạn quảng cáo hơn tội phạm. Nhưng chủ đề tai nạn và thảm họa có thể bị xếp vào "Sensitive events" ([YouTube-Policies-Compliance §6](YouTube-Policies-Compliance.md)); chỉ biết kết quả sau khi tải video lên (S-5). Không bảo đảm Green Dollar hay RPM cao.
 
 ---

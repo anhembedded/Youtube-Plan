@@ -34,6 +34,7 @@ A reader must not need the context of the conversation to understand a document:
 | R-1 | Risk | Approach §7 |
 | SH-1 | Stakeholder | Stakeholders |
 | MV-1 | Động cơ hoặc tiêu chí thành công của một bên liên quan | Discover, System Thinking §2.2 |
+| PSY-1 | Cơ chế tâm lý khán giả được đánh giá lại (kèm mức tin cậy) | Discover, System Thinking §3.4 |
 | DS-1 | Discover item (finding or unknown) | Discover (project or epic) |
 | SL-1 | Solution candidate (a niche, format or tool option) | Discover, solution landscape |
 | OPT-A | Solution option / bundle | Discover, Decisions or Benchmark proposals |

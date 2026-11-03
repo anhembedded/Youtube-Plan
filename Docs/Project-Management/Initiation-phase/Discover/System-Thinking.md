@@ -22,7 +22,7 @@ flowchart TB
 
     B --> C["Sản xuất Đồ họa 3D,<br/>Bản đồ & Visual AI<br/>(S3)"]
 
-    C --> D["Phân phối YouTube &<br/>Kích hoạt Bản năng Khán giả<br/>(S7 / S4)"]
+    C --> D["Phân phối YouTube &<br/>Kích hoạt Chú ý của Khán giả<br/>(S7 / S4)"]
 
     D --> E["Tích lũy 8.000 Giờ xem &<br/>Bật Kiếm tiền YPP AdSense<br/>(S5)"]
 
@@ -106,7 +106,7 @@ flowchart LR
 
     S2 --> S3["3. Production Pipeline<br/>(3D Maps, Voice & Visual)"]
 
-    S3 --> S7["7. Audience Retention<br/>(Limbic Survival Trigger)"]
+    S3 --> S7["7. Audience Retention<br/>(Attention to danger info and lessons)"]
 
     S7 --> S4["4. Distribution Engine<br/>(YouTube Browse / Suggested)"]
 
@@ -143,7 +143,7 @@ flowchart LR
 
     subgraph S2["2. Narrative & Adaptation"]
         ScriptEng["Kịch bản tài liệu tiếng Anh<br/>(Cấu trúc 3 hồi)"]
-        HookDesign["Thiết kế Hook 30 giây đầu<br/>(Bản năng sinh tồn)"]
+        HookDesign["Thiết kế Hook 30 giây đầu<br/>(Khoảng trống thông tin)"]
         CrossCheck --> ScriptEng --> HookDesign
     end
 ```
@@ -175,18 +175,72 @@ flowchart TD
 
 ---
 
-### 3.4 Phân hệ 3: Cơ chế Giữ chân Khán giả & Tâm lý học Tiến hóa (Audience Retention Engine — S7)
-Kích hoạt vùng não nguyên thủy (Limbic System) thông qua nỗi sợ và bài học kinh nghiệm, duy trì sự chú ý kéo dài:
+### 3.4 Phân hệ 3: Cơ chế Giữ chân Khán giả và Giá trị cho Khán giả (Audience Retention & Value Engine — S7), viết lại 2026-11-03
+
+Bản trước viết rằng phân hệ này "kích hoạt hệ limbic bằng nỗi sợ và bài học", và nhiều chỗ khác nói khán giả "không bao giờ bị nhờn". Owner yêu cầu đánh giá lại các nhận định đó (không phải tìm nguồn). Dưới đây là đánh giá của người soạn, **dựa trên hiểu biết chung về tâm lý học, chưa tra nguồn trong lần này**; mức tin cậy ghi từng dòng. Tất cả vẫn phải kiểm bằng video thật.
+
+Thang đánh giá: **Có cơ sở** (nhiều bằng chứng và đồng thuận), **Có cơ sở nhưng vừa phải** (có thật, hiệu ứng nhỏ hoặc tùy bối cảnh), **Gây tranh cãi** (kết quả không nhất quán), **Sai hoặc không suy ra được** (mô hình lỗi thời hoặc lập luận không đứng vững).
+
+| ID | Nhận định trong tài liệu | Đánh giá | Dùng trong thiết kế như thế nào |
+| :--- | :--- | :--- | :--- |
+| PSY-1 | "Hệ limbic" là nơi kích hoạt bản năng sinh tồn | **Sai** về mô hình: thuyết hệ limbic tách riêng cảm xúc khỏi vỏ não là cách hiểu lỗi thời. Hành vi bên dưới (chú ý nhiều hơn đến thông tin về nguy hiểm) thì **có cơ sở** | Bỏ chữ "limbic". Viết: người xem chú ý đến thông tin liên quan đến nguy hiểm |
+| PSY-2 | Do tiến hóa hàng trăm nghìn năm nên khán giả "không bao giờ nhờn", "Zero Habituation" | **Sai hoặc không suy ra được**: nguồn gốc tiến hóa của một mối quan tâm không chứng minh nó không bão hòa. Quen dần với kích thích lặp lại là hiện tượng phổ biến; "psychic numbing" (nhiều nạn nhân thì cảm xúc giảm) có mô tả. Việc "kênh lớn xem nhiều năm không chán" là thiên lệch người sống sót | Coi là rủi ro cần đo: so retention giữa video 1, 3, 5. Đổi nhãn "Zero Habituation" thành giả thuyết |
+| PSY-3 | Khán giả "đặt mình vào vị trí nạn nhân" (*"nếu là mình thì sao"*) | **Có cơ sở nhưng vừa phải**: người ta bị cuốn vào câu chuyện (transportation) và học từ trải nghiệm của người khác. Cần nhân vật, quyết định và hậu quả cụ thể | Giữ, nhưng ta bỏ tên người (D-005), nên cơ chế yếu đi (xem PSY-10) |
+| PSY-4 | Tò mò làm người xem ở lại | **Có cơ sở**: tò mò nảy sinh khi thấy khoảng cách giữa điều mình biết và muốn biết (information gap) | Dùng vòng mở, câu hỏi dẫn dắt, chuỗi cảnh báo. Phải trả lời đúng điều đã hứa |
+| PSY-5 | Hút người xem bằng chủ đề cái chết và thảm họa | **Có cơ sở**: con người bị hút đến thông tin về nguy hiểm để biết cách đối phó (morbid curiosity). Đây cũng là vùng xám chính | Chỉ dùng như lý do khán giả đến, không phô bày; xem vùng xám G-3 |
+| PSY-6 | "Học bài học kinh nghiệm" (MV-4) | **Có cơ sở nhưng vừa phải** (học qua quan sát người khác), kèm ba bẫy: (a) *hindsight bias*: biết kết cục nên thấy nó hiển nhiên; (b) nỗi sợ không kèm việc có thể làm gì dễ gây né tránh hơn là hành động; (c) đổ lỗi nạn nhân (*just-world*) | Bài học phải gắn dữ kiện, nêu dạng câu hỏi hoặc việc kiểm tra được, và đổ trách nhiệm vào hệ thống như báo cáo đã làm, không vào người chạy |
+| PSY-7 | Hiệu ứng Zeigarnik (AMN-2) | **Gây tranh cãi**: phát hiện gốc không tái lập chắc chắn | Đừng dựa vào nó. Vòng mở dùng được nhờ PSY-4, không nhờ Zeigarnik |
+| PSY-8 | 30 giây đầu phải khớp kỳ vọng từ tiêu đề và hình thu nhỏ | **Có nguồn trực tiếp** (SRC-56: Intro cao khi nội dung khớp kỳ vọng từ tiêu đề và hình) | Thiết kế tiêu đề và hình thu nhỏ cùng với cold open. Không hứa điều video không có |
+| PSY-9 | Nỗi sợ là động lực giữ chân | **Có cơ sở nhưng vừa phải** cho việc giữ chú ý; có rủi ro với người đang lo âu hoặc có người thân mất vì chuyện tương tự | Không phóng đại; nói đúng độ nặng của dữ kiện; cân nhắc cảnh báo nội dung |
+| PSY-10 | "Số phận người thật" (Real Human Stakes) là nguồn sức hút | **Có cơ sở nhưng gây tranh cãi** ở mức độ: một nạn nhân cụ thể thường gợi nhiều thương cảm hơn con số (identifiable victim effect) | **Xung đột với quy tắc của ta**: S-1 §3 và D-005 bỏ tên người và lời nói, suy nghĩ của người đã mất. Cần cụ thể hóa qua vai trò và hành động có nguồn (ví dụ đội viên cứu hộ cho vận động viên áo gió rồi bị mất nhiệt, F-36) |
+
+**Hệ quả cho thiết kế:**
+1. Mô hình cũ dựa trên PSY-1 và PSY-2, cả hai đều yếu hoặc sai; không nên xem "tâm lý học tiến hóa" là bảo chứng cho retention.
+2. Những phần đứng vững hơn: PSY-3, PSY-4, PSY-5, PSY-6, PSY-8, nhưng cả năm đều là hiệu ứng vừa phải và **tùy cách thực hiện**.
+3. Xung đột lớn nhất: ta muốn sức hút từ "người thật" (PSY-3, PSY-10) nhưng đã quyết bỏ tên người. Chưa biết cách cụ thể hóa qua vai trò có đủ hay không; chỉ video thật mới cho câu trả lời.
+
+**Vùng xám cần owner cân nhắc** (đây là câu hỏi về đạo đức và rủi ro, không phải về hiệu quả):
+
+| ID | Vùng xám | Tình trạng hiện tại |
+| :--- | :--- | :--- |
+| G-1 | Dùng bi kịch của người thật làm nội dung giải trí kiếm tiền | Đã giảm: không tên, không lời nói của người mất, dựa báo cáo chính thức. Gia đình chưa được hỏi; chưa có quy tắc về yêu cầu gỡ nội dung |
+| G-2 | Kịch hóa cảm xúc bằng giọng đọc (thẻ như `[sad]`, `[tense]`) | Owner đã chấp nhận `[sad]`, `[tense]` và loại `[sighs]`, `[annoyed]`, `[inhales deeply]`, `[serious]` |
+| G-3 | Dùng hậu quả (cái chết) làm hook | Chưa quyết, đang là Q-014 |
+| G-4 | Bài học dạng chỉ dẫn an toàn hoặc y tế | Kịch bản chỉ nêu câu hỏi, không chỉ dẫn. Chưa có quy tắc cho video sau |
+| G-5 | Làm người xem đổ lỗi cho nạn nhân hoặc tự tin quá mức "tôi sẽ làm tốt hơn" | Kịch bản đã nhấn rằng cảnh báo ở mức thấp nhất và trách nhiệm ở tổ chức |
+| G-6 | Khoảng trống thông tin giả để câu xem (clickbait) | Cấm theo chính sách (SRC-22); tiêu đề chưa thiết kế |
+| G-7 | Người xem nhạy cảm (mất người thân, lo âu) | Chưa có cảnh báo nội dung |
+
+**Cơ chế cho MV-4 (đề xuất, chờ owner duyệt AC5):** báo cáo điều tra có mục "bài học" và "kiến nghị biện pháp phòng ngừa" nên có thể là nguồn chính thức cho bài học, thay vì để trợ lý tự nghĩ ra. Danh sách kiểm tra mỗi video:
+
+| ID | Mục kiểm tra | Lý do |
+| :--- | :--- | :--- |
+| L-1 | Mỗi bài học gắn với ít nhất một dòng dữ kiện F-nn và, nếu có, mục bài học của báo cáo | Tránh hindsight bias và bài học tự bịa (PSY-6a) |
+| L-2 | Viết dạng câu hỏi hoặc việc có thể kiểm tra, không phải chỉ dẫn y tế hay an toàn | Giữ trong phạm vi nguồn; tránh trách nhiệm (G-4) |
+| L-3 | Mỗi nỗi sợ nêu ra đi kèm điều người xem có thể làm | Nỗi sợ không kèm hành động gây né tránh (PSY-6b) |
+| L-4 | Không quy lỗi cho người chạy; chỉ ra điểm hệ thống bỏ sót | Tránh đổ lỗi nạn nhân (PSY-6c, G-5) |
+| L-5 | Số bài học vừa phải (e.g. 3 đến 4) | Lựa chọn thiết kế, chưa có bằng chứng; chỉnh theo phản hồi |
+
+Kịch bản S-2 hiện có bốn câu hỏi ở đoạn kết do trợ lý nghĩ ra, chưa gắn với mục bài học của báo cáo nên chưa đạt L-1. Chưa sửa kịch bản; chờ owner.
+
+**Cách kiểm ở pilot (tất cả là số đo từ YouTube Analytics hoặc bình luận):**
+
+| ID | Kiểm |
+| :--- | :--- |
+| PSY-2 | Retention các video sau so với video đầu |
+| PSY-3, PSY-10 | Biểu đồ giữ chân quanh các đoạn có nhân vật theo vai trò so với đoạn số liệu |
+| PSY-4, PSY-8 | Chỉ số Intro; bình luận về tiêu đề có đúng lời hứa không |
+| PSY-6 | Bình luận nêu bài học hay đổ lỗi; điểm tụt ở đoạn kết |
 
 ```mermaid
 flowchart LR
-    EditSub["Video hoàn chỉnh 15-20p<br/>(Từ S3)"]
+    Video["Video hoàn chỉnh<br/>(từ S3)"]
+    Attn["Chu y den thong tin nguy hiem<br/>va khoang trong thong tin<br/>(PSY-1, PSY-4, PSY-5)"]
+    Stay["Nhan vat theo vai tro,<br/>quyet dinh cu the<br/>(PSY-3, PSY-10)"]
+    Value["Bai hoc gan du kien<br/>(PSY-6, L-1 den L-5)"]
+    Ret["Giu chan: Intro,<br/>thoi luong xem<br/>(do o pilot)"]
 
-    Survival["Kích hoạt phản xạ sinh tồn<br/>(Limbic System & Simulation)"]
-
-    AVD["Audience Retention<br/>(AVD > 50%, 8-10 phút xem)"]
-
-    EditSub --> Survival --> AVD
+    Video --> Attn --> Stay --> Value --> Ret
 ```
 
 ---
@@ -490,7 +544,7 @@ Mô hình hệ thống này cung cấp toàn bộ thông số đầu vào chuẩ
 | ST-4 | Thiếu vòng cân bằng: nhàm chán của khán giả sau vài video (câu hỏi phản biện số 2 trong quy trình); cạn nguồn; rủi ro "nội dung lặp theo khuôn mẫu" khi sản xuất hàng loạt bằng AI (R-1); phản ứng của cộng đồng và gia đình | Thêm vào §6 |
 | ST-5 | Vòng R1 (số liệu đúng → bình luận chuyên sâu → thuật toán mở rộng) là giả thuyết; SRC-7 nói gợi ý dựa trên hành vi xem, đánh giá, khảo sát hài lòng và uy tín kênh, không nói bình luận | Gắn nhãn Hypothesis, kiểm bằng analytics |
 | ST-6 | Các độ trễ (4–8 tuần, 8–12 video, dưới 500 view mỗi video, 3–5 tháng, điểm uốn ở video 15–20) lấy từ SRC-14 ⚠️ chưa kiểm chứng; độ trễ thanh toán ghi 21–51 ngày ở đây nhưng 21–56 ngày ở Discover | Gắn Assumption; thống nhất hoặc bỏ số |
-| ST-7 | Phân hệ giữ chân (§3.4) dựa vào lập luận về "hệ limbic" không có nguồn; không có cơ chế cho MV-4 (bài học) | Đổi thành giả thuyết và thiết kế cho MV-4 nếu owner duyệt |
+| ST-7 | Phân hệ giữ chân (§3.4) dựa vào lập luận về "hệ limbic" không có nguồn; không có cơ chế cho MV-4 (bài học) | **Đã làm 2026-11-03**: đánh giá lại 10 nhận định (PSY-1 đến PSY-10), liệt kê vùng xám (G-1 đến G-7), đề xuất danh sách kiểm tra bài học (L-1 đến L-5) |
 | ST-8 | Mô hình có biến số và ngưỡng (AVD 8–10 phút, Intro $\ge 65\%$, RPM) mà không biết ai đo và khi nào | Mỗi biến số cần người đo, công cụ đo, thời điểm; gắn với S-4, S-5 và Analytics |
 
 Các việc ST-1 đến ST-8 chưa làm; chờ owner quyết định nên làm ngay hay sau pilot.
