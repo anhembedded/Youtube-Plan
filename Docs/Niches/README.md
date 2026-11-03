@@ -12,7 +12,9 @@
 | :--- | :--- | :--- | :--- |
 | [AMN-1_Extreme-Survival](AMN-1_Extreme-Survival/Niche.md) | Thảm họa và sinh tồn cực hạn ở châu Á | EPIC-001 (phần Discover và De-risk cũ) | **Bị bỏ** (D-011, 2026-11-03); thư mục giữ làm tư liệu |
 | [AMN-2_Dark-Asian-Investigative](AMN-2_Dark-Asian-Investigative/Niche.md) | Hồ sơ vụ án và điều tra ở châu Á | Chưa có epic riêng | Ứng viên dự phòng; bài thử T-B ở đây, chưa dựng; tài liệu riêng: [Crime-Niche-Visual-Sourcing](AMN-2_Dark-Asian-Investigative/Crime-Niche-Visual-Sourcing.md) |
-| [AMN-4_Chinese-History-Retold](AMN-4_Chinese-History-Retold/Niche.md) | Lịch sử Trung Quốc kể lại (chính sử, chương chưa có tiếng Anh) | [EPIC-002](../../Tasks/epics/EPIC-002_discover-chinese-history/README.md) | Đang làm Discover; số đo đầu cho thấy ngách đông; chưa được chọn |
+| [AMN-4_Chinese-History-Retold](AMN-4_Chinese-History-Retold/Niche.md) | Lịch sử Trung Quốc kể lại (chính sử, chương chưa có tiếng Anh) | [EPIC-002](../../Tasks/epics/EPIC-002_discover-chinese-history/README.md) | Discover tạm dừng; số đo cho thấy ngách đông |
+| [AMN-5_Vietnamese-Legends-for-Sleep](AMN-5_Vietnamese-Legends-for-Sleep/Niche.md) | Truyền thuyết và truyện cổ Việt Nam kể cho người lớn nghe trước khi ngủ | [EPIC-003](../../Tasks/epics/EPIC-003_discover-vietnamese-legends-sleep/README.md) | Đang làm Discover (ứng viên 1) |
+| [AMN-6_Asia-Through-Old-Travelogues](AMN-6_Asia-Through-Old-Travelogues/Niche.md) | Việt Nam và Trung Hoa qua du ký cổ | Chưa tạo | Chờ (ứng viên 2, làm sau AMN-5) |
 | (chưa có thư mục) | AMN-3 Oriental Rules Horror, Zhihu Drama, MN-1, MN-2, MN-3 | — | Đã chấm thấp hơn hoặc bị bác ở [Discover §2.6](../Project-Management/Initiation-phase/Discover/Discover.md) |
 | (chưa có thư mục) | Ngách dự phòng kiểu "án Châu Á" (DS-14) | — | Chưa đủ bằng chứng; xem DS-14 trong Discover |
 
@@ -22,7 +24,7 @@
 | AMN-1 Sinh tồn và thảm họa | Discover, 2026-11-02 | Bị bỏ (D-011) | [Niche.md](AMN-1_Extreme-Survival/Niche.md) |
 | AMN-2 Vụ án và điều tra châu Á | Discover, 2026-11-02 | Dự phòng | [Niche.md](AMN-2_Dark-Asian-Investigative/Niche.md) |
 | AMN-3 Kinh dị "quy tắc" phương Đông | Discover, 2026-11-02 | Chấm thấp hơn, chưa đo | [Discover §2.5](../Project-Management/Initiation-phase/Discover/Discover.md) |
-| AMN-4 Lịch sử Trung Quốc kể lại | Owner, 2026-11-03 | Đang Discover (EPIC-002); số đo cho thấy đông | [Niche.md](AMN-4_Chinese-History-Retold/Niche.md) |
+| AMN-4 Lịch sử Trung Quốc kể lại | Owner, 2026-11-03 | Discover tạm dừng (EPIC-002); số đo cho thấy đông | [Niche.md](AMN-4_Chinese-History-Retold/Niche.md) |
 | MN-1 Analog horror, MN-2 Speculative biology, MN-3 Nghịch lý khoa học | Discover, 2026-11-02 | Bị bác (nguồn cạn) | [Discover §2.5](../Project-Management/Initiation-phase/Discover/Discover.md) |
 | Drama Zhihu tiếng Việt | Discover, 2026-11-02 | Bị bác (RPM thấp, chưa kiểm) | [Discover §2.2](../Project-Management/Initiation-phase/Discover/Discover.md) |
 | Ngách "án Châu Á" kiểu Tra Án (DS-14) | Owner, 2026-11-03 | Chưa đủ bằng chứng | [Discover §9](../Project-Management/Initiation-phase/Discover/Discover.md) |
@@ -35,6 +37,8 @@
 | Video xã hội và trend Việt Nam (react, reup), nhắm Việt kiều | Owner, 2026-11-03 | Không làm react hay reup (bản quyền, C1); kể lại chưa đo | [Sàng lọc §2.5](../Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md) |
 | Truyện dân gian, ngụ ngôn, văn học Việt Nam bằng tiếng Anh | Owner, 2026-11-03 | Sàng lọc: đứng đầu (owner đọc được nguồn, cung tiếng Anh mỏng) | [Sàng lọc §2.6](../Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md) |
 | N1 Video dài để ngủ (lịch sử, truyện) | Trợ lý, 2026-11-03 | Sàng lọc: định dạng lớn lên cùng AI, đông kênh AI; ngách truyện Việt và Trung để ngủ còn ít | [Sàng lọc §2.7](../Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md) |
+| AMN-5 Truyện cổ Việt Nam để nghe trước khi ngủ (ghép §2.6 và N1) | Owner chọn, 2026-11-03 | Ứng viên 1, đang Discover (EPIC-003) | [Niche.md](AMN-5_Vietnamese-Legends-for-Sleep/Niche.md) |
+| AMN-6 Việt Nam và Trung Hoa qua du ký cổ (N6) | Owner chọn, 2026-11-03 | Ứng viên 2, chờ | [Niche.md](AMN-6_Asia-Through-Old-Travelogues/Niche.md) |
 | N2 Câu chuyện một hiện vật bảo tàng | Trợ lý, 2026-11-03 | Sàng lọc: nhu cầu cao, kênh lớn có sẵn; góc hiện vật Trung, Việt chưa đo | [Sàng lọc §2.7](../Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md) |
 | N3 Nguồn gốc chữ Hán | Trợ lý, 2026-11-03 | Sàng lọc: không hợp (kênh học tiếng chiếm, owner không đọc tiếng Trung) | [Sàng lọc §2.7](../Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md) |
 | N4 Nguồn gốc thành ngữ | Trợ lý, 2026-11-03 | Sàng lọc: cung mỏng, hợp Shorts hơn | [Sàng lọc §2.7](../Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md) |

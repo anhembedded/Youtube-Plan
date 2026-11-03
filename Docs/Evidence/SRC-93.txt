@@ -1,0 +1,16 @@
+URL: https://www.youtube.com/results?hl=en&gl=US&sp=EgIQAg%3D%3D&search_query=<tên kênh>
+Retrieved: 2026-11-03
+Note: kết quả đầu tiên của tìm kiếm kênh cho các kênh video để ngủ xuất hiện ở SRC-92; số người đăng ký là số làm tròn YouTube hiển thị.
+---
+query	channel_title	handle	subscribers	channel_id
+Get Sleepy	Get Sleepy	@getsleepypod	731K subscribers	UCtOOJcon2npC5P3aebUzKpQ
+Dreamoria	Dreamoria	@TheDreamoria	84.3K subscribers	UCU6f-Yvey1jKxB4TB3J-Ofg
+Good Knights Sleep	Good Knights Sleep	@GoodKnightSleep	350K subscribers	UCFYB4pdBUyPH6MjH0AnGoIA
+ASMR Historian	ASMR Historian	@ASMR_Historian	405K subscribers	UCXFf7OgCuOdcygnWp32Xk6g
+Sleepless Historian	Sleepless Historian	@SleeplessHistorian	716K subscribers	UCy3Hgwj12x3fDQUcutNm2DA
+Sleepy History Channel	Sleepy History Channel	@TheSleepyHistoryChannel	60.1K subscribers	UC32Km2_H8Lo5Ulop6Nhzwug
+Soothing Pod Meditation Affirmations Sleep Stories	Soothing Pod Meditation Affirmations Sleep Stories	@SoothingPod	163K subscribers	UC0i1x3d6sf9kvclCEgfcJcw
+Somnolent Scholar	Somnolent Scholar	@SomnolentScholar	652 subscribers	UCu3bRtZ7r8uy2617y3CgfpA
+Bedtime & Historian	Bedtime & Historian 	@TheBedtimeHistory-icdi	117K subscribers	UC6LYB8YhQKo2H6EK3q6U6kw
+The Night Time Historian	The Night Time Historian	@The.Night.Time.Historian	4.78K subscribers	UCf7YFN0PpzoeUDJZo80N0Kw
+Dan Jones Sleep Stories	Dan Jones Sleep Stories	@DanJonesHypnosis	146K subscribers	UCefaYdZhuun4oSz4C2jkbVg

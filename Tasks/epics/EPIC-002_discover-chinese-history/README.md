@@ -1,6 +1,6 @@
 # EPIC-002 — Discover ngách Lịch sử Trung Quốc kể lại (AMN-4)
 
-- **Status:** 🟡 Discover đang thực hiện
+- **Status:** ⏸️ Tạm dừng (2026-11-03): owner chuyển sang các ứng viên AMN-5 và AMN-6 sau khi số đo cho thấy ngách lịch sử đông; số đo và task giữ nguyên
 - **Origin:** Owner, 2026-11-03: *"bắt đầu bước discover của ngách lịch sử đi, tạo dir riêng để làm là được, tạo epic để tracking"*; sau [D-011](../../../Docs/Decisions/D-011_drop-amn1-and-reopen-niche-selection.md) (bỏ AMN-1)
 - **North star:** [Discover của epic](discover/README.md); hồ sơ ngách [Niche.md](../../../Docs/Niches/AMN-4_Chinese-History-Retold/Niche.md); khung đánh giá chung [Discover §2](../../../Docs/Project-Management/Initiation-phase/Discover/Discover.md) và [Clarify](../../../Docs/Project-Management/Initiation-phase/Clarify/Clarify.md)
 - **Phases:** Charter: skipped — Clarify G1 và D-011 đã cho phạm vi · Discover: written (`discover/README.md`) · De-risk: skipped lúc này, mở thành epic riêng nếu owner duyệt ngách (bài thử 2 phút, giờ thật) · Decisions: một decision record cuối epic (owner duyệt ngách)
@@ -44,5 +44,6 @@
 Dựng bài thử 2 phút và đo giờ làm (De-risk, epic riêng nếu ngách được duyệt); sản xuất video xuất bản; mở kênh. Ngách AMN-2 giữ ở dự phòng, không thuộc epic này.
 
 ## Notes (newest first)
+- **2026-11-03** — Tạm dừng: owner chuyển sang ứng viên AMN-5 (EPIC-003), rồi AMN-6.
 - **2026-11-03** — Đo 20 chủ đề mẫu trên YouTube và quy mô 16 kênh: ngách đông ở sự kiện nổi tiếng (7 trên 20 chủ đề có video trên 100.000 lượt xem), cung thấp ở 8 chủ đề hạng hai; chưa chứng minh nhu cầu. Xem Discover §4.
 - **2026-11-03** — Lập epic theo yêu cầu của owner; tạo thư mục `discover/` riêng cho ngách.

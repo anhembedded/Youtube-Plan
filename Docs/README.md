@@ -30,6 +30,9 @@
 | [AMN-4 Chinese History Retold](Niches/AMN-4_Chinese-History-Retold/Niche.md) | 2 Discover (mở lại, D-011) | 0.2 Đối chiếu ma trận 5 trụ cột, TR-1 đến TR-5, ba bẫy hệ thống; chờ owner duyệt |
 | [EPIC-002 Discover ngách lịch sử](../Tasks/epics/EPIC-002_discover-chinese-history/discover/README.md) | 2 Discover (EPIC-002) | 0.1 Độ phủ tiếng Anh 20 chủ đề, quy mô kênh; các mục còn lại đang làm |
 | [Sàng lọc 4 hướng ngách mới](Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md) | 2 Discover | 0.1 Phật giáo, kiểm chứng tin, dữ liệu tự đo, mạng Trung Quốc; thứ tự đề xuất |
+| [EPIC-003 Discover truyện cổ Việt Nam để ngủ](../Tasks/epics/EPIC-003_discover-vietnamese-legends-sleep/discover/README.md) | 2 Discover (EPIC-003) | 0.1 Độ phủ 20 truyện, mảng video để ngủ |
+| [AMN-5 Vietnamese Legends for Sleep](Niches/AMN-5_Vietnamese-Legends-for-Sleep/Niche.md) | 2 Discover | 0.1 Ứng viên 1 |
+| [AMN-6 Asia Through Old Travelogues](Niches/AMN-6_Asia-Through-Old-Travelogues/Niche.md) | 2 Discover | 0.1 Ứng viên 2, chờ |
 | [Evidence (bản lưu các trang nguồn)](Evidence/README.md) | Mọi gate | Bản tải ngày 2026-11-03 của các nguồn có link, kèm hash; chỉ để kiểm chứng |
 | [Case Studies](Case-Studies/CS-001_avoiding-tool-first-thinking-trap.md) | Portfolio / Phỏng vấn | CS-001 & CS-002 Hoàn thành |
 | [De-risk](Project-Management/Initiation-phase/De-risk/De-risk.md) | 3 De-risk | 0.2 In progress |
@@ -206,6 +209,9 @@ Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. R
 | SRC-88 | Kết quả tìm kiếm công khai của YouTube cho 25 truy vấn về 6 cách tiếp cận mới — https://www.youtube.com/results | Số đo của trợ lý | Đo 2026-11-03; [bản lưu](Evidence/SRC-88.txt) |
 | SRC-89 | Kapwing, "AI Slop Report: The Global Rise of Low-Quality AI Videos", 11/2025 — https://www.kapwing.com/blog/ai-slop-report-the-global-rise-of-low-quality-ai-videos/ : 104 trên 500 video Shorts đầu tiên của tài khoản mới do AI tạo | Báo cáo của công ty phần mềm | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-89.txt) |
 | SRC-90 | 404 Media, "AI Generated 'Boring History' Videos Are Flooding YouTube and Drowning Out Real History" — https://www.404media.co/ai-generated-boring-history-videos-are-flooding-youtube-and-drowning-out-real-history/ | Báo | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-90.txt) |
+| SRC-91 | Kết quả tìm kiếm công khai của YouTube cho 20 truyện cổ Việt Nam (truy vấn tiếng Anh) — https://www.youtube.com/results | Số đo của trợ lý | Đo 2026-11-03; [bản lưu](Evidence/SRC-91.txt) |
+| SRC-92 | Kết quả tìm kiếm công khai của YouTube cho 10 truy vấn về video để ngủ — https://www.youtube.com/results | Số đo của trợ lý | Đo 2026-11-03; [bản lưu](Evidence/SRC-92.txt) |
+| SRC-93 | Kết quả tìm kiếm kênh công khai của YouTube cho 11 kênh video để ngủ (số người đăng ký) | Số đo của trợ lý | Đo 2026-11-03; [bản lưu](Evidence/SRC-93.txt) |
 | SRC-74 | Podcastor, "How to Start a True Crime YouTube Channel" — https://podcastor.ai/blog/how-to-start-a-true-crime-youtube-channel | Hướng dẫn của công ty bán công cụ (Assumption) | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-74.txt); nguồn an toàn hơn và cảnh báo AP, Reuters |
 
 ## 8. Case studies (Hồ sơ tình huống thực chiến)

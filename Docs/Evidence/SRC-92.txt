@@ -1,0 +1,188 @@
+URL: https://www.youtube.com/results?hl=en&gl=US&search_query=<query>
+Retrieved: 2026-11-03
+Note: 10 truy vấn về video để ngủ (truyện, thần thoại, châu Á); "history for sleep Asia" trả 0 kết quả, có thể do lỗi đọc trang; tối đa 20 kết quả mỗi truy vấn; công cụ .github/scripts/youtube_search.py; kết quả bị cá nhân hóa.
+Truy vấn:
+folk tales for sleep adults
+bedtime stories for adults mythology
+Asian folklore for sleep
+Japanese folklore for sleep
+Chinese mythology sleep story
+Korean folk tales for sleep
+Vietnamese stories for sleep
+history for sleep Asia
+fairy tales to fall asleep to
+legends and myths for sleep
+---
+query	rank	title	length	channel	views	published	id
+folk tales for sleep adults	1	6 HRS Sleepy Fairytale Stories - Calm Bedtime Stories for Grown Ups - ASMR	6:05:39	Get Sleepy	1,240,833 views	2y ago	GHt8XyYshIQ
+folk tales for sleep adults	2	Grimm Fairy Tales: Bedtime Story Collection For Deep Sleep	2:42:35	Good Knights Sleep	280,379 views	9mo ago	iG5PQHgt3GE
+folk tales for sleep adults	3	A Cozy Sleep Story Collection of Scottish Myths & Legends	2:38:30	Sleepy Knights 	61,091 views	1y ago	HrFkEc35PoI
+folk tales for sleep adults	4	The first IRISH STORYTELLERS | ASMR Sleep Story | Ireland's History, Culture and Mythology	1:56:12	Irish Fantasy Sleep Stories	2,257 views	1y ago	7UWuHo98b6k
+folk tales for sleep adults	5	Irish Myths & Legends: Celtic Folklore Collection For Sleep	4:00:15	Good Knights Sleep	104,344 views	1y ago	8p8vdsKr5Us
+folk tales for sleep adults	6	4 HRS Sleepy Fairytale Stories - Calm Bedtime Stories for Grown Ups - ASMR	4:13:02	Get Sleepy	3,959,784 views	3y ago	kGz5Y_RFr7Y
+folk tales for sleep adults	7	Fairytales with RAIN 🌧️ Cozy Bedtime Stories for Deep Sleep 🌧️ Fairytales ALL NIGHT LONG	7:12:21	Get Sleepy	178,017 views	8mo ago	QfyOVZDPVpM
+folk tales for sleep adults	8	Fall Asleep FAST to 6 HOURS of Ancient Mysteries | No Ads	6:10:23	Good Knights Sleep	181,904 views	4mo ago	N7-lbkARDcM
+folk tales for sleep adults	9	Fall Asleep to 9 Hours of German Folklore | Human Voiced, No Ads	8:56:51	ASMR Historian	58,479 views	2y ago	CfxmKsYIkDY
+folk tales for sleep adults	10	The Most Relaxing Voice to Make You Sleep | The Fairy Tale Collectors | BEDTIME STORY	2:19:30	Get Sleepy	71,975 views	1y ago	JKhzIxln9Sg
+folk tales for sleep adults	11	Rainy Fairytale will Make You Sleep Instantly: The Silent Princess | Bedtime Story	3:30:00	Get Sleepy	47,523 views	2mo ago	4f0acwbbTpU
+folk tales for sleep adults	12	Beauty and the Beast 😴 The Coziest 2 HR Bedtime Story for Grown Ups	2:20:08	Get Sleepy	6,594,928 views	3y ago	emWd8rtCwGc
+folk tales for sleep adults	13	The Celtic Tale of The Morrigan: An Enchanted Bedtime Story | Irish Mythology	4:49:03	TheOtherLand	77,210 views	1y ago	Y9X9xRVV8Gw
+folk tales for sleep adults	14	The Brothers Grimm Classic Fairy Tales 🌙 Bedtime Get Sleepy Stories	2:01:44	Sleepy Stories	32,800 views	1y ago	-sW_dwi2RUg
+folk tales for sleep adults	15	Bedtime Sleep Stories | 🌙 Hecate the Goddess of the Moon & Witches 🧙‍♀️| Greek Mythology Sleep Story	46:55	Soothing Pod Meditation Affirmations Sleep Stories	345,677 views	5y ago	6edCds7ksWw
+folk tales for sleep adults	16	Rain and Storytelling | The Princess and the Pea | Bedtime Story for Grown Ups	2:00:07	Get Sleepy	2,443,275 views	3y ago	aPjg31co8rU
+folk tales for sleep adults	17	OVER 8 HOURS of Back to Back MAGICAL BEDTIME STORIES FOR GROWN UPS Volume 01 | Black Screen | No Ads	8:10:29	Dan Jones Sleep Stories	2,687,049 views	4y ago	A5J1MZ4SMrU
+folk tales for sleep adults	18	RAIN and Storytelling | Cinderella FULL STORY | Bedtime Story for Grown Ups	6:29:58	Get Sleepy	704,388 views	2y ago	zEEOAGhjztA
+folk tales for sleep adults	19	Calming Sleep Story for Overthinking Minds  |  The Rainy Day Bakery	2:19:50	Get Sleepy	5,543,004 views	3y ago	C9np6f1PgMY
+folk tales for sleep adults	20	Celtic Fairy Encounters, History & Lore For Sleep  	8:08:32	Good Knights Sleep	45,334 views	1y ago	AUDd3_m67VY
+bedtime stories for adults mythology	1	The ENTIRE Story of Greek Mythology	2:49:38	Dreamoria	6,495,763 views	1y ago	_fxCKCcBVQs
+bedtime stories for adults mythology	2	Bedtime Sleep Stories | 🌙 Hecate the Goddess of the Moon & Witches 🧙‍♀️| Greek Mythology Sleep Story	46:55	Soothing Pod Meditation Affirmations Sleep Stories	345,677 views	5y ago	6edCds7ksWw
+bedtime stories for adults mythology	3	Bedtime Sleep Stories | 💙 9 hrs GREEK MYTHOLOGY Stories Compilation 🔥 | Olympian Gods and Goddesses	9:38:24	Soothing Pod Meditation Affirmations Sleep Stories	151,945 views	1y ago	wfXm2XwxFCA
+bedtime stories for adults mythology	4	😴Greek Gods will Calm your Nervous system and Make you Sleep: Dreamy Myths of Greek Gods & Goddesses	8:30:34	Get Sleepy	254,884 views	8mo ago	Hp2W76l7gTg
+bedtime stories for adults mythology	5	Bedtime Sleep Stories | 💙 6 HRS Greek Mythology Stories Compilation 🔥 | Greek Gods & Goddesses	5:59:50	Soothing Pod Meditation Affirmations Sleep Stories	1,883,071 views	4y ago	By1-wZ9G2QQ
+bedtime stories for adults mythology	6	Bedtime Sleep Stories |💙 8 HRS Goddesses around the World Myths Compilation 🔥| Mythology Sleep Story	8:40:57	Soothing Pod Meditation Affirmations Sleep Stories	56,674 views	1y ago	9QikW9Ddbeo
+bedtime stories for adults mythology	7	Athena | The Most Powerful Goddess of Ancient Greece | Greek Mythology	2:35:23	Bedtime & Historian 	45,944 views	11mo ago	gvYjI7llyQU
+bedtime stories for adults mythology	8	Bedtime Sleep Stories | 🔥 The Myth of Atlantis | Sleep Story for Grown Ups | Greek Mythology Stories	48:48	Soothing Pod Meditation Affirmations Sleep Stories	305,367 views	1y ago	R7bV4hF9A7Q
+bedtime stories for adults mythology	9	Irish Myths & Legends: Celtic Folklore Collection For Sleep	4:00:15	Good Knights Sleep	104,344 views	1y ago	8p8vdsKr5Us
+bedtime stories for adults mythology	10	Fall Asleep to the ENTIRE Story of Hades — Ruler of the Underworld | Greek Mythology for Sleep	3:33:56	Bedtime & Historian 	231,909 views	11mo ago	RHk9Uz1UNNk
+bedtime stories for adults mythology	11	Fall Asleep to Greek Myths | Orpheus, Artemis, Apollo & Psyche	9:18:58	Myths For The Night	7,127 views	3mo ago	N9wjzHT6Hak
+bedtime stories for adults mythology	12	Sleep To Greek Mythology: 5 HRS With Rain & Cozy Fire Sounds	5:00:51	Good Knights Sleep	28,258 views	1y ago	32FcaN85rkY
+bedtime stories for adults mythology	13	Bedtime Sleep Stories | 💙 7 HRS Greek Mythology Stories compilation 🔥 | Greek Gods & Goddesses	7:01:01	Soothing Pod Meditation Affirmations Sleep Stories	163,485 views	2y ago	7Ft5CZut2jU
+bedtime stories for adults mythology	14	Bedtime Stories: Greek Mythology - The Story of Zeus	3:13	宗教與神話 小靈	No views	3 min ago	JkJr9xXizmw
+bedtime stories for adults mythology	15	Bedtime Sleep Stories |💙 5 hrs GREEK MYTHOLOGY Stories Compilation | Olympian Gods Stories for Sleep	5:51:31	Soothing Pod Meditation Affirmations Sleep Stories	23,070 views	1y ago	BQecdmHNo4c
+bedtime stories for adults mythology	16	Bedtime Sleep Stories |  💙 6 HRS Greek Mythology Compilation 🔥 | Sleep Story for Grown Ups | Heroes	6:00:22	Soothing Pod Meditation Affirmations Sleep Stories	60,575 views	2y ago	BBJAWSK4ONs
+bedtime stories for adults mythology	17	Fall Asleep To The Entire Story of The Hindu Mythology	1:33:31	So Sleepy	84,872 views	1y ago	oC8T6Inm7o8
+bedtime stories for adults mythology	18	Bedtime Sleep Stories | 👑 Hephaestus The God of Fire and Forge 🔥 | Greek Mythology Sleep Story	43:19	Soothing Pod Meditation Affirmations Sleep Stories	58,475 views	4y ago	nXVMv_N4TtQ
+Asian folklore for sleep	1	A Complete Guide to Japanese Mythology | Human Voiced, No Ads	1:05:15	ASMR Historian	101,338 views	13d ago	iAhzBojgT1k
+Asian folklore for sleep	2	A Full Guide to East Asian Folklore | Human Voiced, No Ads	5:09:46	ASMR Historian	29,606 views	1y ago	zfEM10VncW0
+Asian folklore for sleep	3	5 Hours of Asian Folklore | Human Voiced, No Ads	5:03:49	ASMR Historian	12,856 views	18h ago	MAhJUodPFvg
+Asian folklore for sleep	4	5 Hours of Nonstop Japanese Folklore | Human Voiced, No Ads	5:28:02	ASMR Historian	47,146 views	2y ago	jSca8c0XZY8
+Asian folklore for sleep	5	The Entire Story of Chinese Mythology | Night Time Historian ASMR	3:34:31	The Night Time Historian	9,205 views	1y ago	PMQxEfywjtg
+Asian folklore for sleep	6	Japanese Mythology to Fall Asleep To: The 9 Mystical Realms | Myths For Sleep | 2 Hours	2:01:52	Somnolent Scholar	334 views	1y ago	XcIs4hRSDuc
+Asian folklore for sleep	7	Fall Asleep To Ancient Chinese Myths: Dragons, Gods & The Water Ghost	6:31:04	Good Knights Sleep	50,934 views	10mo ago	TntjbqfsqYE
+Asian folklore for sleep	8	A Guide to Chinese Folklore | Human Voiced, No Ads	1:04:37	ASMR Historian	35,480 views	1y ago	70iS0i4gCJc
+Asian folklore for sleep	9	A Deep Dive into Japanese Ghost Lore  | Human Voiced, No Ads	1:04:58	ASMR Historian	129,900 views	1y ago	Uxts7VzLEus
+Asian folklore for sleep	10	A Guide to Japanese Folklore | Human Voiced, No Ads	1:01:32	ASMR Historian	180,890 views	1y ago	bKzMvrAEPzY
+Asian folklore for sleep	11	Samurai Tales of Old Japan: 2 Hours of Ancient Stories for Sleep	2:43:13	Good Knights Sleep	26,250 views	11mo ago	yuqBMP7rwcA
+Asian folklore for sleep	12	Mystical Japanese Tales for Sleepy Adults / 3 HRS Continuous Storytelling / Relaxing Sleep Stories	3:02:14	Relax for a while	50,593 views	2y ago	9rIltdM_Vzo
+Asian folklore for sleep	13	ENTIRE JAPANESE MYTHOLOGY FOR SLEEP - HISTORY FOR SLEEP	2:24:11	SleepSonic	4,557 views	1y ago	xPzqM5AOFSo
+Asian folklore for sleep	14	Japanese Myths, Legends and Folk Tales - Softly Spoken Sleepy Stories	1:05:42	Lights Out Library Podcast - Sleep Documentaries	2,845 views	9mo ago	MGasfIL9vHU
+Asian folklore for sleep	15	Dragon King: Ancient Japanese Folktale | Magical Bedtime Story | Cozy Scottish ASMR | Samurai Myth	6:00:24	Good Knights Sleep	101,524 views	2y ago	2iX664co2wM
+Asian folklore for sleep	16	The Entire Story of Japanese Mythology | Night Time Historian ASMR	2:49:38	The Night Time Historian	5,091 views	1y ago	gZfggcv2JxE
+Asian folklore for sleep	17	A Guide to Japanese Demonology | Human Voiced, No Ads	1:11:20	ASMR Historian	360,832 views	1y ago	o5lMz98B3Hc
+Asian folklore for sleep	18	Learn Chinese While Sleeping | Chinese Story: Why can’t they be together?	9:17:12	Learn Chinese Through Podcast	390,284 views	1y ago	0BPXdVXvMFQ
+Asian folklore for sleep	19	9 Hours of Asian History | For Deep Sleep | Human Voiced, No Ads	9:02:23	ASMR Historian	45,953 views	1y ago	xUQvt_9gG3E
+Asian folklore for sleep	20	Boring History For Sleep | Your Life as a Geisha and more	2:22:39	Sleepless Historian	485,589 views	1y ago	ndPvh4DLWzU
+Japanese folklore for sleep	1	Japanese Mythology to Fall Asleep To: The 9 Mystical Realms | Myths For Sleep | 2 Hours	2:01:52	Somnolent Scholar	334 views	1y ago	XcIs4hRSDuc
+Japanese folklore for sleep	2	5 Hours of Nonstop Japanese Folklore | Human Voiced, No Ads	5:28:02	ASMR Historian	47,146 views	2y ago	jSca8c0XZY8
+Japanese folklore for sleep	3	A Guide to Japanese Folklore | Human Voiced, No Ads	1:01:32	ASMR Historian	180,890 views	1y ago	bKzMvrAEPzY
+Japanese folklore for sleep	4	The Entire Story of Japanese Mythology | Night Time Historian ASMR	2:49:38	The Night Time Historian	5,091 views	1y ago	gZfggcv2JxE
+Japanese folklore for sleep	5	Japanese Myths Explained | Human Voiced, No Ads	1:05:15	ASMR Historian	101,338 views	13d ago	iAhzBojgT1k
+Japanese folklore for sleep	6	ENTIRE JAPANESE MYTHOLOGY FOR SLEEP - HISTORY FOR SLEEP	2:24:11	SleepSonic	4,557 views	1y ago	xPzqM5AOFSo
+Japanese folklore for sleep	7	Japanese Mythology Sleep Stories: Creation Myth, Jimmu, Momotaro, Forty-seven Ronin... (ASMR)	2:29:50	The French Whisperer ASMR	276,699 views	5y ago	9y4AS8LJ9Tw
+Japanese folklore for sleep	8	A Guide to Japanese Demonology | Human Voiced, No Ads	1:11:20	ASMR Historian	360,832 views	1y ago	o5lMz98B3Hc
+Japanese folklore for sleep	9	Mystical Japanese Tales for Sleepy Adults / 3 HRS Continuous Storytelling / Relaxing Sleep Stories	3:02:14	Relax for a while	50,593 views	2y ago	9rIltdM_Vzo
+Japanese folklore for sleep	10	Samurai Tales of Old Japan: 2 Hours of Ancient Stories for Sleep	2:43:13	Good Knights Sleep	26,250 views	11mo ago	yuqBMP7rwcA
+Japanese folklore for sleep	11	A Deep Dive into Japanese Ghost Lore  | Human Voiced, No Ads	1:04:58	ASMR Historian	129,900 views	1y ago	Uxts7VzLEus
+Japanese folklore for sleep	12	Learn Japanese While You Sleep | Gentle Folktales (JLPT N5–N4)	1:09:45	OYASUMI JAPANESE CHANNEL	36,811 views	10mo ago	A3rjkGN8_Dk
+Japanese folklore for sleep	13	[EN] Japanese folk stories and fairy tales – 3 Hours Audiobook – Storytelling for Sleep	3:12:39	Roby's Bookshelf – Italiano	64,429 views	1y ago	CC1p8CCGzsQ
+Japanese folklore for sleep	14	A Dream Inside a Dream | The Coziest Japanese Tale for Grown Ups	1:34:08	Get Sleepy	1,200,412 views	3y ago	G3QO1oGtlu8
+Japanese folklore for sleep	15	Dragon King: Ancient Japanese Folktale | Magical Bedtime Story | Cozy Scottish ASMR | Samurai Myth	6:00:24	Good Knights Sleep	101,524 views	2y ago	2iX664co2wM
+Japanese folklore for sleep	16	The ENTIRE Story of Japanese Mythology | Boring History For Sleep	2:35:53	Boring History Echoes	1,460 views	10mo ago	hJdcvEebk_I
+Japanese folklore for sleep	17	2+ Hours of Japan Urban Legend to fall asleep to	2:30:50	Everything Sleep	593 views	1y ago	UPf8Ey_0LUY
+Japanese folklore for sleep	18	Japanese Folk Tales | Part 1 | Human Voiced, No Ads	1:31:42	ASMR Historian	20,583 views	2y ago	gpLqHrZQ2y8
+Japanese folklore for sleep	19	Relaxing Japanese Fairy Tales Audiobook | 8-Hour Rainy Night Bedtime Stories	8:10:59	Sleepy Sounds Audiobooks	34,271 views	2y ago	eJo6GiYJsHI
+Japanese folklore for sleep	20	Japanese Myths, Legends and Folk Tales - Softly Spoken Sleepy Stories	1:05:42	Lights Out Library Podcast - Sleep Documentaries	2,845 views	9mo ago	MGasfIL9vHU
+Chinese mythology sleep story	1	Fall Asleep To Ancient Chinese Myths: Dragons, Gods & The Water Ghost	6:31:04	Good Knights Sleep	50,934 views	10mo ago	TntjbqfsqYE
+Chinese mythology sleep story	2	The Entire Story of Chinese Mythology | Night Time Historian ASMR	3:34:31	The Night Time Historian	9,205 views	1y ago	PMQxEfywjtg
+Chinese mythology sleep story	3	A Guide to Chinese Folklore | Human Voiced, No Ads	1:04:37	ASMR Historian	35,480 views	1y ago	70iS0i4gCJc
+Chinese mythology sleep story	4	Full Chinese Mythology Sleep Story | The Monkey King Who Challenged The Heaven	2:39:59	Mythborn	364 views	2mo ago	XcBvgLaITIc
+Chinese mythology sleep story	5	Chinese Mythology to Fall Asleep To: Dragons, Immortals & The Heavens | Myths For Sleep | 2 Hours	2:06:43	Somnolent Scholar	94 views	1y ago	1CS2Cuy3RVM
+Chinese mythology sleep story	6	✨ He Shot Down Nine Suns | Chinese Mythology Sleep Story ✨	18:48	Bedtime Myths Sleep	6 views	1mo ago	WNTovDfoJZE
+Chinese mythology sleep story	7	The ENTIRE Story of Chinese Mythology | History for Sleep	2:19:13	History at Night	1,203 views	10mo ago	dp63uC8HED8
+Chinese mythology sleep story	8	Chinese Mythology Sleep Story: Sun Wukong (Monkey King)	1:12:25	Midnight Myths	1,067 views	6mo ago	Djk5KO74OH4
+Chinese mythology sleep story	9	Creation Stories in Chinese Mythology	23:16	Xiran Jay Zhao	458,572 views	4y ago	HI0a6OzcQ18
+Chinese mythology sleep story	10	Fall Asleep to The ENTIRE Story of Ancient China	3:22:35	The Quiet Conquest	45,553 views	1y ago	47TQRsEc9Dk
+Chinese mythology sleep story	11	The Forgotten Chinese Myth of the Ten Suns | Fall Asleep to Ancient Legends	1:40:49	Sleep With Forgotten Tales	No views	17h ago	cTofDzGEWf0
+Chinese mythology sleep story	12	The ENTIRE Story of Chinese Mythology	3:13:25	Relax Story	194 views	5mo ago	dfF27dosu2o
+Chinese mythology sleep story	13	01 盘古开天  Unintentional ASMR Chinese mythology creation night story for sleep  PanGu opened sky	27:52	yanghaiying	4,465 views	8mo ago	l61HKNn_zvM
+Chinese mythology sleep story	14	The ENTIRE Story of Chinese Mythology | History For Sleep	3:23:10	Mythic Lore	314 views	1mo ago	ybC1oaBPe88
+Chinese mythology sleep story	15	Chang’e Flies to the Moon | Chinese Mythology Sleep Story for Adults	27:01	Chinese Sleep Stories	51 views	2mo ago	PpVM1NKb5-M
+Chinese mythology sleep story	16	*NO ADS* How Ancient China Built the Great Wall | The Full Story for Sleep	3:06:08	DriftToSleep	383 views	8mo ago	i1ukPtD2qx8
+Chinese mythology sleep story	17	A Dream Inside a Dream | The Coziest Japanese Tale for Grown Ups	1:34:08	Get Sleepy	1,200,412 views	3y ago	G3QO1oGtlu8
+Chinese mythology sleep story	18	The ENTIRE History of China | Ancient to Modern	3:56:31	Bedtime & Historian 	265,171 views	7mo ago	XTZ3XbmXDpE
+Chinese mythology sleep story	19	✨ The Men Who Repair the Moon | Chinese Mythology Sleep Story for Deep Sleep ✨	23:54	Bedtime Myths Sleep	7 views	1mo ago	UxS0mHfl49U
+Chinese mythology sleep story	20	Fuxi Draws the Eight Trigrams | Chinese Mythology Sleep Story	23:49	Chinese Sleep Stories	6 views	1mo ago	FAZcRYszok0
+Korean folk tales for sleep	1	5 Korean Folktales for Sleep 🎑 | Relaxing Bedtime Stories | Learn Korean While You Sleep	39:23	Didi의 한국문화 Podcast	65,073 views	2y ago	lsO2yFtKYMY
+Korean folk tales for sleep	2	A Korean Bedtime Story to Fall Asleep To 🌙 The Golden Axe | 45 Min Slow Korean (KOR/ENG sub)	45:56	Korean With Jinwoo & Jinny / KWJJ	1,318 views	2mo ago	znBKQf9_nEc
+Korean folk tales for sleep	3	Forgotten Korean Folk Tales | 3 Hour Sleep Story — Screen Turns Off to Save Battery	3:03:08	Quiet Hours — Sleep Stories	21 views	1mo ago	lsC6TJbtBUo
+Korean folk tales for sleep	4	A Guide to Korean Folklore | Human Voiced, No Ads	1:10:45	ASMR Historian	54,691 views	1y ago	vT_qx05HyKE
+Korean folk tales for sleep	5	Sleep Stories | 8 Korean Folktales for Deep Sleep & Relaxation	55:58	K-Folk Tales	201 views	7mo ago	Zp7C07IdL9E
+Korean folk tales for sleep	6	Korean Sleep Stories | The Rabbit and the Dragon King & More | 1 Hour	1:37:15	The Folklore Hearth	59 views	3mo ago	F9uYhMFKkn4
+Korean folk tales for sleep	7	KOREAN FOLK TALES Full Audiobook	3:39:52	Audio Books	970 views	2y ago	1csQe0MSNEw
+Korean folk tales for sleep	8	A Night at the Dragon King's Palace | Korean Folktale for Sleep	25:07	Moonlit Korea	22 views	2d ago	Vv1Oir7GND8
+Korean folk tales for sleep	9	The Woodcutter and the Heavenly Maiden | Korean Folktale for Sleep	15:09	Moonlit Korea	13 views	2d ago	6ZJm880t2m4
+Korean folk tales for sleep	10	Korean Folktales to Fall Asleep To | 42 Min of Calm Sleep Stories for Adults	41:48	Korea FableNest	3 views	2w ago	QVAxKEb9JYU
+Korean folk tales for sleep	11	15 of the Most Popular Korean Folk Tales in a Nutshell... (ASMR-ish.. sleep guaranteed)	1:54:59	TutorSoo 튜터수	268 views	2y ago	aoX4C7_cajU
+Korean folk tales for sleep	12	Some Neat Korean Folktales (ft. Black Desert Online)	12:51	Jake Doubleyoo	638,833 views	3y ago	eoQQg8mVxdA
+Korean folk tales for sleep	13	Korean Fairy Tales | Dark Screen Audiobook for Sleep	5:52:10	Sleep Audiobooks	24,418 views	3y ago	2bY7fi3Zjrk
+Korean folk tales for sleep	14	[ASMR] Soft-Spoken Korean Folk Tales for Sleep | Classic Children’s Stories	46:24	ASMRwithJulia	2,114 views	10mo ago	NJLINmDUsUw
+Korean folk tales for sleep	15	은혜갚은 호랑이 | The Grateful Tiger - A Tale of Kindness Repaid | Korean Folk Tale	9:26	한국 이야기	1,113 views	9mo ago	64IhMGB-o-k
+Korean folk tales for sleep	16	Korea's Cinderella: The Lost Flower Shoe | Kongjwi and Patjwi | Sleep Story for Adults	13:55	Sleepy Korean Tales	16 views	10d ago	u239nadNmp8
+Vietnamese stories for sleep	1	The Vietnam War Explained Slowly and Calmly | Relaxing History for Sleep | No Adverts	2:36:41	Sleepy History Channel	94,430 views	8mo ago	-ASJBiDkIAE
+Vietnamese stories for sleep	2	Vietnam War from the North Vietnamese Perspective | war history for sleep	1:46:00	war historian sleepy	29,582 views	11mo ago	fO_LoZZhqBk
+Vietnamese stories for sleep	3	Vietnam Sleep Story Journey || Soothing & Relaxing Vibes	41:56	Poetic Stories	119 views	7mo ago	MKlBOqYALcc
+Vietnamese stories for sleep	4	Top 10 Most Illustrious Scholars in Vietnamese History	1:53:40	Sử Việt	814 views	5h ago	o9WWVb1FDgQ
+Vietnamese stories for sleep	5	Fall Asleep to the Vietnam's History: 20,000 Years Through the Ages	2:34:41	Ancient Sleep	82 views	1y ago	pNphsR739H4
+Vietnamese stories for sleep	6	The Story of the Vietnamese Boat People | Escape Across the Sea | Dark History	2:12:35	Bedtime & Historian 	4,404 views	6mo ago	AExSxX0tF9E
+Vietnamese stories for sleep	7	Whispers of the Ocean: A Calming Vietnamese Legend | Sleep Story	2:00:27	Asian Insomnia Folktales	5 views	2mo ago	u85fdQ3eiuk
+Vietnamese stories for sleep	8	Nearly 2 Hours of Vietnamese Ghost Stories to Fall Asleep To | Quy Nhap Trang (Full Saga)	1:51:19	GHOSTS OF VIETNAM 369	58 views	2mo ago	QCYdELLI3cg
+Vietnamese stories for sleep	9	Vietnamese Conversation: Learn while you Sleep with 2000 words	4:38:55	Learn Vietnamese with VietnamesePod101.com	64,581 views	5y ago	Yyj0FZZq_CQ
+Vietnamese stories for sleep	10	Learn Vietnamese while you sleep, Listen to Vietnamese fork tales	31:03	Vietnamese with Danh	165 views	2w ago	dXFIYQ60VKc
+Vietnamese stories for sleep	11	Deep Sleep in Vietnam 🇻🇳 | Vietnamese Ambience, Relaxing Sleep Music,Insomnia Aid.@AshwoodSleepJourney	2:09:25	Ashwood Sleep Journey	1,336 views	9mo ago	C-AhN0-xmfQ
+Vietnamese stories for sleep	12	The Golden Starfruit Tree 🌿| A Healing Vietnamese Folktale & English Sleep Story	6:41	Vietnamese Lullaby	2 views	3mo ago	w15Ib5susfE
+Vietnamese stories for sleep	13	Vietnamese Conversation: Learn while you Sleep with 1500 words	3:29:53	Learn Vietnamese with VietnamesePod101.com	13,216 views	5y ago	5kGvOV2qavY
+Vietnamese stories for sleep	14	Learn Vietnamese While Sleeping 8 Hours - ALL Basic Phrases You Need	8:56:26	Learn Vietnamese with VietnamesePod101.com	14,542 views	2y ago	8WQR3Y6XimI
+Vietnamese stories for sleep	15	Falling Asleep to Vietnam Stories | Cozy Travel Narration in the Spirit of Anthony Bourdain	40:58	Bourdains Wisdom	259 views	2mo ago	LYTb83HzBpI
+Vietnamese stories for sleep	16	Why You Wouldn’t Last a Day As a Sapper in the Vietnam War | History For Sleep	2:25:46	History For Lunatics by Daniel	3,493 views	1y ago	FlqKdS8oo7s
+Vietnamese stories for sleep	17	Learn English While You Sleep | How to learn English effectively: Living with a Host Family (A2)	2:20:09	Tiếng Anh Suki	300 views	2h ago	APLE5TIiMKI
+Vietnamese stories for sleep	18	Learn Vietnamese While Sleeping – Basic Phrases for Beginners	21:02	Vietvuive - Learn Vietnamese	4,694 views	8mo ago	xlwxde_nLwc
+fairy tales to fall asleep to	1	4 HRS Sleepy Fairytale Stories - Calm Bedtime Stories for Grown Ups - ASMR	4:13:02	Get Sleepy	3,959,784 views	3y ago	kGz5Y_RFr7Y
+fairy tales to fall asleep to	2	Fairytales with RAIN 🌧️ Cozy Bedtime Stories for Deep Sleep 🌧️ Fairytales ALL NIGHT LONG	7:12:21	Get Sleepy	178,017 views	8mo ago	QfyOVZDPVpM
+fairy tales to fall asleep to	3	6 HRS Sleepy Fairytale Stories - Calm Bedtime Stories for Grown Ups - ASMR	6:05:39	Get Sleepy	1,240,833 views	2y ago	GHt8XyYshIQ
+fairy tales to fall asleep to	4	10+ Hours of Fairytales to fall asleep to	11:10:23	sleepy Quest	234,149 views	1y ago	Z2Son5cz-ZA
+fairy tales to fall asleep to	5	Grimm Fairy Tales: Bedtime Story Collection For Deep Sleep	2:42:35	Good Knights Sleep	280,379 views	9mo ago	iG5PQHgt3GE
+fairy tales to fall asleep to	6	Calm Your Mind with a Fairytale | The Princess and the Book of Sleep | Bedtime Story	3:30:01	Get Sleepy	55,881 views	1mo ago	spEry1VWY94
+fairy tales to fall asleep to	7	2 Hours of Best Fairy Tales 🐷👑❄️ Rapunzel, Three Little Pigs & More | Bedtime Stories for Kids	2:03:56	Fairy Tales and Stories for Kids	352,574 views	1y ago	eaPE_Dwti60
+fairy tales to fall asleep to	8	A Fairy Tale Bedtime Story | The Fairy Forest | A Magical Fairy Story for Sleep	41:38	Get Sleepy	875,720 views	4y ago	dXiI_U7f3Mg
+fairy tales to fall asleep to	9	Classic Fairytale Story for Sleep | The Glass Mountain | Fairytale Bedtime Story	56:21	Get Sleepy	495,633 views	3y ago	VA_gLPqgMiQ
+fairy tales to fall asleep to	10	10 HOURS of Continious Fairytales to Fall Alseep to | A Sleepy Fairytale Story Collection	10:00:00	Stephen Dalton Sleep Stories	524,617 views	2y ago	fkK6ADVKwXw
+fairy tales to fall asleep to	11	6 hours of Fairy Tales to help you sleep (with rain sounds) | ASMR Bedtime Story	6:13:35	Down To Sleep	563,112 views	3y ago	EQeIgVBWI3U
+fairy tales to fall asleep to	12	Beauty and the Beast 😴 The Coziest 2 HR Bedtime Story for Grown Ups	2:20:08	Get Sleepy	6,594,928 views	3y ago	emWd8rtCwGc
+fairy tales to fall asleep to	13	7 HRS of Uninterrupted Storytelling/ Sleepy Fairytales Audiobook (Vol 2) / Sleep All Night Long!	6:53:07	Relax for a while	699,556 views	3y ago	fpR15d3tOi0
+fairy tales to fall asleep to	14	Hansel and Gretel + Goldilocks + Lazy Girl | Bedtime Stories for Kids in English | Fairy Tales	47:07	Fairy Tales and Stories for Kids	1,466,103 views	3y ago	6hg3Y9pT1zs
+fairy tales to fall asleep to	15	The Rain Fairy 🌧️ | Bedtime Story with Soothing Rain Sounds for Kids 🌙	15:57	EduTales For Kids	291,983 views	1y ago	gEHxO312zWQ
+fairy tales to fall asleep to	16	Rainy Fairytale will Make You Sleep Instantly: The Silent Princess | Bedtime Story	3:30:00	Get Sleepy	47,523 views	2mo ago	4f0acwbbTpU
+fairy tales to fall asleep to	17	Fall Asleep to Grimm's Fairy Tales by Brothers Grimm | 8 Hours Bedtime Story Compilation	8:00:00	Sleepy Tales	13,452 views	1y ago	uWod0Yx0dGI
+fairy tales to fall asleep to	18	8 Fairytales for Sleep | 4-Hour Soothing Bedtime Stories	4:00:37	Relax for a while	42,063 views	8mo ago	0ht6bcpB7d0
+fairy tales to fall asleep to	19	COZY FAIRYTALE for Sleep ✨ The Frost King ✨ A Soothing Fairytale	4:00:00	Get Sleepy	191,875 views	1y ago	Lq5ev3_lEiw
+fairy tales to fall asleep to	20	7 Princess Stories -  Bedtime Stories | Fairy Tales	1:16:50	Fairy Tales and Stories for Kids	19,007,085 views	8y ago	QvNtsUE2Klw
+legends and myths for sleep	1	Dragon Lore & History | Myths & Legends for Sleep	8:00:35	Good Knights Sleep	66,341 views	1y ago	PH1QZPO2WBQ
+legends and myths for sleep	2	The ENTIRE Story of Greek Mythology	2:49:38	Dreamoria	6,495,763 views	1y ago	_fxCKCcBVQs
+legends and myths for sleep	3	😴Greek Gods will Calm your Nervous system and Make you Sleep: Dreamy Myths of Greek Gods & Goddesses	8:30:34	Get Sleepy	254,884 views	8mo ago	Hp2W76l7gTg
+legends and myths for sleep	4	ENTIRE JAPANESE MYTHOLOGY FOR SLEEP - HISTORY FOR SLEEP	2:24:11	SleepSonic	4,557 views	1y ago	xPzqM5AOFSo
+legends and myths for sleep	5	Bedtime Sleep Stories |💙 5 hrs GREEK MYTHOLOGY Stories Compilation | Olympian Gods Stories for Sleep	5:51:31	Soothing Pod Meditation Affirmations Sleep Stories	23,070 views	1y ago	BQecdmHNo4c
+legends and myths for sleep	6	Bedtime Sleep Stories | 💙 7 HRS Greek Mythology Stories compilation 🔥 | Greek Gods & Goddesses	7:01:01	Soothing Pod Meditation Affirmations Sleep Stories	163,485 views	2y ago	7Ft5CZut2jU
+legends and myths for sleep	7	Fall Asleep To Ancient Chinese Myths: Dragons, Gods & The Water Ghost	6:31:04	Good Knights Sleep	50,934 views	10mo ago	TntjbqfsqYE
+legends and myths for sleep	8	Bedtime Sleep Stories | 💙 9 hrs GREEK MYTHOLOGY Stories Compilation 🔥 | Olympian Gods and Goddesses	9:38:24	Soothing Pod Meditation Affirmations Sleep Stories	151,945 views	1y ago	wfXm2XwxFCA
+legends and myths for sleep	9	The Entire Norse Creation to Fall Asleep To | Myths For Sleep | 2 Hours	2:26:13	Somnolent Scholar	2,890 views	1y ago	Tm6wQ7NB0bA
+legends and myths for sleep	10	💤Ancient Legend That Calms Your Mind & Put You to Sleep: A Dreamy Myth of Artemis 💤	2:10:00	Get Sleepy	51,573 views	1y ago	s8ruvFXYGI4
+legends and myths for sleep	11	Irish Myths & Legends: Celtic Folklore Collection For Sleep	4:00:15	Good Knights Sleep	104,344 views	1y ago	8p8vdsKr5Us
+legends and myths for sleep	12	The Myth and Story of Apollo Explained | Sleepy History	5:42:35	Sleepy History Time	20,593 views	7mo ago	-3NgZq_XOZg
+legends and myths for sleep	13	Fall Asleep with Greek Mythology | The Complete Story of The 12 Titans	4:12:42	Bedtime History Relaxation	231,600 views	1mo ago	ACnJ8PzuiRg
+legends and myths for sleep	14	Bedtime Sleep Stories | 💙 7 HRS Greek Mythology Stories Compilation 🔥 | Famous Greek Myths	7:18:21	Soothing Pod Meditation Affirmations Sleep Stories	1,417,729 views	3y ago	xDUv10vFIqA
+legends and myths for sleep	15	NO ADS* The Complete Story of Nordic Folklore to Fall Asleep To | Norse Mythology	4:01:30	DriftToSleep	118,238 views	7mo ago	f3PoTI7l4Zo
+legends and myths for sleep	16	Fall Asleep to the ENTIRE Story of Celtic Mythology	3:07:10	The Quiet Conquest	59,786 views	1y ago	78BBaeREyT0
+legends and myths for sleep	17	No Ads * The Entire Story of Greek Mythology | History for sleep	3:30:05	DriftToSleep	308,135 views	6mo ago	cVfzC6Ds3ZM
+legends and myths for sleep	18	Enchanting IRISH Mythology: Celtic Myths & Legends | Calm Cozy Scottish ASMR | Magical Bedtime Tales	6:47:55	Good Knights Sleep	595,590 views	2y ago	TqbJ4sUXeA0
+legends and myths for sleep	19	Myths Of The VIKINGS: Norse God Tales | Fantasy Bedtime Stories | Thor & Loki | Cozy Scottish ASMR	6:01:01	Good Knights Sleep	706,254 views	2y ago	4y9ZX6C8N9Y
+legends and myths for sleep	20	Sleep To 4 HRS Of British Myths & Legends | ASMR Bedtime Tales	4:02:34	Good Knights Sleep	38,963 views	11mo ago	k1w-uhSUglc

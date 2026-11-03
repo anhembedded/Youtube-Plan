@@ -1,0 +1,407 @@
+URL: https://www.youtube.com/results?hl=en&gl=US&search_query=<query>
+Retrieved: 2026-11-03
+Note: 20 truyện mẫu Việt Nam, truy vấn tiếng Anh; tối đa 20 kết quả mỗi truy vấn; công cụ .github/scripts/youtube_search.py; kết quả bị cá nhân hóa.
+Truy vấn:
+Lac Long Quan and Au Co legend
+Thanh Giong legend
+Son Tinh Thuy Tinh legend
+Lang Lieu banh chung legend
+Mai An Tiem watermelon legend
+Chu Dong Tu Tien Dung legend
+An Duong Vuong My Chau Trong Thuy legend
+Le Loi returns the sword Hoan Kiem lake legend
+Tam Cam Vietnamese fairy tale
+So Dua coconut shell Vietnamese fairy tale
+Thach Sanh Vietnamese folk tale
+hundred knot bamboo Vietnamese folk tale
+betel and areca legend Vietnam
+Chu Cuoi moon Vietnamese legend
+Tu Thuc meets a fairy Vietnamese legend
+Nam Xuong woman Vietnamese tale
+Hon Vong Phu waiting wife rock legend
+Kitchen Gods Tao Quan Vietnamese legend
+Truong Chi My Nuong Vietnamese legend
+Ha Long Bay descending dragon legend
+---
+query	rank	title	length	channel	views	published	id
+Lac Long Quan and Au Co legend	1	The Legend of Lac Long Quan and Au Co: Birth of the Vietnamese Nation | Timeless History	7:20	Timeless History	365 views	1y ago	h_MjMLnFzfE
+Lac Long Quan and Au Co legend	2	The Legend of Lạc Long Quân and Âu Cơ	3:28	Children's Discovery Museum of San Jose	8,598 views	4y ago	AxEy9swQQ6s
+Lac Long Quan and Au Co legend	3	Nguồn gốc người Việt  | Sự thật ẩn sau huyền thoại Lạc Long Quân – Âu Cơ	8:48	GIAI THOẠI SỬ VIỆT	4,365 views	11mo ago	wISbU7X-LaU
+Lac Long Quan and Au Co legend	4	Văn Dâng Quốc Tổ Lạc Long Quân | Cội Nguồn Con Rồng Cháu Tiên | Hát Văn Sử Thi	41:18	Phật Giáo Làng Sen	22,215 views	5mo ago	93KgL1IKoZY
+Lac Long Quan and Au Co legend	5	Lạc Long Quân - Âu Cơ Và Nguồn Gốc Người Việt	7:44	Dòng Máu Việt	344,831 views	4y ago	IIu0G7uxCAc
+Lac Long Quan and Au Co legend	6	Lac Long Quan and Au Co: The Truth Behind the Vietnamese Legend of the Hundred-Egg Birth	17:28	Giải Mã 	264 views	1mo ago	6lJw6NCF8Ns
+Lac Long Quan and Au Co legend	7	Sự Tích Con Rồng Cháu Tiên - Lạc Long Quân và Âu Cơ | Cổ Tích Việt Nam 3D | Ngày Xửa Ngày Xưa	3:02	Ngày Xửa Ngày Xưa	9,934 views	9mo ago	XgNo8idnEOM
+Lac Long Quan and Au Co legend	8	SỰ TÍCH LẠC LONG QUÂN VÀ ÂU CƠ | LỊCH SỬ VUA HÙNG I DỖ TỔ MÙNG 10/3| Cổ Tích Việt Nam Mới Nhất 2025	7:34	Cô Bé Nón Xanh	1,548 views	1y ago	IZhrI9EG9FM
+Lac Long Quan and Au Co legend	9	Vietnam Origin Story Explained - Children of Dragon and Fairy  | Lạc Long Quân & Âu Cơ Fairytale	4:51	Custom Asia Travel	867 views	7mo ago	ihIrK3T5Aj0
+Lac Long Quan and Au Co legend	10	Truyền Thuyết Lạc Long Quân Theo Góc Nhìn Lịch Sử | Việt Sử Toàn Thư	21:25	Việt Sử Toàn Thư	9,442 views	2y ago	2WJ6zrnlRAY
+Lac Long Quan and Au Co legend	11	The Legend of Lac Long Quan & Au Co | The Origin of Vietnam	5:30	Tales From Vietnam	76 views	1mo ago	lJ7R41nTjm0
+Lac Long Quan and Au Co legend	12	Truyền Thuyết Lạc Long Quân & Âu Cơ | Phim Hoạt Hình Việt Nam	16:44	Kênh Hoạt Hình Việt Nam	7,215 views	10mo ago	EwBK12iaLSk
+Lac Long Quan and Au Co legend	13	THE LEGEND OF LAC LONG QUAN AND AU CO (Listen to a Great Story)	10:02	NGHE KỂ CHUYỆN HAY	82,498 views	5y ago	KvUbZVXp5TE
+Lac Long Quan and Au Co legend	14	ÂU CƠ & LẠC LONG QUÂN ( TÓM TẮT CHUYỆN )	2:39	Lĩnh Nam Huyền Thoại	58 views	9d ago	8pIFVoqkL-E
+Lac Long Quan and Au Co legend	15	CON RỒNG CHÁU TIÊN: LẠC LONG QUÂN DIỆT TAM YÊU | Truyền Thuyết Việt Nam | Phim Trọn Bộ 2026 | 4K	59:37	Huyền Sử Việt	23,983 views	3mo ago	lcoiQLXgxFw
+Lac Long Quan and Au Co legend	16	Phim Hoạt Hình Hay Nhất - Truyền Thuyết Con Rồng Cháu Tiên - Hoạt Hình Cổ Tích Việt Nam	21:52	Kênh Thiếu Nhi - BHMEDIA	5,383,134 views	6y ago	bMZVnWhGGZY
+Lac Long Quan and Au Co legend	17	Truyền thuyết Lạc Long Quân và Âu Cơ	1:06	Sev Huynh	119 views	6d ago	DaMlTmxtOlg
+Lac Long Quan and Au Co legend	18	Legend of Âu Cơ and Lạc Long Quân- Read the story before bed	12:09	Thỏ nhí TV	1,357 views	5y ago	lKoRvK53gK0
+Lac Long Quan and Au Co legend	19	🔥 LAC LONG QUAN & AU CO – The Secret of 100 Children from 100 Eggs | The Legend of Vietnamese Ori...	14:37	Vòng Xoáy Lịch Sử	416 views	1mo ago	9RLFaP6tlt0
+Lac Long Quan and Au Co legend	20	The Legend of Lac Long Quan and Au Co by Vietnamese Classical Tales	4:24	TellStory by Gerald Nguyen	840 views	7mo ago	JVbZRalxobM
+Thanh Giong legend	1	[Thần thoại sử Việt] - Truyền thuyết Thánh Gióng	5:43	Vạn Tích	7,929,747 views	8y ago	W7n0A0ei0h4
+Thanh Giong legend	2	The Legend Of Thanh Giong - Vietnamese famous folk tales	6:36	Tro Ve Tuoi Tho Yeu	42 views	1y ago	7YMDIQ8ykPE
+Thanh Giong legend	3	𝐓𝐡𝐞 𝐋𝐞𝐠𝐞𝐧𝐝 𝐨𝐟 𝐒𝐚𝐢𝐧𝐭 𝐆𝐢𝐨𝐧𝐠 - 𝙁𝙪𝙡𝙡 𝙀𝙥𝙞𝙨𝙤𝙙𝙚	1:06:00	TonyTV	1,989,769 views	9mo ago	PXkp8jO5LyU
+Thanh Giong legend	4	𝐓𝐨𝐧𝐲 | GIONG GOD - Episode 1: The Fated Child	27:00	TonyTV	2,347,247 views	1y ago	oqq3--GGScI
+Thanh Giong legend	5	THÁNH GIÓNG defeats the Yin invaders | DẠI VIỆT THIÊN THU KÝ - Episode 2	31:31	iPhim TV	2,715,036 views	7mo ago	OD8GCKjyUYU
+Thanh Giong legend	6	Episode 2: Thanh Giong | The Boy Who Defeated an Army and Ascended to Heaven	5:57	Atlas of the Curious	30 views	1mo ago	VDqDW_Xjhv8
+Thanh Giong legend	7	Tale of Thanh Giong	1:58	Xanh Tre	2,370 views	11y ago	5rzdOX3VuuI
+Thanh Giong legend	8	🇻🇳 THE LEGEND OF SAINT GIÓNG | Vietnamese Folklore Animation	5:22	Moonlit Legends	35 views	2mo ago	6vE15O0D8UA
+Thanh Giong legend	9	Legend - SAINT GIONG defeats the foreign invaders	13:41	Hồn Việt Kỳ Sử	54,922 views	3mo ago	X_QEgZsb9Ls
+Thanh Giong legend	10	Legend of Thanh Giong	2:11	LỊCH SỬ 4000 NĂM	129 views	7y ago	ABWatZGPCI4
+Thanh Giong legend	11	EP3. The legend of  Thanh Giong / Huyền thoại Thánh Gióng	5:03	Xuan Phong stories	4,437 views	2y ago	quVCFJbTxZQ
+Thanh Giong legend	12	The Story of Thanh Giong (Cổ tích Thánh Gióng Tiếng Anh) | Ancient Vietnamese Folklore #6	7:55	Saigon Storyteller	4,153 views	6y ago	LVvnyIbV02U
+Thanh Giong legend	13	Thanh Giong   Holy Legend	10:36	FivestarsTV	21 views	7y ago	lhHY4dNJ3Hk
+Thanh Giong legend	14	Creative Writing: Retelling the Legend of Thanh Giong	2:22	Thúy Quỳnh Vlog	959 views	1mo ago	-beyhElwCjw
+Thanh Giong legend	15	Saint Giong Ascends to Heaven on Horseback | Vietnamese Legend Animation | R-KID	7:43	R-KID	76,757 views	2w ago	yLroHGytP78
+Thanh Giong legend	16	The story of Thanh Giong	2:04	I LOVE ENGLISH	738 views	1y ago	M75sytharAs
+Thanh Giong legend	17	Legend of Thanh Giong  4/8, FairyTales	1:00	FairyTales	37 views	3y ago	CC8e_XuYzCU
+Thanh Giong legend	18	CHÀNG GIÓNG (Truyền thuyết Thánh Gióng) - LÊ TỰ HÀO | Official Visual	2:54	Lê Tự Hào	1,312 views	2w ago	6oMBbP86vsk
+Thanh Giong legend	19	The Boy Who Couldn't Speak Became A GIANT Hero | Thanh Giong - Vietnamese Legends Ep.1	0:57	Clay craft Handmade	2 views	5d ago	jOMQ15hs4zs
+Son Tinh Thuy Tinh legend	1	Son Tinh & Thuy Tinh - The Mountain God vs The Lord of Waters -  Vietnamese - Extra Mythology	8:01	Extra History	198,832 views	5y ago	esQpgZwtzTA
+Son Tinh Thuy Tinh legend	2	The Legend of Son Tinh and Thuy Tinh | 3D Animated Vietnamese Mythology Movie	7:18	Dino Land TV	127 views	11mo ago	9th9G6x0SmM
+Son Tinh Thuy Tinh legend	3	NGÀY XƯA NGÀY XƯA 14:  SƠN TINH THỦY TINH _PHẦN 1	1:08:54	Kịch Thiếu Nhi	471,075 views	10y ago	a3oLgW-diB8
+Son Tinh Thuy Tinh legend	4	Sơn Tinh – Thủy Tinh | Mãn nhãn Gây Cấn - Trận Chiến Bất Tận Giữa Núi Và Nước | Huyền Ảo Cổ Tích 3D	19:37	Cổ Nhân Tâm Pháp	696,212 views	11mo ago	wi3Euvg_ZeY
+Son Tinh Thuy Tinh legend	5	Telling the story of "Son Tinh and Thuy Tinh" | Vietnamese 3 | Episode 2 | Connecting knowledge w...	5:19	Cô Liên Channel	89,334 views	3y ago	cFYvY6RcYdI
+Son Tinh Thuy Tinh legend	6	Sơn Tinh, Thủy Tinh - Ngữ Văn 6 - Kết nối tri thức - Cô Trương San (DỄ HIỂU NHẤT)	29:45	VietJack Tiểu học & THCS	151,115 views	4y ago	i0KfOgTbYTw
+Son Tinh Thuy Tinh legend	7	SON TINH VS THUY TINH | Battle of Mountain and Water | Vietnamese Legend | BONY AI	17:16	BONY AI	442 views	5d ago	09j7kn298DE
+Son Tinh Thuy Tinh legend	8	SƠN TINH - THUỶ TINH | Truyện cổ tích Saga Clouds | Thuyền thuyết Việt Nam	4:20	Saga Clouds Fairy Tales	133,261 views	5y ago	pLS4brve8rI
+Son Tinh Thuy Tinh legend	9	The Legend of Son Tinh and Thuy Tinh | Vietnamese Fairy Tale for Kids | Animated Story	3:12	Miu Ji Studio English	712 views	1y ago	SKMnEoojm0k
+Son Tinh Thuy Tinh legend	10	Son Tinh Thuy Tinh | Literature 9 - Connecting knowledge - Ms. San (BEST)	21:36	VietJack Tiểu học & THCS	113,504 views	2y ago	6iecPVSr0_w
+Son Tinh Thuy Tinh legend	11	ĐẠI CHIẾN SƠN TINH THỦY TINH | HỒ QUẢNG | TK Trina, NSUT Võ Minh Lâm, NS Hoàng Hải	37:05	TK TRINA PRODUCTION	78,335 views	5mo ago	MtXG0-GjAmk
+Son Tinh Thuy Tinh legend	12	Sơn Tinh Thủy Tinh Tập 1 | Truyền Thuyết Kén Rể Và Cuộc Đại Chiến Núi Nước	10:23	PHIM CỔ TÍCH2411	12,179 views	4mo ago	FX793sZHWLo
+Son Tinh Thuy Tinh legend	13	Truyền Thuyết Sơn Tinh Thủy Tinh – Cổ Tích Vua Hùng  Son Tinh Thuy Tinh Legend of Vietnam	12:01	Ngụ Ngôn Tài Chính	7,025 views	10mo ago	SyraXlsIVZM
+Son Tinh Thuy Tinh legend	14	Son Tinh Thuy Tinh | Animated Film | Grade 3 | Week 30 | Knowledge Connection Textbook | NKPowerS...	2:56	GIÁO DỤC HIỆN ĐẠI - NK POWERSKILLS	408 views	6mo ago	X-2s9-YhbZ0
+Son Tinh Thuy Tinh legend	15	🌟Sơn Tinh – Thủy Tinh Đại Chiến | Âm nhạc cổ tích | Nhạc thiếu nhi hiện đại | kikizuzu	3:33	kikizuzu	29,672 views	3mo ago	CnYjeZSkp8M
+Son Tinh Thuy Tinh legend	16	Sơn Tinh Thủy Tinh - Bản Hùng Ca Trị Thủy - Phim hoạt hình 3D	9:29	Cổ tích Việt and Cổ Tích thời 4.0	6,109 views	9mo ago	UDyKR1VYVHQ
+Son Tinh Thuy Tinh legend	17	Màn tái hiện TT Sơn Tinh Thủy Tinh đầy ấn tượng - KDL Suối Tiên | TRONG TUAN BT	33:25	TRONG TUAN BT	911 views	5mo ago	pnQKGuJ8tfw
+Son Tinh Thuy Tinh legend	18	Năm Thứ 99, Thủy Tinh Không Đến Nữa | Sơn Tinh, Thủy Tinh: Trận Chiến Cuối Cùng - Tập 1	23:18	Anh Chàng IT	10,244 views	1mo ago	WOIbndVihe8
+Son Tinh Thuy Tinh legend	19	Sơn Tinh Thủy Tinh - Bản Đầy Đủ | Movie Ngọc Hoa Nàng Mỵ Nương Cuối Cùng | Huyền Sử Việt Xưa	1:13:56	Việt Xưa	32,690 views	3mo ago	NwtI-AOacmI
+Lang Lieu banh chung legend	1	Lang Lieu and the Legend of Banh Chung and Banh Day | Vietnamese Folktale	2:32	Hung Duong	1 view	8d ago	LgnMXugnm6o
+Lang Lieu banh chung legend	2	Lang Liêu: The Prince and the Precious Rice Cakes | The Story of Bánh Chưng and Bánh Dày	3:08	FAME Kids	1,652 views	1y ago	kH7AIZI5Lvs
+Lang Lieu banh chung legend	3	The Legend of Banh Chung and Banh Day 🌾✨ | Vietnamese Folktale Animated for Kids	4:27	Miu Ji Studio English	798 views	1y ago	0SVhowqt9pQ
+Lang Lieu banh chung legend	4	Vietnamese Film BANH CHUNG BANH GIAY - Part 1 | The Untold Story of Lang Lieu's Mother	27:51	iPhim TV	1,189,054 views	6mo ago	sxQjmfMk4S8
+Lang Lieu banh chung legend	5	Vietnamese Film THE LEGEND OF BÁNH CHƯNG AND BÁNH GIẦY - Part 2 | Historical Legend of the Hùng V...	39:55	iPhim TV	482,262 views	4mo ago	OA4QJWf_7uA
+Lang Lieu banh chung legend	6	Miền Cổ Tích - Sự Tích Bánh Chưng, Bánh Giầy	9:36	Miền Cổ Tích	2,936,472 views	7y ago	oArsoFI5H8s
+Lang Lieu banh chung legend	7	The Legend of Banh Chung & Banh Giay | Vietnamese Folk Tale | AnHi Stories	5:40	AnHi Stories	16 views	6mo ago	BFzi8Wm_HjU
+Lang Lieu banh chung legend	8	Episode 3: Lang Lieu and the Dream That Won Him the Throne	4:37	Atlas of the Curious	23 views	1mo ago	g9nk9i2MH_w
+Lang Lieu banh chung legend	9	The Legend of Banh Chung and Banh Day | Vietnamese Folktale | English Listening A2–B1 #listenenglish	4:52	Hi English	14 views	2w ago	V6cmOcAaTgU
+Lang Lieu banh chung legend	10	The Legend of Bánh Chưng	1:53	Henry Adventure	8 views	5mo ago	QLh3ZhqBy00
+Lang Lieu banh chung legend	11	Sự Tích Bánh Chưng Bánh Giầy | Lang Liêu Nối Ngôi Vua Hùng | Hoạt Hình Lịch Sử Sử Việt Ký Họa	5:07	SỬ VIỆT KÝ HỌA	7 views	11d ago	CTnfj7FShFM
+Lang Lieu banh chung legend	12	[Vietnamese tale] The legend of Banh Chung and Banh Giay	2:19	Thuy Chu	25 views	6d ago	ujJCP651C9Q
+Lang Lieu banh chung legend	13	The Legend: Kate & Martin Back To Fairy Tales Lang Lieu & Banh Chung	7:37	Kate’s Cartoon World	61 views	8mo ago	Lr_kBOZTKGs
+Lang Lieu banh chung legend	14	The Legend of Banh Chung & Banh Day | Vietnamese Pixar-Style Folktale✨#KidsStories, #AnimatedStory	1:33	Kho tàng truyện cổ tích	153 views	11mo ago	h0T_ywbjBt4
+Lang Lieu banh chung legend	15	Bánh Chưng Bánh Giầy – Hành Trình Lên Ngôi Của Lang Liêu | Truyền Thuyết Tết Việt	6:25	Mythic Gods of Legend	8,812 views	8mo ago	mmtDzlsqF6s
+Mai An Tiem watermelon legend	1	🍉 The Legend of the Watermelon – 💪 The resilient journey of Mai An Tiêm!	5:57	Vietnamese Old Stories	19 views	1y ago	RdI5zdIQUR8
+Mai An Tiem watermelon legend	2	The Vietnamese Legend of the Watermelon - Clay Stop-Motion Animation	5:00	Miu Ji Studio English	1,399 views	1y ago	Z-q6YaF4blQ
+Mai An Tiem watermelon legend	3	The Story of Watermelon/The Story of Mai An Tiem - [Vietnamese Folktales]	6:24	Gin	1,372 views	6y ago	nE4S1Eb6SSs
+Mai An Tiem watermelon legend	4	Sự Tích Trái Dưa Hấu - Mai An Tiêm | Phim Việt Nam [Full HD]	36:17	Kênh Thiếu Nhi - BHMEDIA	20,926,427 views	10y ago	oWNWcWVh8Ho
+Mai An Tiem watermelon legend	5	“The Legend of Mai An Tiem – The Man Who Discovered Watermelons 🍉🇻🇳”	2:33	Vietnam Fairy Tales Project	7 views	1y ago	UtGz-cDpskM
+Mai An Tiem watermelon legend	6	MAI AN TIEM | The Legend of the Watermelon | VIETNAMESE FAIRY TALE	36:57	THVL Kids	211,603 views	2y ago	vP3iBA_FfNo
+Mai An Tiem watermelon legend	7	The Legend of the Watermelon - Mai An Tiem’s Journey of Courage and Discovery	1:48	Lovely Toon World	532 views	2y ago	YZsV4kOgvWQ
+Mai An Tiem watermelon legend	8	The Legend of the Watermelon Prince (Mai An Tiêm) | Vietnamese Folklore	8:01	Dino Land TV	45 views	11mo ago	Zilkni_h8bA
+Mai An Tiem watermelon legend	9	The Legend Of The Watermelon | Vietnamese Folktale | English Listening A2–B1 #EnglishListening	5:15	Hi English	24 views	3w ago	JW9wwkwex38
+Mai An Tiem watermelon legend	10	The legend of 🍉Watermelon Prince Mai An Tiêm | Vietnamese folklore	16:49	Chinu Meenu	9,762 views	2y ago	BKyzbn4Es_E
+Mai An Tiem watermelon legend	11	How Watermelon Came to Vietnam | The Story of Mai An Tiêm	3:23	English by Storytime 	140 views	1y ago	Khh8vZVCJUw
+Mai An Tiem watermelon legend	12	The SHOCKING Story of Mai An Tiem's Watermelon Legend	7:59	Funimation 3D I Kids & Family Cartoon	15 views	1y ago	vIPLlMENXiU
+Mai An Tiem watermelon legend	13	The Legend of Mai An Tiem 🍉 Vietnamese Fairy Tales in English	4:01	DucTV	97 views	7mo ago	rEeNLpjkq0w
+Mai An Tiem watermelon legend	14	The Legend of Mai An Tiêm	6:58	Vietnam Culture	58 views	1y ago	cdsCNmSlDgo
+Mai An Tiem watermelon legend	15	The Legend of the Watermelon - Vietnamese Folktale of Tet and Resilience - DeKei Studio	9:21	DeKei Studio - The Vietnamese Folktales	91 views	1y ago	Cv7QKFkaG_U
+Mai An Tiem watermelon legend	16	THE EXILED PRINCE & THE MAGIC FRUIT: The Legend of Watermelon 🍉 | Tales From Vietnam	10:09	Tales From Vietnam	65 views	1mo ago	t5Gb-Es7sow
+Mai An Tiem watermelon legend	17	Watermelon Origin | Legend of the Watermelon – Mai An Tiem	5:05	Kids TV - Children’s Stories	38 views	1y ago	MUOQBvvUUxE
+Mai An Tiem watermelon legend	18	The Watermelon Legend.	1:59	7cindy6	229 views	1y ago	Y4cPi7Hhl3c
+Mai An Tiem watermelon legend	19	🍉 The Legend of the Watermelon  (Mai An Tiem – A Complete Vietnamese Fairy Tale for Children)	3:37	STG KidZone	4 views	9mo ago	qHaZn4zT6V4
+Mai An Tiem watermelon legend	20	The Legend of the Watermelon | Best Vietnamese Folktale	4:43	Joyful Story Land	40 views	10mo ago	0GuVhYgmU5A
+Chu Dong Tu Tien Dung legend	1	CHỬ ĐỒNG TỬ – TIÊN DUNG (4K) | Truyền Thuyết Tình Yêu Vượt Giai Cấp & Đầm Dạ Trạch | Phim Cổ Tích AI	12:01	Ngụ Ngôn Tài Chính	960 views	10mo ago	SDMrf5iT7A4
+Chu Dong Tu Tien Dung legend	2	Múa Bồng của các làng tại hội Chử Đồng Tử - Tiên Dung 2026.	10:24	bonsai chi	17,298 views	7mo ago	LGkefLCng0g
+Chu Dong Tu Tien Dung legend	3	Chử Đồng Tử – Tiên Dung | Nhạc Xẩm Việt Nam Hiện Đại | Chuyện Tình Ngàn Năm	4:12	Thdrap	1,920 views	1mo ago	jthhkgeInHk
+Chu Dong Tu Tien Dung legend	4	The Princess Who Married a Beggar! | The Legend of Chu Dong Tu & Tien Dung	4:39	Tales From Vietnam	54 views	1mo ago	LAiwgHdNP_Q
+Chu Dong Tu Tien Dung legend	5	The Love Legend of Chu Dong Tu and Princess Tien Dung	3:55	Nguyễn Nam	5 views	1y ago	wCPXGwMWhfA
+Chu Dong Tu Tien Dung legend	6	[Hát Văn] Dâng Văn Thánh Chử Đồng Tử Tiên Dung - Tốp Nam Nữ	7:46	Soạn Giả Mai Văn Lạng	4,096 views	10y ago	_-doOGcFOIc
+Chu Dong Tu Tien Dung legend	7	Chử Đồng Tử - Tiên Dung | The Legend of One Night Swamp	19:38	Xứ Dừa	9 views	6mo ago	qdmkA_06e84
+Chu Dong Tu Tien Dung legend	8	LỄ HỘI ĐỀN CHỬ ĐỒNG TỬ TIÊN DUNG	28:33	Đinh Huy Media	8,066 views	7mo ago	x-U-DIsHua8
+Chu Dong Tu Tien Dung legend	9	Chử Đồng Tử - Tiên Dung - The One Night Palace | Vietnamese Legends #17	7:02	VI-EN Folk Tales	1 view	1mo ago	WZA-5Fdn7jw
+Chu Dong Tu Tien Dung legend	10	Lời Nguyện Ước Tân Niên. Lễ hội Chử Đồng Tử - Tiên Dung 2023.	4:38	Nguyễn Biển	443 views	3y ago	I8RU0Ws0y_w
+Chu Dong Tu Tien Dung legend	11	Màn múa Rồng làng Hoàng Trạch tại hội Chử Đồng Tử - Tiên Dung 2026.	5:33	bonsai chi	906 views	7mo ago	z32zSTu80LE
+Chu Dong Tu Tien Dung legend	12	TOÀN CẢNH - Lễ hội Chử Đồng Tử Tiên Dung 2026 #thànhtonymedia 	3:51	Thành Tony MEDIA	436 views	7mo ago	PzQz5AxrZHs
+Chu Dong Tu Tien Dung legend	13	STANDPOINT THEORIES - LEGEND OF CHU DONG TU & TIEN DUNG	5:31	Emily Navarra	532 views	11y ago	AtQ01IDqPoE
+Chu Dong Tu Tien Dung legend	14	THE LOVE STORY OF CHU DONG TU AND TIEN DUNG | THE BEST HISTORICAL ANIMATED FILM IN VIETNAM	5:52	Vietnamese Culture	20,833 views	5y ago	ECQrTogm-Sk
+Chu Dong Tu Tien Dung legend	15	Lễ hội Chử Đồng Tử - Tiên Dung 2026	26:01	bonsai chi	11,863 views	7mo ago	A2XdQtylRH4
+Chu Dong Tu Tien Dung legend	16	👑 Chu Dong Tu & Princess Tien Dung – 💖 Vietnam’s Eternal Love & Spiritual Legend | MUST WATCH!	10:17	FUNNY KIDS ANIMATION	31 views	1y ago	MACKeB6SG2Q
+Chu Dong Tu Tien Dung legend	17	Màn múa Rồng của làng Đa Hoà tại hội Chử Đồng Tử - Tiên Dung 2026.	8:59	bonsai chi	1,789 views	7mo ago	cMK1u3Q-0nw
+Chu Dong Tu Tien Dung legend	18	🌸 The Legend of Chu Dong Tu and Princess Tien Dung  A Complete Vietnamese Fairy Tale for Children	3:55	STG KidZone	2 views	9mo ago	iTIwFl2Ptek
+Chu Dong Tu Tien Dung legend	19	The Fateful Encounter Between Princess Tien Dung and Chu Dong Tu | 3D Fairy Tale Treasure	1:46	Truyen Hinh Vinh Long	3,228 views	3y ago	Pi1Zxk-o3Aw
+Chu Dong Tu Tien Dung legend	20	The Legend of Chu Dong Tu & Princess Tien Dung – A Miraculous Love Story of Vietnam	6:41	Funimation 3D I Kids & Family Cartoon	24 views	1y ago	WqMANnYRBEI
+An Duong Vuong My Chau Trong Thuy legend	1	Nhập vai Trọng Thủy kể lại Truyện An Dương Vương và Mị Châu Trọng Thủy	13:55	Học Văn Thầy Lượng	3,869 views	4y ago	MBDpQmjO_Fg
+An Duong Vuong My Chau Trong Thuy legend	2	An Dương Vương - Mị Châu, Trọng Thủy - Thành Cổ Loa, Thần Rùa Kim Quy - Truyện Cổ Tích Full CMs Audi	10:23	CMs	174,870 views	2y ago	uXXqo-PDPv4
+An Duong Vuong My Chau Trong Thuy legend	3	The Tragic Legend of An Dương Vương & Mỵ Châu – Trọng Thủy: Love, Betrayal, and the Fall of Âu Lạc	6:42	Funimation 3D I Kids & Family Cartoon	74 views	1y ago	igm8OwxBaME
+An Duong Vuong My Chau Trong Thuy legend	4	Kịch An Dương Vương và Mị Châu - Trọng Thủy	5:19	HIT K-POP SHOP	332 views	5y ago	5KdOAaiwQYE
+An Duong Vuong My Chau Trong Thuy legend	5	Truyền Thuyết An Dương Vương. Trọng Thuỷ - Mỵ Châu. 4K Full HD	9:38	Hoạt Hình AI	882 views	10mo ago	wirIEUQHPWo
+An Duong Vuong My Chau Trong Thuy legend	6	Podcast Sử Việt: MỴ CHÂU TRỌNG THỦY - Chuyện Tình Bi Thảm Thời AN DƯƠNG VƯƠNG	2:13:27	Sử Việt	5,481 views	11mo ago	GqR9lDKVdPs
+An Duong Vuong My Chau Trong Thuy legend	7	Truyện An Dương Vương và Mị Châu - Trọng Thủy - Ngữ Văn 10 - Thầy Nguyễn Thanh Bình  (DỄ HIỂU NHẤT)	37:46	VietJack TV Official	4,140 views	6y ago	SGCkaw1pKIs
+An Duong Vuong My Chau Trong Thuy legend	8	TRUYỀN THUYẾT MỊ CHÂU TRỌNG THỦY	7:18	Văn Thành Nguyễn	10,800 views	1y ago	DxAirZG_X78
+An Duong Vuong My Chau Trong Thuy legend	9	Huyền Thoại An Dương Vương – Mỵ Châu Trọng Thủy/ An Duong Vuong Legend | Night Story	32:38	JUMI HISTORY	132 views	10mo ago	6R9kl0OhU9A
+An Duong Vuong My Chau Trong Thuy legend	10	An Dương Vương và Mị Châu - Trọng Thủy	12:26	Hà Hòa	3,016 views	9y ago	Y8xG1L635ss
+An Duong Vuong My Chau Trong Thuy legend	11	The Vietnamese Legend of My Chau and Trong Thuy || Truyền thuyết Mỵ Châu - Trọng Thủy	14:47	Mimosa	422 views	3w ago	GzLXV7KqrHk
+An Duong Vuong My Chau Trong Thuy legend	12	Huyền Thoại An Dương Vương  Mỵ Châu – Trọng Thủy  Phim cổ tích Việt Nam 4K	19:45	Ngụ Ngôn Tài Chính	25,009 views	10mo ago	-ZX72_17_4o
+An Duong Vuong My Chau Trong Thuy legend	13	An Dương Vương Và Bi Kịch Mất Nước Âu Lạc | Câu Chuyện Mỵ Châu - Trọng Thủy	15:06	ThSPhu 	2,024 views	1mo ago	RbWinySvp0Y
+An Duong Vuong My Chau Trong Thuy legend	14	An Dương Vương Mỵ Châu Trọng Thủy   Phim Hoạt Hình Lịch Sử Việt Nam HD	1:00:51	Lê Thanh Sang	5,047 views	5y ago	H827k-xrrrY
+An Duong Vuong My Chau Trong Thuy legend	15	Mị Châu Có Thật Sự Phản Cha? Và Âu Lạc Sụp Đổ Chỉ Vì Nỏ Thần Bị Tráo? - Lắng Sử	1:00:32	Lắng Sử	19,216 views	10mo ago	MqIdPHcldaM
+An Duong Vuong My Chau Trong Thuy legend	16	Truyền Thuyết An Dương Vương & Mị Châu Trọng Thủy - Bài Học Đắt Giá Từ Lịch Sử	13:29	nắng radio	166 views	2mo ago	B4Wnp6EhV28
+An Duong Vuong My Chau Trong Thuy legend	17	Truyền Thuyết An Dương Vương & Nỏ Thần | Bi Kịch Mị Châu Trọng Thủy | Sử Việt Ký Họa	4:53	SỬ VIỆT KÝ HỌA	42 views	11d ago	JKege6d6Co4
+An Duong Vuong My Chau Trong Thuy legend	18	NỎ THẦN AN DƯƠNG VƯƠNG: MỴ CHÂU – TRỌNG THỦY | Truyền Thuyết Việt Nam | Phim Trọn Bộ | 4K	56:33	Huyền Sử Việt	19,207 views	4mo ago	Y5EJh9ldM8w
+An Duong Vuong My Chau Trong Thuy legend	19	Mị Châu – Trọng Thủy: Bi Kịch Tình Yêu Làm Mất Cả Giang Sơn	6:48	Dòng Máu Việt	222,852 views	4y ago	0rOzCUaBccU
+An Duong Vuong My Chau Trong Thuy legend	20	An Dương Vương và Mị Châu – Trọng Thủy	9:47	Hà Hòa	87 views	9mo ago	xiy4ZSFeaf4
+Le Loi returns the sword Hoan Kiem lake legend	1	The Legend of Hoan Kiem Lake | King Le Loi and the Return of the Sacred Sword	4:59	Funimation 3D I Kids & Family Cartoon	162 views	1y ago	gQv56zPuaKA
+Le Loi returns the sword Hoan Kiem lake legend	2	The Legend of the Hoan Kiem Lake Turtle – Le Loi’s Returned Sword Story | Vietnamese Myth & History	4:16	Baroque Melodies	626 views	11mo ago	ai--taU2EB4
+Le Loi returns the sword Hoan Kiem lake legend	3	Episode 23: The Legend of the Returned Sword | Hoan Kiem Lake	4:05	Atlas of the Curious	15 views	1mo ago	XGAkGER0ajo
+Le Loi returns the sword Hoan Kiem lake legend	4	Hoan Kiem Lake: the Lake of The Returned Sword | Dimo, Di Hanoi!	4:04	Dimoday	884 views	1y ago	Vq7PSDuReQU
+Le Loi returns the sword Hoan Kiem lake legend	5	📝 The Legend of Hoan Kiem Lake – The Sacred Sword and the Golden Turtle ⚔️🐢	8:42	Vietnamese Old Stories	147 views	1y ago	8H05s3J1t4o
+Le Loi returns the sword Hoan Kiem lake legend	6	The Legend of the Returned Sword: What Really Happened at Hoan Kiem Lake?	7:17	The Vietnam Files	23 views	1mo ago	olO-2QNQWZc
+Le Loi returns the sword Hoan Kiem lake legend	7	THE DRAGON LORD'S MAGIC SWORD: The Legend of Hoan Kiem Lake 🐢⚔️ | Tales From Vietnam	5:36	Tales From Vietnam	49 views	1mo ago	TDrUsKF4YA0
+Le Loi returns the sword Hoan Kiem lake legend	8	The Sacred Sword That Saved Vietnam | Legend of Hoan Kiem Lake	6:38	LegendAI	179 views	4mo ago	mUYHIbjlRNI
+Le Loi returns the sword Hoan Kiem lake legend	9	The Legend Of Lê Lợi, His Magical Sword & The Golden Turtle God #funfact	2:28	Doug Sharpe	14,855 views	3y ago	lYK0uLSWtgg
+Le Loi returns the sword Hoan Kiem lake legend	10	The Legend of Hoan Kiem Lake — Vietnam’s Sacred Sword | Moonlit Tales Asia	6:31	Moonlit Tales Asia	18 views	6mo ago	W1Aq0qPKjNQ
+Le Loi returns the sword Hoan Kiem lake legend	11	Vietnamese Legend: The Sword a Turtle Took Back	4:26	Vietnam Myths	9 views	2w ago	1Ns-W_ah7f4
+Le Loi returns the sword Hoan Kiem lake legend	12	Le Loi Returning The Sword Vietnam Thang Long Water Puppet	3:37	Divergent Travelers	966 views	11y ago	j8bD-jrK-Mc
+Le Loi returns the sword Hoan Kiem lake legend	13	The Legend of Sword Lake #LegendOfSwordLake#HoanKiemLake#LeLoi	10:01	Wonder legend Tales 	38 views	2mo ago	dcNd9jGk-QQ
+Le Loi returns the sword Hoan Kiem lake legend	14	Le Loi returning the sword	2:59	Nestor Sanay Jr.	116 views	11y ago	hNhX-4zJ7-Q
+Le Loi returns the sword Hoan Kiem lake legend	15	The Tale of Hoan Kiem Lake or the Lake of the Returned Sword | Vietnam Fairy Tales	5:56	Vietnam Fairy Tales	1,125 views	3y ago	IYm5_MuvWmQ
+Le Loi returns the sword Hoan Kiem lake legend	16	Sự tích Hồ Gươm - The Legend of Sword Lake | Vietnamese Folk Tales #11 | Animated Book	6:28	VI-EN Folk Tales	12 views	2mo ago	dancqD2jGs0
+Le Loi returns the sword Hoan Kiem lake legend	17	The Return of the Heavenly Sword (English Version-Vua Lê Lợi và Sự tích Hồ Hoàn Kiếm)	6:49	Hope Your Day Rules	1,068 views	11y ago	H1RF8LOZ2q0
+Le Loi returns the sword Hoan Kiem lake legend	18	The Legend of Hoan Kiem Lake | Vietnamese Folktale for Kids 🐢	10:20	AnHi Stories	34 views	6mo ago	u2NJT2L5y2E
+Le Loi returns the sword Hoan Kiem lake legend	19	Why Is There a Giant Golden Turtle in Hanoi? (The Legend of Hoan Kiem Lake)	5:23	Story Today - Animated Tales	25 views	2w ago	ozf3oyXqi0M
+Le Loi returns the sword Hoan Kiem lake legend	20	LÊ LỢI The legend of Sword Lake : The story of Hanoi's most famous heritage	3:58	chao beyeu	333 views	6y ago	NzoJ3oseO4k
+Tam Cam Vietnamese fairy tale	1	🌿 Tam Cam – Vietnamese Fairy Tale | Chibi Storytelling 🎭✨	7:28	Vietnamese Old Stories	47 views	1y ago	1joh7YLrU3Q
+Tam Cam Vietnamese fairy tale	2	The Story of Tam and Cam | An Animated Vietnamese Cinderella Fairy Tale	8:52	Miu Ji Studio English	1,619 views	1y ago	vCbDymtAWfo
+Tam Cam Vietnamese fairy tale	3	The story of Tam and Cam ( Middlings and Bran ) | Vietnamese Fairy Tales | Bedtime Stories TV	9:04	Bedtime Stories TV	24,085 views	5y ago	cbcUh7_ZyRE
+Tam Cam Vietnamese fairy tale	4	Tam Cam: The Untold Story (FULL MOVIE)	1:55:31	FREE MOVIES	1,696,332 views	5y ago	y09YuHEmzG4
+Tam Cam Vietnamese fairy tale	5	Tam Cam fairy tale - Vietnamese fairy tales	3:28	Fairy Tale	29 views	1y ago	S_eRKxssVvU
+Tam Cam Vietnamese fairy tale	6	TAM CAM | Vietnamese Fairy Tale | Bedtime Story 🌙	14:24	CALMLIFESTORIESTV	104 views	10mo ago	uIAy-WMJOW8
+Tam Cam Vietnamese fairy tale	7	Tấm Cám | Vietnamese Fairy Tale in English | Phụ đề Anh–Việt	6:49	Thuận Nguyễn Chính	4 views	22h ago	WjhFUqmSmGI
+Tam Cam Vietnamese fairy tale	8	The Legend of Tấm & Cám | A Vietnamese Fairy Tale	2:07	Tales From Vietnam	43 views	1mo ago	zlsMdRDvN64
+Tam Cam Vietnamese fairy tale	9	Tam Cam (Vietnamese Fairy Tale)	3:22	Fairy World Collection	27 views	8mo ago	b_Uhctcky18
+Tam Cam Vietnamese fairy tale	10	Vietnamese Fairy Tales – Episode 1: The Story of Tấm Cám	17:05	Hidden Truths Explained	108 views	11mo ago	so5DL0cG_GY
+Tam Cam Vietnamese fairy tale	11	The Legend of Tam and Cam | A Vietnamese Cinderella Tale (Animated Story)	12:53	Baroque Melodies	282 views	10mo ago	bjzUA7Ujc5U
+Tam Cam Vietnamese fairy tale	12	The Story of Tam and Cam | Tales of Vietnam	5:36	Tales of Vietnam	932 views	1y ago	LAmNOgZcG24
+Tam Cam Vietnamese fairy tale	13	Tấm Cám - Tam and Cam | Vietnamese Folk Tales #1 | Animated Book	6:32	VI-EN Folk Tales	70 views	2mo ago	8K96AoHxDJ8
+Tam Cam Vietnamese fairy tale	14	"The Story of Tam and Cam – A Vietnamese Cinderella Tale 🇻🇳✨"	3:03	Vietnam Fairy Tales Project	23 views	1y ago	mEY6HqD-Uhg
+Tam Cam Vietnamese fairy tale	15	Tôi xuyên vào truyện Tấm Cám - I Got Trapped Inside the Story of Tam and Cam	4:57	Người Xuyên Sách	233 views	5d ago	w9h3sRbvcR0
+Tam Cam Vietnamese fairy tale	16	Tấm Cám: Vietnam’s Cinderella Emerges from a Golden Fruit | Fairy Tale POV	0:21	Fairy Tales From Another View	1,168 views	2mo ago	KLBHrsdNjjM
+Tam Cam Vietnamese fairy tale	17	Tam Cam - one of the most fantastic Vietnamese fairy tales about rebirth, karma and love.	2:16	Bảo Khanh 	221 views	5mo ago	ce_YL5SwHJc
+Tam Cam Vietnamese fairy tale	18	Tấm Cám: The Lost Slipper & the Kind Heart ✨ Vietnamese Fairy Tale	3:05	Vitamin	1 view	1mo ago	1h4HYFwm6x4
+Tam Cam Vietnamese fairy tale	19	THE STORY OF TAM CAM(CHUYỆN TẤM CÁM) - VIETNAMESE FAIRY TALES	0:56	Vietnamesefairytales	95 views	10mo ago	pS6F_X1d0RA
+Tam Cam Vietnamese fairy tale	20	The Brutal Legend of Tấm Cám, Vietnam’s Original Cinderella	2:48	Serendipity in Legends	30 views	8mo ago	C1uanGXM11w
+So Dua coconut shell Vietnamese fairy tale	1	So Dua, the Coconut Boy — True Worth beyond Appearances | Vietnamese Folktale	7:48	Vietnamese FolkTales	4 views	1d ago	M60xsJJPeT0
+So Dua coconut shell Vietnamese fairy tale	2	So Dua – The Coconut Boy | Vietnamese Fairy Tale Bedtime Story for Kids	2:39	🌸The Four Blossoms 🌸	13 views	7mo ago	p1W-QfD2iG8
+So Dua coconut shell Vietnamese fairy tale	3	Vietnamese Fairy Tales | THE COCONUT BOY AND THE MIRACULOUS FOOT | Magical Fairy Tales about a wo...	26:25	Truyen Hinh Vinh Long	3,540 views	5y ago	lvHNnq1sjro
+So Dua coconut shell Vietnamese fairy tale	4	🥥 The Story of So Dua (The Coconut Shell Boy)  A Complete Vietnamese Fairy Tale for Children	3:22	STG KidZone	No views	9mo ago	QrGKN6p3w2U
+So Dua coconut shell Vietnamese fairy tale	5	Explore the Fascinating Tale of "Sọ Dừa" in This Vietnamese Fairy Tale Video!	1:50	 Vietnamese Folklore Tales	10 views	1y ago	cN9lNsMI1UE
+So Dua coconut shell Vietnamese fairy tale	6	Sọ Dừa - The Coconut Boy | Vietnamese Folk Tales #8 | Animated Book	6:24	VI-EN Folk Tales	6 views	2mo ago	NHA9FNRCniw
+So Dua coconut shell Vietnamese fairy tale	7	The Legend of Coconut Skull - Sọ Dừa | Vietnamese Fairy Tale | Moral Story for Kids	7:10	VIETNAM in My Heart 🇻🇳	22 views	10mo ago	BpDMBGh65ns
+So Dua coconut shell Vietnamese fairy tale	8	🥥 The Coconut Boy (So Dua)  A Vietnamese Fairy Tale for Children	1:02	STG KidZone	No views	9mo ago	rrJZLdkaeBI
+So Dua coconut shell Vietnamese fairy tale	9	🥥 So Dua (The Coconut Skull) – 🌟 Vietnam’s Inspiring Fairy Tale of Love & Character | MUST WATCH!	10:04	FUNNY KIDS ANIMATION	36 views	1y ago	L4xB71dFijA
+So Dua coconut shell Vietnamese fairy tale	10	The Story of So Dua	1:05	Giang’s Vietnamese Kitchen	3 views	1y ago	KIETg97GZCE
+So Dua coconut shell Vietnamese fairy tale	11	The Coconut Boy 🥥 | A Magical Vietnamese Fairy Tale | Bedtime Story	3:05	Viet Fairy Tales 268	4 views	2mo ago	vtbBhhekUb8
+So Dua coconut shell Vietnamese fairy tale	12	Sọ Dừa, the Coconut Shell Boy | Kindness and Courage | Vietnamese Fairy Tale	10:58	Đom Đóm Cổ Tích	45 views	3w ago	lSTDhnBR7_4
+So Dua coconut shell Vietnamese fairy tale	13	🥥 The Coconut Boy (So Dua)  A Complete Vietnamese Fairy Tale for Children	2:57	STG KidZone	2 views	9mo ago	R3IKG3QfQrU
+So Dua coconut shell Vietnamese fairy tale	14	🌴 The Coconut Shell Boy | A Funny and Heartwarming Vietnamese Fairy Tale 🌸	8:01	ONCE UPON DREAMS	11 views	1y ago	Ctb9cmJ0hlc
+So Dua coconut shell Vietnamese fairy tale	15	🥥 Sọ Dừa | Học Tiếng Anh Song Ngữ Qua Truyện Cổ Tích Việt Nam	7:46	English  Umane 	97 views	3w ago	fSxhjD0gLbE
+So Dua coconut shell Vietnamese fairy tale	16	The Coconut Shell Boy | Vietnamese Fairy Tale | Moral Story for Kids#TheCoconutShellBoy #MoralStory	5:08	TinyTales	21 views	1y ago	KHuv1L9qu2g
+So Dua coconut shell Vietnamese fairy tale	17	So Dua story | Super Simple Fairy Tale for Kids | Vietnamese & English Fair Tale | Super Simple Song	3:16	Violeta English For Kids	93 views	1y ago	q-E7eqFO-O0
+Thach Sanh Vietnamese folk tale	1	Brave Thach Sanh (Vietnam) | Animated Vietnamese Folk Tale	6:58	Tales of Our World	1 view	1mo ago	s0Bz8PKbbeg
+Thach Sanh Vietnamese folk tale	2	Thạch Sanh - Thach Sanh the Brave | Vietnamese Folk Tales #4 | Animated Book	6:35	VI-EN Folk Tales	10 views	2mo ago	Aywz_7rziDw
+Thach Sanh Vietnamese folk tale	3	THẠCH SANH LÝ THÔNG TRỌN BỘ🐹Chuyện Cổ Tích 2022 Mới Nhất💕Phim Cổ Tích 3D Việt Nam THVL	52:28	THVL Thiếu Nhi	2,195,670 views	4y ago	A1QS1pFJhQU
+Thach Sanh Vietnamese folk tale	4	The Legend of Thạch Sanh | A Vietnamese Folk Tale of Courage and Kindness	12:11	Tales From Vietnam	40 views	1mo ago	-zPJvvq5cQ0
+Thach Sanh Vietnamese folk tale	5	Thach Sanh | Vietnamese Fairy Tale for Kids | Brave Hero Bedtime Story	3:46	Nhạc Cho Bé Yêu	258 views	7mo ago	5frfcRNqtU8
+Thach Sanh Vietnamese folk tale	6	THACH SANH || Fairy Tales For Kids | stories for kids in english | Saga Clouds	12:30	Saga Clouds Fairy Tales	1,925 views	5y ago	yGSXuYUDASA
+Thach Sanh Vietnamese folk tale	7	Thạch Sanh	2:39:52	Anh Chàng Miền Tây Xứ Người 	374,306 views	8y ago	AN4ze3VVSZM
+Thach Sanh Vietnamese folk tale	8	Thạch Sanh Trọn Bộ – Phim Cổ Tích Việt Nam | XƯỞNG PHIM VIỆT	24:04	XƯỞNG PHIM VIỆT	16,686 views	10d ago	fJapjwwnIy0
+Thach Sanh Vietnamese folk tale	9	Thach Sanh | Vietnamese Fairy Tale (Animated) | English Subtitles	1:14	Vietnamese Folk Tales 2603	156 views	10mo ago	pWtRABI0T40
+Thach Sanh Vietnamese folk tale	10	Thach Sanh — The Woodcutter, the Golden Bow and the Magic Lute | Vietnamese Folktale	12:27	Once Upon a Vietnam	No views	7d ago	W9pj6PmZdgI
+Thach Sanh Vietnamese folk tale	11	Huyền Thoại Thạch Sanh | Phim Cổ Tích Việt Nam Điện Ảnh AI 4K | Trọn Bộ	25:13	Tích Xưa 	223,975 views	4w ago	Q3QMpVycQLQ
+Thach Sanh Vietnamese folk tale	12	THACH SANH - PART 1 | VIETNAMESE FAIRY TALES	7:36	THVL Kids	19,536 views	2y ago	y5jUdn6Oxy0
+Thach Sanh Vietnamese folk tale	13	Thach Sanh - Vietnamese Fairy Tale | Blue Pen Animation	28:20	Hoạt hình bút xanh	11 views	1mo ago	Crw-XW4SPS8
+Thach Sanh Vietnamese folk tale	14	Thach Sanh - The beginning of a hero’s tale I Children’s bedtime story I #FairyTale	9:52	MÂY MỘNG MƠ	154 views	1y ago	WwAhMw-Vvo0
+Thach Sanh Vietnamese folk tale	15	The Legend of Thach Sanh | Vietnamese Fairy Tale | English Storytelling with Subtitles#ThachSanh	5:27	TinyTales	69 views	1y ago	a6rShfmdB9M
+Thach Sanh Vietnamese folk tale	16	Thạch Sanh | Truyện Cổ Tích Việt Nam Hay Nhất Cho Bé | Phim Hoạt Hình 3D	4:40	MBMart Channel	2,386 views	2w ago	uu1IwfqmL1M
+Thach Sanh Vietnamese folk tale	17	Sự tích THẠCH SANH LÝ THÔNG trọn bộ | Cổ tích 3D 2023 hoạt hình mới nhất | Truyện cổ tích Việt Nam	2:40:16	THVL Thiếu Nhi	65,872 views	3y ago	9rFBsbcQk-0
+Thach Sanh Vietnamese folk tale	18	THẠCH SANH — TIẾNG ĐÀN VIỆT NAM | Huyền Thoại Dân Gian × Đàn Tranh & EDM	5:55	Hồn Việt Symphony	54 views	6d ago	Qrv_nCwB3A4
+Thach Sanh Vietnamese folk tale	19	Thach Sanh and The Giant Ogre | Vietnamese Fairy Tale | 3D Cartoon Animation	7:14	Dino Land TV	253 views	10mo ago	bNZcTHFsi-c
+Thach Sanh Vietnamese folk tale	20	THẠCH SANH VS CHẰN TINH: Trận Chiến Sinh Tử Nảy Lửa Cổ Tích Việt Nam | Huyền Ảo Cổ Tích 3D	16:09	Cổ Nhân Tâm Pháp	135,806 views	11mo ago	pc8sNvIZ_70
+hundred knot bamboo Vietnamese folk tale	1	The Hundred-Knot Bamboo | Vietnamese Fairy Tale About Honesty and Karma	2:11	Baby Veggie TV	24 views	1y ago	FQVBmkhZt2c
+hundred knot bamboo Vietnamese folk tale	2	The Hundred-Knot Bamboo Tree 🎋 | Vietnamese Folk Tale in English | Bedtime Stories	7:44	Vietnamese Fairy Tales And Legends	5 views	12d ago	1zhyT8_nIEg
+hundred knot bamboo Vietnamese folk tale	3	The Hundred-Knot Bamboo 🎋 | Vietnamese Fairy Tale for Kids | Bedtime Story with Moral	5:07	Nhạc Cho Bé Yêu	325 views	7mo ago	g-yAhB5RSE0
+hundred knot bamboo Vietnamese folk tale	4	The Hundred-Knot Bamboo – A Vietnamese Folk Tale About Honesty, Karma, and True Love	3:47	Legend Stories Channel	50 views	1y ago	y3TnXhy2NF4
+hundred knot bamboo Vietnamese folk tale	5	The Hundred Knot Bamboo Tree (Cây tre trăm đốt)	6:56	Vietnamese Folktale	18 views	10mo ago	pbyeaoKB4h8
+hundred knot bamboo Vietnamese folk tale	6	The hundred-knot bamboo tree || Original English bedtime fairy tales	5:37	Merement	1,322 views	4y ago	-kAsOZOjKHc
+hundred knot bamboo Vietnamese folk tale	7	The Hundred-Knot Bamboo: A Vietnamese Fairy Tale of Cleverness	4:54	Hannah Vietnamese Fairy Bedtime	14 views	4mo ago	TqyiTF7KZZw
+hundred knot bamboo Vietnamese folk tale	8	🌿 The Hundred-Knot Bamboo – Magical Vietnamese Folktale for Kids	9:59	LittleFunimals	39 views	1y ago	3s92YXnvTCQ
+hundred knot bamboo Vietnamese folk tale	9	🌿 The Hundred-Knot Bamboo - A Meaningful Vietnamese Fairy Tale | Best Folktale Story 🌿	9:43	Vietnamese Old Stories	18 views	1y ago	Y-oAiqGELAM
+hundred knot bamboo Vietnamese folk tale	10	The Legend of the Hundred-Knot Bamboo – Vietnamese Folk Tale | Bedtime Story for Kids - Audiobook	7:47	Audiobooks and Bedtime Stories	267 views	1y ago	NRy7FV-p5Dk
+hundred knot bamboo Vietnamese folk tale	11	The Hundred-Knot Bamboo Tree 🎋 | Vietnamese Fairy Tale for Kids | Bedtime Story with Moral	3:34	Vietnam Folk Tales	31 views	6mo ago	2KD-C7QpnSM
+hundred knot bamboo Vietnamese folk tale	12	The Story of the Hundred-Knot Bamboo by Vietnamese Classical Tales	4:52	TellStory by Gerald Nguyen	66 views	6mo ago	ZV0j-I8OOKA
+hundred knot bamboo Vietnamese folk tale	13	Cây tre trăm đốt - The Hundred-Knot Bamboo | Vietnamese Folk Tales #6 | Animated Book	6:44	VI-EN Folk Tales	3 views	2mo ago	4HvzTpBQSdQ
+hundred knot bamboo Vietnamese folk tale	14	The Hundred-Knot Bamboo | Vietnamese Fairy Tale | Cây Tre Trăm Đốt | RATERU OS	7:51	RATERU OS	10 views	2mo ago	Sm9C_wmwZQk
+hundred knot bamboo Vietnamese folk tale	15	🎬 The Hundred-Knot Bamboo 🌿 | Vietnamese Fairy Tale for Kids | Moral Story | Animated Cartoon	1:21	Nguyễn Thành Trung	154 views	1y ago	oGEbJgP3vmI
+hundred knot bamboo Vietnamese folk tale	16	The Hundred-Knot Bamboo – Vietnamese Fairy Tale	1:56	Kho tàng truyện cổ tích	71 views	1y ago	1J-ErizEWE8
+hundred knot bamboo Vietnamese folk tale	17	The Hundred Knot Bamboo - A Vietnamese Moral Story #shortstory #moralstory #moralstories	3:28	Global Moral Story	13 views	1y ago	3g3waAVcFbg
+hundred knot bamboo Vietnamese folk tale	18	Viet Tales Episode 1: The one-hundred-knot bamboo tree	7:59	Sun and Moon Stories	403 views	1y ago	mKqsEoQA9A0
+hundred knot bamboo Vietnamese folk tale	19	The One-hundred-node Bamboo - [Vietnamese Folktales]	9:52	Gin	303 views	6y ago	ESqFx7LhGMM
+hundred knot bamboo Vietnamese folk tale	20	🌿 The Hundred-Knot Bamboo | Learn English Through Vietnamese Folktales 🐰	7:53	Grandma & Quốc Classroom	40 views	11mo ago	p4DgBpCXwRQ
+betel and areca legend Vietnam	1	Vietnamese Folktale: The Betel and Areca Legend | Timeless Love Story	6:09	Snake's Dream Sky	20 views	1y ago	rOAZv0r7pzk
+betel and areca legend Vietnam	2	The Betel and the Areca — A Vietnamese Folktale of Love That Never Parts	11:48	Once Upon a Vietnam	No views	6d ago	l7C66yfyTzE
+betel and areca legend Vietnam	3	The Legend Of Betel And Areca | Vietnamese fairy tales | Bedtime Stories TV for kids	6:06	Bedtime Stories TV	2,377 views	5y ago	Vdfe4l_cp3k
+betel and areca legend Vietnam	4	The story of betel and areca nuts and symbols in Vietnamese weddings	6:16	Sophia Drage	39 views	1y ago	m4Xh20nipe0
+betel and areca legend Vietnam	5	The Legend of Betel and Areca - A Timeless Vietnamese Folktale - DeKei Studio	6:06	DeKei Studio - The Vietnamese Folktales	67 views	1y ago	-fWp4YwHDS8
+betel and areca legend Vietnam	6	The Legend of Betel and Areca	10:01	Wonder legend Tales 	14 views	2mo ago	v0kD5D6xW0c
+betel and areca legend Vietnam	7	Vietnamese Fairy Tale | The Legend of Betel Leaf and Areca Nut — A Story of Eternal Love	7:58	Nexus_Tales	39 views	5mo ago	ChLTcHxEwPQ
+betel and areca legend Vietnam	8	The Legend of the Betel and the Areca Nut (Vietnamese Legend)	6:30	Fairy World Collection	18 views	7mo ago	F5K_CHgUSOM
+betel and areca legend Vietnam	9	💞 The Legend of Betel and Areca |Vietnamese 3D Animated Folktale A Timeless Tale of Love and Loyalty	5:02	Funny Pet Planet	54 views	1y ago	tEjViqz6Kmw
+betel and areca legend Vietnam	10	Betel and Areca Story | Ancient Vietnamese Legend	3:50	Vietnam Folk Tales	20 views	1y ago	Pr_n0KT_TOU
+betel and areca legend Vietnam	11	The Legend of Betel and Areca — A Tragic Tale of Love and Transformation	7:29	American Tales & Legends	1,110 views	11mo ago	a_8yz_YXbOY
+betel and areca legend Vietnam	12	The Legend of Betel and Areca 🌿 | Vietnamese Bedtime Story for Kids | The Four Blossoms	2:27	🌸The Four Blossoms 🌸	24 views	7mo ago	iqJZQFRb6uI
+betel and areca legend Vietnam	13	The Legend of Betel and Areca 🍃 | Vietnamese Folktale of Love and Loyalty	2:37	fairytalesvn	15 views	1y ago	cf3inBbiKvQ
+betel and areca legend Vietnam	14	A Misunderstanding Tore Them Apart | Vietnamese Folktale	9:16	The Rice Field Archive	48 views	5mo ago	LHdjdzZ5_5E
+betel and areca legend Vietnam	15	Sự Tích Trầu Cau | The Legend of Betel and Areca | A Vietnamese Folk Tale of Love & Loyalty	8:53	Life Has Stories	93 views	1mo ago	t40c7psuyuE
+betel and areca legend Vietnam	16	The Legend of Betel and Areca: A Heartbreaking Tale of Brotherhood and Loyalty	40:08	Ancient Viet Myths	28 views	2mo ago	hUV19xO9D1A
+betel and areca legend Vietnam	17	The Legend of Betel and Areca | Vietnamese Folktale in English	2:23	Little English Studio	14 views	1y ago	qgjydxonk50
+betel and areca legend Vietnam	18	Betal Nut| The Secret History Of  Betal  Nut	5:01	NATURE & FOOD	400 views	2w ago	RKVdFWuUiko
+betel and areca legend Vietnam	19	The Legend of Betel & Areca	6:05	Mộng Thì Thầm	15 views	1y ago	m0gPQMSzJHE
+betel and areca legend Vietnam	20	🍃 The Legend of Betel and Areca (Trầu Cau) 🍃	5:05	Trinh Vietnam Tours	4 views	1y ago	C9ou-QfVj_4
+Chu Cuoi moon Vietnamese legend	1	The Legend of Moon Lady and Cuoi 🌕✨ | Vietnamese Folktale Animated for Kids	4:36	Miu Ji Studio English	4,283 views	1y ago	cX39FvIT530
+Chu Cuoi moon Vietnamese legend	2	Chú Cuội cung trăng - The Man in the Moon | Vietnamese Folk Tales #22	6:56	VI-EN Folk Tales	19 views	1mo ago	5dpGDU4GbH8
+Chu Cuoi moon Vietnamese legend	3	Chú Cuội Chơi Trăng | Tone Nam | Nhạc Trung Thu | Nhạc Thiếu Nhi	3:46	Ponymusic Karaoke	478 views	1mo ago	dCR3NesTglg
+Chu Cuoi moon Vietnamese legend	4	Chú Cuội - The legend of the Man in the Moon (English Subtitle)	4:26	Learn With Thanh	128,724 views	5y ago	RWg9GOSsyiA
+Chu Cuoi moon Vietnamese legend	5	The Story of Chu Cuoi by Vietnamese Classical Tales	5:08	TellStory by Gerald Nguyen	3,010 views	6mo ago	Bz8Rjt55xJM
+Chu Cuoi moon Vietnamese legend	6	Chú Cuội The Man on the Moon: Vietnamese Folktale Read Aloud in English	4:26	Retro Read Along	11,337 views	3y ago	ejQBWLJYhf4
+Chu Cuoi moon Vietnamese legend	7	Thằng Cuội Trung Thu Cover - The Boy Cuoi Mid Autumn Festival Vietnamese Music Piano + Lyrics	2:46	tinywrist Cổ Tay Tí Hon Nhạc thiếu nhi VN	40,216,692 views	5y ago	_8r2T85vVz0
+Chu Cuoi moon Vietnamese legend	8	The Legend of Uncle Cuội 🌳 | Vietnamese Mid-Autumn Festival Story 🌕 	8:45	Grandma & Quốc Classroom	2,832 views	1y ago	Mo4OnwsN6Lo
+Chu Cuoi moon Vietnamese legend	9	VLS' CSR Commitments: 2017 Mid-Autumn Charity Trip | "Mr Cuội and the Tree on the Moon" Play	11:52	VLS Vietnamese Language Studies	369 views	9y ago	LKfdN2eDWXg
+Chu Cuoi moon Vietnamese legend	10	Vietnamese - Mr. Cuoi CHÚ CUỘI	2:19	KCLS	65 views	5y ago	GpRAxOt9gm0
+Chu Cuoi moon Vietnamese legend	11	CỔ TÍCH MỚI 2023- CHÚ CUỘI ÔM GỐC ĐA⭐CỔ TÍCH TRUNG THU⭐Cổ Tích Việt Nam⭐Truyện Cổ Tích⭐Phim Cổ Tích	2:47:21	Mê Cổ Tích	894,447 views	3y ago	2GLGxHMkYXE
+Chu Cuoi moon Vietnamese legend	12	Cổ Tích 2022 Mới Nhất💕SỰ TÍCH CHÚ CUỘI CUNG TRĂNG Trọn Bộ🐹Phim Hoạt Hình 3D FULL THVL	55:27	THVL Thiếu Nhi	1,026,424 views	4y ago	4eKLBnU8Hs0
+Chu Cuoi moon Vietnamese legend	13	The Legend of Chu Cuoi on the Moon 🌕🏮 #ytshorts #kidsmusic #learnvietnamese #midautumnfestival	0:31	Mommy & Me Vietnamese - Learn with The He Tre TV	351,284 views	1mo ago	DbzdCM_1FCE
+Chu Cuoi moon Vietnamese legend	14	The Legend of Cuoi and the Banyan Tree | NMT T2041	4:36	Nghĩa Miền Tây	381 views	2mo ago	dUV9KsJGbqY
+Chu Cuoi moon Vietnamese legend	15	Vietnamese Folk Tales: Tale of Moon Boy_Truyện cổ tích Việt Nam: Chú Cuội cung trăng	8:14	Be Bold 102	256 views	3y ago	qDwRmsfgxzY
+Chu Cuoi moon Vietnamese legend	16	The Legend of Cuoi and the Moon - Grade 3 Vietnamese [olm.vn]	10:48	Học trực tuyến OLM	26,162 views	5y ago	qM_wmQYIkSg
+Chu Cuoi moon Vietnamese legend	17	Chú Cuội – Chị Hằng | Hai Truyền Thuyết Cung Trăng – Đặc Biệt Trung Thu	7:24	Chuyện Xưa Đất Việt	576 views	1mo ago	oOK1Hl3CjYo
+Chu Cuoi moon Vietnamese legend	18	Mid-Autumn Festival - Legend of Cuoi!	4:52	Apax Leaders Vietnam	155 views	8y ago	OOPFmkdJlv0
+Chu Cuoi moon Vietnamese legend	19	"The Legend of Cuội and the Moon" Skit - Part 1 | Hoa Mai Kindergarten Gò Vấp	4:54	Hoa Mai Gò Vấp Channel	13,127 views	4y ago	2FEyKXWJ4A8
+Chu Cuoi moon Vietnamese legend	20	The Legend of Chu Cuoi on the Moon | Why Does Chu Cuoi Sit Under the Banyan Tree? || VY VY KIDS -...	5:00	VY VY KIDS - CÙNG BÉ LỚN KHÔN	32 views	3mo ago	DDm73B28fuE
+Tu Thuc meets a fairy Vietnamese legend	1	Từ Thức Meets the Fairy | Famous Vietnamese Folktale Story	5:54	VIETNAM in My Heart 🇻🇳	12 views	8mo ago	fNgpSiiuzWs
+Tu Thuc meets a fairy Vietnamese legend	2	TỪ THỨC GẶP TIÊN | TU THUC MEETS THE FAIRY PRINCESS | Vietnamese Fairy Tale Animation ✨	8:35	Thế Giới Cổ Tích CoSau	12 views	4mo ago	-TihkFTGUJ0
+Tu Thuc meets a fairy Vietnamese legend	3	The Legend of Son Tinh and Thuy Tinh | Vietnamese Fairy Tale for Kids | Animated Story	3:12	Miu Ji Studio English	712 views	1y ago	SKMnEoojm0k
+Tu Thuc meets a fairy Vietnamese legend	4	Vietnamese Fairy Tales: The Legend of the Milky Way	2:57	English Short Stories	930 views	6y ago	n18T3gYiHqA
+Tu Thuc meets a fairy Vietnamese legend	5	Hoàng tử được nuông chiều | The Pampered Prince in Vietnam | @VietnameseFairyTales	13:01	Vietnamese Fairy Tales	119,518 views	3y ago	RUeUr1uilkE
+Tu Thuc meets a fairy Vietnamese legend	6	The Legend of Tấm & Cám | A Vietnamese Fairy Tale	2:07	Tales From Vietnam	43 views	1mo ago	zlsMdRDvN64
+Tu Thuc meets a fairy Vietnamese legend	7	Vietnamese Myth: One Year in Fairyland, 80 Years on Earth	4:56	Vietnam Myths	15 views	10d ago	F7NK_6Iixgc
+Tu Thuc meets a fairy Vietnamese legend	8	The Story Of Vietnamese Traditional Rice Cakes | Vietnamese Fairy Tales | Bedtime Stories TV	7:50	Bedtime Stories TV	13,154 views	5y ago	EtWxuzUPojY
+Tu Thuc meets a fairy Vietnamese legend	9	Cô dâu thực sự | The True Bride in Vietnam | @VietnameseFairyTales	14:13	Vietnamese Fairy Tales	558,631 views	4y ago	iBAN7pRSCuE
+Tu Thuc meets a fairy Vietnamese legend	10	Tôi và một tôi khác | Me and Another Me in Vietnam | @VietnameseFairyTales	12:30	Vietnamese Fairy Tales	57,660 views	2y ago	0oshM4nQfBg
+Tu Thuc meets a fairy Vietnamese legend	11	Thanh tra Ace | Detective Ace in Vietnamese |  @VietnameseFairyTales	13:40	Vietnamese Fairy Tales	322,609 views	5y ago	Ii6cTD0g9_U
+Tu Thuc meets a fairy Vietnamese legend	12	Tỉnh táo trong tình yêu | Sanely in Love in Vietnam | @VietnameseFairyTales	13:39	Vietnamese Fairy Tales	63,151 views	2y ago	0rolKLMfYqM
+Tu Thuc meets a fairy Vietnamese legend	13	Đặc vụ ngủ | Agent sleep  in Vietnamese |  @VietnameseFairyTales	11:34	Vietnamese Fairy Tales	156,488 views	4y ago	cptU99QoSPc
+Tu Thuc meets a fairy Vietnamese legend	14	Tu Thuc Meets a Fairy: A Vietnamese Fairy Tale or a Mysterious Scientific Phenomenon?	11:06	ĐỘC LẠ TV	1,000 views	2y ago	I9P5edWV25w
+Tu Thuc meets a fairy Vietnamese legend	15	Cô dâu của đầu bếp | The Cook’s Bride in Vietnam | @VietnameseFairyTales	11:21	Vietnamese Fairy Tales	53,643 views	3y ago	L7SGS525710
+Nam Xuong woman Vietnamese tale	1	Chuyện Người Con Gái Nam Xương – The Tale of the Nam Xương Woman - Nguyễn Dữ	0:55	Hà Trinh	416 views	1y ago	2gR2lbUaXo0
+Nam Xuong woman Vietnamese tale	2	HOẠT HÌNH CHUYỆN NGƯỜI CON GÁI NAM XƯƠNG - HỌC SINH QUẢNG NAM ACADEMY THỰC HIỆN	10:49	Academy Quảng Nam	127,801 views	1y ago	w6wqYSjC7mI
+Nam Xuong woman Vietnamese tale	3	Vietnamese Fairy Tales | THE STORY OF THE WOMAN FROM NAM XUONG | A Magical Fairy Tale about a wro...	28:26	Truyen Hinh Vinh Long	115,011 views	5y ago	_1fuFkzwhSw
+Nam Xuong woman Vietnamese tale	4	A LADY OF NAM XUONG - Thiếu Phụ Nam Xương - A folk story depicting virtues of Vietnamese women	6:21	Thomas Nguyen	150 views	6y ago	QCy4hXqrdQY
+Nam Xuong woman Vietnamese tale	5	Chuyện ma 500 năm tuổi về người phụ nữ không ai tin | Chuyện người con gái Nam Xương	9:32	OldbooksNewWorld	109 views	2d ago	PZXopUIlNfA
+Nam Xuong woman Vietnamese tale	6	Chuyện người con gái Nam Xương - Hoạt Hình Hay	8:13	Demons	6,432 views	2y ago	X_J6e1_-RSY
+Nam Xuong woman Vietnamese tale	7	Bí Ẩn Linh Hồn Cô Giáo Ở Ngôi Chùa Giữa Nghĩa Địa – Sư Thầy Thích Làm Tượng Phật	29:28	Chú Cuội Vlog	61,682 views	2d ago	sQYz-GukJFs
+Nam Xuong woman Vietnamese tale	8	Chuyện người con gái Nam Xương trong 11 phút	11:21	Còi	4,863 views	3d ago	poPL8V1na58
+Nam Xuong woman Vietnamese tale	9	Vietnamese folk tales reimagined through art | Vietnam Today	3:03	Vietnam Today	919 views	10d ago	eYj7pWk3mgU
+Nam Xuong woman Vietnamese tale	10	Chuyện Người Con Gái Nam Xương | Truyền kỳ mạn lục - Nguyễn Dữ  | Học Ngữ Văn cùng Dm	5:13	Dm - The Chill Uncle (Man D. Nguyen)	485 views	2w ago	xuh7FKgOMJg
+Nam Xuong woman Vietnamese tale	11	The Married Woman of Nam Xuong (1987) w/ english subtitles - Tran Anh Hung	22:30	Backpfeifengesicht	7,629 views	13y ago	6ksjJ00rH6k
+Nam Xuong woman Vietnamese tale	12	Tâm điểm: Đột kích "kho" mỹ phẩm giả 1.000 tấn của “nữ tổng tài” rùng mình cỗ  máy bên trong	11:22	VTV8 - ĐÀI TRUYỀN HÌNH VIỆT NAM	166,402 views	4d ago	wVm5J4k5G00
+Nam Xuong woman Vietnamese tale	13	"The Story of the Girl from Nam Xuong" (Nguyen Du) #cohalinhvan #vannoi	6:22	Cô Hà Linh Văn	1,572 views	10mo ago	KB6y37XK8mM
+Nam Xuong woman Vietnamese tale	14	Phù Thuỷ Xanh | The Green Enchantress in Vietnam | @VietnameseFairyTales	11:29	Vietnamese Fairy Tales	111,587 views	3y ago	0gH-uqKE-UM
+Nam Xuong woman Vietnamese tale	15	Chuyện Người Con Gái Nam Xương - Câu chuyện đau lòng về người con gái thủy chung son sắt	5:10	Nguyễn Huy - Những Chuyện Ly Kỳ	224,788 views	4y ago	zAcjWhD8bo4
+Nam Xuong woman Vietnamese tale	16	THE SOUL LANTERN - THE WOMAN OF NAM XUONG | OFFICIAL TEASER TRAILER	1:26	W2W Movie	78,272 views	1y ago	t62Rifc9OXI
+Nam Xuong woman Vietnamese tale	17	[IAN] THE STORY OF THE GIRL FROM NAM XUONG IN A NUTSHELL (EP1)	2:17	DXY	1,035,180 views	9y ago	C3PNEgklZ2k
+Nam Xuong woman Vietnamese tale	18	Người Con Gái Nam Xương – Truyện Cổ Tích  Việt Nam	3:47	MimiDoodle Kids	4,507 views	1y ago	6bcsQOmwdg0
+Nam Xuong woman Vietnamese tale	19	A New Life for Lina! What Changes After Moving Away to Live with Grandma Nho?	41:40	Giang Thi Sinh TV	24,331 views	1d ago	1tTZ6I7U-bs
+Hon Vong Phu waiting wife rock legend	1	The Waiting Wife Rock - Hòn Vọng Phu - Lê Thương - A.I Cover 2025 - Nhạc Yêu Cầu #aimusic	4:56	    Viva CineMusic AI (VCA)	548 views	1y ago	UKtz2AwmpGs
+Hon Vong Phu waiting wife rock legend	2	Trường Ca Hòn Vọng Phu 1, 2, & 3 (Lê Thương) Thế Sơn / Họa Mi / Ngọc Hạ & Thiên Tôn	16:49	Thuy Nga	4,637,431 views	9y ago	oX5geLJxxTM
+Hon Vong Phu waiting wife rock legend	3	Trường ca Hòn vọng phu - Rock AI - Cover by Auvira Music Ai, Nhạc Xưa AI	16:03	Auvira Music	18,490 views	11mo ago	PkKymJkCmw0
+Hon Vong Phu waiting wife rock legend	4	Hòn Vọng Phu (The Waiting Wife Rock) UnlimiteD Symphony 2008 [With ENG & VIỆT Lyrics]	21:51	Stan Mark	173 views	4mo ago	uDH3qnXeLcw
+Hon Vong Phu waiting wife rock legend	5	HÒN VỌNG PHU (The Rock of the Waiting Wife) in Cham and Viet	5:51	Cultural Quest Foundation	1,315 views	15y ago	YcLNYap6p80
+Hon Vong Phu waiting wife rock legend	6	Hòn Vọng Phu - UnlimiteD  | Live at  ROCKFEST 2022 - SỰ TRỞ LẠI	20:47	RockFest Vietnam	100,130 views	3y ago	ZWVr1KorKX0
+Hon Vong Phu waiting wife rock legend	7	Hòn Vọng Phu - UnlimiteD | Bản cắt chỉ còn lời | ROCKFEST 2022	6:32	Karaoke Rock Việt	22,556 views	3y ago	Z9rtBkVM68E
+Hon Vong Phu waiting wife rock legend	8	Hon Vong Phu with Vietnamese Lyrics	3:20	My Nguyen	19,492 views	17y ago	s6EKpMstHvo
+Hon Vong Phu waiting wife rock legend	9	HÒN VỌNG PHU – TIẾNG GỌI TỪ NGÀN NĂM | Rock Ballad Mạnh Mẽ | Giọng Nam Khàn	6:01	Hòa rock ballad	260 views	2w ago	SD0mYL3kAy8
+Hon Vong Phu waiting wife rock legend	10	HÒN VỌNG PHU 1 | ĐOÀN NGƯỜI RA ĐI | SỬ CA OAI HUNG | Rockstorm Hồi Sinh Rock Việ	4:44	Rockstorm Hồi Sinh Rock Việt and 2 more	26,934 views	11mo ago	fwerUSP37sI
+Hon Vong Phu waiting wife rock legend	11	WIFE AWAITING HUSBAND (1) | A Heart-Touching Folk Rock Ballad Masterpiece	6:04	ROCK & EM	69,306 views	1mo ago	hqQ-RHXQEIg
+Hon Vong Phu waiting wife rock legend	12	HÒN VỌNG PHU – HUYỀN THOẠI NGƯỜI VỢ HÓA ĐÁ CHỜ CHỒNG | CỔ PHONG VIỆT NAM	11:04	Julia Ballad 171	69 views	2d ago	x_IOnP7159k
+Hon Vong Phu waiting wife rock legend	13	UnlimiteD - Hon Vong Phu.P2	8:01	Thiên Lê	95,606 views	17y ago	eb_KR-YROko
+Hon Vong Phu waiting wife rock legend	14	HÒN VỌNG PHU – Lê Thương | Vietnamese Rock Cover 2026	5:15	Deepstream Studio Official	4,926 views	2mo ago	fKRaNopTRlA
+Hon Vong Phu waiting wife rock legend	15	Hon Vong Phu I - Phi Nhung	2:35	lequantam2	49,915 views	17y ago	PwkAq_5PE-o
+Hon Vong Phu waiting wife rock legend	16	HÒN VỌNG PHU 2, AI XUÔI VẠN LÝ | st: LÊ THƯƠNG	6:46	Ruby Dong Melodies of Soul 	6,429 views	3w ago	-SHHxqpSyok
+Hon Vong Phu waiting wife rock legend	17	HÒN VỌNG PHU 1 - Nhạc sĩ Lê Thương | Cover by NGUYEN A.I MUSIC	4:01	NGUYEN A.I MUSIC	105,229 views	5mo ago	bH6k6EqS6H0
+Hon Vong Phu waiting wife rock legend	18	Hòn Vọng Phu  - Phiên bản A	4:21	 Hồn Việt 84	269,465 views	5mo ago	6CPzH9QGN0c
+Hon Vong Phu waiting wife rock legend	19	Hon Vong Phu: Waiting into Stone | 【至死不渝】《化石成峰》432Hz 悲憫釋懷 · 望夫石千年的守候	3:45	Kingdom Strings Oficial	46 views	3w ago	GWVLvudIHrQ
+Hon Vong Phu waiting wife rock legend	20	Hòn Vọng Phu | Husband-Waiting Rock (Water-Moon Edition)	10:23	Vuong Thanh's Water-Moon World	105 views	6mo ago	2cqvUCzpBNM
+Kitchen Gods Tao Quan Vietnamese legend	1	The Legend of the Kitchen Gods (Ong Cong Ong Tao) | Vietnamese Folktale Story	2:23	VIETNAM in My Heart 🇻🇳	133 views	9mo ago	s0ccvl6AjLM
+Kitchen Gods Tao Quan Vietnamese legend	2	Kitchen Legends of the Tao Quan (UCSC VSA Charity Show 2018)	12:12	Boung	143 views	8y ago	8Fc_epru2TQ
+Kitchen Gods Tao Quan Vietnamese legend	3	The Legend of Tao Quan – Kitchen Gods and the 23rd Day of the Lunar Month in Vietnam	6:08	Funimation 3D I Kids & Family Cartoon	24 views	1y ago	jNbwnKLGimU
+Kitchen Gods Tao Quan Vietnamese legend	4	Vietnameseonlineclass| TẾT TÁO QUÂN 2022 |TẾT ÔNG CÔNG ÔNG TÁO| Land Genie và Kitchen Gods	3:06	VIETNAMESEONLINECLASS	31 views	4y ago	-lICngZhVZs
+Kitchen Gods Tao Quan Vietnamese legend	5	The Legend of the Kitchen Gods – Vietnam’s Three Hearth Deities	6:17	Funimation 3D I Kids & Family Cartoon	320 views	1y ago	blP_MAgZNaY
+Kitchen Gods Tao Quan Vietnamese legend	6	Kaleidoscope Viet EP05: Kitchen Gods (Ông Táo)	1:16:31	Friends of Vietnam Heritage	140 views	4y ago	rK6a88TjDRg
+Kitchen Gods Tao Quan Vietnamese legend	7	    Táo Quân: The Fascinating Legend of Vietnam’s Kitchen Gods	5:13	Arit Essien	24 views	1mo ago	Hut5OTE87U0
+Kitchen Gods Tao Quan Vietnamese legend	8	[SUB] Cúng ông Táo | Kitchen Gods worship	12:42	overthinkish	647 views	3y ago	tIatCrxsDTM
+Kitchen Gods Tao Quan Vietnamese legend	9	Ông Táo (Vietnamese Kitchen God)	3:39	Jim	3,434 views	14y ago	9QRiEnYYxe0
+Kitchen Gods Tao Quan Vietnamese legend	10	ƠN GIỜI TÁO ĐÂY RỒI VỚI CHÍ TÀI, VIỆT HƯƠNG  I TÁO QUÂN 2015	24:36	VTV SHOWS	3,467,757 views	11y ago	PHDxbUHCv8w
+Kitchen Gods Tao Quan Vietnamese legend	11	The Story of The Kitchen God (Ông Táo) | Ancient Vietnamese Folklore #5 | Saigon Storyteller	3:33	Saigon Storyteller	4,714 views	6y ago	1ffcAB8_pSo
+Kitchen Gods Tao Quan Vietnamese legend	12	VLS Talents: Kitchen Gods	3:08	VLS Vietnamese Language Studies	661 views	9y ago	2VaJErVH0pA
+Kitchen Gods Tao Quan Vietnamese legend	13	Vietnamese celebrate Kitchen Gods’ Day | VTV World	1:11	Vietnam Today	1,060 views	5y ago	OJ6FQj6rLCw
+Kitchen Gods Tao Quan Vietnamese legend	14	Story of the Kitchen God	8:15	meo meo	53 views	3y ago	98Lqy-Cimso
+Kitchen Gods Tao Quan Vietnamese legend	15	A Journey To Heaven - The Legend of the Kitchen God in Vietnamese culture | Study with Melya	6:33	Study with Melya	72 views	2y ago	y6XpoheTKK0
+Kitchen Gods Tao Quan Vietnamese legend	16	Sự tích ông Công ông Táo - Legend of the Kitchen Gods	4:43	Thanh Tú	452 views	5y ago	Xlpwayz6ml0
+Kitchen Gods Tao Quan Vietnamese legend	17	The Jade Emperor’s magical scale terrifies all the Kitchen Gods, especially the Health God | Tao ...	22:00	VTV SHOWS	135,727 views	1y ago	UHn7Tb8DBas
+Kitchen Gods Tao Quan Vietnamese legend	18	Vietnamese families worship Kitchen’s Gods	1:28	Vietnam News Agency (VNA)	477 views	3y ago	OMx3sZEUMIA
+Kitchen Gods Tao Quan Vietnamese legend	19	The Legend of Lac Long Quan and Au Co | Vietnamese Folklore	3:31	Shevin	34 views	2w ago	pElILtKqSPU
+Kitchen Gods Tao Quan Vietnamese legend	20	Ancient Stories from Vietnam: The Legend of Bánh Chưng, Kitchen Gods, and the Mosquito	13:12	Tales That Touch	35 views	1y ago	ehxknr0yGHA
+Truong Chi My Nuong Vietnamese legend	1	The Legend of Trương Chi - Mỵ Nương – A Heartbreaking Vietnamese Love Story”	6:12	VIETNAM in My Heart 🇻🇳	33 views	9mo ago	y0mxWmo_Bts
+Truong Chi My Nuong Vietnamese legend	2	Vở Chèo: Trương Chi Mị Nương - Nhà Hát Chèo Xứ Đông | Sân Khấu Chèo Mới Nhất	1:47:10	Sân khấu Việt Nam and Soạn Giả Mai Văn Lạng	124,721 views	11mo ago	sccIeKSfmJU
+Truong Chi My Nuong Vietnamese legend	3	Trích Đoạn 2022 Buồn Nghẹn Lòng ✔ Chuyện Tình Trương Chi Mị Nương - Phương Thúy ft Thanh Hoàng	10:24	Phương Thúy - Bông Lúa Vàng	4,184,804 views	4y ago	cRJB9GauV_g
+Truong Chi My Nuong Vietnamese legend	4	PBN 71 | Như Quỳnh & Lâm Nhật Tiến - Trương Chi Mỵ Nương & Chuyện Tình Bên Nhánh Sông Gầy	8:58	Thuy Nga	346,077 views	7y ago	1rsGasf4deY
+Truong Chi My Nuong Vietnamese legend	5	Trương chi mỵ nương _ Nguyễn Kha / kênh Lê Duy	6:26	Lê Duy ( Huyền Linh ) 💖	9,073 views	1y ago	jy12FKQ2RBE
+Truong Chi My Nuong Vietnamese legend	6	Cải Lương xưa : Trương Chi, Mỵ Nương	1:42:32	김지애	2,795 views	7y ago	Bnm0aNx0ZFw
+Truong Chi My Nuong Vietnamese legend	7	Truong Chi - Mi Nuong	6:00	Binh Nguyen Van	62,762 views	14y ago	qCZrp090JaI
+Truong Chi My Nuong Vietnamese legend	8	Trương Chi Mị Nương - Mỹ Châu, Thanh Tuấn, Chí Tâm (Nữ Hoàng Sân Khấu Mỹ Châu)	9:08	Nữ Hoàng Sân Khấu Việt Nam - Queen stage of Vietnam	2,683,516 views	13y ago	BaXR2eoNZXM
+Truong Chi My Nuong Vietnamese legend	9	TRƯƠNG CHI MỴ NƯƠNG | Liên khúc điệu hồ quảng Vũ Linh, Phượng Mai, Tài Linh | Cải Lương Tôi Yêu	20:53	Cải Lương Tôi Yêu	242,584 views	6y ago	if2psrlqmpg
+Truong Chi My Nuong Vietnamese legend	10	Trương Chi - Mỵ Nương (Trần Mỹ Hạnh) | Diệu Hiền, Hoàng Tuấn | Tân Cổ Xưa Và Hiếm	7:14	Ký Ức Tuồng Hát	2,269 views	2y ago	YE8q0gcYkAM
+Truong Chi My Nuong Vietnamese legend	11	Vũ Linh Tài Linh | Trương Chi Mỵ Nương | Tân Cổ	11:47	blueoceanmusiconline [Official]	57,470 views	3y ago	ldUhMGlipn0
+Truong Chi My Nuong Vietnamese legend	12	THVL | Cổ tích Việt Nam: Trương Chi - Mỵ Nương (phần đầu)	29:02	THVL Giải Trí	189,955 views	10y ago	KYtkd3AQTrQ
+Truong Chi My Nuong Vietnamese legend	13	TÌNH TRƯƠNG CHI MỴ NƯƠNG ||  Võ Minh Lâm ft. Lê Hồng Thắm || Trích đoạn cải lương hay 2024	23:51	Võ Minh Lâm Official	159,889 views	2y ago	m91GAAiQOJ0
+Truong Chi My Nuong Vietnamese legend	14	Gia đình Chị Chép Sài Gòn nướng thịt, bán bún với bánh mì rất chạy	25:20	Sài Gòn Dấu Yêu	7,223 views	1d ago	I5qlmKPLedg
+Truong Chi My Nuong Vietnamese legend	15	THVL CA CỔ ✨TRÍCH ĐOẠN CA CỔ CẢI LƯƠNG Trương Chi Mị Nương hay nhất 2021 khiến Việt Hương nức nở	15:31	THVL Ca Cổ	557,456 views	5y ago	m5DJb_CJENE
+Truong Chi My Nuong Vietnamese legend	16	Truong Chi My Nuong - Le Thuy - Minh Vuong	7:49	Triet Vo	279,617 views	14y ago	i3zdBzS_pAw
+Truong Chi My Nuong Vietnamese legend	17	Chuyện Tình Trương Chi Mỵ Nương - Yến Phương (ASIA 14)	6:26	Asia Entertainment Official	118,673 views	6y ago	fcfNgnqCvho
+Truong Chi My Nuong Vietnamese legend	18	Karaoke tân cổ TRƯƠNG CHI MỴ NƯƠNG - SONG CA	9:50	NGUYỄN THÀNH NHƠN KARAOKE	317,207 views	4y ago	hUV8iwALJkg
+Truong Chi My Nuong Vietnamese legend	19	Karaoke Trích Đoạn Chuyện Tình Trương Chi Mị Nương - Thiếu Kép ✔ Song ca cùng Phương Thúy	10:27	Phương Thúy - Bông Lúa Vàng	134,664 views	3y ago	YmG7YPU9DN4
+Truong Chi My Nuong Vietnamese legend	20	Tình Sử Trương Chi - Hồ Minh Đương ( Audio )	5:57	Trường Giang	204,038 views	3y ago	LQFTIkDM-fg
+Ha Long Bay descending dragon legend	1	Dragon Legend Luxury Cruise Halong Bay [Official Video]	2:32	Dragon Legend Cruise	66,688 views	11y ago	B1dC3zyMbEo
+Ha Long Bay descending dragon legend	2	Hạ Long Bay: Unveiling the Mysteries of Vietnam's Descending Dragon	2:50	Plates & Places	88 views	1y ago	pd3S-0uKmDU
+Ha Long Bay descending dragon legend	3	Dragon Legend Cruise | Best drone shots of Halong bay: View from sky (in 4K)	1:11	Dragon Legend Cruise	10,605 views	10y ago	KYYzlTUZKj4
+Ha Long Bay descending dragon legend	4	Ha Long Bay: The Legend of the Descending Dragon | Myth, History & Travel Guide	18:56	Hanoi Old Quarter Uncovered	758 views	1y ago	rSKbT0M3aUk
+Ha Long Bay descending dragon legend	5	Ha Long Bay: The Legend of the Descending Dragon | Vietnam's Natural Wonder	3:55	Vietnam Landmarks & Legends	62 views	2mo ago	tl8E6ru1ilU
+Ha Long Bay descending dragon legend	6	Why This Dragon Legend in Vietnam is REAL 🐉 | Ha Long Bay Explored	3:48	Earth Explored VIET NAM	4 views	4mo ago	dfovGtNT2QY
+Ha Long Bay descending dragon legend	7	Hạ Long Bay Vietnam 4K | Descending Dragon & Emerald Waters | UNESCO World Heritage 	12:44	Sim Saroeurn 	130 views	9mo ago	i70bvMr5DHU
+Ha Long Bay descending dragon legend	8	Ha Long | Bay of the Descending Dragon | Vietnam Travel Documentary and Guide 🇻🇳	14:44	House of Intent	995 views	1y ago	aZhzuoJBV_E
+Ha Long Bay descending dragon legend	9	HALONG BAY VIETNAM | Dragon Legend Cruise	3:00	Video Vision 360	5,361 views	10y ago	X6OEYFw1g1E
+Ha Long Bay descending dragon legend	10	HA LONG BAY 4K – Vietnam’s Emerald Paradise 🌿🌊 | The Descending Dragon Bay	2:28	KnowMore 	13 views	1y ago	QmBWs0YM3S4
+Ha Long Bay descending dragon legend	11	The Best Way to Cruise Halong Bay? Dragon Legend 1 Full Tour & Honest Review	6:25	Sisters Travelling	1,197 views	9mo ago	kumHCU8f0pw
+Ha Long Bay descending dragon legend	12	Ha Long Bay, Vietnam — The Bay of the Descending Dragon	1:13	Breathtaking Places	63 views	13d ago	LxbKR6HiUiM
+Ha Long Bay descending dragon legend	13	Ha Long Bay - THE BAY OF DESCENDING DRAGONS!!!	13:26	Somewhere Beyond Here	328 views	10y ago	IsWFzP636uk
+Ha Long Bay descending dragon legend	14	Discover the Descending Dragon: Hạ Long Bay	2:20	Joseph Cashell	528 views	9y ago	V0KMAgHsxtA
+Ha Long Bay descending dragon legend	15	The Sunken City Beneath Ha Long Bay: Vietnam's Greatest Mystery | DRAGON LEGEND	9:39	Mysteries Jungle Vietnam	64 views	4mo ago	bfgx-Q4SQzo
+Ha Long Bay descending dragon legend	16	Ha Long Bay, Vietnam: Discover the Enchanting Beauty of Descending Dragons	3:15	The Travel Diaries	70 views	3y ago	BoBRTMRL8hQ
+Ha Long Bay descending dragon legend	17	HALONG BAY, where the dragon descended...	2:21	Amazing places on Earth	179 views	5y ago	X-jJF7kKP-U
