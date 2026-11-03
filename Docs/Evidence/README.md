@@ -3,6 +3,7 @@
 Các trang web dùng làm nguồn (`Docs/README.md` §7) được tải về ngày **2026-11-03** để ai cũng kiểm lại được nội dung đã đọc, kể cả khi trang gốc đổi hoặc biến mất.
 
 - **Cách tải:** `curl` (kiểm tra TLS bình thường, không tắt). Mỗi nguồn có tệp `SRC-nn.txt` (văn bản trích từ HTML, kèm URL, ngày tải, mã HTTP và SHA-256 của HTML gốc). Trang nhỏ hơn 400 KB còn có cả tệp `.html` gốc; trang lớn hơn chỉ lưu văn bản và hash.
+- **Phạm vi chia sẻ:** repo này riêng tư (owner xác nhận trong chat, 2026-11-03). Nếu sau này mở công khai, cần xem lại việc lưu nguyên văn các trang có bản quyền (báo, trang chính sách) trước khi mở.
 - **Mục đích:** chỉ để kiểm chứng và lưu vết. Bản quyền nội dung thuộc chủ trang. **Không dùng văn bản hay hình trong thư mục này trong video** (quy tắc dự án: không dùng tư liệu bên thứ ba, kịch bản viết lại nguyên bản).
 - **Giới hạn:** văn bản trích tự động có thể thiếu bảng hoặc hình; trang động (YouTube Help) có thể hiển thị khác tùy thiết bị hoặc ngôn ngữ. Đây là bản chụp tại thời điểm tải.
 
