@@ -1,6 +1,6 @@
 # EPIC-003F — Sản xuất: độ dài lời đọc, chi phí giọng, giờ làm mỗi video (ước tính có ghi rõ, đo ở De-risk)
 
-**Status:** 🔵 Backlog
+**Status:** ✅ Done (2026-11-03)
 **Source:** Owner, 2026-11-03: *"làm từng cái 1"*
 **Risk:** 🔴 — Video 1 đến 2 giờ cần lời đọc rất dài; có thể vượt C2, C3
 **Size:** M — một buổi làm việc có nguồn
@@ -17,8 +17,8 @@ Ngách AMN-5 ([Niche.md](../../../../Docs/Niches/AMN-5_Vietnamese-Legends-for-Sl
 Xem [Discover của epic §2.2](../discover/README.md).
 
 ## 3. Acceptance criteria
-- [ ] 1. Kết quả của task ghi vào [Discover của epic](../discover/README.md), mọi số có nguồn và ngày kiểm.
-- [ ] 2. Giới hạn của cách đo ghi rõ; chỗ chưa đo ghi là chưa đo.
+- [x] 1. Kết quả của task ghi vào [Discover của epic](../discover/README.md), mọi số có nguồn và ngày kiểm.
+- [x] 2. Giới hạn của cách đo ghi rõ; chỗ chưa đo ghi là chưa đo.
 
 ## 4. Approach
 Dùng lại công cụ đo ([youtube_search.py](../../../../.github/scripts/youtube_search.py)) và khung Discover chung.
@@ -31,5 +31,5 @@ Dùng lại công cụ đo ([youtube_search.py](../../../../.github/scripts/yout
 ## 6. Verification
 Mở link nguồn để kiểm từng số; chưa làm: Not done.
 
-## Resume
-Chưa bắt đầu.
+## Notes (written when done)
+Kết quả ở [Discover §4.4](../discover/README.md): ước tính ký tự và gói ElevenLabs theo độ dài và nhịp đăng (SRC-94). Tốc độ đọc là giả định; số thật (tốc độ giọng Adam, giờ làm) đo ở De-risk. Đầu vào cho Q-002.

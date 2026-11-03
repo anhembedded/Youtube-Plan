@@ -2,7 +2,7 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.1 (Draft, 2026-11-03) |
+| Version | 0.2 (Draft, 2026-11-03): thêm chính sách (§4.3) và chi phí giọng (§4.4) |
 | Status | Đang làm; chưa chọn giải pháp; owner duyệt hoặc loại ở cuối epic |
 | Inputs | [Sàng lọc §2.6, §2.7](../../../../Docs/Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md); [Niche.md](../../../../Docs/Niches/AMN-5_Vietnamese-Legends-for-Sleep/Niche.md); số đo 2026-11-03 |
 | Next step | Hoàn thành EPIC-003C đến G |
@@ -15,7 +15,9 @@
 | | |
 | :--- | :--- |
 | Kết quả hiện có | **Truyện Việt Nam kể bằng tiếng Anh cho người lớn gần như chưa có.** Video có tiêu đề tiếng Anh với lượt xem lớn là phim và phim hoạt hình của hãng Việt Nam (TonyTV, iPhim TV, THVL Kids, VTV), không phải lời kể tiếng Anh cho người lớn. Mảng video để ngủ có nhu cầu lớn và đã có kênh lớn, nhưng truyện Việt Nam trong mảng đó mới có một kênh nhỏ |
-| Chưa làm | Kiểm chứng nguồn, chính sách (rập khuôn, made for kids), hình, chi phí giọng cho video dài |
+| Chính sách (§4.3) | Không có quy tắc nào cấm ngách; ba rủi ro phải thiết kế để tránh: rập khuôn giữa các video, bị xếp made for kids, ảnh AI trông thật phải khai báo |
+| Chi phí giọng (§4.4) | Ước tính: 1 giờ lời đọc khoảng 42.000 đến 53.000 ký tự; gói Creator (121.000 credit, 22 USD/tháng) đủ khoảng 2,3 đến 2,9 giờ mỗi tháng; đăng mỗi tuần một video 1 giờ cần gói Pro (600.000 credit, 99 USD/tháng). Chưa đo |
+| Chưa làm | Kiểm chứng nguồn (C), hình (E), tổng hợp (G) |
 | Giới hạn | Truy vấn tiếng Anh; nhận diện "tiếng Việt" bằng dấu trong tiêu đề; tìm kiếm bị cá nhân hóa; lượt xem tiếng Việt chỉ là chỉ báo truyện được biết đến, không phải nhu cầu tiếng Anh |
 
 ## 1. Context
@@ -92,6 +94,40 @@
 - Truyện châu Á để ngủ: "Japanese folklore for sleep" và "Chinese mythology sleep story" có video 1,2 triệu (Get Sleepy); "Asian folklore for sleep" 485.589 (Sleepless Historian); **"Vietnamese stories for sleep" cao nhất 94.430 (Sleepy History Channel)**.
 - Kết quả "fairy tales to fall asleep to" đứng đầu là kênh truyện thiếu nhi (19 triệu lượt): mảng ngủ cũng có phần thiếu nhi, nên định vị cho người lớn là bắt buộc.
 
+### 4.3 Chính sách cho video ngủ kể truyện cổ (EPIC-003D; đọc 2026-11-03)
+| Chủ đề | Chính sách nói gì | Ảnh hưởng tới ngách | Cách tránh |
+| :--- | :--- | :--- | :--- |
+| Nội dung không nguyên bản, rập khuôn | "Similar or repetitive content with low educational value, commentary, narratives, or minimal variation across videos" và "templated storylines" bị coi là không nguyên bản (Fact, SRC-5) | Video ngủ dễ giống nhau: cùng giọng, cùng nhạc, cùng hình tối. Đây là rủi ro lớn nhất | Mỗi video một truyện khác, có bối cảnh lịch sử, dị bản và nguồn ghi trong mô tả; không dùng mở đầu và hình giống hệt nhau giữa các tập |
+| Made for kids | Video có thể bị xếp made for kids khi trẻ em là khán giả chính hoặc truyện, nhân vật cho thấy ý nhắm trẻ em (Fact, SRC-86). Khi đó YouTube không chạy quảng cáo cá nhân hóa, có thể làm giảm doanh thu, và hạn chế bình luận, thông báo (Fact, SRC-95) | Truyện cổ tích dễ bị hiểu là cho trẻ em; kết quả "fairy tales to fall asleep to" đứng đầu là kênh thiếu nhi (SRC-92) | Định vị cho người lớn: bối cảnh, ý nghĩa, dị bản, giọng và hình người lớn; tiêu đề và hình thu nhỏ không theo kiểu thiếu nhi; khai báo khán giả trung thực |
+| Khai báo AI | Phải khai báo nội dung AI trông thật: làm người thật nói hay làm điều họ không làm, sửa cảnh thật, tạo cảnh trông thật chưa từng xảy ra. Nhãn có thể hiện trong mô tả cho âm thanh AI không phải nhạc. Khai báo không làm giảm người xem hay quyền kiếm tiền (Fact, SRC-6) | Giọng AI kể truyện không thuộc nhóm bắt buộc theo danh sách; ảnh AI trông như ảnh chụp thì phải khai báo | Hình minh họa rõ là tranh; trả lời câu hỏi thật của YouTube Studio |
+| Nội dung bạo lực | Bối cảnh giáo dục, tài liệu được tính; hình bạo lực gây sốc không có quảng cáo (Fact, SRC-73) | Một số truyện có cảnh chém giết (ví dụ An Dương Vương, Mỵ Châu) | Kể, không tả chi tiết; không có hình máu me (VCR-1) |
+
+**Kết luận D:** không có quy tắc nào loại ngách này. Rủi ro rập khuôn và made for kids là rủi ro thiết kế: phải viết thành quy chuẩn của ngách (ở Plan) và kiểm lại bằng bài thử thật trên YouTube Studio (De-risk).
+
+### 4.4 Chi phí giọng và độ dài lời đọc (EPIC-003F; ước tính, chưa đo)
+**Dữ kiện dùng để tính:**
+- Giá ElevenLabs (Fact, SRC-94, kiểm 2026-11-03): Starter 6 USD/tháng, 30.000 credit; Creator 22 USD/tháng, 121.000 credit; Pro 99 USD/tháng, 600.000 credit; với mô hình V2 Multilingual, 1 ký tự bằng 1 credit; mô hình Flash/Turbo dùng qua API tốn 0,5 đến 1 credit mỗi ký tự.
+- Owner đo được 1 ký tự bằng 1 credit với giọng Adam ([D-006](../../../../Docs/Decisions/D-006_use-elevenlabs-starter-for-pilot.md)).
+- Kịch bản S-2 có 1.890 từ và 11.073 ký tự lời đọc, tức khoảng 5,86 ký tự mỗi từ (đếm trên văn bản).
+- **Giả định:** tốc độ đọc 120 đến 150 từ mỗi phút (video ngủ đọc chậm, nên nghiêng về 120). Chưa đo với giọng Adam; đo được ngay nếu owner cho biết độ dài file âm thanh S-2 đã tạo.
+
+| Tốc độ (giả định) | Ký tự mỗi phút | 1 giờ | 2 giờ | Starter đủ | Creator đủ | Pro đủ |
+| :--- | :-: | :-: | :-: | :-: | :-: | :-: |
+| 120 từ/phút | khoảng 703 | khoảng 42.200 | khoảng 84.400 | 43 phút/tháng | 2,9 giờ/tháng | 14,2 giờ/tháng |
+| 140 từ/phút | khoảng 820 | khoảng 49.200 | khoảng 98.400 | 37 phút/tháng | 2,5 giờ/tháng | 12,2 giờ/tháng |
+| 150 từ/phút | khoảng 879 | khoảng 52.700 | khoảng 105.500 | 34 phút/tháng | 2,3 giờ/tháng | 11,4 giờ/tháng |
+
+Số trên chưa tính lần tạo lại; owner từng ghi nhận lần thử đầu tốn credit nhiều hơn số ký tự vì tạo hai bản mẫu (chat 2026-11-02), nên chi phí thật cao hơn.
+
+**Hệ quả cho cách làm:**
+- Một video 1 giờ mỗi tuần (khoảng 4,3 giờ mỗi tháng) vượt gói Creator và cần gói Pro, 99 USD/tháng (ước tính).
+- Một video 30 đến 45 phút mỗi tuần (khoảng 2,2 đến 3,2 giờ mỗi tháng) nằm sát mức gói Creator, 22 USD/tháng.
+- Lời đọc 1 giờ là khoảng 7.200 đến 9.000 từ, gấp 4 đến 5 lần S-2: công viết và kiểm dữ kiện tăng theo.
+- Nghe lại để kiểm: owner ước tính 12 phút nghe lại cho phần S-2 (S-4), tức gần bằng thời lượng; video 1 giờ cần khoảng 1 giờ nghe lại.
+- Ngân sách C2 chưa chốt (Q-002), nên chưa kết luận đạt hay không đạt; đây là đầu vào cho quyết định ngân sách.
+
+**Kết luận F:** chi phí giọng không loại ngách, nhưng ép chọn độ dài và nhịp đăng: video 30 đến 45 phút với gói Creator, hoặc 1 giờ trở lên với gói Pro. Số thật đo ở De-risk.
+
 ## 5. Proposed solution bundles
 Chưa đề xuất: cần EPIC-003C đến G.
 
@@ -105,8 +141,8 @@ Chưa đề xuất: cần EPIC-003C đến G.
 | DS-2 | Mảng video để ngủ có nhu cầu lớn và kênh lớn; truyện Việt Nam trong mảng này mới có một kênh nhỏ với video cao nhất 94.430 (SRC-92, SRC-93). | Có chỗ, nhưng nhu cầu riêng cho truyện Việt chưa chứng minh | EPIC-003B, bài thử |
 | DS-3 | Nhu cầu tiếng Anh theo từng truyện chưa đo; lượt xem tiếng Việt chỉ cho thấy truyện nổi tiếng. | Chưa biết khán giả tiếng Anh lớn tới đâu | De-risk (bài thử) |
 | DS-4 | Kho truyện theo tuyển tập chưa đếm. | R-10 chưa trả lời | EPIC-003A |
-| DS-5 | Rủi ro made for kids và nội dung rập khuôn chưa đánh giá kỹ. | Có thể làm hỏng kiếm tiền | EPIC-003D |
-| DS-6 | Chi phí lời đọc cho video dài chưa tính. | Có thể vượt C2 | EPIC-003F |
+| DS-5 | Không có quy tắc nào cấm ngách; rủi ro rập khuôn (SRC-5) và made for kids (SRC-86, SRC-95) là rủi ro thiết kế; giọng AI kể truyện không thuộc nhóm bắt buộc khai báo; khai báo không làm giảm quyền kiếm tiền (SRC-6). | Cần quy chuẩn riêng của ngách và kiểm bằng bài thử thật | Plan, De-risk |
+| DS-6 | Ước tính: 1 giờ lời đọc khoảng 42.000 đến 53.000 ký tự; mỗi tuần một video 1 giờ cần gói Pro 99 USD/tháng, video 30 đến 45 phút vừa gói Creator 22 USD/tháng (SRC-94; tốc độ đọc là giả định). | Ép chọn độ dài và nhịp đăng; đầu vào cho Q-002 | De-risk (đo tốc độ đọc và giờ làm) |
 
 ## Sources
-SRC-5, SRC-86, SRC-88, SRC-90, SRC-91, SRC-92, SRC-93; đăng ký ở [Docs/README.md §7](../../../../Docs/README.md).
+SRC-5, SRC-6, SRC-73, SRC-86, SRC-88, SRC-90, SRC-91, SRC-92, SRC-93, SRC-94, SRC-95; đăng ký ở [Docs/README.md §7](../../../../Docs/README.md).

@@ -212,6 +212,8 @@ Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. R
 | SRC-91 | Kết quả tìm kiếm công khai của YouTube cho 20 truyện cổ Việt Nam (truy vấn tiếng Anh) — https://www.youtube.com/results | Số đo của trợ lý | Đo 2026-11-03; [bản lưu](Evidence/SRC-91.txt) |
 | SRC-92 | Kết quả tìm kiếm công khai của YouTube cho 10 truy vấn về video để ngủ — https://www.youtube.com/results | Số đo của trợ lý | Đo 2026-11-03; [bản lưu](Evidence/SRC-92.txt) |
 | SRC-93 | Kết quả tìm kiếm kênh công khai của YouTube cho 11 kênh video để ngủ (số người đăng ký) | Số đo của trợ lý | Đo 2026-11-03; [bản lưu](Evidence/SRC-93.txt) |
+| SRC-94 | ElevenLabs, trang giá — https://elevenlabs.io/pricing : Starter 6 USD 30.000 credit, Creator 22 USD 121.000 credit, Pro 99 USD 600.000 credit; V2 Multilingual 1 ký tự = 1 credit | Trang giá chính thức | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-94.txt) (HTML bỏ vì lớn) |
+| SRC-95 | YouTube Help, "Learn about made for kids content" — https://support.google.com/youtube/answer/9527654 : video made for kids không chạy quảng cáo cá nhân hóa, có thể giảm doanh thu; hạn chế bình luận, thông báo | Chính sách YouTube | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-95.txt) |
 | SRC-74 | Podcastor, "How to Start a True Crime YouTube Channel" — https://podcastor.ai/blog/how-to-start-a-true-crime-youtube-channel | Hướng dẫn của công ty bán công cụ (Assumption) | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-74.txt); nguồn an toàn hơn và cảnh báo AP, Reuters |
 
 ## 8. Case studies (Hồ sơ tình huống thực chiến)

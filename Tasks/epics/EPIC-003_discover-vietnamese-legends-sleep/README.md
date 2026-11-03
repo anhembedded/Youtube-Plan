@@ -27,9 +27,9 @@
 | [EPIC-003A](incomplete/EPIC-003A_tale-stock-coverage.md) | Kho truyện và độ phủ tiếng Anh: 20 truyện mẫu, nguồn đọc được, video tiếng Anh hiện có | None | 🔴 | 🟡 In progress |
 | [EPIC-003B](incomplete/EPIC-003B_sleep-market.md) | Thị trường video để ngủ: kênh, quy mô, độ dài, ngách truyện châu Á | None | 🔴 | 🟡 In progress |
 | [EPIC-003C](incomplete/EPIC-003C_source-verification.md) | Kiểm chứng: lập bảng dữ kiện một truyện từ nguồn tiếng Việt, kiểm quyền của bản dịch và bản kể hiện đại | EPIC-003A | 🟡 | 🔵 Planned |
-| [EPIC-003D](incomplete/EPIC-003D_policy.md) | Chính sách: nội dung rập khuôn, made for kids, khai báo AI cho video ngủ | None | 🔴 | 🔵 Planned |
+| [EPIC-003D](completed/EPIC-003D_policy.md) | Chính sách: nội dung rập khuôn, made for kids, khai báo AI cho video ngủ | None | 🔴 | ✅ Done (2026-11-03) |
 | [EPIC-003E](incomplete/EPIC-003E_visuals.md) | Hình: hình tĩnh hoặc chậm cho video dài, nguồn và giấy phép | None | 🟡 | 🔵 Planned |
-| [EPIC-003F](incomplete/EPIC-003F_production-cost.md) | Sản xuất: độ dài lời đọc, chi phí giọng, giờ làm mỗi video (ước tính có ghi rõ, đo ở De-risk) | EPIC-003B | 🔴 | 🔵 Planned |
+| [EPIC-003F](completed/EPIC-003F_production-cost.md) | Sản xuất: độ dài lời đọc, chi phí giọng, giờ làm mỗi video (ước tính có ghi rõ, đo ở De-risk) | EPIC-003B | 🔴 | ✅ Done (2026-11-03) |
 | [EPIC-003G](incomplete/EPIC-003G_synthesis.md) | Tổng hợp: ma trận Discover, DS findings, đề xuất cho owner | EPIC-003A đến F | 🟡 | 🔵 Planned |
 
 ## 4. Phase exit criteria
@@ -41,5 +41,6 @@
 Bài thử dựng video và đo giờ (De-risk); AMN-6 (epic riêng, sau); sản xuất video xuất bản.
 
 ## Notes (newest first)
+- **2026-11-03** — Xong D (chính sách: không có quy tắc cấm, ba rủi ro thiết kế) và F (chi phí giọng ước tính: video 30 đến 45 phút vừa gói Creator, video 1 giờ mỗi tuần cần gói Pro).
 - **2026-11-03** — Đo 20 truyện và mảng video để ngủ: truyện Việt kể bằng tiếng Anh cho người lớn gần như chưa có; mảng ngủ có nhu cầu lớn. Xem Discover §4.
 - **2026-11-03** — Lập epic theo yêu cầu của owner.

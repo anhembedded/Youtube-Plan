@@ -1,6 +1,6 @@
 # EPIC-003D — Chính sách: nội dung rập khuôn, made for kids, khai báo AI cho video ngủ
 
-**Status:** 🔵 Backlog
+**Status:** ✅ Done (2026-11-03)
 **Source:** Owner, 2026-11-03: *"làm từng cái 1"*
 **Risk:** 🔴 — Video ngủ dễ giống nhau giữa các tập; truyện cổ dễ bị coi là cho trẻ em
 **Size:** M — một buổi làm việc có nguồn
@@ -17,8 +17,8 @@ Ngách AMN-5 ([Niche.md](../../../../Docs/Niches/AMN-5_Vietnamese-Legends-for-Sl
 Xem [Discover của epic §2.2](../discover/README.md).
 
 ## 3. Acceptance criteria
-- [ ] 1. Kết quả của task ghi vào [Discover của epic](../discover/README.md), mọi số có nguồn và ngày kiểm.
-- [ ] 2. Giới hạn của cách đo ghi rõ; chỗ chưa đo ghi là chưa đo.
+- [x] 1. Kết quả của task ghi vào [Discover của epic](../discover/README.md), mọi số có nguồn và ngày kiểm.
+- [x] 2. Giới hạn của cách đo ghi rõ; chỗ chưa đo ghi là chưa đo.
 
 ## 4. Approach
 Dùng lại công cụ đo ([youtube_search.py](../../../../.github/scripts/youtube_search.py)) và khung Discover chung.
@@ -31,5 +31,5 @@ Dùng lại công cụ đo ([youtube_search.py](../../../../.github/scripts/yout
 ## 6. Verification
 Mở link nguồn để kiểm từng số; chưa làm: Not done.
 
-## Resume
-Chưa bắt đầu.
+## Notes (written when done)
+Kết quả ở [Discover §4.3](../discover/README.md): không có quy tắc nào cấm ngách; rủi ro rập khuôn (SRC-5), made for kids (SRC-86, SRC-95), khai báo AI (SRC-6), bạo lực (SRC-73) và cách tránh. Quy chuẩn chi tiết viết ở Plan; kiểm bằng bài thử thật ở De-risk.
