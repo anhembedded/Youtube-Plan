@@ -1,0 +1,41 @@
+# Evidence — bản lưu các trang nguồn
+
+Các trang web dùng làm nguồn (`Docs/README.md` §7) được tải về ngày **2026-11-03** để ai cũng kiểm lại được nội dung đã đọc, kể cả khi trang gốc đổi hoặc biến mất.
+
+- **Cách tải:** `curl` (kiểm tra TLS bình thường, không tắt). Mỗi nguồn có tệp `SRC-nn.txt` (văn bản trích từ HTML, kèm URL, ngày tải, mã HTTP và SHA-256 của HTML gốc). Trang nhỏ hơn 400 KB còn có cả tệp `.html` gốc; trang lớn hơn chỉ lưu văn bản và hash.
+- **Mục đích:** chỉ để kiểm chứng và lưu vết. Bản quyền nội dung thuộc chủ trang. **Không dùng văn bản hay hình trong thư mục này trong video** (quy tắc dự án: không dùng tư liệu bên thứ ba, kịch bản viết lại nguyên bản).
+- **Giới hạn:** văn bản trích tự động có thể thiếu bảng hoặc hình; trang động (YouTube Help) có thể hiển thị khác tùy thiết bị hoặc ngôn ngữ. Đây là bản chụp tại thời điểm tải.
+
+| Nguồn | URL | HTTP | Tệp lưu | SHA-256 (16 ký tự đầu) |
+| :--- | :--- | :---: | :--- | :--- |
+| SRC-3 | https://support.google.com/youtube/answer/72851 | 200 | .txt (HTML bỏ vì lớn, chỉ lưu hash) | 3ec4490a846c5567 |
+| SRC-4 | https://blog.youtube/news-and-events/youtube-partner-program-updates-2027-new-opportunities-earn/ | 200 | .txt + .html | 8a7e9186a7fa460c |
+| SRC-5 | https://support.google.com/youtube/answer/1311392 | 200 | .txt (HTML bỏ vì lớn, chỉ lưu hash) | 059f81011f3bbf56 |
+| SRC-6 | https://support.google.com/youtube/answer/14328491 | 200 | .txt (HTML bỏ vì lớn, chỉ lưu hash) | 67b070a30f5f6870 |
+| SRC-7 | https://www.youtube.com/howyoutubeworks/product-features/recommendations/ | 200 | .txt + .html | 42a90130b60b52da |
+| SRC-8 | https://support.google.com/youtube/answer/2797466 | 200 | .txt (HTML bỏ vì lớn, chỉ lưu hash) | 780879b363f038b8 |
+| SRC-9 | https://support.google.com/youtube/answer/13429240 | 200 | .txt (HTML bỏ vì lớn, chỉ lưu hash) | 189922512cba5e57 |
+| SRC-16 | https://adsense.google.com/adsense/terms | 200 | không lưu — trang chỉ là bộ chọn quốc gia; điều khoản §5 không tải được | - |
+| SRC-17 | https://support.google.com/youtube/answer/2802168 | 200 | .txt (HTML bỏ vì lớn, chỉ lưu hash) | 355f31bd71bc1d77 |
+| SRC-19 | https://transparencyreport.google.com/youtube-policy/removals | 200 | không lưu — trang chỉ có khung JavaScript, không có nội dung khi tải bằng curl | - |
+| SRC-21 | https://support.google.com/youtube/answer/6162278 | 200 | .txt (HTML bỏ vì lớn, chỉ lưu hash) | 277f7f865ef6b3d2 |
+| SRC-22 | https://support.google.com/youtube/answer/2801973 | 200 | .txt (HTML bỏ vì lớn, chỉ lưu hash) | 7e481dccf3b762c8 |
+| SRC-27 | https://elevenlabs.io/pricing | 200 | .txt (HTML bỏ vì lớn, chỉ lưu hash) | 85bdd6b71d542d4c |
+| SRC-28a | https://www.google.com/earth/studio/faq/ | 200 | .txt + .html | 156db2e04abcdd2e |
+| SRC-28b | https://about.google/brand-resource-center/products-and-services/geo-guidelines/ | 200 | .txt + .html | 5380979eb99b32bb |
+| SRC-29 | https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans | 403 | không lưu — HTTP 403 khi tải; không lưu được | - |
+| SRC-30 | https://www.blackmagicdesign.com/products/davinciresolve | 200 | .txt + .html | 3a8ae89c60062c9a |
+| SRC-41 | https://m.thepaper.cn/newsDetail_forward_13321554 | 200 | .txt + .html | 56aecd46d8a7cc13 |
+| SRC-43 | https://www.sixthtone.com/news/1007850/gansu-ultramarathon-tragedy-blamed-on-unprofessional-operations- | 200 | .txt + .html | 9bf5bd59a5c52fc7 |
+| SRC-44 | https://en.wikipedia.org/wiki/Gansu_ultramarathon_disaster | 200 | .txt + .html | 2a929442b1957889 |
+| SRC-48 | https://api-docs.deepseek.com/quick_start/pricing | 200 | .txt + .html | 579412351262de19 |
+| SRC-49 | https://claude.com/pricing | 200 | .txt (HTML bỏ vì lớn, chỉ lưu hash) | f8c88bd4bcb20573 |
+| SRC-51 | https://en.wikipedia.org/wiki/Jingtai_County | 200 | .txt + .html | 8045b550c2dd62b5 |
+| SRC-54 | https://www.copyright.gov/help/faq/faq-protect.html | 200 | .txt + .html | e83d8ca6dce8e5d9 |
+| SRC-55 | https://www.google.com/help/terms_maps/ | 200 | .txt + .html | 3b3f377c68defb59 |
+
+**Không tải được:** SRC-16 (AdSense Terms: chỉ có bộ chọn quốc gia), SRC-19 (Transparency Report: chỉ có khung JavaScript), SRC-29 (Midjourney: HTTP 403). Các nguồn này vẫn chỉ là link trong sổ nguồn; xem lại bằng trình duyệt.
+
+**Chưa lưu:** các nguồn không có link (SRC-11 đến SRC-15, SRC-18, SRC-20, SRC-23 đến SRC-26), các bài báo 2021 của vụ Ngao Thái (SRC-32 đến SRC-38, vụ đã bỏ), ảnh chụp màn hình và tin nhắn của owner (SRC-52, SRC-53), và SRC-42 (aqscls.com, lỗi chứng chỉ TLS).
+
+Quan sát khi lưu: tiêu đề hiện tại của SRC-6 là "Disclosing use of GenAI content", khác tên "altered or synthetic content" mà các tài liệu cũ dùng; nội dung xem [S-5 v2 §2](../Project-Management/Initiation-phase/De-risk/S5_youtube-studio-audit.md).

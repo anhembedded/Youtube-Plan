@@ -22,6 +22,7 @@
 | [System Thinking](Project-Management/Initiation-phase/Discover/System-Thinking.md) | 2 Discover | 2.1 Đã rà soát: gỡ diễn đạt tuyệt đối |
 | [AI Tools Benchmark](Project-Management/Initiation-phase/Discover/AI-Tools-Benchmark.md) | 2 Discover | 2.2 Giá đã kiểm tra lại; các đánh giá chất lượng chưa đo |
 | [YouTube Policies Compliance](Project-Management/Initiation-phase/Discover/YouTube-Policies-Compliance.md) | 2 Discover | 1.1 Sửa điều khoản Earth Studio và Midjourney theo nguồn đã đọc |
+| [Evidence (bản lưu các trang nguồn)](Evidence/README.md) | Mọi gate | Bản tải ngày 2026-11-03 của các nguồn có link, kèm hash; chỉ để kiểm chứng |
 | [Case Studies](Case-Studies/CS-001_avoiding-tool-first-thinking-trap.md) | Portfolio / Phỏng vấn | CS-001 & CS-002 Hoàn thành |
 | [De-risk](Project-Management/Initiation-phase/De-risk/De-risk.md) | 3 De-risk | 0.2 In progress |
 | [Spike S-1 (Baiyin Fact Freeze v3)](Project-Management/Initiation-phase/De-risk/S1_baiyin-fact-freeze.md) | 3 De-risk | Sourced Draft — chờ owner đối chiếu bản gốc (SRC-45) |
@@ -88,6 +89,7 @@ Nhật ký toàn bộ giả định của dự án. Chi tiết nằm trong tài 
 | A5 | Channel mới ngách AMN-1 có thể đạt ngưỡng điều kiện bật kiếm tiền (từ 2027-02-01: 8.000 watch hours hoặc 20M Shorts views) nhờ thời lượng 15–20 phút/video và tỷ lệ giữ chân cao | [Clarify §5.2](Project-Management/Initiation-phase/Clarify/Clarify.md#52-assumptions) | Nắm rõ các ngưỡng (SRC-3, SRC-4) & benchmark đối thủ (SRC-24); số liệu thực tế từ pilot và tăng trưởng kênh | Open |
 
 ## 7. Source register
+Bản lưu của các nguồn có link (tải 2026-11-03, kèm hash) nằm ở [Evidence](Evidence/README.md); các nguồn không tải được ghi ở đó.
 Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. Rà soát 2026-11-02: các nguồn đánh dấu ⚠️ chưa có link nên mọi Fact dựa trên chúng thực chất mới là Assumption cho tới khi bổ sung link. Tài liệu trích dẫn mã ID (ví dụ "Fact, SRC-1"). Nguồn có thể thay đổi (như trang chính sách) sẽ ghi ngày kiểm tra; khi kiểm tra lại, ngày được cập nhật và các Fact liên quan được rà soát lại.
 
 | ID | Nguồn dữ liệu (Source) | Loại nguồn | Ngày kiểm tra |

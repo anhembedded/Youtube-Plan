@@ -1,0 +1,128 @@
+URL: https://www.google.com/help/terms_maps/
+Retrieved: 2026-11-03 (HTTP 200)
+Raw HTML: 45579 bytes, SHA-256 3b3f377c68defb595a7e2237a5cb0d16d507456d91301e1ea90507be10ae9d06
+Note: văn bản trích từ HTML (bỏ script và thẻ); chỉ để kiểm chứng, bản quyền thuộc chủ trang.
+---
+Google Maps Additional Terms of Service – Google 
+ Google Maps
+ Help Center
+ Geo Permissions
+ Terms of Service
+ Legal Notices
+ Photos and Videos Policy
+ Legal Notices for Business Listings
+ Terms Maps Earth
+ The Google Earth Additional Terms of Service are now available here effective June 5, 2025
+ Google Maps End User Additional Terms of Service
+ Last Modified: January 27, 2026
+ By using Google Maps, or any third party products or services that integrate Google Maps Platform Services, you, as an end user, must accept (1) the Google Terms of Service , and (2) these Google Maps Additional Terms of Service (the “ Maps Additional Terms ”). The Maps Additional Terms incorporate by reference the Legal Notices for Google Maps/Google Earth and Google Maps/Google Earth APIs. 
+ Please read each of these documents carefully. Together, these documents are known as the “ Terms ”. They establish what you can expect from us as you use our services, and what we expect from you.
+ If you use the merchant-only features in Google Maps to manage your Business Profile then the Google Business Profile Terms at https://support.google.com/business/answer/9292476 apply to that use.
+ We encourage you to read our Privacy Policy. It explains what information we collect, why we collect it, and how you can update, manage, export, and delete your information .
+ License. As long as you follow these Terms, the Google Terms of Service give you a license to use Google Maps, including features that allow you to:
+ view and annotate maps;
+ create KML files and map layers; and
+ publicly display content with proper attribution online, in video, and in print.
+ For more details about specific things that you’re permitted to do with Google Maps, please see the Using Google Maps, Google Earth, and Street View permissions page.
+ Prohibited Conduct. Your compliance with this Section 2 is a condition of your license to use Google Maps. When using Google Maps, you may not (or allow those acting on your behalf to):
+ redistribute or sell any part of Google Maps or create a new product or service based on Google Maps;
+ copy the content (unless you are otherwise permitted to do so by the Using Google Maps, Google Earth, and Street View permissions page or applicable intellectual property law, including "fair use");
+ mass download or create bulk feeds of the content (or let anyone else do so);
+ use Google Maps to create or augment any other mapping-related dataset (including a mapping or navigation dataset, business listings database, mailing list, or telemarketing list) for use in a service that is a substitute for, or a substantially similar service to, Google Maps; or
+ use any part of Google Maps with other people's products or services for or in connection with real-time navigation or autonomous vehicle control, except through a specific Google-provided feature such as Android Auto.
+ Actual Conditions; Assumption of Risk. When you use Google Maps map data, traffic, directions, and other content, you may find that actual conditions differ from the map results and content, so exercise your independent judgment and use Google Maps at your own risk. You’re responsible at all times for your conduct and its consequences.
+ Your Content in Google Maps. Content you upload, submit, store, send, or receive through Google Maps is subject to Google’s Terms of Service , including the license in the section called “Permission to use your content” . However, content that remains exclusively local to your device (such as a locally-stored KML file) is not uploaded or submitted to Google, and is therefore not subject to that license.
+ Government End Users. If you’re using Google Maps as a representative of a government entity, the following terms apply:
+ Governing Law. 
+ For city or state government entities in the United States and European Union, the Google Terms of Service section regarding governing law and venue will not apply.
+ For United States federal government entities, the Google Terms of Service section regarding governing law and venue is replaced with the following:
+ “These Terms will be governed by and interpreted and enforced in accordance with the laws of the United States of America without reference to conflict of laws. Solely to the extent permitted by federal law: (A) the laws of the State of California (excluding California’s conflict of laws rules) will apply in the absence of applicable federal law; and (B) any dispute arising out of or relating to these Terms or Google Maps will be litigated exclusively in the federal courts of Santa Clara County, California, and the parties consent to personal jurisdiction in those courts.”
+ U.S. Government Restricted Rights. All access or use of Google Maps by or for the United States federal government is subject to the "U.S. Government Restricted Rights" section in the Google Maps/Google Earth Legal Notices .
+ About Google
+ Privacy
+ Terms
+ Change language or region 
+ Afrikaans
+ Akan
+ English
+ English (Australia)
+ አማርኛ
+ العربية
+ অসমীয়া
+ Azerbaijani
+ беларуская
+ български
+ বাংলা
+ bosanski
+ català
+ čeština
+ dansk
+ Deutsch
+ Ελληνικά
+ English (United Kingdom)
+ español (Latinoamérica)
+ español
+ eesti
+ euskara
+ فارسی
+ suomi
+ Filipino
+ français (Canada)
+ français
+ Gaeilge
+ galego
+ ગુજરાતી
+ हिन्दी
+ hrvatski
+ magyar
+ Armenian
+ Indonesia
+ íslenska
+ italiano
+ עברית (ישראל)
+ 日本語
+ Georgian
+ Kazakh
+ ខ្មែរ
+ ಕನ್ನಡ
+ 한국어
+ Kyrgyz
+ Lao
+ lietuvių
+ latviešu
+ Macedonian
+ മലയാളം
+ Mongolian
+ मराठी
+ Melayu
+ Malti
+ Burmese
+ नेपाली
+ Nederlands
+ norsk bokmål (Norge)
+ ଓଡ଼ିଆ
+ Punjabi
+ polski
+ português (Brasil)
+ português (Portugal)
+ română
+ русский
+ සිංහල
+ slovenčina
+ slovenščina
+ Albanian
+ српски
+ svenska
+ Kiswahili
+ தமிழ்
+ Telugu
+ ไทย
+ Türkçe
+ українська
+ اردو
+ Uzbek
+ Tiếng Việt
+ 中文 (简体)
+ 中文
+ 中文 (繁體)
+ isiZulu

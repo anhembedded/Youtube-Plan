@@ -1,0 +1,294 @@
+URL: https://en.wikipedia.org/wiki/Gansu_ultramarathon_disaster
+Retrieved: 2026-11-03 (HTTP 200)
+Raw HTML: 263582 bytes, SHA-256 2a929442b195788939e0d6d10fb5c85d84ac923c02f085fb83b1bd165487d6ca
+Note: văn bản trích từ HTML (bỏ script và thẻ); chỉ để kiểm chứng, bản quyền thuộc chủ trang.
+---
+Gansu ultramarathon disaster - Wikipedia 
+ Jump to content 
+ Main menu 
+ Main menu
+ move to sidebar 
+ hide 
+ Navigation
+ Main page 
+ Contents 
+ Current events 
+ Random article 
+ About Wikipedia 
+ Contact us 
+ Contribute
+ Help 
+ Learn to edit 
+ Community portal 
+ Recent changes 
+ Upload file 
+ Special pages 
+ Search 
+ Search 
+ Appearance 
+ Donate 
+ Create account 
+ Log in 
+ Personal tools 
+ Donate 
+ Create account 
+ Log in 
+ Contents
+ move to sidebar 
+ hide 
+ (Top)
+ 1 
+ Background 
+ Toggle Background subsection 
+ 1.1 
+ Local government as the organizer 
+ 1.2 
+ Race rules 
+ 2 
+ Accident and weather 
+ Toggle Accident and weather subsection 
+ 2.1 
+ Terrain and contingency planning 
+ 2.2 
+ Runners' preparation of clothing 
+ 2.3 
+ Mid-race cold front 
+ 3 
+ Errors in search and rescue 
+ Toggle Errors in search and rescue subsection 
+ 3.1 
+ First hour of rescue efforts 
+ 3.2 
+ Instruction given to the villagers 
+ 3.3 
+ Arrival of firefighters 9 hours later 
+ 4 
+ Timeline of fatalities 
+ 5 
+ Aftermath 
+ Toggle Aftermath subsection 
+ 5.1 
+ Disciplinary action 
+ 5.2 
+ Public reaction 
+ 5.3 
+ Impact on sporting events in China 
+ 5.4 
+ Justice 
+ 6 
+ Other running races hit by cold weather 
+ 7 
+ Notes 
+ 8 
+ References 
+ 9 
+ External links 
+ Toggle the table of contents 
+ Gansu ultramarathon disaster 
+ 11 languages 
+ العربية 
+ Български 
+ Français 
+ Italiano 
+ 日本語 
+ 한국어 
+ Русский 
+ Српски / srpski 
+ Українська 
+ Tiếng Việt 
+ 中文 
+ Edit links 
+ Article 
+ Talk 
+ English 
+ Read 
+ Edit 
+ View history 
+ Tools 
+ Tools
+ move to sidebar 
+ hide 
+ Actions
+ Read 
+ Edit 
+ View history 
+ General
+ What links here 
+ Related changes 
+ Upload file 
+ Permanent link 
+ Page information 
+ Cite this page 
+ Get shortened URL 
+ Switch to legacy parser 
+ Print/export
+ Download as PDF 
+ Printable version 
+ In other projects
+ Wikimedia Commons 
+ Wikidata item 
+ Appearance
+ move to sidebar 
+ hide 
+ Coordinates : 36°59′42″N 104°17′19″E ﻿ / ﻿ 36.99500°N 104.28861°E ﻿ / 36.99500; 104.28861 
+ From Wikipedia, the free encyclopedia
+ Fatal 2021 marathon event in China
+ (Yellow River Stone Forest 100k trail running race accident)"},"date":{"wt":"{{start date|2021|5|22|df=yes}}"},"time":{"wt":"10:30–13:00 ([[China Standard Time]]{{notetag|name=time}})"},"location":{"wt":"[[Mijiashan]] Hill, [[Yellow River Stone Forest]], [[Jingtai County]], China"},"coordinates":{"wt":"{{Coord|36|59|42|N|104|17|19|E|display=inline,title}}"},"also_known_as":{"wt":""},"type":{"wt":""},"cause":{"wt":"[[Hypothermia]]; slow rescue<!---Refrain from saying \"severe weather\" (极端天气), a term specifically rejected in the official investigation as the National Meteorological Agency determined the weather was too weak to meet the standard of severe weather---->"},"organisers":{"wt":""},"participants":{"wt":"172"},"outcome":{"wt":""},"deaths":{"wt":"21"},"injuries":{"wt":"8"}},"i":0}}]}'> Gansu ultramarathon disaster The Yellow River Stone Forest 
+ Native   name 黄河石林百公里越野赛事故 
+(Yellow River Stone Forest 100k trail running race accident) 
+ Date 22   May   2021   ( 2021-05-22 ) 
+ Time 10:30–13:00 ( China Standard Time [ note 1 ] ) 
+ Location Mijiashan Hill, Yellow River Stone Forest , Jingtai County , China
+ 36°59′42″N 104°17′19″E ﻿ / ﻿ 36.99500°N 104.28861°E ﻿ / 36.99500; 104.28861 [[Geographic coordinate system|Coordinates]]: {{#parsoid\u0000fragment:7}}<span class=\"plainlinks nourlexpansion\">[https://geohack.toolforge.org/geohack.php?pagename=Gansu_ultramarathon_disaster&params=36_59_42_N_104_17_19_E_ <span class=\"geo-default\"><span class=\"geo-dms\" title=\"Maps, aerial photos, and other data for this location\"><span class=\"latitude\">36°59′42″N</span> <span class=\"longitude\">104°17′19″E</span></span></span><span class=\"geo-multi-punct\">&#xfeff; / &#xfeff;</span><span class=\"geo-nondefault\"><span class=\"geo-dec\" title=\"Maps, aerial photos, and other data for this location\">36.99500°N 104.28861°E</span><span style=\"display:none\">&#xfeff; / <span class=\"geo\">36.99500; 104.28861</span></span></span>]</span>[[Category:Pages using gadget WikiMiniAtlas]]</span>"}}'/> 
+ Cause Hypothermia ; slow rescue 
+ Participants 172 
+ Deaths 21 
+ Injuries 8 
+ On 22 May 2021, twenty-one professional runners died from hypothermia while competing in a government-run 100-kilometre (62   mi) trail running ultramarathon race held in the Yellow River Stone Forest in Jingtai County , Gansu , China.
+ The race had 172 participants. When a cold front struck, gusts reaching level 9 ( 75–88   km/h   [47–55   mph] ) brought rain and possibly graupel and the apparent temperature dropped from 1   °C (34   °F) at 10:00 to −5   °C (23   °F) from 11:20 to 13:50. Many runners collapsed unconscious from hypothermia while reaching the 2,230-metre (7,320   ft) checkpoint. The organizers were unaware of the scope of the disaster because they did not assign any staff between checkpoints and they did not know the area of concern was in a mobile phone signal blind spot. The collapsed runners did not survive and rescuers did not arrive until 19:00. [ 1 ] The dead were from the lead pack due to the timing of the cold front, while the slower runners survived. The number of fatalities and the fatality rate surpassed the U.S.–China joint Yangtze rafting disaster   [ zh ] in 1986 in Sichuan . [ 2 ] 
+ Background
+ [ edit ] 
+ Local government as the organizer
+ [ edit ] 
+ Location of Jingtai (marked as "accident") in northern China 
+ The race was jointly organized by the sports department of Baiyin prefecture-level city and the Communist Party Committee   [ zh ] of Jingtai County annually from 2018. The actual on-field event coordinator was the " Yellow River Stone Forest Administration", which is headed by the publicity chief of Jingtai County's Communist Party Committee, who later committed suicide (see § Disciplinary action ). The actual operator of the race was a local sports marketing company, Shengjing Sports Culture Development Ltd. [ 3 ] 
+ The Baiyin and Jingtai officials were later condemned by the official investigation for "being organizers only on paper" and not performing their duty to supervise as organizers. The on-field coordinators and some of the sports marketing company staff were later arrested. [ 3 ] 
+ Race rules
+ [ edit ] 
+ The 2021 edition consisted of three events: a 5 kilometres (3.1   mi) run, a half marathon and a 100   km (62   mi) trail running event. Participants in the 100   km race had to show proof of completing a similar race of over 50   km within the last year. The race manual made windbreakers recommended but not compulsory. [ 3 ] 
+ Accident and weather
+ [ edit ] 
+ Terrain and contingency planning
+ [ edit ] 
+ The 100-kilometre (62   mi) trail was set along Mijiashan Hill of the Yellow River Stone Forest, a treeless karst terrain at the transition from the Loess Plateau at its south to the Tengger Desert at the north. [ 4 ] The terrain is mostly alluvial sandstone . [ 5 ] [ 6 ] The starting line, at the main entrance of scenic area, has an elevation of 1,595 metres (5,233   ft) ; while the summit at the third checkpoint reaches 2,230 metres (7,320   ft) .
+ The most rugged and narrow section, between the second and third checkpoints, was not accessible by road and required a 1–2 hour hike from the nearest roads in the best weather conditions. [ 7 ] The event coordinator did not assign any staff or aid stations to the second and third checkpoints, and the two checkpoints were largely mobile phone signal blind spots, which the coordinator did not know. This greatly hampered the efforts of the searchers and distressed trail runners who tried to report what had happened. [ 3 ] 
+ Runners' preparation of clothing
+ [ edit ] 
+ The southern edge of the Tengger Desert meets the Yellow River (both pictured) at Shapotou , 80 kilometres (50   mi) north of the Stone Forest . Weather forecast warned of yellow dust and winds. [ 4 ] 
+ The night before the race, when the weather was pleasant, the organizer offered to collect runners' night supplies and to place them at the sixth checkpoint ( 62   km   [39   mi] ), to be picked up by the runners mid-race the next evening. In the three previous years the race was sunny and hot, so most runners handed away their windbreakers . The next day, they showed up wearing vests and shorts . While warming up at the starting line, they were concerned by the cloudy, windy weather. [ 8 ] [ 9 ] 
+ However, the weather forecast the night before should have warned the organizers that it would not be a hot day as the previous three years had been. At 21:50 the night before, the city's meteorological center issued the lowest grade of a four-graded wind warning and stated, [ 10 ] "in the upcoming 24 hours, in Baiyin, Jingtai, [...], the average windspeed will reach levels 5–6 and gust will reach levels 7 or above, accompanied by yellow dust and sand ." [ 4 ] The provincial meteorological center, at an unknown time on the day before, flagged a key notice that warned of "21–22 May is forecasted to have massive yellow dust and sand carried by winds, a drop of temperature and some precipitation. Atmospheric convection is getting strong in May in general, so beware of sudden heavy showers, hail , lightning and gusts." [ 11 ] [ 12 ] 
+ Mid-race cold front
+ [ edit ] 
+ Course map 
+ At 09:00 ( Nationwide Beijing time {{Cite journal |last=Guo |first=Qing-sheng |date=2001 |script-title=zh:中国标准时制考 |trans-title=A Study on the Standard Time Changes for the Past 100 Years in China |url=http://sourcedb.cas.cn/sourcedb_scr_cas/zwqkk/kxwhzl/kxjss/jxdkjs/200912/P020091229393382424589.pdf |url-status=dead |journal=China Historical Materials of Science and Technology |volume=22 |issue=3 |pages=277–278 |archive-url=https://web.archive.org/web/20161220074304/http://sourcedb.cas.cn/sourcedb_scr_cas/zwqkk/kxwhzl/kxjss/jxdkjs/200912/P020091229393382424589.pdf |archive-date=20 December 2016}}</ref> its actual geographical time as reflected by the abandoned [[Time in China|Gansu-Sichuan time zone]] (隴蜀時間) would have been one hour earlier (UTC+7). The UTC+8 time gives the rescuers and runners \"one extra hour of daylight\" in Gansu as the sun set in Beijing, the capital with the same [[latitude]]."}},"i":0}}]}'> [ note 1 ] ) on Saturday 22 May 2021, the 100-kilometre (62   mi) trail running race began. From 10:30, the north-facing third checkpoint, with an elevation of 2,230 metres (7,320   ft) , was hit by a cold front originated from Mongolia via the Tengger Desert off Jingtai. [ 14 ] 
+ An example of graupel (not pictured on-site) 
+ From 08:00, temperature dropped 5–7 °C (9–12.6 °F) within 5 hours, yet the gales accompanied with graupel and rain was a bigger issue. The average windspeed reached levels 6–7 and gust reached levels 8–9 . These winds carried 3–5 mm of accumulated precipitation . The apparent temperature felt by the runners at 09:20 at the first and second checkpoints were both 7   °C (45   °F) ; then both fell to 3   °C (37   °F) at 10:50. At the third checkpoint, with an elevation of 2,230 meters (7,320   ft) , the apparent temperature dropped from 1   °C (34   °F) at 10:00 to −5   °C (23   °F) from 11:20 to 13:50, while actual temperature at 13:00 was 4   °C (39   °F) . While many runners reported sightings of hail and freezing rain , the investigation concluded it was most probably graupel because the weather conditions were impossible for the former two to exist. [ 3 ] 
+ Runners taking refuge behind rocks found their space blankets torn to pieces by winds. [ 15 ] Some among the lead pack got lost near the summit at the third checkpoint because of fog and due to trail marks having been blown away. [ 14 ] 
+ Errors in search and rescue
+ [ edit ] 
+ A typical yaodong on Loess Plateau similar to the one used by shepherd Zhu Keming in his rescuing of runners 
+ First hour of rescue efforts
+ [ edit ] 
+ The operator of the race, which was a local sports marketing company, had equipped runners with Global Positioning System (GPS) devices. The first distress message was sent at 11:50 (Nationwide Beijing time [ note 1 ] ) by a runner via GPS, but never received a response. The first distress message received was sent via the official WeChat message group at 12:17, while a photo of ten runners huddling together was sent at 12:30. [ 3 ] An ill-equipped private search team called Blue Sky Rescue, stationed at the starting line, sent some of its 39 members to the hill between the second and third checkpoints. By around 14:00, they guided 18 runners capable of walking on their own to a lodge at the foothill. [ 3 ] After the accident, questions were raised about their qualifications. [ 3 ] 
+ The most timely rescue to those in critical medical condition came from a local shepherd, Zhu Keming. Around 13:00–14:00, while his sheep insisted on grazing in cold, windy, rainy weather at the Mijiashan Hill, he spotted the stricken runners, some already unconscious and severely hypothermic . He saved six by bringing them to his heated yaodong cave. He later spotted three more runners dead not far from his cave. [ 3 ] [ 16 ] [ 17 ] [ 18 ] 
+ Instruction given to the villagers
+ [ edit ] 
+ At 14:30, the Yellow River Stone Forest Administration phoned the mayor of Zhongquan town with a brief instruction, "we need to bring winter supplies to the athletes". [ 1 ] This ambiguous instruction was delegated to the closest village at the foothill, Changsheng. Changsheng villagers did not learn of the urgency until 16:42 when shepherd Zhu Keming, who was taking refuge uphill, managed to get out of the mobile phone signal blind spot and phone to report that two runners had died. [ 1 ] Villager Zhu Wanwen, who had a motorbike, departed around 16:00 [ 19 ] and he saved a runner who was foaming at the mouth at around 18:00–19:00. [ 14 ] Sixty other men from Changsheng, mostly around the age of 50, hiked up to the distressed third checkpoint by 20:00. [ 1 ] 
+ Arrival of firefighters 9 hours later
+ [ edit ] 
+ At 15:34, a local phoned the Baiyin Prefecture Emergency Center. [ 20 ] [ 3 ] Jingtai County firefighters , located 33 kilometres (21   mi) away, were dispatched at 16:21, arrived at the car-accessible fourth checkpoint around 17:45 and hiked up to the distressed third checkpoint around 21:00. By this point, their job was largely a body-recovering mission. [ 20 ] Although firefighters brought thermal-imaging drones and radar , they got lost in the dark a few times and relied on villagers' guidance. [ 21 ] The villagers, who brought warm clothes and bedding with them, were more useful to the runners suffering hypothermia . The firefighters were not geared or trained to identify hypothermia, and did not attempt to perform cardiopulmonary resuscitation (CPR) on the runners who "looked dead". [ 1 ] 
+ Timeline of fatalities
+ [ edit ] 
+ A total of 21 runners (18 men and 3 women [ 22 ] [ 23 ] ) died, and a further 8 were injured. All of the dead were in the lead pack. When the cold front arrived, the lead pack were near the summit at the third checkpoint and faced the wind in wide open; [ 14 ] while the much slower runners, mostly female, missed the cold front. [ 24 ] [ 21 ] Only four of the 172 runners made it to the fourth checkpoint. [ 21 ] These four runners were way behind the lead pack, for instance, the first among the four arrived the second checkpoint at 11:09, [ 25 ] while Liang Jing , the first of the six runners in the lead pack, arrived at 10:42. [ 14 ] 
+ Liang, a former champion and a record-holder, was among the casualties and recorded a zero heart rate at 13:08 by his sports watch. [ 14 ] Also one of the victims was Huang Guanjun , a hearing-impaired marathon champion from China's 2019 National Paralympic Games . [ 26 ] [ 27 ] 
+ Aftermath
+ [ edit ] 
+ Disciplinary action
+ [ edit ] 
+ Jingtai County's Communist Party Secretary , Li Zuobi, the highest ranked in the county yet only middle ranked among the organizers, died by suicide on 9   June 2021.
+ The official investigation handed internal Communist Party disciplinary actions to 31 others, mostly in the form of demerit. [ 28 ] 
+ Public reaction
+ [ edit ] 
+ The deaths generated public anger, with most of the blame directed at the organizer, the local government. Questions were raised about the lack of contingency planning. [ 8 ] The number of casualties and the death of some elite trail runners made international news headlines. [ 26 ] 
+ Impact on sporting events in China
+ [ edit ] 
+ On 2 June 2021, the Sports Administration of China suspended all high-risk sporting events that lack oversight bodies. This included mountain and desert trail running, wingsuit flying , and ultra-long-distance races. [ 29 ] 
+ Justice
+ [ edit ] 
+ Several individuals were sentenced to prison for their roles in the disaster. A court in Baiyin handed down prison terms ranging from three to five and a half years to five event organisers, who were convicted of "organising a large-scale event that led to a significant safety incident." Additionally, in the provincial capital Lanzhou , one government official received four years and ten months for dereliction of duty and bribery , while another was sentenced to three and a half years solely for dereliction of duty. [ 30 ] [ 31 ] [ 32 ] 
+ Other running races hit by cold weather
+ [ edit ] 
+ The Hong Kong Ultra-Trail World Tour in January 2016 had its 100   km finishing line at a summit hit by a −6   °C (21   °F) cold wave. Exhausted after a 100   km race, runners were trapped for hours as all roads and even some of their clothes were covered in black ice . [ 33 ] 
+ Notes
+ [ edit ] 
+ 1 2 3 While Gansu adopted the nationwide Beijing Time (UTC+8) from 1949, [ 13 ] its actual geographical time as reflected by the abandoned Gansu-Sichuan time zone (隴蜀時間) would have been one hour earlier (UTC+7). The UTC+8 time gives the rescuers and runners "one extra hour of daylight" in Gansu as the sun set in Beijing, the capital with the same latitude . 
+ References
+ [ edit ] 
+ 1 2 3 4 5 翟星理 (26 May 2021). "复盘白银"致命马拉松"救援18小时" [ A comprehensive review of the 18 rescue hours of the deadly marathon ] . 界面新闻 [ Jiemian.com ] . Shanghai: Shanghai United Media Group . Archived from the original on 26 May 2021. 
+ ↑ Kitamura, Yutaka [北村 豊] (2 July 2021). "死者は21人…中国「100キロクロカン」で何が起きていたのか? 一大産業化するマラソンバブルの暴走" . Gendai Business . Tokyo: Kōdansha . Archived from the original on 7 July 2021. 
+ 1 2 3 4 5 6 7 8 9 10 "白银景泰"5·22"黄河石林百公里越野赛公共安全责任事件调查报告" [ Investigation report ] . 省委省政府联合调查组 [ Gansu Provincial Joint Investigation Taskforce ] . 24 June 2021. {{ cite news }} : CS1 maint: deprecated archival service ( link ) 
+ 1 2 3 官莉, ed. (23 May 2021). "甘肃景泰马拉松21人遇难，事发景区地处黄土高原和沙漠过渡带" [ 21 perished in a marathon held in Jingtai, an area at the transition of Loess Plateau and desert ] . 红星新闻 [ Chengdu.cn ] . Archived from the original on 23 May 2021 – via NetEase News. 
+ ↑ 范晓; 赵广田 (2009). "大河雄峰——甘肃景泰黄河石林国家地质公园" . 中国国家地理 [ Chinese National Geography ] (3). {{ cite journal }} : CS1 maint: deprecated archival service ( link ) 
+ ↑ 尤联元 (2017). "美好风光在峰林" . 科学之友 [ Friend of Science Amateurs ] (5). Archived from the original on 14 June 2021. 
+ ↑ 张月朦 (25 May 2021). "摄影师：没想到赛前搭讪梁晶竟成诀别" [ My pre-match chit-chat with Liang Jing turned out to be a farewell, said the photographer ] . 北京青年报 [ Beijing Youth Daily ] . p.   A07. Archived from the original on 14 June 2021. 
+ 1 2 "China ultramarathon: Severe weather kills 21 runners" . BBC News . 23 May 2021. Archived from the original on 23 May 2021 . Retrieved 23 May 2021 . 
+ ↑ Bieler, Des (24 May 2021). "21 die in Chinese ultramarathon suddenly struck by plunging temperatures, wind and hail" . The Washington Post . Archived from the original on 6 December 2022 . Retrieved 24 May 2021 . 
+ ↑ 卜羽勤 (25 May 2021). "风控失控！甘肃越野跑风控体系缺了什么？" . 21世纪经济报道 [ 21st Century Business Herald ] . Archived from the original on 22 June 2021. 
+ ↑ "甘肃马拉松事故事发前1个小时甘肃省气象台曾预报降温及阵风" . Guancha.cn . 23 May 2021. {{ cite news }} : CS1 maint: deprecated archival service ( link ) A selected translation is available as: "Twenty-one runners dead as disaster rocks cross-country marathon in China" . News.com.au . 24 May 2021. Archived from the original on 24 May 2021 . Retrieved 24 May 2021 . 
+ ↑ 郎朗 (23 May 2021). "甘肃景泰县气象局：为马拉松赛事提供气象信息专报 未涉及冷空气过境信息" . 中国新闻网 [ China News Service ] . Archived from the original on 22 June 2021. 
+ ↑ Guo, Qing-sheng (2001). 中国标准时制考 [ A Study on the Standard Time Changes for the Past 100 Years in China ] (PDF) . China Historical Materials of Science and Technology . 22 (3): 277– 278. Archived from the original (PDF) on 20 December 2016. 
+ 1 2 3 4 5 6 杨楠 (13 June 2021). "白银越野迷途" [ Those who got lost in the trail in Baiyin ] . 南方人物周刊 [ Southern People Weekly ] . Archived from the original on 14 June 2021. 
+ ↑ "甘肃白银马拉松参赛者口述：附近村民开着摩托车，一个一个往下救" . www.time-weekly.com . Archived from the original on 27 May 2021 . Retrieved 27 May 2021 . 
+ ↑ "Shepherd hailed as hero in deadly China ultramarathon race" . Channel News Asia . 25 May 2021. {{ cite news }} : CS1 maint: deprecated archival service ( link ) 
+ ↑ "甘肃白银山地马拉松幸存者：前六名只有我一个活下来，幸亏放羊大叔救我一命！" . Shanghai Observer [ 上观新闻 ] . 23 May 2021. Archived from the original on 23 May 2021. 
+ ↑ 王豪; 马富春 (23 May 2021). "甘肃白银山地越野赛救援：牧羊人连救6名选手、村民抱被子帮忙" . 中国青年报app [ China Youth Daily app ] . Archived from the original on 24 May 2021 . Retrieved 14 June 2021 – via Guancha.cn. 
+ ↑ 王远; 孙倩 (26 May 2021). "甘肃马拉松事故背后： 全员上阵救人的"常生村" " [ Everyone from Changsheng village were dispatched – The story behind the Gansu Marathon ] . 速豹新闻网 [ Subaoxw.cn ] . Jinan: 山东商报 [Shandong Business Daily]. {{ cite news }} : CS1 maint: deprecated archival service ( link ) 
+ 1 2 郭懿萌 (23 May 2021). "白银消防队员讲述搜救过程：选手穿着单薄，找到11人只1人幸存" . 新京报 [ The Beijing News ] . Archived from the original on 23 May 2021. 
+ 1 2 3 郭剑 (24 May 2021). 摄像师见证的甘肃百公里越野赛现场 [ The trail running race as witnessed by the official on-field photographer ] (video) . 三联生活周刊的官方微博 [ Lifeweek 's official Sina Weibo ] . Beijing: Joint Publishing . Archived from the original on 29 January 2023 . Retrieved 14 June 2021 . A selected transcript is printed as: 张月朦 (25 May 2021). "摄影师：没想到赛前搭讪梁晶竟成诀别" [ My pre-match chit-chat with Liang Jing turned out to be a farewell, said the photographer ] . 北京青年报 [ Beijing Youth Daily ] . p.   A07. Archived from the original on 14 June 2021. 
+ ↑ Zhang, Phoebe (1 June 2021). " 'He must've been so cold': who were the 21 who died in ultramarathon tragedy?" . South China Morning Post . Archived from the original on 27 June 2022 . Retrieved 3 June 2021 . 
+ ↑ Toropov, Pavel (28 May 2021). "China ultramarathon disaster: what happened during the storm that killed 21 runners?" . South China Morning Post . Archived from the original on 20 September 2022 . Retrieved 7 August 2021 . 
+ ↑ "白银最后一位退赛选手" [ The last contestant dropped out the race in Baiyin ] . 北京头条 . Beijing: Beijing Youth Daily Press. 26 May 2021 – via Xinhua Daily Media Group. {{ cite news }} : CS1 maint: deprecated archival service ( link ) 
+ ↑ "甘肃白银越野赛，真的有选手通过CP4吗？" . 26 May 2021. {{ cite news }} : CS1 maint: deprecated archival service ( link ) 
+ 1 2 Stevenson, Alexandra; Li, Cao (23 May 2021). "21 Runners Dead After Extreme Weather Hits Chinese Ultramarathon" . The New York Times . Archived from the original on 23 May 2021 . Retrieved 23 May 2021 . 
+ ↑ Bacon, John. "21 die in Huanghe Shilin Mountain Marathon in China, including legend Liang Jing" . USA TODAY . Archived from the original on 25 May 2021 . Retrieved 25 May 2021 . 
+ ↑ Bradsher, Keith; Li, Cao (11 June 2021). "China Accuses 32 in Ultramarathon Disaster, but Main Suspect Is Dead" . The New York Times . Archived from the original on 13 June 2021 . Retrieved 13 June 2021 . 
+ ↑ Nectar Gan (3 June 2021). "China suspends all high-risk sports events after deadly mountain ultra-marathon" . CNN . Archived from the original on 3 June 2021 . Retrieved 3 June 2021 . 
+ ↑ "Organisers of ultramarathon in which 21 runners died jailed in China" . The Guardian . 16 December 2023. ISSN   0261-3077 . Retrieved 1 May 2025 . 
+ ↑ "Race organisers of deadly 2021 China ultramarathon sentenced to jail" . South China Morning Post . 16 December 2023 . Retrieved 1 May 2025 . 
+ ↑ "Organizers of Deadly 2021 China Ultramarathon Sentenced to Jail" . Voice of America . 16 December 2023 . Retrieved 1 May 2025 . 
+ ↑ Jacquerline, Rachel (24 January 2016). " 'It's carnage': Freezing conditions force organisers to call early end to Vibram Hong Kong 100" . South China Morning Post . Archived from the original on 21 June 2021 . Retrieved 22 June 2021 . 
+ External links
+ [ edit ] 
+ "Official website of the Trail running race" . geexek.com . 
+ Retrieved from " https://en.wikipedia.org/w/index.php?title=Gansu_ultramarathon_disaster&oldid=1382558111 "
+ Categories : Meteorological events in 2021 
+ 2021 disasters in China 
+ Jingtai County 
+ Disasters in sports 
+ Disasters in Gansu 
+ Mountain running competitions 
+ Natural disasters in China 
+ Sport deaths in China 
+ Ultramarathons 
+ May 2021 sports events in China 
+ Running in China 
+ Athletics competitions in China 
+ Hidden categories: Articles with short description 
+ Short description is different from Wikidata 
+ Use dmy dates from March 2025 
+ Pages using gadget WikiMiniAtlas 
+ Articles containing Chinese-language text 
+ Coordinates on Wikidata 
+ CS1 maint: deprecated archival service 
+ CS1 uses Chinese-language script (zh) 
+ Pages using the Kartographer extension 
+ This page was last edited on 29 October 2026, at 06:54  (UTC) .
+ Page was rendered with Parsoid .
+ Text is available under the Creative Commons Attribution-ShareAlike 4.0 License ;
+additional terms may apply. By using this site, you agree to the Terms of Use and Privacy Policy . Wikipedia® is a registered trademark of the Wikimedia Foundation, Inc. , a non-profit organization.
+ Privacy policy 
+ About Wikipedia 
+ Disclaimers 
+ Contact Wikipedia 
+ Legal & safety contacts 
+ Code of Conduct 
+ Developers 
+ Statistics 
+ Cookie statement 
+ Mobile view 
+ Search 
+ Search 
+ Toggle the table of contents 
+ Gansu ultramarathon disaster 
+ 11 languages 
+ Add topic
