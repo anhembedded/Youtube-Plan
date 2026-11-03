@@ -71,6 +71,13 @@ Các trang web dùng làm nguồn (`Docs/README.md` §7) được tải về ng�
 | SRC-93 | https://www.youtube.com/results (tìm kênh) | 200 | .txt | xem đầu tệp |
 | SRC-94 | https://elevenlabs.io/pricing | 200 | .txt (HTML bỏ vì lớn, chỉ lưu hash) | 1f18a5a71a438596 |
 | SRC-95 | https://support.google.com/youtube/answer/9527654 | 200 | .txt (HTML bỏ vì lớn, chỉ lưu hash) | 23539739d6ad5566 |
+| SRC-96 | (xem đầu tệp) | 200 | .txt + .html | xem đầu tệp |
+| SRC-97 | (xem đầu tệp) | 200 | .txt + .html | xem đầu tệp |
+| SRC-98 | (xem đầu tệp) | 200 | .txt + .html | xem đầu tệp |
+| SRC-99 | (xem đầu tệp) | 200 | .txt + .html | xem đầu tệp |
+| SRC-100 | (xem đầu tệp) | 200 | .txt + .html | xem đầu tệp |
+| SRC-101 | (xem đầu tệp) | 200 | .txt | xem đầu tệp |
+| SRC-102 | (xem đầu tệp) | 200 | .txt | xem đầu tệp |
 
 **Không tải được:** SRC-61 (Bigsby, HTTP 403), SRC-63 (Oosterwijk, bị chặn), SRC-16 (AdSense Terms: chỉ có bộ chọn quốc gia), SRC-19 (Transparency Report: chỉ có khung JavaScript), SRC-29 (Midjourney: HTTP 403). Các nguồn này vẫn chỉ là link trong sổ nguồn; xem lại bằng trình duyệt.
 

@@ -2,7 +2,7 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.2 (Draft, 2026-11-03): thêm chính sách (§4.3) và chi phí giọng (§4.4) |
+| Version | 0.3 (Draft, 2026-11-03): thêm kho truyện (§4.1b), nhịp đăng (§4.2b), chính sách (§4.3), chi phí giọng (§4.4), kiểm chứng (§4.5), hình (§4.6) |
 | Status | Đang làm; chưa chọn giải pháp; owner duyệt hoặc loại ở cuối epic |
 | Inputs | [Sàng lọc §2.6, §2.7](../../../../Docs/Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md); [Niche.md](../../../../Docs/Niches/AMN-5_Vietnamese-Legends-for-Sleep/Niche.md); số đo 2026-11-03 |
 | Next step | Hoàn thành EPIC-003C đến G |
@@ -17,7 +17,11 @@
 | Kết quả hiện có | **Truyện Việt Nam kể bằng tiếng Anh cho người lớn gần như chưa có.** Video có tiêu đề tiếng Anh với lượt xem lớn là phim và phim hoạt hình của hãng Việt Nam (TonyTV, iPhim TV, THVL Kids, VTV), không phải lời kể tiếng Anh cho người lớn. Mảng video để ngủ có nhu cầu lớn và đã có kênh lớn, nhưng truyện Việt Nam trong mảng đó mới có một kênh nhỏ |
 | Chính sách (§4.3) | Không có quy tắc nào cấm ngách; ba rủi ro phải thiết kế để tránh: rập khuôn giữa các video, bị xếp made for kids, ảnh AI trông thật phải khai báo |
 | Chi phí giọng (§4.4) | Ước tính: 1 giờ lời đọc khoảng 42.000 đến 53.000 ký tự; gói Creator (121.000 credit, 22 USD/tháng) đủ khoảng 2,3 đến 2,9 giờ mỗi tháng; đăng mỗi tuần một video 1 giờ cần gói Pro (600.000 credit, 99 USD/tháng). Chưa đo |
-| Chưa làm | Kiểm chứng nguồn (C), hình (E), tổng hợp (G) |
+| Kho truyện (§4.1b) | Ba tuyển tập cổ có tổng cộng khoảng 80 truyện theo số liệu từng sách (22, 20, 41; có thể trùng nhau), chưa kể truyện cổ tích truyền miệng |
+| Đối thủ (§4.2b) | Kênh ngủ lớn đăng gần như mỗi ngày, mỗi video 1 đến 3 giờ; một kênh ghi "Human Voiced, No Ads" trên mọi tiêu đề. Không thể đua số lượng |
+| Kiểm chứng (§4.5) | Truyện thử *Sự tích trầu cau*: bản Hán văn gốc và bản phổ biến tiếng Việt khác nhau ở chi tiết chính (ai hóa đá, ai hóa cây). Kiểm chứng tạo ra giá trị riêng nhưng tốn công |
+| Hình (§4.6) | The Met có khoảng 197 ảnh miền công cộng khớp "Vietnam"; chưa kiểm được Wikimedia Commons |
+| Chưa làm | Wikimedia Commons (E), tổng hợp (G); RPM chưa có nguồn |
 | Giới hạn | Truy vấn tiếng Anh; nhận diện "tiếng Việt" bằng dấu trong tiêu đề; tìm kiếm bị cá nhân hóa; lượt xem tiếng Việt chỉ là chỉ báo truyện được biết đến, không phải nhu cầu tiếng Anh |
 
 ## 1. Context
@@ -88,11 +92,40 @@
 - Các video tiêu đề tiếng Anh nhiều lượt xem nhất là phim, phim hoạt hình hoặc bài học của hãng và đài Việt Nam (TonyTV, iPhim TV, THVL Kids, VTV Shows, VietJack) chứ không phải lời kể tiếng Anh cho người lớn (SRC-91).
 - Lượt xem tiếng Việt rất cao ở nhiều truyện (Chú Cuội 40,2 triệu, Mai An Tiêm 20,9 triệu): truyện được biết rộng, nhưng đó là khán giả tiếng Việt và phần lớn là thiếu nhi; không suy ra nhu cầu tiếng Anh.
 
+### 4.1b Kho truyện theo tuyển tập cổ (EPIC-003A)
+| Tuyển tập | Số truyện theo nguồn | Nguồn |
+| :--- | :--- | :--- |
+| *Lĩnh Nam chích quái* (Hán văn, thế kỷ 15, Vũ Quỳnh và Kiều Phú nhuận chính) | Bản A.33 (chép từ bản năm 1697) gồm 22 truyện; bản A.1200 theo mục lục có 45 truyện nhưng thiếu 10; các đời sau soạn thêm (ví dụ Tục biên 4 truyện) | Fact, SRC-96 |
+| *Truyền kỳ mạn lục* (Nguyễn Dữ, Hán văn, thế kỷ 16) | 20 truyện, cuối mỗi truyện có lời bình | Fact, SRC-97 |
+| *Việt điện u linh tập* (đời Trần) | 27 thiên; sau tục biên thành 4 quyển, 41 truyện | Fact, SRC-98 |
+
+- **Tổng:** khoảng 80 truyện trong ba tuyển tập (22 + 20 + 41), có thể trùng giữa các sách; chưa kể truyện cổ tích truyền miệng (Tấm Cám, Sọ Dừa, Thạch Sanh), vốn chưa có số đếm có nguồn.
+- **Video số 50 lấy ở đâu:** với một truyện mỗi video, kho cổ đủ cho khoảng 80 video; video ngủ thường gộp nhiều truyện, nên dùng nhanh hơn. Truyện truyền miệng và dị bản mở rộng kho, nhưng chưa đếm.
+- **Quyền:** văn bản Hán văn gốc đã vào miền công cộng (bản *Lĩnh Nam chích quái* có trên Wikisource, SRC-100). Bản dịch tiếng Việt hiện đại (ví dụ bản 1960 của Đinh Gia Khánh và Nguyễn Ngọc San, SRC-96) là tác phẩm dịch, giả định là còn bản quyền; thời hạn theo luật Việt Nam chưa đọc (`TODO → Plan phase`). Cách làm: kể lại bằng lời của mình từ nhiều nguồn, ghi nguồn, không chép bản dịch.
+
 ### 4.2 Thị trường video để ngủ (EPIC-003B, một phần; SRC-92, SRC-93)
 - 169 video dài trong 10 truy vấn; 142 video dài từ 1 giờ; trung vị 50.934 lượt; 66 video trên 100.000; 17 video trên 1 triệu.
 - Kênh lớn (người đăng ký): Get Sleepy 731.000; Sleepless Historian 716.000 (một trong các kênh 404 Media nêu trong bài về video lịch sử để ngủ làm bằng AI, SRC-90); ASMR Historian 405.000; Good Knights Sleep 350.000; Soothing Pod 163.000; Dan Jones Sleep Stories 146.000; Bedtime & Historian 117.000; Dreamoria 84.300; Sleepy History Channel 60.100.
 - Truyện châu Á để ngủ: "Japanese folklore for sleep" và "Chinese mythology sleep story" có video 1,2 triệu (Get Sleepy); "Asian folklore for sleep" 485.589 (Sleepless Historian); **"Vietnamese stories for sleep" cao nhất 94.430 (Sleepy History Channel)**.
 - Kết quả "fairy tales to fall asleep to" đứng đầu là kênh truyện thiếu nhi (19 triệu lượt): mảng ngủ cũng có phần thiếu nhi, nên định vị cho người lớn là bắt buộc.
+
+### 4.2b Nhịp đăng của kênh video ngủ (EPIC-003B; SRC-101)
+Tối đa 30 video mới nhất mỗi kênh mà trang kênh trả về:
+
+| Kênh | Độ dài trung vị | Video trong 30 ngày gần nhất |
+| :--- | :-: | :-: |
+| Get Sleepy | khoảng 210 phút | 28 |
+| Sleepless Historian | khoảng 132 phút | 30 |
+| ASMR Historian | khoảng 65 phút | 30 (mọi tiêu đề ghi "Human Voiced, No Ads") |
+| Good Knights Sleep | khoảng 481 phút | 20 |
+| The Sleepy History Channel | khoảng 147 phút | 15 |
+| Bedtime & Historian | khoảng 109 phút | 17 |
+| Dreamoria | khoảng 55 phút | 1 |
+| Soothing Pod | khoảng 62 phút | 0 |
+
+- Kênh lớn đăng gần như mỗi ngày, mỗi video 1 đến 8 giờ. Một người với 14 giờ mỗi tuần (C3) không đua được về số lượng; nếu làm, phải thắng bằng ngách hẹp (truyện Việt Nam) và độ chính xác.
+- ASMR Historian ghi "Human Voiced" trên mọi tiêu đề: có kênh coi giọng người thật là điểm bán hàng so với giọng AI. Mức khán giả quan tâm điều này chưa đo.
+- RPM của mảng video ngủ: chưa tìm thấy nguồn đo thật; Unknown, đo ở De-risk.
 
 ### 4.3 Chính sách cho video ngủ kể truyện cổ (EPIC-003D; đọc 2026-11-03)
 | Chủ đề | Chính sách nói gì | Ảnh hưởng tới ngách | Cách tránh |
@@ -128,6 +161,30 @@ Số trên chưa tính lần tạo lại; owner từng ghi nhận lần thử đ
 
 **Kết luận F:** chi phí giọng không loại ngách, nhưng ép chọn độ dài và nhịp đăng: video 30 đến 45 phút với gói Creator, hoặc 1 giờ trở lên với gói Pro. Số thật đo ở De-risk.
 
+### 4.5 Kiểm chứng một truyện: *Sự tích trầu cau* (EPIC-003C)
+**Nguồn:** bản Hán văn gốc *Lĩnh Nam chích quái*, truyện 檳榔傳, Vũ Quỳnh hiệu đính, Kiều Phú san định (SRC-100, miền công cộng); bản tóm tắt phổ biến tiếng Việt trên Wikipedia, ghi rõ truyện "có nhiều dị bản" (SRC-99).
+
+| ID | Chi tiết | Bản Hán văn (SRC-100) | Bản phổ biến tiếng Việt (SRC-99) |
+| :--- | :--- | :--- | :--- |
+| F-77 | Họ của cha | Một người cao lớn được ban họ Cao | Như vậy (vua Hùng đặt tên Cao) |
+| F-78 | Hai anh em | Anh tên Tân (檳), em tên Lang (榔), giống nhau không phân biệt được | Như vậy |
+| F-79 | Thầy và cô gái | Đạo sĩ Lưu Huyền; con gái tên Liên (璉) | Đạo sĩ họ Lưu; cô gái không nêu tên |
+| F-80 | Cách nhận ra anh | Một bát cháo, một đôi đũa; em nhường anh | Như vậy |
+| F-81 | Vì sao em bỏ đi | Anh có vợ thì quên em | Như vậy, **thêm** đoạn chị dâu nhận nhầm ôm em, anh ghen |
+| F-82 | Ai hóa gì | **Em hóa cây** bên bờ suối; **anh hóa đá** quấn rễ cây; vợ hóa dây leo | **Em hóa đá**; **anh hóa cây** mọc bên đá; vợ hóa dây leo |
+| F-83 | Vua Hùng phát hiện | Tháng 7, 8 vua đi tuần tránh nóng, nhai lá và quả, nhổ lên đá thấy đỏ, đem vôi ăn cùng | Năm hạn hán chỉ hai cây xanh; vua hỏi chuyện rồi thử |
+| F-84 | Phong tục | Từ đó cưới hỏi phương Nam lấy trầu cau làm đầu | Như vậy |
+
+- **Kết quả:** hai nguồn khác nhau ở chi tiết chính (F-82: ai hóa đá, ai hóa cây) và ở lý do bỏ đi (F-81). Lời kể của kênh phải nói rõ theo bản nào và nêu dị bản, nếu không là kể sai một nửa.
+- **Giá trị:** chính việc so dị bản là nội dung cho người lớn mà kênh AI hàng loạt không làm (đúng hướng định vị ở §4.3).
+- **Công sức:** trợ lý đọc bản Hán văn và đối chiếu; owner chưa đọc kiểm (owner đọc được bản tiếng Việt, không đọc được Hán văn, nên phần Hán văn dựa vào trợ lý, R-8). Phút của owner chưa đo.
+
+### 4.6 Hình cho video dài (EPIC-003E, một phần)
+- **Ảnh miền công cộng của The Met (CC0, SRC-76):** khoảng 197 ảnh khớp "Vietnam" và 23 khớp "Vietnamese" (SRC-102, số xấp xỉ, gồm cả đồ vật). Ít hơn nhiều so với Trung Hoa (khoảng 1.794, SRC-77).
+- **Wikimedia Commons** (tranh Đông Hồ, tranh cũ): chưa kiểm được vì máy chủ giới hạn số lần gọi; giấy phép phải kiểm từng tệp (`TODO → Discover phase`).
+- **Hình tự tạo:** video ngủ cần ít hình (một hình chậm cho một đoạn dài là thông lệ, chưa đo bằng số); tranh minh họa tự tạo hoặc ảnh AI cần owner duyệt công cụ (Q-002).
+- **Kết luận E (tạm):** hình không phải điểm nghẽn nếu chấp nhận ít hình và chuyển động chậm; nguồn ảnh Việt Nam miền công cộng mỏng hơn Trung Hoa.
+
 ## 5. Proposed solution bundles
 Chưa đề xuất: cần EPIC-003C đến G.
 
@@ -140,9 +197,12 @@ Chưa đề xuất: cần EPIC-003C đến G.
 | DS-1 | Truyện Việt Nam kể bằng tiếng Anh cho người lớn gần như chưa có: 37 video dài tiêu đề tiếng Anh cho 20 truyện, phần lớn là phim và hoạt hình của hãng Việt Nam (SRC-91). | Khoảng trống cung thật | EPIC-003A |
 | DS-2 | Mảng video để ngủ có nhu cầu lớn và kênh lớn; truyện Việt Nam trong mảng này mới có một kênh nhỏ với video cao nhất 94.430 (SRC-92, SRC-93). | Có chỗ, nhưng nhu cầu riêng cho truyện Việt chưa chứng minh | EPIC-003B, bài thử |
 | DS-3 | Nhu cầu tiếng Anh theo từng truyện chưa đo; lượt xem tiếng Việt chỉ cho thấy truyện nổi tiếng. | Chưa biết khán giả tiếng Anh lớn tới đâu | De-risk (bài thử) |
-| DS-4 | Kho truyện theo tuyển tập chưa đếm. | R-10 chưa trả lời | EPIC-003A |
+| DS-4 | Ba tuyển tập cổ có khoảng 80 truyện (22, 20, 41; có thể trùng), chưa kể truyện truyền miệng (SRC-96 đến SRC-98). | Đủ cho vài chục video; không vô tận | Đếm truyện truyền miệng ở Plan |
+| DS-7 | Kênh ngủ lớn đăng gần như mỗi ngày, mỗi video 1 đến 8 giờ; một kênh lấy "Human Voiced" làm điểm bán (SRC-101). | Không đua số lượng; thắng bằng ngách và độ chính xác, hoặc không thắng | De-risk (bài thử) |
+| DS-8 | Truyện thử có dị bản lệch ở chi tiết chính giữa bản Hán văn gốc và bản phổ biến (SRC-99, SRC-100). | Kiểm chứng là giá trị riêng và là công việc bắt buộc; owner cần trợ lý cho phần Hán văn | Plan (quy trình kiểm), De-risk (đo phút) |
+| DS-9 | Ảnh miền công cộng Việt Nam ở The Met khoảng 197 (SRC-102); Commons chưa kiểm. | Nguồn hình mỏng hơn Trung Hoa; video ngủ cần ít hình nên chưa là điểm nghẽn | EPIC-003E (Commons) |
 | DS-5 | Không có quy tắc nào cấm ngách; rủi ro rập khuôn (SRC-5) và made for kids (SRC-86, SRC-95) là rủi ro thiết kế; giọng AI kể truyện không thuộc nhóm bắt buộc khai báo; khai báo không làm giảm quyền kiếm tiền (SRC-6). | Cần quy chuẩn riêng của ngách và kiểm bằng bài thử thật | Plan, De-risk |
 | DS-6 | Ước tính: 1 giờ lời đọc khoảng 42.000 đến 53.000 ký tự; mỗi tuần một video 1 giờ cần gói Pro 99 USD/tháng, video 30 đến 45 phút vừa gói Creator 22 USD/tháng (SRC-94; tốc độ đọc là giả định). | Ép chọn độ dài và nhịp đăng; đầu vào cho Q-002 | De-risk (đo tốc độ đọc và giờ làm) |
 
 ## Sources
-SRC-5, SRC-6, SRC-73, SRC-86, SRC-88, SRC-90, SRC-91, SRC-92, SRC-93, SRC-94, SRC-95; đăng ký ở [Docs/README.md §7](../../../../Docs/README.md).
+SRC-5, SRC-6, SRC-73, SRC-76, SRC-77, SRC-86, SRC-88, SRC-90 đến SRC-102; đăng ký ở [Docs/README.md §7](../../../../Docs/README.md).

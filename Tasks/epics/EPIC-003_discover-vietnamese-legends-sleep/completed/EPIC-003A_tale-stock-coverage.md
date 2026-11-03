@@ -1,12 +1,12 @@
-# EPIC-003C — Kiểm chứng: lập bảng dữ kiện một truyện từ nguồn tiếng Việt, kiểm quyền của bản dịch và bản kể hiện đại
+# EPIC-003A — Kho truyện và độ phủ tiếng Anh: 20 truyện mẫu, nguồn đọc được, video tiếng Anh hiện có
 
-**Status:** 🔵 Backlog
+**Status:** ✅ Done (2026-11-03)
 **Source:** Owner, 2026-11-03: *"làm từng cái 1"*
-**Risk:** 🟡 — Bản kể hiện đại có bản quyền; kể sai truyện làm mất uy tín
+**Risk:** 🔴 — Kho truyện nhỏ hoặc đã bị kể đủ bằng tiếng Anh thì ngách không có chỗ
 **Size:** M — một buổi làm việc có nguồn
 **Epic:** [EPIC-003](../README.md)
 **Gate:** Discover
-**Depends on:** EPIC-003A
+**Depends on:** None
 
 ---
 
@@ -17,8 +17,8 @@ Ngách AMN-5 ([Niche.md](../../../../Docs/Niches/AMN-5_Vietnamese-Legends-for-Sl
 Xem [Discover của epic §2.2](../discover/README.md).
 
 ## 3. Acceptance criteria
-- [ ] 1. Kết quả của task ghi vào [Discover của epic](../discover/README.md), mọi số có nguồn và ngày kiểm.
-- [ ] 2. Giới hạn của cách đo ghi rõ; chỗ chưa đo ghi là chưa đo.
+- [x] 1. Kết quả của task ghi vào [Discover của epic](../discover/README.md), mọi số có nguồn và ngày kiểm.
+- [x] 2. Giới hạn của cách đo ghi rõ; chỗ chưa đo ghi là chưa đo.
 
 ## 4. Approach
 Dùng lại công cụ đo ([youtube_search.py](../../../../.github/scripts/youtube_search.py)) và khung Discover chung.
@@ -31,5 +31,5 @@ Dùng lại công cụ đo ([youtube_search.py](../../../../.github/scripts/yout
 ## 6. Verification
 Mở link nguồn để kiểm từng số; chưa làm: Not done.
 
-## Resume
-Chưa bắt đầu.
+## Notes (written when done)
+Độ phủ tiếng Anh 20 truyện ([Discover §4.1](../discover/README.md), SRC-91) và kho ba tuyển tập cổ khoảng 80 truyện ([§4.1b](../discover/README.md), SRC-96 đến SRC-98). Chưa đếm: truyện truyền miệng; thời hạn bản quyền bản dịch theo luật Việt Nam (Plan).

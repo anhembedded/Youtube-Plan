@@ -1,0 +1,222 @@
+URL: https://www.youtube.com/@<handle>/videos (trang video công khai của kênh)
+Retrieved: 2026-11-03
+Note: tối đa 30 video mới nhất mỗi kênh mà trang trả về, cho 8 kênh video để ngủ; cột lượt xem không đọc được từ trang này.
+---
+channel_handle	title	length	published
+getsleepypod	Calm Down Before Sleep: A Cosy Evening in an Ice Hotel | Bedtime Story	3:30:00	19h ago
+getsleepypod	A Story to Calm Down Your Nervous System: Relaxing at the Café on a Rainy Afternoon	3:29:31	1d ago
+getsleepypod	A Norse Myth for the DEEPEST SLEEP: The Hero Sigmund | Sleep Story	3:29:31	3d ago
+getsleepypod	Mysterious Sleepy Story | The Moonlit Mysteries of a Gothic Hotel | Bedtime Story	3:30:00	5d ago
+getsleepypod	The Internet's Favourite Sleep Story | Tricks and Treats on a Moonlit Night (The Rainy Day Bakery)	3:30:00	7d ago
+getsleepypod	Fall Asleep by the Sea: The Mysterious Lighthouse by the Sea | Bedtime Story	3:30:00	8d ago
+getsleepypod	Sleep Story to Calm Down: The Blue Ridge Chocolate Shop | Bedtime Story	3:30:00	10d ago
+getsleepypod	Fall Asleep Fast: A Peaceful Visit to the Autumn Treehouse | Bedtime Story	3:30:00	12d ago
+getsleepypod	A Sleep Story for Overthinking Minds: A Dreamy Tale of Swan Lake | Bedtime Story	3:30:00	2w ago
+getsleepypod	A Halloween Story Will Make You Sleep: Auggie Carves a Jack O’Lantern | Bedtime Story	3:30:00	2w ago
+getsleepypod	The Perfect Story To Put You To Sleep: The Sleepy Frog Prince	3:30:00	2w ago
+getsleepypod	The SLEEPIEST Story Ever | The Sleepy Hotel | Stop Overthinking with a Bedtime Story	3:30:00	3w ago
+getsleepypod	Fall Asleep with the PERFECT Autumn Stories: 7H Compilation of Sleep Stories	7:15:29	3w ago
+getsleepypod	Fall Asleep in a Victorian House: The Secret of Holloway House | Cozy Bedtime Story	3:30:00	3w ago
+getsleepypod	A Story Better Than MELATONIN: A Relaxing Cruise to the Bahamas | Bedtime Story	3:30:00	3w ago
+getsleepypod	Drift Away with a Sleepy Tale: The Sand Man’s Sleepy Night | Fall Asleep in MINUTES	3:30:00	4w ago
+getsleepypod	Fall Asleep with Magic: Lita’s Dreamy New England Halloween | Bedtime Story	3:30:01	4w ago
+getsleepypod	Norse Myth for Anxious Minds: The Tale of Svipdagr and Menglöð | Fall Asleep with a Sleep Story	3:30:01	1mo ago
+getsleepypod	Stop Overthinking and Go on a Star Tour: The Southern Cross | Sleep Story	3:30:01	1mo ago
+getsleepypod	Calm Your Mind with a Fairytale | The Princess and the Book of Sleep | Bedtime Story	3:30:01	1mo ago
+getsleepypod	Calm Your Mind & Fall Asleep | A Dreamy Journey with a Dragon	3:30:01	Calm Your Mind & Fall Asleep | A Dreamy Journey with a Dragon
+getsleepypod	Calm Your Nervous System Before Sleep | A Journey Through the Stars	3:30:01	1mo ago
+getsleepypod	A Magical Sleep Story for an Overthinking Mind: The Wonderful Magic Lantern Show	3:30:11	1mo ago
+getsleepypod	Instant Sleep for an Overthinking Mind | A Trip to the Cape Winelands	3:28:37	1mo ago
+getsleepypod	A Sleep Story for Over-thinkers | Star Tours: Exploring Andromeda	3:00:01	1mo ago
+getsleepypod	Fall Asleep with the Tiny Family ✨ | A Cozy Sleep Story at the Funfair	3:30:01	1mo ago
+getsleepypod	Stop Overthinking with a Soothing Story: A Puzzling Portrait in the Peacock House	3:30:01	1mo ago
+getsleepypod	This Story Will Sooth Your Anxiety: Star Tours #4: The Dark Llamas | Bedtime Story	3:30:01	1mo ago
+getsleepypod	Fall Asleep to the Entire ODYSSEY | Rainy Greek Myths to Stop Overthinking	6:49:48	1mo ago
+getsleepypod	Greek Myth for Anxious Minds: The Odyssey: Part 9 - Penelope	3:30:01	2mo ago
+SleeplessHistorian	15 VIKING Rules We Still Follow for No Reason	2:11:51	1d ago
+SleeplessHistorian	The Complete History of Scotland Vs England - and more	2:07:13	2d ago
+SleeplessHistorian	The First Civilization in the World Was Rather Strange	2:11:32	3d ago
+SleeplessHistorian	Ancient Babylon Was Weirder Than You Think (The City of Sins)	2:11:36	5d ago
+SleeplessHistorian	Why Evolution Gave Women Big Curves (It Was Never A Beauty Trend)	2:13:31	6d ago
+SleeplessHistorian	The ENTIRE Story of Celtic Mythology Explained | BEST Celtic Myths for Sleep	2:01:22	8d ago
+SleeplessHistorian	What MEDIEVAL JOBS can you do AWAY from people?	2:15:32	10d ago
+SleeplessHistorian	The Celts: The Mysterious Dark Age Masters of Europe	2:14:38	11d ago
+SleeplessHistorian	Why Medieval Knights Went Mad After Tournaments	2:12:34	13d ago
+SleeplessHistorian	Why Medieval Prisons Were A Total Fever Dream	2:12:27	2w ago
+SleeplessHistorian	15 Unfinished Roman Megaprojects - and more	2:16:28	2w ago
+SleeplessHistorian	The Most Miserable Jobs in ALL History - and more	2:12:13	2w ago
+SleeplessHistorian	The Medieval Guide to Sleeping With Another Man's Wife	2:09:32	2w ago
+SleeplessHistorian	HISTORY Scams That Look Completely Real Now	2:17:15	2w ago
+SleeplessHistorian	The 15 Weirdest Things Ancient Romans Had to Pay Taxes On	2:12:16	3w ago
+SleeplessHistorian	The Darkest Greek Myths Explained ... | BEST Greek Myths For Sleep	2:06:00	3w ago
+SleeplessHistorian	What Happened on a Roman Soldier's Last Day Before Retirement?	2:11:36	3w ago
+SleeplessHistorian	HISTORY Facts That Were True When You Learned Them But Aren't Anymore	2:16:37	3w ago
+SleeplessHistorian	15 Hidden Gaps In History We Still Don’t Understand	2:01:32	3w ago
+SleeplessHistorian	Weird SPARTAN Childhood Rules That Existed For Really Good Reasons	2:02:04	4w ago
+SleeplessHistorian	The Story Of Medusa: Victim or Villain? | Boring Greek Myths For Sleep	2:20:01	4w ago
+SleeplessHistorian	Henry VIII's 'Reject Queen': The Truth About Anne Of Cleves	2:06:16	4w ago
+SleeplessHistorian	Pope Body Counts in History - and more	2:05:17	1mo ago
+SleeplessHistorian	How Did Roman Soldiers Survive Freezing Nights Without Heaters?	2:19:04	1mo ago
+SleeplessHistorian	Every Monster From Greek Mythology Explained | BEST Greek Myths For Sleep	2:03:09	1mo ago
+SleeplessHistorian	Weird OTTOMAN HAREM Rules That Existed For Really Good Reasons	2:10:21	1mo ago
+SleeplessHistorian	How Did Ancient Humans Sleep With Mosquitoes Everywhere	2:03:32	1mo ago
+SleeplessHistorian	Ancient Egyptian Myths That Turned Out To Be Real	2:04:58	1mo ago
+SleeplessHistorian	Why Gen Z Is Basically Becoming Medieval - and more	2:05:02	1mo ago
+SleeplessHistorian	The Entire Story of The Trojan War & Iliad Explained (Before The Odyssey)	2:03:12	1mo ago
+ASMR_Historian	5 Hours of Asian Folklore | Human Voiced, No Ads	5:03:49	19h ago
+ASMR_Historian	Gates to Hell Around the World | Human Voiced, No Ads	1:04:45	1d ago
+ASMR_Historian	Daily Life in Ancient Germania | Human Voiced, No Ads	1:04:05	2d ago
+ASMR_Historian	Short Stories by Edgar Allan Poe | Human Voiced, No Ads	1:13:07	3d ago
+ASMR_Historian	9 Hours of Medieval History Deep Dives | Human Voiced, No Ads	8:41:16	3d ago
+ASMR_Historian	Tales from Greek Mythology | Human Voiced, No Ads	1:07:20	4d ago
+ASMR_Historian	Great Cities of the Bronze Age | Human Voiced, No Ads	1:04:53	5d ago
+ASMR_Historian	Strange Priesthoods of the Ancient World | Human Voiced, No Ads	1:02:42	6d ago
+ASMR_Historian	A Complete Guide to Hittite Religion | Human Voiced, No Ads	1:04:27	7d ago
+ASMR_Historian	The Complete History of Witchcraft Panics | Human Voiced, No Ads	1:09:11	8d ago
+ASMR_Historian	Fall Asleep to 9 Hours of Ancient History | Human Voiced for Deep Sleep	8:50:59	9d ago
+ASMR_Historian	Complete History of the Byzantine Empire | Human Voiced, No Ads	1:07:04	10d ago
+ASMR_Historian	The Monuments of Ancient Egypt | Human Voiced, No Ads	1:09:12	11d ago
+ASMR_Historian	The Xiongnu: The Empire Before the Mongols | Human Voiced, No Ads	1:03:23	12d ago
+ASMR_Historian	Stories from Japanese Mythology | Human Voiced, No Ads	1:05:15	13d ago
+ASMR_Historian	Daily Life in the Roman Empire | Human Voiced, No Ads	5:24:55	2w ago
+ASMR_Historian	Bronze Age Mysteries Yet to be Solved | Human Voiced, No Ads	1:06:23	2w ago
+ASMR_Historian	Bizarre Successions: Thrones Won by Accident | Human Voiced, No Ads	1:02:09	2w ago
+ASMR_Historian	Mitanni: The Forgotten Bronze Age Civilisation | Human Voiced, No Ads	1:04:05	2w ago
+ASMR_Historian	Strange Funeral Rites of the Ancient World | Human Voiced, No Ads	1:02:59	2w ago
+ASMR_Historian	9 Hours of Pre History and Chill | Human Voiced, No Ads	9:16:22	2w ago
+ASMR_Historian	Early Polar Expeditions Were a Nightmare | Human Voiced, No Ads	1:00:38	2w ago
+ASMR_Historian	How Anglo Saxon England Died | The Norman Conquest | Human Voiced, No Ads	1:03:03	3w ago
+ASMR_Historian	When Did Humans Start Farming? | Human Voiced, No Ads	1:01:22	3w ago
+ASMR_Historian	Unsolved Medieval Murders | Human Voiced, No Ads	1:01:22	3w ago
+ASMR_Historian	9 Hour Disturbing History Chill | Human Voiced, No Ads	8:30:00	3w ago
+ASMR_Historian	Most Evil Kings of Ancient History | Human Voiced, No Ads	1:02:14	3w ago
+ASMR_Historian	Strange Things Found Inside Egyptian Tombs | Human Voiced, No Ads	1:02:42	3w ago
+ASMR_Historian	Bizarre Saints of the Catholic Church | Human Voiced, No Ads	1:01:51	3w ago
+ASMR_Historian	The Ghost Populations - Missing Evolutionary Links | Human Voiced, No Ads	1:00:38	4w ago
+GoodKnightSleep	You Hitch a Ride Across Middle-earth to Minas Tirith	8:00:32	19h ago
+GoodKnightSleep	You Fall Asleep Steering a Pirate Ship & Listening To Old Sea Tales	8:00:43	4d ago
+GoodKnightSleep	Go To Sleep to a Dark Ancient Mystery: The Knights Templar	8:00:42	5d ago
+GoodKnightSleep	Fall Asleep to Star Trek: TNG Chatter | Night Watch on the Enterprise	6:30:42	7d ago
+GoodKnightSleep	Fall Asleep To A Spooky Sherlock Holmes Story: The Sussex Vampire	8:00:30	11d ago
+GoodKnightSleep	Fallout Hotline Halloween Special! Ghost Stories From the Wasteland	6:00:22	2w ago
+GoodKnightSleep	Can You Fall Asleep to Forgotten Ghost Stories From the Middle Ages?	2:30:21	2w ago
+GoodKnightSleep	Relax to The Death Star Helpline Recordings: Star Wars Call Logs For Relaxing	6:35:07	3w ago
+GoodKnightSleep	The Shining Helpline: Relax To The Overlook Hotel Reception Calls	3:00:14	3w ago
+GoodKnightSleep	Fall Asleep Listening to The Darkest Fairy Tales from the Brothers Grimm	8:01:21	3w ago
+GoodKnightSleep	You Shelter by the Fire as Gandalf Tells Tales of the Balrog	8:00:38	4w ago
+GoodKnightSleep	Haunted Hogwarts Stories for Halloween: Harry Potter Tales for Sleep	8:00:33	1mo ago
+GoodKnightSleep	Fall Asleep To A Batman Noir Story: Scarecrow’s Experiment	8:00:32	1mo ago
+GoodKnightSleep	Fall Asleep To The Tale King Arthur’s Most Tragic Knight	8:00:35	1mo ago
+GoodKnightSleep	Resident Evil Hotline: The Last Calls From Raccoon City	2:00:10	1mo ago
+GoodKnightSleep	You Shelter From a Sandstorm and Hear Tales of Arrakis | Dune for Sleep	8:00:29	1mo ago
+GoodKnightSleep	Fallout? CHILL OUT! 8 Hours of Hotline Calls From the Wasteland For Relaxing & Sleep	8:04:38	1mo ago
+GoodKnightSleep	Fall Asleep to Sinbad the Sailor: Arabian Nights for Sleep	8:00:43	1mo ago
+GoodKnightSleep	Death Star Hotline: The Night Alderaan Disappeared	7:30:54	1mo ago
+GoodKnightSleep	Fall Asleep to Radio Chatter Aboard the Enterprise | Star Trek ASMR & Ambience	6:30:42	1mo ago
+GoodKnightSleep	You Hitchhike Through Middle-Earth Listening to Ancient Tales	8:01:24	2mo ago
+GoodKnightSleep	You Will Fall Asleep To This Skyrim Mysteries Iceberg	8:00:36	2mo ago
+GoodKnightSleep	You’re in a Star Wars Cantina Listening to Stories from the Outer Rim	8:00:30	2mo ago
+GoodKnightSleep	Fallout Hotline Radio Show: Quiz Night!	6:30:42	2mo ago
+GoodKnightSleep	You Fall Asleep in The Prancing Pony to the Myths of Middle-earth	8:00:49	2mo ago
+GoodKnightSleep	Relax to Fantasy Tales of Magic, Mystery & Adventure: 3 HOURS (NO ADS)	3:30:14	2mo ago
+GoodKnightSleep	You Fall Asleep Inside Gotham's Iceberg Lounge	8:00:32	2mo ago
+GoodKnightSleep	Fall Asleep In A Rainy Night in New York | Classic Noir Detective Story for Sleep	8:00:32	2mo ago
+GoodKnightSleep	Relax, it's Night Shift Radio On Board The Death Star	7:45:23	2mo ago
+GoodKnightSleep	You Fall Asleep in Camelot Listening to Arthurian Tales	8:01:28	3mo ago
+TheDreamoria	You Take the Night Train Through Greece Listening to the Entire Greek Mythology	1:03:13	12d ago
+TheDreamoria	You're Falling Asleep to a Jurassic Park Nightshift Hotline | ASMR sleep stories.	54:57	4mo ago
+TheDreamoria	Fall Asleep to the History of Whale Hunting	47:42	4mo ago
+TheDreamoria	The Longest Journey in Greek Mythology (The Odyssey) | Greek Mythology ASMR	2:23:32	4mo ago
+TheDreamoria	The Rise and Fall of the Roman Empire	30:01	7mo ago
+TheDreamoria	The Rise of the Inca Empire	17:42	8mo ago
+TheDreamoria	The ENTIRE Story of Greek Mythology	2:49:38	1y ago
+TheSleepyHistoryChannel	Sleepy Tales of Noble Knights | Medieval Stories For Sleep	2:06:15	21h ago
+TheSleepyHistoryChannel	Why Was the Eiffel Tower Almost Destroyed? | Sleepy History	2:05:35	1d ago
+TheSleepyHistoryChannel	What Was it Really Like to Live Through the Great Depression? | Sleepy History	2:26:34	9d ago
+TheSleepyHistoryChannel	The Strange and Fascinating Bathing Rituals of Ancient Rome | History for Sleep	2:20:41	2w ago
+TheSleepyHistoryChannel	100 Sleepy Facts About the Greek Olympics — Fall Asleep to History — No Adverts	2:18:21	3w ago
+TheSleepyHistoryChannel	100 Sleepy Facts About The Fall of the Ottoman Empire — Fall Asleep to History — No Adverts	2:27:41	4w ago
+TheSleepyHistoryChannel	What Was Medicine Like in Ancient Times? | Sleepy History	2:58:01	1mo ago
+TheSleepyHistoryChannel	How did Tudor Peasants Sleep at Night? | Sleepy History	2:48:43	1mo ago
+TheSleepyHistoryChannel	Life In The Stone Age | Sleepy History	2:54:01	1mo ago
+TheSleepyHistoryChannel	The Viking Stories That Survived 1,000 Years | Sleepy History	2:52:01	1mo ago
+TheSleepyHistoryChannel	What Was it Really Like to be an Ancient Roman? | Sleepy History	2:28:01	1mo ago
+TheSleepyHistoryChannel	100 Sleepy Facts About War Ships — Fall Asleep to History — No Adverts	2:25:21	1mo ago
+TheSleepyHistoryChannel	100 Sleepy Facts About the Ming Dynasty — Fall Asleep to History — No Adverts	2:34:01	1mo ago
+TheSleepyHistoryChannel	100 Fascinating World War II Facts to Fall Asleep To — No Adverts	2:22:23	1mo ago
+TheSleepyHistoryChannel	The Strange World of Tudor London After Dark | Sleepy History	2:38:21	1mo ago
+TheSleepyHistoryChannel	What Mysteries Still Surround Stonehenge? — 100 Sleepy History Facts — No Adverts	2:19:41	2mo ago
+TheSleepyHistoryChannel	What was Life like as a Gladiator? | Sleepy History	2:23:01	2mo ago
+TheSleepyHistoryChannel	What Was it Really Like to live in Ancient Athens? | Sleepy History | No Adverts	2:21:41	2mo ago
+TheSleepyHistoryChannel	100 Sleepy Facts About Human Evolution — Fall Asleep to History — No Adverts	2:25:21	2mo ago
+TheSleepyHistoryChannel	What was it Like to be an Explorer of the Seven Seas? | Sleepy History	2:23:21	2mo ago
+TheSleepyHistoryChannel	What Happened If You Broke the Law in Tudor England? | Sleepy History	2:54:21	2mo ago
+TheSleepyHistoryChannel	What was Life Really like as an Ancient Egyptian? | Sleepy History	2:22:21	2mo ago
+TheSleepyHistoryChannel	How did we Survive the Dark Ages?! | Sleepy History	2:26:41	2mo ago
+TheSleepyHistoryChannel	100 Sleepy Facts About the Salem Witchcraft Trials — Fall Asleep to History — No Adverts	2:18:41	2mo ago
+TheSleepyHistoryChannel	100 Sleepy Facts About Being a Pirate — Fall Asleep to History — No Adverts	2:30:41	2mo ago
+TheSleepyHistoryChannel	What Was Life Really Like as a Medieval Monk? | Sleepy History	2:59:01	2mo ago
+TheSleepyHistoryChannel	100 Sleepy Facts About Tudor England — Fall Asleep to History — No Adverts	2:28:21	2mo ago
+TheSleepyHistoryChannel	100 Greatest Armies in History — Fall Asleep to History — No Adverts	2:31:41	2mo ago
+TheSleepyHistoryChannel	100 Sleepy Facts About the Empire State Building — Fall Asleep to History — No Adverts	2:17:41	2mo ago
+TheSleepyHistoryChannel	What Was it Really Like to be a Medieval Peasant? | Sleepy History | No Adverts	2:28:41	3mo ago
+TheBedtimeHistory-icdi	The House of Yi | The Rise and Fall of Korea's Last Royal Dynasty | Korean History	1:40:50	1d ago
+TheBedtimeHistory-icdi	Ghost Stories of the American South | Stories NOT for Sleep	1:36:47	5d ago
+TheBedtimeHistory-icdi	We Made an App! Meet "Yoretales" | Coming Soon | Bedtime & Historian	1:04	6d ago
+TheBedtimeHistory-icdi	The Tale of Jack o’ Lantern | From Irish Legend to American Pumpkin	1:36:38	8d ago
+TheBedtimeHistory-icdi	Billy the Kid | The Outlaw Who Became an American Legend | Wild West History	1:23:15	12d ago
+TheBedtimeHistory-icdi	English Folklore — The Mysterious Tales of Medieval England | British Folklore	1:56:58	2w ago
+TheBedtimeHistory-icdi	The ENTIRE Story of the Aztec Empire | Conquest of a Great Civilization	1:43:12	3w ago
+TheBedtimeHistory-icdi	The Borgia Family | The Rise and Fall of a Renaissance Dynasty | Renaissance History	2:22:48	4w ago
+TheBedtimeHistory-icdi	Fall Asleep to the ENTIRE History of the British Monarchy — 1,100 Years of Royal Power	2:14:25	1mo ago
+TheBedtimeHistory-icdi	The Four Horsemen of the Apocalypse | The Prophecy That Shaped the World | Biblical History	1:20:54	1mo ago
+TheBedtimeHistory-icdi	The Mysterious Life of Baba Vanga | The Blind Seer of Bulgaria | European History	1:45:22	1mo ago
+TheBedtimeHistory-icdi	The Folklore of China | Fox Spirits, Ghosts & Ancient Legends	1:49:18	1mo ago
+TheBedtimeHistory-icdi	The Story of Mehmed the Conqueror | Full Documentary | Medieval History	1:49:25	1mo ago
+TheBedtimeHistory-icdi	The Life of the Buddha | Full Documentary | Ancient History	2:09:49	1mo ago
+TheBedtimeHistory-icdi	The Rise and Fall of the East India Company | Full Documentary | British History	3:03:57	1mo ago
+TheBedtimeHistory-icdi	The Story of Jesus | Full Documentary | Biblical History	1:57:15	1mo ago
+TheBedtimeHistory-icdi	The ENTIRE History of Korea | How One Nation Became Two | Korean History	2:46:06	1mo ago
+TheBedtimeHistory-icdi	The Louisiana Purchase | How $15 Million Changed America Forever | American History	2:33:46	2mo ago
+TheBedtimeHistory-icdi	The Dark History of Edinburgh | Witches, Grave Robbers & Underground Streets | Scottish History	2:33:03	2mo ago
+TheBedtimeHistory-icdi	The Mysterious History of Tarot | The History, Symbols & Meanings of All 78 Cards	2:54:03	2mo ago
+TheBedtimeHistory-icdi	The Mary Celeste | The Greatest Ghost Ship Mystery Ever Told | Maritime History	1:31:47	2mo ago
+TheBedtimeHistory-icdi	Pope John XII | Scandal at the Heart of Medieval Rome | Medieval History	1:32:17	2mo ago
+TheBedtimeHistory-icdi	Pope Alexander VI | The Pope Behind the Borgia Family | Renaissance History	1:55:05	2mo ago
+TheBedtimeHistory-icdi	Pope Stephen VI | The Pope Who Put a Corpse on Trial | Medieval History	1:39:50	2mo ago
+TheBedtimeHistory-icdi	Pope Benedict IX | The Pope Who Ruled Three Times | Medieval History	1:28:40	2mo ago
+TheBedtimeHistory-icdi	Saint Peter | The Apostle Who Built the Church | Early Christian History	1:42:39	2mo ago
+TheBedtimeHistory-icdi	The ENTIRE Story of Rasputin | Faith, Power, and Mystery | Russian History	1:48:18	2mo ago
+TheBedtimeHistory-icdi	The ENTIRE Story of the Qing Empire | The Last Dynasty of China | Chinese History	2:33:30	2mo ago
+TheBedtimeHistory-icdi	Fall Asleep to the ENTIRE Story of Charles Darwin — The Man Behind Evolution | Modern History	1:49:49	2mo ago
+TheBedtimeHistory-icdi	Marie Antoinette | The Last Queen Before Revolution | French History	2:17:54	3mo ago
+SoothingPod	Bedtime Sleep Stories | 👑 Sekhmet Goddess of War 🦁 | Sleep Story for Grown Ups | Egyptian Mythology	1:23:07	6mo ago
+SoothingPod	Bedtime Sleep Stories | 👑 Eris Goddess of Discord 🍎 | Sleep Story for Grown Ups | Greek Mythology	42:42	7mo ago
+SoothingPod	Bedtime Sleep Stories | 👑 Thoth God of the Moon 🌒 | Sleep Story for Grown Ups | Egyptian Mythology	59:04	8mo ago
+SoothingPod	Bedtime Sleep Stories | 💙 6 HRS Greek Mythology Stories Compilation 🔥 | Famous Greek myths & legends	6:05:38	8mo ago
+SoothingPod	Bedtime Stories | 🔥 El Dorado The Lost City of Gold | Sleep Story for Grown Ups | Ancient Mysteries	1:02:16	9mo ago
+SoothingPod	Bedtime Sleep Story | 👑 Hannibal 🌎 | Sleep Story for Grown Ups | Ancient History | History for Sleep	46:54	9mo ago
+SoothingPod	Bedtime Sleep Stories | 👑 Gaea Mother Goddess 🌎 | Greek Mythology | Sleep Story for Adults | Gaia	1:00:58	9mo ago
+SoothingPod	Bedtime Sleep Stories | ❄️ After the Ice Age 🦣 | Calm Sleep Story | Pre Flood Period Extinct Animals	4:00:20	9mo ago
+SoothingPod	Bedtime Sleep Stories | 👑 Helios Titan God of the Sun | Greek Mythology | Sleep Story for Adults	46:45	10mo ago
+SoothingPod	Bedtime Sleep Stories | 🎶 Wolfgang Amadeus Mozart 🎼 | Sleep Story | Educational History | Biography	40:10	10mo ago
+SoothingPod	Bedtime Sleep Stories | 👑 NAPOLEON Bonaparte  🌎 | Sleep Story for Grown Ups | Bedtime History	1:11:45	10mo ago
+SoothingPod	Bedtime Sleep Stories |👨‍🔬 Albert Einstein 🔬| Sleep Story for Grown Ups & Kids | Educational History	34:17	10mo ago
+SoothingPod	Bedtime Sleep Stories | 🔥 Ragnarok : The Twilight of the Gods 🌑 | Norse Mythology | Sleep Story	52:42	10mo ago
+SoothingPod	Bedtime Sleep Stories | 🌍 Amelia Earhart ✈️ | Sleep Story for Grown Ups & Kids | Educational History	36:01	10mo ago
+SoothingPod	Bedtime Sleep Stories | 🏛️ History of Rome : Romulus and Remus 📜 | Ancient History Sleep Story	1:08:57	10mo ago
+SoothingPod	Soothing Sleep Stories | 🌈 The Rainbow Serpent 🐍 | Sleep Story for Grown Ups | Aboriginal Mythology	4:00:18	11mo ago
+SoothingPod	Bedtime Sleep Stories | 👑 Alexander the Great 🌎 | Sleep Story for Grown Ups | Ancient History Story	47:10	11mo ago
+SoothingPod	Bedtime Sleep Stories | 🧛 2 HRS Vampire Love Story Compilation ❤️ | Romance Stories | Sleep Story	2:39:47	11mo ago
+SoothingPod	Bedtime Sleep Stories | 🦂 Scorpio : The myth of Orion ♏ | Sleep Story | Greek Mythology Stories	4:00:21	1y ago
+SoothingPod	Bedtime Sleep Stories | 🕵️ And Then There Were None - Agatha Christie ✒️ | Sleep Story for Grown Ups	1:18:22	1y ago
+SoothingPod	Bedtime Sleep Stories | ♎ Libra: The balance of Themis ⚖️ | Sleep Story | Greek Mythology Stories	4:00:21	1y ago
+SoothingPod	Bedtime Sleep Stories | 🐴 The myth of Pegasus 🪽| Sleep Story for Grown Ups | Greek Mythology Stories	41:47	1y ago
+SoothingPod	Bedtime Sleep Stories | 👑 Hyperion Titan god of Light and Wisdom ✨ | Greek Mythology Sleep Story	58:12	1y ago
+SoothingPod	Bedtime Sleep Stories | 🙄 The Things We do for LOVE ❤️ | The 7th most boring Sleep Story ever told	56:24	1y ago
+SoothingPod	Bedtime Sleep Stories | ♍ The myth of Virgo: Astraea The Last Goddess 👸 | Greek Mythology Stories	4:00:18	1y ago
+SoothingPod	Bedtime Sleep Stories |💙 5 hrs GREEK MYTHOLOGY Stories Compilation | Olympian Gods Stories for Sleep	5:51:31	1y ago
+SoothingPod	Bedtime Sleep Stories | 👑 Nemesis The Goddess of Balance & Retribution ⚖️ | Greek Mythology Stories	1:19:08	1y ago
+SoothingPod	Bedtime Sleep Stories | 👸 The Princess Who Couldn't Sleep 💤 | Sleep Story for Grown Ups | Fairytale	1:01:38	1y ago
+SoothingPod	Bedtime Sleep Stories | 🌞 The tale of ICARUS 🪽| Sleep Story for Grown Ups | Greek Mythology Stories	56:11	1y ago
+SoothingPod	Bedtime Sleep Stories | ♌ The myth of Leo: Heracles & Nemean Lion 🦁 | Greek Mythology Stories	4:00:24	1y ago

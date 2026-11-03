@@ -1,6 +1,6 @@
 # EPIC-003E — Hình: hình tĩnh hoặc chậm cho video dài, nguồn và giấy phép
 
-**Status:** 🔵 Backlog
+**Status:** 🟡 In progress (2026-11-03): đã đếm ảnh The Met; Wikimedia Commons chưa kiểm được (bị giới hạn số lần gọi)
 **Source:** Owner, 2026-11-03: *"làm từng cái 1"*
 **Risk:** 🟡 — Video dài cần hình suốt nhiều giờ nhưng chi phí phải thấp
 **Size:** M — một buổi làm việc có nguồn
@@ -32,4 +32,4 @@ Dùng lại công cụ đo ([youtube_search.py](../../../../.github/scripts/yout
 Mở link nguồn để kiểm từng số; chưa làm: Not done.
 
 ## Resume
-Chưa bắt đầu.
+Kết quả tạm ở [Discover §4.6](../discover/README.md) (SRC-102). Việc tiếp theo: kiểm danh mục tranh Đông Hồ và tranh cũ trên Wikimedia Commons, giấy phép từng tệp; xem video ngủ lớn dùng bao nhiêu hình mỗi giờ.

@@ -1,0 +1,6 @@
+URL: https://collectionapi.metmuseum.org/public/collection/v1.1/search
+Retrieved: 2026-11-03
+Note: tham số isPublicDomain=true, hasImages=true, limit=1; số khớp từ khóa, xấp xỉ.
+---
+q=Vietnam        total=197
+q=Vietnamese     total=23

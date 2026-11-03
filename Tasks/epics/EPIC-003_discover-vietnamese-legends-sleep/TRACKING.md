@@ -16,11 +16,11 @@ gantt
     axisFormat  %d/%m
 
     section Discover
-    EPIC-003A Kho truyện và độ phủ tiếng Anh          :active, a, 2026-11-03, 1d
-    EPIC-003B Thị trường video để ngủ                 :active, b, 2026-11-03, 1d
-    EPIC-003C Kiểm chứng                              : c, after a, 1d
+    EPIC-003A Kho truyện và độ phủ tiếng Anh          :done, a, 2026-11-03, 1d
+    EPIC-003B Thị trường video để ngủ                 :done, b, 2026-11-03, 1d
+    EPIC-003C Kiểm chứng                              :done, c, after a, 1d
     EPIC-003D Chính sách                              :done, d, 2026-11-03, 1d
-    EPIC-003E Hình                                    : e, 2026-11-03, 1d
+    EPIC-003E Hình                                    :active, e, 2026-11-03, 1d
     EPIC-003F Sản xuất                                :done, f, after b, 1d
     EPIC-003G Tổng hợp                                : g, after c, 1d
     Owner duyet hoac loai ngach              :milestone, m1, after g, 0d
@@ -32,11 +32,11 @@ gantt
 
 | Id | Task | Branch / PR | Risk | Status | Target / Merged |
 | :--- | :--- | :--- | :-: | :--- | :--- |
-| [EPIC-003A](incomplete/EPIC-003A_tale-stock-coverage.md) | Kho truyện và độ phủ tiếng Anh | `main` | 🔴 | 🟡 Active | — |
-| [EPIC-003B](incomplete/EPIC-003B_sleep-market.md) | Thị trường video để ngủ | `main` | 🔴 | 🟡 Active | — |
-| [EPIC-003C](incomplete/EPIC-003C_source-verification.md) | Kiểm chứng | `main` | 🟡 | 🔵 Planned | — |
+| [EPIC-003A](completed/EPIC-003A_tale-stock-coverage.md) | Kho truyện và độ phủ tiếng Anh | `main` | 🔴 | ✅ Done | 2026-11-03 |
+| [EPIC-003B](completed/EPIC-003B_sleep-market.md) | Thị trường video để ngủ | `main` | 🔴 | ✅ Done | 2026-11-03 |
+| [EPIC-003C](completed/EPIC-003C_source-verification.md) | Kiểm chứng | `main` | 🟡 | ✅ Done | 2026-11-03 |
 | [EPIC-003D](completed/EPIC-003D_policy.md) | Chính sách | `main` | 🔴 | ✅ Done | 2026-11-03 |
-| [EPIC-003E](incomplete/EPIC-003E_visuals.md) | Hình | `main` | 🟡 | 🔵 Planned | — |
+| [EPIC-003E](incomplete/EPIC-003E_visuals.md) | Hình | `main` | 🟡 | 🟡 Active | — |
 | [EPIC-003F](completed/EPIC-003F_production-cost.md) | Sản xuất | `main` | 🔴 | ✅ Done | 2026-11-03 |
 | [EPIC-003G](incomplete/EPIC-003G_synthesis.md) | Tổng hợp | `main` | 🟡 | 🔵 Planned | — |
 
@@ -46,6 +46,7 @@ gantt
 
 | Date | Item | Event and outcome |
 | :--- | :--- | :--- |
+| 2026-11-03 | EPIC-003A, B, C | Xong: kho truyện, nhịp đăng, kiểm chứng truyện thử; E một phần (SRC-96 đến SRC-102). |
 | 2026-11-03 | EPIC-003D, F | Xong: chính sách (§4.3) và chi phí giọng ước tính (§4.4). |
 | 2026-11-03 | EPIC-003A, B | Đo 20 truyện (SRC-91) và mảng ngủ (SRC-92, SRC-93); ghi DS-1 đến DS-6. |
 | 2026-11-03 | Scaffold | Epic tạo theo yêu cầu của owner; 7 task con. |
