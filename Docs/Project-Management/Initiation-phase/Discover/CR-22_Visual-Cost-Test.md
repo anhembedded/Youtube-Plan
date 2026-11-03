@@ -1,5 +1,7 @@
 # CR-22 — Đề bài đoạn thử 2 phút: đo chi phí hình ảnh theo loại ngách
 
+> **Cập nhật 2026-11-03:** AMN-1 đã bị bỏ ([D-011](../../../Decisions/D-011_drop-amn1-and-reopen-niche-selection.md)), nên thử nghiệm T-A không còn cần làm. Khuôn thử 2 phút và quy tắc kết luận §6 được dùng lại cho ngách mới ở [Niche-Selection-2](Niche-Selection-2.md); T-B (ngách án) giữ cho phương án dự phòng.
+
 **Phiên bản:** 0.1 (2026-11-03) · **Task:** [EPIC-001C6](../../../../Tasks/epics/EPIC-001_project-start/incomplete/EPIC-001C6_rescore-niches-visual-cost.md) · **Quyết định gốc:** [D-010](../../../Decisions/D-010_reopen-niche-choice-on-visual-cost.md)
 
 ## At a glance

@@ -2,7 +2,7 @@
 
 - **Scope:** Project (Gate 2 Discover, mở lại một phần sau khi Gate 3 De-risk phát hiện lỗ hổng)
 - **Date:** 2026-11-03
-- **Status:** Accepted (owner đề xuất quay lại bước chọn ngách, chat 2026-11-03; phạm vi thu hẹp do trợ lý đề xuất dựa trên bằng chứng bên dưới)
+- **Status:** Superseded by [D-011](D-011_drop-amn1-and-reopen-niche-selection.md) (owner bỏ AMN-1, 2026-11-03); tiêu chí CR-22 giữ lại (owner đề xuất quay lại bước chọn ngách, chat 2026-11-03; phạm vi thu hẹp do trợ lý đề xuất dựa trên bằng chứng bên dưới)
 - **Decided by:** Owner (đổi phạm vi là mức C), trợ lý đánh giá bằng chứng
 - **Answers:** [D-002](D-002_select-amn1-extreme-survival-niche.md)
 

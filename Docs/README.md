@@ -27,6 +27,7 @@
 | [Ngách và video (mỗi ngách một thư mục)](Niches/README.md) | 2 đến 3 | Hai ngách AMN-1 và AMN-2, mỗi ngách có `Niche.md` và `Videos/`; quy ước thư mục |
 | [Ngách án: nguồn hình và quy tắc C1](Project-Management/Initiation-phase/Discover/Crime-Niche-Visual-Sourcing.md) | 2 Discover (mở lại, D-010) | 0.1 Chính sách đã đọc; thông lệ ngách là Assumption |
 | [Phản biện ngách đã chọn (ba câu hỏi bác bỏ)](Project-Management/Initiation-phase/Discover/Niche-Red-Team.md) | 2 Discover (mở lại, D-010) | 0.1 Kiểm tra ba tầng, ma trận, CR-23, CR-24; R-9, R-10 thêm vào Approach |
+| [Chọn ngách lần 2](Project-Management/Initiation-phase/Discover/Niche-Selection-2.md) | 2 Discover (mở lại, D-011) | 0.1 Vấn đề, tiêu chí, 9 phương án; đề xuất SL-26, chờ owner duyệt |
 | [Evidence (bản lưu các trang nguồn)](Evidence/README.md) | Mọi gate | Bản tải ngày 2026-11-03 của các nguồn có link, kèm hash; chỉ để kiểm chứng |
 | [Case Studies](Case-Studies/CS-001_avoiding-tool-first-thinking-trap.md) | Portfolio / Phỏng vấn | CS-001 & CS-002 Hoàn thành |
 | [De-risk](Project-Management/Initiation-phase/De-risk/De-risk.md) | 3 De-risk | 0.2 In progress |
@@ -54,6 +55,7 @@
 | 2026-11-03 | Thêm động cơ MV-4 (bài học cho khán giả) vào Clarify: P4, O4, AC5, A6 (thay đổi tiêu chí nghiệm thu) | The owner | *"thêm MV-4 vào Clarify"* (chat, 2026-11-03) |
 | 2026-11-03 | Duyệt danh sách kiểm tra bài học L-1 đến L-5 cho AC5 ([System Thinking §3.4](Project-Management/Initiation-phase/Discover/System-Thinking.md)); chưa cần sửa đoạn kết của S-2 | The owner | *"duyệt L-1 đến L-5, chưa cần sửa đoạn kết"* (chat, 2026-11-03) |
 | 2026-11-03 | Duyệt Pilot brief v0.1 (Gate 3, EPIC-001C5) | The owner | *"duyệt brief"* (chat, 2026-11-03) |
+| 2026-11-03 | Bỏ ngách AMN-1, chọn ngách mới theo quy trình ([D-011](Decisions/D-011_drop-amn1-and-reopen-niche-selection.md)) | The owner | *"tui quyết định bỏ nó rồi"*, *"làm 1 quá trình project, chọn 1 ngách khác"* (chat, 2026-11-03) |
 
 Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nhất của owner (Clarify C7).
 
@@ -70,6 +72,7 @@ Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nh�
 | D-008 | Định nghĩa lại TRF-3: phân tích nguyên nhân có nguồn, mỗi video một góc khác (quyết định mức B dựa trên SRC-5) — [chi tiết](Decisions/D-008_redefine-trf3-as-sourced-cause-analysis.md) | Gate 3, Q-015 | Accepted | 2026-11-03 |
 | D-009 | Hình ảnh pilot: CAM-1 và đồ họa dữ liệu tự vẽ; CAM-2, CAM-3 và ảnh AI là tùy chọn (mức B, công cụ ảnh AI cần owner duyệt) — [chi tiết](Decisions/D-009_pilot-visuals-data-graphics-first.md) | Gate 3, S-3 | Accepted | 2026-11-03 |
 | D-010 | Mở lại bước chọn ngách ở phạm vi hẹp: thêm tiêu chí chi phí hình ảnh mỗi video (mức C, owner đề xuất) — [chi tiết](Decisions/D-010_reopen-niche-choice-on-visual-cost.md) | Gate 2, D-002 | Accepted | 2026-11-03 |
+| D-011 | Bỏ AMN-1; chọn ngách mới theo quy trình (mức C, owner quyết) — [chi tiết](Decisions/D-011_drop-amn1-and-reopen-niche-selection.md) | G1, G5, Gate 2 | Accepted | 2026-11-03 |
 
 ## 5. Open-question register
 Câu trả lời được lấy trực tiếp từ owner trong chat ngày 2026-10-29 và 2026-11-02.
@@ -186,6 +189,10 @@ Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. R
 | SRC-72 | Wikipedia "Hohhot", tọa độ trung tâm thành phố 40,842° N, 111,749° E (nguồn Gaode) — https://en.wikipedia.org/wiki/Hohhot | Tổng hợp, không chính thức | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-72.txt); Assumption, dùng ở cỡ thành phố |
 | SRC-73 | YouTube Help, "Advertiser-friendly content guidelines" — https://support.google.com/youtube/answer/6162278?hl=en | Chính sách YouTube | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-73.txt) (HTML bỏ vì lớn); mục "crime scenes or accident photos with little to no context" và ví dụ "Documentaries about crime" |
 | SRC-75 | Fluxnote, "True Crime YouTube Channel Guide 2026" — https://fluxnote.io/blog/true-crime-youtube-channel-guide-2026 | Hướng dẫn của công ty bán công cụ (Assumption) | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-75.txt); liệt kê nguồn hình của ngách án |
+| SRC-76 | The Met, "Open Access" và Collection API — https://metmuseum.github.io/ : hơn 470.000 tác phẩm theo giấy phép CC0, dùng thương mại không cần xin phép; ảnh qua API ở miền công cộng | Chính sách bảo tàng | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-76.txt) |
+| SRC-77 | Kết quả truy vấn The Met Collection API v1.1 (số ảnh miền công cộng theo từ khóa) | Số đo của trợ lý | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-77.txt); số xấp xỉ, khớp từ khóa rộng |
+| SRC-78 | Wikipedia "Strange Stories from a Chinese Studio" — https://en.wikipedia.org/wiki/Strange_Stories_from_a_Chinese_Studio : khoảng 500 truyện; bản dịch Giles miền công cộng (Gutenberg, LibriVox) | Tổng hợp | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-78.txt) |
+| SRC-79 | Wikipedia "Twenty-Four Histories" — https://en.wikipedia.org/wiki/Twenty-Four_Histories : 3.213 quyển, khoảng 40 triệu chữ | Tổng hợp | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-79.txt) |
 | SRC-74 | Podcastor, "How to Start a True Crime YouTube Channel" — https://podcastor.ai/blog/how-to-start-a-true-crime-youtube-channel | Hướng dẫn của công ty bán công cụ (Assumption) | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-74.txt); nguồn an toàn hơn và cảnh báo AP, Reuters |
 
 ## 8. Case studies (Hồ sơ tình huống thực chiến)

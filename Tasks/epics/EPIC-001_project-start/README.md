@@ -33,12 +33,12 @@ Chỉ lập kế hoạch chi tiết cho gate kế tiếp. B, C và D được ch
 | [EPIC-001B2](completed/EPIC-001B2_system-thinking.md) | Discover — System Thinking: Toàn cảnh kiến trúc hệ thống 2 chiến lược | EPIC-001B1 | 🟡 | ✅ Done (2026-11-02) |
 | [EPIC-001B3](completed/EPIC-001B3_ai-tools.md) | Discover — Benchmark công cụ AI & chi phí cho ngách AMN-1 (G4, C2, A4) | EPIC-001B2 | 🔴 | ✅ Done (2026-11-02) |
 | [EPIC-001B4](completed/EPIC-001B4_youtube-policies.md) | Discover — Chính sách YouTube, Bản quyền & Nhãn AI (C5, A1, A2, R-2) | EPIC-001B3 | 🔴 | ✅ Done (2026-11-02) |
-| [EPIC-001C1](incomplete/EPIC-001C1_pilot-dossier-fact.md) | De-risk — Bảng dữ kiện có nguồn vụ Bạch Ngân 22/5/2021 (Spike S-1 v3, R-8, A4) | EPIC-001B4 | 🔴 | 🟡 In progress — Sourced Draft, chờ owner đối chiếu |
-| [EPIC-001C2](incomplete/EPIC-001C2_pilot-script-voice.md) | De-risk — Biên kịch tiếng Anh 3 hồi & Thuyết minh ElevenLabs (Spike S-2, R-1, R-6) | EPIC-001C1 | 🔴 | 🟡 In progress — chờ file audio thật |
-| [EPIC-001C3](incomplete/EPIC-001C3_pilot-map-visual.md) | De-risk — Sa bàn 3D Google Earth & Visual AI (Spike S-3, R-2, C1) | EPIC-001C2 | 🔴 | 🟡 In progress — chờ clip/ảnh thật |
+| [EPIC-001C1](incomplete/EPIC-001C1_pilot-dossier-fact.md) | De-risk — Bảng dữ kiện có nguồn vụ Bạch Ngân 22/5/2021 (Spike S-1 v3, R-8, A4) | EPIC-001B4 | 🔴 | ⏹️ Tạm dừng (D-011: bỏ AMN-1) |
+| [EPIC-001C2](incomplete/EPIC-001C2_pilot-script-voice.md) | De-risk — Biên kịch tiếng Anh 3 hồi & Thuyết minh ElevenLabs (Spike S-2, R-1, R-6) | EPIC-001C1 | 🔴 | ⏹️ Tạm dừng (D-011: bỏ AMN-1) |
+| [EPIC-001C3](incomplete/EPIC-001C3_pilot-map-visual.md) | De-risk — Sa bàn 3D Google Earth & Visual AI (Spike S-3, R-2, C1) | EPIC-001C2 | 🔴 | ⏹️ Tạm dừng (D-011: bỏ AMN-1) |
 | [EPIC-001C5](completed/EPIC-001C5_pilot-brief-and-script-audit.md) | De-risk — Pilot brief và đối chiếu kịch bản S-2 với các yêu cầu đã có | EPIC-001C3 | 🟠 | 🟢 Done |
-| [EPIC-001C4](incomplete/EPIC-001C4_pilot-assembly-timebox.md) | De-risk — Dựng phim DaVinci, đo đạc C3 & thẩm định YouTube (Spikes S-4, S-5) | EPIC-001C3 | 🔴 | 🟡 In progress |
-| [EPIC-001C6](incomplete/EPIC-001C6_rescore-niches-visual-cost.md) | Discover — Chấm lại ngách theo chi phí hình ảnh mỗi video (CR-22, D-010) | D-010 | 🔴 | 🔵 Ready — chờ owner dựng thử |
+| [EPIC-001C4](incomplete/EPIC-001C4_pilot-assembly-timebox.md) | De-risk — Dựng phim DaVinci, đo đạc C3 & thẩm định YouTube (Spikes S-4, S-5) | EPIC-001C3 | 🔴 | ⏹️ Tạm dừng (D-011: bỏ AMN-1) |
+| [EPIC-001C6](incomplete/EPIC-001C6_rescore-niches-visual-cost.md) | Discover — Chọn ngách lần 2 sau khi bỏ AMN-1 (D-011, Niche-Selection-2) | D-010 | 🔴 | 🔵 Ready — chờ owner dựng thử |
 | EPIC-001D | Plan — Xác lập milestones và roadmap các Epic (Gate 4) | EPIC-001C | 🟡 | Planned, chưa chia nhỏ |
 
 ## 4. Phase exit criteria (Tiêu chí thoát giai đoạn)

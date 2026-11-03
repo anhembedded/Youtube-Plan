@@ -1,6 +1,6 @@
-# EPIC-001C6 — Discover: Chấm lại ngách theo chi phí hình ảnh mỗi video (CR-22)
+# EPIC-001C6 — Discover: Chọn ngách lần 2 (sau khi bỏ AMN-1, D-011)
 
-**Status:** 🔵 Ready (đề bài đã soạn; chờ owner dựng thử, đo giờ thật)
+**Status:** 🔵 Ready (owner bỏ AMN-1; đã có tài liệu chọn ngách lần 2; chờ owner duyệt ngách thử)
 **Risk:** 🔴 — Nếu chi phí hình ảnh mỗi video vượt hạn mức C3 hoặc C2, kênh không sản xuất lặp lại được (AC3) và ngách đã chọn phải đổi
 **Size:** M — Ba lần dựng thử 2 phút, một bảng chấm lại, cập nhật D-002 nếu ngách đổi
 **Epic:** [EPIC-001](../README.md)
@@ -40,3 +40,7 @@ Pilot Baiyin không dựng được clip bản đồ CAM-2, CAM-3 vì không xá
 
 ## 6. Resume
 Đề bài đã soạn. Việc tiếp theo: owner dựng T-A theo đề bài; T-B đã có vụ Hugjiltu, bản dữ kiện và lời đọc ([Facts-and-Script (Hugjiltu)](../../../../Docs/Niches/AMN-2_Dark-Asian-Investigative/Videos/hugjiltu-1996-2014/Facts-and-Script.md)); owner tạo giọng đọc rồi dựng.
+
+
+## 7. Cập nhật 2026-11-03 (D-011)
+Owner bỏ AMN-1. Phạm vi task đổi thành: chọn ngách mới theo [Niche-Selection-2](../../../../Docs/Project-Management/Initiation-phase/Discover/Niche-Selection-2.md) (vấn đề, tiêu chí CR-22 đến CR-29, phương án SL-26 đến SL-34). Các tiêu chí nghiệm thu ở trên về T-A không còn áp dụng; T-B giữ cho phương án dự phòng. Task xong khi owner duyệt một ngách và bài thử 2 phút của ngách đó có số đo giờ thật.

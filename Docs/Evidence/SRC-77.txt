@@ -1,0 +1,14 @@
+URL: https://collectionapi.metmuseum.org/public/collection/v1.1/search (The Met Collection API, tìm kiếm có phân trang)
+Retrieved: 2026-11-03
+Note: kết quả gọi API bằng curl, mỗi dòng là một truy vấn và trường "total" trả về. Tìm theo từ khóa khớp rộng (tên, nhãn, văn hóa), nên con số là mức xấp xỉ về lượng ảnh miền công cộng có chủ đề này, không phải số tranh Trung Quốc chính xác.
+Tham số chung: isPublicDomain=true, hasImages=true, limit=1
+---
+q=China                                   total=18908
+departmentId=6 (Asian Art), q=Chinese     total=1794
+departmentId=6, q=Chinese painting        total=847
+q=handscroll                              total=504   (gồm cả không phải Trung Quốc)
+q=hanging scroll                          total=5308  (gồm cả không phải Trung Quốc)
+q=Ming dynasty                            total=225
+q=Tang dynasty                            total=194
+q=Han dynasty                             total=99
+Ghi chú: endpoint cũ /v1/search đã ngừng từ 2026-10-01, dùng /v1.1/search (SRC-76).

@@ -51,6 +51,10 @@ Các trang web dùng làm nguồn (`Docs/README.md` §7) được tải về ng�
 | SRC-73 | https://support.google.com/youtube/answer/6162278?hl=en | 200 | .txt (HTML bỏ vì lớn, chỉ lưu hash) | eece2ce688729f5e |
 | SRC-74 | https://podcastor.ai/blog/how-to-start-a-true-crime-youtube-channel | 200 | .txt + .html | a57b23e5c6843159 |
 | SRC-75 | https://fluxnote.io/blog/true-crime-youtube-channel-guide-2026 | 200 | .txt + .html | d5cea6acef30a9b6 |
+| SRC-76 | https://metmuseum.github.io/ | 200 | .txt + .html | 6fbfe3a7620d9b79 |
+| SRC-77 | (kết quả truy vấn API The Met) | 200 | .txt | 3e8444896069cb48 |
+| SRC-78 | https://en.wikipedia.org/wiki/Strange_Stories_from_a_Chinese_Studio | 200 | .txt (HTML bỏ vì lớn, chỉ lưu hash) | be18309c681d45ab |
+| SRC-79 | https://en.wikipedia.org/wiki/Twenty-Four_Histories | 200 | .txt (HTML bỏ vì lớn, chỉ lưu hash) | 4147d500195779bf |
 
 **Không tải được:** SRC-61 (Bigsby, HTTP 403), SRC-63 (Oosterwijk, bị chặn), SRC-16 (AdSense Terms: chỉ có bộ chọn quốc gia), SRC-19 (Transparency Report: chỉ có khung JavaScript), SRC-29 (Midjourney: HTTP 403). Các nguồn này vẫn chỉ là link trong sổ nguồn; xem lại bằng trình duyệt.
 

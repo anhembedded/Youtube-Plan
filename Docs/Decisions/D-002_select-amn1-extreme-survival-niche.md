@@ -2,7 +2,7 @@
 
 - **Scope:** Project ([EPIC-001](../../Tasks/epics/EPIC-001_project-start/README.md))
 - **Date:** 2026-11-02
-- **Status:** Accepted
+- **Status:** Superseded by [D-011](D-011_drop-amn1-and-reopen-niche-selection.md) (G1 và G5), 2026-11-03
 - **Decided by:** The owner (*"tôi chọn AMN-1"*, *"tui duyệt thực hiện bước 1"*, 2026-11-02 — bản dịch: *"I choose AMN-1; I approve executing step 1"*)
 - **Answers:** `G1` (Story genre), `G2` (Ngôn ngữ & Target audience), `G3` (Định dạng video), `G5` (Nền tảng khai thác source story) tại [Clarify §4](../Project-Management/Initiation-phase/Clarify/Clarify.md#4-scope-and-grey-areas); đóng góp 3/4 tiêu chí của `O3`, `DL3` và `AC4`.
 
