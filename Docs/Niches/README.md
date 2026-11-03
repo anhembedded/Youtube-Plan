@@ -20,6 +20,8 @@
 | (chưa có thư mục) | Ngách dự phòng kiểu "án Châu Á" (DS-14) | — | Chưa đủ bằng chứng; xem DS-14 trong Discover |
 
 ## Sổ các hướng ngách đã nêu (mọi ý tưởng, kể cả đã loại)
+Bảng so sánh mọi ứng viên còn mở theo tiêu chí CR-30 đến CR-37: [Candidate-Comparison](../Project-Management/Initiation-phase/Discover/Candidate-Comparison-2026-11.md).
+
 | Hướng | Nêu bởi, ngày | Trạng thái | Đánh giá ở |
 | :--- | :--- | :--- | :--- |
 | AMN-1 Sinh tồn và thảm họa | Discover, 2026-11-02 | Bị bỏ (D-011) | [Niche.md](AMN-1_Extreme-Survival/Niche.md) |

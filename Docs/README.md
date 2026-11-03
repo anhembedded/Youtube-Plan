@@ -35,6 +35,7 @@
 | [AMN-6 Asia Through Old Travelogues](Niches/AMN-6_Asia-Through-Old-Travelogues/Niche.md) | 2 Discover | 0.1 Ứng viên 2, chờ |
 | [AMN-7 Vietnam War for Sleep](Niches/AMN-7_Vietnam-War-for-Sleep/Niche.md) | 2 Discover | 0.1 Mới sàng lọc |
 | [Tiêu chí tìm chủ đề theo nhu cầu](Project-Management/Initiation-phase/Discover/Demand-Criteria.md) | 2 Discover | 0.1 ND-1 đến ND-6, CR-30 đến CR-37; dùng chung |
+| [So sánh mọi ứng viên ngách](Project-Management/Initiation-phase/Discover/Candidate-Comparison-2026-11.md) | 2 Discover | 0.1 16 ứng viên, 8 tiêu chí; đề xuất nhóm 1 (TP-1 gộp AMN-5) |
 | [Evidence (bản lưu các trang nguồn)](Evidence/README.md) | Mọi gate | Bản tải ngày 2026-11-03 của các nguồn có link, kèm hash; chỉ để kiểm chứng |
 | [Case Studies](Case-Studies/CS-001_avoiding-tool-first-thinking-trap.md) | Portfolio / Phỏng vấn | CS-001 & CS-002 Hoàn thành |
 | [De-risk](Project-Management/Initiation-phase/De-risk/De-risk.md) | 3 De-risk | 0.2 In progress |
