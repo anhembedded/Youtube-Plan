@@ -80,6 +80,12 @@ Các trang web dùng làm nguồn (`Docs/README.md` §7) được tải về ng�
 | SRC-102 | (xem đầu tệp) | 200 | .txt | xem đầu tệp |
 | SRC-103 | https://www.youtube.com/results (11 truy vấn) | 200 | .txt | xem đầu tệp |
 | SRC-104 | https://www.law.cornell.edu/uscode/text/17/105 | 200 | .txt + .html | xem đầu tệp |
+| SRC-105 | (xem đầu tệp) | 200 | .txt + .html | xem đầu tệp |
+| SRC-106 | (xem đầu tệp) | 200 | .txt + .pdf | xem đầu tệp |
+| SRC-107 | (xem đầu tệp) | 200 | .txt + .html | xem đầu tệp |
+| SRC-108 | (xem đầu tệp) | 200 | .txt (HTML bỏ vì lớn) | xem đầu tệp |
+| SRC-109 | (xem đầu tệp) | 200 | .txt (HTML bỏ vì lớn) | xem đầu tệp |
+| SRC-110 | (xem đầu tệp) | 200 | .txt | xem đầu tệp |
 
 **Không tải được:** SRC-61 (Bigsby, HTTP 403), SRC-63 (Oosterwijk, bị chặn), SRC-16 (AdSense Terms: chỉ có bộ chọn quốc gia), SRC-19 (Transparency Report: chỉ có khung JavaScript), SRC-29 (Midjourney: HTTP 403). Các nguồn này vẫn chỉ là link trong sổ nguồn; xem lại bằng trình duyệt.
 

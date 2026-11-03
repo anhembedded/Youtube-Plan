@@ -34,6 +34,7 @@
 | [AMN-5 Vietnamese Legends for Sleep](Niches/AMN-5_Vietnamese-Legends-for-Sleep/Niche.md) | 2 Discover | 0.1 Ứng viên 1 |
 | [AMN-6 Asia Through Old Travelogues](Niches/AMN-6_Asia-Through-Old-Travelogues/Niche.md) | 2 Discover | 0.1 Ứng viên 2, chờ |
 | [AMN-7 Vietnam War for Sleep](Niches/AMN-7_Vietnam-War-for-Sleep/Niche.md) | 2 Discover | 0.1 Mới sàng lọc |
+| [Tiêu chí tìm chủ đề theo nhu cầu](Project-Management/Initiation-phase/Discover/Demand-Criteria.md) | 2 Discover | 0.1 ND-1 đến ND-6, CR-30 đến CR-37; dùng chung |
 | [Evidence (bản lưu các trang nguồn)](Evidence/README.md) | Mọi gate | Bản tải ngày 2026-11-03 của các nguồn có link, kèm hash; chỉ để kiểm chứng |
 | [Case Studies](Case-Studies/CS-001_avoiding-tool-first-thinking-trap.md) | Portfolio / Phỏng vấn | CS-001 & CS-002 Hoàn thành |
 | [De-risk](Project-Management/Initiation-phase/De-risk/De-risk.md) | 3 De-risk | 0.2 In progress |
@@ -224,6 +225,12 @@ Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. R
 | SRC-102 | Kết quả truy vấn The Met Collection API v1.1 cho "Vietnam" và "Vietnamese" (ảnh miền công cộng) | Số đo của trợ lý | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-102.txt) |
 | SRC-103 | Kết quả tìm kiếm công khai của YouTube cho 11 truy vấn về chiến tranh Việt Nam và video ngủ chủ đề chiến tranh — https://www.youtube.com/results | Số đo của trợ lý | Đo 2026-11-03; [bản lưu](Evidence/SRC-103.txt) |
 | SRC-104 | 17 U.S. Code § 105 (Cornell LII) — https://www.law.cornell.edu/uscode/text/17/105 : tác phẩm của chính phủ Mỹ không được bảo hộ bản quyền theo luật này | Văn bản luật | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-104.txt) |
+| SRC-105 | WHO, "Social connection linked to improved health and reduced risk of early death", 30/6/2025 — https://www.who.int/news/item/30-06-2025-social-connection-linked-to-improved-heath-and-reduced-risk-of-early-death : 1 trên 6 người cô đơn; khoảng 871.000 ca tử vong mỗi năm | Tổ chức quốc tế | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-105.txt) |
+| SRC-106 | Pew Research Center, "How Americans View AI and Its Impact on People and Society", 15/9/2025 — https://www.pewresearch.org/wp-content/uploads/sites/20/2025/09/PS_2025.9.15_AI-and-its-impact_report.pdf : 50% lo nhiều hơn hào hứng (37% năm 2021) | Khảo sát | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-106.txt) |
+| SRC-107 | APS, "Those Were the Days: Counteracting Loneliness with Nostalgia" (tóm tắt Zhou và cộng sự 2008, *Psychological Science*) — https://www.psychologicalscience.org/news/releases/those-were-the-days-counteracting-loneliness-with-nostalgia.html | Thông cáo của hội khoa học về một nghiên cứu | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-107.txt) |
+| SRC-108 | Wikipedia "Uses and gratifications theory" — https://en.wikipedia.org/wiki/Uses_and_gratifications_theory | Tổng hợp | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-108.txt) |
+| SRC-109 | Wikipedia "Self-determination theory" — https://en.wikipedia.org/wiki/Self-determination_theory | Tổng hợp | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-109.txt) |
+| SRC-110 | Kết quả tìm kiếm công khai của YouTube cho 18 truy vấn về 6 chủ đề thiết kế từ nhu cầu — https://www.youtube.com/results | Số đo của trợ lý | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-110.txt) |
 | SRC-74 | Podcastor, "How to Start a True Crime YouTube Channel" — https://podcastor.ai/blog/how-to-start-a-true-crime-youtube-channel | Hướng dẫn của công ty bán công cụ (Assumption) | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-74.txt); nguồn an toàn hơn và cảnh báo AP, Reuters |
 
 ## 8. Case studies (Hồ sơ tình huống thực chiến)

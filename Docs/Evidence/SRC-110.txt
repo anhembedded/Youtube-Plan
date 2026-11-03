@@ -1,0 +1,308 @@
+URL: https://www.youtube.com/results?hl=en&gl=US&search_query=<query>
+Retrieved: 2026-11-03
+Note: 18 truy vấn cho 6 chủ đề thiết kế từ nhu cầu (3 truy vấn mỗi chủ đề); công cụ .github/scripts/youtube_search.py; kết quả bị cá nhân hóa.
+Truy vấn:
+daily life in old Vietnam village 1930s
+what life was like in old Hanoi
+nostalgic history of everyday life in Asia
+historical letters read aloud
+diary of an ordinary person in history read aloud
+letters from Vietnam 1800s
+AI explained calmly for beginners
+AI anxiety explained
+how to not fear AI explained simply
+Vietnamese traditions explained in English
+Vietnamese culture for second generation
+Vietnamese customs and their meaning
+vanished jobs of old Vietnam
+forgotten trades of old China
+lost professions history Asia
+true stories of kindness in history
+heartwarming true stories history
+small acts of kindness history documentary
+---
+query	rank	title	length	channel	views	published	id
+daily life in old Vietnam village 1930s	1	Vietnam 1990–1993 | Rare Historical Footage of Everyday Life in Vietnam – A Journey Back in Time	7:03	chipchip	85 views	13h ago	DNNo30KnYPQ
+daily life in old Vietnam village 1930s	2	30 Years Together in a Small Riverside Home: Their Simple Life on a Rainy Day	22:26	Vietnam Daily	439,440 views	3mo ago	lknygX9O5OE
+daily life in old Vietnam village 1930s	3	Life in Vietnam's Bronze Village: A Glimpse into the Past	4:41	The Quiet Countryside	2 views	3w ago	NWbI24VR2hU
+daily life in old Vietnam village 1930s	4	Rural Vietnam in the 1990s 🇻🇳 | A Peaceful Life Before Modern Times	2:19	Old Vietnam Memories	12 views	2w ago	KclPX0DFZ9I
+daily life in old Vietnam village 1930s	5	50 Years of River Fishing: Catching Fish with a Unique Tool & Cooking on a Floating Home	1:03:14	Vietnam Daily	20,451 views	17h ago	ylvcjj9pxCw
+daily life in old Vietnam village 1930s	6	Wonders of Vietnam | Is Village Life in Vietnam Totally Different From Cities? | Travel Documentary	3:45:02	Go Trail	520,884 views	7mo ago	ljVC2zVaQps
+daily life in old Vietnam village 1930s	7	I Took You Inside a Real Vietnamese Village Home	20:54	Hung Life in Vietnam	6,380 views	2mo ago	_mvDOmhYrao
+daily life in old Vietnam village 1930s	8	Life in a  Vietnam Village	1:13	Vietnam Village Life	6,903 views	2y ago	e6VhHfHMi-U
+daily life in old Vietnam village 1930s	9	Daily Life in Communist Vietnam (1990)	1:18:09	Frontline by ITN	453,579 views	3y ago	GPosAvaM4R8
+daily life in old Vietnam village 1930s	10	What Life in a Real Vietnam Village Is REALLY Like	18:44	Ther in Vietnam	7,343 views	2mo ago	kZKPRqcrQXI
+daily life in old Vietnam village 1930s	11	Living Alone and Unemployed in Rural Vietnam | Life at 23 in a Vietnamese Village.	11:45	Hung's Rural Life	767 views	9d ago	FIggkD0wphc
+daily life in old Vietnam village 1930s	12	Leaving the City Behind… A Special Visit to My Grandma in Rural Vietnam	15:18	Thuy - Mountains Girl in Ha Noi 🇻🇳 and Hia's Chronicles • VN	23,550 views	2d ago	EV6rFUk-yuQ
+daily life in old Vietnam village 1930s	13	1960s North Vietnam, Life in Towns, Color Footage | Kinolibrary	1:12	Kinolibrary	43,836 views	8y ago	KZnH5waWokI
+daily life in old Vietnam village 1930s	14	Vietnamese Village Life 🇻🇳 | How People Really Live in Rural Vietnam	23:34	Real Life in Vietnam	1,421 views	2mo ago	0yfDi3cKeko
+daily life in old Vietnam village 1930s	15	Realistic daily life in an ordinary VietNam village - A "SPECIAL" day for Vietnamese people 	10:07	Viiin_VN	386 views	3mo ago	q-kj8lSFvmU
+what life was like in old Hanoi	1	What Living in Hanoi Actually Feels Like	6:57	Hal On Earth 	30,631 views	11mo ago	QbVBXd6fgDs
+what life was like in old Hanoi	2	Hanoi, Vietnam – Old Quarter at 8AM | Local Morning Life • Walking Tour 4K HDR	23:00	Japan By Foot 4K	76 views	10d ago	x15SKojXXbE
+what life was like in old Hanoi	3	Inside Hanoi’s Hidden Old Quarter Life 🇻🇳	8:12	Across Vietnam	279 views	7mo ago	QI2c3aUGf3c
+what life was like in old Hanoi	4	Hanoi Old Quarter || What They Don’t Tell You About Vietnam’s Timeless Heart #traveltips #vietnam	21:07	VIETNAM Travel Tip & Guides	22,413 views	1y ago	Pts560fmSVg
+what life was like in old Hanoi	5	Daily Life in Communist Vietnam (1990)	1:18:09	Frontline by ITN	453,579 views	3y ago	GPosAvaM4R8
+what life was like in old Hanoi	6	Living in Hanoi for $800 | Real Expat Life	22:39	Nomad Nest	34,360 views	8mo ago	TbQm2O3Ps2o
+what life was like in old Hanoi	7	Hanoi Autumn Evening Walk: Street Food, Local Life & Iconic Alleyways at 26°C in Old Quarter	49:33	Wander Vietnam	3,034 views	3w ago	7MEmKUcUmMI
+what life was like in old Hanoi	8	Explore the Vibrant City Life of Hanoi Old Quarter 🇻🇳 | Real Local Life | 4K Walking Tour	43:56	Walk Hanoi 4K	7,197 views	3mo ago	KBsTR9PFG7k
+what life was like in old Hanoi	9	This Side of Hanoi Old Quarter Only Awakes After Midnight | Experience Vietnam Nightlife 2026	30:59	Travel in Ha Noi	1,999 views	1mo ago	azbDLXMhUsA
+what life was like in old Hanoi	10	What Life Is Really Like on the Outskirts of Hanoi 🇻🇳 | Visiting My Coworker’s Home	27:01	Thu's Life	123,131 views	2mo ago	lhEgZoN8CT0
+what life was like in old Hanoi	11	We Asks Expats in Hanoi What It's Like to Live in Vietnam (Cost of living & Biggest Culture Shocks)	21:16	UNSTUK with Mac & Keen 	7,890 views	1y ago	fEiFud8sYo0
+what life was like in old Hanoi	12	Hanoi Old Quarter 🇻🇳 Between Local Life and Tourist Streets	28:58	Social Samy Walks	4,725 views	13d ago	Zze3ZW9aK3g
+what life was like in old Hanoi	13	WHAT IS HANOI REALLY LIKE? | Low-Income Life in Hanoi	33:20	Ruby Life VN	1,029 views	1mo ago	XS0I3ZvcoR8
+what life was like in old Hanoi	14	Explore Hanoi After Dark | What the Old Quarter Feels Like at Night | Street Life & City Lights	30:38	Real Vietnam	1,816 views	1mo ago	OGjb3kXSmh0
+what life was like in old Hanoi	15	Vietnam Life I Exploring the old quarter of Hanoi	6:58	Insight	13,151 views	5y ago	fpJWTOL-JSI
+what life was like in old Hanoi	16	Inside Hidden Hanoi 🇻🇳 | Traditional Pho, Banh Cuon & Local Breakfast in Ha Yen Quyet Village at 7AM	59:53	Wander Vietnam	19,616 views	3w ago	oIzR_ytvSa0
+what life was like in old Hanoi	17	Hanoi Old Quarter Market: A Simple Life, and Never Alone	26:34	Hanoi Notebook	258 views	3d ago	ijB-Il2nBH4
+what life was like in old Hanoi	18	Is Hanoi's Old Quarter REALLY the Most CHAOTIC Place on Earth?	45:54	The Dufresnes	3,737 views	8mo ago	qlxF04NZ7Xc
+what life was like in old Hanoi	19	1st Time in Hanoi Vietnam 🇻🇳 the Good and the Bad	42:57	Travel Escapes	353,276 views	11mo ago	07l8I29wxjg
+what life was like in old Hanoi	20	MOST UNIQUE Vietnamese Street food in Hanoi's Old Quarter + Hanoi Night Life	15:52	Best Ever Food Review Show	3,048,268 views	9y ago	unTGXgUBbuQ
+nostalgic history of everyday life in Asia	1	The ENTIRE History of China | Ancient to Modern (4K Documentary)	2:50:46	Beginning To Now	1,864,899 views	1y ago	i_G7pd5eHSo
+nostalgic history of everyday life in Asia	2	The Entire History of Japan	21:36	This Is History	3,224,228 views	2y ago	sM34lfjEos4
+nostalgic history of everyday life in Asia	3	AI Reconstructed: Life in Ancient Japan | One Day of Peasant, Samurai and Noble	15:20	Ancient Daily Life	4,998 views	10mo ago	PPOE86W344Y
+nostalgic history of everyday life in Asia	4	Living in INDIA | Real Daily Life of 1.4 Billion People You Won't Believe | 4K Travel Documentary	3:11:38	Hidden Compass	7,813 views	1d ago	UDwmbGpV0Ig
+nostalgic history of everyday life in Asia	5	The Real Impact of the Silk Road | Extra Long Historical Documentary	2:31:47	Get.factual	2,113,689 views	1y ago	btIE9F0byNs
+nostalgic history of everyday life in Asia	6	Lost Films Reveal Everyday Life in Early 20th Century China	47:23	Silk Road - Asian History Documentaries	1,414 views	6mo ago	u81Ey6mnUT0
+nostalgic history of everyday life in Asia	7	Can traditions survive the modern world? | Real Stories from Southeast Asia	15:00	DW History and Culture	1,647 views	4mo ago	gVCH9dZCd4s
+nostalgic history of everyday life in Asia	8	The ENTIRE Story of the Silk Road | Ancient Trade Routes Across Asia | Ancient History	2:37:01	Bedtime & Historian 	262,094 views	5mo ago	31Fjc0XOPxs
+nostalgic history of everyday life in Asia	9	The History of Malaysia (Ancient to Modern) | A Calm & Relaxing Documentary	1:34:47	Relaxing Asian History	423 views	3mo ago	vb57pK_8T3w
+nostalgic history of everyday life in Asia	10	The Lost World Of Qing China Captured On Film	47:23	Silk Road - Asian History Documentaries	809,573 views	2y ago	P5rE1_RIt8c
+nostalgic history of everyday life in Asia	11	Truth About Living in Japan No One Talks About	36:02	Map Pack	1,636,088 views	1y ago	9UDES7pw9dM
+nostalgic history of everyday life in Asia	12	Daily Life in Ancient China The Farmer’s World | Boring History for Sleep	2:20:50	The Sleepy Archive	261 views	1y ago	DP9h8veM42g
+historical letters read aloud	1	Olivia Colman reads a hilarious seventeenth century letter from a wife to her husband	6:03	Letters Live	1,051,289 views	3y ago	4pIrkEsh7Vo
+historical letters read aloud	2	Benedict Cumberbatch reads a hilarious letter of apology to a hotel	8:05	Letters Live	2,647,258 views	3y ago	ZXusaBNctC8
+historical letters read aloud	3	Matt Berry and Peter Capaldi read a FIERY letter exchange	3:53	Letters Live	1,663,321 views	3y ago	oW8OlXkjVHs
+historical letters read aloud	4	Letters from Victorian Pioneers by VARIOUS read by Various Part 1/2 | Full Audio Book	7:07:05	LibriVox Audiobooks	724 views	6y ago	gQlIOfUpCWg
+historical letters read aloud	5	Olivia Colman + Adrian Edmondson read letters between Sultan Mehmed IV and the Zaporozhian Cossacks	3:57	Letters Live	372,888 views	5y ago	ACQiwLcFbLk
+historical letters read aloud	6	Taika Waititi reads a hilarious letter about a speeding ticket	7:28	Letters Live	3,665,676 views	4y ago	yRUtyCzfuI0
+historical letters read aloud	7	Civil War Letters at the Huntington Park Library Part 5	0:23	BroadcasterGamer	3 views	2y ago	BeoCGcmyayQ
+historical letters read aloud	8	Laurence Fishburne reads a former slave's incredible letter to his old master	6:30	Letters Live	2,681,489 views	2y ago	evi_i7R0SFQ
+historical letters read aloud	9	Chiwetel Ejiofor reads possibly the funniest letter of recommendation ever	4:22	Letters Live	806,449 views	2y ago	9P0ePOlBsDA
+historical letters read aloud	10	A WW1 Soldier’s Tragic Letter Brought to Life (1916)	3:42	History in Motion	16,165 views	1y ago	Lj8T-lmkutc
+historical letters read aloud	11	Peter Capaldi reads a letter from WW1 Captain Reginald John Armes to his wife	11:40	Letters Live	441,422 views	6y ago	ZQgR1h2Rogg
+historical letters read aloud	12	Benedict Cumberbatch reads a beautiful love letter	7:07	Letters Live and VIVOBAREFOOT	142,318 views	6mo ago	VWB-OJfZycs
+historical letters read aloud	13	Peter Dinklage reads a very funny letter in defence of beavers	4:34	Letters Live	909,815 views	2y ago	dl3xNpeOkE0
+historical letters read aloud	14	First Year Letters by Julie Danneberg	10:41	Susan Farrar	4,861 views	4y ago	3L1EHvkzVPw
+historical letters read aloud	15	Abigail Adams: "Remember the Ladies" (1776) #Shorts	0:19	The Letters We Kept	111 views	4mo ago	MeqaDUX0Kfs
+historical letters read aloud	16	Found Letter Near a Wagon Train | Civil War Letter	0:36	Nocktern	490 views	7mo ago	aMylD85AmX0
+historical letters read aloud	17	Olivia Colman reads a letter from Queen Elizabeth, the Queen Mother	5:11	Letters Live	1,856,488 views	5y ago	5jHTOInw6KQ
+historical letters read aloud	18	Marisa Abela reads Vita Sackville-West’s love letter to Virginia Woolf	2:00	Letters Live	58,998 views	1y ago	b-lKULpl5-o
+historical letters read aloud	19	Read Aloud Project - English Book A 2.2, p. 81, ex. 5, History Letters	2:16	America House Moldova	195 views	4y ago	t4N9TOzTO98
+historical letters read aloud	20	Kit Harington reads a love letter written by poet John Berryman	4:38	Letters Live	70,721 views	3y ago	yoUSfl4ML-A
+diary of an ordinary person in history read aloud	1	History Read Aloud for Kids | Animated Kids Books | Vooks Narrated Storybooks	9:19	Vooks - Stories and Read Alouds for Kids	166,884 views	2y ago	IWBom1SZGE8
+diary of an ordinary person in history read aloud	2	I Am Jane Goodall | Ordinary People Change The World | Kids Book Read Aloud	12:51	ReadwithE	1,131 views	7mo ago	jxUJ83IJb2g
+diary of an ordinary person in history read aloud	3	I am Simone Biles 🏅🤸🏾‍♀️- Ordinary People Change the World | AR book 3.4 | Read Aloud 	25:22	Marci Chavalas	699 views	6mo ago	xhYWWA0AX5k
+diary of an ordinary person in history read aloud	4	I am Anne Frank	15:18	Library of Rochambeaux	9,801 views	3y ago	KeHNoM_goq4
+diary of an ordinary person in history read aloud	5	📚 Kids Book Read Aloud: ORDINARY MARY'S EXTRAORDINARY DEED by Emily Pearson and Fumi Kosaka	11:29	StoryTime at Awnie's House	253,510 views	5y ago	-5ou2QWVpEk
+diary of an ordinary person in history read aloud	6	The Diary a Victorian Lady Kept Hidden From Everyone	1:05:26	Stoic Arden | The Quiet Discipline	849 views	4mo ago	1J0cJilQe9Y
+diary of an ordinary person in history read aloud	7	The ENTIRE History of Ordinary People (12,000 Years in 8 Minutes)	8:27	The Peasant’s Chronicle 	4 views	7d ago	H2VLGUeppXw
+diary of an ordinary person in history read aloud	8	Christopher R  Browning Ordinary Men audiobook	9:26:47	Dad's Amazing Adventures	223,919 views	7y ago	d6-BHbEPaI8
+diary of an ordinary person in history read aloud	9	I am Superman	14:06	Library of Rochambeaux	16,003 views	3y ago	-9y6DHiuGf4
+diary of an ordinary person in history read aloud	10	She Leaves Her Toxic Family and Moves in With the Husband Who Hates Her	9:29:30	Kanao Recapz	24,056 views	2d ago	jSCfrqLdNtg
+letters from Vietnam 1800s	1	Dear America Letters Home From Vietnam 1987	1:22:01	Cam Air Robotics	4,114 views	7y ago	3jp8JbK_4i4
+letters from Vietnam 1800s	2	QUERIDA AMÉRICA: CARTAS DO VIETNÃ - Dear America: Letters Home from Vietnam [1987] (Legendado PT-BR)	1:25:37	Joabe	12,597 views	4y ago	xNN64ae0yco
+letters from Vietnam 1800s	3	Letters from Vietnam - 1956 Directed by Helena Lemanska	58:58	Vũ Tăng Sơn	2,153 views	1y ago	CST4YBEELVE
+letters from Vietnam 1800s	4	"Letters from Vietnam"/"Những cánh thư từ Việt Nam"-phim tài liệu Ba Lan, Helena Lemanska làm(1956)	58:59	Bruhbro	1,385 views	11mo ago	CFe0YrrxAPI
+letters from Vietnam 1800s	5	Dear America: Letters Home From Vietnam - Willam R Stocks.wmv	3:37	The Record Selector	42,975 views	14y ago	CPkBWD_cDjM
+letters from Vietnam 1800s	6	Dear America  Letters Home from Vietnam (part 1 8)	10:00	royalfool1195	191,563 views	15y ago	AMwy9SLhaD4
+letters from Vietnam 1800s	7	Dear America, Letters from Vietnam 004	11:34	USSEatonDD510	113,036 views	15y ago	8yhXKD1_N7M
+letters from Vietnam 1800s	8	Michael J. Fox voice on 'Dear America: Letters From Viatnam' (1987)	1:09	Catthy Bràndão	223 views	2y ago	-bVv_KUkgPY
+letters from Vietnam 1800s	9	Scene from ‘Letters Home From Vietnam’ ~ Gimme Shelter Rolling Stones	2:04	VASSdesign	56,081 views	6y ago	Bwm464qyHcE
+letters from Vietnam 1800s	10	Dear America  Letters Home from Vietnam part 6 8	10:00	royalfool1195	35,536 views	15y ago	xRmg_sHxhhQ
+letters from Vietnam 1800s	11	Dear America, Letters from Vietnam 001	12:39	USSEatonDD510	150,776 views	15y ago	-5TK7YWqNMQ
+letters from Vietnam 1800s	12	Letters from Vietnam: Northern I Corps, 1970	4:18	Stuff of Life - War & Life Project	1,564 views	5y ago	8XuPW75uo1I
+letters from Vietnam 1800s	13	letters from Hell the Vietnam war	44:37	Vietnam War: Frag Out Files	220 views	1y ago	_9adoFUKw8c
+letters from Vietnam 1800s	14	Dear America Letters Home from Vietnam 1987 - Fortunate Son	2:11	asian577	857 views	3y ago	PZQlHboZzuc
+letters from Vietnam 1800s	15	He Died in Vietnam in 1969. His Letters Came Home 43 Years Later	14:43	Letters Home	2 views	3d ago	LXoiJLgV5Us
+letters from Vietnam 1800s	16	A Final Letter Home | Vietnam Navy Cross Recipient	1:55	Marines	6,220 views	8y ago	nxOjfTnoscQ
+letters from Vietnam 1800s	17	Dear America: Letters Home from Vietnam, Clip 08	4:45	LRHSSocialStudies	11,262 views	14y ago	_AtDnXQeVlI
+letters from Vietnam 1800s	18	Voices of Vietnam War: "I am going to try to tell you what the war is like"	16:07	War in Color	12,997 views	2mo ago	B7Ygnm6fEXY
+AI explained calmly for beginners	1	AI Simply Explained In 12 Minutes	12:42	Future with Fawzi	317,095 views	1y ago	dx_Ruw8vufI
+AI explained calmly for beginners	2	SIMPLEST Explanation of How Artificial Intelligence Works? No Jargon | What is AI? How AI works?	26:19	Science Simplified 4 All	2,226,291 views	1y ago	m8o2GrbR3d8
+AI explained calmly for beginners	3	AI Basics for Beginners	1:00:44	codebasics	1,037,986 views	1y ago	VGFpV3Qj4as
+AI explained calmly for beginners	4	AI Simplified: 6 Concepts You Need to Know About Modern AI	8:49	IBM Technology	1,070,358 views	1mo ago	mUw27wG7uFA
+AI explained calmly for beginners	5	AI for Dummies: A Beginner’s Guide That Actually Makes Sense	5:29	ClickSmart AI	9,289 views	1y ago	OZGY57LUDcQ
+AI explained calmly for beginners	6	AI Fundamentals EXPLAINED in 10 Minutes	10:32	Tech AI Brain	1,275 views	1y ago	th8UJ-z6fzk
+AI explained calmly for beginners	7	How AI Actually Works, Explained in 16 Minutes	16:24	Minimalist Learner and Marvijo AI Software	175 views	4w ago	GWIJ6Y0_MQ8
+AI explained calmly for beginners	8	What is AI?	2:38	Common Sense Education	366,352 views	3y ago	b0KaGBOU4Ys
+AI explained calmly for beginners	9	AI, Machine Learning, Deep Learning and Generative AI Explained	10:01	IBM Technology	3,817,562 views	2y ago	qYNweeDHiyU
+AI explained calmly for beginners	10	Basics of AI — Beginner Tutorial	11:05	Lessons Unpacked	1 view	1d ago	MmS0suN3RG4
+AI explained calmly for beginners	11	AI Fundamentals for Beginners | Understand AI in Just 30 Minutes	29:46	Noro Insight	597 views	1y ago	2L8-2_txYk0
+AI explained calmly for beginners	12	What Is AI and How Does It Actually Work? | AI Explained for Beginners	2:43	AI Pulse	5 views	1d ago	fwMaE8CQ_wo
+AI explained calmly for beginners	13	Google AI Explained: The Complete Beginner’s Guide (2026) Master Google AI in 15 Minutes 	9:41	Zebas Corner	1,384 views	2mo ago	xC2RU-2Bkt0
+AI explained calmly for beginners	14	Literally Everything About Artificial Intelligence Explained Slowly (For Sleep)	2:06:53	Roki Explains	95,887 views	4mo ago	De2t1tDQ8AE
+AI explained calmly for beginners	15	What is Artificial Intelligence? | Artificial Intelligence In 5 Minutes | AI Explained | Simplilearn	4:45	Simplilearn	509,640 views	3y ago	uMzUB89uSxU
+AI explained calmly for beginners	16	AI Explained in Minutes — The Easiest Guide for Beginners!	2:31	Cloveron Tech News	273 views	2w ago	zcPEsq7yM_U
+AI explained calmly for beginners	17	Understanding AI: The Basics of Artificial Intelligence	6:46	WhiteboardDoodles	27,924 views	2y ago	cNvxNOMLS7I
+AI explained calmly for beginners	18	AI Basics Explained in Simple Words | Complete Beginner's Guide to AI	23:02	How Azure Works	299 views	2mo ago	-sdrDkE1TSg
+AI explained calmly for beginners	19	AI Automation: Complete Beginners Guide	7:56	The AI Advantage	450,220 views	3y ago	KSOxkhWs2Ic
+AI anxiety explained	1	How to navigate AI anxiety and doomsday fears	1:53	KREM 2 News	1,781 views	1mo ago	MGnruAAU3PI
+AI anxiety explained	2	Anxiety over an AI apocalypse mounting: How to cut through the fear.	1:58	WRAL	1,437 views	1mo ago	X-QHYqAa068
+AI anxiety explained	3	Coping with Technology Overload: Understanding AI Anxiety	2:59	Homewood Health	1,330 views	10mo ago	k_-8FEGkoXY
+AI anxiety explained	4	How to deal with AI anxiety	2:07	KTVN 2 News Nevada	252 views	3w ago	vs-lbTa-fGQ
+AI anxiety explained	5	The Hidden Psychology of AI: What It Teaches Us About Anxiety | Dr. Jud Brewer	53:52	Dr. Elisha Goldstein	1,072 views	11mo ago	VkBrWDg2gWo
+AI anxiety explained	6	How I deal with AI anxiety	20:49	Brett Codes	18,640 views	1mo ago	5S31Jkm1-js
+AI anxiety explained	7	Psychiatrist’s AI Warning	10:10	Doctor Robert	231 views	10mo ago	__ov59MNssw
+AI anxiety explained	8	Let's Talk About AI & Mental Health	0:53	HealthyGamerGG	86,532 views	3y ago	EOzD0Khshhc
+AI anxiety explained	9	What ChatGPT Does To An Anxious Brain | A Psychologist Explains	10:51	Dr. Tab Shamsi	738 views	2mo ago	HH8z7DxtzcI
+AI anxiety explained	10	How I Deal With AI Anxiety (3 Fears, 4 Practices That Help)	16:27	AbcSupplyChain and Edouard Thieuleux	1,758 views	1mo ago	NbOofBpY9no
+AI anxiety explained	11	AI anxiety: Two psychologists talk about how to cope with being replaced by AI. #anxiety #ai	33:13	Turning Toward	591 views	7mo ago	12WVn2-rKdI
+AI anxiety explained	12	How I Cured My AI Anxiety in 6 Simple Steps (and so can you)	24:13	Thought Couture	6,378 views	1y ago	pYbAo-EePe4
+AI anxiety explained	13	How Deal With AI Anxiety & Use AI For Mental Health	4:47	Bayside Psychotherapy	270 views	1y ago	P5OGXxlaFHc
+AI anxiety explained	14	Two thirds of Brits experience health anxiety - is AI making it worse? | ITV News	3:45	ITV News	2,150 views	9mo ago	TzppGudnKHI
+AI anxiety explained	15	AI and Anxiety: What Helps, What Hurts & What You Should Know Webinar	57:47	ADAA_Anxiety	1,211 views	3mo ago	LAE7WdND3uQ
+AI anxiety explained	16	AI chatbots are creating mental health issues	2:06	KTLA 5	2,622 views	9mo ago	DfqW9XogAEo
+AI anxiety explained	17	Do You Have AI Anxiety?	7:34	Therapy Tips	2,018 views	1y ago	ENMmmZcPys0
+AI anxiety explained	18	got AI anxiety? Do this RIGHT NOW!	23:38	NetworkChuck	197,437 views	1y ago	3BXE0e3QZ4U
+AI anxiety explained	19	Whats scary about AI Therapy ft @TheDiaryOfACEO	1:58	HealthyGamerGG	307,152 views	1y ago	3iM3hbKvKLU
+AI anxiety explained	20	Coping with AI Anxiety: Leverage the Tool or Be Left Behind	6:14	Walter J. Matweychuk, PhD	516 views	8mo ago	LEHfXmeGC3U
+how to not fear AI explained simply	1	How Not to Fear AI | Thilo Stadelmann | TEDxZHAW	18:17	TEDx Talks	4,826 views	1y ago	deVbP-hViMQ
+how to not fear AI explained simply	2	Why you should NOT fear A.I.	0:16	GaryVee	23,461 views	3y ago	p6QudHe8-tU
+how to not fear AI explained simply	3	Why I do not fear Artificial Intelligence | Carl Henrik Ek | TEDxKTH	15:59	TEDx Talks	17,458 views	10y ago	g2FiOz9FlTc
+how to not fear AI explained simply	4	How to Stop Fear	0:51	Sadhguru	1,288,659 views	2y ago	8g-yp5w8Zp8
+how to not fear AI explained simply	5	Why You Shouldn't Fear AI | Tom Grilk | TEDxBoston	10:40	TEDx Talks	1,038 views	3mo ago	2JBCNnCvrnY
+how to not fear AI explained simply	6	Give me 22 Minutes - I'll Delete Your Fear of AI	22:31	Second Nature	1,107 views	1y ago	S_rfVZlYGDg
+how to not fear AI explained simply	7	Don’t Panic: A Guide to Artificial Intelligence	1:01:51	Isaac Arthur	52,110 views	5mo ago	V5zSFToG7eg
+how to not fear AI explained simply	8	Don't fear superintelligent AI | Grady Booch	10:21	TED	274,436 views	9y ago	z0HsPBKfhoI
+how to not fear AI explained simply	9	How to Stop AI from Killing Your Critical Thinking | Advait Sarkar | TED	14:55	TED	828,792 views	10mo ago	3lPnN8omdPA
+how to not fear AI explained simply	10	AI Explained Simply: How It Learns, Where It Fails and Should We Fear It?	3:55	AI Explained	6 views	8d ago	4PFlYngHy7w
+how to not fear AI explained simply	11	The Real Danger of AI Explained	2:49	Sam Harris	867,727 views	11mo ago	4DbmG25Ynyk
+how to not fear AI explained simply	12	#1 Best SIMPLE Technique to Overcome Fear & Anxiety Quickly	8:03	Tony Robbins	535,298 views	2y ago	Q2sixA1vPKk
+how to not fear AI explained simply	13	AI Is Dangerous, but Not for the Reasons You Think | Sasha Luccioni | TED	10:19	TED	2,137,435 views	2y ago	eXdVDhOGqoE
+how to not fear AI explained simply	14	Anxiety over an AI apocalypse mounting: How to cut through the fear.	1:58	WRAL	1,437 views	1mo ago	X-QHYqAa068
+how to not fear AI explained simply	15	"This terrifies me" - OpenAI CEO on his 3 greatest fears of AI	5:31	LiveNOW from FOX	202,950 views	1y ago	guZ-ZPfjqu0
+how to not fear AI explained simply	16	Give me 58 seconds… I’ll DELETE the fear of AI replacing you	0:58	James Blue	17,230 views	8mo ago	3JSq1uHiuM8
+how to not fear AI explained simply	17	The Maths Behind AI, Explained Simply (No Fear) | AI Engineer From Zero #2	18:35	AI Builds It	12 views	6d ago	fd4pdBotNJY
+how to not fear AI explained simply	18	SIMPLEST Explanation of How Artificial Intelligence Works? No Jargon | What is AI? How AI works?	26:19	Science Simplified 4 All	2,226,291 views	1y ago	m8o2GrbR3d8
+how to not fear AI explained simply	19	AI Simplified: 6 Concepts You Need to Know About Modern AI	8:49	IBM Technology	1,070,358 views	1mo ago	mUw27wG7uFA
+how to not fear AI explained simply	20	Facing Fear With Courage	1:01	Tony Robbins	333,507 views	3y ago	5aMmkSI0uoM
+Vietnamese traditions explained in English	1	Q&A: Vietnamese Culture 101 (Tipping in Vietnam, Drinking Culture, Why no shoes in the house?)	12:29	What The Pho 	151,901 views	5y ago	2Q18LaHAkNo
+Vietnamese traditions explained in English	2	Inside Vietnamese Culture: 4,000 Years of Tradition and Identity	12:25	Custom Asia Travel	10,185 views	1y ago	M3ic2OZf-sI
+Vietnamese traditions explained in English	3	Vietnam Explained in 19 Minutes | History, Geography, Culture	19:14	Opentiera	49,519 views	1y ago	wW-3PwDQ_vE
+Vietnamese traditions explained in English	4	Vietnam Culture | Fun Facts About Vietnam	6:08	Learn English by Pocket Passport	36,956 views	2y ago	A2ffdGmf1FM
+Vietnamese traditions explained in English	5	Vietnam Explained in 10 Minutes (History, Food, and Culture)	10:46	Opentiera	10,868 views	2y ago	Q2lePRaFv_A
+Vietnamese traditions explained in English	6	TET HOLIDAY EXPLAINED: The Beautiful Story of Vietnamese Lunar New Year (Easy English)	5:03	Easy Job English	7,076 views	10mo ago	wobCph9ijwI
+Vietnamese traditions explained in English	7	Vietnamese Culture & Traditions You Should Know	1:42	eVisa eTravel	116 views	10mo ago	hBOUyBZNP58
+Vietnamese traditions explained in English	8	History of Vietnam explained in 8 minutes (All Vietnamese dynasties)	8:10	Epimetheus	2,814,533 views	8y ago	u8R9MtM42P8
+Vietnamese traditions explained in English	9	Vietnamese Wedding Traditions Explained	2:02	Soul of Vietnam	463 views	1y ago	pBSQlqV6o4c
+Vietnamese traditions explained in English	10	VIETNAM: 4000 Years Of Culture And Growth | Full Documentary	58:52	GLOBAL DOCUMENTARY - Discovery Travel	532,209 views	10mo ago	YWpOajANenM
+Vietnamese traditions explained in English	11	Vietnam Culture | Fun Facts About Vietnam || 🔴🟡Learn English Through Story Level 3 || Graded Reader🎧	25:06	Lento English	11,379 views	1y ago	TccGtp15Tgk
+Vietnamese traditions explained in English	12	The 2000 Year History of the Vietnamese Ao Dai	6:01	Vietcetera	171,552 views	8y ago	EUcmb3NHOlM
+Vietnamese traditions explained in English	13	Vietnamese Traditional Wedding | 1,000 Years of Wedding Traditions & Customs	10:20	Custom Asia Travel	1,042 views	4mo ago	Fkgzgbb71bM
+Vietnamese traditions explained in English	14	Exploring Vietnamese Traditions: A Cultural Journey (3 Minutes)	2:41	Best Travel Places	379 views	1y ago	DWeCoEEqDuQ
+Vietnamese traditions explained in English	15	Understanding Vietnamese Marriage Culture: Traditions Every Foreigner Should Know	3:43	BEFORE YOU VISIT	3,974 views	8mo ago	ls6PhWtBOag
+Vietnamese traditions explained in English	16	The Entire History of Vietnam (FULL Documentary)	19:03	Historify	21,326 views	10mo ago	_2K_xAymQWg
+Vietnamese traditions explained in English	17	Vietnamese Culture & Traditions You Should Know Before You Go!	1:38	Sao La Vietnam Tours	1,343 views	1y ago	-rLq_2UFViA
+Vietnamese traditions explained in English	18	Every Major Vietnamese Tradition And Custom Explained	14:44	Knowone	1,284 views	6mo ago	-DueSsQfHrk
+Vietnamese traditions explained in English	19	Vietnamese weddings explained - Part 1 🇻🇳	1:27	XO Tours	15,950 views	2y ago	EE5iy5I6Wso
+Vietnamese traditions explained in English	20	Vietnamese weddings explained - Part 2	1:27	XO Tours	5,438 views	2y ago	2Xl9iQUioCQ
+Vietnamese culture for second generation	1	#15 "Việt Kiều" | What do the second-generation think about Vietnam? ft. An	48:18	Radio95z	39 views	5y ago	ST7IeulyvbQ
+Vietnamese culture for second generation	2	Preserving Vietnamese culture far from home | Vietnam Today	3:00	Vietnam Today	393 views	8h ago	VnvlzLQJ6eg
+Vietnamese culture for second generation	3	Ties to Vietnam - 1st, 2nd, & 1.5 Generation Perspectives	12:52	Dyana Tran	20 views	6y ago	cMtR7JSGV7Y
+Vietnamese culture for second generation	4	Exploring Vietnamese Culture And Traditions #vietnam	1:42	GVC - Global Travel Assistance	4,092 views	10mo ago	ofZt-72Nye4
+Vietnamese culture for second generation	5	Inside Vietnamese Culture: 4,000 Years of Tradition and Identity	12:25	Custom Asia Travel	10,185 views	1y ago	M3ic2OZf-sI
+Vietnamese culture for second generation	6	Vietnam Culture | Fun Facts About Vietnam	6:08	Learn English by Pocket Passport	36,956 views	2y ago	A2ffdGmf1FM
+Vietnamese culture for second generation	7	Untold complexities between 1st and 2nd generation immigrants | Cindy Tran | TEDxSouthlake	20:59	TEDx Talks	8,165 views	2y ago	Gx-aDQZJONI
+Vietnamese culture for second generation	8	HOME: Diverse Identities in Vietnam (2025) | Dance Documentary	9:28	I am Việt Kiều	371 views	10mo ago	o10oNC0wdSc
+Vietnamese culture for second generation	9	Debunking Stereotypes about Vietnam	19:40	Uyen Ninh	303,554 views	2y ago	gK-NrHxS-5A
+Vietnamese culture for second generation	10	Vietnam Explained in 19 Minutes | History, Geography, Culture	19:14	Opentiera	49,519 views	1y ago	wW-3PwDQ_vE
+Vietnamese culture for second generation	11	The Clear History of Viet People	28:40	The Art of Being Human	19,398 views	10mo ago	gjP_TIu74Qs
+Vietnamese culture for second generation	12	Second Vietnamese Generation in Vietnam	45:22	Dota Vn	187 views	11y ago	s13dTEkA1Mg
+Vietnamese culture for second generation	13	Q&A: Vietnamese Culture 101 (Tipping in Vietnam, Drinking Culture, Why no shoes in the house?)	12:29	What The Pho 	151,901 views	5y ago	2Q18LaHAkNo
+Vietnamese culture for second generation	14	490 - Why Is A Ginger So Into The Vietnamese Culture? - Phuc Map & @littlesaigon.official	53:51	The Vietnamese with Kenneth Nguyen	1,030 views	6mo ago	iR3B1WSMPlk
+Vietnamese culture for second generation	15	VIETNAM: 4000 Years Of Culture And Growth | Full Documentary	58:52	GLOBAL DOCUMENTARY - Discovery Travel	532,209 views	10mo ago	YWpOajANenM
+Vietnamese culture for second generation	16	How 300,000 Vietnamese Built a Second Country Inside Canada	38:19	The Human Map	101,946 views	4mo ago	mSXWfXLRBfM
+Vietnamese culture for second generation	17	Vietnamese American community reflects on post-war migration	2:26	Al Jazeera English	6,288 views	1y ago	jKf9C-c4_9o
+Vietnamese culture for second generation	18	Are Vietnamese Genetically and Culturally Mixed?	14:07	NATION FACES	2,458 views	2mo ago	iLecdx9KD2g
+Vietnamese customs and their meaning	1	Q&A: Vietnamese Culture 101 (Tipping in Vietnam, Drinking Culture, Why no shoes in the house?)	12:29	What The Pho 	151,901 views	5y ago	2Q18LaHAkNo
+Vietnamese customs and their meaning	2	Vietnam Explained in 19 Minutes | History, Geography, Culture	19:14	Opentiera	49,519 views	1y ago	wW-3PwDQ_vE
+Vietnamese customs and their meaning	3	Inside Vietnamese Culture: 4,000 Years of Tradition and Identity	12:25	Custom Asia Travel	10,185 views	1y ago	M3ic2OZf-sI
+Vietnamese customs and their meaning	4	Vietnam Culture | Fun Facts About Vietnam	6:08	Learn English by Pocket Passport	36,956 views	2y ago	A2ffdGmf1FM
+Vietnamese customs and their meaning	5	Vietnamese weddings explained - Part 1 🇻🇳	1:27	XO Tours	15,950 views	2y ago	EE5iy5I6Wso
+Vietnamese customs and their meaning	6	Vietnam Explained in 10 Minutes (History, Food, and Culture)	10:46	Opentiera	10,868 views	2y ago	Q2lePRaFv_A
+Vietnamese customs and their meaning	7	Vietnamese weddings explained - Part 2	1:27	XO Tours	5,438 views	2y ago	2Xl9iQUioCQ
+Vietnamese customs and their meaning	8	Fascinating customs and traditions of Vietnam #exploreasia #vietnamculture #vietnam	2:39	Asia Illustrated	1,734 views	3y ago	HP2CSLzljV4
+Vietnamese customs and their meaning	9	Vietnamese Wedding Traditions Explained	2:02	Soul of Vietnam	463 views	1y ago	pBSQlqV6o4c
+Vietnamese customs and their meaning	10	[Briefly] Vietnam : Customs and Traditions of a Vibrant Culture	2:30	Briefly 	1,162 views	3y ago	ae5aY0sZ0_Q
+Vietnamese customs and their meaning	11	The Entire Vietnamese Wedding in 12 Minutes	12:45	Vietnam Decoded	130 views	2w ago	OEXXvajLnZI
+Vietnamese customs and their meaning	12	Vietnam for Kids | Culture, Animals & Geography	9:35	Archie and Beans World Adventures	45,992 views	2y ago	MwXzIqoPOrM
+Vietnamese customs and their meaning	13	Every Major Vietnamese Tradition And Custom Explained	14:44	Knowone	1,284 views	6mo ago	-DueSsQfHrk
+Vietnamese customs and their meaning	14	Exploring Vietnamese Culture And Traditions #vietnam	1:42	GVC - Global Travel Assistance	4,092 views	10mo ago	ofZt-72Nye4
+Vietnamese customs and their meaning	15	Understanding Vietnamese Marriage Culture: Traditions Every Foreigner Should Know	3:43	BEFORE YOU VISIT	3,974 views	8mo ago	ls6PhWtBOag
+Vietnamese customs and their meaning	16	VIETNAM: 4000 Years Of Culture And Growth | Full Documentary	58:52	GLOBAL DOCUMENTARY - Discovery Travel	532,209 views	10mo ago	YWpOajANenM
+Vietnamese customs and their meaning	17	Debunking Stereotypes about Vietnam	19:40	Uyen Ninh	303,568 views	2y ago	gK-NrHxS-5A
+Vietnamese customs and their meaning	18	🇻🇳 Exploring Vietnamese Culture: Insights on Etiquette, Gifts, and Social Norms	10:13	Iryna Bushmina	407 views	2y ago	9slyeAGiAxI
+Vietnamese customs and their meaning	19	Preserving Vietnamese culture far from home | Vietnam Today	3:00	Vietnam Today	393 views	8h ago	VnvlzLQJ6eg
+Vietnamese customs and their meaning	20	Vietnam Culture Guide: Festivals, Traditions & Customs You Need to Know!	8:01	CYK from Hanoi	191 views	1y ago	amcdQqi6-Jk
+vanished jobs of old Vietnam	1	I Lost My Job to AI in Vietnam... Now What?	20:02	Han Life 	32,788 views	1d ago	qIaoieoCS-c
+vanished jobs of old Vietnam	2	Old-time Jobs in Vietnam	3:03	Around The Planet	100 views	11y ago	gR8AdhqihuU
+vanished jobs of old Vietnam	3	I Lost My Job to AI at 26 | No Family, No Savings, Starting Over in Vietnam	28:29	Nhu in Vietnam	513 views	2h ago	5GasoznyQcs
+vanished jobs of old Vietnam	4	Lost My Job at 30, But I Surprised These Women — And My Mom’s Reaction… | Living in Vietnam 🇻🇳	8:23	Chang in Vietnam	861 views	6d ago	-yMiH8ZGmVM
+vanished jobs of old Vietnam	5	At 62, I Quit an $85,000 Job and Moved to Vietnam Alone. Then My Old Boss Called	25:15	Village Life Unfiltered	179 views	1mo ago	oYLoHSGYgEI
+vanished jobs of old Vietnam	6	What Happened After I Left My Old Job in Vietnam?| Life in Vietnam	10:54	Thuan in Vietnam	187 views	3w ago	ZFI9IBf1Bw4
+vanished jobs of old Vietnam	7	Replaced by AI: How My 10-Year Career Vanished Overnight | Real Life in Vietnam	10:58	Hey Vivi	814 views	12d ago	cXlnymXS9-4
+vanished jobs of old Vietnam	8	3 jobs that are disappearing in Vietnam 🇻🇳	1:29	XO Tours	234 views	2y ago	o9QfCbK2mss
+vanished jobs of old Vietnam	9	I LOST MY JOB AT 27. NOW I'M STARTING OVER IN VIETNAM 🇻🇳	8:21	Quang - Life in Vietnam	55 views	2w ago	MfvjHD0hBpo
+vanished jobs of old Vietnam	10	36, Unemployed, and Starting Over l My Real Life in Vietnam	19:13	My Norman Life	3,013 views	1mo ago	WchXbpyKo74
+vanished jobs of old Vietnam	11	30 Years Old, No Job, Huge Debt | Real Life in Vietnam	21:32	Hey Vivi	270 views	1d ago	aMSG4JqbB5c
+vanished jobs of old Vietnam	12	Vietnam Trained a Generation for Jobs That Don’t Exist	9:13	Diagnosis	11 views	11d ago	P925C-Xr7WA
+vanished jobs of old Vietnam	13	I Quit My $25/Day Job to Earn $6 in Rural Vietnam — Here’s What I Could Buy	14:53	Minh's Life	15,392 views	2mo ago	X-ZjhxQtig0
+vanished jobs of old Vietnam	14	What YOUR PARENTS did for a Living in the 1960s IS GONE	22:25	Vanished American	103 views	5d ago	ez64tql_cLo
+vanished jobs of old Vietnam	15	30 Small-Town Jobs That Disappeared When Chains and Automation Took Over	58:13	When America Went to Work	340 views	2w ago	i4j3CwLXAbQ
+vanished jobs of old Vietnam	16	Bankrupt — No Money, No Job, No Friends… Starting Over in Vietnam	7:41	Vietnam with Huyen	91,570 views	4mo ago	C_NOu4DfDjs
+vanished jobs of old Vietnam	17	7 Jobs That Used to Come to Your Door — Where Did They Go?	21:35	Vanished Trades	201 views	2w ago	b6-O6Qeyi90
+forgotten trades of old China	1	Why Would Anyone Trade Coins for Paper? | Ancient China	10:04	Ancient Money Habits	54 views	2w ago	ZETcDq09i8s
+forgotten trades of old China	2	A Forgotten Trade Hub in China | Walking Through Zhoucun | [4/333] [Zibo]	1:16:41	Walking Across China	83 views	8mo ago	jSXODKtZ0v0
+forgotten trades of old China	3	30 Ancient Chinese Inventions So Advanced We Still Can't Beat Them	43:47	SilkRoadDiaries	161,745 views	8mo ago	nSUzcpnpC00
+forgotten trades of old China	4	17 Forgotten WINTER RATIONS Ancient Chinese Merchants Carried Across the Frozen North	31:25	SilkRoadDiaries	11,746 views	7mo ago	j1VDTxKS5WM
+forgotten trades of old China	5	China’s Lost Salt Road | Ancient Trade Route in VR180 3D 8K	5:01	wander china	165 views	1mo ago	uRgmIIkdlxo
+forgotten trades of old China	6	The Forgotten Treaty That Bled China Dry for a Century	1:05:41	Mr Dollar Mindset and Unsolved Echoes	3,062 views	7d ago	1stzen--Cwg
+forgotten trades of old China	7	History of Silk Road: How ancient China opened trade with the West	11:01	History on Maps	277,595 views	5y ago	aGG0kgVqhWY
+forgotten trades of old China	8	How The Opium Trade Destroyed China’s Greatest Empire | Empires Of Silver | Absolute History	58:33	Absolute History	4,817,079 views	2y ago	62BABCgJSO8
+forgotten trades of old China	9	Manila’s Maritime Secrets: 1,000 Years of Trade with Ancient China	22:31	Global Tales	326 views	9mo ago	pD0EXhK6hjc
+forgotten trades of old China	10	How The British Used Opium To Cripple An Ancient Superpower | Empires Of Silver (Full Series)	2:54:51	All Out History - Premium History Documentaries 	1,074,018 views	2y ago	gvyilvufJL0
+forgotten trades of old China	11	The Birth of China - Hunters on the Yellow River (20000 BCE to 7000 BCE) (No AI)	51:18	The Histocrat	1,780,850 views	3y ago	0zRCvtvn5NA
+forgotten trades of old China	12	The Lost World Of Qing China Captured On Film	47:23	Silk Road - Asian History Documentaries	809,573 views	2y ago	P5rE1_RIt8c
+forgotten trades of old China	13	What were Indians doing in medieval China?	36:14	Odd Compass	81,024 views	11d ago	b4Ig1a4cjOY
+forgotten trades of old China	14	Beggar Brings a Pebble to Antique Shop, Mocked—His Divine Eye Spots a Billion-Dollar Gem	58:16	Asian Good Drama	268,535 views	2d ago	VcZ7G1Et-Fg
+forgotten trades of old China	15	Chinese Porcelain Found Where It Should Never Be?	20:57	Borrowed Time History	7 views	6d ago	tgjVDRUXSiI
+forgotten trades of old China	16	China's Lost Tang Dynasty Murals (Art History Documentary)	43:29	Perspective	238,696 views	6y ago	g2z7CVeWdZg
+forgotten trades of old China	17	17 Forgotten INSTANT Meals Ancient Chinese Merchants Ate on the Silk Road	21:00	SilkRoadDiaries	319,103 views	9mo ago	sY_SH2h0KIM
+forgotten trades of old China	18	17 Old China Sets That Are Worth A Fortune (Check In Your Cabinet)	21:39	Malcolm Ashby	9,406 views	2mo ago	XOtAuO_1R2A
+forgotten trades of old China	19	Silk Road: The history behind key global trade region & China's renewed interest - BBC World Service	14:10	BBC World Service	199,426 views	1y ago	pfXc9LTqg-Y
+forgotten trades of old China	20	7 Lost Ancient Chinese Technologies That Were Centuries Ahead of Their Time	16:32	SilkRoadDiaries	45,988 views	11mo ago	D7fbs5MO1UQ
+lost professions history Asia	1	High-Paying Careers of the Future: What AI Won’t Take Over	9:43	Jean Lee	1,073,156 views	1y ago	U5XS7_FqL9k
+lost professions history Asia	2	What Job Should You Get? (ODDLY SPECIFIC)	36:52	Oddly Specific Crystal	1,605,908 views	1y ago	g8N_5WZzUfg
+lost professions history Asia	3	Why the USSR Refused to let Mongolia Join	22:55	The Front	20,035 views	1d ago	XT_E3-Mh6PQ
+lost professions history Asia	4	Sarah Paine — Why Japan lost WWII (lecture & interview)	2:07:20	Dwarkesh Patel	2,157,596 views	1y ago	Znk5QINe01A
+true stories of kindness in history	1	Six stories of kindness that will restore your faith in humanity | Humankind Connection	20:30	USA TODAY	7,172 views	5y ago	qRbkC3PXTxQ
+true stories of kindness in history	2	Stories about acts of kindness from Steve Hartman	55:29	CBS Evening News	1,025,901 views	2y ago	L-e5Rpt8CAs
+true stories of kindness in history	3	Fall Asleep To History : Historical Acts of Kindness | POSITIVE Sleep Stories from History 💤💤💤	4:44:45	Sleep Through The Ages	3,106 views	1y ago	DC3Xszbm-WM
+heartwarming true stories history	1	A TRUE STORY movie that captured millions of hearts | Based On True Story 2026 |Drama Thriller Movie	1:27:28	True Story Cinema	118,453 views	8d ago	yGmarfN_cdE
+heartwarming true stories history	2	HER TRUE STORY 👵💔 I Gave My Night Driver Tea Every Week. One Night He Missed My Exit And Said, “…”	43:47	Soul Tales and Zenfyra	1,687,038 views	8mo ago	28L5v8rhtB4
+heartwarming true stories history	3	Luna | A Heartwarming True Story | A Life-Changing Bond Between a Girl and a Whale | Full Movie 4K	1:29:28	Classics 4 You	1,866 views	6mo ago	u7-U_QXLlV8
+heartwarming true stories history	4	A TRUE STORY movie that captured millions of hearts | Full Movie 4K	1:43:34	FilmVaultX	10,802,151 views	1y ago	JeH1i8PDS4o
+heartwarming true stories history	5	3 Life Changing Stories That Will Inspire You To Live Beyond Limits | Goalcast Inspirational Speech	21:28	Goalcast	179,663 views	5y ago	RlXf2qXmWPc
+heartwarming true stories history	6	A Movie Everyone Should See | The Incredible True Story of Courage and Determination	1:44:47	KaleidoScreen	1,597,063 views	4mo ago	LDJVsJ41eIk
+heartwarming true stories history	7	TRUE Inspiring Stories from Appalachia told by Master Storyteller JD Phillips	1:07:04	The Appalachian Storyteller	152,395 views	11mo ago	tWlHo1HRI90
+heartwarming true stories history	8	One of the Most Inspiring Movies Ever | The Great One | Full Drama Film, True Story	1:16:44	Lightright group	724,919 views	10mo ago	5ngh39cmpnU
+heartwarming true stories history	9	One of the MOST Emotional TRUE STORIES Ever Filmed! | Sounder | Full Movie to Watch	1:45:22	Epic Movie Nexus	768,556 views	1y ago	aisSEb9X1XA
+heartwarming true stories history	10	He Abandoned His Wife and 3-Year-Old Daughter With a Ruined Hotel—What Happened Next Shocked Him!	19:50	Hidden Hearth Tales	4,752 views	19h ago	6lxCrmjTNJc
+heartwarming true stories history	11	An Incredible Story Based on Real Life ❤️‍🩹 She Lost Her Dream, But One Event Gave Her MORE!	1:59:52	PrimeGo	150,703 views	1mo ago	H3gEQlVXchs
+heartwarming true stories history	12	Top 20 Inspiring Movies Based on a True Story	23:57	MsMojo	125,209 views	1y ago	c6OGN1ScIKI
+heartwarming true stories history	13	The Most Unexpectedly Wholesome Internet Stories	3:06:54	wavywebsurf	3,493,984 views	3y ago	TLgM5ev-EM0
+heartwarming true stories history	14	The Power of Positive Thinking | True Inspirational Story That Can Change Your Life	4:32	Wisdom of Hope	1,829,156 views	1y ago	72GP8TxRF0Y
+small acts of kindness history documentary	1	The extraordinary power of kindness | BBC Ideas	6:38	BBC Ideas	85,734 views	4y ago	6L5SpMFtwuU
+small acts of kindness history documentary	2	Gratitude Sticks: Why Small Acts of Kindness Matter | Kaitlin Garrity | TEDxBuffalo	8:56	TEDx Talks	33,470 views	10y ago	sL4Kre6nfEA
+small acts of kindness history documentary	3	Random Acts of Kindness Triathlon | The Science of Happiness	8:15	SoulPancake	566,091 views	13y ago	M4ALRY5LyBM
+small acts of kindness history documentary	4	The Science of Kindness	2:16	randomactsofkindness	2,071,875 views	8y ago	O9UByLyOjBM
+small acts of kindness history documentary	5	Kindness is a Chain Reaction (PSA)	1:26	Lucas Camusso	230,003 views	10y ago	CbY5Ez1mOxk
+small acts of kindness history documentary	6	Stories about acts of kindness from Steve Hartman	55:29	CBS Evening News	1,025,901 views	2y ago	L-e5Rpt8CAs
+small acts of kindness history documentary	7	How Acts of Kindness Sparked a Global Movement | Asha Curran | TED	12:56	TED	155,181 views	2y ago	YdTKcdyIYkA
+small acts of kindness history documentary	8	Small act of kindness leads to a 5000% tip	1:24	USA TODAY	7,964,532 views	11y ago	rgDm5Fj5Yeg
+small acts of kindness history documentary	9	Most Heartbreaking Acts of Kindness Ever Caught on Camera !	19:45	ReasoningBEHIND	3,810,590 views	2y ago	BGa35Vq5OUs
+small acts of kindness history documentary	10	Random Acts of Kindness  |Phara city| DOCUMENTARY	10:01	Joy Less Rsa	23 views	12d ago	zZe5bZvmqLk
+small acts of kindness history documentary	11	Most Heartbreaking Acts of Kindness Ever Caught on Camera !	20:09	ReasoningBEHIND	2,479,707 views	2y ago	gs83stJhYGc
+small acts of kindness history documentary	12	Circle of Kindness - One-Shot Film	2:46	Reality Vids Short Films	140,971 views	10y ago	fD-LKmOl4Kk
+small acts of kindness history documentary	13	100 Random Acts of Kindness That Will Make You Cry!	30:46	MIND SNACKS	2,016,467 views	4y ago	z1u7i944D1c
+small acts of kindness history documentary	14	How one act of kindness a day can change your life | Mark Kelly | TEDxTallaght	6:11	TEDx Talks	134,644 views	8y ago	pGgnyj8Oyvo

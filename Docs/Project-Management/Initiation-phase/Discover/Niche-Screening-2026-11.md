@@ -1,6 +1,6 @@
 # Sàng lọc sơ bộ 4 hướng ngách mới (2026-11-03)
 
-**Phiên bản:** 0.4 (thêm hai hướng Việt Nam; 6 cách tiếp cận mới thời AI, §2.7; video ngủ về chiến tranh Việt Nam, §2.8) · **Task:** [TASK-002](../../../../Tasks/backlog/TASK-002_screen-four-niche-directions.md), [TASK-003](../../../../Tasks/backlog/TASK-003_screen-vietnamese-directions.md), [TASK-004](../../../../Tasks/backlog/TASK-004_screen-ai-era-approaches.md), [TASK-005](../../../../Tasks/backlog/TASK-005_screen-vietnam-war-sleep.md) · **Khung:** [Discover §2](Discover.md) (ma trận 5 trụ cột, TR-1 đến TR-5, ba bẫy hệ thống)
+**Phiên bản:** 0.5 (thêm hai hướng Việt Nam; 6 cách tiếp cận mới thời AI, §2.7; video ngủ về chiến tranh Việt Nam, §2.8; chủ đề chưa có theo nhu cầu, §2.9) · **Task:** [TASK-002](../../../../Tasks/backlog/TASK-002_screen-four-niche-directions.md), [TASK-003](../../../../Tasks/backlog/TASK-003_screen-vietnamese-directions.md), [TASK-004](../../../../Tasks/backlog/TASK-004_screen-ai-era-approaches.md), [TASK-005](../../../../Tasks/backlog/TASK-005_screen-vietnam-war-sleep.md), [TASK-006](../../../../Tasks/backlog/TASK-006_demand-led-topics.md) · **Khung:** [Discover §2](Discover.md) (ma trận 5 trụ cột, TR-1 đến TR-5, ba bẫy hệ thống)
 
 ## At a glance
 | | |
@@ -129,7 +129,30 @@ So sánh để đọc: ở ngách lịch sử, 58% video dài dưới 1.000 lư�
 - **Rủi ro chưa biết:** đây là chủ đề chính trị nhạy cảm; rủi ro với owner phụ thuộc nơi owner sống và luật ở đó (Q-005, chưa trả lời; mình chưa đọc quy định nào nên không kết luận); cựu chiến binh và gia đình còn sống (R-9); nguồn tiếng Việt hiện đại có bản quyền.
 - **Kết luận sơ bộ:** khả thi hơn truyện cổ về hình và nhu cầu, nhưng đông hơn nhiều, có rủi ro chính trị chưa đo, và bị chặn quảng cáo nếu kể chi tiết bạo lực. Chỗ đứng có thể có là "góc nhìn từ nguồn tiếng Việt, kể chậm, không bạo lực".
 
+### 2.9 Chủ đề chưa có, thiết kế từ nhu cầu (owner hỏi 2026-11-03)
+Tiêu chí và nhu cầu có nguồn: [Demand-Criteria](Demand-Criteria.md) (ND-1 đến ND-6, CR-30 đến CR-37). Số đo: SRC-110 (18 truy vấn, chỉ tính kết quả tiêu đề tiếng Anh).
+
+| Mã | Chủ đề | Nhu cầu chạm (CR-30) | Kết quả đầu có đúng chủ đề không (CR-31) | Nhu cầu kế bên (CR-32) |
+| :--- | :--- | :--- | :--- | :--- |
+| C1 | Đời thường của Việt Nam và châu Á xưa, kể chậm (một ngày ở làng, ở phố cổ) | ND-3, ND-4 (hoài niệm bù cô đơn), ND-1 (thoát áp lực), ND-6 | Không: "daily life in old Vietnam village 1930s" ra vlog du lịch (520.884); "what life was like in old Hanoi" ra video ẩm thực phố cổ (3.048.268) | Có: video lịch sử đời thường để ngủ ở phương Tây có 2,3 triệu lượt (SRC-90) |
+| C2 | Thư và nhật ký của người thường trong lịch sử, đọc chậm | ND-2 (gắn kết), ND-4 | Một phần: "historical letters read aloud" có Letters Live (441.422); "letters from Vietnam 1800s" chỉ ra phim về thư lính Mỹ thời chiến (191.563) | Có (Letters Live) |
+| C3 | AI giải thích bình tĩnh cho người lớn đang lo | ND-5, ND-2 (năng lực, tự chủ) | Có người làm: IBM Technology (3.817.562), NetworkChuck "AI anxiety" (197.437) | Có |
+| C4 | Phong tục Việt giải thích bằng tiếng Anh cho thế hệ thứ hai ở nước ngoài | ND-1 (tìm bản thân), ND-2 (gắn kết) | Không: cả ba truy vấn đều ra cùng một phim du lịch chung về Việt Nam (532.209) | Chưa đo |
+| C5 | Nghề đã mất của Việt Nam và Trung Hoa xưa | ND-4, ND-1 (thông tin) | Không: "vanished jobs of old Vietnam" ra video "mất việc vì AI ở Việt Nam" (32.788); "forgotten trades of old China" ra video về thương mại thuốc phiện (4.817.079) | Chưa đo |
+| C6 | Chuyện tử tế có thật trong lịch sử | ND-3, ND-2 | Có người làm: bản tin CBS (1.025.901), phim (10.802.151) | Có, nhưng do báo và phim chiếm |
+
+**Chấm theo các tiêu chí còn lại (nhận định, chưa đo):**
+- **C1 Đời thường Việt Nam và châu Á xưa:** CR-33 đạt (owner đọc được nguồn tiếng Việt và hiểu đời sống người Việt); CR-34 chưa biết (hồi ký, du ký cũ, ảnh thời Pháp: quyền từng nguồn chưa đọc); CR-35 đạt nếu dùng ảnh miền công cộng và tranh minh họa; CR-36 đạt (không bạo lực, không nhắm trẻ em, nhân vật là người thường đã mất); CR-37 hợp định dạng video ngủ. **Mạnh nhất.**
+- **C5 Nghề đã mất:** như C1 nhưng hẹp hơn; có thể là một loạt bên trong C1.
+- **C4 Phong tục cho thế hệ thứ hai:** CR-33 đạt; nhu cầu kế bên chưa đo; quy mô cộng đồng người Việt ở nước ngoài chưa có số liệu có nguồn. Có thể là một loạt bên trong C1.
+- **C2 Thư và nhật ký:** góc châu Á còn trống, nhưng kho thư nhật ký miền công cộng của người Việt chưa biết; thư phương Tây đã có Letters Live.
+- **C3 AI bình tĩnh:** nhu cầu có nguồn mạnh (ND-5), nhưng người làm có tên tuổi đã chiếm; chủ đề thay đổi nhanh; người xem cần tin chuyên môn (CR-37 yếu với giọng AI).
+- **C6 Chuyện tử tế:** báo và phim chiếm; nguồn là bài báo có bản quyền.
+
+**Gợi ý ghép (giả thuyết):** C1 làm chính, C5 và C4 làm các loạt bên trong: "đời sống thường ngày của người Việt xưa, kể chậm cho người lớn", phục vụ nhu cầu hoài niệm, thư giãn, tìm cội nguồn; nối được với AMN-5 (truyện cổ) và AMN-6 (du ký cổ) như nguồn. Không dự báo được bùng nổ; chỉ bài thử mới đo được.
+
 ## 3. Kết luận sơ bộ
+- **Chủ đề chưa có theo nhu cầu (§2.9):** đời thường Việt Nam và châu Á xưa (C1), cùng hai loạt con (nghề đã mất, phong tục cho thế hệ thứ hai), đạt nhiều tiêu chí nhất; kết quả đầu của truy vấn đúng chủ đề đều lạc đề.
 - **Video ngủ về chiến tranh Việt Nam (§2.8):** nhu cầu và hình tốt hơn truyện cổ, nhưng đông hơn, có rủi ro chính trị chưa đo và giới hạn quảng cáo với lời kể bạo lực.
 - **Cách tiếp cận mới (§2.7):** N1 (video dài để ngủ) ghép với truyện Việt Nam (§2.6) và N6 (du ký cổ) là hai giả thuyết đáng đo kỹ nhất; N2 (hiện vật) cần đo góc Trung Hoa, Việt Nam; N3, N4 yếu.
 0. **Truyện dân gian và văn học Việt Nam bằng tiếng Anh (§2.6):** đứng đầu vì owner đọc được nguồn và nguồn cung tiếng Anh mỏng; cần đo nhu cầu theo từng truyện và rủi ro "made for kids".

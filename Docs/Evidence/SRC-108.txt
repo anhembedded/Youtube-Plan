@@ -1,0 +1,2192 @@
+URL: https://en.wikipedia.org/wiki/Uses_and_gratifications_theory
+Retrieved: 2026-11-03
+Raw: 443111 bytes, SHA-256 b8a07a02d327ad4130e1c38f3042293d43a3e5c77eee9b332b5d3ebc0e3eca94
+Note: văn bản trích tự động; chỉ để kiểm chứng.
+---
+
+Uses and gratifications theory - Wikipedia
+Jump to content
+Main menu
+Main menu
+move to sidebar
+hide
+		Navigation
+Main page
+Contents
+Current events
+Random article
+About Wikipedia
+Contact us
+		Contribute
+Help
+Learn to edit
+Community portal
+Recent changes
+Upload file
+Special pages
+Search
+Search
+Appearance
+Donate
+Create account
+Log in
+Personal tools
+Donate
+Create account
+Log in
+Contents
+move to sidebar
+hide
+(Top)
+1
+History
+Toggle History subsection
+1.1
+1940s: Basic premise
+1.2
+1960-70s: Five assumptions proposed
+1.3
+Applications of UGT since 1980s
+2
+Research issues
+3
+Modern applications
+Toggle Modern applications subsection
+3.1
+Mobile phone usage
+3.2
+Internet usage
+3.3
+Social media usage
+3.4
+Online gaming
+3.5
+Entertainment media
+3.6
+Virtual Workplaces and "Zoom Fatigue"
+3.7
+Online dating
+3.8
+Artificial Intelligence (AI)
+3.9
+Artificial Intelligence (AI) in Education
+3.10
+Artificial Intelligence (AI) and Relationships
+3.11
+Artificial Intelligence (AI) and UGT
+3.12
+Social Networks
+4
+Related theories
+Toggle Related theories subsection
+4.1
+Media system dependency theory
+4.2
+Social cognitive theory
+4.3
+Cultivation theory
+4.4
+Hypodermic needle model
+4.5
+Mass media
+5
+Theory criticism
+6
+See also
+7
+References
+8
+Further reading
+Toggle the table of contents
+Uses and gratifications theory
+15 languages
+العربية
+Čeština
+Deutsch
+Español
+فارسی
+Français
+Bahasa Indonesia
+Italiano
+한국어
+Latviešu
+Русский
+Simple English
+Українська
+Tiếng Việt
+中文
+Edit links
+Article
+Talk
+English
+Read
+Edit
+View history
+Save
+Tools
+Tools
+move to sidebar
+hide
+		Actions
+Read
+Edit
+View history
+Save
+		General
+What links here
+Related changes
+Upload file
+Permanent link
+Page information
+Cite this page
+Get shortened URL
+Switch to legacy parser
+		Print/export
+Download as PDF
+Printable version
+		In other projects
+Wikidata item
+Appearance
+move to sidebar
+hide
+From Wikipedia, the free encyclopedia
+Theory stating that audiences have power over their media consumption
+Uses and gratifications theory
+ is a 
+communication theory
+ that describes the reasons and means by which people seek out media to meet specific needs.
+[
+1
+]
+ The theory postulates that media is a highly available product, that audiences are the consumers of the product, and that audiences choose media to satisfy given needs as well as social and psychological uses, such as knowledge, relaxation, social relationships, and diversion.
+[
+2
+]
+[
+3
+]
+[
+4
+]
+Uses and gratifications theory was developed from a number of prior communication theories and research conducted by fellow theorists. The theory has a 
+heuristic
+ value because it gives communication scholars a "perspective through which a number of ideas and theories about media choice, consumption, and even impact can be viewed".
+[
+5
+]
+History
+[
+edit
+]
+1940s: Basic premise
+[
+edit
+]
+Beginning in the 1940s, researchers began to see patterns under the perspective of the uses and gratifications theory in radio listeners.
+[
+6
+]
+ Early research was concerned with topics such as children's use of comics and the absence of newspapers during a newspaper strike. An interest in more psychological interpretations emerged during this time period. By 1944, researchers began to look into the earliest forms of uses and gratifications with their work classifying the reasons why people chose specific types of media. 
+Herta Herzog
+ interviewed various soap opera fans and was able to identify three types of gratifications based on why people listened to soap operas: emotional, wishful thinking, and learning.
+[
+7
+]
+ Then, in 1948, 
+Harold Lasswell
+ introduced a four-functional interpretation of the media on a macro-sociological level: media served the functions of surveillance, correlation, entertainment and cultural transmission for both society and individuals.
+[
+8
+]
+According to Richard West and Lynn Turner, UGT is an extension of 
+Maslow's Hierarchy of Needs
+ that argues that people actively look to satisfy their needs based on a hierarchy. These needs are organized as a pyramid with the largest, most fundamental needs at the base and the need for self-actualization at the top.
+[
+7
+]
+Wilbur Schramm
+ developed the fraction of selection, a formula for determining which form of mass media an individual would select. The formula helped to decide the amount of gratification an individual would expect to gain from the medium over how much effort they had to make to achieve gratification.
+[
+7
+]
+Elihu Katz
+, 
+Jay Blumler
+, and Michael Gurevitch synthesized that UGT's approach was focused on "the social and psychological origins of needs, which generate expectations of the mass media or other sources, which lead to differential patterns of media exposure (or engagement in other activities), resulting in need gratifications and some other consequences, perhaps mostly unintended ones."
+[
+2
+]
+[
+8
+]
+1960-70s: Five assumptions proposed
+[
+edit
+]
+In 1969 Jay Blumler and 
+Denis McQuail
+ studied the 
+1964 election
+ in the United Kingdom by examining people's motives for watching certain political programs on television. By categorizing the audience's motives for viewing a certain program, they aimed to understand any potential mass-media effects by classifying viewers according to their needs.
+[
+2
+]
+ The audience motivations they were able to identify helped lay the groundwork for their research in 1972 and eventually uses and gratifications theory.
+[
+7
+]
+ McQuail, Blumler and Joseph Brown suggested that the uses of different types of media could be grouped into 4 categories: diversion, personal relationships, personal identity, surveillance (i.e. forms of 
+information seeking
+).
+[
+7
+]
+McQuail, Blumler and Brown were joined in their media exploration by Elihu Katz, Michael Gurevitch and Hadassah Haas, and their collaborative research began to indicate how people saw the mass media.
+[
+7
+]
+ A 1974 study by Katz, Blumler, and Gurevitch stated five basic assumptions for a framework for understanding the correlation between media and audiences. These assumptions are:
+[
+8
+]
+The audience is conceived as active.
+In the mass communication process, much initiative in linking gratification and media choice lies with the audience member.
+The media compete with other sources of satisfaction.
+Methodologically speaking, many of the goals of mass media use can be derived from data supplied by individual audience members themselves.
+Value judgments about the cultural significance of mass communication should be suspended while audience orientations are explored on their own terms.
+According to their research, goals for media use can be grouped into five uses.
+[
+3
+]
+ The audience wants to:
+Be informed or educated
+Identify with characters of the situation in the media environment
+Simple entertainment
+Enhance social interaction
+Escape from the stresses of daily life
+Applications of UGT since 1980s
+[
+edit
+]
+Rehman (1983)
+[
+full citation needed
+]
+ applied UGT to study the relationship between movie audience expectations and the satisfaction they derived from going to the movies. The following year Alan Rubin identified two main types of television viewers: ritualized (or, habitual) users and instrumental (or, non-habitual) users. Rubin defined the ritualized users as individuals who had a high regard for television, used television often, and primarily used it for the purpose of a diversion. Meanwhile, the instrumental users were defined as having a lower regard for television, did not use it often, and when they would use television it was for the purpose of acquiring information.
+[
+9
+]
+ Mark Levy and 
+Sven Windahl
+ identified three types of audience activity, which they labeled as "preactivity", "duractivity", and "postactivity". Levy and Windahl described 
+preactivity
+ as seeking out certain media to gratify intellectual needs, "duractivity" as focusing on deciphering and interpreting messages, and "postactivity" as seeking out a message for personal or interpersonal benefit.
+[
+10
+]
+A year later, in 1985, Levy and Windahl provided a description of what it means to be an "active consumer" of media:
+As commonly understood by gratifications researchers, the term "audience activity" postulates a voluntaristic and selective orientation by audiences toward the communication process. In brief, it suggests that media use is motivated by needs and goals that are defined by audience members themselves, and that active participation in the communication process may facilitate, limit, or otherwise influence the gratifications and effects associated with exposure. Current thinking also suggests that audience activity is best conceptualized as a variable construct, with audiences exhibiting varying 
+kinds
+ and 
+degrees
+ of activity.
+[
+11
+]
+Then, in 1987, researchers Lewis Donohughe, Philip Palmgreen, and J.D. Rayburn identified four different lifestyle types of television viewers, each with a variety of differences from the degrees to which the audience member watches TV, why they watch it, what their income and gender is, their marriage status, and so on.
+[
+12
+]
+ The four types are: disengaged homemaker, outgoing activist, restrained activist, and working class climber
+[
+13
+]
+The most recent interest surrounding UGT is the link between the reason why media is used and the achieved gratification. UGT researchers are developing the theory to be more predictive and explanatory by connecting the needs, goals, benefits, consequences of 
+media consumption
+ and use along with individual factors. Work in UGT was trailblazed by the research of Katz, Blumler, and Gurevitch which built on Herzog's research and caused a paradigm shift from how media influences people to how audiences use media, diminishing the dominance of the limited effects approach to mass media studies.
+[
+7
+]
+Research issues
+[
+edit
+]
+In the 1980s, Palmgreen and Rayburn proposed the model of gratifications sought (GS) and gratifications obtained (GO). GS are the rewards people seek from media, while GO are the rewards people receive from media.
+[
+citation needed
+]
+ In their study, they found that correlations between individual GS and non-corresponding GOs were generally much lower, indicating considerable promise for a sought versus obtained conceptualization of uses and gratifications.
+[
+14
+]
+Palmgreen et al. conducted an investigation in 1985 that provides support for a process model of uses and gratifications based upon an expectancy-value approach.
+[
+15
+]
+ Results of the study supported the hypothesis that gratifications obtained are strongly related to the beliefs about media attributes but are not related to evaluations of those attributes. Further, the results demonstrated that gratifications sought and obtained may be measured at the same level of abstraction, contrary to earlier speculation.
+[
+16
+]
+Modern applications
+[
+edit
+]
+The studies of Katz and his colleagues laid a theoretical foundation for building the uses and gratifications approach. Since then, the research on this subject has been strengthened and extended.
+[
+17
+]
+ The current status of uses and gratifications is still based on Katz's first analysis, particularly as new media forms have emerged in an electronic information age when people have more options of media use.
+Mobile phone usage
+[
+edit
+]
+Mobile phones
+, a comparatively new technology, have many uses and gratifications attached to them. Due to their nature of mobility, constant access, and options to both add and access content, this field is expanding with new research on the motivations behind using mobile phones. In general, people use mobile phones for the following uses and gratifications: sociability, entertainment, status, immediate access, instrumentality, mobility, and psychological reassurance.
+[
+18
+]
+ Researchers have also identified that the uses and gratifications for contributing mobile content differ from those for retrieving mobile content.
+[
+19
+]
+The specific function of text messaging has also been studied to find its uses and gratifications and explore any potential gender differences.
+[
+20
+]
+ Seven uses and gratifications, in order of importance, have been proposed: accessibility, relaxation, escape, entertainment, information seeking, coordination for business, socialization, status seeking. The results also displayed gender differences, implying that social and societal expectations for females around independence and connection were a factor in their uses and gratification seeking.
+[
+20
+]
+ A study on instant messaging found that women chatted longer and for sociability; men chatted for less time per session and for entertainment and relaxation.
+[
+21
+]
+Internet usage
+[
+edit
+]
+The 
+Internet
+ provides a new and deep field for exploring UGT. It was found to have three main categories of gratifications: content gratification, process gratification, and social gratification.
+[
+22
+]
+ Content uses and gratification include the need for researching or finding specific information or material, which are gratified with content. Process uses and gratification involve the experience of purposeful navigating or random browsing of the Internet in its functional process. Social uses and gratification encompass a wide range of forming and deepening social ties.
+Scholars like LaRose utilize UGT to understand Internet usage via a socio-cognitive framework. This reduces uncertainties that arise from homogenizing an Internet audience and explaining media usage in terms of only positive gratifications. LaRose also created measures for 
+self-efficacy
+ and self-disparagement and related UGT to negative outcomes of online behavior, such as 
+internet addiction
+.
+[
+23
+]
+Social media usage
+[
+edit
+]
+Whereas 
+basic research
+ finds that socialization motivates use of friend-networking sites, uses and gratifications theory suggests that individual users will continue to be engaged with social networking sites if their gratifications and needs are fulfilled by such tools.
+[
+24
+]
+ Some further exploration has demonstrated that although emotional, cognitive, social, and habitual uses are motivational to use social media, not all uses are consistently gratified.
+[
+25
+]
+ Overall, users have the following motivations: social and affection, need to vent negative feelings, recognition, entertainment, cognitive needs.
+[
+citation needed
+]
+Users who share news are motivated by the uses and gratifications of socializing and status seeking, especially if they have had prior experience with social media.
+[
+26
+]
+ Users also engage in 
+cyberbullying
+ in order to fulfil a need to be vengeful and malicious, while avoiding face-to-face contact.
+[
+27
+]
+Online gaming
+[
+edit
+]
+Achievement, enjoyment and social interaction are all motivations for starting to play an online game, with success at the game and the extent to which gamers' uses were gratified predicting continuance in playing.
+[
+28
+]
+ In 2017, researchers applied UGT to study user behavior among 
+Pokémon Go
+ players. Results show that enjoyment, physical activity, nostalgia, image, normative influences and flow drive various forms of user behavior. In addition, perceived physical risks, but not perceived privacy risks, lead to weaker forms of usage.
+[
+29
+]
+Entertainment media
+[
+edit
+]
+Research has shown that media taken in for entertainment purposes have a wide range of uses and emotional gratifications,
+[
+30
+]
+ and that these are not mutually exclusive but can overlap with each other. Rehman (1983) demonstrated a relationship between gratifications sought and obtained from the movies and movie attendance. The most prominently cited emotional gratification of media use of mood management. UGT proposes that people prefer to maintain a state of intermediate arousal. When in a bad mood, bored, or over-aroused, people will seek media as regulation for or distraction from their mood.
+[
+31
+]
+[
+32
+]
+ Another emotional gratification is affective disposition, which involves people experiencing gratification when rooting for characters depicted as good and moral.
+[
+33
+]
+ Other emotional gratifications include excitation transfer,
+[
+34
+]
+ sensation seeking,
+[
+35
+]
+ downward social comparison,
+[
+36
+]
+[
+37
+]
+ mood adjustment,
+[
+38
+]
+[
+39
+]
+ and competence.
+[
+40
+]
+Additionally, the modes of reception of entertainment media correlates with emotion involvement and can facilitate the pursuit of other goals.
+[
+41
+]
+[
+42
+]
+ Entertainment media allows users to live out gender-socialised roles,
+[
+43
+]
+[
+44
+]
+[
+45
+]
+ satisfy parasocial relationships,
+[
+46
+]
+[
+47
+]
+[
+48
+]
+ live vicariously through fictional characters,
+[
+49
+]
+[
+50
+]
+[
+51
+]
+ and find meaning and purpose.
+[
+52
+]
+[
+53
+]
+[
+54
+]
+[
+55
+]
+[
+56
+]
+[
+57
+]
+Virtual Workplaces and "Zoom Fatigue"
+[
+edit
+]
+Following the 
+Covid-19 Pandemic
+ which sent almost all employees home during quarantine, many businesses embraced a virtual workplace. Workplaces implemented the use of 
+Zoom
+, 
+Teams
+, or other platforms which allowed employees to communicate with each other and work from home, with the option to still see one's co-workers with a camera option. A study published in 2025 by Lim, C., Ratan, R., Foxman, M., Beyea, D., Jeong, D., & Leith, A. P. examines the connection between impression management and the negative self-evaluation stemming from heightened self-monitoring in virtual meetings, which the researchers referred to as "Zoom Fatigue".
+[
+58
+]
+This study found that women of color are more susceptible to Zoom Fatigue and report higher levels of dissatisfaction from virtual meetings. Individuals impacted by Zoom Fatigue may experience feelings of anxiety or stress before a virtual meeting, or feeling tired, exhausted, burnt out, or having feelings of despair after the virtual meeting. This can result from too much eye contact, the increased cognitive load, reduced mobility, and the mirror effect (or how the camera inverts one's face while on virtual platforms) which users have to face on the virtual meetings.
+[
+59
+]
+The study performed to examine Zoom Fatigue also found that this phenomenon can also negatively impact individuals perceptions of their sense of self. In 2022, another study performed by Ratan, R., Miller, D., and Bailenson, J., examined the correlation between Facial Appearance Dissatisfaction and its impact on Zoom Fatigue. The researchers found that Virtual Meeting fatigue is higher for women than men, Virtual Meeting Fatigue is positively associated with facial dissatisfaction, and that the effects of gender and race on Virtual Meeting Fatigue are mediated by facial dissatisfaction.
+[
+60
+]
+Online dating
+[
+edit
+]
+With the uprise of technology and social media use, the development and use of dating apps has only increased. The use of 
+Tinder
+, 
+Hinge
+, 
+Facebook Dating
+, and 
+Bumble
+ has continued to rise. Uses and Gratifications theory could help explain the trend of this.
+UGT suggests that users will seek out different platforms of media to satisfy their needs. For users of dating apps, these needs might stem from romantic goals and drives, need for social connection, or entertainment.
+[
+61
+]
+ A study performed by Veera Bhatiasevi examined UGT of social media and their impact on social relationships and well-being. The study found that of all generations, 
+Generation Y
+, or Millennials, use social media the most, with 93.7% of participants who were Generation Y in the study admitting to using social media. Shortly behind Generation Y are 
+Generation X
+ and 
+Generation Z
+, with 87.9 of Gen X and 87.1 of Gen Z participants admitting to using social media, with only 82.5 of 
+Baby Boomer
+ participants using social media.
+[
+62
+]
+A study performed by Li, N., Wang, B., Li, Y., Pang, H., & Han, X. examined the role of technology, social media, and dating apps in the realm with the goal of defining success versus unsuccessful relationships when formed online. Researchers found a correlation between the strength of connections formed online and media literacy, motivation, and knowledge dynamics in today's digital age. In regard to dating, motivation plays a large role in digitally dating, with it significantly impacting attitudes and behaviors.
+[
+63
+]
+The Pew Research center examined roles of gender and sexual orientation pertaining to online dating. Researchers found that three-in-ten adults in the United States have used dating apps. They also found that on average, more men use dating apps than women, with 34% of men and 27% of women in the study using dating apps.
+[
+64
+]
+ This may be the result from the Male Loneliness epidemic, a trend where men between the ages of 18 and 34 are experiencing more loneliness than ever before, with rates being 18% higher than women in this age bracket.
+[
+65
+]
+ Applying this to UGT, men who experience loneliness will seek out media to satisfy this need; thus they may resort to using dating apps to experience a connection or to feel less lonely.
+Artificial Intelligence (AI)
+[
+edit
+]
+Another post-pandemic development is the widespread acceptance and use of 
+Artificial Intelligence
+, or AI. Platforms such as 
+ChatGPT
+, 
+Google Gemini
+, Amazon Web Services (AWS), and 
+Microsoft Copilot
+ have all developed and introduced an AI platform for individuals to utilize in their day-to-day lives.
+Uses and Gratifications theory may be able to explain the uprise in this technology and peoples' perception of AI. AI can provide convenient and quick answers to questions or requests provided by the user. This convenience appeals to users and contributes to AI use.
+[
+66
+]
+Artificial Intelligence (AI) in Education
+[
+edit
+]
+In a study conducted by Campbell Academic Technology Services, researchers looked at use of AI by students in higher education. This study performed from 2024 to 2025 showed that 86% of students use AI in their studies, with 54% of students using AI weekly, and one in four students using it daily.
+[
+67
+]
+ With the uprise of AI use, the Pew Research Center concluded from a study that one in four teachers in the United States say that AI and AI tools are causing more harm than good in K-12 education.
+[
+68
+]
+ Although, AI has a negative connotation when used in academics, the uses of AI are not always negative. Students report using AI to get help with unanswered questions, drafting outlines, brainstorming, and as a space to explore and create.
+[
+69
+]
+Artificial Intelligence (AI) and Relationships
+[
+edit
+]
+Not only is Artificial Intelligence being used for academics and in academic settings, individuals are also using AI to form new relationships - both platonically and romantically. A study performed in 2025 by Joyce, C. I., Welch, T. S., Knox, D., Adriatik, L., & Tsay, A. C. examined the acceptance of robots; especially in regards to love and companionship. The researchers examined the degree of companionship and intimacy that can be achieved by the inclusion of robots as emotional, intimate, and romantic partners. The study found that of all participants, individuals of Asian descent were most accepting of robot partners, with a M of 10.22. White individuals were least accepting of robot partners as found by the study, with a M of 8.14.
+[
+70
+]
+Researchers at Arizona State University examined the use of 
+Amazon's Alexa
+ and the correlation between users' motivations, involvement, and satisfaction. The study found that the motive of users' held a positive correlation between Entertainment and Information. The study also found that the use of Alexa and the satisfaction is linked to cognition and feeling positive emotions.
+[
+71
+]
+In addition, recent developments have shown that individuals have started developing relationships with chatbots. This can lead to further social problems for the user, as they would be classified as parasocial relationships - there is no real human behind the relationship itself. These relationships can be positive for some, but dangerous for others.
+[
+72
+]
+Artificial Intelligence (AI) and UGT
+[
+edit
+]
+All of the different uses of Artificial Intelligence directly correlates to UGT. Every user has a different motivation or use for AI depending on the circumstance which can account for the variety of ways it is used. Whether it is a student looking for a platform to explore and express creativity, a person experiencing loneliness seeking a partner to talk to, or a social media platform developer looking for an answer to customize each user's experience to be unique, the different needs accounts for the different uses of AI amongst individuals.
+[
+73
+]
+Social Networks
+[
+edit
+]
+More and more social networks are making their way to the App Store for consumers to potentially adopt. With a wide range of social networks to choose from, consumers typically adopt new technologies and platforms by considering factors such as social connections.
+In a 2025 study performed by Ahmad, H., Majid Gulzar, M., Ahmed, I., and Khalid, M., researchers discovered that there is a large rise in the role played by social connections in affecting the adoption of technology by the consumer.
+[
+74
+]
+ This directly correlates with the 
+Media Multiplexity theory
+, which suggests that stronger social ties are positively correlated with the number of social media channels used when communicating.
+[
+75
+]
+Another study, performed by Salisu, I., Sappri, M. M., Omar, M. F., Nasir, A., Ejaz, S., & Hossain, M. B. looked forward at the future of communication and platform adoption. They found that users will use social media platforms more frequently and make them their preferred method of communication. In addition, through their adoption, they will promote the use of the social media to others and ultimately get others to adopt new platforms and technologies.
+[
+76
+]
+Related theories
+[
+edit
+]
+Media system dependency theory
+[
+edit
+]
+Media system dependency theory
+ (MSDT or media dependency theory) has been studied as an offshoot of UGT. However, media dependency theory focuses on audiences' goals for media consumption as the source of their dependency; while uses and gratification theory focuses on audience's needs as drivers for media consumption. MSDT states that as a person becomes increasingly dependent on media to satisfy their needs, that media will become more important in a person's life and thereby have increased influence and effects on that person. MSDT acknowledges and builds upon UGT because it is based on the assumptions that people have different uses for media that arise from their needs.
+[
+77
+]
+Social cognitive theory
+[
+edit
+]
+Building on UGT, 
+Social Cognitive Theory
+ helped distinguish GS versus GO stimulus for media consumption. Social cognitive theory explains behavior in terms of the 
+reciprocal causation
+ between individuals, environments, and behaviors. This allows for a more personal application of UGT instead of a large, blanketing assumption about a large audience of mass media. If GO is greater than GS then there will be more audience satisfaction. Lastly, audiences' GS are not always the reality of their GO.
+[
+23
+]
+[
+78
+]
+Cultivation theory
+[
+edit
+]
+Cultivation theory
+ is concerned with understanding the role that media – specifically television – plays in shaping a person's world view. Whereas UGT tries to understand the motivations that drive media usage, cultivation theory focuses on the psychological effects of media. Cultivation theory is used especially to study violence in television and how it shapes audience's understanding of the reality of violence in society. Often, because of media's influence, audiences have a more heightened and unrealistic perception of the amount of violence. A UGT approach may be implemented to Cultivation theory cases to understand why an audience would seek violent media and if audiences seek 
+television violence
+ to satisfy the need of confirmation of their worldview.
+[
+79
+]
+Hypodermic needle model
+[
+edit
+]
+Hypodermic needle model
+ (known as the hypodermic-syringe model, transmission-belt model, or magic bullet theory) is a model of 
+communication
+ suggesting that an intended message is directly received and wholly accepted by the receiver. The model was originally rooted in 1930s 
+behaviourism
+ and was largely considered obsolete for a long time, but 
+big data
+ analytics-based 
+mass customisation
+ has led to a modern revival of the basic idea. After that, a shift which rediscovered the relationship between media and people occurred and led to establishment of uses and gratifications approach.
+[
+citation needed
+]
+Mass media
+[
+edit
+]
+In 
+media studies
+, 
+mass communication
+, 
+media psychology
+, 
+communication theory
+, and 
+sociology
+, 
+media influence
+ and 
+media effects
+ are topics relating to 
+mass media
+ and 
+media culture
+'s effects on individual or an audience's thoughts, attitudes, and behavior.
+[
+citation needed
+]
+ Whether it is written, televised, or spoken, mass media reaches a large audience. Mass media's role and effect in shaping 
+modern culture
+ are central issues for study of culture.
+[
+80
+]
+Theory criticism
+[
+edit
+]
+Uses and gratifications theory has, almost since its inception, been viewed critics as not meeting the standards necessary to be a theory. Critics argue that it instead is more of an approach to analysis or a data-collecting strategy.
+[
+81
+]
+[
+82
+]
+[
+83
+]
+ Common criticism include that gratifications are more dependent on input by researchers than on decisions made by research subjects;
+[
+84
+]
+ that early research utilized flawed methodologies that led findings to be overestimated;
+[
+84
+]
+ that audiences of different ages likely have different motivations for using identical media, and also likely have different gratifications;
+[
+85
+]
+ that most research relies on pure recollection of memory rather than data;
+[
+8
+]
+ and that it goes too far in claiming that people are free to choose the media and the interpretations they desire.
+[
+82
+]
+As a sociologically based theory, UGT has little to no benefit to psychology due to its weakness in operational definitions and weak analytical mode. It also is focused too narrowly on the individual and neglects the social structure and place of the media in that structure. Ruggiero wrote that "most scholars agree that early research had little theoretical coherence and was primarily behaviorist and individualist in its methodological tendencies."
+[
+17
+]
+ Blumler and other critics have argued that the line between gratification and satisfaction is blurred, and Blumler wrote that "the nature of the theory underlying uses and gratifications research is not totally clear."
+[
+86
+]
+ McQuail criticized the UGT as too cumbersome and tried to do too much, arguing that there is no real way of testing the theory through content analysis or surveys.
+[
+87
+]
+Among the most criticized tenets of uses and gratifications as theory is the assumption of an active audience. Ruggerio noted three assumptions necessary to the idea of active audience: First, media selection is initiated by the individual. Second, expectations regarding the use of media must be a product of individual predispositions, social interactions and environmental factors. And third, the active audience exhibits goal-directed behavior. This concept of active audience finds, at best, limited acceptance outside of the United States.
+[
+17
+]
+Jay Blumler presented a number of points as to why UGT cannot measure an active audience. He stated, "The issue to be considered here is whether what has been thought about Uses and Gratifications Theory has been an article of faith and if it could now be converted into an empirical question such as: How to measure an active audience?" Blumler then offered suggestions about the kinds of activity the audiences were engaging with in the different types of media: utility, intentionality, selectivity, and imperviousness to influence.
+[
+88
+]
+ In 1973, Blumler, McQuail and Brown extended Lasswell's four groups to include four more primary factors for media usage: diversion, personal relationships, personal identity, and surveillance.
+[
+8
+]
+Severin and Tankard also argued that most of the data collection method used in uses and gratification studies are self-report questionnaires, which is not a reliable way to ascertain the genuine reason for using the media because they believe that individuals can not respond accurately to questions about their own feelings and behavior.
+[
+89
+]
+See also
+[
+edit
+]
+Society portal
+Influence of mass media
+Outline of communication
+Theories of media exposure
+References
+[
+edit
+]
+↑
+Katz, Elihu (1 January 1959). 
+"Mass Communications Research and the Study of Popular Culture: An Editorial Note on a Possible Future for This Journal"
+. 
+Studies in Public Communication
+. 
+2
+: 
+1–
+6. Archived from 
+the original
+ on 14 May 2010.
+1
+2
+3
+Severin, Werner J.; Tankard Jr., James W. (2000). "2: New Media Theory". 
+Communication Theories: Origins, Methods and Uses in the Mass Media
+. Addison Wesley Longman. 
+ISBN
+978-0-8013-3335-4
+.
+[
+page
+needed
+]
+1
+2
+McQuail, Denis
+ (2010). 
+Mass communication theory: an introduction
+. London: 
+SAGE Publications
+. pp.
+420–
+430. 
+ISBN
+978-1-84920-292-3
+.
+↑
+"What Can Uses and Gratifications Theory Tell Us About Social Media?"
+. 
+Ithink
+. 29 July 2010
+. Retrieved 
+17 October
+ 2011
+.
+↑
+Baran, Stanley J.; Davis, Dennis K. (2009). 
+Mass communication theory: foundations, ferment, and future
+ (6th
+ed.). Boston, MA: 
+Wadsworth
+. p.
+416. 
+ISBN
+978-0-495-89887-0
+. Retrieved 
+18 October
+ 2013
+.
+↑
+Lazarsfeld, Paul F.
+ (1940). 
+Radio and the printed page; an introduction to the study of radio and its role in the communication of ideas
+. New York, New York: 
+Duell, Sloan, and Pearce
+. 
+ISBN
+978-0-405-03575-3
+.
+{{
+cite book
+}}
+: 
+ISBN / Date incompatibility (
+help
+)
+1
+2
+3
+4
+5
+6
+7
+West, Richard L., and Lynn H. Turner. "Uses and Gratifications Theory." Introducing Communication Theory: Analysis and Application. Boston: McGraw-Hill, 2010. 392–409. Print.
+1
+2
+3
+4
+5
+Katz, Elihu; Blumler, Jay G.; Gurevitch, Michael (1973). "Uses and Gratifications Research". 
+The Public Opinion Quarterly
+. 
+37
+ (4): 
+509–
+523. 
+doi
+:
+10.1086/268109
+. 
+JSTOR
+2747854
+. 
+S2CID
+146632763
+.
+↑
+Rubin, Alan (1984). "Ritualized and instrumental television viewing". 
+Journal of Communication
+. 
+34
+ (3): 
+67–
+77. 
+doi
+:
+10.1111/j.1460-2466.1984.tb02174.x
+.
+↑
+Levy, Mark; Sven Windahl (1984). "Audience activity and gratifications: A conceptual clarification and exploration". 
+Communication Research
+: 
+51–
+78. 
+doi
+:
+10.1177/009365084011001003
+. 
+S2CID
+145257893
+.
+↑
+Levy, M. R.; Windahl, S. (1985). "The concept of audience activity". In Rosengren, Karl Erik; Wenner, Lawrence A.; Palmgreen, Philip (eds.). 
+Media Gratifications Research: Current Perspectives
+. SAGE Publications. pp.
+109–
+122. 
+ISBN
+978-0-8039-2471-0
+.
+↑
+Donohew, Lewis; Palmgreen, Philip; Rayburn, J. D. (June 1987). "Social and psychological origins of media use: A lifestyle analysis". 
+Journal of Broadcasting & Electronic Media
+. 
+31
+ (3): 
+255–
+278. 
+doi
+:
+10.1080/08838158709386663
+.
+↑
+"Mass Media Contexts:Mass Communication in Contemporary Society"
+(PDF)
+. Kendall Hunt. p.
+352.
+↑
+Palmgreen, Philip; Wenner, Lawrence A.; Rayburn, J.D. (April 1980). "Relations Between Gratifications Sought and Obtained: A Study of Television News". 
+Communication Research
+. 
+7
+ (2): 
+161–
+192. 
+doi
+:
+10.1177/009365028000700202
+. 
+S2CID
+145694900
+.
+↑
+Rubin, Rebecca B.; Palmgreen, Philip; Sypher, Howard E. (2020). "Political Media Gratifications Scale". 
+Communication Research Measures
+. pp.
+296–
+300. 
+doi
+:
+10.4324/9781003064343-49
+. 
+ISBN
+978-1-003-06434-3
+. 
+S2CID
+225503658
+.
+↑
+Palmgreen, Philip; Rayburn, J. D. (December 1985). "A comparison of gratification models of media satisfaction". 
+Communication Monographs
+. 
+52
+ (4): 
+334–
+346. 
+doi
+:
+10.1080/03637758509376116
+.
+1
+2
+3
+Ruggiero, Thomas E. (February 2000). "Uses and Gratifications Theory in the 21st Century". 
+Mass Communication and Society
+. 
+3
+ (1): 
+3–
+37. 
+doi
+:
+10.1207/s15327825mcs0301_02
+. 
+S2CID
+15269098
+.
+↑
+Leung, Louis; Wei, Ran (June 2000). "More Than Just Talk on the Move: Uses and Gratifications of the Cellular Phone". 
+Journalism & Mass Communication Quarterly
+. 
+77
+ (2): 
+308–
+320. 
+doi
+:
+10.1177/107769900007700206
+. 
+S2CID
+145212180
+.
+↑
+Chua, Alton Y.K.; Dion Hoe-Lian Goh; Chei Sian Lee (2012). "Mobile Content Contribution and Retrieval: An Exploratory Study Using the Uses and Gratifications Paradigm". 
+Information Processing & Management
+. 
+48
+ (1): 
+13–
+22. 
+doi
+:
+10.1016/j.ipm.2011.04.002
+. 
+hdl
+:
+10220/11601
+.
+1
+2
+Grellhesl, Melanie; Narissra M. Punyanunt-Carter (2012). "Using the Uses and Gratifications Theory to Understand Gratifications Sought through Text Messaging Practices of Male and Female Undergraduate Students". 
+Computers in Human Behavior
+. 
+28
+ (6): 
+2175–
+2181. 
+doi
+:
+10.1016/j.chb.2012.06.024
+.
+↑
+Leung, L. (2001). "College student motives for chatting on ICQ". 
+New Media & Society
+. 
+3
+ (4): 
+482–
+500. 
+doi
+:
+10.1177/14614440122226209
+. 
+S2CID
+13578948
+.
+↑
+Stafford, Thomas F.; Marla Royne Stafford; 
+Lawrence L. Schkade
+ (Spring 2004). "Determining Uses and Gratifications for the Internet". 
+Decision Sciences
+. 
+35
+ (2): 
+259–
+288. 
+doi
+:
+10.1111/j.00117315.2004.02524.x
+.
+1
+2
+LaRose, Robert; Dana Mastro; Matthew S. Eastin (2001). 
+"Understanding Internet Usage: A Social-Cognitive Approach to Uses and Gratifications"
+(PDF)
+. 
+Social Science Computer Review
+. 
+19
+ (395): 
+395–
+413. 
+doi
+:
+10.1177/089443930101900401
+. 
+S2CID
+31973510
+.
+↑
+Ifinedo, Princely (2016). "Applying uses and gratifications theory and social influence processes to understand students' pervasive adoption of social networking sites: Perspectives from the Americas". 
+International Journal of Information Management
+. 
+36
+ (2): 
+192–
+206. 
+doi
+:
+10.1016/j.ijinfomgt.2015.11.007
+.
+↑
+Wang, Zheng; John M. Tchernev; Tyler Solloway (2012). "A Dynamic Longitudinal Examination of Social Media Use, Needs, and Gratifications Among College Students". 
+Computers in Human Behavior
+. 
+28
+ (5): 
+1829–
+1839. 
+doi
+:
+10.1016/j.chb.2012.05.001
+. 
+S2CID
+639979
+.
+↑
+Lee, Chei Sian; Long Ma (2012). "News Sharing in Social Media: The Effect of Gratifications and Prior Experience". 
+Computers in Human Behavior
+. 
+28
+ (2): 
+331–
+339. 
+doi
+:
+10.1016/j.chb.2011.10.002
+. 
+S2CID
+679551
+.
+↑
+Hicks, Amy; Stephen Comp; Jeannie Horovitz; Madeline Hovarter; Maya Miki; Jennifer L. Bevan (2012). "Why People Use Yelp.com: An Exploration of Uses and Gratifications". 
+Computers in Human Behavior
+. 
+28
+ (6): 
+2274–
+2279. 
+doi
+:
+10.1016/j.chb.2012.06.034
+.
+↑
+Wu, Jen-Her; Wang, Shu-Ching; Tsai, Ho-Huang (November 2010). "Falling in love with online games: The uses and gratifications perspective". 
+Computers in Human Behavior
+. 
+26
+ (6): 
+1862–
+1871. 
+doi
+:
+10.1016/j.chb.2010.07.033
+.
+↑
+Rauschnabel, Philipp A.; Rossmann, Alexander; Dieck, M. Claudia tom (2017). 
+"An adoption framework for mobile augmented reality games: The case of Pokémon Go"
+(PDF)
+. 
+Computers in Human Behavior
+. 
+76
+: 
+276–
+286. 
+doi
+:
+10.1016/j.chb.2017.07.030
+. 
+S2CID
+45215074
+.
+↑
+Bartsch, Anne; Reinhold Viehoff (29 March 2010). 
+"The Use of Media Entertainment and Emotional Gratification"
+. 
+Procedia – Social and Behavioral Sciences
+. 
+5
+: 
+2247–
+2255. 
+doi
+:
+10.1016/j.sbspro.2010.07.444
+.
+↑
+Zillmann, D
+ (1988). "Mood management through communication choices". 
+American Behavioral Scientist
+. 
+31
+ (3): 
+327–
+340. 
+doi
+:
+10.1177/000276488031003005
+. 
+S2CID
+143633858
+.
+↑
+Zillmann, Dolf (January 2000). "Mood Management in the Context of Selective Exposure Theory". 
+Annals of the International Communication Association
+. 
+23
+ (1): 
+103–
+123. 
+doi
+:
+10.1080/23808985.2000.11678971
+. 
+S2CID
+148208494
+.
+↑
+Raney, A. A.
+ (2003). J. Bryant; D. Roskos-Ewoldsen; J. Cantor (eds.). 
+Communication and emotion: Essays in honor of Dolf Zillmann
+. Mahwah, NJ: Lawrence Erlbaum Associates. pp.
+61–
+84.
+↑
+Zillmann, D.
+ (1996). Vorderer, P.; H. J. Wulff; M. Friedrichsen (eds.). 
+Suspense: Conceptualizations, theoretical analyses, and empirical explorations
+. Mahwah, NJ: Lawrence Erlbaum Associates. pp.
+199–
+231.
+↑
+Zuckerman, M. (1979). 
+Sensation Seeking: Beyond the optimal level of arousal
+. New York: Wiley.
+↑
+Mares, M.-L.; Cantor, J. (1992). "Elderly viewers' responses to televised portrayals of old age". 
+Communication Research
+. 
+19
+ (4): 
+459–
+478. 
+doi
+:
+10.1177/009365092019004004
+. 
+S2CID
+146427447
+.
+↑
+Knobloch S, 
+Zillmann D
+ (December 2003). "Appeal of love themes in popular music". 
+Psychological Reports
+. 
+93
+ (3 Pt 1): 
+653–
+658. 
+doi
+:
+10.2466/pr0.2003.93.3.653
+. 
+PMID
+14723423
+.
+↑
+Knobloch, S. (2003). 
+"Mood adjustment via mass communication"
+(PDF)
+. 
+Journal of Communication
+. 
+53
+ (2): 
+233–
+250. 
+doi
+:
+10.1093/joc/53.2.233
+. 
+hdl
+:
+2027.42/72504
+.
+↑
+Knobloch-Westerwick, S.; Alter, S. (2006). "Mood adjustment to social situations through mass media use: How men ruminate and women dissipate angry moods". 
+Human Communication Research
+. 
+32
+: 
+58–
+73. 
+doi
+:
+10.1111/j.1468-2958.2006.00003.x
+. 
+hdl
+:
+2027.42/75109
+. 
+S2CID
+54958628
+.
+↑
+Vorderer, P; Steen, F.; Chan, E. (2006). Bryant, J.; Vorderer, P. (eds.). 
+Psychology of Entertainment
+. Mahwah, NJ: Lawrence Erlbaum Associates.
+↑
+Bartsch, Anne; Reinhold Viehoff (2010). 
+"The Use of Media Entertainment and Emotional Gratification"
+. 
+Procedia – Social and Behavioral Sciences
+. 
+5
+: 
+2247–
+2255. 
+doi
+:
+10.1016/j.sbspro.2010.07.444
+.
+↑
+Sückfull, M. (2004). 
+Rezeptionsmodalitäten. Ein integratives Konstrukt für die Medienwirkungsforschung
+. München: Reinhard Fischer.
+↑
+Oliver, Mary Beth
+ (March 1993). "Exploring the Paradox of the Enjoyment of Sad Films". 
+Human Communication Research
+. 
+19
+ (3): 
+315–
+342. 
+doi
+:
+10.1111/j.1468-2958.1993.tb00304.x
+.
+↑
+Oliver, Mary Beth
+; Weaver, III, James B.; Sargent, Stephanie Lee (June 2000). "An Examination of Factors Related to Sex Differences in Enjoyment of Sad Films". 
+Journal of Broadcasting & Electronic Media
+. 
+44
+ (2): 
+282–
+300. 
+doi
+:
+10.1207/s15506878jobem4402_8
+. 
+S2CID
+144599970
+.
+↑
+Mundorf, N.; Mundorf, J. (2003). "Gender socialization of horror". In J. Bryant; D. Roskos-Ewoldsen; J. Cantor (eds.). 
+Communication and Emotion. Essays in honor of Dolf Zillmann
+. Mahwah, NJ: Lawrence Erlbaum. pp.
+155–
+178.
+↑
+Horton D, Wohl RR (August 1956). "Mass communication and para-social interaction; observations on intimacy at a distance". 
+Psychiatry
+. 
+19
+ (3): 
+215–
+229. 
+doi
+:
+10.1080/00332747.1956.11023049
+. 
+PMID
+13359569
+.
+↑
+Kilmmt, C.; Hartmann, T.; Schramm, H.; Vorderer, P. (May 2003). "The perception of avatars: Parasocial interactions with digital characters". 
+Vortrag Gehalten Auf der Jahrestagung der International Communication Association, San Diego
+.
+↑
+Rubin, Alan M.; Perse, Elizabeth M. (December 1987). "Audience Activity and Soap Opera Involvement A Uses and Effects Investigation". 
+Human Communication Research
+. 
+14
+ (2): 
+246–
+268. 
+doi
+:
+10.1111/j.1468-2958.1987.tb00129.x
+.
+↑
+Busselle, Rick; Bilandzic, Helena (23 November 2009). 
+"Measuring Narrative Engagement"
+(PDF)
+. 
+Media Psychology
+. 
+12
+ (4): 
+321–
+347. 
+doi
+:
+10.1080/15213260903287259
+. 
+S2CID
+144767356
+.
+↑
+Green MC, Brock TC (November 2000). "The role of transportation in the persuasiveness of public narratives". 
+Journal of Personality and Social Psychology
+. 
+79
+ (5): 
+701–
+721. 
+Bibcode
+:
+2000JPSP...79..701G
+. 
+doi
+:
+10.1037/0022-3514.79.5.701
+. 
+PMID
+11079236
+. 
+S2CID
+10197772
+.
+↑
+Igartua, Juan-José (January 2010). "Identification with characters and narrative persuasion through fictional feature films". 
+Communications
+. 
+35
+ (4). 
+doi
+:
+10.1515/comm.2010.019
+. 
+S2CID
+59582658
+.
+↑
+Oliver, M.B.; Bartsch, A. (2010). 
+"Appreciation as audience response: Exploring entertainment gratifications beyond hedonism"
+(PDF)
+. 
+Human Communication Research
+. 
+36
+: 
+53–
+81. 
+doi
+:
+10.1111/j.1468-2958.2009.01368.x
+.
+↑
+Tesser, A.; Millar, K.; Wu, C. H. (1988). "On the perceived functions of movies". 
+The Journal of Psychology
+. 
+122
+ (5): 
+441–
+449. 
+doi
+:
+10.1080/00223980.1988.10542949
+.
+↑
+Oliver, Mary Beth (March 2008). "Tender Affective States as Predictors of Entertainment Preference". 
+Journal of Communication
+. 
+58
+ (1): 
+40–
+61. 
+doi
+:
+10.1111/j.1460-2466.2007.00373.x
+.
+↑
+Oliver, M.B.; Raney, A.A. (2011). "Entertainment as Pleasurable and Meaningful: Identifying Hedonic and Eudaimonic Motivations for Entertainment Consumption". 
+Journal of Communication
+. 
+61
+ (5): 
+984–
+1004. 
+doi
+:
+10.1111/j.1460-2466.2011.01585.x
+. 
+S2CID
+5670385
+.
+↑
+Waterman, Alan S. (1993). "Two conceptions of happiness: Contrasts of personal expressiveness (eudaimonia) and hedonic enjoyment". 
+Journal of Personality and Social Psychology
+. 
+64
+ (4): 
+678–
+691. 
+Bibcode
+:
+1993JPSP...64..678W
+. 
+doi
+:
+10.1037/0022-3514.64.4.678
+.
+↑
+Katz, Elihu; Haas, Hadassah; Gurevitch, Michael (April 1973). 
+"On the Use of the Mass Media for Important Things"
+. 
+American Sociological Review
+. 
+38
+ (2): 164. 
+Bibcode
+:
+1973ASRev..38..164K
+. 
+doi
+:
+10.2307/2094393
+. 
+JSTOR
+2094393
+. 
+S2CID
+14263420
+. Archived from 
+the original
+ on 19 August 2016.
+↑
+Lim, Chaeyun; Ratan, Rabindra; Foxman, Maxwell; Beyea, David; Jeong, David; Leith, Alex P. (5 February 2025). 
+"Examining attitudes about the virtual workplace: Associations between zoom fatigue, impression management, and virtual meeting adoption intent"
+. 
+PLOS ONE
+. 
+20
+ (2) e0312354. 
+Bibcode
+:
+2025PLoSO..2012354L
+. 
+doi
+:
+10.1371/journal.pone.0312354
+. 
+ISSN
+1932-6203
+. 
+PMC
+11798524
+. 
+PMID
+39908226
+.
+↑
+Webb, Michele (2021). 
+"Zoom Fatigue and How to Prevent It"
+. 
+Journal of Registry Management
+. 
+48
+ (4): 
+181–
+182. 
+ISSN
+1945-6123
+. 
+PMC
+10198405
+. 
+PMID
+37260873
+.
+↑
+Ratan, Rabindra; Miller, Dave B.; Bailenson, Jeremy N. (February 2022). 
+"Facial Appearance Dissatisfaction Explains Differences in Zoom Fatigue"
+. 
+Cyberpsychology, Behavior and Social Networking
+. 
+25
+ (2): 
+124–
+129. 
+doi
+:
+10.1089/cyber.2021.0112
+. 
+ISSN
+2152-2723
+. 
+PMC
+8864415
+. 
+PMID
+34842445
+.
+↑
+Tran, Huu Dat; Diep, Pham Phuong Uyen (3 October 2025). "
+'To swipe, or not to swipe': exploring the uses and gratifications of dating applications among young adults of the LGBTIQ+ community". 
+Information, Communication & Society
+. 
+28
+ (13): 
+2268–
+2285. 
+doi
+:
+10.1080/1369118X.2024.2433546
+. 
+ISSN
+1369-118X
+.
+↑
+Bhatiasevi, Veera (2024). 
+"The uses and gratifications of social media and their impact on social relationships and psychological well-being"
+. 
+Frontiers in Psychiatry
+. 
+15
+ 1260565. 
+doi
+:
+10.3389/fpsyt.2024.1260565
+. 
+ISSN
+1664-0640
+. 
+PMC
+10944947
+. 
+PMID
+38501079
+.
+↑
+Li, Ning; Wang, Bin; Li, Yanglin; Pang, Hao; Han, Xingzhi (1 June 2025). "RETRACTED ARTICLE: Beyond the Swipe: Investigating the Interplay of Technology, Media, and Human Behavior in Digital Romance". 
+Journal of the Knowledge Economy
+. 
+16
+ (2): 
+6124–
+6160. 
+doi
+:
+10.1007/s13132-024-01802-6
+. 
+ISSN
+1868-7873
+.
+↑
+McClain, Emily A. Vogels and Colleen (2 February 2023). 
+"Key findings about online dating in the U.S."
+Pew Research Center
+. Retrieved 
+19 November
+ 2025
+.
+↑
+"Male loneliness and isolation: What the data shows"
+. 
+American Institute for Boys and Men
+. Retrieved 
+19 November
+ 2025
+.
+↑
+Saputri, Stephanie Bella (13 April 2024). 
+"The Use of GPT Chat Phenomenon in the Uses & Gratification Theory Perspective"
+. 
+Journal of Electrical Systems
+. 
+20
+ (5s): 
+1286–
+1291. 
+doi
+:
+10.52783/jes.2456
+. 
+ISSN
+1112-5209
+.
+↑
+"AI in Higher Education: A Meta Summary of Recent Surveys of Students and Faculty – Campbell Academic Technology Services"
+. 
+sites.campbell.edu
+. Retrieved 
+19 November
+ 2025
+.
+↑
+Lin, Luona (15 May 2024). 
+"A quarter of U.S. teachers say AI tools do more harm than good in K-12 education"
+. 
+Pew Research Center
+. Retrieved 
+19 November
+ 2025
+.
+↑
+"Students Are Using AI Already. Here's What They Think Adults Should Know | Harvard Graduate School of Education"
+. 
+www.gse.harvard.edu
+. 10 September 2024
+. Retrieved 
+19 November
+ 2025
+.
+↑
+Chang, I. Joyce; Welch, Tim S.; Knox, David; Likcani, Adriatik; Tsay, Allison C. (15 April 2025). 
+"Outsourcing Love, Companionship, and Sex: Robot Acceptance and Concerns"
+. 
+Sexes
+. 
+6
+ (2): 17. 
+doi
+:
+10.3390/sexes6020017
+. 
+ISSN
+2411-5118
+.
+↑
+Yu, Weiwen (3 June 2025). 
+"The Use of Artificial Intelligence: Exploring Using Motivations, Involvement, and Satisfaction with the Case of Alexa"
+. 
+Journalism and Media
+. 
+6
+ (2): 82. 
+doi
+:
+10.3390/journalmedia6020082
+. 
+ISSN
+2673-5172
+.
+↑
+page, Rhiannon Williamsarchive. 
+"It's surprisingly easy to stumble into a relationship with an AI chatbot"
+. 
+MIT Technology Review
+. Retrieved 
+19 November
+ 2025
+.
+↑
+Lin, Zhihuai; Ng, Yu-Leung (2 September 2025). 
+"Unraveling Gratifications, Concerns, and Acceptance of Generative Artificial Intelligence"
+. 
+International Journal of Human–Computer Interaction
+. 
+41
+ (17): 
+10725–
+10742. 
+doi
+:
+10.1080/10447318.2024.2436749
+. 
+ISSN
+1044-7318
+.
+↑
+Ahmad, Hasnain; Gulzar, Muhammad Majid; Ahmed, Ijaz; Khalid, Muhammad (27 March 2025). 
+"Adoption of modern digital innovations: a systematic review of social impacts in online community forums"
+. 
+Social Network Analysis and Mining
+. 
+15
+ (1): 29. 
+doi
+:
+10.1007/s13278-025-01450-x
+. 
+ISSN
+1869-5469
+.
+↑
+Miczo, Nathan; Mariani, Theresa; Donahue, Crystal (21 April 2011). "The Strength of Strong Ties: Media Multiplexity, Communication Motives, and the Maintenance of Geographically Close Friendships". 
+Communication Reports
+. 
+24
+ (1): 
+12–
+24. 
+doi
+:
+10.1080/08934215.2011.555322
+. 
+ISSN
+0893-4215
+.
+↑
+Salisu, Isyaku; Sappri, Mazlan Mohd; Omar, Mohd Faizal; Nasir, Aemin; Ejaz, Sarmad; Hossain, Md Billal (5 July 2025). 
+"Social media applications through the lens of DeLone and McLean's information system success model: does perceived privacy matter?"
+. 
+Humanities and Social Sciences Communications
+. 
+12
+ (1): 1028. 
+doi
+:
+10.1057/s41599-025-05010-8
+. 
+ISSN
+2662-9992
+.
+↑
+Ball-Rokeach, S.J.
+; 
+DeFleur, M.L.
+ (January 1976). "A dependency model of mass-media effects". 
+Communication Research
+. 
+3
+ (1): 
+3–
+21. 
+doi
+:
+10.1177/009365027600300101
+. 
+S2CID
+145125706
+.
+↑
+Palmgreen, Philip; Wenner, Lawrence A.; Rosengren, Karl Erik (1985). "Uses and gratifications research: The past ten years". In Rosengren, Karl Erik; Wenner, Lawrence A.; Palmgreen, Philip (eds.). 
+Media Gratifications Research: Current Perspectives
+. SAGE Publications. pp.
+11–
+37. 
+ISBN
+978-0-8039-2471-0
+.
+↑
+"Gerbner's Cultivation Theory in Media Communication"
+. 7 September 2023
+. Retrieved 
+27 February
+ 2024
+.
+↑
+Harvey, G.L. (1 July 1992). 
+Media information review, January--June 1992
+ (Report). 
+doi
+:
+10.2172/7107267
+. 
+OSTI
+7107267
+.
+↑
+Littlejohn, Stephen W. (2002). 
+Theories of Human Communication
+. Wadsworth/Thomson Learning. 
+ISBN
+978-0-534-54957-2
+.
+1
+2
+Severin, Werner J; Tankard, James W (1997). 
+Communication theories: origins, methods, and uses in the mass media
+. Longman. 
+ISBN
+978-0-8013-1703-3
+. 
+OCLC
+1131288435
+.
+↑
+McQuail, Denis
+ (1994). 
+Mass Communication Theory An Introduction
+. 
+SAGE Publications
+. 
+ISBN
+978-0-8039-7784-6
+.
+1
+2
+Lometti, G. E.; Reeves, B.; Bybee, C. R. (1977). "Investigating the assumptions of uses and gratifications research". 
+Communication Research
+. 
+4
+ (3): 
+321–
+338. 
+doi
+:
+10.1177/009365027700400305
+. 
+S2CID
+145381733
+.
+↑
+Greenberg, B. S. (1974). "Gratifications of television viewing and their correlates for British children". In Blumler, Jay G.; Katz, Elihu (eds.). 
+The Uses of Mass Communications: Current Perspectives on Gratifications Research
+. SAGE Publications. pp.
+71–
+92. 
+ISBN
+978-0-8039-0340-1
+.
+↑
+Blumler, Jay G. (January 1979). "The Role of Theory in Uses and Gratifications Studies". 
+Communication Research
+. 
+6
+ (1): 
+9–
+36. 
+doi
+:
+10.1177/009365027900600102
+. 
+S2CID
+144490637
+.
+↑
+McQuail, D. (1984). With the benefit of hindsight: Reflections on uses and gratifications research. Critical Studies in Media Communication, 1(2), 177-193.
+↑
+West, Richard L., and Lynn H. Turner. "Uses and Gratifications Theory." Introducing Communication Theory: Analysis and Application. Boston: McGraw-Hill, 2010. 392–401. Print.
+↑
+Infante D.A, Rancer A.S, Avtgis T.A (2010) Contemporary Communication Theory. 8. 353-354
+Further reading
+[
+edit
+]
+Blumler, J.
+; 
+Katz, E.
+ (1974). 
+The Uses of Mass Communication: Current Perspectives on Gratification Research
+. London: 
+SAGE Publications
+.
+Straubhaar, Joseph D.; LaRose, Robert; Straubhaar, Josheph (2010). 
+Media now: communications media in the information age
+ (6
+ed.). Belmont: Wadsworth. 
+ISBN
+978-0-495-57008-0
+.
+Melvin Defleur Ball-Rokeach, S. J. (1989). 
+Theories of Mass Communication
+.
+Grant, A. E. (April 1998). Dependency and control. Paper presented to the Annual Convention of the Association of Educators in Journalism and Mass Communications, Baltimore, Maryland (Report).
+Infante, Dominic A.; Rancer, Andrew S.; Womack, Deanna F. (1993). 
+Building Communication Theory
+. pp.
+204–
+412.
+Infante, Dominic A.; Rancer, Andrew S.; Avtgis, Theodore A. (2009). 
+Contemporary Communication Theory
+. Kendall Hunt Publishing Company. 
+ISBN
+978-0-7575-6634-9
+.
+Katz, E.
+ (1987). 
+"Communication research since Lazarsfeld"
+. 
+Public Opinion Quarterly
+. 
+51
+ (4 PART 2): 
+525–
+545. 
+doi
+:
+10.1093/poq/51.4_PART_2.S25
+. Archived from 
+the original
+ on 30 November 2016.
+Katz, E.
+ (1959). "Mass communication research and the study of culture". 
+Studies in Public Communication
+. 
+2
+: 
+1–
+6.
+Katz, E.
+; 
+Blumler, J. G.
+; Gurevitch, M. (1974). 
+Utilization of mass communication by the individual. In J. G. Blumler, & E. Katz (Eds.), The uses of mass communications: Current perspectives on gratifications research
+. Beverly Hills: Sage. pp.
+19–
+32.
+Katz, E.
+; 
+Haas, H.
+; Gurevitch, M. (1973). 
+"On the use of the mass media for important things"
+. 
+American Sociological Review
+. 
+38
+ (2): 
+164–
+181. 
+Bibcode
+:
+1973ASRev..38..164K
+. 
+doi
+:
+10.2307/2094393
+. 
+JSTOR
+2094393
+. 
+S2CID
+14263420
+. Archived from 
+the original
+ on 21 October 2016.
+Laughey, Dan. 
+Key Themes in Media Theory
+. pp.
+26–
+27 
+–
+ via Behaviourism and Media Effects.
+Lazarsfeld, P.F.
+ (1940). 
+"Radio and the Printed Page."
+. New York: Dvell, Sloan, Pearce.
+McQuail, D.
+; Blumler, J. G.; Brown, J. (1972). 
+The television audience: A revised perspective
+. Middlesex, England: Penguin. pp.
+135–
+165 
+–
+ via In D. McQuail (Ed.), Sociology of Mass Communication.
+McQuail, D.
+ (1983). 
+With Benefits to Hindsight: Reflections on Uses and Gratifications Research
+. 
+SAGE Publications
+–
+ via Critical Studies in Mass Communication Theory: And Introduction.
+McQuail, D.
+ (2010). 
+McQuails Mass Communication Theory
+ (6
+ed.). London: 
+SAGE Publications
+.
+Palmgreen, Philip; Rayburn, J. D. (December 1985). "A comparison of gratification models of media satisfaction". 
+Communication Monographs
+. 
+52
+ (4): 
+334–
+346. 
+doi
+:
+10.1080/03637758509376116
+.
+Rehman, S. (1983). Correlation between gratifications sought and obtained from the movies. Doctoral dissertation, Bowling Green State University, Ohio (Report).
+Roger, Tony (28 August 2019). 
+"Are Newspapers Dying?"
+. 
+ThoughtCo
+. 
+Archived
+ from the original on 20 March 2023
+. Retrieved 
+25 September
+ 2023
+.
+Rubin, A. M.; Windahl, S. (1982). 
+Mass media uses and dependency: A social systems approach to uses and gratifications. Paper presented to the meeting of the International Communication Association, Boston, MA
+.
+Retrieved from "
+https://en.wikipedia.org/w/index.php?title=Uses_and_gratifications_theory&oldid=1383533411
+"
+Category
+: 
+Communication theory
+Hidden categories: 
+Articles with short description
+Short description matches Wikidata
+Use dmy dates from February 2025
+Wikipedia articles needing page number citations from December 2021
+CS1 errors: ISBN date
+All articles with incomplete citations
+Articles with incomplete citations from September 2023
+All articles with unsourced statements
+Articles with unsourced statements from September 2023
+Articles with unsourced statements from February 2026
+ This page was last edited on 3 November 2026, at 05:22
+ (UTC)
+.
+Page was rendered with 
+Parsoid
+.
+Text is available under the 
+Creative Commons Attribution-ShareAlike 4.0 License
+;
+additional terms may apply. By using this site, you agree to the 
+Terms of Use
+ and 
+Privacy Policy
+. Wikipedia® is a registered trademark of the 
+Wikimedia Foundation, Inc.
+, a non-profit organization.
+Privacy policy
+About Wikipedia
+Disclaimers
+Contact Wikipedia
+Legal & safety contacts
+Code of Conduct
+Developers
+Statistics
+Cookie statement
+Mobile view
+Search
+Search
+Toggle the table of contents
+Uses and gratifications theory
+15 languages
+Add topic
