@@ -144,14 +144,8 @@ Khi đánh giá các ngách trỗi sinh từ thời đại AI (như *Analog Horr
 
 #### Nhóm B: Các "Ngách trong ngách Bất đối xứng" (Asymmetric Micro-Niches — Nguồn Á Đông độc quyền + Đóng gói Global Tier 1)
 
-##### 1. [AMN-1: Extreme Survival & Uncharted Disasters](../../../Niches/AMN-1_Extreme-Survival/Niche.md) (Hồ sơ Thảm họa Sinh tồn & Những Chuyến Thám hiểm Tử thần Có thật)
-- **Hồ sơ chuyên sâu (Sourcing Spike & Competitor Teardown):** Xem chi tiết tại **[AMN-1_Extreme-Survival-Disasters.md](../../../Niches/AMN-1_Extreme-Survival/Niche.md)**.
-- **Khái niệm:** Tái hiện từng giờ các vụ tai nạn thám hiểm, mắc kẹt hang động ngầm, lạc trên núi tuyết tử thần (như cung đường cấm Ngao Thái - Ao-Tai Line ở Tần Lĩnh nơi hàng chục phượt thủ bỏ mạng, thảm họa Ultra-Marathon Bạch Ngân, tai nạn lặn hang Karst Quảng Tây) dựa trên biên bản cứu hộ và hồi ký người sống sót (Assumption, SRC-24 ⚠️ nguồn chưa kiểm chứng).
-- **Nguồn tư liệu đầu vào (Sourcing = 9.5/10):** Kho tư liệu khổng lồ, chi tiết từng phút trên **diễn đàn 8264.com (cộng đồng outdoor lớn nhất Trung Quốc), Zhihu, Bilibili** hoàn toàn chưa từng được dịch sang tiếng Anh.
-- **Tâm lý học con người (Psychology = 9.5/10):** Đánh trực diện vào **Bản năng Sinh tồn Nguyên thủy (Primal Survival Instinct)**. Khán giả bị cuốn vào từng quyết định sống còn (*"Nếu rẽ trái ở phút thứ 15, họ đã không chết cóng"*). Các kênh tương tự ở phương Tây (*Scary Interesting* 2.05M sub, *Fatal Breakdown* 249K sub) đạt hàng trăm triệu view với retention >55%.
-- **An toàn Quảng cáo & Sản xuất AI (Solo = 9.0/10):**
-  - **Khả năng giữ Đô la xanh (Assumption, chưa kiểm chứng):** chủ đề thảm họa thiên nhiên và sinh tồn không có tình dục hay giết người máu me, nên nhiều khả năng ít bị giới hạn quảng cáo hơn nhóm tội phạm. Tuy vậy chính [YouTube-Policies-Compliance](YouTube-Policies-Compliance.md) §6 nói chủ đề tai nạn và thảm họa dễ rơi vào nhóm "Sensitive events"; kết quả thật chỉ biết sau khi tải video lên (S-5). RPM \$5.00 – \$9.50 / 1.000 view là con số chưa có nguồn hợp lệ (SRC-24 ⚠️).
-  - **Visual AI (Assumption, chưa thử):** cảnh rộng, bóng người nhỏ và quay lưng ít lộ lỗi khuôn mặt hơn ảnh cận mặt, nhưng chưa có ảnh nào được tạo và kiểm tra. Thời gian sản xuất 6–8 giờ/video là ước tính, chưa đo (S-4).
+##### 1. AMN-1 (Extreme Survival & Uncharted Disasters): đã bỏ
+Ngách này bị bỏ theo [D-011](../../../Decisions/D-011_drop-amn1-and-reopen-niche-selection.md) (2026-11-03). Các tiêu chí và quy chuẩn riêng của nó đã được gỡ khỏi tài liệu này; hồ sơ cũ còn trong thư mục ngách.
 
 ##### 2. [AMN-2: Dark Asian Investigative Archives](../../../Niches/AMN-2_Dark-Asian-Investigative/Niche.md) (Hồ sơ Điều tra & Những Vụ việc Kỳ dị Có thật tại Châu Á)
 - **Hồ sơ chuyên sâu (Sourcing Spike & Competitor Teardown):** Xem chi tiết tại **[AMN-2_Dark-Asian-Investigative.md](../../../Niches/AMN-2_Dark-Asian-Investigative/Niche.md)**.
@@ -185,7 +179,6 @@ Ma trận mới được nâng cấp lên **5 tiêu chí** nhằm bổ sung hai 
 
 | Thể loại / Micro-Niche | C1: Nguồn (25%) | C2: Tâm lý (25%) | C3: Solo (20%) | Nhận định Phản biện Hệ thống |
 | :--- | :-: | :-: | :-: | :--- |
-| **AMN-1: Extreme Survival & Disasters** | **9.5** | **9.5** | **9.0** | Mỏ nguồn tiếng Trung vô tận; bản năng sinh tồn cực mạnh |
 | **AMN-2: Dark Asian Investigative** | **9.5** | **9.5** | **8.5** | Kho kỳ án/bí ẩn xã hội khổng lồ; khán giả nghe nghiện |
 | **AMN-3: Oriental Rules Horror** | **9.0** | **8.0** | **9.0** | Nguồn Zhihu/Bilibili cực lớn; giải đố cuốn hút, dựng nhanh |
 | **MN-3: Dark Sci-Fi Paradoxes** | 4.5 | 6.5 | 8.5 | Nguồn hẹp (~40 chủ đề); dễ cạn ý tưởng sau 3 tháng |
@@ -197,8 +190,7 @@ Ma trận mới được nâng cấp lên **5 tiêu chí** nhằm bổ sung hai 
 
 | Hạng | Thể loại / Micro-Niche | C4: RPM (15%) | C5: Asset (15%) | Tổng điểm (Weighted) |
 | :-: | :--- | :-: | :-: | :-: |
-| 🥇 **1** | **AMN-1: Extreme Survival & Uncharted Disasters** | **9.0** | **9.0** | **9.25 / 10** |
-| 🥈 **2** | **AMN-2: Dark Asian Investigative Archives** | **8.0** | **9.0** | **9.00 / 10** |
+| **1** | **AMN-2: Dark Asian Investigative Archives** | **8.0** | **9.0** | **9.00 / 10** |
 | 🥉 **3** | **AMN-3: Oriental Rules Horror & Urban Lore** | **7.5** | **8.0** | **8.38 / 10** |
 | 4 | **Zhihu Drama (Thị trường nội địa VN)** | 2.0 | 5.0 | **7.13 / 10** |
 | 5 | **MN-3: Dark Sci-Fi Paradoxes (Thuần Tây)** | 8.5 | 7.5 | **6.85 / 10** |
@@ -214,14 +206,8 @@ Sau khi đưa **Trọng số Nguồn tư liệu (25%)** và **Tâm lý học Con
 1. **Bác bỏ các ngách *Analog Horror thuần Tây* (rớt xuống 5.70) và *All Tomorrows* (rớt xuống 5.55):**
    Dù nhìn có vẻ "hợp thời đại AI", nhưng chúng vi phạm nguyên tắc sống còn của hệ thống sản xuất: **Không có nguồn nguyên liệu đầu vào bền vững** và **thiếu câu chuyện con người thật để giữ chân đại chúng**.
 
-2. **Chốt Quán quân Thực chiến: Chiến lược "Cross-Border Information Arbitrage" (Chênh lệch Thông tin Xuyên biên giới) với 2 mũi nhọn:**
-   - **Mũi nhọn số 1 (`AMN-1` — Điểm: 9.25): Extreme Survival & Uncharted Asian Disasters (Hồ sơ Thảm họa Sinh tồn & Thám hiểm Tử thần)**
-     - *Tại sao đây là "Ngách Vàng" cho Solo Creator?*
-       1. **Nguồn vô tận & Độc quyền:** Hàng ngàn hồ sơ tai nạn leo núi, thám hiểm hang động, sinh tồn khắc nghiệt trên `8264.com`, `Zhihu`, `Bilibili` chưa từng xuất hiện bằng tiếng Anh.
-       2. **Tâm lý học đỉnh cao:** Con người không thể rời mắt khỏi câu chuyện một nhóm người mắc kẹt trong bão tuyết hay hang sâu và từng quyết định dẫn đến cái chết hoặc sự sống.
-       3. **Giả định về hình ảnh AI:** cảnh thiên nhiên rộng, bản đồ 3D và bóng người nhỏ có thể làm bằng AI mà ít lỗi hơn ảnh cận người; chưa kiểm tra bằng ảnh thật.
-       4. **Giả định về Đô la xanh và RPM ($5.00–$9.50, chưa có nguồn hợp lệ):** chủ đề khám phá và sinh tồn có thể ít bị giới hạn quảng cáo hơn tội phạm, nhưng điều này chưa được kiểm chứng; chủ đề tai nạn có thể bị xếp vào "Sensitive events".
-   - **Mũi nhọn số 2 (`AMN-2` — Điểm: 9.00): Dark Asian Investigative Archives (Hồ sơ Điều tra & Bí ẩn Kỳ dị Có thật tại Châu Á)**
+2. **Chiến lược "Cross-Border Information Arbitrage" (Chênh lệch Thông tin Xuyên biên giới).** Mũi nhọn số 1 cũ (AMN-1) đã bị bỏ theo D-011; còn lại:
+   - **Mũi nhọn (`AMN-2` — Điểm: 9.00): Dark Asian Investigative Archives (Hồ sơ Điều tra & Bí ẩn Kỳ dị Có thật tại Châu Á)**
      - Dùng chính mỏ tư liệu Zhihu/Bilibili mà dự án đã có lợi thế, nhưng thay vì làm cho thị trường Việt Nam (RPM $0.25) hay làm chuyện gia đình vụn vặt, ta lọc riêng **các vụ việc điều tra kỳ dị, bí ẩn đô thị, mất tích không lời giải** và đóng gói thành **English Investigative Documentary** bán cho khán giả Âu Mỹ (RPM $4.50–$8.50).
 
 ---
@@ -232,7 +218,7 @@ AMN-1 bị bỏ vì hình ảnh cần toạ độ chính xác ([D-011](../../../
 
 | Ứng viên | Hồ sơ | Kết quả đối chiếu |
 | :--- | :--- | :--- |
-| **AMN-4 Chinese History Retold** (Dã sử và bí ẩn triều đại ở §2.2.3, nay làm thành ngách trong ngách: một vòng sự kiện trong chính sử) | [Niche.md](../../../Niches/AMN-4_Chinese-History-Retold/Niche.md) | Đạt ở nguồn (3.213 quyển, SRC-79), bức tường ngôn ngữ (chỉ *Sử ký* đang được dịch trọn, SRC-79, SRC-80), an toàn người thật, tài sản dài hạn. Chưa biết: độ phủ tiếng Anh theo chủ đề, đối thủ, RPM, giờ làm mỗi video, dịch Hán văn cổ. Cần ngoại lệ "3 nguồn sạch" để dùng ảnh CC0 của The Met (SRC-76) |
+| **AMN-4 Chinese History Retold** (Dã sử và bí ẩn triều đại ở §2.2.3, nay làm thành ngách trong ngách: một vòng sự kiện trong chính sử) | [Niche.md](../../../Niches/AMN-4_Chinese-History-Retold/Niche.md) | Đạt ở nguồn (3.213 quyển, SRC-79), bức tường ngôn ngữ (chỉ *Sử ký* đang được dịch trọn, SRC-79, SRC-80), an toàn người thật, tài sản dài hạn. Chưa biết: độ phủ tiếng Anh theo chủ đề, đối thủ, RPM, giờ làm mỗi video, dịch Hán văn cổ. Nguồn ảnh miền công cộng có sẵn (CC0 của The Met, SRC-76); dùng tư liệu bên thứ ba vẫn cần owner duyệt (Clarify C1, C7) |
 | AMN-2 Dark Asian Investigative | [Niche.md](../../../Niches/AMN-2_Dark-Asian-Investigative/Niche.md) | Dự phòng; rủi ro người thật và quảng cáo ([Crime-Niche-Visual-Sourcing](Crime-Niche-Visual-Sourcing.md)); bài thử T-B đã soạn |
 
 Điểm số cũ (§2.6) không áp dụng cho AMN-4: chủ quan và chưa có số đo. Quyết định chọn ngách là việc của owner.
@@ -372,32 +358,7 @@ Dữ liệu từ các nguồn chưa kiểm chứng (SRC-15, SRC-18 ⚠️) gợi
 
 ## 6. The production chain & technology benchmark (G4 & C2)
 
-Sau khi chốt quyết định [D-002](../../../Decisions/D-002_select-amn1-extreme-survival-niche.md) lựa chọn ngách **AMN-1 (Extreme Survival & Uncharted Disasters)**, nghiên cứu tại [AI-Tools-Benchmark.md](AI-Tools-Benchmark.md) khảo sát không gian giải pháp và **đề xuất** bộ công cụ cho solo creator. Giá và điều khoản đã kiểm tra trên trang chính thức (2026-11-02); các đánh giá chất lượng chưa chạy thử và chưa đo, và mọi lựa chọn chờ owner duyệt (ElevenLabs Starter đã được owner mua, [D-006](../../../Decisions/D-006_use-elevenlabs-starter-for-pilot.md)):
-
-### 6.1 Dây chuyền sản xuất 6 mắt xích cho ngách AMN-1
-1. **Khâu 1: Khai thác Dữ kiện & Trích xuất Fact chống Hallucination (S0 & S1):**
-   - *Vấn đề:* Báo cáo tai nạn dã ngoại tiếng Trung chứa nhiều tiếng lóng và số liệu thời tiết/độ cao phức tạp; chủ dự án không biết tiếng Trung (Q-006).
-   - *Giải pháp lựa chọn (đề xuất):* **DeepSeek API**. Dùng để dịch và trích xuất thô tiếng Trung; độ chính xác chưa đo, nên mọi con số phải được đối chiếu với nguồn gốc (bài học từ S-1). Giá hiện hành: [Benchmark §3](AI-Tools-Benchmark.md) (Fact, SRC-48).
-2. **Khâu 2: Viết Kịch bản Phim Tài liệu 15–20 phút (S2):**
-   - *Vấn đề:* Biến dữ kiện thô thành câu chuyện 3 hồi lôi cuốn khán giả Âu Mỹ với Hook 30s đầu.
-   - *Giải pháp lựa chọn (đề xuất):* **Claude**. Viết kịch bản tiếng Anh từ bảng dữ kiện đã có nguồn; vẫn có thể sai số liệu nên phải đối chiếu lại bảng dữ kiện. Giá hiện hành: [Benchmark §4](AI-Tools-Benchmark.md) (Fact, SRC-49).
-3. **Khâu 3: Thuyết minh Voiceover AI (S3):**
-   - *Vấn đề:* Âm sắc uy nghiêm, nhịp điệu chậm rãi (135–150 wpm), đạt chuẩn phát thanh quốc tế (-14 LUFS).
-   - *Giải pháp lựa chọn:* **ElevenLabs (Fact về giá, SRC-27)**. Giọng Adam đã được owner chọn và nghe thử ([D-006](../../../Decisions/D-006_use-elevenlabs-starter-for-pilot.md)). Giá niêm yết: Starter $6/tháng (tháng đầu $1), Creator $22/tháng (tháng đầu $11).
-4. **Khâu 4: Bản đồ Vệ tinh 3D & Sa bàn Độ cao (S3):**
-   - *Vấn đề:* Tái hiện cung đường hiểm trở, vực sâu mà không tốn hàng chục giờ dựng Blender và không vi phạm bản quyền.
-   - *Giải pháp lựa chọn:* **Google Earth Studio (Fact về điều khoản, SRC-28)**. Video giải trí hoặc giáo dục có kiếm tiền không cần xin phép nhưng phải ghi nguồn trên màn hình; cấm dùng để quảng bá hoặc bán sản phẩm; cần xin quyền truy cập. Thời gian 30–45 phút là mục tiêu, chưa đo. Kết hợp sơ đồ mặt cắt độ cao (Elevation Profile) vẽ trên DaVinci.
-5. **Khâu 5: Hình ảnh Minh họa Nghệ thuật Bầu không khí (S3):**
-   - *Vấn đề:* Tái hiện không khí bão tuyết, đêm lạnh mà tuyệt đối KHÔNG dùng ảnh chụp báo chí có bản quyền (C1, R-2).
-   - *Giải pháp lựa chọn:* **Midjourney Basic ($10/tháng, Fact, SRC-29; công cụ chưa được owner duyệt)**. Tạo 30–40 ảnh cinematic u tối/video (~120–160 ảnh/tháng). Tùy chọn tiết kiệm: Flux.1 qua SeaArt ($0–$5/tháng).
-6. **Khâu 6: Dựng phim, Chỉnh màu & Xử lý Âm thanh (S3):**
-   - *Vấn đề:* Chuẩn hóa âm thanh -14 LUFS, cân bằng BGM -18dB và chỉnh tone màu tài liệu u tối.
-   - *Giải pháp lựa chọn:* **DaVinci Resolve Free (Blackmagic Design, Fact, SRC-30)**. Có bản Free ($0). Việc bản Free đủ cho nhu cầu của ta (ví dụ chuẩn -14 LUFS) chưa được kiểm chứng.
-
-### 6.2 Bảng dự toán ngân sách công cụ hàng tháng (Clarify C2)
-Chi tiết tại [AI-Tools-Benchmark.md](AI-Tools-Benchmark.md):
-- **Phương án A (Lean / Budget Stack — Thử nghiệm Pilot Gate 3):** **~$12,5 / tháng** (ước tính; chỉ ElevenLabs là giá đã kiểm tra, xem Benchmark §9). Bản trước ghi $22.
-- **Phương án B (Standard / Pro Stack — Vận hành Hàng loạt Gate 5):** **~$53 / tháng** (Claude, ElevenLabs, Midjourney là giá đã kiểm tra; DeepSeek là ước tính). Tỷ lệ so với doanh thu chưa tính được vì RPM chưa có nguồn hợp lệ. Cả hai chờ owner duyệt (Q-002).
+Chuỗi sản xuất cũ gắn với ngách AMN-1 (bản đồ vệ tinh, sa bàn độ cao, ảnh bão tuyết, dự toán ngân sách theo chuỗi đó) đã bị gỡ theo [D-011](../../../Decisions/D-011_drop-amn1-and-reopen-niche-selection.md). Chuỗi cho ngách mới sẽ được đặt sau khi owner chọn ngách. Những phần không phụ thuộc ngách vẫn dùng: giọng đọc ElevenLabs Starter (giọng Adam, owner đã mua, [D-006](../../../Decisions/D-006_use-elevenlabs-starter-for-pilot.md)), dựng bằng DaVinci Resolve Free (SRC-30), giá công cụ ở [AI-Tools-Benchmark.md](AI-Tools-Benchmark.md). Mọi công cụ khác chờ owner duyệt (Q-002).
 
 ---
 
@@ -412,21 +373,13 @@ Rà soát 2026-11-03: bản trước ghi ba "cơ chế" là Fact, SRC-7, nhưng 
 
 ## 8. YouTube policies, copyright & AI disclosure compliance (C5, A1, A2, R-2)
 
-Chi tiết quy chuẩn tuân thủ chính sách nền tảng xem tại [YouTube-Policies-Compliance.md](YouTube-Policies-Compliance.md). Để hóa giải triệt để các rủi ro bị từ chối kiếm tiền (R-1), ăn gậy bản quyền (R-2), và dính Đô la vàng (SRC-21) trong ngách `AMN-1`, dự án thiết lập 4 trụ cột tuân thủ:
+Chi tiết các quy định nền tảng xem tại [YouTube-Policies-Compliance.md](YouTube-Policies-Compliance.md). Các quy chuẩn riêng của AMN-1 (lớp phân tích sinh tồn, bản đồ 3D, quy tắc "3 nguồn tài nguyên", từ vựng dã ngoại) đã bị gỡ khỏi mục này theo [D-011](../../../Decisions/D-011_drop-amn1-and-reopen-niche-selection.md). Những nguyên tắc không phụ thuộc ngách vẫn áp dụng:
+1. **Chuyển hóa, không sao chép:** kịch bản tiếng Anh viết mới 100% theo cấu trúc tài liệu 3 hồi; thuyết minh riêng (C1, SRC-5).
+2. **Không dùng tư liệu bên thứ ba khi chưa được duyệt:** ảnh, video, nhạc, giọng và văn bản của người khác cần owner duyệt (Clarify C1, C7) và giấy phép đã kiểm.
+3. **Khai báo nội dung AI trung thực:** theo câu hỏi thật của YouTube Studio (SRC-6).
+4. **Giữ trạng thái quảng cáo:** áp dụng chính sách "advertiser-friendly" của YouTube (SRC-73) cho ngách được chọn.
 
-1. **Quy chuẩn Chuyển hóa 4 Lớp (Transformative Protocol chống Reused Content):**
-   - *Lớp 1:* Kịch bản tiếng Anh viết mới 100% theo cấu trúc 3 hồi tài liệu kịch tính.
-   - *Lớp 2:* Mô phỏng không gian sa bàn 3D bằng Google Earth Studio và sơ đồ mặt cắt độ cao.
-   - *Lớp 3:* Phân tích khoa học sinh tồn & bệnh học dã ngoại (*Hypothermia, Paradoxical Undressing*).
-   - *Lớp 4:* Thuyết minh điện ảnh bespoke (ElevenLabs) kết hợp thiết kế âm trường đa tầng.
-2. **Kỷ luật Thép 3 Nguồn Tài nguyên Hợp pháp (Zero External Images & Zero Copyright Strike):**
-   - Chỉ sử dụng 3 nguồn: (1) Google Earth Studio có hiển thị attribution; (2) AI Visuals (Midjourney/Flux) có bản quyền thương mại; (3) SFX/BGM bản quyền sạch từ YouTube Library và DaVinci Fairlight.
-   - Cấm tuyệt đối tải ảnh báo chí, ảnh cứu hộ Weibo/Baidu hoặc video hiện trường của bên thứ ba.
-3. **Chiến lược Khai báo Nhãn AI Minh bạch (Artistic Framing & Studio Disclosure):**
-   - Định vị phong cách hình ảnh là *Dark Cinematic Concept Art*, kết hợp tuyên bố miễn trừ trách nhiệm (Disclaimer) minh bạch trong phần mô tả video. Không giả mạo ảnh chụp hiện trường, không kích hoạt nhãn cảnh báo nặng nề của YouTube.
-4. **Cẩm nang Bảo vệ Đô la Xanh (Green Dollar Preservation):**
-   - Áp dụng *Quy tắc 30 giây đầu* (tuyệt đối không nhắc từ ngữ chết chóc, tử vong trong 30s đầu).
-   - Sử dụng Sổ tay từ vựng khoa học dã ngoại thay thế từ ngữ nhạy cảm và áp dụng bộ lọc hình ảnh không máu me rùng rợn.
+Quy chuẩn chi tiết cho ngách mới (nguồn hình, từ vựng, bộ lọc hình ảnh) được viết sau khi ngách được chọn (`TODO → Plan phase`).
 
 ---
 
@@ -444,9 +397,9 @@ Chi tiết quy chuẩn tuân thủ chính sách nền tảng xem tại [YouTube-
 | DS-8 | Mô hình Churn & Burn đối mặt với bẫy giữ tiền AdSense (trễ 21–56 ngày) và tỷ lệ chết kênh cao (>85%), khiến con số 200 triệu tháng thứ 3 bất khả thi cho solo creator. | Khẳng định Strategy 1 là lựa chọn khả thi duy nhất bảo toàn danh tính AdSense. | Dữ liệu SRC-12, SRC-16, SRC-17, SRC-18 |
 | DS-9 | Các thể loại vùng xám (18+, tin nhảm giật gân) và độc hại (cứu hộ dàn dựng) dẫn đến bẫy Đô la vàng, mất 90%–98% doanh thu hoặc bị xóa sổ kênh ngay lập tức. | Loại bỏ triệt để các ý tưởng làm nội dung bẩn/vùng xám. | Dữ liệu chính sách SRC-20, SRC-21, SRC-22 |
 | DS-10 | Các ngách Analog Horror thuần phương Tây (5.70) và Speculative Biology (5.55) bị bác bỏ vì cạn nguồn tư liệu đầu vào và hiệu ứng nhờn cảm xúc tâm lý học. | Ngăn chặn bẫy chọn ngách chỉ nhìn vào độ dễ dựng visual mà quên chuỗi cung ứng nguồn (S1). | Phân tích phản biện §2.4 & Ma trận 5 trụ cột §2.6 |
-| DS-11 | Chiến lược 'Chênh lệch thông tin xuyên biên giới' (lấy mỏ tư liệu sinh tồn/kỳ án tiếng Trung xuất khẩu thành Documentary tiếng Anh) được người soạn chấm cao nhất trong ma trận chủ quan: AMN-1 (9.25) và AMN-2 (9.00); đây không phải số đo. | Xác lập hướng đi đại dương xanh bền vững cho kênh Global Tier 1. | Ma trận đánh giá 5 trụ cột §2.6 & SRC-11, SRC-23 |
-| DS-12 | Bộ công cụ sản xuất đa phương thức AMN-1 (DeepSeek trích xuất fact + Claude viết script + ElevenLabs voice + Google Earth Studio 3D map + DaVinci Resolve) được đề xuất với chi phí ước tính $12,5–$53/tháng (Benchmark §9, một phần là ước tính) và quỹ thời gian <= 14h/tuần là mục tiêu; chưa được kiểm chứng, chờ số đo ở De-risk (S-4). | Giải quyết bài toán G4 và định hình hạn mức C2; sẵn sàng làm pilot video trong De-risk. | Nghiên cứu benchmark AI-Tools-Benchmark.md & SRC-26 đến SRC-30 |
-| DS-13 | Quy chuẩn chuyển hóa 4 lớp, kỷ luật 3 nguồn tài nguyên sạch và cẩm nang từ khóa dã ngoại nhằm giảm rủi ro Reused Content và Copyright Strike và hỗ trợ giữ Đô la Xanh; không bảo đảm tuyệt đối, kết quả thật chỉ có ở S-5. | Hoàn thành rà soát chính sách C5, A1, A2, R-2; sẵn sàng áp dụng vào kịch bản Pilot. | Nghiên cứu YouTube-Policies-Compliance.md, SRC-5, SRC-6, SRC-8, SRC-21 |
+| DS-11 | Chiến lược 'Chênh lệch thông tin xuyên biên giới' (lấy mỏ tư liệu tiếng Trung xuất khẩu thành tài liệu tiếng Anh) được người soạn chấm cao nhất trong ma trận chủ quan; đây không phải số đo. Ngách AMN-1 từng là mũi nhọn số 1 đã bị bỏ (D-011). | Xác lập hướng cho kênh Global Tier 1, cần số đo riêng cho ngách mới. | Ma trận 5 trụ cột §2.6 & SRC-11, SRC-23 |
+| DS-12 | (Đã gỡ 2026-11-03, D-011: bộ công cụ gắn với chuỗi sản xuất của AMN-1.) | — | — |
+| DS-13 | (Đã gỡ 2026-11-03, D-011: quy chuẩn tuân thủ riêng của AMN-1.) | — | — |
 | DS-14 | Ngách dự phòng kiểu "án Châu Á" (như AMN-2, ví dụ kênh Tra Án mà owner nêu 2026-11-03): chưa đủ bằng chứng để chọn; mình không đọc được trang kênh (YouTube chỉ trả tên), nên chưa biết ngôn ngữ, số liệu hay cách làm của kênh đó. Rủi ro riêng so với AMN-1: người thật bị nêu tên (nạn nhân, nghi phạm), chính sách bạo lực và "emotionally manipulative formulas" (SRC-5, SRC-21), tin vụ án do AI bịa (một bản tin năm 2025 chỉ qua kết quả tìm kiếm, chưa mở). Ưu điểm: dùng được cùng quy trình, công cụ và cách lập bảng dữ kiện. Đề xuất: giữ AMN-1 làm chính; dự phòng gần nhất là cùng ngách nhưng khác vụ (có báo cáo chính thức); chỉ mở De-risk cho ngách án khi có điều kiện chuyển (xem AMN-2 và Plan). | Giữ nguyên tắc làm nhỏ trước, không mở ngách thứ hai khi chưa có lý do đo được; cần kênh mẫu được owner xem và ghi lại nguồn của họ | Quan sát của owner 2026-11-03; SRC-5, SRC-21 |
 | DS-15 | Chi phí hình ảnh mỗi video chưa từng được đo: con số "6–8 giờ mỗi video, bản đồ 3D" của D-002 dựa trên SRC-24 (chưa kiểm chứng). Pilot Baiyin cho thấy ngược lại ở một điểm: không có toạ độ chính xác thì không dựng được CAM-2, CAM-3. | Điểm 9,25/10 của AMN-1 chưa có tiêu chí chi phí hình ảnh đã đo; mở lại việc chấm ngách ở phạm vi hẹp ([D-010](../../../Decisions/D-010_reopen-niche-choice-on-visual-cost.md)). | Quan sát của owner 2026-11-03; D-002; D-009 |
 | DS-16 | Quy tắc C1 (không hình của bên thứ ba) chặt hơn thông lệ của ngách án: chính sách YouTube không cấm hình vụ án có ngữ cảnh, và hai hướng dẫn ngách nêu nhiều nguồn hình hợp pháp (Assumption). | T-B chỉ đo một loại hình (slide chữ); cần owner quyết có ngoại lệ C1 hay không ([phân tích](Crime-Niche-Visual-Sourcing.md)). | SRC-73; SRC-74, SRC-75 (Assumption) |
@@ -485,6 +438,5 @@ Tiêu chí này được thêm sau khi các ngách đã được chấm; điểm
 - **SRC-25:** Khảo sát thực địa nguồn phóng sự điều tra Trung Quốc (*Jizhou Studio 极昼工作室*, *Sanlian Lifeweek 三联生活周刊*, *剥洋葱*, *脑洞乌托邦*, *M档案*) và kênh đối thủ Global (*Dark Asia with Megan*, *KyotoRobato*) ⚠️ **chưa có link, chưa kiểm chứng** (Kiểm tra 2026-11-02).
 - **SRC-26:** Báo cáo đối chứng thực nghiệm năng lực trích xuất dữ kiện thảm họa của các LLMs (DeepSeek-V3, Claude 3.5 Sonnet, Gemini 1.5 Pro) và bảng giá API chính thức ⚠️ **chưa có link, chưa kiểm chứng** (Kiểm tra 2026-11-02).
 - **SRC-27:** ElevenLabs Official Pricing & Commercial License Terms (Starter vs Creator Tier, Voice Library) — https://elevenlabs.io/pricing (Kiểm tra 2026-11-02).
-- **SRC-28:** Google Earth Studio Terms of Service & Broadcast Permissions for YouTube — https://www.google.com/earth/studio/ (Kiểm tra 2026-11-02).
 - **SRC-29:** Midjourney Official Subscription Plans & Commercial Usage (Basic vs Standard) — https://docs.midjourney.com/plans (Kiểm tra 2026-11-02).
 - **SRC-30:** Blackmagic Design DaVinci Resolve Official Specifications & Features Matrix — https://www.blackmagicdesign.com/products/davinciresolve (Kiểm tra 2026-11-02).

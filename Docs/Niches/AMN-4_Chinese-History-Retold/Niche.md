@@ -11,8 +11,8 @@
 | :--- | :--- |
 | Ngách là gì | Kể lại các sự kiện, mưu kế và nhân vật trong chính sử Trung Quốc (Nhị thập tứ sử và sử liệu cùng loại) bằng tiếng Anh, theo cấu trúc tài liệu 3 hồi, cho khán giả Global Tier 1 |
 | Đạt ở đâu | Kho nguồn lớn và có số (SRC-79); lợi thế "bức tường ngôn ngữ" có cơ sở vì chỉ một trong 24 bộ sử đang được dịch trọn sang tiếng Anh (SRC-79); không cần toạ độ chính xác của sự kiện; nhân vật đã mất nên ít rủi ro với người thật |
-| Chưa đạt hoặc chưa biết | Độ phủ tiếng Anh theo từng chủ đề, đối thủ, RPM, giờ làm mỗi video, khả năng dịch Hán văn cổ bằng công cụ, và nguồn ảnh (phải có ngoại lệ cho quy tắc nguồn sạch) |
-| Điều cần owner duyệt | Chọn ngách (đổi thể loại); ngoại lệ cho C1 và "3 nguồn tài nguyên sạch" để dùng ảnh miền công cộng CC0 của The Met (SRC-76) |
+| Chưa đạt hoặc chưa biết | Độ phủ tiếng Anh theo từng chủ đề, đối thủ, RPM, giờ làm mỗi video, khả năng dịch Hán văn cổ bằng công cụ, và nguồn ảnh (cần owner duyệt tư liệu bên thứ ba) |
+| Điều cần owner duyệt | Chọn ngách (đổi thể loại); dùng ảnh miền công cộng CC0 của The Met (SRC-76) làm tư liệu bên thứ ba (Clarify C1, C7) |
 | Bước tiếp | Owner duyệt hoặc loại; nếu duyệt, soạn bài thử 2 phút theo khuôn [CR-22](../../Project-Management/Initiation-phase/Discover/CR-22_Visual-Cost-Test.md) |
 
 ## 1. Định vị và tâm lý học khán giả (S7)
@@ -37,8 +37,8 @@
 | 1. Trích dữ kiện (DeepSeek) | Hán văn cổ và chú giải; phải đối chiếu từng con số và ngày | Khó hơn, chưa đo |
 | 2. Kịch bản (Claude) | 3 hồi từ một vòng sự kiện; kèm phần phân tích nguyên nhân từ chính sử | Giống |
 | 3. Giọng đọc (ElevenLabs) | Giữ giọng Adam đã mua ([D-006](../../Decisions/D-006_use-elevenlabs-starter-for-pilot.md)) | Giống |
-| 4. Bản đồ (Earth Studio) | Cỡ thành phố hoặc vùng cho kinh đô và thành lớn (có trên bản đồ hiện đại); trận địa chính xác không cần | Không cần toạ độ chính xác, là giả thuyết |
-| 5. Hình minh họa | Ảnh miền công cộng CC0 của The Met: khoảng 1.794 ảnh khớp "Chinese" trong Asian Art, khoảng 847 khớp "Chinese painting" (SRC-77, số xấp xỉ khớp từ khóa); cộng đồ họa tự vẽ; hình AI vẫn cần duyệt công cụ | Cần ngoại lệ cho "3 nguồn sạch" (Earth Studio, hình AI, âm thanh) |
+| 4. Bản đồ | Bản đồ cỡ vùng và dòng thời gian tự vẽ; công cụ bản đồ chưa chọn | Không cần toạ độ chính xác, là giả thuyết |
+| 5. Hình minh họa | Ảnh miền công cộng CC0 của The Met: khoảng 1.794 ảnh khớp "Chinese" trong Asian Art, khoảng 847 khớp "Chinese painting" (SRC-77, số xấp xỉ khớp từ khóa); cộng đồ họa tự vẽ; hình AI vẫn cần duyệt công cụ | Ảnh CC0 cần owner duyệt (C1, C7) |
 | 6. Dựng (DaVinci) | Giống | Giống |
 
 ## 5. Kiểm toán phản chứng (theo [Discover §2.4](../../Project-Management/Initiation-phase/Discover/Discover.md))
@@ -81,7 +81,7 @@ Không cho điểm số: các điểm ở Discover là chủ quan và ngách nà
 | O2, AC3 (quy trình lặp lại, ≤ C3, C2) | Chưa đo; khâu 1 khó hơn, khâu 4 và 5 dễ hơn AMN-1 |
 | O4, AC5 (bài học) | Phù hợp: sử liệu có phần đánh giá nguyên nhân |
 | C1 (remake, không copy) | Phù hợp: lịch sử là sự kiện, không là văn bản của người khác; nhưng ảnh CC0 là tư liệu bên thứ ba, cần ngoại lệ |
-| C5 và [quy chuẩn tuân thủ](../../Project-Management/Initiation-phase/Discover/YouTube-Policies-Compliance.md) | Lớp 1, 3, 4 áp dụng được (3 hồi, phân tích nguyên nhân, âm trường); lớp 2 (bản đồ 3D) ở mức thành phố hoặc vùng; "3 nguồn sạch" cần thêm nguồn thứ tư (ảnh CC0) |
+| C5 và [chính sách YouTube](../../Project-Management/Initiation-phase/Discover/YouTube-Policies-Compliance.md) | Áp dụng nguyên tắc chuyển hóa, khai báo AI và quảng cáo ở [Discover §8](../../Project-Management/Initiation-phase/Discover/Discover.md); quy chuẩn chi tiết đặt sau khi chọn ngách |
 | R-9 (người thật) | Thấp: nhân vật đã mất nhiều thế kỷ; vẫn nêu rõ chỗ sử liệu mâu thuẫn |
 
 ## 9. Kết luận và bước tiếp
