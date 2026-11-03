@@ -214,7 +214,7 @@ Thang đánh giá: **Có cơ sở** (nhiều bằng chứng và đồng thuận)
 | G-6 | Khoảng trống thông tin giả để câu xem (clickbait) | Cấm theo chính sách (SRC-22); tiêu đề chưa thiết kế |
 | G-7 | Người xem nhạy cảm (mất người thân, lo âu) | Chưa có cảnh báo nội dung |
 
-**Cơ chế cho MV-4 (đề xuất, chờ owner duyệt AC5):** báo cáo điều tra có mục "bài học" và "kiến nghị biện pháp phòng ngừa" nên có thể là nguồn chính thức cho bài học, thay vì để trợ lý tự nghĩ ra. Danh sách kiểm tra mỗi video:
+**Cơ chế cho MV-4 (L-1 đến L-5 được owner duyệt 2026-11-03; số lượng ở L-5 vẫn là lựa chọn thiết kế):** báo cáo điều tra có mục "bài học" và "kiến nghị biện pháp phòng ngừa" nên có thể là nguồn chính thức cho bài học, thay vì để trợ lý tự nghĩ ra. Danh sách kiểm tra mỗi video:
 
 | ID | Mục kiểm tra | Lý do |
 | :--- | :--- | :--- |

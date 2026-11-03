@@ -7,7 +7,7 @@
 | Blocking | Không có |
 | Done | Quy trình làm việc được chấp thuận ([PRO-001](../Tasks/proposal/PRO-001.md), 2026-10-29); Chuyển đổi sang solo owner project (2026-11-02); Gate 1 Charter được owner phê duyệt (2026-11-02); Xác nhận tiêu chí Q-011; Chốt quyết định [D-002](Decisions/D-002_select-amn1-extreme-survival-niche.md) chọn ngách **AMN-1** (2026-11-02); Gate 2 được phê duyệt (2026-11-02); Bản nháp Spikes S-1 đến S-3 (bảng dữ kiện, kịch bản, preset và prompt) — chưa có vật chứng thật; C3 = 14 giờ/tuần (2026-11-02) |
 | Biggest risk | R-1: Bị từ chối bật kiếm tiền do vi phạm Reused Content / Inauthentic Content ([Approach §7](Project-Management/Initiation-phase/Approach.md#7-risk-register)) |
-| Next | (1) Owner đã miễn đối chiếu bản gốc (SRC-45), S-1 v3 giữ Sourced Draft; (2) kiểm tra trùng lặp với các video đã có (S-1 v3 §4); (3) duyệt kịch bản S-2 v2 và thiết kế S-3 v2 (đã viết, Blueprint Ready); (4) owner tạo file thật và bấm giờ (EPIC-001C). Chi tiền cho công cụ cần owner duyệt và chốt C2 (Q-002) |
+| Next | (0) **Lập pilot brief và đối chiếu S-2 (EPIC-001C5, Q-015)**; (1) Owner đã miễn đối chiếu bản gốc (SRC-45), S-1 v3 giữ Sourced Draft; (2) kiểm tra trùng lặp với các video đã có (S-1 v3 §4); (3) duyệt kịch bản S-2 v2 và thiết kế S-3 v2 (đã viết, Blueprint Ready); (4) owner tạo file thật và bấm giờ (EPIC-001C). Chi tiền cho công cụ cần owner duyệt và chốt C2 (Q-002) |
 
 ## 2. Document map
 | Tài liệu | Giai đoạn | Trạng thái |
@@ -44,6 +44,7 @@
 | 2026-11-02 | Phê duyệt chọn ngách AMN-1 (Extreme Survival & Uncharted Disasters) và thực thi [D-002](Decisions/D-002_select-amn1-extreme-survival-niche.md) | The owner | *"tôi chọn AMN-1"*, *"tui duyệt thực hiện bước 1"* (chat, 2026-11-02) |
 | 2026-11-02 | Phê duyệt nghiệm thu Gate 2 (Discover Phase) và cho phép chuyển sang Gate 3 (De-risk) | The owner | *"đánh ID vào ní, tui duyệt, sau đó làm gate 3"* (chat, 2026-11-02) |
 | 2026-11-03 | Thêm động cơ MV-4 (bài học cho khán giả) vào Clarify: P4, O4, AC5, A6 (thay đổi tiêu chí nghiệm thu) | The owner | *"thêm MV-4 vào Clarify"* (chat, 2026-11-03) |
+| 2026-11-03 | Duyệt danh sách kiểm tra bài học L-1 đến L-5 cho AC5 ([System Thinking §3.4](Project-Management/Initiation-phase/Discover/System-Thinking.md)); chưa cần sửa đoạn kết của S-2 | The owner | *"duyệt L-1 đến L-5, chưa cần sửa đoạn kết"* (chat, 2026-11-03) |
 
 Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nhất của owner (Clarify C7).
 
@@ -56,6 +57,7 @@ Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nh�
 | D-004 | Không làm vụ Ngao Thái 5/2021; chọn một vụ có báo cáo điều tra chính thức cho pilot — [chi tiết](Decisions/D-004_choose-new-pilot-case.md) | Gate 3, Q-012 | Accepted | 2026-11-02 |
 | D-005 | Duyệt giải chạy 100 km Hoàng Hà Thạch Lâm (Bạch Ngân, 22/5/2021) làm đề tài pilot — [chi tiết](Decisions/D-005_approve-baiyin-race-as-pilot.md) | Gate 3, Q-013 | Accepted | 2026-11-02 |
 | D-006 | Dùng ElevenLabs gói Starter để tạo giọng đọc cho video pilot — [chi tiết](Decisions/D-006_use-elevenlabs-starter-for-pilot.md) | Gate 3, Q-002 | Accepted | 2026-11-02 |
+| D-007 | Pilot dài 13–15 phút trong khuôn khổ long-form của D-002 (quyết định mức B, owner có thể đổi) — [chi tiết](Decisions/D-007_pilot-length-13-15-minutes.md) | Gate 3, G3 | Accepted | 2026-11-03 |
 
 ## 5. Open-question register
 Câu trả lời được lấy trực tiếp từ owner trong chat ngày 2026-10-29 và 2026-11-02.
@@ -76,6 +78,7 @@ Câu trả lời được lấy trực tiếp từ owner trong chat ngày 2026-1
 | Q-012 | Pilot video: giữ vụ Ngao Thái 5/2021 và viết lại chỉ từ dữ kiện có nguồn, hay chọn một vụ khác có hồ sơ chính thức đầy đủ hơn? | 3 | The owner | C1, A4 | ✅ Closed: ban đầu *"chọn a"* (SRC-39, D-003), rồi đổi sang **(b)** cùng ngày (SRC-40, [D-004](Decisions/D-004_choose-new-pilot-case.md)) |
 | Q-013 | Owner có duyệt vụ Bạch Ngân 22/5/2021 (giải chạy 100 km Hoàng Hà Thạch Lâm, có báo cáo điều tra chính thức) làm đề tài pilot không? | 3 | The owner | C1, A1 | ✅ Closed: *"duyệt, lập bảng S-1 v3 đi"* (SRC-46, [D-005](Decisions/D-005_approve-baiyin-race-as-pilot.md)) |
 | Q-014 | Hook 30 giây đầu: nêu mức đặt cược của câu chuyện ngay (ví dụ 21 người không về) để giữ chân, hay tránh từ khóa nhạy cảm trong 30 giây đầu để giữ quảng cáo? Cold open hiện nêu mức đặt cược ở khoảng giây 41 | 3 | The owner | C5, MV-3, MV-7 | Open; `TODO → De-risk phase`: quyết định sau khi có số Intro của video thử |
+| Q-015 | TRF-3 (phân tích khoa học sinh tồn và bệnh học) là lớp bắt buộc của SAF-1 nhưng mâu thuẫn với L-2 (không chỉ dẫn y tế không có nguồn) và kịch bản S-2 chưa có. Giữ, bỏ, hay thay bằng "phân tích nguyên nhân từ báo cáo" (đề xuất của trợ lý)? Bỏ một lớp của checklist chất lượng cần owner duyệt | 3 | The owner | C5, AC5 | Open; `TODO → De-risk phase`, xem EPIC-001C5 |
 
 Các mục từ Clarify chuyển tiếp sang từng giai đoạn: G1–G7, C5, A1, A2, A4, A5 (Discover, một số chuyển De-risk); A3 (De-risk).
 

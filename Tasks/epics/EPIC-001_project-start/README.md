@@ -36,6 +36,7 @@ Chỉ lập kế hoạch chi tiết cho gate kế tiếp. B, C và D được ch
 | [EPIC-001C1](incomplete/EPIC-001C1_pilot-dossier-fact.md) | De-risk — Bảng dữ kiện có nguồn vụ Bạch Ngân 22/5/2021 (Spike S-1 v3, R-8, A4) | EPIC-001B4 | 🔴 | 🟡 In progress — Sourced Draft, chờ owner đối chiếu |
 | [EPIC-001C2](incomplete/EPIC-001C2_pilot-script-voice.md) | De-risk — Biên kịch tiếng Anh 3 hồi & Thuyết minh ElevenLabs (Spike S-2, R-1, R-6) | EPIC-001C1 | 🔴 | 🟡 In progress — chờ file audio thật |
 | [EPIC-001C3](incomplete/EPIC-001C3_pilot-map-visual.md) | De-risk — Sa bàn 3D Google Earth & Visual AI (Spike S-3, R-2, C1) | EPIC-001C2 | 🔴 | 🟡 In progress — chờ clip/ảnh thật |
+| [EPIC-001C5](incomplete/EPIC-001C5_pilot-brief-and-script-audit.md) | De-risk — Pilot brief và đối chiếu kịch bản S-2 với các yêu cầu đã có | EPIC-001C3 | 🟠 | 🔵 Planned |
 | [EPIC-001C4](incomplete/EPIC-001C4_pilot-assembly-timebox.md) | De-risk — Dựng phim DaVinci, đo đạc C3 & thẩm định YouTube (Spikes S-4, S-5) | EPIC-001C3 | 🔴 | 🟡 In progress |
 | EPIC-001D | Plan — Xác lập milestones và roadmap các Epic (Gate 4) | EPIC-001C | 🟡 | Planned, chưa chia nhỏ |
 
@@ -55,6 +56,7 @@ Sản xuất video xuất bản chính thức, thiết lập channel và vận h
 - **2026-11-02** — Owner bỏ vụ Ngao Thái 5/2021 (D-004 thay D-003). Đề xuất vụ Bạch Ngân 22/5/2021 (báo cáo điều tra chính thức của tỉnh Cam Túc) ở S-1 §8; chờ duyệt (Q-013). Kịch bản S-2 và bản đồ S-3 sẽ phải làm lại cho vụ mới.
 - **2026-11-02** — Đối chiếu S-1 với 4 bài báo 2021 (SRC-32..35): bảng dữ kiện mâu thuẫn với nguồn, S-1 Failed, A4 False. Kịch bản S-2 phải viết lại phần sự vụ. Chờ owner chọn: giữ vụ này với dữ kiện thật hay đổi vụ khác (Q-012).
 - **2026-11-02** — Rà soát: mở lại EPIC-001C1, C2, C3. Spike S-1 hạ về Inconclusive (bảng dữ kiện chưa đối chiếu nguồn có link); S-2, S-3 hạ về Blueprint Ready (chưa có file thật; các "số đo" trước đó là ước lượng). C3 = 14 giờ/tuần được owner xác nhận.
+- **2026-11-03** — Ghi nhận khoảng trống: chưa có quy trình làm video; thêm EPIC-001C5 (pilot brief và đối chiếu S-2), D-007 (độ dài pilot), Q-015 (TRF-3).
 - **2026-11-02** — Triển khai EPIC-001C4 (Spikes S-4, S-5): Đã hoàn thành bộ blueprint kịch bản, prompt và thông số kỹ thuật; task đang ở trạng thái In Progress chờ chủ sở hữu dự án thao tác trên máy tính để thu thập vật chứng thực tế (Audio, Visual, DaVinci project, YouTube Studio check).
 - **2026-11-02** — Hoàn thành EPIC-001C3 (Spike S-3): Chuẩn hóa 3 presets 3D Earth hoàn thành trong 45 phút có attribution, lập catalog prompt visual AI điện ảnh và xác nhận 100% tài nguyên sạch qua kiểm toán 3 thư mục. Khởi động EPIC-001C4 (Dựng timeline DaVinci, đo đạc quỹ thời gian C3 và thẩm định YouTube Studio).
 - **2026-11-02** — Hoàn thành EPIC-001C2 (Spike S-2): Biên kịch 3 hồi 2.348 từ, kiểm toán từ vựng LEX-1..5 và thông số voiceover -14 LUFS.
