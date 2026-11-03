@@ -26,6 +26,7 @@
 | [T-B Vụ Hugjiltu: dữ kiện và lời đọc](Videos/hugjiltu-1996-2014/Facts-and-Script.md) | 2 Discover (mở lại, D-010) | 0.1 16 dòng dữ kiện, lời đọc 2 phút; chưa có giọng đọc |
 | [Dự án video (mỗi video một thư mục)](Videos/README.md) | 3 De-risk | Quy ước thư mục; Hugjiltu có dữ kiện, lời đọc và [lời nhắc hình](Videos/hugjiltu-1996-2014/Visual-Prompts.md) |
 | [Ngách án: nguồn hình và quy tắc C1](Project-Management/Initiation-phase/Discover/Crime-Niche-Visual-Sourcing.md) | 2 Discover (mở lại, D-010) | 0.1 Chính sách đã đọc; thông lệ ngách là Assumption |
+| [Phản biện ngách đã chọn (ba câu hỏi bác bỏ)](Project-Management/Initiation-phase/Discover/Niche-Red-Team.md) | 2 Discover (mở lại, D-010) | 0.1 Kiểm tra ba tầng, ma trận, CR-23, CR-24; R-9, R-10 thêm vào Approach |
 | [Evidence (bản lưu các trang nguồn)](Evidence/README.md) | Mọi gate | Bản tải ngày 2026-11-03 của các nguồn có link, kèm hash; chỉ để kiểm chứng |
 | [Case Studies](Case-Studies/CS-001_avoiding-tool-first-thinking-trap.md) | Portfolio / Phỏng vấn | CS-001 & CS-002 Hoàn thành |
 | [De-risk](Project-Management/Initiation-phase/De-risk/De-risk.md) | 3 De-risk | 0.2 In progress |

@@ -64,4 +64,4 @@ Read `Docs/README.md` first (once it exists), then only what the task touches. D
 - Roles and approvers come from `Docs/Project-Management/Stakeholders.md`, not from memory. Until it exists, the owner is the only approver.
 - Report; edit only what the task asks. Do not edit the Constitution without the user's approval.
 - Two layers: documents under `Docs/` are for the people on the project and hold no AI process (rules for the AI, skills, the Constitution). Everything about how the AI works lives under `.agents/`.
-- Do not commit or push unless asked; when asked, one branch and one pull request per task, never to `main`.
+- Do not commit or push unless asked. Delivery follows `CLAUDE.md`: no pull requests, push straight to `main` (owner's decision, 2026-11-02).
