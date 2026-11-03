@@ -33,6 +33,7 @@
 | [Spike S-5 (YouTube Studio Audit)](Project-Management/Initiation-phase/De-risk/S5_youtube-studio-audit.md) | 3 De-risk | Protocol Ready (v2 cho vụ Bạch Ngân) — chờ file MP4 |
 | [Pilot brief (video số 01)](Project-Management/Initiation-phase/De-risk/Pilot-Brief.md) | 3 De-risk | 0.1: yêu cầu chung cho S-2 đến S-5, kèm đối chiếu; chờ owner duyệt |
 | [Đặc tả ba clip bản đồ 3D](Project-Management/Initiation-phase/De-risk/Clip-Spec.md) | 3 De-risk | 0.1: thiết kế chi tiết CAM-1..3; toạ độ CP là ước lượng (A7) |
+| [Đồ họa dữ liệu cho video pilot](Assets/Graphics/README.md) | 3 De-risk | 5 ảnh 1920x1080 vẽ từ bảng dữ kiện; thay CAM-2 và CAM-3 (D-009) |
 | Plan | 4 Plan | Chưa bắt đầu |
 | [Project-Process](Project-Process/Thinking%20New%20project.md) | The method | Tài liệu tham chiếu |
 | [Board](../Tasks/README.md) | The work | Live |
@@ -62,6 +63,7 @@ Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nh�
 | D-006 | Dùng ElevenLabs gói Starter để tạo giọng đọc cho video pilot — [chi tiết](Decisions/D-006_use-elevenlabs-starter-for-pilot.md) | Gate 3, Q-002 | Accepted | 2026-11-02 |
 | D-007 | Pilot dài khoảng 12–15 phút trong khuôn khổ long-form của D-002 (quyết định mức B, owner có thể đổi) — [chi tiết](Decisions/D-007_pilot-length-13-15-minutes.md) | Gate 3, G3 | Accepted | 2026-11-03 |
 | D-008 | Định nghĩa lại TRF-3: phân tích nguyên nhân có nguồn, mỗi video một góc khác (quyết định mức B dựa trên SRC-5) — [chi tiết](Decisions/D-008_redefine-trf3-as-sourced-cause-analysis.md) | Gate 3, Q-015 | Accepted | 2026-11-03 |
+| D-009 | Hình ảnh pilot: CAM-1 và đồ họa dữ liệu tự vẽ; CAM-2, CAM-3 và ảnh AI là tùy chọn (mức B, công cụ ảnh AI cần owner duyệt) — [chi tiết](Decisions/D-009_pilot-visuals-data-graphics-first.md) | Gate 3, S-3 | Accepted | 2026-11-03 |
 
 ## 5. Open-question register
 Câu trả lời được lấy trực tiếp từ owner trong chat ngày 2026-10-29 và 2026-11-02.

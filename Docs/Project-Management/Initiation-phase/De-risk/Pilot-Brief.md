@@ -35,7 +35,7 @@ Trạng thái ghi theo bảng đối chiếu ngày 2026-11-03: **Đạt** (có b
 | PB-6 | Không tên người; không lời nói hay suy nghĩ của người đã mất | S-1 §3; D-005 | Tìm tên riêng trong kịch bản | Đạt |
 | PB-7 | Từ ngữ theo LEX-1..5; không nhắc "mưa đá" hay "thời tiết cực đoan" như sự thật | Policies §6; F-29, F-30 | Quét từ khóa (S-5 §1) | Đạt |
 | PB-8 | Bài học L-1 đến L-5 | [System Thinking §3.4](../Discover/System-Thinking.md); owner duyệt 2026-11-03 | Danh sách kiểm L-1..L-5 | Chưa đạt L-1: đoạn kết do trợ lý nghĩ ra; owner hoãn sửa |
-| PB-9 | Hình ảnh chỉ từ ba nguồn sạch (AST-1..3), theo VCR-1/2; ảnh rộng, không mặt | SAF-2; S-3 | Kiểm từng tệp trước khi vào timeline | Một phần: thiết kế có, chưa tạo ảnh và clip |
+| PB-9 | Hình ảnh chỉ từ ba nguồn sạch (AST-1..3), theo VCR-1/2; ảnh rộng, không mặt | SAF-2; S-3 | Kiểm từng tệp trước khi vào timeline | Một phần: CAM-1 và năm đồ họa dữ liệu (D-009); CAM-2, CAM-3 và ảnh AI là tùy chọn |
 | PB-10 | Bản đồ có ghi nguồn đúng quy định, chỉ dùng cho nội dung giải trí hoặc giáo dục, không quảng bá | SRC-28, SRC-55 | Xem clip: logo và dòng ghi nguồn có trong suốt clip | Chờ: mới có clip thử, đã có logo |
 | PB-11 | Nhãn nội dung AI trả lời theo câu hỏi thật của YouTube Studio | SRC-6; S-5 §2 | Ảnh chụp màn hình biểu mẫu | Chờ |
 | PB-12 | Độ dài khoảng 12–15 phút | D-007 | Thời lượng tệp audio | Đạt theo ước tính của owner (khoảng 12 phút) |
@@ -59,17 +59,19 @@ Chức năng của từng phần và thời gian ước tính (1.890 từ, kho�
 
 ## 4. Hình ảnh và âm thanh theo kịch bản
 
-**Bảng hình ảnh** (mỗi dòng gắn một phần kịch bản; cảnh SCN và clip CAM theo [S-3](S3_pilot-map-visual.md)):
+**Bảng hình ảnh** (cập nhật theo [D-009](../../../Decisions/D-009_pilot-visuals-data-graphics-first.md); đồ họa ở [Docs/Assets/Graphics](../../../Assets/Graphics/README.md)):
 
-| Phần | Hình chính | Dữ kiện hiển thị trên màn hình |
+| Phần | Hình chính | Dữ kiện hiển thị |
 | :--- | :--- | :--- |
-| Cold open | CAM-1 bay xuống thôn Long Loan; SCN-01 | Ba mốc cảnh báo 16:49, 21:50, 22:16 (F-21) |
-| Act 1 | CAM-2; **mặt cắt độ cao** vẽ trong DaVinci | Xuất phát 1.595 m, CP2 1.347 m, CP3 2.230 m, đích 1.358 m (F-58) |
-| Act 2 | CAM-3 đoạn CP2 đến CP3; SCN-03; dòng thời gian | Mốc 9:00, 10:30, 11:50, 12:17, 12:56, 14:10 (F-25, F-33..F-37); 131 người trên đoạn 14 km (F-32) |
-| Interlude | Đồng hồ dừng 13:00 trên nền bản đồ | Danh sách "đã biết lúc 13:00" |
-| Act 3 | SCN-05, SCN-06; dòng thời gian cứu hộ | 15:34, 16:23, 16:50, 17:00, 19:00, 21:26 (F-39..F-42) |
-| Act 4 | Danh sách chữ trắng trên nền tối | Nguyên nhân trực tiếp và gián tiếp (F-48, F-49); CP3 chỉ có 2 tình nguyện viên, các điểm khác có 3 nhân viên y tế (F-59) |
-| Kết | Bản đồ toàn tuyến | Bốn câu hỏi |
+| Cold open | CAM-1 bay xuống thôn Long Loan | Ba mốc cảnh báo 16:49, 21:50, 22:16 (F-21), chữ trên màn hình |
+| Act 1 | Đồ họa 01 (mặt cắt độ cao) rồi đồ họa 02 (nhân sự mỗi điểm) | F-58, F-59, F-20 |
+| Act 2 | Đồ họa 05 (thời tiết) rồi đồ họa 03 (dòng thời gian, hiện từng mốc theo lời đọc) | F-25 đến F-39 |
+| Interlude | Đồ họa 03 dừng ở 13:00, lọc các mốc đến lúc đó | Danh sách "đã biết lúc 13:00" |
+| Act 3 | Đồ họa 04 (các bước tìm kiếm) | F-40 đến F-43 |
+| Act 4 | Danh sách chữ trắng trên nền tối; đồ họa 02 làm nền | F-48, F-49, F-59 |
+| Kết | CAM-1 giữ ở cảnh cuối, hoặc đồ họa 01 | Bốn câu hỏi |
+
+Tùy chọn (chỉ khi có thời gian hoặc được duyệt): CAM-2, CAM-3, ảnh chụp màn hình Earth Studio, vài ảnh AI kiểu minh họa nghệ thuật.
 
 Hình thu nhỏ và mọi ảnh phải theo VCR-1/2 (không máu, không mặt, không ảnh báo chí).
 
