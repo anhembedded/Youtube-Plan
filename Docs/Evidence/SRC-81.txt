@@ -1,0 +1,300 @@
+URL: https://www.youtube.com/results?hl=en&gl=US&search_query=<query> (trang kết quả tìm kiếm công khai của YouTube)
+Retrieved: 2026-11-03
+Note: kết quả tìm kiếm (tối đa 20 dòng mỗi truy vấn) của 20 chủ đề mẫu, chạy bằng .github/scripts/youtube_search.py. Mỗi dòng: query, thứ hạng, tiêu đề, độ dài, kênh, lượt xem, thời điểm đăng, mã video. Thứ hạng bị YouTube cá nhân hóa và ưu tiên video mới, nên không phải mẫu ngẫu nhiên và không phải số lượng toàn bộ video về chủ đề.
+---
+query	rank	title	length	channel	views	published	id
+Battle of Changping 260 BC	1	Battle of Changping (260 BC) — General Bai Qi and the execution of 400,000 POWs	1:02:24	Harry Johnson — History	92,267 views	4mo ago	eJrO2dgah6A
+Battle of Changping 260 BC	2	The Battle of Changping: How 400,000 Soldiers Vanished in One Battle (260 BC)	10:05	History Screening Room	63 views	1mo ago	lSV6vM8A9ac
+Battle of Changping 260 BC	3	The Most Brutal War Crime in Ancient China: Battle of Changping	11:03	Learn Chinese Now	20,591 views	1y ago	0NA4RzczYpg
+Battle of Changping 260 BC	4	550,000 vs 450,000 – The Massacre That Crushed a Kingdom (Changping 260 BC)	31:08	Legends of War & Empire	831 views	10mo ago	mxGCbi1P_x0
+Battle of Changping 260 BC	5	General Bai Qi and the Massacre of 400,000 Prisoners | Battle of Changping (260 BC)	1:01:20	History’s Greatest Stories	507 views	2mo ago	g8vZTHKpbgU
+Battle of Changping 260 BC	6	The Brutal Battle of Changping: Bai Qi’s Trap That Erased an Entire Army	34:17	History Occulta	528 views	11mo ago	My9qZi-iR1o
+Battle of Changping 260 BC	7	Did 400,000 Really Die at the Battle of Changping?	34:25	The Full File	941 views	2w ago	xt717xXJums
+Battle of Changping 260 BC	8	Episode 4: The Battle of Changping  (260 BCE - Unification of China)	26:26	Most Intriguing Military Battles	141,759 views	5y ago	dtFJJRQWZyI
+Battle of Changping 260 BC	9	Battle of Changping (260 BC): How a 400,000-Man Army Was Buried Alive	1:02:10	Mark Reynolds	109 views	3w ago	klWiQ9BUWgI
+Battle of Changping 260 BC	10	The Battle of Changping – Birth of China’s First Emperor | Epic 4K Anime	5:02	Epic Anime Realms 3D	94 views	1y ago	3v7aYXApLpY
+Battle of Changping 260 BC	11	The Battle That Destroyed an Entire Army | Changping, 260 BC	1:03:51	Henry Vale | Ancient China	37 views	1mo ago	527SkOk85hA
+Battle of Changping 260 BC	12	Changping 260 BC: How One Rumor Destroyed an Army (49). Curiosity angle.	7:58	Portolan	117 views	13d ago	1jUKW_6g4Ck
+Battle of Changping 260 BC	13	Battle of Changping: Ancient China's Deadliest Defeat	6:11	Dynasty & Steel	23 views	13d ago	2mZLXfo8BPY
+Battle of Changping 260 BC	14	The Battle of Changping: The Largest Battle You've Never Heard Of	9:58	Buried Realms	731 views	7mo ago	TT_m45dFZ4U
+Battle of Changping 260 BC	15	Bloody Battle of CHANGPING (450,000 men got killed and buried alive)	4:22	David K (DavK)	97,598 views	9y ago	_AG0RXW5uug
+Battle of Changping 260 BC	16	Qin vs. Zhao, 260 BC: 46 Days of Starvation and the Collapse of an Army	42:37	Wars & Empires	658 views	3w ago	em3MQPLPTAA
+Battle of Changping 260 BC	17	The Battle of Changping: The War That Changed China | Complete Story	11:32	Twice Told	232 views	1mo ago	EV1qaUHGMeo
+Jing Ke assassination attempt on Qin king	1	Why Jing Ke Tried to Kill the King of Qin	4:44	Hui Podcast	35 views	2mo ago	w9qRMWoaxTE
+Jing Ke assassination attempt on Qin king	2	Jing Ke assassination attempt on Qin Shi Huang	5:08	ToedPens	2,553 views	3y ago	G51BIDmIDWI
+Jing Ke assassination attempt on Qin king	3	20.How did Jing Ke attempt to assassinate the King of Qin?	12:28	China's Living Legends	255 views	1y ago	LuenDmb_yjY
+Jing Ke assassination attempt on Qin king	4	01   JING Ke Tried to Assassinate the King of Qin, In-depth Chinese History	12:53	KNOW CHINA	204 views	1y ago	wvrlyAaIz5w
+Jing Ke assassination attempt on Qin king	5	The.Emperor.And.The.Assassin.1998 Assassination scene	2:55	Saeed Ghanooni	8,844 views	3y ago	W7G2KZVHJPU
+Jing Ke assassination attempt on Qin king	6	Jing Ke Attempts to Assassinate the King of Qin 荊軻刺秦王 | Chinese History Cartoon	1:00	PandaSpeak	11 views	3w ago	bMd3U3zL0ys
+Jing Ke assassination attempt on Qin king	7	[Warring States] Jing Ke’s Assassination Attempt on Qin Shi Huang That Changed Chinese History	13:45	The History Atlas	355 views	10mo ago	IM4cYDbLPv4
+Jing Ke assassination attempt on Qin king	8	JING KE – THE LONELIEST ASSASSIN IN HISTORY	21:46	Untold Tyrants’ Legends	535 views	9mo ago	A7kTeOTPRBw
+Jing Ke assassination attempt on Qin king	9	Qin’s Vengeful Conquest of Yan：After Jing Ke’s Failed Assassination | ChineseHistory	8:48	Sino Epochs	15 views	6mo ago	6CFIg3ds38Q
+Jing Ke assassination attempt on Qin king	10	The Day Qin Shi Huang Almost Died: Jing Ke’s Failed Assassination	15:45	Chronicles of the East	61 views	5mo ago	9RgmgO0LwKw
+Jing Ke assassination attempt on Qin king	11	The Deadly Attempt to Assassinate Qin Shi Huang	3:06	Smithsonian Channel	398,568 views	8y ago	BZeLvk0pEAA
+Jing Ke assassination attempt on Qin king	12	Jing Ke, Loyal Assassin	3:50	Kim Dramer	1,367 views	9y ago	dH3MTvOIpIk
+Chen Sheng Wu Guang uprising 209 BC	1	Wu Guang: The Man Who Ignited Qin’s Fall | ChineseHistory	8:17	Sino Epochs	19 views	6mo ago	Hp4OxJrZK3A
+Chen Sheng Wu Guang uprising 209 BC	2	The First Rebel: The Rise and Fall of Chen Sheng 陈胜 (? - 208 BC)	7:44	Bedtime history of ancient China	14 views	5mo ago	YQz6PrG6kCM
+Chen Sheng Wu Guang uprising 209 BC	3	Dazexiang Uprising	2:36	WikiAudio	459 views	10y ago	3KkfVZ5e0-A
+Chen Sheng Wu Guang uprising 209 BC	4	Chen Sheng	5:29	WikiReader	85 views	6y ago	l2qlfS-jhDo
+Chen Sheng Wu Guang uprising 209 BC	5	Why China’s First Empire Lasted Just 15 Years	8:32	Chinese History Made Fun	1 view	3w ago	2aDjcotCWEg
+Chen Sheng Wu Guang uprising 209 BC	6	The great peasant uprising after the death of Qin Shi Huang/ChenSheng&WuGuang/陈胜吴广/陳勝吳廣	7:29	DanyTellsChineseHistory	47 views	1y ago	MhwzC9NOq7s
+Chen Sheng Wu Guang uprising 209 BC	7	Why Chen Sheng & Wu Guang Failed | ChineseHistory	10:07	Sino Epochs	16 views	6mo ago	iXk6LriQ_F4
+Chen Sheng Wu Guang uprising 209 BC	8	成语：民不聊生（Mín Bù Liǎo Shēng）The People Are Struggling to Survive	1:52	Ancient Orientals	17 views	1y ago	ocs2Y3YnxGA
+Chen Sheng Wu Guang uprising 209 BC	9	Qin Army Soldier Life: Why It Sucked in Ancient China	8:46	 China Uncovered	8 views	9d ago	N3HEEqQevx8
+Chen Sheng Wu Guang uprising 209 BC	10	37. The Uprising That Ignited Qin’s Downfall	16:06	China's Living Legends	128 views	1y ago	C_Yg53Qcelo
+Chen Sheng Wu Guang uprising 209 BC	11	The Spark That Toppled Qin | ChineseHistory	8:28	Sino Epochs	9 views	6mo ago	ouNrRDeIgrw
+Chen Sheng Wu Guang uprising 209 BC	12	900 Men Rebelled Against China's First Empire — Here's Why	8:12	Whiteboard Chinese History	19 views	2d ago	8XiFCPFpaZc
+Battle of Gaixia 202 BC	1	Battle of Gaixia 202 BC – How Liu Bang Defeated Xiang Yu and Founded the Han Dynasty China	6:16	World Battle History	636 views	1y ago	FYqEG9y_ceo
+Battle of Gaixia 202 BC	2	Battle of Gaixia	4:58	ZeDoctor115	16,964 views	6y ago	SyA94_5Z0_Y
+Battle of Gaixia 202 BC	3	Battle of Gaixia (202 BCE): A Decisive Clash that Shaped Ancient China	5:59	History909	2,122 views	2y ago	wgU1qWEtT74
+Battle of Gaixia 202 BC	4	Battle of Gaixia: The Last Stand of China's Greatest Hero | The Truth Behind Xiang Yu's Fall	27:10	China Puzzle	4,419 views	9mo ago	9FIMlOg1D9Y
+Battle of Gaixia 202 BC	5	The Battle of Gaixia: Epic Showdown and the End of an Era	3:08	TimelessTreasury	1,202 views	3y ago	l8r53GQrlgA
+Battle of Gaixia 202 BC	6	They Didn’t Just Kill Xiang Yu — The SICKENING Truth About the Battle of Gaixia	24:33	Ancient China Chronicles and Highland Chronicles	223 views	4mo ago	BxLSQMWYZbU
+Battle of Gaixia 202 BC	7	Battle of Gaixia	12:22	WikiAudio	2,085 views	10y ago	AoOlhYWYS6I
+Battle of Gaixia 202 BC	8	Gaixia: The Hegemon's Downfall | The Last Days of Xiang Yu — Full Animated Documentary	19:11	Animated Chinese History	18 views	10d ago	vqs3EZpiBPk
+Battle of Gaixia 202 BC	9	Battle of Jingxing (204 BC) | “Back to the River” Battle in Historical Map Animations	13:31	Historically Accurate 哈歷史	200,958 views	5y ago	0rV-ZIS6aOM
+Battle of Gaixia 202 BC	10	I, Xiangyu: A confession. The Last Stand of  XiangYu at the Battle of Gaixia.	9:52	Sino Lit	1,765 views	1y ago	5zajiXVUd24
+Battle of Gaixia 202 BC	11	Last Stand at Wujiang: The Fall of Xiang Yu	12:54	Dynasty Tales664(*	1,218 views	1mo ago	XFiImtMyqeE
+Battle of Gaixia 202 BC	12	Liu Bang - Battle of Gaixia - Han Dynasty Origin 3	14:20	Cool History Bros	48,874 views	6y ago	FbtKEICVv9M
+Battle of Gaixia 202 BC	13	The Epic Battle of Gaixia: How Liu Bang Defeated Xiang Yu and Founded the Han Dynasty	6:56	AncientVoyages	1,089 views	2y ago	W9PC56c_YWI
+Battle of Gaixia 202 BC	14	Battle of Weishui: A Genius Trap Annihilates China's Strongest Cavalry	27:55	China Puzzle	21,325 views	9mo ago	46Loe-fRmsc
+Han Xin death 196 BC	1	Why Han Xin HAD to Die	11:11	History for Managers	6,439 views	1y ago	LAYqfv34saI
+Han Xin death 196 BC	2	What Lessons From Han Xin – The Talented General And His Unjust Death?	7:15	The game of the big guys	180 views	11mo ago	6Zg2Vu46HQA
+Han Xin death 196 BC	3	Han Xin: The Unbeaten General Killed by an Invitation | How the Man Who Won an Empire Lost the Court	5:46	THE BIG CON 天下大案	4 views	5d ago	G8EHW45w_5Q
+Han Xin death 196 BC	4	Han Xin Gave Liu Bang the World — So Why Did Liu Bang Have Him Killed?	27:34	Chronicle of History	15 views	3d ago	U4p6TaysIl8
+Han Xin death 196 BC	5	Battle of Jingxing (204 BC) | “Back to the River” Battle in Historical Map Animations	13:31	Historically Accurate 哈歷史	200,958 views	5y ago	0rV-ZIS6aOM
+Han Xin death 196 BC	6	How China’s Greatest Military Genius Was Betrayed | The Tragic Story of Han Xin	15:56	HistoryEcho	44 views	1mo ago	hjCgl1NGJxY
+Han Xin death 196 BC	7	Han Xin Was Executed, Fan Li Died of Old Age: Why Were the Men Who Built Empires Discarded?	28:02	Chronicle of History	2 views	3d ago	kVj2DgB_pMk
+Han Xin death 196 BC	8	View on The Death of Han Xin	2:27	ViewOn Official Channel看鉴官方频道	24,683 views	10y ago	E4xl-a0zldk
+Han Xin death 196 BC	9	Han Xin: He Won China for Liu Bang. Then the Empress Killed Him.	9:57	China History on Maps	8 views	3d ago	m936eaQ3s94
+Han Xin death 196 BC	10	Han Xin: The General Who Built an Empire—Then Died by Its Hand	13:04	He Sasa	22 views	9mo ago	3dDbxzd8b6A
+Han Xin death 196 BC	11	Is "The Immortal of War" Han Xin an Achiever or Loser?	17:58	Chinese with Larry	3,876 views	10mo ago	EUYxpGwv2Uc
+Han Xin death 196 BC	12	Han Xin: The Military Genius Who Won an Empire and Lost Everything | The Complete Story	22:10	Archive of History	744 views	1mo ago	efwkYlJk-qM
+Han Xin death 196 BC	13	Before Han Xin died, he mentioned a man's name Liu Bang.	2:03	Demon Super	4,670 views	6y ago	f6xyh95ODgg
+Han Xin death 196 BC	14	Han Xin: From Humiliation to Heroism - The Mastermind Who Shaped the Han Dynasty｜History	39:25	Mandarin Legends	5,193 views	2y ago	Y9iucdEP-vo
+Rebellion of the Seven States 154 BC	1	Rebellion of Seven States	10:18	Knowledge=fun	31 views	4mo ago	pvhe-MbuYaU
+Rebellion of the Seven States 154 BC	2	The Rule of Wen&Jin/A Period of Accumulating Strength/The Rebellion of the Seven States/Han Dynasty	11:32	China History Miss May	3,139 views	4y ago	TIfsS4Dzawc
+Rebellion of the Seven States 154 BC	3	Rebellion of the Seven States	13:01	WikiAudio	403 views	10y ago	fcJMHBCGdxQ
+Rebellion of the Seven States 154 BC	4	The Rebellion That Ended Everything	4:30	Uncomplicated	39,812 views	10mo ago	6HvSbKjr6_o
+Rebellion of the Seven States 154 BC	5	The War of the Seven States (154 BC): The Decisive Battle for the Power of the Han Emperor | A Br...	11:21	Sử Lược - Tóm Tắt Lịch Sử and Sử Lược 2	25,356 views	7mo ago	rRMul2Kx67Y
+Rebellion of the Seven States 154 BC	6	The Seven Kingdoms Rebellion: Chao Cuo, Zhou Yafu, and the Price of Serving an Emperor	26:44	Echoes of Empire	7,474 views	5mo ago	-jbe__7cvoU
+Rebellion of the Seven States 154 BC	7	How the Han Dynasty Shaped China Forever	3:18	History Pages	5 views	2mo ago	wmQEFNBka7I
+Rebellion of the Seven States 154 BC	8	Why Qin Shi Huang Had No Choice — Why China Chose Centralization	9:47	China: Stories & Wisdom 	59 views	3mo ago	oM4byZPapqQ
+Witchcraft Incident Han Dynasty Crown Prince Liu Ju	1	The Witchcraft Case: The Curse That Destroyed an Heir#witchcraft  #handynasty #darkhistory #history	4:52	hist	212 views	2w ago	Ayx17KIcNIw
+Witchcraft Incident Han Dynasty Crown Prince Liu Ju	2	Prince Liu Ju	23:28	History Shelf	11 views	2y ago	Sqp0Ua1YfxA
+Witchcraft Incident Han Dynasty Crown Prince Liu Ju	3	She Sang One Song, Went from Servant to Empress — and Ended Her Life with a White Silk Rope	30:30	Hush and lore	22 views	6mo ago	sZZHmshB9II
+Witchcraft Incident Han Dynasty Crown Prince Liu Ju	4	How Did a Lowly Servant Girl Rise to Become Han Dynasty's Empress Wei Zifu?	42:18	Imperial China Chronicles	264 views	1mo ago	PoigxjIIk1M
+Witchcraft Incident Han Dynasty Crown Prince Liu Ju	5	[Ming Dynasty Historical Drama] EP13: An Epic Political Masterpiece Starring Feng Shaofeng and Ch...	1:29:26	時光放映廳	35 views	5h ago	rWOWiGWd894
+Witchcraft Incident Han Dynasty Crown Prince Liu Ju	6	【巫蠱之禍】汉朝最大冤案！誅殺數十萬人，逼死自己最愛的兒子，漢武帝一生最後悔的事情！	8:27	名将榜	9,586 views	5y ago	QwkrjNB7_NE
+Witchcraft Incident Han Dynasty Crown Prince Liu Ju	7	《庶子稱王》01：廢柴小伙意外穿越西漢，竟獲得無限重生外掛！一次次逆轉死局，直接改寫大漢命運！💕#穿越 #古装 #权谋 #爽剧 #短剧 #全集 #一口气看完 #Chinese Drama	2:39:29	恋恋古装剧场	400 views	5h ago	s6vlCICOne8
+Witchcraft Incident Han Dynasty Crown Prince Liu Ju	8	Emperor Wu of Han's Later Years: Why did the 38-year-old crown prince die unjustly? How did the w...	23:49	DORA 心理書房	139 views	9mo ago	0h5ImavSbDw
+Witchcraft Incident Han Dynasty Crown Prince Liu Ju	9	The four favorite women of Emperor Wu of the Han dynasty ended up very far apart!	9:27	曾子说古今情史	77,115 views	5y ago	AHMjJsF9NHo
+Witchcraft Incident Han Dynasty Crown Prince Liu Ju	10	【ENG SUB】現代醫學生意外穿越古代成為死囚，他開局直接利用現代醫術救了皇長孫逆襲打臉！#MiniDrama #精彩大陆短剧	3:02:53	风云剧场	105,779 views	4d ago	Zc3FrmgK7a4
+Witchcraft Incident Han Dynasty Crown Prince Liu Ju	11	萬人都難以制服的上古修羅，誰料竟被一名柔弱女子一招收服 🔥 功夫 | Kung fu | 成龙 | 李小龙	4:04:36	小芳追劇	8,689 views	1d ago	riS4uw7rcdc
+Witchcraft Incident Han Dynasty Crown Prince Liu Ju	12	🌟ENG SUB | Stellar Transformations S1-S7 Complete Collection | Yuewen Animation	39:51:41	Yuewen Animation English	134,234 views	3d ago	INFGfBzw4gs
+Witchcraft Incident Han Dynasty Crown Prince Liu Ju	13	房車少女穿進宮殿，皇帝當場傻眼！她掀開車廂掏出現代越野狠貨，橫掃全場逆天翻盤，一路殺上龍椅，直接登基稱帝當女皇！#女频 #逆袭 #打脸 #短剧 #drama	55:38	霸总甜宠放映馆	68,746 views	9d ago	KjKEKPqETSI
+Witchcraft Incident Han Dynasty Crown Prince Liu Ju	14	🔥【爽漫】【Eng Sub】《仙尊重生：從校園開始無敵》一代仙尊渡劫隕落，醒來竟回到五百年前！既然老天給我重來一次的機會，這一世我必護親友，鎮強敵，彌補所有遺憾！#回归 #修仙 #重生 #anime	13:08:29	八虎动漫剧场	1,206 views	2d ago	NNQUwkvEWBY
+Witchcraft Incident Han Dynasty Crown Prince Liu Ju	15	One Line=Harem Win! Predicted Queen Crisis, Concubine Slapped, All Cling 👑🔮	2:12:53	幻真短剧社	2,801 views	3d ago	BR51Gd8gAHY
+Witchcraft Incident Han Dynasty Crown Prince Liu Ju	16	🔥【強推】【Eng Sub】《禁忌召喚，開局契約終極魔王》現實副本化後，林墨掌控召喚權柄，以魔王軍團橫掃戰場，在秩序崩壞中登臨五星戰將巔峰！第50-209集 #都市 #热血 #系统 #玄幻	12:21:47	八虎动漫剧场	731 views	7h ago	kj7_kwgLii8
+Witchcraft Incident Han Dynasty Crown Prince Liu Ju	17	遊戲降臨現實！手握普攻加血天賦，在諸神世界登臨頂峰‑第二季#系統	11:44:02	果果漫劇	66,417 views	7d ago	1miWTe5yCUE
+Witchcraft Incident Han Dynasty Crown Prince Liu Ju	18	🔔 The Bell in the Fog and Other Stories ✨📚	5:59:02	Storytime Haven	18,509 views	1d ago	sZkVBd-JxIY
+Witchcraft Incident Han Dynasty Crown Prince Liu Ju	19	💥NEW💥ENG SUB【五百年一梦，我自仙界归来】修真五百年，一朝重生少年时，陈凡从校园开始一路碾爆全世界！ #热血 #玄幻 #都市 #重生 #穿越 #anime	13:08:29	超有钱动漫 Anime Club	1,120 views	2d ago	E-o6LsiVSrI
+Witchcraft Incident Han Dynasty Crown Prince Liu Ju	20	💥NEW💥ENG SUB【神级召唤师：我统御BOSS踏碎副本】游戏降临现实，觉醒唯一神级BOSS召唤职业，契约顶级魔物无限成长，横扫副本登临巅峰。第50-209集 #热血 #玄幻 #anime #动漫	12:21:47	超有钱动漫 Anime Club	477 views	7h ago	6E56zUlphos
+Partisan Prohibitions Eastern Han	1	Golden age, palace conflict and rebellion — The full rise and fall of Eastern Han Dynasty	16:55	Epic Tales of Ancient China	15 views	2mo ago	wPhMxj4AfgU
+Partisan Prohibitions Eastern Han	2	The Eastern Han Dynasty Collapse (159 - 190)	1:23:00	GatesOfKilikien	169,741 views	2y ago	UwCyBPQnYjw
+Partisan Prohibitions Eastern Han	3	The Man Who Turned Himself In — Han China's Partisan Purge, 166–184 CE	22:27	Eastern Histories	63 views	2mo ago	nK_OSbc3smk
+Partisan Prohibitions Eastern Han	4	Rise &  Fall of Eastern Han	12:12	Knowledge=fun	33 views	4mo ago	FMhksQH1VGs
+Partisan Prohibitions Eastern Han	5	Leonard Cohen - The Partisan (Official Audio)	3:28	Leonard Cohen	3,290,366 views	11y ago	hs5hOhI4pEE
+Partisan Prohibitions Eastern Han	6	Yellow Turban Rebellion - The Fall of Han Dynasty & Rise of the Three Kingdoms	21:51	History Timeline	3,493 views	1y ago	O-5to1d9knk
+Partisan Prohibitions Eastern Han	7	He Rebuilt an Empire From Ashes. His Own Eunuchs Burned It Down. | Eastern Han Dynasty	23:58	Dragon Throne	276 views	2mo ago	fN6OHZDBw0I
+Partisan Prohibitions Eastern Han	8	The Real Reason the Han Dynasty Fell Apart into Three Kingdoms	31:29	China Puzzle	10,099 views	13d ago	DN80G8etvHs
+Partisan Prohibitions Eastern Han	9	Han Dynasty: How an Empire Fell Apart | Ancient China	1:00:54	Global Chapters	3 views	1d ago	ICEVwt6m9OE
+Partisan Prohibitions Eastern Han	10	How Did the Dying Han Dynasty Defeat the Yellow Turbans? | Real Three Kingdoms Ep. 1	21:48	China Puzzle	5,129 views	8d ago	XCgExlkFf-o
+Partisan Prohibitions Eastern Han	11	Leonard Cohen - The Partisan	3:25	plesmond	3,976,261 views	18y ago	S34cVkL6zCE
+Partisan Prohibitions Eastern Han	12	How 10 Eunuchs DESTROYED China's Greatest Dynasty in ONE Night	8:09	Thrones Forgotten	42 views	10mo ago	CEI3Scx4wHw
+Partisan Prohibitions Eastern Han	13	Rise of Imperial Eunuchs and the Tragic Fall of the Han Dynasty	31:27	Amimisu 	130,820 views	1y ago	OFIUIzM7IIU
+Partisan Prohibitions Eastern Han	14	Partisanen vom Amur. Partisan's Song [По долинам и по взгорьям in German]	2:59	Songs of Liberty	13,713 views	7mo ago	_uU2Tvnszp8
+Partisan Prohibitions Eastern Han	15	Eunuchs and Emperors: Corruption and Crisis in the Han Court	7:50	Epochs Across Eras	57 views	1y ago	DKoWV0YTI_Q
+Partisan Prohibitions Eastern Han	16	The Rise and Fall of Chinese Dynasties and Their Institutional | Episode 1: Qin & Han Dynasty	12:53	The long memories	53 views	5mo ago	uBL2hxRbM8M
+Partisan Prohibitions Eastern Han	17	Complete History of Han Dynasty Against Qiang Tribes War That Forged Dong Zhuo	35:06	History Timeline	1,218 views	1y ago	wW_yBeHIuhI
+Partisan Prohibitions Eastern Han	18	History of the Han Dynasty: The Empire That Died Twice	19:24	Before The Collapse	380 views	1mo ago	tfzZt79Z7tg
+Partisan Prohibitions Eastern Han	19	“Kuàguò gāoshān, yánzhe píngyuán” — Partisans’ Song in Mandarin Chinese	2:14	Mihály Vádorgráfett	30,205 views	5y ago	Xir4m11wfFM
+Partisan Prohibitions Eastern Han	20	The Rise of the Eastern Han Dynasty (25 - 106)	12:23	GatesOfKilikien	22,657 views	4y ago	WbVg9gHKrWM
+Battle of Guandu 200	1	Battle of Guandu 200 - Three Kingdoms DOCUMENTARY	14:46	Kings and Generals	1,095,593 views	7y ago	YOGkH_8K_xg
+Battle of Guandu 200	2	The Battle of Guandu and Aftermath (199 - 208)	1:15:46	GatesOfKilikien	76,406 views	1y ago	pip714EfUUg
+Battle of Guandu 200	3	The Three Kingdoms: The Battle of Guandu | Cao Cao’s Legendary Underdog Victory	4:50	 谈古论华 | China's Past Revealed	400 views	1y ago	Iy4dR2oq1dg
+Battle of Guandu 200	4	The Battle of Guandu, 200 AD: Cao Cao's Gamble | Three Kingdoms Part 2	28:05	The Long History	1 view	1d ago	D27SLZgjih8
+Battle of Guandu 200	5	200 AD Battle of Guandu Dynasty Warriors Movie	9:11	Bad Penguin	3,610 views	5y ago	JVQb2zdYoVM
+Battle of Guandu 200	6	The Three Kingdoms - The Battle of Guandu - Part 2 - Extra History	11:31	Extra History	749,890 views	7y ago	HRXIbouYVck
+Battle of Guandu 200	7	How 50,000 Men Burned a 200,000-Man Fleet (Battle of Red Cliffs)	3:42	Cool_map	3 views	3w ago	x-gE4cpPJwU
+Battle of Guandu 200	8	The Battle of Guandu on the Map | Three Kingdoms EP.1	11:26	History: Map Edition	3 views	1d ago	aqhuxGVNBjY
+Battle of Guandu 200	9	He Was About to Retreat. Then a Traitor Walked In — The Battle of Guandu (200 AD)	4:50	Turning Points of China	20 views	3w ago	tK774NZ16Os
+Battle of Guandu 200	10	The Battle of Guan Du (200)	24:03	Three Kings	2,603 views	2y ago	80eBCyayqmo
+Battle of Guandu 200	11	Battle of Guandu: Cao Cao's Rise & Yuan Shao's Fall | Three Kingdoms War	28:53	History Timeline	420 views	10mo ago	vNXx3OWfWt0
+Battle of Guandu 200	12	Wo Long Decisive Battle Of Guandu All Flag Locations (All Battle Flags & Marking Flags)	5:52	100% Guides	39,962 views	3y ago	Y3sIveXojXM
+Battle of Guandu 200	13	Guandu, 200 AD: How Did 20,000 Defeat 110,000?	14:39	The Battle Ledger	16 views	2mo ago	t-5K_h52JxY
+Battle of Guandu 200	14	The Battle of Guandu, 200 AD: One Night of Arson, Decisive in the Three Kingdoms Era!	14:35	Historical Overview - A Brief History	16 views	4mo ago	RFgzUmSJpAE
+Battle of Guandu 200	15	Decisive Battle of Guandu All Collectibles Wo Long Fallen Dynasty	10:26	Game Guides Channel	37,417 views	3y ago	q5NrIXmmNG0
+Battle of Guandu 200	16	How Did Cao Cao Win at Guandu? | HistoPix #histopix #guandu #caocao	18:11	HistoPix	1 view	2d ago	PgwJcaXJohs
+Battle of Guandu 200	17	Dynasty Warriors: Origins | Vo4H: Ultimate Warrior - Battle of Guandu	26:35	Linkmstr	1,322 views	9mo ago	Yqa1hkHteA0
+Battle of Guandu 200	18	Battle of Guandu Ranked From ALL Dynasty Warriors Games!	19:23	The Nightowl	18,886 views	1y ago	e6QjHfRyirQ
+Battle of Guandu 200	19	Age of Empires II, Definitive Edition - Battle of Guandu (200)	1:29:04	KingY2j	864 views	1y ago	9TX-Mg9IWVE
+Battle of Guandu 200	20	Romance of the Three Kingdoms - EP3 Battle of Guandu (Summarized)	14:50	Cool History Bros	54,678 views	5y ago	EEsyG0jOFhA
+Battle of Red Cliffs 208	1	The Battle of Red Cliffs: How 50,000 Men Defeated 800,000 (208 AD)	8:24	History Screening Room	45 views	4w ago	mJMdjFjjEZk
+Battle of Red Cliffs 208	2	Red Cliffs and Jiangling 208 - THREE KINGDOMS DOCUMENTARY	17:16	Kings and Generals	681,950 views	7y ago	a1n0yNDODJI
+Battle of Red Cliffs 208	3	The Battle of Red Cliffs Explained in 8 Minutes	6:57	China: Stories & Wisdom 	872 views	9mo ago	otOqs9LmmnM
+Battle of Red Cliffs 208	4	Red Cliffs Inferno (208 AD) – The Battle That Changed China Forever	23:53	Empires Reawakened	31,707 views	1y ago	HdOF90-vN5A
+Battle of Red Cliffs 208	5	The Battle of Red Cliffs |AD 208|(Battle of Chibi) Total War: Three Kingdoms Epic Historical battle	7:58	Sandokan Battles	39,215 views	6y ago	zrPUs34yRnQ
+Battle of Red Cliffs 208	6	Battle of Red Cliffs 208 AD: The Night the River Burned ( 赤壁之战)— Full Animated Documentary	28:24	Animated Chinese History	52 views	3w ago	vntf2hULUW0
+Battle of Red Cliffs 208	7	The Battle of Red Cliffs: China's Most Epic Naval War	18:26	The Compass Dragon	78 views	3mo ago	2WQ9SMrA6KQ
+Battle of Red Cliffs 208	8	Red Cliffs in 15 Minutes: China’s Legendary Ancient Battle That Made Generals Immortal	16:03	Saga of Battles	6,575 views	1y ago	IEkiFG7PuCM
+Battle of Red Cliffs 208	9	[TWTK] Battle of Red Cliffs (AD 208) | Historical Battle, No Units Lost #5	22:36	Neverdying Strategy Games	3 views	1mo ago	hF7V-xKJMNk
+Battle of Red Cliffs 208	10	Red Cliffs (208) – TURNED BY THE WIND Fire Ships Shatter Cao Cao	27:34	Warrior Epoch	132 views	1y ago	644Aa9HodY8
+Battle of Red Cliffs 208	11	Battle of Red Cliffs Chibi in 208 AD	2:37	TheHistoryVault	142 views	3mo ago	4tANvkezimI
+Battle of Red Cliffs 208	12	How a Wall of Fire Stopped the Unification of China — Red Cliffs (208 AD)	1:53:15	Oliver – Legendary Battles	24 views	8d ago	am8g8sLNe2M
+Battle of Red Cliffs 208	13	The Naval Inferno That SHAPED the Three Kingdoms – Red Cliffs 208 AD	31:10	Empires Reawakened	103 views	9mo ago	Uhgch0kPJG4
+Battle of Red Cliffs 208	14	Red Cliffs 208 AD: When China Burned — Rome Was Invading Scotland | Who Would Win?	10:17	Valuable Wisdom	89 views	13d ago	2iowwcRpL4U
+Battle of Red Cliffs 208	15	The Fake Surrender That Destroyed China's Largest Navy — Red Cliffs (208 CE)	8:48	WarLore	174 views	2mo ago	5UPRGtJqtGk
+Battle of Red Cliffs 208	16	Battle of Red Cliffs: The Fire That Changed History | Epic Cinematic 208 AD	8:29	History Hackers	62 views	7mo ago	d1RLbYmtKtE
+Battle of Red Cliffs 208	17	The Battle Cao Cao Should Have Won | Red Cliffs, 208 AD	1:09:31	Henry Vale | Ancient China	19 views	4w ago	IDLtfdlwJjw
+Gaoping Tombs Incident Sima Yi coup 249	1	The Gaopingling Incident | Sima Yi's Coup Let's Talk Lore E09	11:54	Serious Trivia	5,259 views	2y ago	memLJRGZGnU
+Gaoping Tombs Incident Sima Yi coup 249	2	The incident at the Gaoping Tombs 249)	16:35	Three Kings	1,894 views	3w ago	nIenJMcfR0U
+Gaoping Tombs Incident Sima Yi coup 249	3	Gaoping Mausoleum Incident An Important Political Incident of the Three Kingdoms Period	0:40	knowl card	3 views	6mo ago	h7NwgrJv23g
+Gaoping Tombs Incident Sima Yi coup 249	4	The Man Who Waited 40 Years to Change China | Sima Yi	22:27	Timeless Histories	375 views	4d ago	k1KuKA5QsG8
+Gaoping Tombs Incident Sima Yi coup 249	5	Gaoping Mausoleum Incident#ThreeKingdoms  #CaoWei #AncientCoup #ChineseHistory #HistoricalStory	3:23	Aurora1117	7 views	5mo ago	enqLXMQKcFk
+Gaoping Tombs Incident Sima Yi coup 249	6	Who Really Won the Three Kingdoms? The Man Who Wouldn't Fight	11:06	Ten Minutes a Year	22 views	2w ago	WgU3v_4XQdU
+Gaoping Tombs Incident Sima Yi coup 249	7	Sima Yi Struck When They Left the City	22:31	I am Conquest	29 views	3w ago	r2pHTD5g34Y
+Gaoping Tombs Incident Sima Yi coup 249	8	Who Is the Real Sima Yi (Part 5/5)	12:43	Three Kings	1,116 views	3y ago	JxM5ExgdV0U
+Gaoping Tombs Incident Sima Yi coup 249	9	Sima Yi: The Man Who Outwaited Zhuge Liang and Stole an Empire	4:43	TALES OF OLD CHINA	130 views	2mo ago	cQAm07Ojqo4
+Gaoping Tombs Incident Sima Yi coup 249	10	Why Did the Entire Cao Wei Dynasty Lose to Sima Yi?	9:43	John Nguyen Discovery	74 views	1mo ago	5YUO6w6n5HQ
+War of the Eight Princes Jin dynasty	1	Rise of Jin and the War of the Eight Princes DOCUMENTARY	15:00	Kings and Generals	783,395 views	7y ago	RaQ4sSe-dGM
+War of the Eight Princes Jin dynasty	2	The Western Jin Dynasty & 5 Barbarians (266 - 316)	29:02	GatesOfKilikien	96,135 views	3y ago	ZTO5dYKBuOw
+War of the Eight Princes Jin dynasty	3	Chinese History | War of the 8 Princes: Collapse of the Western Jin Dynasty after the Three Kingdoms	15:22	Historically Accurate 哈歷史	7,567 views	1y ago	RjBpU3H_ea0
+War of the Eight Princes Jin dynasty	4	War of the 8 Princes | MOSTLY ACCURATE HISTORY	11:01	Cody Bonds	180,046 views	7y ago	W5egG23OfdM
+War of the Eight Princes Jin dynasty	5	War of the Eight Princes | Episode 2 | History of Ancient China	3:51	The Middle Kingdom	715 views	3y ago	a3ImxcboDAQ
+War of the Eight Princes Jin dynasty	6	The Curse of the Sima Family: War of the Eight Princes	17:36	History for Managers	6,827 views	1y ago	Y9MUkiym6lY
+War of the Eight Princes Jin dynasty	7	The Darkest Chaos in History: The War of the Eight Princes & the Rise of the Sixteen Kingdoms	1:07:20	Hidden China History	254 views	1y ago	MMWHyopa704
+War of the Eight Princes Jin dynasty	8	The War of the Eight Princes: Turmoil in China's Jin Dynasty"	4:09	emgotvhistory/ ancient war	109 views	2y ago	jtVRLtvbx5k
+War of the Eight Princes Jin dynasty	9	Eight Princes Music & Lyric - Total War: Three Kingdoms Soundtrack (The Quatrain of Seven Steps)	2:26	Johnston Jack	159,450 views	7y ago	3CtdG-C-MCE
+War of the Eight Princes Jin dynasty	10	Total War: THREE KINGDOMS - Eight Princes Reveal Trailer	2:31	Total War	1,029,523 views	7y ago	NnRSGkfHpO0
+War of the Eight Princes Jin dynasty	11	015 Western Jin Dynasty   Blood, Betrayal, and the Boardroom	20:32	China: Fact-ish	3 views	4mo ago	-O26nU5UTIU
+War of the Eight Princes Jin dynasty	12	Everything You Need To Know About The War of the Eight Princes | SurrealBeliefs	6:45	SurrealBeliefs	9,405 views	7y ago	gwgdQZKNZX8
+War of the Eight Princes Jin dynasty	13	History of Eight Princes War.Total War Three Kingdoms DLC: Eight Princes.Jin Dynasty and Sima Family	18:31	KungPao Pikachu	5,778 views	7y ago	yN2EwWZd0n8
+War of the Eight Princes Jin dynasty	14	The War of the Eight Princes - Chinese History - Royal Brothers Slaughtered Downfalls W-Jin Dynasty	14:02	The Lost Messages	18 views	6mo ago	U3a0wCQ8eGY
+War of the Eight Princes Jin dynasty	15	The Rebellion of the Eight Kings - The Trauma of Chinese Civilization Part 4B, Zhang Hua	4:29	Ancient Culture	26 views	2y ago	Zd1N6TLrXIc
+War of the Eight Princes Jin dynasty	16	🏯 WAR OF THE EIGHT PRINCES : BACKGROUND ⏳ & 📖 HISTORY 🏯#waroftheeightprinces , #historyofchina .	2:13	History Reality	42 views	4y ago	9hRNw3XQBC0
+War of the Eight Princes Jin dynasty	17	The Rebellion of the Eight Kings - The Trauma of Chinese Civilization P6B	5:03	Ancient Culture	16 views	2y ago	oTwy2L_n7UY
+Battle of Feishui 383	1	The Battle of Feishui (383 AD): How a Brilliant Bluff Defeated 1,000,000 Soldiers	56:45	Дмитро Кравченко — Історія 	2,787 views	2mo ago	ARZeMDWYA60
+Battle of Feishui 383	2	The Battle of the Fei River (383 AD): How a brilliant bluff broke 1,000,000 soldiers	1:04:14	Harry Johnson — History	1,815 views	2mo ago	3GCFBXrh75s
+Battle of Feishui 383	3	The Battle of Fei River (383 AD) – How One Step Back Destroyed an Empire	4:36	Turning Points of China	52 views	3w ago	PBeAKdaPbIY
+Battle of Feishui 383	4	Psychological Warfare That Destroyed a Million-Man Army | Fei River Battle	32:46	History Occulta	28 views	11mo ago	AH-QXUgBqFo
+Battle of Feishui 383	5	The Battle of the Fei River & the Former Qin Dynasty (351 - 394)	33:29	GatesOfKilikien	52,078 views	3y ago	t2OzMQyyM6k
+Battle of Feishui 383	6	The Battle of Feishui (383): How a Genius Deception Defeated an Army of 1 Million	1:03:25	박지훈 — 역사	737 views	2mo ago	lNA4j41GIzk
+Battle of Feishui 383	7	How a Single Lie Shattered a Million-Man Army | The Battle of Fei River (383 AD)	8:53	Static Dreams	36 views	10mo ago	iVBWVBmHQFg
+Battle of Feishui 383	8	Bitva na řece Fej (383 n. l.): Jak geniální blaf rozprášil milionovou armádu	58:48	111Petr Dvořák - Historie	414 views	2mo ago	B3bQUR5X7TI
+Battle of Feishui 383	9	Battle of Feishui (383 AD): How a brilliant bluff crushed 1,000,000 soldiers	1:08:56	Rachel Almeleh	3,577 views	2mo ago	wXzAf4qbwGA
+Battle of Feishui 383	10	AoE2 : DE Campaigns - Xie An (383) - 謝安 - The Battle of Fei River - 淝水之戰	29:08	迷因斯坦 Memestein	2,203 views	1y ago	ZJ_qi1LFFe8
+Battle of Feishui 383	11	Battle of Feishui Part 3	14:20	Ancient Culture	77 views	2y ago	w1XCC9uvfDA
+Battle of Feishui 383	12	The Battle of Feishui (383 AD): How a Brilliant Bluff Defeated 1,000,000 Soldiers	58:19	Алексей Кузнецов  — История	3,656 views	2mo ago	tkLUZv_hdo0
+Battle of Feishui 383	13	How 80,000 Soldiers Crushed a 1,000,000-Man Army | The Fei River Miracle (383 AD)	31:36	Empires Reawakened	433 views	11mo ago	mjPOF_vyM90
+Battle of Feishui 383	14	Battle of Feishui Part 1	9:01	Ancient Culture	67 views	2y ago	mLboPxd5Eck
+Xuanwu Gate Incident 626	1	Write It Plainly: The Brother Killed at Xuanwu Gate (Tang China, 626 CE)	25:29	Eastern Histories	13 views	2w ago	2hK6e_cWOf8
+Xuanwu Gate Incident 626	2	Xuanwu Gate Incident - Tang Taizong's Bloody Rise to Power - Tang Dynasty Origin 3	13:53	Cool History Bros	54,334 views	5y ago	9gbSgtztHA8
+Xuanwu Gate Incident 626	3	Xuanwu Gate: The Deadly Coup That Changed China Forever | 4K	4:28	Kevin	19 views	11mo ago	tKDlcPyU2vA
+Xuanwu Gate Incident 626	4	Amy came to the Xuanwu Gate Incident on July 2, 626 AD	0:37	现代小辉	21 views	1y ago	bXAedLLiY2Q
+Xuanwu Gate Incident 626	5	公元626年：玄武门之变｜一座宫门，改变了一个朝代 AD 626: The Xuanwu Gate Incident — A Gate That Changed a Dynasty	5:22	古人早就说过	216 views	2w ago	S7LLAUHQuQM
+Xuanwu Gate Incident 626	6	The Incident at Xuanwu Gate | Ep. 129	35:20	The China History Podcast	2,275 views	12y ago	QwgivpbjtHc
+Xuanwu Gate Incident 626	7	The Xuanwu Gate Incident: How Li Shimin Seized Power	0:43	Time Reimagined	9 views	8mo ago	JNV8HRwsIX0
+Xuanwu Gate Incident 626	8	Dawn at Xuanwu Gate: The Coup That Changed Tang China	3:11	Once Ruled the World	1 view	2h ago	tYyKEzYn8y0
+Xuanwu Gate Incident 626	9	The Massacre: A Successful Coup【The Xuanwu Gate Incident】Ep4 | China Documentary	39:44	China Documentary	2,089 views	5y ago	zOb06vnnEfc
+Xuanwu Gate Incident 626	10	The Xuanwu Gate Incident: How Li Shimin Seized an Empire | 4K	20:50	Kevin	277 views	11mo ago	SauMkBAhQdM
+Xuanwu Gate Incident 626	11	【ENG SUB】The Incident at Xuanwu Gate | Costume Action Movie | China Movie Channel ENGLISH	1:34:31	China Movie Channel ENGLISH	109,217 views	3y ago	UXA8vWNxgWQ
+Xuanwu Gate Incident 626	12	The Xuanwu Gate Incident - A Fratricidal Struggle for the Throne	1:13	1min-ChineseHistory	194 views	2y ago	MpEUhp2JTk8
+Xuanwu Gate Incident 626	13	How a Bloody Coup Sparked Tang’s Golden Age - Li Shimin & The Xuanwu Gate Incident	15:57	Chrono Meridian	63 views	1mo ago	OVdrw-nk3P4
+Xuanwu Gate Incident 626	14	Special Edition 02/18/2016 The Xuanwu Gate Incident Part 3	48:00	Hi China	3,675 views	10y ago	cG_2a5BfVxU
+An Lushan Rebellion 755	1	An Lushan Rebellion - One of the Bloodiest Conflicts in History	16:50	Kings and Generals	953,860 views	7y ago	YAvldyKxTJA
+An Lushan Rebellion 755	2	An Lushan Rebellion | 3 Minute History	4:05	Jabzy	80,265 views	9y ago	Iv9Acn0-T04
+An Lushan Rebellion 755	3	The An Lushan Rebellion(755-763): Every Day	6:21	Yan Xishan	153,235 views	6y ago	NaOG178qYhc
+An Lushan Rebellion 755	4	The An Lushan Rebellion — The Revolt That Shattered Tang China	7:27	Asia Legacy	51 views	7mo ago	vYULrxtV4C4
+An Lushan Rebellion 755	5	The Desperate Reality of the An Lushan Rebellion that Almost Destroyed the Tang Dynasty	36:25	Amimisu 	28,062 views	3mo ago	quH2wQgL4fU
+An Lushan Rebellion 755	6	The An Lushan Rebellion 755 AD - The Deadliest Betrayal in Chinese History | Tang Dynasty	3:16	HISTORY TALES 	3 views	6d ago	TXTFS4nUJSU
+An Lushan Rebellion 755	7	The An Lushan Rebellion (755–763 CE): The Most Devastating Civil War in Chinese History?	55:47	Unsealed Index	93 views	1mo ago	KJ7G5WgRTGc
+An Lushan Rebellion 755	8	The An Lushan Rebellion: The Civil War That Killed 40 Million & Broke China’s Golden Age	1:48	Mind Minute	359 views	1y ago	YJldi-5JpB4
+An Lushan Rebellion 755	9	36 Million Dead: The An Lushan Rebellion — History's Deadliest Forgotten War	20:09	ECHOES OF HISTORY	2,543 views	6mo ago	NcajdicoJV0
+An Lushan Rebellion 755	10	The An Lushan Rebellion (755-763): A Turning Point in Tang Dynasty China	3:37	History unfolded	85 views	2y ago	WrUsneOEW4I
+An Lushan Rebellion 755	11	An Lushan (An-Shi) Rebellion - Ethnic Causes and Gruesome Tragedies	11:55	Cool History Bros	65,432 views	5y ago	nCii3H8Du04
+An Lushan Rebellion 755	12	Why An Lushan Almost Destroyed China’s Greatest Dynasty | The An Shi Rebellion & Siege of Suiyang	4:27	HaruLi	63 views	3mo ago	sbfrVVVVF3I
+An Lushan Rebellion 755	13	An Lushan Rebellion: The War That Almost Destroyed the Tang Empire	23:22	Hidden China History	371 views	1y ago	SxMXm0yIhc8
+An Lushan Rebellion 755	14	How the An Lushan Rebellion Nearly Destroyed the Tang Dynasty (Assassin's Creed Dynasty Explained)	47:06	Assassin’s Creed – Echoes of History	3,551 views	7mo ago	GbnvQIJ-H0U
+An Lushan Rebellion 755	15	What Happened When An Lushan's Rebellion Shook Tang China?	11:00	Chronicle Forge HD	323 views	3w ago	424aB857AfE
+An Lushan Rebellion 755	16	10 Morbid Facts About the An Lushan Rebellion | Darklight Archives	15:40	Darklight Archives	344 views	1y ago	gzv-PedMadU
+An Lushan Rebellion 755	17	The Betrayal That Ended China's Golden Age (An Lushan, 755 AD)	1:20	Vaile	241 views	4w ago	8P94AipleME
+An Lushan Rebellion 755	18	History's Most INSANE Siege | The Cannibal Siege of Suiyang	22:24	Flashback History	511,428 views	1y ago	K2lZr3AXCkM
+Sweet Dew Incident 835 Tang	1	The Power Struggle between Emperors and their Eunuchs: the Sweet Dew Incident 甘露之變	6:03	Dr. Gao's Classroom 	139 views	8mo ago	bYBokLXgrZI
+Sweet Dew Incident 835 Tang	2	Sweet Dew Incident	1:31	Wiki4All	85 views	4y ago	iyGE7EhyXXo
+Sweet Dew Incident 835 Tang	3	North Wind Sways, Tang Falls: The Sweet Dew Incident — Tears of the Tang朔风轻摇大唐落：甘露之变——大唐的眼泪	21:14	山河有声	5 views	1mo ago	si62iUnI05E
+Sweet Dew Incident 835 Tang	4	The Tang Emperor Set a Fake Miracle Trap—Then It Backfired	11:16	History's Missing Variable	14 views	1mo ago	IDJCRTYpHdk
+Sweet Dew Incident 835 Tang	5	Why Did Chinese Emperors Trust Eunuchs With Their Lives?	14:57	The China Code	925 views	5mo ago	nlRcPH37DfI
+Sweet Dew Incident 835 Tang	6	Why It Sucks to Be a Child Emperor (in Tang Dynasty)	10:33	POV: It Sucks To Be You	82 views	5mo ago	srkzMWpmoTM
+Sweet Dew Incident 835 Tang	7	White Dew | by 羽腫	4:58	TaiGekTou	179,789 views	5y ago	zkerKIhaMw4
+Sweet Dew Incident 835 Tang	8	The Tang Dynasty	3:10	Daily Dose Documentary	14,242 views	2y ago	sBjZzYA6lZU
+Sweet Dew Incident 835 Tang	9	Emperor Guangxu(光绪): Poisoned at 38, the Puppet Who Lived and Died in Empress Dowager Cixi’s Shadow	13:44	LaoWang	3,197 views	3w ago	oDml05Z3ZdM
+Sweet Dew Incident 835 Tang	10	Write It Plainly: The Brother Killed at Xuanwu Gate (Tang China, 626 CE)	25:29	Eastern Histories	13 views	2w ago	2hK6e_cWOf8
+Sweet Dew Incident 835 Tang	11	【DUB】Late：Grad transmigrates to Hongwu, takes office, outwits clerks, exposes corruption.#aivideo	3:03:18	Flora Drama			cJcfoNNqvo0
+Sweet Dew Incident 835 Tang	12	Unsolved Deaths in Royal Courts of China: The Poisonings Nobody Could Prove	6:44	Sketch Ancient	45 views	3w ago	XJHGouHPyu4
+Sweet Dew Incident 835 Tang	13	【4K Multi-sub】Tang Dynasty Occult Mysteries EP08 | He Hong Shan, Li Fei | 盛唐奇案 | Fresh Drama	1:02:06	Fresh Drama	1,410 views	2mo ago	ICvZ9S9oM2I
+Chenqiao Mutiny 960 Zhao Kuangyin	1	The Kung Fu Emperor- Song Taizu- Zhao Kuangyin #FoundingEmperor #SongDynastyFounder #ChenqiaoMutiny	6:47	Ancient Chinese Historical Drama	508 views	1y ago	AC7v-cFbukk
+Chenqiao Mutiny 960 Zhao Kuangyin	2	Song Dynasty Begins: Zhao Kuangyin’s Unification and the Shift from Offense to Defense (960–997)	4:03	 谈古论华 | China's Past Revealed	149 views	11mo ago	ePG82t9gPx8
+Chenqiao Mutiny 960 Zhao Kuangyin	3	Zhao Kuangyin & The Song Dynasty: The Bloodless Coup That Changed China Forever	17:52	Viceroy of Seres	62 views	2mo ago	eMLt9JPHZ5g
+Chenqiao Mutiny 960 Zhao Kuangyin	4	Chenqiao Mutiny: The Yellow Robe Coup of 960 AD and the End of the Chaotic Five Dynasties! During...	21:13	Mr.大鹏	75 views	3d ago	vwOdCCjrjAM
+Chenqiao Mutiny 960 Zhao Kuangyin	5	Zhao Kuangyin & the Rise of Song China, 960–1279 | Bedtime History	2:13:07	Cradle of Crowns	136 views	1y ago	P2Xc2s5_W_Q
+Chenqiao Mutiny 960 Zhao Kuangyin	6	From Homeless Wanderer to First Emperor of the Song Dynasty: The Incredible Life of Zhao Kuangyin	33:28	Amimisu 	73,366 views	4mo ago	rBBK7Ppt3Bk
+Chenqiao Mutiny 960 Zhao Kuangyin	7	The Rise of Song Dynasty & the Mysterious Death of an Emperor- Song Dynasty Origin 960 - 979	16:34	Cool History Bros	118,295 views	4y ago	oofzVU3PfIg
+Chenqiao Mutiny 960 Zhao Kuangyin	8	AI Recreates Emperor Zhao Kuangyin Singing “Slash the Spring and Autumn” (4K)	0:31	Kevin	1,545 views	11mo ago	BNkqabZnOiw
+Chenqiao Mutiny 960 Zhao Kuangyin	9	The Emperor's Last Pill  The Rise of Zhao Kuangyin and the Song Dynasty NoBars	7:24	Magical Talk	20 views	2w ago	YtT2qX4diqk
+Chenqiao Mutiny 960 Zhao Kuangyin	10	How One Meal Saved China | The Most Brilliant Political Move in Chinese History	14:32	The Caravan of Dreams	4 views	8mo ago	Uxcm8d3v-tY
+Chenqiao Mutiny 960 Zhao Kuangyin	11	CHAOS: How China FRACTURED into 5 Dynasties in 70 Years | The Bloodiest Era	9:53	Mystery crime Recaps	12 views	6mo ago	vmqwoIbltG8
+Chenqiao Mutiny 960 Zhao Kuangyin	12	The Cup of Power: How Song Taizu Tamed China's Warlords	2:35	Chinese Fantasy Stories	103 views	1y ago	o24yKd5ctJs
+Jingkang Incident 1127	1	What Was So Important About the Jingkang Incident?	16:19	Laowai in China	1,881 views	1y ago	R9Y-qchOL70
+Jingkang Incident 1127	2	The Greatest Humiliation in Chinese History: The Jingkang Incident | Why the World’s Most Advance...	44:32	동서양 역사	5,250 views	3mo ago	_qMSpuABLh4
+Jingkang Incident 1127	3	公元1127年：靖康之耻究竟耻在哪里？｜罗振宇《文明之旅》	1:00:09	罗振宇-罗辑思维 -  Luogic TalkShow	106,180 views	3w ago	gnvt8L4yUOA
+Jingkang Incident 1127	4	[ENG DUB] The Disaster of Jingkang EP57 | China Road | China History	43:48	中国电影频道 CHINA MOVIE CHANNEL	436 views	6mo ago	TREmSflW1Vk
+Jingkang Incident 1127	5	靖康之難 Jingkang Incident (1125-1127)  || 遼金宋夏歷史 History of Liao, Jin, Song and Xia  （中/Eng）	8:19	KennyH2O	2,932 views	4y ago	XcKNW8y4fRE
+Jingkang Incident 1127	6	[The Jin-song Wars] Part 2: The Jingkang Incident - Kaifeng Burning	5:27	Cinematic History	753 views	2mo ago	Dfb0fsesA5E
+Jingkang Incident 1127	7	How Did Kaifeng, the World's Most Prosperous City, Fall to Ruins Overnight? The Tragedy of the 'J...	35:29	역사비록	3 views	8h ago	2ugOpk7ggLo
+Jingkang Incident 1127	8	《靖康之難》：金軍第一次撤走，北宋還在；第二次南下，兩位皇帝都成了俘虜	20:22	珹能说	136 views	3w ago	cQaWddJyzhI
+Jingkang Incident 1127	9	Jingkang Incident – The Art Loving Emperor Who Handed His Entire Kingdom To The Enemy	13:44	Ashes Of History 	155 views	3mo ago	xYqZWjQMtyY
+Jingkang Incident 1127	10	Empress Zhu: Enduring the Greatest Humiliation in Chinese History | Northern Song Dynasty	8:40	Story of Historical Figures	174,002 views	2y ago	_9BSXkgfAcA
+Jingkang Incident 1127	11	[The Jinsong War] Part 2: The Jingkang Incident - Kaifeng Burning	5:21	동방연대기	1,517 views	5mo ago	fGuHwZsIGfc
+Jingkang Incident 1127	12	One Emperor Was Safe — Then the Song Put Both Emperors in the Same Trap	26:34	AarenTsang	70 views	1mo ago	r_QChjDV030
+Jingkang Incident 1127	13	1127 汴京陷落｜When Kaifeng Fell | 靖康之变·原创英文摇滚 MV	2:57	Ancient China Reimagined	1 view	18h ago	TVgPTbpUqDk
+Jingkang Incident 1127	14	一场靖康之变山河倾覆！宋钦宗短暂登基改年号为“靖康” 繁华的北宋王朝为何骤然走向覆灭？《百家讲坛》 宋朝那些人和事儿 14 靖康真相 20210505 | CCTV百家讲坛官方频道	37:00	CCTV百家讲坛官方频道	3,914 views	1mo ago	iPAJj5mEAsc
+Jingkang Incident 1127	15	“From Dragon Throne to Prisoner: The Shocking Fate of Emperor Huizong”	14:57	Captured in History 	63 views	9mo ago	cDRQMphpKRk
+Jingkang Incident 1127	16	Why Did the Jingkang Incident Shape Nearly a Millennium of History? The Capture of Two Emperors a...	27:13	地圖說歷史	210 views	5mo ago	aKIQM4TbZMo
+Jingkang Incident 1127	17	靖康之恥真相太残酷：皇帝淪為牽羊奴隸，上萬皇族女眷抵充戰爭賠款	55:50	歷史大觀	29,086 views	7mo ago	VAsY8-uuTIE
+Jingkang Incident 1127	18	【満州人の歴史⑦】 靖康の変と北宋滅亡　―世界が終わった日	8:01	AI Talks	196 views	6mo ago	HBwBNccSREE
+Jingkang Incident 1127	19	（2小時完整版）北宋如何滅亡？靖康之恥如何發生？《漫聊兩宋煙雲》合集	2:17:00	烽火照东南	474,154 views	2y ago	C76ehrCwogQ
+Jingkang Incident 1127	20	Listen to "How Shameful Was the Jingkang Incident?" before bed | The emperor was captured, the ro...	1:06:53	睡前听段历史	3,081 views	10d ago	Bgie8zyeujo
+Battle of Yamen 1279	1	Mongols: Civil Wars and Conquest of China - Battle of Yamen 1279 DOCUMENTARY	14:02	Kings and Generals	510,636 views	8y ago	vNB4R47nRTw
+Battle of Yamen 1279	2	Battle of Yamen (1279): The Naval Catastrophe That Ended the Song Dynasty	21:39	THE BURIED RECORD	163 views	2w ago	EFYLLUAqt_8
+Battle of Yamen 1279	3	The Battle of Yamen (1279): The Fall of the Song Dynasty and the Rise of Mongol Dominance	5:27	History909	1,174 views	2y ago	T0uuS9t4R4I
+Battle of Yamen 1279	4	Battle of Yamen 1279 Explained | How the Song Dynasty Finally Fell	32:45	Warfare Nexuson	41 views	10mo ago	AqRZQ19sQEY
+Battle of Yamen 1279	5	Battle of Yamen: The Day the Song Dynasty Drowned	5:48	Extreme Facts	17 views	4mo ago	CAlRCZeXG_o
+Battle of Yamen 1279	6	The Battle of Yamen 1279: How 1,000 Ships & China's Last Emperor Drowned in One Day	41:00	Buried History	25 views	7mo ago	017OLeD4xkU
+Battle of Yamen 1279	7	Bath Tub Naval History - Battle of Yamen	3:45	Bathtub Naval History	520 views	9y ago	0jnS6Ljb3QI
+Battle of Yamen 1279	8	The Last Stand of the Song Dynasty: The Battle of Yamen	10:32	Echoes of the Past	238 views	1y ago	xrN6HR5FV6s
+Battle of Yamen 1279	9	Battle of Yamen (1279)... 844yrs ago today...	1:26:05	Naval History with Dr Alex 	740 views	3y ago	zD2-HQF4c1M
+Battle of Yamen 1279	10	[The Mongol Conquest of China] Part 7: The Fall of the Song Dynasty and the Battle of Yamen	7:41	Cinematic History	457 views	1mo ago	5cAngP9lyxg
+Battle of Yamen 1279	11	When 20,000 Mongols Destroyed 200,000 Imperial Troops (Battle of Yamen)	9:57	Forgotten Military History	1,354 views	5mo ago	qKcnmEA85O8
+Battle of Yamen 1279	12	《Battle of Yamen》	1:35	Morning Grass	2,571 views	1mo ago	SHvjHfm170g
+Battle of Yamen 1279	13	Empire in Ashes How Kublai Khan's Mongol Navy Destroyed the Song Dynasty | The Fall of China (1279)	9:31	Empire in Ashes	55 views	4mo ago	is_aE8nhkkU
+Tumu Crisis 1449	1	How the Ming Emperor Was Captured at Tumu Crisis in 1449	29:27	Walking Archive TV	31 views	4w ago	ye_8UL0mteU
+Tumu Crisis 1449	2	How the Ming Ended the Mongol Dominance and Turned China Into a Superpower | Battle of Tumu 1449	26:42	GREAT HISTORY EN	3,716 views	4mo ago	RMSMmJK7MkU
+Tumu Crisis 1449	3	The Captured Emperor - Ming Yingzong and the Tumu Crisis	23:58	History of China	31,295 views	6mo ago	TA-f2ZFiqdQ
+Tumu Crisis 1449	4	The Tumu Crisis: The Day the Mongols Captured China’s Emperor	36:42	Unknown Lìshǐ	6,502 views	9d ago	PSBQQ1L_W7Y
+Tumu Crisis 1449	5	How the Emperor of China Was Captured - The 1449 Tumu Crisis	8:42	IDolls	601 views	4mo ago	9Zks3UJ2HlY
+Tumu Crisis 1449	6	How One Eunuch Broke the World’s Greatest Empire | The Tumu Disaster (1449)	11:07	THE LEDGER OF RUIN	50 views	2mo ago	Lwnwd4fpenQ
+Tumu Crisis 1449	7	China's Greatest Battles: The Tumu Crisis	31:47	Animated Chronicles	17 views	1mo ago	N1pYJiFO2Ao
+Tumu Crisis 1449	8	What Was the Significance of The Tumu Crisis?	23:10	Laowai in China	174 views	1y ago	kygspEsE0Pg
+Tumu Crisis 1449	9	The Emperor Who Trusted the Wrong Advisor | Battle Of Tumu Fortress 1449| Mongol Oirats  Vs Ming	6:23	Afro-Eurasian History 	536 views	1y ago	BGgvmaWUhJQ
+Tumu Crisis 1449	10	1449: The Defense of Beijing - Emperor Jingtai’s reign	20:38	History of China	17,792 views	5mo ago	AaQYTkNEPvA

@@ -1,0 +1,25 @@
+URL: https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/<bài>/monthly/20251001/20260930
+Retrieved: 2026-11-03
+Note: lượt xem hàng tháng của bài Wikipedia tiếng Anh (người dùng thật, mọi thiết bị) từ 2025-10 đến 2026-09, dùng làm chỉ báo nhu cầu của độc giả tiếng Anh; không phải lượt tìm kiếm trên YouTube. Một số truy vấn bị giới hạn tần suất nên bỏ trống, đo được 12/20.
+---
+query	wikipedia_title	views_2025-10_to_2026-09	note
+Battle of Changping 260 BC	Battle_of_Changping	95894	
+Jing Ke assassination attempt on Qin king	Jing_Ke	41511	
+Chen Sheng Wu Guang uprising 209 BC	Dazexiang_Uprising	3551	
+Battle of Gaixia 202 BC	Battle_of_Gaixia	27626	
+Han Xin death 196 BC	Han_Xin	59225	
+Rebellion of the Seven States 154 BC	Rebellion_of_the_Seven_States	15447	
+Witchcraft Incident Han Dynasty Crown Prince Liu Ju	Liu_Ju	8083	tên bài là nhân vật Liu Ju, không phải sự kiện
+Partisan Prohibitions Eastern Han	(không đo được)		bị giới hạn tần suất hoặc tên bài chưa xác định
+Battle of Guandu 200	Battle_of_Guandu	28243	
+Battle of Red Cliffs 208	Battle_of_Red_Cliffs	119090	
+Gaoping Tombs Incident Sima Yi coup 249	Gaoping_Tombs_Incident	68	redirect, không dùng
+War of the Eight Princes Jin dynasty	(không đo được)		bị giới hạn tần suất hoặc tên bài chưa xác định
+Battle of Feishui 383	Battle_of_Fei_River	20645	
+Xuanwu Gate Incident 626	Xuanwu_Gate_Incident	25977	
+An Lushan Rebellion 755	An_Lushan_Rebellion	22315	
+Sweet Dew Incident 835 Tang	Ganlu_Incident	987	
+Chenqiao Mutiny 960 Zhao Kuangyin	(không đo được)		bị giới hạn tần suất hoặc tên bài chưa xác định
+Jingkang Incident 1127	(không đo được)		bị giới hạn tần suất hoặc tên bài chưa xác định
+Battle of Yamen 1279	(không đo được)		bị giới hạn tần suất hoặc tên bài chưa xác định
+Tumu Crisis 1449	Tumu_Crisis	33900	

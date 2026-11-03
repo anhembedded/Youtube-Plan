@@ -2,7 +2,7 @@
 
 > **Cập nhật 2026-11-03:** AMN-1 đã bị bỏ ([D-011](../../../Decisions/D-011_drop-amn1-and-reopen-niche-selection.md)), nên thử nghiệm T-A không còn cần làm. Khuôn thử 2 phút và quy tắc kết luận §6 được dùng lại cho ngách mới ở [AMN-4 Chinese History Retold](../../../Niches/AMN-4_Chinese-History-Retold/Niche.md); T-B (ngách án) giữ cho phương án dự phòng.
 
-**Phiên bản:** 0.1 (2026-11-03) · **Task:** [EPIC-001C6](../../../../Tasks/epics/EPIC-001_project-start/incomplete/EPIC-001C6_rescore-niches-visual-cost.md) · **Quyết định gốc:** [D-010](../../../Decisions/D-010_reopen-niche-choice-on-visual-cost.md)
+**Phiên bản:** 0.1 (2026-11-03) · **Task:** [EPIC-001C6](../../../../Tasks/epics/EPIC-001_project-start/cancelled/EPIC-001C6_rescore-niches-visual-cost.md) · **Quyết định gốc:** [D-010](../../../Decisions/D-010_reopen-niche-choice-on-visual-cost.md)
 
 ## At a glance
 | | |
@@ -61,4 +61,4 @@ Ghi thêm cho mỗi thử nghiệm: độ dài tệp âm thanh thật; số cả
 - **Chất lượng đi kèm:** số giờ thấp mà hình đứng yên nhiều phút thì ghi rõ rủi ro giữ chân; biểu đồ giữ chân chỉ đo được sau khi đăng ([D-009 §4](../../../Decisions/D-009_pilot-visuals-data-graphics-first.md)).
 
 ## 7. Kết thúc và bước tiếp
-Kết quả nhập vào [EPIC-001C6](../../../../Tasks/epics/EPIC-001_project-start/incomplete/EPIC-001C6_rescore-niches-visual-cost.md) và [Discover](Discover.md); owner duyệt kết luận. Nếu ngách đổi thì ghi decision record mới thay [D-002](../../../Decisions/D-002_select-amn1-extreme-survival-niche.md).
+Kết quả nhập vào [EPIC-001C6](../../../../Tasks/epics/EPIC-001_project-start/cancelled/EPIC-001C6_rescore-niches-visual-cost.md) và [Discover](Discover.md); owner duyệt kết luận. Nếu ngách đổi thì ghi decision record mới thay [D-002](../../../Decisions/D-002_select-amn1-extreme-survival-niche.md).

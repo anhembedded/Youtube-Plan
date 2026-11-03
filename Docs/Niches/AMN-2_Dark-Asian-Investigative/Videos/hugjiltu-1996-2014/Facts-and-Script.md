@@ -1,6 +1,6 @@
 # Vụ Hugjiltu (Hohhot, 1996 đến 2014): bản dữ kiện và lời đọc 2 phút (thử nghiệm T-B)
 
-**Phiên bản:** 0.1 (2026-11-03) · **Thuộc:** [Đề bài CR-22](../../../../Project-Management/Initiation-phase/Discover/CR-22_Visual-Cost-Test.md) §3 · **Task:** [EPIC-001C6](../../../../../Tasks/epics/EPIC-001_project-start/incomplete/EPIC-001C6_rescore-niches-visual-cost.md)
+**Phiên bản:** 0.1 (2026-11-03) · **Thuộc:** [Đề bài CR-22](../../../../Project-Management/Initiation-phase/Discover/CR-22_Visual-Cost-Test.md) §3 · **Task:** [EPIC-001C6](../../../../../Tasks/epics/EPIC-001_project-start/cancelled/EPIC-001C6_rescore-niches-visual-cost.md)
 
 ## At a glance
 | | |

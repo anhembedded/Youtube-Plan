@@ -413,7 +413,7 @@ Quy chuẩn chi tiết cho ngách mới (nguồn hình, từ vựng, bộ lọc 
 | :--- | :--- | :--- | :--- |
 | CR-22 | Chi phí hình ảnh mỗi video khi không có toạ độ chính xác và không dùng ảnh hay video của bên thứ ba | Giờ và USD mỗi video; ngưỡng: tổng thời gian cả video vẫn trong C3 (14 giờ/tuần) và chi phí trong C2, cả hai `TODO → Plan phase` | Dựng thử một đoạn 2 phút cho mỗi ngách (AMN-1, AMN-2, DS-14), owner ghi giờ thật; nhân suy ra cả video chỉ là ước tính, ghi rõ là ước tính |
 
-Tiêu chí này được thêm sau khi các ngách đã được chấm; điểm cũ (AMN-1 9,25; AMN-2 9,00) không có tiêu chí này nên không so sánh trực tiếp. Việc chấm lại do [EPIC-001C6](../../../../Tasks/epics/EPIC-001_project-start/incomplete/EPIC-001C6_rescore-niches-visual-cost.md) thực hiện.
+Tiêu chí này được thêm sau khi các ngách đã được chấm; điểm cũ (AMN-1 9,25; AMN-2 9,00) không có tiêu chí này nên không so sánh trực tiếp. Việc chấm lại do [EPIC-001C6](../../../../Tasks/epics/EPIC-001_project-start/cancelled/EPIC-001C6_rescore-niches-visual-cost.md) thực hiện.
 
 ---
 

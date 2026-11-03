@@ -56,6 +56,9 @@ Các trang web dùng làm nguồn (`Docs/README.md` §7) được tải về ng�
 | SRC-78 | https://en.wikipedia.org/wiki/Strange_Stories_from_a_Chinese_Studio | 200 | .txt (HTML bỏ vì lớn, chỉ lưu hash) | be18309c681d45ab |
 | SRC-79 | https://en.wikipedia.org/wiki/Twenty-Four_Histories | 200 | .txt (HTML bỏ vì lớn, chỉ lưu hash) | 4147d500195779bf |
 | SRC-80 | https://en.wikipedia.org/wiki/Records_of_the_Grand_Historian | 200 | .txt (HTML bỏ vì lớn, chỉ lưu hash) | 1267e94416cd64ff |
+| SRC-81 | https://www.youtube.com/results (20 truy vấn) | 200 | .txt (bảng kết quả đã trích) | xem đầu tệp |
+| SRC-82 | https://www.youtube.com/results (tìm kênh) | 200 | .txt | xem đầu tệp |
+| SRC-83 | https://wikimedia.org/api/rest_v1/metrics/pageviews | 200 | .txt | xem đầu tệp |
 
 **Không tải được:** SRC-61 (Bigsby, HTTP 403), SRC-63 (Oosterwijk, bị chặn), SRC-16 (AdSense Terms: chỉ có bộ chọn quốc gia), SRC-19 (Transparency Report: chỉ có khung JavaScript), SRC-29 (Midjourney: HTTP 403). Các nguồn này vẫn chỉ là link trong sổ nguồn; xem lại bằng trình duyệt.
 

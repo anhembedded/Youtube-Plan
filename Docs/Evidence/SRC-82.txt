@@ -1,0 +1,22 @@
+URL: https://www.youtube.com/results?hl=en&gl=US&sp=EgIQAg%3D%3D&search_query=<tên kênh> (tìm kiếm kênh công khai của YouTube)
+Retrieved: 2026-11-03
+Note: kết quả đầu tiên của tìm kiếm kênh cho từng tên kênh xuất hiện ở SRC-81. Kết quả "Eastern Histories" khớp nhầm kênh "Eastern Roman History" nên không dùng. Số người đăng ký là con số làm tròn mà YouTube hiển thị.
+---
+query	channel_title	handle	subscribers	channel_id
+Kings and Generals	Kings and Generals	@KingsandGenerals	4.22M subscribers	UCMmaBzfCCwZ2KqaBJjkj0fw
+Extra History	Extra History	@extrahistory	4.63M subscribers	UCCODtTcd5M1JavPCOr_Uydg
+Flashback History	Flashback History	@JakeAtFlashback	496K subscribers	UCqeNrqTDCOOn-oiQa_vH88A
+GatesOfKilikien	GatesOfKilikien	@gatesofkilikien	48K subscribers	UCQMuOB6rKSh7hqYeeORrniQ
+Historically Accurate 哈歷史	Historically Accurate 哈歷史	@historicallyaccurate9680	107K subscribers	UC-HDe1dwN5rJmF5NSe2EXkg
+Cool History Bros	Cool History Bros	@CoolHistoryBros	156K subscribers	UCHDyy66vsajLk4PQBDfAdNA
+Amimisu	Amimisu 	@Amimisu	139K subscribers	UCX1cH6lAZbhqXYJlAzzwXiA
+Most Intriguing Military Battles	Most Intriguing Military Battles	@mostintriguingmilitarybatt547	6.86K subscribers	UCCdsdwyVQb2dv57oPQ0XMRg
+China Puzzle	China Puzzle	@ChinaPuzzle-zyq	15.8K subscribers	UC86Bs7rOU_iGTJt4wvuqfbw
+Eastern Histories	Eastern Roman History	@EasternRomanHistory	31.4K subscribers	UCGRhKKPf80FgqDS-qStL0WQ
+Henry Vale | Ancient China	Henry Vale | Ancient China	@HenryVale11	1 subscriber	UCQTARHFU65x4-faxaeudmkw
+History Timeline	History Timelines	@historytimelines4	18K subscribers	UCQIALZmFX6TaaZomCDSC8bg
+Three Kings	Three Kings	@ThreeKingsKlog	3.78K subscribers	UChi8LFjNDKXJqo8DfN_BlIw
+Empires Reawakened	Empires Reawakened	@EmpiresReawakened	4.18K subscribers	UC1NnQNdEtOaWfSpWmlFje5A
+China's Living Legends	China's Living Legends	@ChinaLivingLegends	1.15K subscribers	UCPzyNlqbL2heFLK_JvgV_sw
+Harry Johnson — History	Harry Johnson — History	@HarryJohnsonHistory	5.07K subscribers	UCWu5ZvVK3WyLZs2gymufjqg
+History Occulta	History Occulta	@HistoryOcculta	633 subscribers	UCRB25q35zefpuRUIGwYq4LQ

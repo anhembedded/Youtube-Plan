@@ -1,6 +1,6 @@
 # EPIC-001C6 — Discover: Chọn ngách lần 2 (sau khi bỏ AMN-1, D-011)
 
-**Status:** 🔵 Ready (owner bỏ AMN-1; đã có tài liệu chọn ngách lần 2; chờ owner duyệt ngách thử)
+**Status:** ❌ Cancelled (2026-11-03; thay bằng [EPIC-002](../../EPIC-002_discover-chinese-history/README.md): owner yêu cầu làm Discover riêng cho ngách lịch sử)
 **Risk:** 🔴 — Nếu chi phí hình ảnh mỗi video vượt hạn mức C3 hoặc C2, kênh không sản xuất lặp lại được (AC3) và ngách đã chọn phải đổi
 **Size:** M — Ba lần dựng thử 2 phút, một bảng chấm lại, cập nhật D-002 nếu ngách đổi
 **Epic:** [EPIC-001](../README.md)

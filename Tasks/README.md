@@ -15,6 +15,7 @@ Quy định tổ chức công việc (cấu trúc thư mục, quy tắc đặt I
 | Id | Epic | Status | Next |
 | :--- | :--- | :--- | :--- |
 | [EPIC-001](epics/EPIC-001_project-start/README.md) | Khởi động dự án: Gates 1 đến 4 | 🟡 Gate 3 De-risk: S-1 v3 (vụ Bạch Ngân) là Sourced Draft | Owner mở bản gốc báo cáo và xem video tham khảo; viết lại kịch bản S-2 |
+| [EPIC-002](epics/EPIC-002_discover-chinese-history/README.md) | Discover ngách Lịch sử Trung Quốc kể lại (AMN-4) | 🟡 Discover đang thực hiện (7 task con, chưa task nào xong) | EPIC-002A: đếm kho nguồn và độ phủ tiếng Anh trên 20 chủ đề |
 
 ## Standalone tasks
 
