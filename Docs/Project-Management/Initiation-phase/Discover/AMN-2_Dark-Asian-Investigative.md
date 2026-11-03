@@ -10,6 +10,8 @@
 
 ---
 
+> **Lưu ý (rà soát 2026-11-02):** các hồ sơ vụ án và số liệu kênh trong tài liệu này chưa được kiểm chứng (SRC-11, SRC-25 ⚠️); AMN-2 không được chọn (D-002). Hồ sơ nêu tên người thật (nạn nhân, nghi phạm); không dùng tên trong kịch bản hay video, và kiểm tra nguồn trước khi dùng lại.
+
 ## 1. Bản chất Định vị & Tâm lý học Khán giả (`S7`)
 
 ### 1.1 Định vị "Ngách trong ngách" (Micro-Niche Positioning)
@@ -28,7 +30,7 @@ Thay vì làm tin tức tội phạm đẫm máu (dễ dính Đô la vàng), kê
 
 ## 2. Sourcing Spike — Kiểm tra Thực tế Mỏ Nguyên liệu Thượng nguồn (`S0/S1`)
 
-Internet Trung Quốc sở hữu một hệ sinh thái **Báo chí Phi hư cấu (Non-Fiction Investigative Journalism)** và cộng đồng phân tích hồ sơ pháp lý cực kỳ phát triển mà phương Tây chưa chạm tới (Fact, SRC-25):
+Internet Trung Quốc sở hữu một hệ sinh thái **Báo chí Phi hư cấu (Non-Fiction Investigative Journalism)** và cộng đồng phân tích hồ sơ pháp lý cực kỳ phát triển mà phương Tây chưa chạm tới (Assumption, SRC-25 ⚠️ chưa kiểm chứng):
 
 ### 2.1 Bốn Nền tảng Khai thác Tư liệu Gốc & Từ khóa Tìm kiếm
 
@@ -41,7 +43,7 @@ Internet Trung Quốc sở hữu một hệ sinh thái **Báo chí Phi hư cấu
 
 ### 2.2 Năm Hồ sơ Thực tế Điển hình (Concrete Case Samples cho Pilot & 50 Video đầu)
 
-Dưới đây là 5 hồ sơ điều tra có thật gây chấn động lịch sử hiện đại Trung Quốc, có chiều sâu tâm lý và kịch tính pháp y bậc nhất (Fact, SRC-25):
+Dưới đây là 5 hồ sơ điều tra có thật gây chấn động lịch sử hiện đại Trung Quốc, có chiều sâu tâm lý và kịch tính pháp y bậc nhất (Assumption, SRC-25 ⚠️ chưa kiểm chứng):
 
 1. **Hồ sơ #1: 28 Năm Truy lùng "Jack the Ripper của Trung Quốc" — Kỳ án Bạch Ngân (`白银连环杀人案` — The Baiyin Serial Killer Mystery):**
    - *Bối cảnh:* Từ năm 1988 đến 2002 tại thành phố công nghiệp Bạch Ngân (Cam Túc), một kẻ thủ ác bí ẩn thực hiện 11 vụ án trong suốt 14 năm rồi biến mất hoàn toàn không dấu vết, dù cảnh sát đã lấy dấu vân tay của hơn 100.000 nam giới toàn thành phố.
@@ -67,7 +69,7 @@ Dưới đây là 5 hồ sơ điều tra có thật gây chấn động lịch s
 
 ## 3. Khảo sát Đối thủ Cạnh tranh Thực tế (Competitor Teardown)
 
-Dữ liệu đo đạc các kênh đang khai thác ngách Asian True Crime & Investigative Mystery trên YouTube toàn cầu và Trung Quốc (Fact, SRC-11, SRC-25):
+Dữ liệu đo đạc các kênh đang khai thác ngách Asian True Crime & Investigative Mystery trên YouTube toàn cầu và Trung Quốc (Assumption, SRC-11 và SRC-25 ⚠️ chưa kiểm chứng):
 
 | Tên Kênh (Channel) | Lượng Subscribers | Tổng lượt Views | Định dạng & Ngôn ngữ | Khoảng trống (Market Gap) cho Dự án |
 | :--- | :--- | :--- | :--- | :--- |
@@ -100,7 +102,7 @@ Dữ liệu đo đạc các kênh đang khai thác ngách Asian True Crime & Inv
 3. **Bước 3 — Sinh Visual AI Phong cách "Noir Archival Reconstruction" (2 giờ):**
    - Sử dụng phong cách **Tài liệu Lưu trữ Điện ảnh Tối màu (Dark Archival & Silhouettes)**:
      - Ảnh phục dựng bối cảnh: Con phố mưa đêm thập niên 1990 tại Trung Quốc, hành lang trường đại học cũ kỹ, phòng thẩm vấn ánh đèn vàng mờ, bảng ghim hồ sơ điều tra (Evidence board), bản đồ vị trí.
-     - Nhân vật luôn ở dạng **Bóng ngược sáng (Silhouette)** hoặc góc chụp từ phía sau/qua vai (Over-the-shoulder shot) $\rightarrow$ Vừa tạo cảm giác bí ẩn như phim trinh thám *Mindhunter* của Netflix, vừa không bao giờ bị lỗi khuôn mặt AI và không vi phạm quyền riêng tư cá nhân!
+     - Nhân vật luôn ở dạng **Bóng ngược sáng (Silhouette)** hoặc góc chụp từ phía sau/qua vai (Over-the-shoulder shot) $\rightarrow$ Vừa tạo cảm giác bí ẩn như phim trinh thám *Mindhunter* của Netflix, vừa ít bị lỗi khuôn mặt AI hơn ảnh cận mặt và không vi phạm quyền riêng tư cá nhân!
 4. **Bước 4 — Voice AI & Dựng hậu kỳ CapCut (2.5 giờ):**
    - Giọng đọc tiếng Anh trầm tĩnh, khách quan kiểu phóng viên điều tra.
    - Hiệu ứng âm thanh: Tiếng máy đánh chữ khi hiện ngày tháng/địa điểm, nhạc nền Ambient Dark Drone ở mức -18dB.
@@ -113,5 +115,5 @@ Dữ liệu đo đạc các kênh đang khai thác ngách Asian True Crime & Inv
 | :--- | :--- | :--- |
 | **1. Ở video thứ 50–100, nguồn lấy ở đâu?** | Kho phóng sự *Jizhou, Sanlian, 剥洋葱, Zhihu* và hơn 8.000 tập *今日说法* cung cấp nguồn tư liệu có thật đủ làm liên tục trong 5–10 năm. | ✅ Vượt qua hoàn toàn |
 | **2. Khán giả có bị nhờn cảm xúc sau 3 video không?** | Không. True Crime & Investigative Mystery là một trong 3 thể loại có tỷ lệ giữ chân và nghe lặp lại cao nhất lịch sử Podcast/YouTube toàn cầu. | ✅ Vượt qua hoàn toàn |
-| **3. Làm sao tránh bị Đô la vàng (Yellow Dollar) vì chủ đề tội phạm?** | Tuyệt đối không mô tả chi tiết hành vi bạo lực; sử dụng từ ngữ pháp y/báo chí trung lập (*Forensic terminology*) và tập trung vào giải mã bí ẩn, tìm kiếm công lý (giống cách *KyotoRobato* và *Dark Asia with Megan* bật kiếm tiền 100%). | ✅ Đã có chốt chặn kỹ thuật |
+| **3. Làm sao tránh bị Đô la vàng (Yellow Dollar) vì chủ đề tội phạm?** | Tuyệt đối không mô tả chi tiết hành vi bạo lực; sử dụng từ ngữ pháp y/báo chí trung lập (*Forensic terminology*) và tập trung vào giải mã bí ẩn, tìm kiếm công lý (giống cách *KyotoRobato* và *Dark Asia with Megan* bật kiếm tiền, theo nguồn chưa kiểm chứng). | ✅ Đã có chốt chặn kỹ thuật |
 

@@ -235,7 +235,7 @@ flowchart TB
 | `Hook_Retention_30s` | Tỷ lệ % người xem | Tỷ lệ khán giả còn xem tiếp sau 30 giây đầu | Cần $\ge 65\%$ để thuật toán kích hoạt đề xuất (+) |
 | `Average_View_Duration (AVD)` | Phút / lượt xem | Thời lượng xem trung bình của video 15–20 phút | Cần đạt 8–10 phút để tối ưu hóa Session Time (+) |
 | `Watch_Hour_Accumulation_Rate`| Giờ / tuần | Tốc độ tích lũy giờ xem hướng tới ngưỡng 8.000h | Đo lường tiến độ cán đích tiêu chí AC1 (+) |
-| `Monetization_Safety_Score` | Điểm rủi ro (1–10) | Mức độ độc lập với ảnh báo chí và dịch thuật thô | Đạt 10/10 khi 100% đồ họa 3D/AI và kịch bản gốc (+) |
+| `Monetization_Safety_Score` | Điểm rủi ro (1–10) | Mức độ độc lập với ảnh báo chí và dịch thuật thô | Mục tiêu: toàn bộ đồ họa là 3D/AI và kịch bản gốc (+); chưa đo |
 | `Effective_RPM` | USD / 1.000 view | Doanh thu thực nhận sau khi kênh bật kiếm tiền | Đạt \$5.00–\$9.50 nhờ tệp khán giả Âu Mỹ sạch quảng cáo (+) |
 
 ---
@@ -370,8 +370,8 @@ Nhằm tuân thủ nguyên tắc khách quan và loại bỏ thiên kiến nhậ
 
 | Phân loại | Nội dung cụ thể | Cơ sở / Bằng chứng kiểm chứng | Mức tin cậy |
 | :--- | :--- | :--- | :--- |
-| **Fact** | Ngưỡng YPP mới áp dụng từ 2027-02-01: 8.000 watch hours trong 365 ngày | Thông báo chính thức của YouTube (SRC-4) | Tuyệt đối (100%) |
-| **Fact** | Dữ kiện lịch sử, tọa độ địa lý, độ cao, thời tiết không thuộc phạm vi bảo hộ bản quyền | Luật bản quyền Hoa Kỳ & YouTube Copyright Policy (SRC-8) | Tuyệt đối (100%) |
+| **Fact** | Ngưỡng YPP mới áp dụng từ 2027-02-01: 8.000 watch hours trong 365 ngày | Thông báo chính thức của YouTube (SRC-4), kiểm tra 2026-10-30; chính sách có thể đổi | Cao nhưng cần kiểm tra lại tại mỗi gate |
+| **Fact** | Dữ kiện lịch sử, tọa độ địa lý, độ cao, thời tiết thường không thuộc phạm vi bảo hộ bản quyền, còn cách diễn đạt thì được bảo hộ | Nguyên tắc pháp lý chung; SRC-8 (trang "What is copyright?" của YouTube) không nêu điều này, nên chưa có nguồn pháp lý trực tiếp | Assumption, chưa kiểm chứng; `TODO → De-risk phase`: tìm nguồn pháp lý hoặc hỏi người có chuyên môn |
 | **Fact** | Thể loại sinh tồn thám hiểm hướng tới US/UK đạt RPM \$5.00–\$9.50 | Dữ liệu đối thủ thực tế: *Scary Interesting*, *Fatal Breakdown* (SRC-24) | Cao |
 | **Fact** | Trữ lượng hồ sơ tai nạn dã ngoại tại Trung Quốc cực kỳ đồ sộ và tự sinh mới | Khảo sát thực địa kho lưu trữ `8264.com` (hàng ngàn hồ sơ chi tiết) | Cao |
 | **Inference** | Video 15–20 phút với AVD 8–10 phút giúp đạt 8.000 giờ xem nhanh gấp 3 lần video ngắn | Tính toán toán học: 50.000 views dài = 8.000h vs 160.000 views ngắn | Cao |
@@ -388,7 +388,7 @@ Nhằm tuân thủ nguyên tắc khách quan và loại bỏ thiên kiến nhậ
 ### 9.1 Điểm đòn bẩy 1: Cấu trúc Luồng Thông tin (Structure of Information Flows) — Bảng Trích xuất Dữ kiện 2 Bước
 - **Vị trí can thiệp:** Nằm ở mắt xích chuyển tiếp giữa `S1` (Hồ sơ thô) và `S2` (Kịch bản).
 - **Cơ chế can thiệp:** Thiết lập quy trình bắt buộc: Trước khi viết kịch bản, phải lập **Bảng Trích xuất Dữ kiện (Fact-Extraction Table)** bao gồm: (1) Tọa độ & Độ cao chính xác; (2) Trục mốc thời gian (Timeline); (3) Điều kiện thời tiết & Nhiệt độ; (4) Thuật ngữ y khoa/sinh tồn chuẩn xác (*Hypothermia, Paradoxical Undressing, Pulmonary Edema*).
-- **Tác động hệ thống:** Triệt tiêu hoàn toàn rủi ro LLM hallucination (R-8), bảo vệ uy tín kênh tuyệt đối trước khán giả Âu Mỹ, khóa chặt Vòng lặp Củng cố R1.
+- **Tác động hệ thống (kỳ vọng, chưa kiểm chứng):** giảm rủi ro LLM hallucination (R-8) nhưng không triệt tiêu; bước đối chiếu với nguồn gốc là bắt buộc (bài học S-1).
 
 ### 9.2 Điểm đòn bẩy 2: Quy tắc Hệ thống (System Rules) — Kỷ luật Visual "Zero Press Photo"
 - **Vị trí can thiệp:** Nằm ở ranh giới giữa `S3` (Media Pipeline) và `S6` (Bảo vệ Pháp lý).
@@ -442,7 +442,7 @@ Từ mô hình hệ thống cụ thể của `AMN-1`, bộ tiêu chí kỹ thu�
 
 ## 12. Kết luận và Bước chuyển tiếp
 
-Phân tích Tư duy Hệ thống chuyên sâu cho ngách **`AMN-1`** chứng minh rằng: Đây là một cỗ máy có cấu trúc cực kỳ vững chắc nhờ **Lợi thế chênh lệch thông tin xuyên biên giới (`S0`)** và **Bản năng sinh tồn tiến hóa của con người (`S7`)**, bảo đảm không bao giờ cạn nguồn và đạt RPM vượt trội (\$5.00–\$9.50). 
+Phân tích Tư duy Hệ thống chuyên sâu cho ngách **`AMN-1`** gợi ý rằng: Đây là một mô hình có cấu trúc hợp lý trên lý thuyết nhờ **Lợi thế chênh lệch thông tin xuyên biên giới (`S0`)** và **Bản năng sinh tồn tiến hóa của con người (`S7`)**, và theo giả thuyết này sẽ khó cạn nguồn và có RPM cao (\$5.00–\$9.50); cả hai là Assumption, chưa có số đo hay nguồn hợp lệ (SRC-24 ⚠️). 
 
 Điểm nghẽn sống còn duy nhất của toàn bộ cỗ máy nằm ở **Công suất thời gian của Solo Creator (`S6` / C3)** và **Độ chính xác dữ kiện chống Hallucination (`S1`)**.
 

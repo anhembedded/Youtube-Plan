@@ -5,7 +5,7 @@
 | Mã Ngách | AMN-1 (Asymmetric Micro-Niche 1) |
 | Điểm Ma trận 5 Trụ cột | **9.25 / 10 (Hạng 1 — Quán quân Chiến lược)** |
 | Thị trường Mục tiêu | Global Tier 1 (Mỹ, Anh, Canada, Úc — Ngôn ngữ: Tiếng Anh) |
-| Lợi thế Cốt lõi | Mỏ tư liệu sinh tồn tiếng Trung độc quyền + 100% Đô la xanh + Visual thiên nhiên tối ưu cho AI |
+| Lợi thế Cốt lõi | Mỏ tư liệu sinh tồn tiếng Trung độc quyền + chủ đề có thể ít bị giới hạn quảng cáo (giả định) + Visual thiên nhiên tối ưu cho AI |
 | Tài liệu Cha | [Discover §2.5](Discover.md#25-bàn-mổ-xẻ-2-nhóm-micro-niches-thuần-phương-tây-vs-bất-đối-xứng-xuyên-biên-giới) & [System Thinking](System-Thinking.md) |
 
 ---
@@ -17,18 +17,18 @@ Thay vì làm tin tức thiên tai chung chung, kênh định vị như một **
 - Các vụ tai nạn leo núi cao, vượt vùng cấm địa không người (No-Man's Land).
 - Các vụ mắc kẹt trong hệ thống hang động đá vôi (Karst caves) và lặn hang động ngầm (Cave diving).
 - Các thảm họa giải chạy địa hình cực hạn (Ultramarathon disasters) và tai nạn thám hiểm công nghiệp.
-- **Điểm khác biệt độc tôn:** Khai thác các vụ việc chấn động có thật tại Trung Quốc và châu Á — nơi có địa hình khắc nghiệt bậc nhất thế giới (Hy Mã Lạp Sơn, Tần Lĩnh, Karst Quảng Tây/Quý Châu, Khương Đường) nhưng **95% hồ sơ chưa từng được dịch sang tiếng Anh**.
+- **Điểm khác biệt độc tôn:** Khai thác các vụ việc chấn động có thật tại Trung Quốc và châu Á — nơi có địa hình khắc nghiệt bậc nhất thế giới (Hy Mã Lạp Sơn, Tần Lĩnh, Karst Quảng Tây/Quý Châu, Khương Đường) và theo khảo sát của người soạn phần lớn hồ sơ chưa được dịch sang tiếng Anh (Assumption, SRC-24 ⚠️; con số 95% không có nguồn).
 
 ### 1.2 Giải phẫu Tâm lý học Tiến hóa (Why Viewers Binge-Watch)
 - **Kích hoạt Bản năng Sinh tồn Nguyên thủy (Limbic Survival Drive):** Khi nghe câu chuyện một nhóm phượt thủ bị kẹt trong bão tuyết ở độ cao 3.500m với nhiệt độ $-20^\circ\text{C}$, não bộ người xem tự động đặt mình vào vị trí nạn nhân: *"Nếu là mình, mình có đốt lều để sưởi ấm không? Tại sao họ lại tự cởi quần áo trước khi đóng băng?"*.
 - **Không bao giờ bị Nhờn cảm xúc (Zero Habituation):** Mỗi hồ sơ là một địa hình mới, một chuỗi sai lầm chiến thuật mới của con người thật.
-- **An toàn Quảng cáo Tuyệt đối (100% Advertiser-Friendly):** Không có hành vi giết người man rợ, không có yếu tố tình dục hay chính trị. Nội dung xoay quanh **Con người vs Thiên nhiên khắc nghiệt** và bài học an toàn sinh tồn, giúp kênh luôn giữ trạng thái **Green Dollar** với RPM cao nhất.
+- **An toàn quảng cáo (giả định, chưa kiểm chứng):** không có hành vi giết người man rợ, tình dục hay chính trị, nên nhiều khả năng ít bị giới hạn quảng cáo hơn tội phạm. Nhưng chủ đề tai nạn và thảm họa có thể bị xếp vào "Sensitive events" ([YouTube-Policies-Compliance §6](YouTube-Policies-Compliance.md)); chỉ biết kết quả sau khi tải video lên (S-5). Không bảo đảm Green Dollar hay RPM cao.
 
 ---
 
 ## 2. Sourcing Spike — Kiểm tra Thực tế Mỏ Nguyên liệu Thượng nguồn (`S0/S1`)
 
-Kiểm chứng thực tế trên internet Trung Quốc xác nhận một kho tư liệu văn bản cực kỳ đồ sộ, chi tiết từng giờ và hoàn toàn miễn phí khai thác (Fact, SRC-24):
+Kiểm chứng thực tế trên internet Trung Quốc xác nhận một kho tư liệu văn bản cực kỳ đồ sộ, chi tiết từng giờ và miễn phí đọc (Assumption, SRC-24 ⚠️ chưa kiểm chứng; điều kiện sử dụng lại nội dung từng trang chưa kiểm tra):
 
 ### 2.1 Bốn Nền tảng Khai thác Tư liệu Gốc & Từ khóa Tìm kiếm
 
@@ -41,7 +41,7 @@ Kiểm chứng thực tế trên internet Trung Quốc xác nhận một kho tư
 
 ### 2.2 Năm Hồ sơ Thực tế Điển hình (Concrete Case Samples cho Pilot & 50 Video đầu)
 
-Dưới đây là 5 mẫu hồ sơ thực tế từ nguồn tiếng Trung có sức hút kịch bản ngang ngửa các phim tài liệu Netflix nhưng hầu như chưa có kênh tiếng Anh nào khai thác sâu (Fact, SRC-24):
+Dưới đây là 5 mẫu hồ sơ thực tế từ nguồn tiếng Trung có sức hút kịch bản ngang ngửa các phim tài liệu Netflix nhưng hầu như chưa có kênh tiếng Anh nào khai thác sâu (Assumption, SRC-24 ⚠️; riêng vụ Bạch Ngân đã có ít nhất bốn video tiếng Anh, S-1 v3 §4):
 
 1. **Hồ sơ #1: Cung đường Tử thần Ngao Thái (`鳌太线` — The Ao-Tai Line, Dãy Tần Lĩnh):**
    - *Bối cảnh:* Tuyến đường sống lưng rồng dài 170km nối đỉnh Ngao Sơn và Thái Bạch Sơn ở độ cao >3.400m qua biển đá sắc nhọn, nơi thời tiết thay đổi 4 mùa trong 1 ngày.
@@ -69,7 +69,7 @@ Dưới đây là 5 mẫu hồ sơ thực tế từ nguồn tiếng Trung có s�
 
 ## 3. Khảo sát Đối thủ Cạnh tranh Thực tế (Competitor Teardown)
 
-Dữ liệu đo đạc các kênh đang khai thác ngách Sinh tồn & Thảm họa trên YouTube toàn cầu (Fact, SRC-24):
+Dữ liệu đo đạc các kênh đang khai thác ngách Sinh tồn & Thảm họa trên YouTube toàn cầu (Assumption, SRC-24 ⚠️ chưa kiểm chứng):
 
 | Tên Kênh (Channel) | Lượng Subscribers | Tổng lượt Views | Định dạng & Thời lượng | Khoảng trống (Market Gap) cho Dự án |
 | :--- | :--- | :--- | :--- | :--- |
@@ -79,7 +79,7 @@ Dữ liệu đo đạc các kênh đang khai thác ngách Sinh tồn & Thảm h�
 | **Plainly Difficult** | **~680.000** | **140.000.000+** | Faceless; 15–30 phút; thảm họa công nghiệp và thiên nhiên | Đồ họa rất đơn giản; cơ hội lớn cho visual AI điện ảnh |
 
 ### Bài học cốt lõi từ Đối thủ:
-1. **Không cần hoạt họa nhân vật phức tạp:** Kênh đầu ngành như *Scary Interesting* (hơn 2 triệu sub, gần 400 triệu view) chỉ dùng hình ảnh môi trường u tối, sơ đồ đường đi đơn giản và giọng kể chuyện cuốn hút!
+1. **Không cần hoạt họa nhân vật phức tạp:** Kênh đầu ngành như *Scary Interesting* (khoảng 2 triệu sub, gần 400 triệu view theo SRC-24 ⚠️ chưa kiểm chứng) chỉ dùng hình ảnh môi trường u tối, sơ đồ đường đi đơn giản và giọng kể chuyện cuốn hút!
 2. **Cơn khát câu chuyện mới của khán giả Âu Mỹ:** Dưới phần bình luận của *Scary Interesting* và *Fatal Breakdown*, khán giả liên tục yêu cầu các vụ việc mới vì các vụ tai nạn nổi tiếng ở Mỹ/Châu Âu đã được làm đi làm lại hàng chục lần. Việc đưa kho hồ sơ `8264.com` và `Zhihu` sang tiếng Anh sẽ giải cơn khát này ngay lập tức.
 
 ---
@@ -90,7 +90,7 @@ Dữ liệu đo đạc các kênh đang khai thác ngách Sinh tồn & Thảm h�
 
 1. **Bước 1 — Thu thập & Lập Timeline Sự thật (1 giờ):**
    - Tìm hồ sơ trên `8264.com` hoặc `Zhihu` (ví dụ: một vụ tai nạn cụ thể trên tuyến Ngao Thái).
-   - Đưa văn bản gốc tiếng Trung vào Claude 3.5 Sonnet để trích xuất **Bảng dữ kiện chuẩn (Fact Sheet)**: Thời gian từng ngày, độ cao, nhiệt độ, danh sách thành viên, các quyết định sai lầm.
+   - Đưa văn bản gốc tiếng Trung vào một LLM (đề xuất ở Benchmark) để trích xuất **Bảng dữ kiện chuẩn (Fact Sheet)**: Thời gian từng ngày, độ cao, nhiệt độ, danh sách thành viên, các quyết định sai lầm.
 2. **Bước 2 — Viết Kịch bản Documentary Tiếng Anh (1.5 giờ):**
    - Cấu trúc 5 hồi chuẩn *Scary Interesting*:
      - **0:00–0:45 (The Cold Open Hook):** Mở đầu ngay tại thời khắc sinh tử (ví dụ: *"Ở độ cao 3.400 mét trên dãy Tần Lĩnh, khi nhiệt độ tụt xuống âm 25 độ C, đội cứu hộ tìm thấy một chiếc lều bị xé toạc từ bên trong..."*).
@@ -113,6 +113,6 @@ Dữ liệu đo đạc các kênh đang khai thác ngách Sinh tồn & Thảm h�
 | Câu hỏi Kiểm toán Bác bỏ | Kết quả Kiểm chứng Thực tế | Đánh giá |
 | :--- | :--- | :--- |
 | **1. Ở video thứ 50–100, nguồn lấy ở đâu?** | Riêng `8264.com` và `Zhihu` có >4.500 hồ sơ tai nạn núi, hang động, thảm họa tàu biển/hầm mỏ châu Á chưa dịch sang tiếng Anh. | ✅ Vượt qua hoàn toàn |
-| **2. Khán giả có bị nhờn cảm xúc sau 3 video không?** | Không. Bản năng sinh tồn và nỗi sợ không gian hẹp/độ cao là phản xạ sinh học vĩnh cửu của não người (*Scary Interesting* đã ra >300 video vẫn giữ 500K view/tập). | ✅ Vượt qua hoàn toàn |
-| **3. Có rủi ro Đô la vàng hoặc sập kênh không?** | Nội dung giáo dục an toàn sinh tồn và phân tích tai nạn thiên nhiên đạt 100% chuẩn Advertiser-Friendly; nguyên liệu là sự kiện thực tế không dính bản quyền cốt truyện. | ✅ An toàn tuyệt đối |
+| **2. Khán giả có bị nhờn cảm xúc sau 3 video không?** | Không. Bản năng sinh tồn và nỗi sợ không gian hẹp/độ cao là phản xạ sinh học vĩnh cửu của não người (*Scary Interesting* đã ra >300 video vẫn giữ 500K view/tập, theo SRC-24 ⚠️ chưa kiểm chứng). Một kênh khác không chứng minh được kênh của ta không bị nhờn. | ⚠️ Chưa kiểm chứng; đo ở pilot |
+| **3. Có rủi ro Đô la vàng hoặc sập kênh không?** | Nội dung giáo dục an toàn sinh tồn và phân tích tai nạn thiên nhiên có thể phù hợp quảng cáo nhưng chưa được kiểm chứng (xem lưu ý ở trên); nguyên liệu là sự kiện thực tế, vẫn phải tránh dùng ảnh và văn bản của người khác. | ⚠️ Chưa kiểm chứng; kiểm tra ở S-5 |
 

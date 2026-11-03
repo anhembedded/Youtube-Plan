@@ -93,10 +93,10 @@ flowchart TD
 
 ### 4.1 Chi tiết 3 Nguồn Tài nguyên Hợp pháp (AST-1 đến AST-3)
 1. **AST-1 (Google Earth Studio — Quyền phát sóng & Hiển thị Attribution):**
-   - Theo [Điều khoản Dịch vụ Google Earth Studio](https://www.google.com/earth/studio/) (Fact, SRC-28), hình ảnh và video kết xuất từ Earth Studio được phép phát sóng trên YouTube với điều kiện hiển thị attribution.
+   - Theo [Điều khoản Dịch vụ Google Earth Studio](https://www.google.com/earth/studio/) (Fact, SRC-28), video giải trí hoặc giáo dục trên mạng như YouTube, kể cả có kiếm tiền, không cần xin phép nhưng phải ghi nguồn đúng quy định trên màn hình trong suốt nội dung. Nội dung Google Earth "may not be used for any commercial or promotional purposes" (bán hoặc quảng bá sản phẩm, doanh nghiệp), và trang FAQ của Earth Studio nói Google hiện không cấp giấy phép dùng ảnh Google Earth cho ứng dụng thương mại. Hai điều này cần đọc cùng nhau; kênh phải giữ ở dạng giải trí hoặc giáo dục, không quảng bá sản phẩm (kiểm tra 2026-11-02, nguồn: SRC-28 gồm FAQ và geo guidelines).
    - **Quy chuẩn kỹ thuật:** Tuyệt đối không che khuất logo Google hoặc dòng credit dữ liệu vệ tinh (*"Data SIO, NOAA, U.S. Navy, NGA, GEBCO, Image Landsat / Copernicus"*), giữ mặc định ở góc dưới bên phải màn hình.
 2. **AST-2 (Visual AI Midjourney & Flux — Bản quyền Thương mại):**
-   - Theo [Điều khoản Thương mại Midjourney](https://docs.midjourney.com/plans) (Fact, SRC-29): Người dùng gói trả phí sở hữu toàn quyền thương mại đối với hình ảnh tạo ra.
+   - Theo [Điều khoản Thương mại Midjourney](https://docs.midjourney.com/plans) (Fact, SRC-29): điều khoản thương mại chung áp dụng cho mọi gói; công ty có doanh thu trên 1 triệu USD mỗi năm phải dùng gói Pro hoặc Mega. Chưa đọc toàn bộ điều khoản về quyền sở hữu và nội dung bị cấm, nên "toàn quyền thương mại" ở bản trước là diễn đạt quá mức; `TODO → De-risk phase`: owner đọc điều khoản trước khi đăng.
    - **Quy chuẩn lưu trữ:** Mọi file render AI được lưu theo mã kịch bản: `AMN1_EP01_SCENE04_storm_camp.png` để sẵn sàng chứng minh tính tự tạo khi có tranh chấp.
 3. **AST-3 (Kho Âm thanh & Nhạc nền Bản quyền Sạch):**
    - Nhạc nền (BGM): Chỉ sử dụng từ **YouTube Audio Library** (miễn phí, không bao giờ bị đánh bản quyền) hoặc các bản nhạc Creative Commons ghi công đầy đủ.
@@ -115,7 +115,7 @@ Ngày 18/03/2024, YouTube chính thức áp dụng công cụ khai báo nội du
 
 ### 5.1 Phân tích Quy tắc Khai báo theo Từng Khâu (AID-1 đến AID-5)
 
-| Mã quy tắc | Thành phần nội dung | Công nghệ sử dụng | Quy định YouTube (Fact, SRC-6) | Hành động tại YouTube Studio |
+| Mã quy tắc | Thành phần nội dung | Công nghệ sử dụng | Quy định YouTube (SRC-6; cột này là diễn giải của người soạn, kiểm tra lại câu hỏi thật trong YouTube Studio) | Hành động tại YouTube Studio |
 | :---: | :--- | :--- | :--- | :--- |
 | **AID-1** | **Bản đồ địa hình 3D** | Google Earth Studio | Không yêu cầu (mô phỏng sa bàn địa lý) | ❌ Không cần tích nhãn |
 | **AID-2** | **Giọng đọc thuyết minh** | ElevenLabs Voice AI | Không yêu cầu (kể chuyện tài liệu, không nhại giọng người nổi tiếng) | ❌ Không cần tích nhãn |

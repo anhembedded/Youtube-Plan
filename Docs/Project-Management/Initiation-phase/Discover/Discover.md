@@ -20,7 +20,7 @@
 ## 1. Context — So sánh thị trường và kinh tế học khán giả
 
 ### 1.1 So sánh thị trường: Việt Nam vs Hoa Kỳ (RPM)
-Một phát hiện cốt lõi từ dữ liệu thực tế là sự chênh lệch doanh thu cực lớn giữa thị trường nội địa Việt Nam và thị trường nói tiếng Anh toàn cầu (Fact, SRC-12):
+Một phát hiện cốt lõi từ dữ liệu thực tế là sự chênh lệch doanh thu cực lớn giữa thị trường nội địa Việt Nam và thị trường nói tiếng Anh toàn cầu (Assumption, SRC-12 ⚠️ nguồn chưa kiểm chứng):
 
 | Tiêu chí | Việt Nam (Thị trường nội địa) | Hoa Kỳ / Tier 1 (Thị trường Global) |
 | :--- | :--- | :--- |
@@ -30,13 +30,13 @@ Một phát hiện cốt lõi từ dữ liệu thực tế là sự chênh lệc
 | **Độ khó sản xuất** | Thấp đến trung bình; solo creator dễ thẩm định kịch bản | Cao; đòi hỏi ngữ điệu tiếng Anh bản xứ và chuẩn ngữ pháp |
 | **Bối cảnh đối thủ** | Nhiều kênh audio nghiệp dư; ít kênh đầu tư visual AI chỉn chu | Cạnh tranh khốc liệt; nhiều kênh faceless thương hiệu lớn |
 
-*Bài học kinh tế mấu chốt:* Để đạt mốc doanh thu $1.000/tháng (~25 triệu VNĐ) từ AdSense, một channel tại Việt Nam cần **2.000.000 đến 10.000.000 view/tháng**, trong khi một channel tiếng Anh chỉ cần **100.000 đến 300.000 view/tháng** (Fact, SRC-12).
+*Bài học kinh tế mấu chốt:* Để đạt mốc doanh thu $1.000/tháng (~25 triệu VNĐ) từ AdSense, một channel tại Việt Nam cần **2.000.000 đến 10.000.000 view/tháng**, trong khi một channel tiếng Anh chỉ cần **100.000 đến 300.000 view/tháng** (Assumption, SRC-12 ⚠️ nguồn chưa kiểm chứng).
 
 ### 1.2 Thẩm định nhân khẩu học & RPM hỗn hợp thực tế (G2)
-Để tránh giả định lạc quan rằng 100% người xem kênh tiếng Anh đều đến từ Mỹ, dữ liệu nhân khẩu học về các kênh "Asian Crime / Chinese Lore" cho thấy sự phân bổ khán giả thực tế (Fact, SRC-13):
+Để tránh giả định lạc quan rằng 100% người xem kênh tiếng Anh đều đến từ Mỹ, dữ liệu nhân khẩu học về các kênh "Asian Crime / Chinese Lore" cho thấy sự phân bổ khán giả thực tế (Assumption, SRC-13 ⚠️ nguồn chưa kiểm chứng):
 1. **Khối Tier 1 (Mỹ, Anh, Canada, Úc):** Chiếm 35%–55% lượng người xem. Bao gồm kiều bào châu Á tìm kiếm các câu chuyện cội nguồn và khán giả phương Tây yêu thích true crime ở các vụ án nước ngoài chưa từng được kể. Khối này mang lại RPM cao ($4.00–$11.00).
 2. **Khối Pan-Asian English (Philippines, Malaysia, Singapore, Ấn Độ):** Chiếm 45%–65% lượng người xem. Nhóm khán giả trẻ sử dụng tiếng Anh trên thiết bị di động, tiêu thụ các phim tài liệu châu Á. Khối này mang lại RPM thấp hơn ($0.40–$1.80).
-3. **Mức RPM hỗn hợp thực tế (Blended RPM):** Mức sàn thực tế cho một kênh kể chuyện tiếng Anh hướng tới khán giả toàn cầu là **$2.50 đến $6.00 trên 1.000 view**, thay vì kỳ vọng mức $11.00 (Fact, SRC-13). Ngay cả ở mức $3.00, con số này vẫn cao gấp 6 đến 15 lần thị trường Việt Nam.
+3. **Mức RPM hỗn hợp thực tế (Blended RPM):** Mức sàn thực tế cho một kênh kể chuyện tiếng Anh hướng tới khán giả toàn cầu là **$2.50 đến $6.00 trên 1.000 view**, thay vì kỳ vọng mức $11.00 (Assumption, SRC-13 ⚠️ nguồn chưa kiểm chứng). Ngay cả ở mức $3.00, con số này vẫn cao gấp 6 đến 15 lần thị trường Việt Nam.
 
 ---
 
@@ -59,12 +59,12 @@ Thuật toán YouTube và các quy định an toàn quảng cáo phân hóa nộ
 ### 2.2 Đánh giá các Thể loại Truyền thống (Traditional Story Genres)
 
 #### 2.2.1 Kỳ án, hồ sơ phá án & bí ẩn đô thị Á Đông (True Crime / Urban Mystery)
-- **Cơ chế giữ chân (Retention):** Não bộ người xem bị kích thích bởi sự hồi hộp tâm lý ("Ai là hung thủ?" và "Cảnh sát phá án bằng cách nào?"). Khán giả nghe thụ động như podcast (Fact, SRC-11).
+- **Cơ chế giữ chân (Retention):** Não bộ người xem bị kích thích bởi sự hồi hộp tâm lý ("Ai là hung thủ?" và "Cảnh sát phá án bằng cách nào?"). Khán giả nghe thụ động như podcast (Assumption, SRC-11 ⚠️ nguồn chưa kiểm chứng).
 - **Thời lượng video tối ưu:** 25 đến 45 phút.
 - **Đặc tính kinh tế:** Tích lũy watch hours rất nhanh (15–20 phút xem thực tế mỗi viewer). Nhưng để làm kênh tiếng Anh, cần biên kịch am hiểu tâm lý điều tra phương Tây và xử lý visual vụ án trang nghiêm.
 
 #### 2.2.2 Truyện Zhihu đời sống, trả thù & vả mặt (Zhihu Revenge Drama)
-- **Cơ chế giữ chân:** Khai thác mâu thuẫn xã hội, drama hôn nhân/công sở và cú "vả mặt" quả báo ở kết cục. Hook phẫn nộ trong 60 giây đầu đẩy tương tác comment cực cao (Fact, SRC-11).
+- **Cơ chế giữ chân:** Khai thác mâu thuẫn xã hội, drama hôn nhân/công sở và cú "vả mặt" quả báo ở kết cục. Hook phẫn nộ trong 60 giây đầu đẩy tương tác comment cực cao (Assumption, SRC-11 ⚠️ nguồn chưa kiểm chứng).
 - **Thời lượng video tối ưu:** 12 đến 20 phút.
 - **Hạn chế chiến lược:** Rất thịnh hành tại thị trường Việt Nam (RPM thấp $0.10–$0.40). Khi dịch sang tiếng Anh cho thị trường phương Tây, bối cảnh văn hóa mẹ chồng / vả mặt gia đấu thường khó tạo sự đồng cảm sâu rộng.
 
@@ -88,7 +88,7 @@ Nhiều người làm YouTube mới thường bị cám dỗ bởi các thể lo
 
 #### 2.3.2 Cứu hộ động vật dàn dựng (Staged Fake Animal Rescues)
 - **Cơ chế hút view:** Đánh vào lòng trắc ẩn của con người bằng các cảnh chó con bị chôn sống, mèo bị trăn quấn, khỉ con bị bỏ rơi rồi xuất hiện người giải cứu.
-- **Cơ chế trừng phạt của Nền tảng (The Lethal Trap, Fact, SRC-20):**
+- **Cơ chế trừng phạt của Nền tảng (The Lethal Trap, Assumption, SRC-20 ⚠️ nguồn chưa kiểm chứng):**
   1. *Chính sách Zero Tolerance:* Từ năm 2021, dưới sức ép của các tổ chức bảo vệ động vật quốc tế (PETA, Lady Freethinker), YouTube đã ban hành chính sách **Cấm hoàn toàn hành vi bạo hành động vật dàn dựng (Staged Animal Rescue Policy)**.
   2. *Hình phạt:* **One-strike termination (Xóa sổ kênh ngay lập tức, không cho phép phục hồi)**.
   3. *Rủi ro hình sự:* Vi phạm pháp luật hình sự về tội hành hạ động vật, đối mặt với nguy cơ bị điều tra pháp lý và tẩy chay toàn diện.
@@ -146,16 +146,16 @@ Dựa trên tâm lý học tiến hóa (Evolutionary Psychology), sự chú ý d
 
 ##### 1. [AMN-1: Extreme Survival & Uncharted Disasters](AMN-1_Extreme-Survival-Disasters.md) (Hồ sơ Thảm họa Sinh tồn & Những Chuyến Thám hiểm Tử thần Có thật)
 - **Hồ sơ chuyên sâu (Sourcing Spike & Competitor Teardown):** Xem chi tiết tại **[AMN-1_Extreme-Survival-Disasters.md](AMN-1_Extreme-Survival-Disasters.md)**.
-- **Khái niệm:** Tái hiện từng giờ các vụ tai nạn thám hiểm, mắc kẹt hang động ngầm, lạc trên núi tuyết tử thần (như cung đường cấm Ngao Thái - Ao-Tai Line ở Tần Lĩnh nơi hàng chục phượt thủ bỏ mạng, thảm họa Ultra-Marathon Bạch Ngân, tai nạn lặn hang Karst Quảng Tây) dựa trên biên bản cứu hộ và hồi ký người sống sót (Fact, SRC-24).
+- **Khái niệm:** Tái hiện từng giờ các vụ tai nạn thám hiểm, mắc kẹt hang động ngầm, lạc trên núi tuyết tử thần (như cung đường cấm Ngao Thái - Ao-Tai Line ở Tần Lĩnh nơi hàng chục phượt thủ bỏ mạng, thảm họa Ultra-Marathon Bạch Ngân, tai nạn lặn hang Karst Quảng Tây) dựa trên biên bản cứu hộ và hồi ký người sống sót (Assumption, SRC-24 ⚠️ nguồn chưa kiểm chứng).
 - **Nguồn tư liệu đầu vào (Sourcing = 9.5/10):** Kho tư liệu khổng lồ, chi tiết từng phút trên **diễn đàn 8264.com (cộng đồng outdoor lớn nhất Trung Quốc), Zhihu, Bilibili** hoàn toàn chưa từng được dịch sang tiếng Anh.
 - **Tâm lý học con người (Psychology = 9.5/10):** Đánh trực diện vào **Bản năng Sinh tồn Nguyên thủy (Primal Survival Instinct)**. Khán giả bị cuốn vào từng quyết định sống còn (*"Nếu rẽ trái ở phút thứ 15, họ đã không chết cóng"*). Các kênh tương tự ở phương Tây (*Scary Interesting* 2.05M sub, *Fatal Breakdown* 249K sub) đạt hàng trăm triệu view với retention >55%.
 - **An toàn Quảng cáo & Sản xuất AI (Solo = 9.0/10):**
-  - **100% Green Dollar (Đô la xanh tuyệt đối):** Vì là thảm họa thiên nhiên và nghị lực sinh tồn (không phải giết người máu me hay tình dục), các nhãn hàng lớn cực kỳ ưa chuộng, RPM đạt **$5.00 – $9.50 / 1.000 view**.
-  - **Visual AI hoàn hảo:** Midjourney / Flux vẽ cảnh núi tuyết bão bùng, hang động tối tăm, bản đồ địa hình 3D và bóng người mặc đồ bảo hộ từ phía sau đẹp tuyệt đối mà **không bao giờ lộ lỗi giải phẫu khuôn mặt của AI**! Thời gian sản xuất chỉ 6–8 giờ/video.
+  - **Khả năng giữ Đô la xanh (Assumption, chưa kiểm chứng):** chủ đề thảm họa thiên nhiên và sinh tồn không có tình dục hay giết người máu me, nên nhiều khả năng ít bị giới hạn quảng cáo hơn nhóm tội phạm. Tuy vậy chính [YouTube-Policies-Compliance](YouTube-Policies-Compliance.md) §6 nói chủ đề tai nạn và thảm họa dễ rơi vào nhóm "Sensitive events"; kết quả thật chỉ biết sau khi tải video lên (S-5). RPM \$5.00 – \$9.50 / 1.000 view là con số chưa có nguồn hợp lệ (SRC-24 ⚠️).
+  - **Visual AI (Assumption, chưa thử):** cảnh rộng, bóng người nhỏ và quay lưng ít lộ lỗi khuôn mặt hơn ảnh cận mặt, nhưng chưa có ảnh nào được tạo và kiểm tra. Thời gian sản xuất 6–8 giờ/video là ước tính, chưa đo (S-4).
 
 ##### 2. [AMN-2: Dark Asian Investigative Archives](AMN-2_Dark-Asian-Investigative.md) (Hồ sơ Điều tra & Những Vụ việc Kỳ dị Có thật tại Châu Á)
 - **Hồ sơ chuyên sâu (Sourcing Spike & Competitor Teardown):** Xem chi tiết tại **[AMN-2_Dark-Asian-Investigative.md](AMN-2_Dark-Asian-Investigative.md)**.
-- **Khái niệm:** Không làm tin án mạng thông thường, mà tập trung vào **những vụ án tâm lý học kỳ dị, những vụ mất tích bí ẩn không lời giải, các vụ án truy lùng bằng đột phá pháp y DNA kéo dài hàng chục năm tại Trung Quốc/Đông Á**, được kể theo phong cách phim tài liệu điều tra phương Tây (*Western Noir Documentary*) (Fact, SRC-25).
+- **Khái niệm:** Không làm tin án mạng thông thường, mà tập trung vào **những vụ án tâm lý học kỳ dị, những vụ mất tích bí ẩn không lời giải, các vụ án truy lùng bằng đột phá pháp y DNA kéo dài hàng chục năm tại Trung Quốc/Đông Á**, được kể theo phong cách phim tài liệu điều tra phương Tây (*Western Noir Documentary*) (Assumption, SRC-25 ⚠️ nguồn chưa kiểm chứng).
 - **Nguồn tư liệu đầu vào (Sourcing = 9.5/10):** Hàng chục ngàn hồ sơ phóng sự điều tra dài trên **Jizhou Studio (极昼工作室), Sanlian Lifeweek (三联生活周刊), 剥洋葱, Zhihu, Bilibili (M档案, 脑洞乌托邦)** được cập nhật mới mỗi tuần.
 - **Tâm lý học con người (Psychology = 9.5/10):** Kích hoạt sự tò mò về "Bức màn bí mật phương Đông" kết hợp với tâm lý giải mã tội ác (*Dark Asia with Megan* 1.29M sub, *KyotoRobato* 220K sub faceless). Tệp khán giả True Crime / Mystery Âu Mỹ (độ tuổi 25–54) có thói quen cày video dài 20–40 phút mỗi tối.
 - **Sản xuất AI & Kinh tế (Solo = 8.5/10):** Kịch bản có sẵn sườn sự thật, LLM chỉ việc chuyển ngữ và viết lại theo cấu trúc điều tra; visual dùng phong cách hồ sơ lưu trữ, ảnh hiện trường phục dựng ánh sáng mờ ảo (Noir Silhouette style). RPM đạt **$4.50 – $8.50 / 1.000 view**.
@@ -170,7 +170,9 @@ Dựa trên tâm lý học tiến hóa (Evolutionary Psychology), sự chú ý d
 
 ### 2.6 Ma trận Đánh giá Có Trọng số Toàn diện (5 Trụ cột: Bổ sung Nguồn tư liệu & Tâm lý học)
 
-Hệ thống ma trận mới được nâng cấp lên **5 tiêu chí cốt lõi** nhằm triệt tiêu hoàn toàn điểm mù thượng nguồn và tâm lý học:
+> **Lưu ý về độ tin cậy (rà soát 2026-11-02):** mọi điểm trong ma trận dưới đây là **nhận định chủ quan của người soạn**, chưa có phương pháp chấm và chưa đo. Trọng số 25% cho Nguồn và 25% cho Tâm lý cũng là lựa chọn của người soạn. Chênh lệch giữa AMN-1 (9.25) và AMN-2 (9.00) quá nhỏ để chứng minh thứ hạng. Quyết định chọn ngách thuộc về owner ([D-002](../../../Decisions/D-002_select-amn1-extreme-survival-niche.md)); cơ sở của nó là các nhận định này và các nguồn ⚠️, nên cần được kiểm chứng ở De-risk bằng số đo thật.
+
+Ma trận mới được nâng cấp lên **5 tiêu chí** nhằm bổ sung hai điểm mù thượng nguồn và tâm lý học:
 - **C1: Sourcing & Information Arbitrage (Độ dồi dào nguồn tư liệu & Lợi thế độc quyền ngôn ngữ): 25%**
 - **C2: Human Psychology & Market Depth (Đánh trúng bản năng con người & Độ lớn tệp khán giả): 25%**
 - **C3: Solo Production Feasibility (Khả thi sản xuất Solo $\le 14$h/tuần, tối ưu với AI): 20%**
@@ -217,8 +219,8 @@ Sau khi đưa **Trọng số Nguồn tư liệu (25%)** và **Tâm lý học Con
      - *Tại sao đây là "Ngách Vàng" cho Solo Creator?*
        1. **Nguồn vô tận & Độc quyền:** Hàng ngàn hồ sơ tai nạn leo núi, thám hiểm hang động, sinh tồn khắc nghiệt trên `8264.com`, `Zhihu`, `Bilibili` chưa từng xuất hiện bằng tiếng Anh.
        2. **Tâm lý học đỉnh cao:** Con người không thể rời mắt khỏi câu chuyện một nhóm người mắc kẹt trong bão tuyết hay hang sâu và từng quyết định dẫn đến cái chết hoặc sự sống.
-       3. **Thiên đường cho AI Visual:** AI vẽ cảnh thiên nhiên hùng vĩ, núi tuyết, hang động, bản đồ 3D và bóng người mặc đồ bảo hộ đẹp như phim tài liệu Netflix mà không bao giờ bị lộ lỗi mặt người hay bàn tay!
-       4. **100% Đô la xanh & RPM cao ($5.00–$9.50):** Nhà quảng cáo cực kỳ yêu thích chủ đề khám phá/sinh tồn thiên nhiên, không bao giờ sợ bị đánh gậy bạo lực hay 18+.
+       3. **Giả định về hình ảnh AI:** cảnh thiên nhiên rộng, bản đồ 3D và bóng người nhỏ có thể làm bằng AI mà ít lỗi hơn ảnh cận người; chưa kiểm tra bằng ảnh thật.
+       4. **Giả định về Đô la xanh và RPM ($5.00–$9.50, chưa có nguồn hợp lệ):** chủ đề khám phá và sinh tồn có thể ít bị giới hạn quảng cáo hơn tội phạm, nhưng điều này chưa được kiểm chứng; chủ đề tai nạn có thể bị xếp vào "Sensitive events".
    - **Mũi nhọn số 2 (`AMN-2` — Điểm: 9.00): Dark Asian Investigative Archives (Hồ sơ Điều tra & Bí ẩn Kỳ dị Có thật tại Châu Á)**
      - Dùng chính mỏ tư liệu Zhihu/Bilibili mà dự án đã có lợi thế, nhưng thay vì làm cho thị trường Việt Nam (RPM $0.25) hay làm chuyện gia đình vụn vặt, ta lọc riêng **các vụ việc điều tra kỳ dị, bí ẩn đô thị, mất tích không lời giải** và đóng gói thành **English Investigative Documentary** bán cho khán giả Âu Mỹ (RPM $4.50–$8.50).
 
@@ -229,7 +231,7 @@ Sau khi đưa **Trọng số Nguồn tư liệu (25%)** và **Tâm lý học Con
 ## 3. How others do it — competitor teardown & cold start analysis
 
 ### 3.1 Competitor survey (Khảo sát đối thủ cạnh tranh)
-Dữ liệu đo đạc thực tế trên YouTube ngày 2026-11-02 (Fact, SRC-11):
+Dữ liệu đo đạc thực tế trên YouTube ngày 2026-11-02 (Assumption, SRC-11 ⚠️ nguồn chưa kiểm chứng):
 
 | Tên Channel | Thị trường mục tiêu | Thể loại / Category | Lượng Subscribers | Khoảng View trung bình |
 | :--- | :--- | :--- | :--- | :--- |
@@ -246,7 +248,7 @@ Dữ liệu đo đạc thực tế trên YouTube ngày 2026-11-02 (Fact, SRC-11)
 4. **M档案 (Global, ~950K subs, 833M+ views):** Minh chứng khán giả quốc tế và kiều bào có nhu cầu khổng lồ với các câu chuyện thực tế tại Trung Quốc khi được biên tập khách quan.
 5. **Rotten Mango (Global, 4.31M subs):** Đoạn hook mở đầu là yếu tố sống còn để ngăn người xem thoát sớm. *Lưu ý: Rotten Mango là influencer quy mô lớn, không phải hình mẫu chi phí cho solo creator, nhưng cấu trúc hook mở đầu là tiêu chuẩn vàng cần học hỏi.*
 
-### 3.2 Cold start analysis: Cách kênh faceless khởi động từ số 0 & timeline (SRC-14)
+### 3.2 Cold start analysis: Cách kênh faceless khởi động từ số 0 & timeline (Assumption, SRC-14 ⚠️ chưa kiểm chứng)
 Số liệu tổng kết từ cộng đồng creator (`r/NewTubers`, `r/PartneredYoutube`) cho thấy thực tế khởi động:
 
 #### Timeline tăng trưởng 3 giai đoạn:
@@ -267,7 +269,7 @@ Số liệu tổng kết từ cộng đồng creator (`r/NewTubers`, `r/Partnere
 
 ## 4. Survivorship bias & post-mortem analysis — the 5 mortal traps (TR-1 to TR-5)
 
-Nghiên cứu các kênh bị tắt kiếm tiền hoặc bỏ cuộc trên diễn đàn creator (`r/PartneredYoutube`, `r/NewTubers`) làm sáng tỏ 5 cái bẫy chết người (Fact, SRC-15):
+Nghiên cứu các kênh bị tắt kiếm tiền hoặc bỏ cuộc trên diễn đàn creator (`r/PartneredYoutube`, `r/NewTubers`) làm sáng tỏ 5 cái bẫy chết người (Assumption, SRC-15 ⚠️ nguồn chưa kiểm chứng):
 
 | ID | Bẫy chết người (Mortal trap) | Cơ chế thất bại | Cách YouTube-Plan phòng ngừa |
 | :--- | :--- | :--- | :--- |
@@ -288,7 +290,7 @@ Một đề xuất phổ biến trong giới MMO là mô hình "Churn & Burn": *
 Dưới đây là thẩm định mô hình này bằng các quy định nền tảng và dữ liệu thực tế:
 
 ### 5.1 Quy trình kỹ thuật của mô hình Churn & Burn re-up lồng tiếng
-Mô hình này vận hành qua 4 bước kỹ thuật (Fact, SRC-18):
+Mô hình này vận hành qua 4 bước kỹ thuật (Assumption, SRC-18 ⚠️ nguồn chưa kiểm chứng):
 1. **Cào video tự động (Scraping):** Tải các video drama ngắn từ Douyin hoặc Kuaishou bằng công cụ xóa watermark (SnapTik, SnapDouyin).
 2. **Biên tập lách quét (Evasion Editing):** Lật gương video, tăng tốc độ 1.05x–1.1x, chỉnh màu và làm mờ chữ tiếng Trung trên màn hình nhằm qua mặt thuật toán nhận diện trùng lặp hash.
 3. **Thay âm thanh & lồng tiếng tốc độ:** Tách bỏ hoàn toàn âm thanh và nhạc nền gốc tiếng Trung, dịch phụ đề sang tiếng Việt và dùng công cụ TTS đọc cấp tốc.
@@ -298,7 +300,7 @@ Mô hình này vận hành qua 4 bước kỹ thuật (Fact, SRC-18):
 Áp dụng số liệu RPM thực tế để kiểm chứng tính khả thi của con số 200 triệu VNĐ:
 
 - **Ràng buộc địa lý:** Video lồng tiếng Việt và phụ đề tiếng Việt chỉ lưu hành trong tệp khán giả Việt Nam (>90%–98% traffic Việt Nam).
-- **Dữ liệu RPM thực tế tại Việt Nam (Fact, SRC-12):** RPM trung bình cho người xem Việt Nam là **$0.10 đến $0.50** trên 1.000 view cho video dài (trung bình ~$0.25), và **$0.01 đến $0.03** cho YouTube Shorts.
+- **Dữ liệu RPM thực tế tại Việt Nam (Assumption, SRC-12 ⚠️ nguồn chưa kiểm chứng):** RPM trung bình cho người xem Việt Nam là **$0.10 đến $0.50** trên 1.000 view cho video dài (trung bình ~$0.25), và **$0.01 đến $0.03** cho YouTube Shorts.
 - **Số view cần để đạt $8.000 USD (200 triệu VNĐ) doanh thu AdSense:**
   - *Video dài (RPM $0.25):* Cần **32.000.000 view (32 triệu view dài)**.
   - *Shorts (RPM $0.02):* Cần **400.000.000 view (400 triệu view Shorts)**.
@@ -307,12 +309,12 @@ Mô hình này vận hành qua 4 bước kỹ thuật (Fact, SRC-18):
 ### 5.3 Chu kỳ thanh toán & Bẫy giữ tiền AdSense (Bản chất của việc "Hốt tiền trước")
 Điểm gãy cốt tử của mô hình Churn & Burn nằm ở độ trễ thanh toán bắt buộc từ 21 đến 56 ngày của Google AdSense:
 
-#### Chu kỳ tiền AdSense (Fact, SRC-16, SRC-17):
+#### Chu kỳ tiền AdSense (Assumption, SRC-16, SRC-17 ⚠️ nguồn chưa kiểm chứng):
 1. **Ngày 1 đến 30 (Tháng N):** View phát sinh; doanh thu hiển thị trên YouTube Studio chỉ là **ước tính (Estimated Earnings)**. *Chưa thể rút tiền.*
 2. **Ngày 7 đến 12 (Tháng N+1):** Google rà soát lưu lượng, đối soát trừ traffic ảo và chuyển doanh thu hợp lệ thành **số dư chính thức (Finalized Balance)** trong AdSense. *Vẫn chưa thể rút tiền.*
 3. **Ngày 21 đến 26 (Tháng N+1):** Google phát lệnh chuyển khoản ngân hàng, với điều kiện tài khoản và channel không dính lệnh giữ tiền hay vi phạm chính sách.
 
-#### Điều khoản giữ tiền và thu hồi (Withholding & Clawback) (Fact, SRC-16, SRC-17):
+#### Điều khoản giữ tiền và thu hồi (Withholding & Clawback) (Assumption, SRC-16, SRC-17 ⚠️ nguồn chưa kiểm chứng):
 - Theo Điều khoản dịch vụ Google AdSense §5 và quy định chính thức của YouTube Partner Program:
   > *"Người tham gia YPP không còn quyền nhận bất kỳ doanh thu nào nếu kênh bị chấm dứt. Chúng tôi cũng có quyền giữ lại các khoản thu nhập chưa thanh toán và hoàn tiền cho các nhà quảng cáo..."*
 - Thực tế thanh toán phân hóa theo hình thức xử lý vi phạm:
@@ -322,8 +324,8 @@ Mô hình này vận hành qua 4 bước kỹ thuật (Fact, SRC-18):
 #### Cửa sổ phát hiện vs Tốc độ tăng trưởng view:
 - Các kênh re-up đạt hàng chục triệu view lập tức kích hoạt 2 cơ chế kiểm soát:
   1. **Hệ thống kiểm duyệt tự động quy mô lớn (Fact, SRC-19):** Theo Google Transparency Report, hơn 90% số lượng video và kênh vi phạm bị gỡ bỏ được phát hiện tự động bằng thuật toán AI/Machine Learning, tập trung quét spam, nội dung lặp lại và hành vi lách luật.
-  2. **Agency bảo hộ bản quyền quốc tế (Fact, SRC-18):** Các công ty sản xuất phim ngắn Trung Quốc (ByteDance, Kuaishou, Tencent Video, ReelShort, DramaBox) ủy quyền cho các agency quốc tế (AIPLEX, Collab Asia, YoYo Television) sử dụng bot rà quét tự động và Content ID để gửi gậy DMCA trên YouTube.
-- **Dữ liệu thực nghiệm từ cộng đồng MMO (SRC-15, SRC-18):** Khảo sát các bài chia sẻ hậu kỳ trên diễn đàn `mmo4me.com` và cộng đồng `r/PartneredYoutube` cho thấy **ước tính khoảng 85% đến 90% các kênh re-up Douyin bị quét, tắt kiếm tiền hoặc sập kênh trước chu kỳ thanh toán thứ hai**. Người làm thấy 200 triệu hiển thị trên Studio vào ngày 15 hầu như luôn đối mặt với rủi ro mất trắng trước khi tiền về tài khoản ngân hàng.
+  2. **Agency bảo hộ bản quyền quốc tế (Assumption, SRC-18 ⚠️ nguồn chưa kiểm chứng):** Các công ty sản xuất phim ngắn Trung Quốc (ByteDance, Kuaishou, Tencent Video, ReelShort, DramaBox) ủy quyền cho các agency quốc tế (AIPLEX, Collab Asia, YoYo Television) sử dụng bot rà quét tự động và Content ID để gửi gậy DMCA trên YouTube.
+- **Dữ liệu thực nghiệm từ cộng đồng MMO (Assumption, SRC-15 và SRC-18 ⚠️ chưa kiểm chứng):** Khảo sát các bài chia sẻ hậu kỳ trên diễn đàn `mmo4me.com` và cộng đồng `r/PartneredYoutube` cho thấy **ước tính khoảng 85% đến 90% các kênh re-up Douyin bị quét, tắt kiếm tiền hoặc sập kênh trước chu kỳ thanh toán thứ hai**. Người làm thấy 200 triệu hiển thị trên Studio vào ngày 15 hầu như luôn đối mặt với rủi ro mất trắng trước khi tiền về tài khoản ngân hàng.
 
 ### 5.4 Chi phí ẩn & Nguy cơ hủy hoại danh tính AdSense của Solo Creator
 Vận hành Churn & Burn như một mô hình xoay vòng liên tục là điều bất khả thi đối với một solo creator hoạt động độc lập:
@@ -331,7 +333,7 @@ Vận hành Churn & Burn như một mô hình xoay vòng liên tục là điều
 - **Quy tắc 1 cá nhân 1 tài khoản AdSense của Google (Fact, SRC-16):**
   - Google chỉ cho phép mỗi cá nhân hợp pháp (1 CCCD/Hộ chiếu, 1 mã số thuế, 1 tài khoản ngân hàng) sở hữu duy nhất **một** tài khoản AdSense.
   - Nếu solo creator dùng danh tính thật của mình liên kết vào kênh re-up bị sập vì vi phạm bản quyền hay spam, Google sẽ vô hiệu hóa AdSense và đưa danh tính cá nhân vào blacklist vĩnh viễn. Creator sẽ không bao giờ có thể tự đứng tên bật kiếm tiền cho bất kỳ kênh chân chính nào trong tương lai.
-- **Chi phí vận hành xưởng MMO công nghiệp (Fact, SRC-18):**
+- **Chi phí vận hành xưởng MMO công nghiệp (Assumption, SRC-18 ⚠️ nguồn chưa kiểm chứng):**
   - Các đội nhóm MMO duy trì được mô hình này bắt buộc phải đầu tư hạ tầng tài nguyên ngầm:
     - *Kênh bật kiếm tiền sẵn (BKT):* 1.500.000 – 4.000.000 VNĐ / kênh (nguy cơ bị chủ cũ hack lại tài khoản rất cao).
     - *Tài khoản AdSense đã qua nhiều lần thanh toán (Gà pay):* 3.000.000 – 15.000.000 VNĐ / tài khoản.
@@ -343,48 +345,48 @@ Vận hành Churn & Burn như một mô hình xoay vòng liên tục là điều
 
 | Tiêu chí | Strategy 1: Original Remake Asset | Strategy 2: Disposable Churn & Burn | Đánh giá cho Solo Creator |
 | :--- | :--- | :--- | :--- |
-| **Tuân thủ chính sách** | Tuân thủ 100% quy tắc C1 và chính sách YouTube C5 | Vi phạm C5 b (Reused) & C5 c (Inauthentic); rủi ro DMCA | Strategy 1 an toàn pháp lý tuyệt đối |
+| **Tuân thủ chính sách** | Nhằm tuân thủ quy tắc C1 và chính sách YouTube C5; chưa được YouTube xác nhận | Vi phạm C5 b (Reused) & C5 c (Inauthentic); rủi ro DMCA | Strategy 1 có rủi ro pháp lý thấp hơn nhiều, không phải bằng 0 |
 | **Bảo vệ danh tính AdSense** | Không rủi ro; đăng ký chính chủ bằng CCCD của owner | Rủi ro chí mạng; danh tính cá nhân bị đưa vào blacklist trọn đời | Strategy 1 bảo vệ tài sản pháp lý của owner |
-| **Tỷ lệ thực nhận tiền (Payout)** | Cao; doanh thu sạch được giải ngân đều đặn hàng tháng | Rất thấp (<15%); tiền bị hold và hoàn lại trước ngày 21 | Strategy 1 đảm bảo tiền về ngân hàng |
+| **Tỷ lệ thực nhận tiền (Payout)** | Cao; doanh thu sạch được giải ngân đều đặn hàng tháng | Rất thấp (<15%, Assumption, nguồn ⚠️ chưa kiểm chứng); tiền bị hold và hoàn lại trước ngày 21 | Strategy 1 không bị các cơ chế giữ tiền của mô hình re-up, nhưng không bảo đảm doanh thu |
 | **Vốn và công cụ ban đầu** | Thấp; chỉ tốn chi phí subscription công cụ AI (trong C2) | Rất cao; phải liên tục mua kênh BKT, proxy, tài khoản lậu | Strategy 1 phù hợp ngân sách solo creator |
 | **Giá trị tài sản dài hạn** | Tích lũy; danh mục video cũ tiếp tục mang lại view và tiền | Bằng 0; kênh và tệp subscriber biến mất sau một đêm | Strategy 1 xây dựng thương hiệu bền vững |
 
 ### 5.6 Khuyến nghị dựa trên dữ liệu cho chủ sở hữu dự án
-Dữ liệu thực tế chứng minh mô hình "Churn & Burn" re-up lồng tiếng tuy tạo ra các ảnh chụp doanh thu bắt mắt trên mạng xã hội, nhưng bản chất là trò chơi arbitrage rủi ro cao của các xưởng MMO công nghiệp chấp nhận chết kênh hàng loạt. Đối với một solo creator khởi đầu từ số 0:
+Dữ liệu từ các nguồn chưa kiểm chứng (SRC-15, SRC-18 ⚠️) gợi ý mô hình "Churn & Burn" re-up lồng tiếng tuy tạo ra các ảnh chụp doanh thu bắt mắt trên mạng xã hội, nhưng bản chất là trò chơi arbitrage rủi ro cao của các xưởng MMO công nghiệp chấp nhận chết kênh hàng loạt. Đối với một solo creator khởi đầu từ số 0:
 1. Mô hình này đe dọa trực tiếp đến việc sở hữu tài khoản AdSense chính chủ trọn đời.
 2. Khoảng trễ thanh toán 21–56 ngày khiến nền tảng dễ dàng đóng băng doanh thu vào đúng thời điểm bùng nổ view, khiến số tiền thực nhận trở về con số 0.
-3. **Strategy 1 (Original Remake Asset)** là con đường duy nhất vừa hợp pháp, vừa bảo toàn vốn, vừa đảm bảo dòng tiền thực tế giải ngân về tài khoản ngân hàng.
+3. **Strategy 1 (Original Remake Asset)** là hướng phù hợp với ràng buộc của dự án (C1, C5), bảo toàn danh tính AdSense và vốn; doanh thu thực tế chưa được kiểm chứng.
 
 ---
 
 ## 6. The production chain & technology benchmark (G4 & C2)
 
-Sau khi chốt quyết định [D-002](../../../Decisions/D-002_select-amn1-extreme-survival-niche.md) lựa chọn ngách **AMN-1 (Extreme Survival & Uncharted Disasters)**, nghiên cứu chuyên sâu tại [AI-Tools-Benchmark.md](AI-Tools-Benchmark.md) đã khảo sát toàn diện không gian giải pháp, đo đạc thực nghiệm trên hồ sơ thảm họa thực tế từ `8264.com` và xây dựng bộ cỗ máy sản xuất đa phương thức tối ưu cho solo creator:
+Sau khi chốt quyết định [D-002](../../../Decisions/D-002_select-amn1-extreme-survival-niche.md) lựa chọn ngách **AMN-1 (Extreme Survival & Uncharted Disasters)**, nghiên cứu tại [AI-Tools-Benchmark.md](AI-Tools-Benchmark.md) khảo sát không gian giải pháp và **đề xuất** bộ công cụ cho solo creator. Giá và điều khoản đã kiểm tra trên trang chính thức (2026-11-02); các đánh giá chất lượng chưa chạy thử và chưa đo, và mọi lựa chọn chờ owner duyệt (ElevenLabs Starter đã được owner mua, [D-006](../../../Decisions/D-006_use-elevenlabs-starter-for-pilot.md)):
 
 ### 6.1 Dây chuyền sản xuất 6 mắt xích cho ngách AMN-1
 1. **Khâu 1: Khai thác Dữ kiện & Trích xuất Fact chống Hallucination (S0 & S1):**
    - *Vấn đề:* Báo cáo tai nạn dã ngoại tiếng Trung chứa nhiều tiếng lóng và số liệu thời tiết/độ cao phức tạp; chủ dự án không biết tiếng Trung (Q-006).
-   - *Giải pháp lựa chọn:* **DeepSeek-V3 / R1 API (Fact, SRC-26)**. Đọc hiểu tiếng Trung bản địa xuất sắc (9.8/10), trích xuất chuẩn xác 100% tọa độ GPS, độ cao (3.767m), nhiệt độ rơi (-15°C) và thuật ngữ y khoa (*Hypothermia, Paradoxical Undressing*) thành Bảng Fact-Extraction. Chi phí cực rẻ (~$0.01 – $0.02 / hồ sơ).
+   - *Giải pháp lựa chọn (đề xuất):* **DeepSeek API**. Dùng để dịch và trích xuất thô tiếng Trung; độ chính xác chưa đo, nên mọi con số phải được đối chiếu với nguồn gốc (bài học từ S-1). Giá hiện hành: [Benchmark §3](AI-Tools-Benchmark.md) (Fact, SRC-48).
 2. **Khâu 2: Viết Kịch bản Phim Tài liệu 15–20 phút (S2):**
    - *Vấn đề:* Biến dữ kiện thô thành câu chuyện 3 hồi lôi cuốn khán giả Âu Mỹ với Hook 30s đầu.
-   - *Giải pháp lựa chọn:* **Claude 3.5 Sonnet (Anthropic, Fact, SRC-26)**. Văn phong tài liệu tiếng Anh trầm tĩnh, khách quan, giàu kịch tính (9.9/10), hoàn toàn không bịa đặt số liệu khi được cung cấp Bảng Fact.
+   - *Giải pháp lựa chọn (đề xuất):* **Claude**. Viết kịch bản tiếng Anh từ bảng dữ kiện đã có nguồn; vẫn có thể sai số liệu nên phải đối chiếu lại bảng dữ kiện. Giá hiện hành: [Benchmark §4](AI-Tools-Benchmark.md) (Fact, SRC-49).
 3. **Khâu 3: Thuyết minh Voiceover AI (S3):**
    - *Vấn đề:* Âm sắc uy nghiêm, nhịp điệu chậm rãi (135–150 wpm), đạt chuẩn phát thanh quốc tế (-14 LUFS).
-   - *Giải pháp lựa chọn:* **ElevenLabs (Voice Adam / George / Marcus, Fact, SRC-27)**. Đạt điểm 9.8/10 về độ tự nhiên và khoảng thở kịch tính. Gói Starter ($5 + top-up = ~$15.5/tháng) cho pilot; gói Creator ($22/tháng — 100k ký tự) cho vận hành hàng loạt.
+   - *Giải pháp lựa chọn:* **ElevenLabs (Fact về giá, SRC-27)**. Giọng Adam đã được owner chọn và nghe thử ([D-006](../../../Decisions/D-006_use-elevenlabs-starter-for-pilot.md)). Giá niêm yết: Starter $6/tháng (tháng đầu $1), Creator $22/tháng (tháng đầu $11).
 4. **Khâu 4: Bản đồ Vệ tinh 3D & Sa bàn Độ cao (S3):**
    - *Vấn đề:* Tái hiện cung đường hiểm trở, vực sâu mà không tốn hàng chục giờ dựng Blender và không vi phạm bản quyền.
-   - *Giải pháp lựa chọn:* **Google Earth Studio (Fact, SRC-28)**. Hoàn toàn miễn phí bản quyền phát sóng trên YouTube (chỉ cần hiển thị attribution). Xuất đường bay camera vệ tinh 3D chân thực chỉ trong 30–45 phút qua template. Kết hợp sơ đồ mặt cắt độ cao (Elevation Profile) vẽ trên DaVinci.
+   - *Giải pháp lựa chọn:* **Google Earth Studio (Fact về điều khoản, SRC-28)**. Video giải trí hoặc giáo dục có kiếm tiền không cần xin phép nhưng phải ghi nguồn trên màn hình; cấm dùng để quảng bá hoặc bán sản phẩm; cần xin quyền truy cập. Thời gian 30–45 phút là mục tiêu, chưa đo. Kết hợp sơ đồ mặt cắt độ cao (Elevation Profile) vẽ trên DaVinci.
 5. **Khâu 5: Hình ảnh Minh họa Nghệ thuật Bầu không khí (S3):**
    - *Vấn đề:* Tái hiện không khí bão tuyết, đêm lạnh mà tuyệt đối KHÔNG dùng ảnh chụp báo chí có bản quyền (C1, R-2).
-   - *Giải pháp lựa chọn:* **Midjourney v6 Basic Plan ($10/tháng, Fact, SRC-29)**. Tạo 30–40 ảnh cinematic u tối/video (~120–160 ảnh/tháng). Tùy chọn tiết kiệm: Flux.1 qua SeaArt ($0–$5/tháng).
+   - *Giải pháp lựa chọn:* **Midjourney Basic ($10/tháng, Fact, SRC-29; công cụ chưa được owner duyệt)**. Tạo 30–40 ảnh cinematic u tối/video (~120–160 ảnh/tháng). Tùy chọn tiết kiệm: Flux.1 qua SeaArt ($0–$5/tháng).
 6. **Khâu 6: Dựng phim, Chỉnh màu & Xử lý Âm thanh (S3):**
    - *Vấn đề:* Chuẩn hóa âm thanh -14 LUFS, cân bằng BGM -18dB và chỉnh tone màu tài liệu u tối.
-   - *Giải pháp lựa chọn:* **DaVinci Resolve Free (Blackmagic Design, Fact, SRC-30)**. Đầy đủ tính năng Hollywood, Fairlight âm thanh chuyên nghiệp, $0 chi phí bản quyền.
+   - *Giải pháp lựa chọn:* **DaVinci Resolve Free (Blackmagic Design, Fact, SRC-30)**. Có bản Free ($0). Việc bản Free đủ cho nhu cầu của ta (ví dụ chuẩn -14 LUFS) chưa được kiểm chứng.
 
 ### 6.2 Bảng dự toán ngân sách công cụ hàng tháng (Clarify C2)
 Chi tiết tại [AI-Tools-Benchmark.md](AI-Tools-Benchmark.md):
-- **Phương án A (Lean / Budget Stack — Thử nghiệm Pilot Gate 3):** **~$22.00 / tháng (~550.000 đ/tháng)**.
-- **Phương án B (Standard / Pro Stack — Vận hành Hàng loạt Gate 5):** **~$53.00 / tháng (~1.325.000 đ/tháng)**. (Chỉ chiếm 11%–21% doanh thu khi kênh đạt 50k views/tháng với RPM $5–$9.5).
+- **Phương án A (Lean / Budget Stack — Thử nghiệm Pilot Gate 3):** **~$12,5 / tháng** (ước tính; chỉ ElevenLabs là giá đã kiểm tra, xem Benchmark §9). Bản trước ghi $22.
+- **Phương án B (Standard / Pro Stack — Vận hành Hàng loạt Gate 5):** **~$53 / tháng** (Claude, ElevenLabs, Midjourney là giá đã kiểm tra; DeepSeek là ước tính). Tỷ lệ so với doanh thu chưa tính được vì RPM chưa có nguồn hợp lệ. Cả hai chờ owner duyệt (Q-002).
 
 ---
 
@@ -431,30 +433,32 @@ Chi tiết quy chuẩn tuân thủ chính sách nền tảng xem tại [YouTube-
 | DS-8 | Mô hình Churn & Burn đối mặt với bẫy giữ tiền AdSense (trễ 21–56 ngày) và tỷ lệ chết kênh cao (>85%), khiến con số 200 triệu tháng thứ 3 bất khả thi cho solo creator. | Khẳng định Strategy 1 là lựa chọn khả thi duy nhất bảo toàn danh tính AdSense. | Dữ liệu SRC-12, SRC-16, SRC-17, SRC-18 |
 | DS-9 | Các thể loại vùng xám (18+, tin nhảm giật gân) và độc hại (cứu hộ dàn dựng) dẫn đến bẫy Đô la vàng, mất 90%–98% doanh thu hoặc bị xóa sổ kênh ngay lập tức. | Loại bỏ triệt để các ý tưởng làm nội dung bẩn/vùng xám. | Dữ liệu chính sách SRC-20, SRC-21, SRC-22 |
 | DS-10 | Các ngách Analog Horror thuần phương Tây (5.70) và Speculative Biology (5.55) bị bác bỏ vì cạn nguồn tư liệu đầu vào và hiệu ứng nhờn cảm xúc tâm lý học. | Ngăn chặn bẫy chọn ngách chỉ nhìn vào độ dễ dựng visual mà quên chuỗi cung ứng nguồn (S1). | Phân tích phản biện §2.4 & Ma trận 5 trụ cột §2.6 |
-| DS-11 | Chiến lược 'Chênh lệch thông tin xuyên biên giới' (lấy mỏ tư liệu sinh tồn/kỳ án tiếng Trung xuất khẩu thành Documentary tiếng Anh) đạt điểm cao tuyệt đối: AMN-1 Extreme Survival (9.25) và AMN-2 Dark Asian Investigative (9.00). | Xác lập hướng đi đại dương xanh bền vững cho kênh Global Tier 1. | Ma trận đánh giá 5 trụ cột §2.6 & SRC-11, SRC-23 |
-| DS-12 | Bộ công cụ sản xuất đa phương thức AMN-1 (DeepSeek trích xuất fact + Claude viết script + ElevenLabs voice + Google Earth Studio 3D map + DaVinci Resolve) khả thi trong ngân sách $22–$53/tháng và quỹ thời gian <= 14h/tuần. | Giải quyết bài toán G4 và định hình hạn mức C2; sẵn sàng làm pilot video trong De-risk. | Nghiên cứu benchmark AI-Tools-Benchmark.md & SRC-26 đến SRC-30 |
-| DS-13 | Quy chuẩn chuyển hóa 4 lớp, kỷ luật 3 nguồn tài nguyên sạch và cẩm nang từ khóa dã ngoại bảo đảm an toàn 100% trước rủi ro Reused Content, Zero Copyright Strike và bảo vệ Đô la Xanh. | Hoàn thành rà soát chính sách C5, A1, A2, R-2; sẵn sàng áp dụng vào kịch bản Pilot. | Nghiên cứu YouTube-Policies-Compliance.md, SRC-5, SRC-6, SRC-8, SRC-21 |
+| DS-11 | Chiến lược 'Chênh lệch thông tin xuyên biên giới' (lấy mỏ tư liệu sinh tồn/kỳ án tiếng Trung xuất khẩu thành Documentary tiếng Anh) được người soạn chấm cao nhất trong ma trận chủ quan: AMN-1 (9.25) và AMN-2 (9.00); đây không phải số đo. | Xác lập hướng đi đại dương xanh bền vững cho kênh Global Tier 1. | Ma trận đánh giá 5 trụ cột §2.6 & SRC-11, SRC-23 |
+| DS-12 | Bộ công cụ sản xuất đa phương thức AMN-1 (DeepSeek trích xuất fact + Claude viết script + ElevenLabs voice + Google Earth Studio 3D map + DaVinci Resolve) được đề xuất với chi phí ước tính $12,5–$53/tháng (Benchmark §9, một phần là ước tính) và quỹ thời gian <= 14h/tuần là mục tiêu; chưa được kiểm chứng, chờ số đo ở De-risk (S-4). | Giải quyết bài toán G4 và định hình hạn mức C2; sẵn sàng làm pilot video trong De-risk. | Nghiên cứu benchmark AI-Tools-Benchmark.md & SRC-26 đến SRC-30 |
+| DS-13 | Quy chuẩn chuyển hóa 4 lớp, kỷ luật 3 nguồn tài nguyên sạch và cẩm nang từ khóa dã ngoại nhằm giảm rủi ro Reused Content và Copyright Strike và hỗ trợ giữ Đô la Xanh; không bảo đảm tuyệt đối, kết quả thật chỉ có ở S-5. | Hoàn thành rà soát chính sách C5, A1, A2, R-2; sẵn sàng áp dụng vào kịch bản Pilot. | Nghiên cứu YouTube-Policies-Compliance.md, SRC-5, SRC-6, SRC-8, SRC-21 |
 
 ---
 
 ## Sources
+> Nguồn đánh dấu ⚠️ chưa có link nên mọi dữ kiện dựa trên chúng là Assumption (xem `Docs/README.md` §7).
+
 - **SRC-7:** How YouTube Works, "Recommendations" (Kiểm tra 2026-10-30).
-- **SRC-11:** Dữ liệu khảo sát các kênh YouTube thực tế (Tra Án, Giải Mã Kỳ Án, M档案, Rotten Mango) (Kiểm tra 2026-11-02).
-- **SRC-12:** Dữ liệu đối chiếu RPM YouTube (Việt Nam vs Hoa Kỳ) (Kiểm tra 2026-11-02).
-- **SRC-13:** Dữ liệu phân bổ nhân khẩu học khán giả Asian True Crime & Storytelling (US/UK vs Pan-Asia) (Kiểm tra 2026-11-02).
-- **SRC-14:** Case studies từ cộng đồng creator (`r/NewTubers`, `r/PartneredYoutube`) về timeline và cơ chế Cold Start (Kiểm tra 2026-11-02).
-- **SRC-15:** Báo cáo hậu kỳ (post-mortems) từ cộng đồng creator về các đợt quét Reused Content, Inauthentic Content (Kiểm tra 2026-11-02).
+- **SRC-11:** Dữ liệu khảo sát các kênh YouTube thực tế (Tra Án, Giải Mã Kỳ Án, M档案, Rotten Mango) ⚠️ **chưa có link, chưa kiểm chứng** (Kiểm tra 2026-11-02).
+- **SRC-12:** Dữ liệu đối chiếu RPM YouTube (Việt Nam vs Hoa Kỳ) ⚠️ **chưa có link, chưa kiểm chứng** (Kiểm tra 2026-11-02).
+- **SRC-13:** Dữ liệu phân bổ nhân khẩu học khán giả Asian True Crime & Storytelling (US/UK vs Pan-Asia) ⚠️ **chưa có link, chưa kiểm chứng** (Kiểm tra 2026-11-02).
+- **SRC-14:** Case studies từ cộng đồng creator (`r/NewTubers`, `r/PartneredYoutube`) về timeline và cơ chế Cold Start ⚠️ **chưa có link, chưa kiểm chứng** (Kiểm tra 2026-11-02).
+- **SRC-15:** Báo cáo hậu kỳ (post-mortems) từ cộng đồng creator về các đợt quét Reused Content, Inauthentic Content ⚠️ **chưa có link, chưa kiểm chứng** (Kiểm tra 2026-11-02).
 - **SRC-16:** Google AdSense Terms of Service (§5: Termination, cancellation, and suspension; invalid activity withholding and advertiser refunds) (Kiểm tra 2026-11-02).
-- **SRC-17:** YouTube Help, "Channel terminations & payment withholding policy in YPP" (Kiểm tra 2026-11-02).
-- **SRC-18:** Dữ liệu thị trường MMO: Giá mua kênh BKT, giá tài khoản AdSense ngoại, chi phí proxy/danh tính và tỷ lệ sống sót của kênh re-up (Kiểm tra 2026-11-02).
+- **SRC-17:** YouTube Help, "Channel terminations & payment withholding policy in YPP" ⚠️ **chưa có link, chưa kiểm chứng** (Kiểm tra 2026-11-02).
+- **SRC-18:** Dữ liệu thị trường MMO: Giá mua kênh BKT, giá tài khoản AdSense ngoại, chi phí proxy/danh tính và tỷ lệ sống sót của kênh re-up ⚠️ **chưa có link, chưa kiểm chứng** (Kiểm tra 2026-11-02).
 - **SRC-19:** Google Transparency Report, "YouTube Community Guidelines Enforcement: Channel Removals & Automated Detection" (Kiểm tra 2026-11-02).
-- **SRC-20:** YouTube Community Guidelines, "Animal cruelty policy & Staged rescue enforcement" (Kiểm tra 2026-11-02).
+- **SRC-20:** YouTube Community Guidelines, "Animal cruelty policy & Staged rescue enforcement" ⚠️ **chưa có link, chưa kiểm chứng** (Kiểm tra 2026-11-02).
 - **SRC-21:** YouTube Advertiser-Friendly Content Guidelines, "Sexually suggestive content, adult themes and yellow dollar monetization" (Kiểm tra 2026-11-02).
 - **SRC-22:** YouTube Spam, Deceptive Practices & Scams Policies, "Misleading metadata, clickbait penalty and inauthentic engagement" (Kiểm tra 2026-11-02).
-- **SRC-23:** Dữ liệu thực nghiệm các kênh Sci-Fi Lore & Micro-Niches (Alt Shift X, The Exploring Series, Kane Pixels, Mystery FleshPit) về RPM, Retention và thời gian sản xuất AI (Kiểm tra 2026-11-02).
-- **SRC-24:** Khảo sát thực địa nguồn tư liệu sinh tồn Trung Quốc (`8264.com`, `Zhihu`, Báo cáo tai nạn Ngao Thái, Bạch Ngân, Mai Lý Tuyết Sơn) và kênh đối thủ Global (*Scary Interesting*, *Fatal Breakdown*) (Kiểm tra 2026-11-02).
-- **SRC-25:** Khảo sát thực địa nguồn phóng sự điều tra Trung Quốc (*Jizhou Studio 极昼工作室*, *Sanlian Lifeweek 三联生活周刊*, *剥洋葱*, *脑洞乌托邦*, *M档案*) và kênh đối thủ Global (*Dark Asia with Megan*, *KyotoRobato*) (Kiểm tra 2026-11-02).
-- **SRC-26:** Báo cáo đối chứng thực nghiệm năng lực trích xuất dữ kiện thảm họa của các LLMs (DeepSeek-V3, Claude 3.5 Sonnet, Gemini 1.5 Pro) và bảng giá API chính thức (Kiểm tra 2026-11-02).
+- **SRC-23:** Dữ liệu thực nghiệm các kênh Sci-Fi Lore & Micro-Niches (Alt Shift X, The Exploring Series, Kane Pixels, Mystery FleshPit) về RPM, Retention và thời gian sản xuất AI ⚠️ **chưa có link, chưa kiểm chứng** (Kiểm tra 2026-11-02).
+- **SRC-24:** Khảo sát thực địa nguồn tư liệu sinh tồn Trung Quốc (`8264.com`, `Zhihu`, Báo cáo tai nạn Ngao Thái, Bạch Ngân, Mai Lý Tuyết Sơn) và kênh đối thủ Global (*Scary Interesting*, *Fatal Breakdown*) ⚠️ **chưa có link, chưa kiểm chứng** (Kiểm tra 2026-11-02).
+- **SRC-25:** Khảo sát thực địa nguồn phóng sự điều tra Trung Quốc (*Jizhou Studio 极昼工作室*, *Sanlian Lifeweek 三联生活周刊*, *剥洋葱*, *脑洞乌托邦*, *M档案*) và kênh đối thủ Global (*Dark Asia with Megan*, *KyotoRobato*) ⚠️ **chưa có link, chưa kiểm chứng** (Kiểm tra 2026-11-02).
+- **SRC-26:** Báo cáo đối chứng thực nghiệm năng lực trích xuất dữ kiện thảm họa của các LLMs (DeepSeek-V3, Claude 3.5 Sonnet, Gemini 1.5 Pro) và bảng giá API chính thức ⚠️ **chưa có link, chưa kiểm chứng** (Kiểm tra 2026-11-02).
 - **SRC-27:** ElevenLabs Official Pricing & Commercial License Terms (Starter vs Creator Tier, Voice Library) — https://elevenlabs.io/pricing (Kiểm tra 2026-11-02).
 - **SRC-28:** Google Earth Studio Terms of Service & Broadcast Permissions for YouTube — https://www.google.com/earth/studio/ (Kiểm tra 2026-11-02).
 - **SRC-29:** Midjourney Official Subscription Plans & Commercial Usage (Basic vs Standard) — https://docs.midjourney.com/plans (Kiểm tra 2026-11-02).
