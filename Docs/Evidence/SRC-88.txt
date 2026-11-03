@@ -1,0 +1,431 @@
+URL: https://www.youtube.com/results?hl=en&gl=US&search_query=<query>
+Retrieved: 2026-11-03
+Note: 25 truy vấn cho 6 hướng tiếp cận mới (ngủ, hiện vật bảo tàng, chữ Hán, thành ngữ, truyện chưa dịch, du ký cổ), tối đa 20 kết quả mỗi truy vấn, công cụ .github/scripts/youtube_search.py. Kết quả bị cá nhân hóa.
+Truy vấn:
+boring history for sleep
+Vietnamese legends for sleep
+Chinese folk tales for sleep
+history documentary to fall asleep to ancient China
+sleep story mythology
+museum artifact story explained
+the story behind this museum object
+history of one object documentary
+Met Museum artwork story
+ancient artifact mystery explained
+Chinese character etymology explained
+origin of Chinese characters story
+Hanzi history explained
+Chinese idiom origin story
+chengyu stories explained English
+Vietnamese idioms origin
+Liaozhai strange tales retold English
+Linh Nam chich quai Vietnamese legends
+untranslated Chinese classic stories English
+Vietnamese medieval tales Truyen ky man luc
+old travel accounts of Vietnam 1800s
+what Europeans wrote about China 1700s
+Marco Polo account of China explained
+historical travelogue documentary Asia
+19th century foreigners in Vietnam history
+---
+query	rank	title	length	channel	views	published	id
+boring history for sleep	1	Boring History For Sleep | What BEAUTY STANDARDS Were Like in Medieval Times and more	2:16:49	Sleepless Historian	913,897 views	1y ago	JCaQcYTj_v4
+boring history for sleep	2	Boring History For Sleep | MEDIEVAL Mysteries That Were Just Solved and more	1:50:54	Sleepless Historian	486,246 views	1y ago	YaKJgS1EueM
+boring history for sleep	3	🏛️ Why the Roman Empire Could Not Last Forever 📜😴 | Boring History for Sleep	3:51:52	History Before Sleep	96,570 views	1y ago	N2ap3pcxkpw
+boring history for sleep	4	How Did People Sleep in Medieval Castles Without Freezing to Death | 2 Hours of Relaxing History	2:27:44	Boring History Secrets 	1,544,750 views	1y ago	vMtRXe5eQmM
+boring history for sleep	5	Why Life Was BRUTAL in Wild West Saloons | Boring History For Sleep	2:02:07	Historian Sleepy	21,550 views	1y ago	18FESlYhKG0
+boring history for sleep	6	Boring History For Sleep | Why it Sucked to Be a Medieval Blacksmith and more	2:10:50	Sleepless Historian	639,731 views	1y ago	85KpGaIL5yI
+boring history for sleep	7	Boring History For Sleep | Why it sucked to be a medieval plague survivor	2:07:13	Historian Sleepy	126,435 views	1y ago	wT8HCnBoMUY
+boring history for sleep	8	Boring History For Sleep | What DATING Was Like In Medieval Times and more	2:12:45	Sleepless Historian	873,595 views	1y ago	KD2VVhf25tw
+boring history for sleep	9	What It Was Really Like to Sleep in a Medieval Inn? | Relaxing History for Sleep	2:55:05	Boring History Secrets 	190,991 views	9mo ago	W7BWmn7pt00
+boring history for sleep	10	The WORST Thing About Being Rich in Medieval Times | Boring History For Sleep	2:05:38	Historian Sleepy	127,930 views	1y ago	c7D9P6FeUL4
+boring history for sleep	11	What the Founding Fathers Were REALLY Like | Boring History For Sleep	5:57:30	History & Sleep	10,640 views	1mo ago	lBhCdzWI_7E
+boring history for sleep	12	When Did People Start Smoking Weed and more | Boring History For Sleep	1:48:37	Sleepless Historian	1,129,186 views	1y ago	_Zy_oKn3hBY
+boring history for sleep	13	Boring History For Sleep | Why it SUCKED to be a Cowboy in the Wild West	2:12:56	Historian Sleepy	219,052 views	1y ago	ej5KH1FfaO0
+boring history for sleep	14	Boring History For Sleep | Why You Wouldn't Last a Day in Medieval Times and more	2:07:05	Sleepless Historian	4,335,777 views	1y ago	9jnekLeHz3c
+boring history for sleep	15	What Life Was Like in the Soviet Union.... | Boring History For Sleep	1:50:06	Historian Sleepy	480,550 views	1y ago	g7h3JRn7m8U
+boring history for sleep	16	Secrets of Everyday Life in the Edwardian Era | Boring History For Sleep	5:49:14	History & Sleep	9,543 views	4mo ago	3aPNiXIt1TA
+boring history for sleep	17	Boring History For Sleep | Your Life as a Geisha and more	2:22:39	Sleepless Historian	485,589 views	1y ago	ndPvh4DLWzU
+Vietnamese legends for sleep	1	Vietnamese Sleep Stories | The Legend of the Watermelon & More | 1 Hour	1:26:53	The Folklore Hearth	65 views	1mo ago	mtI5V793_8c
+Vietnamese legends for sleep	2	Whispers of the Ocean: A Calming Vietnamese Legend | Sleep Story	2:00:27	Asian Insomnia Folktales	5 views	2mo ago	u85fdQ3eiuk
+Vietnamese legends for sleep	3	Fall Asleep to the Vietnam's History: 20,000 Years Through the Ages	2:34:41	Ancient Sleep	82 views	1y ago	pNphsR739H4
+Vietnamese legends for sleep	4	Fall Asleep in Ancient Vietnam | Myths, Rain & Mountain Forests	1:32:00	DreamWorld Stories	26 views	2mo ago	XkslUjWMkyw
+Vietnamese legends for sleep	5	Vietnamese Folklore Sleep Stories 🏮 7 Gentle Legends (50 Min)	52:37	Inkwater Tales	5 views	2mo ago	mddunq-SwhY
+Vietnamese legends for sleep	6	Boring History For Sleep | Why You Wouldn't Last a Day in the Vietnam War and more	2:49:27	Forgotten Vietnam	237 views	4mo ago	s6j0DxrchRI
+Vietnamese legends for sleep	7	Learn Vietnamese While Sleeping 8 Hours - ALL Basic Phrases You Need	8:56:26	Learn Vietnamese with VietnamesePod101.com	14,542 views	2y ago	8WQR3Y6XimI
+Vietnamese legends for sleep	8	Vietnamese Fairy Tales: The Legend of the Milky Way	2:57	English Short Stories	930 views	6y ago	n18T3gYiHqA
+Vietnamese legends for sleep	9	Vietnamese Legends for Sleep: Cinderella, Magic Bamboo & Betel Nut Love Story	23:15	Tales That Touch	54 views	1y ago	PETzRy_fARg
+Vietnamese legends for sleep	10	Nguyen Van Bay A Vietnam Sky Legend | Calm Bedtime Story #BedtimeStory#SleepStory#calmvoice	55:04	Vietnamese bedtime stories	17 views	1y ago	Brev1EgDYmI
+Vietnamese legends for sleep	11	Vietnam Sleep Story Journey || Soothing & Relaxing Vibes	41:56	Poetic Stories	119 views	7mo ago	MKlBOqYALcc
+Vietnamese legends for sleep	12	Vietnam War from the North Vietnamese Perspective | war history for sleep	1:46:00	war historian sleepy	29,582 views	11mo ago	fO_LoZZhqBk
+Vietnamese legends for sleep	13	The Hidden Laws of Respect | Vietnamese Folklore, Karma & Ancient Taboos (Sleep Story)	34:08	Whispers of the East	4 views	9mo ago	G8eAX9rB-50
+Vietnamese legends for sleep	14	THE CRYSTAL HEART  Calming Bedtime Story (Vietnamese Tale)	15:01	Relax for a while	31,100 views	6y ago	ofK_HgJ5ACE
+Vietnamese legends for sleep	15	Vietnamese legends for sleeping	40:13	Nguyệt Tâm 	182 views	1y ago	1wkwveGfeoM
+Vietnamese legends for sleep	16	The Vietnam War Explained Slowly and Calmly | Relaxing History for Sleep | No Adverts	2:36:41	Sleepy History Channel	94,430 views	8mo ago	-ASJBiDkIAE
+Vietnamese legends for sleep	17	The Legend of Moon Lady and Cuoi 🌕✨ | Vietnamese Folktale Animated for Kids	4:36	Miu Ji Studio English	4,283 views	1y ago	cX39FvIT530
+Vietnamese legends for sleep	18	Vietnamese Conversation: Learn while you Sleep with 2000 words	4:38:55	Learn Vietnamese with VietnamesePod101.com	64,581 views	5y ago	Yyj0FZZq_CQ
+Vietnamese legends for sleep	19	Ancient Legend Sleep Story: The Young Master's Divine Love | Bedtime Tale	13:15	Sleep Sayer	13 views	1y ago	Ps_EM_QFGWQ
+Chinese folk tales for sleep	1	The Entire Story of Chinese Mythology | Night Time Historian ASMR	3:34:31	The Night Time Historian	9,205 views	1y ago	PMQxEfywjtg
+Chinese folk tales for sleep	2	Fall Asleep To Ancient Chinese Myths: Dragons, Gods & The Water Ghost	6:31:04	Good Knights Sleep	50,934 views	10mo ago	TntjbqfsqYE
+Chinese folk tales for sleep	3	Chinese Fairy Tales Audiobook Collection Bedtime Story In The RAIN	2:45:47	Sleepy Sounds Audiobooks	14,346 views	2y ago	CGU_F-W1MPM
+Chinese folk tales for sleep	4	Fall Asleep to The ENTIRE Story of Ancient China	3:22:35	The Quiet Conquest	45,553 views	1y ago	47TQRsEc9Dk
+Chinese folk tales for sleep	5	Chinese Folk Tale + Brown Noise 😴 "The Fairy Bonze" | 40 Min ASMR Sleep Story, Deep Voice	40:00	ReadMeToSleep	3 views	1mo ago	_HH1TulCvfU
+Chinese folk tales for sleep	6	The Snake in the Wine Cup | 3 Chinese Folktales for Sleep	1:04:03	Lantern Tales & Zen	31 views	3mo ago	-e2yPmOvEH4
+Chinese folk tales for sleep	7	The Chinese Fairy Book 74 Translated Stories from Ancient China Including the story of Ne Zha	9:14:07	Past Reflections New Insights	2,400 views	1y ago	I0nrSM5HRQw
+Chinese folk tales for sleep	8	A Guide to Chinese Folklore | Human Voiced, No Ads	1:04:37	ASMR Historian	35,480 views	1y ago	70iS0i4gCJc
+Chinese folk tales for sleep	9	Chinese Folk Tale + Brown Noise 😴 "Kwang-Jui and the God of the River" | 52 Min ASMR	28:41	ReadMeToSleep	No views	6d ago	BxPMrlCFooU
+Chinese folk tales for sleep	10	Chinese Folk Tale + Brown Noise 😴 "The Mysterious Buddhist Robe" | 40 mins ASMR Sleep Story	40:00	ReadMeToSleep	14 views	1mo ago	yr-3JOh_4bg
+Chinese folk tales for sleep	11	The Midnight Noodle Soup & Silent Game | 3 Chinese Folktales for Sleep	1:04:38	Lantern Tales & Zen	52 views	5mo ago	CwjO9KAT8Tk
+Chinese folk tales for sleep	12	✨ Ye Xian, the Original Cinderella | Chinese Mythology Sleep Story for Deep Sleep ✨	28:33	Bedtime Myths Sleep	2 views	2w ago	q-zXETEduUo
+Chinese folk tales for sleep	13	Chinese Sleep Stories | The Lady of the Moon & More | 1 Hour	1:00:10	The Folklore Hearth	34 views	3w ago	wfAcdF2GOw8
+Chinese folk tales for sleep	14	Korean Fairy Tales Audiobook Collection Adult Bedtime Stories With Gentle RAIN.	5:40:09	Sleepy Sounds Audiobooks	18,919 views	2y ago	12JYriqf5mc
+Chinese folk tales for sleep	15	The Magic Paintbrush (Ancient Chinese Folk Tale) | A Relaxing Illustrated Bedtime Story	17:26	World Story Book	837 views	7mo ago	rugikMwiXrk
+Chinese folk tales for sleep	16	The ENTIRE History of China | History for Sleep	1:59:32	Dreamy History	2,783 views	10mo ago	DSG3DoTcAjo
+Chinese folk tales for sleep	17	Sleep Lore | The Oldest Tales of China: 2,000 Years of Chinese Lore to Sleep To (300 BCE–1679)	1:20:00	Past Your Bedtime Lore	8 views	6d ago	QqIJ2qDDi08
+history documentary to fall asleep to ancient China	1	The ENTIRE History of China | History for Sleep	1:59:32	Dreamy History	2,783 views	10mo ago	DSG3DoTcAjo
+history documentary to fall asleep to ancient China	2	The ENTIRE History of China | Ancient to Modern	3:56:31	Bedtime & Historian 	265,155 views	7mo ago	XTZ3XbmXDpE
+history documentary to fall asleep to ancient China	3	Fall Asleep to The ENTIRE Story of Ancient China	3:22:35	The Quiet Conquest	45,553 views	1y ago	47TQRsEc9Dk
+history documentary to fall asleep to ancient China	4	The ENTIRE Story of the Silk Road | Ancient Trade Routes Across Asia | Ancient History	2:37:01	Bedtime & Historian 	262,094 views	5mo ago	31Fjc0XOPxs
+history documentary to fall asleep to ancient China	5	100 Sleepy Facts About the History of China — Fall Asleep to History — No Adverts	2:33:40	Sleepy History Channel	37,179 views	5mo ago	n_HMjCQMcFg
+history documentary to fall asleep to ancient China	6	Fall Asleep to the ENTIRE Story of the Opium Wars — Trade, Power, and Empire	2:45:19	Bedtime & Historian 	112,789 views	5mo ago	TAQ_ssrCmPU
+history documentary to fall asleep to ancient China	7	The ENTIRE History of China | Ancient to Modern (4K Documentary)	2:50:46	Beginning To Now	1,864,811 views	1y ago	i_G7pd5eHSo
+history documentary to fall asleep to ancient China	8	The ENTIRE Story of the Han Dynasty — China’s Golden Age | Chinese History	2:25:51	Bedtime & Historian 	83,939 views	4mo ago	-DKRmoxzhio
+history documentary to fall asleep to ancient China	9	Boring History For Sleep | Why You Wouldn’t Last a Day in IMPERIAL CHINA and more	2:08:25	Sleepless Historian	212,496 views	1y ago	fMWtcpkKUJ4
+history documentary to fall asleep to ancient China	10	The Most Relaxing Facts About Ancient Technology to Fall Asleep To — 432 hz	2:27:24	Sleepy History Channel	178,760 views	9mo ago	IRO9gH0e6MA
+history documentary to fall asleep to ancient China	11	The Lost Civilization Behind China's Megastructures | Documentary For Sleep	3:38:10	Just About Earth	19,547 views	4mo ago	B8uhvxkAXvI
+history documentary to fall asleep to ancient China	12	9 Hours of Asian History | Fall Asleep and Learn | Human Voiced, No Ads	9:14:04	ASMR Historian	42,912 views	1y ago	edTKeDnSgGA
+history documentary to fall asleep to ancient China	13	Ancient China: The Empire That Deleted Its Own History	3:37:53	Ryuzen | History Erased	1,322 views	1y ago	O0aF-iU1yJY
+history documentary to fall asleep to ancient China	14	The Lost Cities of History | No Adverts	2:35:21	Sleepy History Channel	265,535 views	5mo ago	fLFNOcPyQTU
+history documentary to fall asleep to ancient China	15	*NO ADS* How Opium ACTUALLY Destroyed China's Greatest Empire | Boring History To Sleep	2:21:52	Boring History To Sleep	5,255 views	11mo ago	MhRkXu02OvA
+history documentary to fall asleep to ancient China	16	8+ HOURS Of Ancient Mysteries No One Can Explain	8:02:10	Uncharted Mysteries	180,447 views	4mo ago	HVGv8lNVhuQ
+history documentary to fall asleep to ancient China	17	100 Sleepy Facts About Human Evolution — Fall Asleep to History — No Adverts	2:25:21	Sleepy History Channel	198,393 views	2mo ago	T5cWhdA98Ds
+history documentary to fall asleep to ancient China	18	The ENTIRE History of CHINA [No AI]	32:02	Historically	8,388,205 views	2mo ago	fXuWQg7uJKg
+history documentary to fall asleep to ancient China	19	4+ Hours Of Facts About History's Oldest Civilizations To Fall Asleep To	4:05:38	Odyssey - Ancient History Documentaries	492,474 views	2y ago	nVpRrO-8Olw
+sleep story mythology	1	The ENTIRE Story of Greek Mythology	2:49:38	Dreamoria	6,495,659 views	1y ago	_fxCKCcBVQs
+sleep story mythology	2	Fall Asleep to Greek Myths | Orpheus, Artemis, Apollo & Psyche	9:18:58	Myths For The Night	7,127 views	3mo ago	N9wjzHT6Hak
+sleep story mythology	3	😴Greek Gods will Calm your Nervous system and Make you Sleep: Dreamy Myths of Greek Gods & Goddesses	8:30:34	Get Sleepy	254,875 views	8mo ago	Hp2W76l7gTg
+sleep story mythology	4	Fall Asleep with Greek Mythology | The Complete Story of The 12 Titans	4:12:42	Bedtime History Relaxation	231,600 views	1mo ago	ACnJ8PzuiRg
+sleep story mythology	5	Bedtime Sleep Stories | 💙 9 hrs GREEK MYTHOLOGY Stories Compilation 🔥 | Olympian Gods and Goddesses	9:38:24	Soothing Pod Meditation Affirmations Sleep Stories	151,945 views	1y ago	wfXm2XwxFCA
+sleep story mythology	6	Irish Myths & Legends: Celtic Folklore Collection For Sleep	4:00:15	Good Knights Sleep	104,344 views	1y ago	8p8vdsKr5Us
+sleep story mythology	7	Bedtime Sleep Stories |💙 8 HRS Goddesses around the World Myths Compilation 🔥| Mythology Sleep Story	8:40:57	Soothing Pod Meditation Affirmations Sleep Stories	56,669 views	1y ago	9QikW9Ddbeo
+sleep story mythology	8	Boring Greek Myths For Sleep | Greek Gods Explained and more | 3 Stories	2:22:52	Sleepless Historian	954,624 views	1y ago	KIfUf5bwGGM
+sleep story mythology	9	Fall Asleep to the ENTIRE Story of Hades — Ruler of the Underworld | Greek Mythology for Sleep	3:33:56	Bedtime & Historian 	231,899 views	11mo ago	RHk9Uz1UNNk
+sleep story mythology	10	RAINY Mythology for DEEP SLEEP: Loki and the Dwarves | FALL ASLEEP NOW	4:15:00	Get Sleepy	42,312 views	9mo ago	tGLGNT4Z6l4
+sleep story mythology	11	Bedtime Sleep Stories | 👑 Artemis the Goddess 🏹| Greek Mythology Stories | Sleep Story for Grown Ups	43:45	Soothing Pod Meditation Affirmations Sleep Stories	82,328 views	4y ago	2fmPzCOE47c
+sleep story mythology	12	Bedtime Sleep Stories | 💙 7 HRS Greek Mythology Stories compilation 🔥 | Greek Gods & Goddesses	7:01:01	Soothing Pod Meditation Affirmations Sleep Stories	163,485 views	2y ago	7Ft5CZut2jU
+sleep story mythology	13	Fall Asleep to the ENTIRE Story of Poseidon — Lord of the Sea | Greek Mythology for sleep	2:58:46	Bedtime & Historian 	39,875 views	11mo ago	bRSsFXmTOfw
+sleep story mythology	14	Bedtime Sleep Stories | 💙 7 HRS Greek Mythology Stories Compilation 🔥 | Famous Greek Myths	7:18:21	Soothing Pod Meditation Affirmations Sleep Stories	1,417,729 views	3y ago	xDUv10vFIqA
+sleep story mythology	15	Bedtime Sleep Stories | 💙 6 HRS Greek Mythology Stories Compilation 🔥 | Greek Gods & Goddesses	5:59:50	Soothing Pod Meditation Affirmations Sleep Stories	1,883,071 views	4y ago	By1-wZ9G2QQ
+sleep story mythology	16	No Ads * The Entire Story of Greek Mythology | History for sleep	3:30:05	DriftToSleep	308,135 views	6mo ago	cVfzC6Ds3ZM
+sleep story mythology	17	Norse Mythology for Sleep 😴 Thor and the Cauldron of Hymir | Bedtime Story for Grown Ups	4:00:01	Get Sleepy	24,853 views	5mo ago	g4joQ1sfpBI
+sleep story mythology	18	Bedtime Sleep Stories | 🌙 Nyx The Goddess of Night  🌒| Sleep Story for Grown Ups | Greek mythology	42:57	Soothing Pod Meditation Affirmations Sleep Stories	107,042 views	4y ago	gcKAtx9G9UY
+sleep story mythology	19	Athena | The Most Powerful Goddess of Ancient Greece | Greek Mythology	2:35:23	Bedtime & Historian 	45,922 views	11mo ago	gvYjI7llyQU
+sleep story mythology	20	The ENTIRE Story of Atlantis — The Lost Civilization | Ancient History	2:54:44	Bedtime & Historian 	199,535 views	5mo ago	YKx_cDMqrvs
+museum artifact story explained	1	Dangerous Artifacts Museums Keep Locked Away - Part 2	1:10:09	MostAmazingTop10	74,108 views	9mo ago	1Xarz_X2IIw
+museum artifact story explained	2	Artefacts - History for Kids	1:51	Imaginative Teacher	14,135 views	2y ago	9yYtj2ATkmY
+museum artifact story explained	3	Museum Artifacts Aren't Supposed to Move	39:23	Wartime Stories	293,817 views	6mo ago	QHPd5ttFRgQ
+museum artifact story explained	4	The British Museum is full of stolen artifacts	9:33	Vox	6,736,736 views	6y ago	hoTxiRWrvp8
+museum artifact story explained	5	Dangerous Artifacts Museums Keep Locked Away	43:40	MostAmazingTop10	623,314 views	9mo ago	TPRa7enU3Ug
+museum artifact story explained	6	12 Ancient Artifacts Museums Keep Locked Away From the Public	38:46	Enigma Explained	457 views	7mo ago	fc33C_aWsU0
+museum artifact story explained	7	Artifacts And Antiquity STORY & ALL ENDINGS EXPLAINED	13:47	GamerSault	120,889 views	3y ago	cnzoygGxrbg
+museum artifact story explained	8	Inside the Museum Collection with Seth Paridon and John Parshall	1:19:04	National Museum of the Pacific War	52 views	42 min ago	6ge1lhih1A8
+museum artifact story explained	9	WHAT IS A MUSEUM | Learn about museums | Types of museums | For Kids	3:36	Steleo - Educational Videos for Kids	443,107 views	2y ago	mIJUtMdKMlk
+museum artifact story explained	10	Museum Artifacts Too Dangerous to Put on Display	2:15:58	Most Amazing Elite	842,138 views	2mo ago	XDWGgxHMN5c
+museum artifact story explained	11	Secrets Of The Louvre: The Dark History At The World's Most Famous Museum	47:01	The World History Channel	1,582,638 views	8mo ago	FtYUEzio9Vw
+museum artifact story explained	12	The ENTIRE Legendary Artifact Iceberg Explained	3:59:18	Connor's Curiosities	325,622 views	1y ago	p7AjZtpbY7I
+museum artifact story explained	13	What is an artifact? Object Analysis: Think like a museum professional!	8:15	Washington State Historical Society	10,721 views	6y ago	cDRfoH6ZiEw
+museum artifact story explained	14	Inside Story - Who owns ancient artefacts?	25:06	Al Jazeera English	17,548 views	10y ago	4otyN5n3DSs
+museum artifact story explained	15	Deadliest Artifacts Ever Locked Away in Museums — Too Toxic, Cursed, or Dangerous to Display	27:05	Hidden Truths Uncovered	1,055 views	10mo ago	I23_wC82lWc
+museum artifact story explained	16	10 Ancient Artifacts Museums Refuse To Display (Too Dangerous)	27:11	Oddly Explained	110,967 views	8mo ago	T1diD2vJ8oY
+museum artifact story explained	17	Every Artifact Tells A Story - Museum of the Republic of Vietnam 	6:12	Museum of the Republic of Vietnam	52 views	4mo ago	MNTnEjG5Sts
+museum artifact story explained	18	Top 10 Terrifying Artifacts From Ed And Lorraine Warren's Occult Museum	14:45	MostAmazingTop10	247,972 views	3y ago	rNRbQs7JzNI
+museum artifact story explained	19	$500M Art Heist STILL Unsolved After Decades | History's Greatest Mysteries (Season 4)	10:04	HISTORY	127,711 views	3y ago	HRHR9kytC2Y
+the story behind this museum object	1	The British Museum is full of stolen artifacts	9:33	Vox	6,736,736 views	6y ago	hoTxiRWrvp8
+the story behind this museum object	2	The Dark Secrets Behind The Metropolitan Museum Of Art's Most Famous Exhibits	46:31	Timeline - World History Documentaries	239,279 views	7mo ago	tvTZW_ckBSY
+the story behind this museum object	3	The Most Incredible Treasures in the Natural History Museum's Collection | Our History	2:41:15	Our History	474,819 views	1y ago	l1zpDshG2p0
+the story behind this museum object	4	The Strangest Objects in the Victoria & Albert Museum - An In-Depth Guided Tour	30:07	The Museum Guide	319,607 views	4y ago	yXLNbeLXANE
+the story behind this museum object	5	Mysteries of the Natural History Museum: Hope the Whale, Dinosaurs & Ancient Discoveries	41:48	Our World	1,334,342 views	1y ago	qkNNljDOyeg
+the story behind this museum object	6	The Dark History Behind The Metropolitan Museum Of Art's Most Famous Exhibits	46:31	The World History Channel	120,559 views	7mo ago	vPNC4aUQay8
+the story behind this museum object	7	The History of Museums: Crash Course Art History #3	12:16	CrashCourse	149,408 views	2y ago	hfKymoH9XTc
+the story behind this museum object	8	HORROR & FASCINATION at the Glore Psychiatric Museum | History Traveler Episode 216	29:23	The History Underground	1,271,544 views	4y ago	l5PfaALoE-c
+the story behind this museum object	9	The Most Controversial Objects at the British Museum - Stolen Goods or Finders Keepers?	48:32	The Museum Guide	240,108 views	3y ago	M_8HXihcmUk
+the story behind this museum object	10	Writer Orhan Pamuk Presenting the Museum of Innocence | Louisiana Channel	26:20	Louisiana Channel	89,184 views	1y ago	v3vmCpimA-g
+the story behind this museum object	11	10 Artworks to See at the Louvre Museum | Behind the Masterpiece	17:30	Behind the Masterpiece	2,187,124 views	4y ago	hPge9W1emZI
+the story behind this museum object	12	Inside The Dark History Of The Metropolitan Museum Of Art's Most Infamous Exhibits	46:31	Unearthed History - Archaeology Documentaries	298,301 views	4mo ago	8GymkATYwgw
+the story behind this museum object	13	Secrets Of The Natural History Museum: Britain's Dark And Disturbing History	47:01	Timeline - World History Documentaries	223,005 views	7mo ago	81byEUVt-8Y
+the story behind this museum object	14	Top 10 Terrifying Artifacts From Ed And Lorraine Warren's Occult Museum	14:45	MostAmazingTop10	247,972 views	3y ago	rNRbQs7JzNI
+the story behind this museum object	15	Should the British Museum Return Looted Objects? I The Unfiltered History Tour	1:47	VICE News	128,276 views	4y ago	fM5vFG7gZ2I
+the story behind this museum object	16	Inside the Museum of London - Discover 2,000 Years of Hidden History	43:47	Documentary Vault	6,246 views	2mo ago	3f2NGiBXvhM
+the story behind this museum object	17	Secrets Of The Imperial War Museum: Inside The Vault Of Britain’s Most Iconic Military Artifacts	43:06	The World History Channel	169,518 views	7mo ago	OSJNkovnJtY
+the story behind this museum object	18	Natural History Museum Secrets - Dark Mysteries, Curses and Lost Species	47:01	Doc of the Day	55,926 views	2mo ago	oz3-X0sfwg4
+the story behind this museum object	19	The Strangest Objects in the British Museum - A Guided Museum Tour	30:05	The Museum Guide	170,716 views	4y ago	Ka17aNKyr9c
+history of one object documentary	1	Neil MacGregor: 2600 years of history in one object	19:38	TED	220,774 views	14y ago	QpmsftF2We4
+history of one object documentary	2	JADE AXE - A history of the world in hundred objects - BBC	14:01	History of the World	648 views	11mo ago	BLSFKHOBQbk
+history of one object documentary	3	6 Objects That Changed Everything We Know About Human History | Human | BBC Earth Science	12:05	BBC Earth Science	1,418,902 views	1y ago	g9iebxtZ814
+history of one object documentary	4	STANDARD OF UR - A history of the World in Hundred Objects - BBC	14:22	History of the World	960 views	11mo ago	A4Xr4BQBBeA
+history of one object documentary	5	Linotype | How One Machine Shaped History | The Real OG of Mass Communication	1:16:32	Moconomy	195,592 views	1y ago	HUtJO59eKJ8
+history of one object documentary	6	A History Of The world in 100 Objects   Episode 1   Mummy Of Hornedjitef   Audio Documentary	13:43	CSP 7	27,101 views	8y ago	nbFAi-jj4xE
+history of one object documentary	7	EARLY WRITING TABLET - A history of the world in hundred objects - BBC	13:55	History of the World	243 views	11mo ago	w3BXa4-IS0w
+history of one object documentary	8	The History of the World [Full Audiobook Part 1]	11:41:00	English Audio Books	627,712 views	9y ago	i8_c74eNQDA
+history of one object documentary	9	The Ancient Geometry Hidden Across Europe's Megaliths | Full Documentary	53:57	Get.factual	11,195 views	23h ago	RINPMTu91lc
+history of one object documentary	10	Oumuamua - A mysterious object from another star | DW Documentary	43:17	DW Documentary	541,170 views	5mo ago	nAlCB3fB6W4
+history of one object documentary	11	History of the World in 100 Objects: Chris Tarrant on the Brindley Lock. Part One.	15:12	thestudiostratford	4,607 views	16y ago	25AYozES6WA
+history of one object documentary	12	Terrifying Collection of Cursed Objects Hidden in Ohio | The UnXplained (Season 3) | History	7:35	HISTORY	969,516 views	4y ago	oVloeQrw8Ec
+history of one object documentary	13	Extraordinary Objects That Changed Our Understanding of History | Our History	2:23:46	Our History	284,628 views	1y ago	9g-px0xEFX0
+Met Museum artwork story	1	Making The Met | Met Exhibitions	2:01	The Met	25,519 views	6y ago	xAe-g0UASL0
+Met Museum artwork story	2	A World of Art: The Metropolitan Museum of Art	50:36	Great Museums	1,360,250 views	16y ago	PHrmoSlfLD0
+Met Museum artwork story	3	Exhibition Tour–Look Again: European Paintings 1300-1800	33:28	The Met	480,601 views	2y ago	mOiEOs3ZlT8
+Met Museum artwork story	4	Exhibition Tour—Siena: The Rise of Painting, 1300-1350 | Met Exhibitions	18:53	The Met	199,517 views	2y ago	0DUietlAY0c
+Met Museum artwork story	5	Exhibition Tour—Seeing Silence: The Paintings of Helene Schjerfbeck | Met Exhibitions	13:52	The Met	103,230 views	10mo ago	7nF7kwkZ7Ag
+Met Museum artwork story	6	Exhibition Tour—Krasner and Pollock: Past Continuous | Met Exhibitions	23:52	The Met	124,875 views	2w ago	xtCdl-4HDdk
+Met Museum artwork story	7	Reframing the Past: History Painting Now	49:19	The Met	4,656 views	3mo ago	X7-q4IavaUM
+Met Museum artwork story	8	Exhibition Tour—Vertigo of Color: Matisse, Derain, and the Origins of Fauvism | Met Exhibitions	21:06	The Met	427,661 views	2y ago	maRY3SyDzMA
+Met Museum artwork story	9	Metropolitan Cats, 1983—A History of Cats at The Met | From the Vaults	24:23	The Met	55,030 views	6y ago	CwK5ukue0Pw
+Met Museum artwork story	10	The Dark Secrets Behind The Metropolitan Museum Of Art's Most Famous Exhibits	46:31	Timeline - World History Documentaries	239,279 views	7mo ago	tvTZW_ckBSY
+Met Museum artwork story	11	The Dark History Behind The Metropolitan Museum Of Art's Most Famous Exhibits	46:31	The World History Channel	120,559 views	7mo ago	vPNC4aUQay8
+Met Museum artwork story	12	Inside America's Treasure House: The Metropolitan Museum Of Art | Ep 01	59:24	UK History Documentary	5,009 views	4y ago	5F-7wm7pi_s
+Met Museum artwork story	13	Inside the Metropolitan Museum, New York | Museum Secrets 6/22 | Crime Scene TV	44:09	True Story Documentary Channel	117,884 views	1y ago	LcMtgTZ1d6w
+Met Museum artwork story	14	What to See at the Metropolitan Museum of Art | Behind the Masterpiece	13:33	Behind the Masterpiece	224,524 views	3y ago	1tictAyrZLs
+Met Museum artwork story	15	Past Made Present: History Painting from Raphael to Leutze	51:51	The Met	4,565 views	5mo ago	2_rO0YNIwPA
+Met Museum artwork story	16	"Wonder of the Age": Master Painters of India, 1100--1900	1:52:02	The Met	147,934 views	14y ago	V3blZB9XNAE
+Met Museum artwork story	17	The Tudors: Art and Majesty in Renaissance England Virtual Opening | Met Exhibitions	27:40	The Met	227,305 views	4y ago	L5mPQ4rfoF8
+Met Museum artwork story	18	The Metropolitan Museum of Art, NYC – Egyptian Art: 5,000 Years of History -The MET Museum Episode 4	20:43	Travel & Taste Tales	1,920 views	1y ago	Tu5tHeLqbo8
+Met Museum artwork story	19	Revisiting Rembrandt: Case Histories in Connoisseurship	1:09:00	The Met	15,084 views	Streamed 4y ago	XloUrboziGU
+ancient artifact mystery explained	1	10 Historical Artefacts We Don't Understand	31:03	Sideprojects	839,195 views	10mo ago	4Lk9mi2SZ4s
+ancient artifact mystery explained	2	2+ HOURS of Ancient Artifacts Nobody Can Explain	2:15:28	Uncharted Mysteries	39,245 views	2w ago	gMOO4p477IY
+ancient artifact mystery explained	3	The Ancient Mysteries Iceberg Explained	2:21:08	NORTH 02	638,151 views	10d ago	hUFFgqqR87M
+ancient artifact mystery explained	4	The Disturbing Ancient Mysteries Iceberg Explained	54:26	quack doc	208,049 views	7mo ago	WJFb_8bRnIM
+ancient artifact mystery explained	5	Every Mystical Artifact Explained in 17 Minutes	17:11	Brofessor Stein	1,637,992 views	1y ago	HHqxvZ_br4Y
+ancient artifact mystery explained	6	The Archaeology Iceberg Explained	53:59	TREY the Explainer	10,261,455 views	4y ago	1o2fnTNxE_Q
+ancient artifact mystery explained	7	Biggest Ancient Mysteries Solved | The Proof Is Out There | History	45:03	HISTORY	157,736 views	1y ago	j58iiTpu0OM
+ancient artifact mystery explained	8	Every Mysterious Artifact Explained in 15 Minutes	15:14	Brofessor Stein	498,589 views	1y ago	Ky4kt_Gddh4
+ancient artifact mystery explained	9	Every Weird Out-of-Place Artifact Explained in 18 Minutes	18:29	Brofessor Stein	168,643 views	11mo ago	a8AIRY-AMyk
+ancient artifact mystery explained	10	The ENTIRE Legendary Artifact Iceberg Explained	3:59:18	Connor's Curiosities	325,622 views	1y ago	p7AjZtpbY7I
+ancient artifact mystery explained	11	Legendary Artifacts Iceberg Explained	1:26:47	Connor's Curiosities	693,649 views	1y ago	FUHNN2vkGVI
+ancient artifact mystery explained	12	The Out-of-Place Artifacts Iceberg | PART 1	45:54	The Pharaoh Nerd	2,600,857 views	2y ago	763nHegPMg4
+ancient artifact mystery explained	13	Ancient Mysteries Science Can’t Explain | TOP 13 ALIEN ARTIFACTS | Full Documentary	57:05	FilmIsNow Movies	2,403 views	1y ago	X8OBMv5s6g8
+ancient artifact mystery explained	14	The 5,000 Year Old Egyptian Artifacts Scientists Cannot Replicate	30:56	Uncharted Mysteries	172,866 views	1mo ago	euwbqzKJ4_U
+ancient artifact mystery explained	15	3+ Hours Of Unexplained Ancient Mystical Artifacts	3:14:38	Odyssey - Ancient History Documentaries	574,054 views	1y ago	oLN29t_Dua8
+ancient artifact mystery explained	16	5 Ancient Artifacts Scientists Still Can’t Explain	12:23	SciShow	359,881 views	1y ago	qFC35meiQoI
+ancient artifact mystery explained	17	50 Archaeological Mysteries Science Can’t Explain	5:19:23	Uncharted Mysteries	3,043,113 views	1y ago	nK7YeMA6-TU
+ancient artifact mystery explained	18	X-Ray & Analysis of Ancient Artifacts	9:51	joe felz and Parker Edmondson	43,718 views	8mo ago	lRDdLhFBbCc
+ancient artifact mystery explained	19	The Most Mind-Blowing Ancient Artifacts Ever Discovered!! 🤯	11:17	Mystery History	8,997 views	1d ago	BQ01LuYUcVM
+ancient artifact mystery explained	20	25 Ancient Discoveries No One Can Explain	48:25	KirTop Archeology	104,828 views	7mo ago	TdtKiORLybk
+Chinese character etymology explained	1	The secret behind how Chinese characters work - Gina Marie Elia	4:48	TED-Ed	2,053,724 views	2y ago	U0EySK4T2aY
+Chinese character etymology explained	2	"I" or "Me" (我) -- Story Behind Chinese Characters (1/25)	2:43	SunnySunKansas	29,310 views	13y ago	jcrXNAqIeuo
+Chinese character etymology explained	3	Chinese character etymology | Understanding the 辡 phonetic series	16:36	Understanding Chinese Characters	3,041 views	8y ago	WScgyJSkwgo
+Chinese character etymology explained	4	How Chinese characters evolved | The Origin of Chinese characters | EXPLORE MODE	10:15	Explore Mode	492,148 views	7y ago	GpUqqtE2qUo
+Chinese character etymology explained	5	Why Radicals ARE NOT the "Building Blocks of Chinese Characters"	3:20	Outlier Linguistics	17,999 views	6y ago	OIMEjBcookY
+Chinese character etymology explained	6	How Chinese Characters Work	17:01	Mandarin Blueprint	946,366 views	2y ago	NryURgnLdlw
+Chinese character etymology explained	7	Chinese character stroke order rules	6:42	Understanding Chinese Characters	293,086 views	13y ago	8MCnjfws0XQ
+Chinese character etymology explained	8	Etymology of the Chinese character 它 tā "it"	1:06	Learn-chinese.online	1,115 views	3y ago	Wp2HzydnCAw
+Chinese character etymology explained	9	Chinese Characters EXPLAINED	11:37	ABChinese	197,116 views	3y ago	RNtBJMVCQhk
+Chinese character etymology explained	10	The Logic of Hanzi: How "Components" Build Every Chinese Character	7:45	Neo Chinese	806 views	1y ago	2iKLxtl88iw
+Chinese character etymology explained	11	The Building Blocks of Chinese Character (Chinese Radicals 101)	5:19	Skritter	73,629 views	6y ago	F8PF7oyXwt0
+Chinese character etymology explained	12	Etymology of the Chinese character 我 wǒ "I, me"	1:08	Learn-chinese.online	5,174 views	3y ago	ZK0AChf90JY
+Chinese character etymology explained	13	Chinese Word Logic Explained in 10 Minutes	9:56	Grace Mandarin Chinese	48,188 views	1y ago	Lk-B-x4Z_J0
+Chinese character etymology explained	14	Learn Chinese Characters Like You're Cheating - 10 Most Common Radicals Explained	7:00	Offbeat Mandarin	20,365 views	1y ago	XEUs5tVbx0E
+Chinese character etymology explained	15	Etymology of the Chinese character 你 nǐ "you"	1:16	Learn-chinese.online	4,711 views	3y ago	M4UkVHGxDYc
+Chinese character etymology explained	16	Chinese Character Lesson 02: The Origin & Practice of 牛, 开 | Learn Chinese Characters_Course Level 1	5:02	Learn Chinese with Litao	230,379 views	8y ago	A_-RVnm7WR4
+Chinese character etymology explained	17	What are Chinese, Mandarin, Character & Pinyin? | Chinese Language Introduction	4:27	Learn Chinese with Litao	161,344 views	13y ago	zO6tL0MZN6Q
+Chinese character etymology explained	18	The ONE Secret to Reading 90% of Chinese Characters	11:24	Canto to Mando	78,487 views	2y ago	I__OEvzUfHc
+origin of Chinese characters story	1	How Chinese characters evolved | The Origin of Chinese characters | EXPLORE MODE	10:15	Explore Mode	492,148 views	7y ago	GpUqqtE2qUo
+origin of Chinese characters story	2	The Origin of Chinese Characters 汉字起源	1:36	Charlotte Chinese Story Time	42,499 views	10y ago	b7C5oYE8nk8
+origin of Chinese characters story	3	36 Chinese characters animation | Evolution of Chinese language | Chinese characters history	9:40	Mandarin Meadow	78,964 views	6y ago	5npEndvX0gA
+origin of Chinese characters story	4	How Old Is Mandarin, Really?	14:46	Julesy	55,058 views	2mo ago	n3UZp-GCx9A
+origin of Chinese characters story	5	The complete history of Chinese Characters	16:54	Maruhi Academy・丸秘学園	26,365 views	1y ago	TONyB7XdN6Q
+origin of Chinese characters story	6	The Origin of Chinese Characters with Uncle Hanzi	34:44	China Admissions	1,531 views	5y ago	IfSGcKnk-_k
+origin of Chinese characters story	7	The secret behind how Chinese characters work - Gina Marie Elia	4:48	TED-Ed	2,053,724 views	2y ago	U0EySK4T2aY
+origin of Chinese characters story	8	History of Chinese Characters, Part 1: the Shapes	12:37	Schwar	8,142 views	3y ago	zWYdcmPvEsg
+origin of Chinese characters story	9	9,000 years of Chinese Writing	37:33	Timeless with Fred Snyder	130,712 views	2mo ago	A3bmMBlnso0
+origin of Chinese characters story	10	Episode 01 Origin A - The Story of Chinese Characters	7:17	Chang Zhang	192 views	9y ago	dfpezA4Xg2o
+origin of Chinese characters story	11	The Story Behind Chinese Characters - Learn Chinese Characters with Yoyo Chinese	6:05	Yoyo Chinese	152,409 views	11y ago	buc2q9TqlMk
+origin of Chinese characters story	12	Introduction to Chinese Characters and their History	9:56	Harbin Mandarin	94,860 views	4y ago	9wPZIWcA7Ec
+origin of Chinese characters story	13	Every Chinese Character is actually a Picture -- the Origin of Chinese Characters | Ancient Story	16:37	Ancient China Wisdom	740 views	3y ago	IAhb_zJ7khw
+origin of Chinese characters story	14	🇨🇳The Chinese Language:  A Quick Dive into the History and Evolution	19:22	Zoe.languages	290,306 views	3y ago	FGS55lGaI94
+origin of Chinese characters story	15	How old are Chinese characters?	6:16	The Chinese Alphabet	1,689 views	4y ago	uIUOaVZ0wVw
+origin of Chinese characters story	16	"I" or "Me" (我) -- Story Behind Chinese Characters (1/25)	2:43	SunnySunKansas	29,310 views	13y ago	jcrXNAqIeuo
+origin of Chinese characters story	17	Evolution of Chinese Characters	11:22	ABChinese	157,839 views	3y ago	YPQT10hwTg0
+origin of Chinese characters story	18	Chinese History | The history and origin of Chinese Characters 漢字的歷史及起源	10:47	Historically Accurate 哈歷史	86,821 views	5y ago	PYzvdaTCTXM
+Hanzi history explained	1	How Chinese characters evolved | The Origin of Chinese characters | EXPLORE MODE	10:15	Explore Mode	492,148 views	7y ago	GpUqqtE2qUo
+Hanzi history explained	2	The complete history of Chinese Characters	16:54	Maruhi Academy・丸秘学園	26,365 views	1y ago	TONyB7XdN6Q
+Hanzi history explained	3	Evolution of Chinese Characters	11:22	ABChinese	157,839 views	3y ago	YPQT10hwTg0
+Hanzi history explained	4	How Are Chinese Characters Formed? | 3 Major Types Explained	11:45	Ruby's Chinese	54,193 views	9mo ago	mXxYIuUAFkY
+Hanzi history explained	5	漢字, Kanji, Hanzi, Hanja - How Many Characters are there? - A look at ancient and modern history	22:51	Inkbox	150,908 views	4y ago	3kxgiwJrors
+Hanzi history explained	6	Introduction to Chinese Characters and their History	9:56	Harbin Mandarin	94,860 views	4y ago	9wPZIWcA7Ec
+Hanzi history explained	7	The Chinese Words with Ancient Southeast Asian Origins	14:00	NgonHistoria	16,726 views	9mo ago	wKg_d16HmZo
+Hanzi history explained	8	The history of looking up Chinese characters in dictionaries	25:34	NativLang	46,175 views	11mo ago	EJm7W1EzGj4
+Hanzi history explained	9	Kanji Story - How Japan Overloaded Chinese Characters	6:08	NativLang	1,462,411 views	10y ago	CF3MRMBjd20
+Hanzi history explained	10	Where did Chinese Characters Come From? Hanzi Origin Simply Explained	4:05	Offbeat Mandarin	1,504 views	1y ago	PXi6XJ2VCLw
+Hanzi history explained	11	36 Chinese characters animation | Evolution of Chinese language | Chinese characters history	9:40	Mandarin Meadow	78,975 views	6y ago	5npEndvX0gA
+Hanzi history explained	12	The History of Chinese Characters and Variants	5:26	TDH (The Dragon Historian)	79,793 views	6y ago	dxzWDLqep2w
+Hanzi history explained	13	The secret behind how Chinese characters work - Gina Marie Elia	4:48	TED-Ed	2,053,724 views	2y ago	U0EySK4T2aY
+Hanzi history explained	14	How Chinese Characters Almost Died	20:41	Julesy	212,125 views	1y ago	DZIQFHHw2Ss
+Hanzi history explained	15	The Han Dynasty: Foundation of Chinese Identity	55:45	Our Lìshǐ	484,658 views	6mo ago	OHsE7OcafCM
+Hanzi history explained	16	How Chinese Characters Work	17:01	Mandarin Blueprint	946,366 views	2y ago	NryURgnLdlw
+Hanzi history explained	17	Chinese History | The history and origin of Chinese Characters 漢字的歷史及起源	10:47	Historically Accurate 哈歷史	86,821 views	5y ago	PYzvdaTCTXM
+Hanzi history explained	18	Chinese Characters Are NOT Random — Here's the Logic Behind Hanzi (Ep.1)	10:31	Yan Chinese	175 views	4mo ago	DUJNbHt-USU
+Hanzi history explained	19	Ancient Chinese Characters EXPLAINED	9:51	Learn Chinese Now	28,751 views	1y ago	HtoaFv6Qij0
+Hanzi history explained	20	The Origin of Chinese Characters 汉字起源	1:36	Charlotte Chinese Story Time	42,499 views	10y ago	b7C5oYE8nk8
+Chinese idiom origin story	1	Chinese Idiom Stories #1 | Waiting by the Tree Stump for a Rabbit |守株待兔| Chinese & English Subtitles	4:31	Huggy Pillow Tales 小抱枕说故事	76 views	2mo ago	VjgoHwdTX9k
+Chinese idiom origin story	2	Quick Chinese Idioms Ep15: Ma Ma Hu Hu 马马虎虎	2:01	Quick Chinese Idioms	19,579 views	6y ago	homG89XBg0M
+Chinese idiom origin story	3	班門弄斧 (Swinging an Axe at Lu Ban's Gate) | Chinese Idiom Story | Idioms and Their Origins	2:28	Tales of the Dragon	13 views	2w ago	MYl30dIWD-c
+Chinese idiom origin story	4	Chinese Idiom Story: A Chinese Idiom Story (胸有成竹) | Animated Story - English	2:35	Agnes Kids Bilingual	2 views	3w ago	ddWOvfSuQ3I
+Chinese idiom origin story	5	Chinese Idiom Story: A Chinese Idiom Story (走马观花) | Animated Story - English	2:34	Agnes Kids Bilingual	6 views	3w ago	cgd1SwYDepk
+Chinese idiom origin story	6	Learn Chinese Through Stories | 亡羊补牢 – A Chinese Idiom Story	3:24	LingLing Mandarin	602 views	2w ago	PoZPJmmdMWI
+Chinese idiom origin story	7	守株待兔 (Waiting for a Hare by the Tree Stump) | Chinese Idiom Story | Idioms and Their Origins	2:05	Tales of the Dragon	22 views	4w ago	BHfiAjoMCrc
+Chinese idiom origin story	8	Chinese Idiom Story for Beginners: 酒肉朋友 | Chinese Stories for Language Learners: Elementary Volume 2	4:42	LingLing Mandarin	3,940 views	1y ago	3jW8xssJk44
+Chinese idiom origin story	9	Chinese Idiom Story: A Chinese Idiom Story (一鸣惊人) | Animated Story - English	2:34	Agnes Kids Bilingual	1 view	3w ago	NTU7-7QyLH0
+Chinese idiom origin story	10	Chinese Idiom Story: A Chinese Idiom Story (骑虎难下) | Animated Story - English	2:35	Agnes Kids Bilingual	7 views	3w ago	niowTAbQ40E
+Chinese idiom origin story	11	Chinese Idiom Story: A Chinese Idiom Story (百折不挠) | Animated Story - English	2:35	Agnes Kids Bilingual	6 views	3w ago	6ZazoAMJH7I
+Chinese idiom origin story	12	Chinese Idiom Stories –  Fighting a Battle on Paper  紙上談兵  | Little Chinese Learners	2:30	繁中 Little Chinese Learners [Traditional Chinese]	29 views	3w ago	0OVe2d05AmI
+Chinese idiom origin story	13	A Chinese idiom story. Horse Horse Tiger Tiger.《马马虎虎》	2:18	Dragon Classroom	1,084 views	1y ago	wWdyPibor7Y
+Chinese idiom origin story	14	Chinese Idiom Story: A Chinese Idiom Story (精兵简政) | Animated Story - English	2:26	Agnes Kids Bilingual	3 views	2w ago	l6hS4NmeB9k
+Chinese idiom origin story	15	学中文 | LingoAce Chinese Idiom Story 半途而废 | 成语故事 | 儿童故事 | 动画 |	2:03	LingoAce Global	67,007 views	5y ago	i7iEyqsyLKQ
+Chinese idiom origin story	16	愛屋及烏 (Love the House, Love the Crow) | Chinese Idiom Story | Idioms and Their Origins	2:32	Tales of the Dragon	125 views	1mo ago	iyz09V06xjQ
+Chinese idiom origin story	17	Chinese Idiom Story: A Chinese Idiom Story (名落孙山) | Animated Story - English	2:34	Agnes Kids Bilingual	1 view	3w ago	xioNM2aJ9sQ
+Chinese idiom origin story	18	守株待兔 Explained — The Farmer Who Got Lucky Once | Chinese Idiom Story (Chengyu)	1:45	Luna — Chinese Idiom Tales	180 views	6mo ago	QF6e3Rq4Bw4
+Chinese idiom origin story	19	[ENG 中文 SUB] The Original Story of the Chinese Idiom 酒肉朋友 Bilingual Chinese-English Story Audiobook	4:19	LingLing Mandarin	1,002 views	1y ago	ztfuaMt2vQk
+Chinese idiom origin story	20	[ENG] Chinese Idiom Story 07 - Covering one’s ears to steal a bell (掩耳盗铃)	1:58	Chinese Idioms Stories	171 views	1y ago	MFQWnhS505M
+chengyu stories explained English	1	8 Actually Useful Chinese Idioms (Chengyu)	9:25	Mandarin Blueprint	15,668 views	2y ago	AewkQdOfYLk
+chengyu stories explained English	2	Chengyu Stories with Nico: To Be Well Prepared 高枕无忧 | ChinesePod	2:48	ChinesePod	4,682 views	4y ago	BoeewOP0Zzo
+chengyu stories explained English	3	Learn Chinese Chengyu: Eight Chinese idioms/chengyu (成语) that you can start using TODAY	12:05	ShuoshuoChinese说说中文	114,609 views	6y ago	EjNZ5kjBwnk
+chengyu stories explained English	4	Chengyu Stories with Nico: Admire the Young Generation 后生可畏 | ChinesePod	4:09	ChinesePod	3,930 views	4y ago	S656zgYOyBA
+chengyu stories explained English	5	Chengyu Stories with Nico: A Crowded Place 人山人海 | ChinesePod	3:09	ChinesePod	4,989 views	4y ago	HY0WU1F989E
+chengyu stories explained English	6	Chengyu Stories with Nico: Determination to Succeed 破釜沉舟 | ChinesePod	4:41	ChinesePod	5,961 views	4y ago	MBbE9WQkADs
+chengyu stories explained English	7	Chinese chengyu stories 高山流水 (gao shan liu shui)|HSK 4-6|english & pinyin subtitles	7:19	Rose's mandarin	89 views	1y ago	UD83MheUFWc
+chengyu stories explained English	8	HSK 1-3| 听故事学成语：中国人的古老智慧 | Learn Chinese Idioms Through Stories	21:37	Chinese Daily Podcast	81,663 views	1y ago	bJfVU2uPpAg
+chengyu stories explained English	9	[ENG SUB] 掩耳盗铃 Chinese Short Story Listening | Chinese Idiom Chengyu Stories for Intermediate -	10:40	LingLing Mandarin	4,856 views	5y ago	u0d_j5S_5xE
+chengyu stories explained English	10	English version of Chinese idiom story, bilingual subtitles 愚公移山	1:41	外语那点事	768 views	2y ago	UJYuXhuHFxU
+chengyu stories explained English	11	Chengyu Origins： 有眼不识泰山 yǒu yǎn bù shí tài shān	1:35	The Chairman's Bao	645 views	6y ago	iIO289RWvEc
+chengyu stories explained English	12	Chinese chengyu stories 阳春白雪 (yang chun bai xue)|HSK 4-6|english & pinyin subtitles	5:46	Rose's mandarin	60 views	1y ago	0UyFT9mqyn0
+chengyu stories explained English	13	Chengyu Stories with Nico: Guilty Bird 惊弓之鸟 | ChinesePod	3:16	ChinesePod	7,299 views	4y ago	RhZOaOqQ_oI
+chengyu stories explained English	14	Quick Chinese Idioms Ep15: Ma Ma Hu Hu 马马虎虎	2:01	Quick Chinese Idioms	19,582 views	6y ago	homG89XBg0M
+chengyu stories explained English	15	Common Chinese idioms (Chengyu) for Real-Life Speaking | Learn Chinese	12:47	Everyday Chinese	9,785 views	11mo ago	fuwd9ZmrKRA
+Vietnamese idioms origin	1	The Vietnamese Language	15:59	Langfocus	1,626,918 views	5y ago	vQNud-Ra2Gw
+Vietnamese idioms origin	2	3000 Hours Later: How Good Is Their Vietnamese?	25:11	Evildea | Hyperpolyglamorous	8,381 views	20h ago	AVT6ZFB93og
+Vietnamese idioms origin	3	The Origin of the Vietnamese Language	13:03	Vietnamese Sticker Teacher	941 views	2y ago	kdUQKDxHiMs
+Vietnamese idioms origin	4	History and Origin of Vietnamese Language	3:21	Ganesh H	405 views	10mo ago	9r79DQ1kO0Q
+Vietnamese idioms origin	5	Common Vietnamese Idioms - Part 1 | Learn Vietnamese with TVO	2:50	Tieng Viet Oi - Vietnamese Lessons	5,546 views	9y ago	LtdvS9j2U5Y
+Vietnamese idioms origin	6	How Much of Basic Vietnamese Vocabulary is Borrowed from Chinese?	51:23	NgonHistoria	1,665 views	1y ago	N17B2rr-BYw
+Vietnamese idioms origin	7	About the Vietnamese language	18:51	JuLingo	95,378 views	6mo ago	yaoLxcmh0Y0
+Vietnamese idioms origin	8	Why must you learn Vietnamese idioms and proverbs?!?|Explained by a learner.	2:45	Vietnamese with V4U - Vietnamese Pho You	745 views	5y ago	7K7YM9u3bBo
+Vietnamese idioms origin	9	Scientists Reveal Surprising Genetic Origins of  Vietnamese	18:35	Epic Discovery 	182,590 views	1y ago	GpQXQJunjt8
+Vietnamese idioms origin	10	Most Common Idioms - Part 4 | Learn Vietnamese with TVO	3:40	Tieng Viet Oi - Vietnamese Lessons	1,732 views	6y ago	qSWS-1cpnNo
+Vietnamese idioms origin	11	Basic Vietnamese Words & Phrases You Need to Know	16:03	What The Pho 	698,854 views	2y ago	Fyt6aRmL4b4
+Vietnamese idioms origin	12	Why Vietnam Ditched Chinese Characters	14:45	Julesy	230,441 views	6d ago	2HsdTKO6Mek
+Vietnamese idioms origin	13	Why do Vietnamese use the Latin alphabet?	2:38	Viet Language	26,409 views	6y ago	E-LKoJih6uY
+Liaozhai strange tales retold English	1	Strange Tales of Liao Zhai Then Vs Now - Real Name and Age (2005 Vs 2026)	2:41	Top Chinese 	232 views	4mo ago	udU4vszMR_U
+Liaozhai strange tales retold English	2	Ep.1: The Painted Skin | Chinese Ghost Stories Retold in English	4:09	Tales from the Night Watch	123 views	2w ago	6YMYaCodB6c
+Liaozhai strange tales retold English	3	Strange Tales - LiaoZhai	11:04	Jade Palace 雅珉宮	929 views	5y ago	RCCZ3-9KoVg
+Liaozhai strange tales retold English	4	【Ghost Stories-Liao Zhai】Nian Yang（partⅡ）"念秧2"（English）#Folk Legend #English Learning #Fiction	18:59	 Encountering Chinese 遇見漢語	45 views	2y ago	cYUoiw_pITE
+Liaozhai strange tales retold English	5	Strange Tales of Liao Zhai 12 English sub	44:47	Korean Drama	8,387 views	12y ago	XbeQMgSSGXk
+Liaozhai strange tales retold English	6	Why Strange Tales from a Chinese Studio Is More Than Just Ghost Stories	48:54	Amimisu 	41,985 views	1y ago	eBu9913OttI
+Liaozhai strange tales retold English	7	Strange Tales of Liao Zhai 13 English sub	39:38	Korean Drama	4,679 views	12y ago	-n02fv16-Mk
+untranslated Chinese classic stories English	1	The Chinese Fairy Book 74 Translated Stories from Ancient China Including the story of Ne Zha	9:14:07	Past Reflections New Insights	2,400 views	1y ago	I0nrSM5HRQw
+untranslated Chinese classic stories English	2	Where to Start with Chinese Literature (by Genre) - A Summary and What's New 2019	22:58	The Bookish Land	27,126 views	7y ago	M-JYT2U7zAI
+untranslated Chinese classic stories English	3	Three great Chinese books!	2:10	Lit With Charles	519 views	8mo ago	rDWZjlVpACQ
+untranslated Chinese classic stories English	4	China's 4 Classic Novels Explained | Learn Chinese Now	6:22	Learn Chinese Now	97,421 views	10y ago	MGe0wtjgak0
+untranslated Chinese classic stories English	5	10 Best Chinese Books of All Time (by 10 Greatest Chinese Authors)	14:35	Fiction Beast	42,349 views	4y ago	pln2D9wbrkg
+untranslated Chinese classic stories English	6	11 Outstanding Chinese Novels in Translation	24:19	Willow Talks Books	59,000 views	5y ago	pvXBfc2vLuk
+untranslated Chinese classic stories English	7	The Farmer's Wisdom: A Powerful Chinese Folktale About Perspective | A Moral Story | English - 4k |	3:15	The Wisdom Vault	3,936 views	1y ago	S7KBBGJr4t8
+untranslated Chinese classic stories English	8	Four Classics of Chinese Literature	1:00	Steven's Language Vlog	11,058 views	3y ago	DX-cQ2AJgls
+untranslated Chinese classic stories English	9	Chengyu!  China's Most Popular Sayings, With Stories in Easy Chinese, Pinyin and English	1:25:40	Imagin8 Press	948 views	11mo ago	NOAQWzGTIow
+untranslated Chinese classic stories English	10	Strange Stories From a Chinese Studio, volume 1 by Songling PU Part 1/2 | Full Audio Book	7:05:32	LibriVox Audiobooks	6,952 views	7y ago	mT4Fm7Ip3s0
+untranslated Chinese classic stories English	11	Chinese Lit: Diversify Your Shelf!	21:43	Penguin Platform	2,861 views	5y ago	5EdNssfMyww
+untranslated Chinese classic stories English	12	Chiense Classic Books That Still Slaps☯️ #booktok #booktube #bookrecommendations #bookrecs #chinese	0:20	Aware_Archive	1,460 views	5mo ago	uNgi6cuUprM
+untranslated Chinese classic stories English	13	The Magic Brush |神筆馬良| Chinese Mythology | Fairy Tales in English | Story for kids | Mamdor Baby❤️	4:51	Baby Kimi & friends :Nursery Rhymes & Fairy Tales	56,821 views	4y ago	dsGk17yHc5A
+untranslated Chinese classic stories English	14	Borrowing Light to Read | Kuang Heng’s Story | Chinese Stories for Kids	2:30	Little Bear English Stories	15 views	4w ago	IZir681nCFc
+untranslated Chinese classic stories English	15	《丑小鸭》Chinese Story for Kids | Learn Mandarin with Fairy Tales | The Ugly Duckling	7:16	Exploart 	1,735 views	1y ago	LyrAnDdVqM0
+untranslated Chinese classic stories English	16	The Golden Axe | Cheng Shi’s Story of Honesty | Chinese Story for Kids	4:13	Little Bear English Stories	15 views	3w ago	eGLadmRCMTQ
+untranslated Chinese classic stories English	17	The Monk of Changqing (Chinese Folklore Story) — S1E15 | Strange Tales from a Chinese Studio	8:29	Legends of classical china	2 views	10d ago	4mxIU7D-q14
+untranslated Chinese classic stories English	18	【EN】Books EVERY Chinese Know| A cheater's guide to China's four great classic novels|四大名著|中文字幕	9:25	Teri Talk大杰白话	5,058 views	6y ago	ppYl1eizrQ0
+untranslated Chinese classic stories English	19	The True Story of Ah Q and Other Chinese Classics | Full Audiobook	2:58:07	Peter Rambo Audiobooks	602 views	9mo ago	dSp8pdKaCWI
+untranslated Chinese classic stories English	20	Chinese Short Stories For Beginners | A Look Inside	1:48	LangJourney	3,593 views	5y ago	6pIdZUcehx4
+Vietnamese medieval tales Truyen ky man luc	1	Tóm Tắt Truyền Kỳ Mạn Lục Trong 100 Phút | Tóm Tắt Gọn	1:39:15	Tóm Tắt Gọn	191,149 views	1y ago	Kj0Ty8VDMtg
+Vietnamese medieval tales Truyen ky man luc	2	Vì sao nguyên tác Truyền Kỳ Mạn Lục quá BẠO để đưa lên phim?	12:26	TACA CHANNEL NEW and Đảo Kinh Dị	118,141 views	1mo ago	ifK32fN7f_A
+Vietnamese medieval tales Truyen ky man luc	3	TRUYỀN KỲ MẠN LỤC (NGUYỄN DỮ) AUDIO Trọn Bộ 20 Truyện Trong Truyền Kì Mạn Lục của danh sĩ Nguyễn Dữ	4:57:11	QUYNH HOA RADIO	8,132 views	3y ago	cnKdgI-RUWU
+Vietnamese medieval tales Truyen ky man luc	4	New Anecdotes of the Extraordinary | Nguyen Du | Part 1	1:15:17	Sách của Chip	11,340 views	4y ago	k8mI1yTnp7c
+Vietnamese medieval tales Truyen ky man luc	5	Truyền kỳ Mạn Lục - Tác giả: Nguyễn Dữ - Văn Học Học Đường - Mưa Radio	6:00:54	Mưa Radio	17,820 views	10mo ago	0M5ddhqcg-U
+Vietnamese medieval tales Truyen ky man luc	6	Truyen Ky Man Luc (The Tale of Kieu) by Nguyen Du[ Full Audiobook Free ]	4:12	Book Nova	30 views	1mo ago	Ha1JxWN-83U
+Vietnamese medieval tales Truyen ky man luc	7	Truyen Ky Man Luc: The Story of the Kapok Tree | The World's Best Vietnamese Ghost and Mystery St...	10:01	X story	10,997 views	4y ago	_wiPSGhyi0s
+Vietnamese medieval tales Truyen ky man luc	8	Truyền Kỳ Mạn Lục | Nguyễn Dữ | Chương 12–20 Câu chuyện đối đáp của người tiều phu núi Na	2:10:06	Lái Xe Nghe Truyện	9 views	11d ago	3PLZzwETkiE
+Vietnamese medieval tales Truyen ky man luc	9	Reviewing the Legends Genre – Grade 12 Literature Comprehensive Review | High School Graduation E...	20:42	VietJack THPT Official	5,477 views	1y ago	JPKmhbvphCo
+Vietnamese medieval tales Truyen ky man luc	10	TRUYỀN KỲ MẠN LỤC I Nguyễn Dữ I Giọng đọc: Sách của Chip	4:26:17	Nguyễn Bảo Quốc 	169 views	1y ago	anMvej_gq5U
+old travel accounts of Vietnam 1800s	1	History of Vietnam explained in 8 minutes (All Vietnamese dynasties)	8:10	Epimetheus	2,814,533 views	8y ago	u8R9MtM42P8
+old travel accounts of Vietnam 1800s	2	VIETNAM: 4000 Years Of Culture And Growth | Full Documentary	58:52	GLOBAL DOCUMENTARY - Discovery Travel	532,209 views	10mo ago	YWpOajANenM
+old travel accounts of Vietnam 1800s	3	Inside Vietnamese Culture: 4,000 Years of Tradition and Identity	12:25	Custom Asia Travel	10,185 views	1y ago	M3ic2OZf-sI
+old travel accounts of Vietnam 1800s	4	The ENTIRE History of The Vietnam War | 1862 - 1975 (Documentary)	2:23:37	The Entire History	1,134,206 views	1y ago	KNQuS8GoD0o
+old travel accounts of Vietnam 1800s	5	VIETNAM: The Land That Defeated Every Empire | 4K Travel Documentary	30:15	Andrew Restores History	273 views	4mo ago	lU7zIM3zEDY
+old travel accounts of Vietnam 1800s	6	Exploring Hanoi's Past 🇻🇳 The Unfolding of Vietnam's Rich History Documentary	6:02	Drew Explores	1,748 views	3y ago	BYf6lPwDZm4
+old travel accounts of Vietnam 1800s	7	The Entire History of Vietnam (FULL Documentary)	19:03	Historify	21,302 views	10mo ago	_2K_xAymQWg
+old travel accounts of Vietnam 1800s	8	Vietnam History Documentary | From Ancient Kingdoms to Modern Vietnam	2:27:49	Past Uncovered	6,902 views	1y ago	Eh3Mx5oROB8
+old travel accounts of Vietnam 1800s	9	Travel to Hue - the ancient capital city of Vietnam | Vinny's Travel Story	8:31	Vinny's Travel Story	764 views	2y ago	1iBLOQHwqSQ
+old travel accounts of Vietnam 1800s	10	50 Years After the Vietnam War: What's Left? How Has Vietnam Changed?	9:15	Andy From Vietnam	63 views	2w ago	cTSunHyOejQ
+old travel accounts of Vietnam 1800s	11	Vietnam -Then & now Huê (& Saigon)	32:34	Real Fake Guns	16,059 views	2y ago	L5-9Sscyc8M
+old travel accounts of Vietnam 1800s	12	Vietnam History Travel   Part 1 Saigon	14:48	Real Fake Guns	2,230 views	8mo ago	W7HkZv-u2zE
+old travel accounts of Vietnam 1800s	13	Vietnam Travel Documentary | Amazing Facts & History of Vietnam | ویتنام کی سیر	8:03	Hidden World Urdu	128 views	2mo ago	DKr88jgqJjU
+old travel accounts of Vietnam 1800s	14	French Influence in Hanoi | History of Vietnam [4k], travel Vietnam, vietnam war, vietnamese food	9:03	Vietnam Indulgence	6,551 views	8y ago	9eB-dNrB68Y
+what Europeans wrote about China 1700s	1	How Europe Colonized Parts Of China	12:21	General Knowledge	214,294 views	4y ago	ocTp8auOctA
+what Europeans wrote about China 1700s	2	How China and Europe Save You €1,700 Every Year	13:44	Finance for All	3 views	1y ago	kyIPN3PN0A4
+what Europeans wrote about China 1700s	3	Europe Built a “Kill Switch” for China. Beijing’s Answer Is Brutal	9:32	Ancient Craft	5,170 views	1d ago	HH-tBjI2OWE
+what Europeans wrote about China 1700s	4	China Was Ahead for 700 Years. So Why Did Britain Industrialize First?	29:50	Gribnax	966,335 views	3w ago	WMjwo1CgQCU
+what Europeans wrote about China 1700s	5	How did China's 2,000-year empire collapse?	30:54	Epic History	1,367,763 views	1y ago	TtX5NvP0tF0
+Marco Polo account of China explained	1	Mystery of Marco Polo’s Journey to China - A Prisoner of Kublai Khan? | Marco Polo Documentary	5:41	Explained	20,644 views	6y ago	S8WHoQMSd6M
+Marco Polo account of China explained	2	The Travels of Marco Polo - Summary on a Map	11:00	Geo History	1,706,222 views	4y ago	sjJ381Wd9dI
+Marco Polo account of China explained	3	Did Marco Polo Really Go to China?	10:28	Old World Oddities	461 views	2w ago	xe5zNwN6zzg
+Marco Polo account of China explained	4	Chinese Families Were Raising Dragons? What Marco Polo Witnessed	2:21	MRU INK	4,378 views	3y ago	4YFh88zI-hA
+Marco Polo account of China explained	5	Marco Polo: The World's Greatest Explorer	18:42	Biographics	830,280 views	7y ago	LprAn1nhjzM
+Marco Polo account of China explained	6	Marco Polo and the Travels to China	7:06	about-the-world	374 views	9mo ago	dZ9SZoL8G3U
+Marco Polo account of China explained	7	History-Makers: Marco Polo	10:16	Overly Sarcastic Productions	724,495 views	7y ago	7Rhr6SzloRo
+Marco Polo account of China explained	8	Marco Polo: The Venetian Who Reached Kublai Khan's China	10:09	The Sketch Boards	1 view	1h ago	yyTPK8N0IyI
+Marco Polo account of China explained	9	Marco Polo: Did He Actually Go to China? The Truth Behind the Legend	11:00	The Oriental Orator	241 views	7mo ago	XUvVwyCOMl4
+Marco Polo account of China explained	10	The Travels of Marco Polo	4:57	theOpenBook	265,876 views	8y ago	YzxT57DHMXU
+Marco Polo account of China explained	11	The Incredible Journey of Marco Polo | Children's History Documentary	5:43	Fun Learning Adventure	16,240 views	2y ago	PC8n9o30X7I
+Marco Polo account of China explained	12	Surprising Facts About Marco Polo	12:54	Weird History	232,422 views	4y ago	j1EKtqpeRaQ
+Marco Polo account of China explained	13	The Life Story of Marco Polo in Under 3 Minutes	3:25	ZeroMotion	303,406 views	11y ago	GpLoSEGqw_w
+Marco Polo account of China explained	14	Is the True Story of Marco Polo Buried Under Years of Lies?	3:02	Smithsonian Channel	10,284 views	14y ago	pm9mHAIKo3U
+Marco Polo account of China explained	15	Did Marco Polo Really Reach China?	9:56	Animyth	5 views	2w ago	ZsuIw2xwLs4
+Marco Polo account of China explained	16	Marco Polo: Inside The Court of the Great Kublai Khan	36:23	Dan Snow's History Hit	68,503 views	2mo ago	jxQPV0gfg5k
+Marco Polo account of China explained	17	The Silk Road and Marco Polo || Explained in Short	4:32	Culture in Short	6,088 views	3y ago	afcIYkfufmA
+Marco Polo account of China explained	18	Who Was Marco Polo? 🌍 | The Explorer Who Met Kublai Khan | PastPorts Kids Presents	1:50	PastPorts Kids	2,055 views	1y ago	RTHwrj6bhKU
+Marco Polo account of China explained	19	Marco Polo: The Boy Who Travelled to China | Learn English through story	21:31	Suh Explains	202 views	2w ago	mD7mRrvNcYQ
+historical travelogue documentary Asia	1	Travelogue in Nanjing 1: The ancient capital of six dynasties	25:38	CGTN	50,836 views	11y ago	mzAFZcQ6YyE
+historical travelogue documentary Asia	2	Cambodia, Vietnam, Laos and Indonesia: Christopher Clark's Cultural Itinerary | Full Documentary	50:51	Get.factual	74,484 views	1y ago	VjRC59u2rwc
+historical travelogue documentary Asia	3	Wonders of Asia – Ancient Cities, Hidden Landscapes & Cultural Treasures | Travel Documentary 4K	2:14:08	8K Earth Wonders	3,421 views	5d ago	YImdeGy6BjQ
+historical travelogue documentary Asia	4	Wonders of West Asia – Sacred Sites, Historic Towns & Natural Beauty | Travel Documentary 4K	1:01:00	8K Earth Wonders	741 views	2w ago	tJk0GwkHKf0
+historical travelogue documentary Asia	5	UNSEEN MONGOLIA | A World of Nomads and Endless Horizons	1:02:17	SunKran Travel	1,159 views	3d ago	nQyrdgp2z1o
+historical travelogue documentary Asia	6	China, India, And Japan: The Ancient Origins Of Asia's 3 Superpowers	2:21:23	All Out History - Premium History Documentaries 	190,108 views	1y ago	-ZfidkQiP9A
+historical travelogue documentary Asia	7	From Angkor to Bali: A Journey Through Southeast Asia’s Treasures | Full Documentary	50:44	Get.history	29,681 views	8mo ago	ChHycOZ41VY
+historical travelogue documentary Asia	8	VIETNAM: A Journey Through Temples, Tombs & Ha Long Bay | Documentary (AMP)	52:29	GO Asia	62,840 views	1y ago	LIhOmpilT0o
+historical travelogue documentary Asia	9	WEST ASIA: The Most Dangerous and Hidden Lands on Earth | Travel Documentary	52:08	TRUE HORIZONS	1,352 views	1mo ago	-XbFwTkUlR0
+historical travelogue documentary Asia	10	Wonders of China | The Middle Kingdom's Treasures | Most Amazing Places in China | 4K Travel Guide	1:08:53	Epic Explorations TV	1,280,912 views	1y ago	XFctV94sBUY
+historical travelogue documentary Asia	11	Silk Road: The history behind key global trade region & China's renewed interest - BBC World Service	14:10	BBC World Service	199,426 views	1y ago	pfXc9LTqg-Y
+historical travelogue documentary Asia	12	The Secrets Of The East: Inside The Ancient Empires Of China, India, And Japan	2:21:18	Odyssey - Ancient History Documentaries	48,356 views	4mo ago	rm-0ayeEWiI
+historical travelogue documentary Asia	13	TAJIKISTAN: Mystery of the Roof of Central Asia | 4K Travel Documentary	50:13	TRUE GLOBE	256,733 views	8mo ago	794Xg2RzycI
+historical travelogue documentary Asia	14	TIMOR-LESTE | Why Is This One of Asia’s Least Explored Countries? | 4K Documentary	36:38	Inside Earth Travel	12,733 views	2w ago	IIHCi93aFms
+historical travelogue documentary Asia	15	Journey Through Central Asia - Travel Documentary	47:30	Stef Hoffer	256,857 views	1y ago	cKB6MFhLerM
+historical travelogue documentary Asia	16	Wonders of West Asia: The Ancient World You’ve Never Seen Before | Travel Documentary 4K	3:08:44	Let's Tour 4K	178 views	2w ago	du-1kwDZ8VI
+historical travelogue documentary Asia	17	Wonders of Southeast Asia – Islands, Temples & Timeless Cultural Heritage | Travel Documentary 4K	1:18:14	8K Earth Wonders	485 views	1d ago	5Y5R694XJwA
+historical travelogue documentary Asia	18	ASIA | Hidden Gems of Asia You’ve Never Seen Before | 4K Documentary	49:30	Geography Travel 4K	7,790 views	4mo ago	nrfFJo8V96k
+historical travelogue documentary Asia	19	KAZAKHSTAN: The Forgotten Heart of Central Asia | Travel Documentary	57:14	Nations Uncovered	591,787 views	1y ago	XUNfPCGAUUo
+19th century foreigners in Vietnam history	1	Why the USA and China Both Lost in Vietnam | The Entire History of Vietnam in 38 minutes	37:45	Tiny Explorer	No views	3h ago	InEKl-zlyNU
+19th century foreigners in Vietnam history	2	Vietnam Military History Museum visit  #vietnamwar #hanoi	26:33	Loffee Green's Bucket List 	52 views	3w ago	t5oo2Mp67XQ
+19th century foreigners in Vietnam history	3	The Entire History of Vietnam (FULL Documentary)	19:03	Historify	21,302 views	10mo ago	_2K_xAymQWg
+19th century foreigners in Vietnam history	4	History of Vietnam explained in 8 minutes (All Vietnamese dynasties)	8:10	Epimetheus	2,814,533 views	8y ago	u8R9MtM42P8
+19th century foreigners in Vietnam history	5	French Colonisation - The Vietnam War	1:36	Discovery UK	143,753 views	11y ago	KR8fMlJgkME
+19th century foreigners in Vietnam history	6	Rare Footage of Vietnam During French Colonial Era (AI Restored)	12:14	Revive The Past	19,805 views	10mo ago	UaVKlx8-wA0
+19th century foreigners in Vietnam history	7	The COMPLETE History of Vietnam | 4,000 Years in 45 Minutes	20:31	Pastorama	17 views	11d ago	RFXPvoKsswo
+19th century foreigners in Vietnam history	8	1,088 Years of Defiant VIETNAM History in 19 Minutes	19:43	Drawn History	24 views	4w ago	FpRgCzZPvb8
+19th century foreigners in Vietnam history	9	The ENTIRE History of Vietnam in 19 Minutes	19:55	Empire History	115 views	2w ago	sjFYKWu6KGk
+19th century foreigners in Vietnam history	10	The ENTIRE History of The Vietnam War | 1862 - 1975 (Documentary)	2:23:37	The Entire History	1,134,206 views	1y ago	KNQuS8GoD0o
+19th century foreigners in Vietnam history	11	The ENTIRE History of Vietnam in 16 Minutes	16:35	Focal History 	9 views	16h ago	fJ0zS2G7bbI
+19th century foreigners in Vietnam history	12	VIETNAM: 4000 Years Of Culture And Growth | Full Documentary	58:52	GLOBAL DOCUMENTARY - Discovery Travel	532,209 views	10mo ago	YWpOajANenM
+19th century foreigners in Vietnam history	13	NGUYEN DYNASTY ARMY: The Vietnamese Imperial Soldiers Who Fought the French | History Documentary	1:01:09	Armies Of History	36 views	11d ago	VglQiorMnMo
+19th century foreigners in Vietnam history	14	The VIETNAM WAR, Explained [APUSH Review]	10:13	Heimler's History	103,095 views	7mo ago	P9PO4Fr6w1A
+19th century foreigners in Vietnam history	15	The History of Vietnam (Ancient to Modern) | 2 Hour Relaxing Documentary	2:04:58	Relaxing Asian History	89 views	8mo ago	PPor1JRaWSM
+19th century foreigners in Vietnam history	16	The ENTIRE History of Vietnam in 22 Minutes	22:01	Tony Camargo	50 views	2w ago	CPkgMScTcW8
+19th century foreigners in Vietnam history	17	Vietnam’s Journey_ From Colonialism to Unity! #worldhistory #history | Rangmanch 	4:48	RANGMANCH 	8 views	10mo ago	Ia_qKMyHgPc
+19th century foreigners in Vietnam history	18	Vietnam History of 20,000 Years | Documentary | Facts | Timeline	19:04	Verity Tales	48,013 views	2y ago	VYDjTsvQPSk
+19th century foreigners in Vietnam history	19	Vietnam Explained in 19 Minutes | History, Geography, Culture	19:14	Opentiera	49,519 views	1y ago	wW-3PwDQ_vE
+19th century foreigners in Vietnam history	20	The Vietnam War Explained In 25 Minutes | Vietnam War Documentary	28:36	The Life Guide	14,051,014 views	7y ago	7tNTh6KlXXU

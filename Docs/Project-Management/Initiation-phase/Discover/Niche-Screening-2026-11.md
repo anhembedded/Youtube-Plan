@@ -1,6 +1,6 @@
 # Sàng lọc sơ bộ 4 hướng ngách mới (2026-11-03)
 
-**Phiên bản:** 0.2 (thêm hai hướng Việt Nam) · **Task:** [TASK-002](../../../../Tasks/backlog/TASK-002_screen-four-niche-directions.md), [TASK-003](../../../../Tasks/backlog/TASK-003_screen-vietnamese-directions.md) · **Khung:** [Discover §2](Discover.md) (ma trận 5 trụ cột, TR-1 đến TR-5, ba bẫy hệ thống)
+**Phiên bản:** 0.3 (thêm hai hướng Việt Nam; thêm 6 cách tiếp cận mới thời AI, §2.7) · **Task:** [TASK-002](../../../../Tasks/backlog/TASK-002_screen-four-niche-directions.md), [TASK-003](../../../../Tasks/backlog/TASK-003_screen-vietnamese-directions.md), [TASK-004](../../../../Tasks/backlog/TASK-004_screen-ai-era-approaches.md) · **Khung:** [Discover §2](Discover.md) (ma trận 5 trụ cột, TR-1 đến TR-5, ba bẫy hệ thống)
 
 ## At a glance
 | | |
@@ -76,7 +76,35 @@ So sánh để đọc: ở ngách lịch sử, 58% video dài dưới 1.000 lư�
 - **Điểm trừ:** hình nhân vật cần hình minh họa (công cụ ảnh AI cần owner duyệt, hoặc nguồn ảnh miền công cộng Việt Nam chưa khảo sát); nhu cầu tiếng Anh có thể nhỏ; đổi phạm vi từ truyện Trung Quốc sang Việt Nam là việc owner quyết.
 - **Kết luận sơ bộ:** lợi thế của owner rõ nhất trong các hướng đã xét; nguồn cung tiếng Anh mỏng; nhu cầu chưa đo theo truyện cụ thể.
 
+### 2.7 Thời AI sinh thêm gì: 6 cách tiếp cận mới (owner hỏi 2026-11-03)
+**Bối cảnh có nguồn:**
+- Kapwing (11/2025) tạo một tài khoản YouTube mới và đếm 500 video Shorts đầu tiên trong feed: 104 video (21%) do AI tạo (Fact, SRC-89). Đây là feed Shorts, không phải video dài.
+- 404 Media mô tả làn sóng video "Boring History for Sleep" do AI làm: một video dài 2 giờ có 2,3 triệu lượt xem, giọng AI bị lỗi giữa chừng, kèm nhiều kênh tương tự như Sleepless Historian (Fact, SRC-90). Nhà sử học phê phán vì các video này lặp lại kiến thức trên mạng và đơn giản hóa quá khứ.
+- Chính sách: nội dung lặp lại, rập khuôn, "minimal variation across videos" là không nguyên bản (Fact, SRC-5).
+
+**Đo (SRC-88):** 25 truy vấn tiếng Anh cho 6 cách tiếp cận.
+
+| Mã | Cách tiếp cận | Video dài | Trung vị lượt xem | Từ 100.000 | Từ 1 giờ |
+| :--- | :--- | :-: | :-: | :-: | :-: |
+| N1 | Video dài để ngủ (lịch sử, truyện) | 90 | 45.738 | 37 | 74 |
+| N2 | Câu chuyện của một hiện vật bảo tàng | 80 | 197.554 | 57 | 16 |
+| N3 | Nguồn gốc chữ Hán | 27 | 86.821 | 13 | 0 |
+| N4 | Nguồn gốc thành ngữ (Trung, Việt) | 12 | 88.520 | 5 | 0 |
+| N5 | Kể lần đầu bằng tiếng Anh truyện cổ chưa dịch | 22 | 7.542 | 2 | 10 |
+| N6 | Châu Á qua du ký cổ của người nước ngoài | 57 | 21.302 | 19 | 13 |
+
+**Đọc từng cách:**
+- **N1 Video dài để ngủ:** đây là định dạng lớn lên cùng AI. Nhu cầu cao, và 74 trên 90 video dài từ 1 giờ: mỗi lượt xem cộng nhiều giờ xem, hợp với ngưỡng 8.000 giờ của AC1. Đông kênh AI và bị phê phán vì sai sử (SRC-90). Ngách trong ngách còn ít người: "Vietnamese legends for sleep" video cao nhất 94.430, "Chinese folk tales for sleep" 50.934. Hình gần như tĩnh và tối, nên chi phí hình thấp nhất trong mọi hướng. Điểm trừ: một video 2 giờ cần lời đọc rất dài; với tỷ lệ của S-2 (11.073 ký tự cho khoảng 13 phút theo D-007, ước tính), 2 giờ là khoảng 100.000 ký tự, tức gói ElevenLabs lớn hơn Starter (ước tính, chưa đo); nguy cơ bị coi là rập khuôn nếu video nào cũng giống nhau.
+- **N2 Hiện vật bảo tàng:** nhu cầu cao nhất (57 trên 80 video dài trên 100.000), các kênh lớn đã có (Great Museums, Behind the Masterpiece, BBC). Góc riêng có thể có: hiện vật Trung Hoa và Việt Nam trong kho CC0 của The Met (SRC-76): hình chính là hiện vật, nguồn là hồ sơ bảo tàng bằng tiếng Anh nên owner kiểm chứng được. Chưa đo nhu cầu của góc này.
+- **N3 Chữ Hán:** kênh học tiếng chiếm chỗ (Mandarin Blueprint); khán giả là người học tiếng Trung; owner không đọc tiếng Trung. Không hợp.
+- **N4 Thành ngữ:** cung mỏng ("Chinese idiom origin story": 0 video dài); truyện ngắn, hợp Shorts hơn video dài. Nguồn là kinh điển Trung Quốc (R-8).
+- **N5 Truyện cổ chưa dịch:** đúng nghĩa "chênh lệch thông tin": *Lĩnh Nam chích quái* không có video dài nào trong kết quả; truyện *Liêu Trai* bằng tiếng Anh cao nhất 41.985. Nhu cầu chưa chứng minh. Hợp với hướng truyện dân gian Việt Nam (§2.6).
+- **N6 Du ký cổ:** nhu cầu có (video về người nước ngoài ở Việt Nam thế kỷ 19 có 14 triệu lượt; Marco Polo 1,7 triệu); nguồn là sách du ký cũ bằng tiếng Anh hoặc tiếng Pháp đã vào miền công cộng, owner đọc được tiếng Anh; hình là tranh khắc cũ (miền công cộng, cần kiểm từng nguồn). Đối thủ là kênh lịch sử chung.
+
+**Cách ghép có vẻ hợp nhất với dự án (giả thuyết, chưa đo):** định dạng mà thời AI làm lớn (N1, video dài để ngủ) cộng nguồn kiểm chứng được, thứ kênh AI hàng loạt thiếu, cộng lợi thế đọc tiếng Việt của owner. Ví dụ: truyền thuyết và truyện cổ Việt Nam kể lại cho người lớn để nghe trước khi ngủ, mỗi truyện có nguồn. Cách khác: N6 (Việt Nam và Trung Hoa qua du ký cổ) vì nguồn tiếng Anh owner tự đọc được.
+
 ## 3. Kết luận sơ bộ
+- **Cách tiếp cận mới (§2.7):** N1 (video dài để ngủ) ghép với truyện Việt Nam (§2.6) và N6 (du ký cổ) là hai giả thuyết đáng đo kỹ nhất; N2 (hiện vật) cần đo góc Trung Hoa, Việt Nam; N3, N4 yếu.
 0. **Truyện dân gian và văn học Việt Nam bằng tiếng Anh (§2.6):** đứng đầu vì owner đọc được nguồn và nguồn cung tiếng Anh mỏng; cần đo nhu cầu theo từng truyện và rủi ro "made for kids".
 1. **Phật giáo, góc Thiền tông Trung Hoa và văn hóa Phật giáo đại chúng:** hợp nhất với ràng buộc (hình, nguồn, bài học, an toàn người thật) và còn tín hiệu khoảng trống ở góc Trung Hoa. Rủi ro chính là bị trùng với kênh AI chữa lành.
 2. **Hiện tượng mạng Trung Quốc:** nhu cầu lớn nhất và đúng ý ban đầu, nhưng vướng tư liệu bên thứ ba và chính trị.

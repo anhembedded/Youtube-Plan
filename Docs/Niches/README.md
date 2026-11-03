@@ -34,6 +34,12 @@
 | Nội dung về chính AI | Trợ lý, 2026-11-03 | Không khuyên (thay đổi nhanh, cần chuyên môn); chưa đo | — |
 | Video xã hội và trend Việt Nam (react, reup), nhắm Việt kiều | Owner, 2026-11-03 | Không làm react hay reup (bản quyền, C1); kể lại chưa đo | [Sàng lọc §2.5](../Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md) |
 | Truyện dân gian, ngụ ngôn, văn học Việt Nam bằng tiếng Anh | Owner, 2026-11-03 | Sàng lọc: đứng đầu (owner đọc được nguồn, cung tiếng Anh mỏng) | [Sàng lọc §2.6](../Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md) |
+| N1 Video dài để ngủ (lịch sử, truyện) | Trợ lý, 2026-11-03 | Sàng lọc: định dạng lớn lên cùng AI, đông kênh AI; ngách truyện Việt và Trung để ngủ còn ít | [Sàng lọc §2.7](../Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md) |
+| N2 Câu chuyện một hiện vật bảo tàng | Trợ lý, 2026-11-03 | Sàng lọc: nhu cầu cao, kênh lớn có sẵn; góc hiện vật Trung, Việt chưa đo | [Sàng lọc §2.7](../Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md) |
+| N3 Nguồn gốc chữ Hán | Trợ lý, 2026-11-03 | Sàng lọc: không hợp (kênh học tiếng chiếm, owner không đọc tiếng Trung) | [Sàng lọc §2.7](../Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md) |
+| N4 Nguồn gốc thành ngữ | Trợ lý, 2026-11-03 | Sàng lọc: cung mỏng, hợp Shorts hơn | [Sàng lọc §2.7](../Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md) |
+| N5 Kể lần đầu bằng tiếng Anh truyện cổ chưa dịch | Trợ lý, 2026-11-03 | Sàng lọc: cung rất mỏng, nhu cầu chưa chứng minh | [Sàng lọc §2.7](../Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md) |
+| N6 Châu Á qua du ký cổ của người nước ngoài | Trợ lý, 2026-11-03 | Sàng lọc: nhu cầu có, nguồn tiếng Anh miền công cộng | [Sàng lọc §2.7](../Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md) |
 
 ## Quy ước thư mục
 ```text

@@ -63,6 +63,9 @@ Các trang web dùng làm nguồn (`Docs/README.md` §7) được tải về ng�
 | SRC-85 | https://www.youtube.com/results (16 truy vấn) | 200 | .txt | xem đầu tệp |
 | SRC-86 | https://support.google.com/youtube/answer/9528076 | 200 | .txt (HTML bỏ vì lớn, chỉ lưu hash) | 1f071bb217c72fde |
 | SRC-87 | https://en.wikipedia.org/wiki/The_Tale_of_Kieu | 200 | .txt + .html | 52a07d12f447eec0 |
+| SRC-88 | https://www.youtube.com/results (25 truy vấn) | 200 | .txt | xem đầu tệp |
+| SRC-89 | https://www.kapwing.com/blog/ai-slop-report-the-global-rise-of-low-quality-ai-videos/ | 200 | .txt + .html | e41f67872f00c690 |
+| SRC-90 | https://www.404media.co/ai-generated-boring-history-videos-are-flooding-youtube-and-drowning-out-real-history/ | 200 | .txt + .html | c20024a1df44fba4 |
 
 **Không tải được:** SRC-61 (Bigsby, HTTP 403), SRC-63 (Oosterwijk, bị chặn), SRC-16 (AdSense Terms: chỉ có bộ chọn quốc gia), SRC-19 (Transparency Report: chỉ có khung JavaScript), SRC-29 (Midjourney: HTTP 403). Các nguồn này vẫn chỉ là link trong sổ nguồn; xem lại bằng trình duyệt.
 

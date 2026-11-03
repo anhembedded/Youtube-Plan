@@ -203,6 +203,9 @@ Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. R
 | SRC-85 | Kết quả tìm kiếm công khai của YouTube cho 16 truy vấn về truyện dân gian và văn học Việt Nam — https://www.youtube.com/results | Số đo của trợ lý | Đo 2026-11-03; [bản lưu](Evidence/SRC-85.txt) |
 | SRC-86 | YouTube Help, "Determining if your content is made for kids" — https://support.google.com/youtube/answer/9528076 | Chính sách YouTube | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-86.txt) |
 | SRC-87 | Wikipedia "The Tale of Kieu" — https://en.wikipedia.org/wiki/The_Tale_of_Kieu : in 1820, 3.254 câu, dựa trên tiểu thuyết Trung Quốc *Kim Vân Kiều* | Tổng hợp | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-87.txt) |
+| SRC-88 | Kết quả tìm kiếm công khai của YouTube cho 25 truy vấn về 6 cách tiếp cận mới — https://www.youtube.com/results | Số đo của trợ lý | Đo 2026-11-03; [bản lưu](Evidence/SRC-88.txt) |
+| SRC-89 | Kapwing, "AI Slop Report: The Global Rise of Low-Quality AI Videos", 11/2025 — https://www.kapwing.com/blog/ai-slop-report-the-global-rise-of-low-quality-ai-videos/ : 104 trên 500 video Shorts đầu tiên của tài khoản mới do AI tạo | Báo cáo của công ty phần mềm | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-89.txt) |
+| SRC-90 | 404 Media, "AI Generated 'Boring History' Videos Are Flooding YouTube and Drowning Out Real History" — https://www.404media.co/ai-generated-boring-history-videos-are-flooding-youtube-and-drowning-out-real-history/ | Báo | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-90.txt) |
 | SRC-74 | Podcastor, "How to Start a True Crime YouTube Channel" — https://podcastor.ai/blog/how-to-start-a-true-crime-youtube-channel | Hướng dẫn của công ty bán công cụ (Assumption) | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-74.txt); nguồn an toàn hơn và cảnh báo AP, Reuters |
 
 ## 8. Case studies (Hồ sơ tình huống thực chiến)

@@ -24,3 +24,4 @@ Quy định tổ chức công việc (cấu trúc thư mục, quy tắc đặt I
 | [TASK-001](backlog/TASK-001_process-guard.md) | Mọi session đều tuân thủ quy trình; tự động phát hiện vi phạm quy tắc | P1 | ✅ Done (2026-10-30) |
 | [TASK-002](backlog/TASK-002_screen-four-niche-directions.md) | Sàng lọc sơ bộ 4 hướng ngách bằng số đo YouTube | P1 | ✅ Done (2026-11-03) |
 | [TASK-003](backlog/TASK-003_screen-vietnamese-directions.md) | Sàng lọc hai hướng Việt Nam; sổ mọi hướng ngách | P1 | ✅ Done (2026-11-03) |
+| [TASK-004](backlog/TASK-004_screen-ai-era-approaches.md) | Sàng lọc 6 cách tiếp cận mới thời AI | P1 | ✅ Done (2026-11-03) |
