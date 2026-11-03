@@ -38,4 +38,4 @@ Pilot Baiyin không dựng được clip bản đồ CAM-2, CAM-3 vì không xá
 | `Docs/Decisions/D-010_reopen-niche-choice-on-visual-cost.md` | Kết luận giữ hay đổi ngách |
 
 ## 6. Resume
-Đề bài đã soạn. Việc tiếp theo: owner dựng T-A theo đề bài; T-B đã có vụ Hugjiltu, bản dữ kiện và lời đọc ([CR-22_TB_Hugjiltu](../../../../Docs/Project-Management/Initiation-phase/Discover/CR-22_TB_Hugjiltu.md)); owner tạo giọng đọc rồi dựng.
+Đề bài đã soạn. Việc tiếp theo: owner dựng T-A theo đề bài; T-B đã có vụ Hugjiltu, bản dữ kiện và lời đọc ([Facts-and-Script (Hugjiltu)](../../../../Docs/Videos/hugjiltu-1996-2014/Facts-and-Script.md)); owner tạo giọng đọc rồi dựng.

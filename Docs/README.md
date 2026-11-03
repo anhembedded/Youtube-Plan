@@ -23,7 +23,8 @@
 | [AI Tools Benchmark](Project-Management/Initiation-phase/Discover/AI-Tools-Benchmark.md) | 2 Discover | 2.2 Giá đã kiểm tra lại; các đánh giá chất lượng chưa đo |
 | [YouTube Policies Compliance](Project-Management/Initiation-phase/Discover/YouTube-Policies-Compliance.md) | 2 Discover | 1.1 Sửa điều khoản Earth Studio và Midjourney theo nguồn đã đọc |
 | [CR-22 Đề bài đoạn thử 2 phút](Project-Management/Initiation-phase/Discover/CR-22_Visual-Cost-Test.md) | 2 Discover (mở lại, D-010) | 0.1 Đề bài; bảng kết quả để trống |
-| [T-B Vụ Hugjiltu: dữ kiện và lời đọc](Project-Management/Initiation-phase/Discover/CR-22_TB_Hugjiltu.md) | 2 Discover (mở lại, D-010) | 0.1 16 dòng dữ kiện, lời đọc 2 phút; chưa có giọng đọc |
+| [T-B Vụ Hugjiltu: dữ kiện và lời đọc](Videos/hugjiltu-1996-2014/Facts-and-Script.md) | 2 Discover (mở lại, D-010) | 0.1 16 dòng dữ kiện, lời đọc 2 phút; chưa có giọng đọc |
+| [Dự án video (mỗi video một thư mục)](Videos/README.md) | 3 De-risk | Quy ước thư mục; Hugjiltu có dữ kiện, lời đọc và [lời nhắc hình](Videos/hugjiltu-1996-2014/Visual-Prompts.md) |
 | [Evidence (bản lưu các trang nguồn)](Evidence/README.md) | Mọi gate | Bản tải ngày 2026-11-03 của các nguồn có link, kèm hash; chỉ để kiểm chứng |
 | [Case Studies](Case-Studies/CS-001_avoiding-tool-first-thinking-trap.md) | Portfolio / Phỏng vấn | CS-001 & CS-002 Hoàn thành |
 | [De-risk](Project-Management/Initiation-phase/De-risk/De-risk.md) | 3 De-risk | 0.2 In progress |
@@ -177,9 +178,10 @@ Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. R
 | SRC-65 | Butts, Lunt, Freling, Gabriel 2019, bài tổng hợp 41 nghiên cứu về compassion fade, Organizational Behavior and Human Decision Processes — https://experts.arizona.edu/en/publications/helping-one-or-helping-many-a-theoretical-integration-and-meta-an/ | Meta-analysis (abstract page) | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-65.txt) |
 | SRC-66 | Huang và cộng sự, bài tổng hợp ba cấp về niềm tin vào thế giới công bằng và trừng phạt bên thứ ba (r = 0,08) — https://psych.chinaxiv.org/abs/202605.00114?locale=en | Meta-analysis (preprint server) | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-66.txt); không đo đổ lỗi nạn nhân trực tiếp |
 | SRC-68 | YouTube Help, "Use music and sound effects from the Audio Library" — https://support.google.com/youtube/answer/3376882 : nhạc và hiệu ứng tải từ Audio Library dùng được để kiếm tiền trong YPP và không bị Content ID khiếu nại; nhạc Creative Commons phải ghi tác giả trong mô tả | YouTube Help | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-68.txt) |
-| SRC-69 | Tòa án nhân dân tối cao (court.gov.cn), "内蒙古高院再审宣告呼格吉勒图无罪", đăng lại bài *Nhân dân Pháp viện báo* 2014-12-16 — https://www.court.gov.cn/fabu/xiangqing/7111.html | Nguồn chính thức (tòa án) | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-69.txt); cơ sở dữ kiện của [T-B](Project-Management/Initiation-phase/Discover/CR-22_TB_Hugjiltu.md) |
+| SRC-69 | Tòa án nhân dân tối cao (court.gov.cn), "内蒙古高院再审宣告呼格吉勒图无罪", đăng lại bài *Nhân dân Pháp viện báo* 2014-12-16 — https://www.court.gov.cn/fabu/xiangqing/7111.html | Nguồn chính thức (tòa án) | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-69.txt); cơ sở dữ kiện của [T-B](Videos/hugjiltu-1996-2014/Facts-and-Script.md) |
 | SRC-70 | AFP qua Hürriyet Daily News, "Executed Chinese teenager found innocent 18 years on", 2014-12-15 — https://www.hurriyetdailynews.com/executed-chinese-teenager-found-innocent-18-years-on-75633 | Báo quốc tế, độc lập với SRC-69 | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-70.txt) |
 | SRC-71 | Wikipedia "Huugjilt" — https://en.wikipedia.org/wiki/Huugjilt | Tổng hợp, không chính thức | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-71.txt); chỉ để đối chiếu, có chỗ lệch với SRC-69 (ngày sơ thẩm) |
+| SRC-72 | Wikipedia "Hohhot", tọa độ trung tâm thành phố 40,842° N, 111,749° E (nguồn Gaode) — https://en.wikipedia.org/wiki/Hohhot | Tổng hợp, không chính thức | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-72.txt); Assumption, dùng ở cỡ thành phố |
 
 ## 8. Case studies (Hồ sơ tình huống thực chiến)
 Nhật ký các tình huống phân tích đánh đổi chiến lược, quản trị rủi ro chính sách và xử lý bài toán kiến trúc thực tế. Được cấu trúc theo chuẩn STAR (Situation - Task - Action - Result) phục vụ portfolio chuyên môn và phỏng vấn nghề nghiệp (Senior PM / Product Lead).

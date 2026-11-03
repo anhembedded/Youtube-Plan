@@ -19,7 +19,7 @@ AMN-2 và DS-14 (kiểu kênh "án Châu Á") có cùng loại hình ảnh: vụ
 | Mã | Loại hình ảnh | Đại diện cho | Nội dung 2 phút |
 | :--- | :--- | :--- | :--- |
 | T-A | Địa điểm, địa hình, tuyến đường, số liệu hiện trường | AMN-1 | Đoạn lời đã có của pilot Baiyin ([S-2 §6](../De-risk/S2_pilot-script-voice.md)), đề xuất bắt đầu từ Đoạn 03 |
-| T-B | Vụ án, người, tài liệu, dòng thời gian điều tra | AMN-2, DS-14 | Vụ Hugjiltu (Hohhot, 1996 đến 2014), nguồn chính thức SRC-69; bản dữ kiện và lời đọc ở [CR-22_TB_Hugjiltu](CR-22_TB_Hugjiltu.md) |
+| T-B | Vụ án, người, tài liệu, dòng thời gian điều tra | AMN-2, DS-14 | Vụ Hugjiltu (Hohhot, 1996 đến 2014), nguồn chính thức SRC-69; bản dữ kiện và lời đọc ở [Facts-and-Script (Hugjiltu)](../../../Videos/hugjiltu-1996-2014/Facts-and-Script.md) |
 
 ## 2. Quy tắc chung (để hai thử nghiệm so sánh được)
 1. **Cùng độ dài:** lời đọc đã có tệp âm thanh; độ dài đo bằng tệp thật, mục tiêu 2 phút, chấp nhận 1:45 đến 2:15. Với T-A, owner lấy các đoạn liên tiếp (03, 04, 05, 06 tổng cộng 2.241 ký tự là điểm xuất phát), nghe độ dài thật rồi thêm hoặc bớt đoạn.
@@ -31,7 +31,7 @@ AMN-2 và DS-14 (kiểu kênh "án Châu Á") có cùng loại hình ảnh: vụ
 7. **Thứ tự và học hỏi:** lần làm thứ hai thường nhanh hơn vì quen công cụ. Ghi thứ tự và nhớ rằng mỗi thử nghiệm chỉ một lần đo (n = 1).
 
 ## 3. Phần trợ lý đã chuẩn bị cho T-B (không tính vào giờ của owner)
-Đã xong 2026-11-03: vụ Hugjiltu, 16 dòng dữ kiện, lời đọc; xem [CR-22_TB_Hugjiltu](CR-22_TB_Hugjiltu.md). Các bước dưới đây ghi lại cách làm.
+Đã xong 2026-11-03: vụ Hugjiltu, 16 dòng dữ kiện, lời đọc; xem [Facts-and-Script (Hugjiltu)](../../../Videos/hugjiltu-1996-2014/Facts-and-Script.md). Các bước dưới đây ghi lại cách làm.
 1. Tìm một vụ có nguồn công khai chính thức (bản án, báo cáo chính thức hoặc thông cáo của cơ quan). Danh sách vụ trong [AMN-2 §2.2](AMN-2_Dark-Asian-Investigative.md) là chưa kiểm chứng (SRC-25), nên mỗi vụ phải được kiểm tra nguồn trước khi dùng; không tìm được nguồn thì bỏ vụ đó.
 2. Lập bản dữ kiện có F-nn cho 2 phút, mỗi dòng một nguồn, theo khuôn của [S-1](../De-risk/S1_baiyin-fact-freeze.md).
 3. Viết lời tiếng Anh theo TRF, SAF, LEX ([Chính sách YouTube](YouTube-Policies-Compliance.md)) và danh sách L-1 đến L-5; không nêu tên người ngoài những người bản án hoặc báo cáo đã công khai nêu tên, và nêu rõ chỗ nào còn là cáo buộc.

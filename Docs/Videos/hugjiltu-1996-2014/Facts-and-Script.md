@@ -1,6 +1,6 @@
-# T-B — Vụ Hugjiltu (Hohhot, 1996 đến 2014): bản dữ kiện và lời đọc 2 phút
+# Vụ Hugjiltu (Hohhot, 1996 đến 2014): bản dữ kiện và lời đọc 2 phút (thử nghiệm T-B)
 
-**Phiên bản:** 0.1 (2026-11-03) · **Thuộc:** [Đề bài CR-22](CR-22_Visual-Cost-Test.md) §3 · **Task:** [EPIC-001C6](../../../../Tasks/epics/EPIC-001_project-start/incomplete/EPIC-001C6_rescore-niches-visual-cost.md)
+**Phiên bản:** 0.1 (2026-11-03) · **Thuộc:** [Đề bài CR-22](../../Project-Management/Initiation-phase/Discover/CR-22_Visual-Cost-Test.md) §3 · **Task:** [EPIC-001C6](../../../Tasks/epics/EPIC-001_project-start/incomplete/EPIC-001C6_rescore-niches-visual-cost.md)
 
 ## At a glance
 | | |
@@ -10,14 +10,14 @@
 | Nguồn chính | Tòa án nhân dân tối cao đăng bài của *Nhân dân Pháp viện báo* (People's Court Daily) về phán quyết tái thẩm, 2014-12-16 (SRC-69). Nguồn độc lập: AFP qua Hürriyet Daily News (SRC-70) |
 | Chưa làm | Owner chưa tạo giọng đọc; chưa có số đo nào |
 | Giới hạn | Chưa đọc được bản án gốc (chỉ có bài tường thuật chính thức); mốc ngày và lý do lấy từ bài đó |
-| Tiếp theo | Owner tạo giọng đọc, đo độ dài tệp; dựng hình theo §5 và ghi giờ vào bảng của đề bài |
+| Tiếp theo | Owner tạo giọng đọc, đo độ dài tệp; dựng hình theo [Visual-Prompts](Visual-Prompts.md) và ghi giờ vào bảng của đề bài |
 
 ## 1. Vì sao chọn vụ này
-Tiêu chí lấy từ [đề bài §3](CR-22_Visual-Cost-Test.md): có nguồn công khai chính thức, và không lẫn với pilot.
-- **Có nguồn chính thức đọc được:** trang của Tòa án nhân dân tối cao có đủ ngày, số hiệu bản án và ba lý do tuyên vô tội (SRC-69, đã lưu ở [Evidence](../../../Evidence/README.md)).
+Tiêu chí lấy từ [đề bài §3](../../Project-Management/Initiation-phase/Discover/CR-22_Visual-Cost-Test.md): có nguồn công khai chính thức, và không lẫn với pilot.
+- **Có nguồn chính thức đọc được:** trang của Tòa án nhân dân tối cao có đủ ngày, số hiệu bản án và ba lý do tuyên vô tội (SRC-69, đã lưu ở [Evidence](../../Evidence/README.md)).
 - **Khác pilot:** vụ ở Hohhot (Nội Mông), không phải Bạch Ngân. Nếu dùng vụ án Bạch Ngân năm 1988 đến 2002, T-A và T-B cùng một thành phố và có thể dùng chung hình, làm sai phép so sánh.
 - **Chứa đủ loại hình ảnh của ngách án:** dòng thời gian, tài liệu và lý lẽ chứng cứ, địa điểm cỡ thành phố. Không cần ảnh người thật.
-- **Đã loại:** vụ Bạch Ngân 1988 đến 2002 (nguồn chính thức trên court.gov.cn chỉ có bài về phiên xử, không có đoạn tuyên án; phần tuyên án chỉ qua báo đăng lại) và các vụ khác trong [AMN-2 §2.2](AMN-2_Dark-Asian-Investigative.md) (chưa kiểm chứng, SRC-25).
+- **Đã loại:** vụ Bạch Ngân 1988 đến 2002 (nguồn chính thức trên court.gov.cn chỉ có bài về phiên xử, không có đoạn tuyên án; phần tuyên án chỉ qua báo đăng lại) và các vụ khác trong [AMN-2 §2.2](../../Project-Management/Initiation-phase/Discover/AMN-2_Dark-Asian-Investigative.md) (chưa kiểm chứng, SRC-25).
 
 ## 2. Nguồn
 | Mã | Nguồn | Vai trò |
@@ -27,7 +27,7 @@ Tiêu chí lấy từ [đề bài §3](CR-22_Visual-Cost-Test.md): có nguồn c
 | SRC-71 | Wikipedia "Huugjilt" | Chỉ để đối chiếu và ghi chỗ lệch |
 
 ## 3. Bảng dữ kiện
-Nhãn: **Fact** = bài chính thức nói rõ; **Fact (2 nguồn)** = có thêm nguồn độc lập; **Assumption** = chỉ có ở nguồn không chính thức. ID tiếp nối [S-1 v3](../De-risk/S1_baiyin-fact-freeze.md) (F-60).
+Nhãn: **Fact** = bài chính thức nói rõ; **Fact (2 nguồn)** = có thêm nguồn độc lập; **Assumption** = chỉ có ở nguồn không chính thức. ID tiếp nối [S-1 v3](../../Project-Management/Initiation-phase/De-risk/S1_baiyin-fact-freeze.md) (F-60).
 
 | ID | Dữ kiện | Nhãn | Nguồn |
 | :--- | :--- | :--- | :--- |
@@ -56,7 +56,7 @@ Nhãn: **Fact** = bài chính thức nói rõ; **Fact (2 nguồn)** = có thêm 
 **Đã tránh:** tên nạn nhân (bài chỉ ghi họ), tên nhân chứng và tên cha mẹ (không cần cho nội dung), mô tả bạo lực chi tiết.
 
 ## 4. Lời đọc (tiếng Anh)
-Đo độ dài bằng tệp âm thanh thật; mục tiêu 2 phút, chấp nhận 1:45 đến 2:15 ([đề bài §2](CR-22_Visual-Cost-Test.md)). Nếu lệch, cắt hoặc thêm cả câu, không đổi dữ kiện.
+Đo độ dài bằng tệp âm thanh thật; mục tiêu 2 phút, chấp nhận 1:45 đến 2:15 ([đề bài §2](../../Project-Management/Initiation-phase/Discover/CR-22_Visual-Cost-Test.md)). Nếu lệch, cắt hoặc thêm cả câu, không đổi dữ kiện.
 
 ```text
 On the night of the ninth of April, 1996, in the city of Hohhot, in northern China, a young woman left a restaurant at about a quarter to eight. At a quarter past nine, she was found in a public women's toilet near a wool mill's dormitories. She did not survive. The autopsy would later give the cause: strangulation.
@@ -93,16 +93,5 @@ Eighteen years and six months after the sentence was carried out, the same court
 - **Từ ngữ (LEX):** không dùng "dead body", "murder", "rape", "gruesome"; dùng "did not survive", "strangulation" theo nguồn. Quét từ khóa kỹ hơn khi làm bước tương tự S-5 §2 nếu ngách này được chọn.
 - **Khai báo hình AI:** thử nghiệm này không dùng hình AI.
 
-## 5. Gợi ý hình cho 2 phút (owner dựng, chỉ ghi lại giờ thật)
-Không ảnh người thật, không ảnh báo chí, không trích nguyên văn bản án.
-
-| Đoạn lời | Hình gợi ý (tự tạo) | Cần toạ độ chính xác? |
-| :--- | :--- | :--- |
-| Đêm 9/4/1996 và nhà vệ sinh | Dòng thời gian 19:45 đến 21:15 trên một thanh ngang; Hohhot ở cỡ thành phố (Earth Studio hoặc ảnh chụp bản đồ tự dựng), không ghim điểm | Không (mức thành phố) |
-| Báo án | Thẻ chữ ba bước: vào, quay về gọi đồng nghiệp, báo ở trạm gác | Không |
-| Bản án 17/5 và kháng cáo | Thanh dòng thời gian 9/4, 17/5, 5/6, 10/6 với số ngày | Không |
-| 2014 tái thẩm | Thanh dòng thời gian thứ hai: 19/11/2014, 15/12/2014 | Không |
-| Ba lý do | Ba thẻ chứng cứ, mỗi lý do một thẻ có biểu tượng đơn giản | Không |
-| Câu hỏi cuối | Một thẻ chữ lớn | Không |
-
-Giả thuyết cần kiểm bằng thử nghiệm: hình cỡ thành phố và thẻ tự vẽ đủ cho 2 phút mà không đơn điệu. Ghi thời gian dài nhất một hình đứng yên vào bảng kết quả.
+## 5. Hình ảnh
+Lời nhắc chi tiết cho từng cảnh, thông số Earth Studio cỡ thành phố và hướng dẫn dựng nằm ở [Visual-Prompts](Visual-Prompts.md).
