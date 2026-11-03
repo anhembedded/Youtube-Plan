@@ -4,17 +4,17 @@
 | | |
 | :--- | :--- |
 | Tình trạng | **AMN-1 đã bị bỏ** ([D-011](../Decisions/D-011_drop-amn1-and-reopen-niche-selection.md), lý do: hình ảnh cần toạ độ chính xác). Ứng viên mới là [AMN-4 Chinese History Retold](AMN-4_Chinese-History-Retold/Niche.md) (đã đối chiếu với Discover, chờ owner duyệt); **AMN-2** (ngách án) là phương án dự phòng |
-| Mỗi ngách có | `Niche.md` (nghiên cứu ngách) và `Videos/` (mỗi video một thư mục) |
-| Tài liệu dùng chung cho nhiều ngách | Nằm ở thư mục cổng [Discover](../Project-Management/Initiation-phase/Discover/Discover.md): [CR-22](../Project-Management/Initiation-phase/Discover/CR-22_Visual-Cost-Test.md), [Crime-Niche-Visual-Sourcing](../Project-Management/Initiation-phase/Discover/Crime-Niche-Visual-Sourcing.md), [Niche-Red-Team](../Project-Management/Initiation-phase/Discover/Niche-Red-Team.md) |
+| Mỗi ngách có | thư mục riêng (`Niche.md`, các tài liệu chỉ của ngách đó, `Videos/`) và một epic Discover riêng; đổi ngách không đụng vào ngách khác |
+| Dùng chung cho mọi ngách (không sửa khi đổi ngách) | Khung và tiêu chí ở thư mục cổng [Discover](../Project-Management/Initiation-phase/Discover/Discover.md): [CR-22](../Project-Management/Initiation-phase/Discover/CR-22_Visual-Cost-Test.md), [Crime-Niche-Visual-Sourcing](AMN-2_Dark-Asian-Investigative/Crime-Niche-Visual-Sourcing.md), [Niche-Red-Team](../Project-Management/Initiation-phase/Discover/Niche-Red-Team.md) |
 
 ## Các ngách
-| Thư mục | Ngách | Trạng thái |
-| :--- | :--- | :--- |
-| [AMN-1_Extreme-Survival](AMN-1_Extreme-Survival/Niche.md) | Thảm họa và sinh tồn cực hạn ở châu Á | **Bị bỏ** (D-011, 2026-11-03); thư mục giữ làm tư liệu |
-| [AMN-2_Dark-Asian-Investigative](AMN-2_Dark-Asian-Investigative/Niche.md) | Hồ sơ vụ án và điều tra ở châu Á | Ứng viên dự phòng; bài thử T-B nằm ở đây, chưa dựng |
-| [AMN-4_Chinese-History-Retold](AMN-4_Chinese-History-Retold/Niche.md) | Lịch sử Trung Quốc kể lại (chính sử, chương chưa có tiếng Anh) | Ứng viên mới, đã đối chiếu với Discover; chưa được chọn, chờ owner duyệt |
-| (chưa có thư mục) | AMN-3 Oriental Rules Horror, Zhihu Drama, MN-1, MN-2, MN-3 | Đã chấm thấp hơn hoặc bị bác ở [Discover §2.6](../Project-Management/Initiation-phase/Discover/Discover.md) |
-| (chưa có thư mục) | Ngách dự phòng kiểu "án Châu Á" (DS-14) | Chưa đủ bằng chứng; xem DS-14 trong Discover |
+| Thư mục | Ngách | Epic Discover | Trạng thái |
+| :--- | :--- | :--- | :--- |
+| [AMN-1_Extreme-Survival](AMN-1_Extreme-Survival/Niche.md) | Thảm họa và sinh tồn cực hạn ở châu Á | EPIC-001 (phần Discover và De-risk cũ) | **Bị bỏ** (D-011, 2026-11-03); thư mục giữ làm tư liệu |
+| [AMN-2_Dark-Asian-Investigative](AMN-2_Dark-Asian-Investigative/Niche.md) | Hồ sơ vụ án và điều tra ở châu Á | Chưa có epic riêng | Ứng viên dự phòng; bài thử T-B ở đây, chưa dựng; tài liệu riêng: [Crime-Niche-Visual-Sourcing](AMN-2_Dark-Asian-Investigative/Crime-Niche-Visual-Sourcing.md) |
+| [AMN-4_Chinese-History-Retold](AMN-4_Chinese-History-Retold/Niche.md) | Lịch sử Trung Quốc kể lại (chính sử, chương chưa có tiếng Anh) | [EPIC-002](../../Tasks/epics/EPIC-002_discover-chinese-history/README.md) | Đang làm Discover; số đo đầu cho thấy ngách đông; chưa được chọn |
+| (chưa có thư mục) | AMN-3 Oriental Rules Horror, Zhihu Drama, MN-1, MN-2, MN-3 | — | Đã chấm thấp hơn hoặc bị bác ở [Discover §2.6](../Project-Management/Initiation-phase/Discover/Discover.md) |
+| (chưa có thư mục) | Ngách dự phòng kiểu "án Châu Á" (DS-14) | — | Chưa đủ bằng chứng; xem DS-14 trong Discover |
 
 ## Quy ước thư mục
 ```text
@@ -25,6 +25,12 @@ Docs/Niches/<mã ngách>_<tên>/
     Visual-Prompts.md           bảng cảnh, lời nhắc hình, hướng dẫn dựng
     Results.md                  (sau này) số đo thật của owner
 ```
+## Khi phải đổi sang ngách khác
+1. **Mỗi ngách ứng viên một thư mục và một epic Discover riêng:** thư mục `Docs/Niches/AMN-n_<tên>/` (mẫu: [niche.md](../../.agents/templates/niche.md)) và `Tasks/epics/EPIC-nnn_discover-<tên>/` (theo mẫu của [EPIC-002](../../Tasks/epics/EPIC-002_discover-chinese-history/README.md)). Epic mới lấy số kế tiếp, không dùng lại số của epic cũ.
+2. **Tài liệu chỉ của một ngách nằm trong thư mục ngách đó,** không nằm ở thư mục cổng. Thư mục cổng ([Discover](../Project-Management/Initiation-phase/Discover/Discover.md)) chỉ giữ khung và tiêu chí dùng chung.
+3. **Số đo dùng lại được:** công cụ ở [.github/scripts](../../.github/scripts) (ví dụ `youtube_search.py`) chạy được với chủ đề của ngách khác; bản lưu ở [Docs/Evidence](../Evidence/README.md) có SRC riêng cho từng đợt đo.
+4. **Bỏ một ngách:** ghi decision record (như [D-011](../Decisions/D-011_drop-amn1-and-reopen-niche-selection.md)), đổi trạng thái trong bảng trên, tạm dừng hoặc hủy epic; không xóa thư mục, vì số đo và bài học vẫn dùng được.
+
 Hồ sơ pilot Bạch Ngân giữ tên cũ của từng tệp (S1 đến S5, Pilot-Brief, Clip-Spec) vì các tài liệu và task gọi chúng theo tên đó. Vật chứng nguồn vẫn ở [Docs/Evidence](../Evidence/README.md), mã SRC ở [sổ nguồn](../README.md); không sao chép sang thư mục video.
 
 ## Video hiện có

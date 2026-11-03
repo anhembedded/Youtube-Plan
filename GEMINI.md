@@ -10,10 +10,10 @@ Welcome to the **YouTube-Plan** workspace. This repository manages the plans, de
 - **Authoritative Docs**: Scope and requirements live in [Clarify](Docs/Project-Management/Initiation-phase/Clarify/Clarify.md) and [Approach](Docs/Project-Management/Initiation-phase/Approach.md).
 
 ## 2. Rules & Customizations
-Detailed project rules and guidelines are maintained in [.agents/rules/](.agents/rules/):
+Detailed project rules and guidelines are maintained in [.agents/rules/](.agents/rules):
 - **Constitution**: [constitution.md](.agents/rules/constitution.md)
 - **Document Rules**: [document-rules.md](.agents/rules/document-rules.md)
 - **AI Glossary**: [ai-glossary.md](.agents/rules/ai-glossary.md)
 - **Project Context**: [project-context.md](.agents/rules/project-context.md)
 
-Workspace skills are available in [.agents/skills/](.agents/skills/).
+Workspace skills are available in [.agents/skills/](.agents/skills).

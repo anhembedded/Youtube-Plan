@@ -25,7 +25,7 @@
 | [CR-22 Đề bài đoạn thử 2 phút](Project-Management/Initiation-phase/Discover/CR-22_Visual-Cost-Test.md) | 2 Discover (mở lại, D-010) | 0.1 Đề bài; bảng kết quả để trống |
 | [T-B Vụ Hugjiltu: dữ kiện và lời đọc](Niches/AMN-2_Dark-Asian-Investigative/Videos/hugjiltu-1996-2014/Facts-and-Script.md) | 2 Discover (mở lại, D-010) | 0.1 16 dòng dữ kiện, lời đọc 2 phút; chưa có giọng đọc |
 | [Ngách và video (mỗi ngách một thư mục)](Niches/README.md) | 2 đến 3 | Hai ngách AMN-1 và AMN-2, mỗi ngách có `Niche.md` và `Videos/`; quy ước thư mục |
-| [Ngách án: nguồn hình và quy tắc C1](Project-Management/Initiation-phase/Discover/Crime-Niche-Visual-Sourcing.md) | 2 Discover (mở lại, D-010) | 0.1 Chính sách đã đọc; thông lệ ngách là Assumption |
+| [Ngách án: nguồn hình và quy tắc C1](Niches/AMN-2_Dark-Asian-Investigative/Crime-Niche-Visual-Sourcing.md) | 2 Discover (mở lại, D-010) | 0.1 Chính sách đã đọc; thông lệ ngách là Assumption |
 | [Phản biện ngách đã chọn (ba câu hỏi bác bỏ)](Project-Management/Initiation-phase/Discover/Niche-Red-Team.md) | 2 Discover (mở lại, D-010) | 0.1 Kiểm tra ba tầng, ma trận, CR-23, CR-24; R-9, R-10 thêm vào Approach |
 | [AMN-4 Chinese History Retold](Niches/AMN-4_Chinese-History-Retold/Niche.md) | 2 Discover (mở lại, D-011) | 0.2 Đối chiếu ma trận 5 trụ cột, TR-1 đến TR-5, ba bẫy hệ thống; chờ owner duyệt |
 | [EPIC-002 Discover ngách lịch sử](../Tasks/epics/EPIC-002_discover-chinese-history/discover/README.md) | 2 Discover (EPIC-002) | 0.1 Độ phủ tiếng Anh 20 chủ đề, quy mô kênh; các mục còn lại đang làm |
