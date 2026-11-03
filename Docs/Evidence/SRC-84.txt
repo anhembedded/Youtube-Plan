@@ -1,0 +1,707 @@
+URL: https://www.youtube.com/results?hl=en&gl=US&search_query=<query> (trang kết quả tìm kiếm công khai của YouTube)
+Retrieved: 2026-11-03
+Note: sàng lọc sơ bộ 4 hướng ngách, 10 truy vấn mỗi hướng (danh sách ở dưới), tối đa 20 kết quả mỗi truy vấn, chạy bằng .github/scripts/youtube_search.py. Truy vấn "is this viral video real" trả 0 kết quả ở cả hai lần chạy. Kết quả bị cá nhân hóa và ưu tiên video phổ biến với truy vấn chung, nên không so sánh trực tiếp được với SRC-81 (truy vấn theo sự kiện cụ thể).
+Truy vấn (theo thứ tự: Phật giáo 1-10, kiểm chứng tin 11-20, dữ liệu tò mò 21-30, mạng Trung Quốc 31-40):
+Buddhism vs Stoicism
+Zen koan explained
+Buddhism and Christianity compared
+what is nirvana explained
+karma in Buddhism explained
+Huineng Platform Sutra story
+Chan Buddhism history China
+Buddhism and quantum physics
+Bodhidharma story
+Buddhism vs Taoism differences
+AI generated fake video debunked
+viral video fake explained
+fake historical photos debunked
+deepfake debunked
+viral health myth debunked
+AI fake animal video
+is this viral video real
+debunking viral internet myths
+AI misinformation explained
+fact check viral claim
+how many people have ever lived
+most googled questions analysis
+most common surname in the world data
+global average height by country data
+which countries drink the most coffee
+most viewed wikipedia articles analysis
+data visualization population history
+history of baby names data
+most watched youtube videos analysis
+data analysis surprising statistics
+Chinese internet slang explained
+lying flat tang ping explained
+996 work culture China explained
+neijuan involution explained
+Chinese short drama apps explained
+Douyin vs TikTok differences
+Chinese live streaming ecommerce explained
+Chinese social media trends explained
+Chinese internet culture explained
+Chinese viral video explained
+---
+query	rank	title	length	channel	views	published	id
+Buddhism vs Stoicism	1	Buddhism & Stoicism: The Secret Connection	13:38	Corey Campbell	11,364 views	3y ago	GCa7rOIQJ84
+Buddhism vs Stoicism	2	3 Similarities Between Buddhism & Stoicism	5:56	Einzelgänger	92,486 views	7y ago	msqTSy_LZRo
+Buddhism vs Stoicism	3	Buddhism and Stoicism 2: Five Differences	20:26	Doug's Dharma	20,718 views	9y ago	CbB2TNQAku0
+Buddhism vs Stoicism	4	Buddhism vs Stoicism: Which One Actually Helps When Life Gets Hard?	12:52	Simply Resilient Me	2,824 views	5mo ago	MiVyTLDMaZk
+Buddhism vs Stoicism	5	Stoicism vs. Buddhism | Robert Wright & Massimo Pigliucci [The Wright Show]	1:13:50	NonzeroClips	119,081 views	9y ago	qcEiF6_Uevo
+Buddhism vs Stoicism	6	Buddhism vs. Stoicism: Which One Will Make You Happier?	31:58	Wise Parables	215 views	1y ago	PLbH2rcih1E
+Buddhism vs Stoicism	7	STOICISM vs BUDDHISM - Eastern Wisdom Meets Western Philosophy | Wisdom Mastery - Buddhism Stories	12:46	Wisdom Mastery	860 views	2y ago	q5qjN8c1ibc
+Buddhism vs Stoicism	8	Stoicism and Buddhism (Similarities and Differences)	8:56	Andrew Kirby	38,975 views	8y ago	UF2-bbtv6UQ
+Buddhism vs Stoicism	9	Buddhism and Stoicism 1: Five Similarities	7:18	Doug's Dharma	20,568 views	9y ago	wJ0iQiNf6ZE
+Buddhism vs Stoicism	10	Stoicism vs Buddhism — Two Paths to the Same Truth	5:30	 Void & Virtue	27 views	6mo ago	sTSTt4oDWRg
+Buddhism vs Stoicism	11	Where Stoicism and Buddhism Really Diverge	3:40	The Stoic Handbook | Jon Brooks	1,382 views	1y ago	5JU40bvho1w
+Buddhism vs Stoicism	12	Stoicism and Buddhism 101 (Rerun)	1:05:42	Stoa (Stoic Meditation)	313 views	5mo ago	0pdlfHV9X1Q
+Buddhism vs Stoicism	13	Buddha debates Marcus Aurelius' Stoicism	18:34	EmpowerU	52,956 views	6mo ago	Fvxe5N0PSRg
+Buddhism vs Stoicism	14	Why Stoicism is NOT enough (Use Buddhism instead)	10:02	DHARMA	5,831 views	9mo ago	p6qnjZhB-mI
+Buddhism vs Stoicism	15	Stoicism and Buddhism: Two Sides of the Same Coin?	1:19:58	Classical Wisdom	1,798 views	1y ago	kUn3HlxPqSU
+Buddhism vs Stoicism	16	Zen vs Stoicism:  Story of Two Masters Meeting	7:00	Stillness Stories	767 views	3y ago	Sz7ltWy3hrI
+Buddhism vs Stoicism	17	Episode #025 - Stoicism vs. Buddhism: Two Paths Through Suffering	38:50	Philosophy for Lunch	21 views	1mo ago	Ue0x6iCmpe0
+Zen koan explained	1	Zen kōans: Unsolvable enigmas designed to break your brain - Puqun Li	4:58	TED-Ed	3,118,171 views	8y ago	9p5Oi4wPVVo
+Zen koan explained	2	The Zen Koan of Your “Original Face” Explained | 10-Minute Teaching with Zen monk Haemin Sunim	10:30	Tricycle	540 views	8mo ago	U-8T_6ojBkA
+Zen koan explained	3	What is a Koan ?	3:38	Stillness Speaks	18,461 views	10y ago	udzrveQSYS0
+Zen koan explained	4	101 Zen Stories: Compilation of Zen Koans	1:38:27	AudioBuddha	3,126,427 views	4y ago	Y0p663Ot8mo
+Zen koan explained	5	How To Answer Koans - Tips From A Zen Teacher	12:13	Jason Quinn Zen	2,127 views	2y ago	yjoL5ybsOF8
+Zen koan explained	6	Understanding Zen Koan Study and Practice	36:37	Great Mountain Zen Center	5,459 views	5y ago	Zaf07MtM24A
+Zen koan explained	7	What is a Zen Koan?	4:51	Tricycle	11,558 views	5y ago	lnw25gVnGpk
+Zen koan explained	8	Zen kōans: Enigmas que no pueden resolverse diseñados para hacer estallar tu cerebro - Puqun Li	5:02	Sé Curioso — TED-Ed	49,991 views	3y ago	676UmjweA5g
+Zen koan explained	9	Zen Master Explains Koans & Meditation | Henry Shukman	1:36:17	SEEKER TO SEEKER	30,449 views	1y ago	NJ6uKrhAc_s
+Zen koan explained	10	THE GATELESS GATE: Compilation of Zen Koans	1:02:13	AudioBuddha	625,738 views	4y ago	-qxEB5tZPDk
+Zen koan explained	11	What is Zen Buddhism?	26:28	ReligionForBreakfast	805,917 views	1y ago	NZBDW8l4wIU
+Zen koan explained	12	Your Brain Can't Solve This ZEN Question | Buddhist KOANS	23:18	Buddha's Wisdom	18,206 views	7mo ago	OYjKfH-sjEc
+Zen koan explained	13	MU explained | 5 Levels of Understanding | Zen Koan	4:29	L and E Channel	782 views	6mo ago	rGGShWfj8f0
+Zen koan explained	14	A Zen Koan for You	5:32	Simply Always Awake	6,972 views	3y ago	Xo5KyhFyuOA
+Zen koan explained	15	Zen Koan "What Is This?" with John Tarrant	4:38	Pacific Zen Institute	3,725 views	7y ago	_J8DLNxghRU
+Zen koan explained	16	Answering the ZEN Koans - Alan Watts - Lecture.	8:27	Life is a Dance	1,726 views	4y ago	ZnS5DwmH5hs
+Zen koan explained	17	The Zen Koan of the Fox	2:53	Storytelling for the Soul	2,077 views	3y ago	TuImudR_T5A
+Zen koan explained	18	Zen Koan: The Man, The Tiger, and The Strawberry	4:01	Cosmic Spokes	4,345 views	3y ago	RO7pB7aXDYo
+Zen koan explained	19	The Zen Mystery - Koan: Go Drink Tea – The Hidden Lesson in Zhaozhou’s Cup of Tea 🔥 Zerosutra	7:24	Zero Sutra	123 views	1y ago	VMeKIGP7bgY
+Buddhism and Christianity compared	1	BUDDHISM vs. CHRISTIANITY, Every Difference explained	9:31	Everything Explained	123,491 views	2y ago	U6QUjMb4M4o
+Buddhism and Christianity compared	2	13 Differences Between Buddhism and Christianity	15:46	Vlad Savchuk	41,101 views	2y ago	pqOMJPOSglQ
+Buddhism and Christianity compared	3	Alan Watts - Buddhism and Christianity	27:36	spae	1,953 views	5y ago	iqtddzVhB7M
+Buddhism and Christianity compared	4	2 minute description of difference between Christianity and Buddhism by Bishop Robert Barron	2:11	IGA PR	119,366 views	5y ago	9aLPiADfJ90
+Buddhism and Christianity compared	5	Orthodoxy VS Buddhism (w/ @ChurchoftheEternalLogos)	30:44	UNTO AGES	10,402 views	1y ago	mN72jEzd8dY
+Buddhism and Christianity compared	6	Christians vs Buddhists vs Hindus | The Bridge	1:41:09	Dr. Daf Show	904,784 views	4mo ago	7S5Q4ImU3gI
+Buddhism and Christianity compared	7	Why My Mum Left Buddhism to Become Catholic	15:32	Adeline Johanna	7,207 views	11mo ago	7JE1Dq0vVzw
+Buddhism and Christianity compared	8	JESUS vs BUDDHA: Love vs Non-Attachment	25:25	Buddha's Wisdom	177,086 views	11mo ago	aGr1LevO_lk
+Buddhism and Christianity compared	9	Frank Questions Buddhist Student on Morality	4:48	Cross Examined	61,393 views	1mo ago	uQ-2MiAFce0
+Buddhism and Christianity compared	10	Should Catholics Practice This Buddhist Principle? (w/ Fr. Mike Schmitz)	4:54	Ascension Presents	48,236 views	1y ago	W-t8kvq-5-w
+Buddhism and Christianity compared	11	The SHOCKING Similarities Between Biblical and Buddhist Traditions	20:56	MythVision Podcast	5,775 views	9mo ago	gmtniShXHzM
+Buddhism and Christianity compared	12	Buddha vs. Jesus: 10 Shocking Differences You Never Knew!	8:07	Solving God	7,929 views	1y ago	SYsX_vs0_PA
+Buddhism and Christianity compared	13	Christianity Defeats Buddhism? | Buddhist PhD Responds to Timothy Tennent	2:07:13	Dr Jared Jones	36,871 views	5mo ago	arKzSjz08xM
+Buddhism and Christianity compared	14	Christ & Buddha: Love or Detachment?	43:21	SEEKER TO SEEKER	252,457 views	3y ago	lPTTJyOckSo
+Buddhism and Christianity compared	15	How are Buddhism & Christianity Similar?	2:41	LamaSuryaDas	6,943 views	16y ago	dhCKMkJ8dsA
+what is nirvana explained	1	What is Nirvana in Buddhism? Explained Simply	5:26	Buddha Motivation	14,927 views	1y ago	h66IqihWTMk
+what is nirvana explained	2	Thich Nhat Hanh on Buddhist Essentials: What is Nirvana	5:07	Plum Village App	33,505 views	6y ago	t-rCGmCCMMs
+what is nirvana explained	3	What Is Nirvana? The Ultimate Goal of Buddhism Explained!	2:07	Ultimate Buddha	1,512 views	1y ago	HODjqTEYg9c
+what is nirvana explained	4	What Is Buddhist Nirvana?	21:37	Doug's Dharma	14,609 views	2y ago	wYDPJuFGaaw
+what is nirvana explained	5	The Buddha: What Does Nirvāṇa Really Mean?	17:13	Ego (buddhism podcast)	5,540 views	1y ago	hYEQkPXcFBQ
+what is nirvana explained	6	Polly: Nirvana's Darkest Song	7:34	Nerdwriter1	4,030,654 views	7y ago	NJ97KdTQFww
+what is nirvana explained	7	The Nirvana Iceberg Explained	27:20	Snook	442,595 views	3y ago	KLGkXGEgbvA
+what is nirvana explained	8	Buddhism: What is Nirvana?	11:04	Ego (buddhism podcast)	101,387 views	2y ago	5oue4BxvC1U
+what is nirvana explained	9	What is Nirvana ?	6:32	MaitreyaTube	836,031 views	18y ago	odWIPhj-ivo
+what is nirvana explained	10	Understanding the Meaning of "Nirvana"	2:30	Words and Meanings Explained	1,131 views	3y ago	IyNyPFOyyHA
+what is nirvana explained	11	How Nirvana Became Nirvana	21:22	MarcButEvil	493,967 views	3y ago	DtzyC0UkeQ0
+what is nirvana explained	12	Nirvana: The Teaching Most People Misunderstand	13:46	The East Made Simple	31,965 views	5mo ago	wEX3wcfx1Q0
+what is nirvana explained	13	Buddhism: What Is NIRVANA Really? The Truth You’ve Never Heard!	1:01:55	Ego (buddhism podcast)	18,868 views	1y ago	QTXUuy8NlGM
+what is nirvana explained	14	Samsara and Nirvana | Ringu Tulku	1:33	Study Buddhism	8,627 views	3y ago	Ed2uc-0_n2s
+what is nirvana explained	15	Nirvana Explained — The Truth Behind Buddhist Enlightenment	12:02	BuddhaVerse	684 views	10mo ago	2HXa_8b6zoc
+what is nirvana explained	16	Buddhism: What is Nirvana?	18:22	Bodhisattva 	1,071 views	10mo ago	DzLd_pMfNFQ
+what is nirvana explained	17	What Nirvana Really Feels Like (Explained in Simple Words)	4:38	Bodhisattva 	748 views	7mo ago	pnvpfI53XAM
+what is nirvana explained	18	Where is Nirvana? Nicholas Egan at TEDxSonomaCounty	6:04	TEDx Talks	12,541 views	14y ago	_2D7AFYS8nM
+what is nirvana explained	19	Nirvana and Enlightenment: What's the Difference?	7:46	Doug's Dharma	9,131 views	3y ago	VWCkhjS1mwU
+karma in Buddhism explained	1	What is Karma according to Buddhism ?| Buddhism In English	9:44	Buddhism	343,975 views	3y ago	xUyUp3KS80o
+karma in Buddhism explained	2	What is KARMA in Buddhism? | Rewrite Your DESTINY Today	24:53	Buddha's Wisdom	64,587 views	2y ago	KFzhz3NXYAc
+karma in Buddhism explained	3	Thich Nhat Hanh on Buddhist Essentials: What is Karma	2:33	Plum Village App	27,533 views	6y ago	jU6HdkD8fWU
+karma in Buddhism explained	4	Buddhist Karma & Rebirth Explained	42:49	SEEKER TO SEEKER	197,634 views	2y ago	refhOylACb0
+karma in Buddhism explained	5	Buddhism: The Law of Karma That Will Change Your Life	24:51	Ego (buddhism podcast)	27,578 views	2y ago	r73YpCUW56s
+karma in Buddhism explained	6	Karma Is Not What You Think It Is in Buddhism: Two Troubling Parables	11:16	Doug's Dharma	16,406 views	1y ago	XmT8Msu6gqg
+karma in Buddhism explained	7	Everything Happens for a Reason | Buddhist Wisdom for Life	30:36	DHARMA	1,323,108 views	1y ago	J7IPmrGkqaQ
+karma in Buddhism explained	8	Sin vs Karma | Buddhism In English	6:04	Buddhism	71,905 views	1y ago	FFRf_8GY7ko
+karma in Buddhism explained	9	Karma for Beginners ‒ Dzongsar Khyentse Rinpoche	15:08	Perfect Teacher 上師言教 	36,871 views	3y ago	MbXcfXaz-dA
+karma in Buddhism explained	10	Karma in Nichiren Buddhism Explained: How Your Actions Shape Your Life	4:18	Nam Myoho Renge Kyo - Online Buddhism (NMRKOB)	367 views	2y ago	jF9wITEhQ3E
+karma in Buddhism explained	11	Karma and it's effect || H.H Dalai Lama wisdom || karma in Buddhism	9:32	bekindofficial	4,546 views	1y ago	SLPXTDkoL1s
+karma in Buddhism explained	12	Raghunath Cappo Explains Karma, Dharma, and Rebirth	16:43	JRE Clips	1,360,168 views	6y ago	9pv_d-evYJg
+karma in Buddhism explained	13	Can we change our Karma? | Buddhism In English	6:09	Buddhism	135,744 views	1y ago	2rSnlGt3DnI
+karma in Buddhism explained	14	3 Types of Karma Everyone Should Understand — Buddhist Philosophy Explained	9:07	Buddha Shines	1,240 views	6mo ago	bRgG6oGmPkA
+karma in Buddhism explained	15	GOOD KARMA Won't SAVE You | What BUDDHA Really Taught About Karma	34:05	Buddha's Wisdom	48,856 views	8mo ago	XYT7TrMbxnA
+karma in Buddhism explained	16	Buddhism: The 05 Laws Of Karma That Will Change Your Life	43:32	Ego (buddhism podcast)	43,057 views	1y ago	tfpcMh1reGc
+karma in Buddhism explained	17	"Rebirth Without a Self" – Why It's the Buddha’s Most Misunderstood Teaching	23:44	Buddhism Podcast	14,692 views	1y ago	TdWVlQjuJzU
+karma in Buddhism explained	18	The Law of Karma Explained: A Powerful Buddhist Story	23:16	The Sage Mind	2,716 views	4mo ago	eiSPyMrueHA
+karma in Buddhism explained	19	Stories | Understanding Karma - How Your Actions Shape Your Life	2:37:47	Buddhist Insights Journey	12,943 views	1y ago	rHZ7Sv9teVo
+karma in Buddhism explained	20	Buddhist Explanation of Karma	49:12	Yuttadhammo Bhikkhu	96,405 views	13y ago	ih0moT0bvgM
+Huineng Platform Sutra story	1	The Platform Sutra (on the Great Perfection of Wisdom) ~ Master Hui-neng	32:58	Samaneri Jayasāra - Wisdom of the Masters	52,563 views	1y ago	7pWcb-AXzEc
+Huineng Platform Sutra story	2	The Sutra of Hui Neng (Wei Lang)  - 6th Patriarch of Zen - The Treasure of the Law	40:01	Samaneri Jayasāra - Wisdom of the Masters	56,050 views	6y ago	HE_Uvb09YyM
+Huineng Platform Sutra story	3	Platform Sutra 1-31. Audiobook w/ text. tr. Philip Yampolsky r. Angus Cargill	1:01:20	Buddhist Audiobooks with text. r. Angus Cargill	916 views	1y ago	aG3-hvcsuac
+Huineng Platform Sutra story	4	The Essence of Zen: The Platform Sutra Simplified	10:31	Dharma Fields	989 views	1y ago	H_aL9Pev_w4
+Huineng Platform Sutra story	5	Platform Sutra — Chapter 1: The Story of How Huineng Received the Dharma | A Literal Reading	27:41	The Buddha Pub	117 views	4mo ago	YJ7Brtwkdfs
+Huineng Platform Sutra story	6	Huineng - The 6th Chinese Ancestor of Zen Buddhism	46:10	Great Mountain Zen Center	1,651 views	3y ago	7siLqF2HCjc
+Huineng Platform Sutra story	7	The Platform Sutra of the Sixth Patriarch | Audiobook (English) Chinese Timeless Classics #huineng	8:48	Calm Ink Music	75 views	5mo ago	TA4hEuZPEpA
+Huineng Platform Sutra story	8	The Platform Sutra Part 1 — Complete Recitation | Buddhist Scripture for Meditation	6:42	Silent Lotus — Buddhist Sutra Recitations	36 views	4mo ago	NnB2a3515BQ
+Huineng Platform Sutra story	9	How an Illiterate Man Revealed the Buddha Mind | Huineng - The Sixth Zen Patriarch	18:42	ECHOES OF LOST KNOWLEDGE	1,687 views	3mo ago	1-L2LggHGQY
+Huineng Platform Sutra story	10	The Sutra of Hui Neng (Wei Lang) Part 2 - 6th Patriarch of Zen - The Treasure of the Law	30:01	Samaneri Jayasāra - Wisdom of the Masters	22,282 views	6y ago	HP6DqssDfYU
+Huineng Platform Sutra story	11	Story of Six Patriarch Hui Neng English subtitles	20:48	EHYEO88	29,849 views	11y ago	bWb0fzhy1uU
+Huineng Platform Sutra story	12	An Illiterate Woodcutter Became a Zen Patriarch — The Platform Sutra's Underrated Revolution	9:05	The Dharma Lens	5 views	3mo ago	G5i5NPZy0W8
+Huineng Platform Sutra story	13	Chan Buddhism 6th Patriarch Master HuiNeng Enlightenment in Tang Dynasty China 【Platform Sutra】	2:36	zentiverse | 真體界	139 views	2y ago	A7MWQa3cVhE
+Huineng Platform Sutra story	14	The Enlightenment of Master Huineng [no music version]	32:26	Untangle Your Mind	3,400 views	2y ago	0xmZG6fJCvM
+Huineng Platform Sutra story	15	The Sixth Patriarch Huineng – The Zen Master Who Enlightened the Path of Sudden Awakening	17:28	Build & Tell: Hanoi	159 views	1y ago	Tvgy4hHOxFM
+Huineng Platform Sutra story	16	The Platform Sutra 1	9:32	Yi Peng (義鵬)	31 views	1mo ago	00F8zKZLin0
+Huineng Platform Sutra story	17	The Platform Sutra of the Sixth Patriarch L1	54:33	Khenpo Sodargye's Teachings	546 views	1y ago	mZwC5qnq-vY
+Huineng Platform Sutra story	18	The Story of Hui Neng	20:29	chrismeditations	7,765 views	7y ago	WtwnEoN5hT4
+Huineng Platform Sutra story	19	15) Sudden Enlightenment of Master HuiNeng - The 6th Patriarch Sutra - 11/12/2017	2:08:28	Master YongHua	2,744 views	8y ago	JH_vQUqQuZs
+Chan Buddhism history China	1	Chan: A Thousand-Year History of Chinese Zen｜S2E2: Sengcan, Daoxin & Hongren —	20:14	Silent Mountain	96 views	2w ago	40OoH9E8AeA
+Chan Buddhism history China	2	Buddhism Comes to China	58:32	Bryan Van Norden	9,053 views	5y ago	Q1xv3HmUddY
+Chan Buddhism history China	3	CHAN BUDDHISM IN THE TANG DYNASTY / Dr. Alan Cole	50:44	UArizona Center for Buddhist Studies	3,697 views	4y ago	_ogz4WdzZT0
+Chan Buddhism history China	4	Buddhism in China (1972)	30:59	Antiquaria	50,873 views	8y ago	TlksQYTzkFU
+Chan Buddhism history China	5	HISTORY CHINA MING pureland chan buddhism sdoo07w james kenneth powell youtube 512	7:55	Open Source Worldviews	1,209 views	17y ago	g-7u2hQB4Qw
+Chan Buddhism history China	6	How Did Buddhism Reach China? (And Change It Forever)	8:29	Natasha Yehenara	9,205 views	6mo ago	BqvZOe4LwSQ
+Chan Buddhism history China	7	When BUDDHISM Met TAOISM: The HIDDEN Birth of ZEN	38:23	Buddha's Wisdom	144,976 views	8mo ago	snRpgsCF6mo
+Chan Buddhism history China	8	Across the Silk Road - The Buddhist Expansion - World History  - Part 5 - Extra History	12:09	Extra History	251,490 views	3y ago	j6Gofj-wR2Y
+Chan Buddhism history China	9	A Buddhist History Lesson. Talk by Guo Gu	16:13	Tallahassee Chan Center	428 views	9mo ago	3ZAV5EK8nzs
+Chan Buddhism history China	10	Rewriting the History of Chinese Chan/Zen Buddhism	55:07	Ric Edelman College	7,503 views	10y ago	jVHx0b0Jd-E
+Chan Buddhism history China	11	The Rise of Northern Wei and Chinese Buddhism	53:10	GatesOfKilikien	74,376 views	3y ago	1ivVDnSyM7Q
+Chan Buddhism history China	12	Why Did China Adopt a Foreign Religion? The Story of Buddhism in China	9:11	Learn Chinese Now and Jared Tells Tales	11,393 views	4mo ago	An6DRyDVPkc
+Chan Buddhism history China	13	Buddhist Denominations Explained | Theravada vs Mahayana	25:20	UsefulCharts	860,301 views	2y ago	AvFzIKKIC0I
+Chan Buddhism history China	14	China before Buddhism	52:18	Bryan Van Norden	10,518 views	5y ago	ldVBLQGlMtg
+Chan Buddhism history China	15	How did Japan become Buddhist? - History of Religions DOCUMENTARY	18:23	Kings and Generals	204,719 views	3y ago	u0Zrwqh3GEc
+Chan Buddhism history China	16	Audiobook - An Introduction to Zen Buddhism by D. T. Suzuki	4:31:39	Fantasy Audioverse	57,766 views	1y ago	AtHpdkSsf9A
+Chan Buddhism history China	17	What is Zen Buddhism?	44:30	Let's Talk Religion	456,921 views	3y ago	yMC_8BjG3Cc
+Chan Buddhism history China	18	WAKING UP - Tea & Chán Buddhism in China	2:52	Edward A. Burger	2,394 views	1y ago	9X7KbJrxdDI
+Chan Buddhism history China	19	An Exploration of Chinese Chan Buddhism: The Bridge to the True Nature	3:33:36	Poh Ming Tse Temple	542 views	Streamed 2w ago	FRB9Cue6N5A
+Chan Buddhism history China	20	The relationship between Chan Buddhism and Chinese culture(GDD-94 ) DVD	8:48	Master Sheng Yen	2,540 views	11y ago	UlfEWs1JgM8
+Buddhism and quantum physics	1	Quantum Physics and Emptiness: Parallels Between Buddhism and Science	34:17	Buddhism Podcast	107,425 views	1y ago	DrCFSbOZ1bs
+Buddhism and quantum physics	2	The Secret Connection Between Quantum Physics And Buddhism	13:33	Asangoham	574,481 views	3y ago	Nj4SP3aCapo
+Buddhism and quantum physics	3	Did Buddha Predict Quantum Physics?	1:53:25	Ego (buddhism podcast)	30,198 views	1y ago	kNUBdVUT1xg
+Buddhism and quantum physics	4	8  Buddhism & Science - Quantum Mechanics and Entanglement - Priest	15:09	Philosophy at the University of Edinburgh	28,369 views	8y ago	Lsrx-u_QS7g
+Buddhism and quantum physics	5	Tibetan Buddhism, Quantum Physics and the Nature of Reality with Paul Levy	1:01:09	Pam Gregory	95,030 views	9mo ago	JvbivgLI6lc
+Buddhism and quantum physics	6	How Buddhism and Quantum Physics are interconnected ?	4:34	Enlighten	2,645 views	3y ago	ayohGCRr8wE
+Buddhism and quantum physics	7	The Nature of Reality: A Dialogue Between a Buddhist Scholar and a Theoretical Physicist	1:22:08	ICE at Dartmouth	2,843,808 views	9y ago	pLbSlC0Pucw
+Buddhism and quantum physics	8	Buddhism & Quantum Physics - Jnanavaca	55:25	London Buddhist Centre	15,835 views	6y ago	LJjadwXcKsU
+Buddhism and quantum physics	9	Bhante Samahita: Early Buddhism, Quantum Physics, and Relativity	1:30:56	Theosophical Society	13,592 views	7y ago	UCMaz9d38Oo
+Buddhism and quantum physics	10	Buddhism vs Quantum Physics - The Truth About Reality	7:42	David Wong - Health Tech Visionary	44,299 views	5y ago	2TdnhWO_9II
+Buddhism and quantum physics	11	Prof. B. Alan Wallace talks on “Mind, Emptiness and Quantum Physics."  #Day 2	1:53:03	Library of Tibetan Works and Archives	94,835 views	8y ago	UpxBilZeCUQ
+Buddhism and quantum physics	12	Quantum Buddha Guru Rinpoche Padmasambhava Documentary & mantras 108 times chanted w visualizations	32:52	Buddha Weekly	104,020 views	4y ago	fZDln4kJNSQ
+Buddhism and quantum physics	13	Buddhism Described Quantum Physics 2,500 Years Ago (Emptiness = Wave Function)	13:00	Quantum Spirituality Lab	2,933 views	8mo ago	CxghsHYGmsA
+Buddhism and quantum physics	14	QUANTUM PHYSICS Meets BUDDHISM | Are We Living an ILLUSION?	24:43	Buddha's Wisdom	32,231 views	1y ago	cH59DKac8R0
+Buddhism and quantum physics	15	Quantum Physics, Buddhism, & the TRUTH About the Soul | REAL or Illusion?	1:00:51	MorgueOfficial	26,983 views	Streamed 3y ago	Yu9g31V9JMI
+Buddhism and quantum physics	16	Philosophy (1) Part 1: How can we compare quantum mechanics and Buddhism? | Beyond Confines	16:47	Mind & Life Europe	4,548 views	5y ago	q8Xg-H-V22A
+Buddhism and quantum physics	17	BUDDHISM AND QUANTUM PHYSICS BY PROFESSOR MICHEL BITBOL |    09/01/2020	1:20:17	Tushita Mahayana Meditation Centre Delhi	1,371 views	6y ago	UxJKiFpkx-Q
+Buddhism and quantum physics	18	The Nature of Reality - Theory of Relativity, Quantum Science and Buddhist Thought 1/2	1:11:24	Peacefulness	370,010 views	13y ago	n984nd55BqQ
+Buddhism and quantum physics	19	The Dalai Lama & Quantum Physics: The Philosophical Demands	4:29	Peacefulness	5,209 views	13y ago	gaDhSzqDipw
+Buddhism and quantum physics	20	බුදු දහම සහ Quantum physics | පූජ්‍ය වටගොඩ මග්ගවිහාරී හිමි #budubana #bududahama #bana #fyp #viral	16:37	Nature Cycle	5,042 views	1y ago	X2tcsUcvhso
+Bodhidharma story	1	Bodhidharma: the Mysterious Indian Prince Behind Kung-Fu and Zen	14:24	Odd Compass	1,075,530 views	2y ago	jTlyyuptC6U
+Bodhidharma story	2	BODHIDHARMA: The Legend Behind ZEN And KUNG FU	21:20	Buddha's Wisdom	111,121 views	1y ago	QX7t8PvUELo
+Bodhidharma story	3	The Monk Who Sat for 9 Years: The True Story of Bodhidharma | English Audio	1:28:09	傳般老和尚 | 般若禪寺	598,691 views	1y ago	DD6YqFxC77o
+Bodhidharma story	4	OSHO: BODHIDHARMA - The Master Like No Other!	29:24	The Truth Podcast	32,320 views	1y ago	lPef3sOr2D4
+Bodhidharma story	5	The Mysterious Life Of Bodhidharma | The Eastern Lens	10:15	The Eastern Lens	14,120 views	1y ago	6kPD2lCGpcE
+Bodhidharma story	6	A Monk I Bodhidharma I Documentary	1:02:25	Doordarshan National	130,602 views	13y ago	ThWUwlRXa60
+Bodhidharma story	7	Was Bodhidharma REALLY the Father of Kung Fu?	11:08	Augustus Roe	22,089 views	10mo ago	9J09FXjCLa4
+Bodhidharma story	8	Who is BODHIDHARMA? ☯️ - Tamil Podcast | Paari Saalan | Varun Talks	35:42	Varun Talks	442,983 views	1y ago	S6eoEBuzzNU
+Bodhidharma story	9	9 Saal Tak Deewar Ko Ghurna: Zen Ki Khaufnaak Haqeeqat | Bodhidharma	30:07	Advait Ankit	45,554 views	2mo ago	IqRuVHTHR7E
+Bodhidharma story	10	Buddhism: Bodhidharma - The Master Like No Other!	29:24	Ego (buddhism podcast)	11,720 views	1y ago	7vOSl1jkTDY
+Bodhidharma story	11	Bodhidharma : The Untold Story of an Indian Monk in China | Founder of Zen Buddhism	8:50	Sacred Vantage Bliss	679 views	3mo ago	Rrt1KZcEcRk
+Bodhidharma story	12	போதிதர்மர் வரலாறு | காஞ்சியின் இளவரசன் சீனாவின் குருவான மர்மம்! | Tamil Historical Documentary	2:05:01	Behind The News Tamil AI	157,108 views	3w ago	ORyJuS-AYdk
+Bodhidharma story	13	The Origins of Shaolin Kung Fu | Sadhguru	6:57	Sadhguru	945,746 views	3y ago	9_qaHh2RF4Y
+Bodhidharma story	14	Bodhidharma: Founder of Zen, from India to Shaolin	20:45	Biographics	400,072 views	6y ago	AKmcjzdjQWQ
+Bodhidharma story	15	BodhiDharma Secrets | Tamil | Madan Gowri | MG	13:45	Madan Gowri	736,275 views	4y ago	YS5am1V_YxI
+Bodhidharma story	16	Bodhidharman China Explained | Tamil | Madan Gowri	14:12	Madan Gowri	993,318 views	6y ago	qFYVDb8AmFI
+Bodhidharma story	17	Bodhidharma  - "The Wake Up Sermon" - First Zen Patriarch - Zen Buddhism	53:43	Samaneri Jayasāra - Wisdom of the Masters	188,922 views	5y ago	-tAEzEtE5K8
+Bodhidharma story	18	BODHIDHARMA | How To Control The Mind | Buddhist Story of Bodhidharma and Chinese Emperor Wu.	10:53	Inspired Wisdom	1,253 views	2y ago	4_FlfBq7dxo
+Bodhidharma story	19	The mysterious power with which Bodhidharma transformed the whole of China #buddhiststory	8:04	Dr. Sharad Sonawane	11,045 views	11mo ago	J4_5GCYE-Ok
+Bodhidharma story	20	ZEN Story on Bodhidharma: Alan Watts	1:34	Spiritual Recovery	10,772 views	10y ago	y2Zai98o81E
+Buddhism vs Taoism differences	1	Taoism vs Buddhism Explained: 4 Differences That Actually Matter	12:11	Tao Temple	251,907 views	7mo ago	8v4wrU1EIvg
+Buddhism vs Taoism differences	2	Taoism vs Buddhism: 4 Differences That Actually Matter	11:32	Flowing Void and KODEN OBSCURE	239,399 views	4mo ago	6YKerZkMk0c
+Buddhism vs Taoism differences	3	Taoism vs Buddhism	5:03	Pure Land Buddhism	21,369 views	4y ago	TxX5eDmpU6I
+Buddhism vs Taoism differences	4	Buddhism Makes Life Hard. Taoism Makes Life Easy. Which One Is Right?	21:18	Way of the Tao	4,734 views	1y ago	7p9GgSMpo1Y
+Buddhism vs Taoism differences	5	Buddhism vs. Taoism: What’s the Real Difference?	4:26	Wisdom of the Tao	771 views	8mo ago	zj67V2279yo
+Buddhism vs Taoism differences	6	Buddhism vs Taoism Explained: 6 Differences That Actually Matter	32:23	Clarity & Zen	3,666 views	5mo ago	NKA6goN7m-c
+Buddhism vs Taoism differences	7	Confucianism vs Buddhism vs Taoism - Realpolitik of the Three Teachings of Ancient China	13:50	Cool History Bros	234,546 views	4y ago	0-fYJ88WGvI
+Buddhism vs Taoism differences	8	When BUDDHISM Met TAOISM: The HIDDEN Birth of ZEN	38:23	Buddha's Wisdom	144,976 views	8mo ago	snRpgsCF6mo
+Buddhism vs Taoism differences	9	Taoism vs Buddhism vs Confucianism	18:08	Philosophy Animal	16,104 views	4y ago	gVgMVohrdEw
+Buddhism vs Taoism differences	10	What’s The Difference Between Taoism and Buddhism? | TDK #86	53:08	The Daily Ketchup Podcast	171,545 views	4y ago	I5qzw_RpPDE
+Buddhism vs Taoism differences	11	Taoism vs Buddhism: 5 Key Differences You Should Know	22:00	EL CAMINO | Sabiduría Oriental 	661,380 views	8mo ago	BDSVeowsS0A
+Buddhism vs Taoism differences	12	I Thought Buddhism Was Hinduism - Until I Looked Deeper | The Difference No One Explains	9:50	Neo Dharmism	119,285 views	9mo ago	MQT2tWtHhjY
+Buddhism vs Taoism differences	13	Why Most People Won't Become Taoist	5:54	Sonjoi	73,691 views	6y ago	0TEraxqu7tc
+Buddhism vs Taoism differences	14	THE ONE TRUTH JESUS, BUDDHA AND LAO TZU SHARED	13:25	The Lost Gospel	118,783 views	7mo ago	71YdQCj7kh8
+Buddhism vs Taoism differences	15	The SELF vs NO-SELF: Jung & Buddha's Greatest Debate	27:21	Buddha's Wisdom and Vertigo	328,047 views	1y ago	TS6dyRekTUY
+Buddhism vs Taoism differences	16	Jordan Peterson | Taoist Philosophy	5:07	Bearsella	53,347 views	5y ago	AjmYH3s-pqw
+Buddhism vs Taoism differences	17	Buddhism VS Taoism The Night Zen Was Born	31:11	Daily Tao Wisdom	34,560 views	7mo ago	4VGqiJkDXd4
+Buddhism vs Taoism differences	18	When BUDDHISM Met TAOISM: The HIDDEN Birth of ZEN	19:02	Wisdom of buddha	3,796 views	8mo ago	ZxxGm5Z5fEU
+Buddhism vs Taoism differences	19	The Taoist Blueprint: 10 Mind-Shifting Teachings From the Mysterious Lao Tzu	1:46:52	Amir Verus	210,684 views	1y ago	u80fAogL_yo
+Buddhism vs Taoism differences	20	Every School of Buddhism Explained: What Each One Actually Believes	20:13	The East Made Simple	496,075 views	2mo ago	X3EUy1P3rwc
+AI generated fake video debunked	1	AI scammers creating fake videos	5:30	FOX 26 Houston	250,521 views	2y ago	IdT-8MnvuXk
+AI generated fake video debunked	2	AI-generated fake evidence is landing people in jail as courts struggle with new technology	6:46	Tampa Bay 28	24,543 views	9mo ago	33SlkyjhPcQ
+AI generated fake video debunked	3	AI news videos blur line between real and fake reports	7:05	NBC News	1,159,892 views	1y ago	SRA4brHXBBQ
+AI generated fake video debunked	4	AI Experts DEBUNK Fake YouTube Channels	14:51	Corridor Crew	1,367,246 views	3mo ago	EgfzPsHIKQw
+AI generated fake video debunked	5	How to spot deepfakes and AI-generated images	3:18	New Scientist	127,108 views	2y ago	7akzhpx0EIU
+AI generated fake video debunked	6	How Fake AI Content Is Quietly Breaking YouTube	15:44	Established Context	324,267 views	1y ago	njuvj0XSuTQ
+AI generated fake video debunked	7	AI Can Fake the Evidence Now	14:27	Build The Hard Way	16 views	10d ago	fNKoxjS7KIs
+AI generated fake video debunked	8	YouTube looks to get rid of fake AI videos on its platform	2:04	CBS Mornings	90,659 views	9mo ago	mOh8TAm6XvQ
+AI generated fake video debunked	9	How to spot fake AI ads selling unreal products | DW Fact Check	6:36	DW News	102,746 views	3mo ago	xT4D-CCBmB0
+AI generated fake video debunked	10	Anderson Cooper, 4K Original/(Deep)Fake Example	0:27	LipSynthesis	783,244 views	3y ago	3wVpVH0Wa6E
+AI generated fake video debunked	11	A look into AI deep fake scams | Finding Fraud	5:17	CBS LA	14,024 views	7mo ago	fDx3ZVV0z8c
+AI generated fake video debunked	12	Digital forensics reporter breaks down how to spot AI-generated "people" | ABC News Verify	7:16	ABC News In-depth	163,785 views	2y ago	l3j-vVLhZd8
+AI generated fake video debunked	13	How to Detect Deepfakes: The Science of Recognizing AI Generated Content	9:10	NOVA PBS Official	322,138 views	1y ago	GMoOCKkcd_w
+AI generated fake video debunked	14	Can We Teach our Moms to Spot Fake Ai Videos?	16:10	Corridor Crew	2,780,544 views	1y ago	M4TXO4kQwSQ
+AI generated fake video debunked	15	How can you tell if a video is AI-generated? Expert shares what to look for	1:51	WLWT	2,455 views	11mo ago	BfceTt-QhWI
+AI generated fake video debunked	16	How to Spot AI Videos in 2025	12:50	Jeremy Carrasco	822,267 views	1y ago	fOEqDygg56w
+AI generated fake video debunked	17	I Tricked the Internet with Fake AI Videos	22:25	yikes	6,448,390 views	11mo ago	OeXdY6avIIs
+AI generated fake video debunked	18	Can You Spot the Fake? AI Video vs. Real Life Challenge!	7:00	Payette Forward	379,122 views	2y ago	oWLHAuUoYqQ
+AI generated fake video debunked	19	AI Cooking Disasters: Debunking Facebook’s Fake Recipes	14:32	How To Cook That	947,526 views	1y ago	SVaYJgmPvCg
+viral video fake explained	1	Top 10 Shocking Viral Videos You Didn't Know Were FAKE	11:53	WatchMojo.com	20,895,730 views	9y ago	cp1o-u5HQjA
+viral video fake explained	2	Is This Video Real? The Deepfake Danger Explained	10:11	Finance Explained	18 views	4d ago	LlzfZZrf_UE
+viral video fake explained	3	8 Simple Steps to Spot a Fake Viral Video	3:02	Artha	6 views	2w ago	zut2x_sRLTo
+viral video fake explained	4	The Viral Army Video Was Fake — Here's How AI Made It	5:48	UNMASKORA	25 views	6d ago	sbgsJ422G_g
+viral video fake explained	5	This Viral AI Video Looks REAL…But Is It FAKE? 😱#ArtificialIntelligence #AIFactCheck #Deepfake#viral	2:30	SHERU KI DUNIYA 🦁	5 views	8d ago	e70cv62xe5s
+viral video fake explained	6	Can You Spot the Fake? AI Video vs. Real Life Challenge!	7:00	Payette Forward	379,122 views	2y ago	oWLHAuUoYqQ
+viral video fake explained	7	How Fake AI Content Is Quietly Breaking YouTube	15:44	Established Context	324,267 views	1y ago	njuvj0XSuTQ
+viral video fake explained	8	CNN debunks fake viral videos spreading amid Israel-Hamas conflict	3:41	CNN	191,734 views	3y ago	qgjHFvp5aaU
+fake historical photos debunked	1	AI Is Rewriting History… Can You Spot the Fakes?	15:24	SNAFU DOCS	42,539 views	11mo ago	-r7pEpbxgxk
+fake historical photos debunked	2	Historical Photos That Contradict the Official Record	11:22	Odd History	28,144 views	8mo ago	kk-p7dwTa-s
+fake historical photos debunked	3	Analyzing 30 "Unexplainable" Photographs	38:11	Parallel Pipes	914,572 views	3mo ago	5xyWJEoygVM
+fake historical photos debunked	4	Spot the Fake: 19 History photos that Lied to the World	8:05	Rosco Echoes	330 views	9d ago	Kz0D_Yb9oW8
+fake historical photos debunked	5	📷▶ 25 Historical Photos That Look FAKE But Are 100% Real	37:33	Mystery in History	77,410 views	2w ago	G8AfoCGwQgM
+fake historical photos debunked	6	He Moved the Cannonballs: The World's First Fake War Photo? #history #photography #crimeanwar	9:13	History's Footnote	10 views	2w ago	kYWyxIzdNzQ
+fake historical photos debunked	7	Five Famous Photos That Lied to You — And the One That Didn't	4:34	History Decided	16 views	9d ago	-3CPLTfpw0Q
+fake historical photos debunked	8	📸💫 120 Historical Photos So Unbelievable They Looked Fake	31:46	Past in Focus	35,107 views	7d ago	Nts3-Lq3IN4
+fake historical photos debunked	9	25 Viral Historical Photos That Are Actually Fake.	6:42	Alexander Peshkov	1,668 views	7y ago	thaQUIvHzPM
+fake historical photos debunked	10	10 Fake History Facts You Still Believe!	8:13	Our History Archive	593 views	1y ago	WzjQu2LtLaE
+fake historical photos debunked	11	Strange Historical Photos That Look Fake (But Are 100% Real)	34:23	Arthur Blake Archives	3,454 views	2w ago	y28Jmm3pwdE
+deepfake debunked	1	The $25M Arup Deepfake | The deep secret	12:16	tally	1,201 views	3mo ago	YQHwNA3jaIg
+deepfake debunked	2	Investigating AI Deepfakes	34:21	Coffeezilla	2,868,096 views	7mo ago	srr0rRgF2Fw
+deepfake debunked	3	Anderson Cooper, 4K Original/(Deep)Fake Example	0:27	LipSynthesis	783,244 views	3y ago	3wVpVH0Wa6E
+deepfake debunked	4	Deepfakes are becoming harder to detect as AI scams and fake images spread: Analysis	5:53	Al Jazeera English	4,788 views	2mo ago	wp-otuBK9HU
+deepfake debunked	5	Unmasking the deepfake scammers	22:05	Jim Browning	509,052 views	4mo ago	1qy6CL6WP7I
+deepfake debunked	6	Unmask The DeepFake: Defending Against Generative AI Deception	14:46	IBM Technology	22,457 views	2y ago	cVvJgdm19Ak
+deepfake debunked	7	Don't Trust ANYTHING You See - Deepfakes Explained	4:57	Techquickie	447,065 views	7y ago	4JNBDwd40is
+deepfake debunked	8	How AI deepfakes are distorting truth, including coverage of news	2:43	Global News	15,672 views	9mo ago	2oWV3CzLRp0
+deepfake debunked	9	The Deepfake AI Meeting That Stole $25 Million	17:55	Funny Business	4,778 views	11mo ago	9P_UCDeJCX8
+deepfake debunked	10	The Atrioc Pokimane Deepfake Scandal Has Divided The Internet	31:03	Philip DeFranco	1,072,322 views	6d ago	UPPpSBydWrA
+deepfake debunked	11	Worker Sends $25 Million To Deepfake CFO In WILD Fraud Case #TYT	6:05	The Young Turks	72,953 views	2y ago	xF0nQKTfBiI
+deepfake debunked	12	Microsoft Teams Deepfake Detection | Resemble AI	2:07	Resemble AI	2 views	49 min ago	HOcuK1XhWSM
+deepfake debunked	13	Deepfake example. Original/Deepfake close shot Bill Gates.	0:29	LipSynthesis	261,403 views	3y ago	WzK1MBEpkJ0
+deepfake debunked	14	How to spot deepfakes and AI-generated images	3:18	New Scientist	127,108 views	2y ago	7akzhpx0EIU
+deepfake debunked	15	DeepFake Interview Gone Wrong: Warning to HR	1:10	HR Jetpack	7,015 views	1y ago	aH_C8VpDuwg
+deepfake debunked	16	The rise of deepfakes and how to stop them | FT Film	23:33	Financial Times	88,085 views	7mo ago	bE-5SJmAlQg
+viral health myth debunked	1	Doctor Debunks Medical Myths | WIRED	11:58	WIRED	1,888,396 views	6y ago	h-x7M-anEA0
+viral health myth debunked	2	Doctor Reacts To TERRIBLE TikTok Medical Advice	17:06	Doctor Mike	7,243,232 views	1y ago	VBduQSuqimc
+viral health myth debunked	3	Viral health trends: Myth of fact	5:54	PIX11 News	448 views	2w ago	ipEdzgGdRBs
+viral health myth debunked	4	Common Health Myths Science Has Proven Wrong	12:28	Educated Curiosity	30,261 views	9mo ago	yhzXY6kPdeI
+viral health myth debunked	5	Every Health & Fitness Myth That Was Finally Debunked	9:21	The Paint Explainer	146,856 views	1y ago	nNDkI8GIKJU
+viral health myth debunked	6	Myth Marathon: Experts Debunk 95 Health Myths	1:18:22	Insider Science	240,744 views	6y ago	OMfDNsTAN4w
+viral health myth debunked	7	Medical myths debunked: Nutrition, fitness, personal care	5:35	TODAY	9,659 views	3y ago	PzzkCQcn4jQ
+viral health myth debunked	8	Mental Health Experts Debunk 10 Stress Myths | Debunked	13:01	Insider Science	539,118 views	4y ago	u8rYWQ4-u1E
+viral health myth debunked	9	Health Myths Debunked!	2:17	Vital Longevity	3,497 views	1y ago	o_MzD0H7qKI
+viral health myth debunked	10	Totally Wrong Health Facts Everyone Still Believes	8:30	Explain The Things	243,483 views	11mo ago	69iuc4VabSM
+viral health myth debunked	11	True or False? Dr.Nene busts 10 BIGGEST Health Myths!	17:09	Dr. Nene	240,156 views	2y ago	5MRtorxx0AQ
+viral health myth debunked	12	Doctors debunk the top 5 COVID-19 vaccine myths	2:40	KSDK News	1,665 views	5y ago	1oi6OtgzmAY
+viral health myth debunked	13	Psychologists Debunk 25 Mental-Health Myths	17:10	Insider Science	2,222,262 views	6y ago	Ii5m8Ta1iBY
+viral health myth debunked	14	Common Health Myths Busted	5:03	Pfizer	9,104 views	8y ago	XdE-i872TCI
+AI fake animal video	1	Can You Spot Which Animal Video Is AI? | The Dodo	2:46	The Dodo	670,238 views	10mo ago	4t1QiwgEl6Q
+AI fake animal video	2	How To Create VIRAL Monetizable Animal & Wildlife Videos with AI	6:51	Earnings Blueprint	17,851 views	4mo ago	qz9PMFZ8lA0
+AI fake animal video	3	Obviously Fake AI Animal Videos To Trick Your Mom	15:10	7-ElevenZ	81,529 views	3d ago	EvCumNIUBaA
+AI fake animal video	4	The Most Creative Sora 2 AI Animal Videos Compilation	9:20	Star dubs 	140,027 views	1y ago	TNM8moLggbI
+AI fake animal video	5	How AI Can Be Bad For Animals | The Dodo	1:43	The Dodo	550,853 views	1y ago	l8YvKiS_kQc
+AI fake animal video	6	FAKE Animal Rescues Are Hurting Real Animals	9:07	KPassionate	413,112 views	1y ago	MMCJbvr-ueE
+AI fake animal video	7	AI Wildlife Videos are Silently Ruining Science	23:59	daninblue	777,318 views	3mo ago	5qf_4IPDc5U
+AI fake animal video	8	I Created Viral CCTV Animal Videos with FREE AI Tools	5:03	ReachMora	42,072 views	1y ago	dl0ypchncVA
+AI fake animal video	9	AI Made the Funniest Animal Interviews Ever 😂 You Have to See This!	1:11	YetiAF | AI Universe	156,169 views	1y ago	Hf_BEmR2sNs
+AI fake animal video	10	Sora 2 is UN-BELIEVABLE | Best Ai Dancing Animal Videos	1:11	Lisa's Audios ♡	9,560 views	1y ago	E1X05a0sGzE
+AI fake animal video	11	How to Make Viral “Security Camera” Animal Videos Using FREE AI Tools	4:26	The TechPulse	5,448 views	1y ago	pG_D7M7Xupk
+AI fake animal video	12	How to Create Viral Realistic AI Animal Videos From One Prompt | Seedance 2.5 unlimited generator 	8:30	A Tech Creations 	11,443 views	2mo ago	X5GPV_f4S88
+AI fake animal video	13	Assistant Challenges Mrs Engineer To Spot the AI Fake Funny Animal Videos	32:22	TheEngineeringFamily	87,344 views	1y ago	hF95r9hyalw
+AI fake animal video	14	Viral Trampoline Animal Videos Show How AI Can Go Really Wrong | The Dodo	2:41	The Dodo	1,950,609 views	1y ago	ydycD3iMhvc
+debunking viral internet myths	1	Debunking Viral TikTok Myths So You Don't Have To..	17:32	FaZe Rug	3,588,363 views	2y ago	_wprXDW0LmY
+debunking viral internet myths	2	Busting Viral Internet Myths! | Full Episode Compilation | MythBusters	2:27:23	MythBusters	73,667 views	1y ago	8fikBybHsig
+debunking viral internet myths	3	Debunking The 10 Most Widespread Internet Myths: Fact vs Fiction	3:46	Favio Fun Facts	26 views	1y ago	smaZJobcSbE
+debunking viral internet myths	4	Debunking viral ghost clips (this one had me STUMPED!)	39:17	John Wolfe	578,353 views	1y ago	FjHpmp8fFY8
+debunking viral internet myths	5	Debunking CNN's Viral 62 Million Men Hoax	55:55	Taylor Lorenz	157,599 views	5mo ago	mvzQ0WPzRSo
+debunking viral internet myths	6	Debunking Viral Internet Claims: Fact vs. Fiction	1:41	TruthswithTerry	18 views	2y ago	ey-D6NznjWk
+debunking viral internet myths	7	5 Internet Myths That Actually Turned Out to Be True | MythBusters	37:12	MythBusters	331,455 views	1y ago	xL_1dBIsoBk
+debunking viral internet myths	8	Debunking internet myths about PCR testing	17:07	potholer54	86,973 views	5y ago	9H2YA0JvfRc
+debunking viral internet myths	9	Doctor vs. Internet: Debunking Viral Health Myths & Misinformation! 🚫💊	6:00	WellnessVibes	4 views	1y ago	iJsyS85DPVw
+debunking viral internet myths	10	Internet Urban Legends DEBUNKED: 5 Viral Myths Exposed by Owlogy	6:40	Owlogy	49 views	1y ago	USLA8GLKlFU
+debunking viral internet myths	11	"The Truth Behind News and Myths 🌐: Debunking Viral Stories & Hidden Facts 🔍"	6:43	FactNation	3 views	1y ago	LElrqXSWxv4
+debunking viral internet myths	12	Debunking VIRAL Myths To See If They Are Real..	16:34	FaZe Rug	12,610,038 views	5y ago	E3YPkY3gyyE
+debunking viral internet myths	13	Debunking VIRAL Myths To See If They ACTUALLY Work!!! (INSANE)	8:49	John Daniel	1,112 views	5y ago	Vh8oALNHuzs
+debunking viral internet myths	14	20 Viral Tech Myths You Still Believe (Debunked with FACT or FAKE!)	7:09	Fact or Fake	9 views	1y ago	TLDWkdWh-64
+AI misinformation explained	1	AI Misinformation Explained in 100 seconds	2:13	robertus	942 views	1y ago	lpV3bigfMEE
+AI misinformation explained	2	Social media and the age of AI misinformation | Aishwarya Reganti | TEDxJacksonville	13:03	TEDx Talks	10,869 views	1y ago	lVkJsTY_n8Q
+AI misinformation explained	3	Exposing the viral 'AI slop’ that's fuelling online misinformation	2:41	CBC News	23,039 views	1y ago	SRIMu4g9ges
+AI misinformation explained	4	How to Tell What's Real and What's AI-Generated on Social Media	8:38	TODAY	4,030,395 views	7mo ago	MtEe3NJnqQs
+AI misinformation explained	5	Bad science: AI used to target kids with disinformation on YouTube - BBC World Service	10:02	BBC World Service	553,853 views	3y ago	ojjn9T_fuUw
+AI misinformation explained	6	AI accelerates spread of disinformation with realistic war videos	2:02	Al Jazeera English	14,973 views	7mo ago	JjauE7ZfRVg
+AI misinformation explained	7	How to avoid falling for AI misinformation | Ashley Coffey | TEDxUCO	11:08	TEDx Talks	2,162 views	2y ago	A-YHW6C6k_Y
+AI misinformation explained	8	Impact of Generative AI on Misinformation and Disinformation	1:02	spokeo	1,194 views	1y ago	GMdYA6Lmmas
+AI misinformation explained	9	AI Slop Is Destroying The Internet	9:52	Kurzgesagt – In a Nutshell	11,402,146 views	1y ago	_zfN9wnPvU0
+AI misinformation explained	10	How to Spot AI Disinformation with BBC Expert | Explainer | Newsround	1:36	BBC Newsround	9,305 views	3y ago	Pg3bNBhLUwc
+AI misinformation explained	11	Generative AI spreading Fake News	5:13	DW Shift	16,064 views	3y ago	zyhielIGpn4
+AI misinformation explained	12	AI Misinformation Floods West Asia War as Deepfakes Blur Reality | Explained | Spotlight	5:13	Firstpost	2,319 views	7mo ago	aH6h2BZ8uGg
+AI misinformation explained	13	'Fake News' explained: How disinformation spreads	6:59	Global News	150,129 views	7y ago	8fQdzVbQlaU
+AI misinformation explained	14	AI-generated images are spreading on social media, compounding hurricane misinformation	2:57	ABC News	15,042 views	2y ago	P6z4KhH9h50
+AI misinformation explained	15	Grokipedia Explained: Elon Musk’s AI Encyclopedia vs Wikipedia | Truth or Misinformation?	22:35	BitBiasedAI	1,313 views	9mo ago	PmK6kn2fmb4
+AI misinformation explained	16	How to Detect Deepfakes: The Science of Recognizing AI Generated Content	9:10	NOVA PBS Official	322,138 views	1y ago	GMoOCKkcd_w
+AI misinformation explained	17	AI Expert: How to Spot Fake Content and Avoid Misinformation Online	2:15	FOX 4 Now	718 views	8mo ago	0_hTQa5tyWw
+AI misinformation explained	18	The Catastrophic Risks of AI — and a Safer Path | Yoshua Bengio | TED	14:53	TED	751,608 views	1y ago	qe9QSCF-d88
+AI misinformation explained	19	AI Generated Lightning Video Debunked | Viral Fake Footage Explained | How AI Misinformation Spreads	3:40	H Vs The World	10 views	10mo ago	yCDa_gsaJ3U
+AI misinformation explained	20	AI Is Dangerous, but Not for the Reasons You Think | Sasha Luccioni | TED	10:19	TED	2,137,325 views	2y ago	eXdVDhOGqoE
+fact check viral claim	1	Can AI fact-check a viral claim? Here is how Wyper scores it	0:30	WYPER	1 view	7d ago	BfUkX9tbEHQ
+fact check viral claim	2	Fact-checking viral claims on Kamala Harris	2:19	KTVB	16,015 views	2y ago	DlikKUTdOj0
+fact check viral claim	3	Viral Tax Claims Fact-Checked: What’s Actually True?	0:46	InventWealth	1,040 views	2mo ago	1hxnehDK_5k
+fact check viral claim	4	Fact check: Misleading France protest videos go viral | DW News	2:31	DW News	50,576 views	2d ago	q0qXr_-g8Nc
+fact check viral claim	5	Video fact checking: How do I spot fake news? | Fact Check	4:20	DW News	50,091 views	4y ago	u8Pg-cD0ytg
+fact check viral claim	6	How DW fact-checks fake news | DW Fact Check	10:42	DW News	15,978 views	2y ago	4llDKvPukao
+fact check viral claim	7	Fact check: The fake animals going viral | DW News	2:18	DW News	12,616 views	1mo ago	iyxo8axmA2w
+fact check viral claim	8	Verify Kiya Kya | Video Verification: Here's How You Can Fact-Check Viral Videos	4:35	The Quint	41,695 views	4y ago	sPzKg_dPcg8
+fact check viral claim	9	Ed Sheeran hit by viral false claims after Macklemore controversy • FRANCE 24 English	4:54	FRANCE 24 English	23,099 views	1mo ago	9GYaJKDqLwE
+fact check viral claim	10	Before You Forward It: How to Check a Viral Claim | Better Every Day Podcast	22:25	Better Every Day Podcast	11 views	3w ago	eJYKSKYVt70
+fact check viral claim	11	We fact-checked a fake, viral video with a Trump supporter	3:59	CNN	1,854,148 views	6y ago	wOHU9xo_Pws
+fact check viral claim	12	FACT CHECK: Does Viral Video Show NSA Ajit Doval Threatening to Publish Nude Photos of CJP Leaders?	1:21	Factly	11,403 views	5d ago	ULvKaKws1n0
+fact check viral claim	13	🛑 PAUSE BEFORE YOU SHARE	1:13	FactCheck Africa	144 views	3w ago	cF6k_j6UGfs
+fact check viral claim	14	Cold-FX fact check: Does it work the way it claims to? (CBC Marketplace)	22:16	CBC News	89,008 views	11y ago	VtUhhO61X6Y
+fact check viral claim	15	Truth Behind the Viral Patrick Clancy Claims #shorts	1:16	BuzzSnipsClips	2,561 views	4d ago	y1VJTVSlfH8
+fact check viral claim	16	FACT CHECK: Viral Video Shows PM Modi Saying he hasn't Studied beyond 10th Standard?	2:01	Factly	16,635 views	3y ago	cXFGfdXSg4Q
+fact check viral claim	17	Fact check: Why the viral claims about Netanyahu's alleged death don't die | DW News	9:56	DW News	62,309 views	7mo ago	rSGRfjtj7oc
+fact check viral claim	18	How to Fact-Check Photos and Videos on Social Media.	8:21	BBC Hello Check	1,490 views	11mo ago	Zvh-MEp7Q1w
+fact check viral claim	19	FACT CHECK: Do Viral Visuals Show Massive Crowd Assembled for INDIA Bloc's 'Chalo Dilli' Rally 2026?	2:05	Factly	2,547 views	5h ago	NPyRRJodYw4
+fact check viral claim	20	FACT CHECK: Did Hayden Panettiere Die? The Truth Behind the Viral Hoax 🚨#shorts	0:06	Oliver updates 	1,883 views	14h ago	u39aVTr9hUc
+how many people have ever lived	1	How humans took over the world (and might lose it again) | How many people have ever lived and died?	14:02	History Calling	9,062 views	20h ago	lmEIL9yaFKo
+how many people have ever lived	2	The Data Minute: How many people have ever lived?	1:47	World Bank Group	78,788 views	13y ago	sPlHUXHVOHY
+how many people have ever lived	3	How Many People Have Ever Lived? Humanity’s Past and Future Explained	16:24	Echoes of the Blue Marble	530 views	10mo ago	lof13GGzIgI
+how many people have ever lived	4	How Many People Have Ever Lived On Earth?	3:21	That's a Fact	306 views	3y ago	2ZEQqF8BwoY
+how many people have ever lived	5	Distilled Demographics: How Many People Have Ever Lived on Earth?	5:21	Population Reference Bureau	221,055 views	15y ago	7WTctr5kviA
+how many people have ever lived	6	How many people might ever exist, calculated	9:51	Primer	1,048,116 views	4y ago	r6sa_fWQB_4
+how many people have ever lived	7	The Rarest Humans Who Have Ever Lived	16:04	The Crooked Explainer and The Dusty Explainer	712,692 views	1mo ago	0tWMViGcddU
+how many people have ever lived	8	How Many People Have Ever Lived? (And How Close We Came to Extinction)	6:24	Smartest Year Ever	1,271 views	1y ago	ZkWkk8to2bM
+how many people have ever lived	9	How Many People Have Ever Lived?	1:19	Population Reference Bureau	34,951 views	3y ago	3k-D36UqgL8
+how many people have ever lived	10	How Many People Have Ever Lived?	10:16	Eravast	18 views	1d ago	61dq7xk7gPQ
+how many people have ever lived	11	How Many People Have Ever Lived? (The Answer Is Shocking)	2:50	Magniscope	9 views	13d ago	90Xt50wdCQo
+how many people have ever lived	12	I Calculated How Many People Have Ever Lived	6:52	Neo Data Guy	778 views	1y ago	jt3d6kkJKpY
+how many people have ever lived	13	How Long Have Humans Existed?	0:55	Life Noggin	476,694 views	11y ago	Ve969_F71KI
+how many people have ever lived	14	How Many Humans Have Ever Lived? | Unveiling Humanity's Story #human #population #history	1:53	Urban Legends and Myths	161 views	2y ago	26UGZIpQ_G0
+how many people have ever lived	15	How Many People Have EVER Lived on Earth?	4:14	Little Big Questions	2 views	7d ago	RK5KEpPW2uE
+how many people have ever lived	16	How many Humans have Ever Lived?	2:58	Conversations with Strangers 	908 views	1y ago	7ZyZfooqbns
+how many people have ever lived	17	Are We All Related?	6:26	Be Smart	12,321,458 views	9y ago	mnYSMhR3jCI
+how many people have ever lived	18	How many people have ever lived on the earth (2021)	3:14	Nulligence with ShiGuru	7,434 views	6y ago	yDIE7tCJbzE
+most googled questions analysis	1	Alan Ritchson Answers The Web's Most Searched Questions | WIRED	14:29	WIRED	2,887,131 views	1y ago	9nU6tXCmar4
+most googled questions analysis	2	JENNIE Answers The Web's Most Searched Questions | WIRED	7:55	WIRED	4,348,724 views	2y ago	UGrTMEDAn7I
+most googled questions analysis	3	MrBeast Answers The Web's Most Searched Questions | WIRED	13:29	WIRED	2,405,007 views	9mo ago	FWl-LMxx5sg
+most googled questions analysis	4	Project Hail Mary Creators Answer The 50 Most Searched Questions | WIRED	22:16	WIRED	1,820,669 views	7mo ago	plGRMzsxpa4
+most googled questions analysis	5	50 Cent Answers the Web's Most Searched Questions | WIRED	4:46	WIRED	6,810,241 views	8y ago	N5KnKwTj6Ys
+most googled questions analysis	6	Dua Lipa Answers the Web's Most Searched Questions | WIRED	9:17	WIRED	15,467,375 views	5y ago	esfChb49_Rk
+most googled questions analysis	7	Stray Kids Answer the Web's Most Searched Questions | WIRED	8:35	WIRED	5,734,967 views	4y ago	8yyZr-9ydXs
+most googled questions analysis	8	Oscar Piastri answers Google's most searched questions	4:09	McLaren	326,022 views	3y ago	kz7rR-NjfuY
+most googled questions analysis	9	Daniel Ricciardo answers Google's most searched questions	4:43	McLaren	922,834 views	4y ago	5kGr-Zge2zU
+most googled questions analysis	10	MoistCr1TiKaL Answers The Web's Most Searched Questions | WIRED	8:09	WIRED	9,736,494 views	3y ago	5lEp4djm4s0
+most googled questions analysis	11	Lin-Manuel Miranda Answers the Web's Most Searched Questions | WIRED	6:57	WIRED	7,206,327 views	7y ago	XUZUxoUHnu8
+most googled questions analysis	12	The Boys Answer Their Most Googled Questions	1:05:13	The Boys	1,224,943 views	3mo ago	wLbDc-odu_Q
+most googled questions analysis	13	Jisoo Answers the Web's Most Searched Questions | WIRED	10:45	WIRED	6,223,339 views	3y ago	BcHub-31afc
+most googled questions analysis	14	Historian Answers Google's Most Popular Questions About WW1	30:00	History Hit	489,525 views	6mo ago	qFuYgMmCZ14
+most googled questions analysis	15	Alia Bhatt completes Google most asked questions....	3:43	Bollywood Life	3,351,448 views	9y ago	UBdXZPrQSvA
+most googled questions analysis	16	Minimum Wage cast answer the internet’s most searched questions	3:01	American High	247,587 views	11d ago	d2G-ACk9zsY
+most googled questions analysis	17	Lando Norris answers Google's most searched questions	6:13	McLaren	602,674 views	3y ago	09UpBrf-D1Y
+most googled questions analysis	18	Megan Thee Stallion Answers The Web's Most Searched Questions | WIRED	9:22	WIRED	854,809 views	1y ago	4Fhm9ulCwUU
+most common surname in the world data	1	Most Common Surname From Different Countries | World Data	2:41	World Data	908 views	2y ago	sBVN0BakA8w
+most common surname in the world data	2	Most Common Surname From Different Countries	2:28	Data Cart 3D	196 views	4y ago	ErOaZcw6JHQ
+most common surname in the world data	3	Most Common Surname From Different Countries	2:18	Top Data Comparison	521 views	3y ago	9L54Bka7B68
+most common surname in the world data	4	Most Common Surname From Different Countries	2:41	World Data HD	747 views	3y ago	yvKRNVgFouM
+most common surname in the world data	5	Most Common Surname From Different Countries | The Info Touch	2:24	The Info Touch	1,680 views	4y ago	l12wa2-y__A
+most common surname in the world data	6	37 Most Common Surname From Different Countries	2:29	Common Data	293 views	3y ago	maUcJCs5XhM
+most common surname in the world data	7	Most Common Surname From Different Countries	2:18	Genuine Data	51,162 views	4y ago	CDCNkbPB0Xo
+most common surname in the world data	8	Most Common Surname From Different Countries	2:19	All Data Stats	68 views	3y ago	ENDmG4PajAM
+most common surname in the world data	9	Most Common Surname From Different Countries | Top 20 Data	1:48	Top 20 Data	185 views	4y ago	_ErWW4uU5S4
+most common surname in the world data	10	Most Common Surname From Different Countries @genuinedata	1:46	World Data Diary	208 views	4y ago	Qt8aiP5isSs
+most common surname in the world data	11	most common surname from different countries comparision 📈📊 #datacompression#surname #worldstats	1:10	world stats	20 views	3y ago	M_GxqKKmToU
+most common surname in the world data	12	Most common surname from different countries	1:57	COMPARISON THOUGHTS	185 views	3y ago	5Ycgar5IC9U
+most common surname in the world data	13	Most Common Surname From Different Countries In The World	2:25	True Data	1,833 views	4y ago	vO8LhsYgD-A
+most common surname in the world data	14	Most Common Surname From Different Countries | Data Comparison	2:01	Data Comparison	683 views	4y ago	J1Secr54TfY
+most common surname in the world data	15	Most Common Surname From Different Countries	4:34	Learning Comparison	894 views	3y ago	qWQNYJ-c0KU
+most common surname in the world data	16	Most Common Surname From Different Countries	2:23	Wish Data	154 views	4y ago	AV43oemvX40
+most common surname in the world data	17	Most Common Surname From Different Countries	2:13	Fact's world Data	279 views	3y ago	65DCFnVCys4
+most common surname in the world data	18	Most Common Surname From Different Countries	2:15	World Info Data	69 views	4y ago	PZX3qptDlKA
+most common surname in the world data	19	Most Common Surnames From Different Countries I Data Marshal	2:37	Data Marshal	869 views	3y ago	drp8lj6Bpdc
+most common surname in the world data	20	Most Common Surnames in the World	1:22	WOW Cultures	1,006 views	2y ago	fVZO_eTbR7U
+which countries drink the most coffee	1	Which Country Drinks the Most Coffee?	1:21	ApexDataRace	123 views	4w ago	kkpO4EH77Us
+which countries drink the most coffee	2	The Most Coffee-Obsessed Countries on Earth (Italy Isn’t Even Top 5)	4:07	Big Side	404 views	3w ago	fiWh7HLuncc
+which countries drink the most coffee	3	Which Countries Drink the MOST Coffee? (2026)	3:24	TerraTally	27 views	1mo ago	0sUXjmMeGss
+which countries drink the most coffee	4	Which Country Drinks the Most Coffee in the World? (And Where It’s Most Expensive)	3:28	Global Lens	222 views	11mo ago	3yHwBm04xME
+which countries drink the most coffee	5	Tea vs Coffee: What Does Your Country Drink? ☕🍵 (Every Country)	3:57	Food Globe AI	3 views	3h ago	65vYaYMMgs4
+which countries drink the most coffee	6	7 Countries That Drink the Most Coffee - and 2 That Drink the Least, Data Shows	9:22	FoodRecipes247	8 views	3mo ago	X735k_R0YtQ
+which countries drink the most coffee	7	Who Drinks Most Coffee? ☕ Top 50 Countries (2026) 😳	3:11	Worldwide 	557 views	7mo ago	AQFvYh-kOV0
+which countries drink the most coffee	8	The World's Biggest Coffee Drinkers: Coffee Consumption by Country	4:38	Inferno Comparison	509 views	3mo ago	vk5ui84cQlo
+which countries drink the most coffee	9	Japan Picked Coffee. Vietnam Picked Tea. Every Country Mapped (2026)	15:15	Flaglings World	287 views	8d ago	ZbPg7RZ6y-s
+which countries drink the most coffee	10	5 Countries who Drink the Most Coffee	0:45	History Calendar	233 views	10y ago	zJ74-JD1Lo0
+which countries drink the most coffee	11	Who Drinks the Most Coffee? The Answer Depends	4:55	A Little More Curious	10 views	3w ago	CshwbbF_pEM
+which countries drink the most coffee	12	Largest COFFEE Producing Countries in the World	3:23	Rikkora Charts	527 views	4w ago	QmKM_6u1CAM
+which countries drink the most coffee	13	Coffee Consumption by Country: 60 Countries Ranked | Finland 12KG vs China 0.1KG - Who Drinks Most ?	2:32	Country Clash	18 views	2w ago	pCr7XS1MrV8
+which countries drink the most coffee	14	Which Countries Drink the Most Coffee? Monthly Consumption Rankings Revealed	3:38	WorldRankX	8 views	1y ago	ydHWzFm7aTw
+which countries drink the most coffee	15	Coffee-Drinking Country Can’t Grow a Single Bean or Where Does the World’s Coffee Actually Go?	1:01	ByteBuzzer	1 view	10d ago	uMJ1LmUO2vs
+most viewed wikipedia articles analysis	1	Most Cited Articles on English Wikipedia	15:26	Włodzimierz Lewoniewski	542 views	5mo ago	waBg-LR6wfY
+most viewed wikipedia articles analysis	2	57 Minutes of Wikipedia's Strangest Pages Quickly Summarized	57:38	Parallel Pipes	1,518,354 views	1y ago	6lQ1V5yg9sE
+most viewed wikipedia articles analysis	3	I Made a Graph of Wikipedia... This Is What I Found	19:44	adumb	4,418,441 views	2y ago	JheGL6uSF-4
+most viewed wikipedia articles analysis	4	6 Most Disturbing Wikipedia Articles	16:14	Chilling Scares	1,700,382 views	2y ago	ZUFujwogsAg
+most viewed wikipedia articles analysis	5	How to Track Wikipedia's Weekly Most-Viewed Articles	1:28	Evan Helps	No views	11d ago	a9c86a4kBQ4
+most viewed wikipedia articles analysis	6	Top Websites Used as Sources on Wikipedia	9:17	Włodzimierz Lewoniewski	602 views	2mo ago	uzl9eN93oS0
+most viewed wikipedia articles analysis	7	Application of SEO Metrics to Determine the Quality of Wikipedia Articles and Their Sources	23:27	Włodzimierz Lewoniewski	549 views	8y ago	sXW7PhkpUiY
+most viewed wikipedia articles analysis	8	Most Viewed Wikipedia Pages: Historical Figures (Pre-Modern)  |  Ep.63	1:03:38	10ish Podcast	17 views	6y ago	Lzamrb8eVNA
+most viewed wikipedia articles analysis	9	Most Visited Wikipedia Pages (2002–2026) 📚 What the World Searched For!	2:33	World Statistic	113 views	4mo ago	DIY-hrZWmcY
+most viewed wikipedia articles analysis	10	The Most Disturbing Wikipedia Pages 	32:35	DollFace3	150,376 views	9mo ago	QJtL37k8w7g
+most viewed wikipedia articles analysis	11	2022 FIFA World Cup: Griswold the AI Reads Popular Wikipedia Articles	2:01	Vault Analytics	28 views	8y ago	wL2-I164i2U
+most viewed wikipedia articles analysis	12	Darkest Wikipedia Pages Still Online Today	24:05	Visual Venture	1,134,341 views	5mo ago	WQw7KxKH8Ao
+most viewed wikipedia articles analysis	13	A Quiet Place: : Griswold the AI Reads Popular Wikipedia Articles	1:23	Vault Analytics	9 views	8y ago	g82vQunbJVY
+most viewed wikipedia articles analysis	14	Most Viewed Video Games on Wikipedia (2015–2026) | Bar Chart Race	11:11	World Ranking King	24 views	2w ago	pDwGwv4a60o
+most viewed wikipedia articles analysis	15	World War III in popular culture | Wikipedia audio article	41:45	wikipedia tts	119 views	7y ago	tbVnf--Mny4
+most viewed wikipedia articles analysis	16	Slightly unusual Wikipedia articles	4:24	Random Týpek	645,117 views	6y ago	PXx9TGsiwV0
+most viewed wikipedia articles analysis	17	World War II: Griswold the AI Reads Popular Wikipedia Articles	5:23	Vault Analytics	19 views	8y ago	ROVgAFF6aZo
+data visualization population history	1	Human Population Through Time (Updated in 2023) #datavisualization	6:19	American Museum of Natural History	1,815,405 views	3y ago	vJ5p3pZlBi4
+data visualization population history	2	Hans Rosling's 200 Countries, 200 Years, 4 Minutes - The Joy of Stats - BBC	4:48	BBC	11,497,984 views	15y ago	jbkSRLYSojo
+data visualization population history	3	Human Population Through Time #datavisualization	6:25	American Museum of Natural History	19,251,896 views	9y ago	PUwmA3Q0_OE
+data visualization population history	4	World Population - History & Projection (10,000 BC-2100)	10:13	Global Stats	1,070,023 views	2y ago	3CWCHEnscfw
+data visualization population history	5	The best stats you've ever seen | Hans Rosling	20:36	TED	4,411,319 views	19y ago	hVimVzgtD6w
+data visualization population history	6	World Population by Country (1960–2026) | Animated Data Visualization	11:31	World Data Motion	307 views	1mo ago	GoyAoHIsTX4
+data visualization population history	7	Europe Population Ranking by Country (0 AD – 2026) | Historical Data Visualization	4:46	Data Is Wonderful	644 views	8mo ago	M0BobLg6p24
+data visualization population history	8	Most Populous Cities in History — 2,000 Years in 20 Minutes (1 AD–2026)	21:36	Global Stats	55,934 views	6mo ago	_lYG0g4tp8s
+data visualization population history	9	Africa vs Europe vs Asia by Population Growth rate 1960-2025 | #asia #africa #europe	2:01	Data Visualization	3,644 views	3mo ago	9f6bznynpgY
+data visualization population history	10	How U.S. State Populations Changed | 1900–2026	8:01	InfoZoom	181,388 views	3mo ago	hgz4jKvno7c
+data visualization population history	11	2,000 Years of Population History (0–2026)	5:47	Tally & Time	13 views	2w ago	bw5OyB1BZAs
+data visualization population history	12	Population pyramids: Powerful predictors of the future - Kim Preshoff	5:02	TED-Ed	3,040,277 views	12y ago	RLmKfXwWQtE
+data visualization population history	13	How Chile’s Population Changed from 1950 to 2023 | Data Visualization	2:56	Happy Statistics	39 views	11mo ago	_8BoGlDh1K0
+data visualization population history	14	Data Visualization||population growth (1950-2024)	3:06	Data Visualization 	118 views	2y ago	WzbFQDUHa3k
+data visualization population history	15	How the Philippines Population Changed from 1903 to 2024 | Data Visualization	4:38	Happy Statistics	58 views	11mo ago	ydfW0DFMs4Y
+data visualization population history	16	Europe vs Asia by Working age population 1960-2025 | labourforce size comparison	2:16	Data Visualization	2,170 views	2mo ago	lfqomMfsI48
+data visualization population history	17	World Population Growth Evolution - 10,000 BC to 2025	9:10	Global Stats	31,835 views	1y ago	zdelYckktrc
+data visualization population history	18	A Brief History of Data Visualization	1:27:14	Stanford	19,806 views	9y ago	N00g9Q9stBo
+data visualization population history	19	Hans Rosling: Global population growth, box by box	10:16	TED	1,860,563 views	16y ago	fTznEIZRkLg
+data visualization population history	20	World Population History (1750–2100) | 350 Years of Human Growth | Visualization by Animated Data	3:32	StoryByNumbers	69 views	4mo ago	qCM7lVTX-kk
+history of baby names data	1	Why Do Baby Names Fall Out of Fashion? | Otherwords	7:30	Storied	651,358 views	2y ago	PJfysMnW6O0
+history of baby names data	2	Top 15 Baby Names in US from 1880 to 2019	4:58	Data Is Beautiful	1,129,818 views	7y ago	Ok_AmPGyfcM
+history of baby names data	3	Predicting the Most Popular Baby Names of 2040	10:47	Right of the Bell	47,813 views	3mo ago	qTXDjwhjAyw
+history of baby names data	4	The Origin Of Baby Names	2:44	Kazim Raza	758,961 views	16y ago	Jg9w0YSMLHY
+history of baby names data	5	How baby names are shaped by society and history	5:12	CBS News	3,846 views	5y ago	5wo2ivxbOcA
+history of baby names data	6	The Most Popular Baby Names In Every Decade | History By the Decade	11:00	HISTORY	47,767 views	5y ago	k17tj4ID4Rs
+history of baby names data	7	Timeline History Of Most popular baby girl names| Data Truck	5:48	DATA TRUCK	79 views	6y ago	Fmyv8WgKUWY
+history of baby names data	8	Most Popular Baby Boy Names in the US from 1880 to 2025	6:48	Data Is Powerful	1,173 views	1y ago	i2zMARLkeko
+history of baby names data	9	Most Popular Girl Name in Each U.S. State (1910–2015) | Animated Map	1:46	GeovisualStory	598,840 views	1y ago	DtiLRL1Ad04
+history of baby names data	10	America’s Most Popular Girl Names: Data from 1880 to 2025	4:27	Timeline Rank	6 views	3w ago	9a_EZhCRsQk
+history of baby names data	11	Most Popular Girl Names (1900-2025) cute baby names bar chart race	6:17	ishowdata	355 views	1y ago	-ZqItJByJ_8
+history of baby names data	12	Most Popular Boy Name in Each U.S. State (1910–2015) | Animated Map	1:46	GeovisualStory	318,601 views	1y ago	t8A7VivppzM
+history of baby names data	13	Most Popular Girl Names (1880-2020)	10:17	Data Is Beautiful	2,201,772 views	5y ago	fT0DurvFIDQ
+history of baby names data	14	Most Popular Top 10 Baby Boy Names in the US, Historical Data Ranked over Time (1971-2020)	4:53	Baby Stats	819 views	4y ago	gEWMglCIqfM
+history of baby names data	15	The Evolution of US Girl Names: Bubbled	4:27	Abacaba	1,792,102 views	11y ago	qVh2Qw5KSFg
+history of baby names data	16	Most Popular Baby Boy Names 1880 - 2019	7:19	Data Is Beautiful	614,654 views	7y ago	dVO4Q7Fe0AI
+history of baby names data	17	Why Do All Babies Have Unique Names Now?	31:48	Jordan Theresa	265,365 views	2y ago	2S3_y-ljUDo
+history of baby names data	18	Most Popular Top 10 Baby Girl Names you want to know!  Historical data played over time (1971-2020)	4:56	Baby Stats	524 views	4y ago	Fq7Ohxx555M
+history of baby names data	19	The Story of American Names: 145 Years of Baby Name Trends	5:58	Data By Numbers	28 views	9mo ago	YUoBfcxQ-Bc
+history of baby names data	20	Most Popular Boy & Girl Names in America (All Time) 1880-2025	5:25	LayeredData	251 views	2w ago	raxBYRTiJMs
+most watched youtube videos analysis	1	Most Viewed YouTube Videos	1:00	Sambucha	2,538,316 views	2y ago	cMC-zL_515k
+most watched youtube videos analysis	2	What is the MOST VIEWED YouTube Video?	8:11	Timeworks	93,074 views	7mo ago	rrwj98MpDGk
+most watched youtube videos analysis	3	How To Check The Most Replayed Part Of YouTube Video	2:32	Trevor Nace	19,139 views	2y ago	4iYg4ZB-PGo
+most watched youtube videos analysis	4	Most Viewed Youtube Videos of All Time (2006-2025)	9:12	Global Stats	139,457 views	1y ago	m_5oDOjjb-0
+most watched youtube videos analysis	5	How I Get Over 100,000,000 Views Per Video	8:09	MrBeast 2	8,470,323 views	1y ago	T7M3PpjBZzw
+most watched youtube videos analysis	6	What Is The MOST VIEWED Unlisted YouTube Video?	6:38	Timeworks	70,633 views	5mo ago	fix7Wop_5eg
+most watched youtube videos analysis	7	Trump makes MAJOR announcement on Israel aid	28:20	Fox News	38,828 views	1h ago	v7oEGGCbn1s
+most watched youtube videos analysis	8	Comparison: YouTube's Most Viewed Videos	3:00	WatchData	1,085,450 views	6y ago	62o7Qwnnnh0
+most watched youtube videos analysis	9	How To Check The Most Viewed Video On YouTube	2:07	Trevor Nace	3,480 views	2y ago	1vq0sXHkSyE
+most watched youtube videos analysis	10	DECEMBER 2026! How To See Your Most Watched YouTube Channels	2:59	subscribe if i helped you :)	28,950 views	10mo ago	iSdaq4n0r3Y
+most watched youtube videos analysis	11	Why 99% channels will never grow on YouTube	14:09	DecodingYT	3,653,185 views	1y ago	3KiosHI9WNw
+most watched youtube videos analysis	12	Youtubes Most Viewed Videos	10:33	LazarBeam	13,522,728 views	5y ago	hK8POwUShVw
+most watched youtube videos analysis	13	How To Get More Views On YouTube (2026 Update) #seo	7:05	AKUA VEE	2,311,271 views	1y ago	Nn7ygInIrEc
+most watched youtube videos analysis	14	The 2-Minute Algorithm Hack That Helps YouTube Recommend You!!	3:51	TubeBuddy	2,023,990 views	1y ago	wZonRKXyvzI
+most watched youtube videos analysis	15	How To Find Trending Topics On YouTube Before Everyone Else	27:44	Shane Hummus	49,441 views	1y ago	33lry2LGOhU
+data analysis surprising statistics	1	Data Analysis: How Much STATISTICS Do You Need to Know?	13:49	Thu Vu	107,317 views	5y ago	Kq5iPtAc_3I
+data analysis surprising statistics	2	This is How I Use Statistics as a Data Analyst	19:51	Lore So What	37,451 views	1y ago	VVM6lpQFsVo
+data analysis surprising statistics	3	Introduction to Statistics and Data Analysis	22:21	Steve Brunton	216,744 views	1y ago	QIXUTsdj_oA
+data analysis surprising statistics	4	Mastering Descriptive Statistics: The Foundation of Data Analysis	15:46	Art+Science with Kevin Hartman	18,644 views	1y ago	Q9sjvkVH_sc
+data analysis surprising statistics	5	Beyond the Numbers: A Data Analyst Journey | Anna Leach | TEDxPSU	13:42	TEDx Talks	1,180,841 views	8y ago	t2oOFs4WgI0
+data analysis surprising statistics	6	Statistics - A Full Lecture to learn Data Science (2025 Version)	4:55:09	numiqo	701,452 views	1y ago	K9teElePNkk
+data analysis surprising statistics	7	Nerdy Statistics You've Never Thought Of Before. Don McMillan	4:25	Dry Bar Comedy	559,559 views	4y ago	GKLu8Oq5BXY
+data analysis surprising statistics	8	Excel Data Analysis - From Beginner to Pro with Descriptive Statistics	10:04	MyOnlineTrainingHub	39,355 views	2y ago	sn9s5WLF5_E
+data analysis surprising statistics	9	Data Analytics Explained: The 21 Most Important Concepts to Know	24:55	Lore So What	60,467 views	1y ago	61vK_MliOSM
+data analysis surprising statistics	10	Best Course to Learn Statistics for Data Analysis	6:12	Alex The Analyst	146,752 views	5y ago	pYRG5X7110M
+data analysis surprising statistics	11	What is Statistics? A Beginner's Guide to Statistics (Data Analytics)!	20:21	numiqo	276,677 views	2y ago	Gi4GxE4obAc
+data analysis surprising statistics	12	What I *actually* do as a data analyst | salary, job, harsh reality	8:44	Agatha	544,544 views	2y ago	t2VuELCQBHA
+data analysis surprising statistics	13	All of Statistics in 1 Hour (ultimate study guide)	1:03:24	JensenMath	794,723 views	9mo ago	_Pyi12dn4Kw
+data analysis surprising statistics	14	Why you should love statistics | Alan Smith	12:50	TED	643,957 views	9y ago	ogeGJS0GEF4
+data analysis surprising statistics	15	Learn 80% of Data Analysis in Excel in Just 12 Minutes	12:09	Kenji Explains	243,064 views	1y ago	O1QfG5SXRkM
+data analysis surprising statistics	16	How statistics can be misleading - Mark Liddell	4:19	TED-Ed	1,756,407 views	10y ago	sxYrzzy3cq8
+Chinese internet slang explained	1	Chinese Internet Slang Explained: From "内卷" to "躺平" - What Gen Z Really Says Online	16:15	MandarinPod	1,916 views	1y ago	b3nyFXfD8Ps
+Chinese internet slang explained	2	10 Chinese Slang Words Textbooks Don’t Teach (But Everyone Uses!)	12:15	Grace Mandarin Chinese	21,666 views	8mo ago	e3-AoF9altw
+Chinese internet slang explained	3	Chinese Internet Slang Challenge | ft.@ShuoshuoChinese​	16:54	Grace Mandarin Chinese	48,712 views	5y ago	ZLavvScYd_s
+Chinese internet slang explained	4	Guide to Chinese Internet Slang	12:46	Learn Chinese with ChineseClass101.com	4,264 views	6y ago	7F4jTSMQnlY
+Chinese internet slang explained	5	[ASMR] Learn Chinese While You Sleep! Chinese Internet Slang 101 | Writing on Chalkboard Sound	25:24	YING ASMR	128,363 views	1y ago	piSXLREU6gk
+Chinese internet slang explained	6	5 Chinese Internet Slang Words You NEED to Know! 🔥	12:19	Hello Chinese !	866 views	1y ago	_gitJEjRheI
+Chinese internet slang explained	7	5 Chinese Internet SLANG Words You SHOULD know ｜Learn Chinese 学中文	5:18	Down To Earth Chinese	2,986 views	4y ago	weQvCcOQFuE
+Chinese internet slang explained	8	Master 6 Must-Know Chinese Gen Z Slang Words	11:48	RealTime Mandarin	1,624 views	7d ago	wn_eglUotd4
+Chinese internet slang explained	9	Do you know these 4 Internet Slang Words in Mandarin Chinese ?	2:39	Yunjuanyunshu	155 views	2y ago	GjMzGxWt0t8
+lying flat tang ping explained	1	WHAT IS 'LYING FLAT'? (TANG PING)	4:20	YOUR CONTENT GUIDE	475 views	4y ago	eI6t_pRXW58
+lying flat tang ping explained	2	China’s “Bed Rotting” Obsession	9:46	Wonny	2,961,865 views	10mo ago	E1C_4xLedBg
+lying flat tang ping explained	3	Why Are Chinese Lying Flat? - Tang Ping Phenomenon - Intermediate Chinese - Chinese Audio Podcast	30:25	Mandarin Corner	108,671 views	4y ago	QXJ2k5lwCss
+lying flat tang ping explained	4	【Pandaily】Everything You Need to Know About "Lying Flat" (躺平)	3:20	Pandaily	620 views	4y ago	vvuPhrczd74
+lying flat tang ping explained	5	Meet China’s young ‘rat people’ who burrow in bed to avoid stresses of life	3:38	CNN	191,538 views	1y ago	z2O86fT8FO0
+lying flat tang ping explained	6	Why China sees ‘lying flat’ as a security threat	14:17	South China Morning Post	497,897 views	2mo ago	_gwsrH8mczI
+lying flat tang ping explained	7	PM Lee on the ‘tang ping’ or lying flat trend	1:20	Mothership	4,431 views	2y ago	c7bT42a-xxk
+lying flat tang ping explained	8	Are You Lying Flat? (躺平, tǎng píng) #china #languagehumor #culture #memes	10:43	China Decoded 	12 views	5mo ago	_j3Iyv2S8CY
+lying flat tang ping explained	9	Why China Made Quitting Illegal	15:19	Sam Szuchan	68,082 views	3mo ago	EQR6QIAJRZw
+lying flat tang ping explained	10	“Lying Flat” is Making Beijing Anxious | China's Silent Revolution | Three-child Policy	9:44	China Observer	538,064 views	5y ago	C4mFiU7Giu8
+lying flat tang ping explained	11	Downwardly Mobile Seniors & Lying Flat Youth (Tang Ping): The Global Trap	10:41	Late Cap Girl	27 views	4mo ago	EK366WH76Fk
+lying flat tang ping explained	12	Xuan bought a $6000 apartment in a remote Chinese town to "lie flat" | ABC News	5:57	ABC News (Australia)	549,699 views	2y ago	eMfcC643Odo
+lying flat tang ping explained	13	Why Chinese Gen Z Are Refusing To Work	11:44	Dumanity	1,097,518 views	7mo ago	QPv-rRgLDMw
+lying flat tang ping explained	14	The Most Dangerous "Spies" in China: Why Tangping（Lay Flat） is Now a Crime	6:58	Inland Echo	261 views	6mo ago	SVOjGnavFkw
+lying flat tang ping explained	15	Work to Death or Don’t Work at All: The 2 Extremes of Chinese Work Culture	17:01	Louis Zhao	102,131 views	1y ago	5Sx4H3F2hko
+lying flat tang ping explained	16	China’s Slacker Youths: Why They Went From 'Lying Flat' To 'Let It Rot' | Insight | Full Episode	45:42	CNA Insider	3,759,286 views	4y ago	GJ7S-nKmAr4
+lying flat tang ping explained	17	Lying flat - China's Silent Revolution	8:22	serpentza	877,399 views	5y ago	uWl7njLlXLU
+lying flat tang ping explained	18	'Lying Flat' or 'Tang Ping' Movement: How Workers Are Fighting Back Against Employer Expectations	8:36	Xceedable	2,578 views	4y ago	CzVmfCEYKPE
+996 work culture China explained	1	Asia’s Deadliest Work Cultures: From 996 to Karoshi	10:16	Rice Degree	105,127 views	1y ago	NkbkkpRHweM
+996 work culture China explained	2	China’s 996 Work Culture: The Dark Truth They Don’t Want You to Know	15:51	China Insider with David Zhang	248,355 views	1y ago	rEvHPM72E_g
+996 work culture China explained	3	The Extreme 996 Work Culture in China	16:42	VICE Asia	10,404,711 views	5y ago	l8wWoQ3_F00
+996 work culture China explained	4	brutal work culture 996 forms of modern slavery (China)	3:45	White Fence	1,555 views	1y ago	vuK3tv24pDA
+996 work culture China explained	5	Working in China | The Brutal Reality of the 996 Work Culture	24:20	Creative Curiosities	1,999 views	3w ago	B00anJNksW0
+996 work culture China explained	6	China's EXTREME 996 Work Culture (12 Hours, 6 Days a Week) #grindreel #vice	15:28	Joshua Fluke	93,637 views	5y ago	mxWxfHuTAtA
+996 work culture China explained	7	996, Budaya Kerja Ekstrim di Cina	16:38	VICE Indonesia	669,260 views	5y ago	1GNCRlbOBjs
+996 work culture China explained	8	The Horrific Life of a Chinese Worker	20:20	The Icarus Project	201,548 views	4y ago	WKLUvEx1-gE
+996 work culture China explained	9	Narayana Murthy reignites 72-hour work week debate, cites China’s ‘996’ culture — what is it?	3:17	Business Standard	1,999 views	11mo ago	SgXxW0QrbtI
+996 work culture China explained	10	What is the reality about work in China? 996 Work Culture	7:07	China Admissions	16,306 views	4y ago	GNX-bz5qRFc
+996 work culture China explained	11	China’s 72-Hour Workweek — Is It Actually Real?  | "996" Explained	10:50	Nano Ahil	70 views	3mo ago	gnrv01Cr88c
+996 work culture China explained	12	China Is Saying Goodbye to 996 Work Culture—Here’s Why	2:49	China Spark	225,224 views	1y ago	uprYsKMsSOQ
+996 work culture China explained	13	vol 057：China's 996 Work Culture	7:43	牧野武文	46 views	6mo ago	3JXI1O6l6Rw
+996 work culture China explained	14	China's Extreme 996 Work Culture | Why Chinese People work so hard	8:25	Training Day	1,419 views	1y ago	BR-kypex3T8
+996 work culture China explained	15	Ask China Anything: Do you support the 996 work culture?	4:21	TechNode	24,764 views	7y ago	kz5PntzynZU
+996 work culture China explained	16	China's 996 work culture is killing its workers	3:40	ConsumeHQ	14,317 views	7y ago	7eRrw5-mUKI
+996 work culture China explained	17	Is The Extreme 996 Work Culture In China True? | Street Interview	11:32	Asian Boss	306,009 views	2y ago	mK2LSOO4Ttg
+996 work culture China explained	18	The Extreme 996 Work Culture in China	9:04	Narrative EN	11,308 views	3y ago	PIOXlDslli8
+neijuan involution explained	1	【Pandaily】Everything You Need to Know About "Involution" (内卷)	3:41	Pandaily	1,673 views	5y ago	zM9_O7dI_h0
+neijuan involution explained	2	What Is China's 'Anti-Involution' Campaign to Stamp Out Price Wars?	2:55	Bloomberg Television	28,907 views	1y ago	Y12F3lc3SLU
+neijuan involution explained	3	Is Involution a problem in China?  Yes, contra Hasan.	21:55	I Think So	2,206 views	10mo ago	i_3CoetBZ2o
+neijuan involution explained	4	Lying Flat and Involution: China’s Two New Catchphrases Explained	20:57	The China Memo	69 views	3mo ago	bPrhw6BnkOM
+neijuan involution explained	5	Combating 'neijuan': How will Chinese society deal with over-competition?	29:17	CGTN	3,830 views	1y ago	ZSUJ0OoeZeI
+neijuan involution explained	6	China’s Involution Crisis Explained: How Price Wars Are Devastating The World’s 2nd Largest Economy	12:04	Macro Decoded	2,525 views	1y ago	XHXLmnI0mzk
+neijuan involution explained	7	What is involution (内卷)?	6:19	PBG - Productive Back Garden	4,628 views	5y ago	lLcHC44BMyE
+neijuan involution explained	8	The Involution Trap: Why China Is Exporting Its Economic Crisis	5:28	World Around You	286 views	2mo ago	86dxLZ2vRc0
+neijuan involution explained	9	The Phenomenon of NEIJUAN (Watch before its too late)	5:58	MRKAY	218 views	1y ago	3FRVb3jUnfs
+neijuan involution explained	10	How will China's anti-involution campaign impact its EV industry? Strategist explains	4:18	CNBC International Live	1,192 views	1y ago	ZoYe3kd1_iQ
+neijuan involution explained	11	Neijuan: The Ultimate Grind Culture Phenomenon	8:48	Wiki Synth	353 views	2y ago	kgPErn5TEm4
+neijuan involution explained	12	THE “INVOLUTION”	3:21	China 24	1,012 views	5y ago	HgOV-gO1jH4
+neijuan involution explained	13	The Involution Trap: China’s Real Plan for the West | Prof. Jiang	8:36	Như Tú	23 views	6mo ago	0sHUtetvt4I
+neijuan involution explained	14	China’s supply-side 'anti-involution' push may hurt short-term growth but aims to cure deeper issues	5:01	CNBC International Live	1,567 views	1y ago	dmxNLBBgGG0
+neijuan involution explained	15	China's Youth Can't Find Jobs: The Truth About The "Involution" Crisis	7:26	ERAzine	15 views	9mo ago	5nxbXFe7IcU
+neijuan involution explained	16	The Involution Revolution	9:42	Jim Stroud	125 views	5y ago	t3vdNUzySEg
+Chinese short drama apps explained	1	Best Short Drama App in 2026? Top Short Drama Apps You Should Try!	1:58	Filmoments	64,906 views	2mo ago	o_BR67YF9YU
+Chinese short drama apps explained	2	Best Short Drama App in 2026? Top Short Drama Apps You Should Try!	1:52	How to Online	1,624 views	3w ago	eY9fhL5aqcA
+Chinese short drama apps explained	3	How to Watch Full Episodes of Short Dramas Without Paying | 100% Free Methods	1:19	Filmoments	214,921 views	10mo ago	vWueuXLzRds
+Chinese short drama apps explained	4	Top 7 Short Drama Apps in 2026 RANKED!	4:19	Filmoments	15,656 views	1mo ago	7kBm-ovV8Fw
+Chinese short drama apps explained	5	Why China’s 2-Minute Micro Dramas Are Poised To Take Over The U.S.	9:32	CNBC	411,811 views	1y ago	HaQb4jabtKM
+Chinese short drama apps explained	6	PineDrama vs MiniSeries TV — which short drama app is better?	3:31	Filmoments	1,284 views	4w ago	VFYebkCcTIs
+Chinese short drama apps explained	7	2 Short Drama Apps You Can Watch for Free in 2026	2:09	Filmoments	788 views	6d ago	4ycP8vZC3MU
+Chinese short drama apps explained	8	PineDrama vs ReelShort vs DramaBox — Which Short Drama App Is Actually Best?	3:34	Filmoments	10,090 views	1mo ago	pCfdyLTDVLw
+Chinese short drama apps explained	9	The Micro Drama Pandemic Of China	8:10	Jeff Gao	310,482 views	1y ago	P7QRfK6-lIg
+Chinese short drama apps explained	10	Where to Watch Full Episodes of Short Dramas for FREE (No Coins, No Subscription)	2:00	Filmoments	50,059 views	2mo ago	vcLxF9U6Bfs
+Chinese short drama apps explained	11	top best short drama app. free short drama app without payment. chinese short drama. 1 minute short 	1:20	MixTik	18,655 views	1mo ago	jPv9OMN6z38
+Chinese short drama apps explained	12	Best Apps to Watch Chinese Drama & Turkish Drama in Hindi (2026) | C Drama Hindi mein Kaise Dekhen	3:51	Samrat Streaming Zone	237,014 views	1y ago	TEtzT4f0-nU
+Chinese short drama apps explained	13	China Cracked the 90-Second Drama. Now it's Taking Over American Phones. | WSJ	7:41	The Wall Street Journal	108,968 views	7mo ago	FWP-nYc12XM
+Chinese short drama apps explained	14	How to Build Your Own Short Drama Series with AI (Full Workflow)	9:52	CyberJungle	139,903 views	3mo ago	vTDFmcvoEsM
+Chinese short drama apps explained	15	🔥 Top 3 Best Shorts Drama App | Watch & Download Korean & Chinese Shorts Drama In Hindi | Full HD	5:19	Gaming Antidote	63,985 views	7mo ago	1vOPj-1HfF0
+Chinese short drama apps explained	16	Download full Chinese short-dramas and AI dramas in 1080p MP4 in seconds with Hongguo Downloader​ !	0:25	hongguodownloader	4,747 views	2mo ago	NvTK-U3a_I4
+Chinese short drama apps explained	17	Best Free Short Drama App for iPhone	1:03	Filmoments	3,233 views	1mo ago	HG1E_EQuxPk
+Chinese short drama apps explained	18	How to Build a Micro-Drama App Like ReelShort or DramaBox | Vertical Drama App Development 2026	8:07	Idea Usher	2,258 views	1mo ago	8k4iyiHJr0U
+Douyin vs TikTok differences	1	Tik Tok in US vs. Tik Tok in China: 5 Crazy Differences	7:29	Sara Jane Ho	68,395 views	5y ago	luVqOeFYjtQ
+Douyin vs TikTok differences	2	TikTok in China versus the United States | 60 Minutes	1:24	60 Minutes	374,067 views	3y ago	0j0xzuh-6rY
+Douyin vs TikTok differences	3	TikTok and Douyin: What you need to know	3:00	CNBC Television	10,178 views	3y ago	E7VoN-MEsKQ
+Douyin vs TikTok differences	4	So I Tried Using Chinese TikTok..	22:44	HardlyTommyNFG	393,718 views	3y ago	fe2cSVWd8eI
+Douyin vs TikTok differences	5	Chinese vs. American TikTok Bingo	24:24	HansumFella	383,862 views	1y ago	2j_ns0bSPYk
+Douyin vs TikTok differences	6	¿Por qué TikTok es diferente en China? Douyin vs TikTok: Educación vs Entretenimiento.	8:22	NeuroImartx	833 views	1y ago	B9n3XUFs2eQ
+Douyin vs TikTok differences	7	What are the Main Differences Between Douyin vs Tiktok?	1:24	SMH America	405 views	3y ago	zEiufgy-8bQ
+Douyin vs TikTok differences	8	Chinese Douyin VS Tiktok (English Version)	2:38	Kinjoys--Online Marketing in China	1,599 views	4y ago	srbzx6Z9jvM
+Douyin vs TikTok differences	9	The "Male Manipulators" of Douyin	10:33	Wonny	2,464,711 views	9mo ago	ZAhxztyayYI
+Douyin vs TikTok differences	10	The "Female Manipulators" of Douyin	20:22	Wonny	1,772,016 views	9mo ago	b0Fd5vHyve4
+Douyin vs TikTok differences	11	This Video Will Change Your View of CHINA! (no more lies)	11:18	Living in China	1,412,477 views	1y ago	ED9iaYliMSg
+Douyin vs TikTok differences	12	Chinese TIKTOKs #1 | Viral in CHINA but, UNSEEN in the West!	7:55	numuves	563,064 views	5y ago	DEVstljAV4Y
+Douyin vs TikTok differences	13	CHINA IS F*CKING WILD (Rednote Douyin) | Reaction	22:00	Hot Jam Comedy	30,502 views	1y ago	bLsVW1BYQfM
+Douyin vs TikTok differences	14	Top 10 Chinese tik tok filter failures.	3:20	hongpingmike	2,870,340 views	4y ago	WIGMlHB6tSU
+Douyin vs TikTok differences	15	The "Face Copying" Hospitals of China	12:45	Wonny	2,542,914 views	6mo ago	l9AdRippOyw
+Douyin vs TikTok differences	16	Chinese TikTok is Unhinged..	16:12	Tranium	127,543 views	2y ago	_cQb1VPH0vw
+Douyin vs TikTok differences	17	USA vs China The TikTok war (And Why It's Way More Serious Than You Think	11:36	The Monopoly Files	309 views	1y ago	qLTulp55qDQ
+Douyin vs TikTok differences	18	Chinese girls did not know I could speak Chinese until this happened, they got shocked!	38:27	Fel Thommy	2,015,921 views	1y ago	XHRMGAU_C_8
+Chinese live streaming ecommerce explained	1	The Chinese Livestream Seller Takeover	19:36	Edvasian	446,592 views	2y ago	5xf1hp5oaCw
+Chinese live streaming ecommerce explained	2	The Bizarre World of Chinese “3 Second” Livestream Selling	13:25	Edvasian	1,067,063 views	2y ago	W10rOBn7MBk
+Chinese live streaming ecommerce explained	3	China Turns to Live-Streaming to Boost Consumer Spending	12:52	Rafa Goes Around!	21,614 views	1y ago	VnT8fBZATOU
+Chinese live streaming ecommerce explained	4	How to Livestream to Chinese Consumers	5:02	Alibaba Group	107,029 views	6y ago	elAEoeadhWY
+Chinese live streaming ecommerce explained	5	China's "3 second" E-Commerce Streamer	11:35	China Insider with David Zhang	194,557 views	2y ago	p3RhRB3YJks
+Chinese live streaming ecommerce explained	6	China's AI Livestream Formula	8:19	Wonny	393,452 views	1y ago	6J6KvBVqae0
+Chinese live streaming ecommerce explained	7	In China, The Future of Shopping Is Already Happening	10:52	Bloomberg Originals	504,825 views	5y ago	JQIV7GkQiqc
+Chinese live streaming ecommerce explained	8	TikTok Shop Millionaire: How I Sold $42 Million In 17 Hours On TikTok Shop	24:26	Shop House	36,555 views	11mo ago	tSPOwn4bmcQ
+Chinese live streaming ecommerce explained	9	China's live e-commerce boom sees a dramatic surge	3:05	Business Today	328 views	4y ago	iX70HZahXwY
+Chinese live streaming ecommerce explained	10	Inside China’s Massive Livestream Shopping Industry	4:45	Walkabout Rojo	24,413 views	3y ago	6cA6pRvA3ZM
+Chinese live streaming ecommerce explained	11	China Can Clone Its Biggest Streamers — What Happens To Everyone Else	15:19	Eastern Core	436 views	4w ago	y3Gc1JYiPQ0
+Chinese live streaming ecommerce explained	12	Livestreaming in China is the future of e-commerce	4:43	Dr. Teo Pham | TEO Podcast | TEO AI	7,970 views	6y ago	riUnx5G12mE
+Chinese live streaming ecommerce explained	13	How Chinese Live-Streaming Apps Make Money	1:54	The Wall Street Journal	72,225 views	10y ago	nHmsytDdWGQ
+Chinese live streaming ecommerce explained	14	Why live streaming is becoming China’s most-profitable form of electronic media	4:34	South China Morning Post	210,864 views	7y ago	bXbatlWx-tY
+Chinese social media trends explained	1	6 Chinese Social Media Trends	1:59	Kantar	788 views	11y ago	SoynGk7wTqY
+Chinese social media trends explained	2	Exploring China's crazy Instagram culture	20:02	aini	627,453 views	9mo ago	dEB8V-dQ5aQ
+Chinese social media trends explained	3	The Micro Drama Pandemic Of China	8:10	Jeff Gao	310,482 views	1y ago	P7QRfK6-lIg
+Chinese social media trends explained	4	Chinese Beauty Filters Are Out of Control	16:13	Edvasian	1,031,973 views	8mo ago	fH3869_0GY8
+Chinese social media trends explained	5	The Most Popular Chinese Social Medias In China That YOU NEED TO KNOW	9:22	Silas Yan	135,428 views	3y ago	POtzFlqeo8I
+Chinese social media trends explained	6	DEEP | Unlock Chinese 6 Big Social Media Platforms (More Than Words, I Show You)	17:34	Inside China with Tone	44,851 views	1y ago	wq33mVO2A90
+Chinese social media trends explained	7	Chinese social media hits a new low... (非洲客户) 'My African Customer...' 🇨🇳	13:22	Chopsticks and Trains	1,886 views	8mo ago	Y5hh90WpH2c
+Chinese social media trends explained	8	China’s “Bed Rotting” Obsession	9:46	Wonny	2,961,865 views	10mo ago	E1C_4xLedBg
+Chinese social media trends explained	9	Tech: US Tiktok users flock to Chinese social media app RedNote • FRANCE 24 English	6:56	FRANCE 24 English	80,177 views	1y ago	SMiMqj_bJAw
+Chinese social media trends explained	10	Every Chinese Social Media App Explained	8:09	The China Explainer	681 views	6mo ago	CDYpIdSrrbk
+Chinese social media trends explained	11	China's "Adult Baby" Obsession	11:03	Wonny	1,096,182 views	8mo ago	cecXqSLhs7A
+Chinese social media trends explained	12	Why is China's Internet so Unique? -- Social Media Marketing in China	8:11	KAWO	16,363 views	4y ago	Dn9Tw0sxtso
+Chinese social media trends explained	13	video 1：Chinese Social Media (Why I Only Post on YouTube Now）	0:56	Hisnow	119,412 views	1y ago	om_bmIiU5v0
+Chinese social media trends explained	14	China ranks 'good' and 'bad' citizens with 'social credit' system	4:37	FRANCE 24 English	887,823 views	7y ago	NXyzpMDtpSE
+Chinese social media trends explained	15	Chinese Social Media Explained - Life Without Instagram/YouTube	5:58	BeerBiceps Uncut	10,387 views	2y ago	D6TMl0QhCVg
+Chinese social media trends explained	16	Six Chinese Social Media Platforms You Need to Know	7:41	Tait Lawton	6,835 views	4y ago	Bxd3W9FpaXI
+Chinese social media trends explained	17	America’s Obsession with “Chinese Tiktok”	17:20	Edvasian	469,047 views	1y ago	tq85bJfBqZM
+Chinese social media trends explained	18	Chinese SOCIAL MEDIA, everything you NEED to know... | China Updates & Trends #1	11:30	Jen Tomski	47,991 views	5y ago	X3Dl9iUABB4
+Chinese social media trends explained	19	China's Deadly "Plastic Head" Obsession	11:01	Wonny	4,704,672 views	8mo ago	k7hq_PmiyiQ
+Chinese social media trends explained	20	chinese social media	8:49	Foir	43,309 views	1y ago	6VNaX2jui18
+Chinese internet culture explained	1	Secrets of the Chinese Internet | Richard Hames meets Tianyu Fang	1:49:07	Novara Media	65,281 views	4w ago	W-H1upgX6U0
+Chinese internet culture explained	2	China's AI Bubble Is Bursting	2:17	Lessons in Internet Culture and Lessons in Meme Culture	831,617 views	5d ago	kBQ9KA4x6uo
+Chinese internet culture explained	3	The Peak Of Chinese Internet War	23:58	Jeff Gao	710,606 views	10mo ago	n3D4UHMdqcw
+Chinese internet culture explained	4	The World According to the Chinese Internet, with Yi-Ling Liu	1:12:39	Adam Conover	28,804 views	3mo ago	XmhtG2jHmX8
+Chinese internet culture explained	5	What are real Chinese internet memes look like	3:17	Leo Peng	348,372 views	3y ago	xrABM4BtwAM
+Chinese internet culture explained	6	Why Is Everyone Turning Chinese?	8:38	Lessons in Internet Culture and Lessons in Meme Culture	131,222 views	8mo ago	hC2qkYVxc6A
+Chinese internet culture explained	7	Exploring China's crazy Instagram culture	20:02	aini	627,453 views	9mo ago	dEB8V-dQ5aQ
+Chinese internet culture explained	8	Is Chinese Internet Even Real?	23:27	China Insider with David Zhang	227,522 views	11mo ago	_rfqFTBKqpE
+Chinese internet culture explained	9	How China censors the internet	2:37	South China Morning Post	172,320 views	7y ago	ajR9J9eoq34
+Chinese internet culture explained	10	How culture made Japanese Internet design "Weird"	12:51	cynzy	1,082,166 views	3y ago	Opy-SjDU0UY
+Chinese internet culture explained	11	The Intriguing Politeness Of Chinese Internet Culture Explained	12:28	CritterTheBoy	593 views	1y ago	1yJaDcwLYns
+Chinese internet culture explained	12	How China is creating a new kind of internet	10:44	Sam Ellis	794,377 views	1y ago	_Z5RbmFcjjc
+Chinese internet culture explained	13	How China tightly controls its internet - What in the World podcast, BBC World Service	14:09	BBC World Service	80,527 views	1y ago	scc72QLvzzg
+Chinese internet culture explained	14	The Horrors of the Chinese Internet Explained	8:48	Locked Internet	31 views	8d ago	pNZ33BBt4VU
+Chinese internet culture explained	15	The Disturbing Internet Horrors of China [Vol.1]	25:48	Question	84,365 views	1y ago	krhFLge-UEk
+Chinese internet culture explained	16	The rapid growth of the Chinese internet -- and where it's headed | Gary Liu	12:42	TED	129,250 views	8y ago	WBqnzn77MEE
+Chinese internet culture explained	17	The Dark Side of China's Internet	27:32	/sinistral	19,334 views	7mo ago	N7X6Vrcxw40
+Chinese internet culture explained	18	Chinese Internet Slang Explained: From "内卷" to "躺平" - What Gen Z Really Says Online	16:15	MandarinPod	1,916 views	1y ago	b3nyFXfD8Ps
+Chinese internet culture explained	19	Professor Answers China Questions | Tech Support | WIRED	36:18	WIRED	1,764,023 views	1y ago	1oh8mk_PJS0
+Chinese viral video explained	1	China's Viral Videos EXPOSED!	26:45	Professor Of How	1,157,591 views	4mo ago	_-3h79ioEHs
+Chinese viral video explained	2	How to Make Chinese Drama Explain Videos & Get Monetized Before 2027 ! ( Complete Guide)	4:59	Tazz Ai	43,326 views	2w ago	L1Png6nHjU0
+Chinese viral video explained	3	China Z10 Helicopter Viral Video ने दुनिया में मचाया गर्दा, AI बताने वाले जान लें पूरा सच। America	3:25	Live Hindustan	57,768 views	9h ago	dtqNqR8UUUY
+Chinese viral video explained	4	How to create chinese shorts like a Pro 🔥 || Step-by-Step Full Free Course	11:05	NexQ	110,298 views	1y ago	DVZd53P321A
+Chinese viral video explained	5	I Tried Going Viral On Chinese TikTok	16:48	Sambucha	690,252 views	1y ago	k1gmnQDHJqg
+Chinese viral video explained	6	I Made $15,000 Posting Chinese Shorts (here's how)?	14:03	Cross Rhythm	920,481 views	2y ago	eOVWuE3_zMk
+Chinese viral video explained	7	Why China Is Divided Over This Rising Viral Rapper—Skai Isyourgod (Lanlao)	24:14	Yugene Lee	678,131 views	1y ago	GQB4bqJjlEY
+Chinese viral video explained	8	How India's Unknown Men Exposed China's Biggest Lie?! 😂	12:28	varun upasani	120,106 views	4mo ago	C1gXTLklki4
+Chinese viral video explained	9	Viral video of new robot released by Chinese Unitree freaks out social media	2:15	NBC News	1,305,209 views	3mo ago	GHbywXK2NMo
+Chinese viral video explained	10	3 Days Chinese Shorts Upload Challenge – 1K Subscriber LIVE Result ! 😳	12:46	Raky Grow	247,844 views	11mo ago	LDurPWg9qyw
+Chinese viral video explained	11	Learn to make Chinese Shorts like this | Viral Video Formula 2025 | 100% Monetize | Explain Buzz	8:55	Avnish Tech हिंदी	167,289 views	11mo ago	8uP_GcQpTbg
+global average height by country data	1	Ranking 195 Countries by Average Height	16:44	okz data point	78,419 views	3mo ago	M_gNWygEuUA
+global average height by country data	2	Average Men Height From Different Countries	3:46	EvoData	3,261 views	1y ago	xZzzt0MQmQA
+global average height by country data	3	Average Height by Country 📏2025 | Tallest & Shortest Nations	7:17	THE MOST	112,571 views	10mo ago	ABiyvDcFjJE
+global average height by country data	4	195 Countries by Average Height 2026	14:06	Taher's Info	6,005 views	2mo ago	9fXpiJqyJQc
+global average height by country data	5	Eurasian countries by Average Adult male height 1914 to 2024 | Asia vs Europe Average Height	3:30	Data Visualization	10,496 views	3w ago	r1OlY_-fvuU
+global average height by country data	6	Average Human Height by Country 2026 🌍📏 | 50 Countries Compared | @DataHaider 	3:20	TopTenHaider	762 views	1mo ago	6c28fHBsFRc
+global average height by country data	7	Average Height by Country 2026 📏 | Tallest & Shortest Nations(Tallest Men's Height)	5:56	Global Top 100 	355 views	6mo ago	a7EdfBVbedc
+global average height by country data	8	Average Human Height by Country (2020) | Height Comparison	4:11	Warm Up 3D Studios	1,944,774 views	6y ago	rWHDtVZkKfc
+global average height by country data	9	Average Height by Country (Men & Women)	12:34	Atlaspedia	3,104 views	1mo ago	5a1Uuplf_QE
+global average height by country data	10	Men and Women's Average Height by Country | Tallest Countries	16:16	Excellent English Now	936 views	1y ago	l6dQR8kkh6Q
+global average height by country data	11	Average Height in Every Country - Where Does India Rank?	10:25	World Data Report	45 views	6d ago	TZZn6b10_L0
+global average height by country data	12	Average Height by Country - 2025 UPDATED	14:19	FactRank World	353 views	1y ago	K0oBzLH4400
+global average height by country data	13	How Tall Is Your Country?	3:03	WatchData	31,336 views	1y ago	W9R-6Vf1cDE
+global average height by country data	14	Which country has the tallest people in the world? | Average Height by Country 2024	4:21	Country Data 3D	2,616 views	2y ago	k02gePCnCBI
+global average height by country data	15	Average Male Height by Country 2026: The Visual Scale Comparison	4:15	CompareSphere	336 views	6mo ago	nfQIPvEDxVc
+global average height by country data	16	Ranking 100 Countries by Average Male Height	8:01	Kami Data Comparison	515 views	1mo ago	0JjgQXe2jVE

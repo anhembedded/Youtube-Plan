@@ -59,6 +59,7 @@ Các trang web dùng làm nguồn (`Docs/README.md` §7) được tải về ng�
 | SRC-81 | https://www.youtube.com/results (20 truy vấn) | 200 | .txt (bảng kết quả đã trích) | xem đầu tệp |
 | SRC-82 | https://www.youtube.com/results (tìm kênh) | 200 | .txt | xem đầu tệp |
 | SRC-83 | https://wikimedia.org/api/rest_v1/metrics/pageviews | 200 | .txt | xem đầu tệp |
+| SRC-84 | https://www.youtube.com/results (40 truy vấn) | 200 | .txt | xem đầu tệp |
 
 **Không tải được:** SRC-61 (Bigsby, HTTP 403), SRC-63 (Oosterwijk, bị chặn), SRC-16 (AdSense Terms: chỉ có bộ chọn quốc gia), SRC-19 (Transparency Report: chỉ có khung JavaScript), SRC-29 (Midjourney: HTTP 403). Các nguồn này vẫn chỉ là link trong sổ nguồn; xem lại bằng trình duyệt.
 

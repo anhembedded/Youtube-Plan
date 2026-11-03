@@ -1,0 +1,61 @@
+# Sàng lọc sơ bộ 4 hướng ngách mới (2026-11-03)
+
+**Phiên bản:** 0.1 · **Task:** [TASK-002](../../../../Tasks/backlog/TASK-002_screen-four-niche-directions.md) · **Khung:** [Discover §2](Discover.md) (ma trận 5 trụ cột, TR-1 đến TR-5, ba bẫy hệ thống)
+
+## At a glance
+| | |
+| :--- | :--- |
+| Câu hỏi | Bốn hướng owner thấy hợp (Phật giáo đại chúng, kiểm chứng tin lan truyền và nội dung AI giả, dữ liệu tự đo cho câu hỏi tò mò, giải thích hiện tượng mạng Trung Quốc) có nhu cầu, đối thủ và rủi ro ra sao? |
+| Kết quả | Cả 4 hướng đều có nhu cầu thật trên YouTube và đều có người lớn chiếm chỗ. Khoảng trống chỉ thấy ở các chủ đề hẹp: Thiền tông Trung Hoa trong hướng Phật giáo, các câu hỏi dữ liệu cụ thể, hiện tượng mạng Trung Quốc mới. Kiểm chứng tin bị chiếm bởi kênh có thương hiệu và người thật; hợp với kênh giọng AI kém nhất |
+| Thứ tự đề xuất để làm Discover kỹ | 1. Phật giáo, góc Thiền tông và văn hóa đại chúng. 2. Hiện tượng mạng Trung Quốc. 3. Dữ liệu tự đo. 4. Kiểm chứng tin (để sau) |
+| Giới hạn | 10 truy vấn chung mỗi hướng, không phải chủ đề cụ thể; tìm kiếm YouTube bị cá nhân hóa và ưu tiên video phổ biến; chưa đo nhu cầu tìm kiếm, RPM, giờ làm |
+| Tiếp theo | Owner chọn hướng để mở thư mục ngách và epic Discover riêng |
+
+## 1. Cách đo
+10 truy vấn tiếng Anh mỗi hướng, đặt trước khi đo; tối đa 20 kết quả mỗi truy vấn trên trang tìm kiếm YouTube (SRC-84, công cụ [youtube_search.py](../../../../.github/scripts/youtube_search.py)). Chỉ số tính trên video dài từ 10 phút. Truy vấn chung thường trả về video phổ biến nhất, nên số này đo **có nhu cầu hay không và ai đang chiếm**, không đo khoảng trống chi tiết như ở ngách lịch sử (SRC-81).
+
+| Hướng | Kết quả | Video dài | Trung vị lượt xem (video dài) | Dưới 1.000 | Từ 100.000 | Từ 1 triệu | Đăng dưới 12 tháng |
+| :--- | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+| Phật giáo đại chúng | 189 | 127 | 30.449 | 14 | 43 | 5 | 37 |
+| Kiểm chứng tin, nội dung AI giả | 136 | 49 | 240.744 | 3 | 27 | 12 | 22 |
+| Dữ liệu tự đo, câu hỏi tò mò | 175 | 53 | 107.317 | 12 | 27 | 16 | 22 |
+| Hiện tượng mạng Trung Quốc | 161 | 74 | 127.953 | 8 | 43 | 15 | 30 |
+
+So sánh để đọc: ở ngách lịch sử, 58% video dài dưới 1.000 lượt xem (SRC-81). Ở 4 hướng này, tỷ lệ đó thấp hơn nhiều, nhưng do truy vấn chung ưu tiên video phổ biến; chưa kết luận được là ít cạnh tranh hơn.
+
+## 2. Đánh giá từng hướng
+### 2.1 Phật giáo dưới góc nhìn đại chúng
+- **Nhu cầu (Fact, SRC-84):** có; 43 trên 127 video dài trên 100.000 lượt; video công án Thiền cao nhất 3,1 triệu (kênh AudioBuddha), "Buddhism and quantum physics" 2,8 triệu (một bài giảng học thuật).
+- **Đối thủ:** kênh đọc audio, kênh học thuật, kênh trích podcast; nhiều kênh không mặt người.
+- **Khoảng trống có tín hiệu:** góc Trung Hoa ít hơn: "Huineng Platform Sutra story" cao nhất 56.050; Thiền tông Trung Quốc có video 860.301 nhưng chỉ một kênh lớn (UsefulCharts). Cần đo bằng chủ đề cụ thể (từng thiền sư, từng công án).
+- **Chính sách (Fact, SRC-73):** nội dung kích động hay hạ thấp người khác vì tôn giáo không thân thiện với quảng cáo; nội dung giáo dục và tài liệu được xét theo ngữ cảnh.
+- **Hợp với ràng buộc của dự án:** hình trừu tượng, không cần toạ độ, không cần người thật; nguồn kinh điển nhiều; bài học cho khán giả (MV-4) có sẵn; Thiền tông nối lại với nguồn tiếng Trung.
+- **Rủi ro:** mảng triết lý chữa lành bị kênh AI làm hàng loạt (TR-2, chưa đo số kênh AI); diễn giải sai giáo lý.
+
+### 2.2 Kiểm chứng tin lan truyền và nội dung AI giả
+- **Nhu cầu (Fact, SRC-84):** rất lớn; trung vị 240.744; 12 video trên 1 triệu.
+- **Đối thủ:** thương hiệu lớn và người thật có chuyên môn: WatchMojo, Doctor Mike, Coffeezilla, Corridor Crew, TED, CBC News.
+- **Chính sách (Fact, SRC-73):** "Educational or documentary content with a focus on debunking harmful misinformation" nằm trong mục có thể kiếm tiền.
+- **Không hợp ràng buộc:** độ tin cậy dựa vào người thật và chuyên môn; giọng AI không mặt người là điểm yếu với khán giả cần tin. Phải dùng chính video lan truyền để phân tích, tức tư liệu bên thứ ba (C1). Chủ đề theo tin tức nên không lâu bền và đòi hỏi làm nhanh, khó trong 14 giờ/tuần. Rủi ro pháp lý khi nói một người tung tin giả.
+- **Kết luận sơ bộ:** đứng cuối.
+
+### 2.3 Dữ liệu tự đo cho câu hỏi tò mò
+- **Nhu cầu (Fact, SRC-84):** có; WIRED, TED, Data Is Beautiful, adumb có video trên 1 triệu.
+- **Khoảng trống có tín hiệu:** vài câu hỏi cụ thể không có video dài liên quan trong kết quả ("most common surname in the world data": 0 video dài; "which countries drink the most coffee": video dài duy nhất 287 lượt).
+- **Hợp với ràng buộc:** hình là biểu đồ (đã làm được ở pilot); dữ liệu công khai đo bằng API là thứ kênh AI làm hàng loạt khó bắt chước.
+- **Rủi ro:** lệch xa ý ban đầu (truyện Trung Quốc); chủ đề rời rạc, khó giữ một cụm 15 đến 20 video (TR-5); nhu cầu của từng câu hỏi phải đo riêng.
+
+### 2.4 Giải thích hiện tượng mạng Trung Quốc cho người nói tiếng Anh
+- **Nhu cầu (Fact, SRC-84):** rất lớn; "996 work culture" 10,4 triệu (VICE Asia), "tang ping" 3,76 triệu (CNA Insider), Wonny tổng 12,6 triệu trong mẫu.
+- **Đối thủ:** hãng tin và người sáng tạo có mặt, thường sống ở Trung Quốc hoặc nói tiếng Trung.
+- **Khoảng trống có tín hiệu:** hiện tượng mới hơn ít video: "neijuan involution" cao nhất 3.830; "Chinese short drama apps explained": 0 video dài.
+- **Hợp với ý ban đầu:** đúng "truyện từ mạng xã hội Trung Quốc" và lợi thế ngôn ngữ của dự án.
+- **Rủi ro:** muốn giải thích một video lan truyền thì phải chiếu nó, tức tư liệu bên thứ ba (C1, R-2); chủ đề chính trị nhạy cảm; người thật bị nêu tên (R-9); owner không đọc tiếng Trung (R-8); tin thời sự nhanh cũ.
+
+## 3. Kết luận sơ bộ
+1. **Phật giáo, góc Thiền tông Trung Hoa và văn hóa Phật giáo đại chúng:** hợp nhất với ràng buộc (hình, nguồn, bài học, an toàn người thật) và còn tín hiệu khoảng trống ở góc Trung Hoa. Rủi ro chính là bị trùng với kênh AI chữa lành.
+2. **Hiện tượng mạng Trung Quốc:** nhu cầu lớn nhất và đúng ý ban đầu, nhưng vướng tư liệu bên thứ ba và chính trị.
+3. **Dữ liệu tự đo:** có lợi thế khó bắt chước, nhưng xa ý ban đầu và rời rạc.
+4. **Kiểm chứng tin:** để sau; đối thủ là thương hiệu và người thật.
+
+Không hướng nào đã đủ bằng chứng để chọn: chưa có RPM, nhu cầu tìm kiếm theo chủ đề cụ thể, số kênh AI cùng mảng, giờ làm mỗi video.

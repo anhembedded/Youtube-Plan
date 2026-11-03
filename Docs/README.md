@@ -29,6 +29,7 @@
 | [Phản biện ngách đã chọn (ba câu hỏi bác bỏ)](Project-Management/Initiation-phase/Discover/Niche-Red-Team.md) | 2 Discover (mở lại, D-010) | 0.1 Kiểm tra ba tầng, ma trận, CR-23, CR-24; R-9, R-10 thêm vào Approach |
 | [AMN-4 Chinese History Retold](Niches/AMN-4_Chinese-History-Retold/Niche.md) | 2 Discover (mở lại, D-011) | 0.2 Đối chiếu ma trận 5 trụ cột, TR-1 đến TR-5, ba bẫy hệ thống; chờ owner duyệt |
 | [EPIC-002 Discover ngách lịch sử](../Tasks/epics/EPIC-002_discover-chinese-history/discover/README.md) | 2 Discover (EPIC-002) | 0.1 Độ phủ tiếng Anh 20 chủ đề, quy mô kênh; các mục còn lại đang làm |
+| [Sàng lọc 4 hướng ngách mới](Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md) | 2 Discover | 0.1 Phật giáo, kiểm chứng tin, dữ liệu tự đo, mạng Trung Quốc; thứ tự đề xuất |
 | [Evidence (bản lưu các trang nguồn)](Evidence/README.md) | Mọi gate | Bản tải ngày 2026-11-03 của các nguồn có link, kèm hash; chỉ để kiểm chứng |
 | [Case Studies](Case-Studies/CS-001_avoiding-tool-first-thinking-trap.md) | Portfolio / Phỏng vấn | CS-001 & CS-002 Hoàn thành |
 | [De-risk](Project-Management/Initiation-phase/De-risk/De-risk.md) | 3 De-risk | 0.2 In progress |
@@ -198,6 +199,7 @@ Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. R
 | SRC-81 | Kết quả tìm kiếm công khai của YouTube cho 20 chủ đề sử Trung Quốc (tối đa 20 dòng mỗi chủ đề) — https://www.youtube.com/results | Số đo của trợ lý | Đo 2026-11-03; [bản lưu](Evidence/SRC-81.txt); công cụ [youtube_search.py](../.github/scripts/youtube_search.py); kết quả bị cá nhân hóa, không phải mẫu ngẫu nhiên |
 | SRC-82 | Kết quả tìm kiếm kênh công khai của YouTube (số người đăng ký) cho 16 kênh lịch sử | Số đo của trợ lý | Đo 2026-11-03; [bản lưu](Evidence/SRC-82.txt); một kết quả khớp nhầm kênh |
 | SRC-83 | Wikimedia Pageviews API: lượt xem bài Wikipedia tiếng Anh 2025-10 đến 2026-09 cho 12 trên 20 chủ đề — https://wikimedia.org/api/rest_v1/metrics/pageviews | Số đo của trợ lý | Đo 2026-11-03; [bản lưu](Evidence/SRC-83.txt); chỉ báo gián tiếp của nhu cầu |
+| SRC-84 | Kết quả tìm kiếm công khai của YouTube cho 40 truy vấn sàng lọc 4 hướng ngách — https://www.youtube.com/results | Số đo của trợ lý | Đo 2026-11-03; [bản lưu](Evidence/SRC-84.txt); truy vấn chung, kết quả cá nhân hóa |
 | SRC-74 | Podcastor, "How to Start a True Crime YouTube Channel" — https://podcastor.ai/blog/how-to-start-a-true-crime-youtube-channel | Hướng dẫn của công ty bán công cụ (Assumption) | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-74.txt); nguồn an toàn hơn và cảnh báo AP, Reuters |
 
 ## 8. Case studies (Hồ sơ tình huống thực chiến)
