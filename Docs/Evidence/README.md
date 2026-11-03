@@ -56,4 +56,4 @@ Các trang web dùng làm nguồn (`Docs/README.md` §7) được tải về ng�
 
 **Chưa lưu:** các nguồn không có link (SRC-11 đến SRC-15, SRC-18, SRC-20, SRC-23 đến SRC-26), các bài báo 2021 của vụ Ngao Thái (SRC-32 đến SRC-38, vụ đã bỏ), ảnh chụp màn hình và tin nhắn của owner (SRC-52, SRC-53), và SRC-42 (aqscls.com, lỗi chứng chỉ TLS).
 
-Quan sát khi lưu: tiêu đề hiện tại của SRC-6 là "Disclosing use of GenAI content", khác tên "altered or synthetic content" mà các tài liệu cũ dùng; nội dung xem [S-5 v2 §2](../Project-Management/Initiation-phase/De-risk/S5_youtube-studio-audit.md).
+Quan sát khi lưu: tiêu đề hiện tại của SRC-6 là "Disclosing use of GenAI content", khác tên "altered or synthetic content" mà các tài liệu cũ dùng; nội dung xem [S-5 v2 §2](../Niches/AMN-1_Extreme-Survival/Videos/baiyin-2021/S5_youtube-studio-audit.md).

@@ -7,7 +7,7 @@
 - **Success rule:** tổng giờ owner tự bấm cho mọi khâu ở §2 **không vượt 14 giờ** (một tuần làm việc theo C3), và mọi khoản tiền có hóa đơn (khoản đầu tiên, $1,1 cho ElevenLabs, mới là lời owner). Ngưỡng chi phí do owner đặt ở C2 (Q-002 chưa chốt), nên chưa có ngưỡng đạt/không đạt cho tiền, chỉ có số thật.
 - **Failure rule:** nếu tổng giờ vượt 14 → cắt bớt trước khi thêm công cụ: bỏ Interlude và đoạn nối ở Act 4 của S-2 (khoảng 300 từ, chưa thêm dữ kiện nào), giảm số ảnh AI. Ghi lại phần nào bị cắt.
 - **Timebox:** không có; thời gian chính là thứ cần đo. Owner dừng đo khi file MP4 hoàn chỉnh đã xuất.
-- **Thuộc Task:** [EPIC-001C4](../../../../Tasks/epics/EPIC-001_project-start/incomplete/EPIC-001C4_pilot-assembly-timebox.md) | **Gate:** De-risk (Gate 3)
+- **Thuộc Task:** [EPIC-001C4](../../../../../Tasks/epics/EPIC-001_project-start/incomplete/EPIC-001C4_pilot-assembly-timebox.md) | **Gate:** De-risk (Gate 3)
 
 ---
 
@@ -20,7 +20,7 @@ Việc mua gói, tạo tài khoản và chọn công cụ là quyết định c�
 | Dữ kiện có nguồn | [S-1 v3](S1_baiyin-fact-freeze.md) | Sourced Draft, owner miễn đối chiếu bản gốc |
 | Kịch bản tiếng Anh | [S-2 v2 §2](S2_pilot-script-voice.md) | Blueprint Ready, 1.890 từ |
 | Ba clip bản đồ và sáu ảnh | [S-3 v2](S3_pilot-map-visual.md) | Chưa tạo; toạ độ camera còn TODO |
-| Giọng đọc | ElevenLabs Starter, owner đã mua ([D-006](../../../Decisions/D-006_use-elevenlabs-starter-for-pilot.md)) | Chưa tạo audio |
+| Giọng đọc | ElevenLabs Starter, owner đã mua ([D-006](../../../../Decisions/D-006_use-elevenlabs-starter-for-pilot.md)) | Chưa tạo audio |
 | Phần mềm dựng | DaVinci Resolve bản Free | Có bản Free (SRC-30); chưa kiểm chứng đủ cho -14 LUFS |
 
 ---
@@ -49,7 +49,7 @@ Từ tổng này, owner kết luận hai điều: video đầu mất bao lâu, v
 
 ## 3. Chi phí thật
 
-Điền từ hóa đơn hoặc màn hình thanh toán. Giá niêm yết đã kiểm tra nằm ở [Benchmark](../Discover/AI-Tools-Benchmark.md) (SRC-27, SRC-29, SRC-30, SRC-48, SRC-49); đó là giá tham chiếu, không phải chi phí đã trả.
+Điền từ hóa đơn hoặc màn hình thanh toán. Giá niêm yết đã kiểm tra nằm ở [Benchmark](../../../../Project-Management/Initiation-phase/Discover/AI-Tools-Benchmark.md) (SRC-27, SRC-29, SRC-30, SRC-48, SRC-49); đó là giá tham chiếu, không phải chi phí đã trả.
 
 | Hạng mục | Gói đã chọn | Số tiền thật (USD) | Chứng từ | Ghi chú |
 | :--- | :--- | :---: | :--- | :--- |

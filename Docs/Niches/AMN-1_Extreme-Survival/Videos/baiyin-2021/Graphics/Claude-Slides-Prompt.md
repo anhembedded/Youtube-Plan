@@ -1,6 +1,6 @@
 # Lời nhắc để tạo slide trên claude.ai (gói Pro)
 
-Dùng khi muốn tạo slide thay hoặc thêm cho [đồ họa dữ liệu](README.md). Mở một cuộc trò chuyện mới trên claude.ai, dán toàn bộ khối bên dưới. Kiểm từng con số với bảng dữ kiện [S-1 v3](../../Project-Management/Initiation-phase/De-risk/S1_baiyin-fact-freeze.md) trước khi dùng; mọi số trong lời nhắc đã lấy từ đó.
+Dùng khi muốn tạo slide thay hoặc thêm cho [đồ họa dữ liệu](README.md). Mở một cuộc trò chuyện mới trên claude.ai, dán toàn bộ khối bên dưới. Kiểm từng con số với bảng dữ kiện [S-1 v3](../S1_baiyin-fact-freeze.md) trước khi dùng; mọi số trong lời nhắc đã lấy từ đó.
 
 ```text
 Create a 16:9 slide deck (10 slides) for a documentary video about the 2021 Yellow River Stone Forest 100 km mountain race in Gansu, China. The deck will be screen-recorded behind a voiceover, so each slide must be readable in 5 seconds and work on its own.

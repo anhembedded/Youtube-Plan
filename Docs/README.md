@@ -17,28 +17,28 @@
 | [Stakeholders](Project-Management/Stakeholders.md) | 1 Clarify | Draft |
 | [Vocabulary](VOCABULARY/README.md) | All | Draft |
 | [Discover](Project-Management/Initiation-phase/Discover/Discover.md) | 2 Discover | 0.9 Đã rà soát 2026-11-03: dữ kiện dựa trên nguồn ⚠️ là Assumption; điểm ma trận là nhận định chủ quan |
-| [AMN-1 Extreme Survival](Project-Management/Initiation-phase/Discover/AMN-1_Extreme-Survival-Disasters.md) | 2 Discover (Sourcing Spike) | 1.1 Đã rà soát: số liệu SRC-24 là Assumption |
-| [AMN-2 Dark Investigative](Project-Management/Initiation-phase/Discover/AMN-2_Dark-Asian-Investigative.md) | 2 Discover (Sourcing Spike) | 1.1 Đã rà soát; không được chọn (D-002) |
+| [AMN-1 Extreme Survival](Niches/AMN-1_Extreme-Survival/Niche.md) | 2 Discover (Sourcing Spike) | 1.1 Đã rà soát: số liệu SRC-24 là Assumption |
+| [AMN-2 Dark Investigative](Niches/AMN-2_Dark-Asian-Investigative/Niche.md) | 2 Discover (Sourcing Spike) | 1.1 Đã rà soát; không được chọn (D-002) |
 | [System Thinking](Project-Management/Initiation-phase/Discover/System-Thinking.md) | 2 Discover | 2.1 Đã rà soát: gỡ diễn đạt tuyệt đối |
 | [AI Tools Benchmark](Project-Management/Initiation-phase/Discover/AI-Tools-Benchmark.md) | 2 Discover | 2.2 Giá đã kiểm tra lại; các đánh giá chất lượng chưa đo |
 | [YouTube Policies Compliance](Project-Management/Initiation-phase/Discover/YouTube-Policies-Compliance.md) | 2 Discover | 1.1 Sửa điều khoản Earth Studio và Midjourney theo nguồn đã đọc |
 | [CR-22 Đề bài đoạn thử 2 phút](Project-Management/Initiation-phase/Discover/CR-22_Visual-Cost-Test.md) | 2 Discover (mở lại, D-010) | 0.1 Đề bài; bảng kết quả để trống |
-| [T-B Vụ Hugjiltu: dữ kiện và lời đọc](Videos/hugjiltu-1996-2014/Facts-and-Script.md) | 2 Discover (mở lại, D-010) | 0.1 16 dòng dữ kiện, lời đọc 2 phút; chưa có giọng đọc |
-| [Dự án video (mỗi video một thư mục)](Videos/README.md) | 3 De-risk | Quy ước thư mục; Hugjiltu có dữ kiện, lời đọc và [lời nhắc hình](Videos/hugjiltu-1996-2014/Visual-Prompts.md) |
+| [T-B Vụ Hugjiltu: dữ kiện và lời đọc](Niches/AMN-2_Dark-Asian-Investigative/Videos/hugjiltu-1996-2014/Facts-and-Script.md) | 2 Discover (mở lại, D-010) | 0.1 16 dòng dữ kiện, lời đọc 2 phút; chưa có giọng đọc |
+| [Ngách và video (mỗi ngách một thư mục)](Niches/README.md) | 2 đến 3 | Hai ngách AMN-1 và AMN-2, mỗi ngách có `Niche.md` và `Videos/`; quy ước thư mục |
 | [Ngách án: nguồn hình và quy tắc C1](Project-Management/Initiation-phase/Discover/Crime-Niche-Visual-Sourcing.md) | 2 Discover (mở lại, D-010) | 0.1 Chính sách đã đọc; thông lệ ngách là Assumption |
 | [Phản biện ngách đã chọn (ba câu hỏi bác bỏ)](Project-Management/Initiation-phase/Discover/Niche-Red-Team.md) | 2 Discover (mở lại, D-010) | 0.1 Kiểm tra ba tầng, ma trận, CR-23, CR-24; R-9, R-10 thêm vào Approach |
 | [Evidence (bản lưu các trang nguồn)](Evidence/README.md) | Mọi gate | Bản tải ngày 2026-11-03 của các nguồn có link, kèm hash; chỉ để kiểm chứng |
 | [Case Studies](Case-Studies/CS-001_avoiding-tool-first-thinking-trap.md) | Portfolio / Phỏng vấn | CS-001 & CS-002 Hoàn thành |
 | [De-risk](Project-Management/Initiation-phase/De-risk/De-risk.md) | 3 De-risk | 0.2 In progress |
-| [Spike S-1 (Baiyin Fact Freeze v3)](Project-Management/Initiation-phase/De-risk/S1_baiyin-fact-freeze.md) | 3 De-risk | Sourced Draft — chờ owner đối chiếu bản gốc (SRC-45) |
-| [Spike S-1 v1–v2 (Ao Tai, lịch sử)](Project-Management/Initiation-phase/De-risk/S1_ao-tai-fact-freeze.md) | 3 De-risk | Đã bỏ (D-004) |
-| [Spike S-2 (Pilot Script & Voiceover)](Project-Management/Initiation-phase/De-risk/S2_pilot-script-voice.md) | 3 De-risk | Blueprint Ready (v2 cho vụ Bạch Ngân) — chưa có file audio |
-| [Spike S-3 (3D Maps & AI Visuals)](Project-Management/Initiation-phase/De-risk/S3_pilot-map-visual.md) | 3 De-risk | Blueprint Ready (v2 cho vụ Bạch Ngân) — chưa có clip/ảnh thật |
-| [Spike S-4 (Pilot Assembly & Timebox)](Project-Management/Initiation-phase/De-risk/S4_pilot-assembly-timebox.md) | 3 De-risk | Protocol Ready (v2 cho vụ Bạch Ngân) — chờ owner bấm giờ |
-| [Spike S-5 (YouTube Studio Audit)](Project-Management/Initiation-phase/De-risk/S5_youtube-studio-audit.md) | 3 De-risk | Protocol Ready (v2 cho vụ Bạch Ngân) — chờ file MP4 |
-| [Pilot brief (video số 01)](Project-Management/Initiation-phase/De-risk/Pilot-Brief.md) | 3 De-risk | 0.1: yêu cầu chung cho S-2 đến S-5, kèm đối chiếu; chờ owner duyệt |
-| [Đặc tả ba clip bản đồ 3D](Project-Management/Initiation-phase/De-risk/Clip-Spec.md) | 3 De-risk | 0.1: thiết kế chi tiết CAM-1..3; toạ độ CP là ước lượng (A7) |
-| [Đồ họa dữ liệu cho video pilot](Assets/Graphics/README.md) | 3 De-risk | 5 ảnh 1920x1080 vẽ từ bảng dữ kiện; thay CAM-2 và CAM-3 (D-009) |
+| [Spike S-1 (Baiyin Fact Freeze v3)](Niches/AMN-1_Extreme-Survival/Videos/baiyin-2021/S1_baiyin-fact-freeze.md) | 3 De-risk | Sourced Draft — chờ owner đối chiếu bản gốc (SRC-45) |
+| [Spike S-1 v1–v2 (Ao Tai, lịch sử)](Niches/AMN-1_Extreme-Survival/Videos/ao-tai-2021-dropped/S1_ao-tai-fact-freeze.md) | 3 De-risk | Đã bỏ (D-004) |
+| [Spike S-2 (Pilot Script & Voiceover)](Niches/AMN-1_Extreme-Survival/Videos/baiyin-2021/S2_pilot-script-voice.md) | 3 De-risk | Blueprint Ready (v2 cho vụ Bạch Ngân) — chưa có file audio |
+| [Spike S-3 (3D Maps & AI Visuals)](Niches/AMN-1_Extreme-Survival/Videos/baiyin-2021/S3_pilot-map-visual.md) | 3 De-risk | Blueprint Ready (v2 cho vụ Bạch Ngân) — chưa có clip/ảnh thật |
+| [Spike S-4 (Pilot Assembly & Timebox)](Niches/AMN-1_Extreme-Survival/Videos/baiyin-2021/S4_pilot-assembly-timebox.md) | 3 De-risk | Protocol Ready (v2 cho vụ Bạch Ngân) — chờ owner bấm giờ |
+| [Spike S-5 (YouTube Studio Audit)](Niches/AMN-1_Extreme-Survival/Videos/baiyin-2021/S5_youtube-studio-audit.md) | 3 De-risk | Protocol Ready (v2 cho vụ Bạch Ngân) — chờ file MP4 |
+| [Pilot brief (video số 01)](Niches/AMN-1_Extreme-Survival/Videos/baiyin-2021/Pilot-Brief.md) | 3 De-risk | 0.1: yêu cầu chung cho S-2 đến S-5, kèm đối chiếu; chờ owner duyệt |
+| [Đặc tả ba clip bản đồ 3D](Niches/AMN-1_Extreme-Survival/Videos/baiyin-2021/Clip-Spec.md) | 3 De-risk | 0.1: thiết kế chi tiết CAM-1..3; toạ độ CP là ước lượng (A7) |
+| [Đồ họa dữ liệu cho video pilot](Niches/AMN-1_Extreme-Survival/Videos/baiyin-2021/Graphics/README.md) | 3 De-risk | 5 ảnh 1920x1080 vẽ từ bảng dữ kiện; thay CAM-2 và CAM-3 (D-009) |
 | Plan | 4 Plan | Chưa bắt đầu |
 | [Project-Process](Project-Process/Thinking%20New%20project.md) | The method | Tài liệu tham chiếu |
 | [Board](../Tasks/README.md) | The work | Live |
@@ -105,7 +105,7 @@ Nhật ký toàn bộ giả định của dự án. Chi tiết nằm trong tài 
 | A4 | Quy trình dịch thuật và trích xuất dữ kiện bằng LLM giữ được độ chính xác tuyệt đối về thông số kỹ thuật, địa danh địa lý, thuật ngữ y khoa/sinh tồn và trình tự thời gian từ hồ sơ tiếng Trung, không bị hallucination số liệu | [Clarify §5.2](Project-Management/Initiation-phase/Clarify/Clarify.md#52-assumptions) | Discover (EPIC-001B3 benchmark LLM kèm bảng Fact-Extraction), De-risk (kiểm duyệt dữ kiện pilot) | **False** (2026-11-02): bảng S-1 do LLM lập mâu thuẫn với báo chí (S-1 §6); mọi dữ kiện sự vụ phải có nguồn kèm link do người đối chiếu |
 | A5 | Channel mới ngách AMN-1 có thể đạt ngưỡng điều kiện bật kiếm tiền (từ 2027-02-01: 8.000 watch hours hoặc 20M Shorts views) nhờ thời lượng 15–20 phút/video và tỷ lệ giữ chân cao | [Clarify §5.2](Project-Management/Initiation-phase/Clarify/Clarify.md#52-assumptions) | Nắm rõ các ngưỡng (SRC-3, SRC-4) & benchmark đối thủ (SRC-24); số liệu thực tế từ pilot và tăng trưởng kênh | Open |
 | A6 | Khán giả muốn rút ra bài học áp dụng được (MV-4) ngoài việc thỏa mãn tò mò, và điều này tăng thời gian xem hoặc khả năng quay lại | [Clarify §5.2](Project-Management/Initiation-phase/Clarify/Clarify.md#52-assumptions) | Đọc bình luận và biểu đồ giữ chân của video thử (SRC-56) | Open |
-| A7 | Vị trí các điểm trên tuyến suy ra từ ảnh bản đồ tuyến (SRC-53) với giả định bắc ở trên và xuất phát tại điểm gốc thôn Long Loan; sai số khoảng 2 km | [Clarify §5.2](Project-Management/Initiation-phase/Clarify/Clarify.md#52-assumptions) | Bay tới điểm trong Earth Studio và kiểm địa hình (CP2 thấp ở mép sông, CP3 cao trên sườn) và độ cao mặt đất; chi tiết ở [Clip-Spec §2](Project-Management/Initiation-phase/De-risk/Clip-Spec.md) | Open |
+| A7 | Vị trí các điểm trên tuyến suy ra từ ảnh bản đồ tuyến (SRC-53) với giả định bắc ở trên và xuất phát tại điểm gốc thôn Long Loan; sai số khoảng 2 km | [Clarify §5.2](Project-Management/Initiation-phase/Clarify/Clarify.md#52-assumptions) | Bay tới điểm trong Earth Studio và kiểm địa hình (CP2 thấp ở mép sông, CP3 cao trên sườn) và độ cao mặt đất; chi tiết ở [Clip-Spec §2](Niches/AMN-1_Extreme-Survival/Videos/baiyin-2021/Clip-Spec.md) | Open |
 
 ## 7. Source register
 Bản lưu của các nguồn có link (tải 2026-11-03, kèm hash) nằm ở [Evidence](Evidence/README.md); các nguồn không tải được ghi ở đó.
@@ -180,7 +180,7 @@ Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. R
 | SRC-65 | Butts, Lunt, Freling, Gabriel 2019, bài tổng hợp 41 nghiên cứu về compassion fade, Organizational Behavior and Human Decision Processes — https://experts.arizona.edu/en/publications/helping-one-or-helping-many-a-theoretical-integration-and-meta-an/ | Meta-analysis (abstract page) | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-65.txt) |
 | SRC-66 | Huang và cộng sự, bài tổng hợp ba cấp về niềm tin vào thế giới công bằng và trừng phạt bên thứ ba (r = 0,08) — https://psych.chinaxiv.org/abs/202605.00114?locale=en | Meta-analysis (preprint server) | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-66.txt); không đo đổ lỗi nạn nhân trực tiếp |
 | SRC-68 | YouTube Help, "Use music and sound effects from the Audio Library" — https://support.google.com/youtube/answer/3376882 : nhạc và hiệu ứng tải từ Audio Library dùng được để kiếm tiền trong YPP và không bị Content ID khiếu nại; nhạc Creative Commons phải ghi tác giả trong mô tả | YouTube Help | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-68.txt) |
-| SRC-69 | Tòa án nhân dân tối cao (court.gov.cn), "内蒙古高院再审宣告呼格吉勒图无罪", đăng lại bài *Nhân dân Pháp viện báo* 2014-12-16 — https://www.court.gov.cn/fabu/xiangqing/7111.html | Nguồn chính thức (tòa án) | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-69.txt); cơ sở dữ kiện của [T-B](Videos/hugjiltu-1996-2014/Facts-and-Script.md) |
+| SRC-69 | Tòa án nhân dân tối cao (court.gov.cn), "内蒙古高院再审宣告呼格吉勒图无罪", đăng lại bài *Nhân dân Pháp viện báo* 2014-12-16 — https://www.court.gov.cn/fabu/xiangqing/7111.html | Nguồn chính thức (tòa án) | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-69.txt); cơ sở dữ kiện của [T-B](Niches/AMN-2_Dark-Asian-Investigative/Videos/hugjiltu-1996-2014/Facts-and-Script.md) |
 | SRC-70 | AFP qua Hürriyet Daily News, "Executed Chinese teenager found innocent 18 years on", 2014-12-15 — https://www.hurriyetdailynews.com/executed-chinese-teenager-found-innocent-18-years-on-75633 | Báo quốc tế, độc lập với SRC-69 | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-70.txt) |
 | SRC-71 | Wikipedia "Huugjilt" — https://en.wikipedia.org/wiki/Huugjilt | Tổng hợp, không chính thức | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-71.txt); chỉ để đối chiếu, có chỗ lệch với SRC-69 (ngày sơ thẩm) |
 | SRC-72 | Wikipedia "Hohhot", tọa độ trung tâm thành phố 40,842° N, 111,749° E (nguồn Gaode) — https://en.wikipedia.org/wiki/Hohhot | Tổng hợp, không chính thức | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-72.txt); Assumption, dùng ở cỡ thành phố |

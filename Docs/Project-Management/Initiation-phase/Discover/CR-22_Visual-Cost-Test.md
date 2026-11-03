@@ -18,24 +18,24 @@ AMN-2 và DS-14 (kiểu kênh "án Châu Á") có cùng loại hình ảnh: vụ
 
 | Mã | Loại hình ảnh | Đại diện cho | Nội dung 2 phút |
 | :--- | :--- | :--- | :--- |
-| T-A | Địa điểm, địa hình, tuyến đường, số liệu hiện trường | AMN-1 | Đoạn lời đã có của pilot Baiyin ([S-2 §6](../De-risk/S2_pilot-script-voice.md)), đề xuất bắt đầu từ Đoạn 03 |
-| T-B | Vụ án, người, tài liệu, dòng thời gian điều tra | AMN-2, DS-14 | Vụ Hugjiltu (Hohhot, 1996 đến 2014), nguồn chính thức SRC-69; bản dữ kiện và lời đọc ở [Facts-and-Script (Hugjiltu)](../../../Videos/hugjiltu-1996-2014/Facts-and-Script.md) |
+| T-A | Địa điểm, địa hình, tuyến đường, số liệu hiện trường | AMN-1 | Đoạn lời đã có của pilot Baiyin ([S-2 §6](../../../Niches/AMN-1_Extreme-Survival/Videos/baiyin-2021/S2_pilot-script-voice.md)), đề xuất bắt đầu từ Đoạn 03 |
+| T-B | Vụ án, người, tài liệu, dòng thời gian điều tra | AMN-2, DS-14 | Vụ Hugjiltu (Hohhot, 1996 đến 2014), nguồn chính thức SRC-69; bản dữ kiện và lời đọc ở [Facts-and-Script (Hugjiltu)](../../../Niches/AMN-2_Dark-Asian-Investigative/Videos/hugjiltu-1996-2014/Facts-and-Script.md) |
 
 ## 2. Quy tắc chung (để hai thử nghiệm so sánh được)
 1. **Cùng độ dài:** lời đọc đã có tệp âm thanh; độ dài đo bằng tệp thật, mục tiêu 2 phút, chấp nhận 1:45 đến 2:15. Với T-A, owner lấy các đoạn liên tiếp (03, 04, 05, 06 tổng cộng 2.241 ký tự là điểm xuất phát), nghe độ dài thật rồi thêm hoặc bớt đoạn.
 2. **Cùng giọng và công cụ:** giọng Adam đã mua ([D-006](../../../Decisions/D-006_use-elevenlabs-starter-for-pilot.md)); dựng bằng DaVinci Resolve; hình tạo bằng công cụ đã có (Earth Studio, đồ họa tự vẽ, chữ và biểu đồ). Công cụ mới hay trả phí cần owner duyệt trước.
 3. **Không tư liệu bên thứ ba:** không ảnh báo chí, không video người khác, không ảnh của nạn nhân hay nghi phạm, không nhạc. Hình là tự tạo hoặc dữ liệu vệ tinh thật (SRC-6 yêu cầu khai báo hình AI trông như thật về sự kiện có thật nên không dùng).
 4. **Không cần toạ độ chính xác:** nếu cảnh đòi toạ độ mà ta không có, cảnh đó dùng đồ họa thay thế. Cảnh Earth Studio cỡ thành phố hoặc tỉnh có thể thử, vì không cần ghim đúng một điểm; đây là giả thuyết, đo bằng chính thử nghiệm này.
-5. **Mỗi câu có hình:** lập bảng hình theo từng đoạn lời (thời điểm, hình, cách tạo), giống [Pilot brief §4](../De-risk/Pilot-Brief.md).
+5. **Mỗi câu có hình:** lập bảng hình theo từng đoạn lời (thời điểm, hình, cách tạo), giống [Pilot brief §4](../../../Niches/AMN-1_Extreme-Survival/Videos/baiyin-2021/Pilot-Brief.md).
 6. **Không dừng giữa chừng:** làm hết rồi mới ghi kết quả; ghi cả lần làm lại.
 7. **Thứ tự và học hỏi:** lần làm thứ hai thường nhanh hơn vì quen công cụ. Ghi thứ tự và nhớ rằng mỗi thử nghiệm chỉ một lần đo (n = 1).
 
 ## 3. Phần trợ lý đã chuẩn bị cho T-B (không tính vào giờ của owner)
-Đã xong 2026-11-03: vụ Hugjiltu, 16 dòng dữ kiện, lời đọc; xem [Facts-and-Script (Hugjiltu)](../../../Videos/hugjiltu-1996-2014/Facts-and-Script.md). Các bước dưới đây ghi lại cách làm.
-1. Tìm một vụ có nguồn công khai chính thức (bản án, báo cáo chính thức hoặc thông cáo của cơ quan). Danh sách vụ trong [AMN-2 §2.2](AMN-2_Dark-Asian-Investigative.md) là chưa kiểm chứng (SRC-25), nên mỗi vụ phải được kiểm tra nguồn trước khi dùng; không tìm được nguồn thì bỏ vụ đó.
-2. Lập bản dữ kiện có F-nn cho 2 phút, mỗi dòng một nguồn, theo khuôn của [S-1](../De-risk/S1_baiyin-fact-freeze.md).
+Đã xong 2026-11-03: vụ Hugjiltu, 16 dòng dữ kiện, lời đọc; xem [Facts-and-Script (Hugjiltu)](../../../Niches/AMN-2_Dark-Asian-Investigative/Videos/hugjiltu-1996-2014/Facts-and-Script.md). Các bước dưới đây ghi lại cách làm.
+1. Tìm một vụ có nguồn công khai chính thức (bản án, báo cáo chính thức hoặc thông cáo của cơ quan). Danh sách vụ trong [AMN-2 §2.2](../../../Niches/AMN-2_Dark-Asian-Investigative/Niche.md) là chưa kiểm chứng (SRC-25), nên mỗi vụ phải được kiểm tra nguồn trước khi dùng; không tìm được nguồn thì bỏ vụ đó.
+2. Lập bản dữ kiện có F-nn cho 2 phút, mỗi dòng một nguồn, theo khuôn của [S-1](../../../Niches/AMN-1_Extreme-Survival/Videos/baiyin-2021/S1_baiyin-fact-freeze.md).
 3. Viết lời tiếng Anh theo TRF, SAF, LEX ([Chính sách YouTube](YouTube-Policies-Compliance.md)) và danh sách L-1 đến L-5; không nêu tên người ngoài những người bản án hoặc báo cáo đã công khai nêu tên, và nêu rõ chỗ nào còn là cáo buộc.
-4. Owner tạo giọng đọc (khoảng vài phút theo [S-4](../De-risk/S4_pilot-assembly-timebox.md)); thời gian này ghi riêng, không cộng vào hình ảnh.
+4. Owner tạo giọng đọc (khoảng vài phút theo [S-4](../../../Niches/AMN-1_Extreme-Survival/Videos/baiyin-2021/S4_pilot-assembly-timebox.md)); thời gian này ghi riêng, không cộng vào hình ảnh.
 
 ## 4. Cách ghi giờ (owner)
 - Chỉ ghi phút bạn thao tác. Thời gian máy chạy (render) ghi cột riêng.

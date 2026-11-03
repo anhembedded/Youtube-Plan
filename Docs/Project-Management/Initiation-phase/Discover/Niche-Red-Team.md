@@ -22,7 +22,7 @@
 
 ## 2. Ba câu hỏi bác bỏ
 **Câu 1. Nguyên liệu lấy từ đâu ở video số 50?**
-- Pilot cần một báo cáo chính thức đọc được toàn văn để đối chiếu từng dòng ([S-1 v3](../De-risk/S1_baiyin-fact-freeze.md)). Số vụ có văn bản như vậy không biết: chưa ai đếm. Nếu chỉ có vài chục vụ, kho cạn trước video số 50.
+- Pilot cần một báo cáo chính thức đọc được toàn văn để đối chiếu từng dòng ([S-1 v3](../../../Niches/AMN-1_Extreme-Survival/Videos/baiyin-2021/S1_baiyin-fact-freeze.md)). Số vụ có văn bản như vậy không biết: chưa ai đếm. Nếu chỉ có vài chục vụ, kho cạn trước video số 50.
 - "Chênh lệch thông tin xuyên biên giới" (DS-11) là giả định. Chính vụ pilot đã có bài tiếng Anh trên Sixth Tone và Wikipedia (SRC-43, SRC-44), và nhiều kênh tiếng Anh đã kể thảm họa ([Discover §3](Discover.md)). Mỗi vụ cần kiểm có độ phủ tiếng Anh bao nhiêu thì mới còn giá trị gia tăng.
 - Kết luận: chưa bị bác bỏ, chưa được xác nhận. Cần đếm (CR-23 và CR-24 dưới đây).
 

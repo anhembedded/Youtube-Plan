@@ -1,6 +1,6 @@
 # Đồ họa dữ liệu cho video pilot
 
-Năm ảnh 1920x1080 do trợ lý vẽ bằng chương trình `make_graphics.py` từ bảng dữ kiện có nguồn [S-1 v3](../../Project-Management/Initiation-phase/De-risk/S1_baiyin-fact-freeze.md). Không dùng ảnh hay bản đồ của người khác. Chạy lại: `python3 Docs/Assets/Graphics/make_graphics.py` (cần Pillow và phông Inter).
+Năm ảnh 1920x1080 do trợ lý vẽ bằng chương trình `make_graphics.py` từ bảng dữ kiện có nguồn [S-1 v3](../S1_baiyin-fact-freeze.md). Không dùng ảnh hay bản đồ của người khác. Chạy lại: `python3 Docs/Niches/AMN-1_Extreme-Survival/Videos/baiyin-2021/Graphics/make_graphics.py` (cần Pillow và phông Inter).
 
 | Tệp | Dùng ở | Dữ kiện |
 | :--- | :--- | :--- |

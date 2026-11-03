@@ -1,6 +1,6 @@
 # Pilot brief — video số 01 (vụ Bạch Ngân 2021)
 
-- **Version:** 0.1, 2026-11-03, **owner đã duyệt** (chat 2026-11-03) | **Thuộc task:** [EPIC-001C5](../../../../Tasks/epics/EPIC-001_project-start/completed/EPIC-001C5_pilot-brief-and-script-audit.md) | **Gate:** De-risk (Gate 3)
+- **Version:** 0.1, 2026-11-03, **owner đã duyệt** (chat 2026-11-03) | **Thuộc task:** [EPIC-001C5](../../../../../Tasks/epics/EPIC-001_project-start/completed/EPIC-001C5_pilot-brief-and-script-audit.md) | **Gate:** De-risk (Gate 3)
 - **Cách dùng:** đây là bản yêu cầu chung cho kịch bản [S-2](S2_pilot-script-voice.md), hình ảnh [S-3](S3_pilot-map-visual.md), dựng phim [S-4](S4_pilot-assembly-timebox.md) và kiểm tra trước khi đăng [S-5](S5_youtube-studio-audit.md). Mỗi yêu cầu giữ ID gốc và dẫn link, không chép lại nội dung. Quy trình sản xuất thật (DL2 trong Clarify) viết sau pilot, từ những gì pilot cho thấy.
 
 ## At a glance
@@ -19,7 +19,7 @@
 - **Khán giả (Assumption, A6):** người nói tiếng Anh ở các thị trường Global Tier 1 (D-002), quan tâm đến sinh tồn, thám hiểm và thảm họa có thật.
 - **Lời hứa của video:** giải thích chuyện gì đã xảy ra ở giải chạy 100 km Hoàng Hà Thạch Lâm ngày 22/5/2021 và **vì sao việc ngăn nó đã không kịp**, dựa trên báo cáo điều tra chính thức, kèm vài câu hỏi người xem có thể tự đặt (MV-3, MV-4).
 - **Góc nhìn riêng:** chuỗi cảnh báo và quyết định bị bỏ qua, thay vì kể lại diễn biến (S-1 v3 §4; vụ đã có ít nhất bốn video tiếng Anh). Chưa được owner duyệt riêng; xem Q-014 cho phần hook.
-- **Độ dài:** khoảng 12–15 phút ([D-007](../../../Decisions/D-007_pilot-length-13-15-minutes.md)).
+- **Độ dài:** khoảng 12–15 phút ([D-007](../../../../Decisions/D-007_pilot-length-13-15-minutes.md)).
 
 ## 2. Các yêu cầu và trạng thái hiện tại của S-2, S-3
 
@@ -28,13 +28,13 @@ Trạng thái ghi theo bảng đối chiếu ngày 2026-11-03: **Đạt** (có b
 | ID | Yêu cầu | Nguồn | Cách kiểm | Trạng thái |
 | :--- | :--- | :--- | :--- | :--- |
 | PB-1 | Kịch bản viết nguyên bản, không dịch hay đọc lại bài của người khác | C1; SRC-5 | Đọc so với SRC-41 | Đạt: S-2 tự viết từ bảng S-1 |
-| PB-2 | Có giá trị phân tích hoặc giáo dục thật: phân tích nguyên nhân có nguồn (TRF-3 sau [D-008](../../../Decisions/D-008_redefine-trf3-as-sourced-cause-analysis.md)) | SRC-5 | Mỗi phát biểu phân tích gắn F-nn | Đạt cho Act 4; kiểm toàn bài ở §6 |
+| PB-2 | Có giá trị phân tích hoặc giáo dục thật: phân tích nguyên nhân có nguồn (TRF-3 sau [D-008](../../../../Decisions/D-008_redefine-trf3-as-sourced-cause-analysis.md)) | SRC-5 | Mỗi phát biểu phân tích gắn F-nn | Đạt cho Act 4; kiểm toàn bài ở §6 |
 | PB-3 | **V-1: mỗi video có câu hỏi phân tích riêng, khác các video trước** | SRC-5 ("materially varied", "interchangeable") | Ghi câu hỏi của video vào brief; so với các video trước | Chờ: pilot là video đầu, câu hỏi đang là "ai có thể dừng giải, và khi nào" |
 | PB-4 | Không dựa vào gây sốc hay công thức thao túng cảm xúc | SRC-5 (mục unsatisfying content); G-3; TR-18 | Owner nghe lại các đoạn có thẻ cảm xúc | Một phần: đã loại 4 thẻ; Q-014 còn mở |
 | PB-5 | Mỗi chi tiết sự kiện truy được về dòng F-nn | S-1 v3; S-2 §3 | Bảng đối chiếu trong S-2 | Đạt |
 | PB-6 | Không tên người; không lời nói hay suy nghĩ của người đã mất | S-1 §3; D-005 | Tìm tên riêng trong kịch bản | Đạt |
 | PB-7 | Từ ngữ theo LEX-1..5; không nhắc "mưa đá" hay "thời tiết cực đoan" như sự thật | Policies §6; F-29, F-30 | Quét từ khóa (S-5 §1) | Đạt |
-| PB-8 | Bài học L-1 đến L-5 | [System Thinking §3.4](../Discover/System-Thinking.md); owner duyệt 2026-11-03 | Danh sách kiểm L-1..L-5 | Chưa đạt L-1: đoạn kết do trợ lý nghĩ ra; owner hoãn sửa |
+| PB-8 | Bài học L-1 đến L-5 | [System Thinking §3.4](../../../../Project-Management/Initiation-phase/Discover/System-Thinking.md); owner duyệt 2026-11-03 | Danh sách kiểm L-1..L-5 | Chưa đạt L-1: đoạn kết do trợ lý nghĩ ra; owner hoãn sửa |
 | PB-9 | Hình ảnh chỉ từ ba nguồn sạch (AST-1..3), theo VCR-1/2; ảnh rộng, không mặt | SAF-2; S-3 | Kiểm từng tệp trước khi vào timeline | Một phần: CAM-1 và năm đồ họa dữ liệu (D-009); CAM-2, CAM-3 và ảnh AI là tùy chọn |
 | PB-10 | Bản đồ có ghi nguồn đúng quy định, chỉ dùng cho nội dung giải trí hoặc giáo dục, không quảng bá | SRC-28, SRC-55 | Xem clip: logo và dòng ghi nguồn có trong suốt clip | Chờ: mới có clip thử, đã có logo |
 | PB-11 | Nhãn nội dung AI trả lời theo câu hỏi thật của YouTube Studio | SRC-6; S-5 §2 | Ảnh chụp màn hình biểu mẫu | Chờ |
@@ -59,7 +59,7 @@ Chức năng của từng phần và thời gian ước tính (1.890 từ, kho�
 
 ## 4. Hình ảnh và âm thanh theo kịch bản
 
-**Bảng hình ảnh** (cập nhật theo [D-009](../../../Decisions/D-009_pilot-visuals-data-graphics-first.md); đồ họa ở [Docs/Assets/Graphics](../../../Assets/Graphics/README.md)):
+**Bảng hình ảnh** (cập nhật theo [D-009](../../../../Decisions/D-009_pilot-visuals-data-graphics-first.md); đồ họa ở [Docs/Assets/Graphics](Graphics/README.md)):
 
 | Phần | Hình chính | Dữ kiện hiển thị |
 | :--- | :--- | :--- |
@@ -75,7 +75,7 @@ Tùy chọn (chỉ khi có thời gian hoặc được duyệt): CAM-2, CAM-3, �
 
 Hình thu nhỏ và mọi ảnh phải theo VCR-1/2 (không máu, không mặt, không ảnh báo chí).
 
-**Âm thanh (TRF-4):** pilot dùng giọng đọc Adam ([D-006](../../../Decisions/D-006_use-elevenlabs-starter-for-pilot.md)). Nhạc và hiệu ứng: nguồn có thể kiểm chứng duy nhất mình tìm được là Audio Library của YouTube, nơi nhạc và hiệu ứng tải về dùng được cho video kiếm tiền trong YPP và không bị Content ID khiếu nại; nhạc Creative Commons phải ghi tác giả trong mô tả (Fact, SRC-68). Dùng tư liệu bên thứ ba cần owner duyệt, nên **mặc định của pilot là chỉ có giọng đọc, không nhạc**, cho đến khi owner duyệt. Chưa có kế hoạch cho âm trường nhiều lớp.
+**Âm thanh (TRF-4):** pilot dùng giọng đọc Adam ([D-006](../../../../Decisions/D-006_use-elevenlabs-starter-for-pilot.md)). Nhạc và hiệu ứng: nguồn có thể kiểm chứng duy nhất mình tìm được là Audio Library của YouTube, nơi nhạc và hiệu ứng tải về dùng được cho video kiếm tiền trong YPP và không bị Content ID khiếu nại; nhạc Creative Commons phải ghi tác giả trong mô tả (Fact, SRC-68). Dùng tư liệu bên thứ ba cần owner duyệt, nên **mặc định của pilot là chỉ có giọng đọc, không nhạc**, cho đến khi owner duyệt. Chưa có kế hoạch cho âm trường nhiều lớp.
 
 ## 5. Tiêu đề và hình thu nhỏ
 

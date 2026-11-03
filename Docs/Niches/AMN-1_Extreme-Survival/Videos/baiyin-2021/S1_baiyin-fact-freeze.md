@@ -5,8 +5,8 @@
 - **Success rule:** Mỗi dòng có nhãn Fact hoặc Assumption và ít nhất một mã nguồn (SRC); số liệu chính (172 xuất phát, 21 chết, 8 bị thương, 151 an toàn, độ cao các điểm kiểm soát) khớp giữa báo cáo và ít nhất một nguồn độc lập; mâu thuẫn giữa các nguồn được liệt kê.
 - **Failure rule:** Một dòng không truy được về nguồn nào thì bị xóa khỏi bảng, không được "điền cho đủ".
 - **Timebox:** Một buổi làm việc (2026-11-02).
-- **Thuộc Task:** [EPIC-001C1](../../../../Tasks/epics/EPIC-001_project-start/incomplete/EPIC-001C1_pilot-dossier-fact.md) | **Gate:** De-risk (Gate 3)
-- **Quyết định liên quan:** [D-005](../../../Decisions/D-005_approve-baiyin-race-as-pilot.md); lịch sử vụ Ngao Thái: [S-1 v1–v2](S1_ao-tai-fact-freeze.md)
+- **Thuộc Task:** [EPIC-001C1](../../../../../Tasks/epics/EPIC-001_project-start/incomplete/EPIC-001C1_pilot-dossier-fact.md) | **Gate:** De-risk (Gate 3)
+- **Quyết định liên quan:** [D-005](../../../../Decisions/D-005_approve-baiyin-race-as-pilot.md); lịch sử vụ Ngao Thái: [S-1 v1–v2](../ao-tai-2021-dropped/S1_ao-tai-fact-freeze.md)
 
 ---
 

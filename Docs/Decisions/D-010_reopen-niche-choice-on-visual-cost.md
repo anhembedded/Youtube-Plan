@@ -12,7 +12,7 @@
 | 🔵 Proposed | Đề xuất của trợ lý dựa trên bằng chứng |
 
 ## 1. Vấn đề
-Pilot Baiyin cần clip bản đồ gắn với địa điểm thật; owner không xác định được toạ độ đủ chính xác, chỉ làm được CAM-1 ([Clip-Spec](../Project-Management/Initiation-phase/De-risk/Clip-Spec.md), [D-009](D-009_pilot-visuals-data-graphics-first.md)). Mọi video trong ngách AMN-1 đều gắn với địa điểm thật, nên vấn đề lặp lại ở mỗi video.
+Pilot Baiyin cần clip bản đồ gắn với địa điểm thật; owner không xác định được toạ độ đủ chính xác, chỉ làm được CAM-1 ([Clip-Spec](../Niches/AMN-1_Extreme-Survival/Videos/baiyin-2021/Clip-Spec.md), [D-009](D-009_pilot-visuals-data-graphics-first.md)). Mọi video trong ngách AMN-1 đều gắn với địa điểm thật, nên vấn đề lặp lại ở mỗi video.
 
 ## 2. Bằng chứng
 - ✅ Fact: D-002 ghi "bản đồ 3D chỉ mất 6–8h/video" và "Google Earth Studio cho bản đồ địa hình 3D", dẫn SRC-24; Discover đã gắn nhãn SRC-24 là chưa kiểm chứng ([Discover §2](../Project-Management/Initiation-phase/Discover/Discover.md)). Chi phí hình ảnh mỗi video vì thế chưa từng là tiêu chí được chấm điểm với số đo thật.

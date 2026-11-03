@@ -12,7 +12,7 @@
 ## 1. Context and problem
 
 ### 1.1 Bối cảnh
-Pilot Baiyin không dựng được clip bản đồ CAM-2, CAM-3 vì không xác định được toạ độ ([Clip-Spec](../../../../Docs/Project-Management/Initiation-phase/De-risk/Clip-Spec.md)). Mọi video AMN-1 gắn với địa điểm thật nên vấn đề lặp lại. Con số "6–8 giờ mỗi video" của D-002 dựa trên SRC-24, nguồn chưa kiểm chứng (DS-15).
+Pilot Baiyin không dựng được clip bản đồ CAM-2, CAM-3 vì không xác định được toạ độ ([Clip-Spec](../../../../Docs/Niches/AMN-1_Extreme-Survival/Videos/baiyin-2021/Clip-Spec.md)). Mọi video AMN-1 gắn với địa điểm thật nên vấn đề lặp lại. Con số "6–8 giờ mỗi video" của D-002 dựa trên SRC-24, nguồn chưa kiểm chứng (DS-15).
 
 ### 1.2 Vấn đề
 - **PRB-25:** chi phí hình ảnh mỗi video của từng ngách chưa có số đo, nên điểm ngách (AMN-1 9,25; AMN-2 9,00) không phản ánh được rủi ro này.
@@ -39,4 +39,4 @@ Pilot Baiyin không dựng được clip bản đồ CAM-2, CAM-3 vì không xá
 | `Docs/Decisions/D-010_reopen-niche-choice-on-visual-cost.md` | Kết luận giữ hay đổi ngách |
 
 ## 6. Resume
-Đề bài đã soạn. Việc tiếp theo: owner dựng T-A theo đề bài; T-B đã có vụ Hugjiltu, bản dữ kiện và lời đọc ([Facts-and-Script (Hugjiltu)](../../../../Docs/Videos/hugjiltu-1996-2014/Facts-and-Script.md)); owner tạo giọng đọc rồi dựng.
+Đề bài đã soạn. Việc tiếp theo: owner dựng T-A theo đề bài; T-B đã có vụ Hugjiltu, bản dữ kiện và lời đọc ([Facts-and-Script (Hugjiltu)](../../../../Docs/Niches/AMN-2_Dark-Asian-Investigative/Videos/hugjiltu-1996-2014/Facts-and-Script.md)); owner tạo giọng đọc rồi dựng.

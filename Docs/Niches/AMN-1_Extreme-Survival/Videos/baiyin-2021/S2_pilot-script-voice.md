@@ -1,13 +1,13 @@
 # S-2 — Kịch bản tiếng Anh 3 hồi và thử nghiệm giọng đọc cho video pilot (vụ Bạch Ngân 2021)
 
-> **Phiên bản 2 (2026-11-02).** Bản 1 viết cho vụ Ngao Thái đã bỏ ([D-004](../../../Decisions/D-004_choose-new-pilot-case.md)). Bản này viết lại từ đầu cho vụ được duyệt ở [D-005](../../../Decisions/D-005_approve-baiyin-race-as-pilot.md), chỉ dùng các dòng dữ kiện F-15 đến F-51 của [S-1 v3](S1_baiyin-fact-freeze.md). Mọi mốc giờ, con số và chi tiết trong kịch bản truy được về một dòng F-nn ở §3.
+> **Phiên bản 2 (2026-11-02).** Bản 1 viết cho vụ Ngao Thái đã bỏ ([D-004](../../../../Decisions/D-004_choose-new-pilot-case.md)). Bản này viết lại từ đầu cho vụ được duyệt ở [D-005](../../../../Decisions/D-005_approve-baiyin-race-as-pilot.md), chỉ dùng các dòng dữ kiện F-15 đến F-51 của [S-1 v3](S1_baiyin-fact-freeze.md). Mọi mốc giờ, con số và chi tiết trong kịch bản truy được về một dòng F-nn ở §3.
 
 - **Linked risk:** R-1 (nội dung tái sử dụng), R-6 (nhãn nội dung AI), TR-09 (giọng đọc đơn điệu), A1 (giá trị chuyển hóa)
 - **Question:** Kịch bản viết mới theo góc "chuỗi cảnh báo bị bỏ qua" có đủ dài, đủ nguồn và an toàn về từ ngữ để làm video pilot không, và giọng AI có đọc nổi nó không?
 - **Success rule:** kịch bản 3 hồi, mỗi dữ kiện có F-nn; 30 giây đầu không có từ cấm của LEX-1..5; không tên người; không nhắc "mưa đá" hay "thời tiết cực đoan" như sự thật. Phần giọng đọc: **owner** tạo file audio thật, đo LUFS và nghe thử (làm ở EPIC-001C4).
 - **Failure rule:** nếu owner nghe thấy giọng đọc đơn điệu hoặc phải sửa quá nửa số câu → viết lại câu ngắn hơn và thêm điểm ngắt, rồi thu lại.
 - **Timebox:** phần viết kịch bản trong buổi 2026-11-02; phần giọng đọc chưa tính giờ, vì cần owner.
-- **Thuộc Task:** [EPIC-001C2](../../../../Tasks/epics/EPIC-001_project-start/incomplete/EPIC-001C2_pilot-script-voice.md) | **Gate:** De-risk (Gate 3)
+- **Thuộc Task:** [EPIC-001C2](../../../../../Tasks/epics/EPIC-001_project-start/incomplete/EPIC-001C2_pilot-script-voice.md) | **Gate:** De-risk (Gate 3)
 
 ---
 
@@ -17,9 +17,9 @@
 - **Tiêu đề dự kiến:** *Three Warnings, One Checkpoint: The Gansu Mountain Race of 2021*
 - **Độ dài:** số từ đếm trên văn bản ở §4. Thời lượng phát thanh chỉ là ước tính (tốc độ đọc giả định 145 từ/phút), không phải số đo.
 - **Cấu trúc thực tế và nhãn "3 hồi" (rà soát 2026-11-03):** kịch bản gồm cold open, Act 1 đến Act 4, một đoạn Interlude và phần kết, tức không phải ba hồi. Có thể gom về ba chức năng: *thiết lập* (cold open, Act 1), *leo thang* (Act 2, Interlude, Act 3) và *giải quyết* (Act 4, kết); cách gọi "3 hồi" ở các tài liệu khác chỉ là quy ước biên kịch, **không phải yêu cầu của YouTube và chưa có bằng chứng** là nó giữ chân tốt hơn các cách khác. Cấu trúc theo dòng thời gian rồi phân tích nguyên nhân là cách hợp với phim tài liệu về thảm họa. Cách đúng duy nhất để biết là xem biểu đồ giữ chân (Audience retention) của video thật và sửa từng thứ một.
-- **Hook và mức đặt cược:** câu nêu hậu quả ("twenty-one of those runners would not come home") rơi ở khoảng **giây 41** (100 từ ở tốc độ giả định 145 từ/phút), sau mốc 30 giây. Lý do: ta tránh từ khóa nhạy cảm trong 30 giây đầu. Đây là một **đánh đổi chưa được quyết** giữa giữ chân và phòng ngừa quảng cáo (Q-014); cơ sở của quy tắc 30 giây cũng chưa có nguồn (xem [Chính sách YouTube §6.1](../Discover/YouTube-Policies-Compliance.md)).
+- **Hook và mức đặt cược:** câu nêu hậu quả ("twenty-one of those runners would not come home") rơi ở khoảng **giây 41** (100 từ ở tốc độ giả định 145 từ/phút), sau mốc 30 giây. Lý do: ta tránh từ khóa nhạy cảm trong 30 giây đầu. Đây là một **đánh đổi chưa được quyết** giữa giữ chân và phòng ngừa quảng cáo (Q-014); cơ sở của quy tắc 30 giây cũng chưa có nguồn (xem [Chính sách YouTube §6.1](../../../../Project-Management/Initiation-phase/Discover/YouTube-Policies-Compliance.md)).
 - **Các kỹ thuật khác (đề xuất của trợ lý, chưa kiểm chứng, đều cần thử một thứ một lần):** vòng mở (hứa trả lời sau, kịch bản đã dùng ở "We will come back to it"); chương và mốc thời gian trong mô tả; hook lại ở những chỗ đồ thị giữ chân tụt; đổi hình ảnh đều đặn; và quan trọng hơn hook là **tiêu đề và hình thu nhỏ**, vì chỉ số Intro của YouTube phản ánh việc nội dung có khớp kỳ vọng từ chúng không (SRC-56). Cả hai chưa được thiết kế.
-- **Quy tắc từ ngữ:** theo bảng LEX-1..5 ([Chính sách YouTube §6](../Discover/YouTube-Policies-Compliance.md)). Không tên người. Không lời nói hay suy nghĩ của người đã mất (S-1 v3 §3).
+- **Quy tắc từ ngữ:** theo bảng LEX-1..5 ([Chính sách YouTube §6](../../../../Project-Management/Initiation-phase/Discover/YouTube-Policies-Compliance.md)). Không tên người. Không lời nói hay suy nghĩ của người đã mất (S-1 v3 §3).
 
 ---
 
@@ -492,7 +492,7 @@ None of these questions are about being brave. They are about being ready.
 | 20 | Closing | 765 |
 | **Tổng** | | **11073** |
 
-Tổng 11.073 tính mỗi chỗ xuống đoạn trong một đoạn là 2 ký tự. Nếu coi mỗi chỗ xuống đoạn là 1 khoảng trắng thì đúng 11.045, khớp số ở [D-006](../../../Decisions/D-006_use-elevenlabs-starter-for-pilot.md) (đã kiểm tra bằng chương trình).
+Tổng 11.073 tính mỗi chỗ xuống đoạn trong một đoạn là 2 ký tự. Nếu coi mỗi chỗ xuống đoạn là 1 khoảng trắng thì đúng 11.045, khớp số ở [D-006](../../../../Decisions/D-006_use-elevenlabs-starter-for-pilot.md) (đã kiểm tra bằng chương trình).
 
 ---
 

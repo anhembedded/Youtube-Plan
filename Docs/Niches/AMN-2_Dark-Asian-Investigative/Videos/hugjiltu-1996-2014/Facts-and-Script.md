@@ -1,6 +1,6 @@
 # Vụ Hugjiltu (Hohhot, 1996 đến 2014): bản dữ kiện và lời đọc 2 phút (thử nghiệm T-B)
 
-**Phiên bản:** 0.1 (2026-11-03) · **Thuộc:** [Đề bài CR-22](../../Project-Management/Initiation-phase/Discover/CR-22_Visual-Cost-Test.md) §3 · **Task:** [EPIC-001C6](../../../Tasks/epics/EPIC-001_project-start/incomplete/EPIC-001C6_rescore-niches-visual-cost.md)
+**Phiên bản:** 0.1 (2026-11-03) · **Thuộc:** [Đề bài CR-22](../../../../Project-Management/Initiation-phase/Discover/CR-22_Visual-Cost-Test.md) §3 · **Task:** [EPIC-001C6](../../../../../Tasks/epics/EPIC-001_project-start/incomplete/EPIC-001C6_rescore-niches-visual-cost.md)
 
 ## At a glance
 | | |
@@ -13,11 +13,11 @@
 | Tiếp theo | Owner tạo giọng đọc, đo độ dài tệp; dựng hình theo [Visual-Prompts](Visual-Prompts.md) và ghi giờ vào bảng của đề bài |
 
 ## 1. Vì sao chọn vụ này
-Tiêu chí lấy từ [đề bài §3](../../Project-Management/Initiation-phase/Discover/CR-22_Visual-Cost-Test.md): có nguồn công khai chính thức, và không lẫn với pilot.
-- **Có nguồn chính thức đọc được:** trang của Tòa án nhân dân tối cao có đủ ngày, số hiệu bản án và ba lý do tuyên vô tội (SRC-69, đã lưu ở [Evidence](../../Evidence/README.md)).
+Tiêu chí lấy từ [đề bài §3](../../../../Project-Management/Initiation-phase/Discover/CR-22_Visual-Cost-Test.md): có nguồn công khai chính thức, và không lẫn với pilot.
+- **Có nguồn chính thức đọc được:** trang của Tòa án nhân dân tối cao có đủ ngày, số hiệu bản án và ba lý do tuyên vô tội (SRC-69, đã lưu ở [Evidence](../../../../Evidence/README.md)).
 - **Khác pilot:** vụ ở Hohhot (Nội Mông), không phải Bạch Ngân. Nếu dùng vụ án Bạch Ngân năm 1988 đến 2002, T-A và T-B cùng một thành phố và có thể dùng chung hình, làm sai phép so sánh.
 - **Chứa đủ loại hình ảnh của ngách án:** dòng thời gian, tài liệu và lý lẽ chứng cứ, địa điểm cỡ thành phố. Không cần ảnh người thật.
-- **Đã loại:** vụ Bạch Ngân 1988 đến 2002 (nguồn chính thức trên court.gov.cn chỉ có bài về phiên xử, không có đoạn tuyên án; phần tuyên án chỉ qua báo đăng lại) và các vụ khác trong [AMN-2 §2.2](../../Project-Management/Initiation-phase/Discover/AMN-2_Dark-Asian-Investigative.md) (chưa kiểm chứng, SRC-25).
+- **Đã loại:** vụ Bạch Ngân 1988 đến 2002 (nguồn chính thức trên court.gov.cn chỉ có bài về phiên xử, không có đoạn tuyên án; phần tuyên án chỉ qua báo đăng lại) và các vụ khác trong [AMN-2 §2.2](../../Niche.md) (chưa kiểm chứng, SRC-25).
 
 ## 2. Nguồn
 | Mã | Nguồn | Vai trò |
@@ -27,7 +27,7 @@ Tiêu chí lấy từ [đề bài §3](../../Project-Management/Initiation-phase
 | SRC-71 | Wikipedia "Huugjilt" | Chỉ để đối chiếu và ghi chỗ lệch |
 
 ## 3. Bảng dữ kiện
-Nhãn: **Fact** = bài chính thức nói rõ; **Fact (2 nguồn)** = có thêm nguồn độc lập; **Assumption** = chỉ có ở nguồn không chính thức. ID tiếp nối [S-1 v3](../../Project-Management/Initiation-phase/De-risk/S1_baiyin-fact-freeze.md) (F-60).
+Nhãn: **Fact** = bài chính thức nói rõ; **Fact (2 nguồn)** = có thêm nguồn độc lập; **Assumption** = chỉ có ở nguồn không chính thức. ID tiếp nối [S-1 v3](../../../AMN-1_Extreme-Survival/Videos/baiyin-2021/S1_baiyin-fact-freeze.md) (F-60).
 
 | ID | Dữ kiện | Nhãn | Nguồn |
 | :--- | :--- | :--- | :--- |
@@ -56,7 +56,7 @@ Nhãn: **Fact** = bài chính thức nói rõ; **Fact (2 nguồn)** = có thêm 
 **Đã tránh:** tên nạn nhân (bài chỉ ghi họ), tên nhân chứng và tên cha mẹ (không cần cho nội dung), mô tả bạo lực chi tiết.
 
 ## 4. Lời đọc (tiếng Anh)
-Đo độ dài bằng tệp âm thanh thật; mục tiêu 2 phút, chấp nhận 1:45 đến 2:15 ([đề bài §2](../../Project-Management/Initiation-phase/Discover/CR-22_Visual-Cost-Test.md)). Nếu lệch, cắt hoặc thêm cả câu, không đổi dữ kiện.
+Đo độ dài bằng tệp âm thanh thật; mục tiêu 2 phút, chấp nhận 1:45 đến 2:15 ([đề bài §2](../../../../Project-Management/Initiation-phase/Discover/CR-22_Visual-Cost-Test.md)). Nếu lệch, cắt hoặc thêm cả câu, không đổi dữ kiện.
 
 ```text
 On the night of the ninth of April, 1996, in the city of Hohhot, in northern China, a young woman left a restaurant at about a quarter to eight. At a quarter past nine, she was found in a public women's toilet near a wool mill's dormitories. She did not survive. The autopsy would later give the cause: strangulation.

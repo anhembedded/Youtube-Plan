@@ -5,7 +5,7 @@
 **Size:** M — Hướng dẫn và phối hợp cùng solo owner lắp ghép video pilot trên DaVinci Resolve, ghi nhận số giờ thật và upload file MP4 lên YouTube Studio kiểm tra
 **Epic:** [EPIC-001](../README.md)
 **Gate:** De-risk (Gate 3)
-**Depends on:** [EPIC-001C3](../incomplete/EPIC-001C3_pilot-map-visual.md) (Done)
+**Depends on:** [EPIC-001C3](EPIC-001C3_pilot-map-visual.md) (Done)
 
 ---
 
@@ -13,9 +13,9 @@
 
 ### 1.1 Bối cảnh thực tế (Context)
 Dự án đã chuẩn bị đầy đủ 3 gói tài nguyên đầu vào:
-1. Fact Freeze Table ([S1_baiyin-fact-freeze.md](../../../../Docs/Project-Management/Initiation-phase/De-risk/S1_baiyin-fact-freeze.md) (vụ Bạch Ngân, S-1 v3)).
-2. Toàn văn kịch bản tài liệu 3 hồi 1.890 từ (S-2 v2) ([S2_pilot-script-voice.md](../../../../Docs/Project-Management/Initiation-phase/De-risk/S2_pilot-script-voice.md)).
-3. Ba thông số camera Google Earth Studio và 6 catalog prompt visual AI ([S3_pilot-map-visual.md](../../../../Docs/Project-Management/Initiation-phase/De-risk/S3_pilot-map-visual.md)).
+1. Fact Freeze Table ([S1_baiyin-fact-freeze.md](../../../../Docs/Niches/AMN-1_Extreme-Survival/Videos/baiyin-2021/S1_baiyin-fact-freeze.md) (vụ Bạch Ngân, S-1 v3)).
+2. Toàn văn kịch bản tài liệu 3 hồi 1.890 từ (S-2 v2) ([S2_pilot-script-voice.md](../../../../Docs/Niches/AMN-1_Extreme-Survival/Videos/baiyin-2021/S2_pilot-script-voice.md)).
+3. Ba thông số camera Google Earth Studio và 6 catalog prompt visual AI ([S3_pilot-map-visual.md](../../../../Docs/Niches/AMN-1_Extreme-Survival/Videos/baiyin-2021/S3_pilot-map-visual.md)).
 
 Tuy nhiên, đây mới là **nguyên liệu và hướng dẫn trên tài liệu (Blueprints)**. Để Gate 3 (De-risk) có giá trị thực nghiệm thật sự chứ không phải là báo cáo giả lập trên giấy, chủ dự án và hệ thống cần phối hợp thực hiện các thao tác vật lý trên máy tính: xuất audio thật, kết xuất ảnh/video 3D thật, đưa vào timeline DaVinci Resolve để bấm giờ thật (C3), và tải file MP4 lên YouTube Studio thật để kiểm tra Content ID.
 
@@ -38,7 +38,7 @@ Tuy nhiên, đây mới là **nguyên liệu và hướng dẫn trên tài liệ
 - [ ] **Tiêu chí 2 (Lắp ghép Timeline Master DaVinci Resolve):** Owner thực hiện kéo ghép các file vào DaVinci Resolve theo kịch bản Spike S-2 và xuất file video MP4 Master.
 - [ ] **Tiêu chí 3 (Bảng Đo đạc Thời gian Thao tác Thực tế):** Bấm giờ chính xác từng khâu làm việc của owner trên máy tính để chốt số liệu C3 thực tế.
 - [ ] **Tiêu chí 4 (Vật chứng Upload YouTube Studio):** Tải file MP4 lên YouTube Studio (chế độ Unlisted/Private), xác nhận kết quả kiểm tra bản quyền không dính gậy và bảo toàn Đô la Xanh.
-- [x] **Tiêu chí 5 (Tài liệu hóa Quy trình Thử nghiệm):** Ban hành tài liệu hướng dẫn `Docs/Project-Management/Initiation-phase/De-risk/S4_pilot-assembly-timebox.md` và `Docs/Project-Management/Initiation-phase/De-risk/S5_youtube-studio-audit.md`.
+- [x] **Tiêu chí 5 (Tài liệu hóa Quy trình Thử nghiệm):** Ban hành tài liệu hướng dẫn `Docs/Niches/AMN-1_Extreme-Survival/Videos/baiyin-2021/S4_pilot-assembly-timebox.md` và `Docs/Niches/AMN-1_Extreme-Survival/Videos/baiyin-2021/S5_youtube-studio-audit.md`.
 
 ---
 
@@ -53,8 +53,8 @@ Tuy nhiên, đây mới là **nguyên liệu và hướng dẫn trên tài liệ
 | File hoặc vị trí | Nội dung thay đổi |
 | :--- | :--- |
 | `Tasks/epics/EPIC-001_project-start/incomplete/EPIC-001C4_pilot-assembly-timebox.md` | Hồ sơ task theo dõi Spikes S-4 và S-5 (Đang thực hiện) |
-| `Docs/Project-Management/Initiation-phase/De-risk/S4_pilot-assembly-timebox.md` | Bản hướng dẫn và khung ghi nhận số giờ thao tác thực tế của owner |
-| `Docs/Project-Management/Initiation-phase/De-risk/S5_youtube-studio-audit.md` | Quy trình và khung kiểm tra kết quả rà quét YouTube Studio |
+| `Docs/Niches/AMN-1_Extreme-Survival/Videos/baiyin-2021/S4_pilot-assembly-timebox.md` | Bản hướng dẫn và khung ghi nhận số giờ thao tác thực tế của owner |
+| `Docs/Niches/AMN-1_Extreme-Survival/Videos/baiyin-2021/S5_youtube-studio-audit.md` | Quy trình và khung kiểm tra kết quả rà quét YouTube Studio |
 | `Docs/Project-Management/Initiation-phase/De-risk/De-risk.md` | Theo dõi tiến độ Gate 3 dựa trên bằng chứng thực nghiệm thật |
 
 ---

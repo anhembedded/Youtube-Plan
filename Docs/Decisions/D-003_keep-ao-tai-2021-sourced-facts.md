@@ -14,7 +14,7 @@
 ---
 
 ## 1. Context (Bối cảnh)
-- Bảng dữ kiện đầu tiên cho pilot (Spike S-1) mâu thuẫn với báo chí và diễn đàn 8264.com khi đối chiếu ngày 2026-11-02 ([S-1 §6](../Project-Management/Initiation-phase/De-risk/S1_ao-tai-fact-freeze.md#6-kết-quả-đối-chiếu-nguồn-2026-11-02)); bảng bị hủy.
+- Bảng dữ kiện đầu tiên cho pilot (Spike S-1) mâu thuẫn với báo chí và diễn đàn 8264.com khi đối chiếu ngày 2026-11-02 ([S-1 §6](../Niches/AMN-1_Extreme-Survival/Videos/ao-tai-2021-dropped/S1_ao-tai-fact-freeze.md#6-kết-quả-đối-chiếu-nguồn-2026-11-02)); bảng bị hủy.
 - Các nguồn có link (SRC-32..38) xác nhận có người chết dịp 1/5/2021 trên tuyến, nhưng chưa thống nhất về số người chết (1–3) và chưa có thông báo chính thức.
 
 ## 2. Options (Các phương án)
@@ -24,7 +24,7 @@
 | B. Chọn vụ khác có báo cáo chính thức đầy đủ hơn | Dữ kiện chắc hơn | Phải tìm và đối chiếu lại từ đầu | — |
 
 ## 3. Decision (Quyết định)
-🟢 Phương án A. Đầu vào duy nhất cho kịch bản là [S-1 §7](../Project-Management/Initiation-phase/De-risk/S1_ao-tai-fact-freeze.md) §7. Dữ kiện có nhãn Assumption chỉ được dùng kèm cách nói rõ mức chắc chắn; điều gì không có trong bảng thì không được khẳng định.
+🟢 Phương án A. Đầu vào duy nhất cho kịch bản là [S-1 §7](../Niches/AMN-1_Extreme-Survival/Videos/ao-tai-2021-dropped/S1_ao-tai-fact-freeze.md) §7. Dữ kiện có nhãn Assumption chỉ được dùng kèm cách nói rõ mức chắc chắn; điều gì không có trong bảng thì không được khẳng định.
 
 ## 4. Consequences (Hệ quả)
 - Kịch bản S-2 phải viết lại phần sự vụ theo §7; cấu trúc 3 hồi và thông số âm thanh giữ nguyên.

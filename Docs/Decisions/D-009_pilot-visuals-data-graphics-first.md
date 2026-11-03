@@ -4,7 +4,7 @@
 - **Date:** 2026-11-03
 - **Status:** Accepted (quyết định mức B dựa trên bằng chứng; phần dùng công cụ ảnh AI vẫn cần owner duyệt)
 - **Decided by:** Trợ lý, sau khi owner báo chỉ làm được CAM-1 và hỏi về slide AI (chat, 2026-11-03)
-- **Answers:** cách thay CAM-2, CAM-3 của [S-3](../Project-Management/Initiation-phase/De-risk/S3_pilot-map-visual.md)
+- **Answers:** cách thay CAM-2, CAM-3 của [S-3](../Niches/AMN-1_Extreme-Survival/Videos/baiyin-2021/S3_pilot-map-visual.md)
 
 | Nhãn (Label) | Ý nghĩa |
 | :--- | :--- |
@@ -12,7 +12,7 @@
 | 🔵 Proposed | Lựa chọn của trợ lý dựa trên bằng chứng, owner có thể bác bỏ |
 
 ## 1. Vấn đề
-CAM-2 và CAM-3 cần toạ độ mà ta chưa có (xem [Clip-Spec §2](../Project-Management/Initiation-phase/De-risk/Clip-Spec.md)); owner chỉ làm được CAM-1. Cần hình ảnh cho các phần còn lại của kịch bản (khoảng 11 phút).
+CAM-2 và CAM-3 cần toạ độ mà ta chưa có (xem [Clip-Spec §2](../Niches/AMN-1_Extreme-Survival/Videos/baiyin-2021/Clip-Spec.md)); owner chỉ làm được CAM-1. Cần hình ảnh cho các phần còn lại của kịch bản (khoảng 11 phút).
 
 ## 2. Các phương án
 | Phương án | Bằng chứng và đánh đổi |
@@ -23,7 +23,7 @@ CAM-2 và CAM-3 cần toạ độ mà ta chưa có (xem [Clip-Spec §2](../Proje
 
 ## 3. Decision
 🔵 Dùng phương án A làm nền, kèm CAM-1:
-- **Nền:** CAM-1 cho địa điểm, và năm đồ họa dữ liệu ([Docs/Assets/Graphics](../Assets/Graphics/README.md)) gắn từng phần của kịch bản.
+- **Nền:** CAM-1 cho địa điểm, và năm đồ họa dữ liệu ([Docs/Assets/Graphics](../Niches/AMN-1_Extreme-Survival/Videos/baiyin-2021/Graphics/README.md)) gắn từng phần của kịch bản.
 - **Tùy chọn:** ảnh chụp màn hình Earth Studio ở vài góc khác (cùng vùng), và tối đa vài ảnh AI kiểu minh họa nghệ thuật, chỉ khi owner duyệt công cụ. CAM-2 và CAM-3 giữ làm tùy chọn khi owner có thời gian.
 - **Cách giảm đơn điệu:** hiện từng sự kiện theo lời đọc, phóng to chậm vào đoạn đang nói, cắt giữa các đồ họa; không để một hình đứng yên quá lâu. Đây là giả thuyết, đo bằng biểu đồ giữ chân của pilot.
 
@@ -35,7 +35,7 @@ Owner hỏi có dùng video AI (mỗi clip khoảng 10 giây) cho CAM-2 và CAM-
 - **Cách tạo chuyển động mà không cần AI:** hiện từng mốc của đồ họa theo lời đọc, phóng to chậm vào đoạn đang nói, và dùng ảnh chụp màn hình Earth Studio ở vài góc khác (cùng vùng) với chuyển động chậm trong DaVinci.
 
 ## 4. Consequences
-- Brief PB-9 đổi trạng thái và bảng hình ảnh ở [Pilot brief §4](../Project-Management/Initiation-phase/De-risk/Pilot-Brief.md) được cập nhật.
+- Brief PB-9 đổi trạng thái và bảng hình ảnh ở [Pilot brief §4](../Niches/AMN-1_Extreme-Survival/Videos/baiyin-2021/Pilot-Brief.md) được cập nhật.
 - Nếu biểu đồ giữ chân cho thấy tụt ở các đoạn chỉ có đồ họa, thêm clip hoặc ảnh (cần duyệt công cụ) ở video sau.
 - Hình thu nhỏ có thể dùng đồ thị độ cao với CP3 làm nổi bật.
 

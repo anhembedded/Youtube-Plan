@@ -14,12 +14,12 @@
 ---
 
 ## 1. Context (Bối cảnh)
-- D-004 yêu cầu chọn một vụ có báo cáo điều tra chính thức. Đề xuất ở [S-1 §8](../Project-Management/Initiation-phase/De-risk/S1_ao-tai-fact-freeze.md): giải chạy 100 km Hoàng Hà Thạch Lâm, 22/5/2021, 21 người chết.
+- D-004 yêu cầu chọn một vụ có báo cáo điều tra chính thức. Đề xuất ở [S-1 §8](../Niches/AMN-1_Extreme-Survival/Videos/ao-tai-2021-dropped/S1_ao-tai-fact-freeze.md): giải chạy 100 km Hoàng Hà Thạch Lâm, 22/5/2021, 21 người chết.
 - Báo cáo điều tra của tổ điều tra liên hợp tỉnh Cam Túc (ký 2021-06-24) có dòng thời gian theo phút, số liệu thời tiết, độ cao từng điểm kiểm soát và số người chết thống nhất ở mọi nguồn (SRC-41..44).
 - Đây là giải chạy có tổ chức, không phải nhóm trekking tự phát; owner đã đọc điểm này trong đề xuất và duyệt.
 
 ## 2. Decision (Quyết định)
-🟢 Duyệt vụ Bạch Ngân 22/5/2021 làm đề tài Pilot Video #01. Đầu vào duy nhất cho kịch bản là bảng dữ kiện có nguồn [S-1 v3](../Project-Management/Initiation-phase/De-risk/S1_baiyin-fact-freeze.md). Không dùng tên người trong bảng và kịch bản.
+🟢 Duyệt vụ Bạch Ngân 22/5/2021 làm đề tài Pilot Video #01. Đầu vào duy nhất cho kịch bản là bảng dữ kiện có nguồn [S-1 v3](../Niches/AMN-1_Extreme-Survival/Videos/baiyin-2021/S1_baiyin-fact-freeze.md). Không dùng tên người trong bảng và kịch bản.
 
 ## 3. Consequences (Hệ quả)
 - Kịch bản S-2 và preset bản đồ S-3 (địa hình Tần Lĩnh) làm lại cho địa hình Hoàng Hà Thạch Lâm.

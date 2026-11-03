@@ -23,7 +23,7 @@ TRF-3 ([Chính sách YouTube §3.1](../Project-Management/Initiation-phase/Disco
 🔵 Định nghĩa lại TRF-3: **"Phân tích nguyên nhân và giá trị giáo dục có nguồn"**. Mỗi video phải có một phần phân tích:
 1. gắn với dữ kiện F-nn và, nếu có, mục nguyên nhân hoặc bài học của báo cáo gốc;
 2. không có phát biểu y học, kỹ thuật hay an toàn nào ngoài những gì nguồn nói (L-2);
-3. **có một câu hỏi phân tích riêng cho video đó**, khác các video trước (tiêu chí khác biệt V-1 trong [Pilot brief](../Project-Management/Initiation-phase/De-risk/Pilot-Brief.md)).
+3. **có một câu hỏi phân tích riêng cho video đó**, khác các video trước (tiêu chí khác biệt V-1 trong [Pilot brief](../Niches/AMN-1_Extreme-Survival/Videos/baiyin-2021/Pilot-Brief.md)).
 Phần "bệnh học sinh tồn" chỉ được thêm khi có nguồn chuyên môn chính thống và ghi nguồn đó.
 
 Quyết định này không hạ chuẩn: mục tiêu của lớp (giá trị giáo dục, theo SRC-5) giữ nguyên và được siết thêm hai điều kiện (có nguồn, khác biệt giữa các video).

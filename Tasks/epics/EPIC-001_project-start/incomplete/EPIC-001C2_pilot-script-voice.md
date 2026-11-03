@@ -5,14 +5,14 @@
 **Size:** M — Biên tập kịch bản tài liệu 2.200–2.800 từ dựa trên Fact Freeze Table, áp dụng Sổ tay từ vựng an toàn LEX-1..5, và tạo mẫu voiceover ElevenLabs chuẩn -14 LUFS
 **Epic:** [EPIC-001](../README.md)
 **Gate:** De-risk (Gate 3)
-**Depends on:** [EPIC-001C1](../incomplete/EPIC-001C1_pilot-dossier-fact.md) (Done)
+**Depends on:** [EPIC-001C1](EPIC-001C1_pilot-dossier-fact.md) (Done)
 
 ---
 
 ## 1. Context and problem (Bối cảnh và Vấn đề)
 
 ### 1.1 Bối cảnh thực tế (Context)
-Bảng dữ kiện có nguồn của vụ Bạch Ngân 22/5/2021 nằm ở [S1_baiyin-fact-freeze.md](../../../../Docs/Project-Management/Initiation-phase/De-risk/S1_baiyin-fact-freeze.md) (Spike S-1 v3, Sourced Draft). Kịch bản v2 đã viết từ bảng đó.
+Bảng dữ kiện có nguồn của vụ Bạch Ngân 22/5/2021 nằm ở [S1_baiyin-fact-freeze.md](../../../../Docs/Niches/AMN-1_Extreme-Survival/Videos/baiyin-2021/S1_baiyin-fact-freeze.md) (Spike S-1 v3, Sourced Draft). Kịch bản v2 đã viết từ bảng đó.
 
 Bước tiếp theo của Pilot Video là chuyển hóa bảng số liệu thô này thành **Kịch bản Phim Tài liệu Tiếng Anh Hoàn chỉnh** (thời lượng 12–15 phút, ~2.200–2.500 từ) và sản xuất bản thu âm thuyết minh Voiceover chất lượng cao.
 
@@ -34,7 +34,7 @@ Bước tiếp theo của Pilot Video là chuyển hóa bảng số liệu thô 
 - [x] **Tiêu chí 1 (Kịch bản 3 hồi v2):** Soạn thảo kịch bản tiếng Anh vụ Bạch Ngân 2021 dựa trên S-1 v3. Kết quả: 1.890 từ (đếm thật), khoảng 13,0 phút ở 145 từ/phút (ước tính), đạt mục tiêu 13–15 phút nếu tốc độ đọc đúng; phải nghe file audio thật mới biết.
 - [x] **Tiêu chí 2 (Kiểm toán Từ vựng An toàn & Hook 30s):** Rà soát kịch bản đối chiếu Bảng từ khóa LEX-1..5; đảm bảo 30 giây đầu không chứa từ cấm kỵ.
 - [ ] **Tiêu chí 3 (Bản thu âm Voiceover ElevenLabs):** Thiết lập thông số Stability (0.45), Clarity (0.75), chèn dấu ngắt thở và xuất file audio hoàn chỉnh đạt chuẩn -14 LUFS.
-- [x] **Tiêu chí 4 (Tài liệu hóa Spike S-2):** Ban hành tài liệu `Docs/Project-Management/Initiation-phase/De-risk/S2_pilot-script-voice.md`, cập nhật `De-risk.md` và bảo đảm `python .github/scripts/check_docs.py` đạt 0 lỗi.
+- [x] **Tiêu chí 4 (Tài liệu hóa Spike S-2):** Ban hành tài liệu `Docs/Niches/AMN-1_Extreme-Survival/Videos/baiyin-2021/S2_pilot-script-voice.md`, cập nhật `De-risk.md` và bảo đảm `python .github/scripts/check_docs.py` đạt 0 lỗi.
 
 ---
 
@@ -49,7 +49,7 @@ Bước tiếp theo của Pilot Video là chuyển hóa bảng số liệu thô 
 | File hoặc vị trí | Nội dung thay đổi |
 | :--- | :--- |
 | `Tasks/epics/EPIC-001_project-start/incomplete/EPIC-001C2_pilot-script-voice.md` | Hồ sơ task theo dõi Spike S-2 (Đã hoàn thành) |
-| `Docs/Project-Management/Initiation-phase/De-risk/S2_pilot-script-voice.md` | Tài liệu kết quả Spike S-2: Kịch bản tiếng Anh chi tiết kèm cấu trúc âm thanh voiceover |
+| `Docs/Niches/AMN-1_Extreme-Survival/Videos/baiyin-2021/S2_pilot-script-voice.md` | Tài liệu kết quả Spike S-2: Kịch bản tiếng Anh chi tiết kèm cấu trúc âm thanh voiceover |
 | `Docs/Project-Management/Initiation-phase/De-risk/De-risk.md` | Cập nhật tiến độ Spike S-2 trong De-risk index |
 
 ---

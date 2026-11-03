@@ -144,8 +144,8 @@ Khi đánh giá các ngách trỗi sinh từ thời đại AI (như *Analog Horr
 
 #### Nhóm B: Các "Ngách trong ngách Bất đối xứng" (Asymmetric Micro-Niches — Nguồn Á Đông độc quyền + Đóng gói Global Tier 1)
 
-##### 1. [AMN-1: Extreme Survival & Uncharted Disasters](AMN-1_Extreme-Survival-Disasters.md) (Hồ sơ Thảm họa Sinh tồn & Những Chuyến Thám hiểm Tử thần Có thật)
-- **Hồ sơ chuyên sâu (Sourcing Spike & Competitor Teardown):** Xem chi tiết tại **[AMN-1_Extreme-Survival-Disasters.md](AMN-1_Extreme-Survival-Disasters.md)**.
+##### 1. [AMN-1: Extreme Survival & Uncharted Disasters](../../../Niches/AMN-1_Extreme-Survival/Niche.md) (Hồ sơ Thảm họa Sinh tồn & Những Chuyến Thám hiểm Tử thần Có thật)
+- **Hồ sơ chuyên sâu (Sourcing Spike & Competitor Teardown):** Xem chi tiết tại **[AMN-1_Extreme-Survival-Disasters.md](../../../Niches/AMN-1_Extreme-Survival/Niche.md)**.
 - **Khái niệm:** Tái hiện từng giờ các vụ tai nạn thám hiểm, mắc kẹt hang động ngầm, lạc trên núi tuyết tử thần (như cung đường cấm Ngao Thái - Ao-Tai Line ở Tần Lĩnh nơi hàng chục phượt thủ bỏ mạng, thảm họa Ultra-Marathon Bạch Ngân, tai nạn lặn hang Karst Quảng Tây) dựa trên biên bản cứu hộ và hồi ký người sống sót (Assumption, SRC-24 ⚠️ nguồn chưa kiểm chứng).
 - **Nguồn tư liệu đầu vào (Sourcing = 9.5/10):** Kho tư liệu khổng lồ, chi tiết từng phút trên **diễn đàn 8264.com (cộng đồng outdoor lớn nhất Trung Quốc), Zhihu, Bilibili** hoàn toàn chưa từng được dịch sang tiếng Anh.
 - **Tâm lý học con người (Psychology = 9.5/10):** Đánh trực diện vào **Bản năng Sinh tồn Nguyên thủy (Primal Survival Instinct)**. Khán giả bị cuốn vào từng quyết định sống còn (*"Nếu rẽ trái ở phút thứ 15, họ đã không chết cóng"*). Các kênh tương tự ở phương Tây (*Scary Interesting* 2.05M sub, *Fatal Breakdown* 249K sub) đạt hàng trăm triệu view với retention >55%.
@@ -153,8 +153,8 @@ Khi đánh giá các ngách trỗi sinh từ thời đại AI (như *Analog Horr
   - **Khả năng giữ Đô la xanh (Assumption, chưa kiểm chứng):** chủ đề thảm họa thiên nhiên và sinh tồn không có tình dục hay giết người máu me, nên nhiều khả năng ít bị giới hạn quảng cáo hơn nhóm tội phạm. Tuy vậy chính [YouTube-Policies-Compliance](YouTube-Policies-Compliance.md) §6 nói chủ đề tai nạn và thảm họa dễ rơi vào nhóm "Sensitive events"; kết quả thật chỉ biết sau khi tải video lên (S-5). RPM \$5.00 – \$9.50 / 1.000 view là con số chưa có nguồn hợp lệ (SRC-24 ⚠️).
   - **Visual AI (Assumption, chưa thử):** cảnh rộng, bóng người nhỏ và quay lưng ít lộ lỗi khuôn mặt hơn ảnh cận mặt, nhưng chưa có ảnh nào được tạo và kiểm tra. Thời gian sản xuất 6–8 giờ/video là ước tính, chưa đo (S-4).
 
-##### 2. [AMN-2: Dark Asian Investigative Archives](AMN-2_Dark-Asian-Investigative.md) (Hồ sơ Điều tra & Những Vụ việc Kỳ dị Có thật tại Châu Á)
-- **Hồ sơ chuyên sâu (Sourcing Spike & Competitor Teardown):** Xem chi tiết tại **[AMN-2_Dark-Asian-Investigative.md](AMN-2_Dark-Asian-Investigative.md)**.
+##### 2. [AMN-2: Dark Asian Investigative Archives](../../../Niches/AMN-2_Dark-Asian-Investigative/Niche.md) (Hồ sơ Điều tra & Những Vụ việc Kỳ dị Có thật tại Châu Á)
+- **Hồ sơ chuyên sâu (Sourcing Spike & Competitor Teardown):** Xem chi tiết tại **[AMN-2_Dark-Asian-Investigative.md](../../../Niches/AMN-2_Dark-Asian-Investigative/Niche.md)**.
 - **Khái niệm:** Không làm tin án mạng thông thường, mà tập trung vào **những vụ án tâm lý học kỳ dị, những vụ mất tích bí ẩn không lời giải, các vụ án truy lùng bằng đột phá pháp y DNA kéo dài hàng chục năm tại Trung Quốc/Đông Á**, được kể theo phong cách phim tài liệu điều tra phương Tây (*Western Noir Documentary*) (Assumption, SRC-25 ⚠️ nguồn chưa kiểm chứng).
 - **Nguồn tư liệu đầu vào (Sourcing = 9.5/10):** Hàng chục ngàn hồ sơ phóng sự điều tra dài trên **Jizhou Studio (极昼工作室), Sanlian Lifeweek (三联生活周刊), 剥洋葱, Zhihu, Bilibili (M档案, 脑洞乌托邦)** được cập nhật mới mỗi tuần.
 - **Tâm lý học con người (Psychology = 9.5/10):** Kích hoạt sự tò mò về "Bức màn bí mật phương Đông" kết hợp với tâm lý giải mã tội ác (*Dark Asia with Megan* 1.29M sub, *KyotoRobato* 220K sub faceless). Tệp khán giả True Crime / Mystery Âu Mỹ (độ tuổi 25–54) có thói quen cày video dài 20–40 phút mỗi tối.

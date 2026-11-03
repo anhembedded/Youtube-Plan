@@ -1,13 +1,13 @@
 # S-3 — Bản đồ 3D và hình minh họa AI cho video pilot (vụ Bạch Ngân 2021)
 
-> **Phiên bản 2 (2026-11-02).** Bản 1 viết cho vụ Ngao Thái đã bỏ ([D-004](../../../Decisions/D-004_choose-new-pilot-case.md)). Bản này thiết kế lại cho vụ được duyệt ở [D-005](../../../Decisions/D-005_approve-baiyin-race-as-pilot.md), theo kịch bản [S-2 v2](S2_pilot-script-voice.md) và dữ kiện [S-1 v3](S1_baiyin-fact-freeze.md). Chưa có clip hay ảnh nào được tạo.
+> **Phiên bản 2 (2026-11-02).** Bản 1 viết cho vụ Ngao Thái đã bỏ ([D-004](../../../../Decisions/D-004_choose-new-pilot-case.md)). Bản này thiết kế lại cho vụ được duyệt ở [D-005](../../../../Decisions/D-005_approve-baiyin-race-as-pilot.md), theo kịch bản [S-2 v2](S2_pilot-script-voice.md) và dữ kiện [S-1 v3](S1_baiyin-fact-freeze.md). Chưa có clip hay ảnh nào được tạo.
 
 - **Linked risk:** R-2 (khiếu nại bản quyền), TR-07 (sa đà làm bản đồ hoàn hảo), TR-08 (ảnh AI thiếu nhất quán hoặc lệch sự thật), C3 (14 giờ/tuần)
 - **Question:** Ba góc máy bản đồ dựng sẵn và một bộ prompt ảnh AI cố định có đủ minh họa kịch bản mà không bịa chi tiết ngoài dữ kiện, không dùng ảnh báo chí, và trong thời gian owner chịu được không?
 - **Success rule:** 3 clip bản đồ có ghi nguồn dữ liệu đúng quy định (AST-1); bộ ảnh AI chỉ có cảnh rộng, bóng người nhỏ, không mặt, không máu, không chi tiết trái dữ kiện; thời gian làm là **số owner tự đo**.
 - **Failure rule:** nếu owner làm clip bản đồ mất hơn mức C3 cho phép, hoặc ảnh AI cho ra mặt người hay chi tiết sai → khóa chặt 3 góc máy và chuyển toàn bộ ảnh sang cảnh rộng không người.
 - **Timebox:** phần thiết kế trong buổi 2026-11-02; phần thực hiện chưa tính giờ vì cần owner.
-- **Thuộc Task:** [EPIC-001C3](../../../../Tasks/epics/EPIC-001_project-start/incomplete/EPIC-001C3_pilot-map-visual.md) | **Gate:** De-risk (Gate 3)
+- **Thuộc Task:** [EPIC-001C3](../../../../../Tasks/epics/EPIC-001_project-start/incomplete/EPIC-001C3_pilot-map-visual.md) | **Gate:** De-risk (Gate 3)
 
 ---
 
@@ -25,7 +25,7 @@ Chỉ dùng ba góc máy dựng sẵn để tránh bẫy sa đà chi tiết (TR-
 
 **Điều kiện dùng Earth Studio (Fact, SRC-28, kiểm tra 2026-11-02):** cần tài khoản Google, chỉ chạy trên trình duyệt Chrome, và phải **gửi biểu mẫu xin quyền truy cập, nhận email chấp nhận hoặc từ chối**. Thời gian duyệt chưa biết, đây là điểm có thể chặn khâu bản đồ; không có tài khoản được duyệt thì dùng phương án dự phòng: chụp màn hình Google Earth Pro có ghi nguồn, kiểm tra lại điều khoản trước. Tạo tài khoản là việc của owner.
 
-**Nguồn dữ liệu bản đồ:** giữ nguyên logo Google và dòng ghi nguồn mặc định của Earth Studio ở góc màn hình, như quy định ở AST-1 ([Chính sách YouTube](../Discover/YouTube-Policies-Compliance.md)). Điều kiện sử dụng hiện hành của Google Earth Studio là Fact cần kiểm tra lại trước khi xuất bản, `TODO → De-risk phase`.
+**Nguồn dữ liệu bản đồ:** giữ nguyên logo Google và dòng ghi nguồn mặc định của Earth Studio ở góc màn hình, như quy định ở AST-1 ([Chính sách YouTube](../../../../Project-Management/Initiation-phase/Discover/YouTube-Policies-Compliance.md)). Điều kiện sử dụng hiện hành của Google Earth Studio là Fact cần kiểm tra lại trước khi xuất bản, `TODO → De-risk phase`.
 
 **Độ phân giải:** 1920x1080, 30 fps, MP4. Đây là cấu hình đề xuất.
 
@@ -65,7 +65,7 @@ Mỗi ảnh phải được owner xem và loại nếu có mặt người, chữ
 
 ## 3. Phân thư mục tài nguyên
 
-Timeline chỉ chứa tệp từ ba nguồn sạch: bản đồ Earth Studio (AST-1), ảnh AI (AST-2) và âm thanh/nhạc (AST-3), theo SAF-2 ([Chính sách YouTube §4](../Discover/YouTube-Policies-Compliance.md)). Các thư mục chưa tồn tại và chưa có tệp nào; owner tạo khi làm thật.
+Timeline chỉ chứa tệp từ ba nguồn sạch: bản đồ Earth Studio (AST-1), ảnh AI (AST-2) và âm thanh/nhạc (AST-3), theo SAF-2 ([Chính sách YouTube §4](../../../../Project-Management/Initiation-phase/Discover/YouTube-Policies-Compliance.md)). Các thư mục chưa tồn tại và chưa có tệp nào; owner tạo khi làm thật.
 
 ---
 

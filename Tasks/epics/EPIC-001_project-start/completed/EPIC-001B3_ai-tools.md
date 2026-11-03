@@ -5,7 +5,7 @@
 **Size:** M — Khảo sát phổ giải pháp, đo đạc thông số thực tế, đối chiếu đánh đổi và đề xuất bộ công cụ tối ưu cho ngách AMN-1
 **Epic:** [EPIC-001](../README.md)
 **Gate:** Discover (Gate 2)
-**Depends on:** [EPIC-001B2](../completed/EPIC-001B2_system-thinking.md) (Done), [D-002](../../../../Docs/Decisions/D-002_select-amn1-extreme-survival-niche.md) (Accepted)
+**Depends on:** [EPIC-001B2](EPIC-001B2_system-thinking.md) (Done), [D-002](../../../../Docs/Decisions/D-002_select-amn1-extreme-survival-niche.md) (Accepted)
 
 ---
 

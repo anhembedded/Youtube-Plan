@@ -10,10 +10,10 @@
 ---
 
 ## 1. Context and problem (Bối cảnh và Vấn đề)
-Bảng dữ kiện đầu tiên cho pilot (vụ Ngao Thái 5/2021) do AI soạn không có nguồn có link và mâu thuẫn với báo chí, nên bị hủy ([S-1 v1–v2](../../../../Docs/Project-Management/Initiation-phase/De-risk/S1_ao-tai-fact-freeze.md)). Owner bỏ vụ đó ([D-004](../../../../Docs/Decisions/D-004_choose-new-pilot-case.md)) và duyệt vụ giải chạy 100 km Hoàng Hà Thạch Lâm, Bạch Ngân, 22/5/2021 ([D-005](../../../../Docs/Decisions/D-005_approve-baiyin-race-as-pilot.md)), vì có báo cáo điều tra chính thức. Task này lập bảng dữ kiện mới, bắt đầu từ nguồn có link.
+Bảng dữ kiện đầu tiên cho pilot (vụ Ngao Thái 5/2021) do AI soạn không có nguồn có link và mâu thuẫn với báo chí, nên bị hủy ([S-1 v1–v2](../../../../Docs/Niches/AMN-1_Extreme-Survival/Videos/ao-tai-2021-dropped/S1_ao-tai-fact-freeze.md)). Owner bỏ vụ đó ([D-004](../../../../Docs/Decisions/D-004_choose-new-pilot-case.md)) và duyệt vụ giải chạy 100 km Hoàng Hà Thạch Lâm, Bạch Ngân, 22/5/2021 ([D-005](../../../../Docs/Decisions/D-005_approve-baiyin-race-as-pilot.md)), vì có báo cáo điều tra chính thức. Task này lập bảng dữ kiện mới, bắt đầu từ nguồn có link.
 
 ## 2. Acceptance criteria (Tiêu chí nghiệm thu task)
-- [x] **Tiêu chí 1 (Bảng có nguồn):** mỗi dòng dữ kiện có nhãn Fact hoặc Assumption và ít nhất một mã nguồn (SRC); không có dòng nào không truy được về nguồn. Kết quả: 37 dòng, F-15 đến F-51 ([S-1 v3 §2](../../../../Docs/Project-Management/Initiation-phase/De-risk/S1_baiyin-fact-freeze.md)).
+- [x] **Tiêu chí 1 (Bảng có nguồn):** mỗi dòng dữ kiện có nhãn Fact hoặc Assumption và ít nhất một mã nguồn (SRC); không có dòng nào không truy được về nguồn. Kết quả: 37 dòng, F-15 đến F-51 ([S-1 v3 §2](../../../../Docs/Niches/AMN-1_Extreme-Survival/Videos/baiyin-2021/S1_baiyin-fact-freeze.md)).
 - [x] **Tiêu chí 2 (Đối chiếu độc lập):** số liệu chính khớp giữa báo cáo (hai lần đọc) và ít nhất một nguồn độc lập; mâu thuẫn được liệt kê. Kết quả: F-29 (mưa đá) và F-39 (giờ cứu hỏa xuất phát) được ghi là mâu thuẫn.
 - [ ] **Tiêu chí 3 (Đối chiếu bản gốc) — owner miễn kiểm tra (chat 2026-11-02, "ko cần check SRC-45"); chưa có ai đối chiếu, các dòng giữ nhãn Sourced Draft:** owner mở trang báo cáo trên website chính quyền tỉnh (SRC-45) bằng trình duyệt và xác nhận các dòng nêu ở S-1 v3 §1 khớp. Chưa làm: máy chủ chặn công cụ tự động (HTTP 412).
 - [ ] **Tiêu chí 4 (Kiểm tra trùng lặp):** owner xem video của Fascinating Horror và ít nhất một kênh khác (S-1 v3 §4), ghi lại góc nhìn riêng sẽ dùng.
@@ -27,7 +27,7 @@ Bảng dữ kiện đầu tiên cho pilot (vụ Ngao Thái 5/2021) do AI soạn 
 ## 4. Output (Sản phẩm bàn giao)
 | File hoặc vị trí | Nội dung |
 | :--- | :--- |
-| `Docs/Project-Management/Initiation-phase/De-risk/S1_baiyin-fact-freeze.md` | Bảng dữ kiện có nguồn, kênh YouTube tham khảo, verdict |
+| `Docs/Niches/AMN-1_Extreme-Survival/Videos/baiyin-2021/S1_baiyin-fact-freeze.md` | Bảng dữ kiện có nguồn, kênh YouTube tham khảo, verdict |
 | `Docs/Decisions/D-005_approve-baiyin-race-as-pilot.md` | Quyết định duyệt vụ |
 | `Docs/README.md`, `De-risk.md` | Index, nguồn SRC-43 đến SRC-47, trạng thái spike |
 

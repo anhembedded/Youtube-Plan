@@ -5,7 +5,7 @@
 **Size:** M — Nghiên cứu chính sách nền tảng, thiết lập bộ quy chuẩn biên tập chuyển hóa, kiểm toán bản quyền và quy tắc khai báo AI cho AMN-1
 **Epic:** [EPIC-001](../README.md)
 **Gate:** Discover (Gate 2)
-**Depends on:** [EPIC-001B3](../completed/EPIC-001B3_ai-tools.md) (Done)
+**Depends on:** [EPIC-001B3](EPIC-001B3_ai-tools.md) (Done)
 
 ---
 

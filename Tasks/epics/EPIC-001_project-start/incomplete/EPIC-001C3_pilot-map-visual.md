@@ -5,14 +5,14 @@
 **Size:** M — Xuất 3 clip camera bay 3D theo 3 góc preset và 30 ảnh Midjourney/Flux phong cách Dark Cinematic Concept Art (không lộ mặt, không máu me)
 **Epic:** [EPIC-001](../README.md)
 **Gate:** De-risk (Gate 3)
-**Depends on:** [EPIC-001C2](../incomplete/EPIC-001C2_pilot-script-voice.md) (Done)
+**Depends on:** [EPIC-001C2](EPIC-001C2_pilot-script-voice.md) (Done)
 
 ---
 
 ## 1. Context and problem (Bối cảnh và Vấn đề)
 
 ### 1.1 Bối cảnh thực tế (Context)
-Dự án đã có Fact Freeze Table ([S1_ao-tai-fact-freeze.md](../../../../Docs/Project-Management/Initiation-phase/De-risk/S1_ao-tai-fact-freeze.md)) và Kịch bản tài liệu 3 hồi hoàn chỉnh ([S2_pilot-script-voice.md](../../../../Docs/Project-Management/Initiation-phase/De-risk/S2_pilot-script-voice.md)).
+Dự án đã có Fact Freeze Table ([S1_ao-tai-fact-freeze.md](../../../../Docs/Niches/AMN-1_Extreme-Survival/Videos/ao-tai-2021-dropped/S1_ao-tai-fact-freeze.md)) và Kịch bản tài liệu 3 hồi hoàn chỉnh ([S2_pilot-script-voice.md](../../../../Docs/Niches/AMN-1_Extreme-Survival/Videos/baiyin-2021/S2_pilot-script-voice.md)).
 
 Để đưa kịch bản lên màn ảnh, Pilot Video cần hệ thống hình ảnh trực quan sinh động nhưng phải đảm bảo: (1) An toàn bản quyền tuyệt đối (Zero Press Photos theo C1); (2) Thời gian sản xuất visual không làm vỡ trần 14h/tuần (C3); (3) Tránh bẫy Uncanny Valley làm giảm cảm xúc khán giả.
 
@@ -34,7 +34,7 @@ Dự án đã có Fact Freeze Table ([S1_ao-tai-fact-freeze.md](../../../../Docs
 - [ ] **Tiêu chí 1 (Template 3 Đường bay Google Earth Studio):** Xuất 3 video 3D sa bàn: (1) Bay xuống khu thắng cảnh Hoàng Hà Thạch Lâm; (2) Bám tuyến chạy từ xuất phát qua CP3 tới đích; (3) Zoom đoạn CP2 đến CP4; có ghi nguồn dữ liệu. Thiết kế ở S-3 v2.
 - [ ] **Tiêu chí 2 (Bộ Prompt Mẫu & Thư viện Visual AI):** Thiết lập công thức prompt chuẩn phong cách Dark Cinematic Concept Art và tạo 6 ảnh minh họa cho kịch bản v2 (S-3 v2 §2.3).
 - [ ] **Tiêu chí 3 (Kiểm toán Thư mục Tài nguyên Sạch):** Xác nhận 100% file visual nằm trong các thư mục tự tạo (AST-1, AST-2), không có bất kỳ file ảnh tải từ internet.
-- [x] **Tiêu chí 4 (Tài liệu hóa Spike S-3):** Ban hành tài liệu `Docs/Project-Management/Initiation-phase/De-risk/S3_pilot-map-visual.md`, cập nhật `De-risk.md` và bảo đảm `python .github/scripts/check_docs.py` đạt 0 lỗi.
+- [x] **Tiêu chí 4 (Tài liệu hóa Spike S-3):** Ban hành tài liệu `Docs/Niches/AMN-1_Extreme-Survival/Videos/baiyin-2021/S3_pilot-map-visual.md`, cập nhật `De-risk.md` và bảo đảm `python .github/scripts/check_docs.py` đạt 0 lỗi.
 
 ---
 
@@ -48,7 +48,7 @@ Dự án đã có Fact Freeze Table ([S1_ao-tai-fact-freeze.md](../../../../Docs
 | File hoặc vị trí | Nội dung thay đổi |
 | :--- | :--- |
 | `Tasks/epics/EPIC-001_project-start/incomplete/EPIC-001C3_pilot-map-visual.md` | Hồ sơ task theo dõi Spike S-3 (Đã hoàn thành) |
-| `Docs/Project-Management/Initiation-phase/De-risk/S3_pilot-map-visual.md` | Tài liệu kết quả Spike S-3: Bộ thông số kỹ thuật 3D Earth và prompt catalog visual AI |
+| `Docs/Niches/AMN-1_Extreme-Survival/Videos/baiyin-2021/S3_pilot-map-visual.md` | Tài liệu kết quả Spike S-3: Bộ thông số kỹ thuật 3D Earth và prompt catalog visual AI |
 | `Docs/Project-Management/Initiation-phase/De-risk/De-risk.md` | Cập nhật tiến độ Spike S-3 trong De-risk index |
 
 ---

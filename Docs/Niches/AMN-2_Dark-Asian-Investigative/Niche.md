@@ -6,7 +6,7 @@
 | Điểm Ma trận 5 Trụ cột | **9.00 / 10 (Hạng 2 — Á quân Chiến lược)** |
 | Thị trường Mục tiêu | Global Tier 1 (Mỹ, Anh, Canada, Úc — Ngôn ngữ: Tiếng Anh) |
 | Lợi thế Cốt lõi | Kho phóng sự điều tra dài kỳ tiếng Trung khổng lồ + Tệp khán giả True Crime Âu Mỹ trung thành nhất YouTube |
-| Tài liệu Cha | [Discover §2.5](Discover.md#25-bàn-mổ-xẻ-2-nhóm-micro-niches-thuần-phương-tây-vs-bất-đối-xứng-xuyên-biên-giới) & [System Thinking](System-Thinking.md) |
+| Tài liệu Cha | [Discover §2.5](../../Project-Management/Initiation-phase/Discover/Discover.md#25-bàn-mổ-xẻ-2-nhóm-micro-niches-thuần-phương-tây-vs-bất-đối-xứng-xuyên-biên-giới) & [System Thinking](../../Project-Management/Initiation-phase/Discover/System-Thinking.md) |
 
 ---
 
@@ -87,7 +87,7 @@ Dữ liệu đo đạc các kênh đang khai thác ngách Asian True Crime & Inv
 
 ## 4. Quy trình Sản xuất AI 6–8 Giờ cho Solo Creator (Production Blueprint)
 
-Để đảm bảo ràng buộc [C3](../Clarify/Clarify.md#51-constraints) ($\le 14$h/tuần) và giữ chuẩn **Green Dollar (Không vi phạm chính sách Bạo lực của YouTube)**, mỗi video dài 18–25 phút được sản xuất theo quy tắc:
+Để đảm bảo ràng buộc [C3](../../Project-Management/Initiation-phase/Clarify/Clarify.md#51-constraints) ($\le 14$h/tuần) và giữ chuẩn **Green Dollar (Không vi phạm chính sách Bạo lực của YouTube)**, mỗi video dài 18–25 phút được sản xuất theo quy tắc:
 
 1. **Bước 1 — Khai thác Phóng sự Gốc & Lọc Yếu tố Nhạy cảm (1 giờ):**
    - Lấy 1 bài phóng sự điều tra dài trên *Sanlian Lifeweek*, *Jizhou Studio* hoặc *Zhihu*.

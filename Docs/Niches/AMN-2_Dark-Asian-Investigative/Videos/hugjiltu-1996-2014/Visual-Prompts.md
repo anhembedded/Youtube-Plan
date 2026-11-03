@@ -1,6 +1,6 @@
 # Vụ Hugjiltu: lời nhắc hình ảnh chi tiết cho thử nghiệm T-B
 
-**Phiên bản:** 0.1 (2026-11-03) · **Dữ kiện và lời đọc:** [Facts-and-Script](Facts-and-Script.md) · **Đề bài:** [CR-22](../../Project-Management/Initiation-phase/Discover/CR-22_Visual-Cost-Test.md)
+**Phiên bản:** 0.1 (2026-11-03) · **Dữ kiện và lời đọc:** [Facts-and-Script](Facts-and-Script.md) · **Đề bài:** [CR-22](../../../../Project-Management/Initiation-phase/Discover/CR-22_Visual-Cost-Test.md)
 
 ## At a glance
 | | |
@@ -9,7 +9,7 @@
 | Gồm | 7 cảnh; lời nhắc dán vào claude.ai (§3); thông số một cảnh Earth Studio cỡ thành phố (§4); hướng dẫn dựng và bảng mốc theo lời đọc (§5) |
 | Chưa làm | Chưa ai chạy lời nhắc; chưa biết claude.ai có làm đúng không (bước đối chiếu bắt buộc) |
 | Giới hạn | Không ảnh người thật, không ảnh báo chí, không trích nguyên văn bản án; mọi con số lấy từ [bảng dữ kiện](Facts-and-Script.md) |
-| Cách ghi giờ | Phút bạn dán và sửa lời nhắc, đối chiếu, dựng tính vào giờ của bạn; hình claude.ai tạo ra thì ghi riêng "phút máy chờ" (quy ước ở [đề bài §4](../../Project-Management/Initiation-phase/Discover/CR-22_Visual-Cost-Test.md)) |
+| Cách ghi giờ | Phút bạn dán và sửa lời nhắc, đối chiếu, dựng tính vào giờ của bạn; hình claude.ai tạo ra thì ghi riêng "phút máy chờ" (quy ước ở [đề bài §4](../../../../Project-Management/Initiation-phase/Discover/CR-22_Visual-Cost-Test.md)) |
 | Tiếp theo | Owner chạy §3, kiểm §3.2, làm cảnh Earth Studio §4, dựng §5 |
 
 ## 1. Bảng cảnh
@@ -78,8 +78,8 @@ OUTPUT
 ## 4. Cảnh C2 — Hohhot cỡ thành phố trong Earth Studio
 - **Điểm nhìn:** tọa độ trung tâm thành phố 40,842° N, 111,749° E (Wikipedia, mã nguồn trang ghi nguồn Gaode; SRC-72). Đây là Assumption dùng ở cỡ thành phố; sai vài trăm mét không ảnh hưởng. Kiểm bằng nhãn "Hohhot" hiện trong Earth Studio.
 - **Thông số thiết kế (chưa thử):** bay xuống từ độ cao lớn (nhìn thấy vùng Nội Mông) đến độ cao vài chục km nhìn xuống thành phố, khoảng 8 giây. Không ghim điểm nào; không gắn vị trí nhà vệ sinh hay nhà máy.
-- **Tại sao ổn:** cỡ thành phố chịu được sai số tọa độ, nên không dính vấn đề đã chặn CAM-2 và CAM-3 ([Clip-Spec](../../Project-Management/Initiation-phase/De-risk/Clip-Spec.md)).
-- **Điều kiện dùng:** giữ logo Google và dòng ghi nguồn mặc định (AST-1, [Chính sách YouTube](../../Project-Management/Initiation-phase/Discover/YouTube-Policies-Compliance.md)); đây là video tin tức hay giáo dục, không quảng bá.
+- **Tại sao ổn:** cỡ thành phố chịu được sai số tọa độ, nên không dính vấn đề đã chặn CAM-2 và CAM-3 ([Clip-Spec](../../../AMN-1_Extreme-Survival/Videos/baiyin-2021/Clip-Spec.md)).
+- **Điều kiện dùng:** giữ logo Google và dòng ghi nguồn mặc định (AST-1, [Chính sách YouTube](../../../../Project-Management/Initiation-phase/Discover/YouTube-Policies-Compliance.md)); đây là video tin tức hay giáo dục, không quảng bá.
 - **Kết xuất:** kết xuất trên đám mây như lần trước; ghi thời gian chờ ở cột "Phút máy chờ".
 
 ## 5. Dựng trong DaVinci Resolve
@@ -100,4 +100,4 @@ Thứ tự trên timeline, tính từ mốc trong lời đọc. Độ dài mỗi
 Quy tắc dựng: zoom chậm 100% đến 106% trong mỗi bước nếu bước dài hơn 8 giây (tham số thiết kế, chưa thử); không nhạc; âm thanh chỉ có giọng. Ghi vào bảng kết quả hình đứng yên lâu nhất (giây).
 
 ## 6. Sau khi dựng
-Điền hàng T-B trong bảng ở [đề bài §5](../../Project-Management/Initiation-phase/Discover/CR-22_Visual-Cost-Test.md), kèm độ dài tệp âm thanh, số cảnh khác loại (ở đây có: dòng thời gian, thẻ bước, thẻ chứng cứ, thẻ chữ, bản đồ vệ tinh) và hình đứng yên lâu nhất. Chưa có số nào ở đây; không điền số ước tính.
+Điền hàng T-B trong bảng ở [đề bài §5](../../../../Project-Management/Initiation-phase/Discover/CR-22_Visual-Cost-Test.md), kèm độ dài tệp âm thanh, số cảnh khác loại (ở đây có: dòng thời gian, thẻ bước, thẻ chứng cứ, thẻ chữ, bản đồ vệ tinh) và hình đứng yên lâu nhất. Chưa có số nào ở đây; không điền số ước tính.
