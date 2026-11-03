@@ -42,14 +42,22 @@ flowchart TB
 - **Mục đích dự kiến (Stated Goal):** Xây dựng một kênh YouTube tài liệu sinh tồn đạt điều kiện bật kiếm tiền YPP (8.000 giờ xem hợp lệ + 1.000 subscriber theo mốc 2027 của SRC-4) và tạo dòng tiền thụ động ổn định với RPM cao (\$5.00–\$9.50) thông qua quy trình bán tự động có thể lặp lại.
 - **Mục tiêu ưu tiên thực tế (System Operational Priority):** Tối ưu hóa **Average View Duration (AVD $\ge 8$–10 phút)** và **Thời lượng phiên xem (Session Watch Time)** của khán giả Âu Mỹ thông qua tính chính xác của dữ kiện thám hiểm và độ kịch tính của cấu trúc kịch bản 3 hồi.
 
-### 2.2 Các bên tham gia (Stakeholders & Actors)
-| Stakeholder | Vai trò trong hệ thống | Động cơ & Tiêu chí thành công | Xung đột hệ thống tiềm ẩn |
-| :--- | :--- | :--- | :--- |
-| **Solo Owner** (`anhembedded`) | Vận hành toàn diện, phê duyệt duy nhất (C7) | Tối ưu hóa thời gian ($\le 14$h/tuần), bảo vệ danh tính AdSense | Dễ bị quá tải khi dựng đồ họa 3D phức tạp |
-| **Khán giả Global Tier 1** | Người tiêu thụ nội dung, cấp Watch Hours | Thỏa mãn tò mò sinh tồn, học bài học kinh nghiệm | Rất khắt khe; rời video ngay nếu phát hiện số liệu sai |
-| **Thuật toán YouTube** | Cỗ máy phân phối hiển thị (Impressions) | Tối đa hóa thời gian giữ chân người dùng trên nền tảng | Thử nghiệm phân cụm chậm trong 1–2 tháng đầu |
-| **Mỏ dữ liệu gốc Trung Quốc** | Cung cấp hồ sơ tai nạn, báo cáo thực địa | Chia sẻ kinh nghiệm dã ngoại phi lợi nhuận | Bị khóa sau rào cản tiếng Trung và tường lửa |
-| **Nhà quảng cáo (Brands)** | Trả tiền tài trợ và chi trả CPM AdSense | Tìm kiếm môi trường an toàn thương hiệu (Brand-safe) | Cắt giảm chi tiêu nếu nội dung dính máu me/tội phạm |
+### 2.2 Các bên tham gia và động cơ của họ (Stakeholders, Actors & Motivations)
+
+Mỗi động cơ hoặc tiêu chí thành công có mã `MV-n` để truy vết ở §2.4. Cột "Loại" cho biết đó là động cơ (cái họ muốn) hay tiêu chí loại (cái khiến họ bỏ đi).
+
+| Bên liên quan | ID | Động cơ / Tiêu chí thành công | Loại | Xung đột hệ thống tiềm ẩn |
+| :--- | :--- | :--- | :--- | :--- |
+| **Solo Owner** (`anhembedded`, SH-1) | MV-1 | Sản xuất trong $\le 14$ giờ/tuần (C3) | Động cơ | Dễ quá tải khi dựng đồ họa 3D phức tạp |
+| | MV-2 | Bảo vệ danh tính AdSense | Động cơ | Một lần bị Copyright Strike hoặc từ chối YPP là mất toàn bộ |
+| **Khán giả Global Tier 1** (SH-3) | MV-3 | Thỏa mãn tò mò về sinh tồn: chuyện gì đã xảy ra và vì sao | Động cơ | Video đã có 4 bản tiếng Anh về cùng vụ (S-1 v3 §4), nên "tò mò" đã được thỏa bởi video khác |
+| | MV-4 | Học bài học kinh nghiệm để áp dụng cho bản thân | Động cơ | Chưa có cơ chế trong thiết kế ngoài đoạn kết của S-2 |
+| | MV-5 | Số liệu và sự kiện đúng | Tiêu chí loại | Rời video và bình luận bóc mẽ ngay nếu số liệu sai |
+| **Thuật toán YouTube** (SH-2) | MV-6 | Gợi ý nội dung phù hợp và làm người xem hài lòng, có xét uy tín kênh (SRC-7) | Động cơ | Gom cụm chậm trong những tháng đầu (giả định, `§6.6`) |
+| **Nhà quảng cáo** | MV-7 | Môi trường an toàn thương hiệu | Tiêu chí loại | Giảm chi tiêu nếu nội dung bị coi là phản cảm |
+| **Mỏ dữ liệu gốc Trung Quốc** (SH-4) | MV-8 | Chia sẻ kinh nghiệm dã ngoại phi lợi nhuận | Assumption, chưa có nguồn | Rào cản tiếng Trung; quyền của người đăng bài gốc |
+
+> **Sửa ngày 2026-11-03:** bản trước ghi động cơ của thuật toán là "tối đa hóa thời gian giữ chân". Trang YouTube (SRC-7) nói hệ thống gợi ý nhằm đáp ứng nhu cầu người dùng bằng trải nghiệm xem phù hợp và làm hài lòng, dùng hành vi xem, đánh giá và khảo sát hài lòng, và cân nhắc uy tín kênh; không nói "tối đa hóa thời gian". Các bên còn thiếu trong bảng được liệt kê ở §13.
 
 ### 2.3 Ranh giới hệ thống (System Boundary)
 - **Nằm trong ranh giới (In-boundary):**
@@ -61,6 +69,21 @@ flowchart TB
   - Thay đổi chính sách thuế hoặc chính sách vĩ mo của Google ngoài thẩm quyền.
   - Sự thay đổi hạ tầng truy cập mạng tại Trung Quốc (phải dùng giải pháp VPN ngoại vi).
   - Biến động thị trường quảng cáo toàn cầu ảnh hưởng đến CPM chung của YouTube.
+
+### 2.4 Truy vết động cơ: thiết kế nào đáp ứng, đo bằng gì (rà soát 2026-11-03)
+
+| ID | Đáp ứng bằng gì trong thiết kế hiện tại | Đo bằng gì | Tình trạng |
+| :--- | :--- | :--- | :--- |
+| MV-1 | Bảng đo giờ ở [S-4](../De-risk/S4_pilot-assembly-timebox.md); vòng cân bằng B1 | Phút do owner tự bấm | Đang đo: mới có khâu giọng đọc, 17 phút |
+| MV-2 | Quy tắc ba nguồn tài nguyên sạch, R-2; kiểm tra ở [S-5](../De-risk/S5_youtube-studio-audit.md) | Kết quả kiểm tra bản quyền của YouTube Studio | Có quy tắc; chưa có kết quả thật |
+| MV-3 | Cold open và cấu trúc "chuỗi cảnh báo bị bỏ qua" của [S-2](../De-risk/S2_pilot-script-voice.md) | Chỉ số "Intro" (còn xem sau 30 giây) và thời lượng xem trong báo cáo Audience retention (SRC-56) | Có giả thuyết; chưa đo; chưa có ngưỡng có nguồn |
+| MV-4 | Chỉ có bốn câu hỏi ở phần kết của S-2 (do trợ lý thêm 2026-11-03). Không có trong Clarify, Approach hay các phân hệ | Chưa có | **Chưa được giải quyết như một yêu cầu** |
+| MV-5 | Bảng dữ kiện có nguồn ([S-1 v3](../De-risk/S1_baiyin-fact-freeze.md)), đối chiếu với toàn văn báo cáo | Bình luận sửa số liệu; đối chiếu độc lập (chưa có) | Đã đối chiếu bởi trợ lý, chưa có người độc lập |
+| MV-6 | Không có thiết kế riêng cho thuật toán; dựa vào MV-3 và tiêu đề, hình thu nhỏ | CTR, Intro, thời lượng xem trong YouTube Analytics | Chưa đo; tiêu đề và hình thu nhỏ chưa được thiết kế |
+| MV-7 | Bảng từ vựng LEX và bộ lọc hình ảnh VCR; kiểm tra ở S-5 | Trạng thái kiếm tiền hiển thị trên video | Chưa kiểm chứng |
+| MV-8 | Không có | Không có | Assumption; chưa có cách kiểm tra, chưa hỏi ai |
+
+**Khoảng trống rõ nhất:** MV-4 là một nửa lý do khán giả xem, nhưng không nằm trong bất kỳ tiêu chí nghiệm thu nào của Clarify (AC1 đến AC4 đều nói về kiếm tiền và quy trình). Thêm tiêu chí cho nó là thay đổi phạm vi và tiêu chí nghiệm thu nên cần owner duyệt; đề xuất: một tiêu chí ngắn kiểu "mỗi video có phần giúp người xem rút ra điều có thể áp dụng, kiểm bằng danh sách kiểm tra khi viết kịch bản". Chưa sửa Clarify.
 
 ---
 
@@ -232,7 +255,7 @@ flowchart TB
 | `Script_Pacing_Index` | Số từ / phút (wpm) | Nhịp điệu kịch bản kể chuyện (chuẩn: 135–150 wpm) | Duy trì căng thẳng, tránh khán giả buồn ngủ (+) |
 | `Spatial_Visual_Density` | Tỷ lệ cảnh bản đồ / tổng thời lượng | Thời lượng hiển thị bản đồ 3D và sa bàn độ cao | Giúp khán giả hình dung không gian hiểm trở (+) |
 | `Solo_Hours_Per_Video` | Giờ / video | Tổng thời gian owner hoàn thành 1 video tài liệu | Càng thấp càng bền vững, không vượt trần 14h (−) |
-| `Hook_Retention_30s` | Tỷ lệ % người xem | Tỷ lệ khán giả còn xem tiếp sau 30 giây đầu | Cần $\ge 65\%$ để thuật toán kích hoạt đề xuất (+) |
+| `Hook_Retention_30s` | Tỷ lệ % người xem | Chỉ số "Intro" của YouTube: tỷ lệ còn xem sau 30 giây đầu (SRC-56) | Cao thì tốt; ngưỡng 65% ở bản trước là giả định chưa có nguồn (SRC-7 không nêu); ngưỡng thật phải lấy từ so sánh "similar length" trong báo cáo hoặc từ số đo của kênh |
 | `Average_View_Duration (AVD)` | Phút / lượt xem | Thời lượng xem trung bình của video 15–20 phút | Cần đạt 8–10 phút để tối ưu hóa Session Time (+) |
 | `Watch_Hour_Accumulation_Rate`| Giờ / tuần | Tốc độ tích lũy giờ xem hướng tới ngưỡng 8.000h | Đo lường tiến độ cán đích tiêu chí AC1 (+) |
 | `Monetization_Safety_Score` | Điểm rủi ro (1–10) | Mức độ độc lập với ảnh báo chí và dịch thuật thô | Mục tiêu: toàn bộ đồ họa là 3D/AI và kịch bản gốc (+); chưa đo |
@@ -430,7 +453,7 @@ Từ mô hình hệ thống cụ thể của `AMN-1`, bộ tiêu chí kỹ thu�
   - Tổng số giờ xem hợp lệ tích lũy (`Qualified_Watch_Hours` $\rightarrow$ Đạt 8.000h).
   - Trạng thái phê duyệt YPP nhóm chia sẻ quảng cáo (AC1).
 - **Chỉ số Dẫn dắt (Leading Indicators):**
-  - `Hook_Retention_30s` $\ge 65\%$.
+  - `Hook_Retention_30s`: ngưỡng chưa có nguồn, đặt sau khi có số đo của video thử (Q-014).
   - `Average_View_Duration (AVD)` $\ge 8$–10 phút (tương đương $\ge 50\%$ thời lượng).
   - Tần suất xuất bản: Đều đặn 1 video / 7–10 ngày.
 - **Chỉ số Rào chắn Bảo vệ (Guardrail Metrics):**
@@ -450,3 +473,24 @@ Phân tích Tư duy Hệ thống chuyên sâu cho ngách **`AMN-1`** gợi ý r�
 Mô hình hệ thống này cung cấp toàn bộ thông số đầu vào chuẩn xác để kích hoạt ngay:
 1. **`EPIC-001B3`:** Tiến hành benchmark thực nghiệm bộ công cụ AI (DeepSeek vs Claude cho dữ kiện; ElevenLabs cho voice; Google Earth Studio cho bản đồ 3D; Midjourney/Flux cho visual) và tính toán chi phí hàng tháng tối ưu cho owner.
 2. **`EPIC-001B4`:** Thiết lập quy chuẩn biên tập, bản quyền visual và quy định gắn nhãn AI trước khi bước vào sản xuất pilot video tại Gate 3 (De-risk).
+
+---
+
+## 13. Rà soát 2026-11-03: hệ thống này có hợp lý không, cần thêm gì
+
+**Kết luận ngắn:** khung hợp lý (từ nguồn tới dòng tiền, có vòng lặp và giới hạn công suất), nhưng đây là một **mô hình định tính chưa có số đo**: hầu hết con số trong đó là giả định chưa có nguồn. Nó chưa dùng bằng chứng của Gate 3 (giờ làm thật, chi phí thật, kết quả quét thật).
+
+**Điểm yếu và việc cần làm:**
+
+| ID | Vấn đề | Việc cần làm |
+| :--- | :--- | :--- |
+| ST-1 | Tồn kho nguồn "vô tận" (S0) chưa có bằng chứng; vụ Bạch Ngân đã có ít nhất bốn video tiếng Anh, nên kho vụ chưa có tiếng Anh nhỏ hơn mô tả, và đối thủ làm cạn nó | Thêm tồn kho "vụ có tài liệu chính thức mà chưa có video tiếng Anh" và dòng chảy rút bởi đối thủ; đếm thật ở De-risk. `TODO → De-risk phase` |
+| ST-2 | Thiếu bên liên quan: gia đình nạn nhân và những người bị nêu tên (rủi ro đạo đức và khiếu nại); kênh đối thủ; bộ phận xét duyệt kiếm tiền (khác thuật toán gợi ý); chủ sở hữu bản quyền của báo cáo và bài viết nguồn | Thêm vào Stakeholders và §2.2 với động cơ MV-n |
+| ST-3 | Thiếu biến số: CTR, chất lượng tiêu đề và hình thu nhỏ, nhịp đăng, số subscriber, trạng thái kiếm tiền (xanh hay vàng) | Thêm vào §4 kèm cách đo |
+| ST-4 | Thiếu vòng cân bằng: nhàm chán của khán giả sau vài video (câu hỏi phản biện số 2 trong quy trình); cạn nguồn; rủi ro "nội dung lặp theo khuôn mẫu" khi sản xuất hàng loạt bằng AI (R-1); phản ứng của cộng đồng và gia đình | Thêm vào §6 |
+| ST-5 | Vòng R1 (số liệu đúng → bình luận chuyên sâu → thuật toán mở rộng) là giả thuyết; SRC-7 nói gợi ý dựa trên hành vi xem, đánh giá, khảo sát hài lòng và uy tín kênh, không nói bình luận | Gắn nhãn Hypothesis, kiểm bằng analytics |
+| ST-6 | Các độ trễ (4–8 tuần, 8–12 video, dưới 500 view mỗi video, 3–5 tháng, điểm uốn ở video 15–20) lấy từ SRC-14 ⚠️ chưa kiểm chứng; độ trễ thanh toán ghi 21–51 ngày ở đây nhưng 21–56 ngày ở Discover | Gắn Assumption; thống nhất hoặc bỏ số |
+| ST-7 | Phân hệ giữ chân (§3.4) dựa vào lập luận về "hệ limbic" không có nguồn; không có cơ chế cho MV-4 (bài học) | Đổi thành giả thuyết và thiết kế cho MV-4 nếu owner duyệt |
+| ST-8 | Mô hình có biến số và ngưỡng (AVD 8–10 phút, Intro $\ge 65\%$, RPM) mà không biết ai đo và khi nào | Mỗi biến số cần người đo, công cụ đo, thời điểm; gắn với S-4, S-5 và Analytics |
+
+Các việc ST-1 đến ST-8 chưa làm; chờ owner quyết định nên làm ngay hay sau pilot.

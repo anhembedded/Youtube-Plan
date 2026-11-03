@@ -145,7 +145,8 @@ Ngày 18/03/2024, YouTube chính thức áp dụng công cụ khai báo nội du
 Theo **YouTube Advertiser-Friendly Content Guidelines (Nguyên tắc Thân thiện với Nhà Quảng cáo)** (Fact, SRC-21), các chủ đề tai nạn và thảm họa rất dễ rơi vào nhóm *"Sensitive Events / Violence / Death"*, khiến video bị bật biểu tượng **Đô la Vàng (Limited Ads)**.
 
 ### 6.1 Quy tắc 30 Giây Đầu (The First 30 Seconds Rule)
-- Thuật toán AI tự động quét âm thanh và phụ đề của 30 giây đầu tiên để phân loại sơ bộ video cho các sàn đấu thầu quảng cáo.
+- **Cơ sở của quy tắc (sửa 2026-11-03):** bản trước viết rằng AI của YouTube chỉ quét 30 giây đầu để phân loại video cho quảng cáo. **Không có nguồn nào nói vậy**; trang SRC-21 đánh giá toàn bộ video, tiêu đề và hình thu nhỏ. Điều trang đó nêu về thời điểm là mốc **7 giây đầu** cho cảnh bạo lực hay máu me ("outside the first 7 seconds"). Danh sách từ dưới đây vì vậy là **biện pháp phòng ngừa của ta**, không phải quy tắc của YouTube, và việc tránh các từ này chỉ trong 30 giây đầu không bảo đảm gì cho phần còn lại của video.
+- Trang SRC-21 cũng nói bối cảnh tin tức, giáo dục, tài liệu là quan trọng, và mục "Death & tragedy" liệt kê nội dung giáo dục hoặc tài liệu về bi kịch có tử vong nhưng ít hoặc không phô bày bạo lực. Mình chưa xác nhận danh sách đó thuộc nhóm đủ hay hạn chế quảng cáo; owner đọc lại trang để chắc. Câu "rất dễ rơi vào Sensitive events" ở trên vì thế cũng chưa có bằng chứng chắc chắn theo hướng nào.
 - **CẤM TUYỆT ĐỐI** các từ khóa sau trong 30 giây đầu: *"Dead", "Died", "Body", "Corpse", "Killed", "Frozen to death", "Blood", "Suicide"*.
 - **THAY THẾ BẰNG:** *"Unforgiving wilderness", "Fought against impossible odds", "A perilous expedition", "Vanished into the whiteout", "The mountain offered no mercy", "A critical miscalculation"*.
 

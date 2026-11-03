@@ -74,6 +74,7 @@ Câu trả lời được lấy trực tiếp từ owner trong chat ngày 2026-1
 | Q-011 | "Monetized" (AC1) là nhóm chia sẻ doanh thu quảng cáo (1.000 sub + 8.000 watch hours / 20M Shorts views từ 2027) hay nhóm Fan Funding (500 sub, không có tiền ads)? | 1 | The owner | C5, AC1 | ✅ Closed: Nhóm chia sẻ doanh thu quảng cáo (ad-revenue tier, xác nhận 2026-11-02) |
 | Q-012 | Pilot video: giữ vụ Ngao Thái 5/2021 và viết lại chỉ từ dữ kiện có nguồn, hay chọn một vụ khác có hồ sơ chính thức đầy đủ hơn? | 3 | The owner | C1, A4 | ✅ Closed: ban đầu *"chọn a"* (SRC-39, D-003), rồi đổi sang **(b)** cùng ngày (SRC-40, [D-004](Decisions/D-004_choose-new-pilot-case.md)) |
 | Q-013 | Owner có duyệt vụ Bạch Ngân 22/5/2021 (giải chạy 100 km Hoàng Hà Thạch Lâm, có báo cáo điều tra chính thức) làm đề tài pilot không? | 3 | The owner | C1, A1 | ✅ Closed: *"duyệt, lập bảng S-1 v3 đi"* (SRC-46, [D-005](Decisions/D-005_approve-baiyin-race-as-pilot.md)) |
+| Q-014 | Hook 30 giây đầu: nêu mức đặt cược của câu chuyện ngay (ví dụ 21 người không về) để giữ chân, hay tránh từ khóa nhạy cảm trong 30 giây đầu để giữ quảng cáo? Cold open hiện nêu mức đặt cược ở khoảng giây 41 | 3 | The owner | C5, MV-3, MV-7 | Open; `TODO → De-risk phase`: quyết định sau khi có số Intro của video thử |
 
 Các mục từ Clarify chuyển tiếp sang từng giai đoạn: G1–G7, C5, A1, A2, A4, A5 (Discover, một số chuyển De-risk); A3 (De-risk).
 
@@ -149,6 +150,8 @@ Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. R
 | SRC-53 | Ảnh bản đồ tuyến "2021 (4th) Yellow River Stone Forest 100km Trailrun" do owner gửi trong chat (2026-11-02); ⚠️ chưa rõ đơn vị phát hành và chưa có link | Map image (unattributed) | 2026-11-02 |
 | SRC-54 | U.S. Copyright Office, FAQ "What does copyright protect?" — https://www.copyright.gov/help/faq/faq-protect.html: "Copyright does not protect facts, ideas, systems, or methods of operation" | Official legal guidance (US) | Kiểm tra 2026-11-03; không phải tư vấn pháp lý, và chưa xét luật nước owner ở (Q-005) |
 | SRC-55 | Google Maps/Google Earth Additional Terms of Service — https://www.google.com/help/terms_maps/: cho phép hiển thị công khai nội dung "with proper attribution online, in video, and in print"; cấm bán lại hoặc tạo sản phẩm dựa trên Google Maps; chi tiết video nằm ở trang permissions (SRC-28) | Platform terms | Kiểm tra 2026-11-03 |
+| SRC-56 | YouTube Help, "Measure key moments for audience retention" — https://support.google.com/youtube/answer/9314415 : chỉ số "Intro" là tỷ lệ khán giả còn xem sau 30 giây đầu; Intro cao có thể nghĩa là nội dung khớp kỳ vọng từ tiêu đề và hình thu nhỏ | YouTube Help | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-56.txt) |
+| SRC-57 | YouTube Help, "Manage mid-roll ad breaks in long videos" — https://support.google.com/youtube/answer/6175006 : video kiếm tiền dài từ 8 phút trở lên có thể bật quảng cáo giữa video | YouTube Help | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-57.txt) |
 
 ## 8. Case studies (Hồ sơ tình huống thực chiến)
 Nhật ký các tình huống phân tích đánh đổi chiến lược, quản trị rủi ro chính sách và xử lý bài toán kiến trúc thực tế. Được cấu trúc theo chuẩn STAR (Situation - Task - Action - Result) phục vụ portfolio chuyên môn và phỏng vấn nghề nghiệp (Senior PM / Product Lead).

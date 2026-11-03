@@ -392,10 +392,10 @@ Chi tiết tại [AI-Tools-Benchmark.md](AI-Tools-Benchmark.md):
 
 ## 7. Verification — growth mechanics & algorithm signals (G7)
 
-Cơ chế thuật toán đề xuất của YouTube đối với định dạng này (Fact, SRC-7):
-1. **Tỷ lệ giữ chân 30 giây đầu (First 30s Retention):** Bộ lọc quan trọng nhất. Nếu tỷ lệ giữ chân ở giây thứ 30 rơi xuống dưới 65%, YouTube sẽ ngừng phân phối thử nghiệm trên trang chủ.
-2. **Thời lượng xem trung bình (APV):** Đối với video dài 8–12 phút, APV đạt trên 45%–50% sẽ liên tục kích hoạt đề xuất tự nhiên.
-3. **Điều kiện chèn quảng cáo giữa video (Mid-roll ads):** Video dài trên 8 phút đủ điều kiện chèn mid-roll ads, giúp tăng RPM thực tế lên gấp 2 đến 3 lần so với video ngắn hơn.
+Rà soát 2026-11-03: bản trước ghi ba "cơ chế" là Fact, SRC-7, nhưng trang SRC-7 không nêu các ngưỡng đó. Hiện tại:
+1. **Giữ chân 30 giây đầu.** Fact (SRC-56): báo cáo Audience retention có chỉ số "Intro", tỷ lệ khán giả còn xem sau 30 giây đầu; Intro cao có thể nghĩa là nội dung khớp kỳ vọng từ tiêu đề và hình thu nhỏ. Assumption, không có nguồn: ngưỡng 65% và việc "YouTube ngừng phân phối thử nghiệm" nếu dưới ngưỡng đó.
+2. **Thời lượng xem trung bình.** Assumption, không có nguồn: mốc 45%–50% "liên tục kích hoạt đề xuất tự nhiên". SRC-7 chỉ nói hệ thống gợi ý nhằm đáp ứng nhu cầu và làm người xem hài lòng, dùng hành vi xem, đánh giá, khảo sát hài lòng và uy tín kênh.
+3. **Quảng cáo giữa video.** Fact (SRC-57): video kiếm tiền dài từ 8 phút trở lên có thể bật quảng cáo giữa video. Assumption, không có nguồn: mức tăng RPM "gấp 2 đến 3 lần".
 
 ---
 

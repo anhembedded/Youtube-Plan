@@ -1,0 +1,166 @@
+URL: https://support.google.com/youtube/answer/6175006?hl=en
+Retrieved: 2026-11-03 (HTTP 200)
+Raw HTML: 1638072 bytes, SHA-256 0ac6409cb8157ccb7a064795998f2a46edf60e429d329bfae6c2f9800d7c4ba9
+Note: văn bản trích từ HTML; chỉ để kiểm chứng.
+---
+Manage mid-roll ad breaks in long videos - YouTube Help Skip to main content 
+ YouTube Help 
+ Sign in 
+ Google Help 
+ Help Center
+ Fix a problem
+ Watch videos
+ Manage your account & settings
+ Supervised experiences on YouTube
+ YouTube Premium
+ Create & grow your channel
+ Monetize your content
+ Policy, safety, & copyright
+ Community
+ YouTube
+ Privacy Policy
+ YouTube Terms of Service
+ Submit feedback
+ Send feedback on...
+This help content & information 
+General Help Center experience 
+ Close Next 
+ Help Center 
+ Community 
+ Creator Tips 
+ YouTube 
+ Fix a problem Troubleshoot problems playing videos Troubleshoot account issues Fix upload problems Get help with the YouTube Partner Program Learn about recent updates on YouTube Get help with YouTube 
+ Watch videos Find videos to watch Change video settings Watch videos on different devices Comment, subscribe, & connect with creators Save or share videos & playlists Troubleshoot problems playing videos Purchase & manage movies, TV shows & products on YouTube 
+ Manage your account & settings Sign up and manage your account Manage account settings Manage privacy settings Manage ad settings Manage accessibility settings Troubleshoot account issues YouTube updates 
+ Supervised experiences on YouTube Supervised accounts for kids Supervised accounts for teens 
+ YouTube Premium Join YouTube Premium YouTube Premium benefits Manage your Premium membership Manage Premium billing & payments Fix YouTube Premium issues 
+ Create & grow your channel Upload videos Edit videos & video settings Create Shorts Edit videos with YouTube Create Customize & manage your channel Analyze performance with analytics Translate videos, subtitles, & captions Manage your posts & comments Live stream on YouTube YouTube Creator Community Become a podcast creator on YouTube Creator and Studio App updates 
+ Monetize your content YouTube Partner Program Make money on YouTube Get paid Understand ads and related policies Get help with the YouTube Partner Program YouTube for Content Managers 
+ Policy, safety, & copyright YouTube policies Reporting and enforcement Privacy and safety center Copyright and rights management 
+ Manage mid-roll ad breaks in long videos
+ Using Mid-Roll Ads on YouTube 
+Subscribe to the YouTube Creators channel  for the latest news, updates, and tips.
+ On monetized videos that are 8 minutes or longer, you can turn on ads during the middle of the video (known as "mid-rolls").
+ You can manage mid-rolls on any video regardless of your channel-level upload default. If eligible, you can also enable mid-roll ads for your live streams .
+ Note: You can currently only turn on or turn off mid-rolls on mobile. To manage and edit mid-roll ad slots, login to YouTube Studio on your desktop.
+ Types of ad slots in YouTube Studio
+ There are 3 ways to place mid-roll ads:
+ Manual ad slots: If you choose to manually place ad slots, you are telling our systems specific places in your video where you would allow an ad to serve. Our ad systems then decide which ad slots may get an ad based on a number of factors to best balance viewer experience, creator earnings, and advertiser value. Ad slots placed at natural breakpoints, such as a pause in audio or transition in visual, are more likely to serve ads as our systems generally find higher viewer retention at these breakpoints. Mid-roll ad slots that can be disruptive to the viewer experience, such as mid-sentence or mid-action are less likely to serve ads.
+ Automated ad slots: You can turn on automatically placed mid-roll ads, which means our systems help find natural breakpoints in your video for an ad slot.
+ Manual and automatic ad slots: You can supplement your manual ad slots with automatic ad slots. This gives our ads systems more choices to serve ads on your video and could increase your ads opportunities.
+ Note: Ad slots are not guaranteed to serve ads. Our ad systems decide which ad slots may get an ad based on a number of factors to best balance viewer experience, creator earnings, and advertiser values.
+ Mid-roll quality feedback 
+ This feature helps you see which mid-roll ad slots are unlikely to serve ads. Based on this feedback, you can choose to adjust the ad slot to a more natural breakpoint to increase chances of ads to show.
+ When first uploading a video and placing manual mid-roll ad slots, the initial feedback generally happens within an hour (though this can take longer especially on longer videos).
+ After the initial feedback, when you adjust mid-roll ad slots, you will see this information much more quickly, typically in less than a minute.
+ Manage mid-roll ad slots
+ Mid-roll ad slots for new uploads
+ Sign in to YouTube Studio on Desktop.
+ In the top-right corner, click CREATE Upload videos .
+ Select the file you’d like to upload.
+ Under Monetization , select ON for Ads & YouTube Premium.
+ Check the box next to “Show mid-roll ads during my video.”
+ In the top-right, click Continue Save .
+ By default, automatic mid-roll ad slots are selected for your video. If you’d like to adjust these placements or manually place your own mid-roll ad slots, you’ll need to:
+ Select MANAGE AD SLOTS .
+ Add an ad slot: Click INSERT AD SLOT . Enter the start time of the ad, or drag the vertical bar to the desired time.
+ Delete an ad slot: Click Delete next to the ad slot.
+ In the top-right, click Continue Save .
+ After saving your changes, manual ad slots will be checked to see if they’re unlikely to serve ads. If they are, they’ll be shown as red. You can then adjust the mid-roll ad slot by moving it in the timeline or updating the timestamp in the editor.
+ Note: By default, automatic ad slots will be added on top of your manual ad slots. If you’d like to turn them off, uncheck “Automatic ad slots.”
+ Mid-roll ad slots for existing uploads
+ Sign in to YouTube Studio on Desktop.
+ From the left menu, select Content .
+ Choose a video, then select Monetization .
+ If you haven’t already, turn on monetization for the video.
+ Check the box next to “Show mid-roll ads during my video.”
+ In the top-right, click Continue Save .
+ By default, automatic mid-roll ad slots are selected for your video. If you’d like to adjust these placements or manually place your own mid-roll ad slots, you’ll need to:
+ Select MANAGE AD SLOTS .
+ Add an ad slot: Click INSERT AD SLOT . Enter the start time of the ad, or drag the vertical bar to the desired time.
+ Delete an ad slot: Click Delete next to the ad slot.
+ In the top-right, click Continue Save .
+ After saving your changes, manual ad slots will be checked to see if they’re unlikely to serve ads. If they are, you’ll see this in the Monetization tab of your video. You can then adjust the mid-roll by moving the slot or adjusting the timestamp in the editor.
+ How to turn-on mid-rolls as a channel-level default
+ Mid-roll ads can significantly enhance your monetization opportunities on Shorts or videos longer than 8 minutes. You can change the upload default settings for your channel in YouTube Studio to feature mid-roll ad breaks for future uploads. If you want, you can also turn off this setting:
+ Sign in to YouTube Studio from your computer.
+ Click Settings .
+ Select Upload defaults .
+ Proceed to select Monetization .
+ Under Ad preferences , check the box next to Show mid-roll ads during my videos .
+ Click Save .
+ You have now enabled mid-rolls as a channel-level default.
+ Frequently asked questions 
+ What does it mean that some of my ad slots are unlikely to show ads? 
+ Mid-roll ad slots are not guaranteed to serve an ad. Our ad systems decide which ad slots may get an ad based on a number of factors to best balance viewer experience, creator earnings, and advertiser values.
+ The feedback feature in YouTube Studio marks certain ad slots in red to indicate it is unlikely to serve ads. We recommend using this feedback to adjust your manual mid-roll ad slots to places in your videos that have a higher likelihood of serving an ad.
+ What should I do if I’ve turned on automatic ads but no automatic ad slots were inserted?
+ From time to time, our automatic systems are unable to find ad slots. If you haven’t already, try adding manual ad slots to improve your ads opportunities. You can also keep automatic ad slots turned on as our systems will continue to try to find additional mid-roll ad slots.
+ Does a mid-roll ad slot guarantee that a mid-roll ad will run?
+ No, our ad systems takes multiple factors into consideration when deciding whether to serve an ad, this includes the quality of the ad slot itself, advertiser demand, and viewer experience among others.
+ How do I know whether I should use mid-roll ads?
+ While YouTube can automatically suggest the best placement for mid-roll ads, you may want to turn off mid-roll ads if not appropriate. For example, meditation videos may not be suitable for mid-roll ads.
+ How do automatically placed mid-roll ads work?
+ Automatically placed mid-roll ads aim to balance the viewer experience and creator revenue potential. YouTube’s advanced machine learning technology looks over a large volume of videos and learns to detect the best places for mid-rolls for creator earnings and viewer experience. This is done by evaluating factors like natural visual or audio breaks.
+ How long does it take for my manual mid-roll ad slot to be reviewed?
+ When first uploading a video and placing manual mid-roll ad slots, the initial feedback generally happens within an hour of video processing. After the initial feedback, when you adjust mid-roll ad slots, you will see this information much more quickly, typically in a few minutes.
+ How is political advertising in the European Union treated?
+ Important: Starting on October 10, 2025, when new European Union regulations on political advertising come into effect, Google will no longer allow political advertising in the EU. If you are a creator who posts EU political content, you will still be able to use YouTube Promote on your video. However, you will have to self-declare if your content contains an "EU political ad" and the promotion will not be available to viewers in the EU. Learn more .
+ Was this helpful?
+ How can we improve it?
+ Yes No 
+ Submit 
+ Need more help?
+ Try these next steps:
+ Post to the help community Get answers from community members 
+ true
+ Ads monetization 
+ 1 of 12
+ How ads show on videos you monetize 
+ 2 of 12
+ Manage mid-roll ad breaks in long videos 
+ 3 of 12
+ Allow sensitive ads on my YouTube channel and videos 
+ 4 of 12
+ Add branded content restrictions & disclosure labels 
+ 5 of 12
+ Block ads from appearing on my YouTube channel and videos 
+ 6 of 12
+ Turn off personalized ads 
+ 7 of 12
+ Ads on embedded videos 
+ 8 of 12
+ Get started with YouTube Promote 
+ 9 of 12
+ Understanding additional reviews for ad monetization 
+ 10 of 12
+ Create & manage promotions on YouTube 
+ 11 of 12
+ Troubleshoot issues with Promote 
+ 12 of 12
+ YouTube Branded Content Policies 
+ ©2026 Google Privacy Policy 
+ YouTube Terms of Service 
+ Language Afrikaans‎ azərbaycan‎ bosanski‎ català‎ dansk‎ Deutsch‎ eesti‎ English (United Kingdom)‎ español‎ español (Latinoamérica)‎ euskara‎ Filipino‎ français‎ français (Canada)‎ Gaeilge‎ galego‎ hrvatski‎ Indonesia‎ isiZulu‎ italiano‎ Kiswahili‎ latviešu‎ lietuvių‎ magyar‎ Malti‎ Melayu‎ Nederlands‎ norsk‎ o‘zbek‎ polski‎ português‎ português (Brasil)‎ română‎ shqip‎ slovenčina‎ slovenščina‎ suomi‎ svenska‎ Tiếng Việt‎ Türkçe‎ íslenska‎ čeština‎ Ελληνικά‎ беларуская‎ български‎ кыргызча‎ македонски‎ монгол‎ русский‎ српски‎ українська‎ қазақ тілі‎ հայերեն‎ ‏ עברית ‏ اردو ‏ العربية ‏ فارسی नेपाली‎ मराठी‎ हिन्दी‎ অসমীয়া‎ বাংলা‎ ਪੰਜਾਬੀ‎ ગુજરાતી‎ ଓଡ଼ିଆ‎ தமிழ்‎ తెలుగు‎ ಕನ್ನಡ‎ മലയാളം‎ සිංහල‎ ไทย‎ ລາວ‎ မြန်မာ‎ ქართული‎ አማርኛ‎ ខ្មែរ‎ 中文（简体）‎ 中文（繁體）‎ 中文（香港）‎ 日本語‎ 한국어‎ English‎ Enable Dark Mode
+ Send feedback on...
+ This help content & information General Help Center experience 
+ Search
+ Clear search
+ Close search
+ Google apps
+ Main menu
+ 4947540594720992372
+ true
+ Search Help Center
+ false
+ true
+ true
+ true
+ true
+ true
+ 59
+ false
+ false
+ false
+ false
+ false

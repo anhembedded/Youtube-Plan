@@ -34,6 +34,8 @@ Các trang web dùng làm nguồn (`Docs/README.md` §7) được tải về ng�
 | SRC-51 | https://en.wikipedia.org/wiki/Jingtai_County | 200 | .txt + .html | 8045b550c2dd62b5 |
 | SRC-54 | https://www.copyright.gov/help/faq/faq-protect.html | 200 | .txt + .html | e83d8ca6dce8e5d9 |
 | SRC-55 | https://www.google.com/help/terms_maps/ | 200 | .txt + .html | 3b3f377c68defb59 |
+| SRC-56 | https://support.google.com/youtube/answer/9314415?hl=en | 200 | .txt (HTML bỏ vì lớn) | xem đầu tệp |
+| SRC-57 | https://support.google.com/youtube/answer/6175006?hl=en | 200 | .txt (HTML bỏ vì lớn) | xem đầu tệp |
 
 **Không tải được:** SRC-16 (AdSense Terms: chỉ có bộ chọn quốc gia), SRC-19 (Transparency Report: chỉ có khung JavaScript), SRC-29 (Midjourney: HTTP 403). Các nguồn này vẫn chỉ là link trong sổ nguồn; xem lại bằng trình duyệt.
 

@@ -33,6 +33,7 @@ A reader must not need the context of the conversation to understand a document:
 | AC1 | Acceptance criterion | Clarify §6.1 (or an epic charter) |
 | R-1 | Risk | Approach §7 |
 | SH-1 | Stakeholder | Stakeholders |
+| MV-1 | Động cơ hoặc tiêu chí thành công của một bên liên quan | Discover, System Thinking §2.2 |
 | DS-1 | Discover item (finding or unknown) | Discover (project or epic) |
 | SL-1 | Solution candidate (a niche, format or tool option) | Discover, solution landscape |
 | OPT-A | Solution option / bundle | Discover, Decisions or Benchmark proposals |
