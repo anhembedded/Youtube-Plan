@@ -1,0 +1,122 @@
+URL: https://pure.skku.edu/en/publications/the-identifiable-victim-effect-a-meta-analytic-review/
+Retrieved: 2026-11-03
+Raw: 37976 bytes, SHA-256 3c3769615cbf605add010fa9ae2236080e476ca7d91c6f30ee4fd044b1dfe3cf
+Note: văn bản trích tự động; chỉ để kiểm chứng.
+---
+The identifiable victim effect: a meta-analytic review
+ - Sungkyunkwan University 
+ Skip to main navigation 
+ Skip to search 
+ Skip to main content 
+ Sungkyunkwan University Home 
+ Search content at Sungkyunkwan University 
+ Home 
+ Profiles 
+ Research units 
+ Equipment 
+ Research output 
+ Press/Media 
+ The identifiable victim effect: a meta-analytic review 
+ Seyoung Lee 
+ , Thomas Hugh Feeley
+ SUNY Buffalo 
+ Research output : Contribution to journal › Article › peer-review 
+ 160 
+   Link opens in a new tab 
+ Scopus 
+ citations 
+ Overview 
+ Fingerprint 
+ Abstract
+ The identifiable victim effect (IVE) refers to individuals’ tendency to offer greater help to specific, identifiable victims than to anonymous, statistical victims. A random-effects meta-analysis was conducted to determine the overall weighted effect of IVE. Overall, 41 studies were included. Results indicated an overall significant yet modest IVE (r = .05). In addition, findings showed that IVE appears reliable mainly when there is a single identified or a single unidentified victim, and/or when study characteristics include elements of the following: a photographed child suffering from poverty, bearing little responsibility for the need, and/or associated with monetary requests. The implications of the findings and directions for future research are discussed.
+ Original language English 
+ Pages (from-to) 199-215 
+ Number of pages 17 
+ Journal Social Influence 
+ Volume 11 
+ Issue number 3 
+ DOIs https://doi.org/10.1080/15534510.2016.1216891 
+ State Published - 2 Jul 2016 
+ Externally published Yes 
+ Keywords
+ helping 
+ Identifiable victim effect 
+ meta-analysis 
+ willingness to contribute 
+ Access to Document
+ 10.1080/15534510.2016.1216891 
+ Other files and links
+ Link to publication in Scopus 
+ Fingerprint 
+ Dive into the research topics of 'The identifiable victim effect: a meta-analytic review'. Together they form a unique fingerprint.
+ Meta-Analysis 
+ Psychology 
+ 100% 
+ View full fingerprint
+ Cite this
+ APA
+ Author
+ BIBTEX
+ Harvard
+ Standard
+ RIS
+ Vancouver
+ Lee, S. , & Feeley, T. H. (2016). The identifiable victim effect: a meta-analytic review . Social Influence , 11 (3), 199-215. https://doi.org/10.1080/15534510.2016.1216891 
+ Lee, Seyoung ; Feeley, Thomas Hugh. / The identifiable victim effect : a meta-analytic review . In: Social Influence . 2016 ; Vol. 11, No. 3. pp. 199-215.
+ @article{7f76594f1f5f48a99e155f6232197d20,
+ title = "The identifiable victim effect: a meta-analytic review",
+ abstract = "The identifiable victim effect (IVE) refers to individuals{\textquoteright} tendency to offer greater help to specific, identifiable victims than to anonymous, statistical victims. A random-effects meta-analysis was conducted to determine the overall weighted effect of IVE. Overall, 41 studies were included. Results indicated an overall significant yet modest IVE (r = .05). In addition, findings showed that IVE appears reliable mainly when there is a single identified or a single unidentified victim, and/or when study characteristics include elements of the following: a photographed child suffering from poverty, bearing little responsibility for the need, and/or associated with monetary requests. The implications of the findings and directions for future research are discussed.",
+ keywords = "helping, Identifiable victim effect, meta-analysis, willingness to contribute",
+ author = "Seyoung Lee and Feeley, \{Thomas Hugh\}",
+ note = "Publisher Copyright: {\textcopyright} 2016 Informa UK Limited, trading as Taylor \& Francis Group.",
+ year = "2016",
+ month = jul,
+ day = "2",
+ doi = "10.1080/15534510.2016.1216891",
+ language = "English",
+ volume = "11",
+ pages = "199--215",
+ journal = "Social Influence",
+ issn = "1553-4510",
+ publisher = "Taylor and Francis Ltd.",
+ number = "3",
+ }
+ Lee, S & Feeley, TH 2016, ' The identifiable victim effect: a meta-analytic review ', Social Influence , vol. 11, no. 3, pp. 199-215. https://doi.org/10.1080/15534510.2016.1216891 
+ The identifiable victim effect: a meta-analytic review. / Lee, Seyoung ; Feeley, Thomas Hugh. 
+In: Social Influence , Vol. 11, No. 3, 02.07.2016, p. 199-215. Research output : Contribution to journal › Article › peer-review 
+ TY - JOUR
+ T1 - The identifiable victim effect
+ T2 - a meta-analytic review
+ AU - Lee, Seyoung
+ AU - Feeley, Thomas Hugh
+ N1 - Publisher Copyright:
+© 2016 Informa UK Limited, trading as Taylor & Francis Group.
+ PY - 2016/7/2
+ Y1 - 2016/7/2
+ N2 - The identifiable victim effect (IVE) refers to individuals’ tendency to offer greater help to specific, identifiable victims than to anonymous, statistical victims. A random-effects meta-analysis was conducted to determine the overall weighted effect of IVE. Overall, 41 studies were included. Results indicated an overall significant yet modest IVE (r = .05). In addition, findings showed that IVE appears reliable mainly when there is a single identified or a single unidentified victim, and/or when study characteristics include elements of the following: a photographed child suffering from poverty, bearing little responsibility for the need, and/or associated with monetary requests. The implications of the findings and directions for future research are discussed.
+ AB - The identifiable victim effect (IVE) refers to individuals’ tendency to offer greater help to specific, identifiable victims than to anonymous, statistical victims. A random-effects meta-analysis was conducted to determine the overall weighted effect of IVE. Overall, 41 studies were included. Results indicated an overall significant yet modest IVE (r = .05). In addition, findings showed that IVE appears reliable mainly when there is a single identified or a single unidentified victim, and/or when study characteristics include elements of the following: a photographed child suffering from poverty, bearing little responsibility for the need, and/or associated with monetary requests. The implications of the findings and directions for future research are discussed.
+ KW - helping
+ KW - Identifiable victim effect
+ KW - meta-analysis
+ KW - willingness to contribute
+ UR - https://www.scopus.com/pages/publications/84980350846
+ U2 - 10.1080/15534510.2016.1216891
+ DO - 10.1080/15534510.2016.1216891
+ M3 - Article
+ AN - SCOPUS:84980350846
+ SN - 1553-4510
+ VL - 11
+ SP - 199
+ EP - 215
+ JO - Social Influence
+ JF - Social Influence
+ IS - 3
+ ER - 
+ Lee S , Feeley TH. The identifiable victim effect: a meta-analytic review . Social Influence . 2016 Jul 2;11(3):199-215. doi: 10.1080/15534510.2016.1216891
+ Powered by Pure Link opens in a new tab , Scopus Link opens in a new tab & Elsevier Fingerprint Engine™ Link opens in a new tab 
+ All content on this site: Copyright © 2026 Sungkyunkwan University, its licensors, and contributors. All rights are reserved, including those for text and data mining, AI training, and similar technologies. For all open access content, the relevant licensing terms apply
+ We use cookies to help provide and enhance our service and tailor content. By continuing you agree to the use of cookies 
+ Log in to Pure   Link opens in a new tab 
+ Sungkyunkwan University data protection policy   Link opens in a new tab 
+ About web accessibility   Link opens in a new tab 
+ Report vulnerability   Link opens in a new tab

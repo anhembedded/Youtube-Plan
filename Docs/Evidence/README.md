@@ -36,8 +36,15 @@ Các trang web dùng làm nguồn (`Docs/README.md` §7) được tải về ng�
 | SRC-55 | https://www.google.com/help/terms_maps/ | 200 | .txt + .html | 3b3f377c68defb59 |
 | SRC-56 | https://support.google.com/youtube/answer/9314415?hl=en | 200 | .txt (HTML bỏ vì lớn) | xem đầu tệp |
 | SRC-57 | https://support.google.com/youtube/answer/6175006?hl=en | 200 | .txt (HTML bỏ vì lớn) | xem đầu tệp |
+| SRC-58 | (xem sổ nguồn) | 200 | .txt | xem đầu tệp |
+| SRC-59 | (xem sổ nguồn) | 200 | .txt | xem đầu tệp |
+| SRC-60 | (xem sổ nguồn) | 200 | .txt | xem đầu tệp |
+| SRC-62 | (xem sổ nguồn) | 200 | .pdf + .txt | xem đầu tệp |
+| SRC-64 | (xem sổ nguồn) | 200 | .txt | xem đầu tệp |
+| SRC-65 | (xem sổ nguồn) | 200 | .txt | xem đầu tệp |
+| SRC-66 | (xem sổ nguồn) | 200 | .txt | xem đầu tệp |
 
-**Không tải được:** SRC-16 (AdSense Terms: chỉ có bộ chọn quốc gia), SRC-19 (Transparency Report: chỉ có khung JavaScript), SRC-29 (Midjourney: HTTP 403). Các nguồn này vẫn chỉ là link trong sổ nguồn; xem lại bằng trình duyệt.
+**Không tải được:** SRC-61 (Bigsby, HTTP 403), SRC-63 (Oosterwijk, bị chặn), SRC-16 (AdSense Terms: chỉ có bộ chọn quốc gia), SRC-19 (Transparency Report: chỉ có khung JavaScript), SRC-29 (Midjourney: HTTP 403). Các nguồn này vẫn chỉ là link trong sổ nguồn; xem lại bằng trình duyệt.
 
 **Chưa lưu:** các nguồn không có link (SRC-11 đến SRC-15, SRC-18, SRC-20, SRC-23 đến SRC-26), các bài báo 2021 của vụ Ngao Thái (SRC-32 đến SRC-38, vụ đã bỏ), ảnh chụp màn hình và tin nhắn của owner (SRC-52, SRC-53), và SRC-42 (aqscls.com, lỗi chứng chỉ TLS).
 

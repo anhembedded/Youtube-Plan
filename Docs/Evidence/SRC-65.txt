@@ -1,0 +1,150 @@
+URL: https://experts.arizona.edu/en/publications/helping-one-or-helping-many-a-theoretical-integration-and-meta-an/
+Retrieved: 2026-11-03
+Raw: 55498 bytes, SHA-256 c040375984101bc09c31e9ce0ae3d728c50bc98d578b7b0ceffcd861162061cb
+Note: văn bản trích tự động; chỉ để kiểm chứng.
+---
+Helping one or helping many? A theoretical integration and meta-analytic review of the compassion fade literature
+ - University of Arizona 
+ Skip to main navigation 
+ Skip to search 
+ Skip to main content 
+ University of Arizona Home 
+ Search content at University of Arizona 
+ Home 
+ Profiles 
+ Departments and Centers 
+ Scholarly Works 
+ Activities 
+ Grants 
+ Datasets 
+ Prizes 
+ Helping one or helping many? A theoretical integration and meta-analytic review of the compassion fade literature 
+ Marcus M. Butts
+ , Devin C. Lunt
+ , Traci L. Freling
+ , Allison S. Gabriel
+ Research output : Contribution to journal › Article › peer-review 
+ 95 
+   Link opens in a new tab 
+ Scopus 
+ citations 
+ Overview 
+ Fingerprint 
+ Abstract
+ Researchers and practitioners in the area of charitable giving have long lamented the tendency to offer greater aid to one person who is suffering rather than to a large group with the same needs. Demonstrations of such compassion fade are common in the literature, although different explanations for these findings exist. To reconcile both past theory and empirical research, we utilized a dual concern framing (De Dreu, 2006; Pruitt & Rubin, 1985) in conducting a meta-analysis of 41 studies (95 independent samples; 13,259 total sample size) on compassion fade. Results suggest that victim group size negatively affects both helping intent and helping behavior, as well as our proposed mediating mechanisms of anticipated positive affect (self-oriented motivation) and perceived impact (hybrid other-/self-oriented motivation). However, significant effects were not found for empathetic concern (other-oriented motivation). Results also showed that the indirect effects of victim group size on helping are stronger through anticipated positive affect and perceived impact than through empathetic concern. Further, as indicated by supplemental analyses, anticipated positive affect and perceived impact likely operate as predictors of empathetic concern in a serial mediation process through which victim groups size affects helping. Finally, we examined calamity scope (number of victims) and event features (certainty, chronicity, and threat severity) as moderators of the observed relationships between victim group size and helping. Theoretical implications and directions for future compassion fade research emanating from these findings are discussed.
+ Original language English (US) 
+ Pages (from-to) 16-33 
+ Number of pages 18 
+ Journal Organizational Behavior and Human Decision Processes 
+ Volume 151 
+ DOIs https://doi.org/10.1016/j.obhdp.2018.12.006 
+ State Published - Mar 2019 
+ Externally published Yes 
+ Keywords
+ Compassion collapse 
+ Compassion fade 
+ Compassion fatigue 
+ Helping 
+ Meta-analysis 
+ ASJC Scopus subject areas
+ Applied Psychology 
+ Organizational Behavior and Human Resource Management 
+ Access to Document
+ 10.1016/j.obhdp.2018.12.006 
+ Other files and links
+ Link to publication in Scopus 
+ Fingerprint 
+ Dive into the research topics of 'Helping one or helping many? A theoretical integration and meta-analytic review of the compassion fade literature'. Together they form a unique fingerprint.
+ Theoretical Integration 
+ Keyphrases 
+ 100% 
+ Group Size 
+ Keyphrases 
+ 100% 
+ Meta-analytic Review 
+ Keyphrases 
+ 100% 
+ Compassion Fade 
+ Keyphrases 
+ 100% 
+ Victim Group 
+ Keyphrases 
+ 100% 
+ Positive Affect 
+ Psychology 
+ 100% 
+ Motivation 
+ Keyphrases 
+ 75% 
+ Perceived Impact 
+ Keyphrases 
+ 75% 
+ View full fingerprint
+ Cite this
+ APA
+ Standard
+ Harvard
+ Vancouver
+ Author
+ BIBTEX
+ RIS
+ Butts, M. M., Lunt, D. C., Freling, T. L., & Gabriel, A. S. (2019). Helping one or helping many? A theoretical integration and meta-analytic review of the compassion fade literature . Organizational Behavior and Human Decision Processes , 151 , 16-33. https://doi.org/10.1016/j.obhdp.2018.12.006 
+ Helping one or helping many? A theoretical integration and meta-analytic review of the compassion fade literature. / Butts, Marcus M.; Lunt, Devin C.; Freling, Traci L. et al. 
+In: Organizational Behavior and Human Decision Processes , Vol. 151, 03.2019, p. 16-33. Research output : Contribution to journal › Article › peer-review 
+ Butts, MM, Lunt, DC, Freling, TL & Gabriel, AS 2019, ' Helping one or helping many? A theoretical integration and meta-analytic review of the compassion fade literature ', Organizational Behavior and Human Decision Processes , vol. 151, pp. 16-33. https://doi.org/10.1016/j.obhdp.2018.12.006 
+ Butts MM, Lunt DC, Freling TL, Gabriel AS. Helping one or helping many? A theoretical integration and meta-analytic review of the compassion fade literature . Organizational Behavior and Human Decision Processes . 2019 Mar;151:16-33. doi: 10.1016/j.obhdp.2018.12.006
+ Butts, Marcus M. ; Lunt, Devin C. ; Freling, Traci L. et al. / Helping one or helping many? A theoretical integration and meta-analytic review of the compassion fade literature . In: Organizational Behavior and Human Decision Processes . 2019 ; Vol. 151. pp. 16-33.
+ @article{0db115b4198c44ffafd15285ede8c70b,
+ title = "Helping one or helping many? A theoretical integration and meta-analytic review of the compassion fade literature",
+ abstract = "Researchers and practitioners in the area of charitable giving have long lamented the tendency to offer greater aid to one person who is suffering rather than to a large group with the same needs. Demonstrations of such compassion fade are common in the literature, although different explanations for these findings exist. To reconcile both past theory and empirical research, we utilized a dual concern framing (De Dreu, 2006; Pruitt \& Rubin, 1985) in conducting a meta-analysis of 41 studies (95 independent samples; 13,259 total sample size) on compassion fade. Results suggest that victim group size negatively affects both helping intent and helping behavior, as well as our proposed mediating mechanisms of anticipated positive affect (self-oriented motivation) and perceived impact (hybrid other-/self-oriented motivation). However, significant effects were not found for empathetic concern (other-oriented motivation). Results also showed that the indirect effects of victim group size on helping are stronger through anticipated positive affect and perceived impact than through empathetic concern. Further, as indicated by supplemental analyses, anticipated positive affect and perceived impact likely operate as predictors of empathetic concern in a serial mediation process through which victim groups size affects helping. Finally, we examined calamity scope (number of victims) and event features (certainty, chronicity, and threat severity) as moderators of the observed relationships between victim group size and helping. Theoretical implications and directions for future compassion fade research emanating from these findings are discussed.",
+ keywords = "Compassion collapse, Compassion fade, Compassion fatigue, Helping, Meta-analysis",
+ author = "Butts, \{Marcus M.\} and Lunt, \{Devin C.\} and Freling, \{Traci L.\} and Gabriel, \{Allison S.\}",
+ note = "Publisher Copyright: {\textcopyright} 2018 Elsevier Inc.",
+ year = "2019",
+ month = mar,
+ doi = "10.1016/j.obhdp.2018.12.006",
+ language = "English (US)",
+ volume = "151",
+ pages = "16--33",
+ journal = "Organizational Behavior and Human Decision Processes",
+ issn = "0749-5978",
+ publisher = "Academic Press Inc.",
+ }
+ TY - JOUR
+ T1 - Helping one or helping many? A theoretical integration and meta-analytic review of the compassion fade literature
+ AU - Butts, Marcus M.
+ AU - Lunt, Devin C.
+ AU - Freling, Traci L.
+ AU - Gabriel, Allison S.
+ N1 - Publisher Copyright:
+© 2018 Elsevier Inc.
+ PY - 2019/3
+ Y1 - 2019/3
+ N2 - Researchers and practitioners in the area of charitable giving have long lamented the tendency to offer greater aid to one person who is suffering rather than to a large group with the same needs. Demonstrations of such compassion fade are common in the literature, although different explanations for these findings exist. To reconcile both past theory and empirical research, we utilized a dual concern framing (De Dreu, 2006; Pruitt & Rubin, 1985) in conducting a meta-analysis of 41 studies (95 independent samples; 13,259 total sample size) on compassion fade. Results suggest that victim group size negatively affects both helping intent and helping behavior, as well as our proposed mediating mechanisms of anticipated positive affect (self-oriented motivation) and perceived impact (hybrid other-/self-oriented motivation). However, significant effects were not found for empathetic concern (other-oriented motivation). Results also showed that the indirect effects of victim group size on helping are stronger through anticipated positive affect and perceived impact than through empathetic concern. Further, as indicated by supplemental analyses, anticipated positive affect and perceived impact likely operate as predictors of empathetic concern in a serial mediation process through which victim groups size affects helping. Finally, we examined calamity scope (number of victims) and event features (certainty, chronicity, and threat severity) as moderators of the observed relationships between victim group size and helping. Theoretical implications and directions for future compassion fade research emanating from these findings are discussed.
+ AB - Researchers and practitioners in the area of charitable giving have long lamented the tendency to offer greater aid to one person who is suffering rather than to a large group with the same needs. Demonstrations of such compassion fade are common in the literature, although different explanations for these findings exist. To reconcile both past theory and empirical research, we utilized a dual concern framing (De Dreu, 2006; Pruitt & Rubin, 1985) in conducting a meta-analysis of 41 studies (95 independent samples; 13,259 total sample size) on compassion fade. Results suggest that victim group size negatively affects both helping intent and helping behavior, as well as our proposed mediating mechanisms of anticipated positive affect (self-oriented motivation) and perceived impact (hybrid other-/self-oriented motivation). However, significant effects were not found for empathetic concern (other-oriented motivation). Results also showed that the indirect effects of victim group size on helping are stronger through anticipated positive affect and perceived impact than through empathetic concern. Further, as indicated by supplemental analyses, anticipated positive affect and perceived impact likely operate as predictors of empathetic concern in a serial mediation process through which victim groups size affects helping. Finally, we examined calamity scope (number of victims) and event features (certainty, chronicity, and threat severity) as moderators of the observed relationships between victim group size and helping. Theoretical implications and directions for future compassion fade research emanating from these findings are discussed.
+ KW - Compassion collapse
+ KW - Compassion fade
+ KW - Compassion fatigue
+ KW - Helping
+ KW - Meta-analysis
+ UR - https://www.scopus.com/pages/publications/85059458202
+ UR - https://www.scopus.com/pages/publications/85059458202#tab=citedBy
+ U2 - 10.1016/j.obhdp.2018.12.006
+ DO - 10.1016/j.obhdp.2018.12.006
+ M3 - Article
+ AN - SCOPUS:85059458202
+ SN - 0749-5978
+ VL - 151
+ SP - 16
+ EP - 33
+ JO - Organizational Behavior and Human Decision Processes
+ JF - Organizational Behavior and Human Decision Processes
+ ER - 
+ Powered by Pure Link opens in a new tab , Scopus Link opens in a new tab & Elsevier Fingerprint Engine™ Link opens in a new tab 
+ All content on this site: Copyright © 2026 University of Arizona, its licensors, and contributors. All rights are reserved, including those for text and data mining, AI training, and similar technologies. For all open access content, the relevant licensing terms apply
+ We use cookies to help provide and enhance our service and tailor content. By continuing you agree to the use of cookies 
+ Log in to Pure   Link opens in a new tab 
+ University of Arizona data protection policy   Link opens in a new tab 
+ About web accessibility   Link opens in a new tab 
+ Report vulnerability   Link opens in a new tab 
+ Contact us

@@ -179,25 +179,28 @@ flowchart TD
 
 Bản trước viết rằng phân hệ này "kích hoạt hệ limbic bằng nỗi sợ và bài học", và nhiều chỗ khác nói khán giả "không bao giờ bị nhờn". Owner yêu cầu đánh giá lại các nhận định đó (không phải tìm nguồn). Dưới đây là đánh giá của người soạn, **dựa trên hiểu biết chung về tâm lý học, chưa tra nguồn trong lần này**; mức tin cậy ghi từng dòng. Tất cả vẫn phải kiểm bằng video thật.
 
-Thang đánh giá: **Có cơ sở** (nhiều bằng chứng và đồng thuận), **Có cơ sở nhưng vừa phải** (có thật, hiệu ứng nhỏ hoặc tùy bối cảnh), **Gây tranh cãi** (kết quả không nhất quán), **Sai hoặc không suy ra được** (mô hình lỗi thời hoặc lập luận không đứng vững).
+Thang đánh giá: **Có cơ sở** (nhiều bằng chứng và đồng thuận), **Có cơ sở nhưng vừa phải** (có thật, hiệu ứng nhỏ hoặc tùy bối cảnh), **Yếu hoặc gây tranh cãi** (kết quả không nhất quán hoặc hiệu ứng gần bằng 0), **Sai hoặc không suy ra được** (mô hình lỗi thời hoặc lập luận không đứng vững).
 
-| ID | Nhận định trong tài liệu | Đánh giá | Dùng trong thiết kế như thế nào |
+**Cập nhật sau khi tìm nguồn (2026-11-03):** mình đã tìm và đọc các bài tổng hợp (meta-analysis) cho từng nhận định; nhiều đánh giá ở bản trước đã đổi. Các nghiên cứu này đo thuyết phục, hành vi sức khỏe hoặc thương cảm, **không đo thời gian xem video**, nên chỉ là cơ sở cho giả thuyết thiết kế (xem TR-13 ở §3.4.2). Nguồn dưới dạng bản lưu trong [Evidence](../../../Evidence/README.md); các nguồn lấy qua kết quả tìm kiếm mà chưa mở được trang gốc được ghi rõ.
+
+| ID | Nhận định trong tài liệu | Đánh giá sau khi tìm nguồn | Dùng trong thiết kế như thế nào |
 | :--- | :--- | :--- | :--- |
-| PSY-1 | "Hệ limbic" là nơi kích hoạt bản năng sinh tồn | **Sai** về mô hình: thuyết hệ limbic tách riêng cảm xúc khỏi vỏ não là cách hiểu lỗi thời. Hành vi bên dưới (chú ý nhiều hơn đến thông tin về nguy hiểm) thì **có cơ sở** | Bỏ chữ "limbic". Viết: người xem chú ý đến thông tin liên quan đến nguy hiểm |
-| PSY-2 | Do tiến hóa hàng trăm nghìn năm nên khán giả "không bao giờ nhờn", "Zero Habituation" | **Sai hoặc không suy ra được**: nguồn gốc tiến hóa của một mối quan tâm không chứng minh nó không bão hòa. Quen dần với kích thích lặp lại là hiện tượng phổ biến; "psychic numbing" (nhiều nạn nhân thì cảm xúc giảm) có mô tả. Việc "kênh lớn xem nhiều năm không chán" là thiên lệch người sống sót | Coi là rủi ro cần đo: so retention giữa video 1, 3, 5. Đổi nhãn "Zero Habituation" thành giả thuyết |
-| PSY-3 | Khán giả "đặt mình vào vị trí nạn nhân" (*"nếu là mình thì sao"*) | **Có cơ sở nhưng vừa phải**: người ta bị cuốn vào câu chuyện (transportation) và học từ trải nghiệm của người khác. Cần nhân vật, quyết định và hậu quả cụ thể | Giữ, nhưng ta bỏ tên người (D-005), nên cơ chế yếu đi (xem PSY-10) |
-| PSY-4 | Tò mò làm người xem ở lại | **Có cơ sở**: tò mò nảy sinh khi thấy khoảng cách giữa điều mình biết và muốn biết (information gap) | Dùng vòng mở, câu hỏi dẫn dắt, chuỗi cảnh báo. Phải trả lời đúng điều đã hứa |
-| PSY-5 | Hút người xem bằng chủ đề cái chết và thảm họa | **Có cơ sở**: con người bị hút đến thông tin về nguy hiểm để biết cách đối phó (morbid curiosity). Đây cũng là vùng xám chính | Chỉ dùng như lý do khán giả đến, không phô bày; xem vùng xám G-3 |
-| PSY-6 | "Học bài học kinh nghiệm" (MV-4) | **Có cơ sở nhưng vừa phải** (học qua quan sát người khác), kèm ba bẫy: (a) *hindsight bias*: biết kết cục nên thấy nó hiển nhiên; (b) nỗi sợ không kèm việc có thể làm gì dễ gây né tránh hơn là hành động; (c) đổ lỗi nạn nhân (*just-world*) | Bài học phải gắn dữ kiện, nêu dạng câu hỏi hoặc việc kiểm tra được, và đổ trách nhiệm vào hệ thống như báo cáo đã làm, không vào người chạy |
-| PSY-7 | Hiệu ứng Zeigarnik (AMN-2) | **Gây tranh cãi**: phát hiện gốc không tái lập chắc chắn | Đừng dựa vào nó. Vòng mở dùng được nhờ PSY-4, không nhờ Zeigarnik |
+| PSY-1 | "Hệ limbic" là nơi kích hoạt bản năng sinh tồn | **Sai về mô hình.** Nhà thần kinh học Joseph LeDoux nói ông không còn tin vào ý tưởng một hệ cảm xúc chung như hệ limbic; mạch sợ hãi ông lần ra chỉ có hạch hạnh nhân là vùng "limbic" tham gia (SRC-58). Một số người vẫn bảo vệ thuật ngữ. Hành vi bên dưới (chú ý nhiều hơn đến thông tin nguy hiểm) vẫn có cơ sở (xem PSY-5) | Bỏ chữ "limbic". Viết: người xem chú ý đến thông tin liên quan đến nguy hiểm |
+| PSY-2 | Do tiến hóa nên khán giả "không bao giờ nhờn", "Zero Habituation" | **Sai hoặc không suy ra được.** Có bằng chứng ngược: bài tổng hợp 41 nghiên cứu cho thấy số nạn nhân càng nhiều thì ý định và hành vi giúp đỡ càng giảm (compassion fade; SRC-65), nhưng một lần tái lập cho kết quả hỗn hợp và cơ chế còn tranh cãi (chỉ qua tìm kiếm, chưa mở). Tìm kiếm **không thấy** nghiên cứu về việc người xem chán thể loại khi lặp lại, nên đây là khoảng trống bằng chứng, không phải bằng chứng rằng họ không chán | Coi là rủi ro cần đo: so retention giữa video 1, 3, 5. Đổi nhãn "Zero Habituation" thành giả thuyết |
+| PSY-3 | Khán giả "đặt mình vào vị trí nạn nhân" | **Có cơ sở nhưng vừa phải.** Có bài tổng hợp về tiền đề và hệ quả của việc bị cuốn vào câu chuyện (narrative transportation, SRC-62), đo thuyết phục và thái độ, không đo thời gian xem | Giữ làm giả thuyết thiết kế; cần quyết định, nhân vật và hậu quả cụ thể |
+| PSY-4 | Tò mò làm người xem ở lại | **Có cơ sở lý thuyết.** Lý thuyết khoảng trống thông tin (Loewenstein) được các nghiên cứu về tò mò viện dẫn; tìm kiếm không thấy nghiên cứu tái lập, nên mức bằng chứng chưa rõ | Dùng vòng mở, câu hỏi dẫn dắt, chuỗi cảnh báo. Phải trả lời đúng điều đã hứa |
+| PSY-5 | Hút người xem bằng chủ đề cái chết và thảm họa | **Có cơ sở nhưng vừa phải, khác biệt cá nhân lớn.** Nghiên cứu thực nghiệm (Oosterwijk 2017, SRC-63, chỉ qua tìm kiếm) cho thấy người ta thật sự chọn xem hình ảnh tiêu cực khi được chọn; mức hấp dẫn của hình không dự đoán việc chọn, và mỗi người khác nhau rất nhiều. Giả thuyết "chuẩn bị đối phó" được đề xuất | Chỉ coi là lý do một phần khán giả đến; không phô bày; xem vùng xám G-3 |
+| PSY-6 | "Học bài học kinh nghiệm" (MV-4) | **Có cơ sở nhưng cần cẩn thận.** (a) Hindsight bias (biết kết cục nên thấy nó hiển nhiên) là hiện tượng đã được ghi nhận rộng và có bài tổng quan (SRC-64); hướng giảm đã đề xuất là "xét điều ngược lại". (b) Về nỗi sợ: bài tổng hợp 158 nghiên cứu nói thông tin về khả năng hành động làm thông điệp gây sợ hiệu quả hơn (Bigsby và Albarracín 2021, SRC-61, chỉ qua tìm kiếm); một tổng quan khác cho rằng thông điệp gây sợ nhìn chung hiệu quả và hiếm khi phản tác dụng (qua nguồn thứ cấp). Vậy nhận định "nỗi sợ không kèm hành động gây né tránh" ở bản trước **quá mạnh**. (c) Đổ lỗi nạn nhân: tác động của niềm tin vào thế giới công bằng ở mức nhỏ (r = 0,08 với việc trừng phạt bên thứ ba, SRC-66) và yếu đi khi có thể quy cho một nguyên nhân cụ thể (qua nguồn thứ cấp) | Bài học gắn dữ kiện, nêu dạng câu hỏi hoặc việc kiểm tra được, đi kèm việc có thể làm; đổ trách nhiệm vào hệ thống như báo cáo đã làm. Có lợi cho thiết kế hiện tại |
+| PSY-7 | Hiệu ứng Zeigarnik (AMN-2) | **Phần trí nhớ: không được ủng hộ.** Bài tổng hợp 2025 không thấy ưu thế trí nhớ cho việc bị gián đoạn, nhưng thấy **xu hướng chung muốn quay lại làm tiếp** (hiệu ứng Ovsiankina; SRC-59) | Đừng viện dẫn Zeigarnik. Vòng mở có thể có cơ sở nhờ xu hướng quay lại làm tiếp và PSY-4 |
 | PSY-8 | 30 giây đầu phải khớp kỳ vọng từ tiêu đề và hình thu nhỏ | **Có nguồn trực tiếp** (SRC-56: Intro cao khi nội dung khớp kỳ vọng từ tiêu đề và hình) | Thiết kế tiêu đề và hình thu nhỏ cùng với cold open. Không hứa điều video không có |
-| PSY-9 | Nỗi sợ là động lực giữ chân | **Có cơ sở nhưng vừa phải** cho việc giữ chú ý; có rủi ro với người đang lo âu hoặc có người thân mất vì chuyện tương tự | Không phóng đại; nói đúng độ nặng của dữ kiện; cân nhắc cảnh báo nội dung |
-| PSY-10 | "Số phận người thật" (Real Human Stakes) là nguồn sức hút | **Có cơ sở nhưng gây tranh cãi** ở mức độ: một nạn nhân cụ thể thường gợi nhiều thương cảm hơn con số (identifiable victim effect) | **Xung đột với quy tắc của ta**: S-1 §3 và D-005 bỏ tên người và lời nói, suy nghĩ của người đã mất. Cần cụ thể hóa qua vai trò và hành động có nguồn (ví dụ đội viên cứu hộ cho vận động viên áo gió rồi bị mất nhiệt, F-36) |
+| PSY-9 | Nỗi sợ là động lực giữ chân | **Có cơ sở nhưng vừa phải** cho việc giữ chú ý (xem PSY-6b); rủi ro với người đang lo âu hoặc có người thân mất vì chuyện tương tự | Không phóng đại; nói đúng độ nặng của dữ kiện; cân nhắc cảnh báo nội dung |
+| PSY-10 | "Số phận người thật" (identifiable victim) là nguồn sức hút | **Yếu.** Bài tổng hợp 2016 chỉ thấy hiệu ứng nhỏ (r = 0,05) và đáng tin chủ yếu với một nạn nhân đơn lẻ (SRC-60); một phân tích lại (Maier và cộng sự, chỉ qua tìm kiếm, chưa mở; xem SRC-60) báo cáo hiệu ứng gần 0 sau khi hiệu chỉnh thiên lệch xuất bản | **Xung đột với quy tắc không tên người giảm đáng kể**: cái ta bỏ (tên người) có lẽ không đem nhiều sức hút. Vẫn nên cụ thể hóa bằng vai trò và hành động có nguồn (ví dụ F-36) |
 
 **Hệ quả cho thiết kế:**
-1. Mô hình cũ dựa trên PSY-1 và PSY-2, cả hai đều yếu hoặc sai; không nên xem "tâm lý học tiến hóa" là bảo chứng cho retention.
-2. Những phần đứng vững hơn: PSY-3, PSY-4, PSY-5, PSY-6, PSY-8, nhưng cả năm đều là hiệu ứng vừa phải và **tùy cách thực hiện**.
-3. Xung đột lớn nhất: ta muốn sức hút từ "người thật" (PSY-3, PSY-10) nhưng đã quyết bỏ tên người. Chưa biết cách cụ thể hóa qua vai trò có đủ hay không; chỉ video thật mới cho câu trả lời.
+1. Mô hình cũ dựa trên PSY-1 và PSY-2, cả hai sai hoặc không suy ra được; không nên xem "tâm lý học tiến hóa" là bảo chứng cho retention.
+2. Những phần đứng vững hơn: PSY-3, PSY-4, PSY-5, PSY-6, PSY-7 (xu hướng quay lại làm tiếp), PSY-8; đều là hiệu ứng vừa phải và **tùy cách thực hiện**, và hầu hết nghiên cứu không đo thời gian xem video.
+3. Xung đột ở bản trước (ta muốn sức hút từ "người thật" nhưng đã bỏ tên người) **giảm đáng kể** vì bằng chứng cho hiệu ứng nạn nhân xác định là yếu (PSY-10).
+4. Thiết kế hiện tại (đổ lỗi vào hệ thống, nêu cảnh báo mức thấp nhất, không tên người) phù hợp với những gì tìm thấy ở PSY-6 và PSY-10.
 
 **Vùng xám cần owner cân nhắc** (đây là câu hỏi về đạo đức và rủi ro, không phải về hiệu quả):
 
@@ -222,6 +225,24 @@ Thang đánh giá: **Có cơ sở** (nhiều bằng chứng và đồng thuận)
 | L-5 | Số bài học vừa phải (e.g. 3 đến 4) | Lựa chọn thiết kế, chưa có bằng chứng; chỉnh theo phản hồi |
 
 Kịch bản S-2 hiện có bốn câu hỏi ở đoạn kết do trợ lý nghĩ ra, chưa gắn với mục bài học của báo cáo nên chưa đạt L-1. Chưa sửa kịch bản; chờ owner.
+
+### 3.4.2 Các bẫy cần tránh khi áp dụng tâm lý học vào video (pitfalls)
+
+Tiếp nối các bẫy TR-1 đến TR-11 (Discover). Mỗi bẫy có cách tránh cụ thể.
+
+| ID | Bẫy | Cách tránh |
+| :--- | :--- | :--- |
+| TR-12 | Lấy lập luận "tiến hóa" làm bảo chứng cho một cơ chế (câu chuyện nghe hợp lý, không đo được) | Mọi cơ chế phải ghi mức tin cậy và cách đo ở pilot; không dùng lập luận tiến hóa như bằng chứng |
+| TR-13 | Nhầm bằng chứng từ phòng thí nghiệm (thái độ, hành vi sức khỏe, thương cảm) với thời gian xem video | Gọi đó là giả thuyết thiết kế; kiểm bằng biểu đồ giữ chân của chính kênh (SRC-56) |
+| TR-14 | Thiên lệch người sống sót: kênh lớn tồn tại không chứng minh cơ chế họ dùng | Cũng nhìn các kênh cùng thể loại đã chững hoặc bỏ cuộc; đo ở pilot |
+| TR-15 | Tin vào con số của blog hay công cụ marketing (ví dụ "trung bình giữ chân 23,7%", "63 hook đã thử") không có kiểm soát | Dùng so sánh "video cùng độ dài" trong báo cáo của YouTube thay vì benchmark ngoài |
+| TR-16 | Thiết kế quanh hiệu ứng nhỏ hoặc gần 0 (nạn nhân xác định, niềm tin thế giới công bằng) | Chỉ coi là yếu tố phụ; không đánh đổi đạo đức hay thời gian cho chúng |
+| TR-17 | Hook hứa quá mức hoặc khoảng trống thông tin giả (clickbait) | Cold open khớp tiêu đề và hình thu nhỏ; trả lời đúng điều đã hứa (SRC-56, SRC-22) |
+| TR-18 | Kịch hóa quá mức hoặc khai thác bi kịch (G-1 đến G-7) | Giữ tiêu chí L-1 đến L-5; owner nghe lại những đoạn có tag cảm xúc; xem lại sau khi có phản hồi |
+| TR-19 | Hindsight bias trong kịch bản: để người xem thấy kết cục là hiển nhiên | Nêu thông tin người ta có lúc đó (cảnh báo mức thấp nhất, báo cáo nói không phải thời tiết cực đoan); theo hướng "xét điều ngược lại" |
+| TR-20 | Tối ưu giữ chân bằng giật gân rồi bị Đô la vàng hoặc bị coi là khai thác bi kịch | Đo cả retention và trạng thái kiếm tiền (S-5); retention tốt không bù cho vi phạm |
+| TR-21 | Kết luận từ một video (n = 1) hoặc đổi nhiều thứ cùng lúc | Đổi một thứ mỗi lần; chỉ kết luận sau vài video |
+| TR-22 | Tin vào chính đánh giá này: nguồn nhiều chỗ chỉ qua kết quả tìm kiếm hoặc nguồn thứ cấp, và người đánh giá là một trợ lý | Mở các nguồn chính trước khi dựa vào con số cụ thể; owner kiểm lại các dòng quan trọng |
 
 **Cách kiểm ở pilot (tất cả là số đo từ YouTube Analytics hoặc bình luận):**
 
@@ -544,7 +565,7 @@ Mô hình hệ thống này cung cấp toàn bộ thông số đầu vào chuẩ
 | ST-4 | Thiếu vòng cân bằng: nhàm chán của khán giả sau vài video (câu hỏi phản biện số 2 trong quy trình); cạn nguồn; rủi ro "nội dung lặp theo khuôn mẫu" khi sản xuất hàng loạt bằng AI (R-1); phản ứng của cộng đồng và gia đình | Thêm vào §6 |
 | ST-5 | Vòng R1 (số liệu đúng → bình luận chuyên sâu → thuật toán mở rộng) là giả thuyết; SRC-7 nói gợi ý dựa trên hành vi xem, đánh giá, khảo sát hài lòng và uy tín kênh, không nói bình luận | Gắn nhãn Hypothesis, kiểm bằng analytics |
 | ST-6 | Các độ trễ (4–8 tuần, 8–12 video, dưới 500 view mỗi video, 3–5 tháng, điểm uốn ở video 15–20) lấy từ SRC-14 ⚠️ chưa kiểm chứng; độ trễ thanh toán ghi 21–51 ngày ở đây nhưng 21–56 ngày ở Discover | Gắn Assumption; thống nhất hoặc bỏ số |
-| ST-7 | Phân hệ giữ chân (§3.4) dựa vào lập luận về "hệ limbic" không có nguồn; không có cơ chế cho MV-4 (bài học) | **Đã làm 2026-11-03**: đánh giá lại 10 nhận định (PSY-1 đến PSY-10), liệt kê vùng xám (G-1 đến G-7), đề xuất danh sách kiểm tra bài học (L-1 đến L-5) |
+| ST-7 | Phân hệ giữ chân (§3.4) dựa vào lập luận về "hệ limbic" không có nguồn; không có cơ chế cho MV-4 (bài học) | **Đã làm 2026-11-03**: đánh giá lại 10 nhận định (PSY-1 đến PSY-10) và cập nhật sau khi tìm nguồn (SRC-58 đến SRC-66), liệt kê vùng xám (G-1 đến G-7), đề xuất danh sách kiểm tra bài học (L-1 đến L-5), thêm 11 bẫy cần tránh (TR-12 đến TR-22) |
 | ST-8 | Mô hình có biến số và ngưỡng (AVD 8–10 phút, Intro $\ge 65\%$, RPM) mà không biết ai đo và khi nào | Mỗi biến số cần người đo, công cụ đo, thời điểm; gắn với S-4, S-5 và Analytics |
 
 Các việc ST-1 đến ST-8 chưa làm; chờ owner quyết định nên làm ngay hay sau pilot.

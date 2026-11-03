@@ -1,0 +1,178 @@
+URL: https://psych.chinaxiv.org/abs/202605.00114?locale=en
+Retrieved: 2026-11-03
+Raw: 85313 bytes, SHA-256 4ace92a7da48ae5d8df23554e3728cf24ee70bf5b2a3352da9adf4825e8a61c3
+Note: văn bản trích tự động; chỉ để kiểm chứng.
+---
+ChinaXiv.org 中国科学院科技论文预发布平台
+ EN 
+ | 
+ CN 
+ Home 
+ Submit
+ Browse 
+ Search 
+ MyCenter 
+ About 
+ Search 
+ Showall 
+ Confirm 
+ Cancel 
+ add expert 
+ Sending Email... 
+ 确认回复 
+ 取消回复 
+ * 专家姓名： 
+ * 专家邮箱： 
+ * 专家机构： 
+ * 研究领域： 
+ 请选择 
+ 物理学 
+ 天文学 
+ 生物学 
+ 数学 
+ 图书馆学、情报学 
+ 计算机科学 
+ 地球科学 
+ 其他 
+ 材料科学 
+ 能源科学 
+ 信息科学与系统科学 
+ 力学 
+ 化学 
+ 心理学 
+ 农、林、牧、渔 
+ 医学、药学 
+ 工程与技术科学 
+ 测绘科学技术 
+ 矿山工程技术 
+ 冶金工程技术 
+ 机械工程 
+ 动力与电气工程 
+ 核科学技术 
+ 电子与通信技术 
+ 化学工程 
+ 纺织科学技术 
+ 食品科学技术 
+ 土木建筑工程 
+ 水利工程 
+ 交通运输工程 
+ 航空、航天科学技术 
+ 环境科学技术及资源科学技术 
+ 安全科学技术 
+ 管理学 
+ 统计学 
+ 语言学及应用语言学 
+ 光学 
+ 护理学 
+ 法学 
+ 数字出版 
+ 药物科学 
+ 地球物理和空间物理 
+ 冰冻圈科学领域研究 
+ * 专家学术主页： 
+ 联系方式： 
+ 确认添加 
+ 取消添加 
+ Comment:   
+ Public comments
+ Anonymous comments
+ Send only to author
+ Submit 
+ Cancel 
+ Search 
+ Current Location： > Detailed Browse 
+ The effects of belief in a just world on third-party punishment: A three-level meta-analysis
+ 请选择邀稿期刊：
+ 邀请
+ 关闭
+ Author: 
+ Huang,Chuanbin 
+ 1
+ Wang,Yang 
+ 1
+ Ding,Yi 
+ 1
+ Guo,Yongyu 
+ 1
+ Institute: 
+ 1.   School of Psychology, Nanjing Normal University 
+ Correspondent： 
+ 郭永玉  
+ Email:yyguo@njnu.edu.cn
+ Submit Time: 2026-05-14 13:44:12
+ Abstract: 
+ See injustice and draw your sword against it. Since its proposal, the just world theory has focused on the phenomenon, yet its theoretical hypotheses and empirical findings remain inconsistent. To resolve this controversy and uncover the reasons for the divergent results, we conducted a three-level meta-analysis to systematically examine the effects between belief in a just world and third-party punishment and the moderating variables in the relationship. Through literature search and screening, a total of 46 research papers with 93 effect sizes were included, and the total sample size was 15,772 participants. The main effect analyses revealed a significant but weak positive correlation between belief in a just world and third-party punishment (r = 0.08, 95% CI = [0.03, 0.14]). Moderator analyses indicated that the effect was moderated by the self-other dimension of BJW, the form of third-party punishment behavior (social punishment vs. material punishment), cultural background, the violation scenario and sample type but was not by observers' gender, observers' age group, the explicit−implicit dimension of BJW, the type of third-party punishment (punishment behavior vs. punishment willingness) and research method. These findings contribute to addressing the competing hypotheses of the just world theory and specifying its boundary conditions, offering valuable insights for future theoretical development and empirical research.
+ belief in a just world 
+ third-party punishment 
+ three-level meta-analysis 
+ moderating effect 
+ From: 
+ 黄传斌
+ Subject: 
+ Psychology
+ >>
+ Social Psychology
+ Contribution： 
+ Accepted 
+ Cite as: 
+ ChinaXiv:202605.00114 
+ (or this version
+ ChinaXiv:202605.00114V1 )
+ DOI:10.12074/202605.00114 
+ CSTR:32003.36.ChinaXiv.202605.00114 
+ Recommended references： 
+ 黄传斌,王阳,丁毅,郭永玉.公正世界信念对第三方惩罚的影响：一项三水平元分析.中国心理学预印本平台.[DOI:10.12074/202605.00114] 
+ (Click&Copy) 
+ Version History 
+ [V1] 
+ 2026-05-14 13:44:12 
+ ChinaXiv:202605.00114V1
+ Download 
+ Related Paper
+ 1.
+ 惩恶、扶弱与扬善：欺凌防治视角的第三方惩罚、补偿与奖励 
+ 2026-06-06 
+ 2.
+ 不确定性下的第三方惩罚：心理与脑网络机制 
+ 2025-03-03 
+ 3.
+ 第三方惩罚行为的认知神经机制 
+ 2023-09-13 
+ 4.
+ 认知控制在第三方惩罚中的作用 
+ 2023-03-28 
+ 5.
+ 第三方惩罚中的规范错觉：基于公正世界信念的解释 
+ 2021-11-24 
+ 6.
+ “仁者”还是“智者”：第三方惩罚对惩罚者声誉的影响 
+ 2020-09-12 
+ 7.
+ 第三方惩罚的神经机制：来自经颅直流电刺激的证据 
+ 2019-01-14 
+ Related Information 
+ Download 
+ PDF 
+ BIB 
+ ZIP 
+ Preview 
+ PDF 
+ Peer Review Status 
+ Awaiting Review 
+ License Information 
+ ChinaXiv License 
+ metrics index 
+  Hits 2123 
+  Downloads 615 
+ Comment 
+ Click to Comment 
+ Share 
+ Share To： 
+ Apply for expert review 
+ Apply for expert review 
+ Operating Unit: National Science Library，Chinese Academy of Sciences
+ Mail: eprint@mail.las.ac.cn
+ Address: 33 Beisihuan Xilu,Zhongguancun,Beijing P.R.China
+ Recruit Volunteers 
+ License Information 
+ Term & Conditions

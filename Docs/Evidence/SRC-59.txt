@@ -1,0 +1,221 @@
+URL: https://ideas.repec.org/a/pal/palcom/v12y2025i1d10.1057_s41599-025-05000-w.html
+Retrieved: 2026-11-03
+Raw: 46843 bytes, SHA-256 0f2dc35f7e63e3a978c3fc4f32e9b47e95008f94b4c247ae1b207b3d8f402711
+Note: văn bản trích tự động; chỉ để kiểm chứng.
+---
+Interruption, recall and resumption: a meta-analysis of the Zeigarnik and Ovsiankina effects 
+ Advanced search 
+ Economic literature: papers , articles , software , chapters , books .
+ Authors 
+ Institutions 
+ Rankings 
+ Help/FAQ 
+ MyIDEAS 
+ More options at page bottom 
+ Economic literature 
+ Authors 
+ Institutions 
+ Rankings 
+ Help/FAQ 
+ MyIDEAS (now improved) 
+ Advanced search 
+ Browse Econ Literature
+ Working papers 
+ Journals 
+ Software components 
+ Books 
+ Book chapters 
+ JEL classification 
+ More features
+ Subscribe to new research 
+ RePEc Biblio 
+ Author registration 
+ Economics Virtual Seminar Calendar 
+ ConfWatcher NEW!
+ Printed from https://ideas.repec.org/a/pal/palcom/v12y2025i1d10.1057_s41599-025-05000-w.html 
+  My bibliography 
+   Save this article 
+ Interruption, recall and resumption: a meta-analysis of the Zeigarnik and Ovsiankina effects
+ Author & abstract 
+ Download 
+ 2 References 
+ 1 Citations 
+ Most related 
+ Related works & more 
+ Corrections 
+ Author
+ Listed:
+ Romain Ghibellini (University of Bern)
+ Beat Meier (University of Bern)
+ Registered: 
+ Abstract
+ The memory advantage of unfinished tasks (Zeigarnik effect) is widely known; less well known is the related tendency to resume unfinished tasks (Ovsiankina effect). The memory advantage of unfinished tasks, however, has proven particularly difficult to replicate. Here, we present a meta-analysis of the Zeigarnik and Ovsiankina effects. We computed several associated measures, which were weighted across studies to compute single synthesized values for the recollection and resumption of interrupted tasks. We found no memory advantage for unfinished tasks but found a general tendency to resume tasks. We discuss the Zeigarnik effect’s potential dependency on situational influences and individual differences, such as the experimenter’s authority, situational demands of task performance, and task involvement. These circumstances were more prevalent historically and are rarer today, which could explain the difficulty in replicating the Zeigarnik effect. Conclusively, the Ovsiankina effect represents a general tendency, whereas the Zeigarnik effect lacks universal validity.
+ Suggested Citation
+ Romain Ghibellini & Beat Meier, 2025.
+" Interruption, recall and resumption: a meta-analysis of the Zeigarnik and Ovsiankina effects ,"
+ Humanities and Social Sciences Communications , Palgrave Macmillan, vol. 12(1), pages 1-13, December.
+Handle: RePEc:pal:palcom:v:12:y:2025:i:1:d:10.1057_s41599-025-05000-w 
+DOI: 10.1057/s41599-025-05000-w
+ as
+ HTML 
+ HTML with abstract 
+ plain text 
+ plain text with abstract 
+ BibTeX 
+ RIS (EndNote, RefMan, ProCite) 
+ ReDIF 
+ JSON 
+ Download full text from publisher
+ File URL: http://link.springer.com/10.1057/s41599-025-05000-w File Function: Abstract Download Restriction: Access to full text is restricted to subscribers. 
+ File URL: https://libkey.io/10.1057/s41599-025-05000-w?utm_source=ideas 
+ LibKey link : if access is restricted and if your library uses this service, LibKey will redirect you to where you can use your library subscription to access this item 
+ ---> As the access to this document is restricted, you may want to search for a different version of it.
+ References listed on IDEAS
+ as
+ HTML 
+ HTML with abstract 
+ plain text 
+ plain text with abstract 
+ BibTeX 
+ RIS (EndNote, RefMan, ProCite) 
+ ReDIF 
+ JSON 
+ Jeffrey C. Valentine & Therese D. Pigott & Hannah R. Rothstein, 2010.
+" How Many Studies Do You Need? ,"
+ Journal of Educational and Behavioral Statistics , , vol. 35(2), pages 215-247, April.
+ Alessandro Liberati & Douglas G Altman & Jennifer Tetzlaff & Cynthia Mulrow & Peter C Gøtzsche & John P A Ioannidis & Mike Clarke & P J Devereaux & Jos Kleijnen & David Moher, 2009.
+" The PRISMA Statement for Reporting Systematic Reviews and Meta-Analyses of Studies That Evaluate Health Care Interventions: Explanation and Elaboration ,"
+ PLOS Medicine , Public Library of Science, vol. 6(7), pages 1-28, July.
+ Full references (including those not matched with items on IDEAS) 
+ Citations 
+Citations are extracted by the CitEc Project , subscribe to its RSS feed for this item.
+ as
+ HTML 
+ HTML with abstract 
+ plain text 
+ plain text with abstract 
+ BibTeX 
+ RIS (EndNote, RefMan, ProCite) 
+ ReDIF 
+ JSON 
+ Cited by: Zeba, Farrah & Hollebeek, Linda D. & Kesharwani, Ankit & Shaheen, Musarrat & Arvola, RenÃ©, 2026.
+" FOMO-driven binge-scrolling and eudaimonic wellbeing ,"
+ Journal of Retailing and Consumer Services , Elsevier, vol. 92(C).
+ Most related items 
+These are the items that most often cite the same works as this one and are cited by the same works as this one.
+ Oesterreich, Thuy Duong & Anton, Eduard & Teuteberg, Frank & Dwivedi, Yogesh K, 2022.
+" The role of the social and technical factors in creating business value from big data analytics: A meta-analysis ,"
+ Journal of Business Research , Elsevier, vol. 153(C), pages 128-149.
+ Milena Dalton & Benjamin Sanderson & Leanne J Robinson & Caroline S E Homer & William Pomat & Margie Danchin & Stefanie Vaccher, 2023.
+" Impact of COVID-19 on routine childhood immunisations in low- and middle-income countries: A scoping review ,"
+ PLOS Global Public Health , Public Library of Science, vol. 3(8), pages 1-17, August.
+ Tripathy, Prajukta & Jena, Pabitra Kumar & Mishra, Bikash Ranjan, 2024.
+" Systematic literature review and bibliometric analysis of energy efficiency ,"
+ Renewable and Sustainable Energy Reviews , Elsevier, vol. 200(C).
+ Elizabeth T Cafiero-Fonseca & Andrew Stawasz & Sydney T Johnson & Reiko Sato & David E Bloom, 2017.
+" The full benefits of adult pneumococcal vaccination: A systematic review ,"
+ PLOS ONE , Public Library of Science, vol. 12(10), pages 1-23, October.
+ Ludoviko Zirimenya & Fatima Mahmud-Ajeigbe & Ruth McQuillan & You Li, 2020.
+" A systematic review and meta-analysis to assess the association between urogenital schistosomiasis and HIV/AIDS infection ,"
+ PLOS Neglected Tropical Diseases , Public Library of Science, vol. 14(6), pages 1-13, June.
+ Ryan J. Courtney & Sundresan Naicker & Anthony Shakeshaft & Philip Clare & Kristy A. Martire & Richard P. Mattick, 2015.
+" Smoking Cessation among Low-Socioeconomic Status and Disadvantaged Population Groups: A Systematic Review of Research Output ,"
+ IJERPH , MDPI, vol. 12(6), pages 1-20, June.
+ Desalegne Amare & Fentie Ambaw Getahun & Endalkachew Worku Mengesha & Getenet Dessie & Melashu Balew Shiferaw & Tegenaw Asemamaw Dires & Kefyalew Addis Alene, 2023.
+" Effectiveness of healthcare workers and volunteers training on improving tuberculosis case detection: A systematic review and meta-analysis ,"
+ PLOS ONE , Public Library of Science, vol. 18(3), pages 1-13, March.
+ Trang Nguyen & Sara Holton & Thach Tran & Jane Fisher, 2019.
+" Informal mental health interventions for people with severe mental illness in low and lower middle-income countries: A systematic review of effectiveness ,"
+ International Journal of Social Psychiatry , , vol. 65(3), pages 194-206, May.
+ Natalya Ivanova & Ekaterina Zolotova, 2023.
+" Landolt Indicator Values in Modern Research: A Review ,"
+ Sustainability , MDPI, vol. 15(12), pages 1-22, June.
+ Cocco, Edoardo & Hashimoto, Yuji Z. & Chopin, Julien, 2025.
+" Child sexual abuse in the catholic church: A scoping review of characteristics, prevalence, and explanatory factors ,"
+ Journal of Criminal Justice , Elsevier, vol. 101(C).
+ Su Keng Tan & Wai Keung Leung & Alexander Tin Hong Tang & Roger A Zwahlen, 2017.
+" Effects of mandibular setback with or without maxillary advancement osteotomies on pharyngeal airways: An overview of systematic reviews ,"
+ PLOS ONE , Public Library of Science, vol. 12(10), pages 1-20, October.
+ Vecchio, Riccardo & Caso, Gerarda & Cembalo, Luigi & Borrello, Massimiliano, .
+" Is respondents’ inattention in online surveys a major issue for research? ,"
+ Economia agro-alimentare / Food Economy , Italian Society of Agri-food Economics/SocietÃ Italiana di Economia Agro-Alimentare (SIEA), vol. 22(01).
+ repec:plo:pone00:0225150 is not listed on IDEAS
+ Habarurema Jean Baptiste & Yan Guang Cai & A. Y. M. Atiquil Islam & Nzabalirwa Wenceslas, 2022.
+" A Systematic Review of University Social Responsibility in Post-Conflict Societies: The Case of the Great Lakes Region of East Africa ,"
+ Social Indicators Research: An International and Interdisciplinary Journal for Quality-of-Life Measurement , Springer, vol. 164(1), pages 439-475, November.
+ Alessandro Concari & Gerjo Kok & Pim Martens, 2020.
+" A Systematic Literature Review of Concepts and Factors Related to Pro-Environmental Consumer Behaviour in Relation to Waste Management Through an Interdisciplinary Approach ,"
+ Sustainability , MDPI, vol. 12(11), pages 1-50, May.
+ Damiano Pizzol & Mike Trott & Igor Grabovac & Mario Antunes & Anna Claudia Colangelo & Simona Ippoliti & Cristian Petre Ilie & Anne Carrie & Nicola Veronese & Lee Smith, 2021.
+" Laparoscopy in Low-Income Countries: 10-Year Experience and Systematic Literature Review ,"
+ IJERPH , MDPI, vol. 18(11), pages 1-11, May.
+ Yehuda Weizman & Oren Tirosh & Jeanie Beh & Franz Konstantin Fuss & Sonja Pedell, 2021.
+" Gait Assessment Using Wearable Sensor-Based Devices in People Living with Dementia: A Systematic Review ,"
+ IJERPH , MDPI, vol. 18(23), pages 1-14, December.
+ repec:plo:pone00:0215221 is not listed on IDEAS
+ repec:plo:pone00:0214746 is not listed on IDEAS
+ Parul Bhyan & Bhavna Shrivastava & Nand Kumar, 2023.
+" Systematic literature review of life cycle sustainability assessment system for residential buildings: using bibliometric analysis 2000–2020 ,"
+ Environment, Development and Sustainability: A Multidisciplinary Approach to the Theory and Practice of Sustainable Development , Springer, vol. 25(12), pages 13637-13665, December.
+ Alessandro Margherita & Emanuele Banchi & Alfredo Biffi & Gianluca di Castri & Rocco Morelli, 2022.
+" Beyond Total Cost Management (TCM) to Systemic Value Management (SVM): Transformational Trends and a Research Manifesto for an Evolving Discipline ,"
+ Sustainability , MDPI, vol. 14(19), pages 1-16, October.
+ Edward John Nyamamu & Credo Simbert Nchimbi & Shakila Halifan Mteti & Gabriel Kanuti Ndimbo, 2025.
+" Potentials and Challenges for Rural Livelihood Diversification and Poverty Alleviation in Sub-Saharan Africa: A Systematic Review ,"
+ SAGE Open , , vol. 15(4), pages 21582440251, October.
+ Stefano D’Angelo & Angelo Cavallo & Antonio Ghezzi & Francesco Di Lorenzo, 2024.
+" Understanding corporate entrepreneurship in the digital age: a review and research agenda ,"
+ Review of Managerial Science , Springer, vol. 18(12), pages 3719-3774, December.
+ More about this item Statistics
+ Access and download statistics 
+ Corrections 
+ All material on this site has been provided by the respective publishers and authors. You can help correct errors and omissions. When requesting a correction, please mention this item's handle: RePEc:pal:palcom:v:12:y:2025:i:1:d:10.1057_s41599-025-05000-w . See general information about how to correct material in RePEc.
+ If you have authored this item and are not yet registered with RePEc, we encourage you to do it here . This allows to link your profile to this item. It also allows you to accept potential citations to this item that we are uncertain about.
+ If CitEc recognized a bibliographic reference but did not link an item in RePEc to it, you can help with this form .
+ If you know of missing items citing this one, you can help us creating those links by adding the relevant references in the same way as above, for each refering item. If you are a registered author of this item, you may also want to check the "citations" tab in your RePEc Author Service profile, as there may be some citations waiting for confirmation.
+ For technical questions regarding this item, or to correct its authors, title, abstract, bibliographic or download information, contact: Sonal Shukla or Springer Nature Abstracting and Indexing (email available below). General contact details of provider: https://www.nature.com/palcomms/ .
+ Please note that corrections may take a couple of weeks to filter through
+ the various RePEc services.
+ More services and features
+ MyIDEAS
+ Follow serials, authors, keywords & more
+ Author registration
+ Public profiles for Economics researchers
+ Rankings
+ Various research rankings in Economics
+ RePEc Genealogy
+ Who was a student of whom, using RePEc
+ RePEc Biblio
+ Curated articles & papers on economics topics
+ MPRA 
+ Upload your paper to be listed on RePEc and IDEAS
+ New papers by email 
+ Subscribe to new additions to RePEc
+ EconAcademics
+ Blog aggregator for economics research
+ Plagiarism
+ Cases of plagiarism in Economics
+ About RePEc
+ RePEc home 
+ Initiative for open bibliographies in Economics
+ Blog 
+ News about RePEc
+ Help/FAQ 
+ Questions about IDEAS and RePEc
+ RePEc team
+ RePEc volunteers
+ Participating archives
+ Publishers indexing in RePEc
+ Privacy statement 
+ Help us
+ Corrections
+ Found an error or omission?
+ Volunteers
+ Opportunities to help RePEc
+ Get papers listed
+ Have your research listed on RePEc
+ Open a RePEc archive
+ Have your institution's/publisher's output listed on RePEc
+ Get RePEc data
+ Use data assembled by RePEc
+ IDEAS is a RePEc service. RePEc uses bibliographic data supplied by the respective publishers.
