@@ -64,6 +64,7 @@ Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nh�
 | D-007 | Pilot dài khoảng 12–15 phút trong khuôn khổ long-form của D-002 (quyết định mức B, owner có thể đổi) — [chi tiết](Decisions/D-007_pilot-length-13-15-minutes.md) | Gate 3, G3 | Accepted | 2026-11-03 |
 | D-008 | Định nghĩa lại TRF-3: phân tích nguyên nhân có nguồn, mỗi video một góc khác (quyết định mức B dựa trên SRC-5) — [chi tiết](Decisions/D-008_redefine-trf3-as-sourced-cause-analysis.md) | Gate 3, Q-015 | Accepted | 2026-11-03 |
 | D-009 | Hình ảnh pilot: CAM-1 và đồ họa dữ liệu tự vẽ; CAM-2, CAM-3 và ảnh AI là tùy chọn (mức B, công cụ ảnh AI cần owner duyệt) — [chi tiết](Decisions/D-009_pilot-visuals-data-graphics-first.md) | Gate 3, S-3 | Accepted | 2026-11-03 |
+| D-010 | Mở lại bước chọn ngách ở phạm vi hẹp: thêm tiêu chí chi phí hình ảnh mỗi video (mức C, owner đề xuất) — [chi tiết](Decisions/D-010_reopen-niche-choice-on-visual-cost.md) | Gate 2, D-002 | Accepted | 2026-11-03 |
 
 ## 5. Open-question register
 Câu trả lời được lấy trực tiếp từ owner trong chat ngày 2026-10-29 và 2026-11-02.
