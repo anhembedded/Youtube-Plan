@@ -43,4 +43,4 @@ Pilot Baiyin không dựng được clip bản đồ CAM-2, CAM-3 vì không xá
 
 
 ## 7. Cập nhật 2026-11-03 (D-011)
-Owner bỏ AMN-1. Phạm vi task đổi thành: chọn ngách mới theo [Niche-Selection-2](../../../../Docs/Project-Management/Initiation-phase/Discover/Niche-Selection-2.md) (vấn đề, tiêu chí CR-22 đến CR-29, phương án SL-26 đến SL-34). Các tiêu chí nghiệm thu ở trên về T-A không còn áp dụng; T-B giữ cho phương án dự phòng. Task xong khi owner duyệt một ngách và bài thử 2 phút của ngách đó có số đo giờ thật.
+Owner bỏ AMN-1. Phạm vi task đổi thành: đối chiếu ngách ứng viên với khung có sẵn của [Discover](../../../../Docs/Project-Management/Initiation-phase/Discover/Discover.md) (ma trận 5 trụ cột, TR-1 đến TR-5, ba bẫy hệ thống). Ứng viên đầu tiên: [AMN-4 Chinese History Retold](../../../../Docs/Niches/AMN-4_Chinese-History-Retold/Niche.md). Các tiêu chí nghiệm thu ở trên về T-A không còn áp dụng; T-B giữ cho phương án dự phòng. Task xong khi owner duyệt một ngách và bài thử 2 phút của ngách đó có số đo giờ thật.

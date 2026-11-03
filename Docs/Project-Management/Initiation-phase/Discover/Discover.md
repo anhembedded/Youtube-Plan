@@ -2,7 +2,7 @@
 
 | Trường | Giá trị |
 | :--- | :--- |
-| Version | 0.8 (Phản biện hệ thống về điểm mù Nguồn tư liệu, Tâm lý học con người và Ma trận 5 trụ cột) |
+| Version | 0.9 (2026-11-03: AMN-1 bị bỏ theo D-011; thêm §2.8 đối chiếu ứng viên AMN-4 theo khung này) |
 | Status | Đang tiến hành, trình owner xem xét; chưa chốt giải pháp cuối cùng |
 | Inputs | Clarify v1.3; dữ liệu sơ cấp thu thập từ internet ngày 2026-11-02 |
 | Next step | De-risk (Gate 3) / Quyết định chốt các mục G1, G2, G3, G4 |
@@ -226,6 +226,17 @@ Sau khi đưa **Trọng số Nguồn tư liệu (25%)** và **Tâm lý học Con
 
 ---
 
+### 2.8 Sau khi bỏ AMN-1: đối chiếu ứng viên theo đúng khung ở trên (D-011)
+
+AMN-1 bị bỏ vì hình ảnh cần toạ độ chính xác ([D-011](../../../Decisions/D-011_drop-amn1-and-reopen-niche-selection.md), [DS-15](#9-findings-and-the-unknowns-for-de-risk)). Ứng viên mới được đo bằng cùng bộ đánh giá của mục này: ma trận 5 trụ cột (§2.6), ba bẫy hệ thống (§2.4), năm bẫy TR-1 đến TR-5 (§4), Strategy 1 (§5) và quy chuẩn tuân thủ (§8).
+
+| Ứng viên | Hồ sơ | Kết quả đối chiếu |
+| :--- | :--- | :--- |
+| **AMN-4 Chinese History Retold** (Dã sử và bí ẩn triều đại ở §2.2.3, nay làm thành ngách trong ngách: một vòng sự kiện trong chính sử) | [Niche.md](../../../Niches/AMN-4_Chinese-History-Retold/Niche.md) | Đạt ở nguồn (3.213 quyển, SRC-79), bức tường ngôn ngữ (chỉ *Sử ký* đang được dịch trọn, SRC-79, SRC-80), an toàn người thật, tài sản dài hạn. Chưa biết: độ phủ tiếng Anh theo chủ đề, đối thủ, RPM, giờ làm mỗi video, dịch Hán văn cổ. Cần ngoại lệ "3 nguồn sạch" để dùng ảnh CC0 của The Met (SRC-76) |
+| AMN-2 Dark Asian Investigative | [Niche.md](../../../Niches/AMN-2_Dark-Asian-Investigative/Niche.md) | Dự phòng; rủi ro người thật và quảng cáo ([Crime-Niche-Visual-Sourcing](Crime-Niche-Visual-Sourcing.md)); bài thử T-B đã soạn |
+
+Điểm số cũ (§2.6) không áp dụng cho AMN-4: chủ quan và chưa có số đo. Quyết định chọn ngách là việc của owner.
+
 ---
 
 ## 3. How others do it — competitor teardown & cold start analysis
@@ -440,6 +451,7 @@ Chi tiết quy chuẩn tuân thủ chính sách nền tảng xem tại [YouTube-
 | DS-15 | Chi phí hình ảnh mỗi video chưa từng được đo: con số "6–8 giờ mỗi video, bản đồ 3D" của D-002 dựa trên SRC-24 (chưa kiểm chứng). Pilot Baiyin cho thấy ngược lại ở một điểm: không có toạ độ chính xác thì không dựng được CAM-2, CAM-3. | Điểm 9,25/10 của AMN-1 chưa có tiêu chí chi phí hình ảnh đã đo; mở lại việc chấm ngách ở phạm vi hẹp ([D-010](../../../Decisions/D-010_reopen-niche-choice-on-visual-cost.md)). | Quan sát của owner 2026-11-03; D-002; D-009 |
 | DS-16 | Quy tắc C1 (không hình của bên thứ ba) chặt hơn thông lệ của ngách án: chính sách YouTube không cấm hình vụ án có ngữ cảnh, và hai hướng dẫn ngách nêu nhiều nguồn hình hợp pháp (Assumption). | T-B chỉ đo một loại hình (slide chữ); cần owner quyết có ngoại lệ C1 hay không ([phân tích](Crime-Niche-Visual-Sourcing.md)). | SRC-73; SRC-74, SRC-75 (Assumption) |
 | DS-17 | Kho nguồn và khoảng trống thông tin sang tiếng Anh của từng ngách chưa được đếm; ">4.500 hồ sơ" là giả định (SRC-24). | Có thể làm cạn kho trước video số 50 (R-10); cần đếm CR-23, CR-24 ([Niche-Red-Team §4](Niche-Red-Team.md)). | SRC-24 (Assumption); SRC-43, SRC-44 (vụ pilot đã có bài tiếng Anh) |
+| DS-18 | Ứng viên AMN-4 (lịch sử Trung Quốc) thỏa phần lớn khung đánh giá của §2 ở các trụ cột nguồn, an toàn và tài sản dài hạn; chưa biết ở độ phủ tiếng Anh, đối thủ, RPM và giờ mỗi video (§2.8). | Cần bài thử 2 phút theo khuôn CR-22 và đếm độ phủ tiếng Anh trên mẫu 20 chủ đề trước khi owner duyệt. | SRC-76, SRC-77, SRC-79, SRC-80 |
 
 
 ### 9.1 Tiêu chí bổ sung CR-22 (mở lại chấm ngách, D-010)

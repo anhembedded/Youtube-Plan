@@ -16,7 +16,7 @@
 
 ## 2. Decision
 1. AMN-1 không còn là ngách của kênh. Không so sánh lại nó với ngách khác.
-2. Chạy lại bước chọn ngách đúng quy trình: vấn đề (PRB), tiêu chí (CR) trước, rồi mới liệt kê và đánh giá phương án (SL, OPT), mỗi kết luận có bằng chứng. Tài liệu: [Niche-Selection-2](../Project-Management/Initiation-phase/Discover/Niche-Selection-2.md).
+2. Chạy lại bước chọn ngách bằng khung có sẵn của [Discover](../Project-Management/Initiation-phase/Discover/Discover.md) (ma trận 5 trụ cột, TR-1 đến TR-5, ba bẫy hệ thống), mỗi kết luận có bằng chứng. Ứng viên đầu tiên: [AMN-4 Chinese History Retold](../Niches/AMN-4_Chinese-History-Retold/Niche.md).
 3. Pilot Bạch Ngân và các hồ sơ S-1 đến S-5 giữ làm tư liệu; các task EPIC-001C1 đến C4 tạm dừng.
 4. Ngách mới cần owner duyệt (đổi thể loại là mức C); kết quả ghi vào một decision record mới.
 

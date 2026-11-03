@@ -3,16 +3,17 @@
 ## At a glance
 | | |
 | :--- | :--- |
-| Tình trạng | **AMN-1 đã bị bỏ** ([D-011](../Decisions/D-011_drop-amn1-and-reopen-niche-selection.md), lý do: hình ảnh cần toạ độ chính xác). Ngách mới đang được chọn ở [Niche-Selection-2](../Project-Management/Initiation-phase/Discover/Niche-Selection-2.md); **AMN-2** (ngách án) là phương án dự phòng |
+| Tình trạng | **AMN-1 đã bị bỏ** ([D-011](../Decisions/D-011_drop-amn1-and-reopen-niche-selection.md), lý do: hình ảnh cần toạ độ chính xác). Ứng viên mới là [AMN-4 Chinese History Retold](AMN-4_Chinese-History-Retold/Niche.md) (đã đối chiếu với Discover, chờ owner duyệt); **AMN-2** (ngách án) là phương án dự phòng |
 | Mỗi ngách có | `Niche.md` (nghiên cứu ngách) và `Videos/` (mỗi video một thư mục) |
-| Tài liệu so sánh hai ngách | Nằm ở thư mục cổng [Discover](../Project-Management/Initiation-phase/Discover/Discover.md): [CR-22](../Project-Management/Initiation-phase/Discover/CR-22_Visual-Cost-Test.md), [Crime-Niche-Visual-Sourcing](../Project-Management/Initiation-phase/Discover/Crime-Niche-Visual-Sourcing.md), [Niche-Red-Team](../Project-Management/Initiation-phase/Discover/Niche-Red-Team.md) |
+| Tài liệu dùng chung cho nhiều ngách | Nằm ở thư mục cổng [Discover](../Project-Management/Initiation-phase/Discover/Discover.md): [CR-22](../Project-Management/Initiation-phase/Discover/CR-22_Visual-Cost-Test.md), [Crime-Niche-Visual-Sourcing](../Project-Management/Initiation-phase/Discover/Crime-Niche-Visual-Sourcing.md), [Niche-Red-Team](../Project-Management/Initiation-phase/Discover/Niche-Red-Team.md) |
 
 ## Các ngách
 | Thư mục | Ngách | Trạng thái |
 | :--- | :--- | :--- |
 | [AMN-1_Extreme-Survival](AMN-1_Extreme-Survival/Niche.md) | Thảm họa và sinh tồn cực hạn ở châu Á | **Bị bỏ** (D-011, 2026-11-03); thư mục giữ làm tư liệu |
-| [AMN-2_Dark-Asian-Investigative](AMN-2_Dark-Asian-Investigative/Niche.md) | Hồ sơ vụ án và điều tra ở châu Á | Ứng viên dự phòng (SL-28); bài thử T-B nằm ở đây, chưa dựng |
-| (chưa có thư mục) | Các ngách ở [Niche-Selection-2 §3](../Project-Management/Initiation-phase/Discover/Niche-Selection-2.md) (lịch sử, truyện dân gian, kinh dị, khảo cổ, kinh tế), AMN-3, Zhihu Drama, MN-1, MN-2, MN-3 | Đã chấm thấp hơn hoặc bị bác ở [Discover §2.6](../Project-Management/Initiation-phase/Discover/Discover.md); tạo thư mục khi có lý do đo được |
+| [AMN-2_Dark-Asian-Investigative](AMN-2_Dark-Asian-Investigative/Niche.md) | Hồ sơ vụ án và điều tra ở châu Á | Ứng viên dự phòng; bài thử T-B nằm ở đây, chưa dựng |
+| [AMN-4_Chinese-History-Retold](AMN-4_Chinese-History-Retold/Niche.md) | Lịch sử Trung Quốc kể lại (chính sử, chương chưa có tiếng Anh) | Ứng viên mới, đã đối chiếu với Discover; chưa được chọn, chờ owner duyệt |
+| (chưa có thư mục) | AMN-3 Oriental Rules Horror, Zhihu Drama, MN-1, MN-2, MN-3 | Đã chấm thấp hơn hoặc bị bác ở [Discover §2.6](../Project-Management/Initiation-phase/Discover/Discover.md) |
 | (chưa có thư mục) | Ngách dự phòng kiểu "án Châu Á" (DS-14) | Chưa đủ bằng chứng; xem DS-14 trong Discover |
 
 ## Quy ước thư mục

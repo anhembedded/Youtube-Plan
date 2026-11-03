@@ -1,6 +1,6 @@
 # Phản biện ngách đã chọn: ba câu hỏi bác bỏ và kiểm tra ranh giới đầu đến cuối
 
-> **Cập nhật 2026-11-03:** AMN-1 đã bị bỏ ([D-011](../../../Decisions/D-011_drop-amn1-and-reopen-niche-selection.md)). Các tiêu chí CR-22, CR-23, CR-24 vẫn dùng cho ngách mới ở [Niche-Selection-2](Niche-Selection-2.md); những chỗ nhắc việc so sánh AMN-1 với AMN-2 là bối cảnh cũ.
+> **Cập nhật 2026-11-03:** AMN-1 đã bị bỏ ([D-011](../../../Decisions/D-011_drop-amn1-and-reopen-niche-selection.md)). Các tiêu chí CR-22, CR-23, CR-24 vẫn dùng cho ngách mới ở [AMN-4 Chinese History Retold](../../../Niches/AMN-4_Chinese-History-Retold/Niche.md); những chỗ nhắc việc so sánh AMN-1 với AMN-2 là bối cảnh cũ.
 
 **Phiên bản:** 0.1 (2026-11-03) · **Liên quan:** [D-002](../../../Decisions/D-002_select-amn1-extreme-survival-niche.md), [D-010](../../../Decisions/D-010_reopen-niche-choice-on-visual-cost.md), [Discover §2.6](Discover.md), [System Thinking](System-Thinking.md)
 

@@ -1,6 +1,6 @@
 # Ngách án: các kênh lấy hình ở đâu, và quy tắc "không tư liệu bên thứ ba" có đúng không
 
-> **Cập nhật 2026-11-03:** AMN-1 đã bị bỏ ([D-011](../../../Decisions/D-011_drop-amn1-and-reopen-niche-selection.md)). Tài liệu này phục vụ ngách án (phương án dự phòng SL-28).
+> **Cập nhật 2026-11-03:** AMN-1 đã bị bỏ ([D-011](../../../Decisions/D-011_drop-amn1-and-reopen-niche-selection.md)). Tài liệu này phục vụ ngách án (phương án dự phòng AMN-2).
 
 **Phiên bản:** 0.1 (2026-11-03) · **Liên quan:** [D-010](../../../Decisions/D-010_reopen-niche-choice-on-visual-cost.md), [CR-22](CR-22_Visual-Cost-Test.md), [Clarify C1](../Clarify/Clarify.md)
 

@@ -27,7 +27,7 @@
 | [Ngách và video (mỗi ngách một thư mục)](Niches/README.md) | 2 đến 3 | Hai ngách AMN-1 và AMN-2, mỗi ngách có `Niche.md` và `Videos/`; quy ước thư mục |
 | [Ngách án: nguồn hình và quy tắc C1](Project-Management/Initiation-phase/Discover/Crime-Niche-Visual-Sourcing.md) | 2 Discover (mở lại, D-010) | 0.1 Chính sách đã đọc; thông lệ ngách là Assumption |
 | [Phản biện ngách đã chọn (ba câu hỏi bác bỏ)](Project-Management/Initiation-phase/Discover/Niche-Red-Team.md) | 2 Discover (mở lại, D-010) | 0.1 Kiểm tra ba tầng, ma trận, CR-23, CR-24; R-9, R-10 thêm vào Approach |
-| [Chọn ngách lần 2](Project-Management/Initiation-phase/Discover/Niche-Selection-2.md) | 2 Discover (mở lại, D-011) | 0.1 Vấn đề, tiêu chí, 9 phương án; đề xuất SL-26, chờ owner duyệt |
+| [AMN-4 Chinese History Retold](Niches/AMN-4_Chinese-History-Retold/Niche.md) | 2 Discover (mở lại, D-011) | 0.2 Đối chiếu ma trận 5 trụ cột, TR-1 đến TR-5, ba bẫy hệ thống; chờ owner duyệt |
 | [Evidence (bản lưu các trang nguồn)](Evidence/README.md) | Mọi gate | Bản tải ngày 2026-11-03 của các nguồn có link, kèm hash; chỉ để kiểm chứng |
 | [Case Studies](Case-Studies/CS-001_avoiding-tool-first-thinking-trap.md) | Portfolio / Phỏng vấn | CS-001 & CS-002 Hoàn thành |
 | [De-risk](Project-Management/Initiation-phase/De-risk/De-risk.md) | 3 De-risk | 0.2 In progress |
@@ -193,6 +193,7 @@ Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. R
 | SRC-77 | Kết quả truy vấn The Met Collection API v1.1 (số ảnh miền công cộng theo từ khóa) | Số đo của trợ lý | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-77.txt); số xấp xỉ, khớp từ khóa rộng |
 | SRC-78 | Wikipedia "Strange Stories from a Chinese Studio" — https://en.wikipedia.org/wiki/Strange_Stories_from_a_Chinese_Studio : khoảng 500 truyện; bản dịch Giles miền công cộng (Gutenberg, LibriVox) | Tổng hợp | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-78.txt) |
 | SRC-79 | Wikipedia "Twenty-Four Histories" — https://en.wikipedia.org/wiki/Twenty-Four_Histories : 3.213 quyển, khoảng 40 triệu chữ | Tổng hợp | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-79.txt) |
+| SRC-80 | Wikipedia "Records of the Grand Historian" — https://en.wikipedia.org/wiki/Records_of_the_Grand_Historian : 130 chương; bản dịch Watson khoảng 90 chương; dịch trọn của Nienhauser đang tiến hành | Tổng hợp | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-80.txt) |
 | SRC-74 | Podcastor, "How to Start a True Crime YouTube Channel" — https://podcastor.ai/blog/how-to-start-a-true-crime-youtube-channel | Hướng dẫn của công ty bán công cụ (Assumption) | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-74.txt); nguồn an toàn hơn và cảnh báo AP, Reuters |
 
 ## 8. Case studies (Hồ sơ tình huống thực chiến)
