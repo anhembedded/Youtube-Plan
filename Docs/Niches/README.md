@@ -41,19 +41,19 @@
 | AMN-5 Truyện cổ Việt Nam để nghe trước khi ngủ (ghép §2.6 và N1) | Owner chọn, 2026-11-03 | Ứng viên 1, đang Discover (EPIC-003) | [Niche.md](AMN-5_Vietnamese-Legends-for-Sleep/Niche.md) |
 | AMN-6 Việt Nam và Trung Hoa qua du ký cổ (N6) | Owner chọn, 2026-11-03 | Ứng viên 2, chờ | [Niche.md](AMN-6_Asia-Through-Old-Travelogues/Niche.md) |
 | AMN-7 Chiến tranh Việt Nam để nghe trước khi ngủ | Owner, 2026-11-03 | Sàng lọc: nhu cầu và hình tốt, đông, rủi ro chính trị chưa đo | [Sàng lọc §2.8](../Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md) |
-| C1 Đời thường Việt Nam và châu Á xưa, kể chậm | Trợ lý, 2026-11-03 | Theo tiêu chí nhu cầu: mạnh nhất; kết quả đầu đều lạc đề | [Sàng lọc §2.9](../Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md) |
-| C2 Thư và nhật ký người thường | Trợ lý, 2026-11-03 | Góc châu Á còn trống; kho nguồn chưa biết | [Sàng lọc §2.9](../Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md) |
-| C3 AI giải thích bình tĩnh | Trợ lý, 2026-11-03 | Nhu cầu mạnh, người có tên tuổi đã chiếm | [Sàng lọc §2.9](../Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md) |
-| C4 Phong tục Việt cho thế hệ thứ hai | Trợ lý, 2026-11-03 | Cung trống; quy mô khán giả chưa biết | [Sàng lọc §2.9](../Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md) |
-| C5 Nghề đã mất của Việt Nam, Trung Hoa xưa | Trợ lý, 2026-11-03 | Cung trống; có thể là loạt con của C1 | [Sàng lọc §2.9](../Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md) |
-| C6 Chuyện tử tế có thật | Trợ lý, 2026-11-03 | Báo và phim chiếm | [Sàng lọc §2.9](../Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md) |
-| P1 Bản gốc và bản phổ biến của truyền thuyết | Trợ lý (dự đoán), 2026-11-03 | Giả thuyết, chưa đo | [Sàng lọc §2.10](../Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md) |
-| P2 Người kể cố định kể chuyện Việt Nam xưa | Trợ lý (dự đoán), 2026-11-03 | Giả thuyết, chưa đo | [Sàng lọc §2.10](../Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md) |
-| P3 Đi bộ chậm qua phố xưa | Trợ lý (dự đoán), 2026-11-03 | Giả thuyết, chưa đo | [Sàng lọc §2.10](../Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md) |
-| P4 Cuộc đời một người cụ cho thế hệ thứ hai | Trợ lý (dự đoán), 2026-11-03 | Giả thuyết, chưa đo | [Sàng lọc §2.10](../Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md) |
-| P5 Buổi tối trước khi có màn hình | Trợ lý (dự đoán), 2026-11-03 | Giả thuyết, chưa đo | [Sàng lọc §2.10](../Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md) |
-| P6 Lịch theo mùa âm lịch | Trợ lý (dự đoán), 2026-11-03 | Giả thuyết, chưa đo | [Sàng lọc §2.10](../Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md) |
-| P7 Lời khuyên của tổ tiên cho lo âu hôm nay | Trợ lý (dự đoán), 2026-11-03 | Giả thuyết, chưa đo | [Sàng lọc §2.10](../Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md) |
+| TP-1 Đời thường Việt Nam và châu Á xưa, kể chậm | Trợ lý, 2026-11-03 | Theo tiêu chí nhu cầu: mạnh nhất; kết quả đầu đều lạc đề | [Sàng lọc §2.9](../Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md) |
+| TP-2 Thư và nhật ký người thường | Trợ lý, 2026-11-03 | Góc châu Á còn trống; kho nguồn chưa biết | [Sàng lọc §2.9](../Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md) |
+| TP-3 AI giải thích bình tĩnh | Trợ lý, 2026-11-03 | Nhu cầu mạnh, người có tên tuổi đã chiếm | [Sàng lọc §2.9](../Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md) |
+| TP-4 Phong tục Việt cho thế hệ thứ hai | Trợ lý, 2026-11-03 | Cung trống; quy mô khán giả chưa biết | [Sàng lọc §2.9](../Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md) |
+| TP-5 Nghề đã mất của Việt Nam, Trung Hoa xưa | Trợ lý, 2026-11-03 | Cung trống; có thể là loạt con của C1 | [Sàng lọc §2.9](../Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md) |
+| TP-6 Chuyện tử tế có thật | Trợ lý, 2026-11-03 | Báo và phim chiếm | [Sàng lọc §2.9](../Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md) |
+| DT-1 Bản gốc và bản phổ biến của truyền thuyết | Trợ lý (dự đoán), 2026-11-03 | Giả thuyết, chưa đo | [Sàng lọc §2.10](../Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md) |
+| DT-2 Người kể cố định kể chuyện Việt Nam xưa | Trợ lý (dự đoán), 2026-11-03 | Giả thuyết, chưa đo | [Sàng lọc §2.10](../Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md) |
+| DT-3 Đi bộ chậm qua phố xưa | Trợ lý (dự đoán), 2026-11-03 | Giả thuyết, chưa đo | [Sàng lọc §2.10](../Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md) |
+| DT-4 Cuộc đời một người cụ cho thế hệ thứ hai | Trợ lý (dự đoán), 2026-11-03 | Giả thuyết, chưa đo | [Sàng lọc §2.10](../Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md) |
+| DT-5 Buổi tối trước khi có màn hình | Trợ lý (dự đoán), 2026-11-03 | Giả thuyết, chưa đo | [Sàng lọc §2.10](../Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md) |
+| DT-6 Lịch theo mùa âm lịch | Trợ lý (dự đoán), 2026-11-03 | Giả thuyết, chưa đo | [Sàng lọc §2.10](../Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md) |
+| DT-7 Lời khuyên của tổ tiên cho lo âu hôm nay | Trợ lý (dự đoán), 2026-11-03 | Giả thuyết, chưa đo | [Sàng lọc §2.10](../Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md) |
 | N2 Câu chuyện một hiện vật bảo tàng | Trợ lý, 2026-11-03 | Sàng lọc: nhu cầu cao, kênh lớn có sẵn; góc hiện vật Trung, Việt chưa đo | [Sàng lọc §2.7](../Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md) |
 | N3 Nguồn gốc chữ Hán | Trợ lý, 2026-11-03 | Sàng lọc: không hợp (kênh học tiếng chiếm, owner không đọc tiếng Trung) | [Sàng lọc §2.7](../Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md) |
 | N4 Nguồn gốc thành ngữ | Trợ lý, 2026-11-03 | Sàng lọc: cung mỏng, hợp Shorts hơn | [Sàng lọc §2.7](../Project-Management/Initiation-phase/Discover/Niche-Screening-2026-11.md) |

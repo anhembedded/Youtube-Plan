@@ -37,6 +37,8 @@ A reader must not need the context of the conversation to understand a document:
 | PB-1 | Yêu cầu trong pilot brief (kèm trạng thái đối chiếu) | De-risk, Pilot-Brief |
 | PSY-1 | Cơ chế tâm lý khán giả được đánh giá lại (kèm mức tin cậy) | Discover, System Thinking §3.4 |
 | ND-1 | Nhu cầu có nguồn của khán giả hoặc xã hội, dùng để tìm chủ đề | Discover, Demand-Criteria |
+| TP-1 | Chủ đề ứng viên thiết kế từ nhu cầu (đã đo trên YouTube) | Discover, sàng lọc ngách §2.9 |
+| DT-1 | Ý tưởng dự đoán sáng tạo, chưa đo | Discover, sàng lọc ngách §2.10 |
 | DS-1 | Discover item (finding or unknown) | Discover (project or epic) |
 | SL-1 | Solution candidate (a niche, format or tool option) | Discover, solution landscape |
 | OPT-A | Solution option / bundle | Discover, Decisions or Benchmark proposals |

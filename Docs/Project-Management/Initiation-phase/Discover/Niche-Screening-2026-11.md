@@ -134,42 +134,42 @@ Tiêu chí và nhu cầu có nguồn: [Demand-Criteria](Demand-Criteria.md) (ND-
 
 | Mã | Chủ đề | Nhu cầu chạm (CR-30) | Kết quả đầu có đúng chủ đề không (CR-31) | Nhu cầu kế bên (CR-32) |
 | :--- | :--- | :--- | :--- | :--- |
-| C1 | Đời thường của Việt Nam và châu Á xưa, kể chậm (một ngày ở làng, ở phố cổ) | ND-3, ND-4 (hoài niệm bù cô đơn), ND-1 (thoát áp lực), ND-6 | Không: "daily life in old Vietnam village 1930s" ra vlog du lịch (520.884); "what life was like in old Hanoi" ra video ẩm thực phố cổ (3.048.268) | Có: video lịch sử đời thường để ngủ ở phương Tây có 2,3 triệu lượt (SRC-90) |
-| C2 | Thư và nhật ký của người thường trong lịch sử, đọc chậm | ND-2 (gắn kết), ND-4 | Một phần: "historical letters read aloud" có Letters Live (441.422); "letters from Vietnam 1800s" chỉ ra phim về thư lính Mỹ thời chiến (191.563) | Có (Letters Live) |
-| C3 | AI giải thích bình tĩnh cho người lớn đang lo | ND-5, ND-2 (năng lực, tự chủ) | Có người làm: IBM Technology (3.817.562), NetworkChuck "AI anxiety" (197.437) | Có |
-| C4 | Phong tục Việt giải thích bằng tiếng Anh cho thế hệ thứ hai ở nước ngoài | ND-1 (tìm bản thân), ND-2 (gắn kết) | Không: cả ba truy vấn đều ra cùng một phim du lịch chung về Việt Nam (532.209) | Chưa đo |
-| C5 | Nghề đã mất của Việt Nam và Trung Hoa xưa | ND-4, ND-1 (thông tin) | Không: "vanished jobs of old Vietnam" ra video "mất việc vì AI ở Việt Nam" (32.788); "forgotten trades of old China" ra video về thương mại thuốc phiện (4.817.079) | Chưa đo |
-| C6 | Chuyện tử tế có thật trong lịch sử | ND-3, ND-2 | Có người làm: bản tin CBS (1.025.901), phim (10.802.151) | Có, nhưng do báo và phim chiếm |
+| TP-1 | Đời thường của Việt Nam và châu Á xưa, kể chậm (một ngày ở làng, ở phố cổ) | ND-3, ND-4 (hoài niệm bù cô đơn), ND-1 (thoát áp lực), ND-6 | Không: "daily life in old Vietnam village 1930s" ra vlog du lịch (520.884); "what life was like in old Hanoi" ra video ẩm thực phố cổ (3.048.268) | Có: video lịch sử đời thường để ngủ ở phương Tây có 2,3 triệu lượt (SRC-90) |
+| TP-2 | Thư và nhật ký của người thường trong lịch sử, đọc chậm | ND-2 (gắn kết), ND-4 | Một phần: "historical letters read aloud" có Letters Live (441.422); "letters from Vietnam 1800s" chỉ ra phim về thư lính Mỹ thời chiến (191.563) | Có (Letters Live) |
+| TP-3 | AI giải thích bình tĩnh cho người lớn đang lo | ND-5, ND-2 (năng lực, tự chủ) | Có người làm: IBM Technology (3.817.562), NetworkChuck "AI anxiety" (197.437) | Có |
+| TP-4 | Phong tục Việt giải thích bằng tiếng Anh cho thế hệ thứ hai ở nước ngoài | ND-1 (tìm bản thân), ND-2 (gắn kết) | Không: cả ba truy vấn đều ra cùng một phim du lịch chung về Việt Nam (532.209) | Chưa đo |
+| TP-5 | Nghề đã mất của Việt Nam và Trung Hoa xưa | ND-4, ND-1 (thông tin) | Không: "vanished jobs of old Vietnam" ra video "mất việc vì AI ở Việt Nam" (32.788); "forgotten trades of old China" ra video về thương mại thuốc phiện (4.817.079) | Chưa đo |
+| TP-6 | Chuyện tử tế có thật trong lịch sử | ND-3, ND-2 | Có người làm: bản tin CBS (1.025.901), phim (10.802.151) | Có, nhưng do báo và phim chiếm |
 
 **Chấm theo các tiêu chí còn lại (nhận định, chưa đo):**
-- **C1 Đời thường Việt Nam và châu Á xưa:** CR-33 đạt (owner đọc được nguồn tiếng Việt và hiểu đời sống người Việt); CR-34 chưa biết (hồi ký, du ký cũ, ảnh thời Pháp: quyền từng nguồn chưa đọc); CR-35 đạt nếu dùng ảnh miền công cộng và tranh minh họa; CR-36 đạt (không bạo lực, không nhắm trẻ em, nhân vật là người thường đã mất); CR-37 hợp định dạng video ngủ. **Mạnh nhất.**
-- **C5 Nghề đã mất:** như C1 nhưng hẹp hơn; có thể là một loạt bên trong C1.
-- **C4 Phong tục cho thế hệ thứ hai:** CR-33 đạt; nhu cầu kế bên chưa đo; quy mô cộng đồng người Việt ở nước ngoài chưa có số liệu có nguồn. Có thể là một loạt bên trong C1.
-- **C2 Thư và nhật ký:** góc châu Á còn trống, nhưng kho thư nhật ký miền công cộng của người Việt chưa biết; thư phương Tây đã có Letters Live.
-- **C3 AI bình tĩnh:** nhu cầu có nguồn mạnh (ND-5), nhưng người làm có tên tuổi đã chiếm; chủ đề thay đổi nhanh; người xem cần tin chuyên môn (CR-37 yếu với giọng AI).
-- **C6 Chuyện tử tế:** báo và phim chiếm; nguồn là bài báo có bản quyền.
+- **TP-1 Đời thường Việt Nam và châu Á xưa:** CR-33 đạt (owner đọc được nguồn tiếng Việt và hiểu đời sống người Việt); CR-34 chưa biết (hồi ký, du ký cũ, ảnh thời Pháp: quyền từng nguồn chưa đọc); CR-35 đạt nếu dùng ảnh miền công cộng và tranh minh họa; CR-36 đạt (không bạo lực, không nhắm trẻ em, nhân vật là người thường đã mất); CR-37 hợp định dạng video ngủ. **Mạnh nhất.**
+- **TP-5 Nghề đã mất:** như TP-1 nhưng hẹp hơn; có thể là một loạt bên trong TP-1.
+- **TP-4 Phong tục cho thế hệ thứ hai:** CR-33 đạt; nhu cầu kế bên chưa đo; quy mô cộng đồng người Việt ở nước ngoài chưa có số liệu có nguồn. Có thể là một loạt bên trong TP-1.
+- **TP-2 Thư và nhật ký:** góc châu Á còn trống, nhưng kho thư nhật ký miền công cộng của người Việt chưa biết; thư phương Tây đã có Letters Live.
+- **TP-3 AI bình tĩnh:** nhu cầu có nguồn mạnh (ND-5), nhưng người làm có tên tuổi đã chiếm; chủ đề thay đổi nhanh; người xem cần tin chuyên môn (CR-37 yếu với giọng AI).
+- **TP-6 Chuyện tử tế:** báo và phim chiếm; nguồn là bài báo có bản quyền.
 
-**Gợi ý ghép (giả thuyết):** C1 làm chính, C5 và C4 làm các loạt bên trong: "đời sống thường ngày của người Việt xưa, kể chậm cho người lớn", phục vụ nhu cầu hoài niệm, thư giãn, tìm cội nguồn; nối được với AMN-5 (truyện cổ) và AMN-6 (du ký cổ) như nguồn. Không dự báo được bùng nổ; chỉ bài thử mới đo được.
+**Gợi ý ghép (giả thuyết):** TP-1 làm chính, TP-5 và TP-4 làm các loạt bên trong: "đời sống thường ngày của người Việt xưa, kể chậm cho người lớn", phục vụ nhu cầu hoài niệm, thư giãn, tìm cội nguồn; nối được với AMN-5 (truyện cổ) và AMN-6 (du ký cổ) như nguồn. Không dự báo được bùng nổ; chỉ bài thử mới đo được.
 
 ### 2.10 Dự đoán sáng tạo: chủ đề và định dạng chưa có (owner hỏi 2026-11-03; chưa đo)
 Owner làm rõ: muốn **dự đoán và sáng tạo**, không chỉ tìm cái đã có. Các ý dưới đây là giả thuyết của trợ lý, suy từ nhu cầu có nguồn ([Demand-Criteria](Demand-Criteria.md) ND-1 đến ND-6) và từ việc thời AI làm tràn nội dung hàng loạt (SRC-89, SRC-90). Chưa ý nào được đo.
 
 | Mã | Ý tưởng | Vì sao có thể lớn lên | Rủi ro chính |
 | :--- | :--- | :--- | :--- |
-| P1 | **Bản gốc và bản phổ biến:** mỗi video so một truyền thuyết nổi tiếng với văn bản cổ nhất còn lại, kể chậm | Tò mò về khoảng trống thông tin; video AI hàng loạt kể lại bản phổ biến, còn đây là thứ họ không làm được. Đã có ví dụ thật: *Sự tích trầu cau* lệch ở chi tiết chính (EPIC-003 §4.5) | Cần đọc Hán văn (R-8); khán giả ngủ có muốn so dị bản không |
-| P2 | **Người kể cố định:** một nhân vật hư cấu (ví dụ ông lái đò sông Hồng) mỗi đêm kể một chuyện có thật của Việt Nam xưa | Nhu cầu gắn kết và cô đơn (ND-2, ND-3): khán giả quay lại với một "người" quen; kênh AI hàng loạt thường không giữ được một nhân vật nhất quán | Phải nói rõ là nhân vật hư cấu; không giả người thật |
-| P3 | **Đi bộ chậm qua phố xưa:** Hà Nội, Huế, Sài Gòn khoảng 1900 đến 1950, kể bằng lời và ảnh cũ | Hoài niệm (ND-4) cộng thư giãn (ND-6); kể bằng lời nên không cần toạ độ chính xác | Quyền của ảnh cũ phải kiểm từng ảnh |
-| P4 | **Cuộc đời một người cụ của bạn:** dựng lại đời sống điển hình theo vùng và thập niên (một nông dân Nam Định 1930, một tiểu thương Chợ Lớn 1960) cho thế hệ thứ hai ở nước ngoài | Tìm bản thân và cội nguồn (ND-1); người xem bình luận quê mình, thành chuỗi theo tỉnh | Quy mô khán giả chưa có số; dễ khái quát hóa |
-| P5 | **Buổi tối trước khi có màn hình:** người xưa làm gì từ hoàng hôn tới lúc ngủ | Mệt mỏi màn hình và lo về AI (ND-5) cộng hoài niệm; hợp định dạng ngủ | Nguồn rời rạc; dễ thành chung chung |
-| P6 | **Lịch theo mùa:** mỗi dịp âm lịch (Tết, Thanh minh, Vu Lan, Trung thu) một video giải thích phong tục và nguồn gốc | Nhu cầu tìm hiểu lặp lại hàng năm (giả định); tài sản dài hạn | Chỉ vài dịp mỗi năm; đã có nội dung giới thiệu chung |
-| P7 | **Lời khuyên của tổ tiên cho lo âu hôm nay:** ghép thư, gia huấn, ca dao có nguồn với nỗi lo hiện đại (mất việc vì AI, cô đơn) | ND-3, ND-5; nguồn Việt và Hán làm khác các kênh triết lý chữa lành | Dễ rơi vào mảng chữa lành rập khuôn (TR-2) |
+| DT-1 | **Bản gốc và bản phổ biến:** mỗi video so một truyền thuyết nổi tiếng với văn bản cổ nhất còn lại, kể chậm | Tò mò về khoảng trống thông tin; video AI hàng loạt kể lại bản phổ biến, còn đây là thứ họ không làm được. Đã có ví dụ thật: *Sự tích trầu cau* lệch ở chi tiết chính (EPIC-003 §4.5) | Cần đọc Hán văn (R-8); khán giả ngủ có muốn so dị bản không |
+| DT-2 | **Người kể cố định:** một nhân vật hư cấu (ví dụ ông lái đò sông Hồng) mỗi đêm kể một chuyện có thật của Việt Nam xưa | Nhu cầu gắn kết và cô đơn (ND-2, ND-3): khán giả quay lại với một "người" quen; kênh AI hàng loạt thường không giữ được một nhân vật nhất quán | Phải nói rõ là nhân vật hư cấu; không giả người thật |
+| DT-3 | **Đi bộ chậm qua phố xưa:** Hà Nội, Huế, Sài Gòn khoảng 1900 đến 1950, kể bằng lời và ảnh cũ | Hoài niệm (ND-4) cộng thư giãn (ND-6); kể bằng lời nên không cần toạ độ chính xác | Quyền của ảnh cũ phải kiểm từng ảnh |
+| DT-4 | **Cuộc đời một người cụ của bạn:** dựng lại đời sống điển hình theo vùng và thập niên (một nông dân Nam Định 1930, một tiểu thương Chợ Lớn 1960) cho thế hệ thứ hai ở nước ngoài | Tìm bản thân và cội nguồn (ND-1); người xem bình luận quê mình, thành chuỗi theo tỉnh | Quy mô khán giả chưa có số; dễ khái quát hóa |
+| DT-5 | **Buổi tối trước khi có màn hình:** người xưa làm gì từ hoàng hôn tới lúc ngủ | Mệt mỏi màn hình và lo về AI (ND-5) cộng hoài niệm; hợp định dạng ngủ | Nguồn rời rạc; dễ thành chung chung |
+| DT-6 | **Lịch theo mùa:** mỗi dịp âm lịch (Tết, Thanh minh, Vu Lan, Trung thu) một video giải thích phong tục và nguồn gốc | Nhu cầu tìm hiểu lặp lại hàng năm (giả định); tài sản dài hạn | Chỉ vài dịp mỗi năm; đã có nội dung giới thiệu chung |
+| DT-7 | **Lời khuyên của tổ tiên cho lo âu hôm nay:** ghép thư, gia huấn, ca dao có nguồn với nỗi lo hiện đại (mất việc vì AI, cô đơn) | ND-3, ND-5; nguồn Việt và Hán làm khác các kênh triết lý chữa lành | Dễ rơi vào mảng chữa lành rập khuôn (TR-2) |
 
-**Ba ý mạnh nhất theo tiêu chí (nhận định):** P1 (lợi thế kiểm chứng là thứ khó sao chép nhất), P2 cộng P3 (gắn kết và hoài niệm, hợp video ngủ), P4 (cội nguồn cho thế hệ thứ hai). Có thể ghép: một người kể cố định (P2) dẫn khán giả qua phố xưa (P3) và các truyện có so bản gốc (P1).
+**Ba ý mạnh nhất theo tiêu chí (nhận định):** DT-1 (lợi thế kiểm chứng là thứ khó sao chép nhất), DT-2 cộng DT-3 (gắn kết và hoài niệm, hợp video ngủ), DT-4 (cội nguồn cho thế hệ thứ hai). Có thể ghép: một người kể cố định (DT-2) dẫn khán giả qua phố xưa (DT-3) và các truyện có so bản gốc (DT-1).
 
 **Không dự đoán được "bùng nổ":** không có nguồn nào cho phép nói một chủ đề sẽ bùng nổ. Cách duy nhất là đăng thử một vài video và đo chỉ số "Intro", thời lượng xem và lượt quay lại.
 
 ## 3. Kết luận sơ bộ
-- **Chủ đề chưa có theo nhu cầu (§2.9):** đời thường Việt Nam và châu Á xưa (C1), cùng hai loạt con (nghề đã mất, phong tục cho thế hệ thứ hai), đạt nhiều tiêu chí nhất; kết quả đầu của truy vấn đúng chủ đề đều lạc đề.
+- **Chủ đề chưa có theo nhu cầu (§2.9):** đời thường Việt Nam và châu Á xưa (TP-1), cùng hai loạt con (nghề đã mất, phong tục cho thế hệ thứ hai), đạt nhiều tiêu chí nhất; kết quả đầu của truy vấn đúng chủ đề đều lạc đề.
 - **Video ngủ về chiến tranh Việt Nam (§2.8):** nhu cầu và hình tốt hơn truyện cổ, nhưng đông hơn, có rủi ro chính trị chưa đo và giới hạn quảng cáo với lời kể bạo lực.
 - **Cách tiếp cận mới (§2.7):** N1 (video dài để ngủ) ghép với truyện Việt Nam (§2.6) và N6 (du ký cổ) là hai giả thuyết đáng đo kỹ nhất; N2 (hiện vật) cần đo góc Trung Hoa, Việt Nam; N3, N4 yếu.
 0. **Truyện dân gian và văn học Việt Nam bằng tiếng Anh (§2.6):** đứng đầu vì owner đọc được nguồn và nguồn cung tiếng Anh mỏng; cần đo nhu cầu theo từng truyện và rủi ro "made for kids".
