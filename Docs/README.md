@@ -43,6 +43,7 @@
 | 2026-11-02 | Phê duyệt Gate 1 Charter ([Clarify §7](Project-Management/Initiation-phase/Clarify/Clarify.md#7-approval)) | The owner | *"Duyệt"* (chat, 2026-11-02) |
 | 2026-11-02 | Phê duyệt chọn ngách AMN-1 (Extreme Survival & Uncharted Disasters) và thực thi [D-002](Decisions/D-002_select-amn1-extreme-survival-niche.md) | The owner | *"tôi chọn AMN-1"*, *"tui duyệt thực hiện bước 1"* (chat, 2026-11-02) |
 | 2026-11-02 | Phê duyệt nghiệm thu Gate 2 (Discover Phase) và cho phép chuyển sang Gate 3 (De-risk) | The owner | *"đánh ID vào ní, tui duyệt, sau đó làm gate 3"* (chat, 2026-11-02) |
+| 2026-11-03 | Thêm động cơ MV-4 (bài học cho khán giả) vào Clarify: P4, O4, AC5, A6 (thay đổi tiêu chí nghiệm thu) | The owner | *"thêm MV-4 vào Clarify"* (chat, 2026-11-03) |
 
 Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nhất của owner (Clarify C7).
 
@@ -88,6 +89,7 @@ Nhật ký toàn bộ giả định của dự án. Chi tiết nằm trong tài 
 | A3 | Một video tài liệu sinh tồn 15–20 phút (kèm 2–3 Shorts cắt từ cao trào) có thể sản xuất trọn vẹn trong quỹ thời gian hàng tuần của owner | [Clarify §5.2](Project-Management/Initiation-phase/Clarify/Clarify.md#52-assumptions) | De-risk: đo đạc số giờ sản xuất từng khâu trên pilot video AMN-1 | Open |
 | A4 | Quy trình dịch thuật và trích xuất dữ kiện bằng LLM giữ được độ chính xác tuyệt đối về thông số kỹ thuật, địa danh địa lý, thuật ngữ y khoa/sinh tồn và trình tự thời gian từ hồ sơ tiếng Trung, không bị hallucination số liệu | [Clarify §5.2](Project-Management/Initiation-phase/Clarify/Clarify.md#52-assumptions) | Discover (EPIC-001B3 benchmark LLM kèm bảng Fact-Extraction), De-risk (kiểm duyệt dữ kiện pilot) | **False** (2026-11-02): bảng S-1 do LLM lập mâu thuẫn với báo chí (S-1 §6); mọi dữ kiện sự vụ phải có nguồn kèm link do người đối chiếu |
 | A5 | Channel mới ngách AMN-1 có thể đạt ngưỡng điều kiện bật kiếm tiền (từ 2027-02-01: 8.000 watch hours hoặc 20M Shorts views) nhờ thời lượng 15–20 phút/video và tỷ lệ giữ chân cao | [Clarify §5.2](Project-Management/Initiation-phase/Clarify/Clarify.md#52-assumptions) | Nắm rõ các ngưỡng (SRC-3, SRC-4) & benchmark đối thủ (SRC-24); số liệu thực tế từ pilot và tăng trưởng kênh | Open |
+| A6 | Khán giả muốn rút ra bài học áp dụng được (MV-4) ngoài việc thỏa mãn tò mò, và điều này tăng thời gian xem hoặc khả năng quay lại | [Clarify §5.2](Project-Management/Initiation-phase/Clarify/Clarify.md#52-assumptions) | Đọc bình luận và biểu đồ giữ chân của video thử (SRC-56) | Open |
 
 ## 7. Source register
 Bản lưu của các nguồn có link (tải 2026-11-03, kèm hash) nằm ở [Evidence](Evidence/README.md); các nguồn không tải được ghi ở đó.

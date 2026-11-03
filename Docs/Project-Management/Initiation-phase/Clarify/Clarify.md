@@ -13,7 +13,7 @@
 
 | Trường | Giá trị |
 | :--- | :--- |
-| Version | 1.7 (rà soát Gate 2: gỡ nhãn Fact khỏi nguồn chưa kiểm chứng) |
+| Version | 1.8 (thêm MV-4: P4, O4, AC5, A6) |
 | Origin | Owner, ngày 2026-10-29: *"I want to make money by creating a youtube channel, the content i want to post is AI story copy from some social media on China."* Tinh chỉnh cùng ngày: cốt truyện được remake lại bằng kịch bản riêng của owner và đọc bằng AI voice, không copy (lựa chọn "(c)"). Tái thẩm định ngày 2026-11-02: Bổ sung so sánh mô hình Churn & Burn re-up lồng tiếng và chốt ngách AMN-1 (D-002). |
 
 **Revision history (Lịch sử sửa đổi)**
@@ -33,6 +33,7 @@
 | 1.5 | 2026-11-02 | Assistant, cho owner | Owner chốt C3 = 14 giờ/tuần (SRC-31), đóng Q-003. Ngân sách C2 và deadline C4 vẫn để owner quyết định |
 | 1.6 | 2026-11-02 | Assistant, cho owner | A4 chuyển False: bảng dữ kiện do LLM lập cho pilot mâu thuẫn với báo chí 2021 (De-risk S-1 §6). Scope và tiêu chí nghiệm thu không đổi |
 | 1.7 | 2026-11-03 | Assistant, cho owner | Rà soát Gate 2: A2, A4, A5 và G2 gắn nhãn Assumption cho số liệu dựa trên nguồn chưa kiểm chứng (SRC-24 ⚠️); gỡ diễn đạt tuyệt đối |
+| 1.8 | 2026-11-03 | Assistant, cho owner | Owner duyệt thêm động cơ MV-4 (bài học cho khán giả): P4, O4, AC5, A6 và cập nhật DL2. Điều kiện nghiệm thu dự án (AC1, AC3, AC4) không đổi |
 
 **Cách đọc tài liệu này:** Mỗi phát biểu đều là **Fact** (kèm nguồn dẫn), **Assumption** (kèm phương pháp kiểm chứng) hoặc **Open question** (kèm người giải quyết). Mục `TODO` không có phase sẽ do owner quyết định ngay trong Clarify. Mục `TODO → Discover phase`, `→ De-risk phase` hoặc `→ Plan phase` sẽ được giải quyết ở giai đoạn tương ứng. Các chỉ số ví dụ (*e.g.*) chỉ mang tính minh họa cho đến khi owner chốt. **The owner** là GitHub `anhembedded` ([Stakeholders](../../Stakeholders.md)). Fact dẫn nguồn bằng mã (SRC-n) từ [Source register](../../../README.md#7-source-register); mỗi Assumption đều nằm trong [Assumption log](../../../README.md#6-assumption-log).
 
@@ -49,6 +50,7 @@ Owner muốn khởi tạo một YouTube channel mới để tạo ra nguồn thu
 | P1 | Owner chưa có thu nhập từ YouTube và đang muốn tạo ra dòng tiền từ nền tảng này. | Fact, SRC-1 |
 | P2 | Owner chưa quyết định story genre, ngôn ngữ, đối tượng khán giả (audience) hay định dạng video, do đó chưa có nội dung cụ thể để bắt tay sản xuất. | Fact, SRC-1: Trả lời "Chưa quyết định" cho từng mục |
 | P3 | Owner chưa nắm được cơ chế tăng trưởng của một channel trên YouTube: tín hiệu nào khiến thuật toán đề xuất video, và công thức thành công của một video là gì. | Fact, SRC-2 |
+| P4 | Owner chưa biết khán giả của ngách sinh tồn muốn gì ngoài việc thỏa mãn tò mò: nếu video chỉ kể lại diễn biến, khán giả có thể không có lý do xem hết hoặc quay lại. Việc khán giả muốn rút ra bài học áp dụng được là giả định (A6), chưa có nguồn. | Assumption, A6; xem [System Thinking §2.4](../Discover/System-Thinking.md) (MV-3, MV-4) |
 
 ## 2. Objectives
 
@@ -70,6 +72,7 @@ Yêu cầu cốt lõi là **một YouTube channel được bật kiếm tiền, 
 | O1 | Channel được bật kiếm tiền (Monetized). | Trạng thái kiếm tiền. Chỉ tiêu: Được duyệt vào YouTube Partner Program nhóm ad-revenue (Fact, SRC-1: "Bật kiếm tiền + lặp lại", xác nhận Q-011). Deadline: `TODO` — owner (Q-008). | P1, P3 |
 | O2 | Video được sản xuất bằng một quy trình lặp lại, phù hợp với thời gian và ngân sách của owner. | Số giờ và chi phí sản xuất mỗi video. Chỉ tiêu: Nằm trong hạn mức C2 và C3; giá trị đo thực tế `TODO → De-risk phase` (pilot video). | P1 |
 | O3 | Story genre, ngôn ngữ, định dạng và công cụ được lựa chọn dựa trên dữ liệu thực tế, không phỏng đoán. | Số lượng các vùng chưa rõ G1–G4 được chốt bằng Decision Record. Chỉ tiêu: 4/4 mục trước khi sản xuất hàng loạt. | P2 |
+| O4 | Mỗi video cho khán giả điều họ có thể rút ra và áp dụng (MV-4), ngoài việc thỏa mãn tò mò (MV-3). | Phần "bài học" của kịch bản đạt mục kiểm tra trong checklist (AC5). Chỉ tiêu e.g.: mọi video xuất bản; mức chính thức `TODO → Plan phase`. Hiệu quả với khán giả đo bằng bình luận và biểu đồ giữ chân, `TODO → De-risk phase` | P4 |
 
 Doanh thu sau khi bật kiếm tiền sẽ được theo dõi trong giai đoạn ongoing operation; đây không phải mục tiêu đo lường của dự án này (Fact, SRC-1).
 
@@ -77,7 +80,7 @@ Doanh thu sau khi bật kiếm tiền sẽ được theo dõi trong giai đoạn
 | ID | Deliverable | Mục tiêu phục vụ |
 | :--- | :--- | :--- |
 | DL1 | Một YouTube channel mới, đã thiết lập hoàn chỉnh, đang xuất bản nội dung và được duyệt vào Partner Program. | O1 |
-| DL2 | Quy trình sản xuất video bằng văn bản (story → translation → script → voice → visuals → edit → upload) kèm checklist cho từng video. | O2 |
+| DL2 | Quy trình sản xuất video bằng văn bản (story → translation → script → voice → visuals → edit → upload) kèm checklist cho từng video, trong đó có mục kiểm tra phần "bài học" của kịch bản (AC5). | O2, O4 |
 | DL3 | Các Decision Records cho story genre, ngôn ngữ & tệp audience, định dạng video và bộ công cụ sản xuất. | O3 |
 
 ## 4. Scope and grey areas
@@ -130,6 +133,7 @@ Doanh thu sau khi bật kiếm tiền sẽ được theo dõi trong giai đoạn
 | A3 | Một video tài liệu sinh tồn 15–20 phút (kèm 2–3 Shorts cắt từ cao trào) có thể được sản xuất trọn vẹn trong quỹ thời gian hàng tuần của owner (C3). | De-risk: sản xuất 1 pilot video AMN-1 hoàn chỉnh, ghi nhận chính xác số giờ và chi phí từng khâu. | Open |
 | A4 | Quy trình dịch thuật và trích xuất dữ kiện bằng LLM giữ được độ chính xác cao về thông số kỹ thuật, địa danh địa lý, thuật ngữ y khoa/sinh tồn (*Hypothermia, Paradoxical Undressing, Pulmonary Edema, Trimix*) và trình tự thời gian từ hồ sơ tiếng Trung, không bị hallucination số liệu dù owner không biết tiếng Trung. | Discover (EPIC-001B3): benchmark các LLM trên hồ sơ tai nạn thực tế (`8264.com`) với prompt kiểm chứng chéo số liệu. De-risk: thẩm định độ chính xác dữ kiện của pilot video. | **False** (2026-11-02, bằng chứng: De-risk S-1 §6) |
 | A5 | Channel mới ngách AMN-1 có thể đạt được ngưỡng điều kiện bật kiếm tiền (từ 2027-02-01: 1.000 sub và 8.000 watch hours trong 365 ngày, hoặc 20M Shorts views trong 90 ngày) nhờ thời lượng 15–20 phút/video; tỷ lệ giữ chân cao của dòng nội dung sinh tồn là giả định chưa có nguồn. | Nắm rõ các ngưỡng (SRC-3, SRC-4) và benchmark đối thủ (SRC-24 ⚠️ chưa kiểm chứng). De-risk: số liệu thực tế của pilot. Production: tốc độ tăng trưởng thực của channel. | Open |
+| A6 | Khán giả Global Tier 1 của ngách sinh tồn muốn rút ra bài học áp dụng được (MV-4) ngoài việc thỏa mãn tò mò, và điều này tăng thời gian xem hoặc khả năng quay lại. | De-risk: đọc bình luận và biểu đồ giữ chân của video thử (SRC-56); `TODO → De-risk phase`: tìm nguồn về lý do người xem thể loại này | Open |
 
 ## 6. Acceptance
 
@@ -142,8 +146,9 @@ Dự án được nghiệm thu hoàn thành khi đạt đồng thời AC1, AC3 v
 | AC2 | *Rút lại từ v0.2:* Chỉ tiêu doanh thu. Doanh thu được theo dõi trong giai đoạn ongoing operation (§2.2). | — | — | — |
 | AC3 | Video có thể sản xuất trọn vẹn end-to-end với quy trình lặp lại bằng văn bản, nằm trong các hạn mức. | Số giờ và chi phí mỗi video; workflow và checklist hoàn chỉnh (DL2) | Nằm trong hạn mức C2 và C3 | Nhật ký sản xuất của pilot video và các video sau |
 | AC4 | Các lựa chọn cốt lõi của channel được quyết định dựa trên dữ liệu thực tế. | G1–G4 được chốt bằng Decision Records được phê duyệt | Đạt 4/4 mục | Nhật ký quyết định tại [Docs/README.md#4-decision-log](../../../README.md#4-decision-log) |
+| AC5 | Mỗi video có phần bài học để khán giả rút ra và áp dụng (MV-4). Đây là tiêu chí chất lượng cho từng video, không nằm trong điều kiện nghiệm thu dự án ở trên. | Mục "bài học" trong checklist của từng video (DL2) | e.g. ít nhất một phần kết nêu điều người xem có thể tự hỏi hoặc làm; số lượng và hình thức do owner chốt, `TODO → Plan phase` | Owner kiểm kịch bản trước khi xuất bản; hiệu quả với khán giả đo sau khi đăng (bình luận, biểu đồ giữ chân) |
 
-**Truy vết (Trace):** P1, P3 → O1 → DL1 → AC1. P1 → O2 → DL2 → AC3. P2 → O3 → DL3 → AC4.
+**Truy vết (Trace):** P1, P3 → O1 → DL1 → AC1. P1 → O2 → DL2 → AC3. P2 → O3 → DL3 → AC4. P4 → O4 → DL2 → AC5.
 
 ## 7. Approval
 Phê duyệt scope và constraints để tiến vào giai đoạn Discover. Đây chưa phải quyết định chốt thể loại, ngôn ngữ, định dạng hay công cụ. The owner phê duyệt (C7).

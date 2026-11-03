@@ -77,13 +77,13 @@ Mỗi động cơ hoặc tiêu chí thành công có mã `MV-n` để truy vết
 | MV-1 | Bảng đo giờ ở [S-4](../De-risk/S4_pilot-assembly-timebox.md); vòng cân bằng B1 | Phút do owner tự bấm | Đang đo: mới có khâu giọng đọc, 17 phút |
 | MV-2 | Quy tắc ba nguồn tài nguyên sạch, R-2; kiểm tra ở [S-5](../De-risk/S5_youtube-studio-audit.md) | Kết quả kiểm tra bản quyền của YouTube Studio | Có quy tắc; chưa có kết quả thật |
 | MV-3 | Cold open và cấu trúc "chuỗi cảnh báo bị bỏ qua" của [S-2](../De-risk/S2_pilot-script-voice.md) | Chỉ số "Intro" (còn xem sau 30 giây) và thời lượng xem trong báo cáo Audience retention (SRC-56) | Có giả thuyết; chưa đo; chưa có ngưỡng có nguồn |
-| MV-4 | Chỉ có bốn câu hỏi ở phần kết của S-2 (do trợ lý thêm 2026-11-03). Không có trong Clarify, Approach hay các phân hệ | Chưa có | **Chưa được giải quyết như một yêu cầu** |
+| MV-4 | Chỉ có bốn câu hỏi ở phần kết của S-2 (do trợ lý thêm 2026-11-03). Không có trong Clarify, Approach hay các phân hệ | Chưa có | **Đã thêm vào Clarify 2026-11-03 (P4, O4, AC5, A6); thiết kế cụ thể còn phải viết** |
 | MV-5 | Bảng dữ kiện có nguồn ([S-1 v3](../De-risk/S1_baiyin-fact-freeze.md)), đối chiếu với toàn văn báo cáo | Bình luận sửa số liệu; đối chiếu độc lập (chưa có) | Đã đối chiếu bởi trợ lý, chưa có người độc lập |
 | MV-6 | Không có thiết kế riêng cho thuật toán; dựa vào MV-3 và tiêu đề, hình thu nhỏ | CTR, Intro, thời lượng xem trong YouTube Analytics | Chưa đo; tiêu đề và hình thu nhỏ chưa được thiết kế |
 | MV-7 | Bảng từ vựng LEX và bộ lọc hình ảnh VCR; kiểm tra ở S-5 | Trạng thái kiếm tiền hiển thị trên video | Chưa kiểm chứng |
 | MV-8 | Không có | Không có | Assumption; chưa có cách kiểm tra, chưa hỏi ai |
 
-**Khoảng trống rõ nhất:** MV-4 là một nửa lý do khán giả xem, nhưng không nằm trong bất kỳ tiêu chí nghiệm thu nào của Clarify (AC1 đến AC4 đều nói về kiếm tiền và quy trình). Thêm tiêu chí cho nó là thay đổi phạm vi và tiêu chí nghiệm thu nên cần owner duyệt; đề xuất: một tiêu chí ngắn kiểu "mỗi video có phần giúp người xem rút ra điều có thể áp dụng, kiểm bằng danh sách kiểm tra khi viết kịch bản". Chưa sửa Clarify.
+**Khoảng trống rõ nhất:** MV-4 là một nửa lý do khán giả xem, nhưng không nằm trong bất kỳ tiêu chí nghiệm thu nào của Clarify (AC1 đến AC4 đều nói về kiếm tiền và quy trình). Đã thêm tiêu chí cho nó vào Clarify (AC5) sau khi owner duyệt ngày 2026-11-03; đề xuất ban đầu là: một tiêu chí ngắn kiểu "mỗi video có phần giúp người xem rút ra điều có thể áp dụng, kiểm bằng danh sách kiểm tra khi viết kịch bản". 
 
 ---
 
