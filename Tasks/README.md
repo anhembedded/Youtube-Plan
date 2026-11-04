@@ -9,6 +9,7 @@ Quy định tổ chức công việc (cấu trúc thư mục, quy tắc đặt I
 | Id | Proposal | Status | Decided |
 | :--- | :--- | :--- | :--- |
 | [PRO-001](proposal/PRO-001.md) | Thống nhất quy trình quản lý dự án cho repository này | ✅ Accepted | 2026-10-29 |
+| [PRO-002](proposal/PRO-002.md) | Một hệ vận hành dự án cho mô hình trợ lý thực thi, owner định hướng và giám sát | 🔵 Proposed | — |
 
 ## Epics
 

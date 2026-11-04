@@ -5,7 +5,7 @@
 | :--- | :--- |
 | Where we are | Clarify 2.1 duyệt ngày 2026-11-04 theo [D-012](Decisions/D-012_validate-niche-with-short-video-first.md) (kiểm chứng ngách bằng video ngắn trước, tiền từ YouTube, video dài sau); Discover mở lại chọn ngách (D-011); De-risk của AMN-1 tạm dừng |
 | Blocking | Không |
-| Waiting for the owner | Q-016 (ai làm từng bước sản xuất, trước De-risk); đường kiếm tiền sau giai đoạn 1 (R-13, trước Plan) |
+| Waiting for the owner | PRO-002 (hệ vận hành dự án, 4 lựa chọn ở §5); Q-016 (ai làm từng bước sản xuất, trước De-risk); đường kiếm tiền sau giai đoạn 1 (R-13, trước Plan) |
 | Done | Quy trình làm việc được chấp thuận ([PRO-001](../Tasks/proposal/PRO-001.md), 2026-10-29); Chuyển đổi sang solo owner project (2026-11-02); Gate 1 Charter được owner phê duyệt (2026-11-02); Xác nhận tiêu chí Q-011; Chốt quyết định [D-002](Decisions/D-002_select-amn1-extreme-survival-niche.md) chọn ngách **AMN-1** (2026-11-02); Gate 2 được phê duyệt (2026-11-02); Bản nháp Spikes S-1 đến S-3 (bảng dữ kiện, kịch bản, preset và prompt) — chưa có vật chứng thật; C3 = 14 giờ/tuần (2026-11-02) |
 | Biggest risk | R-1: Bị từ chối bật kiếm tiền do vi phạm Reused Content / Inauthentic Content ([Approach §7](Project-Management/Initiation-phase/Approach.md#7-risk-register)) |
 | Next | (1) Discover [AMN-9](Niches/AMN-9_Jobs-Before-and-After-AI/Niche.md) (TP-7) theo mười mảng và đối chiếu Clarify; (2) sau Gate 2 của AMN-9: De-risk AMN-8 và AMN-9 cùng điều kiện; (3) owner xem đường kiếm tiền (R-13) trước Plan |
@@ -287,6 +287,7 @@ Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. R
 | SRC-141 | Owner trong chat: *"làm EPIC-004G đi"* | The owner | 2026-11-04 |
 | SRC-142 | Owner trong chat: *"epic dir chỉ để plan và tracking thui, còn output là phai trong docs của dự án. discover phải giải quyết dựa trên ID của ... Clarify.md"* | The owner | 2026-11-04 |
 | SRC-143 | Owner trong chat: *"cho phép ảnh CC0, duyệt Gate 2 AMN-8. nhưng toi muốn bạn đánh giá quy trình dự án ... vì dự án này AI sẽ làm, tui chỉ guide và moniteor thui"* | The owner | 2026-11-04 |
+| SRC-144 | Owner trong chat: *"đang làm bức tranh lớn, sao giờ đưa ra mấy giải pháp nhỏ xíu vậy"*; *"ok viết PRO-002 đi"* | The owner | 2026-11-04 |
 | SRC-74 | Podcastor, "How to Start a True Crime YouTube Channel" — https://podcastor.ai/blog/how-to-start-a-true-crime-youtube-channel | Hướng dẫn của công ty bán công cụ (Assumption) | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-74.txt); nguồn an toàn hơn và cảnh báo AP, Reuters |
 
 ## 8. Case studies (Hồ sơ tình huống thực chiến)
