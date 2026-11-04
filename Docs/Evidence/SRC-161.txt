@@ -1,0 +1,335 @@
+SRC-161: YouTube Help, "Manage channel settings", https://support.google.com/youtube/answer/2976814?hl=en , fetched 2026-11-04 (page text).
+
+
+Manage channel settings - YouTube Help
+Skip to main content
+YouTube Help
+Sign in
+Google Help
+Help Center
+Fix a problem
+Watch videos
+Manage your account & settings
+Supervised experiences on YouTube
+YouTube Premium
+Create & grow your channel
+Monetize your content
+Policy, safety, & copyright
+Community
+YouTube
+Privacy Policy
+YouTube Terms of Service
+Submit feedback
+Send feedback on...
+This help content & information
+General Help Center experience
+Close
+Next
+Help Center
+Community
+Creator Tips
+YouTube
+Fix a problem
+Troubleshoot problems playing videos
+Troubleshoot account issues
+Fix upload problems
+Get help with the YouTube Partner Program
+Learn about recent updates on YouTube
+Get help with YouTube
+Watch videos
+Find videos to watch
+Change video settings
+Watch videos on different devices
+Comment, subscribe, & connect with creators
+Save or share videos & playlists
+Troubleshoot problems playing videos
+Purchase & manage movies, TV shows & products on YouTube
+Manage your account & settings
+Sign up and manage your account
+Manage account settings
+Manage privacy settings
+Manage ad settings
+Manage accessibility settings
+Troubleshoot account issues
+YouTube updates
+Supervised experiences on YouTube
+Supervised accounts for kids
+Supervised accounts for teens
+YouTube Premium
+Join YouTube Premium
+YouTube Premium benefits
+Manage your Premium membership
+Manage Premium billing & payments
+Fix YouTube Premium issues
+Create & grow your channel
+Upload videos
+Edit videos & video settings
+Create Shorts
+Edit videos with YouTube Create
+Customize & manage your channel
+Analyze performance with analytics
+Translate videos, subtitles, & captions
+Manage your posts & comments
+Live stream on YouTube
+YouTube Creator Community
+Become a podcast creator on YouTube
+Creator and Studio App updates
+Monetize your content
+YouTube Partner Program
+Make money on YouTube
+Get paid
+Understand ads and related policies
+Get help with the YouTube Partner Program
+YouTube for Content Managers
+Policy, safety, & copyright
+YouTube policies
+Reporting and enforcement
+Privacy and safety center
+Copyright and rights management
+Manage account settings
+Manage channel settings
+Manage channel settings
+You can manage your channel settings in YouTube Studio. Change everything from your country/region to your channel's visibility.
+Sign in to 
+YouTube Studio
+.
+From the left menu, select 
+Settings
+Channel
+.
+Adjust the channel settings.
+Click 
+Save
+.
+Basic info
+Country of residence
+You can choose the country/region for your YouTube channel using the Down arrow 
+. Eligibility for the 
+YouTube Partner Program
+ is based on the country/region setting you choose here.
+Keywords
+You can add keywords related to your channel with this setting.
+Advanced settings
+Audience
+Simplify your workflow by 
+setting an audience
+ for your channel or videos. This setting will affect existing and future videos.
+If you choose not to select an audience setting, you’ll get certain restrictions and will be required to identify which videos on your channel are 
+made for kids
+.
+Channel insights sharing
+YouTube Partner Program (YPP) creators can increase earning opportunities from ads, brand deals, and shopping affiliate programs by sharing channel statistics, audience demographics, and shopping performance (if you are in the YouTube Shopping Affiliate Program) insights with third-party advertisers, brands, and platforms. This setting is off by default and you have full control to turn 
+channel insights sharing
+ on or off at any time.
+Google Ads account linking
+You can 
+link your YouTube channel to a Google Ads account
+ to allow ads to run. These ads are based on interactions with your channel's videos and give access to insights.
+Automatic captions
+Automatic captions
+ occasionally make mistakes. If you select the “Don’t show potentially inappropriate words” checkbox, you can prevent potentially inappropriate words from being displayed in your videos.
+Advertisements
+If you select this option, personalized ads based on viewer's interests or remarketing ads will be turned off. Turning off this setting may reduce your channel's revenue. In addition, earned action reports and remarketing lists will stop working for your channel.
+Clips
+The “Allow viewers to clip my content” option allows your viewers to clip your content. If you deselect this option, existing clips of your content will be disabled. In the same way, selecting this option will re-enable existing clips of your content.
+Channel redirect
+You can use a shortened version of your custom URL to redirect your audience to another channel. In the 
+Redirect URL
+ field, enter the URL of the website that your redirect URL should lead to.
+Note:
+Redirect URLs are available to partners and advertisers who have this feature turned on by their partner manager or sales representative.
+For example, if your URL is 
+www.youtube.com/c/YouTubeCreators
+, you can have your shortened URL (
+www.youtube.com/YouTubeCreators
+) send viewers to the YouTube Nation channel by entering 
+www.youtube.com/user/youtubenation
+ or 
+www.youtube.com/channel/UCUD4yDVyM54QpfqGJX4S7ng
+ in the 
+Redirect URL
+ field.
+Channel visibility
+You can temporarily make your channel hidden by selecting this option. Your videos, playlists, and channel details will no longer be visible to viewers.
+As a channel owner, you can still see:
+Your channel page
+Your channel art and icon
+Your videos and playlists
+Your comments and analytics
+Your posts
+You can make your channel visible again anytime and your content will be public to viewers.
+Note:
+ Channel visibility is available to partners and advertisers who have this feature turned on by their partner manager or sales representative.
+Third-party training
+You can select this option to allow third-party AI companies to use your YouTube content to train AI models they develop.
+To 
+turn on third-party training
+, check 
+Allow third-party companies to train AI models using my channel content
+ under 
+Advanced Settings
+. Then, choose between:
+Selected third-party companies only:
+ Grants permission only to the companies you select from the dropdown menu.
+All third-party companies:
+ Grants permission to all third-party companies.
+Note:
+ Third-party training settings can be changed anytime. There can be a delay of up to 7 days for changes to be reflected in the publicly accessible interface (YouTube Data API). 
+Learn more about third-party training
+.
+Other settings
+You can manage your presence on YouTube and permanently remove your content with these settings.
+Feature Eligibility
+Check eligibility
+Make the most out of your content with 
+additional tools and features
+. Here, you can check if you are eligible for standard, intermediate, or advanced features. To keep the YouTube community safe for everyone, getting access to intermediate and advanced features need additional verification steps. Verifying your identity helps us reduce abuse and spam on YouTube.
+Was this helpful?
+How can we improve it?
+Yes
+No
+Submit
+Need more help?
+Try these next steps:
+ Post to the help community 
+ Get answers from community members 
+true
+Manage account settings
+1 of 12
+Manage channel settings
+2 of 12
+Delete or hide your YouTube channel
+3 of 12
+Delete your YouTube channel
+4 of 12
+Re-enable hidden channel
+5 of 12
+Custom URL overview
+6 of 12
+Understand your YouTube channel's URLs
+7 of 12
+Add or remove access to your YouTube channel with channel permissions
+8 of 12
+Verification badges on channels
+9 of 12
+Learn about YouTube handles
+10 of 12
+Change, view, or hide your handle
+11 of 12
+Add or edit pronouns for your channel
+12 of 12
+Manage your channel’s moderation settings
+ ©2026 Google 
+Privacy Policy
+YouTube Terms of Service
+ Language 
+Afrikaans‎
+azərbaycan‎
+bosanski‎
+català‎
+dansk‎
+Deutsch‎
+eesti‎
+English (United Kingdom)‎
+español‎
+español (Latinoamérica)‎
+euskara‎
+Filipino‎
+français‎
+français (Canada)‎
+Gaeilge‎
+galego‎
+hrvatski‎
+Indonesia‎
+isiZulu‎
+italiano‎
+Kiswahili‎
+latviešu‎
+lietuvių‎
+magyar‎
+Malti‎
+Melayu‎
+Nederlands‎
+norsk‎
+o‘zbek‎
+polski‎
+português‎
+português (Brasil)‎
+română‎
+shqip‎
+slovenčina‎
+slovenščina‎
+suomi‎
+svenska‎
+Tiếng Việt‎
+Türkçe‎
+íslenska‎
+čeština‎
+Ελληνικά‎
+беларуская‎
+български‎
+кыргызча‎
+македонски‎
+монгол‎
+русский‎
+српски‎
+українська‎
+қазақ тілі‎
+հայերեն‎
+‏
+עברית
+‏
+اردو
+‏
+العربية
+‏
+فارسی
+नेपाली‎
+मराठी‎
+हिन्दी‎
+অসমীয়া‎
+বাংলা‎
+ਪੰਜਾਬੀ‎
+ગુજરાતી‎
+ଓଡ଼ିଆ‎
+தமிழ்‎
+తెలుగు‎
+ಕನ್ನಡ‎
+മലയാളം‎
+සිංහල‎
+ไทย‎
+ລາວ‎
+မြန်မာ‎
+ქართული‎
+አማርኛ‎
+ខ្មែរ‎
+中文（简体）‎
+中文（繁體）‎
+中文（香港）‎
+日本語‎
+한국어‎
+English‎
+Enable Dark Mode
+Send feedback on...
+This help content & information
+General Help Center experience
+Search
+Clear search
+Close search
+Google apps
+Main menu
+16698771432243896548
+true
+Search Help Center
+false
+true
+true
+true
+true
+true
+59
+false
+false
+false
+false
+false

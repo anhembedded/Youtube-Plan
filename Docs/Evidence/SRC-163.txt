@@ -1,0 +1,326 @@
+SRC-163: YouTube Help, "Learn about feature access for YouTube Creators", https://support.google.com/youtube/answer/9890437?hl=en , fetched 2026-11-04 (page text).
+
+
+Learn about feature access for YouTube Creators - YouTube Help
+Skip to main content
+YouTube Help
+Sign in
+Google Help
+Help Center
+Fix a problem
+Watch videos
+Manage your account & settings
+Supervised experiences on YouTube
+YouTube Premium
+Create & grow your channel
+Monetize your content
+Policy, safety, & copyright
+Community
+YouTube
+Privacy Policy
+YouTube Terms of Service
+Submit feedback
+Send feedback on...
+This help content & information
+General Help Center experience
+Close
+Next
+Help Center
+Community
+Creator Tips
+YouTube
+Fix a problem
+Troubleshoot problems playing videos
+Troubleshoot account issues
+Fix upload problems
+Get help with the YouTube Partner Program
+Learn about recent updates on YouTube
+Get help with YouTube
+Watch videos
+Find videos to watch
+Change video settings
+Watch videos on different devices
+Comment, subscribe, & connect with creators
+Save or share videos & playlists
+Troubleshoot problems playing videos
+Purchase & manage movies, TV shows & products on YouTube
+Manage your account & settings
+Sign up and manage your account
+Manage account settings
+Manage privacy settings
+Manage ad settings
+Manage accessibility settings
+Troubleshoot account issues
+YouTube updates
+Supervised experiences on YouTube
+Supervised accounts for kids
+Supervised accounts for teens
+YouTube Premium
+Join YouTube Premium
+YouTube Premium benefits
+Manage your Premium membership
+Manage Premium billing & payments
+Fix YouTube Premium issues
+Create & grow your channel
+Upload videos
+Edit videos & video settings
+Create Shorts
+Edit videos with YouTube Create
+Customize & manage your channel
+Analyze performance with analytics
+Translate videos, subtitles, & captions
+Manage your posts & comments
+Live stream on YouTube
+YouTube Creator Community
+Become a podcast creator on YouTube
+Creator and Studio App updates
+Monetize your content
+YouTube Partner Program
+Make money on YouTube
+Get paid
+Understand ads and related policies
+Get help with the YouTube Partner Program
+YouTube for Content Managers
+Policy, safety, & copyright
+YouTube policies
+Reporting and enforcement
+Privacy and safety center
+Copyright and rights management
+YouTube policies
+Manage access to YouTube features
+Learn about feature access for YouTube Creators
+Learn about feature access for YouTube Creators
+YouTube Studio offers many tools and features to help you make the most of your content. To get access to these tools and features, you can choose how to verify your identity. Verifying your identity helps us reduce abuse and spam on YouTube.
+You have a few options for accessing features:
+Standard features:
+ Creating a channel gets you these features immediately as long as you have no active Community Guidelines strikes. Use these features to begin growing your audience and developing your channel.
+Intermediate features:
+If you want a wider set of tools to continue growing your audience, you can choose to access intermediate features. To do so, you must verify your phone number.
+Advanced features:
+ If you’re an active YouTube creator who’s already established 
+sufficient channel history
+, you’ll likely automatically qualify for advanced features. Keep in mind:
+If you want to unlock advanced features right away, you can verify your identity using a 
+valid ID
+ or 
+video
+. Learn more about how this 
+verification info is used
+.
+To keep using advanced features, you still need to follow YouTube’s 
+Community Guidelines
+ and maintain a positive channel history.
+Features
+No verification
+Verification via phone number
+Verification via channel history OR identity
+Standard
+Upload videos and Shorts
+Limited daily limit
+Higher daily limit
+Create a playlist
+Limited daily limit
+Higher daily limit for public playlists
+Posts tab
+Limited daily limit
+Higher daily limit
+Intermediate
+Longer videos
+ (>15 mins)
+Live streaming on a computer
+Limited daily limit
+Higher daily limit
+Custom thumbnails
+Limited daily limit
+Higher daily limit
+Create a podcast
+Advanced
+Content ID appeal
+Embed live streams
+Apply for monetization
++
+Eligibility requirements
+Add 
+clickable links
+ to your long-form video description and posts
+Add a Related Video to your YouTube Short
+Pin comments on 
+videos
+ and 
+posts
+RSS Upload
+Add clickable links to your channel details on watch page or posts
+Add chapters
+Add additional channels to your account
+A/B testing
+Multi-language features
+Keep in mind:
+ As a YouTube creator, you always need to follow 
+YouTube’s Community Guidelines
+. Violations of our policies 
+may result in a strike
+ or restrict your feature access.
+Daily limits
+There's a limit to how many times you can use certain features each day. You can see which ones in the table above—they're labeled as having a "limited daily limit" or a "higher daily limit.”
+If you hit a limit:
+Intermediate access:
+ You might be able to 
+verify your identity
+ to upgrade to advanced access, which usually has higher limits.
+If you already have advanced feature access:
+ You'll need to wait 24 hours before using that feature again.
+See what features you have access to
+You can see what features you currently have access to by following the instructions below.
+On a computer, sign in to 
+YouTube Studio
+.
+Click 
+Settings
+.
+Click 
+Channel
+.
+Click 
+Feature
+eligibility
+.
+You’ll see “Enabled” next to the features you have access to. Note that not all YouTube features are managed from within the 
+Feature eligibility
+ tab, and some features may have separate eligibility requirements. To learn more about other features, visit the 
+Status and features page
+.
+Verify your identity to use intermediate and advanced features
+To keep the YouTube community safe for everyone, there are verification steps to 
+get access to intermediate and advanced features
+. Keep in mind that ID and video verification isn't available to all creators.
+Was this helpful?
+How can we improve it?
+Yes
+No
+Submit
+Need more help?
+Try these next steps:
+ Post to the help community 
+ Get answers from community members 
+true
+Manage access to YouTube features
+1 of 3
+Learn about feature access for YouTube Creators
+2 of 3
+Get access to intermediate and advanced features
+3 of 3
+Rejoining the YouTube Community After a Channel Termination
+ ©2026 Google 
+Privacy Policy
+YouTube Terms of Service
+ Language 
+Afrikaans‎
+azərbaycan‎
+bosanski‎
+català‎
+dansk‎
+Deutsch‎
+eesti‎
+English (United Kingdom)‎
+español‎
+español (Latinoamérica)‎
+euskara‎
+Filipino‎
+français‎
+français (Canada)‎
+Gaeilge‎
+galego‎
+hrvatski‎
+Indonesia‎
+isiZulu‎
+italiano‎
+Kiswahili‎
+latviešu‎
+lietuvių‎
+magyar‎
+Malti‎
+Melayu‎
+Nederlands‎
+norsk‎
+o‘zbek‎
+polski‎
+português‎
+português (Brasil)‎
+română‎
+shqip‎
+slovenčina‎
+slovenščina‎
+suomi‎
+svenska‎
+Tiếng Việt‎
+Türkçe‎
+íslenska‎
+čeština‎
+Ελληνικά‎
+беларуская‎
+български‎
+кыргызча‎
+македонски‎
+монгол‎
+русский‎
+српски‎
+українська‎
+қазақ тілі‎
+հայերեն‎
+‏
+עברית
+‏
+اردو
+‏
+العربية
+‏
+فارسی
+नेपाली‎
+मराठी‎
+हिन्दी‎
+অসমীয়া‎
+বাংলা‎
+ਪੰਜਾਬੀ‎
+ગુજરાતી‎
+ଓଡ଼ିଆ‎
+தமிழ்‎
+తెలుగు‎
+ಕನ್ನಡ‎
+മലയാളം‎
+සිංහල‎
+ไทย‎
+ລາວ‎
+မြန်မာ‎
+ქართული‎
+አማርኛ‎
+ខ្មែរ‎
+中文（简体）‎
+中文（繁體）‎
+中文（香港）‎
+日本語‎
+한국어‎
+English‎
+Enable Dark Mode
+Send feedback on...
+This help content & information
+General Help Center experience
+Search
+Clear search
+Close search
+Google apps
+Main menu
+5023548521044708747
+true
+Search Help Center
+false
+true
+true
+true
+true
+true
+59
+false
+false
+false
+false
+false

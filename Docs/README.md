@@ -56,6 +56,7 @@ Trang theo dõi cho owner (tự sinh từ các sổ): [Docs/Status.md](Status.md
 | [S-1 AMN-8: danh sách 20 hiện vật](Niches/AMN-8_Museum-Object-Stories/Research/S1_object-shortlist.md) | 3 De-risk (AMN-8, EPIC-006A) | Done (2026-11-04): A11 Holds |
 | [Discover tên kênh AMN-8](Niches/AMN-8_Museum-Object-Stories/Research/Channel-Name.md) | 3 De-risk (AMN-8, EPIC-006G) | 0.1: chờ owner chọn |
 | [Discover hình kênh AMN-8](Niches/AMN-8_Museum-Object-Stories/Research/Channel-Art.md) | 3 De-risk (AMN-8, EPIC-006H) | 0.1: bản nháp, chờ owner chọn |
+| [Discover thông số kênh YouTube AMN-8](Niches/AMN-8_Museum-Object-Stories/Research/YouTube-Channel-Settings.md) | 3 De-risk (AMN-8, EPIC-006I) | 0.1: owner đặt trong YouTube Studio |
 | [Brief video thử 01 AMN-8](Niches/AMN-8_Museum-Object-Stories/Videos/dong-duong-planetary-deity-2026/Pilot-Brief.md) | 3 De-risk (AMN-8, EPIC-006B) | 0.3 Draft |
 | [S-2 AMN-8: dữ kiện và kịch bản video thử 01](Niches/AMN-8_Museum-Object-Stories/Videos/dong-duong-planetary-deity-2026/S2_facts-and-script.md) | 3 De-risk (AMN-8, EPIC-006B) | 0.4: owner duyệt (D-018) |
 | [Kết quả video thử 01 AMN-8](Niches/AMN-8_Museum-Object-Stories/Videos/dong-duong-planetary-deity-2026/Results.md) | 3 De-risk (AMN-8, EPIC-006D, E) | Draft: chờ số đo của owner |
@@ -334,6 +335,15 @@ Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. R
 | SRC-158 | Owner trong chat: *"Dựng bằng adobe-premiere-pro, tui có sẵn. Tên kênh thì làm 1 discover rùi cho tôi dề xuất"* | The owner | 2026-11-04 |
 | SRC-159 | YouTube Help, "Manage your channel branding" — https://support.google.com/youtube/answer/10456525 : ảnh đại diện hiển thị 98×98, tối đa 15 MB; ảnh bìa khuyến nghị 2560×1440, vùng an toàn 1235×338, tối đa 6 MB | Chính sách nền tảng | Kiểm tra 2026-11-04; [bản lưu](Evidence/SRC-159.txt) |
 | SRC-160 | Owner trong chat: *"thế có cái hình của kênh thì sao, discover luôn đi"* | The owner | 2026-11-04 |
+| SRC-161 | YouTube Help, "Manage channel settings" — https://support.google.com/youtube/answer/2976814 : nước cư trú quyết điều kiện Partner Program; tắt quảng cáo theo sở thích có thể giảm doanh thu; không chọn đối tượng thì bị hạn chế | Chính sách nền tảng | Kiểm tra 2026-11-04; [bản lưu](Evidence/SRC-161.txt) |
+| SRC-162 | YouTube Help, "Determining if your content is made for kids" — https://support.google.com/youtube/answer/9528076 : nội dung phổ thông đặt not made for kids; đặt sai có hậu quả pháp lý (COPPA) | Chính sách nền tảng | Kiểm tra 2026-11-04; [bản lưu](Evidence/SRC-162.txt) |
+| SRC-163 | YouTube Help, "Learn about feature access for YouTube Creators" — https://support.google.com/youtube/answer/9890437 : xác minh số điện thoại mở tính năng trung gian | Chính sách nền tảng | Kiểm tra 2026-11-04; [bản lưu](Evidence/SRC-163.txt) |
+| SRC-164 | YouTube Help, "Set default upload settings" — https://support.google.com/youtube/answer/2660027 : mặc định chỉ áp cho tải lên bằng trình duyệt | Chính sách nền tảng | Kiểm tra 2026-11-04; [bản lưu](Evidence/SRC-164.txt) |
+| SRC-165 | YouTube Help, "Use automatic dubbing" — https://support.google.com/youtube/answer/15569972 : lồng tiếng tự động bật sẵn cho kênh đủ điều kiện, video ghi auto-dubbed | Chính sách nền tảng | Kiểm tra 2026-11-04; [bản lưu](Evidence/SRC-165.txt) |
+| SRC-166 | YouTube Help, "License types on YouTube" — https://support.google.com/youtube/answer/2797468 : Standard YouTube License là mặc định; Creative Commons cho người khác dùng lại | Chính sách nền tảng | Kiểm tra 2026-11-04; [bản lưu](Evidence/SRC-166.txt) |
+| SRC-167 | YouTube Help, "Turn off personalized ads" — https://support.google.com/youtube/answer/9487666 : tắt quảng cáo cá nhân hóa | Chính sách nền tảng | Kiểm tra 2026-11-04; [bản lưu](Evidence/SRC-167.txt) |
+| SRC-168 | YouTube Help, "Change the language of your uploaded video" — https://support.google.com/youtube/answer/6304325 : ngôn ngữ video giúp phụ đề và dịch | Chính sách nền tảng | Kiểm tra 2026-11-04; [bản lưu](Evidence/SRC-168.txt) |
+| SRC-169 | Owner trong chat: *"cái thông số này cũng nên làm discover"*, kèm 5 ảnh chụp YouTube Studio > Settings (Upload defaults, Channel) | The owner | 2026-11-04 |
 | SRC-74 | Podcastor, "How to Start a True Crime YouTube Channel" — https://podcastor.ai/blog/how-to-start-a-true-crime-youtube-channel | Hướng dẫn của công ty bán công cụ (Assumption) | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-74.txt); nguồn an toàn hơn và cảnh báo AP, Reuters |
 
 ## 8. Case studies (Hồ sơ tình huống thực chiến)

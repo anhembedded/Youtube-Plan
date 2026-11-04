@@ -1,0 +1,456 @@
+SRC-165: YouTube Help, "Use automatic dubbing - Android phone & tablet", https://support.google.com/youtube/answer/15569972?hl=en , fetched 2026-11-04 (page text).
+
+
+Use automatic dubbing - Android phone & tablet - YouTube Help
+Skip to main content
+YouTube Help
+Sign in
+Google Help
+Help Center
+Fix a problem
+Watch videos
+Manage your account & settings
+Supervised experiences on YouTube
+YouTube Premium
+Create & grow your channel
+Monetize your content
+Policy, safety, & copyright
+Community
+YouTube
+Privacy Policy
+YouTube Terms of Service
+Submit feedback
+Send feedback on...
+This help content & information
+General Help Center experience
+Close
+Next
+Help Center
+Community
+Creator Tips
+YouTube
+Fix a problem
+Troubleshoot problems playing videos
+Troubleshoot account issues
+Fix upload problems
+Get help with the YouTube Partner Program
+Learn about recent updates on YouTube
+Get help with YouTube
+Watch videos
+Find videos to watch
+Change video settings
+Watch videos on different devices
+Comment, subscribe, & connect with creators
+Save or share videos & playlists
+Troubleshoot problems playing videos
+Purchase & manage movies, TV shows & products on YouTube
+Manage your account & settings
+Sign up and manage your account
+Manage account settings
+Manage privacy settings
+Manage ad settings
+Manage accessibility settings
+Troubleshoot account issues
+YouTube updates
+Supervised experiences on YouTube
+Supervised accounts for kids
+Supervised accounts for teens
+YouTube Premium
+Join YouTube Premium
+YouTube Premium benefits
+Manage your Premium membership
+Manage Premium billing & payments
+Fix YouTube Premium issues
+Create & grow your channel
+Upload videos
+Edit videos & video settings
+Create Shorts
+Edit videos with YouTube Create
+Customize & manage your channel
+Analyze performance with analytics
+Translate videos, subtitles, & captions
+Manage your posts & comments
+Live stream on YouTube
+YouTube Creator Community
+Become a podcast creator on YouTube
+Creator and Studio App updates
+Monetize your content
+YouTube Partner Program
+Make money on YouTube
+Get paid
+Understand ads and related policies
+Get help with the YouTube Partner Program
+YouTube for Content Managers
+Policy, safety, & copyright
+YouTube policies
+Reporting and enforcement
+Privacy and safety center
+Copyright and rights management
+Translate videos, subtitles, & captions
+Use automatic dubbing
+Use automatic dubbing
+Automatic dubbing generates translated audio tracks in different languages to make your videos more accessible to viewers around the world. Videos with these audio tracks are marked as “auto-dubbed” in the video description.
+Viewers can indicate their 
+preferred languages
+ for audio, titles and descriptions, or they can switch between the original and dubbed audio tracks for any specific video. When you upload a new video, dubs will be automatically generated. These dubs will be published according to your 
+publication settings
+. Over time, we may also generate dubs for previously published videos.
+Eligibility
+This feature is enabled by default for eligible creators. If you don’t have automatic dubbing enabled, you can use early access to enable it by clicking 
+Enable
+ in “
+Advanced settings
+.”
+Your video may be ineligible for automatic dubbing due to the following reasons:
+Video Length:
+ The video exceeds 120 minutes.
+Audio Content:
+The video contains no speech, only music, or very little spoken content.
+The original audio is in a language we do not currently support.
+Source Language Detection:
+ We were unable to automatically detect the source language of the original audio.
+Speech Pacing:
+ The speech in the original audio is too fast, which would result in an unlistenable, sped-up dub.
+Copyright Claims:
+ The video contains 
+copyrighted content
+.
+Automatic dubbing best practices
+To generate more accurate dubs, confirm you have accurately set your 
+original video or channel language
+ to the correct language when you upload the video. If your video's default language is set incorrectly, its automatic dubs may be mistranslated. You cannot edit automatic dubs.
+If your automatic dubs were mistranslated, you can update the 
+original video language
+ to the correct language and the dubs will be automatically generated again.
+Automatic dubbing quality
+Automatic dubbing helps make information more accessible globally. Over time, dubs may be regenerated to improve the quality, and the quality may not be the same across all languages. Some languages may support expressive speech, which replicates the original speaker's pitch and intonation to produce more natural-sounding dubs.
+Dubs are generated automatically, so they might contain errors due to mispronunciations, accents, dialects, or background noise in the original video. We may also have challenges translating proper nouns, idioms, and jargon.
+Other issues may arise with speech recognition, like difficulty matching the voice used for dubbing to the original voice.
+Available languages
+Note:
+ We are gradually expanding support for new languages and improving dub quality. As a result, some channels might have access to new languages sooner.
+For a specific video, you can refer to the 
+Languages
+ page in YouTube Studio for a list of languages available for that video, including which are experimental.
+Supported languages for automatic dubbing
+Original language
+Language(s) available for automatic dubbing
+Arabic
+English*
+Bengali
+English*
+Chinese
+English
+Chinese (Traditional)
+English
+Dutch
+English
+English
+Arabic, Bengali, Dutch, French*, German*, Hebrew, Hindi*, Indonesian*, Italian*, Japanese, Korean, Malayalam, Polish, Portuguese*, Punjabi, Russian, Spanish*, Tamil, Telugu, Ukrainian
+Farsi
+English
+French
+English*
+German
+English*
+Hebrew
+English
+Hindi
+Bengali, English*
+Indonesian
+English*
+Italian
+English*
+Japanese
+English
+Korean
+English* or Indonesian
+Malayalam
+English
+Polish
+English
+Portuguese
+English*, Spanish
+Punjabi
+English
+Romanian
+English
+Russian
+English*
+Spanish
+Arabic, English*, Portuguese
+Swahili
+English
+Tamil
+English
+Telugu
+English*
+Thai
+English
+Turkish
+English
+Ukrainian
+English*
+Urdu
+English
+Vietnamese
+English
+Note:
+ Languages marked with an asterisk (*) support expressive speech, which replicates the original audio's pitch and intonation to produce more natural-sounding dubs. However, even if a language supports expressive speech, it won’t always be used.
+Turn on or off automatic dubbing for your channel
+You can turn on or off auto-dubbing at any time.
+Open the YouTube Studio app 
+.
+Tap your profile picture 
+.
+Tap Settings 
+.
+Under 
+Content
+, tap 
+Automatic dubbing
+.
+Turn automatic dubbing on or off.
+If you would like to review the dubs before they’re published, tap 
+Publish manually
+.
+Adjust automatic dubbing publication settings
+To review automatically generated dubs before they are published (or to prevent their publication), enable the manual review option within your channel settings.
+Open the YouTube Studio app 
+.
+Tap your profile picture 
+.
+Tap Settings 
+.
+Under 
+Content
+, tap 
+Automatic dubbing
+.
+Tap 
+Publish manually
+ to review the dubs before they’re published.
+Lip sync
+Lip sync is an automatic dubbing feature that alters the speaker's lip movement to align with the dubbed audio.
+Note:
+ Early access to this experimental feature is available to select channels, and only supports qualifying videos and languages.
+Manage lip sync settings
+Sign in to YouTube Studio on your computer.
+Click 
+Settings
+Channel
+Advanced settings
+.
+Ensure the 
+Allow automatic dubbing
+ box is checked, to make the lip sync options visible.
+Check the 
+Allow experimental lip sync
+ box to experiment with the feature on your dubs.
+If the setting does not appear then your channel does not currently have access to the experimental lip sync feature.
+Click 
+Save
+.
+Manage automatic dubbing for a video
+Note:
+ Managing dubs—including previewing, publishing, or deleting—is only available via YouTube Studio on your computer.
+Preview dubs
+Sign in to 
+YouTube Studio
+ on your computer.
+Click 
+Content
+, then select the video you want to manage dubbing for.
+Click 
+Languages
+.
+In the “Language” column, click on the relevant language.
+In the “Preview” menu under the video, select the relevant language.
+Play the video.
+Review dub transcript
+Sign in to 
+YouTube Studio
+ on your computer.
+Click 
+Content
+, then select the video you want to manage dubbing for.
+Click 
+Languages
+.
+In the “Language” column, click on the relevant language.
+In the “Audio” row under the description section, select the relevant language.
+Click on the 
+ to show the dubbed audio options menu.
+Click on “Review” to show the transcript.
+Publish, unpublish, or delete dubs
+For dubs that are not automatically published, you have to publish the dubs manually.
+Sign in to 
+YouTube Studio
+ on your computer.
+Click 
+Content
+, then select the video you want to manage dubbing for.
+Click 
+Languages
+.
+Hover over the relevant language, then click 
+ in the “Audio” column.
+Select 
+Publish
+, 
+Unpublish
+,
+or 
+Delete
+.
+Note:
+ When you unpublish a dub, you can choose to republish it or delete it later. The dub will no longer be available for viewers after it has been unpublished. Once a dub is deleted, it won’t be available and you can’t republish it.
+Was this helpful?
+How can we improve it?
+Yes
+No
+Submit
+Android phone & tablet
+Computer
+iPhone & iPad
+More
+Need more help?
+Try these next steps:
+ Post to the help community 
+ Get answers from community members 
+true
+Translate videos, subtitles, & captions
+1 of 10
+Add subtitles & captions
+2 of 10
+Edit or remove captions
+3 of 10
+Use automatic captioning
+4 of 10
+Translate your own video titles & descriptions
+5 of 10
+Tips for creating a transcript file
+6 of 10
+Supported subtitle and closed caption files
+7 of 10
+Add or get Subtitle Editor access in YouTube Studio
+8 of 10
+Add Multi-language features to your videos
+9 of 10
+Use automatic dubbing
+10 of 10
+Add audio descriptions
+ ©2026 Google 
+Privacy Policy
+YouTube Terms of Service
+ Language 
+Afrikaans‎
+azərbaycan‎
+bosanski‎
+català‎
+dansk‎
+Deutsch‎
+eesti‎
+English (United Kingdom)‎
+español‎
+español (Latinoamérica)‎
+euskara‎
+Filipino‎
+français‎
+français (Canada)‎
+Gaeilge‎
+galego‎
+hrvatski‎
+Indonesia‎
+isiZulu‎
+italiano‎
+Kiswahili‎
+latviešu‎
+lietuvių‎
+magyar‎
+Malti‎
+Melayu‎
+Nederlands‎
+norsk‎
+o‘zbek‎
+polski‎
+português‎
+português (Brasil)‎
+română‎
+shqip‎
+slovenčina‎
+slovenščina‎
+suomi‎
+svenska‎
+Tiếng Việt‎
+Türkçe‎
+íslenska‎
+čeština‎
+Ελληνικά‎
+беларуская‎
+български‎
+кыргызча‎
+македонски‎
+монгол‎
+русский‎
+српски‎
+українська‎
+қазақ тілі‎
+հայերեն‎
+‏
+עברית
+‏
+اردو
+‏
+العربية
+‏
+فارسی
+नेपाली‎
+मराठी‎
+हिन्दी‎
+অসমীয়া‎
+বাংলা‎
+ਪੰਜਾਬੀ‎
+ગુજરાતી‎
+ଓଡ଼ିଆ‎
+தமிழ்‎
+తెలుగు‎
+ಕನ್ನಡ‎
+മലയാളം‎
+සිංහල‎
+ไทย‎
+ລາວ‎
+မြန်မာ‎
+ქართული‎
+አማርኛ‎
+ខ្មែរ‎
+中文（简体）‎
+中文（繁體）‎
+中文（香港）‎
+日本語‎
+한국어‎
+English‎
+Enable Dark Mode
+Send feedback on...
+This help content & information
+General Help Center experience
+Search
+Clear search
+Close search
+Google apps
+Main menu
+9028958429071189458
+true
+Search Help Center
+false
+true
+true
+true
+true
+true
+59
+false
+false
+false
+false
+false
