@@ -1,0 +1,81 @@
+# Gói giao việc dựng — "Who is he?" (thần tinh tú Đồng Dương)
+
+| | |
+| :--- | :--- |
+| Video | AMN-8, video thử 01; kịch bản [S-2](S2_facts-and-script.md) bản 0.5 (owner duyệt, D-018, D-020) |
+| Giao ngày | Owner điền khi gửi; hạn nhận bản đầu: owner thỏa thuận với người dựng |
+| Giá | 100.000 đồng cho video tới 3 phút ([D-021](../../../../Decisions/D-021_outsource-video-editing.md)); số lần sửa đã gồm: owner thỏa thuận, e.g. 1 lần |
+| Trạng thái | Chưa gửi: chờ file giọng (S-2 §3a, §4) |
+
+Cách gửi: owner gửi người dựng file này (xuất PDF hoặc gửi nguyên văn) cùng các file ở §2. Người dựng không cần đọc tài liệu nào khác của dự án.
+
+## 1. Việc cần làm
+Dựng một video dọc khoảng 100–117 giây, tiếng Anh, kể về một bức tượng Chăm thế kỷ 9 (tượng thần tinh tú từ Phật viện Đồng Dương, nay ở bảo tàng Cleveland, Mỹ). Video đăng lên YouTube Shorts, TikTok và Facebook Reels. Giọng điềm tĩnh, tôn trọng, kiểu phim tài liệu bảo tàng; không giật gân, không hiệu ứng ồn ào. Hình là ảnh tĩnh, làm sống bằng phóng to, lia chậm, chia đôi màn hình và chữ.
+
+## 2. Giao cho người dựng
+| File | Là gì | Giấy phép, ghi nguồn |
+| :--- | :--- | :--- |
+| File giọng (MP3 hoặc WAV, owner gửi khi tạo xong) | Lời đọc toàn bài, theo thứ tự cảnh SC-1 đến SC-9 | Giọng AI của dự án (ElevenLabs) |
+| `images/1935.147_print.jpg` | Ảnh tượng, dùng cho phần lớn video | CC0 (The Cleveland Museum of Art); không cần ghi trên hình |
+| `images/parmentier-1918-fig167-dong-duong-I-central-tower.jpg`, `images/parmentier-1918-fig2-dong-duong-enclosure-walls.jpg` | Ảnh di tích năm 1918, dùng ở SC-5 | Miền công cộng; **bắt buộc** ghi dòng nhỏ "Photo: H. Parmentier, 1918" ở góc dưới khi ảnh hiện |
+| Font Be Vietnam Pro (Bold, Regular), tải miễn phí ở Google Fonts | Chữ trên màn hình và phụ đề | SIL Open Font License |
+| Bản đồ một đoạn bờ biển miền Trung Việt Nam, đường kẻ Paris → Cleveland | Người dựng tự vẽ đơn giản (đường nét, chấm, chữ) | Không dùng bản đồ tải trên mạng; **không vẽ đường biên quốc gia** |
+
+## 3. Bảng cảnh
+Lời đọc đã có sẵn trong file giọng; người dựng khớp hình theo từng câu (a, b, c). Giây là ước tính, chỉnh theo file giọng thật.
+
+<!-- Generated from the script's section 2 by .github/scripts/editor_brief.py; do not edit by hand. -->
+<!-- BEGIN SHOTS -->
+| Cảnh | Giây (ước tính) | Lời đọc (tiếng Anh, từ file giọng) | Hình và chữ trên màn hình |
+| :--- | :--- | :--- | :--- |
+| SC-1 Câu mở | 0–10 | Who is he? In 1935, a museum in Ohio bought him. Writing in its bulletin that year, Howard Hollis called him the god Shiva. | a) `1935.147_print.jpg` toàn thân, chữ "WHO IS HE?"; phóng chậm vào mặt. b) Chữ "1935: SHIVA" |
+| SC-2 Hai cách đọc | 10–15 | Today, the same museum's record says he is someone else. Same stone. Two readings. | Màn chia đôi cùng ảnh tượng: trái "1935", phải "TODAY"; cắt nhanh |
+| SC-3 Con dao | 15–30 | 1935 saw a god holding the usual knife. Today's record reads that short dagger, the moustache and the furrowed brow as signs of a fierce protector: one of nine planets guarding a Buddhist temple from misfortune. | a) Cận con dao (tay trái của tượng, bên phải ảnh), chữ "1935: A GOD'S KNIFE" / "TODAY: A PROTECTOR'S DAGGER". b) Lia lên ria và lông mày. c) Toàn thân, chữ "ONE OF NINE PLANETS" |
+| SC-4 Mặt ở bệ | 30–44 | On his throne, 1935 saw "the head of a fantastic monster." Today's record calls the face in front of his pedestal a face of glory, spitting out jewels: plenty, for everyone who came to pray. | Cận tấm phù điêu ở giữa bệ; chữ "1935: A FANTASTIC MONSTER", rồi "TODAY: FACE OF GLORY"; phóng chậm vào miệng |
+| SC-5 Đồng Dương | 44–64 | That temple was Đồng Dương, in central Vietnam, founded in 875 under a king of Champa, Indravarman the Second. Archaeologists excavated the site in 1901 and 1902. After more than a thousand years of weather and war, what's left is mostly foundations, part of one tower wall, and its sculptures. | a) Câu 1: Fig. 167 tháp chính Đồng Dương I, lia chậm từ chân lên đỉnh; chữ "ĐỒNG DƯƠNG · 875". b) Câu 2: Fig. 2 tường bao, chữ "EXCAVATED 1901–1902". Trên cả hai ảnh, góc dưới: "Photo: H. Parmentier, 1918". c) Câu 3: bản đồ vẽ tay một đoạn bờ biển miền Trung (không vẽ đường biên quốc gia), chấm Đà Nẵng và Đồng Dương; chữ "TODAY: FOUNDATIONS, ONE WALL". Không đặt ảnh 1918 dưới câu 3: ảnh chụp lúc tháp còn đứng, sẽ trái với lời |
+| SC-6 Nguồn gốc | 64–70 | The museum's record names no owner before a Paris dealer, Paul Mallon, who sold him in 1935. | Đường kẻ Paris → Cleveland trên nền tối, chữ "1935: PAUL MALLON, PARIS → CLEVELAND"; không vẽ đoạn từ Việt Nam; đường kẻ chạy |
+| SC-7 Câu trích 1935 | 70–88 | Hollis wrote that his features fit "an uncultivated and slightly barbarous mind." He meant the Cham people who carved him. That tells us about 1935, not about the Cham. Today, a Cham clan's ancestral hall in Đồng Dương keeps the temple's founding inscription. | a) Mặt tượng mờ phía sau; câu trích hiện bằng chữ kèm "HOWARD HOLLIS, 1935". b) Câu trích gạch dần. c) Cùng khung bản đồ ở SC-5, chấm Đồng Dương, chữ "A CHAM CLAN TODAY" |
+| SC-8 Bài học | 88–104 | So here's the lesson. What a museum writes about an object is not the object. It's someone's reading of it, written in a certain year, with that year's blind spots. When you read one, ask: who wrote it, and when? | Khung một tấm nhãn trống đặt cạnh tượng; chữ "WHO WROTE IT?" rồi "WHEN?" hiện từng dòng |
+| SC-9 Kết | 104–109 | And which of the nine planets is he? Even the museum's record doesn't say. | Mặt tượng, lùi chậm ra toàn thân; chín chấm nhỏ, một chấm có dấu "?"; chữ "WHICH PLANET?" |
+<!-- END SHOTS -->
+
+## 4. Thông số
+- Khung dọc 1080×1920, e.g. 30 khung hình mỗi giây; xuất MP4 (H.264, âm thanh AAC). Tên file: `amn8-01-dong-duong-planetary-deity-v1.mp4` (bản sửa: `-v2`, `-v3`).
+- Phụ đề tiếng Anh gắn cứng suốt video, tối đa hai dòng, chữ trắng có bóng mờ, e.g. cỡ 54 px, khoảng y 1100–1260.
+- Chữ tiêu đề từng cảnh (như "WHO IS HE?"): e.g. 90 px, Bold, nửa trên khung (khoảng y 300–500).
+- Vùng an toàn: giữ chữ và mặt tượng ngoài e.g. 240 px trên, 660 px dưới, 120 px mỗi bên (giao diện TikTok và Reels che các phần này).
+- Âm thanh: chỉ giọng đọc, chuẩn hóa e.g. khoảng −14 LUFS.
+- Không có logo, watermark hay đoạn kết của phần mềm dựng.
+
+## 5. Không được làm
+- Không thêm nhạc, hiệu ứng âm thanh, video hay ảnh kho (stock), mẫu (template) có logo, sticker, hay ảnh và video tạo bằng AI. Chỉ dùng file ở §2 và hình người dựng tự vẽ đơn giản.
+- Không chỉnh ảnh làm sai hình tượng hay di tích (không vẽ thêm, không tô màu lại ảnh 1918).
+- Không đổi lời đọc, không cắt câu. Thấy câu nào sai hoặc không khớp hình thì báo owner.
+- Không đăng, không chia sẻ, không dùng lại video hay các file này cho việc khác.
+
+## 6. Giao lại
+- File video cuối (MP4 theo §4), một file dùng chung cho ba nền tảng.
+- File dự án của phần mềm dựng, kèm thư mục tài nguyên.
+- File phụ đề SRT, nếu phần mềm xuất được.
+
+## 7. Quyền
+Khi owner trả tiền, quyền với video đã dựng thuộc về owner. Người dựng không dùng lại, không đăng video. Khi giao, người dựng xác nhận bằng một câu: không thêm tài nguyên nào ngoài §2.
+
+## 8. Nghiệm thu (owner hoặc trợ lý kiểm trước khi trả tiền)
+| # | Kiểm | Theo |
+| :-: | :--- | :--- |
+| 1 | Dài trên 60 và dưới 180 giây | PB-4 |
+| 2 | Đủ 9 cảnh, đúng thứ tự, hình khớp lời từng câu (a, b, c) | PB-1, PB-6 |
+| 3 | Chữ trên màn hình đúng từng chữ như bảng cảnh, có dấu ở "ĐỒNG DƯƠNG", không lỗi chính tả | PB-17, PB-2 |
+| 4 | Dòng "Photo: H. Parmentier, 1918" hiện khi ảnh 1918 hiện | PB-12, D-020 |
+| 5 | Ở SC-5 câu 3 (những gì còn lại hôm nay) là bản đồ, không phải ảnh 1918 | PB-2 |
+| 6 | Không nhạc, hiệu ứng, ảnh kho, ảnh AI, logo, watermark | PB-7, PB-10, PB-12 |
+| 7 | Bản đồ không vẽ đường biên quốc gia | S-2 §7 |
+| 8 | Chữ và mặt tượng không bị giao diện che khi xem trước trong ứng dụng TikTok và YouTube | PB-19 |
+| 9 | File 1080×1920, MP4, đúng tên; có file dự án | PB-10 |
+| 10 | Người dựng xác nhận không thêm tài nguyên ngoài §2 | PB-18, R-19 |
+
+Đạt cả 10 mục thì trả tiền. Mục nào không đạt thì ghi lại và gửi người dựng sửa trong số lần sửa đã thỏa thuận.
+
+## 9. Ghi lại sau khi nhận
+Ghi vào [Results](Results.md) §1: giờ owner gửi gói và kiểm bản dựng, thời gian chờ (giờ đồng hồ, không tính vào giờ của owner), số lần sửa, giá đã trả. Không ghi tên, số điện thoại hay tài khoản ngân hàng của người dựng vào repo.

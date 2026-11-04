@@ -46,6 +46,7 @@ Trạng thái: Met, Partly, Not yet, Waiting.
 | PB-17 | Giọng AI đọc đúng tên riêng (Đồng Dương, Champa, Cham, Indravarman); chỉ dùng thẻ giọng đã chấp nhận | R-8, R-15, KPI-2 | S-2 §3, §4; owner nghe từng tên ở S-3; công cụ kiểm thẻ | Partly: IPA và thẻ có; chờ nghe |
 | PB-18 | Mọi tài nguyên (ảnh, bản đồ, font, giọng, trích dẫn, nhạc) có một dòng nguồn và giấy phép | C1, C7, DS-1 | S-2 §7 | Met: owner duyệt font (D-018); sổ quyền S-2 §7 |
 | PB-19 | Chữ và mặt tượng nằm trong vùng an toàn của giao diện từng nền tảng; phụ đề đọc được | KPI-1, KPI-2, C5 e, C5 f | S-2 §5; owner xem trước trong ứng dụng | Not yet: kiểm ở S-3 |
+| PB-20 | Khâu dựng thuê ngoài theo một gói giao việc bằng văn bản; người dựng chỉ dùng tài nguyên trong gói; nghiệm thu đủ 10 mục trước khi trả tiền | R-19, C1, C7, AC3 (D-021) | [Editor-Brief](Editor-Brief.md) §8 | Not yet: chờ file giọng |
 
 ## 2. Coverage of known items
 | Item | Covered by |
@@ -60,6 +61,7 @@ Trạng thái: Met, Partly, Not yet, Waiting.
 | R-15, DS-7 | PB-8, PB-17 |
 | R-16 | PB-9 |
 | R-18 | PB-13 |
+| R-19 | PB-20 |
 | DS-1 | PB-11, PB-12, PB-18 |
 | DS-2 | Đo bằng KPI-1 đến KPI-3 của video này (góc Việt Nam) |
 | DS-4, DS-10 | Không áp cho một video: độ lớn loạt thử, Plan |

@@ -10,7 +10,7 @@ Trang theo dõi cho owner (tự sinh từ các sổ): [Docs/Status.md](Status.md
 | Waiting for the owner | Bảng [§1a](#1a-waiting-for-the-owner) |
 | Done | PRO-001 (2026-10-29); solo owner (2026-11-02); Clarify duyệt lại 2.x (D-012, 2026-11-04); Gate 2 của AMN-8 (2026-11-04); PRO-002 chấp thuận (D-015). Lịch sử AMN-1 (Gate 2 ngày 2026-11-02, bỏ ngày 2026-11-03): mục §3 |
 | Biggest risk | R-17: video bị coi là nội dung tái sử dụng hoặc rập khuôn (mọi ngách; AMN-8 là R-14); R-13: Shorts chỉ chia tiền khi giữ 10 triệu lượt xem mỗi 90 ngày ([Approach §7](Project-Management/Initiation-phase/Approach.md#7-risk-register)) |
-| Next | (1) De-risk của AMN-8 ([EPIC-006](../Tasks/epics/EPIC-006_derisk-museum-object-stories/README.md), D-017): S-1 xong (A11 Holds); kịch bản video thử 01 owner đã duyệt (D-018); tiếp: owner chọn tên kênh, tạo tài khoản, rồi tạo giọng và dựng bằng Premiere Pro (D-019) trước khi đăng; (2) Discover mỏng của AMN-9 (EPIC-005 R5) sau De-risk của AMN-8 |
+| Next | (1) De-risk của AMN-8 ([EPIC-006](../Tasks/epics/EPIC-006_derisk-museum-object-stories/README.md), D-017): S-1 xong (A11 Holds); kịch bản video thử 01 owner đã duyệt (D-018); tiếp: owner chọn tên kênh, tạo tài khoản, rồi tạo giọng và giao dựng thuê ngoài (D-021) trước khi đăng; (2) Discover mỏng của AMN-9 (EPIC-005 R5) sau De-risk của AMN-8 |
 
 ### 1a. Waiting for the owner
 | Việc | Phương án | Khuyến nghị | Hỏi ngày |
@@ -60,6 +60,7 @@ Trang theo dõi cho owner (tự sinh từ các sổ): [Docs/Status.md](Status.md
 | [Brief video thử 01 AMN-8](Niches/AMN-8_Museum-Object-Stories/Videos/dong-duong-planetary-deity-2026/Pilot-Brief.md) | 3 De-risk (AMN-8, EPIC-006B) | 0.3 Draft |
 | [S-2 AMN-8: dữ kiện và kịch bản video thử 01](Niches/AMN-8_Museum-Object-Stories/Videos/dong-duong-planetary-deity-2026/S2_facts-and-script.md) | 3 De-risk (AMN-8, EPIC-006B) | 0.4: owner duyệt (D-018) |
 | [Kết quả video thử 01 AMN-8](Niches/AMN-8_Museum-Object-Stories/Videos/dong-duong-planetary-deity-2026/Results.md) | 3 De-risk (AMN-8, EPIC-006D, E) | Draft: chờ số đo của owner |
+| [Gói giao việc dựng video thử 01 AMN-8](Niches/AMN-8_Museum-Object-Stories/Videos/dong-duong-planetary-deity-2026/Editor-Brief.md) | 3 De-risk (AMN-8, EPIC-006D) | Chưa gửi: chờ file giọng |
 | [AMN-5 Vietnamese Legends for Sleep](Niches/AMN-5_Vietnamese-Legends-for-Sleep/Niche.md) | 2 Discover | 0.1 Ứng viên 1 |
 | [AMN-6 Asia Through Old Travelogues](Niches/AMN-6_Asia-Through-Old-Travelogues/Niche.md) | 2 Discover | 0.1 Ứng viên 2, chờ |
 | [AMN-7 Vietnam War for Sleep](Niches/AMN-7_Vietnam-War-for-Sleep/Niche.md) | 2 Discover | 0.1 Mới sàng lọc |
@@ -104,6 +105,7 @@ Trang theo dõi cho owner (tự sinh từ các sổ): [Docs/Status.md](Status.md
 | 2026-11-04 | Kịch bản video thử 01 của AMN-8 (S-2 bản 4), font Be Vietnam Pro, Q-009 ([D-018](Decisions/D-018_pilot01-script-font-and-q009.md)) | The owner | *"duyệt hết"* (chat, 2026-11-04) |
 | 2026-11-04 | Phần mềm dựng: Adobe Premiere Pro ([D-019](Decisions/D-019_editing-software-premiere-pro.md)) | The owner | *"Dựng bằng adobe-premiere-pro, tui có sẵn"* (chat, 2026-11-04) |
 | 2026-11-04 | Dùng ảnh di tích Đồng Dương trong sách Parmentier 1918 ([D-020](Decisions/D-020_use-public-domain-parmentier-1918-photos.md)) | The owner | *"ok. cập nhận lại Kịch bản: lời và hình nhé"* (chat, 2026-11-04) |
+| 2026-11-04 | Thuê người dựng 100.000 đồng cho video tới 3 phút ([D-021](Decisions/D-021_outsource-video-editing.md)); khoản chi do owner quyết | The owner | *"phần edit tui quyết định thuê người làm tui, 3 phút 100k vnd"* (chat, 2026-11-04) |
 | 2026-11-04 | AMN-8 vào De-risk trước, AMN-9 sau ([D-017](Decisions/D-017_amn8-derisk-first-amn9-later.md)) | The owner | *"lamf xong AMN-8 rui lam AMN-9 sau"* (chat, 2026-11-04) |
 Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nhất của owner (Clarify C7).
 
@@ -128,7 +130,8 @@ Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nh�
 | D-016 | Owner chọn theo khuyến nghị của hàng chờ: bộ kiểm tra mở rộng, giả định của ngách nằm ở tài liệu ngách, Q-016 (a), giữ O1 và AC1 tới Plan, AMN-5 và AMN-7 tạm dừng — [chi tiết](Decisions/D-016_owner-queue-follow-recommendations.md) | Q-016, R-13, O1, AC1, C3, C7 | Accepted | 2026-11-04 |
 | D-017 | AMN-8 vào De-risk trước; Discover của AMN-9 sau khi AMN-8 xong De-risk (mức C, owner quyết) — [chi tiết](Decisions/D-017_amn8-derisk-first-amn9-later.md) | G1, O5, AC6, D-013 | Accepted | 2026-11-04 |
 | D-018 | Video thử 01 của AMN-8: duyệt kịch bản, font; Q-009: không lộ mặt, khai báo giọng AI trong mô tả — [chi tiết](Decisions/D-018_pilot01-script-font-and-q009.md) | Gate 3, Q-009, C5 d, C7 | Accepted | 2026-11-04 |
-| D-019 | Dựng video thử của AMN-8 bằng Adobe Premiere Pro (owner có sẵn) — [chi tiết](Decisions/D-019_editing-software-premiere-pro.md) | Gate 3, G4, C2 | Accepted | 2026-11-04 |
+| D-019 | Dựng video thử của AMN-8 bằng Adobe Premiere Pro (owner có sẵn) — [chi tiết](Decisions/D-019_editing-software-premiere-pro.md) | Gate 3, G4, C2 | Superseded by D-021 (dựng thuê ngoài; Premiere là dự phòng) | 2026-11-04 |
+| D-021 | Thuê người dựng video, 100.000 đồng cho một video tới 3 phút — [chi tiết](Decisions/D-021_outsource-video-editing.md) | Gate 3, C2, C3, AC3, R-19 | Accepted | 2026-11-04 |
 | D-020 | Dùng ảnh di tích Đồng Dương trong sách Parmentier 1918 (miền công cộng) cho video thử của AMN-8 — [chi tiết](Decisions/D-020_use-public-domain-parmentier-1918-photos.md) | Gate 3, C1, C7 | Accepted | 2026-11-04 |
 
 ## 5. Open-question register
@@ -353,6 +356,7 @@ Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. R
 | SRC-174 | Luật Sở hữu trí tuệ 50/2005/QH11, Điều 27 (bản trên caselaw.vn) — https://caselaw.vn/van-ban-phap-luat/115977-luat-so-huu-tri-tue-so-50-2005-qh11-ngay-29-11-2005-cua-quoc-hoi : tác phẩm nhiếp ảnh bảo hộ có thời hạn tính từ lần công bố đầu; quyền nhân thân vô thời hạn; điều này sửa đổi năm 2009 | Văn bản luật (bản đăng lại) | Kiểm tra 2026-11-04; [bản lưu](Evidence/SRC-174.txt) |
 | SRC-175 | Owner trong chat: *"ko càn hình khác sao? thần tinh tú Đồng Dương, có nhắc đến cái chùa gì đó, mình k cần sao"* | The owner | 2026-11-04 |
 | SRC-176 | Owner trong chat: *"ok. cập nhận lại Kịch bản: lời và hình nhé"* | The owner | 2026-11-04 |
+| SRC-177 | Owner trong chat: *"ê phần edit tui quyết định thuê người làm tui, 3 phút 100k vnd, nên hay cập nhật plan dự án cho tôi, và đánh giá xem cần phải quy trình templete như nòa"* | The owner | 2026-11-04 |
 | SRC-74 | Podcastor, "How to Start a True Crime YouTube Channel" — https://podcastor.ai/blog/how-to-start-a-true-crime-youtube-channel | Hướng dẫn của công ty bán công cụ (Assumption) | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-74.txt); nguồn an toàn hơn và cảnh báo AP, Reuters |
 
 ## 8. Case studies (Hồ sơ tình huống thực chiến)

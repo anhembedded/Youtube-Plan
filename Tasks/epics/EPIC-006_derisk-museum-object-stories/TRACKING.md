@@ -19,7 +19,7 @@ gantt
     EPIC-006A S-1 danh sách hiện vật     :done, a, 2026-11-04, 1d
     EPIC-006B S-2 kịch bản video thử     :done, b, 2026-11-04, 1d
     EPIC-006C Owner Q-009 và tài khoản   :active, c, 2026-11-04, 3d
-    EPIC-006D S-3 dựng và đo giờ         :d, after b, 2d
+    EPIC-006D S-3 giọng, dựng thuê, nghiệm thu :d, after c, 4d
     EPIC-006E S-4 đăng và đọc số liệu    :e, after d, 7d
     EPIC-006F Kết luận Gate 3            :f, after e, 1d
     EPIC-006G Discover tên kênh          :done, g, 2026-11-04, 1d
@@ -57,6 +57,7 @@ gantt
 | 2026-11-04 | EPIC-006G | Done: đề xuất Objects of Asia, dự phòng Read the Object; tài khoản riêng cho ngách. Owner chọn dựng bằng Premiere Pro (D-019). |
 | 2026-11-04 | EPIC-006H | Done: đề xuất ảnh đại diện tượng gấu thời Hán (CC0), ảnh bìa nháp. |
 | 2026-11-04 | EPIC-006I | Done: thông số YouTube Studio (nước cư trú Vietnam, not made for kids, không bật lồng tiếng tự động, mặc định Private, mô tả mẫu). |
+| 2026-11-04 | EPIC-006D | Owner thuê người dựng 100.000 đồng mỗi video (D-021); thêm gói giao việc Editor-Brief và 10 mục nghiệm thu; R-19. |
 
 ---
 

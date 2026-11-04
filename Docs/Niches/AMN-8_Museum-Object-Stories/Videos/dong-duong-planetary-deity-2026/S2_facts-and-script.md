@@ -174,9 +174,10 @@ So here's the lesson. What a museum writes about an object is not the object. It
 | Giọng đọc | ElevenLabs Starter, giọng Adam | Điều khoản gói (SRC-27, D-006) | 2026-11-02 |
 | Câu trích 1935 (một câu ngắn) | Bài của Howard Hollis (SRC-150) | Trích ngắn để bình luận; không dùng ảnh trang bản tin | 2026-11-04 |
 | Nhạc, hiệu ứng | Không dùng (§6) | — | — |
+| Bản dựng của người dựng thuê ngoài | Theo [Editor-Brief](Editor-Brief.md) (D-021) | Quyền với video thuộc owner khi trả tiền; người dựng không thêm tài nguyên ngoài gói | — |
 
 ## 8. Xuất file và đăng
-- **Phần mềm dựng:** Adobe Premiere Pro ([D-019](../../../../Decisions/D-019_editing-software-premiere-pro.md)). Sequence dọc 1080×1920; cài font Be Vietnam Pro vào máy trước khi mở Premiere để chữ hiện đúng dấu.
+- **Dựng:** thuê người dựng theo [Editor-Brief](Editor-Brief.md) ([D-021](../../../../Decisions/D-021_outsource-video-editing.md)); owner tự dựng bằng Premiere Pro là phương án dự phòng (D-019). Sequence dọc 1080×1920; cài font Be Vietnam Pro vào máy trước khi mở Premiere để chữ hiện đúng dấu.
 - **Xuất:** một file dọc 1080×1920, e.g. 30 khung hình mỗi giây, MP4 (H.264, âm thanh AAC; thông số thông dụng, chưa đối chiếu trang chính thức: `TODO → De-risk phase`), không logo hay watermark; tên file `amn8-01-dong-duong-planetary-deity-v1.mp4` (PB-10).
 - **Bìa:** khung SC-1, mặt tượng với chữ "WHO IS HE?".
 - **Tiêu đề (YouTube Shorts, nháp):** "A museum called him Shiva in 1935. Today it says something else." Khớp SC-1, SC-2 (PB-10).

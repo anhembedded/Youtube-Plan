@@ -65,7 +65,7 @@ Ngưỡng chính thức đặt từ số đo nền của video thử và loạt 
 | KPI-4 | Chia sẻ và lưu trên 1.000 lượt xem | Nội dung có đáng giữ hoặc gửi người khác không | e.g. ≥ 10 |
 | KPI-5 | Độ đều: tỷ lệ video của loạt đạt KPI-1 và KPI-2 | Kết quả do ngách hay do một video may | e.g. ≥ 60% |
 | KPI-6 | Khớp giữa nền tảng: KPI-1 và KPI-2 đạt trên nhiều nền tảng | Tín hiệu là của ngách, không của một thuật toán | e.g. 2 trên 3 |
-| KPI-7 | Giờ làm mỗi video | Làm đều được trong 14 giờ một tuần (C3) không | e.g. ≤ 3 giờ |
+| KPI-7 | Giờ làm mỗi video của owner; khâu thuê ngoài ghi thêm chi phí, thời gian chờ và số lần sửa | Làm đều được trong 14 giờ một tuần (C3) và trong ngân sách (C2) không | e.g. ≤ 3 giờ |
 | KPI-8 | Đà tới ngưỡng YouTube: lượt xem Shorts 90 ngày và sub so với ngưỡng (SRC-3) | Bao lâu tới đồng tiền đầu tiên | Chỉ dự báo |
 
 Đồng tiền đầu tiên không dùng làm bằng chứng sớm: ở Việt Nam nó đến sau ngưỡng YouTube nên chậm, và một khoản nhỏ từ affiliate hay quà LIVE không cho biết ngách có lặp lại được hay không.

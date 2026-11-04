@@ -23,7 +23,9 @@ Dòng đầu đổi thành `**Status:** Published` khi video đã đăng (trang 
 | Tạo tài khoản | | | | |
 | Tạo giọng (S-2 §4) | | | | Số lần tạo lại: |
 | Tải ảnh, font | | | | |
-| Dựng (S-2 §2, §5) | | | | Phần mềm: Adobe Premiere Pro (D-019) |
+| Gửi gói giao việc cho người dựng (Editor-Brief) | | | | |
+| Chờ người dựng (giờ đồng hồ, không tính vào giờ owner) | | | | Không cộng vào Tổng |
+| Kiểm bản dựng theo Editor-Brief §8, góp ý | | | | Số lần sửa: |
 | Xem trước vùng an toàn trên ứng dụng | | | | |
 | Đăng ba nền tảng | | | | |
 | **Tổng** | | | | |
@@ -44,6 +46,7 @@ Dòng đầu đổi thành `**Status:** Published` khi video đã đăng (trang 
 | Credit sau khi tạo | |
 | Thời lượng file giọng (giây) | |
 | Tên riêng đọc sai, đã tạo lại | |
+| Giá dựng đã trả (D-021) | |
 | Chi phí khác (nếu có) | |
 
 ## 3. Số liệu sau e.g. 7 ngày (KPI-1 đến KPI-4)
