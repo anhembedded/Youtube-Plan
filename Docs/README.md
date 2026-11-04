@@ -10,7 +10,7 @@ Trang theo dõi cho owner (tự sinh từ các sổ): [Docs/Status.md](Status.md
 | Waiting for the owner | Bảng [§1a](#1a-waiting-for-the-owner) |
 | Done | PRO-001 (2026-10-29); solo owner (2026-11-02); Clarify duyệt lại 2.x (D-012, 2026-11-04); Gate 2 của AMN-8 (2026-11-04); PRO-002 chấp thuận (D-015). Lịch sử AMN-1 (Gate 2 ngày 2026-11-02, bỏ ngày 2026-11-03): mục §3 |
 | Biggest risk | R-17: video bị coi là nội dung tái sử dụng hoặc rập khuôn (mọi ngách; AMN-8 là R-14); R-13: Shorts chỉ chia tiền khi giữ 10 triệu lượt xem mỗi 90 ngày ([Approach §7](Project-Management/Initiation-phase/Approach.md#7-risk-register)) |
-| Next | (1) De-risk của AMN-8 ([EPIC-006](../Tasks/epics/EPIC-006_derisk-museum-object-stories/README.md), D-017): danh sách hiện vật và kịch bản video thử; Q-009 trước khi đăng; (2) Discover mỏng của AMN-9 (EPIC-005 R5) sau De-risk của AMN-8 |
+| Next | (1) De-risk của AMN-8 ([EPIC-006](../Tasks/epics/EPIC-006_derisk-museum-object-stories/README.md), D-017): S-1 xong (A11 Holds), tiếp theo kịch bản video thử (EPIC-006B); Q-009 trước khi đăng; (2) Discover mỏng của AMN-9 (EPIC-005 R5) sau De-risk của AMN-8 |
 
 ### 1a. Waiting for the owner
 | Việc | Phương án | Khuyến nghị | Hỏi ngày |
@@ -52,6 +52,7 @@ Trang theo dõi cho owner (tự sinh từ các sổ): [Docs/Status.md](Status.md
 | [Sàng lọc 4 hướng ngách mới](Project-Management/Initiation-phase/Discover/Research/Niche-Screening-2026-11.md) | 2 Discover | 0.1 Phật giáo, kiểm chứng tin, dữ liệu tự đo, mạng Trung Quốc; thứ tự đề xuất |
 | [Discover AMN-5 truyện cổ Việt Nam để ngủ](Niches/AMN-5_Vietnamese-Legends-for-Sleep/Research/Discover.md) | 2 Discover (EPIC-003) | 0.1 Độ phủ 20 truyện, mảng video để ngủ |
 | [Discover AMN-8 hiện vật bảo tàng](Niches/AMN-8_Museum-Object-Stories/Research/Discover.md) | 2 Discover (AMN-8, EPIC-004) | 1.4 Gate 2 đã duyệt (2026-11-04) |
+| [S-1 AMN-8: danh sách 20 hiện vật](Niches/AMN-8_Museum-Object-Stories/Research/S1_object-shortlist.md) | 3 De-risk (AMN-8, EPIC-006A) | Done (2026-11-04): A11 Holds |
 | [AMN-5 Vietnamese Legends for Sleep](Niches/AMN-5_Vietnamese-Legends-for-Sleep/Niche.md) | 2 Discover | 0.1 Ứng viên 1 |
 | [AMN-6 Asia Through Old Travelogues](Niches/AMN-6_Asia-Through-Old-Travelogues/Niche.md) | 2 Discover | 0.1 Ứng viên 2, chờ |
 | [AMN-7 Vietnam War for Sleep](Niches/AMN-7_Vietnam-War-for-Sleep/Niche.md) | 2 Discover | 0.1 Mới sàng lọc |
@@ -156,7 +157,7 @@ Nhật ký toàn bộ giả định của dự án. Chi tiết nằm trong tài 
 | A8 | Một video dọc tự làm đăng cùng lúc lên TikTok, YouTube Shorts và Facebook Reels không bị giảm phân phối hoặc bị coi là không nguyên bản, và mỗi nền tảng thêm không quá e.g. 15 phút công | [Clarify §5.2](Project-Management/Initiation-phase/Clarify/Clarify.md#52-assumptions) | Chính sách đã đọc (C5 e, f; SRC-121, SRC-122): đăng file sạch, không logo nền tảng khác; De-risk: đo giờ và phân phối trên video thử | Open |
 | A9 | Tín hiệu khán giả của video ngắn (KPI-1 đến KPI-6) dự báo được việc kênh YouTube đạt ngưỡng kiếm tiền; một video ngắn làm được trong e.g. 3 giờ | [Clarify §5.2](Project-Management/Initiation-phase/Clarify/Clarify.md#52-assumptions) | De-risk: KPI-7 của video thử; giai đoạn 1: so KPI-1 đến KPI-6 với KPI-8 | Open |
 | A10 | (AMN-8) Video dùng ảnh CC0 của bảo tàng với lời kể tổng hợp không bị coi là nội dung tái sử dụng | [Discover AMN-8 §8b](Niches/AMN-8_Museum-Object-Stories/Research/Discover.md) | Video thử kiểm theo C5 b; xét duyệt Partner Program | Open |
-| A11 | (AMN-8) Đủ hiện vật châu Á có ảnh CC0, nguồn gốc không tranh chấp, đa dạng, cho một loạt thử | [Discover AMN-8 §8b](Niches/AMN-8_Museum-Object-Stories/Research/Discover.md) | Danh sách 20 hiện vật kèm giấy phép trước video thử | Open |
+| A11 | (AMN-8) Đủ hiện vật châu Á có ảnh CC0, nguồn gốc không tranh chấp, đa dạng, cho một loạt thử | [Discover AMN-8 §8b](Niches/AMN-8_Museum-Object-Stories/Research/Discover.md) | Danh sách 20 hiện vật kèm giấy phép trước video thử | **Holds 2026-11-04** ([AMN-8 S-1](Niches/AMN-8_Museum-Object-Stories/Research/S1_object-shortlist.md), SRC-149); mạch Việt Nam mỏng (AMN-8 DS-10) |
 | A12 | (AMN-8) Người xem video ngắn về hiện vật châu Á theo dõi kênh đủ để tiến tới ngưỡng YouTube | [Discover AMN-8 §8b](Niches/AMN-8_Museum-Object-Stories/Research/Discover.md) | KPI-3, KPI-8 của video thử | Open |
 
 ## 7. Source register
@@ -310,6 +311,8 @@ Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. R
 | SRC-145 | Owner trong chat: *"duyệt PRO-002, discover mỏng, cho kiểm độc lập"* | The owner | 2026-11-04 |
 | SRC-146 | Owner trong chat: *"lafm theo de xuat cua ban"* (trả lời hàng chờ §1a) | The owner | 2026-11-04 |
 | SRC-147 | Owner trong chat: *"R2, R4 go, lamf xong AMN-8 rui lam AMN-9 sau"* | The owner | 2026-11-04 |
+| SRC-148 | Allen Memorial Art Museum (Oberlin College), "Archaeological Material & Ancient Art Provenance" — https://amam.oberlin.edu/art/provenance-research/archaeological-material-ancient-art-provenance : theo Công ước UNESCO 1970, bảo tàng chỉ mua đồ khảo cổ khi có giấy tờ cho thấy nó ở ngoài nước gốc trước 17/11/1970 hoặc được xuất khẩu hợp pháp sau ngày đó | Chính sách bảo tàng | Kiểm tra 2026-11-04; [bản lưu](Evidence/SRC-148.txt) |
+| SRC-149 | Cleveland Museum of Art Open Access API — https://openaccess-api.clevelandart.org/api/artworks/ (`cc0=1`, `has_image=1`, theo tên sáu nước): 413 hiện vật; 4 có tên người buôn bị nêu; bản ghi giấy phép và nguồn gốc của 20 hiện vật trong AMN-8 S-1 | Số đo của trợ lý | Đo 2026-11-04; [bản lưu](Evidence/SRC-149.txt) |
 | SRC-74 | Podcastor, "How to Start a True Crime YouTube Channel" — https://podcastor.ai/blog/how-to-start-a-true-crime-youtube-channel | Hướng dẫn của công ty bán công cụ (Assumption) | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-74.txt); nguồn an toàn hơn và cảnh báo AP, Reuters |
 
 ## 8. Case studies (Hồ sơ tình huống thực chiến)

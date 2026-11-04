@@ -11,7 +11,7 @@ Nguồn: [Docs/README.md §1a](README.md#1a-waiting-for-the-owner).
 
 ## 2. Khoảng cách tới video thử đầu tiên
 Chưa có video thử nào được đăng.
-- Epic De-risk trên bảng: [EPIC-006](../Tasks/epics/EPIC-006_derisk-museum-object-stories/README.md) (🟡 Mới mở)
+- Epic De-risk trên bảng: [EPIC-006](../Tasks/epics/EPIC-006_derisk-museum-object-stories/README.md) (🟡 In progress (A xong))
 - Việc chờ owner: 1 (§1).
 
 ## 3. Ngách
@@ -25,7 +25,7 @@ Nguồn: [Sổ ngách](Niches/README.md).
 | [AMN-5_Vietnamese-Legends-for-Sleep](Niches/AMN-5_Vietnamese-Legends-for-Sleep/Niche.md) | Truyền thuyết và truyện cổ Việt Nam kể cho người lớn nghe trước khi ngủ | [EPIC-003](../Tasks/epics/EPIC-003_discover-vietnamese-legends-sleep/README.md) | Tạm dừng (giới hạn hai ngách, PRO-002) |
 | [AMN-6_Asia-Through-Old-Travelogues](Niches/AMN-6_Asia-Through-Old-Travelogues/Niche.md) | Việt Nam và Trung Hoa qua du ký cổ | Chưa tạo | Tạm dừng (giới hạn hai ngách; AMN-5 cũng tạm dừng, D-016) |
 | [AMN-7_Vietnam-War-for-Sleep](Niches/AMN-7_Vietnam-War-for-Sleep/Niche.md) | Chiến tranh Việt Nam kể chậm để nghe trước khi ngủ | Chưa tạo | Tạm dừng (D-016) |
-| [AMN-8_Museum-Object-Stories](Niches/AMN-8_Museum-Object-Stories/Niche.md) | Câu chuyện một hiện vật bảo tàng (N2) | [EPIC-004](../Tasks/epics/EPIC-004_discover-museum-object-stories/README.md), [EPIC-006](../Tasks/epics/EPIC-006_derisk-museum-object-stories/README.md) | **Ứng viên làm video thử** ([D-013](Decisions/D-013_pilot-candidates-n2-and-tp7.md)); Gate 2 đã duyệt (2026-11-04); vào De-risk trước (D-017) |
+| [AMN-8_Museum-Object-Stories](Niches/AMN-8_Museum-Object-Stories/Niche.md) | Câu chuyện một hiện vật bảo tàng (N2) | [EPIC-004](../Tasks/epics/EPIC-004_discover-museum-object-stories/README.md), [EPIC-006](../Tasks/epics/EPIC-006_derisk-museum-object-stories/README.md) | **Ứng viên làm video thử** ([D-013](Decisions/D-013_pilot-candidates-n2-and-tp7.md)); Gate 2 đã duyệt (2026-11-04); De-risk: S-1 xong, A11 Holds ([S-1](Niches/AMN-8_Museum-Object-Stories/Research/S1_object-shortlist.md)) |
 | [AMN-9_Jobs-Before-and-After-AI](Niches/AMN-9_Jobs-Before-and-After-AI/Niche.md) | Nghề trước và sau AI (TP-7) | Chưa tạo | **Ứng viên làm video thử** ([D-013](Decisions/D-013_pilot-candidates-n2-and-tp7.md)); Discover sau khi AMN-8 xong De-risk (D-017) |
 | (chưa có thư mục) | AMN-3 Oriental Rules Horror, Zhihu Drama, MN-1, MN-2, MN-3 | — | Đã chấm thấp hơn hoặc bị bác ở [Discover §2.6](Project-Management/Initiation-phase/Discover/Discover.md) |
 | (chưa có thư mục) | Ngách dự phòng kiểu "án Châu Á" (DS-14) | — | Chưa đủ bằng chứng; xem DS-14 trong Discover |
@@ -66,4 +66,4 @@ Nguồn: [Bảng công việc](../Tasks/README.md).
 | [EPIC-003](../Tasks/epics/EPIC-003_discover-vietnamese-legends-sleep/README.md) | Discover ngách Truyền thuyết và truyện cổ Việt Nam để nghe trước khi ngủ (AMN-5) | ⏸️ Tạm dừng: giới hạn hai ngách cùng làm (PRO-002), ưu tiên AMN-8, AMN-9 (D-013) | Owner quyết có mở lại không |
 | [EPIC-004](../Tasks/epics/EPIC-004_discover-museum-object-stories/README.md) | Discover ngách Câu chuyện một hiện vật bảo tàng (AMN-8) | ✅ Discover xong; Gate 2 đã duyệt (2026-11-04) | De-risk ở EPIC-006 (D-017) |
 | [EPIC-005](../Tasks/epics/EPIC-005_project-operating-system/README.md) | Hệ vận hành dự án (PRO-002) | 🟡 R0 đến R4 xong | R5 chạy thử trên Discover AMN-9, sau De-risk AMN-8 (D-017) |
-| [EPIC-006](../Tasks/epics/EPIC-006_derisk-museum-object-stories/README.md) | De-risk AMN-8: video thử đầu tiên | 🟡 Mới mở | EPIC-006A: danh sách 20 hiện vật; owner: Q-009 và tài khoản |
+| [EPIC-006](../Tasks/epics/EPIC-006_derisk-museum-object-stories/README.md) | De-risk AMN-8: video thử đầu tiên | 🟡 In progress (A xong) | EPIC-006B: kịch bản video thử; owner: Q-009 và tài khoản |

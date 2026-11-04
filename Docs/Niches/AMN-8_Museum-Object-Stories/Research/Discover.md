@@ -2,7 +2,7 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 1.3 (2026-11-04): chuyển từ thư mục epic sang thư mục ngách; thêm đối chiếu Clarify (§8) và rủi ro R-14 đến R-16 (§8a) · 1.2 (2026-11-04): thêm DA-2 đến DA-5 và DA-10 (§4.7 đến §4.11), chấm lại, đề xuất Gate 2 · 1.1 (2026-11-04): đối chiếu với mười mảng bằng chứng DA-1 đến DA-10 (Niche-Criteria §4); thiếu DA-2 đến DA-5, chấm lại các ô chúng nuôi; Gate 2 treo · 1.0: A đến F |
+| Version | 1.4 (2026-11-04): A11 Holds theo S-1, thêm DS-10 · 1.3 (2026-11-04): chuyển từ thư mục epic sang thư mục ngách; thêm đối chiếu Clarify (§8) và rủi ro R-14 đến R-16 (§8a) · 1.2 (2026-11-04): thêm DA-2 đến DA-5 và DA-10 (§4.7 đến §4.11), chấm lại, đề xuất Gate 2 · 1.1 (2026-11-04): đối chiếu với mười mảng bằng chứng DA-1 đến DA-10 (Niche-Criteria §4); thiếu DA-2 đến DA-5, chấm lại các ô chúng nuôi; Gate 2 treo · 1.0: A đến F |
 | Status | **Gate 2 đã duyệt** (owner, 2026-11-04): vào De-risk với góc SL-02; vào De-risk trước AMN-9 ([D-017](../../../Decisions/D-017_amn8-derisk-first-amn9-later.md)); ảnh CC0 cho phép (D-014) |
 | Inputs | [Sàng lọc §2.7](../../../Project-Management/Initiation-phase/Discover/Research/Niche-Screening-2026-11.md) (N2); [Niche.md](../Niche.md); [Niche-Criteria](../../../Project-Management/Initiation-phase/Discover/Frameworks/Niche-Criteria.md); số đo 2026-11-04 |
 | Next step | De-risk ([EPIC-006](../../../../Tasks/epics/EPIC-006_derisk-museum-object-stories/README.md)) |
@@ -205,6 +205,7 @@ Hiện vật là hài cốt người hoặc vật thờ còn đang thờ có th�
 | DS-7 | Hiện vật Khmer, Champa có thể có nguồn gốc tranh chấp (The Met trả 16 tượng năm 2023) | Kiểm nguồn gốc từng hiện vật; "hành trình của hiện vật" là góc kể có thể dùng | SRC-135 |
 | DS-8 | Điều kiện chia tiền Shorts từ 2027-02-01: phát hiện cấp dự án, ghi một chỗ ở [Discover DS-22](../../../Project-Management/Initiation-phase/Discover/Discover.md) | R-13 | SRC-139 |
 | DS-9 | Nhóm gốc Việt ở Mỹ khoảng 2,15 triệu; người gốc Á dùng TikTok, Instagram nhiều hơn | Có nhóm khán giả bản sắc cho mạch Việt Nam; mức quan tâm thật chưa đo | SRC-133, SRC-134 |
+| DS-10 | (De-risk, S-1) Ở Cleveland chỉ 2 hiện vật Việt Nam không phải tượng Phật có nguồn gốc ghi chép trước 1970; tượng Champa và gốm thời Lê vào sau 1970 không ghi chủ cũ | A11 Holds cho loạt châu Á, nhưng mạch Việt Nam (CR-31, CR-33) cần bảo tàng khác; R-15 | SRC-149 |
 
 ## 8. Đối chiếu Clarify
 Theo [Niche-Criteria §5](../../../Project-Management/Initiation-phase/Discover/Frameworks/Niche-Criteria.md); mã ở [Clarify](../../../Project-Management/Initiation-phase/Clarify/Clarify.md).
@@ -233,22 +234,22 @@ Theo [Niche-Criteria §5](../../../Project-Management/Initiation-phase/Discover/
 | C8 | Tiền chỉ từ YouTube (Platforms-and-Monetization) | Đã trả lời |
 | A6 | Khán giả muốn bài học: chưa có bằng chứng riêng cho ngách | Giữ Open |
 | A8, A9 | Không có thông tin riêng của ngách | Giữ Open, đo ở De-risk |
-| A10 đến A12 (mới) | Giả định rủi ro nhất của ngách, ở §8b | Open |
+| A10 đến A12 (mới) | Giả định rủi ro nhất của ngách, ở §8b | A11 Holds (S-1); A10, A12 Open |
 
 ## 8b. Giả định rủi ro nhất (bổ sung 2026-11-04 theo điều kiện Gate 2 mới, D-015)
 Xếp theo Impact × Uncertainty ([Approach §5](../../../Project-Management/Initiation-phase/Approach.md#5-gates-and-exit-criteria)); mỗi mảng có thể giết ngách có ít nhất một giả định.
 
-| A | Giả định | Kiểm bằng |
-| :--- | :--- | :--- |
-| A10 | (Chính sách, DA-8) Video dùng ảnh CC0 của bảo tàng với lời kể tổng hợp từ nhiều nguồn không bị YouTube coi là nội dung tái sử dụng (C5 b) | Video thử: kiểm theo C5 b trước khi đăng; kết quả xét duyệt Partner Program |
-| A11 | (Nguồn và quyền, DA-6) Đủ hiện vật châu Á có ảnh CC0 hoặc miền công cộng đã đọc giấy phép từng ảnh, nguồn gốc không tranh chấp, đa dạng loại vật, cho e.g. 20 video của một loạt thử | Danh sách 20 hiện vật kèm giấy phép và nguồn gốc, lập trước video thử |
-| A12 | (Mối nối với tiền, A9) Người xem video ngắn về hiện vật châu Á theo dõi kênh đủ để kênh tiến tới ngưỡng YouTube | KPI-3 và KPI-8 của video thử và loạt thử |
+| A | Giả định | Kiểm bằng | Trạng thái |
+| :--- | :--- | :--- | :--- |
+| A10 | (Chính sách, DA-8) Video dùng ảnh CC0 của bảo tàng với lời kể tổng hợp từ nhiều nguồn không bị YouTube coi là nội dung tái sử dụng (C5 b) | Video thử: kiểm theo C5 b trước khi đăng; kết quả xét duyệt Partner Program | Open |
+| A11 | (Nguồn và quyền, DA-6) Đủ hiện vật châu Á có ảnh CC0 hoặc miền công cộng đã đọc giấy phép từng ảnh, nguồn gốc không tranh chấp, đa dạng loại vật, cho e.g. 20 video của một loạt thử | Danh sách 20 hiện vật kèm giấy phép và nguồn gốc, lập trước video thử | **Holds** 2026-11-04: [S-1](S1_object-shortlist.md), SRC-149 |
+| A12 | (Mối nối với tiền, A9) Người xem video ngắn về hiện vật châu Á theo dõi kênh đủ để kênh tiến tới ngưỡng YouTube | KPI-3 và KPI-8 của video thử và loạt thử | Open |
 
 ## 8a. Rủi ro (ghi ở [Approach §7](../../../Project-Management/Initiation-phase/Approach.md#7-risk-register))
 | R | Rủi ro của ngách | Cách xử lý |
 | :--- | :--- | :--- |
 | R-14 | Kể lại thẻ mô tả của bảo tàng trên ảnh tĩnh bị coi là nội dung tái sử dụng, không kiếm tiền được | Tổng hợp ít nhất hai nguồn, có góc riêng; hình có chuyển động (§4.4); A10 |
-| R-15 | Kể một hiện vật có nguồn gốc tranh chấp như chuyện bình thường làm mất uy tín | Kiểm nguồn gốc từng hiện vật trước khi chọn (§4.8) |
+| R-15 | Kể một hiện vật có nguồn gốc tranh chấp như chuyện bình thường làm mất uy tín | Kiểm nguồn gốc từng hiện vật trước khi chọn (§4.8); quy tắc đã áp ở [S-1](S1_object-shortlist.md) |
 | R-16 | Cùng một khuôn cho mọi video làm người xem nhờn, phân phối giảm | Đổi dạng câu chuyện; đo KPI-1, KPI-2 theo thứ tự video (§4.11) |
 | R-13 | (cả dự án) Shorts chỉ chia tiền khi giữ 10 triệu lượt xem mỗi 90 ngày | Owner quyết đường kiếm tiền |
 

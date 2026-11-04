@@ -1,0 +1,115 @@
+SRC-149: Cleveland Museum of Art Open Access API, https://openaccess-api.clevelandart.org/api/artworks/ (cc0=1, has_image=1), queried 2026-11-04.
+Query by keyword, 25 per page: Vietnam 15, Cambodia 76, Thailand 31, Korea 100, Japan 100, China 100 records; 413 unique.
+Provenance text naming Latchford, Kapoor, Art of the Past, Nancy Wiener, Doris Wiener or Subhash: 4 records (excluded).
+Below: the 20 selected records, fields copied from the API (share_license_status, provenance, url, image).
+
+== 114975 | 1935.147 | Enthroned planetary deity | 850–75 | Central Vietnam (Champa), Quang Nam province, Dong Duong monastery | type Sculpture
+   licence: CC0 | url: https://clevelandart.org/art/1935.147 | image: https://openaccess-cdn.clevelandart.org/1935.147/1935.147_web.jpg
+   prov: ?–1935 :: (Paul Mallon [1884–1975], Paris, France and New York, NY, sold to the Cleveland Museum of Art)
+   prov: 1935– :: The Cleveland Museum of Art, Cleveland, OH
+   did_you_know: Sanskrit dedicatory inscriptions show that the temple and monastery complex at Dong Duong founded in 875.
+== 160455 | 1998.285 | Covered Jar | 1500s–1600s | Vietnam | type Ceramic
+   licence: CC0 | url: https://clevelandart.org/art/1998.285 | image: https://openaccess-cdn.clevelandart.org/1998.285/1998.285_web.jpg
+   prov: ?–1950 :: (Bangkok Flea Market, Bangkok, Thailand, sold to Gordon K. Mott)
+   prov: 1950–1998 :: Gordon K. Mott [1914–1998], Lakewood, OH, bequest to the Cleveland Museum of Art
+   prov: 1998– :: The Cleveland Museum of Art, Cleveland, OH
+   did_you_know: 
+== 117826 | 1938.433 | Frieze with Apsaras | late 1100s | Cambodia, Angkor, the Bayon, Reign of Jayavarman VII, late 12th-early 13th Century | type Sculpture
+   licence: CC0 | url: https://clevelandart.org/art/1938.433 | image: https://openaccess-cdn.clevelandart.org/1938.433/1938.433_web.jpg
+   prov:  :: Robert Ochsé, France
+   prov: ?–1938 :: (Mrs. Paul [Marguerite] Mallon [d. 1977], Paris and New York, sold to the Cleveland Museum of Art)
+   prov: 1938– :: The Cleveland Museum of Art
+   did_you_know: 
+== 143463 | 1967.37 | Lintel with Garuda | 875–925 | Cambodia | type Sculpture
+   licence: CC0 | url: https://clevelandart.org/art/1967.37 | image: https://openaccess-cdn.clevelandart.org/1967.37/1967.37_web.jpg
+   prov: ?–1967 :: (Robert Rousset [1901–1982], New York, NY, sold to the Cleveland Museum of Art)
+   prov: 1967– :: The Cleveland Museum of Art, Cleveland, OH
+   did_you_know: In the foliage below the Garuda are two tiny female figures, the one on the left badly damaged.
+== 143167 | 1967.146 | Rakshasa | 925–950 | Cambodia | type Sculpture
+   licence: CC0 | url: https://clevelandart.org/art/1967.146 | image: https://openaccess-cdn.clevelandart.org/1967.146/1967.146_web.jpg
+   prov: ?–1967 :: (Robert Rousset [1901–1982], New York, NY, sold to the Cleveland Museum of Art)
+   prov: 1967– :: The Cleveland Museum of Art, Cleveland, OH
+   did_you_know: This sturdy demon has bulging eyes and windblown hair, suggesting Rakshasa was more than a static guardian figure.
+== 98669 | 1918.365 | Ta'khe | 1800s | Cambodia | type Musical Instrument
+   licence: CC0 | url: https://clevelandart.org/art/1918.365 | image: https://openaccess-cdn.clevelandart.org/1918.365/1918.365_web.jpg
+   prov: ?–1918 :: Ralph King [1855–1926], Cleveland Heights, OH, given to the Cleveland Museum of Art
+   prov: 1918– :: The Cleveland Museum of Art, Cleveland, OH
+   did_you_know: 
+== 98884 | 1918.552 | Bridal Robe (Hwarot) | late 1800s | Korea, Joseon dynasty (1392–1910) | type Garment
+   licence: CC0 | url: https://clevelandart.org/art/1918.552 | image: https://openaccess-cdn.clevelandart.org/1918.552/1918.552_web.jpg
+   prov: ?–1918 :: (Worcester R. Warner [1846–1929], Cleveland, OH, sold to the Cleveland Museum of Art)
+   prov: 1918– :: The Cleveland Museum of Art, Cleveland, OH
+   did_you_know: This bride's robe is made of densely embroidered silk, but its collar and sleeves are covered in thick paper.
+== 98798 | 1918.472 | Prunus Vase with Inlaid Lotus and Reed Design | 1300s | Korea, Goryeo dynasty (918–1392) | type Ceramic
+   licence: CC0 | url: https://clevelandart.org/art/1918.472 | image: https://openaccess-cdn.clevelandart.org/1918.472/1918.472_web.jpg
+   prov:  :: Purchased by Langdon Warner [1881–1955] in Korea for the Worcester Warner Collection
+   prov: ?–1918 :: John L. Severance [1863–1936], Cleveland, OH, given to the Cleveland Museum of Art
+   prov: 1918– :: The Cleveland Museum of Art, Cleveland, OH
+   did_you_know: Prunus vases are often believed to contain a branch of plum blossoms, but recent research reveals that these lidded vases were also used to contain cooking liquid such as sesame oil.
+== 98853 | 1918.529 | A Pair of Chopsticks | 918–1392 | Korea, Goryeo dynasty (918–1392) | type Metalwork
+   licence: CC0 | url: https://clevelandart.org/art/1918.529 | image: https://openaccess-cdn.clevelandart.org/1918.529/1918.529_web.jpg
+   prov:  :: acquired by Langdon Warner in Korea.
+   did_you_know: In contrast to the Chinese and Japanese, Koreans still prefer metal chopsticks (stainless steel and brass) to wooden ones.
+== 172781 | 1915.215 | Nine-Dragon Falls | late 1800s | Korea, Joseon dynasty (1392–1910) | type Painting
+   licence: CC0 | url: https://clevelandart.org/art/1915.215 | image: https://openaccess-cdn.clevelandart.org/1915.215/1915.215_web.jpg
+   prov: ?–1915 :: (Jean Lawson, New York, NY, sold to the John Huntington Art and Polytechnic Trust as gift for the Cleveland Museum of Art)
+   prov: 1915– :: The Cleveland Museum of Art, Cleveland, OH
+   did_you_know: The Nine-Dragon Falls, the main subject of this painting, is about 240 feet (74 meters) high.
+== 136311 | 1960.193 | Arrival of the "Southern Barbarians" | c. 1600 | Japan, Momoyama period (1573–1615) | type Painting
+   licence: CC0 | url: https://clevelandart.org/art/1960.193 | image: https://openaccess-cdn.clevelandart.org/1960.193/1960.193_web.jpg
+   prov:  :: Ogiware Yasunosuke
+   prov:  :: Nagami Takutaro 永見 徳太郎 [1890–1950], Nagasaki, Japan
+   prov: ?–1960 :: (Mayuyama and Company, Tokyo, Japan, sold to the Cleveland Museum of Art)
+   prov: 1960– :: The Cleveland Museum of Art, Cleveland, OH
+   did_you_know: Europeans were called "Southern Barbarians" because their ships arrived in Japan from the south.
+== 126730 | 1949.158 | Gigaku Mask of Young Persian Boy (Taikōji) | 710–94 | Japan, Nara period (710–94) | type Sculpture
+   licence: CC0 | url: https://clevelandart.org/art/1949.158 | image: https://openaccess-cdn.clevelandart.org/1949.158/1949.158_web.jpg
+   prov: ?–1949 :: (Hollis & Company, Cleveland, OH, and New York, NY, sold to the Cleveland Museum of Art)
+   prov: 1949– :: The Cleveland Museum of Art, Cleveland, OH
+   did_you_know: This is the mask for one of two sons who accompany a widower in ancient dance theater.
+== 111654 | 1930.189 | South Wind, Clear Sky, from Thirty-Six Views of Mount Fuji | early 1830s | Japan, Edo period (1615–1868) | type Print
+   licence: CC0 | url: https://clevelandart.org/art/1930.189 | image: https://openaccess-cdn.clevelandart.org/1930.189/1930.189_web.jpg
+   prov:  :: (Yamanaka & Co., New York, NY, sold to Edward L. Whittemore)
+   prov: ?–1930 :: Edward L. Whittemore [1862–1930], Cleveland, OH, bequest to the Cleveland Museum of Art
+   prov: 1930– :: The Cleveland Museum of Art, Cleveland, OH
+   did_you_know: During the printing process, the natural grain of the cherry wood printing block was imprinted onto the paper along with the red-colored dye.
+== 98660 | 1918.359 | Koto (Zither) | early to mid-1800s | Japan, Edo period (1615–1868) | type Musical Instrument
+   licence: CC0 | url: https://clevelandart.org/art/1918.359 | image: https://openaccess-cdn.clevelandart.org/1918.359/1918.359_web.jpg
+   prov: ?–1918 :: Ralph King [1855–1926], Cleveland, OH, given to the Cleveland Museum of Art
+   prov: 1918– :: The Cleveland Museum of Art, Cleveland, OH
+   did_you_know: The koto descended from the guzheng, a Chinese zither first imported to Japan in the seventh century.
+== 135592 | 1959.136 | Dragon and Tiger | c. 1546–56 | Japan, Muromachi period (1392–1573) to Momoyama period (1573–1615) | type Painting
+   licence: CC0 | url: https://clevelandart.org/art/1959.136 | image: https://openaccess-cdn.clevelandart.org/1959.136/1959.136_web.jpg
+   prov:  :: H. Mitsui; C. Satomi.
+   prov: ?-1959 :: (Howard Hollis and Co., Cleveland, OH, sold to the Cleveland Museum of Art)
+   prov: 1959- :: The Cleveland Museum of Art, Cleveland, OH, 1959-present
+   did_you_know: This pair of screens is considered the masterpiece of Sesson's body of work, and may have been created for the lord of Odawara in eastern Japan.
+== 157341 | 1994.203 | Mat Weight in the Form of a Bear | 202 BCE–9 CE | China, Western Han dynasty (206 BCE–8 CE) | type Sculpture
+   licence: CC0 | url: https://clevelandart.org/art/1994.203 | image: https://openaccess-cdn.clevelandart.org/1994.203/1994.203_web.jpg
+   prov: ? by 1929–? :: Adolphe Stoclet [1871–1949], Palais Stoclet, Brussels, Belgium, to his daughter Raymonde Feron-Stoclet
+   prov:  :: Mme. Raymonde Feron-Stoclet [1897–1963], Brussels, Belgium, to her son Denis Feron
+   prov: ?–1994 :: Denis Lucien Émile Feron [1928–2015], Hartford, IL, sold to the Cleveland Museum of Art
+   prov: 1994– :: The Cleveland Museum of Art, Cleveland, OH
+   did_you_know: Bear imagery, which symbolized heroic power, was particularly popular during the Han dynasty.
+== 112857 | 1931.450 | Harpist | mid-700s | North China, Tang dynasty (618-907) | type Sculpture
+   licence: CC0 | url: https://clevelandart.org/art/1931.450 | image: https://openaccess-cdn.clevelandart.org/1931.450/1931.450_web.jpg
+   prov: ?–1931 :: (Robert Rousset [1901–1982], New York, NY, sold to the Cleveland Museum of Art)
+   prov: 1931– :: The Cleveland Museum of Art, Cleveland, OH
+   did_you_know: The angular harp, like the one held by this musician, occupied a prominent position in the court orchestras by the mid-eighth century.
+== 132819 | 1955.295 | Horse | late 600s–800 | China, probably Henan province, Tang dynasty (618–907) | type Sculpture
+   licence: CC0 | url: https://clevelandart.org/art/1955.295 | image: https://openaccess-cdn.clevelandart.org/1955.295/1955.295_web.jpg
+   prov:  :: M. Hosokawa, Tokyo, Japan
+   prov: ?–1955 :: (Howard Hollis and Co., Cleveland, OH, sold to Mrs. Dudley S. [Elizabeth Bingham] Blossom [1881–1970] as gift to the Cleveland Museum of Art)
+   prov: 1955– :: The Cleveland Museum of Art, Cleveland, OH
+   did_you_know: Sancai (three-color) glazes in green, amber, and transparent white show the high social status of the tomb’s occupant.
+== 130939 | 1953.628 | Amulet in the Form of a Seated Figure with Bovine Head | c. 4700–2920 BCE | Northeast China, Neolithic period, probably Hongshan culture (4700–2920 BCE) | type Jade
+   licence: CC0 | url: https://clevelandart.org/art/1953.628 | image: https://openaccess-cdn.clevelandart.org/1953.628/1953.628_web.jpg
+   prov:  :: John L. Severance [1863–1936], Cleveland, OH
+   prov: ?–1953 :: Severance A. Millikin [1895–1985], Cleveland, OH, given to the Cleveland Museum of Art
+   prov: 1953– :: The Cleveland Museum of Art, Cleveland, OH
+   did_you_know: CMA daringly acquired this masterpiece without knowing exactly what it was. Only after Chinese archaeologists started excavating similar jades in Northeast China could it be attributed to the Hongshan culture.
+== 125348 | 1947.3 | Crossbow Support | 300–200 BCE | China, Warring States period (475–221 BCE) | type Metalwork
+   licence: CC0 | url: https://clevelandart.org/art/1947.3 | image: https://openaccess-cdn.clevelandart.org/1947.3/1947.3_web.jpg
+   prov: ?–1947 :: (Heeramaneck Galleries, New York, NY, sold to the Cleveland Museum of Art)
+   prov: 1947– :: The Cleveland Museum of Art, Cleveland, OH
+   did_you_know: Both the support for the crossbow and the inlaid silver pattern on the square socket resemble a bird's long neck and head.
