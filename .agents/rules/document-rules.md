@@ -52,6 +52,7 @@ A reader must not need the context of the conversation to understand a document:
 | LEX-1 | Safe narrative lexicon term | Discover, policy compliance | Discover → scripts | — |
 | SRC-1 | Source (the owner's words, a policy page, article, competitor channel, source story) | `Docs/README.md` §7, the only source register | Any phase → every Fact | Re-check date for anything that can change before each gate |
 | F-01 | Sourced fact in a pilot fact table | the De-risk spike file that holds the table, e.g. S-1 §7 | De-risk → scripts | — |
+| SC-1 | Segment of a video script (its voice-over, seconds and facts), shared by the script and the shot list | the video's script file, e.g. `Videos/<topic>-<year>/S2_*.md` §3; cited with the niche and spike (`AMN-8 S-2 SC-7`) | De-risk → shot list, edit, owner feedback | Renumbered never; a removed segment keeps its ID marked removed |
 | S-1 | Spike (a timeboxed experiment) | De-risk, one file each, under the niche's `Videos/` or the project De-risk folder | De-risk → A, R, Plan | Its verdict updates the A and R it names and every D, O, AC that relies on them (rule 7a) |
 | Q-001 | Open question | `Docs/README.md` §5, the only register | Any phase → owner | Closed with its answer and the items it changes |
 | D-001 | Decision record | `Docs/Decisions/` (also for an epic's choices); one global sequence, logged in `Docs/README.md` §4 | Any phase → every later phase | Superseded, never edited; map back to every O, AC, G, C, A, R it touches |

@@ -48,34 +48,34 @@ Viết bằng tiếng Anh để khớp với kịch bản; trích dẫn giữ ng
 Không dùng: F-11 của bản 1 (bỏ); năm bom phá Đồng Dương (SRC-152 là nguồn thứ cấp, ghi 1969, chưa có nguồn thứ hai); câu của bài 1935 rằng Indrapura bị phá năm 982 (nghiên cứu sau đó khác, SRC-152).
 
 ## 3. Kịch bản (tiếng Anh)
-Mỗi câu ghi dữ kiện nó dựa vào. Câu không có F là lời bình của kênh.
+Mỗi đoạn có ID SC-n (dùng chung với §4 và khi góp ý, e.g. "AMN-8 S-2 SC-7") và ghi dữ kiện nó dựa vào. Câu không có F là lời bình của kênh.
 
-| Giây (ước tính) | Lời đọc | F |
-| :--- | :--- | :--- |
-| 0–6 | Who is he? In 1935, a museum in Ohio bought him. Writing in its bulletin that year, Howard Hollis called him the god Shiva. | F-2, F-3 |
-| 6–12 | Today, the same museum's record says he is someone else. Same stone. Two readings. | F-6 |
-| 12–27 | 1935 saw a god holding the usual knife. Today's record reads that short dagger, the moustache and the furrowed brow as signs of a fierce protector: one of nine planets guarding a Buddhist temple from misfortune. | F-3, F-7, F-6, F-8 |
-| 27–39 | On his throne, 1935 saw "the head of a fantastic monster." Today's record calls the face in front of his pedestal a face of glory, spitting out jewels: plenty, for everyone who came to pray. | F-3, F-9 |
-| 39–58 | That temple was Đồng Dương, in central Vietnam, founded in 875 under a king of Champa, Indravarman the Second. Archaeologists excavated the site in 1901 and 1902. After more than a thousand years of weather and war, what's left is mostly foundations, part of one tower wall, and its sculptures. | F-1, F-10, F-12, F-13 |
-| 58–66 | The museum's record names no owner before a Paris dealer, Paul Mallon, who sold him in 1935. | F-2 |
-| 66–84 | Hollis wrote that his features fit "an uncultivated and slightly barbarous mind." He meant the Cham people who carved him. That tells us about 1935, not about the Cham. Today, a Cham clan's ancestral hall in Đồng Dương keeps the temple's founding inscription. | F-5, F-15 |
-| 84–99 | So here's the lesson. What a museum writes about an object is not the object. It's someone's reading of it, written in a certain year, with that year's blind spots. When you read one, ask: who wrote it, and when? | — |
-| 99–106 | And which of the nine planets is he? Even the museum's record doesn't say. | F-6 |
+| ID | Đoạn | Giây (ước tính) | Lời đọc | F |
+| :--- | :--- | :--- | :--- | :--- |
+| SC-1 | Câu mở | 0–6 | Who is he? In 1935, a museum in Ohio bought him. Writing in its bulletin that year, Howard Hollis called him the god Shiva. | F-2, F-3 |
+| SC-2 | Hai cách đọc | 6–12 | Today, the same museum's record says he is someone else. Same stone. Two readings. | F-6 |
+| SC-3 | Con dao | 12–27 | 1935 saw a god holding the usual knife. Today's record reads that short dagger, the moustache and the furrowed brow as signs of a fierce protector: one of nine planets guarding a Buddhist temple from misfortune. | F-3, F-7, F-6, F-8 |
+| SC-4 | Mặt ở bệ | 27–39 | On his throne, 1935 saw "the head of a fantastic monster." Today's record calls the face in front of his pedestal a face of glory, spitting out jewels: plenty, for everyone who came to pray. | F-3, F-9 |
+| SC-5 | Đồng Dương | 39–58 | That temple was Đồng Dương, in central Vietnam, founded in 875 under a king of Champa, Indravarman the Second. Archaeologists excavated the site in 1901 and 1902. After more than a thousand years of weather and war, what's left is mostly foundations, part of one tower wall, and its sculptures. | F-1, F-10, F-12, F-13 |
+| SC-6 | Nguồn gốc | 58–66 | The museum's record names no owner before a Paris dealer, Paul Mallon, who sold him in 1935. | F-2 |
+| SC-7 | Câu trích 1935 | 66–84 | Hollis wrote that his features fit "an uncultivated and slightly barbarous mind." He meant the Cham people who carved him. That tells us about 1935, not about the Cham. Today, a Cham clan's ancestral hall in Đồng Dương keeps the temple's founding inscription. | F-5, F-15 |
+| SC-8 | Bài học | 84–99 | So here's the lesson. What a museum writes about an object is not the object. It's someone's reading of it, written in a certain year, with that year's blind spots. When you read one, ask: who wrote it, and when? | — |
+| SC-9 | Kết | 99–106 | And which of the nine planets is he? Even the museum's record doesn't say. | F-6 |
 
 ## 4. Hình và hướng dẫn dựng
 Tài nguyên: ảnh CC0 của Cleveland ([1935.147](https://clevelandart.org/art/1935.147)); bản ghi CC0 có ba cỡ ảnh (web, print, full TIFF; SRC-149), dùng bản print hoặc full để phóng vào chi tiết. Bản đồ vẽ tay, không dùng ô bản đồ hay dữ liệu bản đồ của bên thứ ba. Chữ trên màn hình. Không ảnh AI, không ảnh di tích, không ảnh trang bản tin 1935 (PB-7, PB-12).
 
-| Giây | Hình | Chuyển động |
-| :--- | :--- | :--- |
-| 0–6 | Toàn thân tượng; chữ "WHO IS HE?", rồi "1935: SHIVA" | Phóng chậm vào mặt |
-| 6–12 | Màn chia đôi: "1935" bên trái, "TODAY" bên phải | Cắt nhanh |
-| 12–27 | Cận con dao, ria, lông mày; dưới mỗi cận, chữ của hai cách đọc | Lia theo từng chi tiết |
-| 27–39 | Cận mặt trên tấm phù điêu trước bệ; chữ "1935: MONSTER" / "TODAY: FACE OF GLORY" | Phóng vào miệng |
-| 39–58 | Bản đồ vẽ tay: Việt Nam, chấm Đồng Dương gần Đà Nẵng; chữ "875", "1901–1902" | Chấm hiện dần |
-| 58–66 | Đường kẻ Paris → Cleveland, chữ "1935: Paul Mallon, Paris"; không vẽ đoạn từ Việt Nam | Đường kẻ chạy |
-| 66–84 | Câu trích hiện bằng chữ, có tên "Howard Hollis, 1935", gạch dần; bản đồ chấm Đồng Dương với chữ "Cham community today" | Chữ mờ dần |
-| 84–99 | Khung một tấm nhãn trống; chữ "WHO WROTE IT? WHEN?" | Chữ hiện từng dòng |
-| 99–106 | Mặt tượng; chín chấm nhỏ, một chấm có dấu "?" | Lùi chậm ra |
+| ID | Giây | Hình | Chuyển động |
+| :--- | :--- | :--- | :--- |
+| SC-1 | 0–6 | Toàn thân tượng; chữ "WHO IS HE?", rồi "1935: SHIVA" | Phóng chậm vào mặt |
+| SC-2 | 6–12 | Màn chia đôi: "1935" bên trái, "TODAY" bên phải | Cắt nhanh |
+| SC-3 | 12–27 | Cận con dao, ria, lông mày; dưới mỗi cận, chữ của hai cách đọc | Lia theo từng chi tiết |
+| SC-4 | 27–39 | Cận mặt trên tấm phù điêu trước bệ; chữ "1935: MONSTER" / "TODAY: FACE OF GLORY" | Phóng vào miệng |
+| SC-5 | 39–58 | Bản đồ vẽ tay: Việt Nam, chấm Đồng Dương gần Đà Nẵng; chữ "875", "1901–1902" | Chấm hiện dần |
+| SC-6 | 58–66 | Đường kẻ Paris → Cleveland, chữ "1935: Paul Mallon, Paris"; không vẽ đoạn từ Việt Nam | Đường kẻ chạy |
+| SC-7 | 66–84 | Câu trích hiện bằng chữ, có tên "Howard Hollis, 1935", gạch dần; bản đồ chấm Đồng Dương với chữ "Cham community today" | Chữ mờ dần |
+| SC-8 | 84–99 | Khung một tấm nhãn trống; chữ "WHO WROTE IT? WHEN?" | Chữ hiện từng dòng |
+| SC-9 | 99–106 | Mặt tượng; chín chấm nhỏ, một chấm có dấu "?" | Lùi chậm ra |
 
 Phụ đề cứng tiếng Anh suốt video. Xuất một file dọc 1080×1920, không logo (PB-10). Owner nghe lại cách giọng AI đọc "Đồng Dương" và "Indravarman" ở S-3.
 

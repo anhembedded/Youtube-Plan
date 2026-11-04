@@ -29,7 +29,7 @@ Trạng thái: Met, Partly, Not yet, Waiting.
 | :--- | :--- | :--- | :--- | :--- |
 | PB-1 | Kịch bản tổng hợp ít nhất hai nguồn ngoài bản ghi hiện tại của bảo tàng, có góc riêng; không câu nào diễn lại thẻ mô tả | R-14, R-17, A10, C5 b, DS-3 | So từng câu với bản ghi (SRC-149) | Partly: bản 3 đặt mỗi chi tiết cạnh cách đọc 1935; YouTube mới kết luận (A10) |
 | PB-2 | Mỗi dữ kiện truy được về một dòng F-n có nguồn; điều chưa chắc ghi là chưa chắc hoặc bỏ | R-8 | Bảng đối chiếu S-2 §2 | Met |
-| PB-3 | Câu mở trong khoảng 2 giây đầu đặt một câu hỏi về vật, và video trả lời đúng câu đó | CR-43, KPI-1, DS-6 (PSY-4) | Đọc câu mở, rồi câu trả lời | Met: "Who is he?" ở giây đầu; trả lời theo bản ghi hiện nay (một thần tinh tú) ở giây 12–27; hành tinh nào thì nói thẳng là bản ghi không nói |
+| PB-3 | Câu mở trong khoảng 2 giây đầu đặt một câu hỏi về vật, và video trả lời đúng câu đó | CR-43, KPI-1, DS-6 (PSY-4) | Đọc câu mở, rồi câu trả lời | Met: "Who is he?" ở giây đầu; trả lời theo bản ghi hiện nay (một thần tinh tú) ở SC-3; hành tinh nào thì nói thẳng là bản ghi không nói |
 | PB-4 | Dài trên 60 và dưới 180 giây; có một chỗ ngoặt ở giữa | KPI-2, C5 e | Đếm chữ (ước tính), rồi đo file giọng ở S-3 | Partly: ước tính 100–115 giây |
 | PB-5 | Có một bài học người xem áp dụng được ngoài video | O4, AC5 | Mục trong checklist | Waiting: owner xem bài học ở S-2 §3 |
 | PB-6 | Hình có chuyển động: phóng vào chi tiết, bản đồ tự vẽ, chữ trên màn hình; không trình chiếu ảnh tĩnh | R-14, C5 b | Danh sách hình theo giây | Partly: mới có danh sách hình; kết luận khi có bản dựng S-3; rủi ro một ảnh ghi ở S-2 §4 |
