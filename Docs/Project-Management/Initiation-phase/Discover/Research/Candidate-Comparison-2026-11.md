@@ -6,7 +6,7 @@
 | | |
 | :--- | :--- |
 | Kết quả | Theo tiêu chí video ngắn (phần 4), thứ tự đổi: **N2 Câu chuyện một hiện vật bảo tàng** và **TP-7 Nghề trước và sau AI** hợp video ngắn nhất (CR-42, CR-43 ✅; CR-44 🟡 chưa đếm). Nhóm 1 cũ (TP-1, AMN-5) vẫn qua cổng nhưng yếu hơn ở video ngắn: AMN-5 được thiết kế là video ngủ dài |
-| Owner | **Chưa chốt ngách** (chat, 2026-11-04). Bảng này là đầu vào, không phải lựa chọn |
+| Owner | **Chưa chốt ngách** (chat, 2026-11-04); chọn N2 và TP-7 làm video thử ([D-013](../../../../Decisions/D-013_pilot-candidates-n2-and-tp7.md)) |
 | Cách đọc | Không cộng điểm. Mỗi ô là mức bằng chứng: ✅ đạt, 🟡 một phần hoặc có rủi ro, ❌ không đạt, ❔ chưa đo. Ô dựa trên số đo thì có nguồn ở tài liệu đánh giá; ô dựa trên nhận định thì ghi ở đó là nhận định. Mọi ô của phần 4 là nhận định |
 | Giới hạn | Chưa ứng viên nào có số đo giờ làm, RPM hay người xem thật. Số liệu thật chỉ có sau video thử ([Chiến lược kiểm chứng](../Frameworks/Validation-Strategy.md)) |
 | Tiếp theo | Owner chọn ứng viên để làm video thử (§3) |

@@ -4,10 +4,10 @@
 | Mục | Nội dung |
 | :--- | :--- |
 | Where we are | Clarify 2.1 duyệt ngày 2026-11-04 theo [D-012](Decisions/D-012_validate-niche-with-short-video-first.md) (kiểm chứng ngách bằng video ngắn trước, tiền từ YouTube, video dài sau); Discover mở lại chọn ngách (D-011); De-risk của AMN-1 tạm dừng |
-| Blocking | Owner chưa chốt ngách (SRC-124); ứng viên đã chấm lại theo tiêu chí video ngắn (CR-42 đến CR-44) |
+| Blocking | Owner duyệt nguồn hình của AMN-8 và AMN-9 trước video thử (tư liệu bên thứ ba hoặc công cụ) |
 | Done | Quy trình làm việc được chấp thuận ([PRO-001](../Tasks/proposal/PRO-001.md), 2026-10-29); Chuyển đổi sang solo owner project (2026-11-02); Gate 1 Charter được owner phê duyệt (2026-11-02); Xác nhận tiêu chí Q-011; Chốt quyết định [D-002](Decisions/D-002_select-amn1-extreme-survival-niche.md) chọn ngách **AMN-1** (2026-11-02); Gate 2 được phê duyệt (2026-11-02); Bản nháp Spikes S-1 đến S-3 (bảng dữ kiện, kịch bản, preset và prompt) — chưa có vật chứng thật; C3 = 14 giờ/tuần (2026-11-02) |
 | Biggest risk | R-1: Bị từ chối bật kiếm tiền do vi phạm Reused Content / Inauthentic Content ([Approach §7](Project-Management/Initiation-phase/Approach.md#7-risk-register)) |
-| Next | (1) Owner chọn 1–2 ứng viên làm video thử ([So sánh ứng viên §3](Project-Management/Initiation-phase/Discover/Research/Candidate-Comparison-2026-11.md)); (2) De-risk: video thử đầu tiên theo [Chiến lược kiểm chứng](Project-Management/Initiation-phase/Discover/Frameworks/Validation-Strategy.md) |
+| Next | (1) Discover gọn cho [AMN-8](Niches/AMN-8_Museum-Object-Stories/Niche.md) và [AMN-9](Niches/AMN-9_Jobs-Before-and-After-AI/Niche.md): kho nguồn, quyền hình, đối thủ video ngắn; (2) owner duyệt nguồn hình; (3) kịch bản video thử đầu tiên mỗi ngách; (4) owner dựng và đo giờ (KPI-7) |
 
 ## 2. Document map
 | Tài liệu | Giai đoạn | Trạng thái |
@@ -76,6 +76,7 @@
 | 2026-11-04 | Đổi hướng: kiểm chứng ngách bằng video ngắn trước, tiền từ YouTube, video dài sau; chiến lược dùng chung mọi ngách ([D-012](Decisions/D-012_validate-niche-with-short-video-first.md)); cho phép viết lại Clarify. Bản 2.0 chưa được duyệt | The owner | *"đây là 1 chiến lượt kiểm chứng, tổng quát, ko nên dính nó vào 1 ngách nào cả"*, *"ok, viết lại Clarify đi"* (chat, 2026-11-04) |
 
 | 2026-11-04 | Duyệt Clarify 2.0 (Gate 1 duyệt lại) và sửa Hiến pháp, `CLAUDE.md` theo D-012 | The owner | *"duyệt, sửa luôn hiến pháp và CLAUDE.md"* (chat, 2026-11-04) |
+| 2026-11-04 | Chọn N2 và TP-7 làm hai ứng viên video thử ([D-013](Decisions/D-013_pilot-candidates-n2-and-tp7.md)); chưa chốt ngách | The owner | *"tui chon 2 ứng viên, N2 và TP-7"* (chat, 2026-11-04) |
 Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nhất của owner (Clarify C7).
 
 ## 4. Decision log
@@ -93,6 +94,7 @@ Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nh�
 | D-010 | Mở lại bước chọn ngách ở phạm vi hẹp: thêm tiêu chí chi phí hình ảnh mỗi video (mức C, owner đề xuất) — [chi tiết](Decisions/D-010_reopen-niche-choice-on-visual-cost.md) | Gate 2, D-002 | Accepted | 2026-11-03 |
 | D-011 | Bỏ AMN-1; chọn ngách mới theo quy trình (mức C, owner quyết) — [chi tiết](Decisions/D-011_drop-amn1-and-reopen-niche-selection.md) | G1, G5, Gate 2 | Accepted | 2026-11-03 |
 | D-012 | Kiểm chứng ngách bằng video ngắn trên nhiều nền tảng trước; kiếm tiền ở YouTube; video dài làm sau khi có tiền (mức C, owner quyết) — [chi tiết](Decisions/D-012_validate-niche-with-short-video-first.md) | P5, O1, O5, G3, G6, G8, AC6 | Accepted | 2026-11-04 |
+| D-013 | Làm video thử cho hai ứng viên N2 (AMN-8) và TP-7 (AMN-9); chưa chốt ngách (mức C, owner quyết) — [chi tiết](Decisions/D-013_pilot-candidates-n2-and-tp7.md) | G1, O5 | Accepted | 2026-11-04 |
 
 ## 5. Open-question register
 Câu trả lời được lấy trực tiếp từ owner trong chat ngày 2026-10-29 và 2026-11-02.
@@ -260,6 +262,7 @@ Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. R
 | SRC-122 | Meta for Creators, "Combating unoriginal content" (2025-07-14) — https://creators.facebook.com/blog/combating-unoriginal-content/ : tài khoản dùng lại nội dung người khác nhiều lần mất kiếm tiền và bị giảm phân phối; tránh watermark bên thứ ba và nội dung lộ rõ là tái chế từ app khác; tránh video quá ngắn ít giá trị; được đăng cùng nội dung lên các Page của mình | Chính sách nền tảng | Kiểm tra 2026-11-04; [bản lưu](Evidence/SRC-122.txt) |
 | SRC-123 | Meta Newsroom, "Our approach to labeling AI-generated content and manipulated media" (2024, cập nhật 2024-07-01 và 2024-09-12) — https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/ : nhãn "AI info" khi phát hiện tín hiệu AI chuẩn ngành hoặc người đăng tự khai báo | Chính sách nền tảng | Kiểm tra 2026-11-04; [bản lưu](Evidence/SRC-123.txt) |
 | SRC-124 | Owner trong chat: *"làm tiếp đi. nhưng xem như tui chưa chốt ngách nhé"* | The owner | 2026-11-04 |
+| SRC-125 | Owner trong chat: *"tui chon 2 ứng viên, N2 và TP-7 sau đó sẽ làm gì nào?"* | The owner | 2026-11-04 |
 | SRC-74 | Podcastor, "How to Start a True Crime YouTube Channel" — https://podcastor.ai/blog/how-to-start-a-true-crime-youtube-channel | Hướng dẫn của công ty bán công cụ (Assumption) | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-74.txt); nguồn an toàn hơn và cảnh báo AP, Reuters |
 
 ## 8. Case studies (Hồ sơ tình huống thực chiến)
