@@ -92,3 +92,35 @@ Tượng gấu và bình mai đạt quy tắc nguồn gốc của S-1: tượng 
 
 ## Sources
 SRC-127, SRC-149, SRC-154, SRC-159. Kích thước TikTok và Facebook: trang bên thứ ba (e.g. socialsizes.io, linearity.io), không dùng làm Fact.
+
+## 7. Prompt cho công cụ thiết kế (owner dùng Claude Design, 2026-11-04)
+Owner gửi kèm ba file: `Channel-Art/avatar-B-bear.jpg`, ảnh gốc bản print của hiện vật ([1994.203 print](https://openaccess-cdn.clevelandart.org/1994.203/1994.203_print.jpg)) và font Be Vietnam Pro (Google Fonts). Kết quả quay về thư mục `Channel-Art/`, rồi kiểm lại theo CR-1 đến CR-6 trước khi tải lên.
+
+```text
+Design the channel art for a short-video channel called "Objects of Asia".
+
+About the channel
+- Vertical videos (1-2 minutes) in English, each telling the story of one Asian museum object: what it is, who made it, how people have read it over time.
+- Tone: calm, curious, respectful, museum-quality. Not sensational: no "mystery", "cursed", "hidden", no horror or clickbait styling.
+- Audience: English-speaking viewers who like history and art, including the Asian and Vietnamese diaspora.
+
+Main image (use ONLY the attached photo, do not generate or redraw the object)
+- Gilt-bronze mat weight in the form of a bear, China, Western Han dynasty (202 BCE-9 CE). Photo: The Cleveland Museum of Art, Open Access, CC0, object 1994.203.
+- You may crop, mask the background, adjust light and colour, and place it on a new background. Do not change the object's shape, add details, or create an AI version of it.
+- Do not use any museum name, museum logo or anything that suggests the channel is official or endorsed by a museum.
+
+Typography
+- Font: Be Vietnam Pro only (attached; Google Fonts, SIL Open Font License). Bold for the channel name, Regular for the tagline.
+- Channel name: OBJECTS OF ASIA. Tagline: One object. Its story.
+
+Colours
+- Built from the object: gilt gold and bronze, with warm stone grey or deep celadon green as the background. High contrast, readable on phone screens, works in dark and light mode.
+
+Deliverables
+1. Profile picture, 800x800 px, PNG: the bear only, centred, filling most of the circle (it is shown as a circle at 98 px on YouTube and smaller in comments). No text. It must still be recognisable at 40 px; show me a preview at 98 px and 40 px.
+2. YouTube banner, 2560x1440 px, JPG under 6 MB: channel name and tagline, plus the bear. All text and the bear's head must sit inside the central safe area of 1235x338 px (the only part shown on phones). The area outside it may only hold background. Show me a preview with the safe area outlined.
+3. Facebook Page cover, 1640x624 px, from the same design; keep text in the centre.
+4. Two or three variations of the profile picture (e.g. different background colour or crop) so I can choose.
+
+Do not add: stock photos, other objects, AI-generated figures, maps, watermarks, social media icons, or any text other than the name and tagline.
+```
