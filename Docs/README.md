@@ -4,15 +4,15 @@
 | Mục | Nội dung |
 | :--- | :--- |
 | Where we are | Clarify 2.1 duyệt ngày 2026-11-04 theo [D-012](Decisions/D-012_validate-niche-with-short-video-first.md) (kiểm chứng ngách bằng video ngắn trước, tiền từ YouTube, video dài sau); Discover mở lại chọn ngách (D-011); De-risk của AMN-1 tạm dừng |
-| Blocking | Owner chọn ngách (G1), sau khi ứng viên được chấm lại theo tiêu chí video ngắn |
+| Blocking | Owner chưa chốt ngách (SRC-124); ứng viên đã chấm lại theo tiêu chí video ngắn (CR-42 đến CR-44) |
 | Done | Quy trình làm việc được chấp thuận ([PRO-001](../Tasks/proposal/PRO-001.md), 2026-10-29); Chuyển đổi sang solo owner project (2026-11-02); Gate 1 Charter được owner phê duyệt (2026-11-02); Xác nhận tiêu chí Q-011; Chốt quyết định [D-002](Decisions/D-002_select-amn1-extreme-survival-niche.md) chọn ngách **AMN-1** (2026-11-02); Gate 2 được phê duyệt (2026-11-02); Bản nháp Spikes S-1 đến S-3 (bảng dữ kiện, kịch bản, preset và prompt) — chưa có vật chứng thật; C3 = 14 giờ/tuần (2026-11-02) |
 | Biggest risk | R-1: Bị từ chối bật kiếm tiền do vi phạm Reused Content / Inauthentic Content ([Approach §7](Project-Management/Initiation-phase/Approach.md#7-risk-register)) |
-| Next | (1) Thêm tiêu chí video ngắn vào Niche-Criteria và chấm lại ứng viên; (2) đọc chính sách AI và nguyên bản của TikTok, Meta (G8); (3) De-risk: video thử đầu tiên theo [Chiến lược kiểm chứng](Project-Management/Initiation-phase/Discover/Frameworks/Validation-Strategy.md) |
+| Next | (1) Owner chọn 1–2 ứng viên làm video thử ([So sánh ứng viên §3](Project-Management/Initiation-phase/Discover/Research/Candidate-Comparison-2026-11.md)); (2) De-risk: video thử đầu tiên theo [Chiến lược kiểm chứng](Project-Management/Initiation-phase/Discover/Frameworks/Validation-Strategy.md) |
 
 ## 2. Document map
 | Tài liệu | Giai đoạn | Trạng thái |
 | :--- | :--- | :--- |
-| [Clarify](Project-Management/Initiation-phase/Clarify/Clarify.md) | 1 Clarify | 2.1 Approved (2026-11-04, D-012) |
+| [Clarify](Project-Management/Initiation-phase/Clarify/Clarify.md) | 1 Clarify | 2.2 Approved 2.1 (2026-11-04, D-012); 2.2 chỉ cập nhật C5 |
 | [Approach](Project-Management/Initiation-phase/Approach.md) | 1 Clarify | 0.6 Baseline |
 | [Stakeholders](Project-Management/Stakeholders.md) | 1 Clarify | Draft |
 | [Vocabulary](VOCABULARY/README.md) | All | Draft |
@@ -128,7 +128,7 @@ Nhật ký toàn bộ giả định của dự án. Chi tiết nằm trong tài 
 | A5 | Channel mới ngách AMN-1 có thể đạt ngưỡng điều kiện bật kiếm tiền (từ 2027-02-01: 8.000 watch hours hoặc 20M Shorts views) nhờ thời lượng 15–20 phút/video và tỷ lệ giữ chân cao | [Clarify §5.2](Project-Management/Initiation-phase/Clarify/Clarify.md#52-assumptions) | Nắm rõ các ngưỡng (SRC-3, SRC-4) & benchmark đối thủ (SRC-24); số liệu thực tế từ pilot và tăng trưởng kênh | Retired (2026-11-04): gắn với AMN-1 đã bỏ (D-011), rút khỏi Clarify 2.0 |
 | A6 | Khán giả muốn rút ra bài học áp dụng được (MV-4) ngoài việc thỏa mãn tò mò, và điều này tăng thời gian xem hoặc khả năng quay lại | [Clarify §5.2](Project-Management/Initiation-phase/Clarify/Clarify.md#52-assumptions) | Đọc bình luận và biểu đồ giữ chân của video thử (SRC-56) | Open |
 | A7 | Vị trí các điểm trên tuyến suy ra từ ảnh bản đồ tuyến (SRC-53) với giả định bắc ở trên và xuất phát tại điểm gốc thôn Long Loan; sai số khoảng 2 km | [Clarify §5.2](Project-Management/Initiation-phase/Clarify/Clarify.md#52-assumptions) | Bay tới điểm trong Earth Studio và kiểm địa hình (CP2 thấp ở mép sông, CP3 cao trên sườn) và độ cao mặt đất; chi tiết ở [Clip-Spec §2](Niches/AMN-1_Extreme-Survival/Videos/baiyin-2021/Clip-Spec.md) | Retired (2026-11-04): gắn với AMN-1 đã bỏ (D-011), rút khỏi Clarify 2.0 |
-| A8 | Một video dọc tự làm đăng cùng lúc lên TikTok, YouTube Shorts và Facebook Reels không bị giảm phân phối hoặc bị coi là không nguyên bản, và mỗi nền tảng thêm không quá e.g. 15 phút công | [Clarify §5.2](Project-Management/Initiation-phase/Clarify/Clarify.md#52-assumptions) | Discover: chính sách từng nền tảng (C5 e, f); De-risk: đo trên video thử | Open |
+| A8 | Một video dọc tự làm đăng cùng lúc lên TikTok, YouTube Shorts và Facebook Reels không bị giảm phân phối hoặc bị coi là không nguyên bản, và mỗi nền tảng thêm không quá e.g. 15 phút công | [Clarify §5.2](Project-Management/Initiation-phase/Clarify/Clarify.md#52-assumptions) | Chính sách đã đọc (C5 e, f; SRC-121, SRC-122): đăng file sạch, không logo nền tảng khác; De-risk: đo giờ và phân phối trên video thử | Open |
 | A9 | Tín hiệu khán giả của video ngắn (KPI-1 đến KPI-6) dự báo được việc kênh YouTube đạt ngưỡng kiếm tiền; một video ngắn làm được trong e.g. 3 giờ | [Clarify §5.2](Project-Management/Initiation-phase/Clarify/Clarify.md#52-assumptions) | De-risk: KPI-7 của video thử; giai đoạn 1: so KPI-1 đến KPI-6 với KPI-8 | Open |
 
 ## 7. Source register
@@ -254,6 +254,11 @@ Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. R
 | SRC-117 | Multilogin, "Facebook Content Monetization" (blog) — https://multilogin.com/blog/facebook-content-monetization/ | Blog bên thứ ba, chưa kiểm chứng | Kiểm tra 2026-11-04; [bản lưu](Evidence/SRC-117.txt) |
 | SRC-118 | ShortSync, "Snapchat Spotlight Monetization 2026" (blog) — https://www.shortsync.app/resources/snapchat-spotlight-monetization-2026 | Blog bên thứ ba, chưa kiểm chứng | Kiểm tra 2026-11-04; [bản lưu](Evidence/SRC-118.txt) |
 | SRC-119 | Postfa.st, "TikTok Monetization Requirements" (blog) — https://postfa.st/blog/tiktok-monetization-requirements | Blog bên thứ ba, chưa kiểm chứng | Kiểm tra 2026-11-04; [bản lưu](Evidence/SRC-119.txt) |
+| SRC-120 | TikTok Creator Academy, "AI-generated content label" — https://www.tiktok.com/creator-academy/en/article/ai-generated-content-label : phải khai báo nội dung AI cho thấy người hoặc cảnh trông như thật; không cần cho giọng đọc TTS chung không phải giọng nhận ra được của một người nổi tiếng, hay phong cách nghệ thuật | Chính sách nền tảng | Kiểm tra 2026-11-04; [bản lưu](Evidence/SRC-120.txt) |
+| SRC-121 | TikTok Creator Academy, "Understanding TikTok's Originality Policy" — https://www.tiktok.com/creator-academy/en/article/tiktok-originality-policy : nội dung không nguyên bản (gồm nội dung có watermark hoặc logo của người khác) có thể bị loại khỏi For You | Chính sách nền tảng | Kiểm tra 2026-11-04; [bản lưu](Evidence/SRC-121.txt) |
+| SRC-122 | Meta for Creators, "Combating unoriginal content" (2025-07-14) — https://creators.facebook.com/blog/combating-unoriginal-content/ : tài khoản dùng lại nội dung người khác nhiều lần mất kiếm tiền và bị giảm phân phối; tránh watermark bên thứ ba và nội dung lộ rõ là tái chế từ app khác; tránh video quá ngắn ít giá trị; được đăng cùng nội dung lên các Page của mình | Chính sách nền tảng | Kiểm tra 2026-11-04; [bản lưu](Evidence/SRC-122.txt) |
+| SRC-123 | Meta Newsroom, "Our approach to labeling AI-generated content and manipulated media" (2024, cập nhật 2024-07-01 và 2024-09-12) — https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/ : nhãn "AI info" khi phát hiện tín hiệu AI chuẩn ngành hoặc người đăng tự khai báo | Chính sách nền tảng | Kiểm tra 2026-11-04; [bản lưu](Evidence/SRC-123.txt) |
+| SRC-124 | Owner trong chat: *"làm tiếp đi. nhưng xem như tui chưa chốt ngách nhé"* | The owner | 2026-11-04 |
 | SRC-74 | Podcastor, "How to Start a True Crime YouTube Channel" — https://podcastor.ai/blog/how-to-start-a-true-crime-youtube-channel | Hướng dẫn của công ty bán công cụ (Assumption) | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-74.txt); nguồn an toàn hơn và cảnh báo AP, Reuters |
 
 ## 8. Case studies (Hồ sơ tình huống thực chiến)

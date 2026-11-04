@@ -94,6 +94,10 @@ Các trang web dùng làm nguồn (`Docs/README.md` §7) được tải về ng�
 | SRC-117 | https://multilogin.com/blog/facebook-content-monetization/ | 200 | .txt (HTML bỏ vì lớn) | eba68acc6c236547 |
 | SRC-118 | https://www.shortsync.app/resources/snapchat-spotlight-monetization-2026 | 200 | .txt + .html | 119b6c2fa9332d54 |
 | SRC-119 | https://postfa.st/blog/tiktok-monetization-requirements | 200 | .txt + .html | ee280545caccd394 |
+| SRC-120 | https://www.tiktok.com/creator-academy/en/article/ai-generated-content-label | 200 | .txt (HTML bỏ vì lớn; văn bản lấy từ dữ liệu nhúng của trang) | 7b029e60857890e5 |
+| SRC-121 | https://www.tiktok.com/creator-academy/en/article/tiktok-originality-policy | 200 | .txt (HTML bỏ vì lớn; văn bản lấy từ dữ liệu nhúng của trang) | c3bbba57b24ce34b |
+| SRC-122 | https://creators.facebook.com/blog/combating-unoriginal-content/ | 200 | .txt (HTML bỏ vì lớn) | e1a44532cc00df7e |
+| SRC-123 | https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/ | 200 | .txt + .html | 9281cdb9ec5a6325 |
 
 **Không tải được:** SRC-61 (Bigsby, HTTP 403), SRC-63 (Oosterwijk, bị chặn), SRC-16 (AdSense Terms: chỉ có bộ chọn quốc gia), SRC-19 (Transparency Report: chỉ có khung JavaScript), SRC-29 (Midjourney: HTTP 403). Các nguồn này vẫn chỉ là link trong sổ nguồn; xem lại bằng trình duyệt.
 

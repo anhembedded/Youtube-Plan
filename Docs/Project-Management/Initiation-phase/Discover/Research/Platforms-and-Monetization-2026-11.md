@@ -8,7 +8,7 @@
 | Vấn đề | Owner muốn có bằng chứng thành công sớm hơn YouTube video dài, và cân nhắc TikTok trước, YouTube sau khi có tiền từ TikTok (SRC-116) |
 | Phát hiện chính | Chương trình trả tiền theo lượt xem tùy **nơi người làm sống**, không tùy nơi khán giả xem. Owner ở Việt Nam (SRC-116): YouTube Partner Program mở ở Việt Nam (SRC-114); TikTok Creator Rewards không mở (SRC-113); Spotify Partner Program không mở (SRC-115) |
 | Hệ quả | TikTok ở Việt Nam là nơi đo phản ứng khán giả nhanh, không phải nguồn tiền theo lượt xem. Nguồn tiền đã xác nhận cho owner là YouTube, kể cả YouTube Shorts |
-| Chưa làm | Facebook, Instagram, Snapchat chưa có trang chính thức xác nhận cho Việt Nam; chính sách nội dung AI của TikTok và Meta chưa đọc |
+| Chưa làm | Facebook, Instagram, Snapchat chưa có trang chính thức xác nhận kiếm tiền cho Việt Nam |
 | Dùng ở | [Chiến lược kiểm chứng](../Frameworks/Validation-Strategy.md), dùng chung cho mọi ngách |
 | Tiếp theo | Viết lại Clarify (P1, O1, AC1, G mới), Approach và rủi ro, sau khi owner duyệt |
 
@@ -30,6 +30,15 @@
 | Snapchat | Chưa rõ; chương trình theo lời mời | 50.000 follower, 15.000 giờ xem trong 28 ngày | Assumption, SRC-118 (blog) |
 | Instagram | Chưa kiểm | — | `TODO → Discover phase` |
 
+### 2a. Chính sách nội dung AI và nguyên bản (kiểm tra 2026-11-04)
+| Nền tảng | Khai báo AI | Nội dung không nguyên bản | Nguồn |
+| :--- | :--- | :--- | :--- |
+| YouTube | Nội dung AI trông như thật phải khai báo | Không kiếm tiền được nếu dùng lại nội dung không biến đổi đáng kể, hoặc sản xuất hàng loạt theo template | SRC-5, SRC-6 |
+| TikTok | Người hoặc cảnh trông như thật phải khai báo; giọng TTS chung (không phải giọng nhận ra được của người nổi tiếng) và phong cách nghệ thuật thì không cần | Nội dung chép, tái dùng không biên tập, ghép nhiều nguồn ít giá trị thêm, có watermark hoặc logo của người khác: có thể bị loại khỏi For You | SRC-120, SRC-121 |
+| Facebook | Nhãn "AI info" khi phát hiện tín hiệu AI hoặc người đăng tự khai báo | Dùng lại nội dung người khác nhiều lần: mất kiếm tiền một thời gian, giảm phân phối; tránh watermark bên thứ ba, nội dung lộ rõ là tái chế từ app khác, video quá ngắn ít giá trị | SRC-122, SRC-123 |
+
+Hệ quả: một video tự làm đăng ở ba nơi không vi phạm các chính sách trên, với điều kiện file đăng sạch logo nền tảng và hình AI trông như thật được khai báo. Giọng ElevenLabs "Adam" là giọng có sẵn của nhà cung cấp, không phải giọng của một người nổi tiếng; xếp vào "TTS chung" của SRC-120 là Assumption, kiểm lại khi đăng video thử.
+
 Dùng VPN hoặc đăng ký tài khoản ở nước khác để vào một chương trình không mở cho Việt Nam là trái điều kiện của chương trình (SRC-113: "you must be based in one of these countries"). Dự án không làm cách này.
 
 ## 3. Hệ quả cho dự án
@@ -47,4 +56,7 @@ Cách dùng các dữ kiện trên để kiểm chứng một ngách, áp dụng
 - **SRC-114:** YouTube Help, "YouTube Partner Program availability" (kiểm tra 2026-11-04).
 - **SRC-115:** Spotify for Creators, "Spotify Partner Program" (kiểm tra 2026-11-04).
 - **SRC-116:** Owner trong chat, 2026-11-04.
+- **SRC-5, SRC-6:** YouTube Help, chính sách kiếm tiền và khai báo AI.
+- **SRC-120, SRC-121:** TikTok Creator Academy, nhãn AI và chính sách nguyên bản (kiểm tra 2026-11-04).
+- **SRC-122, SRC-123:** Meta, nội dung không nguyên bản và nhãn AI (kiểm tra 2026-11-04).
 - **SRC-117, SRC-118, SRC-119:** blog bên thứ ba về Facebook, Snapchat, TikTok (chưa kiểm chứng, chỉ là Assumption).

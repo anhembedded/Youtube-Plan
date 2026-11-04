@@ -11,9 +11,9 @@
 | | |
 | :--- | :--- |
 | Vấn đề | Chọn thể loại, ngôn ngữ, định dạng và công cụ (G1 đến G4) bằng dữ liệu thật |
-| Đang ở đâu | AMN-1 bị bỏ; 16 ứng viên được so theo [Niche-Criteria](Frameworks/Niche-Criteria.md); đề xuất nhóm 1: "Việt Nam xưa kể chậm cho người lớn" (TP-1 gộp AMN-5) |
+| Đang ở đâu | AMN-1 bị bỏ; 16 ứng viên được so theo [Niche-Criteria](Frameworks/Niche-Criteria.md), gồm tiêu chí video ngắn CR-42 đến CR-44 (D-012); owner **chưa chốt ngách** (SRC-124) |
 | Chưa làm | Không ứng viên nào có số đo giờ làm, RPM hay người xem thật |
-| Chờ | Owner chọn ngách |
+| Chờ | Owner chọn 1–2 ứng viên để làm video thử ([So sánh ứng viên §3](Research/Candidate-Comparison-2026-11.md)) |
 
 ## 1. Câu hỏi nghiên cứu và nơi trả lời
 | Câu hỏi | Trả lời ở | Trạng thái |
@@ -58,6 +58,7 @@
 | DS-17 | Kho nguồn và khoảng trống thông tin sang tiếng Anh của từng ngách chưa được đếm; ">4.500 hồ sơ" là giả định (SRC-24). | Có thể làm cạn kho trước video số 50 (R-10); cần đếm CR-23, CR-24 ([Niche-Red-Team §4](Research/Niche-Red-Team.md)). | SRC-24 (Assumption); SRC-43, SRC-44 (vụ pilot đã có bài tiếng Anh) |
 | DS-18 | Ứng viên AMN-4 (lịch sử Trung Quốc) thỏa phần lớn khung đánh giá của §2 ở các trụ cột nguồn, an toàn và tài sản dài hạn; chưa biết ở độ phủ tiếng Anh, đối thủ, RPM và giờ mỗi video (§2.8). | Cần bài thử 2 phút theo khuôn CR-22 và đếm độ phủ tiếng Anh trên mẫu 20 chủ đề trước khi owner duyệt. | SRC-76, SRC-77, SRC-79, SRC-80 |
 | DS-19 | Chương trình trả tiền theo lượt xem tùy nơi người làm sống. Owner ở Việt Nam: YouTube Partner Program mở, TikTok Creator Rewards và Spotify Partner Program không mở. | Ý "TikTok lấy tiền trước" không dùng được; TikTok chỉ là nơi đo khán giả, tiền đầu tiên từ YouTube (cả Shorts). Mọi ngách được kiểm chứng bằng cùng một quy trình video ngắn ([Chiến lược kiểm chứng](Frameworks/Validation-Strategy.md)). | SRC-113, SRC-114, SRC-115, SRC-116 |
+| DS-20 | Theo tiêu chí video ngắn, ứng viên hợp nhất là N2 Hiện vật bảo tàng và TP-7 Nghề trước và sau AI; TP-1 và AMN-5 mạnh ở phân biệt nhưng yếu hơn ở câu mở, AMN-5 phải đổi định dạng ngủ. Mọi ô là nhận định. Chính sách TikTok, Meta, YouTube không phạt đăng chéo nội dung tự làm nếu file sạch logo nền tảng. | Chọn ngách bằng số đo video thử, không bằng nhận định thêm ([So sánh ứng viên](Research/Candidate-Comparison-2026-11.md), [Nền tảng §2a](Research/Platforms-and-Monetization-2026-11.md)). | SRC-120, SRC-121, SRC-122, SRC-123 |
 
 
 

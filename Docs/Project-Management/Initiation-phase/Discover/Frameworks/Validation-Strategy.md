@@ -19,14 +19,14 @@ Một ngách chỉ thành công khi **nhiều video liên tiếp** giữ đượ
 
 ## 2. Đầu vào: ngách nào được đưa vào kiểm chứng
 - Ngách đã qua lớp 0 (cổng) của [Niche-Criteria](Niche-Criteria.md) và có hồ sơ ở `Docs/Niches/<niche>/`.
-- Ngách kể được một câu chuyện trọn vẹn trong video dọc 1 đến 3 phút. Tiêu chí này sẽ thành một dòng CR trong Niche-Criteria khi owner duyệt, `TODO → Discover phase`.
+- Ngách đạt CR-42 (trọn chuyện trong một video ngắn) của Niche-Criteria; CR-43 (câu mở) và CR-44 (nhịp đăng) được chấm trước, rồi đo bằng KPI-1 và KPI-7.
 
 ## 3. Loạt thử
 | Phần | Nội dung |
 | :--- | :--- |
 | Đơn vị | Một loạt thử là một ngách, một định dạng, e.g. 20 video trong 6 đến 8 tuần |
 | Video | Dọc, 1 đến 3 phút (TikTok chỉ tính video trên 1 phút cho chương trình trả tiền, SRC-113), kịch bản nguyên bản (C1) |
-| Đăng ở | Cùng một file lên TikTok, YouTube Shorts, Facebook Reels |
+| Đăng ở | Cùng một file lên TikTok, YouTube Shorts, Facebook Reels. File xuất thẳng từ phần mềm dựng, không tải lại từ nền tảng khác: không có watermark hay logo nền tảng (SRC-121, SRC-122). Hình AI trông như thật phải khai báo (SRC-6, SRC-120, SRC-123) |
 | Ghi lại | Mỗi video một dòng số liệu theo §4, ở `Videos/<topic>-<year>/Results.md` của ngách |
 | Chỉ đổi một thứ | Trong một loạt chỉ đổi một biến (câu mở, chủ đề trong ngách, độ dài) để biết cái gì gây ra kết quả |
 
@@ -36,7 +36,7 @@ Một ngách chỉ thành công khi **nhiều video liên tiếp** giữ đượ
 | YouTube Shorts | Vừa đo, vừa tính vào ngưỡng kiếm tiền của YouTube (SRC-3, SRC-114) |
 | Facebook Reels | Nền tảng thứ ba để so tín hiệu; kiếm tiền ở Việt Nam chưa xác nhận (SRC-117, Assumption) |
 
-Giờ làm thêm khi đăng ba nơi và việc logo nền tảng khác trên video có làm giảm đề xuất hay không: chưa đo, `TODO → De-risk phase`.
+Giờ làm thêm khi đăng ba nơi và phân phối thật của video đăng chéo: chưa đo, `TODO → De-risk phase` (A8). Chính sách cả ba nền tảng không phạt việc đăng nội dung tự làm ở nhiều nơi; Meta cho đăng cùng nội dung lên các Page của mình (SRC-122).
 
 ## 4. Chỉ số
 Mỗi chỉ số đọc theo **trung vị của loạt**, không theo video tốt nhất. Ngưỡng là ví dụ, owner chốt ở Plan; không nguồn nào công bố ngưỡng chuẩn.

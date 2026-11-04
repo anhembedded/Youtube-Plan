@@ -13,7 +13,7 @@
 
 | Trường | Giá trị |
 | :--- | :--- |
-| Version | 2.1 (2026-11-04, owner duyệt): 2.0 kiểm chứng ngách bằng video ngắn trước, tiền từ YouTube, video dài sau ([D-012](../../../Decisions/D-012_validate-niche-with-short-video-first.md)); bỏ nội dung riêng của AMN-1 |
+| Version | 2.2 (2026-11-04): C5 e, f từ trang chính thức của TikTok và Meta; 2.1 owner duyệt; 2.0 kiểm chứng ngách bằng video ngắn trước, tiền từ YouTube, video dài sau ([D-012](../../../Decisions/D-012_validate-niche-with-short-video-first.md)); bỏ nội dung riêng của AMN-1 |
 | Origin | Owner, ngày 2026-10-29: *"I want to make money by creating a youtube channel, the content i want to post is AI story copy from some social media on China."* Tinh chỉnh cùng ngày: kịch bản riêng, AI voice, không copy (lựa chọn "(c)"). Ngày 2026-11-04: *"Tui cần 1 prove cho thành công ở mảng content này"*, YouTube làm sau khi có nguồn tiền (SRC-116). |
 
 **Revision history (Lịch sử sửa đổi)**
@@ -36,6 +36,7 @@
 | 1.8 | 2026-11-03 | Assistant, cho owner | Owner duyệt thêm động cơ MV-4 (bài học cho khán giả): P4, O4, AC5, A6 và cập nhật DL2. Điều kiện nghiệm thu dự án (AC1, AC3, AC4) không đổi |
 | 2.0 | 2026-11-04 | Assistant, cho owner | Đổi phạm vi theo [D-012](../../../Decisions/D-012_validate-niche-with-short-video-first.md): thêm P5, O5, DL4, AC6, C8, G8, G9; viết lại At a glance, P1, P3, P4, O1, O3, DL1, §4, G1 đến G7, C5, AC4, §7; A1, A2, A3, A5, A7 rút lại (gắn với AMN-1 đã bỏ); thêm A8, A9; đóng Q-005 (Việt Nam). Cần owner duyệt lại |
 | 2.1 | 2026-11-04 | Assistant, cho owner | Owner duyệt bản 2.0 (Gate 1 duyệt lại), *"duyệt"* |
+| 2.2 | 2026-11-04 | Assistant, cho owner | C5 e, f viết lại từ trang chính thức (SRC-120 đến SRC-123); A8 thêm phần đã biết. Scope và tiêu chí nghiệm thu không đổi |
 
 **Cách đọc tài liệu này:** Mỗi phát biểu đều là **Fact** (kèm nguồn dẫn), **Assumption** (kèm phương pháp kiểm chứng) hoặc **Open question** (kèm người giải quyết). Mục `TODO` không có phase sẽ do owner quyết định ngay trong Clarify. Mục `TODO → Discover phase`, `→ De-risk phase` hoặc `→ Plan phase` sẽ được giải quyết ở giai đoạn tương ứng. Các chỉ số ví dụ (*e.g.*) chỉ mang tính minh họa cho đến khi owner chốt. **The owner** là GitHub `anhembedded` ([Stakeholders](../../Stakeholders.md)). Fact dẫn nguồn bằng mã (SRC-n) từ [Source register](../../../README.md#7-source-register); mỗi Assumption đều nằm trong [Assumption log](../../../README.md#6-assumption-log).
 
@@ -128,8 +129,8 @@ Doanh thu sau khi bật kiếm tiền được theo dõi trong giai đoạn ongo
 - **b. Reused content (YouTube):** không được kiếm tiền: nội dung lấy lại từ YouTube hoặc nền tảng khác không có biên tập, bình luận sáng tạo đáng kể, gồm *"nội dung chỉ đơn thuần đọc lại tài liệu mà bạn không tự sáng tạo ra"* và *"video ngắn tổng hợp từ các mạng xã hội khác"*, *"ngay cả khi bạn đã có sự cho phép của tác giả gốc"* (Fact, SRC-5). Một video tự làm đăng lên nhiều nền tảng không phải là lấy lại nội dung của người khác; việc nền tảng có giảm phân phối video đăng chéo hay không là A8.
 - **c. Inauthentic content (YouTube):** không được kiếm tiền: nội dung lặp lại hoặc sản xuất hàng loạt, gồm *"nội dung tạo bằng AI từ các template chung chung hoặc thiếu tính độc đáo, tạo ấn tượng về việc sản xuất hàng loạt"* (Fact, SRC-5).
 - **d. Khai báo AI (YouTube):** nội dung AI mô phỏng hiện thực phải khai báo khi upload; nội dung hoạt họa, kỳ ảo hoặc AI hỗ trợ viết script, thumbnail, tiêu đề không cần; cố tình không khai báo nhiều lần có thể bị đình chỉ khỏi YPP (Fact, SRC-6). Giọng AI có phải khai báo không: Q-009.
-- **e. TikTok:** Creator Rewards chỉ mở ở 8 nước, cần 18 tuổi, 10.000 follower, 100.000 lượt xem trong 30 ngày, video trên 1 phút, nội dung nguyên bản (Fact, SRC-113). Chính sách nhãn AI và nội dung nguyên bản của TikTok: `TODO → Discover phase`.
-- **f. Meta (Facebook, Instagram):** điều kiện kiếm tiền cho Việt Nam và chính sách nội dung không nguyên bản chưa có trang chính thức (SRC-117 là blog, Assumption): `TODO → Discover phase`.
+- **e. TikTok:** Creator Rewards chỉ mở ở 8 nước, cần 18 tuổi, 10.000 follower, 100.000 lượt xem trong 30 ngày, video trên 1 phút, nội dung nguyên bản (Fact, SRC-113). Phải khai báo nội dung AI cho thấy người hoặc cảnh trông như thật; không cần khai báo giọng đọc TTS chung không phải giọng nhận ra được của một người nổi tiếng, hay hình phong cách nghệ thuật (Fact, SRC-120). Nội dung không nguyên bản, gồm video có watermark hoặc logo của người khác, có thể bị loại khỏi For You (Fact, SRC-121).
+- **f. Meta (Facebook, Instagram):** tài khoản dùng lại nội dung của người khác nhiều lần mất quyền kiếm tiền một thời gian và bị giảm phân phối; Meta khuyên tránh watermark bên thứ ba, nội dung lộ rõ là tái chế từ app khác và video quá ngắn ít giá trị (Fact, SRC-122, áp dụng cho Facebook). Nhãn "AI info" được gắn khi Meta phát hiện tín hiệu AI hoặc người đăng tự khai báo (Fact, SRC-123). Điều kiện kiếm tiền cho Việt Nam: chưa có trang chính thức (SRC-117 là blog, Assumption), `TODO → Discover phase`: kiểm trong trang quản lý kiếm tiền khi có tài khoản.
 
 ### 5.2 Assumptions
 | ID | Giả định (Assumption) | Phương pháp kiểm chứng | Trạng thái |
@@ -141,7 +142,7 @@ Doanh thu sau khi bật kiếm tiền được theo dõi trong giai đoạn ongo
 | A5 | *Rút lại 2026-11-04:* giả định AMN-1 đạt ngưỡng YouTube nhờ video 15–20 phút. Đà tới ngưỡng nay đo bằng KPI-8. | — | Retired |
 | A6 | Khán giả của ngách muốn rút ra bài học áp dụng được (MV-4) ngoài việc thỏa mãn tò mò, và điều này tăng thời gian xem hoặc khả năng quay lại. | De-risk: bình luận và giữ chân của video thử (SRC-56, KPI-2, KPI-3) | Open |
 | A7 | *Rút lại 2026-11-04:* giả định vị trí các điểm trên tuyến của pilot Bạch Ngân (AMN-1). | — | Retired |
-| A8 | Một video dọc tự làm đăng cùng lúc lên TikTok, YouTube Shorts và Facebook Reels không bị giảm phân phối hoặc bị coi là không nguyên bản, và mỗi nền tảng thêm không quá e.g. 15 phút công. | Discover: đọc chính sách của từng nền tảng (C5 e, f); De-risk: đo trên video thử | Open |
+| A8 | Một video dọc tự làm đăng cùng lúc lên TikTok, YouTube Shorts và Facebook Reels không bị giảm phân phối hoặc bị coi là không nguyên bản, và mỗi nền tảng thêm không quá e.g. 15 phút công. | Đã đọc chính sách (C5 e, f): video tự làm không phải nội dung không nguyên bản, nhưng file đăng phải sạch, không có logo hay watermark của nền tảng khác (SRC-121, SRC-122). Còn lại: De-risk đo giờ và phân phối trên video thử | Open |
 | A9 | Tín hiệu khán giả của video ngắn (KPI-1 đến KPI-6) dự báo được việc kênh YouTube đạt ngưỡng kiếm tiền, và một video ngắn làm được trong e.g. 3 giờ để giữ nhịp trong 14 giờ/tuần (C3). | De-risk: giờ làm video thử (KPI-7); giai đoạn 1: so KPI-1 đến KPI-6 với KPI-8 sau mỗi loạt | Open |
 
 ## 6. Acceptance
