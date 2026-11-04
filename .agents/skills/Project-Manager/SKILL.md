@@ -34,7 +34,7 @@ Files marked *(not written yet)* are created in a later phase; until then, say s
 | Creating an epic; doing a task | `.agents/skills/create-epic/SKILL.md`, `.agents/skills/execute-task/SKILL.md` |
 | Meaning of an AI-layer term | `.agents/rules/ai-glossary.md` |
 | Autonomy tiers and invariants | `.agents/rules/constitution.md` |
-| How much to check a number, dataset or judgement before using it (levels L0 to L3, bias matrix, 9-step protocol) | `.agents/rules/data-quality.md` |
+| How to think about a number, dataset or judgement while searching and evaluating (levels L0 to L3, bias matrix, 9-step protocol; no report) | `.agents/rules/data-quality.md` |
 | Background on the owner and the project | `.agents/rules/project-context.md` |
 
 Read `Docs/README.md` first (once it exists), then only what the task touches. Do not restate these facts in your answer or in other files; link to them.
@@ -58,7 +58,7 @@ Read `Docs/README.md` first (once it exists), then only what the task touches. D
 9. **Log a Case Study:** When a significant strategic pivot, architectural debate, or methodology blind-spot correction occurs (e.g. avoiding premature solutioning, fixing incomplete system boundaries, or eliminating confirmation bias), create or update a case study under `Docs/Case-Studies/CS-{nnn}_{slug}.md` and index it in `Docs/README.md`. Frame case studies in the **Project Management & Systems Architecture domain** using the STAR format for Senior/Lead PM interview preparation.
 10. **Audit System Boundaries & Guard Against Confirmation Bias (Red-Teaming):** Before scoring any Decision Matrix or recommending a strategic option:
     - **End-to-End Boundary Check:** Verify that the System Thinking model (`System-Thinking.md`) and the evaluation criteria cover all 3 layers: (1) **Upstream Supply (`S0/S1`)** — raw material reservoir volume, replenishment rate, and cross-border information arbitrage; (2) **Midstream Production (`S2/S3`)** — solo capacity fit and AI transformation viability; (3) **Downstream Demand, Psychology & Cashflow (`S4/S5/S6/S7`)** — evolutionary human psychology (limbic triggers vs habituation), algorithmic retention, advertiser safety, and payment delays.
-    - **Data quality:** check every number and score the matrix relies on at its level per `.agents/rules/data-quality.md`; a cell resting on data flagged unreliable is ❔, not ✅.
+    - **Data quality:** think every number and score the matrix relies on through `.agents/rules/data-quality.md` (silently, no report); a cell resting on data that fails it is ❔, not ✅.
     - **Mandatory Falsification (Anti-Confirmation Bias):** Never weight a matrix solely around downstream ease (e.g. fast visual rendering or theoretical RPM) to justify a favored idea. Always run the 3 Falsification Questions: *"Where does raw material come from at video #50?"*, *"Does this trigger primal human psychology or will viewers habituate after 3 videos?"*, and *"What single omitted variable would kill this option?"*
 
 11. **Niche and video work:** every candidate niche has its own folder `Docs/Niches/AMN-n_slug/` and its own Discover epic `Tasks/epics/EPIC-nnn_discover-<slug>/` (`.agents/skills/create-epic/SKILL.md` §3.1), so the owner can drop one niche and start another without touching the first.
