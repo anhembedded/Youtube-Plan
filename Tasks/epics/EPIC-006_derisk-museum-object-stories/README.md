@@ -28,8 +28,8 @@
 | Id | Task | Depends on | Risk | Status |
 | :--- | :--- | :--- | :-: | :--- |
 | [EPIC-006A](completed/EPIC-006A_s1-object-shortlist.md) | S-1: danh sách 20 hiện vật châu Á cho một loạt thử: giấy phép từng ảnh, nguồn gốc, đa dạng loại vật (kiểm A11) | None | 🔴 | ✅ Done |
-| [EPIC-006B](incomplete/EPIC-006B_s2-pilot-script.md) | S-2: video thử đầu tiên: dữ kiện có nguồn, kịch bản, lời đọc, danh sách hình, hướng dẫn dựng; tự kiểm theo C5 b (A10, R-14) | EPIC-006A | 🔴 | 🟡 In progress (chờ owner) |
-| [EPIC-006C](incomplete/EPIC-006C_owner-limits-accounts.md) | Owner: trả lời Q-009 (lộ mặt, khai báo AI); tạo tài khoản YouTube, TikTok, Facebook cho ngách | None | 🟡 | 🔵 Planned |
+| [EPIC-006B](completed/EPIC-006B_s2-pilot-script.md) | S-2: video thử đầu tiên: dữ kiện có nguồn, kịch bản, lời đọc, danh sách hình, hướng dẫn dựng; tự kiểm theo C5 b (A10, R-14) | EPIC-006A | 🔴 | ✅ Done |
+| [EPIC-006C](incomplete/EPIC-006C_owner-limits-accounts.md) | Owner: trả lời Q-009 (lộ mặt, khai báo AI); tạo tài khoản YouTube, TikTok, Facebook cho ngách | None | 🟡 | 🟡 In progress |
 | [EPIC-006D](incomplete/EPIC-006D_s3-produce-measure.md) | S-3: tạo giọng, dựng video theo hướng dẫn, ghi giờ từng khâu (KPI-7, R-18) | EPIC-006B, C | 🔴 | 🔵 Planned |
 | [EPIC-006E](incomplete/EPIC-006E_s4-publish-read.md) | S-4: đăng lên ba nền tảng; sau e.g. 7 ngày ghi KPI-1 đến KPI-4 và các biến gây nhiễu | EPIC-006D | 🔴 | 🔵 Planned |
 | [EPIC-006F](incomplete/EPIC-006F_gate3-verdict.md) | Gate 3 của AMN-8: kết luận A10, A11 (A12 chỉ có tín hiệu, kết luận ở loạt thử); cập nhật R-14 đến R-18 và mọi mã dựa trên chúng; kiểm tra độc lập; owner duyệt | EPIC-006A đến E | 🟡 | 🔵 Planned |

@@ -1,0 +1,53 @@
+**Status:** Draft
+
+# Kết quả — Video thử 01 của AMN-8 (thần tinh tú Đồng Dương)
+
+| Field | Value |
+| :--- | :--- |
+| Kịch bản | [S-2](S2_facts-and-script.md) bản 4 (owner duyệt, D-018) |
+| Ai điền | Owner điền số đo (giờ, credit, số liệu nền tảng); trợ lý phân tích |
+| Next step | S-3: tạo giọng và dựng, ghi §1 và §2; S-4: đăng, sau e.g. 7 ngày ghi §3 |
+
+Dòng đầu đổi thành `**Status:** Published` khi video đã đăng (trang trạng thái đếm theo dòng này). Chỉ ghi số đo thật; ước tính ghi rõ là ước tính.
+
+## At a glance
+| | |
+| :--- | :--- |
+| Đo cái gì | Giờ làm (KPI-7), chi phí (C2), KPI-1 đến KPI-4 trên từng nền tảng, biến gây nhiễu (Validation-Strategy §3) |
+| Kiểm giả định | A10 (chưa kết luận tới khi YouTube xét), A12 (chỉ tín hiệu), A8 (đăng chéo) |
+| Trạng thái | Chưa có số đo |
+
+## 1. Giờ làm từng khâu (KPI-7, R-18)
+| Khâu | Bắt đầu | Kết thúc | Phút | Ghi chú |
+| :--- | :--- | :--- | :--- | :--- |
+| Tạo tài khoản | | | | |
+| Tạo giọng (S-2 §4) | | | | Số lần tạo lại: |
+| Tải ảnh, font | | | | |
+| Dựng (S-2 §2, §5) | | | | Phần mềm: |
+| Xem trước vùng an toàn trên ứng dụng | | | | |
+| Đăng ba nền tảng | | | | |
+| **Tổng** | | | | |
+
+## 2. Giọng và chi phí (PB-4, PB-14, C2)
+| Mục | Giá trị |
+| :--- | :--- |
+| Credit trước khi tạo | |
+| Credit sau khi tạo | |
+| Thời lượng file giọng (giây) | |
+| Tên riêng đọc sai, đã tạo lại | |
+| Chi phí khác (nếu có) | |
+
+## 3. Số liệu sau e.g. 7 ngày (KPI-1 đến KPI-4)
+| Nền tảng | Lượt xem | KPI-1 ở lại sau giây đầu | KPI-2 thời lượng xem trung bình (%) | KPI-3, KPI-4 trên 1.000 lượt xem |
+| :--- | :--- | :--- | :--- | :--- |
+| YouTube Shorts | | | | |
+| TikTok | | | | |
+| Facebook Reels | | | | |
+
+## 4. Biến gây nhiễu (Validation-Strategy §3)
+| Biến | Giá trị |
+| :--- | :--- |
+| Ngày và giờ đăng (giờ Việt Nam), từng nền tảng | |
+| Tuổi tài khoản lúc đăng | |
+| Thứ tự trong loạt | 01 |
+| Có lời kêu gọi follow không | Không (PB-16) |

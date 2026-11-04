@@ -3,10 +3,10 @@
 | Field | Value |
 | :--- | :--- |
 | Version | 0.4 (2026-11-04): thêm PB-17 đến PB-19 (giọng AI, sổ quyền, vùng an toàn) · 0.3 (2026-11-04): trạng thái theo kịch bản bản 3 và kiểm độc lập lần 3 · 0.2: theo lần 1 · 0.1 |
-| Status | Kịch bản bản 4: lời đọc qua kiểm độc lập lần 3, phần mới qua lần 5; chờ owner duyệt |
-| Task | [EPIC-006B](../../../../../Tasks/epics/EPIC-006_derisk-museum-object-stories/incomplete/EPIC-006B_s2-pilot-script.md) |
+| Status | Owner duyệt kịch bản bản 4 và font ([D-018](../../../../Decisions/D-018_pilot01-script-font-and-q009.md)); còn kiểm ở bản dựng (S-3) |
+| Task | [EPIC-006B](../../../../../Tasks/epics/EPIC-006_derisk-museum-object-stories/completed/EPIC-006B_s2-pilot-script.md) |
 | Subject | Hiện vật số 1 của [S-1](../../Research/S1_object-shortlist.md): *Enthroned planetary deity*, Cleveland 1935.147, Champa, Đồng Dương, 850–875 (SRC-149) |
-| Next step | Bảng dữ kiện và kịch bản: [S-2](S2_facts-and-script.md); owner duyệt kịch bản (C7) |
+| Next step | Kiểm PB còn Partly và Not yet trên bản dựng (S-3) và trước khi đăng (S-4) |
 
 **Hiện vật của video này** (đối chiếu trước khi dựng):
 
@@ -31,10 +31,10 @@ Trạng thái: Met, Partly, Not yet, Waiting.
 | PB-2 | Mỗi dữ kiện truy được về một dòng F-n có nguồn; điều chưa chắc ghi là chưa chắc hoặc bỏ | R-8 | Bảng dữ kiện S-2 §1, cột F ở §2 | Met |
 | PB-3 | Câu mở trong khoảng 2 giây đầu đặt một câu hỏi về vật, và video trả lời đúng câu đó | CR-43, KPI-1, DS-6 (PSY-4) | Đọc câu mở, rồi câu trả lời | Met: "Who is he?" ở giây đầu; trả lời theo bản ghi hiện nay (một thần tinh tú) ở SC-3; hành tinh nào thì nói thẳng là bản ghi không nói |
 | PB-4 | Dài trên 60 và dưới 180 giây; có một chỗ ngoặt ở giữa | KPI-2, C5 e | Đếm chữ (ước tính), rồi đo file giọng ở S-3 | Partly: ước tính 100–115 giây |
-| PB-5 | Có một bài học người xem áp dụng được ngoài video | O4, AC5 | Mục trong checklist | Waiting: owner xem bài học ở S-2 §2 SC-8 |
+| PB-5 | Có một bài học người xem áp dụng được ngoài video | O4, AC5 | Mục trong checklist | Met: owner duyệt kịch bản, gồm bài học SC-8 (D-018) |
 | PB-6 | Hình có chuyển động: phóng vào chi tiết, bản đồ tự vẽ, chữ trên màn hình; không trình chiếu ảnh tĩnh | R-14, C5 b | Bảng lời và hình S-2 §2 | Partly: mới có danh sách hình; kết luận khi có bản dựng S-3; rủi ro một ảnh ghi ở S-2 §2 |
-| PB-7 | Không có hình AI trông như ảnh chụp thật; câu trả lời khai báo AI theo Q-009 | C5 d, C5 e, R-6 | Kiểm từng hình; Q-009 | Waiting: Q-009 |
-| PB-8 | Nói thật về việc hiện vật rời Việt Nam (không có ghi chép), không suy diễn là phạm pháp; giọng tôn trọng với tượng tôn giáo | R-15, DS-7 | Đọc lại đoạn nguồn gốc | Partly: bản 3 chỉ nói điều bản ghi nói; qua kiểm lần 3; chờ owner |
+| PB-7 | Không có hình AI trông như ảnh chụp thật; câu trả lời khai báo AI theo Q-009 | C5 d, C5 e, R-6 | Kiểm từng hình; Q-009 | Met: không hình AI; khai báo theo Q-009 (D-018), S-2 §8 |
+| PB-8 | Nói thật về việc hiện vật rời Việt Nam (không có ghi chép), không suy diễn là phạm pháp; giọng tôn trọng với tượng tôn giáo | R-15, DS-7 | Đọc lại đoạn nguồn gốc | Met: SC-6 chỉ nói điều bản ghi nói; qua kiểm lần 3; owner duyệt (D-018) |
 | PB-9 | Ghi dạng chuyện của video để video sau đổi dạng | R-16 | Một dòng ở S-2 At a glance | Met: "hai cách đọc một hiện vật" |
 | PB-10 | Một file xuất cho ba nền tảng, không watermark hay logo; tiêu đề khớp với giây đầu | C5 e, C5 f, KPI-6, A8 | Checklist trước khi đăng (S-4) | Not yet |
 | PB-11 | Ghi Cleveland là nguồn ảnh, không dùng logo hay tên bảo tàng như lời bảo trợ | C1, C7, DS-1 (SRC-127) | Đọc mô tả video | Met (S-2 §8) |
@@ -44,7 +44,7 @@ Trạng thái: Met, Partly, Not yet, Waiting.
 | PB-15 | Tự kiểm theo C5 b, c trước khi owner xem; trượt hai bản thì báo owner | R-17, C5 c | S-2 §9, §10 | Partly: kiểm độc lập 5 lần; lần 1, 2, 4 chưa đạt vì nguồn gốc, câu kết và bản đồ (PB-8, PB-19), không lần nào vì C5 b; lần 3 và 5 đạt. Stop rule (hai lần trượt C5 b) chưa chạm; vẫn báo owner số lần trượt |
 | PB-16 | Không lời kêu gọi follow ở video này, để KPI-3 đọc sạch (chỉ đổi một biến) | KPI-3, A12, R-12 | Đọc kịch bản | Met |
 | PB-17 | Giọng AI đọc đúng tên riêng (Đồng Dương, Champa, Cham, Indravarman); chỉ dùng thẻ giọng đã chấp nhận | R-8, R-15, KPI-2 | S-2 §3, §4; owner nghe từng tên ở S-3; công cụ kiểm thẻ | Partly: IPA và thẻ có; chờ nghe |
-| PB-18 | Mọi tài nguyên (ảnh, bản đồ, font, giọng, trích dẫn, nhạc) có một dòng nguồn và giấy phép | C1, C7, DS-1 | S-2 §7 | Waiting: owner duyệt font |
+| PB-18 | Mọi tài nguyên (ảnh, bản đồ, font, giọng, trích dẫn, nhạc) có một dòng nguồn và giấy phép | C1, C7, DS-1 | S-2 §7 | Met: owner duyệt font (D-018); sổ quyền S-2 §7 |
 | PB-19 | Chữ và mặt tượng nằm trong vùng an toàn của giao diện từng nền tảng; phụ đề đọc được | KPI-1, KPI-2, C5 e, C5 f | S-2 §5; owner xem trước trong ứng dụng | Not yet: kiểm ở S-3 |
 
 ## 2. Coverage of known items
@@ -73,6 +73,6 @@ Trạng thái: Met, Partly, Not yet, Waiting.
 | A8 | PB-10; đo ở S-4 (KPI-6) |
 
 ## 3. Open points
-- Q-009: owner có khai báo giọng AI không, có lộ mặt không (PB-7). Không chặn kịch bản, chặn bước đăng.
+- Q-009: đã trả lời (D-018).
 - Câu trích "slightly barbarous mind" của bài 1935: dùng để phê phán cách nhìn cũ; kiểm tra độc lập và owner xem có thấy xúc phạm người Chăm không (PB-8).
 - Năm bom phá Đồng Dương: một nguồn thứ cấp ghi 1969 (SRC-152), báo Việt Nam chỉ ghi "chiến tranh" (SRC-151); kịch bản không nêu năm.

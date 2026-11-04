@@ -10,14 +10,13 @@ Trang theo dõi cho owner (tự sinh từ các sổ): [Docs/Status.md](Status.md
 | Waiting for the owner | Bảng [§1a](#1a-waiting-for-the-owner) |
 | Done | PRO-001 (2026-10-29); solo owner (2026-11-02); Clarify duyệt lại 2.x (D-012, 2026-11-04); Gate 2 của AMN-8 (2026-11-04); PRO-002 chấp thuận (D-015). Lịch sử AMN-1 (Gate 2 ngày 2026-11-02, bỏ ngày 2026-11-03): mục §3 |
 | Biggest risk | R-17: video bị coi là nội dung tái sử dụng hoặc rập khuôn (mọi ngách; AMN-8 là R-14); R-13: Shorts chỉ chia tiền khi giữ 10 triệu lượt xem mỗi 90 ngày ([Approach §7](Project-Management/Initiation-phase/Approach.md#7-risk-register)) |
-| Next | (1) De-risk của AMN-8 ([EPIC-006](../Tasks/epics/EPIC-006_derisk-museum-object-stories/README.md), D-017): S-1 xong (A11 Holds); kịch bản video thử 01 chờ owner duyệt (EPIC-006B); Q-009 trước khi đăng; (2) Discover mỏng của AMN-9 (EPIC-005 R5) sau De-risk của AMN-8 |
+| Next | (1) De-risk của AMN-8 ([EPIC-006](../Tasks/epics/EPIC-006_derisk-museum-object-stories/README.md), D-017): S-1 xong (A11 Holds); kịch bản video thử 01 owner đã duyệt (D-018); tiếp: tên kênh, tài khoản, phần mềm dựng, rồi tạo giọng và dựng trước khi đăng; (2) Discover mỏng của AMN-9 (EPIC-005 R5) sau De-risk của AMN-8 |
 
 ### 1a. Waiting for the owner
 | Việc | Phương án | Khuyến nghị | Hỏi ngày |
 | :--- | :--- | :--- | :--- |
-| Duyệt font Be Vietnam Pro (SIL OFL 1.1, SRC-154) cho chữ trên video | Duyệt; chọn font khác | Duyệt: miễn phí, dùng thương mại được, có dấu tiếng Việt | 2026-11-04 |
-| Duyệt kịch bản video thử 01 của AMN-8 ([S-2](Niches/AMN-8_Museum-Object-Stories/Videos/dong-duong-planetary-deity-2026/S2_facts-and-script.md), [brief](Niches/AMN-8_Museum-Object-Stories/Videos/dong-duong-planetary-deity-2026/Pilot-Brief.md)) | Duyệt; sửa; bỏ hiện vật này | Duyệt: qua 3 lần kiểm độc lập; xem riêng câu trích 1935 về người Chăm | 2026-11-04 |
-| Q-009: giới hạn của owner (lộ mặt, khai báo AI) | — | Trả lời trước video thử của AMN-8 | 2026-10-29 |
+| Tên kênh và cách dùng tài khoản cho loạt thử của AMN-8 (EPIC-006C) | Tài khoản riêng cho ngách; một kênh chung cho mọi ngách | Tài khoản riêng cho ngách; tên chọn trong danh sách trợ lý gửi | 2026-11-04 |
+| Phần mềm dựng cho video thử 01 (G4) | DaVinci Resolve Free; CapCut desktop; Clipchamp miễn phí | Dùng phần mềm owner đã quen; nếu chưa quen, Clipchamp miễn phí | 2026-11-04 |
 
 Đã trả lời ngày 2026-11-04: PRO-002 điểm 4, Q-016, đường kiếm tiền (giữ tới Plan), AMN-5 và AMN-7 ([D-016](Decisions/D-016_owner-queue-follow-recommendations.md)).
 
@@ -56,7 +55,8 @@ Trang theo dõi cho owner (tự sinh từ các sổ): [Docs/Status.md](Status.md
 | [Discover AMN-8 hiện vật bảo tàng](Niches/AMN-8_Museum-Object-Stories/Research/Discover.md) | 2 Discover (AMN-8, EPIC-004) | 1.4 Gate 2 đã duyệt (2026-11-04) |
 | [S-1 AMN-8: danh sách 20 hiện vật](Niches/AMN-8_Museum-Object-Stories/Research/S1_object-shortlist.md) | 3 De-risk (AMN-8, EPIC-006A) | Done (2026-11-04): A11 Holds |
 | [Brief video thử 01 AMN-8](Niches/AMN-8_Museum-Object-Stories/Videos/dong-duong-planetary-deity-2026/Pilot-Brief.md) | 3 De-risk (AMN-8, EPIC-006B) | 0.3 Draft |
-| [S-2 AMN-8: dữ kiện và kịch bản video thử 01](Niches/AMN-8_Museum-Object-Stories/Videos/dong-duong-planetary-deity-2026/S2_facts-and-script.md) | 3 De-risk (AMN-8, EPIC-006B) | 0.4: kịch bản đầy đủ cho dựng và giọng AI; chờ owner duyệt |
+| [S-2 AMN-8: dữ kiện và kịch bản video thử 01](Niches/AMN-8_Museum-Object-Stories/Videos/dong-duong-planetary-deity-2026/S2_facts-and-script.md) | 3 De-risk (AMN-8, EPIC-006B) | 0.4: owner duyệt (D-018) |
+| [Kết quả video thử 01 AMN-8](Niches/AMN-8_Museum-Object-Stories/Videos/dong-duong-planetary-deity-2026/Results.md) | 3 De-risk (AMN-8, EPIC-006D, E) | Draft: chờ số đo của owner |
 | [AMN-5 Vietnamese Legends for Sleep](Niches/AMN-5_Vietnamese-Legends-for-Sleep/Niche.md) | 2 Discover | 0.1 Ứng viên 1 |
 | [AMN-6 Asia Through Old Travelogues](Niches/AMN-6_Asia-Through-Old-Travelogues/Niche.md) | 2 Discover | 0.1 Ứng viên 2, chờ |
 | [AMN-7 Vietnam War for Sleep](Niches/AMN-7_Vietnam-War-for-Sleep/Niche.md) | 2 Discover | 0.1 Mới sàng lọc |
@@ -98,6 +98,7 @@ Trang theo dõi cho owner (tự sinh từ các sổ): [Docs/Status.md](Status.md
 | 2026-11-04 | Gate 2 của AMN-8 (hiện vật bảo tàng): vào De-risk với góc hiện vật châu Á có mạch Việt Nam và Đông Nam Á, cùng điều kiện với AMN-9 sau khi Discover của AMN-9 xong; cho phép ảnh CC0 (D-014) | The owner | *"cho phép ảnh CC0, duyệt Gate 2 AMN-8"* (chat, 2026-11-04) |
 | 2026-11-04 | Chấp thuận [PRO-002](../Tasks/proposal/PRO-002.md): hệ vận hành 5 tầng, Discover mỏng, kiểm độc lập (D-015); điểm 4 (bộ kiểm tra) chưa trả lời | The owner | *"duyệt PRO-002, discover mỏng, cho kiểm độc lập"* (chat, 2026-11-04) |
 | 2026-11-04 | Các khuyến nghị của hàng chờ §1a ([D-016](Decisions/D-016_owner-queue-follow-recommendations.md)) | The owner | *"lafm theo de xuat cua ban"* (chat, 2026-11-04) |
+| 2026-11-04 | Kịch bản video thử 01 của AMN-8 (S-2 bản 4), font Be Vietnam Pro, Q-009 ([D-018](Decisions/D-018_pilot01-script-font-and-q009.md)) | The owner | *"duyệt hết"* (chat, 2026-11-04) |
 | 2026-11-04 | AMN-8 vào De-risk trước, AMN-9 sau ([D-017](Decisions/D-017_amn8-derisk-first-amn9-later.md)) | The owner | *"lamf xong AMN-8 rui lam AMN-9 sau"* (chat, 2026-11-04) |
 Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nhất của owner (Clarify C7).
 
@@ -121,6 +122,7 @@ Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nh�
 | D-015 | Hệ vận hành 5 tầng (PRO-002); Discover ngách mức mỏng; kiểm độc lập bằng phiên trợ lý mới (mức C, owner quyết) — [chi tiết](Decisions/D-015_operating-system-thin-discover-independent-review.md) | Approach §5 (Gate 2 đến 4), O5, AC6, G9 | Accepted | 2026-11-04 |
 | D-016 | Owner chọn theo khuyến nghị của hàng chờ: bộ kiểm tra mở rộng, giả định của ngách nằm ở tài liệu ngách, Q-016 (a), giữ O1 và AC1 tới Plan, AMN-5 và AMN-7 tạm dừng — [chi tiết](Decisions/D-016_owner-queue-follow-recommendations.md) | Q-016, R-13, O1, AC1, C3, C7 | Accepted | 2026-11-04 |
 | D-017 | AMN-8 vào De-risk trước; Discover của AMN-9 sau khi AMN-8 xong De-risk (mức C, owner quyết) — [chi tiết](Decisions/D-017_amn8-derisk-first-amn9-later.md) | G1, O5, AC6, D-013 | Accepted | 2026-11-04 |
+| D-018 | Video thử 01 của AMN-8: duyệt kịch bản, font; Q-009: không lộ mặt, khai báo giọng AI trong mô tả — [chi tiết](Decisions/D-018_pilot01-script-font-and-q009.md) | Gate 3, Q-009, C5 d, C7 | Accepted | 2026-11-04 |
 
 ## 5. Open-question register
 Câu trả lời được lấy trực tiếp từ owner trong chat ngày 2026-10-29 và 2026-11-02.
@@ -135,7 +137,7 @@ Câu trả lời được lấy trực tiếp từ owner trong chat ngày 2026-1
 | Q-006 | Owner có đọc được tiếng Trung không, hay cần công cụ dịch thuật? | 1 | The owner | A4 | ✅ Closed: *"Không, cần dịch thuật"* |
 | Q-007 | Đã có sẵn channel hay bắt đầu từ số 0? | 1 | The owner | DL1, A5 | ✅ Closed: *"Bắt đầu từ số 0"* |
 | Q-008 | Dự án có deadline hoàn thành không? | 4 | The owner | C4 | Open: *"Chưa quyết định"*; chốt muộn nhất tại Plan gate |
-| Q-009 | Owner có đặt ra giới hạn nào không (không lộ mặt, quy định khai báo AI)? | 3 | The owner | C1, C5 | Open, chưa hỏi; cần trước pilot video |
+| Q-009 | Owner có đặt ra giới hạn nào không (không lộ mặt, quy định khai báo AI)? | 3 | The owner | C1, C5 | **Closed 2026-11-04:** không lộ mặt; ghi "Narration: AI voice" trong mô tả; tích ô khai báo của YouTube chỉ khi có hình AI trông như thật ([D-018](Decisions/D-018_pilot01-script-font-and-q009.md)) |
 | Q-010 | Partner ghi nhận phê duyệt bằng cách nào? | 1 | The owner | C7 | ⏹️ Closed (Không còn hiệu lực): Đã chuyển sang solo owner |
 | Q-011 | "Monetized" (AC1) là nhóm chia sẻ doanh thu quảng cáo (1.000 sub + 8.000 watch hours / 20M Shorts views từ 2027) hay nhóm Fan Funding (500 sub, không có tiền ads)? | 1 | The owner | C5, AC1 | ✅ Closed: Nhóm chia sẻ doanh thu quảng cáo (ad-revenue tier, xác nhận 2026-11-02) |
 | Q-012 | Pilot video: giữ vụ Ngao Thái 5/2021 và viết lại chỉ từ dữ kiện có nguồn, hay chọn một vụ khác có hồ sơ chính thức đầy đủ hơn? | 3 | The owner | C1, A4 | ✅ Closed: ban đầu *"chọn a"* (SRC-39, D-003), rồi đổi sang **(b)** cùng ngày (SRC-40, [D-004](Decisions/D-004_choose-new-pilot-case.md)) |
@@ -322,6 +324,7 @@ Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. R
 | SRC-152 | Wikipedia, "Indrapura (Champa)" — https://en.wikipedia.org/wiki/Indrapura_(Champa) : ghi Đồng Dương bị ném bom tháng 8/1969 (dẫn Southworth 2001) | Nguồn thứ cấp | Kiểm tra 2026-11-04; [bản lưu](Evidence/SRC-152.txt) |
 | SRC-153 | ElevenLabs Docs, "Best practices: Controls" — https://elevenlabs.io/docs/best-practices/prompting/controls : Eleven v4 không nhận thẻ `<break>`; IPA đặt giữa hai dấu `/`; tốc độ 0,7 đến 1,2 | Tài liệu chính thức của công cụ | Kiểm tra 2026-11-04; [bản lưu](Evidence/SRC-153.txt) |
 | SRC-154 | Be Vietnam Pro trên Google Fonts — https://github.com/google/fonts/tree/main/ofl/bevietnampro : giấy phép SIL Open Font License 1.1 | Kho chính thức của Google Fonts | Kiểm tra 2026-11-04; [bản lưu](Evidence/SRC-154.txt) |
+| SRC-155 | Owner trong chat: *"duyệt hết, mà ko phải mình làm video kiểm chứng sao?"* | The owner | 2026-11-04 |
 | SRC-74 | Podcastor, "How to Start a True Crime YouTube Channel" — https://podcastor.ai/blog/how-to-start-a-true-crime-youtube-channel | Hướng dẫn của công ty bán công cụ (Assumption) | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-74.txt); nguồn an toàn hơn và cảnh báo AP, Reuters |
 
 ## 8. Case studies (Hồ sơ tình huống thực chiến)

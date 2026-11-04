@@ -3,10 +3,10 @@
 | Field | Value |
 | :--- | :--- |
 | Version | 0.4 (2026-11-04): chuyển sang mẫu kịch bản (`.agents/templates/video-script.md`): bảng lời và hình gộp, chỉ đạo giọng, đầu vào cho công cụ giọng AI, chữ trên màn hình, âm thanh, sổ quyền tài nguyên, xuất và đăng; lời đọc không đổi · 0.3: sửa theo kiểm độc lập lần 2 · 0.2: theo lần 1 · 0.1: bản đầu |
-| Status | Draft bản 4: lời đọc như bản 3 (qua kiểm độc lập lần 3); phần mới qua kiểm độc lập lần 5; chờ owner duyệt (C7) |
+| Status | **Owner duyệt** bản 4 và font ([D-018](../../../../Decisions/D-018_pilot01-script-font-and-q009.md), 2026-11-04) |
 | Tests | A10, R-14 (không phải đọc lại tài liệu); câu mở cho KPI-1 |
-| Brief | [Pilot-Brief](Pilot-Brief.md) · Task [EPIC-006B](../../../../../Tasks/epics/EPIC-006_derisk-museum-object-stories/incomplete/EPIC-006B_s2-pilot-script.md) |
-| Next step | Owner duyệt kịch bản và font (§7); owner tạo giọng theo §4 và dựng theo §2 (S-3, EPIC-006D) |
+| Brief | [Pilot-Brief](Pilot-Brief.md) · Task [EPIC-006B](../../../../../Tasks/epics/EPIC-006_derisk-museum-object-stories/completed/EPIC-006B_s2-pilot-script.md) |
+| Next step | Owner chọn tên kênh, tạo tài khoản (EPIC-006C) và chọn phần mềm dựng (G4); owner tạo giọng theo §4 và dựng theo §2, §5, ghi giờ vào [Results](Results.md) (S-3, EPIC-006D) |
 
 **Hiện vật của video này** (đối chiếu trước khi dựng):
 
@@ -105,7 +105,7 @@ So here's the lesson. What a museum writes about an object is not the object. It
 - **Ghi lại sau khi tạo:** số dư credit trước và sau, số lần tạo lại, thời lượng file (PB-4, PB-13, PB-14), ở `Results.md` của video.
 
 ## 5. Chữ trên màn hình và phụ đề
-- **Font:** Be Vietnam Pro, giấy phép SIL Open Font License 1.1, có bộ ký tự tiếng Việt (subset "vietnamese" trong METADATA của Google Fonts, SRC-154); owner kiểm chữ "ĐỒNG DƯƠNG" hiện đúng dấu khi dựng. Cần owner duyệt vì là tư liệu bên thứ ba (C7).
+- **Font:** Be Vietnam Pro, giấy phép SIL Open Font License 1.1, có bộ ký tự tiếng Việt (subset "vietnamese" trong METADATA của Google Fonts, SRC-154); owner kiểm chữ "ĐỒNG DƯƠNG" hiện đúng dấu khi dựng. Owner đã duyệt (C7, D-018).
 - **Chữ:** trắng, bóng tối mờ. Dòng tiêu đề đoạn: e.g. 90 px, đậm (Bold), ở nửa trên khung (khoảng y 300–500). Phụ đề: e.g. 54 px, thường (Regular), tối đa hai dòng, ngay trên lề dưới của vùng an toàn (khoảng y 1100–1260). Câu trích 1935 kèm tên "Howard Hollis, 1935". `TODO → De-risk phase`: chỉnh cỡ chữ khi owner xem trước trên điện thoại.
 - **Khung cận và chữ theo đoạn** (vị trí tính trên ảnh print của hiện vật):
 
@@ -132,7 +132,7 @@ So here's the lesson. What a museum writes about an object is not the object. It
 | :--- | :--- | :--- | :--- |
 | Ảnh hiện vật 1935.147 (web, print, full) | Cleveland Open Access | CC0 trong bản ghi (SRC-149); không dùng nhãn hiệu bảo tàng (SRC-127); owner cho phép ảnh CC0 (D-014) | 2026-11-04 |
 | Bản đồ một đoạn bờ biển miền Trung (không vẽ đường biên quốc gia, nên không đụng tới việc thể hiện lãnh thổ, kể cả Hoàng Sa và Trường Sa); đường Paris → Cleveland | Kênh tự vẽ; không dùng ô bản đồ hay dữ liệu bản đồ của bên thứ ba | Của kênh | — |
-| Font Be Vietnam Pro | Google Fonts | SIL OFL 1.1 (SRC-154); **chờ owner duyệt** | 2026-11-04 |
+| Font Be Vietnam Pro | Google Fonts | SIL OFL 1.1 (SRC-154); owner duyệt (D-018) | 2026-11-04 |
 | Giọng đọc | ElevenLabs Starter, giọng Adam | Điều khoản gói (SRC-27, D-006) | 2026-11-02 |
 | Câu trích 1935 (một câu ngắn) | Bài của Howard Hollis (SRC-150) | Trích ngắn để bình luận; không dùng ảnh trang bản tin | 2026-11-04 |
 | Nhạc, hiệu ứng | Không dùng (§6) | — | — |
@@ -143,7 +143,7 @@ So here's the lesson. What a museum writes about an object is not the object. It
 - **Tiêu đề (YouTube Shorts, nháp):** "A museum called him Shiva in 1935. Today it says something else." Khớp SC-1, SC-2 (PB-10).
 - **Chú thích (TikTok, Reels, nháp):** "In 1935 a museum called this Cham statue from Vietnam the god Shiva. Today its record says he is someone else. Who wrote it, and when? #Champa #Vietnam #museum #arthistory"
 - **Dòng ghi nguồn (mọi nền tảng):** "Image: The Cleveland Museum of Art, Open Access (CC0), Enthroned planetary deity, 1935.147. Sources: museum record; Cleveland Museum of Art Bulletin, October 1935; VietnamPlus, 16 Sep 2026." Không logo, không câu ngụ ý bảo tàng bảo trợ (PB-11).
-- **Khai báo AI:** theo câu trả lời Q-009 của owner (PB-7). TikTok không đòi khai báo giọng TTS chung (SRC-120). YouTube (SRC-6) và Facebook Reels (nhãn "AI info" khi Meta phát hiện hoặc người đăng tự khai, SRC-123): theo Q-009.
+- **Khai báo AI:** theo Q-009 (D-018): ghi "Narration: AI voice" ở cuối mô tả; không tích ô của YouTube vì video không có hình AI trông như thật (PB-7). TikTok không đòi khai báo giọng TTS chung (SRC-120). YouTube (SRC-6) và Facebook Reels (nhãn "AI info" khi Meta phát hiện hoặc người đăng tự khai, SRC-123): theo Q-009.
 
 ## 9. Tự kiểm theo brief và chính sách
 - **Không đọc lại tài liệu:** các chi tiết của bản ghi hiện tại (F-6 đến F-9) không còn đứng một mình theo thứ tự của bản ghi; mỗi chi tiết đặt cạnh cách đọc năm 1935 (F-3), nên phần này là so sánh của kênh. Phần còn lại: bối cảnh di tích từ nguồn Việt Nam, phản bác câu 1935 bằng dữ kiện về người Chăm hôm nay (F-15), bài học. Kết luận: có biến đổi thật, nhưng chỉ YouTube mới kết luận được (PB-1 Partly).
@@ -159,4 +159,4 @@ So here's the lesson. What a museum writes about an object is not the object. It
 | 3 (2026-11-04) | Kiểm độc lập | Đạt cho owner: 0 lỗi chặn, 3 cần sửa, 4 nit | Câu về tấm bia viết đúng như nguồn (không "still"), F-15 ghi nguồn là đoạn giới thiệu; "label" đổi thành "record" và bài học nói về "what a museum writes"; §6 và brief cập nhật bản 3; F-9 ghi suy luận; "called" thay "was sure"; bỏ chữ "French"; cột giây kéo theo độ dài ước tính |
 | 4 (2026-11-04) | Kiểm độc lập | Chưa đạt: 1 lỗi chặn (bản đồ có thể chạm việc thể hiện lãnh thổ), 5 cần sửa, 5 nit | Bản đồ chỉ còn một đoạn bờ biển miền Trung, không đường biên, không dữ liệu bản đồ bên thứ ba; thẻ `[thoughtfully]` thay `[thoughtful]` (đúng thẻ owner đã dùng); chú thích bỏ "label", "very differently"; khai báo AI cho Reels theo SRC-123 và Q-009; chỉ mục trong brief sửa theo bố cục mới; thêm bảng khung cận và chữ theo SC, cỡ chữ, vị trí phụ đề; cột giây tính lại ở 150 từ mỗi phút; con số kỹ thuật gắn `TODO → De-risk phase` |
 | 5 (2026-11-04) | Kiểm độc lập | Đạt cho owner: 0 lỗi chặn, 2 cần sửa, 5 nit | Sửa chỉ mục và trạng thái trong brief; thống nhất chữ SC-4; thêm chữ "WHICH PLANET?" vào SC-9; "A CHAM CLAN TODAY" thay "Cham community today"; khoảng giây 100–117 |
-| Owner | anhembedded | Chờ | — |
+| Owner | anhembedded | Duyệt bản 4 và font: *"duyệt hết"* (2026-11-04, D-018) | — |

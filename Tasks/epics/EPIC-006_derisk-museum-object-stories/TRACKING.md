@@ -17,8 +17,8 @@ gantt
 
     section De-risk
     EPIC-006A S-1 danh sách hiện vật     :done, a, 2026-11-04, 1d
-    EPIC-006B S-2 kịch bản video thử     :active, b, 2026-11-04, 2d
-    EPIC-006C Owner Q-009 và tài khoản   :c, 2026-11-05, 3d
+    EPIC-006B S-2 kịch bản video thử     :done, b, 2026-11-04, 1d
+    EPIC-006C Owner Q-009 và tài khoản   :active, c, 2026-11-04, 3d
     EPIC-006D S-3 dựng và đo giờ         :d, after b, 2d
     EPIC-006E S-4 đăng và đọc số liệu    :e, after d, 7d
     EPIC-006F Kết luận Gate 3            :f, after e, 1d
@@ -32,8 +32,8 @@ gantt
 | Id | Task | Branch / PR | Risk | Status | Target / Merged |
 | :--- | :--- | :--- | :-: | :--- | :--- |
 | [EPIC-006A](completed/EPIC-006A_s1-object-shortlist.md) | S-1 | `main` | 🔴 | ✅ Done | 2026-11-04 |
-| [EPIC-006B](incomplete/EPIC-006B_s2-pilot-script.md) | S-2 | `main` | 🔴 | 🟡 In progress | — |
-| [EPIC-006C](incomplete/EPIC-006C_owner-limits-accounts.md) | Owner | `main` | 🟡 | 🔵 Planned | — |
+| [EPIC-006B](completed/EPIC-006B_s2-pilot-script.md) | S-2 | `main` | 🔴 | ✅ Done | 2026-11-04 |
+| [EPIC-006C](incomplete/EPIC-006C_owner-limits-accounts.md) | Owner | `main` | 🟡 | 🟡 In progress | — |
 | [EPIC-006D](incomplete/EPIC-006D_s3-produce-measure.md) | S-3 | `main` | 🔴 | 🔵 Planned | — |
 | [EPIC-006E](incomplete/EPIC-006E_s4-publish-read.md) | S-4 | `main` | 🔴 | 🔵 Planned | — |
 | [EPIC-006F](incomplete/EPIC-006F_gate3-verdict.md) | Gate 3 của AMN-8 | `main` | 🟡 | 🔵 Planned | — |
@@ -47,6 +47,7 @@ gantt
 | 2026-11-04 | Scaffold | Epic tạo theo D-017; 6 task con. |
 | 2026-11-04 | EPIC-006A | Done: 20 hiện vật CC0 của Cleveland, nguồn gốc trước 1970; A11 Holds; mạch Việt Nam mỏng (AMN-8 DS-10). Tiếp: EPIC-006B. |
 | 2026-11-04 | EPIC-006B | Brief và kịch bản bản 3; kiểm độc lập lần 3 đạt; chờ owner duyệt. |
+| 2026-11-04 | EPIC-006B | Done: owner duyệt kịch bản bản 4, font, Q-009 (D-018). Tiếp: EPIC-006C (tên kênh, tài khoản), phần mềm dựng, EPIC-006D. |
 
 ---
 
@@ -54,5 +55,6 @@ gantt
 
 | Blocker or dependency | Tasks affected | Resolution / owner | Status |
 | :--- | :--- | :--- | :--- |
-| Q-009: giới hạn của owner | EPIC-006E | The owner | 🟡 Open |
+| Q-009: giới hạn của owner | EPIC-006E | The owner (D-018) | ✅ Closed |
+| Tên kênh, cách dùng tài khoản; phần mềm dựng (G4) | EPIC-006C, D | The owner, theo phương án trợ lý gửi | 🟡 Open |
 | Tài khoản ba nền tảng | EPIC-006E | The owner | 🟡 Open |

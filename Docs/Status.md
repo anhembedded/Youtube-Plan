@@ -7,14 +7,13 @@ Nguồn: [Docs/README.md §1a](README.md#1a-waiting-for-the-owner).
 
 | Việc | Phương án | Khuyến nghị | Hỏi ngày |
 | :--- | :--- | :--- | :--- |
-| Duyệt font Be Vietnam Pro (SIL OFL 1.1, SRC-154) cho chữ trên video | Duyệt; chọn font khác | Duyệt: miễn phí, dùng thương mại được, có dấu tiếng Việt | 2026-11-04 |
-| Duyệt kịch bản video thử 01 của AMN-8 ([S-2](Niches/AMN-8_Museum-Object-Stories/Videos/dong-duong-planetary-deity-2026/S2_facts-and-script.md), [brief](Niches/AMN-8_Museum-Object-Stories/Videos/dong-duong-planetary-deity-2026/Pilot-Brief.md)) | Duyệt; sửa; bỏ hiện vật này | Duyệt: qua 3 lần kiểm độc lập; xem riêng câu trích 1935 về người Chăm | 2026-11-04 |
-| Q-009: giới hạn của owner (lộ mặt, khai báo AI) | — | Trả lời trước video thử của AMN-8 | 2026-10-29 |
+| Tên kênh và cách dùng tài khoản cho loạt thử của AMN-8 (EPIC-006C) | Tài khoản riêng cho ngách; một kênh chung cho mọi ngách | Tài khoản riêng cho ngách; tên chọn trong danh sách trợ lý gửi | 2026-11-04 |
+| Phần mềm dựng cho video thử 01 (G4) | DaVinci Resolve Free; CapCut desktop; Clipchamp miễn phí | Dùng phần mềm owner đã quen; nếu chưa quen, Clipchamp miễn phí | 2026-11-04 |
 
 ## 2. Khoảng cách tới video thử đầu tiên
 Chưa có video thử nào được đăng.
 - Epic De-risk trên bảng: [EPIC-006](../Tasks/epics/EPIC-006_derisk-museum-object-stories/README.md) (🟡 In progress (A xong))
-- Việc chờ owner: 3 (§1).
+- Việc chờ owner: 2 (§1).
 
 ## 3. Ngách
 Nguồn: [Sổ ngách](Niches/README.md).
@@ -55,7 +54,6 @@ Nguồn: [Docs/README.md §5](README.md#5-open-question-register).
 | :--- | :--- | :--- | :--- |
 | Q-002 | Ngân sách hàng tháng cho công cụ là bao nhiêu (USD)? | The owner | Open: *"Chưa quyết định"*; chốt muộn nhất tại Plan gate |
 | Q-008 | Dự án có deadline hoàn thành không? | The owner | Open: *"Chưa quyết định"*; chốt muộn nhất tại Plan gate |
-| Q-009 | Owner có đặt ra giới hạn nào không (không lộ mặt, quy định khai báo AI)? | The owner | Open, chưa hỏi; cần trước pilot video |
 | Q-014 | Hook 30 giây đầu: nêu mức đặt cược của câu chuyện ngay (ví dụ 21 người không về) để giữ chân, hay tránh từ khóa nhạy cảm trong 30 giây đầu để giữ quảng cáo? Cold open hiện nêu mức đặt cược ở khoảng giây 41 | The owner | Open; `TODO → De-risk phase`: quyết định sau khi có số Intro của video thử |
 
 ## 6. Epic
@@ -68,4 +66,4 @@ Nguồn: [Bảng công việc](../Tasks/README.md).
 | [EPIC-003](../Tasks/epics/EPIC-003_discover-vietnamese-legends-sleep/README.md) | Discover ngách Truyền thuyết và truyện cổ Việt Nam để nghe trước khi ngủ (AMN-5) | ⏸️ Tạm dừng: giới hạn hai ngách cùng làm (PRO-002), ưu tiên AMN-8, AMN-9 (D-013) | Owner quyết có mở lại không |
 | [EPIC-004](../Tasks/epics/EPIC-004_discover-museum-object-stories/README.md) | Discover ngách Câu chuyện một hiện vật bảo tàng (AMN-8) | ✅ Discover xong; Gate 2 đã duyệt (2026-11-04) | De-risk ở EPIC-006 (D-017) |
 | [EPIC-005](../Tasks/epics/EPIC-005_project-operating-system/README.md) | Hệ vận hành dự án (PRO-002) | 🟡 R0 đến R4 xong | R5 chạy thử trên Discover AMN-9, sau De-risk AMN-8 (D-017) |
-| [EPIC-006](../Tasks/epics/EPIC-006_derisk-museum-object-stories/README.md) | De-risk AMN-8: video thử đầu tiên | 🟡 In progress (A xong) | EPIC-006B: owner duyệt kịch bản; owner: Q-009 và tài khoản |
+| [EPIC-006](../Tasks/epics/EPIC-006_derisk-museum-object-stories/README.md) | De-risk AMN-8: video thử đầu tiên | 🟡 In progress (A xong) | EPIC-006C: tên kênh, tài khoản; phần mềm dựng; rồi EPIC-006D tạo giọng và dựng |

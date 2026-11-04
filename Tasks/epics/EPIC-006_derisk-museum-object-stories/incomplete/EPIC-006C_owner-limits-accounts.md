@@ -1,6 +1,6 @@
 # EPIC-006C — Owner: trả lời Q-009 (lộ mặt, khai báo AI); tạo tài khoản YouTube, TikTok, Facebook cho ngách
 
-**Status:** 🔵 Planned
+**Status:** 🟡 In progress
 **Source:** [D-017](../../../../Docs/Decisions/D-017_amn8-derisk-first-amn9-later.md); Gate 2 của AMN-8
 **Risk:** 🟡
 **Size:** M
@@ -15,8 +15,9 @@
 Giả định rủi ro nhất của AMN-8 ở [Discover AMN-8 §8b](../../../../Docs/Niches/AMN-8_Museum-Object-Stories/Research/Discover.md).
 
 ## 3. Acceptance criteria
-- [ ] 1. Owner trả lời Q-009 (lộ mặt, khai báo AI); câu trả lời ghi ở `Docs/README.md` §5 và đổi các PB liên quan (C5 d, e).
-- [ ] 2. Owner tạo tài khoản YouTube, TikTok, Facebook cho ngách (C7, DL1); không ghi thông tin tài khoản vào repo; ngày tạo ghi lại làm biến gây nhiễu (KPI-1, Validation-Strategy §3).
+- [x] 1. Owner trả lời Q-009 (lộ mặt, khai báo AI); câu trả lời ghi ở `Docs/README.md` §5 và đổi các PB liên quan (C5 d, e). Xong: D-018.
+- [ ] 2. Owner chọn tên kênh và cách dùng tài khoản (tài khoản riêng cho ngách hay chung), ghi thành decision record (C7, Validation-Strategy §3).
+- [ ] 3. Owner tạo tài khoản YouTube, TikTok, Facebook cho ngách (C7, DL1); không ghi thông tin tài khoản vào repo; ngày tạo ghi lại làm biến gây nhiễu (KPI-1, Validation-Strategy §3).
 
 ## 5. Output
 | File or place | Change |
