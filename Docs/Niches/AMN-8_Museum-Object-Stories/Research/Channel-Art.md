@@ -73,7 +73,9 @@ Loại: SL-4 (tượng thờ), SL-5 (chi phí, quyền). SL-1 rõ nhất ở c�
 
 | File | Dùng cho |
 | :--- | :--- |
-| [avatar-B-bear.jpg](Channel-Art/avatar-B-bear.jpg) (800×800) | Ảnh đại diện ba nền tảng (đề xuất) |
+| [avatar-B-bear-wide.jpg](Channel-Art/avatar-B-bear-wide.jpg) (800×800) | Ảnh đại diện ba nền tảng (đề xuất, bản 2: khung rộng hơn để tai và chân không bị cắt trong khung tròn; owner yêu cầu 2026-11-04) |
+| [avatar-B-bear-wider.jpg](Channel-Art/avatar-B-bear-wider.jpg) | Bản rộng hơn nữa; [xem trước](Channel-Art/preview-wide.png) |
+| [avatar-B-bear.jpg](Channel-Art/avatar-B-bear.jpg) | Bản 1 (khung chặt, tai bị cắt) |
 | [avatar-A-monogram.png](Channel-Art/avatar-A-monogram.png), [avatar-C-vase.jpg](Channel-Art/avatar-C-vase.jpg) | Phương án khác |
 | [banner-2560x1440.jpg](Channel-Art/banner-2560x1440.jpg) | Ảnh bìa YouTube (không có khung đỏ) |
 
