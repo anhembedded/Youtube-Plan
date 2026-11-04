@@ -1,6 +1,6 @@
 # Bộ tiêu chí chọn ngách (nguồn duy nhất)
 
-**Phiên bản:** 1.2 (2026-11-04: thêm §4, mười mảng bằng chứng DA-1 đến DA-10 mà Discover của mọi ngách phải phủ; một ô chỉ được ✅ khi mảng nuôi nó có bằng chứng) · 1.1 (2026-11-04: thêm CR-42 đến CR-44 cho video ngắn, theo [D-012](../../../../Decisions/D-012_validate-niche-with-short-video-first.md)); 1.0 (2026-11-03) · **Thay cho:** các tiêu chí rải rác ở [ma trận 5 trụ cột cũ](../Research/Market-and-Genres-2026-11-02.md), Discover §9.1 cũ (CR-22), [Niche-Red-Team §4](../Research/Niche-Red-Team.md) (CR-23, CR-24) và [Demand-Criteria](Demand-Criteria.md) (CR-30 đến CR-37)
+**Phiên bản:** 1.3 (2026-11-04: thêm §5, các mã Clarify mà Discover của một ngách phải trả lời, và quy tắc rủi ro thành mã R) · 1.2 (2026-11-04: thêm §4, mười mảng bằng chứng DA-1 đến DA-10 mà Discover của mọi ngách phải phủ; một ô chỉ được ✅ khi mảng nuôi nó có bằng chứng) · 1.1 (2026-11-04: thêm CR-42 đến CR-44 cho video ngắn, theo [D-012](../../../../Decisions/D-012_validate-niche-with-short-video-first.md)); 1.0 (2026-11-03) · **Thay cho:** các tiêu chí rải rác ở [ma trận 5 trụ cột cũ](../Research/Market-and-Genres-2026-11-02.md), Discover §9.1 cũ (CR-22), [Niche-Red-Team §4](../Research/Niche-Red-Team.md) (CR-23, CR-24) và [Demand-Criteria](Demand-Criteria.md) (CR-30 đến CR-37)
 
 ## At a glance
 | | |
@@ -83,4 +83,17 @@ Discover của mọi ngách phủ đủ mười mảng, mỗi mảng có kết l
 | DA-8 | Chính sách và rủi ro | Điều nào của các nền tảng áp vào ngách (C5); người thật; nhãn AI | [YouTube-Policies-Compliance](YouTube-Policies-Compliance.md); Clarify C5 | CR-36, CR-40 |
 | DA-9 | Sản xuất và chi phí | Hình làm thế nào, giọng tốn bao nhiêu, giờ mỗi video (ước tính ghi rõ; đo ở De-risk) | [CR-22](CR-22_Visual-Cost-Test.md) | CR-35, CR-37, CR-22, CR-44 |
 | DA-10 | Hệ thống và phản chứng | Vòng phản hồi, độ trễ, biến số bị bỏ sót; ba câu hỏi bác bỏ, ba bẫy, TR-1 đến TR-5 | [System-Thinking](System-Thinking.md); [Failure-Traps](Failure-Traps.md) | Lớp 3 |
+
+## 5. Truy vết về Clarify
+Discover của một ngách giải quyết các mã của [Clarify](../../Clarify/Clarify.md) cho ngách đó, không chỉ chấm tiêu chí. Mỗi mã dưới đây có một dòng trong bản Discover của ngách (mục "Đối chiếu Clarify"): đã trả lời cho ngách này, chuyển phase nào, hoặc mâu thuẫn cần owner. Sinh ra từ: Discover của AMN-8 chỉ chấm CR, không đối chiếu Clarify (2026-11-04).
+
+| Mã Clarify | Discover của ngách phải trả lời | Mảng |
+| :--- | :--- | :--- |
+| P2, P4, P5 | Ngách này gỡ được nỗi đau nào, phần nào chưa | DA-1, DA-2 |
+| O3, O4, O5 | Ngách góp gì cho mục tiêu; phần "bài học" (O4, AC5) làm thế nào với ngách này | DA-2, DA-4 |
+| G1 đến G9 | Với ngách này: ngôn ngữ và khán giả (G2), định dạng (G3), công cụ (G4), nguồn câu chuyện (G5), nguồn thu (G6), tăng trưởng (G7), nền tảng (G8), ngưỡng (G9); G1 là quyết định của owner | DA-1 đến DA-9 |
+| C1, C2, C3, C5, C7, C8 | Ngách có vướng ràng buộc nào: tư liệu bên thứ ba (C1, C7), chi phí (C2), giờ (C3), chính sách (C5), nơi owner sống (C8) | DA-6, DA-8, DA-9, DA-5 |
+| A6, A8, A9 và giả định mới | Giả định nào của Clarify được ngách làm mạnh hay yếu đi; giả định mới của ngách ghi mã A và vào sổ giả định | DA-2, DA-4, DA-9 |
+| AC5, AC6 | Ngách đo được tiêu chí nghiệm thu thế nào | DA-4 |
+| R-n | Mỗi rủi ro tìm thấy thành một dòng R trong [Approach §7](../../Approach.md#7-risk-register), ghi tên ngách; không chỉ ghi là phát hiện DS | DA-8, DA-10 |
 

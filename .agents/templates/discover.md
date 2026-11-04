@@ -1,5 +1,5 @@
 ---
-description: The format of a Discover document — the project Discover (Docs/Project-Management/Discover/Discover.md) or an epic's discover/README.md. Research before any choice, layer by layer, ending in the unknowns De-risk must prove. Copy it, fill every brace, delete this front matter and instructional comments.
+description: The format of a Discover document — the project Discover (Docs/Project-Management/Discover/Discover.md) or an epic's research under `Docs/` (never inside the epic folder; a niche uses niche-discover.md). Research before any choice, layer by layer, ending in the unknowns De-risk must prove. Copy it, fill every brace, delete this front matter and instructional comments.
 ---
 
 # Discover — {the project, or EPIC-{nnn} short title}

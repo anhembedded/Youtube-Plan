@@ -7,10 +7,10 @@ description: The format of an epic's README.md under Tasks/epics/EPIC-nnn_slug/ 
 <!-- Choose one status. Remove optional fields and instructional comments when copying. -->
 - **Status:** {🔵 Planned / 🟡 Phase n in progress / ✅ Done (YYYY-MM-DD) / ❌ Cancelled (YYYY-MM-DD; reason)}
 - **Origin:** {PRO-nnn, the Plan document, or the owner's words quoted once and translated}
-- **North star:** {the project document under `Docs/` this epic delivers, or its `charter/README.md`; the epic summarises it and does not repeat it}
+- **North star:** {the project document under `Docs/` this epic delivers, or its charter under `Docs/`; the epic summarises it and does not repeat it}
 - **Phases:** {one entry per optional phase, written or skipped with the reason (create-epic §4), e.g. `Charter: skipped — project Clarify covers it · Discover: written · De-risk: skipped — no costly assumption`}
 - **Tracking:** the epic's `TRACKING.md` (required; its Gantt is refreshed whenever a child changes state)
-- **Decisions (optional):** {decisions/D-{nnn}_{slug}.md — one line per record}
+- **Decisions (optional):** {Docs/Decisions/D-{nnn}_{slug}.md — one line per record}
 - **Dependencies:** {other epic or task links and prerequisites, or None}
 
 ---

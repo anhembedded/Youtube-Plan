@@ -11,7 +11,7 @@
 ---
 
 ## 1. Context and problem
-Discover bản 1.0 bỏ sót bốn mảng bằng chứng của [Niche-Criteria §4](../../../../Docs/Project-Management/Initiation-phase/Discover/Frameworks/Niche-Criteria.md) ([Discover của epic §4.6](../discover/README.md)).
+Discover bản 1.0 bỏ sót bốn mảng bằng chứng của [Niche-Criteria §4](../../../../Docs/Project-Management/Initiation-phase/Discover/Frameworks/Niche-Criteria.md) ([Discover của epic §4.6](../../../../Docs/Niches/AMN-8_Museum-Object-Stories/Research/Discover.md)).
 
 ## 2. Evaluation criteria
 Câu hỏi của DA-2 đến DA-5 và DA-10 ở Niche-Criteria §4; chấm lại theo §1 và §2.
@@ -27,10 +27,10 @@ Nguồn chính thức và bài nghiên cứu trước, blog là Assumption.
 ## 5. Output
 | File or place | Change |
 | :--- | :--- |
-| `Tasks/epics/EPIC-004_discover-museum-object-stories/discover/README.md` | §4 thêm DA-2 đến DA-5; §5, §7 chấm lại |
+| `Docs/Niches/AMN-8_Museum-Object-Stories/Research/Discover.md` | §4 thêm DA-2 đến DA-5; §5, §7 chấm lại |
 
 ## 6. Verification
 Mở link nguồn để kiểm từng kết luận.
 
 ## Notes (written when done)
-DA-2 đến DA-5 và DA-10 ở [Discover của epic §4.7 đến §4.11](../discover/README.md) (SRC-133 đến SRC-140); chấm lại §5; đề xuất Gate 2 §7.
+DA-2 đến DA-5 và DA-10 ở [Discover của epic §4.7 đến §4.11](../../../../Docs/Niches/AMN-8_Museum-Object-Stories/Research/Discover.md) (SRC-133 đến SRC-140); chấm lại §5; đề xuất Gate 2 §7.

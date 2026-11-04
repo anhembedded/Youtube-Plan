@@ -1,5 +1,5 @@
 ---
-description: The format of a De-risk index — the project De-risk (Docs/Project-Management/De-risk/De-risk.md) or an epic's derisk/README.md — throwaway spikes that confirm or overturn provisional choices, one file per spike beside it. Copy it, fill every brace, delete this front matter and instructional comments.
+description: The format of a De-risk index — the project De-risk (Docs/Project-Management/De-risk/De-risk.md) or an epic's De-risk index under `Docs/` (never inside the epic folder) — throwaway spikes that confirm or overturn provisional choices, one file per spike beside it. Copy it, fill every brace, delete this front matter and instructional comments.
 ---
 
 # De-risk — {the project, or EPIC-{nnn} short title}

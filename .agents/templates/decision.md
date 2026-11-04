@@ -1,5 +1,5 @@
 ---
-description: The format of a decision record (ADR, Nygard 2011) — Docs/Decisions/D-nnn_slug.md for a project-wide choice or an epic's decisions/D-nnn_slug.md. One global D-nnn sequence, every record in the decision log of Docs/README.md §4. Copy it, fill every brace, delete this front matter.
+description: The format of a decision record (ADR, Nygard 2011) — Docs/Decisions/D-nnn_slug.md for every choice, including one made inside an epic. One global D-nnn sequence, every record in the decision log of Docs/README.md §4. Copy it, fill every brace, delete this front matter.
 ---
 
 # D-{nnn} — {the decision as one sentence}

@@ -4,7 +4,7 @@
 | :--- | :--- |
 | Version | 0.3 (Draft, 2026-11-03): thêm kho truyện (§4.1b), nhịp đăng (§4.2b), chính sách (§4.3), chi phí giọng (§4.4), kiểm chứng (§4.5), hình (§4.6) |
 | Status | Đang làm; chưa chọn giải pháp; owner duyệt hoặc loại ở cuối epic |
-| Inputs | [Sàng lọc §2.6, §2.7](../../../../Docs/Project-Management/Initiation-phase/Discover/Research/Niche-Screening-2026-11.md); [Niche.md](../../../../Docs/Niches/AMN-5_Vietnamese-Legends-for-Sleep/Niche.md); số đo 2026-11-03 |
+| Inputs | [Sàng lọc §2.6, §2.7](../../../Project-Management/Initiation-phase/Discover/Research/Niche-Screening-2026-11.md); [Niche.md](../Niche.md); số đo 2026-11-03 |
 | Next step | Hoàn thành EPIC-003C đến G |
 
 **Câu hỏi nghiên cứu:** *Kể truyền thuyết và truyện cổ Việt Nam bằng tiếng Anh, dạng video dài để người lớn nghe trước khi ngủ, có chỗ đứng không, khi biết kho truyện, đối thủ, chính sách và chi phí?*
@@ -140,7 +140,7 @@ Tối đa 30 video mới nhất mỗi kênh mà trang kênh trả về:
 ### 4.4 Chi phí giọng và độ dài lời đọc (EPIC-003F; ước tính, chưa đo)
 **Dữ kiện dùng để tính:**
 - Giá ElevenLabs (Fact, SRC-94, kiểm 2026-11-03): Starter 6 USD/tháng, 30.000 credit; Creator 22 USD/tháng, 121.000 credit; Pro 99 USD/tháng, 600.000 credit; với mô hình V2 Multilingual, 1 ký tự bằng 1 credit; mô hình Flash/Turbo dùng qua API tốn 0,5 đến 1 credit mỗi ký tự.
-- Owner đo được 1 ký tự bằng 1 credit với giọng Adam ([D-006](../../../../Docs/Decisions/D-006_use-elevenlabs-starter-for-pilot.md)).
+- Owner đo được 1 ký tự bằng 1 credit với giọng Adam ([D-006](../../../Decisions/D-006_use-elevenlabs-starter-for-pilot.md)).
 - Kịch bản S-2 có 1.890 từ và 11.073 ký tự lời đọc, tức khoảng 5,86 ký tự mỗi từ (đếm trên văn bản).
 - **Giả định:** tốc độ đọc 120 đến 150 từ mỗi phút (video ngủ đọc chậm, nên nghiêng về 120). Chưa đo với giọng Adam; đo được ngay nếu owner cho biết độ dài file âm thanh S-2 đã tạo.
 
@@ -205,4 +205,4 @@ Chưa đề xuất: cần EPIC-003C đến G.
 | DS-6 | Ước tính: 1 giờ lời đọc khoảng 42.000 đến 53.000 ký tự; mỗi tuần một video 1 giờ cần gói Pro 99 USD/tháng, video 30 đến 45 phút vừa gói Creator 22 USD/tháng (SRC-94; tốc độ đọc là giả định). | Ép chọn độ dài và nhịp đăng; đầu vào cho Q-002 | De-risk (đo tốc độ đọc và giờ làm) |
 
 ## Sources
-SRC-5, SRC-6, SRC-73, SRC-76, SRC-77, SRC-86, SRC-88, SRC-90 đến SRC-102; đăng ký ở [Docs/README.md §7](../../../../Docs/README.md).
+SRC-5, SRC-6, SRC-73, SRC-76, SRC-77, SRC-86, SRC-88, SRC-90 đến SRC-102; đăng ký ở [Docs/README.md §7](../../../README.md).

@@ -4,7 +4,7 @@
 | :--- | :--- |
 | Phiên bản | 0.1 (2026-11-03) |
 | Trạng thái | Ứng viên, đang làm Discover; chưa được chọn |
-| Epic Discover | [EPIC-003](../../../Tasks/epics/EPIC-003_discover-vietnamese-legends-sleep/README.md): đo và kết luận ở [discover/README.md](../../../Tasks/epics/EPIC-003_discover-vietnamese-legends-sleep/discover/README.md) |
+| Epic Discover | [EPIC-003](../../../Tasks/epics/EPIC-003_discover-vietnamese-legends-sleep/README.md): đo và kết luận ở [discover/README.md](Research/Discover.md) |
 | Nối với | [Sàng lọc §2.6, §2.7](../../Project-Management/Initiation-phase/Discover/Research/Niche-Screening-2026-11.md); [Clarify G1](../../Project-Management/Initiation-phase/Clarify/Clarify.md) ("truyện dân gian và dã sử") |
 
 ## At a glance

@@ -13,13 +13,13 @@
 ## 1. Context and problem
 
 ### 1.1 Context
-Ngách AMN-4 (lịch sử Trung Quốc kể lại) là ứng viên sau khi bỏ AMN-1; hồ sơ ở [Niche.md](../../../../Docs/Niches/AMN-4_Chinese-History-Retold/Niche.md) cho thấy các trụ cột nguồn, an toàn và tài sản dài hạn có cơ sở, còn độ phủ tiếng Anh, đối thủ, RPM, kiểm chứng và giờ làm chưa biết. Task này trả lời một phần các điều chưa biết đó theo [Discover của epic](../discover/README.md).
+Ngách AMN-4 (lịch sử Trung Quốc kể lại) là ứng viên sau khi bỏ AMN-1; hồ sơ ở [Niche.md](../../../../Docs/Niches/AMN-4_Chinese-History-Retold/Niche.md) cho thấy các trụ cột nguồn, an toàn và tài sản dài hạn có cơ sở, còn độ phủ tiếng Anh, đối thủ, RPM, kiểm chứng và giờ làm chưa biết. Task này trả lời một phần các điều chưa biết đó theo [Discover của epic](../../../../Docs/Niches/AMN-4_Chinese-History-Retold/Research/Discover.md).
 
 ### 1.2 Core problems
-Xem [Discover của epic §2](../discover/README.md): task này giải CR-1, CR-2.
+Xem [Discover của epic §2](../../../../Docs/Niches/AMN-4_Chinese-History-Retold/Research/Discover.md): task này giải CR-1, CR-2.
 
 ## 2. Evaluation criteria
-CR-1, CR-2, định nghĩa ở [Discover của epic §2.2](../discover/README.md).
+CR-1, CR-2, định nghĩa ở [Discover của epic §2.2](../../../../Docs/Niches/AMN-4_Chinese-History-Retold/Research/Discover.md).
 
 ## 3. Acceptance criteria
 - [x] 1. Chọn 20 chủ đề mẫu trong chính sử (có tiêu chí chọn ghi rõ, không chọn các chủ đề nổi tiếng nhất), mỗi chủ đề kèm nguồn đọc được.
@@ -27,16 +27,16 @@ CR-1, CR-2, định nghĩa ở [Discover của epic §2.2](../discover/README.md
 - [ ] 3. Tính CR-1 (số chủ đề đủ điều kiện) và CR-2 (phần chưa có video dài), ghi giới hạn của cách đo.
 
 ## 4. Approach
-Làm theo thứ tự trong tiêu chí; mọi con số có link và ngày kiểm; nguồn chưa đọc hoặc đọc không được ghi rõ là chưa đọc. Kết quả ghi vào [Discover của epic](../discover/README.md) và đăng ký nguồn ở [Docs/README.md §7](../../../../Docs/README.md).
+Làm theo thứ tự trong tiêu chí; mọi con số có link và ngày kiểm; nguồn chưa đọc hoặc đọc không được ghi rõ là chưa đọc. Kết quả ghi vào [Discover của epic](../../../../Docs/Niches/AMN-4_Chinese-History-Retold/Research/Discover.md) và đăng ký nguồn ở [Docs/README.md §7](../../../../Docs/README.md).
 
 ## 5. Output
 | File or place | Change |
 | :--- | :--- |
-| `Tasks/epics/EPIC-002_discover-chinese-history/discover/README.md` | Kết quả của task, mục tương ứng |
+| `Docs/Niches/AMN-4_Chinese-History-Retold/Research/Discover.md` | Kết quả của task, mục tương ứng |
 | `Docs/Evidence/`, `Docs/README.md` §7 | Bản lưu và đăng ký nguồn mới |
 
 ## 6. Verification
 Từng tiêu chí nghiệm thu được kiểm bằng cách mở link nguồn; chưa làm: Not done.
 
 ## Resume
-Đã đo 20 chủ đề trên YouTube (SRC-81) và Wikipedia 12 trên 20 (SRC-83); kết quả ở [Discover §4.1](../discover/README.md). Còn thiếu: ghi nguồn đọc được cho từng chủ đề; đo lại 8 chủ đề Wikipedia; kết luận CR-1, CR-2. Việc tiếp theo: lập cột nguồn gốc cho 20 chủ đề.
+Đã đo 20 chủ đề trên YouTube (SRC-81) và Wikipedia 12 trên 20 (SRC-83); kết quả ở [Discover §4.1](../../../../Docs/Niches/AMN-4_Chinese-History-Retold/Research/Discover.md). Còn thiếu: ghi nguồn đọc được cho từng chủ đề; đo lại 8 chủ đề Wikipedia; kết luận CR-1, CR-2. Việc tiếp theo: lập cột nguồn gốc cho 20 chủ đề.

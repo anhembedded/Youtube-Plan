@@ -2,8 +2,8 @@
 
 - **Status:** 🟡 Discover đang thực hiện
 - **Origin:** Owner, 2026-11-03: *"Note 2 ứng viên này ... làm từng cái 1"*; ứng viên rút ra từ [Sàng lọc §2.7](../../../Docs/Project-Management/Initiation-phase/Discover/Research/Niche-Screening-2026-11.md)
-- **North star:** [Discover của epic](discover/README.md); hồ sơ ngách [Niche.md](../../../Docs/Niches/AMN-5_Vietnamese-Legends-for-Sleep/Niche.md); khung chung [Discover §2](../../../Docs/Project-Management/Initiation-phase/Discover/Discover.md)
-- **Phases:** Charter: skipped — Clarify G1 và D-011 cho phạm vi · Discover: written · De-risk: skipped lúc này, mở epic riêng nếu owner duyệt ngách · Decisions: một decision record cuối epic
+- **North star:** [Discover của epic](../../../Docs/Niches/AMN-5_Vietnamese-Legends-for-Sleep/Research/Discover.md); hồ sơ ngách [Niche.md](../../../Docs/Niches/AMN-5_Vietnamese-Legends-for-Sleep/Niche.md); khung chung [Discover §2](../../../Docs/Project-Management/Initiation-phase/Discover/Discover.md)
+- **Phases:** Charter: skipped — Clarify G1 và D-011 cho phạm vi · Discover: written — output [Docs/Niches/AMN-5_Vietnamese-Legends-for-Sleep/Research/Discover.md](../../../Docs/Niches/AMN-5_Vietnamese-Legends-for-Sleep/Research/Discover.md); epic folder holds only plan and tracking · De-risk: skipped lúc này, mở epic riêng nếu owner duyệt ngách · Decisions: một decision record cuối epic
 - **Tracking:** [TRACKING.md](TRACKING.md)
 - **Decisions:** chưa có
 - **Dependencies:** [D-011](../../../Docs/Decisions/D-011_drop-amn1-and-reopen-niche-selection.md). Ứng viên thứ hai [AMN-6](../../../Docs/Niches/AMN-6_Asia-Through-Old-Travelogues/Niche.md) chờ epic này xong.
@@ -35,7 +35,7 @@
 ## 4. Phase exit criteria
 | Phase | Required outcome | Evidence required to close |
 | :--- | :--- | :--- |
-| Discover | Mọi mục DS của epic có kết luận hoặc chuyển De-risk; ma trận 5 trụ cột của AMN-5 điền bằng số đo có nguồn | [Discover của epic](discover/README.md) §7; owner duyệt hoặc loại ngách |
+| Discover | Mọi mục DS của epic có kết luận hoặc chuyển De-risk; ma trận 5 trụ cột của AMN-5 điền bằng số đo có nguồn | [Discover của epic](../../../Docs/Niches/AMN-5_Vietnamese-Legends-for-Sleep/Research/Discover.md) §7; owner duyệt hoặc loại ngách |
 
 ## 5. Out of scope
 Bài thử dựng video và đo giờ (De-risk); AMN-6 (epic riêng, sau); sản xuất video xuất bản.

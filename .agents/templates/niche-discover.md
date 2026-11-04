@@ -1,5 +1,5 @@
 ---
-description: The output of the Discover of one niche — Tasks/epics/EPIC-nnn_discover-<slug>/discover/README.md, written by .agents/skills/discover-niche/SKILL.md. One subsection per evidence area DA-1 to DA-10 (Niche-Criteria §4); never a criteria list of its own. Copy it, fill every brace, delete this front matter and the comments.
+description: The output of the Discover of one niche — Docs/Niches/AMN-n_<slug>/Research/Discover.md (the epic only plans and tracks), written by .agents/skills/discover-niche/SKILL.md. One subsection per evidence area DA-1 to DA-10 (Niche-Criteria §4); never a criteria list of its own. Copy it, fill every brace, delete this front matter and the comments.
 ---
 
 # Discover — EPIC-{nnn} {tên ngách} (AMN-{n})
@@ -55,7 +55,18 @@ Tiêu chí: chỉ mã của Niche-Criteria; không định nghĩa tiêu chí ri�
 | :--- | :--- | :-: | :--- | :--- |
 | 0 | CR-{n} | {✅ / 🟡 / ❌ / ❔} | DA-{n} | {SRC hoặc mục} |
 
-## 6. Discover findings (EPIC-{nnn} DS)
+## 6. Đối chiếu Clarify
+<!-- Một dòng cho mỗi hàng của Niche-Criteria §5. -->
+| Mã Clarify | Với ngách này | Trạng thái |
+| :--- | :--- | :--- |
+| {G2} | {trả lời, có nguồn} | {Đã trả lời / TODO → De-risk phase / Mâu thuẫn, owner quyết} |
+
+## 6a. Rủi ro (ghi ở Approach §7)
+| R | Rủi ro của ngách | Cách xử lý |
+| :--- | :--- | :--- |
+| R-{n} | {nếu … thì …} | {…} |
+
+## 6b. Discover findings (EPIC-{nnn} DS)
 | ID | Phát hiện | Tác động | Chứng minh bằng |
 | :--- | :--- | :--- | :--- |
 | DS-1 | {…} | {…} | {SRC} |

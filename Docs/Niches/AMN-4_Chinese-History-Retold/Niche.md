@@ -4,7 +4,7 @@
 | :--- | :--- |
 | Phiên bản | 0.2 (2026-11-03): viết lại theo khung của [Discover](../../Project-Management/Initiation-phase/Discover/Discover.md) (ma trận 5 trụ cột, 5 bẫy TR-1 đến TR-5, ba bẫy hệ thống §2.4, Strategy 1, quy chuẩn tuân thủ); phiên bản 0.1 dùng bộ tiêu chí riêng nên đã bỏ |
 | Trạng thái | Ứng viên sau khi bỏ AMN-1 ([D-011](../../Decisions/D-011_drop-amn1-and-reopen-niche-selection.md)); **chưa được chọn**, chờ owner duyệt |
-| Epic Discover | [EPIC-002](../../../Tasks/epics/EPIC-002_discover-chinese-history/README.md): đo và kết luận ở [discover/README.md](../../../Tasks/epics/EPIC-002_discover-chinese-history/discover/README.md) |
+| Epic Discover | [EPIC-002](../../../Tasks/epics/EPIC-002_discover-chinese-history/README.md): đo và kết luận ở [discover/README.md](Research/Discover.md) |
 | Nối với | [Discover §2.2.3](../../Project-Management/Initiation-phase/Discover/Discover.md) (Dã sử, truyền thuyết và bí ẩn triều đại), [Clarify G1](../../Project-Management/Initiation-phase/Clarify/Clarify.md) (có sẵn trong các lựa chọn: "truyện dân gian và dã sử") |
 
 ## At a glance

@@ -1,6 +1,6 @@
 # So sánh mọi ứng viên ngách theo tiêu chí nhu cầu (2026-11-03)
 
-**Phiên bản:** 0.4 (2026-11-04: N2 CR-44 ✅ thành 🟡, kho của N2 chưa đếm) · 0.3 (2026-11-04: thêm phần 4, CR-42 đến CR-44 cho video ngắn theo D-012; owner chưa chốt ngách) · 0.2 (thêm phần 3: CR-38 đến CR-41) · **Tiêu chí:** [Niche-Criteria](../Frameworks/Niche-Criteria.md) · **Nguồn đánh giá:** [Sàng lọc](Niche-Screening-2026-11.md), [EPIC-002](../../../../../Tasks/epics/EPIC-002_discover-chinese-history/discover/README.md), [EPIC-003](../../../../../Tasks/epics/EPIC-003_discover-vietnamese-legends-sleep/discover/README.md), [Sổ ngách](../../../../Niches/README.md)
+**Phiên bản:** 0.4 (2026-11-04: N2 CR-44 ✅ thành 🟡, kho của N2 chưa đếm) · 0.3 (2026-11-04: thêm phần 4, CR-42 đến CR-44 cho video ngắn theo D-012; owner chưa chốt ngách) · 0.2 (thêm phần 3: CR-38 đến CR-41) · **Tiêu chí:** [Niche-Criteria](../Frameworks/Niche-Criteria.md) · **Nguồn đánh giá:** [Sàng lọc](Niche-Screening-2026-11.md), [EPIC-002](../../../../Niches/AMN-4_Chinese-History-Retold/Research/Discover.md), [EPIC-003](../../../../Niches/AMN-5_Vietnamese-Legends-for-Sleep/Research/Discover.md), [Sổ ngách](../../../../Niches/README.md)
 
 ## At a glance
 | | |

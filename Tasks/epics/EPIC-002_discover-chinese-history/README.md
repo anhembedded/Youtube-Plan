@@ -2,8 +2,8 @@
 
 - **Status:** ⏸️ Tạm dừng (2026-11-03): owner chuyển sang các ứng viên AMN-5 và AMN-6 sau khi số đo cho thấy ngách lịch sử đông; số đo và task giữ nguyên
 - **Origin:** Owner, 2026-11-03: *"bắt đầu bước discover của ngách lịch sử đi, tạo dir riêng để làm là được, tạo epic để tracking"*; sau [D-011](../../../Docs/Decisions/D-011_drop-amn1-and-reopen-niche-selection.md) (bỏ AMN-1)
-- **North star:** [Discover của epic](discover/README.md); hồ sơ ngách [Niche.md](../../../Docs/Niches/AMN-4_Chinese-History-Retold/Niche.md); khung đánh giá chung [Discover §2](../../../Docs/Project-Management/Initiation-phase/Discover/Discover.md) và [Clarify](../../../Docs/Project-Management/Initiation-phase/Clarify/Clarify.md)
-- **Phases:** Charter: skipped — Clarify G1 và D-011 đã cho phạm vi · Discover: written (`discover/README.md`) · De-risk: skipped lúc này, mở thành epic riêng nếu owner duyệt ngách (bài thử 2 phút, giờ thật) · Decisions: một decision record cuối epic (owner duyệt ngách)
+- **North star:** [Discover của epic](../../../Docs/Niches/AMN-4_Chinese-History-Retold/Research/Discover.md); hồ sơ ngách [Niche.md](../../../Docs/Niches/AMN-4_Chinese-History-Retold/Niche.md); khung đánh giá chung [Discover §2](../../../Docs/Project-Management/Initiation-phase/Discover/Discover.md) và [Clarify](../../../Docs/Project-Management/Initiation-phase/Clarify/Clarify.md)
+- **Phases:** Charter: skipped — Clarify G1 và D-011 đã cho phạm vi · Discover: written — output [Docs/Niches/AMN-4_Chinese-History-Retold/Research/Discover.md](../../../Docs/Niches/AMN-4_Chinese-History-Retold/Research/Discover.md); epic folder holds only plan and tracking (`discover/README.md`) · De-risk: skipped lúc này, mở thành epic riêng nếu owner duyệt ngách (bài thử 2 phút, giờ thật) · Decisions: một decision record cuối epic (owner duyệt ngách)
 - **Tracking:** [TRACKING.md](TRACKING.md)
 - **Decisions:** chưa có (quyết định chọn ngách ghi ở cuối epic)
 - **Dependencies:** [D-011](../../../Docs/Decisions/D-011_drop-amn1-and-reopen-niche-selection.md); thay thế [EPIC-001C6](../EPIC-001_project-start/cancelled/EPIC-001C6_rescore-niches-visual-cost.md)
@@ -38,7 +38,7 @@
 ## 4. Phase exit criteria
 | Phase | Required outcome | Evidence required to close |
 | :--- | :--- | :--- |
-| Discover | Mọi mục DS của epic có kết luận hoặc được chuyển sang De-risk; ma trận 5 trụ cột của AMN-4 điền bằng số đo có nguồn | [Discover của epic](discover/README.md) §7; owner duyệt hoặc loại ngách (ghi vào [Docs/README.md](../../../Docs/README.md) §3) |
+| Discover | Mọi mục DS của epic có kết luận hoặc được chuyển sang De-risk; ma trận 5 trụ cột của AMN-4 điền bằng số đo có nguồn | [Discover của epic](../../../Docs/Niches/AMN-4_Chinese-History-Retold/Research/Discover.md) §7; owner duyệt hoặc loại ngách (ghi vào [Docs/README.md](../../../Docs/README.md) §3) |
 
 ## 5. Out of scope
 Dựng bài thử 2 phút và đo giờ làm (De-risk, epic riêng nếu ngách được duyệt); sản xuất video xuất bản; mở kênh. Ngách AMN-2 giữ ở dự phòng, không thuộc epic này.

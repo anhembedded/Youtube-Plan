@@ -1,5 +1,5 @@
 ---
-description: The format of a charter (Clarify) — the project Clarify (Docs/Project-Management/Initiation-phase/Clarify/Clarify.md) or an epic's charter/README.md. Why, scope, constraints and acceptance; no solution chosen. Copy it, fill every brace, delete this front matter and instructional comments.
+description: The format of a charter (Clarify) — the project Clarify (Docs/Project-Management/Initiation-phase/Clarify/Clarify.md) or an epic's charter under `Docs/` (never inside the epic folder). Why, scope, constraints and acceptance; no solution chosen. Copy it, fill every brace, delete this front matter and instructional comments.
 ---
 
 # Charter — {the project, or EPIC-{nnn} short title}

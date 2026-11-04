@@ -13,9 +13,9 @@ You are the epic architect and roadmap keeper for the YouTube Plan project. Scaf
 flowchart TD
     Start(["Start /create-epic"]) --> Scan["1. Scan Highest Epic ID<br/>Scan Tasks/epics/ for EPIC-nnn"]
     Scan --> Assess["2. Assess the Phases<br/>Charter, Discover, De-risk: write or skip, with the reason (section 4)"]
-    Assess --> Scaffold["3. Scaffold Directory Tree<br/>incomplete/, completed/ and only the phase folders written"]
+    Assess --> Scaffold["3. Scaffold Directory Tree<br/>README, TRACKING, incomplete/, completed/ only"]
     Scaffold --> Manifest["4. Epic Manifest & Tracking<br/>epic.md to README.md, tracking.md to TRACKING.md with its Gantt"]
-    Manifest --> Phases["5. Phase Documents<br/>charter/, discover/, derisk/, decisions/ as assessed"]
+    Manifest --> Phases["5. Phase Outputs under Docs/<br/>charter, discover, spikes, decisions as assessed"]
     Phases --> Slice["6. Slice Child Tasks<br/>incomplete/EPIC-nnnA_slug.md from task.md, one Gantt bar each"]
     Slice --> Sync["7. Board Synchronization<br/>Update Tasks/README.md and the index"]
     Sync --> Verify["8. Structure, Mermaid & Link Verification"]
@@ -28,40 +28,41 @@ flowchart TD
 - **Governing Rules:** `.agents/skills/Project-Manager/references/framework.md` (gates, triage, routing), `.agents/rules/document-rules.md` (IDs, labels, presentation).
 
 ## 3. Directory Structure & File Convention
-Every epic owns its folder under `Tasks/epics/`. `README.md`, `TRACKING.md` and the task folders are always there; a phase folder exists only when section 4 says the phase is written:
+Every epic owns its folder under `Tasks/epics/`, and that folder holds **only the plan and the tracking**. Phase outputs (charter, research, spikes, decisions) are project documents and live under `Docs/`; the epic links them (owner, 2026-11-04: *"epic dir chỉ để plan và tracking thui, còn output là phai trong docs của dự án"*).
 ```text
 Tasks/epics/
 └── EPIC-{nnn}_{slug}/
-    ├── README.md                  # Hub: outcome, phases, goals, child tasks (.agents/templates/epic.md) — always
-    ├── TRACKING.md                # Gantt, task matrix, 1-line log (.agents/templates/tracking.md) — always
-    ├── charter/README.md          # Clarify for this epic (.agents/templates/charter.md) — conditional
-    ├── discover/README.md         # Research before deciding (.agents/templates/discover.md) — conditional
-    ├── derisk/                    # Spikes (.agents/templates/derisk.md) — conditional
-    │   ├── README.md              #   index and verdicts
-    │   └── S{n}_{slug}.md         #   one file per spike
-    ├── decisions/                 # Decision records (.agents/templates/decision.md) — when a decision exists
-    │   └── D-{nnn}_{slug}.md
-    ├── images/                    # Screenshots and diagrams the documents link — optional
+    ├── README.md                  # Hub: outcome, phases, goals, child tasks, links to outputs (.agents/templates/epic.md)
+    ├── TRACKING.md                # Gantt, task matrix, 1-line log (.agents/templates/tracking.md)
     ├── incomplete/                # Unfinished child tasks (.agents/templates/task.md)
     │   └── EPIC-{nnn}A_{slug}.md
     ├── completed/                 # Finished child tasks moved via `git mv`
     └── cancelled/                 # Cancelled child tasks moved via `git mv` (never deleted)
 ```
+
+| Phase output | Home under `Docs/` (document rules 2a) | Template |
+| :--- | :--- | :--- |
+| Charter of the epic | `Docs/Project-Management/<phase>/` beside the project charter, or the accepted `PRO-nnn` | `.agents/templates/charter.md` |
+| Discover of one niche | `Docs/Niches/AMN-{n}_{slug}/Research/Discover.md` | `.agents/templates/niche-discover.md` |
+| Other research | the research folder of its level (e.g. `Docs/Project-Management/Initiation-phase/Discover/Research/`) | `.agents/templates/discover.md` |
+| De-risk spikes | the niche's `Videos/<topic>-<year>/` or the De-risk folder of the project | `.agents/templates/derisk.md` |
+| Decision records | `Docs/Decisions/D-{nnn}_{slug}.md` | `.agents/templates/decision.md` |
+
 - The repository holds Markdown and images only. Videos, audio, scripts in production and tool exports stay outside it; link them.
 - An epic never restates a project document under `Docs/`; it links it as its north star.
 
 ### 3.1 One Discover epic per candidate niche
-When the epic researches one candidate niche, name it `EPIC-{nnn}_discover-{niche-slug}` and run it with `.agents/skills/discover-niche/SKILL.md`: children cover the ten evidence areas DA-1 to DA-10, and `discover/README.md` follows `.agents/templates/niche-discover.md`, scoring the niche against `Docs/Project-Management/Initiation-phase/Discover/Frameworks/Niche-Criteria.md` (never a criteria list of its own) (Discover phase written; Charter skipped when Clarify and the dropping decision already set the scope). The niche's folder `Docs/Niches/AMN-{n}_{slug}/Niche.md` links the epic, and the epic's `North star:` links the niche file; both are listed in `Docs/Niches/README.md`. A second candidate gets a new epic with the next number and its own niche folder; never reuse or rewrite the first epic for it. The niche enters De-risk (pilot script, pilot video, accounts, publishing) only after the owner approves its Discover (Gate 2), recorded in `Docs/README.md` §3; until then the epic plans no De-risk task. Dropping a niche pauses or cancels its epic with `git mv` to `cancelled/` and the reason at the top.
+When the epic researches one candidate niche, name it `EPIC-{nnn}_discover-{niche-slug}` and run it with `.agents/skills/discover-niche/SKILL.md`: children cover the ten evidence areas DA-1 to DA-10, and the output `Docs/Niches/AMN-{n}_{slug}/Research/Discover.md` follows `.agents/templates/niche-discover.md`, scoring the niche against `Docs/Project-Management/Initiation-phase/Discover/Frameworks/Niche-Criteria.md` (never a criteria list of its own) (Discover phase written; Charter skipped when Clarify and the dropping decision already set the scope). The niche's folder `Docs/Niches/AMN-{n}_{slug}/Niche.md` links the epic, and the epic's `North star:` links the niche file; both are listed in `Docs/Niches/README.md`. A second candidate gets a new epic with the next number and its own niche folder; never reuse or rewrite the first epic for it. The niche enters De-risk (pilot script, pilot video, accounts, publishing) only after the owner approves its Discover (Gate 2), recorded in `Docs/README.md` §3; until then the epic plans no De-risk task. Dropping a niche pauses or cancels its epic with `git mv` to `cancelled/` and the reason at the top.
 
 ## 4. Assessing the Phases (proportionality)
-Write a phase only when the epic needs it; a document written for form is noise the next reader has to rule out. Decide each phase from the evidence in hand and record the verdict on the README's `Phases:` line — written, or skipped with its reason — so a missing folder reads as a decision, not an omission.
+Write a phase only when the epic needs it; a document written for form is noise the next reader has to rule out. Decide each phase from the evidence in hand and record the verdict on the README's `Phases:` line — written (with the link to its output under `Docs/`), or skipped with its reason — so a missing output reads as a decision, not an omission.
 
 | Phase | Write it when | Skip it when |
 | :--- | :--- | :--- |
-| Charter (`charter/`) | The owner has not settled the outcome or scope of this epic; several candidate approaches exist; or it spends money | The epic comes from an accepted `PRO-nnn` (the proposal is the charter, linked from `Origin:`), or the project Clarify already covers it |
-| Discover (`discover/`) | The facts the choice depends on are unknown (policy, market, tool, competitor, real time per step) | The project Discover document already answers it |
-| De-risk (`derisk/`) | A provisional choice rests on an assumption that is costly to reverse: paying for a tool, a monetization rule, the time one video takes | Every assumption is checked by an ordinary child task |
-| Decisions (`decisions/`) | A choice between alternatives is made inside the epic | No choice beyond what a rule or a project decision already settles |
+| Charter | The owner has not settled the outcome or scope of this epic; several candidate approaches exist; or it spends money | The epic comes from an accepted `PRO-nnn` (the proposal is the charter, linked from `Origin:`), or the project Clarify already covers it |
+| Discover | The facts the choice depends on are unknown (policy, market, tool, competitor, real time per step) | The project Discover document already answers it |
+| De-risk | A provisional choice rests on an assumption that is costly to reverse: paying for a tool, a monetization rule, the time one video takes | Every assumption is checked by an ordinary child task |
+| Decisions | A choice between alternatives is made inside the epic | No choice beyond what a rule or a project decision already settles |
 | Tracking (`TRACKING.md`) | Always, with its Gantt (section 6.1) | Never |
 
 The order is Charter → Discover → De-risk → decision records → child tasks; a skipped phase passes its inputs straight to the next. When a later phase overturns an earlier one, bump the earlier document's version and revision history rather than rewriting it silently.
@@ -69,15 +70,15 @@ The order is Charter → Discover → De-risk → decision records → child tas
 ## 5. ID Allocation
 1. **Epic ID (`EPIC-{nnn}`):** scan `Tasks/epics/` on disk for the highest number; increment by 1. Never reuse a cancelled or skipped ID.
 2. **Child task ID (`EPIC-{nnn}{Letter}`):** sequential uppercase letter (`EPIC-002A`, `EPIC-002B` …). Past 26, use phase-sliced IDs (`EPIC-002D1`).
-3. **Decision ID (`D-{nnn}`):** one global sequence across `Docs/Decisions/` and every epic's `decisions/`; take the next number from the decision log in `Docs/README.md` §4.
+3. **Decision ID (`D-{nnn}`):** one global sequence in `Docs/Decisions/`; take the next number from the decision log in `Docs/README.md` §4.
 4. **Item IDs inside epic documents** (O, DL, G, C, A, AC, DS, S) are cited with the epic: `EPIC-002 AC1`. The rest follow `.agents/rules/document-rules.md` §2.
 
 ## 6. Epic Creation Workflow
 1. **Assess:** settle section 4's verdict for each phase before creating any folder.
-2. **Scaffold:** create `Tasks/epics/EPIC-{nnn}_{slug}/incomplete/` and `completed/`, and only the phase folders section 4 calls for.
+2. **Scaffold:** create `Tasks/epics/EPIC-{nnn}_{slug}/incomplete/` and `completed/`; never a phase folder inside the epic.
 3. **Manifest:** copy `.agents/templates/epic.md` to `README.md` and fill every brace, the `Phases:` line included: measurable goals (today vs when done), child tasks, phase exit criteria, out of scope. The README is the hub: it summarises and links, never repeats.
 4. **Tracking:** copy `.agents/templates/tracking.md` to `TRACKING.md`. Its Gantt is required: one bar per child and one per phase gate. Keep it high-level; details belong in the child task files.
-5. **Phase documents:** for each phase written, copy its template to the folder's `README.md` (`charter.md`, `discover.md`, `derisk.md`; each spike in its own `S{n}_{slug}.md`), and decision records to `decisions/D-{nnn}_{slug}.md` from `.agents/templates/decision.md`.
+5. **Phase outputs:** for each phase written, copy its template to its home under `Docs/` (section 3 table; each spike in its own `S{n}_{slug}.md`) and link it from the README `Phases:` line, and decision records to `Docs/Decisions/D-{nnn}_{slug}.md` from `.agents/templates/decision.md`.
 6. **Child tasks:** copy `.agents/templates/task.md` to `incomplete/EPIC-{nnn}{Letter}_{slug}.md`; link the epic in `Epic:`; define observable acceptance criteria, risk (`🟢`/`🟡`/`🔴`), size (`S`/`M`/`L`), dependencies and approach. Add a row to the README child-task table, ordered by risk, and a bar to the Gantt.
 7. **Board:** add the epic's row to `Tasks/README.md`, and add the epic to the document map in `Docs/README.md`; each decision record gets a row in its decision log (§4).
 
@@ -89,7 +90,7 @@ The order is Charter → Discover → De-risk → decision records → child tas
   ```
   Set `Status: ✅ Done (YYYY-MM-DD)` in the task file and update, in the same pull request, the README child-task table, the `TRACKING.md` Gantt, matrix and log (section 7.1), and `Tasks/README.md`.
 - **Cancellation:** move an obsolete task to `cancelled/` via `git mv`, with the reason at the top of the file. Never delete it; keep its row `❌ Cancelled` and its Gantt bar marked "(cancelled)".
-- **Decisions:** record a choice between alternatives as `decisions/D-{nnn}_{slug}.md`; a decision added after scaffolding updates the README's `Decisions:` line and the decision log.
+- **Decisions:** record a choice between alternatives as `Docs/Decisions/D-{nnn}_{slug}.md`; a decision added after scaffolding updates the README's `Decisions:` line and the decision log.
 
 ### 7.1 The Gantt follows the children
 Whenever a child starts, finishes or is cancelled, the pull request that changes its state refreshes the Gantt in `TRACKING.md`: the bar becomes `active` or `done` with its real dates, a cancelled bar gains "(cancelled)", and the bars that depend on it move. Validate the Gantt per `.agents/skills/execute-task/references/mermaid-validation.md` before committing. A Gantt that disagrees with the README's child-task table is a defect of the epic, fixed in the next pull request that touches it.

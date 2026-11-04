@@ -4,7 +4,7 @@
 | :--- | :--- |
 | Version | 0.1 (Draft, 2026-11-03) |
 | Status | Đang làm; chưa chọn giải pháp nào; chờ owner duyệt hoặc loại ngách ở cuối epic |
-| Inputs | [D-011](../../../../Docs/Decisions/D-011_drop-amn1-and-reopen-niche-selection.md), [Niche.md](../../../../Docs/Niches/AMN-4_Chinese-History-Retold/Niche.md), [Discover §2](../../../../Docs/Project-Management/Initiation-phase/Discover/Discover.md), dữ liệu đo ngày 2026-11-03 |
+| Inputs | [D-011](../../../Decisions/D-011_drop-amn1-and-reopen-niche-selection.md), [Niche.md](../Niche.md), [Discover §2](../../../Project-Management/Initiation-phase/Discover/Discover.md), dữ liệu đo ngày 2026-11-03 |
 | Next step | Hoàn thành EPIC-002A đến G; sau đó owner duyệt hoặc loại; nếu duyệt, mở epic De-risk |
 
 **Câu hỏi nghiên cứu:** *Có thể chọn ngách lịch sử Trung Quốc làm hướng của kênh không, khi đã biết nguồn, đối thủ, nhu cầu, khả năng kiểm chứng, hình ảnh và chính sách?*
@@ -20,7 +20,7 @@
 | Xong khi | Mọi mục DS ở §7 có kết luận hoặc chuyển cho De-risk |
 
 ## 1. Context — where does the problem live?
-- Khán giả mục tiêu: người nói tiếng Anh ở Global Tier 1 ([Clarify G2](../../../../Docs/Project-Management/Initiation-phase/Clarify/Clarify.md)); ngách là kể lại sự kiện trong chính sử Trung Quốc bằng cấu trúc tài liệu.
+- Khán giả mục tiêu: người nói tiếng Anh ở Global Tier 1 ([Clarify G2](../../../Project-Management/Initiation-phase/Clarify/Clarify.md)); ngách là kể lại sự kiện trong chính sử Trung Quốc bằng cấu trúc tài liệu.
 - Nguyên liệu: Nhị thập tứ sử có 3.213 quyển, khoảng 40 triệu chữ (SRC-79); chỉ *Sử ký* đang được dịch trọn sang tiếng Anh (SRC-79, SRC-80).
 - Hình ảnh: The Met công bố hơn 470.000 tác phẩm theo CC0, dùng thương mại không cần xin phép (SRC-76); khoảng 1.794 ảnh miền công cộng khớp "Chinese" trong Asian Art (SRC-77, số xấp xỉ).
 
@@ -124,4 +124,4 @@ Chưa đề xuất: cần EPIC-002C đến G.
 | DS-7 | RPM của ngách chưa có số đo thật. | Không dùng làm căn cứ chọn | EPIC-002B, De-risk |
 
 ## Sources
-SRC-5, SRC-6, SRC-73 (chính sách); SRC-76, SRC-77 (ảnh miền công cộng của The Met); SRC-79, SRC-80 (Nhị thập tứ sử, *Sử ký*); SRC-81 (kết quả tìm kiếm YouTube), SRC-82 (quy mô kênh), SRC-83 (lượt xem Wikipedia); đăng ký ở [Docs/README.md §7](../../../../Docs/README.md).
+SRC-5, SRC-6, SRC-73 (chính sách); SRC-76, SRC-77 (ảnh miền công cộng của The Met); SRC-79, SRC-80 (Nhị thập tứ sử, *Sử ký*); SRC-81 (kết quả tìm kiếm YouTube), SRC-82 (quy mô kênh), SRC-83 (lượt xem Wikipedia); đăng ký ở [Docs/README.md §7](../../../README.md).

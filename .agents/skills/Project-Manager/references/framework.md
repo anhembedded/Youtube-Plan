@@ -94,7 +94,7 @@ Do the rows it cannot judge by reading. Report each finding as a table row (loca
 | Links | A link to a file or heading that does not exist |
 | Triple constraint | A plan or scope change that does not state its effect on scope, schedule and resources (§6) |
 | End condition | A gate or step with neither a time-box nor a stop rule (§6) |
-| Discover coverage | A niche's Discover or Gate 2 proposal with an evidence area DA-1 to DA-10 (Niche-Criteria §4) neither concluded nor handed to De-risk with a reason; a ✅ cell whose area has no evidence |
+| Discover coverage | A niche's Discover or Gate 2 proposal with an evidence area DA-1 to DA-10 (Niche-Criteria §4) or a Clarify trace row (§5) neither answered nor handed on with a reason; a ✅ cell whose area has no evidence; a risk recorded only as DS, with no R ID; a phase output stored inside an epic folder |
 | Phase order | A plan or next-steps list that puts a later gate's work (script, pilot video, accounts, publishing) before the current gate's exit; a niche in De-risk without its own Gate 2 approval; a framework entry condition that skips a gate |
 | System boundary & bias | A decision matrix or strategic evaluation that omits upstream supply (`S0/S1`), human psychology (`S7`), or falsification (confirmation-bias check) |
 

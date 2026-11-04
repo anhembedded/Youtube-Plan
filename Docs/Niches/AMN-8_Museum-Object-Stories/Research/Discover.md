@@ -2,9 +2,9 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 1.2 (2026-11-04): thêm DA-2 đến DA-5 và DA-10 (§4.7 đến §4.11), chấm lại, đề xuất Gate 2 · 1.1 (2026-11-04): đối chiếu với mười mảng bằng chứng DA-1 đến DA-10 (Niche-Criteria §4); thiếu DA-2 đến DA-5, chấm lại các ô chúng nuôi; Gate 2 treo · 1.0: A đến F |
+| Version | 1.3 (2026-11-04): chuyển từ thư mục epic sang thư mục ngách; thêm đối chiếu Clarify (§8) và rủi ro R-14 đến R-16 (§8a) · 1.2 (2026-11-04): thêm DA-2 đến DA-5 và DA-10 (§4.7 đến §4.11), chấm lại, đề xuất Gate 2 · 1.1 (2026-11-04): đối chiếu với mười mảng bằng chứng DA-1 đến DA-10 (Niche-Criteria §4); thiếu DA-2 đến DA-5, chấm lại các ô chúng nuôi; Gate 2 treo · 1.0: A đến F |
 | Status | Xong Discover (mười mảng); chờ owner duyệt Gate 2 |
-| Inputs | [Sàng lọc §2.7](../../../../Docs/Project-Management/Initiation-phase/Discover/Research/Niche-Screening-2026-11.md) (N2); [Niche.md](../../../../Docs/Niches/AMN-8_Museum-Object-Stories/Niche.md); [Niche-Criteria](../../../../Docs/Project-Management/Initiation-phase/Discover/Frameworks/Niche-Criteria.md); số đo 2026-11-04 |
+| Inputs | [Sàng lọc §2.7](../../../Project-Management/Initiation-phase/Discover/Research/Niche-Screening-2026-11.md) (N2); [Niche.md](../Niche.md); [Niche-Criteria](../../../Project-Management/Initiation-phase/Discover/Frameworks/Niche-Criteria.md); số đo 2026-11-04 |
 | Next step | Owner duyệt Gate 2 (§7) |
 
 **Câu hỏi nghiên cứu:** *Kể câu chuyện của một hiện vật bảo tàng trong video dọc 1 đến 3 phút, có chỗ đứng không, khi biết nguồn ảnh và giấy phép, đối thủ, chính sách và chi phí?*
@@ -25,8 +25,8 @@
 | Giới hạn | Tìm kiếm YouTube chỉ trang đầu, vùng Mỹ, chỉ thấy video thắng; trang chính sách ảnh của Met, Smithsonian, British Museum và AIC chặn truy cập tự động nên chưa đọc |
 
 ## 1. Context
-- Owner chọn N2 làm ứng viên đầu cho video thử, chưa chốt ngách ([D-013](../../../../Docs/Decisions/D-013_pilot-candidates-n2-and-tp7.md)).
-- Định dạng đánh giá: video dọc 1 đến 3 phút ([D-012](../../../../Docs/Decisions/D-012_validate-niche-with-short-video-first.md)).
+- Owner chọn N2 làm ứng viên đầu cho video thử, chưa chốt ngách ([D-013](../../../Decisions/D-013_pilot-candidates-n2-and-tp7.md)).
+- Định dạng đánh giá: video dọc 1 đến 3 phút ([D-012](../../../Decisions/D-012_validate-niche-with-short-video-first.md)).
 - Sàng lọc 2026-11-03: chủ đề hiện vật có nhu cầu ở video dài (57 trên 80 video dài trên 100.000 lượt, SRC-84), kênh lớn đã có.
 
 ## 2. Problem decomposition and evaluation criteria
@@ -40,7 +40,7 @@
 | PRB-5 | Làm đều được không | Nhịp 3 video mỗi tuần trong 14 giờ | CR-37, CR-44 |
 
 ### 2.2 Evaluation criteria
-Chỉ dùng mã của [Niche-Criteria](../../../../Docs/Project-Management/Initiation-phase/Discover/Frameworks/Niche-Criteria.md); không định nghĩa tiêu chí riêng.
+Chỉ dùng mã của [Niche-Criteria](../../../Project-Management/Initiation-phase/Discover/Frameworks/Niche-Criteria.md); không định nghĩa tiêu chí riêng.
 
 ## 3. Solution landscape (góc của ngách)
 | ID | Góc | Ghi chú |
@@ -116,7 +116,7 @@ Hiện vật là hài cốt người hoặc vật thờ còn đang thờ có th�
 ### 4.7 DA-2 Tâm lý khán giả (EPIC-004G)
 | Cơ chế | Bằng chứng | Áp vào ngách |
 | :--- | :--- | :--- |
-| Tò mò, khoảng trống thông tin (PSY-4) | Có cơ sở lý thuyết (Loewenstein); chưa thấy nghiên cứu tái lập ([System-Thinking §3.4](../../../../Docs/Project-Management/Initiation-phase/Discover/Frameworks/System-Thinking.md)) | Câu mở là một câu hỏi về vật ("dùng để làm gì?", "vì sao còn nguyên?"); phải trả lời đúng điều đã hứa |
+| Tò mò, khoảng trống thông tin (PSY-4) | Có cơ sở lý thuyết (Loewenstein); chưa thấy nghiên cứu tái lập ([System-Thinking §3.4](../../../Project-Management/Initiation-phase/Discover/Frameworks/System-Thinking.md)) | Câu mở là một câu hỏi về vật ("dùng để làm gì?", "vì sao còn nguyên?"); phải trả lời đúng điều đã hứa |
 | Kinh ngạc (awe): cảm nhận điều lớn lao và nhu cầu điều chỉnh hiểu biết; năm sắc thái gồm vẻ đẹp và tài năng phi thường | Fact, SRC-136 (Keltner và Haidt 2003, tóm tắt) | Tuổi, kích thước, tay nghề của vật là nguồn kinh ngạc tự nhiên; ứng dụng vào video là Assumption |
 | Động cơ "người khám phá" (explorer): đến bảo tàng vì tò mò, muốn biết điều mới; là một trong năm động cơ của Falk | Fact, SRC-137 (tóm tắt bài áp khung Falk cho website bảo tàng) | Khán giả mục tiêu là người khám phá; người xem video có cùng động cơ là Assumption |
 | Nhờn khi lặp lại (PSY-2) | Chưa có nghiên cứu về chán thể loại khi lặp lại; khoảng trống bằng chứng (System-Thinking §3.4) | Không dùng một khuôn cho mọi video; đo bằng KPI-1, KPI-2 theo thứ tự video |
@@ -191,7 +191,7 @@ Hiện vật là hài cốt người hoặc vật thờ còn đang thờ có th�
 - *Biến số bị bỏ sót:* nhu cầu tiếng Anh cho hiện vật châu Á có thể thấp (§4.1); các bảo tàng tự làm video ngắn có uy tín hơn.
 - *Ba bẫy hệ thống:* đứt nguồn — không; nhờn cảm xúc — có nguy cơ; mất lợi thế bất đối xứng — lợi thế chỉ có ở mạch Việt Nam.
 
-**TR-1 đến TR-5** ([Failure-Traps](../../../../Docs/Project-Management/Initiation-phase/Discover/Frameworks/Failure-Traps.md)): TR-1 (tái sử dụng) là rủi ro chính, phòng bằng §4.4; TR-2 (khuôn trùng lặp) phòng bằng đổi dạng câu chuyện; TR-3 (quá sức) thấp vì video 1–3 phút; TR-4 (lấy bản dịch có sẵn) không áp dụng; TR-5 (hoảng loạn đổi chủ đề) phòng bằng quy tắc một loạt thử trọn vẹn ([Chiến lược kiểm chứng §5](../../../../Docs/Project-Management/Initiation-phase/Discover/Frameworks/Validation-Strategy.md)).
+**TR-1 đến TR-5** ([Failure-Traps](../../../Project-Management/Initiation-phase/Discover/Frameworks/Failure-Traps.md)): TR-1 (tái sử dụng) là rủi ro chính, phòng bằng §4.4; TR-2 (khuôn trùng lặp) phòng bằng đổi dạng câu chuyện; TR-3 (quá sức) thấp vì video 1–3 phút; TR-4 (lấy bản dịch có sẵn) không áp dụng; TR-5 (hoảng loạn đổi chủ đề) phòng bằng quy tắc một loạt thử trọn vẹn ([Chiến lược kiểm chứng §5](../../../Project-Management/Initiation-phase/Discover/Frameworks/Validation-Strategy.md)).
 
 ## 6. Discover findings (EPIC-004 DS)
 | ID | Phát hiện | Tác động | Chứng minh bằng |
@@ -206,11 +206,49 @@ Hiện vật là hài cốt người hoặc vật thờ còn đang thờ có th�
 | DS-8 | Từ 2027-02-01, Shorts chỉ chia tiền ở tháng có 10 triệu lượt xem trong 90 ngày | Thu nhập chỉ từ Shorts khó với kênh nhỏ; ảnh hưởng chiến lược tiền của cả dự án | SRC-139 |
 | DS-9 | Nhóm gốc Việt ở Mỹ khoảng 2,15 triệu; người gốc Á dùng TikTok, Instagram nhiều hơn | Có nhóm khán giả bản sắc cho mạch Việt Nam; mức quan tâm thật chưa đo | SRC-133, SRC-134 |
 
+## 8. Đối chiếu Clarify
+Theo [Niche-Criteria §5](../../../Project-Management/Initiation-phase/Discover/Frameworks/Niche-Criteria.md); mã ở [Clarify](../../../Project-Management/Initiation-phase/Clarify/Clarify.md).
+
+| Mã Clarify | Với ngách AMN-8 | Trạng thái |
+| :--- | :--- | :--- |
+| P2 | Cho một ngách cụ thể có nguồn, kho và định dạng rõ | Đã trả lời (một phần: chưa chọn) |
+| P4 | Giữ người xem bằng tò mò và kinh ngạc (§4.7); chưa biết có đủ để xem hết không | TODO → De-risk phase (KPI-2) |
+| P5 | Kiểm chứng được bằng video ngắn trong vài tuần (CR-42 ✅) | Đã trả lời |
+| O4, AC5 (bài học) | Chưa nghiên cứu phần "bài học" cho hiện vật; ví dụ có thể: vật kể gì về cách người xưa giải quyết một vấn đề (Assumption) | TODO → De-risk phase (kịch bản video thử) |
+| O5, AC6 | Đo được bằng KPI-1 đến KPI-7 như mọi ngách | TODO → De-risk phase |
+| G1 | AMN-8 là ứng viên; chọn hay không là của owner | Owner quyết (Gate 2, rồi sau De-risk) |
+| G2 | Tiếng Anh; khán giả có động cơ khám phá, nhóm gốc Á và gốc Việt ở Mỹ (§4.7, §4.8) | Đã trả lời cho ngách |
+| G3 | Video dọc 1–3 phút hợp (CR-42) | Đã trả lời |
+| G4 | Ảnh CC0, giọng ElevenLabs (D-006); công cụ dựng chưa chọn | TODO → De-risk phase |
+| G5 | Nguồn: The Met, Cleveland, Rijksmuseum, AIC (§4.2) | Đã trả lời cho ngách |
+| G6 | Shorts chỉ chia tiền khi giữ 10 triệu lượt xem mỗi 90 ngày (§4.10); RPM chưa có | Owner quyết đường kiếm tiền (R-13) |
+| G7 | Cơ chế có nguồn (§4.7); tín hiệu thật chưa đo | TODO → De-risk phase |
+| G8 | YouTube có số đo; TikTok, Reels chưa đo (§4.3) | TODO → De-risk phase |
+| G9 | Ngưỡng KPI | TODO → Plan phase |
+| C1 | **Mâu thuẫn:** C1 cấm dùng lại hình ảnh của nguồn; ở ngách này ảnh bảo tàng của chính hiện vật là hình chính của video (CC0, dùng thương mại được, §4.2) | Owner quyết: ảnh CC0 của hiện vật có được coi là tư liệu được phép không (C1, C7) |
+| C2 | Giọng vừa gói Starter (ước tính, §4.5); ảnh CC0 không tốn tiền | Đã trả lời (ước tính) |
+| C3 | Giờ làm chưa biết | TODO → De-risk phase (KPI-7) |
+| C5 | Rủi ro đọc lại tài liệu và trình chiếu ảnh (§4.4) | R-14 |
+| C7 | Dùng ảnh bảo tàng là tư liệu bên thứ ba | Owner duyệt |
+| C8 | Tiền chỉ từ YouTube (Platforms-and-Monetization) | Đã trả lời |
+| A6 | Khán giả muốn bài học: chưa có bằng chứng riêng cho ngách | Giữ Open |
+| A8, A9 | Không có thông tin riêng của ngách | Giữ Open, đo ở De-risk |
+| A10 (mới) | Video dùng ảnh CC0 của bảo tàng với lời kể tổng hợp từ nhiều nguồn không bị coi là nội dung tái sử dụng (C5 b) | Open; kiểm ở De-risk và khi xét duyệt Partner Program |
+
+## 8a. Rủi ro (ghi ở [Approach §7](../../../Project-Management/Initiation-phase/Approach.md#7-risk-register))
+| R | Rủi ro của ngách | Cách xử lý |
+| :--- | :--- | :--- |
+| R-14 | Kể lại thẻ mô tả của bảo tàng trên ảnh tĩnh bị coi là nội dung tái sử dụng, không kiếm tiền được | Tổng hợp ít nhất hai nguồn, có góc riêng; hình có chuyển động (§4.4); A10 |
+| R-15 | Kể một hiện vật có nguồn gốc tranh chấp như chuyện bình thường làm mất uy tín | Kiểm nguồn gốc từng hiện vật trước khi chọn (§4.8) |
+| R-16 | Cùng một khuôn cho mọi video làm người xem nhờn, phân phối giảm | Đổi dạng câu chuyện; đo KPI-1, KPI-2 theo thứ tự video (§4.11) |
+| R-13 | (cả dự án) Shorts chỉ chia tiền khi giữ 10 triệu lượt xem mỗi 90 ngày | Owner quyết đường kiếm tiền |
+
 ## 7. Conclusion and Gate 2
 - **Kết luận:** AMN-8 qua mọi cổng (lớp 0). Nhu cầu có cơ chế tâm lý có nguồn (CR-30 ✅). Điểm yếu: chỗ trống và lợi thế của owner chỉ mạnh ở mạch Việt Nam (CR-31, CR-33 🟡), câu mở và độ bền của video ngắn chưa đo (CR-43, CR-39 🟡), doanh thu chưa có nguồn (CR-38 ❔). Rủi ro xã hội mới: nguồn gốc hiện vật; rủi ro chính sách: kể lại thẻ mô tả (§4.4).
 - **Đề xuất cho owner (Gate 2):** đưa AMN-8 vào De-risk với góc SL-02 (hiện vật châu Á, có mạch Việt Nam và Đông Nam Á), quy tắc kiểm nguồn gốc từng hiện vật, và vào De-risk cùng lúc với AMN-9 sau khi Discover của AMN-9 xong.
 - **Cần owner xem riêng (cả dự án):** điều kiện Shorts 10 triệu lượt xem mỗi 90 ngày (DS-8) làm phần "tiền từ YouTube Shorts" của D-012 khó hơn lúc quyết định. Chiến lược kiểm chứng bằng video ngắn không đổi; đường kiếm tiền (Shorts hay video dài) là quyết định của owner.
-- **Owner duyệt:** Gate 2 của AMN-8 (vào De-risk không, góc nào); dùng ảnh bảo tàng CC0.
+- **Mâu thuẫn với Clarify cần owner quyết (§8):** C1 cấm dùng lại hình ảnh của nguồn, trong khi ảnh CC0 của hiện vật là hình chính của ngách này.
+- **Owner duyệt:** Gate 2 của AMN-8 (vào De-risk không, góc nào); ảnh bảo tàng CC0 có được phép theo C1, C7 không.
 
 ## Sources
 - **SRC-5, SRC-6:** YouTube Help, chính sách kiếm tiền và khai báo AI.

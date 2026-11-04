@@ -2,8 +2,8 @@
 
 - **Status:** 🟡 Discover xong (mười mảng); chờ owner duyệt Gate 2
 - **Origin:** Owner, 2026-11-04: *"tui chon 2 ứng viên, N2 và TP-7"*, *"làm đi, discover N2, bước này phải có reseach internet nhé"* ([D-013](../../../Docs/Decisions/D-013_pilot-candidates-n2-and-tp7.md))
-- **North star:** hồ sơ ngách [Niche.md](../../../Docs/Niches/AMN-8_Museum-Object-Stories/Niche.md); [Discover của epic](discover/README.md); tiêu chí [Niche-Criteria](../../../Docs/Project-Management/Initiation-phase/Discover/Frameworks/Niche-Criteria.md); [Chiến lược kiểm chứng §1a](../../../Docs/Project-Management/Initiation-phase/Discover/Frameworks/Validation-Strategy.md)
-- **Phases:** Charter: skipped — Clarify 2.2 và D-013 cho phạm vi · Discover: written · De-risk: skipped — chỉ mở sau khi owner duyệt Gate 2 của AMN-8 · Decisions: chưa có
+- **North star:** hồ sơ ngách [Niche.md](../../../Docs/Niches/AMN-8_Museum-Object-Stories/Niche.md); [Discover của epic](../../../Docs/Niches/AMN-8_Museum-Object-Stories/Research/Discover.md); tiêu chí [Niche-Criteria](../../../Docs/Project-Management/Initiation-phase/Discover/Frameworks/Niche-Criteria.md); [Chiến lược kiểm chứng §1a](../../../Docs/Project-Management/Initiation-phase/Discover/Frameworks/Validation-Strategy.md)
+- **Phases:** Charter: skipped — Clarify 2.2 và D-013 cho phạm vi · Discover: written — output [Docs/Niches/AMN-8_Museum-Object-Stories/Research/Discover.md](../../../Docs/Niches/AMN-8_Museum-Object-Stories/Research/Discover.md); epic folder holds only plan and tracking · De-risk: skipped — chỉ mở sau khi owner duyệt Gate 2 của AMN-8 · Decisions: chưa có
 - **Tracking:** [TRACKING.md](TRACKING.md)
 - **Decisions:** chưa có
 - **Dependencies:** [D-012](../../../Docs/Decisions/D-012_validate-niche-with-short-video-first.md), [D-013](../../../Docs/Decisions/D-013_pilot-candidates-n2-and-tp7.md). Ứng viên thứ hai AMN-9 (TP-7) chờ epic này xong.
@@ -37,7 +37,7 @@
 ## 4. Phase exit criteria
 | Phase | Required outcome | Evidence required to close |
 | :--- | :--- | :--- |
-| Discover (Gate 2 của AMN-8) | Niche.md đủ §1 đến §8 có nguồn; bốn lớp Niche-Criteria chấm có bằng chứng; mọi DS có kết luận hoặc chuyển De-risk | [Discover của epic](discover/README.md); owner duyệt Gate 2 ghi ở Docs/README.md §3 |
+| Discover (Gate 2 của AMN-8) | Niche.md đủ §1 đến §8 có nguồn; bốn lớp Niche-Criteria chấm có bằng chứng; mọi DS có kết luận hoặc chuyển De-risk | [Discover của epic](../../../Docs/Niches/AMN-8_Museum-Object-Stories/Research/Discover.md); owner duyệt Gate 2 ghi ở Docs/README.md §3 |
 
 ## 5. Out of scope
 Kịch bản, video thử, tài khoản, đăng bài, đo giờ thật (De-risk, sau Gate 2); AMN-9 (epic riêng, sau).
@@ -45,5 +45,5 @@ Kịch bản, video thử, tài khoản, đăng bài, đo giờ thật (De-risk,
 ## Notes (newest first)
 - **2026-11-04** — Xong G: tâm lý (tò mò, kinh ngạc, động cơ khám phá), xã hội (nhóm gốc Việt, nguồn gốc hiện vật), hành vi, thị trường (Shorts cần 10 triệu lượt xem mỗi 90 ngày từ 2027-02-01). Đề xuất Gate 2.
 - **2026-11-04** — Đối chiếu với mười mảng bằng chứng (Niche-Criteria §4): thiếu DA-2 đến DA-5; thêm EPIC-004G; Gate 2 treo.
-- **2026-11-04** — Xong A đến F. Nguồn ảnh CC0 có ở ba bảo tàng; video ngắn về hiện vật Việt Nam, Đông Nam Á mỏng và ít lượt xem; rủi ro chính là nội dung tái sử dụng (SRC-5). Đề xuất Gate 2 ở [Discover §7](discover/README.md).
+- **2026-11-04** — Xong A đến F. Nguồn ảnh CC0 có ở ba bảo tàng; video ngắn về hiện vật Việt Nam, Đông Nam Á mỏng và ít lượt xem; rủi ro chính là nội dung tái sử dụng (SRC-5). Đề xuất Gate 2 ở [Discover §7](../../../Docs/Niches/AMN-8_Museum-Object-Stories/Research/Discover.md).
 - **2026-11-04** — Lập epic theo yêu cầu của owner; 6 task con.

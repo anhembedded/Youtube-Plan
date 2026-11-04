@@ -13,13 +13,13 @@
 ## 1. Context and problem
 
 ### 1.1 Context
-Ngách AMN-4 (lịch sử Trung Quốc kể lại) là ứng viên sau khi bỏ AMN-1; hồ sơ ở [Niche.md](../../../../Docs/Niches/AMN-4_Chinese-History-Retold/Niche.md) cho thấy các trụ cột nguồn, an toàn và tài sản dài hạn có cơ sở, còn độ phủ tiếng Anh, đối thủ, RPM, kiểm chứng và giờ làm chưa biết. Task này trả lời một phần các điều chưa biết đó theo [Discover của epic](../discover/README.md).
+Ngách AMN-4 (lịch sử Trung Quốc kể lại) là ứng viên sau khi bỏ AMN-1; hồ sơ ở [Niche.md](../../../../Docs/Niches/AMN-4_Chinese-History-Retold/Niche.md) cho thấy các trụ cột nguồn, an toàn và tài sản dài hạn có cơ sở, còn độ phủ tiếng Anh, đối thủ, RPM, kiểm chứng và giờ làm chưa biết. Task này trả lời một phần các điều chưa biết đó theo [Discover của epic](../../../../Docs/Niches/AMN-4_Chinese-History-Retold/Research/Discover.md).
 
 ### 1.2 Core problems
-Xem [Discover của epic §2](../discover/README.md): task này giải CR-5.
+Xem [Discover của epic §2](../../../../Docs/Niches/AMN-4_Chinese-History-Retold/Research/Discover.md): task này giải CR-5.
 
 ## 2. Evaluation criteria
-CR-5, định nghĩa ở [Discover của epic §2.2](../discover/README.md).
+CR-5, định nghĩa ở [Discover của epic §2.2](../../../../Docs/Niches/AMN-4_Chinese-History-Retold/Research/Discover.md).
 
 ## 3. Acceptance criteria
 - [ ] 1. Chọn một sự kiện trong chính sử; lấy văn bản gốc và ít nhất một bản dịch hoặc bài học thuật để đối chiếu.
@@ -27,12 +27,12 @@ CR-5, định nghĩa ở [Discover của epic §2.2](../discover/README.md).
 - [ ] 3. Kết luận: công sức mỗi sự kiện và mức tin cậy; nếu quá nặng thì nêu hướng thay (nguồn bán cổ văn).
 
 ## 4. Approach
-Làm theo thứ tự trong tiêu chí; mọi con số có link và ngày kiểm; nguồn chưa đọc hoặc đọc không được ghi rõ là chưa đọc. Kết quả ghi vào [Discover của epic](../discover/README.md) và đăng ký nguồn ở [Docs/README.md §7](../../../../Docs/README.md).
+Làm theo thứ tự trong tiêu chí; mọi con số có link và ngày kiểm; nguồn chưa đọc hoặc đọc không được ghi rõ là chưa đọc. Kết quả ghi vào [Discover của epic](../../../../Docs/Niches/AMN-4_Chinese-History-Retold/Research/Discover.md) và đăng ký nguồn ở [Docs/README.md §7](../../../../Docs/README.md).
 
 ## 5. Output
 | File or place | Change |
 | :--- | :--- |
-| `Tasks/epics/EPIC-002_discover-chinese-history/discover/README.md` | Kết quả của task, mục tương ứng |
+| `Docs/Niches/AMN-4_Chinese-History-Retold/Research/Discover.md` | Kết quả của task, mục tương ứng |
 | `Docs/Evidence/`, `Docs/README.md` §7 | Bản lưu và đăng ký nguồn mới |
 
 ## 6. Verification

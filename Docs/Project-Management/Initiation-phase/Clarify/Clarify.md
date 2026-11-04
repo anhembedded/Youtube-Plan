@@ -13,7 +13,7 @@
 
 | Trường | Giá trị |
 | :--- | :--- |
-| Version | 2.3 (2026-11-04): C5 a thêm điều kiện Shorts hằng tháng; 2.2: C5 e, f từ trang chính thức của TikTok và Meta; 2.1 owner duyệt; 2.0 kiểm chứng ngách bằng video ngắn trước, tiền từ YouTube, video dài sau ([D-012](../../../Decisions/D-012_validate-niche-with-short-video-first.md)); bỏ nội dung riêng của AMN-1 |
+| Version | 2.4 (2026-11-04): thêm A10 (AMN-8); 2.3: C5 a thêm điều kiện Shorts hằng tháng; 2.2: C5 e, f từ trang chính thức của TikTok và Meta; 2.1 owner duyệt; 2.0 kiểm chứng ngách bằng video ngắn trước, tiền từ YouTube, video dài sau ([D-012](../../../Decisions/D-012_validate-niche-with-short-video-first.md)); bỏ nội dung riêng của AMN-1 |
 | Origin | Owner, ngày 2026-10-29: *"I want to make money by creating a youtube channel, the content i want to post is AI story copy from some social media on China."* Tinh chỉnh cùng ngày: kịch bản riêng, AI voice, không copy (lựa chọn "(c)"). Ngày 2026-11-04: *"Tui cần 1 prove cho thành công ở mảng content này"*, YouTube làm sau khi có nguồn tiền (SRC-116). |
 
 **Revision history (Lịch sử sửa đổi)**
@@ -38,6 +38,7 @@
 | 2.1 | 2026-11-04 | Assistant, cho owner | Owner duyệt bản 2.0 (Gate 1 duyệt lại), *"duyệt"* |
 | 2.2 | 2026-11-04 | Assistant, cho owner | C5 e, f viết lại từ trang chính thức (SRC-120 đến SRC-123); A8 thêm phần đã biết. Scope và tiêu chí nghiệm thu không đổi |
 | 2.3 | 2026-11-04 | Assistant, cho owner | C5 a thêm điều kiện chia doanh thu Shorts hằng tháng (SRC-139) và lịch thanh toán (SRC-140). Scope và tiêu chí nghiệm thu không đổi |
+| 2.4 | 2026-11-04 | Assistant, cho owner | Thêm A10 từ Discover của AMN-8. Scope và tiêu chí nghiệm thu không đổi |
 
 **Cách đọc tài liệu này:** Mỗi phát biểu đều là **Fact** (kèm nguồn dẫn), **Assumption** (kèm phương pháp kiểm chứng) hoặc **Open question** (kèm người giải quyết). Mục `TODO` không có phase sẽ do owner quyết định ngay trong Clarify. Mục `TODO → Discover phase`, `→ De-risk phase` hoặc `→ Plan phase` sẽ được giải quyết ở giai đoạn tương ứng. Các chỉ số ví dụ (*e.g.*) chỉ mang tính minh họa cho đến khi owner chốt. **The owner** là GitHub `anhembedded` ([Stakeholders](../../Stakeholders.md)). Fact dẫn nguồn bằng mã (SRC-n) từ [Source register](../../../README.md#7-source-register); mỗi Assumption đều nằm trong [Assumption log](../../../README.md#6-assumption-log).
 
@@ -145,6 +146,7 @@ Doanh thu sau khi bật kiếm tiền được theo dõi trong giai đoạn ongo
 | A7 | *Rút lại 2026-11-04:* giả định vị trí các điểm trên tuyến của pilot Bạch Ngân (AMN-1). | — | Retired |
 | A8 | Một video dọc tự làm đăng cùng lúc lên TikTok, YouTube Shorts và Facebook Reels không bị giảm phân phối hoặc bị coi là không nguyên bản, và mỗi nền tảng thêm không quá e.g. 15 phút công. | Đã đọc chính sách (C5 e, f): video tự làm không phải nội dung không nguyên bản, nhưng file đăng phải sạch, không có logo hay watermark của nền tảng khác (SRC-121, SRC-122). Còn lại: De-risk đo giờ và phân phối trên video thử | Open |
 | A9 | Tín hiệu khán giả của video ngắn (KPI-1 đến KPI-6) dự báo được việc kênh YouTube đạt ngưỡng kiếm tiền, và một video ngắn làm được trong e.g. 3 giờ để giữ nhịp trong 14 giờ/tuần (C3). | De-risk: giờ làm video thử (KPI-7); giai đoạn 1: so KPI-1 đến KPI-6 với KPI-8 sau mỗi loạt | Open |
+| A10 | (AMN-8) Video dùng ảnh CC0 của bảo tàng với lời kể tổng hợp từ nhiều nguồn không bị YouTube coi là nội dung tái sử dụng (C5 b). Câu hỏi C1 về ảnh CC0 là của owner. | De-risk: kiểm video thử theo C5 b; khi xét duyệt Partner Program | Open |
 
 ## 6. Acceptance
 
