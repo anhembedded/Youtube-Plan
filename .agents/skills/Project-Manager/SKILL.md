@@ -41,6 +41,7 @@ Read `Docs/README.md` first (once it exists), then only what the task touches. D
 
 ## Procedure
 
+0. **Locate the gate first** (every plan, status or "what next" answer): name the project's and the niche's current gate and its exit criterion (Framework §1, gates per niche). Only that gate's work is planned in detail; a niche reaches De-risk only through its own Discover epic and the owner's Gate 2 approval.
 1. **Plan** (make or review a plan, including a plan for one gate): follow Framework §7, and state scope, schedule and resources as Framework §6 requires.
    - Check the prerequisites first: the open questions and decisions that block each step, and whether Gate 3 evidence exists.
    - Output the plan as steps, each with the fields Framework §7 rule 3 lists. Mark anything not yet decidable `TODO → Plan phase`.

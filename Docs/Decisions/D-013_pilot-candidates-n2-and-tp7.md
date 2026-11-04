@@ -22,7 +22,9 @@
 | B. Hai ứng viên N2 và TP-7, cùng điều kiện | Có đối chứng; hai ngách nhóm A | Gấp đôi giờ video thử trong 14 giờ/tuần (C3) | Candidate-Comparison §3 |
 
 ## 3. Decision
-🟢 Phương án B. Mỗi ứng viên có thư mục ngách riêng ([AMN-8](../Niches/AMN-8_Museum-Object-Stories/Niche.md), [AMN-9](../Niches/AMN-9_Jobs-Before-and-After-AI/Niche.md)), Discover gọn rồi một video thử. Đây **không** phải quyết định chọn ngách (G1 vẫn mở); ngách được chọn sau khi có số đo.
+🟢 Phương án B. Mỗi ứng viên có thư mục ngách riêng ([AMN-8](../Niches/AMN-8_Museum-Object-Stories/Niche.md), [AMN-9](../Niches/AMN-9_Jobs-Before-and-After-AI/Niche.md)) và đi qua các gate riêng: Discover sâu, owner duyệt Gate 2, rồi De-risk (video thử), làm lần lượt N2 trước. Đây **không** phải quyết định chọn ngách (G1 vẫn mở); ngách được chọn sau khi có số đo.
+
+*Sửa 2026-11-04 (cùng ngày, trước khi làm việc nào):* bản đầu ghi "Discover gọn rồi một video thử", bỏ qua Gate 2 của từng ngách. Lựa chọn của owner (N2 và TP-7) không đổi; chỉ thứ tự gate được sửa theo [Approach §5](../Project-Management/Initiation-phase/Approach.md#5-gates-and-exit-criteria) ([CS-004](../Case-Studies/CS-004_skipping-a-gate-under-speed-pressure.md)).
 
 ## 4. Consequences
 - AMN-5 (EPIC-003) và các ứng viên khác giữ nguyên, không làm tiếp lúc này.

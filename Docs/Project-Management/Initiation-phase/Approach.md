@@ -41,6 +41,8 @@ Một gate chỉ được coi là hoàn thành (passed) khi thỏa mãn Exit Cri
 | :--- | :--- | :--- | :--- | :--- |
 | 1 | Clarify | Charter làm rõ why, what, scope, constraints và done; mọi câu hỏi của owner đã được giải đáp hoặc chuyển thành Open question; owner phê duyệt Clarify §7. | Clarify §7 và bảng approvals | 2 vòng câu hỏi với owner (hoàn thành 2026-10-29); các mục chưa rõ chuyển tiếp |
 | 2 | Discover | Mọi mục `TODO → Discover phase` đều có kết quả nghiên cứu kèm source và date, hoặc được chuyển giao sang De-risk. | Tài liệu Discover | `TODO → Plan phase` (xác định khi chia nhỏ EPIC-001B) |
+
+Gate 2 và Gate 3 tính riêng cho từng ngách: một ngách mới phải có Discover của chính nó và owner duyệt Gate 2 trước khi làm De-risk (video thử). Gate đã qua cho AMN-1 (2026-11-02) không áp cho ngách khác. Vị trí loạt thử trong các gate: [Chiến lược kiểm chứng §1a](Discover/Frameworks/Validation-Strategy.md).
 | 3 | De-risk | Mọi rủi ro ưu tiên cao trong §7 đều có kết luận từ spike hoặc phương án xử lý được phê duyệt. | Tài liệu De-risk và các file spike | Mỗi spike có time-box riêng |
 | 4 | Plan | Đã thiết lập các Milestones và roadmap chi tiết các Epic với scope, schedule, resources từ dữ liệu Gate 3. | Tài liệu Plan | `TODO → Plan phase` |
 | 5 | Implement | Mỗi Epic trong roadmap đều đạt các exit criteria đề ra. | File README và tracking của từng Epic | Thiết lập riêng cho từng Epic |
@@ -50,7 +52,7 @@ Một gate chỉ được coi là hoàn thành (passed) khi thỏa mãn Exit Cri
 Mọi status report đều phải mở đầu bằng kết luận (Lead with the conclusion). Sau đó trình bày vị trí hiện tại (Gate và step), các yếu tố đang chặn gate tiếp theo (blockers) và ai có thẩm quyền xử lý, những việc đã hoàn thành, các rủi ro mới xuất hiện hoặc thay đổi, và bước hành động kế tiếp.
 
 ## 7. Risk register
-> Cập nhật 2026-11-04: [D-012](../../Decisions/D-012_validate-niche-with-short-video-first.md) đổi hướng sang kiểm chứng ngách bằng video ngắn trước. R-1 đến R-10 viết cho AMN-1 (đã bỏ, D-011); nội dung chung của chúng (chính sách, bản quyền, giờ làm, chi phí) vẫn áp dụng và sẽ viết lại khi chọn ngách mới. Cách các gate chứa loạt thử: `TODO → Plan phase`.
+> Cập nhật 2026-11-04: [D-012](../../Decisions/D-012_validate-niche-with-short-video-first.md) đổi hướng sang kiểm chứng ngách bằng video ngắn trước. R-1 đến R-10 viết cho AMN-1 (đã bỏ, D-011); nội dung chung của chúng (chính sách, bản quyền, giờ làm, chi phí) vẫn áp dụng và sẽ viết lại khi chọn ngách mới. Cách các gate chứa loạt thử: [Chiến lược kiểm chứng §1a](Discover/Frameworks/Validation-Strategy.md).
 
 Mức độ ưu tiên (Priority) = Impact × Uncertainty. Mọi rủi ro được coi là Assumption cho đến khi có kết quả từ spike hoặc số liệu đo đạc thực tế để đóng lại. (Cập nhật ngày 2026-11-02 sau khi chốt quyết định [D-002](../../Decisions/D-002_select-amn1-extreme-survival-niche.md) lựa chọn ngách **AMN-1: Extreme Survival & Uncharted Disasters**).
 

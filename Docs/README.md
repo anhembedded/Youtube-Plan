@@ -4,10 +4,10 @@
 | Mục | Nội dung |
 | :--- | :--- |
 | Where we are | Clarify 2.1 duyệt ngày 2026-11-04 theo [D-012](Decisions/D-012_validate-niche-with-short-video-first.md) (kiểm chứng ngách bằng video ngắn trước, tiền từ YouTube, video dài sau); Discover mở lại chọn ngách (D-011); De-risk của AMN-1 tạm dừng |
-| Blocking | Owner duyệt nguồn hình của AMN-8 và AMN-9 trước video thử (tư liệu bên thứ ba hoặc công cụ) |
+| Blocking | Không; Discover AMN-8 chưa bắt đầu |
 | Done | Quy trình làm việc được chấp thuận ([PRO-001](../Tasks/proposal/PRO-001.md), 2026-10-29); Chuyển đổi sang solo owner project (2026-11-02); Gate 1 Charter được owner phê duyệt (2026-11-02); Xác nhận tiêu chí Q-011; Chốt quyết định [D-002](Decisions/D-002_select-amn1-extreme-survival-niche.md) chọn ngách **AMN-1** (2026-11-02); Gate 2 được phê duyệt (2026-11-02); Bản nháp Spikes S-1 đến S-3 (bảng dữ kiện, kịch bản, preset và prompt) — chưa có vật chứng thật; C3 = 14 giờ/tuần (2026-11-02) |
 | Biggest risk | R-1: Bị từ chối bật kiếm tiền do vi phạm Reused Content / Inauthentic Content ([Approach §7](Project-Management/Initiation-phase/Approach.md#7-risk-register)) |
-| Next | (1) Discover gọn cho [AMN-8](Niches/AMN-8_Museum-Object-Stories/Niche.md) và [AMN-9](Niches/AMN-9_Jobs-Before-and-After-AI/Niche.md): kho nguồn, quyền hình, đối thủ video ngắn; (2) owner duyệt nguồn hình; (3) kịch bản video thử đầu tiên mỗi ngách; (4) owner dựng và đo giờ (KPI-7) |
+| Next | (1) Discover sâu cho [AMN-8](Niches/AMN-8_Museum-Object-Stories/Niche.md) (N2), epic Discover riêng; (2) owner duyệt Gate 2 của AMN-8; (3) Discover sâu cho [AMN-9](Niches/AMN-9_Jobs-Before-and-After-AI/Niche.md) (TP-7); (4) sau Gate 2: De-risk (video thử) |
 
 ## 2. Document map
 | Tài liệu | Giai đoạn | Trạng thái |
@@ -273,4 +273,5 @@ Nhật ký các tình huống phân tích đánh đổi chiến lược, quản 
 | [CS-001](Case-Studies/CS-001_avoiding-tool-first-thinking-trap.md) | Vượt qua bẫy "Solutioning & Tool-First Thinking" bằng Tư duy Hệ thống | Quản trị dự án: Kéo phanh premature solutioning, áp dụng Systems Thinking trước khi benchmark công cụ AI | Hoàn thành | 2026-11-02 |
 | [CS-002](Case-Studies/CS-002_overcoming-confirmation-bias-and-narrow-system-boundaries.md) | Khắc phục bẫy "Confirmation Bias & Narrow System Boundary" trong Decision Matrix | Quản trị quyết định: Kiểm toán biên giới hệ thống (Upstream S0 & Psychology S7) và dùng Falsification lật ngược kết quả ma trận bị nhiễu thiên kiến | Hoàn thành | 2026-11-02 |
 | [CS-003](Case-Studies/CS-003_unverified-evidence-labelled-as-fact.md) | Bằng chứng chưa kiểm chứng bị gắn nhãn "Fact" và số đo do trợ lý ước lượng | Quản trị bằng chứng: Đối chiếu nguồn, tách ước lượng khỏi số đo | Hoàn thành | 2026-11-03 |
+| [CS-004](Case-Studies/CS-004_skipping-a-gate-under-speed-pressure.md) | Bỏ qua Gate 2 của ngách mới dưới áp lực "cần bằng chứng nhanh" | Quản trị gate, thứ tự phase | Đã sửa quy trình | 2026-11-04 |
 

@@ -21,6 +21,10 @@ The repository layout and the decision process were accepted in [PRO-001](../../
 
 A gate is passed only when its exit criterion is met and the evidence is linked in the index. Merged work does not pass a gate.
 
+**Gates per niche.** Gates 2 and 3 are passed per candidate niche, not once for the project. A gate passed for one niche (e.g. AMN-1, 2026-11-02) never carries over to another. Each niche goes: its own Discover epic, all sections of its `Niche.md` filled, the owner's Gate 2 approval recorded in `Docs/README.md` §3, and only then De-risk work (pilot script, pilot video, accounts, publishing). Two niches may share De-risk conditions for a fair comparison, but each enters De-risk through its own Gate 2.
+
+**Locate the gate before planning.** Before proposing any plan or list of next steps, name the current gate of the project and of the niche concerned, and its exit criterion. List only that gate's work in detail; work of a later gate appears in one line, after the gate that unlocks it ("after Gate 2: …"). An urge for speed (the owner wants fast proof) shortens the work inside a gate, never the order of gates.
+
 ## 2. Triage a `TODO` or an open question
 
 Ask where the answer comes from.
@@ -90,6 +94,7 @@ Do the rows it cannot judge by reading. Report each finding as a table row (loca
 | Links | A link to a file or heading that does not exist |
 | Triple constraint | A plan or scope change that does not state its effect on scope, schedule and resources (§6) |
 | End condition | A gate or step with neither a time-box nor a stop rule (§6) |
+| Phase order | A plan or next-steps list that puts a later gate's work (script, pilot video, accounts, publishing) before the current gate's exit; a niche in De-risk without its own Gate 2 approval; a framework entry condition that skips a gate |
 | System boundary & bias | A decision matrix or strategic evaluation that omits upstream supply (`S0/S1`), human psychology (`S7`), or falsification (confirmation-bias check) |
 
 ## 6. What a project is, and the triple constraint
@@ -119,7 +124,7 @@ The four phases of a project and where they sit here (PMBOK 6 names in brackets)
 
 ## 7. Planning rules
 
-1. **No estimate without evidence.** Do not commit to a tool, schedule or budget before the uncertainty behind it is reduced. Before Gate 3, plan only the next gate and mark the rest `TODO → Plan phase`.
+1. **No estimate without evidence.** Do not commit to a tool, schedule or budget before the uncertainty behind it is reduced. Before Gate 3, plan only the next gate and mark the rest `TODO → Plan phase`. This holds per niche (§1, gates per niche).
 2. **Plan from the open questions.** List the register questions (`Docs/README.md` §5) and decisions that block each step; a step blocked by an open Tier C item is not ready to start.
 3. **Each step states:** goal, output, exit criterion, time-box or stop rule, owner, and what blocks it (Q and D IDs).
 4. **Sequence by risk, not by ease.** Do first the step whose answer is most likely to change a major decision (e.g. whether remade AI-voice story videos can be monetized at all).

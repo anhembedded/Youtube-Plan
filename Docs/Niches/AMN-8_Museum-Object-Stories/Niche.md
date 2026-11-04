@@ -13,7 +13,7 @@
 | Đạt | CR-42 và CR-43 (nhận định); nhu cầu cho chủ đề hiện vật có trên YouTube (Fact, SRC-84) |
 | Chưa biết | Kho hiện vật có hình được phép dùng và đủ cho một loạt thử (CR-44, CR-34); góc riêng (e.g. hiện vật Trung Hoa, Việt Nam) có còn trống không (CR-31, CR-33); đối thủ video ngắn |
 | Cần owner | Duyệt nguồn hình (ảnh bảo tàng là tư liệu bên thứ ba) trước video thử |
-| Tiếp theo | Discover gọn (§2, §3, §6), rồi video thử đầu tiên theo [Chiến lược kiểm chứng](../../Project-Management/Initiation-phase/Discover/Frameworks/Validation-Strategy.md) |
+| Tiếp theo | Discover sâu (đủ §1 đến §8, epic Discover riêng); owner duyệt Gate 2 của ngách; chỉ sau đó mới De-risk (video thử) theo [Chiến lược kiểm chứng §1a](../../Project-Management/Initiation-phase/Discover/Frameworks/Validation-Strategy.md) |
 
 ## 1. Định vị và tâm lý học khán giả
 `TODO → Discover phase`
@@ -26,10 +26,10 @@
 ## 5. Kiểm toán phản chứng
 `TODO → Discover phase`
 ## 6. Đối chiếu bộ tiêu chí chọn ngách
-Hiện có ở [So sánh ứng viên](../../Project-Management/Initiation-phase/Discover/Research/Candidate-Comparison-2026-11.md) (dòng N2); viết lại ở đây sau Discover gọn.
+Hiện có ở [So sánh ứng viên](../../Project-Management/Initiation-phase/Discover/Research/Candidate-Comparison-2026-11.md) (dòng N2); viết lại ở đây khi Discover của ngách xong.
 ## 7. Năm bẫy chết người (TR-1 đến TR-5)
 `TODO → Discover phase`
 ## 8. Đối chiếu Clarify và chính sách
 `TODO → Discover phase`
 ## 9. Kết luận và bước tiếp
-Discover gọn, rồi video thử (D-013).
+Discover sâu, owner duyệt Gate 2, rồi De-risk (D-013).

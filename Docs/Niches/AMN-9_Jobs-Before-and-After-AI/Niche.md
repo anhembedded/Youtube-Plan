@@ -13,7 +13,7 @@
 | Đạt | CR-42 và CR-43 (nhận định); chủ đề chung "AI thay đổi việc làm" có nhu cầu nhưng đông, dạng "một nghề, ba thời kỳ" còn ít video (Fact, SRC-112; tìm kiếm chỉ là tín hiệu) |
 | Chưa biết | Nguồn có kiểm chứng cho từng nghề (CR-23, CR-41); hình cho ba thời kỳ (CR-35, CR-34); nhịp 3 video mỗi tuần (CR-44); đối thủ video ngắn; nội dung về AI có cũ nhanh không (CR-39) |
 | Cần owner | Duyệt nguồn hình hoặc công cụ tạo hình trước video thử |
-| Tiếp theo | Discover gọn (§2, §3, §6), rồi video thử đầu tiên theo [Chiến lược kiểm chứng](../../Project-Management/Initiation-phase/Discover/Frameworks/Validation-Strategy.md) |
+| Tiếp theo | Discover sâu (đủ §1 đến §8, epic Discover riêng); owner duyệt Gate 2 của ngách; chỉ sau đó mới De-risk (video thử) theo [Chiến lược kiểm chứng §1a](../../Project-Management/Initiation-phase/Discover/Frameworks/Validation-Strategy.md) |
 
 ## 1. Định vị và tâm lý học khán giả
 `TODO → Discover phase`
@@ -26,10 +26,10 @@
 ## 5. Kiểm toán phản chứng
 `TODO → Discover phase`
 ## 6. Đối chiếu bộ tiêu chí chọn ngách
-Hiện có ở [So sánh ứng viên](../../Project-Management/Initiation-phase/Discover/Research/Candidate-Comparison-2026-11.md) (dòng TP-7); viết lại ở đây sau Discover gọn.
+Hiện có ở [So sánh ứng viên](../../Project-Management/Initiation-phase/Discover/Research/Candidate-Comparison-2026-11.md) (dòng TP-7); viết lại ở đây khi Discover của ngách xong.
 ## 7. Năm bẫy chết người (TR-1 đến TR-5)
 `TODO → Discover phase`
 ## 8. Đối chiếu Clarify và chính sách
 `TODO → Discover phase`
 ## 9. Kết luận và bước tiếp
-Discover gọn, rồi video thử (D-013).
+Discover sâu, owner duyệt Gate 2, rồi De-risk (D-013).

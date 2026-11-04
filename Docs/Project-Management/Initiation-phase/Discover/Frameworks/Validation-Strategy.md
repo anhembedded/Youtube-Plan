@@ -17,8 +17,21 @@
 ## 1. Ý tưởng
 Một ngách chỉ thành công khi **nhiều video liên tiếp** giữ được người xem và người xem muốn xem tiếp. Video ngắn cho câu trả lời trong vài tuần với chi phí thấp, nên được dùng để kiểm chứng trước. Video dài, podcast và các nguồn thu khác chỉ mở khi ngách đã qua kiểm chứng và có tiền.
 
+## 1a. Vị trí trong các gate
+Mỗi ngách đi qua các gate theo thứ tự, gate nào cũng tính riêng cho ngách đó ([Approach §5](../../Approach.md#5-gates-and-exit-criteria)):
+
+| Gate | Việc của chiến lược này | Owner duyệt |
+| :--- | :--- | :--- |
+| 2 Discover | Discover sâu của ngách: đủ các mục của `Niche.md`, chấm đủ bốn lớp [Niche-Criteria](Niche-Criteria.md) | Có đưa ngách vào De-risk không |
+| 3 De-risk | Video thử: kịch bản, dựng, đo giờ (KPI-7), kiểm chính sách, đăng thử; hai ngách có thể chạy cùng điều kiện để so | Kết quả video thử; có làm loạt thử không |
+| 4 Plan | Chốt ngưỡng KPI và độ lớn loạt thử từ số đo video thử (G9) | Kế hoạch loạt thử |
+| 5 Implement | Chạy loạt thử (§3) | Quyết định sau loạt (§5) |
+| 6 Validate | Đối chiếu AC6, rồi AC1 | Nghiệm thu |
+
+Muốn nhanh thì làm gọn việc bên trong một gate, không bỏ qua gate.
+
 ## 2. Đầu vào: ngách nào được đưa vào kiểm chứng
-- Ngách đã qua lớp 0 (cổng) của [Niche-Criteria](Niche-Criteria.md) và có hồ sơ ở `Docs/Niches/<niche>/`.
+- Ngách đã qua Gate 2 của chính nó (Discover sâu, owner duyệt), nên đã qua lớp 0 (cổng) của [Niche-Criteria](Niche-Criteria.md) và có hồ sơ ở `Docs/Niches/<niche>/`.
 - Ngách đạt CR-42 (trọn chuyện trong một video ngắn) của Niche-Criteria; CR-43 (câu mở) và CR-44 (nhịp đăng) được chấm trước, rồi đo bằng KPI-1 và KPI-7.
 
 ## 3. Loạt thử
