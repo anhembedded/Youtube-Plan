@@ -7,7 +7,7 @@
 - **Success rule:** kiểm tra văn bản §1 sạch; owner chụp màn hình YouTube Studio cho từng dòng ở §2: không khiếu nại bản quyền, khai báo nhãn AI đã được cân nhắc có ghi lại lý do, và trạng thái kiếm tiền hiển thị đúng như thật.
 - **Failure rule:** nếu có khiếu nại bản quyền hoặc biểu tượng kiếm tiền bị giới hạn → tìm đúng khoảnh khắc bị gắn cờ, thay hoặc cắt, rồi tải lại bản không công khai; không đăng công khai khi chưa sạch.
 - **Timebox:** không có; phụ thuộc thời gian YouTube xử lý video.
-- **Thuộc Task:** [EPIC-001C4](../../../../../Tasks/epics/EPIC-001_project-start/incomplete/EPIC-001C4_pilot-assembly-timebox.md) | **Gate:** De-risk (Gate 3)
+- **Thuộc Task:** [EPIC-001C4](../../../../../Tasks/epics/EPIC-001_project-start/cancelled/EPIC-001C4_pilot-assembly-timebox.md) | **Gate:** De-risk (Gate 3)
 
 ---
 

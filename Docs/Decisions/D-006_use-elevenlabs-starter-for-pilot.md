@@ -1,6 +1,6 @@
 # D-006 — Dùng ElevenLabs gói Starter để tạo giọng đọc cho video pilot
 
-- **Scope:** Project ([EPIC-001C4](../../Tasks/epics/EPIC-001_project-start/incomplete/EPIC-001C4_pilot-assembly-timebox.md), Gate 3 De-risk)
+- **Scope:** Project ([EPIC-001C4](../../Tasks/epics/EPIC-001_project-start/cancelled/EPIC-001C4_pilot-assembly-timebox.md), Gate 3 De-risk)
 - **Date:** 2026-11-02
 - **Status:** Accepted
 - **Decided by:** The owner (*"tôi đã mua elevenlabs, 1.1usd"*, chat 2026-11-02, SRC-50 — bản dịch: *"I have bought ElevenLabs, 1.1 USD"*)

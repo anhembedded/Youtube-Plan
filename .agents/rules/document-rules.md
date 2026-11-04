@@ -30,7 +30,7 @@ A reader must not need the context of the conversation to understand a document:
 | DL1 | Deliverable | Clarify §3 (or an epic charter) | Clarify → AC, Plan | Update AC and Plan |
 | G1 | Grey area | Clarify §4 (or an epic charter) | Clarify → Discover, D | Closed by a D; Discover output cites it |
 | C1 | Constraint | Clarify §5.1 (or an epic charter) | Clarify → every phase | Owner decision; re-check every item in its Affects cell |
-| A1 | Assumption | Clarify §5.2, or the document that raised it; every one also has a row in the assumption log, `Docs/README.md` §6 | Any phase → S or KPI tests it → D, Plan use it | Status change (Holds, False) cites its S or measurement; update every O, AC, R, D that relies on it |
+| A1 | Assumption | Clarify §5.2 (the guard requires it until the owner settles PRO-002 point 4; a niche's assumption is marked with the niche and detailed in its Discover); every one also has a row in the assumption log, `Docs/README.md` §6 | Any phase → S or KPI tests it → D, Plan use it | Status change (Holds, False) cites its S or measurement; update every O, AC, R, D that relies on it |
 | AC1 | Acceptance criterion | Clarify §6.1 (or an epic charter) | Clarify → Validate | Owner decision; only tighten (Constitution invariant 7) |
 | R-1 | Risk | Approach §7 | Any phase → S, Plan | Priority change cites evidence; closing cites the S, measurement or the decision that removed it |
 | SH-1 | Stakeholder | Stakeholders | Clarify → approvals | — |
@@ -65,7 +65,7 @@ A reader must not need the context of the conversation to understand a document:
    IDs in a niche's own documents (DS, S, PRB, SL) are cited with the niche: `AMN-8 DS-3`; IDs in an epic's own charter with the epic: `EPIC-002 AC1`. Q, D, R, A, SRC, PRO, EPIC and TASK are global.
 6. **Trace both ways.** Pain to objective to deliverable to acceptance criterion; a constraint lists what it affects, and the question or decision names the constraint back. Report a pain that nothing addresses as "not addressed", not as covered.
 7. **An item with no link is suspect.** An objective that cites no pain, a constraint that affects nothing, or a deliverable that serves no objective is removed or explained.
-7a. **Propagate backwards.** A later phase that learns something updates the earlier items it touches, in the same change. Every DS, S, D and R names at least one A, O, AC, C, G or R it affects. When an A changes status, a spike gives a verdict, or a finding contradicts a Clarify item (O, AC, C), update every item that relies on it; if the change needs the owner (scope, acceptance, a constraint, money), put it in the owner decision queue (`Docs/README.md` §1) instead of leaving it as a finding.
+7a. **Propagate backwards.** A later phase that learns something updates the earlier items it touches, in the same change. Every DS, S, D and R names at least one P, O, AC, C, G, A or R it affects. This applies to items created or changed from 2026-11-04; an older item is traced the next time it is touched. When an A changes status, a spike gives a verdict, or a finding contradicts a Clarify item (P, O, AC, C), update every item that relies on it; if the change needs the owner (scope, acceptance, a constraint, money), put it in the owner decision queue (`Docs/README.md` §1) instead of leaving it as a finding.
 
 ## 3. Honesty about what is known
 
@@ -92,4 +92,4 @@ A reader must not need the context of the conversation to understand a document:
 
 18. **One source of truth.** A rule, spec or definition lives in one place; others link ([Framework §3](../skills/Project-Manager/references/framework.md)).
 19. **Update the index and the board in the same change:** `Docs/README.md` (document map, registers, approvals) and `Tasks/README.md` (proposals, epics, standalone tasks).
-20. **Check before finishing:** run `python3 .github/scripts/check_docs.py` (it also runs on every pull request), then do the rest of [Framework §5](../skills/Project-Manager/references/framework.md) by reading; fix every finding.
+20. **Check before finishing:** run `python3 .github/scripts/check_docs.py` (it also runs on every push to `main`), then do the rest of [Framework §5](../skills/Project-Manager/references/framework.md) by reading; fix every finding.

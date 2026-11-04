@@ -7,7 +7,7 @@
 - **Success rule:** kịch bản 3 hồi, mỗi dữ kiện có F-nn; 30 giây đầu không có từ cấm của LEX-1..5; không tên người; không nhắc "mưa đá" hay "thời tiết cực đoan" như sự thật. Phần giọng đọc: **owner** tạo file audio thật, đo LUFS và nghe thử (làm ở EPIC-001C4).
 - **Failure rule:** nếu owner nghe thấy giọng đọc đơn điệu hoặc phải sửa quá nửa số câu → viết lại câu ngắn hơn và thêm điểm ngắt, rồi thu lại.
 - **Timebox:** phần viết kịch bản trong buổi 2026-11-02; phần giọng đọc chưa tính giờ, vì cần owner.
-- **Thuộc Task:** [EPIC-001C2](../../../../../Tasks/epics/EPIC-001_project-start/incomplete/EPIC-001C2_pilot-script-voice.md) | **Gate:** De-risk (Gate 3)
+- **Thuộc Task:** [EPIC-001C2](../../../../../Tasks/epics/EPIC-001_project-start/cancelled/EPIC-001C2_pilot-script-voice.md) | **Gate:** De-risk (Gate 3)
 
 ---
 

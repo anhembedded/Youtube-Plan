@@ -7,7 +7,7 @@
 - **Success rule:** 3 clip bản đồ có ghi nguồn dữ liệu đúng quy định (AST-1); bộ ảnh AI chỉ có cảnh rộng, bóng người nhỏ, không mặt, không máu, không chi tiết trái dữ kiện; thời gian làm là **số owner tự đo**.
 - **Failure rule:** nếu owner làm clip bản đồ mất hơn mức C3 cho phép, hoặc ảnh AI cho ra mặt người hay chi tiết sai → khóa chặt 3 góc máy và chuyển toàn bộ ảnh sang cảnh rộng không người.
 - **Timebox:** phần thiết kế trong buổi 2026-11-02; phần thực hiện chưa tính giờ vì cần owner.
-- **Thuộc Task:** [EPIC-001C3](../../../../../Tasks/epics/EPIC-001_project-start/incomplete/EPIC-001C3_pilot-map-visual.md) | **Gate:** De-risk (Gate 3)
+- **Thuộc Task:** [EPIC-001C3](../../../../../Tasks/epics/EPIC-001_project-start/cancelled/EPIC-001C3_pilot-map-visual.md) | **Gate:** De-risk (Gate 3)
 
 ---
 

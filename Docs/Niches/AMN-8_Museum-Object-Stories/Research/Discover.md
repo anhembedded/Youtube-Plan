@@ -203,7 +203,7 @@ Hiện vật là hài cốt người hoặc vật thờ còn đang thờ có th�
 | DS-5 | Giọng cho 13 video 2 phút mỗi tháng vừa gói Starter (ước tính) | Không cần nâng gói cho loạt thử | SRC-94 (Assumption về tốc độ đọc) |
 | DS-6 | Nhu cầu của ngách có cơ chế tâm lý có nguồn: tò mò, kinh ngạc, động cơ khám phá | CR-30 đạt; hiệu quả thật đo KPI-1 đến KPI-3 | SRC-136, SRC-137 |
 | DS-7 | Hiện vật Khmer, Champa có thể có nguồn gốc tranh chấp (The Met trả 16 tượng năm 2023) | Kiểm nguồn gốc từng hiện vật; "hành trình của hiện vật" là góc kể có thể dùng | SRC-135 |
-| DS-8 | Từ 2027-02-01, Shorts chỉ chia tiền ở tháng có 10 triệu lượt xem trong 90 ngày | Thu nhập chỉ từ Shorts khó với kênh nhỏ; ảnh hưởng chiến lược tiền của cả dự án | SRC-139 |
+| DS-8 | Điều kiện chia tiền Shorts từ 2027-02-01: phát hiện cấp dự án, ghi một chỗ ở [Discover DS-22](../../../Project-Management/Initiation-phase/Discover/Discover.md) | R-13 | SRC-139 |
 | DS-9 | Nhóm gốc Việt ở Mỹ khoảng 2,15 triệu; người gốc Á dùng TikTok, Instagram nhiều hơn | Có nhóm khán giả bản sắc cho mạch Việt Nam; mức quan tâm thật chưa đo | SRC-133, SRC-134 |
 
 ## 8. Đối chiếu Clarify

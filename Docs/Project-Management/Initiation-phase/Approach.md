@@ -4,14 +4,14 @@
 | Mục | Nội dung |
 | :--- | :--- |
 | Method | Quy trình 6 gates: Clarify, Discover, De-risk, Plan, Implement, Validate. Dữ liệu thực tế đi trước cam kết; thực hiện 1 pilot video trước khi sản xuất hàng loạt. |
-| Where we are | Gate 1 và Gate 2 đã được owner duyệt; Gate 3 (De-risk) đang thực hiện, chưa spike nào có vật chứng đo thật. |
-| Biggest risk | R-1: Channel bị từ chối bật kiếm tiền do video bị đánh giá là Reused Content hoặc Inauthentic Content. |
-| Next | Hoàn thành De-risk với vụ Bạch Ngân (EPIC-001C): owner tạo file thật, bấm giờ và tải bản thử lên YouTube Studio. |
+| Where we are | Gate 1 duyệt lại (Clarify 2.x, D-012). Gate 2 và 3 tính theo từng ngách: AMN-8 qua Gate 2 (2026-11-04); AMN-9 chưa làm Discover. Chưa có video thử nào. |
+| Biggest risk | R-17: video của bất kỳ ngách nào bị coi là nội dung tái sử dụng hoặc rập khuôn nên không kiếm tiền được; với AMN-8 là R-14. R-13: Shorts chỉ chia tiền khi giữ 10 triệu lượt xem mỗi 90 ngày. |
+| Next | Discover mỏng của AMN-9; sau đó De-risk AMN-8 và AMN-9 cùng điều kiện ([Chiến lược kiểm chứng §1a](Discover/Frameworks/Validation-Strategy.md)). |
 
 | Trường | Giá trị |
 | :--- | :--- |
-| Version | 0.6 (Tái đánh giá Risk Register §7 sau quyết định D-002 chốt ngách AMN-1) |
-| Date | 2026-11-02 |
+| Version | 0.7 (gate theo từng ngách và theo giả định, D-015; dọn rủi ro của AMN-1; thêm R-17, R-18) |
+| Date | 2026-11-04 |
 | Lịch sử thay đổi | v0.1: Bản thảo ban đầu; v0.2: Cập nhật chính sách YouTube C5; v0.3: Chuyển sang solo owner project (quyền phê duyệt thuộc về owner SH-1); v0.4: Baseline được duyệt; v0.5: Bản ngữ hóa tiếng Việt kết hợp English terminology; v0.6: Tái đánh giá rủi ro R-1, R-2, R-5, R-6, R-8 sau khi chốt ngách AMN-1 (D-002); v0.7 (2026-11-03): R-5 nâng lên High vì RPM chưa có nguồn hợp lệ, cập nhật trạng thái đầu tệp. |
 
 ---
@@ -40,32 +40,38 @@ Một gate chỉ được coi là hoàn thành (passed) khi thỏa mãn Exit Cri
 | Gate | Bước | Exit criterion | Evidence | Time-box hoặc Stop rule |
 | :--- | :--- | :--- | :--- | :--- |
 | 1 | Clarify | Charter làm rõ why, what, scope, constraints và done; mọi câu hỏi của owner đã được giải đáp hoặc chuyển thành Open question; owner phê duyệt Clarify §7. | Clarify §7 và bảng approvals | 2 vòng câu hỏi với owner (hoàn thành 2026-10-29); các mục chưa rõ chuyển tiếp |
-| 2 | Discover (theo từng ngách) | Discover mỏng của ngách ([D-015](../../Decisions/D-015_operating-system-thin-discover-independent-review.md)): mười mảng bằng chứng ở mức "có gì loại ngách không", đối chiếu các mã Clarify, rủi ro thành mã R, và **các giả định rủi ro nhất của ngách đã ghi mã A kèm thí nghiệm sẽ kiểm chúng** ([Niche-Criteria §4, §5](Discover/Frameworks/Niche-Criteria.md)). Mục `TODO → Discover phase` cấp dự án có kết quả hoặc chuyển giao. Đã qua phiên kiểm độc lập | `Docs/Niches/<ngách>/Research/Discover.md`; owner duyệt ở `Docs/README.md` §3 | Một buổi làm việc mỗi ngách (e.g.); quá thì báo owner |
-
-Gate 2 và Gate 3 tính riêng cho từng ngách. Gate 2 của một ngách qua khi bản Discover của ngách (`Docs/Niches/<ngách>/Research/Discover.md`) phủ đủ mười mảng bằng chứng và trả lời các mã Clarify theo [Niche-Criteria §4, §5](Discover/Frameworks/Niche-Criteria.md), rủi ro đã thành mã R ở §7. Một ngách mới phải có Discover của chính nó và owner duyệt Gate 2 trước khi làm De-risk (video thử). Gate đã qua cho AMN-1 (2026-11-02) không áp cho ngách khác. Vị trí loạt thử trong các gate: [Chiến lược kiểm chứng §1a](Discover/Frameworks/Validation-Strategy.md).
-| 3 | De-risk (theo từng ngách) | Mỗi giả định rủi ro nhất của ngách có kết luận Holds hoặc False từ spike hay số đo (video thử), và mọi O, AC, R, D dựa trên nó đã cập nhật theo (quy tắc lan ngược); rủi ro ưu tiên cao có kết luận hoặc phương án được duyệt | Tệp spike S-n trong `Videos/<topic>-<year>/` của ngách | Mỗi spike có time-box riêng |
+| 2 | Discover (theo từng ngách) | Discover mỏng của ngách ([D-015](../../Decisions/D-015_operating-system-thin-discover-independent-review.md)): mười mảng bằng chứng ở mức "có gì loại ngách không", đối chiếu các mã Clarify, rủi ro thành mã R, và **các giả định rủi ro nhất của ngách đã ghi mã A kèm thí nghiệm sẽ kiểm chúng** ([Niche-Criteria §4, §5](Discover/Frameworks/Niche-Criteria.md)). Mục `TODO → Discover phase` cấp dự án có kết quả hoặc chuyển giao. Đã qua kiểm tra độc lập | `Docs/Niches/<ngách>/Research/Discover.md`; owner duyệt ở `Docs/README.md` §3 | Một buổi làm việc mỗi ngách (e.g.); quá thì báo owner |
+| 3 | De-risk (theo từng ngách) | Mỗi giả định rủi ro nhất của ngách có kết luận Holds hoặc False từ spike hay số đo (video thử), và mọi P, O, AC, R, D dựa trên nó đã cập nhật theo (lan ngược); rủi ro tính cho ngách (xem dưới bảng) có kết luận hoặc phương án được duyệt; giả định False dẫn tới quyết định của owner | Tệp spike S-n trong `Videos/<topic>-<year>/` của ngách | Mỗi spike có time-box riêng |
 | 4 | Plan | Milestones và roadmap các epic với scope, schedule, resources; **mọi cam kết trích S, DS và nêu giới hạn của các A, R còn mở**; ngưỡng KPI đặt từ số đo nền (G9) | Tài liệu Plan | `TODO → Plan phase` |
 | 5 | Implement | Mỗi Epic trong roadmap đều đạt các exit criteria đề ra. | File README và tracking của từng Epic | Thiết lập riêng cho từng Epic |
 | 6 | Validate | Đạt toàn bộ các Acceptance Criteria nêu tại [Clarify §6.1](Clarify/Clarify.md#61-acceptance-criteria). | Số liệu đo đạc thực tế đối chiếu từng tiêu chí | `TODO → Plan phase` |
+
+Gate 2 và Gate 3 tính riêng cho từng ngách; gate đã qua của một ngách không chuyển sang ngách khác (AMN-1 qua Gate 2 ngày 2026-11-02, nay đã bỏ). Vị trí loạt thử trong các gate: [Chiến lược kiểm chứng §1a](Discover/Frameworks/Validation-Strategy.md).
+
+**Giả định rủi ro nhất** của một ngách là các giả định có Impact × Uncertainty cao nhất (§1); tối thiểu một giả định cho mỗi mảng có thể giết ngách: nguồn và quyền (DA-6), chính sách (DA-8), và mối nối giữa số liệu video ngắn với tiền (A9). Ở hai mảng DA-6 và DA-8, nguồn phải là trang chính thức hoặc nguồn thứ cấp đáng tin, không phải blog.
+
+**Khi một giả định rủi ro nhất là False ở Gate 3:** chạy checklist đổi hướng (đổi góc, đổi cách làm, hoặc bỏ ngách) và owner quyết trước Plan. Rủi ro tính cho Gate 3 của một ngách là các R ghi tên ngách đó và các R chung có mức High trở lên mà video thử đo được (e.g. R-12, R-17, R-18).
+
+**Vào Plan (Gate 4):** ít nhất một ngách đã qua Gate 3 và owner đã chọn ngách (G1).
 
 ## 6. Reporting
 Mọi status report đều phải mở đầu bằng kết luận (Lead with the conclusion). Sau đó trình bày vị trí hiện tại (Gate và step), các yếu tố đang chặn gate tiếp theo (blockers) và ai có thẩm quyền xử lý, những việc đã hoàn thành, các rủi ro mới xuất hiện hoặc thay đổi, và bước hành động kế tiếp.
 
 ## 7. Risk register
-> Cập nhật 2026-11-04: [D-012](../../Decisions/D-012_validate-niche-with-short-video-first.md) đổi hướng sang kiểm chứng ngách bằng video ngắn trước. R-1, R-2, R-3, R-9, R-10 viết riêng cho AMN-1 nên đã đóng (2026-11-04); R-4 đến R-8 là rủi ro chung, còn mở. Cách các gate chứa loạt thử: [Chiến lược kiểm chứng §1a](Discover/Frameworks/Validation-Strategy.md).
+> Cập nhật 2026-11-04 (thay ghi chú sau D-002 ngày 2026-11-02): [D-012](../../Decisions/D-012_validate-niche-with-short-video-first.md) đổi hướng sang kiểm chứng ngách bằng video ngắn trước. R-1, R-2, R-3, R-9, R-10 viết riêng cho AMN-1 nên đã đóng (2026-11-04); R-4 đến R-8 là rủi ro chung, còn mở. Cách các gate chứa loạt thử: [Chiến lược kiểm chứng §1a](Discover/Frameworks/Validation-Strategy.md).
 
-Mức độ ưu tiên (Priority) = Impact × Uncertainty. Mọi rủi ro được coi là Assumption cho đến khi có kết quả từ spike hoặc số liệu đo đạc thực tế để đóng lại. (Cập nhật ngày 2026-11-02 sau khi chốt quyết định [D-002](../../Decisions/D-002_select-amn1-extreme-survival-niche.md) lựa chọn ngách **AMN-1: Extreme Survival & Uncharted Disasters**).
+Mức độ ưu tiên (Priority) = Impact × Uncertainty. Mọi rủi ro được coi là Assumption cho đến khi có kết quả từ spike hoặc số liệu đo đạc thực tế để đóng lại.  lựa chọn ngách **AMN-1: Extreme Survival & Uncharted Disasters**).
 
 | ID | Phát biểu rủi ro (Risk statement) | Priority | Response | Status |
 | :--- | :--- | :--- | :--- | :--- |
 | R-1 | Nếu YouTube đánh giá video tài liệu sinh tồn (AMN-1) là đọc lại tài liệu có sẵn hoặc sản xuất hàng loạt theo template AI (Clarify C5 b, c), channel bị từ chối bật kiếm tiền, dẫn đến O1 thất bại. | 🔥 Very high (Impact: High, Uncertainty: High) | Mitigate | Closed 2026-11-04: viết cho AMN-1, ngách đã bỏ (D-011); rủi ro tương ứng của ngách mới ghi riêng (e.g. R-14) |
 | R-2 | Nếu sử dụng trực tiếp bài báo đơn lẻ mà không tổng hợp đa nguồn, hoặc vô tình sử dụng ảnh hiện trường/cứu hộ có bản quyền trong video AMN-1, channel có thể bị khiếu nại bản quyền hoặc Copyright Strike. (Rủi ro bản quyền cốt truyện giảm nhờ dữ kiện lịch sử không bị bảo hộ theo SRC-8, nhưng rủi ro bản quyền hình ảnh cần kiểm soát chặt). | 🟡 Medium (Impact: High, Uncertainty: Low) | Mitigate | Closed 2026-11-04: viết cho AMN-1, ngách đã bỏ (D-011); rủi ro tương ứng của ngách mới ghi riêng (e.g. R-14) |
 | R-3 | Nếu thời gian làm một video tài liệu sinh tồn 15–20 phút (kèm bản đồ 3D, sơ đồ mặt cắt và AI visuals) vượt quá quỹ thời gian hàng tuần của owner (C3), channel không thể xuất bản đều đặn. | 🔥 Very high (Impact: High, Uncertainty: High) | Mitigate | Closed 2026-11-04: viết cho AMN-1, ngách đã bỏ (D-011); rủi ro tương ứng của ngách mới ghi riêng (e.g. R-14) |
-| R-4 | Nếu chi phí công cụ (AI voice, tạo ảnh/video AI, bản đồ 3D) vượt quá ngân sách của owner (C2), bắt buộc phải thay đổi quy trình sản xuất. | 🟠 High (Impact: Medium, Uncertainty: High) | Mitigate | Open |
+| R-4 | Nếu chi phí công cụ (giọng AI, tạo hình, dựng) vượt quá ngân sách của owner (C2), bắt buộc phải thay đổi quy trình sản xuất. | 🟠 High (Impact: Medium, Uncertainty: High) | Mitigate | Open |
 | R-5 | Nếu ngôn ngữ và tệp khán giả mục tiêu có RPM quá thấp, channel bật kiếm tiền xong nhưng thu nhập không đáng kể (P1). | 🟠 High (Impact: High, Uncertainty: High — RPM chưa có nguồn hợp lệ; D-002 chọn ngôn ngữ nhưng không chứng minh RPM) | Mitigate | Open; RPM chưa có nguồn đo (CR-38); số liệu của D-002 là Assumption đã cũ |
-| R-6 | Nếu chính sách của YouTube về nội dung AI thay đổi hoặc video tái hiện thảm họa có thật bằng AI bị phạt do không gắn nhãn *Altered/Synthetic Content* đúng quy định (Clarify C5 d, SRC-6), channel đang hoạt động có thể bị tắt kiếm tiền đột ngột. | 🔥 Very high (Impact: High, Uncertainty: High) | Mitigate, monitor | Open |
-| R-7 | Nếu channel mới không đạt được ngưỡng điều kiện YPP mới từ 2027-02-01 (8.000 watch hours trong 365 ngày hoặc 20M Shorts views trong 90 ngày; Clarify C5 a), tiêu chí AC1 thất bại. | 🟠 High (Impact: High, Uncertainty: Medium — Giảm nhờ thời lượng 15–20p và Retention 50–65% của AMN-1) | Mitigate | Open |
-| R-8 | Nếu công cụ dịch/LLM làm sai lệch hoặc tự bịa (hallucinate) các thông số kỹ thuật, tọa độ địa lý, độ cao, nhiệt độ, tên địa danh tiếng Trung hoặc thuật ngữ y khoa/sinh tồn (*Hypothermia, Paradoxical Undressing, Trimix*), video tài liệu sẽ mất uy tín nghiêm trọng với khán giả Âu Mỹ. | 🟠 High (Impact: High, Uncertainty: Medium) | Mitigate | **Đã xảy ra trên giấy** (2026-11-02, De-risk S-1 §6): bảng dữ kiện LLM mâu thuẫn với nguồn; biện pháp mới: mọi dữ kiện sự vụ cần nguồn có link do người đối chiếu |
+| R-6 | Nếu chính sách của YouTube về nội dung AI thay đổi hoặc video dùng hình AI trông như thật bị phạt do không gắn nhãn *Altered/Synthetic Content* đúng quy định (Clarify C5 d, SRC-6), channel đang hoạt động có thể bị tắt kiếm tiền đột ngột. | 🔥 Very high (Impact: High, Uncertainty: High) | Mitigate, monitor | Open |
+| R-7 | Nếu channel mới không đạt được ngưỡng điều kiện YPP mới từ 2027-02-01 (8.000 watch hours trong 365 ngày hoặc 20M Shorts views trong 90 ngày; Clarify C5 a), tiêu chí AC1 thất bại. | 🟠 High (Impact: High, Uncertainty: Medium — chưa có số đo của kênh; xem thêm R-13) | Mitigate | Open |
+| R-8 | Nếu công cụ dịch/LLM làm sai lệch hoặc tự bịa (hallucinate) dữ kiện, con số, tên riêng hoặc thuật ngữ của câu chuyện, video sẽ mất uy tín với khán giả. | 🟠 High (Impact: High, Uncertainty: Medium) | Mitigate | **Đã xảy ra trên giấy** (2026-11-02, De-risk S-1 §6): bảng dữ kiện LLM mâu thuẫn với nguồn; biện pháp mới: mọi dữ kiện sự vụ cần nguồn có link do người đối chiếu |
 | R-9 | Nếu video nêu tên nạn nhân hay nghi phạm thật và kể lại bi kịch theo cách khai thác (kịch hóa, chi tiết gây sốc, quy lỗi cho cá nhân), channel gây hại cho người thật và có thể mất kiếm tiền hoặc bị khiếu nại. | 🟠 High (Impact: High, Uncertainty: Medium — [System Thinking §3.4](Discover/Frameworks/System-Thinking.md): vùng xám G-1 đến G-7, bẫy TR-12 đến TR-22) | Mitigate | Closed 2026-11-04: viết cho AMN-1, ngách đã bỏ (D-011); rủi ro tương ứng của ngách mới ghi riêng (e.g. R-14) |
 | R-10 | Nếu số vụ có nguồn chính thức đọc được và còn khoảng trống tiếng Anh quá ít (hoặc làm hình mỗi vụ quá tốn), kho nguyên liệu cạn trước video số 50 và quy trình không lặp lại được (AC3). | 🔥 Very high (Impact: High, Uncertainty: High — chưa ai đếm số vụ; [Niche-Red-Team](Discover/Research/Niche-Red-Team.md), CR-23, CR-24) | Mitigate | Closed 2026-11-04: viết cho AMN-1, ngách đã bỏ (D-011); rủi ro tương ứng của ngách mới ghi riêng (e.g. R-14) |
 | R-11 | Nếu một nền tảng đổi danh sách nước hoặc điều kiện kiếm tiền (C8), hoặc YouTube đổi ngưỡng (C5 a), giai đoạn 2 có thể chậm hoặc phải đổi nơi kiếm tiền. | Medium (Impact: High, Uncertainty: Low — đã có trang chính thức ngày 2026-11-04, SRC-113, SRC-114) | Kiểm lại trang chính thức trước mỗi gate; không dựa vào nền tảng chưa xác nhận cho Việt Nam | Open |
@@ -74,8 +80,11 @@ Mức độ ưu tiên (Priority) = Impact × Uncertainty. Mọi rủi ro đượ
 | R-14 | (AMN-8) Nếu kịch bản kể lại thẻ mô tả của bảo tàng trên ảnh tĩnh, video bị coi là đọc lại tài liệu hoặc trình chiếu ảnh và không kiếm tiền được (Clarify C5 b, SRC-5). | High (Impact: High, Uncertainty: Medium — điều cấm có nguồn chính thức; ranh giới cụ thể chưa kiểm) | Kịch bản tổng hợp ít nhất hai nguồn, có góc riêng; hình có chuyển động; kiểm A10 ở De-risk ([Discover AMN-8 §4.4](../../Niches/AMN-8_Museum-Object-Stories/Research/Discover.md)) | Open |
 | R-15 | (AMN-8) Nếu video kể một hiện vật có nguồn gốc tranh chấp (e.g. tượng Khmer bị buôn lậu, SRC-135) như chuyện bình thường, kênh mất uy tín với cộng đồng gốc. | Medium (Impact: Medium, Uncertainty: Medium) | Kiểm nguồn gốc từng hiện vật trước khi chọn | Open |
 | R-16 | (AMN-8) Nếu mọi video dùng một khuôn, người xem nhờn và phân phối giảm (PSY-2). | Medium (Impact: Medium, Uncertainty: High — chưa có nghiên cứu) | Đổi dạng câu chuyện giữa các video; đo KPI-1, KPI-2 theo thứ tự | Open |
+| R-17 | (mọi ngách) Nếu video bị YouTube coi là nội dung tái sử dụng hoặc rập khuôn (C5 b, c; SRC-5), kênh không được bật hoặc bị tắt kiếm tiền. | 🔥 Very high (Impact: High, Uncertainty: High — chưa có video nào được xét) | Mỗi ngách ghi cách tránh riêng (e.g. R-14); kiểm từng video thử theo C5 | Open |
+| R-18 | (mọi ngách) Nếu giờ làm một video vượt nhịp đăng của loạt thử trong 14 giờ/tuần (C3), quy trình không lặp lại được (AC3). | 🟠 High (Impact: High, Uncertainty: High — chưa đo, KPI-7) | Đo giờ ở video thử đầu tiên của mỗi ngách | Open |
 
 ### Chi tiết kế hoạch hành động xử lý rủi ro (Action plans):
+> Các kế hoạch R-1 đến R-10 dưới đây viết cho AMN-1 (đã bỏ) và chỉ còn là lịch sử. Cách xử lý hiện hành nằm ở cột Response của bảng; kế hoạch theo ngách nằm trong Discover của từng ngách.
 - **R-1:** Discover (`EPIC-001B4`) thiết lập quy chuẩn biên tập AMN-1 (tổng hợp 2–3 nguồn, kết hợp bản đồ địa hình 3D + sơ đồ mặt cắt + nhịp dựng kịch tính để tạo giá trị gia tăng rõ rệt theo SRC-5); De-risk kiểm tra pilot video đối chiếu C5 b và c (A1).
 - **R-2:** Áp dụng quy tắc bắt buộc cho AMN-1 (`EPIC-001B4`): (1) Tổng hợp dữ kiện lịch sử từ tối thiểu 2 nguồn (`8264.com` + `Zhihu`) và viết lại 100% bằng tiếng Anh; (2) Tuyệt đối không dùng ảnh chụp báo chí/hiện trường có bản quyền — 100% visual phải là ảnh AI minh họa bầu không khí (atmospheric reconstruction) + bản đồ 3D Google Earth Studio + sơ đồ kỹ thuật tự vẽ (A2, C1).
 - **R-3:** De-risk đo đạc số giờ sản xuất thực tế cho từng khâu (trích xuất dữ kiện, viết script, tạo bản đồ 3D, tạo ảnh AI, dựng phim) trên pilot video AMN-1 (A3).
@@ -87,4 +96,4 @@ Mức độ ưu tiên (Priority) = Impact × Uncertainty. Mọi rủi ro đượ
 - **R-9:** giữ danh sách L-1 đến L-5 và quy tắc không đổ lỗi cá nhân ([System Thinking §3.4](Discover/Frameworks/System-Thinking.md)); chỉ nêu tên người mà nguồn chính thức đã nêu; không mô tả bạo lực chi tiết.
 - **R-10:** đếm kho nguồn và độ phủ tiếng Anh trước khi cam kết ngách (CR-23, CR-24 trong [Niche-Red-Team §4](Discover/Research/Niche-Red-Team.md)); đo chi phí hình mỗi vụ (CR-22).
 
-**Next:** Sau khi Gate 2 (Discover) được chủ sở hữu dự án phê duyệt nghiệm thu (2026-11-02), dự án chính thức bước vào Gate 3 (De-risk Phase): Sản xuất Pilot Video số 01 cho ngách AMN-1 nhằm kiểm chứng thực nghiệm các rủi ro Very High (R-1, R-3, R-6) và đo đạc quỹ thời gian solo C3 thực tế.
+**Next:** Discover mỏng của AMN-9, rồi De-risk AMN-8 và AMN-9 cùng điều kiện; owner duyệt từng gate của từng ngách.

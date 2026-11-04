@@ -71,7 +71,7 @@ The order is Charter → Discover → De-risk → decision records → child tas
 1. **Epic ID (`EPIC-{nnn}`):** scan `Tasks/epics/` on disk for the highest number; increment by 1. Never reuse a cancelled or skipped ID.
 2. **Child task ID (`EPIC-{nnn}{Letter}`):** sequential uppercase letter (`EPIC-002A`, `EPIC-002B` …). Past 26, use phase-sliced IDs (`EPIC-002D1`).
 3. **Decision ID (`D-{nnn}`):** one global sequence in `Docs/Decisions/`; take the next number from the decision log in `Docs/README.md` §4.
-4. **Item IDs inside epic documents** (O, DL, G, C, A, AC, DS, S) are cited with the epic: `EPIC-002 AC1`. The rest follow `.agents/rules/document-rules.md` §2.
+4. **Item IDs:** follow `.agents/rules/document-rules.md` rule 5: IDs in a niche's documents are cited with the niche (`AMN-8 DS-3`), IDs in an epic's own charter with the epic (`EPIC-002 AC1`); A, Q, D, R, SRC, PRO, EPIC and TASK are global.
 
 ## 6. Epic Creation Workflow
 1. **Assess:** settle section 4's verdict for each phase before creating any folder.
@@ -88,12 +88,12 @@ The order is Charter → Discover → De-risk → decision records → child tas
   ```bash
   git mv Tasks/epics/EPIC-{nnn}_{slug}/incomplete/EPIC-{nnn}{Letter}_*.md Tasks/epics/EPIC-{nnn}_{slug}/completed/
   ```
-  Set `Status: ✅ Done (YYYY-MM-DD)` in the task file and update, in the same pull request, the README child-task table, the `TRACKING.md` Gantt, matrix and log (section 7.1), and `Tasks/README.md`.
+  Set `Status: ✅ Done (YYYY-MM-DD)` in the task file and update, in the same commit, the README child-task table, the `TRACKING.md` Gantt, matrix and log (section 7.1), and `Tasks/README.md`.
 - **Cancellation:** move an obsolete task to `cancelled/` via `git mv`, with the reason at the top of the file. Never delete it; keep its row `❌ Cancelled` and its Gantt bar marked "(cancelled)".
 - **Decisions:** record a choice between alternatives as `Docs/Decisions/D-{nnn}_{slug}.md`; a decision added after scaffolding updates the README's `Decisions:` line and the decision log.
 
 ### 7.1 The Gantt follows the children
-Whenever a child starts, finishes or is cancelled, the pull request that changes its state refreshes the Gantt in `TRACKING.md`: the bar becomes `active` or `done` with its real dates, a cancelled bar gains "(cancelled)", and the bars that depend on it move. Validate the Gantt per `.agents/skills/execute-task/references/mermaid-validation.md` before committing. A Gantt that disagrees with the README's child-task table is a defect of the epic, fixed in the next pull request that touches it.
+Whenever a child starts, finishes or is cancelled, the commit that changes its state refreshes the Gantt in `TRACKING.md`: the bar becomes `active` or `done` with its real dates, a cancelled bar gains "(cancelled)", and the bars that depend on it move. Validate the Gantt per `.agents/skills/execute-task/references/mermaid-validation.md` before committing. A Gantt that disagrees with the README's child-task table is a defect of the epic, fixed in the next commit that touches it.
 
 ## 8. Verification Protocol
 Before committing:

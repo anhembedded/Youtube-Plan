@@ -42,6 +42,7 @@ flowchart TD
 
 ## 3. Verification
 - Each area has at least one SRC from a source that was actually read and saved, or a stated reason it moves to De-risk.
+- The output lists the niche's riskiest assumptions (Impact × Uncertainty; at least one each for sources and rights, policy, and the short-video-to-money link) as A IDs in the assumption log, each with the spike or KPI that tests it, and a time-box was set before starting.
 - Every row of Niche-Criteria §5 has an answer, a phase or a named conflict; every risk has an R ID in Approach §7; the output sits in the niche's `Research/` folder and nothing but planning sits in the epic folder.
 - Every ✅ cell names its area and source; no criterion is defined outside Niche-Criteria (invariant 2).
 - Run `python3 .github/scripts/check_docs.py`; validate the epic's Gantt per `.agents/skills/execute-task/references/mermaid-validation.md`.

@@ -1,6 +1,6 @@
 # Đặc tả ba clip bản đồ 3D (Earth Studio) — pilot video số 01
 
-- **Version:** 0.1, 2026-11-03 | **Thuộc:** [Pilot brief](Pilot-Brief.md) PB-9, PB-10 và [S-3 §1](S3_pilot-map-visual.md) | **Task:** [EPIC-001C3](../../../../../Tasks/epics/EPIC-001_project-start/incomplete/EPIC-001C3_pilot-map-visual.md)
+- **Version:** 0.1, 2026-11-03 | **Thuộc:** [Pilot brief](Pilot-Brief.md) PB-9, PB-10 và [S-3 §1](S3_pilot-map-visual.md) | **Task:** [EPIC-001C3](../../../../../Tasks/epics/EPIC-001_project-start/cancelled/EPIC-001C3_pilot-map-visual.md)
 - **Tình trạng:** thiết kế, chưa ai chạy thử. **Cập nhật 2026-11-03 ([D-009](../../../../Decisions/D-009_pilot-visuals-data-graphics-first.md)): owner chỉ làm CAM-1; CAM-2 và CAM-3 là tùy chọn, phần còn lại dùng [đồ họa dữ liệu](Graphics/README.md).** Mọi tham số camera là **giá trị thiết kế**, không phải số đo. Toạ độ các điểm là **ước lượng suy ra từ ảnh bản đồ tuyến** (SRC-53) và cần kiểm lại bằng mắt và độ cao mặt đất.
 
 ## At a glance

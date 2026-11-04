@@ -7,6 +7,7 @@
 | :--- | :--- |
 | Mục đích | Một chỗ duy nhất định nghĩa cách chấm một ngách ứng viên. Tài liệu khác chỉ trích mã ở đây, không định nghĩa lại |
 | Cách dùng | Trước khi chấm, Discover của ngách phủ đủ mười mảng bằng chứng (§4). Sau đó áp theo thứ tự 4 lớp (§1): lớp 0 loại ngay, lớp 1 phân biệt, lớp 2 bền vững, lớp 3 phản chứng. Không cộng điểm |
+| Độ dày | Mặc định mỏng (§4, D-015) |
 | Thêm tiêu chí | Chỉ thêm ở đây, lấy mã CR tiếp theo, ghi bài học nào sinh ra nó |
 | Không thuộc đây | Tiêu chí chọn công cụ (CR-1 đến CR-5, [AI-Tools-Benchmark](../Research/AI-Tools-Benchmark.md)), tiêu chí tuân thủ của từng video (CR-6 đến CR-9, [chính sách](YouTube-Policies-Compliance.md)), chất lượng nội dung (PSY, L-1 đến L-5, [System Thinking](System-Thinking.md)), nghiệm thu dự án (AC1 đến AC6, [Clarify](../../Clarify/Clarify.md)); cách kiểm chứng ngách bằng số liệu thật ([Chiến lược kiểm chứng](Validation-Strategy.md)) |
 
@@ -71,9 +72,9 @@
 ## 4. Mười mảng bằng chứng của Discover một ngách
 **Độ dày (D-015, 2026-11-04): mặc định là mỏng.** Mỗi mảng trả lời câu hỏi "có gì loại ngách này không?" với ít nhất một nguồn đã đọc, rồi liệt kê các giả định rủi ro nhất (mã A) để video thử kiểm. Lý do: cái giá của việc chọn sai một ngách video ngắn thấp, và chỉ thị trường cho số đo thật. Discover sâu (trả lời đủ mọi câu hỏi của mảng, như AMN-8) chỉ khi owner yêu cầu.
 
-Discover của mọi ngách phủ đủ mười mảng, mỗi mảng có kết luận có nguồn, hoặc ghi rõ phần chuyển sang De-risk và vì sao (chỉ số đo thật trên video). Sinh ra từ: Discover của AMN-8 bỏ sót tâm lý, xã hội, hành vi và thị trường (2026-11-04).
+Discover của mọi ngách phủ đủ mười mảng: mỗi mảng có câu trả lời "có loại ngách không" kèm nguồn, hoặc ghi rõ phần chuyển sang De-risk và vì sao (chỉ số đo thật trên video). Sinh ra từ: Discover của AMN-8 bỏ sót tâm lý, xã hội, hành vi và thị trường (2026-11-04).
 
-| ID | Mảng | Câu hỏi phải trả lời | Dùng khung | Nuôi tiêu chí |
+| ID | Mảng | Câu hỏi khi làm sâu (mức mỏng chỉ hỏi "có loại ngách không") | Dùng khung | Nuôi tiêu chí |
 | :--- | :--- | :--- | :--- | :--- |
 | DA-1 | Định vị và góc | Ngách hẹp đến đâu; các góc có thể (SL) và góc nào còn chỗ | Danh mục giải pháp (SL) | CR-31, CR-33, CR-42 |
 | DA-2 | Tâm lý khán giả | Cơ chế nào giữ người xem (PSY), có nhờn sau vài video không, động cơ của người xem (MV) | [System-Thinking §2.2, §3.4](System-Thinking.md); [Demand-Criteria](Demand-Criteria.md) | CR-30, CR-43, lớp 3 |
@@ -89,13 +90,15 @@ Discover của mọi ngách phủ đủ mười mảng, mỗi mảng có kết l
 ## 5. Truy vết về Clarify
 Discover của một ngách giải quyết các mã của [Clarify](../../Clarify/Clarify.md) cho ngách đó, không chỉ chấm tiêu chí. Mỗi mã dưới đây có một dòng trong bản Discover của ngách (mục "Đối chiếu Clarify"): đã trả lời cho ngách này, chuyển phase nào, hoặc mâu thuẫn cần owner. Sinh ra từ: Discover của AMN-8 chỉ chấm CR, không đối chiếu Clarify (2026-11-04).
 
-| Mã Clarify | Discover của ngách phải trả lời | Mảng |
+Đọc Clarify hiện hành; không dựa vào danh sách mã nhớ sẵn. Mỗi nhóm mã dưới đây là **mọi mã còn hiệu lực** của nhóm đó.
+
+| Nhóm mã Clarify | Discover của ngách phải trả lời | Mảng |
 | :--- | :--- | :--- |
-| P2, P4, P5 | Ngách này gỡ được nỗi đau nào, phần nào chưa | DA-1, DA-2 |
-| O3, O4, O5 | Ngách góp gì cho mục tiêu; phần "bài học" (O4, AC5) làm thế nào với ngách này | DA-2, DA-4 |
-| G1 đến G9 | Với ngách này: ngôn ngữ và khán giả (G2), định dạng (G3), công cụ (G4), nguồn câu chuyện (G5), nguồn thu (G6), tăng trưởng (G7), nền tảng (G8), ngưỡng (G9); G1 là quyết định của owner | DA-1 đến DA-9 |
-| C1, C2, C3, C5, C7, C8 | Ngách có vướng ràng buộc nào: tư liệu bên thứ ba (C1, C7), chi phí (C2), giờ (C3), chính sách (C5), nơi owner sống (C8) | DA-6, DA-8, DA-9, DA-5 |
-| A6, A8, A9 và giả định mới | Giả định nào của Clarify được ngách làm mạnh hay yếu đi; giả định mới của ngách ghi mã A và vào sổ giả định | DA-2, DA-4, DA-9 |
-| AC5, AC6 | Ngách đo được tiêu chí nghiệm thu thế nào | DA-4 |
-| R-n | Mỗi rủi ro tìm thấy thành một dòng R trong [Approach §7](../../Approach.md#7-risk-register), ghi tên ngách; không chỉ ghi là phát hiện DS | DA-8, DA-10 |
+| P (mọi nỗi đau) | Ngách gỡ được nỗi đau nào, phần nào chưa; phát hiện nào đụng nỗi đau (e.g. dòng tiền, P1) | DA-1, DA-2, DA-5 |
+| O, DL | Ngách góp gì cho từng mục tiêu; phần "bài học" (O4) làm thế nào | DA-2, DA-4 |
+| G (mọi vùng chưa rõ) | Câu trả lời cho ngách này; G1 là quyết định của owner | DA-1 đến DA-9 |
+| C (mọi ràng buộc) | Ngách có vướng, có làm căng ràng buộc nào | DA-5, DA-6, DA-8, DA-9 |
+| A (mọi giả định còn Open) | Ngách làm mạnh hay yếu giả định nào; giả định mới của ngách có mã A, vào sổ giả định | DA-2, DA-4, DA-9 |
+| AC (mọi tiêu chí) | Ngách đo được tiêu chí thế nào | DA-4 |
+| R | Mỗi rủi ro thành một dòng R ở [Approach §7](../../Approach.md#7-risk-register), ghi tên ngách | DA-8, DA-10 |
 

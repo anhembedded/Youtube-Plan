@@ -2,11 +2,13 @@
 description: The output of the Discover of one niche — Docs/Niches/AMN-n_<slug>/Research/Discover.md (the epic only plans and tracks), written by .agents/skills/discover-niche/SKILL.md. One subsection per evidence area DA-1 to DA-10 (Niche-Criteria §4); never a criteria list of its own. Copy it, fill every brace, delete this front matter and the comments.
 ---
 
-# Discover — EPIC-{nnn} {tên ngách} (AMN-{n})
+# Discover — AMN-{n} {tên ngách} (epic theo dõi: EPIC-{nnn})
 
 | Field | Value |
 | :--- | :--- |
 | Version | {0.1} ({ngày}) |
+| Độ dày | {Mỏng (mặc định) / Sâu (owner yêu cầu ngày …)} |
+| Time-box | {e.g. một buổi; đặt trước khi bắt đầu} |
 | Status | {Đang làm / Xong, chờ owner duyệt Gate 2} |
 | Inputs | {sàng lọc, Niche.md, Niche-Criteria, ngày đo} |
 | Next step | {việc tiếp theo; Gate 2 do owner duyệt} |
@@ -61,13 +63,19 @@ Tiêu chí: chỉ mã của Niche-Criteria; không định nghĩa tiêu chí ri�
 | :--- | :--- | :--- |
 | {G2} | {trả lời, có nguồn} | {Đã trả lời / TODO → De-risk phase / Mâu thuẫn, owner quyết} |
 
-## 6a. Rủi ro (ghi ở Approach §7)
+## 6a. Giả định rủi ro nhất (vào sổ giả định)
+<!-- Xếp theo Impact × Uncertainty; tối thiểu một cho DA-6 (nguồn, quyền), DA-8 (chính sách) và mối nối video ngắn với tiền (A9). -->
+| A | Giả định | Kiểm bằng (spike S hoặc KPI) |
+| :--- | :--- | :--- |
+| A{n} | {…} | {…} |
+
+## 6a2. Rủi ro (ghi ở Approach §7)
 | R | Rủi ro của ngách | Cách xử lý |
 | :--- | :--- | :--- |
 | R-{n} | {nếu … thì …} | {…} |
 
 ## 6b. Discover findings (AMN-{n} DS)
-| ID | Phát hiện | Tác động | Chứng minh bằng |
+| ID | Phát hiện | Ảnh hưởng (mã P, O, AC, C, G, A, R) | Chứng minh bằng |
 | :--- | :--- | :--- | :--- |
 | DS-1 | {…} | {…} | {SRC} |
 

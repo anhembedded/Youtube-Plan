@@ -77,7 +77,7 @@ State uncertainty early. Give dates only where one exists; see the constraints i
 
 ## 5. Consistency checks
 
-**Run the guard first:** `python3 .github/scripts/check_docs.py`. It checks mechanically, and again on every pull request (`.github/workflows/docs-check.yml`): links and anchors; Clarify, risk, question, decision and source IDs cited but not defined; the assumption log against the assumptions; the document map and the board; AI-process words in `Docs/` and `Tasks/`; personal data and secrets; and that every Mermaid block renders. Its known exceptions are listed in the script with a reason and may only shrink.
+**Run the guard first:** `python3 .github/scripts/check_docs.py`. It checks mechanically, and again on every push to `main` (`.github/workflows/docs-check.yml`): links and anchors; Clarify, risk, question, decision and source IDs cited but not defined; the assumption log against the assumptions; the document map and the board; AI-process words in `Docs/` and `Tasks/`; personal data and secrets; and that every Mermaid block renders. Its known exceptions are listed in the script with a reason and may only shrink.
 Do the rows it cannot judge by reading. Report each finding as a table row (location, issue, fix).
 
 | Check | Looks for |
@@ -96,6 +96,7 @@ Do the rows it cannot judge by reading. Report each finding as a table row (loca
 | End condition | A gate or step with neither a time-box nor a stop rule (§6) |
 | Discover coverage | A niche's Discover or Gate 2 proposal with an evidence area DA-1 to DA-10 (Niche-Criteria §4) or a Clarify trace row (§5) neither answered nor handed on with a reason; a ✅ cell whose area has no evidence; a risk recorded only as DS, with no R ID; a phase output stored inside an epic folder |
 | Operating model | A gate proposal sent to the owner without an independent review (§8 rule 1); an open Tier C item missing from the owner decision queue; a stale board or status row after a pivot; a niche Discover or spike without a time-box |
+| Back-propagation | A DS, S, D or R created or changed since 2026-11-04 that names no P, O, AC, C, G, A or R it affects (document rules 7a); a False assumption with no owner decision; a niche at Gate 2 without its riskiest assumptions as A IDs with the spike or KPI that tests them |
 | Phase order | A plan or next-steps list that puts a later gate's work (script, pilot video, accounts, publishing) before the current gate's exit; a niche in De-risk without its own Gate 2 approval; a framework entry condition that skips a gate |
 | System boundary & bias | A decision matrix or strategic evaluation that omits upstream supply (`S0/S1`), human psychology (`S7`), or falsification (confirmation-bias check) |
 
@@ -131,7 +132,7 @@ The four phases of a project and where they sit here (PMBOK 6 names in brackets)
 3. **Each step states:** goal, output, exit criterion, time-box or stop rule, owner, and what blocks it (Q and D IDs).
 4. **Sequence by risk, not by ease.** Do first the step whose answer is most likely to change a major decision (e.g. whether remade AI-voice story videos can be monetized at all).
 5. **Close the plan.** Include what closing needs: acceptance against Clarify §6, lessons learned, and what happens after the project ends.
-6. **Where the plan is kept:** the milestones and the epic roadmap in `Docs/Project-Management/Plan/Plan.md`; the work itself as epics and tasks in `Tasks/` (`.agents/skills/create-epic/SKILL.md`), shown on `Tasks/README.md`. Gates 1–4 are tracked as EPIC-001, whose phase folders are skipped because the project documents are those phases.
+6. **Where the plan is kept:** the milestones and the epic roadmap in `Docs/Project-Management/Plan/Plan.md`; the work itself as epics and tasks in `Tasks/` (`.agents/skills/create-epic/SKILL.md`), shown on `Tasks/README.md`. Gate 1 and Gate 4 (Plan) are tracked by EPIC-001; Gates 2 and 3 are tracked per niche by that niche's epics (§1, gates per niche).
 
 ## 8. Operating model: the AI executes, the owner guides and monitors
 

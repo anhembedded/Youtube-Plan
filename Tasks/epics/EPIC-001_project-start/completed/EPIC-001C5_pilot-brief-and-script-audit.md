@@ -5,7 +5,7 @@
 **Size:** S — Một tài liệu 1 đến 2 trang và một bảng đối chiếu
 **Epic:** [EPIC-001](../README.md)
 **Gate:** De-risk (Gate 3)
-**Depends on:** [EPIC-001C3](../incomplete/EPIC-001C3_pilot-map-visual.md); ảnh hưởng [EPIC-001C2](../incomplete/EPIC-001C2_pilot-script-voice.md) và [EPIC-001C4](../incomplete/EPIC-001C4_pilot-assembly-timebox.md)
+**Depends on:** [EPIC-001C3](../cancelled/EPIC-001C3_pilot-map-visual.md); ảnh hưởng [EPIC-001C2](../cancelled/EPIC-001C2_pilot-script-voice.md) và [EPIC-001C4](../cancelled/EPIC-001C4_pilot-assembly-timebox.md)
 
 ---
 

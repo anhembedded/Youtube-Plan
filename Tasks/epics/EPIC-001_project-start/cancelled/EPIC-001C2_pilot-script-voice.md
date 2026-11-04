@@ -1,6 +1,8 @@
+> **Cancelled 2026-11-04:** De-risk của AMN-1, ngách đã bỏ ([D-011](../../../../Docs/Decisions/D-011_drop-amn1-and-reopen-niche-selection.md)). Tư liệu giữ ở `Docs/Niches/AMN-1_Extreme-Survival/`.
+
 # EPIC-001C2 — De-risk: Biên kịch Tiếng Anh 3 Hồi & Thử nghiệm Thuyết minh Voiceover cho Pilot Video (Spike S-2)
 
-**Status:** 🟡 In progress (mở lại 2026-11-02: bản giấy xong, chưa có vật chứng)
+**Status:** ❌ Cancelled (2026-11-04)
 **Risk:** 🟡 — Kịch bản đã có; file audio chưa được tạo, -14 LUFS mới là mục tiêu
 **Size:** M — Biên tập kịch bản tài liệu 2.200–2.800 từ dựa trên Fact Freeze Table, áp dụng Sổ tay từ vựng an toàn LEX-1..5, và tạo mẫu voiceover ElevenLabs chuẩn -14 LUFS
 **Epic:** [EPIC-001](../README.md)
@@ -48,7 +50,7 @@ Bước tiếp theo của Pilot Video là chuyển hóa bảng số liệu thô 
 ## 5. Output (Sản phẩm bàn giao)
 | File hoặc vị trí | Nội dung thay đổi |
 | :--- | :--- |
-| `Tasks/epics/EPIC-001_project-start/incomplete/EPIC-001C2_pilot-script-voice.md` | Hồ sơ task theo dõi Spike S-2 (Đã hoàn thành) |
+| `Tasks/epics/EPIC-001_project-start/cancelled/EPIC-001C2_pilot-script-voice.md` | Hồ sơ task theo dõi Spike S-2 (Đã hoàn thành) |
 | `Docs/Niches/AMN-1_Extreme-Survival/Videos/baiyin-2021/S2_pilot-script-voice.md` | Tài liệu kết quả Spike S-2: Kịch bản tiếng Anh chi tiết kèm cấu trúc âm thanh voiceover |
 | `Docs/Project-Management/Initiation-phase/De-risk/De-risk.md` | Cập nhật tiến độ Spike S-2 trong De-risk index |
 

@@ -7,7 +7,7 @@
 - **Success rule:** Bảng Fact Freeze Table bao phủ toàn bộ 5 chặng địa hình, dòng thời gian từng giờ (02/05 – 05/05/2021), 100% thông số khí tượng/độ cao trùng khớp thực địa, tỷ lệ hallucination = 0%.
 - **Failure rule:** Nếu phát hiện sai lệch số liệu độ cao (>50m), dịch sai đơn vị đo hoặc bịa đặt diễn biến tử vong $\rightarrow$ Phải hủy bảng và chuyển sang đối chiếu thủ công từng dòng với báo cáo gốc.
 - **Timebox:** 2 giờ (Hoàn thành trong buổi làm việc ngày 2026-11-02).
-- **Thuộc Task:** [EPIC-001C1](../../../../../Tasks/epics/EPIC-001_project-start/incomplete/EPIC-001C1_pilot-dossier-fact.md) | **Gate:** De-risk (Gate 3)
+- **Thuộc Task:** [EPIC-001C1](../../../../../Tasks/epics/EPIC-001_project-start/cancelled/EPIC-001C1_pilot-dossier-fact.md) | **Gate:** De-risk (Gate 3)
 
 ---
 

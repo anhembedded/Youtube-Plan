@@ -13,7 +13,7 @@ description: The format of a niche file (Docs/Niches/AMN-n_slug/Niche.md). Copy 
 ## At a glance
 <!-- Ngách là gì; đạt ở đâu; chưa đạt hoặc chưa biết; điều cần owner duyệt; bước tiếp. -->
 
-<!-- Hồ sơ ngách là bản tóm tắt; số đo và nguồn nằm ở Discover của epic (.agents/templates/niche-discover.md). Mỗi mục một đến ba câu và một link. -->
+<!-- Hồ sơ ngách là bản tóm tắt; số đo và nguồn nằm ở bản Discover của ngách (`Research/Discover.md`) (.agents/templates/niche-discover.md). Mỗi mục một đến ba câu và một link. -->
 ## 1. Định vị, tâm lý, xã hội (DA-1, DA-2, DA-3)
 ## 2. Hành vi trên nền tảng và thị trường (DA-4, DA-5)
 ## 3. Nguồn và quyền (DA-6)

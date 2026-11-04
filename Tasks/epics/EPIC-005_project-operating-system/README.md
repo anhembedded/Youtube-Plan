@@ -19,11 +19,11 @@ Các chỉ số của [PRO-002 §2](../../proposal/PRO-002.md), đo ở EPIC-005
 ## 3. Child tasks, ordered by risk
 | Id | Task | Depends on | Risk | Status |
 | :--- | :--- | :--- | :-: | :--- |
-| [EPIC-005A](incomplete/EPIC-005A_r0-cleanup.md) | R0: dọn trạng thái cũ sau các lần đổi hướng (bảng công việc, trạng thái, rủi ro, epic ngách vượt giới hạn hai ngách) | None | 🔴 | 🔵 Planned |
-| [EPIC-005B](incomplete/EPIC-005B_r1-assumption-backbone.md) | R1: xương sống giả thuyết: hai cột vòng đời ở bảng mã, quy tắc lan ngược, điều kiện gate theo giả định, cách gọi ID của ngách, Discover mỏng | EPIC-005A | 🔴 | 🔵 Planned |
-| [EPIC-005C](incomplete/EPIC-005C_r2-strategy-status.md) | R2: trang chiến lược và trang trạng thái cho owner | EPIC-005B | 🟡 | 🔵 Planned |
-| [EPIC-005D](incomplete/EPIC-005D_r3-enforcement.md) | R3: cưỡng chế: cách kiểm độc lập; luật mới của bộ kiểm tra (chờ owner, PRO-002 điểm 4) | EPIC-005B | 🟡 | 🔵 Planned |
-| [EPIC-005E](incomplete/EPIC-005E_r4-consolidation.md) | R4: gộp và bỏ quy tắc, quy trình, mẫu theo PRO-002 §4.2; số dòng quy tắc không tăng | EPIC-005B | 🟡 | 🔵 Planned |
+| [EPIC-005A](completed/EPIC-005A_r0-cleanup.md) | R0: dọn trạng thái cũ sau các lần đổi hướng (bảng công việc, trạng thái, rủi ro, epic ngách vượt giới hạn hai ngách) | None | 🔴 | ✅ Done (2026-11-04) |
+| [EPIC-005B](completed/EPIC-005B_r1-assumption-backbone.md) | R1: xương sống giả thuyết: hai cột vòng đời ở bảng mã, quy tắc lan ngược, điều kiện gate theo giả định, cách gọi ID của ngách, Discover mỏng | EPIC-005A | 🔴 | ✅ Done (2026-11-04) |
+| [EPIC-005C](incomplete/EPIC-005C_r2-strategy-status.md) | R2: trang chiến lược và trang trạng thái cho owner | EPIC-005B | 🟡 | ✅ Done (2026-11-04) |
+| [EPIC-005D](incomplete/EPIC-005D_r3-enforcement.md) | R3: cưỡng chế: cách kiểm độc lập; luật mới của bộ kiểm tra (chờ owner, PRO-002 điểm 4) | EPIC-005B | 🟡 | ✅ Done (2026-11-04) |
+| [EPIC-005E](incomplete/EPIC-005E_r4-consolidation.md) | R4: gộp và bỏ quy tắc, quy trình, mẫu theo PRO-002 §4.2; số dòng quy tắc không tăng | EPIC-005B | 🟡 | ✅ Done (2026-11-04) |
 | [EPIC-005F](incomplete/EPIC-005F_r5-pilot-amn9.md) | R5: chạy thử hệ mới trên Discover mỏng của AMN-9; đo các chỉ số của PRO-002 §2 | EPIC-005C, D, E | 🔴 | 🔵 Planned |
 
 ## 4. Phase exit criteria
@@ -35,4 +35,5 @@ Các chỉ số của [PRO-002 §2](../../proposal/PRO-002.md), đo ở EPIC-005
 Chọn ngách, đường kiếm tiền, phạm vi và tiêu chí nghiệm thu của Clarify.
 
 ## Notes (newest first)
+- **2026-11-04** — Xong R0, R1. Kiểm tra độc lập tìm 17 phát hiện; các điểm cần owner (chỗ ở của giả định của ngách, bộ kiểm tra) ở hàng chờ owner.
 - **2026-11-04** — Lập epic sau khi owner chấp thuận PRO-002.

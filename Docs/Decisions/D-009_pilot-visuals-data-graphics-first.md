@@ -1,6 +1,6 @@
 # D-009 — Hình ảnh pilot: clip bản đồ CAM-1 cộng đồ họa dữ liệu tự vẽ; CAM-2, CAM-3 và ảnh AI là tùy chọn
 
-- **Scope:** Project ([EPIC-001C3](../../Tasks/epics/EPIC-001_project-start/incomplete/EPIC-001C3_pilot-map-visual.md), Gate 3 De-risk)
+- **Scope:** Project ([EPIC-001C3](../../Tasks/epics/EPIC-001_project-start/cancelled/EPIC-001C3_pilot-map-visual.md), Gate 3 De-risk)
 - **Date:** 2026-11-03
 - **Status:** Accepted (quyết định mức B dựa trên bằng chứng; phần dùng công cụ ảnh AI vẫn cần owner duyệt)
 - **Decided by:** Trợ lý, sau khi owner báo chỉ làm được CAM-1 và hỏi về slide AI (chat, 2026-11-03)

@@ -30,11 +30,11 @@ gantt
     Gate 2 Discover approval              :milestone, g2, 2026-11-02, 0d
 
     section Gate 3 De-risk
-    EPIC-001C1 Pilot Dossier & Fact Freeze:active,      c1, 2026-11-02, 1d
-    EPIC-001C2 Script & Voiceover Spike   :active,      c2, after c1, 1d
-    EPIC-001C3 3D Map & Visual Spike      :active,      c3, after c2, 1d
+    EPIC-001C1 Pilot Dossier (cancelled)   :done,      c1, 2026-11-02, 1d
+    EPIC-001C2 Script Voice (cancelled)   :done,      c2, after c1, 1d
+    EPIC-001C3 Map Visual (cancelled)     :done,      c3, after c2, 1d
     EPIC-001C5 Pilot brief va doi chieu S-2:done,     c5, after c3, 1d
-    EPIC-001C4 Assembly & Timebox Audit   :active,    c4, after c5, 1d
+    EPIC-001C4 Assembly (cancelled)       :done,    c4, after c5, 1d
     EPIC-001C6 Chon nganh lan 2 (cancelled)     :done,    c6, 2026-11-03, 1d
     Gate 3 approval                       :milestone, g3, after c4, 0d
 
@@ -54,11 +54,11 @@ gantt
 | [EPIC-001B2](completed/EPIC-001B2_system-thinking.md) | Discover — System Thinking: Toàn cảnh 2 chiến lược | `claude/great-albattani-6cukhy` | 🟡 | 🟢 Done | 2026-11-02 |
 | [EPIC-001B3](completed/EPIC-001B3_ai-tools.md) | Discover — Benchmark công cụ AI & chi phí cho AMN-1 | `claude/great-albattani-6cukhy` | 🔴 | 🟢 Done | 2026-11-02 |
 | [EPIC-001B4](completed/EPIC-001B4_youtube-policies.md) | Discover — Chính sách YouTube, Bản quyền & Nhãn AI | `claude/great-albattani-6cukhy` | 🔴 | 🟢 Done | 2026-11-02 |
-| [EPIC-001C1](incomplete/EPIC-001C1_pilot-dossier-fact.md) | De-risk — Bảng dữ kiện có nguồn vụ Bạch Ngân (Spike S-1 v3) | `claude/great-albattani-6cukhy` | 🔴 | ⏹️ Tạm dừng (D-011: bỏ AMN-1) | — |
-| [EPIC-001C2](incomplete/EPIC-001C2_pilot-script-voice.md) | De-risk — Kịch bản 3 hồi & Thuyết minh (Spike S-2) | `claude/great-albattani-6cukhy` | 🔴 | ⏹️ Tạm dừng (D-011: bỏ AMN-1) | — |
-| [EPIC-001C3](incomplete/EPIC-001C3_pilot-map-visual.md) | De-risk — Sa bàn 3D & Visual AI (Spike S-3) | `claude/great-albattani-6cukhy` | 🔴 | ⏹️ Tạm dừng (D-011: bỏ AMN-1) | — |
+| [EPIC-001C1](cancelled/EPIC-001C1_pilot-dossier-fact.md) | De-risk — Bảng dữ kiện có nguồn vụ Bạch Ngân (Spike S-1 v3) | `claude/great-albattani-6cukhy` | 🔴 | ❌ Cancelled (D-011: bỏ AMN-1) | — |
+| [EPIC-001C2](cancelled/EPIC-001C2_pilot-script-voice.md) | De-risk — Kịch bản 3 hồi & Thuyết minh (Spike S-2) | `claude/great-albattani-6cukhy` | 🔴 | ❌ Cancelled (D-011: bỏ AMN-1) | — |
+| [EPIC-001C3](cancelled/EPIC-001C3_pilot-map-visual.md) | De-risk — Sa bàn 3D & Visual AI (Spike S-3) | `claude/great-albattani-6cukhy` | 🔴 | ❌ Cancelled (D-011: bỏ AMN-1) | — |
 | [EPIC-001C5](completed/EPIC-001C5_pilot-brief-and-script-audit.md) | De-risk — Pilot brief và đối chiếu kịch bản S-2 | `claude/great-albattani-6cukhy` | 🟠 | 🟢 Done | 2026-11-03 |
-| [EPIC-001C4](incomplete/EPIC-001C4_pilot-assembly-timebox.md) | De-risk — Dựng phim, đo đạc C3 & audit YouTube (Spikes S-4, S-5) | `claude/great-albattani-6cukhy` | 🔴 | ⏹️ Tạm dừng (D-011: bỏ AMN-1) | — |
+| [EPIC-001C4](cancelled/EPIC-001C4_pilot-assembly-timebox.md) | De-risk — Dựng phim, đo đạc C3 & audit YouTube (Spikes S-4, S-5) | `claude/great-albattani-6cukhy` | 🔴 | ❌ Cancelled (D-011: bỏ AMN-1) | — |
 | [EPIC-001C6](cancelled/EPIC-001C6_rescore-niches-visual-cost.md) | Discover — Chọn ngách lần 2 (D-011) | `claude/great-albattani-6cukhy` | 🔴 | ❌ Cancelled (thay bằng EPIC-002) | — |
 | EPIC-001D | Plan — Milestones & roadmap | — | 🟡 | 🔵 Planned | — |
 

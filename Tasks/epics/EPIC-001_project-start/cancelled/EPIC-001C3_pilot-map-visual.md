@@ -1,6 +1,8 @@
+> **Cancelled 2026-11-04:** De-risk của AMN-1, ngách đã bỏ ([D-011](../../../../Docs/Decisions/D-011_drop-amn1-and-reopen-niche-selection.md)). Tư liệu giữ ở `Docs/Niches/AMN-1_Extreme-Survival/`.
+
 # EPIC-001C3 — De-risk: Thiết kế Sa bàn 3D Google Earth Studio & Bộ ảnh Minh họa AI Nghệ thuật (Spike S-3)
 
-**Status:** 🟡 In progress (mở lại 2026-11-02: bản giấy xong, chưa có vật chứng)
+**Status:** ❌ Cancelled (2026-11-04)
 **Risk:** 🟡 — Preset và prompt đã có; chưa xuất clip 3D hay ảnh AI nào; Midjourney cần owner duyệt chi tiền (C2, Q-002)
 **Size:** M — Xuất 3 clip camera bay 3D theo 3 góc preset và 30 ảnh Midjourney/Flux phong cách Dark Cinematic Concept Art (không lộ mặt, không máu me)
 **Epic:** [EPIC-001](../README.md)
@@ -47,7 +49,7 @@ Dự án đã có Fact Freeze Table ([S1_ao-tai-fact-freeze.md](../../../../Docs
 ## 5. Output (Sản phẩm bàn giao)
 | File hoặc vị trí | Nội dung thay đổi |
 | :--- | :--- |
-| `Tasks/epics/EPIC-001_project-start/incomplete/EPIC-001C3_pilot-map-visual.md` | Hồ sơ task theo dõi Spike S-3 (Đã hoàn thành) |
+| `Tasks/epics/EPIC-001_project-start/cancelled/EPIC-001C3_pilot-map-visual.md` | Hồ sơ task theo dõi Spike S-3 (Đã hoàn thành) |
 | `Docs/Niches/AMN-1_Extreme-Survival/Videos/baiyin-2021/S3_pilot-map-visual.md` | Tài liệu kết quả Spike S-3: Bộ thông số kỹ thuật 3D Earth và prompt catalog visual AI |
 | `Docs/Project-Management/Initiation-phase/De-risk/De-risk.md` | Cập nhật tiến độ Spike S-3 trong De-risk index |
 

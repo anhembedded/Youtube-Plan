@@ -1,4 +1,4 @@
-# D-015 — Chấp thuận hệ vận hành 5 tầng (PRO-002); Discover ngách ở mức mỏng; cho phép kiểm độc lập bằng một phiên trợ lý mới
+# D-015 — Chấp thuận hệ vận hành 5 tầng (PRO-002); Discover ngách ở mức mỏng; cho phép kiểm tra độc lập trước mỗi gate
 
 **Scope:** Project (cách vận hành; Approach §5; Niche-Criteria §4)
 **Date:** 2026-11-04
@@ -18,12 +18,12 @@ PRO-002 nêu năm vấn đề gốc của quy trình và đề xuất hệ vận
 | :--- | :--- | :--- |
 | Hướng | B: hệ vận hành 5 tầng, giữ gate và ID | A: vá từng chỗ; C: làm lại từ đầu |
 | Độ dày Discover | Mỏng: mười mảng ở mức "có gì loại ngách không", đối chiếu Clarify, giả định rủi ro nhất chuyển De-risk | Sâu như AMN-8 |
-| Kiểm độc lập | Một phiên trợ lý mới, không có ngữ cảnh chat, trước mỗi gate | Tự kiểm có ghi rõ |
+| Kiểm tra độc lập | Một người kiểm không tham gia làm phần đó, trước mỗi gate | Người làm tự kiểm, có ghi rõ |
 
 ## 3. Decision
 🟢 Chọn cả ba phương án ở cột "đã chọn". Giao bằng EPIC-005, lộ trình R0 đến R5 của PRO-002 §4.3.
 
 ## 4. Consequences
 - Approach §5 và Niche-Criteria §4 ghi mức Discover mỏng; AMN-9 là ngách đầu tiên dùng mức này (R5).
-- Mỗi đề xuất gate gửi owner phải qua một phiên kiểm độc lập trước.
+- Mỗi đề xuất gate gửi owner phải qua kiểm tra độc lập trước.
 - Bộ kiểm tra chưa mở rộng cho tới khi owner trả lời điểm 4.

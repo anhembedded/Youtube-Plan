@@ -7,7 +7,7 @@
 - **Success rule:** tổng giờ owner tự bấm cho mọi khâu ở §2 **không vượt 14 giờ** (một tuần làm việc theo C3), và mọi khoản tiền có hóa đơn (khoản đầu tiên, $1,1 cho ElevenLabs, mới là lời owner). Ngưỡng chi phí do owner đặt ở C2 (Q-002 chưa chốt), nên chưa có ngưỡng đạt/không đạt cho tiền, chỉ có số thật.
 - **Failure rule:** nếu tổng giờ vượt 14 → cắt bớt trước khi thêm công cụ: bỏ Interlude và đoạn nối ở Act 4 của S-2 (khoảng 300 từ, chưa thêm dữ kiện nào), giảm số ảnh AI. Ghi lại phần nào bị cắt.
 - **Timebox:** không có; thời gian chính là thứ cần đo. Owner dừng đo khi file MP4 hoàn chỉnh đã xuất.
-- **Thuộc Task:** [EPIC-001C4](../../../../../Tasks/epics/EPIC-001_project-start/incomplete/EPIC-001C4_pilot-assembly-timebox.md) | **Gate:** De-risk (Gate 3)
+- **Thuộc Task:** [EPIC-001C4](../../../../../Tasks/epics/EPIC-001_project-start/cancelled/EPIC-001C4_pilot-assembly-timebox.md) | **Gate:** De-risk (Gate 3)
 
 ---
 

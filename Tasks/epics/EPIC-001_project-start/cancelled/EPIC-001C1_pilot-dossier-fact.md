@@ -1,6 +1,8 @@
+> **Cancelled 2026-11-04:** De-risk của AMN-1, ngách đã bỏ ([D-011](../../../../Docs/Decisions/D-011_drop-amn1-and-reopen-niche-selection.md)). Tư liệu giữ ở `Docs/Niches/AMN-1_Extreme-Survival/`.
+
 # EPIC-001C1 — De-risk: Bảng dữ kiện có nguồn cho vụ Bạch Ngân 22/5/2021 (Spike S-1 v3)
 
-**Status:** 🟡 In progress — bảng dữ kiện đã lập (Sourced Draft); chờ owner đối chiếu bản gốc (SRC-45)
+**Status:** ❌ Cancelled (2026-11-04)
 **Risk:** 🟡 — dữ kiện lấy từ báo cáo chính thức nhưng chưa mở được trang gốc của chính quyền tỉnh; các nguồn được đọc bằng công cụ tóm tắt nên con số có thể bị trích sai
 **Size:** S — lập bảng từ nguồn có link và đối chiếu độc lập
 **Epic:** [EPIC-001](../README.md)

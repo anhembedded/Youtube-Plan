@@ -1,6 +1,8 @@
+> **Cancelled 2026-11-04:** De-risk của AMN-1, ngách đã bỏ ([D-011](../../../../Docs/Decisions/D-011_drop-amn1-and-reopen-niche-selection.md)). Tư liệu giữ ở `Docs/Niches/AMN-1_Extreme-Survival/`.
+
 # EPIC-001C4 — De-risk: Dựng phim DaVinci, Đo đạc Quỹ thời gian C3 & Thẩm định Kiểm duyệt YouTube Studio (Spikes S-4 & S-5)
 
-**Status:** 🟡 In progress
+**Status:** ❌ Cancelled (2026-11-04)
 **Risk:** 🔴 — Cần chủ sở hữu dự án thực thi lắp ghép trên máy thực tế để đo đạc chính xác số giờ lao động (C3) và hóa đơn công cụ (C2), tránh ngộ nhận số liệu ước tính trên lý thuyết
 **Size:** M — Hướng dẫn và phối hợp cùng solo owner lắp ghép video pilot trên DaVinci Resolve, ghi nhận số giờ thật và upload file MP4 lên YouTube Studio kiểm tra
 **Epic:** [EPIC-001](../README.md)
@@ -52,7 +54,7 @@ Tuy nhiên, đây mới là **nguyên liệu và hướng dẫn trên tài liệ
 ## 5. Output (Sản phẩm bàn giao)
 | File hoặc vị trí | Nội dung thay đổi |
 | :--- | :--- |
-| `Tasks/epics/EPIC-001_project-start/incomplete/EPIC-001C4_pilot-assembly-timebox.md` | Hồ sơ task theo dõi Spikes S-4 và S-5 (Đang thực hiện) |
+| `Tasks/epics/EPIC-001_project-start/cancelled/EPIC-001C4_pilot-assembly-timebox.md` | Hồ sơ task theo dõi Spikes S-4 và S-5 (Đang thực hiện) |
 | `Docs/Niches/AMN-1_Extreme-Survival/Videos/baiyin-2021/S4_pilot-assembly-timebox.md` | Bản hướng dẫn và khung ghi nhận số giờ thao tác thực tế của owner |
 | `Docs/Niches/AMN-1_Extreme-Survival/Videos/baiyin-2021/S5_youtube-studio-audit.md` | Quy trình và khung kiểm tra kết quả rà quét YouTube Studio |
 | `Docs/Project-Management/Initiation-phase/De-risk/De-risk.md` | Theo dõi tiến độ Gate 3 dựa trên bằng chứng thực nghiệm thật |
