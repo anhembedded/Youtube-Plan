@@ -35,7 +35,7 @@
 | F-12 | Di tích Đồng Dương được khai quật năm 1901 (L. Finot, người Pháp) và 1902 (H. Parmentier) | SRC-151 |
 | F-13 | Sau hơn một nghìn năm chịu thiên nhiên và chiến tranh, phần lớn kiến trúc bị hủy; còn lại chủ yếu nền móng, một phần tường tháp, và các hiện vật, điêu khắc | SRC-151 |
 | F-14 | Di tích nay thuộc thành phố Đà Nẵng, là Di tích quốc gia đặc biệt từ 2016 | SRC-151 |
-| F-15 | Nhà thờ tộc Trà của đồng bào Chăm trong vùng lõi Phật viện đang giữ tấm bia Đồng Dương (ký hiệu bia `C66`), "tấm bia khai sinh" của Phật viện | SRC-151: đoạn giới thiệu một bài liên quan cuối trang, không có ngày riêng |
+| F-15 | Nhà thờ tộc Trà của đồng bào Chăm trong vùng lõi Phật viện đang giữ tấm bia Đồng Dương, "tấm bia khai sinh" của Phật viện | SRC-151: đoạn giới thiệu một bài liên quan cuối trang, không có ngày riêng |
 
 F-11 của bản 1 bị bỏ (không dùng). Không dùng: năm bom phá Đồng Dương (SRC-152 là nguồn thứ cấp, ghi 1969, chưa có nguồn thứ hai); câu của bài 1935 rằng Indrapura bị phá năm 982 (nghiên cứu sau đó khác, SRC-152).
 
