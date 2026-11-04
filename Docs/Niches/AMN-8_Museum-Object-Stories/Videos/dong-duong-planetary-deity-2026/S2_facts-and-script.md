@@ -25,25 +25,27 @@
 ## 1. Dạng chuyện
 "Hai cách đọc một hiện vật" (PB-9). Video sau trong loạt dùng dạng khác, e.g. "vật này dùng để làm gì", "hành trình của vật" (R-16).
 
-## 2. Bảng dữ kiện
-| ID | Dữ kiện | Nguồn |
-| :--- | :--- | :--- |
-| F-1 | Tượng sa thạch, cao 86,5 cm, từ Phật viện Đồng Dương, miền Trung Việt Nam (Champa), niên đại 850–875 | SRC-149; chiều cao SRC-150 |
-| F-2 | Bảo tàng ở Cleveland (Ohio) mua tượng năm 1935 từ người buôn Paul Mallon (Paris); bản ghi của bảo tàng không nêu chủ nào trước Mallon | SRC-149, SRC-150 |
-| F-3 | Bài tháng 10/1935 của Howard Hollis trên bản tin của bảo tàng gọi tượng là thần Siva, "holding the conventional knife"; ba mặt của ngai trang trí bằng "the head of a fantastic monster" | SRC-150 |
-| F-4 | Chú thích của bài 1935: chính quyền Pháp hạn chế chặt việc xuất khẩu. Không dùng trong kịch bản: đặt cạnh câu "không có ghi chép" thì ngụ ý buôn lậu mà không có bằng chứng (PB-8) | SRC-150 |
-| F-5 | Bài 1935 viết các nét của tượng "fulfill the requirements of an uncultivated and slightly barbarous mind", và tượng thể hiện vị thần của "a vigorous but immature people", tức người Chăm | SRC-150 |
-| F-6 | Nay bảo tàng gọi tượng là hiện thân của một trong chín hành tinh bảo vệ một đền Phật giáo; không nói là hành tinh nào | SRC-149 (phụ lục mô tả) |
-| F-7 | Con dao ngắn ở tay trái, ria mép và lông mày nhíu chỉ vai trò người bảo vệ dữ | SRC-149 (phụ lục mô tả) |
-| F-8 | Thần tinh tú bảo vệ nơi thờ và người đến thờ khỏi tai họa | SRC-149 (phụ lục mô tả) |
-| F-9 | Mặt trên tấm phù điêu trước bệ là "face of glory" (kirtimukha), nhả ngọc và hoa lá, nghĩa là sung túc cho người đến lễ. Coi "monster head" trên ngai (SRC-150) và mặt này là một là suy luận của kênh | SRC-149 (phụ lục mô tả) |
-| F-10 | Theo bia ký, năm 875, dưới triều vua Indravarman II, một tu viện Phật giáo và đền thờ Bồ Tát bảo hộ vương triều được xây ở Đồng Dương | SRC-151; năm 875 khớp SRC-149 |
-| F-12 | Di tích Đồng Dương được khai quật năm 1901 (L. Finot, người Pháp) và 1902 (H. Parmentier) | SRC-151 |
-| F-13 | Sau hơn một nghìn năm chịu thiên nhiên và chiến tranh, phần lớn kiến trúc bị hủy; còn lại chủ yếu nền móng, một phần tường tháp, và các hiện vật, điêu khắc | SRC-151 |
-| F-14 | Di tích nay thuộc thành phố Đà Nẵng, là Di tích quốc gia đặc biệt từ 2016 | SRC-151 |
-| F-15 | Nhà thờ tộc Trà của đồng bào Chăm trong vùng lõi Phật viện đang giữ tấm bia Đồng Dương, "tấm bia khai sinh" của Phật viện | SRC-151: đoạn giới thiệu một bài liên quan cuối trang, không có ngày riêng |
+## 2. Bảng dữ kiện (tiếng Anh)
+Viết bằng tiếng Anh để khớp với kịch bản; trích dẫn giữ nguyên văn của nguồn.
 
-F-11 của bản 1 bị bỏ (không dùng). Không dùng: năm bom phá Đồng Dương (SRC-152 là nguồn thứ cấp, ghi 1969, chưa có nguồn thứ hai); câu của bài 1935 rằng Indrapura bị phá năm 982 (nghiên cứu sau đó khác, SRC-152).
+| ID | Fact | Source |
+| :--- | :--- | :--- |
+| F-1 | Sandstone statue, 86.5 cm tall, from the Đồng Dương Buddhist monastery, central Vietnam (Champa), dated 850–875 | SRC-149; height SRC-150 |
+| F-2 | The museum in Cleveland (Ohio) bought the statue in 1935 from the dealer Paul Mallon (Paris); the museum's record names no owner before Mallon | SRC-149, SRC-150 |
+| F-3 | Howard Hollis's article in the museum's bulletin (October 1935) calls the statue the god Siva, "holding the conventional knife"; the throne is decorated on three sides with "the head of a fantastic monster" | SRC-150 |
+| F-4 | A footnote of the 1935 article mentions "the rigid restrictions placed by the French Government on exportation". Not used in the script: next to the provenance line it would imply smuggling without evidence (PB-8) | SRC-150 |
+| F-5 | The 1935 article says the statue's features "fulfill the requirements of an uncultivated and slightly barbarous mind", and that it represents the god of "a vigorous but immature people", meaning the Cham | SRC-150 |
+| F-6 | Today the museum describes the statue as a personification of one of the nine planets that protected a Buddhist temple; it does not say which planet | SRC-149 (description appendix) |
+| F-7 | The short dagger in his left hand, the moustache and the furrowed brow refer to his role as a fierce protector | SRC-149 (description appendix) |
+| F-8 | The planetary deity protects the site and its worshippers from misfortune | SRC-149 (description appendix) |
+| F-9 | The face on the relief panel in front of the pedestal is a "face of glory" (kirtimukha); it spits jewels and plant motifs that stand for abundance for worshippers. Treating the 1935 "monster head" on the throne as the same carving is the channel's inference | SRC-149 (description appendix) |
+| F-10 | According to the inscription, in 875, under King Indravarman II, a Buddhist monastery and a temple to the Bodhisattva protector of the dynasty were built at Đồng Dương | SRC-151; the year 875 also in SRC-149 |
+| F-12 | The Đồng Dương site was excavated in 1901 (L. Finot, French) and 1902 (H. Parmentier) | SRC-151 |
+| F-13 | After more than a thousand years of nature and war, most of the architecture is destroyed; what remains is mainly foundations, part of a tower wall, and artefacts and sculptures | SRC-151 |
+| F-14 | The site is now in Đà Nẵng city and has been a Special National Monument since 2016 | SRC-151 |
+| F-15 | The ancestral hall of the Trà clan, a Cham family in the core zone of the monastery, keeps the Đồng Dương stele, the monastery's "founding inscription" | SRC-151: teaser of a related article at the end of the page, no date of its own |
+
+Không dùng: F-11 của bản 1 (bỏ); năm bom phá Đồng Dương (SRC-152 là nguồn thứ cấp, ghi 1969, chưa có nguồn thứ hai); câu của bài 1935 rằng Indrapura bị phá năm 982 (nghiên cứu sau đó khác, SRC-152).
 
 ## 3. Kịch bản (tiếng Anh)
 Mỗi câu ghi dữ kiện nó dựa vào. Câu không có F là lời bình của kênh.
