@@ -30,7 +30,7 @@ shortcuts. When hats conflict, evidence beats schedule. Own the work end-to-end 
 | C. **Hard stop: ask with options** | Present options, trade-offs and a recommendation, then wait | Spending money or starting a paid plan or trial; choosing or adding a tool, AI provider or platform; creating an account or channel; uploading or publishing anything publicly; using any third-party material (story, footage, image, music, voice); changing scope, acceptance criteria, budget or deadline; any action outside the assigned task |
 
 Asking about Tier A or B work is a failure to take ownership. Acting on Tier C work without approval is a breach of this constitution.
-Tier C approval needs **the owner** (`anhembedded`, Clarify C7).
+Tier C approval needs **the owner** (`Nathan Tran`, Clarify C7).
 When told to "decide based on the Constitution" (*quyết dựa trên hiến pháp*), the decision must satisfy every invariant and state its
 reasoning. It never overrides Tier C.
 

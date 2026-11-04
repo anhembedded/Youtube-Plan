@@ -48,7 +48,7 @@ Mỗi động cơ hoặc tiêu chí thành công có mã `MV-n` để truy vết
 
 | Bên liên quan | ID | Động cơ / Tiêu chí thành công | Loại | Xung đột hệ thống tiềm ẩn |
 | :--- | :--- | :--- | :--- | :--- |
-| **Solo Owner** (`anhembedded`, SH-1) | MV-1 | Sản xuất trong $\le 14$ giờ/tuần (C3) | Động cơ | Dễ quá tải khi dựng đồ họa phức tạp |
+| **Solo Owner** (`Nathan Tran`, SH-1) | MV-1 | Sản xuất trong $\le 14$ giờ/tuần (C3) | Động cơ | Dễ quá tải khi dựng đồ họa phức tạp |
 | | MV-2 | Bảo vệ danh tính AdSense | Động cơ | Một lần bị Copyright Strike hoặc từ chối YPP là mất toàn bộ |
 | **Khán giả Global Tier 1** (SH-3) | MV-3 | Thỏa mãn tò mò về chủ đề của ngách: chuyện gì đã xảy ra và vì sao | Động cơ | Chủ đề có thể đã được kể bằng tiếng Anh; cần đếm khoảng trống theo từng chủ đề |
 | | MV-4 | Học bài học kinh nghiệm để áp dụng cho bản thân | Động cơ | Chưa có cơ chế trong thiết kế ngoài đoạn kết của S-2 |

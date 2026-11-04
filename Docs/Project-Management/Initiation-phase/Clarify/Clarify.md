@@ -43,7 +43,7 @@
 | 2.6 | 2026-11-04 | Assistant, cho owner | A10 chuyển về Discover của AMN-8 theo D-016. Scope và tiêu chí nghiệm thu không đổi |
 | 2.7 | 2026-11-04 | Assistant, cho owner | C5 d ghi câu trả lời Q-009 của owner (D-018). Scope và tiêu chí nghiệm thu không đổi |
 
-**Cách đọc tài liệu này:** Mỗi phát biểu đều là **Fact** (kèm nguồn dẫn), **Assumption** (kèm phương pháp kiểm chứng) hoặc **Open question** (kèm người giải quyết). Mục `TODO` không có phase sẽ do owner quyết định ngay trong Clarify. Mục `TODO → Discover phase`, `→ De-risk phase` hoặc `→ Plan phase` sẽ được giải quyết ở giai đoạn tương ứng. Các chỉ số ví dụ (*e.g.*) chỉ mang tính minh họa cho đến khi owner chốt. **The owner** là GitHub `anhembedded` ([Stakeholders](../../Stakeholders.md)). Fact dẫn nguồn bằng mã (SRC-n) từ [Source register](../../../README.md#7-source-register); mỗi Assumption đều nằm trong [Assumption log](../../../README.md#6-assumption-log).
+**Cách đọc tài liệu này:** Mỗi phát biểu đều là **Fact** (kèm nguồn dẫn), **Assumption** (kèm phương pháp kiểm chứng) hoặc **Open question** (kèm người giải quyết). Mục `TODO` không có phase sẽ do owner quyết định ngay trong Clarify. Mục `TODO → Discover phase`, `→ De-risk phase` hoặc `→ Plan phase` sẽ được giải quyết ở giai đoạn tương ứng. Các chỉ số ví dụ (*e.g.*) chỉ mang tính minh họa cho đến khi owner chốt. **The owner** là `Nathan Tran` ([Stakeholders](../../Stakeholders.md)). Fact dẫn nguồn bằng mã (SRC-n) từ [Source register](../../../README.md#7-source-register); mỗi Assumption đều nằm trong [Assumption log](../../../README.md#6-assumption-log).
 
 ---
 
@@ -171,7 +171,7 @@ Bản 2.0 đổi phạm vi và tiêu chí nghiệm thu (D-012); owner đã duy�
 
 | Tên | Vai trò | Quyết định | Ngày |
 | :--- | :--- | :--- | :--- |
-| The owner (GitHub `anhembedded`) | Chủ sở hữu dự án | Approved bản 1.0 | 2026-11-02 |
-| The owner (GitHub `anhembedded`) | Chủ sở hữu dự án | Approved bản 2.0 | 2026-11-04 |
+| The owner (`Nathan Tran`) | Chủ sở hữu dự án | Approved bản 1.0 | 2026-11-02 |
+| The owner (`Nathan Tran`) | Chủ sở hữu dự án | Approved bản 2.0 | 2026-11-04 |
 
 **Next:** Sau khi owner duyệt, Discover: thêm tiêu chí video ngắn vào [Niche-Criteria](../Discover/Frameworks/Niche-Criteria.md), chấm lại ứng viên, owner chọn ngách (G1); đọc chính sách TikTok và Meta (G8, C5 e, f). Sau đó De-risk: video thử đầu tiên đo KPI-7 và A8.

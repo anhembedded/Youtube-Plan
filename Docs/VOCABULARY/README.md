@@ -40,7 +40,7 @@ Mỗi thuật ngữ có một cách viết (tiếng Anh) và một ngữ nghĩa 
 ## 3. Thuật ngữ Quản lý dự án (Project Management)
 | Thuật ngữ | Ý nghĩa trong dự án |
 | :--- | :--- |
-| **The owner** | Chủ sở hữu dự án duy nhất (GitHub `anhembedded`, SH-1), người phê duyệt toàn bộ gate và quyết định cốt lõi một mình (Clarify C7). Xem [Stakeholders](../Project-Management/Stakeholders.md). |
+| **The owner** | Chủ sở hữu dự án duy nhất (`Nathan Tran`, SH-1), người phê duyệt toàn bộ gate và quyết định cốt lõi một mình (Clarify C7). Xem [Stakeholders](../Project-Management/Stakeholders.md). |
 | **Charter** | Văn bản hiến chương dự án ([Clarify](../Project-Management/Initiation-phase/Clarify/Clarify.md)), định nghĩa vấn đề, mục tiêu, deliverables, ràng buộc và tiêu chí nghiệm thu. |
 | **Gate** | Điểm chốt kiểm soát ở cuối mỗi giai đoạn (Clarify, Discover, De-risk, Plan, Implement, Validate). Phải có approval của owner mới qua giai đoạn tiếp theo. |
 | **Triple Constraint** | Tam giác ràng buộc quản lý dự án gồm Scope/Quality, Cost (ngân sách C2) và Time (thời gian hàng tuần C3, deadline C4). |

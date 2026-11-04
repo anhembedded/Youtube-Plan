@@ -28,7 +28,7 @@
 | B. Solo owner (được chọn) | Một người quyết định, không có điểm chờ thứ hai | Không có người thứ hai kiểm tra các quyết định quan trọng | SRC-10 |
 
 ## 3. Decision (Quyết định)
-🟢 Phương án B. Owner (GitHub `anhembedded`, SH-1) là người duy nhất phê duyệt mọi gate và mọi quyết định thuộc thẩm quyền owner (chi tiền, tạo tài khoản, xuất bản, dùng tư liệu bên ngoài, đổi scope, nghiệm thu, ngân sách, deadline).
+🟢 Phương án B. Owner (`Nathan Tran`, SH-1) là người duy nhất phê duyệt mọi gate và mọi quyết định thuộc thẩm quyền owner (chi tiền, tạo tài khoản, xuất bản, dùng tư liệu bên ngoài, đổi scope, nghiệm thu, ngân sách, deadline).
 
 ## 4. Consequences (Hệ quả)
 - Clarify C7 được viết lại thành "The owner phê duyệt" (Clarify v0.5); thuật ngữ "The owners" ngừng sử dụng ([Vocabulary §4](../VOCABULARY/README.md)).
