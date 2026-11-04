@@ -27,7 +27,8 @@ Một ngách chỉ thành công khi **nhiều video liên tiếp** giữ đượ
 | Đơn vị | Một loạt thử là một ngách, một định dạng, e.g. 20 video trong 6 đến 8 tuần |
 | Video | Dọc, 1 đến 3 phút (TikTok chỉ tính video trên 1 phút cho chương trình trả tiền, SRC-113), kịch bản nguyên bản (C1) |
 | Đăng ở | Cùng một file lên TikTok, YouTube Shorts, Facebook Reels. File xuất thẳng từ phần mềm dựng, không tải lại từ nền tảng khác: không có watermark hay logo nền tảng (SRC-121, SRC-122). Hình AI trông như thật phải khai báo (SRC-6, SRC-120, SRC-123) |
-| Ghi lại | Mỗi video một dòng số liệu theo §4, ở `Videos/<topic>-<year>/Results.md` của ngách |
+| Ghi lại | Mỗi video một dòng số liệu theo §4, ở `Videos/<topic>-<year>/Results.md` của ngách, kèm các biến có thể gây nhiễu: ngày và giờ đăng, tuổi tài khoản, thứ tự trong loạt, có lời kêu gọi follow không |
+| So hai ứng viên | Chạy cùng khoảng thời gian, cùng nhịp đăng, cùng cách viết câu mở; dùng tài khoản riêng hay chung: `TODO → De-risk phase` |
 | Chỉ đổi một thứ | Trong một loạt chỉ đổi một biến (câu mở, chủ đề trong ngách, độ dài) để biết cái gì gây ra kết quả |
 
 | Nền tảng | Vai trò trong kiểm chứng |
@@ -40,6 +41,8 @@ Giờ làm thêm khi đăng ba nơi và phân phối thật của video đăng c
 
 ## 4. Chỉ số
 Mỗi chỉ số đọc theo **trung vị của loạt**, không theo video tốt nhất. Ngưỡng là ví dụ, owner chốt ở Plan; không nguồn nào công bố ngưỡng chuẩn.
+
+**Kiểm dữ liệu** ([Kiểm chất lượng dữ liệu](../Research/Data-Quality-Review-2026-11-04.md)): các con số ví dụ có thể thành mỏ neo, và "ngưỡng tốt" trên mạng do kênh thành công công bố (kẻ sống sót). Ngưỡng chính thức đặt từ số đo nền của video thử và loạt đầu, không từ các con số này. Video đầu của tài khoản mới có thể được phân phối ít hơn, lời kêu gọi follow đẩy KPI-3, và khán giả mỗi nền tảng khác nhau (KPI-6): đọc kết quả cùng các biến đã ghi ở §3.
 
 | ID | Chỉ số | Đo cái gì | Ngưỡng ví dụ |
 | :--- | :--- | :--- | :--- |

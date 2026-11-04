@@ -1,11 +1,11 @@
 # So sánh mọi ứng viên ngách theo tiêu chí nhu cầu (2026-11-03)
 
-**Phiên bản:** 0.3 (2026-11-04: thêm phần 4, CR-42 đến CR-44 cho video ngắn theo D-012; owner chưa chốt ngách) · 0.2 (thêm phần 3: CR-38 đến CR-41) · **Tiêu chí:** [Niche-Criteria](../Frameworks/Niche-Criteria.md) · **Nguồn đánh giá:** [Sàng lọc](Niche-Screening-2026-11.md), [EPIC-002](../../../../../Tasks/epics/EPIC-002_discover-chinese-history/discover/README.md), [EPIC-003](../../../../../Tasks/epics/EPIC-003_discover-vietnamese-legends-sleep/discover/README.md), [Sổ ngách](../../../../Niches/README.md)
+**Phiên bản:** 0.4 (2026-11-04: sửa sau [Kiểm chất lượng dữ liệu](Data-Quality-Review-2026-11-04.md): N2 CR-44 ✅ thành 🟡) · 0.3 (2026-11-04: thêm phần 4, CR-42 đến CR-44 cho video ngắn theo D-012; owner chưa chốt ngách) · 0.2 (thêm phần 3: CR-38 đến CR-41) · **Tiêu chí:** [Niche-Criteria](../Frameworks/Niche-Criteria.md) · **Nguồn đánh giá:** [Sàng lọc](Niche-Screening-2026-11.md), [EPIC-002](../../../../../Tasks/epics/EPIC-002_discover-chinese-history/discover/README.md), [EPIC-003](../../../../../Tasks/epics/EPIC-003_discover-vietnamese-legends-sleep/discover/README.md), [Sổ ngách](../../../../Niches/README.md)
 
 ## At a glance
 | | |
 | :--- | :--- |
-| Kết quả | Theo tiêu chí video ngắn (phần 4), thứ tự đổi: **N2 Câu chuyện một hiện vật bảo tàng** là ứng viên duy nhất không có ô 🟡 hay ❌ ở cả ba tiêu chí mới; TP-7 Nghề trước và sau AI đứng sau. Nhóm 1 cũ (TP-1, AMN-5) vẫn qua cổng nhưng yếu hơn ở video ngắn: AMN-5 được thiết kế là video ngủ dài |
+| Kết quả | Theo tiêu chí video ngắn (phần 4), thứ tự đổi: **N2 Câu chuyện một hiện vật bảo tàng** và **TP-7 Nghề trước và sau AI** hợp video ngắn nhất (CR-42, CR-43 ✅; CR-44 🟡 chưa đếm). Nhóm 1 cũ (TP-1, AMN-5) vẫn qua cổng nhưng yếu hơn ở video ngắn: AMN-5 được thiết kế là video ngủ dài |
 | Owner | **Chưa chốt ngách** (chat, 2026-11-04). Bảng này là đầu vào, không phải lựa chọn |
 | Cách đọc | Không cộng điểm. Mỗi ô là mức bằng chứng: ✅ đạt, 🟡 một phần hoặc có rủi ro, ❌ không đạt, ❔ chưa đo. Ô dựa trên số đo thì có nguồn ở tài liệu đánh giá; ô dựa trên nhận định thì ghi ở đó là nhận định. Mọi ô của phần 4 là nhận định |
 | Giới hạn | Chưa ứng viên nào có số đo giờ làm, RPM hay người xem thật. Số liệu thật chỉ có sau video thử ([Chiến lược kiểm chứng](../Frameworks/Validation-Strategy.md)) |
@@ -85,7 +85,7 @@ CR-42 là cổng (lớp 0). Mọi ô là nhận định, chưa đo; CR-43 đo sa
 
 | Ứng viên | CR-42 Trọn chuyện 1–3 phút | CR-43 Câu mở | CR-44 Nhịp đăng | Qua cổng các phần trước? |
 | :--- | :-: | :-: | :-: | :--- |
-| N2 Hiện vật bảo tàng | ✅ | ✅ | ✅ | Có |
+| N2 Hiện vật bảo tàng | ✅ | ✅ | 🟡 | Có |
 | TP-7 Nghề trước và sau AI | ✅ | ✅ | 🟡 | Có |
 | Dữ liệu tự đo | ✅ | ✅ | 🟡 | Có |
 | TP-1 Đời thường Việt Nam xưa | ✅ | 🟡 | 🟡 | Có |
@@ -103,13 +103,15 @@ CR-42 là cổng (lớp 0). Mọi ô là nhận định, chưa đo; CR-43 đo sa
 | TP-3 AI bình tĩnh | ✅ | 🟡 | ✅ | Có, nhưng ❌ ở CR-31, CR-33, CR-37 |
 
 **Lý do các ô** (nhận định):
-- N2: một hiện vật là một đơn vị trọn vẹn; câu mở có sẵn ("vật này dùng để làm gì?"); kho lớn và hình có giấy phép mở (ảnh Met được đếm ở EPIC-003). CR-31 và CR-33 vẫn 🟡 (phần 1).
+- N2: một hiện vật là một đơn vị trọn vẹn; câu mở có sẵn ("vật này dùng để làm gì?"); hình có giấy phép mở; kho của N2 chưa đếm (số ảnh Met ở EPIC-003 là cho chủ đề Việt Nam, không phải cho N2), nên CR-44 🟡. CR-31 và CR-33 vẫn 🟡 (phần 1).
 - TP-7: "năm 1990 nghề này làm thế này, nay AI làm thế này" là câu mở mạnh; mỗi nghề cần tìm hiểu riêng nên nhịp 3 video mỗi tuần chưa chắc.
 - Dữ liệu tự đo: kết quả bất ngờ là câu mở; mỗi phép đo tốn thời gian.
 - TP-1: hoài niệm chậm, câu mở nhẹ; ảnh cũ phải kiểm giấy phép từng tấm (CR-34 ❔).
 - AMN-5: truyện cổ kể ngắn được, nhưng ngách được thiết kế là video ngủ dài và nhịp chậm, ngược với câu mở nhanh; video ngắn chỉ làm được phễu. Câu mở có thể dùng chỗ bản gốc khác bản phổ biến (EPIC-003, Trầu cau). Kho khoảng 80 truyện (EPIC-003).
 - AMN-7: cùng vấn đề định dạng ngủ với AMN-5; rút ngắn dễ thành lời kể bạo lực (CR-36).
 - AMN-2: vụ án cần bối cảnh; bản ngắn dễ thành giật gân (CR-36).
+
+**Kiểm dữ liệu** ([Kiểm chất lượng dữ liệu](Data-Quality-Review-2026-11-04.md)): phần 4 là nhận định của một người chấm đã biết xếp hạng cũ (thiên lệch mỏ neo, đo lường). Ô CR-31 và CR-32 ở phần 1 dựa trên trang kết quả đầu của tìm kiếm YouTube vùng Mỹ (chọn mẫu) và chỉ thấy video thắng (kẻ sống sót): là tín hiệu, không phải chứng minh. Chỉ số đo của video thử mới thay được các ô này.
 
 **Lý do của các ô quan trọng nhất** (chi tiết ở tài liệu đánh giá):
 - TP-1 CR-31 ✅: truy vấn đúng chủ đề cho kết quả đầu lạc đề (SRC-110). CR-34 ❔: quyền của ảnh cũ và hồi ký chưa đọc.
@@ -122,7 +124,7 @@ CR-42 là cổng (lớp 0). Mọi ô là nhận định, chưa đo; CR-43 đo sa
 ## 3. Xếp nhóm sau tiêu chí video ngắn (owner chưa chốt)
 | Nhóm | Ứng viên | Vì sao |
 | :--- | :--- | :--- |
-| A. Hợp video ngắn nhất | N2 Hiện vật bảo tàng; TP-7 Nghề trước và sau AI | Qua mọi cổng; CR-42 và CR-43 ✅; điểm yếu là CR-31 hoặc CR-33 🟡 (N2), CR-33 và CR-44 🟡 (TP-7) |
+| A. Hợp video ngắn nhất | N2 Hiện vật bảo tàng; TP-7 Nghề trước và sau AI | Qua mọi cổng; CR-42 và CR-43 ✅; điểm yếu là CR-31, CR-33, CR-44 🟡 (N2), CR-33 và CR-44 🟡 (TP-7) |
 | B. Mạnh ở phân biệt, yếu hơn ở video ngắn | TP-1 Đời thường Việt Nam xưa; AMN-5 Truyện cổ Việt Nam (bản kể ngắn, không phải bản ngủ); Dữ liệu tự đo | TP-1 và AMN-5 đạt cả CR-31 và CR-33 nhưng CR-43 🟡; AMN-5 phải đổi định dạng |
 | C. Có điều kiện | Phật giáo Thiền tông; AMN-6 Du ký cổ; TP-2 Thư và nhật ký; DT-6 Lịch theo mùa; AMN-7 Chiến tranh | Nhiều 🟡 ở phân biệt hoặc video ngắn |
 | D. Không nên | AMN-4; AMN-2; Hiện tượng mạng Trung Quốc; Kiểm chứng tin; TP-3; TP-6 | ❌ ở cổng hoặc nhiều ❌ ở tiêu chí phân biệt |

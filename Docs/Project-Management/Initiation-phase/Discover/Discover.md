@@ -26,6 +26,7 @@
 | Chính sách, bản quyền, khai báo AI (C5) | [Chính sách YouTube](Frameworks/YouTube-Policies-Compliance.md) | Khung chung; quy chuẩn riêng của ngách viết sau khi chọn |
 | Công cụ và chi phí (G4, C2) | [AI-Tools-Benchmark](Research/AI-Tools-Benchmark.md); ElevenLabs đã mua ([D-006](../../../Decisions/D-006_use-elevenlabs-starter-for-pilot.md)) | Chuỗi sản xuất chờ ngách mới |
 | Nền tảng nào trả tiền cho owner ở Việt Nam; dữ liệu nào chứng minh ngách thành công | [Nền tảng và kiếm tiền](Research/Platforms-and-Monetization-2026-11.md); [Chiến lược kiểm chứng](Frameworks/Validation-Strategy.md) (dùng chung mọi ngách) | Phiên bản 0.1; chờ owner duyệt |
+| Dữ liệu đã dùng có đáng tin không | [Kiểm chất lượng dữ liệu 2026-11-04](Research/Data-Quality-Review-2026-11-04.md) | Blog kiếm tiền không đáng tin; ngưỡng KPI là mỏ neo; bảng ứng viên phần 4 là nhận định |
 | Chọn ngách theo tiêu chí nào | [Niche-Criteria](Frameworks/Niche-Criteria.md) (nguồn duy nhất); nhu cầu có nguồn: [Demand-Criteria](Frameworks/Demand-Criteria.md) | Phiên bản 1.0 |
 
 ## 2. Bản đồ thư mục Discover
@@ -33,7 +34,7 @@
 | :--- | :--- |
 | `Discover/` | Chỉ tài liệu tổng kết này |
 | `Discover/Frameworks/` | Khung, tiêu chí, quy tắc, đề bài thử: Niche-Criteria, Demand-Criteria, Failure-Traps, System-Thinking, YouTube-Policies-Compliance, Validation-Strategy, CR-22_Visual-Cost-Test |
-| `Discover/Research/` | Nghiên cứu và phân tích: Market-and-Genres, Competitors-and-Cold-Start, Strategy-Original-vs-Churn-and-Burn, Growth-Signals, Platforms-and-Monetization, AI-Tools-Benchmark, Niche-Screening, Candidate-Comparison, Niche-Red-Team |
+| `Discover/Research/` | Nghiên cứu và phân tích: Market-and-Genres, Competitors-and-Cold-Start, Strategy-Original-vs-Churn-and-Burn, Growth-Signals, Platforms-and-Monetization, Data-Quality-Review, AI-Tools-Benchmark, Niche-Screening, Candidate-Comparison, Niche-Red-Team |
 | `Docs/Niches/` | Hồ sơ từng ngách và video ([Sổ ngách](../../../Niches/README.md)) |
 
 ## 3. Sổ phát hiện (DS)
