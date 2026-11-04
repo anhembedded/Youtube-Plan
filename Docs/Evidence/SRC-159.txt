@@ -1,0 +1,363 @@
+SRC-159: YouTube Help, "Manage your channel branding", https://support.google.com/youtube/answer/10456525?hl=en , fetched 2026-11-04 (page text).
+
+
+Manage your channel branding - Computer - YouTube Help
+Skip to main content
+YouTube Help
+Sign in
+Google Help
+Help Center
+Fix a problem
+Watch videos
+Manage your account & settings
+Supervised experiences on YouTube
+YouTube Premium
+Create & grow your channel
+Monetize your content
+Policy, safety, & copyright
+Community
+YouTube
+Privacy Policy
+YouTube Terms of Service
+Submit feedback
+Send feedback on...
+This help content & information
+General Help Center experience
+Close
+Next
+Help Center
+Community
+Creator Tips
+YouTube
+Fix a problem
+Troubleshoot problems playing videos
+Troubleshoot account issues
+Fix upload problems
+Get help with the YouTube Partner Program
+Learn about recent updates on YouTube
+Get help with YouTube
+Watch videos
+Find videos to watch
+Change video settings
+Watch videos on different devices
+Comment, subscribe, & connect with creators
+Save or share videos & playlists
+Troubleshoot problems playing videos
+Purchase & manage movies, TV shows & products on YouTube
+Manage your account & settings
+Sign up and manage your account
+Manage account settings
+Manage privacy settings
+Manage ad settings
+Manage accessibility settings
+Troubleshoot account issues
+YouTube updates
+Supervised experiences on YouTube
+Supervised accounts for kids
+Supervised accounts for teens
+YouTube Premium
+Join YouTube Premium
+YouTube Premium benefits
+Manage your Premium membership
+Manage Premium billing & payments
+Fix YouTube Premium issues
+Create & grow your channel
+Upload videos
+Edit videos & video settings
+Create Shorts
+Edit videos with YouTube Create
+Customize & manage your channel
+Analyze performance with analytics
+Translate videos, subtitles, & captions
+Manage your posts & comments
+Live stream on YouTube
+YouTube Creator Community
+Become a podcast creator on YouTube
+Creator and Studio App updates
+Monetize your content
+YouTube Partner Program
+Make money on YouTube
+Get paid
+Understand ads and related policies
+Get help with the YouTube Partner Program
+YouTube for Content Managers
+Policy, safety, & copyright
+YouTube policies
+Reporting and enforcement
+Privacy and safety center
+Copyright and rights management
+Customize & manage your channel
+Manage your channel branding
+Manage your channel branding
+Brand your YouTube channel's identity by updating your profile picture, channel banner, and video watermark.
+Change your profile picture
+Change your profile picture in YouTube Studio. Your profile picture is the image shown to viewers on your channel, videos, and publicly attributable actions across YouTube.
+Sign in to 
+YouTube Studio
+.
+From the left menu, select 
+Customization 
+Profile
+.
+Click 
+CHANGE
+ and select an illustration or an image from your computer. Change the preset colors and crop of the illustration or the size of your uploaded image, then click 
+DONE
+.
+Click 
+PUBLISH
+. It may take a few minutes for your profile picture to update across YouTube.
+Crop your photo with assistive technology or keyboard
+Crop your photo from a corner
+Navigate to select the corner of your photo.
+Use the arrow keys to crop the photo.
+Move the entire crop square
+Navigate to select the entire crop square.
+Use the arrow keys to change the position of the crop square.
+Profile picture guidelines
+Your profile picture must follow our 
+Community Guidelines
+ and meet the following criteria:
+JPG, GIF, BMP, or PNG file (no animated GIFs)
+Image size should not exceed 15 MB.
+Image that renders at 98 X 98 px.
+Change your banner image
+YouTube Creators
+Your banner image shows as a background at the top of your YouTube page.
+Sign in to 
+YouTube Studio
+ .
+From the left menu, select 
+Customization 
+Profile
+.
+Click 
+CHANGE
+ and select an image. To make changes, select a preview and change the crop, then click 
+DONE
+.
+Click 
+PUBLISH
+.
+Note:
+ The same banner image is used across computer, mobile, and TV displays, but it shows differently depending on your device.
+Official Artist Channels
+Your banner image is only used on the computer and mobile devices. To update that banner, follow the YouTube Creator instructions above.
+To update the banner you have on TV and on YouTube Music:
+Sign in to 
+YouTube Studio
+.
+From the left menu, select 
+Profile
+.
+Click 
+ next to the profile photo and select an image. To make changes to an image,
+Select 
+Preview
+ and edit the image.
+Click 
+DONE
+.
+Click 
+SAVE
+ at the top right of the page.
+Banner image guidelines
+Follow these recommendations for your banner to render properly:
+Minimum dimension for upload: 2048 x 1152 px with an aspect ratio of 16:9.
+At the minimum dimension, the safe area for text and logos: 1235 x 338 px.
+Recommended dimension (especially for TV): 2560 x 1440 px.
+Images should accommodate the entire screen for larger devices but will get cropped on certain views and devices.
+Do not include any additional file embellishments (e.g. shadows, borders, and frames).
+File size: 6 MB or smaller.
+How to resize images
+You can use your computer's image editor or an online image resizer to resize the images. For example, you can use Preview on an Apple computer or 
+Microsoft Photos
+ on Windows.
+Add your video watermark
+You can add a video watermark to your video to promote your channel’s branding.
+Sign in to 
+YouTube Studio
+.
+From the left menu, select 
+Customization 
+Profile
+.
+Select your display time:
+End of video:
+ The video watermark will show for the last 15 seconds of the video.
+Custom start time:
+ The video watermark will begin showing at a time you choose.
+Entire video:
+ The video watermark will show throughout the entire video.
+Click 
+CHANGE
+ and select an image. Change the size of your image, then click 
+DONE
+.
+Click 
+PUBLISH
+.
+Note:
+ Video watermarks aren’t available on videos set as made for kids. If you previously added a video watermark, but your video is now set as made for kids, viewers won’t see the watermark.
+Video watermark guidelines
+Your video watermark must meet the following criteria:
+Minimum 150x150 pixels.
+Square image less than 1 MB in size.
+Availability
+The channel watermark is available in landscape view on computers and mobile devices (not clickable on mobile). Channel watermarks do not show on custom 
+YouTube chromeless players
+ or Adobe Flash.
+Video watermark metrics
+You can get metrics in the 
+Subscription source
+ report in YouTube Analytic.
+Get 
+channel banner and profile picture tips
+ for creators.
+Watch how to manage your channel branding
+Watch the following video from the YouTube Creators channel on how to update your profile picture, channel banner, and video watermark.
+Customize Your Channel Branding & Layout: Add a Profile Picture, Banner, Trailer, Sections, & more!
+Subscribe to the 
+YouTube Creators channel
+ for the latest news, updates, and tips.
+Was this helpful?
+How can we improve it?
+Yes
+No
+Submit
+Computer
+Android phone & tablet
+iPhone & iPad
+More
+Need more help?
+Try these next steps:
+ Post to the help community 
+ Get answers from community members 
+true
+Customize & manage your channel
+1 of 6
+Channel customization
+2 of 6
+Customize your YouTube channel layout
+3 of 6
+Manage your channel branding
+4 of 6
+Manage your YouTube channel’s profile
+5 of 6
+Custom URL overview
+6 of 6
+Understand your YouTube channel's URLs
+ ©2026 Google 
+Privacy Policy
+YouTube Terms of Service
+ Language 
+Afrikaans‎
+azərbaycan‎
+bosanski‎
+català‎
+dansk‎
+Deutsch‎
+eesti‎
+English (United Kingdom)‎
+español‎
+español (Latinoamérica)‎
+euskara‎
+Filipino‎
+français‎
+français (Canada)‎
+Gaeilge‎
+galego‎
+hrvatski‎
+Indonesia‎
+isiZulu‎
+italiano‎
+Kiswahili‎
+latviešu‎
+lietuvių‎
+magyar‎
+Malti‎
+Melayu‎
+Nederlands‎
+norsk‎
+o‘zbek‎
+polski‎
+português‎
+português (Brasil)‎
+română‎
+shqip‎
+slovenčina‎
+slovenščina‎
+suomi‎
+svenska‎
+Tiếng Việt‎
+Türkçe‎
+íslenska‎
+čeština‎
+Ελληνικά‎
+беларуская‎
+български‎
+кыргызча‎
+македонски‎
+монгол‎
+русский‎
+српски‎
+українська‎
+қазақ тілі‎
+հայերեն‎
+‏
+עברית
+‏
+اردو
+‏
+العربية
+‏
+فارسی
+नेपाली‎
+मराठी‎
+हिन्दी‎
+অসমীয়া‎
+বাংলা‎
+ਪੰਜਾਬੀ‎
+ગુજરાતી‎
+ଓଡ଼ିଆ‎
+தமிழ்‎
+తెలుగు‎
+ಕನ್ನಡ‎
+മലയാളം‎
+සිංහල‎
+ไทย‎
+ລາວ‎
+မြန်မာ‎
+ქართული‎
+አማርኛ‎
+ខ្មែរ‎
+中文（简体）‎
+中文（繁體）‎
+中文（香港）‎
+日本語‎
+한국어‎
+English‎
+Enable Dark Mode
+Send feedback on...
+This help content & information
+General Help Center experience
+Search
+Clear search
+Close search
+Google apps
+Main menu
+909538206998011960
+true
+Search Help Center
+false
+true
+true
+true
+true
+true
+59
+false
+false
+false
+false
+false

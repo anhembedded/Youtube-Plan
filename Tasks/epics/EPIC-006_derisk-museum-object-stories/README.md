@@ -34,6 +34,7 @@
 | [EPIC-006E](incomplete/EPIC-006E_s4-publish-read.md) | S-4: đăng lên ba nền tảng; sau e.g. 7 ngày ghi KPI-1 đến KPI-4 và các biến gây nhiễu | EPIC-006D | 🔴 | 🔵 Planned |
 | [EPIC-006F](incomplete/EPIC-006F_gate3-verdict.md) | Gate 3 của AMN-8: kết luận A10, A11 (A12 chỉ có tín hiệu, kết luận ở loạt thử); cập nhật R-14 đến R-18 và mọi mã dựa trên chúng; kiểm tra độc lập; owner duyệt | EPIC-006A đến E | 🟡 | 🔵 Planned |
 | [EPIC-006G](completed/EPIC-006G_channel-name-discover.md) | Discover tên kênh cho loạt thử; đề xuất cho owner | None | 🟢 | ✅ Done |
+| [EPIC-006H](completed/EPIC-006H_channel-art-discover.md) | Discover hình của kênh; bản nháp và đề xuất cho owner | EPIC-006G | 🟢 | ✅ Done |
 
 ## 4. Phase exit criteria
 | Phase | Required outcome | Evidence required to close |

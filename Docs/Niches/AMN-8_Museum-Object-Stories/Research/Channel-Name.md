@@ -5,7 +5,7 @@
 | Version | 0.1 (2026-11-04) |
 | Status | Đề xuất; chờ owner chọn (C7: tạo tài khoản, tên công khai) |
 | Task | [EPIC-006G](../../../../Tasks/epics/EPIC-006_derisk-museum-object-stories/completed/EPIC-006G_channel-name-discover.md) |
-| Next step | Owner chọn tên; trợ lý ghi decision record; owner tạo ba tài khoản (EPIC-006C) |
+| Next step | Owner chọn tên; trợ lý ghi decision record; owner tạo ba tài khoản (EPIC-006C) với hình ở [Discover hình kênh](Channel-Art.md) |
 
 ## At a glance
 | | |

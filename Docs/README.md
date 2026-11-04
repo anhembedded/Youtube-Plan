@@ -16,6 +16,7 @@ Trang theo dõi cho owner (tự sinh từ các sổ): [Docs/Status.md](Status.md
 | Việc | Phương án | Khuyến nghị | Hỏi ngày |
 | :--- | :--- | :--- | :--- |
 | Tên kênh và cách dùng tài khoản cho loạt thử của AMN-8 ([Discover tên kênh](Niches/AMN-8_Museum-Object-Stories/Research/Channel-Name.md)) | Objects of Asia; Read the Object; tên khác. Tài khoản riêng cho ngách hoặc chung | Objects of Asia, tài khoản riêng cho ngách | 2026-11-04 |
+| Ảnh đại diện và ảnh bìa của kênh ([Discover hình kênh](Niches/AMN-8_Museum-Object-Stories/Research/Channel-Art.md), có bản nháp) | A chữ OA; B tượng gấu thời Hán; C bình Goryeo | B, dùng chung ba nền tảng; ảnh bìa nháp | 2026-11-04 |
 
 Đã trả lời ngày 2026-11-04: PRO-002 điểm 4, Q-016, đường kiếm tiền (giữ tới Plan), AMN-5 và AMN-7 ([D-016](Decisions/D-016_owner-queue-follow-recommendations.md)).
 
@@ -54,6 +55,7 @@ Trang theo dõi cho owner (tự sinh từ các sổ): [Docs/Status.md](Status.md
 | [Discover AMN-8 hiện vật bảo tàng](Niches/AMN-8_Museum-Object-Stories/Research/Discover.md) | 2 Discover (AMN-8, EPIC-004) | 1.4 Gate 2 đã duyệt (2026-11-04) |
 | [S-1 AMN-8: danh sách 20 hiện vật](Niches/AMN-8_Museum-Object-Stories/Research/S1_object-shortlist.md) | 3 De-risk (AMN-8, EPIC-006A) | Done (2026-11-04): A11 Holds |
 | [Discover tên kênh AMN-8](Niches/AMN-8_Museum-Object-Stories/Research/Channel-Name.md) | 3 De-risk (AMN-8, EPIC-006G) | 0.1: chờ owner chọn |
+| [Discover hình kênh AMN-8](Niches/AMN-8_Museum-Object-Stories/Research/Channel-Art.md) | 3 De-risk (AMN-8, EPIC-006H) | 0.1: bản nháp, chờ owner chọn |
 | [Brief video thử 01 AMN-8](Niches/AMN-8_Museum-Object-Stories/Videos/dong-duong-planetary-deity-2026/Pilot-Brief.md) | 3 De-risk (AMN-8, EPIC-006B) | 0.3 Draft |
 | [S-2 AMN-8: dữ kiện và kịch bản video thử 01](Niches/AMN-8_Museum-Object-Stories/Videos/dong-duong-planetary-deity-2026/S2_facts-and-script.md) | 3 De-risk (AMN-8, EPIC-006B) | 0.4: owner duyệt (D-018) |
 | [Kết quả video thử 01 AMN-8](Niches/AMN-8_Museum-Object-Stories/Videos/dong-duong-planetary-deity-2026/Results.md) | 3 De-risk (AMN-8, EPIC-006D, E) | Draft: chờ số đo của owner |
@@ -330,6 +332,8 @@ Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. R
 | SRC-156 | YouTube Help, "Learn about YouTube handles" — https://support.google.com/youtube/answer/11585688 : handle 3 đến 30 ký tự; chữ, số, gạch dưới, gạch nối, dấu chấm, không ở đầu hoặc cuối | Chính sách nền tảng | Kiểm tra 2026-11-04; [bản lưu](Evidence/SRC-156.txt) |
 | SRC-157 | Handle còn trống ở YouTube và TikTok cho 8 tên kênh ứng viên (cách đo và giới hạn trong bản lưu) | Số đo của trợ lý | Đo 2026-11-04; [bản lưu](Evidence/SRC-157.txt) |
 | SRC-158 | Owner trong chat: *"Dựng bằng adobe-premiere-pro, tui có sẵn. Tên kênh thì làm 1 discover rùi cho tôi dề xuất"* | The owner | 2026-11-04 |
+| SRC-159 | YouTube Help, "Manage your channel branding" — https://support.google.com/youtube/answer/10456525 : ảnh đại diện hiển thị 98×98, tối đa 15 MB; ảnh bìa khuyến nghị 2560×1440, vùng an toàn 1235×338, tối đa 6 MB | Chính sách nền tảng | Kiểm tra 2026-11-04; [bản lưu](Evidence/SRC-159.txt) |
+| SRC-160 | Owner trong chat: *"thế có cái hình của kênh thì sao, discover luôn đi"* | The owner | 2026-11-04 |
 | SRC-74 | Podcastor, "How to Start a True Crime YouTube Channel" — https://podcastor.ai/blog/how-to-start-a-true-crime-youtube-channel | Hướng dẫn của công ty bán công cụ (Assumption) | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-74.txt); nguồn an toàn hơn và cảnh báo AP, Reuters |
 
 ## 8. Case studies (Hồ sơ tình huống thực chiến)
