@@ -11,6 +11,8 @@ Nguồn: [Docs/README.md §1a](README.md#1a-waiting-for-the-owner).
 
 ## 2. Khoảng cách tới video thử đầu tiên
 Chưa có video thử nào được đăng.
+- Epic De-risk trên bảng: [EPIC-006](../Tasks/epics/EPIC-006_derisk-museum-object-stories/README.md) (🟡 Mới mở)
+- Việc chờ owner: 1 (§1).
 
 ## 3. Ngách
 Nguồn: [Sổ ngách](Niches/README.md).
@@ -21,9 +23,9 @@ Nguồn: [Sổ ngách](Niches/README.md).
 | [AMN-2_Dark-Asian-Investigative](Niches/AMN-2_Dark-Asian-Investigative/Niche.md) | Hồ sơ vụ án và điều tra ở châu Á | Chưa có epic riêng | Ứng viên dự phòng; bài thử T-B ở đây, chưa dựng; tài liệu riêng: [Crime-Niche-Visual-Sourcing](Niches/AMN-2_Dark-Asian-Investigative/Research/Crime-Niche-Visual-Sourcing.md) |
 | [AMN-4_Chinese-History-Retold](Niches/AMN-4_Chinese-History-Retold/Niche.md) | Lịch sử Trung Quốc kể lại (chính sử, chương chưa có tiếng Anh) | [EPIC-002](../Tasks/epics/EPIC-002_discover-chinese-history/README.md) | Discover tạm dừng; số đo cho thấy ngách đông |
 | [AMN-5_Vietnamese-Legends-for-Sleep](Niches/AMN-5_Vietnamese-Legends-for-Sleep/Niche.md) | Truyền thuyết và truyện cổ Việt Nam kể cho người lớn nghe trước khi ngủ | [EPIC-003](../Tasks/epics/EPIC-003_discover-vietnamese-legends-sleep/README.md) | Tạm dừng (giới hạn hai ngách, PRO-002) |
-| [AMN-6_Asia-Through-Old-Travelogues](Niches/AMN-6_Asia-Through-Old-Travelogues/Niche.md) | Việt Nam và Trung Hoa qua du ký cổ | Chưa tạo | Chờ (ứng viên 2, làm sau AMN-5) |
-| [AMN-7_Vietnam-War-for-Sleep](Niches/AMN-7_Vietnam-War-for-Sleep/Niche.md) | Chiến tranh Việt Nam kể chậm để nghe trước khi ngủ | Chưa tạo | Mới sàng lọc; chờ owner quyết có làm Discover kỹ |
-| [AMN-8_Museum-Object-Stories](Niches/AMN-8_Museum-Object-Stories/Niche.md) | Câu chuyện một hiện vật bảo tàng (N2) | [EPIC-004](../Tasks/epics/EPIC-004_discover-museum-object-stories/README.md) | **Ứng viên làm video thử** ([D-013](Decisions/D-013_pilot-candidates-n2-and-tp7.md)); Gate 2 đã duyệt (2026-11-04); vào De-risk trước (D-017) |
+| [AMN-6_Asia-Through-Old-Travelogues](Niches/AMN-6_Asia-Through-Old-Travelogues/Niche.md) | Việt Nam và Trung Hoa qua du ký cổ | Chưa tạo | Tạm dừng (giới hạn hai ngách; AMN-5 cũng tạm dừng, D-016) |
+| [AMN-7_Vietnam-War-for-Sleep](Niches/AMN-7_Vietnam-War-for-Sleep/Niche.md) | Chiến tranh Việt Nam kể chậm để nghe trước khi ngủ | Chưa tạo | Tạm dừng (D-016) |
+| [AMN-8_Museum-Object-Stories](Niches/AMN-8_Museum-Object-Stories/Niche.md) | Câu chuyện một hiện vật bảo tàng (N2) | [EPIC-004](../Tasks/epics/EPIC-004_discover-museum-object-stories/README.md), [EPIC-006](../Tasks/epics/EPIC-006_derisk-museum-object-stories/README.md) | **Ứng viên làm video thử** ([D-013](Decisions/D-013_pilot-candidates-n2-and-tp7.md)); Gate 2 đã duyệt (2026-11-04); vào De-risk trước (D-017) |
 | [AMN-9_Jobs-Before-and-After-AI](Niches/AMN-9_Jobs-Before-and-After-AI/Niche.md) | Nghề trước và sau AI (TP-7) | Chưa tạo | **Ứng viên làm video thử** ([D-013](Decisions/D-013_pilot-candidates-n2-and-tp7.md)); Discover sau khi AMN-8 xong De-risk (D-017) |
 | (chưa có thư mục) | AMN-3 Oriental Rules Horror, Zhihu Drama, MN-1, MN-2, MN-3 | — | Đã chấm thấp hơn hoặc bị bác ở [Discover §2.6](Project-Management/Initiation-phase/Discover/Discover.md) |
 | (chưa có thư mục) | Ngách dự phòng kiểu "án Châu Á" (DS-14) | — | Chưa đủ bằng chứng; xem DS-14 trong Discover |
@@ -37,11 +39,10 @@ Nguồn: [Approach §7](Project-Management/Initiation-phase/Approach.md#7-risk-r
 | R-5 | Nếu ngôn ngữ và tệp khán giả mục tiêu có RPM quá thấp, channel bật kiếm tiền xong nhưng thu nhập không đáng kể (P1). | 🟠 High |
 | R-6 | Nếu chính sách của YouTube về nội dung AI thay đổi hoặc video dùng hình AI trông như thật bị phạt do không gắn nhãn *Altered/Synthetic Content* đúng quy định (Clarify C5 d, SRC-6), channel đang hoạt động có thể bị tắt kiếm tiền đột ngột. | 🔥 Very high |
 | R-7 | Nếu channel mới không đạt được ngưỡng điều kiện YPP mới từ 2027-02-01 (8.000 watch hours trong 365 ngày hoặc 20M Shorts views trong 90 ngày; Clarify C5 a), tiêu chí AC1 thất bại. | 🟠 High |
-| R-11 | Nếu một nền tảng đổi danh sách nước hoặc điều kiện kiếm tiền (C8), hoặc YouTube đổi ngưỡng (C5 a), giai đoạn 2 có thể chậm hoặc phải đổi nơi kiếm tiền. | Medium |
+| R-8 | Nếu công cụ dịch/LLM làm sai lệch hoặc tự bịa (hallucinate) dữ kiện, con số, tên riêng hoặc thuật ngữ của câu chuyện, video sẽ mất uy tín với khán giả. | 🟠 High |
 | R-13 | Nếu kênh chỉ sống bằng Shorts, từ 2027-02-01 tháng nào dưới 10 triệu lượt xem Shorts trong 90 ngày thì không được chia doanh thu Shorts, dù đã vào Partner Program (SRC-139). | High |
 | R-12 | Nếu tín hiệu của video ngắn không chuyển thành sub và lượt xem đủ để đạt ngưỡng YouTube (A9), một ngách "qua kiểm chứng" vẫn có thể không ra tiền. | High |
 | R-14 | (AMN-8) Nếu kịch bản kể lại thẻ mô tả của bảo tàng trên ảnh tĩnh, video bị coi là đọc lại tài liệu hoặc trình chiếu ảnh và không kiếm tiền được (Clarify C5 b, SRC-5). | High |
-| R-16 | (AMN-8) Nếu mọi video dùng một khuôn, người xem nhờn và phân phối giảm (PSY-2). | Medium |
 | R-17 | (mọi ngách) Nếu video bị YouTube coi là nội dung tái sử dụng hoặc rập khuôn (C5 b, c; SRC-5), kênh không được bật hoặc bị tắt kiếm tiền. | 🔥 Very high |
 | R-18 | (mọi ngách) Nếu giờ làm một video vượt nhịp đăng của loạt thử trong 14 giờ/tuần (C3), quy trình không lặp lại được (AC3). | 🟠 High |
 
@@ -60,8 +61,9 @@ Nguồn: [Bảng công việc](../Tasks/README.md).
 
 | Id | Epic | Trạng thái | Tiếp theo |
 | :--- | :--- | :--- | :--- |
-| [EPIC-001](../Tasks/epics/EPIC-001_project-start/README.md) | Khởi động dự án: Gates 1 đến 4 | ⏸️ Gate 1 duyệt lại (Clarify 2.x); Gate 2 và 3 nay tính theo từng ngách; De-risk của AMN-1 dừng (D-011) | Gate 4 (Plan) sau De-risk của AMN-8, AMN-9 |
+| [EPIC-001](../Tasks/epics/EPIC-001_project-start/README.md) | Khởi động dự án: Gates 1 đến 4 | ⏸️ Gate 1 duyệt lại (Clarify 2.x); Gate 2 và 3 nay tính theo từng ngách; De-risk của AMN-1 dừng (D-011) | Gate 4 (Plan) sau De-risk của AMN-8 (trước) và AMN-9 (sau), D-017 |
 | [EPIC-002](../Tasks/epics/EPIC-002_discover-chinese-history/README.md) | Discover ngách Lịch sử Trung Quốc kể lại (AMN-4) | ⏸️ Tạm dừng: số đo cho thấy ngách đông | Chờ quyết định của owner |
 | [EPIC-003](../Tasks/epics/EPIC-003_discover-vietnamese-legends-sleep/README.md) | Discover ngách Truyền thuyết và truyện cổ Việt Nam để nghe trước khi ngủ (AMN-5) | ⏸️ Tạm dừng: giới hạn hai ngách cùng làm (PRO-002), ưu tiên AMN-8, AMN-9 (D-013) | Owner quyết có mở lại không |
-| [EPIC-004](../Tasks/epics/EPIC-004_discover-museum-object-stories/README.md) | Discover ngách Câu chuyện một hiện vật bảo tàng (AMN-8) | ✅ Discover xong; Gate 2 đã duyệt (2026-11-04) | De-risk cùng AMN-9 (epic riêng, sau Discover AMN-9) |
+| [EPIC-004](../Tasks/epics/EPIC-004_discover-museum-object-stories/README.md) | Discover ngách Câu chuyện một hiện vật bảo tàng (AMN-8) | ✅ Discover xong; Gate 2 đã duyệt (2026-11-04) | De-risk ở EPIC-006 (D-017) |
 | [EPIC-005](../Tasks/epics/EPIC-005_project-operating-system/README.md) | Hệ vận hành dự án (PRO-002) | 🟡 R0 đến R4 xong | R5 chạy thử trên Discover AMN-9, sau De-risk AMN-8 (D-017) |
+| [EPIC-006](../Tasks/epics/EPIC-006_derisk-museum-object-stories/README.md) | De-risk AMN-8: video thử đầu tiên | 🟡 Mới mở | EPIC-006A: danh sách 20 hiện vật; owner: Q-009 và tài khoản |

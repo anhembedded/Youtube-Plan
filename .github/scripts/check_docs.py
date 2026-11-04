@@ -169,7 +169,9 @@ def check_status_page():
     """Docs/Status.md is generated from the registers and must be current (PRO-002 layer 5)."""
     import subprocess
     script = os.path.join(ROOT, ".github/scripts/status_page.py")
-    if os.path.exists(script) and subprocess.run([sys.executable, script, "--check"]).returncode != 0:
+    if not os.path.exists(script):
+        fail(".github/scripts/status_page.py", "missing; Docs/Status.md cannot be checked")
+    elif subprocess.run([sys.executable, script, "--check"]).returncode != 0:
         fail("Docs/Status.md", "stale; run python3 .github/scripts/status_page.py")
 
 

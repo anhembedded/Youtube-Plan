@@ -24,7 +24,7 @@ Các chỉ số của [PRO-002 §2](../../proposal/PRO-002.md), đo ở EPIC-005
 | [EPIC-005C](completed/EPIC-005C_r2-strategy-status.md) | R2: trang chiến lược và trang trạng thái cho owner | EPIC-005B | 🟡 | ✅ Done (2026-11-04) |
 | [EPIC-005D](completed/EPIC-005D_r3-enforcement.md) | R3: cưỡng chế: cách kiểm độc lập; luật mới của bộ kiểm tra (chờ owner, PRO-002 điểm 4) | EPIC-005B | 🟡 | ✅ Done (2026-11-04) |
 | [EPIC-005E](completed/EPIC-005E_r4-consolidation.md) | R4: gộp và bỏ quy tắc, quy trình, mẫu theo PRO-002 §4.2; số dòng quy tắc không tăng | EPIC-005B | 🟡 | ✅ Done (2026-11-04) |
-| [EPIC-005F](incomplete/EPIC-005F_r5-pilot-amn9.md) | R5: chạy thử hệ mới trên Discover mỏng của AMN-9; đo các chỉ số của PRO-002 §2 | EPIC-005C, D, E | 🔴 | ✅ Done (2026-11-04) |
+| [EPIC-005F](incomplete/EPIC-005F_r5-pilot-amn9.md) | R5: chạy thử hệ mới trên Discover mỏng của AMN-9; đo các chỉ số của PRO-002 §2 | EPIC-005C, D, E | 🔴 | 🔵 Planned (sau De-risk AMN-8, D-017) |
 
 ## 4. Phase exit criteria
 | Phase | Required outcome | Evidence required to close |

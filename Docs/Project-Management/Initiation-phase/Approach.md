@@ -6,7 +6,7 @@
 | Method | Quy trình 6 gates: Clarify, Discover, De-risk, Plan, Implement, Validate. Dữ liệu thực tế đi trước cam kết; thực hiện 1 pilot video trước khi sản xuất hàng loạt. |
 | Where we are | Gate 1 duyệt lại (Clarify 2.x, D-012). Gate 2 và 3 tính theo từng ngách: AMN-8 qua Gate 2 (2026-11-04); AMN-9 chưa làm Discover. Chưa có video thử nào. |
 | Biggest risk | R-17: video của bất kỳ ngách nào bị coi là nội dung tái sử dụng hoặc rập khuôn nên không kiếm tiền được; với AMN-8 là R-14. R-13: Shorts chỉ chia tiền khi giữ 10 triệu lượt xem mỗi 90 ngày. |
-| Next | Discover mỏng của AMN-9; sau đó De-risk AMN-8 và AMN-9 cùng điều kiện ([Chiến lược kiểm chứng §1a](Discover/Frameworks/Validation-Strategy.md)). |
+| Next | De-risk của AMN-8 trước ([D-017](../../Decisions/D-017_amn8-derisk-first-amn9-later.md)); sau đó Discover mỏng của AMN-9. |
 
 | Trường | Giá trị |
 | :--- | :--- |
@@ -96,4 +96,4 @@ Mức độ ưu tiên (Priority) = Impact × Uncertainty. Mọi rủi ro đượ
 - **R-9:** giữ danh sách L-1 đến L-5 và quy tắc không đổ lỗi cá nhân ([System Thinking §3.4](Discover/Frameworks/System-Thinking.md)); chỉ nêu tên người mà nguồn chính thức đã nêu; không mô tả bạo lực chi tiết.
 - **R-10:** đếm kho nguồn và độ phủ tiếng Anh trước khi cam kết ngách (CR-23, CR-24 trong [Niche-Red-Team §4](Discover/Research/Niche-Red-Team.md)); đo chi phí hình mỗi vụ (CR-22).
 
-**Next:** Discover mỏng của AMN-9, rồi De-risk AMN-8 và AMN-9 cùng điều kiện; owner duyệt từng gate của từng ngách.
+**Next:** De-risk của AMN-8 (D-017), rồi Discover mỏng của AMN-9; owner duyệt từng gate của từng ngách.

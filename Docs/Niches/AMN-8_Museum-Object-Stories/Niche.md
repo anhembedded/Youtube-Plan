@@ -3,7 +3,7 @@
 | Trường | Giá trị |
 | :--- | :--- |
 | Phiên bản | 1.0 (2026-11-04): Discover xong (EPIC-004) |
-| Trạng thái | Ứng viên làm video thử ([D-013](../../Decisions/D-013_pilot-candidates-n2-and-tp7.md)); **Gate 2 đã duyệt** (2026-11-04); vào De-risk cùng AMN-9; ảnh CC0 cho phép (D-014); chưa chọn ngách |
+| Trạng thái | Ứng viên làm video thử ([D-013](../../Decisions/D-013_pilot-candidates-n2-and-tp7.md)); **Gate 2 đã duyệt** (2026-11-04); vào De-risk trước, AMN-9 làm sau ([D-017](../../Decisions/D-017_amn8-derisk-first-amn9-later.md)); ảnh CC0 cho phép (D-014); chưa chọn ngách |
 | Nối với | Clarify G1; [Sàng lọc §2.7](../../Project-Management/Initiation-phase/Discover/Research/Niche-Screening-2026-11.md) (N2); [So sánh ứng viên](../../Project-Management/Initiation-phase/Discover/Research/Candidate-Comparison-2026-11.md); epic Discover: [EPIC-004](../../../Tasks/epics/EPIC-004_discover-museum-object-stories/README.md) |
 
 ## At a glance
@@ -14,7 +14,7 @@
 | Chưa đạt hoặc chưa biết | Nhu cầu tiếng Anh cho hiện vật châu Á: video ngắn hiện có ít lượt xem; lợi thế của owner chỉ ở mạch Việt Nam; RPM; giờ làm mỗi video. Từ 2027-02-01 Shorts chỉ chia tiền ở tháng có 10 triệu lượt xem trong 90 ngày (SRC-139) |
 | Rủi ro chính | Kể lại thẻ mô tả bảo tàng trên ảnh tĩnh là nội dung không kiếm tiền được theo YouTube (SRC-5); cách tránh ở [Discover §4.4](Research/Discover.md) |
 | Cần owner | Duyệt Gate 2: đưa AMN-8 vào De-risk không, với góc nào; duyệt dùng ảnh bảo tàng CC0 (tư liệu bên thứ ba) |
-| Tiếp theo | Discover AMN-9; sau đó De-risk hai ngách cùng điều kiện ([Chiến lược kiểm chứng §1a](../../Project-Management/Initiation-phase/Discover/Frameworks/Validation-Strategy.md)) |
+| Tiếp theo | De-risk của AMN-8: video thử đầu tiên ([EPIC-006](../../../Tasks/epics/EPIC-006_derisk-museum-object-stories/README.md)); Q-009 trước khi đăng |
 
 Chi tiết, số đo và nguồn ở [Discover của EPIC-004](Research/Discover.md); các mục dưới chỉ tóm tắt.
 

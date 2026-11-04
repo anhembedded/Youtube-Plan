@@ -40,7 +40,7 @@ Muốn nhanh thì làm gọn việc bên trong một gate, không bỏ qua gate.
 | Đơn vị | Một loạt thử là một ngách, một định dạng, e.g. 20 video trong 6 đến 8 tuần |
 | Video | Dọc, 1 đến 3 phút (TikTok chỉ tính video trên 1 phút cho chương trình trả tiền, SRC-113), kịch bản nguyên bản (C1) |
 | Đăng ở | Cùng một file lên TikTok, YouTube Shorts, Facebook Reels. File xuất thẳng từ phần mềm dựng, không tải lại từ nền tảng khác: không có watermark hay logo nền tảng (SRC-121, SRC-122). Hình AI trông như thật phải khai báo (SRC-6, SRC-120, SRC-123) |
-| Ghi lại | Mỗi video một dòng số liệu theo §4, ở `Videos/<topic>-<year>/Results.md` của ngách, kèm các biến có thể gây nhiễu: ngày và giờ đăng, tuổi tài khoản, thứ tự trong loạt, có lời kêu gọi follow không |
+| Ghi lại | Mỗi video một dòng số liệu theo §4, ở `Videos/<topic>-<year>/Results.md` của ngách (dòng đầu `**Status:** Draft` hoặc `**Status:** Published`; trang trạng thái đếm video đã đăng theo dòng này), kèm các biến có thể gây nhiễu: ngày và giờ đăng, tuổi tài khoản, thứ tự trong loạt, có lời kêu gọi follow không |
 | So hai ứng viên | Chạy cùng khoảng thời gian, cùng nhịp đăng, cùng cách viết câu mở; dùng tài khoản riêng hay chung: `TODO → De-risk phase` |
 | Chỉ đổi một thứ | Trong một loạt chỉ đổi một biến (câu mở, chủ đề trong ngách, độ dài) để biết cái gì gây ra kết quả |
 

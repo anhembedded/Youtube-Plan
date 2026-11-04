@@ -3,9 +3,9 @@
 | Field | Value |
 | :--- | :--- |
 | Version | 1.3 (2026-11-04): chuyển từ thư mục epic sang thư mục ngách; thêm đối chiếu Clarify (§8) và rủi ro R-14 đến R-16 (§8a) · 1.2 (2026-11-04): thêm DA-2 đến DA-5 và DA-10 (§4.7 đến §4.11), chấm lại, đề xuất Gate 2 · 1.1 (2026-11-04): đối chiếu với mười mảng bằng chứng DA-1 đến DA-10 (Niche-Criteria §4); thiếu DA-2 đến DA-5, chấm lại các ô chúng nuôi; Gate 2 treo · 1.0: A đến F |
-| Status | **Gate 2 đã duyệt** (owner, 2026-11-04): vào De-risk với góc SL-02, cùng điều kiện với AMN-9; ảnh CC0 cho phép (D-014) |
+| Status | **Gate 2 đã duyệt** (owner, 2026-11-04): vào De-risk với góc SL-02; vào De-risk trước AMN-9 ([D-017](../../../Decisions/D-017_amn8-derisk-first-amn9-later.md)); ảnh CC0 cho phép (D-014) |
 | Inputs | [Sàng lọc §2.7](../../../Project-Management/Initiation-phase/Discover/Research/Niche-Screening-2026-11.md) (N2); [Niche.md](../Niche.md); [Niche-Criteria](../../../Project-Management/Initiation-phase/Discover/Frameworks/Niche-Criteria.md); số đo 2026-11-04 |
-| Next step | De-risk cùng AMN-9, sau khi Discover của AMN-9 xong |
+| Next step | De-risk ([EPIC-006](../../../../Tasks/epics/EPIC-006_derisk-museum-object-stories/README.md)) |
 
 **Câu hỏi nghiên cứu:** *Kể câu chuyện của một hiện vật bảo tàng trong video dọc 1 đến 3 phút, có chỗ đứng không, khi biết nguồn ảnh và giấy phép, đối thủ, chính sách và chi phí?*
 
@@ -254,7 +254,7 @@ Xếp theo Impact × Uncertainty ([Approach §5](../../../Project-Management/Ini
 
 ## 7. Conclusion and Gate 2
 - **Kết luận:** AMN-8 qua mọi cổng (lớp 0). Nhu cầu có cơ chế tâm lý có nguồn (CR-30 ✅). Điểm yếu: chỗ trống và lợi thế của owner chỉ mạnh ở mạch Việt Nam (CR-31, CR-33 🟡), câu mở và độ bền của video ngắn chưa đo (CR-43, CR-39 🟡), doanh thu chưa có nguồn (CR-38 ❔). Rủi ro xã hội mới: nguồn gốc hiện vật; rủi ro chính sách: kể lại thẻ mô tả (§4.4).
-- **Đề xuất cho owner (Gate 2):** đưa AMN-8 vào De-risk với góc SL-02 (hiện vật châu Á, có mạch Việt Nam và Đông Nam Á), quy tắc kiểm nguồn gốc từng hiện vật, và vào De-risk cùng lúc với AMN-9 sau khi Discover của AMN-9 xong.
+- **Đề xuất cho owner (Gate 2):** đưa AMN-8 vào De-risk với góc SL-02 (hiện vật châu Á, có mạch Việt Nam và Đông Nam Á), quy tắc kiểm nguồn gốc từng hiện vật, (bản đề xuất ban đầu: vào De-risk cùng lúc với AMN-9 sau khi Discover của AMN-9 xong. Owner sau đó đổi thứ tự: AMN-8 trước, D-017).
 - **Cần owner xem riêng (cả dự án):** điều kiện Shorts 10 triệu lượt xem mỗi 90 ngày (DS-8) làm phần "tiền từ YouTube Shorts" của D-012 khó hơn lúc quyết định. Chiến lược kiểm chứng bằng video ngắn không đổi; đường kiếm tiền (Shorts hay video dài) là quyết định của owner.
 - **Mâu thuẫn với Clarify cần owner quyết (§8):** C1 cấm dùng lại hình ảnh của nguồn, trong khi ảnh CC0 của hiện vật là hình chính của ngách này.
 - **Owner đã duyệt (2026-11-04):** Gate 2 của AMN-8 với góc SL-02; ảnh CC0 cho phép (D-014).

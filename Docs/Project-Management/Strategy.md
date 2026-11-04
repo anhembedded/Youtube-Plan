@@ -6,15 +6,15 @@
 | | |
 | :--- | :--- |
 | Hướng hiện tại | Kiểm chứng ngách bằng video ngắn trên nhiều nền tảng; tiền từ YouTube; video dài sau khi có tiền ([D-012](../Decisions/D-012_validate-niche-with-short-video-first.md)) |
-| Đang làm | AMN-8 (hiện vật bảo tàng): qua Gate 2, vào De-risk trước. AMN-9 (nghề trước và sau AI): Discover sau khi AMN-8 xong De-risk ([D-017](../Decisions/D-017_amn8-derisk-first-amn9-later.md)) |
+| Đang làm | Xem [Trạng thái §3](../Status.md#3-ngách) (tự sinh từ Sổ ngách) |
 | Đường kiếm tiền | Giữ O1, AC1; chọn Shorts hay video dài ở Plan khi có số đo (R-13, [D-016](../Decisions/D-016_owner-queue-follow-recommendations.md)) |
 | Mọi lần đổi hướng | Theo checklist ở §4, ghi một dòng ở §3 |
 
 ## 1. Danh mục ngách
 Nguồn duy nhất: [Sổ ngách](../Niches/README.md) (thư mục, epic, trạng thái từng ngách). Quy tắc của danh mục:
-- **Tối đa hai ngách** cùng ở Discover hoặc De-risk ([D-015](../Decisions/D-015_operating-system-thin-discover-independent-review.md)).
+- **Tối đa hai ngách** cùng ở Discover hoặc De-risk ([PRO-002](../../Tasks/proposal/PRO-002.md) tầng 1, chấp thuận ở D-015).
 - **Gate tính theo từng ngách** ([Approach §5](Initiation-phase/Approach.md#5-gates-and-exit-criteria)).
-- **Tiêu chí bỏ một ngách:** sau hai loạt thử mà người xem vẫn không theo dõi (KPI-3), hoặc một giả định rủi ro nhất ra False mà không đổi góc được ([Chiến lược kiểm chứng §5](Initiation-phase/Discover/Frameworks/Validation-Strategy.md)).
+- **Tiêu chí bỏ một ngách:** sau hai loạt thử mà người xem vẫn không theo dõi (KPI-3, [Chiến lược kiểm chứng §5](Initiation-phase/Discover/Frameworks/Validation-Strategy.md)), hoặc một giả định rủi ro nhất ra False mà không đổi góc được ([Approach §5](Initiation-phase/Approach.md#5-gates-and-exit-criteria)).
 
 ## 2. Đường kiếm tiền
 | Mốc | Nội dung | Nguồn |
@@ -27,10 +27,13 @@ Nguồn duy nhất: [Sổ ngách](../Niches/README.md) (thư mục, epic, trạn
 | Ngày | Đổi hướng | Quyết định |
 | :--- | :--- | :--- |
 | 2026-11-02 | Chọn AMN-1 (sinh tồn) | [D-002](../Decisions/D-002_select-amn1-extreme-survival-niche.md) |
+| 2026-11-03 | Mở lại chọn ngách vì chi phí hình mỗi video | [D-010](../Decisions/D-010_reopen-niche-choice-on-visual-cost.md) |
+| 2026-11-03 | Tạm dừng AMN-4 (lịch sử Trung Quốc): số đo cho thấy ngách đông | Không có quyết định riêng (EPIC-002); `TODO` ghi quyết định nếu mở lại |
 | 2026-11-03 | Bỏ AMN-1, chọn ngách lại | [D-011](../Decisions/D-011_drop-amn1-and-reopen-niche-selection.md) |
 | 2026-11-04 | Video ngắn trước, tiền từ YouTube, video dài sau | [D-012](../Decisions/D-012_validate-niche-with-short-video-first.md) |
 | 2026-11-04 | Hai ứng viên video thử: N2 (AMN-8), TP-7 (AMN-9) | [D-013](../Decisions/D-013_pilot-candidates-n2-and-tp7.md) |
 | 2026-11-04 | Hệ vận hành mới; Discover mỏng | [D-015](../Decisions/D-015_operating-system-thin-discover-independent-review.md) |
+| 2026-11-04 | Giữ O1, AC1 tới Plan; AMN-5, AMN-7 tạm dừng | [D-016](../Decisions/D-016_owner-queue-follow-recommendations.md) |
 | 2026-11-04 | AMN-8 vào De-risk trước, AMN-9 sau | [D-017](../Decisions/D-017_amn8-derisk-first-amn9-later.md) |
 
 ## 4. Checklist đổi hướng

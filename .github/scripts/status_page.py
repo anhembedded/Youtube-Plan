@@ -39,7 +39,7 @@ def rows(block):
             if out:
                 break
             continue
-        cells = [c.strip() for c in line.strip().strip("|").split("|")]
+        cells = [c.strip() for c in re.split(r"(?<!\\)\|", line.strip().strip("|"))]
         if set("".join(cells)) <= set(":- "):
             continue
         out.append(cells)
@@ -69,7 +69,7 @@ def generate():
     niche_rows = [[relink(c, NICHES) for c in r] for r in rows(section(niches, "## Các ngách"))]
     risks = []
     for r in rows(section(approach, "## 7. Risk register", r"\n### ")):
-        if len(r) >= 5 and r[-1].startswith("Open") and re.search(r"Very high|High", r[2]):
+        if len(r) >= 5 and "Closed" not in r[-1] and re.search(r"Very high|High", r[2].split("(")[0]):
             risks.append([r[0], relink(r[1], APPROACH), r[2].split("(")[0].strip()])
     questions = []
     for r in rows(section(index, "## 5. Open-question register")):
@@ -78,9 +78,13 @@ def generate():
     epics = [[relink(c, BOARD) for c in r] for r in rows(section(board, "## Epics"))]
     published = 0
     for f in glob.glob(os.path.join(ROOT, "Docs/Niches/*/Videos/*/Results.md")):
-        if re.search(r"Đã đăng|Published", open(f, encoding="utf-8").read()):
+        if re.search(r"^\*\*Status:\*\* Published\b", open(f, encoding="utf-8").read(), re.M):
             published += 1
     first = "Chưa có video thử nào được đăng." if published == 0 else f"{published} video thử đã đăng."
+    derisk = [r for r in epics if "De-risk" in r[1]]
+    steps = [f"- Epic De-risk trên bảng: " + ("; ".join(f"{r[0]} ({r[2]})" for r in derisk) if derisk else "chưa mở.")]
+    steps.append(f"- Việc chờ owner: {len(queue)} (§1).")
+    first = first + "\n" + "\n".join(steps)
     return "\n".join([
         "# Trạng thái dự án",
         "",

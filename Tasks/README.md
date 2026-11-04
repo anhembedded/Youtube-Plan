@@ -15,11 +15,12 @@ Quy định tổ chức công việc (cấu trúc thư mục, quy tắc đặt I
 
 | Id | Epic | Status | Next |
 | :--- | :--- | :--- | :--- |
-| [EPIC-001](epics/EPIC-001_project-start/README.md) | Khởi động dự án: Gates 1 đến 4 | ⏸️ Gate 1 duyệt lại (Clarify 2.x); Gate 2 và 3 nay tính theo từng ngách; De-risk của AMN-1 dừng (D-011) | Gate 4 (Plan) sau De-risk của AMN-8, AMN-9 |
+| [EPIC-001](epics/EPIC-001_project-start/README.md) | Khởi động dự án: Gates 1 đến 4 | ⏸️ Gate 1 duyệt lại (Clarify 2.x); Gate 2 và 3 nay tính theo từng ngách; De-risk của AMN-1 dừng (D-011) | Gate 4 (Plan) sau De-risk của AMN-8 (trước) và AMN-9 (sau), D-017 |
 | [EPIC-002](epics/EPIC-002_discover-chinese-history/README.md) | Discover ngách Lịch sử Trung Quốc kể lại (AMN-4) | ⏸️ Tạm dừng: số đo cho thấy ngách đông | Chờ quyết định của owner |
 | [EPIC-003](epics/EPIC-003_discover-vietnamese-legends-sleep/README.md) | Discover ngách Truyền thuyết và truyện cổ Việt Nam để nghe trước khi ngủ (AMN-5) | ⏸️ Tạm dừng: giới hạn hai ngách cùng làm (PRO-002), ưu tiên AMN-8, AMN-9 (D-013) | Owner quyết có mở lại không |
-| [EPIC-004](epics/EPIC-004_discover-museum-object-stories/README.md) | Discover ngách Câu chuyện một hiện vật bảo tàng (AMN-8) | ✅ Discover xong; Gate 2 đã duyệt (2026-11-04) | De-risk cùng AMN-9 (epic riêng, sau Discover AMN-9) |
+| [EPIC-004](epics/EPIC-004_discover-museum-object-stories/README.md) | Discover ngách Câu chuyện một hiện vật bảo tàng (AMN-8) | ✅ Discover xong; Gate 2 đã duyệt (2026-11-04) | De-risk ở EPIC-006 (D-017) |
 | [EPIC-005](epics/EPIC-005_project-operating-system/README.md) | Hệ vận hành dự án (PRO-002) | 🟡 R0 đến R4 xong | R5 chạy thử trên Discover AMN-9, sau De-risk AMN-8 (D-017) |
+| [EPIC-006](epics/EPIC-006_derisk-museum-object-stories/README.md) | De-risk AMN-8: video thử đầu tiên | 🟡 Mới mở | EPIC-006A: danh sách 20 hiện vật; owner: Q-009 và tài khoản |
 
 ## Standalone tasks
 

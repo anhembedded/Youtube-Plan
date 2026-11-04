@@ -13,7 +13,7 @@
 | Đạt | CR-42 và CR-43 (nhận định); chủ đề chung "AI thay đổi việc làm" có nhu cầu nhưng đông, dạng "một nghề, ba thời kỳ" còn ít video (Fact, SRC-112; tìm kiếm chỉ là tín hiệu) |
 | Chưa biết | Nguồn có kiểm chứng cho từng nghề (CR-23, CR-41); hình cho ba thời kỳ (CR-35, CR-34); nhịp 3 video mỗi tuần (CR-44); đối thủ video ngắn; nội dung về AI có cũ nhanh không (CR-39) |
 | Cần owner | Duyệt nguồn hình hoặc công cụ tạo hình trước video thử |
-| Tiếp theo | Discover sâu (đủ §1 đến §8, epic Discover riêng); owner duyệt Gate 2 của ngách; chỉ sau đó mới De-risk (video thử) theo [Chiến lược kiểm chứng §1a](../../Project-Management/Initiation-phase/Discover/Frameworks/Validation-Strategy.md) |
+| Tiếp theo | Discover mỏng ([D-015](../../Decisions/D-015_operating-system-thin-discover-independent-review.md)), làm sau De-risk của AMN-8 ([D-017](../../Decisions/D-017_amn8-derisk-first-amn9-later.md)); owner duyệt Gate 2 của ngách; chỉ sau đó mới De-risk (video thử) theo [Chiến lược kiểm chứng §1a](../../Project-Management/Initiation-phase/Discover/Frameworks/Validation-Strategy.md) |
 
 ## 1. Định vị và tâm lý học khán giả
 `TODO → Discover phase`
@@ -32,4 +32,4 @@ Hiện có ở [So sánh ứng viên](../../Project-Management/Initiation-phase/
 ## 8. Đối chiếu Clarify và chính sách
 `TODO → Discover phase`
 ## 9. Kết luận và bước tiếp
-Discover sâu, owner duyệt Gate 2, rồi De-risk (D-013).
+Discover mỏng (D-015) sau De-risk của AMN-8 (D-017), owner duyệt Gate 2, rồi De-risk.

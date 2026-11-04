@@ -10,7 +10,7 @@ Trang theo dõi cho owner (tự sinh từ các sổ): [Docs/Status.md](Status.md
 | Waiting for the owner | Bảng [§1a](#1a-waiting-for-the-owner) |
 | Done | PRO-001 (2026-10-29); solo owner (2026-11-02); Clarify duyệt lại 2.x (D-012, 2026-11-04); Gate 2 của AMN-8 (2026-11-04); PRO-002 chấp thuận (D-015). Lịch sử AMN-1 (Gate 2 ngày 2026-11-02, bỏ ngày 2026-11-03): mục §3 |
 | Biggest risk | R-17: video bị coi là nội dung tái sử dụng hoặc rập khuôn (mọi ngách; AMN-8 là R-14); R-13: Shorts chỉ chia tiền khi giữ 10 triệu lượt xem mỗi 90 ngày ([Approach §7](Project-Management/Initiation-phase/Approach.md#7-risk-register)) |
-| Next | (1) EPIC-005: R4 (gộp quy tắc), R5 sau; (2) De-risk của AMN-8: video thử đầu tiên (D-017); (3) Discover mỏng của AMN-9 sau khi AMN-8 xong De-risk |
+| Next | (1) De-risk của AMN-8 ([EPIC-006](../Tasks/epics/EPIC-006_derisk-museum-object-stories/README.md), D-017): danh sách hiện vật và kịch bản video thử; Q-009 trước khi đăng; (2) Discover mỏng của AMN-9 (EPIC-005 R5) sau De-risk của AMN-8 |
 
 ### 1a. Waiting for the owner
 | Việc | Phương án | Khuyến nghị | Hỏi ngày |
@@ -111,7 +111,7 @@ Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nh�
 | D-010 | Mở lại bước chọn ngách ở phạm vi hẹp: thêm tiêu chí chi phí hình ảnh mỗi video (mức C, owner đề xuất) — [chi tiết](Decisions/D-010_reopen-niche-choice-on-visual-cost.md) | Gate 2, D-002 | Accepted | 2026-11-03 |
 | D-011 | Bỏ AMN-1; chọn ngách mới theo quy trình (mức C, owner quyết) — [chi tiết](Decisions/D-011_drop-amn1-and-reopen-niche-selection.md) | G1, G5, Gate 2 | Accepted | 2026-11-03 |
 | D-012 | Kiểm chứng ngách bằng video ngắn trên nhiều nền tảng trước; kiếm tiền ở YouTube; video dài làm sau khi có tiền (mức C, owner quyết) — [chi tiết](Decisions/D-012_validate-niche-with-short-video-first.md) | P5, O1, O5, G3, G6, G8, AC6 | Accepted | 2026-11-04 |
-| D-013 | Làm video thử cho hai ứng viên N2 (AMN-8) và TP-7 (AMN-9); chưa chốt ngách (mức C, owner quyết) — [chi tiết](Decisions/D-013_pilot-candidates-n2-and-tp7.md) | G1, O5 | Accepted | 2026-11-04 |
+| D-013 | Làm video thử cho hai ứng viên N2 (AMN-8) và TP-7 (AMN-9); chưa chốt ngách (mức C, owner quyết) — [chi tiết](Decisions/D-013_pilot-candidates-n2-and-tp7.md) | G1, O5 | Accepted; thứ tự thay bởi D-017, độ dày Discover thay bởi D-015 | 2026-11-04 |
 | D-014 | Ảnh hiện vật CC0 hoặc miền công cộng của bảo tàng được dùng làm hình (ngoại lệ C1; mức C, owner quyết) — [chi tiết](Decisions/D-014_allow-cc0-museum-images.md) | C1, C7, AMN-8 | Accepted | 2026-11-04 |
 | D-015 | Hệ vận hành 5 tầng (PRO-002); Discover ngách mức mỏng; kiểm độc lập bằng phiên trợ lý mới (mức C, owner quyết) — [chi tiết](Decisions/D-015_operating-system-thin-discover-independent-review.md) | Approach §5 (Gate 2 đến 4), O5, AC6, G9 | Accepted | 2026-11-04 |
 | D-016 | Owner chọn theo khuyến nghị của hàng chờ: bộ kiểm tra mở rộng, giả định của ngách nằm ở tài liệu ngách, Q-016 (a), giữ O1 và AC1 tới Plan, AMN-5 và AMN-7 tạm dừng — [chi tiết](Decisions/D-016_owner-queue-follow-recommendations.md) | Q-016, R-13, O1, AC1, C3, C7 | Accepted | 2026-11-04 |

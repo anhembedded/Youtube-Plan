@@ -1,0 +1,56 @@
+# EPIC-006 — Tracking
+
+- **Epic:** [README](README.md)
+- **Status:** 🟡 In progress
+- **Target completion:** e.g. 2 tuần (time-box ở README); không có deadline dự án ([Clarify §5.1](../../../Docs/Project-Management/Initiation-phase/Clarify/Clarify.md), C4)
+- **Renders:** GitHub Markdown, VS Code Mermaid preview, or mermaid.live.
+
+---
+
+## 1. Schedule (Gantt)
+
+```mermaid
+gantt
+    title EPIC-006 - De-risk hien vat bao tang
+    dateFormat  YYYY-MM-DD
+    axisFormat  %d/%m
+
+    section De-risk
+    EPIC-006A S-1 danh sách hiện vật     :a, 2026-11-05, 1d
+    EPIC-006B S-2 kịch bản video thử     :b, after a, 2d
+    EPIC-006C Owner Q-009 và tài khoản   :c, 2026-11-05, 3d
+    EPIC-006D S-3 dựng và đo giờ         :d, after b, 2d
+    EPIC-006E S-4 đăng và đọc số liệu    :e, after d, 7d
+    EPIC-006F Kết luận Gate 3            :f, after e, 1d
+    Owner duyet Gate 3 AMN-8             :milestone, m1, after f, 0d
+```
+
+---
+
+## 2. Task matrix
+
+| Id | Task | Branch / PR | Risk | Status | Target / Merged |
+| :--- | :--- | :--- | :-: | :--- | :--- |
+| [EPIC-006A](incomplete/EPIC-006A_s1-object-shortlist.md) | S-1 | `main` | 🔴 | 🔵 Planned | — |
+| [EPIC-006B](incomplete/EPIC-006B_s2-pilot-script.md) | S-2 | `main` | 🔴 | 🔵 Planned | — |
+| [EPIC-006C](incomplete/EPIC-006C_owner-limits-accounts.md) | Owner | `main` | 🟡 | 🔵 Planned | — |
+| [EPIC-006D](incomplete/EPIC-006D_s3-produce-measure.md) | S-3 | `main` | 🔴 | 🔵 Planned | — |
+| [EPIC-006E](incomplete/EPIC-006E_s4-publish-read.md) | S-4 | `main` | 🔴 | 🔵 Planned | — |
+| [EPIC-006F](incomplete/EPIC-006F_gate3-verdict.md) | Gate 3 của AMN-8 | `main` | 🟡 | 🔵 Planned | — |
+
+---
+
+## 3. Log
+
+| Date | Item | Event and outcome |
+| :--- | :--- | :--- |
+| 2026-11-04 | Scaffold | Epic tạo theo D-017; 6 task con. |
+
+---
+
+## 4. Blockers and dependencies
+
+| Blocker or dependency | Tasks affected | Resolution / owner | Status |
+| :--- | :--- | :--- | :--- |
+| Q-009: giới hạn của owner | EPIC-006E | The owner | 🟡 Open |
+| Tài khoản ba nền tảng | EPIC-006E | The owner | 🟡 Open |
