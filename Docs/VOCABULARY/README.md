@@ -12,6 +12,9 @@ Mỗi thuật ngữ có một cách viết (tiếng Anh) và một ngữ nghĩa 
 | **Cold Start** | Giai đoạn khởi động kênh từ số 0 (tháng 1–3) khi thuật toán YouTube chưa xác định được tệp khán giả mục tiêu, lượt view thường flatline (<100 view/video). |
 | **Niche** | Ngách nội dung chuyên biệt mà channel xuất bản (ví dụ: Zhihu drama, Kỳ án có thật), nhắm đến một tệp khán giả nhất định. |
 | **Long video** | Video dài từ 8 đến 15+ phút xuất bản trên feed chính của channel, phục vụ tích luỹ watch hours và chèn mid-roll ads. |
+| **Loạt thử (test batch)** | Một loạt video ngắn của một ngách, cùng định dạng (e.g. 20 video trong 6–8 tuần), đăng trên nhiều nền tảng để kiểm chứng ngách bằng KPI-1 đến KPI-8. Dùng chung cho mọi ngách ([Chiến lược kiểm chứng](../Project-Management/Initiation-phase/Discover/Frameworks/Validation-Strategy.md), D-012). |
+| **Giai đoạn 1 / Giai đoạn 2** | Giai đoạn 1: kiểm chứng một ngách bằng loạt thử (Clarify O5, AC6). Giai đoạn 2: kênh YouTube đạt ngưỡng kiếm tiền (O1, AC1). Video dài, podcast làm sau giai đoạn 2. |
+| **Đăng chéo (cross-post)** | Đăng cùng một video tự làm lên nhiều nền tảng. Khác re-up, là đăng lại video của người khác. |
 | **Shorts** | Định dạng video ngắn dọc (<60 giây) của YouTube, dùng làm phễu kéo sub và nhận diện thương hiệu. |
 | **AI voice / TTS** | Giọng đọc thuyết minh tự động được tạo bởi các công cụ Text-to-Speech (ElevenLabs, Edge-TTS, CapCut TTS). |
 | **Hook** | Phần mở đầu 15–30 giây đầu tiên của video, tạo mâu thuẫn hoặc điểm cao trào để giữ chân người xem không lướt qua. |

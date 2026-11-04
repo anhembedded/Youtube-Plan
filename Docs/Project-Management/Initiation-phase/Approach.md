@@ -50,6 +50,8 @@ Một gate chỉ được coi là hoàn thành (passed) khi thỏa mãn Exit Cri
 Mọi status report đều phải mở đầu bằng kết luận (Lead with the conclusion). Sau đó trình bày vị trí hiện tại (Gate và step), các yếu tố đang chặn gate tiếp theo (blockers) và ai có thẩm quyền xử lý, những việc đã hoàn thành, các rủi ro mới xuất hiện hoặc thay đổi, và bước hành động kế tiếp.
 
 ## 7. Risk register
+> Cập nhật 2026-11-04: [D-012](../../Decisions/D-012_validate-niche-with-short-video-first.md) đổi hướng sang kiểm chứng ngách bằng video ngắn trước. R-1 đến R-10 viết cho AMN-1 (đã bỏ, D-011); nội dung chung của chúng (chính sách, bản quyền, giờ làm, chi phí) vẫn áp dụng và sẽ viết lại khi chọn ngách mới. Cách các gate chứa loạt thử: `TODO → Plan phase`.
+
 Mức độ ưu tiên (Priority) = Impact × Uncertainty. Mọi rủi ro được coi là Assumption cho đến khi có kết quả từ spike hoặc số liệu đo đạc thực tế để đóng lại. (Cập nhật ngày 2026-11-02 sau khi chốt quyết định [D-002](../../Decisions/D-002_select-amn1-extreme-survival-niche.md) lựa chọn ngách **AMN-1: Extreme Survival & Uncharted Disasters**).
 
 | ID | Phát biểu rủi ro (Risk statement) | Priority | Response | Status |
@@ -64,6 +66,8 @@ Mức độ ưu tiên (Priority) = Impact × Uncertainty. Mọi rủi ro đượ
 | R-8 | Nếu công cụ dịch/LLM làm sai lệch hoặc tự bịa (hallucinate) các thông số kỹ thuật, tọa độ địa lý, độ cao, nhiệt độ, tên địa danh tiếng Trung hoặc thuật ngữ y khoa/sinh tồn (*Hypothermia, Paradoxical Undressing, Trimix*), video tài liệu sẽ mất uy tín nghiêm trọng với khán giả Âu Mỹ. | 🟠 High (Impact: High, Uncertainty: Medium) | Mitigate | **Đã xảy ra trên giấy** (2026-11-02, De-risk S-1 §6): bảng dữ kiện LLM mâu thuẫn với nguồn; biện pháp mới: mọi dữ kiện sự vụ cần nguồn có link do người đối chiếu |
 | R-9 | Nếu video nêu tên nạn nhân hay nghi phạm thật và kể lại bi kịch theo cách khai thác (kịch hóa, chi tiết gây sốc, quy lỗi cho cá nhân), channel gây hại cho người thật và có thể mất kiếm tiền hoặc bị khiếu nại. | 🟠 High (Impact: High, Uncertainty: Medium — [System Thinking §3.4](Discover/Frameworks/System-Thinking.md): vùng xám G-1 đến G-7, bẫy TR-12 đến TR-22) | Mitigate | Open |
 | R-10 | Nếu số vụ có nguồn chính thức đọc được và còn khoảng trống tiếng Anh quá ít (hoặc làm hình mỗi vụ quá tốn), kho nguyên liệu cạn trước video số 50 và quy trình không lặp lại được (AC3). | 🔥 Very high (Impact: High, Uncertainty: High — chưa ai đếm số vụ; [Niche-Red-Team](Discover/Research/Niche-Red-Team.md), CR-23, CR-24) | Mitigate | Open |
+| R-11 | Nếu một nền tảng đổi danh sách nước hoặc điều kiện kiếm tiền (C8), hoặc YouTube đổi ngưỡng (C5 a), giai đoạn 2 có thể chậm hoặc phải đổi nơi kiếm tiền. | Medium (Impact: High, Uncertainty: Low — đã có trang chính thức ngày 2026-11-04, SRC-113, SRC-114) | Kiểm lại trang chính thức trước mỗi gate; không dựa vào nền tảng chưa xác nhận cho Việt Nam | Open |
+| R-12 | Nếu tín hiệu của video ngắn không chuyển thành sub và lượt xem đủ để đạt ngưỡng YouTube (A9), một ngách "qua kiểm chứng" vẫn có thể không ra tiền. | High (Impact: High, Uncertainty: High — chưa có số đo) | Theo dõi KPI-8 trong mỗi loạt thử ([Chiến lược kiểm chứng](Discover/Frameworks/Validation-Strategy.md)); owner xem lại sau loạt đầu | Open |
 
 ### Chi tiết kế hoạch hành động xử lý rủi ro (Action plans):
 - **R-1:** Discover (`EPIC-001B4`) thiết lập quy chuẩn biên tập AMN-1 (tổng hợp 2–3 nguồn, kết hợp bản đồ địa hình 3D + sơ đồ mặt cắt + nhịp dựng kịch tính để tạo giá trị gia tăng rõ rệt theo SRC-5); De-risk kiểm tra pilot video đối chiếu C5 b và c (A1).

@@ -3,16 +3,16 @@
 ## 1. Status
 | Mục | Nội dung |
 | :--- | :--- |
-| Where we are | Gate 1 & 2 đã pass; Gate 3 (De-risk v0.6) đang thực hiện — owner duyệt vụ Bạch Ngân 22/5/2021 (D-005); S-1 v3 đã có bảng dữ kiện có nguồn; **chưa spike nào có vật chứng thật** |
-| Blocking | Không có |
+| Where we are | Clarify 2.0 viết lại theo [D-012](Decisions/D-012_validate-niche-with-short-video-first.md) (kiểm chứng ngách bằng video ngắn trước, tiền từ YouTube, video dài sau), chờ owner duyệt lại Gate 1; Discover mở lại chọn ngách (D-011); De-risk của AMN-1 tạm dừng |
+| Blocking | Owner duyệt Clarify 2.0 ([§7](Project-Management/Initiation-phase/Clarify/Clarify.md#7-approval)); owner chọn ngách (G1) |
 | Done | Quy trình làm việc được chấp thuận ([PRO-001](../Tasks/proposal/PRO-001.md), 2026-10-29); Chuyển đổi sang solo owner project (2026-11-02); Gate 1 Charter được owner phê duyệt (2026-11-02); Xác nhận tiêu chí Q-011; Chốt quyết định [D-002](Decisions/D-002_select-amn1-extreme-survival-niche.md) chọn ngách **AMN-1** (2026-11-02); Gate 2 được phê duyệt (2026-11-02); Bản nháp Spikes S-1 đến S-3 (bảng dữ kiện, kịch bản, preset và prompt) — chưa có vật chứng thật; C3 = 14 giờ/tuần (2026-11-02) |
 | Biggest risk | R-1: Bị từ chối bật kiếm tiền do vi phạm Reused Content / Inauthentic Content ([Approach §7](Project-Management/Initiation-phase/Approach.md#7-risk-register)) |
-| Next | (0) **Lập pilot brief và đối chiếu S-2 (EPIC-001C5, Q-015)**; (1) Owner đã miễn đối chiếu bản gốc (SRC-45), S-1 v3 giữ Sourced Draft; (2) kiểm tra trùng lặp với các video đã có (S-1 v3 §4); (3) duyệt kịch bản S-2 v2 và thiết kế S-3 v2 (đã viết, Blueprint Ready); (4) owner tạo file thật và bấm giờ (EPIC-001C). Chi tiền cho công cụ cần owner duyệt và chốt C2 (Q-002) |
+| Next | (1) Owner duyệt Clarify 2.0; (2) thêm tiêu chí video ngắn vào Niche-Criteria và chấm lại ứng viên; (3) đọc chính sách AI và nguyên bản của TikTok, Meta (G8); (4) De-risk: video thử đầu tiên theo [Chiến lược kiểm chứng](Project-Management/Initiation-phase/Discover/Frameworks/Validation-Strategy.md) |
 
 ## 2. Document map
 | Tài liệu | Giai đoạn | Trạng thái |
 | :--- | :--- | :--- |
-| [Clarify](Project-Management/Initiation-phase/Clarify/Clarify.md) | 1 Clarify | 1.4 Approved |
+| [Clarify](Project-Management/Initiation-phase/Clarify/Clarify.md) | 1 Clarify | 2.0 Chờ owner duyệt lại (D-012) |
 | [Approach](Project-Management/Initiation-phase/Approach.md) | 1 Clarify | 0.6 Baseline |
 | [Stakeholders](Project-Management/Stakeholders.md) | 1 Clarify | Draft |
 | [Vocabulary](VOCABULARY/README.md) | All | Draft |
@@ -72,6 +72,7 @@
 | 2026-11-03 | Duyệt danh sách kiểm tra bài học L-1 đến L-5 cho AC5 ([System Thinking §3.4](Project-Management/Initiation-phase/Discover/Frameworks/System-Thinking.md)); chưa cần sửa đoạn kết của S-2 | The owner | *"duyệt L-1 đến L-5, chưa cần sửa đoạn kết"* (chat, 2026-11-03) |
 | 2026-11-03 | Duyệt Pilot brief v0.1 (Gate 3, EPIC-001C5) | The owner | *"duyệt brief"* (chat, 2026-11-03) |
 | 2026-11-03 | Bỏ ngách AMN-1, chọn ngách mới theo quy trình ([D-011](Decisions/D-011_drop-amn1-and-reopen-niche-selection.md)) | The owner | *"tui quyết định bỏ nó rồi"*, *"làm 1 quá trình project, chọn 1 ngách khác"* (chat, 2026-11-03) |
+| 2026-11-04 | Đổi hướng: kiểm chứng ngách bằng video ngắn trước, tiền từ YouTube, video dài sau; chiến lược dùng chung mọi ngách ([D-012](Decisions/D-012_validate-niche-with-short-video-first.md)); cho phép viết lại Clarify. Bản 2.0 chưa được duyệt | The owner | *"đây là 1 chiến lượt kiểm chứng, tổng quát, ko nên dính nó vào 1 ngách nào cả"*, *"ok, viết lại Clarify đi"* (chat, 2026-11-04) |
 
 Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nhất của owner (Clarify C7).
 
@@ -79,7 +80,7 @@ Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nh�
 | ID | Quyết định (Decision) | Phạm vi | Trạng thái | Ngày |
 | :--- | :--- | :--- | :--- | :--- |
 | D-001 | Solo project: loại bỏ partner, một owner duy nhất phê duyệt toàn bộ gate và quyết định — [chi tiết](Decisions/D-001_solo-owner.md) | Governance, C7 | Accepted | 2026-11-02 |
-| D-002 | Chọn ngách AMN-1 (Extreme Survival & Uncharted Disasters, Tiếng Anh Global Tier 1) — [chi tiết](Decisions/D-002_select-amn1-extreme-survival-niche.md) | G1, G2, G3, G5, O3, AC4 | Accepted | 2026-11-02 |
+| D-002 | Chọn ngách AMN-1 (Extreme Survival & Uncharted Disasters, Tiếng Anh Global Tier 1) — [chi tiết](Decisions/D-002_select-amn1-extreme-survival-niche.md) | G1, G2, G3, G5, O3, AC4 | Superseded: G1, G5 bởi D-011; G3 bởi D-012 | 2026-11-02 |
 | D-003 | Pilot video giữ vụ Ngao Thái dịp 1/5/2021, chỉ dùng dữ kiện có nguồn (S-1 §7) — [chi tiết](Decisions/D-003_keep-ao-tai-2021-sourced-facts.md) | Gate 3, Q-012 | Superseded by D-004 | 2026-11-02 |
 | D-004 | Không làm vụ Ngao Thái 5/2021; chọn một vụ có báo cáo điều tra chính thức cho pilot — [chi tiết](Decisions/D-004_choose-new-pilot-case.md) | Gate 3, Q-012 | Accepted | 2026-11-02 |
 | D-005 | Duyệt giải chạy 100 km Hoàng Hà Thạch Lâm (Bạch Ngân, 22/5/2021) làm đề tài pilot — [chi tiết](Decisions/D-005_approve-baiyin-race-as-pilot.md) | Gate 3, Q-013 | Accepted | 2026-11-02 |
@@ -89,6 +90,7 @@ Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nh�
 | D-009 | Hình ảnh pilot: CAM-1 và đồ họa dữ liệu tự vẽ; CAM-2, CAM-3 và ảnh AI là tùy chọn (mức B, công cụ ảnh AI cần owner duyệt) — [chi tiết](Decisions/D-009_pilot-visuals-data-graphics-first.md) | Gate 3, S-3 | Accepted | 2026-11-03 |
 | D-010 | Mở lại bước chọn ngách ở phạm vi hẹp: thêm tiêu chí chi phí hình ảnh mỗi video (mức C, owner đề xuất) — [chi tiết](Decisions/D-010_reopen-niche-choice-on-visual-cost.md) | Gate 2, D-002 | Accepted | 2026-11-03 |
 | D-011 | Bỏ AMN-1; chọn ngách mới theo quy trình (mức C, owner quyết) — [chi tiết](Decisions/D-011_drop-amn1-and-reopen-niche-selection.md) | G1, G5, Gate 2 | Accepted | 2026-11-03 |
+| D-012 | Kiểm chứng ngách bằng video ngắn trên nhiều nền tảng trước; kiếm tiền ở YouTube; video dài làm sau khi có tiền (mức C, owner quyết) — [chi tiết](Decisions/D-012_validate-niche-with-short-video-first.md) | P5, O1, O5, G3, G6, G8, AC6 | Accepted | 2026-11-04 |
 
 ## 5. Open-question register
 Câu trả lời được lấy trực tiếp từ owner trong chat ngày 2026-10-29 và 2026-11-02.
@@ -114,17 +116,19 @@ Câu trả lời được lấy trực tiếp từ owner trong chat ngày 2026-1
 Các mục từ Clarify chuyển tiếp sang từng giai đoạn: G1–G7, C5, A1, A2, A4, A5 (Discover, một số chuyển De-risk); A3 (De-risk).
 
 ## 6. Assumption log
-Nhật ký toàn bộ giả định của dự án. Chi tiết nằm trong tài liệu gốc; bảng này lưu trữ tóm tắt và trạng thái kiểm chứng. Trạng thái: Open (chưa kiểm chứng), Holds (đã kiểm chứng, có bằng chứng), False (bác bỏ; kế hoạch phải thay đổi).
+Nhật ký toàn bộ giả định của dự án. Chi tiết nằm trong tài liệu gốc; bảng này lưu trữ tóm tắt và trạng thái kiểm chứng. Trạng thái: Open (chưa kiểm chứng), Holds (đã kiểm chứng, có bằng chứng), False (bác bỏ; kế hoạch phải thay đổi), Retired (rút lại vì phạm vi đổi; giữ dòng để truy vết).
 
 | ID | Giả định tóm tắt (Assumption) | Tài liệu gốc | Cách thức kiểm chứng | Trạng thái |
 | :--- | :--- | :--- | :--- | :--- |
-| A1 | Video tài liệu sinh tồn (AMN-1) tổng hợp đa nguồn (`8264.com` + `Zhihu`), viết lại kịch bản tiếng Anh nguyên bản, kết hợp bản đồ địa hình 3D, sơ đồ mặt cắt và AI voice không bị đánh giá là đọc lại tài liệu hay nội dung template, và đủ điều kiện bật kiếm tiền | [Clarify §5.2](Project-Management/Initiation-phase/Clarify/Clarify.md#52-assumptions) | Chính sách (SRC-5) & kênh đối chứng (SRC-24); Discover (EPIC-001B4), sau đó thẩm định trên channel thật | Open |
-| A2 | Khai thác dữ kiện lịch sử/địa lý của các vụ tai nạn thám hiểm có thật (không thuộc phạm vi bảo hộ bản quyền theo SRC-8), kết hợp viết lại 100% kịch bản tiếng Anh từ 2–3 nguồn và dùng 100% visual AI/3D tự tạo (không dùng ảnh báo chí gốc) theo C1 sẽ không dẫn đến khiếu nại bản quyền | [Clarify §5.2](Project-Management/Initiation-phase/Clarify/Clarify.md#52-assumptions) | Luật bản quyền dữ kiện lịch sử (SRC-8); Discover (EPIC-001B4) thiết lập quy tắc visual, sau đó theo dõi claim thực tế | Open |
-| A3 | Một video tài liệu sinh tồn 15–20 phút (kèm 2–3 Shorts cắt từ cao trào) có thể sản xuất trọn vẹn trong quỹ thời gian hàng tuần của owner | [Clarify §5.2](Project-Management/Initiation-phase/Clarify/Clarify.md#52-assumptions) | De-risk: đo đạc số giờ sản xuất từng khâu trên pilot video AMN-1 | Open |
+| A1 | Video tài liệu sinh tồn (AMN-1) tổng hợp đa nguồn (`8264.com` + `Zhihu`), viết lại kịch bản tiếng Anh nguyên bản, kết hợp bản đồ địa hình 3D, sơ đồ mặt cắt và AI voice không bị đánh giá là đọc lại tài liệu hay nội dung template, và đủ điều kiện bật kiếm tiền | [Clarify §5.2](Project-Management/Initiation-phase/Clarify/Clarify.md#52-assumptions) | Chính sách (SRC-5) & kênh đối chứng (SRC-24); Discover (EPIC-001B4), sau đó thẩm định trên channel thật | Retired (2026-11-04): gắn với AMN-1 đã bỏ (D-011), rút khỏi Clarify 2.0 |
+| A2 | Khai thác dữ kiện lịch sử/địa lý của các vụ tai nạn thám hiểm có thật (không thuộc phạm vi bảo hộ bản quyền theo SRC-8), kết hợp viết lại 100% kịch bản tiếng Anh từ 2–3 nguồn và dùng 100% visual AI/3D tự tạo (không dùng ảnh báo chí gốc) theo C1 sẽ không dẫn đến khiếu nại bản quyền | [Clarify §5.2](Project-Management/Initiation-phase/Clarify/Clarify.md#52-assumptions) | Luật bản quyền dữ kiện lịch sử (SRC-8); Discover (EPIC-001B4) thiết lập quy tắc visual, sau đó theo dõi claim thực tế | Retired (2026-11-04): gắn với AMN-1 đã bỏ (D-011), rút khỏi Clarify 2.0 |
+| A3 | Một video tài liệu sinh tồn 15–20 phút (kèm 2–3 Shorts cắt từ cao trào) có thể sản xuất trọn vẹn trong quỹ thời gian hàng tuần của owner | [Clarify §5.2](Project-Management/Initiation-phase/Clarify/Clarify.md#52-assumptions) | De-risk: đo đạc số giờ sản xuất từng khâu trên pilot video AMN-1 | Retired (2026-11-04): gắn với AMN-1 đã bỏ (D-011), rút khỏi Clarify 2.0 |
 | A4 | Quy trình dịch thuật và trích xuất dữ kiện bằng LLM giữ được độ chính xác tuyệt đối về thông số kỹ thuật, địa danh địa lý, thuật ngữ y khoa/sinh tồn và trình tự thời gian từ hồ sơ tiếng Trung, không bị hallucination số liệu | [Clarify §5.2](Project-Management/Initiation-phase/Clarify/Clarify.md#52-assumptions) | Discover (EPIC-001B3 benchmark LLM kèm bảng Fact-Extraction), De-risk (kiểm duyệt dữ kiện pilot) | **False** (2026-11-02): bảng S-1 do LLM lập mâu thuẫn với báo chí (S-1 §6); mọi dữ kiện sự vụ phải có nguồn kèm link do người đối chiếu |
-| A5 | Channel mới ngách AMN-1 có thể đạt ngưỡng điều kiện bật kiếm tiền (từ 2027-02-01: 8.000 watch hours hoặc 20M Shorts views) nhờ thời lượng 15–20 phút/video và tỷ lệ giữ chân cao | [Clarify §5.2](Project-Management/Initiation-phase/Clarify/Clarify.md#52-assumptions) | Nắm rõ các ngưỡng (SRC-3, SRC-4) & benchmark đối thủ (SRC-24); số liệu thực tế từ pilot và tăng trưởng kênh | Open |
+| A5 | Channel mới ngách AMN-1 có thể đạt ngưỡng điều kiện bật kiếm tiền (từ 2027-02-01: 8.000 watch hours hoặc 20M Shorts views) nhờ thời lượng 15–20 phút/video và tỷ lệ giữ chân cao | [Clarify §5.2](Project-Management/Initiation-phase/Clarify/Clarify.md#52-assumptions) | Nắm rõ các ngưỡng (SRC-3, SRC-4) & benchmark đối thủ (SRC-24); số liệu thực tế từ pilot và tăng trưởng kênh | Retired (2026-11-04): gắn với AMN-1 đã bỏ (D-011), rút khỏi Clarify 2.0 |
 | A6 | Khán giả muốn rút ra bài học áp dụng được (MV-4) ngoài việc thỏa mãn tò mò, và điều này tăng thời gian xem hoặc khả năng quay lại | [Clarify §5.2](Project-Management/Initiation-phase/Clarify/Clarify.md#52-assumptions) | Đọc bình luận và biểu đồ giữ chân của video thử (SRC-56) | Open |
-| A7 | Vị trí các điểm trên tuyến suy ra từ ảnh bản đồ tuyến (SRC-53) với giả định bắc ở trên và xuất phát tại điểm gốc thôn Long Loan; sai số khoảng 2 km | [Clarify §5.2](Project-Management/Initiation-phase/Clarify/Clarify.md#52-assumptions) | Bay tới điểm trong Earth Studio và kiểm địa hình (CP2 thấp ở mép sông, CP3 cao trên sườn) và độ cao mặt đất; chi tiết ở [Clip-Spec §2](Niches/AMN-1_Extreme-Survival/Videos/baiyin-2021/Clip-Spec.md) | Open |
+| A7 | Vị trí các điểm trên tuyến suy ra từ ảnh bản đồ tuyến (SRC-53) với giả định bắc ở trên và xuất phát tại điểm gốc thôn Long Loan; sai số khoảng 2 km | [Clarify §5.2](Project-Management/Initiation-phase/Clarify/Clarify.md#52-assumptions) | Bay tới điểm trong Earth Studio và kiểm địa hình (CP2 thấp ở mép sông, CP3 cao trên sườn) và độ cao mặt đất; chi tiết ở [Clip-Spec §2](Niches/AMN-1_Extreme-Survival/Videos/baiyin-2021/Clip-Spec.md) | Retired (2026-11-04): gắn với AMN-1 đã bỏ (D-011), rút khỏi Clarify 2.0 |
+| A8 | Một video dọc tự làm đăng cùng lúc lên TikTok, YouTube Shorts và Facebook Reels không bị giảm phân phối hoặc bị coi là không nguyên bản, và mỗi nền tảng thêm không quá e.g. 15 phút công | [Clarify §5.2](Project-Management/Initiation-phase/Clarify/Clarify.md#52-assumptions) | Discover: chính sách từng nền tảng (C5 e, f); De-risk: đo trên video thử | Open |
+| A9 | Tín hiệu khán giả của video ngắn (KPI-1 đến KPI-6) dự báo được việc kênh YouTube đạt ngưỡng kiếm tiền; một video ngắn làm được trong e.g. 3 giờ | [Clarify §5.2](Project-Management/Initiation-phase/Clarify/Clarify.md#52-assumptions) | De-risk: KPI-7 của video thử; giai đoạn 1: so KPI-1 đến KPI-6 với KPI-8 | Open |
 
 ## 7. Source register
 Bản lưu của các nguồn có link (tải 2026-11-03, kèm hash) nằm ở [Evidence](Evidence/README.md); các nguồn không tải được ghi ở đó.
