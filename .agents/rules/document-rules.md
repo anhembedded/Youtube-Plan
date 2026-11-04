@@ -30,7 +30,7 @@ A reader must not need the context of the conversation to understand a document:
 | DL1 | Deliverable | Clarify §3 (or an epic charter) | Clarify → AC, Plan | Update AC and Plan |
 | G1 | Grey area | Clarify §4 (or an epic charter) | Clarify → Discover, D | Closed by a D; Discover output cites it |
 | C1 | Constraint | Clarify §5.1 (or an epic charter) | Clarify → every phase | Owner decision; re-check every item in its Affects cell |
-| A1 | Assumption | Clarify §5.2 (the guard requires it until the owner settles PRO-002 point 4; a niche's assumption is marked with the niche and detailed in its Discover); every one also has a row in the assumption log, `Docs/README.md` §6 | Any phase → S or KPI tests it → D, Plan use it | Status change (Holds, False) cites its S or measurement; update every O, AC, R, D that relies on it |
+| A1 | Assumption | Clarify §5.2 for project assumptions; a niche's own assumptions in that niche's `Research/Discover.md` (riskiest-assumption table), marked with the niche (D-016); every one also has a row in the assumption log, `Docs/README.md` §6 | Any phase → S or KPI tests it → D, Plan use it | Status change (Holds, False) cites its S or measurement; update every O, AC, R, D that relies on it |
 | AC1 | Acceptance criterion | Clarify §6.1 (or an epic charter) | Clarify → Validate | Owner decision; only tighten (Constitution invariant 7) |
 | R-1 | Risk | Approach §7 | Any phase → S, Plan | Priority change cites evidence; closing cites the S, measurement or the decision that removed it |
 | SH-1 | Stakeholder | Stakeholders | Clarify → approvals | — |

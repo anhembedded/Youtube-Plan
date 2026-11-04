@@ -3,7 +3,7 @@
 
 Enforces the rules that can be checked without judgement: links and anchors,
 IDs cited but never defined, the assumption log and the source register,
-the document map and the board, project documents free of AI-process words,
+the document map and the board, project documents free of AI-process words, the assumption backbone (epic folders hold only planning, settled assumptions and closed risks cite their evidence, no hardcoded charter-ID ranges in assistant files, niche Discover has its Clarify trace),
 and no secrets. Exit code 1 lists every finding; 0 means all checks passed.
 Rules: .agents/rules/document-rules.md; checks: .agents/skills/Project-Manager/references/framework.md §5.
 
@@ -75,8 +75,11 @@ def check_project_ids(project_files):
     clarify = read(CLARIFY) if os.path.exists(os.path.join(ROOT, CLARIFY)) else ""
     index = read(INDEX) if os.path.exists(os.path.join(ROOT, INDEX)) else ""
     approach = read(APPROACH) if os.path.exists(os.path.join(ROOT, APPROACH)) else ""
+    niche_a = set()
+    for nf in md_files("Docs/Niches/*/Research/Discover.md"):
+        niche_a |= table_ids(read(nf), r"A\d+")
     homes = {
-        "Clarify": (table_ids(clarify, r"(?:P|O|DL|G|C|A|AC)\d+"), r"(?<![\w-])((?:P|O|DL|G|C|A|AC)\d+)(?![\w-])"),
+        "Clarify": (table_ids(clarify, r"(?:P|O|DL|G|C|A|AC)\d+") | niche_a, r"(?<![\w-])((?:P|O|DL|G|C|A|AC)\d+)(?![\w-])"),
         "Approach §7": (table_ids(approach, r"R-\d+"), r"(?<![\w-])(R-\d+)(?![\w-])"),
         "the question register": (table_ids(index, r"Q-\d{3}"), r"(?<![\w-])(Q-\d{3})(?![\w-])"),
         "the decision log": (table_ids(index, r"D-\d{3}"), r"(?<![\w-])(D-\d{3})(?![\w-])"),
@@ -100,6 +103,9 @@ def check_assumption_log():
         section = re.search(r"### 5\.2 Assumptions(.*?)(?:\n## |\Z)", read(f), re.S)
         if section:
             raised |= table_ids(section.group(1), r"A\d+")
+    # A niche's own assumptions live in that niche's Discover (document rules 5).
+    for f in md_files("Docs/Niches/*/Research/Discover.md"):
+        raised |= table_ids(read(f), r"A\d+")
     for a in sorted(raised - logged):
         fail(INDEX, f"assumption {a} is missing from the assumption log (§6)")
     for a in sorted(logged - raised):
@@ -121,6 +127,42 @@ def check_maps():
         rel = os.path.relpath(pro, os.path.join(ROOT, "Tasks")).replace("\\", "/")
         if f"({rel})" not in board:
             fail(BOARD, f"board does not list {os.path.relpath(pro, ROOT).replace(chr(92), '/')}")
+
+
+def check_backbone():
+    """Cheap, reliable checks of the assumption backbone (PRO-002 R3, owner 2026-11-04)."""
+    # 1. An epic folder holds only plan and tracking.
+    for d in sorted(glob.glob(os.path.join(ROOT, "Tasks/epics/EPIC-*/*/"))):
+        name = os.path.basename(os.path.normpath(d))
+        if name not in ("incomplete", "completed", "cancelled", "images"):
+            fail(os.path.relpath(d, ROOT), "phase output folder inside an epic; outputs live under Docs/")
+    # 2. An assumption marked Holds or False cites the spike or source that settled it.
+    if os.path.exists(os.path.join(ROOT, INDEX)):
+        log = read(INDEX).split("## 6. Assumption log", 1)
+        for line in (log[1].split("\n## ", 1)[0].splitlines() if len(log) == 2 else []):
+            cells = [c.strip() for c in line.strip().strip("|").split("|")]
+            if len(cells) >= 2 and re.fullmatch(r"(?:EPIC-\d{3}\s+)?A\d+", cells[0]) and re.search(r"\b(Holds|False)\b", cells[-1]):
+                if not re.search(r"S-\d|SRC-\d", " ".join(cells[1:])):
+                    fail(INDEX, f"assumption {cells[0]} is Holds or False without the spike (S-n) or source (SRC-n) that settled it")
+    # 3. A closed risk names what closed it.
+    if os.path.exists(os.path.join(ROOT, APPROACH)):
+        for line in read(APPROACH).splitlines():
+            cells = [c.strip() for c in line.strip().strip("|").split("|")]
+            if len(cells) >= 5 and re.fullmatch(r"R-\d+", cells[0]) and cells[-1].startswith("Closed"):
+                if not re.search(r"D-\d{3}|S-\d|SRC-\d", cells[-1]):
+                    fail(APPROACH, f"{cells[0]} is Closed without the decision, spike or source that closed it")
+    # 4. Assistant files never hardcode a range of charter IDs (they go stale).
+    for f in md_files(".agents/**/*.md") + list(AGENT_FILES):
+        if not os.path.exists(os.path.join(ROOT, f)):
+            continue
+        for n, line in enumerate(INLINE_CODE.sub("", read(f)).splitlines(), 1):
+            if re.search(r"\b(?:G|O|AC|P|DL)\d+ ?[–-] ?(?:G|O|AC|P|DL)?\d+\b", line):
+                fail(f, f"line {n}: hardcoded range of charter IDs; read Clarify instead")
+    # 5. A niche Discover written in the ten-area format has its Clarify trace.
+    for f in md_files("Docs/Niches/*/Research/Discover.md"):
+        text = read(f)
+        if "DA-1" in text and "Đối chiếu Clarify" not in text:
+            fail(f, "niche Discover with evidence areas but no 'Đối chiếu Clarify' section (Niche-Criteria §5)")
 
 
 AGENT_FILES = ("CLAUDE.md", "GEMINI.md")
@@ -204,6 +246,7 @@ def main():
     check_two_layers(project)
     check_secrets(all_md)
     check_agent_paths()
+    check_backbone()
     if args.extract_mermaid:
         extract_mermaid(all_md, args.extract_mermaid)
 

@@ -233,7 +233,16 @@ Theo [Niche-Criteria §5](../../../Project-Management/Initiation-phase/Discover/
 | C8 | Tiền chỉ từ YouTube (Platforms-and-Monetization) | Đã trả lời |
 | A6 | Khán giả muốn bài học: chưa có bằng chứng riêng cho ngách | Giữ Open |
 | A8, A9 | Không có thông tin riêng của ngách | Giữ Open, đo ở De-risk |
-| A10 (mới) | Video dùng ảnh CC0 của bảo tàng với lời kể tổng hợp từ nhiều nguồn không bị coi là nội dung tái sử dụng (C5 b) | Open; kiểm ở De-risk và khi xét duyệt Partner Program |
+| A10 đến A12 (mới) | Giả định rủi ro nhất của ngách, ở §8b | Open |
+
+## 8b. Giả định rủi ro nhất (bổ sung 2026-11-04 theo điều kiện Gate 2 mới, D-015)
+Xếp theo Impact × Uncertainty ([Approach §5](../../../Project-Management/Initiation-phase/Approach.md#5-gates-and-exit-criteria)); mỗi mảng có thể giết ngách có ít nhất một giả định.
+
+| A | Giả định | Kiểm bằng |
+| :--- | :--- | :--- |
+| A10 | (Chính sách, DA-8) Video dùng ảnh CC0 của bảo tàng với lời kể tổng hợp từ nhiều nguồn không bị YouTube coi là nội dung tái sử dụng (C5 b) | Video thử: kiểm theo C5 b trước khi đăng; kết quả xét duyệt Partner Program |
+| A11 | (Nguồn và quyền, DA-6) Đủ hiện vật châu Á có ảnh CC0 hoặc miền công cộng đã đọc giấy phép từng ảnh, nguồn gốc không tranh chấp, đa dạng loại vật, cho e.g. 20 video của một loạt thử | Danh sách 20 hiện vật kèm giấy phép và nguồn gốc, lập trước video thử |
+| A12 | (Mối nối với tiền, A9) Người xem video ngắn về hiện vật châu Á theo dõi kênh đủ để kênh tiến tới ngưỡng YouTube | KPI-3 và KPI-8 của video thử và loạt thử |
 
 ## 8a. Rủi ro (ghi ở [Approach §7](../../../Project-Management/Initiation-phase/Approach.md#7-risk-register))
 | R | Rủi ro của ngách | Cách xử lý |
