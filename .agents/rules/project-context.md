@@ -17,13 +17,13 @@ State only what the owner confirmed; do not fill gaps with assumptions.
 
 ## Why the project exists
 
-- The owner wants to make money with a new YouTube channel, starting from zero.
-- Content: stories found on Chinese social media, remade with the owner's own script and an AI voice. Re-uploading or lightly editing the original videos was ruled out. The owner does not read Chinese: every story goes through translation.
-- The project ends when the channel is in the Partner Program and the workflow is written and repeatable; income growth after that is ongoing operation.
+- The owner wants to make money from content, starting from zero, and wants early proof that a niche works before investing in long-form YouTube (SRC-116, D-012).
+- Content: stories remade with the owner's own script and an AI voice; the first idea was Chinese social-media stories, and the niche is now open (D-011). Re-uploading or lightly editing the original videos was ruled out. The owner does not read Chinese: every story goes through translation.
+- Stage 1: a niche passes the validation strategy (short-video test batch, KPI-n). Stage 2: the YouTube channel is in the Partner Program and the workflow is written and repeatable. Income growth after that is ongoing operation.
 
 ## Not decided yet
 
-- Story genre, video language and target audience, format, tools: from Discover and De-risk.
+- Niche, video language and target audience, tools, validation platforms (G8) and KPI thresholds (G9): from Discover, De-risk and Plan.
 - Hours per week: 14 (C3, confirmed by the owner 2026-11-02, SRC-31). Budget per month and deadline: the owner decides, at the latest at the Plan gate (Q-002, Q-008).
 
 ## Where the owner lives

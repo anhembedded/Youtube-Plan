@@ -1,11 +1,11 @@
 # YouTube-Plan - Project Context & Agent Guidelines
 
-Welcome to the **YouTube-Plan** workspace. This repository manages the plans, decisions, research, and workflows for building and launching a new YouTube channel.
+Welcome to the **YouTube-Plan** workspace. This repository manages the plans, decisions, research, and workflows for building and launching a new content channel.
 
 ## 1. Quick Project Context
 - **Owner**: Solo project owner (`anhembedded`). Approves every gate and Tier C item alone.
-- **Goal**: Build a profitable, repeatable YouTube channel starting from zero (monetization via YouTube Partner Program).
-- **Content Direction**: Stories from Chinese social media, translated and re-scripted with original scripts and AI voice narration. No re-uploading of raw footage.
+- **Goal**: Validate a niche with short vertical videos on TikTok, YouTube Shorts and Facebook Reels, then get the YouTube channel into the Partner Program with a repeatable workflow; long-form video after the channel earns (D-012, Clarify 2.0). The owner lives in Vietnam: only YouTube is confirmed to pay (Clarify C8).
+- **Content Direction**: Stories remade with original scripts and AI voice narration; the niche is open (`Docs/Niches/README.md`). No re-uploading of anyone's footage.
 - **Workflow**: Follow the owner's framework: *Clarify -> Discover -> De-risk -> Plan -> Implement -> Validate*.
 - **Authoritative Docs**: Scope and requirements live in [Clarify](Docs/Project-Management/Initiation-phase/Clarify/Clarify.md) and [Approach](Docs/Project-Management/Initiation-phase/Approach.md).
 

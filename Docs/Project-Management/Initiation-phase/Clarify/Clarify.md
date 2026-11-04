@@ -8,12 +8,12 @@
 | Not done | Re-upload hoặc chỉnh sơ sài video của người khác; dùng VPN hay đăng ký ở nước khác để vào chương trình kiếm tiền; video dài, podcast và nguồn thu khác trước khi có tiền ở giai đoạn 2 (§4); lưu video trong repository. |
 | Limits | Remake, không copy (C1); owner duyệt mọi việc mức C (C7); quy định nền tảng (C5); owner sống ở Việt Nam nên chỉ YouTube đã xác nhận trả tiền theo lượt xem (C8); 14 giờ/tuần (C3); ngân sách và deadline do owner quyết (C2, C4). |
 | Done when | AC6 (một ngách qua kiểm chứng), AC1 (YouTube Partner Program nhóm doanh thu quảng cáo), AC3 (quy trình lặp lại) và AC4 (lựa chọn cốt lõi có decision record) (§6.1). |
-| Waiting for | Owner duyệt bản 2.0 (§7). |
+| Waiting for | Owner chọn ngách (G1) sau khi các ứng viên được chấm lại. |
 | Next | Discover: thêm tiêu chí video ngắn vào Niche-Criteria và chấm lại ứng viên; đọc chính sách AI và nguyên bản của TikTok, Meta (G8, C5). Sau đó De-risk: video thử đầu tiên. |
 
 | Trường | Giá trị |
 | :--- | :--- |
-| Version | 2.0 (2026-11-04): kiểm chứng ngách bằng video ngắn trước, tiền từ YouTube, video dài sau ([D-012](../../../Decisions/D-012_validate-niche-with-short-video-first.md)); bỏ nội dung riêng của AMN-1 |
+| Version | 2.1 (2026-11-04, owner duyệt): 2.0 kiểm chứng ngách bằng video ngắn trước, tiền từ YouTube, video dài sau ([D-012](../../../Decisions/D-012_validate-niche-with-short-video-first.md)); bỏ nội dung riêng của AMN-1 |
 | Origin | Owner, ngày 2026-10-29: *"I want to make money by creating a youtube channel, the content i want to post is AI story copy from some social media on China."* Tinh chỉnh cùng ngày: kịch bản riêng, AI voice, không copy (lựa chọn "(c)"). Ngày 2026-11-04: *"Tui cần 1 prove cho thành công ở mảng content này"*, YouTube làm sau khi có nguồn tiền (SRC-116). |
 
 **Revision history (Lịch sử sửa đổi)**
@@ -35,6 +35,7 @@
 | 1.7 | 2026-11-03 | Assistant, cho owner | Rà soát Gate 2: A2, A4, A5 và G2 gắn nhãn Assumption cho số liệu dựa trên nguồn chưa kiểm chứng (SRC-24 ⚠️); gỡ diễn đạt tuyệt đối |
 | 1.8 | 2026-11-03 | Assistant, cho owner | Owner duyệt thêm động cơ MV-4 (bài học cho khán giả): P4, O4, AC5, A6 và cập nhật DL2. Điều kiện nghiệm thu dự án (AC1, AC3, AC4) không đổi |
 | 2.0 | 2026-11-04 | Assistant, cho owner | Đổi phạm vi theo [D-012](../../../Decisions/D-012_validate-niche-with-short-video-first.md): thêm P5, O5, DL4, AC6, C8, G8, G9; viết lại At a glance, P1, P3, P4, O1, O3, DL1, §4, G1 đến G7, C5, AC4, §7; A1, A2, A3, A5, A7 rút lại (gắn với AMN-1 đã bỏ); thêm A8, A9; đóng Q-005 (Việt Nam). Cần owner duyệt lại |
+| 2.1 | 2026-11-04 | Assistant, cho owner | Owner duyệt bản 2.0 (Gate 1 duyệt lại), *"duyệt"* |
 
 **Cách đọc tài liệu này:** Mỗi phát biểu đều là **Fact** (kèm nguồn dẫn), **Assumption** (kèm phương pháp kiểm chứng) hoặc **Open question** (kèm người giải quyết). Mục `TODO` không có phase sẽ do owner quyết định ngay trong Clarify. Mục `TODO → Discover phase`, `→ De-risk phase` hoặc `→ Plan phase` sẽ được giải quyết ở giai đoạn tương ứng. Các chỉ số ví dụ (*e.g.*) chỉ mang tính minh họa cho đến khi owner chốt. **The owner** là GitHub `anhembedded` ([Stakeholders](../../Stakeholders.md)). Fact dẫn nguồn bằng mã (SRC-n) từ [Source register](../../../README.md#7-source-register); mỗi Assumption đều nằm trong [Assumption log](../../../README.md#6-assumption-log).
 
@@ -160,11 +161,11 @@ Dự án được nghiệm thu khi đạt đồng thời AC6, AC1, AC3 và AC4 (
 **Truy vết (Trace):** P5 → O5 → DL4 → AC6. P1, P3 → O1 → DL1 → AC1. P1 → O2 → DL2 → AC3. P2 → O3 → DL3 → AC4. P4 → O4 → DL2 → AC5.
 
 ## 7. Approval
-Bản 2.0 đổi phạm vi và tiêu chí nghiệm thu (D-012), nên Gate 1 cần owner duyệt lại. Đây chưa phải quyết định chọn ngách, ngôn ngữ hay công cụ. The owner phê duyệt (C7).
+Bản 2.0 đổi phạm vi và tiêu chí nghiệm thu (D-012); owner đã duyệt lại Gate 1 ngày 2026-11-04. Đây chưa phải quyết định chọn ngách, ngôn ngữ hay công cụ. The owner phê duyệt (C7).
 
 | Tên | Vai trò | Quyết định | Ngày |
 | :--- | :--- | :--- | :--- |
 | The owner (GitHub `anhembedded`) | Chủ sở hữu dự án | Approved bản 1.0 | 2026-11-02 |
-| The owner (GitHub `anhembedded`) | Chủ sở hữu dự án | Bản 2.0: chờ duyệt | — |
+| The owner (GitHub `anhembedded`) | Chủ sở hữu dự án | Approved bản 2.0 | 2026-11-04 |
 
 **Next:** Sau khi owner duyệt, Discover: thêm tiêu chí video ngắn vào [Niche-Criteria](../Discover/Frameworks/Niche-Criteria.md), chấm lại ứng viên, owner chọn ngách (G1); đọc chính sách TikTok và Meta (G8, C5 e, f). Sau đó De-risk: video thử đầu tiên đo KPI-7 và A8.

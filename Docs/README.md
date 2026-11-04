@@ -3,16 +3,16 @@
 ## 1. Status
 | Mục | Nội dung |
 | :--- | :--- |
-| Where we are | Clarify 2.0 viết lại theo [D-012](Decisions/D-012_validate-niche-with-short-video-first.md) (kiểm chứng ngách bằng video ngắn trước, tiền từ YouTube, video dài sau), chờ owner duyệt lại Gate 1; Discover mở lại chọn ngách (D-011); De-risk của AMN-1 tạm dừng |
-| Blocking | Owner duyệt Clarify 2.0 ([§7](Project-Management/Initiation-phase/Clarify/Clarify.md#7-approval)); owner chọn ngách (G1) |
+| Where we are | Clarify 2.1 duyệt ngày 2026-11-04 theo [D-012](Decisions/D-012_validate-niche-with-short-video-first.md) (kiểm chứng ngách bằng video ngắn trước, tiền từ YouTube, video dài sau); Discover mở lại chọn ngách (D-011); De-risk của AMN-1 tạm dừng |
+| Blocking | Owner chọn ngách (G1), sau khi ứng viên được chấm lại theo tiêu chí video ngắn |
 | Done | Quy trình làm việc được chấp thuận ([PRO-001](../Tasks/proposal/PRO-001.md), 2026-10-29); Chuyển đổi sang solo owner project (2026-11-02); Gate 1 Charter được owner phê duyệt (2026-11-02); Xác nhận tiêu chí Q-011; Chốt quyết định [D-002](Decisions/D-002_select-amn1-extreme-survival-niche.md) chọn ngách **AMN-1** (2026-11-02); Gate 2 được phê duyệt (2026-11-02); Bản nháp Spikes S-1 đến S-3 (bảng dữ kiện, kịch bản, preset và prompt) — chưa có vật chứng thật; C3 = 14 giờ/tuần (2026-11-02) |
 | Biggest risk | R-1: Bị từ chối bật kiếm tiền do vi phạm Reused Content / Inauthentic Content ([Approach §7](Project-Management/Initiation-phase/Approach.md#7-risk-register)) |
-| Next | (1) Owner duyệt Clarify 2.0; (2) thêm tiêu chí video ngắn vào Niche-Criteria và chấm lại ứng viên; (3) đọc chính sách AI và nguyên bản của TikTok, Meta (G8); (4) De-risk: video thử đầu tiên theo [Chiến lược kiểm chứng](Project-Management/Initiation-phase/Discover/Frameworks/Validation-Strategy.md) |
+| Next | (1) Thêm tiêu chí video ngắn vào Niche-Criteria và chấm lại ứng viên; (2) đọc chính sách AI và nguyên bản của TikTok, Meta (G8); (3) De-risk: video thử đầu tiên theo [Chiến lược kiểm chứng](Project-Management/Initiation-phase/Discover/Frameworks/Validation-Strategy.md) |
 
 ## 2. Document map
 | Tài liệu | Giai đoạn | Trạng thái |
 | :--- | :--- | :--- |
-| [Clarify](Project-Management/Initiation-phase/Clarify/Clarify.md) | 1 Clarify | 2.0 Chờ owner duyệt lại (D-012) |
+| [Clarify](Project-Management/Initiation-phase/Clarify/Clarify.md) | 1 Clarify | 2.1 Approved (2026-11-04, D-012) |
 | [Approach](Project-Management/Initiation-phase/Approach.md) | 1 Clarify | 0.6 Baseline |
 | [Stakeholders](Project-Management/Stakeholders.md) | 1 Clarify | Draft |
 | [Vocabulary](VOCABULARY/README.md) | All | Draft |
@@ -74,6 +74,7 @@
 | 2026-11-03 | Bỏ ngách AMN-1, chọn ngách mới theo quy trình ([D-011](Decisions/D-011_drop-amn1-and-reopen-niche-selection.md)) | The owner | *"tui quyết định bỏ nó rồi"*, *"làm 1 quá trình project, chọn 1 ngách khác"* (chat, 2026-11-03) |
 | 2026-11-04 | Đổi hướng: kiểm chứng ngách bằng video ngắn trước, tiền từ YouTube, video dài sau; chiến lược dùng chung mọi ngách ([D-012](Decisions/D-012_validate-niche-with-short-video-first.md)); cho phép viết lại Clarify. Bản 2.0 chưa được duyệt | The owner | *"đây là 1 chiến lượt kiểm chứng, tổng quát, ko nên dính nó vào 1 ngách nào cả"*, *"ok, viết lại Clarify đi"* (chat, 2026-11-04) |
 
+| 2026-11-04 | Duyệt Clarify 2.0 (Gate 1 duyệt lại) và sửa Hiến pháp, `CLAUDE.md` theo D-012 | The owner | *"duyệt, sửa luôn hiến pháp và CLAUDE.md"* (chat, 2026-11-04) |
 Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nhất của owner (Clarify C7).
 
 ## 4. Decision log
