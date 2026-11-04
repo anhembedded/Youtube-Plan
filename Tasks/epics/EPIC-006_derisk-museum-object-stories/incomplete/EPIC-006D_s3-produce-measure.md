@@ -15,8 +15,9 @@
 Giả định rủi ro nhất của AMN-8 ở [Discover AMN-8 §8b](../../../../Docs/Niches/AMN-8_Museum-Object-Stories/Research/Discover.md).
 
 ## 3. Acceptance criteria
-- [ ] 1. Kết quả ở `Docs/Niches/AMN-8_Museum-Object-Stories/Videos/<topic>-2026/Results.md`, có nguồn hoặc số đo thật; ước tính ghi là ước tính.
-- [ ] 2. Mã bị ảnh hưởng (A, R, KPI) cập nhật theo quy tắc lan ngược.
+- [ ] 1. Video dựng xong theo hướng dẫn của S-2 và đạt các PB về hình, âm thanh, file xuất (C5 e, f; R-14).
+- [ ] 2. Giờ làm từng khâu do owner ghi, ở `Results.md` trong `Docs/Niches/AMN-8_Museum-Object-Stories/Videos/dong-duong-planetary-deity-2026/` (KPI-7, R-18, C3, AC3); ước tính không thay cho số đo.
+- [ ] 3. Chi phí thật của video (C2) ghi cùng chỗ.
 
 ## 5. Output
 | File or place | Change |

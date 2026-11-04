@@ -35,7 +35,7 @@ description: The format of a standalone task (Tasks/backlog/TASK-nnn_slug.md) or
 | CR-1 | {Measurable criterion} | {Target metric and scale} | {PRB-n} |
 
 ## 3. Acceptance criteria
-<!-- The observable deliverables of this specific task, numbered 1, 2, 3... -->
+<!-- The observable deliverables of this specific task, numbered 1, 2, 3... From the De-risk gate on, each criterion cites the IDs it answers (R, A, DS, C, O, AC, KPI, PB): document rules 7b. A task that produces a script, visuals, a video or a publish step has as criterion 1 its brief (Pilot-Brief.md, .agents/templates/pilot-brief.md). -->
 - [ ] 1. {An observable outcome: a document section filled, a decision recorded, a number measured.}
 - [ ] 2. {A boundary or failure outcome; omit if not applicable.}
 

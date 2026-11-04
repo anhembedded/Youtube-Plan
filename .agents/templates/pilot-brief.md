@@ -1,0 +1,36 @@
+---
+description: The format of a video brief (Docs/Niches/<niche>/Videos/<topic>-<year>/Pilot-Brief.md) — the requirements a script, its visuals, the edit and the publish step must meet, each traced to the IDs it answers (document rules 7b). Written before the script; the artifact is checked against it before the owner sees it. Copy it, fill every brace, delete this front matter and instructional comments.
+---
+
+# Brief — {video title, short} ({niche ID})
+
+| Field | Value |
+| :--- | :--- |
+| Version | {0.1} ({YYYY-MM-DD}) |
+| Status | {Draft / owner approved (quote, date)} |
+| Task | {link to the task that produces the artifact} |
+| Subject | {the object, story or topic, with its source record} |
+| Next step | {facts table, then script; who approves} |
+
+## At a glance
+| | |
+| :--- | :--- |
+| Audience and promise | {who watches; what they get in one sentence} |
+| Format | {length, orientation, platforms: Validation-Strategy §3} |
+| Not done | {what this brief leaves to later steps} |
+| Done when | {every PB has a status; the artifact checked; owner approves} |
+
+## 1. Requirements
+<!-- One row per requirement. "Answers" cites at least one ID (R, A, DS, C, O, AC, KPI, PSY, CR...). "Check" is how a second reader verifies it. Status: Met / Partly / Not yet / Waiting (needs a measurement or the owner). -->
+| ID | Requirement | Answers | Check | Status |
+| :--- | :--- | :--- | :--- | :--- |
+| PB-1 | {…} | {R-n, C5 b} | {…} | {Not yet} |
+
+## 2. Coverage of known items
+<!-- Every open R and DS of the niche (Approach §7 rows marked with the niche, the niche Discover §6, §8a) and every C5 item (Clarify §5.1): the PB that covers it, or "does not apply" with the reason. Nothing left out silently. -->
+| Item | Covered by |
+| :--- | :--- |
+| {R-n} | {PB-n / does not apply: reason} |
+
+## 3. Open points
+{What the brief cannot settle yet, each with its phase tag or Q ID.}

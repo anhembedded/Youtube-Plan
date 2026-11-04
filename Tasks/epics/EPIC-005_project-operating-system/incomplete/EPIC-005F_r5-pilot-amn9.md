@@ -14,8 +14,9 @@
 Xem [PRO-002 §1, §4](../../../proposal/PRO-002.md).
 
 ## 3. Acceptance criteria
-- [ ] 1. Việc của bước này theo PRO-002 §4.3 xong, có link tới tệp đã đổi.
-- [ ] 2. Bộ kiểm tra tài liệu báo OK; phiên kiểm độc lập không còn phát hiện chưa xử lý.
+- [ ] 1. Discover mỏng của AMN-9 theo PRO-002 §4.3: giả định rủi ro nhất thành mã A, có ít nhất một cho DA-6, DA-8 và mối nối với tiền (A9).
+- [ ] 2. Đo các chỉ số của PRO-002 §2, kể cả lỗi quy trình owner phát hiện (CS-006 tính vào) và thời gian từ Gate 2 tới video thử (O5).
+- [ ] 3. Bộ kiểm tra tài liệu báo OK; phiên kiểm độc lập không còn phát hiện chưa xử lý.
 
 ## 5. Output
 | File or place | Change |

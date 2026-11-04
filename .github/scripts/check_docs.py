@@ -163,6 +163,31 @@ def check_backbone():
         text = read(f)
         if "DA-1" in text and "Đối chiếu Clarify" not in text:
             fail(f, "niche Discover with evidence areas but no 'Đối chiếu Clarify' section (Niche-Criteria §5)")
+    # 6. Forward trace (document rules 7b): an open task of the De-risk gate or later cites the IDs it answers.
+    trace_id = re.compile(r"\b(?:R-\d+|A\d+|KPI-\d+|C\d+|O\d+|AC\d+|DS-\d+|PB-\d+|Q-\d{3}|G\d+|P\d+|DL\d+|CR-\d+)\b")
+    for f in md_files("Tasks/epics/*/incomplete/*.md", "Tasks/backlog/*.md"):
+        text = read(f)
+        if not re.search(r"^\*\*Gate[^*]*:\*\*\s*(De-risk|Plan|Implement|Validate)", text, re.M):
+            continue
+        m = re.search(r"## 3\. Acceptance criteria\n(.*?)(?=\n## |\Z)", text, re.S)
+        if not m or not trace_id.search(m.group(1)):
+            fail(f, "De-risk or later task whose acceptance criteria cite no ID they answer (document rules 7b)")
+    # 7. A video folder of a niche in De-risk has its brief, and every requirement cites an ID.
+    niches = read("Docs/Niches/README.md") if os.path.exists(os.path.join(ROOT, "Docs/Niches/README.md")) else ""
+    for d in sorted(glob.glob(os.path.join(ROOT, "Docs/Niches/*/Videos/*/"))):
+        niche = os.path.basename(os.path.dirname(os.path.dirname(os.path.normpath(d))))
+        row = next((l for l in niches.splitlines() if l.startswith("| [" + niche + "]")), "")
+        if "De-risk" not in row or "Bị bỏ" in row:
+            continue
+        brief = os.path.join(d, "Pilot-Brief.md")
+        rel = os.path.relpath(d, ROOT)
+        if not os.path.exists(brief):
+            fail(rel, "video folder of a niche in De-risk without its Pilot-Brief.md (document rules 7b)")
+            continue
+        for line in read(os.path.relpath(brief, ROOT)).splitlines():
+            cells = [c.strip() for c in line.strip().strip("|").split("|")]
+            if len(cells) >= 3 and re.fullmatch(r"PB-\d+", cells[0]) and not trace_id.search(cells[2]):
+                fail(os.path.relpath(brief, ROOT), f"{cells[0]} cites no ID it answers")
 
 
 def check_status_page():

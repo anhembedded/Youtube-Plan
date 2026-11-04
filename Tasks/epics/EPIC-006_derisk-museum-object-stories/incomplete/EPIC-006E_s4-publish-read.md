@@ -15,8 +15,9 @@
 Giả định rủi ro nhất của AMN-8 ở [Discover AMN-8 §8b](../../../../Docs/Niches/AMN-8_Museum-Object-Stories/Research/Discover.md).
 
 ## 3. Acceptance criteria
-- [ ] 1. Kết quả ở `Docs/Niches/AMN-8_Museum-Object-Stories/Videos/<topic>-2026/Results.md`, có nguồn hoặc số đo thật; ước tính ghi là ước tính.
-- [ ] 2. Mã bị ảnh hưởng (A, R, KPI) cập nhật theo quy tắc lan ngược.
+- [ ] 1. Trước khi đăng: checklist PB về khai báo AI, watermark, tiêu đề (C5 d, e, f) đạt; owner duyệt đăng (C7).
+- [ ] 2. Sau e.g. 7 ngày: KPI-1 đến KPI-4 trên từng nền tảng và các biến gây nhiễu ghi ở `Results.md` trong `Docs/Niches/AMN-8_Museum-Object-Stories/Videos/dong-duong-planetary-deity-2026/`; dòng đầu `**Status:** Published`.
+- [ ] 3. Tín hiệu đăng chéo (A8, KPI-6) và tín hiệu đầu về theo dõi kênh (A12, KPI-3) ghi lại, chưa kết luận.
 
 ## 5. Output
 | File or place | Change |

@@ -325,4 +325,5 @@ Nhật ký các tình huống phân tích đánh đổi chiến lược, quản 
 | [CS-003](Case-Studies/CS-003_unverified-evidence-labelled-as-fact.md) | Bằng chứng chưa kiểm chứng bị gắn nhãn "Fact" và số đo do trợ lý ước lượng | Quản trị bằng chứng: Đối chiếu nguồn, tách ước lượng khỏi số đo | Hoàn thành | 2026-11-03 |
 | [CS-004](Case-Studies/CS-004_skipping-a-gate-under-speed-pressure.md) | Bỏ qua Gate 2 của ngách mới dưới áp lực "cần bằng chứng nhanh" | Quản trị gate, thứ tự phase | Đã sửa quy trình | 2026-11-04 |
 | [CS-005](Case-Studies/CS-005_discover-without-charter-trace.md) | Discover chấm tiêu chí nhưng không truy vết về charter; kết quả nằm lẫn trong thư mục kế hoạch | Truy vết yêu cầu, quản lý tài liệu | Đã sửa quy trình | 2026-11-04 |
+| [CS-006](Case-Studies/CS-006_lessons-not-turned-into-requirements.md) | Bài học của các gate trước không thành yêu cầu cho việc sau; task De-risk dùng tiêu chí rập khuôn | Truy vết yêu cầu, quản lý chất lượng | Đã sửa quy trình | 2026-11-04 |
 

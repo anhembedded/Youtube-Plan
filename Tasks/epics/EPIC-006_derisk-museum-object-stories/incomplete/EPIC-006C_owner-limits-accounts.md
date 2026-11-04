@@ -15,8 +15,8 @@
 Giả định rủi ro nhất của AMN-8 ở [Discover AMN-8 §8b](../../../../Docs/Niches/AMN-8_Museum-Object-Stories/Research/Discover.md).
 
 ## 3. Acceptance criteria
-- [ ] 1. Kết quả ở `Docs/README.md` §3, §5, có nguồn hoặc số đo thật; ước tính ghi là ước tính.
-- [ ] 2. Mã bị ảnh hưởng (A, R, KPI) cập nhật theo quy tắc lan ngược.
+- [ ] 1. Owner trả lời Q-009 (lộ mặt, khai báo AI); câu trả lời ghi ở `Docs/README.md` §5 và đổi các PB liên quan (C5 d, e).
+- [ ] 2. Owner tạo tài khoản YouTube, TikTok, Facebook cho ngách (C7, DL1); không ghi thông tin tài khoản vào repo; ngày tạo ghi lại làm biến gây nhiễu (KPI-1, Validation-Strategy §3).
 
 ## 5. Output
 | File or place | Change |

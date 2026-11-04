@@ -46,6 +46,7 @@ Tasks/epics/
 | Discover of one niche | `Docs/Niches/AMN-{n}_{slug}/Research/Discover.md` | `.agents/templates/niche-discover.md` |
 | Other research | the research folder of its level (e.g. `Docs/Project-Management/Initiation-phase/Discover/Research/`) | `.agents/templates/discover.md` |
 | De-risk spikes | the niche's `Videos/<topic>-<year>/` or the De-risk folder of the project | `.agents/templates/derisk.md` |
+| Brief of a video (before its script) | the niche's `Videos/<topic>-<year>/Pilot-Brief.md` | `.agents/templates/pilot-brief.md` |
 | Decision records | `Docs/Decisions/D-{nnn}_{slug}.md` | `.agents/templates/decision.md` |
 
 - The repository holds Markdown and images only. Videos, audio, scripts in production and tool exports stay outside it; link them.
@@ -79,7 +80,7 @@ The order is Charter → Discover → De-risk → decision records → child tas
 3. **Manifest:** copy `.agents/templates/epic.md` to `README.md` and fill every brace, the `Phases:` line included: measurable goals (today vs when done), child tasks, phase exit criteria, out of scope. The README is the hub: it summarises and links, never repeats.
 4. **Tracking:** copy `.agents/templates/tracking.md` to `TRACKING.md`. Its Gantt is required: one bar per child and one per phase gate. Keep it high-level; details belong in the child task files.
 5. **Phase outputs:** for each phase written, copy its template to its home under `Docs/` (section 3 table; each spike in its own `S{n}_{slug}.md`) and link it from the README `Phases:` line, and decision records to `Docs/Decisions/D-{nnn}_{slug}.md` from `.agents/templates/decision.md`.
-6. **Child tasks:** copy `.agents/templates/task.md` to `incomplete/EPIC-{nnn}{Letter}_{slug}.md`; link the epic in `Epic:`; define observable acceptance criteria, risk (`🟢`/`🟡`/`🔴`), size (`S`/`M`/`L`), dependencies and approach. Add a row to the README child-task table, ordered by risk, and a bar to the Gantt.
+6. **Child tasks:** copy `.agents/templates/task.md` to `incomplete/EPIC-{nnn}{Letter}_{slug}.md`; link the epic in `Epic:`; define observable acceptance criteria that cite the IDs each task answers (from the De-risk gate on: R, A, DS, C, O, AC, KPI; document rules 7b; never one boilerplate pair copied into every child), risk (`🟢`/`🟡`/`🔴`), size (`S`/`M`/`L`), dependencies and approach. Add a row to the README child-task table, ordered by risk, and a bar to the Gantt.
 7. **Board:** add the epic's row to `Tasks/README.md`, and add the epic to the document map in `Docs/README.md`; each decision record gets a row in its decision log (§4).
 
 ## 7. Lifecycle Tracking & Maintenance
