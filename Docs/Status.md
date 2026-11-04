@@ -9,12 +9,11 @@ Nguồn: [Docs/README.md §1a](README.md#1a-waiting-for-the-owner).
 | :--- | :--- | :--- | :--- |
 | Tên kênh và cách dùng tài khoản cho loạt thử của AMN-8 ([Discover tên kênh](Niches/AMN-8_Museum-Object-Stories/Research/Channel-Name.md)) | Objects of Asia; Read the Object; tên khác. Tài khoản riêng cho ngách hoặc chung | Objects of Asia, tài khoản riêng cho ngách | 2026-11-04 |
 | Ảnh đại diện và ảnh bìa của kênh ([Discover hình kênh](Niches/AMN-8_Museum-Object-Stories/Research/Channel-Art.md), có bản nháp) | A chữ OA; B tượng gấu thời Hán; C bình Goryeo | B, dùng chung ba nền tảng; ảnh bìa nháp | 2026-11-04 |
-| Dùng ảnh chụp di tích Đồng Dương trong sách Parmentier năm 1918 (miền công cộng) cho SC-5 của video 01 ([S-2 §7](Niches/AMN-8_Museum-Object-Stories/Videos/dong-duong-planetary-deity-2026/S2_facts-and-script.md)) | Duyệt; không dùng | Duyệt: giấy phép có nguồn, giảm rủi ro "trình chiếu một ảnh" | 2026-11-04 |
 
 ## 2. Khoảng cách tới video thử đầu tiên
 Chưa có video thử nào được đăng.
 - Epic De-risk trên bảng: [EPIC-006](../Tasks/epics/EPIC-006_derisk-museum-object-stories/README.md) (🟡 In progress (A xong))
-- Việc chờ owner: 3 (§1).
+- Việc chờ owner: 2 (§1).
 
 ## 3. Ngách
 Nguồn: [Sổ ngách](Niches/README.md).

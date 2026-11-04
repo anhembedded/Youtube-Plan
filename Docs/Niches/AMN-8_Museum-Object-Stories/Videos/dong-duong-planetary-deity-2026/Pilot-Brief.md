@@ -38,7 +38,7 @@ Trạng thái: Met, Partly, Not yet, Waiting.
 | PB-9 | Ghi dạng chuyện của video để video sau đổi dạng | R-16 | Một dòng ở S-2 At a glance | Met: "hai cách đọc một hiện vật" |
 | PB-10 | Một file xuất cho ba nền tảng, không watermark hay logo; tiêu đề khớp với giây đầu | C5 e, C5 f, KPI-6, A8 | Checklist trước khi đăng (S-4) | Not yet |
 | PB-11 | Ghi Cleveland là nguồn ảnh, không dùng logo hay tên bảo tàng như lời bảo trợ | C1, C7, DS-1 (SRC-127) | Đọc mô tả video | Met (S-2 §8) |
-| PB-12 | Chỉ dùng ảnh CC0, ảnh miền công cộng đã kiểm giấy phép và owner duyệt, và hình tự làm; không dùng ảnh trang bản tin 1935, không dùng ảnh chưa rõ giấy phép; ảnh miền công cộng luôn ghi tên tác giả | C1, C7 (D-014) | Sổ quyền S-2 §7 | Waiting: owner duyệt ảnh Parmentier 1918 |
+| PB-12 | Chỉ dùng ảnh CC0, ảnh miền công cộng đã kiểm giấy phép và owner duyệt, và hình tự làm; không dùng ảnh trang bản tin 1935, không dùng ảnh chưa rõ giấy phép; ảnh miền công cộng luôn ghi tên tác giả | C1, C7 (D-014) | Sổ quyền S-2 §7 | Met: ảnh CC0, ảnh Parmentier 1918 (miền công cộng, owner duyệt D-020) và hình tự làm; S-2 §7 |
 | PB-13 | Làm được trong giờ của loạt thử: một hiện vật, ít loại hình; owner ghi giờ từng khâu | R-18, KPI-7, C3 | Giờ ở S-3 | Waiting: S-3 |
 | PB-14 | Giọng nằm trong gói ElevenLabs Starter đã duyệt | R-4, C2, DS-5 (D-006) | Số ký tự kịch bản | Met: khoảng 1.690 ký tự kể cả thẻ và IPA (S-2 §4) |
 | PB-15 | Tự kiểm theo C5 b, c trước khi owner xem; trượt hai bản thì báo owner | R-17, C5 c | S-2 §9, §10 | Partly: kiểm độc lập 5 lần; lần 1, 2, 4 chưa đạt vì nguồn gốc, câu kết và bản đồ (PB-8, PB-19), không lần nào vì C5 b; lần 3 và 5 đạt. Stop rule (hai lần trượt C5 b) chưa chạm; vẫn báo owner số lần trượt |

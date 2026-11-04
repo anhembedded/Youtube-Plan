@@ -17,7 +17,6 @@ Trang theo dõi cho owner (tự sinh từ các sổ): [Docs/Status.md](Status.md
 | :--- | :--- | :--- | :--- |
 | Tên kênh và cách dùng tài khoản cho loạt thử của AMN-8 ([Discover tên kênh](Niches/AMN-8_Museum-Object-Stories/Research/Channel-Name.md)) | Objects of Asia; Read the Object; tên khác. Tài khoản riêng cho ngách hoặc chung | Objects of Asia, tài khoản riêng cho ngách | 2026-11-04 |
 | Ảnh đại diện và ảnh bìa của kênh ([Discover hình kênh](Niches/AMN-8_Museum-Object-Stories/Research/Channel-Art.md), có bản nháp) | A chữ OA; B tượng gấu thời Hán; C bình Goryeo | B, dùng chung ba nền tảng; ảnh bìa nháp | 2026-11-04 |
-| Dùng ảnh chụp di tích Đồng Dương trong sách Parmentier năm 1918 (miền công cộng) cho SC-5 của video 01 ([S-2 §7](Niches/AMN-8_Museum-Object-Stories/Videos/dong-duong-planetary-deity-2026/S2_facts-and-script.md)) | Duyệt; không dùng | Duyệt: giấy phép có nguồn, giảm rủi ro "trình chiếu một ảnh" | 2026-11-04 |
 
 Đã trả lời ngày 2026-11-04: PRO-002 điểm 4, Q-016, đường kiếm tiền (giữ tới Plan), AMN-5 và AMN-7 ([D-016](Decisions/D-016_owner-queue-follow-recommendations.md)).
 
@@ -104,6 +103,7 @@ Trang theo dõi cho owner (tự sinh từ các sổ): [Docs/Status.md](Status.md
 | 2026-11-04 | Các khuyến nghị của hàng chờ §1a ([D-016](Decisions/D-016_owner-queue-follow-recommendations.md)) | The owner | *"lafm theo de xuat cua ban"* (chat, 2026-11-04) |
 | 2026-11-04 | Kịch bản video thử 01 của AMN-8 (S-2 bản 4), font Be Vietnam Pro, Q-009 ([D-018](Decisions/D-018_pilot01-script-font-and-q009.md)) | The owner | *"duyệt hết"* (chat, 2026-11-04) |
 | 2026-11-04 | Phần mềm dựng: Adobe Premiere Pro ([D-019](Decisions/D-019_editing-software-premiere-pro.md)) | The owner | *"Dựng bằng adobe-premiere-pro, tui có sẵn"* (chat, 2026-11-04) |
+| 2026-11-04 | Dùng ảnh di tích Đồng Dương trong sách Parmentier 1918 ([D-020](Decisions/D-020_use-public-domain-parmentier-1918-photos.md)) | The owner | *"ok. cập nhận lại Kịch bản: lời và hình nhé"* (chat, 2026-11-04) |
 | 2026-11-04 | AMN-8 vào De-risk trước, AMN-9 sau ([D-017](Decisions/D-017_amn8-derisk-first-amn9-later.md)) | The owner | *"lamf xong AMN-8 rui lam AMN-9 sau"* (chat, 2026-11-04) |
 Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nhất của owner (Clarify C7).
 
@@ -129,6 +129,7 @@ Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nh�
 | D-017 | AMN-8 vào De-risk trước; Discover của AMN-9 sau khi AMN-8 xong De-risk (mức C, owner quyết) — [chi tiết](Decisions/D-017_amn8-derisk-first-amn9-later.md) | G1, O5, AC6, D-013 | Accepted | 2026-11-04 |
 | D-018 | Video thử 01 của AMN-8: duyệt kịch bản, font; Q-009: không lộ mặt, khai báo giọng AI trong mô tả — [chi tiết](Decisions/D-018_pilot01-script-font-and-q009.md) | Gate 3, Q-009, C5 d, C7 | Accepted | 2026-11-04 |
 | D-019 | Dựng video thử của AMN-8 bằng Adobe Premiere Pro (owner có sẵn) — [chi tiết](Decisions/D-019_editing-software-premiere-pro.md) | Gate 3, G4, C2 | Accepted | 2026-11-04 |
+| D-020 | Dùng ảnh di tích Đồng Dương trong sách Parmentier 1918 (miền công cộng) cho video thử của AMN-8 — [chi tiết](Decisions/D-020_use-public-domain-parmentier-1918-photos.md) | Gate 3, C1, C7 | Accepted | 2026-11-04 |
 
 ## 5. Open-question register
 Câu trả lời được lấy trực tiếp từ owner trong chat ngày 2026-10-29 và 2026-11-02.
@@ -351,6 +352,7 @@ Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. R
 | SRC-173 | Cornell University Library, "Copyright Term and the Public Domain in the United States" — https://guides.library.cornell.edu/copyright/publicdomain : tác phẩm xuất bản ngoài nước Mỹ trước 1931 thuộc miền công cộng ở Mỹ | Hướng dẫn của thư viện đại học | Kiểm tra 2026-11-04; [bản lưu](Evidence/SRC-173.txt) |
 | SRC-174 | Luật Sở hữu trí tuệ 50/2005/QH11, Điều 27 (bản trên caselaw.vn) — https://caselaw.vn/van-ban-phap-luat/115977-luat-so-huu-tri-tue-so-50-2005-qh11-ngay-29-11-2005-cua-quoc-hoi : tác phẩm nhiếp ảnh bảo hộ có thời hạn tính từ lần công bố đầu; quyền nhân thân vô thời hạn; điều này sửa đổi năm 2009 | Văn bản luật (bản đăng lại) | Kiểm tra 2026-11-04; [bản lưu](Evidence/SRC-174.txt) |
 | SRC-175 | Owner trong chat: *"ko càn hình khác sao? thần tinh tú Đồng Dương, có nhắc đến cái chùa gì đó, mình k cần sao"* | The owner | 2026-11-04 |
+| SRC-176 | Owner trong chat: *"ok. cập nhận lại Kịch bản: lời và hình nhé"* | The owner | 2026-11-04 |
 | SRC-74 | Podcastor, "How to Start a True Crime YouTube Channel" — https://podcastor.ai/blog/how-to-start-a-true-crime-youtube-channel | Hướng dẫn của công ty bán công cụ (Assumption) | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-74.txt); nguồn an toàn hơn và cảnh báo AP, Reuters |
 
 ## 8. Case studies (Hồ sơ tình huống thực chiến)
