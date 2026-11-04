@@ -4,10 +4,10 @@
 | Mục | Nội dung |
 | :--- | :--- |
 | Where we are | Clarify 2.1 duyệt ngày 2026-11-04 theo [D-012](Decisions/D-012_validate-niche-with-short-video-first.md) (kiểm chứng ngách bằng video ngắn trước, tiền từ YouTube, video dài sau); Discover mở lại chọn ngách (D-011); De-risk của AMN-1 tạm dừng |
-| Blocking | Không; Discover AMN-8 chưa bắt đầu |
+| Blocking | Owner duyệt Gate 2 của AMN-8 |
 | Done | Quy trình làm việc được chấp thuận ([PRO-001](../Tasks/proposal/PRO-001.md), 2026-10-29); Chuyển đổi sang solo owner project (2026-11-02); Gate 1 Charter được owner phê duyệt (2026-11-02); Xác nhận tiêu chí Q-011; Chốt quyết định [D-002](Decisions/D-002_select-amn1-extreme-survival-niche.md) chọn ngách **AMN-1** (2026-11-02); Gate 2 được phê duyệt (2026-11-02); Bản nháp Spikes S-1 đến S-3 (bảng dữ kiện, kịch bản, preset và prompt) — chưa có vật chứng thật; C3 = 14 giờ/tuần (2026-11-02) |
 | Biggest risk | R-1: Bị từ chối bật kiếm tiền do vi phạm Reused Content / Inauthentic Content ([Approach §7](Project-Management/Initiation-phase/Approach.md#7-risk-register)) |
-| Next | (1) Discover sâu cho [AMN-8](Niches/AMN-8_Museum-Object-Stories/Niche.md) (N2), epic Discover riêng; (2) owner duyệt Gate 2 của AMN-8; (3) Discover sâu cho [AMN-9](Niches/AMN-9_Jobs-Before-and-After-AI/Niche.md) (TP-7); (4) sau Gate 2: De-risk (video thử) |
+| Next | (1) Owner duyệt Gate 2 của [AMN-8](Niches/AMN-8_Museum-Object-Stories/Niche.md) ([Discover EPIC-004 §7](../Tasks/epics/EPIC-004_discover-museum-object-stories/discover/README.md)); (2) Discover sâu cho [AMN-9](Niches/AMN-9_Jobs-Before-and-After-AI/Niche.md) (TP-7); (3) sau Gate 2 của cả hai: De-risk cùng điều kiện |
 
 ## 2. Document map
 | Tài liệu | Giai đoạn | Trạng thái |
@@ -39,6 +39,7 @@
 | [EPIC-002 Discover ngách lịch sử](../Tasks/epics/EPIC-002_discover-chinese-history/discover/README.md) | 2 Discover (EPIC-002) | 0.1 Độ phủ tiếng Anh 20 chủ đề, quy mô kênh; các mục còn lại đang làm |
 | [Sàng lọc 4 hướng ngách mới](Project-Management/Initiation-phase/Discover/Research/Niche-Screening-2026-11.md) | 2 Discover | 0.1 Phật giáo, kiểm chứng tin, dữ liệu tự đo, mạng Trung Quốc; thứ tự đề xuất |
 | [EPIC-003 Discover truyện cổ Việt Nam để ngủ](../Tasks/epics/EPIC-003_discover-vietnamese-legends-sleep/discover/README.md) | 2 Discover (EPIC-003) | 0.1 Độ phủ 20 truyện, mảng video để ngủ |
+| [EPIC-004 Discover hiện vật bảo tàng](../Tasks/epics/EPIC-004_discover-museum-object-stories/discover/README.md) | 2 Discover (EPIC-004) | 1.0 Xong; chờ owner duyệt Gate 2 của AMN-8 |
 | [AMN-5 Vietnamese Legends for Sleep](Niches/AMN-5_Vietnamese-Legends-for-Sleep/Niche.md) | 2 Discover | 0.1 Ứng viên 1 |
 | [AMN-6 Asia Through Old Travelogues](Niches/AMN-6_Asia-Through-Old-Travelogues/Niche.md) | 2 Discover | 0.1 Ứng viên 2, chờ |
 | [AMN-7 Vietnam War for Sleep](Niches/AMN-7_Vietnam-War-for-Sleep/Niche.md) | 2 Discover | 0.1 Mới sàng lọc |
@@ -263,6 +264,13 @@ Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. R
 | SRC-123 | Meta Newsroom, "Our approach to labeling AI-generated content and manipulated media" (2024, cập nhật 2024-07-01 và 2024-09-12) — https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/ : nhãn "AI info" khi phát hiện tín hiệu AI chuẩn ngành hoặc người đăng tự khai báo | Chính sách nền tảng | Kiểm tra 2026-11-04; [bản lưu](Evidence/SRC-123.txt) |
 | SRC-124 | Owner trong chat: *"làm tiếp đi. nhưng xem như tui chưa chốt ngách nhé"* | The owner | 2026-11-04 |
 | SRC-125 | Owner trong chat: *"tui chon 2 ứng viên, N2 và TP-7 sau đó sẽ làm gì nào?"* | The owner | 2026-11-04 |
+| SRC-126 | The Met, kho GitHub "openaccess" (README) — https://github.com/metmuseum/openaccess : dữ liệu hơn 470.000 hiện vật CC0, dùng thương mại và phi thương mại không cần xin phép | Trang chính thức của bảo tàng | Kiểm tra 2026-11-04; [bản lưu](Evidence/SRC-126.txt) |
+| SRC-127 | Cleveland Museum of Art, "Open Access" — https://www.clevelandart.org/open-access : ảnh độ phân giải cao và dữ liệu CC0; không cấp quyền dùng nhãn hiệu | Trang chính thức của bảo tàng | Kiểm tra 2026-11-04; [bản lưu](Evidence/SRC-127.txt) |
+| SRC-128 | Rijksmuseum, chính sách dữ liệu — https://www.rijksmuseum.nl/en/research/conduct-research/data/policy : phần lớn dùng tự do kể cả thương mại; miền công cộng hoặc CC0, một số CC BY 4.0 | Trang chính thức của bảo tàng | Kiểm tra 2026-11-04; [bản lưu](Evidence/SRC-128.txt) |
+| SRC-129 | Art Institute of Chicago API — https://api.artic.edu/api/v1/artworks : trường mô tả CC BY 4.0, dữ liệu còn lại CC0 | API chính thức | Kiểm tra 2026-11-04; [bản lưu](Evidence/SRC-129.txt) |
+| SRC-130 | Số hiện vật có ảnh theo từ khóa vùng qua API của The Met (v1.1) và Cleveland (CC0), kèm mẫu 29 hiện vật Met khớp "Vietnam" | Số đo của trợ lý | Đo 2026-11-04; [bản lưu](Evidence/SRC-130.txt) |
+| SRC-131 | Kết quả tìm kiếm công khai của YouTube cho 12 truy vấn về hiện vật (video ngắn và video dài) — https://www.youtube.com/results | Số đo của trợ lý | Đo 2026-11-04; [bản lưu](Evidence/SRC-131.txt) |
+| SRC-132 | Owner trong chat: *"làm đi, discover N2, bước này phải có reseach internet nhé"* | The owner | 2026-11-04 |
 | SRC-74 | Podcastor, "How to Start a True Crime YouTube Channel" — https://podcastor.ai/blog/how-to-start-a-true-crime-youtube-channel | Hướng dẫn của công ty bán công cụ (Assumption) | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-74.txt); nguồn an toàn hơn và cảnh báo AP, Reuters |
 
 ## 8. Case studies (Hồ sơ tình huống thực chiến)

@@ -2,34 +2,37 @@
 
 | Trường | Giá trị |
 | :--- | :--- |
-| Phiên bản | 0.1 (2026-11-04) |
-| Trạng thái | Ứng viên làm video thử ([D-013](../../Decisions/D-013_pilot-candidates-n2-and-tp7.md)); chưa chọn |
-| Nối với | Clarify G1; [Sàng lọc §2.7](../../Project-Management/Initiation-phase/Discover/Research/Niche-Screening-2026-11.md) (N2); [So sánh ứng viên](../../Project-Management/Initiation-phase/Discover/Research/Candidate-Comparison-2026-11.md); epic Discover: chưa tạo |
+| Phiên bản | 1.0 (2026-11-04): Discover xong (EPIC-004) |
+| Trạng thái | Ứng viên làm video thử ([D-013](../../Decisions/D-013_pilot-candidates-n2-and-tp7.md)); Discover xong, **chờ owner duyệt Gate 2**; chưa chọn ngách |
+| Nối với | Clarify G1; [Sàng lọc §2.7](../../Project-Management/Initiation-phase/Discover/Research/Niche-Screening-2026-11.md) (N2); [So sánh ứng viên](../../Project-Management/Initiation-phase/Discover/Research/Candidate-Comparison-2026-11.md); epic Discover: [EPIC-004](../../../Tasks/epics/EPIC-004_discover-museum-object-stories/README.md) |
 
 ## At a glance
 | | |
 | :--- | :--- |
-| Ngách | Mỗi video ngắn kể câu chuyện của một hiện vật: nó là gì, ai làm, dùng để làm gì, vì sao còn lại đến nay |
-| Đạt | CR-42 và CR-43 (nhận định); nhu cầu cho chủ đề hiện vật có trên YouTube (Fact, SRC-84) |
-| Chưa biết | Kho hiện vật có hình được phép dùng và đủ cho một loạt thử (CR-44, CR-34); góc riêng (e.g. hiện vật Trung Hoa, Việt Nam) có còn trống không (CR-31, CR-33); đối thủ video ngắn |
-| Cần owner | Duyệt nguồn hình (ảnh bảo tàng là tư liệu bên thứ ba) trước video thử |
-| Tiếp theo | Discover sâu (đủ §1 đến §8, epic Discover riêng); owner duyệt Gate 2 của ngách; chỉ sau đó mới De-risk (video thử) theo [Chiến lược kiểm chứng §1a](../../Project-Management/Initiation-phase/Discover/Frameworks/Validation-Strategy.md) |
+| Ngách | Mỗi video dọc 1 đến 3 phút kể câu chuyện của một hiện vật: nó là gì, ai làm, dùng để làm gì, vì sao còn lại đến nay. Góc đề xuất: hiện vật châu Á, có mạch Việt Nam và Đông Nam Á |
+| Đạt | Qua mọi cổng của Niche-Criteria; ảnh và dữ liệu CC0 ở ít nhất ba bảo tàng; kho châu Á hàng chục nghìn hiện vật có ảnh; giọng vừa gói Starter (ước tính) |
+| Chưa đạt hoặc chưa biết | Nhu cầu tiếng Anh cho hiện vật châu Á: video ngắn hiện có ít lượt xem; lợi thế của owner chỉ ở mạch Việt Nam; RPM; giờ làm mỗi video |
+| Rủi ro chính | Kể lại thẻ mô tả bảo tàng trên ảnh tĩnh là nội dung không kiếm tiền được theo YouTube (SRC-5); cách tránh ở [Discover §4.4](../../../Tasks/epics/EPIC-004_discover-museum-object-stories/discover/README.md) |
+| Cần owner | Duyệt Gate 2: đưa AMN-8 vào De-risk không, với góc nào; duyệt dùng ảnh bảo tàng CC0 (tư liệu bên thứ ba) |
+| Tiếp theo | Discover AMN-9; sau đó De-risk hai ngách cùng điều kiện ([Chiến lược kiểm chứng §1a](../../Project-Management/Initiation-phase/Discover/Frameworks/Validation-Strategy.md)) |
+
+Chi tiết, số đo và nguồn ở [Discover của EPIC-004](../../../Tasks/epics/EPIC-004_discover-museum-object-stories/discover/README.md); các mục dưới chỉ tóm tắt.
 
 ## 1. Định vị và tâm lý học khán giả
-`TODO → Discover phase`
+Người xem dùng video để biết thông tin và giải trí (ND-1); câu mở "vật này dùng để làm gì" có ở các video thắng. Bốn góc SL-01 đến SL-04 so ở [Discover §3, §4.1](../../../Tasks/epics/EPIC-004_discover-museum-object-stories/discover/README.md).
 ## 2. Sourcing Spike: mỏ nguyên liệu
-`TODO → Discover phase`: đếm hiện vật có hình miền công cộng hoặc giấy phép mở, đọc giấy phép (CR-34, CR-44).
+The Met, Cleveland, Rijksmuseum, Art Institute of Chicago; số hiện vật có ảnh theo vùng ở [Discover §4.2](../../../Tasks/epics/EPIC-004_discover-museum-object-stories/discover/README.md) (SRC-126 đến SRC-130).
 ## 3. Khảo sát đối thủ
-`TODO → Discover phase`: kênh video ngắn về hiện vật trên TikTok và Shorts.
+Video ngắn: hiện vật chung đông, châu Á vừa, Việt Nam mỏng (SRC-131). TikTok và Reels chưa đo, `TODO → De-risk phase`. [Discover §4.3](../../../Tasks/epics/EPIC-004_discover-museum-object-stories/discover/README.md).
 ## 4. Quy trình sản xuất đối chiếu với chuỗi sản xuất chung
-`TODO → De-risk phase`
+Ảnh CC0, bản đồ, chữ, giọng Adam; ước tính ký tự ở [Discover §4.5](../../../Tasks/epics/EPIC-004_discover-museum-object-stories/discover/README.md); giờ làm `TODO → De-risk phase`.
 ## 5. Kiểm toán phản chứng
-`TODO → Discover phase`
+[Discover §5, lớp 3](../../../Tasks/epics/EPIC-004_discover-museum-object-stories/discover/README.md): nhờn khuôn là nguy cơ chính; nhu cầu tiếng Anh cho hiện vật châu Á chưa chứng minh.
 ## 6. Đối chiếu bộ tiêu chí chọn ngách
-Hiện có ở [So sánh ứng viên](../../Project-Management/Initiation-phase/Discover/Research/Candidate-Comparison-2026-11.md) (dòng N2); viết lại ở đây khi Discover của ngách xong.
+[Discover §5](../../../Tasks/epics/EPIC-004_discover-museum-object-stories/discover/README.md): lớp 0 đạt (CR-40 🟡); lớp 1 CR-31, CR-33 🟡; lớp 2 CR-38 ❔, CR-37 và CR-44 🟡.
 ## 7. Năm bẫy chết người (TR-1 đến TR-5)
-`TODO → Discover phase`
+TR-1 là rủi ro chính; [Discover §5](../../../Tasks/epics/EPIC-004_discover-museum-object-stories/discover/README.md).
 ## 8. Đối chiếu Clarify và chính sách
-`TODO → Discover phase`
+C1, C5 b, c, d và nhãn AI của các nền tảng: [Discover §4.4](../../../Tasks/epics/EPIC-004_discover-museum-object-stories/discover/README.md).
 ## 9. Kết luận và bước tiếp
-Discover sâu, owner duyệt Gate 2, rồi De-risk (D-013).
+Đề xuất: đưa vào De-risk với góc hiện vật châu Á có mạch Việt Nam, sau khi Discover AMN-9 xong. Owner duyệt Gate 2.

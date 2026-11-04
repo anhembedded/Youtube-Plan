@@ -1,0 +1,68 @@
+URL: https://collectionapi.metmuseum.org/public/collection/v1.1/search?q=<từ>&hasImages=true ; https://openaccess-api.clevelandart.org/api/artworks/?q=<từ>&cc0=1&has_image=1
+Retrieved: 2026-11-04
+Note: số đo của trợ lý qua API chính thức. Tham số isPublicDomain=true của Met không đổi kết quả (bị bỏ qua), nên số Met là 'có ảnh', chưa lọc miền công cộng; mẫu 30 hiện vật 'Vietnam' ở dưới (1 lỗi 404) cho tỷ lệ miền công cộng có ảnh. Từ khóa khớp mọi trường, nên có kết quả lạc đề (e.g. ảnh chụp ở New York).
+---
+
+## Số kết quả
+source	query	total
+met	Vietnam	197
+met&isPublicDomain=true	Vietnam	197
+cma_cc0	Vietnam	15
+met	China	18908
+met&isPublicDomain=true	China	18908
+cma_cc0	China	3115
+met	Japan	22122
+met&isPublicDomain=true	Japan	22122
+cma_cc0	Japan	3540
+met	Korea	793
+met&isPublicDomain=true	Korea	793
+cma_cc0	Korea	504
+met	Thailand	580
+met&isPublicDomain=true	Thailand	580
+cma_cc0	Thailand	31
+met	Cambodia	150
+met&isPublicDomain=true	Cambodia	150
+cma_cc0	Cambodia	76
+met	Indonesia	2660
+met&isPublicDomain=true	Indonesia	2660
+cma_cc0	Indonesia	73
+met	India	4697
+met&isPublicDomain=true	India	4697
+cma_cc0	India	3509
+met	Egypt	21212
+met&isPublicDomain=true	Egypt	21212
+cma_cc0	Egypt	1711
+met	Greece	21744
+met&isPublicDomain=true	Greece	21744
+cma_cc0	Greece	267
+
+## Mẫu 29 hiện vật Met khớp 'Vietnam' (random seed 1)
+37621	Crescent-Shaped Ax Head (Chandrasa)	ca. 500 BCE–300 CE	Indonesia	Metalwork	isPublicDomain=True	image=yes
+51923	Small bell	500 BCE–300 CE	Vietnam (North) or China (South)	Metalwork	isPublicDomain=True	image=yes
+505266	Đàn tranh	late 19th–early 20th century	Vietnamese	Chordophone-Zither	isPublicDomain=False	image=no
+40001	Dish with Recumbent Elephant Surrounded by Clouds	15th–16th century	Vietnam	Ceramics	isPublicDomain=True	image=yes
+38314	Standing Shiva or Temple Guardian (Dvarapala)	ca. first half of the 10th century	Vietnam (Champa)	Sculpture	isPublicDomain=True	image=yes
+51925	Large Ring with Figural Decoration	500 BCE–300 CE	Vietnam (North, Highlands)	Jewelry	isPublicDomain=True	image=yes
+51940	Dagger Hilt	500 BCE–300 CE	Vietnam (North)	Metalwork	isPublicDomain=True	image=yes
+53502	Small Drum	500 BCE–300 CE	Vietnam (North)	Metalwork	isPublicDomain=True	image=yes
+714692	Cigarette No. 118, New York	1972, printed June 1974		Photographs	isPublicDomain=False	image=no
+51911	Asymmetric Pediform Hafted Ax with Striated Decoration	500 BCE–300 CE	Vietnam (North)	Metalwork	isPublicDomain=True	image=yes
+37759	Large Pediform Ax with Animals, Boat and "Feather Man"	ca. 500 BCE–300 CE	Vietnam	Metalwork	isPublicDomain=True	image=yes
+853981	Ewer with makara spout with lotus-form cover	13th century	Vietnam, Hong River region	Ceramics	isPublicDomain=True	image=yes
+51170	Standing Avalokiteshvara, the Bodhisattva of Infinite Compassion	ca. 7th century	Vietnam	Sculpture	isPublicDomain=True	image=yes
+51915	Eccentric Ax Blade with Pierced Decoration	500 BCE–300 CE	Vietnam (North)	Metalwork	isPublicDomain=True	image=yes
+51932	Miniature Cauldron	500 BCE–300 CE	Vietnam (North)	Metalwork	isPublicDomain=True	image=yes
+38313	Shiva Seated on Nandi, Flanked by Consorts (Tympanum)	ca. first half of the 10th century or earlier	Vietnam (Champa)	Sculpture	isPublicDomain=True	image=yes
+831168	My First Day in Vietnam, Mekong Delta, Vietnam	1964		Photographs	isPublicDomain=False	image=no
+714840	Cigarette No. 85, New York	1972, printed Fall 1975		Photographs	isPublicDomain=False	image=no
+51938	Handle (?) with Pellet Bells	500 BCE–300 CE	Vietnam (North)	Metalwork	isPublicDomain=True	image=yes
+51942	Dagger with a Handle in the Form of a Male Figure	500 BCE–300 CE	Vietnam	Metalwork	isPublicDomain=True	image=yes
+38545	Large Incised Dish	15th–16th century	Vietnam	Ceramics	isPublicDomain=True	image=yes
+851621	Democracy Blood Censorship Police...	1970		Prints	isPublicDomain=False	image=no
+853980	Ewer with makara spout	ca. 14th century	Vietnam, Hong River region	Ceramics	isPublicDomain=True	image=yes
+54121	Seated Male Figure	500 BCE–300 CE	Vietnam	Sculpture	isPublicDomain=True	image=yes
+827937	Kent State	1970		Prints	isPublicDomain=False	image=no
+282397	Dong Thap, Southern Vietnam	1994		Photographs	isPublicDomain=False	image=no
+25370	Short Sword	ca. 5th–2nd century BCE	Vietnamese	Swords	isPublicDomain=True	image=yes
+53252	Hollow Bangle	300 BCE–CE 400	Thailand or Vietnam	Jewelry	isPublicDomain=True	image=yes
+51941	Dagger	500 BCE–300 CE	Vietnam (North) or Korea	Metalwork	isPublicDomain=True	image=yes
