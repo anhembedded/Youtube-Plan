@@ -66,6 +66,17 @@ Giới hạn về hình: cả video dựa trên một ảnh hiện vật cộng 
 - **Giọng:** trầm, chậm, kể chuyện bảo tàng; không kịch hóa. Tốc độ 1.0 (mặc định; công cụ cho 0,7 đến 1,2, giá trị cực có thể làm giảm chất lượng, SRC-153).
 - **Ngừng và nhấn:** model Eleven v4 không nhận thẻ `<break>`; ngừng bằng thẻ âm thanh, dấu ba chấm và cách ngắt câu (SRC-153). Dùng `[short pause]` ở các chỗ đánh dấu trong §4. Nhấn: "Shiva" (SC-1), "Two readings" (SC-2), "who wrote it, and when" (SC-8).
 - **Thẻ được dùng:** `[short pause]`, `[thoughtfully]`, `[somber]`, `[quietly]`, đều nằm trong các thẻ owner đã dùng và chấp nhận ở video trước (D-006, quan sát thứ hai); không dùng thẻ trong danh sách cấm của `.github/scripts/strip_voice_tags.py`.
+- **Bảng thẻ của công cụ** (ảnh chụp của owner, 2026-11-04, SRC-171), chia theo giọng của ngách này (điềm tĩnh, tôn trọng, PB-8):
+
+| Nhóm | Dùng được | Không dùng, vì sao |
+| :--- | :--- | :--- |
+| Delivery | `[pause]`, `[softly]`, `[slowly]` | `[whispering]` (gợi bí ẩn, trái PB-8); `[singing]`; `[voice breaking]` (thao túng cảm xúc) |
+| Cảm xúc | — | `[angry]`, `[menacing]`, `[excited]`, `[playful]`, `[bored]`, `[tired]`, `[weak]`: sai giọng của ngách |
+| Âm phát ra (vocalizations) | — | `[laughing]`, `[chuckling]`, `[scoffing]`, `[sighing]`, `[gasping]` và các thẻ khác: owner đã cấm thẻ thở dài và hít sâu ở video trước; cười hay chế giễu đặt cạnh câu trích về người Chăm (SC-7) dễ bị hiểu là chế nhạo |
+| Giọng nhân vật | — | `[witch voice]`, `[drunken voice]`, `[sleepy drowsy voice]`: không hợp |
+| Hiệu ứng âm thanh | — | Mọi thẻ (`[bell ringing]`, `[rain falling]`, `[heartbeat]`…): video 01 không có hiệu ứng (§6); thêm hiệu ứng là thêm một biến |
+
+- **Danh sách cho phép** (máy kiểm, §4): `short pause, thoughtfully, somber, quietly, pause, softly, slowly`. Thẻ ngoài danh sách thì lệnh kiểm báo lỗi; muốn thêm thẻ thì thêm vào danh sách này trước.
 - **Phát âm** (Eleven v4 hiểu IPA đặt giữa hai dấu `/`, SRC-153):
 
 | Từ | IPA trong §4 | Gợi ý đọc | Nếu đọc sai |
@@ -117,7 +128,7 @@ So here's the lesson. What a museum writes about an object is not the object. It
 [thoughtfully] And which of the nine planets is he? [short pause] Even the museum's record doesn't say.
 ```
 
-- **Kiểm trước khi tạo:** chạy `python3 .github/scripts/strip_voice_tags.py <file> --check` trên văn bản này; mã 0 là không có thẻ cấm.
+- **Kiểm trước khi tạo:** `python3 .github/scripts/strip_voice_tags.py S2_facts-and-script.md --markdown --check --allow="short pause,thoughtfully,somber,quietly,pause,softly,slowly"`; mã 0 là không có thẻ cấm và không có thẻ ngoài danh sách cho phép (§3). Bản ngày 2026-11-04: mã 0.
 - **Ghi lại sau khi tạo:** số dư credit trước và sau, số lần tạo lại, thời lượng file (PB-4, PB-13, PB-14), ở `Results.md` của video.
 
 ## 5. Chữ trên màn hình và phụ đề

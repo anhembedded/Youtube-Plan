@@ -345,6 +345,7 @@ Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. R
 | SRC-168 | YouTube Help, "Change the language of your uploaded video" — https://support.google.com/youtube/answer/6304325 : ngôn ngữ video giúp phụ đề và dịch | Chính sách nền tảng | Kiểm tra 2026-11-04; [bản lưu](Evidence/SRC-168.txt) |
 | SRC-169 | Owner trong chat: *"cái thông số này cũng nên làm discover"*, kèm 5 ảnh chụp YouTube Studio > Settings (Upload defaults, Channel) | The owner | 2026-11-04 |
 | SRC-170 | Owner trong chat: 3 ảnh chụp thư viện giọng ElevenLabs (nhóm "Best Voices for v4" và "All Library Voices") | The owner | 2026-11-04 |
+| SRC-171 | Owner trong chat: 2 ảnh chụp bảng thẻ giọng của ElevenLabs (cảm xúc, vocalizations, delivery, character, sound effects) | The owner | 2026-11-04 |
 | SRC-74 | Podcastor, "How to Start a True Crime YouTube Channel" — https://podcastor.ai/blog/how-to-start-a-true-crime-youtube-channel | Hướng dẫn của công ty bán công cụ (Assumption) | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-74.txt); nguồn an toàn hơn và cảnh báo AP, Reuters |
 
 ## 8. Case studies (Hồ sơ tình huống thực chiến)
