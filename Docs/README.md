@@ -22,7 +22,8 @@
 | [Đối thủ và khởi động](Project-Management/Initiation-phase/Discover/Research/Competitors-and-Cold-Start.md) | 2 Discover | 1.0 Chuyển từ Discover §3 |
 | [Strategy 1 và 2](Project-Management/Initiation-phase/Discover/Research/Strategy-Original-vs-Churn-and-Burn.md) | 2 Discover | 1.0 Chuyển từ Discover §5 |
 | [Tín hiệu tăng trưởng](Project-Management/Initiation-phase/Discover/Research/Growth-Signals.md) | 2 Discover | 1.0 Chuyển từ Discover §7 |
-| [Nền tảng và điều kiện kiếm tiền theo quốc gia](Project-Management/Initiation-phase/Discover/Research/Platforms-and-Monetization-2026-11.md) | 2 Discover | 0.1 TikTok, YouTube, Facebook, Spotify, Snapchat cho owner ở Việt Nam; chỉ số chứng minh ngách KPI-1 đến KPI-8 (đề xuất) |
+| [Nền tảng và điều kiện kiếm tiền theo quốc gia](Project-Management/Initiation-phase/Discover/Research/Platforms-and-Monetization-2026-11.md) | 2 Discover | 0.1 TikTok, YouTube, Facebook, Spotify, Snapchat cho owner ở Việt Nam |
+| [Chiến lược kiểm chứng ngách](Project-Management/Initiation-phase/Discover/Frameworks/Validation-Strategy.md) | 2 Discover | 0.1 đề xuất, dùng chung mọi ngách: loạt video ngắn, KPI-1 đến KPI-8, quy tắc giữ, chỉnh, bỏ |
 | [AMN-1 Extreme Survival](Niches/AMN-1_Extreme-Survival/Niche.md) | 2 Discover (Sourcing Spike) | 1.1 Đã rà soát: số liệu SRC-24 là Assumption |
 | [AMN-2 Dark Investigative](Niches/AMN-2_Dark-Asian-Investigative/Niche.md) | 2 Discover (Sourcing Spike) | 1.1 Đã rà soát; không được chọn (D-002) |
 | [System Thinking](Project-Management/Initiation-phase/Discover/Frameworks/System-Thinking.md) | 2 Discover | 2.1 Đã rà soát: gỡ diễn đạt tuyệt đối |

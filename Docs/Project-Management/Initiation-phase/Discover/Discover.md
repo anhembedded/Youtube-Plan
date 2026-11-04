@@ -25,14 +25,14 @@
 | Thuật toán dùng tín hiệu nào (G7) | [Tín hiệu tăng trưởng](Research/Growth-Signals.md) | Hai Fact, phần còn lại Assumption |
 | Chính sách, bản quyền, khai báo AI (C5) | [Chính sách YouTube](Frameworks/YouTube-Policies-Compliance.md) | Khung chung; quy chuẩn riêng của ngách viết sau khi chọn |
 | Công cụ và chi phí (G4, C2) | [AI-Tools-Benchmark](Research/AI-Tools-Benchmark.md); ElevenLabs đã mua ([D-006](../../../Decisions/D-006_use-elevenlabs-starter-for-pilot.md)) | Chuỗi sản xuất chờ ngách mới |
-| Nền tảng nào trả tiền cho owner ở Việt Nam; dữ liệu nào chứng minh ngách thành công | [Nền tảng và kiếm tiền](Research/Platforms-and-Monetization-2026-11.md) | Phiên bản 0.1; chờ owner duyệt hướng nền tảng |
+| Nền tảng nào trả tiền cho owner ở Việt Nam; dữ liệu nào chứng minh ngách thành công | [Nền tảng và kiếm tiền](Research/Platforms-and-Monetization-2026-11.md); [Chiến lược kiểm chứng](Frameworks/Validation-Strategy.md) (dùng chung mọi ngách) | Phiên bản 0.1; chờ owner duyệt |
 | Chọn ngách theo tiêu chí nào | [Niche-Criteria](Frameworks/Niche-Criteria.md) (nguồn duy nhất); nhu cầu có nguồn: [Demand-Criteria](Frameworks/Demand-Criteria.md) | Phiên bản 1.0 |
 
 ## 2. Bản đồ thư mục Discover
 | Thư mục | Chứa |
 | :--- | :--- |
 | `Discover/` | Chỉ tài liệu tổng kết này |
-| `Discover/Frameworks/` | Khung, tiêu chí, quy tắc, đề bài thử: Niche-Criteria, Demand-Criteria, Failure-Traps, System-Thinking, YouTube-Policies-Compliance, CR-22_Visual-Cost-Test |
+| `Discover/Frameworks/` | Khung, tiêu chí, quy tắc, đề bài thử: Niche-Criteria, Demand-Criteria, Failure-Traps, System-Thinking, YouTube-Policies-Compliance, Validation-Strategy, CR-22_Visual-Cost-Test |
 | `Discover/Research/` | Nghiên cứu và phân tích: Market-and-Genres, Competitors-and-Cold-Start, Strategy-Original-vs-Churn-and-Burn, Growth-Signals, Platforms-and-Monetization, AI-Tools-Benchmark, Niche-Screening, Candidate-Comparison, Niche-Red-Team |
 | `Docs/Niches/` | Hồ sơ từng ngách và video ([Sổ ngách](../../../Niches/README.md)) |
 
@@ -57,7 +57,7 @@
 | DS-16 | Quy tắc C1 (không hình của bên thứ ba) chặt hơn thông lệ của ngách án: chính sách YouTube không cấm hình vụ án có ngữ cảnh, và hai hướng dẫn ngách nêu nhiều nguồn hình hợp pháp (Assumption). | T-B chỉ đo một loại hình (slide chữ); cần owner quyết có ngoại lệ C1 hay không ([phân tích](../../../Niches/AMN-2_Dark-Asian-Investigative/Research/Crime-Niche-Visual-Sourcing.md)). | SRC-73; SRC-74, SRC-75 (Assumption) |
 | DS-17 | Kho nguồn và khoảng trống thông tin sang tiếng Anh của từng ngách chưa được đếm; ">4.500 hồ sơ" là giả định (SRC-24). | Có thể làm cạn kho trước video số 50 (R-10); cần đếm CR-23, CR-24 ([Niche-Red-Team §4](Research/Niche-Red-Team.md)). | SRC-24 (Assumption); SRC-43, SRC-44 (vụ pilot đã có bài tiếng Anh) |
 | DS-18 | Ứng viên AMN-4 (lịch sử Trung Quốc) thỏa phần lớn khung đánh giá của §2 ở các trụ cột nguồn, an toàn và tài sản dài hạn; chưa biết ở độ phủ tiếng Anh, đối thủ, RPM và giờ mỗi video (§2.8). | Cần bài thử 2 phút theo khuôn CR-22 và đếm độ phủ tiếng Anh trên mẫu 20 chủ đề trước khi owner duyệt. | SRC-76, SRC-77, SRC-79, SRC-80 |
-| DS-19 | Chương trình trả tiền theo lượt xem tùy nơi người làm sống. Owner ở Việt Nam: YouTube Partner Program mở, TikTok Creator Rewards và Spotify Partner Program không mở. | Ý "TikTok lấy tiền trước" không dùng được; TikTok chỉ là nơi đo khán giả, tiền đầu tiên từ YouTube (cả Shorts). Ngách đề xuất (video dài) phải chấm lại nếu đổi sang video ngắn ([Nền tảng và kiếm tiền](Research/Platforms-and-Monetization-2026-11.md)). | SRC-113, SRC-114, SRC-115, SRC-116 |
+| DS-19 | Chương trình trả tiền theo lượt xem tùy nơi người làm sống. Owner ở Việt Nam: YouTube Partner Program mở, TikTok Creator Rewards và Spotify Partner Program không mở. | Ý "TikTok lấy tiền trước" không dùng được; TikTok chỉ là nơi đo khán giả, tiền đầu tiên từ YouTube (cả Shorts). Mọi ngách được kiểm chứng bằng cùng một quy trình video ngắn ([Chiến lược kiểm chứng](Frameworks/Validation-Strategy.md)). | SRC-113, SRC-114, SRC-115, SRC-116 |
 
 
 

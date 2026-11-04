@@ -25,7 +25,8 @@ Files marked *(not written yet)* are created in a later phase; until then, say s
 | Meaning of a project term, retired terms | `Docs/VOCABULARY/README.md` |
 | Case studies, architectural trade-offs, interview portfolio | `Docs/Case-Studies/` |
 | Milestones and the epic roadmap | `Docs/Project-Management/Plan/Plan.md` *(not written yet)* |
-| Platforms, which pay a creator in the owner's country (Vietnam), proof-of-niche metrics KPI-n | `Docs/Project-Management/Initiation-phase/Discover/Research/Platforms-and-Monetization-2026-11.md`; re-check a platform's country list on its official page before any gate |
+| Platforms, which pay a creator in the owner's country (Vietnam) | `Docs/Project-Management/Initiation-phase/Discover/Research/Platforms-and-Monetization-2026-11.md`; re-check a platform's country list on its official page before any gate |
+| How any niche is validated (short-video test batch, KPI-n, keep, adjust or drop) | `Docs/Project-Management/Initiation-phase/Discover/Frameworks/Validation-Strategy.md`; niche-agnostic: never tie it to one niche, and changing niche reruns it unchanged |
 | Candidate niches, their folders, their videos and Discover epics | `Docs/Niches/README.md` |
 | Proposals, epics and standalone tasks (the board) | `Tasks/README.md` |
 | Repository layout, IDs and the decision process | `Tasks/proposal/PRO-001.md` (accepted) |
