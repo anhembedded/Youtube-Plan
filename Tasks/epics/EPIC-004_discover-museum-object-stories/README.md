@@ -1,6 +1,6 @@
 # EPIC-004 — Discover ngách Câu chuyện một hiện vật bảo tàng (AMN-8)
 
-- **Status:** 🟡 Discover xong; chờ owner duyệt Gate 2
+- **Status:** 🟡 Discover chưa xong: thiếu DA-2 đến DA-5 (EPIC-004G); Gate 2 treo
 - **Origin:** Owner, 2026-11-04: *"tui chon 2 ứng viên, N2 và TP-7"*, *"làm đi, discover N2, bước này phải có reseach internet nhé"* ([D-013](../../../Docs/Decisions/D-013_pilot-candidates-n2-and-tp7.md))
 - **North star:** hồ sơ ngách [Niche.md](../../../Docs/Niches/AMN-8_Museum-Object-Stories/Niche.md); [Discover của epic](discover/README.md); tiêu chí [Niche-Criteria](../../../Docs/Project-Management/Initiation-phase/Discover/Frameworks/Niche-Criteria.md); [Chiến lược kiểm chứng §1a](../../../Docs/Project-Management/Initiation-phase/Discover/Frameworks/Validation-Strategy.md)
 - **Phases:** Charter: skipped — Clarify 2.2 và D-013 cho phạm vi · Discover: written · De-risk: skipped — chỉ mở sau khi owner duyệt Gate 2 của AMN-8 · Decisions: chưa có
@@ -31,6 +31,7 @@
 | [EPIC-004C](completed/EPIC-004C_competitors.md) | Đối thủ: tài khoản video ngắn và kênh dài về hiện vật trên TikTok, Shorts, Reels | EPIC-004A | 🔴 | ✅ Done (2026-11-04) |
 | [EPIC-004D](completed/EPIC-004D_policy.md) | Chính sách: kể lại từ mô tả bảo tàng có bị coi là đọc lại tài liệu không; nhãn AI; quyền chữ mô tả | None | 🔴 | ✅ Done (2026-11-04) |
 | [EPIC-004E](completed/EPIC-004E_production-estimate.md) | Chuỗi sản xuất ước tính: hình từ ảnh hiện vật, độ dài lời đọc, giờ mỗi video (ước tính ghi rõ, đo ở De-risk) | EPIC-004B | 🟡 | ✅ Done (2026-11-04) |
+| [EPIC-004G](incomplete/EPIC-004G_psychology-society-behaviour-market.md) | Tâm lý, xã hội, hành vi, thị trường (DA-2 đến DA-5); vòng phản hồi (DA-10); chấm lại và đề xuất Gate 2 | EPIC-004A đến F | 🔴 | 🔵 Planned |
 | [EPIC-004F](completed/EPIC-004F_synthesis.md) | Tổng hợp: chấm bốn lớp Niche-Criteria, phản chứng, TR-1 đến TR-5, DS, Niche.md, đề xuất Gate 2 cho owner | EPIC-004A đến E | 🟡 | ✅ Done (2026-11-04) |
 
 ## 4. Phase exit criteria
@@ -42,5 +43,6 @@
 Kịch bản, video thử, tài khoản, đăng bài, đo giờ thật (De-risk, sau Gate 2); AMN-9 (epic riêng, sau).
 
 ## Notes (newest first)
+- **2026-11-04** — Đối chiếu với mười mảng bằng chứng (Niche-Criteria §4): thiếu DA-2 đến DA-5; thêm EPIC-004G; Gate 2 treo.
 - **2026-11-04** — Xong A đến F. Nguồn ảnh CC0 có ở ba bảo tàng; video ngắn về hiện vật Việt Nam, Đông Nam Á mỏng và ít lượt xem; rủi ro chính là nội dung tái sử dụng (SRC-5). Đề xuất Gate 2 ở [Discover §7](discover/README.md).
 - **2026-11-04** — Lập epic theo yêu cầu của owner; 6 task con.

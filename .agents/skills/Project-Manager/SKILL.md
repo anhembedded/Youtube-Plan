@@ -28,6 +28,7 @@ Files marked *(not written yet)* are created in a later phase; until then, say s
 | Platforms, which pay a creator in the owner's country (Vietnam) | `Docs/Project-Management/Initiation-phase/Discover/Research/Platforms-and-Monetization-2026-11.md`; re-check a platform's country list on its official page before any gate |
 | How any niche is validated (short-video test batch, KPI-n, keep, adjust or drop) | `Docs/Project-Management/Initiation-phase/Discover/Frameworks/Validation-Strategy.md`; niche-agnostic: never tie it to one niche, and changing niche reruns it unchanged |
 | Candidate niches, their folders, their videos and Discover epics | `Docs/Niches/README.md` |
+| Doing the Discover of one niche (ten evidence areas, output template) | `.agents/skills/discover-niche/SKILL.md` |
 | Proposals, epics and standalone tasks (the board) | `Tasks/README.md` |
 | Repository layout, IDs and the decision process | `Tasks/proposal/PRO-001.md` (accepted) |
 | Templates for every document type | `.agents/templates/` |
@@ -63,7 +64,7 @@ Read `Docs/README.md` first (once it exists), then only what the task touches. D
     - **Mandatory Falsification (Anti-Confirmation Bias):** Never weight a matrix solely around downstream ease (e.g. fast visual rendering or theoretical RPM) to justify a favored idea. Always run the 3 Falsification Questions: *"Where does raw material come from at video #50?"*, *"Does this trigger primal human psychology or will viewers habituate after 3 videos?"*, and *"What single omitted variable would kill this option?"*
 
 11. **Niche and video work:** every candidate niche has its own folder `Docs/Niches/AMN-n_slug/` and its own Discover epic `Tasks/epics/EPIC-nnn_discover-<slug>/` (`.agents/skills/create-epic/SKILL.md` §3.1), so the owner can drop one niche and start another without touching the first.
-    - Write the niche file from `.agents/templates/niche.md`; put a document that concerns only that niche inside its folder, and a framework, criterion or tool shared by all niches in the gate folder (framework §3).
+    - Run the niche's Discover with `.agents/skills/discover-niche/SKILL.md` (all ten evidence areas of Niche-Criteria §4, internet research). Write the niche file from `.agents/templates/niche.md`; put a document that concerns only that niche inside its folder, and a framework, criterion or tool shared by all niches in the gate folder (framework §3).
     - Each video gets `Videos/<topic>-<year>/` under its niche (`Facts-and-Script.md`, `Visual-Prompts.md`, later `Results.md`).
     - Evaluate a niche only against `Docs/Project-Management/Initiation-phase/Discover/Frameworks/Niche-Criteria.md`, the single source of niche criteria: apply its four layers in order (layer 0 gates, layer 1 differentiators, layer 2 sustainability, layer 3 falsification) and record each cell as ✅, 🟡, ❌ or ❔ with its evidence. Never define a niche criterion in any other document; a new lesson becomes a new CR row there (next free number, with the lesson that produced it), and other documents cite the ID.
     - Keep the comparison of open candidates in one table (`Candidate-Comparison-*.md`, at most five columns per part) and refresh it when a candidate or criterion changes.

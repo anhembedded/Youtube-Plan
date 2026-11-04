@@ -1,12 +1,12 @@
 # Bộ tiêu chí chọn ngách (nguồn duy nhất)
 
-**Phiên bản:** 1.1 (2026-11-04: thêm CR-42 đến CR-44 cho video ngắn, theo [D-012](../../../../Decisions/D-012_validate-niche-with-short-video-first.md)); 1.0 (2026-11-03) · **Thay cho:** các tiêu chí rải rác ở [ma trận 5 trụ cột cũ](../Research/Market-and-Genres-2026-11-02.md), Discover §9.1 cũ (CR-22), [Niche-Red-Team §4](../Research/Niche-Red-Team.md) (CR-23, CR-24) và [Demand-Criteria](Demand-Criteria.md) (CR-30 đến CR-37)
+**Phiên bản:** 1.2 (2026-11-04: thêm §4, mười mảng bằng chứng DA-1 đến DA-10 mà Discover của mọi ngách phải phủ; một ô chỉ được ✅ khi mảng nuôi nó có bằng chứng) · 1.1 (2026-11-04: thêm CR-42 đến CR-44 cho video ngắn, theo [D-012](../../../../Decisions/D-012_validate-niche-with-short-video-first.md)); 1.0 (2026-11-03) · **Thay cho:** các tiêu chí rải rác ở [ma trận 5 trụ cột cũ](../Research/Market-and-Genres-2026-11-02.md), Discover §9.1 cũ (CR-22), [Niche-Red-Team §4](../Research/Niche-Red-Team.md) (CR-23, CR-24) và [Demand-Criteria](Demand-Criteria.md) (CR-30 đến CR-37)
 
 ## At a glance
 | | |
 | :--- | :--- |
 | Mục đích | Một chỗ duy nhất định nghĩa cách chấm một ngách ứng viên. Tài liệu khác chỉ trích mã ở đây, không định nghĩa lại |
-| Cách dùng | Áp theo thứ tự 4 lớp (§1): lớp 0 loại ngay, lớp 1 phân biệt, lớp 2 bền vững, lớp 3 phản chứng. Không cộng điểm |
+| Cách dùng | Trước khi chấm, Discover của ngách phủ đủ mười mảng bằng chứng (§4). Sau đó áp theo thứ tự 4 lớp (§1): lớp 0 loại ngay, lớp 1 phân biệt, lớp 2 bền vững, lớp 3 phản chứng. Không cộng điểm |
 | Thêm tiêu chí | Chỉ thêm ở đây, lấy mã CR tiếp theo, ghi bài học nào sinh ra nó |
 | Không thuộc đây | Tiêu chí chọn công cụ (CR-1 đến CR-5, [AI-Tools-Benchmark](../Research/AI-Tools-Benchmark.md)), tiêu chí tuân thủ của từng video (CR-6 đến CR-9, [chính sách](YouTube-Policies-Compliance.md)), chất lượng nội dung (PSY, L-1 đến L-5, [System Thinking](System-Thinking.md)), nghiệm thu dự án (AC1 đến AC6, [Clarify](../../Clarify/Clarify.md)); cách kiểm chứng ngách bằng số liệu thật ([Chiến lược kiểm chứng](Validation-Strategy.md)) |
 
@@ -47,6 +47,7 @@
 3. **Năm bẫy chết người TR-1 đến TR-5** ([Failure-Traps](Failure-Traps.md)): kiểm cho định dạng của ngách, ghi cách phòng.
 
 ## 2. Cách chấm và ghi kết quả
+- Một ô chỉ được ✅ khi mảng bằng chứng nuôi nó (§4) có kết luận có nguồn. Mảng chưa làm thì ô là ❔, dù nhận định có vẻ tốt.
 - Mỗi ô một mức: ✅ đạt, 🟡 một phần hoặc có rủi ro, ❌ không đạt, ❔ chưa đo. Ô dựa trên số đo phải có nguồn; ô dựa trên nhận định ghi là nhận định.
 - Một ❌ ở lớp 0 là loại. Giữa các ứng viên còn lại, ưu tiên ứng viên đạt cả CR-31 và CR-33.
 - Bảng so sánh chia thành nhiều phần, mỗi phần tối đa 5 cột. Bảng hiện hành: [Candidate-Comparison](../Research/Candidate-Comparison-2026-11.md).
@@ -66,3 +67,20 @@
 | Ba bẫy hệ thống, ba câu hỏi bác bỏ, TR-1 đến TR-5 | Discover §2.4, §4; quy trình chọn ngách | Lớp 3 |
 | "Không dùng tư liệu bên thứ ba", Strategy 1 | Clarify C1, Discover §5 | CR-40 |
 | "Owner không đọc tiếng Trung" | Q-006, R-8 | CR-41 |
+
+## 4. Mười mảng bằng chứng của Discover một ngách
+Discover của mọi ngách phủ đủ mười mảng, mỗi mảng có kết luận có nguồn, hoặc ghi rõ phần chuyển sang De-risk và vì sao (chỉ số đo thật trên video). Sinh ra từ: Discover của AMN-8 bỏ sót tâm lý, xã hội, hành vi và thị trường (2026-11-04).
+
+| ID | Mảng | Câu hỏi phải trả lời | Dùng khung | Nuôi tiêu chí |
+| :--- | :--- | :--- | :--- | :--- |
+| DA-1 | Định vị và góc | Ngách hẹp đến đâu; các góc có thể (SL) và góc nào còn chỗ | Danh mục giải pháp (SL) | CR-31, CR-33, CR-42 |
+| DA-2 | Tâm lý khán giả | Cơ chế nào giữ người xem (PSY), có nhờn sau vài video không, động cơ của người xem (MV) | [System-Thinking §2.2, §3.4](System-Thinking.md); [Demand-Criteria](Demand-Criteria.md) | CR-30, CR-43, lớp 3 |
+| DA-3 | Xã hội và văn hóa | Nhóm khán giả nào thấy mình trong nội dung (bản sắc, cộng đồng); tranh luận xã hội, chủ đề nhạy cảm gắn với ngách | [Demand-Criteria](Demand-Criteria.md) (ND) | CR-30, CR-36, CR-33 |
+| DA-4 | Hành vi trên nền tảng | Người xem lướt, xem hết, theo dõi ra sao với loại nội dung này; tín hiệu đề xuất của từng nền tảng | [Growth-Signals](../Research/Growth-Signals.md); [Chiến lược kiểm chứng §4](Validation-Strategy.md) | CR-43, CR-39 |
+| DA-5 | Thị trường | Quy mô và chân dung khán giả; xu hướng; giá trị với nhà quảng cáo; cách kiếm tiền và độ trễ dòng tiền | [Nền tảng và kiếm tiền](../Research/Platforms-and-Monetization-2026-11.md) | CR-32, CR-38 |
+| DA-6 | Nguồn và quyền | Video số 50 lấy ở đâu; giấy phép đọc trên trang chính thức; owner kiểm chứng được không | — | CR-23, CR-34, CR-41, CR-44 |
+| DA-7 | Đối thủ | Ai đang làm, trên từng nền tảng, góc nào đã có người | — | CR-31, CR-32 |
+| DA-8 | Chính sách và rủi ro | Điều nào của các nền tảng áp vào ngách (C5); người thật; nhãn AI | [YouTube-Policies-Compliance](YouTube-Policies-Compliance.md); Clarify C5 | CR-36, CR-40 |
+| DA-9 | Sản xuất và chi phí | Hình làm thế nào, giọng tốn bao nhiêu, giờ mỗi video (ước tính ghi rõ; đo ở De-risk) | [CR-22](CR-22_Visual-Cost-Test.md) | CR-35, CR-37, CR-22, CR-44 |
+| DA-10 | Hệ thống và phản chứng | Vòng phản hồi, độ trễ, biến số bị bỏ sót; ba câu hỏi bác bỏ, ba bẫy, TR-1 đến TR-5 | [System-Thinking](System-Thinking.md); [Failure-Traps](Failure-Traps.md) | Lớp 3 |
+

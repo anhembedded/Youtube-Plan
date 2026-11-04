@@ -2,10 +2,10 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 1.0 (2026-11-04): A đến F làm xong trong một buổi, có nghiên cứu trên internet |
-| Status | Xong Discover; chờ owner duyệt Gate 2 của AMN-8 |
+| Version | 1.1 (2026-11-04): đối chiếu với mười mảng bằng chứng DA-1 đến DA-10 (Niche-Criteria §4); thiếu DA-2 đến DA-5, chấm lại các ô chúng nuôi; Gate 2 treo · 1.0: A đến F |
+| Status | **Chưa xong**: thiếu tâm lý, xã hội, hành vi, thị trường (DA-2 đến DA-5, EPIC-004G); Gate 2 treo |
 | Inputs | [Sàng lọc §2.7](../../../../Docs/Project-Management/Initiation-phase/Discover/Research/Niche-Screening-2026-11.md) (N2); [Niche.md](../../../../Docs/Niches/AMN-8_Museum-Object-Stories/Niche.md); [Niche-Criteria](../../../../Docs/Project-Management/Initiation-phase/Discover/Frameworks/Niche-Criteria.md); số đo 2026-11-04 |
-| Next step | Owner duyệt Gate 2 (§7) |
+| Next step | EPIC-004G, rồi chấm lại và đề xuất Gate 2 |
 
 **Câu hỏi nghiên cứu:** *Kể câu chuyện của một hiện vật bảo tàng trong video dọc 1 đến 3 phút, có chỗ đứng không, khi biết nguồn ảnh và giấy phép, đối thủ, chính sách và chi phí?*
 
@@ -14,6 +14,7 @@
 ## At a glance
 | | |
 | :--- | :--- |
+| Độ phủ | DA-1, DA-6, DA-7, DA-8, DA-9, DA-10 có bằng chứng; **DA-2 đến DA-5 chưa làm** |
 | Kết quả | Ngách **làm được và an toàn về nguồn**, nhưng **chỗ trống và nhu cầu ngược chiều nhau**: góc hiện vật Việt Nam và Đông Nam Á gần như chưa ai làm video ngắn, nhưng các video ngắn hiện có của góc này có lượt xem thấp; góc hiện vật nói chung có video hàng triệu lượt nhưng đông |
 | Nguồn ảnh | The Met (dữ liệu CC0), Cleveland (ảnh và dữ liệu CC0, khoảng 30.000 ảnh), Rijksmuseum (miền công cộng hoặc CC0, dùng thương mại được), Art Institute of Chicago (dữ liệu CC0, mô tả CC BY). Hiện vật châu Á có ảnh: hàng chục nghìn; Việt Nam: khoảng 200 |
 | Rủi ro lớn nhất | Chính sách YouTube không cho kiếm tiền với nội dung "chỉ đọc lại tài liệu không do mình tạo" và "trình chiếu ảnh ít lời kể" (SRC-5). Kể lại thẻ mô tả của bảo tàng trên ảnh tĩnh rơi đúng vào hai điều này |
@@ -110,23 +111,37 @@ Hiện vật là hài cốt người hoặc vật thờ còn đang thờ có th�
 - **Ước tính:** 3 video mỗi tuần, khoảng 13 video mỗi tháng: khoảng 23.000 ký tự, dưới 30.000 credit của gói Starter (SRC-94), chưa tính đọc lại. Chưa đo với giọng Adam.
 - **Hình:** ảnh CC0 độ phân giải cao (zoom, lia), bản đồ nơi tìm thấy, chữ; không cần toạ độ chính xác (CR-35). Giờ làm mỗi video: chưa biết, `TODO → De-risk phase` (KPI-7, CR-22).
 
+### 4.6 Độ phủ mười mảng bằng chứng
+| Mảng | Ở đâu | Trạng thái |
+| :--- | :--- | :--- |
+| DA-1 Định vị và góc | §3, §4.1 | Có bằng chứng |
+| DA-2 Tâm lý khán giả | — | Chưa làm (EPIC-004G) |
+| DA-3 Xã hội và văn hóa | — | Chưa làm (EPIC-004G) |
+| DA-4 Hành vi trên nền tảng | — | Chưa làm (EPIC-004G) |
+| DA-5 Thị trường | — | Chưa làm (EPIC-004G) |
+| DA-6 Nguồn và quyền | §4.2 | Có bằng chứng |
+| DA-7 Đối thủ | §4.1, §4.3 | Có bằng chứng; TikTok, Reels chuyển De-risk |
+| DA-8 Chính sách và rủi ro | §4.4 | Có bằng chứng |
+| DA-9 Sản xuất và chi phí | §4.5 | Ước tính; giờ làm chuyển De-risk |
+| DA-10 Hệ thống và phản chứng | §5 lớp 3 | Một phần; vòng phản hồi và độ trễ chưa làm (EPIC-004G) |
+
 ## 5. Chấm theo Niche-Criteria (góc làm việc SL-02, có mạch Việt Nam và Đông Nam Á)
 | Lớp | Tiêu chí | Mức | Bằng chứng |
 | :--- | :--- | :-: | :--- |
-| 0 | CR-36 Chính sách, người thật | ✅ | Không bạo lực, không người còn sống; loại hài cốt và vật thờ (§4.4) |
+| 0 | CR-36 Chính sách, người thật | 🟡 | Không bạo lực, không người còn sống; loại hài cốt và vật thờ (§4.4); chủ đề nhạy cảm xã hội chưa xét (DA-3) |
 | 0 | CR-35 Hình không cần dữ liệu khó | ✅ | Ảnh CC0 có sẵn (§4.2) |
 | 0 | CR-40 Remake, không copy | 🟡 | Ảnh là của bảo tàng (CC0); kịch bản phải tổng hợp, không đọc lại thẻ (§4.4) |
 | 0 | CR-41 Owner kiểm chứng được nguồn | ✅ | Hồ sơ bảo tàng bằng tiếng Anh; nguồn Việt Nam bằng tiếng Việt |
 | 0 | CR-42 Trọn chuyện 1–3 phút | ✅ | Một hiện vật là một đơn vị |
 | 1 | CR-31 Cung còn trống | 🟡 | Việt Nam, Đông Nam Á: mỏng; Trung Hoa, Nhật, Hàn: vừa; chung: đông (§4.1) |
 | 1 | CR-33 Lợi thế của owner | 🟡 | Chỉ có ở mạch Việt Nam (đọc nguồn tiếng Việt) |
-| 1 | CR-30 Nhu cầu có nguồn | ✅ | ND-1 (biết thông tin, giải trí) |
+| 1 | CR-30 Nhu cầu có nguồn | ❔ | Chỉ có nhãn chung ND-1; cơ chế tâm lý và nhóm khán giả chưa làm (DA-2, DA-3) |
 | 1 | CR-32 Nhu cầu kế bên | ✅ | Video ngắn hiện vật chung đến 17 triệu lượt (§4.1) |
-| 1 | CR-43 Câu mở | ✅ | Nhận định; đo bằng KPI-1 ở De-risk |
+| 1 | CR-43 Câu mở | ❔ | Nhận định chưa có cơ chế có nguồn (DA-2, DA-4); đo bằng KPI-1 ở De-risk |
 | 2 | CR-23 Kho nguồn | ✅ | Hàng chục nghìn hiện vật châu Á có ảnh (§4.2) |
 | 2 | CR-34 Quyền | ✅ | CC0 ở Cleveland, Rijksmuseum, dữ liệu Met; ảnh Met là Assumption |
 | 2 | CR-38 Doanh thu | ❔ | Không có RPM có nguồn |
-| 2 | CR-39 Lâu bền | ✅ | Hiện vật không cũ đi |
+| 2 | CR-39 Lâu bền | ❔ | Hiện vật không cũ đi, nhưng hành vi xem lại và tích lũy chưa làm (DA-4) |
 | 2 | CR-37 Một người, giọng AI | 🟡 | Giọng vừa Starter (ước tính); giờ làm chưa biết |
 | 2 | CR-44 Nhịp đăng | 🟡 | Kho đủ; giờ làm chưa đo |
 | 2 | CR-22, CR-24 | ❔ | CR-22 đo ở De-risk; CR-24 (khoảng trống theo mẫu từng chủ đề) không đo theo từng hiện vật vì hầu như hiện vật nào cũng chưa có video riêng; đo theo nhóm ở §4.1 |
@@ -149,9 +164,8 @@ Hiện vật là hài cốt người hoặc vật thờ còn đang thờ có th�
 | DS-5 | Giọng cho 13 video 2 phút mỗi tháng vừa gói Starter (ước tính) | Không cần nâng gói cho loạt thử | SRC-94 (Assumption về tốc độ đọc) |
 
 ## 7. Conclusion and Gate 2
-- **Kết luận:** AMN-8 qua mọi cổng (lớp 0) với một ô 🟡 ở CR-40 có cách tránh rõ; điểm yếu là CR-31 và CR-33 (chỉ mạnh ở mạch Việt Nam) và nhu cầu chưa chứng minh cho góc châu Á. Discover không trả lời được câu hỏi nhu cầu bằng thêm tìm kiếm; video thử trả lời được.
-- **Đề xuất cho owner (Gate 2):** đưa AMN-8 vào De-risk với góc SL-02 (hiện vật châu Á, có mạch Việt Nam và Đông Nam Á), sau khi Discover của AMN-9 xong để hai ngách vào De-risk cùng điều kiện.
-- **Owner duyệt:** Gate 2 của AMN-8 (đưa vào De-risk hay không, và góc nào).
+- **Tạm thời (bản 1.0):** AMN-8 qua cổng về nguồn và chính sách; chỗ trống và nhu cầu ngược chiều nhau.
+- **Gate 2 treo:** Discover chưa phủ tâm lý, xã hội, hành vi và thị trường (DA-2 đến DA-5), nên CR-30, CR-43, CR-39 là ❔ và CR-36 là 🟡. Đề xuất Gate 2 viết lại sau EPIC-004G.
 
 ## Sources
 - **SRC-5, SRC-6:** YouTube Help, chính sách kiếm tiền và khai báo AI.

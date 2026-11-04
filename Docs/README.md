@@ -4,10 +4,10 @@
 | Mục | Nội dung |
 | :--- | :--- |
 | Where we are | Clarify 2.1 duyệt ngày 2026-11-04 theo [D-012](Decisions/D-012_validate-niche-with-short-video-first.md) (kiểm chứng ngách bằng video ngắn trước, tiền từ YouTube, video dài sau); Discover mở lại chọn ngách (D-011); De-risk của AMN-1 tạm dừng |
-| Blocking | Owner duyệt Gate 2 của AMN-8 |
+| Blocking | Không; Gate 2 của AMN-8 chờ EPIC-004G |
 | Done | Quy trình làm việc được chấp thuận ([PRO-001](../Tasks/proposal/PRO-001.md), 2026-10-29); Chuyển đổi sang solo owner project (2026-11-02); Gate 1 Charter được owner phê duyệt (2026-11-02); Xác nhận tiêu chí Q-011; Chốt quyết định [D-002](Decisions/D-002_select-amn1-extreme-survival-niche.md) chọn ngách **AMN-1** (2026-11-02); Gate 2 được phê duyệt (2026-11-02); Bản nháp Spikes S-1 đến S-3 (bảng dữ kiện, kịch bản, preset và prompt) — chưa có vật chứng thật; C3 = 14 giờ/tuần (2026-11-02) |
 | Biggest risk | R-1: Bị từ chối bật kiếm tiền do vi phạm Reused Content / Inauthentic Content ([Approach §7](Project-Management/Initiation-phase/Approach.md#7-risk-register)) |
-| Next | (1) Owner duyệt Gate 2 của [AMN-8](Niches/AMN-8_Museum-Object-Stories/Niche.md) ([Discover EPIC-004 §7](../Tasks/epics/EPIC-004_discover-museum-object-stories/discover/README.md)); (2) Discover sâu cho [AMN-9](Niches/AMN-9_Jobs-Before-and-After-AI/Niche.md) (TP-7); (3) sau Gate 2 của cả hai: De-risk cùng điều kiện |
+| Next | (1) EPIC-004G: tâm lý, xã hội, hành vi, thị trường của [AMN-8](Niches/AMN-8_Museum-Object-Stories/Niche.md), rồi đề xuất Gate 2; (2) Discover [AMN-9](Niches/AMN-9_Jobs-Before-and-After-AI/Niche.md) theo cùng mười mảng; (3) sau Gate 2 của cả hai: De-risk cùng điều kiện |
 
 ## 2. Document map
 | Tài liệu | Giai đoạn | Trạng thái |
@@ -39,7 +39,7 @@
 | [EPIC-002 Discover ngách lịch sử](../Tasks/epics/EPIC-002_discover-chinese-history/discover/README.md) | 2 Discover (EPIC-002) | 0.1 Độ phủ tiếng Anh 20 chủ đề, quy mô kênh; các mục còn lại đang làm |
 | [Sàng lọc 4 hướng ngách mới](Project-Management/Initiation-phase/Discover/Research/Niche-Screening-2026-11.md) | 2 Discover | 0.1 Phật giáo, kiểm chứng tin, dữ liệu tự đo, mạng Trung Quốc; thứ tự đề xuất |
 | [EPIC-003 Discover truyện cổ Việt Nam để ngủ](../Tasks/epics/EPIC-003_discover-vietnamese-legends-sleep/discover/README.md) | 2 Discover (EPIC-003) | 0.1 Độ phủ 20 truyện, mảng video để ngủ |
-| [EPIC-004 Discover hiện vật bảo tàng](../Tasks/epics/EPIC-004_discover-museum-object-stories/discover/README.md) | 2 Discover (EPIC-004) | 1.0 Xong; chờ owner duyệt Gate 2 của AMN-8 |
+| [EPIC-004 Discover hiện vật bảo tàng](../Tasks/epics/EPIC-004_discover-museum-object-stories/discover/README.md) | 2 Discover (EPIC-004) | 1.1 Thiếu DA-2 đến DA-5 (EPIC-004G); Gate 2 treo |
 | [AMN-5 Vietnamese Legends for Sleep](Niches/AMN-5_Vietnamese-Legends-for-Sleep/Niche.md) | 2 Discover | 0.1 Ứng viên 1 |
 | [AMN-6 Asia Through Old Travelogues](Niches/AMN-6_Asia-Through-Old-Travelogues/Niche.md) | 2 Discover | 0.1 Ứng viên 2, chờ |
 | [AMN-7 Vietnam War for Sleep](Niches/AMN-7_Vietnam-War-for-Sleep/Niche.md) | 2 Discover | 0.1 Mới sàng lọc |
