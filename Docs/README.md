@@ -10,11 +10,12 @@ Trang theo dõi cho owner (tự sinh từ các sổ): [Docs/Status.md](Status.md
 | Waiting for the owner | Bảng [§1a](#1a-waiting-for-the-owner) |
 | Done | PRO-001 (2026-10-29); solo owner (2026-11-02); Clarify duyệt lại 2.x (D-012, 2026-11-04); Gate 2 của AMN-8 (2026-11-04); PRO-002 chấp thuận (D-015). Lịch sử AMN-1 (Gate 2 ngày 2026-11-02, bỏ ngày 2026-11-03): mục §3 |
 | Biggest risk | R-17: video bị coi là nội dung tái sử dụng hoặc rập khuôn (mọi ngách; AMN-8 là R-14); R-13: Shorts chỉ chia tiền khi giữ 10 triệu lượt xem mỗi 90 ngày ([Approach §7](Project-Management/Initiation-phase/Approach.md#7-risk-register)) |
-| Next | (1) De-risk của AMN-8 ([EPIC-006](../Tasks/epics/EPIC-006_derisk-museum-object-stories/README.md), D-017): S-1 xong (A11 Holds), tiếp theo kịch bản video thử (EPIC-006B); Q-009 trước khi đăng; (2) Discover mỏng của AMN-9 (EPIC-005 R5) sau De-risk của AMN-8 |
+| Next | (1) De-risk của AMN-8 ([EPIC-006](../Tasks/epics/EPIC-006_derisk-museum-object-stories/README.md), D-017): S-1 xong (A11 Holds); kịch bản video thử 01 chờ owner duyệt (EPIC-006B); Q-009 trước khi đăng; (2) Discover mỏng của AMN-9 (EPIC-005 R5) sau De-risk của AMN-8 |
 
 ### 1a. Waiting for the owner
 | Việc | Phương án | Khuyến nghị | Hỏi ngày |
 | :--- | :--- | :--- | :--- |
+| Duyệt kịch bản video thử 01 của AMN-8 ([S-2](Niches/AMN-8_Museum-Object-Stories/Videos/dong-duong-planetary-deity-2026/S2_facts-and-script.md), [brief](Niches/AMN-8_Museum-Object-Stories/Videos/dong-duong-planetary-deity-2026/Pilot-Brief.md)) | Duyệt; sửa; bỏ hiện vật này | Duyệt: qua 3 lần kiểm độc lập; xem riêng câu trích 1935 về người Chăm | 2026-11-04 |
 | Q-009: giới hạn của owner (lộ mặt, khai báo AI) | — | Trả lời trước video thử của AMN-8 | 2026-10-29 |
 
 Đã trả lời ngày 2026-11-04: PRO-002 điểm 4, Q-016, đường kiếm tiền (giữ tới Plan), AMN-5 và AMN-7 ([D-016](Decisions/D-016_owner-queue-follow-recommendations.md)).
@@ -53,6 +54,8 @@ Trang theo dõi cho owner (tự sinh từ các sổ): [Docs/Status.md](Status.md
 | [Discover AMN-5 truyện cổ Việt Nam để ngủ](Niches/AMN-5_Vietnamese-Legends-for-Sleep/Research/Discover.md) | 2 Discover (EPIC-003) | 0.1 Độ phủ 20 truyện, mảng video để ngủ |
 | [Discover AMN-8 hiện vật bảo tàng](Niches/AMN-8_Museum-Object-Stories/Research/Discover.md) | 2 Discover (AMN-8, EPIC-004) | 1.4 Gate 2 đã duyệt (2026-11-04) |
 | [S-1 AMN-8: danh sách 20 hiện vật](Niches/AMN-8_Museum-Object-Stories/Research/S1_object-shortlist.md) | 3 De-risk (AMN-8, EPIC-006A) | Done (2026-11-04): A11 Holds |
+| [Brief video thử 01 AMN-8](Niches/AMN-8_Museum-Object-Stories/Videos/dong-duong-planetary-deity-2026/Pilot-Brief.md) | 3 De-risk (AMN-8, EPIC-006B) | 0.3 Draft |
+| [S-2 AMN-8: dữ kiện và kịch bản video thử 01](Niches/AMN-8_Museum-Object-Stories/Videos/dong-duong-planetary-deity-2026/S2_facts-and-script.md) | 3 De-risk (AMN-8, EPIC-006B) | 0.3: chờ owner duyệt |
 | [AMN-5 Vietnamese Legends for Sleep](Niches/AMN-5_Vietnamese-Legends-for-Sleep/Niche.md) | 2 Discover | 0.1 Ứng viên 1 |
 | [AMN-6 Asia Through Old Travelogues](Niches/AMN-6_Asia-Through-Old-Travelogues/Niche.md) | 2 Discover | 0.1 Ứng viên 2, chờ |
 | [AMN-7 Vietnam War for Sleep](Niches/AMN-7_Vietnam-War-for-Sleep/Niche.md) | 2 Discover | 0.1 Mới sàng lọc |
@@ -313,6 +316,9 @@ Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. R
 | SRC-147 | Owner trong chat: *"R2, R4 go, lamf xong AMN-8 rui lam AMN-9 sau"* | The owner | 2026-11-04 |
 | SRC-148 | Allen Memorial Art Museum (Oberlin College), "Archaeological Material & Ancient Art Provenance" — https://amam.oberlin.edu/art/provenance-research/archaeological-material-ancient-art-provenance : theo Công ước UNESCO 1970, bảo tàng chỉ mua đồ khảo cổ khi có giấy tờ cho thấy nó ở ngoài nước gốc trước 17/11/1970 hoặc được xuất khẩu hợp pháp sau ngày đó | Chính sách bảo tàng | Kiểm tra 2026-11-04; [bản lưu](Evidence/SRC-148.txt) |
 | SRC-149 | Cleveland Museum of Art Open Access API — https://openaccess-api.clevelandart.org/api/artworks/ (`cc0=1`, `has_image=1`, theo tên sáu nước): 413 hiện vật; 4 có tên người buôn bị nêu; bản ghi giấy phép và nguồn gốc của 20 hiện vật trong AMN-8 S-1 | Số đo của trợ lý | Đo 2026-11-04; [bản lưu](Evidence/SRC-149.txt) |
+| SRC-150 | Howard C. Hollis, "A Cham Sculpture", The Bulletin of the Cleveland Museum of Art 22, no. 8 (10/1935), tr. 127–129 — https://archive.org/details/sim_bulletin-of-the-cleveland-museum-of-art_1935-10_22_8 : gọi tượng 1935.147 là thần Siva; chú thích về hạn chế xuất khẩu của chính quyền Pháp | Bài của bảo tàng, 1935 | Đọc 2026-11-04; [bản lưu](Evidence/SRC-150.txt) |
+| SRC-151 | VietnamPlus (TTXVN), "Bảo tồn và phát huy giá trị Di tích Quốc gia đặc biệt Phật viện Đồng Dương" (16/09/2026) — https://www.vietnamplus.vn/bao-ton-va-phat-huy-gia-tri-di-tich-quoc-gia-dac-biet-phat-vien-dong-duong-post1136442.vnp : năm 875, khai quật 1901 và 1902, hiện trạng, xếp hạng 2016 | Báo chính thống | Kiểm tra 2026-11-04; [bản lưu](Evidence/SRC-151.txt) |
+| SRC-152 | Wikipedia, "Indrapura (Champa)" — https://en.wikipedia.org/wiki/Indrapura_(Champa) : ghi Đồng Dương bị ném bom tháng 8/1969 (dẫn Southworth 2001) | Nguồn thứ cấp | Kiểm tra 2026-11-04; [bản lưu](Evidence/SRC-152.txt) |
 | SRC-74 | Podcastor, "How to Start a True Crime YouTube Channel" — https://podcastor.ai/blog/how-to-start-a-true-crime-youtube-channel | Hướng dẫn của công ty bán công cụ (Assumption) | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-74.txt); nguồn an toàn hơn và cảnh báo AP, Reuters |
 
 ## 8. Case studies (Hồ sơ tình huống thực chiến)
