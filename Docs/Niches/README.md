@@ -3,7 +3,7 @@
 ## At a glance
 | | |
 | :--- | :--- |
-| Tình trạng | **AMN-1 đã bị bỏ** ([D-011](../Decisions/D-011_drop-amn1-and-reopen-niche-selection.md)). Owner chưa chốt ngách; hai ứng viên làm video thử là [AMN-8](AMN-8_Museum-Object-Stories/Niche.md) (hiện vật bảo tàng) và [AMN-9](AMN-9_Jobs-Before-and-After-AI/Niche.md) (nghề trước và sau AI) ([D-013](../Decisions/D-013_pilot-candidates-n2-and-tp7.md)) |
+| Tình trạng | Owner chưa chốt ngách. Đang làm: [AMN-8](AMN-8_Museum-Object-Stories/Niche.md) qua Gate 2, vào De-risk trước; [AMN-9](AMN-9_Jobs-Before-and-After-AI/Niche.md) Discover sau ([D-017](../Decisions/D-017_amn8-derisk-first-amn9-later.md)). Danh mục và quy tắc: [Strategy](../Project-Management/Strategy.md) |
 | Mỗi ngách có | thư mục riêng (`Niche.md`, các tài liệu chỉ của ngách đó, `Videos/`) và một epic Discover riêng; đổi ngách không đụng vào ngách khác |
 | Dùng chung cho mọi ngách (không sửa khi đổi ngách) | Khung và tiêu chí ở thư mục cổng [Discover](../Project-Management/Initiation-phase/Discover/Discover.md): [CR-22](../Project-Management/Initiation-phase/Discover/Frameworks/CR-22_Visual-Cost-Test.md), [Crime-Niche-Visual-Sourcing](AMN-2_Dark-Asian-Investigative/Research/Crime-Niche-Visual-Sourcing.md), [Niche-Red-Team](../Project-Management/Initiation-phase/Discover/Research/Niche-Red-Team.md) |
 
@@ -16,8 +16,8 @@
 | [AMN-5_Vietnamese-Legends-for-Sleep](AMN-5_Vietnamese-Legends-for-Sleep/Niche.md) | Truyền thuyết và truyện cổ Việt Nam kể cho người lớn nghe trước khi ngủ | [EPIC-003](../../Tasks/epics/EPIC-003_discover-vietnamese-legends-sleep/README.md) | Tạm dừng (giới hạn hai ngách, PRO-002) |
 | [AMN-6_Asia-Through-Old-Travelogues](AMN-6_Asia-Through-Old-Travelogues/Niche.md) | Việt Nam và Trung Hoa qua du ký cổ | Chưa tạo | Chờ (ứng viên 2, làm sau AMN-5) |
 | [AMN-7_Vietnam-War-for-Sleep](AMN-7_Vietnam-War-for-Sleep/Niche.md) | Chiến tranh Việt Nam kể chậm để nghe trước khi ngủ | Chưa tạo | Mới sàng lọc; chờ owner quyết có làm Discover kỹ |
-| [AMN-8_Museum-Object-Stories](AMN-8_Museum-Object-Stories/Niche.md) | Câu chuyện một hiện vật bảo tàng (N2) | [EPIC-004](../../Tasks/epics/EPIC-004_discover-museum-object-stories/README.md) | **Ứng viên làm video thử** ([D-013](../Decisions/D-013_pilot-candidates-n2-and-tp7.md)); Gate 2 đã duyệt (2026-11-04); chờ De-risk cùng AMN-9 |
-| [AMN-9_Jobs-Before-and-After-AI](AMN-9_Jobs-Before-and-After-AI/Niche.md) | Nghề trước và sau AI (TP-7) | Chưa tạo | **Ứng viên làm video thử** ([D-013](../Decisions/D-013_pilot-candidates-n2-and-tp7.md)) |
+| [AMN-8_Museum-Object-Stories](AMN-8_Museum-Object-Stories/Niche.md) | Câu chuyện một hiện vật bảo tàng (N2) | [EPIC-004](../../Tasks/epics/EPIC-004_discover-museum-object-stories/README.md) | **Ứng viên làm video thử** ([D-013](../Decisions/D-013_pilot-candidates-n2-and-tp7.md)); Gate 2 đã duyệt (2026-11-04); vào De-risk trước (D-017) |
+| [AMN-9_Jobs-Before-and-After-AI](AMN-9_Jobs-Before-and-After-AI/Niche.md) | Nghề trước và sau AI (TP-7) | Chưa tạo | **Ứng viên làm video thử** ([D-013](../Decisions/D-013_pilot-candidates-n2-and-tp7.md)); Discover sau khi AMN-8 xong De-risk (D-017) |
 | (chưa có thư mục) | AMN-3 Oriental Rules Horror, Zhihu Drama, MN-1, MN-2, MN-3 | — | Đã chấm thấp hơn hoặc bị bác ở [Discover §2.6](../Project-Management/Initiation-phase/Discover/Discover.md) |
 | (chưa có thư mục) | Ngách dự phòng kiểu "án Châu Á" (DS-14) | — | Chưa đủ bằng chứng; xem DS-14 trong Discover |
 

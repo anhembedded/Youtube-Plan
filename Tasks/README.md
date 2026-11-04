@@ -19,7 +19,7 @@ Quy định tổ chức công việc (cấu trúc thư mục, quy tắc đặt I
 | [EPIC-002](epics/EPIC-002_discover-chinese-history/README.md) | Discover ngách Lịch sử Trung Quốc kể lại (AMN-4) | ⏸️ Tạm dừng: số đo cho thấy ngách đông | Chờ quyết định của owner |
 | [EPIC-003](epics/EPIC-003_discover-vietnamese-legends-sleep/README.md) | Discover ngách Truyền thuyết và truyện cổ Việt Nam để nghe trước khi ngủ (AMN-5) | ⏸️ Tạm dừng: giới hạn hai ngách cùng làm (PRO-002), ưu tiên AMN-8, AMN-9 (D-013) | Owner quyết có mở lại không |
 | [EPIC-004](epics/EPIC-004_discover-museum-object-stories/README.md) | Discover ngách Câu chuyện một hiện vật bảo tàng (AMN-8) | ✅ Discover xong; Gate 2 đã duyệt (2026-11-04) | De-risk cùng AMN-9 (epic riêng, sau Discover AMN-9) |
-| [EPIC-005](epics/EPIC-005_project-operating-system/README.md) | Hệ vận hành dự án (PRO-002) | 🟡 R0, R1, R3 xong | R2 trang chiến lược và trạng thái |
+| [EPIC-005](epics/EPIC-005_project-operating-system/README.md) | Hệ vận hành dự án (PRO-002) | 🟡 R0 đến R4 xong | R5 chạy thử trên Discover AMN-9, sau De-risk AMN-8 (D-017) |
 
 ## Standalone tasks
 

@@ -50,7 +50,7 @@ flowchart TD
    | Research (policies, market, tools, competitors) | Constitution invariant 1: primary sources, date checked, Fact / Assumption / Open question |
    | Anything about a source story | Constitution invariant 12: idea only, source recorded |
    | Status or gate questions | `.agents/skills/Project-Manager/references/framework.md` §4 |
-3. **Problem-Criteria-Solution Separation & ID Rigor:** When framing or executing a research, benchmark, or decision task, never embed solutions or tools inside the problem statement. Ensure problems have IDs (`PRB-n`), criteria have IDs (`CR-n`), candidates have IDs (`SL-n`), and options have IDs (`OPT-x`).
+3. **Problems before solutions:** follow `.agents/rules/document-rules.md` rule 12a (PRB, CR, SL, OPT).
 
 ## 5. Do the Work
 - One verifiable step at a time; record what is confirmed and what is still open.

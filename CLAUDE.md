@@ -17,4 +17,4 @@ The AI rules, skills and templates live in `.agents/` and are shared with other 
 - **Delivery.** No pull requests (owner's decision, 2026-11-02). Commit and push straight to `main`. Project documents and the board change in the same commit as the work.
 
 ## Before finishing any change
-Run `python3 .github/scripts/check_docs.py` and fix every finding; the same check runs on every push to `main` (`.github/workflows/docs-check.yml`). Then do the checks it cannot do, by reading (framework §5). Validate each Mermaid block you change (`.agents/skills/execute-task/references/mermaid-validation.md`).
+Run `python3 .github/scripts/status_page.py` (regenerates `Docs/Status.md`), then `python3 .github/scripts/check_docs.py` and fix every finding; the same check runs on every push to `main` (`.github/workflows/docs-check.yml`). Then do the checks it cannot do, by reading (framework §5). Validate each Mermaid block you change (`.agents/skills/execute-task/references/mermaid-validation.md`).

@@ -1,6 +1,8 @@
 # YouTube Plan — Project Index (Chỉ mục dự án)
 
 ## 1. Status
+Trang theo dõi cho owner (tự sinh từ các sổ): [Docs/Status.md](Status.md). Chiến lược, danh mục ngách, nhật ký đổi hướng: [Strategy](Project-Management/Strategy.md).
+
 | Mục | Nội dung |
 | :--- | :--- |
 | Where we are | Gate 1 duyệt lại (Clarify 2.x, D-012). Gate 2 theo từng ngách: AMN-8 đã qua; AMN-9 chưa bắt đầu. Hệ vận hành mới đang dựng (PRO-002, EPIC-005). Chưa có video thử nào |
@@ -8,7 +10,7 @@
 | Waiting for the owner | Bảng [§1a](#1a-waiting-for-the-owner) |
 | Done | PRO-001 (2026-10-29); solo owner (2026-11-02); Clarify duyệt lại 2.x (D-012, 2026-11-04); Gate 2 của AMN-8 (2026-11-04); PRO-002 chấp thuận (D-015). Lịch sử AMN-1 (Gate 2 ngày 2026-11-02, bỏ ngày 2026-11-03): mục §3 |
 | Biggest risk | R-17: video bị coi là nội dung tái sử dụng hoặc rập khuôn (mọi ngách; AMN-8 là R-14); R-13: Shorts chỉ chia tiền khi giữ 10 triệu lượt xem mỗi 90 ngày ([Approach §7](Project-Management/Initiation-phase/Approach.md#7-risk-register)) |
-| Next | EPIC-005 (hệ vận hành theo PRO-002): R0 dọn trạng thái, R1 xương sống giả thuyết, R2 trang chiến lược và trạng thái, R3 cưỡng chế, R4 gộp quy tắc, R5 chạy thử trên Discover mỏng của AMN-9 |
+| Next | (1) EPIC-005: R4 (gộp quy tắc), R5 sau; (2) De-risk của AMN-8: video thử đầu tiên (D-017); (3) Discover mỏng của AMN-9 sau khi AMN-8 xong De-risk |
 
 ### 1a. Waiting for the owner
 | Việc | Phương án | Khuyến nghị | Hỏi ngày |
@@ -23,6 +25,8 @@
 | [Clarify](Project-Management/Initiation-phase/Clarify/Clarify.md) | 1 Clarify | 2.2 Approved 2.1 (2026-11-04, D-012); 2.2 chỉ cập nhật C5 |
 | [Approach](Project-Management/Initiation-phase/Approach.md) | 1 Clarify | 0.6 Baseline |
 | [Stakeholders](Project-Management/Stakeholders.md) | 1 Clarify | Draft |
+| [Strategy](Project-Management/Strategy.md) | Mọi gate | 1.0 Danh mục ngách, đường kiếm tiền, nhật ký đổi hướng, checklist đổi hướng |
+| [Status](Status.md) | Mọi gate | Tự sinh từ các sổ (`.github/scripts/status_page.py`) |
 | [Vocabulary](VOCABULARY/README.md) | All | Draft |
 | [Discover](Project-Management/Initiation-phase/Discover/Discover.md) | 2 Discover | 1.0 Tài liệu tổng kết: câu hỏi, nơi trả lời, sổ phát hiện DS; chi tiết ở Frameworks/ và Research/ |
 | [Thị trường, thể loại, ngách trong ngách (2026-11-02)](Project-Management/Initiation-phase/Discover/Research/Market-and-Genres-2026-11-02.md) | 2 Discover | 1.0 Chuyển từ Discover §1, §2; lịch sử |
@@ -89,6 +93,7 @@
 | 2026-11-04 | Gate 2 của AMN-8 (hiện vật bảo tàng): vào De-risk với góc hiện vật châu Á có mạch Việt Nam và Đông Nam Á, cùng điều kiện với AMN-9 sau khi Discover của AMN-9 xong; cho phép ảnh CC0 (D-014) | The owner | *"cho phép ảnh CC0, duyệt Gate 2 AMN-8"* (chat, 2026-11-04) |
 | 2026-11-04 | Chấp thuận [PRO-002](../Tasks/proposal/PRO-002.md): hệ vận hành 5 tầng, Discover mỏng, kiểm độc lập (D-015); điểm 4 (bộ kiểm tra) chưa trả lời | The owner | *"duyệt PRO-002, discover mỏng, cho kiểm độc lập"* (chat, 2026-11-04) |
 | 2026-11-04 | Các khuyến nghị của hàng chờ §1a ([D-016](Decisions/D-016_owner-queue-follow-recommendations.md)) | The owner | *"lafm theo de xuat cua ban"* (chat, 2026-11-04) |
+| 2026-11-04 | AMN-8 vào De-risk trước, AMN-9 sau ([D-017](Decisions/D-017_amn8-derisk-first-amn9-later.md)) | The owner | *"lamf xong AMN-8 rui lam AMN-9 sau"* (chat, 2026-11-04) |
 Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nhất của owner (Clarify C7).
 
 ## 4. Decision log
@@ -110,6 +115,7 @@ Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nh�
 | D-014 | Ảnh hiện vật CC0 hoặc miền công cộng của bảo tàng được dùng làm hình (ngoại lệ C1; mức C, owner quyết) — [chi tiết](Decisions/D-014_allow-cc0-museum-images.md) | C1, C7, AMN-8 | Accepted | 2026-11-04 |
 | D-015 | Hệ vận hành 5 tầng (PRO-002); Discover ngách mức mỏng; kiểm độc lập bằng phiên trợ lý mới (mức C, owner quyết) — [chi tiết](Decisions/D-015_operating-system-thin-discover-independent-review.md) | Approach §5 (Gate 2 đến 4), O5, AC6, G9 | Accepted | 2026-11-04 |
 | D-016 | Owner chọn theo khuyến nghị của hàng chờ: bộ kiểm tra mở rộng, giả định của ngách nằm ở tài liệu ngách, Q-016 (a), giữ O1 và AC1 tới Plan, AMN-5 và AMN-7 tạm dừng — [chi tiết](Decisions/D-016_owner-queue-follow-recommendations.md) | Q-016, R-13, O1, AC1, C3, C7 | Accepted | 2026-11-04 |
+| D-017 | AMN-8 vào De-risk trước; Discover của AMN-9 sau khi AMN-8 xong De-risk (mức C, owner quyết) — [chi tiết](Decisions/D-017_amn8-derisk-first-amn9-later.md) | G1, O5, AC6, D-013 | Accepted | 2026-11-04 |
 
 ## 5. Open-question register
 Câu trả lời được lấy trực tiếp từ owner trong chat ngày 2026-10-29 và 2026-11-02.
@@ -303,6 +309,7 @@ Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. R
 | SRC-144 | Owner trong chat: *"đang làm bức tranh lớn, sao giờ đưa ra mấy giải pháp nhỏ xíu vậy"*; *"ok viết PRO-002 đi"* | The owner | 2026-11-04 |
 | SRC-145 | Owner trong chat: *"duyệt PRO-002, discover mỏng, cho kiểm độc lập"* | The owner | 2026-11-04 |
 | SRC-146 | Owner trong chat: *"lafm theo de xuat cua ban"* (trả lời hàng chờ §1a) | The owner | 2026-11-04 |
+| SRC-147 | Owner trong chat: *"R2, R4 go, lamf xong AMN-8 rui lam AMN-9 sau"* | The owner | 2026-11-04 |
 | SRC-74 | Podcastor, "How to Start a True Crime YouTube Channel" — https://podcastor.ai/blog/how-to-start-a-true-crime-youtube-channel | Hướng dẫn của công ty bán công cụ (Assumption) | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-74.txt); nguồn an toàn hơn và cảnh báo AP, Reuters |
 
 ## 8. Case studies (Hồ sơ tình huống thực chiến)

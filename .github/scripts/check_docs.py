@@ -165,6 +165,14 @@ def check_backbone():
             fail(f, "niche Discover with evidence areas but no 'Đối chiếu Clarify' section (Niche-Criteria §5)")
 
 
+def check_status_page():
+    """Docs/Status.md is generated from the registers and must be current (PRO-002 layer 5)."""
+    import subprocess
+    script = os.path.join(ROOT, ".github/scripts/status_page.py")
+    if os.path.exists(script) and subprocess.run([sys.executable, script, "--check"]).returncode != 0:
+        fail("Docs/Status.md", "stale; run python3 .github/scripts/status_page.py")
+
+
 AGENT_FILES = ("CLAUDE.md", "GEMINI.md")
 AGENT_PATH = re.compile(r"(?:`|@)((?:\.agents|\.claude|\.github|Docs|Tasks)/[^`\s)]+)")
 
@@ -247,6 +255,7 @@ def main():
     check_secrets(all_md)
     check_agent_paths()
     check_backbone()
+    check_status_page()
     if args.extract_mermaid:
         extract_mermaid(all_md, args.extract_mermaid)
 
