@@ -96,7 +96,7 @@ Tượng gấu và bình mai đạt quy tắc nguồn gốc của S-1: tượng 
 SRC-127, SRC-149, SRC-154, SRC-159. Kích thước TikTok và Facebook: trang bên thứ ba (e.g. socialsizes.io, linearity.io), không dùng làm Fact.
 
 ## 7. Prompt cho công cụ thiết kế (owner dùng Claude Design, 2026-11-04)
-Owner gửi kèm ba file: `Channel-Art/avatar-B-bear.jpg`, ảnh gốc bản print của hiện vật ([1994.203 print](https://openaccess-cdn.clevelandart.org/1994.203/1994.203_print.jpg)) và font Be Vietnam Pro (Google Fonts). Kết quả quay về thư mục `Channel-Art/`, rồi kiểm lại theo CR-1 đến CR-6 trước khi tải lên.
+Owner gửi kèm ba file: `Channel-Art/avatar-B-bear.jpg`, ảnh gốc bản print của hiện vật (đã tải sẵn: [Channel-Art/1994.203_print.jpg](Channel-Art/1994.203_print.jpg), 3400×2597) và font Be Vietnam Pro (Google Fonts). Kết quả quay về thư mục `Channel-Art/`, rồi kiểm lại theo CR-1 đến CR-6 trước khi tải lên.
 
 ```text
 Design the channel art for a short-video channel called "Objects of Asia".
