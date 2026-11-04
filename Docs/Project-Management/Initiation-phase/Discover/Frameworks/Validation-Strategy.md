@@ -42,7 +42,7 @@ Giờ làm thêm khi đăng ba nơi và phân phối thật của video đăng c
 ## 4. Chỉ số
 Mỗi chỉ số đọc theo **trung vị của loạt**, không theo video tốt nhất. Ngưỡng là ví dụ, owner chốt ở Plan; không nguồn nào công bố ngưỡng chuẩn.
 
-**Kiểm dữ liệu** ([Kiểm chất lượng dữ liệu](../Research/Data-Quality-Review-2026-11-04.md)): các con số ví dụ có thể thành mỏ neo, và "ngưỡng tốt" trên mạng do kênh thành công công bố (kẻ sống sót). Ngưỡng chính thức đặt từ số đo nền của video thử và loạt đầu, không từ các con số này. Video đầu của tài khoản mới có thể được phân phối ít hơn, lời kêu gọi follow đẩy KPI-3, và khán giả mỗi nền tảng khác nhau (KPI-6): đọc kết quả cùng các biến đã ghi ở §3.
+Ngưỡng chính thức đặt từ số đo nền của video thử và loạt đầu, không từ con số ví dụ ở trên hay "ngưỡng tốt" trên mạng (do kênh thành công công bố). Khi đọc kết quả, tính tới các biến đã ghi ở §3: video đầu của tài khoản mới có thể được phân phối ít hơn, lời kêu gọi follow đẩy KPI-3, khán giả mỗi nền tảng khác nhau (KPI-6).
 
 | ID | Chỉ số | Đo cái gì | Ngưỡng ví dụ |
 | :--- | :--- | :--- | :--- |

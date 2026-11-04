@@ -1,6 +1,6 @@
 # So sánh mọi ứng viên ngách theo tiêu chí nhu cầu (2026-11-03)
 
-**Phiên bản:** 0.4 (2026-11-04: sửa sau [Kiểm chất lượng dữ liệu](Data-Quality-Review-2026-11-04.md): N2 CR-44 ✅ thành 🟡) · 0.3 (2026-11-04: thêm phần 4, CR-42 đến CR-44 cho video ngắn theo D-012; owner chưa chốt ngách) · 0.2 (thêm phần 3: CR-38 đến CR-41) · **Tiêu chí:** [Niche-Criteria](../Frameworks/Niche-Criteria.md) · **Nguồn đánh giá:** [Sàng lọc](Niche-Screening-2026-11.md), [EPIC-002](../../../../../Tasks/epics/EPIC-002_discover-chinese-history/discover/README.md), [EPIC-003](../../../../../Tasks/epics/EPIC-003_discover-vietnamese-legends-sleep/discover/README.md), [Sổ ngách](../../../../Niches/README.md)
+**Phiên bản:** 0.4 (2026-11-04: N2 CR-44 ✅ thành 🟡, kho của N2 chưa đếm) · 0.3 (2026-11-04: thêm phần 4, CR-42 đến CR-44 cho video ngắn theo D-012; owner chưa chốt ngách) · 0.2 (thêm phần 3: CR-38 đến CR-41) · **Tiêu chí:** [Niche-Criteria](../Frameworks/Niche-Criteria.md) · **Nguồn đánh giá:** [Sàng lọc](Niche-Screening-2026-11.md), [EPIC-002](../../../../../Tasks/epics/EPIC-002_discover-chinese-history/discover/README.md), [EPIC-003](../../../../../Tasks/epics/EPIC-003_discover-vietnamese-legends-sleep/discover/README.md), [Sổ ngách](../../../../Niches/README.md)
 
 ## At a glance
 | | |
@@ -111,7 +111,7 @@ CR-42 là cổng (lớp 0). Mọi ô là nhận định, chưa đo; CR-43 đo sa
 - AMN-7: cùng vấn đề định dạng ngủ với AMN-5; rút ngắn dễ thành lời kể bạo lực (CR-36).
 - AMN-2: vụ án cần bối cảnh; bản ngắn dễ thành giật gân (CR-36).
 
-**Kiểm dữ liệu** ([Kiểm chất lượng dữ liệu](Data-Quality-Review-2026-11-04.md)): phần 4 là nhận định của một người chấm đã biết xếp hạng cũ (thiên lệch mỏ neo, đo lường). Ô CR-31 và CR-32 ở phần 1 dựa trên trang kết quả đầu của tìm kiếm YouTube vùng Mỹ (chọn mẫu) và chỉ thấy video thắng (kẻ sống sót): là tín hiệu, không phải chứng minh. Chỉ số đo của video thử mới thay được các ô này.
+Phần 4 là nhận định của một người chấm; ô CR-31 và CR-32 ở phần 1 dựa trên trang kết quả đầu của tìm kiếm YouTube vùng Mỹ, chỉ thấy video thành công. Các ô này là tín hiệu; chỉ số đo của video thử mới thay được chúng.
 
 **Lý do của các ô quan trọng nhất** (chi tiết ở tài liệu đánh giá):
 - TP-1 CR-31 ✅: truy vấn đúng chủ đề cho kết quả đầu lạc đề (SRC-110). CR-34 ❔: quyền của ảnh cũ và hồi ký chưa đọc.

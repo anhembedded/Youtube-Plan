@@ -39,7 +39,7 @@
 
 Hệ quả: một video tự làm đăng ở ba nơi không vi phạm các chính sách trên, với điều kiện file đăng sạch logo nền tảng và hình AI trông như thật được khai báo. Giọng ElevenLabs "Adam" là giọng có sẵn của nhà cung cấp, không phải giọng của một người nổi tiếng; xếp vào "TTS chung" của SRC-120 là Assumption, kiểm lại khi đăng video thử.
 
-**Kiểm dữ liệu** ([Kiểm chất lượng dữ liệu](Data-Quality-Review-2026-11-04.md)): trang TikTok tải về hiển thị cho vùng Mỹ và không ghi ngày cập nhật; kết luận giữ là Fact tại ngày kiểm, kiểm lại trong TikTok Studio khi có tài khoản ở Việt Nam. Ba blog (SRC-117 đến SRC-119) mâu thuẫn nhau về danh sách nước: không đáng tin, không dùng để quyết.
+Trang TikTok tải về hiển thị cho vùng Mỹ và không ghi ngày cập nhật: kiểm lại trong TikTok Studio khi có tài khoản ở Việt Nam. Ba blog (SRC-117 đến SRC-119) mâu thuẫn nhau về danh sách nước nên không dùng để quyết.
 
 Dùng VPN hoặc đăng ký tài khoản ở nước khác để vào một chương trình không mở cho Việt Nam là trái điều kiện của chương trình (SRC-113: "you must be based in one of these countries"). Dự án không làm cách này.
 
