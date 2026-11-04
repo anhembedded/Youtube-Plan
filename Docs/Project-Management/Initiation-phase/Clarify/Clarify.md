@@ -13,7 +13,7 @@
 
 | Trường | Giá trị |
 | :--- | :--- |
-| Version | 2.7 (2026-11-04): C5 d ghi câu trả lời Q-009 (D-018) · 2.6 (2026-11-04): A10 chuyển về Discover của AMN-8 (giả định của một ngách nằm ở tài liệu của ngách, D-016); 2.5: C1 thêm ngoại lệ ảnh CC0 của bảo tàng (D-014); 2.4, 2.3: C5 a thêm điều kiện Shorts hằng tháng; 2.2: C5 e, f từ trang chính thức của TikTok và Meta; 2.1 owner duyệt; 2.0 kiểm chứng ngách bằng video ngắn trước, tiền từ YouTube, video dài sau ([D-012](../../../Decisions/D-012_validate-niche-with-short-video-first.md)); bỏ nội dung riêng của AMN-1 |
+| Version | 2.8 (2026-11-04): C2 ghi khoản thuê dựng (D-021) · 2.7 (2026-11-04): C5 d ghi câu trả lời Q-009 (D-018) · 2.6 (2026-11-04): A10 chuyển về Discover của AMN-8 (giả định của một ngách nằm ở tài liệu của ngách, D-016); 2.5: C1 thêm ngoại lệ ảnh CC0 của bảo tàng (D-014); 2.4, 2.3: C5 a thêm điều kiện Shorts hằng tháng; 2.2: C5 e, f từ trang chính thức của TikTok và Meta; 2.1 owner duyệt; 2.0 kiểm chứng ngách bằng video ngắn trước, tiền từ YouTube, video dài sau ([D-012](../../../Decisions/D-012_validate-niche-with-short-video-first.md)); bỏ nội dung riêng của AMN-1 |
 | Origin | Owner, ngày 2026-10-29: *"I want to make money by creating a youtube channel, the content i want to post is AI story copy from some social media on China."* Tinh chỉnh cùng ngày: kịch bản riêng, AI voice, không copy (lựa chọn "(c)"). Ngày 2026-11-04: *"Tui cần 1 prove cho thành công ở mảng content này"*, YouTube làm sau khi có nguồn tiền (SRC-116). |
 
 **Revision history (Lịch sử sửa đổi)**
@@ -42,6 +42,7 @@
 | 2.5 | 2026-11-04 | Assistant, cho owner | C1: ngoại lệ ảnh hiện vật CC0 hoặc miền công cộng, owner duyệt (D-014). |
 | 2.6 | 2026-11-04 | Assistant, cho owner | A10 chuyển về Discover của AMN-8 theo D-016. Scope và tiêu chí nghiệm thu không đổi |
 | 2.7 | 2026-11-04 | Assistant, cho owner | C5 d ghi câu trả lời Q-009 của owner (D-018). Scope và tiêu chí nghiệm thu không đổi |
+| 2.8 | 2026-11-04 | Assistant, cho owner | C2 ghi khoản thuê dựng của owner (D-021). Scope và tiêu chí nghiệm thu không đổi |
 
 **Cách đọc tài liệu này:** Mỗi phát biểu đều là **Fact** (kèm nguồn dẫn), **Assumption** (kèm phương pháp kiểm chứng) hoặc **Open question** (kèm người giải quyết). Mục `TODO` không có phase sẽ do owner quyết định ngay trong Clarify. Mục `TODO → Discover phase`, `→ De-risk phase` hoặc `→ Plan phase` sẽ được giải quyết ở giai đoạn tương ứng. Các chỉ số ví dụ (*e.g.*) chỉ mang tính minh họa cho đến khi owner chốt. **The owner** là `Nathan Tran` ([Stakeholders](../../Stakeholders.md)). Fact dẫn nguồn bằng mã (SRC-n) từ [Source register](../../../README.md#7-source-register); mỗi Assumption đều nằm trong [Assumption log](../../../README.md#6-assumption-log).
 
@@ -121,7 +122,7 @@ Doanh thu sau khi bật kiếm tiền được theo dõi trong giai đoạn ongo
 | ID | Ràng buộc (Constraint) | Nguồn dẫn | Ảnh hưởng tới |
 | :--- | :--- | :--- | :--- |
 | C1 | **Remake, không bao giờ copy.** Source story chỉ dùng làm ý tưởng cốt truyện. Script là nguyên bản 100%, giọng đọc là AI voice, và footage, hình ảnh, giọng đọc, âm nhạc, text của nguồn gốc tuyệt đối không được tái sử dụng. Nguồn gốc của mọi câu chuyện đều được lưu trữ nhật ký. **Ngoại lệ ([D-014](../../../Decisions/D-014_allow-cc0-museum-images.md)):** ảnh hiện vật có giấy phép CC0 hoặc miền công cộng trên trang chính thức của bảo tàng được dùng làm hình, đọc giấy phép từng ảnh và ghi nguồn. | Fact, SRC-1 (lựa chọn "(c)"); ngoại lệ SRC-143 | O2, DL2, G5, R-17, Q-009 |
-| C2 | Ngân sách công cụ hàng tháng: Chưa thiết lập. Owner sẽ chốt con số; trước đó không chi tiền (C7). | SRC-1: "Chưa quyết định" (Q-002). Owner quyết định muộn nhất tại Plan gate. | O2, G4, R-4 |
+| C2 | Ngân sách công cụ hàng tháng: Chưa thiết lập. Owner sẽ chốt con số; mỗi khoản chi do owner quyết từng lần (C7). Đã chi: gói giọng (D-006); thuê dựng 100.000 đồng cho một video tới 3 phút (D-021). | SRC-1: "Chưa quyết định" (Q-002). Owner quyết định muộn nhất tại Plan gate. | O2, G4, R-4, R-19, AC3 |
 | C3 | Quỹ thời gian hàng tuần của owner: **14 giờ/tuần**. Video thử đo số giờ thực tế mỗi video (KPI-7) và so với mức này. | Fact, SRC-31 (owner xác nhận 2026-11-02, đóng Q-003) | O2, O5, A9, R-3 |
 | C4 | Deadline hoàn thành dự án: Chưa thiết lập. Mỗi gate có time-box hoặc stop rule riêng ([Approach §5](../Approach.md#5-gates-and-exit-criteria)). | SRC-1: "Chưa quyết định" (Q-008). Owner quyết định muộn nhất tại Plan gate. | O1, AC1 |
 | C5 | Quy định của các nền tảng: ngưỡng kiếm tiền, nội dung tái sử dụng, nội dung không trung thực, nội dung nguyên bản và khai báo AI. Chi tiết bên dưới bảng. | Fact, SRC-3 đến SRC-6 (2026-10-30), SRC-113, SRC-114 (2026-11-04) | O1, O5, DL1, G8, R-17, R-6, R-7, R-11, R-13, Q-009, Q-011 |

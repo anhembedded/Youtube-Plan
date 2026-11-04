@@ -10,7 +10,7 @@
 
 | Trường | Giá trị |
 | :--- | :--- |
-| Version | 0.7 (gate theo từng ngách và theo giả định, D-015; dọn rủi ro của AMN-1; thêm R-17, R-18) |
+| Version | 0.8 (thêm R-19: dựng thuê ngoài, D-021) · 0.7 (gate theo từng ngách và theo giả định, D-015; dọn rủi ro của AMN-1; thêm R-17, R-18) |
 | Date | 2026-11-04 |
 | Lịch sử thay đổi | v0.1: Bản thảo ban đầu; v0.2: Cập nhật chính sách YouTube C5; v0.3: Chuyển sang solo owner project (quyền phê duyệt thuộc về owner SH-1); v0.4: Baseline được duyệt; v0.5: Bản ngữ hóa tiếng Việt kết hợp English terminology; v0.6: Tái đánh giá rủi ro R-1, R-2, R-5, R-6, R-8 sau khi chốt ngách AMN-1 (D-002); v0.7 (2026-11-03): R-5 nâng lên High vì RPM chưa có nguồn hợp lệ, cập nhật trạng thái đầu tệp. |
 
@@ -81,7 +81,8 @@ Mức độ ưu tiên (Priority) = Impact × Uncertainty. Mọi rủi ro đượ
 | R-15 | (AMN-8) Nếu video kể một hiện vật có nguồn gốc tranh chấp (e.g. tượng Khmer bị buôn lậu, SRC-135) như chuyện bình thường, kênh mất uy tín với cộng đồng gốc. | Medium (Impact: Medium, Uncertainty: Medium) | Kiểm nguồn gốc từng hiện vật trước khi chọn: lọc tên người buôn và mốc 17/11/1970 (SRC-148), đã áp cho 20 hiện vật của [AMN-8 S-1](../../Niches/AMN-8_Museum-Object-Stories/Research/S1_object-shortlist.md) | Open |
 | R-16 | (AMN-8) Nếu mọi video dùng một khuôn, người xem nhờn và phân phối giảm (PSY-2). | Medium (Impact: Medium, Uncertainty: High — chưa có nghiên cứu) | Đổi dạng câu chuyện giữa các video; đo KPI-1, KPI-2 theo thứ tự | Open |
 | R-17 | (mọi ngách) Nếu video bị YouTube coi là nội dung tái sử dụng hoặc rập khuôn (C5 b, c; SRC-5), kênh không được bật hoặc bị tắt kiếm tiền. | 🔥 Very high (Impact: High, Uncertainty: High — chưa có video nào được xét) | Mỗi ngách ghi cách tránh riêng (e.g. R-14); kiểm từng video thử theo C5 | Open |
-| R-18 | (mọi ngách) Nếu giờ làm một video vượt nhịp đăng của loạt thử trong 14 giờ/tuần (C3), quy trình không lặp lại được (AC3). | 🟠 High (Impact: High, Uncertainty: High — chưa đo, KPI-7) | Đo giờ ở video thử đầu tiên của mỗi ngách | Open |
+| R-18 | (mọi ngách) Nếu giờ làm một video vượt nhịp đăng của loạt thử trong 14 giờ/tuần (C3), quy trình không lặp lại được (AC3). | 🟠 High (Impact: High, Uncertainty: High — chưa đo, KPI-7) | Đo giờ ở video thử đầu tiên của mỗi ngách; khâu dựng thuê ngoài từ video thử 01 của AMN-8 (D-021), giờ của owner còn tạo giọng, giao việc và nghiệm thu | Open |
+| R-19 | (mọi ngách) Nếu người dựng thuê ngoài giao trễ, làm sai gói giao việc, hoặc tự thêm tài nguyên không rõ giấy phép (nhạc, ảnh kho, mẫu, ảnh AI), video phải làm lại, chậm loạt thử, hoặc bị khiếu nại bản quyền (C1, C5 b); phụ thuộc một người làm quy trình không lặp lại được (AC3). | 🟠 High (Impact: High, Uncertainty: Medium — chưa làm việc với người dựng nào) | Gói giao việc bằng văn bản theo mẫu, chỉ dùng tài nguyên trong gói; nghiệm thu theo checklist trước khi trả tiền; người dựng giao cả file dự án; ghi thời gian chờ và số lần sửa ở Results.md; có phương án dự phòng là owner tự dựng (D-019) | Open |
 
 ### Chi tiết kế hoạch hành động xử lý rủi ro (Action plans):
 > Các kế hoạch R-1 đến R-10 dưới đây viết cho AMN-1 (đã bỏ) và chỉ còn là lịch sử. Cách xử lý hiện hành nằm ở cột Response của bảng; kế hoạch theo ngách nằm trong Discover của từng ngách.

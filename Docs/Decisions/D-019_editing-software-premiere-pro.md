@@ -2,7 +2,7 @@
 
 **Scope:** AMN-8, video thử 01 và loạt thử (EPIC-006D); G4 (phần dựng)
 **Date:** 2026-11-04
-**Status:** Accepted
+**Status:** Superseded by [D-021](D-021_outsource-video-editing.md) (dựng thuê ngoài; Premiere Pro là phương án dự phòng)
 **Decided by:** The owner: *"Dựng bằng adobe-premiere-pro, tui có sẵn"* (chat, 2026-11-04, SRC-158). Dịch: dựng bằng Adobe Premiere Pro, tôi có sẵn.
 
 | Label | Meaning |

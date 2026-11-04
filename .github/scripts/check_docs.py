@@ -198,6 +198,9 @@ def check_status_page():
         fail(".github/scripts/status_page.py", "missing; Docs/Status.md cannot be checked")
     elif subprocess.run([sys.executable, script, "--check"]).returncode != 0:
         fail("Docs/Status.md", "stale; run python3 .github/scripts/status_page.py")
+    brief = os.path.join(ROOT, ".github/scripts/editor_brief.py")
+    if os.path.exists(brief) and subprocess.run([sys.executable, brief, "--check"]).returncode != 0:
+        fail("Docs/Niches/*/Videos/*/Editor-Brief.md", "shot table stale; run python3 .github/scripts/editor_brief.py")
 
 
 AGENT_FILES = ("CLAUDE.md", "GEMINI.md")
