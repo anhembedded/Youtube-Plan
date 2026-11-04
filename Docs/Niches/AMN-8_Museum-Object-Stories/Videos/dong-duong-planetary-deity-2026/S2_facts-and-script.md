@@ -14,6 +14,10 @@
 
 *Enthroned planetary deity*, Champa, Đồng Dương, 850–875; sa thạch, 86,5 cm. The Cleveland Museum of Art, số hiệu **1935.147** (mã API 114975), [trang hiện vật](https://clevelandart.org/art/1935.147). Ảnh CC0 (SRC-149), tải 2026-11-04. Nhận diện: ngồi trên ngai, một gối dựng (bên trái ảnh), tay trái của tượng cầm dao ngắn (bên phải ảnh), bông tai tròn lớn, tấm phù điêu mặt kirtimukha ở giữa bệ. Ảnh để dựng, đã tải sẵn: [images/1935.147_print.jpg](images/1935.147_print.jpg) (2125×3400, 3,6 MB, đủ phóng 1,5 đến 2 lần trên khung 1080×1920). Bản [full TIFF](https://openaccess-cdn.clevelandart.org/1935.147/1935.147_full.tif) nặng khoảng 47 MB nên không lưu trong repo; tải khi cần phóng sâu hơn.
 
+**Ảnh di tích Đồng Dương** (sách Parmentier 1918, miền công cộng; chờ owner duyệt dùng, §7): Fig. 167 tháp chính Đồng Dương I, Fig. 2 tường bao (hai ảnh dùng ở SC-5); Fig. 6 tháp nhỏ Đồng Dương III, Fig. 139 mặt "đầu lá" trên tháp (dự phòng).
+
+<img src="images/parmentier-1918-sheet.jpg" alt="Ảnh chụp di tích Đồng Dương trong sách Parmentier 1918" width="640">
+
 ## At a glance
 | | |
 | :--- | :--- |
@@ -42,11 +46,12 @@ Viết bằng tiếng Anh để khớp với kịch bản; trích dẫn giữ ng
 | F-13 | After more than a thousand years of nature and war, most of the architecture is destroyed; what remains is mainly foundations, part of a tower wall, and artefacts and sculptures | SRC-151 |
 | F-14 | The site is now in Đà Nẵng city and has been a Special National Monument since 2016 | SRC-151 |
 | F-15 | The ancestral hall of the Trà clan, a Cham family in the core zone of the monastery, keeps the Đồng Dương stele, the monastery's "founding inscription" | SRC-151: teaser of a related article at the end of the page, no date of its own |
+| F-16 | Photographs of the Đồng Dương site in Henri Parmentier's survey (published 1918): the central tower of group I, west face (Fig. 167); the enclosure walls (Fig. 2); a small tower of group III (Fig. 6) | SRC-172 |
 
 Không dùng: F-11 của bản 1 (bỏ); năm bom phá Đồng Dương (SRC-152 là nguồn thứ cấp, ghi 1969, chưa có nguồn thứ hai); câu của bài 1935 rằng Indrapura bị phá năm 982 (nghiên cứu sau đó khác, SRC-152).
 
 ## 2. Kịch bản: lời và hình
-Mỗi đoạn có ID SC-n (góp ý ghi "SC-7"; ở tài liệu khác ghi "AMN-8 S-2 SC-7"). Lời đọc tiếng Anh; câu không có F là lời bình của kênh. Hình chỉ từ ảnh CC0 của hiện vật, bản đồ vẽ tay và chữ (PB-7, PB-12); dùng ảnh print hoặc full TIFF để phóng vào chi tiết.
+Mỗi đoạn có ID SC-n (góp ý ghi "SC-7"; ở tài liệu khác ghi "AMN-8 S-2 SC-7"). Lời đọc tiếng Anh; câu không có F là lời bình của kênh. Hình chỉ từ ảnh CC0 của hiện vật, ảnh chụp di tích trong sách năm 1918 của Parmentier (miền công cộng, §7, chờ owner duyệt), bản đồ vẽ tay và chữ (PB-7, PB-12); dùng ảnh print hoặc full TIFF để phóng vào chi tiết.
 
 | SC | Giây | Lời đọc | Hình, chữ trên màn hình | F |
 | :--- | :--- | :--- | :--- | :--- |
@@ -54,13 +59,13 @@ Mỗi đoạn có ID SC-n (góp ý ghi "SC-7"; ở tài liệu khác ghi "AMN-8 
 | SC-2 Hai cách đọc | 10–15 | Today, the same museum's record says he is someone else. Same stone. Two readings. | Màn chia đôi: "1935" bên trái, "TODAY" bên phải. Chuyển động: cắt nhanh | F-6 |
 | SC-3 Con dao | 15–30 | 1935 saw a god holding the usual knife. Today's record reads that short dagger, the moustache and the furrowed brow as signs of a fierce protector: one of nine planets guarding a Buddhist temple from misfortune. | Cận con dao, ria, lông mày; dưới mỗi cận, chữ của hai cách đọc. Chuyển động: lia theo từng chi tiết | F-3, F-7, F-6, F-8 |
 | SC-4 Mặt ở bệ | 30–44 | On his throne, 1935 saw "the head of a fantastic monster." Today's record calls the face in front of his pedestal a face of glory, spitting out jewels: plenty, for everyone who came to pray. | Cận mặt trên tấm phù điêu trước bệ; chữ "1935: A FANTASTIC MONSTER" / "TODAY: FACE OF GLORY". Chuyển động: phóng vào miệng | F-3, F-9 |
-| SC-5 Đồng Dương | 44–64 | That temple was Đồng Dương, in central Vietnam, founded in 875 under a king of Champa, Indravarman the Second. Archaeologists excavated the site in 1901 and 1902. After more than a thousand years of weather and war, what's left is mostly foundations, part of one tower wall, and its sculptures. | Bản đồ vẽ tay chỉ một đoạn bờ biển miền Trung (không vẽ đường biên quốc gia): chấm Đà Nẵng và Đồng Dương; chữ "875", "1901–1902". Chuyển động: chấm hiện dần | F-1, F-10, F-12, F-13 |
+| SC-5 Đồng Dương | 44–64 | That temple was Đồng Dương, in central Vietnam, founded in 875 under a king of Champa, Indravarman the Second. Archaeologists excavated the site in 1901 and 1902. After more than a thousand years of weather and war, what's left is mostly foundations, part of one tower wall, and its sculptures. | Ảnh lưu trữ 1918: tháp chính Đồng Dương I (Fig. 167), lia chậm từ chân lên đỉnh; chữ "ĐỒNG DƯƠNG · 875"; rồi tường bao (Fig. 2) với chữ "EXCAVATED 1901–1902"; rồi bản đồ vẽ tay một đoạn bờ biển miền Trung (không vẽ đường biên quốc gia): chấm Đà Nẵng và Đồng Dương. Dòng nhỏ góc dưới: "Photo: H. Parmentier, 1918". Chuyển động: lia và phóng chậm | F-1, F-10, F-12, F-13, F-16 |
 | SC-6 Nguồn gốc | 64–70 | The museum's record names no owner before a Paris dealer, Paul Mallon, who sold him in 1935. | Đường kẻ Paris → Cleveland, chữ "1935: Paul Mallon, Paris"; không vẽ đoạn từ Việt Nam. Chuyển động: đường kẻ chạy | F-2 |
 | SC-7 Câu trích 1935 | 70–88 | Hollis wrote that his features fit "an uncultivated and slightly barbarous mind." He meant the Cham people who carved him. That tells us about 1935, not about the Cham. Today, a Cham clan's ancestral hall in Đồng Dương keeps the temple's founding inscription. | Câu trích hiện bằng chữ, có tên "Howard Hollis, 1935", gạch dần; cùng khung bản đồ đoạn bờ biển miền Trung, chấm Đồng Dương với chữ "A CHAM CLAN TODAY". Chuyển động: chữ mờ dần | F-5, F-15 |
 | SC-8 Bài học | 88–104 | So here's the lesson. What a museum writes about an object is not the object. It's someone's reading of it, written in a certain year, with that year's blind spots. When you read one, ask: who wrote it, and when? | Khung một tấm nhãn trống; chữ "WHO WROTE IT? WHEN?". Chuyển động: chữ hiện từng dòng | — |
 | SC-9 Kết | 104–109 | And which of the nine planets is he? Even the museum's record doesn't say. | Mặt tượng; chín chấm nhỏ, một chấm có dấu "?"; chữ "WHICH PLANET?". Chuyển động: lùi chậm ra | F-6 |
 
-Giới hạn về hình: cả video dựa trên một ảnh hiện vật cộng chữ và bản đồ, gần nhất với ví dụ "trình chiếu ảnh" của SRC-5; chuyển động và màn chia đôi giảm rủi ro nhưng không loại hẳn (A10, R-14).
+Giới hạn về hình: video dựa trên một ảnh hiện vật, hai ảnh lưu trữ của di tích, chữ và bản đồ. Ba nguồn hình và chuyển động giảm nguy cơ bị coi là "trình chiếu ảnh" (SRC-5), nhưng không loại hẳn (A10, R-14).
 
 ## 3. Chỉ đạo giọng đọc và cách phát âm
 - **Giọng:** trầm, chậm, kể chuyện bảo tàng; không kịch hóa. Tốc độ 1.0 (mặc định; công cụ cho 0,7 đến 1,2, giá trị cực có thể làm giảm chất lượng, SRC-153).
@@ -142,7 +147,7 @@ So here's the lesson. What a museum writes about an object is not the object. It
 | SC-2 | Toàn thân, màn chia đôi | "1935" / "TODAY" |
 | SC-3 | Con dao: tay trái của tượng, bên phải ảnh, ngang bụng; rồi ria và lông mày | "1935: A GOD'S KNIFE" / "TODAY: A PROTECTOR'S DAGGER"; rồi "ONE OF NINE PLANETS" |
 | SC-4 | Tấm phù điêu ở giữa bệ (dưới cùng, giữa ảnh) | "1935: A FANTASTIC MONSTER" / "TODAY: FACE OF GLORY" |
-| SC-5 | Bản đồ đoạn bờ biển miền Trung | "ĐỒNG DƯƠNG · 875" → "EXCAVATED 1901–1902" |
+| SC-5 | Tháp chính Đồng Dương I (Fig. 167), tường bao (Fig. 2), rồi bản đồ | "ĐỒNG DƯƠNG · 875" → "EXCAVATED 1901–1902"; góc dưới: "Photo: H. Parmentier, 1918" |
 | SC-6 | Đường Paris → Cleveland | "1935: PAUL MALLON, PARIS → CLEVELAND" |
 | SC-7 | Câu trích, rồi bản đồ | "…SLIGHTLY BARBAROUS MIND" (HOWARD HOLLIS, 1935) → "A CHAM CLAN TODAY" |
 | SC-8 | Khung nhãn trống | "WHO WROTE IT?" → "WHEN?" |
@@ -159,6 +164,7 @@ So here's the lesson. What a museum writes about an object is not the object. It
 | :--- | :--- | :--- | :--- |
 | Ảnh hiện vật 1935.147 (web, print, full) | Cleveland Open Access | CC0 trong bản ghi (SRC-149); không dùng nhãn hiệu bảo tàng (SRC-127); owner cho phép ảnh CC0 (D-014) | 2026-11-04 |
 | Bản đồ một đoạn bờ biển miền Trung (không vẽ đường biên quốc gia, nên không đụng tới việc thể hiện lãnh thổ, kể cả Hoàng Sa và Trường Sa); đường Paris → Cleveland | Kênh tự vẽ; không dùng ô bản đồ hay dữ liệu bản đồ của bên thứ ba | Của kênh | — |
+| Ảnh di tích Đồng Dương: Fig. 167, Fig. 2 (dùng), Fig. 6, Fig. 139 (dự phòng); [images/](images/) | Parmentier, *Inventaire descriptif des monuments čams de l'Annam*, tome II, Paris, 1918 (SRC-172); bản scan của Thư viện Đại học Michigan trên archive.org | Miền công cộng: ở Mỹ, tác phẩm xuất bản ngoài nước Mỹ trước 1931 hết hạn bảo hộ (SRC-173); ở Việt Nam, tác phẩm nhiếp ảnh được bảo hộ có thời hạn tính từ lần công bố đầu (50 năm trong luật 2005, sửa đổi năm 2009; SRC-174), nên ảnh in năm 1918 đã hết hạn. Quyền nhân thân (ghi tên tác giả, không xuyên tạc) là vô thời hạn (SRC-174): luôn ghi "Photo: H. Parmentier, 1918" và không chỉnh sửa làm sai hình. **Chờ owner duyệt** (C7; D-014 chỉ cho ảnh CC0 của bảo tàng) | 2026-11-04 |
 | Font Be Vietnam Pro | Google Fonts | SIL OFL 1.1 (SRC-154); owner duyệt (D-018) | 2026-11-04 |
 | Giọng đọc | ElevenLabs Starter, giọng Adam | Điều khoản gói (SRC-27, D-006) | 2026-11-02 |
 | Câu trích 1935 (một câu ngắn) | Bài của Howard Hollis (SRC-150) | Trích ngắn để bình luận; không dùng ảnh trang bản tin | 2026-11-04 |
@@ -170,7 +176,7 @@ So here's the lesson. What a museum writes about an object is not the object. It
 - **Bìa:** khung SC-1, mặt tượng với chữ "WHO IS HE?".
 - **Tiêu đề (YouTube Shorts, nháp):** "A museum called him Shiva in 1935. Today it says something else." Khớp SC-1, SC-2 (PB-10).
 - **Chú thích (TikTok, Reels, nháp):** "In 1935 a museum called this Cham statue from Vietnam the god Shiva. Today its record says he is someone else. Who wrote it, and when? #Champa #Vietnam #museum #arthistory"
-- **Dòng ghi nguồn (mọi nền tảng):** "Image: The Cleveland Museum of Art, Open Access (CC0), Enthroned planetary deity, 1935.147. Sources: museum record; Cleveland Museum of Art Bulletin, October 1935; VietnamPlus, 16 Sep 2026." Không logo, không câu ngụ ý bảo tàng bảo trợ (PB-11).
+- **Dòng ghi nguồn (mọi nền tảng):** "Image: The Cleveland Museum of Art, Open Access (CC0), Enthroned planetary deity, 1935.147. Archival photos: H. Parmentier, Inventaire descriptif des monuments čams de l'Annam II (Paris, 1918), public domain. Sources: museum record; Cleveland Museum of Art Bulletin, October 1935; VietnamPlus, 16 Sep 2026." Không logo, không câu ngụ ý bảo tàng bảo trợ (PB-11).
 - **Khai báo AI:** theo Q-009 (D-018): ghi "Narration: AI voice" ở cuối mô tả; không tích ô của YouTube vì video không có hình AI trông như thật (PB-7). TikTok không đòi khai báo giọng TTS chung (SRC-120). YouTube (SRC-6) và Facebook Reels (nhãn "AI info" khi Meta phát hiện hoặc người đăng tự khai, SRC-123): theo Q-009.
 
 ## 9. Tự kiểm theo brief và chính sách

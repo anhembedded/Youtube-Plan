@@ -17,6 +17,7 @@ Trang theo dõi cho owner (tự sinh từ các sổ): [Docs/Status.md](Status.md
 | :--- | :--- | :--- | :--- |
 | Tên kênh và cách dùng tài khoản cho loạt thử của AMN-8 ([Discover tên kênh](Niches/AMN-8_Museum-Object-Stories/Research/Channel-Name.md)) | Objects of Asia; Read the Object; tên khác. Tài khoản riêng cho ngách hoặc chung | Objects of Asia, tài khoản riêng cho ngách | 2026-11-04 |
 | Ảnh đại diện và ảnh bìa của kênh ([Discover hình kênh](Niches/AMN-8_Museum-Object-Stories/Research/Channel-Art.md), có bản nháp) | A chữ OA; B tượng gấu thời Hán; C bình Goryeo | B, dùng chung ba nền tảng; ảnh bìa nháp | 2026-11-04 |
+| Dùng ảnh chụp di tích Đồng Dương trong sách Parmentier năm 1918 (miền công cộng) cho SC-5 của video 01 ([S-2 §7](Niches/AMN-8_Museum-Object-Stories/Videos/dong-duong-planetary-deity-2026/S2_facts-and-script.md)) | Duyệt; không dùng | Duyệt: giấy phép có nguồn, giảm rủi ro "trình chiếu một ảnh" | 2026-11-04 |
 
 Đã trả lời ngày 2026-11-04: PRO-002 điểm 4, Q-016, đường kiếm tiền (giữ tới Plan), AMN-5 và AMN-7 ([D-016](Decisions/D-016_owner-queue-follow-recommendations.md)).
 
@@ -346,6 +347,10 @@ Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. R
 | SRC-169 | Owner trong chat: *"cái thông số này cũng nên làm discover"*, kèm 5 ảnh chụp YouTube Studio > Settings (Upload defaults, Channel) | The owner | 2026-11-04 |
 | SRC-170 | Owner trong chat: 3 ảnh chụp thư viện giọng ElevenLabs (nhóm "Best Voices for v4" và "All Library Voices") | The owner | 2026-11-04 |
 | SRC-171 | Owner trong chat: 2 ảnh chụp bảng thẻ giọng của ElevenLabs (cảm xúc, vocalizations, delivery, character, sound effects) | The owner | 2026-11-04 |
+| SRC-172 | Henri Parmentier, *Inventaire descriptif des monuments čams de l'Annam*, tome II, Paris, Ernest Leroux, 1918 — https://archive.org/details/inventairedescri0000henr : ảnh chụp di tích Đồng Dương (Fig. 2, 6, 139, 167) | Sách khảo cổ, 1918 | Đọc 2026-11-04; [bản lưu](Evidence/SRC-172.txt) |
+| SRC-173 | Cornell University Library, "Copyright Term and the Public Domain in the United States" — https://guides.library.cornell.edu/copyright/publicdomain : tác phẩm xuất bản ngoài nước Mỹ trước 1931 thuộc miền công cộng ở Mỹ | Hướng dẫn của thư viện đại học | Kiểm tra 2026-11-04; [bản lưu](Evidence/SRC-173.txt) |
+| SRC-174 | Luật Sở hữu trí tuệ 50/2005/QH11, Điều 27 (bản trên caselaw.vn) — https://caselaw.vn/van-ban-phap-luat/115977-luat-so-huu-tri-tue-so-50-2005-qh11-ngay-29-11-2005-cua-quoc-hoi : tác phẩm nhiếp ảnh bảo hộ có thời hạn tính từ lần công bố đầu; quyền nhân thân vô thời hạn; điều này sửa đổi năm 2009 | Văn bản luật (bản đăng lại) | Kiểm tra 2026-11-04; [bản lưu](Evidence/SRC-174.txt) |
+| SRC-175 | Owner trong chat: *"ko càn hình khác sao? thần tinh tú Đồng Dương, có nhắc đến cái chùa gì đó, mình k cần sao"* | The owner | 2026-11-04 |
 | SRC-74 | Podcastor, "How to Start a True Crime YouTube Channel" — https://podcastor.ai/blog/how-to-start-a-true-crime-youtube-channel | Hướng dẫn của công ty bán công cụ (Assumption) | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-74.txt); nguồn an toàn hơn và cảnh báo AP, Reuters |
 
 ## 8. Case studies (Hồ sơ tình huống thực chiến)
