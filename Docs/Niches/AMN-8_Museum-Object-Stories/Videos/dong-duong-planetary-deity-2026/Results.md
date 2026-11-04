@@ -35,6 +35,7 @@ Dòng đầu đổi thành `**Status:** Published` khi video đã đăng (trang 
 | Frederick Surrey | | | | |
 | Wyman | | | | |
 | Sarah | | | | |
+| Nichalia Schwartz | | | | |
 
 ## 2. Giọng và chi phí (PB-4, PB-14, C2)
 | Mục | Giá trị |

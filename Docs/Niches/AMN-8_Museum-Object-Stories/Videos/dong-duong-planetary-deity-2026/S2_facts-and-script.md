@@ -86,8 +86,9 @@ Giọng Adam được chọn cho ngách cũ (D-006, video tài liệu thảm h�
 | Frederick Surrey - Smooth and Velvety | Giọng Anh (British), hợp không khí bảo tàng |
 | Wyman - The Storyteller | Giọng kể chuyện |
 | Sarah - Approachable and Informative | Giọng nữ, giải thích rõ; để so một giọng khác hẳn |
+| Nichalia Schwartz - Bright and Friendly | Owner đề xuất (2026-11-04). Giọng nữ sáng, thân thiện: có thể hợp câu mở (KPI-1); cần nghe kỹ SC-5 và SC-7, nơi giọng phải trầm và tôn trọng (PB-8) |
 
-- **Đoạn thử:** SC-1 và SC-5 trong khối §4 (khoảng 450 ký tự mỗi giọng, tổng khoảng 1.800 credit). SC-5 có ba tên riêng viết bằng IPA.
+- **Đoạn thử:** SC-1 và SC-5 trong khối §4 (khoảng 450 ký tự mỗi giọng, tổng khoảng 2.250 credit cho năm giọng). SC-5 có ba tên riêng viết bằng IPA.
 - **Chấm, mỗi giọng một dòng ở [Results](Results.md):** đọc đúng "Đồng Dương", "Champa", "Indravarman" (PB-17); giọng tôn trọng, không kịch hóa (PB-8); nghe rõ trên loa điện thoại; tốc độ gần 150 từ mỗi phút; thẻ `[somber]` có tác dụng không.
 - **Chọn:** giọng đạt cả bốn điểm và owner nghe thích nhất. Đây là lựa chọn trong công cụ đã duyệt (D-006), trợ lý ghi một decision record theo câu trả lời của owner. Giữ một giọng cho cả loạt thử để giọng không thành biến (Validation-Strategy §3).
 - **Kiểm ở thư viện:** chỉ dùng giọng có sẵn trong thư viện, không dùng giọng nhái người nổi tiếng (TikTok chỉ miễn khai báo cho giọng TTS chung, SRC-120). Con số "2y" cạnh mỗi giọng có thể là thời hạn báo trước khi giọng bị gỡ khỏi thư viện; chưa kiểm, owner rê chuột lên biểu tượng để xem.
