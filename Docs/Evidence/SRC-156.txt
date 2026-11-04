@@ -1,0 +1,384 @@
+SRC-156: YouTube Help, "Learn about YouTube handles", https://support.google.com/youtube/answer/11585688?hl=en , fetched 2026-11-04 (page text).
+
+
+Learn about YouTube handles - YouTube Help
+Skip to main content
+YouTube Help
+Sign in
+Google Help
+Help Center
+Fix a problem
+Watch videos
+Manage your account & settings
+Supervised experiences on YouTube
+YouTube Premium
+Create & grow your channel
+Monetize your content
+Policy, safety, & copyright
+Community
+YouTube
+Privacy Policy
+YouTube Terms of Service
+Submit feedback
+Send feedback on...
+This help content & information
+General Help Center experience
+Close
+Next
+Help Center
+Community
+Creator Tips
+YouTube
+Fix a problem
+Troubleshoot problems playing videos
+Troubleshoot account issues
+Fix upload problems
+Get help with the YouTube Partner Program
+Learn about recent updates on YouTube
+Get help with YouTube
+Watch videos
+Find videos to watch
+Change video settings
+Watch videos on different devices
+Comment, subscribe, & connect with creators
+Save or share videos & playlists
+Troubleshoot problems playing videos
+Purchase & manage movies, TV shows & products on YouTube
+Manage your account & settings
+Sign up and manage your account
+Manage account settings
+Manage privacy settings
+Manage ad settings
+Manage accessibility settings
+Troubleshoot account issues
+YouTube updates
+Supervised experiences on YouTube
+Supervised accounts for kids
+Supervised accounts for teens
+YouTube Premium
+Join YouTube Premium
+YouTube Premium benefits
+Manage your Premium membership
+Manage Premium billing & payments
+Fix YouTube Premium issues
+Create & grow your channel
+Upload videos
+Edit videos & video settings
+Create Shorts
+Edit videos with YouTube Create
+Customize & manage your channel
+Analyze performance with analytics
+Translate videos, subtitles, & captions
+Manage your posts & comments
+Live stream on YouTube
+YouTube Creator Community
+Become a podcast creator on YouTube
+Creator and Studio App updates
+Monetize your content
+YouTube Partner Program
+Make money on YouTube
+Get paid
+Understand ads and related policies
+Get help with the YouTube Partner Program
+YouTube for Content Managers
+Policy, safety, & copyright
+YouTube policies
+Reporting and enforcement
+Privacy and safety center
+Copyright and rights management
+Manage account settings
+Learn about YouTube handles
+Learn about YouTube handles
+Handles are short and unique channel identifiers that make it easier for you to find and connect with creators on Youtube. Handles start with the "@" symbol (for example, @youtubecreators) and are distinct from channel names. 
+Learn how to change, view, or hide your handle
+.
+You’ll see handles in places like comments, mentions, Live Chat, and Shorts. You can also use your handle outside of YouTube to promote your channel.
+Note:
+ All YouTube users can select a handle, but each channel can only have one handle. Any legacy 
+personalized URLs
+ that you have will continue to work. YouTube reserves the right to change, reclaim, or remove a handle at any time.
+Handles on YouTube
+Subscribe to the 
+YouTube Creators channel
+ for the latest news, updates, and tips.
+Handle naming guidelines
+Select a handle that best represents your public identity on YouTube, and you must follow these guidelines:
+Is between 3-30 characters, except:
+- Han/Hangul: 1-10 characters
+- Ethiopic/Hiragana/Katakana: 2-20 characters
+- Mixed script handles may have different minimum and maximum limits
+Uses alphabet letters or numbers from one of our 75 
+supported languages
+- Handles aren’t case-sensitive
+- Your handle can also include underscores (_), hyphens (-), periods (.), Latin middle dots (·), but not at the beginning or end of your handle
+- Mixed scripts are only allowed in certain circumstances. Left-to-right scripts cannot be mixed with right-to-left scripts in a single handle except when numbers are added to the end of the handle
+Is not URL-like or phone number-like
+Is not already being used
+Follows YouTube's Community Guidelines
+We don’t allow:
+Violent, offensive, or spammy handles. If your handle violates our Community Guidelines, YouTube will revoke the handle and generate a new one for your channel.
+The sale and transfer of handles
+Note:
+ In certain instances, like when you create a channel through methods like posting a comment on mobile, YouTube may auto assign you a 
+handle
+ based on your chosen channel name. There may be cases where your handle is randomly assigned if the chosen channel name cannot be converted to the handle. You can always view and edit the handle in 
+Studio
+ or by going to 
+youtube.com/handle
+.
+Considerations when choosing handles in some languages
+If your handle includes characters other than the letters A-Z, numbers 0-9, or separators [_-.], there are 2 potential considerations:
+People searching for you:
+ People may not be able to easily type your handle to search for you if they do not have the relevant keyboard for your handle.
+Sharing links on apps and websites outside of YouTube:
+ Some apps and websites outside of YouTube may not properly display or support your youtube.com/@myHandle link, making it appear broken or preventing it from directing to your channel page. This is because internationalization is not uniformly supported across apps and websites on the internet. These issues can occur with both typed links and copied links from the YouTube app or website.
+Handle URLs in some languages
+If your handle includes characters other than the letters A-Z, numbers 0-9, or separators [_-.], the following applies:
+The handle URL will be copied from the browser in an encoded form in accordance with internet standards. The encoding ensures the URL will work correctly.
+- Example of encoded URL:
+https://www.youtube.com/c/Handle%EC%A7%81%ED%95%A8.
+When sharing to external apps using 
+Share
+ the channel page may be shared using the channel ID URL (instead of the handle URL).
+- Example of channel ID URL:
+https://www.youtube.com/channel/UC0L1uV8pgO4pCAIBNGxxy5w.
+Supported languages
+Handles are supported in the below languages.
+Languages Supported
+Afrikaans
+            Albanian
+            Amharic
+            Arabic
+            Armenian
+            Assamese
+            Azerbaijani
+            Basque
+            Belarusian
+            Bengali (Bangla)
+            Bosnian
+            Bulgarian
+            Burmese (Myanmar)
+            Catalan
+            Chinese (Traditional)
+            Chinese (Simplified)
+            Croatian
+            Czech
+            Danish
+            Dutch
+            English
+            English (United Kingdom)
+            English (India)
+            Estonian
+            Filipino
+            Finnish
+            French
+            French (Canada)
+            Galician
+            Georgian
+            German
+            Greek
+            Gujarati
+            Hebrew
+            Hindi
+            Hungarian
+            Icelandic
+            Indonesian
+            Italian
+            Japanese
+            Kannada
+            Kazakh
+            Khmer
+            Korean
+            Kyrgyz
+            Lao
+            Latvian
+Lithuanian
+            Macedonian
+            Malayalam
+            Malay
+            Marathi
+            Mongolian
+            Nepali
+            Norwegian
+            Odia
+            Persian
+            Polish
+            Portuguese
+            Punjabi
+            Romanian
+            Russian
+            Serbian (Latin)
+            Sinhala
+            Slovak
+            Slovenian
+            Spanish
+            Spanish (Latin America)
+            Swedish
+            Swahili
+            Tamil
+            Telugu
+            Thai
+            Turkish
+            Ukrainian
+            Urdu
+            Uzbek
+            Vietnamese
+            Zulu
+Search using handles
+Viewers and creators can search for your channel directly on YouTube using the @ symbol followed by your handle, which can be found on your channel page or profile card. All channels will have an associated handle to find and interact with other users.
+Share using a handle URL
+Your handle will also automatically become the new YouTube URL for your channel. For example, youtube.com/@youtubecreators. You can use this URL to direct people to your channel when they’re not on YouTube.
+  You can share a channel page using the handle URL by:
+Clicking or tapping 
+Share
+.
+Copying and pasting the URL directly from your browser's address bar.
+Was this helpful?
+How can we improve it?
+Yes
+No
+Submit
+Need more help?
+Try these next steps:
+ Post to the help community 
+ Get answers from community members 
+true
+Manage account settings
+1 of 12
+Manage channel settings
+2 of 12
+Delete or hide your YouTube channel
+3 of 12
+Delete your YouTube channel
+4 of 12
+Re-enable hidden channel
+5 of 12
+Custom URL overview
+6 of 12
+Understand your YouTube channel's URLs
+7 of 12
+Add or remove access to your YouTube channel with channel permissions
+8 of 12
+Verification badges on channels
+9 of 12
+Learn about YouTube handles
+10 of 12
+Change, view, or hide your handle
+11 of 12
+Add or edit pronouns for your channel
+12 of 12
+Manage your channel’s moderation settings
+ ©2026 Google 
+Privacy Policy
+YouTube Terms of Service
+ Language 
+Afrikaans‎
+azərbaycan‎
+bosanski‎
+català‎
+dansk‎
+Deutsch‎
+eesti‎
+English (United Kingdom)‎
+español‎
+español (Latinoamérica)‎
+euskara‎
+Filipino‎
+français‎
+français (Canada)‎
+Gaeilge‎
+galego‎
+hrvatski‎
+Indonesia‎
+isiZulu‎
+italiano‎
+Kiswahili‎
+latviešu‎
+lietuvių‎
+magyar‎
+Malti‎
+Melayu‎
+Nederlands‎
+norsk‎
+o‘zbek‎
+polski‎
+português‎
+português (Brasil)‎
+română‎
+shqip‎
+slovenčina‎
+slovenščina‎
+suomi‎
+svenska‎
+Tiếng Việt‎
+Türkçe‎
+íslenska‎
+čeština‎
+Ελληνικά‎
+беларуская‎
+български‎
+кыргызча‎
+македонски‎
+монгол‎
+русский‎
+српски‎
+українська‎
+қазақ тілі‎
+հայերեն‎
+‏
+עברית
+‏
+اردو
+‏
+العربية
+‏
+فارسی
+नेपाली‎
+मराठी‎
+हिन्दी‎
+অসমীয়া‎
+বাংলা‎
+ਪੰਜਾਬੀ‎
+ગુજરાતી‎
+ଓଡ଼ିଆ‎
+தமிழ்‎
+తెలుగు‎
+ಕನ್ನಡ‎
+മലയാളം‎
+සිංහල‎
+ไทย‎
+ລາວ‎
+မြန်မာ‎
+ქართული‎
+አማርኛ‎
+ខ្មែរ‎
+中文（简体）‎
+中文（繁體）‎
+中文（香港）‎
+日本語‎
+한국어‎
+English‎
+Enable Dark Mode
+Send feedback on...
+This help content & information
+General Help Center experience
+Search
+Clear search
+Close search
+Google apps
+Main menu
+11788852617541904640
+true
+Search Help Center
+false
+true
+true
+true
+true
+true
+59
+false
+false
+false
+false
+false

@@ -220,7 +220,7 @@ Theo [Niche-Criteria §5](../../../Project-Management/Initiation-phase/Discover/
 | G1 | AMN-8 là ứng viên; chọn hay không là của owner | Owner quyết (Gate 2, rồi sau De-risk) |
 | G2 | Tiếng Anh; khán giả có động cơ khám phá, nhóm gốc Á và gốc Việt ở Mỹ (§4.7, §4.8) | Đã trả lời cho ngách |
 | G3 | Video dọc 1–3 phút hợp (CR-42) | Đã trả lời |
-| G4 | Ảnh CC0, giọng ElevenLabs (D-006); công cụ dựng chưa chọn | TODO → De-risk phase |
+| G4 | Ảnh CC0, giọng ElevenLabs (D-006); dựng bằng Adobe Premiere Pro (D-019) | Đã trả lời cho video thử |
 | G5 | Nguồn: The Met, Cleveland, Rijksmuseum, AIC (§4.2) | Đã trả lời cho ngách |
 | G6 | Shorts chỉ chia tiền khi giữ 10 triệu lượt xem mỗi 90 ngày (§4.10); RPM chưa có | Owner quyết đường kiếm tiền (R-13) |
 | G7 | Cơ chế có nguồn (§4.7); tín hiệu thật chưa đo | TODO → De-risk phase |

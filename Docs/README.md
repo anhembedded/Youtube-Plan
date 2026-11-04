@@ -10,13 +10,12 @@ Trang theo dõi cho owner (tự sinh từ các sổ): [Docs/Status.md](Status.md
 | Waiting for the owner | Bảng [§1a](#1a-waiting-for-the-owner) |
 | Done | PRO-001 (2026-10-29); solo owner (2026-11-02); Clarify duyệt lại 2.x (D-012, 2026-11-04); Gate 2 của AMN-8 (2026-11-04); PRO-002 chấp thuận (D-015). Lịch sử AMN-1 (Gate 2 ngày 2026-11-02, bỏ ngày 2026-11-03): mục §3 |
 | Biggest risk | R-17: video bị coi là nội dung tái sử dụng hoặc rập khuôn (mọi ngách; AMN-8 là R-14); R-13: Shorts chỉ chia tiền khi giữ 10 triệu lượt xem mỗi 90 ngày ([Approach §7](Project-Management/Initiation-phase/Approach.md#7-risk-register)) |
-| Next | (1) De-risk của AMN-8 ([EPIC-006](../Tasks/epics/EPIC-006_derisk-museum-object-stories/README.md), D-017): S-1 xong (A11 Holds); kịch bản video thử 01 owner đã duyệt (D-018); tiếp: tên kênh, tài khoản, phần mềm dựng, rồi tạo giọng và dựng trước khi đăng; (2) Discover mỏng của AMN-9 (EPIC-005 R5) sau De-risk của AMN-8 |
+| Next | (1) De-risk của AMN-8 ([EPIC-006](../Tasks/epics/EPIC-006_derisk-museum-object-stories/README.md), D-017): S-1 xong (A11 Holds); kịch bản video thử 01 owner đã duyệt (D-018); tiếp: owner chọn tên kênh, tạo tài khoản, rồi tạo giọng và dựng bằng Premiere Pro (D-019) trước khi đăng; (2) Discover mỏng của AMN-9 (EPIC-005 R5) sau De-risk của AMN-8 |
 
 ### 1a. Waiting for the owner
 | Việc | Phương án | Khuyến nghị | Hỏi ngày |
 | :--- | :--- | :--- | :--- |
-| Tên kênh và cách dùng tài khoản cho loạt thử của AMN-8 (EPIC-006C) | Tài khoản riêng cho ngách; một kênh chung cho mọi ngách | Tài khoản riêng cho ngách; tên chọn trong danh sách trợ lý gửi | 2026-11-04 |
-| Phần mềm dựng cho video thử 01 (G4) | DaVinci Resolve Free; CapCut desktop; Clipchamp miễn phí | Dùng phần mềm owner đã quen; nếu chưa quen, Clipchamp miễn phí | 2026-11-04 |
+| Tên kênh và cách dùng tài khoản cho loạt thử của AMN-8 ([Discover tên kênh](Niches/AMN-8_Museum-Object-Stories/Research/Channel-Name.md)) | Objects of Asia; Read the Object; tên khác. Tài khoản riêng cho ngách hoặc chung | Objects of Asia, tài khoản riêng cho ngách | 2026-11-04 |
 
 Đã trả lời ngày 2026-11-04: PRO-002 điểm 4, Q-016, đường kiếm tiền (giữ tới Plan), AMN-5 và AMN-7 ([D-016](Decisions/D-016_owner-queue-follow-recommendations.md)).
 
@@ -54,6 +53,7 @@ Trang theo dõi cho owner (tự sinh từ các sổ): [Docs/Status.md](Status.md
 | [Discover AMN-5 truyện cổ Việt Nam để ngủ](Niches/AMN-5_Vietnamese-Legends-for-Sleep/Research/Discover.md) | 2 Discover (EPIC-003) | 0.1 Độ phủ 20 truyện, mảng video để ngủ |
 | [Discover AMN-8 hiện vật bảo tàng](Niches/AMN-8_Museum-Object-Stories/Research/Discover.md) | 2 Discover (AMN-8, EPIC-004) | 1.4 Gate 2 đã duyệt (2026-11-04) |
 | [S-1 AMN-8: danh sách 20 hiện vật](Niches/AMN-8_Museum-Object-Stories/Research/S1_object-shortlist.md) | 3 De-risk (AMN-8, EPIC-006A) | Done (2026-11-04): A11 Holds |
+| [Discover tên kênh AMN-8](Niches/AMN-8_Museum-Object-Stories/Research/Channel-Name.md) | 3 De-risk (AMN-8, EPIC-006G) | 0.1: chờ owner chọn |
 | [Brief video thử 01 AMN-8](Niches/AMN-8_Museum-Object-Stories/Videos/dong-duong-planetary-deity-2026/Pilot-Brief.md) | 3 De-risk (AMN-8, EPIC-006B) | 0.3 Draft |
 | [S-2 AMN-8: dữ kiện và kịch bản video thử 01](Niches/AMN-8_Museum-Object-Stories/Videos/dong-duong-planetary-deity-2026/S2_facts-and-script.md) | 3 De-risk (AMN-8, EPIC-006B) | 0.4: owner duyệt (D-018) |
 | [Kết quả video thử 01 AMN-8](Niches/AMN-8_Museum-Object-Stories/Videos/dong-duong-planetary-deity-2026/Results.md) | 3 De-risk (AMN-8, EPIC-006D, E) | Draft: chờ số đo của owner |
@@ -99,6 +99,7 @@ Trang theo dõi cho owner (tự sinh từ các sổ): [Docs/Status.md](Status.md
 | 2026-11-04 | Chấp thuận [PRO-002](../Tasks/proposal/PRO-002.md): hệ vận hành 5 tầng, Discover mỏng, kiểm độc lập (D-015); điểm 4 (bộ kiểm tra) chưa trả lời | The owner | *"duyệt PRO-002, discover mỏng, cho kiểm độc lập"* (chat, 2026-11-04) |
 | 2026-11-04 | Các khuyến nghị của hàng chờ §1a ([D-016](Decisions/D-016_owner-queue-follow-recommendations.md)) | The owner | *"lafm theo de xuat cua ban"* (chat, 2026-11-04) |
 | 2026-11-04 | Kịch bản video thử 01 của AMN-8 (S-2 bản 4), font Be Vietnam Pro, Q-009 ([D-018](Decisions/D-018_pilot01-script-font-and-q009.md)) | The owner | *"duyệt hết"* (chat, 2026-11-04) |
+| 2026-11-04 | Phần mềm dựng: Adobe Premiere Pro ([D-019](Decisions/D-019_editing-software-premiere-pro.md)) | The owner | *"Dựng bằng adobe-premiere-pro, tui có sẵn"* (chat, 2026-11-04) |
 | 2026-11-04 | AMN-8 vào De-risk trước, AMN-9 sau ([D-017](Decisions/D-017_amn8-derisk-first-amn9-later.md)) | The owner | *"lamf xong AMN-8 rui lam AMN-9 sau"* (chat, 2026-11-04) |
 Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nhất của owner (Clarify C7).
 
@@ -123,6 +124,7 @@ Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nh�
 | D-016 | Owner chọn theo khuyến nghị của hàng chờ: bộ kiểm tra mở rộng, giả định của ngách nằm ở tài liệu ngách, Q-016 (a), giữ O1 và AC1 tới Plan, AMN-5 và AMN-7 tạm dừng — [chi tiết](Decisions/D-016_owner-queue-follow-recommendations.md) | Q-016, R-13, O1, AC1, C3, C7 | Accepted | 2026-11-04 |
 | D-017 | AMN-8 vào De-risk trước; Discover của AMN-9 sau khi AMN-8 xong De-risk (mức C, owner quyết) — [chi tiết](Decisions/D-017_amn8-derisk-first-amn9-later.md) | G1, O5, AC6, D-013 | Accepted | 2026-11-04 |
 | D-018 | Video thử 01 của AMN-8: duyệt kịch bản, font; Q-009: không lộ mặt, khai báo giọng AI trong mô tả — [chi tiết](Decisions/D-018_pilot01-script-font-and-q009.md) | Gate 3, Q-009, C5 d, C7 | Accepted | 2026-11-04 |
+| D-019 | Dựng video thử của AMN-8 bằng Adobe Premiere Pro (owner có sẵn) — [chi tiết](Decisions/D-019_editing-software-premiere-pro.md) | Gate 3, G4, C2 | Accepted | 2026-11-04 |
 
 ## 5. Open-question register
 Câu trả lời được lấy trực tiếp từ owner trong chat ngày 2026-10-29 và 2026-11-02.
@@ -325,6 +327,9 @@ Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. R
 | SRC-153 | ElevenLabs Docs, "Best practices: Controls" — https://elevenlabs.io/docs/best-practices/prompting/controls : Eleven v4 không nhận thẻ `<break>`; IPA đặt giữa hai dấu `/`; tốc độ 0,7 đến 1,2 | Tài liệu chính thức của công cụ | Kiểm tra 2026-11-04; [bản lưu](Evidence/SRC-153.txt) |
 | SRC-154 | Be Vietnam Pro trên Google Fonts — https://github.com/google/fonts/tree/main/ofl/bevietnampro : giấy phép SIL Open Font License 1.1 | Kho chính thức của Google Fonts | Kiểm tra 2026-11-04; [bản lưu](Evidence/SRC-154.txt) |
 | SRC-155 | Owner trong chat: *"duyệt hết, mà ko phải mình làm video kiểm chứng sao?"* | The owner | 2026-11-04 |
+| SRC-156 | YouTube Help, "Learn about YouTube handles" — https://support.google.com/youtube/answer/11585688 : handle 3 đến 30 ký tự; chữ, số, gạch dưới, gạch nối, dấu chấm, không ở đầu hoặc cuối | Chính sách nền tảng | Kiểm tra 2026-11-04; [bản lưu](Evidence/SRC-156.txt) |
+| SRC-157 | Handle còn trống ở YouTube và TikTok cho 8 tên kênh ứng viên (cách đo và giới hạn trong bản lưu) | Số đo của trợ lý | Đo 2026-11-04; [bản lưu](Evidence/SRC-157.txt) |
+| SRC-158 | Owner trong chat: *"Dựng bằng adobe-premiere-pro, tui có sẵn. Tên kênh thì làm 1 discover rùi cho tôi dề xuất"* | The owner | 2026-11-04 |
 | SRC-74 | Podcastor, "How to Start a True Crime YouTube Channel" — https://podcastor.ai/blog/how-to-start-a-true-crime-youtube-channel | Hướng dẫn của công ty bán công cụ (Assumption) | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-74.txt); nguồn an toàn hơn và cảnh báo AP, Reuters |
 
 ## 8. Case studies (Hồ sơ tình huống thực chiến)

@@ -1,0 +1,12 @@
+SRC-157: Handle availability measured by the assistant, 2026-11-04. Method: HTTP status of https://www.youtube.com/@<handle> (404 = no channel with this handle) and the statusCode field in https://www.tiktok.com/@<handle> (0 = account exists, 10221 = not found). Calibrated with @tiktok (exists on both) and a random string @zzqxv9381kq (exists on neither). Facebook and Instagram redirect to login (HTTP 302), not measurable. A 404 does not prove the handle can be claimed (reserved or terminated handles).
+
+@asiainobjects | youtube.com HTTP 404 | tiktok.com "statusCode":10221
+@objectasia | youtube.com HTTP 404 | tiktok.com "statusCode":10221
+@stoneandsilk | youtube.com HTTP 404 | tiktok.com "statusCode":0
+@stoneandsilkstories | youtube.com HTTP 404 | tiktok.com "statusCode":10221
+@secondreading | youtube.com HTTP 200 | tiktok.com "statusCode":0
+@readtheobject | youtube.com HTTP 404 | tiktok.com "statusCode":10221
+@asianartifacts | youtube.com HTTP 404 | tiktok.com "statusCode":10221
+@objectsofasia | youtube.com HTTP 404 | tiktok.com "statusCode":10221
+@zzqxv9381kq | youtube.com HTTP 404 | tiktok.com "statusCode":10221
+@tiktok | youtube.com HTTP 200 | tiktok.com "statusCode":0

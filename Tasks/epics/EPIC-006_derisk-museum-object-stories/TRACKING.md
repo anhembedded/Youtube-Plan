@@ -22,6 +22,7 @@ gantt
     EPIC-006D S-3 dựng và đo giờ         :d, after b, 2d
     EPIC-006E S-4 đăng và đọc số liệu    :e, after d, 7d
     EPIC-006F Kết luận Gate 3            :f, after e, 1d
+    EPIC-006G Discover tên kênh          :done, g, 2026-11-04, 1d
     Owner duyet Gate 3 AMN-8             :milestone, m1, after f, 0d
 ```
 
@@ -37,6 +38,7 @@ gantt
 | [EPIC-006D](incomplete/EPIC-006D_s3-produce-measure.md) | S-3 | `main` | 🔴 | 🔵 Planned | — |
 | [EPIC-006E](incomplete/EPIC-006E_s4-publish-read.md) | S-4 | `main` | 🔴 | 🔵 Planned | — |
 | [EPIC-006F](incomplete/EPIC-006F_gate3-verdict.md) | Gate 3 của AMN-8 | `main` | 🟡 | 🔵 Planned | — |
+| [EPIC-006G](completed/EPIC-006G_channel-name-discover.md) | Tên kênh | `main` | 🟢 | ✅ Done | 2026-11-04 |
 
 ---
 
@@ -48,6 +50,7 @@ gantt
 | 2026-11-04 | EPIC-006A | Done: 20 hiện vật CC0 của Cleveland, nguồn gốc trước 1970; A11 Holds; mạch Việt Nam mỏng (AMN-8 DS-10). Tiếp: EPIC-006B. |
 | 2026-11-04 | EPIC-006B | Brief và kịch bản bản 3; kiểm độc lập lần 3 đạt; chờ owner duyệt. |
 | 2026-11-04 | EPIC-006B | Done: owner duyệt kịch bản bản 4, font, Q-009 (D-018). Tiếp: EPIC-006C (tên kênh, tài khoản), phần mềm dựng, EPIC-006D. |
+| 2026-11-04 | EPIC-006G | Done: đề xuất Objects of Asia, dự phòng Read the Object; tài khoản riêng cho ngách. Owner chọn dựng bằng Premiere Pro (D-019). |
 
 ---
 
@@ -56,5 +59,6 @@ gantt
 | Blocker or dependency | Tasks affected | Resolution / owner | Status |
 | :--- | :--- | :--- | :--- |
 | Q-009: giới hạn của owner | EPIC-006E | The owner (D-018) | ✅ Closed |
-| Tên kênh, cách dùng tài khoản; phần mềm dựng (G4) | EPIC-006C, D | The owner, theo phương án trợ lý gửi | 🟡 Open |
+| Tên kênh, cách dùng tài khoản | EPIC-006C | The owner, theo [đề xuất](../../../Docs/Niches/AMN-8_Museum-Object-Stories/Research/Channel-Name.md) | 🟡 Open |
+| Phần mềm dựng (G4) | EPIC-006D | The owner: Premiere Pro (D-019) | ✅ Closed |
 | Tài khoản ba nền tảng | EPIC-006E | The owner | 🟡 Open |

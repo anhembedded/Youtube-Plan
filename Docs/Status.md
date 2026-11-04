@@ -7,13 +7,12 @@ Nguồn: [Docs/README.md §1a](README.md#1a-waiting-for-the-owner).
 
 | Việc | Phương án | Khuyến nghị | Hỏi ngày |
 | :--- | :--- | :--- | :--- |
-| Tên kênh và cách dùng tài khoản cho loạt thử của AMN-8 (EPIC-006C) | Tài khoản riêng cho ngách; một kênh chung cho mọi ngách | Tài khoản riêng cho ngách; tên chọn trong danh sách trợ lý gửi | 2026-11-04 |
-| Phần mềm dựng cho video thử 01 (G4) | DaVinci Resolve Free; CapCut desktop; Clipchamp miễn phí | Dùng phần mềm owner đã quen; nếu chưa quen, Clipchamp miễn phí | 2026-11-04 |
+| Tên kênh và cách dùng tài khoản cho loạt thử của AMN-8 ([Discover tên kênh](Niches/AMN-8_Museum-Object-Stories/Research/Channel-Name.md)) | Objects of Asia; Read the Object; tên khác. Tài khoản riêng cho ngách hoặc chung | Objects of Asia, tài khoản riêng cho ngách | 2026-11-04 |
 
 ## 2. Khoảng cách tới video thử đầu tiên
 Chưa có video thử nào được đăng.
 - Epic De-risk trên bảng: [EPIC-006](../Tasks/epics/EPIC-006_derisk-museum-object-stories/README.md) (🟡 In progress (A xong))
-- Việc chờ owner: 2 (§1).
+- Việc chờ owner: 1 (§1).
 
 ## 3. Ngách
 Nguồn: [Sổ ngách](Niches/README.md).
@@ -66,4 +65,4 @@ Nguồn: [Bảng công việc](../Tasks/README.md).
 | [EPIC-003](../Tasks/epics/EPIC-003_discover-vietnamese-legends-sleep/README.md) | Discover ngách Truyền thuyết và truyện cổ Việt Nam để nghe trước khi ngủ (AMN-5) | ⏸️ Tạm dừng: giới hạn hai ngách cùng làm (PRO-002), ưu tiên AMN-8, AMN-9 (D-013) | Owner quyết có mở lại không |
 | [EPIC-004](../Tasks/epics/EPIC-004_discover-museum-object-stories/README.md) | Discover ngách Câu chuyện một hiện vật bảo tàng (AMN-8) | ✅ Discover xong; Gate 2 đã duyệt (2026-11-04) | De-risk ở EPIC-006 (D-017) |
 | [EPIC-005](../Tasks/epics/EPIC-005_project-operating-system/README.md) | Hệ vận hành dự án (PRO-002) | 🟡 R0 đến R4 xong | R5 chạy thử trên Discover AMN-9, sau De-risk AMN-8 (D-017) |
-| [EPIC-006](../Tasks/epics/EPIC-006_derisk-museum-object-stories/README.md) | De-risk AMN-8: video thử đầu tiên | 🟡 In progress (A xong) | EPIC-006C: tên kênh, tài khoản; phần mềm dựng; rồi EPIC-006D tạo giọng và dựng |
+| [EPIC-006](../Tasks/epics/EPIC-006_derisk-museum-object-stories/README.md) | De-risk AMN-8: video thử đầu tiên | 🟡 In progress (A xong) | EPIC-006C: owner chọn tên kênh, tạo tài khoản; rồi EPIC-006D tạo giọng và dựng (Premiere Pro) |

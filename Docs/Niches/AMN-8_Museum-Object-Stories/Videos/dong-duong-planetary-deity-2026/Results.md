@@ -23,7 +23,7 @@ Dòng đầu đổi thành `**Status:** Published` khi video đã đăng (trang 
 | Tạo tài khoản | | | | |
 | Tạo giọng (S-2 §4) | | | | Số lần tạo lại: |
 | Tải ảnh, font | | | | |
-| Dựng (S-2 §2, §5) | | | | Phần mềm: |
+| Dựng (S-2 §2, §5) | | | | Phần mềm: Adobe Premiere Pro (D-019) |
 | Xem trước vùng an toàn trên ứng dụng | | | | |
 | Đăng ba nền tảng | | | | |
 | **Tổng** | | | | |

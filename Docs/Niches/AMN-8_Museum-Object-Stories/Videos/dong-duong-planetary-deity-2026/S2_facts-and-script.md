@@ -6,7 +6,7 @@
 | Status | **Owner duyệt** bản 4 và font ([D-018](../../../../Decisions/D-018_pilot01-script-font-and-q009.md), 2026-11-04) |
 | Tests | A10, R-14 (không phải đọc lại tài liệu); câu mở cho KPI-1 |
 | Brief | [Pilot-Brief](Pilot-Brief.md) · Task [EPIC-006B](../../../../../Tasks/epics/EPIC-006_derisk-museum-object-stories/completed/EPIC-006B_s2-pilot-script.md) |
-| Next step | Owner chọn tên kênh, tạo tài khoản (EPIC-006C) và chọn phần mềm dựng (G4); owner tạo giọng theo §4 và dựng theo §2, §5, ghi giờ vào [Results](Results.md) (S-3, EPIC-006D) |
+| Next step | Owner chọn tên kênh, tạo tài khoản (EPIC-006C); owner tạo giọng theo §4 và dựng theo §2, §5, ghi giờ vào [Results](Results.md) (S-3, EPIC-006D) |
 
 **Hiện vật của video này** (đối chiếu trước khi dựng):
 
@@ -138,6 +138,7 @@ So here's the lesson. What a museum writes about an object is not the object. It
 | Nhạc, hiệu ứng | Không dùng (§6) | — | — |
 
 ## 8. Xuất file và đăng
+- **Phần mềm dựng:** Adobe Premiere Pro ([D-019](../../../../Decisions/D-019_editing-software-premiere-pro.md)). Sequence dọc 1080×1920; cài font Be Vietnam Pro vào máy trước khi mở Premiere để chữ hiện đúng dấu.
 - **Xuất:** một file dọc 1080×1920, e.g. 30 khung hình mỗi giây, MP4 (H.264, âm thanh AAC; thông số thông dụng, chưa đối chiếu trang chính thức: `TODO → De-risk phase`), không logo hay watermark; tên file `amn8-01-dong-duong-planetary-deity-v1.mp4` (PB-10).
 - **Bìa:** khung SC-1, mặt tượng với chữ "WHO IS HE?".
 - **Tiêu đề (YouTube Shorts, nháp):** "A museum called him Shiva in 1935. Today it says something else." Khớp SC-1, SC-2 (PB-10).
