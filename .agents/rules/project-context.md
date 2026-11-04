@@ -26,6 +26,10 @@ State only what the owner confirmed; do not fill gaps with assumptions.
 - Story genre, video language and target audience, format, tools: from Discover and De-risk.
 - Hours per week: 14 (C3, confirmed by the owner 2026-11-02, SRC-31). Budget per month and deadline: the owner decides, at the latest at the Plan gate (Q-002, Q-008).
 
+## Where the owner lives
+
+Vietnam (Q-005 closed 2026-11-04, SRC-116). A platform program that pays only creators based in other countries (e.g. TikTok Creator Rewards) is not an income source for this project: see `Docs/Project-Management/Initiation-phase/Discover/Research/Platforms-and-Monetization-2026-11.md`. Never suggest a VPN or a foreign registration to get around it.
+
 ## Still to ask
 
-The owner's country (payout eligibility and tax, Q-005), and his own limits such as face on camera and AI disclosure (Q-009).
+The owner's limits such as face on camera and AI disclosure (Q-009).

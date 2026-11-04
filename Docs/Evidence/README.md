@@ -88,6 +88,12 @@ Các trang web dùng làm nguồn (`Docs/README.md` §7) được tải về ng�
 | SRC-110 | (xem đầu tệp) | 200 | .txt | xem đầu tệp |
 | SRC-111 | https://www.pewresearch.org/short-reads/2025/10/06/about-1-in-5-us-workers-now-use-ai-in-their-job-up-since-last-year/ | 200 | .txt (HTML bỏ vì lớn) | xem đầu tệp |
 | SRC-112 | https://www.youtube.com/results (12 truy vấn) | 200 | .txt | xem đầu tệp |
+| SRC-113 | https://www.tiktok.com/creator-academy/en/article/creator-rewards-program | 200 | .txt (HTML bỏ vì lớn; văn bản lấy từ dữ liệu nhúng của trang) | b5552f096299a6b4 |
+| SRC-114 | https://support.google.com/youtube/answer/7101720 | 200 | .txt (HTML bỏ vì lớn) | 99ac2664c596fa2a |
+| SRC-115 | https://support.spotify.com/us/creators/article/spotify-partner-program/ | 200 | .txt + .html | da8ecd7756f22322 |
+| SRC-117 | https://multilogin.com/blog/facebook-content-monetization/ | 200 | .txt (HTML bỏ vì lớn) | eba68acc6c236547 |
+| SRC-118 | https://www.shortsync.app/resources/snapchat-spotlight-monetization-2026 | 200 | .txt + .html | 119b6c2fa9332d54 |
+| SRC-119 | https://postfa.st/blog/tiktok-monetization-requirements | 200 | .txt + .html | ee280545caccd394 |
 
 **Không tải được:** SRC-61 (Bigsby, HTTP 403), SRC-63 (Oosterwijk, bị chặn), SRC-16 (AdSense Terms: chỉ có bộ chọn quốc gia), SRC-19 (Transparency Report: chỉ có khung JavaScript), SRC-29 (Midjourney: HTTP 403). Các nguồn này vẫn chỉ là link trong sổ nguồn; xem lại bằng trình duyệt.
 

@@ -1,0 +1,312 @@
+URL: https://support.spotify.com/us/creators/article/spotify-partner-program/
+Retrieved: 2026-11-04
+Raw: 278279 bytes, SHA-256 da8ecd7756f223227d193c76691a4ca55d8a3ffae07c91fb4fb0e293dea397e7
+Note: văn bản trích tự động; chỉ để kiểm chứng.
+---
+
+Spotify Partner Program - Spotify
+Spotify for Creators
+Features
+Resources
+Video
+Podcast
+Switch
+Help
+Start typing into the Search box, then use the Tab key to choose an option from the list.
+Home
+Monetizing your show
+Spotify Partner Program
+Can't find what you're looking for?
+Spotify Partner Program
+With the Spotify Partner Program monetization program, you can earn from multiple revenue streams depending on the types of content you publish and who streams that content:
+Ad revenue
+Premium video revenue
+To apply for the program, you need to meet the eligibility criteria below.
+Once you’ve applied, your show is reviewed against our
+Spotify Partner Program monetization policies
+.
+While
+plays
+are the primary metric to measure audience and engagement on Spotify, the Spotify Partner Program relies on streams to determine eligibility and revenue in order to maintain consistency with the broader podcast industry.
+A stream is counted when a listener or viewer on Spotify streams your episode or video for 60 seconds or more.
+Ad revenue
+When you join the Spotify Partner Program, you earn a 50% share of the revenue recognized every time an ad monetized by Spotify (as part of the Spotify Partner Program) plays in your episodes — both on and off Spotify.
+You can select where you want your ads to play by choosing your own ad breaks.
+You need to insert at least one ad break into an episode in order to earn any ad revenue.
+Learn more about inserting ad breaks
+After your ad breaks are inserted, Spotify for Creators can deliver targeted ads in your episodes when they're streamed on Spotify or downloaded on another podcast listening platform.
+You can also choose if you'd like to exclude any categories of ads.
+Premium video revenue
+When Spotify Premium members in select markets stream your video episodes, we make sure they have an uninterrupted viewing experience by serving your show to them without dynamic ads.
+For those streams, instead of earning ad revenue, you can earn based on how much your fans stream your show.
+Fans who aren't Spotify Premium members in these markets - or fans who stream any non-video episodes you publish on or off Spotify - can stream your episodes with ads, and you can continue to earn revenue for any ads that play in those episodes.
+In order for a video episode to qualify for Premium video revenue, you need to insert at least one ad break in the episode. You can’t earn Premium video revenue for any video episodes without ad breaks.
+Premium video revenue is calculated in accordance with our proprietary payment formula, which may be adjusted by us from time to time, and which is based on a number of factors.
+These factors may include the total amount of qualifying consumption time attributable to your eligible video episodes, the registration market of Spotify Premium users consuming your eligible video episodes, the unique number of Spotify Premium users with access to or consuming an uninterrupted video experience, and the overall amount of eligible video content consumed by Spotify Premium users in these markets.
+Eligible markets
+The Spotify Partner Program and Premium video revenue are currently available in these markets:
+Continent or Region
+Country
+Europe
+Andorra, Austria, Belgium, Denmark, Finland, France, Germany, Iceland, Ireland, Italy, Liechtenstein, Luxembourg, Malta, Monaco, Netherlands, Poland, San Marino, Spain, Sweden, Switzerland, United Kingdom
+North America
+Antigua and Barbuda, The Bahamas, Barbados, Belize, Canada, Costa Rica, Curaçao, Dominica, Dominican Republic, El Salvador, Grenada, Guatemala, Haiti, Honduras, Jamaica, Mexico, Nicaragua, Panama, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, Trinidad and Tobago, United States
+Oceania
+Australia, New Zealand
+South America
+Bolivia, Brazil, Chile, Colombia, Ecuador, Guyana, Paraguay, Peru, Suriname, Uruguay
+Note:
+If you are a creator in Andorra, Antigua and Barbuda, The Bahamas, Barbados, Belize, Bolivia, Curaçao, Dominica, Dominican Republic, El Salvador, Grenada, Guyana, Haiti, Honduras, Jamaica, Liechtenstein, Luxembourg, Malta, Monaco, Nicaragua, Panama, Paraguay, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, San Marino, Suriname, Trinidad and Tobago, Uruguay, while ads on Spotify for Creators are not currently served to listeners in these markets, you can still earn revenue for any ads delivered by Spotify into your content when consumed elsewhere, in addition to Premium video revenue. We hope to open up ads to more markets soon!
+Eligibility to apply
+For your show to be eligible to apply for the Spotify Partner Program on Spotify for Creators, you must meet all of these criteria:
+Host your show on Spotify for Creators
+Have a legal address in one of the above eligible markets
+Have published at least 3 episodes
+Hit at least 2,000 consumption hours on Spotify in the last 30 days
+Hit at least 1,000 audience count on Spotify in the last 30 days
+You can check to see if you meet the eligibility criteria for the application on the Monetize page on Spotify for Creators. You will have to first confirm your location and if you are a business or an individual on the Monetize page on Spotify for Creators. If you’re eligible, you can then get access to your eligibility progress status and the Spotify Partner Program application.
+Eligibility criteria may change at any time, and additional requirements apply for participation in the Spotify Partner Program, including that the show must comply with
+Spotify Partner Program monetization policies
+.
+Note:
+If you're currently using Megaphone, our enterprise podcasting solution, talk to your representative to see if your organization is eligible for the Spotify Partner Program.
+If you are using another hosting platform, please reach out to your provider for more details on if they will
+support access to the Spotify Partner Program
+.
+Learn more about
+Spotify for Creators’ monetization options
+to find other ways you can monetize your show if you’re not eligible for the Spotify Partner Program.
+Stay active to keep making money
+In order to focus our support on shows that are active and engaged with fans, to continue to remain eligible to participate in the Spotify Partner Program on Spotify for Creators, in addition to the above, your show must, in any given 6 month period, have published an episode and have earned at least $10.
+How to apply
+Applying for the first time:
+Go to your Monetize page in Spotify for Creators to check your eligibility
+Once eligible, click
+Apply now
+to begin.
+You need to accept the Spotify Partner Program Terms when you apply.
+Upon receiving your application, we'll review your content against our Spotify Partner Program monetization policies to determine if your show is eligible.
+If approved, we'll direct you to:
+Set up 2-step verification
+Set up your payment details on our payment platform, Spotify Payouts
+Note:
+You can't apply for the Spotify Partner Program if you're not in an eligible market.
+2-step verification is required if you’ve earned $1,000 USD or more within one month.
+If you don’t activate 2-step verification within 30 days of reaching this earnings threshold, your payouts will be placed on hold. If this happens, your earnings will continue to accrue until you’ve set up 2-step verification on your account.
+Getting paid with the Spotify Partner Program
+Once your show is approved for the Spotify Partner Program, you'll be asked to tell us where you want to get paid each month (after any fees and taxes) by setting up bank details with Spotify Payouts.
+You won’t be able to start earning until you've completed this step.
+Learn more about your payout schedule
+Pausing the Spotify Partner Program
+To pause ads from playing in your show, go to your
+Monetize
+page and click
+Pause Spotify Partner Program
+.
+This will prevent ads from playing in your episodes that contain ad breaks. You'll also stop earning any Premium video revenue.
+It may take up to 10 business days for ads to stop playing on other podcast platforms.
+You can unpause the Spotify Partner Program from the same place.
+If you pause the Spotify Partner Program for more than 6 consecutive months, you may not earn enough to remain eligible for the program and we may remove your show from the program.
+Related Articles
+Managing your ads and ad breaks
+Understanding your Spotify Partner Program analytics
+Setting up Spotify Payouts
+How and when you get paid with Spotify Payouts
+Fee schedule and cashing out
+Spotify Payouts taxes and tax reporting
+Was this article helpful?
+Yes
+No
+Account help
+Login
+Can’t log in to Spotify for Creators
+Changing your login from Anchor to Spotify
+Resetting your password
+Setting up 2-step verification for Spotify Payouts
+Changing your 2-step verification setup for Spotify Payouts
+Problems logging in with 2-step verification
+Trouble logging in with Apple ID
+Managing your show
+Claiming your podcast on Spotify for Creators
+Adding a new show to your Spotify for Creators account
+Inviting your team to manage a show
+Access levels in Spotify for Creators
+Deleting your account or show
+Multiple shows under the same account
+Customizing your show profile URL
+Verified by Spotify
+Supported Android and iOS device versions
+App and web troubleshooting
+Publishing audio and video
+Creating episodes
+Evolving how you create on Spotify for Creators
+Recording and editing an episode
+Creating episodes with Riverside.fm
+Not receiving verification email
+Adding a new show to your Spotify for Creators account
+Content ideas for your show
+Promotional content guidelines
+Audio
+Publishing audio episodes in Spotify for Creators
+New episodes or podcast updates not appearing on listening platforms
+Publishing a saved episode
+Spotify’s policy on submitting music via a podcast
+Video
+Publishing videos
+Publishing video episodes if you’re not hosted with Spotify
+Replacing an existing episode with video
+Troubleshooting video errors
+Publishing a saved episode
+New episodes or podcast updates not appearing on listening platforms
+Video specs
+Trailers
+Uploading a trailer
+Trailer tips
+Comments and polls
+Reading, approving, and reacting to comments
+Blocking and reporting comments
+How to use polls
+How comments are moderated
+Distributing and managing your show
+Distribution
+Distributing your show to other platforms
+Getting your show on Spotify
+Changing episode order
+Submitting your show to Apple Podcasts
+Submitting your show to Amazon Music
+Submitting your show to Castbox
+Submitting your show to Goodpods
+Submitting your show to iHeartRadio
+Submitting your show to Overcast
+Submitting your show to Pocket Casts
+Submitting your show to RadioPublic
+Removals
+Removing your show from Spotify
+Deleting an episode or video
+Show removed or deleted
+Downloading episodes and audio files from Spotify for Creators
+Artwork and show notes
+Uploading cover art
+Managing episode transcripts on Spotify
+Episode chapters
+Formatting your show notes
+Trailers
+Uploading a trailer
+Trailer tips
+RSS feed
+Finding and enabling your RSS feed
+Adding your email address to your RSS feed
+Updating an RSS feed link or hosting provider
+Missing elements in RSS feed
+Podcast specification doc
+Search and categories
+Show not appearing in search results
+Changing podcast or show categories on Spotify
+Changing episode order
+Promo and analytics
+Analytics
+Analytics glossary
+Understanding Overview analytics
+Understanding Audience analytics
+Understanding Discovery analytics
+Understanding Engagement analytics
+Podcast charts on Spotify
+Episode analytics
+Video analytics
+Link sharing and referral data in Spotify for Creators
+Understanding your Spotify Partner Program analytics
+Membership analytics
+Downloading your show's analytics data
+Data changes after switching to Spotify for Creators
+Promotion
+Promoting your show
+Clips
+Episode previews
+Thumbnails
+Sharing and embedding shows and episodes
+Recommending content on your show page
+Building your audience
+Clips content policy
+Eligibility for Creator Milestone Awards
+Trailers
+Uploading a trailer
+Trailer tips
+Socials
+Adding links to listening platforms on your Spotify for Creators public page
+Adding social media links to your profile
+Monetizing your show
+Spotify Partner Program
+Spotify Partner Program
+Monetizing your show with Spotify for Creators
+Managing your ads and ad breaks
+Understanding your Spotify Partner Program analytics
+Spotify Partner Program Monetization Policies
+Spotify Partner Program Terms
+Creating and managing sponsorships
+Understanding sponsorships delivery
+Sponsorships analytics
+Memberships and paid podcasts
+Monetizing your show with Spotify for Creators
+Setting up a membership
+Managing a membership
+Membership analytics
+Promoting a membership
+Connecting your paid podcast to Spotify
+Linking and promoting your paid podcast
+Synced Feeds
+Payouts
+Fee schedule and cashing out
+Setting up Spotify Payouts
+Stripe Express account
+How and when you get paid with Spotify Payouts
+Spotify Payouts taxes and tax reporting
+Switching hosts
+Joining Spotify
+Switching your show's hosting to Spotify for Creators
+Importing your episodes from another host
+Trouble switching your show's hosting to Spotify for Creators
+Redirecting from Audioboom
+Redirecting from Blubrry
+Redirecting from Buzzsprout
+Redirecting from Castbox
+Redirecting from iVoox
+Redirecting from Libsyn
+Redirecting from Megaphone
+Redirecting from Podbean
+Redirecting from Podomatic
+Redirecting from Simplecast
+Redirecting from SoundCloud
+Redirecting from Spreaker
+Redirecting from Squarespace
+Redirecting from Transistor
+Leaving Spotify
+Switching away from Spotify for Creators with a 301 redirect
+Deleting your account or show
+Removing your show from Spotify
+Terms & Conditions
+Spotify for Creators community guidelines
+Spotify’s policy on submitting music via a podcast
+Age eligibility requirements
+Spotify Partner Program Monetization Policies
+Spotify for Creators Ads Terms
+Spotify
+Company
+About
+Press & Media
+Careers
+Contact Us
+Creator Tools
+Help Center
+Megaphone
+Spotify Studios
+Spotify for Artists
+Spotify for Authors
+Get the app
+Legal
+Privacy Center
+Privacy Policy
+Cookies
+©
+2026
+Spotify AB
+USA

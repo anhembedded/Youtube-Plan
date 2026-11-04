@@ -22,6 +22,7 @@
 | [Đối thủ và khởi động](Project-Management/Initiation-phase/Discover/Research/Competitors-and-Cold-Start.md) | 2 Discover | 1.0 Chuyển từ Discover §3 |
 | [Strategy 1 và 2](Project-Management/Initiation-phase/Discover/Research/Strategy-Original-vs-Churn-and-Burn.md) | 2 Discover | 1.0 Chuyển từ Discover §5 |
 | [Tín hiệu tăng trưởng](Project-Management/Initiation-phase/Discover/Research/Growth-Signals.md) | 2 Discover | 1.0 Chuyển từ Discover §7 |
+| [Nền tảng và điều kiện kiếm tiền theo quốc gia](Project-Management/Initiation-phase/Discover/Research/Platforms-and-Monetization-2026-11.md) | 2 Discover | 0.1 TikTok, YouTube, Facebook, Spotify, Snapchat cho owner ở Việt Nam; chỉ số chứng minh ngách KPI-1 đến KPI-8 (đề xuất) |
 | [AMN-1 Extreme Survival](Niches/AMN-1_Extreme-Survival/Niche.md) | 2 Discover (Sourcing Spike) | 1.1 Đã rà soát: số liệu SRC-24 là Assumption |
 | [AMN-2 Dark Investigative](Niches/AMN-2_Dark-Asian-Investigative/Niche.md) | 2 Discover (Sourcing Spike) | 1.1 Đã rà soát; không được chọn (D-002) |
 | [System Thinking](Project-Management/Initiation-phase/Discover/Frameworks/System-Thinking.md) | 2 Discover | 2.1 Đã rà soát: gỡ diễn đạt tuyệt đối |
@@ -97,7 +98,7 @@ Câu trả lời được lấy trực tiếp từ owner trong chat ngày 2026-1
 | Q-002 | Ngân sách hàng tháng cho công cụ là bao nhiêu (USD)? | 4 | The owner | C2 | Open: *"Chưa quyết định"*; chốt muộn nhất tại Plan gate |
 | Q-003 | Quỹ thời gian hàng tuần của owner là bao nhiêu giờ? | 4 | The owner | C3 | ✅ Closed: *"14h/tuần là đúng"* (SRC-31, 2026-11-02); pilot video sẽ đo số giờ thật |
 | Q-004 | Thế nào được tính là thành công, khi nào dự án kết thúc và chuyển sang ongoing operation? | 1 | The owner | AC1, AC2, AC3 | ✅ Closed: *"Bật kiếm tiền + quy trình lặp lại"* (Clarify §6.1) |
-| Q-005 | Owner cư trú tại quốc gia nào (liên quan đến tính hợp lệ nhận tiền và thuế AdSense)? | 4 | The owner | C5 | Open, chưa hỏi; cần trước Plan gate |
+| Q-005 | Owner cư trú tại quốc gia nào (liên quan đến tính hợp lệ nhận tiền và thuế AdSense)? | 4 | The owner | C5 | **Closed 2026-11-04:** Việt Nam (SRC-116). Hệ quả: [Nền tảng và kiếm tiền](Project-Management/Initiation-phase/Discover/Research/Platforms-and-Monetization-2026-11.md) |
 | Q-006 | Owner có đọc được tiếng Trung không, hay cần công cụ dịch thuật? | 1 | The owner | A4 | ✅ Closed: *"Không, cần dịch thuật"* |
 | Q-007 | Đã có sẵn channel hay bắt đầu từ số 0? | 1 | The owner | DL1, A5 | ✅ Closed: *"Bắt đầu từ số 0"* |
 | Q-008 | Dự án có deadline hoàn thành không? | 4 | The owner | C4 | Open: *"Chưa quyết định"*; chốt muộn nhất tại Plan gate |
@@ -240,6 +241,13 @@ Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. R
 | SRC-110 | Kết quả tìm kiếm công khai của YouTube cho 18 truy vấn về 6 chủ đề thiết kế từ nhu cầu — https://www.youtube.com/results | Số đo của trợ lý | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-110.txt) |
 | SRC-111 | Pew Research Center, "About 1 in 5 U.S. workers now use AI in their job, up since last year", 6/10/2025 — https://www.pewresearch.org/short-reads/2025/10/06/about-1-in-5-us-workers-now-use-ai-in-their-job-up-since-last-year/ : 21% (16% năm trước); 65% hầu như không dùng | Khảo sát | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-111.txt) |
 | SRC-112 | Kết quả tìm kiếm công khai của YouTube cho 12 truy vấn về nghề trước và sau AI — https://www.youtube.com/results | Số đo của trợ lý | Đo 2026-11-03; [bản lưu](Evidence/SRC-112.txt) |
+| SRC-113 | TikTok Creator Academy, "Creator Rewards Program" — https://www.tiktok.com/creator-academy/en/article/creator-rewards-program : chỉ mở ở Mỹ, Anh, Đức, Nhật, Hàn, Pháp, Mexico, Brazil; 18 tuổi, 10.000 follower, 100.000 lượt xem trong 30 ngày; video trên 1 phút | Chính sách nền tảng | Kiểm tra 2026-11-04; [bản lưu](Evidence/SRC-113.txt) |
+| SRC-114 | YouTube Help, "YouTube Partner Program availability" — https://support.google.com/youtube/answer/7101720 : Việt Nam có trong danh sách | Chính sách nền tảng | Kiểm tra 2026-11-04; [bản lưu](Evidence/SRC-114.txt) |
+| SRC-115 | Spotify for Creators, "Spotify Partner Program" — https://support.spotify.com/us/creators/article/spotify-partner-program/ : cần địa chỉ pháp lý ở thị trường được liệt kê (không có Việt Nam); 3 tập, 2.000 giờ nghe, 1.000 người nghe trong 30 ngày | Chính sách nền tảng | Kiểm tra 2026-11-04; [bản lưu](Evidence/SRC-115.txt) |
+| SRC-116 | Owner trong chat: muốn có bằng chứng thành công sớm, cân nhắc TikTok trước, YouTube sau khi có tiền từ TikTok; *"Bạn sống ở nước nào? VietNam"*; nhờ cố vấn dữ liệu đánh giá ngách thành công | The owner | 2026-11-04 |
+| SRC-117 | Multilogin, "Facebook Content Monetization" (blog) — https://multilogin.com/blog/facebook-content-monetization/ | Blog bên thứ ba, chưa kiểm chứng | Kiểm tra 2026-11-04; [bản lưu](Evidence/SRC-117.txt) |
+| SRC-118 | ShortSync, "Snapchat Spotlight Monetization 2026" (blog) — https://www.shortsync.app/resources/snapchat-spotlight-monetization-2026 | Blog bên thứ ba, chưa kiểm chứng | Kiểm tra 2026-11-04; [bản lưu](Evidence/SRC-118.txt) |
+| SRC-119 | Postfa.st, "TikTok Monetization Requirements" (blog) — https://postfa.st/blog/tiktok-monetization-requirements | Blog bên thứ ba, chưa kiểm chứng | Kiểm tra 2026-11-04; [bản lưu](Evidence/SRC-119.txt) |
 | SRC-74 | Podcastor, "How to Start a True Crime YouTube Channel" — https://podcastor.ai/blog/how-to-start-a-true-crime-youtube-channel | Hướng dẫn của công ty bán công cụ (Assumption) | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-74.txt); nguồn an toàn hơn và cảnh báo AP, Reuters |
 
 ## 8. Case studies (Hồ sơ tình huống thực chiến)

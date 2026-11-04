@@ -1,0 +1,258 @@
+URL: https://postfa.st/blog/tiktok-monetization-requirements
+Retrieved: 2026-11-04
+Raw: 197884 bytes, SHA-256 ee280545caccd3942c09d31d9900a18a401c8d598c676b2bc8fe4261275541df
+Note: văn bản trích tự động; chỉ để kiểm chứng.
+---
+
+TikTok Monetization Requirements in 2026: Every Program Explained | PostFast
+Platforms
+Use cases
+Pricing
+Resources
+AI & API
+Sign In
+Start free trial
+Toggle menu
+TikTok Monetization Requirements in 2026: Every Program Explained
+Every TikTok monetization requirement in 2026: Creator Rewards, LIVE gifts, TikTok Shop and the zero-follower paths, with the real thresholds in one table.
+On this page
+TikTok Monetization Requirements at a Glance (July 2026)
+The Creator Rewards Program: The Big One
+What 100,000 views in 30 days actually takes
+LIVE Gifts: The 1,000 Follower Door
+TikTok Shop: Commission Instead of Views
+The Zero-Follower Paths Everyone Skips
+Your TikTok Monetization Checklist (2026)
+How Long Does It Take to Get Monetized?
+Frequently Asked Questions
+What are the requirements to get monetized on TikTok in 2026?
+How much does TikTok pay per 1,000 views?
+Can you get monetized on TikTok without 10,000 followers?
+Which countries have the Creator Rewards Program?
+Do Duets and Stitches count toward monetization?
+What is the fastest way to hit TikTok's monetization requirements?
+On this page (
+15
+)
+TikTok Monetization Requirements at a Glance (July 2026)
+The Creator Rewards Program: The Big One
+What 100,000 views in 30 days actually takes
+LIVE Gifts: The 1,000 Follower Door
+TikTok Shop: Commission Instead of Views
+The Zero-Follower Paths Everyone Skips
+Your TikTok Monetization Checklist (2026)
+How Long Does It Take to Get Monetized?
+Frequently Asked Questions
+What are the requirements to get monetized on TikTok in 2026?
+How much does TikTok pay per 1,000 views?
+Can you get monetized on TikTok without 10,000 followers?
+Which countries have the Creator Rewards Program?
+Do Duets and Stitches count toward monetization?
+What is the fastest way to hit TikTok's monetization requirements?
+Published
+July 2, 2026
+Getting monetized on TikTok is not one switch you flip. It is a set of separate programs, each with its own follower count, view threshold and fine print, and the numbers floating around social media are often years out of date. This guide lays out the actual
+TikTok monetization requirements
+as they stand in July 2026, program by program, plus the paths that need no follower minimum at all.
+One thing before the table: every threshold below is a consistency game in disguise. You do not luck into 100,000 views in 30 days with one viral clip very often; you get there by giving the algorithm enough chances. We will show what that means in practice with real posting data further down.
+TikTok Monetization Requirements at a Glance (July 2026)
+Program
+Followers
+Other requirements
+What it pays
+Creator Rewards Program
+10,000
+100,000 valid video views in the last 30 days, age 18+, personal account, eligible country
+Roughly $0.40 to $1.00 per 1,000 qualified views
+LIVE gifts
+~1,000 (some regions lower)
+Age 18+, LIVE available in your country, account in good standing
+Viewer gifts converted to Diamonds, then cash
+TikTok Shop (creator/affiliate)
+1,000 to start, ~5,000 for full access
+Age 18+, identity verification, account active 30+ days
+Commission per sale, often 5 to 20%
+Brand deals / sponsorships
+No official minimum
+An engaged niche audience; disclosure rules
+Negotiated per post, from $25 to five figures
+UGC content (no posting needed)
+0
+A portfolio of short videos brands can license
+Per-video fees, typically $50 to $300+
+Affiliate links in bio
+0
+A link-capable bio and relevant content
+Commission per sale
+Requirements checked July 2026. TikTok adjusts thresholds and regional availability regularly, so treat the official app prompts as the final word. And if your real question is just the follower number, we answer it directly in
+how many followers on TikTok you need to get paid
+.
+The Creator Rewards Program: The Big One
+The
+Creator Rewards Program
+replaced the old Creator Fund, and the difference is real money: it pays roughly
+$0.40 to $1.00 per 1,000 qualified views
+, versus the old fund's $0.02 to $0.05. That is a 10 to 25x improvement, which is why the requirements are stricter:
+10,000 followers
+100,000 valid video views in the last 30 days
+Age 18 or older
+, on a personal account in good standing
+An eligible country
+: currently the United States, United Kingdom, Germany, France, Japan, South Korea, Mexico and Brazil
+Qualifying content
+: original videos
+longer than one minute
+, not Duets or Stitches, each earning at least 1,000 For You feed views before it counts
+The one-minute rule changes how you plan content. Short clips still grow your audience, but only 60-second-plus originals earn. Most monetized creators run a mix: short videos to feed the algorithm and reach, longer ones to earn from the views that reach brings.
+What 100,000 views in 30 days actually takes
+TikTok views follow a power law: most videos do modest numbers and a few carry the month. You cannot schedule a viral hit, but you can control how many chances you give the For You feed. That is a volume and consistency problem, and it shows up clearly in our own platform data. Across workspaces publishing through PostFast in the last 90 days, the median active account publishes about
+3 posts per week
+, while
+40% of active accounts publish 5 or more per week
+. The serious accounts are not posting when inspiration strikes; they run a schedule.
+Five posts a week is 20 to 22 swings a month at the For You feed. At that cadence, one modest breakout plus steady baseline views clears 100,000 far more reliably than two perfect videos a month ever will. If you want the cadence without living in the app, that is exactly what
+scheduling TikTok posts from your desktop
+is for.
+LIVE Gifts: The 1,000 Follower Door
+TikTok LIVE gifts
+are the fastest monetization most creators unlock. The standard requirement is about
+1,000 followers
+to go LIVE with gifting enabled, though TikTok has tested lower entry points in some regions, and you must be 18 or older in a country where LIVE gifting is available.
+Viewers send virtual gifts during your stream, which convert to Diamonds, which convert to cash. Earnings scale with how often you go live and how engaged your community is, and LIVE also feeds your regular content: streams push viewers to your profile, which grows the follower count you need for the bigger programs.
+TikTok Shop: Commission Instead of Views
+If your content can sell things,
+TikTok Shop's creator and affiliate program
+pays commission per sale rather than per view. In the US you can apply at
+1,000 followers
+; creators under roughly 5,000 followers typically start in a pilot tier and graduate to
+full marketplace access around 5,000 followers
+after 30 days of good standing. You will need to be 18+, verify your identity, and keep the account active.
+Shop earnings are the least dependent on raw view counts. A 3,000-follower account in a buying niche (kitchen, beauty, fitness gear) can out-earn a 50,000-follower account posting general entertainment, because commission tracks purchase intent, not applause.
+The Zero-Follower Paths Everyone Skips
+Two ways to earn from TikTok-style content with
+no follower requirement at all
+:
+UGC (user-generated content):
+brands pay for short videos they run as ads from their own accounts. Your follower count is irrelevant; your portfolio is everything. Typical rates run $50 to $300+ per video for newer creators.
+Affiliate links in bio:
+promote products with trackable links from day one. Low ceiling until traffic grows, but it converts your earliest content into practice with real stakes.
+Both reward the same skill the algorithm does: making a lot of decent short videos on a schedule. The full menu of income models across every platform is in our
+how to make money on social media
+guide.
+Your TikTok Monetization Checklist (2026)
+Work down this list in order; each unlock funds the next:
+Switch to the right account type and region settings, and verify your age.
+Post consistently for 30 days. Three per week minimum, five if you can hold it. Batch and schedule so a busy week does not zero you out.
+At ~1,000 followers: enable LIVE, start a weekly stream, apply for TikTok Shop if your niche sells.
+Start mixing in original 60-second-plus videos so your library is Creator-Rewards-ready before you qualify.
+At 10,000 followers and 100,000 monthly views: enroll in Creator Rewards. Keep the shorter formats for reach, earn on the long ones.
+Track which posting windows your views actually come from and double down. Our data-backed guide to the
+best time to post on TikTok
+is the starting grid.
+How Long Does It Take to Get Monetized?
+Honest answer: for most consistent creators, LIVE gifts and Shop entry (1,000 followers) arrive in the first few months, and Creator Rewards (10,000 followers, 100k monthly views) is a 6 to 18 month project. The variable you control is cadence. A creator posting five times a week gives the algorithm over 250 chances a year; a creator posting when they feel like it gives it 40. Same talent, wildly different odds.
+That cadence is a workflow problem more than a motivation problem. Batch your videos once or twice a week, then
+schedule them through PostFast
+into your best windows, TikTok drafts and carousels included. Your posting streak stops depending on your calendar.
+For the complete posting workflow that gets you to these thresholds, see
+social media management for content creators
+.
+Frequently Asked Questions
+What are the requirements to get monetized on TikTok in 2026?
+It depends on the program. The Creator Rewards Program requires 10,000 followers, 100,000 valid views in the last 30 days, age 18+, and residence in an eligible country. LIVE gifts unlock around 1,000 followers. TikTok Shop's affiliate program starts at 1,000 followers with full access around 5,000. Brand deals and UGC work have no official follower minimum.
+How much does TikTok pay per 1,000 views?
+The Creator Rewards Program pays roughly $0.40 to $1.00 per 1,000 qualified views, depending on region, niche and engagement. Only original videos longer than one minute qualify, and each video needs at least 1,000 For You feed views before it starts counting.
+Can you get monetized on TikTok without 10,000 followers?
+Yes. LIVE gifts open at about 1,000 followers, TikTok Shop commissions start at 1,000, and UGC work plus affiliate links have no follower requirement at all. Only the Creator Rewards Program needs the full 10,000 followers and 100,000 monthly views.
+Which countries have the Creator Rewards Program?
+As of July 2026: the United States, United Kingdom, Germany, France, Japan, South Korea, Mexico and Brazil. Your account must be registered in an eligible country. TikTok expands availability over time, so check the app's Creator tools if your country is not listed.
+Do Duets and Stitches count toward monetization?
+No. Creator Rewards only pays on original content longer than one minute. Duets, Stitches and reposted content do not qualify, though they can still help you grow the follower count you need to enroll.
+What is the fastest way to hit TikTok's monetization requirements?
+Consistency beats intensity. In our platform data, 40% of active accounts publish 5 or more posts per week, and that steady cadence is what reliably compounds followers and monthly views. Batch content, schedule it into proven windows, and mix short reach-builders with 60-second-plus earners.
+Ready to put your posting on autopilot?
+Schedule across 11 social platforms from one calendar. 7-day free trial, no credit card needed.
+Start your 7-day free trial
+See pricing →
+Share this post
+:
+Related
+TikTok scheduling with PostFast
+Videos, photo carousels, drafts
+Schedule TikTok Drafts and Carousels the Simple Way
+Schedule TikTok drafts and carousels with PostFast. Batch a week, auto add music for photo sets, and cross post to Instagram, Facebook, and YouTube Shorts.
+August 17, 2025
+How Many Followers on TikTok Do You Need to Get Paid?
+How many followers you need to get paid on TikTok in 2026: 0 for some paths, 1,000 for LIVE and Shop, 10,000 for Creator Rewards. Plus the views math.
+July 2, 2026
+How to Avoid TikTok Shadow Bans and Grow Your Audience
+How to avoid TikTok shadow bans in 2026. Practical tips on visibility, community guidelines, and cross-posting strategies to grow your TikTok audience.
+March 28, 2025
+How to Connect Claude to TikTok: Connector Setup, Videos, Photo Posts and Drafts
+Connect Claude to TikTok with a connector: schedule videos and photo posts, pick a sound, send posts to TikTok drafts and answer comments from a chat.
+October 13, 2026
+10 Creative Strategies for Finding Perfect Names for a Business in 2026
+Struggling to find great names for a business? Explore our 10 proven strategies, with real examples and practical tips to help you find the perfect fit.
+February 23, 2026
+Can ChatGPT Post to Instagram and Facebook? Yes, Here Is How
+Yes, with a connected app. Use PostFast to schedule Instagram and Facebook posts, Reels and Stories from ChatGPT, with approval before publishing.
+October 13, 2026
+Compare schedulers
+or
+See plans
+Product
+Pricing
+Social Inbox
+White Label Reports
+Post Approvals
+Use Cases
+For Agencies
+Roadmap
+iOS App
+Android App
+Free Tools
+Media Sizes Guide
+UTM Builder
+Image Cropper
+TikTok Video Sizes
+Instagram Reels Sizes
+X Video Sizes
+Compare
+PostFast vs Buffer
+PostFast vs Postiz
+PostFast vs Later
+PostFast vs Publer
+PostFast vs Hootsuite
+Buffer Alternatives
+Hootsuite Alternatives
+All Comparisons
+Alternatives Guide
+AI & Developers
+API Docs
+API Guides
+MCP Server
+ChatGPT Connector
+Claude Connector
+Hermes Agent
+n8n
+Zapier
+Make
+Canva Import
+Google Drive Import
+Dropbox Import
+Company
+Blog
+Reviews
+Help Center
+Contact Us
+Privacy Policy
+Terms of Service
+Fair Usage Policy
+Cookie Settings
+PostFast © 2026. All rights reserved.
+More projects:
+Technical Blog
+·
+KohiFit
+·
+HiveMerge

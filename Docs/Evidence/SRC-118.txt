@@ -1,0 +1,359 @@
+URL: https://www.shortsync.app/resources/snapchat-spotlight-monetization-2026
+Retrieved: 2026-11-04
+Raw: 104327 bytes, SHA-256 119b6c2fa9332d54e1382977386cea944471266e55b48a4679e85b1c621c4b3c
+Note: văn bản trích tự động; chỉ để kiểm chứng.
+---
+
+How Much Does Snapchat Spotlight Pay? 2026 RPM & Rules | ShortSync
+ShortSync
+Features
+Pricing
+Docs
+Get Started
+Resources
+Snapchat Spotlight Monetization 2026: The Complete Guide
+Snapchat's Unified Monetization Program pays Snap Stars for Spotlight and Public Stories. Full 2026 guide: 50K follower and 15K hour view time thresholds, the new 100-hour Spotlight rule, RPM by geo, payout schedule, and how it stacks against TikTok, YouTube Shorts, and Facebook Reels.
+By
+Hilma Kokkoniemi
+· Founder, ShortSync
+Aug 12, 2026
+9 min read
+Snapchat quietly restructured its entire creator monetization model in early 2025. The old Spotlight Rewards fund is gone. The Public Stories ad program is gone. Both are now bundled into the Unified Monetization Program, which lets eligible Snap Stars earn from Spotlight videos and Public Stories at the same time. In May 2026 Snap added a new 100-hour Spotlight view time requirement, and fully AI-generated videos were removed from the payout pool. Here is what earns, how much, and how to actually get in.
+The short version:
+Invitation-only program. Need Snap Star status, 50,000 followers, 15,000 hours viewed in 28 days (3,000+ from Spotlight), and posts on 10 of the last 28 days. New May 2026 rule: 100 hours Spotlight view time in rolling 28 days for max rewards. Pays $0.10 to $0.30 per 1,000 views. $100 minimum cash-out, daily withdrawals.
+What is the Snapchat Unified Monetization Program?
+Announced in December 2024 and live on February 1, 2025, the Unified Monetization Program is Snapchat's consolidation of what used to be three separate revenue streams: the Spotlight Rewards fund (view-based bonuses), the Public Stories ad program (in-Story ads), and the older Creator Marketplace deals. Eligible Snap Stars now sign up once and earn from Spotlight videos and Public Stories through a single program tied to actual ad demand rather than a fixed pool.
+Timeline of the changes
+-
+December 2024:
+Snapchat announces the Unified Monetization Program
+-
+February 1, 2025:
+Program goes live, replacing the old Spotlight Rewards and Stories ads programs
+-
+May 7, 2026:
+New requirement added: 100 hours of Spotlight view time in rolling 28 days for maximum Creator Rewards
+-
+Mid-2026:
+Fully AI-generated videos removed from the payout pool
+Requirements to join in 2026
+This is the biggest single difference between Snapchat and every other short-form platform: the Snapchat Monetization Program is
+invitation-only
+. Meeting the thresholds below makes you eligible to be invited, not automatically enrolled. Snapchat reviews accounts on a rolling basis.
+Account requirements
+-
+Snap Star status
+(Snapchat's creator tier, applied for separately)
+-
+50,000 followers
+-
+15,000 hours of view time in the last 28 days
+, with at least
+3,000 hours from Spotlight
+-
+Posts on Spotlight or Public Stories on at least 10 of the last 28 days
+-
+Age 18 or older
+(or the age of majority in your country)
+-
+Registered in an eligible country
+(45 countries as of 2026)
+-
+Account in good standing
+with no recent Community Guidelines violations
+The new May 2026 Spotlight rule
+Starting May 7, 2026, creators need to maintain
+at least 100 hours of Total Spotlight View Time in a rolling 28-day window
+to qualify for maximum Creator Rewards. Falling below 100 hours does not remove you from the program, but your Spotlight payout share drops until the threshold is back over 100 hours.
+Content requirements
+-
+Videos must be at least 1 minute long
+for Spotlight revenue sharing
+-
+Original content
+(no reposts, no watermarks from other platforms)
+-
+Advertiser-friendly
+(no adult, violent, or sensitive content)
+-
+Public
+(private posts do not qualify)
+-
+Not fully AI-generated
+(AI-assisted with human creative direction is fine)
+Meeting every published criterion does not guarantee an invitation. Snapchat retains final discretion. Creators who hit the thresholds and are not invited within 30 to 60 days typically need to review their content quality, engagement patterns, and Snap Star status.
+Eligible countries in 2026
+Snapchat Spotlight monetization is available in
+45 countries
+as of 2026, significantly broader than TikTok Creator Rewards (8 countries) and closer to Facebook CMP's coverage. Coverage includes:
+-
+North America:
+United States, Canada, Mexico
+-
+Europe:
+most of Western and Central Europe (United Kingdom, Germany, France, Spain, Italy, Netherlands, Nordic countries, Poland, and others)
+-
+Oceania:
+Australia, New Zealand
+-
+Asia:
+Japan, South Korea, India (limited), UAE, Saudi Arabia
+-
+Latin America:
+Brazil, Argentina, Colombia, Chile, others
+The exact list updates periodically. Snapchat maintains the current version in the Creator Hub inside the Snapchat app.
+How much does Snapchat Spotlight pay?
+Snapchat does not publish official RPM numbers. Based on 2026 creator reports and independent trackers:
+-
+Typical RPM:
+$0.10 to $0.30 per 1,000 views
+-
+US, general niches:
+$0.15 to $0.35
+-
+US, high-CPM niches:
+$0.30 to $0.60
+-
+UK, Germany, France, Australia:
+$0.10 to $0.25
+-
+Rest of Europe:
+$0.08 to $0.20
+-
+Latin America and lower-CPM markets:
+$0.05 to $0.12
+Real-money earnings by view count
+For a US creator in a general niche at a $0.20 mid-point RPM:
+-
+10,000 views:
+$2
+-
+100,000 views:
+$20
+-
+500,000 views:
+$100
+-
+1,000,000 views:
+$200
+-
+5,000,000 views:
+$1,000
+-
+10,000,000 views:
+$2,000
+Snapchat's per-view RPM is steadier than TikTok's or YouTube's. Creator competition for the payout pool is thinner (fewer eligible Snap Stars), which means viral Snapchat videos tend to earn closer to the mid-point of the RPM range rather than the low end. It also means the ceiling is lower.
+What drives Snapchat RPM up or down
+-
+Viewer country:
+US and UK viewers generate 3 to 5 times more ad revenue than Latin American or lower-CPM Asian viewers
+-
+Niche:
+beauty, wellness, fashion, and lifestyle historically perform well on Snapchat's young female-skewing audience
+-
+Watch completion:
+Spotlight videos that hold viewers to the end weight more in the payout formula
+-
+Consistent posting:
+the 10-day-in-28 rule is enforced; skipping puts you at risk
+-
+Season:
+Q4 CPMs on Snapchat are 30 to 40 percent higher than Q1
+How to actually get into the program
+Because enrollment is invitation-based, the path in has three sequential steps:
+Apply for and receive Snap Star status.
+Open the Snapchat app, go to Profile, tap the gear icon, then Snap Stars. Snap Star review checks account quality, follower count, and content consistency.
+Build to the thresholds.
+50K followers and 15K view hours in 28 days. Most creators reach the follower count first; the view-hours bar is the harder one for accounts with lower average view completion.
+Post consistently on Spotlight and Public Stories.
+The 10-day-in-28 rule tracks posting cadence. Consistent Spotlight posting also builds the 3,000+ hours of Spotlight view time you need.
+Wait for the Monetization Program invitation.
+Once thresholds are met, invitations typically arrive within 2 to 4 weeks.
+Accept the invitation and set up payouts.
+Add banking or PayPal information through the Snapchat Payout Portal.
+Snap Star and Monetization Program are separate. Being a Snap Star does not automatically get you into the Monetization Program. You need to hit the view-hour and posting-cadence thresholds after becoming a Snap Star.
+Payout schedule and cash-out
+-
+Minimum balance to cash out:
+$100
+-
+Cash-out frequency:
+daily, whenever your balance meets the threshold
+-
+Payout method:
+Snapchat Payout Portal via Hyperwallet (bank transfer or PayPal in most markets)
+-
+Time to arrival:
+approximately 14 days after cash-out is initiated
+-
+Balances under $100:
+roll forward month to month, no forfeit
+Common reasons Snap Stars lose monetization
+Dropping below 100 hours of Spotlight view time
+in a rolling 28-day window (post-May 2026 rule).
+Missing the 10-day-in-28 posting cadence.
+Posting fully AI-generated content.
+Snapchat now excludes it entirely.
+Using watermarked reposts from TikTok or Instagram.
+Snapchat detects these and excludes them from the payout pool.
+Content that violates Community Guidelines.
+Adult, violent, or misleading content.
+Follower count dropping below 50,000.
+Sustained drops can trigger a review.
+How Snapchat stacks against TikTok, YouTube Shorts, and Facebook Reels
+Same video, 1 million views on each platform (US-focused, general niche):
+-
+Snapchat Spotlight:
+$150 to $300
+-
+TikTok Creator Rewards
+(60+ sec, US): $500 to $1,500
+-
+YouTube Shorts Ads Revenue Sharing:
+$50 to $150
+-
+Facebook Reels via CMP:
+$2,000 to $6,000
+-
+Instagram Reels:
+no per-view program; brand deals only
+Snapchat sits between YouTube Shorts and TikTok on per-view RPM. What Snapchat offers that the others do not: consistently thin creator competition (only Snap Stars in 45 countries are in the pool, vs millions of TikTok Creator Rewards enrollees), a young female-skewing audience that beauty and lifestyle brands actively pay for, and a program that has been more stable than Meta's recent reshuffles.
+Full per-platform breakdowns:
+TikTok Creator Rewards Program 2026
+,
+How Much Do YouTube Shorts Pay in 2026
+,
+Facebook Content Monetization Program 2026
+.
+Snapchat is the platform most creators skip. That is the opportunity.
+Most creators post to TikTok, Instagram Reels, and YouTube Shorts, and stop. Snapchat and Facebook Reels are the two platforms creators most often ignore. Both pay real money, both have thinner creator competition than the top three, and both accept the exact same vertical video you already produce.
+Adding Snapchat Spotlight to a 5-platform posting workflow takes essentially zero extra creative effort. The video is already made. The only question is whether you push it to Snapchat too.
+How ShortSync makes it a zero-effort add
+Manually uploading to Snapchat Spotlight from a desktop is a friction point most creators avoid, since Snapchat has no native scheduler for Spotlight. ShortSync handles the whole flow: publish or schedule Spotlight posts, cross-post the same video to TikTok, YouTube Shorts, Instagram Reels, Facebook Reels, and 11 other platforms from the same upload.
+Add Snapchat Spotlight to your posting flow in one upload
+ShortSync publishes to Snapchat Spotlight, TikTok, YouTube Shorts, Instagram Reels, Facebook Reels, X, LinkedIn, Threads, Bluesky, Pinterest, Telegram, Mastodon, Discord, Tumblr, Pixelfed, Google Business Profile, and Reddit in a single click. Free plan available, no credit card required.
+Start Free
+Frequently asked questions
+What is the Snapchat Unified Monetization Program?
+Snapchat's Unified Monetization Program launched on February 1, 2025 and merged Spotlight rewards and Public Stories ad revenue into a single program. Eligible Snap Stars can now monetize both Spotlight videos and Public Stories at the same time, instead of joining separate programs. It replaced the older Spotlight Rewards fund with a revenue-share model tied to actual ad demand.
+What are the requirements for Snapchat Spotlight monetization in 2026?
+You need Snap Star status, at least 50,000 followers, 15,000 hours of view time in the last 28 days (with at least 3,000 hours coming from Spotlight), and posts on Spotlight or Public Stories on at least 10 of the last 28 days. Starting May 7, 2026, creators must also maintain at least 100 hours of Spotlight view time in a rolling 28-day window to qualify for maximum Creator Rewards. Creators must be 18+ and in an eligible country.
+How much does Snapchat Spotlight pay per view in 2026?
+Snapchat Spotlight pays approximately $0.10 to $0.30 per 1,000 views in 2026, or $0.0001 to $0.0003 per single view. For 1 million views, most creators earn between $100 and $300. Rates fluctuate daily based on advertiser demand, creator competition for the pool, and viewer geography.
+How many countries is Snapchat Spotlight monetization available in?
+As of 2026, Snapchat Spotlight monetization is available in 45 countries and expanding. Coverage spans North America, most of Europe, Australia, Japan, and parts of Latin America and Southeast Asia. Snapchat updates the eligible-country list periodically in the Creator Hub.
+What is the Snapchat cash-out minimum and payout schedule?
+Snapchat requires a $100 minimum balance to cash out. Once you meet the threshold, you can trigger a cash-out any day. Funds arrive in your Snapchat Payout Portal via Hyperwallet approximately 14 days after you initiate the withdrawal. Balances below $100 roll forward month to month.
+Do fully AI-generated videos earn on Snapchat Spotlight?
+No. As of 2026, Snapchat stopped rewarding fully AI-generated Spotlight videos. Content that uses AI tools as part of a human-driven creative process is still eligible, but videos that are entirely AI-generated with no human creative direction are excluded from the Creator Rewards payout pool.
+Do Snapchat Spotlight videos have to be over 1 minute to earn?
+Yes. For Spotlight revenue sharing under the Unified Monetization Program, submitted videos must be at least one minute long. This mirrors the TikTok Creator Rewards rule. Shorter Spotlight clips can still earn indirectly through follower growth and can qualify for other Snap Star opportunities, but not the direct Creator Rewards payout pool.
+How does Snapchat Spotlight monetization compare to TikTok and YouTube Shorts?
+Snapchat Spotlight pays $0.10 to $0.30 per 1,000 views. TikTok Creator Rewards pays $0.40 to $1.20 in eligible countries. YouTube Shorts pays $0.05 to $0.15. Facebook Reels via the Content Monetization Program pays $1 to $10. Snapchat sits in the middle for per-view RPM but has lower creator competition, so viral Spotlight videos often earn steadier income than they would on TikTok.
+Related guides
+Snapchat Spotlight Best Practices in 2026
+What the Snapchat Spotlight algorithm rewards in 2026: hook design, watch-time tactics, posting cadence and cross-pos...
+Snapchat Stories vs Spotlight: Which Should You Post To? (2026)
+Stories are for your existing audience, Spotlight is for reach
+Best Snapchat Spotlight Schedulers
+Find the best tools for scheduling Snapchat Spotlight posts
+Snapchat Spotlight Publishing
+ShortSync publishes to Snapchat Spotlight and Story from a single upload
+H
+About the author
+Hilma Kokkoniemi
+Founder of ShortSync, the social media scheduler that posts videos, images, carousels and text to 17 platforms, including TikTok, YouTube, Instagram and Facebook. Writing about short-form video, creator workflows, and building in public.
+ShortSync posts only through official platform APIs, its apps passed Meta, TikTok, Google, LinkedIn and Pinterest app reviews, and it never sees your passwords. It is run by Night Tech Oy in Helsinki, Finland.
+Know more about me
+Trust and security
+Ready to save hours every week?
+Start publishing to every platform in one click.
+Get started for free
+Join with Google
+Official APIs and approved publishing partners
+Prefer a walkthrough?
+Book a demo with Hilma
+ShortSync
+Publish your content everywhere, at once.
+ALSO BY US
+linksync
+Link-in-bio that connects every click to the sale.
+Company
+Log in
+Become an Affiliate (50%)
+Blog
+Watch Demo
+Book a demo
+Documentation
+API
+MCP for AI agents
+AI social media manager
+Integrations
+Sitemap
+Platforms
+Instagram
+TikTok
+YouTube
+Facebook
+Snapchat
+Pinterest
+Threads
+X (Twitter)
+Bluesky
+LinkedIn
+Mastodon
+Telegram
+Discord
+Tumblr
+Pixelfed
+Google Business Profile
+Reddit
+Features
+Cross-Platform Posting
+Video Scheduling
+Analytics
+Inbox
+Repurposing
+Bulk Uploading
+Google Drive Import
+Dropbox Import
+OpusClip Import
+Image & Text Posts
+Custom Thumbnails
+Custom Captions
+First Comment
+Workspaces
+Team Collaboration
+Tools
+Social Media Management
+TikTok Scheduler
+Facebook Scheduler
+Social Media Scheduler
+Automation
+Free Tools
+Thumbnail Extractor
+View All Tools
+Compare
+ShortSync vs Buffer
+ShortSync vs Hootsuite
+ShortSync vs Later
+ShortSync vs Sprout Social
+ShortSync vs Metricool
+ShortSync vs Publer
+View All Comparisons
+Legal
+Privacy Policy
+Terms of Service
+Refund Policy
+About
+Trust and Security
+Reviews
+Contact
+©
+2026
+ShortSync. All rights reserved.
+Join our Discord community
+Feel free to contact me at
+[email protected]
+Made with love for content creators by
+Hilma

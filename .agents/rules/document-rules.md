@@ -40,6 +40,7 @@ A reader must not need the context of the conversation to understand a document:
 | ND-1 | Nhu cầu có nguồn của khán giả hoặc xã hội, dùng để tìm chủ đề | Discover, Demand-Criteria |
 | TP-1 | Chủ đề ứng viên thiết kế từ nhu cầu (đã đo trên YouTube) | Discover, sàng lọc ngách §2.9 |
 | DT-1 | Ý tưởng dự đoán sáng tạo, chưa đo | Discover, sàng lọc ngách §2.10 |
+| KPI-1 | Chỉ số chứng minh một ngách thành công (đo trên một loạt video) | Discover, Platforms-and-Monetization §4 |
 | DS-1 | Discover item (finding or unknown) | Discover (project or epic) |
 | SL-1 | Solution candidate (a niche, format or tool option) | Discover, solution landscape |
 | OPT-A | Solution option / bundle | Discover, Decisions or Benchmark proposals |
