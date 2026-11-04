@@ -95,6 +95,7 @@ Do the rows it cannot judge by reading. Report each finding as a table row (loca
 | Triple constraint | A plan or scope change that does not state its effect on scope, schedule and resources (§6) |
 | End condition | A gate or step with neither a time-box nor a stop rule (§6) |
 | Discover coverage | A niche's Discover or Gate 2 proposal with an evidence area DA-1 to DA-10 (Niche-Criteria §4) or a Clarify trace row (§5) neither answered nor handed on with a reason; a ✅ cell whose area has no evidence; a risk recorded only as DS, with no R ID; a phase output stored inside an epic folder |
+| Operating model | A gate proposal sent to the owner without an independent review (§8 rule 1); an open Tier C item missing from the owner decision queue; a stale board or status row after a pivot; a niche Discover or spike without a time-box |
 | Phase order | A plan or next-steps list that puts a later gate's work (script, pilot video, accounts, publishing) before the current gate's exit; a niche in De-risk without its own Gate 2 approval; a framework entry condition that skips a gate |
 | System boundary & bias | A decision matrix or strategic evaluation that omits upstream supply (`S0/S1`), human psychology (`S7`), or falsification (confirmation-bias check) |
 
@@ -131,3 +132,17 @@ The four phases of a project and where they sit here (PMBOK 6 names in brackets)
 4. **Sequence by risk, not by ease.** Do first the step whose answer is most likely to change a major decision (e.g. whether remade AI-voice story videos can be monetized at all).
 5. **Close the plan.** Include what closing needs: acceptance against Clarify §6, lessons learned, and what happens after the project ends.
 6. **Where the plan is kept:** the milestones and the epic roadmap in `Docs/Project-Management/Plan/Plan.md`; the work itself as epics and tasks in `Tasks/` (`.agents/skills/create-epic/SKILL.md`), shown on `Tasks/README.md`. Gates 1–4 are tracked as EPIC-001, whose phase folders are skipped because the project documents are those phases.
+
+## 8. Operating model: the AI executes, the owner guides and monitors
+
+The owner directs and approves; the AI does the work end to end (owner, 2026-11-04, SRC-143). Every defect so far (CS-003 to CS-005) was found by the owner after the AI called the work done. These rules close the blind spots of a process that checks itself.
+
+1. **Independent review before every owner gate.** Before presenting a gate proposal, a decision with options, or a finished phase output, run a reviewer with no conversation context (a fresh subagent given only the file paths, this framework's §5 checks and the skill's verification list) when the owner has authorised such reviews; otherwise run the same checklist yourself, row by row with evidence, and tell the owner the review was not independent. Fix the findings, or report why not, before the owner sees the work. A self-check by the same context is not independence (Constitution §1, QA hat).
+2. **Owner decision queue.** Every open Tier C item sits in one place: `Docs/README.md` §1 row "Waiting for the owner", each with its options, recommendation and the date asked. Never bury a decision in a long report; continue with work that the open item does not block.
+3. **Pivot checklist.** When a decision drops or changes a niche, format, platform or money route, the same change updates every affected epic (pause or cancel), risk, assumption, board row, status and open question. A stale row on the board or in §1 is a defect: the next session reads it as truth.
+4. **Work in progress and time-boxes.** At most two niches in Discover or De-risk at once. Each niche Discover and each spike carries a time-box or stop rule before it starts (§6 rule 3); a gate with neither is a finding.
+5. **Real-world output.** Documents are not progress toward the acceptance criteria. Report at every gate how far the project is from its first published pilot (invariant 6); when two gates pass without an artifact beyond documents, raise it to the owner with options.
+6. **Framing duty.** With every recommendation, state the strongest evidence against it and what result would change it. The owner decides on what the AI chose to show, so show the disconfirming data too.
+7. **Process change control.** Each new rule names the lesson that produced it. At each gate, review the rules, skills and guard for conflicts, duplicates and drift, and merge or retire before adding. The guard and the rules must agree: when the guard enforces something the rules do not say (e.g. it requires every assumption to be defined in Clarify, while document rules allow the document that raised it), fix one of them with the owner's agreement.
+8. **Who executes each step.** The production steps (voice, visuals, editing, accounts, upload, analytics) each have an executor, the AI or the owner, and the access the AI needs; until the owner settles it (Q-016), a step that needs an account, a key, money or publishing is the owner's. Hours measured per video (KPI-7) state whose hours they are.
+

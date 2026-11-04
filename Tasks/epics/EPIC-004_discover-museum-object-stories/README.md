@@ -1,6 +1,6 @@
 # EPIC-004 — Discover ngách Câu chuyện một hiện vật bảo tàng (AMN-8)
 
-- **Status:** 🟡 Discover xong (mười mảng); chờ owner duyệt Gate 2
+- **Status:** ✅ Done — Gate 2 của AMN-8 đã duyệt (owner, 2026-11-04)
 - **Origin:** Owner, 2026-11-04: *"tui chon 2 ứng viên, N2 và TP-7"*, *"làm đi, discover N2, bước này phải có reseach internet nhé"* ([D-013](../../../Docs/Decisions/D-013_pilot-candidates-n2-and-tp7.md))
 - **North star:** hồ sơ ngách [Niche.md](../../../Docs/Niches/AMN-8_Museum-Object-Stories/Niche.md); [Discover của epic](../../../Docs/Niches/AMN-8_Museum-Object-Stories/Research/Discover.md); tiêu chí [Niche-Criteria](../../../Docs/Project-Management/Initiation-phase/Discover/Frameworks/Niche-Criteria.md); [Chiến lược kiểm chứng §1a](../../../Docs/Project-Management/Initiation-phase/Discover/Frameworks/Validation-Strategy.md)
 - **Phases:** Charter: skipped — Clarify 2.2 và D-013 cho phạm vi · Discover: written — output [Docs/Niches/AMN-8_Museum-Object-Stories/Research/Discover.md](../../../Docs/Niches/AMN-8_Museum-Object-Stories/Research/Discover.md); epic folder holds only plan and tracking · De-risk: skipped — chỉ mở sau khi owner duyệt Gate 2 của AMN-8 · Decisions: chưa có

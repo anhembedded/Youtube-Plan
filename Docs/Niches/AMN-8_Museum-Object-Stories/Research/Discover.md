@@ -3,9 +3,9 @@
 | Field | Value |
 | :--- | :--- |
 | Version | 1.3 (2026-11-04): chuyển từ thư mục epic sang thư mục ngách; thêm đối chiếu Clarify (§8) và rủi ro R-14 đến R-16 (§8a) · 1.2 (2026-11-04): thêm DA-2 đến DA-5 và DA-10 (§4.7 đến §4.11), chấm lại, đề xuất Gate 2 · 1.1 (2026-11-04): đối chiếu với mười mảng bằng chứng DA-1 đến DA-10 (Niche-Criteria §4); thiếu DA-2 đến DA-5, chấm lại các ô chúng nuôi; Gate 2 treo · 1.0: A đến F |
-| Status | Xong Discover (mười mảng); chờ owner duyệt Gate 2 |
+| Status | **Gate 2 đã duyệt** (owner, 2026-11-04): vào De-risk với góc SL-02, cùng điều kiện với AMN-9; ảnh CC0 cho phép (D-014) |
 | Inputs | [Sàng lọc §2.7](../../../Project-Management/Initiation-phase/Discover/Research/Niche-Screening-2026-11.md) (N2); [Niche.md](../Niche.md); [Niche-Criteria](../../../Project-Management/Initiation-phase/Discover/Frameworks/Niche-Criteria.md); số đo 2026-11-04 |
-| Next step | Owner duyệt Gate 2 (§7) |
+| Next step | De-risk cùng AMN-9, sau khi Discover của AMN-9 xong |
 
 **Câu hỏi nghiên cứu:** *Kể câu chuyện của một hiện vật bảo tàng trong video dọc 1 đến 3 phút, có chỗ đứng không, khi biết nguồn ảnh và giấy phép, đối thủ, chính sách và chi phí?*
 
@@ -225,11 +225,11 @@ Theo [Niche-Criteria §5](../../../Project-Management/Initiation-phase/Discover/
 | G7 | Cơ chế có nguồn (§4.7); tín hiệu thật chưa đo | TODO → De-risk phase |
 | G8 | YouTube có số đo; TikTok, Reels chưa đo (§4.3) | TODO → De-risk phase |
 | G9 | Ngưỡng KPI | TODO → Plan phase |
-| C1 | **Mâu thuẫn:** C1 cấm dùng lại hình ảnh của nguồn; ở ngách này ảnh bảo tàng của chính hiện vật là hình chính của video (CC0, dùng thương mại được, §4.2) | Owner quyết: ảnh CC0 của hiện vật có được coi là tư liệu được phép không (C1, C7) |
+| C1 | Ảnh bảo tàng của chính hiện vật là hình chính của video (CC0, §4.2) | Owner cho phép: ngoại lệ C1 ([D-014](../../../Decisions/D-014_allow-cc0-museum-images.md)) |
 | C2 | Giọng vừa gói Starter (ước tính, §4.5); ảnh CC0 không tốn tiền | Đã trả lời (ước tính) |
 | C3 | Giờ làm chưa biết | TODO → De-risk phase (KPI-7) |
 | C5 | Rủi ro đọc lại tài liệu và trình chiếu ảnh (§4.4) | R-14 |
-| C7 | Dùng ảnh bảo tàng là tư liệu bên thứ ba | Owner duyệt |
+| C7 | Dùng ảnh bảo tàng là tư liệu bên thứ ba | Owner đã duyệt (D-014) |
 | C8 | Tiền chỉ từ YouTube (Platforms-and-Monetization) | Đã trả lời |
 | A6 | Khán giả muốn bài học: chưa có bằng chứng riêng cho ngách | Giữ Open |
 | A8, A9 | Không có thông tin riêng của ngách | Giữ Open, đo ở De-risk |
@@ -248,7 +248,7 @@ Theo [Niche-Criteria §5](../../../Project-Management/Initiation-phase/Discover/
 - **Đề xuất cho owner (Gate 2):** đưa AMN-8 vào De-risk với góc SL-02 (hiện vật châu Á, có mạch Việt Nam và Đông Nam Á), quy tắc kiểm nguồn gốc từng hiện vật, và vào De-risk cùng lúc với AMN-9 sau khi Discover của AMN-9 xong.
 - **Cần owner xem riêng (cả dự án):** điều kiện Shorts 10 triệu lượt xem mỗi 90 ngày (DS-8) làm phần "tiền từ YouTube Shorts" của D-012 khó hơn lúc quyết định. Chiến lược kiểm chứng bằng video ngắn không đổi; đường kiếm tiền (Shorts hay video dài) là quyết định của owner.
 - **Mâu thuẫn với Clarify cần owner quyết (§8):** C1 cấm dùng lại hình ảnh của nguồn, trong khi ảnh CC0 của hiện vật là hình chính của ngách này.
-- **Owner duyệt:** Gate 2 của AMN-8 (vào De-risk không, góc nào); ảnh bảo tàng CC0 có được phép theo C1, C7 không.
+- **Owner đã duyệt (2026-11-04):** Gate 2 của AMN-8 với góc SL-02; ảnh CC0 cho phép (D-014).
 
 ## Sources
 - **SRC-5, SRC-6:** YouTube Help, chính sách kiếm tiền và khai báo AI.

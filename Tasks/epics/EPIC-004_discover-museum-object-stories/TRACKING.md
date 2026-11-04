@@ -1,7 +1,7 @@
 # EPIC-004 — Tracking
 
 - **Epic:** [README](README.md)
-- **Status:** 🟡 Chờ owner duyệt Gate 2
+- **Status:** ✅ Done — Gate 2 duyệt 2026-11-04
 - **Target completion:** None — không có deadline ([Clarify §5.1](../../../Docs/Project-Management/Initiation-phase/Clarify/Clarify.md), C4)
 - **Renders:** GitHub Markdown, VS Code Mermaid preview, or mermaid.live.
 
@@ -23,7 +23,7 @@ gantt
     EPIC-004E Sản xuất ước tính                  :done, e, after b, 1d
     EPIC-004F Tổng hợp                           :done, f, after e, 1d
     EPIC-004G Tâm lý xã hội hành vi thị trường   :done, g, after f, 1d
-    Owner duyet Gate 2 AMN-8                     :milestone, m1, after g, 0d
+    Owner duyet Gate 2 AMN-8                     :done, milestone, m1, after g, 0d
 ```
 
 ---

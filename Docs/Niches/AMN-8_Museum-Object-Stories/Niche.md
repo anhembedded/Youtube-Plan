@@ -3,7 +3,7 @@
 | Trường | Giá trị |
 | :--- | :--- |
 | Phiên bản | 1.0 (2026-11-04): Discover xong (EPIC-004) |
-| Trạng thái | Ứng viên làm video thử ([D-013](../../Decisions/D-013_pilot-candidates-n2-and-tp7.md)); Discover xong đủ mười mảng; **chờ owner duyệt Gate 2**; chưa chọn ngách |
+| Trạng thái | Ứng viên làm video thử ([D-013](../../Decisions/D-013_pilot-candidates-n2-and-tp7.md)); **Gate 2 đã duyệt** (2026-11-04); vào De-risk cùng AMN-9; ảnh CC0 cho phép (D-014); chưa chọn ngách |
 | Nối với | Clarify G1; [Sàng lọc §2.7](../../Project-Management/Initiation-phase/Discover/Research/Niche-Screening-2026-11.md) (N2); [So sánh ứng viên](../../Project-Management/Initiation-phase/Discover/Research/Candidate-Comparison-2026-11.md); epic Discover: [EPIC-004](../../../Tasks/epics/EPIC-004_discover-museum-object-stories/README.md) |
 
 ## At a glance

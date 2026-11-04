@@ -17,7 +17,7 @@ Quy định tổ chức công việc (cấu trúc thư mục, quy tắc đặt I
 | [EPIC-001](epics/EPIC-001_project-start/README.md) | Khởi động dự án: Gates 1 đến 4 | 🟡 Gate 3 De-risk: S-1 v3 (vụ Bạch Ngân) là Sourced Draft | Owner mở bản gốc báo cáo và xem video tham khảo; viết lại kịch bản S-2 |
 | [EPIC-002](epics/EPIC-002_discover-chinese-history/README.md) | Discover ngách Lịch sử Trung Quốc kể lại (AMN-4) | ⏸️ Tạm dừng: số đo cho thấy ngách đông | Chờ quyết định của owner |
 | [EPIC-003](epics/EPIC-003_discover-vietnamese-legends-sleep/README.md) | Discover ngách Truyền thuyết và truyện cổ Việt Nam để nghe trước khi ngủ (AMN-5) | 🟡 Discover: A, B, C, D, F xong; E một phần | EPIC-003E: kiểm Wikimedia Commons; EPIC-003G: tổng hợp |
-| [EPIC-004](epics/EPIC-004_discover-museum-object-stories/README.md) | Discover ngách Câu chuyện một hiện vật bảo tàng (AMN-8) | 🟡 Discover xong: A đến G | Owner duyệt Gate 2 của AMN-8 |
+| [EPIC-004](epics/EPIC-004_discover-museum-object-stories/README.md) | Discover ngách Câu chuyện một hiện vật bảo tàng (AMN-8) | ✅ Discover xong; Gate 2 đã duyệt (2026-11-04) | De-risk cùng AMN-9 (epic riêng, sau Discover AMN-9) |
 
 ## Standalone tasks
 

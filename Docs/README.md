@@ -4,10 +4,11 @@
 | Mục | Nội dung |
 | :--- | :--- |
 | Where we are | Clarify 2.1 duyệt ngày 2026-11-04 theo [D-012](Decisions/D-012_validate-niche-with-short-video-first.md) (kiểm chứng ngách bằng video ngắn trước, tiền từ YouTube, video dài sau); Discover mở lại chọn ngách (D-011); De-risk của AMN-1 tạm dừng |
-| Blocking | Owner duyệt Gate 2 của AMN-8 |
+| Blocking | Không |
+| Waiting for the owner | Q-016 (ai làm từng bước sản xuất, trước De-risk); đường kiếm tiền sau giai đoạn 1 (R-13, trước Plan) |
 | Done | Quy trình làm việc được chấp thuận ([PRO-001](../Tasks/proposal/PRO-001.md), 2026-10-29); Chuyển đổi sang solo owner project (2026-11-02); Gate 1 Charter được owner phê duyệt (2026-11-02); Xác nhận tiêu chí Q-011; Chốt quyết định [D-002](Decisions/D-002_select-amn1-extreme-survival-niche.md) chọn ngách **AMN-1** (2026-11-02); Gate 2 được phê duyệt (2026-11-02); Bản nháp Spikes S-1 đến S-3 (bảng dữ kiện, kịch bản, preset và prompt) — chưa có vật chứng thật; C3 = 14 giờ/tuần (2026-11-02) |
 | Biggest risk | R-1: Bị từ chối bật kiếm tiền do vi phạm Reused Content / Inauthentic Content ([Approach §7](Project-Management/Initiation-phase/Approach.md#7-risk-register)) |
-| Next | (1) Owner duyệt Gate 2 của [AMN-8](Niches/AMN-8_Museum-Object-Stories/Niche.md) ([Discover EPIC-004 §7](Niches/AMN-8_Museum-Object-Stories/Research/Discover.md)) và xem điều kiện Shorts 10 triệu lượt xem mỗi 90 ngày (R-13); (2) Discover [AMN-9](Niches/AMN-9_Jobs-Before-and-After-AI/Niche.md) theo mười mảng; (3) sau Gate 2 của cả hai: De-risk cùng điều kiện |
+| Next | (1) Discover [AMN-9](Niches/AMN-9_Jobs-Before-and-After-AI/Niche.md) (TP-7) theo mười mảng và đối chiếu Clarify; (2) sau Gate 2 của AMN-9: De-risk AMN-8 và AMN-9 cùng điều kiện; (3) owner xem đường kiếm tiền (R-13) trước Plan |
 
 ## 2. Document map
 | Tài liệu | Giai đoạn | Trạng thái |
@@ -39,7 +40,7 @@
 | [Discover AMN-4 lịch sử Trung Quốc](Niches/AMN-4_Chinese-History-Retold/Research/Discover.md) | 2 Discover (EPIC-002) | 0.1 Độ phủ tiếng Anh 20 chủ đề, quy mô kênh; các mục còn lại đang làm |
 | [Sàng lọc 4 hướng ngách mới](Project-Management/Initiation-phase/Discover/Research/Niche-Screening-2026-11.md) | 2 Discover | 0.1 Phật giáo, kiểm chứng tin, dữ liệu tự đo, mạng Trung Quốc; thứ tự đề xuất |
 | [Discover AMN-5 truyện cổ Việt Nam để ngủ](Niches/AMN-5_Vietnamese-Legends-for-Sleep/Research/Discover.md) | 2 Discover (EPIC-003) | 0.1 Độ phủ 20 truyện, mảng video để ngủ |
-| [Discover AMN-8 hiện vật bảo tàng](Niches/AMN-8_Museum-Object-Stories/Research/Discover.md) | 2 Discover (AMN-8, EPIC-004) | 1.3 Đủ mười mảng và đối chiếu Clarify; chờ owner duyệt Gate 2 và quyết C1 |
+| [Discover AMN-8 hiện vật bảo tàng](Niches/AMN-8_Museum-Object-Stories/Research/Discover.md) | 2 Discover (AMN-8, EPIC-004) | 1.4 Gate 2 đã duyệt (2026-11-04) |
 | [AMN-5 Vietnamese Legends for Sleep](Niches/AMN-5_Vietnamese-Legends-for-Sleep/Niche.md) | 2 Discover | 0.1 Ứng viên 1 |
 | [AMN-6 Asia Through Old Travelogues](Niches/AMN-6_Asia-Through-Old-Travelogues/Niche.md) | 2 Discover | 0.1 Ứng viên 2, chờ |
 | [AMN-7 Vietnam War for Sleep](Niches/AMN-7_Vietnam-War-for-Sleep/Niche.md) | 2 Discover | 0.1 Mới sàng lọc |
@@ -78,6 +79,7 @@
 
 | 2026-11-04 | Duyệt Clarify 2.0 (Gate 1 duyệt lại) và sửa Hiến pháp, `CLAUDE.md` theo D-012 | The owner | *"duyệt, sửa luôn hiến pháp và CLAUDE.md"* (chat, 2026-11-04) |
 | 2026-11-04 | Chọn N2 và TP-7 làm hai ứng viên video thử ([D-013](Decisions/D-013_pilot-candidates-n2-and-tp7.md)); chưa chốt ngách | The owner | *"tui chon 2 ứng viên, N2 và TP-7"* (chat, 2026-11-04) |
+| 2026-11-04 | Gate 2 của AMN-8 (hiện vật bảo tàng): vào De-risk với góc hiện vật châu Á có mạch Việt Nam và Đông Nam Á, cùng điều kiện với AMN-9 sau khi Discover của AMN-9 xong; cho phép ảnh CC0 (D-014) | The owner | *"cho phép ảnh CC0, duyệt Gate 2 AMN-8"* (chat, 2026-11-04) |
 Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nhất của owner (Clarify C7).
 
 ## 4. Decision log
@@ -96,6 +98,7 @@ Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nh�
 | D-011 | Bỏ AMN-1; chọn ngách mới theo quy trình (mức C, owner quyết) — [chi tiết](Decisions/D-011_drop-amn1-and-reopen-niche-selection.md) | G1, G5, Gate 2 | Accepted | 2026-11-03 |
 | D-012 | Kiểm chứng ngách bằng video ngắn trên nhiều nền tảng trước; kiếm tiền ở YouTube; video dài làm sau khi có tiền (mức C, owner quyết) — [chi tiết](Decisions/D-012_validate-niche-with-short-video-first.md) | P5, O1, O5, G3, G6, G8, AC6 | Accepted | 2026-11-04 |
 | D-013 | Làm video thử cho hai ứng viên N2 (AMN-8) và TP-7 (AMN-9); chưa chốt ngách (mức C, owner quyết) — [chi tiết](Decisions/D-013_pilot-candidates-n2-and-tp7.md) | G1, O5 | Accepted | 2026-11-04 |
+| D-014 | Ảnh hiện vật CC0 hoặc miền công cộng của bảo tàng được dùng làm hình (ngoại lệ C1; mức C, owner quyết) — [chi tiết](Decisions/D-014_allow-cc0-museum-images.md) | C1, C7, AMN-8 | Accepted | 2026-11-04 |
 
 ## 5. Open-question register
 Câu trả lời được lấy trực tiếp từ owner trong chat ngày 2026-10-29 và 2026-11-02.
@@ -117,6 +120,7 @@ Câu trả lời được lấy trực tiếp từ owner trong chat ngày 2026-1
 | Q-013 | Owner có duyệt vụ Bạch Ngân 22/5/2021 (giải chạy 100 km Hoàng Hà Thạch Lâm, có báo cáo điều tra chính thức) làm đề tài pilot không? | 3 | The owner | C1, A1 | ✅ Closed: *"duyệt, lập bảng S-1 v3 đi"* (SRC-46, [D-005](Decisions/D-005_approve-baiyin-race-as-pilot.md)) |
 | Q-014 | Hook 30 giây đầu: nêu mức đặt cược của câu chuyện ngay (ví dụ 21 người không về) để giữ chân, hay tránh từ khóa nhạy cảm trong 30 giây đầu để giữ quảng cáo? Cold open hiện nêu mức đặt cược ở khoảng giây 41 | 3 | The owner | C5, MV-3, MV-7 | Open; `TODO → De-risk phase`: quyết định sau khi có số Intro của video thử |
 | Q-015 | TRF-3 (phân tích khoa học sinh tồn và bệnh học) mâu thuẫn với L-2 và S-2 chưa có | 3 | The owner | C5, AC5 | ✅ Closed bằng quyết định dựa trên bằng chứng: [D-008](Decisions/D-008_redefine-trf3-as-sourced-cause-analysis.md) (2026-11-03) |
+| Q-016 | Ai làm từng bước sản xuất (tạo giọng, làm hình, dựng, tạo tài khoản, đăng, đọc số liệu): trợ lý hay owner, và trợ lý được cấp quyền gì (tài khoản, khóa API)? Owner nói dự án do trợ lý làm, owner định hướng và giám sát (SRC-143) | 3 | The owner | C3, C7 | Open; cần trước De-risk |
 
 Các mục từ Clarify chuyển tiếp sang từng giai đoạn: G1–G7, C5, A1, A2, A4, A5 (Discover, một số chuyển De-risk); A3 (De-risk).
 
@@ -134,7 +138,7 @@ Nhật ký toàn bộ giả định của dự án. Chi tiết nằm trong tài 
 | A7 | Vị trí các điểm trên tuyến suy ra từ ảnh bản đồ tuyến (SRC-53) với giả định bắc ở trên và xuất phát tại điểm gốc thôn Long Loan; sai số khoảng 2 km | [Clarify §5.2](Project-Management/Initiation-phase/Clarify/Clarify.md#52-assumptions) | Bay tới điểm trong Earth Studio và kiểm địa hình (CP2 thấp ở mép sông, CP3 cao trên sườn) và độ cao mặt đất; chi tiết ở [Clip-Spec §2](Niches/AMN-1_Extreme-Survival/Videos/baiyin-2021/Clip-Spec.md) | Retired (2026-11-04): gắn với AMN-1 đã bỏ (D-011), rút khỏi Clarify 2.0 |
 | A8 | Một video dọc tự làm đăng cùng lúc lên TikTok, YouTube Shorts và Facebook Reels không bị giảm phân phối hoặc bị coi là không nguyên bản, và mỗi nền tảng thêm không quá e.g. 15 phút công | [Clarify §5.2](Project-Management/Initiation-phase/Clarify/Clarify.md#52-assumptions) | Chính sách đã đọc (C5 e, f; SRC-121, SRC-122): đăng file sạch, không logo nền tảng khác; De-risk: đo giờ và phân phối trên video thử | Open |
 | A9 | Tín hiệu khán giả của video ngắn (KPI-1 đến KPI-6) dự báo được việc kênh YouTube đạt ngưỡng kiếm tiền; một video ngắn làm được trong e.g. 3 giờ | [Clarify §5.2](Project-Management/Initiation-phase/Clarify/Clarify.md#52-assumptions) | De-risk: KPI-7 của video thử; giai đoạn 1: so KPI-1 đến KPI-6 với KPI-8 | Open |
-| A10 | (AMN-8) Video dùng ảnh CC0 của bảo tàng với lời kể tổng hợp không bị coi là nội dung tái sử dụng | [Clarify §5.2](Project-Management/Initiation-phase/Clarify/Clarify.md#52-assumptions) | De-risk: kiểm video thử theo C5 b; xét duyệt Partner Program | Open |
+| A10 | (AMN-8) Video dùng ảnh CC0 của bảo tàng với lời kể tổng hợp không bị coi là nội dung tái sử dụng | [Discover AMN-8 §8](Niches/AMN-8_Museum-Object-Stories/Research/Discover.md) | De-risk: kiểm video thử theo C5 b; xét duyệt Partner Program | Open |
 
 ## 7. Source register
 Bản lưu của các nguồn có link (tải 2026-11-03, kèm hash) nằm ở [Evidence](Evidence/README.md); các nguồn không tải được ghi ở đó.
@@ -282,6 +286,7 @@ Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. R
 | SRC-140 | Google AdSense Help, lịch thanh toán — https://support.google.com/adsense/answer/7164703 : thu nhập chốt đầu tháng sau, trả ngày 21 đến 26 nếu vượt ngưỡng | Chính sách nền tảng | Kiểm tra 2026-11-04; [bản lưu](Evidence/SRC-140.txt) |
 | SRC-141 | Owner trong chat: *"làm EPIC-004G đi"* | The owner | 2026-11-04 |
 | SRC-142 | Owner trong chat: *"epic dir chỉ để plan và tracking thui, còn output là phai trong docs của dự án. discover phải giải quyết dựa trên ID của ... Clarify.md"* | The owner | 2026-11-04 |
+| SRC-143 | Owner trong chat: *"cho phép ảnh CC0, duyệt Gate 2 AMN-8. nhưng toi muốn bạn đánh giá quy trình dự án ... vì dự án này AI sẽ làm, tui chỉ guide và moniteor thui"* | The owner | 2026-11-04 |
 | SRC-74 | Podcastor, "How to Start a True Crime YouTube Channel" — https://podcastor.ai/blog/how-to-start-a-true-crime-youtube-channel | Hướng dẫn của công ty bán công cụ (Assumption) | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-74.txt); nguồn an toàn hơn và cảnh báo AP, Reuters |
 
 ## 8. Case studies (Hồ sơ tình huống thực chiến)

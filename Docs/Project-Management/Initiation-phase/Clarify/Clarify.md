@@ -13,7 +13,7 @@
 
 | Trường | Giá trị |
 | :--- | :--- |
-| Version | 2.4 (2026-11-04): thêm A10 (AMN-8); 2.3: C5 a thêm điều kiện Shorts hằng tháng; 2.2: C5 e, f từ trang chính thức của TikTok và Meta; 2.1 owner duyệt; 2.0 kiểm chứng ngách bằng video ngắn trước, tiền từ YouTube, video dài sau ([D-012](../../../Decisions/D-012_validate-niche-with-short-video-first.md)); bỏ nội dung riêng của AMN-1 |
+| Version | 2.5 (2026-11-04): C1 thêm ngoại lệ ảnh CC0 của bảo tàng (D-014); 2.4, 2.3: C5 a thêm điều kiện Shorts hằng tháng; 2.2: C5 e, f từ trang chính thức của TikTok và Meta; 2.1 owner duyệt; 2.0 kiểm chứng ngách bằng video ngắn trước, tiền từ YouTube, video dài sau ([D-012](../../../Decisions/D-012_validate-niche-with-short-video-first.md)); bỏ nội dung riêng của AMN-1 |
 | Origin | Owner, ngày 2026-10-29: *"I want to make money by creating a youtube channel, the content i want to post is AI story copy from some social media on China."* Tinh chỉnh cùng ngày: kịch bản riêng, AI voice, không copy (lựa chọn "(c)"). Ngày 2026-11-04: *"Tui cần 1 prove cho thành công ở mảng content này"*, YouTube làm sau khi có nguồn tiền (SRC-116). |
 
 **Revision history (Lịch sử sửa đổi)**
@@ -39,6 +39,7 @@
 | 2.2 | 2026-11-04 | Assistant, cho owner | C5 e, f viết lại từ trang chính thức (SRC-120 đến SRC-123); A8 thêm phần đã biết. Scope và tiêu chí nghiệm thu không đổi |
 | 2.3 | 2026-11-04 | Assistant, cho owner | C5 a thêm điều kiện chia doanh thu Shorts hằng tháng (SRC-139) và lịch thanh toán (SRC-140). Scope và tiêu chí nghiệm thu không đổi |
 | 2.4 | 2026-11-04 | Assistant, cho owner | Thêm A10 từ Discover của AMN-8. Scope và tiêu chí nghiệm thu không đổi |
+| 2.5 | 2026-11-04 | Assistant, cho owner | C1: ngoại lệ ảnh hiện vật CC0 hoặc miền công cộng, owner duyệt (D-014). |
 
 **Cách đọc tài liệu này:** Mỗi phát biểu đều là **Fact** (kèm nguồn dẫn), **Assumption** (kèm phương pháp kiểm chứng) hoặc **Open question** (kèm người giải quyết). Mục `TODO` không có phase sẽ do owner quyết định ngay trong Clarify. Mục `TODO → Discover phase`, `→ De-risk phase` hoặc `→ Plan phase` sẽ được giải quyết ở giai đoạn tương ứng. Các chỉ số ví dụ (*e.g.*) chỉ mang tính minh họa cho đến khi owner chốt. **The owner** là GitHub `anhembedded` ([Stakeholders](../../Stakeholders.md)). Fact dẫn nguồn bằng mã (SRC-n) từ [Source register](../../../README.md#7-source-register); mỗi Assumption đều nằm trong [Assumption log](../../../README.md#6-assumption-log).
 
@@ -117,7 +118,7 @@ Doanh thu sau khi bật kiếm tiền được theo dõi trong giai đoạn ongo
 ### 5.1 Constraints
 | ID | Ràng buộc (Constraint) | Nguồn dẫn | Ảnh hưởng tới |
 | :--- | :--- | :--- | :--- |
-| C1 | **Remake, không bao giờ copy.** Source story chỉ dùng làm ý tưởng cốt truyện. Script là nguyên bản 100%, giọng đọc là AI voice, và footage, hình ảnh, giọng đọc, âm nhạc, text của nguồn gốc tuyệt đối không được tái sử dụng. Nguồn gốc của mọi câu chuyện đều được lưu trữ nhật ký. | Fact, SRC-1 (lựa chọn "(c)") | O2, DL2, G5, R-1, R-2, Q-009 |
+| C1 | **Remake, không bao giờ copy.** Source story chỉ dùng làm ý tưởng cốt truyện. Script là nguyên bản 100%, giọng đọc là AI voice, và footage, hình ảnh, giọng đọc, âm nhạc, text của nguồn gốc tuyệt đối không được tái sử dụng. Nguồn gốc của mọi câu chuyện đều được lưu trữ nhật ký. **Ngoại lệ ([D-014](../../../Decisions/D-014_allow-cc0-museum-images.md)):** ảnh hiện vật có giấy phép CC0 hoặc miền công cộng trên trang chính thức của bảo tàng được dùng làm hình, đọc giấy phép từng ảnh và ghi nguồn. | Fact, SRC-1 (lựa chọn "(c)"); ngoại lệ SRC-143 | O2, DL2, G5, R-1, R-2, Q-009 |
 | C2 | Ngân sách công cụ hàng tháng: Chưa thiết lập. Owner sẽ chốt con số; trước đó không chi tiền (C7). | SRC-1: "Chưa quyết định" (Q-002). Owner quyết định muộn nhất tại Plan gate. | O2, G4, R-4 |
 | C3 | Quỹ thời gian hàng tuần của owner: **14 giờ/tuần**. Video thử đo số giờ thực tế mỗi video (KPI-7) và so với mức này. | Fact, SRC-31 (owner xác nhận 2026-11-02, đóng Q-003) | O2, O5, A9, R-3 |
 | C4 | Deadline hoàn thành dự án: Chưa thiết lập. Mỗi gate có time-box hoặc stop rule riêng ([Approach §5](../Approach.md#5-gates-and-exit-criteria)). | SRC-1: "Chưa quyết định" (Q-008). Owner quyết định muộn nhất tại Plan gate. | O1, AC1 |
@@ -146,7 +147,7 @@ Doanh thu sau khi bật kiếm tiền được theo dõi trong giai đoạn ongo
 | A7 | *Rút lại 2026-11-04:* giả định vị trí các điểm trên tuyến của pilot Bạch Ngân (AMN-1). | — | Retired |
 | A8 | Một video dọc tự làm đăng cùng lúc lên TikTok, YouTube Shorts và Facebook Reels không bị giảm phân phối hoặc bị coi là không nguyên bản, và mỗi nền tảng thêm không quá e.g. 15 phút công. | Đã đọc chính sách (C5 e, f): video tự làm không phải nội dung không nguyên bản, nhưng file đăng phải sạch, không có logo hay watermark của nền tảng khác (SRC-121, SRC-122). Còn lại: De-risk đo giờ và phân phối trên video thử | Open |
 | A9 | Tín hiệu khán giả của video ngắn (KPI-1 đến KPI-6) dự báo được việc kênh YouTube đạt ngưỡng kiếm tiền, và một video ngắn làm được trong e.g. 3 giờ để giữ nhịp trong 14 giờ/tuần (C3). | De-risk: giờ làm video thử (KPI-7); giai đoạn 1: so KPI-1 đến KPI-6 với KPI-8 sau mỗi loạt | Open |
-| A10 | (AMN-8) Video dùng ảnh CC0 của bảo tàng với lời kể tổng hợp từ nhiều nguồn không bị YouTube coi là nội dung tái sử dụng (C5 b). Câu hỏi C1 về ảnh CC0 là của owner. | De-risk: kiểm video thử theo C5 b; khi xét duyệt Partner Program | Open |
+| A10 | (AMN-8) Video dùng ảnh CC0 của bảo tàng với lời kể tổng hợp từ nhiều nguồn không bị YouTube coi là nội dung tái sử dụng (C5 b). Chi tiết ở [Discover AMN-8 §8](../../../Niches/AMN-8_Museum-Object-Stories/Research/Discover.md). | De-risk: kiểm video thử theo C5 b; khi xét duyệt Partner Program | Open |
 
 ## 6. Acceptance
 
