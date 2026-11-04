@@ -8,6 +8,12 @@
 | Subject | Hiện vật số 1 của [S-1](../../Research/S1_object-shortlist.md): *Enthroned planetary deity*, Cleveland 1935.147, Champa, Đồng Dương, 850–875 (SRC-149) |
 | Next step | Bảng dữ kiện và kịch bản: [S-2](S2_facts-and-script.md); owner duyệt kịch bản (C7) |
 
+**Hiện vật của video này** (đối chiếu trước khi dựng):
+
+<img src="images/1935.147_web.jpg" alt="Enthroned planetary deity, Cleveland Museum of Art 1935.147" width="280">
+
+*Enthroned planetary deity*, Champa, Đồng Dương, 850–875; sa thạch, 86,5 cm. The Cleveland Museum of Art, số hiệu **1935.147** (mã API 114975), [trang hiện vật](https://clevelandart.org/art/1935.147). Ảnh CC0 (SRC-149), tải 2026-11-04. Nhận diện: ngồi trên ngai, một gối dựng (bên trái ảnh), tay trái của tượng cầm dao ngắn (bên phải ảnh), bông tai tròn lớn, tấm phù điêu mặt kirtimukha ở giữa bệ. Ảnh cỡ lớn để dựng: [print](https://openaccess-cdn.clevelandart.org/1935.147/1935.147_print.jpg), [full TIFF](https://openaccess-cdn.clevelandart.org/1935.147/1935.147_full.tif).
+
 ## At a glance
 | | |
 | :--- | :--- |
