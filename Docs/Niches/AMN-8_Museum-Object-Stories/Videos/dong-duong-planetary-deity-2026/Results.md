@@ -28,6 +28,14 @@ Dòng đầu đổi thành `**Status:** Published` khi video đã đăng (trang 
 | Đăng ba nền tảng | | | | |
 | **Tổng** | | | | |
 
+## 1a. Thử giọng (S-2 §3a)
+| Giọng | Đọc đúng tên riêng | Tôn trọng, không kịch hóa | Rõ trên loa điện thoại | Owner thích (1–5) |
+| :--- | :--- | :--- | :--- | :--- |
+| Adam | | | | |
+| Frederick Surrey | | | | |
+| Wyman | | | | |
+| Sarah | | | | |
+
 ## 2. Giọng và chi phí (PB-4, PB-14, C2)
 | Mục | Giá trị |
 | :--- | :--- |

@@ -77,8 +77,23 @@ Giới hạn về hình: cả video dựa trên một ảnh hiện vật cộng 
 
 Owner nghe từng tên sau khi tạo; tên nào sai thì chỉ tạo lại câu đó (D-006, TR-11).
 
+## 3a. Thử giọng trước khi tạo cả bài
+Giọng Adam được chọn cho ngách cũ (D-006, video tài liệu thảm họa). Ảnh chụp thư viện giọng của owner (2026-11-04, SRC-170) cho thấy Adam không nằm trong nhóm "Best Voices for v4" mà công cụ gợi ý cho model đang dùng. Video này cần giọng kể bảo tàng: điềm tĩnh, ấm, rõ trên loa điện thoại. Nên thử bốn giọng trên cùng một đoạn ngắn rồi mới tạo cả bài.
+
+| Giọng (tên trong thư viện) | Vì sao thử |
+| :--- | :--- |
+| Adam - Distinct, Deep and Engaging | Mốc so sánh: giọng đã dùng và đo credit (D-006) |
+| Frederick Surrey - Smooth and Velvety | Giọng Anh (British), hợp không khí bảo tàng |
+| Wyman - The Storyteller | Giọng kể chuyện |
+| Sarah - Approachable and Informative | Giọng nữ, giải thích rõ; để so một giọng khác hẳn |
+
+- **Đoạn thử:** SC-1 và SC-5 trong khối §4 (khoảng 450 ký tự mỗi giọng, tổng khoảng 1.800 credit). SC-5 có ba tên riêng viết bằng IPA.
+- **Chấm, mỗi giọng một dòng ở [Results](Results.md):** đọc đúng "Đồng Dương", "Champa", "Indravarman" (PB-17); giọng tôn trọng, không kịch hóa (PB-8); nghe rõ trên loa điện thoại; tốc độ gần 150 từ mỗi phút; thẻ `[somber]` có tác dụng không.
+- **Chọn:** giọng đạt cả bốn điểm và owner nghe thích nhất. Đây là lựa chọn trong công cụ đã duyệt (D-006), trợ lý ghi một decision record theo câu trả lời của owner. Giữ một giọng cho cả loạt thử để giọng không thành biến (Validation-Strategy §3).
+- **Kiểm ở thư viện:** chỉ dùng giọng có sẵn trong thư viện, không dùng giọng nhái người nổi tiếng (TikTok chỉ miễn khai báo cho giọng TTS chung, SRC-120). Con số "2y" cạnh mỗi giọng có thể là thời hạn báo trước khi giọng bị gỡ khỏi thư viện; chưa kiểm, owner rê chuột lên biểu tượng để xem.
+
 ## 4. Đầu vào cho công cụ giọng AI
-- **Công cụ:** ElevenLabs gói Starter, giọng Adam, model Eleven v4 ([D-006](../../../../Decisions/D-006_use-elevenlabs-starter-for-pilot.md)); 1 ký tự trừ 1 credit, kể cả thẻ (đo ở D-006).
+- **Công cụ:** ElevenLabs gói Starter, model Eleven v4, giọng chọn sau khi thử ở §3a, mặc định Adam ([D-006](../../../../Decisions/D-006_use-elevenlabs-starter-for-pilot.md)); 1 ký tự trừ 1 credit, kể cả thẻ (đo ở D-006).
 - **Văn bản để dán** (khoảng 1.690 ký tự, kể cả thẻ và IPA; vừa giới hạn 10.000 ký tự một lần tạo, D-006). Mỗi đoạn một SC; chữ trùng §2, chỉ thêm thẻ và thay tên riêng bằng IPA (§3):
 
 ```text
