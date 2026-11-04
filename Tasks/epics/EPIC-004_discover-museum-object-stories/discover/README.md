@@ -2,10 +2,10 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 1.1 (2026-11-04): đối chiếu với mười mảng bằng chứng DA-1 đến DA-10 (Niche-Criteria §4); thiếu DA-2 đến DA-5, chấm lại các ô chúng nuôi; Gate 2 treo · 1.0: A đến F |
-| Status | **Chưa xong**: thiếu tâm lý, xã hội, hành vi, thị trường (DA-2 đến DA-5, EPIC-004G); Gate 2 treo |
+| Version | 1.2 (2026-11-04): thêm DA-2 đến DA-5 và DA-10 (§4.7 đến §4.11), chấm lại, đề xuất Gate 2 · 1.1 (2026-11-04): đối chiếu với mười mảng bằng chứng DA-1 đến DA-10 (Niche-Criteria §4); thiếu DA-2 đến DA-5, chấm lại các ô chúng nuôi; Gate 2 treo · 1.0: A đến F |
+| Status | Xong Discover (mười mảng); chờ owner duyệt Gate 2 |
 | Inputs | [Sàng lọc §2.7](../../../../Docs/Project-Management/Initiation-phase/Discover/Research/Niche-Screening-2026-11.md) (N2); [Niche.md](../../../../Docs/Niches/AMN-8_Museum-Object-Stories/Niche.md); [Niche-Criteria](../../../../Docs/Project-Management/Initiation-phase/Discover/Frameworks/Niche-Criteria.md); số đo 2026-11-04 |
-| Next step | EPIC-004G, rồi chấm lại và đề xuất Gate 2 |
+| Next step | Owner duyệt Gate 2 (§7) |
 
 **Câu hỏi nghiên cứu:** *Kể câu chuyện của một hiện vật bảo tàng trong video dọc 1 đến 3 phút, có chỗ đứng không, khi biết nguồn ảnh và giấy phép, đối thủ, chính sách và chi phí?*
 
@@ -14,7 +14,9 @@
 ## At a glance
 | | |
 | :--- | :--- |
-| Độ phủ | DA-1, DA-6, DA-7, DA-8, DA-9, DA-10 có bằng chứng; **DA-2 đến DA-5 chưa làm** |
+| Độ phủ | Đủ mười mảng (§4.12); phần chỉ đo được trên video chuyển De-risk |
+| Tâm lý, xã hội | Có cơ chế có nguồn: tò mò, kinh ngạc, động cơ khám phá; nhóm gốc Việt ở Mỹ khoảng 2,15 triệu; nguồn gốc hiện vật (trả tượng Khmer) vừa là rủi ro vừa là góc kể |
+| Thị trường | Từ 2027-02-01, Shorts chỉ được chia tiền ở tháng có 10 triệu lượt xem trong 90 ngày (SRC-139): ảnh hưởng mọi ngách, không riêng AMN-8 |
 | Kết quả | Ngách **làm được và an toàn về nguồn**, nhưng **chỗ trống và nhu cầu ngược chiều nhau**: góc hiện vật Việt Nam và Đông Nam Á gần như chưa ai làm video ngắn, nhưng các video ngắn hiện có của góc này có lượt xem thấp; góc hiện vật nói chung có video hàng triệu lượt nhưng đông |
 | Nguồn ảnh | The Met (dữ liệu CC0), Cleveland (ảnh và dữ liệu CC0, khoảng 30.000 ảnh), Rijksmuseum (miền công cộng hoặc CC0, dùng thương mại được), Art Institute of Chicago (dữ liệu CC0, mô tả CC BY). Hiện vật châu Á có ảnh: hàng chục nghìn; Việt Nam: khoảng 200 |
 | Rủi ro lớn nhất | Chính sách YouTube không cho kiếm tiền với nội dung "chỉ đọc lại tài liệu không do mình tạo" và "trình chiếu ảnh ít lời kể" (SRC-5). Kể lại thẻ mô tả của bảo tàng trên ảnh tĩnh rơi đúng vào hai điều này |
@@ -111,37 +113,74 @@ Hiện vật là hài cốt người hoặc vật thờ còn đang thờ có th�
 - **Ước tính:** 3 video mỗi tuần, khoảng 13 video mỗi tháng: khoảng 23.000 ký tự, dưới 30.000 credit của gói Starter (SRC-94), chưa tính đọc lại. Chưa đo với giọng Adam.
 - **Hình:** ảnh CC0 độ phân giải cao (zoom, lia), bản đồ nơi tìm thấy, chữ; không cần toạ độ chính xác (CR-35). Giờ làm mỗi video: chưa biết, `TODO → De-risk phase` (KPI-7, CR-22).
 
-### 4.6 Độ phủ mười mảng bằng chứng
+### 4.7 DA-2 Tâm lý khán giả (EPIC-004G)
+| Cơ chế | Bằng chứng | Áp vào ngách |
+| :--- | :--- | :--- |
+| Tò mò, khoảng trống thông tin (PSY-4) | Có cơ sở lý thuyết (Loewenstein); chưa thấy nghiên cứu tái lập ([System-Thinking §3.4](../../../../Docs/Project-Management/Initiation-phase/Discover/Frameworks/System-Thinking.md)) | Câu mở là một câu hỏi về vật ("dùng để làm gì?", "vì sao còn nguyên?"); phải trả lời đúng điều đã hứa |
+| Kinh ngạc (awe): cảm nhận điều lớn lao và nhu cầu điều chỉnh hiểu biết; năm sắc thái gồm vẻ đẹp và tài năng phi thường | Fact, SRC-136 (Keltner và Haidt 2003, tóm tắt) | Tuổi, kích thước, tay nghề của vật là nguồn kinh ngạc tự nhiên; ứng dụng vào video là Assumption |
+| Động cơ "người khám phá" (explorer): đến bảo tàng vì tò mò, muốn biết điều mới; là một trong năm động cơ của Falk | Fact, SRC-137 (tóm tắt bài áp khung Falk cho website bảo tàng) | Khán giả mục tiêu là người khám phá; người xem video có cùng động cơ là Assumption |
+| Nhờn khi lặp lại (PSY-2) | Chưa có nghiên cứu về chán thể loại khi lặp lại; khoảng trống bằng chứng (System-Thinking §3.4) | Không dùng một khuôn cho mọi video; đo bằng KPI-1, KPI-2 theo thứ tự video |
+
+**Kết luận:** nhu cầu có cơ chế tâm lý có nguồn (tò mò, kinh ngạc, động cơ khám phá); cơ chế nào thật sự giữ người xem video ngắn thì chỉ đo được ở De-risk.
+
+### 4.8 DA-3 Xã hội và văn hóa (EPIC-004G)
+- **Nhóm khán giả thấy mình trong nội dung:** người Việt ở Mỹ khoảng 2,15 triệu (2023), nhóm gốc Á lớn thứ tư (Fact, SRC-134). Người gốc Á ở Mỹ dùng Instagram, TikTok nhiều hơn người da trắng (Fact, SRC-133). Việc họ muốn xem hiện vật của cội nguồn bằng tiếng Anh là Assumption.
+- **Vấn đề xã hội gắn với ngách — nguồn gốc hiện vật:** tháng 12/2023, The Met trả 16 tượng Khmer cho Campuchia và Thái Lan, liên quan người buôn cổ vật Douglas Latchford; từ 2017 công tố viên đã thực hiện hơn chục lệnh thu giữ hiện vật ở bảo tàng này (Fact, SRC-135, ICIJ). Hiện vật Khmer, Champa, Đông Nam Á có thể có nguồn gốc tranh chấp.
+- **Hệ quả:** (a) rủi ro: kể một hiện vật bị lấy cắp như chuyện bình thường làm mất uy tín và có thể gây phản ứng của cộng đồng gốc; (b) cơ hội: "hành trình của hiện vật" (ai làm, ai lấy, nay ở đâu, đã trả chưa) là một góc kể có nguồn và ít người làm (Assumption). Mỗi hiện vật cần kiểm nguồn gốc (provenance) trên trang bảo tàng trước khi chọn.
+
+### 4.9 DA-4 Hành vi trên nền tảng (EPIC-004G)
+- 84% người lớn ở Mỹ dùng YouTube, 37% dùng TikTok (tăng từ 21% năm 2021); YouTube là nền tảng duy nhất cùng Facebook được đa số mọi nhóm tuổi dùng (Fact, SRC-133, khảo sát 5.022 người, 2025).
+- Một bài tổng quan về TikTok trong khảo cổ học: nền tảng hợp để giới thiệu "lát cắt đời sống quá khứ", và phần bình luận, video đáp lại tạo chỗ học tiếp; dẫn một nghiên cứu cho thấy video giáo dục dưới 6 phút giữ chú ý gần trọn vẹn (Fact, SRC-138; nghiên cứu dẫn lại là nguồn thứ cấp).
+- Lướt, xem hết, theo dõi cụ thể của ngách: chưa có số đo; đo bằng KPI-1 đến KPI-3 ở De-risk.
+
+### 4.10 DA-5 Thị trường (EPIC-004G)
+- **Quy mô:** khán giả tiềm năng ở Mỹ là người dùng YouTube và TikTok nói chung (SRC-133); số người quan tâm riêng đến hiện vật châu Á chưa có nguồn đo.
+- **Kiếm tiền từ Shorts (Fact, SRC-139, trang chính thức):** doanh thu quảng cáo giữa các video trong Shorts Feed gộp vào một quỹ, chia theo lượt xem; người làm giữ 45% phần được chia. **Từ 2027-02-01, muốn được chia ở mỗi tháng phải có ít nhất 10 triệu lượt xem Shorts hợp lệ trong 90 ngày trước đó**; Shorts trên 1 phút có nội dung bị khiếu nại bản quyền bị chặn.
+- **Độ trễ dòng tiền (Fact, SRC-140):** thu nhập YouTube của một tháng được chốt vào đầu tháng sau và trả từ ngày 21 đến 26 nếu vượt ngưỡng thanh toán.
+- **Giá trị với nhà quảng cáo:** chưa có RPM có nguồn cho nội dung giáo dục, lịch sử (CR-38 ❔).
+- **Hệ quả cho cả dự án (không riêng ngách):** thu nhập chỉ từ Shorts đòi giữ khoảng 10 triệu lượt xem mỗi 90 ngày (khoảng 111.000 mỗi ngày) liên tục; dưới mức đó thì Shorts không ra tiền dù kênh đã vào Partner Program. Đây là điều kiện mới so với lúc viết D-012.
+
+### 4.11 DA-10 Vòng phản hồi và độ trễ (EPIC-004G)
+| Vòng hoặc độ trễ | Cơ chế | Nguồn hoặc nhãn |
+| :--- | :--- | :--- |
+| R: uy tín tích lũy | Dữ kiện có nguồn → bình luận tin tưởng, chia sẻ → theo dõi → video sau được phân phối | Assumption; đo KPI-3, KPI-4 |
+| B: nhờn khuôn | Cùng khuôn "vật này là gì" → tỷ lệ ở lại giảm dần → phân phối giảm | Assumption (PSY-2); đo KPI-1 theo thứ tự |
+| B: sức một người | Video cần nhiều nguồn và kiểm nguồn gốc → giờ làm tăng → nhịp đăng giảm | Assumption; đo KPI-7 |
+| Độ trễ: ngưỡng tiền | 1.000 sub và 10 triệu lượt xem Shorts trong 90 ngày để vào chương trình; sau đó vẫn phải giữ 10 triệu mỗi 90 ngày để được chia (từ 2027-02-01) | Fact, SRC-3, SRC-139 |
+| Độ trễ: thanh toán | Chốt đầu tháng sau, trả ngày 21 đến 26 | Fact, SRC-140 |
+| Phụ thuộc bên ngoài | API bảo tàng đổi (The Met bỏ API tìm kiếm cũ ngày 2026-10-01, SRC-130); tin trả hiện vật làm đổi dư luận | Fact (API); Assumption (dư luận) |
+
+### 4.12 Độ phủ mười mảng bằng chứng
 | Mảng | Ở đâu | Trạng thái |
 | :--- | :--- | :--- |
 | DA-1 Định vị và góc | §3, §4.1 | Có bằng chứng |
-| DA-2 Tâm lý khán giả | — | Chưa làm (EPIC-004G) |
-| DA-3 Xã hội và văn hóa | — | Chưa làm (EPIC-004G) |
-| DA-4 Hành vi trên nền tảng | — | Chưa làm (EPIC-004G) |
-| DA-5 Thị trường | — | Chưa làm (EPIC-004G) |
+| DA-2 Tâm lý khán giả | §4.7 | Có bằng chứng; hiệu quả thật chuyển De-risk |
+| DA-3 Xã hội và văn hóa | §4.8 | Có bằng chứng |
+| DA-4 Hành vi trên nền tảng | §4.9 | Có bằng chứng chung; số đo của ngách chuyển De-risk |
+| DA-5 Thị trường | §4.10 | Có bằng chứng; RPM chưa có nguồn |
 | DA-6 Nguồn và quyền | §4.2 | Có bằng chứng |
 | DA-7 Đối thủ | §4.1, §4.3 | Có bằng chứng; TikTok, Reels chuyển De-risk |
 | DA-8 Chính sách và rủi ro | §4.4 | Có bằng chứng |
 | DA-9 Sản xuất và chi phí | §4.5 | Ước tính; giờ làm chuyển De-risk |
-| DA-10 Hệ thống và phản chứng | §5 lớp 3 | Một phần; vòng phản hồi và độ trễ chưa làm (EPIC-004G) |
+| DA-10 Hệ thống và phản chứng | §4.11, §5 lớp 3 | Có bằng chứng |
 
 ## 5. Chấm theo Niche-Criteria (góc làm việc SL-02, có mạch Việt Nam và Đông Nam Á)
 | Lớp | Tiêu chí | Mức | Bằng chứng |
 | :--- | :--- | :-: | :--- |
-| 0 | CR-36 Chính sách, người thật | 🟡 | Không bạo lực, không người còn sống; loại hài cốt và vật thờ (§4.4); chủ đề nhạy cảm xã hội chưa xét (DA-3) |
+| 0 | CR-36 Chính sách, người thật | ✅ | Không bạo lực, không người còn sống; loại hài cốt và vật thờ (§4.4); kiểm nguồn gốc từng hiện vật trước khi chọn (§4.8) |
 | 0 | CR-35 Hình không cần dữ liệu khó | ✅ | Ảnh CC0 có sẵn (§4.2) |
 | 0 | CR-40 Remake, không copy | 🟡 | Ảnh là của bảo tàng (CC0); kịch bản phải tổng hợp, không đọc lại thẻ (§4.4) |
 | 0 | CR-41 Owner kiểm chứng được nguồn | ✅ | Hồ sơ bảo tàng bằng tiếng Anh; nguồn Việt Nam bằng tiếng Việt |
 | 0 | CR-42 Trọn chuyện 1–3 phút | ✅ | Một hiện vật là một đơn vị |
 | 1 | CR-31 Cung còn trống | 🟡 | Việt Nam, Đông Nam Á: mỏng; Trung Hoa, Nhật, Hàn: vừa; chung: đông (§4.1) |
 | 1 | CR-33 Lợi thế của owner | 🟡 | Chỉ có ở mạch Việt Nam (đọc nguồn tiếng Việt) |
-| 1 | CR-30 Nhu cầu có nguồn | ❔ | Chỉ có nhãn chung ND-1; cơ chế tâm lý và nhóm khán giả chưa làm (DA-2, DA-3) |
+| 1 | CR-30 Nhu cầu có nguồn | ✅ | Tò mò, kinh ngạc, động cơ khám phá (§4.7, SRC-136, SRC-137); nhóm gốc Việt, gốc Á (§4.8) |
 | 1 | CR-32 Nhu cầu kế bên | ✅ | Video ngắn hiện vật chung đến 17 triệu lượt (§4.1) |
-| 1 | CR-43 Câu mở | ❔ | Nhận định chưa có cơ chế có nguồn (DA-2, DA-4); đo bằng KPI-1 ở De-risk |
+| 1 | CR-43 Câu mở | 🟡 | Có cơ chế (§4.7); video ngắn góc châu Á hiện có ít lượt xem (§4.1); đo KPI-1 ở De-risk |
 | 2 | CR-23 Kho nguồn | ✅ | Hàng chục nghìn hiện vật châu Á có ảnh (§4.2) |
 | 2 | CR-34 Quyền | ✅ | CC0 ở Cleveland, Rijksmuseum, dữ liệu Met; ảnh Met là Assumption |
-| 2 | CR-38 Doanh thu | ❔ | Không có RPM có nguồn |
-| 2 | CR-39 Lâu bền | ❔ | Hiện vật không cũ đi, nhưng hành vi xem lại và tích lũy chưa làm (DA-4) |
+| 2 | CR-38 Doanh thu | ❔ | Không có RPM có nguồn; Shorts chỉ ra tiền khi giữ 10 triệu lượt xem mỗi 90 ngày (§4.10) |
+| 2 | CR-39 Lâu bền | 🟡 | Hiện vật không cũ đi; thời gian một video ngắn còn được phân phối chưa có nguồn (§4.9) |
 | 2 | CR-37 Một người, giọng AI | 🟡 | Giọng vừa Starter (ước tính); giờ làm chưa biết |
 | 2 | CR-44 Nhịp đăng | 🟡 | Kho đủ; giờ làm chưa đo |
 | 2 | CR-22, CR-24 | ❔ | CR-22 đo ở De-risk; CR-24 (khoảng trống theo mẫu từng chủ đề) không đo theo từng hiện vật vì hầu như hiện vật nào cũng chưa có video riêng; đo theo nhóm ở §4.1 |
@@ -162,10 +201,16 @@ Hiện vật là hài cốt người hoặc vật thờ còn đang thờ có th�
 | DS-3 | Kể lại mô tả bảo tàng trên ảnh tĩnh trùng hai ví dụ "không kiếm tiền" của YouTube | Kịch bản phải tổng hợp nhiều nguồn và có góc riêng; hình phải có chuyển động | SRC-5 |
 | DS-4 | Kho Việt Nam khoảng 150 đến 200 hiện vật, nhiều cùng loại | Góc chỉ Việt Nam có nguy cơ nhờn; nên làm mạch Việt Nam trong góc châu Á | SRC-130 |
 | DS-5 | Giọng cho 13 video 2 phút mỗi tháng vừa gói Starter (ước tính) | Không cần nâng gói cho loạt thử | SRC-94 (Assumption về tốc độ đọc) |
+| DS-6 | Nhu cầu của ngách có cơ chế tâm lý có nguồn: tò mò, kinh ngạc, động cơ khám phá | CR-30 đạt; hiệu quả thật đo KPI-1 đến KPI-3 | SRC-136, SRC-137 |
+| DS-7 | Hiện vật Khmer, Champa có thể có nguồn gốc tranh chấp (The Met trả 16 tượng năm 2023) | Kiểm nguồn gốc từng hiện vật; "hành trình của hiện vật" là góc kể có thể dùng | SRC-135 |
+| DS-8 | Từ 2027-02-01, Shorts chỉ chia tiền ở tháng có 10 triệu lượt xem trong 90 ngày | Thu nhập chỉ từ Shorts khó với kênh nhỏ; ảnh hưởng chiến lược tiền của cả dự án | SRC-139 |
+| DS-9 | Nhóm gốc Việt ở Mỹ khoảng 2,15 triệu; người gốc Á dùng TikTok, Instagram nhiều hơn | Có nhóm khán giả bản sắc cho mạch Việt Nam; mức quan tâm thật chưa đo | SRC-133, SRC-134 |
 
 ## 7. Conclusion and Gate 2
-- **Tạm thời (bản 1.0):** AMN-8 qua cổng về nguồn và chính sách; chỗ trống và nhu cầu ngược chiều nhau.
-- **Gate 2 treo:** Discover chưa phủ tâm lý, xã hội, hành vi và thị trường (DA-2 đến DA-5), nên CR-30, CR-43, CR-39 là ❔ và CR-36 là 🟡. Đề xuất Gate 2 viết lại sau EPIC-004G.
+- **Kết luận:** AMN-8 qua mọi cổng (lớp 0). Nhu cầu có cơ chế tâm lý có nguồn (CR-30 ✅). Điểm yếu: chỗ trống và lợi thế của owner chỉ mạnh ở mạch Việt Nam (CR-31, CR-33 🟡), câu mở và độ bền của video ngắn chưa đo (CR-43, CR-39 🟡), doanh thu chưa có nguồn (CR-38 ❔). Rủi ro xã hội mới: nguồn gốc hiện vật; rủi ro chính sách: kể lại thẻ mô tả (§4.4).
+- **Đề xuất cho owner (Gate 2):** đưa AMN-8 vào De-risk với góc SL-02 (hiện vật châu Á, có mạch Việt Nam và Đông Nam Á), quy tắc kiểm nguồn gốc từng hiện vật, và vào De-risk cùng lúc với AMN-9 sau khi Discover của AMN-9 xong.
+- **Cần owner xem riêng (cả dự án):** điều kiện Shorts 10 triệu lượt xem mỗi 90 ngày (DS-8) làm phần "tiền từ YouTube Shorts" của D-012 khó hơn lúc quyết định. Chiến lược kiểm chứng bằng video ngắn không đổi; đường kiếm tiền (Shorts hay video dài) là quyết định của owner.
+- **Owner duyệt:** Gate 2 của AMN-8 (vào De-risk không, góc nào); dùng ảnh bảo tàng CC0.
 
 ## Sources
 - **SRC-5, SRC-6:** YouTube Help, chính sách kiếm tiền và khai báo AI.
@@ -175,3 +220,9 @@ Hiện vật là hài cốt người hoặc vật thờ còn đang thờ có th�
 - **SRC-126 đến SRC-129:** giấy phép của The Met, Cleveland, Rijksmuseum, Art Institute of Chicago (kiểm tra 2026-11-04).
 - **SRC-130:** số đo qua API của The Met và Cleveland (2026-11-04).
 - **SRC-131:** tìm kiếm YouTube 12 truy vấn về hiện vật (2026-11-04).
+- **SRC-133, SRC-134:** Pew Research Center, dùng mạng xã hội 2025; người Việt ở Mỹ.
+- **SRC-135:** ICIJ, The Met trả 16 tượng Khmer (2023).
+- **SRC-136, SRC-137:** Keltner và Haidt (2003) về kinh ngạc; khung động cơ của Falk.
+- **SRC-138:** Advances in Archaeological Practice (2022), TikTok trong khảo cổ học.
+- **SRC-139, SRC-140:** YouTube Help, kiếm tiền từ Shorts; AdSense, lịch thanh toán (kiểm tra 2026-11-04).
+- **SRC-3:** YouTube Help, ngưỡng YPP.

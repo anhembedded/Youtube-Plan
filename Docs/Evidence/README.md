@@ -104,6 +104,14 @@ Các trang web dùng làm nguồn (`Docs/README.md` §7) được tải về ng�
 | SRC-129 | https://api.artic.edu/api/v1/artworks?limit=1&fields=id | 200 | .txt (JSON nguyên văn) | 79085821e1b6babc |
 | SRC-130 | API The Met v1.1 và Cleveland (xem đầu tệp) | 200 | .txt | xem đầu tệp |
 | SRC-131 | https://www.youtube.com/results (12 truy vấn) | 200 | .txt | xem đầu tệp |
+| SRC-133 | https://www.pewresearch.org/internet/2025/11/20/americans-social-media-use-2025/ | 200 | .txt (HTML bỏ vì lớn) | 79f062940b280d14 |
+| SRC-134 | https://www.pewresearch.org/race-and-ethnicity/fact-sheet/asian-americans-vietnamese-in-the-u-s/ | 200 | .txt (HTML bỏ vì lớn) | f12a1f5cbd06a376 |
+| SRC-135 | https://www.icij.org/investigations/hidden-treasures/met-to-return-16-khmer-relics-linked-to-notorious-artifact-dealer/ | 200 | .txt + .html | 0603df1732f36ffa |
+| SRC-136 | Europe PMC REST, PubMed 29715721 | 200 | .txt (JSON trích) | 6446f2d632f28c6f |
+| SRC-137 | https://ideas.repec.org/a/aza/jdsmm0/y2017v5i4p353-369.html | 200 | .txt + .html | 39177880fa1287a6 |
+| SRC-138 | https://www.cambridge.org/core/product/B0D0E1E731F522F78A4E9CFDF56C11FD | 200 | .txt (HTML bỏ vì lớn) | 43bb91038f755a29 |
+| SRC-139 | https://support.google.com/youtube/answer/12504220 | 200 | .txt (HTML bỏ vì lớn) | 875fa80b500f630a |
+| SRC-140 | https://support.google.com/adsense/answer/7164703 | 200 | .txt (HTML bỏ vì lớn) | ac414d752330d408 |
 
 **Không tải được:** SRC-61 (Bigsby, HTTP 403), SRC-63 (Oosterwijk, bị chặn), SRC-16 (AdSense Terms: chỉ có bộ chọn quốc gia), SRC-19 (Transparency Report: chỉ có khung JavaScript), SRC-29 (Midjourney: HTTP 403). Các nguồn này vẫn chỉ là link trong sổ nguồn; xem lại bằng trình duyệt.
 

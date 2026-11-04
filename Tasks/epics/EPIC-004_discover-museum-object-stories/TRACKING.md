@@ -1,7 +1,7 @@
 # EPIC-004 — Tracking
 
 - **Epic:** [README](README.md)
-- **Status:** 🟡 In progress (EPIC-004G)
+- **Status:** 🟡 Chờ owner duyệt Gate 2
 - **Target completion:** None — không có deadline ([Clarify §5.1](../../../Docs/Project-Management/Initiation-phase/Clarify/Clarify.md), C4)
 - **Renders:** GitHub Markdown, VS Code Mermaid preview, or mermaid.live.
 
@@ -22,7 +22,7 @@ gantt
     EPIC-004D Chính sách                         :done, d, 2026-11-04, 1d
     EPIC-004E Sản xuất ước tính                  :done, e, after b, 1d
     EPIC-004F Tổng hợp                           :done, f, after e, 1d
-    EPIC-004G Tâm lý xã hội hành vi thị trường   :g, after f, 1d
+    EPIC-004G Tâm lý xã hội hành vi thị trường   :done, g, after f, 1d
     Owner duyet Gate 2 AMN-8                     :milestone, m1, after g, 0d
 ```
 
@@ -37,7 +37,7 @@ gantt
 | [EPIC-004C](completed/EPIC-004C_competitors.md) | Đối thủ | `main` | 🔴 | ✅ Done | 2026-11-04 |
 | [EPIC-004D](completed/EPIC-004D_policy.md) | Chính sách | `main` | 🔴 | ✅ Done | 2026-11-04 |
 | [EPIC-004E](completed/EPIC-004E_production-estimate.md) | Chuỗi sản xuất ước tính | `main` | 🟡 | ✅ Done | 2026-11-04 |
-| [EPIC-004G](incomplete/EPIC-004G_psychology-society-behaviour-market.md) | Tâm lý, xã hội, hành vi, thị trường | `main` | 🔴 | 🔵 Planned | — |
+| [EPIC-004G](completed/EPIC-004G_psychology-society-behaviour-market.md) | Tâm lý, xã hội, hành vi, thị trường | `main` | 🔴 | ✅ Done | 2026-11-04 |
 | [EPIC-004F](completed/EPIC-004F_synthesis.md) | Tổng hợp | `main` | 🟡 | ✅ Done | 2026-11-04 |
 
 ---
@@ -46,6 +46,7 @@ gantt
 
 | Date | Item | Event and outcome |
 | :--- | :--- | :--- |
+| 2026-11-04 | EPIC-004G | Xong (SRC-133 đến SRC-140); chờ owner duyệt Gate 2. |
 | 2026-11-04 | EPIC-004G | Thêm sau khi đối chiếu mười mảng bằng chứng; Gate 2 treo. |
 | 2026-11-04 | EPIC-004A đến F | Xong Discover: nguồn CC0 (SRC-126 đến SRC-129), số đo API (SRC-130), video ngắn (SRC-131); chờ owner duyệt Gate 2. |
 | 2026-11-04 | Scaffold | Epic tạo theo yêu cầu của owner; 6 task con. |

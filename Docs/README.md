@@ -4,10 +4,10 @@
 | Mục | Nội dung |
 | :--- | :--- |
 | Where we are | Clarify 2.1 duyệt ngày 2026-11-04 theo [D-012](Decisions/D-012_validate-niche-with-short-video-first.md) (kiểm chứng ngách bằng video ngắn trước, tiền từ YouTube, video dài sau); Discover mở lại chọn ngách (D-011); De-risk của AMN-1 tạm dừng |
-| Blocking | Không; Gate 2 của AMN-8 chờ EPIC-004G |
+| Blocking | Owner duyệt Gate 2 của AMN-8 |
 | Done | Quy trình làm việc được chấp thuận ([PRO-001](../Tasks/proposal/PRO-001.md), 2026-10-29); Chuyển đổi sang solo owner project (2026-11-02); Gate 1 Charter được owner phê duyệt (2026-11-02); Xác nhận tiêu chí Q-011; Chốt quyết định [D-002](Decisions/D-002_select-amn1-extreme-survival-niche.md) chọn ngách **AMN-1** (2026-11-02); Gate 2 được phê duyệt (2026-11-02); Bản nháp Spikes S-1 đến S-3 (bảng dữ kiện, kịch bản, preset và prompt) — chưa có vật chứng thật; C3 = 14 giờ/tuần (2026-11-02) |
 | Biggest risk | R-1: Bị từ chối bật kiếm tiền do vi phạm Reused Content / Inauthentic Content ([Approach §7](Project-Management/Initiation-phase/Approach.md#7-risk-register)) |
-| Next | (1) EPIC-004G: tâm lý, xã hội, hành vi, thị trường của [AMN-8](Niches/AMN-8_Museum-Object-Stories/Niche.md), rồi đề xuất Gate 2; (2) Discover [AMN-9](Niches/AMN-9_Jobs-Before-and-After-AI/Niche.md) theo cùng mười mảng; (3) sau Gate 2 của cả hai: De-risk cùng điều kiện |
+| Next | (1) Owner duyệt Gate 2 của [AMN-8](Niches/AMN-8_Museum-Object-Stories/Niche.md) ([Discover EPIC-004 §7](../Tasks/epics/EPIC-004_discover-museum-object-stories/discover/README.md)) và xem điều kiện Shorts 10 triệu lượt xem mỗi 90 ngày (R-13); (2) Discover [AMN-9](Niches/AMN-9_Jobs-Before-and-After-AI/Niche.md) theo mười mảng; (3) sau Gate 2 của cả hai: De-risk cùng điều kiện |
 
 ## 2. Document map
 | Tài liệu | Giai đoạn | Trạng thái |
@@ -39,7 +39,7 @@
 | [EPIC-002 Discover ngách lịch sử](../Tasks/epics/EPIC-002_discover-chinese-history/discover/README.md) | 2 Discover (EPIC-002) | 0.1 Độ phủ tiếng Anh 20 chủ đề, quy mô kênh; các mục còn lại đang làm |
 | [Sàng lọc 4 hướng ngách mới](Project-Management/Initiation-phase/Discover/Research/Niche-Screening-2026-11.md) | 2 Discover | 0.1 Phật giáo, kiểm chứng tin, dữ liệu tự đo, mạng Trung Quốc; thứ tự đề xuất |
 | [EPIC-003 Discover truyện cổ Việt Nam để ngủ](../Tasks/epics/EPIC-003_discover-vietnamese-legends-sleep/discover/README.md) | 2 Discover (EPIC-003) | 0.1 Độ phủ 20 truyện, mảng video để ngủ |
-| [EPIC-004 Discover hiện vật bảo tàng](../Tasks/epics/EPIC-004_discover-museum-object-stories/discover/README.md) | 2 Discover (EPIC-004) | 1.1 Thiếu DA-2 đến DA-5 (EPIC-004G); Gate 2 treo |
+| [EPIC-004 Discover hiện vật bảo tàng](../Tasks/epics/EPIC-004_discover-museum-object-stories/discover/README.md) | 2 Discover (EPIC-004) | 1.2 Đủ mười mảng; chờ owner duyệt Gate 2 của AMN-8 |
 | [AMN-5 Vietnamese Legends for Sleep](Niches/AMN-5_Vietnamese-Legends-for-Sleep/Niche.md) | 2 Discover | 0.1 Ứng viên 1 |
 | [AMN-6 Asia Through Old Travelogues](Niches/AMN-6_Asia-Through-Old-Travelogues/Niche.md) | 2 Discover | 0.1 Ứng viên 2, chờ |
 | [AMN-7 Vietnam War for Sleep](Niches/AMN-7_Vietnam-War-for-Sleep/Niche.md) | 2 Discover | 0.1 Mới sàng lọc |
@@ -271,6 +271,15 @@ Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. R
 | SRC-130 | Số hiện vật có ảnh theo từ khóa vùng qua API của The Met (v1.1) và Cleveland (CC0), kèm mẫu 29 hiện vật Met khớp "Vietnam" | Số đo của trợ lý | Đo 2026-11-04; [bản lưu](Evidence/SRC-130.txt) |
 | SRC-131 | Kết quả tìm kiếm công khai của YouTube cho 12 truy vấn về hiện vật (video ngắn và video dài) — https://www.youtube.com/results | Số đo của trợ lý | Đo 2026-11-04; [bản lưu](Evidence/SRC-131.txt) |
 | SRC-132 | Owner trong chat: *"làm đi, discover N2, bước này phải có reseach internet nhé"* | The owner | 2026-11-04 |
+| SRC-133 | Pew Research Center, "Americans' Social Media Use 2025" (2025-11-20) — https://www.pewresearch.org/internet/2025/11/20/americans-social-media-use-2025/ : 84% người lớn ở Mỹ dùng YouTube, 37% TikTok (21% năm 2021); khảo sát 5.022 người | Khảo sát | Kiểm tra 2026-11-04; [bản lưu](Evidence/SRC-133.txt) |
+| SRC-134 | Pew Research Center, "Vietnamese in the U.S." (fact sheet) — https://www.pewresearch.org/race-and-ethnicity/fact-sheet/asian-americans-vietnamese-in-the-u-s/ : khoảng 2,15 triệu (2023), nhóm gốc Á lớn thứ tư | Thống kê (ACS) | Kiểm tra 2026-11-04; [bản lưu](Evidence/SRC-134.txt) |
+| SRC-135 | ICIJ, "Met to return 16 Khmer relics linked to notorious artifact dealer" (2023-12-15) — https://www.icij.org/investigations/hidden-treasures/met-to-return-16-khmer-relics-linked-to-notorious-artifact-dealer/ | Báo điều tra | Kiểm tra 2026-11-04; [bản lưu](Evidence/SRC-135.txt) |
+| SRC-136 | Keltner D., Haidt J. (2003), "Approaching awe, a moral, spiritual, and aesthetic emotion", Cognition and Emotion 17(2) — tóm tắt qua Europe PMC (PubMed 29715721) | Bài nghiên cứu (tóm tắt) | Kiểm tra 2026-11-04; [bản lưu](Evidence/SRC-136.txt) |
+| SRC-137 | Wambold S., Spellerberg M. (2017), "Identity-related motivations online: Falk's framework applied to US museum websites" — https://ideas.repec.org/a/aza/jdsmm0/y2017v5i4p353-369.html | Bài nghiên cứu (tóm tắt) | Kiểm tra 2026-11-04; [bản lưu](Evidence/SRC-137.txt) |
+| SRC-138 | "TikTok as a Learning Tool for Archaeology", Advances in Archaeological Practice 10(4), 2022 — https://doi.org/10.1017/aap.2022.28 | Bài tổng quan (truy cập mở) | Kiểm tra 2026-11-04; [bản lưu](Evidence/SRC-138.txt) |
+| SRC-139 | YouTube Help, "YouTube Shorts monetization policies" — https://support.google.com/youtube/answer/12504220 : quỹ Shorts, người làm giữ 45%; từ 2027-02-01 cần 10 triệu lượt xem Shorts hợp lệ trong 90 ngày cho mỗi tháng được chia | Chính sách nền tảng | Kiểm tra 2026-11-04; [bản lưu](Evidence/SRC-139.txt) |
+| SRC-140 | Google AdSense Help, lịch thanh toán — https://support.google.com/adsense/answer/7164703 : thu nhập chốt đầu tháng sau, trả ngày 21 đến 26 nếu vượt ngưỡng | Chính sách nền tảng | Kiểm tra 2026-11-04; [bản lưu](Evidence/SRC-140.txt) |
+| SRC-141 | Owner trong chat: *"làm EPIC-004G đi"* | The owner | 2026-11-04 |
 | SRC-74 | Podcastor, "How to Start a True Crime YouTube Channel" — https://podcastor.ai/blog/how-to-start-a-true-crime-youtube-channel | Hướng dẫn của công ty bán công cụ (Assumption) | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-74.txt); nguồn an toàn hơn và cảnh báo AP, Reuters |
 
 ## 8. Case studies (Hồ sơ tình huống thực chiến)

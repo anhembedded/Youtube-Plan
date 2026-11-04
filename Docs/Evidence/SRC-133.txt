@@ -1,0 +1,234 @@
+URL: https://www.pewresearch.org/internet/2025/11/20/americans-social-media-use-2025/
+Retrieved: 2026-11-04
+Raw: 438094 bytes, SHA-256 79f062940b280d14e9cdfb137df5b7b242322d14453ab8a45d1d4ae923dbe2ec
+Note: văn bản trích tự động; chỉ để kiểm chứng.
+---
+
+e U.S. adult population by gender, race and ethnicity, education, and other categories.
+Surveys fielded before 2023 were conducted via phone. For more on the mode shift in 2023,
+read our Q&A
+.
+Here are the
+questions from this survey used for this report
+, the
+topline
+and the
+methodology
+.
+We also surveyed 5,123 U.S. adults from Feb. 24 to March 2, 2025, to understand how frequently Americans use four specific platforms: YouTube, Facebook, TikTok and X (formerly known as Twitter). Everyone who took part in this survey is a member of the Center’s American Trends Panel (ATP), a group of people recruited through national, random sampling of residential addresses who have agreed to take surveys regularly. This kind of recruitment gives nearly all U.S. adults a chance of selection. Interviews were conducted either online or by telephone with a live interviewer. The survey is weighted to be representative of the U.S. adult population by gender, race, ethnicity, partisan affiliation, education and other factors.
+Read more about the ATP’s methodology
+.
+Here are the
+questions from this survey used for this report
+, the
+topline
+and the
+methodology
+.
+Even as debates continue about the role of social media in our country, including on
+censorship
+and its
+impact on youth
+, Americans use a range of online platforms, and many do so daily.
+Which online platforms do Americans most commonly use?
+YouTube and Facebook remain the most widely used online platforms.
+The vast majority of U.S. adults (84%) say they ever use YouTube. Most Americans (71%) also report using Facebook. These findings are according to a Pew Research Center survey of 5,022 U.S. adults conducted Feb. 5-June 18, 2025.
+Half of adults say they use Instagram,
+making it the only other platform in our survey used by at least 50% of Americans.
+Smaller shares use the other sites and apps we asked about, such as
+TikTok
+(37%) and
+WhatsApp
+(32%). Somewhat fewer say the same of
+Reddit,
+Snapchat
+and
+X
+(formerly Twitter).
+This year we also asked about three platforms that are used by about one-in-ten or fewer U.S. adults:
+Threads, Bluesky,
+and
+Truth Social.
+Center studies also find that
+YouTube is the most widely used online platform among U.S. teens
+, like it is among U.S. adults.
+Changes in use of online platforms
+The Center has long tracked use of many of these platforms. Over the past few years, four of them have grown in overall use among U.S. adults – TikTok, Instagram, WhatsApp and Reddit.
+TikTok:
+37% of U.S. adults report using the platform, which is slightly up from last year and up from 21% in 2021.
+Instagram:
+Half of U.S. adults now report using it, which is on par with last year but up from 40% in 2021.
+WhatsApp and Reddit:
+About a third say they use WhatsApp, up from 23% in 2021. And 26% today report using Reddit, compared with 18% four years ago.
+While YouTube and Facebook continue to sit at the top, the shares of Americans who report using them have remained relatively stable in recent years.
+1
+Large age gaps in use of many platforms
+Adults under 30 are more likely than older adults to use most of these platforms.
+Consistent with
+previous Center data
+, the survey finds that the youngest adults particularly stand out in their use of Instagram, Snapchat, TikTok and Reddit.
+For instance, eight-in-ten adults ages 18 to 29 say they use Instagram. This is higher than the shares seen among older age groups – especially adults ages 65 and older (19%).
+YouTube and Facebook are the only sites asked about that a majority in all age groups use,
+though for YouTube, the youngest adults are still the most likely to do so. This differs from Facebook, where 30- to 49-year-olds most commonly say they use it (80%).
+Differences by gender, race and ethnicity, education, and party
+While some of the biggest demographic differences in social media use are across age groups, use also varies by other factors.
+By gender
+Women stand out in their use of several platforms, including Facebook, Instagram and TikTok. For instance, more than half of women report using Instagram (55%), compared with under half of men (44%). Alternatively, men are more likely to report using platforms such as X and Reddit.
+By race and ethnicity
+White adults are less likely than Black and Hispanic adults – and sometimes Asian adults – to use online platforms such as Instagram, TikTok and WhatsApp. For instance, 45% of White adults report using Instagram, compared with larger shares among Hispanic (62%), Asian (58%) and Black adults (54%).
+By education
+Americans with higher levels of formal education are more likely to report using some sites and apps, including Reddit, WhatsApp and Instagram. With Reddit, for example, about four-in-ten adults with at least a college degree say they use the platform. Smaller shares of those with some college education (28%) or a high school diploma or less education (15%) say this.
+By contrast, those with some college or less education are more likely to use TikTok than those with at least a college degree.
+By party
+Democrats and Democratic-leaning independents are more likely than Republicans and Republican leaners to report using WhatsApp, Reddit, TikTok, Bluesky and Threads.
+By comparison, Republicans are more likely to say they use X and Truth Social. For instance, 24% of Republicans now report using X, compared with 19% of Democrats. However, just two years ago Democrats were more likely to report using the platform than Republicans (26% vs. 20%).
+Frequency of social media use
+In addition to understanding if people use a particular site or app, we also asked Americans how
+frequently
+they do so. These questions were asked in a separate survey of 5,123 U.S. adults conducted from Feb. 24 to March 2, 2025.
+Greater shares of Americans visit Facebook and YouTube daily than other sites.
+About half of U.S. adults say they visit each of these platforms at least once a day. This includes 37% who visit Facebook several times a day, and 33% who say the same of YouTube.
+About a quarter (24%) say they are daily users of TikTok. Fewer (10%) report daily use of X.
+Daily use of social media, by age
+Younger adults are far more likely than older adults to report using YouTube and TikTok daily.
+Roughly half of 18- to 29-year-olds say they go on TikTok at least once a day, compared with just 5% of adults ages 65 and older.
+There is also an age gap for X, though it’s more modest.
+For Facebook, the two middle age groups are most likely to report going on it daily: 58% of 30- to 49-year-olds and 54% of 50- to 64-year-olds say this.
+Next: Appendix
+← Prev Page
+1
+2
+3
+4
+Next Page →
+The Center has been tracking use of online platforms for many years. In 2023, we shifted from gathering responses via phone to the web and mail. In 2024 and 2025, we did so via web, mail and phone.
+Mode changes can affect study results
+in a number of ways. Therefore, when comparing current findings with our data prior to 2023, we take a cautious approach in examining how things have – or have not – changed. For more details on this shift, please
+refer to our Q&A
+.
+↩
+Report PDF
+NPORS Topline
+NPORS Questionnaire
+ATP Topline
+ATP Questionnaire
+American Trends Panel Wave 164
+Sign up for our weekly newsletter
+Fresh data delivered Saturday mornings
+Go back to previous question
+Reset
+Thank you for subscribing!
+Processing…
+Topics
+Facebook
+Instagram
+Internet & Technology
+Social Media
+TikTok
+Twitter (X)
+YouTube
+Share This Link:
+X
+Facebook
+Threads
+LinkedIn
+WhatsApp
+Related
+fact sheet
+Oct 19, 2026
+Americans’ Use of Social Media in 2026
+fact sheet
+Oct 19, 2026
+Americans’ Use of Mobile Devices in 2026
+fact sheet
+Oct 19, 2026
+Americans’ Use of Internet, Broadband in 2026
+short reads
+Jan 31, 2024
+Q&A: How – and why – we’re changing the way we study tech adoption
+report
+Dec 12, 2024
+Teens, Social Media and Technology 2024
+Most Popular
+1
+Americans’ Use of Social Media in 2026
+2
+Women, Work and Caregiving Through the Arc of Family Life
+3
+Religious Groups Differ Widely in Their 2026 Midterm Preferences
+4
+Quiz: What Is Your Civic Personality?
+5
+Google users are less likely to click on links when an AI summary appears in the results
+Report Materials
+Report PDF
+NPORS Topline
+NPORS Questionnaire
+ATP Topline
+ATP Questionnaire
+American Trends Panel Wave 164
+Table of Contents
+Americans’ Social Media Use 2025
+Appendix
+Acknowledgments
+Methodology
+901 E St. NW, Suite 300
+Washington, DC 20004
+USA
+(+1) 202-419-4300
+Research Topics
+Politics & Policy
+International Affairs
+Immigration & Migration
+Race & Ethnicity
+Religion
+Age & Generations
+Gender & LGBTQ
+Family & Relationships
+Economy & Work
+Science
+Internet & Technology
+News Habits & Media
+Methodological Research
+Follow Us
+Email Newsletters
+YouTube
+Instagram
+Facebook
+LinkedIn
+X
+Bluesky
+Threads
+RSS Feed
+ABOUT PEW RESEARCH CENTER
+Pew Research Center is a nonpartisan, nonadvocacy fact tank that informs the public about the issues, attitudes and trends shaping the world. It does not take policy positions. The Center conducts public opinion polling, demographic research, computational social science research and other data-driven research. Pew Research Center is a subsidiary of
+The Pew Charitable Trusts
+, its primary funder.
+© 2026 Pew Research Center
+About
+Terms & Conditions
+Privacy Policy
+Cookie Policy
+Feedback
+Careers
+Contact Us
+Privacy Notice
+We use cookies and other technologies to help improve your experience; some are necessary for the site to work, and some are optional. Learn more in our
+privacy policy
+.
+Essential Cookies
+These cookies are required for the website to function and cannot be switched off.
+Analytics Cookies
+These cookies are used to collect information about how you use our website.
+Marketing Cookies
+These cookies are used to track your activity and show you personalized content.
+Meta (Facebook) Pixel
+Pinterest Tag
+LinkedIn Insight Tag
+Reddit Pixel
+Preferences
+These cookies allow the website to remember choices you make.
+Accept All Cookies
+Accept only necessary cookies
+Cookie Settings
+Save Preferences
