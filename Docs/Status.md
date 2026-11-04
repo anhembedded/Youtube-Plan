@@ -7,13 +7,14 @@ Nguồn: [Docs/README.md §1a](README.md#1a-waiting-for-the-owner).
 
 | Việc | Phương án | Khuyến nghị | Hỏi ngày |
 | :--- | :--- | :--- | :--- |
+| Duyệt font Be Vietnam Pro (SIL OFL 1.1, SRC-154) cho chữ trên video | Duyệt; chọn font khác | Duyệt: miễn phí, dùng thương mại được, có dấu tiếng Việt | 2026-11-04 |
 | Duyệt kịch bản video thử 01 của AMN-8 ([S-2](Niches/AMN-8_Museum-Object-Stories/Videos/dong-duong-planetary-deity-2026/S2_facts-and-script.md), [brief](Niches/AMN-8_Museum-Object-Stories/Videos/dong-duong-planetary-deity-2026/Pilot-Brief.md)) | Duyệt; sửa; bỏ hiện vật này | Duyệt: qua 3 lần kiểm độc lập; xem riêng câu trích 1935 về người Chăm | 2026-11-04 |
 | Q-009: giới hạn của owner (lộ mặt, khai báo AI) | — | Trả lời trước video thử của AMN-8 | 2026-10-29 |
 
 ## 2. Khoảng cách tới video thử đầu tiên
 Chưa có video thử nào được đăng.
 - Epic De-risk trên bảng: [EPIC-006](../Tasks/epics/EPIC-006_derisk-museum-object-stories/README.md) (🟡 In progress (A xong))
-- Việc chờ owner: 2 (§1).
+- Việc chờ owner: 3 (§1).
 
 ## 3. Ngách
 Nguồn: [Sổ ngách](Niches/README.md).

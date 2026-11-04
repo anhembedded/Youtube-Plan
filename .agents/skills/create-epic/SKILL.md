@@ -47,6 +47,7 @@ Tasks/epics/
 | Other research | the research folder of its level (e.g. `Docs/Project-Management/Initiation-phase/Discover/Research/`) | `.agents/templates/discover.md` |
 | De-risk spikes | the niche's `Videos/<topic>-<year>/` or the De-risk folder of the project | `.agents/templates/derisk.md` |
 | Brief of a video (before its script) | the niche's `Videos/<topic>-<year>/Pilot-Brief.md` | `.agents/templates/pilot-brief.md` |
+| Script of a video (voice, picture, AI voice input, rights, export) | the niche's `Videos/<topic>-<year>/S{n}_{slug}.md` | `.agents/templates/video-script.md` |
 | Decision records | `Docs/Decisions/D-{nnn}_{slug}.md` | `.agents/templates/decision.md` |
 
 - The repository holds Markdown and images only. Videos, audio, scripts in production and tool exports stay outside it; link them.

@@ -15,6 +15,7 @@ Trang theo dõi cho owner (tự sinh từ các sổ): [Docs/Status.md](Status.md
 ### 1a. Waiting for the owner
 | Việc | Phương án | Khuyến nghị | Hỏi ngày |
 | :--- | :--- | :--- | :--- |
+| Duyệt font Be Vietnam Pro (SIL OFL 1.1, SRC-154) cho chữ trên video | Duyệt; chọn font khác | Duyệt: miễn phí, dùng thương mại được, có dấu tiếng Việt | 2026-11-04 |
 | Duyệt kịch bản video thử 01 của AMN-8 ([S-2](Niches/AMN-8_Museum-Object-Stories/Videos/dong-duong-planetary-deity-2026/S2_facts-and-script.md), [brief](Niches/AMN-8_Museum-Object-Stories/Videos/dong-duong-planetary-deity-2026/Pilot-Brief.md)) | Duyệt; sửa; bỏ hiện vật này | Duyệt: qua 3 lần kiểm độc lập; xem riêng câu trích 1935 về người Chăm | 2026-11-04 |
 | Q-009: giới hạn của owner (lộ mặt, khai báo AI) | — | Trả lời trước video thử của AMN-8 | 2026-10-29 |
 
@@ -55,7 +56,7 @@ Trang theo dõi cho owner (tự sinh từ các sổ): [Docs/Status.md](Status.md
 | [Discover AMN-8 hiện vật bảo tàng](Niches/AMN-8_Museum-Object-Stories/Research/Discover.md) | 2 Discover (AMN-8, EPIC-004) | 1.4 Gate 2 đã duyệt (2026-11-04) |
 | [S-1 AMN-8: danh sách 20 hiện vật](Niches/AMN-8_Museum-Object-Stories/Research/S1_object-shortlist.md) | 3 De-risk (AMN-8, EPIC-006A) | Done (2026-11-04): A11 Holds |
 | [Brief video thử 01 AMN-8](Niches/AMN-8_Museum-Object-Stories/Videos/dong-duong-planetary-deity-2026/Pilot-Brief.md) | 3 De-risk (AMN-8, EPIC-006B) | 0.3 Draft |
-| [S-2 AMN-8: dữ kiện và kịch bản video thử 01](Niches/AMN-8_Museum-Object-Stories/Videos/dong-duong-planetary-deity-2026/S2_facts-and-script.md) | 3 De-risk (AMN-8, EPIC-006B) | 0.3: chờ owner duyệt |
+| [S-2 AMN-8: dữ kiện và kịch bản video thử 01](Niches/AMN-8_Museum-Object-Stories/Videos/dong-duong-planetary-deity-2026/S2_facts-and-script.md) | 3 De-risk (AMN-8, EPIC-006B) | 0.4: kịch bản đầy đủ cho dựng và giọng AI; chờ owner duyệt |
 | [AMN-5 Vietnamese Legends for Sleep](Niches/AMN-5_Vietnamese-Legends-for-Sleep/Niche.md) | 2 Discover | 0.1 Ứng viên 1 |
 | [AMN-6 Asia Through Old Travelogues](Niches/AMN-6_Asia-Through-Old-Travelogues/Niche.md) | 2 Discover | 0.1 Ứng viên 2, chờ |
 | [AMN-7 Vietnam War for Sleep](Niches/AMN-7_Vietnam-War-for-Sleep/Niche.md) | 2 Discover | 0.1 Mới sàng lọc |
@@ -319,6 +320,8 @@ Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. R
 | SRC-150 | Howard C. Hollis, "A Cham Sculpture", The Bulletin of the Cleveland Museum of Art 22, no. 8 (10/1935), tr. 127–129 — https://archive.org/details/sim_bulletin-of-the-cleveland-museum-of-art_1935-10_22_8 : gọi tượng 1935.147 là thần Siva; chú thích về hạn chế xuất khẩu của chính quyền Pháp | Bài của bảo tàng, 1935 | Đọc 2026-11-04; [bản lưu](Evidence/SRC-150.txt) |
 | SRC-151 | VietnamPlus (TTXVN), "Bảo tồn và phát huy giá trị Di tích Quốc gia đặc biệt Phật viện Đồng Dương" (16/09/2026) — https://www.vietnamplus.vn/bao-ton-va-phat-huy-gia-tri-di-tich-quoc-gia-dac-biet-phat-vien-dong-duong-post1136442.vnp : năm 875, khai quật 1901 và 1902, hiện trạng, xếp hạng 2016 | Báo chính thống | Kiểm tra 2026-11-04; [bản lưu](Evidence/SRC-151.txt) |
 | SRC-152 | Wikipedia, "Indrapura (Champa)" — https://en.wikipedia.org/wiki/Indrapura_(Champa) : ghi Đồng Dương bị ném bom tháng 8/1969 (dẫn Southworth 2001) | Nguồn thứ cấp | Kiểm tra 2026-11-04; [bản lưu](Evidence/SRC-152.txt) |
+| SRC-153 | ElevenLabs Docs, "Best practices: Controls" — https://elevenlabs.io/docs/best-practices/prompting/controls : Eleven v4 không nhận thẻ `<break>`; IPA đặt giữa hai dấu `/`; tốc độ 0,7 đến 1,2 | Tài liệu chính thức của công cụ | Kiểm tra 2026-11-04; [bản lưu](Evidence/SRC-153.txt) |
+| SRC-154 | Be Vietnam Pro trên Google Fonts — https://github.com/google/fonts/tree/main/ofl/bevietnampro : giấy phép SIL Open Font License 1.1 | Kho chính thức của Google Fonts | Kiểm tra 2026-11-04; [bản lưu](Evidence/SRC-154.txt) |
 | SRC-74 | Podcastor, "How to Start a True Crime YouTube Channel" — https://podcastor.ai/blog/how-to-start-a-true-crime-youtube-channel | Hướng dẫn của công ty bán công cụ (Assumption) | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-74.txt); nguồn an toàn hơn và cảnh báo AP, Reuters |
 
 ## 8. Case studies (Hồ sơ tình huống thực chiến)

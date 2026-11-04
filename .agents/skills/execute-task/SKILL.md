@@ -51,7 +51,7 @@ flowchart TD
    | Anything about a source story | Constitution invariant 12: idea only, source recorded |
    | Status or gate questions | `.agents/skills/Project-Manager/references/framework.md` §4 |
 3. **Problems before solutions:** follow `.agents/rules/document-rules.md` rule 12a (PRB, CR, SL, OPT).
-4. **Forward trace before the work** (document rules 7b): from the De-risk gate on, rewrite boilerplate acceptance criteria so each cites the IDs it answers. A task that produces a script, visuals, a video or a publish step first writes its brief from `.agents/templates/pilot-brief.md`, reading every open R and DS of the niche and every C5 item; the artifact is checked against the brief, then reviewed independently (Framework §8 rule 1), before the owner sees it.
+4. **Forward trace before the work** (document rules 7b): from the De-risk gate on, rewrite boilerplate acceptance criteria so each cites the IDs it answers. A task that produces a script, visuals, a video or a publish step first writes its brief from `.agents/templates/pilot-brief.md`, then the script from `.agents/templates/video-script.md` (every section filled or marked not applying), reading every open R and DS of the niche and every C5 item; the artifact is checked against the brief, then reviewed independently (Framework §8 rule 1), before the owner sees it.
 
 ## 5. Do the Work
 - One verifiable step at a time; record what is confirmed and what is still open.

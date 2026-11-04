@@ -1,12 +1,12 @@
-# S-2 — Video thử 01: bảng dữ kiện, kịch bản, hình và hướng dẫn dựng (AMN-8)
+# S-2 — Video thử 01: kịch bản đầy đủ cho dựng và giọng AI (AMN-8)
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.3 (2026-11-04): sửa theo kiểm tra độc lập lần 2 (§7) · 0.2: viết lại theo lần 1 · 0.1: bản đầu |
-| Status | Draft bản 3: kiểm độc lập lần 3 đạt (§7); chờ owner duyệt (C7) |
-| Kiểm | A10, R-14 (kịch bản không phải đọc lại tài liệu); câu mở cho KPI-1 |
-| Task | [EPIC-006B](../../../../../Tasks/epics/EPIC-006_derisk-museum-object-stories/incomplete/EPIC-006B_s2-pilot-script.md) |
-| Next step | Owner duyệt; owner tạo giọng và dựng (S-3, EPIC-006D) |
+| Version | 0.4 (2026-11-04): chuyển sang mẫu kịch bản (`.agents/templates/video-script.md`): bảng lời và hình gộp, chỉ đạo giọng, đầu vào cho công cụ giọng AI, chữ trên màn hình, âm thanh, sổ quyền tài nguyên, xuất và đăng; lời đọc không đổi · 0.3: sửa theo kiểm độc lập lần 2 · 0.2: theo lần 1 · 0.1: bản đầu |
+| Status | Draft bản 4: lời đọc như bản 3 (qua kiểm độc lập lần 3); phần mới qua kiểm độc lập lần 5; chờ owner duyệt (C7) |
+| Tests | A10, R-14 (không phải đọc lại tài liệu); câu mở cho KPI-1 |
+| Brief | [Pilot-Brief](Pilot-Brief.md) · Task [EPIC-006B](../../../../../Tasks/epics/EPIC-006_derisk-museum-object-stories/incomplete/EPIC-006B_s2-pilot-script.md) |
+| Next step | Owner duyệt kịch bản và font (§7); owner tạo giọng theo §4 và dựng theo §2 (S-3, EPIC-006D) |
 
 **Hiện vật của video này** (đối chiếu trước khi dựng):
 
@@ -17,15 +17,13 @@
 ## At a glance
 | | |
 | :--- | :--- |
-| Góc kể | Cùng một bức tượng, hai cách đọc: năm 1935, Howard Hollis, trên bản tin của bảo tàng, gọi nó là thần Shiva và chê người Chăm tạc nó; nay chính bảo tàng gọi nó là một thần tinh tú canh giữ một đền Phật giáo. Mỗi chi tiết được đặt cạnh nhau theo hai cách đọc. Bài học: điều bảo tàng viết về một hiện vật là một cách đọc, có người viết và có năm viết |
-| Nguồn | Bản ghi hiện tại của Cleveland (SRC-149, có phần mô tả); bài của bảo tàng năm 1935 (SRC-150); bài của TTXVN về Phật viện Đồng Dương (SRC-151) |
-| Độ dài | Khoảng 270 từ, ước tính 100–115 giây ở tốc độ đọc 140 đến 160 từ mỗi phút (Assumption; đo ở S-3). Cột giây ở §3 và §4 là ước tính thô, chỉnh theo file giọng |
-| Tự kiểm | [Brief §1](Pilot-Brief.md): 7 Met, 5 Partly, 1 Not yet, 3 Waiting |
+| Logline | Năm 1935, một bảo tàng Mỹ gọi bức tượng Chăm này là thần Shiva và chê người tạc nó; nay chính bảo tàng đó đọc nó khác hẳn. Điều bảo tàng viết là một cách đọc, có người viết và năm viết |
+| Dạng chuyện | "Hai cách đọc một hiện vật" (PB-9); video sau đổi dạng, e.g. "vật này dùng để làm gì" (R-16) |
+| Nguồn | SRC-149 (bản ghi và mô tả), SRC-150 (bài 1935), SRC-151 (TTXVN); công cụ: SRC-153 (giọng), SRC-154 (font) |
+| Độ dài | 273 từ, ước tính 100–117 giây ở 140 đến 160 từ mỗi phút (Assumption); đo bằng file giọng ở S-3, rồi chỉnh cột giây |
+| Brief | [Brief §1](Pilot-Brief.md) |
 
-## 1. Dạng chuyện
-"Hai cách đọc một hiện vật" (PB-9). Video sau trong loạt dùng dạng khác, e.g. "vật này dùng để làm gì", "hành trình của vật" (R-16).
-
-## 2. Bảng dữ kiện (tiếng Anh)
+## 1. Bảng dữ kiện (tiếng Anh)
 Viết bằng tiếng Anh để khớp với kịch bản; trích dẫn giữ nguyên văn của nguồn.
 
 | ID | Fact | Source |
@@ -47,51 +45,118 @@ Viết bằng tiếng Anh để khớp với kịch bản; trích dẫn giữ ng
 
 Không dùng: F-11 của bản 1 (bỏ); năm bom phá Đồng Dương (SRC-152 là nguồn thứ cấp, ghi 1969, chưa có nguồn thứ hai); câu của bài 1935 rằng Indrapura bị phá năm 982 (nghiên cứu sau đó khác, SRC-152).
 
-## 3. Kịch bản (tiếng Anh)
-Mỗi đoạn có ID SC-n (dùng chung với §4 và khi góp ý, e.g. "AMN-8 S-2 SC-7") và ghi dữ kiện nó dựa vào. Câu không có F là lời bình của kênh.
+## 2. Kịch bản: lời và hình
+Mỗi đoạn có ID SC-n (góp ý ghi "SC-7"; ở tài liệu khác ghi "AMN-8 S-2 SC-7"). Lời đọc tiếng Anh; câu không có F là lời bình của kênh. Hình chỉ từ ảnh CC0 của hiện vật, bản đồ vẽ tay và chữ (PB-7, PB-12); dùng ảnh print hoặc full TIFF để phóng vào chi tiết.
 
-| ID | Đoạn | Giây (ước tính) | Lời đọc | F |
+| SC | Giây | Lời đọc | Hình, chữ trên màn hình | F |
 | :--- | :--- | :--- | :--- | :--- |
-| SC-1 | Câu mở | 0–6 | Who is he? In 1935, a museum in Ohio bought him. Writing in its bulletin that year, Howard Hollis called him the god Shiva. | F-2, F-3 |
-| SC-2 | Hai cách đọc | 6–12 | Today, the same museum's record says he is someone else. Same stone. Two readings. | F-6 |
-| SC-3 | Con dao | 12–27 | 1935 saw a god holding the usual knife. Today's record reads that short dagger, the moustache and the furrowed brow as signs of a fierce protector: one of nine planets guarding a Buddhist temple from misfortune. | F-3, F-7, F-6, F-8 |
-| SC-4 | Mặt ở bệ | 27–39 | On his throne, 1935 saw "the head of a fantastic monster." Today's record calls the face in front of his pedestal a face of glory, spitting out jewels: plenty, for everyone who came to pray. | F-3, F-9 |
-| SC-5 | Đồng Dương | 39–58 | That temple was Đồng Dương, in central Vietnam, founded in 875 under a king of Champa, Indravarman the Second. Archaeologists excavated the site in 1901 and 1902. After more than a thousand years of weather and war, what's left is mostly foundations, part of one tower wall, and its sculptures. | F-1, F-10, F-12, F-13 |
-| SC-6 | Nguồn gốc | 58–66 | The museum's record names no owner before a Paris dealer, Paul Mallon, who sold him in 1935. | F-2 |
-| SC-7 | Câu trích 1935 | 66–84 | Hollis wrote that his features fit "an uncultivated and slightly barbarous mind." He meant the Cham people who carved him. That tells us about 1935, not about the Cham. Today, a Cham clan's ancestral hall in Đồng Dương keeps the temple's founding inscription. | F-5, F-15 |
-| SC-8 | Bài học | 84–99 | So here's the lesson. What a museum writes about an object is not the object. It's someone's reading of it, written in a certain year, with that year's blind spots. When you read one, ask: who wrote it, and when? | — |
-| SC-9 | Kết | 99–106 | And which of the nine planets is he? Even the museum's record doesn't say. | F-6 |
+| SC-1 Câu mở | 0–10 | Who is he? In 1935, a museum in Ohio bought him. Writing in its bulletin that year, Howard Hollis called him the god Shiva. | Toàn thân tượng; chữ "WHO IS HE?", rồi "1935: SHIVA". Chuyển động: phóng chậm vào mặt | F-2, F-3 |
+| SC-2 Hai cách đọc | 10–15 | Today, the same museum's record says he is someone else. Same stone. Two readings. | Màn chia đôi: "1935" bên trái, "TODAY" bên phải. Chuyển động: cắt nhanh | F-6 |
+| SC-3 Con dao | 15–30 | 1935 saw a god holding the usual knife. Today's record reads that short dagger, the moustache and the furrowed brow as signs of a fierce protector: one of nine planets guarding a Buddhist temple from misfortune. | Cận con dao, ria, lông mày; dưới mỗi cận, chữ của hai cách đọc. Chuyển động: lia theo từng chi tiết | F-3, F-7, F-6, F-8 |
+| SC-4 Mặt ở bệ | 30–44 | On his throne, 1935 saw "the head of a fantastic monster." Today's record calls the face in front of his pedestal a face of glory, spitting out jewels: plenty, for everyone who came to pray. | Cận mặt trên tấm phù điêu trước bệ; chữ "1935: A FANTASTIC MONSTER" / "TODAY: FACE OF GLORY". Chuyển động: phóng vào miệng | F-3, F-9 |
+| SC-5 Đồng Dương | 44–64 | That temple was Đồng Dương, in central Vietnam, founded in 875 under a king of Champa, Indravarman the Second. Archaeologists excavated the site in 1901 and 1902. After more than a thousand years of weather and war, what's left is mostly foundations, part of one tower wall, and its sculptures. | Bản đồ vẽ tay chỉ một đoạn bờ biển miền Trung (không vẽ đường biên quốc gia): chấm Đà Nẵng và Đồng Dương; chữ "875", "1901–1902". Chuyển động: chấm hiện dần | F-1, F-10, F-12, F-13 |
+| SC-6 Nguồn gốc | 64–70 | The museum's record names no owner before a Paris dealer, Paul Mallon, who sold him in 1935. | Đường kẻ Paris → Cleveland, chữ "1935: Paul Mallon, Paris"; không vẽ đoạn từ Việt Nam. Chuyển động: đường kẻ chạy | F-2 |
+| SC-7 Câu trích 1935 | 70–88 | Hollis wrote that his features fit "an uncultivated and slightly barbarous mind." He meant the Cham people who carved him. That tells us about 1935, not about the Cham. Today, a Cham clan's ancestral hall in Đồng Dương keeps the temple's founding inscription. | Câu trích hiện bằng chữ, có tên "Howard Hollis, 1935", gạch dần; cùng khung bản đồ đoạn bờ biển miền Trung, chấm Đồng Dương với chữ "A CHAM CLAN TODAY". Chuyển động: chữ mờ dần | F-5, F-15 |
+| SC-8 Bài học | 88–104 | So here's the lesson. What a museum writes about an object is not the object. It's someone's reading of it, written in a certain year, with that year's blind spots. When you read one, ask: who wrote it, and when? | Khung một tấm nhãn trống; chữ "WHO WROTE IT? WHEN?". Chuyển động: chữ hiện từng dòng | — |
+| SC-9 Kết | 104–109 | And which of the nine planets is he? Even the museum's record doesn't say. | Mặt tượng; chín chấm nhỏ, một chấm có dấu "?"; chữ "WHICH PLANET?". Chuyển động: lùi chậm ra | F-6 |
 
-## 4. Hình và hướng dẫn dựng
-Tài nguyên: ảnh CC0 của Cleveland ([1935.147](https://clevelandart.org/art/1935.147)); bản ghi CC0 có ba cỡ ảnh (web, print, full TIFF; SRC-149), dùng bản print hoặc full để phóng vào chi tiết. Bản đồ vẽ tay, không dùng ô bản đồ hay dữ liệu bản đồ của bên thứ ba. Chữ trên màn hình. Không ảnh AI, không ảnh di tích, không ảnh trang bản tin 1935 (PB-7, PB-12).
+Giới hạn về hình: cả video dựa trên một ảnh hiện vật cộng chữ và bản đồ, gần nhất với ví dụ "trình chiếu ảnh" của SRC-5; chuyển động và màn chia đôi giảm rủi ro nhưng không loại hẳn (A10, R-14).
 
-| ID | Giây | Hình | Chuyển động |
+## 3. Chỉ đạo giọng đọc và cách phát âm
+- **Giọng:** trầm, chậm, kể chuyện bảo tàng; không kịch hóa. Tốc độ 1.0 (mặc định; công cụ cho 0,7 đến 1,2, giá trị cực có thể làm giảm chất lượng, SRC-153).
+- **Ngừng và nhấn:** model Eleven v4 không nhận thẻ `<break>`; ngừng bằng thẻ âm thanh, dấu ba chấm và cách ngắt câu (SRC-153). Dùng `[short pause]` ở các chỗ đánh dấu trong §4. Nhấn: "Shiva" (SC-1), "Two readings" (SC-2), "who wrote it, and when" (SC-8).
+- **Thẻ được dùng:** `[short pause]`, `[thoughtfully]`, `[somber]`, `[quietly]`, đều nằm trong các thẻ owner đã dùng và chấp nhận ở video trước (D-006, quan sát thứ hai); không dùng thẻ trong danh sách cấm của `.github/scripts/strip_voice_tags.py`.
+- **Phát âm** (Eleven v4 hiểu IPA đặt giữa hai dấu `/`, SRC-153):
+
+| Từ | IPA trong §4 | Gợi ý đọc | Nếu đọc sai |
 | :--- | :--- | :--- | :--- |
-| SC-1 | 0–6 | Toàn thân tượng; chữ "WHO IS HE?", rồi "1935: SHIVA" | Phóng chậm vào mặt |
-| SC-2 | 6–12 | Màn chia đôi: "1935" bên trái, "TODAY" bên phải | Cắt nhanh |
-| SC-3 | 12–27 | Cận con dao, ria, lông mày; dưới mỗi cận, chữ của hai cách đọc | Lia theo từng chi tiết |
-| SC-4 | 27–39 | Cận mặt trên tấm phù điêu trước bệ; chữ "1935: MONSTER" / "TODAY: FACE OF GLORY" | Phóng vào miệng |
-| SC-5 | 39–58 | Bản đồ vẽ tay: Việt Nam, chấm Đồng Dương gần Đà Nẵng; chữ "875", "1901–1902" | Chấm hiện dần |
-| SC-6 | 58–66 | Đường kẻ Paris → Cleveland, chữ "1935: Paul Mallon, Paris"; không vẽ đoạn từ Việt Nam | Đường kẻ chạy |
-| SC-7 | 66–84 | Câu trích hiện bằng chữ, có tên "Howard Hollis, 1935", gạch dần; bản đồ chấm Đồng Dương với chữ "Cham community today" | Chữ mờ dần |
-| SC-8 | 84–99 | Khung một tấm nhãn trống; chữ "WHO WROTE IT? WHEN?" | Chữ hiện từng dòng |
-| SC-9 | 99–106 | Mặt tượng; chín chấm nhỏ, một chấm có dấu "?" | Lùi chậm ra |
+| Đồng Dương | `/doʊŋ zɨəŋ/` | "dong zư-ơng" (gần giọng Bắc) | Viết "Dong Zuong" thay cho IPA |
+| Champa | `/ˈtʃæmpə/` | "chăm-pờ" | Viết "Champ-uh" |
+| Indravarman | `/ˌɪndrəˈvɑːrmən/` | "in-đra-va-mần" | Viết "Indra-varman" |
+| Cham | `/tʃæm/` | "chăm" | Viết "Chamm" |
 
-Phụ đề cứng tiếng Anh suốt video. Xuất một file dọc 1080×1920, không logo (PB-10). Owner nghe lại cách giọng AI đọc "Đồng Dương" và "Indravarman" ở S-3.
+Owner nghe từng tên sau khi tạo; tên nào sai thì chỉ tạo lại câu đó (D-006, TR-11).
 
-Giới hạn về hình: cả video dựa trên một ảnh hiện vật cộng chữ và bản đồ. Đây là điểm gần nhất với ví dụ "trình chiếu ảnh" của SRC-5; phần chuyển động và màn chia đôi giảm rủi ro nhưng không loại hẳn (A10, R-14).
+## 4. Đầu vào cho công cụ giọng AI
+- **Công cụ:** ElevenLabs gói Starter, giọng Adam, model Eleven v4 ([D-006](../../../../Decisions/D-006_use-elevenlabs-starter-for-pilot.md)); 1 ký tự trừ 1 credit, kể cả thẻ (đo ở D-006).
+- **Văn bản để dán** (khoảng 1.690 ký tự, kể cả thẻ và IPA; vừa giới hạn 10.000 ký tự một lần tạo, D-006). Mỗi đoạn một SC; chữ trùng §2, chỉ thêm thẻ và thay tên riêng bằng IPA (§3):
 
-## 5. Mô tả video (nháp)
-"Image: The Cleveland Museum of Art, Open Access (CC0), Enthroned planetary deity, 1935.147. Sources: museum record; Cleveland Museum of Art Bulletin, October 1935; VietnamPlus, 16 Sep 2026." Không logo, không câu ngụ ý bảo tàng bảo trợ (PB-11). Khai báo AI: theo Q-009 (PB-7).
+```text
+Who is he? [short pause] In 1935, a museum in Ohio bought him. Writing in its bulletin that year, Howard Hollis called him the god Shiva.
 
-## 6. Tự kiểm theo C5 b, c (bản 3)
+[thoughtfully] Today, the same museum's record says he is someone else. Same stone. [short pause] Two readings.
+
+1935 saw a god holding the usual knife. Today's record reads that short dagger, the moustache and the furrowed brow as signs of a fierce protector: one of nine planets guarding a Buddhist temple from misfortune.
+
+On his throne, 1935 saw "the head of a fantastic monster." Today's record calls the face in front of his pedestal a face of glory, spitting out jewels: plenty, for everyone who came to pray.
+
+That temple was /doʊŋ zɨəŋ/, in central Vietnam, founded in 875 under a king of /ˈtʃæmpə/, /ˌɪndrəˈvɑːrmən/ the Second. Archaeologists excavated the site in 1901 and 1902. [somber] After more than a thousand years of weather and war, what's left is mostly foundations, part of one tower wall, and its sculptures.
+
+The museum's record names no owner before a Paris dealer, Paul Mallon, who sold him in 1935.
+
+[quietly] Hollis wrote that his features fit "an uncultivated and slightly barbarous mind." He meant the /tʃæm/ people who carved him. [short pause] That tells us about 1935, not about the /tʃæm/. Today, a /tʃæm/ clan's ancestral hall in /doʊŋ zɨəŋ/ keeps the temple's founding inscription.
+
+So here's the lesson. What a museum writes about an object is not the object. It's someone's reading of it, written in a certain year, with that year's blind spots. When you read one, ask: [short pause] who wrote it, and when?
+
+[thoughtfully] And which of the nine planets is he? [short pause] Even the museum's record doesn't say.
+```
+
+- **Kiểm trước khi tạo:** chạy `python3 .github/scripts/strip_voice_tags.py <file> --check` trên văn bản này; mã 0 là không có thẻ cấm.
+- **Ghi lại sau khi tạo:** số dư credit trước và sau, số lần tạo lại, thời lượng file (PB-4, PB-13, PB-14), ở `Results.md` của video.
+
+## 5. Chữ trên màn hình và phụ đề
+- **Font:** Be Vietnam Pro, giấy phép SIL Open Font License 1.1, có bộ ký tự tiếng Việt (subset "vietnamese" trong METADATA của Google Fonts, SRC-154); owner kiểm chữ "ĐỒNG DƯƠNG" hiện đúng dấu khi dựng. Cần owner duyệt vì là tư liệu bên thứ ba (C7).
+- **Chữ:** trắng, bóng tối mờ. Dòng tiêu đề đoạn: e.g. 90 px, đậm (Bold), ở nửa trên khung (khoảng y 300–500). Phụ đề: e.g. 54 px, thường (Regular), tối đa hai dòng, ngay trên lề dưới của vùng an toàn (khoảng y 1100–1260). Câu trích 1935 kèm tên "Howard Hollis, 1935". `TODO → De-risk phase`: chỉnh cỡ chữ khi owner xem trước trên điện thoại.
+- **Khung cận và chữ theo đoạn** (vị trí tính trên ảnh print của hiện vật):
+
+| SC | Khung cận | Chữ |
+| :--- | :--- | :--- |
+| SC-1 | Toàn thân, rồi mặt (trên cùng, giữa ảnh) | "WHO IS HE?" → "1935: SHIVA" |
+| SC-2 | Toàn thân, màn chia đôi | "1935" / "TODAY" |
+| SC-3 | Con dao: tay trái của tượng, bên phải ảnh, ngang bụng; rồi ria và lông mày | "1935: A GOD'S KNIFE" / "TODAY: A PROTECTOR'S DAGGER"; rồi "ONE OF NINE PLANETS" |
+| SC-4 | Tấm phù điêu ở giữa bệ (dưới cùng, giữa ảnh) | "1935: A FANTASTIC MONSTER" / "TODAY: FACE OF GLORY" |
+| SC-5 | Bản đồ đoạn bờ biển miền Trung | "ĐỒNG DƯƠNG · 875" → "EXCAVATED 1901–1902" |
+| SC-6 | Đường Paris → Cleveland | "1935: PAUL MALLON, PARIS → CLEVELAND" |
+| SC-7 | Câu trích, rồi bản đồ | "…SLIGHTLY BARBAROUS MIND" (HOWARD HOLLIS, 1935) → "A CHAM CLAN TODAY" |
+| SC-8 | Khung nhãn trống | "WHO WROTE IT?" → "WHEN?" |
+| SC-9 | Mặt tượng, lùi ra | "WHICH PLANET?" |
+- **Phụ đề:** cứng, tiếng Anh, suốt video, tối đa hai dòng.
+- **Vùng an toàn:** e.g. trên khung 1080×1920 giữ chữ và mặt tượng ngoài 240 px trên, 660 px dưới, 120 px mỗi bên. Con số này từ hướng dẫn của bên thứ ba, không phải trang chính thức của TikTok, và các nguồn khác nhau; owner kiểm bằng xem trước trong ứng dụng từng nền tảng trước khi đăng (`TODO → De-risk phase`, S-3).
+
+## 6. Âm thanh
+- **Video 01 không có nhạc và hiệu ứng:** chỉ giọng đọc, để không thêm tư liệu bên thứ ba và để KPI đọc trên một biến. Nhạc là biến của video sau, nếu dùng thì lấy từ YouTube Audio Library (SRC-68).
+- **Âm lượng:** chuẩn hóa giọng đọc, e.g. khoảng −14 LUFS; mức này là thông lệ, chưa có nguồn chính thức (`TODO → De-risk phase`: kiểm âm lượng sau khi đăng thử).
+
+## 7. Sổ quyền tài nguyên
+| Tài nguyên | Nguồn | Giấy phép | Kiểm |
+| :--- | :--- | :--- | :--- |
+| Ảnh hiện vật 1935.147 (web, print, full) | Cleveland Open Access | CC0 trong bản ghi (SRC-149); không dùng nhãn hiệu bảo tàng (SRC-127); owner cho phép ảnh CC0 (D-014) | 2026-11-04 |
+| Bản đồ một đoạn bờ biển miền Trung (không vẽ đường biên quốc gia, nên không đụng tới việc thể hiện lãnh thổ, kể cả Hoàng Sa và Trường Sa); đường Paris → Cleveland | Kênh tự vẽ; không dùng ô bản đồ hay dữ liệu bản đồ của bên thứ ba | Của kênh | — |
+| Font Be Vietnam Pro | Google Fonts | SIL OFL 1.1 (SRC-154); **chờ owner duyệt** | 2026-11-04 |
+| Giọng đọc | ElevenLabs Starter, giọng Adam | Điều khoản gói (SRC-27, D-006) | 2026-11-02 |
+| Câu trích 1935 (một câu ngắn) | Bài của Howard Hollis (SRC-150) | Trích ngắn để bình luận; không dùng ảnh trang bản tin | 2026-11-04 |
+| Nhạc, hiệu ứng | Không dùng (§6) | — | — |
+
+## 8. Xuất file và đăng
+- **Xuất:** một file dọc 1080×1920, e.g. 30 khung hình mỗi giây, MP4 (H.264, âm thanh AAC; thông số thông dụng, chưa đối chiếu trang chính thức: `TODO → De-risk phase`), không logo hay watermark; tên file `amn8-01-dong-duong-planetary-deity-v1.mp4` (PB-10).
+- **Bìa:** khung SC-1, mặt tượng với chữ "WHO IS HE?".
+- **Tiêu đề (YouTube Shorts, nháp):** "A museum called him Shiva in 1935. Today it says something else." Khớp SC-1, SC-2 (PB-10).
+- **Chú thích (TikTok, Reels, nháp):** "In 1935 a museum called this Cham statue from Vietnam the god Shiva. Today its record says he is someone else. Who wrote it, and when? #Champa #Vietnam #museum #arthistory"
+- **Dòng ghi nguồn (mọi nền tảng):** "Image: The Cleveland Museum of Art, Open Access (CC0), Enthroned planetary deity, 1935.147. Sources: museum record; Cleveland Museum of Art Bulletin, October 1935; VietnamPlus, 16 Sep 2026." Không logo, không câu ngụ ý bảo tàng bảo trợ (PB-11).
+- **Khai báo AI:** theo câu trả lời Q-009 của owner (PB-7). TikTok không đòi khai báo giọng TTS chung (SRC-120). YouTube (SRC-6) và Facebook Reels (nhãn "AI info" khi Meta phát hiện hoặc người đăng tự khai, SRC-123): theo Q-009.
+
+## 9. Tự kiểm theo brief và chính sách
 - **Không đọc lại tài liệu:** các chi tiết của bản ghi hiện tại (F-6 đến F-9) không còn đứng một mình theo thứ tự của bản ghi; mỗi chi tiết đặt cạnh cách đọc năm 1935 (F-3), nên phần này là so sánh của kênh. Phần còn lại: bối cảnh di tích từ nguồn Việt Nam, phản bác câu 1935 bằng dữ kiện về người Chăm hôm nay (F-15), bài học. Kết luận: có biến đổi thật, nhưng chỉ YouTube mới kết luận được (PB-1 Partly).
 - **Không phải template hàng loạt:** góc kể dựa trên một tài liệu riêng của hiện vật này (bài 1935); không dùng lại được cho hiện vật khác. Đạt.
 - **Giới hạn:** trợ lý tự kiểm, rồi một phiên kiểm độc lập kiểm lại; A10 chỉ có kết luận khi YouTube xét Partner Program.
+- **Phần mới ở bản 4:** §3 đến §8 thêm thông số cho giọng, chữ, âm thanh, quyền và đăng; lời đọc không đổi. PB-17 đến PB-19 của brief ứng với các phần này.
 
-## 7. Kiểm tra độc lập
-| Lần | Kết quả | Đã sửa ở bản 2 |
-| :--- | :--- | :--- |
-| 1 (2026-11-04) | Chưa đạt: 2 lỗi chặn, 8 lỗi cần sửa | Bỏ câu hạn chế xuất khẩu (ngụ ý buôn lậu); bỏ câu kết "learning his name"; bỏ "set around" và vòng chín chấm; "monster" chỉ còn là chữ của 1935, đặt cạnh "face of glory"; câu trích có tên người viết, nói rõ là nhắm vào người Chăm và phản bác ngay; sửa câu "weather and war"; viết lại 10–32 giây thành so sánh; lưu phần mô tả vào SRC-149; câu mở là câu hỏi; trạng thái PB-1, PB-5, PB-8 hạ xuống |
-| 2 (2026-11-04) | Chưa đạt: 1 lỗi chặn (câu "No record says how…" nói rộng hơn bằng chứng, gợi bí ẩn), 6 cần sửa | Câu nguồn gốc chỉ nói điều bản ghi nói (người buôn Paul Mallon, 1935), bỏ nét đứt và dấu "?" trên đường kẻ; gọi đúng tên Howard Hollis, bỏ chữ "curator" (nguồn không nêu chức danh); cách đọc ngày nay ghi là "today's label"; câu kết chỉ nói về nhãn của bảo tàng; thêm F-15 (người Chăm còn giữ tấm bia khai sinh) để phản bác có bằng chứng; F-1 thêm SRC-150; trích đủ "the head of a fantastic monster"; "excavated the site"; PB-6 hạ xuống Partly |
-| 3 (2026-11-04) | Đạt cho owner: 0 lỗi chặn, 3 cần sửa, 4 nit | Câu về tấm bia viết đúng như nguồn (không "still"), F-15 ghi nguồn là đoạn giới thiệu; "label" đổi thành "record" và bài học nói về "what a museum writes"; §6 và brief cập nhật bản 3; F-9 ghi suy luận; "called" thay "was sure"; bỏ chữ "French"; cột giây kéo theo độ dài ước tính |
+## 10. Kiểm tra và duyệt
+| Lần | Ai | Kết quả | Đã sửa |
+| :--- | :--- | :--- | :--- |
+| 1 (2026-11-04) | Kiểm độc lập | Chưa đạt: 2 lỗi chặn, 8 lỗi cần sửa | Bỏ câu hạn chế xuất khẩu (ngụ ý buôn lậu); bỏ câu kết "learning his name"; bỏ "set around" và vòng chín chấm; "monster" chỉ còn là chữ của 1935, đặt cạnh "face of glory"; câu trích có tên người viết, nói rõ là nhắm vào người Chăm và phản bác ngay; sửa câu "weather and war"; viết lại 10–32 giây thành so sánh; lưu phần mô tả vào SRC-149; câu mở là câu hỏi; trạng thái PB-1, PB-5, PB-8 hạ xuống |
+| 2 (2026-11-04) | Kiểm độc lập | Chưa đạt: 1 lỗi chặn (câu "No record says how…" nói rộng hơn bằng chứng, gợi bí ẩn), 6 cần sửa | Câu nguồn gốc chỉ nói điều bản ghi nói (người buôn Paul Mallon, 1935), bỏ nét đứt và dấu "?" trên đường kẻ; gọi đúng tên Howard Hollis, bỏ chữ "curator" (nguồn không nêu chức danh); cách đọc ngày nay ghi là "today's label"; câu kết chỉ nói về nhãn của bảo tàng; thêm F-15 (người Chăm còn giữ tấm bia khai sinh) để phản bác có bằng chứng; F-1 thêm SRC-150; trích đủ "the head of a fantastic monster"; "excavated the site"; PB-6 hạ xuống Partly |
+| 3 (2026-11-04) | Kiểm độc lập | Đạt cho owner: 0 lỗi chặn, 3 cần sửa, 4 nit | Câu về tấm bia viết đúng như nguồn (không "still"), F-15 ghi nguồn là đoạn giới thiệu; "label" đổi thành "record" và bài học nói về "what a museum writes"; §6 và brief cập nhật bản 3; F-9 ghi suy luận; "called" thay "was sure"; bỏ chữ "French"; cột giây kéo theo độ dài ước tính |
+| 4 (2026-11-04) | Kiểm độc lập | Chưa đạt: 1 lỗi chặn (bản đồ có thể chạm việc thể hiện lãnh thổ), 5 cần sửa, 5 nit | Bản đồ chỉ còn một đoạn bờ biển miền Trung, không đường biên, không dữ liệu bản đồ bên thứ ba; thẻ `[thoughtfully]` thay `[thoughtful]` (đúng thẻ owner đã dùng); chú thích bỏ "label", "very differently"; khai báo AI cho Reels theo SRC-123 và Q-009; chỉ mục trong brief sửa theo bố cục mới; thêm bảng khung cận và chữ theo SC, cỡ chữ, vị trí phụ đề; cột giây tính lại ở 150 từ mỗi phút; con số kỹ thuật gắn `TODO → De-risk phase` |
+| 5 (2026-11-04) | Kiểm độc lập | Đạt cho owner: 0 lỗi chặn, 2 cần sửa, 5 nit | Sửa chỉ mục và trạng thái trong brief; thống nhất chữ SC-4; thêm chữ "WHICH PLANET?" vào SC-9; "A CHAM CLAN TODAY" thay "Cham community today"; khoảng giây 100–117 |
+| Owner | anhembedded | Chờ | — |
