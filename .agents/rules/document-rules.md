@@ -21,50 +21,51 @@ A reader must not need the context of the conversation to understand a document:
 
 5. **Every item has a permanent ID,** never reused or renumbered. Prefixes are unique:
 
-| ID format | Item | Home |
-|--------|------|------|
-| P1 | Pain | Clarify §1.2 (or an epic charter) |
-| PRB-1 | Sub-problem / Technical hurdle | Discover, Benchmark or Task problem decomposition |
-| CR-1 | Evaluation criterion | Discover, Benchmark or Task evaluation framework |
-| O1 | Objective | Clarify §2.2 (or an epic charter) |
-| DL1 | Deliverable | Clarify §3 (or an epic charter) |
-| G1 | Grey area | Clarify §4 (or an epic charter) |
-| C1 | Constraint | Clarify §5.1 (or an epic charter) |
-| A1 | Assumption | Clarify §5.2, or the Discover, De-risk or epic document that raised it; every one also has a row in the assumption log, `Docs/README.md` §6 |
-| AC1 | Acceptance criterion | Clarify §6.1 (or an epic charter) |
-| R-1 | Risk | Approach §7 |
-| SH-1 | Stakeholder | Stakeholders |
-| MV-1 | Động cơ hoặc tiêu chí thành công của một bên liên quan | Discover, System Thinking §2.2 |
-| PB-1 | Yêu cầu trong pilot brief (kèm trạng thái đối chiếu) | De-risk, Pilot-Brief |
-| PSY-1 | Cơ chế tâm lý khán giả được đánh giá lại (kèm mức tin cậy) | Discover, System Thinking §3.4 |
-| ND-1 | Nhu cầu có nguồn của khán giả hoặc xã hội, dùng để tìm chủ đề | Discover, Demand-Criteria |
-| TP-1 | Chủ đề ứng viên thiết kế từ nhu cầu (đã đo trên YouTube) | Discover, sàng lọc ngách §2.9 |
-| DT-1 | Ý tưởng dự đoán sáng tạo, chưa đo | Discover, sàng lọc ngách §2.10 |
-| DA-1 | Mảng bằng chứng bắt buộc của Discover một ngách | Discover, Niche-Criteria §4 |
-| KPI-1 | Chỉ số chứng minh một ngách thành công (đo trên một loạt video) | Discover, Validation-Strategy §4 |
-| DS-1 | Discover item (finding or unknown) | Discover (project or epic) |
-| SL-1 | Solution candidate (a niche, format or tool option) | Discover, solution landscape |
-| OPT-A | Solution option / bundle | Discover, Decisions or Benchmark proposals |
-| TR-1 | Trap (a way the project fails) | Discover, solution landscape |
-| TRF-1 | Transformation layer / protocol | Discover, policy compliance |
-| AST-1 | Asset compliance source / standard | Discover, policy compliance |
-| AID-1 | AI disclosure decision rule | Discover, policy compliance |
-| LEX-1 | Safe narrative lexicon term | Discover, policy compliance |
-| SRC-1 | Source (the owners' words, a policy page, article, competitor channel, source story) | `Docs/README.md` §7, the only source register |
-| F-01 | Sourced fact in a pilot fact table (Fact or Assumption, each with its SRC IDs) | the De-risk spike file that holds the table, e.g. S-1 §7 |
-| S-1 | Spike (a timeboxed experiment) | De-risk (project or epic), one file each |
-| Q-001 | Open question | `Docs/README.md` §5, the only register |
-| D-001 | Decision record | `Docs/Decisions/` (also for an epic's choices); one global sequence, logged in `Docs/README.md` §4 |
-| CS-001 | Case study | `Docs/Case-Studies/`; logged in `Docs/README.md` |
-| PRO-001 | Proposal | `Tasks/proposal/` |
-| EPIC-001 | Epic | `Tasks/epics/` |
-| EPIC-001A | Epic child task | the epic's `incomplete/`, `completed/` or `cancelled/` |
-| TASK-001 | Standalone task | `Tasks/backlog/` |
+| ID format | Item | Home | Made in → used in | When it changes |
+| :--- | :--- | :--- | :--- | :--- |
+| P1 | Pain | Clarify §1.2 (or an epic charter) | Clarify → O, Discover | Re-check the O it feeds; a pain no longer felt is closed, not deleted |
+| PRB-1 | Sub-problem / Technical hurdle | Discover, Benchmark or Task problem decomposition | Discover → CR, SL | — |
+| CR-1 | Evaluation criterion | Discover, Benchmark or Task evaluation framework; niche criteria only in Niche-Criteria | Discover → scores, Gate 2 | Re-score every open candidate |
+| O1 | Objective | Clarify §2.2 (or an epic charter) | Clarify → DL, AC, Plan | Owner decision; update DL, AC, Plan |
+| DL1 | Deliverable | Clarify §3 (or an epic charter) | Clarify → AC, Plan | Update AC and Plan |
+| G1 | Grey area | Clarify §4 (or an epic charter) | Clarify → Discover, D | Closed by a D; Discover output cites it |
+| C1 | Constraint | Clarify §5.1 (or an epic charter) | Clarify → every phase | Owner decision; re-check every item in its Affects cell |
+| A1 | Assumption | Clarify §5.2, or the document that raised it; every one also has a row in the assumption log, `Docs/README.md` §6 | Any phase → S or KPI tests it → D, Plan use it | Status change (Holds, False) cites its S or measurement; update every O, AC, R, D that relies on it |
+| AC1 | Acceptance criterion | Clarify §6.1 (or an epic charter) | Clarify → Validate | Owner decision; only tighten (Constitution invariant 7) |
+| R-1 | Risk | Approach §7 | Any phase → S, Plan | Priority change cites evidence; closing cites the S, measurement or the decision that removed it |
+| SH-1 | Stakeholder | Stakeholders | Clarify → approvals | — |
+| MV-1 | Động cơ hoặc tiêu chí thành công của một bên liên quan | Discover, System Thinking §2.2 | Discover → scripts | — |
+| PB-1 | Yêu cầu trong pilot brief (kèm trạng thái đối chiếu) | De-risk, Pilot-Brief | De-risk → S | — |
+| PSY-1 | Cơ chế tâm lý khán giả được đánh giá lại (kèm mức tin cậy) | Discover, System Thinking §3.4 | Discover → DA-2, scripts | Re-check CR-30, CR-43 scores that cite it |
+| ND-1 | Nhu cầu có nguồn của khán giả hoặc xã hội, dùng để tìm chủ đề | Discover, Demand-Criteria | Discover → CR-30 | — |
+| TP-1 | Chủ đề ứng viên thiết kế từ nhu cầu (đã đo trên YouTube) | Discover, sàng lọc ngách §2.9 | Discover → niche | — |
+| DT-1 | Ý tưởng dự đoán sáng tạo, chưa đo | Discover, sàng lọc ngách §2.10 | Discover → niche | — |
+| DA-1 | Mảng bằng chứng bắt buộc của Discover một ngách | Discover, Niche-Criteria §4 | Niche Discover → CR scores | Re-check the CR it feeds |
+| KPI-1 | Chỉ số chứng minh một ngách thành công (đo trên một loạt video) | Discover, Validation-Strategy §4 | De-risk, Implement → AC6, Plan | Thresholds set at Plan from measured baselines |
+| DS-1 | Discover finding or unknown | Discover.md §3 (project) or the niche's `Research/Discover.md` | Discover → A, R, G, D, S | Names at least one A, O, AC, C, G or R it affects (rule 7a) |
+| SL-1 | Solution candidate (a niche, format or tool option) | Discover, solution landscape | Discover → OPT, D | — |
+| OPT-A | Solution option / bundle | Discover, Decisions or Benchmark proposals | Discover → D | — |
+| TR-1 | Trap (a way the project fails) | Discover, solution landscape | Discover → layer 3, R | — |
+| TRF-1 | Transformation layer / protocol | Discover, policy compliance | Discover → scripts | — |
+| AST-1 | Asset compliance source / standard | Discover, policy compliance | Discover → videos | — |
+| AID-1 | AI disclosure decision rule | Discover, policy compliance | Discover → videos | — |
+| LEX-1 | Safe narrative lexicon term | Discover, policy compliance | Discover → scripts | — |
+| SRC-1 | Source (the owner's words, a policy page, article, competitor channel, source story) | `Docs/README.md` §7, the only source register | Any phase → every Fact | Re-check date for anything that can change before each gate |
+| F-01 | Sourced fact in a pilot fact table | the De-risk spike file that holds the table, e.g. S-1 §7 | De-risk → scripts | — |
+| S-1 | Spike (a timeboxed experiment) | De-risk, one file each, under the niche's `Videos/` or the project De-risk folder | De-risk → A, R, Plan | Its verdict updates the A and R it names and every D, O, AC that relies on them (rule 7a) |
+| Q-001 | Open question | `Docs/README.md` §5, the only register | Any phase → owner | Closed with its answer and the items it changes |
+| D-001 | Decision record | `Docs/Decisions/` (also for an epic's choices); one global sequence, logged in `Docs/README.md` §4 | Any phase → every later phase | Superseded, never edited; map back to every O, AC, G, C, A, R it touches |
+| CS-001 | Case study | `Docs/Case-Studies/`; logged in `Docs/README.md` | — | — |
+| PRO-001 | Proposal | `Tasks/proposal/` | Owner → EPIC | — |
+| EPIC-001 | Epic | `Tasks/epics/` (plan and tracking only) | PRO, D → tasks | — |
+| EPIC-001A | Epic child task | the epic's `incomplete/`, `completed/` or `cancelled/` | Epic → outputs under `Docs/` | — |
+| TASK-001 | Standalone task | `Tasks/backlog/` | — | — |
 
    Add a prefix here before using a new one. Check that it collides with none (DL was chosen because D means decision; S because R means risk).
-   IDs in an epic's own documents (P to AC, DS, S) are cited with the epic: `EPIC-002 AC1`. Q, D, R, PRO, EPIC and TASK are global.
+   IDs in a niche's own documents (DS, S, PRB, SL) are cited with the niche: `AMN-8 DS-3`; IDs in an epic's own charter with the epic: `EPIC-002 AC1`. Q, D, R, A, SRC, PRO, EPIC and TASK are global.
 6. **Trace both ways.** Pain to objective to deliverable to acceptance criterion; a constraint lists what it affects, and the question or decision names the constraint back. Report a pain that nothing addresses as "not addressed", not as covered.
 7. **An item with no link is suspect.** An objective that cites no pain, a constraint that affects nothing, or a deliverable that serves no objective is removed or explained.
+7a. **Propagate backwards.** A later phase that learns something updates the earlier items it touches, in the same change. Every DS, S, D and R names at least one A, O, AC, C, G or R it affects. When an A changes status, a spike gives a verdict, or a finding contradicts a Clarify item (O, AC, C), update every item that relies on it; if the change needs the owner (scope, acceptance, a constraint, money), put it in the owner decision queue (`Docs/README.md` §1) instead of leaving it as a finding.
 
 ## 3. Honesty about what is known
 

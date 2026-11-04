@@ -1,0 +1,55 @@
+# EPIC-005 — Tracking
+
+- **Epic:** [README](README.md)
+- **Status:** 🟡 In progress
+- **Target completion:** None — không có deadline ([Clarify §5.1](../../../Docs/Project-Management/Initiation-phase/Clarify/Clarify.md), C4)
+- **Renders:** GitHub Markdown, VS Code Mermaid preview, or mermaid.live.
+
+---
+
+## 1. Schedule (Gantt)
+
+```mermaid
+gantt
+    title EPIC-005 - He van hanh du an
+    dateFormat  YYYY-MM-DD
+    axisFormat  %d/%m
+
+    section Implement
+    EPIC-005A R0 dọn trạng thái        :a, 2026-11-04, 1d
+    EPIC-005B R1 xương sống giả thuyết :b, after a, 1d
+    EPIC-005C R2 chiến lược, trạng thái :c, after b, 1d
+    EPIC-005D R3 cưỡng chế             :d, after b, 1d
+    EPIC-005E R4 gộp quy tắc           :e, after b, 1d
+    EPIC-005F R5 chạy thử AMN-9        :f, after e, 1d
+    Owner xac nhan he moi              :milestone, m1, after f, 0d
+```
+
+---
+
+## 2. Task matrix
+
+| Id | Task | Branch / PR | Risk | Status | Target / Merged |
+| :--- | :--- | :--- | :-: | :--- | :--- |
+| [EPIC-005A](incomplete/EPIC-005A_r0-cleanup.md) | R0 | `main` | 🔴 | 🔵 Planned | — |
+| [EPIC-005B](incomplete/EPIC-005B_r1-assumption-backbone.md) | R1 | `main` | 🔴 | 🔵 Planned | — |
+| [EPIC-005C](incomplete/EPIC-005C_r2-strategy-status.md) | R2 | `main` | 🟡 | 🔵 Planned | — |
+| [EPIC-005D](incomplete/EPIC-005D_r3-enforcement.md) | R3 | `main` | 🟡 | 🔵 Planned | — |
+| [EPIC-005E](incomplete/EPIC-005E_r4-consolidation.md) | R4 | `main` | 🟡 | 🔵 Planned | — |
+| [EPIC-005F](incomplete/EPIC-005F_r5-pilot-amn9.md) | R5 | `main` | 🔴 | 🔵 Planned | — |
+
+---
+
+## 3. Log
+
+| Date | Item | Event and outcome |
+| :--- | :--- | :--- |
+| 2026-11-04 | Scaffold | Epic tạo sau khi owner chấp thuận PRO-002; 6 task con. |
+
+---
+
+## 4. Blockers and dependencies
+
+| Blocker or dependency | Tasks affected | Resolution / owner | Status |
+| :--- | :--- | :--- | :--- |
+| PRO-002 điểm 4: mở rộng bộ kiểm tra | EPIC-005D | The owner | 🟡 Open |

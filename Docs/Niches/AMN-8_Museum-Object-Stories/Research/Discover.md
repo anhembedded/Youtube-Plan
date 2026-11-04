@@ -193,7 +193,7 @@ Hiện vật là hài cốt người hoặc vật thờ còn đang thờ có th�
 
 **TR-1 đến TR-5** ([Failure-Traps](../../../Project-Management/Initiation-phase/Discover/Frameworks/Failure-Traps.md)): TR-1 (tái sử dụng) là rủi ro chính, phòng bằng §4.4; TR-2 (khuôn trùng lặp) phòng bằng đổi dạng câu chuyện; TR-3 (quá sức) thấp vì video 1–3 phút; TR-4 (lấy bản dịch có sẵn) không áp dụng; TR-5 (hoảng loạn đổi chủ đề) phòng bằng quy tắc một loạt thử trọn vẹn ([Chiến lược kiểm chứng §5](../../../Project-Management/Initiation-phase/Discover/Frameworks/Validation-Strategy.md)).
 
-## 6. Discover findings (EPIC-004 DS)
+## 6. Discover findings (AMN-8 DS)
 | ID | Phát hiện | Tác động | Chứng minh bằng |
 | :--- | :--- | :--- | :--- |
 | DS-1 | Ảnh và dữ liệu hiện vật dùng thương mại được ở ít nhất ba bảo tàng (CC0) | Nguồn hình không cần mua hay xin phép; owner vẫn duyệt việc dùng tư liệu bên thứ ba | SRC-126, SRC-127, SRC-128 |

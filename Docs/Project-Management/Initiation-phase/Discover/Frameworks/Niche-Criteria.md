@@ -1,6 +1,6 @@
 # Bộ tiêu chí chọn ngách (nguồn duy nhất)
 
-**Phiên bản:** 1.3 (2026-11-04: thêm §5, các mã Clarify mà Discover của một ngách phải trả lời, và quy tắc rủi ro thành mã R) · 1.2 (2026-11-04: thêm §4, mười mảng bằng chứng DA-1 đến DA-10 mà Discover của mọi ngách phải phủ; một ô chỉ được ✅ khi mảng nuôi nó có bằng chứng) · 1.1 (2026-11-04: thêm CR-42 đến CR-44 cho video ngắn, theo [D-012](../../../../Decisions/D-012_validate-niche-with-short-video-first.md)); 1.0 (2026-11-03) · **Thay cho:** các tiêu chí rải rác ở [ma trận 5 trụ cột cũ](../Research/Market-and-Genres-2026-11-02.md), Discover §9.1 cũ (CR-22), [Niche-Red-Team §4](../Research/Niche-Red-Team.md) (CR-23, CR-24) và [Demand-Criteria](Demand-Criteria.md) (CR-30 đến CR-37)
+**Phiên bản:** 1.4 (2026-11-04: §4 mặc định Discover mỏng, D-015) · 1.3 (2026-11-04: thêm §5, các mã Clarify mà Discover của một ngách phải trả lời, và quy tắc rủi ro thành mã R) · 1.2 (2026-11-04: thêm §4, mười mảng bằng chứng DA-1 đến DA-10 mà Discover của mọi ngách phải phủ; một ô chỉ được ✅ khi mảng nuôi nó có bằng chứng) · 1.1 (2026-11-04: thêm CR-42 đến CR-44 cho video ngắn, theo [D-012](../../../../Decisions/D-012_validate-niche-with-short-video-first.md)); 1.0 (2026-11-03) · **Thay cho:** các tiêu chí rải rác ở [ma trận 5 trụ cột cũ](../Research/Market-and-Genres-2026-11-02.md), Discover §9.1 cũ (CR-22), [Niche-Red-Team §4](../Research/Niche-Red-Team.md) (CR-23, CR-24) và [Demand-Criteria](Demand-Criteria.md) (CR-30 đến CR-37)
 
 ## At a glance
 | | |
@@ -69,6 +69,8 @@
 | "Owner không đọc tiếng Trung" | Q-006, R-8 | CR-41 |
 
 ## 4. Mười mảng bằng chứng của Discover một ngách
+**Độ dày (D-015, 2026-11-04): mặc định là mỏng.** Mỗi mảng trả lời câu hỏi "có gì loại ngách này không?" với ít nhất một nguồn đã đọc, rồi liệt kê các giả định rủi ro nhất (mã A) để video thử kiểm. Lý do: cái giá của việc chọn sai một ngách video ngắn thấp, và chỉ thị trường cho số đo thật. Discover sâu (trả lời đủ mọi câu hỏi của mảng, như AMN-8) chỉ khi owner yêu cầu.
+
 Discover của mọi ngách phủ đủ mười mảng, mỗi mảng có kết luận có nguồn, hoặc ghi rõ phần chuyển sang De-risk và vì sao (chỉ số đo thật trên video). Sinh ra từ: Discover của AMN-8 bỏ sót tâm lý, xã hội, hành vi và thị trường (2026-11-04).
 
 | ID | Mảng | Câu hỏi phải trả lời | Dùng khung | Nuôi tiêu chí |

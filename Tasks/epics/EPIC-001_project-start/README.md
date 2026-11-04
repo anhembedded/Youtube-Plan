@@ -1,6 +1,6 @@
 # EPIC-001 — Khởi động dự án: Gates 1 đến 4
 
-- **Status:** 🟡 Phase 3 (De-risk) đang thực hiện
+- **Status:** ⏸️ Cập nhật 2026-11-04: Gate 1 duyệt lại theo Clarify 2.x (D-012); Gate 2 và 3 nay tính theo từng ngách (Approach §5); De-risk của AMN-1 dừng (D-011). Epic này còn theo dõi Gate 4 (Plan)
 - **Origin:** [PRO-001](../../proposal/PRO-001.md) §4.6, owner chấp thuận ngày 2026-10-29
 - **North star:** Toàn bộ tài liệu cấp dự án trong [`Docs/`](../../../Docs/README.md); Epic này chỉ theo dõi công việc tạo ra các tài liệu đó, không sao chép lại nội dung
 - **Phases:** Không tạo các thư mục con Charter, Discover, De-risk trong Epic — tài liệu [Clarify](../../../Docs/Project-Management/Initiation-phase/Clarify/Clarify.md), Discover và De-risk cấp dự án chính là các phase này

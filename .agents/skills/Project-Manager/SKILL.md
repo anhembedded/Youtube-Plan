@@ -53,7 +53,7 @@ Read `Docs/README.md` first (once it exists), then only what the task touches. D
 4. **Record** a question, decision or approval in its home (Framework §3, `Docs/README.md`).
    - IDs (Q, D) are never reused. A decided record is superseded, not edited.
    - An approval is recorded only when the person gave it, with evidence (e.g. a quote from the conversation and its date).
-   - **Post-Decision Re-evaluation (Before Tech Stack / Downstream Execution):** Immediately after locking in a strategic decision (`D-nnn`), map it back to `Clarify.md` (`G1–G7`, `O1–O3`, `AC1–AC4`) and re-evaluate the **Risk Register (`Approach.md §7`, `R-n`)** and **Assumptions (`Clarify.md §5.2`, `A-n`)** before selecting tools or starting downstream tasks.
+   - **Post-Decision Re-evaluation (Before Tech Stack / Downstream Execution):** Immediately after locking in a strategic decision (`D-nnn`), map it back to every current G, O and AC of `Clarify.md` (read the file; never rely on a remembered range) and re-evaluate the **Risk Register (`Approach.md §7`, `R-n`)** and the **assumption log (`Docs/README.md` §6)** before selecting tools or starting downstream tasks. The same applies to every DS finding and spike verdict (document rules 7a, ID lifecycle columns in rule 5).
 5. **Route** a change to its one source of truth (Framework §3).
 6. **Report status** in the format of Framework §4.
 7. **Check consistency:** run `python3 .github/scripts/check_docs.py`, then do the remaining rows of Framework §5 by reading; fix every finding. Never add to the script's allowlist without a reason and the user's agreement.

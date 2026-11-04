@@ -66,7 +66,7 @@ Tiêu chí: chỉ mã của Niche-Criteria; không định nghĩa tiêu chí ri�
 | :--- | :--- | :--- |
 | R-{n} | {nếu … thì …} | {…} |
 
-## 6b. Discover findings (EPIC-{nnn} DS)
+## 6b. Discover findings (AMN-{n} DS)
 | ID | Phát hiện | Tác động | Chứng minh bằng |
 | :--- | :--- | :--- | :--- |
 | DS-1 | {…} | {…} | {SRC} |

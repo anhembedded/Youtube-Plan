@@ -31,13 +31,13 @@ flowchart TD
 
 1. **Locate the gate:** name the project's and the niche's current gate (Framework §1). If the niche is already past Gate 2, stop and report; never plan De-risk work here.
 2. **Epic and folder:** follow `create-epic` §3.1 (`EPIC-{nnn}_discover-{slug}`, `Docs/Niches/AMN-{n}_{slug}/`). Slice children by evidence area so that every DA-1 to DA-10 belongs to exactly one child; the last child is the synthesis (steps 6 to 9). The epic folder holds only README, TRACKING and child tasks: every output lives under `Docs/`.
-3. **Research each area:** answer the area's questions in Niche-Criteria §4 with internet research. Read the platform's or institution's official page first; papers and surveys next; blogs only as Assumption. Measure with the project tools where a count is needed (`.github/scripts/youtube_search.py`, public APIs). Think every source through `.agents/rules/data-quality.md`.
+3. **Research each area:** at the depth of Niche-Criteria §4 (thin by default, D-015: "does anything here kill the niche?", with at least one source read; deep only when the owner asks), with internet research. Read the platform's or institution's official page first; papers and surveys next; blogs only as Assumption. Measure with the project tools where a count is needed (`.github/scripts/youtube_search.py`, public APIs). Think every source through `.agents/rules/data-quality.md`.
 4. **Save evidence:** download each source into `Docs/Evidence/SRC-{n}.txt` (plus `.html` when small), add its row to `Docs/README.md` §7 and `Docs/Evidence/README.md` in the same change. A page that blocks access is "not read", never paraphrased from memory.
 5. **Fill the output:** write `Docs/Niches/AMN-{n}_{slug}/Research/Discover.md` from `.agents/templates/niche-discover.md`, one subsection per area, and the niche summary `Niche.md` beside it from `.agents/templates/niche.md`, each section a short summary with a link. The epic README links the output; it never holds it.
 6. **Score:** apply the four layers of Niche-Criteria §1 in order. A cell is ✅ only when the area that feeds it (§4) has a sourced conclusion; otherwise ❔. A judgement cell says it is a judgement.
 7. **Falsify:** run the three refutation questions, the three system traps and TR-1 to TR-5 (Niche-Criteria §1, layer 3); use `.agents/skills/systems-thinking/SKILL.md` for feedback loops, delays and omitted variables (DA-10).
 8. **Trace to Clarify:** for every row of Niche-Criteria §5, write in the output's "Đối chiếu Clarify" table what this niche answers, which phase it moves to, or which conflict the owner must settle (e.g. a constraint the niche strains). Each risk found becomes an R row in Approach §7 naming the niche, never only a DS finding; each new assumption gets an A ID and a row in the assumption log (`Docs/README.md` §6).
-9. **Coverage check:** list DA-1 to DA-10 and the Clarify trace rows with their status. Only what can be measured on real videos (hours per video, retention, follows, cross-posting) moves to De-risk, each with its reason. Any other gap sends you back to step 3.
+9. **Coverage check:** list DA-1 to DA-10 and the Clarify trace rows with their status. Only what can be measured on real videos (hours per video, retention, follows, cross-posting) moves to De-risk, each with its reason, written as the niche's riskiest assumptions (A IDs, in the assumption log) with the spike or KPI that will test them. Any other gap sends you back to step 3.
 10. **Sync:** update `Docs/Niches/README.md`, the Discover DS register (`Discover.md` §3), the niche's row of `Discover/Research/Candidate-Comparison-*.md`, `Docs/README.md` (map, status, registers) and `Tasks/README.md` in the same change.
 
 ## 3. Verification
@@ -45,7 +45,7 @@ flowchart TD
 - Every row of Niche-Criteria §5 has an answer, a phase or a named conflict; every risk has an R ID in Approach §7; the output sits in the niche's `Research/` folder and nothing but planning sits in the epic folder.
 - Every ✅ cell names its area and source; no criterion is defined outside Niche-Criteria (invariant 2).
 - Run `python3 .github/scripts/check_docs.py`; validate the epic's Gantt per `.agents/skills/execute-task/references/mermaid-validation.md`.
-- Before reporting, run the independent review of Framework §8 rule 1 on the output and fix its findings.
+- Before reporting, run the independent review of Framework §8 rule 1 (a fresh agent, authorised by the owner, D-015) on the output and fix its findings.
 - Acceptance criteria, checklists and human gates only tighten (invariants 7 and 8).
 
 ## 4. Reporting & Handoff
