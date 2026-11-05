@@ -106,6 +106,7 @@ Trang theo dõi cho owner (tự sinh từ các sổ): [Docs/Status.md](Status.md
 | 2026-11-04 | Phần mềm dựng: Adobe Premiere Pro ([D-019](Decisions/D-019_editing-software-premiere-pro.md)) | The owner | *"Dựng bằng adobe-premiere-pro, tui có sẵn"* (chat, 2026-11-04) |
 | 2026-11-04 | Dùng ảnh di tích Đồng Dương trong sách Parmentier 1918 ([D-020](Decisions/D-020_use-public-domain-parmentier-1918-photos.md)) | The owner | *"ok. cập nhận lại Kịch bản: lời và hình nhé"* (chat, 2026-11-04) |
 | 2026-11-04 | Thuê người dựng 100.000 đồng cho video tới 3 phút ([D-021](Decisions/D-021_outsource-video-editing.md)); khoản chi do owner quyết | The owner | *"phần edit tui quyết định thuê người làm tui, 3 phút 100k vnd"* (chat, 2026-11-04) |
+| 2026-11-05 | Lưu đoạn tài nguyên video nhỏ (dưới 5 MB, kênh tự làm) trong repo; sửa `CLAUDE.md` ([D-023](Decisions/D-023_store-asset-clips-in-repo.md)) | The owner | *"bạn ko gửi video vào commit dc hẻ"* (chat, 2026-11-05) |
 | 2026-11-05 | Bản đồ video thử 01 vẽ từ dữ liệu miền công cộng Natural Earth; trợ lý làm sẵn hình và đoạn chuyển động bản đồ ([D-022](Decisions/D-022_map-from-natural-earth.md)) | The owner | *"duyệt A. bạn có gen cái video cho phần đó dc ko"* (chat, 2026-11-05) |
 | 2026-11-04 | AMN-8 vào De-risk trước, AMN-9 sau ([D-017](Decisions/D-017_amn8-derisk-first-amn9-later.md)) | The owner | *"lamf xong AMN-8 rui lam AMN-9 sau"* (chat, 2026-11-04) |
 Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nhất của owner (Clarify C7).
@@ -134,6 +135,7 @@ Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nh�
 | D-019 | Dựng video thử của AMN-8 bằng Adobe Premiere Pro (owner có sẵn) — [chi tiết](Decisions/D-019_editing-software-premiere-pro.md) | Gate 3, G4, C2 | Superseded by D-021 (dựng thuê ngoài; Premiere là dự phòng) | 2026-11-04 |
 | D-021 | Thuê người dựng video, 100.000 đồng cho một video tới 3 phút — [chi tiết](Decisions/D-021_outsource-video-editing.md) | Gate 3, C2, C3, AC3, R-19 | Accepted | 2026-11-04 |
 | D-022 | Bản đồ video thử 01 từ dữ liệu miền công cộng Natural Earth; trợ lý làm sẵn hình và đoạn chuyển động — [chi tiết](Decisions/D-022_map-from-natural-earth.md) | Gate 3, C1, C7, R-19, R-14 | Accepted | 2026-11-05 |
+| D-023 | Lưu đoạn tài nguyên video nhỏ kênh tự làm (dưới 5 MB) trong repo — [chi tiết](Decisions/D-023_store-asset-clips-in-repo.md) | C1, D-022 | Accepted | 2026-11-05 |
 | D-020 | Dùng ảnh di tích Đồng Dương trong sách Parmentier 1918 (miền công cộng) cho video thử của AMN-8 — [chi tiết](Decisions/D-020_use-public-domain-parmentier-1918-photos.md) | Gate 3, C1, C7 | Accepted | 2026-11-04 |
 
 ## 5. Open-question register
@@ -362,6 +364,7 @@ Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. R
 | SRC-178 | Owner trong chat: *"duyệt A. bạn có gen cái video cho phần đó dc ko"* | The owner | 2026-11-05 |
 | SRC-179 | Natural Earth, Terms of Use — https://www.naturalearthdata.com/about/terms-of-use/ : mọi dữ liệu bản đồ là miền công cộng, dùng tự do kể cả thương mại, không cần ghi nguồn | Trang chính thức của dự án dữ liệu | Kiểm tra 2026-11-05; [bản lưu](Evidence/SRC-179.txt) |
 | SRC-180 | OpenStreetMap Nominatim, tìm "Phật viện Đồng Dương" — https://nominatim.openstreetmap.org/ : tọa độ 15,6753° B, 108,2944° Đ (di tích, nút 11784634072); dữ liệu © OpenStreetMap contributors, ODbL | Cơ sở dữ liệu cộng đồng | Kiểm tra 2026-11-05; [bản lưu](Evidence/SRC-180.txt) |
+| SRC-181 | Owner trong chat: *"A, B xong,, bạn ko gửi video vào commit dc hẻ"* | The owner | 2026-11-05 |
 | SRC-74 | Podcastor, "How to Start a True Crime YouTube Channel" — https://podcastor.ai/blog/how-to-start-a-true-crime-youtube-channel | Hướng dẫn của công ty bán công cụ (Assumption) | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-74.txt); nguồn an toàn hơn và cảnh báo AP, Reuters |
 
 ## 8. Case studies (Hồ sơ tình huống thực chiến)
