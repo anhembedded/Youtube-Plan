@@ -15,11 +15,10 @@ description: The format of the hand-off package for an outsourced video editor (
 {One paragraph: what the video is, for which platforms, the tone.}
 
 ## 2. Giao cho người dựng
-| File | Là gì | Giấy phép, ghi nguồn |
-| :--- | :--- | :--- |
-| {voice file} | Lời đọc | {…} |
-| {images} | {…} | {licence; attribution line that must appear} |
-| {font} | Chữ trên màn hình | {licence} |
+<!-- Exactly the VA-n IDs of the script's section 7, one row each; the guard fails on a missing or extra ID. -->
+| Mã | File | Là gì | Giấy phép, ghi nguồn |
+| :--- | :--- | :--- | :--- |
+| VA-1 | {`images/…`} | {…} | {licence; attribution line that must appear} |
 
 ## 3. Bảng cảnh
 <!-- Generated from the script's section 2 by .github/scripts/editor_brief.py; do not edit by hand. -->

@@ -30,10 +30,10 @@ description: The format of a video script (Docs/Niches/<niche>/Videos/<topic>-<y
 | F-1 | {…} | {SRC-n} |
 
 ## 2. Script (audio and video)
-<!-- One row per segment SC-n (document rules 5). Voice-over, picture and on-screen text side by side, so the editor reads one table. -->
+<!-- One row per segment SC-n (document rules 5). Voice-over, picture and on-screen text side by side, so the editor reads one table. Name every image, clip and text asset by its VA-n from section 7, never by file name; every row cites at least one VA. -->
 | ID | Seconds | Voice-over | Picture and on-screen text | F |
 | :--- | :--- | :--- | :--- | :--- |
-| SC-1 | {0–5} | {…} | {shot; motion; exact on-screen words} | {F-n} |
+| SC-1 | {0–5} | {…} | {asset IDs VA-n; shot; motion; exact on-screen words} | {F-n} |
 
 ## 3. Voice direction and pronunciation
 - Tone, pace (the tool's speed setting), where to pause, words to stress.
@@ -49,10 +49,11 @@ description: The format of a video script (Docs/Niches/<niche>/Videos/<topic>-<y
 ## 6. Sound
 - Music and effects: which, from where (licence in §7), or none and why. Target loudness.
 
-## 7. Asset and rights log
-| Asset | Source | Licence | Checked |
-| :--- | :--- | :--- | :--- |
-| {image, map, font, voice, music} | {link or "made by the channel"} | {CC0, OFL, plan terms…} | {date} |
+## 7. Asset register and rights
+<!-- One row per asset with a permanent VA-n (document rules 5); files as `images/…` or `clips/…` relative to the video folder, so the guard can check they exist. Music not used, the editor's cut: notes under the table, not VA rows. -->
+| ID | Asset, file | Source | Licence | Checked |
+| :--- | :--- | :--- | :--- | :--- |
+| VA-1 | {image, clip, font, voice, quoted text}: `{images/…}` | {link or "made by the channel"} | {CC0, OFL, plan terms…} | {date} |
 
 ## 8. Export and publishing
 - Export: resolution, frame rate, codec, file name; one file for every platform, no watermark.

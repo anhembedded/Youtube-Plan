@@ -2,7 +2,7 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.6 (2026-11-05): bản đồ làm sẵn từ dữ liệu miền công cộng Natural Earth, có đoạn chuyển động cho SC-5, SC-6, SC-7 (D-022) · 0.5 (2026-11-04): bảng lời và hình chia theo câu, thêm ảnh di tích Đồng Dương năm 1918 ở SC-5 (D-020) · 0.4 (2026-11-04): chuyển sang mẫu kịch bản (`.agents/templates/video-script.md`): bảng lời và hình gộp, chỉ đạo giọng, đầu vào cho công cụ giọng AI, chữ trên màn hình, âm thanh, sổ quyền tài nguyên, xuất và đăng; lời đọc không đổi · 0.3: sửa theo kiểm độc lập lần 2 · 0.2: theo lần 1 · 0.1: bản đầu |
+| Version | 0.7 (2026-11-05): mỗi tài nguyên có ID VA-n trong sổ tài nguyên §7; bảng lời và hình gọi tài nguyên bằng ID · 0.6 (2026-11-05): bản đồ làm sẵn từ dữ liệu miền công cộng Natural Earth, có đoạn chuyển động cho SC-5, SC-6, SC-7 (D-022) · 0.5 (2026-11-04): bảng lời và hình chia theo câu, thêm ảnh di tích Đồng Dương năm 1918 ở SC-5 (D-020) · 0.4 (2026-11-04): chuyển sang mẫu kịch bản (`.agents/templates/video-script.md`): bảng lời và hình gộp, chỉ đạo giọng, đầu vào cho công cụ giọng AI, chữ trên màn hình, âm thanh, sổ quyền tài nguyên, xuất và đăng; lời đọc không đổi · 0.3: sửa theo kiểm độc lập lần 2 · 0.2: theo lần 1 · 0.1: bản đầu |
 | Status | **Owner duyệt** bản 4 và font ([D-018](../../../../Decisions/D-018_pilot01-script-font-and-q009.md), 2026-11-04) |
 | Tests | A10, R-14 (không phải đọc lại tài liệu); câu mở cho KPI-1 |
 | Brief | [Pilot-Brief](Pilot-Brief.md) · Task [EPIC-006B](../../../../../Tasks/epics/EPIC-006_derisk-museum-object-stories/completed/EPIC-006B_s2-pilot-script.md) |
@@ -53,22 +53,19 @@ Không dùng: F-11 của bản 1 (bỏ); năm bom phá Đồng Dương (SRC-152 
 ## 2. Kịch bản: lời và hình
 Mỗi đoạn có ID SC-n (góp ý ghi "SC-7"; ở tài liệu khác ghi "AMN-8 S-2 SC-7"). Lời đọc tiếng Anh; câu không có F là lời bình của kênh. Cột hình chia theo câu (a, b, c) để người dựng khớp hình với lời; giây là ước tính, chỉnh theo file giọng.
 
-**File hình** (thư mục [images/](images/)):
-- `1935.147_print.jpg`: tượng thần tinh tú, ảnh CC0 của Cleveland.
-- `parmentier-1918-fig167-dong-duong-I-central-tower.jpg`, `parmentier-1918-fig2-dong-duong-enclosure-walls.jpg`: ảnh di tích năm 1918, miền công cộng, owner duyệt ([D-020](../../../../Decisions/D-020_use-public-domain-parmentier-1918-photos.md)). Dự phòng: `parmentier-1918-fig6-dong-duong-III.jpg`, `parmentier-1918-fig139-dong-duong-I-foliage-head.jpg`.
-- Bản đồ và đường kẻ: làm sẵn (D-022): bờ biển từ dữ liệu miền công cộng Natural Earth, đường Paris → Cleveland không dùng dữ liệu bản đồ. Không ảnh AI, không ảnh trang bản tin 1935 (PB-7, PB-12).
+**Tài nguyên** được gọi bằng ID VA-n; file, nguồn và giấy phép của từng ID ở [§7 Sổ tài nguyên](#7-sổ-tài-nguyên-và-quyền). Mọi đoạn dùng font VA-12 cho chữ và giọng VA-13. Không ảnh AI, không ảnh trang bản tin 1935 (PB-7, PB-12).
 
 | SC | Giây | Lời đọc | Hình, chữ trên màn hình | F |
 | :--- | :--- | :--- | :--- | :--- |
-| SC-1 Câu mở | 0–10 | Who is he? In 1935, a museum in Ohio bought him. Writing in its bulletin that year, Howard Hollis called him the god Shiva. | a) `1935.147_print.jpg` toàn thân, chữ "WHO IS HE?"; phóng chậm vào mặt. b) Chữ "1935: SHIVA" | F-2, F-3 |
-| SC-2 Hai cách đọc | 10–15 | Today, the same museum's record says he is someone else. Same stone. Two readings. | Màn chia đôi cùng ảnh tượng: trái "1935", phải "TODAY"; cắt nhanh | F-6 |
-| SC-3 Con dao | 15–30 | 1935 saw a god holding the usual knife. Today's record reads that short dagger, the moustache and the furrowed brow as signs of a fierce protector: one of nine planets guarding a Buddhist temple from misfortune. | a) Cận con dao (tay trái của tượng, bên phải ảnh), chữ "1935: A GOD'S KNIFE" / "TODAY: A PROTECTOR'S DAGGER". b) Lia lên ria và lông mày. c) Toàn thân, chữ "ONE OF NINE PLANETS" | F-3, F-7, F-6, F-8 |
-| SC-4 Mặt ở bệ | 30–44 | On his throne, 1935 saw "the head of a fantastic monster." Today's record calls the face in front of his pedestal a face of glory, spitting out jewels: plenty, for everyone who came to pray. | Cận tấm phù điêu ở giữa bệ; chữ "1935: A FANTASTIC MONSTER", rồi "TODAY: FACE OF GLORY"; phóng chậm vào miệng | F-3, F-9 |
-| SC-5 Đồng Dương | 44–64 | That temple was Đồng Dương, in central Vietnam, founded in 875 under a king of Champa, Indravarman the Second. Archaeologists excavated the site in 1901 and 1902. After more than a thousand years of weather and war, what's left is mostly foundations, part of one tower wall, and its sculptures. | a) Câu 1: Fig. 167 tháp chính Đồng Dương I, lia chậm từ chân lên đỉnh; chữ "ĐỒNG DƯƠNG · 875". b) Câu 2: Fig. 2 tường bao, chữ "EXCAVATED 1901–1902". Trên cả hai ảnh, góc dưới: "Photo: H. Parmentier, 1918". c) Câu 3: đoạn `clips/amn8-01-sc5c-map-coast.mp4` (ảnh tĩnh `images/map-central-vietnam-coast.jpg`): bờ biển miền Trung, không đường biên quốc gia, chấm Đà Nẵng và Đồng Dương hiện dần, phóng chậm; chữ "TODAY: FOUNDATIONS, ONE WALL". Không đặt ảnh 1918 dưới câu 3: ảnh chụp lúc tháp còn đứng, sẽ trái với lời | F-1, F-10, F-12, F-13, F-16 |
-| SC-6 Nguồn gốc | 64–70 | The museum's record names no owner before a Paris dealer, Paul Mallon, who sold him in 1935. | Đoạn `clips/amn8-01-sc6-paris-cleveland.mp4` (ảnh tĩnh `images/map-paris-cleveland.jpg`): đường kẻ Paris → Cleveland chạy trên nền tối, chữ "1935: PAUL MALLON, PARIS → CLEVELAND"; không vẽ đoạn từ Việt Nam | F-2 |
-| SC-7 Câu trích 1935 | 70–88 | Hollis wrote that his features fit "an uncultivated and slightly barbarous mind." He meant the Cham people who carved him. That tells us about 1935, not about the Cham. Today, a Cham clan's ancestral hall in Đồng Dương keeps the temple's founding inscription. | a) Mặt tượng mờ phía sau; câu trích hiện bằng chữ kèm "HOWARD HOLLIS, 1935". b) Câu trích gạch dần. c) Đoạn `clips/amn8-01-sc7c-map-dong-duong.mp4`: cùng khung bản đồ ở cuối SC-5, chấm Đồng Dương nhấp nháy, chữ "A CHAM CLAN TODAY" | F-5, F-15 |
-| SC-8 Bài học | 88–104 | So here's the lesson. What a museum writes about an object is not the object. It's someone's reading of it, written in a certain year, with that year's blind spots. When you read one, ask: who wrote it, and when? | Khung một tấm nhãn trống đặt cạnh tượng; chữ "WHO WROTE IT?" rồi "WHEN?" hiện từng dòng | — |
-| SC-9 Kết | 104–109 | And which of the nine planets is he? Even the museum's record doesn't say. | Mặt tượng, lùi chậm ra toàn thân; chín chấm nhỏ, một chấm có dấu "?"; chữ "WHICH PLANET?" | F-6 |
+| SC-1 Câu mở | 0–10 | Who is he? In 1935, a museum in Ohio bought him. Writing in its bulletin that year, Howard Hollis called him the god Shiva. | a) VA-1 toàn thân, chữ "WHO IS HE?"; phóng chậm vào mặt. b) Chữ "1935: SHIVA" | F-2, F-3 |
+| SC-2 Hai cách đọc | 10–15 | Today, the same museum's record says he is someone else. Same stone. Two readings. | Màn chia đôi cùng ảnh VA-1: trái "1935", phải "TODAY"; cắt nhanh | F-6 |
+| SC-3 Con dao | 15–30 | 1935 saw a god holding the usual knife. Today's record reads that short dagger, the moustache and the furrowed brow as signs of a fierce protector: one of nine planets guarding a Buddhist temple from misfortune. | a) VA-1 cận con dao (tay trái của tượng, bên phải ảnh), chữ "1935: A GOD'S KNIFE" / "TODAY: A PROTECTOR'S DAGGER". b) Lia lên ria và lông mày. c) Toàn thân, chữ "ONE OF NINE PLANETS" | F-3, F-7, F-6, F-8 |
+| SC-4 Mặt ở bệ | 30–44 | On his throne, 1935 saw "the head of a fantastic monster." Today's record calls the face in front of his pedestal a face of glory, spitting out jewels: plenty, for everyone who came to pray. | VA-1 cận tấm phù điêu ở giữa bệ; chữ "1935: A FANTASTIC MONSTER", rồi "TODAY: FACE OF GLORY"; phóng chậm vào miệng | F-3, F-9 |
+| SC-5 Đồng Dương | 44–64 | That temple was Đồng Dương, in central Vietnam, founded in 875 under a king of Champa, Indravarman the Second. Archaeologists excavated the site in 1901 and 1902. After more than a thousand years of weather and war, what's left is mostly foundations, part of one tower wall, and its sculptures. | a) Câu 1: VA-2 (Fig. 167, tháp chính Đồng Dương I), lia chậm từ chân lên đỉnh; chữ "ĐỒNG DƯƠNG · 875". b) Câu 2: VA-3 (Fig. 2, tường bao), chữ "EXCAVATED 1901–1902". Trên cả hai ảnh, góc dưới: "Photo: H. Parmentier, 1918". c) Câu 3: VA-6 (dự phòng: ảnh tĩnh VA-9): bờ biển miền Trung, không đường biên quốc gia, chấm Đà Nẵng và Đồng Dương hiện dần, phóng chậm; chữ "TODAY: FOUNDATIONS, ONE WALL". Không đặt ảnh 1918 dưới câu 3: ảnh chụp lúc tháp còn đứng, sẽ trái với lời | F-1, F-10, F-12, F-13, F-16 |
+| SC-6 Nguồn gốc | 64–70 | The museum's record names no owner before a Paris dealer, Paul Mallon, who sold him in 1935. | VA-8 (dự phòng: ảnh tĩnh VA-10, VA-11): đường kẻ Paris → Cleveland chạy trên nền tối, chữ "1935: PAUL MALLON, PARIS → CLEVELAND"; không vẽ đoạn từ Việt Nam | F-2 |
+| SC-7 Câu trích 1935 | 70–88 | Hollis wrote that his features fit "an uncultivated and slightly barbarous mind." He meant the Cham people who carved him. That tells us about 1935, not about the Cham. Today, a Cham clan's ancestral hall in Đồng Dương keeps the temple's founding inscription. | a) VA-1 mặt tượng mờ phía sau; câu trích VA-14 hiện bằng chữ kèm "HOWARD HOLLIS, 1935". b) Câu trích gạch dần. c) VA-7: cùng khung bản đồ ở cuối SC-5, chấm Đồng Dương nhấp nháy, chữ "A CHAM CLAN TODAY" | F-5, F-15 |
+| SC-8 Bài học | 88–104 | So here's the lesson. What a museum writes about an object is not the object. It's someone's reading of it, written in a certain year, with that year's blind spots. When you read one, ask: who wrote it, and when? | Khung một tấm nhãn trống đặt cạnh VA-1; chữ "WHO WROTE IT?" rồi "WHEN?" hiện từng dòng | — |
+| SC-9 Kết | 104–109 | And which of the nine planets is he? Even the museum's record doesn't say. | VA-1 mặt tượng, lùi chậm ra toàn thân; chín chấm nhỏ, một chấm có dấu "?"; chữ "WHICH PLANET?" | F-6 |
 
 Giới hạn về hình: video dựa trên một ảnh hiện vật, hai ảnh di tích năm 1918, chữ và bản đồ. Ba nguồn hình và chuyển động giảm nguy cơ bị coi là "trình chiếu ảnh" (SRC-5), nhưng không loại hẳn (A10, R-14).
 
@@ -164,18 +161,29 @@ So here's the lesson. What a museum writes about an object is not the object. It
 - **Video 01 không có nhạc và hiệu ứng:** chỉ giọng đọc, để không thêm tư liệu bên thứ ba và để KPI đọc trên một biến. Nhạc là biến của video sau, nếu dùng thì lấy từ YouTube Audio Library (SRC-68).
 - **Âm lượng:** chuẩn hóa giọng đọc, e.g. khoảng −14 LUFS; mức này là thông lệ, chưa có nguồn chính thức (`TODO → De-risk phase`: kiểm âm lượng sau khi đăng thử).
 
-## 7. Sổ quyền tài nguyên
-| Tài nguyên | Nguồn | Giấy phép | Kiểm |
-| :--- | :--- | :--- | :--- |
-| Ảnh hiện vật 1935.147 (web, print, full) | Cleveland Open Access | CC0 trong bản ghi (SRC-149); không dùng nhãn hiệu bảo tàng (SRC-127); owner cho phép ảnh CC0 (D-014) | 2026-11-04 |
-| Bản đồ một đoạn bờ biển miền Trung, kinh độ khoảng 106,9 đến 109,6 độ Đông (không đường biên quốc gia, không tới Hoàng Sa và Trường Sa, không ghi tên biển); ảnh tĩnh và đoạn chuyển động | Đường bờ biển và đất liền: Natural Earth 1:10m (SRC-179); tọa độ Phật viện Đồng Dương: OpenStreetMap (SRC-180); trợ lý vẽ | Natural Earth là miền công cộng, không cần ghi nguồn (SRC-179); một tọa độ là dữ kiện. Owner duyệt (C7, D-022) | 2026-11-05 |
-| Đường Paris → Cleveland | Kênh tự làm, không dùng dữ liệu bản đồ | Của kênh | 2026-11-05 |
-| Ảnh di tích Đồng Dương: Fig. 167, Fig. 2 (dùng), Fig. 6, Fig. 139 (dự phòng); [images/](images/) | Parmentier, *Inventaire descriptif des monuments čams de l'Annam*, tome II, Paris, 1918 (SRC-172); bản scan của Thư viện Đại học Michigan trên archive.org | Miền công cộng: ở Mỹ, tác phẩm xuất bản ngoài nước Mỹ trước 1931 hết hạn bảo hộ (SRC-173); ở Việt Nam, tác phẩm nhiếp ảnh được bảo hộ có thời hạn tính từ lần công bố đầu (50 năm trong luật 2005, sửa đổi năm 2009; SRC-174), nên ảnh in năm 1918 đã hết hạn. Quyền nhân thân (ghi tên tác giả, không xuyên tạc) là vô thời hạn (SRC-174): luôn ghi "Photo: H. Parmentier, 1918" và không chỉnh sửa làm sai hình. Owner duyệt (C7, D-020) | 2026-11-04 |
-| Font Be Vietnam Pro | Google Fonts | SIL OFL 1.1 (SRC-154); owner duyệt (D-018) | 2026-11-04 |
-| Giọng đọc | ElevenLabs Starter, giọng Adam | Điều khoản gói (SRC-27, D-006) | 2026-11-02 |
-| Câu trích 1935 (một câu ngắn) | Bài của Howard Hollis (SRC-150) | Trích ngắn để bình luận; không dùng ảnh trang bản tin | 2026-11-04 |
-| Nhạc, hiệu ứng | Không dùng (§6) | — | — |
-| Bản dựng của người dựng thuê ngoài | Theo [Editor-Brief](Editor-Brief.md) (D-021) | Quyền với video thuộc owner khi trả tiền; người dựng không thêm tài nguyên ngoài gói | — |
+## 7. Sổ tài nguyên và quyền
+Mỗi tài nguyên có một ID VA-n cố định; không đánh số lại, tài nguyên bỏ đi giữ ID và ghi "bỏ". Bảng lời và hình (§2) và gói giao việc ([Editor-Brief](Editor-Brief.md) §2) gọi tài nguyên bằng ID này. Đường dẫn tính từ thư mục video.
+
+| ID | Tài nguyên, file | Nguồn | Giấy phép | Kiểm |
+| :--- | :--- | :--- | :--- | :--- |
+| VA-1 | Ảnh tượng 1935.147, bản print 2125×3400: `images/1935.147_print.jpg` (bản web `images/1935.147_web.jpg` chỉ để nhận diện trong tài liệu) | Cleveland Open Access | CC0 trong bản ghi (SRC-149); không dùng nhãn hiệu bảo tàng (SRC-127); owner cho phép ảnh CC0 (D-014) | 2026-11-04 |
+| VA-2 | Ảnh di tích Fig. 167, tháp chính Đồng Dương I: `images/parmentier-1918-fig167-dong-duong-I-central-tower.jpg` | Parmentier 1918 (SRC-172), bản scan trên archive.org | Miền công cộng (xem dưới bảng); ghi "Photo: H. Parmentier, 1918". Owner duyệt (C7, D-020) | 2026-11-04 |
+| VA-3 | Ảnh di tích Fig. 2, tường bao (ảnh ngang): `images/parmentier-1918-fig2-dong-duong-enclosure-walls.jpg` | Như VA-2 | Như VA-2 | 2026-11-04 |
+| VA-4 | Dự phòng: Fig. 6, Đồng Dương III: `images/parmentier-1918-fig6-dong-duong-III.jpg` | Như VA-2 | Như VA-2 | 2026-11-04 |
+| VA-5 | Dự phòng: Fig. 139, đầu tượng trang trí lá: `images/parmentier-1918-fig139-dong-duong-I-foliage-head.jpg` | Như VA-2 | Như VA-2 | 2026-11-04 |
+| VA-6 | Đoạn bản đồ bờ biển miền Trung cho SC-5 câu 3, 10 giây: `clips/amn8-01-sc5c-map-coast.mp4` | Natural Earth 1:10m (SRC-179); tọa độ Đồng Dương từ OpenStreetMap (SRC-180); trợ lý làm | Miền công cộng, không cần ghi nguồn (SRC-179); một tọa độ là dữ kiện. Owner duyệt (C7, D-022). Kinh độ khoảng 106,9 đến 109,6 độ Đông: không đường biên quốc gia, không tới Hoàng Sa và Trường Sa, không ghi tên biển | 2026-11-05 |
+| VA-7 | Đoạn bản đồ cho SC-7 câu 3, 7 giây (khung giống cuối VA-6): `clips/amn8-01-sc7c-map-dong-duong.mp4` | Như VA-6 | Như VA-6 | 2026-11-05 |
+| VA-8 | Đoạn đường Paris → Cleveland cho SC-6, 8 giây: `clips/amn8-01-sc6-paris-cleveland.mp4` | Kênh tự làm, không dùng dữ liệu bản đồ | Của kênh | 2026-11-05 |
+| VA-9 | Ảnh tĩnh của VA-6: `images/map-central-vietnam-coast.jpg` | Như VA-6 | Như VA-6 | 2026-11-05 |
+| VA-10 | Ảnh tĩnh của VA-8: `images/map-paris-cleveland.jpg` | Như VA-8 | Của kênh | 2026-11-05 |
+| VA-11 | Ảnh tĩnh của VA-8, chưa có đường kẻ: `images/map-paris-cleveland-noline.jpg` | Như VA-8 | Của kênh | 2026-11-05 |
+| VA-12 | Font Be Vietnam Pro (Bold, Regular) | Google Fonts | SIL OFL 1.1 (SRC-154); owner duyệt (D-018) | 2026-11-04 |
+| VA-13 | File giọng đọc toàn bài (chưa có: tạo sau khi thử giọng, §3a, §4) | ElevenLabs Starter, giọng chọn sau khi thử | Điều khoản gói (SRC-27, D-006) | 2026-11-02 |
+| VA-14 | Câu trích 1935 "an uncultivated and slightly barbarous mind" (chữ trên màn hình) | Bài của Howard Hollis (SRC-150) | Trích ngắn để bình luận; không dùng ảnh trang bản tin | 2026-11-04 |
+
+Giấy phép ảnh Parmentier (VA-2 đến VA-5): sách *Inventaire descriptif des monuments čams de l'Annam*, tome II, Paris, 1918 (SRC-172), bản scan của Thư viện Đại học Michigan trên archive.org. Ở Mỹ, tác phẩm xuất bản ngoài nước Mỹ trước 1931 hết hạn bảo hộ (SRC-173). Ở Việt Nam, tác phẩm nhiếp ảnh được bảo hộ có thời hạn tính từ lần công bố đầu (50 năm trong luật 2005, sửa đổi năm 2009; SRC-174), nên ảnh in năm 1918 đã hết hạn. Quyền nhân thân (ghi tên tác giả, không xuyên tạc) là vô thời hạn (SRC-174): luôn ghi "Photo: H. Parmentier, 1918" và không chỉnh sửa làm sai hình.
+
+Không phải tài nguyên: nhạc và hiệu ứng không dùng (§6). Bản dựng của người dựng thuê ngoài theo [Editor-Brief](Editor-Brief.md) (D-021): quyền với video thuộc owner khi trả tiền; người dựng không thêm tài nguyên ngoài gói.
 
 ## 8. Xuất file và đăng
 - **Dựng:** thuê người dựng theo [Editor-Brief](Editor-Brief.md) ([D-021](../../../../Decisions/D-021_outsource-video-editing.md)); owner tự dựng bằng Premiere Pro là phương án dự phòng (D-019). Sequence dọc 1080×1920; cài font Be Vietnam Pro vào máy trước khi mở Premiere để chữ hiện đúng dấu.
