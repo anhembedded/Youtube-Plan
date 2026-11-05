@@ -16,8 +16,8 @@ Giả định rủi ro nhất của AMN-8 ở [Discover AMN-8 §8b](../../../../
 
 ## 3. Acceptance criteria
 - [x] 1. Owner trả lời Q-009 (lộ mặt, khai báo AI); câu trả lời ghi ở `Docs/README.md` §5 và đổi các PB liên quan (C5 d, e). Xong: D-018.
-- [ ] 2. Owner chọn tên kênh và cách dùng tài khoản (tài khoản riêng cho ngách hay chung), ghi thành decision record (C7, Validation-Strategy §3).
-- [ ] 3. Owner tạo tài khoản YouTube, TikTok, Facebook cho ngách (C7, DL1); không ghi thông tin tài khoản vào repo; ngày tạo ghi lại làm biến gây nhiễu (KPI-1, Validation-Strategy §3).
+- [x] 2. Owner chọn tên kênh và cách dùng tài khoản (tài khoản riêng cho ngách hay chung), ghi thành decision record (C7, Validation-Strategy §3). Xong: D-024.
+- [ ] 3. Owner tạo tài khoản YouTube, TikTok, Facebook cho ngách (C7, DL1); không ghi thông tin tài khoản vào repo; ngày tạo ghi lại làm biến gây nhiễu (KPI-1, Validation-Strategy §3). Xong theo lời owner: tạo ngày 2026-11-05 (D-024).
 - [ ] 4. Kênh YouTube đặt theo [Discover thông số](../../../../Docs/Niches/AMN-8_Museum-Object-Stories/Research/YouTube-Channel-Settings.md) (C8, C5 d, C7); owner gửi ảnh chụp để trợ lý kiểm.
 
 ## 5. Output

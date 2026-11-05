@@ -3,7 +3,7 @@
 | Field | Value |
 | :--- | :--- |
 | Version | 0.1 (2026-11-04) |
-| Status | Đề xuất kèm bản nháp; chờ owner chọn (C7: hình công khai của kênh, tư liệu bên thứ ba) |
+| Status | **Owner chọn ảnh đại diện `avatar-B-bear-wide.jpg`** ([D-024](../../../Decisions/D-024_amn8-channel-name-and-avatar.md), 2026-11-05); ảnh bìa: mặc định bản nháp, chờ owner báo |
 | Task | [EPIC-006H](../../../../Tasks/epics/EPIC-006_derisk-museum-object-stories/completed/EPIC-006H_channel-art-discover.md) |
 | Tên kênh | Theo [Discover tên kênh](Channel-Name.md); bản nháp dùng đề xuất **Objects of Asia**, chưa chốt |
 | Next step | Owner chọn ảnh đại diện và ảnh bìa; trợ lý ghi decision record; owner tải lên khi tạo tài khoản (EPIC-006C) |

@@ -60,6 +60,6 @@ Dòng đầu đổi thành `**Status:** Published` khi video đã đăng (trang 
 | Biến | Giá trị |
 | :--- | :--- |
 | Ngày và giờ đăng (giờ Việt Nam), từng nền tảng | |
-| Tuổi tài khoản lúc đăng | |
+| Tuổi tài khoản lúc đăng | Tài khoản tạo ngày 2026-11-05 (theo owner, D-024); tính số ngày khi đăng |
 | Thứ tự trong loạt | 01 |
 | Có lời kêu gọi follow không | Không (PB-16) |
