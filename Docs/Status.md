@@ -8,12 +8,11 @@ Nguồn: [Docs/README.md §1a](README.md#1a-waiting-for-the-owner).
 | Việc | Phương án | Khuyến nghị | Hỏi ngày |
 | :--- | :--- | :--- | :--- |
 | Ảnh chụp thông số kênh YouTube, để kiểm theo [Discover thông số](Niches/AMN-8_Museum-Object-Stories/Research/YouTube-Channel-Settings.md) (EPIC-006C tiêu chí 4) | Gửi ảnh chụp; hoặc bỏ qua bước kiểm | Gửi ảnh chụp: thiết lập sai (ví dụ "made for kids") khó sửa sau khi đăng | 2026-11-05 |
-| Thử 5 giọng và chọn giọng cho video thử 01 ([S-2 §3a](Niches/AMN-8_Museum-Object-Stories/Videos/dong-duong-planetary-deity-2026/S2_facts-and-script.md)) | Adam, Frederick Surrey, Wyman, Sarah, Nichalia Schwartz | Owner nghe rồi chọn; trợ lý ghi decision record | 2026-11-05 |
 
 ## 2. Khoảng cách tới video thử đầu tiên
 Chưa có video thử nào được đăng.
 - Epic De-risk trên bảng: [EPIC-006](../Tasks/epics/EPIC-006_derisk-museum-object-stories/README.md) (🟡 In progress (A xong))
-- Việc chờ owner: 2 (§1).
+- Việc chờ owner: 1 (§1).
 
 ## 3. Ngách
 Nguồn: [Sổ ngách](Niches/README.md).

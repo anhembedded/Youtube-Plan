@@ -16,7 +16,6 @@ Trang theo dõi cho owner (tự sinh từ các sổ): [Docs/Status.md](Status.md
 | Việc | Phương án | Khuyến nghị | Hỏi ngày |
 | :--- | :--- | :--- | :--- |
 | Ảnh chụp thông số kênh YouTube, để kiểm theo [Discover thông số](Niches/AMN-8_Museum-Object-Stories/Research/YouTube-Channel-Settings.md) (EPIC-006C tiêu chí 4) | Gửi ảnh chụp; hoặc bỏ qua bước kiểm | Gửi ảnh chụp: thiết lập sai (ví dụ "made for kids") khó sửa sau khi đăng | 2026-11-05 |
-| Thử 5 giọng và chọn giọng cho video thử 01 ([S-2 §3a](Niches/AMN-8_Museum-Object-Stories/Videos/dong-duong-planetary-deity-2026/S2_facts-and-script.md)) | Adam, Frederick Surrey, Wyman, Sarah, Nichalia Schwartz | Owner nghe rồi chọn; trợ lý ghi decision record | 2026-11-05 |
 
 Đã trả lời ngày 2026-11-04: PRO-002 điểm 4, Q-016, đường kiếm tiền (giữ tới Plan), AMN-5 và AMN-7 ([D-016](Decisions/D-016_owner-queue-follow-recommendations.md)).
 
@@ -106,6 +105,7 @@ Trang theo dõi cho owner (tự sinh từ các sổ): [Docs/Status.md](Status.md
 | 2026-11-04 | Phần mềm dựng: Adobe Premiere Pro ([D-019](Decisions/D-019_editing-software-premiere-pro.md)) | The owner | *"Dựng bằng adobe-premiere-pro, tui có sẵn"* (chat, 2026-11-04) |
 | 2026-11-04 | Dùng ảnh di tích Đồng Dương trong sách Parmentier 1918 ([D-020](Decisions/D-020_use-public-domain-parmentier-1918-photos.md)) | The owner | *"ok. cập nhận lại Kịch bản: lời và hình nhé"* (chat, 2026-11-04) |
 | 2026-11-04 | Thuê người dựng 100.000 đồng cho video tới 3 phút ([D-021](Decisions/D-021_outsource-video-editing.md)); khoản chi do owner quyết | The owner | *"phần edit tui quyết định thuê người làm tui, 3 phút 100k vnd"* (chat, 2026-11-04) |
+| 2026-11-05 | Giọng loạt thử AMN-8: Nichalia Schwartz, Eleven v4 ([D-025](Decisions/D-025_amn8-pilot-voice-nichalia-schwartz.md)) | The owner | *"Nichalia Schwartz, Eleven v4"* (chat, 2026-11-05) |
 | 2026-11-05 | Tên kênh AMN-8 "Objects of Asia", ảnh đại diện tượng gấu bản khung rộng; tài khoản đã tạo ([D-024](Decisions/D-024_amn8-channel-name-and-avatar.md)) | The owner | *"đúng Objects of Asia, avatar bản wide"* (chat, 2026-11-05) |
 | 2026-11-05 | Lưu đoạn tài nguyên video nhỏ (dưới 5 MB, kênh tự làm) trong repo; sửa `CLAUDE.md` ([D-023](Decisions/D-023_store-asset-clips-in-repo.md)) | The owner | *"bạn ko gửi video vào commit dc hẻ"* (chat, 2026-11-05) |
 | 2026-11-05 | Bản đồ video thử 01 vẽ từ dữ liệu miền công cộng Natural Earth; trợ lý làm sẵn hình và đoạn chuyển động bản đồ ([D-022](Decisions/D-022_map-from-natural-earth.md)) | The owner | *"duyệt A. bạn có gen cái video cho phần đó dc ko"* (chat, 2026-11-05) |
@@ -138,6 +138,7 @@ Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nh�
 | D-022 | Bản đồ video thử 01 từ dữ liệu miền công cộng Natural Earth; trợ lý làm sẵn hình và đoạn chuyển động — [chi tiết](Decisions/D-022_map-from-natural-earth.md) | Gate 3, C1, C7, R-19, R-14 | Accepted | 2026-11-05 |
 | D-023 | Lưu đoạn tài nguyên video nhỏ kênh tự làm (dưới 5 MB) trong repo — [chi tiết](Decisions/D-023_store-asset-clips-in-repo.md) | C1, D-022 | Accepted | 2026-11-05 |
 | D-024 | Tên kênh AMN-8 "Objects of Asia", ảnh đại diện tượng gấu bản khung rộng — [chi tiết](Decisions/D-024_amn8-channel-name-and-avatar.md) | C7, DL1, KPI-1, R-15 | Accepted | 2026-11-05 |
+| D-025 | Giọng loạt thử AMN-8: Nichalia Schwartz, model Eleven v4 — [chi tiết](Decisions/D-025_amn8-pilot-voice-nichalia-schwartz.md) | PB-8, PB-17, KPI-1, C2, D-006 | Accepted | 2026-11-05 |
 | D-020 | Dùng ảnh di tích Đồng Dương trong sách Parmentier 1918 (miền công cộng) cho video thử của AMN-8 — [chi tiết](Decisions/D-020_use-public-domain-parmentier-1918-photos.md) | Gate 3, C1, C7 | Accepted | 2026-11-04 |
 
 ## 5. Open-question register
@@ -368,6 +369,8 @@ Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. R
 | SRC-180 | OpenStreetMap Nominatim, tìm "Phật viện Đồng Dương" — https://nominatim.openstreetmap.org/ : tọa độ 15,6753° B, 108,2944° Đ (di tích, nút 11784634072); dữ liệu © OpenStreetMap contributors, ODbL | Cơ sở dữ liệu cộng đồng | Kiểm tra 2026-11-05; [bản lưu](Evidence/SRC-180.txt) |
 | SRC-181 | Owner trong chat: *"A, B xong,, bạn ko gửi video vào commit dc hẻ"* | The owner | 2026-11-05 |
 | SRC-182 | Owner trong chat: *"đúng Objects of Asia, avatar bản wide"* | The owner | 2026-11-05 |
+| SRC-183 | Owner trong chat: *"bận phải đổi tên các assert luôn chứ,. giọng trên ElevenLabs tui chọn rùi, ok đó"* | The owner | 2026-11-05 |
+| SRC-184 | Owner trong chat: *"Nichalia Schwartz, Eleven v4"* | The owner | 2026-11-05 |
 | SRC-74 | Podcastor, "How to Start a True Crime YouTube Channel" — https://podcastor.ai/blog/how-to-start-a-true-crime-youtube-channel | Hướng dẫn của công ty bán công cụ (Assumption) | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-74.txt); nguồn an toàn hơn và cảnh báo AP, Reuters |
 
 ## 8. Case studies (Hồ sơ tình huống thực chiến)

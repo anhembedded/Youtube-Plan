@@ -31,13 +31,15 @@ Dòng đầu đổi thành `**Status:** Published` khi video đã đăng (trang 
 | **Tổng** | | | | |
 
 ## 1a. Thử giọng (S-2 §3a)
+Owner nghe năm giọng và chọn Nichalia Schwartz (2026-11-05, D-025); điểm từng giọng không ghi.
+
 | Giọng | Đọc đúng tên riêng | Tôn trọng, không kịch hóa | Rõ trên loa điện thoại | Owner thích (1–5) |
 | :--- | :--- | :--- | :--- | :--- |
 | Adam | | | | |
 | Frederick Surrey | | | | |
 | Wyman | | | | |
 | Sarah | | | | |
-| Nichalia Schwartz | | | | |
+| Nichalia Schwartz | Kiểm trên file toàn bài | Kiểm trên file toàn bài (SC-5, SC-7) | Kiểm trên file toàn bài | **Owner chọn** (D-025), không ghi điểm |
 
 ## 2. Giọng và chi phí (PB-4, PB-14, C2)
 | Mục | Giá trị |

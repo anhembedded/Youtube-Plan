@@ -96,6 +96,8 @@ Giới hạn về hình: video dựa trên một ảnh hiện vật, hai ảnh d
 Owner nghe từng tên sau khi tạo; tên nào sai thì chỉ tạo lại câu đó (D-006, TR-11).
 
 ## 3a. Thử giọng trước khi tạo cả bài
+**Kết quả: owner chọn Nichalia Schwartz, model Eleven v4 ([D-025](../../../../Decisions/D-025_amn8-pilot-voice-nichalia-schwartz.md), 2026-11-05).** Phần dưới giữ lại làm hồ sơ của lần thử.
+
 Giọng Adam được chọn cho ngách cũ (D-006, video tài liệu thảm họa). Ảnh chụp thư viện giọng của owner (2026-11-04, SRC-170) cho thấy Adam không nằm trong nhóm "Best Voices for v4" mà công cụ gợi ý cho model đang dùng. Video này cần giọng kể bảo tàng: điềm tĩnh, ấm, rõ trên loa điện thoại. Nên thử bốn giọng trên cùng một đoạn ngắn rồi mới tạo cả bài.
 
 | Giọng (tên trong thư viện) | Vì sao thử |
@@ -112,7 +114,7 @@ Giọng Adam được chọn cho ngách cũ (D-006, video tài liệu thảm h�
 - **Kiểm ở thư viện:** chỉ dùng giọng có sẵn trong thư viện, không dùng giọng nhái người nổi tiếng (TikTok chỉ miễn khai báo cho giọng TTS chung, SRC-120). Con số "2y" cạnh mỗi giọng có thể là thời hạn báo trước khi giọng bị gỡ khỏi thư viện; chưa kiểm, owner rê chuột lên biểu tượng để xem.
 
 ## 4. Đầu vào cho công cụ giọng AI
-- **Công cụ:** ElevenLabs gói Starter, model Eleven v4, giọng chọn sau khi thử ở §3a, mặc định Adam ([D-006](../../../../Decisions/D-006_use-elevenlabs-starter-for-pilot.md)); 1 ký tự trừ 1 credit, kể cả thẻ (đo ở D-006).
+- **Công cụ:** ElevenLabs gói Starter, model Eleven v4, giọng **Nichalia Schwartz** ([D-025](../../../../Decisions/D-025_amn8-pilot-voice-nichalia-schwartz.md)), thay mặc định Adam của [D-006](../../../../Decisions/D-006_use-elevenlabs-starter-for-pilot.md); 1 ký tự trừ 1 credit, kể cả thẻ (đo ở D-006).
 - **Văn bản để dán** (khoảng 1.690 ký tự, kể cả thẻ và IPA; vừa giới hạn 10.000 ký tự một lần tạo, D-006). Mỗi đoạn một SC; chữ trùng §2, chỉ thêm thẻ và thay tên riêng bằng IPA (§3):
 
 ```text
@@ -178,7 +180,7 @@ Mỗi tài nguyên có một ID VA-n cố định; không đánh số lại, tà
 | VA-10 | Ảnh tĩnh của VA-08: `images/VA-10_paris-cleveland-still.jpg` | Như VA-08 | Của kênh | 2026-11-05 |
 | VA-11 | Ảnh tĩnh của VA-08, chưa có đường kẻ: `images/VA-11_paris-cleveland-noline-still.jpg` | Như VA-08 | Của kênh | 2026-11-05 |
 | VA-12 | Font Be Vietnam Pro (Bold, Regular) | Google Fonts | SIL OFL 1.1 (SRC-154); owner duyệt (D-018) | 2026-11-04 |
-| VA-13 | File giọng đọc toàn bài, khi có lưu thành `VA-13_voice.mp3` trong `clips/` (chưa có: tạo sau khi thử giọng, §3a, §4) | ElevenLabs Starter, giọng chọn sau khi thử | Điều khoản gói (SRC-27, D-006) | 2026-11-02 |
+| VA-13 | File giọng đọc toàn bài, khi có lưu thành `VA-13_voice.mp3` trong `clips/` (chưa có: tạo từ §4) | ElevenLabs Starter, giọng Nichalia Schwartz, Eleven v4 (D-025) | Điều khoản gói (SRC-27, D-006) | 2026-11-02 |
 | VA-14 | Câu trích 1935 "an uncultivated and slightly barbarous mind" (chữ trên màn hình) | Bài của Howard Hollis (SRC-150) | Trích ngắn để bình luận; không dùng ảnh trang bản tin | 2026-11-04 |
 
 Giấy phép ảnh Parmentier (VA-02 đến VA-05): sách *Inventaire descriptif des monuments čams de l'Annam*, tome II, Paris, 1918 (SRC-172), bản scan của Thư viện Đại học Michigan trên archive.org. Ở Mỹ, tác phẩm xuất bản ngoài nước Mỹ trước 1931 hết hạn bảo hộ (SRC-173). Ở Việt Nam, tác phẩm nhiếp ảnh được bảo hộ có thời hạn tính từ lần công bố đầu (50 năm trong luật 2005, sửa đổi năm 2009; SRC-174), nên ảnh in năm 1918 đã hết hạn. Quyền nhân thân (ghi tên tác giả, không xuyên tạc) là vô thời hạn (SRC-174): luôn ghi "Photo: H. Parmentier, 1918" và không chỉnh sửa làm sai hình.
