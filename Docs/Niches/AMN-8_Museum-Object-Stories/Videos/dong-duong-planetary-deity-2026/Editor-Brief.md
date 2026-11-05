@@ -40,7 +40,8 @@ Lời đọc đã có sẵn trong file giọng; người dựng khớp hình the
 <!-- END SHOTS -->
 
 ## 4. Thông số
-- Khung dọc 1080×1920, e.g. 30 khung hình mỗi giây; xuất MP4 (H.264, âm thanh AAC). Tên file: `amn8-01-dong-duong-planetary-deity-v1.mp4` (bản sửa: `-v2`, `-v3`).
+- **Video dọc 9:16: rộng 1080 px, cao 1920 px** (trong phần mềm dựng: Width 1080, Height 1920; không phải 1920×1080 ngang), e.g. 30 khung hình mỗi giây; xuất MP4 (H.264, âm thanh AAC). Tên file: `amn8-01-dong-duong-planetary-deity-v1.mp4` (bản sửa: `-v2`, `-v3`).
+- Ảnh ngang (`parmentier-1918-fig2-dong-duong-enclosure-walls.jpg`, 1510×930): đặt ngang hết bề rộng khung trên nền tối, lia chậm từ trái sang phải; không kéo giãn, không cắt mất tường bao. Ảnh tượng và Fig. 167 là ảnh dọc, phủ kín khung được.
 - Phụ đề tiếng Anh gắn cứng suốt video, tối đa hai dòng, chữ trắng có bóng mờ, e.g. cỡ 54 px, khoảng y 1100–1260.
 - Chữ tiêu đề từng cảnh (như "WHO IS HE?"): e.g. 90 px, Bold, nửa trên khung (khoảng y 300–500).
 - Vùng an toàn: giữ chữ và mặt tượng ngoài e.g. 240 px trên, 660 px dưới, 120 px mỗi bên (giao diện TikTok và Reels che các phần này).
@@ -72,7 +73,7 @@ Khi owner trả tiền, quyền với video đã dựng thuộc về owner. Ngư
 | 6 | Không nhạc, hiệu ứng, ảnh kho, ảnh AI, logo, watermark | PB-7, PB-10, PB-12 |
 | 7 | Bản đồ không vẽ đường biên quốc gia | S-2 §7 |
 | 8 | Chữ và mặt tượng không bị giao diện che khi xem trước trong ứng dụng TikTok và YouTube | PB-19 |
-| 9 | File 1080×1920, MP4, đúng tên; có file dự án | PB-10 |
+| 9 | File dọc (rộng 1080, cao 1920), MP4, đúng tên; có file dự án | PB-10 |
 | 10 | Người dựng xác nhận không thêm tài nguyên ngoài §2 | PB-18, R-19 |
 
 Đạt cả 10 mục thì trả tiền. Mục nào không đạt thì ghi lại và gửi người dựng sửa trong số lần sửa đã thỏa thuận.

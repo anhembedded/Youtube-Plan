@@ -27,7 +27,7 @@ description: The format of the hand-off package for an outsourced video editor (
 <!-- END SHOTS -->
 
 ## 4. Thông số
-{Frame, frame rate, codec, file name, subtitles, font sizes, safe zone, loudness, colours.}
+{Frame stated as orientation plus width × height (e.g. vertical 9:16, width 1080, height 1920), how to place any image whose orientation differs from the frame, frame rate, codec, file name, subtitles, font sizes, safe zone, loudness, colours.}
 
 ## 5. Không được làm
 {Only the assets of section 2; no music, stock, templates, AI images, logos, watermarks, transitions with brand marks; no posting or reusing the video.}
