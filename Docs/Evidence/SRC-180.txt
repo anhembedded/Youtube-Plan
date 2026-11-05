@@ -1,0 +1,3 @@
+SRC-180: OpenStreetMap Nominatim search "Phật viện Đồng Dương", https://nominatim.openstreetmap.org/search?q=Phật viện Đồng Dương&format=json , fetched 2026-11-05 (raw JSON). Data © OpenStreetMap contributors, ODbL 1.0. Used: one coordinate (15.6753292 N, 108.2943955 E), node 11784634072.
+
+[{"place_id":256424970,"licence":"Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright","osm_type":"node","osm_id":11784634072,"lat":"15.6753292","lon":"108.2943955","class":"historic","type":"ruins","place_rank":30,"importance":2.905088883797997e-05,"addresstype":"historic","name":"Phật viện Đồng Dương","display_name":"Phật viện Đồng Dương, Quốc lộ 14E, Xã Đồng Dương, Thành phố Đà Nẵng, Việt Nam","boundingbox":["15.6752792","15.6753792","108.2943455","108.2944455"]}]

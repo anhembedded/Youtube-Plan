@@ -32,7 +32,7 @@ Trạng thái: Met, Partly, Not yet, Waiting.
 | PB-3 | Câu mở trong khoảng 2 giây đầu đặt một câu hỏi về vật, và video trả lời đúng câu đó | CR-43, KPI-1, DS-6 (PSY-4) | Đọc câu mở, rồi câu trả lời | Met: "Who is he?" ở giây đầu; trả lời theo bản ghi hiện nay (một thần tinh tú) ở SC-3; hành tinh nào thì nói thẳng là bản ghi không nói |
 | PB-4 | Dài trên 60 và dưới 180 giây; có một chỗ ngoặt ở giữa | KPI-2, C5 e | Đếm chữ (ước tính), rồi đo file giọng ở S-3 | Partly: ước tính 100–115 giây |
 | PB-5 | Có một bài học người xem áp dụng được ngoài video | O4, AC5 | Mục trong checklist | Met: owner duyệt kịch bản, gồm bài học SC-8 (D-018) |
-| PB-6 | Hình có chuyển động: phóng vào chi tiết, bản đồ tự vẽ, chữ trên màn hình; không trình chiếu ảnh tĩnh | R-14, C5 b | Bảng lời và hình S-2 §2 | Partly: mới có danh sách hình; kết luận khi có bản dựng S-3; rủi ro một ảnh ghi ở S-2 §2 |
+| PB-6 | Hình có chuyển động: phóng vào chi tiết, bản đồ làm sẵn có chuyển động (D-022), chữ trên màn hình; không trình chiếu ảnh tĩnh | R-14, C5 b | Bảng lời và hình S-2 §2 | Partly: mới có danh sách hình; kết luận khi có bản dựng S-3; rủi ro một ảnh ghi ở S-2 §2 |
 | PB-7 | Không có hình AI trông như ảnh chụp thật; câu trả lời khai báo AI theo Q-009 | C5 d, C5 e, R-6 | Kiểm từng hình; Q-009 | Met: không hình AI; khai báo theo Q-009 (D-018), S-2 §8 |
 | PB-8 | Nói thật về việc hiện vật rời Việt Nam (không có ghi chép), không suy diễn là phạm pháp; giọng tôn trọng với tượng tôn giáo | R-15, DS-7 | Đọc lại đoạn nguồn gốc | Met: SC-6 chỉ nói điều bản ghi nói; qua kiểm lần 3; owner duyệt (D-018) |
 | PB-9 | Ghi dạng chuyện của video để video sau đổi dạng | R-16 | Một dòng ở S-2 At a glance | Met: "hai cách đọc một hiện vật" |
@@ -44,7 +44,7 @@ Trạng thái: Met, Partly, Not yet, Waiting.
 | PB-15 | Tự kiểm theo C5 b, c trước khi owner xem; trượt hai bản thì báo owner | R-17, C5 c | S-2 §9, §10 | Partly: kiểm độc lập 5 lần; lần 1, 2, 4 chưa đạt vì nguồn gốc, câu kết và bản đồ (PB-8, PB-19), không lần nào vì C5 b; lần 3 và 5 đạt. Stop rule (hai lần trượt C5 b) chưa chạm; vẫn báo owner số lần trượt |
 | PB-16 | Không lời kêu gọi follow ở video này, để KPI-3 đọc sạch (chỉ đổi một biến) | KPI-3, A12, R-12 | Đọc kịch bản | Met |
 | PB-17 | Giọng AI đọc đúng tên riêng (Đồng Dương, Champa, Cham, Indravarman); chỉ dùng thẻ giọng đã chấp nhận | R-8, R-15, KPI-2 | S-2 §3, §4; owner nghe từng tên ở S-3; công cụ kiểm thẻ | Partly: IPA và thẻ có; chờ nghe |
-| PB-18 | Mọi tài nguyên (ảnh, bản đồ, font, giọng, trích dẫn, nhạc) có một dòng nguồn và giấy phép | C1, C7, DS-1 | S-2 §7 | Met: owner duyệt font (D-018); sổ quyền S-2 §7 |
+| PB-18 | Mọi tài nguyên (ảnh, bản đồ, font, giọng, trích dẫn, nhạc) có một dòng nguồn và giấy phép | C1, C7, DS-1 | S-2 §7 | Met: owner duyệt font (D-018), bản đồ Natural Earth (D-022); sổ quyền S-2 §7 |
 | PB-19 | Chữ và mặt tượng nằm trong vùng an toàn của giao diện từng nền tảng; phụ đề đọc được | KPI-1, KPI-2, C5 e, C5 f | S-2 §5; owner xem trước trong ứng dụng | Not yet: kiểm ở S-3 |
 | PB-20 | Khâu dựng thuê ngoài theo một gói giao việc bằng văn bản; người dựng chỉ dùng tài nguyên trong gói; nghiệm thu đủ 10 mục trước khi trả tiền | R-19, C1, C7, AC3 (D-021) | [Editor-Brief](Editor-Brief.md) §8 | Not yet: chờ file giọng |
 
