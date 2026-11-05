@@ -7,7 +7,7 @@ column stays in the script), between the markers
 <!-- BEGIN SHOTS --> and <!-- END SHOTS --> of the brief.
 It also checks the asset IDs (VA-n, D-023 era): every VA cited in the script's
 section 2 is a row of the script's asset register (its section 7), every file
-named in the register exists, and the brief's section 2 lists exactly the
+named in the register exists and its name starts with the ID (VA-01_...), and the brief's section 2 lists exactly the
 register's IDs.
 Usage: editor_brief.py          rewrite every brief
        editor_brief.py --check  exit 1 if a brief is stale or asset IDs disagree (used by check_docs.py)
@@ -66,6 +66,8 @@ def asset_problems(brief_path):
             for path in re.findall(r"`((?:images|clips)/[^`]+)`", line):
                 if not os.path.exists(os.path.join(folder, path)):
                     problems.append(name + ": " + i + " file missing: " + path)
+                elif not os.path.basename(path).startswith(i + "_"):
+                    problems.append(name + ": " + i + " file name must start with " + i + "_: " + path)
         for line in section(text, 2).splitlines():
             m = re.match(r"\|\s*(SC-\d+)", line)
             if not m:

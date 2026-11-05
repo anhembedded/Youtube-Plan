@@ -13,26 +13,26 @@ Cách gửi: owner gửi người dựng file này (xuất PDF hoặc gửi nguy
 Dựng một video dọc khoảng 100–117 giây, tiếng Anh, kể về một bức tượng Chăm thế kỷ 9 (tượng thần tinh tú từ Phật viện Đồng Dương, nay ở bảo tàng Cleveland, Mỹ). Video đăng lên YouTube Shorts, TikTok và Facebook Reels. Giọng điềm tĩnh, tôn trọng, kiểu phim tài liệu bảo tàng; không giật gân, không hiệu ứng ồn ào. Hình là ảnh tĩnh, làm sống bằng phóng to, lia chậm, chia đôi màn hình và chữ.
 
 ## 2. Giao cho người dựng
-Mỗi tài nguyên có một mã VA-n. Bảng cảnh (§3) gọi tài nguyên bằng mã này: thấy "VA-2" thì dùng file VA-2 ở bảng dưới.
+Mỗi tài nguyên có một mã VA-n. Bảng cảnh (§3) gọi tài nguyên bằng mã này: thấy "VA-02" thì dùng file VA-02 ở bảng dưới.
 
 | Mã | File | Là gì | Giấy phép, ghi nguồn |
 | :--- | :--- | :--- | :--- |
-| VA-1 | `images/1935.147_print.jpg` | Ảnh tượng, dùng cho phần lớn video | CC0 (The Cleveland Museum of Art); không cần ghi trên hình |
-| VA-2 | `images/parmentier-1918-fig167-dong-duong-I-central-tower.jpg` | Ảnh tháp chính năm 1918 (ảnh dọc), SC-5 câu 1 | Miền công cộng; **bắt buộc** ghi dòng nhỏ "Photo: H. Parmentier, 1918" ở góc dưới khi ảnh hiện |
-| VA-3 | `images/parmentier-1918-fig2-dong-duong-enclosure-walls.jpg` | Ảnh tường bao năm 1918 (ảnh ngang, xem §4), SC-5 câu 2 | Như VA-2 |
-| VA-4 | `images/parmentier-1918-fig6-dong-duong-III.jpg` | Dự phòng, chỉ dùng khi owner đồng ý | Như VA-2 |
-| VA-5 | `images/parmentier-1918-fig139-dong-duong-I-foliage-head.jpg` | Dự phòng, chỉ dùng khi owner đồng ý | Như VA-2 |
-| VA-6 | `clips/amn8-01-sc5c-map-coast.mp4` | Đoạn bản đồ 10 giây, SC-5 câu 3 | Kênh làm từ dữ liệu miền công cộng (D-022); không cần ghi nguồn |
-| VA-7 | `clips/amn8-01-sc7c-map-dong-duong.mp4` | Đoạn bản đồ 7 giây, SC-7 câu 3 | Như VA-6 |
-| VA-8 | `clips/amn8-01-sc6-paris-cleveland.mp4` | Đoạn đường Paris → Cleveland 8 giây, SC-6 | Kênh tự làm |
-| VA-9 | `images/map-central-vietnam-coast.jpg` | Ảnh tĩnh của VA-6, dùng nếu cần làm lại chuyển động | Như VA-6 |
-| VA-10 | `images/map-paris-cleveland.jpg` | Ảnh tĩnh của VA-8 | Kênh tự làm |
-| VA-11 | `images/map-paris-cleveland-noline.jpg` | Ảnh tĩnh của VA-8, chưa có đường kẻ | Kênh tự làm |
+| VA-01 | `images/VA-01_statue-1935.147-print.jpg` | Ảnh tượng, dùng cho phần lớn video | CC0 (The Cleveland Museum of Art); không cần ghi trên hình |
+| VA-02 | `images/VA-02_parmentier-1918-fig167-dong-duong-I-central-tower.jpg` | Ảnh tháp chính năm 1918 (ảnh dọc), SC-5 câu 1 | Miền công cộng; **bắt buộc** ghi dòng nhỏ "Photo: H. Parmentier, 1918" ở góc dưới khi ảnh hiện |
+| VA-03 | `images/VA-03_parmentier-1918-fig2-dong-duong-enclosure-walls.jpg` | Ảnh tường bao năm 1918 (ảnh ngang, xem §4), SC-5 câu 2 | Như VA-02 |
+| VA-04 | `images/VA-04_parmentier-1918-fig6-dong-duong-III.jpg` | Dự phòng, chỉ dùng khi owner đồng ý | Như VA-02 |
+| VA-05 | `images/VA-05_parmentier-1918-fig139-dong-duong-I-foliage-head.jpg` | Dự phòng, chỉ dùng khi owner đồng ý | Như VA-02 |
+| VA-06 | `clips/VA-06_map-coast.mp4` | Đoạn bản đồ 10 giây, SC-5 câu 3 | Kênh làm từ dữ liệu miền công cộng (D-022); không cần ghi nguồn |
+| VA-07 | `clips/VA-07_map-dong-duong.mp4` | Đoạn bản đồ 7 giây, SC-7 câu 3 | Như VA-06 |
+| VA-08 | `clips/VA-08_paris-cleveland.mp4` | Đoạn đường Paris → Cleveland 8 giây, SC-6 | Kênh tự làm |
+| VA-09 | `images/VA-09_map-coast-still.jpg` | Ảnh tĩnh của VA-06, dùng nếu cần làm lại chuyển động | Như VA-06 |
+| VA-10 | `images/VA-10_paris-cleveland-still.jpg` | Ảnh tĩnh của VA-08 | Kênh tự làm |
+| VA-11 | `images/VA-11_paris-cleveland-noline-still.jpg` | Ảnh tĩnh của VA-08, chưa có đường kẻ | Kênh tự làm |
 | VA-12 | Font Be Vietnam Pro (Bold, Regular), tải miễn phí ở Google Fonts | Chữ trên màn hình và phụ đề | SIL Open Font License |
 | VA-13 | File giọng (MP3 hoặc WAV, owner gửi khi tạo xong) | Lời đọc toàn bài, theo thứ tự SC-1 đến SC-9 | Giọng AI của dự án (ElevenLabs) |
 | VA-14 | Chữ câu trích, có trong bảng cảnh SC-7 | Câu trích năm 1935, hiện kèm "HOWARD HOLLIS, 1935" | Trích ngắn; gõ đúng từng chữ |
 
-Các đoạn bản đồ (VA-6 đến VA-8) là video dọc 1080×1920, 30 khung hình mỗi giây, chưa có chữ tiêu đề cảnh: người dựng thêm chữ theo bảng cảnh. Đoạn dài hơn lời, cắt bớt cho khớp file giọng. Không dùng bản đồ nào khác, không vẽ thêm đường biên quốc gia.
+Các đoạn bản đồ (VA-06 đến VA-08) là video dọc 1080×1920, 30 khung hình mỗi giây, chưa có chữ tiêu đề cảnh: người dựng thêm chữ theo bảng cảnh. Đoạn dài hơn lời, cắt bớt cho khớp file giọng. Không dùng bản đồ nào khác, không vẽ thêm đường biên quốc gia.
 
 ## 3. Bảng cảnh
 Lời đọc đã có sẵn trong file giọng; người dựng khớp hình theo từng câu (a, b, c). Giây là ước tính, chỉnh theo file giọng thật.
@@ -41,20 +41,20 @@ Lời đọc đã có sẵn trong file giọng; người dựng khớp hình the
 <!-- BEGIN SHOTS -->
 | Cảnh | Giây (ước tính) | Lời đọc (tiếng Anh, từ file giọng) | Hình và chữ trên màn hình |
 | :--- | :--- | :--- | :--- |
-| SC-1 Câu mở | 0–10 | Who is he? In 1935, a museum in Ohio bought him. Writing in its bulletin that year, Howard Hollis called him the god Shiva. | a) VA-1 toàn thân, chữ "WHO IS HE?"; phóng chậm vào mặt. b) Chữ "1935: SHIVA" |
-| SC-2 Hai cách đọc | 10–15 | Today, the same museum's record says he is someone else. Same stone. Two readings. | Màn chia đôi cùng ảnh VA-1: trái "1935", phải "TODAY"; cắt nhanh |
-| SC-3 Con dao | 15–30 | 1935 saw a god holding the usual knife. Today's record reads that short dagger, the moustache and the furrowed brow as signs of a fierce protector: one of nine planets guarding a Buddhist temple from misfortune. | a) VA-1 cận con dao (tay trái của tượng, bên phải ảnh), chữ "1935: A GOD'S KNIFE" / "TODAY: A PROTECTOR'S DAGGER". b) Lia lên ria và lông mày. c) Toàn thân, chữ "ONE OF NINE PLANETS" |
-| SC-4 Mặt ở bệ | 30–44 | On his throne, 1935 saw "the head of a fantastic monster." Today's record calls the face in front of his pedestal a face of glory, spitting out jewels: plenty, for everyone who came to pray. | VA-1 cận tấm phù điêu ở giữa bệ; chữ "1935: A FANTASTIC MONSTER", rồi "TODAY: FACE OF GLORY"; phóng chậm vào miệng |
-| SC-5 Đồng Dương | 44–64 | That temple was Đồng Dương, in central Vietnam, founded in 875 under a king of Champa, Indravarman the Second. Archaeologists excavated the site in 1901 and 1902. After more than a thousand years of weather and war, what's left is mostly foundations, part of one tower wall, and its sculptures. | a) Câu 1: VA-2 (Fig. 167, tháp chính Đồng Dương I), lia chậm từ chân lên đỉnh; chữ "ĐỒNG DƯƠNG · 875". b) Câu 2: VA-3 (Fig. 2, tường bao), chữ "EXCAVATED 1901–1902". Trên cả hai ảnh, góc dưới: "Photo: H. Parmentier, 1918". c) Câu 3: VA-6 (dự phòng: ảnh tĩnh VA-9): bờ biển miền Trung, không đường biên quốc gia, chấm Đà Nẵng và Đồng Dương hiện dần, phóng chậm; chữ "TODAY: FOUNDATIONS, ONE WALL". Không đặt ảnh 1918 dưới câu 3: ảnh chụp lúc tháp còn đứng, sẽ trái với lời |
-| SC-6 Nguồn gốc | 64–70 | The museum's record names no owner before a Paris dealer, Paul Mallon, who sold him in 1935. | VA-8 (dự phòng: ảnh tĩnh VA-10, VA-11): đường kẻ Paris → Cleveland chạy trên nền tối, chữ "1935: PAUL MALLON, PARIS → CLEVELAND"; không vẽ đoạn từ Việt Nam |
-| SC-7 Câu trích 1935 | 70–88 | Hollis wrote that his features fit "an uncultivated and slightly barbarous mind." He meant the Cham people who carved him. That tells us about 1935, not about the Cham. Today, a Cham clan's ancestral hall in Đồng Dương keeps the temple's founding inscription. | a) VA-1 mặt tượng mờ phía sau; câu trích VA-14 hiện bằng chữ kèm "HOWARD HOLLIS, 1935". b) Câu trích gạch dần. c) VA-7: cùng khung bản đồ ở cuối SC-5, chấm Đồng Dương nhấp nháy, chữ "A CHAM CLAN TODAY" |
-| SC-8 Bài học | 88–104 | So here's the lesson. What a museum writes about an object is not the object. It's someone's reading of it, written in a certain year, with that year's blind spots. When you read one, ask: who wrote it, and when? | Khung một tấm nhãn trống đặt cạnh VA-1; chữ "WHO WROTE IT?" rồi "WHEN?" hiện từng dòng |
-| SC-9 Kết | 104–109 | And which of the nine planets is he? Even the museum's record doesn't say. | VA-1 mặt tượng, lùi chậm ra toàn thân; chín chấm nhỏ, một chấm có dấu "?"; chữ "WHICH PLANET?" |
+| SC-1 Câu mở | 0–10 | Who is he? In 1935, a museum in Ohio bought him. Writing in its bulletin that year, Howard Hollis called him the god Shiva. | a) VA-01 toàn thân, chữ "WHO IS HE?"; phóng chậm vào mặt. b) Chữ "1935: SHIVA" |
+| SC-2 Hai cách đọc | 10–15 | Today, the same museum's record says he is someone else. Same stone. Two readings. | Màn chia đôi cùng ảnh VA-01: trái "1935", phải "TODAY"; cắt nhanh |
+| SC-3 Con dao | 15–30 | 1935 saw a god holding the usual knife. Today's record reads that short dagger, the moustache and the furrowed brow as signs of a fierce protector: one of nine planets guarding a Buddhist temple from misfortune. | a) VA-01 cận con dao (tay trái của tượng, bên phải ảnh), chữ "1935: A GOD'S KNIFE" / "TODAY: A PROTECTOR'S DAGGER". b) Lia lên ria và lông mày. c) Toàn thân, chữ "ONE OF NINE PLANETS" |
+| SC-4 Mặt ở bệ | 30–44 | On his throne, 1935 saw "the head of a fantastic monster." Today's record calls the face in front of his pedestal a face of glory, spitting out jewels: plenty, for everyone who came to pray. | VA-01 cận tấm phù điêu ở giữa bệ; chữ "1935: A FANTASTIC MONSTER", rồi "TODAY: FACE OF GLORY"; phóng chậm vào miệng |
+| SC-5 Đồng Dương | 44–64 | That temple was Đồng Dương, in central Vietnam, founded in 875 under a king of Champa, Indravarman the Second. Archaeologists excavated the site in 1901 and 1902. After more than a thousand years of weather and war, what's left is mostly foundations, part of one tower wall, and its sculptures. | a) Câu 1: VA-02 (Fig. 167, tháp chính Đồng Dương I), lia chậm từ chân lên đỉnh; chữ "ĐỒNG DƯƠNG · 875". b) Câu 2: VA-03 (Fig. 2, tường bao), chữ "EXCAVATED 1901–1902". Trên cả hai ảnh, góc dưới: "Photo: H. Parmentier, 1918". c) Câu 3: VA-06 (dự phòng: ảnh tĩnh VA-09): bờ biển miền Trung, không đường biên quốc gia, chấm Đà Nẵng và Đồng Dương hiện dần, phóng chậm; chữ "TODAY: FOUNDATIONS, ONE WALL". Không đặt ảnh 1918 dưới câu 3: ảnh chụp lúc tháp còn đứng, sẽ trái với lời |
+| SC-6 Nguồn gốc | 64–70 | The museum's record names no owner before a Paris dealer, Paul Mallon, who sold him in 1935. | VA-08 (dự phòng: ảnh tĩnh VA-10, VA-11): đường kẻ Paris → Cleveland chạy trên nền tối, chữ "1935: PAUL MALLON, PARIS → CLEVELAND"; không vẽ đoạn từ Việt Nam |
+| SC-7 Câu trích 1935 | 70–88 | Hollis wrote that his features fit "an uncultivated and slightly barbarous mind." He meant the Cham people who carved him. That tells us about 1935, not about the Cham. Today, a Cham clan's ancestral hall in Đồng Dương keeps the temple's founding inscription. | a) VA-01 mặt tượng mờ phía sau; câu trích VA-14 hiện bằng chữ kèm "HOWARD HOLLIS, 1935". b) Câu trích gạch dần. c) VA-07: cùng khung bản đồ ở cuối SC-5, chấm Đồng Dương nhấp nháy, chữ "A CHAM CLAN TODAY" |
+| SC-8 Bài học | 88–104 | So here's the lesson. What a museum writes about an object is not the object. It's someone's reading of it, written in a certain year, with that year's blind spots. When you read one, ask: who wrote it, and when? | Khung một tấm nhãn trống đặt cạnh VA-01; chữ "WHO WROTE IT?" rồi "WHEN?" hiện từng dòng |
+| SC-9 Kết | 104–109 | And which of the nine planets is he? Even the museum's record doesn't say. | VA-01 mặt tượng, lùi chậm ra toàn thân; chín chấm nhỏ, một chấm có dấu "?"; chữ "WHICH PLANET?" |
 <!-- END SHOTS -->
 
 ## 4. Thông số
 - **Video dọc 9:16: rộng 1080 px, cao 1920 px** (trong phần mềm dựng: Width 1080, Height 1920; không phải 1920×1080 ngang), e.g. 30 khung hình mỗi giây; xuất MP4 (H.264, âm thanh AAC). Tên file: `amn8-01-dong-duong-planetary-deity-v1.mp4` (bản sửa: `-v2`, `-v3`).
-- Ảnh ngang VA-3 (1510×930): đặt ngang hết bề rộng khung trên nền tối, lia chậm từ trái sang phải; không kéo giãn, không cắt mất tường bao. VA-1 và VA-2 là ảnh dọc, phủ kín khung được.
+- Ảnh ngang VA-03 (1510×930): đặt ngang hết bề rộng khung trên nền tối, lia chậm từ trái sang phải; không kéo giãn, không cắt mất tường bao. VA-01 và VA-02 là ảnh dọc, phủ kín khung được.
 - Phụ đề tiếng Anh gắn cứng suốt video, tối đa hai dòng, chữ trắng có bóng mờ, e.g. cỡ 54 px, khoảng y 1100–1260.
 - Chữ tiêu đề từng cảnh (như "WHO IS HE?"): e.g. 90 px, Bold, nửa trên khung (khoảng y 300–500).
 - Vùng an toàn: giữ chữ và mặt tượng ngoài e.g. 240 px trên, 660 px dưới, 120 px mỗi bên (giao diện TikTok và Reels che các phần này).

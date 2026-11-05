@@ -50,10 +50,10 @@ description: The format of a video script (Docs/Niches/<niche>/Videos/<topic>-<y
 - Music and effects: which, from where (licence in §7), or none and why. Target loudness.
 
 ## 7. Asset register and rights
-<!-- One row per asset with a permanent VA-n (document rules 5); files as `images/…` or `clips/…` relative to the video folder, so the guard can check they exist. Music not used, the editor's cut: notes under the table, not VA rows. -->
+<!-- One row per asset with a permanent VA-n (document rules 5); files as `images/…` or `clips/…` relative to the video folder, each file name starting with its ID (`VA-01_short-name.jpg`), so the guard can check they exist and match. Music not used, the editor's cut: notes under the table, not VA rows. -->
 | ID | Asset, file | Source | Licence | Checked |
 | :--- | :--- | :--- | :--- | :--- |
-| VA-1 | {image, clip, font, voice, quoted text}: `{images/…}` | {link or "made by the channel"} | {CC0, OFL, plan terms…} | {date} |
+| VA-01 | {image, clip, font, voice, quoted text}: `images/VA-01_{short-name}.jpg` | {link or "made by the channel"} | {CC0, OFL, plan terms…} | {date} |
 
 ## 8. Export and publishing
 - Export: resolution, frame rate, codec, file name; one file for every platform, no watermark.

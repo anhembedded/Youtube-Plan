@@ -12,7 +12,7 @@
 
 <img src="images/1935.147_web.jpg" alt="Enthroned planetary deity, Cleveland Museum of Art 1935.147" width="280">
 
-*Enthroned planetary deity*, Champa, Đồng Dương, 850–875; sa thạch, 86,5 cm. The Cleveland Museum of Art, số hiệu **1935.147** (mã API 114975), [trang hiện vật](https://clevelandart.org/art/1935.147). Ảnh CC0 (SRC-149), tải 2026-11-04. Nhận diện: ngồi trên ngai, một gối dựng (bên trái ảnh), tay trái của tượng cầm dao ngắn (bên phải ảnh), bông tai tròn lớn, tấm phù điêu mặt kirtimukha ở giữa bệ. Ảnh để dựng, đã tải sẵn: [images/1935.147_print.jpg](images/1935.147_print.jpg) (2125×3400, 3,6 MB, đủ phóng 1,5 đến 2 lần trên khung 1080×1920). Bản [full TIFF](https://openaccess-cdn.clevelandart.org/1935.147/1935.147_full.tif) nặng khoảng 47 MB nên không lưu trong repo; tải khi cần phóng sâu hơn.
+*Enthroned planetary deity*, Champa, Đồng Dương, 850–875; sa thạch, 86,5 cm. The Cleveland Museum of Art, số hiệu **1935.147** (mã API 114975), [trang hiện vật](https://clevelandart.org/art/1935.147). Ảnh CC0 (SRC-149), tải 2026-11-04. Nhận diện: ngồi trên ngai, một gối dựng (bên trái ảnh), tay trái của tượng cầm dao ngắn (bên phải ảnh), bông tai tròn lớn, tấm phù điêu mặt kirtimukha ở giữa bệ. Ảnh để dựng, đã tải sẵn: [images/VA-01_statue-1935.147-print.jpg](images/VA-01_statue-1935.147-print.jpg) (2125×3400, 3,6 MB, đủ phóng 1,5 đến 2 lần trên khung 1080×1920). Bản [full TIFF](https://openaccess-cdn.clevelandart.org/1935.147/1935.147_full.tif) nặng khoảng 47 MB nên không lưu trong repo; tải khi cần phóng sâu hơn.
 
 ## At a glance
 | | |

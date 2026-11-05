@@ -18,7 +18,7 @@ description: The format of the hand-off package for an outsourced video editor (
 <!-- Exactly the VA-n IDs of the script's section 7, one row each; the guard fails on a missing or extra ID. -->
 | Mã | File | Là gì | Giấy phép, ghi nguồn |
 | :--- | :--- | :--- | :--- |
-| VA-1 | {`images/…`} | {…} | {licence; attribution line that must appear} |
+| VA-01 | `images/VA-01_{short-name}.jpg` | {…} | {licence; attribution line that must appear} |
 
 ## 3. Bảng cảnh
 <!-- Generated from the script's section 2 by .github/scripts/editor_brief.py; do not edit by hand. -->
