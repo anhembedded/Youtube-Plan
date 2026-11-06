@@ -2,7 +2,7 @@
 
 **Scope:** ghi chép của D-027, D-028, D-029 và sổ phê duyệt `Docs/README.md` §3
 **Date:** 2026-11-06
-**Status:** Accepted (sửa ghi chép). Bốn điểm ở §2 chờ owner trả lời có hoặc không
+**Status:** Accepted. Owner xác nhận bốn điểm ở §2: *"ok"* (chat, 2026-11-06, SRC-201), trả lời danh sách bốn câu hỏi có hoặc không
 **Decided by:** Trợ lý, theo kiểm độc lập lần 7 (S-2 §10): ghi chép không được nói owner duyệt điều owner chưa nói.
 
 | Label | Meaning |

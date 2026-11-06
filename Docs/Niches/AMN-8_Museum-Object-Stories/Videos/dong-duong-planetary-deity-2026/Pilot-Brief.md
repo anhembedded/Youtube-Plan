@@ -2,7 +2,7 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.6 (2026-11-06): thêm PB-21 (chính sách "inauthentic content", SRC-189); PB-20 không dùng ở video 01 · 0.5 (2026-11-06): trạng thái PB-4, PB-6, PB-12 theo kịch bản 0.9 và mẫu dựng · 0.4 (2026-11-04): thêm PB-17 đến PB-19 (giọng AI, sổ quyền, vùng an toàn) · 0.3 (2026-11-04): trạng thái theo kịch bản bản 3 và kiểm độc lập lần 3 · 0.2: theo lần 1 · 0.1 |
+| Version | 0.7 (2026-11-06): thêm §2a truy vết mục tiêu (O, AC của Clarify) · 0.6 (2026-11-06): thêm PB-21 (chính sách "inauthentic content", SRC-189); PB-20 không dùng ở video 01 · 0.5 (2026-11-06): trạng thái PB-4, PB-6, PB-12 theo kịch bản 0.9 và mẫu dựng · 0.4 (2026-11-04): thêm PB-17 đến PB-19 (giọng AI, sổ quyền, vùng an toàn) · 0.3 (2026-11-04): trạng thái theo kịch bản bản 3 và kiểm độc lập lần 3 · 0.2: theo lần 1 · 0.1 |
 | Status | Owner duyệt kịch bản bản 4 và font ([D-018](../../../../Decisions/D-018_pilot01-script-font-and-q009.md)); còn kiểm ở bản dựng (S-3) |
 | Task | [EPIC-006B](../../../../../Tasks/epics/EPIC-006_derisk-museum-object-stories/completed/EPIC-006B_s2-pilot-script.md) |
 | Subject | Hiện vật số 1 của [S-1](../../Research/S1_object-shortlist.md): *Enthroned planetary deity*, Cleveland 1935.147, Champa, Đồng Dương, 850–875 (SRC-149) |
@@ -74,6 +74,22 @@ Trạng thái: Met, Partly, Not yet, Waiting.
 | C5 e | PB-4, PB-7, PB-10, PB-19 |
 | C5 f | PB-10, PB-19 |
 | A8 | PB-10; đo ở S-4 (KPI-6) |
+
+## 2a. Truy vết mục tiêu
+Mỗi mục tiêu (O) và tiêu chí nghiệm thu (AC) của [Clarify](../../../../Project-Management/Initiation-phase/Clarify/Clarify.md): video này góp gì, đo bằng gì, và phần nào chỉ cả loạt thử hay cả kênh mới chứng minh được.
+
+| ID | Video này góp gì | Đo bằng gì, khi nào | Chỉ chứng minh được khi |
+| :--- | :--- | :--- | :--- |
+| O1 | Không vi phạm chính sách kiếm tiền: nội dung tái sử dụng, làm theo khuôn, bản quyền, khai báo AI (PB-7, PB-11, PB-12, PB-15, PB-18, PB-21) | Kiểm độc lập lần 1 đến 7; nhãn AI từng nền tảng ở bước đăng (Q-017) | Cả kênh: 1.000 người đăng ký và 4.000 giờ xem, hoặc 10 triệu lượt xem Shorts trong 90 ngày (SRC-193) |
+| AC1 | Như O1 | Trạng thái Partner Program | Cả kênh |
+| O2 | Quy trình viết thành văn bản (D-026) và đo giờ, chi phí thật của video này | Giờ owner từng khâu, credit ElevenLabs, chi phí dựng (Results §1, §2; KPI-7) | Video này cho số đầu tiên; cả loạt thử cho trung vị |
+| AC3 | Như O2 | Như O2 | Như O2 |
+| O3 | Mỗi lựa chọn của video có decision record (giọng D-025, dựng D-028, kiểu dựng D-029, bản đồ D-022, ảnh D-020) | Nhật ký quyết định | Video này, cho phần của nó |
+| AC4 | Như O3 | Như O3 | Như O3 |
+| O4 | Bài học ở SC-8: đọc một bản ghi bảo tàng, hỏi ai viết, viết năm nào (PB-5) | Kịch bản owner duyệt (D-018); KPI-3 sau khi đăng | Video này |
+| AC5 | Như O4 | Như O4 | Video này |
+| O5 | Đăng ba nền tảng và đọc KPI-1 đến KPI-7 (PB-10, PB-16) | Số liệu sau e.g. 7 ngày (Results §3, EPIC-006E) | Cả loạt thử (Validation-Strategy §5) |
+| AC6 | Như O5 | Như O5 | Cả loạt thử |
 
 ## 3. Open points
 - Q-009: đã trả lời (D-018).

@@ -32,7 +32,7 @@ flowchart TD
     Log --> Done(["Done: hand to the publish step"])
 ```
 
-1. **Brief:** copy `pilot-brief.md` into `Videos/<topic>-<year>/Pilot-Brief.md`; every open R and DS of the niche and every C5 item is a PB-n or marked not applying with the reason (rule 7b).
+1. **Brief:** copy `pilot-brief.md` into `Videos/<topic>-<year>/Pilot-Brief.md`; every open R and DS of the niche and every C5 item is a PB-n or marked not applying with the reason (rule 7b); section 2a traces every active O and AC of Clarify: what this video contributes, how and when it is measured, and what only the batch or the channel can prove (the guard fails on a missing ID).
 2. **Facts:** one primary source per fact (museum record, archive scan, law text); save each to `Docs/Evidence/` and add its SRC row; anything unsourced is cut or labelled.
 3. **Script:** copy `video-script.md`. Section 2: one row per SC-n with voice-over in English and a picture cell that names assets only by VA-nn. Section 7: one row per VA-nn with `images/` or `clips/` path, source, licence, date. Voice block with IPA in `/…/` and allowed tags only (`.github/scripts/strip_voice_tags.py --check --allow=...`).
 4. **Review:** an independent subagent reviews the script against the brief and the platform policies before the owner sees it (D-015), naming YouTube's "inauthentic content" section (SRC-189: image slideshows or templated storylines with minimal narrative) and comparing the video with earlier ones of the batch (PB-21); fix every blocking finding and review again.

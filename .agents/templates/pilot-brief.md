@@ -32,5 +32,11 @@ description: The format of a video brief (Docs/Niches/<niche>/Videos/<topic>-<ye
 | :--- | :--- |
 | {R-n} | {PB-n / does not apply: reason} |
 
+## 2a. Objective trace
+<!-- One row per active O and AC of Clarify (the guard checks every one is here). Say what this video contributes, how and when it is measured, and what only a batch or the channel can show; a video never claims an objective it cannot prove alone. -->
+| ID | What this video contributes | Measured by, when | Proven only by |
+| :--- | :--- | :--- | :--- |
+| O1 | {…} | {…} | {this video / the batch / the channel} |
+
 ## 3. Open points
 {What the brief cannot settle yet, each with its phase tag or Q ID.}

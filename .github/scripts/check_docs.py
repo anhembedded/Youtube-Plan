@@ -184,10 +184,33 @@ def check_backbone():
         if not os.path.exists(brief):
             fail(rel, "video folder of a niche in De-risk without its Pilot-Brief.md (document rules 7b)")
             continue
-        for line in read(os.path.relpath(brief, ROOT)).splitlines():
+        btext = read(os.path.relpath(brief, ROOT))
+        for line in btext.splitlines():
             cells = [c.strip() for c in line.strip().strip("|").split("|")]
             if len(cells) >= 3 and re.fullmatch(r"PB-\d+", cells[0]) and not trace_id.search(cells[2]):
                 fail(os.path.relpath(brief, ROOT), f"{cells[0]} cites no ID it answers")
+        # 7a. The brief traces every active project objective and acceptance criterion (O, AC of Clarify).
+        m = re.search(r"\n## [^\n]*(Truy vết mục tiêu|Objective trace)[^\n]*\n", btext)
+        if not m:
+            fail(os.path.relpath(brief, ROOT), "no objective trace section ('Truy vết mục tiêu'): every O and AC of Clarify needs a row")
+        else:
+            section = btext[m.end():].split("\n## ", 1)[0]
+            for oid in clarify_objectives():
+                if not re.search(r"^\|\s*" + oid + r"\s*\|", section, re.M):
+                    fail(os.path.relpath(brief, ROOT), f"objective trace lacks a row for {oid}")
+
+
+def clarify_objectives():
+    """Active O and AC IDs of Clarify (rows not withdrawn)."""
+    path = "Docs/Project-Management/Initiation-phase/Clarify/Clarify.md"
+    if not os.path.exists(os.path.join(ROOT, path)):
+        return []
+    ids = []
+    for line in read(path).splitlines():
+        m = re.match(r"\|\s*((?:O|AC)\d+)\s*\|", line)
+        if m and "Rút lại" not in line and "Withdrawn" not in line and m.group(1) not in ids:
+            ids.append(m.group(1))
+    return ids
 
 
 def check_status_page():

@@ -106,6 +106,7 @@ Trang theo dõi cho owner (tự sinh từ các sổ): [Docs/Status.md](Status.md
 | 2026-11-04 | Phần mềm dựng: Adobe Premiere Pro ([D-019](Decisions/D-019_editing-software-premiere-pro.md)) | The owner | *"Dựng bằng adobe-premiere-pro, tui có sẵn"* (chat, 2026-11-04) |
 | 2026-11-04 | Dùng ảnh di tích Đồng Dương trong sách Parmentier 1918 ([D-020](Decisions/D-020_use-public-domain-parmentier-1918-photos.md)) | The owner | *"ok. cập nhận lại Kịch bản: lời và hình nhé"* (chat, 2026-11-04) |
 | 2026-11-04 | Thuê người dựng 100.000 đồng cho video tới 3 phút ([D-021](Decisions/D-021_outsource-video-editing.md)); khoản chi do owner quyết | The owner | *"phần edit tui quyết định thuê người làm tui, 3 phút 100k vnd"* (chat, 2026-11-04) |
+| 2026-11-06 | Xác nhận bốn điểm của [D-030](Decisions/D-030_record-corrections-review-7.md): trợ lý dựng bản cuối (người dựng là dự phòng), trợ lý làm phụ đề từ file giọng, phụ đề 48 px đáy y 1460, dòng ghi nguồn "Source: H. Parmentier, 1918"; và thêm truy vết mục tiêu vào brief | The owner | *"ok"* (chat, 2026-11-06), trả lời bốn câu hỏi có hoặc không và đề xuất truy vết mục tiêu |
 | 2026-11-06 | Kiểu dựng: điểm tập trung khung cận ở y 860, phụ đề 48 px đáy y 1460 ([D-029](Decisions/D-029_subtitles-lower-focal-point-higher.md)) | The owner | *"chọn D, đúng rùi, chỉnh tọa độ của điểm tập trung lên trên là được, nên updat spec chug nhé"*; *"thế thì cân nhắc dời sub xuống luôn"* (chat, 2026-11-06) |
 | 2026-11-06 | Lưu video trong repo, mỗi file dưới 50 MiB ([D-028](Decisions/D-028_store-videos-and-assistant-final-edit.md)). Trợ lý dựng bản cuối và trợ lý làm phụ đề là đề xuất của trợ lý, chờ owner xác nhận ([D-030](Decisions/D-030_record-corrections-review-7.md)) | The owner | *"vẫn lưu video, sửa quy tắt đi"* (chat, 2026-11-06) |
 | 2026-11-06 | Quy trình làm video của AMN-8: video sau làm như video thử 01 ([D-026](Decisions/D-026_amn8-video-workflow.md)) | The owner | *"lưu lại quy trình này nhé, video tiếp theo cứ làm như vyaaj"* (chat, 2026-11-06) |
@@ -147,7 +148,7 @@ Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nh�
 | D-027 | Dòng ghi nguồn ảnh 1918 trên video: "Source: H. Parmentier, 1918" (sách không ghi người chụp) — [chi tiết](Decisions/D-027_parmentier-photo-credit-wording.md) | C1, C7, PB-12, D-020 | Accepted | 2026-11-06 |
 | D-028 | Lưu video trong repo, mỗi file dưới 50 MiB; trợ lý dựng bản cuối (người dựng là dự phòng); phụ đề theo SRT owner tạo — [chi tiết](Decisions/D-028_store-videos-and-assistant-final-edit.md) | C2, C3, AC3, KPI-7, R-19, D-021, D-023 | Accepted | 2026-11-06 |
 | D-029 | Kiểu dựng: điểm tập trung khung cận ở y 860; phụ đề 48 px, đáy y 1460 — [chi tiết](Decisions/D-029_subtitles-lower-focal-point-higher.md) | PB-6, PB-19, D-026 | Accepted | 2026-11-06 |
-| D-030 | Sửa ghi chép theo kiểm độc lập lần 7: phần owner duyệt và phần trợ lý đề xuất trong D-027, D-028, D-029; ước tính dung lượng — [chi tiết](Decisions/D-030_record-corrections-review-7.md) | D-027, D-028, D-029, C7 | Accepted (sửa ghi chép); các điểm chờ owner xác nhận | 2026-11-06 |
+| D-030 | Sửa ghi chép theo kiểm độc lập lần 7: phần owner duyệt và phần trợ lý đề xuất trong D-027, D-028, D-029; ước tính dung lượng — [chi tiết](Decisions/D-030_record-corrections-review-7.md) | D-027, D-028, D-029, C7 | Accepted; owner xác nhận (SRC-201) | 2026-11-06 |
 | D-020 | Dùng ảnh di tích Đồng Dương trong sách Parmentier 1918 (miền công cộng) cho video thử của AMN-8 — [chi tiết](Decisions/D-020_use-public-domain-parmentier-1918-photos.md) | Gate 3, C1, C7 | Accepted (dòng ghi nguồn đổi theo D-027) | 2026-11-04 |
 
 ## 5. Open-question register
@@ -397,6 +398,7 @@ Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. R
 | SRC-198 | Owner trong chat: *"chọn D, đúng rùi, chỉnh tọa độ của điểm tập trung lên trên là được, nên updat spec chug nhé"* | The owner | 2026-11-06 |
 | SRC-199 | Owner trong chat: *"thế thì cân nhắc dời sub xuống luôn"* | The owner | 2026-11-06 |
 | SRC-200 | Owner trong chat (kèm hai ảnh chụp SC-2 ở giây 12 và 14): *"Bị che mặt. fix, và đánh giá quy trình nhé, vì sao bỏ sót và fix quy trình"* | The owner | 2026-11-06 |
+| SRC-201 | Owner trong chat: *"ok"*, trả lời bốn câu hỏi có hoặc không của D-030 và đề xuất thêm truy vết mục tiêu vào brief | The owner | 2026-11-06 |
 | SRC-74 | Podcastor, "How to Start a True Crime YouTube Channel" — https://podcastor.ai/blog/how-to-start-a-true-crime-youtube-channel | Hướng dẫn của công ty bán công cụ (Assumption) | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-74.txt); nguồn an toàn hơn và cảnh báo AP, Reuters |
 
 ## 8. Case studies (Hồ sơ tình huống thực chiến)
