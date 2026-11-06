@@ -3,8 +3,11 @@
 
 The house style here is the one written in the editor brief section 4a; change
 both together. A video's own file (see examples/) defines its segments and calls
-run(). Voice-over per SC-n is read from the script's section 2, so subtitles
-follow the script. Timing is by share of characters, a sample only.
+run(). Voice-over per SC-n is read from the script's section 2.
+Timing: without a subtitle file, by share of characters (a sample only). With
+srt=<file> (the owner makes it from the voice file with a speech-to-text tool),
+scene lengths, sentence starts and subtitles follow the real voice; with
+voice=<file> the final cut gets the voice, loudness-normalised (D-028).
 """
 import os, re, sys, subprocess
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
@@ -14,7 +17,8 @@ WHITE, OUTL, GOLD, BG = (255, 255, 255), (20, 20, 20), (222, 180, 90), (18, 22, 
 CARD, CARD_LINE, INK = (239, 232, 218), (150, 130, 100), (30, 30, 30)
 SAFE_L, SAFE_R = 120, W - 120          # side safe zone
 TITLE_CY, SUB_BOTTOM = 400, 1260        # title block centre, subtitle block bottom
-MAX_BYTES = 5 * 1024 * 1024             # D-023: asset clips under 5 MB
+MAX_BYTES = 50 * 1024 * 1024            # D-028: every file under 50 MiB (GitHub warns above it, SRC-186)
+LOUDNESS = 'loudnorm=I=-14:TP=-1.5:LRA=11'  # editor brief section 4: about -14 LUFS
 FONTS = os.environ.get('FONTS', '')     # folder with BeVietnamPro-Bold.ttf and -Regular.ttf
 def BOLD(): return os.path.join(FONTS, 'BeVietnamPro-Bold.ttf')
 def REG(): return os.path.join(FONTS, 'BeVietnamPro-Regular.ttf')
@@ -111,12 +115,53 @@ def read_voice(script_md):
     return vo
 
 def sentences(t): return [s for s in re.split(r'(?<=[.?!]")\s+|(?<=[.?!])\s+(?=[A-Z0-9"])', t) if s]
+_ALIGN = {}   # voice-over text of a segment -> [(char offset of a word, second in the segment)], set from an SRT
+def _time_of(vo, dur, pos):
+    words = _ALIGN.get(vo)
+    if not words: return dur * pos / len(vo)
+    best = min(words, key=lambda w: abs(w[0] - pos)); return best[1]
 def marks(vo, dur):
-    """Start second of each sentence of a segment, by share of characters."""
-    ss = sentences(vo); tot = sum(len(s) for s in ss); t, out = 0., []
-    for s in ss: out.append(t); t += dur * len(s) / tot
+    """Start second of each sentence of a segment (from the SRT when given, else by share of characters)."""
+    out, pos = [], 0
+    for s in sentences(vo):
+        i = vo.index(s, pos); out.append(_time_of(vo, dur, i)); pos = i + len(s)
     return out
-def at(vo, dur, phrase): return dur * vo.index(phrase) / len(vo)
+def at(vo, dur, phrase): return _time_of(vo, dur, vo.index(phrase))
+
+def parse_srt(path):
+    cues = []
+    for block in re.split(r'\n\s*\n', open(path, encoding='utf-8-sig').read().strip()):
+        lines = block.strip().splitlines()
+        m = next((re.match(r'(\d+):(\d+):(\d+)[,.](\d+)\s*-->\s*(\d+):(\d+):(\d+)[,.](\d+)', l) for l in lines if '-->' in l), None)
+        if not m: continue
+        g = [int(x) for x in m.groups()]; t0 = g[0] * 3600 + g[1] * 60 + g[2] + g[3] / 1000; t1 = g[4] * 3600 + g[5] * 60 + g[6] + g[7] / 1000
+        txt = ' '.join(l for l in lines[lines.index(next(l for l in lines if '-->' in l)) + 1:]).strip()
+        if txt: cues.append((t0, t1, txt))
+    if not cues: sys.exit(path + ': no subtitle cues')
+    return cues
+
+def align(vo_by_sc, cues):
+    """Map script words to SRT words by position (the SRT is a transcript of the same text).
+    Returns {sc: (start, end)} in seconds of the voice file and fills _ALIGN."""
+    tw = []  # (second) of every SRT word, spread evenly inside its cue
+    for t0, t1, txt in cues:
+        ws = txt.split()
+        for k in range(len(ws)): tw.append(t0 + (t1 - t0) * k / len(ws))
+    sw = []  # (sc, char offset) of every script word
+    for sc in sorted(vo_by_sc):
+        for m in re.finditer(r'\S+', vo_by_sc[sc]): sw.append((sc, m.start()))
+    if abs(len(tw) - len(sw)) > 0.15 * len(sw):
+        sys.exit(f'SRT has {len(tw)} words, the script {len(sw)}: is it the transcript of this script?')
+    secs = [tw[min(len(tw) - 1, round(i * len(tw) / len(sw)))] for i in range(len(sw))]
+    first = {}
+    for (sc, _), s in zip(sw, secs): first.setdefault(sc, s)
+    order = sorted(vo_by_sc); spans = {}
+    for i, sc in enumerate(order):
+        start = 0.0 if i == 0 else first[sc]
+        end = first[order[i + 1]] if i + 1 < len(order) else cues[-1][1] + 0.6
+        spans[sc] = (start, end)
+    for (sc, pos), s in zip(sw, secs): _ALIGN.setdefault(vo_by_sc[sc], []).append((pos, s - spans[sc][0]))
+    return spans
 
 def subs(vo, dur):
     chunks, cur = [], ''
@@ -147,17 +192,34 @@ def encode(out_path, dur, fn, maxrate='1700k'):
     for i in range(int(dur * FPS)): p.stdin.write(fn(i / FPS).convert('RGB').tobytes())
     p.stdin.close(); p.wait()
     size = os.path.getsize(out_path)
-    if size >= MAX_BYTES: sys.exit(f'{out_path}: {size} bytes, over the 5 MB limit of D-023; lower maxrate')
+    if size >= MAX_BYTES: sys.exit(f'{out_path}: {size} bytes, over the 50 MiB limit of D-028; lower maxrate')
+
+def _cue_chunks(cues, t0, t1):
+    """SRT cues inside [t0, t1), re-timed from t0; a cue over two lines is split by characters."""
+    out = []
+    for a, b, txt in cues:
+        if b <= t0 or a >= t1: continue
+        for s0, s1, c in subs(txt, b - a): out.append((a + s0 - t0, a + s1 - t0, c))
+    return out
 
 def run(video_dir, segments, out_dir, argv):
     """segments: {sc: (seconds, factory(vo, dur) -> frame_fn(t), file name)}.
-    argv: [] renders all; '3 5' renders those; 'stills 3 5' writes contact sheets; 'full' also joins all into one silent sample."""
+    argv: [] renders all; '3 5' renders those; 'stills 3 5' writes contact sheets; 'full' also joins all into one file.
+    srt=<file>: scene lengths, sentence starts and subtitles from the voice transcript (seconds in segments are ignored).
+    voice=<file> final=<name.mp4>: join all, add the voice normalised to about -14 LUFS (AAC), write <name.mp4>."""
     scripts = sorted(f for f in os.listdir(video_dir) if re.match(r'S\d+_.*\.md$', f))
     if len(scripts) != 1: sys.exit(f'{video_dir}: expected one script file S<n>_*.md, found {scripts}; pass the folder of one video')
     vo = read_voice(os.path.join(video_dir, scripts[0]))
     os.makedirs(out_dir, exist_ok=True)
+    opt = dict(a.split('=', 1) for a in argv if '=' in a); argv = [a for a in argv if '=' not in a]
+    cues = parse_srt(opt['srt']) if 'srt' in opt else None
+    if cues:
+        spans = align({sc: vo[sc] for sc in segments}, cues)
+        segments = {sc: (round((spans[sc][1] - spans[sc][0]) * FPS) / FPS, mk, name) for sc, (_, mk, name) in segments.items()}
+        print('scene seconds from SRT:', {sc: round(segments[sc][0], 2) for sc in segments})
     def frame_fn(sc):
-        dur, mk, _ = segments[sc]; fn = mk(vo[sc], dur); S = subs(vo[sc], dur)
+        dur, mk, _ = segments[sc]; fn = mk(vo[sc], dur)
+        S = _cue_chunks(cues, spans[sc][0], spans[sc][1]) if cues else subs(vo[sc], dur)
         def f(t):
             fr = fn(t)
             for a, b, c in S: put(fr, text(c, 'sub'), 1 if a <= t < b else 0)
@@ -174,11 +236,18 @@ def run(video_dir, segments, out_dir, argv):
             for i, im in enumerate(ims): c.paste(im, (i * 226, 0))
             c.save(os.path.join(out_dir, f'still-sc{sc}.jpg')); print('still', sc)
         return
-    full = 'full' in argv; todo = [int(a) for a in argv if a.isdigit()] or sorted(segments)
+    full = 'full' in argv or 'final' in opt; todo = [int(a) for a in argv if a.isdigit()] or sorted(segments)
     for sc in todo:
         encode(os.path.join(out_dir, segments[sc][2]), segments[sc][0], frame_fn(sc)); print('done', segments[sc][2], flush=True)
     if full:
         lst = os.path.join(out_dir, 'list.txt')
         open(lst, 'w').write(''.join(f"file '{segments[s][2]}'\n" for s in sorted(segments)))
         subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', lst, '-c', 'copy', os.path.join(out_dir, 'sample-full-silent.mp4')], check=True)
-        print('done sample-full-silent.mp4 (not for the repository: a whole video, D-023)')
+        print('done sample-full-silent.mp4')
+    if 'final' in opt:
+        if 'voice' not in opt: sys.exit('final=<name> needs voice=<file>')
+        dst = os.path.join(out_dir, opt['final'])
+        subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', os.path.join(out_dir, 'sample-full-silent.mp4'), '-i', opt['voice'],
+                        '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-af', LOUDNESS, '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-shortest', '-movflags', '+faststart', dst], check=True)
+        if os.path.getsize(dst) >= MAX_BYTES: sys.exit(f'{dst}: over 50 MiB (D-028)')
+        print('done', dst)

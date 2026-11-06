@@ -24,10 +24,10 @@ flowchart TD
     Owner1 --> Assets["5. Assets<br/>files named VA-nn_, maps.py"]
     Assets --> Sample["6. Sample edit per SC<br/>render_lib, contact sheets checked"]
     Sample --> Brief2["7. Editor-Brief<br/>4a style, 4b per SC, shot table generated"]
-    Brief2 --> Voice["8. Owner makes the voice file<br/>check names, length, tone"]
-    Voice --> Send(["Owner sends the package to the editor"])
-    Send --> Accept{"9. Edit passes the<br/>acceptance list?"}
-    Accept -- No --> Send
+    Brief2 --> Voice["8. Owner makes the voice<br/>make_srt.py, check names, length, tone"]
+    Voice --> Final["9. Final cut<br/>srt, voice, final="]
+    Final --> Accept{"Owner approves on a phone<br/>against the acceptance list?"}
+    Accept -- No --> Final
     Accept -- Yes --> Log["10. Results.md<br/>hours, cost, wait, revisions"]
     Log --> Done(["Done: hand to the publish step"])
 ```
@@ -37,10 +37,10 @@ flowchart TD
 3. **Script:** copy `video-script.md`. Section 2: one row per SC-n with voice-over in English and a picture cell that names assets only by VA-nn. Section 7: one row per VA-nn with `images/` or `clips/` path, source, licence, date. Voice block with IPA in `/…/` and allowed tags only (`.github/scripts/strip_voice_tags.py --check --allow=...`).
 4. **Review:** an independent subagent reviews the script against the brief and the platform policies before the owner sees it (D-015); fix every blocking finding and review again.
 5. **Assets:** a new third-party source (a photo archive, map data, a font) is Tier C: present options and wait. Download to `images/`, name `VA-nn_short-name.ext`. Maps: copy `examples/amn8-01/maps.json`, change places and centre, run `scripts/maps.py`; it refuses a frame that reaches Hoàng Sa or Trường Sa and draws no borders and no sea names. Fonts: Be Vietnam Pro Bold and Regular from Google Fonts into a scratch folder, passed as `FONTS`. Tools need `ffmpeg`, Pillow and network access; render into a scratch folder, then move `.mp4` to `clips/` and `.jpg` to `images/`. Credit a photographer only when the source names one; otherwise credit the book or archive and its year (D-027).
-6. **Sample edit:** copy `examples/amn8-01/segments.py`; set images, camera boxes `(cx, cy, crop height)` from a gridded preview of each image, titles and VA file names. Run `stills N` for contact sheets, look at every sheet with the safe-zone lines drawn (text inside 240 px top, 660 px bottom, 120 px sides; the statue's eyes, nose and mouth inside the zone; no text or ornament on the face of a sacred figure; text inside its card; no old photo under a sentence about today), then render each SC; each clip must stay under 5 MB (D-023). Join with `full` for the owner; the joined file never goes in the repository.
+6. **Sample edit:** copy `examples/amn8-01/segments.py`; set images, camera boxes `(cx, cy, crop height)` from a gridded preview of each image, titles and VA file names. Run `stills N` for contact sheets, look at every sheet with the safe-zone lines drawn (text inside 240 px top, 660 px bottom, 120 px sides; the statue's eyes, nose and mouth inside the zone; no text or ornament on the face of a sacred figure; text inside its card; no old photo under a sentence about today), then render each SC; each file must stay under 50 MiB (D-028). Join with `full` for the owner.
 7. **Editor-Brief:** copy `editor-brief.md`; section 2 lists exactly the VA IDs of the register; section 4a is the house style of `scripts/render_lib.py` (change both together); 4b one row per SC with its sample VA; the camera boxes of `segments.py` written in 4a; the samples marked reference only, never footage; one acceptance row per 4a and 4b item. Run `.github/scripts/editor_brief.py` to fill the shot table.
-8. **Voice:** the owner generates the file with the voice of the niche (D-025); check proper names, total length against the brief and tone of the solemn segments; store as `clips/VA-nn_voice.mp3`.
-9. **Acceptance:** check the editor's cut against Editor-Brief section 8 before the owner pays; list each failed item for the revision.
+8. **Voice and SRT:** the owner generates the voice with the niche's voice (D-025). Make the SRT with `scripts/make_srt.py <video folder> <voice> <out.srt>`: words verbatim from the script, timing from the pauses of the voice (D-028); never estimate timings by characters for a final cut. Listen to every sentence it flags. Check proper names, total length against the brief and the tone of the solemn segments; store as `clips/VA-nn_voice.mp3` and `clips/VA-nn_voice.srt`. An SRT the owner made with a speech-to-text tool also works.
+9. **Final cut:** run the video's `segments.py` with `srt=`, `voice=`, `final=<file name of the export spec>`; it times scenes, sentence starts and subtitles from the SRT and normalises the voice to about -14 LUFS. Check contact sheets again, put the file in `final/` (under 50 MiB, D-028), and let the owner approve it on a phone against Editor-Brief section 8. The outsourced editor (D-021) is the fallback: then send the Editor-Brief and check the editor's cut against section 8 before the owner pays.
 10. **Log:** owner hours per step, cost, waiting time and revisions in `Results.md` (KPI-7); estimates are never written as measurements.
 
 ## 3. Verification

@@ -106,6 +106,7 @@ Trang theo dõi cho owner (tự sinh từ các sổ): [Docs/Status.md](Status.md
 | 2026-11-04 | Phần mềm dựng: Adobe Premiere Pro ([D-019](Decisions/D-019_editing-software-premiere-pro.md)) | The owner | *"Dựng bằng adobe-premiere-pro, tui có sẵn"* (chat, 2026-11-04) |
 | 2026-11-04 | Dùng ảnh di tích Đồng Dương trong sách Parmentier 1918 ([D-020](Decisions/D-020_use-public-domain-parmentier-1918-photos.md)) | The owner | *"ok. cập nhận lại Kịch bản: lời và hình nhé"* (chat, 2026-11-04) |
 | 2026-11-04 | Thuê người dựng 100.000 đồng cho video tới 3 phút ([D-021](Decisions/D-021_outsource-video-editing.md)); khoản chi do owner quyết | The owner | *"phần edit tui quyết định thuê người làm tui, 3 phút 100k vnd"* (chat, 2026-11-04) |
+| 2026-11-06 | Lưu video trong repo (mỗi file dưới 50 MiB); trợ lý dựng bản cuối, phụ đề theo SRT owner tạo từ giọng ([D-028](Decisions/D-028_store-videos-and-assistant-final-edit.md)) | The owner | *"vẫn lưu video, sửa quy tắt đi, bạn ko cầnn gen script đâu, sau khi có voice, tui tự bảo phần mềm gen script"* (chat, 2026-11-06) |
 | 2026-11-06 | Quy trình làm video của AMN-8: video sau làm như video thử 01 ([D-026](Decisions/D-026_amn8-video-workflow.md)) | The owner | *"lưu lại quy trình này nhé, video tiếp theo cứ làm như vyaaj"* (chat, 2026-11-06) |
 | 2026-11-05 | Giọng loạt thử AMN-8: Nichalia Schwartz, Eleven v4 ([D-025](Decisions/D-025_amn8-pilot-voice-nichalia-schwartz.md)) | The owner | *"Nichalia Schwartz, Eleven v4"* (chat, 2026-11-05) |
 | 2026-11-05 | Tên kênh AMN-8 "Objects of Asia", ảnh đại diện tượng gấu bản khung rộng; tài khoản đã tạo ([D-024](Decisions/D-024_amn8-channel-name-and-avatar.md)) | The owner | *"đúng Objects of Asia, avatar bản wide"* (chat, 2026-11-05) |
@@ -136,13 +137,14 @@ Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nh�
 | D-017 | AMN-8 vào De-risk trước; Discover của AMN-9 sau khi AMN-8 xong De-risk (mức C, owner quyết) — [chi tiết](Decisions/D-017_amn8-derisk-first-amn9-later.md) | G1, O5, AC6, D-013 | Accepted | 2026-11-04 |
 | D-018 | Video thử 01 của AMN-8: duyệt kịch bản, font; Q-009: không lộ mặt, khai báo giọng AI trong mô tả — [chi tiết](Decisions/D-018_pilot01-script-font-and-q009.md) | Gate 3, Q-009, C5 d, C7 | Accepted | 2026-11-04 |
 | D-019 | Dựng video thử của AMN-8 bằng Adobe Premiere Pro (owner có sẵn) — [chi tiết](Decisions/D-019_editing-software-premiere-pro.md) | Gate 3, G4, C2 | Superseded by D-021 (dựng thuê ngoài; Premiere là dự phòng) | 2026-11-04 |
-| D-021 | Thuê người dựng video, 100.000 đồng cho một video tới 3 phút — [chi tiết](Decisions/D-021_outsource-video-editing.md) | Gate 3, C2, C3, AC3, R-19 | Accepted | 2026-11-04 |
+| D-021 | Thuê người dựng video, 100.000 đồng cho một video tới 3 phút — [chi tiết](Decisions/D-021_outsource-video-editing.md) | Gate 3, C2, C3, AC3, R-19 | Accepted (người dựng thành dự phòng: D-028) | 2026-11-04 |
 | D-022 | Bản đồ video thử 01 từ dữ liệu miền công cộng Natural Earth; trợ lý làm sẵn hình và đoạn chuyển động — [chi tiết](Decisions/D-022_map-from-natural-earth.md) | Gate 3, C1, C7, R-19, R-14 | Accepted (§3 câu "MP4 không lưu trong repo" thay bằng D-023) | 2026-11-05 |
-| D-023 | Lưu đoạn tài nguyên video nhỏ kênh tự làm (dưới 5 MB) trong repo — [chi tiết](Decisions/D-023_store-asset-clips-in-repo.md) | C1, D-022 | Accepted | 2026-11-05 |
+| D-023 | Lưu đoạn tài nguyên video nhỏ kênh tự làm (dưới 5 MB) trong repo — [chi tiết](Decisions/D-023_store-asset-clips-in-repo.md) | C1, D-022 | Superseded by D-028 | 2026-11-05 |
 | D-024 | Tên kênh AMN-8 "Objects of Asia", ảnh đại diện tượng gấu bản khung rộng — [chi tiết](Decisions/D-024_amn8-channel-name-and-avatar.md) | C7, DL1, KPI-1, R-15 | Accepted | 2026-11-05 |
 | D-025 | Giọng loạt thử AMN-8: Nichalia Schwartz, model Eleven v4 — [chi tiết](Decisions/D-025_amn8-pilot-voice-nichalia-schwartz.md) | PB-8, PB-17, KPI-1, C2, D-006 | Accepted | 2026-11-05 |
 | D-026 | Quy trình làm video của AMN-8 (10 bước, kiểu dựng của kênh, công cụ dựng mẫu và bản đồ) — [chi tiết](Decisions/D-026_amn8-video-workflow.md) | AC3, KPI-7, C3, R-18, R-19 | Accepted | 2026-11-06 |
 | D-027 | Dòng ghi nguồn ảnh 1918 trên video: "Source: H. Parmentier, 1918" (sách không ghi người chụp) — [chi tiết](Decisions/D-027_parmentier-photo-credit-wording.md) | C1, C7, PB-12, D-020 | Accepted | 2026-11-06 |
+| D-028 | Lưu video trong repo, mỗi file dưới 50 MiB; trợ lý dựng bản cuối (người dựng là dự phòng); phụ đề theo SRT owner tạo — [chi tiết](Decisions/D-028_store-videos-and-assistant-final-edit.md) | C2, C3, AC3, KPI-7, R-19, D-021, D-023 | Accepted | 2026-11-06 |
 | D-020 | Dùng ảnh di tích Đồng Dương trong sách Parmentier 1918 (miền công cộng) cho video thử của AMN-8 — [chi tiết](Decisions/D-020_use-public-domain-parmentier-1918-photos.md) | Gate 3, C1, C7 | Accepted (dòng ghi nguồn đổi theo D-027) | 2026-11-04 |
 
 ## 5. Open-question register
@@ -376,6 +378,9 @@ Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. R
 | SRC-183 | Owner trong chat: *"bận phải đổi tên các assert luôn chứ,. giọng trên ElevenLabs tui chọn rùi, ok đó"* | The owner | 2026-11-05 |
 | SRC-184 | Owner trong chat: *"Nichalia Schwartz, Eleven v4"* | The owner | 2026-11-05 |
 | SRC-185 | Owner trong chat: *"lưu lại quy trình này nhé, video tiếp theo cứ làm như vyaaj"* | The owner | 2026-11-06 |
+| SRC-186 | GitHub Docs, About large files on GitHub — https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-large-files-on-github : cảnh báo file trên 50 MiB, chặn file trên 100 MiB; nên giữ repo dưới 1 GB, chắc chắn dưới 5 GB | Trang chính thức | Kiểm tra 2026-11-06; [bản lưu](Evidence/SRC-186.txt) |
+| SRC-187 | Owner trong chat: *"vẫn lưu video, sửa quy tắt đi, bạn ko cầnn gen script đâu, sau khi có voice, tui tự bảo phần mềm gen script.  sau đó nhờ sonet đánh giá […] luôn nhé, nhớ cập kiến thức trên internet nữa"* | The owner | 2026-11-06 |
+| SRC-188 | Owner trong chat: *"hay tui post voice, để bạn làm phụ đề luôn?"* | The owner | 2026-11-06 |
 | SRC-74 | Podcastor, "How to Start a True Crime YouTube Channel" — https://podcastor.ai/blog/how-to-start-a-true-crime-youtube-channel | Hướng dẫn của công ty bán công cụ (Assumption) | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-74.txt); nguồn an toàn hơn và cảnh báo AP, Reuters |
 
 ## 8. Case studies (Hồ sơ tình huống thực chiến)

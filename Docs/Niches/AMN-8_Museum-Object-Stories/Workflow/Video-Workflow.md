@@ -2,7 +2,7 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 1.1 (2026-11-06): sửa theo kiểm độc lập lần 6 · 1.0 (2026-11-06) |
+| Version | 1.2 (2026-11-06): trợ lý dựng bản cuối, phụ đề theo SRT owner tạo, lưu video trong repo (D-028) · 1.1 (2026-11-06): sửa theo kiểm độc lập lần 6 · 1.0 (2026-11-06) |
 | Status | **Owner duyệt** ([D-026](../../../Decisions/D-026_amn8-video-workflow.md)): mọi video sau của ngách làm theo quy trình này |
 | Làm từ | Video thử 01 ([dong-duong-planetary-deity-2026](../Videos/dong-duong-planetary-deity-2026/Pilot-Brief.md)) |
 | Next step | Video 02 bắt đầu từ bước 1; số giờ thật của từng bước ghi ở `Results.md` của video 01 (KPI-7), rồi chép vào bảng §3 |
@@ -11,8 +11,8 @@
 | | |
 | :--- | :--- |
 | Mục tiêu | Mỗi video đi cùng một đường: brief → dữ kiện → kịch bản → tài nguyên → mẫu dựng → gói giao việc → giọng → người dựng → nghiệm thu → ghi số đo |
-| Owner làm | Duyệt kịch bản và tài nguyên mới, tạo file giọng, gửi gói và trả tiền người dựng, đăng |
-| Trợ lý làm | Brief, dữ kiện có nguồn, kịch bản, tài nguyên, bản đồ, mẫu dựng từng cảnh, gói giao việc, kiểm bản dựng |
+| Owner làm | Duyệt kịch bản và tài nguyên mới, tạo file giọng, xem và duyệt bản cuối, đăng |
+| Trợ lý làm | Brief, dữ kiện có nguồn, kịch bản, tài nguyên, bản đồ, mẫu dựng từng cảnh, gói giao việc (cho người dựng dự phòng), phụ đề, bản cuối |
 | Không làm ở đây | Đăng và đọc KPI (bước đăng của ngách); chọn ngách, công cụ, nguồn tư liệu mới (owner quyết) |
 
 ## 1. Các bước
@@ -24,9 +24,9 @@
 | 4 | Tài nguyên | Trợ lý; owner duyệt nguồn mới | Ảnh, bản đồ trong `images/` và `clips/`, tên file bắt đầu bằng mã (`VA-01_…`) | Máy kiểm mã và tên file; bản đồ không đường biên, không tới Hoàng Sa, Trường Sa |
 | 5 | Mẫu dựng | Trợ lý | Một đoạn mẫu cho mỗi cảnh (chưa có tiếng), và một bản ghép cả video gửi owner xem | Trợ lý xem từng khung trước khi gửi; owner góp ý theo mã cảnh |
 | 6 | Gói giao việc | Trợ lý | `Editor-Brief.md`: file giao, bảng cảnh, kiểu chữ, màu và hiệu ứng (§4a), từng cảnh (§4b), nghiệm thu | Máy kiểm bảng cảnh khớp kịch bản và mã VA khớp sổ tài nguyên |
-| 7 | Giọng | Owner | File giọng toàn bài (giọng Nichalia Schwartz, Eleven v4, D-025) | Trợ lý nghe tên riêng, độ dài, giọng ở cảnh trầm |
-| 8 | Người dựng | Owner | Gửi gói, thỏa thuận hạn và số lần sửa; 100.000 đồng cho video tới 3 phút (D-021) | — |
-| 9 | Nghiệm thu | Owner, trợ lý | Kiểm theo danh sách nghiệm thu của gói trước khi trả tiền | Đạt hết mới trả tiền |
+| 7 | Giọng và phụ đề | Owner tạo giọng; trợ lý làm phụ đề | File giọng toàn bài (giọng Nichalia Schwartz, Eleven v4, D-025); file phụ đề SRT: chữ là lời đọc của kịch bản, thời điểm lấy từ khoảng lặng của file giọng (D-028) | Trợ lý nghe tên riêng, độ dài, giọng ở cảnh trầm; câu nào lệch nhiều so với dự kiến thì nghe lại |
+| 8 | Dựng bản cuối | Trợ lý (người dựng thuê ngoài là dự phòng, D-021) | Bản cuối có giọng, độ dài cảnh và phụ đề theo SRT, âm lượng khoảng −14 LUFS, lưu ở `final/` (D-028) | Trợ lý xem từng khung trước khi gửi |
+| 9 | Nghiệm thu | Owner, trợ lý | Owner xem trên điện thoại (TikTok, YouTube); kiểm theo danh sách nghiệm thu của gói giao việc §8 | Đạt hết mới đăng; nếu dùng người dựng, đạt hết mới trả tiền |
 | 10 | Ghi số đo | Owner, trợ lý | `Results.md`: giờ từng bước, chi phí, thời gian chờ, số lần sửa | Số đo thật, không ghi ước tính thành số đo |
 
 ## 2. Kiểu dựng của kênh

@@ -203,6 +203,17 @@ def check_status_page():
         fail("Docs/Niches/*/Videos/*/Editor-Brief.md", "shot table stale or asset IDs (VA-n) disagree with the script; see the lines above, run python3 .github/scripts/editor_brief.py")
 
 
+def check_file_sizes():
+    """D-028: video and image files may live in the repository, each under 50 MiB (GitHub warns above it, SRC-186)."""
+    limit = 50 * 1024 * 1024
+    for base, dirs, names in os.walk(ROOT):
+        dirs[:] = [d for d in dirs if d not in (".git", "node_modules")]
+        for n in names:
+            path = os.path.join(base, n)
+            if not os.path.islink(path) and os.path.getsize(path) >= limit:
+                fail(os.path.relpath(path, ROOT), "file over 50 MiB (D-028); lower the bitrate or keep it outside the repository")
+
+
 AGENT_FILES = ("CLAUDE.md", "GEMINI.md")
 AGENT_PATH = re.compile(r"(?:`|@)((?:\.agents|\.claude|\.github|Docs|Tasks)/[^`\s)]+)")
 
@@ -286,6 +297,7 @@ def main():
     check_agent_paths()
     check_backbone()
     check_status_page()
+    check_file_sizes()
     if args.extract_mermaid:
         extract_mermaid(all_md, args.extract_mermaid)
 

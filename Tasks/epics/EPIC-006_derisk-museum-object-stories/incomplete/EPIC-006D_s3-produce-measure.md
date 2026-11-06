@@ -16,8 +16,8 @@ Giả định rủi ro nhất của AMN-8 ở [Discover AMN-8 §8b](../../../../
 
 ## 3. Acceptance criteria
 - [ ] 1. Thử giọng (S-2 §3a) xong, owner chọn giọng, trợ lý ghi decision record; file giọng toàn bài tạo từ S-2 §4, kiểm thẻ bằng lệnh `--allow` (PB-17). Giọng: Nichalia Schwartz, Eleven v4 (D-025); còn file toàn bài.
-- [ ] 2. Gói [Editor-Brief](../../../../Docs/Niches/AMN-8_Museum-Object-Stories/Videos/dong-duong-planetary-deity-2026/Editor-Brief.md) gửi người dựng kèm file ở §2 (D-021, R-19, C1).
-- [ ] 3. Bản dựng đạt 10 mục nghiệm thu của Editor-Brief §8 trước khi trả tiền (PB-4, PB-6, PB-7, PB-10, PB-12, PB-19, PB-20).
+- [ ] 2. Bản cuối do trợ lý dựng có giọng và phụ đề theo SRT owner tạo (D-028); người dựng thuê ngoài chỉ khi owner không duyệt: khi đó gói [Editor-Brief](../../../../Docs/Niches/AMN-8_Museum-Object-Stories/Videos/dong-duong-planetary-deity-2026/Editor-Brief.md) gửi người dựng kèm file ở §2 (D-021, R-19, C1).
+- [ ] 3. Bản dựng đạt 15 mục nghiệm thu của Editor-Brief §8 trước khi đăng (và trước khi trả tiền nếu dùng người dựng) (PB-4, PB-6, PB-7, PB-10, PB-12, PB-19, PB-20).
 - [ ] 4. Giờ của owner từng khâu, thời gian chờ, số lần sửa và giá đã trả ghi ở `Results.md` (KPI-7, R-18, R-19, C2, C3, AC3); ước tính không thay cho số đo.
 
 ## 5. Output

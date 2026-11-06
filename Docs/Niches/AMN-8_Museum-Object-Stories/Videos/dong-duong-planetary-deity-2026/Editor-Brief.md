@@ -5,7 +5,7 @@
 | Video | AMN-8, video thử 01; kịch bản [S-2](S2_facts-and-script.md) bản 0.9 (owner duyệt lời ở D-018) |
 | Giao ngày | Owner điền khi gửi; hạn nhận bản đầu: owner thỏa thuận với người dựng |
 | Giá | 100.000 đồng cho video tới 3 phút ([D-021](../../../../Decisions/D-021_outsource-video-editing.md)); số lần sửa đã gồm: owner thỏa thuận, e.g. 1 lần |
-| Trạng thái | Chưa gửi: chờ file giọng (S-2 §3a, §4) |
+| Trạng thái | Dự phòng: trợ lý dựng bản cuối ([D-028](../../../../Decisions/D-028_store-videos-and-assistant-final-edit.md)); gói này dùng khi owner chuyển sang người dựng. §4, §4a, §8 vẫn là thông số và danh sách nghiệm thu của bản cuối |
 
 Cách gửi: owner gửi người dựng file này (xuất PDF hoặc gửi nguyên văn) cùng các file ở §2. Người dựng không cần đọc tài liệu nào khác của dự án. Các mã như D-021, PB-4, R-19 và cột "Theo" ở §8 là để owner đối chiếu; người dựng bỏ qua.
 
