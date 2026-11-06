@@ -17,7 +17,8 @@ W, H, FPS = 1080, 1920, 30
 WHITE, OUTL, GOLD, BG = (255, 255, 255), (20, 20, 20), (222, 180, 90), (18, 22, 26)
 CARD, CARD_LINE, INK = (239, 232, 218), (150, 130, 100), (30, 30, 30)
 SAFE_L, SAFE_R = 120, W - 120          # side safe zone
-TITLE_CY, SUB_BOTTOM = 400, 1260        # title block centre, subtitle block bottom
+TITLE_CY, SUB_BOTTOM, SUB_SIZE = 400, 1460, 48   # title block centre; subtitle block bottom and size (D-029)
+FOCUS_Y = 860                            # D-029: the focal point of a camera box lands here, between the title and the subtitles
 MAX_BYTES = 50 * 1024 * 1024            # D-028: every file under 50 MiB (GitHub warns above it, SRC-186)
 LOUD_I, LOUD_TP, LOUD_LRA = -14, -1.5, 11   # editor brief section 4: about -14 LUFS (a convention), true peak at or below -1 dBTP
 FONTS = os.environ.get('FONTS', '')     # folder with BeVietnamPro-Bold.ttf and -Regular.ttf
@@ -29,14 +30,17 @@ def lerp(a, b, t): return a + (b - a) * t
 def rgba(im): return im.convert('RGBA')
 
 def cam(img, cx, cy, ch, w=W, h=H):
-    """Crop a box of height ch centred on (cx, cy) in source pixels, scaled to w x h.
+    """Crop a box of height ch around the focal point (cx, cy) in source pixels, scaled to w x h.
+    The focal point lands at FOCUS_Y of a full-height frame (D-029), not at its centre, so the
+    detail sits above the subtitles; the box is clamped to the image, so a whole-image box does not move.
     An image loaded at a higher resolution than the one the boxes were measured on carries
     box_scale (e.g. 1.47 for a full-size TIFF of a print JPEG); boxes are scaled by it."""
     k = getattr(img, 'box_scale', 1.0); cx, cy, ch = cx * k, cy * k, ch * k
     IW, IH = img.size; cw = ch * w / h
     cx = min(max(cx, cw / 2), IW - cw / 2) if cw < IW else IW / 2
-    cy = min(max(cy, ch / 2), IH - ch / 2) if ch < IH else IH / 2
-    return img.resize((w, h), Image.LANCZOS, box=(cx - cw / 2, cy - ch / 2, cx + cw / 2, cy + ch / 2))
+    top = cy - ch * (FOCUS_Y / H if h == H else 0.5)
+    top = min(max(top, 0), IH - ch) if ch < IH else (IH - ch) / 2
+    return img.resize((w, h), Image.LANCZOS, box=(cx - cw / 2, top, cx + cw / 2, top + ch))
 
 def path(keys, t):
     """keys: [(time, (cx, cy, ch)), ...]; eased in-out between keys."""
@@ -92,7 +96,7 @@ def text(txt, kind, x0=SAFE_L, x1=SAFE_R, cy=TITLE_CY):
             size -= 6
         lh = size * 1.15; top = cy - lh * len(lines) / 2
     else:
-        f = ImageFont.truetype(REG(), 54); lines = _wrap(txt, f, x1 - x0, d); lh = 54 * 1.3; top = SUB_BOTTOM - lh * len(lines)
+        f = ImageFont.truetype(REG(), SUB_SIZE); lines = _wrap(txt, f, x1 - x0, d); lh = SUB_SIZE * 1.3; top = SUB_BOTTOM - lh * len(lines)
         if len(lines) > 2: sys.exit(f'subtitle over two lines: {txt!r}')
     for i, ln in enumerate(lines): _line(d, ds, ((x0 + x1) / 2, top + i * lh), ln, f, WHITE, 2)
     SH = SH.filter(ImageFilter.GaussianBlur(6)); SH.alpha_composite(L); _cache[key] = SH; return SH

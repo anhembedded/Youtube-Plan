@@ -2,7 +2,7 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.9 (2026-11-06): sửa theo kiểm độc lập lần 6: dòng ghi nguồn ảnh 1918 thành "Source: H. Parmentier, 1918" (D-027); khung cận mặt nới để mắt, mũi, miệng nằm trong vùng an toàn; chín chấm ở SC-9 lên trên đầu tượng · 0.8 (2026-11-06): mẫu dựng cả 9 cảnh (VA-15 đến VA-23); kiểu chữ, màu, hiệu ứng ở Editor-Brief §4a; dòng ghi nguồn ảnh 1918 lên góc trên bên phải (góc dưới bị giao diện ứng dụng che); mũi tên ở SC-6 vẽ bằng hình vì font không có ký tự "→" · 0.7 (2026-11-05): mỗi tài nguyên có ID VA-n trong sổ tài nguyên §7; bảng lời và hình gọi tài nguyên bằng ID · 0.6 (2026-11-05): bản đồ làm sẵn từ dữ liệu miền công cộng Natural Earth, có đoạn chuyển động cho SC-5, SC-6, SC-7 (D-022) · 0.5 (2026-11-04): bảng lời và hình chia theo câu, thêm ảnh di tích Đồng Dương năm 1918 ở SC-5 (D-020) · 0.4 (2026-11-04): chuyển sang mẫu kịch bản (`.agents/templates/video-script.md`): bảng lời và hình gộp, chỉ đạo giọng, đầu vào cho công cụ giọng AI, chữ trên màn hình, âm thanh, sổ quyền tài nguyên, xuất và đăng; lời đọc không đổi · 0.3: sửa theo kiểm độc lập lần 2 · 0.2: theo lần 1 · 0.1: bản đầu |
+| Version | 1.0 (2026-11-06): phụ đề 48 px, đáy ở y 1460; điểm tập trung khung cận ở y 860; chữ và chín chấm của SC-9 dưới mặt tượng (D-029) · 0.9 (2026-11-06): sửa theo kiểm độc lập lần 6: dòng ghi nguồn ảnh 1918 thành "Source: H. Parmentier, 1918" (D-027); khung cận mặt nới để mắt, mũi, miệng nằm trong vùng an toàn; chín chấm ở SC-9 lên trên đầu tượng · 0.8 (2026-11-06): mẫu dựng cả 9 cảnh (VA-15 đến VA-23); kiểu chữ, màu, hiệu ứng ở Editor-Brief §4a; dòng ghi nguồn ảnh 1918 lên góc trên bên phải (góc dưới bị giao diện ứng dụng che); mũi tên ở SC-6 vẽ bằng hình vì font không có ký tự "→" · 0.7 (2026-11-05): mỗi tài nguyên có ID VA-n trong sổ tài nguyên §7; bảng lời và hình gọi tài nguyên bằng ID · 0.6 (2026-11-05): bản đồ làm sẵn từ dữ liệu miền công cộng Natural Earth, có đoạn chuyển động cho SC-5, SC-6, SC-7 (D-022) · 0.5 (2026-11-04): bảng lời và hình chia theo câu, thêm ảnh di tích Đồng Dương năm 1918 ở SC-5 (D-020) · 0.4 (2026-11-04): chuyển sang mẫu kịch bản (`.agents/templates/video-script.md`): bảng lời và hình gộp, chỉ đạo giọng, đầu vào cho công cụ giọng AI, chữ trên màn hình, âm thanh, sổ quyền tài nguyên, xuất và đăng; lời đọc không đổi · 0.3: sửa theo kiểm độc lập lần 2 · 0.2: theo lần 1 · 0.1: bản đầu |
 | Status | **Owner duyệt** bản 4 và font ([D-018](../../../../Decisions/D-018_pilot01-script-font-and-q009.md), 2026-11-04) |
 | Tests | A10, R-14 (không phải đọc lại tài liệu); câu mở cho KPI-1 |
 | Brief | [Pilot-Brief](Pilot-Brief.md) · Task [EPIC-006B](../../../../../Tasks/epics/EPIC-006_derisk-museum-object-stories/completed/EPIC-006B_s2-pilot-script.md) |
@@ -65,7 +65,7 @@ Mỗi đoạn có ID SC-n (góp ý ghi "SC-7"; ở tài liệu khác ghi "AMN-8 
 | SC-6 Nguồn gốc | 64–70 | The museum's record names no owner before a Paris dealer, Paul Mallon, who sold him in 1935. | Mẫu dựng: VA-20. VA-08 (dự phòng: ảnh tĩnh VA-10, VA-11): đường kẻ Paris → Cleveland chạy trên nền tối, chữ "1935: PAUL MALLON, PARIS → CLEVELAND"; không vẽ đoạn từ Việt Nam | F-2 |
 | SC-7 Câu trích 1935 | 70–88 | Hollis wrote that his features fit "an uncultivated and slightly barbarous mind." He meant the Cham people who carved him. That tells us about 1935, not about the Cham. Today, a Cham clan's ancestral hall in Đồng Dương keeps the temple's founding inscription. | Mẫu dựng: VA-21. a) VA-01 mặt tượng mờ phía sau; câu trích VA-14 hiện bằng chữ kèm "HOWARD HOLLIS, 1935". b) Câu trích gạch dần. c) VA-07: cùng khung bản đồ ở cuối SC-5, chấm Đồng Dương nhấp nháy, chữ "A CHAM CLAN TODAY" | F-5, F-15 |
 | SC-8 Bài học | 88–104 | So here's the lesson. What a museum writes about an object is not the object. It's someone's reading of it, written in a certain year, with that year's blind spots. When you read one, ask: who wrote it, and when? | Mẫu dựng: VA-22. Tấm nhãn hiện khi giọng tới "What a museum writes"; các vạch xám lần lượt hiện như dòng chữ của nhãn bảo tàng tới "blind spots", mờ đi ngay trước "who wrote it"; rồi chữ "WHO WROTE IT?" và "WHEN?" hiện từng dòng | — |
-| SC-9 Kết | 104–109 | And which of the nine planets is he? Even the museum's record doesn't say. | Mẫu dựng: VA-23. VA-01 mặt tượng, lùi chậm ra toàn thân; chín chấm nhỏ thành một hàng phía trên đầu tượng (không đặt trên mặt), một chấm có dấu "?"; chữ "WHICH PLANET?" | F-6 |
+| SC-9 Kết | 104–109 | And which of the nine planets is he? Even the museum's record doesn't say. | Mẫu dựng: VA-23. VA-01 mặt tượng, lùi chậm ra toàn thân; chín chấm nhỏ thành một hàng dưới mặt tượng, ngang thân dưới (không đặt trên mặt), một chấm có dấu "?"; chữ "WHICH PLANET?" | F-6 |
 
 Giới hạn về hình: video dựa trên một ảnh hiện vật, hai ảnh di tích năm 1918, chữ và bản đồ. Ba nguồn hình và chuyển động giảm nguy cơ bị coi là "trình chiếu ảnh" (SRC-5), nhưng không loại hẳn (A10, R-14).
 
@@ -142,7 +142,7 @@ So here's the lesson. What a museum writes about an object is not the object. It
 
 ## 5. Chữ trên màn hình và phụ đề
 - **Font:** Be Vietnam Pro, giấy phép SIL Open Font License 1.1, có bộ ký tự tiếng Việt (subset "vietnamese" trong METADATA của Google Fonts, SRC-154); owner kiểm chữ "ĐỒNG DƯƠNG" hiện đúng dấu khi dựng. Owner đã duyệt (C7, D-018).
-- **Chữ:** kiểu chữ, cỡ, màu, vị trí và hiệu ứng của chữ tiêu đề, phụ đề, dòng ghi nguồn, câu trích và tấm nhãn ở một chỗ: [Editor-Brief §4a](Editor-Brief.md#4a-kiểu-chữ-màu-và-hiệu-ứng) (tiêu đề Bold 90 px tâm ở y 400; phụ đề Regular 54 px, đáy ở y 1260). `TODO → De-risk phase`: chỉnh cỡ chữ khi owner xem trước trên điện thoại.
+- **Chữ:** kiểu chữ, cỡ, màu, vị trí và hiệu ứng của chữ tiêu đề, phụ đề, dòng ghi nguồn, câu trích và tấm nhãn ở một chỗ: [Editor-Brief §4a](Editor-Brief.md#4a-kiểu-chữ-màu-và-hiệu-ứng) (tiêu đề Bold 90 px tâm ở y 400; phụ đề Regular 48 px, đáy ở y 1460; điểm tập trung của khung cận ở y 860, D-029). `TODO → De-risk phase`: chỉnh cỡ chữ khi owner xem trước trên điện thoại.
 - **Khung cận và chữ theo đoạn** (vị trí tính trên ảnh print của hiện vật):
 
 | SC | Khung cận | Chữ |
@@ -155,7 +155,7 @@ So here's the lesson. What a museum writes about an object is not the object. It
 | SC-6 | Đường Paris → Cleveland | "1935: PAUL MALLON, PARIS → CLEVELAND" |
 | SC-7 | Câu trích, rồi bản đồ | "AN UNCULTIVATED AND SLIGHTLY BARBAROUS MIND" (HOWARD HOLLIS, 1935) → "A CHAM CLAN TODAY" |
 | SC-8 | Khung nhãn trống | "WHO WROTE IT?" → "WHEN?" |
-| SC-9 | Mặt tượng, lùi ra; chín chấm phía trên đầu tượng | "WHICH PLANET?" |
+| SC-9 | Mặt tượng, lùi ra; chín chấm và chữ dưới mặt tượng | "WHICH PLANET?" |
 - **Phụ đề:** cứng, tiếng Anh, suốt video, tối đa hai dòng.
 - **Vùng an toàn:** e.g. trên khung 1080×1920 giữ chữ và mặt tượng ngoài 240 px trên, 660 px dưới, 120 px mỗi bên. Con số này từ hướng dẫn của bên thứ ba, không phải trang chính thức của TikTok, và các nguồn khác nhau; owner kiểm bằng xem trước trong ứng dụng từng nền tảng trước khi đăng (`TODO → De-risk phase`, S-3).
 

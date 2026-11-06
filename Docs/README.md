@@ -106,6 +106,7 @@ Trang theo dõi cho owner (tự sinh từ các sổ): [Docs/Status.md](Status.md
 | 2026-11-04 | Phần mềm dựng: Adobe Premiere Pro ([D-019](Decisions/D-019_editing-software-premiere-pro.md)) | The owner | *"Dựng bằng adobe-premiere-pro, tui có sẵn"* (chat, 2026-11-04) |
 | 2026-11-04 | Dùng ảnh di tích Đồng Dương trong sách Parmentier 1918 ([D-020](Decisions/D-020_use-public-domain-parmentier-1918-photos.md)) | The owner | *"ok. cập nhận lại Kịch bản: lời và hình nhé"* (chat, 2026-11-04) |
 | 2026-11-04 | Thuê người dựng 100.000 đồng cho video tới 3 phút ([D-021](Decisions/D-021_outsource-video-editing.md)); khoản chi do owner quyết | The owner | *"phần edit tui quyết định thuê người làm tui, 3 phút 100k vnd"* (chat, 2026-11-04) |
+| 2026-11-06 | Kiểu dựng: điểm tập trung khung cận ở y 860, phụ đề 48 px đáy y 1460 ([D-029](Decisions/D-029_subtitles-lower-focal-point-higher.md)) | The owner | *"chọn D, đúng rùi, chỉnh tọa độ của điểm tập trung lên trên là được, nên updat spec chug nhé"*; *"thế thì cân nhắc dời sub xuống luôn"* (chat, 2026-11-06) |
 | 2026-11-06 | Lưu video trong repo (mỗi file dưới 50 MiB); trợ lý dựng bản cuối, phụ đề theo SRT owner tạo từ giọng ([D-028](Decisions/D-028_store-videos-and-assistant-final-edit.md)) | The owner | *"vẫn lưu video, sửa quy tắt đi, bạn ko cầnn gen script đâu, sau khi có voice, tui tự bảo phần mềm gen script"* (chat, 2026-11-06) |
 | 2026-11-06 | Quy trình làm video của AMN-8: video sau làm như video thử 01 ([D-026](Decisions/D-026_amn8-video-workflow.md)) | The owner | *"lưu lại quy trình này nhé, video tiếp theo cứ làm như vyaaj"* (chat, 2026-11-06) |
 | 2026-11-05 | Giọng loạt thử AMN-8: Nichalia Schwartz, Eleven v4 ([D-025](Decisions/D-025_amn8-pilot-voice-nichalia-schwartz.md)) | The owner | *"Nichalia Schwartz, Eleven v4"* (chat, 2026-11-05) |
@@ -145,6 +146,7 @@ Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nh�
 | D-026 | Quy trình làm video của AMN-8 (10 bước, kiểu dựng của kênh, công cụ dựng mẫu và bản đồ) — [chi tiết](Decisions/D-026_amn8-video-workflow.md) | AC3, KPI-7, C3, R-18, R-19 | Accepted | 2026-11-06 |
 | D-027 | Dòng ghi nguồn ảnh 1918 trên video: "Source: H. Parmentier, 1918" (sách không ghi người chụp) — [chi tiết](Decisions/D-027_parmentier-photo-credit-wording.md) | C1, C7, PB-12, D-020 | Accepted | 2026-11-06 |
 | D-028 | Lưu video trong repo, mỗi file dưới 50 MiB; trợ lý dựng bản cuối (người dựng là dự phòng); phụ đề theo SRT owner tạo — [chi tiết](Decisions/D-028_store-videos-and-assistant-final-edit.md) | C2, C3, AC3, KPI-7, R-19, D-021, D-023 | Accepted | 2026-11-06 |
+| D-029 | Kiểu dựng: điểm tập trung khung cận ở y 860; phụ đề 48 px, đáy y 1460 — [chi tiết](Decisions/D-029_subtitles-lower-focal-point-higher.md) | PB-6, PB-19, D-026 | Accepted | 2026-11-06 |
 | D-020 | Dùng ảnh di tích Đồng Dương trong sách Parmentier 1918 (miền công cộng) cho video thử của AMN-8 — [chi tiết](Decisions/D-020_use-public-domain-parmentier-1918-photos.md) | Gate 3, C1, C7 | Accepted (dòng ghi nguồn đổi theo D-027) | 2026-11-04 |
 
 ## 5. Open-question register
@@ -390,6 +392,9 @@ Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. R
 | SRC-194 | TikTok Community Guidelines, Integrity and Authenticity — https://www.tiktok.com/community-guidelines/en/integrity-authenticity : gắn nhãn nội dung AI hay chỉnh sửa nhiều "that shows realistic-looking scenes or people" | Chính sách TikTok | Kiểm tra 2026-11-06; [bản lưu](Evidence/SRC-194.txt) |
 | SRC-195 | Netflix, English (USA) Timed Text Style Guide — https://partnerhelp.netflixstudios.com/hc/en-us/articles/217350977-English-USA-Timed-Text-Style-Guide : 42 ký tự mỗi dòng, tối đa 2 dòng, người lớn tới 20 ký tự mỗi giây | Chuẩn phụ đề của một nền tảng (thứ cấp với dự án) | Kiểm tra 2026-11-06; [bản lưu](Evidence/SRC-195.txt) |
 | SRC-196 | YouTube Help, Stable volume — https://support.google.com/youtube/answer/14106294 : YouTube tự cân âm lượng khi xem; trang không nêu mức LUFS mục tiêu | Trang chính thức | Kiểm tra 2026-11-06; [bản lưu](Evidence/SRC-196.txt) |
+| SRC-197 | Owner trong chat: *"tại sao script làm ở gần giữ vậy, nó che khá nhiều chi tiết á, dời nó được ko"* | The owner | 2026-11-06 |
+| SRC-198 | Owner trong chat: *"chọn D, đúng rùi, chỉnh tọa độ của điểm tập trung lên trên là được, nên updat spec chug nhé"* | The owner | 2026-11-06 |
+| SRC-199 | Owner trong chat: *"thế thì cân nhắc dời sub xuống luôn"* | The owner | 2026-11-06 |
 | SRC-74 | Podcastor, "How to Start a True Crime YouTube Channel" — https://podcastor.ai/blog/how-to-start-a-true-crime-youtube-channel | Hướng dẫn của công ty bán công cụ (Assumption) | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-74.txt); nguồn an toàn hơn và cảnh báo AP, Reuters |
 
 ## 8. Case studies (Hồ sơ tình huống thực chiến)

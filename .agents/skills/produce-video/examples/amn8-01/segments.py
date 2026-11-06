@@ -23,7 +23,7 @@ FIG167 = img('VA-02_parmentier-1918-fig167-dong-duong-I-central-tower.jpg')
 FIG2 = img('VA-03_parmentier-1918-fig2-dong-duong-enclosure-walls.jpg')
 def clip(n): return R.Clip(os.path.join(VID, 'clips', n))
 FULL = (IW / 2, IH / 2, IH); FACE = (1050, 940, 1000); BROW = (1050, 900, 700); TORSO = (1050, 1500, 2600)
-DAGGER = (1640, 1960, 820); DAGGER2 = (1640, 1960, 680); RELIEF = (1100, 2820, 900); MOUTH = (1100, 2800, 560)
+DAGGER = (1640, 1860, 820); DAGGER2 = (1640, 1860, 680); RELIEF = (1100, 2820, 900); MOUTH = (1100, 2800, 560)
 CREDIT = 'Source: H. Parmentier, 1918'
 
 def sc1(vo, d):
@@ -50,7 +50,7 @@ def sc3(vo, d):
 def sc4(vo, d):
     m = R.marks(vo, d)
     def f(t):
-        fr = R.rgba(R.cam(STATUE, *R.path([(0, (1100, 2600, 1500)), (2.0, RELIEF), (d, MOUTH)], t)))
+        fr = R.rgba(R.cam(STATUE, *R.path([(0, (1100, 2760, 1500)), (2.0, RELIEF), (d, MOUTH)], t)))
         R.put(fr, R.text('1935: A FANTASTIC MONSTER', 'title'), R.fade(t, 0.5, m[1] - 0.1)); R.put(fr, R.text('TODAY: FACE OF GLORY', 'title'), R.fade(t, m[1], d + 1)); return fr
     return f
 def landscape(im, t, dur, width=1300, top=560):
@@ -61,7 +61,7 @@ def sc5(vo, d):
     m = R.marks(vo, d); a, b = m[1], m[2]; c = clip('VA-06_map-coast.mp4')
     def f(t):
         if t < a:
-            fr = R.rgba(R.cam(FIG167, *R.path([(0, (780, 1240, 1500)), (a, (780, 760, 1500))], t)))
+            fr = R.rgba(R.cam(FIG167, *R.path([(0, (780, 1100, 1450)), (a, (780, 700, 1450))], t)))
             R.put(fr, R.text('ĐỒNG DƯƠNG · 875', 'title'), R.fade(t, 0.2, a)); R.put(fr, R.text(CREDIT, 'credit'), 1)
         elif t < b:
             fr = landscape(FIG2, t - a, b - a); R.put(fr, R.text('EXCAVATED 1901–1902', 'title'), R.fade(t, a, b)); R.put(fr, R.text(CREDIT, 'credit'), 1)
@@ -128,13 +128,13 @@ def sc9(vo, d):
         for i in range(9):
             v = R.ease((t - 2.0 - i * 0.12) / 0.3)
             if v <= 0: continue
-            x, y = 220 + i * 80, 300
+            x, y = 220 + i * 80, 1110
             if i == 4:
                 dr.ellipse([x - 26, y - 26, x + 26, y + 26], outline=R.GOLD + (int(255 * v),), width=5)
                 dr.text((x, y), '?', font=ImageFont.truetype(R.BOLD(), 40), fill=R.GOLD + (int(255 * v),), anchor='mm')
             else:
                 dr.ellipse([x - 12, y - 12, x + 12, y + 12], fill=R.GOLD + (int(255 * v),))
-        R.put(fr, R.text('WHICH PLANET?', 'title', cy=440), R.fade(t, 2.0, d + 1)); return fr
+        R.put(fr, R.text('WHICH PLANET?', 'title', cy=1225), R.fade(t, 2.0, d + 1)); return fr  # below the face: the statue's head sits at the title height here
     return f
 
 SEGMENTS = {1: (10, sc1, 'VA-18_sample-sc1.mp4'), 2: (5, sc2, 'VA-15_sample-sc2.mp4'), 3: (15, sc3, 'VA-16_sample-sc3.mp4'),

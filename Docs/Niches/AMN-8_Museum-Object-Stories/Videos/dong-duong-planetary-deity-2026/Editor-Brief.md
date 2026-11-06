@@ -61,14 +61,15 @@ Lời đọc đã có sẵn trong file giọng; người dựng khớp hình the
 | SC-6 Nguồn gốc | 64–70 | The museum's record names no owner before a Paris dealer, Paul Mallon, who sold him in 1935. | Mẫu dựng: VA-20. VA-08 (dự phòng: ảnh tĩnh VA-10, VA-11): đường kẻ Paris → Cleveland chạy trên nền tối, chữ "1935: PAUL MALLON, PARIS → CLEVELAND"; không vẽ đoạn từ Việt Nam |
 | SC-7 Câu trích 1935 | 70–88 | Hollis wrote that his features fit "an uncultivated and slightly barbarous mind." He meant the Cham people who carved him. That tells us about 1935, not about the Cham. Today, a Cham clan's ancestral hall in Đồng Dương keeps the temple's founding inscription. | Mẫu dựng: VA-21. a) VA-01 mặt tượng mờ phía sau; câu trích VA-14 hiện bằng chữ kèm "HOWARD HOLLIS, 1935". b) Câu trích gạch dần. c) VA-07: cùng khung bản đồ ở cuối SC-5, chấm Đồng Dương nhấp nháy, chữ "A CHAM CLAN TODAY" |
 | SC-8 Bài học | 88–104 | So here's the lesson. What a museum writes about an object is not the object. It's someone's reading of it, written in a certain year, with that year's blind spots. When you read one, ask: who wrote it, and when? | Mẫu dựng: VA-22. Tấm nhãn hiện khi giọng tới "What a museum writes"; các vạch xám lần lượt hiện như dòng chữ của nhãn bảo tàng tới "blind spots", mờ đi ngay trước "who wrote it"; rồi chữ "WHO WROTE IT?" và "WHEN?" hiện từng dòng |
-| SC-9 Kết | 104–109 | And which of the nine planets is he? Even the museum's record doesn't say. | Mẫu dựng: VA-23. VA-01 mặt tượng, lùi chậm ra toàn thân; chín chấm nhỏ thành một hàng phía trên đầu tượng (không đặt trên mặt), một chấm có dấu "?"; chữ "WHICH PLANET?" |
+| SC-9 Kết | 104–109 | And which of the nine planets is he? Even the museum's record doesn't say. | Mẫu dựng: VA-23. VA-01 mặt tượng, lùi chậm ra toàn thân; chín chấm nhỏ thành một hàng dưới mặt tượng, ngang thân dưới (không đặt trên mặt), một chấm có dấu "?"; chữ "WHICH PLANET?" |
 <!-- END SHOTS -->
 
 ## 4. Thông số
 - **Video dọc 9:16: rộng 1080 px, cao 1920 px** (trong phần mềm dựng: Width 1080, Height 1920; không phải 1920×1080 ngang), e.g. 30 khung hình mỗi giây; xuất MP4 (H.264, âm thanh AAC). Tên file: `amn8-01-dong-duong-planetary-deity-v1.mp4` (bản sửa: `-v2`, `-v3`).
 - Ảnh ngang VA-03 (1510×930): đặt ngang hết bề rộng khung trên nền tối, lia chậm từ trái sang phải; không kéo giãn, không cắt mất tường bao. VA-01 và VA-02 là ảnh dọc, phủ kín khung được.
 - Phụ đề tiếng Anh gắn cứng suốt video; chữ tiêu đề từng cảnh; kiểu chữ, màu và hiệu ứng ở §4a.
-- Vùng an toàn: giữ chữ ngoài e.g. 240 px trên, 660 px dưới, 120 px mỗi bên (giao diện TikTok và Reels che các phần này). Mặt tượng: mắt, mũi, miệng nằm trong vùng an toàn; khi cận mặt, viền đầu và bông tai được ra ngoài lề hai bên.
+- Vùng an toàn: giữ chữ tiêu đề ngoài e.g. 240 px trên, 120 px mỗi bên. Phụ đề có chủ ý lấn vào 660 px dưới (vùng giao diện TikTok, Reels thường che, theo khuôn mẫu của bên thứ ba) khoảng 200 px, đáy ở y 1460 ([D-029](../../../../Decisions/D-029_subtitles-lower-focal-point-higher.md)): khi đăng TikTok và Reels, dòng mô tả chỉ một dòng, và owner xem bản nháp trong ứng dụng trước khi đăng.
+- **Điểm tập trung:** chi tiết chính của mỗi khung cận (mặt, con dao, tấm phù điêu) đặt ở y 860, giữa đáy chữ tiêu đề và đỉnh phụ đề, không đặt ở giữa khung (D-029). Mắt, mũi, miệng tượng nằm trong khoảng y 500–1335; khi cận mặt, viền đầu và bông tai được ra ngoài lề hai bên. Không đặt chữ hay hình trang trí lên mặt tượng thờ.
 - Âm thanh: chỉ giọng đọc, chuẩn hóa khoảng −14 LUFS, đỉnh không quá −1 dBTP. −14 LUFS là thông lệ; YouTube tự cân âm lượng nhưng không công bố mức mục tiêu (SRC-196), TikTok và Reels cũng không. AAC 48 kHz.
 - Màu và nén: hệ màu BT.709 (YouTube khuyên cho video SDR, SRC-190), H.264 High. Bản lưu trong repo dưới 50 MiB (D-028), nên bitrate thấp hơn mức YouTube khuyên (8 Mbps cho 1080p, SRC-190); nếu cần chất lượng cao hơn khi đăng, xuất thêm một bản bitrate cao giữ ngoài repo.
 - Không có logo, watermark hay đoạn kết của phần mềm dựng.
@@ -78,8 +79,8 @@ Mẫu dựng VA-15 đến VA-23 làm đúng theo bảng này; khi mẫu và bả
 
 | Kiểu | Font, cỡ | Màu | Vị trí | Hiệu ứng |
 | :--- | :--- | :--- | :--- | :--- |
-| Chữ tiêu đề cảnh | VA-12 Bold, 90 px; dài quá một dòng thì giảm tới 72 px, vẫn dài thì về lại 90 px và xuống hai dòng (không quá 2 dòng); chữ in hoa; khoảng dòng 1,15 lần cỡ chữ | Trắng #FFFFFF, viền 2 px #141414, bóng đen 90% dày thêm 8 px quanh chữ, lệch (3, 4) px, mờ 6 px | Giữa theo chiều ngang, tâm khối chữ ở y 400; lề 120 px mỗi bên. SC-2: tâm chữ ở x 270 ("1935") và x 810 ("TODAY"). SC-9: tâm ở y 440 | Hiện dần 0,3 giây, tắt dần 0,3 giây |
-| Phụ đề | VA-12 Regular, 54 px; khoảng dòng 1,3 lần cỡ chữ; tối đa 2 dòng, khoảng 44 ký tự mỗi lần hiện; ngắt ở dấu câu; chữ đúng nguyên văn lời đọc ở bảng cảnh (chữ hoa, chữ thường như lời đọc), không có thẻ giọng | Như chữ tiêu đề | Giữa; đáy khối chữ ở y 1260 | Cắt cứng; mỗi lần hiện một đoạn khoảng 44 ký tự, khớp file giọng (theo VA-24) |
+| Chữ tiêu đề cảnh | VA-12 Bold, 90 px; dài quá một dòng thì giảm tới 72 px, vẫn dài thì về lại 90 px và xuống hai dòng (không quá 2 dòng); chữ in hoa; khoảng dòng 1,15 lần cỡ chữ | Trắng #FFFFFF, viền 2 px #141414, bóng đen 90% dày thêm 8 px quanh chữ, lệch (3, 4) px, mờ 6 px | Giữa theo chiều ngang, tâm khối chữ ở y 400; lề 120 px mỗi bên. SC-2: tâm chữ ở x 270 ("1935") và x 810 ("TODAY"). SC-9: tâm ở y 1225, dưới mặt tượng | Hiện dần 0,3 giây, tắt dần 0,3 giây |
+| Phụ đề | VA-12 Regular, 48 px; khoảng dòng 1,3 lần cỡ chữ; tối đa 2 dòng, khoảng 44 ký tự mỗi lần hiện; ngắt ở dấu câu; chữ đúng nguyên văn lời đọc ở bảng cảnh (chữ hoa, chữ thường như lời đọc), không có thẻ giọng | Như chữ tiêu đề | Giữa; đáy khối chữ ở y 1460 (D-029) | Cắt cứng; mỗi lần hiện một đoạn khoảng 44 ký tự, khớp file giọng (theo VA-24) |
 | Dòng ghi nguồn ảnh 1918 ("Source: H. Parmentier, 1918") | VA-12 Regular, 30 px | Trắng, độ đục 85%, bóng mờ 3 px | Góc trên bên phải: canh phải ở x 960, đỉnh chữ ở y 250 | Hiện suốt thời gian ảnh VA-02, VA-03 hiện |
 | Câu trích 1935 (SC-7) | VA-12 Bold, 76 px, trong ngoặc kép, chữ in hoa: "AN UNCULTIVATED AND SLIGHTLY BARBAROUS MIND"; khoảng dòng 92 px; tên "HOWARD HOLLIS, 1935" Regular 42 px, cách dòng cuối 30 px | Trắng như chữ tiêu đề; tên màu vàng #DEB45A | Giữa; đỉnh dòng đầu ở y 560, tên ngay dưới | Hiện dần 0,3 giây; ở câu "That tells us about 1935" một đường vàng #DEB45A dày 8 px gạch ngang giữa chiều cao chữ, lần lượt từng dòng, từ trái sang phải, cả câu trong 1,5 giây |
 | Chữ trên tấm nhãn (SC-8) | VA-12 Bold, 50 px | Đen #1E1E1E trên nền kem #EFE8DA, viền #968264 4 px | Tấm nhãn x 480–960, y 560–980; "WHO WROTE IT?" ở y 700, "WHEN?" ở y 820 | Tấm nhãn độ đục 96%, bóng đen 43% lệch (6, 8) px; hiện dần 0,6 giây khi giọng tới "What a museum writes"; 7 vạch xám #968C7D (độ đục 78%) dày 18 px, bo tròn, cách nhau 50 px từ y 620, lề trong 40 px, dài 45–92% bề rộng, lần lượt chạy từ trái sang phải tới "When you read one", mờ đi 0,4 giây ngay trước "who wrote it"; mỗi dòng chữ hiện dần 0,4 giây đúng lúc giọng đọc tới. Không để tấm nhãn trống quá 1 giây |
@@ -89,8 +90,8 @@ Mẫu dựng VA-15 đến VA-23 làm đúng theo bảng này; khi mẫu và bả
 - **Nền tối** (khi ảnh không phủ kín khung, và nền bản đồ): #12161A.
 - **Màn chia đôi** (SC-2): hai nửa rộng 540 px, vạch giữa trắng 6 px, độ đục 90%.
 - **Nền mờ** (SC-7 câu 1, 2): mặt tượng VA-01 làm mờ (Gaussian 14 px) và phủ nền tối #12161A 55%.
-- **Chín chấm** (SC-9): một hàng 9 chấm vàng #DEB45A bán kính 12 px ở y 300 (phía trên đầu tượng, không đặt trên mặt), cách nhau 80 px từ x 220; chấm thứ 5 là vòng tròn bán kính 26 px có dấu "?" (Bold 40 px) ở giữa; chấm đầu hiện ở giây 2,0, mỗi chấm hiện dần 0,3 giây, cách nhau 0,12 giây.
-- **Khung cận** trên ảnh VA-01 (2125×3400; tâm x, tâm y, chiều cao vùng cắt, tính bằng px của ảnh gốc; chiều rộng = chiều cao × 0,5625): toàn thân (1062, 1700, 3400); thân (1050, 1500, 2600); mặt (1050, 940, 1000); ria và lông mày (1050, 900, 700); con dao (1640, 1960, 820), rồi (1640, 1960, 680); bệ (1100, 2600, 1500); tấm phù điêu (1100, 2820, 900); miệng tấm phù điêu (1100, 2800, 560). Trên VA-02 (1560×2100): (780, 1240, 1500) lia tới (780, 760, 1500).
+- **Chín chấm** (SC-9): một hàng 9 chấm vàng #DEB45A bán kính 12 px ở y 1110, và chữ "WHICH PLANET?" tâm ở y 1225, cả hai ngang vùng thân dưới, dưới mặt tượng (lúc lùi ra, đầu tượng nằm đúng chỗ chữ tiêu đề thường đặt), cách nhau 80 px từ x 220; chấm thứ 5 là vòng tròn bán kính 26 px có dấu "?" (Bold 40 px) ở giữa; chấm đầu hiện ở giây 2,0, mỗi chấm hiện dần 0,3 giây, cách nhau 0,12 giây.
+- **Khung cận** trên ảnh VA-01 (2125×3400; điểm tập trung x, y và chiều cao vùng cắt, tính bằng px của ảnh gốc; điểm tập trung hiện ở y 860 của khung; chiều rộng = chiều cao × 0,5625): toàn thân (1062, 1700, 3400); thân (1050, 1500, 2600); mặt (1050, 940, 1000); ria và lông mày (1050, 900, 700); con dao (1640, 1860, 820), rồi (1640, 1860, 680); bệ (1100, 2760, 1500); tấm phù điêu (1100, 2820, 900); miệng tấm phù điêu (1100, 2800, 560). Trên VA-02 (1560×2100): (780, 1100, 1450) lia tới (780, 700, 1450); không để lộ dòng chú thích in ở chân ảnh.
 
 ### 4b. Từng cảnh
 | Cảnh | Mẫu | Hình và chuyển động | Chữ |
@@ -103,7 +104,7 @@ Mẫu dựng VA-15 đến VA-23 làm đúng theo bảng này; khi mẫu và bả
 | SC-6 (6 giây) | VA-20 | VA-08 | "1935: PAUL MALLON, PARIS → CLEVELAND" |
 | SC-7 (18 giây) | VA-21 | Câu 1, 2: nền mờ; câu 3: gạch câu trích; câu 4: VA-07 | Câu trích và tên; "A CHAM CLAN TODAY" ở câu 4 |
 | SC-8 (16 giây) | VA-22 | VA-01 đặt lệch trái, phóng rất nhẹ; tấm nhãn bên phải hiện ở "What a museum writes", vạch xám chạy như dòng chữ | "WHO WROTE IT?" ở chữ "who wrote it", "WHEN?" ở chữ "and when" |
-| SC-9 (5 giây) | VA-23 | Từ mặt lùi ra toàn thân | Chín chấm phía trên đầu tượng và "WHICH PLANET?" từ giây 2 |
+| SC-9 (5 giây) | VA-23 | Từ mặt lùi ra toàn thân | Chín chấm và "WHICH PLANET?" dưới mặt tượng, từ giây 2 |
 
 Giây của từng cảnh và lúc chữ đổi trong mẫu là ước tính theo số ký tự của lời; khi có file giọng VA-13, canh theo giọng thật.
 
@@ -138,7 +139,7 @@ Khi owner trả tiền, quyền với video đã dựng thuộc về owner. Ngư
 | 12 | Phụ đề gắn cứng, đúng nguyên văn lời đọc, khớp giọng VA-13 từng câu; có file SRT | PB-19, §6 |
 | 13 | Chỉ có giọng đọc, âm lượng khoảng −14 LUFS; cắt thẳng, không hiệu ứng chuyển cảnh có sẵn | PB-7, §4a |
 | 14 | Hiệu ứng riêng đúng §4a, §4b: màn chia đôi SC-2, gạch câu trích SC-7, tấm nhãn SC-8, chín chấm SC-9 phía trên đầu tượng | §4a, §4b |
-| 15 | Trên từng khung: chữ trong vùng an toàn; mắt, mũi, miệng tượng không nằm trong 660 px dưới hay 240 px trên | §4, PB-19 |
+| 15 | Trên từng khung: chữ tiêu đề trong vùng an toàn; phụ đề đáy ở y 1460; chi tiết chính quanh y 860; mắt, mũi, miệng tượng trong khoảng y 500–1335, không có chữ đè lên mặt | §4, PB-19 |
 
 Đạt cả 15 mục thì trả tiền. Mục nào không đạt thì ghi lại và gửi người dựng sửa trong số lần sửa đã thỏa thuận.
 
