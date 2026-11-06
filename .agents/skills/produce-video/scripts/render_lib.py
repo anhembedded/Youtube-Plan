@@ -18,6 +18,7 @@ WHITE, OUTL, GOLD, BG = (255, 255, 255), (20, 20, 20), (222, 180, 90), (18, 22, 
 CARD, CARD_LINE, INK = (239, 232, 218), (150, 130, 100), (30, 30, 30)
 SAFE_L, SAFE_R = 120, W - 120          # side safe zone
 TITLE_CY, SUB_BOTTOM, SUB_SIZE = 400, 1460, 48   # title block centre; subtitle block bottom and size (D-029)
+TITLE_LOW_CY = 1240                      # lower title band, for frames where a protected face sits in the upper band
 FOCUS_Y = 860                            # D-029: the focal point of a camera box lands here, between the title and the subtitles
 MAX_BYTES = 50 * 1024 * 1024            # D-028: every file under 50 MiB (GitHub warns above it, SRC-186)
 LOUD_I, LOUD_TP, LOUD_LRA = -14, -1.5, 11   # editor brief section 4: about -14 LUFS (a convention), true peak at or below -1 dBTP
@@ -29,7 +30,13 @@ def ease(t): t = max(0., min(1., t)); return t * t * (3 - 2 * t)
 def lerp(a, b, t): return a + (b - a) * t
 def rgba(im): return im.convert('RGBA')
 
-def cam(img, cx, cy, ch, w=W, h=H):
+# Protected regions (D-029 follow-up): faces of sacred figures and other areas no text may cover.
+# A video file sets img.protect = [(x0, y0, x1, y1), ...] in the source pixels the camera boxes use;
+# cam() maps them into the current frame and put() records any layer that overlaps one.
+_PROT, VIOLATIONS, _CTX = [], [], {}
+def _frame_start(sc, t): _PROT.clear(); _CTX.update(sc=sc, t=t)
+
+def cam(img, cx, cy, ch, w=W, h=H, ox=0, oy=0):
     """Crop a box of height ch around the focal point (cx, cy) in source pixels, scaled to w x h.
     The focal point lands at FOCUS_Y of a full-height frame (D-029), not at its centre, so the
     detail sits above the subtitles; the box is clamped to the image, so a whole-image box does not move.
@@ -40,7 +47,12 @@ def cam(img, cx, cy, ch, w=W, h=H):
     cx = min(max(cx, cw / 2), IW - cw / 2) if cw < IW else IW / 2
     top = cy - ch * (FOCUS_Y / H if h == H else 0.5)
     top = min(max(top, 0), IH - ch) if ch < IH else (IH - ch) / 2
-    return img.resize((w, h), Image.LANCZOS, box=(cx - cw / 2, top, cx + cw / 2, top + ch))
+    left = cx - cw / 2; s = h / ch
+    for x0, y0, x1, y1 in getattr(img, 'protect', []):
+        r = (ox + (x0 * k - left) * s, oy + (y0 * k - top) * s, ox + (x1 * k - left) * s, oy + (y1 * k - top) * s)
+        r = (max(r[0], ox), max(r[1], oy), min(r[2], ox + w), min(r[3], oy + h))
+        if r[0] < r[2] and r[1] < r[3]: _PROT.append(r)
+    return img.resize((w, h), Image.LANCZOS, box=(left, top, cx + cw / 2, top + ch))
 
 def path(keys, t):
     """keys: [(time, (cx, cy, ch)), ...]; eased in-out between keys."""
@@ -101,8 +113,16 @@ def text(txt, kind, x0=SAFE_L, x1=SAFE_R, cy=TITLE_CY):
     for i, ln in enumerate(lines): _line(d, ds, ((x0 + x1) / 2, top + i * lh), ln, f, WHITE, 2)
     SH = SH.filter(ImageFilter.GaussianBlur(6)); SH.alpha_composite(L); _cache[key] = SH; return SH
 
+_bbox = {}
 def put(fr, layer, a):
     if a <= 0: return
+    key = id(layer)
+    if key not in _bbox: _bbox[key] = layer.getchannel('A').point(lambda v: 255 if v > 96 else 0).getbbox()
+    b = _bbox[key]
+    if b and a > 0.3:
+        for r in _PROT:
+            if b[0] < r[2] and b[2] > r[0] and b[1] < r[3] and b[3] > r[1]:
+                VIOLATIONS.append((_CTX.get('sc'), round(_CTX.get('t', 0), 2), b, tuple(int(v) for v in r))); break
     if a < 1:
         layer = layer.copy(); layer.putalpha(layer.getchannel('A').point(lambda v: int(v * a)))
     fr.alpha_composite(layer)
@@ -242,10 +262,21 @@ def run(video_dir, segments, out_dir, argv):
         dur, mk, _ = segments[sc]; fn = mk(vo[sc], dur)
         S = _cue_chunks(cues, spans[sc][0], spans[sc][1]) if cues else subs(vo[sc], dur)
         def f(t):
-            fr = fn(t)
+            _frame_start(sc, t); fr = fn(t)
             for a, b, c in S: put(fr, text(c, 'sub'), 1 if a <= t < b else 0)
             return fr
         return f
+    def report():
+        if not VIOLATIONS: return True
+        seen = {}
+        for sc, t, b, r in VIOLATIONS: seen.setdefault(sc, []).append(t)
+        for sc, ts in sorted(seen.items()): print(f'TEXT ON A PROTECTED REGION: SC-{sc} at {ts[0]:.2f}-{ts[-1]:.2f} s ({len(ts)} frames)')
+        return False
+    if argv and argv[0] == 'check':   # every frame of the scenes, no encoding: fails on text over a protected region
+        for sc in [int(a) for a in argv[1:]] or sorted(segments):
+            f = frame_fn(sc)
+            for i in range(nframes(segments[sc][0])): f(i / FPS)
+        ok = report(); print('check: ' + ('OK, no text on a protected region' if ok else 'FAILED')); sys.exit(0 if ok else 1)
     if argv and argv[0] == 'stills':
         for sc in map(int, argv[1:]):
             dur = segments[sc][0]; f = frame_fn(sc); ts = [round((dur * k / 5 + 0.2) * FPS) for k in range(5)]
@@ -260,6 +291,7 @@ def run(video_dir, segments, out_dir, argv):
     full = 'full' in argv or 'final' in opt; todo = [int(a) for a in argv if a.isdigit()] or sorted(segments)
     for sc in todo:
         encode(os.path.join(out_dir, segments[sc][2]), segments[sc][0], frame_fn(sc), 'final' if 'final' in opt else 'sample'); print('done', segments[sc][2], flush=True)
+    if not report(): sys.exit('text covers a protected region; fix the camera box or the text position')
     if full:
         lst = os.path.join(out_dir, 'list.txt')
         open(lst, 'w').write(''.join(f"file '{segments[s][2]}'\n" for s in sorted(segments)))

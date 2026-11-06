@@ -395,6 +395,7 @@ Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. R
 | SRC-197 | Owner trong chat: *"tại sao script làm ở gần giữ vậy, nó che khá nhiều chi tiết á, dời nó được ko"* | The owner | 2026-11-06 |
 | SRC-198 | Owner trong chat: *"chọn D, đúng rùi, chỉnh tọa độ của điểm tập trung lên trên là được, nên updat spec chug nhé"* | The owner | 2026-11-06 |
 | SRC-199 | Owner trong chat: *"thế thì cân nhắc dời sub xuống luôn"* | The owner | 2026-11-06 |
+| SRC-200 | Owner trong chat (kèm hai ảnh chụp SC-2 ở giây 12 và 14): *"Bị che mặt. fix, và đánh giá quy trình nhé, vì sao bỏ sót và fix quy trình"* | The owner | 2026-11-06 |
 | SRC-74 | Podcastor, "How to Start a True Crime YouTube Channel" — https://podcastor.ai/blog/how-to-start-a-true-crime-youtube-channel | Hướng dẫn của công ty bán công cụ (Assumption) | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-74.txt); nguồn an toàn hơn và cảnh báo AP, Reuters |
 
 ## 8. Case studies (Hồ sơ tình huống thực chiến)
@@ -408,4 +409,5 @@ Nhật ký các tình huống phân tích đánh đổi chiến lược, quản 
 | [CS-004](Case-Studies/CS-004_skipping-a-gate-under-speed-pressure.md) | Bỏ qua Gate 2 của ngách mới dưới áp lực "cần bằng chứng nhanh" | Quản trị gate, thứ tự phase | Đã sửa quy trình | 2026-11-04 |
 | [CS-005](Case-Studies/CS-005_discover-without-charter-trace.md) | Discover chấm tiêu chí nhưng không truy vết về charter; kết quả nằm lẫn trong thư mục kế hoạch | Truy vết yêu cầu, quản lý tài liệu | Đã sửa quy trình | 2026-11-04 |
 | [CS-006](Case-Studies/CS-006_lessons-not-turned-into-requirements.md) | Bài học của các gate trước không thành yêu cầu cho việc sau; task De-risk dùng tiêu chí rập khuôn | Truy vết yêu cầu, quản lý chất lượng | Đã sửa quy trình | 2026-11-04 |
+| [CS-007](Case-Studies/CS-007_visual-rule-checked-only-by-eye.md) | Quy tắc về hình chỉ kiểm bằng mắt; sau một thay đổi chung chỉ kiểm lại vài cảnh |
 

@@ -2,7 +2,7 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 1.4 (2026-11-06): phụ đề thấp hơn, điểm tập trung cao hơn (D-029) · 1.3 (2026-11-06): sửa theo đánh giá độc lập công cụ dựng (âm lượng hai lượt, hệ màu BT.709, PB-21 chống làm theo khuôn) · 1.2 (2026-11-06): trợ lý dựng bản cuối, trợ lý làm phụ đề từ file giọng, lưu video trong repo (D-028) · 1.1 (2026-11-06): sửa theo kiểm độc lập lần 6 · 1.0 (2026-11-06) |
+| Version | 1.5 (2026-11-06): máy kiểm chữ đè mặt tượng trên mọi khung (CS-007) · 1.4 (2026-11-06): phụ đề thấp hơn, điểm tập trung cao hơn (D-029) · 1.3 (2026-11-06): sửa theo đánh giá độc lập công cụ dựng (âm lượng hai lượt, hệ màu BT.709, PB-21 chống làm theo khuôn) · 1.2 (2026-11-06): trợ lý dựng bản cuối, trợ lý làm phụ đề từ file giọng, lưu video trong repo (D-028) · 1.1 (2026-11-06): sửa theo kiểm độc lập lần 6 · 1.0 (2026-11-06) |
 | Status | **Owner duyệt** ([D-026](../../../Decisions/D-026_amn8-video-workflow.md)): mọi video sau của ngách làm theo quy trình này |
 | Làm từ | Video thử 01 ([dong-duong-planetary-deity-2026](../Videos/dong-duong-planetary-deity-2026/Pilot-Brief.md)) |
 | Next step | Video 02 bắt đầu từ bước 1; số giờ thật của từng bước ghi ở `Results.md` của video 01 (KPI-7), rồi chép vào bảng §3 |
@@ -22,7 +22,7 @@
 | 2 | Dữ kiện | Trợ lý | Bảng dữ kiện F-n (tiếng Anh), mỗi dữ kiện một nguồn, bản lưu ở `Docs/Evidence/` | Không có câu nào không nguồn trong lời đọc |
 | 3 | Kịch bản | Trợ lý, rồi kiểm độc lập, rồi owner | `S2_*.md`: cảnh SC-n (lời và hình), sổ tài nguyên VA-nn, khối văn bản dán vào ElevenLabs | Kiểm độc lập không còn lỗi chặn; owner duyệt |
 | 4 | Tài nguyên | Trợ lý; owner duyệt nguồn mới | Ảnh, bản đồ trong `images/` và `clips/`, tên file bắt đầu bằng mã (`VA-01_…`) | Máy kiểm mã và tên file; bản đồ không đường biên, không tới Hoàng Sa, Trường Sa |
-| 5 | Mẫu dựng | Trợ lý | Một đoạn mẫu cho mỗi cảnh (chưa có tiếng), và một bản ghép cả video gửi owner xem | Trợ lý xem từng khung trước khi gửi; owner góp ý theo mã cảnh |
+| 5 | Mẫu dựng | Trợ lý | Một đoạn mẫu cho mỗi cảnh (chưa có tiếng), và một bản ghép cả video gửi owner xem | Máy kiểm mọi khung của cả video (chữ không đè vùng mặt); trợ lý xem ảnh xem trước; owner góp ý theo mã cảnh |
 | 6 | Gói giao việc | Trợ lý | `Editor-Brief.md`: file giao, bảng cảnh, kiểu chữ, màu và hiệu ứng (§4a), từng cảnh (§4b), nghiệm thu | Máy kiểm bảng cảnh khớp kịch bản và mã VA khớp sổ tài nguyên |
 | 7 | Giọng và phụ đề | Owner tạo giọng; trợ lý làm phụ đề | File giọng toàn bài (giọng Nichalia Schwartz, Eleven v4, D-025); file phụ đề SRT: chữ là lời đọc của kịch bản, thời điểm lấy từ khoảng lặng của file giọng (D-028) | Trợ lý nghe tên riêng, độ dài, giọng ở cảnh trầm; câu nào lệch nhiều so với dự kiến thì nghe lại |
 | 8 | Dựng bản cuối | Trợ lý (người dựng thuê ngoài là dự phòng, D-021) | Bản cuối có giọng, độ dài cảnh và phụ đề theo SRT, âm lượng khoảng −14 LUFS, lưu ở `final/` (D-028) | Trợ lý xem từng khung trước khi gửi |
@@ -48,6 +48,7 @@ Font, cỡ, màu, vị trí chữ, hiệu ứng và khung cận nằm ở một 
 - Khi cận mặt tượng, mắt, mũi, miệng vẫn nằm trong vùng an toàn; không đặt chữ hay hình trang trí lên mặt tượng thờ.
 - Mẫu dựng chỉ để tham khảo; người dựng làm lại từ ảnh gốc theo khung cận ghi trong gói.
 - Chi tiết chính của khung cận đặt ở y 860, không ở giữa khung; phụ đề nhỏ hơn và thấp hơn (48 px, đáy y 1460), để phụ đề không che chi tiết (D-029). Khi đăng TikTok, Reels: mô tả một dòng, xem bản nháp trên điện thoại trước.
+- Không chữ nào đè lên mặt tượng thờ, ở bất kỳ khung nào: máy kiểm trên mọi khung hình, theo vùng mặt khai cho từng ảnh. Sau mọi thay đổi chung, kiểm lại cả video, không chọn cảnh ([CS-007](../../../Case-Studies/CS-007_visual-rule-checked-only-by-eye.md)).
 - Không để một khung hay tấm nhãn trống chờ chữ quá 1 giây: thứ gì hiện trên màn hình phải gắn với câu đang đọc (owner góp ý SC-8 của video 01).
 - Phụ đề làm từ chữ của kịch bản và khoảng lặng của file giọng; không dùng phụ đề do phần mềm nghe giọng tự gõ, vì chữ có thể sai tên riêng hay số.
 - YouTube không kiếm tiền cho "image slideshows, templated storylines … with minimal or no narrative" (SRC-189): mỗi video cần lập luận riêng, và các video không lặp cùng một khuôn (PB-21).
