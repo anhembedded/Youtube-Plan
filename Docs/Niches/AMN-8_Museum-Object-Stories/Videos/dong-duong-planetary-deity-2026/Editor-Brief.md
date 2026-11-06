@@ -18,7 +18,7 @@ Mỗi tài nguyên có một mã VA-n. Bảng cảnh (§3) gọi tài nguyên b�
 | Mã | File | Là gì | Giấy phép, ghi nguồn |
 | :--- | :--- | :--- | :--- |
 | VA-01 | `images/VA-01_statue-1935.147-print.jpg` | Ảnh tượng, dùng cho phần lớn video | CC0 (The Cleveland Museum of Art); không cần ghi trên hình |
-| VA-02 | `images/VA-02_parmentier-1918-fig167-dong-duong-I-central-tower.jpg` | Ảnh tháp chính năm 1918 (ảnh dọc), SC-5 câu 1 | Miền công cộng; **bắt buộc** ghi dòng nhỏ "Photo: H. Parmentier, 1918" ở góc dưới khi ảnh hiện |
+| VA-02 | `images/VA-02_parmentier-1918-fig167-dong-duong-I-central-tower.jpg` | Ảnh tháp chính năm 1918 (ảnh dọc), SC-5 câu 1 | Miền công cộng; **bắt buộc** ghi dòng nhỏ "Photo: H. Parmentier, 1918" ở góc trên bên phải khi ảnh hiện (§4a) |
 | VA-03 | `images/VA-03_parmentier-1918-fig2-dong-duong-enclosure-walls.jpg` | Ảnh tường bao năm 1918 (ảnh ngang, xem §4), SC-5 câu 2 | Như VA-02 |
 | VA-04 | `images/VA-04_parmentier-1918-fig6-dong-duong-III.jpg` | Dự phòng, chỉ dùng khi owner đồng ý | Như VA-02 |
 | VA-05 | `images/VA-05_parmentier-1918-fig139-dong-duong-I-foliage-head.jpg` | Dự phòng, chỉ dùng khi owner đồng ý | Như VA-02 |
@@ -31,6 +31,17 @@ Mỗi tài nguyên có một mã VA-n. Bảng cảnh (§3) gọi tài nguyên b�
 | VA-12 | Font Be Vietnam Pro (Bold, Regular), tải miễn phí ở Google Fonts | Chữ trên màn hình và phụ đề | SIL Open Font License |
 | VA-13 | File giọng (MP3 hoặc WAV, owner gửi khi tạo xong) | Lời đọc toàn bài, theo thứ tự SC-1 đến SC-9 | Giọng AI của dự án (ElevenLabs) |
 | VA-14 | Chữ câu trích, có trong bảng cảnh SC-7 | Câu trích năm 1935, hiện kèm "HOWARD HOLLIS, 1935" | Trích ngắn; gõ đúng từng chữ |
+| VA-15 | `clips/VA-15_sample-sc2.mp4` | Mẫu dựng SC-2 (5 giây): cách chia đôi màn hình, chữ, phụ đề | Kênh tự làm từ VA-01 |
+| VA-16 | `clips/VA-16_sample-sc3.mp4` | Mẫu dựng SC-3 (15 giây): con dao, lia lên mặt, lùi ra toàn thân | Kênh tự làm từ VA-01 |
+| VA-17 | `clips/VA-17_sample-sc4.mp4` | Mẫu dựng SC-4 (14 giây): phóng vào tấm phù điêu ở bệ | Kênh tự làm từ VA-01 |
+| VA-18 | `clips/VA-18_sample-sc1.mp4` | Mẫu dựng SC-1 (10 giây) | Kênh tự làm từ VA-01 |
+| VA-19 | `clips/VA-19_sample-sc5.mp4` | Mẫu dựng SC-5 (20 giây) | Kênh tự làm từ VA-02, VA-03, VA-06 |
+| VA-20 | `clips/VA-20_sample-sc6.mp4` | Mẫu dựng SC-6 (6 giây) | Kênh tự làm từ VA-08 |
+| VA-21 | `clips/VA-21_sample-sc7.mp4` | Mẫu dựng SC-7 (18 giây) | Kênh tự làm từ VA-01, VA-07, VA-14 |
+| VA-22 | `clips/VA-22_sample-sc8.mp4` | Mẫu dựng SC-8 (16 giây) | Kênh tự làm từ VA-01 |
+| VA-23 | `clips/VA-23_sample-sc9.mp4` | Mẫu dựng SC-9 (5 giây) | Kênh tự làm từ VA-01 |
+
+Mẫu dựng VA-15 đến VA-23 là cả 9 cảnh, chưa có tiếng: khung cận, chuyển động, chữ và hiệu ứng theo §4a, §4b. Phụ đề và lúc đổi chữ trong mẫu chia theo số ký tự, chưa khớp giọng: người dựng dùng mẫu làm nền hoặc làm lại, rồi canh theo file giọng VA-13.
 
 Các đoạn bản đồ (VA-06 đến VA-08) là video dọc 1080×1920, 30 khung hình mỗi giây, chưa có chữ tiêu đề cảnh: người dựng thêm chữ theo bảng cảnh. Đoạn dài hơn lời, cắt bớt cho khớp file giọng. Không dùng bản đồ nào khác, không vẽ thêm đường biên quốc gia.
 
@@ -41,25 +52,57 @@ Lời đọc đã có sẵn trong file giọng; người dựng khớp hình the
 <!-- BEGIN SHOTS -->
 | Cảnh | Giây (ước tính) | Lời đọc (tiếng Anh, từ file giọng) | Hình và chữ trên màn hình |
 | :--- | :--- | :--- | :--- |
-| SC-1 Câu mở | 0–10 | Who is he? In 1935, a museum in Ohio bought him. Writing in its bulletin that year, Howard Hollis called him the god Shiva. | a) VA-01 toàn thân, chữ "WHO IS HE?"; phóng chậm vào mặt. b) Chữ "1935: SHIVA" |
-| SC-2 Hai cách đọc | 10–15 | Today, the same museum's record says he is someone else. Same stone. Two readings. | Màn chia đôi cùng ảnh VA-01: trái "1935", phải "TODAY"; cắt nhanh |
-| SC-3 Con dao | 15–30 | 1935 saw a god holding the usual knife. Today's record reads that short dagger, the moustache and the furrowed brow as signs of a fierce protector: one of nine planets guarding a Buddhist temple from misfortune. | a) VA-01 cận con dao (tay trái của tượng, bên phải ảnh), chữ "1935: A GOD'S KNIFE" / "TODAY: A PROTECTOR'S DAGGER". b) Lia lên ria và lông mày. c) Toàn thân, chữ "ONE OF NINE PLANETS" |
-| SC-4 Mặt ở bệ | 30–44 | On his throne, 1935 saw "the head of a fantastic monster." Today's record calls the face in front of his pedestal a face of glory, spitting out jewels: plenty, for everyone who came to pray. | VA-01 cận tấm phù điêu ở giữa bệ; chữ "1935: A FANTASTIC MONSTER", rồi "TODAY: FACE OF GLORY"; phóng chậm vào miệng |
-| SC-5 Đồng Dương | 44–64 | That temple was Đồng Dương, in central Vietnam, founded in 875 under a king of Champa, Indravarman the Second. Archaeologists excavated the site in 1901 and 1902. After more than a thousand years of weather and war, what's left is mostly foundations, part of one tower wall, and its sculptures. | a) Câu 1: VA-02 (Fig. 167, tháp chính Đồng Dương I), lia chậm từ chân lên đỉnh; chữ "ĐỒNG DƯƠNG · 875". b) Câu 2: VA-03 (Fig. 2, tường bao), chữ "EXCAVATED 1901–1902". Trên cả hai ảnh, góc dưới: "Photo: H. Parmentier, 1918". c) Câu 3: VA-06 (dự phòng: ảnh tĩnh VA-09): bờ biển miền Trung, không đường biên quốc gia, chấm Đà Nẵng và Đồng Dương hiện dần, phóng chậm; chữ "TODAY: FOUNDATIONS, ONE WALL". Không đặt ảnh 1918 dưới câu 3: ảnh chụp lúc tháp còn đứng, sẽ trái với lời |
-| SC-6 Nguồn gốc | 64–70 | The museum's record names no owner before a Paris dealer, Paul Mallon, who sold him in 1935. | VA-08 (dự phòng: ảnh tĩnh VA-10, VA-11): đường kẻ Paris → Cleveland chạy trên nền tối, chữ "1935: PAUL MALLON, PARIS → CLEVELAND"; không vẽ đoạn từ Việt Nam |
-| SC-7 Câu trích 1935 | 70–88 | Hollis wrote that his features fit "an uncultivated and slightly barbarous mind." He meant the Cham people who carved him. That tells us about 1935, not about the Cham. Today, a Cham clan's ancestral hall in Đồng Dương keeps the temple's founding inscription. | a) VA-01 mặt tượng mờ phía sau; câu trích VA-14 hiện bằng chữ kèm "HOWARD HOLLIS, 1935". b) Câu trích gạch dần. c) VA-07: cùng khung bản đồ ở cuối SC-5, chấm Đồng Dương nhấp nháy, chữ "A CHAM CLAN TODAY" |
-| SC-8 Bài học | 88–104 | So here's the lesson. What a museum writes about an object is not the object. It's someone's reading of it, written in a certain year, with that year's blind spots. When you read one, ask: who wrote it, and when? | Khung một tấm nhãn trống đặt cạnh VA-01; chữ "WHO WROTE IT?" rồi "WHEN?" hiện từng dòng |
-| SC-9 Kết | 104–109 | And which of the nine planets is he? Even the museum's record doesn't say. | VA-01 mặt tượng, lùi chậm ra toàn thân; chín chấm nhỏ, một chấm có dấu "?"; chữ "WHICH PLANET?" |
+| SC-1 Câu mở | 0–10 | Who is he? In 1935, a museum in Ohio bought him. Writing in its bulletin that year, Howard Hollis called him the god Shiva. | Mẫu dựng: VA-18. a) VA-01 toàn thân, chữ "WHO IS HE?"; phóng chậm vào mặt. b) Chữ "1935: SHIVA" |
+| SC-2 Hai cách đọc | 10–15 | Today, the same museum's record says he is someone else. Same stone. Two readings. | Mẫu dựng: VA-15. Màn chia đôi cùng ảnh VA-01: trái "1935", phải "TODAY"; cắt nhanh |
+| SC-3 Con dao | 15–30 | 1935 saw a god holding the usual knife. Today's record reads that short dagger, the moustache and the furrowed brow as signs of a fierce protector: one of nine planets guarding a Buddhist temple from misfortune. | Mẫu dựng: VA-16. a) VA-01 cận con dao (tay trái của tượng, bên phải ảnh), chữ "1935: A GOD'S KNIFE" / "TODAY: A PROTECTOR'S DAGGER". b) Lia lên ria và lông mày. c) Toàn thân, chữ "ONE OF NINE PLANETS" |
+| SC-4 Mặt ở bệ | 30–44 | On his throne, 1935 saw "the head of a fantastic monster." Today's record calls the face in front of his pedestal a face of glory, spitting out jewels: plenty, for everyone who came to pray. | Mẫu dựng: VA-17. VA-01 cận tấm phù điêu ở giữa bệ; chữ "1935: A FANTASTIC MONSTER", rồi "TODAY: FACE OF GLORY"; phóng chậm vào miệng |
+| SC-5 Đồng Dương | 44–64 | That temple was Đồng Dương, in central Vietnam, founded in 875 under a king of Champa, Indravarman the Second. Archaeologists excavated the site in 1901 and 1902. After more than a thousand years of weather and war, what's left is mostly foundations, part of one tower wall, and its sculptures. | Mẫu dựng: VA-19. a) Câu 1: VA-02 (Fig. 167, tháp chính Đồng Dương I), lia chậm từ chân lên đỉnh; chữ "ĐỒNG DƯƠNG · 875". b) Câu 2: VA-03 (Fig. 2, tường bao), chữ "EXCAVATED 1901–1902". Trên cả hai ảnh, góc trên bên phải: "Photo: H. Parmentier, 1918". c) Câu 3: VA-06 (dự phòng: ảnh tĩnh VA-09): bờ biển miền Trung, không đường biên quốc gia, chấm Đà Nẵng và Đồng Dương hiện dần, phóng chậm; chữ "TODAY: FOUNDATIONS, ONE WALL". Không đặt ảnh 1918 dưới câu 3: ảnh chụp lúc tháp còn đứng, sẽ trái với lời |
+| SC-6 Nguồn gốc | 64–70 | The museum's record names no owner before a Paris dealer, Paul Mallon, who sold him in 1935. | Mẫu dựng: VA-20. VA-08 (dự phòng: ảnh tĩnh VA-10, VA-11): đường kẻ Paris → Cleveland chạy trên nền tối, chữ "1935: PAUL MALLON, PARIS → CLEVELAND"; không vẽ đoạn từ Việt Nam |
+| SC-7 Câu trích 1935 | 70–88 | Hollis wrote that his features fit "an uncultivated and slightly barbarous mind." He meant the Cham people who carved him. That tells us about 1935, not about the Cham. Today, a Cham clan's ancestral hall in Đồng Dương keeps the temple's founding inscription. | Mẫu dựng: VA-21. a) VA-01 mặt tượng mờ phía sau; câu trích VA-14 hiện bằng chữ kèm "HOWARD HOLLIS, 1935". b) Câu trích gạch dần. c) VA-07: cùng khung bản đồ ở cuối SC-5, chấm Đồng Dương nhấp nháy, chữ "A CHAM CLAN TODAY" |
+| SC-8 Bài học | 88–104 | So here's the lesson. What a museum writes about an object is not the object. It's someone's reading of it, written in a certain year, with that year's blind spots. When you read one, ask: who wrote it, and when? | Mẫu dựng: VA-22. Khung một tấm nhãn trống đặt cạnh VA-01; chữ "WHO WROTE IT?" rồi "WHEN?" hiện từng dòng |
+| SC-9 Kết | 104–109 | And which of the nine planets is he? Even the museum's record doesn't say. | Mẫu dựng: VA-23. VA-01 mặt tượng, lùi chậm ra toàn thân; chín chấm nhỏ, một chấm có dấu "?"; chữ "WHICH PLANET?" |
 <!-- END SHOTS -->
 
 ## 4. Thông số
 - **Video dọc 9:16: rộng 1080 px, cao 1920 px** (trong phần mềm dựng: Width 1080, Height 1920; không phải 1920×1080 ngang), e.g. 30 khung hình mỗi giây; xuất MP4 (H.264, âm thanh AAC). Tên file: `amn8-01-dong-duong-planetary-deity-v1.mp4` (bản sửa: `-v2`, `-v3`).
 - Ảnh ngang VA-03 (1510×930): đặt ngang hết bề rộng khung trên nền tối, lia chậm từ trái sang phải; không kéo giãn, không cắt mất tường bao. VA-01 và VA-02 là ảnh dọc, phủ kín khung được.
-- Phụ đề tiếng Anh gắn cứng suốt video, tối đa hai dòng, chữ trắng có bóng mờ, e.g. cỡ 54 px, khoảng y 1100–1260.
-- Chữ tiêu đề từng cảnh (như "WHO IS HE?"): e.g. 90 px, Bold, nửa trên khung (khoảng y 300–500).
+- Phụ đề tiếng Anh gắn cứng suốt video; chữ tiêu đề từng cảnh; kiểu chữ, màu và hiệu ứng ở §4a.
 - Vùng an toàn: giữ chữ và mặt tượng ngoài e.g. 240 px trên, 660 px dưới, 120 px mỗi bên (giao diện TikTok và Reels che các phần này).
 - Âm thanh: chỉ giọng đọc, chuẩn hóa e.g. khoảng −14 LUFS.
 - Không có logo, watermark hay đoạn kết của phần mềm dựng.
+
+### 4a. Kiểu chữ, màu và hiệu ứng
+Mẫu dựng VA-15 đến VA-23 làm đúng theo bảng này; khi mẫu và bảng khác nhau, theo bảng.
+
+| Kiểu | Font, cỡ | Màu | Vị trí | Hiệu ứng |
+| :--- | :--- | :--- | :--- | :--- |
+| Chữ tiêu đề cảnh | VA-12 Bold, 90 px; dài quá một dòng thì giảm tới 72 px, vẫn dài thì xuống hai dòng (không quá 2 dòng); chữ in hoa | Trắng #FFFFFF, viền 2 px #141414, bóng đen 90% lệch (3, 4) px, mờ 6 px | Giữa theo chiều ngang, tâm khối chữ ở y 400; lề 120 px mỗi bên | Hiện dần 0,3 giây, tắt dần 0,3 giây |
+| Phụ đề | VA-12 Regular, 54 px; tối đa 2 dòng, khoảng 44 ký tự mỗi lần hiện; ngắt ở dấu câu | Như chữ tiêu đề | Giữa; đáy khối chữ ở y 1260 | Cắt cứng, khớp từng câu của file giọng |
+| Dòng ghi nguồn ảnh 1918 ("Photo: H. Parmentier, 1918") | VA-12 Regular, 30 px | Trắng, độ đục 85%, bóng mờ 3 px | Góc trên bên phải: canh phải ở x 960, đỉnh chữ ở y 250 | Hiện suốt thời gian ảnh VA-02, VA-03 hiện |
+| Câu trích 1935 (SC-7) | VA-12 Bold, 76 px, trong ngoặc kép, chữ in hoa; tên "HOWARD HOLLIS, 1935" Regular 42 px | Trắng như chữ tiêu đề; tên màu vàng #DEB45A | Giữa, dòng đầu ở y 560, tên ngay dưới | Hiện dần 0,3 giây; ở câu "That tells us about 1935" một đường vàng #DEB45A dày 8 px gạch qua từng dòng, chạy trong 1,5 giây |
+| Chữ trên tấm nhãn (SC-8) | VA-12 Bold, 50 px | Đen #1E1E1E trên nền kem #EFE8DA, viền #968264 4 px | Tấm nhãn x 480–960, y 560–980; "WHO WROTE IT?" ở y 700, "WHEN?" ở y 820 | Tấm nhãn hiện dần 0,6 giây; mỗi dòng chữ hiện dần 0,4 giây đúng lúc giọng đọc tới |
+
+- **Mũi tên "→"** (SC-6): font VA-12 không có ký tự này; vẽ mũi tên bằng hình (đường thẳng và đầu tam giác, cùng màu, viền và bóng như chữ), không thay bằng font khác.
+- **Chuyển động ảnh:** phóng và lia đều, nhanh dần rồi chậm dần ở hai đầu (ease in-out); không rung, không xoay, không hiệu ứng chuyển cảnh có sẵn của phần mềm. Chuyển cảnh: cắt thẳng.
+- **Nền tối** (khi ảnh không phủ kín khung, và nền bản đồ): #12161A.
+- **Màn chia đôi** (SC-2): hai nửa rộng 540 px, vạch giữa trắng 6 px, độ đục 90%.
+- **Nền mờ** (SC-7 câu 1, 2): mặt tượng VA-01 làm mờ (Gaussian 14 px) và phủ nền tối #12161A 55%.
+- **Chín chấm** (SC-9): một hàng 9 chấm vàng #DEB45A bán kính 12 px ở y 560, cách nhau 80 px từ x 220; chấm thứ 5 là vòng tròn bán kính 26 px có dấu "?" (Bold 40 px) ở giữa; các chấm hiện lần lượt cách nhau 0,12 giây.
+
+### 4b. Từng cảnh
+| Cảnh | Mẫu | Hình và chuyển động | Chữ |
+| :--- | :--- | :--- | :--- |
+| SC-1 (10 giây) | VA-18 | VA-01 toàn thân, phóng chậm tới mặt trong cả cảnh | "WHO IS HE?" tới câu "Writing in its bulletin", rồi "1935: SHIVA" |
+| SC-2 (5 giây) | VA-15 | 2 giây đầu VA-01 phần thân, phóng nhẹ; rồi chia đôi: trái thân, phải mặt; ở giây 3,6 hai nửa đổi khung cho nhau | "1935" trên nửa trái, "TODAY" trên nửa phải |
+| SC-3 (15 giây) | VA-16 | Cận con dao, phóng nhẹ; lia lên ria và lông mày; giữ 2 giây; lùi ra toàn thân | "1935: A GOD'S KNIFE", rồi "TODAY: A PROTECTOR'S DAGGER" ở câu "Today's record"; "ONE OF NINE PLANETS" 4 giây cuối |
+| SC-4 (14 giây) | VA-17 | Từ bệ phóng vào tấm phù điêu, rồi chậm tới miệng | "1935: A FANTASTIC MONSTER", rồi "TODAY: FACE OF GLORY" ở câu "Today's record" |
+| SC-5 (20 giây) | VA-19 | Câu 1: VA-02 lia từ chân lên đỉnh, không để lộ chú thích in ở chân ảnh. Câu 2: VA-03 trên nền tối, rộng 1300 px, đỉnh ảnh ở y 560, lia trái sang phải. Câu 3: VA-06 | "ĐỒNG DƯƠNG · 875" → "EXCAVATED 1901–1902" (kèm dòng ghi nguồn ở câu 1, 2) → "TODAY: FOUNDATIONS, ONE WALL" |
+| SC-6 (6 giây) | VA-20 | VA-08 | "1935: PAUL MALLON, PARIS → CLEVELAND" |
+| SC-7 (18 giây) | VA-21 | Câu 1, 2: nền mờ; câu 3: gạch câu trích; câu 4: VA-07 | Câu trích và tên; "A CHAM CLAN TODAY" ở câu 4 |
+| SC-8 (16 giây) | VA-22 | VA-01 đặt lệch trái, phóng rất nhẹ; tấm nhãn trống bên phải | "WHO WROTE IT?" ở chữ "who wrote it", "WHEN?" ở chữ "and when" |
+| SC-9 (5 giây) | VA-23 | Từ mặt lùi ra toàn thân | Chín chấm; "WHICH PLANET?" từ giây 2 |
+
+Giây của từng cảnh và lúc chữ đổi trong mẫu là ước tính theo số ký tự của lời; khi có file giọng VA-13, canh theo giọng thật.
 
 ## 5. Không được làm
 - Không thêm nhạc, hiệu ứng âm thanh, video hay ảnh kho (stock), mẫu (template) có logo, sticker, hay ảnh và video tạo bằng AI. Chỉ dùng file ở §2 và chữ trên màn hình.
