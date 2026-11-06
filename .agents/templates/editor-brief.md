@@ -28,6 +28,19 @@ description: The format of the hand-off package for an outsourced video editor (
 ## 4. Thông số
 {Frame stated as orientation plus width × height (e.g. vertical 9:16, width 1080, height 1920), how to place any image whose orientation differs from the frame, frame rate, codec, file name, subtitles, font sizes, safe zone, loudness, colours.}
 
+### 4a. Kiểu chữ, màu và hiệu ứng
+<!-- The house style (D-026); keep the values of the last accepted video unless the owner changes the style for the whole batch. It must match .agents/skills/produce-video/scripts/render_lib.py. Video 01 values: title Be Vietnam Pro Bold 90 px (down to 72 for one line, max 2 lines), white, 2 px outline #141414, shadow (3, 4) blur 6, centre y 400, fade 0.3 s; subtitle Regular 54 px, bottom y 1260, max 2 lines, about 44 characters, hard cut; photo credit Regular 30 px, top right (right edge x 960, top y 250); accent #DEB45A; dark background #12161A; eased moves, straight cuts, no built-in transitions; "→" drawn as a shape. -->
+| Kiểu | Font, cỡ | Màu | Vị trí | Hiệu ứng |
+| :--- | :--- | :--- | :--- | :--- |
+| Chữ tiêu đề cảnh | {…} | {…} | {…} | {…} |
+| Phụ đề | {…} | {…} | {…} | {…} |
+
+### 4b. Từng cảnh
+<!-- One row per SC with its sample edit VA-nn. -->
+| Cảnh | Mẫu | Hình và chuyển động | Chữ |
+| :--- | :--- | :--- | :--- |
+| SC-1 ({n} giây) | VA-{nn} | {…} | {…} |
+
 ## 5. Không được làm
 {Only the assets of section 2; no music, stock, templates, AI images, logos, watermarks, transitions with brand marks; no posting or reusing the video.}
 

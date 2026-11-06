@@ -1,0 +1,20 @@
+{
+  "coast": {
+    "center": [108.25, 15.9], "scale": 450, "frame_y": 800, "zoom_end": 1.15,
+    "places": [
+      {"name": "Đà Nẵng", "lon": 108.2097, "lat": 16.0694},
+      {"name": "Đồng Dương", "lon": 108.2944, "lat": 15.6753, "main": true}
+    ],
+    "clips": [
+      {"file": "VA-06_map-coast.mp4", "seconds": 10, "mode": "reveal"},
+      {"file": "VA-07_map-dong-duong.mp4", "seconds": 7, "mode": "pulse"}
+    ],
+    "still": "VA-09_map-coast-still.jpg"
+  },
+  "route": {
+    "from": {"name": "Paris", "x": 820, "y": 760},
+    "to": {"name": "Cleveland", "x": 260, "y": 1000},
+    "seconds": 8, "clip": "VA-08_paris-cleveland.mp4",
+    "still": "VA-10_paris-cleveland-still.jpg", "still_noline": "VA-11_paris-cleveland-noline-still.jpg"
+  }
+}

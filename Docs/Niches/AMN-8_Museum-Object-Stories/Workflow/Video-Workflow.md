@@ -1,0 +1,49 @@
+# Quy trình làm một video của AMN-8
+
+| Field | Value |
+| :--- | :--- |
+| Version | 1.0 (2026-11-06) |
+| Status | **Owner duyệt** ([D-026](../../../Decisions/D-026_amn8-video-workflow.md)): mọi video sau của ngách làm theo quy trình này |
+| Làm từ | Video thử 01 ([dong-duong-planetary-deity-2026](../Videos/dong-duong-planetary-deity-2026/Pilot-Brief.md)) |
+| Next step | Video 02 bắt đầu từ bước 1; số giờ thật của từng bước ghi ở `Results.md` của video 01 (KPI-7), rồi chép vào bảng §3 |
+
+## At a glance
+| | |
+| :--- | :--- |
+| Mục tiêu | Mỗi video đi cùng một đường: brief → dữ kiện → kịch bản → tài nguyên → mẫu dựng → gói giao việc → giọng → người dựng → nghiệm thu → ghi số đo |
+| Owner làm | Duyệt kịch bản và tài nguyên mới, tạo file giọng, gửi gói và trả tiền người dựng, đăng |
+| Trợ lý làm | Brief, dữ kiện có nguồn, kịch bản, tài nguyên, bản đồ, mẫu dựng từng cảnh, gói giao việc, kiểm bản dựng |
+| Không làm ở đây | Đăng và đọc KPI (bước đăng của ngách); chọn ngách, công cụ, nguồn tư liệu mới (owner quyết) |
+
+## 1. Các bước
+| # | Bước | Ai | Ra cái gì | Kiểm |
+| :-: | :--- | :--- | :--- | :--- |
+| 1 | Brief | Trợ lý | `Pilot-Brief.md`: yêu cầu PB-n, mỗi yêu cầu ghi rủi ro hay giới hạn nó trả lời | Đủ mọi rủi ro R và phát hiện DS còn mở của ngách |
+| 2 | Dữ kiện | Trợ lý | Bảng dữ kiện F-n (tiếng Anh), mỗi dữ kiện một nguồn, bản lưu ở `Docs/Evidence/` | Không có câu nào không nguồn trong lời đọc |
+| 3 | Kịch bản | Trợ lý, rồi kiểm độc lập, rồi owner | `S2_*.md`: cảnh SC-n (lời và hình), sổ tài nguyên VA-nn, khối văn bản dán vào ElevenLabs | Kiểm độc lập không còn lỗi chặn; owner duyệt |
+| 4 | Tài nguyên | Trợ lý; owner duyệt nguồn mới | Ảnh, bản đồ trong `images/` và `clips/`, tên file bắt đầu bằng mã (`VA-01_…`) | Máy kiểm mã và tên file; bản đồ không đường biên, không tới Hoàng Sa, Trường Sa |
+| 5 | Mẫu dựng | Trợ lý | Một đoạn mẫu cho mỗi cảnh (chưa có tiếng), và một bản ghép cả video gửi owner xem | Trợ lý xem từng khung trước khi gửi; owner góp ý theo mã cảnh |
+| 6 | Gói giao việc | Trợ lý | `Editor-Brief.md`: file giao, bảng cảnh, kiểu chữ, màu và hiệu ứng (§4a), từng cảnh (§4b), nghiệm thu | Máy kiểm bảng cảnh khớp kịch bản và mã VA khớp sổ tài nguyên |
+| 7 | Giọng | Owner | File giọng toàn bài (giọng Nichalia Schwartz, Eleven v4, D-025) | Trợ lý nghe tên riêng, độ dài, giọng ở cảnh trầm |
+| 8 | Người dựng | Owner | Gửi gói, thỏa thuận hạn và số lần sửa; 100.000 đồng cho video tới 3 phút (D-021) | — |
+| 9 | Nghiệm thu | Owner, trợ lý | Kiểm theo danh sách nghiệm thu của gói trước khi trả tiền | Đạt hết mới trả tiền |
+| 10 | Ghi số đo | Owner, trợ lý | `Results.md`: giờ từng bước, chi phí, thời gian chờ, số lần sửa | Số đo thật, không ghi ước tính thành số đo |
+
+## 2. Kiểu dựng của kênh
+Chữ tiêu đề Be Vietnam Pro Bold 90 px, trắng có viền và bóng, giữa khung ở y 400; phụ đề Regular 54 px, đáy ở y 1260; dòng ghi nguồn ảnh ở góc trên bên phải; màu nhấn vàng #DEB45A, nền tối #12161A; chuyển động nhanh dần chậm dần, cắt thẳng, không nhạc. Bảng đầy đủ nằm ở §4a của gói giao việc (mẫu chung `.agents/templates/editor-brief.md`; bản của video 01: [Editor-Brief §4a](../Videos/dong-duong-planetary-deity-2026/Editor-Brief.md#4a-kiểu-chữ-màu-và-hiệu-ứng)). Đổi kiểu dựng là quyết định của owner, áp cho cả loạt thử để kiểu dựng không thành biến (Validation-Strategy §3).
+
+## 3. Thời gian
+| Bước | Video 01 |
+| :--- | :--- |
+| Giờ owner từng bước | `TODO → De-risk phase`: đo ở video 01 (`Results.md`, KPI-7) |
+
+## 4. Bài học từ video 01 đã thành quy tắc
+- Video dọc ghi rõ "rộng 1080, cao 1920" (người dựng dễ đọc ngược thành ngang).
+- Bản đồ làm sẵn từ dữ liệu miền công cộng, không để người dựng tự tìm (R-19, D-022).
+- Mỗi tài nguyên một mã VA, tên file bắt đầu bằng mã, kịch bản gọi tài nguyên bằng mã (máy kiểm).
+- Font Be Vietnam Pro không có ký tự "→": vẽ bằng hình.
+- Dòng ghi nguồn ảnh đặt góc trên, vì góc dưới bị giao diện TikTok và Reels che.
+- Không đặt ảnh cũ (khi di tích còn nguyên) dưới câu nói về hiện nay.
+
+## Next
+Owner bắt đầu video 02 bằng cách chọn hiện vật trong [danh sách S-1](../Research/S1_object-shortlist.md); trợ lý làm từ bước 1.
