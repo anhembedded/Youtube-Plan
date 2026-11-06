@@ -40,7 +40,8 @@
 | Category | **Education** | Như mặc định kênh |
 | Education > Type | **Concept overview** | Các loại có sẵn: activity, concept overview, how-to, lecture, problem walkthrough, real life application, science experiment, tips, other (SRC-213). Video giải thích một ý: bản ghi bảo tàng là một cách đọc, viết vào một năm; không phải bài giảng, cũng không phải giải bài tập |
 | Education > Problems | Để trống | Chỉ dùng cho loại problem walkthrough (SRC-213) |
-| Education > Academic system, Level, Exam, course, or standard | **None** (nếu Academic system tự điền theo nước của kênh thì đổi về None) | Các ô này gắn video với chương trình học của một nước, một lớp hay một kỳ thi (SRC-213). Video không bám chương trình nào; ghi vào là thông tin sai, trái chính sách về siêu dữ liệu gây hiểu nhầm (SRC-205) |
+| Education > Academic system; Exam, course, or standard | **None**; để trống (nếu Academic system tự điền theo nước của kênh thì đổi về None, ở đầu danh sách nước) | Hai ô này gắn video với chương trình học của một nước hay một kỳ thi (SRC-213). Video không bám chương trình nào; ghi vào là thông tin sai, trái chính sách về siêu dữ liệu gây hiểu nhầm (SRC-205) |
+| Education > Level | **Beginner** | Khi Academic system là None, ô này có mức chung: Beginner, Intermediate, Advanced, Professional training, Other (ảnh chụp YouTube Studio của owner, SRC-214). Video không đòi biết trước điều gì; tác động lên lượt đề xuất không được YouTube công bố |
 | Comments | Bật; **Hold potentially inappropriate comments for review** | Người làm kênh được giữ bình luận có thể không phù hợp để duyệt trước (SRC-211). Video nói về một câu miệt thị người Chăm năm 1935, nên giữ bình luận xấu để owner duyệt; bình luận là tín hiệu KPI-4 |
 
 ## 3. Video elements, Initial check, Visibility
