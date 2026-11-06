@@ -191,6 +191,7 @@ Mỗi tài nguyên có một ID VA-n cố định; không đánh số lại, tà
 | VA-21 | Mẫu dựng SC-7, 18 giây: `clips/VA-21_sample-sc7.mp4` | Trợ lý dựng từ VA-01, VA-07, VA-12, VA-14 | Như các tài nguyên gốc | 2026-11-06 |
 | VA-22 | Mẫu dựng SC-8, 16 giây: `clips/VA-22_sample-sc8.mp4` | Như VA-15 | Như VA-01, VA-12 | 2026-11-06 |
 | VA-23 | Mẫu dựng SC-9, 5 giây: `clips/VA-23_sample-sc9.mp4` | Như VA-15 | Như VA-01, VA-12 | 2026-11-06 |
+| VA-24 | Phụ đề tiếng Anh (SRT) của file giọng VA-13, khi có lưu thành `VA-24_subtitles.srt` trong `clips/` | Trợ lý làm từ VA-13: chữ là lời đọc §2, thời điểm từ khoảng lặng của file giọng (D-028) | Của kênh | 2026-11-06 |
 
 Giấy phép ảnh Parmentier (VA-02 đến VA-05): sách *Inventaire descriptif des monuments čams de l'Annam*, tome II, Paris, 1918 (SRC-172), bản scan của Thư viện Đại học Michigan trên archive.org. Ở Mỹ, tác phẩm xuất bản ngoài nước Mỹ trước 1931 hết hạn bảo hộ (SRC-173). Ở Việt Nam, tác phẩm nhiếp ảnh được bảo hộ có thời hạn tính từ lần công bố đầu (50 năm trong luật 2005, sửa đổi năm 2009; SRC-174), nên ảnh in năm 1918 đã hết hạn. Quyền nhân thân (ghi tên tác giả, không xuyên tạc) là vô thời hạn (SRC-174): luôn ghi nguồn và không chỉnh sửa làm sai hình. Sách không ghi người chụp Fig. 2 và Fig. 167 (một ảnh khác trong sách ghi "Cliché de Ch. Carpeaux", SRC-172), nên dòng trên hình ghi nguồn là cuốn sách: "Source: H. Parmentier, 1918" ([D-027](../../../../Decisions/D-027_parmentier-photo-credit-wording.md)), không ghi "Photo:".
 

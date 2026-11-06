@@ -40,6 +40,7 @@ Mỗi tài nguyên có một mã VA-n. Bảng cảnh (§3) gọi tài nguyên b�
 | VA-21 | `clips/VA-21_sample-sc7.mp4` | Mẫu dựng SC-7 (18 giây) | Kênh tự làm từ VA-01, VA-07, VA-14 |
 | VA-22 | `clips/VA-22_sample-sc8.mp4` | Mẫu dựng SC-8 (16 giây) | Kênh tự làm từ VA-01 |
 | VA-23 | `clips/VA-23_sample-sc9.mp4` | Mẫu dựng SC-9 (5 giây) | Kênh tự làm từ VA-01 |
+| VA-24 | `VA-24_subtitles.srt` (trong `clips/`, khi có) | Phụ đề tiếng Anh khớp file giọng VA-13 | Kênh tự làm |
 
 Mẫu dựng VA-15 đến VA-23 là cả 9 cảnh, chưa có tiếng: khung cận, chuyển động, chữ và hiệu ứng theo §4a, §4b. Phụ đề và lúc đổi chữ trong mẫu chia theo số ký tự, chưa khớp giọng: mẫu **chỉ để tham khảo**, không dùng làm footage (mẫu đã có sẵn chữ và phụ đề, dùng làm nền sẽ thành hai lớp chữ). Người dựng làm lại từ ảnh gốc theo khung cận ở §4a, rồi canh theo file giọng VA-13.
 
