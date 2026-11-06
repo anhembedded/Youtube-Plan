@@ -55,7 +55,7 @@ Nguồn: [Docs/README.md §5](README.md#5-open-question-register).
 | Q-002 | Ngân sách hàng tháng cho công cụ là bao nhiêu (USD)? | The owner | Open: *"Chưa quyết định"*; chốt muộn nhất tại Plan gate |
 | Q-008 | Dự án có deadline hoàn thành không? | The owner | Open: *"Chưa quyết định"*; chốt muộn nhất tại Plan gate |
 | Q-014 | Hook 30 giây đầu: nêu mức đặt cược của câu chuyện ngay (ví dụ 21 người không về) để giữ chân, hay tránh từ khóa nhạy cảm trong 30 giây đầu để giữ quảng cáo? Cold open hiện nêu mức đặt cược ở khoảng giây 41 | The owner | Open; `TODO → De-risk phase`: quyết định sau khi có số Intro của video thử |
-| Q-017 | Bản Facebook Reels có cần bật nhãn AI vì giọng đọc là AI không? Meta yêu cầu khai báo "realistic-sounding audio that was digitally created or altered" theo một bài của Meta (thứ cấp, chưa kiểm ở Help Center); YouTube (SRC-192) và TikTok (SRC-194) chỉ bắt khai báo nội dung AI trông như thật | The owner | Open: trợ lý kiểm trang trợ giúp của Meta trước bước đăng, owner quyết nhãn từng nền tảng (EPIC-006E) |
+| Q-017 | Bản Facebook Reels có cần bật nhãn AI vì giọng đọc là AI không? Meta yêu cầu khai báo "realistic-sounding audio that was digitally created or altered" theo tóm tắt của người kiểm độc lập về một bài trên about.fb.com (chưa có SRC: trang trợ giúp của Meta chưa mở được; không dùng làm Fact); YouTube (SRC-192) và TikTok (SRC-194) chỉ bắt khai báo nội dung AI trông như thật | The owner | Open: trợ lý kiểm trang trợ giúp của Meta trước bước đăng, owner quyết nhãn từng nền tảng (EPIC-006E) |
 
 ## 6. Epic
 Nguồn: [Bảng công việc](../Tasks/README.md).

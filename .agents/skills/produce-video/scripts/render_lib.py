@@ -36,12 +36,9 @@ def rgba(im): return im.convert('RGBA')
 _PROT, VIOLATIONS, _CTX = [], [], {}
 def _frame_start(sc, t): _PROT.clear(); _CTX.update(sc=sc, t=t)
 
-def cam(img, cx, cy, ch, w=W, h=H, ox=0, oy=0):
-    """Crop a box of height ch around the focal point (cx, cy) in source pixels, scaled to w x h.
-    The focal point lands at FOCUS_Y of a full-height frame (D-029), not at its centre, so the
-    detail sits above the subtitles; the box is clamped to the image, so a whole-image box does not move.
-    An image loaded at a higher resolution than the one the boxes were measured on carries
-    box_scale (e.g. 1.47 for a full-size TIFF of a print JPEG); boxes are scaled by it."""
+def protect(img, cx, cy, ch, w=W, h=H, ox=0, oy=0):
+    """Register the protected boxes of img for the current frame, as cam() would show them.
+    Call it inside the frame function for any picture made once outside it (e.g. a blurred background)."""
     k = getattr(img, 'box_scale', 1.0); cx, cy, ch = cx * k, cy * k, ch * k
     IW, IH = img.size; cw = ch * w / h
     cx = min(max(cx, cw / 2), IW - cw / 2) if cw < IW else IW / 2
@@ -52,7 +49,22 @@ def cam(img, cx, cy, ch, w=W, h=H, ox=0, oy=0):
         r = (ox + (x0 * k - left) * s, oy + (y0 * k - top) * s, ox + (x1 * k - left) * s, oy + (y1 * k - top) * s)
         r = (max(r[0], ox), max(r[1], oy), min(r[2], ox + w), min(r[3], oy + h))
         if r[0] < r[2] and r[1] < r[3]: _PROT.append(r)
-    return img.resize((w, h), Image.LANCZOS, box=(left, top, cx + cw / 2, top + ch))
+    return left, top, cw
+
+def mark(box, what='drawn shape'):
+    """Check a shape drawn directly with ImageDraw (not through put()) against the protected boxes."""
+    for r in _PROT:
+        if box[0] < r[2] and box[2] > r[0] and box[1] < r[3] and box[3] > r[1]:
+            VIOLATIONS.append((_CTX.get('sc'), round(_CTX.get('t', 0), 2), tuple(int(v) for v in box), tuple(int(v) for v in r))); return
+
+def cam(img, cx, cy, ch, w=W, h=H, ox=0, oy=0):
+    """Crop a box of height ch around the focal point (cx, cy) in source pixels, scaled to w x h.
+    The focal point lands at FOCUS_Y of a full-height frame (D-029), not at its centre, so the
+    detail sits above the subtitles; the box is clamped to the image, so a whole-image box does not move.
+    An image loaded at a higher resolution than the one the boxes were measured on carries
+    box_scale (e.g. 1.47 for a full-size TIFF of a print JPEG); boxes are scaled by it."""
+    left, top, cw = protect(img, cx, cy, ch, w, h, ox, oy)
+    return img.resize((w, h), Image.LANCZOS, box=(left, top, left + cw, top + cw * h / w))
 
 def path(keys, t):
     """keys: [(time, (cx, cy, ch)), ...]; eased in-out between keys."""
@@ -97,7 +109,7 @@ def text(txt, kind, x0=SAFE_L, x1=SAFE_R, cy=TITLE_CY):
         f = ImageFont.truetype(REG(), 30); tw = d.textlength(txt, font=f)
         ds.text((x1 - tw + 2, 252), txt, font=f, fill=(0, 0, 0, 200), stroke_width=4, stroke_fill=(0, 0, 0, 200))
         d.text((x1 - tw, 250), txt, font=f, fill=(255, 255, 255, 217))
-        SH = SH.filter(ImageFilter.GaussianBlur(3)); SH.alpha_composite(L); _cache[key] = SH; return SH
+        SH = SH.filter(ImageFilter.GaussianBlur(3)); SH.alpha_composite(L); SH.info["bbox"] = _ink(SH); _cache[key] = SH; return SH
     if kind == 'title':
         size = 90
         while size > 72 and d.textlength(txt, font=ImageFont.truetype(BOLD(), size)) > x1 - x0: size -= 6
@@ -111,15 +123,13 @@ def text(txt, kind, x0=SAFE_L, x1=SAFE_R, cy=TITLE_CY):
         f = ImageFont.truetype(REG(), SUB_SIZE); lines = _wrap(txt, f, x1 - x0, d); lh = SUB_SIZE * 1.3; top = SUB_BOTTOM - lh * len(lines)
         if len(lines) > 2: sys.exit(f'subtitle over two lines: {txt!r}')
     for i, ln in enumerate(lines): _line(d, ds, ((x0 + x1) / 2, top + i * lh), ln, f, WHITE, 2)
-    SH = SH.filter(ImageFilter.GaussianBlur(6)); SH.alpha_composite(L); _cache[key] = SH; return SH
+    SH = SH.filter(ImageFilter.GaussianBlur(6)); SH.alpha_composite(L); SH.info["bbox"] = _ink(SH); _cache[key] = SH; return SH
 
-_bbox = {}
+def _ink(layer): return layer.getchannel('A').point(lambda v: 255 if v > 32 else 0).getbbox()
 def put(fr, layer, a):
     if a <= 0: return
-    key = id(layer)
-    if key not in _bbox: _bbox[key] = layer.getchannel('A').point(lambda v: 255 if v > 96 else 0).getbbox()
-    b = _bbox[key]
-    if b and a > 0.3:
+    b = layer.info.get('bbox') if 'bbox' in layer.info else _ink(layer)   # text() layers carry their box; others are measured
+    if b and a > 0.05:
         for r in _PROT:
             if b[0] < r[2] and b[2] > r[0] and b[1] < r[3] and b[3] > r[1]:
                 VIOLATIONS.append((_CTX.get('sc'), round(_CTX.get('t', 0), 2), b, tuple(int(v) for v in r))); break

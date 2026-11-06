@@ -30,7 +30,7 @@ Trạng thái: Met, Partly, Not yet, Waiting.
 | PB-1 | Kịch bản tổng hợp ít nhất hai nguồn ngoài bản ghi hiện tại của bảo tàng, có góc riêng; không câu nào diễn lại thẻ mô tả | R-14, R-17, A10, C5 b, DS-3 | So từng câu với bản ghi (SRC-149) | Partly: bản 3 đặt mỗi chi tiết cạnh cách đọc 1935; YouTube mới kết luận (A10) |
 | PB-2 | Mỗi dữ kiện truy được về một dòng F-n có nguồn; điều chưa chắc ghi là chưa chắc hoặc bỏ | R-8 | Bảng dữ kiện S-2 §1, cột F ở §2 | Met |
 | PB-3 | Câu mở trong khoảng 2 giây đầu đặt một câu hỏi về vật, và video trả lời đúng câu đó | CR-43, KPI-1, DS-6 (PSY-4) | Đọc câu mở, rồi câu trả lời | Met: "Who is he?" ở giây đầu; trả lời theo bản ghi hiện nay (một thần tinh tú) ở SC-3; hành tinh nào thì nói thẳng là bản ghi không nói |
-| PB-4 | Dài trên 60 và dưới 180 giây; có một chỗ ngoặt ở giữa | KPI-2, C5 e | Đếm chữ (ước tính), rồi đo file giọng ở S-3 | Partly: ước tính 100–117 giây; mẫu dựng 109 giây; đo lại trên file giọng |
+| PB-4 | Dài trên 60 và dưới 180 giây; có một chỗ ngoặt ở giữa | KPI-2, C5 e | Đếm chữ (ước tính), rồi đo file giọng ở S-3 | Met: file giọng 111,2 giây, bản cuối 111,2 giây (đo bằng ffprobe, Results §2) |
 | PB-5 | Có một bài học người xem áp dụng được ngoài video | O4, AC5 | Mục trong checklist | Met: owner duyệt kịch bản, gồm bài học SC-8 (D-018) |
 | PB-6 | Hình có chuyển động: phóng vào chi tiết, bản đồ làm sẵn có chuyển động (D-022), chữ trên màn hình; không trình chiếu ảnh tĩnh | R-14, C5 b | Bảng lời và hình S-2 §2 | Partly: mẫu dựng cả 9 cảnh có chuyển động (VA-15 đến VA-23); kết luận khi có bản dựng có tiếng (S-3) |
 | PB-7 | Không có hình AI trông như ảnh chụp thật; câu trả lời khai báo AI theo Q-009 | C5 d, C5 e, R-6 | Kiểm từng hình; Q-009 | Met: không hình AI; khai báo theo Q-009 (D-018), S-2 §8 |
@@ -38,7 +38,7 @@ Trạng thái: Met, Partly, Not yet, Waiting.
 | PB-9 | Ghi dạng chuyện của video để video sau đổi dạng | R-16 | Một dòng ở S-2 At a glance | Met: "hai cách đọc một hiện vật" |
 | PB-10 | Một file xuất cho ba nền tảng, không watermark hay logo; tiêu đề khớp với giây đầu | C5 e, C5 f, KPI-6, A8 | Checklist trước khi đăng (S-4) | Not yet |
 | PB-11 | Ghi Cleveland là nguồn ảnh, không dùng logo hay tên bảo tàng như lời bảo trợ | C1, C7, DS-1 (SRC-127) | Đọc mô tả video | Met (S-2 §8) |
-| PB-12 | Chỉ dùng ảnh CC0, ảnh miền công cộng đã kiểm giấy phép và owner duyệt, và hình tự làm; không dùng ảnh trang bản tin 1935, không dùng ảnh chưa rõ giấy phép; ảnh miền công cộng luôn ghi tên tác giả | C1, C7 (D-014) | Sổ quyền S-2 §7 | Met: ảnh CC0, ảnh Parmentier 1918 (miền công cộng, owner duyệt D-020) và hình tự làm; S-2 §7 |
+| PB-12 | Chỉ dùng ảnh CC0, ảnh miền công cộng đã kiểm giấy phép và owner duyệt, và hình tự làm; không dùng ảnh trang bản tin 1935, không dùng ảnh chưa rõ giấy phép; ảnh miền công cộng luôn ghi nguồn, và ghi tên người chụp khi nguồn nêu (D-027) | C1, C7 (D-014) | Sổ quyền S-2 §7 | Met: ảnh CC0, ảnh Parmentier 1918 (miền công cộng, owner duyệt D-020), hình tự làm; chú thích Fig. 2 và Fig. 167 không ghi người chụp (SRC-172), nên ghi "Source: H. Parmentier, 1918" |
 | PB-13 | Làm được trong giờ của loạt thử: một hiện vật, ít loại hình; owner ghi giờ từng khâu | R-18, KPI-7, C3 | Giờ ở S-3 | Waiting: S-3 |
 | PB-14 | Giọng nằm trong gói ElevenLabs Starter đã duyệt | R-4, C2, DS-5 (D-006) | Số ký tự kịch bản | Met: khoảng 1.690 ký tự kể cả thẻ và IPA (S-2 §4) |
 | PB-15 | Tự kiểm theo C5 b, c trước khi owner xem; trượt hai bản thì báo owner | R-17, C5 c | S-2 §9, §10 | Partly: kiểm độc lập 5 lần; lần 1, 2, 4 chưa đạt vì nguồn gốc, câu kết và bản đồ (PB-8, PB-19), không lần nào vì C5 b; lần 3 và 5 đạt. Stop rule (hai lần trượt C5 b) chưa chạm; vẫn báo owner số lần trượt |
@@ -47,7 +47,7 @@ Trạng thái: Met, Partly, Not yet, Waiting.
 | PB-18 | Mọi tài nguyên (ảnh, bản đồ, font, giọng, trích dẫn, nhạc) có một dòng nguồn và giấy phép | C1, C7, DS-1 | S-2 §7 (VA-n) | Met: owner duyệt font (D-018), bản đồ Natural Earth (D-022); sổ tài nguyên S-2 §7, mỗi tài nguyên một mã VA-n, máy kiểm mã khớp giữa kịch bản và gói giao việc |
 | PB-19 | Chữ và mặt tượng nằm trong vùng an toàn của giao diện từng nền tảng; phụ đề đọc được | KPI-1, KPI-2, C5 e, C5 f | S-2 §5; owner xem trước trong ứng dụng | Not yet: kiểm ở S-3 |
 | PB-20 | Khâu dựng thuê ngoài theo một gói giao việc bằng văn bản; người dựng chỉ dùng tài nguyên trong gói; nghiệm thu đủ 10 mục trước khi trả tiền | R-19, C1, C7, AC3 (D-021) | [Editor-Brief](Editor-Brief.md) §8 | Không dùng ở video 01: trợ lý dựng bản cuối (D-028); giữ cho khi dùng người dựng |
-| PB-21 | Không giống hàng làm theo khuôn: video có lập luận riêng của kênh (không chỉ đọc lại bản ghi bảo tàng), và các video trong loạt không lặp cùng một cấu trúc cảnh, cùng câu mở hay cùng chữ tiêu đề | R-14, R-17, C5 b (SRC-189: "Image slideshows, templated storylines … with minimal or no narrative, commentary, or educational value") | Kiểm độc lập S-2 và so với các video trước của loạt | Met cho video 01 (lập luận 1935 so với nay, F-1 đến F-16); kiểm lại từ video 02 |
+| PB-21 | Không giống hàng làm theo khuôn: video có lập luận riêng của kênh (không chỉ đọc lại bản ghi bảo tàng), và các video trong loạt không lặp cùng một cấu trúc cảnh, cùng câu mở hay cùng chữ tiêu đề | R-14, R-17, C5 b (SRC-189: "Image slideshows, templated storylines … with minimal or no narrative, commentary, or educational value") | Kiểm độc lập S-2 và so với các video trước của loạt | Partly: video 01 có lập luận 1935 so với nay (trợ lý tự đánh giá; kiểm độc lập lần 7 không chấm mục này); phần "không lặp khuôn" chỉ kiểm được từ video 02 |
 
 ## 2. Coverage of known items
 | Item | Covered by |
@@ -58,7 +58,7 @@ Trạng thái: Met, Partly, Not yet, Waiting.
 | R-7, R-11, R-13, DS-8 | Không áp cho kịch bản: ngưỡng và đường kiếm tiền, owner quyết (C5 a) |
 | R-8 | PB-2, PB-17 |
 | R-12, A12 | PB-16; đo ở S-4 (KPI-3, KPI-8) |
-| R-14, R-17, A10, DS-3 | PB-1, PB-6, PB-15 |
+| R-14, R-17, A10, DS-3 | PB-1, PB-6, PB-15, PB-21 |
 | R-15, DS-7 | PB-8, PB-17 |
 | R-16 | PB-9 |
 | R-18 | PB-13 |
@@ -69,7 +69,7 @@ Trạng thái: Met, Partly, Not yet, Waiting.
 | DS-6 | PB-3 |
 | DS-9 | Khán giả ở At a glance; lời nói "central Vietnam" |
 | C5 a | Không áp cho kịch bản |
-| C5 b, C5 c | PB-1, PB-6, PB-15 |
+| C5 b, C5 c | PB-1, PB-6, PB-15, PB-21 |
 | C5 d | PB-7 |
 | C5 e | PB-4, PB-7, PB-10, PB-19 |
 | C5 f | PB-10, PB-19 |

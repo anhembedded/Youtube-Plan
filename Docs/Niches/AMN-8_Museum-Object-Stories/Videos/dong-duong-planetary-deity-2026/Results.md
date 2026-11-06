@@ -4,7 +4,7 @@
 
 | Field | Value |
 | :--- | :--- |
-| Kịch bản | [S-2](S2_facts-and-script.md) bản 0.9 (lời đọc owner duyệt ở bản 4, D-018; các bản sau không đổi lời) |
+| Kịch bản | [S-2](S2_facts-and-script.md) bản 1.1 (lời đọc owner duyệt ở bản 4, D-018; các bản sau không đổi lời) |
 | Ai điền | Owner điền số đo (giờ, credit, số liệu nền tảng); trợ lý phân tích |
 | Next step | S-3: tạo giọng và dựng, ghi §1 và §2; S-4: đăng, sau e.g. 7 ngày ghi §3 |
 
@@ -53,7 +53,8 @@ Owner nghe năm giọng và chọn Nichalia Schwartz (2026-11-05, D-025); điể
 | Bản cuối v1 (trợ lý dựng, D-028) | `final/amn8-01-dong-duong-planetary-deity-v1.mp4`: 111,2 giây, 1080×1920, H.264 High BT.709, khoảng 2,4 Mbit/s, 35,9 MB; tiếng AAC 48 kHz stereo, −14,6 LUFS, đỉnh −4,1 dBFS (đo bằng ffprobe và ebur128, 2026-11-06); phụ đề VA-24: 50 dòng, một dòng đọc 21 ký tự mỗi giây ở 79,7 giây (trên mức 20 của SRC-195, do giọng đọc nhanh), các dòng khác dưới 20. Chờ owner xem trên điện thoại và nghiệm thu theo Editor-Brief §8 |
 | Bản cuối v2 | `final/amn8-01-dong-duong-planetary-deity-v2.mp4`: sửa SC-8 theo góp ý của owner (tấm nhãn trống từ 1:33 đến 1:45): tấm nhãn hiện ở "What a museum writes", vạch xám chạy như dòng chữ, câu hỏi hiện ở "who wrote it"; các cảnh khác như v1; 35,9 MB, −14,6 LUFS. Số lần sửa: 1 (owner góp ý) |
 | Bản cuối v3 | `final/amn8-01-dong-duong-planetary-deity-v3.mp4`: theo góp ý của owner (phụ đề che chi tiết): điểm tập trung khung cận ở y 860, phụ đề 48 px đáy ở y 1460, chữ SC-9 dưới mặt tượng (D-029); 36,0 MB, −14,6 LUFS. Số lần sửa: 2 |
-| Bản cuối v4 | `final/amn8-01-dong-duong-planetary-deity-v4.mp4`: theo góp ý của owner (SC-2 giây 12–14, chữ che mặt tượng): máy kiểm vùng mặt trên mọi khung tìm ra 4 chỗ (SC-1, SC-2, SC-3 hai chỗ); chữ tiêu đề xuống dải dưới khi mặt ở dải trên (CS-007); cả 9 cảnh qua kiểm; 35,9 MB, −14,6 LUFS. Số lần sửa: 3 |
+| Bản cuối v4 | `final/amn8-01-dong-duong-planetary-deity-v4.mp4`: theo góp ý của owner (SC-2 giây 12–14, chữ che mặt tượng): máy kiểm vùng mặt trên mọi khung tìm ra 4 chỗ (SC-1, SC-2, SC-3 hai chỗ); chữ tiêu đề xuống dải dưới khi mặt ở dải trên (CS-007); cả 9 cảnh qua kiểm của các lớp chữ; kiểm độc lập lần 7 tìm thêm chữ trên mặt tượng làm mờ ở SC-7, nằm ngoài phần máy kiểm lúc đó; 35,9 MB, −14,6 LUFS. Số lần sửa: 3 |
+| Bản cuối v5 | `final/amn8-01-dong-duong-planetary-deity-v5.mp4`: sửa theo kiểm độc lập lần 7: nền câu trích SC-7 là thân dưới và bệ làm mờ; vùng mặt nới lề, khung cận mặt, lông mày và màn chia đôi chỉnh để cằm nằm trên chữ; máy kiểm cả hình vẽ trực tiếp (đường gạch, tấm nhãn, chín chấm) và nền dựng một lần. Các bản v1 đến v4 bỏ khỏi thư mục (vẫn còn trong lịch sử git) |
 
 ## 3. Số liệu sau e.g. 7 ngày (KPI-1 đến KPI-4)
 | Nền tảng | Lượt xem | KPI-1 ở lại sau giây đầu | KPI-2 thời lượng xem trung bình (%) | KPI-3, KPI-4 trên 1.000 lượt xem |

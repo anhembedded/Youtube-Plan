@@ -28,7 +28,7 @@ Sửa bản dựng, và làm cho lỗi loại này không thể lọt ở video 
 4. Sửa video 01: SC-1, SC-2, SC-3, SC-9 theo quy tắc trên; hạ một khung cận của SC-3 để phụ đề không đè cằm. Lệnh kiểm báo không còn lỗi; dựng bản v4.
 
 ## 5. Result
-Lần đầu chạy, máy tìm ra bốn chỗ lỗi trong khi mắt người chỉ thấy một. Sau khi sửa, cả 9 cảnh qua kiểm. Quy tắc được ghi vào gói giao việc (§4a), quy trình làm video và công cụ dựng, nên video 02 dùng ngay.
+Lần đầu chạy, máy tìm ra bốn chỗ lỗi trong khi mắt người chỉ thấy một. Sau khi sửa, cả 9 cảnh qua kiểm, nhưng chỉ của các lớp chữ đi qua hàm kiểm: kiểm độc lập lần 7 tìm thêm câu trích và đường gạch nằm trên mặt tượng làm mờ ở SC-7, vì nền đó dựng một lần ngoài vòng lặp khung hình và đường gạch vẽ thẳng lên ảnh. Phần kiểm được mở rộng cho cả hai trường hợp, vùng mặt được nới lề, và bản v5 qua kiểm. Quy tắc được ghi vào gói giao việc (§4a), quy trình làm video và công cụ dựng, nên video 02 dùng ngay.
 
 ## 6. Bài học
-Một quy tắc chỉ có người nhìn kiểm sẽ lọt lỗi, nhất là trên ảnh nhỏ và khi người kiểm biết trước câu trả lời. Quy tắc nào máy đo được thì để máy đo trên mọi khung hình. Sau một thay đổi áp cho cả video, kiểm lại cả video, không chọn cảnh theo phán đoán.
+Một quy tắc chỉ có người nhìn kiểm sẽ lọt lỗi, nhất là trên ảnh nhỏ và khi người kiểm biết trước câu trả lời. Quy tắc nào máy đo được thì để máy đo trên mọi khung hình. Sau một thay đổi áp cho cả video, kiểm lại cả video, không chọn cảnh theo phán đoán. Và một bộ kiểm chỉ chứng minh điều nó thật sự đo: phải ghi rõ nó không đo gì (ở đây: hình vẽ trực tiếp, nền dựng một lần), rồi bịt các chỗ đó.

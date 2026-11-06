@@ -16,7 +16,7 @@ VID = 'Docs/Niches/AMN-8_Museum-Object-Stories/Videos/dong-duong-planetary-deity
 def img(n): return Image.open(os.path.join(VID, 'images', n)).convert('RGB')
 STATUE = img('VA-01_statue-1935.147-print.jpg')
 IW, IH = STATUE.size  # camera boxes are measured on the print JPEG
-FACE_BOX = (870, 760, 1230, 1080)  # brow to chin of the deity, print pixels: no text may cover it (render_lib protect)
+FACE_BOX = (840, 690, 1260, 1120)  # hairline to below the chin, with a margin, print pixels: no text may cover it (review 7)
 STATUE.protect = [FACE_BOX]
 if os.environ.get('HIRES'):  # optional full-size TIFF of the same CC0 image, for sharper close-ups (not stored: 47 MB)
     Image.MAX_IMAGE_PIXELS = None
@@ -24,7 +24,7 @@ if os.environ.get('HIRES'):  # optional full-size TIFF of the same CC0 image, fo
 FIG167 = img('VA-02_parmentier-1918-fig167-dong-duong-I-central-tower.jpg')
 FIG2 = img('VA-03_parmentier-1918-fig2-dong-duong-enclosure-walls.jpg')
 def clip(n): return R.Clip(os.path.join(VID, 'clips', n))
-FULL = (IW / 2, IH / 2, IH); FACE = (1050, 940, 1000); BROW = (1050, 930, 700); TORSO = (1050, 1500, 2600)
+FULL = (IW / 2, IH / 2, IH); FACE = (1050, 940, 1200); BROW = (1050, 960, 700); TORSO = (1050, 1500, 2600)
 DAGGER = (1640, 1860, 820); DAGGER2 = (1640, 1860, 680); RELIEF = (1100, 2820, 900); MOUTH = (1100, 2800, 560)
 CREDIT = 'Source: H. Parmentier, 1918'
 
@@ -37,7 +37,7 @@ def sc1(vo, d):
 def sc2(vo, d):
     def f(t):
         if t < 2.0: return R.rgba(R.cam(STATUE, *R.path([(0, TORSO), (2, (1050, 1450, 2400))], t)))
-        fr = Image.new('RGBA', (R.W, R.H)); half, close = (1050, 1500, 2500), (1050, 880, 1200); sw = t >= 3.6
+        fr = Image.new('RGBA', (R.W, R.H)); half, close = (1050, 1500, 2500), (1050, 960, 1300); sw = t >= 3.6
         fr.paste(R.cam(STATUE, *(close if sw else half), w=540, h=R.H), (0, 0)); fr.paste(R.cam(STATUE, *(half if sw else close), w=540, h=R.H, ox=540), (540, 0))
         ImageDraw.Draw(fr).rectangle([537, 0, 543, R.H], fill=(255, 255, 255, 230))
         R.put(fr, R.text('1935', 'title', 60, 480, cy=R.TITLE_LOW_CY), R.fade(t, 2.0, d + 1)); R.put(fr, R.text('TODAY', 'title', 600, 1020, cy=R.TITLE_LOW_CY), R.fade(t, 2.0, d + 1)); return fr  # faces in the upper band
@@ -85,16 +85,17 @@ def quote_layer(quote, who):
     SH = SH.filter(ImageFilter.GaussianBlur(6)); SH.alpha_composite(L); return SH, boxes
 def sc7(vo, d):
     m = R.marks(vo, d); b, c3 = m[2], m[3]; c = clip('VA-07_map-dong-duong.mp4')
-    bg = R.cam(STATUE, *FACE).filter(ImageFilter.GaussianBlur(14)); bg = Image.blend(bg, Image.new('RGB', (R.W, R.H), R.BG), 0.55).convert('RGBA')
+    BGBOX = (1100, 2300, 1900)  # lap and pedestal, no face: the quote never sits on the deity's face (review 7)
+    bg = R.cam(STATUE, *BGBOX).filter(ImageFilter.GaussianBlur(14)); bg = Image.blend(bg, Image.new('RGB', (R.W, R.H), R.BG), 0.55).convert('RGBA')
     Q, boxes = quote_layer('"AN UNCULTIVATED AND SLIGHTLY BARBAROUS MIND"', 'HOWARD HOLLIS, 1935')
     def f(t):
         if t < c3:
-            fr = bg.copy(); R.put(fr, Q, R.fade(t, 0.3, c3))
+            R.protect(STATUE, *BGBOX); fr = bg.copy(); R.put(fr, Q, R.fade(t, 0.3, c3))
             if t >= b:  # strike-through, line by line, 1.5 s
                 u = R.ease((t - b) / 1.5); dr = ImageDraw.Draw(fr); n = len(boxes)
                 for i, (x0, x1, y) in enumerate(boxes):
                     v = max(0, min(1, u * n - i))
-                    if v > 0: dr.line([(x0, y), (x0 + (x1 - x0) * v, y)], fill=R.GOLD + (255,), width=8)
+                    if v > 0: dr.line([(x0, y), (x0 + (x1 - x0) * v, y)], fill=R.GOLD + (255,), width=8); R.mark((x0, y - 4, x0 + (x1 - x0) * v, y + 4), 'strike-through')
         else:
             fr = R.rgba(c.next()); R.put(fr, R.text('A CHAM CLAN TODAY', 'title'), R.fade(t, c3 + 0.3, d + 1))
         return fr
@@ -117,7 +118,7 @@ def sc8(vo, d):
                 if u <= 0 or fade_bars <= 0: continue
                 y = y0 + 60 + k * 50; xe = x0 + 40 + (x1 - x0 - 80) * wfrac * u
                 dc.rounded_rectangle([x0 + 40, y, xe, y + 18], radius=9, fill=(150, 140, 125, int(200 * a * fade_bars)))
-            fr.alpha_composite(card)
+            fr.alpha_composite(card); R.mark((x0, y0, x1 + 6, y1 + 8), 'label card')
         fb = ImageFont.truetype(R.BOLD(), 50)
         for s_, t0, y in (('WHO WROTE IT?', tw, 700), ('WHEN?', tn, 820)):
             v = R.ease((t - t0) / 0.4)
@@ -130,7 +131,7 @@ def sc9(vo, d):
         for i in range(9):
             v = R.ease((t - 2.0 - i * 0.12) / 0.3)
             if v <= 0: continue
-            x, y = 220 + i * 80, R.TITLE_LOW_CY - 115
+            x, y = 220 + i * 80, R.TITLE_LOW_CY - 115; R.mark((x - 26, y - 26, x + 26, y + 26), 'dot')
             if i == 4:
                 dr.ellipse([x - 26, y - 26, x + 26, y + 26], outline=R.GOLD + (int(255 * v),), width=5)
                 dr.text((x, y), '?', font=ImageFont.truetype(R.BOLD(), 40), fill=R.GOLD + (int(255 * v),), anchor='mm')
