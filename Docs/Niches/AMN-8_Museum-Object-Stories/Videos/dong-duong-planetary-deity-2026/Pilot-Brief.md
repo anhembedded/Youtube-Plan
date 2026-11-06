@@ -39,7 +39,7 @@ Trạng thái: Met, Partly, Not yet, Waiting.
 | PB-10 | Một file xuất cho ba nền tảng, không watermark hay logo; tiêu đề khớp với giây đầu | C5 e, C5 f, KPI-6, A8 | Checklist trước khi đăng (S-4) | Not yet |
 | PB-11 | Ghi Cleveland là nguồn ảnh, không dùng logo hay tên bảo tàng như lời bảo trợ | C1, C7, DS-1 (SRC-127) | Đọc mô tả video | Met (S-2 §8) |
 | PB-12 | Chỉ dùng ảnh CC0, ảnh miền công cộng đã kiểm giấy phép và owner duyệt, và hình tự làm; không dùng ảnh trang bản tin 1935, không dùng ảnh chưa rõ giấy phép; ảnh miền công cộng luôn ghi nguồn, và ghi tên người chụp khi nguồn nêu (D-027) | C1, C7 (D-014) | Sổ quyền S-2 §7 | Met: ảnh CC0, ảnh Parmentier 1918 (miền công cộng, owner duyệt D-020), hình tự làm; chú thích Fig. 2 và Fig. 167 không ghi người chụp (SRC-172), nên ghi "Source: H. Parmentier, 1918" |
-| PB-13 | Làm được trong giờ của loạt thử: một hiện vật, ít loại hình; owner ghi giờ từng khâu | R-18, KPI-7, C3 | Giờ ở S-3 | Waiting: S-3 |
+| PB-13 | Làm được trong giờ của loạt thử: một hiện vật, ít loại hình; owner ghi giờ từng khâu | R-18, KPI-7, C3 | Giờ ở S-3 | Not met: owner chọn không ghi giờ (SRC-203) |
 | PB-14 | Giọng nằm trong gói ElevenLabs Starter đã duyệt | R-4, C2, DS-5 (D-006) | Số ký tự kịch bản | Met: khoảng 1.690 ký tự kể cả thẻ và IPA (S-2 §4) |
 | PB-15 | Tự kiểm theo C5 b, c trước khi owner xem; trượt hai bản thì báo owner | R-17, C5 c | S-2 §9, §10 | Partly: kiểm độc lập 5 lần; lần 1, 2, 4 chưa đạt vì nguồn gốc, câu kết và bản đồ (PB-8, PB-19), không lần nào vì C5 b; lần 3 và 5 đạt. Stop rule (hai lần trượt C5 b) chưa chạm; vẫn báo owner số lần trượt |
 | PB-16 | Không lời kêu gọi follow ở video này, để KPI-3 đọc sạch (chỉ đổi một biến) | KPI-3, A12, R-12 | Đọc kịch bản | Met |
@@ -82,7 +82,7 @@ Mỗi mục tiêu (O) và tiêu chí nghiệm thu (AC) của [Clarify](../../../
 | :--- | :--- | :--- | :--- |
 | O1 | Không vi phạm chính sách kiếm tiền: nội dung tái sử dụng, làm theo khuôn, bản quyền, khai báo AI (PB-7, PB-11, PB-12, PB-15, PB-18, PB-21) | Kiểm độc lập lần 1 đến 7; nhãn AI từng nền tảng ở bước đăng (Q-017) | Cả kênh: 1.000 người đăng ký và 4.000 giờ xem, hoặc 10 triệu lượt xem Shorts trong 90 ngày (SRC-193) |
 | AC1 | Như O1 | Trạng thái Partner Program | Cả kênh |
-| O2 | Quy trình viết thành văn bản (D-026) và đo giờ, chi phí thật của video này | Giờ owner từng khâu, credit ElevenLabs, chi phí dựng (Results §1, §2; KPI-7) | Video này cho số đầu tiên; cả loạt thử cho trung vị |
+| O2 | Quy trình viết thành văn bản (D-026) và đo giờ, chi phí thật của video này | Giờ owner từng khâu, credit ElevenLabs, chi phí dựng (Results §1, §2; KPI-7) | Video 01 không có giờ owner và credit: owner chọn không ghi (SRC-203); chi phí dựng 0 đồng đo được. Trung vị cần các video sau |
 | AC3 | Như O2 | Như O2 | Như O2 |
 | O3 | Mỗi lựa chọn của video có decision record (giọng D-025, dựng D-028, kiểu dựng D-029, bản đồ D-022, ảnh D-020) | Nhật ký quyết định | Video này, cho phần của nó |
 | AC4 | Như O3 | Như O3 | Như O3 |

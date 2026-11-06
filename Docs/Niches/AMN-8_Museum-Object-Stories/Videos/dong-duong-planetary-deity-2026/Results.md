@@ -44,8 +44,8 @@ Owner nghe năm giọng và chọn Nichalia Schwartz (2026-11-05, D-025); điể
 ## 2. Giọng và chi phí (PB-4, PB-14, C2)
 | Mục | Giá trị |
 | :--- | :--- |
-| Credit trước khi tạo | `Unknown — need to ask the owner` |
-| Credit sau khi tạo | `Unknown — need to ask the owner` |
+| Credit trước khi tạo | Không đo: owner chọn không ghi (*"ko cần lo"*, SRC-203) |
+| Credit sau khi tạo | Không đo: owner chọn không ghi (SRC-203) |
 | Thời lượng file giọng (giây) | 111,2 (đo bằng ffprobe trên VA-13, 2026-11-06); trong khoảng 100–117 giây của brief (PB-4). Âm lượng gốc −18,2 LUFS, bản cuối chuẩn hóa về khoảng −14 LUFS |
 | Tên riêng đọc sai, đã tạo lại | |
 | Giá dựng đã trả (D-021) | 0 đồng: trợ lý dựng (D-028) |
@@ -55,6 +55,7 @@ Owner nghe năm giọng và chọn Nichalia Schwartz (2026-11-05, D-025); điể
 | Bản cuối v3 | `final/amn8-01-dong-duong-planetary-deity-v3.mp4`: theo góp ý của owner (phụ đề che chi tiết): điểm tập trung khung cận ở y 860, phụ đề 48 px đáy ở y 1460, chữ SC-9 dưới mặt tượng (D-029); 36,0 MB, −14,6 LUFS. Số lần sửa: 2 |
 | Bản cuối v4 | `final/amn8-01-dong-duong-planetary-deity-v4.mp4`: theo góp ý của owner (SC-2 giây 12–14, chữ che mặt tượng): máy kiểm vùng mặt trên mọi khung tìm ra 4 chỗ (SC-1, SC-2, SC-3 hai chỗ); chữ tiêu đề xuống dải dưới khi mặt ở dải trên (CS-007); cả 9 cảnh qua kiểm của các lớp chữ; kiểm độc lập lần 7 tìm thêm chữ trên mặt tượng làm mờ ở SC-7, nằm ngoài phần máy kiểm lúc đó; 35,9 MB, −14,6 LUFS. Số lần sửa: 3 |
 | Bản cuối v5 | `final/amn8-01-dong-duong-planetary-deity-v5.mp4`: sửa theo kiểm độc lập lần 7: nền câu trích SC-7 là thân dưới và bệ làm mờ; vùng mặt nới lề, khung cận mặt, lông mày và màn chia đôi chỉnh để cằm nằm trên chữ; máy kiểm cả hình vẽ trực tiếp (đường gạch, tấm nhãn, chín chấm) và nền dựng một lần. Các bản v1 đến v4 bỏ khỏi thư mục (vẫn còn trong lịch sử git) |
+| Nghiệm thu | Owner nghiệm thu bản v5: *"1. ok"* (2026-11-06, SRC-203) |
 
 ## 3. Số liệu sau e.g. 7 ngày (KPI-1 đến KPI-4)
 | Nền tảng | Lượt xem | KPI-1 ở lại sau giây đầu | KPI-2 thời lượng xem trung bình (%) | KPI-3, KPI-4 trên 1.000 lượt xem |
