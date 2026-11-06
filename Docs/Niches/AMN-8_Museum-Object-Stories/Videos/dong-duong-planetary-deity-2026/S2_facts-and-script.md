@@ -180,7 +180,7 @@ Mỗi tài nguyên có một ID VA-n cố định; không đánh số lại, tà
 | VA-10 | Ảnh tĩnh của VA-08: `images/VA-10_paris-cleveland-still.jpg` | Như VA-08 | Của kênh | 2026-11-05 |
 | VA-11 | Ảnh tĩnh của VA-08, chưa có đường kẻ: `images/VA-11_paris-cleveland-noline-still.jpg` | Như VA-08 | Của kênh | 2026-11-05 |
 | VA-12 | Font Be Vietnam Pro (Bold, Regular) | Google Fonts | SIL OFL 1.1 (SRC-154); owner duyệt (D-018) | 2026-11-04 |
-| VA-13 | File giọng đọc toàn bài, khi có lưu thành `VA-13_voice.mp3` trong `clips/` (chưa có: tạo từ §4) | ElevenLabs Starter, giọng Nichalia Schwartz, Eleven v4 (D-025) | Điều khoản gói (SRC-27, D-006) | 2026-11-02 |
+| VA-13 | File giọng đọc toàn bài, 111,2 giây, MP3 44,1 kHz mono: `clips/VA-13_voice.mp3` | ElevenLabs Starter, giọng Nichalia Schwartz, Eleven v4 (D-025); owner tạo 2026-11-06 | Điều khoản gói (SRC-27, D-006) | 2026-11-06 |
 | VA-14 | Câu trích 1935 "an uncultivated and slightly barbarous mind" (chữ trên màn hình) | Bài của Howard Hollis (SRC-150) | Trích ngắn để bình luận; không dùng ảnh trang bản tin | 2026-11-04 |
 | VA-15 | Mẫu dựng SC-2, 5 giây, có chữ tiêu đề và phụ đề mẫu, chưa có tiếng: `clips/VA-15_sample-sc2.mp4` | Trợ lý dựng từ VA-01 và VA-12 | Như VA-01, VA-12 | 2026-11-06 |
 | VA-16 | Mẫu dựng SC-3, 15 giây: `clips/VA-16_sample-sc3.mp4` | Như VA-15 | Như VA-01, VA-12 | 2026-11-06 |
@@ -191,7 +191,7 @@ Mỗi tài nguyên có một ID VA-n cố định; không đánh số lại, tà
 | VA-21 | Mẫu dựng SC-7, 18 giây: `clips/VA-21_sample-sc7.mp4` | Trợ lý dựng từ VA-01, VA-07, VA-12, VA-14 | Như các tài nguyên gốc | 2026-11-06 |
 | VA-22 | Mẫu dựng SC-8, 16 giây: `clips/VA-22_sample-sc8.mp4` | Như VA-15 | Như VA-01, VA-12 | 2026-11-06 |
 | VA-23 | Mẫu dựng SC-9, 5 giây: `clips/VA-23_sample-sc9.mp4` | Như VA-15 | Như VA-01, VA-12 | 2026-11-06 |
-| VA-24 | Phụ đề tiếng Anh (SRT) của file giọng VA-13, khi có lưu thành `VA-24_subtitles.srt` trong `clips/` | Trợ lý làm từ VA-13: chữ là lời đọc §2, thời điểm từ khoảng lặng của file giọng (D-028) | Của kênh | 2026-11-06 |
+| VA-24 | Phụ đề tiếng Anh (SRT, 50 dòng phụ đề, 24 câu) của VA-13: `clips/VA-24_subtitles.srt` | Trợ lý làm từ VA-13: chữ là lời đọc §2, thời điểm từ khoảng lặng của file giọng (D-028) | Của kênh | 2026-11-06 |
 
 Giấy phép ảnh Parmentier (VA-02 đến VA-05): sách *Inventaire descriptif des monuments čams de l'Annam*, tome II, Paris, 1918 (SRC-172), bản scan của Thư viện Đại học Michigan trên archive.org. Ở Mỹ, tác phẩm xuất bản ngoài nước Mỹ trước 1931 hết hạn bảo hộ (SRC-173). Ở Việt Nam, tác phẩm nhiếp ảnh được bảo hộ có thời hạn tính từ lần công bố đầu (50 năm trong luật 2005, sửa đổi năm 2009; SRC-174), nên ảnh in năm 1918 đã hết hạn. Quyền nhân thân (ghi tên tác giả, không xuyên tạc) là vô thời hạn (SRC-174): luôn ghi nguồn và không chỉnh sửa làm sai hình. Sách không ghi người chụp Fig. 2 và Fig. 167 (một ảnh khác trong sách ghi "Cliché de Ch. Carpeaux", SRC-172), nên dòng trên hình ghi nguồn là cuốn sách: "Source: H. Parmentier, 1918" ([D-027](../../../../Decisions/D-027_parmentier-photo-credit-wording.md)), không ghi "Photo:".
 

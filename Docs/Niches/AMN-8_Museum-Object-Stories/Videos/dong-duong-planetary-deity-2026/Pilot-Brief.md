@@ -2,7 +2,7 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.5 (2026-11-06): trạng thái PB-4, PB-6, PB-12 theo kịch bản 0.9 và mẫu dựng · 0.4 (2026-11-04): thêm PB-17 đến PB-19 (giọng AI, sổ quyền, vùng an toàn) · 0.3 (2026-11-04): trạng thái theo kịch bản bản 3 và kiểm độc lập lần 3 · 0.2: theo lần 1 · 0.1 |
+| Version | 0.6 (2026-11-06): thêm PB-21 (chính sách "inauthentic content", SRC-189); PB-20 không dùng ở video 01 · 0.5 (2026-11-06): trạng thái PB-4, PB-6, PB-12 theo kịch bản 0.9 và mẫu dựng · 0.4 (2026-11-04): thêm PB-17 đến PB-19 (giọng AI, sổ quyền, vùng an toàn) · 0.3 (2026-11-04): trạng thái theo kịch bản bản 3 và kiểm độc lập lần 3 · 0.2: theo lần 1 · 0.1 |
 | Status | Owner duyệt kịch bản bản 4 và font ([D-018](../../../../Decisions/D-018_pilot01-script-font-and-q009.md)); còn kiểm ở bản dựng (S-3) |
 | Task | [EPIC-006B](../../../../../Tasks/epics/EPIC-006_derisk-museum-object-stories/completed/EPIC-006B_s2-pilot-script.md) |
 | Subject | Hiện vật số 1 của [S-1](../../Research/S1_object-shortlist.md): *Enthroned planetary deity*, Cleveland 1935.147, Champa, Đồng Dương, 850–875 (SRC-149) |
@@ -46,7 +46,8 @@ Trạng thái: Met, Partly, Not yet, Waiting.
 | PB-17 | Giọng AI đọc đúng tên riêng (Đồng Dương, Champa, Cham, Indravarman); chỉ dùng thẻ giọng đã chấp nhận | R-8, R-15, KPI-2 | S-2 §3, §4; owner nghe từng tên ở S-3; công cụ kiểm thẻ | Partly: IPA và thẻ có; chờ nghe |
 | PB-18 | Mọi tài nguyên (ảnh, bản đồ, font, giọng, trích dẫn, nhạc) có một dòng nguồn và giấy phép | C1, C7, DS-1 | S-2 §7 (VA-n) | Met: owner duyệt font (D-018), bản đồ Natural Earth (D-022); sổ tài nguyên S-2 §7, mỗi tài nguyên một mã VA-n, máy kiểm mã khớp giữa kịch bản và gói giao việc |
 | PB-19 | Chữ và mặt tượng nằm trong vùng an toàn của giao diện từng nền tảng; phụ đề đọc được | KPI-1, KPI-2, C5 e, C5 f | S-2 §5; owner xem trước trong ứng dụng | Not yet: kiểm ở S-3 |
-| PB-20 | Khâu dựng thuê ngoài theo một gói giao việc bằng văn bản; người dựng chỉ dùng tài nguyên trong gói; nghiệm thu đủ 10 mục trước khi trả tiền | R-19, C1, C7, AC3 (D-021) | [Editor-Brief](Editor-Brief.md) §8 | Not yet: chờ file giọng |
+| PB-20 | Khâu dựng thuê ngoài theo một gói giao việc bằng văn bản; người dựng chỉ dùng tài nguyên trong gói; nghiệm thu đủ 10 mục trước khi trả tiền | R-19, C1, C7, AC3 (D-021) | [Editor-Brief](Editor-Brief.md) §8 | Không dùng ở video 01: trợ lý dựng bản cuối (D-028); giữ cho khi dùng người dựng |
+| PB-21 | Không giống hàng làm theo khuôn: video có lập luận riêng của kênh (không chỉ đọc lại bản ghi bảo tàng), và các video trong loạt không lặp cùng một cấu trúc cảnh, cùng câu mở hay cùng chữ tiêu đề | R-14, R-17, C5 b (SRC-189: "Image slideshows, templated storylines … with minimal or no narrative, commentary, or educational value") | Kiểm độc lập S-2 và so với các video trước của loạt | Met cho video 01 (lập luận 1935 so với nay, F-1 đến F-16); kiểm lại từ video 02 |
 
 ## 2. Coverage of known items
 | Item | Covered by |

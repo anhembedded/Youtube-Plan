@@ -5,9 +5,10 @@ The house style here is the one written in the editor brief section 4a; change
 both together. A video's own file (see examples/) defines its segments and calls
 run(). Voice-over per SC-n is read from the script's section 2.
 Timing: without a subtitle file, by share of characters (a sample only). With
-srt=<file> (the owner makes it from the voice file with a speech-to-text tool),
+srt=<file> (made by make_srt.py from the voice file: script words, audio timing),
 scene lengths, sentence starts and subtitles follow the real voice; with
-voice=<file> the final cut gets the voice, loudness-normalised (D-028).
+voice=<file> the final cut gets the voice, loudness-normalised in two passes (D-028).
+An SRT from a speech-to-text tool is refused: its words differ from the script.
 """
 import os, re, sys, subprocess
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
@@ -18,7 +19,7 @@ CARD, CARD_LINE, INK = (239, 232, 218), (150, 130, 100), (30, 30, 30)
 SAFE_L, SAFE_R = 120, W - 120          # side safe zone
 TITLE_CY, SUB_BOTTOM = 400, 1260        # title block centre, subtitle block bottom
 MAX_BYTES = 50 * 1024 * 1024            # D-028: every file under 50 MiB (GitHub warns above it, SRC-186)
-LOUDNESS = 'loudnorm=I=-14:TP=-1.5:LRA=11'  # editor brief section 4: about -14 LUFS
+LOUD_I, LOUD_TP, LOUD_LRA = -14, -1.5, 11   # editor brief section 4: about -14 LUFS (a convention), true peak at or below -1 dBTP
 FONTS = os.environ.get('FONTS', '')     # folder with BeVietnamPro-Bold.ttf and -Regular.ttf
 def BOLD(): return os.path.join(FONTS, 'BeVietnamPro-Bold.ttf')
 def REG(): return os.path.join(FONTS, 'BeVietnamPro-Regular.ttf')
@@ -28,7 +29,10 @@ def lerp(a, b, t): return a + (b - a) * t
 def rgba(im): return im.convert('RGBA')
 
 def cam(img, cx, cy, ch, w=W, h=H):
-    """Crop a box of height ch centred on (cx, cy) in source pixels, scaled to w x h."""
+    """Crop a box of height ch centred on (cx, cy) in source pixels, scaled to w x h.
+    An image loaded at a higher resolution than the one the boxes were measured on carries
+    box_scale (e.g. 1.47 for a full-size TIFF of a print JPEG); boxes are scaled by it."""
+    k = getattr(img, 'box_scale', 1.0); cx, cy, ch = cx * k, cy * k, ch * k
     IW, IH = img.size; cw = ch * w / h
     cx = min(max(cx, cw / 2), IW - cw / 2) if cw < IW else IW / 2
     cy = min(max(cy, ch / 2), IH - ch / 2) if ch < IH else IH / 2
@@ -111,10 +115,14 @@ def read_voice(script_md):
     for line in body.splitlines():
         c = [x.strip() for x in line.strip().strip('|').split('|')]
         m = re.match(r'SC-(\d+)', c[0]) if c else None
-        if m and len(c) >= 4: vo[int(m.group(1))] = c[2]
+        if m and len(c) >= 4: vo[int(m.group(1))] = re.sub(r'\s*\[[^\]]*\]\s*', ' ', c[2]).strip()
     return vo
 
-def sentences(t): return [s for s in re.split(r'(?<=[.?!]")\s+|(?<=[.?!])\s+(?=[A-Z0-9"])', t) if s]
+_ABBR = r'(?<!\bMr\.)(?<!\bMrs\.)(?<!\bMs\.)(?<!\bDr\.)(?<!\bSt\.)(?<!\bNo\.)(?<!\bca\.)(?<!\bvs\.)(?<!\bc\.)(?<!\b[A-Z]\.)'
+def sentences(t):
+    """Sentences of a voice-over; abbreviations (Mr., Dr., St., No., ca., c., single initials) and curly quotes handled."""
+    t = t.replace('\u201c', '"').replace('\u201d', '"').replace('\u2019', "'")
+    return [s for s in re.split(r'(?<=[.?!]")\s+|' + _ABBR + r'(?<=[.?!])\s+(?=[A-Z0-9"])', t) if s]
 _ALIGN = {}   # voice-over text of a segment -> [(char offset of a word, second in the segment)], set from an SRT
 def _time_of(vo, dur, pos):
     words = _ALIGN.get(vo)
@@ -150,8 +158,12 @@ def align(vo_by_sc, cues):
     sw = []  # (sc, char offset) of every script word
     for sc in sorted(vo_by_sc):
         for m in re.finditer(r'\S+', vo_by_sc[sc]): sw.append((sc, m.start()))
-    if abs(len(tw) - len(sw)) > 0.15 * len(sw):
-        sys.exit(f'SRT has {len(tw)} words, the script {len(sw)}: is it the transcript of this script?')
+    norm = lambda w: re.sub(r"[^\w']", '', w.lower())
+    srt_words = [norm(w) for _, _, txt in cues for w in txt.split()]
+    script_words = [norm(vo_by_sc[sc][p:].split(None, 1)[0]) for sc, p in sw]
+    if srt_words != script_words:
+        bad = next(i for i, (a, b) in enumerate(zip(srt_words + [''] * len(script_words), script_words + [''] * len(srt_words))) if a != b)
+        sys.exit(f'SRT words differ from the script at word {bad} ({srt_words[bad:bad + 3]} vs {script_words[bad:bad + 3]}): make the SRT with make_srt.py')
     secs = [tw[min(len(tw) - 1, round(i * len(tw) / len(sw)))] for i in range(len(sw))]
     first = {}
     for (sc, _), s in zip(sw, secs): first.setdefault(sc, s)
@@ -186,10 +198,15 @@ class Clip:
         if self.last is None: sys.exit('clip gave no frame (missing file or not 1080x1920)')
         return self.last.copy()
 
-def encode(out_path, dur, fn, maxrate='1700k'):
+QUALITY = {'sample': ('23', '1700k'), 'final': ('18', '3200k')}   # (crf, maxrate); final stays under 50 MiB for about 2 minutes
+def nframes(dur): return int(round(dur * FPS))
+def encode(out_path, dur, fn, quality='sample'):
+    crf, maxrate = QUALITY[quality]
     p = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
-        '-c:v', 'libx264', '-crf', '23', '-maxrate', maxrate, '-bufsize', '3400k', '-preset', 'slow', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', out_path], stdin=subprocess.PIPE)
-    for i in range(int(dur * FPS)): p.stdin.write(fn(i / FPS).convert('RGB').tobytes())
+        '-vf', 'scale=out_color_matrix=bt709:out_range=tv,format=yuv420p', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-color_range', 'tv',
+        '-c:v', 'libx264', '-profile:v', 'high', '-level', '4.1', '-g', '60', '-sc_threshold', '0', '-crf', crf, '-maxrate', maxrate, '-bufsize', str(int(maxrate[:-1]) * 2) + 'k',
+        '-preset', 'slow', '-movflags', '+faststart', out_path], stdin=subprocess.PIPE)
+    for i in range(nframes(dur)): p.stdin.write(fn(i / FPS).convert('RGB').tobytes())
     p.stdin.close(); p.wait()
     size = os.path.getsize(out_path)
     if size >= MAX_BYTES: sys.exit(f'{out_path}: {size} bytes, over the 50 MiB limit of D-028; lower maxrate')
@@ -229,7 +246,7 @@ def run(video_dir, segments, out_dir, argv):
         for sc in map(int, argv[1:]):
             dur = segments[sc][0]; f = frame_fn(sc); ts = [round((dur * k / 5 + 0.2) * FPS) for k in range(5)]
             ims = []
-            for i in range(int(dur * FPS)):
+            for i in range(nframes(dur)):
                 fr = f(i / FPS)
                 if i in ts: ims.append(fr.convert('RGB').resize((216, 384)))
             c = Image.new('RGB', (226 * len(ims), 384), 'white')
@@ -238,7 +255,7 @@ def run(video_dir, segments, out_dir, argv):
         return
     full = 'full' in argv or 'final' in opt; todo = [int(a) for a in argv if a.isdigit()] or sorted(segments)
     for sc in todo:
-        encode(os.path.join(out_dir, segments[sc][2]), segments[sc][0], frame_fn(sc)); print('done', segments[sc][2], flush=True)
+        encode(os.path.join(out_dir, segments[sc][2]), segments[sc][0], frame_fn(sc), 'final' if 'final' in opt else 'sample'); print('done', segments[sc][2], flush=True)
     if full:
         lst = os.path.join(out_dir, 'list.txt')
         open(lst, 'w').write(''.join(f"file '{segments[s][2]}'\n" for s in sorted(segments)))
@@ -247,7 +264,13 @@ def run(video_dir, segments, out_dir, argv):
     if 'final' in opt:
         if 'voice' not in opt: sys.exit('final=<name> needs voice=<file>')
         dst = os.path.join(out_dir, opt['final'])
+        first = f'loudnorm=I={LOUD_I}:TP={LOUD_TP}:LRA={LOUD_LRA}'
+        err = subprocess.run(['ffmpeg', '-hide_banner', '-i', opt['voice'], '-af', first + ':print_format=json', '-f', 'null', '-'], capture_output=True, text=True).stderr
+        import json as _j; m = _j.loads(err[err.rindex('{'):err.rindex('}') + 1])   # pass 1: measure
+        second = (first + f":measured_I={m['input_i']}:measured_TP={m['input_tp']}:measured_LRA={m['input_lra']}"
+                  f":measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true")
         subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', os.path.join(out_dir, 'sample-full-silent.mp4'), '-i', opt['voice'],
-                        '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-af', LOUDNESS, '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-shortest', '-movflags', '+faststart', dst], check=True)
+                        '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-af', second + ',aresample=48000', '-c:a', 'aac', '-b:a', '192k', '-ac', '2',
+                        '-shortest', '-movflags', '+faststart', dst], check=True)   # pass 2: linear gain to the target
         if os.path.getsize(dst) >= MAX_BYTES: sys.exit(f'{dst}: over 50 MiB (D-028)')
         print('done', dst)

@@ -29,7 +29,7 @@ Mỗi tài nguyên có một mã VA-n. Bảng cảnh (§3) gọi tài nguyên b�
 | VA-10 | `images/VA-10_paris-cleveland-still.jpg` | Ảnh tĩnh của VA-08 | Kênh tự làm |
 | VA-11 | `images/VA-11_paris-cleveland-noline-still.jpg` | Ảnh tĩnh của VA-08, chưa có đường kẻ | Kênh tự làm |
 | VA-12 | Font Be Vietnam Pro (Bold, Regular), tải miễn phí ở Google Fonts | Chữ trên màn hình và phụ đề | SIL Open Font License |
-| VA-13 | File giọng (MP3 hoặc WAV, owner gửi khi tạo xong) | Lời đọc toàn bài, theo thứ tự SC-1 đến SC-9 | Giọng AI của dự án (ElevenLabs) |
+| VA-13 | `clips/VA-13_voice.mp3` | Lời đọc toàn bài (111,2 giây), theo thứ tự SC-1 đến SC-9 | Giọng AI của dự án (ElevenLabs) |
 | VA-14 | Chữ câu trích, có trong bảng cảnh SC-7 | Câu trích năm 1935, hiện kèm "HOWARD HOLLIS, 1935" | Trích ngắn; gõ đúng từng chữ |
 | VA-15 | `clips/VA-15_sample-sc2.mp4` | Mẫu dựng SC-2 (5 giây): cách chia đôi màn hình, chữ, phụ đề | Kênh tự làm từ VA-01 |
 | VA-16 | `clips/VA-16_sample-sc3.mp4` | Mẫu dựng SC-3 (15 giây): con dao, lia lên mặt, lùi ra toàn thân | Kênh tự làm từ VA-01 |
@@ -40,7 +40,7 @@ Mỗi tài nguyên có một mã VA-n. Bảng cảnh (§3) gọi tài nguyên b�
 | VA-21 | `clips/VA-21_sample-sc7.mp4` | Mẫu dựng SC-7 (18 giây) | Kênh tự làm từ VA-01, VA-07, VA-14 |
 | VA-22 | `clips/VA-22_sample-sc8.mp4` | Mẫu dựng SC-8 (16 giây) | Kênh tự làm từ VA-01 |
 | VA-23 | `clips/VA-23_sample-sc9.mp4` | Mẫu dựng SC-9 (5 giây) | Kênh tự làm từ VA-01 |
-| VA-24 | `VA-24_subtitles.srt` (trong `clips/`, khi có) | Phụ đề tiếng Anh khớp file giọng VA-13 | Kênh tự làm |
+| VA-24 | `clips/VA-24_subtitles.srt` | Phụ đề tiếng Anh khớp file giọng VA-13 | Kênh tự làm |
 
 Mẫu dựng VA-15 đến VA-23 là cả 9 cảnh, chưa có tiếng: khung cận, chuyển động, chữ và hiệu ứng theo §4a, §4b. Phụ đề và lúc đổi chữ trong mẫu chia theo số ký tự, chưa khớp giọng: mẫu **chỉ để tham khảo**, không dùng làm footage (mẫu đã có sẵn chữ và phụ đề, dùng làm nền sẽ thành hai lớp chữ). Người dựng làm lại từ ảnh gốc theo khung cận ở §4a, rồi canh theo file giọng VA-13.
 
@@ -69,7 +69,8 @@ Lời đọc đã có sẵn trong file giọng; người dựng khớp hình the
 - Ảnh ngang VA-03 (1510×930): đặt ngang hết bề rộng khung trên nền tối, lia chậm từ trái sang phải; không kéo giãn, không cắt mất tường bao. VA-01 và VA-02 là ảnh dọc, phủ kín khung được.
 - Phụ đề tiếng Anh gắn cứng suốt video; chữ tiêu đề từng cảnh; kiểu chữ, màu và hiệu ứng ở §4a.
 - Vùng an toàn: giữ chữ ngoài e.g. 240 px trên, 660 px dưới, 120 px mỗi bên (giao diện TikTok và Reels che các phần này). Mặt tượng: mắt, mũi, miệng nằm trong vùng an toàn; khi cận mặt, viền đầu và bông tai được ra ngoài lề hai bên.
-- Âm thanh: chỉ giọng đọc, chuẩn hóa e.g. khoảng −14 LUFS.
+- Âm thanh: chỉ giọng đọc, chuẩn hóa khoảng −14 LUFS, đỉnh không quá −1 dBTP. −14 LUFS là thông lệ; YouTube tự cân âm lượng nhưng không công bố mức mục tiêu (SRC-196), TikTok và Reels cũng không. AAC 48 kHz.
+- Màu và nén: hệ màu BT.709 (YouTube khuyên cho video SDR, SRC-190), H.264 High. Bản lưu trong repo dưới 50 MiB (D-028), nên bitrate thấp hơn mức YouTube khuyên (8 Mbps cho 1080p, SRC-190); nếu cần chất lượng cao hơn khi đăng, xuất thêm một bản bitrate cao giữ ngoài repo.
 - Không có logo, watermark hay đoạn kết của phần mềm dựng.
 
 ### 4a. Kiểu chữ, màu và hiệu ứng
@@ -78,7 +79,7 @@ Mẫu dựng VA-15 đến VA-23 làm đúng theo bảng này; khi mẫu và bả
 | Kiểu | Font, cỡ | Màu | Vị trí | Hiệu ứng |
 | :--- | :--- | :--- | :--- | :--- |
 | Chữ tiêu đề cảnh | VA-12 Bold, 90 px; dài quá một dòng thì giảm tới 72 px, vẫn dài thì về lại 90 px và xuống hai dòng (không quá 2 dòng); chữ in hoa; khoảng dòng 1,15 lần cỡ chữ | Trắng #FFFFFF, viền 2 px #141414, bóng đen 90% dày thêm 8 px quanh chữ, lệch (3, 4) px, mờ 6 px | Giữa theo chiều ngang, tâm khối chữ ở y 400; lề 120 px mỗi bên. SC-2: tâm chữ ở x 270 ("1935") và x 810 ("TODAY"). SC-9: tâm ở y 440 | Hiện dần 0,3 giây, tắt dần 0,3 giây |
-| Phụ đề | VA-12 Regular, 54 px; khoảng dòng 1,3 lần cỡ chữ; tối đa 2 dòng, khoảng 44 ký tự mỗi lần hiện; ngắt ở dấu câu; chữ đúng nguyên văn lời đọc ở bảng cảnh (chữ hoa, chữ thường như lời đọc), không có thẻ giọng | Như chữ tiêu đề | Giữa; đáy khối chữ ở y 1260 | Cắt cứng, khớp từng câu của file giọng |
+| Phụ đề | VA-12 Regular, 54 px; khoảng dòng 1,3 lần cỡ chữ; tối đa 2 dòng, khoảng 44 ký tự mỗi lần hiện; ngắt ở dấu câu; chữ đúng nguyên văn lời đọc ở bảng cảnh (chữ hoa, chữ thường như lời đọc), không có thẻ giọng | Như chữ tiêu đề | Giữa; đáy khối chữ ở y 1260 | Cắt cứng; mỗi lần hiện một đoạn khoảng 44 ký tự, khớp file giọng (theo VA-24) |
 | Dòng ghi nguồn ảnh 1918 ("Source: H. Parmentier, 1918") | VA-12 Regular, 30 px | Trắng, độ đục 85%, bóng mờ 3 px | Góc trên bên phải: canh phải ở x 960, đỉnh chữ ở y 250 | Hiện suốt thời gian ảnh VA-02, VA-03 hiện |
 | Câu trích 1935 (SC-7) | VA-12 Bold, 76 px, trong ngoặc kép, chữ in hoa: "AN UNCULTIVATED AND SLIGHTLY BARBAROUS MIND"; khoảng dòng 92 px; tên "HOWARD HOLLIS, 1935" Regular 42 px, cách dòng cuối 30 px | Trắng như chữ tiêu đề; tên màu vàng #DEB45A | Giữa; đỉnh dòng đầu ở y 560, tên ngay dưới | Hiện dần 0,3 giây; ở câu "That tells us about 1935" một đường vàng #DEB45A dày 8 px gạch ngang giữa chiều cao chữ, lần lượt từng dòng, từ trái sang phải, cả câu trong 1,5 giây |
 | Chữ trên tấm nhãn (SC-8) | VA-12 Bold, 50 px | Đen #1E1E1E trên nền kem #EFE8DA, viền #968264 4 px | Tấm nhãn x 480–960, y 560–980; "WHO WROTE IT?" ở y 700, "WHEN?" ở y 820 | Tấm nhãn độ đục 96%, bóng đen 43% lệch (6, 8) px; hiện dần 0,6 giây; mỗi dòng chữ hiện dần 0,4 giây đúng lúc giọng đọc tới |

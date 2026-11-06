@@ -23,9 +23,9 @@ Dòng đầu đổi thành `**Status:** Published` khi video đã đăng (trang 
 | Tạo tài khoản | | | | |
 | Tạo giọng (S-2 §4) | | | | Số lần tạo lại: |
 | Tải ảnh, font | | | | |
-| Gửi gói giao việc cho người dựng (Editor-Brief) | | | | |
-| Chờ người dựng (giờ đồng hồ, không tính vào giờ owner) | | | | Không cộng vào Tổng |
-| Kiểm bản dựng theo Editor-Brief §8, góp ý | | | | Số lần sửa: |
+| Gửi gói giao việc cho người dựng (Editor-Brief) | — | — | — | Không dùng ở video 01: trợ lý dựng bản cuối (D-028) |
+| Chờ người dựng (giờ đồng hồ, không tính vào giờ owner) | — | — | — | Không dùng ở video 01 (D-028) |
+| Kiểm bản cuối theo Editor-Brief §8, góp ý | | | | Số lần sửa: |
 | Xem trước vùng an toàn trên ứng dụng | | | | |
 | Đăng ba nền tảng | | | | |
 | **Tổng** | | | | |
@@ -44,12 +44,13 @@ Owner nghe năm giọng và chọn Nichalia Schwartz (2026-11-05, D-025); điể
 ## 2. Giọng và chi phí (PB-4, PB-14, C2)
 | Mục | Giá trị |
 | :--- | :--- |
-| Credit trước khi tạo | |
-| Credit sau khi tạo | |
-| Thời lượng file giọng (giây) | |
+| Credit trước khi tạo | `Unknown — need to ask the owner` |
+| Credit sau khi tạo | `Unknown — need to ask the owner` |
+| Thời lượng file giọng (giây) | 111,2 (đo bằng ffprobe trên VA-13, 2026-11-06); trong khoảng 100–117 giây của brief (PB-4). Âm lượng gốc −18,2 LUFS, bản cuối chuẩn hóa về khoảng −14 LUFS |
 | Tên riêng đọc sai, đã tạo lại | |
-| Giá dựng đã trả (D-021) | |
+| Giá dựng đã trả (D-021) | 0 đồng: trợ lý dựng (D-028) |
 | Chi phí khác (nếu có) | |
+| Bản cuối v1 (trợ lý dựng, D-028) | `final/amn8-01-dong-duong-planetary-deity-v1.mp4`: 111,2 giây, 1080×1920, H.264 High BT.709, khoảng 2,4 Mbit/s, 35,9 MB; tiếng AAC 48 kHz stereo, −14,6 LUFS, đỉnh −4,1 dBFS (đo bằng ffprobe và ebur128, 2026-11-06); phụ đề VA-24: 50 dòng, một dòng đọc 21 ký tự mỗi giây ở 79,7 giây (trên mức 20 của SRC-195, do giọng đọc nhanh), các dòng khác dưới 20. Chờ owner xem trên điện thoại và nghiệm thu theo Editor-Brief §8 |
 
 ## 3. Số liệu sau e.g. 7 ngày (KPI-1 đến KPI-4)
 | Nền tảng | Lượt xem | KPI-1 ở lại sau giây đầu | KPI-2 thời lượng xem trung bình (%) | KPI-3, KPI-4 trên 1.000 lượt xem |

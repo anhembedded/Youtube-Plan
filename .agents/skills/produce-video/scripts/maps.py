@@ -25,7 +25,10 @@ LINE, LAND = (200, 190, 165), (34, 40, 46)
 
 def data(cache, name):
     p = os.path.join(cache, name)
-    if not os.path.exists(p): urllib.request.urlretrieve(NE + name, p)
+    if not os.path.exists(p):
+        with urllib.request.urlopen(NE + name, timeout=120) as r: data_ = r.read()
+        if len(data_) < 1_000_000: sys.exit(f'{name}: download too small ({len(data_)} bytes)')
+        open(p, 'wb').write(data_)
     return json.load(open(p))
 
 def coast(cfg, out, cache):

@@ -15,10 +15,13 @@ import render_lib as R
 VID = 'Docs/Niches/AMN-8_Museum-Object-Stories/Videos/dong-duong-planetary-deity-2026'
 def img(n): return Image.open(os.path.join(VID, 'images', n)).convert('RGB')
 STATUE = img('VA-01_statue-1935.147-print.jpg')
+IW, IH = STATUE.size  # camera boxes are measured on the print JPEG
+if os.environ.get('HIRES'):  # optional full-size TIFF of the same CC0 image, for sharper close-ups (not stored: 47 MB)
+    Image.MAX_IMAGE_PIXELS = None
+    hi = Image.open(os.environ['HIRES']).convert('RGB'); hi.box_scale = hi.size[0] / IW; STATUE = hi
 FIG167 = img('VA-02_parmentier-1918-fig167-dong-duong-I-central-tower.jpg')
 FIG2 = img('VA-03_parmentier-1918-fig2-dong-duong-enclosure-walls.jpg')
 def clip(n): return R.Clip(os.path.join(VID, 'clips', n))
-IW, IH = STATUE.size
 FULL = (IW / 2, IH / 2, IH); FACE = (1050, 940, 1000); BROW = (1050, 900, 700); TORSO = (1050, 1500, 2600)
 DAGGER = (1640, 1960, 820); DAGGER2 = (1640, 1960, 680); RELIEF = (1100, 2820, 900); MOUTH = (1100, 2800, 560)
 CREDIT = 'Source: H. Parmentier, 1918'
