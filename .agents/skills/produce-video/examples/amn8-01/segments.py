@@ -19,9 +19,9 @@ FIG167 = img('VA-02_parmentier-1918-fig167-dong-duong-I-central-tower.jpg')
 FIG2 = img('VA-03_parmentier-1918-fig2-dong-duong-enclosure-walls.jpg')
 def clip(n): return R.Clip(os.path.join(VID, 'clips', n))
 IW, IH = STATUE.size
-FULL = (IW / 2, IH / 2, IH); FACE = (1050, 850, 700); BROW = (1050, 860, 640); TORSO = (1050, 1500, 2600)
+FULL = (IW / 2, IH / 2, IH); FACE = (1050, 940, 1000); BROW = (1050, 900, 700); TORSO = (1050, 1500, 2600)
 DAGGER = (1640, 1960, 820); DAGGER2 = (1640, 1960, 680); RELIEF = (1100, 2820, 900); MOUTH = (1100, 2800, 560)
-CREDIT = 'Photo: H. Parmentier, 1918'
+CREDIT = 'Source: H. Parmentier, 1918'
 
 def sc1(vo, d):
     b = R.marks(vo, d)[2]
@@ -113,15 +113,15 @@ def sc9(vo, d):
     def f(t):
         fr = R.rgba(R.cam(STATUE, *R.path([(0, FACE), (d, FULL)], t))); dr = ImageDraw.Draw(fr)
         for i in range(9):
-            v = R.ease((t - 0.8 - i * 0.12) / 0.3)
+            v = R.ease((t - 2.0 - i * 0.12) / 0.3)
             if v <= 0: continue
-            x, y = 220 + i * 80, 560
+            x, y = 220 + i * 80, 300
             if i == 4:
                 dr.ellipse([x - 26, y - 26, x + 26, y + 26], outline=R.GOLD + (int(255 * v),), width=5)
                 dr.text((x, y), '?', font=ImageFont.truetype(R.BOLD(), 40), fill=R.GOLD + (int(255 * v),), anchor='mm')
             else:
                 dr.ellipse([x - 12, y - 12, x + 12, y + 12], fill=R.GOLD + (int(255 * v),))
-        R.put(fr, R.text('WHICH PLANET?', 'title'), R.fade(t, 2.0, d + 1)); return fr
+        R.put(fr, R.text('WHICH PLANET?', 'title', cy=440), R.fade(t, 2.0, d + 1)); return fr
     return f
 
 SEGMENTS = {1: (10, sc1, 'VA-18_sample-sc1.mp4'), 2: (5, sc2, 'VA-15_sample-sc2.mp4'), 3: (15, sc3, 'VA-16_sample-sc3.mp4'),

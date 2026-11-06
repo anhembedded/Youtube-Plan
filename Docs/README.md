@@ -137,12 +137,13 @@ Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nh�
 | D-018 | Video thử 01 của AMN-8: duyệt kịch bản, font; Q-009: không lộ mặt, khai báo giọng AI trong mô tả — [chi tiết](Decisions/D-018_pilot01-script-font-and-q009.md) | Gate 3, Q-009, C5 d, C7 | Accepted | 2026-11-04 |
 | D-019 | Dựng video thử của AMN-8 bằng Adobe Premiere Pro (owner có sẵn) — [chi tiết](Decisions/D-019_editing-software-premiere-pro.md) | Gate 3, G4, C2 | Superseded by D-021 (dựng thuê ngoài; Premiere là dự phòng) | 2026-11-04 |
 | D-021 | Thuê người dựng video, 100.000 đồng cho một video tới 3 phút — [chi tiết](Decisions/D-021_outsource-video-editing.md) | Gate 3, C2, C3, AC3, R-19 | Accepted | 2026-11-04 |
-| D-022 | Bản đồ video thử 01 từ dữ liệu miền công cộng Natural Earth; trợ lý làm sẵn hình và đoạn chuyển động — [chi tiết](Decisions/D-022_map-from-natural-earth.md) | Gate 3, C1, C7, R-19, R-14 | Accepted | 2026-11-05 |
+| D-022 | Bản đồ video thử 01 từ dữ liệu miền công cộng Natural Earth; trợ lý làm sẵn hình và đoạn chuyển động — [chi tiết](Decisions/D-022_map-from-natural-earth.md) | Gate 3, C1, C7, R-19, R-14 | Accepted (§3 câu "MP4 không lưu trong repo" thay bằng D-023) | 2026-11-05 |
 | D-023 | Lưu đoạn tài nguyên video nhỏ kênh tự làm (dưới 5 MB) trong repo — [chi tiết](Decisions/D-023_store-asset-clips-in-repo.md) | C1, D-022 | Accepted | 2026-11-05 |
 | D-024 | Tên kênh AMN-8 "Objects of Asia", ảnh đại diện tượng gấu bản khung rộng — [chi tiết](Decisions/D-024_amn8-channel-name-and-avatar.md) | C7, DL1, KPI-1, R-15 | Accepted | 2026-11-05 |
 | D-025 | Giọng loạt thử AMN-8: Nichalia Schwartz, model Eleven v4 — [chi tiết](Decisions/D-025_amn8-pilot-voice-nichalia-schwartz.md) | PB-8, PB-17, KPI-1, C2, D-006 | Accepted | 2026-11-05 |
 | D-026 | Quy trình làm video của AMN-8 (10 bước, kiểu dựng của kênh, công cụ dựng mẫu và bản đồ) — [chi tiết](Decisions/D-026_amn8-video-workflow.md) | AC3, KPI-7, C3, R-18, R-19 | Accepted | 2026-11-06 |
-| D-020 | Dùng ảnh di tích Đồng Dương trong sách Parmentier 1918 (miền công cộng) cho video thử của AMN-8 — [chi tiết](Decisions/D-020_use-public-domain-parmentier-1918-photos.md) | Gate 3, C1, C7 | Accepted | 2026-11-04 |
+| D-027 | Dòng ghi nguồn ảnh 1918 trên video: "Source: H. Parmentier, 1918" (sách không ghi người chụp) — [chi tiết](Decisions/D-027_parmentier-photo-credit-wording.md) | C1, C7, PB-12, D-020 | Accepted | 2026-11-06 |
+| D-020 | Dùng ảnh di tích Đồng Dương trong sách Parmentier 1918 (miền công cộng) cho video thử của AMN-8 — [chi tiết](Decisions/D-020_use-public-domain-parmentier-1918-photos.md) | Gate 3, C1, C7 | Accepted (dòng ghi nguồn đổi theo D-027) | 2026-11-04 |
 
 ## 5. Open-question register
 Câu trả lời được lấy trực tiếp từ owner trong chat ngày 2026-10-29 và 2026-11-02.

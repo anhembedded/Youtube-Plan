@@ -1,7 +1,10 @@
 #!/usr/bin/env python3
 """Map stills and clips for a video, from public-domain Natural Earth data (D-022).
 
-Usage: FONTS=<Be Vietnam Pro folder> python3 maps.py <config.json> <out_dir>
+Usage: FONTS=<Be Vietnam Pro folder> NE_CACHE=<scratch folder> python3 maps.py <config.json> <out_dir>
+Needs ffmpeg, Pillow and network access to raw.githubusercontent.com (Natural Earth, approved in D-022).
+Write out_dir to a scratch folder, then move clips (.mp4) to the video's clips/ and stills (.jpg) to images/.
+NE_CACHE defaults to a temporary folder so the large GeoJSON files never land in the repository.
 Config (see examples/amn8-01/maps.json):
   "coast": {"center": [lon, lat], "scale": px per degree of latitude, "frame_y": y of the centre,
             "places": [{"name", "lon", "lat", "main": bool}],
@@ -85,6 +88,6 @@ def route(cfg, out):
     if cfg.get('still_noline'): fr(9, False).convert('RGB').save(os.path.join(out, cfg['still_noline']), quality=92)
 
 if __name__ == '__main__':
-    cfg = json.load(open(sys.argv[1])); out = sys.argv[2]; os.makedirs(out, exist_ok=True); cache = os.environ.get('NE_CACHE', out)
+    cfg = json.load(open(sys.argv[1])); out = sys.argv[2]; os.makedirs(out, exist_ok=True); cache = os.environ.get('NE_CACHE') or os.path.join(__import__('tempfile').gettempdir(), 'natural-earth'); os.makedirs(cache, exist_ok=True)
     if 'coast' in cfg: coast(cfg['coast'], out, cache)
     if 'route' in cfg: route(cfg['route'], out)

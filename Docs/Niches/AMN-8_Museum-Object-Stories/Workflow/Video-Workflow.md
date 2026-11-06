@@ -2,7 +2,7 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 1.0 (2026-11-06) |
+| Version | 1.1 (2026-11-06): sửa theo kiểm độc lập lần 6 · 1.0 (2026-11-06) |
 | Status | **Owner duyệt** ([D-026](../../../Decisions/D-026_amn8-video-workflow.md)): mọi video sau của ngách làm theo quy trình này |
 | Làm từ | Video thử 01 ([dong-duong-planetary-deity-2026](../Videos/dong-duong-planetary-deity-2026/Pilot-Brief.md)) |
 | Next step | Video 02 bắt đầu từ bước 1; số giờ thật của từng bước ghi ở `Results.md` của video 01 (KPI-7), rồi chép vào bảng §3 |
@@ -30,7 +30,7 @@
 | 10 | Ghi số đo | Owner, trợ lý | `Results.md`: giờ từng bước, chi phí, thời gian chờ, số lần sửa | Số đo thật, không ghi ước tính thành số đo |
 
 ## 2. Kiểu dựng của kênh
-Chữ tiêu đề Be Vietnam Pro Bold 90 px, trắng có viền và bóng, giữa khung ở y 400; phụ đề Regular 54 px, đáy ở y 1260; dòng ghi nguồn ảnh ở góc trên bên phải; màu nhấn vàng #DEB45A, nền tối #12161A; chuyển động nhanh dần chậm dần, cắt thẳng, không nhạc. Bảng đầy đủ nằm ở §4a của gói giao việc (mẫu chung `.agents/templates/editor-brief.md`; bản của video 01: [Editor-Brief §4a](../Videos/dong-duong-planetary-deity-2026/Editor-Brief.md#4a-kiểu-chữ-màu-và-hiệu-ứng)). Đổi kiểu dựng là quyết định của owner, áp cho cả loạt thử để kiểu dựng không thành biến (Validation-Strategy §3).
+Font, cỡ, màu, vị trí chữ, hiệu ứng và khung cận nằm ở một chỗ: §4a của gói giao việc (mẫu chung `.agents/templates/editor-brief.md`; bản của video 01: [Editor-Brief §4a](../Videos/dong-duong-planetary-deity-2026/Editor-Brief.md#4a-kiểu-chữ-màu-và-hiệu-ứng)). Công cụ dựng mẫu dùng cùng các số đó. Đổi kiểu dựng là quyết định của owner, áp cho cả loạt thử để kiểu dựng không thành biến (Validation-Strategy §3).
 
 ## 3. Thời gian
 | Bước | Video 01 |
@@ -44,6 +44,9 @@ Chữ tiêu đề Be Vietnam Pro Bold 90 px, trắng có viền và bóng, giữ
 - Font Be Vietnam Pro không có ký tự "→": vẽ bằng hình.
 - Dòng ghi nguồn ảnh đặt góc trên, vì góc dưới bị giao diện TikTok và Reels che.
 - Không đặt ảnh cũ (khi di tích còn nguyên) dưới câu nói về hiện nay.
+- Ghi người chụp chỉ khi nguồn ghi người chụp; nếu không, ghi nguồn và năm in ("Source: H. Parmentier, 1918", D-027).
+- Khi cận mặt tượng, mắt, mũi, miệng vẫn nằm trong vùng an toàn; không đặt chữ hay hình trang trí lên mặt tượng thờ.
+- Mẫu dựng chỉ để tham khảo; người dựng làm lại từ ảnh gốc theo khung cận ghi trong gói.
 
 ## Next
 Owner bắt đầu video 02 bằng cách chọn hiện vật trong [danh sách S-1](../Research/S1_object-shortlist.md); trợ lý làm từ bước 1.

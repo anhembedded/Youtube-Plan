@@ -63,9 +63,9 @@ def _line(d, ds, xy, ln, f, fill, stroke):
             x += s * 1.2
 
 _cache = {}
-def text(txt, kind, x0=SAFE_L, x1=SAFE_R):
+def text(txt, kind, x0=SAFE_L, x1=SAFE_R, cy=TITLE_CY):
     """kind: 'title' (Bold 90, down to 72 for one line, max 2 lines), 'sub' (Regular 54), 'credit' (Regular 30, top right)."""
-    key = (txt, kind, x0, x1)
+    key = (txt, kind, x0, x1, cy)
     if key in _cache: return _cache[key]
     L = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(L)
     SH = Image.new('RGBA', (W, H), (0, 0, 0, 0)); ds = ImageDraw.Draw(SH)
@@ -82,9 +82,10 @@ def text(txt, kind, x0=SAFE_L, x1=SAFE_R):
             f = ImageFont.truetype(BOLD(), size); lines = _wrap(txt, f, x1 - x0, d)
             if len(lines) <= 2 or size <= 60: break
             size -= 6
-        lh = size * 1.15; top = TITLE_CY - lh * len(lines) / 2
+        lh = size * 1.15; top = cy - lh * len(lines) / 2
     else:
-        f = ImageFont.truetype(REG(), 54); lines = _wrap(txt, f, x1 - x0, d)[:2]; lh = 54 * 1.3; top = SUB_BOTTOM - lh * len(lines)
+        f = ImageFont.truetype(REG(), 54); lines = _wrap(txt, f, x1 - x0, d); lh = 54 * 1.3; top = SUB_BOTTOM - lh * len(lines)
+        if len(lines) > 2: sys.exit(f'subtitle over two lines: {txt!r}')
     for i, ln in enumerate(lines): _line(d, ds, ((x0 + x1) / 2, top + i * lh), ln, f, WHITE, 2)
     SH = SH.filter(ImageFilter.GaussianBlur(6)); SH.alpha_composite(L); _cache[key] = SH; return SH
 
@@ -97,8 +98,11 @@ def put(fr, layer, a):
 def fade(t, t0, t1, f=0.3): return min(ease((t - t0) / f), ease((t1 - t) / f)) if t0 <= t <= t1 else 0
 
 def read_voice(script_md):
-    """Voice-over per SC number, from the script's section 2 table."""
-    body = open(script_md, encoding='utf-8').read().split('## 2. Kịch bản: lời và hình', 1)[1].split('\n## ', 1)[0]
+    """Voice-over per SC number, from the script's section 2 table (heading '## 2. ...')."""
+    m = re.search(r'\n## 2\. [^\n]*\n', open(script_md, encoding='utf-8').read())
+    if not m: sys.exit(script_md + ': no section 2 (scene table)')
+    text_ = open(script_md, encoding='utf-8').read()
+    body = text_[m.end():].split('\n## ', 1)[0]
     vo = {}
     for line in body.splitlines():
         c = [x.strip() for x in line.strip().strip('|').split('|')]
@@ -134,6 +138,7 @@ class Clip:
     def next(self):
         b = self.p.stdout.read(W * H * 3)
         if len(b) == W * H * 3: self.last = Image.frombytes('RGB', (W, H), b)
+        if self.last is None: sys.exit('clip gave no frame (missing file or not 1080x1920)')
         return self.last.copy()
 
 def encode(out_path, dur, fn, maxrate='1700k'):
@@ -147,7 +152,9 @@ def encode(out_path, dur, fn, maxrate='1700k'):
 def run(video_dir, segments, out_dir, argv):
     """segments: {sc: (seconds, factory(vo, dur) -> frame_fn(t), file name)}.
     argv: [] renders all; '3 5' renders those; 'stills 3 5' writes contact sheets; 'full' also joins all into one silent sample."""
-    vo = read_voice(os.path.join(video_dir, [f for f in os.listdir(video_dir) if re.match(r'S\d+_.*\.md$', f)][0]))
+    scripts = sorted(f for f in os.listdir(video_dir) if re.match(r'S\d+_.*\.md$', f))
+    if len(scripts) != 1: sys.exit(f'{video_dir}: expected one script file S<n>_*.md, found {scripts}; pass the folder of one video')
+    vo = read_voice(os.path.join(video_dir, scripts[0]))
     os.makedirs(out_dir, exist_ok=True)
     def frame_fn(sc):
         dur, mk, _ = segments[sc]; fn = mk(vo[sc], dur); S = subs(vo[sc], dur)

@@ -2,12 +2,12 @@
 
 | | |
 | :--- | :--- |
-| Video | AMN-8, video thử 01; kịch bản [S-2](S2_facts-and-script.md) bản 0.5 (owner duyệt, D-018, D-020) |
+| Video | AMN-8, video thử 01; kịch bản [S-2](S2_facts-and-script.md) bản 0.9 (owner duyệt lời ở D-018) |
 | Giao ngày | Owner điền khi gửi; hạn nhận bản đầu: owner thỏa thuận với người dựng |
 | Giá | 100.000 đồng cho video tới 3 phút ([D-021](../../../../Decisions/D-021_outsource-video-editing.md)); số lần sửa đã gồm: owner thỏa thuận, e.g. 1 lần |
 | Trạng thái | Chưa gửi: chờ file giọng (S-2 §3a, §4) |
 
-Cách gửi: owner gửi người dựng file này (xuất PDF hoặc gửi nguyên văn) cùng các file ở §2. Người dựng không cần đọc tài liệu nào khác của dự án.
+Cách gửi: owner gửi người dựng file này (xuất PDF hoặc gửi nguyên văn) cùng các file ở §2. Người dựng không cần đọc tài liệu nào khác của dự án. Các mã như D-021, PB-4, R-19 và cột "Theo" ở §8 là để owner đối chiếu; người dựng bỏ qua.
 
 ## 1. Việc cần làm
 Dựng một video dọc khoảng 100–117 giây, tiếng Anh, kể về một bức tượng Chăm thế kỷ 9 (tượng thần tinh tú từ Phật viện Đồng Dương, nay ở bảo tàng Cleveland, Mỹ). Video đăng lên YouTube Shorts, TikTok và Facebook Reels. Giọng điềm tĩnh, tôn trọng, kiểu phim tài liệu bảo tàng; không giật gân, không hiệu ứng ồn ào. Hình là ảnh tĩnh, làm sống bằng phóng to, lia chậm, chia đôi màn hình và chữ.
@@ -18,7 +18,7 @@ Mỗi tài nguyên có một mã VA-n. Bảng cảnh (§3) gọi tài nguyên b�
 | Mã | File | Là gì | Giấy phép, ghi nguồn |
 | :--- | :--- | :--- | :--- |
 | VA-01 | `images/VA-01_statue-1935.147-print.jpg` | Ảnh tượng, dùng cho phần lớn video | CC0 (The Cleveland Museum of Art); không cần ghi trên hình |
-| VA-02 | `images/VA-02_parmentier-1918-fig167-dong-duong-I-central-tower.jpg` | Ảnh tháp chính năm 1918 (ảnh dọc), SC-5 câu 1 | Miền công cộng; **bắt buộc** ghi dòng nhỏ "Photo: H. Parmentier, 1918" ở góc trên bên phải khi ảnh hiện (§4a) |
+| VA-02 | `images/VA-02_parmentier-1918-fig167-dong-duong-I-central-tower.jpg` | Ảnh tháp chính năm 1918 (ảnh dọc), SC-5 câu 1 | Miền công cộng; **bắt buộc** ghi dòng nhỏ "Source: H. Parmentier, 1918" ở góc trên bên phải khi ảnh hiện (§4a) |
 | VA-03 | `images/VA-03_parmentier-1918-fig2-dong-duong-enclosure-walls.jpg` | Ảnh tường bao năm 1918 (ảnh ngang, xem §4), SC-5 câu 2 | Như VA-02 |
 | VA-04 | `images/VA-04_parmentier-1918-fig6-dong-duong-III.jpg` | Dự phòng, chỉ dùng khi owner đồng ý | Như VA-02 |
 | VA-05 | `images/VA-05_parmentier-1918-fig139-dong-duong-I-foliage-head.jpg` | Dự phòng, chỉ dùng khi owner đồng ý | Như VA-02 |
@@ -41,7 +41,7 @@ Mỗi tài nguyên có một mã VA-n. Bảng cảnh (§3) gọi tài nguyên b�
 | VA-22 | `clips/VA-22_sample-sc8.mp4` | Mẫu dựng SC-8 (16 giây) | Kênh tự làm từ VA-01 |
 | VA-23 | `clips/VA-23_sample-sc9.mp4` | Mẫu dựng SC-9 (5 giây) | Kênh tự làm từ VA-01 |
 
-Mẫu dựng VA-15 đến VA-23 là cả 9 cảnh, chưa có tiếng: khung cận, chuyển động, chữ và hiệu ứng theo §4a, §4b. Phụ đề và lúc đổi chữ trong mẫu chia theo số ký tự, chưa khớp giọng: người dựng dùng mẫu làm nền hoặc làm lại, rồi canh theo file giọng VA-13.
+Mẫu dựng VA-15 đến VA-23 là cả 9 cảnh, chưa có tiếng: khung cận, chuyển động, chữ và hiệu ứng theo §4a, §4b. Phụ đề và lúc đổi chữ trong mẫu chia theo số ký tự, chưa khớp giọng: mẫu **chỉ để tham khảo**, không dùng làm footage (mẫu đã có sẵn chữ và phụ đề, dùng làm nền sẽ thành hai lớp chữ). Người dựng làm lại từ ảnh gốc theo khung cận ở §4a, rồi canh theo file giọng VA-13.
 
 Các đoạn bản đồ (VA-06 đến VA-08) là video dọc 1080×1920, 30 khung hình mỗi giây, chưa có chữ tiêu đề cảnh: người dựng thêm chữ theo bảng cảnh. Đoạn dài hơn lời, cắt bớt cho khớp file giọng. Không dùng bản đồ nào khác, không vẽ thêm đường biên quốc gia.
 
@@ -56,18 +56,18 @@ Lời đọc đã có sẵn trong file giọng; người dựng khớp hình the
 | SC-2 Hai cách đọc | 10–15 | Today, the same museum's record says he is someone else. Same stone. Two readings. | Mẫu dựng: VA-15. Màn chia đôi cùng ảnh VA-01: trái "1935", phải "TODAY"; cắt nhanh |
 | SC-3 Con dao | 15–30 | 1935 saw a god holding the usual knife. Today's record reads that short dagger, the moustache and the furrowed brow as signs of a fierce protector: one of nine planets guarding a Buddhist temple from misfortune. | Mẫu dựng: VA-16. a) VA-01 cận con dao (tay trái của tượng, bên phải ảnh), chữ "1935: A GOD'S KNIFE" / "TODAY: A PROTECTOR'S DAGGER". b) Lia lên ria và lông mày. c) Toàn thân, chữ "ONE OF NINE PLANETS" |
 | SC-4 Mặt ở bệ | 30–44 | On his throne, 1935 saw "the head of a fantastic monster." Today's record calls the face in front of his pedestal a face of glory, spitting out jewels: plenty, for everyone who came to pray. | Mẫu dựng: VA-17. VA-01 cận tấm phù điêu ở giữa bệ; chữ "1935: A FANTASTIC MONSTER", rồi "TODAY: FACE OF GLORY"; phóng chậm vào miệng |
-| SC-5 Đồng Dương | 44–64 | That temple was Đồng Dương, in central Vietnam, founded in 875 under a king of Champa, Indravarman the Second. Archaeologists excavated the site in 1901 and 1902. After more than a thousand years of weather and war, what's left is mostly foundations, part of one tower wall, and its sculptures. | Mẫu dựng: VA-19. a) Câu 1: VA-02 (Fig. 167, tháp chính Đồng Dương I), lia chậm từ chân lên đỉnh; chữ "ĐỒNG DƯƠNG · 875". b) Câu 2: VA-03 (Fig. 2, tường bao), chữ "EXCAVATED 1901–1902". Trên cả hai ảnh, góc trên bên phải: "Photo: H. Parmentier, 1918". c) Câu 3: VA-06 (dự phòng: ảnh tĩnh VA-09): bờ biển miền Trung, không đường biên quốc gia, chấm Đà Nẵng và Đồng Dương hiện dần, phóng chậm; chữ "TODAY: FOUNDATIONS, ONE WALL". Không đặt ảnh 1918 dưới câu 3: ảnh chụp lúc tháp còn đứng, sẽ trái với lời |
+| SC-5 Đồng Dương | 44–64 | That temple was Đồng Dương, in central Vietnam, founded in 875 under a king of Champa, Indravarman the Second. Archaeologists excavated the site in 1901 and 1902. After more than a thousand years of weather and war, what's left is mostly foundations, part of one tower wall, and its sculptures. | Mẫu dựng: VA-19. a) Câu 1: VA-02 (Fig. 167, tháp chính Đồng Dương I), lia chậm từ chân lên đỉnh; chữ "ĐỒNG DƯƠNG · 875". b) Câu 2: VA-03 (Fig. 2, tường bao), chữ "EXCAVATED 1901–1902". Trên cả hai ảnh, góc trên bên phải: "Source: H. Parmentier, 1918". c) Câu 3: VA-06 (dự phòng: ảnh tĩnh VA-09): bờ biển miền Trung, không đường biên quốc gia, chấm Đà Nẵng và Đồng Dương hiện dần, phóng chậm; chữ "TODAY: FOUNDATIONS, ONE WALL". Không đặt ảnh 1918 dưới câu 3: ảnh chụp lúc tháp còn đứng, sẽ trái với lời |
 | SC-6 Nguồn gốc | 64–70 | The museum's record names no owner before a Paris dealer, Paul Mallon, who sold him in 1935. | Mẫu dựng: VA-20. VA-08 (dự phòng: ảnh tĩnh VA-10, VA-11): đường kẻ Paris → Cleveland chạy trên nền tối, chữ "1935: PAUL MALLON, PARIS → CLEVELAND"; không vẽ đoạn từ Việt Nam |
 | SC-7 Câu trích 1935 | 70–88 | Hollis wrote that his features fit "an uncultivated and slightly barbarous mind." He meant the Cham people who carved him. That tells us about 1935, not about the Cham. Today, a Cham clan's ancestral hall in Đồng Dương keeps the temple's founding inscription. | Mẫu dựng: VA-21. a) VA-01 mặt tượng mờ phía sau; câu trích VA-14 hiện bằng chữ kèm "HOWARD HOLLIS, 1935". b) Câu trích gạch dần. c) VA-07: cùng khung bản đồ ở cuối SC-5, chấm Đồng Dương nhấp nháy, chữ "A CHAM CLAN TODAY" |
 | SC-8 Bài học | 88–104 | So here's the lesson. What a museum writes about an object is not the object. It's someone's reading of it, written in a certain year, with that year's blind spots. When you read one, ask: who wrote it, and when? | Mẫu dựng: VA-22. Khung một tấm nhãn trống đặt cạnh VA-01; chữ "WHO WROTE IT?" rồi "WHEN?" hiện từng dòng |
-| SC-9 Kết | 104–109 | And which of the nine planets is he? Even the museum's record doesn't say. | Mẫu dựng: VA-23. VA-01 mặt tượng, lùi chậm ra toàn thân; chín chấm nhỏ, một chấm có dấu "?"; chữ "WHICH PLANET?" |
+| SC-9 Kết | 104–109 | And which of the nine planets is he? Even the museum's record doesn't say. | Mẫu dựng: VA-23. VA-01 mặt tượng, lùi chậm ra toàn thân; chín chấm nhỏ thành một hàng phía trên đầu tượng (không đặt trên mặt), một chấm có dấu "?"; chữ "WHICH PLANET?" |
 <!-- END SHOTS -->
 
 ## 4. Thông số
 - **Video dọc 9:16: rộng 1080 px, cao 1920 px** (trong phần mềm dựng: Width 1080, Height 1920; không phải 1920×1080 ngang), e.g. 30 khung hình mỗi giây; xuất MP4 (H.264, âm thanh AAC). Tên file: `amn8-01-dong-duong-planetary-deity-v1.mp4` (bản sửa: `-v2`, `-v3`).
 - Ảnh ngang VA-03 (1510×930): đặt ngang hết bề rộng khung trên nền tối, lia chậm từ trái sang phải; không kéo giãn, không cắt mất tường bao. VA-01 và VA-02 là ảnh dọc, phủ kín khung được.
 - Phụ đề tiếng Anh gắn cứng suốt video; chữ tiêu đề từng cảnh; kiểu chữ, màu và hiệu ứng ở §4a.
-- Vùng an toàn: giữ chữ và mặt tượng ngoài e.g. 240 px trên, 660 px dưới, 120 px mỗi bên (giao diện TikTok và Reels che các phần này).
+- Vùng an toàn: giữ chữ ngoài e.g. 240 px trên, 660 px dưới, 120 px mỗi bên (giao diện TikTok và Reels che các phần này). Mặt tượng: mắt, mũi, miệng nằm trong vùng an toàn; khi cận mặt, viền đầu và bông tai được ra ngoài lề hai bên.
 - Âm thanh: chỉ giọng đọc, chuẩn hóa e.g. khoảng −14 LUFS.
 - Không có logo, watermark hay đoạn kết của phần mềm dựng.
 
@@ -76,18 +76,19 @@ Mẫu dựng VA-15 đến VA-23 làm đúng theo bảng này; khi mẫu và bả
 
 | Kiểu | Font, cỡ | Màu | Vị trí | Hiệu ứng |
 | :--- | :--- | :--- | :--- | :--- |
-| Chữ tiêu đề cảnh | VA-12 Bold, 90 px; dài quá một dòng thì giảm tới 72 px, vẫn dài thì xuống hai dòng (không quá 2 dòng); chữ in hoa | Trắng #FFFFFF, viền 2 px #141414, bóng đen 90% lệch (3, 4) px, mờ 6 px | Giữa theo chiều ngang, tâm khối chữ ở y 400; lề 120 px mỗi bên | Hiện dần 0,3 giây, tắt dần 0,3 giây |
-| Phụ đề | VA-12 Regular, 54 px; tối đa 2 dòng, khoảng 44 ký tự mỗi lần hiện; ngắt ở dấu câu | Như chữ tiêu đề | Giữa; đáy khối chữ ở y 1260 | Cắt cứng, khớp từng câu của file giọng |
-| Dòng ghi nguồn ảnh 1918 ("Photo: H. Parmentier, 1918") | VA-12 Regular, 30 px | Trắng, độ đục 85%, bóng mờ 3 px | Góc trên bên phải: canh phải ở x 960, đỉnh chữ ở y 250 | Hiện suốt thời gian ảnh VA-02, VA-03 hiện |
-| Câu trích 1935 (SC-7) | VA-12 Bold, 76 px, trong ngoặc kép, chữ in hoa; tên "HOWARD HOLLIS, 1935" Regular 42 px | Trắng như chữ tiêu đề; tên màu vàng #DEB45A | Giữa, dòng đầu ở y 560, tên ngay dưới | Hiện dần 0,3 giây; ở câu "That tells us about 1935" một đường vàng #DEB45A dày 8 px gạch qua từng dòng, chạy trong 1,5 giây |
-| Chữ trên tấm nhãn (SC-8) | VA-12 Bold, 50 px | Đen #1E1E1E trên nền kem #EFE8DA, viền #968264 4 px | Tấm nhãn x 480–960, y 560–980; "WHO WROTE IT?" ở y 700, "WHEN?" ở y 820 | Tấm nhãn hiện dần 0,6 giây; mỗi dòng chữ hiện dần 0,4 giây đúng lúc giọng đọc tới |
+| Chữ tiêu đề cảnh | VA-12 Bold, 90 px; dài quá một dòng thì giảm tới 72 px, vẫn dài thì về lại 90 px và xuống hai dòng (không quá 2 dòng); chữ in hoa; khoảng dòng 1,15 lần cỡ chữ | Trắng #FFFFFF, viền 2 px #141414, bóng đen 90% dày thêm 8 px quanh chữ, lệch (3, 4) px, mờ 6 px | Giữa theo chiều ngang, tâm khối chữ ở y 400; lề 120 px mỗi bên. SC-2: tâm chữ ở x 270 ("1935") và x 810 ("TODAY"). SC-9: tâm ở y 440 | Hiện dần 0,3 giây, tắt dần 0,3 giây |
+| Phụ đề | VA-12 Regular, 54 px; khoảng dòng 1,3 lần cỡ chữ; tối đa 2 dòng, khoảng 44 ký tự mỗi lần hiện; ngắt ở dấu câu; chữ đúng nguyên văn lời đọc ở bảng cảnh (chữ hoa, chữ thường như lời đọc), không có thẻ giọng | Như chữ tiêu đề | Giữa; đáy khối chữ ở y 1260 | Cắt cứng, khớp từng câu của file giọng |
+| Dòng ghi nguồn ảnh 1918 ("Source: H. Parmentier, 1918") | VA-12 Regular, 30 px | Trắng, độ đục 85%, bóng mờ 3 px | Góc trên bên phải: canh phải ở x 960, đỉnh chữ ở y 250 | Hiện suốt thời gian ảnh VA-02, VA-03 hiện |
+| Câu trích 1935 (SC-7) | VA-12 Bold, 76 px, trong ngoặc kép, chữ in hoa: "AN UNCULTIVATED AND SLIGHTLY BARBAROUS MIND"; khoảng dòng 92 px; tên "HOWARD HOLLIS, 1935" Regular 42 px, cách dòng cuối 30 px | Trắng như chữ tiêu đề; tên màu vàng #DEB45A | Giữa; đỉnh dòng đầu ở y 560, tên ngay dưới | Hiện dần 0,3 giây; ở câu "That tells us about 1935" một đường vàng #DEB45A dày 8 px gạch ngang giữa chiều cao chữ, lần lượt từng dòng, từ trái sang phải, cả câu trong 1,5 giây |
+| Chữ trên tấm nhãn (SC-8) | VA-12 Bold, 50 px | Đen #1E1E1E trên nền kem #EFE8DA, viền #968264 4 px | Tấm nhãn x 480–960, y 560–980; "WHO WROTE IT?" ở y 700, "WHEN?" ở y 820 | Tấm nhãn độ đục 96%, bóng đen 43% lệch (6, 8) px; hiện dần 0,6 giây; mỗi dòng chữ hiện dần 0,4 giây đúng lúc giọng đọc tới |
 
 - **Mũi tên "→"** (SC-6): font VA-12 không có ký tự này; vẽ mũi tên bằng hình (đường thẳng và đầu tam giác, cùng màu, viền và bóng như chữ), không thay bằng font khác.
 - **Chuyển động ảnh:** phóng và lia đều, nhanh dần rồi chậm dần ở hai đầu (ease in-out); không rung, không xoay, không hiệu ứng chuyển cảnh có sẵn của phần mềm. Chuyển cảnh: cắt thẳng.
 - **Nền tối** (khi ảnh không phủ kín khung, và nền bản đồ): #12161A.
 - **Màn chia đôi** (SC-2): hai nửa rộng 540 px, vạch giữa trắng 6 px, độ đục 90%.
 - **Nền mờ** (SC-7 câu 1, 2): mặt tượng VA-01 làm mờ (Gaussian 14 px) và phủ nền tối #12161A 55%.
-- **Chín chấm** (SC-9): một hàng 9 chấm vàng #DEB45A bán kính 12 px ở y 560, cách nhau 80 px từ x 220; chấm thứ 5 là vòng tròn bán kính 26 px có dấu "?" (Bold 40 px) ở giữa; các chấm hiện lần lượt cách nhau 0,12 giây.
+- **Chín chấm** (SC-9): một hàng 9 chấm vàng #DEB45A bán kính 12 px ở y 300 (phía trên đầu tượng, không đặt trên mặt), cách nhau 80 px từ x 220; chấm thứ 5 là vòng tròn bán kính 26 px có dấu "?" (Bold 40 px) ở giữa; chấm đầu hiện ở giây 2,0, mỗi chấm hiện dần 0,3 giây, cách nhau 0,12 giây.
+- **Khung cận** trên ảnh VA-01 (2125×3400; tâm x, tâm y, chiều cao vùng cắt, tính bằng px của ảnh gốc; chiều rộng = chiều cao × 0,5625): toàn thân (1062, 1700, 3400); thân (1050, 1500, 2600); mặt (1050, 940, 1000); ria và lông mày (1050, 900, 700); con dao (1640, 1960, 820), rồi (1640, 1960, 680); bệ (1100, 2600, 1500); tấm phù điêu (1100, 2820, 900); miệng tấm phù điêu (1100, 2800, 560). Trên VA-02 (1560×2100): (780, 1240, 1500) lia tới (780, 760, 1500).
 
 ### 4b. Từng cảnh
 | Cảnh | Mẫu | Hình và chuyển động | Chữ |
@@ -100,7 +101,7 @@ Mẫu dựng VA-15 đến VA-23 làm đúng theo bảng này; khi mẫu và bả
 | SC-6 (6 giây) | VA-20 | VA-08 | "1935: PAUL MALLON, PARIS → CLEVELAND" |
 | SC-7 (18 giây) | VA-21 | Câu 1, 2: nền mờ; câu 3: gạch câu trích; câu 4: VA-07 | Câu trích và tên; "A CHAM CLAN TODAY" ở câu 4 |
 | SC-8 (16 giây) | VA-22 | VA-01 đặt lệch trái, phóng rất nhẹ; tấm nhãn trống bên phải | "WHO WROTE IT?" ở chữ "who wrote it", "WHEN?" ở chữ "and when" |
-| SC-9 (5 giây) | VA-23 | Từ mặt lùi ra toàn thân | Chín chấm; "WHICH PLANET?" từ giây 2 |
+| SC-9 (5 giây) | VA-23 | Từ mặt lùi ra toàn thân | Chín chấm phía trên đầu tượng và "WHICH PLANET?" từ giây 2 |
 
 Giây của từng cảnh và lúc chữ đổi trong mẫu là ước tính theo số ký tự của lời; khi có file giọng VA-13, canh theo giọng thật.
 
@@ -124,15 +125,20 @@ Khi owner trả tiền, quyền với video đã dựng thuộc về owner. Ngư
 | 1 | Dài trên 60 và dưới 180 giây | PB-4 |
 | 2 | Đủ 9 cảnh, đúng thứ tự, hình khớp lời từng câu (a, b, c) | PB-1, PB-6 |
 | 3 | Chữ trên màn hình đúng từng chữ như bảng cảnh, có dấu ở "ĐỒNG DƯƠNG", không lỗi chính tả | PB-17, PB-2 |
-| 4 | Dòng "Photo: H. Parmentier, 1918" hiện khi ảnh 1918 hiện | PB-12, D-020 |
+| 4 | Dòng "Source: H. Parmentier, 1918" hiện khi ảnh 1918 hiện | PB-12, D-020 |
 | 5 | Ở SC-5 câu 3 (những gì còn lại hôm nay) là bản đồ, không phải ảnh 1918 | PB-2 |
 | 6 | Không nhạc, hiệu ứng, ảnh kho, ảnh AI, logo, watermark | PB-7, PB-10, PB-12 |
-| 7 | Bản đồ không vẽ đường biên quốc gia | S-2 §7 |
+| 7 | Bản đồ chỉ dùng VA-06 đến VA-11: không đường biên quốc gia, không có Hoàng Sa, Trường Sa, không ghi tên biển | S-2 §7, D-022 |
 | 8 | Chữ và mặt tượng không bị giao diện che khi xem trước trong ứng dụng TikTok và YouTube | PB-19 |
 | 9 | File dọc (rộng 1080, cao 1920), MP4, đúng tên; có file dự án | PB-10 |
 | 10 | Người dựng xác nhận không thêm tài nguyên ngoài các mã VA ở §2 | PB-18, R-19 |
+| 11 | Chữ đúng kiểu §4a: font, cỡ, màu, viền, bóng, vị trí; mũi tên ở SC-6 vẽ bằng hình | §4a |
+| 12 | Phụ đề gắn cứng, đúng nguyên văn lời đọc, khớp giọng VA-13 từng câu; có file SRT | PB-19, §6 |
+| 13 | Chỉ có giọng đọc, âm lượng khoảng −14 LUFS; cắt thẳng, không hiệu ứng chuyển cảnh có sẵn | PB-7, §4a |
+| 14 | Hiệu ứng riêng đúng §4a, §4b: màn chia đôi SC-2, gạch câu trích SC-7, tấm nhãn SC-8, chín chấm SC-9 phía trên đầu tượng | §4a, §4b |
+| 15 | Trên từng khung: chữ trong vùng an toàn; mắt, mũi, miệng tượng không nằm trong 660 px dưới hay 240 px trên | §4, PB-19 |
 
-Đạt cả 10 mục thì trả tiền. Mục nào không đạt thì ghi lại và gửi người dựng sửa trong số lần sửa đã thỏa thuận.
+Đạt cả 15 mục thì trả tiền. Mục nào không đạt thì ghi lại và gửi người dựng sửa trong số lần sửa đã thỏa thuận.
 
 ## 9. Ghi lại sau khi nhận
 Ghi vào [Results](Results.md) §1: giờ owner gửi gói và kiểm bản dựng, thời gian chờ (giờ đồng hồ, không tính vào giờ của owner), số lần sửa, giá đã trả. Không ghi tên, số điện thoại hay tài khoản ngân hàng của người dựng vào repo.

@@ -4,7 +4,7 @@
 
 | Field | Value |
 | :--- | :--- |
-| Kịch bản | [S-2](S2_facts-and-script.md) bản 4 (owner duyệt, D-018) |
+| Kịch bản | [S-2](S2_facts-and-script.md) bản 0.9 (lời đọc owner duyệt ở bản 4, D-018; các bản sau không đổi lời) |
 | Ai điền | Owner điền số đo (giờ, credit, số liệu nền tảng); trợ lý phân tích |
 | Next step | S-3: tạo giọng và dựng, ghi §1 và §2; S-4: đăng, sau e.g. 7 ngày ghi §3 |
 
