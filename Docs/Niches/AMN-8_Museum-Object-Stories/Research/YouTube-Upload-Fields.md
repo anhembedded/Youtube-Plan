@@ -38,6 +38,9 @@
 | Allow embedding; Publish to subscriptions feed | Bật (mặc định) | Không có lý do tắt |
 | Shorts remixing | Giữ mặc định (cho phép) | Trang chính thức tải được (answer/14946424) chỉ nói về đối tác âm nhạc; theo kết quả tìm kiếm (thứ cấp, chưa lưu), Shorts được cho remix mặc định, và tắt về sau sẽ xóa các bản remix video đã có. Xét lại khi có người remix |
 | Category | **Education** | Như mặc định kênh |
+| Education > Type | **Concept overview** | Các loại có sẵn: activity, concept overview, how-to, lecture, problem walkthrough, real life application, science experiment, tips, other (SRC-213). Video giải thích một ý: bản ghi bảo tàng là một cách đọc, viết vào một năm; không phải bài giảng, cũng không phải giải bài tập |
+| Education > Problems | Để trống | Chỉ dùng cho loại problem walkthrough (SRC-213) |
+| Education > Academic system, Level, Exam, course, or standard | **None** (nếu Academic system tự điền theo nước của kênh thì đổi về None) | Các ô này gắn video với chương trình học của một nước, một lớp hay một kỳ thi (SRC-213). Video không bám chương trình nào; ghi vào là thông tin sai, trái chính sách về siêu dữ liệu gây hiểu nhầm (SRC-205) |
 | Comments | Bật; **Hold potentially inappropriate comments for review** | Người làm kênh được giữ bình luận có thể không phù hợp để duyệt trước (SRC-211). Video nói về một câu miệt thị người Chăm năm 1935, nên giữ bình luận xấu để owner duyệt; bình luận là tín hiệu KPI-4 |
 
 ## 3. Video elements, Initial check, Visibility
@@ -49,4 +52,4 @@
 | Visibility | **Private** cho tới khi bản TikTok và Reels sẵn sàng; công khai cả ba trong cùng một khoảng giờ; ghi giờ đăng | Owner quyết công khai (C7); giờ đăng là biến gây nhiễu (Results §4, Validation-Strategy §3) |
 
 ## Sources
-SRC-162, SRC-166, SRC-168, SRC-192, SRC-204 đến SRC-207, SRC-209 đến SRC-211 (trang trợ giúp chính thức của YouTube, đọc 2026-11-06); ảnh chụp màn hình YouTube Studio của owner (chat, 2026-11-06, SRC-208).
+SRC-162, SRC-166, SRC-168, SRC-192, SRC-204 đến SRC-207, SRC-209 đến SRC-211, SRC-213 (trang trợ giúp chính thức của YouTube, đọc 2026-11-06); ảnh chụp màn hình YouTube Studio của owner (chat, 2026-11-06, SRC-208).

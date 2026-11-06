@@ -412,6 +412,7 @@ Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. R
 | SRC-210 | YouTube Help, Manage your caption certification — https://support.google.com/youtube/answer/2789511 : FCC bắt phụ đề cho nội dung từng phát trên truyền hình Mỹ từ 30/9/2012 | Trang chính thức | Kiểm tra 2026-11-06; [bản lưu](Evidence/SRC-210.txt) |
 | SRC-211 | Google Transparency Report Help, YouTube Community Guidelines enforcement FAQs — https://support.google.com/transparencyreport/answer/9209072 : người làm kênh có thể giữ bình luận có thể không phù hợp để duyệt | Trang chính thức | Kiểm tra 2026-11-06; [bản lưu](Evidence/SRC-211.txt) |
 | SRC-212 | Owner trong chat: *"có check internet chưua đó"* | The owner | 2026-11-06 |
+| SRC-213 | YouTube Help, Edit video settings (Computer) — https://support.google.com/youtube/answer/57404 : danh mục Education có các ô Type (activity, concept overview, how-to, lecture, problem walkthrough, real life application, science experiment, tips, other), Problems (chỉ cho problem walkthrough), Academic system (nước hoặc vùng của chương trình học, có thể tự điền theo nước của kênh), Level, Exam, course, or standard | Trang chính thức | Kiểm tra 2026-11-06; [bản lưu](Evidence/SRC-213.txt) |
 | SRC-74 | Podcastor, "How to Start a True Crime YouTube Channel" — https://podcastor.ai/blog/how-to-start-a-true-crime-youtube-channel | Hướng dẫn của công ty bán công cụ (Assumption) | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-74.txt); nguồn an toàn hơn và cảnh báo AP, Reuters |
 
 ## 8. Case studies (Hồ sơ tình huống thực chiến)
