@@ -192,6 +192,7 @@ Mỗi tài nguyên có một ID VA-n cố định; không đánh số lại, tà
 | VA-22 | Mẫu dựng SC-8, 16 giây: `clips/VA-22_sample-sc8.mp4` | Như VA-15 | Như VA-01, VA-12 | 2026-11-06 |
 | VA-23 | Mẫu dựng SC-9, 5 giây: `clips/VA-23_sample-sc9.mp4` | Như VA-15 | Như VA-01, VA-12 | 2026-11-06 |
 | VA-24 | Phụ đề tiếng Anh (SRT, 50 dòng phụ đề, 24 câu) của VA-13: `clips/VA-24_subtitles.srt` | Trợ lý làm từ VA-13: chữ là lời đọc §2, thời điểm từ khoảng lặng của file giọng (D-028) | Của kênh | 2026-11-06 |
+| VA-25 | Ảnh bìa YouTube Shorts 2160×3840 (9:16): tượng toàn thân, chữ "WHO IS HE?": `images/VA-25_thumbnail-who-is-he.jpg` | Trợ lý dựng từ VA-01 (bản TIFF) và VA-12 | Như VA-01, VA-12 | 2026-11-06 |
 
 Giấy phép ảnh Parmentier (VA-02 đến VA-05): sách *Inventaire descriptif des monuments čams de l'Annam*, tome II, Paris, 1918 (SRC-172), bản scan của Thư viện Đại học Michigan trên archive.org. Ở Mỹ, tác phẩm xuất bản ngoài nước Mỹ trước 1931 hết hạn bảo hộ (SRC-173). Ở Việt Nam, tác phẩm nhiếp ảnh được bảo hộ có thời hạn tính từ lần công bố đầu (50 năm trong luật 2005, sửa đổi năm 2009; SRC-174), nên ảnh in năm 1918 đã hết hạn. Quyền nhân thân (ghi tên tác giả, không xuyên tạc) là vô thời hạn (SRC-174): luôn ghi nguồn và không chỉnh sửa làm sai hình. Sách không ghi người chụp Fig. 2 và Fig. 167 (một ảnh khác trong sách ghi "Cliché de Ch. Carpeaux", SRC-172), nên dòng trên hình ghi nguồn là cuốn sách: "Source: H. Parmentier, 1918" ([D-027](../../../../Decisions/D-027_parmentier-photo-credit-wording.md)), không ghi "Photo:".
 
@@ -202,7 +203,7 @@ Không phải tài nguyên: nhạc và hiệu ứng không dùng (§6). Bản d�
 ## 8. Xuất file và đăng
 - **Dựng:** thuê người dựng theo [Editor-Brief](Editor-Brief.md) ([D-021](../../../../Decisions/D-021_outsource-video-editing.md)); owner tự dựng bằng Premiere Pro là phương án dự phòng (D-019). Sequence dọc 1080×1920; cài font Be Vietnam Pro vào máy trước khi mở Premiere để chữ hiện đúng dấu.
 - **Xuất:** một file dọc 1080×1920, e.g. 30 khung hình mỗi giây, MP4 (H.264, âm thanh AAC; thông số thông dụng, chưa đối chiếu trang chính thức: `TODO → De-risk phase`), không logo hay watermark; tên file `amn8-01-dong-duong-planetary-deity-v1.mp4` (PB-10).
-- **Bìa:** khung SC-1, mặt tượng với chữ "WHO IS HE?".
+- **Bìa:** VA-25 (tượng toàn thân, chữ "WHO IS HE?" ở dải dưới, không đè mặt tượng).
 - **Tiêu đề (YouTube Shorts):** "Who is he? A museum called him Shiva in 1935" (44 ký tự): bắt đầu bằng câu mở của video (PB-3, PB-10); dự phòng: "A museum called him Shiva in 1935. Today it says something else." Các ô khác khi tải lên: [Discover các ô tải lên](../../Research/YouTube-Upload-Fields.md).
 - **Mô tả YouTube (dán nguyên):**
 

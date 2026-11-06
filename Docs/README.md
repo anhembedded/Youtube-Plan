@@ -408,6 +408,10 @@ Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. R
 | SRC-206 | YouTube Help, Add subtitles & captions — https://support.google.com/youtube/answer/2734796 : tải file phụ đề, chọn "With timing" | Trang chính thức | Kiểm tra 2026-11-06; [bản lưu](Evidence/SRC-206.txt) |
 | SRC-207 | YouTube Help, branded content and disclosure labels — https://support.google.com/youtube/answer/154235 : ô paid promotion chỉ dành cho nội dung có tài trợ, quan hệ thương mại | Trang chính thức | Kiểm tra 2026-11-06; [bản lưu](Evidence/SRC-207.txt) |
 | SRC-208 | Owner trong chat (kèm ba ảnh chụp bước Details của YouTube Studio, video đã tải lên ở chế độ Private): *"OK, giừo thì đánh giá các ô này nên fill như nào, discover luôn nhé"* | The owner | 2026-11-06 |
+| SRC-209 | YouTube Help, Add custom thumbnails on YouTube (Computer) — https://support.google.com/youtube/answer/72431 : ảnh bìa riêng cho Shorts tải từ YouTube Studio trên máy tính, tỉ lệ khuyên 9:16; tải ảnh riêng khi tài khoản đã xác minh, nếu không chọn khung gợi ý | Trang chính thức | Kiểm tra 2026-11-06; [bản lưu](Evidence/SRC-209.txt) |
+| SRC-210 | YouTube Help, Manage your caption certification — https://support.google.com/youtube/answer/2789511 : FCC bắt phụ đề cho nội dung từng phát trên truyền hình Mỹ từ 30/9/2012 | Trang chính thức | Kiểm tra 2026-11-06; [bản lưu](Evidence/SRC-210.txt) |
+| SRC-211 | Google Transparency Report Help, YouTube Community Guidelines enforcement FAQs — https://support.google.com/transparencyreport/answer/9209072 : người làm kênh có thể giữ bình luận có thể không phù hợp để duyệt | Trang chính thức | Kiểm tra 2026-11-06; [bản lưu](Evidence/SRC-211.txt) |
+| SRC-212 | Owner trong chat: *"có check internet chưua đó"* | The owner | 2026-11-06 |
 | SRC-74 | Podcastor, "How to Start a True Crime YouTube Channel" — https://podcastor.ai/blog/how-to-start-a-true-crime-youtube-channel | Hướng dẫn của công ty bán công cụ (Assumption) | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-74.txt); nguồn an toàn hơn và cảnh báo AP, Reuters |
 
 ## 8. Case studies (Hồ sơ tình huống thực chiến)
