@@ -203,7 +203,20 @@ Không phải tài nguyên: nhạc và hiệu ứng không dùng (§6). Bản d�
 - **Dựng:** thuê người dựng theo [Editor-Brief](Editor-Brief.md) ([D-021](../../../../Decisions/D-021_outsource-video-editing.md)); owner tự dựng bằng Premiere Pro là phương án dự phòng (D-019). Sequence dọc 1080×1920; cài font Be Vietnam Pro vào máy trước khi mở Premiere để chữ hiện đúng dấu.
 - **Xuất:** một file dọc 1080×1920, e.g. 30 khung hình mỗi giây, MP4 (H.264, âm thanh AAC; thông số thông dụng, chưa đối chiếu trang chính thức: `TODO → De-risk phase`), không logo hay watermark; tên file `amn8-01-dong-duong-planetary-deity-v1.mp4` (PB-10).
 - **Bìa:** khung SC-1, mặt tượng với chữ "WHO IS HE?".
-- **Tiêu đề (YouTube Shorts, nháp):** "A museum called him Shiva in 1935. Today it says something else." Khớp SC-1, SC-2 (PB-10).
+- **Tiêu đề (YouTube Shorts):** "Who is he? A museum called him Shiva in 1935" (44 ký tự): bắt đầu bằng câu mở của video (PB-3, PB-10); dự phòng: "A museum called him Shiva in 1935. Today it says something else." Các ô khác khi tải lên: [Discover các ô tải lên](../../Research/YouTube-Upload-Fields.md).
+- **Mô tả YouTube (dán nguyên):**
+
+```text
+In 1935 a museum in Ohio called this Cham sculpture from Đồng Dương, Vietnam, the god Shiva. Today its record reads him as one of nine planetary deities. Who wrote the label, and when?
+
+Image: The Cleveland Museum of Art, Open Access (CC0), Enthroned planetary deity, 1935.147.
+Archival photos: from H. Parmentier, Inventaire descriptif des monuments čams de l'Annam II (Paris, 1918), public domain.
+Map data: Natural Earth.
+Sources: museum record; Cleveland Museum of Art Bulletin, October 1935; VietnamPlus, 16 Sep 2026.
+Narration: AI voice.
+
+#Champa #Vietnam #ArtHistory
+```
 - **Chú thích (TikTok, Reels, nháp):** "In 1935 a museum called this Cham statue from Vietnam the god Shiva. Today its record says he is someone else. Who wrote it, and when? #Champa #Vietnam #museum #arthistory"
 - **Dòng ghi nguồn (mọi nền tảng):** "Image: The Cleveland Museum of Art, Open Access (CC0), Enthroned planetary deity, 1935.147. Archival photos: H. Parmentier, Inventaire descriptif des monuments čams de l'Annam II (Paris, 1918), public domain. Sources: museum record; Cleveland Museum of Art Bulletin, October 1935; VietnamPlus, 16 Sep 2026." Không logo, không câu ngụ ý bảo tàng bảo trợ (PB-11).
 - **Khai báo AI:** theo Q-009 (D-018): ghi "Narration: AI voice" ở cuối mô tả; không tích ô của YouTube vì video không có hình AI trông như thật (PB-7). TikTok không đòi khai báo giọng TTS chung (SRC-120). YouTube (SRC-6) và Facebook Reels (nhãn "AI info" khi Meta phát hiện hoặc người đăng tự khai, SRC-123): theo Q-009.

@@ -56,6 +56,7 @@ Trang theo dõi cho owner (tự sinh từ các sổ): [Docs/Status.md](Status.md
 | [Discover tên kênh AMN-8](Niches/AMN-8_Museum-Object-Stories/Research/Channel-Name.md) | 3 De-risk (AMN-8, EPIC-006G) | 0.1: chờ owner chọn |
 | [Discover hình kênh AMN-8](Niches/AMN-8_Museum-Object-Stories/Research/Channel-Art.md) | 3 De-risk (AMN-8, EPIC-006H) | 0.1: bản nháp, chờ owner chọn |
 | [Discover thông số kênh YouTube AMN-8](Niches/AMN-8_Museum-Object-Stories/Research/YouTube-Channel-Settings.md) | 3 De-risk (AMN-8, EPIC-006I) | 0.1: owner đặt trong YouTube Studio |
+| [Discover các ô khi tải video lên YouTube (AMN-8)](Niches/AMN-8_Museum-Object-Stories/Research/YouTube-Upload-Fields.md) | 3 De-risk (AMN-8, EPIC-006E) | Đề xuất (2026-11-06) |
 | [Brief video thử 01 AMN-8](Niches/AMN-8_Museum-Object-Stories/Videos/dong-duong-planetary-deity-2026/Pilot-Brief.md) | 3 De-risk (AMN-8, EPIC-006B) | 0.3 Draft |
 | [S-2 AMN-8: dữ kiện và kịch bản video thử 01](Niches/AMN-8_Museum-Object-Stories/Videos/dong-duong-planetary-deity-2026/S2_facts-and-script.md) | 3 De-risk (AMN-8, EPIC-006B) | 0.4: owner duyệt (D-018) |
 | [Kết quả video thử 01 AMN-8](Niches/AMN-8_Museum-Object-Stories/Videos/dong-duong-planetary-deity-2026/Results.md) | 3 De-risk (AMN-8, EPIC-006D, E) | Draft: chờ số đo của owner |
@@ -402,6 +403,11 @@ Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. R
 | SRC-201 | Owner trong chat: *"ok"*, trả lời bốn câu hỏi có hoặc không của D-030 và đề xuất thêm truy vết mục tiêu vào brief | The owner | 2026-11-06 |
 | SRC-202 | Meta Newsroom, How Meta Is Preparing for the 2026 US Midterm Elections — https://about.fb.com/news/2026/02/meta-prepares-for-2026-us-midterms/ : *"We require people to use this disclosure and label tool when they post organic content with a photorealistic video or realistic-sounding audio that was digitally created or altered"*; Meta hiện nhãn "AI info" | Thông báo chính thức của Meta | Kiểm tra 2026-11-06; [bản lưu](Evidence/SRC-202.txt) |
 | SRC-203 | Owner trong chat: *"1. ok. 2. ko cần lo. 3 làm như nào đây"*, trả lời: (1) nghiệm thu bản v5, (2) không ghi credit và số phút, (3) hỏi cách gắn nhãn AI | The owner | 2026-11-06 |
+| SRC-204 | YouTube Help, Add tags to your YouTube videos — https://support.google.com/youtube/answer/146402 : tiêu đề, ảnh bìa, mô tả quan trọng hơn; thẻ "play a minimal role", hữu ích khi từ hay bị viết sai; quá nhiều thẻ là vi phạm chính sách spam | Trang chính thức | Kiểm tra 2026-11-06; [bản lưu](Evidence/SRC-204.txt) |
+| SRC-205 | YouTube Help, hashtag policies — https://support.google.com/youtube/answer/6390658 : quá 60 hashtag thì YouTube bỏ qua mọi hashtag; hashtag không liên quan có thể bị gỡ | Trang chính thức | Kiểm tra 2026-11-06; [bản lưu](Evidence/SRC-205.txt) |
+| SRC-206 | YouTube Help, Add subtitles & captions — https://support.google.com/youtube/answer/2734796 : tải file phụ đề, chọn "With timing" | Trang chính thức | Kiểm tra 2026-11-06; [bản lưu](Evidence/SRC-206.txt) |
+| SRC-207 | YouTube Help, branded content and disclosure labels — https://support.google.com/youtube/answer/154235 : ô paid promotion chỉ dành cho nội dung có tài trợ, quan hệ thương mại | Trang chính thức | Kiểm tra 2026-11-06; [bản lưu](Evidence/SRC-207.txt) |
+| SRC-208 | Owner trong chat (kèm ba ảnh chụp bước Details của YouTube Studio, video đã tải lên ở chế độ Private): *"OK, giừo thì đánh giá các ô này nên fill như nào, discover luôn nhé"* | The owner | 2026-11-06 |
 | SRC-74 | Podcastor, "How to Start a True Crime YouTube Channel" — https://podcastor.ai/blog/how-to-start-a-true-crime-youtube-channel | Hướng dẫn của công ty bán công cụ (Assumption) | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-74.txt); nguồn an toàn hơn và cảnh báo AP, Reuters |
 
 ## 8. Case studies (Hồ sơ tình huống thực chiến)
