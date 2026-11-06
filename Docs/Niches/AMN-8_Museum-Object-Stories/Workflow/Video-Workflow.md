@@ -47,6 +47,7 @@ Font, cỡ, màu, vị trí chữ, hiệu ứng và khung cận nằm ở một 
 - Ghi người chụp chỉ khi nguồn ghi người chụp; nếu không, ghi nguồn và năm in ("Source: H. Parmentier, 1918", D-027).
 - Khi cận mặt tượng, mắt, mũi, miệng vẫn nằm trong vùng an toàn; không đặt chữ hay hình trang trí lên mặt tượng thờ.
 - Mẫu dựng chỉ để tham khảo; người dựng làm lại từ ảnh gốc theo khung cận ghi trong gói.
+- Không để một khung hay tấm nhãn trống chờ chữ quá 1 giây: thứ gì hiện trên màn hình phải gắn với câu đang đọc (owner góp ý SC-8 của video 01).
 - Phụ đề làm từ chữ của kịch bản và khoảng lặng của file giọng; không dùng phụ đề do phần mềm nghe giọng tự gõ, vì chữ có thể sai tên riêng hay số.
 - YouTube không kiếm tiền cho "image slideshows, templated storylines … with minimal or no narrative" (SRC-189): mỗi video cần lập luận riêng, và các video không lặp cùng một khuôn (PB-21).
 

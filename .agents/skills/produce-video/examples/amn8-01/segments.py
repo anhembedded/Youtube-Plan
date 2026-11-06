@@ -98,18 +98,28 @@ def sc7(vo, d):
         return fr
     return f
 def sc8(vo, d):
+    # card appears with "What a museum writes"; grey bars write themselves like the lines of a museum label
+    # until "When you read one"; they fade just before "who wrote it" and the two questions appear (no new words on screen)
+    t_card, t_q = R.at(vo, d, 'What a museum writes'), R.at(vo, d, 'When you read one')
     tw, tn = R.at(vo, d, 'who wrote it'), R.at(vo, d, 'and when')
+    bars = [0.92, 0.78, 0.86, 0.60, 0.82, 0.70, 0.45]
     def f(t):
         fr = R.rgba(R.cam(STATUE, *R.path([(0, (1500, 1500, 2700)), (d, (1500, 1400, 2500))], t))); dr = ImageDraw.Draw(fr)
-        x0, y0, x1, y1 = 480, 560, 960, 980; a = R.ease((t - 0.3) / 0.6)
+        x0, y0, x1, y1 = 480, 560, 960, 980; a = R.ease((t - t_card) / 0.6)
         if a > 0:
             card = Image.new('RGBA', (R.W, R.H), (0, 0, 0, 0)); dc = ImageDraw.Draw(card)
             dc.rectangle([x0 + 6, y0 + 8, x1 + 6, y1 + 8], fill=(0, 0, 0, int(110 * a))); dc.rectangle([x0, y0, x1, y1], fill=R.CARD + (int(245 * a),), outline=R.CARD_LINE + (int(255 * a),), width=4)
+            fade_bars = 1 - R.ease((t - (tw - 0.4)) / 0.4); per = (t_q - t_card - 0.6) / len(bars)
+            for k, wfrac in enumerate(bars):
+                u = R.ease((t - t_card - 0.6 - k * per) / per)
+                if u <= 0 or fade_bars <= 0: continue
+                y = y0 + 60 + k * 50; xe = x0 + 40 + (x1 - x0 - 80) * wfrac * u
+                dc.rounded_rectangle([x0 + 40, y, xe, y + 18], radius=9, fill=(150, 140, 125, int(200 * a * fade_bars)))
             fr.alpha_composite(card)
         fb = ImageFont.truetype(R.BOLD(), 50)
-        for s, t0, y in (('WHO WROTE IT?', tw, 700), ('WHEN?', tn, 820)):
+        for s_, t0, y in (('WHO WROTE IT?', tw, 700), ('WHEN?', tn, 820)):
             v = R.ease((t - t0) / 0.4)
-            if v > 0: dr.text(((x0 + x1) / 2, y), s, font=fb, fill=R.INK + (int(255 * v),), anchor='mm')
+            if v > 0: dr.text(((x0 + x1) / 2, y), s_, font=fb, fill=R.INK + (int(255 * v),), anchor='mm')
         return fr
     return f
 def sc9(vo, d):
