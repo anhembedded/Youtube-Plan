@@ -26,7 +26,7 @@
 | 5 | Mẫu dựng | Trợ lý | Một đoạn mẫu cho mỗi cảnh (chưa có tiếng), và một bản ghép cả video gửi owner xem | Máy kiểm mọi khung của cả video (chữ không đè vùng mặt); trợ lý xem ảnh xem trước; owner góp ý theo mã cảnh |
 | 6 | Gói giao việc | Trợ lý | `Editor-Brief.md`: file giao, bảng cảnh, kiểu chữ, màu và hiệu ứng (§4a), từng cảnh (§4b), nghiệm thu | Máy kiểm bảng cảnh khớp kịch bản và mã VA khớp sổ tài nguyên |
 | 7 | Giọng và phụ đề | Owner tạo giọng; trợ lý làm phụ đề | File giọng toàn bài (giọng Nichalia Schwartz, Eleven v4, D-025); file phụ đề SRT: chữ là lời đọc của kịch bản, thời điểm lấy từ khoảng lặng của file giọng (D-028) | Trợ lý nghe tên riêng, độ dài, giọng ở cảnh trầm; câu nào lệch nhiều so với dự kiến thì nghe lại |
-| 8 | Dựng bản cuối | Trợ lý (người dựng thuê ngoài là dự phòng, D-021) | Bản cuối có giọng, độ dài cảnh và phụ đề theo SRT, âm lượng khoảng −14 LUFS, lưu ở `final/` (D-028) | Trợ lý xem từng khung trước khi gửi |
+| 8 | Dựng bản cuối & gói đăng | Trợ lý (người dựng thuê ngoài là dự phòng, D-021) | Bản cuối có giọng, độ dài cảnh và phụ đề theo SRT, âm lượng khoảng −14 LUFS, lưu ở `final/` (D-028); tạo luôn **`Publish-Pack.md`** (bản copy-paste tiêu đề, mô tả, tags, bình luận ghim cho cả 3 nền tảng YouTube Shorts, TikTok, Facebook Reels) | Trợ lý xem từng khung trước khi gửi; máy kiểm khi có `final/*.mp4` bắt buộc có `Publish-Pack.md` |
 | 9 | Nghiệm thu | Owner, trợ lý | Owner xem trên điện thoại (TikTok, YouTube); kiểm theo danh sách nghiệm thu của gói giao việc §8 | Đạt hết mới đăng; nếu dùng người dựng, đạt hết mới trả tiền |
 | 10 | Ghi số đo | Owner, trợ lý | `Results.md`: giờ từng bước, chi phí, thời gian chờ, số lần sửa | Số đo thật, không ghi ước tính thành số đo |
 

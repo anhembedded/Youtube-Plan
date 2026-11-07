@@ -203,6 +203,33 @@ def check_backbone():
                         fail(os.path.relpath(brief, ROOT), f"audience-experience section lacks a row for {ax}")
             if not re.search(r"^\|\s*Insight\s*\|", btext, re.M):
                 fail(os.path.relpath(brief, ROOT), "no 'Insight' row: say in one sentence what the viewer will notice that they did not before (D-035)")
+        # 7d. Any video folder in De-risk that has a rendered final cut (final/*.mp4) must also have its Publish-Pack.md,
+        #     and Publish-Pack.md is mechanically checked against the Audience Experience (AX) and mobile UI rules.
+        pp_path = os.path.join(d, "Publish-Pack.md")
+        if glob.glob(os.path.join(d, "final/*.mp4")) and not os.path.exists(pp_path):
+            fail(rel, "video folder has final/*.mp4 but lacks Publish-Pack.md for copy-paste uploading across YouTube, TikTok and Facebook Reels")
+        if os.path.exists(pp_path):
+            pp_rel = os.path.relpath(pp_path, ROOT)
+            pp_text = read(pp_rel)
+            for req_id in ("AX-1", "AX-7", "AX-8", "AX-9", "AX-10", "SRC-204"):
+                if req_id not in pp_text:
+                    fail(pp_rel, f"Publish-Pack.md lacks required audience/evidence trace ID {req_id} (document rules 7b)")
+            for sec_hdr in ("### 2.1.", "### 3.1."):
+                m_cap = re.search(re.escape(sec_hdr) + r"[^\n]*\n+```text\n(.*?)\n```", pp_text, re.S)
+                if not m_cap:
+                    fail(pp_rel, f"missing ```text``` block under {sec_hdr}")
+                else:
+                    paras = m_cap.group(1).strip().split("\n\n")
+                    if len(paras) < 2 or len(paras[0].splitlines()[0]) > 90:
+                        fail(pp_rel, f"{sec_hdr} caption must have Line 1 <= 90 chars followed by a blank line before sources so it does not cover mobile video (AX-1, D-029)")
+            for pin_hdr in ("### 1.5.", "### 2.3.", "### 3.3."):
+                m_pin = re.search(re.escape(pin_hdr) + r"[^\n]*\n+```text\n(.*?)\n```", pp_text, re.S)
+                if not m_pin:
+                    fail(pp_rel, f"missing ```text``` block under {pin_hdr}")
+                else:
+                    paras = m_pin.group(1).strip().split("\n\n")
+                    if len(paras) < 2 or not paras[0].strip().endswith("?") or not paras[1].strip().startswith("Sources:"):
+                        fail(pp_rel, f"{pin_hdr} pinned comment must separate Paragraph 1 (viewer question ending with '?' for AX-9) from Paragraph 2 ('Sources: ...' for AX-8) with a blank line")
         # 7c. The script the owner is asked to approve is the version last reviewed (D-035, CS-008).
         for script in glob.glob(os.path.join(d, "S*_*.md")):
             stext = read(os.path.relpath(script, ROOT))

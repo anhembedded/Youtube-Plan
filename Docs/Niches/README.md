@@ -76,7 +76,7 @@ Docs/Niches/<mã ngách>_<tên>/
     Editorial-and-Trust.md      định vị, lưỡi dao biên tập, văn phong, dấu hiệu tin cậy (CH-6..CH-10)
   Research/                     nghiên cứu & phương án CHƯA CHÍNH THỨC (Discover, PRB, CR, SL, OPT)
   Workflow/                     quy trình sản xuất lặp lại của ngách (Video-Workflow.md)
-  Videos/<chủ đề>-<năm>/        mỗi video một thư mục (Pilot-Brief.md, S2_*.md, Editor-Brief.md, Results.md)
+  Videos/<chủ đề>-<năm>/        mỗi video một thư mục (Pilot-Brief.md, S2_*.md, Editor-Brief.md, Publish-Pack.md, Results.md)
 ```
 ## Khi phải đổi sang ngách khác
 1. **Mỗi ngách ứng viên một thư mục và một epic Discover riêng:** thư mục `Docs/Niches/AMN-n_<tên>/` (mẫu: [niche.md](../../.agents/templates/niche.md)) và `Tasks/epics/EPIC-nnn_discover-<tên>/` (theo mẫu của [EPIC-002](../../Tasks/epics/EPIC-002_discover-chinese-history/README.md)). Epic mới lấy số kế tiếp, không dùng lại số của epic cũ.
