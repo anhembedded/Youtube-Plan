@@ -16,5 +16,8 @@ The AI rules, skills and templates live in `.agents/` and are shared with other 
 - **Evidence.** A spike or task is Confirmed or Done only with real artifacts or the owner's own measurements. A blueprint written by an assistant is "Blueprint ready", never "Confirmed", and an estimate is never written as a measurement.
 - **Delivery.** No pull requests (owner's decision, 2026-11-02). Commit and push straight to `main`. Project documents and the board change in the same commit as the work.
 
+## Starting a session
+Before acting on a request, find where the work stands: read `Docs/README.md` §1 (Next, Waiting for the owner) and the `## Resume` section of every task marked 🟡 In progress under `Tasks/`. When the owner asks what to do next or to continue, continue from the next action of those Resume sections, using the skill that covers it (a video step: `produce-video`). Before ending a turn that leaves a task unfinished, update its Resume section (last verified result, unchecked criteria, blocker, next action); the guard fails an in-progress task that has none.
+
 ## Before finishing any change
 Run `python3 .github/scripts/status_page.py` (regenerates `Docs/Status.md`), then `python3 .github/scripts/check_docs.py` and fix every finding; the same check runs on every push to `main` (`.github/workflows/docs-check.yml`). Then do the checks it cannot do, by reading (framework §5). Validate each Mermaid block you change (`.agents/skills/execute-task/references/mermaid-validation.md`).

@@ -17,3 +17,6 @@ Detailed project rules and guidelines are maintained in [.agents/rules/](.agents
 - **Project Context**: [project-context.md](.agents/rules/project-context.md)
 
 Workspace skills are available in [.agents/skills/](.agents/skills).
+
+## 3. Starting a session
+Read `Docs/README.md` §1 and the `## Resume` section of every task marked 🟡 In progress under `Tasks/`, and continue from its next action (the rule is in `CLAUDE.md`, "Starting a session").

@@ -32,6 +32,7 @@ flowchart TD
     Log --> Done(["Done: hand to the publish step"])
 ```
 
+0. **Start the clock:** before the brief, create the video's `Results.md` with the owner-hours table (one row per owner step: script review, voice, review of the cut, publishing). After each owner step, ask the owner for the minutes in the same message that hands over the next step, and write them at once; never fill a row with an estimate (KPI-7, D-032). Keep the task's `## Resume` section current at the end of every turn (`CLAUDE.md`, Starting a session).
 1. **Brief:** copy `pilot-brief.md` into `Videos/<topic>-<year>/Pilot-Brief.md`; every open R and DS of the niche and every C5 item is a PB-n or marked not applying with the reason (rule 7b); section 2a traces every active O and AC of Clarify: what this video contributes, how and when it is measured, and what only the batch or the channel can prove (the guard fails on a missing ID).
 2. **Facts:** one primary source per fact (museum record, archive scan, law text); save each to `Docs/Evidence/` and add its SRC row; anything unsourced is cut or labelled.
 3. **Script:** copy `video-script.md`. Section 2: one row per SC-n with voice-over in English and a picture cell that names assets only by VA-nn. Section 7: one row per VA-nn with `images/` or `clips/` path, source, licence, date. Voice block with IPA in `/…/` and allowed tags only (`.github/scripts/strip_voice_tags.py --check --allow=...`).

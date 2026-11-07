@@ -24,3 +24,8 @@ Giả định rủi ro nhất của AMN-8 ở [Discover AMN-8 §8b](../../../../
 | File or place | Change |
 | :--- | :--- |
 | `Docs/README.md` §3, §5 | Kết quả của bước này |
+
+## Resume (optional; while unfinished)
+- **Last verified (2026-11-07):** YouTube và TikTok đã có tài khoản (video 01 đăng 2026-11-07, SRC-218). Facebook Page: owner sẽ tạo (D-031).
+- **Unchecked:** tiêu chí 3 (Facebook Page chưa tạo; ghi ngày tạo làm biến gây nhiễu), tiêu chí 4 (ảnh chụp thông số kênh YouTube chưa gửi).
+- **Next action:** hỏi owner ngày tạo Page; nhắc gửi ảnh chụp thông số kênh. Không chặn việc khác.

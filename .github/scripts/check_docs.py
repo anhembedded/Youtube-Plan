@@ -237,6 +237,14 @@ def check_file_sizes():
                 fail(os.path.relpath(path, ROOT), "file over 50 MiB (D-028); lower the bitrate or keep it outside the repository")
 
 
+def check_resume():
+    """CLAUDE.md, Starting a session: every in-progress task says where to pick it up, so a new session knows the next action."""
+    for path in md_files("Tasks/**/incomplete/*.md", "Tasks/backlog/*.md"):
+        text = read(path)
+        if re.search(r"^\*\*Status:\*\*\s*🟡", text, re.M) and not re.search(r"^## Resume", text, re.M):
+            fail(path, "task In progress without a '## Resume' section (last verified result, unchecked criteria, blocker, next action)")
+
+
 AGENT_FILES = ("CLAUDE.md", "GEMINI.md")
 AGENT_PATH = re.compile(r"(?:`|@)((?:\.agents|\.claude|\.github|Docs|Tasks)/[^`\s)]+)")
 
@@ -321,6 +329,7 @@ def main():
     check_backbone()
     check_status_page()
     check_file_sizes()
+    check_resume()
     if args.extract_mermaid:
         extract_mermaid(all_md, args.extract_mermaid)
 

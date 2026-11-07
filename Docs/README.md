@@ -59,9 +59,11 @@ Trang theo dõi cho owner (tự sinh từ các sổ): [Docs/Status.md](Status.md
 | [Discover các ô khi tải video lên YouTube (AMN-8)](Niches/AMN-8_Museum-Object-Stories/Research/YouTube-Upload-Fields.md) | 3 De-risk (AMN-8, EPIC-006E) | Đề xuất (2026-11-06) |
 | [Brief video thử 01 AMN-8](Niches/AMN-8_Museum-Object-Stories/Videos/dong-duong-planetary-deity-2026/Pilot-Brief.md) | 3 De-risk (AMN-8, EPIC-006B) | 0.3 Draft |
 | [S-2 AMN-8: dữ kiện và kịch bản video thử 01](Niches/AMN-8_Museum-Object-Stories/Videos/dong-duong-planetary-deity-2026/S2_facts-and-script.md) | 3 De-risk (AMN-8, EPIC-006B) | 0.4: owner duyệt (D-018) |
-| [Kết quả video thử 01 AMN-8](Niches/AMN-8_Museum-Object-Stories/Videos/dong-duong-planetary-deity-2026/Results.md) | 3 De-risk (AMN-8, EPIC-006D, E) | Draft: chờ số đo của owner |
+| [Kết quả video thử 01 AMN-8](Niches/AMN-8_Museum-Object-Stories/Videos/dong-duong-planetary-deity-2026/Results.md) | 3 De-risk (AMN-8, EPIC-006D, E) | Published 2026-11-07 (YouTube, TikTok); chờ số liệu 7 ngày |
 | [Quy trình làm một video của AMN-8](Niches/AMN-8_Museum-Object-Stories/Workflow/Video-Workflow.md) | 3 De-risk (AMN-8), D-026 | Owner duyệt (2026-11-06) |
 | [Gói giao việc dựng video thử 01 AMN-8](Niches/AMN-8_Museum-Object-Stories/Videos/dong-duong-planetary-deity-2026/Editor-Brief.md) | 3 De-risk (AMN-8, EPIC-006D) | Chưa gửi: chờ file giọng |
+| [Brief video thử 02 AMN-8 (bình phong namban)](Niches/AMN-8_Museum-Object-Stories/Videos/namban-screen-2026/Pilot-Brief.md) | 3 De-risk (AMN-8, EPIC-006J) | 0.1 Draft |
+| [Kết quả video thử 02 AMN-8 (bình phong namban)](Niches/AMN-8_Museum-Object-Stories/Videos/namban-screen-2026/Results.md) | 3 De-risk (AMN-8, EPIC-006J) | Draft: bảng giờ làm, chưa có số đo |
 | [AMN-5 Vietnamese Legends for Sleep](Niches/AMN-5_Vietnamese-Legends-for-Sleep/Niche.md) | 2 Discover | 0.1 Ứng viên 1 |
 | [AMN-6 Asia Through Old Travelogues](Niches/AMN-6_Asia-Through-Old-Travelogues/Niche.md) | 2 Discover | 0.1 Ứng viên 2, chờ |
 | [AMN-7 Vietnam War for Sleep](Niches/AMN-7_Vietnam-War-for-Sleep/Niche.md) | 2 Discover | 0.1 Mới sàng lọc |
@@ -108,6 +110,7 @@ Trang theo dõi cho owner (tự sinh từ các sổ): [Docs/Status.md](Status.md
 | 2026-11-04 | Dùng ảnh di tích Đồng Dương trong sách Parmentier 1918 ([D-020](Decisions/D-020_use-public-domain-parmentier-1918-photos.md)) | The owner | *"ok. cập nhận lại Kịch bản: lời và hình nhé"* (chat, 2026-11-04) |
 | 2026-11-04 | Thuê người dựng 100.000 đồng cho video tới 3 phút ([D-021](Decisions/D-021_outsource-video-editing.md)); khoản chi do owner quyết | The owner | *"phần edit tui quyết định thuê người làm tui, 3 phút 100k vnd"* (chat, 2026-11-04) |
 | 2026-11-06 | Nghiệm thu bản cuối v5 của video thử 01 AMN-8 (Editor-Brief §8) | The owner | *"1. ok"* (chat, 2026-11-06), trả lời "xem v5 và nghiệm thu theo 15 mục" |
+| 2026-11-07 | Hiện vật video thử 02: số 11 của S-1, bình phong Nhật Cleveland 1960.193 ([EPIC-006J](../Tasks/epics/EPIC-006_derisk-museum-object-stories/incomplete/EPIC-006J_pilot-02-timed.md)) | The owner | *"OK chọn số 11"* (chat, 2026-11-07) |
 | 2026-11-07 | Làm video thử 02 trong De-risk, ghi giờ, đăng sau khi đọc số liệu video 01 ([D-032](Decisions/D-032_amn8-second-pilot-timed.md)) | The owner | *"Làm A"* (chat, 2026-11-07) |
 | 2026-11-07 | Nhãn AI phương án A; giữ Reels, owner tạo Facebook Page và đăng ([D-031](Decisions/D-031_ai-label-and-reels-pilot.md)). Owner đã tự đăng video thử 01 lên YouTube và TikTok | The owner | *"A, có cần là Reels ko ta?"*; *"OK,, reels tui sẽ tạo page và đăng, tui đẵ đăng lên Youtobe vs top tiktok r đó"* (chat, 2026-11-07) |
 | 2026-11-06 | Xác nhận bốn điểm của [D-030](Decisions/D-030_record-corrections-review-7.md): trợ lý dựng bản cuối (người dựng là dự phòng), trợ lý làm phụ đề từ file giọng, phụ đề 48 px đáy y 1460, dòng ghi nguồn "Source: H. Parmentier, 1918"; và thêm truy vết mục tiêu vào brief | The owner | *"ok"* (chat, 2026-11-06), trả lời bốn câu hỏi có hoặc không và đề xuất truy vết mục tiêu |
@@ -421,6 +424,8 @@ Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. R
 | SRC-215 | Owner trong chat: *"A, có cần là Reels ko ta? tui đang cân nhắc tối giản"*, chọn phương án A của Q-017 | The owner | 2026-11-07 |
 | SRC-216 | Owner trong chat: *"OK,, reels tui sẽ tạo page và đăng, tui đẵ đăng lên Youtobe vs top tiktok r đó"* | The owner | 2026-11-07 |
 | SRC-217 | Owner trong chat: *"Làm A"*, chọn phương án A của D-032 (làm video thử 02 ngay, ghi giờ, đăng sau) | The owner | 2026-11-07 |
+| SRC-218 | Owner trong chat: *"Video 1, 2 nền tảng đề đăng lúc  1h am, 11/07/2026. OK chọn số 11"* (YouTube và TikTok đăng 01:00 giờ Việt Nam ngày 2026-11-07; chọn hiện vật số 11 của S-1) | The owner | 2026-11-07 |
+| SRC-219 | Cleveland Museum of Art Open Access API, bản ghi 1960.193 (mã 136311), *Arrival of the "Southern Barbarians"*: cặp bình phong sáu tấm, khoảng 1600, CC0, mô tả, nguồn gốc (Ogiware Yasunosuke; Nagami Takutaro, Nagasaki; Mayuyama, bán cho bảo tàng 1960), kích thước ảnh — https://openaccess-api.clevelandart.org/api/artworks/1960.193; lưu ở `Docs/Evidence/SRC-219.json` | Cleveland Museum of Art | 2026-11-07 |
 | SRC-74 | Podcastor, "How to Start a True Crime YouTube Channel" — https://podcastor.ai/blog/how-to-start-a-true-crime-youtube-channel | Hướng dẫn của công ty bán công cụ (Assumption) | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-74.txt); nguồn an toàn hơn và cảnh báo AP, Reuters |
 
 ## 8. Case studies (Hồ sơ tình huống thực chiến)

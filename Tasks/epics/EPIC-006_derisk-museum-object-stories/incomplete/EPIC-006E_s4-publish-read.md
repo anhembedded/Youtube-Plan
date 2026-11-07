@@ -26,3 +26,9 @@ Giả định rủi ro nhất của AMN-8 ở [Discover AMN-8 §8b](../../../../
 
 ## Notes (newest first)
 - **2026-11-07** — Owner đăng YouTube và TikTok (SRC-216); Reels sau khi tạo Page (D-031). Chờ: giờ đăng từng nền tảng, ảnh chụp kết quả Initial check của YouTube. Tiêu chí 1: nhãn AI đã chốt (D-031); owner tự đăng nên chưa có ảnh chụp các ô đã điền để kiểm.
+
+## Resume (optional; while unfinished)
+- **Last verified (2026-11-07):** video 01 đăng YouTube và TikTok lúc 01:00 giờ Việt Nam ngày 2026-11-07 (SRC-218). Reels chưa đăng (chờ Page, D-031).
+- **Unchecked:** tiêu chí 1 (owner tự đăng; chưa có ảnh chụp các ô đã điền, ảnh Initial check), 2, 3.
+- **Blocker:** số liệu cần đủ e.g. 7 ngày: đọc từ **2026-11-14 01:00** (YouTube, TikTok) và 7 ngày sau giờ đăng Reels.
+- **Next action:** khi owner báo Reels đã đăng, ghi giờ vào Results §4. Từ 2026-11-14: xin owner ảnh chụp analytics từng nền tảng (lượt xem, Viewed vs. swiped away hoặc lượt xem 5 giây, thời lượng xem trung bình, follow, chia sẻ, lưu), ghi Results §3, rồi báo EPIC-006J được phép đăng video 02 (D-032).

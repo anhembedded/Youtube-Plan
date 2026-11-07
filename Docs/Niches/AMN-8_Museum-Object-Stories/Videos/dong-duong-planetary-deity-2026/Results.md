@@ -67,7 +67,7 @@ Owner nghe năm giọng và chọn Nichalia Schwartz (2026-11-05, D-025); điể
 ## 4. Biến gây nhiễu (Validation-Strategy §3)
 | Biến | Giá trị |
 | :--- | :--- |
-| Ngày và giờ đăng (giờ Việt Nam), từng nền tảng | YouTube và TikTok: 2026-11-07 hoặc trước, giờ chờ owner (SRC-216); Reels: đăng sau, khi có Page (D-031), nên không cùng khoảng giờ |
-| Tuổi tài khoản lúc đăng | Tài khoản tạo ngày 2026-11-05 (theo owner, D-024); tính số ngày khi đăng |
+| Ngày và giờ đăng (giờ Việt Nam), từng nền tảng | YouTube và TikTok: 2026-11-07 01:00 (SRC-218); đọc số liệu 7 ngày từ 2026-11-14 01:00; Reels: đăng sau, khi có Page (D-031), nên không cùng khoảng giờ |
+| Tuổi tài khoản lúc đăng | Tài khoản tạo ngày 2026-11-05 (theo owner, D-024); YouTube và TikTok: 1 đến 2 ngày (giờ tạo không ghi) |
 | Thứ tự trong loạt | 01 |
 | Có lời kêu gọi follow không | Không (PB-16) |
