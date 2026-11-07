@@ -40,6 +40,10 @@ PRIESTS_BOX = (2490, 720, 760)
 SHIP_LOW, SHIP_MAST = (900, 2350, 1500), (900, 1900, 1500)
 WIN_A, WIN_B, BALCONY = (1330, 700, 620), (1490, 700, 620), (1800, 260, 800)
 WIN_CLOSE = (1420, 700, 560)
+# spotlights (R.spot): the detail the voice names stays lit, the rest of the picture dims (owner, v4 review)
+SPOT_HATS = (650, 860, 1100, 1160)        # wide brims and puffed-out trousers of the procession
+SPOT_PRIESTS = (2300, 570, 2570, 880)     # black-robed priests on the porch
+SPOT_WINDOWS = (1250, 630, 1720, 770)     # Japanese faces at the two windows
 LEFT_ORIG = (1000, 900, 1500)
 
 WIDE = R.wide(SCREEN)                  # both screens, fitted to the frame width
@@ -57,11 +61,12 @@ def sc1(vo, d):
         R.put(fr, R.text(CREDIT_REAL, 'credit'), R.fade(t, 0.0, 3.0)); return fr
     return f
 def sc2(vo, d):
-    m = R.marks(vo, d); tp = R.at(vo, d, 'priests in black')
+    m = R.marks(vo, d); tp = R.at(vo, d, 'priests in black'); tw = R.at(vo, d, 'Wide brims')
     K1 = [(0, CROWD_A), (1.6, HATS)]                          # pushes on from where SC-1 ends
     K2 = [(0, WIDE), (0.5, WIDE), (2.3, PRIESTS_BOX)]       # the priests are across the street: cut to the whole pair, zoom in
     def f(t):
         fr = go(K1, t) if t < tp else go(K2, t - tp)
+        R.spot(fr, SPOT_HATS, R.fade(t, tw, tp, 0.4)); R.spot(fr, SPOT_PRIESTS, R.fade(t, tp + 2.3, d - 0.6, 0.4))
         R.put(fr, R.text('PORTUGUESE', 'title', cy=R.TITLE_LOW_CY), R.fade(t, m[2], d + 1)); return fr
     return f
 def sc3(vo, d):
@@ -93,7 +98,7 @@ def sc10(vo, d):
 def sc4(vo, d):
     tw, tb = R.at(vo, d, 'Japanese faces'), R.at(vo, d, 'people on balconies'); END = (1800, 300, 1150)   # wide enough that the window faces stay above the subtitles all the way up
     K = [(0, WIDE), (0.8, WIDE), (tw, WIN_A), (tb - 1.0, WIN_B), (tb + 1.4, END)]   # from the whole pair (after the drawing of SC-10); window to balcony is one straight move
-    def f(t): return go(K, t)   # no title: the faces are the picture
+    def f(t): return R.spot(go(K, t), SPOT_WINDOWS, R.fade(t, tw + 0.2, tb - 0.4, 0.4))   # no title: the faces are the picture
     return f
 def sc9(vo, d):
     half = R.H // 2
@@ -151,10 +156,11 @@ def card_layer():
         d.text((R.W / 2, y), ln, font=f, fill=(R.GOLD if i == 0 else R.WHITE) + (255,), anchor='mt'); y += 70 if i == 0 else 56
     return L
 def sc11(vo, d):
-    CL = card_layer(); t_card = d - 3.0; tw = R.at(vo, d, 'look for the people watching')
+    CL = card_layer(); t_card = d - 3.0; tw = R.at(vo, d, 'look for the people watching'); tf = R.at(vo, d, 'Those faces in the windows')
     K = [(0, WIDE), (0.6, WIDE), (tw + 1.4, WIN_CLOSE)]   # in to the watchers; the card cuts back to the whole pair
     def f(t):
         fr = go(K, t) if t < t_card else whole(t - t_card)
+        R.spot(fr, SPOT_WINDOWS, R.fade(t, tf, t_card, 0.4))
         R.put(fr, CL, R.fade(t, t_card, d + 1)); return fr
     return f
 

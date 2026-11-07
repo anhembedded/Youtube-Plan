@@ -1,0 +1,14 @@
+Source: YouTube Help, "Use music and sound effects from the Audio Library"
+URL: https://support.google.com/youtube/answer/3376882
+Checked: 2026-11-07 (page read in full; a second URL, /youtube/answer/9363954, returned 404)
+
+Quoted sentences from the page:
+- "If you're in the YouTube Partner Program, you can monetize videos with music and sound effects from the Audio Library."
+- "Copyright-safe music and sound effects downloaded from the Audio Library won't be claimed by a rights holder through the Content ID system."
+- "Music and sound effects from the YouTube Audio Library are copyright-safe."
+- "Only music and sound effects from the Audio Library are known to YouTube to be copyright-safe."
+- "If you're using a track with a Creative Commons license, you must credit the artist in your video's description."
+- "YouTube can't give legal guidance, including guidance on issues with music that can occur off the platform."
+- Download: sign in to YouTube Studio, "From the left menu, select Audio library"; hover over the date and click DOWNLOAD to get an MP3 file.
+
+What the page does not say: nothing about using the tracks outside YouTube (TikTok, Facebook / Instagram Reels); no statement on editing, trimming or mixing.

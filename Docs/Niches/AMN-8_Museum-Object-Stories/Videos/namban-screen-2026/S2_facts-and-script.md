@@ -141,14 +141,14 @@ Như video 01: chỉ giọng đọc, không nhạc, khoảng −14 LUFS, để K
 | VA-08 | Thẻ đối xứng cho SC-8: "ORIGINAL · CLEVELAND" và "HIGH-RESOLUTION COPY · NAGASAKI · 2025" (chưa làm); không dùng ảnh bản sao của Canon | Kênh tự làm | Của kênh | — |
 | VA-09 | Phụ đề tiếng Anh (SRT, 54 dòng, 27 câu) của VA-03: `clips/VA-09_subtitles.srt` | Trợ lý làm từ VA-03: chữ là lời đọc §2, thời điểm từ khoảng lặng của file giọng (D-028); 5 câu bị đánh dấu (câu ngắn) đã xem thời điểm và chấp nhận | Của kênh | 2026-11-07 |
 | VA-10 | Ảnh tĩnh của VA-04: `images/VA-10_map-dejima-still.jpg` | Như VA-04 | Như VA-04 | 2026-11-07 |
-| VA-11 | Bản cuối v4, 1080×1920, 30 khung/giây, H.264, BT.709, 120,7 giây (117,3 giây lời đọc và 3 giây thẻ hiện vật), −14,6 LUFS, 46 MB, không C2PA; v3 thay v1 và v2 sau hai góp ý của owner: cận cảnh đến bằng một lần zoom thẳng từ toàn cảnh, sang chi tiết xa thì cắt về toàn cảnh, không zoom lùi ra (SRC-242, SRC-243, AX-12); v4 thay nền mờ 6 giây ở SC-6 bằng con tàu Bồ Đào Nha nhạt màu dần và để SC-7 trên cả cặp (SRC-244, AX-6); lời đọc và chữ trên hình như v1: `final/amn8-02-namban-screen-v4.mp4` | Trợ lý dựng bằng `examples/amn8-02/segments.py` từ VA-01 (bản TIFF CC0 thu về 6800 px), VA-02 đến VA-10 | Như các tài nguyên gốc | 2026-11-07 |
+| VA-11 | Bản cuối v5, 1080×1920, 30 khung/giây, H.264, BT.709, 120,7 giây (117,3 giây lời đọc và 3 giây thẻ hiện vật), −14,6 LUFS, 46 MB, không C2PA; v3 thay v1 và v2 sau hai góp ý của owner: cận cảnh đến bằng một lần zoom thẳng từ toàn cảnh, sang chi tiết xa thì cắt về toàn cảnh, không zoom lùi ra (SRC-242, SRC-243, AX-12); v4 thay nền mờ 6 giây ở SC-6 bằng con tàu Bồ Đào Nha nhạt màu dần và để SC-7 trên cả cặp (SRC-244, AX-6); v5 thêm rọi sáng chi tiết lời kể gọi tên (SC-2, SC-4, SC-11; PB-28, SRC-246), 48 MB; lời đọc và chữ trên hình như v1: `final/amn8-02-namban-screen-v5.mp4` | Trợ lý dựng bằng `examples/amn8-02/segments.py` từ VA-01 (bản TIFF CC0 thu về 6800 px), VA-02 đến VA-10 | Như các tài nguyên gốc | 2026-11-07 |
 | VA-07 | Hình người so độ lớn cho SC-10 (chưa làm): bóng người cao khoảng 1,7 m vẽ theo tỉ lệ một tấm bình phong; chiều cao 1,7 m là con số minh họa của kênh, không phải dữ kiện | Kênh tự làm | Của kênh | — |
 | VA-06 | Thẻ đường đi Nagasaki → Tokyo → Cleveland cho SC-7 (chưa làm) | Kênh tự làm, không dùng dữ liệu bản đồ (như VA-08 của video 01) | Của kênh | — |
 
 Không dùng: ảnh bản sao của Canon và ảnh trên trang của Canon (bản quyền của Canon, không CC0).
 
 ## 8. Xuất file và đăng
-- **Xuất:** như video 01 (Editor-Brief §4): 1080×1920, H.264, BT.709, dưới 50 MiB (D-028); tên file `amn8-02-namban-screen-v4.mp4`.
+- **Xuất:** như video 01 (Editor-Brief §4): 1080×1920, H.264, BT.709, dưới 50 MiB (D-028); tên file `amn8-02-namban-screen-v5.mp4`.
 - **Tiêu đề (YouTube Shorts, nháp):** "A 400-Year-Old Painting of Japan Watching Europe Arrive" (nêu đúng ý chính của video: người Nhật đứng xem). Dự phòng: "Why Japan Called the Portuguese 'Southern Barbarians'".
 - **Mô tả (nháp, khối minh bạch D-033 ở đầu):**
 

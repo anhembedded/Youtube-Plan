@@ -17,7 +17,7 @@ Chỉ ghi số đo thật; ước tính ghi rõ là ước tính. Đăng ngay kh
 | Chọn hiện vật | 2026-11-07 | Không đo | Trả lời một câu hỏi trong chat |
 | Đọc và duyệt kịch bản | 2026-11-07 | 10 | Owner báo tổng số phút đọc và duyệt (SRC-237); số bản owner đọc: 0.3, 0.5, 0.8, 0.10 (bản 0.6 và 0.7 không gửi). Không gồm thời gian owner đọc các báo cáo quy trình và nhận xét bên ngoài |
 | Tạo giọng (ElevenLabs) | 2026-11-07 | 1 | Số lần tạo: 1 (không tạo lại); owner báo (SRC-239). File `clips/VA-03_voice.mp3`: 117,3 giây, 44,1 kHz mono, có chữ ký C2PA của ElevenLabs (đo) |
-| Xem bản dựng, góp ý | 2026-11-07 | Chưa báo | Vòng 1 (bản v1): owner góp ý nhảy ảnh làm người xem không biết đang ở đâu trong bức tranh; cần zoom từ toàn cảnh vào (SRC-242). Bản v2 dựng lại chuyển động máy, lời và chữ giữ nguyên. Vòng 2 (bản v2): zoom ra vào nhiều gây chóng mặt, quỹ đạo zoom lệch, không liên tục (SRC-243); bản v3 zoom quanh một điểm cố định, bỏ zoom lùi ra. Vòng 3 (bản v3): owner hỏi vì sao đoạn 1639 trống (SRC-244): nền mờ 6,2 giây không cho thấy điều lời kể nói; v4 dựng lại SC-6 và SC-7. Số vòng sửa: 3 (tới nay) |
+| Xem bản dựng, góp ý | 2026-11-07 | Chưa báo | Vòng 1 (bản v1): owner góp ý nhảy ảnh làm người xem không biết đang ở đâu trong bức tranh; cần zoom từ toàn cảnh vào (SRC-242). Bản v2 dựng lại chuyển động máy, lời và chữ giữ nguyên. Vòng 2 (bản v2): zoom ra vào nhiều gây chóng mặt, quỹ đạo zoom lệch, không liên tục (SRC-243); bản v3 zoom quanh một điểm cố định, bỏ zoom lùi ra. Vòng 3 (bản v3): owner hỏi vì sao đoạn 1639 trống (SRC-244): nền mờ 6,2 giây không cho thấy điều lời kể nói; v4 dựng lại SC-6 và SC-7. Vòng 4 (bản v4): owner thấy đơn điệu, duyệt thêm rọi sáng chi tiết và âm thanh (SRC-246); v5 có rọi sáng. Số vòng sửa: 4 (tới nay) |
 | Đăng ba nền tảng | | | |
 | **Tổng** | | | |
 
@@ -28,6 +28,9 @@ Chỉ ghi số đo thật; ước tính ghi rõ là ước tính. Đăng ngay kh
 | Dựng lại bản v2 (chuyển động máy) | khoảng 30 | Máy chạy: kiểm đầy đủ khoảng 4 phút mỗi lần (3 lần), kiểm nhanh không vẽ ảnh khoảng 1 phút (4 lần), dựng và ghép khoảng 15 phút (ước tính theo thời gian lệnh). Bản v2: 120,7 giây, −14,6 LUFS, BT.709, 46 MB, C2PA 0 (đo); `check` đạt: không chữ trên mặt người, không cắt vào cận cảnh |
 | Dựng lại bản v3 (quỹ đạo zoom) | khoảng 25 | Máy chạy (ước tính theo thời gian lệnh): kiểm nhanh 2 lần, kiểm đầy đủ 1 lần, dựng và ghép. Đo quỹ đạo: một điểm của tranh lệch 0 px khỏi đường thẳng khi zoom (v2: trôi ngang và giật dọc khoảng 130 px). Bản v3: 120,7 giây, −14,6 LUFS, BT.709, 46 MB, C2PA 0 (đo) |
 | Credit ElevenLabs | — | 1.933 credit đã dùng (owner báo, SRC-239); bằng số ký tự của khối §4 (1.933, đo) |
+
+## 2a. Khác video 01 ở hình và tiếng (để đọc số liệu cho đúng)
+So sánh số liệu với video 01 thì nhớ video 02 khác nhiều thứ cùng lúc, không chỉ nội dung: hiện vật và câu chuyện; văn phong trò chuyện (D-034); năm dấu hiệu tin cậy (D-033); máy quay zoom từ toàn cảnh, không cắt nhảy (AX-12); rọi sáng chi tiết (PB-28); âm thanh nền nếu owner chọn (SRC-246). Chênh lệch số liệu giữa hai video không quy được cho riêng một thay đổi nào.
 
 ## 3. Số liệu sau e.g. 7 ngày (KPI-1 đến KPI-4)
 TODO → De-risk phase: sau khi đăng.

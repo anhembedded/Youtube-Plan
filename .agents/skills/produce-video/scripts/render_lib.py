@@ -11,7 +11,7 @@ voice=<file> the final cut gets the voice, loudness-normalised in two passes (D-
 An SRT from a speech-to-text tool is refused: its words differ from the script.
 """
 import os, re, sys, subprocess
-from PIL import Image, ImageDraw, ImageFont, ImageFilter
+from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageChops
 
 W, H, FPS = 1080, 1920, 30
 WHITE, OUTL, GOLD, BG = (255, 255, 255), (20, 20, 20), (222, 180, 90), (18, 22, 26)
@@ -48,7 +48,9 @@ def rect_of(img, cx, cy, ch, w=W, h=H):
 
 def _register(img, left, top, cw, w=W, h=H, ox=0, oy=0):
     k = getattr(img, 'box_scale', 1.0); s = w / cw
-    if (w, h, ox, oy) == (W, H, 0, 0): _CTX['view'] = (left / img.size[0], top / img.size[0], cw / img.size[0])   # full-frame view, for orient()
+    if (w, h, ox, oy) == (W, H, 0, 0):
+        _CTX['view'] = (left / img.size[0], top / img.size[0], cw / img.size[0])   # full-frame view, for orient()
+        _CTX['rect'] = (k, left, top, cw)                                              # for spot()
     for x0, y0, x1, y1 in getattr(img, 'protect', []):
         r = (ox + (x0 * k - left) * s, oy + (y0 * k - top) * s, ox + (x1 * k - left) * s, oy + (y1 * k - top) * s)
         r = (max(r[0], ox), max(r[1], oy), min(r[2], ox + w), min(r[3], oy + h))
@@ -74,6 +76,17 @@ def orient(sc, t):
         dz = abs(math.log(v[2] / p[2])); dc = max(abs((v[0] + v[2] / 2) - (p[0] + p[2] / 2)), abs(v[1] - p[1])) / p[2]
         if dz <= STEP_MAX and dc <= STEP_MAX: return
     ORIENT.append((sc, round(t, 2)))
+
+def spot(fr, box, a, dim=0.6, pad=24, soft=36):
+    """Spotlight: darken the frame outside a box of the picture (source pixels, like the camera boxes) while the
+    voice names that detail; `a` (0..1) fades it in and out. The box follows the camera of the current frame."""
+    if a <= 0 or 'rect' not in _CTX: return fr
+    k, left, top, cw = _CTX['rect']; s = W / cw
+    r = [(box[0] * k - left) * s - pad, (box[1] * k - top) * s - pad, (box[2] * k - left) * s + pad, (box[3] * k - top) * s + pad]
+    m = Image.new('L', (W, H), 0); ImageDraw.Draw(m).rounded_rectangle(r, radius=soft, fill=255)
+    m = m.resize((W // 4, H // 4)).filter(ImageFilter.GaussianBlur(soft / 4)).resize((W, H))   # soft edge, cheap
+    shade = Image.new('RGBA', (W, H), (0, 0, 0, 0)); shade.putalpha(ImageChops.invert(m).point(lambda v: int(v * dim * a)))
+    fr.alpha_composite(shade); return fr
 
 def mark(box, what='drawn shape'):
     """Check a shape drawn directly with ImageDraw (not through put()) against the protected boxes."""
