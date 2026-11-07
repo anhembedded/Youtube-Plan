@@ -65,16 +65,21 @@ def glide_150(t, dur=10.0, start_x=1250, end_x=2150):
     k = [(0, (start_x, 1550, CH_150)), (dur, (end_x, 1550, CH_150))]
     return R.rgba(R.move(SCREEN, k, t))
 
+# Mobile-first intro framing (AX-1 / hook retention): figures are 4x larger than WIDE,
+# giving mobile viewers an immediate, vivid view of the procession and spectators within the first 2 seconds.
+INTRO_START = (950, 820, 1600)
+INTRO_END   = (1350, 820, 1600)
+
 def sc1(vo, d):
-    def f(t):   # Visual purpose: search the full pair of screens; calm 3 % drift; credit fits cleanly inside [SAFE_L, SAFE_R] at y=195
-        fr = R.rgba(R.move(SCREEN, [(0, WIDE), (d, R.wide(SCREEN, 0.03))], t))
-        R.put(fr, R.text("FIND THE 'SOUTHERN BARBARIANS'", 'title', cy=TOP_CY), 1.0)
+    def f(t):   # Visual purpose: immediate clear search on the street; calm glide across the crowd; credit fits cleanly inside safe zone
+        fr = R.rgba(R.move(SCREEN, [(0, INTRO_START), (d, INTRO_END)], t))
+        R.put(fr, R.text("FIND THE 'SOUTHERN BARBARIANS'", 'title', cy=260), 1.0)
         R.put(fr, R.text(CREDIT_REAL, 'credit'), R.fade(t, 0.0, 3.0)); return fr
     return f
 def sc2(vo, d):
     tp = R.at(vo, d, 'priests in black'); tw = R.at(vo, d, 'Wide brims'); tP = R.at(vo, d, "They're almost"); tm = R.at(vo, d, 'and the priests with them')
-    t_pan0 = max(tp - 1.1, 2.3 + 2.2); t_pan1 = t_pan0 + 2.0   # hold HATS >= 2.2 s, then one continuous pan along the street on Upper Screen (no jump back to WIDE)
-    K = [(0, R.wide(SCREEN, 0.03)), (0.1, R.wide(SCREEN, 0.03)), (2.3, HATS), (t_pan0, HATS), (t_pan1, PRIESTS_BOX), (d, PRIESTS_BOX)]
+    t_pan0 = max(tp - 1.1, 1.2 + 2.2); t_pan1 = t_pan0 + 2.0   # smooth zoom to HATS in 1.2s, hold HATS >= 2.2 s, then pan to PRIESTS
+    K = [(0, INTRO_END), (1.2, HATS), (t_pan0, HATS), (t_pan1, PRIESTS_BOX), (d, PRIESTS_BOX)]
     R.sound('whoosh', 0.15, 1.5); R.sound('chime', tw - 0.4); R.sound('whoosh', t_pan0 + 0.1, 1.4); R.sound('chime', tP - 0.4)
     def f(t):
         fr = go(K, t)
