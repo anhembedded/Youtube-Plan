@@ -164,7 +164,7 @@ def check_backbone():
         if "DA-1" in text and "Đối chiếu Clarify" not in text:
             fail(f, "niche Discover with evidence areas but no 'Đối chiếu Clarify' section (Niche-Criteria §5)")
     # 6. Forward trace (document rules 7b): an open task of the De-risk gate or later cites the IDs it answers.
-    trace_id = re.compile(r"\b(?:R-\d+|A\d+|KPI-\d+|C\d+|O\d+|AC\d+|DS-\d+|PB-\d+|Q-\d{3}|G\d+|P\d+|DL\d+|CR-\d+)\b")
+    trace_id = re.compile(r"\b(?:R-\d+|A\d+|KPI-\d+|C\d+|O\d+|AC\d+|DS-\d+|PB-\d+|Q-\d{3}|G\d+|P\d+|DL\d+|CR-\d+|AX-\d+)\b")
     for f in md_files("Tasks/epics/*/incomplete/*.md", "Tasks/backlog/*.md"):
         text = read(f)
         if not re.search(r"^\*\*Gate[^*]*:\*\*\s*(De-risk|Plan|Implement|Validate)", text, re.M):
@@ -189,6 +189,31 @@ def check_backbone():
             cells = [c.strip() for c in line.strip().strip("|").split("|")]
             if len(cells) >= 3 and re.fullmatch(r"PB-\d+", cells[0]) and not trace_id.search(cells[2]):
                 fail(os.path.relpath(brief, ROOT), f"{cells[0]} cites no ID it answers")
+        # 7b. The brief carries what Discover learned about the viewer: every AX of the niche, and the video's insight.
+        niche_discover = os.path.join(ROOT, "Docs/Niches", niche, "Research/Discover.md")
+        axs = sorted(set(re.findall(r"^\|\s*(AX-\d+)\s*\|", read(os.path.relpath(niche_discover, ROOT)), re.M))) if os.path.exists(niche_discover) else []
+        if axs:
+            ax_section = re.search(r"\n## [^\n]*(Trải nghiệm người xem|Audience experience)[^\n]*\n", btext)
+            if not ax_section:
+                fail(os.path.relpath(brief, ROOT), "no audience-experience section ('Trải nghiệm người xem'): every AX of the niche needs a row (document rules 7b)")
+            else:
+                sec = btext[ax_section.end():].split("\n## ", 1)[0]
+                for ax in axs:
+                    if not re.search(r"^\|\s*" + ax + r"\s*\|", sec, re.M):
+                        fail(os.path.relpath(brief, ROOT), f"audience-experience section lacks a row for {ax}")
+            if not re.search(r"^\|\s*Insight\s*\|", btext, re.M):
+                fail(os.path.relpath(brief, ROOT), "no 'Insight' row: say in one sentence what the viewer will notice that they did not before (D-035)")
+        # 7c. The script the owner is asked to approve is the version last reviewed (D-035, CS-008).
+        for script in glob.glob(os.path.join(d, "S*_*.md")):
+            stext = read(os.path.relpath(script, ROOT))
+            ver = re.search(r"^\|\s*Version\s*\|\s*(\d+\.\d+)", stext, re.M)
+            status = re.search(r"^\|\s*Status\s*\|([^\n]*)", stext, re.M)
+            if not ver or not status or "chờ owner duyệt" not in status.group(1):
+                continue
+            rev = re.search(r"\n## 10\.[^\n]*\n(.*?)(?:\n## |\Z)", stext, re.S)
+            rows = [l for l in (rev.group(1).splitlines() if rev else []) if l.startswith("|") and not l.startswith("| :") and not l.startswith("| Lần")]
+            if not rows or ("bản " + ver.group(1)) not in rows[-1]:
+                fail(os.path.relpath(script, ROOT), f"waits for the owner at version {ver.group(1)}, but the last review row (section 10) does not name 'bản {ver.group(1)}': review the version you send (CS-008)")
         # 7a. The brief traces every active project objective and acceptance criterion (O, AC of Clarify).
         m = re.search(r"\n## [^\n]*(Truy vết mục tiêu|Objective trace)[^\n]*\n", btext)
         if not m:

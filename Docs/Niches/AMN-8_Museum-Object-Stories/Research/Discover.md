@@ -2,7 +2,7 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 1.4 (2026-11-04): A11 Holds theo S-1, thêm DS-10 · 1.3 (2026-11-04): chuyển từ thư mục epic sang thư mục ngách; thêm đối chiếu Clarify (§8) và rủi ro R-14 đến R-16 (§8a) · 1.2 (2026-11-04): thêm DA-2 đến DA-5 và DA-10 (§4.7 đến §4.11), chấm lại, đề xuất Gate 2 · 1.1 (2026-11-04): đối chiếu với mười mảng bằng chứng DA-1 đến DA-10 (Niche-Criteria §4); thiếu DA-2 đến DA-5, chấm lại các ô chúng nuôi; Gate 2 treo · 1.0: A đến F |
+| Version | 1.5 (2026-11-07): thêm §4.7a trải nghiệm người xem AX-1 đến AX-11 (D-035) · 1.4 (2026-11-04): A11 Holds theo S-1, thêm DS-10 · 1.3 (2026-11-04): chuyển từ thư mục epic sang thư mục ngách; thêm đối chiếu Clarify (§8) và rủi ro R-14 đến R-16 (§8a) · 1.2 (2026-11-04): thêm DA-2 đến DA-5 và DA-10 (§4.7 đến §4.11), chấm lại, đề xuất Gate 2 · 1.1 (2026-11-04): đối chiếu với mười mảng bằng chứng DA-1 đến DA-10 (Niche-Criteria §4); thiếu DA-2 đến DA-5, chấm lại các ô chúng nuôi; Gate 2 treo · 1.0: A đến F |
 | Status | **Gate 2 đã duyệt** (owner, 2026-11-04): vào De-risk với góc SL-02; vào De-risk trước AMN-9 ([D-017](../../../Decisions/D-017_amn8-derisk-first-amn9-later.md)); ảnh CC0 cho phép (D-014) |
 | Inputs | [Sàng lọc §2.7](../../../Project-Management/Initiation-phase/Discover/Research/Niche-Screening-2026-11.md) (N2); [Niche.md](../Niche.md); [Niche-Criteria](../../../Project-Management/Initiation-phase/Discover/Frameworks/Niche-Criteria.md); số đo 2026-11-04 |
 | Next step | De-risk ([EPIC-006](../../../../Tasks/epics/EPIC-006_derisk-museum-object-stories/README.md)) |
@@ -123,6 +123,23 @@ Hiện vật là hài cốt người hoặc vật thờ còn đang thờ có th�
 
 **Kết luận:** nhu cầu có cơ chế tâm lý có nguồn (tò mò, kinh ngạc, động cơ khám phá); cơ chế nào thật sự giữ người xem video ngắn thì chỉ đo được ở De-risk.
 
+### 4.7a Trải nghiệm người xem (AX), thêm 2026-11-07
+Các cơ chế ở §4.7 chỉ trả lời "ngách có người xem không". Bảng này biến chúng thành điều **mỗi video** phải cho người xem, giây theo giây; mọi brief video của ngách kế thừa (document rules 7b). Thêm sau khi owner chỉ ra rằng kịch bản video 02 chỉ được kiểm theo góc người làm phim, chưa theo góc người xem ([D-035](../../../Decisions/D-035_audience-lens-and-review-process.md), CS-008).
+
+| ID | Người xem cần | Bằng chứng | Đo bằng |
+| :--- | :--- | :--- | :--- |
+| AX-1 | Một lý do dừng lại trong 2 giây đầu: một câu hỏi hay một điều lạ về chính vật đang thấy trên màn hình | PSY-4 (tò mò, lý thuyết); CR-43 | KPI-1 (viewed vs swiped away) |
+| AX-2 | Một câu hỏi để ngỏ được giữ tới phần trả lời; không có đoạn nghe như kết thúc trước khoảng 80% thời lượng | PSY-4; nhận xét biên tập video 02 (SRC-234) | Biểu đồ giữ người xem quanh từng cảnh (Results §3a) |
+| AX-3 | Cứ khoảng 15 đến 20 giây có một điều mới: một phát hiện, một góc nhìn khác, một không gian hình khác | Assumption: chưa có nghiên cứu cho video bảo tàng ngắn; PSY-2 (nhờn khi lặp) | Biểu đồ giữ người xem theo cảnh |
+| AX-4 | Một khoảnh khắc kinh ngạc: tuổi, kích thước, tay nghề của vật | SRC-136 (awe); SRC-229 (cảm xúc mạnh tích cực được chia sẻ nhiều hơn) | KPI-4 (chia sẻ, lưu) |
+| AX-5 | Được nói chuyện cùng, không bị giảng: "you", câu ngắn, mỗi cảnh một ý | SRC-230 (văn phong trò chuyện tăng ghi nhớ, áp dụng); D-034 | KPI-2; kiểm đọc |
+| AX-6 | Điều lời kể hứa thì hình cho thấy; người xem không phải tưởng tượng thay cho hình | Assumption; trường hợp SC-8 video 02 (SRC-234) | Kiểm biên tập trên bản dựng |
+| AX-7 | Thấy được điều mình chưa để ý, và mang về một cách nhìn áp dụng được; cách nhìn đó ghi rõ là cách đọc của kênh | SRC-137 (động cơ khám phá); O4, PSY-6 | KPI-3; bình luận |
+| AX-8 | Tin điều mình thấy: ảnh thật, có nguồn, giọng AI được nói rõ | D-033; SRC-224, SRC-225 | Bình luận; tỷ lệ bình luận nghi ngờ |
+| AX-9 | Một lý do để bình luận hay gửi cho người khác: một câu hỏi mời người xem tự nhìn | Assumption | KPI-4; số bình luận trên 1.000 lượt xem |
+| AX-10 | Hiểu từng câu dù không biết gì trước: không thuật ngữ chưa giải thích, tiếng Anh tự nhiên | Assumption; nhận xét biên tập video 02 (SRC-234) | Kiểm của người xem, giọng đọc |
+| AX-11 | Tiêu chuẩn biên tập của owner: *"Don't just show people what an object is. Show them something they didn't notice before."* (SRC-235). Mỗi video có **một Insight**: một cách nhìn mới về hiện vật hay con người, nói được trong một câu. Ba tầng: Surface (vật là gì, khi nào), Context (bối cảnh lịch sử, văn hóa), Insight. Surface và Context chỉ giữ khi dẫn tới hoặc làm sâu Insight; đoạn kết quay về Insight | Nhận xét biên tập video 02 do owner gửi, owner nhấn mạnh (SRC-234, SRC-235); AX-7 | Kiểm người xem: mỗi cảnh ghi tầng S, C hay I; biểu đồ giữ người xem ở các cảnh C |
+
 ### 4.8 DA-3 Xã hội và văn hóa (EPIC-004G)
 - **Nhóm khán giả thấy mình trong nội dung:** người Việt ở Mỹ khoảng 2,15 triệu (2023), nhóm gốc Á lớn thứ tư (Fact, SRC-134). Người gốc Á ở Mỹ dùng Instagram, TikTok nhiều hơn người da trắng (Fact, SRC-133). Việc họ muốn xem hiện vật của cội nguồn bằng tiếng Anh là Assumption.
 - **Vấn đề xã hội gắn với ngách — nguồn gốc hiện vật:** tháng 12/2023, The Met trả 16 tượng Khmer cho Campuchia và Thái Lan, liên quan người buôn cổ vật Douglas Latchford; từ 2017 công tố viên đã thực hiện hơn chục lệnh thu giữ hiện vật ở bảo tàng này (Fact, SRC-135, ICIJ). Hiện vật Khmer, Champa, Đông Nam Á có thể có nguồn gốc tranh chấp.
@@ -154,7 +171,7 @@ Hiện vật là hài cốt người hoặc vật thờ còn đang thờ có th�
 | Mảng | Ở đâu | Trạng thái |
 | :--- | :--- | :--- |
 | DA-1 Định vị và góc | §3, §4.1 | Có bằng chứng |
-| DA-2 Tâm lý khán giả | §4.7 | Có bằng chứng; hiệu quả thật chuyển De-risk |
+| DA-2 Tâm lý khán giả | §4.7, §4.7a (AX-1 đến AX-11) | Có bằng chứng; hiệu quả thật chuyển De-risk |
 | DA-3 Xã hội và văn hóa | §4.8 | Có bằng chứng |
 | DA-4 Hành vi trên nền tảng | §4.9 | Có bằng chứng chung; số đo của ngách chuyển De-risk |
 | DA-5 Thị trường | §4.10 | Có bằng chứng; RPM chưa có nguồn |

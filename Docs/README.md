@@ -113,6 +113,7 @@ Trang theo dõi cho owner (tự sinh từ các sổ): [Docs/Status.md](Status.md
 | 2026-11-04 | Dùng ảnh di tích Đồng Dương trong sách Parmentier 1918 ([D-020](Decisions/D-020_use-public-domain-parmentier-1918-photos.md)) | The owner | *"ok. cập nhận lại Kịch bản: lời và hình nhé"* (chat, 2026-11-04) |
 | 2026-11-04 | Thuê người dựng 100.000 đồng cho video tới 3 phút ([D-021](Decisions/D-021_outsource-video-editing.md)); khoản chi do owner quyết | The owner | *"phần edit tui quyết định thuê người làm tui, 3 phút 100k vnd"* (chat, 2026-11-04) |
 | 2026-11-06 | Nghiệm thu bản cuối v5 của video thử 01 AMN-8 (Editor-Brief §8) | The owner | *"1. ok"* (chat, 2026-11-06), trả lời "xem v5 và nghiệm thu theo 15 mục" |
+| 2026-11-07 | Sáu điểm sửa quy trình, góc nhìn người xem (AX, Insight, ba tầng, tiêu chuẩn biên tập), kịch bản video 02 bản 0.6 ([D-035](Decisions/D-035_audience-lens-and-review-process.md)) | The owner | *"dueyetj hết, nhưng cái tui quan trọng là quy trình hơn…"*; *"Don't just show people what an object is. Show them something they didn't notice before."* (chat, 2026-11-07) |
 | 2026-11-07 | Văn phong kể chuyện trò chuyện ấm áp ([D-034](Decisions/D-034_channel-tone-warm-conversational.md)) | The owner | *"A"* (chat, 2026-11-07) |
 | 2026-11-07 | Năm dấu hiệu tin cậy và C2PA phương án A ([D-033](Decisions/D-033_trust-signals-and-c2pa.md)) | The owner | *"duyệt Mình đề xuất làm cả 5,, dyệt A."* (chat, 2026-11-07) |
 | 2026-11-07 | Hiện vật video thử 02: số 11 của S-1, bình phong Nhật Cleveland 1960.193 ([EPIC-006J](../Tasks/epics/EPIC-006_derisk-museum-object-stories/incomplete/EPIC-006J_pilot-02-timed.md)) | The owner | *"OK chọn số 11"* (chat, 2026-11-07) |
@@ -165,6 +166,7 @@ Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nh�
 | D-032 | AMN-8: làm video thử 02 trong De-risk, ghi giờ từng khâu, đăng sau khi đọc số liệu video 01 — [chi tiết](Decisions/D-032_amn8-second-pilot-timed.md) | KPI-7, C3, AC3, EPIC-006 | Accepted | 2026-11-07 |
 | D-033 | AMN-8: năm dấu hiệu tin cậy (thẻ hiện vật, dòng ảnh thật, khối minh bạch trong mô tả, bình luận ghim, trang giới thiệu); C2PA của file giọng xử lý như video 01 — [chi tiết](Decisions/D-033_trust-signals-and-c2pa.md) | D-031, PB-7, PB-11, R-6, O1 | Accepted | 2026-11-07 |
 | D-034 | AMN-8: văn phong kể chuyện trò chuyện ấm áp từ video 02 — [chi tiết](Decisions/D-034_channel-tone-warm-conversational.md) | O3, G3, O4, O5, PB-21, R-17 | Accepted | 2026-11-07 |
+| D-035 | AMN-8: góc nhìn người xem vào quy trình (AX, Insight, ba tầng), khóa phiên bản kiểm, hai lăng kính kiểm, tối đa hai vòng; kịch bản video 02 bản 0.6 — [chi tiết](Decisions/D-035_audience-lens-and-review-process.md) | O4, O5, AC5, PB-21, R-17, D-034 | Accepted | 2026-11-07 |
 | D-020 | Dùng ảnh di tích Đồng Dương trong sách Parmentier 1918 (miền công cộng) cho video thử của AMN-8 — [chi tiết](Decisions/D-020_use-public-domain-parmentier-1918-photos.md) | Gate 3, C1, C7 | Accepted (dòng ghi nguồn đổi theo D-027) | 2026-11-04 |
 
 ## 5. Open-question register
@@ -447,6 +449,8 @@ Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. R
 | SRC-231 | Owner trong chat: *"A"*, chọn OPT-A của [Văn phong của kênh](Niches/AMN-8_Museum-Object-Stories/Research/Tone-Discover.md) | The owner | 2026-11-07 |
 | SRC-232 | Victoria and Albert Museum, "Japan's encounter with Europe, 1573 – 1853" (cập nhật 17/4/2024) — https://www.vam.ac.uk/articles/japans-encounter-with-europe-1573-1853 : năm 1543 tàu Bồ Đào Nha bị bão đẩy tới Tanegashima; từ 1639 người Bồ Đào Nha bị cấm vào Nhật; người Hà Lan ở Dejima, "a tiny artificial island in Nagasaki Bay"; lưu ở `Docs/Evidence/SRC-232.txt`. Đọc khi đánh giá nhận xét của ChatGPT về kịch bản video 02; chưa đưa vào kịch bản | Bảo tàng (V&A) | 2026-11-07 |
 | SRC-233 | Nagasaki Museum of History and Culture, trang bộ sưu tập (tiếng Anh) — https://www.nmhc.jp/english/collection : "Japanese referred to the first Europeans to reach Japan as Nanban, translated literally as 'Southern barbarians'"; lưu ở `Docs/Evidence/SRC-233.txt`. Chưa đưa vào kịch bản | Bảo tàng (Nagasaki) | 2026-11-07 |
+| SRC-234 | Nhận xét biên tập của ChatGPT về kịch bản video thử 02 (bản 0.5), owner dán vào chat: góc người xem và góc người làm phim tài liệu; lỗi SC-8; đoạn kết giả ở SC-9; ba tầng Surface, Context, Insight; trích ở `Docs/Evidence/SRC-234.txt` | Owner gửi (đánh giá của một mô hình AI khác; chấm điểm là nhận định) | 2026-11-07 |
+| SRC-235 | Owner trong chat: *"dueyetj hết, nhưng cái tui quan trọng là quy trình hơn, mình chưa nhìn theo Góc nhìn khán giả đúng ko? … hình như đây là điểm mù thiếu triết lý của khâu discover"*; nhấn mạnh ba tầng giá trị và câu *"Don't just show people what an object is. Show them something they didn't notice before."* làm tiêu chuẩn biên tập | The owner | 2026-11-07 |
 | SRC-74 | Podcastor, "How to Start a True Crime YouTube Channel" — https://podcastor.ai/blog/how-to-start-a-true-crime-youtube-channel | Hướng dẫn của công ty bán công cụ (Assumption) | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-74.txt); nguồn an toàn hơn và cảnh báo AP, Reuters |
 
 ## 8. Case studies (Hồ sơ tình huống thực chiến)
@@ -461,4 +465,5 @@ Nhật ký các tình huống phân tích đánh đổi chiến lược, quản 
 | [CS-005](Case-Studies/CS-005_discover-without-charter-trace.md) | Discover chấm tiêu chí nhưng không truy vết về charter; kết quả nằm lẫn trong thư mục kế hoạch | Truy vết yêu cầu, quản lý tài liệu | Đã sửa quy trình | 2026-11-04 |
 | [CS-006](Case-Studies/CS-006_lessons-not-turned-into-requirements.md) | Bài học của các gate trước không thành yêu cầu cho việc sau; task De-risk dùng tiêu chí rập khuôn | Truy vết yêu cầu, quản lý chất lượng | Đã sửa quy trình | 2026-11-04 |
 | [CS-007](Case-Studies/CS-007_visual-rule-checked-only-by-eye.md) | Quy tắc về hình chỉ kiểm bằng mắt; sau một thay đổi chung chỉ kiểm lại vài cảnh |
+| [CS-008](Case-Studies/CS-008_reviewed-version-differs-from-sent-version.md) | Bản owner nhận khác bản đã kiểm; người kiểm chỉ nhìn dữ kiện, không nhìn người xem |
 

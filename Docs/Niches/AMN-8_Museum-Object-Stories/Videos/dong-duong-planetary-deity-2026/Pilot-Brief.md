@@ -18,6 +18,7 @@
 | | |
 | :--- | :--- |
 | Khán giả và lời hứa | Người xem tiếng Anh thích hiện vật và lịch sử, có nhóm gốc Việt (DS-9). Lời hứa: năm 1935, chính bảo tàng giữ một bức tượng Việt Nam gọi nó bằng một tên khác với bây giờ, và điều đó dạy ta cách đọc điều bảo tàng viết |
+| Insight | Điều một bảo tàng viết về hiện vật là cách đọc của một người, ở một năm: nhãn năm 1935 cho ta biết về năm 1935 (ghi sau khi đăng, D-035) |
 | Định dạng | Dọc, 61 đến 180 giây, một file cho TikTok, YouTube Shorts, Facebook Reels ([Validation-Strategy §3](../../../../Project-Management/Initiation-phase/Discover/Frameworks/Validation-Strategy.md)) |
 | Không làm | Nhạc (S-2 §6), tiêu đề cuối cùng (S-2 §8 là nháp) |
 | Xong khi | Mọi PB có trạng thái; kịch bản tự kiểm theo PB; kiểm tra độc lập; owner duyệt |
@@ -48,6 +49,23 @@ Trạng thái: Met, Partly, Not yet, Waiting.
 | PB-19 | Chữ và mặt tượng nằm trong vùng an toàn của giao diện từng nền tảng; phụ đề đọc được | KPI-1, KPI-2, C5 e, C5 f | S-2 §5; owner xem trước trong ứng dụng | Not yet: kiểm ở S-3 |
 | PB-20 | Khâu dựng thuê ngoài theo một gói giao việc bằng văn bản; người dựng chỉ dùng tài nguyên trong gói; nghiệm thu đủ 10 mục trước khi trả tiền | R-19, C1, C7, AC3 (D-021) | [Editor-Brief](Editor-Brief.md) §8 | Không dùng ở video 01: trợ lý dựng bản cuối (D-028); giữ cho khi dùng người dựng |
 | PB-21 | Không giống hàng làm theo khuôn: video có lập luận riêng của kênh (không chỉ đọc lại bản ghi bảo tàng), và các video trong loạt không lặp cùng một cấu trúc cảnh, cùng câu mở hay cùng chữ tiêu đề | R-14, R-17, C5 b (SRC-189: "Image slideshows, templated storylines … with minimal or no narrative, commentary, or educational value") | Kiểm độc lập S-2 và so với các video trước của loạt | Partly: video 01 có lập luận 1935 so với nay (trợ lý tự đánh giá; kiểm độc lập lần 7 không chấm mục này); phần "không lặp khuôn" chỉ kiểm được từ video 02 |
+
+## 1b. Trải nghiệm người xem (truy vết sau khi đăng)
+Nguyên tắc AX có từ 2026-11-07 (D-035), sau khi video này đã đăng; bảng ghi video đã cho người xem điều gì để đọc biểu đồ giữ người xem cho đúng chỗ. Giây đo từ phụ đề VA-24.
+
+| AX | Ở đâu trong video này | PB | Đọc sau khi đăng |
+| :--- | :--- | :--- | :--- |
+| AX-1 | SC-1, 0 giây: "Who is he?" trên toàn thân tượng | PB-3 | KPI-1 |
+| AX-2 | Câu hỏi "ông là ai" mở ở SC-1, trả ở SC-3 (17 giây); câu "hành tinh nào" mở lại ở SC-9 (106 giây) | PB-3 | Biểu đồ quanh 17 giây và 92 giây (bài học SC-8 ở cuối) |
+| AX-3 | Đổi không gian hình: màn chia đôi (SC-2) → cận dao (SC-3) → bệ (SC-4) → ảnh 1918 và bản đồ (SC-5, 46 giây) → đường Paris, Cleveland (SC-6) → câu trích (SC-7) → tấm nhãn (SC-8) | PB-6 | Biểu đồ theo cảnh (Results §3a) |
+| AX-4 | Không có khoảnh khắc kinh ngạc riêng; gần nhất là "more than a thousand years" ở SC-5 | — (không có PB; video làm trước AX) | KPI-4 |
+| AX-5 | Phần lớn là kể ngôi thứ ba; "you" chỉ ở bài học SC-8 | — (văn phong trước D-034) | KPI-2 |
+| AX-6 | Đồng Dương trên bản đồ; ảnh 1918 không đặt dưới câu nói về hiện nay | PB-6 | — |
+| AX-7 | SC-8: "who wrote it, and when?" | PB-5 | KPI-3 |
+| AX-8 | Mô tả có nguồn và "Narration: AI voice"; chưa có dòng ảnh thật và thẻ hiện vật (có từ D-033) | PB-11 | Bình luận |
+| AX-9 | Không có câu hỏi mời bình luận | — | Bình luận |
+| AX-10 | "Champa", "Cham" giải thích bằng "central Vietnam" | PB-17 | — |
+| AX-11 | Insight ở SC-7 và SC-8; SC-5 (di tích) là Context không nối rõ về Insight; kết ở SC-9 là câu hỏi Surface ("hành tinh nào") | — (làm trước AX) | Biểu đồ ở SC-5 (46–67 giây) |
 
 ## 2. Coverage of known items
 | Item | Covered by |

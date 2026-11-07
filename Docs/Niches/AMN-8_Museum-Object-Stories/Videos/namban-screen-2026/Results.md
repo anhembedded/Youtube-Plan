@@ -29,3 +29,22 @@ Chỉ ghi số đo thật; ước tính ghi rõ là ước tính. Không đăng 
 
 ## 3. Số liệu sau e.g. 7 ngày (KPI-1 đến KPI-4)
 TODO → De-risk phase: sau khi đăng.
+
+## 3a. Giữ người xem theo từng cảnh (đọc cùng ngày với §3)
+Biểu đồ giữ người xem (YouTube Studio, Analytics, video này, "Audience retention") đọc tại ranh giới từng cảnh, để biết cảnh nào làm người xem rời đi (AX-2, AX-3). Owner gửi ảnh chụp biểu đồ; trợ lý ghi.
+
+| Cảnh (giây) | % còn xem ở đầu cảnh | % còn xem ở cuối cảnh | Ghi chú |
+| :--- | :--- | :--- | :--- |
+| SC-1 câu mở | | | |
+| SC-2 họ đây | | | |
+| SC-3 chữ "man di" | | | |
+| SC-4 người đứng xem, độ lớn | | | |
+| SC-9 bản lề | | | |
+| SC-5 thành mốt | | | |
+| SC-6 hết thời, Dejima | | | |
+| SC-7 hành trình | | | |
+| SC-8 bản sao | | | |
+Giây từng cảnh lấy từ phụ đề của file giọng khi có.
+
+## 4. Biến gây nhiễu
+TODO → De-risk phase: như video 01 (Results §4 của video 01); thêm: văn phong mới (D-034), độ dài khoảng 150 giây so với 111 giây, tiêu đề khác dạng. Video 02 không đủ để kết luận về văn phong; văn phong thử ở loạt thử (Plan).

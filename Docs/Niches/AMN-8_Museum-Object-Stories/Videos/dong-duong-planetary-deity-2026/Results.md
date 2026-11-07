@@ -64,6 +64,21 @@ Owner nghe năm giọng và chọn Nichalia Schwartz (2026-11-05, D-025); điể
 | TikTok | | | | |
 | Facebook Reels | | | | |
 
+## 3a. Giữ người xem theo từng cảnh (đọc cùng ngày với §3)
+Biểu đồ giữ người xem (YouTube Studio, Analytics, video này, "Audience retention") đọc tại ranh giới từng cảnh, để biết cảnh nào làm người xem rời đi (AX-2, AX-3). Owner gửi ảnh chụp biểu đồ; trợ lý ghi.
+
+| Cảnh (giây) | % còn xem ở đầu cảnh | % còn xem ở cuối cảnh | Ghi chú |
+| :--- | :--- | :--- | :--- |
+| SC-1 câu mở (0–10) | | | |
+| SC-2 (10–17) | | | |
+| SC-3 con dao (17–32) | | | |
+| SC-4 bệ (32–46) | | | |
+| SC-5 Đồng Dương (46–67) | | | |
+| SC-6 nguồn gốc (67–74) | | | |
+| SC-7 câu trích (74–92) | | | |
+| SC-8 bài học (92–106) | | | |
+| SC-9 kết (106–111) | | | |
+
 ## 4. Biến gây nhiễu (Validation-Strategy §3)
 | Biến | Giá trị |
 | :--- | :--- |

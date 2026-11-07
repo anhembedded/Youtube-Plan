@@ -16,6 +16,7 @@ description: The format of a video brief (Docs/Niches/<niche>/Videos/<topic>-<ye
 | | |
 | :--- | :--- |
 | Audience and promise | {who watches; what they get in one sentence} |
+| Insight | {one sentence: what the viewer will notice that they did not before; Surface and Context scenes serve it, the ending returns to it} |
 | Format | {length, orientation, platforms: Validation-Strategy §3} |
 | Not done | {what this brief leaves to later steps} |
 | Done when | {every PB has a status; the artifact checked; owner approves} |
@@ -25,6 +26,12 @@ description: The format of a video brief (Docs/Niches/<niche>/Videos/<topic>-<ye
 | ID | Requirement | Answers | Check | Status |
 | :--- | :--- | :--- | :--- | :--- |
 | PB-1 | {…} | {R-n, C5 b} | {…} | {Not yet} |
+
+## 1b. Audience experience
+<!-- One row per audience-experience principle AX-n of the niche (its Research/Discover.md, section "Trải nghiệm người xem"; the guard checks every one is here). Say where in THIS video the viewer gets it (scene, second), the PB that holds it, and how it is read after posting (per-scene retention, KPI). A principle that does not apply says why. -->
+| AX | Where in this video | PB | Read after posting |
+| :--- | :--- | :--- | :--- |
+| AX-1 | {SC-1, 0–2 s: …} | {PB-n} | {KPI-1} |
 
 ## 2. Coverage of known items
 <!-- Every open R and DS of the niche (Approach §7 rows marked with the niche, the niche Discover §6, §8a) and every C5 item (Clarify §5.1): the PB that covers it, or "does not apply" with the reason. Nothing left out silently. -->

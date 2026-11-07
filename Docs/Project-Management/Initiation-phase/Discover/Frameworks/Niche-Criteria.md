@@ -77,7 +77,7 @@ Discover của mọi ngách phủ đủ mười mảng: mỗi mảng có câu tr
 | ID | Mảng | Câu hỏi khi làm sâu (mức mỏng chỉ hỏi "có loại ngách không") | Dùng khung | Nuôi tiêu chí |
 | :--- | :--- | :--- | :--- | :--- |
 | DA-1 | Định vị và góc | Ngách hẹp đến đâu; các góc có thể (SL) và góc nào còn chỗ | Danh mục giải pháp (SL) | CR-31, CR-33, CR-42 |
-| DA-2 | Tâm lý khán giả | Cơ chế nào giữ người xem (PSY), có nhờn sau vài video không, động cơ của người xem (MV) | [System-Thinking §2.2, §3.4](System-Thinking.md); [Demand-Criteria](Demand-Criteria.md) | CR-30, CR-43, lớp 3 |
+| DA-2 | Tâm lý khán giả | Cơ chế nào giữ người xem (PSY), có nhờn sau vài video không, động cơ của người xem (MV). **Đầu ra:** các nguyên tắc trải nghiệm người xem AX-n (người xem phải dừng lại, ở lại, phát hiện, kinh ngạc, tin, áp dụng, chia sẻ vì điều gì), mỗi AX có bằng chứng và cách đo; mọi brief video của ngách kế thừa chúng | [System-Thinking §2.2, §3.4](System-Thinking.md); [Demand-Criteria](Demand-Criteria.md) | CR-30, CR-43, lớp 3 |
 | DA-3 | Xã hội và văn hóa | Nhóm khán giả nào thấy mình trong nội dung (bản sắc, cộng đồng); tranh luận xã hội, chủ đề nhạy cảm gắn với ngách | [Demand-Criteria](Demand-Criteria.md) (ND) | CR-30, CR-36, CR-33 |
 | DA-4 | Hành vi trên nền tảng | Người xem lướt, xem hết, theo dõi ra sao với loại nội dung này; tín hiệu đề xuất của từng nền tảng | [Growth-Signals](../Research/Growth-Signals.md); [Chiến lược kiểm chứng §4](Validation-Strategy.md) | CR-43, CR-39 |
 | DA-5 | Thị trường | Quy mô và chân dung khán giả; xu hướng; giá trị với nhà quảng cáo; cách kiếm tiền và độ trễ dòng tiền | [Nền tảng và kiếm tiền](../Research/Platforms-and-Monetization-2026-11.md) | CR-32, CR-38 |
