@@ -177,6 +177,7 @@ Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nh�
 | D-036 | AMN-8: Định vị "A new way of seeing" và Lưỡi dao biên tập ("Insight before information volume") tại Gate 3; 0 tệp quản trị mới, tỉa kịch bản video 02 — [chi tiết](Decisions/D-036_editorial-razor-and-positioning-c.md) | O1, O2, O4, O5, AC3, AC5, AC6, C3, R-14, R-17, KPI-2, KPI-7, AX-11, D-035 | Accepted | 2026-11-07 |
 | D-037 | AMN-8: owner duyệt kịch bản video thử 02 bản 0.10 — [chi tiết](Decisions/D-037_pilot02-script-approved.md) | EPIC-006J, PB-13, KPI-7, C7 | Accepted | 2026-11-07 |
 | D-038 | AMN-8: bỏ lệnh chờ 7 ngày giữa các video; đăng khoảng 3 video một tuần; thay phần chờ của D-032 — [chi tiết](Decisions/D-038_post-without-waiting-three-per-week.md) | D-032, KPI-1 đến KPI-7, O5, AC6, C3, CR-44 | Accepted | 2026-11-07 |
+| D-039 | AMN-8: tiếng động tự tạo bằng công cụ dựng của kênh (gió khi zoom, chuông khi rọi sáng, sóng ở cảnh tàu); chưa dùng nhạc nền — [chi tiết](Decisions/D-039_sound-effects-synthesised.md) | PB-28, AX-3, AX-6, KPI-2, D-012 | Accepted | 2026-11-07 |
 | D-020 | Dùng ảnh di tích Đồng Dương trong sách Parmentier 1918 (miền công cộng) cho video thử của AMN-8 — [chi tiết](Decisions/D-020_use-public-domain-parmentier-1918-photos.md) | Gate 3, C1, C7 | Accepted (dòng ghi nguồn đổi theo D-027) | 2026-11-04 |
 
 ## 5. Open-question register
@@ -472,6 +473,7 @@ Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. R
 | SRC-244 | Owner trong chat, kèm ảnh chụp SC-6 bản v3 (thẻ "FROM 1639: PORTUGUESE BARRED" trên nền mờ): *"sao chổ này trống thế, có quên thông tin gì k nhỉ"*; rồi *"hiệu hứng thêm ko ta? thêm soud efect kom, tui muốn thử thêm, vì thấy đơn điệu"* | The owner | 2026-11-07 |
 | SRC-245 | YouTube Help, "Use music and sound effects from the Audio Library" — https://support.google.com/youtube/answer/3376882 : nhạc và tiếng động của Audio Library "copyright-safe", không bị Content ID nhận, dùng được trong video kiếm tiền (YPP); bản Creative Commons phải ghi công trong mô tả; trang không nói gì về dùng ngoài YouTube (TikTok, Reels); lưu ở `Docs/Evidence/SRC-245.txt` | Trang chính thức YouTube | 2026-11-07 |
 | SRC-246 | Owner trong chat, trả lời đề xuất hiệu ứng và âm thanh cho video 02 (rọi sáng chi tiết; nhạc nền rất nhỏ và tiếng động từ Thư viện âm thanh YouTube nếu điều khoản cho phép; ghi khác biệt với video 01 vào Results): *"OK theo đề xuất của banh"* | The owner | 2026-11-07 |
+| SRC-247 | Owner trong chat, kèm ảnh chụp giây 3 của bản v5 (đã zoom vào đoàn người): *"duyet. với fix chổ này, chưa gì đã zoom vào nhóm người đó rồi. sau đó cho sonet review, xong rùi đưa tui bản cuối nhé"*; trả lời bốn phương án âm thanh của D-039 | The owner | 2026-11-07 |
 | SRC-74 | Podcastor, "How to Start a True Crime YouTube Channel" — https://podcastor.ai/blog/how-to-start-a-true-crime-youtube-channel | Hướng dẫn của công ty bán công cụ (Assumption) | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-74.txt); nguồn an toàn hơn và cảnh báo AP, Reuters |
 
 ## 8. Case studies (Hồ sơ tình huống thực chiến)

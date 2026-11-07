@@ -35,7 +35,6 @@ TOP = PRINT.crop((0, 0, IW, 1520))     # upper screen (procession, watchers)
 CREDIT_REAL = 'Real museum photograph · The Cleveland Museum of Art'
 
 # camera boxes (print pixels)
-CROWD_A = (900, 930, 1300)
 HATS = (870, 960, 760); HATS_LOW = (870, 1106, 760)   # heads high in the lower half, clear of the subtitles
 PRIESTS_BOX = (2490, 720, 760)
 SHIP_LOW, SHIP_MAST = (900, 2350, 1500), (900, 1900, 1500)
@@ -53,18 +52,16 @@ def whole(t): return R.rgba(R.move(SCREEN, [(0, WIDE), (12, wide(12))], t))
 def go(keys, t): return R.rgba(R.move(SCREEN, keys, t))
 
 def sc1(vo, d):
-    z0, z1 = 1.5, 3.8   # hold the whole pair, then zoom in to the procession
-    K = [(0, WIDE), (z0, WIDE), (z1, CROWD_A)]   # one straight zoom, then still
-    def f(t):
-        fr = go(K, t)
-        R.put(fr, R.text("FIND THE 'SOUTHERN BARBARIANS'", 'title', cy=140), R.fade(t, 0.2, z0 + 0.3))
-        R.put(fr, R.text("FIND THE 'SOUTHERN BARBARIANS'", 'title', cy=R.TITLE_LOW_CY), R.fade(t, z1 - 0.3, d + 1))   # close in, the procession heads fill the upper band
+    def f(t):   # the whole pair, still, for the whole question: the viewer searches; the answer (zoom) comes in SC-2 (owner, v5)
+        fr = R.rgba(R.move(SCREEN, [(0, WIDE)], t))
+        R.put(fr, R.text("FIND THE 'SOUTHERN BARBARIANS'", 'title', cy=140), R.fade(t, 0.2, d + 1))
         R.put(fr, R.text(CREDIT_REAL, 'credit'), R.fade(t, 0.0, 3.0)); return fr
     return f
 def sc2(vo, d):
     m = R.marks(vo, d); tp = R.at(vo, d, 'priests in black'); tw = R.at(vo, d, 'Wide brims')
-    K1 = [(0, CROWD_A), (1.6, HATS)]                          # pushes on from where SC-1 ends
+    K1 = [(0, WIDE), (0.2, WIDE), (2.0, HATS)]               # "Here they are": the zoom is the answer to SC-1
     K2 = [(0, WIDE), (0.5, WIDE), (2.3, PRIESTS_BOX)]       # the priests are across the street: cut to the whole pair, zoom in
+    R.sound('whoosh', 0.1, 2.0); R.sound('chime', tw); R.sound('whoosh', tp + 0.4, 2.0); R.sound('chime', tp + 2.3)
     def f(t):
         fr = go(K1, t) if t < tp else go(K2, t - tp)
         R.spot(fr, SPOT_HATS, R.fade(t, tw, tp, 0.4)); R.spot(fr, SPOT_PRIESTS, R.fade(t, tp + 2.3, d - 0.6, 0.4))
@@ -72,6 +69,7 @@ def sc2(vo, d):
     return f
 def sc3(vo, d):
     K = [(0, WIDE), (0.6, WIDE), (2.8, SHIP_LOW), (4.0, SHIP_LOW), (d, SHIP_MAST)]   # cut to the whole pair, zoom to the ship, tilt up the mast
+    R.sound('whoosh', 0.5, 2.4); R.sound('sea', 1.5, d - 1.5)
     def f(t):
         fr = go(K, t)
         R.put(fr, R.text("NANBAN: 'SOUTHERN BARBARIANS'", 'title'), R.fade(t, R.at(vo, d, 'The Japanese word'), d + 1)); return fr
@@ -98,6 +96,7 @@ def sc10(vo, d):
     return f
 def sc4(vo, d):
     tw, tb = R.at(vo, d, 'Japanese faces'), R.at(vo, d, 'people on balconies'); END = (1800, 300, 1150)   # wide enough that the window faces stay above the subtitles all the way up
+    R.sound('whoosh', 0.7, tw - 0.6); R.sound('chime', tw + 0.2)
     K = [(0, WIDE), (0.8, WIDE), (tw, WIN_A), (tb - 1.0, WIN_B), (tb + 1.4, END)]   # from the whole pair (after the drawing of SC-10); window to balcony is one straight move
     def f(t): return R.spot(go(K, t), SPOT_WINDOWS, R.fade(t, tw + 0.2, tb - 0.4, 0.4))   # no title: the faces are the picture
     return f
@@ -118,7 +117,8 @@ def sc5(vo, d):
     return f
 def sc6(vo, d):
     t41 = R.at(vo, d, 'From 1641'); c = R.Clip(os.path.join(VID, 'clips', 'VA-04_map-dejima.mp4'))
-    tb = R.at(vo, d, 'were barred'); K = [(0, WIDE), (0.3, WIDE), (2.6, SHIP_LOW)]   # in to the Portuguese ship of SC-3: the visitors who are shut out
+    tb = R.at(vo, d, 'were barred'); K = [(0, WIDE), (0.3, WIDE), (2.6, SHIP_LOW)]
+    R.sound('whoosh', 0.2, 2.5); R.sound('sea', 0.8, t41 - 0.8, db=-3)   # in to the Portuguese ship of SC-3: the visitors who are shut out
     def f(t):
         if t < t41:
             fr = R.move(SCREEN, K, t); g = R.ease((t - tb) / 1.2)   # the colour drains as the ban is read (owner v3: a blurred backdrop left the frame empty for 6 s)
@@ -159,6 +159,7 @@ def card_layer():
 def sc11(vo, d):
     CL = card_layer(); t_card = d - 3.0; tw = R.at(vo, d, 'look for the people watching'); tf = R.at(vo, d, 'Those faces in the windows')
     K = [(0, WIDE), (0.6, WIDE), (tw + 1.4, WIN_CLOSE)]   # in to the watchers; the card cuts back to the whole pair
+    R.sound('whoosh', 0.5, tw + 1.0); R.sound('chime', tf)
     def f(t):
         fr = go(K, t) if t < t_card else whole(t - t_card)
         R.spot(fr, SPOT_WINDOWS, R.fade(t, tf, t_card, 0.4))

@@ -89,6 +89,47 @@ def spot(fr, box, a, dim=0.6, pad=24, soft=36):
     shade = Image.new('RGBA', (W, H), (0, 0, 0, 0)); shade.putalpha(ImageChops.invert(m).point(lambda v: int(v * dim * a)))
     fr.alpha_composite(shade); return fr
 
+# Sound effects (owner, video 02 v4: "đơn điệu"; option 1 = synthesised here, no third-party audio, SRC-247).
+# A segment factory calls sound(kind, t, ...) with scene seconds; run() collects them in play order for the final mix.
+# Levels are dB relative to the loudness of the voice, so effects stay under the narration whatever the voice level.
+SFX, _OFFSET = [], [0.0]
+SFX_DB = {'whoosh': -17, 'chime': -15, 'sea': -27}
+def sound(kind, t, dur=None, db=0.0):
+    """Schedule a synthesised effect: 'whoosh' (a camera zoom), 'chime' (a spotlight), 'sea' (a bed of waves for dur s)."""
+    SFX.append((kind, _OFFSET[0] + t, dur, db))
+
+def _synth(kind, dur, sr, rng):
+    import numpy as np
+    if kind == 'whoosh':
+        n = int(sr * (dur or 1.6)); x = rng.standard_normal(n); u = np.linspace(0, 1, n)
+        fc = 250 + 2200 * np.sin(np.pi * u) ** 2                      # cutoff sweeps up and back down
+        a = 1 - np.exp(-2 * np.pi * fc / sr); y = np.empty(n); z = 0.0
+        for i in range(n): z += a[i] * (x[i] - z); y[i] = z
+        return y * np.sin(np.pi * u) ** 2
+    if kind == 'chime':
+        n = int(sr * (dur or 2.2)); t = np.arange(n) / sr
+        y = sum(g * np.sin(2 * np.pi * 523.25 * m * t) * np.exp(-t / (0.9 / m)) for m, g in ((1, 1.0), (2.0, 0.3), (3.01, 0.12)))
+        return y * np.minimum(1, t / 0.012)
+    if kind == 'sea':
+        n = int(sr * dur); w = np.cumsum(rng.standard_normal(n)); w -= np.convolve(w, np.ones(sr // 4) / (sr // 4), 'same')   # brown noise, drift removed
+        t = np.arange(n) / sr; env = 0.6 + 0.4 * np.sin(2 * np.pi * 0.11 * t) ** 2
+        fade = np.minimum(1, np.minimum(t, dur - t) / 1.0); return w * env * fade
+    raise ValueError(kind)
+
+def mix_sfx(voice_wav, out_wav, sr=48000):
+    """voice + scheduled effects -> out_wav (mono). Returns the number of effects mixed."""
+    import numpy as np, wave
+    with wave.open(voice_wav) as f: v = np.frombuffer(f.readframes(f.getnframes()), np.int16).astype(float) / 32768
+    n = max([len(v)] + [int((t0 + (d or 2.2) + 0.1) * sr) for k, t0, d, _ in SFX]); out = np.zeros(n); out[:len(v)] = v
+    voiced = v[np.abs(v) > 0.02]; ref = np.sqrt(np.mean(voiced ** 2)) if len(voiced) else 0.1   # RMS of the speech, not the pauses
+    rng = np.random.default_rng(7)
+    for k, t0, d, db in SFX:
+        y = _synth(k, d, sr, rng); y = y / (np.sqrt(np.mean(y ** 2)) + 1e-9) * ref * 10 ** ((SFX_DB[k] + db) / 20)
+        i = int(t0 * sr); out[i:i + len(y)] += y[:n - i]
+    out = np.clip(out, -0.99, 0.99)
+    with wave.open(out_wav, 'w') as f: f.setnchannels(1); f.setsampwidth(2); f.setframerate(sr); f.writeframes((out * 32767).astype(np.int16).tobytes())
+    return len(SFX)
+
 def mark(box, what='drawn shape'):
     """Check a shape drawn directly with ImageDraw (not through put()) against the protected boxes."""
     for r in _PROT:
@@ -398,6 +439,14 @@ def run(video_dir, segments, out_dir, argv):
     if 'final' in opt:
         if 'voice' not in opt: sys.exit('final=<name> needs voice=<file>')
         dst = os.path.join(out_dir, opt['final'])
+        SFX.clear(); off = 0.0
+        for sc in order:   # collect the effects of every scene in play order (a partial render still mixes them all)
+            _OFFSET[0] = off; segments[sc][1](vo[sc], segments[sc][0]); off += segments[sc][0]
+        _OFFSET[0] = 0.0
+        if SFX:
+            vw, mw = os.path.join(out_dir, 'voice.wav'), os.path.join(out_dir, 'voice+sfx.wav')
+            subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', opt['voice'], '-ac', '1', '-ar', '48000', '-c:a', 'pcm_s16le', vw], check=True)
+            print('sound effects mixed:', mix_sfx(vw, mw)); opt['voice'] = mw
         first = f'loudnorm=I={LOUD_I}:TP={LOUD_TP}:LRA={LOUD_LRA}'
         err = subprocess.run(['ffmpeg', '-hide_banner', '-i', opt['voice'], '-af', first + ':print_format=json', '-f', 'null', '-'], capture_output=True, text=True).stderr
         import json as _j; m = _j.loads(err[err.rindex('{'):err.rindex('}') + 1])   # pass 1: measure
