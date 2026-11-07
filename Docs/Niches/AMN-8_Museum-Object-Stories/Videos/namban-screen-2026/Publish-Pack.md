@@ -6,12 +6,12 @@
 | Kịch bản gốc | [`S2_facts-and-script.md`](S2_facts-and-script.md) (bản 0.10, duyệt tại [D-037](../../../../Decisions/D-037_pilot02-script-approved.md)) |
 | Quy chuẩn áp dụng | [`Channel/Platform-Settings.md`](../../Channel/Platform-Settings.md) (`CH-5`), [`Channel/Editorial-and-Trust.md`](../../Channel/Editorial-and-Trust.md) (`CH-9`, `CH-10`) |
 | Trạng thái đăng | **Chưa đăng** — đăng ngay khi owner nghiệm thu bản dựng; nhịp khoảng 3 video một tuần, cùng khung giờ với video 01 ([D-038](../../../../Decisions/D-038_post-without-waiting-three-per-week.md), thay phần chờ của D-032) |
-| Bước tiếp theo | Owner nghiệm thu [`final/amn8-02-namban-screen-v2.mp4`](final/amn8-02-namban-screen-v2.mp4) trên điện thoại; khi đến lịch đăng chỉ cần mở file này để copy-paste |
+| Bước tiếp theo | Owner nghiệm thu [`final/amn8-02-namban-screen-v3.mp4`](final/amn8-02-namban-screen-v3.mp4) trên điện thoại; khi đến lịch đăng chỉ cần mở file này để copy-paste |
 
 ## At a glance — File cần lấy để tải lên & Truy vết Góc nhìn Người xem (`AX` & `SRC`)
 | Hạng mục | Giá trị / Đường dẫn file | Căn cứ & Góc nhìn người xem (`AX-n`, `SRC-n`) |
 | :--- | :--- | :--- |
-| **File video cuối (`.mp4`)** | [`final/amn8-02-namban-screen-v2.mp4`](final/amn8-02-namban-screen-v2.mp4) | 1080×1920, 30 fps, H.264, BT.709, 120,7 giây (gồm 3 giây thẻ hiện vật cuối), −14,6 LUFS, 45 MB, không C2PA (`grep -c -a c2pa` = 0, `D-033`) |
+| **File video cuối (`.mp4`)** | [`final/amn8-02-namban-screen-v3.mp4`](final/amn8-02-namban-screen-v3.mp4) | 1080×1920, 30 fps, H.264, BT.709, 120,7 giây (gồm 3 giây thẻ hiện vật cuối), −14,6 LUFS, 45 MB, không C2PA (`grep -c -a c2pa` = 0, `D-033`) |
 | **File phụ đề (`.srt`)** | [`clips/VA-09_subtitles.srt`](clips/VA-09_subtitles.srt) | 54 dòng phụ đề, 27 câu; giúp người xem tắt tiếng hoặc gặp tên riêng Nhật Bản (`Namban`, `Dejima`, `Nagasaki`, `Tsuzuri`) vẫn hiểu 100% (`AX-10`, `SRC-206`) |
 | **Ảnh bìa 9:16** | Chọn khung hình giây đầu có chữ `"FIND THE 'SOUTHERN BARBARIANS'"` và dòng `"Real museum photograph · The Cleveland Museum of Art"` | Đánh thẳng vào trò tìm người ở giây 0–2 (`AX-1`, `SRC-204`) và tín hiệu ảnh bảo tàng thật ngay từ đầu (`AX-8`, `D-033`) |
 | **Kiểm cơ học `AX` trên điện thoại** | Đạt 4/4 (`check_docs.py`) | 1. **Title (`AX-1`, `AX-7`, `SRC-204`):** Có đủ 2 phương án rõ cơ chế (`AX-7` lật góc nhìn 55 ký tự; `AX-1` tò mò 54 ký tự).<br>2. **Caption TikTok/Reels (`AX-1`, `AX-8`, `D-029`):** Dòng 1 dài **78 ký tự** (≤ 90 ký tự), hiển thị trọn ý trước nút `...more` để người xem không phải bấm bung hộp chữ che mất bình phong và phụ đề `y = 1460`.<br>3. **Pinned Comment (`AX-9`, `AX-8`, `D-033`):** Tách 2 đoạn bằng dòng trống (Đoạn 1 hỏi người xem nhìn thấy ai trước `AX-9`; Đoạn 2 ghi nguồn & lời mời báo lỗi `AX-8`).<br>4. **Tags YouTube (`SRC-204`):** Điền các biến thể chính tả/phiên âm dễ gõ nhầm (`Nanban` vs `Namban`, `byobu`, `Dejima` vs `Deshima`). |

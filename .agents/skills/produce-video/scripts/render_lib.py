@@ -36,26 +36,33 @@ def rgba(im): return im.convert('RGBA')
 _PROT, VIOLATIONS, _CTX = [], [], {}
 def _frame_start(sc, t): _PROT.clear(); _CTX.update(sc=sc, t=t)
 
-def protect(img, cx, cy, ch, w=W, h=H, ox=0, oy=0):
-    """Register the protected boxes of img for the current frame, as cam() would show them.
-    Call it inside the frame function for any picture made once outside it (e.g. a blurred background)."""
+def rect_of(img, cx, cy, ch, w=W, h=H):
+    """The crop (left, top, width) in pixels of img that a camera box (focal x, focal y, crop height) shows.
+    A box smaller than the image stays inside it; a larger one (a wide view) keeps the whole image in frame."""
     k = getattr(img, 'box_scale', 1.0); cx, cy, ch = cx * k, cy * k, ch * k
     IW, IH = img.size; cw = ch * w / h
-    # a box smaller than the image stays inside it; a larger one (a wide view) keeps the whole image in frame;
-    # both meet at the image size, so a zoom from the wide view into a detail never jumps
     left = min(max(cx - cw / 2, min(0, IW - cw)), max(0, IW - cw))
     top = cy - ch * (FOCUS_Y / H if h == H else 0.5)
     top = min(max(top, min(0, IH - ch)), max(0, IH - ch))
-    s = h / ch
+    return left, top, cw
+
+def _register(img, left, top, cw, w=W, h=H, ox=0, oy=0):
+    k = getattr(img, 'box_scale', 1.0); s = w / cw
+    if (w, h, ox, oy) == (W, H, 0, 0): _CTX['view'] = (left / img.size[0], top / img.size[0], cw / img.size[0])   # full-frame view, for orient()
     for x0, y0, x1, y1 in getattr(img, 'protect', []):
         r = (ox + (x0 * k - left) * s, oy + (y0 * k - top) * s, ox + (x1 * k - left) * s, oy + (y1 * k - top) * s)
         r = (max(r[0], ox), max(r[1], oy), min(r[2], ox + w), min(r[3], oy + h))
         if r[0] < r[2] and r[1] < r[3]: _PROT.append(r)
-    return left, top, cw
+
+def protect(img, cx, cy, ch, w=W, h=H, ox=0, oy=0):
+    """Register the protected boxes of img for the current frame, as cam() would show them.
+    Call it inside the frame function for any picture made once outside it (e.g. a blurred background)."""
+    left, top, cw = rect_of(img, cx, cy, ch, w, h); _register(img, left, top, cw, w, h, ox, oy); return left, top, cw
 
 # Orientation (owner, video 02 v1): the viewer must always know which part of the object a close-up shows.
-# A close-up is reached by a continuous camera move from a view that shows where it is (wide(), via()),
-# never by a cut: a cut to a close-up, from another view or from a graphic, is recorded here.
+# A close-up is reached by a zoom in from the whole object (wide(), move()); to see the whole again, cut to it
+# (a cut to a wide view is allowed; zooming back out is not: too much zooming makes viewers dizzy, v2 review).
+# A cut to a close-up, from another view or from a graphic, is recorded here.
 WIDE_MIN = 0.9          # a view at least this share of the image width counts as the whole object
 STEP_MAX = 0.06         # per frame: zoom (log of the width ratio) and centre shift (share of the view width)
 ORIENT, _PREV = [], [None]
@@ -74,6 +81,20 @@ def mark(box, what='drawn shape'):
         if box[0] < r[2] and box[2] > r[0] and box[1] < r[3] and box[3] > r[1]:
             VIOLATIONS.append((_CTX.get('sc'), round(_CTX.get('t', 0), 2), tuple(int(v) for v in box), tuple(int(v) for v in r))); return
 
+_PAD = {}
+def _show(img, left, top, cw, w, h):
+    """Scale the crop to w x h at sub-pixel precision. A crop reaching past the image is taken from a copy
+    of the image on a margin of background colour (made once), so a zoom out of the wide view does not shake."""
+    IW, IH = img.size; chh = cw * h / w
+    px, py = max(0, -left, left + cw - IW), max(0, -top, top + chh - IH)
+    if px > 1e-6 or py > 1e-6:
+        key = id(img); pad = _PAD.get(key)
+        if not pad or pad[0] < px or pad[1] < py:
+            mx, my = int(px // 256 + 1) * 256, int(py // 256 + 1) * 256
+            big = Image.new('RGB', (IW + 2 * mx, IH + 2 * my), BG); big.paste(img, (mx, my)); pad = _PAD[key] = (mx, my, big)
+        img, left, top = pad[2], left + pad[0], top + pad[1]
+    return img.resize((w, h), Image.LANCZOS, box=(left, top, left + cw, top + chh))
+
 def cam(img, cx, cy, ch, w=W, h=H, ox=0, oy=0):
     """Crop a box of height ch around the focal point (cx, cy) in source pixels, scaled to w x h.
     The focal point lands at FOCUS_Y of a full-height frame (D-029), not at its centre, so the
@@ -81,16 +102,25 @@ def cam(img, cx, cy, ch, w=W, h=H, ox=0, oy=0):
     (see wide()) shows the whole image on the background colour.
     An image loaded at a higher resolution than the one the boxes were measured on carries
     box_scale (e.g. 1.47 for a full-size TIFF of a print JPEG); boxes are scaled by it."""
-    left, top, cw = protect(img, cx, cy, ch, w, h, ox, oy)
-    IW, IH = img.size; chh = cw * h / w
-    if (w, h, ox, oy) == (W, H, 0, 0): _CTX['view'] = (left / IW, top / IW, cw / IW)   # full-frame view, for orient()
-    if left >= 0 and top >= 0 and left + cw <= IW + 1e-6 and top + chh <= IH + 1e-6:
-        return img.resize((w, h), Image.LANCZOS, box=(left, top, min(left + cw, IW), min(top + chh, IH)))
-    s = w / cw; out = Image.new('RGB', (w, h), BG)
-    x0, y0, x1, y1 = max(left, 0), max(top, 0), min(left + cw, IW), min(top + chh, IH)
-    dx, dy = round((x0 - left) * s), round((y0 - top) * s)
-    dw, dh = min(w - dx, round((x1 - left) * s) - dx), min(h - dy, round((y1 - top) * s) - dy)
-    out.paste(img.resize((dw, dh), Image.LANCZOS, box=(x0, y0, x1, y1)), (dx, dy)); return out
+    left, top, cw = protect(img, cx, cy, ch, w, h, ox, oy); return _show(img, left, top, cw, w, h)
+
+def move(img, keys, t, w=W, h=H, ox=0, oy=0):
+    """Camera move through keys [(time, box), ...], eased in and out between keys, as a picture.
+    Between two boxes of different size the crop scales about the one fixed point that maps the first
+    crop onto the second, at a steady rate: every point of the picture travels in a straight line, with
+    no drift and no kink where a crop meets the edge of the image (owner, video 02 v2). Same size: a pan."""
+    R_ = [(tk, rect_of(img, *b, w, h)) for tk, b in keys]
+    if t <= R_[0][0]: l, tp, cw = R_[0][1]
+    elif t >= R_[-1][0]: l, tp, cw = R_[-1][1]
+    else:
+        for (t0, a), (t1, b) in zip(R_, R_[1:]):
+            if t <= t1: break
+        u = ease((t - t0) / (t1 - t0)) if t1 > t0 else 1; r = b[2] / a[2]
+        if abs(r - 1) < 1e-4: l, tp, cw = lerp(a[0], b[0], u), lerp(a[1], b[1], u), a[2]
+        else:
+            fx, fy = (b[0] - r * a[0]) / (1 - r), (b[1] - r * a[1]) / (1 - r); q = r ** u
+            l, tp, cw = fx + (a[0] - fx) * q, fy + (a[1] - fy) * q, a[2] * q
+    _register(img, l, tp, cw, w, h, ox, oy); return _show(img, l, tp, cw, w, h)
 
 def wide(img, push=0.0):
     """Camera box of the whole image fitted to the frame width (in box pixels), pushed in by `push` (0.04 = 4 %)."""
@@ -106,12 +136,6 @@ def path(keys, t):
             u = ease((t - t0) / (t1 - t0)) if t1 > t0 else 1
             return (lerp(a[0], b[0], u), lerp(a[1], b[1], u), a[2] * (b[2] / a[2]) ** u)
     return keys[-1][1]
-
-def via(a, b, margin=1.1):
-    """A wider box that shows both a and b: the camera pulls back to it between two details,
-    so the viewer sees where the second one is before the camera goes in (no blind pan, no cut)."""
-    ha = max(a[2], b[2]); span_x = abs(a[0] - b[0]) + ha * W / H; span_y = abs(a[1] - b[1]) + ha
-    return ((a[0] + b[0]) / 2, (a[1] + b[1]) / 2, margin * max(span_y, span_x * H / W))   # may exceed the image: then cam() shows all of it
 
 def _wrap(text, font, maxw, d):
     out, cur = [], ''
@@ -329,7 +353,7 @@ def run(video_dir, segments, out_dir, argv):
             for sc, t in ORIENT:
                 if runs and runs[-1][0] == sc and t - runs[-1][2] < 2.5 / FPS: runs[-1][2] = t
                 else: runs.append([sc, t, t])
-            for sc, t0, t1 in runs: print(f'CUT TO A CLOSE-UP (the viewer loses where it is): SC-{sc} at {t0:.2f}-{t1:.2f} s; zoom in from wide() or move via()'); ok = False
+            for sc, t0, t1 in runs: print(f'CUT TO A CLOSE-UP (the viewer loses where it is): SC-{sc} at {t0:.2f}-{t1:.2f} s; zoom in from wide() with move(), or cut to wide() first'); ok = False
         return ok
     if argv and argv[0] == 'check':   # every frame, no encoding: fails on text over a protected region or a cut to a close-up
         pick = [int(a) for a in argv[1:]]

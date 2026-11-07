@@ -55,7 +55,7 @@ Trạng thái: Met, Partly, Not yet, Waiting.
 | PB-24 | Điều lời kể hứa thì hình cho thấy (bản sao ở Nagasaki, Dejima, độ lớn) | AX-6 | Kiểm biên tập trên bản dựng | Partly: VA-08 thẻ đối xứng, VA-04 bản đồ Dejima, VA-07 hình người; chờ dựng |
 | PB-25 | Tiêu đề nêu ý chính của video (người Nhật đứng xem), không chỉ tên vật và năm | AX-1, AX-7, KPI-1 | Đọc tiêu đề | Met trên giấy: "A 400-Year-Old Painting of Japan Watching Europe Arrive" |
 | PB-26 | Mỗi cảnh ghi tầng (S, C, I); chi tiết phụ không phục vụ Insight thì cắt bỏ (D-036); câu kết quay về Insight | AX-11, AX-7, KPI-2 | Kiểm người xem đọc từng cảnh | Met trên giấy: bản 0.9 ghi tầng từng cảnh, cắt nhánh từ nguyên Hán cổ ở SC-3 và câu nối gượng ở SC-7, kết ở SC-11 quay về những khuôn mặt bên cửa sổ |
-| PB-27 | Cận cảnh nào cũng đến bằng chuyển động liền từ một khung cho thấy nó nằm ở đâu: zoom từ cả cặp bình phong vào (SC-1, SC-4, SC-7, SC-11), lùi ra khung thấy cả hai chi tiết rồi vào (SC-2 mũ → thầy tu, SC-3 hiên → tàu, SC-4 cửa sổ → ban công); hai nửa màn chia đôi zoom vào từ khung rộng hơn (SC-8, SC-9) | AX-12, KPI-2 (SRC-242) | `check` của bản dựng (báo mọi cú cắt vào cận cảnh); ảnh tờ liên hoàn | Partly: bản v1 có 7 chỗ cắt (owner xem, SRC-242); bản v2 dựng lại, `check` sạch |
+| PB-27 | Cận cảnh nào cũng đến bằng một lần zoom thẳng từ cả cặp bình phong (SC-1, SC-3, SC-4, SC-7, SC-11, thầy tu ở SC-2); sang chi tiết xa thì cắt về cả cặp rồi zoom vào, không zoom lùi ra; đi tiếp từ chi tiết sang chỗ kề bên bằng một đường thẳng (SC-2 đám đông → mũ, SC-4 cửa sổ → ban công); hai nửa màn chia đôi zoom nhẹ vào (SC-8, SC-9) | AX-12, KPI-2 (SRC-242, SRC-243) | `check` của bản dựng (báo mọi cú cắt vào cận cảnh); ảnh tờ liên hoàn | Partly: v1 có 7 chỗ cắt (SRC-242); v2 zoom ra vào nhiều, quỹ đạo lệch (SRC-243); v3 dựng lại, `check` sạch, quỹ đạo đo lệch 0 px; chờ owner xem |
 
 ## 1b. Trải nghiệm người xem
 Mỗi nguyên tắc AX của ngách ([Discover AMN-8 §4.7a](../../Research/Discover.md)): người xem nhận được ở đâu trong video này. Giây theo S-2 bản 0.6, ước tính; chỉnh theo file giọng.
@@ -73,7 +73,7 @@ Mỗi nguyên tắc AX của ngách ([Discover AMN-8 §4.7a](../../Research/Disc
 | AX-9 | Bình luận ghim: "What caught your eye first…" | PB-10 | Bình luận trên 1.000 lượt xem |
 | AX-10 | "Nanban" và "Dejima" được giải thích ngay trong câu; kiểm người xem | PB-17 | Kiểm của người xem |
 | AX-11 | Tầng từng cảnh ghi ở S-2 §2 (S, C, I); mỗi cảnh C có câu nối về Insight; kết ở SC-11 quay về người đứng xem | PB-26 | Biểu đồ giữ người xem ở các cảnh C (SC-5 đến SC-8) |
-| AX-12 | Mở bằng cả cặp bình phong rồi zoom vào đoàn người; mỗi lần đổi chi tiết, máy lùi ra khung thấy cả hai rồi vào; sau hình vẽ (SC-10), bản đồ (SC-6) và màn chia đôi (SC-8) quay lại cả cặp rồi mới vào | PB-27 | Biểu đồ giữ người xem quanh các chỗ chuyển khung (Results §3a) |
+| AX-12 | Mở bằng cả cặp bình phong rồi zoom thẳng vào đoàn người; sang chi tiết xa (thầy tu, con tàu) thì cắt về cả cặp rồi zoom vào; sau hình vẽ (SC-10), bản đồ (SC-6) và màn chia đôi (SC-8) cũng bắt đầu từ cả cặp | PB-27 | Biểu đồ giữ người xem quanh các chỗ chuyển khung (Results §3a) |
 
 ## 2. Coverage of known items
 | Item | Covered by |
