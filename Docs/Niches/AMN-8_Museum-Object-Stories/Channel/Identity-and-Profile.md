@@ -36,7 +36,7 @@
 | :--- | :--- | :--- |
 | **Ảnh đại diện (Profile Picture / Avatar)** | [`../Research/Channel-Art/avatar-B-bear-wide.jpg`](../Research/Channel-Art/avatar-B-bear-wide.jpg) (800×800 px) | Dùng chung cho cả YouTube, TikTok và Facebook Page; bản khung rộng đảm bảo tai và chân gấu không bị lẹm khi cắt tròn ở cỡ 98 px và 40 px |
 | **Ảnh bìa YouTube (Banner Image)** | [`../Research/Channel-Art/banner-2560x1440.jpg`](../Research/Channel-Art/banner-2560x1440.jpg) (2560×1440 px, `< 6 MB`) | Chữ `"OBJECTS OF ASIA"` và `"One object. Its story."` cùng hình tượng gấu nằm trọn trong vùng an toàn 1235×338 px (`SRC-159`) |
-| **Dấu kênh trên video (Video Watermark 150×150 px)** | **Để trống (Không tải lên)** | Theo YouTube (`SRC-159`), watermark chỉ hiện trên video ngang (landscape), không hiện trên Shorts và không bấm được trên điện thoại; giữ khung hình sạch theo `PB-10`. Xét lại khi làm video dài ngang (`TODO → Plan phase`) |
+| **Dấu kênh trên video (Video Watermark 150×150 px)** | [`../Research/Channel-Art/watermark-150x150.png`](../Research/Channel-Art/watermark-150x150.png) (150×150 px, PNG trong suốt viền vàng) | Tải lên tại `YouTube Studio > Customization > Branding`; chọn hiển thị *Entire video* (Toàn bộ video). Nút này hiển thị góc phải dưới khi xem trên máy tính, người xem có thể bấm Subscribe trực tiếp |
 
 ---
 
