@@ -3,7 +3,7 @@
 | Field | Value |
 | :--- | :--- |
 | Version | 0.1 (2026-11-07) |
-| Status | Đề xuất, chờ owner chọn |
+| Status | Owner chọn OPT-A ([D-034](../../../Decisions/D-034_channel-tone-warm-conversational.md)) |
 | Hỏi bởi | Owner: văn phong hiện tại là gì, nên chọn gì, đã Discover chưa; chọn theo mục tiêu, không theo thói quen của ngách (SRC-227) |
 | Áp cho | Video thử 02 ([EPIC-006J](../../../../Tasks/epics/EPIC-006_derisk-museum-object-stories/incomplete/EPIC-006J_pilot-02-timed.md)); cách thử văn phong trong loạt thử: Plan |
 | Next step | Owner chọn phương án; trợ lý ghi decision record, sửa kịch bản video 02 nếu cần |

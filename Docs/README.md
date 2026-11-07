@@ -63,9 +63,9 @@ Trang theo dõi cho owner (tự sinh từ các sổ): [Docs/Status.md](Status.md
 | [Quy trình làm một video của AMN-8](Niches/AMN-8_Museum-Object-Stories/Workflow/Video-Workflow.md) | 3 De-risk (AMN-8), D-026 | Owner duyệt (2026-11-06) |
 | [Gói giao việc dựng video thử 01 AMN-8](Niches/AMN-8_Museum-Object-Stories/Videos/dong-duong-planetary-deity-2026/Editor-Brief.md) | 3 De-risk (AMN-8, EPIC-006D) | Chưa gửi: chờ file giọng |
 | [Brief video thử 02 AMN-8 (bình phong namban)](Niches/AMN-8_Museum-Object-Stories/Videos/namban-screen-2026/Pilot-Brief.md) | 3 De-risk (AMN-8, EPIC-006J) | 0.1: trạng thái PB theo S-2 0.3 |
-| [S-2 AMN-8: dữ kiện và kịch bản video thử 02](Niches/AMN-8_Museum-Object-Stories/Videos/namban-screen-2026/S2_facts-and-script.md) | 3 De-risk (AMN-8, EPIC-006J) | 0.3: kiểm độc lập lần 2 đạt; chờ owner duyệt |
+| [S-2 AMN-8: dữ kiện và kịch bản video thử 02](Niches/AMN-8_Museum-Object-Stories/Videos/namban-screen-2026/S2_facts-and-script.md) | 3 De-risk (AMN-8, EPIC-006J) | 0.5: văn phong D-034; kiểm độc lập lần 3 đạt; chờ owner duyệt |
 | [Dấu hiệu tin cậy AMN-8](Niches/AMN-8_Museum-Object-Stories/Research/Trust-Signals.md) | 3 De-risk (AMN-8, EPIC-006J) | 0.1: owner duyệt cả 5 và C2PA A (D-033) |
-| [Văn phong của kênh AMN-8](Niches/AMN-8_Museum-Object-Stories/Research/Tone-Discover.md) | 3 De-risk (AMN-8, EPIC-006J) | 0.1 Đề xuất, chờ owner chọn |
+| [Văn phong của kênh AMN-8](Niches/AMN-8_Museum-Object-Stories/Research/Tone-Discover.md) | 3 De-risk (AMN-8, EPIC-006J) | 0.1: owner chọn OPT-A (D-034) |
 | [Kết quả video thử 02 AMN-8 (bình phong namban)](Niches/AMN-8_Museum-Object-Stories/Videos/namban-screen-2026/Results.md) | 3 De-risk (AMN-8, EPIC-006J) | Draft: bảng giờ làm, chưa có số đo |
 | [AMN-5 Vietnamese Legends for Sleep](Niches/AMN-5_Vietnamese-Legends-for-Sleep/Niche.md) | 2 Discover | 0.1 Ứng viên 1 |
 | [AMN-6 Asia Through Old Travelogues](Niches/AMN-6_Asia-Through-Old-Travelogues/Niche.md) | 2 Discover | 0.1 Ứng viên 2, chờ |
@@ -113,6 +113,7 @@ Trang theo dõi cho owner (tự sinh từ các sổ): [Docs/Status.md](Status.md
 | 2026-11-04 | Dùng ảnh di tích Đồng Dương trong sách Parmentier 1918 ([D-020](Decisions/D-020_use-public-domain-parmentier-1918-photos.md)) | The owner | *"ok. cập nhận lại Kịch bản: lời và hình nhé"* (chat, 2026-11-04) |
 | 2026-11-04 | Thuê người dựng 100.000 đồng cho video tới 3 phút ([D-021](Decisions/D-021_outsource-video-editing.md)); khoản chi do owner quyết | The owner | *"phần edit tui quyết định thuê người làm tui, 3 phút 100k vnd"* (chat, 2026-11-04) |
 | 2026-11-06 | Nghiệm thu bản cuối v5 của video thử 01 AMN-8 (Editor-Brief §8) | The owner | *"1. ok"* (chat, 2026-11-06), trả lời "xem v5 và nghiệm thu theo 15 mục" |
+| 2026-11-07 | Văn phong kể chuyện trò chuyện ấm áp ([D-034](Decisions/D-034_channel-tone-warm-conversational.md)) | The owner | *"A"* (chat, 2026-11-07) |
 | 2026-11-07 | Năm dấu hiệu tin cậy và C2PA phương án A ([D-033](Decisions/D-033_trust-signals-and-c2pa.md)) | The owner | *"duyệt Mình đề xuất làm cả 5,, dyệt A."* (chat, 2026-11-07) |
 | 2026-11-07 | Hiện vật video thử 02: số 11 của S-1, bình phong Nhật Cleveland 1960.193 ([EPIC-006J](../Tasks/epics/EPIC-006_derisk-museum-object-stories/incomplete/EPIC-006J_pilot-02-timed.md)) | The owner | *"OK chọn số 11"* (chat, 2026-11-07) |
 | 2026-11-07 | Làm video thử 02 trong De-risk, ghi giờ, đăng sau khi đọc số liệu video 01 ([D-032](Decisions/D-032_amn8-second-pilot-timed.md)) | The owner | *"Làm A"* (chat, 2026-11-07) |
@@ -163,6 +164,7 @@ Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nh�
 | D-031 | Nhãn AI phương án A (mô tả ghi "Narration: AI voice" cả ba nền tảng; chỉ Facebook bật nhãn AI); giữ Facebook Reels cho video thử 01 — [chi tiết](Decisions/D-031_ai-label-and-reels-pilot.md) | Q-017, D-018, KPI-6, A8 | Accepted | 2026-11-07 |
 | D-032 | AMN-8: làm video thử 02 trong De-risk, ghi giờ từng khâu, đăng sau khi đọc số liệu video 01 — [chi tiết](Decisions/D-032_amn8-second-pilot-timed.md) | KPI-7, C3, AC3, EPIC-006 | Accepted | 2026-11-07 |
 | D-033 | AMN-8: năm dấu hiệu tin cậy (thẻ hiện vật, dòng ảnh thật, khối minh bạch trong mô tả, bình luận ghim, trang giới thiệu); C2PA của file giọng xử lý như video 01 — [chi tiết](Decisions/D-033_trust-signals-and-c2pa.md) | D-031, PB-7, PB-11, R-6, O1 | Accepted | 2026-11-07 |
+| D-034 | AMN-8: văn phong kể chuyện trò chuyện ấm áp từ video 02 — [chi tiết](Decisions/D-034_channel-tone-warm-conversational.md) | O3, G3, O4, O5, PB-21, R-17 | Accepted | 2026-11-07 |
 | D-020 | Dùng ảnh di tích Đồng Dương trong sách Parmentier 1918 (miền công cộng) cho video thử của AMN-8 — [chi tiết](Decisions/D-020_use-public-domain-parmentier-1918-photos.md) | Gate 3, C1, C7 | Accepted (dòng ghi nguồn đổi theo D-027) | 2026-11-04 |
 
 ## 5. Open-question register
@@ -442,6 +444,7 @@ Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. R
 | SRC-228 | YouTube Help, "YouTube channel monetization policies" — https://support.google.com/youtube/answer/1311392 : "inauthentic content" (đổi tên ngày 15/7/2025): không kiếm tiền khi nội dung "feels interchangeable from video to video", làm theo khuôn; được khi mỗi video có "a distinct storyline, focus, or concept"; lưu ở `Docs/Evidence/SRC-228.txt` | Trang chính thức YouTube | 2026-11-07 |
 | SRC-229 | Berger, J. & Milkman, K. (2012), "What Makes Online Content Viral?", *Journal of Marketing Research* — https://faculty.wharton.upenn.edu/wp-content/uploads/2011/11/Virality.pdf : cảm xúc mạnh (awe, anger, anxiety) làm bài được chia sẻ nhiều hơn, cảm xúc yếu (sadness) ít hơn; lưu ở `Docs/Evidence/SRC-229.txt` | Bài báo khoa học có bình duyệt | 2026-11-07 |
 | SRC-230 | Ginns, P., Martin, A. J., Marsh, H. W. (2013), "Designing instructional text in a conversational style: a meta-analysis", *Educational Psychology Review* — tóm tắt: https://researchers.westernsydney.edu.au/en/publications/designing-instructional-text-in-a-conversational-style-a-meta-ana/ : ghi nhớ d = 0,30, áp dụng d = 0,54; không có hiệu quả ở bài dài hơn 35 phút; lưu ở `Docs/Evidence/SRC-230.txt` | Phân tích gộp có bình duyệt (đọc tóm tắt) | 2026-11-07 |
+| SRC-231 | Owner trong chat: *"A"*, chọn OPT-A của [Văn phong của kênh](Niches/AMN-8_Museum-Object-Stories/Research/Tone-Discover.md) | The owner | 2026-11-07 |
 | SRC-74 | Podcastor, "How to Start a True Crime YouTube Channel" — https://podcastor.ai/blog/how-to-start-a-true-crime-youtube-channel | Hướng dẫn của công ty bán công cụ (Assumption) | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-74.txt); nguồn an toàn hơn và cảnh báo AP, Reuters |
 
 ## 8. Case studies (Hồ sơ tình huống thực chiến)

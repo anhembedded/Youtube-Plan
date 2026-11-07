@@ -2,7 +2,7 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 1.7 (2026-11-07): bước 0 ghi giờ; năm dấu hiệu tin cậy (D-033) · 1.6 (2026-11-06): brief có truy vết mục tiêu (owner đồng ý, SRC-201) · 1.5 (2026-11-06): máy kiểm chữ đè mặt tượng trên mọi khung (CS-007) · 1.4 (2026-11-06): phụ đề thấp hơn, điểm tập trung cao hơn (D-029) · 1.3 (2026-11-06): sửa theo đánh giá độc lập công cụ dựng (âm lượng hai lượt, hệ màu BT.709, PB-21 chống làm theo khuôn) · 1.2 (2026-11-06): trợ lý dựng bản cuối, trợ lý làm phụ đề từ file giọng, lưu video trong repo (D-028) · 1.1 (2026-11-06): sửa theo kiểm độc lập lần 6 · 1.0 (2026-11-06) |
+| Version | 1.8 (2026-11-07): văn phong (D-034) · 1.7 (2026-11-07): bước 0 ghi giờ; năm dấu hiệu tin cậy (D-033) · 1.6 (2026-11-06): brief có truy vết mục tiêu (owner đồng ý, SRC-201) · 1.5 (2026-11-06): máy kiểm chữ đè mặt tượng trên mọi khung (CS-007) · 1.4 (2026-11-06): phụ đề thấp hơn, điểm tập trung cao hơn (D-029) · 1.3 (2026-11-06): sửa theo đánh giá độc lập công cụ dựng (âm lượng hai lượt, hệ màu BT.709, PB-21 chống làm theo khuôn) · 1.2 (2026-11-06): trợ lý dựng bản cuối, trợ lý làm phụ đề từ file giọng, lưu video trong repo (D-028) · 1.1 (2026-11-06): sửa theo kiểm độc lập lần 6 · 1.0 (2026-11-06) |
 | Status | **Owner duyệt** ([D-026](../../../Decisions/D-026_amn8-video-workflow.md)): mọi video sau của ngách làm theo quy trình này |
 | Làm từ | Video thử 01 ([dong-duong-planetary-deity-2026](../Videos/dong-duong-planetary-deity-2026/Pilot-Brief.md)) |
 | Next step | Video 02 bắt đầu từ bước 1; số giờ thật của từng bước ghi ở `Results.md` của video 01 (KPI-7), rồi chép vào bảng §3 |
@@ -32,6 +32,9 @@
 
 ## 2. Kiểu dựng của kênh
 Font, cỡ, màu, vị trí chữ, hiệu ứng và khung cận nằm ở một chỗ: §4a của gói giao việc (mẫu chung `.agents/templates/editor-brief.md`; bản của video 01: [Editor-Brief §4a](../Videos/dong-duong-planetary-deity-2026/Editor-Brief.md#4a-kiểu-chữ-màu-và-hiệu-ứng)). Công cụ dựng mẫu dùng cùng các số đó. Đổi kiểu dựng là quyết định của owner, áp cho cả loạt thử để kiểu dựng không thành biến (Validation-Strategy §3).
+
+## 2b. Văn phong (D-034)
+Kể chuyện trò chuyện ấm áp: nói với người xem, câu ngắn; mở bằng một khoảng trống tò mò, kiểu câu mở đổi giữa các video; có một điều đáng kinh ngạc và một câu áp dụng được; chỉ đùa nhẹ về chính hiện vật, không về văn hóa hay tôn giáo; câu đùa không bao giờ làm sai dữ kiện ([Văn phong của kênh](../Research/Tone-Discover.md)).
 
 ## 2a. Dấu hiệu tin cậy (mọi video từ video 02, D-033)
 - 2 đến 3 giây đầu, góc trên bên phải: "Real museum photograph · [bảo tàng]".
