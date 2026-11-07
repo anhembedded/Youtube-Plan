@@ -33,8 +33,8 @@ def rgba(im): return im.convert('RGBA')
 # Protected regions (D-029 follow-up): faces of sacred figures and other areas no text may cover.
 # A video file sets img.protect = [(x0, y0, x1, y1), ...] in the source pixels the camera boxes use;
 # cam() maps them into the current frame and put() records any layer that overlaps one.
-_PROT, VIOLATIONS, _CTX, _CHECK = [], [], {}, [False]
-def _frame_start(sc, t): _PROT.clear(); _CTX.update(sc=sc, t=t)
+_PROT, VIOLATIONS, TEXT_OVERFLOW, _CTX, _CHECK = [], [], [], {}, [False]
+def _frame_start(sc, t): _PROT.clear(); _CTX.clear(); _CTX.update(sc=sc, t=t)
 
 def rect_of(img, cx, cy, ch, w=W, h=H):
     """The crop (left, top, width) in pixels of img that a camera box (focal x, focal y, crop height) shows.
@@ -46,11 +46,21 @@ def rect_of(img, cx, cy, ch, w=W, h=H):
     top = min(max(top, min(0, IH - ch)), max(0, IH - ch))
     return left, top, cw
 
+def _plane_of(img, top, cw, w=W, h=H):
+    planes = getattr(img, 'planes', None)
+    if not planes or cw / img.size[0] >= 0.30: return None
+    k = getattr(img, 'box_scale', 1.0); ch = cw * h / w
+    cy_box = (top + ch * (FOCUS_Y / h if h == H else 0.5)) / k
+    for idx, (py0, py1) in enumerate(planes):
+        if py0 <= cy_box <= py1: return idx
+    return -1   # focal point sits in the seam between panels
+
 def _register(img, left, top, cw, w=W, h=H, ox=0, oy=0):
     k = getattr(img, 'box_scale', 1.0); s = w / cw
     if (w, h, ox, oy) == (W, H, 0, 0):
         _CTX['rect'] = (k, left, top, cw)                                              # for spot(), every picture
-        if getattr(img, 'orient_from_wide', False): _CTX['view'] = (left / img.size[0], top / img.size[0], cw / img.size[0])   # for orient() on wide/panoramic paintings
+        if getattr(img, 'orient_from_wide', False):
+            _CTX['view'] = (left / img.size[0], top / img.size[0], cw / img.size[0], _plane_of(img, top, cw, w, h))
     for x0, y0, x1, y1 in getattr(img, 'protect', []):
         r = (ox + (x0 * k - left) * s, oy + (y0 * k - top) * s, ox + (x1 * k - left) * s, oy + (y1 * k - top) * s)
         r = (max(r[0], ox), max(r[1], oy), min(r[2], ox + w), min(r[3], oy + h))
@@ -61,22 +71,85 @@ def protect(img, cx, cy, ch, w=W, h=H, ox=0, oy=0):
     Call it inside the frame function for any picture made once outside it (e.g. a blurred background)."""
     left, top, cw = rect_of(img, cx, cy, ch, w, h); _register(img, left, top, cw, w, h, ox, oy); return left, top, cw
 
-# Orientation (AX-12):
+# Orientation & Transition Model (AX-12):
 # - Channel-wide rule: every zoom/pan travels in a straight line (move()) without dizzying zoom-outs.
-# - Object-type rule for wide/panoramic paintings with many small details (set img.orient_from_wide = True):
-#   a close-up is reached by a zoom in from the whole object (wide(), move()); to see a distant detail,
-#   cut back to the whole object and zoom in again. Single 3D statues or multi-photo objects leave orient_from_wide False.
-WIDE_MIN = 0.9          # a view at least this share of the image width counts as the whole object
-STEP_MAX = 0.06         # per frame: zoom (log of the width ratio) and centre shift (share of the view width)
+# - Object-type Transition Model for wide/panoramic multi-panel paintings (set img.orient_from_wide = True, optional img.planes):
+#   1. Establishing framing (WIDE >= 0.90, or single-screen establishing view >= EST_MIN = 0.22 on a single valid plane) may be cut to directly.
+#   2. Detail close-ups (< EST_MIN) must be reached via continuous same-plane move() (zoom/pan/tilt) or explicit crossfade().
+#   3. Panning or cutting a close-up across separate physical panels (img.planes) or straddling the seam (plane == -1) is forbidden.
+WIDE_MIN = 0.9          # full pair / full object width
+EST_MIN = 0.22          # single-screen full-height establishing framing (ch >= 1330 px on 3400 px image)
+STEP_MAX = 0.06         # per frame max zoom step: abs(log(w2 / w1))
+STEP_MAX_PAN = 0.12     # per frame max pan/tilt centre shift (as share of crop width)
 ORIENT, _PREV = [], [None]
 def orient(sc, t):
+    tr = _CTX.pop('transition', None)
     v = _CTX.pop('view', None); p = _PREV[0]; _PREV[0] = v
-    if v is None or v[2] >= WIDE_MIN: return
+    if tr == 'CROSSFADE' or v is None or v[2] >= WIDE_MIN: return
+    if v[3] == -1: ORIENT.append((sc, round(t, 2))); return   # close-up/medium crop straddles seam between panels
+    if v[2] >= EST_MIN:
+        if p is not None and p[3] is not None and v[3] is not None and p[3] != v[3]:
+            import math
+            dz = abs(math.log(v[2] / p[2])); dc = max(abs((v[0] + v[2] / 2) - (p[0] + p[2] / 2)), abs(v[1] - p[1])) / max(p[2], v[2])
+            if dz <= STEP_MAX and dc <= STEP_MAX_PAN: ORIENT.append((sc, round(t, 2)))   # continuous pan across seam is forbidden
+        return
     if p is not None:
+        if p[3] is not None and v[3] is not None and p[3] != v[3]:
+            ORIENT.append((sc, round(t, 2))); return          # cross-plane move/cut into a detail is forbidden
         import math
-        dz = abs(math.log(v[2] / p[2])); dc = max(abs((v[0] + v[2] / 2) - (p[0] + p[2] / 2)), abs(v[1] - p[1])) / p[2]
-        if dz <= STEP_MAX and dc <= STEP_MAX: return
+        dz = abs(math.log(v[2] / p[2])); dc = max(abs((v[0] + v[2] / 2) - (p[0] + p[2] / 2)), abs(v[1] - p[1])) / max(p[2], v[2])
+        if dz <= STEP_MAX and dc <= STEP_MAX_PAN: return
     ORIENT.append((sc, round(t, 2)))
+
+def crossfade(fn_a, fn_b, t, t0, dur=0.45):
+    """Cross-dissolve from frame_fn fn_a(t) to fn_b(t) over [t0, t0 + dur], marking the transition valid for orient()."""
+    if t < t0: return fn_a(t)
+    if t >= t0 + dur: return fn_b(t)
+    u = ease((t - t0) / dur)
+    fa = rgba(fn_a(t)); _CTX.pop('view', None); fb = rgba(fn_b(t))
+    assert fa.size == fb.size, 'crossfade: frames differ in size'
+    _CTX['transition'] = 'CROSSFADE'
+    return fb if _CHECK[0] else Image.blend(fa, fb, u)
+
+def test_orient_rules():
+    """Unit regression suite for the AX-12 Transition Model (8 test cases: TC-1..TC-8)."""
+    dummy = Image.new('RGB', (3400, 3098), BG)
+    dummy.orient_from_wide = True; dummy.planes = [(0, 1520), (1570, 3098)]
+    W_BOX = wide(dummy); U_WIDE = (1400, 720, 1450); L_WIDE = (900, 2350, 1500)
+    HATS_B = (870, 960, 760); PRIESTS_B = (2490, 720, 760); WIN_B = (1330, 700, 620)
+    SHIP_D = (900, 1950, 900); GOLD_B = (1980, 2150, 700)
+    def _run_keys(keys, dur=2.2):
+        ORIENT.clear(); _PREV[0] = None; _CHECK[0] = True
+        for i in range(int(dur * FPS)):
+            _frame_start(99, i / FPS); move(dummy, keys, i / FPS); orient(99, i / FPS)
+        _CHECK[0] = False; return len(ORIENT) == 0
+    def _run_cut(box_a, box_b, use_xfade=False):
+        ORIENT.clear(); _PREV[0] = None; _CHECK[0] = True
+        _frame_start(99, 0.0); move(dummy, [(0, W_BOX), (2.0, box_a)], 0.0); orient(99, 0.0)
+        for i in range(1, 61):
+            t = i / FPS; _frame_start(99, t); move(dummy, [(0, W_BOX), (2.0, box_a)], t); orient(99, t)
+        for i in range(61, 80):
+            t = i / FPS; _frame_start(99, t)
+            if use_xfade:
+                crossfade(lambda tt: rgba(cam(dummy, *box_a)), lambda tt: rgba(cam(dummy, *box_b)), t, 61 / FPS, 0.45)
+            else:
+                cam(dummy, *box_b)
+            orient(99, t)
+        _CHECK[0] = False; return len(ORIENT) == 0
+    cases = [
+        ('TC-1 WIDE -> HATS (zoom)', _run_keys([(0, W_BOX), (2.0, HATS_B)], 2.2), True),
+        ('TC-2 HATS -> PRIESTS (same-plane pan)', _run_keys([(0, W_BOX), (1.8, HATS_B), (4.0, PRIESTS_B)], 4.2), True),
+        ('TC-3 UPPER_WIDE -> WINDOWS (zoom)', _run_keys([(0, U_WIDE), (1.8, WIN_B)], 2.0), True),
+        ('TC-4 HATS -> WINDOWS (same-plane pan)', _run_keys([(0, U_WIDE), (1.5, HATS_B), (3.2, WIN_B)], 3.4), True),
+        ('TC-5 LOWER_WIDE -> SHIP_DETAIL (zoom/tilt)', _run_keys([(0, L_WIDE), (1.8, SHIP_D)], 2.0), True),
+        ('TC-6 HATS -> SHIP_DETAIL (cross-plane pan)', _run_keys([(0, W_BOX), (1.5, HATS_B), (3.5, SHIP_D)], 3.6), False),
+        ('TC-7 HATS -> PRIESTS (unbuffered hard cut, same plane)', _run_cut(HATS_B, PRIESTS_B, use_xfade=False), False),
+        ('TC-8 HATS -> GOLD (explicit crossfade)', _run_cut(HATS_B, GOLD_B, use_xfade=True), True),
+    ]
+    ORIENT.clear(); _PREV[0] = None
+    failed = [name for name, actual, expected in cases if actual != expected]
+    if failed: sys.exit(f'ORIENT REGRESSION SUITE FAILED: {failed}')
+    print(f'orient regression suite: {len(cases)}/{len(cases)} passed')
 
 def spot(fr, box, a, dim=0.6, pad=24, soft=36):
     """Spotlight: darken the frame outside a box of the picture (source pixels, like the camera boxes) while the
@@ -89,12 +162,12 @@ def spot(fr, box, a, dim=0.6, pad=24, soft=36):
     shade = Image.new('RGBA', (W, H), (0, 0, 0, 0)); shade.putalpha(ImageChops.invert(m).point(lambda v: int(v * dim * a)))
     fr.alpha_composite(shade); return fr
 
-# Sound effects (CH-11, Channel/SFX/README.md, D-039):
-# Shared ElevenLabs SFX library stored in Docs/Niches/AMN-8_Museum-Object-Stories/Channel/SFX/ (SFX-01..SFX-05).
-# If an SFX file is present in SFX_DIR, mix_sfx() loads it; otherwise it falls back to _synth().
+# Sound effects (CH-11, Docs/Resources/Audio/SFX/README.md, D-039):
+# Shared ElevenLabs SFX library stored in Docs/Resources/Audio/SFX/ (with fallback to legacy Channel/SFX/).
 # Levels are dB relative to the loudness of the voice, so effects stay under the narration whatever the voice level.
 SFX, _OFFSET = [], [0.0]
-SFX_DIR = os.environ.get('SFX_DIR', os.path.join('Docs', 'Niches', 'AMN-8_Museum-Object-Stories', 'Channel', 'SFX'))
+SFX_DIR = os.environ.get('SFX_DIR', os.path.join('Docs', 'Resources', 'Audio', 'SFX'))
+SFX_DIR_LEGACY = os.path.join('Docs', 'Niches', 'AMN-8_Museum-Object-Stories', 'Channel', 'SFX')
 SFX_FILES = {
     'whoosh': 'SFX-01_whoosh-soft',
     'chime':  'SFX-02_chime-spotlight',
@@ -104,7 +177,7 @@ SFX_FILES = {
 }
 SFX_DB = {'whoosh': -19, 'chime': -20, 'sea': -27, 'tick': -22, 'card': -16}
 def sound(kind, t, dur=None, db=0.0):
-    """Schedule a channel sound effect from Channel/SFX/ (CH-11): 'whoosh' (a camera zoom), 'chime' (a spotlight; put it
+    """Schedule a sound effect from shared Docs/Resources/Audio/SFX/ (CH-11): 'whoosh' (a camera zoom), 'chime' (a spotlight; put it
     in the pause before the phrase), 'tick' (a card or layout change), 'sea' (a bed of waves for dur s), or 'card'."""
     SFX.append((kind, _OFFSET[0] + t, dur, db))
 
@@ -112,8 +185,12 @@ _SFX_WAV_CACHE = {}
 def _load_sfx_file(kind, dur, sr):
     import numpy as np
     stem = SFX_FILES.get(kind)
-    if not stem or not os.path.isdir(SFX_DIR): return None
-    path = next((os.path.join(SFX_DIR, stem + ext) for ext in ('.mp3', '.wav', '.m4a', '.ogg') if os.path.isfile(os.path.join(SFX_DIR, stem + ext))), None)
+    if not stem: return None
+    dirs = [d for d in (SFX_DIR, SFX_DIR_LEGACY) if os.path.isdir(d)]
+    path = None
+    for d in dirs:
+        p = next((os.path.join(d, stem + ext) for ext in ('.mp3', '.wav', '.m4a', '.ogg') if os.path.isfile(os.path.join(d, stem + ext))), None)
+        if p: path = p; break
     if not path: return None
     if path not in _SFX_WAV_CACHE:
         r = subprocess.run(['ffmpeg', '-loglevel', 'error', '-i', path, '-ac', '1', '-ar', str(sr), '-f', 's16le', '-'], capture_output=True, check=True)
@@ -279,20 +356,24 @@ def _line(d, ds, xy, ln, f, fill, stroke):
 
 _cache = {}
 def text(txt, kind, x0=SAFE_L, x1=SAFE_R, cy=TITLE_CY, size=None):
-    """kind: 'title' (Bold 90, down to 72 for one line, max 2 lines), 'sub' (Regular 48), 'credit' (Regular 36, top right), 'note' (Regular 44, centred at cy)."""
+    """kind: 'title' (Bold 90, down to 72 for one line, max 2 lines), 'sub' (Regular 48), 'credit' (Regular 34 auto-shrunk to fit [x0, x1], top right), 'note' (Regular 40, centred at cy)."""
     key = (txt, kind, x0, x1, cy, size)
     if key in _cache: return _cache[key]
     L = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(L)
     SH = Image.new('RGBA', (W, H), (0, 0, 0, 0)); ds = ImageDraw.Draw(SH)
     if kind == 'credit':
-        f = ImageFont.truetype(REG(), size or 36); tw = d.textlength(txt, font=f)
-        ds.text((x1 - tw + 2, 252), txt, font=f, fill=(0, 0, 0, 200), stroke_width=4, stroke_fill=(0, 0, 0, 200))
-        d.text((x1 - tw, 250), txt, font=f, fill=(255, 255, 255, 217))
-        SH = SH.filter(ImageFilter.GaussianBlur(3)); SH.alpha_composite(L); SH.info["bbox"] = _ink(SH); _cache[key] = SH; return SH
+        sz = size or 34
+        while sz > 22 and d.textlength(txt, font=ImageFont.truetype(REG(), sz)) > x1 - x0 - 16: sz -= 2
+        f = ImageFont.truetype(REG(), sz); tw = d.textlength(txt, font=f); y_cr = 195
+        ds.text((x1 - tw + 2, y_cr + 2), txt, font=f, fill=(0, 0, 0, 200), stroke_width=4, stroke_fill=(0, 0, 0, 200))
+        d.text((x1 - tw, y_cr), txt, font=f, fill=(255, 255, 255, 217))
+        SH = SH.filter(ImageFilter.GaussianBlur(3)); SH.alpha_composite(L); SH.info["bbox"] = _ink(SH); SH.info["is_text"] = True; _cache[key] = SH; return SH
     if kind == 'note':   # a short centred line in Regular (e.g. what the picture shows), at cy
-        f = ImageFont.truetype(REG(), size or 44); lines = [txt]; lh = f.size * 1.2; top = cy - lh / 2
+        sz = size or 36
+        while sz > 24 and d.textlength(txt, font=ImageFont.truetype(REG(), sz)) > x1 - x0 - 24: sz -= 2
+        f = ImageFont.truetype(REG(), sz); lines = [txt]; lh = f.size * 1.2; top = cy - lh / 2
         for i, ln in enumerate(lines): _line(d, ds, ((x0 + x1) / 2, top + i * lh), ln, f, WHITE, 2)
-        SH = SH.filter(ImageFilter.GaussianBlur(5)); SH.alpha_composite(L); SH.info["bbox"] = _ink(SH); _cache[key] = SH; return SH
+        SH = SH.filter(ImageFilter.GaussianBlur(5)); SH.alpha_composite(L); SH.info["bbox"] = _ink(SH); SH.info["is_text"] = True; _cache[key] = SH; return SH
     if kind == 'title':
         size = 90
         while size > 72 and d.textlength(txt, font=ImageFont.truetype(BOLD(), size)) > x1 - x0: size -= 6
@@ -308,13 +389,15 @@ def text(txt, kind, x0=SAFE_L, x1=SAFE_R, cy=TITLE_CY, size=None):
         top = SUB_BOTTOM - lh * len(lines)
         if len(lines) > 2: sys.exit(f'subtitle over two lines: {txt!r}')
     for i, ln in enumerate(lines): _line(d, ds, ((x0 + x1) / 2, top + i * lh), ln, f, WHITE, 2)
-    SH = SH.filter(ImageFilter.GaussianBlur(6)); SH.alpha_composite(L); SH.info["bbox"] = _ink(SH); _cache[key] = SH; return SH
+    SH = SH.filter(ImageFilter.GaussianBlur(6)); SH.alpha_composite(L); SH.info["bbox"] = _ink(SH); SH.info["is_text"] = True; _cache[key] = SH; return SH
 
 def _ink(layer): return layer.getchannel('A').point(lambda v: 255 if v > 32 else 0).getbbox()
 def put(fr, layer, a):
     if a <= 0: return
     b = layer.info.get('bbox') if 'bbox' in layer.info else _ink(layer)   # text() layers carry their box; others are measured
     if b and a > 0.05:
+        if layer.info.get('is_text') and (b[0] < SAFE_L - 24 or b[2] > SAFE_R + 24):
+            TEXT_OVERFLOW.append((_CTX.get('sc'), round(_CTX.get('t', 0), 2), b))
         for r in _PROT:
             if b[0] < r[2] and b[2] > r[0] and b[1] < r[3] and b[3] > r[1]:
                 VIOLATIONS.append((_CTX.get('sc'), round(_CTX.get('t', 0), 2), b, tuple(int(v) for v in r))); break
@@ -472,20 +555,25 @@ def run(video_dir, segments, out_dir, argv):
         return f
     order = [sc for sc in vo if sc in segments]   # play order = row order of the scene table
     def report(whole_video):
-        ok = True; seen = {}
-        for sc, t, b, r in VIOLATIONS: seen.setdefault(sc, []).append(t)
+        ok = True; seen = {}; seen_ov = {}
+        for sc, t, b, r in VIOLATIONS:
+            seen.setdefault(sc, []).append(t)
+            if os.environ.get('DBG'): print('  violation', sc, t, b, r)
+        for sc, t, b in TEXT_OVERFLOW: seen_ov.setdefault(sc, []).append((t, b))
         for sc in order:
             if sc in seen: ts = seen[sc]; print(f'TEXT ON A PROTECTED REGION: SC-{sc} at {ts[0]:.2f}-{ts[-1]:.2f} s ({len(ts)} frames)'); ok = False
+            if sc in seen_ov: ts = seen_ov[sc]; print(f'TEXT OUTSIDE SAFE AREA [{SAFE_L}, {SAFE_R}]: SC-{sc} at {ts[0][0]:.2f}-{ts[-1][0]:.2f} s (bbox={ts[0][1]})'); ok = False
         if whole_video:   # a cut is only known when the scene before it was rendered too
             runs = []
             for sc, t in ORIENT:
                 if runs and runs[-1][0] == sc and t - runs[-1][2] < 2.5 / FPS: runs[-1][2] = t
                 else: runs.append([sc, t, t])
-            for sc, t0, t1 in runs: print(f'CUT TO A CLOSE-UP (the viewer loses where it is): SC-{sc} at {t0:.2f}-{t1:.2f} s; zoom in from wide() with move(), or cut to wide() first'); ok = False
+            for sc, t0, t1 in runs: print(f'INVALID CAMERA TRANSITION (AX-12): SC-{sc} at {t0:.2f}-{t1:.2f} s; use continuous same-plane move(), crossfade(), or an establishing frame'); ok = False
         return ok
     jobs = int(opt.get('jobs', os.cpu_count() or 1))
     def _check_seq(scenes):
-        _CHECK[0] = True; VIOLATIONS.clear(); ORIENT.clear(); _PREV[0] = None
+        if len(scenes) == len(order): test_orient_rules()
+        _CHECK[0] = True; VIOLATIONS.clear(); TEXT_OVERFLOW.clear(); ORIENT.clear(); _PREV[0] = None
         for sc in scenes:
             f = frame_fn(sc)
             for i in range(nframes(segments[sc][0])): f(i / FPS)

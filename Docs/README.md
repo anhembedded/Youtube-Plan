@@ -30,6 +30,7 @@ Trang theo dõi cho owner (tự sinh từ các sổ): [Docs/Status.md](Status.md
 | [Vocabulary](VOCABULARY/README.md) | All | Draft |
 | [Discover](Project-Management/Initiation-phase/Discover/Discover.md) | 2 Discover | 1.0 Tài liệu tổng kết: câu hỏi, nơi trả lời, sổ phát hiện DS; chi tiết ở Frameworks/ và Research/ |
 | [Chỉ mục Khung & Nguyên tắc Chính thức cấp Dự án (Discover/Frameworks)](Project-Management/Initiation-phase/Discover/Frameworks/README.md) | 2 Discover | 1.0 Sổ chỉ mục chính thức cấp dự án, nối ngược về `Discover/Research/` |
+| [Thư viện Tiếng động Dùng chung Cấp Dự án (Resources/Audio/SFX)](Resources/Audio/SFX/README.md) | Mọi gate | 1.0 Thư viện sound effects dùng chung cho mọi ngách (SFX-01..SFX-05, D-039) |
 | [Thị trường, thể loại, ngách trong ngách (2026-11-02)](Project-Management/Initiation-phase/Discover/Research/Market-and-Genres-2026-11-02.md) | 2 Discover | 1.0 Chuyển từ Discover §1, §2; lịch sử |
 | [Bẫy thất bại (ba bẫy hệ thống, TR-1 đến TR-5)](Project-Management/Initiation-phase/Discover/Frameworks/Failure-Traps.md) | 2 Discover | 1.0 Chuyển từ Discover §2.4, §4 |
 | [Đối thủ và khởi động](Project-Management/Initiation-phase/Discover/Research/Competitors-and-Cold-Start.md) | 2 Discover | 1.0 Chuyển từ Discover §3 |
