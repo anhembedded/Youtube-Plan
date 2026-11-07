@@ -237,17 +237,21 @@ def _line(d, ds, xy, ln, f, fill, stroke):
             x += s * 1.2
 
 _cache = {}
-def text(txt, kind, x0=SAFE_L, x1=SAFE_R, cy=TITLE_CY):
-    """kind: 'title' (Bold 90, down to 72 for one line, max 2 lines), 'sub' (Regular 54), 'credit' (Regular 30, top right)."""
-    key = (txt, kind, x0, x1, cy)
+def text(txt, kind, x0=SAFE_L, x1=SAFE_R, cy=TITLE_CY, size=None):
+    """kind: 'title' (Bold 90, down to 72 for one line, max 2 lines), 'sub' (Regular 48), 'credit' (Regular 36, top right), 'note' (Regular 44, centred at cy)."""
+    key = (txt, kind, x0, x1, cy, size)
     if key in _cache: return _cache[key]
     L = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(L)
     SH = Image.new('RGBA', (W, H), (0, 0, 0, 0)); ds = ImageDraw.Draw(SH)
     if kind == 'credit':
-        f = ImageFont.truetype(REG(), 36); tw = d.textlength(txt, font=f)
+        f = ImageFont.truetype(REG(), size or 36); tw = d.textlength(txt, font=f)
         ds.text((x1 - tw + 2, 252), txt, font=f, fill=(0, 0, 0, 200), stroke_width=4, stroke_fill=(0, 0, 0, 200))
         d.text((x1 - tw, 250), txt, font=f, fill=(255, 255, 255, 217))
         SH = SH.filter(ImageFilter.GaussianBlur(3)); SH.alpha_composite(L); SH.info["bbox"] = _ink(SH); _cache[key] = SH; return SH
+    if kind == 'note':   # a short centred line in Regular (e.g. what the picture shows), at cy
+        f = ImageFont.truetype(REG(), size or 44); lines = [txt]; lh = f.size * 1.2; top = cy - lh / 2
+        for i, ln in enumerate(lines): _line(d, ds, ((x0 + x1) / 2, top + i * lh), ln, f, WHITE, 2)
+        SH = SH.filter(ImageFilter.GaussianBlur(5)); SH.alpha_composite(L); SH.info["bbox"] = _ink(SH); _cache[key] = SH; return SH
     if kind == 'title':
         size = 90
         while size > 72 and d.textlength(txt, font=ImageFont.truetype(BOLD(), size)) > x1 - x0: size -= 6

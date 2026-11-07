@@ -44,7 +44,7 @@ WIN_CLOSE = (1420, 700, 560)
 SPOT_HATS = (650, 860, 1100, 1160)        # wide brims and puffed-out trousers of the procession
 SPOT_PRIESTS = (2300, 570, 2570, 880)     # black-robed priests on the porch
 SPOT_WINDOWS = (1250, 630, 1720, 770)     # Japanese faces at the two windows
-GOLD = (2960, 330, 640)                   # clouds of applied gold, upper right (SC-8: 'finished it with gold')
+GOLD = (1980, 2150, 700)                   # a field of applied gold with no figures, lower screen (review v7: no priests under 'gold') (SC-8: 'finished it with gold')
 TOP_CY = 400                              # titles over the whole pair: below the platforms' top bar, above the picture
 LEFT_ORIG = (1000, 900, 1500)
 
@@ -56,7 +56,7 @@ def go(keys, t): return R.rgba(R.move(SCREEN, keys, t))
 def sc1(vo, d):
     def f(t):   # the whole pair for the whole question, drifting in 3 %: the viewer searches; the answer (zoom) comes in SC-2 (owner, v5)
         fr = R.rgba(R.move(SCREEN, [(0, WIDE), (d, R.wide(SCREEN, 0.03))], t))
-        R.put(fr, R.text("FIND THE 'SOUTHERN BARBARIANS'", 'title', cy=TOP_CY), R.fade(t, 0.2, d + 1))
+        R.put(fr, R.text("FIND THE 'SOUTHERN BARBARIANS'", 'title', cy=TOP_CY), 1.0)   # on the first frame too (thumbnail)
         R.put(fr, R.text(CREDIT_REAL, 'credit'), R.fade(t, 0.0, 3.0)); return fr
     return f
 def sc2(vo, d):
@@ -108,8 +108,9 @@ def sc9(vo, d):   # the whole pair, then the two sides lit one after the other a
     R.sound('tick', 0.0); R.sound('chime', ta - 0.4); R.sound('chime', tw_ - 0.4)
     def f(t):
         fr = whole(t)
-        R.spot(fr, SPOT_HATS, R.fade(t, ta - 0.2, tw_ - 0.1, 0.35)); R.spot(fr, SPOT_WINDOWS, R.fade(t, tw_ - 0.1, d + 1, 0.35))
-        R.put(fr, R.text('THE ARRIVALS', 'title', cy=TOP_CY), R.fade(t, ta - 0.2, tw_ - 0.1, 0.25))
+        L = dict(dim=0.5, pad=110, soft=70)   # small details in the whole view: a wide, gentle light (review v7)
+        R.spot(fr, SPOT_HATS, R.fade(t, ta - 0.4, tw_ - 0.1, 0.35), **L); R.spot(fr, SPOT_WINDOWS, R.fade(t, tw_ - 0.1, tw_ + 1.8, 0.5), **L)
+        R.put(fr, R.text('THE ARRIVALS', 'title', cy=TOP_CY), R.fade(t, ta - 0.4, tw_ - 0.1, 0.25))
         R.put(fr, R.text('THE WATCHERS', 'title', cy=TOP_CY), R.fade(t, tw_ - 0.1, d + 1, 0.25)); return fr
     return f
 def sc5(vo, d):   # 'dressed in Portuguese style': the style itself, on the Portuguese of the painting, then back to the screens
@@ -120,7 +121,7 @@ def sc5(vo, d):   # 'dressed in Portuguese style': the style itself, on the Port
         if t < ta: fr = go(K, t); R.spot(fr, SPOT_HATS, R.fade(t, ts + 1.7, ta, 0.4))
         else: fr = whole(t - ta)
         R.put(fr, R.text('IT BECAME A FASHION', 'title', cy=TOP_CY), R.fade(t, 0.3, ts + 0.5))
-        R.put(fr, R.text('THE STYLE: WIDE HATS, PUFFED TROUSERS', 'title', cy=R.TITLE_LOW_CY), R.fade(t, ts + 1.7, ta))
+        R.put(fr, R.text('THE STYLE: WIDE HATS, PUFFED TROUSERS', 'title', cy=TOP_CY), R.fade(t, ts + 1.7, ta))
         R.put(fr, R.text('V&A · SHERMAN E. LEE, 1961', 'credit'), R.fade(t, 0.3, d + 1)); return fr
     return f
 def sc6(vo, d):
@@ -151,9 +152,9 @@ def sc8(vo, d):   # three full-frame beats on the original (review v6: the empty
         else: fr = whole(t - tn)
         R.put(fr, R.text('ORIGINAL · CLEVELAND', 'title', cy=TOP_CY), R.fade(t, 0.3, t25))
         R.put(fr, R.text('2025: A HIGH-RESOLUTION COPY', 'title', cy=TOP_CY), R.fade(t, t25, tk))
-        R.put(fr, R.text('FINISHED WITH GOLD IN KYOTO', 'title', cy=TOP_CY), R.fade(t, tk + 2.1, tn))
+        R.put(fr, R.text('GILDED IN KYOTO', 'title', cy=1215), R.fade(t, tk + 0.4, tn))   # low: the zoom carries the upper-screen faces up through the top band
         R.put(fr, R.text('THE COPY → NAGASAKI', 'title', cy=TOP_CY), R.fade(t, tn, d + 1))
-        R.put(fr, R.text('Shown: the original', 'credit'), max(R.fade(t, t25, tk), R.fade(t, tk + 2.4, d + 1))); return fr   # off during the zoom: the priests cross its corner
+        R.put(fr, R.text('Shown: the original', 'note', cy=1095), R.fade(t, 0.0, d + 1)); return fr   # the whole scene: every picture here is the original, never the copy
     return f
 CARD = ['ARRIVAL OF THE "SOUTHERN BARBARIANS"', 'Japan, c. 1600 · The Cleveland Museum of Art, 1960.193', 'Narration: AI voice']   # three lines a phone can read in 4 s (review v6)
 def card_layer():
