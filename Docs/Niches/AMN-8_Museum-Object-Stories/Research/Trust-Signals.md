@@ -33,7 +33,7 @@
 | 3 | Mô tả mở đầu bằng một khối minh bạch: ảnh thật CC0 và số hiệu; kịch bản do kênh viết từ các nguồn; bản đồ và chữ do kênh làm; "Narration: AI voice (synthetic)"; rồi danh sách nguồn đánh số | Khoảng 30 giây mỗi video theo mẫu | Thay dòng "Narration: AI voice" đơn lẻ (D-031) bằng câu đầy đủ hơn |
 | 4 | Bình luận ghim: nguồn và đường báo lỗi ("Spotted an error? Reply here; we correct it and note the change") | Owner đăng, khoảng 1 phút | Cho thấy kênh sửa lỗi công khai |
 | 5 | Trang giới thiệu kênh: "How we make these videos" (ảnh CC0 của bảo tàng, kịch bản tự viết có nguồn, giọng AI, cách sửa lỗi) | Một lần, owner dán, khoảng 30 phút | Giải thích cho người xem và cho người xét Partner Program (nội dung không làm hàng loạt) |
-| 6 | Quyết định về C2PA (§1 dòng 35): xem §3 | — | Owner chọn |
+| 6 | Quyết định về C2PA (§1 dòng 3, 5): xem §3 | — | Owner chọn |
 
 **Không làm:** viết "no AI" hay "100% human"; tự vẽ huy hiệu "Verified" (dễ giống dấu xác minh của nền tảng); dùng logo bảo tàng hay chữ "official", "in partnership with" (§1 dòng 4); mã QR hay link trong video; chụp trang web bảo tàng đưa vào video.
 
@@ -51,7 +51,7 @@
 | :--- | :--- |
 | D-018, D-031 | Chưa đổi; đề xuất 3 và đề xuất 6 cần owner quyết |
 | PB-7, PB-11 | Thêm cách kiểm trong brief video 02 khi owner chọn |
-| R-6 | AI-rule thay đổi: thêm nguy cơ nhãn tự động từ C2PA (§1 dòng 35) |
+| R-6 | AI-rule thay đổi: thêm nguy cơ nhãn tự động từ C2PA (§1 dòng 3, 5) |
 
 ## Sources
 SRC-224, SRC-225, SRC-226 ([Docs/README.md §7](../../../README.md#7-source-register)).
