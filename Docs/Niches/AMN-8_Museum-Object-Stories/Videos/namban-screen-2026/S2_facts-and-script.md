@@ -172,7 +172,7 @@ Map data: Natural Earth.
 ```
 - **Bình luận ghim (owner đăng, D-033):** "What caught your eye first: the Portuguese visitors, or the Japanese people watching them? Sources: museum record 1960.193; Sherman E. Lee (1961); V&A, "Japan's encounter with Europe"; Canon Tsuzuri Project (2025). Spotted an error? Reply here; we correct it and note the change."
 - **Khai báo AI:** theo D-018, D-031 và D-033 (bản cuối dựng lại bằng ffmpeg, không mang C2PA của file giọng; kiểm bằng `grep -c -a c2pa` trên bản cuối, kết quả phải là 0): "Narration: AI voice" trong mô tả cả ba nền tảng; bật nhãn AI trên Facebook; YouTube và TikTok không bật (không có hình AI trông như thật).
-- **Đăng:** chưa đăng trước khi số liệu 7 ngày của video 01 đã ghi (D-032).
+- **Đăng:** ngay khi owner nghiệm thu bản dựng; nhịp khoảng 3 video một tuần, cùng khung giờ (D-038).
 
 ## 9. Tự kiểm theo brief và chính sách
 - **PB-1, PB-21 (không đọc lại tài liệu, không theo khuôn):** câu mở là trò tìm trong tranh; phần giữa lật góc nhìn sang người Nhật đứng xem (lập luận của kênh, dựa trên F-3); nguồn ngoài bản ghi: Lee, V&A, bảo tàng Nagasaki, Canon, Wikipedia. Khác video 01: không màn chia đôi, không cặp "1935 / TODAY"; có cảnh bản lề (SC-9) và lật ngược "người lạ bị giám sát" ở Dejima (SC-6); tiêu đề không theo dạng câu hỏi; câu giới thiệu chuyên gia không dùng dạng "Writing in [năm], [người]". Giống video 01: mở bằng một câu hỏi ngắn (PB-3 đòi), bài học ở cuối (SC-11), cùng giọng, không nhạc. Dài khoảng 125 giây (290 từ, mọi cảnh ≤ 34 từ theo D-036), gần độ dài video 01 (111,2 giây đo).

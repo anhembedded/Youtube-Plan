@@ -18,7 +18,7 @@ Video thử 01 không có số giờ làm (PB-13 Not met). Gate 3 và Plan cần
 - [x] 1. Owner chọn hiện vật trong [S-1](../../../../Docs/Niches/AMN-8_Museum-Object-Stories/Research/S1_object-shortlist.md), khác dạng chuyện với video 01 (R-16). Xong: số 11, bình phong Nhật "Người man di phương Nam đến" (Cleveland 1960.193), owner: *"OK chọn số 11"* (SRC-218).
 - [x] 2. Làm theo [quy trình video](../../../../Docs/Niches/AMN-8_Museum-Object-Stories/Workflow/Video-Workflow.md): brief có PB, kịch bản có SC và VA, kiểm độc lập, owner duyệt kịch bản (C7). Xong: bản 0.10, D-037.
 - [ ] 3. Giờ từng khâu của owner và thời gian máy chạy ghi ở `Results.md` của video 02 (KPI-7, R-18); không ước tính thay số đo.
-- [ ] 4. Chưa đăng tới khi KPI-1 đến KPI-4 của video 01 đã ghi (D-032).
+- [ ] 4. Đăng sau khi owner nghiệm thu bản dựng (D-038, thay phần chờ của D-032).
 
 ## 5. Output
 | File or place | Change |
@@ -28,5 +28,5 @@ Video thử 01 không có số giờ làm (PB-13 Not met). Gate 3 và Plan cần
 ## Resume (optional; while unfinished)
 - **Last verified (2026-11-07):** bản cuối v1 `Docs/Niches/AMN-8_Museum-Object-Stories/Videos/namban-screen-2026/final/amn8-02-namban-screen-v1.mp4` (VA-11): 120,7 giây, −14,6 LUFS, BT.709, 45 MB, không C2PA; lệnh `check` đạt trên 11 cảnh; ảnh tờ đã xem. Đã gửi owner xem.
 - **Unchecked:** tiêu chí 3 (giờ owner xem bản dựng và đăng), 4.
-- **Next action:** owner xem trên điện thoại, góp ý theo danh sách nghiệm thu (Editor-Brief §8 của video 01 dùng làm mẫu); ghi số phút xem và số vòng sửa vào Results §1. Sửa thì dựng lại cảnh đổi (`segments.py <out> N srt=… voice=… final=… tail=3`). Nghiệm thu xong: chờ KPI video 01 (từ 2026-11-14) rồi đăng.
-- **Không được:** đăng video 02 trước khi EPIC-006E ghi xong KPI của video 01 (sớm nhất 2026-11-14).
+- **Next action:** owner xem trên điện thoại, góp ý theo danh sách nghiệm thu (Editor-Brief §8 của video 01 dùng làm mẫu); ghi số phút xem và số vòng sửa vào Results §1. Sửa thì dựng lại cảnh đổi (`segments.py <out> N srt=… voice=… final=… tail=3`). Nghiệm thu xong: owner đăng ngay (D-038).
+- **Đăng:** ngay khi owner nghiệm thu bản dựng (D-038 thay phần chờ của D-032); giữ khung giờ đăng như video 01.

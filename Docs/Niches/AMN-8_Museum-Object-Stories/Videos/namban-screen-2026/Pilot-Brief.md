@@ -21,7 +21,7 @@
 | Insight | Một bức tranh về người lạ đến cũng là bức tranh về những người đứng xem: người Nhật ở cửa sổ cho biết tranh được vẽ bằng mắt ai, và điều gì làm họ kinh ngạc. Mọi cảnh Context (chữ "nanban", thành mốt, lệnh cấm, hành trình, bản sao) phải nối về ý này |
 | Định dạng | Dọc 1080×1920, 61 đến 180 giây, một file cho TikTok, YouTube Shorts, Facebook Reels ([Validation-Strategy §3](../../../../Project-Management/Initiation-phase/Discover/Frameworks/Validation-Strategy.md)) |
 | Khác video 01 | Tranh, không phải tượng; chuyện gặp gỡ hai thế giới, không phải "đây là ai?"; không có mạch Việt Nam (R-16, PB-9, PB-21) |
-| Không làm | Nhạc; đăng trước khi có số liệu 7 ngày của video 01 (D-032) |
+| Không làm | Nhạc |
 | Xong khi | Mọi PB có trạng thái; kiểm độc lập; owner duyệt kịch bản rồi bản cuối; giờ owner ghi ở [Results §1](Results.md) |
 
 ## 1. Requirements

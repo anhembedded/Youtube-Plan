@@ -2,7 +2,7 @@
 
 **Scope:** AMN-8, De-risk ([EPIC-006](../../Tasks/epics/EPIC-006_derisk-museum-object-stories/README.md)); thêm việc EPIC-006J
 **Date:** 2026-11-07
-**Status:** Accepted
+**Status:** Accepted; phần "đăng sau khi đọc số liệu video 01" bị thay bởi [D-038](D-038_post-without-waiting-three-per-week.md)
 **Decided by:** The owner: *"Làm A"* (chat, 2026-11-07, SRC-217), trả lời hai phương án dưới đây.
 
 | Label | Meaning |

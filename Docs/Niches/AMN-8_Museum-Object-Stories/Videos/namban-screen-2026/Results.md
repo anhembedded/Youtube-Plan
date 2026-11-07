@@ -9,7 +9,7 @@
 | Ai điền | Owner báo số phút sau mỗi khâu của mình; trợ lý ghi ngay. Thời gian máy chạy trợ lý ghi riêng, không tính vào giờ owner |
 | Next step | Pilot-Brief, rồi dữ kiện và kịch bản ([EPIC-006J](../../../../../Tasks/epics/EPIC-006_derisk-museum-object-stories/incomplete/EPIC-006J_pilot-02-timed.md)) |
 
-Chỉ ghi số đo thật; ước tính ghi rõ là ước tính. Không đăng trước khi số liệu 7 ngày của video 01 đã ghi (D-032).
+Chỉ ghi số đo thật; ước tính ghi rõ là ước tính. Đăng ngay khi owner nghiệm thu (D-038).
 
 ## 1. Giờ làm từng khâu của owner (KPI-7, R-18)
 | Khâu | Ngày | Phút | Ghi chú |
