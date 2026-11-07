@@ -26,7 +26,7 @@ Video thử 01 không có số giờ làm (PB-13 Not met). Gate 3 và Plan cần
 | `Docs/Niches/AMN-8_Museum-Object-Stories/Videos/namban-screen-2026/` | Thư mục video 02 |
 
 ## Resume (optional; while unfinished)
-- **Last verified (2026-11-07):** hiện vật đã chọn; [Pilot-Brief](../../../../Docs/Niches/AMN-8_Museum-Object-Stories/Videos/namban-screen-2026/Pilot-Brief.md) 0.1 viết xong; bản ghi và ảnh Cleveland đã tải (SRC-219); thư mục [namban-screen-2026](../../../../Docs/Niches/AMN-8_Museum-Object-Stories/Videos/namban-screen-2026/Results.md) có `Results.md` với bảng giờ.
-- **Unchecked:** tiêu chí 2, 3, 4.
-- **Next action:** làm theo [quy trình video](../../../../Docs/Niches/AMN-8_Museum-Object-Stories/Workflow/Video-Workflow.md), bước dữ kiện: dữ kiện có nguồn từ bản ghi Cleveland (SRC-219) và ít nhất một nguồn học thuật thứ hai về bình phong namban, rồi kịch bản `S2_facts-and-script.md`. Mỗi khâu owner làm: hỏi số phút và ghi Results §1 ngay.
+- **Last verified (2026-11-07):** [kịch bản S-2](../../../../Docs/Niches/AMN-8_Museum-Object-Stories/Videos/namban-screen-2026/S2_facts-and-script.md) 0.1 viết xong: 11 dữ kiện (SRC-219 đến SRC-223), 9 đoạn SC, khối giọng 1.787 ký tự, kiểm thẻ đạt; ảnh VA-01 đã tải. Kiểm độc lập lần 1 đang chạy.
+- **Unchecked:** tiêu chí 2 (kiểm độc lập, owner duyệt kịch bản), 3, 4.
+- **Next action:** sửa theo kiểm độc lập lần 1 (ghi §10), rồi gửi owner duyệt lời đọc và hỏi số phút đọc duyệt (Results §1). Sau khi duyệt: VA-04 bản đồ, mẫu dựng theo `segments.py` của video 01.
 - **Không được:** đăng video 02 trước khi EPIC-006E ghi xong KPI của video 01 (sớm nhất 2026-11-14).
