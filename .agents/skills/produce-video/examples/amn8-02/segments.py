@@ -9,6 +9,8 @@ Usage (from the repository root):
   python3 .agents/skills/produce-video/examples/amn8-02/segments.py <out_dir> [check | stills N.. | N.. | full] \
     [srt=<VA-09 srt> voice=<VA-03 mp3> final=<name.mp4> tail=3]
 Camera boxes are (focal x, focal y, crop height) in pixels of the print JPEG (3400 x 3098).
+Orientation (owner, v1 review): every close-up is reached by a continuous move from a view that shows where it is
+(the whole pair, WIDE, or a box via() two details), never by a cut; `check` fails on a cut to a close-up.
 """
 import os, sys
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
@@ -35,33 +37,36 @@ CROWD_A, CROWD_B = (900, 930, 1300), (1700, 930, 1300)
 HATS = (870, 960, 760); HATS_LOW = (870, 1106, 760)   # heads high in the lower half, clear of the subtitles
 PRIESTS_BOX = (2490, 720, 760)
 SHIP_LOW, SHIP_MAST = (900, 2350, 1500), (900, 1900, 1500)
-WIN_A, WIN_B, BALCONY = (1330, 700, 620), (1530, 700, 620), (1800, 260, 800)
+WIN_A, WIN_B, BALCONY = (1330, 700, 620), (1490, 700, 620), (1800, 260, 800)
 WIN_CLOSE = (1420, 700, 560)
 SHIPS_PAN_A, SHIPS_PAN_B = (700, 2300, 1700), (1500, 2300, 1700)
 LEFT_ORIG = (1000, 900, 1500)
 
-def whole(t, top=430, width=R.W):
-    """Both screens, letterboxed on the dark background, with a slow 4 % push-in."""
-    z = 1 + 0.04 * R.ease(t / 12); w = int(width * z); h = int(w * IH / IW)
-    fr = Image.new('RGBA', (R.W, R.H), R.BG + (255,))
-    fr.paste(PRINT.resize((w, h), Image.LANCZOS), ((R.W - w) // 2, top - (h - int(width * IH / IW)) // 2)); return fr
+WIDE = R.wide(SCREEN)                  # both screens, fitted to the frame width
+def wide(t): return R.wide(SCREEN, 0.04 * R.ease(t / 12))   # the same with a slow 4 % push-in
+def whole(t): return R.rgba(R.cam(SCREEN, *wide(t)))
+def go(keys, t): return R.rgba(R.cam(SCREEN, *R.path(keys, t)))
 
 def sc1(vo, d):
+    z0, z1 = 1.5, 3.8   # hold the whole pair, then zoom in and search along the procession
+    K = [(0, wide(0)), (z0, wide(z0)), (z1, CROWD_A), (d, CROWD_B)]
     def f(t):
-        if t < 2.6: fr = whole(t)
-        else: fr = R.rgba(R.cam(SCREEN, *R.path([(2.6, CROWD_A), (d, CROWD_B)], t)))
-        R.put(fr, R.text("FIND THE 'SOUTHERN BARBARIANS'", 'title', cy=140 if t < 2.6 else R.TITLE_LOW_CY), R.fade(t, 0.2, d + 1))   # after 2.6 s the pan crosses the procession heads in the upper band
+        fr = go(K, t)
+        R.put(fr, R.text("FIND THE 'SOUTHERN BARBARIANS'", 'title', cy=140), R.fade(t, 0.2, z0 + 0.3))
+        R.put(fr, R.text("FIND THE 'SOUTHERN BARBARIANS'", 'title', cy=R.TITLE_LOW_CY), R.fade(t, z1 - 0.3, d + 1))   # close in, the procession heads fill the upper band
         R.put(fr, R.text(CREDIT_REAL, 'credit'), R.fade(t, 0.0, 3.0)); return fr
     return f
 def sc2(vo, d):
-    m = R.marks(vo, d)
+    m = R.marks(vo, d); tp = R.at(vo, d, 'priests in black')
+    K = [(0, CROWD_B), (1.4, HATS), (tp - 1.6, HATS), (tp + 0.4, R.via(HATS, PRIESTS_BOX)), (tp + 2.2, PRIESTS_BOX), (d, PRIESTS_BOX)]   # from where SC-1 ends; pull back between the hats and the priests
     def f(t):
-        fr = R.rgba(R.cam(SCREEN, *R.path([(0, HATS), (m[2] - 0.3, HATS), (m[2] + 1.2, PRIESTS_BOX), (d, PRIESTS_BOX)], t)))
+        fr = go(K, t)
         R.put(fr, R.text('PORTUGUESE', 'title', cy=R.TITLE_LOW_CY), R.fade(t, m[2], d + 1)); return fr
     return f
 def sc3(vo, d):
+    K = [(0, PRIESTS_BOX), (1.9, R.via(PRIESTS_BOX, SHIP_LOW)), (3.8, SHIP_LOW), (d, SHIP_MAST)]   # from the porch, back out, down to the ship
     def f(t):
-        fr = R.rgba(R.cam(SCREEN, *R.path([(0, SHIP_LOW), (d, SHIP_MAST)], t)))
+        fr = go(K, t)
         R.put(fr, R.text("NANBAN: 'SOUTHERN BARBARIANS'", 'title'), R.fade(t, R.at(vo, d, 'The Japanese word'), d + 1)); return fr
     return f
 def figure(dr, x, base, h, a):
@@ -85,19 +90,19 @@ def sc10(vo, d):
         R.put(fr, lab, R.fade(t, 1.0, d + 1)); return fr
     return f
 def sc4(vo, d):
-    tb = R.at(vo, d, 'people on balconies')
-    def f(t):
-        K = [(0, WIN_A), (tb, WIN_B), (tb + 0.001, BALCONY), (d, (1900, 280, 820))]   # cut, not pan: a pan would drag the window faces through the subtitles
-        return R.rgba(R.cam(SCREEN, *R.path(K, t)))   # no title: the faces are the picture
+    tw, tb = R.at(vo, d, 'Japanese faces'), R.at(vo, d, 'people on balconies'); END = (1900, 280, 820)
+    K = [(0, wide(0)), (0.8, wide(0.8)), (tw, WIN_A), (tb - 1.2, WIN_B), (tb + 0.3, R.via(WIN_B, END)), (tb + 1.9, END), (d, (1900, 280, 820 * 0.94))]   # from the whole pair (after the drawing of SC-10)
+    def f(t): return go(K, t)   # no title: the faces are the picture
     return f
 def sc9(vo, d):
     half = R.H // 2
     def f(t):
         fr = Image.new('RGBA', (R.W, R.H), R.BG + (255,))
-        fr.paste(R.cam(SCREEN, *WIN_CLOSE, w=R.W, h=half), (0, 0)); fr.paste(R.cam(SCREEN, *HATS_LOW, w=R.W, h=half, oy=half), (0, half))
+        a = R.path([(0, (1420, 760, 1100)), (1.4, WIN_CLOSE)], t); b = R.path([(0, (870, 1106, 1000)), (1.4, HATS_LOW)], t)   # each half zooms in from a wider view of its part
+        fr.paste(R.cam(SCREEN, *a, w=R.W, h=half), (0, 0)); fr.paste(R.cam(SCREEN, *b, w=R.W, h=half, oy=half), (0, half))
         ImageDraw.Draw(fr).rectangle([0, half - 3, R.W, half + 3], fill=(255, 255, 255, 230))
-        R.put(fr, R.text('THE WATCHERS', 'title', cy=110), R.fade(t, 0.3, d + 1))
-        R.put(fr, R.text('THE ARRIVALS', 'title', cy=half + 50), R.fade(t, 0.3, d + 1)); return fr
+        R.put(fr, R.text('THE WATCHERS', 'title', cy=110), R.fade(t, 1.4, d + 1))
+        R.put(fr, R.text('THE ARRIVALS', 'title', cy=half + 50), R.fade(t, 1.4, d + 1)); return fr
     return f
 def sc5(vo, d):
     def f(t):
@@ -106,29 +111,30 @@ def sc5(vo, d):
     return f
 def sc6(vo, d):
     t41 = R.at(vo, d, 'From 1641'); c = R.Clip(os.path.join(VID, 'clips', 'VA-04_map-dejima.mp4'))
-    bg = R.cam(SCREEN, *SHIPS_PAN_A).filter(ImageFilter.GaussianBlur(10)); bg = Image.blend(bg, Image.new('RGB', (R.W, R.H), R.BG), 0.5).convert('RGBA')
+    bg = R.cam(SCREEN, *WIDE).filter(ImageFilter.GaussianBlur(10)); bg = Image.blend(bg, Image.new('RGB', (R.W, R.H), R.BG), 0.5).convert('RGBA')   # the whole pair of SC-5, out of focus
     def f(t):
         if t < t41:
-            R.protect(SCREEN, *SHIPS_PAN_A); fr = bg.copy(); R.put(fr, R.text('FROM 1639: PORTUGUESE BARRED', 'title'), R.fade(t, 0.3, t41))
+            R.protect(SCREEN, *WIDE); fr = bg.copy(); R.put(fr, R.text('FROM 1639: PORTUGUESE BARRED', 'title'), R.fade(t, 0.3, t41))
         else:
             fr = R.rgba(c.next()); R.put(fr, R.text('FROM 1641: THE ONLY EUROPEAN TRADERS, THE DUTCH, AT DEJIMA', 'title'), R.fade(t, t41 + 0.2, d + 1))
         return fr
     return f
 def sc7(vo, d):
+    K = [(0, wide(0)), (1.2, wide(1.2)), (3.6, SHIPS_PAN_A), (d, SHIPS_PAN_B)]   # after the map: the whole pair, then in to the ships
     def f(t):
-        fr = R.rgba(R.cam(SCREEN, *R.path([(0, SHIPS_PAN_A), (d, SHIPS_PAN_B)], t)))
-        R.put(fr, R.text('NAGASAKI COLLECTOR → … → TOKYO → CLEVELAND, 1960', 'title'), R.fade(t, 0.3, d + 1)); return fr
+        fr = go(K, t)
+        R.put(fr, R.text('NAGASAKI COLLECTOR → … → TOKYO → CLEVELAND, 1960', 'title', cy=R.TITLE_LOW_CY), R.fade(t, 0.3, d + 1)); return fr   # low: the zoom carries the window faces up through the upper band
     return f
 def sc8(vo, d):
     t_copy = R.at(vo, d, 'In 2025'); half = R.W // 2
     def f(t):
         fr = Image.new('RGBA', (R.W, R.H), R.BG + (255,))
-        fr.paste(R.cam(SCREEN, *LEFT_ORIG, w=half, h=R.H), (0, 0)); dr = ImageDraw.Draw(fr)
+        fr.paste(R.cam(SCREEN, *R.path([(0, (IW / 2, IH / 2, IH)), (1.6, LEFT_ORIG)], t), w=half, h=R.H), (0, 0)); dr = ImageDraw.Draw(fr)   # from the full height of the pair
         a = R.ease((t - t_copy) / 0.6)
         if a > 0:
             dr.rectangle([half + 60, 520, R.W - 60, 1200], outline=R.GOLD + (int(255 * a),), width=6); R.mark((half + 54, 514, R.W - 54, 1206), 'copy frame')
         dr.rectangle([half - 3, 0, half + 3, R.H], fill=(255, 255, 255, 230))
-        R.put(fr, R.text('ORIGINAL · CLEVELAND', 'title', 40, half - 20, cy=R.TITLE_CY), R.fade(t, 0.3, d + 1))
+        R.put(fr, R.text('ORIGINAL · CLEVELAND', 'title', 40, half - 20, cy=R.TITLE_CY), R.fade(t, 1.6, d + 1))   # after the zoom-in: on the way the faces cross the title band
         R.put(fr, R.text('COPY · NAGASAKI · 2025', 'title', half + 20, R.W - 40, cy=R.TITLE_CY), R.fade(t, t_copy, d + 1))   # the long word overflowed the half frame
         lab = Image.new('RGBA', (R.W, R.H), (0, 0, 0, 0)); ImageDraw.Draw(lab).text(((half + R.W) / 2, 860), 'HIGH-RESOLUTION\nCOPY', font=ImageFont.truetype(R.REG(), 36), fill=R.GOLD + (255,), anchor='mm', align='center')
         R.put(fr, lab, R.fade(t, t_copy + 0.3, d + 1)); return fr
@@ -143,10 +149,10 @@ def card_layer():
         d.text((R.W / 2, y), ln, font=f, fill=(R.GOLD if i == 0 else R.WHITE) + (255,), anchor='mt'); y += 70 if i == 0 else 56
     return L
 def sc11(vo, d):
-    CL = card_layer(); t_card = d - 3.0
+    CL = card_layer(); t_card = d - 3.0; tw = R.at(vo, d, 'look for the people watching')
+    K = [(0, wide(0)), (0.6, wide(0.6)), (tw + 1.4, WIN_CLOSE), (t_card - 3.3, WIN_CLOSE), (t_card, wide(0))]   # in to the watchers, back out to the whole pair for the card
     def f(t):
-        if t < t_card: fr = R.rgba(R.cam(SCREEN, *R.path([(0, WIN_CLOSE), (t_card, (1500, 760, 1500))], t)))
-        else: fr = whole(t - t_card, top=330)
+        fr = go(K, t) if t < t_card else whole(t - t_card)
         R.put(fr, CL, R.fade(t, t_card, d + 1)); return fr
     return f
 

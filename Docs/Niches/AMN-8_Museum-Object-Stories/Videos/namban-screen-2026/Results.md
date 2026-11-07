@@ -17,7 +17,7 @@ Chỉ ghi số đo thật; ước tính ghi rõ là ước tính. Đăng ngay kh
 | Chọn hiện vật | 2026-11-07 | Không đo | Trả lời một câu hỏi trong chat |
 | Đọc và duyệt kịch bản | 2026-11-07 | 10 | Owner báo tổng số phút đọc và duyệt (SRC-237); số bản owner đọc: 0.3, 0.5, 0.8, 0.10 (bản 0.6 và 0.7 không gửi). Không gồm thời gian owner đọc các báo cáo quy trình và nhận xét bên ngoài |
 | Tạo giọng (ElevenLabs) | 2026-11-07 | 1 | Số lần tạo: 1 (không tạo lại); owner báo (SRC-239). File `clips/VA-03_voice.mp3`: 117,3 giây, 44,1 kHz mono, có chữ ký C2PA của ElevenLabs (đo) |
-| Xem bản dựng, góp ý | | | Số vòng sửa: |
+| Xem bản dựng, góp ý | 2026-11-07 | Chưa báo | Vòng 1 (bản v1): owner góp ý nhảy ảnh làm người xem không biết đang ở đâu trong bức tranh; cần zoom từ toàn cảnh vào (SRC-242). Bản v2 dựng lại chuyển động máy, lời và chữ giữ nguyên. Số vòng sửa: 1 (tới nay) |
 | Đăng ba nền tảng | | | |
 | **Tổng** | | | |
 
@@ -25,6 +25,7 @@ Chỉ ghi số đo thật; ước tính ghi rõ là ước tính. Đăng ngay kh
 | Khâu | Phút | Ghi chú |
 | :--- | :--- | :--- |
 | Dựng và xuất bản cuối | khoảng 25 | Máy chạy: kiểm chữ trên mọi khung khoảng 4 phút mỗi lần (3 lần), ảnh tờ khoảng 4 phút, dựng 11 cảnh khoảng 8 phút, dựng lại SC-8 và ghép tiếng khoảng 2 phút (ước tính theo thời gian lệnh, không phải giờ owner). Bản v1: 120,7 giây, −14,6 LUFS, đỉnh −4,1 dBFS, BT.709, 45 MB, C2PA 0 (đo) |
+| Dựng lại bản v2 (chuyển động máy) | khoảng 30 | Máy chạy: kiểm đầy đủ khoảng 4 phút mỗi lần (3 lần), kiểm nhanh không vẽ ảnh khoảng 1 phút (4 lần), dựng và ghép khoảng 15 phút (ước tính theo thời gian lệnh). Bản v2: 120,7 giây, −14,6 LUFS, BT.709, 46 MB, C2PA 0 (đo); `check` đạt: không chữ trên mặt người, không cắt vào cận cảnh |
 | Credit ElevenLabs | — | 1.933 credit đã dùng (owner báo, SRC-239); bằng số ký tự của khối §4 (1.933, đo) |
 
 ## 3. Số liệu sau e.g. 7 ngày (KPI-1 đến KPI-4)

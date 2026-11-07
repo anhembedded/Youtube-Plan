@@ -26,7 +26,7 @@ Video thử 01 không có số giờ làm (PB-13 Not met). Gate 3 và Plan cần
 | `Docs/Niches/AMN-8_Museum-Object-Stories/Videos/namban-screen-2026/` | Thư mục video 02 |
 
 ## Resume (optional; while unfinished)
-- **Last verified (2026-11-07):** bản cuối v1 `Docs/Niches/AMN-8_Museum-Object-Stories/Videos/namban-screen-2026/final/amn8-02-namban-screen-v1.mp4` (VA-11): 120,7 giây, −14,6 LUFS, BT.709, 45 MB, không C2PA; lệnh `check` đạt trên 11 cảnh; ảnh tờ đã xem. Đã gửi owner xem.
+- **Last verified (2026-11-07):** owner xem bản v1 và góp ý nhảy ảnh (SRC-242); bản v2 `Docs/Niches/AMN-8_Museum-Object-Stories/Videos/namban-screen-2026/final/amn8-02-namban-screen-v2.mp4` (VA-11): mọi cận cảnh đến bằng zoom từ toàn cảnh hoặc lùi ra khung thấy cả hai chi tiết (AX-12, PB-27); 120,7 giây, −14,6 LUFS, BT.709, 46 MB, không C2PA; `check` đạt trên 11 cảnh (chữ và cắt cảnh). Đã gửi owner xem.
 - **Unchecked:** tiêu chí 3 (giờ owner xem bản dựng và đăng), 4.
-- **Next action:** owner xem trên điện thoại, góp ý theo danh sách nghiệm thu (Editor-Brief §8 của video 01 dùng làm mẫu); ghi số phút xem và số vòng sửa vào Results §1. Sửa thì dựng lại cảnh đổi (`segments.py <out> N srt=… voice=… final=… tail=3`). Nghiệm thu xong: owner đăng ngay (D-038).
+- **Next action:** owner xem bản v2 trên điện thoại, góp ý theo danh sách nghiệm thu (Editor-Brief §8 của video 01 dùng làm mẫu); ghi số phút xem và số vòng sửa vào Results §1. Sửa thì dựng lại cảnh đổi (`segments.py <out> N srt=… voice=… final=… tail=3`). Nghiệm thu xong: owner đăng ngay (D-038).
 - **Đăng:** ngay khi owner nghiệm thu bản dựng (D-038 thay phần chờ của D-032); giữ khung giờ đăng như video 01.

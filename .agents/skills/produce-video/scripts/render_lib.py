@@ -41,15 +41,32 @@ def protect(img, cx, cy, ch, w=W, h=H, ox=0, oy=0):
     Call it inside the frame function for any picture made once outside it (e.g. a blurred background)."""
     k = getattr(img, 'box_scale', 1.0); cx, cy, ch = cx * k, cy * k, ch * k
     IW, IH = img.size; cw = ch * w / h
-    cx = min(max(cx, cw / 2), IW - cw / 2) if cw < IW else IW / 2
+    # a box smaller than the image stays inside it; a larger one (a wide view) keeps the whole image in frame;
+    # both meet at the image size, so a zoom from the wide view into a detail never jumps
+    left = min(max(cx - cw / 2, min(0, IW - cw)), max(0, IW - cw))
     top = cy - ch * (FOCUS_Y / H if h == H else 0.5)
-    top = min(max(top, 0), IH - ch) if ch < IH else (IH - ch) / 2
-    left = cx - cw / 2; s = h / ch
+    top = min(max(top, min(0, IH - ch)), max(0, IH - ch))
+    s = h / ch
     for x0, y0, x1, y1 in getattr(img, 'protect', []):
         r = (ox + (x0 * k - left) * s, oy + (y0 * k - top) * s, ox + (x1 * k - left) * s, oy + (y1 * k - top) * s)
         r = (max(r[0], ox), max(r[1], oy), min(r[2], ox + w), min(r[3], oy + h))
         if r[0] < r[2] and r[1] < r[3]: _PROT.append(r)
     return left, top, cw
+
+# Orientation (owner, video 02 v1): the viewer must always know which part of the object a close-up shows.
+# A close-up is reached by a continuous camera move from a view that shows where it is (wide(), via()),
+# never by a cut: a cut to a close-up, from another view or from a graphic, is recorded here.
+WIDE_MIN = 0.9          # a view at least this share of the image width counts as the whole object
+STEP_MAX = 0.06         # per frame: zoom (log of the width ratio) and centre shift (share of the view width)
+ORIENT, _PREV = [], [None]
+def orient(sc, t):
+    v = _CTX.pop('view', None); p = _PREV[0]; _PREV[0] = v
+    if v is None or v[2] >= WIDE_MIN: return
+    if p is not None:
+        import math
+        dz = abs(math.log(v[2] / p[2])); dc = max(abs((v[0] + v[2] / 2) - (p[0] + p[2] / 2)), abs(v[1] - p[1])) / p[2]
+        if dz <= STEP_MAX and dc <= STEP_MAX: return
+    ORIENT.append((sc, round(t, 2)))
 
 def mark(box, what='drawn shape'):
     """Check a shape drawn directly with ImageDraw (not through put()) against the protected boxes."""
@@ -60,20 +77,41 @@ def mark(box, what='drawn shape'):
 def cam(img, cx, cy, ch, w=W, h=H, ox=0, oy=0):
     """Crop a box of height ch around the focal point (cx, cy) in source pixels, scaled to w x h.
     The focal point lands at FOCUS_Y of a full-height frame (D-029), not at its centre, so the
-    detail sits above the subtitles; the box is clamped to the image, so a whole-image box does not move.
+    detail sits above the subtitles; the box is clamped to the image. A box larger than the image
+    (see wide()) shows the whole image on the background colour.
     An image loaded at a higher resolution than the one the boxes were measured on carries
     box_scale (e.g. 1.47 for a full-size TIFF of a print JPEG); boxes are scaled by it."""
     left, top, cw = protect(img, cx, cy, ch, w, h, ox, oy)
-    return img.resize((w, h), Image.LANCZOS, box=(left, top, left + cw, top + cw * h / w))
+    IW, IH = img.size; chh = cw * h / w
+    if (w, h, ox, oy) == (W, H, 0, 0): _CTX['view'] = (left / IW, top / IW, cw / IW)   # full-frame view, for orient()
+    if left >= 0 and top >= 0 and left + cw <= IW + 1e-6 and top + chh <= IH + 1e-6:
+        return img.resize((w, h), Image.LANCZOS, box=(left, top, min(left + cw, IW), min(top + chh, IH)))
+    s = w / cw; out = Image.new('RGB', (w, h), BG)
+    x0, y0, x1, y1 = max(left, 0), max(top, 0), min(left + cw, IW), min(top + chh, IH)
+    dx, dy = round((x0 - left) * s), round((y0 - top) * s)
+    dw, dh = min(w - dx, round((x1 - left) * s) - dx), min(h - dy, round((y1 - top) * s) - dy)
+    out.paste(img.resize((dw, dh), Image.LANCZOS, box=(x0, y0, x1, y1)), (dx, dy)); return out
+
+def wide(img, push=0.0):
+    """Camera box of the whole image fitted to the frame width (in box pixels), pushed in by `push` (0.04 = 4 %)."""
+    k = getattr(img, 'box_scale', 1.0); IW, IH = img.size[0] / k, img.size[1] / k
+    ch = IW * H / W / (1 + push); return (IW / 2, IH / 2 + ch * (FOCUS_Y / H - 0.5), ch)
 
 def path(keys, t):
-    """keys: [(time, (cx, cy, ch)), ...]; eased in-out between keys."""
+    """keys: [(time, (cx, cy, ch)), ...]; eased in-out between keys. The crop height changes geometrically,
+    so a zoom keeps one speed to the eye instead of rushing at the end."""
     if t <= keys[0][0]: return keys[0][1]
     for (t0, a), (t1, b) in zip(keys, keys[1:]):
         if t <= t1:
             u = ease((t - t0) / (t1 - t0)) if t1 > t0 else 1
-            return tuple(lerp(x, y, u) for x, y in zip(a, b))
+            return (lerp(a[0], b[0], u), lerp(a[1], b[1], u), a[2] * (b[2] / a[2]) ** u)
     return keys[-1][1]
+
+def via(a, b, margin=1.1):
+    """A wider box that shows both a and b: the camera pulls back to it between two details,
+    so the viewer sees where the second one is before the camera goes in (no blind pan, no cut)."""
+    ha = max(a[2], b[2]); span_x = abs(a[0] - b[0]) + ha * W / H; span_y = abs(a[1] - b[1]) + ha
+    return ((a[0] + b[0]) / 2, (a[1] + b[1]) / 2, margin * max(span_y, span_x * H / W))   # may exceed the image: then cam() shows all of it
 
 def _wrap(text, font, maxw, d):
     out, cur = [], ''
@@ -276,21 +314,29 @@ def run(video_dir, segments, out_dir, argv):
         dur, mk, _ = segments[sc]; fn = mk(vo[sc], dur)
         S = _cue_chunks(cues, spans[sc][0], spans[sc][1]) if cues else subs(vo[sc], dur)
         def f(t):
-            _frame_start(sc, t); fr = fn(t)
+            _frame_start(sc, t); fr = fn(t); orient(sc, t)
             for a, b, c in S: put(fr, text(c, 'sub'), 1 if a <= t < b else 0)
             return fr
         return f
-    def report():
-        if not VIOLATIONS: return True
-        seen = {}
+    order = [sc for sc in vo if sc in segments]   # play order = row order of the scene table
+    def report(whole_video):
+        ok = True; seen = {}
         for sc, t, b, r in VIOLATIONS: seen.setdefault(sc, []).append(t)
-        for sc, ts in sorted(seen.items()): print(f'TEXT ON A PROTECTED REGION: SC-{sc} at {ts[0]:.2f}-{ts[-1]:.2f} s ({len(ts)} frames)')
-        return False
-    if argv and argv[0] == 'check':   # every frame of the scenes, no encoding: fails on text over a protected region
-        for sc in [int(a) for a in argv[1:]] or sorted(segments):
+        for sc in order:
+            if sc in seen: ts = seen[sc]; print(f'TEXT ON A PROTECTED REGION: SC-{sc} at {ts[0]:.2f}-{ts[-1]:.2f} s ({len(ts)} frames)'); ok = False
+        if whole_video:   # a cut is only known when the scene before it was rendered too
+            runs = []
+            for sc, t in ORIENT:
+                if runs and runs[-1][0] == sc and t - runs[-1][2] < 2.5 / FPS: runs[-1][2] = t
+                else: runs.append([sc, t, t])
+            for sc, t0, t1 in runs: print(f'CUT TO A CLOSE-UP (the viewer loses where it is): SC-{sc} at {t0:.2f}-{t1:.2f} s; zoom in from wide() or move via()'); ok = False
+        return ok
+    if argv and argv[0] == 'check':   # every frame, no encoding: fails on text over a protected region or a cut to a close-up
+        pick = [int(a) for a in argv[1:]]
+        for sc in [s_ for s_ in order if s_ in pick] or order:
             f = frame_fn(sc)
             for i in range(nframes(segments[sc][0])): f(i / FPS)
-        ok = report(); print('check: ' + ('OK, no text on a protected region' if ok else 'FAILED')); sys.exit(0 if ok else 1)
+        ok = report(not pick); print('check: ' + ('OK, no text on a protected region' + ('' if pick else ', no cut to a close-up') if ok else 'FAILED')); sys.exit(0 if ok else 1)
     if argv and argv[0] == 'stills':
         for sc in map(int, argv[1:]):
             dur = segments[sc][0]; f = frame_fn(sc); ts = [round((dur * k / 5 + 0.2) * FPS) for k in range(5)]
@@ -302,10 +348,10 @@ def run(video_dir, segments, out_dir, argv):
             for i, im in enumerate(ims): c.paste(im, (i * 226, 0))
             c.save(os.path.join(out_dir, f'still-sc{sc}.jpg')); print('still', sc)
         return
-    full = 'full' in argv or 'final' in opt; todo = [int(a) for a in argv if a.isdigit()] or sorted(segments)
+    full = 'full' in argv or 'final' in opt; pick = [int(a) for a in argv if a.isdigit()]; todo = [s_ for s_ in order if s_ in pick] or order
     for sc in todo:
         encode(os.path.join(out_dir, segments[sc][2]), segments[sc][0], frame_fn(sc), 'final' if 'final' in opt else 'sample'); print('done', segments[sc][2], flush=True)
-    if not report(): sys.exit('text covers a protected region; fix the camera box or the text position')
+    if not report(not pick): sys.exit('fix the camera box or the text position (see above)')
     if full:
         lst = os.path.join(out_dir, 'list.txt')
         open(lst, 'w').write(''.join(f"file '{segments[s][2]}'\n" for s in vo if s in segments))   # play order, not SC number

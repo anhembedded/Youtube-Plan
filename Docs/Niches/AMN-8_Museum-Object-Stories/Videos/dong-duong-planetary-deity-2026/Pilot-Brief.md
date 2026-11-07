@@ -66,6 +66,7 @@ Nguyên tắc AX có từ 2026-11-07 (D-035), sau khi video này đã đăng; b�
 | AX-9 | Không có câu hỏi mời bình luận | — | Bình luận |
 | AX-10 | "Champa", "Cham" giải thích bằng "central Vietnam" | PB-17 | — |
 | AX-11 | Insight ở SC-7 và SC-8; SC-5 (di tích) là Context không nối rõ về Insight; kết ở SC-9 là câu hỏi Surface ("hành tinh nào") | — (làm trước AX) | Biểu đồ ở SC-5 (46–67 giây) |
+| AX-12 | Video làm trước AX-12: các cảnh cắt thẳng giữa toàn thân tượng, cận dao, bệ và ảnh 1918, không zoom từ toàn cảnh | — (làm trước AX) | Biểu đồ giữ người xem quanh các chỗ cắt (Results §3a) |
 
 ## 2. Coverage of known items
 | Item | Covered by |

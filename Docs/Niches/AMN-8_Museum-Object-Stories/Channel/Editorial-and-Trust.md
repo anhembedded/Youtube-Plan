@@ -4,7 +4,7 @@
 | :--- | :--- |
 | Phiên bản | 1.0 (2026-11-07) |
 | Trạng thái | **Chính thức (Official)** — kim chỉ nam biên tập và sản xuất cho mọi video của AMN-8 |
-| Chỉ mục kênh | [`Channel/README.md`](README.md) (`CH-6` đến `CH-10`, `AX-1` đến `AX-11`) |
+| Chỉ mục kênh | [`Channel/README.md`](README.md) (`CH-6` đến `CH-10`, `AX-1` đến `AX-12`) |
 | Nguồn khảo sát (`Research/`) | [Research/Discover.md](../Research/Discover.md), [Research/S1_object-shortlist.md](../Research/S1_object-shortlist.md), [Research/Tone-Discover.md](../Research/Tone-Discover.md), [Research/Trust-Signals.md](../Research/Trust-Signals.md) |
 | Quyết định phê duyệt | [D-025](../../../Decisions/D-025_amn8-pilot-voice-nichalia-schwartz.md), [D-029](../../../Decisions/D-029_subtitles-lower-focal-point-higher.md), [D-033](../../../Decisions/D-033_trust-signals-and-c2pa.md), [D-034](../../../Decisions/D-034_channel-tone-warm-conversational.md), [D-035](../../../Decisions/D-035_audience-lens-and-review-process.md), [D-036](../../../Decisions/D-036_editorial-razor-and-positioning-c.md) |
 
@@ -13,7 +13,7 @@
 | :--- | :--- |
 | Mục đích | Tập hợp tại một nơi toàn bộ các nguyên lý biên tập, văn phong, thông số giọng/hình và dấu hiệu tin cậy đã được chốt từ [`../Research/`](../Research/Discover.md) để người viết kịch bản, người dựng và người kiểm độc lập áp dụng thống nhất |
 | Khác với `Research/` | Không chứa các phương án văn phong bị loại (`OPT-B`, `OPT-C`, `OPT-D` trong `Tone-Discover.md`) hay dữ liệu khảo sát đối thủ; chỉ giữ quy định chính thức đã được owner phê duyệt |
-| Tiếp theo | Mọi `Pilot-Brief.md` và kịch bản `S-2` trong [`../Videos/`](../Videos/namban-screen-2026/Pilot-Brief.md) bắt buộc tuân thủ các mã `CH-6`..`CH-10` và `AX-1`..`AX-11` tại đây |
+| Tiếp theo | Mọi `Pilot-Brief.md` và kịch bản `S-2` trong [`../Videos/`](../Videos/namban-screen-2026/Pilot-Brief.md) bắt buộc tuân thủ các mã `CH-6`..`CH-10` và `AX-1`..`AX-12` tại đây |
 
 ---
 
@@ -82,6 +82,6 @@
 
 ---
 
-## 5. `CH-10` — Bảng 11 Nguyên tắc Trải nghiệm Người xem (`AX-1` đến `AX-11`)
+## 5. `CH-10` — Bảng 12 Nguyên tắc Trải nghiệm Người xem (`AX-1` đến `AX-12`)
 - **Nguồn nghiên cứu & Quyết định:** [Research/Discover.md §4.7a](../Research/Discover.md#47a-trải-nghiệm-người-xem-ax-thêm-2026-11-07); phê duyệt tại [D-035](../../../Decisions/D-035_audience-lens-and-review-process.md) và cập nhật Lưỡi dao biên tập tại [D-036](../../../Decisions/D-036_editorial-razor-and-positioning-c.md).
-- Bản đầy đủ có cột truy vết từng mã nằm tại [`Channel/README.md §2`](README.md#2-chỉ-mục-các-nguyên-tắc-trải-nghiệm-người-xem-rút-từ-research-ax-1-đến-ax-11) và [`Research/Discover.md §4.7a`](../Research/Discover.md#47a-trải-nghiệm-người-xem-ax-thêm-2026-11-07). Mọi `Pilot-Brief.md` của ngách bắt buộc có mục `§1b. Trải nghiệm người xem` đối chiếu đủ 11 mã từ `AX-1` đến `AX-11`.
+- Bản đầy đủ có cột truy vết từng mã nằm tại [`Channel/README.md §2`](README.md#2-chỉ-mục-các-nguyên-tắc-trải-nghiệm-người-xem-rút-từ-research-ax-1-đến-ax-12) và [`Research/Discover.md §4.7a`](../Research/Discover.md#47a-trải-nghiệm-người-xem-ax-thêm-2026-11-07). Mọi `Pilot-Brief.md` của ngách bắt buộc có mục `§1b. Trải nghiệm người xem` đối chiếu đủ 12 mã từ `AX-1` đến `AX-12`.
