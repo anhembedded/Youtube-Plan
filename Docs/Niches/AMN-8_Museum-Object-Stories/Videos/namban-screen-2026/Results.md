@@ -24,7 +24,7 @@ Chỉ ghi số đo thật; ước tính ghi rõ là ước tính. Không đăng 
 ## 2. Thời gian máy chạy và chi phí
 | Khâu | Phút | Ghi chú |
 | :--- | :--- | :--- |
-| Dựng và xuất bản cuối | | |
+| Dựng và xuất bản cuối | khoảng 25 | Máy chạy: kiểm chữ trên mọi khung khoảng 4 phút mỗi lần (3 lần), ảnh tờ khoảng 4 phút, dựng 11 cảnh khoảng 8 phút, dựng lại SC-8 và ghép tiếng khoảng 2 phút (ước tính theo thời gian lệnh, không phải giờ owner). Bản v1: 120,7 giây, −14,6 LUFS, đỉnh −4,1 dBFS, BT.709, 45 MB, C2PA 0 (đo) |
 | Credit ElevenLabs | — | 1.933 credit đã dùng (owner báo, SRC-239); bằng số ký tự của khối §4 (1.933, đo) |
 
 ## 3. Số liệu sau e.g. 7 ngày (KPI-1 đến KPI-4)

@@ -320,7 +320,7 @@ def run(video_dir, segments, out_dir, argv):
         second = (first + f":measured_I={m['input_i']}:measured_TP={m['input_tp']}:measured_LRA={m['input_lra']}"
                   f":measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true")
         subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', os.path.join(out_dir, 'sample-full-silent.mp4'), '-i', opt['voice'],
-                        '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-af', second + ',aresample=48000', '-c:a', 'aac', '-b:a', '192k', '-ac', '2',
-                        '-shortest', '-movflags', '+faststart', dst], check=True)   # pass 2: linear gain to the target
+                        '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-af', second + ',aresample=48000,apad', '-c:a', 'aac', '-b:a', '192k', '-ac', '2',
+                        '-shortest', '-movflags', '+faststart', dst], check=True)   # pass 2: linear gain to the target; apad + shortest: the video sets the length, so a tail (end card) after the last word is kept
         if os.path.getsize(dst) >= MAX_BYTES: sys.exit(f'{dst}: over 50 MiB (D-028)')
         print('done', dst)

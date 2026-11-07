@@ -129,7 +129,9 @@ def sc8(vo, d):
             dr.rectangle([half + 60, 520, R.W - 60, 1200], outline=R.GOLD + (int(255 * a),), width=6); R.mark((half + 54, 514, R.W - 54, 1206), 'copy frame')
         dr.rectangle([half - 3, 0, half + 3, R.H], fill=(255, 255, 255, 230))
         R.put(fr, R.text('ORIGINAL · CLEVELAND', 'title', 40, half - 20, cy=R.TITLE_CY), R.fade(t, 0.3, d + 1))
-        R.put(fr, R.text('HIGH-RESOLUTION COPY · NAGASAKI · 2025', 'title', half + 20, R.W - 40, cy=R.TITLE_CY), R.fade(t, t_copy, d + 1)); return fr
+        R.put(fr, R.text('COPY · NAGASAKI · 2025', 'title', half + 20, R.W - 40, cy=R.TITLE_CY), R.fade(t, t_copy, d + 1))   # the long word overflowed the half frame
+        lab = Image.new('RGBA', (R.W, R.H), (0, 0, 0, 0)); ImageDraw.Draw(lab).text(((half + R.W) / 2, 860), 'HIGH-RESOLUTION\nCOPY', font=ImageFont.truetype(R.REG(), 36), fill=R.GOLD + (255,), anchor='mm', align='center')
+        R.put(fr, lab, R.fade(t, t_copy + 0.3, d + 1)); return fr
     return f
 CARD = ['ARRIVAL OF THE "SOUTHERN BARBARIANS"', 'Japan, c. 1600 · pair of six-panel folding screens', 'Ink, colour and gold on paper · each 146.7 × 337.2 cm', 'The Cleveland Museum of Art · 1960.193', 'Narration: AI voice']
 def card_layer():
