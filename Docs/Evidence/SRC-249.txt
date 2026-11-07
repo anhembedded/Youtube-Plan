@@ -17,3 +17,4 @@ URL: https://www.facebook.com/business/help/
 3. Algorithm Distribution & Audience Cold Start:
 - Early engagement signals determine the initial seed audience cluster.
 - Inviting non-target demographic friends (e.g. personal contacts with no interest in historical documentaries) poisons the initial test cohort, leading to low retention and suppressed organic reach.
+
