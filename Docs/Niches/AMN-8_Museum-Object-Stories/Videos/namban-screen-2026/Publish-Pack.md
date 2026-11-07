@@ -13,7 +13,7 @@
 | :--- | :--- | :--- |
 | **File video cuối (`.mp4`)** | [`final/amn8-02-namban-screen-v9.mp4`](final/amn8-02-namban-screen-v9.mp4) | 1080×1920, 30 fps, H.264, BT.709, 121,7 giây (gồm 4 giây thẻ hiện vật cuối), −14,6 LUFS, 49,9 MB (47,6 MiB), 24 tiếng động (D-039), không C2PA (`grep -c -a c2pa` = 0, `D-033`) |
 | **File phụ đề (`.srt`)** | [`clips/VA-09_subtitles.srt`](clips/VA-09_subtitles.srt) | 54 dòng phụ đề, 27 câu; giúp người xem tắt tiếng hoặc gặp tên riêng Nhật Bản (`Namban`, `Dejima`, `Nagasaki`, `Tsuzuri`) vẫn hiểu 100% (`AX-10`, `SRC-206`) |
-| **Ảnh bìa 9:16** | Chọn khung hình giây đầu có chữ `"FIND THE 'SOUTHERN BARBARIANS'"` và dòng `"Real museum photograph · The Cleveland Museum of Art"` | Đánh thẳng vào trò tìm người ở giây 0–2 (`AX-1`, `SRC-204`) và tín hiệu ảnh bảo tàng thật ngay từ đầu (`AX-8`, `D-033`) |
+| **Ảnh bìa 9:16 (`.jpg`)** | [`images/VA-25_thumbnail-find-the-barbarians.jpg`](images/VA-25_thumbnail-find-the-barbarians.jpg) | 2160×3840 (9:16), chuẩn Mẫu 2 (chữ `"FIND THE 'SOUTHERN BARBARIANS'"` ở tầng mây trên, không che mặt người), kèm tùy chọn tăng CTR [`images/VA-25_thumbnail-can-you-find-them.jpg`](images/VA-25_thumbnail-can-you-find-them.jpg) (`AX-1`, `SRC-204`) |
 | **Kiểm cơ học `AX` trên điện thoại** | Đạt 4/4 (`check_docs.py`) | 1. **Title (`AX-1`, `AX-7`, `SRC-204`):** Có đủ 2 phương án rõ cơ chế (`AX-7` lật góc nhìn 55 ký tự; `AX-1` tò mò 54 ký tự).<br>2. **Caption TikTok/Reels (`AX-1`, `AX-8`, `D-029`):** Dòng 1 dài **78 ký tự** (≤ 90 ký tự), hiển thị trọn ý trước nút `...more` để người xem không phải bấm bung hộp chữ che mất bình phong và phụ đề `y = 1460`.<br>3. **Pinned Comment (`AX-9`, `AX-8`, `D-033`):** Tách 2 đoạn bằng dòng trống (Đoạn 1 hỏi người xem nhìn thấy ai trước `AX-9`; Đoạn 2 ghi nguồn & lời mời báo lỗi `AX-8`).<br>4. **Tags YouTube (`SRC-204`):** Điền các biến thể chính tả/phiên âm dễ gõ nhầm (`Nanban` vs `Namban`, `byobu`, `Dejima` vs `Deshima`). |
 
 ---
@@ -59,7 +59,7 @@ Nanban, Namban, Nanban screen, Namban screen, Nanban byobu, Namban byobu, Southe
 ### 1.4. Các ô chọn nhanh trong YouTube Studio (`CH-5`)
 | Ô cài đặt | Giá trị chọn |
 | :--- | :--- |
-| **Thumbnail** | Chọn khung hình mở đầu có chữ `"FIND THE 'SOUTHERN BARBARIANS'"` (`AX-1`, `SRC-204`) |
+| **Thumbnail** | Tải file [`images/VA-25_thumbnail-find-the-barbarians.jpg`](images/VA-25_thumbnail-find-the-barbarians.jpg) (hoặc chọn khung hình mở đầu có chữ `"FIND THE 'SOUTHERN BARBARIANS'"`, `AX-1`, `SRC-204`) |
 | **Playlists** | Để trống |
 | **Audience** | **No, it's not made for kids** (`SRC-162`) |
 | **Paid promotion** | **Không tích** (`SRC-207`) |

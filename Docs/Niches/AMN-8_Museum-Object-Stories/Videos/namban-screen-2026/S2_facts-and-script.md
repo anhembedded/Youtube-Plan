@@ -144,11 +144,13 @@ Giọng đọc chuẩn hóa khoảng −14 LUFS, không dùng nhạc nền (như
 | VA-11 | Bản cuối v10, 1080×1920, 30 khung/giây, H.264, BT.709, 121,7 giây (117,3 giây lời đọc và 4 giây thẻ hiện vật), 47,3 MB (45,1 MiB), −14,6 LUFS (24 tiếng động ElevenLabs thực tế từ Channel/SFX/), không C2PA; 24 tiếng động (D-039); lời đọc bản 0.10. Qua các bản: v1 cắt nhảy (SRC-242); v2 zoom ra vào (SRC-243); v3 zoom thẳng; v4 SC-6 hết nền mờ (SRC-244); v5 rọi sáng (SRC-246); v6 SC-1 giữ toàn cảnh, tiếng động (SRC-247); v7 sửa theo kiểm độc lập vòng 1; v8, v9 sửa theo vòng 2 (§10); v10 sửa theo góp ý của owner (mô hình chuyển cảnh AX-12, ngân sách chuyển động): `final/amn8-02-namban-screen-v10.mp4` | Trợ lý dựng bằng `examples/amn8-02/segments.py` từ VA-01 (bản TIFF CC0 thu về 6800 px), VA-02 đến VA-10 | Như các tài nguyên gốc | 2026-11-07 |
 | VA-07 | Hình người so độ lớn cho SC-10 (vẽ trực tiếp bằng `examples/amn8-02/segments.py` trong `VA-11`): bóng người cao khoảng 1,7 m vẽ theo tỉ lệ một tấm bình phong; chiều cao 1,7 m là con số minh họa của kênh, không phải dữ kiện | Kênh tự làm | Của kênh | 2026-11-07 |
 | VA-06 | Thẻ đường đi "NAGASAKI COLLECTOR → … → TOKYO → CLEVELAND, 1960" cho SC-7 (vẽ trực tiếp bằng `examples/amn8-02/segments.py` trong `VA-11`) | Kênh tự làm, không dùng dữ liệu bản đồ (như VA-08 của video 01) | Của kênh | 2026-11-07 |
+| VA-25 | Ảnh bìa YouTube Shorts 2160×3840 (9:16): chuẩn Mẫu 2 (chữ "FIND THE 'SOUTHERN BARBARIANS'"): `images/VA-25_thumbnail-find-the-barbarians.jpg` (kèm 2 biến thể cận cảnh: `images/VA-25_thumbnail-can-you-find-them.jpg` và `images/VA-25_thumbnail-who-were-they-watching.jpg`) | Trợ lý dựng từ VA-01 và VA-02 | Như VA-01, VA-02 | 2026-11-08 |
 
 Không dùng: ảnh bản sao của Canon và ảnh trên trang của Canon (bản quyền của Canon, không CC0).
 
 ## 8. Xuất file và đăng
 - **Xuất:** như video 01 (Editor-Brief §4): 1080×1920, H.264, BT.709, dưới 50 MiB (D-028); tên file `amn8-02-namban-screen-v10.mp4`.
+- **Bìa:** VA-25 (chuẩn Mẫu 2, chữ "FIND THE 'SOUTHERN BARBARIANS'" ở tầng mây trên, không đè mặt nhân vật).
 - **Tiêu đề (YouTube Shorts, nháp):** "A 400-Year-Old Painting of Japan Watching Europe Arrive" (nêu đúng ý chính của video: người Nhật đứng xem). Dự phòng: "Why Japan Called the Portuguese 'Southern Barbarians'".
 - **Mô tả (nháp, khối minh bạch D-033 ở đầu):**
 
