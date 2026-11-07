@@ -44,32 +44,35 @@ WIN_CLOSE = (1420, 700, 560)
 SPOT_HATS = (650, 860, 1100, 1160)        # wide brims and puffed-out trousers of the procession
 SPOT_PRIESTS = (2300, 570, 2570, 880)     # black-robed priests on the porch
 SPOT_WINDOWS = (1250, 630, 1720, 770)     # Japanese faces at the two windows
+GOLD = (2960, 330, 640)                   # clouds of applied gold, upper right (SC-8: 'finished it with gold')
+TOP_CY = 400                              # titles over the whole pair: below the platforms' top bar, above the picture
 LEFT_ORIG = (1000, 900, 1500)
 
 WIDE = R.wide(SCREEN)                  # both screens, fitted to the frame width
-def wide(t): return R.wide(SCREEN, 0.04 * R.ease(t / 12))   # the same with a slow 4 % push-in
-def whole(t): return R.rgba(R.move(SCREEN, [(0, WIDE), (12, wide(12))], t))
+def wide(t): return R.wide(SCREEN, 0.06 * R.ease(t / 10))   # the same with a slow push-in, 6 % over 10 s
+def whole(t): return R.rgba(R.move(SCREEN, [(0, WIDE), (10, wide(10))], t))   # every hold of the whole pair moves a little (review v6, AX-3)
 def go(keys, t): return R.rgba(R.move(SCREEN, keys, t))
 
 def sc1(vo, d):
-    def f(t):   # the whole pair, still, for the whole question: the viewer searches; the answer (zoom) comes in SC-2 (owner, v5)
-        fr = R.rgba(R.move(SCREEN, [(0, WIDE)], t))
-        R.put(fr, R.text("FIND THE 'SOUTHERN BARBARIANS'", 'title', cy=140), R.fade(t, 0.2, d + 1))
+    def f(t):   # the whole pair for the whole question, drifting in 3 %: the viewer searches; the answer (zoom) comes in SC-2 (owner, v5)
+        fr = R.rgba(R.move(SCREEN, [(0, WIDE), (d, R.wide(SCREEN, 0.03))], t))
+        R.put(fr, R.text("FIND THE 'SOUTHERN BARBARIANS'", 'title', cy=TOP_CY), R.fade(t, 0.2, d + 1))
         R.put(fr, R.text(CREDIT_REAL, 'credit'), R.fade(t, 0.0, 3.0)); return fr
     return f
 def sc2(vo, d):
-    m = R.marks(vo, d); tp = R.at(vo, d, 'priests in black'); tw = R.at(vo, d, 'Wide brims')
-    K1 = [(0, WIDE), (0.2, WIDE), (2.0, HATS)]               # "Here they are": the zoom is the answer to SC-1
-    K2 = [(0, WIDE), (0.5, WIDE), (2.3, PRIESTS_BOX)]       # the priests are across the street: cut to the whole pair, zoom in
-    R.sound('whoosh', 0.1, 2.0); R.sound('chime', tw); R.sound('whoosh', tp + 0.4, 2.0); R.sound('chime', tp + 2.3)
+    tp = R.at(vo, d, 'priests in black'); tw = R.at(vo, d, 'Wide brims'); tP = R.at(vo, d, "They're almost"); tm = R.at(vo, d, 'and the priests with them')
+    t2 = tp - 0.9                                             # cut back early: the priests are on screen as they are named
+    K1 = [(0, R.wide(SCREEN, 0.03)), (0.1, R.wide(SCREEN, 0.03)), (2.4, HATS)]   # "Here they are": the zoom is the answer to SC-1
+    K2 = [(0, WIDE), (0.2, WIDE), (2.3, PRIESTS_BOX)]       # the priests are across the street: cut to the whole pair, zoom in
+    R.sound('whoosh', 0.15, 1.5); R.sound('chime', tw - 0.4); R.sound('whoosh', t2 + 0.25, 1.4); R.sound('chime', tP - 0.4)
     def f(t):
-        fr = go(K1, t) if t < tp else go(K2, t - tp)
-        R.spot(fr, SPOT_HATS, R.fade(t, tw, tp, 0.4)); R.spot(fr, SPOT_PRIESTS, R.fade(t, tp + 2.3, d - 0.6, 0.4))
-        R.put(fr, R.text('PORTUGUESE', 'title', cy=R.TITLE_LOW_CY), R.fade(t, m[2], d + 1)); return fr
+        fr = go(K1, t) if t < t2 else go(K2, t - t2)
+        R.spot(fr, SPOT_HATS, R.fade(t, tw - 0.2, t2, 0.4)); R.spot(fr, SPOT_PRIESTS, R.fade(t, t2 + 2.2, d - 0.6, 0.4))
+        R.put(fr, R.text('ALMOST CERTAINLY PORTUGUESE', 'title', cy=R.TITLE_LOW_CY), R.fade(t, tP, tm)); return fr
     return f
 def sc3(vo, d):
     K = [(0, WIDE), (0.6, WIDE), (2.8, SHIP_LOW), (4.0, SHIP_LOW), (d, SHIP_MAST)]   # cut to the whole pair, zoom to the ship, tilt up the mast
-    R.sound('whoosh', 0.5, 2.4); R.sound('sea', 1.5, d - 1.5)
+    R.sound('whoosh', 0.6, 1.8); R.sound('sea', 1.5, d - 1.5)
     def f(t):
         fr = go(K, t)
         R.put(fr, R.text("NANBAN: 'SOUTHERN BARBARIANS'", 'title'), R.fade(t, R.at(vo, d, 'The Japanese word'), d + 1)); return fr
@@ -82,43 +85,48 @@ def figure(dr, x, base, h, a):
     dr.rectangle([x - h * 0.09, base - h * 0.47, x - h * 0.015, base], fill=c); dr.rectangle([x + h * 0.015, base - h * 0.47, x + h * 0.09, base], fill=c)
 def sc10(vo, d):
     t300 = R.at(vo, d, 'with more than three hundred')
-    sw = 760; sh = int(sw * 146.7 / 337.2); x0 = 50; base = 860 + sh // 2   # one screen drawn to its real proportions
+    sw = 680; sh = int(sw * 146.7 / 337.2); x0 = 60; base = 860 + sh // 2   # one screen drawn to its real proportions
     small = TOP.resize((sw, sh), Image.LANCZOS)
     def f(t):
         fr = Image.new('RGBA', (R.W, R.H), R.BG + (255,)); a = R.ease(t / 0.6)
         fr.paste(small, (x0, base - sh)); dr = ImageDraw.Draw(fr)
-        ph = int(sh * 170 / 146.7); figure(dr, x0 + sw + 120, base, ph, R.ease((t - 1.0) / 0.6)); R.mark((x0 + sw + 60, base - ph, x0 + sw + 180, base), 'scale figure')
+        ph = int(sh * 170 / 146.7); fx = x0 + sw + 110; figure(dr, fx, base, ph, R.ease((t - 1.0) / 0.6)); R.mark((fx - 60, base - ph, fx + 60, base), 'scale figure')
         dr.line([(x0, base + 30), (x0 + sw, base + 30)], fill=R.GOLD + (int(255 * a),), width=4)
         R.put(fr, R.text('EACH SCREEN: 3.37 METRES WIDE', 'title'), R.fade(t, 0.3, t300))
         R.put(fr, R.text('300+ FIGURES (CANON)', 'title'), R.fade(t, t300, d + 1))
-        lab = Image.new('RGBA', (R.W, R.H), (0, 0, 0, 0)); ImageDraw.Draw(lab).text((x0 + sw + 120, base + 60), 'FIGURE ≈ 1.7 M,\nFOR SCALE', font=ImageFont.truetype(R.REG(), 36), fill=(255, 255, 255, 230), anchor='ma', align='center')
+        lab = Image.new('RGBA', (R.W, R.H), (0, 0, 0, 0)); ImageDraw.Draw(lab).text((fx, base + 60), 'PERSON ≈ 1.7 M\nFOR SCALE', font=ImageFont.truetype(R.REG(), 40), fill=(255, 255, 255, 235), anchor='ma', align='center')
         R.put(fr, lab, R.fade(t, 1.0, d + 1)); return fr
     return f
 def sc4(vo, d):
     tw, tb = R.at(vo, d, 'Japanese faces'), R.at(vo, d, 'people on balconies'); END = (1800, 300, 1150)   # wide enough that the window faces stay above the subtitles all the way up
-    R.sound('whoosh', 0.7, tw - 0.6); R.sound('chime', tw + 0.2)
+    R.sound('whoosh', 0.8, 1.8); R.sound('chime', tw - 0.4)
     K = [(0, WIDE), (0.8, WIDE), (tw, WIN_A), (tb - 1.0, WIN_B), (tb + 1.4, END)]   # from the whole pair (after the drawing of SC-10); window to balcony is one straight move
     def f(t): return R.spot(go(K, t), SPOT_WINDOWS, R.fade(t, tw + 0.2, tb - 0.4, 0.4))   # no title: the faces are the picture
     return f
-def sc9(vo, d):
-    half = R.H // 2
+def sc9(vo, d):   # the whole pair, then the two sides lit one after the other as they are named (review v6: no split, no cut to close-ups)
+    ta, tw_, tx = R.at(vo, d, 'the people arriving'), R.at(vo, d, 'and the people watching'), R.at(vo, d, 'And the watching')
+    R.sound('tick', 0.0); R.sound('chime', ta - 0.4); R.sound('chime', tw_ - 0.4)
     def f(t):
-        fr = Image.new('RGBA', (R.W, R.H), R.BG + (255,))
-        fr.paste(R.move(SCREEN, [(0, (1420, 760, 1100)), (2.0, WIN_CLOSE)], t, w=R.W, h=half), (0, 0))   # each half zooms gently in from a wider view of its part
-        fr.paste(R.move(SCREEN, [(0, (870, 1106, 1000)), (2.0, HATS_LOW)], t, w=R.W, h=half, oy=half), (0, half))
-        ImageDraw.Draw(fr).rectangle([0, half - 3, R.W, half + 3], fill=(255, 255, 255, 230))
-        R.put(fr, R.text('THE WATCHERS', 'title', cy=110), R.fade(t, 1.4, d + 1))
-        R.put(fr, R.text('THE ARRIVALS', 'title', cy=half + 50), R.fade(t, 1.4, d + 1)); return fr
+        fr = whole(t)
+        R.spot(fr, SPOT_HATS, R.fade(t, ta - 0.2, tw_ - 0.1, 0.35)); R.spot(fr, SPOT_WINDOWS, R.fade(t, tw_ - 0.1, d + 1, 0.35))
+        R.put(fr, R.text('THE ARRIVALS', 'title', cy=TOP_CY), R.fade(t, ta - 0.2, tw_ - 0.1, 0.25))
+        R.put(fr, R.text('THE WATCHERS', 'title', cy=TOP_CY), R.fade(t, tw_ - 0.1, d + 1, 0.25)); return fr
     return f
-def sc5(vo, d):
+def sc5(vo, d):   # 'dressed in Portuguese style': the style itself, on the Portuguese of the painting, then back to the screens
+    ts, ta = R.at(vo, d, 'Some Japanese dressed'), R.at(vo, d, 'and artists painted')
+    K = [(0, WIDE), (ts - 0.4, WIDE), (ts + 1.9, HATS)]
+    R.sound('tick', 0.0); R.sound('whoosh', ts - 0.3, 1.8)
     def f(t):
-        fr = whole(t); R.put(fr, R.text('IT BECAME A FASHION', 'title', cy=140), R.fade(t, 0.3, d + 1))   # above the credit line at y 250
+        if t < ta: fr = go(K, t); R.spot(fr, SPOT_HATS, R.fade(t, ts + 1.7, ta, 0.4))
+        else: fr = whole(t - ta)
+        R.put(fr, R.text('IT BECAME A FASHION', 'title', cy=TOP_CY), R.fade(t, 0.3, ts + 0.5))
+        R.put(fr, R.text('THE STYLE: WIDE HATS, PUFFED TROUSERS', 'title', cy=R.TITLE_LOW_CY), R.fade(t, ts + 1.7, ta))
         R.put(fr, R.text('V&A · SHERMAN E. LEE, 1961', 'credit'), R.fade(t, 0.3, d + 1)); return fr
     return f
 def sc6(vo, d):
     t41 = R.at(vo, d, 'From 1641'); c = R.Clip(os.path.join(VID, 'clips', 'VA-04_map-dejima.mp4'))
     tb = R.at(vo, d, 'were barred'); K = [(0, WIDE), (0.3, WIDE), (2.6, SHIP_LOW)]
-    R.sound('whoosh', 0.2, 2.5); R.sound('sea', 0.8, t41 - 0.8, db=-3)   # in to the Portuguese ship of SC-3: the visitors who are shut out
+    R.sound('whoosh', 0.3, 1.8); R.sound('sea', 0.8, t41 - 0.8, db=-3); R.sound('tick', t41)   # in to the Portuguese ship of SC-3: the visitors who are shut out
     def f(t):
         if t < t41:
             fr = R.move(SCREEN, K, t); g = R.ease((t - tb) / 1.2)   # the colour drains as the ban is read (owner v3: a blurred backdrop left the frame empty for 6 s)
@@ -133,33 +141,36 @@ def sc7(vo, d):
         fr = whole(t)
         R.put(fr, R.text('NAGASAKI COLLECTOR → … → TOKYO → CLEVELAND, 1960', 'title', cy=230), R.fade(t, 0.3, d + 1)); return fr   # above the pair
     return f
-def sc8(vo, d):
-    t_copy = R.at(vo, d, 'In 2025'); half = R.W // 2
+def sc8(vo, d):   # three full-frame beats on the original (review v6: the empty 'copy' half is gone); no picture of the copy, so it says so
+    t25, tk, tn = R.at(vo, d, 'In 2025'), R.at(vo, d, 'Kyoto craftsmen'), R.at(vo, d, 'and it went to Nagasaki')
+    K = [(0, WIDE), (2.4, GOLD)]
+    R.sound('tick', 0.0); R.sound('tick', t25); R.sound('whoosh', tk + 0.05, 1.8); R.sound('tick', tn)
     def f(t):
-        fr = Image.new('RGBA', (R.W, R.H), R.BG + (255,))
-        fr.paste(R.move(SCREEN, [(0, (IW / 2, IH / 2, IH)), (2.0, LEFT_ORIG)], t, w=half, h=R.H), (0, 0)); dr = ImageDraw.Draw(fr)   # from the full height of the pair
-        a = R.ease((t - t_copy) / 0.6)
-        if a > 0:
-            dr.rectangle([half + 60, 520, R.W - 60, 1200], outline=R.GOLD + (int(255 * a),), width=6); R.mark((half + 54, 514, R.W - 54, 1206), 'copy frame')
-        dr.rectangle([half - 3, 0, half + 3, R.H], fill=(255, 255, 255, 230))
-        R.put(fr, R.text('ORIGINAL · CLEVELAND', 'title', 40, half - 20, cy=R.TITLE_CY), R.fade(t, 2.0, d + 1))   # after the zoom-in: on the way the faces cross the title band
-        R.put(fr, R.text('COPY · NAGASAKI · 2025', 'title', half + 20, R.W - 40, cy=R.TITLE_CY), R.fade(t, t_copy, d + 1))   # the long word overflowed the half frame
-        lab = Image.new('RGBA', (R.W, R.H), (0, 0, 0, 0)); ImageDraw.Draw(lab).text(((half + R.W) / 2, 860), 'HIGH-RESOLUTION\nCOPY', font=ImageFont.truetype(R.REG(), 36), fill=R.GOLD + (255,), anchor='mm', align='center')
-        R.put(fr, lab, R.fade(t, t_copy + 0.3, d + 1)); return fr
+        if t < tk: fr = whole(t)
+        elif t < tn: fr = go(K, t - tk)
+        else: fr = whole(t - tn)
+        R.put(fr, R.text('ORIGINAL · CLEVELAND', 'title', cy=TOP_CY), R.fade(t, 0.3, t25))
+        R.put(fr, R.text('2025: A HIGH-RESOLUTION COPY', 'title', cy=TOP_CY), R.fade(t, t25, tk))
+        R.put(fr, R.text('FINISHED WITH GOLD IN KYOTO', 'title', cy=TOP_CY), R.fade(t, tk + 2.1, tn))
+        R.put(fr, R.text('THE COPY → NAGASAKI', 'title', cy=TOP_CY), R.fade(t, tn, d + 1))
+        R.put(fr, R.text('Shown: the original', 'credit'), max(R.fade(t, t25, tk), R.fade(t, tk + 2.4, d + 1))); return fr   # off during the zoom: the priests cross its corner
     return f
-CARD = ['ARRIVAL OF THE "SOUTHERN BARBARIANS"', 'Japan, c. 1600 · pair of six-panel folding screens', 'Ink, colour and gold on paper · each 146.7 × 337.2 cm', 'The Cleveland Museum of Art · 1960.193', 'Narration: AI voice']
+CARD = ['ARRIVAL OF THE "SOUTHERN BARBARIANS"', 'Japan, c. 1600 · The Cleveland Museum of Art, 1960.193', 'Narration: AI voice']   # three lines a phone can read in 4 s (review v6)
 def card_layer():
     L = Image.new('RGBA', (R.W, R.H), (0, 0, 0, 0)); d = ImageDraw.Draw(L)
-    d.rectangle([90, 1080, R.W - 90, 1560], fill=(18, 22, 26, 225), outline=R.GOLD + (255,), width=3)
-    y = 1130
+    d.rectangle([70, 880, R.W - 70, 1260], fill=(18, 22, 26, 235), outline=R.GOLD + (255,), width=3)
+    y = 925
     for i, ln in enumerate(CARD):
-        f = ImageFont.truetype(R.BOLD() if i == 0 else R.REG(), 40 if i == 0 else 32)
-        d.text((R.W / 2, y), ln, font=f, fill=(R.GOLD if i == 0 else R.WHITE) + (255,), anchor='mt'); y += 70 if i == 0 else 56
+        size = 46 if i == 0 else 40; f = ImageFont.truetype(R.BOLD() if i == 0 else R.REG(), size)
+        while i == 0 and d.textlength(ln, font=f) > R.W - 200: size -= 2; f = ImageFont.truetype(R.BOLD(), size)
+        for part in ([ln] if d.textlength(ln, font=f) <= R.W - 200 else ln.split(' · ', 1)):   # a long line breaks at its first ' · '
+            d.text((R.W / 2, y), part, font=f, fill=(R.GOLD if i == 0 else R.WHITE) + (255,), anchor='mt'); y += 64
+        y += 24
     return L
 def sc11(vo, d):
-    CL = card_layer(); t_card = d - 3.0; tw = R.at(vo, d, 'look for the people watching'); tf = R.at(vo, d, 'Those faces in the windows')
+    CL = card_layer(); t_card = d - 4.0; tw = R.at(vo, d, 'look for the people watching'); tf = R.at(vo, d, 'Those faces in the windows')
     K = [(0, WIDE), (0.6, WIDE), (tw + 1.4, WIN_CLOSE)]   # in to the watchers; the card cuts back to the whole pair
-    R.sound('whoosh', 0.5, tw + 1.0); R.sound('chime', tf)
+    R.sound('tick', 0.0); R.sound('whoosh', 0.5, 1.6); R.sound('chime', tf - 0.4); R.sound('tick', t_card)
     def f(t):
         fr = go(K, t) if t < t_card else whole(t - t_card)
         R.spot(fr, SPOT_WINDOWS, R.fade(t, tf, t_card, 0.4))

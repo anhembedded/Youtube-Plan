@@ -93,9 +93,10 @@ def spot(fr, box, a, dim=0.6, pad=24, soft=36):
 # A segment factory calls sound(kind, t, ...) with scene seconds; run() collects them in play order for the final mix.
 # Levels are dB relative to the loudness of the voice, so effects stay under the narration whatever the voice level.
 SFX, _OFFSET = [], [0.0]
-SFX_DB = {'whoosh': -17, 'chime': -15, 'sea': -27}
+SFX_DB = {'whoosh': -19, 'chime': -20, 'sea': -27, 'tick': -22}
 def sound(kind, t, dur=None, db=0.0):
-    """Schedule a synthesised effect: 'whoosh' (a camera zoom), 'chime' (a spotlight), 'sea' (a bed of waves for dur s)."""
+    """Schedule a synthesised effect: 'whoosh' (a camera zoom), 'chime' (a spotlight; put it in the pause before the
+    phrase, not on its first syllable), 'tick' (a card or layout change), 'sea' (a bed of waves for dur s)."""
     SFX.append((kind, _OFFSET[0] + t, dur, db))
 
 def _synth(kind, dur, sr, rng):
@@ -110,6 +111,10 @@ def _synth(kind, dur, sr, rng):
         n = int(sr * (dur or 2.2)); t = np.arange(n) / sr
         y = sum(g * np.sin(2 * np.pi * 523.25 * m * t) * np.exp(-t / (0.9 / m)) for m, g in ((1, 1.0), (2.0, 0.3), (3.01, 0.12)))
         return y * np.minimum(1, t / 0.012)
+    if kind == 'tick':
+        n = int(sr * 0.09); t = np.arange(n) / sr; x = rng.standard_normal(n)
+        y = np.convolve(x, np.ones(6) / 6, 'same') - np.convolve(x, np.ones(40) / 40, 'same')   # band-limited click
+        return (y + 0.5 * np.sin(2 * np.pi * 1800 * t)) * np.exp(-t / 0.018)
     if kind == 'sea':
         n = int(sr * dur); w = np.cumsum(rng.standard_normal(n)); w -= np.convolve(w, np.ones(sr // 4) / (sr // 4), 'same')   # brown noise, drift removed
         t = np.arange(n) / sr; env = 0.6 + 0.4 * np.sin(2 * np.pi * 0.11 * t) ** 2
@@ -140,6 +145,12 @@ _PAD = {}
 def _show(img, left, top, cw, w, h):
     """Scale the crop to w x h at sub-pixel precision. A crop reaching past the image is taken from a copy
     of the image on a margin of background colour (made once), so a zoom out of the wide view does not shake."""
+    k = 1
+    while k < 8 and cw / w >= 3 * k: k *= 2            # a wide view samples a pre-reduced copy (still at least 1.5 source pixels per output pixel)
+    if k > 1:
+        key = (id(img), k)
+        if key not in _PAD: _PAD[key] = img.reduce(k)
+        img, left, top, cw = _PAD[key], left / k, top / k, cw / k
     IW, IH = img.size; chh = cw * h / w
     px, py = max(0, -left, left + cw - IW), max(0, -top, top + chh - IH)
     if px > 1e-6 or py > 1e-6:
@@ -192,6 +203,16 @@ def path(keys, t):
             return (lerp(a[0], b[0], u), lerp(a[1], b[1], u), a[2] * (b[2] / a[2]) ** u)
     return keys[-1][1]
 
+def _balance(text, font, maxw, d):
+    """Two lines of about equal width, broken after punctuation when that costs little."""
+    ws = text.split(); best = None
+    for i in range(1, len(ws)):
+        a, b = ' '.join(ws[:i]), ' '.join(ws[i:]); wa, wb = d.textlength(a, font=font), d.textlength(b, font=font)
+        if max(wa, wb) > maxw: continue
+        cost = abs(wa - wb) - (0.25 * maxw if ws[i - 1][-1] in ',;:—' else 0)
+        if best is None or cost < best[0]: best = (cost, [a, b])
+    return best[1] if best else _wrap(text, font, maxw, d)
+
 def _wrap(text, font, maxw, d):
     out, cur = [], ''
     for w_ in text.split():
@@ -223,7 +244,7 @@ def text(txt, kind, x0=SAFE_L, x1=SAFE_R, cy=TITLE_CY):
     L = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(L)
     SH = Image.new('RGBA', (W, H), (0, 0, 0, 0)); ds = ImageDraw.Draw(SH)
     if kind == 'credit':
-        f = ImageFont.truetype(REG(), 30); tw = d.textlength(txt, font=f)
+        f = ImageFont.truetype(REG(), 36); tw = d.textlength(txt, font=f)
         ds.text((x1 - tw + 2, 252), txt, font=f, fill=(0, 0, 0, 200), stroke_width=4, stroke_fill=(0, 0, 0, 200))
         d.text((x1 - tw, 250), txt, font=f, fill=(255, 255, 255, 217))
         SH = SH.filter(ImageFilter.GaussianBlur(3)); SH.alpha_composite(L); SH.info["bbox"] = _ink(SH); _cache[key] = SH; return SH
@@ -237,7 +258,9 @@ def text(txt, kind, x0=SAFE_L, x1=SAFE_R, cy=TITLE_CY):
             size -= 6
         lh = size * 1.15; top = cy - lh * len(lines) / 2
     else:
-        f = ImageFont.truetype(REG(), SUB_SIZE); lines = _wrap(txt, f, x1 - x0, d); lh = SUB_SIZE * 1.3; top = SUB_BOTTOM - lh * len(lines)
+        f = ImageFont.truetype(REG(), SUB_SIZE); lines = _wrap(txt, f, x1 - x0, d); lh = SUB_SIZE * 1.3
+        if len(lines) == 2: lines = _balance(txt, f, x1 - x0, d)   # no one-word orphan on the second line (review of video 02 v6)
+        top = SUB_BOTTOM - lh * len(lines)
         if len(lines) > 2: sys.exit(f'subtitle over two lines: {txt!r}')
     for i, ln in enumerate(lines): _line(d, ds, ((x0 + x1) / 2, top + i * lh), ln, f, WHITE, 2)
     SH = SH.filter(ImageFilter.GaussianBlur(6)); SH.alpha_composite(L); SH.info["bbox"] = _ink(SH); _cache[key] = SH; return SH
