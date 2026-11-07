@@ -101,7 +101,7 @@ def sc9(vo, d):
     return f
 def sc5(vo, d):
     def f(t):
-        fr = whole(t); R.put(fr, R.text('IT BECAME A FASHION', 'title', cy=140)   # above the credit line at y 250, R.fade(t, 0.3, d + 1))
+        fr = whole(t); R.put(fr, R.text('IT BECAME A FASHION', 'title', cy=140), R.fade(t, 0.3, d + 1))   # above the credit line at y 250
         R.put(fr, R.text('V&A · SHERMAN E. LEE, 1961', 'credit'), R.fade(t, 0.3, d + 1)); return fr
     return f
 def sc6(vo, d):
