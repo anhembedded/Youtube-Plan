@@ -57,6 +57,14 @@ def wide(t): return R.wide(SCREEN, 0.03 * R.ease(t / 10))   # calm push-in, 3 % 
 def whole(t): return R.rgba(R.move(SCREEN, [(0, WIDE), (10, wide(10))], t))
 def go(keys, t): return R.rgba(R.move(SCREEN, keys, t))
 
+# Zoom 150% panoramic framing & glide (mobile-first / eliminates dead black bars):
+# At ch = 4029 px, painting fills 77 % of frame height (instead of 51 % in WIDE),
+# providing a slow, continuous panorama glide across the screens so the viewer can enjoy the painting.
+CH_150 = int(WIDE[2] / 1.5)   # 4029 px crop height
+def glide_150(t, dur=10.0, start_x=1250, end_x=2150):
+    k = [(0, (start_x, 1550, CH_150)), (dur, (end_x, 1550, CH_150))]
+    return R.rgba(R.move(SCREEN, k, t))
+
 def sc1(vo, d):
     def f(t):   # Visual purpose: search the full pair of screens; calm 3 % drift; credit fits cleanly inside [SAFE_L, SAFE_R] at y=195
         fr = R.rgba(R.move(SCREEN, [(0, WIDE), (d, R.wide(SCREEN, 0.03))], t))
@@ -131,7 +139,7 @@ def sc9(vo, d):   # Hinge scene at 52s: both Arrivals (left) & Watchers (right) 
         R.put(fr, R.text('THE ARRIVALS', 'title', cy=TOP_CY), R.fade(t, ta - 0.4, tw_ - 0.1, 0.25))
         R.put(fr, R.text('THE WATCHERS', 'title', cy=TOP_CY), R.fade(t, tw_ - 0.1, d + 1, 0.25)); return fr
     return f
-def sc5(vo, d):   # 'dressed in Portuguese style': zooms in early from UPPER_WIDE_B, holds HATS for 4.2 s, then crossfades smoothly to WIDE
+def sc5(vo, d):   # 'dressed in Portuguese style': zooms in early from UPPER_WIDE_B, holds HATS for 4.2 s, then crossfades smoothly to 150% glide
     ts, ta = R.at(vo, d, 'Some Japanese dressed'), R.at(vo, d, 'and artists painted')
     t_arr = ts + 0.3; t_xf = d - 2.2   # arrives at HATS at ~2.8 s and holds until 7.0 s (4.2 s hold!) before a 0.5 s crossfade
     K = [(0, UPPER_WIDE_B), (0.6, UPPER_WIDE_B), (t_arr, HATS), (d, HATS)]
@@ -139,8 +147,10 @@ def sc5(vo, d):   # 'dressed in Portuguese style': zooms in early from UPPER_WID
     def f(t):
         def _close(tt):
             im = go(K, tt); R.spot(im, SPOT_HATS, R.fade(tt, t_arr - 0.1, t_xf, 0.4)); return im
-        fr = R.crossfade(_close, lambda tt: whole(tt - t_xf), t, t_xf, 0.5)
-        R.put(fr, R.text('IT BECAME A FASHION', 'title', cy=TOP_CY), R.fade(t, 0.2, 1.5))
+        def _glide(tt):
+            return glide_150(tt, d - t_xf, start_x=1300, end_x=1800)
+        fr = R.crossfade(_close, _glide, t, t_xf, 0.5)
+        R.put(fr, R.text('IT BECAME A FASHION', 'title', cy=TOP_CY), R.fade(t, 0.2, 1.2))
         R.put(fr, R.text('THE STYLE: WIDE HATS, PUFFED TROUSERS', 'title', cy=TOP_CY), R.fade(t, t_arr - 0.1, t_xf))
         R.put(fr, R.text('V&A · SHERMAN E. LEE, 1961', 'credit'), R.fade(t, 0.3, d + 1)); return fr
     return f
@@ -159,8 +169,8 @@ def sc6(vo, d):
         return fr
     return f
 def sc7(vo, d):
-    def f(t):   # Motion budget: calm hold on WIDE (3 % drift) so the viewer can read the 300-year provenance chain
-        fr = whole(t)
+    def f(t):   # Motion budget: calm 150% panoramic glide across the screens (no dead black bars) while reading the 300-year provenance chain
+        fr = glide_150(t, d, start_x=1200, end_x=2200)
         R.put(fr, R.text('NAGASAKI COLLECTOR → … → TOKYO → CLEVELAND, 1960', 'title', cy=230), R.fade(t, 0.3, d + 1)); return fr
     return f
 def sc8(vo, d):   # Three beats with smooth crossfades; disclosure caption sits cleanly in the top-right credit slot during the 2025 copy beats
@@ -169,14 +179,16 @@ def sc8(vo, d):   # Three beats with smooth crossfades; disclosure caption sits 
     K_gold = [(0, GOLD_A), (tn - tk + 0.5, GOLD_B)]
     R.sound('tick', 0.0); R.sound('tick', t25); R.sound('whoosh', tk, 1.2); R.sound('tick', tn)
     def f(t):
+        def _nagasaki_glide(tt):
+            return glide_150(tt, d - tn, start_x=1850, end_x=1450)
         if t < tn:
             fr = R.crossfade(lambda tt: go(K_orig, tt), lambda tt: go(K_gold, tt - tk), t, tk, 0.45)
         else:
-            fr = R.crossfade(lambda tt: go(K_gold, tt - tk), lambda tt: whole(tt - tn), t, tn, 0.45)
+            fr = R.crossfade(lambda tt: go(K_gold, tt - tk), _nagasaki_glide, t, tn, 0.45)
         R.put(fr, R.text('ORIGINAL · CLEVELAND', 'title', cy=TOP_CY), R.fade(t, 0.2, t25))
         R.put(fr, R.text('2025: A HIGH-RESOLUTION COPY', 'title', cy=TOP_CY), R.fade(t, t25, tk))
         R.put(fr, R.text('GILDED IN KYOTO', 'title', cy=TOP_CY), R.fade(t, tk + 0.2, tn))
-        R.put(fr, R.text('THE COPY → NAGASAKI', 'title', cy=TOP_CY), R.fade(t, tn + 0.2, d + 1))
+        R.put(fr, R.text('THE COPY → NAGASAKI', 'title', cy=230), R.fade(t, tn + 0.2, d + 1))
         R.put(fr, R.text('Shown here: the c. 1600 original in Cleveland', 'credit'), R.fade(t, t25, d + 1)); return fr
     return f
 CARD = ['ARRIVAL OF THE "SOUTHERN BARBARIANS"', 'Japan, c. 1600 · The Cleveland Museum of Art, 1960.193', 'Narration: AI voice']
@@ -198,7 +210,9 @@ def sc11(vo, d):
     def f(t):
         def _win(tt):
             im = go(K, tt); R.spot(im, SPOT_WINDOWS, R.fade(tt, tf, t_card, 0.4)); return im
-        fr = R.crossfade(_win, lambda tt: whole(tt - t_card), t, t_card, 0.5)
+        def _card_bg(tt):
+            return glide_150(tt, 4.0, start_x=1500, end_x=1700)
+        fr = R.crossfade(_win, _card_bg, t, t_card, 0.5)
         R.put(fr, CL, R.fade(t, t_card + 0.5, d + 1)); return fr
     return f
 
