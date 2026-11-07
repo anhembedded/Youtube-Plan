@@ -64,6 +64,7 @@ Trang theo dõi cho owner (tự sinh từ các sổ): [Docs/Status.md](Status.md
 | [Gói giao việc dựng video thử 01 AMN-8](Niches/AMN-8_Museum-Object-Stories/Videos/dong-duong-planetary-deity-2026/Editor-Brief.md) | 3 De-risk (AMN-8, EPIC-006D) | Chưa gửi: chờ file giọng |
 | [Brief video thử 02 AMN-8 (bình phong namban)](Niches/AMN-8_Museum-Object-Stories/Videos/namban-screen-2026/Pilot-Brief.md) | 3 De-risk (AMN-8, EPIC-006J) | 0.1: trạng thái PB theo S-2 0.3 |
 | [S-2 AMN-8: dữ kiện và kịch bản video thử 02](Niches/AMN-8_Museum-Object-Stories/Videos/namban-screen-2026/S2_facts-and-script.md) | 3 De-risk (AMN-8, EPIC-006J) | 0.3: kiểm độc lập lần 2 đạt; chờ owner duyệt |
+| [Dấu hiệu tin cậy AMN-8](Niches/AMN-8_Museum-Object-Stories/Research/Trust-Signals.md) | 3 De-risk (AMN-8, EPIC-006J) | 0.1 Đề xuất, chờ owner chọn |
 | [Kết quả video thử 02 AMN-8 (bình phong namban)](Niches/AMN-8_Museum-Object-Stories/Videos/namban-screen-2026/Results.md) | 3 De-risk (AMN-8, EPIC-006J) | Draft: bảng giờ làm, chưa có số đo |
 | [AMN-5 Vietnamese Legends for Sleep](Niches/AMN-5_Vietnamese-Legends-for-Sleep/Niche.md) | 2 Discover | 0.1 Ứng viên 1 |
 | [AMN-6 Asia Through Old Travelogues](Niches/AMN-6_Asia-Through-Old-Travelogues/Niche.md) | 2 Discover | 0.1 Ứng viên 2, chờ |
@@ -431,6 +432,9 @@ Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. R
 | SRC-221 | Canon, thông cáo 7/3/2025: bản sao độ phân giải cao của "Arrival of the Southern Barbarians" (Cleveland) tặng tỉnh Nagasaki, Tsuzuri Project giai đoạn 17; hơn 300 nhân vật; Nagami Tokutarō — https://global.canon/en/news/2025/20250307.html; lưu ở `Docs/Evidence/SRC-221.txt` | Canon Inc. | 2026-11-07 |
 | SRC-222 | Canon Tsuzuri Project, trang tác phẩm "Namban Screens": mô tả hai bình phong, Nagami Tokutarō (1890–1950), bán khoảng 1934 — https://global.canon/en/tsuzuri/works/nanban/; lưu ở `Docs/Evidence/SRC-222.txt` | Canon Inc. | 2026-11-07 |
 | SRC-223 | Wikipedia, "Nanban trade": người Bồ Đào Nha đến Tanegashima năm 1543; chữ Nanban mượn từ chữ Hán Nanman; Dejima sau 1639. Bách khoa thứ cấp (L1) — https://en.wikipedia.org/wiki/Nanban_trade; lưu ở `Docs/Evidence/SRC-223.txt` | Wikipedia | 2026-11-07 |
+| SRC-224 | YouTube Help, "Disclosing use of GenAI content" (đọc lại SRC-192) — https://support.google.com/youtube/answer/14328491 : khai báo nội dung AI "that seems realistic"; nhãn âm thanh AI không phải nhạc ở mô tả mở rộng; tự gắn nhãn khi có C2PA, không đổi được; phạt khi thường xuyên không khai báo; lưu ở `Docs/Evidence/SRC-224.txt` | Trang chính thức YouTube | 2026-11-07 |
+| SRC-225 | Cleveland Museum of Art, "Open Access" (đọc lại SRC-127) — https://www.clevelandart.org/open-access : CC0 không bắt ghi nguồn; dạng ghi nguồn gợi ý; ghi nguồn không có nghĩa bảo tàng xác nhận; không dùng nhãn hiệu; lưu ở `Docs/Evidence/SRC-225.txt` | Trang chính thức bảo tàng | 2026-11-07 |
+| SRC-226 | Đo của trợ lý: file giọng ElevenLabs VA-13 (video 01) có chữ ký C2PA, kiểu nguồn "trainedAlgorithmicMedia"; bản cuối v5 không có C2PA; lưu ở `Docs/Evidence/SRC-226.txt` | Trợ lý, đo trên file trong repo | 2026-11-07 |
 | SRC-74 | Podcastor, "How to Start a True Crime YouTube Channel" — https://podcastor.ai/blog/how-to-start-a-true-crime-youtube-channel | Hướng dẫn của công ty bán công cụ (Assumption) | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-74.txt); nguồn an toàn hơn và cảnh báo AP, Reuters |
 
 ## 8. Case studies (Hồ sơ tình huống thực chiến)

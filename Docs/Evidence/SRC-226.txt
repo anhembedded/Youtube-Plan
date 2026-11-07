@@ -1,0 +1,16 @@
+Đo ngày 2026-11-07 bằng strings và grep -a trên file trong repo.
+== Docs/Niches/AMN-8_Museum-Object-Stories/Videos/dong-duong-planetary-deity-2026/clips/VA-13_voice.mp3 ==
+application/c2pa
+c2pa
+c2pa manifest store
+jumdc2pa
+c2pa
+urn:c2pa:1a38ed2e-c5a9-4ea0-b201-1087cc21d5f7
+c2pa.assertions
+c2pa.actions.v2
+factionlc2pa.createdqdigitalSourceTypexFhttp://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia
+c2pa.hash.data
+c2pa.claim.v2
+jinstanceIDx,xmp:iid:ff589114-6727-4b46-8796-ebbe5292e747tclaim_generator_info
+== Docs/Niches/AMN-8_Museum-Object-Stories/Videos/dong-duong-planetary-deity-2026/final/amn8-01-dong-duong-planetary-deity-v5.mp4: số dòng chứa 'c2pa' ==
+0
