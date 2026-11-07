@@ -1,0 +1,87 @@
+# Định vị, Lưỡi dao Biên tập, Văn phong, Dấu hiệu Tin cậy & Nguyên tắc AX Chính thức (`CH-6` đến `CH-10`)
+
+| Trường | Giá trị |
+| :--- | :--- |
+| Phiên bản | 1.0 (2026-11-07) |
+| Trạng thái | **Chính thức (Official)** — kim chỉ nam biên tập và sản xuất cho mọi video của AMN-8 |
+| Chỉ mục kênh | [`Channel/README.md`](README.md) (`CH-6` đến `CH-10`, `AX-1` đến `AX-11`) |
+| Nguồn khảo sát (`Research/`) | [Research/Discover.md](../Research/Discover.md), [Research/S1_object-shortlist.md](../Research/S1_object-shortlist.md), [Research/Tone-Discover.md](../Research/Tone-Discover.md), [Research/Trust-Signals.md](../Research/Trust-Signals.md) |
+| Quyết định phê duyệt | [D-025](../../../Decisions/D-025_amn8-pilot-voice-nichalia-schwartz.md), [D-029](../../../Decisions/D-029_subtitles-lower-focal-point-higher.md), [D-033](../../../Decisions/D-033_trust-signals-and-c2pa.md), [D-034](../../../Decisions/D-034_channel-tone-warm-conversational.md), [D-035](../../../Decisions/D-035_audience-lens-and-review-process.md), [D-036](../../../Decisions/D-036_editorial-razor-and-positioning-c.md) |
+
+## At a glance
+| | |
+| :--- | :--- |
+| Mục đích | Tập hợp tại một nơi toàn bộ các nguyên lý biên tập, văn phong, thông số giọng/hình và dấu hiệu tin cậy đã được chốt từ [`../Research/`](../Research/Discover.md) để người viết kịch bản, người dựng và người kiểm độc lập áp dụng thống nhất |
+| Khác với `Research/` | Không chứa các phương án văn phong bị loại (`OPT-B`, `OPT-C`, `OPT-D` trong `Tone-Discover.md`) hay dữ liệu khảo sát đối thủ; chỉ giữ quy định chính thức đã được owner phê duyệt |
+| Tiếp theo | Mọi `Pilot-Brief.md` và kịch bản `S-2` trong [`../Videos/`](../Videos/namban-screen-2026/Pilot-Brief.md) bắt buộc tuân thủ các mã `CH-6`..`CH-10` và `AX-1`..`AX-11` tại đây |
+
+---
+
+## 1. `CH-6` — Định vị Kênh và Bộ lọc Chọn Hiện vật Đầu vào
+- **Nguồn nghiên cứu & Quyết định:** [Research/Discover.md §3, §4.1](../Research/Discover.md), [Research/S1_object-shortlist.md §1](../Research/S1_object-shortlist.md#1-cách-lập); phê duyệt tại [D-014](../../../Decisions/D-014_allow-cc0-museum-images.md), [D-035](../../../Decisions/D-035_audience-lens-and-review-process.md), [D-036](../../../Decisions/D-036_editorial-razor-and-positioning-c.md).
+
+1. **Niềm tin cốt lõi & Định vị (*A new way of seeing*):**
+   > *"Don't just show people what an object is. Show them something they didn't notice before."* (owner, `SRC-235`)
+   - Hiện vật không phải những vật thể câm lặng của lịch sử; chúng là dấu vết của đời sống con người, niềm tin, tham vọng, sự giao lưu và cách các nền văn hóa nhìn nhận thế giới.
+   - Kênh `Objects of Asia` không chỉ cung cấp thông tin danh mục bảo tàng, mà giúp người xem **học cách đọc hiện vật** qua những lớp ý nghĩa bị bỏ qua.
+2. **Bộ lọc 5 điều kiện bắt buộc khi chọn một hiện vật làm video (`S-1`):**
+   - **Pháp lý ảnh (`D-014`):** Bản ghi của bảo tàng ghi rõ giấy phép **CC0** (hoặc miền công cộng đã kiểm chứng), ảnh độ phân giải cao tải được trực tiếp.
+   - **Nguồn gốc sạch trước 1970 (`R-15`):** Bảo tàng sở hữu trước mốc Công ước UNESCO 17/11/1970 (hoặc có lịch sử sở hữu hợp pháp ngoài nước gốc trước ngày đó); không dính líu tới các nhà buôn cổ vật bị điều tra trả cổ vật (`SRC-135`).
+   - **Tôn trọng tôn giáo & văn hóa (`R-15`, `PB-8`):** Không dùng hài cốt người; không dùng tượng Phật đang được thờ phụng để tránh rủi ro xúc phạm tín ngưỡng.
+   - **Đủ độ sâu bằng chứng (`R-14`, `PB-1`):** Có ít nhất **2 nguồn** (ngoài bản ghi bảo tàng còn có sách chuyên khảo, bài học thuật hoặc bài của bảo tàng khác) để tổng hợp góc nhìn riêng.
+   - **Độ sắc của góc nhìn (`D-036`):** Có một câu hỏi, chi tiết trực quan trên vật, hoặc sự thay đổi cách hiểu theo thời gian đủ sức tạo ra một **Insight** đáng nhớ (không làm video chỉ vì món đồ đẹp).
+
+---
+
+## 2. `CH-7` — Ba tầng Giá trị, Lưỡi dao Biên tập và 6 Nguyên tắc Không đánh đổi
+- **Nguồn nghiên cứu & Quyết định:** [Research/Discover.md §4.7a](../Research/Discover.md#47a-trải-nghiệm-người-xem-ax-thêm-2026-11-07) (`AX-11`); phê duyệt tại [D-035](../../../Decisions/D-035_audience-lens-and-review-process.md), [D-036](../../../Decisions/D-036_editorial-razor-and-positioning-c.md), rút từ bài học [CS-009](../../../Case-Studies/CS-009_rule-bloat-vs-generative-principles-at-derisk.md).
+
+### 2.1. Cấu trúc Ba tầng (`S / C / I`)
+- **Surface (`S`):** Hiện vật là gì, niên đại, chất liệu, kích thước, chi tiết đang thấy trực tiếp trên màn hình.
+- **Context (`C`):** Bối cảnh lịch sử, văn hóa, con người làm ra/sử dụng và hành trình của hiện vật.
+- **Insight (`I`):** Một cách nhìn mới về hiện vật hoặc con người, nói gọn được trong **1 câu** ở đầu `Pilot-Brief.md`. Đoạn kết của video bắt buộc quay về Insight này.
+
+### 2.2. Lưỡi dao Biên tập (*Editorial Razor — Insight before information volume*)
+- **Một phát hiện sâu sắc giá trị hơn mười dữ kiện rời rạc.**
+- Bất kỳ dữ kiện `Surface` hay `Context` nào (dù đúng sự thật và thú vị trong nguồn) nếu làm một cảnh vượt quá **1 ý chính / khoảng 40 từ**, hoặc cạnh tranh làm loãng `Insight` trung tâm, thì **bắt buộc phải cắt bỏ** — tuyệt đối không giữ lại hết rồi cố viết một câu nối gượng ép ở cuối cảnh để lách qua bài kiểm quy trình.
+
+### 2.3. Sáu nguyên tắc biên tập không đánh đổi
+| Nguyên tắc | Quy tắc thực thi trong kịch bản và hình ảnh |
+| :--- | :--- |
+| **1. Truth before drama** | Không bóp méo, thổi phồng dữ kiện hay gán ghép nhân quả quá mức nguồn dẫn để tạo kịch tính |
+| **2. Context before judgment** | Không phán xét quá khứ, văn hóa hay tôn giáo bằng cách đơn giản hóa bối cảnh (`PB-8`) |
+| **3. Curiosity before certainty** | Không giả vờ biết điều nguồn chưa rõ; khi các nguồn mâu thuẫn hoặc khuyết tên người làm, nói thẳng là chưa rõ hoặc bỏ qua (`PB-2`) |
+| **4. Insight before information volume** | Ưu tiên chiều sâu của phát hiện trung tâm hơn số lượng dữ kiện liệt kê (`D-036`) |
+| **5. Respect before entertainment** | Không biến con người, trang phục hay tín ngưỡng thành đạo cụ gây cười hoặc giật gân (`D-034`, `PB-8`) |
+| **6. Transparency before authority** | Nêu rõ nguồn, phân biệt rõ dữ kiện của nguồn với lời bình/cách đọc của kênh (`AX-7`, `D-033`) |
+
+---
+
+## 3. `CH-8` — Văn phong, Giọng đọc và Kiểu dựng (House Style)
+- **Nguồn nghiên cứu & Quyết định:** [Research/Tone-Discover.md](../Research/Tone-Discover.md) (`OPT-A`), [Video-Workflow.md §2, §2b](../Workflow/Video-Workflow.md); phê duyệt tại [D-018](../../../Decisions/D-018_pilot01-script-font-and-q009.md), [D-025](../../../Decisions/D-025_amn8-pilot-voice-nichalia-schwartz.md), [D-029](../../../Decisions/D-029_subtitles-lower-focal-point-higher.md), [D-034](../../../Decisions/D-034_channel-tone-warm-conversational.md).
+
+| Hạng mục | Thông số chính thức | Nguồn / Quyết định |
+| :--- | :--- | :--- |
+| **Văn phong (Tone)** | **Kể chuyện trò chuyện ấm áp (*Warm Conversational*):** Xưng hô *"you"*, câu ngắn, mở bằng khoảng trống tò mò (đổi kiểu câu mở giữa các video để tránh lặp khuôn `PB-21`), chỉ đùa nhẹ về bản thân hiện vật, không đùa về văn hóa/tôn giáo | [Research/Tone-Discover](../Research/Tone-Discover.md) (`SRC-230`); [D-034](../../../Decisions/D-034_channel-tone-warm-conversational.md) |
+| **Giọng đọc AI** | **Nichalia Schwartz**, model **Eleven v4** (gói ElevenLabs Starter); từ riêng ghi phiên âm **IPA** giữa hai dấu `/…/`; danh sách thẻ giọng cho phép: `short pause, thoughtfully, somber, quietly, pause, softly, slowly` | [D-006](../../../Decisions/D-006_use-elevenlabs-starter-for-pilot.md), [D-025](../../../Decisions/D-025_amn8-pilot-voice-nichalia-schwartz.md) (`SRC-153`) |
+| **Âm lượng & Nhạc** | Giọng đọc chuẩn hóa khoảng **−14 LUFS** (hai lượt `loudnorm`); **không dùng nhạc nền** trong loạt thử để giữ nguyên biến đo lường | [Video-Workflow §1](../Workflow/Video-Workflow.md) |
+| **Khung hình & Hệ màu** | Video dọc **1080×1920**, H.264, hệ màu **BT.709**, dung lượng dưới **50 MiB** lưu trong repo | [D-028](../../../Decisions/D-028_store-videos-and-assistant-final-edit.md) |
+| **Font chữ & Bố cục** | Font **Be Vietnam Pro** (Bold 90 px cho tiêu đề, 48 px cho phụ đề); tâm điểm chi tiết khung cận đặt ở **`y = 860`**, đáy phụ đề ở **`y = 1460`**; kiểm tự động trên mọi khung hình đảm bảo chữ không đè lên vùng mặt nhân vật/tượng thờ | [D-018](../../../Decisions/D-018_pilot01-script-font-and-q009.md), [D-029](../../../Decisions/D-029_subtitles-lower-focal-point-higher.md), [CS-007](../../../Case-Studies/CS-007_visual-rule-checked-only-by-eye.md) |
+
+---
+
+## 4. `CH-9` — Năm Dấu hiệu Tin cậy và Quy tắc C2PA
+- **Nguồn nghiên cứu & Quyết định:** [Research/Trust-Signals.md](../Research/Trust-Signals.md); phê duyệt tại [D-033](../../../Decisions/D-033_trust-signals-and-c2pa.md) (2026-11-07).
+
+1. **Giây 0–3 (Góc trên bên phải):** Dòng chữ nhỏ `"Real museum photograph · [Tên bảo tàng]"` để khán giả biết ngay hình ảnh là ảnh chụp thật, không phải ảnh AI.
+2. **3 giây cuối (Thẻ hiện vật):** Ghi tên hiện vật, nước/niên đại, chất liệu, kích thước, tên bảo tàng, số hiệu (`accession number`) và dòng `"Narration: AI voice"`.
+3. **Đầu phần mô tả video:** Khối minh bạch chuẩn (xem [`Platform-Settings.md §2.2`](Platform-Settings.md#22-khung-mô-tả-video-chính-thức-khối-minh-bạch-d-033-ở-đầu-mô-tả)).
+4. **Bình luận ghim:** Câu hỏi tương tác + danh sách nguồn chính + lời mời báo lỗi công khai.
+5. **Trang giới thiệu kênh (`About / Description`):** Mục `"HOW WE MAKE THESE VIDEOS"` (xem [`Identity-and-Profile.md §3.1`](Identity-and-Profile.md#31-youtube-youtube-studio--customization--profile)).
+6. **Quy tắc chữ ký C2PA (Phương án A):** Bản video cuối cùng dựng qua `ffmpeg` không mang siêu dữ liệu C2PA của file âm thanh (`grep -c -a c2pa` trên file `.mp4` cuối phải ra `0`), kênh chủ động minh bạch bằng chữ để tránh nền tảng gắn nhãn tự động gây hiểu lầm hình ảnh hiện vật là AI (`SRC-224`, `SRC-226`).
+
+---
+
+## 5. `CH-10` — Bảng 11 Nguyên tắc Trải nghiệm Người xem (`AX-1` đến `AX-11`)
+- **Nguồn nghiên cứu & Quyết định:** [Research/Discover.md §4.7a](../Research/Discover.md#47a-trải-nghiệm-người-xem-ax-thêm-2026-11-07); phê duyệt tại [D-035](../../../Decisions/D-035_audience-lens-and-review-process.md) và cập nhật Lưỡi dao biên tập tại [D-036](../../../Decisions/D-036_editorial-razor-and-positioning-c.md).
+- Bản đầy đủ có cột truy vết từng mã nằm tại [`Channel/README.md §2`](README.md#2-chỉ-mục-các-nguyên-tắc-trải-nghiệm-người-xem-rút-từ-research-ax-1-đến-ax-11) và [`Research/Discover.md §4.7a`](../Research/Discover.md#47a-trải-nghiệm-người-xem-ax-thêm-2026-11-07). Mọi `Pilot-Brief.md` của ngách bắt buộc có mục `§1b. Trải nghiệm người xem` đối chiếu đủ 11 mã từ `AX-1` đến `AX-11`.

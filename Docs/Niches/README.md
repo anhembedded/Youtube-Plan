@@ -4,7 +4,7 @@
 | | |
 | :--- | :--- |
 | Tình trạng | Owner chưa chốt ngách. Đang làm: [AMN-8](AMN-8_Museum-Object-Stories/Niche.md) qua Gate 2, vào De-risk trước; [AMN-9](AMN-9_Jobs-Before-and-After-AI/Niche.md) Discover sau ([D-017](../Decisions/D-017_amn8-derisk-first-amn9-later.md)). Danh mục và quy tắc: [Strategy](../Project-Management/Strategy.md) |
-| Mỗi ngách có | thư mục riêng (`Niche.md`, các tài liệu chỉ của ngách đó, `Videos/`) và một epic Discover riêng; đổi ngách không đụng vào ngách khác |
+| Mỗi ngách có | thư mục riêng (`Niche.md`, `Channel/` cho thông số và nguyên tắc chính thức đã duyệt, `Research/` cho các bản khảo sát chưa chính thức, `Workflow/`, `Videos/`) và một epic Discover riêng; đổi ngách không đụng vào ngách khác |
 | Dùng chung cho mọi ngách (không sửa khi đổi ngách) | Khung và tiêu chí ở thư mục cổng [Discover](../Project-Management/Initiation-phase/Discover/Discover.md): [CR-22](../Project-Management/Initiation-phase/Discover/Frameworks/CR-22_Visual-Cost-Test.md), [Crime-Niche-Visual-Sourcing](AMN-2_Dark-Asian-Investigative/Research/Crime-Niche-Visual-Sourcing.md), [Niche-Red-Team](../Project-Management/Initiation-phase/Discover/Research/Niche-Red-Team.md) |
 
 ## Các ngách
@@ -68,11 +68,15 @@ Tiêu chí chọn ngách (nguồn duy nhất): [Niche-Criteria](../Project-Manag
 ## Quy ước thư mục
 ```text
 Docs/Niches/<mã ngách>_<tên>/
-  Niche.md                      nghiên cứu ngách
-  Videos/<chủ đề>-<năm>/        mỗi video một thư mục
-    Facts-and-Script.md         nguồn, bảng dữ kiện F-nn, lời đọc
-    Visual-Prompts.md           bảng cảnh, lời nhắc hình, hướng dẫn dựng
-    Results.md                  (sau này) số đo thật của owner
+  Niche.md                      tóm tắt ngách ở cấp cổng
+  Channel/                      hồ sơ CHÍNH THỨC của kênh (đã được owner duyệt từ Research)
+    README.md                   mục lục & sổ mã chính thức (CH-n, AX-n), nối ngược về Research/ và D-nnn
+    Identity-and-Profile.md     tên kênh, ảnh đại diện, mô tả YouTube/TikTok/Facebook (CH-1..CH-3)
+    Platform-Settings.md        cài đặt YouTube Studio, mặc định tải lên, nhãn AI (CH-4..CH-5)
+    Editorial-and-Trust.md      định vị, lưỡi dao biên tập, văn phong, dấu hiệu tin cậy (CH-6..CH-10)
+  Research/                     nghiên cứu & phương án CHƯA CHÍNH THỨC (Discover, PRB, CR, SL, OPT)
+  Workflow/                     quy trình sản xuất lặp lại của ngách (Video-Workflow.md)
+  Videos/<chủ đề>-<năm>/        mỗi video một thư mục (Pilot-Brief.md, S2_*.md, Editor-Brief.md, Results.md)
 ```
 ## Khi phải đổi sang ngách khác
 1. **Mỗi ngách ứng viên một thư mục và một epic Discover riêng:** thư mục `Docs/Niches/AMN-n_<tên>/` (mẫu: [niche.md](../../.agents/templates/niche.md)) và `Tasks/epics/EPIC-nnn_discover-<tên>/` (theo mẫu của [EPIC-002](../../Tasks/epics/EPIC-002_discover-chinese-history/README.md)). Epic mới lấy số kế tiếp, không dùng lại số của epic cũ.

@@ -164,7 +164,7 @@ def check_backbone():
         if "DA-1" in text and "Đối chiếu Clarify" not in text:
             fail(f, "niche Discover with evidence areas but no 'Đối chiếu Clarify' section (Niche-Criteria §5)")
     # 6. Forward trace (document rules 7b): an open task of the De-risk gate or later cites the IDs it answers.
-    trace_id = re.compile(r"\b(?:R-\d+|A\d+|KPI-\d+|C\d+|O\d+|AC\d+|DS-\d+|PB-\d+|Q-\d{3}|G\d+|P\d+|DL\d+|CR-\d+|AX-\d+)\b")
+    trace_id = re.compile(r"\b(?:R-\d+|A\d+|KPI-\d+|C\d+|O\d+|AC\d+|DS-\d+|PB-\d+|Q-\d{3}|G\d+|P\d+|DL\d+|CR-\d+|AX-\d+|CH-\d+)\b")
     for f in md_files("Tasks/epics/*/incomplete/*.md", "Tasks/backlog/*.md"):
         text = read(f)
         if not re.search(r"^\*\*Gate[^*]*:\*\*\s*(De-risk|Plan|Implement|Validate)", text, re.M):
@@ -223,6 +223,26 @@ def check_backbone():
             for oid in clarify_objectives():
                 if not re.search(r"^\|\s*" + oid + r"\s*\|", section, re.M):
                     fail(os.path.relpath(brief, ROOT), f"objective trace lacks a row for {oid}")
+    # 8. Research vs. Official directory separation (document rules 2b):
+    #    - Project level: Discover/Frameworks/README.md indexes official frameworks and links back to ../Research/
+    #    - Niche level (in De-risk): Docs/Niches/<niche>/Channel/README.md indexes official CH-n / AX-n specs and links back to ../Research/
+    fw_idx = "Docs/Project-Management/Initiation-phase/Discover/Frameworks/README.md"
+    if not os.path.exists(os.path.join(ROOT, fw_idx)):
+        fail(fw_idx, "missing project-level official frameworks index (document rules 2b)")
+    elif "../Research/" not in read(fw_idx):
+        fail(fw_idx, "project-level official frameworks index does not link back to ../Research/ (document rules 2b)")
+    for d in sorted(glob.glob(os.path.join(ROOT, "Docs/Niches/*/"))):
+        niche = os.path.basename(os.path.normpath(d))
+        row = next((l for l in niches.splitlines() if l.startswith("| [" + niche + "]")), "")
+        if "Gate 2 đã duyệt" not in row or "De-risk" not in row or "Bị bỏ" in row:
+            continue
+        ch_idx = f"Docs/Niches/{niche}/Channel/README.md"
+        if not os.path.exists(os.path.join(ROOT, ch_idx)):
+            fail(ch_idx, f"active De-risk niche {niche} lacks official Channel/README.md index separated from Research/ (document rules 2b)")
+        else:
+            ch_text = read(ch_idx)
+            if "../Research/" not in ch_text or not re.search(r"\bCH-\d+\b", ch_text):
+                fail(ch_idx, "official Channel/README.md must index CH-n IDs and link back to ../Research/ (document rules 2b)")
 
 
 def clarify_objectives():

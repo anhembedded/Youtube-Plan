@@ -50,9 +50,11 @@ Each rule, spec or definition lives in one place (Constitution invariant 2).
 | method, gates, risks | `Docs/Project-Management/Initiation-phase/Approach.md` |
 | a choice between alternatives | `Docs/Decisions/` (from `_template.md`) |
 | a word or its meaning | `Docs/VOCABULARY/README.md` |
-| research, notes or a video of one candidate niche | that niche's folder `Docs/Niches/AMN-n_slug/` (`Niche.md`, its own documents, `Videos/<topic>-<year>/`), listed in `Docs/Niches/README.md` |
+| exploratory research or candidate options of one candidate niche (unofficial) | `Docs/Niches/AMN-n_slug/Research/`, listed in `Docs/Niches/README.md` |
+| official approved channel specifications or principles extracted from a niche's research | `Docs/Niches/AMN-n_slug/Channel/` (indexed by `CH-n` and `AX-n` in `Channel/README.md`, linking back to `Research/` and `D-nnn`) |
+| a video of one candidate niche | `Docs/Niches/AMN-n_slug/Videos/<topic>-<year>/` |
 | a criterion for choosing a niche | `Docs/Project-Management/Initiation-phase/Discover/Frameworks/Niche-Criteria.md` only; other documents cite its CR IDs |
-| a framework, criterion or tool used by every niche | the gate folder (e.g. `Docs/Project-Management/Initiation-phase/Discover/`), never a niche folder |
+| an official framework, criterion, rule or principle extracted from project-level research and used by every niche | `Docs/Project-Management/Initiation-phase/Discover/Frameworks/` (indexed in `Frameworks/README.md` and linking back to `Discover/Research/`), never a niche folder or left only inside `Research/` |
 | status, registers, approvals | `Docs/README.md` |
 | order of work, milestones, the epic roadmap | `Docs/Project-Management/Plan/Plan.md` |
 | new scope or work of unclear value | a proposal in `Tasks/proposal/` (`.agents/templates/proposal.md`) |
@@ -82,7 +84,7 @@ Do the rows it cannot judge by reading. Report each finding as a table row (loca
 
 | Check | Looks for |
 |-------|-----------|
-| Abstraction per folder | Files of different abstraction levels in the same folder ([Document rules](../../../rules/document-rules.md) rule 2a): gate summary, frameworks and criteria, research, one niche, one video, evidence |
+| Abstraction per folder | Files of different abstraction levels in the same folder ([Document rules](../../../rules/document-rules.md) rule 2a, 2b): unofficial `Research/` mixed with official specs/principles (`Discover/Frameworks/` at project level, `Niches/<niche>/Channel/` at niche level), or an official spec/principle lacking its ID in the directory's `README.md` index and backward link to `Research/` |
 | Single source | A rule, spec or definition copied into a second document |
 | Retired terms | Any term listed in Vocabulary §4 still in use |
 | Vocabulary | A term used in documents but missing from Vocabulary |

@@ -3,7 +3,7 @@
 | Field | Value |
 | :--- | :--- |
 | Version | 0.1 (2026-11-04) |
-| Status | **Owner chọn Objects of Asia** ([D-024](../../../Decisions/D-024_amn8-channel-name-and-avatar.md), 2026-11-05) |
+| Status | Hồ sơ nghiên cứu (đã đóng): **Owner chọn Objects of Asia** ([D-024](../../../Decisions/D-024_amn8-channel-name-and-avatar.md), 2026-11-05); thông số chính thức của kênh nằm ở [`../Channel/Identity-and-Profile.md`](../Channel/Identity-and-Profile.md) (`CH-1`) |
 | Task | [EPIC-006G](../../../../Tasks/epics/EPIC-006_derisk-museum-object-stories/completed/EPIC-006G_channel-name-discover.md) |
 | Next step | Owner chọn tên; trợ lý ghi decision record; owner tạo ba tài khoản (EPIC-006C) với hình ở [Discover hình kênh](Channel-Art.md) |
 

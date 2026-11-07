@@ -3,7 +3,7 @@
 | Field | Value |
 | :--- | :--- |
 | Version | 0.2 (2026-11-06): ảnh bìa Shorts, chứng nhận phụ đề, bình luận có nguồn chính thức; remix ghi rõ chưa có nguồn · 0.1 (2026-11-06) |
-| Status | Đề xuất; owner điền khi tải từng video lên (video tải lên ở chế độ Private, chưa công khai) |
+| Status | Hồ sơ nghiên cứu; bản chuẩn chính thức để điền khi tải từng video lên nằm ở [`../Channel/Platform-Settings.md`](../Channel/Platform-Settings.md) (`CH-5`) |
 | Phạm vi | Mỗi video Shorts của AMN-8. Giá trị riêng của từng video (tiêu đề, mô tả) nằm ở §8 kịch bản của video đó. Mặc định của kênh: [Thông số kênh](YouTube-Channel-Settings.md) |
 | Next step | Owner điền theo §1 đến §3, để Private, chụp màn hình gửi trợ lý kiểm; công khai là quyết định riêng của owner (C7) |
 

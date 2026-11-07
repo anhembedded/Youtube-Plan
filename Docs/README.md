@@ -29,6 +29,7 @@ Trang theo dõi cho owner (tự sinh từ các sổ): [Docs/Status.md](Status.md
 | [Status](Status.md) | Mọi gate | Tự sinh từ các sổ (`.github/scripts/status_page.py`) |
 | [Vocabulary](VOCABULARY/README.md) | All | Draft |
 | [Discover](Project-Management/Initiation-phase/Discover/Discover.md) | 2 Discover | 1.0 Tài liệu tổng kết: câu hỏi, nơi trả lời, sổ phát hiện DS; chi tiết ở Frameworks/ và Research/ |
+| [Chỉ mục Khung & Nguyên tắc Chính thức cấp Dự án (Discover/Frameworks)](Project-Management/Initiation-phase/Discover/Frameworks/README.md) | 2 Discover | 1.0 Sổ chỉ mục chính thức cấp dự án, nối ngược về `Discover/Research/` |
 | [Thị trường, thể loại, ngách trong ngách (2026-11-02)](Project-Management/Initiation-phase/Discover/Research/Market-and-Genres-2026-11-02.md) | 2 Discover | 1.0 Chuyển từ Discover §1, §2; lịch sử |
 | [Bẫy thất bại (ba bẫy hệ thống, TR-1 đến TR-5)](Project-Management/Initiation-phase/Discover/Frameworks/Failure-Traps.md) | 2 Discover | 1.0 Chuyển từ Discover §2.4, §4 |
 | [Đối thủ và khởi động](Project-Management/Initiation-phase/Discover/Research/Competitors-and-Cold-Start.md) | 2 Discover | 1.0 Chuyển từ Discover §3 |
@@ -52,6 +53,7 @@ Trang theo dõi cho owner (tự sinh từ các sổ): [Docs/Status.md](Status.md
 | [Sàng lọc 4 hướng ngách mới](Project-Management/Initiation-phase/Discover/Research/Niche-Screening-2026-11.md) | 2 Discover | 0.1 Phật giáo, kiểm chứng tin, dữ liệu tự đo, mạng Trung Quốc; thứ tự đề xuất |
 | [Discover AMN-5 truyện cổ Việt Nam để ngủ](Niches/AMN-5_Vietnamese-Legends-for-Sleep/Research/Discover.md) | 2 Discover (EPIC-003) | 0.1 Độ phủ 20 truyện, mảng video để ngủ |
 | [Discover AMN-8 hiện vật bảo tàng](Niches/AMN-8_Museum-Object-Stories/Research/Discover.md) | 2 Discover (AMN-8, EPIC-004) | 1.4 Gate 2 đã duyệt (2026-11-04) |
+| [Hồ sơ chính thức của kênh AMN-8 (CH-1..CH-10, AX-1..AX-11)](Niches/AMN-8_Museum-Object-Stories/Channel/README.md) | 3 De-risk (AMN-8) | 1.0: tách hồ sơ chính thức khỏi `Research/` (D-024..D-036, SRC-240) |
 | [S-1 AMN-8: danh sách 20 hiện vật](Niches/AMN-8_Museum-Object-Stories/Research/S1_object-shortlist.md) | 3 De-risk (AMN-8, EPIC-006A) | Done (2026-11-04): A11 Holds |
 | [Discover tên kênh AMN-8](Niches/AMN-8_Museum-Object-Stories/Research/Channel-Name.md) | 3 De-risk (AMN-8, EPIC-006G) | 0.1: chờ owner chọn |
 | [Discover hình kênh AMN-8](Niches/AMN-8_Museum-Object-Stories/Research/Channel-Art.md) | 3 De-risk (AMN-8, EPIC-006H) | 0.1: bản nháp, chờ owner chọn |
@@ -459,6 +461,7 @@ Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. R
 | SRC-237 | Owner trong chat: *"OK. duyệt kịnh bản 10 phút."*: đồng ý ba câu sửa của bản 0.10, duyệt kịch bản video thử 02, tổng 10 phút đọc và duyệt | The owner | 2026-11-07 |
 | SRC-238 | OpenStreetMap (Nominatim), "出島和蘭商館跡" (Dejima): lat 32.7436624, lon 129.8725468 — https://nominatim.openstreetmap.org/search?q=Dejima,Nagasaki&format=json ; ODbL; một tọa độ là dữ kiện; lưu ở `Docs/Evidence/SRC-238.json` | OpenStreetMap contributors | 2026-11-07 |
 | SRC-239 | Owner trong chat: *"số phút tạo giọng, số lần tạo lại, credit trước và sau. 1 min, 1 time, 1933 have used. toi đã thêm audio, hay làm tiếp việc của bạn"* | The owner | 2026-11-07 |
+| SRC-240 | YouTube Help, "Manage your YouTube channel's profile" — https://support.google.com/youtube/answer/2657964 : quản lý tên, handle, mô tả kênh (Description), bản dịch, tối đa 14 liên kết (link đầu hiện cạnh nút Subscribe), email liên hệ (Contact info); kèm ảnh chụp YouTube Studio > Customization > Profile của owner; lưu ở `Docs/Evidence/SRC-240.txt` | Trang chính thức YouTube & ảnh chụp của owner | 2026-11-07 |
 | SRC-74 | Podcastor, "How to Start a True Crime YouTube Channel" — https://podcastor.ai/blog/how-to-start-a-true-crime-youtube-channel | Hướng dẫn của công ty bán công cụ (Assumption) | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-74.txt); nguồn an toàn hơn và cảnh báo AP, Reuters |
 
 ## 8. Case studies (Hồ sơ tình huống thực chiến)

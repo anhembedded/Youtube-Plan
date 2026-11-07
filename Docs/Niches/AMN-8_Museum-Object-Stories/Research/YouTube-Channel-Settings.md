@@ -2,11 +2,11 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.1 (2026-11-04) |
-| Status | Đề xuất; owner đặt trong YouTube Studio |
-| Task | [EPIC-006I](../../../../Tasks/epics/EPIC-006_derisk-museum-object-stories/completed/EPIC-006I_youtube-settings-discover.md) |
-| Phạm vi | Kênh YouTube của AMN-8. Phần Channel và Upload defaults dùng lại được cho kênh của ngách khác; từ khóa, danh mục, mô tả mẫu là riêng của ngách. TikTok và Facebook: làm khi có tài khoản |
-| Next step | Owner đặt theo §2 và §3, bấm Save; chụp màn hình gửi trợ lý kiểm |
+| Version | 0.2 (2026-11-07): thêm §3a Customization > Profile (Mô tả kênh, Liên kết, Liên hệ, Dấu kênh) và §3b Hồ sơ TikTok, Facebook Page theo D-033, D-036 (SRC-240) · 0.1 (2026-11-04) |
+| Status | Hồ sơ nghiên cứu: bản thông số chính thức để copy-paste vào YouTube Studio và TikTok đã tách sang [`../Channel/Identity-and-Profile.md`](../Channel/Identity-and-Profile.md) (`CH-3`) và [`../Channel/Platform-Settings.md`](../Channel/Platform-Settings.md) (`CH-4`, `CH-5`) |
+| Task | [EPIC-006I](../../../../Tasks/epics/EPIC-006_derisk-museum-object-stories/completed/EPIC-006I_youtube-settings-discover.md), [EPIC-006C](../../../../Tasks/epics/EPIC-006_derisk-museum-object-stories/incomplete/EPIC-006C_owner-limits-accounts.md) |
+| Phạm vi | Kênh YouTube, TikTok và Facebook Page của AMN-8. Phần Channel và Upload defaults dùng lại được cho kênh của ngách khác; từ khóa, danh mục, mô tả kênh và bio là riêng của ngách |
+| Next step | Owner đặt theo §2, §3, §3a, §3b, bấm Publish/Save; chụp màn hình gửi trợ lý kiểm |
 
 ## At a glance
 | | |
@@ -65,9 +65,61 @@ Narration: AI voice.
 
 Khai báo "altered or synthetic content" của YouTube chọn ở từng video lúc tải lên: "No" khi video không có hình AI trông như thật (D-018, C5 d).
 
+## 3a. Customization > Profile (YouTube Studio)
+Đối chiếu từng mục trên màn hình `YouTube Studio > Customization > Profile` (SRC-159, SRC-240) với mục tiêu dự án (O1, C1, C5 b, c, C7) và các quyết định đã duyệt ([D-033](../../../Decisions/D-033_trust-signals-and-c2pa.md), [D-036](../../../Decisions/D-036_editorial-razor-and-positioning-c.md)):
+
+| Mục | Đánh giá & Đặt | Vì sao |
+| :--- | :--- | :--- |
+| **Description** (Mô tả kênh, tối đa 1.000 ký tự) | **Phải điền** theo bản chuẩn ở dưới (786 ký tự): nêu rõ định vị *"A new way of seeing"* (D-036), khối minh bạch *"How we make these videos"* (D-033 mục 5), và câu khẳng định kênh độc lập không do bảo tàng bảo trợ (SRC-225) | Cho khán giả biết lý do theo dõi kênh (AX-7, AX-8) và giải thích rõ với người xét duyệt YouTube Partner Program rằng kênh tự nghiên cứu, viết kịch bản từ nhiều nguồn, không làm nội dung hàng loạt hay đọc lại thẻ bảo tàng (O1, R-14, R-17) |
+| **+ Add language** (Bản dịch tên và mô tả kênh) | **Không thêm** trong loạt thử Gate 3 | Giữ nguyên 1 ngôn ngữ tiếng Anh để không kéo tệp người xem ngôn ngữ khác vào làm nhiễu số đo KPI-1 đến KPI-4 (cùng lý do tắt Automatic dubbing ở §2) |
+| **Links** (`+ Add link`, tối đa 14 liên kết; link đầu hiện cạnh nút Subscribe) | Thêm liên kết tới **TikTok** (`@objectsofasia`) và **Facebook Page** (sau khi tạo). **Không** đặt link trang chủ bảo tàng ở đây | Liên kết chéo giữa các tài khoản của chính kênh giúp tăng độ tin cậy thương hiệu; không đặt link bảo tàng ở đầu trang kênh để tránh gây hiểu lầm bảo tàng bảo trợ (SRC-127, SRC-225) |
+| **Contact info** (Email liên hệ công việc) | **Tạm để trống ở Gate 3**, hoặc chỉ điền một **email phụ tách biệt hoàn toàn** với tài khoản Google đăng nhập kênh | Bảo mật tài khoản (C7): không bao giờ công khai email đăng nhập chính của kênh lên trang About để tránh bị dò mật khẩu hoặc lừa đảo bản quyền (phishing). Không ghi email cá nhân vào repo |
+| **Video watermark** (Dấu kênh 150×150 px ở góc phải dưới) | **Để trống (Không tải lên)** trong giai đoạn làm Shorts | Theo YouTube (SRC-159), watermark này **chỉ hiện trên video ngang (landscape)**, không hiện trên Shorts và không bấm được trên điện thoại; đồng thời giữ khung hình sạch theo PB-10. Xét lại khi làm video dài ngang (`TODO → Plan phase`) |
+
+### Bản chuẩn YouTube Channel Description (786 ký tự — dán thẳng vào ô Description):
+
+```text
+One object from Asia. What most people walk past.
+
+Objects of Asia makes short documentaries (1–3 minutes) that help you read Asian museum objects—not just what an object is or when it was made, but the human lives, beliefs, cultural encounters, and ways of seeing the world hidden inside its details.
+
+HOW WE MAKE THESE VIDEOS
+• Real photographs: Every object shown is a real museum photograph released under Open Access (CC0) or in the public domain, cited with its museum accession number.
+• Sourced writing: Every script is researched and written by this channel from museum records and historical studies. Maps and diagrams are made in-house.
+• Voice: Narration is generated with an AI voice.
+• Corrections: Spotted an error? Comment on the video—we verify, correct, and log it in the pinned comment.
+
+Independent project; not affiliated with or endorsed by any museum.
+```
+
+### Bản chuẩn Links trên YouTube Profile:
+- **Link 1 — Title:** `TikTok` · **URL:** `https://www.tiktok.com/@objectsofasia` *(hoặc đúng handle TikTok owner đã đặt)*
+- **Link 2 (sau khi tạo Page) — Title:** `Facebook` · **URL:** đường dẫn Facebook Page của kênh.
+
+---
+
+## 3b. Hồ sơ TikTok và Facebook Page (Bio & Liên kết)
+- **Giới hạn của TikTok:** Ô Bio trên TikTok giới hạn tối đa **80 ký tự** (kể cả khoảng trắng và dấu câu, Assumption từ tài liệu hướng dẫn bên thứ ba; owner kiểm khi dán). Tài khoản cá nhân/sáng tạo dưới 1.000 người theo dõi chưa có ô Website bấm được, nhưng có mục **Social links** liên kết trực tiếp sang YouTube.
+- **Đánh giá:** Vì TikTok Bio chỉ có 80 ký tự, không dán bản dài của YouTube vào được (phần minh bạch nguồn và giọng AI trên TikTok đã nằm trong mô tả từng video và bình luận ghim theo D-033). Bio TikTok cần truyền tải đúng 2 ý: **Lời hứa góc nhìn mới (D-036)** + **Ảnh bảo tàng thật có nguồn (D-033)**.
+
+### Bản chuẩn TikTok Bio (chọn 1 trong 2 phương án, đều ≤ 80 ký tự):
+- **Phương án 1 (Khuyến nghị — 76 ký tự, đủ cả định vị và tín hiệu tin cậy):**
+  ```text
+  One Asian artifact. What most people miss.
+  Real museum photos · Sourced
+  ```
+- **Phương án 2 (Ngắn gọn — 64 ký tự):**
+  ```text
+  Learning to read Asian museum objects. Real photos, sourced.
+  ```
+- **TikTok Social Links (`Edit profile > Social > YouTube`):** Kết nối tới kênh YouTube `Objects of Asia` (`https://www.youtube.com/channel/UCiQI8bljZ0Zdfus1Lil6x_w`).
+
+### Bản chuẩn cho Facebook Page (khi tạo Page đăng Reels theo D-031):
+- **Bio ngắn (Intro — giới hạn 101 ký tự):** Dùng **Phương án 1** của TikTok ở trên (76 ký tự).
+- **Mục About / Story của Page:** Dán bản đầy đủ **YouTube Channel Description** ở §3a.
+
 ## 4. Còn mở
 - Tác động của danh mục, từ khóa và thẻ lên lượt đề xuất: chưa có nguồn chính thức; nếu cần thì đo ở loạt thử (`TODO → Plan phase`).
-- Cài đặt TikTok và Facebook Page: Discover riêng khi owner tạo tài khoản (`TODO → De-risk phase`, EPIC-006C).
 
 ## Sources
-SRC-161 đến SRC-168 (trang trợ giúp chính thức của YouTube, đọc 2026-11-04); ảnh chụp màn hình YouTube Studio của owner (chat, 2026-11-04, SRC-169).
+SRC-159, SRC-161 đến SRC-168, SRC-225, SRC-240 (trang trợ giúp chính thức của YouTube và chính sách bảo tàng); ảnh chụp màn hình YouTube Studio của owner (chat, 2026-11-04 SRC-169, và 2026-11-07 SRC-240).

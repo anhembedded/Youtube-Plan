@@ -1,0 +1,262 @@
+SRC-240: YouTube Help, Manage your YouTube channel's profile, https://support.google.com/youtube/answer/2657964?hl=en , fetched 2026-11-07 (page text).
+
+Manage your YouTube channel’s profile - Computer - YouTube Help
+Skip to main content
+YouTube Help
+Sign in
+Google Help
+Help Center
+Fix a problem
+Watch videos
+Manage your account & settings
+Supervised experiences on YouTube
+YouTube Premium
+Create & grow your channel
+Monetize your content
+Policy, safety, & copyright
+Community
+YouTube
+Privacy Policy
+YouTube Terms of Service
+Submit feedback
+Send feedback on...
+This help content & information
+General Help Center experience
+Close
+Next
+Help Center
+Community
+Creator Tips
+YouTube
+Fix a problem
+Troubleshoot problems playing videos
+Troubleshoot account issues
+Fix upload problems
+Get help with the YouTube Partner Program
+Learn about recent updates on YouTube
+Get help with YouTube
+Watch videos
+Find videos to watch
+Change video settings
+Watch videos on different devices
+Comment, subscribe, & connect with creators
+Save or share videos & playlists
+Troubleshoot problems playing videos
+Purchase & manage movies, TV shows & products on YouTube
+Manage your account & settings
+Sign up and manage your account
+Manage account settings
+Manage privacy settings
+Manage ad settings
+Manage accessibility settings
+Troubleshoot account issues
+YouTube updates
+Supervised experiences on YouTube
+Supervised accounts for kids
+Supervised accounts for teens
+YouTube Premium
+Join YouTube Premium
+YouTube Premium benefits
+Manage your Premium membership
+Manage Premium billing & payments
+Fix YouTube Premium issues
+Create & grow your channel
+Upload videos
+Edit videos & video settings
+Create Shorts
+Edit videos with YouTube Create
+Customize & manage your channel
+Analyze performance with analytics
+Translate videos, subtitles, & captions
+Manage your posts & comments
+Live stream on YouTube
+YouTube Creator Community
+Become a podcast creator on YouTube
+Creator and Studio App updates
+Monetize your content
+YouTube Partner Program
+Make money on YouTube
+Get paid
+Understand ads and related policies
+Get help with the YouTube Partner Program
+YouTube for Content Managers
+Policy, safety, & copyright
+YouTube policies
+Reporting and enforcement
+Privacy and safety center
+Copyright and rights management
+Customize & manage your channel
+Manage your YouTube channel’s profile
+Manage your YouTube channel’s profile
+You can manage your YouTube channel to make changes such as channel name, description, translations, and links.
+Name
+You can change your YouTube channel name, just make sure it follows our
+Community Guidelines
+. After changing your name, it may take a few days for the new name to update and display across YouTube. If you change your YouTube channel name and picture, it will only be visible on YouTube. You can change your Google Account name and picture
+here
+(with no changes made to your YouTube channel name).
+Note:
+You can change your channel name twice within a 14-day period. Changing your name will remove your verification badge.
+Learn more
+.
+Sign in to
+YouTube Studio
+.
+From the left menu, select
+Customization
+Profile
+.
+Enter your new channel name.
+Click
+PUBLISH
+.
+Choosing Your YouTube Channel Name
+If you're unable to update your channel name, make sure any channel name
+translations
+are deleted before updating.
+Handle
+A
+handle
+is a unique identifier that makes it easier for you to establish and maintain your distinct presence on YouTube.
+Note:
+You can change your handle twice within a 14-day period.
+Sign in to
+YouTube Studio
+.
+From the left Menu, select
+Customization
+Profile
+.
+Under
+Handle
+, you can view or change your handle.
+If you change your handle, click
+PUBLISH
+to confirm it.
+Description
+You can change your YouTube description, just make sure it follows our
+Community Guidelines
+. Your description is accessible in the channel header.
+Sign in to
+YouTube Studio
+.
+From the left menu, select
+Customization
+Profile
+.
+Enter your new channel description.
+Click
+PUBLISH
+.
+Get
+video description tips
+for creators.
+Add or change your pronouns
+You can add your pronouns to your channel so that they are displayed on your channel page. You can choose whether to display your pronouns to everyone or only show them to your subscribers.
+Pronouns are a critical part of personal identity and expression. Some jurisdictions have laws related to gender expression. Keep your local laws in mind when using this opt-in public feature on YouTube.
+If pronouns are not available on your channel page, we’re working to expand this feature to more countries/regions and languages.
+Note:
+The pronouns feature is not available for workspace or supervised accounts.
+Sign in to
+YouTube Studio
+.
+From the left menu, select
+Customization
+Profile
+ADD
+PRONOUNS
+.
+Begin entering your pronouns and select the ones relevant to you. You can add up to four pronouns.
+You can edit your selections by clicking Remove
+next to one of your pronouns to remove it.
+Select who can view your pronouns:
+Visible to everyone
+, OR
+Visible to only my subscribers
+Click
+PUBLISH
+.
+Translation for channel name & description
+You can add translations for your channel name and description to help your videos reach a global audience.
+Sign in to
+YouTube Studio
+.
+From the left menu, select
+Customization
+Profile
+ADD
+LANGUAGE
+.
+Select the
+Original
+language
+, then select the
+Translation
+language
+.
+Enter the translations for your channel name and description.
+Click
+DONE
+.
+Channel URL
+Your
+channel URL
+is the standard URL that YouTube channels use. It uses your unique channel ID, which is the numbers and letters at the end of the URL.
+Channel profile links
+You can showcase up to 14 links on your channel Home tab, just make sure they follow our
+external links policy
+. Your first link will be prominently displayed in the profile section near the subscribe button, and your remaining links will show when your audience clicks to see more links. Learn more about
+sharing links with your audience
+.
+Sign in to
+YouTube Studio
+.
+From the left menu, select
+Customization
+Profile
+.
+Under Links, click
+Add link
+and enter the title and URL of your site.
+Click
+PUBLISH
+.
+Contact info
+You can add contact info to your channel to let others know how to get in touch with you for
+business questions
+.
+Sign in to
+YouTube Studio
+.
+From the left menu, select
+Customization
+Profile
+.
+Under Contact info, enter your email.
+Click
+PUBLISH
+.
+Was this helpful?
+How can we improve it?
+Yes
+No
+Submit
+Computer
+Android phone & tablet
+iPhone & iPad
+More
+Need more help?
+Try these next steps:
+Post to the help community
+Get answers from community members
+true
+Customize & manage your channel
+1 of 6
+Channel customization
+2 of 6
+Customize your YouTube channel layout
+3 of 6
+Manage your channel branding
+4 of 6
+Manage your YouTube channel’s profile
+5 of 6

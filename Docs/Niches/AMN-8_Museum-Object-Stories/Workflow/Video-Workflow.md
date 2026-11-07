@@ -3,7 +3,7 @@
 | Field | Value |
 | :--- | :--- |
 | Version | 2.0 (2026-11-07): Định vị "A new way of seeing" và Lưỡi dao biên tập (D-036) · 1.9 (2026-11-07): góc nhìn người xem, Insight và ba tầng, khóa phiên bản, hai lăng kính kiểm (D-035) · 1.8 (2026-11-07): văn phong (D-034) · 1.7 (2026-11-07): bước 0 ghi giờ; năm dấu hiệu tin cậy (D-033) · 1.6 (2026-11-06): brief có truy vết mục tiêu (owner đồng ý, SRC-201) · 1.5 (2026-11-06): máy kiểm chữ đè mặt tượng trên mọi khung (CS-007) · 1.4 (2026-11-06): phụ đề thấp hơn, điểm tập trung cao hơn (D-029) · 1.3 (2026-11-06): sửa theo đánh giá độc lập công cụ dựng (âm lượng hai lượt, hệ màu BT.709, PB-21 chống làm theo khuôn) · 1.2 (2026-11-06): trợ lý dựng bản cuối, trợ lý làm phụ đề từ file giọng, lưu video trong repo (D-028) · 1.1 (2026-11-06): sửa theo kiểm độc lập lần 6 · 1.0 (2026-11-06) |
-| Status | **Owner duyệt** ([D-026](../../../Decisions/D-026_amn8-video-workflow.md)): mọi video sau của ngách làm theo quy trình này |
+| Status | **Owner duyệt** ([D-026](../../../Decisions/D-026_amn8-video-workflow.md)): mọi video sau của ngách làm theo quy trình này; thông số chính thức của kênh ở [`../Channel/README.md`](../Channel/README.md) (`CH-1`..`CH-10`) |
 | Làm từ | Video thử 01 ([dong-duong-planetary-deity-2026](../Videos/dong-duong-planetary-deity-2026/Pilot-Brief.md)) |
 | Next step | Video 02 bắt đầu từ bước 1; số giờ thật của từng bước ghi ở `Results.md` của video 01 (KPI-7), rồi chép vào bảng §3 |
 
@@ -39,10 +39,10 @@ Font, cỡ, màu, vị trí chữ, hiệu ứng và khung cận nằm ở một 
 - **Định vị kênh (*A new way of seeing*):** Hiện vật không phải những vật thể câm lặng, mà là dấu vết của đời sống, niềm tin, sự giao lưu và cách con người nhìn thế giới. Kênh giúp người xem **học cách đọc hiện vật** qua những lớp ý nghĩa bị bỏ qua (D-036). Kiến trúc nội dung dài hạn của kênh (các trụ cột chủ đề, danh mục mở rộng) để `TODO → Plan phase`.
 - **Ba tầng và một Insight:** Mỗi video có **một Insight** nói được trong một câu, ghi ở brief. Ba tầng: Surface (vật là gì, khi nào), Context (bối cảnh), Insight (cách nhìn mới). Đoạn kết quay về Insight.
 - **Lưỡi dao biên tập (*Insight before information volume*, D-036):** Một phát hiện sâu sắc hơn mười dữ kiện rời rạc. Chi tiết `Surface` hay `Context` nào (dù đúng và thú vị) làm cảnh vượt quá 1 ý chính / khoảng 40 từ hoặc cạnh tranh với `Insight` trung tâm thì **thẳng tay cắt bỏ**, không giữ lại rồi viết câu nối gượng ép. Không bóp méo sự thật để lấy kịch tính; không giả vờ biết điều nguồn chưa rõ; điều lời kể hứa thì hình cho thấy; không có câu nghe như kết thúc trước khoảng 80% thời lượng.
-- **Kiểm kịch bản:** Hai người, hai lăng kính (dữ kiện và chính sách; người xem không biết gì kiêm biên tập phim tài liệu, theo các nguyên tắc AX ở [Discover §4.7a](../Research/Discover.md)). Tối đa hai vòng; owner nhận đúng bản đã kiểm.
+- **Kiểm kịch bản:** Hai người, hai lăng kính (dữ kiện và chính sách; người xem không biết gì kiêm biên tập phim tài liệu, theo các nguyên tắc AX ở [Discover §4.7a](../Research/Discover.md) và hồ sơ chính thức [Biên tập & Tin cậy (`CH-6`..`CH-10`)](../Channel/Editorial-and-Trust.md)). Tối đa hai vòng; owner nhận đúng bản đã kiểm.
 
 ## 2b. Văn phong (D-034)
-Kể chuyện trò chuyện ấm áp: nói với người xem, câu ngắn; mở bằng một khoảng trống tò mò, kiểu câu mở đổi giữa các video; có một điều đáng kinh ngạc và một câu áp dụng được; chỉ đùa nhẹ về chính hiện vật, không về văn hóa hay tôn giáo; câu đùa không bao giờ làm sai dữ kiện ([Văn phong của kênh](../Research/Tone-Discover.md)).
+Kể chuyện trò chuyện ấm áp: nói với người xem, câu ngắn; mở bằng một khoảng trống tò mò, kiểu câu mở đổi giữa các video; có một điều đáng kinh ngạc và một câu áp dụng được; chỉ đùa nhẹ về chính hiện vật, không về văn hóa hay tôn giáo; câu đùa không bao giờ làm sai dữ kiện (bản chính thức `CH-8`: [Biên tập & Tin cậy](../Channel/Editorial-and-Trust.md); nghiên cứu gốc: [Văn phong của kênh](../Research/Tone-Discover.md)).
 
 ## 2a. Dấu hiệu tin cậy (mọi video từ video 02, D-033)
 - 2 đến 3 giây đầu, góc trên bên phải: "Real museum photograph · [bảo tàng]".
@@ -50,7 +50,7 @@ Kể chuyện trò chuyện ấm áp: nói với người xem, câu ngắn; mở
 - Mô tả mở đầu bằng khối minh bạch: ảnh thật và số hiệu; kịch bản do kênh viết; bản đồ và chữ do kênh làm; "Narration: AI voice (synthetic)"; nguồn đánh số.
 - Owner ghim một bình luận có nguồn và đường báo lỗi; trang giới thiệu kênh có mục "How we make these videos".
 - Bản cuối không mang C2PA của file giọng (kiểm: `grep -c -a c2pa` trên bản cuối ra 0); kênh tự khai báo bằng chữ.
-- Không viết "no AI", không huy hiệu "Verified", không logo hay chữ "official" của bảo tàng ([Dấu hiệu tin cậy](../Research/Trust-Signals.md)).
+- Không viết "no AI", không huy hiệu "Verified", không logo hay chữ "official" của bảo tàng (bản chính thức `CH-9`: [Biên tập & Tin cậy](../Channel/Editorial-and-Trust.md); nghiên cứu gốc: [Dấu hiệu tin cậy](../Research/Trust-Signals.md)).
 
 ## 3. Thời gian
 | Bước | Video 01 |

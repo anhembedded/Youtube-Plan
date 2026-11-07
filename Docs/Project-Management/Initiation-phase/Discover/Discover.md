@@ -33,9 +33,9 @@
 | Thư mục | Chứa |
 | :--- | :--- |
 | `Discover/` | Chỉ tài liệu tổng kết này |
-| `Discover/Frameworks/` | Khung, tiêu chí, quy tắc, đề bài thử: Niche-Criteria, Demand-Criteria, Failure-Traps, System-Thinking, YouTube-Policies-Compliance, Validation-Strategy, CR-22_Visual-Cost-Test |
-| `Discover/Research/` | Nghiên cứu và phân tích: Market-and-Genres, Competitors-and-Cold-Start, Strategy-Original-vs-Churn-and-Burn, Growth-Signals, Platforms-and-Monetization, Data-Quality-Review, AI-Tools-Benchmark, Niche-Screening, Candidate-Comparison, Niche-Red-Team |
-| `Docs/Niches/` | Hồ sơ từng ngách và video ([Sổ ngách](../../../Niches/README.md)) |
+| `Discover/Frameworks/` | **Khung, tiêu chí và nguyên tắc CHÍNH THỨC cấp dự án** (rút từ `Research/`, có sổ chỉ mục mã ID tại [`Frameworks/README.md`](Frameworks/README.md)): Niche-Criteria, Demand-Criteria, Failure-Traps, System-Thinking, YouTube-Policies-Compliance, Validation-Strategy, CR-22_Visual-Cost-Test |
+| `Discover/Research/` | **Nghiên cứu và khảo sát CHƯA CHÍNH THỨC cấp dự án** (lưu dữ liệu đo, đối thủ, các ứng viên và phương án so sánh): Market-and-Genres, Competitors-and-Cold-Start, Strategy-Original-vs-Churn-and-Burn, Growth-Signals, Platforms-and-Monetization, Data-Quality-Review, AI-Tools-Benchmark, Niche-Screening, Candidate-Comparison, Niche-Red-Team |
+| `Docs/Niches/` | Hồ sơ từng ngách ([Sổ ngách](../../../Niches/README.md)), trong đó mỗi ngách cũng tách riêng `Channel/` (thông số & nguyên tắc chính thức của kênh, có `Channel/README.md`) và `Research/` (khảo sát chưa chính thức của ngách) |
 
 ## 3. Sổ phát hiện (DS)
 | ID | Phát hiện (Finding) | Tác động tới dự án | Chứng minh bằng |

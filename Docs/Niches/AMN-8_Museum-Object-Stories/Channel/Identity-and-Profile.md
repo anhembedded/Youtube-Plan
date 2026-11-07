@@ -1,0 +1,90 @@
+# Nhận diện, Hình ảnh & Hồ sơ Chính thức của Kênh (`CH-1`, `CH-2`, `CH-3`)
+
+| Trường | Giá trị |
+| :--- | :--- |
+| Phiên bản | 1.0 (2026-11-07) |
+| Trạng thái | **Chính thức (Official)** — đã được owner duyệt tại [D-024](../../../Decisions/D-024_amn8-channel-name-and-avatar.md), [D-033](../../../Decisions/D-033_trust-signals-and-c2pa.md), [D-036](../../../Decisions/D-036_editorial-razor-and-positioning-c.md) |
+| Chỉ mục kênh | [`Channel/README.md`](README.md) (`CH-1`, `CH-2`, `CH-3`) |
+| Nguồn khảo sát (`Research/`) | [Research/Channel-Name.md](../Research/Channel-Name.md), [Research/Channel-Art.md](../Research/Channel-Art.md), [Research/YouTube-Channel-Settings.md](../Research/YouTube-Channel-Settings.md), [Research/Trust-Signals.md](../Research/Trust-Signals.md) |
+
+## At a glance
+| | |
+| :--- | :--- |
+| Mục đích | Lưu trữ duy nhất các thông tin nhận diện và văn bản hồ sơ **chính thức** của kênh `Objects of Asia` trên YouTube, TikTok và Facebook Page để owner dán trực tiếp và trợ lý đối chiếu |
+| Khác với `Research/` | Không chứa các phương án tên bị loại (`SL-2`..`SL-8`) hay ảnh thử nghiệm; quá trình so sánh nằm ở [`../Research/`](../Research/Channel-Name.md) |
+| Tiếp theo | Owner dán mô tả kênh YouTube, thêm link TikTok và dán Bio TikTok theo §3; khi tạo Facebook Page (D-031) thì dùng cùng bộ thông tin này |
+
+---
+
+## 1. `CH-1` — Tên kênh, Handle và Cách dùng Tài khoản
+- **Nguồn nghiên cứu & Quyết định:** Rút từ phương án `SL-1` của [Research/Channel-Name.md](../Research/Channel-Name.md); được owner phê duyệt tại [D-024](../../../Decisions/D-024_amn8-channel-name-and-avatar.md) (2026-11-05).
+
+| Hạng mục | Giá trị chính thức | Quy tắc áp dụng |
+| :--- | :--- | :--- |
+| **Tên hiển thị (Channel Name)** | **Objects of Asia** | Giữ thống nhất trên cả YouTube, TikTok và Facebook Page |
+| **Handle định danh** | **`@objectsofasia`** | Nếu trên một nền tảng đã có người lấy, dùng cùng một hậu tố ngắn (ví dụ `@objectsofasia.tv`), không đặt mỗi nơi một tên khác nhau |
+| **URL kênh YouTube** | `https://www.youtube.com/channel/UCiQI8bljZ0Zdfus1Lil6x_w` | Tài khoản đã tạo ngày 2026-11-05 (SRC-240) |
+| **Chính sách tài khoản** | Một bộ tài khoản riêng cho ngách `AMN-8` | Để số liệu người theo dõi (`KPI-3`) phản ánh đúng ngách này, không trộn lẫn khán giả với ngách khác |
+
+---
+
+## 2. `CH-2` — Hình ảnh Nhận diện Kênh (Avatar, Banner, Watermark)
+- **Nguồn nghiên cứu & Quyết định:** Rút từ phương án `SL-2` của [Research/Channel-Art.md](../Research/Channel-Art.md); được owner phê duyệt tại [D-024](../../../Decisions/D-024_amn8-channel-name-and-avatar.md) (2026-11-05).
+- **Nguồn gốc & Giấy phép hiện vật:** Tượng gấu đồng mạ vàng thời Tây Hán (vật chặn chiếu), The Cleveland Museum of Art, số hiệu `1994.203`, giấy phép Open Access **CC0** (`SRC-149`, owner duyệt dùng ảnh CC0 tại [D-014](../../../Decisions/D-014_allow-cc0-museum-images.md)). Font chữ: **Be Vietnam Pro** (SIL OFL 1.1, `SRC-154`, [D-018](../../../Decisions/D-018_pilot01-script-font-and-q009.md)).
+
+| Hạng mục hình ảnh | File chính thức sử dụng | Quy chuẩn hiển thị & Trạng thái |
+| :--- | :--- | :--- |
+| **Ảnh đại diện (Profile Picture / Avatar)** | [`../Research/Channel-Art/avatar-B-bear-wide.jpg`](../Research/Channel-Art/avatar-B-bear-wide.jpg) (800×800 px) | Dùng chung cho cả YouTube, TikTok và Facebook Page; bản khung rộng đảm bảo tai và chân gấu không bị lẹm khi cắt tròn ở cỡ 98 px và 40 px |
+| **Ảnh bìa YouTube (Banner Image)** | [`../Research/Channel-Art/banner-2560x1440.jpg`](../Research/Channel-Art/banner-2560x1440.jpg) (2560×1440 px, `< 6 MB`) | Chữ `"OBJECTS OF ASIA"` và `"One object. Its story."` cùng hình tượng gấu nằm trọn trong vùng an toàn 1235×338 px (`SRC-159`) |
+| **Dấu kênh trên video (Video Watermark 150×150 px)** | **Để trống (Không tải lên)** | Theo YouTube (`SRC-159`), watermark chỉ hiện trên video ngang (landscape), không hiện trên Shorts và không bấm được trên điện thoại; giữ khung hình sạch theo `PB-10`. Xét lại khi làm video dài ngang (`TODO → Plan phase`) |
+
+---
+
+## 3. `CH-3` — Mô tả Kênh, Bio, Liên kết và Thông tin Liên hệ (YouTube, TikTok, Facebook)
+- **Nguồn nghiên cứu & Quyết định:** Rút từ [Research/Trust-Signals.md §2](../Research/Trust-Signals.md#2-đề-xuất) (mục 5), [Research/YouTube-Channel-Settings.md §3a, §3b](../Research/YouTube-Channel-Settings.md#3a-customization--profile-youtube-studio) (`SRC-240`), kết hợp Định vị *"A new way of seeing"* ([D-036](../../../Decisions/D-036_editorial-razor-and-positioning-c.md)) và 5 dấu hiệu tin cậy ([D-033](../../../Decisions/D-033_trust-signals-and-c2pa.md)).
+
+### 3.1. YouTube (`YouTube Studio > Customization > Profile`)
+
+#### A. Ô `Description` (786 / 1.000 ký tự — bản chính thức để dán):
+```text
+One object from Asia. What most people walk past.
+
+Objects of Asia makes short documentaries (1–3 minutes) that help you read Asian museum objects—not just what an object is or when it was made, but the human lives, beliefs, cultural encounters, and ways of seeing the world hidden inside its details.
+
+HOW WE MAKE THESE VIDEOS
+• Real photographs: Every object shown is a real museum photograph released under Open Access (CC0) or in the public domain, cited with its museum accession number.
+• Sourced writing: Every script is researched and written by this channel from museum records and historical studies. Maps and diagrams are made in-house.
+• Voice: Narration is generated with an AI voice.
+• Corrections: Spotted an error? Comment on the video—we verify, correct, and log it in the pinned comment.
+
+Independent project; not affiliated with or endorsed by any museum.
+```
+
+#### B. Các trường khác trong `YouTube Studio > Customization > Profile`:
+| Trường | Giá trị chính thức | Quy tắc bắt buộc |
+| :--- | :--- | :--- |
+| **`+ Add language`** | **Không thêm** ở Gate 3 | Chỉ giữ tiếng Anh để không làm nhiễu tệp khán giả thử nghiệm (`KPI-1`..`KPI-4`) |
+| **`Links` (`+ Add link`)** | **Link 1:** Title = `TikTok` · URL = `https://www.tiktok.com/@objectsofasia`<br>**Link 2 (khi có Page):** Title = `Facebook` · URL = link Facebook Page | **Tuyệt đối không** đặt link trang chủ bảo tàng ở đầu trang kênh để tránh gây hiểu lầm bảo tàng bảo trợ (`SRC-127`, `SRC-225`) |
+| **`Contact info` (Email)** | **Để trống ở Gate 3** (hoặc chỉ điền 1 email phụ tách biệt hoàn toàn) | **Bảo mật (`C7`):** Không bao giờ công khai email đăng nhập tài khoản Google/YouTube gốc lên trang About; không lưu email cá nhân vào repo |
+
+---
+
+### 3.2. TikTok (`Edit Profile`)
+- **Giới hạn kỹ thuật:** Ô Bio của TikTok tối đa **80 ký tự** (kể cả khoảng trắng và xuống dòng).
+
+| Trường trên TikTok | Giá trị chính thức | Ghi chú |
+| :--- | :--- | :--- |
+| **Bio (Phương án chính thức — 73 ký tự)** | `One Asian artifact. What most people miss.`<br>`Real museum photos · Sourced` | Bản dự phòng 1 dòng (60 ký tự): `Learning to read Asian museum objects. Real photos, sourced.` |
+| **Social Links (`Social > YouTube`)** | Kết nối tới kênh YouTube `Objects of Asia` (`https://www.youtube.com/channel/UCiQI8bljZ0Zdfus1Lil6x_w`) | Mở sẵn ngay cả khi chưa đủ 1.000 followers |
+
+---
+
+### 3.3. Facebook Page (Khi tạo Page đăng Reels theo [D-031](../../../Decisions/D-031_ai-label-and-reels-pilot.md))
+- **Ô Bio ngắn (`Intro` — tối đa 101 ký tự):** Dán đúng bản 73 ký tự của TikTok Bio ở §3.2.
+- **Mục `About / Page Info`:** Dán đúng bản 786 ký tự của YouTube Description ở §3.1.
+
+---
+
+## Bước tiếp theo
+Owner dán các thông tin chính thức ở §3 vào YouTube Studio và TikTok, bấm **Publish / Save**; các thông số kỹ thuật bên trong mục `Settings` xem tại [`Platform-Settings.md`](Platform-Settings.md).
+
