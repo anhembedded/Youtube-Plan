@@ -63,7 +63,7 @@ Trang theo dõi cho owner (tự sinh từ các sổ): [Docs/Status.md](Status.md
 | [Quy trình làm một video của AMN-8](Niches/AMN-8_Museum-Object-Stories/Workflow/Video-Workflow.md) | 3 De-risk (AMN-8), D-026 | Owner duyệt (2026-11-06) |
 | [Gói giao việc dựng video thử 01 AMN-8](Niches/AMN-8_Museum-Object-Stories/Videos/dong-duong-planetary-deity-2026/Editor-Brief.md) | 3 De-risk (AMN-8, EPIC-006D) | Chưa gửi: chờ file giọng |
 | [Brief video thử 02 AMN-8 (bình phong namban)](Niches/AMN-8_Museum-Object-Stories/Videos/namban-screen-2026/Pilot-Brief.md) | 3 De-risk (AMN-8, EPIC-006J) | 0.1: trạng thái PB theo S-2 0.3 |
-| [S-2 AMN-8: dữ kiện và kịch bản video thử 02](Niches/AMN-8_Museum-Object-Stories/Videos/namban-screen-2026/S2_facts-and-script.md) | 3 De-risk (AMN-8, EPIC-006J) | 0.5: văn phong D-034; kiểm độc lập lần 3 đạt; chờ owner duyệt |
+| [S-2 AMN-8: dữ kiện và kịch bản video thử 02](Niches/AMN-8_Museum-Object-Stories/Videos/namban-screen-2026/S2_facts-and-script.md) | 3 De-risk (AMN-8, EPIC-006J) | Bản 0.8: kiểm lần 5 (hai lăng kính) đạt; chờ owner duyệt |
 | [Dấu hiệu tin cậy AMN-8](Niches/AMN-8_Museum-Object-Stories/Research/Trust-Signals.md) | 3 De-risk (AMN-8, EPIC-006J) | 0.1: owner duyệt cả 5 và C2PA A (D-033) |
 | [Văn phong của kênh AMN-8](Niches/AMN-8_Museum-Object-Stories/Research/Tone-Discover.md) | 3 De-risk (AMN-8, EPIC-006J) | 0.1: owner chọn OPT-A (D-034) |
 | [Kết quả video thử 02 AMN-8 (bình phong namban)](Niches/AMN-8_Museum-Object-Stories/Videos/namban-screen-2026/Results.md) | 3 De-risk (AMN-8, EPIC-006J) | Draft: bảng giờ làm, chưa có số đo |
