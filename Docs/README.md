@@ -5,12 +5,12 @@ Trang theo dõi cho owner (tự sinh từ các sổ): [Docs/Status.md](Status.md
 
 | Mục | Nội dung |
 | :--- | :--- |
-| Where we are | Gate 1 duyệt lại (Clarify 2.x, D-012). Gate 2 theo từng ngách: AMN-8 đã qua; AMN-9 chưa bắt đầu. Hệ vận hành mới đang dựng (PRO-002, EPIC-005). Chưa có video thử nào |
+| Where we are | Gate 1 duyệt lại (Clarify 2.x, D-012). Gate 2 theo từng ngách: AMN-8 đã qua; AMN-9 chưa bắt đầu. AMN-8 ở De-risk (Gate 3): video thử 01 đã đăng YouTube và TikTok (2026-11-07), Reels sắp đăng (D-031) |
 | Blocking | Không |
 | Waiting for the owner | Bảng [§1a](#1a-waiting-for-the-owner) |
 | Done | PRO-001 (2026-10-29); solo owner (2026-11-02); Clarify duyệt lại 2.x (D-012, 2026-11-04); Gate 2 của AMN-8 (2026-11-04); PRO-002 chấp thuận (D-015). Lịch sử AMN-1 (Gate 2 ngày 2026-11-02, bỏ ngày 2026-11-03): mục §3 |
 | Biggest risk | R-17: video bị coi là nội dung tái sử dụng hoặc rập khuôn (mọi ngách; AMN-8 là R-14); R-13: Shorts chỉ chia tiền khi giữ 10 triệu lượt xem mỗi 90 ngày ([Approach §7](Project-Management/Initiation-phase/Approach.md#7-risk-register)) |
-| Next | (1) De-risk của AMN-8 ([EPIC-006](../Tasks/epics/EPIC-006_derisk-museum-object-stories/README.md), D-017): S-1 xong (A11 Holds); kịch bản video thử 01 owner đã duyệt (D-018); tiếp: owner chọn tên kênh, tạo tài khoản, rồi tạo giọng và giao dựng thuê ngoài (D-021) trước khi đăng; (2) Discover mỏng của AMN-9 (EPIC-005 R5) sau De-risk của AMN-8 |
+| Next | (1) Video thử 01 của AMN-8 ([EPIC-006E](../Tasks/epics/EPIC-006_derisk-museum-object-stories/incomplete/EPIC-006E_s4-publish-read.md)): owner đăng Reels, ghi giờ đăng từng nền tảng; sau e.g. 7 ngày đọc KPI-1 đến KPI-4; rồi kết luận Gate 3 (EPIC-006F); (2) Discover mỏng của AMN-9 (EPIC-005 R5) sau De-risk của AMN-8 |
 
 ### 1a. Waiting for the owner
 | Việc | Phương án | Khuyến nghị | Hỏi ngày |
@@ -108,6 +108,7 @@ Trang theo dõi cho owner (tự sinh từ các sổ): [Docs/Status.md](Status.md
 | 2026-11-04 | Dùng ảnh di tích Đồng Dương trong sách Parmentier 1918 ([D-020](Decisions/D-020_use-public-domain-parmentier-1918-photos.md)) | The owner | *"ok. cập nhận lại Kịch bản: lời và hình nhé"* (chat, 2026-11-04) |
 | 2026-11-04 | Thuê người dựng 100.000 đồng cho video tới 3 phút ([D-021](Decisions/D-021_outsource-video-editing.md)); khoản chi do owner quyết | The owner | *"phần edit tui quyết định thuê người làm tui, 3 phút 100k vnd"* (chat, 2026-11-04) |
 | 2026-11-06 | Nghiệm thu bản cuối v5 của video thử 01 AMN-8 (Editor-Brief §8) | The owner | *"1. ok"* (chat, 2026-11-06), trả lời "xem v5 và nghiệm thu theo 15 mục" |
+| 2026-11-07 | Nhãn AI phương án A; giữ Reels, owner tạo Facebook Page và đăng ([D-031](Decisions/D-031_ai-label-and-reels-pilot.md)). Owner đã tự đăng video thử 01 lên YouTube và TikTok | The owner | *"A, có cần là Reels ko ta?"*; *"OK,, reels tui sẽ tạo page và đăng, tui đẵ đăng lên Youtobe vs top tiktok r đó"* (chat, 2026-11-07) |
 | 2026-11-06 | Xác nhận bốn điểm của [D-030](Decisions/D-030_record-corrections-review-7.md): trợ lý dựng bản cuối (người dựng là dự phòng), trợ lý làm phụ đề từ file giọng, phụ đề 48 px đáy y 1460, dòng ghi nguồn "Source: H. Parmentier, 1918"; và thêm truy vết mục tiêu vào brief | The owner | *"ok"* (chat, 2026-11-06), trả lời bốn câu hỏi có hoặc không và đề xuất truy vết mục tiêu |
 | 2026-11-06 | Kiểu dựng: điểm tập trung khung cận ở y 860, phụ đề 48 px đáy y 1460 ([D-029](Decisions/D-029_subtitles-lower-focal-point-higher.md)) | The owner | *"chọn D, đúng rùi, chỉnh tọa độ của điểm tập trung lên trên là được, nên updat spec chug nhé"*; *"thế thì cân nhắc dời sub xuống luôn"* (chat, 2026-11-06) |
 | 2026-11-06 | Lưu video trong repo, mỗi file dưới 50 MiB ([D-028](Decisions/D-028_store-videos-and-assistant-final-edit.md)). Trợ lý dựng bản cuối và trợ lý làm phụ đề là đề xuất của trợ lý, chờ owner xác nhận ([D-030](Decisions/D-030_record-corrections-review-7.md)) | The owner | *"vẫn lưu video, sửa quy tắt đi"* (chat, 2026-11-06) |
@@ -151,6 +152,7 @@ Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nh�
 | D-028 | Lưu video trong repo, mỗi file dưới 50 MiB; trợ lý dựng bản cuối (người dựng là dự phòng); phụ đề theo SRT owner tạo — [chi tiết](Decisions/D-028_store-videos-and-assistant-final-edit.md) | C2, C3, AC3, KPI-7, R-19, D-021, D-023 | Accepted | 2026-11-06 |
 | D-029 | Kiểu dựng: điểm tập trung khung cận ở y 860; phụ đề 48 px, đáy y 1460 — [chi tiết](Decisions/D-029_subtitles-lower-focal-point-higher.md) | PB-6, PB-19, D-026 | Accepted | 2026-11-06 |
 | D-030 | Sửa ghi chép theo kiểm độc lập lần 7: phần owner duyệt và phần trợ lý đề xuất trong D-027, D-028, D-029; ước tính dung lượng — [chi tiết](Decisions/D-030_record-corrections-review-7.md) | D-027, D-028, D-029, C7 | Accepted; owner xác nhận (SRC-201) | 2026-11-06 |
+| D-031 | Nhãn AI phương án A (mô tả ghi "Narration: AI voice" cả ba nền tảng; chỉ Facebook bật nhãn AI); giữ Facebook Reels cho video thử 01 — [chi tiết](Decisions/D-031_ai-label-and-reels-pilot.md) | Q-017, D-018, KPI-6, A8 | Accepted | 2026-11-07 |
 | D-020 | Dùng ảnh di tích Đồng Dương trong sách Parmentier 1918 (miền công cộng) cho video thử của AMN-8 — [chi tiết](Decisions/D-020_use-public-domain-parmentier-1918-photos.md) | Gate 3, C1, C7 | Accepted (dòng ghi nguồn đổi theo D-027) | 2026-11-04 |
 
 ## 5. Open-question register
@@ -174,7 +176,7 @@ Câu trả lời được lấy trực tiếp từ owner trong chat ngày 2026-1
 | Q-014 | Hook 30 giây đầu: nêu mức đặt cược của câu chuyện ngay (ví dụ 21 người không về) để giữ chân, hay tránh từ khóa nhạy cảm trong 30 giây đầu để giữ quảng cáo? Cold open hiện nêu mức đặt cược ở khoảng giây 41 | 3 | The owner | C5, MV-3, MV-7 | Open; `TODO → De-risk phase`: quyết định sau khi có số Intro của video thử |
 | Q-015 | TRF-3 (phân tích khoa học sinh tồn và bệnh học) mâu thuẫn với L-2 và S-2 chưa có | 3 | The owner | C5, AC5 | ✅ Closed bằng quyết định dựa trên bằng chứng: [D-008](Decisions/D-008_redefine-trf3-as-sourced-cause-analysis.md) (2026-11-03) |
 | Q-016 | Ai làm từng bước sản xuất (tạo giọng, làm hình, dựng, tạo tài khoản, đăng, đọc số liệu): trợ lý hay owner, và trợ lý được cấp quyền gì (tài khoản, khóa API)? Owner nói dự án do trợ lý làm, owner định hướng và giám sát (SRC-143) | 3 | The owner | C3, C7 | **Closed 2026-11-04:** video thử đầu tiên: trợ lý làm kịch bản, hình, lời, hướng dẫn dựng; owner làm tài khoản, công cụ trả tiền, dựng, đăng ([D-016](Decisions/D-016_owner-queue-follow-recommendations.md)) |
-| Q-017 | Bản Facebook Reels có cần bật nhãn AI vì giọng đọc là AI không? Meta bắt dùng công cụ khai báo cho "realistic-sounding audio that was digitally created or altered" (SRC-202); YouTube (SRC-192) và TikTok (SRC-194) chỉ bắt khai báo nội dung AI trông như thật | 3 | The owner | C5 d, C7 | Open: trả lời có nguồn (SRC-202); chờ owner chọn phương án nhãn từng nền tảng, vì đổi D-018 cho Facebook |
+| Q-017 | Bản Facebook Reels có cần bật nhãn AI vì giọng đọc là AI không? Meta bắt dùng công cụ khai báo cho "realistic-sounding audio that was digitally created or altered" (SRC-202); YouTube (SRC-192) và TikTok (SRC-194) chỉ bắt khai báo nội dung AI trông như thật | 3 | The owner | C5 d, C7 | **Closed 2026-11-07:** phương án A ([D-031](Decisions/D-031_ai-label-and-reels-pilot.md)) |
 
 Các mục chuyển tiếp sang từng giai đoạn nằm ở cột trạng thái của Clarify §4 (G) và §5.2 (A); đọc tệp, không dựa vào danh sách này.
 
@@ -414,6 +416,8 @@ Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. R
 | SRC-212 | Owner trong chat: *"có check internet chưua đó"* | The owner | 2026-11-06 |
 | SRC-213 | YouTube Help, Edit video settings (Computer) — https://support.google.com/youtube/answer/57404 : danh mục Education có các ô Type (activity, concept overview, how-to, lecture, problem walkthrough, real life application, science experiment, tips, other), Problems (chỉ cho problem walkthrough), Academic system (nước hoặc vùng của chương trình học, có thể tự điền theo nước của kênh), Level, Exam, course, or standard | Trang chính thức | Kiểm tra 2026-11-06; [bản lưu](Evidence/SRC-213.txt) |
 | SRC-214 | Ảnh chụp YouTube Studio của owner (chat, 2026-11-06): danh sách Type của danh mục Education; Academic system là danh sách nước; Level khi Academic system là None gồm Beginner, Intermediate, Advanced, Professional training, Other | The owner | 2026-11-06 |
+| SRC-215 | Owner trong chat: *"A, có cần là Reels ko ta? tui đang cân nhắc tối giản"*, chọn phương án A của Q-017 | The owner | 2026-11-07 |
+| SRC-216 | Owner trong chat: *"OK,, reels tui sẽ tạo page và đăng, tui đẵ đăng lên Youtobe vs top tiktok r đó"* | The owner | 2026-11-07 |
 | SRC-74 | Podcastor, "How to Start a True Crime YouTube Channel" — https://podcastor.ai/blog/how-to-start-a-true-crime-youtube-channel | Hướng dẫn của công ty bán công cụ (Assumption) | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-74.txt); nguồn an toàn hơn và cảnh báo AP, Reuters |
 
 ## 8. Case studies (Hồ sơ tình huống thực chiến)

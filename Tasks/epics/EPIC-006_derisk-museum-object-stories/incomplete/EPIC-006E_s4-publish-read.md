@@ -1,6 +1,6 @@
 # EPIC-006E — S-4: đăng lên ba nền tảng; sau e.g. 7 ngày ghi KPI-1 đến KPI-4 và các biến gây nhiễu
 
-**Status:** 🔵 Planned
+**Status:** 🟡 In progress
 **Source:** [D-017](../../../../Docs/Decisions/D-017_amn8-derisk-first-amn9-later.md); Gate 2 của AMN-8
 **Risk:** 🔴
 **Size:** M
@@ -23,3 +23,6 @@ Giả định rủi ro nhất của AMN-8 ở [Discover AMN-8 §8b](../../../../
 | File or place | Change |
 | :--- | :--- |
 | `Docs/Niches/AMN-8_Museum-Object-Stories/Videos/<topic>-2026/Results.md` | Kết quả của bước này |
+
+## Notes (newest first)
+- **2026-11-07** — Owner đăng YouTube và TikTok (SRC-216); Reels sau khi tạo Page (D-031). Chờ: giờ đăng từng nền tảng, ảnh chụp kết quả Initial check của YouTube. Tiêu chí 1: nhãn AI đã chốt (D-031); owner tự đăng nên chưa có ảnh chụp các ô đã điền để kiểm.
