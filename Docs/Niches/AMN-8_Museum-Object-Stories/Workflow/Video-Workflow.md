@@ -2,7 +2,7 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 1.6 (2026-11-06): brief có truy vết mục tiêu (owner đồng ý, SRC-201) · 1.5 (2026-11-06): máy kiểm chữ đè mặt tượng trên mọi khung (CS-007) · 1.4 (2026-11-06): phụ đề thấp hơn, điểm tập trung cao hơn (D-029) · 1.3 (2026-11-06): sửa theo đánh giá độc lập công cụ dựng (âm lượng hai lượt, hệ màu BT.709, PB-21 chống làm theo khuôn) · 1.2 (2026-11-06): trợ lý dựng bản cuối, trợ lý làm phụ đề từ file giọng, lưu video trong repo (D-028) · 1.1 (2026-11-06): sửa theo kiểm độc lập lần 6 · 1.0 (2026-11-06) |
+| Version | 1.7 (2026-11-07): bước 0 ghi giờ; năm dấu hiệu tin cậy (D-033) · 1.6 (2026-11-06): brief có truy vết mục tiêu (owner đồng ý, SRC-201) · 1.5 (2026-11-06): máy kiểm chữ đè mặt tượng trên mọi khung (CS-007) · 1.4 (2026-11-06): phụ đề thấp hơn, điểm tập trung cao hơn (D-029) · 1.3 (2026-11-06): sửa theo đánh giá độc lập công cụ dựng (âm lượng hai lượt, hệ màu BT.709, PB-21 chống làm theo khuôn) · 1.2 (2026-11-06): trợ lý dựng bản cuối, trợ lý làm phụ đề từ file giọng, lưu video trong repo (D-028) · 1.1 (2026-11-06): sửa theo kiểm độc lập lần 6 · 1.0 (2026-11-06) |
 | Status | **Owner duyệt** ([D-026](../../../Decisions/D-026_amn8-video-workflow.md)): mọi video sau của ngách làm theo quy trình này |
 | Làm từ | Video thử 01 ([dong-duong-planetary-deity-2026](../Videos/dong-duong-planetary-deity-2026/Pilot-Brief.md)) |
 | Next step | Video 02 bắt đầu từ bước 1; số giờ thật của từng bước ghi ở `Results.md` của video 01 (KPI-7), rồi chép vào bảng §3 |
@@ -18,6 +18,7 @@
 ## 1. Các bước
 | # | Bước | Ai | Ra cái gì | Kiểm |
 | :-: | :--- | :--- | :--- | :--- |
+| 0 | Bắt đầu ghi giờ | Trợ lý tạo bảng; owner báo số phút | `Results.md` có bảng giờ của owner trước mọi bước (D-032); sau mỗi bước của owner, trợ lý hỏi số phút | Không ghi ước tính thành số đo |
 | 1 | Brief | Trợ lý | `Pilot-Brief.md`: yêu cầu PB-n, mỗi yêu cầu ghi rủi ro hay giới hạn nó trả lời; §2a truy vết mọi mục tiêu O và tiêu chí AC của dự án | Đủ mọi rủi ro R và phát hiện DS còn mở của ngách; máy kiểm đủ mọi O, AC |
 | 2 | Dữ kiện | Trợ lý | Bảng dữ kiện F-n (tiếng Anh), mỗi dữ kiện một nguồn, bản lưu ở `Docs/Evidence/` | Không có câu nào không nguồn trong lời đọc |
 | 3 | Kịch bản | Trợ lý, rồi kiểm độc lập, rồi owner | `S2_*.md`: cảnh SC-n (lời và hình), sổ tài nguyên VA-nn, khối văn bản dán vào ElevenLabs | Kiểm độc lập không còn lỗi chặn; owner duyệt |
@@ -31,6 +32,14 @@
 
 ## 2. Kiểu dựng của kênh
 Font, cỡ, màu, vị trí chữ, hiệu ứng và khung cận nằm ở một chỗ: §4a của gói giao việc (mẫu chung `.agents/templates/editor-brief.md`; bản của video 01: [Editor-Brief §4a](../Videos/dong-duong-planetary-deity-2026/Editor-Brief.md#4a-kiểu-chữ-màu-và-hiệu-ứng)). Công cụ dựng mẫu dùng cùng các số đó. Đổi kiểu dựng là quyết định của owner, áp cho cả loạt thử để kiểu dựng không thành biến (Validation-Strategy §3).
+
+## 2a. Dấu hiệu tin cậy (mọi video từ video 02, D-033)
+- 2 đến 3 giây đầu, góc trên bên phải: "Real museum photograph · [bảo tàng]".
+- 3 giây cuối: thẻ hiện vật theo dạng ghi nguồn của bảo tàng (tên, niên đại, chất liệu, kích thước, bảo tàng, số hiệu) và "Narration: AI voice".
+- Mô tả mở đầu bằng khối minh bạch: ảnh thật và số hiệu; kịch bản do kênh viết; bản đồ và chữ do kênh làm; "Narration: AI voice (synthetic)"; nguồn đánh số.
+- Owner ghim một bình luận có nguồn và đường báo lỗi; trang giới thiệu kênh có mục "How we make these videos".
+- Bản cuối không mang C2PA của file giọng (kiểm: `grep -c -a c2pa` trên bản cuối ra 0); kênh tự khai báo bằng chữ.
+- Không viết "no AI", không huy hiệu "Verified", không logo hay chữ "official" của bảo tàng ([Dấu hiệu tin cậy](../Research/Trust-Signals.md)).
 
 ## 3. Thời gian
 | Bước | Video 01 |

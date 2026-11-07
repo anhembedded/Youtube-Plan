@@ -3,10 +3,10 @@
 | Field | Value |
 | :--- | :--- |
 | Version | 0.1 (2026-11-07) |
-| Status | Đề xuất, chờ owner chọn |
+| Status | Owner duyệt cả 5 đề xuất và C2PA phương án A ([D-033](../../../Decisions/D-033_trust-signals-and-c2pa.md)) |
 | Hỏi bởi | Owner: nội dung đã xác thực nhưng người xem không biết; có nên đưa thông tin hiện vật vào video và còn cách nào khác (chat, 2026-11-07) |
 | Áp cho | Video thử 02 ([EPIC-006J](../../../../Tasks/epics/EPIC-006_derisk-museum-object-stories/incomplete/EPIC-006J_pilot-02-timed.md)) và các video sau |
-| Next step | Owner chọn; trợ lý ghi decision record, sửa kịch bản và kiểu dựng |
+| Next step | Đưa (1) đến (3) vào kịch bản video 02 và kiểu dựng chung; owner làm (4), (5) khi đăng |
 
 ## At a glance
 | | |

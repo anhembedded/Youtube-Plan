@@ -104,6 +104,15 @@ The museum in Cleveland still holds the original. [short pause] But in 2025, a h
 
 ## 5. Chữ trên màn hình và phụ đề
 - Kiểu chữ, cỡ, màu, vị trí: house style của video 01 ([Editor-Brief §4a của video 01](../dong-duong-planetary-deity-2026/Editor-Brief.md)): tiêu đề Bold 90 px, phụ đề 48 px đáy ở y 1460, điểm tập trung y 860 (D-029). Chữ tiêu đề viết khác video 01 (PB-21): không dùng cặp "1935 / TODAY".
+- **Dấu hiệu tin cậy (D-033):** 0 đến 3 giây, góc trên bên phải, chữ nhỏ như dòng ghi nguồn ảnh 1918 của video 01: "Real museum photograph · The Cleveland Museum of Art". 3 giây cuối, đè lên cảnh lùi ra của SC-8, thẻ hiện vật:
+
+```text
+ARRIVAL OF THE "SOUTHERN BARBARIANS"
+Japan, c. 1600 · pair of six-panel folding screens
+Ink, colour and gold on paper · each 146.7 × 337.2 cm
+The Cleveland Museum of Art · 1960.193
+Narration: AI voice
+```
 - Vùng cấm chữ: mặt những người đang được phóng vào ở SC-2, SC-4, SC-9 (khai báo `img.protect` khi dựng, CS-007).
 - Khung phóng ở SC-2 và SC-4 không tách riêng hay cắt người da màu trong đoàn tùy tùng thành "đạo cụ"; họ chỉ xuất hiện trong khung rộng như mọi người khác (PB-8).
 
@@ -125,19 +134,26 @@ Không dùng: ảnh bản sao của Canon và ảnh trên trang của Canon (b�
 ## 8. Xuất file và đăng
 - **Xuất:** như video 01 (Editor-Brief §4): 1080×1920, H.264, BT.709, dưới 50 MiB (D-028); tên file `amn8-02-namban-screen-v1.mp4`.
 - **Tiêu đề (YouTube Shorts, nháp):** "The Portuguese arrive in Japan, painted c. 1600: look at who's watching". Không cùng dạng "câu hỏi? + hiện vật + năm" của video 01 (PB-21).
-- **Mô tả (nháp):**
+- **Mô tả (nháp, khối minh bạch D-033 ở đầu):**
 
 ```text
 Around 1600, a Japanese painter showed the Portuguese arriving in Japan, the "Southern Barbarians". Look at who is watching.
 
-Image: The Cleveland Museum of Art, Open Access (CC0), Arrival of the "Southern Barbarians", 1960.193.
-Sources: museum record; Sherman E. Lee, Japanese Decorative Style (1961); Canon Tsuzuri Project (2025); Wikipedia, "Nanban trade".
+Image: a real photograph (CC0) of Arrival of the "Southern Barbarians", Japan, c. 1600, The Cleveland Museum of Art, 1960.193, clevelandart.org/art/1960.193
+Script: written by this channel from the sources below. Maps and on-screen text: made by this channel.
+Narration: AI voice (synthetic).
+
+Sources:
+1. The Cleveland Museum of Art, object record 1960.193
+2. Sherman E. Lee, Japanese Decorative Style (Cleveland, 1961)
+3. Canon Tsuzuri Project, Namban Screens (2025)
+4. Wikipedia, "Nanban trade"
 Map data: Natural Earth.
-Narration: AI voice.
 
 #Japan #ArtHistory #Nanban
 ```
-- **Khai báo AI:** theo D-018 và D-031: "Narration: AI voice" trong mô tả cả ba nền tảng; bật nhãn AI trên Facebook; YouTube và TikTok không bật (không có hình AI trông như thật).
+- **Bình luận ghim (owner đăng, D-033):** "Sources: museum record 1960.193; Sherman E. Lee (1961); Canon Tsuzuri Project (2025). Spotted an error? Reply here; we correct it and note the change."
+- **Khai báo AI:** theo D-018, D-031 và D-033 (bản cuối dựng lại bằng ffmpeg, không mang C2PA của file giọng; kiểm bằng `grep -c -a c2pa` trên bản cuối, kết quả phải là 0): "Narration: AI voice" trong mô tả cả ba nền tảng; bật nhãn AI trên Facebook; YouTube và TikTok không bật (không có hình AI trông như thật).
 - **Đăng:** chưa đăng trước khi số liệu 7 ngày của video 01 đã ghi (D-032).
 
 ## 9. Tự kiểm theo brief và chính sách
