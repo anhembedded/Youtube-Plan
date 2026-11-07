@@ -40,10 +40,12 @@
 - **Surface (`S`):** Hiện vật là gì, niên đại, chất liệu, kích thước, chi tiết đang thấy trực tiếp trên màn hình.
 - **Context (`C`):** Bối cảnh lịch sử, văn hóa, con người làm ra/sử dụng và hành trình của hiện vật.
 - **Insight (`I`):** Một cách nhìn mới về hiện vật hoặc con người, nói gọn được trong **1 câu** ở đầu `Pilot-Brief.md`. Đoạn kết của video bắt buộc quay về Insight này.
+- **Công cụ lọc thông tin, không phải khuôn thứ tự cảnh cố định (`SRC-248`):** `S / C / I` dùng để biết cảnh nào phục vụ Insight và cảnh nào cần cắt bỏ, không bắt buộc mọi video phải đi theo cùng một trình tự `S → C → I` cứng nhắc (mỗi video phải khác cấu trúc cảnh theo `PB-21`).
 
 ### 2.2. Lưỡi dao Biên tập (*Editorial Razor — Insight before information volume*)
 - **Một phát hiện sâu sắc giá trị hơn mười dữ kiện rời rạc.**
 - Bất kỳ dữ kiện `Surface` hay `Context` nào (dù đúng sự thật và thú vị trong nguồn) nếu làm một cảnh vượt quá **1 ý chính / khoảng 40 từ**, hoặc cạnh tranh làm loãng `Insight` trung tâm, thì **bắt buộc phải cắt bỏ** — tuyệt đối không giữ lại hết rồi cố viết một câu nối gượng ép ở cuối cảnh để lách qua bài kiểm quy trình.
+- **Ranh giới giữa dữ kiện và diễn giải tác phẩm (`SRC-248`):** Khi người làm hiện vật khuyết danh hoặc không có tư liệu về ý đồ sáng tác, lời kể và mô tả diễn giải dựa trên những gì xuất hiện trên hiện vật và bối cảnh thời đại (*"invite us to see..."*, *"how newcomers were seen"*), **không gán ý đồ chủ quan cho cá nhân người nghệ sĩ** và không viết *"a [nationality] painter/sculptor"* trong mô tả khi bản ghi ghi rõ không xác định tác giả.
 
 ### 2.3. Sáu nguyên tắc biên tập không đánh đổi
 | Nguyên tắc | Quy tắc thực thi trong kịch bản và hình ảnh |

@@ -7,7 +7,7 @@
 | Hiện vật | [Cleveland 1960.193](https://clevelandart.org/art/1960.193), số 11 của [S-1](../../Research/S1_object-shortlist.md); owner chọn (SRC-218) |
 | Vì sao làm | Đo giờ làm từng khâu (KPI-7) theo quy trình đã viết ([D-032](../../../../Decisions/D-032_amn8-second-pilot-timed.md)) |
 | Ai điền | Owner báo số phút sau mỗi khâu của mình; trợ lý ghi ngay. Thời gian máy chạy trợ lý ghi riêng, không tính vào giờ owner |
-| Next step | Pilot-Brief, rồi dữ kiện và kịch bản ([EPIC-006J](../../../../../Tasks/epics/EPIC-006_derisk-museum-object-stories/incomplete/EPIC-006J_pilot-02-timed.md)) |
+| Next step | Owner nghiệm thu bản dựng cuối trên điện thoại và đăng theo [Publish-Pack.md](Publish-Pack.md) ([EPIC-006J](../../../../../Tasks/epics/EPIC-006_derisk-museum-object-stories/incomplete/EPIC-006J_pilot-02-timed.md)) |
 
 Chỉ ghi số đo thật; ước tính ghi rõ là ước tính. Đăng ngay khi owner nghiệm thu (D-038).
 
@@ -40,16 +40,18 @@ Biểu đồ giữ người xem (YouTube Studio, Analytics, video này, "Audienc
 
 | Cảnh (giây) | % còn xem ở đầu cảnh | % còn xem ở cuối cảnh | Ghi chú |
 | :--- | :--- | :--- | :--- |
-| SC-1 câu mở | | | |
-| SC-2 họ đây | | | |
-| SC-3 chữ "man di" | | | |
-| SC-4 người đứng xem, độ lớn | | | |
-| SC-9 bản lề | | | |
-| SC-5 thành mốt | | | |
-| SC-6 hết thời, Dejima | | | |
-| SC-7 hành trình | | | |
-| SC-8 bản sao | | | |
-Giây từng cảnh lấy từ phụ đề của file giọng khi có.
+| SC-1 câu mở (0–6s) | | | |
+| SC-2 họ đây (6–17s) | | | |
+| SC-3 chữ "man di" (17–30s) | | | |
+| SC-10 độ lớn (30–39s) | | | |
+| SC-4 người đứng xem (39–51s) | | | |
+| SC-9 bản lề (51–59s) | | | |
+| SC-5 thành mốt (59–68s) | | | |
+| SC-6 hết thời, Dejima (68–84s) | | | |
+| SC-7 hành trình (84–94s) | | | |
+| SC-8 bản sao (94–107s) | | | |
+| SC-11 bài học & thẻ cuối (107–121s) | | | |
+Giây từng cảnh đo thực tế từ phụ đề `VA-09` (117,3 giây lời đọc + 3 giây thẻ hiện vật cuối = 120,7 giây).
 
 ## 4. Biến gây nhiễu
-TODO → De-risk phase: như video 01 (Results §4 của video 01); thêm: văn phong mới (D-034), độ dài khoảng 150 giây so với 111 giây, tiêu đề khác dạng. Video 02 không đủ để kết luận về văn phong; văn phong thử ở loạt thử (Plan).
+TODO → De-risk phase: như video 01 (Results §4 của video 01); thêm: văn phong mới (D-034), độ dài 120,7 giây so với 111,2 giây, tiêu đề khác dạng. Video 02 không đủ để kết luận về văn phong; văn phong thử ở loạt thử (Plan).

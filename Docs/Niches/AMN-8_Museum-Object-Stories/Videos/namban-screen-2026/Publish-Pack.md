@@ -11,7 +11,7 @@
 ## At a glance — File cần lấy để tải lên & Truy vết Góc nhìn Người xem (`AX` & `SRC`)
 | Hạng mục | Giá trị / Đường dẫn file | Căn cứ & Góc nhìn người xem (`AX-n`, `SRC-n`) |
 | :--- | :--- | :--- |
-| **File video cuối (`.mp4`)** | [`final/amn8-02-namban-screen-v5.mp4`](final/amn8-02-namban-screen-v5.mp4) | 1080×1920, 30 fps, H.264, BT.709, 120,7 giây (gồm 3 giây thẻ hiện vật cuối), −14,6 LUFS, 45 MB, không C2PA (`grep -c -a c2pa` = 0, `D-033`) |
+| **File video cuối (`.mp4`)** | [`final/amn8-02-namban-screen-v5.mp4`](final/amn8-02-namban-screen-v5.mp4) | 1080×1920, 30 fps, H.264, BT.709, 120,7 giây (gồm 3 giây thẻ hiện vật cuối), −14,6 LUFS, 48,1 MB (45,9 MiB), không C2PA (`grep -c -a c2pa` = 0, `D-033`) |
 | **File phụ đề (`.srt`)** | [`clips/VA-09_subtitles.srt`](clips/VA-09_subtitles.srt) | 54 dòng phụ đề, 27 câu; giúp người xem tắt tiếng hoặc gặp tên riêng Nhật Bản (`Namban`, `Dejima`, `Nagasaki`, `Tsuzuri`) vẫn hiểu 100% (`AX-10`, `SRC-206`) |
 | **Ảnh bìa 9:16** | Chọn khung hình giây đầu có chữ `"FIND THE 'SOUTHERN BARBARIANS'"` và dòng `"Real museum photograph · The Cleveland Museum of Art"` | Đánh thẳng vào trò tìm người ở giây 0–2 (`AX-1`, `SRC-204`) và tín hiệu ảnh bảo tàng thật ngay từ đầu (`AX-8`, `D-033`) |
 | **Kiểm cơ học `AX` trên điện thoại** | Đạt 4/4 (`check_docs.py`) | 1. **Title (`AX-1`, `AX-7`, `SRC-204`):** Có đủ 2 phương án rõ cơ chế (`AX-7` lật góc nhìn 55 ký tự; `AX-1` tò mò 54 ký tự).<br>2. **Caption TikTok/Reels (`AX-1`, `AX-8`, `D-029`):** Dòng 1 dài **78 ký tự** (≤ 90 ký tự), hiển thị trọn ý trước nút `...more` để người xem không phải bấm bung hộp chữ che mất bình phong và phụ đề `y = 1460`.<br>3. **Pinned Comment (`AX-9`, `AX-8`, `D-033`):** Tách 2 đoạn bằng dòng trống (Đoạn 1 hỏi người xem nhìn thấy ai trước `AX-9`; Đoạn 2 ghi nguồn & lời mời báo lỗi `AX-8`).<br>4. **Tags YouTube (`SRC-204`):** Điền các biến thể chính tả/phiên âm dễ gõ nhầm (`Nanban` vs `Namban`, `byobu`, `Dejima` vs `Deshima`). |
@@ -32,7 +32,7 @@ Why Japan Called the Portuguese "Southern Barbarians"
 
 ### 1.2. Description (Mô tả — ẩn trong ngăn kéo YouTube nên ghi đầy đủ khối minh bạch `D-033` & nguồn cho người xem muốn kiểm chứng `AX-8`, copy-paste)
 ```text
-Around 1600, an unnamed painter in Japan showed the Portuguese arriving in Japan, the "Southern Barbarians". Look at who is watching.
+Around 1600, a pair of Japanese folding screens depicted Portuguese visitors arriving in Japan—and the people watching them.
 
 Image: a real photograph (CC0) of Arrival of the "Southern Barbarians", Japan, c. 1600, The Cleveland Museum of Art, 1960.193, https://www.clevelandart.org/art/1960.193
 Script: written by this channel from the sources below. Maps and on-screen text: made by this channel.
@@ -44,7 +44,8 @@ Sources:
 3. Victoria and Albert Museum, "Japan's encounter with Europe, 1573–1853"
 4. Nagasaki Museum of History and Culture, collection page
 5. Canon Tsuzuri Project, "Arrival of the Southern Barbarians" (news release, 7 March 2025, and works page)
-6. Wikipedia, "Nanban trade"
+6. Mihoko Oka, "The Nanban and Shuinsen Trade in Sixteenth and Seventeenth-Century Japan" (2018)
+7. Wikipedia, "Nanban trade"
 Map data: Natural Earth.
 
 #Japan #ArtHistory #Nanban

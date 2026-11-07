@@ -230,6 +230,17 @@ def check_backbone():
                     paras = m_pin.group(1).strip().split("\n\n")
                     if len(paras) < 2 or not paras[0].strip().endswith("?") or not paras[1].strip().startswith("Sources:"):
                         fail(pp_rel, f"{pin_hdr} pinned comment must separate Paragraph 1 (viewer question ending with '?' for AX-9) from Paragraph 2 ('Sources: ...' for AX-8) with a blank line")
+        if glob.glob(os.path.join(d, "final/*.mp4")):
+            for script in glob.glob(os.path.join(d, "S*_*.md")):
+                s_rel = os.path.relpath(script, ROOT)
+                s_text = read(s_rel)
+                sec7 = re.search(r"\n## 7\.[^\n]*\n(.*?)(?:\n## |\Z)", s_text, re.S)
+                if sec7:
+                    for line in sec7.group(1).splitlines():
+                        cells = [c.strip() for c in line.strip().strip("|").split("|")]
+                        if len(cells) >= 5 and re.fullmatch(r"VA-\d+", cells[0]):
+                            if "chưa làm" in cells[1].lower() or cells[4] in ("", "—", "-"):
+                                fail(s_rel, f"final/*.mp4 exists, but §7 asset row {cells[0]} still says 'chưa làm' or has an empty check date (SRC-248 state drift guard)")
         # 7c. The script the owner is asked to approve is the version last reviewed (D-035, CS-008).
         for script in glob.glob(os.path.join(d, "S*_*.md")):
             stext = read(os.path.relpath(script, ROOT))

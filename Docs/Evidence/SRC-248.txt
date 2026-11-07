@@ -1,0 +1,26 @@
+SRC-248: Nhận xét biên tập bên ngoài lần 3 về kịch bản S-2 bản 0.10 và bản dựng V5 (owner gửi ngày 2026-11-07), kèm siêu dữ liệu chương sách của Mihoko Oka (2018) và quyết định của owner ("ok") cho kế hoạch xử lý của PM.
+
+1. Các điểm chính từ nhận xét bên ngoài (8.7/10 định tính, đồng ý giữ bản 0.10 làm nền tảng cho V5):
+- Ghi nhận bước tiến hệ thống: nguyên tắc "Insight before information volume" (D-036) và phân tầng Surface – Context – Insight (S/C/I); thứ tự phát mới (SC-1 -> 2 -> 3 -> 10 -> 4 -> 9 -> 5 -> 6 -> 7 -> 8 -> 11) tự nhiên về mặt nhận thức.
+- Lỗi lệch trạng thái tài liệu (State Drift) phát hiện đúng trong S2_facts-and-script.md và Results.md:
+  + Dòng Next step đầu tài liệu vẫn mô tả trạng thái trước khi tạo voice và mẫu dựng.
+  + Cột giây §2 vẫn ghi ước tính 0–125 giây trong khi bản dựng V5 thực tế là 120,7 giây (117,3 giây lời đọc + 3 giây thẻ cuối).
+  + Sổ tài nguyên §7: VA-06, VA-07, VA-08 vẫn ghi "(chưa làm)" và cột Kiểm để trống "—" dù đã code trong segments.py; VA-04 cột Kiểm để trống; VA-11 vừa ghi 46 MB vừa ghi 48 MB (đo thực tế file v5 là 48.120.248 bytes = 48,1 MB / 45,9 MiB).
+  + Dòng nghiệm thu §10 ghi "OK. duyệt kịnh bản 10 phút." dễ gây hiểu nhầm là thời lượng video 10 phút nếu không chú thích rõ 10 phút là thời gian owner đọc duyệt (KPI-7).
+- Lỗi Description & Logline (P0): đang ghi "một họa sĩ Nhật" / "Around 1600, a Japanese painter showed..." trong khi F-1 xác định người vẽ không rõ; đề xuất sửa thành "Around 1600, a pair of Japanese folding screens depicted Portuguese visitors arriving in Japan—and the people watching them."
+- Góp ý tinh chỉnh lời thoại (SC-3, SC-4, SC-7, SC-8, SC-9, SC-11): lưu ý ranh giới giữa dữ kiện và diễn giải tác phẩm (không gán ý đồ chủ quan cho nghệ sĩ vô danh), và nhắc S/C/I là công cụ lọc thông tin chứ không phải khuôn thứ tự cảnh cố định cho mọi video.
+- Gợi ý bổ sung nguồn học thuật cho F-4: Mihoko Oka (University of Tokyo), "The Nanban and Shuinsen Trade in Sixteenth and Seventeenth-Century Japan".
+
+2. Siêu dữ liệu xác nhận qua Crossref API (https://api.crossref.org/works/10.1007/978-981-10-4053-5_8, tải 2026-11-07):
+- Tác giả: Mihoko Oka (Historiographical Institute, University of Tokyo)
+- Chương sách: "The Nanban and Shuinsen Trade in Sixteenth and Seventeenth-Century Japan"
+- Sách: Global History and New Polycentric Approaches (Ed. Manuel Pérez García, Lúcio de Sousa), Springer Singapore, 2018, tr. 163–182
+- DOI: https://doi.org/10.1007/978-981-10-4053-5_8
+- Giấy phép trên Crossref: CC BY 4.0 (http://creativecommons.org/licenses/by/4.0). Lưu ý: trang toàn văn trên link.springer.com chặn tải tự động bằng script nên chỉ đối chiếu qua siêu dữ liệu Crossref và tóm tắt học thuật (CS-003).
+
+3. Quyết định của owner trong chat (2026-11-07): "ok" — đồng ý với đánh giá kiểm chứng của PM:
+- Không thu âm lại Video 02 (giữ nguyên VA-03 để bảo vệ C2, C3, KPI-7).
+- Sửa ngay Description/Logline, đồng bộ toàn bộ timecode thực tế từ SRT và trạng thái VA-04..VA-11 trong S2_facts-and-script.md, Publish-Pack.md, Results.md, Pilot-Brief.md.
+- Đưa quy tắc "Ranh giới dữ kiện và diễn giải (không gán ý đồ chủ quan cho nghệ sĩ khuyết danh)" và "S/C/I là lưỡi dao lọc thông tin, không phải khuôn thứ tự cảnh cố định" vào CH-7 (Channel/Editorial-and-Trust.md) cho Video 03+.
+- Thêm kiểm tra tự động trong check_docs.py để chặn lỗi lệch trạng thái sổ tài nguyên §7 khi đã có final/*.mp4.
+

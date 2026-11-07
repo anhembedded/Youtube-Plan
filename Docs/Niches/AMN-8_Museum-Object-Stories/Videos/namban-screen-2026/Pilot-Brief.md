@@ -3,10 +3,10 @@
 | Field | Value |
 | :--- | :--- |
 | Version | 0.3 (2026-11-07): cập nhật theo Lưỡi dao biên tập (D-036) và kịch bản S-2 bản 0.9 · 0.2 (2026-11-07): §1b trải nghiệm người xem, PB-22 đến PB-25 (D-035) · 0.1 (2026-11-07) |
-| Status | Kịch bản S-2 bản 0.9 đã tỉa theo D-036 (mọi cảnh ≤ 34 từ, AX đạt 11/11), qua kiểm độc lập vòng 6; chờ owner duyệt |
+| Status | Kịch bản S-2 bản 0.10 đã được owner duyệt (D-037); đã tạo giọng VA-03 (117,3 giây), phụ đề VA-09 và bản dựng cuối VA-11 (120,7 giây); chờ owner nghiệm thu trên điện thoại |
 | Task | [EPIC-006J](../../../../../Tasks/epics/EPIC-006_derisk-museum-object-stories/incomplete/EPIC-006J_pilot-02-timed.md) ([D-032](../../../../Decisions/D-032_amn8-second-pilot-timed.md)) |
 | Subject | Hiện vật số 11 của [S-1](../../Research/S1_object-shortlist.md): *Arrival of the "Southern Barbarians"*, Cleveland 1960.193, Nhật Bản, thời Momoyama, khoảng 1600 (SRC-219) |
-| Next step | Dữ kiện có nguồn (F-n) và kịch bản S-2 của video này |
+| Next step | Owner nghiệm thu bản dựng cuối trên điện thoại và đăng theo [Publish-Pack.md](Publish-Pack.md) (ghi số phút vào [Results §1](Results.md)) |
 
 **Hiện vật của video này** (đối chiếu trước khi dựng):
 
@@ -35,8 +35,8 @@ Trạng thái: Met, Partly, Not yet, Waiting. Tách rõ thành **1.1. Quy tắc 
 | PB-3 | Câu mở trong khoảng 2 giây đầu đặt một câu hỏi hoặc khoảng trống tò mò về vật, video trả lời đúng câu đó; không lặp kiểu câu mở của video liền trước | CR-43, KPI-1, DS-6 (PSY-4), R-16, AX-1 | Đọc câu mở, rồi câu trả lời; so với video 01 | Met: "Can you find the 'Southern Barbarians'?" ở giây đầu, trả lời ở SC-2 |
 | PB-4 | Dài trên 60 và dưới 180 giây; có một chỗ ngoặt ở giữa | KPI-2, C5 e, CH-8 | Đo file giọng | Met: file giọng 117,3 giây, bản cuối 120,7 giây (Results §2) |
 | PB-5 | Có một bài học người xem áp dụng được ngoài video (ghi rõ là cách đọc của kênh) | O4, AC5, AX-7, CH-7 | Mục trong checklist | Met: SC-11 "look for the people watching too", viết "often"; owner duyệt (D-037) |
-| PB-6 | Hình có chuyển động êm theo đường thẳng (`R.move()`), không zoom lùi gây chóng mặt, kết hợp chữ trên màn hình; không trình chiếu ảnh tĩnh | R-14, C5 b, AX-12, CH-8 | Bảng lời và hình S-2 §2; `segments.py` | Met: đã dựng bản cuối v4 |
-| PB-7 | Không có hình AI trông như ảnh chụp thật; khai báo AI và không giữ C2PA theo D-018, D-031, D-033 | C5 d, C5 e, R-6, AX-8, CH-9 | Kiểm từng hình; `grep -c -a c2pa` = 0 | Met: kiểm trên `amn8-02-namban-screen-v4.mp4` ra 0 C2PA |
+| PB-6 | Hình có chuyển động êm theo đường thẳng (`R.move()`), không zoom lùi gây chóng mặt, kết hợp chữ trên màn hình; không trình chiếu ảnh tĩnh | R-14, C5 b, AX-12, CH-8 | Bảng lời và hình S-2 §2; `segments.py` | Met: đã dựng bản cuối v5 |
+| PB-7 | Không có hình AI trông như ảnh chụp thật; khai báo AI và không giữ C2PA theo D-018, D-031, D-033 | C5 d, C5 e, R-6, AX-8, CH-9 | Kiểm từng hình; `grep -c -a c2pa` = 0 | Met: kiểm trên `amn8-02-namban-screen-v5.mp4` ra 0 C2PA |
 | PB-10 | Một file xuất cho ba nền tảng, không watermark hay logo; có `Publish-Pack.md` khớp quy tắc `AX` trên điện thoại | C5 e, C5 f, KPI-6, A8, CH-5 | `check_docs.py` (mục 7d) | Met: [`Publish-Pack.md`](Publish-Pack.md) |
 | PB-11 | Ghi bảo tàng là nguồn ảnh kèm5 dấu hiệu tin cậy (D-033); không dùng logo hay tên bảo tàng như lời bảo trợ | C1, C7, DS-1 (SRC-127), AX-8, CH-9 | Đọc mô tả video và thẻ đầu/cuối | Met: có dòng 0–3s, thẻ cuối 3s và `Publish-Pack.md` |
 | PB-12 | Chỉ dùng ảnh CC0, ảnh miền công cộng đã kiểm giấy phép và owner duyệt, và hình tự làm | C1, C7 (D-014), CH-6 | Sổ tài nguyên S-2 §7 | Met |
@@ -58,18 +58,18 @@ Trạng thái: Met, Partly, Not yet, Waiting. Tách rõ thành **1.1. Quy tắc 
 | :--- | :--- | :--- | :--- | :--- |
 | PB-8 | **[Riêng Video 02 — Từ nhạy cảm lịch sử]** Nói về người châu Âu, nhà truyền giáo và người Nhật bằng giọng tôn trọng; chữ `"barbarians"` là tên gọi dịch từ *nanban* thời đó, luôn đặt trong ngoặc kép hoặc kèm giải thích, không dùng để chê ai; không tách riêng người da màu trong đoàn vì chưa có nguồn học thuật | R-15, DS-7, CH-7 | Đọc lại S-2; kiểm độc lập | Met: owner đã duyệt bản 0.10 (D-037) |
 | PB-9 | **[Riêng Video 02 — Dạng chuyện & biến đối chứng]** *"Đi tìm trong tranh — ai đang nhìn ai"* (tranh gặp gỡ hai thế giới, không có mạch Việt Nam để đo đối chứng `DS-2`, `DS-10` với Video 01) | R-16, DS-2, DS-10 | Một dòng ở S-2 At a glance | Met |
-| PB-24 | **[Riêng Video 02 — Đồ họa minh họa lời hứa]** Điều lời kể hứa thì hình cho thấy bằng 3 tài nguyên riêng: (1) bản đồ miền Tây Kyushu ghim `Dejima, Nagasaki` (`VA-04`) rồi con tàu Bồ Đào Nha bị chặn trên bình phong ở SC-6; (2) hình bóng người cao `1,7 m` (`VA-07`) đặt cạnh tấm bình phong `3,37 m` ở SC-10; (3) thẻ đối xứng `"ORIGINAL · CLEVELAND"` / `"HIGH-RESOLUTION COPY · NAGASAKI · 2025"` (`VA-08`) ở SC-8 (không dùng ảnh bản quyền của Canon) | AX-6 | Kiểm trên bản dựng v4 | Met |
+| PB-24 | **[Riêng Video 02 — Đồ họa minh họa lời hứa]** Điều lời kể hứa thì hình cho thấy bằng 3 tài nguyên riêng: (1) bản đồ miền Tây Kyushu ghim `Dejima, Nagasaki` (`VA-04`) rồi con tàu Bồ Đào Nha bị chặn trên bình phong ở SC-6; (2) hình bóng người cao `1,7 m` (`VA-07`) đặt cạnh tấm bình phong `3,37 m` ở SC-10; (3) thẻ đối xứng `"ORIGINAL · CLEVELAND"` / `"HIGH-RESOLUTION COPY · NAGASAKI · 2025"` (`VA-08`) ở SC-8 (không dùng ảnh bản quyền của Canon) | AX-6 | Kiểm trên bản dựng v5 | Met |
 | PB-25 | **[Riêng Video 02 — Tiêu đề]** Nêu đúng Insight của bức bình phong (người Nhật đứng xem châu Âu đến: *"A 400-Year-Old Painting of Japan Watching Europe Arrive"*), không chỉ ghi tên vật và năm | AX-1, AX-7, KPI-1 | Đọc tiêu đề ở `Publish-Pack.md` | Met |
-| PB-27 | **[Loại hiện vật: Tranh đại cảnh nhiều chi tiết (`orient_from_wide = True`) + Phân cảnh riêng Video 02]** Vì cặp bình phong có hơn 300 nhân vật nhỏ, mọi cận cảnh đều đến bằng một lần zoom thẳng từ toàn cảnh cả cặp bình phong (SC-1, SC-3, SC-4, SC-6 phần tàu, SC-7, SC-11, thầy tu ở SC-2); sang chi tiết xa thì cắt về cả cặp rồi zoom vào, không zoom lùi ra; đi tiếp sang chi tiết sát cạnh bằng một đường pan thẳng (SC-2 đám đông → mũ, SC-4 cửa sổ → ban công); hai nửa màn chia đôi zoom nhẹ vào (SC-8, SC-9) | AX-12, KPI-2 (SRC-242, SRC-243) | `segments.py check` (bật `SCREEN.orient_from_wide = True`); ảnh tờ liên hoàn | Met trên v4: `check` sạch, quỹ đạo đo lệch 0 px; chờ owner xem |
-| PB-28 | **[Riêng Video 02 — Rọi sáng và âm thanh, owner duyệt thử]** Khi lời kể gọi tên một chi tiết, chi tiết đó sáng, phần còn lại của tranh tối đi (mũ rộng vành, thầy tu áo đen ở SC-2; khuôn mặt ở cửa sổ ở SC-4, SC-11); âm thanh nền chờ owner chọn nguồn | AX-6, AX-7, AX-3, KPI-2 (SRC-244, SRC-246) | Ảnh tờ; owner xem | Partly: rọi sáng có ở bản v5; âm thanh chưa |
+| PB-27 | **[Loại hiện vật: Tranh đại cảnh nhiều chi tiết (`orient_from_wide = True`) + Phân cảnh riêng Video 02]** Vì cặp bình phong có hơn 300 nhân vật nhỏ, mọi cận cảnh đều đến bằng một lần zoom thẳng từ toàn cảnh cả cặp bình phong (SC-1, SC-3, SC-4, SC-6 phần tàu, SC-7, SC-11, thầy tu ở SC-2); sang chi tiết xa thì cắt về cả cặp rồi zoom vào, không zoom lùi ra; đi tiếp sang chi tiết sát cạnh bằng một đường pan thẳng (SC-2 đám đông → mũ, SC-4 cửa sổ → ban công); hai nửa màn chia đôi zoom nhẹ vào (SC-8, SC-9) | AX-12, KPI-2 (SRC-242, SRC-243) | `segments.py check` (bật `SCREEN.orient_from_wide = True`); ảnh tờ liên hoàn | Met trên v5: `check` sạch, quỹ đạo đo lệch 0 px; chờ owner xem |
+| PB-28 | **[Riêng Video 02 — Rọi sáng và âm thanh, owner duyệt thử]** Khi lời kể gọi tên một chi tiết, chi tiết đó sáng, phần còn lại của tranh tối đi (mũ rộng vành, thầy tu áo đen ở SC-2; khuôn mặt ở cửa sổ ở SC-4, SC-11); âm thanh nền chờ owner chọn nguồn | AX-6, AX-7, AX-3, KPI-2 (SRC-244, SRC-246) | Ảnh tờ; owner xem | Partly: rọi sáng có ở bản v5; tiếng động tự tạo đã chọn (D-039) |
 
 ## 1b. Trải nghiệm người xem
-Mỗi nguyên tắc AX của ngách ([Discover AMN-8 §4.7a](../../Research/Discover.md)): người xem nhận được ở đâu trong video này. Giây theo S-2 bản 0.6, ước tính; chỉnh theo file giọng.
+Mỗi nguyên tắc AX của ngách ([Discover AMN-8 §4.7a](../../Research/Discover.md)): người xem nhận được ở đâu trong video này. Giây đo thực tế theo phụ đề `VA-09` và bản dựng cuối `VA-11` (120,7 giây).
 
 | AX | Ở đâu trong video này | PB | Đọc sau khi đăng |
 | :--- | :--- | :--- | :--- |
 | AX-1 | SC-1, 0–2 giây: "Can you find the 'Southern Barbarians' in this pair of Japanese screens…" trên ảnh cả cặp bình phong | PB-3, PB-25 | KPI-1 |
-| AX-2 | Câu hỏi "man di là ai" trả lời ở SC-2; "vì sao man di" mở ở SC-3, dẫn tới "ai đang nhìn ai" ở SC-4 (khoảng giây 48); SC-9 là bản lề không có câu kiểu kết; bài học ở cuối (SC-11) | PB-22 | Biểu đồ giữ người xem ở 60–71 giây (SC-9) |
+| AX-2 | Câu hỏi "man di là ai" trả lời ở SC-2 (6–17s); "vì sao man di" mở ở SC-3 (17–30s), dẫn tới "ai đang nhìn ai" ở SC-4 (39–51s); SC-9 (51–59s) là bản lề không có câu kiểu kết; bài học ở cuối (SC-11, 107–121s) | PB-22 | Biểu đồ giữ người xem ở 51–59 giây (SC-9) |
 | AX-3 | Đổi không gian hình: đám đông (SC-1, 2) → tàu (SC-3) → lùi ra độ lớn (SC-10) → người ở cửa sổ (SC-4) → hai khung (SC-9) → cả hai bình phong (SC-5) → bản đồ Dejima (SC-6) → thẻ đường đi trên tranh (SC-7) → thẻ đối xứng (SC-8) | PB-6, PB-23 | Biểu đồ theo cảnh (Results §3a) |
 | AX-4 | SC-10: mỗi tấm rộng hơn 3 mét, hình người so độ lớn, hơn 300 nhân vật | PB-6 | KPI-4 |
 | AX-5 | Cả bài: "you", câu ngắn (D-034) | PB-23 | KPI-2 |
