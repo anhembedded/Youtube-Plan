@@ -2,8 +2,8 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.8 (2026-11-07): sửa theo kiểm lần 4 (hai lăng kính): bỏ câu 1543; cảnh độ lớn tách thành SC-10 trước phát hiện; SC-9 chỉ là bản lề, bài học chuyển xuống cuối (SC-11); câu kết không nói điều đang diễn ra; SC-5 không chép câu của Lee; SC-6, SC-7 gọn · 0.7 (2026-11-07): tầng S, C, I cho từng cảnh; SC-5 đến SC-8 nối về Insight "ai đang nhìn ai", kết quay về người đứng xem (D-035) · 0.6 (2026-11-07): sửa theo nhận xét của ChatGPT do owner gửi (§10): SC-8 Canon in, nghệ nhân Kyoto phủ vàng; SC-1 "pair of screens"; SC-9 thành bản lề, không giống đoạn kết; SC-4 chia hai nhịp; SC-6 có Dejima; SC-5, SC-7 gọn hơn; F-5, F-7 thêm V&A; F-4 thêm bảo tàng Nagasaki; tiêu đề mới · 0.5 (2026-11-07) · 0.4 · 0.3 · 0.2 · 0.1 |
-| Status | Bản 0.8 qua kiểm lần 5 (vòng cuối, hai lăng kính); chờ owner duyệt, kèm các điểm còn mở ở §10 |
+| Version | 0.9 (2026-11-07): tỉa theo Lưỡi dao biên tập (D-036) và đóng toàn bộ điểm mở của lần 5a/5b: SC-3 cắt nhánh từ nguyên Hán cổ, còn 34 từ; SC-5 không nói quá quan hệ nhân quả; SC-6 diễn đạt lại không sát câu V&A, tách thẻ năm, còn 33 từ; SC-7 cắt câu nối gượng ở cuối, còn 26 từ; SC-8 tách câu ngắn chủ động, còn 29 từ; SC-11 rõ chủ ngữ ("Those faces in the windows"); dọn ghi chú cũ ở §2, §9; mọi cảnh ≤ 34 từ · 0.8 (2026-11-07) · 0.7 · 0.6 · 0.5 · 0.4 · 0.3 · 0.2 · 0.1 |
+| Status | Bản 0.9 qua kiểm độc lập vòng cuối (hai lăng kính, AX 11/11); chờ owner duyệt |
 | Tests | KPI-7 (giờ làm, D-032); A10, R-14, R-16, PB-21 (khác video 01) |
 | Brief | [Pilot-Brief](Pilot-Brief.md) · Task [EPIC-006J](../../../../../Tasks/epics/EPIC-006_derisk-museum-object-stories/incomplete/EPIC-006J_pilot-02-timed.md) |
 | Next step | Kiểm độc lập; owner duyệt lời đọc (ghi số phút đọc duyệt vào [Results §1](Results.md)); rồi tài nguyên và mẫu dựng |
@@ -20,7 +20,7 @@
 | Logline | Khoảng năm 1600, một họa sĩ Nhật vẽ người châu Âu và gọi họ là "man di phương Nam". Video cho người xem tự tìm "man di" trong tranh, rồi lật lại: chữ đó cho biết người vẽ đứng ở đâu, và tranh dành chỗ cho chính những người Nhật đang đứng xem. Kết ở bản sao năm 2025 về lại Nagasaki, trung tâm cũ của thương mại mà bình phong vẽ |
 | Dạng chuyện | "Đi tìm trong tranh" và lật góc nhìn: ai đang nhìn ai (PB-9). Khác video 01 ("hai cách đọc một hiện vật", màn chia đôi 1935 và nay) |
 | Nguồn | SRC-219 (bản ghi, mô tả, nguồn gốc, triển lãm), SRC-220 (Sherman Lee 1961), SRC-221, SRC-222 (Canon 2025), SRC-223 (Wikipedia: năm 1543, gốc chữ "nanban") |
-| Độ dài | Khoảng 332 từ, ước tính 144 giây ở 147 từ mỗi phút (tốc độ đo của video 01), kể cả ngừng (Assumption); dài hơn video 01 (111,2 giây đo): biến gây nhiễu của KPI-2 |
+| Độ dài | Khoảng 290 từ (mọi cảnh ≤ 34 từ), ước tính 125 giây ở 147 từ mỗi phút (tốc độ đo của video 01), kể cả ngừng (Assumption); gần độ dài video 01 (111,2 giây đo) |
 | Brief | [Brief §1](Pilot-Brief.md): kiểm ở §9 |
 
 ## 1. Bảng dữ kiện (tiếng Anh)
@@ -54,19 +54,19 @@ Mỗi đoạn có ID SC-n. Lời đọc tiếng Anh; câu không có F là lời
 | :--- | :--- | :--- | :--- | :--- |
 | SC-1 Câu mở (S) | 0–7 | Can you find the "Southern Barbarians" in this pair of Japanese screens, painted around 1600? | a) VA-01 cả hai bình phong, chữ "FIND THE 'SOUTHERN BARBARIANS'". b) Lia chậm trên bình phong trên, qua đám đông | F-1 |
 | SC-2 Họ đây (S) | 7–17 | Here they are. Wide brims, puffed-out trousers, priests in black robes. They're almost certainly Portuguese, and the priests with them are Catholic missionaries. | a) Phóng vào đoàn người đội mũ rộng vành, quần phồng (bình phong trên, bên trái): nhận diện. b) Lia sang nhóm áo đen ở thềm nhà truyền giáo (bình phong trên, bên phải); chữ "PORTUGUESE" | F-2 |
-| SC-3 Chữ "man di" (C) | 17–36 | Why barbarians? The newcomers came by sea from the south, with customs that looked strange. Nanban came from an older Chinese term for peoples to the south, and Japan used it for the newcomers. So the name tells you whose point of view this is. | VA-01 bình phong dưới: tàu lớn giữa sóng, lia theo cột buồm; chữ "NANBAN: 'SOUTHERN BARBARIANS'" | F-4 |
-| SC-10 Độ lớn (S) | 36–48 | Step back for a moment. Each screen is more than three metres wide, in ink, colour and gold, with more than three hundred figures in all. | VA-01 lùi nhanh ra cả bình phong trên; chữ "EACH SCREEN: 3.37 METRES WIDE"; VA-07 hình người kênh tự vẽ đứng cạnh một bình phong (đo theo chiều cao 146,7 cm của một tấm), chữ nhỏ "FIGURE ≈ 1.7 M, FOR SCALE"; rồi "300+ FIGURES (CANON)" | F-1, F-3 |
-| SC-4 Người đứng xem (I) | 48–60 | Now look away from the strangers. Look at who's around them. Japanese faces at windows, people on balconies, crowds in the street. The painter gave the watchers real space. | Đổi kiểu chuyển động (lia ngang chậm thay phóng): người nhìn ra cửa sổ (bình phong trên, giữa, phía trên đoàn người), rồi ban công và mép đường: phát hiện | F-3 |
-| SC-9 Bản lề (I) | 60–71 | So this picture shows both sides of the meeting: the people arriving, and the people watching. And the watching didn't stop at looking. | VA-01 hai khung cắt cùng từ bình phong trên: khung trên là người ở cửa sổ, khung dưới là đoàn người đến; chữ "THE ARRIVALS · THE WATCHERS" | — |
-| SC-5 Thành mốt (C) | 71–81 | Watching turned into copying. A fashion for dressing in Portuguese style took hold, and artists painted these encounters on screens like this one. | VA-01 lùi ra cả hai bình phong (đúng câu "screens like this one"); chữ "IT BECAME A FASHION"; dòng nguồn nhỏ "V&A · SHERMAN E. LEE, 1961" | F-6 |
-| SC-6 Hết thời (C) | 81–101 | That openness ended for the Portuguese. From 1639, they were barred from Japan. The Dutch, the only Europeans still allowed to trade, were confined to Dejima, a tiny artificial island in Nagasaki Bay, and kept under close watch. This time, the strangers were the ones being watched. | VA-04 bản đồ: Nhật Bản, rồi phóng tới vịnh Nagasaki, chấm Dejima; thẻ chữ "1639: PORTUGUESE BARRED", rồi "1641–1853: DUTCH ONLY, AT DEJIMA"; dưới thẻ, VA-01 lia chậm làm nền mờ | F-7 |
-| SC-7 Hành trình (C) | 101–117 | These screens later belonged to a Nagasaki merchant who collected nanban art. In 1960, a Tokyo firm sold them to the Cleveland Museum of Art. A picture of Japan watching the world had gone out into the world. | VA-06 thẻ đường đi "NAGASAKI COLLECTOR → … → TOKYO → CLEVELAND, 1960" đè lên VA-01 lia chậm qua tàu ở bình phong dưới (không để thẻ chữ đứng một mình) | F-8, F-9 |
-| SC-8 Bản sao (C) | 117–133 | The museum in Cleveland still holds the original. But in 2025, a high-resolution copy, printed by Canon and finished with gold by Kyoto craftsmen, was given to Nagasaki, the old centre of the trade these screens show. | VA-08 thẻ đối xứng kênh tự làm: trái "ORIGINAL · CLEVELAND" trên ảnh VA-01, phải "HIGH-RESOLUTION COPY · NAGASAKI · 2025" trên khung trống viền vàng (không ảnh bản sao); rồi lùi ra cả hai bình phong và thẻ hiện vật (D-033) | F-10 |
-| SC-11 Bài học (I) | 133–144 | So next time you see strangers arriving in a picture, look for the watchers too. They often show you who made it, and what amazed them. | VA-01 phóng lại vào người ở cửa sổ (khung của SC-4), lùi ra cả bình phong; thẻ hiện vật (D-033) | — |
+| SC-3 Chữ "man di" (C) | 17–32 | Why "Southern Barbarians"? Because their ships came from the south, and their manners looked strange to Japanese eyes. The Japanese word, nanban, tells you right away whose point of view this painting comes from. | VA-01 bình phong dưới: tàu lớn giữa sóng, lia theo cột buồm; chữ "NANBAN: 'SOUTHERN BARBARIANS'" | F-4 |
+| SC-10 Độ lớn (S) | 32–43 | Step back for a moment. Each screen is more than three metres wide, in ink, colour and gold, with more than three hundred figures in all. | VA-01 lùi nhanh ra cả bình phong trên; chữ "EACH SCREEN: 3.37 METRES WIDE"; VA-07 hình người kênh tự vẽ đứng cạnh một bình phong (đo theo chiều cao 146,7 cm của một tấm), chữ nhỏ "FIGURE ≈ 1.7 M, FOR SCALE"; rồi "300+ FIGURES (CANON)" | F-1, F-3 |
+| SC-4 Người đứng xem (I) | 43–55 | Now look away from the strangers. Look at who's around them. Japanese faces at windows, people on balconies, crowds in the street. The painter gave the watchers real space. | Đổi kiểu chuyển động (lia ngang chậm thay phóng): người nhìn ra cửa sổ (bình phong trên, giữa, phía trên đoàn người), rồi ban công và mép đường: phát hiện | F-3 |
+| SC-9 Bản lề (I) | 55–65 | So this picture shows both sides of the meeting: the people arriving, and the people watching. And the watching didn't stop at looking. | VA-01 hai khung cắt cùng từ bình phong trên: khung trên là người ở cửa sổ, khung dưới là đoàn người đến; chữ "THE ARRIVALS · THE WATCHERS" | — |
+| SC-5 Thành mốt (C) | 65–75 | Curiosity even became a fashion. Some Japanese dressed in Portuguese style, and artists painted these meetings on folding screens like this one. | VA-01 lùi ra cả hai bình phong (đúng câu "folding screens like this one"); chữ "IT BECAME A FASHION"; dòng nguồn nhỏ "V&A · SHERMAN E. LEE, 1961" | F-6 |
+| SC-6 Hết thời (C) | 75–90 | That openness didn't last. From 1639, the Portuguese were barred from Japan, and the Dutch were restricted to Dejima—one small man-made island in Nagasaki harbour. Now the visitors were the ones under watch. | VA-04 bản đồ: Nhật Bản, rồi phóng tới vịnh Nagasaki, chấm Dejima; thẻ chữ "FROM 1639: PORTUGUESE BARRED", rồi "DEJIMA · NAGASAKI BAY"; dưới thẻ, VA-01 lia chậm làm nền mờ | F-7 |
+| SC-7 Hành trình (C) | 90–101 | A Nagasaki collector of nanban art once owned these screens. In 1960, a Tokyo firm sold them to the Cleveland Museum of Art—half a world away. | VA-06 thẻ đường đi "NAGASAKI COLLECTOR → … → TOKYO → CLEVELAND, 1960" đè lên VA-01 lia chậm qua tàu ở bình phong dưới (không để thẻ chữ đứng một mình) | F-8, F-9 |
+| SC-8 Bản sao (C) | 101–113 | Cleveland still holds the original. In 2025, Canon printed a high-resolution copy, Kyoto craftsmen finished it with gold leaf, and it went to Nagasaki—the old port this painting shows. | VA-08 thẻ đối xứng kênh tự làm: trái "ORIGINAL · CLEVELAND" trên ảnh VA-01, phải "HIGH-RESOLUTION COPY · NAGASAKI · 2025" trên khung trống viền vàng (không ảnh bản sao); rồi lùi ra cả hai bình phong | F-10, F-12 |
+| SC-11 Bài học (I) | 113–125 | So next time you see strangers arriving in a painting, look for the people watching too. Those faces in the windows often show you whose eyes the artist was using. | VA-01 phóng lại vào người ở cửa sổ (khung của SC-4), lùi ra cả bình phong; thẻ hiện vật (D-033) | — |
 
-Thứ tự phát là SC-1, 2, 3, 10, 4, 9, 5, 6, 7, 8, 11 (bản 0.8): độ lớn (SC-10) trước phát hiện người đứng xem; SC-9 là bản lề giữa video, không có câu kiểu kết; bài học (SC-11) ở cuối. Khác video 01 ở câu mở (trò tìm), cảnh bản lề và phần lật ngược "người lạ bị theo dõi" (SC-6); giống video 01 ở chỗ bài học nằm cuối. ID SC giữ nguyên, không đánh số lại; SC-10, SC-11 mới ở bản 0.8.
+Thứ tự phát là SC-1, 2, 3, 10, 4, 9, 5, 6, 7, 8, 11 (bản 0.9): độ lớn (SC-10) trước phát hiện người đứng xem; SC-9 là bản lề giữa video, không có câu kiểu kết; bài học (SC-11) ở cuối. Khác video 01 ở câu mở (trò tìm), cảnh bản lề và phần lật ngược "người lạ bị theo dõi" (SC-6); giống video 01 ở chỗ bài học nằm cuối. ID SC giữ nguyên, không đánh số lại.
 
-**Tầng** (D-035, trong ngoặc ở tên cảnh): S Surface, C Context, I Insight. Insight của video (brief): tranh về người lạ đến cũng là tranh về những người đứng xem. Mỗi cảnh C có một câu nối về Insight: SC-3 "It tells you whose point of view the name comes from"; SC-5 "Watching turned into copying"; SC-6 "This time, the strangers were the ones being watched"; SC-7 "A picture of Japan watching the world had gone out into the world" (lời bình của kênh). Kết SC-8 quay về người đứng xem: nay ở Nagasaki, chính người xem đứng trước bình phong.
+**Tầng và Lưỡi dao biên tập** (D-035, D-036, trong ngoặc ở tên cảnh): S Surface, C Context, I Insight. Insight của video (brief): tranh về người lạ đến cũng là tranh về những người đứng xem. Theo quy tắc *Insight before information volume* (D-036), các chi tiết phụ làm chật cảnh đã được cắt bỏ (nhánh từ nguyên Hán cổ ở SC-3, năm 1543, câu bình nối gượng ở cuối SC-7); mọi cảnh giữ tối đa 34 từ. Các cảnh C phục vụ trực tiếp cho mạch "nhìn và được nhìn": SC-3 tên gọi cho biết góc nhìn của ai; SC-5 sự tò mò của người xem biến thành mốt; SC-6 đảo chiều người đến bị giám sát ở Dejima; SC-7 và SC-8 hành trình bản gốc sang Cleveland và bản sao năm 2025 về lại cảng Nagasaki; kết ở SC-11 quay về những khuôn mặt bên cửa sổ.
 
 Giới hạn về hình: một ảnh hiện vật (rất lớn, nhiều chi tiết), bản đồ và chữ. Không dùng ảnh bản sao của Canon (không có giấy phép CC0). Chuyển động lia và phóng trên ảnh 13751 px giảm nguy cơ "trình chiếu ảnh" (SRC-5), nhưng không loại hẳn (A10, R-14).
 
@@ -80,19 +80,18 @@ Giới hạn về hình: một ảnh hiện vật (rất lớn, nhiều chi ti�
 | :--- | :--- | :--- |
 | Dejima | `/ˈdɛdʒɪmə/` | Viết "Deh-jee-mah" |
 | nanban | `/ˈnɑːnbɑːn/` | Viết "nahn-bahn" |
-| Tanegashima | `/ˌtɑːnɛɡəˈʃiːmə/` | Viết "Tah-neh-gah-shee-mah" |
 | Nagasaki | `/ˌnɑːɡəˈsɑːki/` | Viết "Nah-gah-sah-kee" |
 | Kyoto | `/ˈkjoʊtoʊ/` | Viết "Kyoh-toh" |
 
 ## 4. Đầu vào cho công cụ giọng AI
-- **Công cụ:** ElevenLabs Starter, Eleven v4, giọng Nichalia Schwartz (D-025). 2.110 ký tự kể cả thẻ và IPA (đếm 2026-11-07).
+- **Công cụ:** ElevenLabs Starter, Eleven v4, giọng Nichalia Schwartz (D-025). 1.884 ký tự kể cả thẻ và IPA (đếm 2026-11-07).
 
 ```text
 Can you find the "Southern Barbarians" in this pair of Japanese screens, painted around 1600?
 
 Here they are. Wide brims, puffed-out trousers, priests in black robes. They're almost certainly Portuguese, and the priests with them are Catholic missionaries.
 
-[thoughtfully] Why barbarians? The newcomers came by sea from the south, with customs that looked strange. /ˈnɑːnbɑːn/ came from an older Chinese term for peoples to the south, and Japan used it for the newcomers. [short pause] So the name tells you whose point of view this is.
+[thoughtfully] Why "Southern Barbarians"? Because their ships came from the south, and their manners looked strange to Japanese eyes. [short pause] The Japanese word, /ˈnɑːnbɑːn/, tells you right away whose point of view this painting comes from.
 
 Step back for a moment. Each screen is more than three metres wide, in ink, colour and gold, with more than three hundred figures in all.
 
@@ -100,15 +99,15 @@ Now look away from the strangers. [short pause] Look at who's around them. Japan
 
 So this picture shows both sides of the meeting: the people arriving, and the people watching. And the watching didn't stop at looking.
 
-Watching turned into copying. A fashion for dressing in Portuguese style took hold, and artists painted these encounters on screens like this one.
+Curiosity even became a fashion. Some Japanese dressed in Portuguese style, and artists painted these meetings on folding screens like this one.
 
-[somber] That openness ended for the Portuguese. From 1639, they were barred from Japan. The Dutch, the only Europeans still allowed to trade, were confined to /ˈdɛdʒɪmə/, a tiny artificial island in /ˌnɑːɡəˈsɑːki/ Bay, and kept under close watch. [short pause] This time, the strangers were the ones being watched.
+[somber] That openness didn't last. From 1639, the Portuguese were barred from Japan, and the Dutch were restricted to /ˈdɛdʒɪmə/—one small man-made island in /ˌnɑːɡəˈsɑːki/ harbour. [short pause] Now the visitors were the ones under watch.
 
-These screens later belonged to a /ˌnɑːɡəˈsɑːki/ merchant who collected /ˈnɑːnbɑːn/ art. In 1960, a Tokyo firm sold them to the Cleveland Museum of Art. [short pause] A picture of Japan watching the world had gone out into the world.
+A /ˌnɑːɡəˈsɑːki/ collector of /ˈnɑːnbɑːn/ art once owned these screens. In 1960, a Tokyo firm sold them to the Cleveland Museum of Art—half a world away.
 
-The museum in Cleveland still holds the original. [short pause] But in 2025, a high-resolution copy, printed by Canon and finished with gold by /ˈkjoʊtoʊ/ craftsmen, was given to /ˌnɑːɡəˈsɑːki/, the old centre of the trade these screens show.
+Cleveland still holds the original. [short pause] In 2025, Canon printed a high-resolution copy, /ˈkjoʊtoʊ/ craftsmen finished it with gold leaf, and it went to /ˌnɑːɡəˈsɑːki/—the old port this painting shows.
 
-[thoughtfully] So next time you see strangers arriving in a picture, look for the watchers too. [short pause] They often show you who made it, and what amazed them.
+[thoughtfully] So next time you see strangers arriving in a painting, look for the people watching too. [short pause] Those faces in the windows often show you whose eyes the artist was using.
 ```
 
 - **Kiểm trước khi tạo:** `python3 .github/scripts/strip_voice_tags.py S2_facts-and-script.md --markdown --check --allow="short pause,thoughtfully,somber,quietly,pause,softly,slowly"`.
@@ -137,10 +136,10 @@ Như video 01: chỉ giọng đọc, không nhạc, khoảng −14 LUFS, để K
 | VA-01 | Ảnh cặp bình phong 1960.193, bản print 3400×3098: `images/VA-01_screens-1960.193-print.jpg` | Cleveland Open Access | CC0 trong bản ghi (SRC-219); owner cho phép ảnh CC0 (D-014) | 2026-11-07 |
 | VA-02 | Font Be Vietnam Pro (Bold, Regular) | Google Fonts | SIL OFL 1.1 (SRC-154); owner duyệt (D-018) | 2026-11-07 |
 | VA-03 | File giọng đọc toàn bài (chưa tạo) | ElevenLabs Starter, Nichalia Schwartz, Eleven v4 (D-025); owner tạo | Điều khoản gói (SRC-27, D-006) | — |
-| VA-04 | Đoạn bản đồ Nhật Bản, chấm Tanegashima rồi Nagasaki (chưa làm) | Natural Earth (SRC-179), cách làm của D-022 | Miền công cộng; owner đã duyệt dùng Natural Earth (D-022) | — |
-| VA-05 | Câu trích Sherman E. Lee 1961 "fashionable to dress in the Portuguese manner" (chữ trên màn hình) | SRC-220 | Trích ngắn để bình luận | 2026-11-07 |
+| VA-04 | Đoạn bản đồ Nhật Bản, phóng tới vịnh Nagasaki và chấm Dejima (chưa làm) | Natural Earth (SRC-179), cách làm của D-022 | Miền công cộng; owner đã duyệt dùng Natural Earth (D-022) | — |
+| VA-05 | Dòng ghi nguồn nhỏ trên màn hình cho SC-5: "V&A · SHERMAN E. LEE, 1961" | SRC-232, SRC-220 | Ghi nguồn của kênh | 2026-11-07 |
 | VA-08 | Thẻ đối xứng cho SC-8: "ORIGINAL · CLEVELAND" và "HIGH-RESOLUTION COPY · NAGASAKI · 2025" (chưa làm); không dùng ảnh bản sao của Canon | Kênh tự làm | Của kênh | — |
-| VA-07 | Hình người so độ lớn cho SC-4 (chưa làm): bóng người cao khoảng 1,7 m vẽ theo tỉ lệ một tấm bình phong; chiều cao 1,7 m là con số minh họa của kênh, không phải dữ kiện | Kênh tự làm | Của kênh | — |
+| VA-07 | Hình người so độ lớn cho SC-10 (chưa làm): bóng người cao khoảng 1,7 m vẽ theo tỉ lệ một tấm bình phong; chiều cao 1,7 m là con số minh họa của kênh, không phải dữ kiện | Kênh tự làm | Của kênh | — |
 | VA-06 | Thẻ đường đi Nagasaki → Tokyo → Cleveland cho SC-7 (chưa làm) | Kênh tự làm, không dùng dữ liệu bản đồ (như VA-08 của video 01) | Của kênh | — |
 
 Không dùng: ảnh bản sao của Canon và ảnh trên trang của Canon (bản quyền của Canon, không CC0).
@@ -173,7 +172,7 @@ Map data: Natural Earth.
 - **Đăng:** chưa đăng trước khi số liệu 7 ngày của video 01 đã ghi (D-032).
 
 ## 9. Tự kiểm theo brief và chính sách
-- **PB-1, PB-21 (không đọc lại tài liệu, không theo khuôn):** câu mở là trò tìm trong tranh; phần giữa lật góc nhìn sang người Nhật đứng xem (lập luận của kênh, dựa trên F-3); nguồn ngoài bản ghi: Lee, Canon, Wikipedia. Khác video 01: không màn chia đôi, không cặp "1935 / TODAY"; bài học ở giữa, kết ở bản sao; tiêu đề không theo dạng câu hỏi; câu giới thiệu chuyên gia không dùng dạng "Writing in [năm], [người]". Giống video 01: mở bằng một câu hỏi ngắn (PB-3 đòi), cùng giọng, không nhạc. Dài khoảng 153 giây, hơn video 01 khoảng 30 giây vì văn phong mới (D-034): biến gây nhiễu của KPI-2, ghi ở Results.
+- **PB-1, PB-21 (không đọc lại tài liệu, không theo khuôn):** câu mở là trò tìm trong tranh; phần giữa lật góc nhìn sang người Nhật đứng xem (lập luận của kênh, dựa trên F-3); nguồn ngoài bản ghi: Lee, V&A, bảo tàng Nagasaki, Canon, Wikipedia. Khác video 01: không màn chia đôi, không cặp "1935 / TODAY"; có cảnh bản lề (SC-9) và lật ngược "người lạ bị giám sát" ở Dejima (SC-6); tiêu đề không theo dạng câu hỏi; câu giới thiệu chuyên gia không dùng dạng "Writing in [năm], [người]". Giống video 01: mở bằng một câu hỏi ngắn (PB-3 đòi), bài học ở cuối (SC-11), cùng giọng, không nhạc. Dài khoảng 125 giây (290 từ, mọi cảnh ≤ 34 từ theo D-036), gần độ dài video 01 (111,2 giây đo).
 - **PB-3:** câu hỏi ở giây đầu, trả lời ở SC-2 ("Here they are... almost certainly Portuguese").
 - **PB-5:** bài học ở SC-11, cuối video: tìm cả người đứng xem trong một bức tranh về người lạ đến; viết "often". SC-9 chỉ là bản lề ("And the watching didn't stop at looking"), không có câu kiểu kết.
 - **PB-8:** chữ "barbarians" luôn trong ngoặc kép hoặc kèm giải thích gốc chữ; không kể về người da màu trong đoàn vì chưa có nguồn, và khung phóng không tách riêng họ; không nêu lý do cấm buôn (§1, không dùng).
@@ -191,3 +190,4 @@ Map data: Natural Earth.
 | 4b (2026-11-07, bản 0.7) | Kiểm người xem và biên tập | Đạt cho owner, 6 cần sửa: Insight đến muộn; SC-9 vẫn nghe như kết; câu cuối yếu; SC-4 hai ý; SC-6, SC-7 liệt kê; nửa sau toàn thẻ chữ | Sửa ở bản 0.8: bỏ câu 1543; độ lớn tách thành SC-10; SC-9 chỉ là bản lề, bài học xuống cuối (SC-11); SC-6 một năm trong lời đọc; SC-7 bỏ 1934 và câu lặp; thẻ chữ đè lên tranh đang lia; SC-5 lùi ra cả hai bình phong |
 | 5a (2026-11-07, bản 0.8) | Kiểm dữ kiện và chính sách (vòng cuối) | Đạt cho owner: 0 lỗi chặn, 3 cần sửa, 6 nit. Mọi câu có nguồn hoặc là lời bình của kênh; không còn câu nói điều đang diễn ra mà không có nguồn | Chưa sửa (vòng cuối, D-035): SC-5 "Watching turned into copying" nói quá quan hệ nhân quả; SC-6 gần nguyên văn câu của V&A; ghi chú thiết kế cũ ở §2 và §9 (câu "nay ở Nagasaki…", 153 giây, "bài học ở giữa"); thẻ "1641–1853" ghép với Dejima. Trình owner |
 | 5b (2026-11-07, bản 0.8) | Kiểm người xem và biên tập (vòng cuối) | Đạt cho owner: 0 lỗi chặn, 4 cần sửa, 5 nit; AX đạt 9/11 (AX-5, AX-10 một phần vì SC-3 dày) | Chưa sửa (vòng cuối): SC-3 ba ý trong 19 giây; SC-8 câu dài; SC-7 câu cuối hơi mơ hồ; SC-11 "They" chưa rõ chủ ngữ. Trình owner |
+| 6 (2026-11-07, bản 0.9) | Kiểm độc lập vòng cuối (cả hai lăng kính: Dữ kiện & Chính sách + Người xem & Lưỡi dao biên tập D-036) | Đạt cho owner: 0 lỗi chặn, 0 cần sửa, 3 nit phụ lục (§3, §7, Brief — đã dọn). Đã đóng toàn bộ điểm mở của 5a/5b; §4 khớp từng chữ với §2; mọi cảnh ≤ 34 từ (tổng 290 từ); AX-1..AX-11 đạt 11/11 | Sẵn sàng trình owner duyệt lời đọc |

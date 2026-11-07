@@ -26,7 +26,7 @@ Video thử 01 không có số giờ làm (PB-13 Not met). Gate 3 và Plan cần
 | `Docs/Niches/AMN-8_Museum-Object-Stories/Videos/namban-screen-2026/` | Thư mục video 02 |
 
 ## Resume (optional; while unfinished)
-- **Last verified (2026-11-07):** [kịch bản S-2](../../../../Docs/Niches/AMN-8_Museum-Object-Stories/Videos/namban-screen-2026/S2_facts-and-script.md) bản 0.8 qua kiểm lần 5 (vòng cuối, hai lăng kính): đạt cho owner; các điểm còn mở ghi ở §10. Đã gửi owner bản 0.8 và bản đề xuất sửa nhỏ.
-- **Unchecked:** tiêu chí 2 (owner duyệt kịch bản), 3, 4.
-- **Next action:** owner chọn: duyệt 0.8 như đã kiểm, hoặc duyệt các câu sửa đề xuất. Nếu sửa: trợ lý ghi bản 0.9, đối chiếu từng câu đổi với dòng F và nguồn, một người kiểm dữ kiện đọc riêng các câu đổi, ghi §10 "bản 0.9". Rồi ghi số phút owner đọc duyệt (Results §1), ghi câu duyệt vào decision record; owner tạo giọng; trợ lý làm VA-04, VA-06, VA-07, VA-08, mẫu dựng.
+- **Last verified (2026-11-07):** [kịch bản S-2](../../../../Docs/Niches/AMN-8_Museum-Object-Stories/Videos/namban-screen-2026/S2_facts-and-script.md) bản 0.9 đã tỉa theo Lưỡi dao biên tập ([D-036](../../../../Docs/Decisions/D-036_editorial-razor-and-positioning-c.md)), đóng toàn bộ điểm mở của lần 5a/5b (mọi cảnh ≤ 34 từ, tổng 290 từ, AX-1..AX-11 đạt 11/11) và qua kiểm độc lập vòng 6 (§10 ghi "bản 0.9").
+- **Unchecked:** tiêu chí 2 (owner duyệt kịch bản 0.9), 3, 4.
+- **Next action:** owner duyệt lời đọc bản 0.9 và báo số phút đọc duyệt ([Results §1](../../../../Docs/Niches/AMN-8_Museum-Object-Stories/Videos/namban-screen-2026/Results.md)), rồi tạo file giọng từ khối văn bản §4; trợ lý làm tài nguyên VA-04, VA-06, VA-07, VA-08 và mẫu dựng từng cảnh.
 - **Không được:** đăng video 02 trước khi EPIC-006E ghi xong KPI của video 01 (sớm nhất 2026-11-14).

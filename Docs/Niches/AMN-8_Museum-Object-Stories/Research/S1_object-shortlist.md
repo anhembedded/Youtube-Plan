@@ -2,7 +2,7 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 1.0 (2026-11-04) |
+| Version | 1.1 (2026-11-07): thêm tiêu chí lọc góc nhìn biên tập (D-036) · 1.0 (2026-11-04) |
 | Status | Done: danh sách lập từ dữ liệu thật của bảo tàng (SRC-149) |
 | Kiểm | A11 ([Discover AMN-8 §8b](Discover.md), §8b); R-15 ([Approach §7](../../../Project-Management/Initiation-phase/Approach.md#7-risk-register)) |
 | Task | [EPIC-006A](../../../../Tasks/epics/EPIC-006_derisk-museum-object-stories/completed/EPIC-006A_s1-object-shortlist.md) |
@@ -25,6 +25,7 @@
   - Hài cốt người.
   - Một chén bạc hình bè (1977.7): bản ghi cho thấy nó từ bộ sưu tập của vua Càn Long sang tay một tướng Anh năm 1860 hoặc 1861 (SRC-149). Chưa kiểm hoàn cảnh chuyển giao, nên tạm không dùng (R-15).
 - **Đa dạng:** chọn để không có hai video cùng dạng chuyện liên tiếp (R-16).
+- **Tiêu chí biên tập khi chọn vật làm video ([D-036](../../../Decisions/D-036_editorial-razor-and-positioning-c.md)):** một hiện vật trong danh sách chỉ được chọn làm video khi có một câu hỏi, chi tiết trực quan hoặc góc nhìn bị bỏ qua giúp người xem nhận ra một lớp ý nghĩa mới về con người và văn hóa (*"A new way of seeing"*), kèm đủ bằng chứng từ ít nhất hai nguồn để kể có trách nhiệm; không chọn vật chỉ để đọc lại thông tin danh mục.
 
 ## 2. Danh sách
 Cả 20 bản ghi: giấy phép CC0, ảnh tải được (HTTP 200, 2026-11-04). Bản ghi đầy đủ, gồm đường nguồn gốc, ở SRC-149. Cột "Góc kể" là gợi ý của trợ lý từ dữ kiện của bảo tàng, chưa phải kịch bản.

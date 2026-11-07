@@ -15,6 +15,7 @@ Trang theo dõi cho owner (tự sinh từ các sổ): [Docs/Status.md](Status.md
 ### 1a. Waiting for the owner
 | Việc | Phương án | Khuyến nghị | Hỏi ngày |
 | :--- | :--- | :--- | :--- |
+| Duyệt kịch bản video thử 02 bản 0.9 ([S-2 §2, §4](Niches/AMN-8_Museum-Object-Stories/Videos/namban-screen-2026/S2_facts-and-script.md)) sau khi tỉa bằng Lưỡi dao biên tập (D-036) và qua kiểm độc lập vòng 6 (AX 11/11), kèm báo số phút đọc duyệt | Duyệt bản 0.9 để tạo giọng và dựng; hoặc yêu cầu chỉnh thêm | Duyệt bản 0.9 (0 lỗi chặn, mọi cảnh ≤ 34 từ, tổng 290 từ ~ 125 giây) để sang bước tài nguyên và giọng (EPIC-006J) | 2026-11-07 |
 | Ảnh chụp thông số kênh YouTube, để kiểm theo [Discover thông số](Niches/AMN-8_Museum-Object-Stories/Research/YouTube-Channel-Settings.md) (EPIC-006C tiêu chí 4) | Gửi ảnh chụp; hoặc bỏ qua bước kiểm | Gửi ảnh chụp: thiết lập sai (ví dụ "made for kids") khó sửa sau khi đăng | 2026-11-05 |
 
 Đã trả lời ngày 2026-11-04: PRO-002 điểm 4, Q-016, đường kiếm tiền (giữ tới Plan), AMN-5 và AMN-7 ([D-016](Decisions/D-016_owner-queue-follow-recommendations.md)).
@@ -113,6 +114,7 @@ Trang theo dõi cho owner (tự sinh từ các sổ): [Docs/Status.md](Status.md
 | 2026-11-04 | Dùng ảnh di tích Đồng Dương trong sách Parmentier 1918 ([D-020](Decisions/D-020_use-public-domain-parmentier-1918-photos.md)) | The owner | *"ok. cập nhận lại Kịch bản: lời và hình nhé"* (chat, 2026-11-04) |
 | 2026-11-04 | Thuê người dựng 100.000 đồng cho video tới 3 phút ([D-021](Decisions/D-021_outsource-video-editing.md)); khoản chi do owner quyết | The owner | *"phần edit tui quyết định thuê người làm tui, 3 phút 100k vnd"* (chat, 2026-11-04) |
 | 2026-11-06 | Nghiệm thu bản cuối v5 của video thử 01 AMN-8 (Editor-Brief §8) | The owner | *"1. ok"* (chat, 2026-11-06), trả lời "xem v5 và nghiệm thu theo 15 mục" |
+| 2026-11-07 | Định vị "A new way of seeing" và Lưỡi dao biên tập ("Insight before information volume") tại Gate 3, ghi CS-009, tỉa kịch bản video 02 ([D-036](Decisions/D-036_editorial-razor-and-positioning-c.md)) | The owner | *"OKi, gi lại case study … sau đó lên plan làm theo ní đề xuất"*; *"ok"* (chat, 2026-11-07) |
 | 2026-11-07 | Sáu điểm sửa quy trình, góc nhìn người xem (AX, Insight, ba tầng, tiêu chuẩn biên tập), kịch bản video 02 bản 0.6 ([D-035](Decisions/D-035_audience-lens-and-review-process.md)) | The owner | *"dueyetj hết, nhưng cái tui quan trọng là quy trình hơn…"*; *"Don't just show people what an object is. Show them something they didn't notice before."* (chat, 2026-11-07) |
 | 2026-11-07 | Văn phong kể chuyện trò chuyện ấm áp ([D-034](Decisions/D-034_channel-tone-warm-conversational.md)) | The owner | *"A"* (chat, 2026-11-07) |
 | 2026-11-07 | Năm dấu hiệu tin cậy và C2PA phương án A ([D-033](Decisions/D-033_trust-signals-and-c2pa.md)) | The owner | *"duyệt Mình đề xuất làm cả 5,, dyệt A."* (chat, 2026-11-07) |
@@ -167,6 +169,7 @@ Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nh�
 | D-033 | AMN-8: năm dấu hiệu tin cậy (thẻ hiện vật, dòng ảnh thật, khối minh bạch trong mô tả, bình luận ghim, trang giới thiệu); C2PA của file giọng xử lý như video 01 — [chi tiết](Decisions/D-033_trust-signals-and-c2pa.md) | D-031, PB-7, PB-11, R-6, O1 | Accepted | 2026-11-07 |
 | D-034 | AMN-8: văn phong kể chuyện trò chuyện ấm áp từ video 02 — [chi tiết](Decisions/D-034_channel-tone-warm-conversational.md) | O3, G3, O4, O5, PB-21, R-17 | Accepted | 2026-11-07 |
 | D-035 | AMN-8: góc nhìn người xem vào quy trình (AX, Insight, ba tầng), khóa phiên bản kiểm, hai lăng kính kiểm, tối đa hai vòng; kịch bản video 02 bản 0.6 — [chi tiết](Decisions/D-035_audience-lens-and-review-process.md) | O4, O5, AC5, PB-21, R-17, D-034 | Accepted | 2026-11-07 |
+| D-036 | AMN-8: Định vị "A new way of seeing" và Lưỡi dao biên tập ("Insight before information volume") tại Gate 3; 0 tệp quản trị mới, tỉa kịch bản video 02 — [chi tiết](Decisions/D-036_editorial-razor-and-positioning-c.md) | O1, O2, O4, O5, AC3, AC5, AC6, C3, R-14, R-17, KPI-2, KPI-7, AX-11, D-035 | Accepted | 2026-11-07 |
 | D-020 | Dùng ảnh di tích Đồng Dương trong sách Parmentier 1918 (miền công cộng) cho video thử của AMN-8 — [chi tiết](Decisions/D-020_use-public-domain-parmentier-1918-photos.md) | Gate 3, C1, C7 | Accepted (dòng ghi nguồn đổi theo D-027) | 2026-11-04 |
 
 ## 5. Open-question register
@@ -451,6 +454,7 @@ Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. R
 | SRC-233 | Nagasaki Museum of History and Culture, trang bộ sưu tập (tiếng Anh) — https://www.nmhc.jp/english/collection : "Japanese referred to the first Europeans to reach Japan as Nanban, translated literally as 'Southern barbarians'"; lưu ở `Docs/Evidence/SRC-233.txt`. Chưa đưa vào kịch bản | Bảo tàng (Nagasaki) | 2026-11-07 |
 | SRC-234 | Nhận xét biên tập của ChatGPT về kịch bản video thử 02 (bản 0.5), owner dán vào chat: góc người xem và góc người làm phim tài liệu; lỗi SC-8; đoạn kết giả ở SC-9; ba tầng Surface, Context, Insight; trích ở `Docs/Evidence/SRC-234.txt` | Owner gửi (đánh giá của một mô hình AI khác; chấm điểm là nhận định) | 2026-11-07 |
 | SRC-235 | Owner trong chat: *"dueyetj hết, nhưng cái tui quan trọng là quy trình hơn, mình chưa nhìn theo Góc nhìn khán giả đúng ko? … hình như đây là điểm mù thiếu triết lý của khâu discover"*; nhấn mạnh ba tầng giá trị và câu *"Don't just show people what an object is. Show them something they didn't notice before."* làm tiêu chuẩn biên tập | The owner | 2026-11-07 |
+| SRC-236 | Nhận xét biên tập bên ngoài về hệ thống triết lý kênh (Donella Meadows, *Leverage Points*, Định vị C *"A new way of seeing"*, nguyên tắc *"Insight before information volume"*) và quyết định của owner trong chat: *"OKi, gi lại case study … sau đó lên plan làm theo ní đề xuất"*, *"ok"* | The owner & đánh giá bên ngoài | 2026-11-07 |
 | SRC-74 | Podcastor, "How to Start a True Crime YouTube Channel" — https://podcastor.ai/blog/how-to-start-a-true-crime-youtube-channel | Hướng dẫn của công ty bán công cụ (Assumption) | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-74.txt); nguồn an toàn hơn và cảnh báo AP, Reuters |
 
 ## 8. Case studies (Hồ sơ tình huống thực chiến)
@@ -464,6 +468,7 @@ Nhật ký các tình huống phân tích đánh đổi chiến lược, quản 
 | [CS-004](Case-Studies/CS-004_skipping-a-gate-under-speed-pressure.md) | Bỏ qua Gate 2 của ngách mới dưới áp lực "cần bằng chứng nhanh" | Quản trị gate, thứ tự phase | Đã sửa quy trình | 2026-11-04 |
 | [CS-005](Case-Studies/CS-005_discover-without-charter-trace.md) | Discover chấm tiêu chí nhưng không truy vết về charter; kết quả nằm lẫn trong thư mục kế hoạch | Truy vết yêu cầu, quản lý tài liệu | Đã sửa quy trình | 2026-11-04 |
 | [CS-006](Case-Studies/CS-006_lessons-not-turned-into-requirements.md) | Bài học của các gate trước không thành yêu cầu cho việc sau; task De-risk dùng tiêu chí rập khuôn | Truy vết yêu cầu, quản lý chất lượng | Đã sửa quy trình | 2026-11-04 |
-| [CS-007](Case-Studies/CS-007_visual-rule-checked-only-by-eye.md) | Quy tắc về hình chỉ kiểm bằng mắt; sau một thay đổi chung chỉ kiểm lại vài cảnh |
-| [CS-008](Case-Studies/CS-008_reviewed-version-differs-from-sent-version.md) | Bản owner nhận khác bản đã kiểm; người kiểm chỉ nhìn dữ kiện, không nhìn người xem |
+| [CS-007](Case-Studies/CS-007_visual-rule-checked-only-by-eye.md) | Quy tắc về hình chỉ kiểm bằng mắt; sau một thay đổi chung chỉ kiểm lại vài cảnh | Quản lý chất lượng hình ảnh: Kiểm tự động trên mọi khung hình | Đã sửa quy trình | 2026-11-06 |
+| [CS-008](Case-Studies/CS-008_reviewed-version-differs-from-sent-version.md) | Bản owner nhận khác bản đã kiểm; người kiểm chỉ nhìn dữ kiện, không nhìn người xem | Quản trị cấu hình, lăng kính người xem (AX) và khóa phiên bản | Đã sửa quy trình | 2026-11-07 |
+| [CS-009](Case-Studies/CS-009_rule-bloat-vs-generative-principles-at-derisk.md) | Giải quyết nghịch lý "Phình to Quy tắc vs Nguyên lý Sinh quyết định" và bẫy "Quy mô hóa sớm" tại Gate 3 | Quản trị cắt gọt (Subtractive Governance), Lưỡi dao biên tập (Meadows Level 1–2) và kỷ luật Stage-Gate | Hoàn thành | 2026-11-07 |
 

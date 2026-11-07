@@ -2,8 +2,8 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.2 (2026-11-07): §1b trải nghiệm người xem, PB-22 đến PB-25 (D-035) · 0.1 (2026-11-07) |
-| Status | Thêm §1b trải nghiệm người xem và PB-22 đến PB-25 (D-035); kịch bản S-2 0.6 chờ kiểm lần 4 |
+| Version | 0.3 (2026-11-07): cập nhật theo Lưỡi dao biên tập (D-036) và kịch bản S-2 bản 0.9 · 0.2 (2026-11-07): §1b trải nghiệm người xem, PB-22 đến PB-25 (D-035) · 0.1 (2026-11-07) |
+| Status | Kịch bản S-2 bản 0.9 đã tỉa theo D-036 (mọi cảnh ≤ 34 từ, AX đạt 11/11), qua kiểm độc lập vòng 6; chờ owner duyệt |
 | Task | [EPIC-006J](../../../../../Tasks/epics/EPIC-006_derisk-museum-object-stories/incomplete/EPIC-006J_pilot-02-timed.md) ([D-032](../../../../Decisions/D-032_amn8-second-pilot-timed.md)) |
 | Subject | Hiện vật số 11 của [S-1](../../Research/S1_object-shortlist.md): *Arrival of the "Southern Barbarians"*, Cleveland 1960.193, Nhật Bản, thời Momoyama, khoảng 1600 (SRC-219) |
 | Next step | Dữ kiện có nguồn (F-n) và kịch bản S-2 của video này |
@@ -33,7 +33,7 @@ Trạng thái: Met, Partly, Not yet, Waiting.
 | PB-2 | Mỗi dữ kiện truy được về một dòng F-n có nguồn; điều chưa chắc ghi là chưa chắc hoặc bỏ | R-8 | Bảng dữ kiện S-2 §1 | Met: F-1 đến F-12 (S-2 §1); hai kiểm độc lập đối chiếu nguồn |
 | PB-3 | Câu mở trong khoảng 2 giây đầu đặt một câu hỏi về vật, video trả lời đúng câu đó; không lặp câu mở của video 01 | CR-43, KPI-1, DS-6 (PSY-4), R-16 | Đọc câu mở, rồi câu trả lời; so với video 01 | Met: "Can you find the 'Southern Barbarians'?" ở giây đầu, trả lời ở SC-2 |
 | PB-4 | Dài trên 60 và dưới 180 giây; có một chỗ ngoặt ở giữa | KPI-2, C5 e | Đo file giọng | Not yet |
-| PB-5 | Có một bài học người xem áp dụng được ngoài video | O4, AC5 | Mục trong checklist | Met trên giấy: SC-9 "look at who's watching"; chờ owner duyệt |
+| PB-5 | Có một bài học người xem áp dụng được ngoài video | O4, AC5 | Mục trong checklist | Met trên giấy: SC-11 "look for the people watching too"; chờ owner duyệt |
 | PB-6 | Hình có chuyển động: lia và phóng vào chi tiết của bình phong, chữ trên màn hình; không trình chiếu ảnh tĩnh | R-14, C5 b | Bảng lời và hình S-2 §2 | Not yet |
 | PB-7 | Không có hình AI trông như ảnh chụp thật; khai báo AI theo D-018 và D-031 | C5 d, C5 e, R-6 | Kiểm từng hình | Not yet |
 | PB-8 | Nói về người châu Âu, nhà truyền giáo và người Nhật bằng giọng tôn trọng; chữ "barbarians" là tên gọi của thời đó, giải thích, không dùng để chê ai | R-15, DS-7 | Đọc lại; kiểm độc lập | Met trên giấy: chữ luôn trong ngoặc hoặc có giải thích; không tách riêng người da màu; chờ owner duyệt |
@@ -50,11 +50,11 @@ Trạng thái: Met, Partly, Not yet, Waiting.
 | PB-19 | Chữ nằm trong vùng an toàn của giao diện từng nền tảng; không che mặt người trong tranh ở chi tiết đang kể; phụ đề đọc được | KPI-1, KPI-2, C5 e, C5 f | Chế độ `check` và ảnh tờ liên hoàn | Not yet |
 | PB-20 | Khâu dựng thuê ngoài theo gói giao việc | R-19, C1, C7, AC3 (D-021) | Editor-Brief §8 | Không dùng nếu trợ lý dựng bản cuối như video 01 (D-028, D-030) |
 | PB-21 | Không giống hàng làm theo khuôn: có lập luận riêng của kênh; khác video 01 về cấu trúc cảnh, câu mở và chữ tiêu đề | R-14, R-17, C5 b (SRC-189) | Kiểm độc lập so với video 01 | Partly: kiểm lần 2 xác nhận khác cấu trúc video 01; chỉ giống câu hỏi mở (PB-3 đòi) |
-| PB-22 | Không có đoạn nghe như kết thúc trước khoảng 80% thời lượng; bài học ở giữa là bản lề mở sang đoạn sau | AX-2, KPI-2 | Kiểm người xem; biểu đồ giữ người xem quanh SC-9 | Partly: bản 0.8 SC-9 chỉ là bản lề, bài học chuyển xuống SC-11; chờ kiểm lần 5 |
-| PB-23 | Mỗi cảnh một ý chính, khoảng 40 từ trở xuống; ý thứ hai thì tách nhịp hình | AX-3, AX-5, KPI-2 | Đếm từ từng SC (S-2 §2) | Partly: bản 0.8 mọi cảnh 46 từ trở xuống; SC-3, SC-6 ở mức 46 |
+| PB-22 | Không có đoạn nghe như kết thúc trước khoảng 80% thời lượng; bài học ở giữa là bản lề mở sang đoạn sau | AX-2, KPI-2 | Kiểm người xem; biểu đồ giữ người xem quanh SC-9 | Met trên giấy: bản 0.9 SC-9 chỉ là bản lề (55–65 giây), bài học ở cuối (SC-11) |
+| PB-23 | Mỗi cảnh một ý chính, khoảng 40 từ trở xuống; ý thứ hai thì tách nhịp hình | AX-3, AX-5, KPI-2 | Đếm từ từng SC (S-2 §2) | Met trên giấy: bản 0.9 mọi cảnh ≤ 34 từ (tổng 290 từ) |
 | PB-24 | Điều lời kể hứa thì hình cho thấy (bản sao ở Nagasaki, Dejima, độ lớn) | AX-6 | Kiểm biên tập trên bản dựng | Partly: VA-08 thẻ đối xứng, VA-04 bản đồ Dejima, VA-07 hình người; chờ dựng |
 | PB-25 | Tiêu đề nêu ý chính của video (người Nhật đứng xem), không chỉ tên vật và năm | AX-1, AX-7, KPI-1 | Đọc tiêu đề | Met trên giấy: "A 400-Year-Old Painting of Japan Watching Europe Arrive" |
-| PB-26 | Mỗi cảnh ghi tầng (S, C, I); cảnh C nối về Insight trong chính câu của nó; câu kết quay về Insight | AX-11, AX-7, KPI-2 | Kiểm người xem đọc từng cảnh | Partly: bản 0.7 ghi tầng từng cảnh, mỗi cảnh C có câu nối, kết quay về người đứng xem; chờ kiểm người xem |
+| PB-26 | Mỗi cảnh ghi tầng (S, C, I); chi tiết phụ không phục vụ Insight thì cắt bỏ (D-036); câu kết quay về Insight | AX-11, AX-7, KPI-2 | Kiểm người xem đọc từng cảnh | Met trên giấy: bản 0.9 ghi tầng từng cảnh, cắt nhánh từ nguyên Hán cổ ở SC-3 và câu nối gượng ở SC-7, kết ở SC-11 quay về những khuôn mặt bên cửa sổ |
 
 ## 1b. Trải nghiệm người xem
 Mỗi nguyên tắc AX của ngách ([Discover AMN-8 §4.7a](../../Research/Discover.md)): người xem nhận được ở đâu trong video này. Giây theo S-2 bản 0.6, ước tính; chỉnh theo file giọng.

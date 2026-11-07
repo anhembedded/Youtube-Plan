@@ -7,12 +7,13 @@ Nguồn: [Docs/README.md §1a](README.md#1a-waiting-for-the-owner).
 
 | Việc | Phương án | Khuyến nghị | Hỏi ngày |
 | :--- | :--- | :--- | :--- |
+| Duyệt kịch bản video thử 02 bản 0.9 ([S-2 §2, §4](Niches/AMN-8_Museum-Object-Stories/Videos/namban-screen-2026/S2_facts-and-script.md)) sau khi tỉa bằng Lưỡi dao biên tập (D-036) và qua kiểm độc lập vòng 6 (AX 11/11), kèm báo số phút đọc duyệt | Duyệt bản 0.9 để tạo giọng và dựng; hoặc yêu cầu chỉnh thêm | Duyệt bản 0.9 (0 lỗi chặn, mọi cảnh ≤ 34 từ, tổng 290 từ ~ 125 giây) để sang bước tài nguyên và giọng (EPIC-006J) | 2026-11-07 |
 | Ảnh chụp thông số kênh YouTube, để kiểm theo [Discover thông số](Niches/AMN-8_Museum-Object-Stories/Research/YouTube-Channel-Settings.md) (EPIC-006C tiêu chí 4) | Gửi ảnh chụp; hoặc bỏ qua bước kiểm | Gửi ảnh chụp: thiết lập sai (ví dụ "made for kids") khó sửa sau khi đăng | 2026-11-05 |
 
 ## 2. Khoảng cách tới video thử đầu tiên
 1 video thử đã đăng.
 - Epic De-risk trên bảng: [EPIC-006](../Tasks/epics/EPIC-006_derisk-museum-object-stories/README.md) (🟡 In progress (video 01 đã đăng YouTube, TikTok))
-- Việc chờ owner: 1 (§1).
+- Việc chờ owner: 2 (§1).
 
 ## 3. Ngách
 Nguồn: [Sổ ngách](Niches/README.md).
