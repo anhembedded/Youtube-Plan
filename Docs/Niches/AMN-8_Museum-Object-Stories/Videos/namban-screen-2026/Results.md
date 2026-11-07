@@ -15,7 +15,7 @@ Chỉ ghi số đo thật; ước tính ghi rõ là ước tính. Không đăng 
 | Khâu | Ngày | Phút | Ghi chú |
 | :--- | :--- | :--- | :--- |
 | Chọn hiện vật | 2026-11-07 | Không đo | Trả lời một câu hỏi trong chat |
-| Đọc và duyệt kịch bản | | | Số vòng sửa: |
+| Đọc và duyệt kịch bản | 2026-11-07 | 10 | Owner báo tổng số phút đọc và duyệt (SRC-237); số bản owner đọc: 0.3, 0.5, 0.8, 0.10 (bản 0.6 và 0.7 không gửi). Không gồm thời gian owner đọc các báo cáo quy trình và nhận xét bên ngoài |
 | Tạo giọng (ElevenLabs) | | | Số lần tạo lại: |
 | Xem bản dựng, góp ý | | | Số vòng sửa: |
 | Đăng ba nền tảng | | | |

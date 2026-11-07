@@ -15,7 +15,6 @@ Trang theo dõi cho owner (tự sinh từ các sổ): [Docs/Status.md](Status.md
 ### 1a. Waiting for the owner
 | Việc | Phương án | Khuyến nghị | Hỏi ngày |
 | :--- | :--- | :--- | :--- |
-| Duyệt kịch bản video thử 02 bản 0.9 ([S-2 §2, §4](Niches/AMN-8_Museum-Object-Stories/Videos/namban-screen-2026/S2_facts-and-script.md)) sau khi tỉa bằng Lưỡi dao biên tập (D-036) và qua kiểm độc lập vòng 6 (AX 11/11), kèm báo số phút đọc duyệt | Duyệt bản 0.9 để tạo giọng và dựng; hoặc yêu cầu chỉnh thêm | Duyệt bản 0.9 (0 lỗi chặn, mọi cảnh ≤ 34 từ, tổng 290 từ ~ 125 giây) để sang bước tài nguyên và giọng (EPIC-006J) | 2026-11-07 |
 | Ảnh chụp thông số kênh YouTube, để kiểm theo [Discover thông số](Niches/AMN-8_Museum-Object-Stories/Research/YouTube-Channel-Settings.md) (EPIC-006C tiêu chí 4) | Gửi ảnh chụp; hoặc bỏ qua bước kiểm | Gửi ảnh chụp: thiết lập sai (ví dụ "made for kids") khó sửa sau khi đăng | 2026-11-05 |
 
 Đã trả lời ngày 2026-11-04: PRO-002 điểm 4, Q-016, đường kiếm tiền (giữ tới Plan), AMN-5 và AMN-7 ([D-016](Decisions/D-016_owner-queue-follow-recommendations.md)).
@@ -64,7 +63,7 @@ Trang theo dõi cho owner (tự sinh từ các sổ): [Docs/Status.md](Status.md
 | [Quy trình làm một video của AMN-8](Niches/AMN-8_Museum-Object-Stories/Workflow/Video-Workflow.md) | 3 De-risk (AMN-8), D-026 | Owner duyệt (2026-11-06) |
 | [Gói giao việc dựng video thử 01 AMN-8](Niches/AMN-8_Museum-Object-Stories/Videos/dong-duong-planetary-deity-2026/Editor-Brief.md) | 3 De-risk (AMN-8, EPIC-006D) | Chưa gửi: chờ file giọng |
 | [Brief video thử 02 AMN-8 (bình phong namban)](Niches/AMN-8_Museum-Object-Stories/Videos/namban-screen-2026/Pilot-Brief.md) | 3 De-risk (AMN-8, EPIC-006J) | 0.1: trạng thái PB theo S-2 0.3 |
-| [S-2 AMN-8: dữ kiện và kịch bản video thử 02](Niches/AMN-8_Museum-Object-Stories/Videos/namban-screen-2026/S2_facts-and-script.md) | 3 De-risk (AMN-8, EPIC-006J) | Bản 0.8: kiểm lần 5 (hai lăng kính) đạt; chờ owner duyệt |
+| [S-2 AMN-8: dữ kiện và kịch bản video thử 02](Niches/AMN-8_Museum-Object-Stories/Videos/namban-screen-2026/S2_facts-and-script.md) | 3 De-risk (AMN-8, EPIC-006J) | Bản 0.10: owner duyệt (D-037) |
 | [Dấu hiệu tin cậy AMN-8](Niches/AMN-8_Museum-Object-Stories/Research/Trust-Signals.md) | 3 De-risk (AMN-8, EPIC-006J) | 0.1: owner duyệt cả 5 và C2PA A (D-033) |
 | [Văn phong của kênh AMN-8](Niches/AMN-8_Museum-Object-Stories/Research/Tone-Discover.md) | 3 De-risk (AMN-8, EPIC-006J) | 0.1: owner chọn OPT-A (D-034) |
 | [Kết quả video thử 02 AMN-8 (bình phong namban)](Niches/AMN-8_Museum-Object-Stories/Videos/namban-screen-2026/Results.md) | 3 De-risk (AMN-8, EPIC-006J) | Draft: bảng giờ làm, chưa có số đo |
@@ -114,6 +113,7 @@ Trang theo dõi cho owner (tự sinh từ các sổ): [Docs/Status.md](Status.md
 | 2026-11-04 | Dùng ảnh di tích Đồng Dương trong sách Parmentier 1918 ([D-020](Decisions/D-020_use-public-domain-parmentier-1918-photos.md)) | The owner | *"ok. cập nhận lại Kịch bản: lời và hình nhé"* (chat, 2026-11-04) |
 | 2026-11-04 | Thuê người dựng 100.000 đồng cho video tới 3 phút ([D-021](Decisions/D-021_outsource-video-editing.md)); khoản chi do owner quyết | The owner | *"phần edit tui quyết định thuê người làm tui, 3 phút 100k vnd"* (chat, 2026-11-04) |
 | 2026-11-06 | Nghiệm thu bản cuối v5 của video thử 01 AMN-8 (Editor-Brief §8) | The owner | *"1. ok"* (chat, 2026-11-06), trả lời "xem v5 và nghiệm thu theo 15 mục" |
+| 2026-11-07 | Kịch bản video thử 02 bản 0.10 ([D-037](Decisions/D-037_pilot02-script-approved.md)); 10 phút đọc và duyệt | The owner | *"OK. duyệt kịnh bản 10 phút."* (chat, 2026-11-07) |
 | 2026-11-07 | Định vị "A new way of seeing" và Lưỡi dao biên tập ("Insight before information volume") tại Gate 3, ghi CS-009, tỉa kịch bản video 02 ([D-036](Decisions/D-036_editorial-razor-and-positioning-c.md)) | The owner | *"OKi, gi lại case study … sau đó lên plan làm theo ní đề xuất"*; *"ok"* (chat, 2026-11-07) |
 | 2026-11-07 | Sáu điểm sửa quy trình, góc nhìn người xem (AX, Insight, ba tầng, tiêu chuẩn biên tập), kịch bản video 02 bản 0.6 ([D-035](Decisions/D-035_audience-lens-and-review-process.md)) | The owner | *"dueyetj hết, nhưng cái tui quan trọng là quy trình hơn…"*; *"Don't just show people what an object is. Show them something they didn't notice before."* (chat, 2026-11-07) |
 | 2026-11-07 | Văn phong kể chuyện trò chuyện ấm áp ([D-034](Decisions/D-034_channel-tone-warm-conversational.md)) | The owner | *"A"* (chat, 2026-11-07) |
@@ -170,6 +170,7 @@ Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nh�
 | D-034 | AMN-8: văn phong kể chuyện trò chuyện ấm áp từ video 02 — [chi tiết](Decisions/D-034_channel-tone-warm-conversational.md) | O3, G3, O4, O5, PB-21, R-17 | Accepted | 2026-11-07 |
 | D-035 | AMN-8: góc nhìn người xem vào quy trình (AX, Insight, ba tầng), khóa phiên bản kiểm, hai lăng kính kiểm, tối đa hai vòng; kịch bản video 02 bản 0.6 — [chi tiết](Decisions/D-035_audience-lens-and-review-process.md) | O4, O5, AC5, PB-21, R-17, D-034 | Accepted | 2026-11-07 |
 | D-036 | AMN-8: Định vị "A new way of seeing" và Lưỡi dao biên tập ("Insight before information volume") tại Gate 3; 0 tệp quản trị mới, tỉa kịch bản video 02 — [chi tiết](Decisions/D-036_editorial-razor-and-positioning-c.md) | O1, O2, O4, O5, AC3, AC5, AC6, C3, R-14, R-17, KPI-2, KPI-7, AX-11, D-035 | Accepted | 2026-11-07 |
+| D-037 | AMN-8: owner duyệt kịch bản video thử 02 bản 0.10 — [chi tiết](Decisions/D-037_pilot02-script-approved.md) | EPIC-006J, PB-13, KPI-7, C7 | Accepted | 2026-11-07 |
 | D-020 | Dùng ảnh di tích Đồng Dương trong sách Parmentier 1918 (miền công cộng) cho video thử của AMN-8 — [chi tiết](Decisions/D-020_use-public-domain-parmentier-1918-photos.md) | Gate 3, C1, C7 | Accepted (dòng ghi nguồn đổi theo D-027) | 2026-11-04 |
 
 ## 5. Open-question register
@@ -454,7 +455,8 @@ Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. R
 | SRC-233 | Nagasaki Museum of History and Culture, trang bộ sưu tập (tiếng Anh) — https://www.nmhc.jp/english/collection : "Japanese referred to the first Europeans to reach Japan as Nanban, translated literally as 'Southern barbarians'"; lưu ở `Docs/Evidence/SRC-233.txt`. Chưa đưa vào kịch bản | Bảo tàng (Nagasaki) | 2026-11-07 |
 | SRC-234 | Nhận xét biên tập của ChatGPT về kịch bản video thử 02 (bản 0.5), owner dán vào chat: góc người xem và góc người làm phim tài liệu; lỗi SC-8; đoạn kết giả ở SC-9; ba tầng Surface, Context, Insight; trích ở `Docs/Evidence/SRC-234.txt` | Owner gửi (đánh giá của một mô hình AI khác; chấm điểm là nhận định) | 2026-11-07 |
 | SRC-235 | Owner trong chat: *"dueyetj hết, nhưng cái tui quan trọng là quy trình hơn, mình chưa nhìn theo Góc nhìn khán giả đúng ko? … hình như đây là điểm mù thiếu triết lý của khâu discover"*; nhấn mạnh ba tầng giá trị và câu *"Don't just show people what an object is. Show them something they didn't notice before."* làm tiêu chuẩn biên tập | The owner | 2026-11-07 |
-| SRC-236 | Nhận xét biên tập bên ngoài về hệ thống triết lý kênh (Donella Meadows, *Leverage Points*, Định vị C *"A new way of seeing"*, nguyên tắc *"Insight before information volume"*) và quyết định của owner trong chat: *"OKi, gi lại case study … sau đó lên plan làm theo ní đề xuất"*, *"ok"* | The owner & đánh giá bên ngoài | 2026-11-07 |
+| SRC-236 | Nhận xét biên tập bên ngoài về hệ thống triết lý kênh (Donella Meadows, *Leverage Points*, Định vị C *"A new way of seeing"*, nguyên tắc *"Insight before information volume"*) và quyết định của owner trong chat: *"OKi, gi lại case study … sau đó lên plan làm theo ní đề xuất"*, *"ok"* ; bản lưu tóm tắt (chưa có nguyên văn nhận xét bên ngoài) ở `Docs/Evidence/SRC-236.txt` | The owner & đánh giá bên ngoài | 2026-11-07 |
+| SRC-237 | Owner trong chat: *"OK. duyệt kịnh bản 10 phút."*: đồng ý ba câu sửa của bản 0.10, duyệt kịch bản video thử 02, tổng 10 phút đọc và duyệt | The owner | 2026-11-07 |
 | SRC-74 | Podcastor, "How to Start a True Crime YouTube Channel" — https://podcastor.ai/blog/how-to-start-a-true-crime-youtube-channel | Hướng dẫn của công ty bán công cụ (Assumption) | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-74.txt); nguồn an toàn hơn và cảnh báo AP, Reuters |
 
 ## 8. Case studies (Hồ sơ tình huống thực chiến)

@@ -2,8 +2,8 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.9 (2026-11-07): tỉa theo Lưỡi dao biên tập (D-036) và đóng toàn bộ điểm mở của lần 5a/5b: SC-3 cắt nhánh từ nguyên Hán cổ, còn 34 từ; SC-5 không nói quá quan hệ nhân quả; SC-6 diễn đạt lại không sát câu V&A, tách thẻ năm, còn 33 từ; SC-7 cắt câu nối gượng ở cuối, còn 26 từ; SC-8 tách câu ngắn chủ động, còn 29 từ; SC-11 rõ chủ ngữ ("Those faces in the windows"); dọn ghi chú cũ ở §2, §9; mọi cảnh ≤ 34 từ · 0.8 (2026-11-07) · 0.7 · 0.6 · 0.5 · 0.4 · 0.3 · 0.2 · 0.1 |
-| Status | Bản 0.9 qua kiểm độc lập vòng cuối (hai lăng kính, AX 11/11); chờ owner duyệt |
+| Version | 0.10 (2026-11-07): ba câu sửa theo đánh giá bản 0.9 (owner đồng ý, SRC-237): SC-8 "gold" thay "gold leaf" (nguồn chỉ nói "applied gold"); SC-6 tách năm: Bồ Đào Nha bị cấm từ 1639, người Hà Lan ở Dejima từ 1641; SC-8 "the old centre of the trade" thay "the old port" · 0.9 (2026-11-07): tỉa theo Lưỡi dao biên tập (D-036) và đóng toàn bộ điểm mở của lần 5a/5b: SC-3 cắt nhánh từ nguyên Hán cổ, còn 34 từ; SC-5 không nói quá quan hệ nhân quả; SC-6 diễn đạt lại không sát câu V&A, tách thẻ năm, còn 33 từ; SC-7 cắt câu nối gượng ở cuối, còn 26 từ; SC-8 tách câu ngắn chủ động, còn 29 từ; SC-11 rõ chủ ngữ ("Those faces in the windows"); dọn ghi chú cũ ở §2, §9; mọi cảnh ≤ 34 từ · 0.8 (2026-11-07) · 0.7 · 0.6 · 0.5 · 0.4 · 0.3 · 0.2 · 0.1 |
+| Status | **Owner duyệt** bản 0.10 (SRC-237, D-037); ba câu đổi đã qua kiểm dữ kiện (§10 lần 7) |
 | Tests | KPI-7 (giờ làm, D-032); A10, R-14, R-16, PB-21 (khác video 01) |
 | Brief | [Pilot-Brief](Pilot-Brief.md) · Task [EPIC-006J](../../../../../Tasks/epics/EPIC-006_derisk-museum-object-stories/incomplete/EPIC-006J_pilot-02-timed.md) |
 | Next step | Kiểm độc lập; owner duyệt lời đọc (ghi số phút đọc duyệt vào [Results §1](Results.md)); rồi tài nguyên và mẫu dựng |
@@ -59,9 +59,9 @@ Mỗi đoạn có ID SC-n. Lời đọc tiếng Anh; câu không có F là lời
 | SC-4 Người đứng xem (I) | 43–55 | Now look away from the strangers. Look at who's around them. Japanese faces at windows, people on balconies, crowds in the street. The painter gave the watchers real space. | Đổi kiểu chuyển động (lia ngang chậm thay phóng): người nhìn ra cửa sổ (bình phong trên, giữa, phía trên đoàn người), rồi ban công và mép đường: phát hiện | F-3 |
 | SC-9 Bản lề (I) | 55–65 | So this picture shows both sides of the meeting: the people arriving, and the people watching. And the watching didn't stop at looking. | VA-01 hai khung cắt cùng từ bình phong trên: khung trên là người ở cửa sổ, khung dưới là đoàn người đến; chữ "THE ARRIVALS · THE WATCHERS" | — |
 | SC-5 Thành mốt (C) | 65–75 | Curiosity even became a fashion. Some Japanese dressed in Portuguese style, and artists painted these meetings on folding screens like this one. | VA-01 lùi ra cả hai bình phong (đúng câu "folding screens like this one"); chữ "IT BECAME A FASHION"; dòng nguồn nhỏ "V&A · SHERMAN E. LEE, 1961" | F-6 |
-| SC-6 Hết thời (C) | 75–90 | That openness didn't last. From 1639, the Portuguese were barred from Japan, and the Dutch were restricted to Dejima—one small man-made island in Nagasaki harbour. Now the visitors were the ones under watch. | VA-04 bản đồ: Nhật Bản, rồi phóng tới vịnh Nagasaki, chấm Dejima; thẻ chữ "FROM 1639: PORTUGUESE BARRED", rồi "DEJIMA · NAGASAKI BAY"; dưới thẻ, VA-01 lia chậm làm nền mờ | F-7 |
+| SC-6 Hết thời (C) | 75–90 | That openness didn't last. From 1639, the Portuguese were barred from Japan. From 1641, the Dutch were restricted to Dejima—one small man-made island in Nagasaki harbour. Now the visitors were the ones under watch. | VA-04 bản đồ: Nhật Bản, rồi phóng tới vịnh Nagasaki, chấm Dejima; thẻ chữ "FROM 1639: PORTUGUESE BARRED", rồi "FROM 1641: THE ONLY EUROPEAN TRADERS, THE DUTCH, AT DEJIMA"; dưới thẻ, VA-01 lia chậm làm nền mờ | F-7 |
 | SC-7 Hành trình (C) | 90–101 | A Nagasaki collector of nanban art once owned these screens. In 1960, a Tokyo firm sold them to the Cleveland Museum of Art—half a world away. | VA-06 thẻ đường đi "NAGASAKI COLLECTOR → … → TOKYO → CLEVELAND, 1960" đè lên VA-01 lia chậm qua tàu ở bình phong dưới (không để thẻ chữ đứng một mình) | F-8, F-9 |
-| SC-8 Bản sao (C) | 101–113 | Cleveland still holds the original. In 2025, Canon printed a high-resolution copy, Kyoto craftsmen finished it with gold leaf, and it went to Nagasaki—the old port this painting shows. | VA-08 thẻ đối xứng kênh tự làm: trái "ORIGINAL · CLEVELAND" trên ảnh VA-01, phải "HIGH-RESOLUTION COPY · NAGASAKI · 2025" trên khung trống viền vàng (không ảnh bản sao); rồi lùi ra cả hai bình phong | F-10, F-12 |
+| SC-8 Bản sao (C) | 101–113 | Cleveland still holds the original. In 2025, Canon printed a high-resolution copy, Kyoto craftsmen finished it with gold, and it went to Nagasaki—the old centre of the trade this painting shows. | VA-08 thẻ đối xứng kênh tự làm: trái "ORIGINAL · CLEVELAND" trên ảnh VA-01, phải "HIGH-RESOLUTION COPY · NAGASAKI · 2025" trên khung trống viền vàng (không ảnh bản sao); rồi lùi ra cả hai bình phong | F-10, F-12 |
 | SC-11 Bài học (I) | 113–125 | So next time you see strangers arriving in a painting, look for the people watching too. Those faces in the windows often show you whose eyes the artist was using. | VA-01 phóng lại vào người ở cửa sổ (khung của SC-4), lùi ra cả bình phong; thẻ hiện vật (D-033) | — |
 
 Thứ tự phát là SC-1, 2, 3, 10, 4, 9, 5, 6, 7, 8, 11 (bản 0.9): độ lớn (SC-10) trước phát hiện người đứng xem; SC-9 là bản lề giữa video, không có câu kiểu kết; bài học (SC-11) ở cuối. Khác video 01 ở câu mở (trò tìm), cảnh bản lề và phần lật ngược "người lạ bị theo dõi" (SC-6); giống video 01 ở chỗ bài học nằm cuối. ID SC giữ nguyên, không đánh số lại.
@@ -84,7 +84,7 @@ Giới hạn về hình: một ảnh hiện vật (rất lớn, nhiều chi ti�
 | Kyoto | `/ˈkjoʊtoʊ/` | Viết "Kyoh-toh" |
 
 ## 4. Đầu vào cho công cụ giọng AI
-- **Công cụ:** ElevenLabs Starter, Eleven v4, giọng Nichalia Schwartz (D-025). 1.884 ký tự kể cả thẻ và IPA (đếm 2026-11-07).
+- **Công cụ:** ElevenLabs Starter, Eleven v4, giọng Nichalia Schwartz (D-025). 1.933 ký tự kể cả thẻ và IPA (đếm 2026-11-07).
 
 ```text
 Can you find the "Southern Barbarians" in this pair of Japanese screens, painted around 1600?
@@ -101,11 +101,11 @@ So this picture shows both sides of the meeting: the people arriving, and the pe
 
 Curiosity even became a fashion. Some Japanese dressed in Portuguese style, and artists painted these meetings on folding screens like this one.
 
-[somber] That openness didn't last. From 1639, the Portuguese were barred from Japan, and the Dutch were restricted to /ˈdɛdʒɪmə/—one small man-made island in /ˌnɑːɡəˈsɑːki/ harbour. [short pause] Now the visitors were the ones under watch.
+[somber] That openness didn't last. From 1639, the Portuguese were barred from Japan. From 1641, the Dutch were restricted to /ˈdɛdʒɪmə/—one small man-made island in /ˌnɑːɡəˈsɑːki/ harbour. [short pause] Now the visitors were the ones under watch.
 
 A /ˌnɑːɡəˈsɑːki/ collector of /ˈnɑːnbɑːn/ art once owned these screens. In 1960, a Tokyo firm sold them to the Cleveland Museum of Art—half a world away.
 
-Cleveland still holds the original. [short pause] In 2025, Canon printed a high-resolution copy, /ˈkjoʊtoʊ/ craftsmen finished it with gold leaf, and it went to /ˌnɑːɡəˈsɑːki/—the old port this painting shows.
+Cleveland still holds the original. [short pause] In 2025, Canon printed a high-resolution copy, /ˈkjoʊtoʊ/ craftsmen finished it with gold, and it went to /ˌnɑːɡəˈsɑːki/—the old centre of the trade this painting shows.
 
 [thoughtfully] So next time you see strangers arriving in a painting, look for the people watching too. [short pause] Those faces in the windows often show you whose eyes the artist was using.
 ```
@@ -191,3 +191,5 @@ Map data: Natural Earth.
 | 5a (2026-11-07, bản 0.8) | Kiểm dữ kiện và chính sách (vòng cuối) | Đạt cho owner: 0 lỗi chặn, 3 cần sửa, 6 nit. Mọi câu có nguồn hoặc là lời bình của kênh; không còn câu nói điều đang diễn ra mà không có nguồn | Chưa sửa (vòng cuối, D-035): SC-5 "Watching turned into copying" nói quá quan hệ nhân quả; SC-6 gần nguyên văn câu của V&A; ghi chú thiết kế cũ ở §2 và §9 (câu "nay ở Nagasaki…", 153 giây, "bài học ở giữa"); thẻ "1641–1853" ghép với Dejima. Trình owner |
 | 5b (2026-11-07, bản 0.8) | Kiểm người xem và biên tập (vòng cuối) | Đạt cho owner: 0 lỗi chặn, 4 cần sửa, 5 nit; AX đạt 9/11 (AX-5, AX-10 một phần vì SC-3 dày) | Chưa sửa (vòng cuối): SC-3 ba ý trong 19 giây; SC-8 câu dài; SC-7 câu cuối hơi mơ hồ; SC-11 "They" chưa rõ chủ ngữ. Trình owner |
 | 6 (2026-11-07, bản 0.9) | Kiểm độc lập vòng cuối (cả hai lăng kính: Dữ kiện & Chính sách + Người xem & Lưỡi dao biên tập D-036) | Đạt cho owner: 0 lỗi chặn, 0 cần sửa, 3 nit phụ lục (§3, §7, Brief — đã dọn). Đã đóng toàn bộ điểm mở của 5a/5b; §4 khớp từng chữ với §2; mọi cảnh ≤ 34 từ (tổng 290 từ); AX-1..AX-11 đạt 11/11 | Sẵn sàng trình owner duyệt lời đọc |
+| 7 (2026-11-07, bản 0.10) | Kiểm dữ kiện, chỉ ba câu đổi (SC-6 năm 1639 và 1641; SC-8 "gold"; SC-8 "the old centre of the trade") | Cả ba có nguồn (SRC-232, SRC-223, SRC-219, SRC-221, SRC-222); §4 khớp §2 | Thẻ chữ "FROM 1641: DUTCH ONLY" đổi thành "THE ONLY EUROPEAN TRADERS, THE DUTCH" để không hiểu là chỉ người Hà Lan được ở Nhật |
+| Owner (2026-11-07) | Nathan Tran | Duyệt kịch bản: *"OK. duyệt kịnh bản 10 phút."* (SRC-237) | — |

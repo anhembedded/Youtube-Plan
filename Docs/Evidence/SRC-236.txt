@@ -1,0 +1,6 @@
+SRC-236: nhận xét biên tập bên ngoài về hệ thống triết lý kênh và quyết định của owner (2026-11-07).
+Bản gốc của nhận xét bên ngoài (dùng tháp đòn bẩy của Donella Meadows, đề xuất kiến trúc 5 tầng tài liệu, Định vị C "A new way of seeing", nguyên tắc "Insight before information volume") không được lưu trong repo khi D-036 được ghi (commit c18db19). Tệp này ghi lại những gì repo biết về nó, để dòng nguồn có bản lưu; nội dung tóm theo D-036 §1, §2 và CS-009, không phải trích nguyên văn.
+
+- Nhận xét bên ngoài: kênh có nhiều quy tắc vận hành nhưng thiếu nguyên lý tổ chức ở tầng định vị để quyết định khi nào cắt bỏ thông tin; gợi ý xây kiến trúc 5 tầng tài liệu (Channel Charter, Content Strategy, Editorial Governance...).
+- Owner trong chat (theo D-036): "OKi, gi lại case study để tui sau này học lại dể đi phỏng vấn kiểu là, vấn đề khó nhất em từ đối mặc và giải quyết. sau đó lên plan làm theo ní đề xuất"; "ok".
+- Giới hạn: chưa có nguyên văn nhận xét bên ngoài. Nếu owner còn bản đó, dán vào tệp này.
