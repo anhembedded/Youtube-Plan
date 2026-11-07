@@ -140,7 +140,7 @@ def put(fr, layer, a):
 def fade(t, t0, t1, f=0.3): return min(ease((t - t0) / f), ease((t1 - t) / f)) if t0 <= t <= t1 else 0
 
 def read_voice(script_md):
-    """Voice-over per SC number, from the script's section 2 table (heading '## 2. ...')."""
+    """Voice-over per SC number, from the script's section 2 table (heading '## 2. ...'), in play order (the row order of the table, not the SC number)."""
     m = re.search(r'\n## 2\. [^\n]*\n', open(script_md, encoding='utf-8').read())
     if not m: sys.exit(script_md + ': no section 2 (scene table)')
     text_ = open(script_md, encoding='utf-8').read()
@@ -190,7 +190,7 @@ def align(vo_by_sc, cues):
         ws = txt.split()
         for k in range(len(ws)): tw.append(t0 + (t1 - t0) * k / len(ws))
     sw = []  # (sc, char offset) of every script word
-    for sc in sorted(vo_by_sc):
+    for sc in vo_by_sc:  # play order = row order of the scene table
         for m in re.finditer(r'\S+', vo_by_sc[sc]): sw.append((sc, m.start()))
     norm = lambda w: re.sub(r"[^\w']", '', w.lower())
     srt_words = [norm(w) for _, _, txt in cues for w in txt.split()]
@@ -201,7 +201,7 @@ def align(vo_by_sc, cues):
     secs = [tw[min(len(tw) - 1, round(i * len(tw) / len(sw)))] for i in range(len(sw))]
     first = {}
     for (sc, _), s in zip(sw, secs): first.setdefault(sc, s)
-    order = sorted(vo_by_sc); spans = {}
+    order = list(vo_by_sc); spans = {}
     for i, sc in enumerate(order):
         start = 0.0 if i == 0 else first[sc]
         end = first[order[i + 1]] if i + 1 < len(order) else cues[-1][1] + 0.6
@@ -257,6 +257,7 @@ def run(video_dir, segments, out_dir, argv):
     """segments: {sc: (seconds, factory(vo, dur) -> frame_fn(t), file name)}.
     argv: [] renders all; '3 5' renders those; 'stills 3 5' writes contact sheets; 'full' also joins all into one file.
     srt=<file>: scene lengths, sentence starts and subtitles from the voice transcript (seconds in segments are ignored).
+    tail=<seconds>: extra time after the last word, added to the last scene in play order (the end object card, D-033).
     voice=<file> final=<name.mp4>: join all, add the voice normalised to about -14 LUFS (AAC), write <name.mp4>."""
     scripts = sorted(f for f in os.listdir(video_dir) if re.match(r'S\d+_.*\.md$', f))
     if len(scripts) != 1: sys.exit(f'{video_dir}: expected one script file S<n>_*.md, found {scripts}; pass the folder of one video')
@@ -265,8 +266,11 @@ def run(video_dir, segments, out_dir, argv):
     opt = dict(a.split('=', 1) for a in argv if '=' in a); argv = [a for a in argv if '=' not in a]
     cues = parse_srt(opt['srt']) if 'srt' in opt else None
     if cues:
-        spans = align({sc: vo[sc] for sc in segments}, cues)
+        spans = align({sc: vo[sc] for sc in vo if sc in segments}, cues)   # play order = row order of the scene table
         segments = {sc: (round((spans[sc][1] - spans[sc][0]) * FPS) / FPS, mk, name) for sc, (_, mk, name) in segments.items()}
+        if 'tail' in opt:   # extra seconds after the last word, on the last scene (the 3-s object card, D-033)
+            last = [sc for sc in vo if sc in segments][-1]; d0, mk0, n0 = segments[last]
+            segments[last] = (round((d0 + float(opt['tail'])) * FPS) / FPS, mk0, n0); spans[last] = (spans[last][0], spans[last][1] + float(opt['tail']))
         print('scene seconds from SRT:', {sc: round(segments[sc][0], 2) for sc in segments})
     def frame_fn(sc):
         dur, mk, _ = segments[sc]; fn = mk(vo[sc], dur)
@@ -304,7 +308,7 @@ def run(video_dir, segments, out_dir, argv):
     if not report(): sys.exit('text covers a protected region; fix the camera box or the text position')
     if full:
         lst = os.path.join(out_dir, 'list.txt')
-        open(lst, 'w').write(''.join(f"file '{segments[s][2]}'\n" for s in sorted(segments)))
+        open(lst, 'w').write(''.join(f"file '{segments[s][2]}'\n" for s in vo if s in segments))   # play order, not SC number
         subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', lst, '-c', 'copy', os.path.join(out_dir, 'sample-full-silent.mp4')], check=True)
         print('done sample-full-silent.mp4')
     if 'final' in opt:

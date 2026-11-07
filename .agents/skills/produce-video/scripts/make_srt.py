@@ -31,7 +31,7 @@ def main():
     scripts = sorted(f for f in os.listdir(folder) if re.match(r'S\d+_.*\.md$', f))
     if len(scripts) != 1: sys.exit(f'{folder}: expected one script file S<n>_*.md, found {scripts}')
     vo = R.read_voice(os.path.join(folder, scripts[0]))
-    sents = [(sc, s) for sc in sorted(vo) for s in R.sentences(vo[sc])]
+    sents = [(sc, s) for sc in vo for s in R.sentences(vo[sc])]
     gaps, total = pauses(voice, opt.get('noise', '-35dB'), float(opt.get('min', '0.18')))
     lead = gaps[0][1] if gaps and gaps[0][0] < 0.05 else 0.0          # silence at the start
     tail = gaps[-1][0] if gaps and gaps[-1][1] >= total - 0.05 else total

@@ -1,0 +1,12 @@
+{
+  "coast": {
+    "center": [129.9, 33.0], "scale": 520, "frame_y": 800, "zoom_end": 1.35,
+    "places": [
+      {"name": "Dejima, Nagasaki", "lon": 129.8725, "lat": 32.7437, "main": true}
+    ],
+    "clips": [
+      {"file": "VA-04_map-dejima.mp4", "seconds": 12, "mode": "reveal"}
+    ],
+    "still": "VA-10_map-dejima-still.jpg"
+  }
+}

@@ -26,7 +26,7 @@ Video thử 01 không có số giờ làm (PB-13 Not met). Gate 3 và Plan cần
 | `Docs/Niches/AMN-8_Museum-Object-Stories/Videos/namban-screen-2026/` | Thư mục video 02 |
 
 ## Resume (optional; while unfinished)
-- **Last verified (2026-11-07):** owner duyệt kịch bản bản 0.10 ([D-037](../../../../Docs/Decisions/D-037_pilot02-script-approved.md)); 10 phút đọc và duyệt ghi ở Results §1.
-- **Unchecked:** tiêu chí 3 (giờ các khâu còn lại), 4.
-- **Next action:** owner tạo giọng từ khối §4 của [S-2](../../../../Docs/Niches/AMN-8_Museum-Object-Stories/Videos/namban-screen-2026/S2_facts-and-script.md) trên ElevenLabs (giọng Nichalia Schwartz, Eleven v4, khoảng 1.933 credit), lưu `clips/VA-03_voice.mp3`, báo số phút, số lần tạo lại, credit trước và sau. Song song trợ lý làm VA-04 (bản đồ Dejima), VA-06 (thẻ đường đi), VA-07 (hình người so độ lớn), VA-08 (thẻ đối xứng) và mẫu dựng theo `segments.py` của video 01.
+- **Last verified (2026-11-07):** giọng VA-03 (owner: 1 phút, 1 lần, 1.933 credit, Results §1, §2); phụ đề VA-09 làm bằng `make_srt.py`; bản đồ VA-04 và ảnh tĩnh VA-10; công cụ dựng đi theo thứ tự hàng của bảng kịch bản (sửa lỗi xếp theo số SC) và có tùy chọn `tail=` cho thẻ hiện vật cuối; mã dựng `.agents/skills/produce-video/examples/amn8-02/segments.py`. Lệnh `check` trên 11 cảnh đang chạy.
+- **Unchecked:** tiêu chí 3 (giờ xem bản dựng, đăng), 4.
+- **Next action:** chạy `check` cho tới khi không còn chữ đè mặt người trong tranh; `stills` từng cảnh, xem bằng mắt; dựng bản cuối với `srt=clips/VA-09_subtitles.srt voice=clips/VA-03_voice.mp3 final=amn8-02-namban-screen-v1.mp4 tail=3` (ảnh HIRES 6800 px làm từ TIFF CC0 của bảo tàng, không lưu trong repo); kiểm `ffprobe`, `ebur128`, `grep -c -a c2pa` ra 0; gửi owner xem trên điện thoại, hỏi số phút xem và góp ý.
 - **Không được:** đăng video 02 trước khi EPIC-006E ghi xong KPI của video 01 (sớm nhất 2026-11-14).

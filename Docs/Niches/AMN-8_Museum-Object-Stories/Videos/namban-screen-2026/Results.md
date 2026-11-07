@@ -16,7 +16,7 @@ Chỉ ghi số đo thật; ước tính ghi rõ là ước tính. Không đăng 
 | :--- | :--- | :--- | :--- |
 | Chọn hiện vật | 2026-11-07 | Không đo | Trả lời một câu hỏi trong chat |
 | Đọc và duyệt kịch bản | 2026-11-07 | 10 | Owner báo tổng số phút đọc và duyệt (SRC-237); số bản owner đọc: 0.3, 0.5, 0.8, 0.10 (bản 0.6 và 0.7 không gửi). Không gồm thời gian owner đọc các báo cáo quy trình và nhận xét bên ngoài |
-| Tạo giọng (ElevenLabs) | | | Số lần tạo lại: |
+| Tạo giọng (ElevenLabs) | 2026-11-07 | 1 | Số lần tạo: 1 (không tạo lại); owner báo (SRC-239). File `clips/VA-03_voice.mp3`: 117,3 giây, 44,1 kHz mono, có chữ ký C2PA của ElevenLabs (đo) |
 | Xem bản dựng, góp ý | | | Số vòng sửa: |
 | Đăng ba nền tảng | | | |
 | **Tổng** | | | |
@@ -25,7 +25,7 @@ Chỉ ghi số đo thật; ước tính ghi rõ là ước tính. Không đăng 
 | Khâu | Phút | Ghi chú |
 | :--- | :--- | :--- |
 | Dựng và xuất bản cuối | | |
-| Credit ElevenLabs | | |
+| Credit ElevenLabs | — | 1.933 credit đã dùng (owner báo, SRC-239); bằng số ký tự của khối §4 (1.933, đo) |
 
 ## 3. Số liệu sau e.g. 7 ngày (KPI-1 đến KPI-4)
 TODO → De-risk phase: sau khi đăng.

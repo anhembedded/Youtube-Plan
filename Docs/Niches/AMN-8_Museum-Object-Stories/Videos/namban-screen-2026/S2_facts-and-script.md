@@ -135,10 +135,12 @@ Như video 01: chỉ giọng đọc, không nhạc, khoảng −14 LUFS, để K
 | :--- | :--- | :--- | :--- | :--- |
 | VA-01 | Ảnh cặp bình phong 1960.193, bản print 3400×3098: `images/VA-01_screens-1960.193-print.jpg` | Cleveland Open Access | CC0 trong bản ghi (SRC-219); owner cho phép ảnh CC0 (D-014) | 2026-11-07 |
 | VA-02 | Font Be Vietnam Pro (Bold, Regular) | Google Fonts | SIL OFL 1.1 (SRC-154); owner duyệt (D-018) | 2026-11-07 |
-| VA-03 | File giọng đọc toàn bài (chưa tạo) | ElevenLabs Starter, Nichalia Schwartz, Eleven v4 (D-025); owner tạo | Điều khoản gói (SRC-27, D-006) | — |
-| VA-04 | Đoạn bản đồ Nhật Bản, phóng tới vịnh Nagasaki và chấm Dejima (chưa làm) | Natural Earth (SRC-179), cách làm của D-022 | Miền công cộng; owner đã duyệt dùng Natural Earth (D-022) | — |
+| VA-03 | File giọng đọc toàn bài, 117,3 giây, MP3 44,1 kHz mono: `clips/VA-03_voice.mp3` | ElevenLabs Starter, Nichalia Schwartz, Eleven v4 (D-025); owner tạo 2026-11-07, một lần | Điều khoản gói (SRC-27, D-006) | 2026-11-07 |
+| VA-04 | Đoạn bản đồ miền tây Kyushu, chấm "Dejima, Nagasaki", phóng chậm, 12 giây: `clips/VA-04_map-dejima.mp4` (cấu hình `maps.json`) | Natural Earth (SRC-179), cách làm của D-022; tọa độ Dejima từ OpenStreetMap (SRC-238) | Miền công cộng; owner đã duyệt dùng Natural Earth (D-022) | — |
 | VA-05 | Dòng ghi nguồn nhỏ trên màn hình cho SC-5: "V&A · SHERMAN E. LEE, 1961" | SRC-232, SRC-220 | Ghi nguồn của kênh | 2026-11-07 |
 | VA-08 | Thẻ đối xứng cho SC-8: "ORIGINAL · CLEVELAND" và "HIGH-RESOLUTION COPY · NAGASAKI · 2025" (chưa làm); không dùng ảnh bản sao của Canon | Kênh tự làm | Của kênh | — |
+| VA-09 | Phụ đề tiếng Anh (SRT, 54 dòng, 27 câu) của VA-03: `clips/VA-09_subtitles.srt` | Trợ lý làm từ VA-03: chữ là lời đọc §2, thời điểm từ khoảng lặng của file giọng (D-028); 5 câu bị đánh dấu (câu ngắn) đã xem thời điểm và chấp nhận | Của kênh | 2026-11-07 |
+| VA-10 | Ảnh tĩnh của VA-04: `images/VA-10_map-dejima-still.jpg` | Như VA-04 | Như VA-04 | 2026-11-07 |
 | VA-07 | Hình người so độ lớn cho SC-10 (chưa làm): bóng người cao khoảng 1,7 m vẽ theo tỉ lệ một tấm bình phong; chiều cao 1,7 m là con số minh họa của kênh, không phải dữ kiện | Kênh tự làm | Của kênh | — |
 | VA-06 | Thẻ đường đi Nagasaki → Tokyo → Cleveland cho SC-7 (chưa làm) | Kênh tự làm, không dùng dữ liệu bản đồ (như VA-08 của video 01) | Của kênh | — |
 
