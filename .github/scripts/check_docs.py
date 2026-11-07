@@ -270,6 +270,15 @@ def check_resume():
             fail(path, "task In progress without a '## Resume' section (last verified result, unchecked criteria, blocker, next action)")
 
 
+def check_python():
+    """Every Python script of the skills and the guard compiles: a broken edit script fails here, not at render time."""
+    for path in md_files(".agents/**/*.py", ".github/**/*.py"):
+        try:
+            compile(read(path), path, "exec")
+        except SyntaxError as e:
+            fail(path, f"line {e.lineno}: Python syntax error: {e.msg}")
+
+
 AGENT_FILES = ("CLAUDE.md", "GEMINI.md")
 AGENT_PATH = re.compile(r"(?:`|@)((?:\.agents|\.claude|\.github|Docs|Tasks)/[^`\s)]+)")
 
@@ -355,6 +364,7 @@ def main():
     check_status_page()
     check_file_sizes()
     check_resume()
+    check_python()
     if args.extract_mermaid:
         extract_mermaid(all_md, args.extract_mermaid)
 
