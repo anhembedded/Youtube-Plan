@@ -1,0 +1,112 @@
+# Documentary Script Review — Diagnostic Questions, Rubric, Modes & Output Format
+
+Reference companion to [`.agents/skills/documentary-script-review/SKILL.md`](../SKILL.md). Canonical channel philosophy, editorial razor (`D-036`), audience experience principles (`AX-1`..`AX-12`) and trust signals (`D-033`) live in [`Docs/Niches/AMN-8_Museum-Object-Stories/Channel/Editorial-and-Trust.md`](../../../../Docs/Niches/AMN-8_Museum-Object-Stories/Channel/Editorial-and-Trust.md) and [`Channel/README.md`](../../../../Docs/Niches/AMN-8_Museum-Object-Stories/Channel/README.md); data-quality levels (`L0`–`L3`) live in [`.agents/rules/data-quality.md`](../../../rules/data-quality.md).
+
+---
+
+## 1. Detailed Diagnostic Checks per Workflow Step
+
+### Step 1 & 2 — Assignment & Promise Alignment
+Write one sentence for each before touching any line of narration:
+- **Subject:** What is the video about on the surface?
+- **Central question:** What question makes the viewer want to continue?
+- **Central insight:** What is the one idea the viewer should retain (`Pilot-Brief.md` `Insight` row)?
+- **Viewer transformation:** After watching, what can the viewer understand, notice, or see differently that they probably could not before?
+*If these four statements do not align, flag an upstream editorial mismatch before suggesting copy edits.*
+
+### Step 3 — Strategic Fit
+- Fits the niche's mission and audience promise (`Channel/Editorial-and-Trust.md` `CH-6`).
+- Has a distinctive reason to exist beyond repeating museum label facts (`PB-1`, `PB-21`, `SRC-228` inauthentic-content guard).
+- Do not infer "the channel has no philosophy" merely because a single script file omits the channel charter; check `Channel/` first or mark `"not visible in supplied file"`.
+
+### Step 4 & 5 — Story Architecture, Hook & Retention Mechanics
+Map each scene (`SC-n`) to its narrative function (*Hook / Invitation*, *Identification / Orientation*, *Context / Explanation*, *Discovery / Reversal*, *Development / Consequence*, *Hinge / Bridge*, *Payoff / Takeaway*) and check against `AX-1`..`AX-12`:
+- **0–3 s (`AX-1`):** Visually actionable, specific reason to stop scrolling without prior specialist knowledge.
+- **Early orientation (`AX-12`):** Gives visual and narrative orientation instead of withholding basic context artificially.
+- **Beat progression (`AX-3`, `AX-5`):** One core idea per scene (~40 words or fewer); no catalogue recital; no unnecessary cognitive load from unexplained foreign terms or dates (`AX-10`).
+- **False-ending guard (`AX-2`):** No beat before ~80% of runtime sounds like a wrap-up moral; mid-video transitions act as a hinge into the second half.
+- **Payoff (`AX-7`, `AX-11`):** Ending resolves the opening question and returns to the central `Insight`.
+- *Never claim a script will achieve a specific retention percentage or view count (`L3` judgement vs. `L2` measurement).*
+
+### Step 6 — Surface, Context, Insight (`S / C / I`) Diagnostic Lens
+Use `S / C / I` (`CH-7`) as a diagnostic filter, **never** as a rigid sequence that every video must follow:
+- **S (Surface):** Visual recognition, object identity, observable detail, scale/orientation.
+- **C (Context):** Historical, cultural, technical, or provenance context needed to understand the object.
+- **I (Insight):** New interpretation, perspective shift, or transferable way of seeing.
+- **Editorial Razor test (`D-036`):** Does every `C` beat serve the `Insight` or prevent a misleading reading? If a `C` fact competes with the `Insight` or bloats a scene, cut the fact rather than tacking on a forced bridging clause.
+
+### Step 7 — Factual & Interpretive Claim Ledger
+Classify material claims into six buckets:
+1. **Supported:** Directly backed by a cited primary/curatorial source (`F-n` + `Docs/Evidence/SRC-n`).
+2. **Partially supported:** Plausible from the source, but missing a qualifier (`"almost certainly"`, `"reportedly"`, `"believed to"`).
+3. **Disputed / inconsistent:** Sources disagree on date, maker, ship, or event.
+4. **Unsupported:** No adequate source in `F-n` or `Docs/Evidence/`.
+5. **Interpretation:** Channel's reading — must be framed as an invitation or reading (`"often"`, `"invites us to see"`), never as an established historical fact.
+6. **Unknown:** Source record is silent.
+
+**Mandatory traps to scan:**
+- **Date confusion:** Creation vs. excavation vs. acquisition vs. facsimile creation (`2024–2025`) vs. donation announcement (`7 March 2025`) vs. temporary exhibition window (`F-11`).
+- **Terminology precision:** *Original* vs. *copy* / *facsimile* / *replica* / *reconstruction*; *gold* vs. *gold leaf* (`CS-008`); *firm* vs. *dealer*.
+- **Attribution & Maker Intent (`CH-7`, `SRC-248`):** Do not attribute printing to craftspeople who only applied gold; **never ascribe personal intent, emotions, or conscious point of view to an unidentified/unnamed artist** when evidence only supports interpreting the artwork itself; never write `"a [nationality] painter"` in the description if `F-1` says the maker is unknown.
+
+### Step 8, 9 & 10 — Voice, Visuals, Packaging & Production State Sync
+- **Spoken English & Voice (`CH-8`):** Natural aloud at ~145–150 wpm; unambiguous pronouns; IPA `/…/` for proper nouns; only allowed voice tags (`.github/scripts/strip_voice_tags.py --check`).
+- **Visual function & Restraint (`CH-8`, `AX-6`, `AX-12`):** Every camera move (`R.move()`) or graphic (`VA-nn`) must serve a cognitive purpose (identify, orient, show scale, contrast, pay off). Spotlights (`R.spot()`) must remain subtle and museum-grade. On-screen text must match spoken vocabulary (`COPY` when voice says `"copy"`).
+- **Packaging (`Publish-Pack.md`, `CH-5`, `CH-9`):** Title matches `Insight` (`AX-1`, `AX-7`); TikTok/Reels Line 1 ≤ 90 chars before blank line (`D-029`); 2-paragraph Pinned Comment (`?` + `Sources:`); 5 trust signals (`D-033`) and `0` C2PA in final MP4.
+- **Production State Sync (`SRC-248`):** Check that `Status`, `Next step`, `At a glance` duration, `§2` scene timecodes (from `VA-nn.srt`), `§7` asset manifest (`VA-nn` completion & check dates, exact file size in MB/MiB), `Results.md` (`§1` owner minutes, `§3a` retention table) and `Publish-Pack.md` all agree with one another.
+
+### Step 11 & 12 — Systems Leverage & Stage-Aware Prioritization
+- **Meadows Leverage Diagnosis:** Trace defects to the right level: (1) Paradigm/Philosophy, (2) System Goal, (3) Strategy, (4) Editorial Governance (`CH-6`..`CH-10`), (5) Production Workflow, (6) Feedback/KPI loop. Prefer a single decision rule in `Channel/Editorial-and-Trust.md` or a check in `check_docs.py` over creating new standalone framework files (`D-036`, `CS-009`).
+- **Stage-Aware Prioritization (`SRC-248` Triple-Constraint Gate):**
+  - **Before voice generation (`Status: chờ owner duyệt`):** `P0` covers factual/policy errors, broken story promises, and interpretive overreach in narration; `P1` covers high-impact line/pacing improvements.
+  - **After owner script approval (`D-037`) and voice/video generation (`VA-03`, `final/*.mp4`):** Do **not** demand re-recording voice (`C2` credits, `C3` owner time, `KPI-7`) for non-factual stylistic nuances. Keep `P0` strictly to true factual errors, policy/copyright breaches, external metadata/description fixes, or visual/state-sync bugs; route interpretive/stylistic lessons to `CH-7` for the **next video**.
+
+---
+
+## 2. Qualitative Scoring Rubric (1–10)
+
+Scores are **qualitative editorial judgements (`L3` in `data-quality.md`)**, never audience predictions or statistical measurements. Always label them as qualitative. If a dimension cannot be assessed from the supplied files (e.g., no `.mp4` inspected), mark **`Not assessable (❔)`** rather than guessing.
+
+| # | Dimension | What it evaluates |
+| :--- | :--- | :--- |
+| 1 | Strategic fit & audience promise | Alignment with `CH-6`, viewer transformation, distinctiveness (`PB-21`) |
+| 2 | Central insight strength | Clarity, memorability, and defensibility of the `Insight` (`D-035`, `D-036`) |
+| 3 | Story architecture & progression | Scene order, hinge transitions (`AX-2`), cognitive flow (`Whole → Scale → Detail → Meaning`) |
+| 4 | Hook & retention design | 0–3 s stop power (`AX-1`), visual resets (`AX-3`), absence of false endings (`AX-2`) |
+| 5 | Factual integrity & interpretive discipline | Primary-source grounding (`F-n`), qualifiers, maker-intent boundary (`CH-7`) |
+| 6 | Spoken language & voice | Conversational warmth (`D-034`), rhythm, clarity, IPA & tag hygiene (`CH-8`) |
+| 7 | Visual storytelling & sound | Purposeful camera moves (`AX-12`), promise-matching graphics (`AX-6`), restraint |
+| 8 | Packaging & discoverability | Title, description, mobile-safe caption, pinned comment, tags (`Publish-Pack.md`) |
+| 9 | Production feasibility & state sync | Rights (`CC0`), single-source-of-truth consistency across `§2`, `§7`, `Results.md` (`SRC-248`) |
+| 10 | Measurement & learning readiness | Per-scene retention table (`Results.md §3a`), confounding-variable log (`§2a`, `§4`) |
+
+**Anchors:** `1–3` Fundamental rework needed · `4–5` Workable premise, major flaws · `6–7` Solid, high-impact fixes needed · `8–9` Production-ready, targeted refinements only · `10` Exceptional (rare, justify explicitly). *Never let a high average mask a `P0` defect.*
+
+---
+
+## 3. Review Modes & Required Output Sections (`A–K`)
+
+### 3.1. Seven Review Modes
+1. **`comprehensive`** (default): Full Steps 1–12 and sections `A–K`.
+2. **`fast`**: `A` (Executive verdict), Top 3 strengths, Top 3 risks, `I` (`P0/P1` actions), `J` (Final decision).
+3. **`two-lens`** (`produce-video` Step 4, `D-035`):
+   - *Lens A (Facts & Policy):* `F` (Claim ledger vs. `F-n` & `Docs/Evidence/`, YouTube inauthentic/reused policy `SRC-228`, cultural respect `PB-8`, AI disclosure `D-031`/`D-033`, comparison with prior video `PB-21`).
+   - *Lens B (Audience & Editor):* `D`, `E`, `G` (0–2 s hook, false endings, >1 idea or >40 words per scene, unfulfilled visual promises, specialist jargon, unnatural English, title & packaging against `AX-1`..`AX-12` and `D-036`).
+4. **`retention`**: `B`, `D`, `E` focused on hook, curiosity gaps, cognitive load, visual resets, false endings, payoff.
+5. **`fact-check`**: `F` (Claim ledger, sources, uncertainty, provenance, chronology, attribution) + `I` (`P0` corrections).
+6. **`philosophy`**: `A`, `C`, `D` focused on mission, viewer transformation, `S/C/I` balance, and system leverage (`Step 11`).
+7. **`acceptance`** (Pre-publish / Production readiness): Compare `Pilot-Brief.md`, `S2_facts-and-script.md` (`§2`, `§4`, `§7`, `§8`, `§10`), `Publish-Pack.md`, `Results.md`, `clips/VA-nn.srt`, and `final/*.mp4`.
+
+### 3.2. Full Output Structure (`A–K`)
+- **A. Executive Verdict:** Overall judgement, decision status (*Greenlight* / *Greenlight with conditions* / *Revise before production* / *Reconsider concept*), qualitative score table (labeled `L3 qualitative`), and stage boundary (pre-voice vs. post-voice).
+- **B. What Works:** 3–5 specific strengths citing `SC-n` or exact lines and why they work.
+- **C. Highest-Leverage Issue:** The single most important issue and its Meadows system level.
+- **D. Story & Retention Diagnosis:** Narrative arc table (`SC-n`, seconds, layer `S/C/I`, function) and drop-off risks.
+- **E. Scene-by-Scene Review:** Compact table (`≤ 5` columns if saved in `Docs/`: `SC & Giây | Chức năng & Tầng | Điểm mạnh / Rủi ro | Hành động đề xuất`).
+- **F. Fact & Interpretation Audit:** Claim ledger separating verified facts, claims needing qualification, unsupported/conflicting claims, and over-asserted interpretations.
+- **G. Visual, Voice & Packaging Review:** Distinguish inspected files (`.mp4`, `.mp3`, `.srt`, `Publish-Pack.md`) from unseen proposals.
+- **H. Production State & System Sync:** Audit consistency across `Status`, `Next step`, `§2` timecodes, `§7` `VA-nn` rows, `Results.md`, and `Publish-Pack.md`.
+- **I. Prioritized Action Plan (`P0 / P1 / P2`):** Respecting Triple Constraint when voice/video is already rendered.
+- **J. Final Decision:** Verdict + exact next step and owner gate.
+- **K. Targeted Rewrites (Optional):** At most 2 options per line, stating which is preferred, preserving factual qualifiers, and reminding that any accepted script edit requires `F-n` trace + re-verification (`CS-008`).
+
