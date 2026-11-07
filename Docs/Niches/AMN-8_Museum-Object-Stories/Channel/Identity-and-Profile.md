@@ -79,9 +79,22 @@ Independent project; not affiliated with or endorsed by any museum.
 
 ---
 
-### 3.3. Facebook Page (Khi tạo Page đăng Reels theo [D-031](../../../Decisions/D-031_ai-label-and-reels-pilot.md))
-- **Ô Bio ngắn (`Intro` — tối đa 101 ký tự):** Dán đúng bản 73 ký tự của TikTok Bio ở §3.2.
-- **Mục `About / Page Info`:** Dán đúng bản 786 ký tự của YouTube Description ở §3.1.
+### 3.3. Facebook Page (Khi tạo và cài đặt Page đăng Reels theo [D-031](../../../Decisions/D-031_ai-label-and-reels-pilot.md))
+- **Mục đích:** Kênh phân phối video ngắn Facebook Reels cho ngách `AMN-8`, đo lường `KPI-1`..`KPI-4` song song với YouTube Shorts và TikTok.
+- **Quy tắc biên tập:** Giữ đúng nhận diện độc lập, không mạo danh bất kỳ bảo tàng nào ([D-033](../../../Decisions/D-033_trust-signals-and-c2pa.md), [D-036](../../../Decisions/D-036_editorial-razor-and-positioning-c.md)).
+
+| Trường trên Facebook Page | Giá trị chính thức | Quy tắc bắt buộc & Ghi chú |
+| :--- | :--- | :--- |
+| **Tên Trang (Page Name)** *(Bắt buộc)* | **`Objects of Asia`** | Thống nhất 100% với YouTube và TikTok ([D-024](../../../Decisions/D-024_amn8-channel-name-and-avatar.md)) |
+| **Hạng mục (Category)** *(Bắt buộc, tối đa 3)* | 1. **`Người sáng tạo nội dung số`** (*Digital Creator*)<br>2. **`Trang web giáo dục`** hoặc **`Giáo dục`** (*Education*)<br>3. **`Nghệ thuật & Nhân văn`** (*Arts & Humanities*) | **CẤM CHỌN "Bảo tàng" (*Museum*)**: Kênh là dự án làm phim tài liệu độc lập; chọn "Bảo tàng" vi phạm chính sách mạo danh và nguyên tắc minh bạch [D-033](../../../Decisions/D-033_trust-signals-and-c2pa.md) |
+| **Tiểu sử (Bio / Intro)** *(Tối đa 101 ký tự)* | `One Asian artifact. What most people miss.`<br>`Real museum photos · Sourced` *(73 ký tự)* | Bản dự phòng 1 dòng (60 ký tự): `Learning to read Asian museum objects. Real photos, sourced.` |
+| **Mục Giới thiệu chi tiết (`About / Page Info`)** | Dán toàn văn khối mô tả minh bạch 786 ký tự của YouTube Description (§3.1) | Nêu rõ 5 dấu hiệu tin cậy [D-033](../../../Decisions/D-033_trust-signals-and-c2pa.md): ảnh CC0 thật, kịch bản có nguồn học thuật, giọng đọc AI, sửa lỗi ở bình luận ghim |
+| **Trang web (Website)** | `https://www.youtube.com/@objectsofasia`<br>*(hoặc link URL gốc: `https://www.youtube.com/channel/UCiQI8bljZ0Zdfus1Lil6x_w`)* | Điều hướng khán giả từ Reels về kênh YouTube chính |
+| **Email liên hệ** | **Để trống ở Gate 3** (hoặc chỉ dùng email phụ tách biệt) | **Bảo mật (`C7`):** Tuyệt đối không để email đăng nhập tài khoản cá nhân/quản trị lên Page công khai |
+| **Số điện thoại** | **Để trống** | Không khai báo số điện thoại cá nhân |
+| **Vị trí / Địa chỉ** | **Để trống** (hoặc chỉ chọn quốc gia Vietnam) | Không khai báo địa chỉ nhà riêng (`C7`) |
+| **Ảnh đại diện (Avatar / Profile)** | File [`../Research/Channel-Art/avatar-B-bear-wide.jpg`](../Research/Channel-Art/avatar-B-bear-wide.jpg) (800×800 px) | Tượng gấu đồng thời Tây Hán (CC0), căn lề rộng để không bị lẹm viền tròn |
+| **Ảnh bìa (Cover photo)** | File [`../Research/Channel-Art/banner-2560x1440.jpg`](../Research/Channel-Art/banner-2560x1440.jpg) | Trọn vẹn tên kênh, slogan và hình tượng trong vùng an toàn |
 
 ---
 
