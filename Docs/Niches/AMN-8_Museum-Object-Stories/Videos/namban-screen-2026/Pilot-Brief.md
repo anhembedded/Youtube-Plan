@@ -50,8 +50,8 @@ Trạng thái: Met, Partly, Not yet, Waiting.
 | PB-19 | Chữ nằm trong vùng an toàn của giao diện từng nền tảng; không che mặt người trong tranh ở chi tiết đang kể; phụ đề đọc được | KPI-1, KPI-2, C5 e, C5 f | Chế độ `check` và ảnh tờ liên hoàn | Not yet |
 | PB-20 | Khâu dựng thuê ngoài theo gói giao việc | R-19, C1, C7, AC3 (D-021) | Editor-Brief §8 | Không dùng nếu trợ lý dựng bản cuối như video 01 (D-028, D-030) |
 | PB-21 | Không giống hàng làm theo khuôn: có lập luận riêng của kênh; khác video 01 về cấu trúc cảnh, câu mở và chữ tiêu đề | R-14, R-17, C5 b (SRC-189) | Kiểm độc lập so với video 01 | Partly: kiểm lần 2 xác nhận khác cấu trúc video 01; chỉ giống câu hỏi mở (PB-3 đòi) |
-| PB-22 | Không có đoạn nghe như kết thúc trước khoảng 80% thời lượng; bài học ở giữa là bản lề mở sang đoạn sau | AX-2, KPI-2 | Kiểm người xem; biểu đồ giữ người xem quanh SC-9 | Partly: SC-9 bản 0.6 kết bằng "And here, the fascination didn't stop at looking" |
-| PB-23 | Mỗi cảnh một ý chính, khoảng 40 từ trở xuống; ý thứ hai thì tách nhịp hình | AX-3, AX-5, KPI-2 | Đếm từ từng SC (S-2 §2) | Partly: SC-4 có hai nhịp (người đứng xem, rồi độ lớn), 60 từ |
+| PB-22 | Không có đoạn nghe như kết thúc trước khoảng 80% thời lượng; bài học ở giữa là bản lề mở sang đoạn sau | AX-2, KPI-2 | Kiểm người xem; biểu đồ giữ người xem quanh SC-9 | Partly: bản 0.8 SC-9 chỉ là bản lề, bài học chuyển xuống SC-11; chờ kiểm lần 5 |
+| PB-23 | Mỗi cảnh một ý chính, khoảng 40 từ trở xuống; ý thứ hai thì tách nhịp hình | AX-3, AX-5, KPI-2 | Đếm từ từng SC (S-2 §2) | Partly: bản 0.8 mọi cảnh 46 từ trở xuống; SC-3, SC-6 ở mức 46 |
 | PB-24 | Điều lời kể hứa thì hình cho thấy (bản sao ở Nagasaki, Dejima, độ lớn) | AX-6 | Kiểm biên tập trên bản dựng | Partly: VA-08 thẻ đối xứng, VA-04 bản đồ Dejima, VA-07 hình người; chờ dựng |
 | PB-25 | Tiêu đề nêu ý chính của video (người Nhật đứng xem), không chỉ tên vật và năm | AX-1, AX-7, KPI-1 | Đọc tiêu đề | Met trên giấy: "A 400-Year-Old Painting of Japan Watching Europe Arrive" |
 | PB-26 | Mỗi cảnh ghi tầng (S, C, I); cảnh C nối về Insight trong chính câu của nó; câu kết quay về Insight | AX-11, AX-7, KPI-2 | Kiểm người xem đọc từng cảnh | Partly: bản 0.7 ghi tầng từng cảnh, mỗi cảnh C có câu nối, kết quay về người đứng xem; chờ kiểm người xem |
@@ -61,17 +61,17 @@ Mỗi nguyên tắc AX của ngách ([Discover AMN-8 §4.7a](../../Research/Disc
 
 | AX | Ở đâu trong video này | PB | Đọc sau khi đăng |
 | :--- | :--- | :--- | :--- |
-| AX-1 | SC-1, 0–2 giây: "Can you find the 'Southern Barbarians'…" trên ảnh cả cặp bình phong | PB-3, PB-25 | KPI-1 |
-| AX-2 | Câu hỏi "man di là ai" trả lời ở SC-2; câu hỏi lớn "ai đang nhìn ai" mở ở SC-3, trả ở SC-4; SC-9 là bản lề, không kết | PB-22 | Biểu đồ giữ người xem ở 73–89 giây |
-| AX-3 | Đổi không gian hình: đám đông (SC-1, 2) → tàu (SC-3) → người ở cửa sổ (SC-4 a) → lùi ra độ lớn (SC-4 b) → bản đồ Dejima (SC-6) → thẻ đường đi (SC-7) → thẻ đối xứng (SC-8) | PB-6, PB-23 | Biểu đồ theo cảnh (Results §3a) |
-| AX-4 | SC-4 b: mỗi tấm rộng hơn 3 mét, hình người so độ lớn, hơn 300 nhân vật | PB-6 | KPI-4 |
+| AX-1 | SC-1, 0–2 giây: "Can you find the 'Southern Barbarians' in this pair of Japanese screens…" trên ảnh cả cặp bình phong | PB-3, PB-25 | KPI-1 |
+| AX-2 | Câu hỏi "man di là ai" trả lời ở SC-2; "vì sao man di" mở ở SC-3, dẫn tới "ai đang nhìn ai" ở SC-4 (khoảng giây 48); SC-9 là bản lề không có câu kiểu kết; bài học ở cuối (SC-11) | PB-22 | Biểu đồ giữ người xem ở 60–71 giây (SC-9) |
+| AX-3 | Đổi không gian hình: đám đông (SC-1, 2) → tàu (SC-3) → lùi ra độ lớn (SC-10) → người ở cửa sổ (SC-4) → hai khung (SC-9) → cả hai bình phong (SC-5) → bản đồ Dejima (SC-6) → thẻ đường đi trên tranh (SC-7) → thẻ đối xứng (SC-8) | PB-6, PB-23 | Biểu đồ theo cảnh (Results §3a) |
+| AX-4 | SC-10: mỗi tấm rộng hơn 3 mét, hình người so độ lớn, hơn 300 nhân vật | PB-6 | KPI-4 |
 | AX-5 | Cả bài: "you", câu ngắn (D-034) | PB-23 | KPI-2 |
 | AX-6 | SC-6 bản đồ Dejima; SC-8 thẻ "ORIGINAL · CLEVELAND" và "COPY · NAGASAKI" | PB-24 | Kiểm trên bản dựng |
-| AX-7 | SC-4 phát hiện người đứng xem; SC-9 "look for the watchers too", ghi là cách đọc của kênh | PB-5 | KPI-3; bình luận |
+| AX-7 | SC-4 phát hiện người đứng xem; SC-11 "look for the watchers too", viết "often" | PB-5 | KPI-3; bình luận |
 | AX-8 | Dòng "Real museum photograph" 0–3 giây; thẻ hiện vật cuối; khối mô tả (D-033) | PB-11 | Bình luận |
 | AX-9 | Bình luận ghim: "What caught your eye first…" | PB-10 | Bình luận trên 1.000 lượt xem |
 | AX-10 | "Nanban" và "Dejima" được giải thích ngay trong câu; kiểm người xem | PB-17 | Kiểm của người xem |
-| AX-11 | Tầng từng cảnh ghi ở S-2 §2 (S, C, I); kết ở SC-8 quay về người đứng xem | PB-26 | Biểu đồ giữ người xem ở các cảnh C (SC-5 đến SC-7) |
+| AX-11 | Tầng từng cảnh ghi ở S-2 §2 (S, C, I); mỗi cảnh C có câu nối về Insight; kết ở SC-11 quay về người đứng xem | PB-26 | Biểu đồ giữ người xem ở các cảnh C (SC-5 đến SC-8) |
 
 ## 2. Coverage of known items
 | Item | Covered by |
