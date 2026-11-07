@@ -5,7 +5,7 @@
 | Phiên bản | 1.0 (2026-11-07) |
 | Trạng thái | **Chính thức (Official)** — đã được owner duyệt tại [D-024](../../../Decisions/D-024_amn8-channel-name-and-avatar.md), [D-033](../../../Decisions/D-033_trust-signals-and-c2pa.md), [D-036](../../../Decisions/D-036_editorial-razor-and-positioning-c.md) |
 | Chỉ mục kênh | [`Channel/README.md`](README.md) (`CH-1`, `CH-2`, `CH-3`) |
-| Nguồn khảo sát (`Research/`) | [Research/Channel-Name.md](../Research/Channel-Name.md), [Research/Channel-Art.md](../Research/Channel-Art.md), [Research/YouTube-Channel-Settings.md](../Research/YouTube-Channel-Settings.md), [Research/Trust-Signals.md](../Research/Trust-Signals.md) |
+| Nguồn khảo sát (`Research/`) | [Research/Channel-Name.md](../Research/Channel-Name.md), [Research/Channel-Art.md](../Research/Channel-Art.md), [Research/YouTube-Channel-Settings.md](../Research/YouTube-Channel-Settings.md), [Research/Facebook-Page-Setup-and-Onboarding.md](../Research/Facebook-Page-Setup-and-Onboarding.md), [Research/Trust-Signals.md](../Research/Trust-Signals.md) |
 
 ## At a glance
 | | |
@@ -79,7 +79,8 @@ Independent project; not affiliated with or endorsed by any museum.
 
 ---
 
-### 3.3. Facebook Page (Khi tạo và cài đặt Page đăng Reels theo [D-031](../../../Decisions/D-031_ai-label-and-reels-pilot.md))
+### 3.3. Facebook Page
+*(Áp dụng khi tạo và cài đặt Page đăng Reels theo [D-031](../../../Decisions/D-031_ai-label-and-reels-pilot.md); khảo sát chi tiết tại [Facebook-Page-Setup-and-Onboarding.md](../Research/Facebook-Page-Setup-and-Onboarding.md))*
 - **Mục đích:** Kênh phân phối video ngắn Facebook Reels cho ngách `AMN-8`, đo lường `KPI-1`..`KPI-4` song song với YouTube Shorts và TikTok.
 - **Quy tắc biên tập:** Giữ đúng nhận diện độc lập, không mạo danh bất kỳ bảo tàng nào ([D-033](../../../Decisions/D-033_trust-signals-and-c2pa.md), [D-036](../../../Decisions/D-036_editorial-razor-and-positioning-c.md)).
 

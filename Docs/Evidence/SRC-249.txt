@@ -1,0 +1,19 @@
+Meta Business Help Center - Facebook Page Setup, Professional Dashboard & Content Monetization Policies
+URL: https://www.facebook.com/business/help/
+
+1. Page Setup & Onboarding Tasks:
+- Professional Dashboard provides a checklist of introductory tasks for new creator pages:
+  - Welcome / Introduction Post
+  - First Reel creation
+  - Action button (Watch Now, Message, etc.)
+  - Moderation Assist configuration
+  - Audience invitations
+
+2. Content Monetization Policies & Limited Originality of Content:
+- Creators must publish original content that they created or contributed to the creation of.
+- Content that is merely compiled, republished, or minimally edited without significant commentary, original editing, or narrative voiceover is flagged as "Limited Originality of Content" (LOC).
+- Channels with original narration, scriptwriting, and research on archival/public domain imagery must clearly demonstrate editorial value and transformative presentation.
+
+3. Algorithm Distribution & Audience Cold Start:
+- Early engagement signals determine the initial seed audience cluster.
+- Inviting non-target demographic friends (e.g. personal contacts with no interest in historical documentaries) poisons the initial test cohort, leading to low retention and suppressed organic reach.
