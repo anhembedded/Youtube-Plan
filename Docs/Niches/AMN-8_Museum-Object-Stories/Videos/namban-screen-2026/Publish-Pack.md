@@ -5,7 +5,7 @@
 | Video | `AMN-8`, video 02 — [Arrival of the "Southern Barbarians" (`1960.193`)](S2_facts-and-script.md) |
 | Kịch bản gốc | [`S2_facts-and-script.md`](S2_facts-and-script.md) (bản 0.10, duyệt tại [D-037](../../../../Decisions/D-037_pilot02-script-approved.md)) |
 | Quy chuẩn áp dụng | [`Channel/Platform-Settings.md`](../../Channel/Platform-Settings.md) (`CH-5`), [`Channel/Editorial-and-Trust.md`](../../Channel/Editorial-and-Trust.md) (`CH-9`, `CH-10`) |
-| Trạng thái đăng | **Chưa đăng** — chờ đọc xong số liệu 7 ngày của video 01 trước khi công khai ([D-032](../../../../Decisions/D-032_amn8-second-pilot-timed.md)); có thể tải lên YouTube Studio ở chế độ **Private** để kiểm trước |
+| Trạng thái đăng | **Chưa đăng** — đăng ngay khi owner nghiệm thu bản dựng; nhịp khoảng 3 video một tuần, cùng khung giờ với video 01 ([D-038](../../../../Decisions/D-038_post-without-waiting-three-per-week.md), thay phần chờ của D-032) |
 | Bước tiếp theo | Owner nghiệm thu [`final/amn8-02-namban-screen-v1.mp4`](final/amn8-02-namban-screen-v1.mp4) trên điện thoại; khi đến lịch đăng chỉ cần mở file này để copy-paste |
 
 ## At a glance — File cần lấy để tải lên & Truy vết Góc nhìn Người xem (`AX` & `SRC`)
@@ -32,7 +32,7 @@ Why Japan Called the Portuguese "Southern Barbarians"
 
 ### 1.2. Description (Mô tả — ẩn trong ngăn kéo YouTube nên ghi đầy đủ khối minh bạch `D-033` & nguồn cho người xem muốn kiểm chứng `AX-8`, copy-paste)
 ```text
-Around 1600, a Japanese painter showed the Portuguese arriving in Japan, the "Southern Barbarians". Look at who is watching.
+Around 1600, an unnamed painter in Japan showed the Portuguese arriving in Japan, the "Southern Barbarians". Look at who is watching.
 
 Image: a real photograph (CC0) of Arrival of the "Southern Barbarians", Japan, c. 1600, The Cleveland Museum of Art, 1960.193, https://www.clevelandart.org/art/1960.193
 Script: written by this channel from the sources below. Maps and on-screen text: made by this channel.
@@ -68,7 +68,7 @@ Nanban, Namban, Nanban screen, Namban screen, Nanban byobu, Namban byobu, Southe
 | **Shorts remixing** | **Allow video and audio remixing** |
 | **Comments** | **On** (Moderation: **Basic**) |
 | **Video elements > Subtitles** | Bấm **Add** → **Upload file** → **With timing** → chọn [`clips/VA-09_subtitles.srt`](clips/VA-09_subtitles.srt) (`AX-10`, `SRC-206`) |
-| **Visibility** | Đặt **Private** trước → kiểm trên điện thoại → chỉ chuyển sang **Public** sau khi đã ghi xong số liệu 7 ngày của video 01 ([`D-032`](../../../../Decisions/D-032_amn8-second-pilot-timed.md), `C7`) |
+| **Visibility** | Đặt **Private** trước → kiểm trên điện thoại → chuyển **Public** ngay sau khi kiểm xong ([D-038](../../../../Decisions/D-038_post-without-waiting-three-per-week.md), `C7`) |
 
 ### 1.5. Pinned Comment trên YouTube (Tách 2 đoạn: Đoạn 1 hỏi người xem `AX-9` + Đoạn 2 ghi nguồn `AX-8`, copy-paste)
 ```text
@@ -131,4 +131,4 @@ Sources: Cleveland Museum of Art (1960.193) · Sherman E. Lee (1961) · V&A, "Ja
 ---
 
 ## 4. Sau khi đăng xong
-1. Gửi link bài đăng và báo **số phút thực tế owner đã dùng để đăng** cho trợ lý ghi vào [`Results.md`](Results.md) (`KPI-7`, `D-032`).
+1. Gửi link bài đăng và báo **số phút thực tế owner đã dùng để đăng** cho trợ lý ghi vào [`Results.md`](Results.md) (`KPI-7`, `D-032`, `D-038`).
