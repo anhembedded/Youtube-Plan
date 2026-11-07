@@ -22,10 +22,17 @@ description: The format of a video brief (Docs/Niches/<niche>/Videos/<topic>-<ye
 | Done when | {every PB has a status; the artifact checked; owner approves} |
 
 ## 1. Requirements
-<!-- One row per requirement. "Answers" cites at least one ID (R, A, DS, C, O, AC, KPI, PSY, CR...). "Check" is how a second reader verifies it. Status: Met / Partly / Not yet / Waiting (needs a measurement or the owner). -->
+<!-- Split clearly between (1.1) Channel-wide rules inherited from Channel/ (CH-6..CH-10, AX-1..AX-12) that apply to every video, and (1.2) Object-type & Video-specific rules that apply ONLY to this object/video and must NOT be copied blindly to the next video. "Answers" cites at least one ID (R, A, DS, C, O, AC, KPI, PSY, CR, AX, CH...). Status: Met / Partly / Not yet / Waiting. -->
+
+### 1.1. Channel-wide requirements (inherited from `Channel/Editorial-and-Trust.md`)
 | ID | Requirement | Answers | Check | Status |
 | :--- | :--- | :--- | :--- | :--- |
-| PB-1 | {…} | {R-n, C5 b} | {…} | {Not yet} |
+| PB-1 | {Channel rule, generic wording without this video's proper nouns} | {R-n, C5 b, CH-n} | {…} | {Not yet} |
+
+### 1.2. Object-type & Video-specific requirements (only for this video — do not copy blindly to the next video)
+| ID | Requirement (specific to this object / story / visual type) | Answers | Check | Status |
+| :--- | :--- | :--- | :--- | :--- |
+| PB-n | {Specific editorial term handling, custom graphic, or object-type camera rule for this video} | {R-n, AX-n} | {…} | {Not yet} |
 
 ## 1b. Audience experience
 <!-- One row per audience-experience principle AX-n of the niche (its Research/Discover.md, section "Trải nghiệm người xem"; the guard checks every one is here). Say where in THIS video the viewer gets it (scene, second), the PB that holds it, and how it is read after posting (per-scene retention, KPI). A principle that does not apply says why. -->

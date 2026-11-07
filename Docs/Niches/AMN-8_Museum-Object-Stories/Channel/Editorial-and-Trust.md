@@ -67,6 +67,7 @@
 | **Âm lượng & Nhạc** | Giọng đọc chuẩn hóa khoảng **−14 LUFS** (hai lượt `loudnorm`); **không dùng nhạc nền** trong loạt thử để giữ nguyên biến đo lường | [Video-Workflow §1](../Workflow/Video-Workflow.md) |
 | **Khung hình & Hệ màu** | Video dọc **1080×1920**, H.264, hệ màu **BT.709**, dung lượng dưới **50 MiB** lưu trong repo | [D-028](../../../Decisions/D-028_store-videos-and-assistant-final-edit.md) |
 | **Font chữ & Bố cục** | Font **Be Vietnam Pro** (Bold 90 px cho tiêu đề, 48 px cho phụ đề); tâm điểm chi tiết khung cận đặt ở **`y = 860`**, đáy phụ đề ở **`y = 1460`**; kiểm tự động trên mọi khung hình đảm bảo chữ không đè lên vùng mặt nhân vật/tượng thờ | [D-018](../../../Decisions/D-018_pilot01-script-font-and-q009.md), [D-029](../../../Decisions/D-029_subtitles-lower-focal-point-higher.md), [CS-007](../../../Case-Studies/CS-007_visual-rule-checked-only-by-eye.md) |
+| **Chuyển động máy quay (`AX-12`)** | **(a) Quy tắc chung cả kênh:** Mọi cú zoom/pan đi theo đường thẳng (`R.move()`), không trôi lệch và không zoom lùi ra liên tục gây chóng mặt.<br>**(b) Quy tắc theo loại hiện vật:** Với *tranh đại cảnh / nhiều chi tiết nhỏ* (như bình phong, tranh cuộn), bật `img.orient_from_wide = True` để mọi cận cảnh đều zoom từ toàn cảnh và cắt về toàn cảnh khi chuyển sang chi tiết xa; với *hiện vật đơn thể 3D* (như tượng, gốm, đồng), mở đầu bằng toàn cảnh rồi được chuyển giữa các bộ phận rõ ràng hoặc các góc chụp | `SRC-242`, `SRC-243` (`AX-12`) |
 
 ---
 
