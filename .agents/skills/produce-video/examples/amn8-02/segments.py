@@ -32,7 +32,8 @@ CREDIT_REAL = 'Real museum photograph · The Cleveland Museum of Art'
 
 # camera boxes (print pixels)
 CROWD_A, CROWD_B = (900, 930, 1300), (1700, 930, 1300)
-HATS = (870, 960, 760); PRIESTS_BOX = (2490, 720, 760)
+HATS = (870, 960, 760); HATS_LOW = (870, 1106, 760)   # heads high in the lower half, clear of the subtitles
+PRIESTS_BOX = (2490, 720, 760)
 SHIP_LOW, SHIP_MAST = (900, 2350, 1500), (900, 1900, 1500)
 WIN_A, WIN_B, BALCONY = (1330, 700, 620), (1530, 700, 620), (1800, 260, 800)
 WIN_CLOSE = (1420, 700, 560)
@@ -49,7 +50,7 @@ def sc1(vo, d):
     def f(t):
         if t < 2.6: fr = whole(t)
         else: fr = R.rgba(R.cam(SCREEN, *R.path([(2.6, CROWD_A), (d, CROWD_B)], t)))
-        R.put(fr, R.text("FIND THE 'SOUTHERN BARBARIANS'", 'title', cy=260 if t < 2.6 else R.TITLE_CY), R.fade(t, 0.2, d + 1))
+        R.put(fr, R.text("FIND THE 'SOUTHERN BARBARIANS'", 'title', cy=260 if t < 2.6 else R.TITLE_LOW_CY), R.fade(t, 0.2, d + 1))   # after 2.6 s the pan crosses the procession heads in the upper band
         R.put(fr, R.text(CREDIT_REAL, 'credit'), R.fade(t, 0.0, 3.0)); return fr
     return f
 def sc2(vo, d):
@@ -86,17 +87,17 @@ def sc10(vo, d):
 def sc4(vo, d):
     tb = R.at(vo, d, 'people on balconies')
     def f(t):
-        K = [(0, WIN_A), (tb - 0.3, WIN_B), (tb + 1.0, BALCONY), (d, (1900, 280, 820))]
+        K = [(0, WIN_A), (tb, WIN_B), (tb + 0.001, BALCONY), (d, (1900, 280, 820))]   # cut, not pan: a pan would drag the window faces through the subtitles
         return R.rgba(R.cam(SCREEN, *R.path(K, t)))   # no title: the faces are the picture
     return f
 def sc9(vo, d):
     half = R.H // 2
     def f(t):
         fr = Image.new('RGBA', (R.W, R.H), R.BG + (255,))
-        fr.paste(R.cam(SCREEN, *WIN_CLOSE, w=R.W, h=half), (0, 0)); fr.paste(R.cam(SCREEN, *HATS, w=R.W, h=half, oy=half), (0, half))
+        fr.paste(R.cam(SCREEN, *WIN_CLOSE, w=R.W, h=half), (0, 0)); fr.paste(R.cam(SCREEN, *HATS_LOW, w=R.W, h=half, oy=half), (0, half))
         ImageDraw.Draw(fr).rectangle([0, half - 3, R.W, half + 3], fill=(255, 255, 255, 230))
         R.put(fr, R.text('THE WATCHERS', 'title', cy=110), R.fade(t, 0.3, d + 1))
-        R.put(fr, R.text('THE ARRIVALS', 'title', cy=half + 110), R.fade(t, 0.3, d + 1)); return fr
+        R.put(fr, R.text('THE ARRIVALS', 'title', cy=half + 50), R.fade(t, 0.3, d + 1)); return fr
     return f
 def sc5(vo, d):
     def f(t):
