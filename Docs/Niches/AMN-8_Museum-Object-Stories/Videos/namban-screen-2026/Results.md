@@ -17,7 +17,7 @@ Chỉ ghi số đo thật; ước tính ghi rõ là ước tính. Đăng ngay kh
 | Chọn hiện vật | 2026-11-07 | Không đo | Trả lời một câu hỏi trong chat |
 | Đọc và duyệt kịch bản | 2026-11-07 | 10 | Owner báo tổng số phút đọc và duyệt (SRC-237); số bản owner đọc: 0.3, 0.5, 0.8, 0.10 (bản 0.6 và 0.7 không gửi). Không gồm thời gian owner đọc các báo cáo quy trình và nhận xét bên ngoài |
 | Tạo giọng (ElevenLabs) | 2026-11-07 | 1 | Số lần tạo: 1 (không tạo lại); owner báo (SRC-239). File `clips/VA-03_voice.mp3`: 117,3 giây, 44,1 kHz mono, có chữ ký C2PA của ElevenLabs (đo) |
-| Xem bản dựng, góp ý | 2026-11-07 | Chưa báo | Vòng 1 (bản v1): owner góp ý nhảy ảnh làm người xem không biết đang ở đâu trong bức tranh; cần zoom từ toàn cảnh vào (SRC-242). Bản v2 dựng lại chuyển động máy, lời và chữ giữ nguyên. Vòng 2 (bản v2): zoom ra vào nhiều gây chóng mặt, quỹ đạo zoom lệch, không liên tục (SRC-243); bản v3 zoom quanh một điểm cố định, bỏ zoom lùi ra. Số vòng sửa: 2 (tới nay) |
+| Xem bản dựng, góp ý | 2026-11-07 | Chưa báo | Vòng 1 (bản v1): owner góp ý nhảy ảnh làm người xem không biết đang ở đâu trong bức tranh; cần zoom từ toàn cảnh vào (SRC-242). Bản v2 dựng lại chuyển động máy, lời và chữ giữ nguyên. Vòng 2 (bản v2): zoom ra vào nhiều gây chóng mặt, quỹ đạo zoom lệch, không liên tục (SRC-243); bản v3 zoom quanh một điểm cố định, bỏ zoom lùi ra. Vòng 3 (bản v3): owner hỏi vì sao đoạn 1639 trống (SRC-244): nền mờ 6,2 giây không cho thấy điều lời kể nói; v4 dựng lại SC-6 và SC-7. Số vòng sửa: 3 (tới nay) |
 | Đăng ba nền tảng | | | |
 | **Tổng** | | | |
 

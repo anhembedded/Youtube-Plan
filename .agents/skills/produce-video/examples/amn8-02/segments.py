@@ -14,7 +14,7 @@ a cut; to go to a distant detail, cut back to the whole pair and zoom in again (
 R.move() scales about a fixed point, so the picture travels in straight lines. `check` fails on a cut to a close-up.
 """
 import os, sys
-from PIL import Image, ImageDraw, ImageFont, ImageFilter
+from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageEnhance
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..', '..', 'scripts'))
 import render_lib as R
 
@@ -40,7 +40,6 @@ PRIESTS_BOX = (2490, 720, 760)
 SHIP_LOW, SHIP_MAST = (900, 2350, 1500), (900, 1900, 1500)
 WIN_A, WIN_B, BALCONY = (1330, 700, 620), (1490, 700, 620), (1800, 260, 800)
 WIN_CLOSE = (1420, 700, 560)
-SHIPS_PAN_A, SHIPS_PAN_B = (700, 2300, 1700), (1500, 2300, 1700)
 LEFT_ORIG = (1000, 900, 1500)
 
 WIDE = R.wide(SCREEN)                  # both screens, fitted to the frame width
@@ -113,19 +112,20 @@ def sc5(vo, d):
     return f
 def sc6(vo, d):
     t41 = R.at(vo, d, 'From 1641'); c = R.Clip(os.path.join(VID, 'clips', 'VA-04_map-dejima.mp4'))
-    bg = R.cam(SCREEN, *WIDE).filter(ImageFilter.GaussianBlur(10)); bg = Image.blend(bg, Image.new('RGB', (R.W, R.H), R.BG), 0.5).convert('RGBA')   # the whole pair of SC-5, out of focus
+    tb = R.at(vo, d, 'were barred'); K = [(0, WIDE), (0.3, WIDE), (2.6, SHIP_LOW)]   # in to the Portuguese ship of SC-3: the visitors who are shut out
     def f(t):
         if t < t41:
-            R.protect(SCREEN, *WIDE); fr = bg.copy(); R.put(fr, R.text('FROM 1639: PORTUGUESE BARRED', 'title'), R.fade(t, 0.3, t41))
+            fr = R.move(SCREEN, K, t); g = R.ease((t - tb) / 1.2)   # the colour drains as the ban is read (owner v3: a blurred backdrop left the frame empty for 6 s)
+            if g > 0: fr = ImageEnhance.Brightness(ImageEnhance.Color(fr).enhance(1 - 0.85 * g)).enhance(1 - 0.3 * g)
+            fr = R.rgba(fr); R.put(fr, R.text('FROM 1639: PORTUGUESE BARRED', 'title'), R.fade(t, 1.6, t41))   # after the faces have left the title band; the year is read at 2.1 s
         else:
             fr = R.rgba(c.next()); R.put(fr, R.text('FROM 1641: THE ONLY EUROPEAN TRADERS, THE DUTCH, AT DEJIMA', 'title'), R.fade(t, t41 + 0.2, d + 1))
         return fr
     return f
 def sc7(vo, d):
-    K = [(0, WIDE), (1.0, WIDE), (3.4, SHIPS_PAN_A), (d, SHIPS_PAN_B)]   # after the map: the whole pair, then in to the ships and along them
-    def f(t):
-        fr = go(K, t)
-        R.put(fr, R.text('NAGASAKI COLLECTOR → … → TOKYO → CLEVELAND, 1960', 'title', cy=R.TITLE_LOW_CY), R.fade(t, 0.3, d + 1)); return fr   # low: the zoom carries the window faces up through the upper band
+    def f(t):   # 'these screens': the pair as one object, after the map; no third zoom to a ship (SC-3, SC-6)
+        fr = whole(t)
+        R.put(fr, R.text('NAGASAKI COLLECTOR → … → TOKYO → CLEVELAND, 1960', 'title', cy=230), R.fade(t, 0.3, d + 1)); return fr   # above the pair
     return f
 def sc8(vo, d):
     t_copy = R.at(vo, d, 'In 2025'); half = R.W // 2

@@ -469,6 +469,7 @@ Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. R
 | SRC-241 | Owner trong chat: *"kiểm tra 1 ngách mà phải chờ cả tháng sao? rùi cái thực toán tần xuất up video của 2 nền tảng. mình k tính toán tới sao"*; rồi *"ok"*, trả lời phương án A của D-038 | The owner | 2026-11-07 |
 | SRC-242 | Owner trong chat, sau khi xem bản v1 video 02: *"giây 2 thì nên zoom gần vào và soi chứ đừng cắt ảnh như thế. Vấn đề chung là khi nhảy ảnh, người xem ko biết mình xem phần nào của bức trang tọa độ ở đâu, khó hình dung, gây khó chịu … khi show cận thì đừng nhảy đột ngột, mà hãy zoom từ toàn cảnh vào"* | The owner | 2026-11-07 |
 | SRC-243 | Owner trong chat, sau khi xem bản v2 video 02: *"ko cần zoom out đâu, zoom nhiều quá chống mặt, nếu cần toàn cảnh thì có thể cắt cảnh, với lúc bạn zoon nó ko mượn, quỷ đạo nó bị lệch, chứ không liên tục, tôi ko nói tốc độ nha"* | The owner | 2026-11-07 |
+| SRC-244 | Owner trong chat, kèm ảnh chụp SC-6 bản v3 (thẻ "FROM 1639: PORTUGUESE BARRED" trên nền mờ): *"sao chổ này trống thế, có quên thông tin gì k nhỉ"*; rồi *"hiệu hứng thêm ko ta? thêm soud efect kom, tui muốn thử thêm, vì thấy đơn điệu"* | The owner | 2026-11-07 |
 | SRC-74 | Podcastor, "How to Start a True Crime YouTube Channel" — https://podcastor.ai/blog/how-to-start-a-true-crime-youtube-channel | Hướng dẫn của công ty bán công cụ (Assumption) | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-74.txt); nguồn an toàn hơn và cảnh báo AP, Reuters |
 
 ## 8. Case studies (Hồ sơ tình huống thực chiến)
