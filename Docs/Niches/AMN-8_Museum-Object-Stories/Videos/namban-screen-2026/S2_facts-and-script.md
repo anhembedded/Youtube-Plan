@@ -128,7 +128,7 @@ Narration: AI voice
 - Khung phóng ở SC-2 và SC-4 không tách riêng hay cắt người da màu trong đoàn tùy tùng thành "đạo cụ"; họ chỉ xuất hiện trong khung rộng như mọi người khác (PB-8).
 
 ## 6. Âm thanh
-Giọng đọc chuẩn hóa khoảng −14 LUFS, không dùng nhạc nền (như video 01); bổ sung tiếng động nhẹ tự tạo bằng công cụ dựng của kênh (`whoosh` khi zoom, `chime` khi rọi sáng chi tiết, `sea` ở cảnh tàu theo [D-039](../../../../Decisions/D-039_sound-effects-synthesised.md), ghi nhận khác biệt ở [Results §2a](Results.md)).
+Giọng đọc chuẩn hóa khoảng −14 LUFS, không dùng nhạc nền (như video 01); bổ sung tiếng động nhẹ từ thư viện dùng chung của kênh ([`../../Channel/SFX/README.md`](../../Channel/SFX/README.md), `CH-11`, [D-039](../../../../Decisions/D-039_sound-effects-synthesised.md)): `SFX-01` (`whoosh`, −17 dB khi zoom), `SFX-02` (`chime`, −15 dB khi rọi sáng chi tiết), `SFX-03` (`sea`, −27 dB tiếng sóng biển ở cảnh tàu `SC-3`, `SC-6`; ghi nhận khác biệt ở [Results §2a](Results.md)).
 
 ## 7. Sổ tài nguyên và quyền
 | ID | Tài nguyên, file | Nguồn | Giấy phép | Kiểm |

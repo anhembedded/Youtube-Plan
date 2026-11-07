@@ -33,7 +33,7 @@ def rgba(im): return im.convert('RGBA')
 # Protected regions (D-029 follow-up): faces of sacred figures and other areas no text may cover.
 # A video file sets img.protect = [(x0, y0, x1, y1), ...] in the source pixels the camera boxes use;
 # cam() maps them into the current frame and put() records any layer that overlaps one.
-_PROT, VIOLATIONS, _CTX = [], [], {}
+_PROT, VIOLATIONS, _CTX, _CHECK = [], [], {}, [False]
 def _frame_start(sc, t): _PROT.clear(); _CTX.update(sc=sc, t=t)
 
 def rect_of(img, cx, cy, ch, w=W, h=H):
@@ -81,7 +81,7 @@ def orient(sc, t):
 def spot(fr, box, a, dim=0.6, pad=24, soft=36):
     """Spotlight: darken the frame outside a box of the picture (source pixels, like the camera boxes) while the
     voice names that detail; `a` (0..1) fades it in and out. The box follows the camera of the current frame."""
-    if a <= 0 or 'rect' not in _CTX: return fr
+    if _CHECK[0] or a <= 0 or 'rect' not in _CTX: return fr
     k, left, top, cw = _CTX['rect']; s = W / cw
     r = [(box[0] * k - left) * s - pad, (box[1] * k - top) * s - pad, (box[2] * k - left) * s + pad, (box[3] * k - top) * s + pad]
     m = Image.new('L', (W, H), 0); ImageDraw.Draw(m).rounded_rectangle(r, radius=soft, fill=255)
@@ -89,25 +89,54 @@ def spot(fr, box, a, dim=0.6, pad=24, soft=36):
     shade = Image.new('RGBA', (W, H), (0, 0, 0, 0)); shade.putalpha(ImageChops.invert(m).point(lambda v: int(v * dim * a)))
     fr.alpha_composite(shade); return fr
 
-# Sound effects (owner, video 02 v4: "đơn điệu"; option 1 = synthesised here, no third-party audio, SRC-247).
-# A segment factory calls sound(kind, t, ...) with scene seconds; run() collects them in play order for the final mix.
+# Sound effects (CH-11, Channel/SFX/README.md, D-039):
+# Shared ElevenLabs SFX library stored in Docs/Niches/AMN-8_Museum-Object-Stories/Channel/SFX/ (SFX-01..SFX-05).
+# If an SFX file is present in SFX_DIR, mix_sfx() loads it; otherwise it falls back to _synth().
 # Levels are dB relative to the loudness of the voice, so effects stay under the narration whatever the voice level.
 SFX, _OFFSET = [], [0.0]
-SFX_DB = {'whoosh': -19, 'chime': -20, 'sea': -27, 'tick': -22}
+SFX_DIR = os.environ.get('SFX_DIR', os.path.join('Docs', 'Niches', 'AMN-8_Museum-Object-Stories', 'Channel', 'SFX'))
+SFX_FILES = {
+    'whoosh': 'SFX-01_whoosh-soft',
+    'chime':  'SFX-02_chime-spotlight',
+    'sea':    'SFX-03_sea-waves',
+    'tick':   'SFX-04_tick-card',
+    'card':   'SFX-05_card-close',
+}
+SFX_DB = {'whoosh': -19, 'chime': -20, 'sea': -27, 'tick': -22, 'card': -16}
 def sound(kind, t, dur=None, db=0.0):
-    """Schedule a synthesised effect: 'whoosh' (a camera zoom), 'chime' (a spotlight; put it in the pause before the
-    phrase, not on its first syllable), 'tick' (a card or layout change), 'sea' (a bed of waves for dur s)."""
+    """Schedule a channel sound effect from Channel/SFX/ (CH-11): 'whoosh' (a camera zoom), 'chime' (a spotlight; put it
+    in the pause before the phrase), 'tick' (a card or layout change), 'sea' (a bed of waves for dur s), or 'card'."""
     SFX.append((kind, _OFFSET[0] + t, dur, db))
+
+_SFX_WAV_CACHE = {}
+def _load_sfx_file(kind, dur, sr):
+    import numpy as np
+    stem = SFX_FILES.get(kind)
+    if not stem or not os.path.isdir(SFX_DIR): return None
+    path = next((os.path.join(SFX_DIR, stem + ext) for ext in ('.mp3', '.wav', '.m4a', '.ogg') if os.path.isfile(os.path.join(SFX_DIR, stem + ext))), None)
+    if not path: return None
+    if path not in _SFX_WAV_CACHE:
+        r = subprocess.run(['ffmpeg', '-loglevel', 'error', '-i', path, '-ac', '1', '-ar', str(sr), '-f', 's16le', '-'], capture_output=True, check=True)
+        _SFX_WAV_CACHE[path] = np.frombuffer(r.stdout, np.int16).astype(float) / 32768.0
+    y = _SFX_WAV_CACHE[path].copy()
+    if dur:
+        n = int(sr * dur)
+        if len(y) < n and kind == 'sea': y = np.tile(y, n // len(y) + 1)[:n]
+        else: y = y[:n]
+        fade_s = min(0.8 if kind == 'sea' else 0.15, dur / 3)
+        t = np.arange(len(y)) / sr
+        y *= np.minimum(1.0, np.minimum(t, (len(y) / sr) - t) / max(fade_s, 0.01))
+    return y
 
 def _synth(kind, dur, sr, rng):
     import numpy as np
-    if kind == 'whoosh':
+    if kind in ('whoosh', 'paper'):
         n = int(sr * (dur or 1.6)); x = rng.standard_normal(n); u = np.linspace(0, 1, n)
         fc = 250 + 2200 * np.sin(np.pi * u) ** 2                      # cutoff sweeps up and back down
         a = 1 - np.exp(-2 * np.pi * fc / sr); y = np.empty(n); z = 0.0
         for i in range(n): z += a[i] * (x[i] - z); y[i] = z
         return y * np.sin(np.pi * u) ** 2
-    if kind == 'chime':
+    if kind in ('chime', 'card'):
         n = int(sr * (dur or 2.2)); t = np.arange(n) / sr
         y = sum(g * np.sin(2 * np.pi * 523.25 * m * t) * np.exp(-t / (0.9 / m)) for m, g in ((1, 1.0), (2.0, 0.3), (3.01, 0.12)))
         return y * np.minimum(1, t / 0.012)
@@ -125,11 +154,17 @@ def mix_sfx(voice_wav, out_wav, sr=48000):
     """voice + scheduled effects -> out_wav (mono). Returns the number of effects mixed."""
     import numpy as np, wave
     with wave.open(voice_wav) as f: v = np.frombuffer(f.readframes(f.getnframes()), np.int16).astype(float) / 32768
-    n = max([len(v)] + [int((t0 + (d or 2.2) + 0.1) * sr) for k, t0, d, _ in SFX]); out = np.zeros(n); out[:len(v)] = v
+    n = max([len(v)] + [int((t0 + (d or 2.5) + 0.1) * sr) for k, t0, d, _ in SFX]); out = np.zeros(n); out[:len(v)] = v
     voiced = v[np.abs(v) > 0.02]; ref = np.sqrt(np.mean(voiced ** 2)) if len(voiced) else 0.1   # RMS of the speech, not the pauses
-    rng = np.random.default_rng(7)
+    rng = np.random.default_rng(7); warned = set()
     for k, t0, d, db in SFX:
-        y = _synth(k, d, sr, rng); y = y / (np.sqrt(np.mean(y ** 2)) + 1e-9) * ref * 10 ** ((SFX_DB[k] + db) / 20)
+        y = _load_sfx_file(k, d, sr)
+        if y is None:
+            if k not in warned:
+                print(f'[SFX] Missing {SFX_FILES.get(k, k)}.mp3 in {SFX_DIR}; using fallback synth (see Channel/SFX/README.md)', flush=True)
+                warned.add(k)
+            y = _synth(k, d, sr, rng)
+        y = y / (np.sqrt(np.mean(y ** 2)) + 1e-9) * ref * 10 ** ((SFX_DB[k] + db) / 20)
         i = int(t0 * sr); out[i:i + len(y)] += y[:n - i]
     out = np.clip(out, -0.99, 0.99)
     with wave.open(out_wav, 'w') as f: f.setnchannels(1); f.setsampwidth(2); f.setframerate(sr); f.writeframes((out * 32767).astype(np.int16).tobytes())
@@ -141,11 +176,14 @@ def mark(box, what='drawn shape'):
         if box[0] < r[2] and box[2] > r[0] and box[1] < r[3] and box[3] > r[1]:
             VIOLATIONS.append((_CTX.get('sc'), round(_CTX.get('t', 0), 2), tuple(int(v) for v in box), tuple(int(v) for v in r))); return
 
-_PAD = {}
+_PAD, _SHOW_CACHE = {}, {}
 def _show(img, left, top, cw, w, h):
     """Scale the crop to w x h at sub-pixel precision. A crop reaching past the image is taken from a copy
     of the image on a margin of background colour (made once), so a zoom out of the wide view does not shake."""
-    k = 1
+    if _CHECK[0]: return Image.new('RGB', (w, h), BG)
+    ck = (id(img), round(left, 3), round(top, 3), round(cw, 3), w, h)
+    if ck in _SHOW_CACHE and _SHOW_CACHE[ck][0] is img: return _SHOW_CACHE[ck][1].copy()
+    orig_img = img; k = 1
     while k < 8 and cw / w >= 3 * k: k *= 2            # a wide view samples a pre-reduced copy (still at least 1.5 source pixels per output pixel)
     if k > 1:
         key = (id(img), k)
@@ -158,8 +196,11 @@ def _show(img, left, top, cw, w, h):
         if not pad or pad[0] < px or pad[1] < py:
             mx, my = int(px // 256 + 1) * 256, int(py // 256 + 1) * 256
             big = Image.new('RGB', (IW + 2 * mx, IH + 2 * my), BG); big.paste(img, (mx, my)); pad = _PAD[key] = (mx, my, big)
-        img, left, top = pad[2], left + pad[0], top + pad[1]
-    return img.resize((w, h), Image.LANCZOS, box=(left, top, left + cw, top + chh))
+        img_src, left, top = pad[2], left + pad[0], top + pad[1]
+    else: img_src = img
+    res = img_src.resize((w, h), Image.LANCZOS, box=(left, top, left + cw, top + chh))
+    if len(_SHOW_CACHE) >= 8: _SHOW_CACHE.clear()
+    _SHOW_CACHE[ck] = (orig_img, res); return res.copy()
 
 def cam(img, cx, cy, ch, w=W, h=H, ox=0, oy=0):
     """Crop a box of height ch around the focal point (cx, cy) in source pixels, scaled to w x h.
@@ -277,6 +318,7 @@ def put(fr, layer, a):
         for r in _PROT:
             if b[0] < r[2] and b[2] > r[0] and b[1] < r[3] and b[3] > r[1]:
                 VIOLATIONS.append((_CTX.get('sc'), round(_CTX.get('t', 0), 2), b, tuple(int(v) for v in r))); break
+    if _CHECK[0]: return
     if a < 1:
         layer = layer.copy(); layer.putalpha(layer.getchannel('A').point(lambda v: int(v * a)))
     fr.alpha_composite(layer)
@@ -369,8 +411,11 @@ def subs(vo, dur):
 class Clip:
     """Read an existing clip frame by frame (e.g. a map clip under clips/)."""
     def __init__(self, path):
-        self.p = subprocess.Popen(['ffmpeg', '-loglevel', 'quiet', '-i', path, '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], stdout=subprocess.PIPE, stderr=subprocess.DEVNULL); self.last = None
+        self.path = path; self.p = None; self.last = None
     def next(self):
+        if _CHECK[0]: return Image.new('RGB', (W, H), BG)
+        if self.p is None:
+            self.p = subprocess.Popen(['ffmpeg', '-loglevel', 'quiet', '-i', self.path, '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], stdout=subprocess.PIPE, stderr=subprocess.DEVNULL)
         b = self.p.stdout.read(W * H * 3)
         if len(b) == W * H * 3: self.last = Image.frombytes('RGB', (W, H), b)
         if self.last is None: sys.exit('clip gave no frame (missing file or not 1080x1920)')
@@ -380,10 +425,11 @@ QUALITY = {'sample': ('23', '1700k'), 'final': ('18', '3200k')}   # (crf, maxrat
 def nframes(dur): return int(round(dur * FPS))
 def encode(out_path, dur, fn, quality='sample'):
     crf, maxrate = QUALITY[quality]
+    thr = ['-threads', '2'] if os.environ.get('_RENDER_WORKER') else []
     p = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
         '-vf', 'scale=out_color_matrix=bt709:out_range=tv,format=yuv420p', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-color_range', 'tv',
         '-c:v', 'libx264', '-profile:v', 'high', '-level', '4.1', '-g', '60', '-sc_threshold', '0', '-crf', crf, '-maxrate', maxrate, '-bufsize', str(int(maxrate[:-1]) * 2) + 'k',
-        '-preset', 'slow', '-movflags', '+faststart', out_path], stdin=subprocess.PIPE)
+        '-preset', 'slow'] + thr + ['-movflags', '+faststart', out_path], stdin=subprocess.PIPE)
     for i in range(nframes(dur)): p.stdin.write(fn(i / FPS).convert('RGB').tobytes())
     p.stdin.close(); p.wait()
     size = os.path.getsize(out_path)
@@ -437,12 +483,30 @@ def run(video_dir, segments, out_dir, argv):
                 else: runs.append([sc, t, t])
             for sc, t0, t1 in runs: print(f'CUT TO A CLOSE-UP (the viewer loses where it is): SC-{sc} at {t0:.2f}-{t1:.2f} s; zoom in from wide() with move(), or cut to wide() first'); ok = False
         return ok
-    if argv and argv[0] == 'check':   # every frame, no encoding: fails on text over a protected region or a cut to a close-up
-        pick = [int(a) for a in argv[1:]]
-        for sc in [s_ for s_ in order if s_ in pick] or order:
+    jobs = int(opt.get('jobs', os.cpu_count() or 1))
+    def _check_seq(scenes):
+        _CHECK[0] = True; VIOLATIONS.clear(); ORIENT.clear(); _PREV[0] = None
+        for sc in scenes:
             f = frame_fn(sc)
             for i in range(nframes(segments[sc][0])): f(i / FPS)
-        ok = report(not pick); print('check: ' + ('OK, no text on a protected region' + ('' if pick else ', no cut to a close-up') if ok else 'FAILED')); sys.exit(0 if ok else 1)
+        _CHECK[0] = False
+        return report(len(scenes) == len(order))
+    def _parallel(scenes, q_env):
+        import concurrent.futures
+        env = dict(os.environ, _RENDER_WORKER='1', _RENDER_QUALITY=q_env)
+        base = [sys.executable, sys.argv[0], out_dir] + [f'{k}={opt[k]}' for k in ('srt', 'tail') if k in opt]
+        def _one(sc):
+            r = subprocess.run(base + [str(sc)], env=env, capture_output=True, text=True)
+            out_txt = '\n'.join(l for l in (r.stdout + '\n' + r.stderr).splitlines() if l and not l.startswith('scene seconds from SRT:'))
+            if out_txt: print(out_txt, flush=True)
+            return r.returncode == 0
+        with concurrent.futures.ThreadPoolExecutor(max_workers=min(len(scenes), jobs)) as ex:
+            futs = [ex.submit(_one, sc) for sc in scenes]
+            return all(f.result() for f in concurrent.futures.as_completed(futs))
+    if argv and argv[0] == 'check':   # every frame, no encoding: fails on text over a protected region or a cut to a close-up
+        pick = [int(a) for a in argv[1:]]; scenes = [s_ for s_ in order if s_ in pick] or order
+        ok = _check_seq(scenes)
+        print('check: ' + ('OK, no text on a protected region' + ('' if pick else ', no cut to a close-up') if ok else 'FAILED')); sys.exit(0 if ok else 1)
     if argv and argv[0] == 'stills':
         for sc in map(int, argv[1:]):
             dur = segments[sc][0]; f = frame_fn(sc); ts = [round((dur * k / 5 + 0.2) * FPS) for k in range(5)]
@@ -455,9 +519,14 @@ def run(video_dir, segments, out_dir, argv):
             c.save(os.path.join(out_dir, f'still-sc{sc}.jpg')); print('still', sc)
         return
     full = 'full' in argv or 'final' in opt; pick = [int(a) for a in argv if a.isdigit()]; todo = [s_ for s_ in order if s_ in pick] or order
-    for sc in todo:
-        encode(os.path.join(out_dir, segments[sc][2]), segments[sc][0], frame_fn(sc), 'final' if 'final' in opt else 'sample'); print('done', segments[sc][2], flush=True)
-    if not report(not pick): sys.exit('fix the camera box or the text position (see above)')
+    qual = os.environ.get('_RENDER_QUALITY') or ('final' if 'final' in opt else 'sample')
+    if len(todo) > 1 and jobs > 1 and not os.environ.get('_RENDER_WORKER'):
+        if not _check_seq(todo): sys.exit('fix the camera box or the text position (see above)')
+        if not _parallel(todo, qual): sys.exit('parallel segment encode failed')
+    else:
+        for sc in todo:
+            encode(os.path.join(out_dir, segments[sc][2]), segments[sc][0], frame_fn(sc), qual); print('done', segments[sc][2], flush=True)
+        if not os.environ.get('_RENDER_WORKER') and not report(not pick): sys.exit('fix the camera box or the text position (see above)')
     if full:
         lst = os.path.join(out_dir, 'list.txt')
         open(lst, 'w').write(''.join(f"file '{segments[s][2]}'\n" for s in vo if s in segments))   # play order, not SC number

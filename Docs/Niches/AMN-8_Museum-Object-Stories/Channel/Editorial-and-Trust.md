@@ -66,7 +66,7 @@
 | :--- | :--- | :--- |
 | **Văn phong (Tone)** | **Kể chuyện trò chuyện ấm áp (*Warm Conversational*):** Xưng hô *"you"*, câu ngắn, mở bằng khoảng trống tò mò (đổi kiểu câu mở giữa các video để tránh lặp khuôn `PB-21`), chỉ đùa nhẹ về bản thân hiện vật, không đùa về văn hóa/tôn giáo | [Research/Tone-Discover](../Research/Tone-Discover.md) (`SRC-230`); [D-034](../../../Decisions/D-034_channel-tone-warm-conversational.md) |
 | **Giọng đọc AI** | **Nichalia Schwartz**, model **Eleven v4** (gói ElevenLabs Starter); từ riêng ghi phiên âm **IPA** giữa hai dấu `/…/`; danh sách thẻ giọng cho phép: `short pause, thoughtfully, somber, quietly, pause, softly, slowly` | [D-006](../../../Decisions/D-006_use-elevenlabs-starter-for-pilot.md), [D-025](../../../Decisions/D-025_amn8-pilot-voice-nichalia-schwartz.md) (`SRC-153`) |
-| **Âm lượng & Nhạc** | Giọng đọc chuẩn hóa khoảng **−14 LUFS** (hai lượt `loudnorm`); **không dùng nhạc nền** trong loạt thử để giữ nguyên biến đo lường | [Video-Workflow §1](../Workflow/Video-Workflow.md) |
+| **Âm lượng, Tiếng động & Nhạc** | Giọng đọc chuẩn hóa khoảng **−14 LUFS** (hai lượt `loudnorm`); tiếng động dùng chung từ thư viện [`Channel/SFX/README.md`](SFX/README.md) (`CH-11`: `SFX-01`..`SFX-05`, đặt ở mức `-15 dB` đến `-27 dB` dưới giọng đọc); **không dùng nhạc nền** trong loạt thử để giữ nguyên biến đo lường | [Video-Workflow §1](../Workflow/Video-Workflow.md); [D-039](../../../Decisions/D-039_sound-effects-synthesised.md) |
 | **Khung hình & Hệ màu** | Video dọc **1080×1920**, H.264, hệ màu **BT.709**, dung lượng dưới **50 MiB** lưu trong repo | [D-028](../../../Decisions/D-028_store-videos-and-assistant-final-edit.md) |
 | **Font chữ & Bố cục** | Font **Be Vietnam Pro** (Bold 90 px cho tiêu đề, 48 px cho phụ đề); tâm điểm chi tiết khung cận đặt ở **`y = 860`**, đáy phụ đề ở **`y = 1460`**; kiểm tự động trên mọi khung hình đảm bảo chữ không đè lên vùng mặt nhân vật/tượng thờ | [D-018](../../../Decisions/D-018_pilot01-script-font-and-q009.md), [D-029](../../../Decisions/D-029_subtitles-lower-focal-point-higher.md), [CS-007](../../../Case-Studies/CS-007_visual-rule-checked-only-by-eye.md) |
 | **Chuyển động máy quay (`AX-12`)** | **(a) Quy tắc chung cả kênh:** Mọi cú zoom/pan đi theo đường thẳng (`R.move()`), không trôi lệch và không zoom lùi ra liên tục gây chóng mặt.<br>**(b) Quy tắc theo loại hiện vật:** Với *tranh đại cảnh / nhiều chi tiết nhỏ* (như bình phong, tranh cuộn), bật `img.orient_from_wide = True` để mọi cận cảnh đều zoom từ toàn cảnh và cắt về toàn cảnh khi chuyển sang chi tiết xa; với *hiện vật đơn thể 3D* (như tượng, gốm, đồng), mở đầu bằng toàn cảnh rồi được chuyển giữa các bộ phận rõ ràng hoặc các góc chụp | `SRC-242`, `SRC-243` (`AX-12`) |
@@ -88,3 +88,15 @@
 ## 5. `CH-10` — Bảng 12 Nguyên tắc Trải nghiệm Người xem (`AX-1` đến `AX-12`)
 - **Nguồn nghiên cứu & Quyết định:** [Research/Discover.md §4.7a](../Research/Discover.md#47a-trải-nghiệm-người-xem-ax-thêm-2026-11-07); phê duyệt tại [D-035](../../../Decisions/D-035_audience-lens-and-review-process.md) và cập nhật Lưỡi dao biên tập tại [D-036](../../../Decisions/D-036_editorial-razor-and-positioning-c.md).
 - Bản đầy đủ có cột truy vết từng mã nằm tại [`Channel/README.md §2`](README.md#2-chỉ-mục-các-nguyên-tắc-trải-nghiệm-người-xem-rút-từ-research-ax-1-đến-ax-12) và [`Research/Discover.md §4.7a`](../Research/Discover.md#47a-trải-nghiệm-người-xem-ax-thêm-2026-11-07). Mọi `Pilot-Brief.md` của ngách bắt buộc có mục `§1b. Trải nghiệm người xem` đối chiếu đủ 12 mã từ `AX-1` đến `AX-12`.
+
+---
+
+## 6. `CH-11` — Thư viện Tiếng động Dùng chung của Kênh (`SFX-01` đến `SFX-05`)
+- **Chỉ mục & Prompt chính thức:** [`Channel/SFX/README.md`](SFX/README.md); quyết định tại [D-039](../../../Decisions/D-039_sound-effects-synthesised.md).
+- Kênh duy trì một bộ file tiếng động dùng chung lưu tại `Docs/Niches/AMN-8_Museum-Object-Stories/Channel/SFX/` (do owner tạo 1 lần trên giao diện web **ElevenLabs Sound Effects** và dùng lại cho mọi video để không tốn thêm credit hay thời gian ở các video sau):
+  - **`SFX-01`** (`'whoosh'`, `-17 dB`): Tiếng chuyển máy phóng cận êm (`SFX-01_whoosh-soft.mp3`).
+  - **`SFX-02`** (`'chime'`, `-15 dB`): Nốt chuông/marimba ấm khi rọi sáng chi tiết phát hiện (`SFX-02_chime-spotlight.mp3`).
+  - **`SFX-03`** (`'sea'`, `-27 dB`): Tiếng sóng biển nhẹ dưới cảnh tàu thuyền (`SFX-03_sea-waves.mp3`).
+  - **`SFX-04`** (`'paper'`, `-18 dB`): Tiếng lật giấy/bản đồ tư liệu (`SFX-04_paper-page.mp3`).
+  - **`SFX-05`** (`'card'`, `-16 dB`): Âm trầm ấm mở thẻ thông tin hiện vật cuối video (`SFX-05_card-close.mp3`).
+- Công cụ dựng (`render_lib.py`) tự động đọc file từ `Channel/SFX/` theo khóa `R.sound(kind, t, dur, db)` và chỉ dùng âm tổng hợp toán học (`_synth`) làm phương án dự phòng khi file chưa được tải về.

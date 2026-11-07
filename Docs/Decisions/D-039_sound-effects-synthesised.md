@@ -21,7 +21,9 @@ Video 02 chỉ có giọng đọc trên hình. Đề xuất ban đầu (SRC-246)
 | 4. Thư viện YouTube cho cả ba nền tảng | Nhanh | Trang chính thức không cho phép rõ ràng ngoài YouTube |
 
 ## 3. Decision
-🟢 Phương án 1. Mức tiếng động đặt theo độ lớn của giọng đọc: tiếng gió thấp hơn khoảng 17 dB, nốt chuông khoảng 15 dB, tiếng sóng khoảng 27 dB; giọng đọc luôn rõ. Nhạc nền xem lại sau khi đọc số liệu (ví dụ phương án 3, sau khi kiểm điều khoản).
+🟢 Phương án 1 kết hợp Phương án 3 dùng chung (cập nhật 2026-11-07):
+- **Cập nhật sau khi nghe bản dựng thử:** Âm thanh tổng hợp bằng hàm toán học (`_synth`) nghe quá điện tử, nên owner quyết định tạo **một bộ tiếng động chuẩn dùng chung cho cả kênh** trên giao diện web **ElevenLabs Sound Effects**, lưu tại thư mục chính thức [`Docs/Niches/AMN-8_Museum-Object-Stories/Channel/SFX/`](../Niches/AMN-8_Museum-Object-Stories/Channel/SFX/README.md) (`CH-11`, mã `SFX-01` đến `SFX-05`). Tạo 1 lần duy nhất để dùng lại cho mọi video mà không tốn thêm credit hay phút của owner ở các video sau.
+- Công cụ dựng (`render_lib.py`) ưu tiên đọc file âm thanh thật từ `Channel/SFX/` (và giữ hàm `_synth` làm dự phòng tự động khi file chưa tải về). Mức tiếng động đặt theo độ lớn của giọng đọc: tiếng gió (`SFX-01`) thấp hơn khoảng 17 dB, nốt chuông (`SFX-02`) khoảng 15 dB, tiếng sóng (`SFX-03`) khoảng 27 dB; giọng đọc luôn rõ. Chưa dùng nhạc nền trong loạt thử.
 
 ## 4. Consequences
 - Video 02 khác video 01 thêm ở âm thanh và rọi sáng; ghi ở Results §2a của video 02, số liệu hai video không so được cho riêng một thay đổi.
