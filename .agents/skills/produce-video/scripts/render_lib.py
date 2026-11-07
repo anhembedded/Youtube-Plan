@@ -49,8 +49,8 @@ def rect_of(img, cx, cy, ch, w=W, h=H):
 def _register(img, left, top, cw, w=W, h=H, ox=0, oy=0):
     k = getattr(img, 'box_scale', 1.0); s = w / cw
     if (w, h, ox, oy) == (W, H, 0, 0):
-        _CTX['view'] = (left / img.size[0], top / img.size[0], cw / img.size[0])   # full-frame view, for orient()
-        _CTX['rect'] = (k, left, top, cw)                                              # for spot()
+        _CTX['rect'] = (k, left, top, cw)                                              # for spot(), every picture
+        if getattr(img, 'orient_from_wide', False): _CTX['view'] = (left / img.size[0], top / img.size[0], cw / img.size[0])   # for orient() on wide/panoramic paintings
     for x0, y0, x1, y1 in getattr(img, 'protect', []):
         r = (ox + (x0 * k - left) * s, oy + (y0 * k - top) * s, ox + (x1 * k - left) * s, oy + (y1 * k - top) * s)
         r = (max(r[0], ox), max(r[1], oy), min(r[2], ox + w), min(r[3], oy + h))
@@ -61,10 +61,11 @@ def protect(img, cx, cy, ch, w=W, h=H, ox=0, oy=0):
     Call it inside the frame function for any picture made once outside it (e.g. a blurred background)."""
     left, top, cw = rect_of(img, cx, cy, ch, w, h); _register(img, left, top, cw, w, h, ox, oy); return left, top, cw
 
-# Orientation (owner, video 02 v1): the viewer must always know which part of the object a close-up shows.
-# A close-up is reached by a zoom in from the whole object (wide(), move()); to see the whole again, cut to it
-# (a cut to a wide view is allowed; zooming back out is not: too much zooming makes viewers dizzy, v2 review).
-# A cut to a close-up, from another view or from a graphic, is recorded here.
+# Orientation (AX-12):
+# - Channel-wide rule: every zoom/pan travels in a straight line (move()) without dizzying zoom-outs.
+# - Object-type rule for wide/panoramic paintings with many small details (set img.orient_from_wide = True):
+#   a close-up is reached by a zoom in from the whole object (wide(), move()); to see a distant detail,
+#   cut back to the whole object and zoom in again. Single 3D statues or multi-photo objects leave orient_from_wide False.
 WIDE_MIN = 0.9          # a view at least this share of the image width counts as the whole object
 STEP_MAX = 0.06         # per frame: zoom (log of the width ratio) and centre shift (share of the view width)
 ORIENT, _PREV = [], [None]

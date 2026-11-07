@@ -30,6 +30,7 @@ if os.environ.get('HIRES'):
     Image.MAX_IMAGE_PIXELS = None
     SCREEN = Image.open(os.environ['HIRES']).convert('RGB'); SCREEN.box_scale = SCREEN.size[0] / IW
 SCREEN.protect = [WINDOWS, PRIESTS, PROCESSION]
+SCREEN.orient_from_wide = True         # AX-12 object-type rule: panoramic painting with 300+ small figures must zoom from wide
 TOP = PRINT.crop((0, 0, IW, 1520))     # upper screen (procession, watchers)
 CREDIT_REAL = 'Real museum photograph · The Cleveland Museum of Art'
 

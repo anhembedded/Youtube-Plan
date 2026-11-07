@@ -25,38 +25,43 @@
 | Xong khi | Mọi PB có trạng thái; kiểm độc lập; owner duyệt kịch bản rồi bản cuối; giờ owner ghi ở [Results §1](Results.md) |
 
 ## 1. Requirements
-Trạng thái: Met, Partly, Not yet, Waiting.
+Trạng thái: Met, Partly, Not yet, Waiting. Tách rõ thành **1.1. Quy tắc cố định của cả kênh** (kế thừa từ [`Channel/Editorial-and-Trust.md`](../../Channel/Editorial-and-Trust.md), video nào cũng giống nhau) và **1.2. Quy tắc theo loại hiện vật & riêng của Video 02 này** (chỉ giải quyết bài toán của bình phong Namban `1960.193`, không tự động chép sang Video 03).
 
-| ID | Requirement | Answers | Check | Status |
+### 1.1. Quy tắc cố định của cả kênh (Channel-wide — áp dụng cho mọi video của `AMN-8`)
+| ID | Requirement (Chuẩn cố định của kênh) | Answers | Check | Status |
 | :--- | :--- | :--- | :--- | :--- |
-| PB-1 | Kịch bản tổng hợp ít nhất hai nguồn ngoài bản ghi của bảo tàng, có góc riêng; không câu nào diễn lại thẻ mô tả | R-14, R-17, A10, C5 b, DS-3 | So từng câu với bản ghi (SRC-219) | Partly: lập luận "ai đang nhìn ai" và ba nguồn ngoài bản ghi (S-2 0.3); YouTube mới kết luận (A10) |
-| PB-2 | Mỗi dữ kiện truy được về một dòng F-n có nguồn; điều chưa chắc ghi là chưa chắc hoặc bỏ | R-8 | Bảng dữ kiện S-2 §1 | Met: F-1 đến F-12 (S-2 §1); hai kiểm độc lập đối chiếu nguồn |
-| PB-3 | Câu mở trong khoảng 2 giây đầu đặt một câu hỏi về vật, video trả lời đúng câu đó; không lặp câu mở của video 01 | CR-43, KPI-1, DS-6 (PSY-4), R-16 | Đọc câu mở, rồi câu trả lời; so với video 01 | Met: "Can you find the 'Southern Barbarians'?" ở giây đầu, trả lời ở SC-2 |
-| PB-4 | Dài trên 60 và dưới 180 giây; có một chỗ ngoặt ở giữa | KPI-2, C5 e | Đo file giọng | Not yet |
-| PB-5 | Có một bài học người xem áp dụng được ngoài video | O4, AC5 | Mục trong checklist | Met trên giấy: SC-11 "look for the people watching too"; chờ owner duyệt |
-| PB-6 | Hình có chuyển động: lia và phóng vào chi tiết của bình phong, chữ trên màn hình; không trình chiếu ảnh tĩnh | R-14, C5 b | Bảng lời và hình S-2 §2 | Not yet |
-| PB-7 | Không có hình AI trông như ảnh chụp thật; khai báo AI theo D-018 và D-031 | C5 d, C5 e, R-6 | Kiểm từng hình | Not yet |
-| PB-8 | Nói về người châu Âu, nhà truyền giáo và người Nhật bằng giọng tôn trọng; chữ "barbarians" là tên gọi của thời đó, giải thích, không dùng để chê ai | R-15, DS-7 | Đọc lại; kiểm độc lập | Met trên giấy: chữ luôn trong ngoặc hoặc có giải thích; không tách riêng người da màu; chờ owner duyệt |
-| PB-9 | Ghi dạng chuyện của video, khác video 01 | R-16 | Một dòng ở S-2 At a glance | Met: "đi tìm trong tranh, ai đang nhìn ai" (S-2 At a glance) |
-| PB-10 | Một file xuất cho ba nền tảng, không watermark hay logo; tiêu đề khớp với giây đầu | C5 e, C5 f, KPI-6, A8 | Checklist trước khi đăng | Not yet |
-| PB-11 | Ghi Cleveland là nguồn ảnh, không dùng logo hay tên bảo tàng như lời bảo trợ | C1, C7, DS-1 (SRC-127) | Đọc mô tả video | Not yet |
-| PB-12 | Chỉ dùng ảnh CC0, ảnh miền công cộng đã kiểm giấy phép và owner duyệt, và hình tự làm | C1, C7 (D-014) | Sổ tài nguyên S-2 §7 | Not yet |
-| PB-13 | Owner ghi số phút từng khâu của mình; trợ lý ghi thời gian máy chạy | R-18, KPI-7, C3 (D-032) | [Results §1, §2](Results.md) | Not yet |
-| PB-14 | Giọng nằm trong gói ElevenLabs Starter đã duyệt | R-4, C2, DS-5 (D-006) | Số ký tự kịch bản | Not yet |
-| PB-15 | Kiểm độc lập theo C5 b, c trước khi owner xem; trượt hai bản thì báo owner | R-17, C5 c | S-2 §9, §10 | Partly: kiểm độc lập lần 1 chưa đạt (không vì C5 b), lần 2 đạt |
-| PB-16 | Không lời kêu gọi follow, để KPI-3 so được với video 01 (chỉ đổi một biến) | KPI-3, A12, R-12 | Đọc kịch bản | Met |
-| PB-17 | Giọng AI đọc đúng tên riêng và từ Nhật (namban, Nagasaki, Momoyama) bằng IPA; chỉ dùng thẻ giọng đã chấp nhận | R-8, KPI-2 | S-2 §3, §4; owner nghe | Not yet |
-| PB-18 | Mọi tài nguyên có một dòng nguồn và giấy phép, mỗi cái một mã VA-n | C1, C7, DS-1 | S-2 §7; `editor_brief.py --check` | Not yet |
-| PB-19 | Chữ nằm trong vùng an toàn của giao diện từng nền tảng; không che mặt người trong tranh ở chi tiết đang kể; phụ đề đọc được | KPI-1, KPI-2, C5 e, C5 f | Chế độ `check` và ảnh tờ liên hoàn | Not yet |
-| PB-20 | Khâu dựng thuê ngoài theo gói giao việc | R-19, C1, C7, AC3 (D-021) | Editor-Brief §8 | Không dùng nếu trợ lý dựng bản cuối như video 01 (D-028, D-030) |
-| PB-21 | Không giống hàng làm theo khuôn: có lập luận riêng của kênh; khác video 01 về cấu trúc cảnh, câu mở và chữ tiêu đề | R-14, R-17, C5 b (SRC-189) | Kiểm độc lập so với video 01 | Partly: kiểm lần 2 xác nhận khác cấu trúc video 01; chỉ giống câu hỏi mở (PB-3 đòi) |
-| PB-22 | Không có đoạn nghe như kết thúc trước khoảng 80% thời lượng; bài học ở giữa là bản lề mở sang đoạn sau | AX-2, KPI-2 | Kiểm người xem; biểu đồ giữ người xem quanh SC-9 | Met trên giấy: bản 0.9 SC-9 chỉ là bản lề (55–65 giây), bài học ở cuối (SC-11) |
-| PB-23 | Mỗi cảnh một ý chính, khoảng 40 từ trở xuống; ý thứ hai thì tách nhịp hình | AX-3, AX-5, KPI-2 | Đếm từ từng SC (S-2 §2) | Met trên giấy: bản 0.9 mọi cảnh ≤ 34 từ (tổng 290 từ) |
-| PB-24 | Điều lời kể hứa thì hình cho thấy (bản sao ở Nagasaki, Dejima, độ lớn) | AX-6 | Kiểm biên tập trên bản dựng | Partly: VA-08 thẻ đối xứng, VA-04 bản đồ Dejima, VA-07 hình người; chờ dựng |
-| PB-25 | Tiêu đề nêu ý chính của video (người Nhật đứng xem), không chỉ tên vật và năm | AX-1, AX-7, KPI-1 | Đọc tiêu đề | Met trên giấy: "A 400-Year-Old Painting of Japan Watching Europe Arrive" |
-| PB-26 | Mỗi cảnh ghi tầng (S, C, I); chi tiết phụ không phục vụ Insight thì cắt bỏ (D-036); câu kết quay về Insight | AX-11, AX-7, KPI-2 | Kiểm người xem đọc từng cảnh | Met trên giấy: bản 0.9 ghi tầng từng cảnh, cắt nhánh từ nguyên Hán cổ ở SC-3 và câu nối gượng ở SC-7, kết ở SC-11 quay về những khuôn mặt bên cửa sổ |
-| PB-27 | Cận cảnh nào cũng đến bằng một lần zoom thẳng từ cả cặp bình phong (SC-1, SC-3, SC-4, SC-7, SC-11, thầy tu ở SC-2); sang chi tiết xa thì cắt về cả cặp rồi zoom vào, không zoom lùi ra; đi tiếp từ chi tiết sang chỗ kề bên bằng một đường thẳng (SC-2 đám đông → mũ, SC-4 cửa sổ → ban công); hai nửa màn chia đôi zoom nhẹ vào (SC-8, SC-9) | AX-12, KPI-2 (SRC-242, SRC-243) | `check` của bản dựng (báo mọi cú cắt vào cận cảnh); ảnh tờ liên hoàn | Partly: v1 có 7 chỗ cắt (SRC-242); v2 zoom ra vào nhiều, quỹ đạo lệch (SRC-243); v3 dựng lại, `check` sạch, quỹ đạo đo lệch 0 px; chờ owner xem |
-| PB-28 | Khi lời kể gọi tên một chi tiết, chi tiết đó sáng, phần còn lại của tranh tối đi (mũ rộng vành, thầy tu áo đen ở SC-2; khuôn mặt ở cửa sổ ở SC-4, SC-11); âm thanh nền chờ owner chọn nguồn | AX-6, AX-7, AX-3, KPI-2 (SRC-244, SRC-246) | Ảnh tờ; owner xem | Partly: rọi sáng có ở bản v5; âm thanh chưa |
+| PB-1 | Kịch bản tổng hợp ít nhất hai nguồn ngoài bản ghi của bảo tàng, có góc riêng; không câu nào diễn lại thẻ mô tả | R-14, R-17, A10, C5 b, DS-3, CH-6 | So từng câu với bản ghi (SRC-219) | Partly: lập luận "ai đang nhìn ai" và ba nguồn ngoài bản ghi (S-2 0.10); YouTube mới kết luận (A10) |
+| PB-2 | Mỗi dữ kiện truy được về một dòng F-n có nguồn; điều chưa chắc ghi là chưa chắc hoặc bỏ | R-8, CH-7 | Bảng dữ kiện S-2 §1 | Met: F-1 đến F-12 (S-2 §1); qua kiểm độc lập đối chiếu nguồn |
+| PB-3 | Câu mở trong khoảng 2 giây đầu đặt một câu hỏi hoặc khoảng trống tò mò về vật, video trả lời đúng câu đó; không lặp kiểu câu mở của video liền trước | CR-43, KPI-1, DS-6 (PSY-4), R-16, AX-1 | Đọc câu mở, rồi câu trả lời; so với video 01 | Met: "Can you find the 'Southern Barbarians'?" ở giây đầu, trả lời ở SC-2 |
+| PB-4 | Dài trên 60 và dưới 180 giây; có một chỗ ngoặt ở giữa | KPI-2, C5 e, CH-8 | Đo file giọng | Met: file giọng 117,3 giây, bản cuối 120,7 giây (Results §2) |
+| PB-5 | Có một bài học người xem áp dụng được ngoài video (ghi rõ là cách đọc của kênh) | O4, AC5, AX-7, CH-7 | Mục trong checklist | Met: SC-11 "look for the people watching too", viết "often"; owner duyệt (D-037) |
+| PB-6 | Hình có chuyển động êm theo đường thẳng (`R.move()`), không zoom lùi gây chóng mặt, kết hợp chữ trên màn hình; không trình chiếu ảnh tĩnh | R-14, C5 b, AX-12, CH-8 | Bảng lời và hình S-2 §2; `segments.py` | Met: đã dựng bản cuối v4 |
+| PB-7 | Không có hình AI trông như ảnh chụp thật; khai báo AI và không giữ C2PA theo D-018, D-031, D-033 | C5 d, C5 e, R-6, AX-8, CH-9 | Kiểm từng hình; `grep -c -a c2pa` = 0 | Met: kiểm trên `amn8-02-namban-screen-v4.mp4` ra 0 C2PA |
+| PB-10 | Một file xuất cho ba nền tảng, không watermark hay logo; có `Publish-Pack.md` khớp quy tắc `AX` trên điện thoại | C5 e, C5 f, KPI-6, A8, CH-5 | `check_docs.py` (mục 7d) | Met: [`Publish-Pack.md`](Publish-Pack.md) |
+| PB-11 | Ghi bảo tàng là nguồn ảnh kèm5 dấu hiệu tin cậy (D-033); không dùng logo hay tên bảo tàng như lời bảo trợ | C1, C7, DS-1 (SRC-127), AX-8, CH-9 | Đọc mô tả video và thẻ đầu/cuối | Met: có dòng 0–3s, thẻ cuối 3s và `Publish-Pack.md` |
+| PB-12 | Chỉ dùng ảnh CC0, ảnh miền công cộng đã kiểm giấy phép và owner duyệt, và hình tự làm | C1, C7 (D-014), CH-6 | Sổ tài nguyên S-2 §7 | Met |
+| PB-13 | Owner ghi số phút từng khâu của mình; trợ lý ghi thời gian máy chạy | R-18, KPI-7, C3 (D-032) | [Results §1, §2](Results.md) | Partly: đã ghi giờ duyệt kịch bản (10 phút) và tạo giọng (5 phút); chờ giờ xem bản cuối và đăng |
+| PB-14 | Giọng nằm trong gói ElevenLabs Starter đã duyệt (Nichalia Schwartz, Eleven v4) | R-4, C2, DS-5 (D-006, D-025), CH-8 | Số ký tự kịch bản | Met: 1.564 ký tự (Results §2) |
+| PB-15 | Kiểm độc lập 2 lăng kính (dữ kiện & chính sách; người xem & biên tập) tối đa 2 vòng trước khi owner xem | R-17, C5 c, D-035, CH-7 | S-2 §9, §10 | Met: đã qua kiểm độc lập và owner duyệt bản 0.10 (D-037) |
+| PB-16 | Không lời kêu gọi follow trong loạt thử, để KPI-3 so được giữa các video (chỉ đổi một biến) | KPI-3, A12, R-12 | Đọc kịch bản | Met |
+| PB-17 | Giọng AI đọc đúng tên riêng và thuật ngữ nước ngoài bằng IPA; chỉ dùng thẻ giọng đã chấp nhận | R-8, KPI-2, AX-10, CH-8 | S-2 §3, §4; owner nghe | Met: đã tạo file giọng VA-03 |
+| PB-18 | Mọi tài nguyên có một dòng nguồn và giấy phép, mỗi cái một mã VA-n | C1, C7, DS-1 | S-2 §7 | Met |
+| PB-19 | Chữ nằm trong vùng an toàn của giao diện từng nền tảng; không che vùng mặt nhân vật/tượng đã khai báo bảo vệ; phụ đề đọc được | KPI-1, KPI-2, C5 e, C5 f, CH-8 | Chế độ `check` và ảnh tờ liên hoàn | Met: `segments.py check` báo 0 lỗi đè vùng mặt |
+| PB-20 | Khâu dựng thuê ngoài theo gói giao việc (dự phòng khi không dựng bằng công cụ của kênh) | R-19, C1, C7, AC3 (D-021) | Editor-Brief §8 | Không dùng: trợ lý dựng bản cuối (D-028, D-030) |
+| PB-21 | Không giống hàng làm theo khuôn: có lập luận riêng của kênh; khác video liền trước về cấu trúc cảnh, câu mở và chữ tiêu đề | R-14, R-17, C5 b (SRC-189), CH-7 | Kiểm độc lập so với video 01 | Met: kiểm độc lập xác nhận khác cấu trúc video 01 |
+| PB-22 | Không có đoạn nghe như kết thúc trước khoảng 80% thời lượng; đoạn chuyển ở giữa là bản lề mở sang nửa sau | AX-2, KPI-2, CH-7 | Kiểm người xem; biểu đồ giữ người xem | Met: SC-9 là bản lề, bài học ở cuối (SC-11) |
+| PB-23 | Mỗi cảnh một ý chính, khoảng 40 từ trở xuống; ý thứ hai thì tách nhịp hình | AX-3, AX-5, KPI-2, CH-7 | Đếm từ từng SC (S-2 §2) | Met: mọi cảnh ≤ 34 từ (tổng 290 từ) |
+| PB-26 | Mỗi cảnh ghi tầng (S, C, I); áp dụng Lưỡi dao biên tập (D-036: cắt bỏ chi tiết phụ không phục vụ Insight); câu kết quay về Insight | AX-11, AX-7, KPI-2, CH-7 | Kiểm người xem đọc từng cảnh | Met: kết ở SC-11 quay về những khuôn mặt bên cửa sổ |
+
+### 1.2. Quy tắc theo Loại Hiện vật & Riêng của Video 02 (`namban-screen-2026` — không chép máy móc sang Video 03)
+| ID | Requirement (Riêng của Bình phong Namban `1960.193`) | Answers | Check | Status |
+| :--- | :--- | :--- | :--- | :--- |
+| PB-8 | **[Riêng Video 02 — Từ nhạy cảm lịch sử]** Nói về người châu Âu, nhà truyền giáo và người Nhật bằng giọng tôn trọng; chữ `"barbarians"` là tên gọi dịch từ *nanban* thời đó, luôn đặt trong ngoặc kép hoặc kèm giải thích, không dùng để chê ai; không tách riêng người da màu trong đoàn vì chưa có nguồn học thuật | R-15, DS-7, CH-7 | Đọc lại S-2; kiểm độc lập | Met: owner đã duyệt bản 0.10 (D-037) |
+| PB-9 | **[Riêng Video 02 — Dạng chuyện & biến đối chứng]** *"Đi tìm trong tranh — ai đang nhìn ai"* (tranh gặp gỡ hai thế giới, không có mạch Việt Nam để đo đối chứng `DS-2`, `DS-10` với Video 01) | R-16, DS-2, DS-10 | Một dòng ở S-2 At a glance | Met |
+| PB-24 | **[Riêng Video 02 — Đồ họa minh họa lời hứa]** Điều lời kể hứa thì hình cho thấy bằng 3 tài nguyên riêng: (1) bản đồ miền Tây Kyushu ghim `Dejima, Nagasaki` (`VA-04`) rồi con tàu Bồ Đào Nha bị chặn trên bình phong ở SC-6; (2) hình bóng người cao `1,7 m` (`VA-07`) đặt cạnh tấm bình phong `3,37 m` ở SC-10; (3) thẻ đối xứng `"ORIGINAL · CLEVELAND"` / `"HIGH-RESOLUTION COPY · NAGASAKI · 2025"` (`VA-08`) ở SC-8 (không dùng ảnh bản quyền của Canon) | AX-6 | Kiểm trên bản dựng v4 | Met |
+| PB-25 | **[Riêng Video 02 — Tiêu đề]** Nêu đúng Insight của bức bình phong (người Nhật đứng xem châu Âu đến: *"A 400-Year-Old Painting of Japan Watching Europe Arrive"*), không chỉ ghi tên vật và năm | AX-1, AX-7, KPI-1 | Đọc tiêu đề ở `Publish-Pack.md` | Met |
+| PB-27 | **[Loại hiện vật: Tranh đại cảnh nhiều chi tiết (`orient_from_wide = True`) + Phân cảnh riêng Video 02]** Vì cặp bình phong có hơn 300 nhân vật nhỏ, mọi cận cảnh đều đến bằng một lần zoom thẳng từ toàn cảnh cả cặp bình phong (SC-1, SC-3, SC-4, SC-6 phần tàu, SC-7, SC-11, thầy tu ở SC-2); sang chi tiết xa thì cắt về cả cặp rồi zoom vào, không zoom lùi ra; đi tiếp sang chi tiết sát cạnh bằng một đường pan thẳng (SC-2 đám đông → mũ, SC-4 cửa sổ → ban công); hai nửa màn chia đôi zoom nhẹ vào (SC-8, SC-9) | AX-12, KPI-2 (SRC-242, SRC-243) | `segments.py check` (bật `SCREEN.orient_from_wide = True`); ảnh tờ liên hoàn | Met trên v4: `check` sạch, quỹ đạo đo lệch 0 px; chờ owner xem |
+| PB-28 | **[Riêng Video 02 — Rọi sáng và âm thanh, owner duyệt thử]** Khi lời kể gọi tên một chi tiết, chi tiết đó sáng, phần còn lại của tranh tối đi (mũ rộng vành, thầy tu áo đen ở SC-2; khuôn mặt ở cửa sổ ở SC-4, SC-11); âm thanh nền chờ owner chọn nguồn | AX-6, AX-7, AX-3, KPI-2 (SRC-244, SRC-246) | Ảnh tờ; owner xem | Partly: rọi sáng có ở bản v5; âm thanh chưa |
 
 ## 1b. Trải nghiệm người xem
 Mỗi nguyên tắc AX của ngách ([Discover AMN-8 §4.7a](../../Research/Discover.md)): người xem nhận được ở đâu trong video này. Giây theo S-2 bản 0.6, ước tính; chỉnh theo file giọng.
