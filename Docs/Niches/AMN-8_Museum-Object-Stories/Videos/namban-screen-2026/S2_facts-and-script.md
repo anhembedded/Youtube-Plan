@@ -2,8 +2,8 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.1 (2026-11-07) |
-| Status | Draft: chờ kiểm độc lập, rồi owner duyệt |
+| Version | 0.3 (2026-11-07): sửa theo kiểm độc lập lần 2 · 0.2 (2026-11-07): sửa theo kiểm độc lập lần 1 (§10) · 0.1 (2026-11-07) |
+| Status | Kiểm độc lập lần 2 đạt cho owner; chờ owner duyệt |
 | Tests | KPI-7 (giờ làm, D-032); A10, R-14, R-16, PB-21 (khác video 01) |
 | Brief | [Pilot-Brief](Pilot-Brief.md) · Task [EPIC-006J](../../../../../Tasks/epics/EPIC-006_derisk-museum-object-stories/incomplete/EPIC-006J_pilot-02-timed.md) |
 | Next step | Kiểm độc lập; owner duyệt lời đọc (ghi số phút đọc duyệt vào [Results §1](Results.md)); rồi tài nguyên và mẫu dựng |
@@ -17,10 +17,10 @@
 ## At a glance
 | | |
 | :--- | :--- |
-| Logline | Khoảng năm 1600, một họa sĩ Nhật vẽ người châu Âu và gọi họ là "man di phương Nam". Video cho người xem tự tìm "man di" trong tranh, rồi lật lại: chữ đó cho biết người vẽ đứng ở đâu, và người vẽ chăm chú vào chính những người Nhật đang đứng xem |
+| Logline | Khoảng năm 1600, một họa sĩ Nhật vẽ người châu Âu và gọi họ là "man di phương Nam". Video cho người xem tự tìm "man di" trong tranh, rồi lật lại: chữ đó cho biết người vẽ đứng ở đâu, và tranh dành chỗ cho chính những người Nhật đang đứng xem. Kết ở bản sao năm 2025 về lại Nagasaki, trung tâm cũ của thương mại mà bình phong vẽ |
 | Dạng chuyện | "Đi tìm trong tranh" và lật góc nhìn: ai đang nhìn ai (PB-9). Khác video 01 ("hai cách đọc một hiện vật", màn chia đôi 1935 và nay) |
 | Nguồn | SRC-219 (bản ghi, mô tả, nguồn gốc, triển lãm), SRC-220 (Sherman Lee 1961), SRC-221, SRC-222 (Canon 2025), SRC-223 (Wikipedia: năm 1543, gốc chữ "nanban") |
-| Độ dài | Khoảng 280 từ, ước tính 105 đến 120 giây ở 140 đến 160 từ mỗi phút (Assumption); đo bằng file giọng |
+| Độ dài | Khoảng 307 từ, ước tính 115 đến 132 giây ở 140 đến 160 từ mỗi phút (Assumption); đo bằng file giọng |
 | Brief | [Brief §1](Pilot-Brief.md): kiểm ở §9 |
 
 ## 1. Bảng dữ kiện (tiếng Anh)
@@ -29,18 +29,20 @@
 | F-1 | A pair of six-panel folding screens, ink, colour and gold on paper, Japan, Momoyama period, c. 1600; each screen 146.7 × 337.2 cm; the maker is not named in the record | SRC-219 |
 | F-2 | The screens show European merchants arriving in Japan; "almost certainly" Portuguese, since they are accompanied by Roman Catholic priests | SRC-219 (description) |
 | F-3 | One screen shows the arrival of a ship and the unloading of trade goods; the other a procession of the foreigners who landed, heading to a Christian monastery, "observed with great interest by the Japanese"; more than 300 figures | SRC-221, SRC-222 |
-| F-4 | "Nanban" (southern barbarian) is a Japanese word borrowed from Chinese *Nanman*, used for peoples of the south centuries before the Europeans came | SRC-223 (L1, encyclopedia); the museum: Europeans were called "Southern Barbarians" because their ships arrived from the south (SRC-219, did_you_know) |
-| F-5 | The Portuguese first reached Japan in 1543, on the island of Tanegashima | SRC-223 |
-| F-6 | Sherman Lee (1961): "It became fashionable to dress in the Portuguese manner and to paint pictures, usually in screen form, embodying these new experiences"; the screens unite "observant realistic detail in a large decorative framework" | SRC-220, p. text near cat. 96 |
-| F-7 | Early in the 1600s the Portuguese were forced out of Japan; between 1641 and 1853 the Dutch were the only Europeans permitted to trade, restricted to a port town near present-day Nagasaki | SRC-219 (description); Dejima after 1639 also SRC-223 |
-| F-8 | The screens belonged to Nagami Tokutarō (1890–1950), a wealthy Nagasaki merchant and collector of Nanban art; believed sold around 1934 | SRC-222; the museum's record lists him and an earlier owner, Ogiware Yasunosuke (SRC-219) |
+| F-4 | "Nanban" (southern barbarian) is a Japanese word borrowed from Chinese *Nanman*, used for peoples of southern China, the Ryukyu Islands, the Indian Ocean and Southeast Asia before the Europeans came; first used for the Portuguese who arrived in 1543. Today the word is "felt as picturesque and affectionate" | SRC-223 (L1, encyclopedia); the museum: Europeans were called "Southern Barbarians" because their ships arrived from the south (SRC-219, did_you_know); Canon: the people came from the south and had "manners and customs considered unusual" (SRC-222) |
+| F-5 | The Portuguese first reached Japan in 1543, on the island of Tanegashima | SRC-223 (L1). `TODO → De-risk phase`: một nguồn bảo tàng hoặc học thuật thứ hai trước khi đăng |
+| F-6 | Sherman Lee: "It became fashionable to dress in the Portuguese manner and to paint pictures, usually in screen form, embodying these new experiences in the Tosa style"; the screens unite "observant realistic detail in a large decorative framework". Book: *Japanese Decorative Style*, exhibition catalogue, Cleveland 1961 (archive.org); the museum's bibliography lists a Tokyo edition of 1962 | SRC-220 (text near cat. 96); SRC-219 (citations) |
+| F-7 | Early in the 1600s the Portuguese were forced out of Japan; between 1641 and 1853 the Dutch were the only Europeans permitted to trade, restricted to a port town near present-day Nagasaki. Trade with Portugal was definitively prohibited in 1639; the Dutch were confined to the artificial island of Dejima in Nagasaki. Wikipedia gives 1639 in two places and 1638 in one, so the voice-over says "the late 1630s" | SRC-219 (description); SRC-223 |
+| F-8 | The screens belonged to Nagami Tokutarō (1890–1950), a wealthy Nagasaki merchant and collector of Nanban art; "believed to have been sold around 1934" (Canon, not the museum record). The museum's record also lists an owner before him, Ogiware Yasunosuke, with no dates | SRC-222; SRC-219 (provenance) |
 | F-9 | Mayuyama and Company (Tokyo) sold the screens to the Cleveland Museum of Art; the museum has held them since 1960 | SRC-219 |
-| F-10 | In 2025 Canon and the Kyoto Culture Association made a high-resolution facsimile (photographed, printed with 12-colour pigment ink; Kyoto craftsmen applied the gold and mounted it) and donated it to Nagasaki Prefecture; it is kept at the Nagasaki Museum of History and Culture | SRC-221 (7 March 2025), SRC-222 |
-| F-11 | The original is on view in Cleveland in *Highlights of Japanese Art*, 7 Dec 2025 – 14 Jun 2026 | SRC-219 (metadata, `Docs/Evidence/SRC-219-metadata.json`) |
+| F-10 | In 2025 Canon and the Kyoto Culture Association made a high-resolution facsimile ("extremely accurate"; photographed, printed with 12-colour pigment ink; Kyoto craftsmen applied the gold and mounted it) and donated it to Nagasaki Prefecture; it is kept at the Nagasaki Museum of History and Culture. Canon: the work "has returned to Nagasaki" | SRC-221 (7 March 2025), SRC-222 |
+| F-11 | The original was last shown in Cleveland in *Highlights of Japanese Art*, 7 Dec 2025 – 14 Jun 2026; the record gives no current location. Not used in the voice-over: it would date the video | SRC-219 (metadata, `Docs/Evidence/SRC-219-metadata.json`) |
+| F-12 | Lee's catalogue describes the screens as "Illustrating the arrival of European merchant ships at Nagasaki" | SRC-220 (cat. 96) |
 
 Không dùng:
 - Tên người vẽ: Canon và vài trang gán cho Kano Naizen, bảo tàng ghi không rõ, Lee 1961 ghi "Unknown artist" và xếp vào phái Tosa. Các nguồn mâu thuẫn, nên kịch bản không nêu tên.
-- Năm trục xuất người Bồ Đào Nha: bảo tàng ghi "early in the 1600s", Wikipedia ghi 1639. Kịch bản chỉ nói "within decades" và mốc 1641 của bảo tàng.
+- Ogiware Yasunosuke, chủ trước Nagami: bản ghi không ghi năm, nên không biết chuỗi chủ đầy đủ; lời đọc chỉ nói "once belonged to", và chữ trên màn hình có dấu "…" giữa Nagasaki và Tokyo.
+- Lý do Nhật cấm buôn với Bồ Đào Nha (Wikipedia: sau khởi nghĩa Shimabara, đổ cho "Catholic intrigues"): nói ngắn dễ thành phán xét tôn giáo (PB-8).
 - Người da màu trong đoàn tùy tùng: có trong tranh, nhưng chưa có nguồn học thuật nói họ là ai. Không kể, để không suy diễn (PB-8).
 
 ## 2. Kịch bản: lời và hình
@@ -48,15 +50,17 @@ Mỗi đoạn có ID SC-n. Lời đọc tiếng Anh; câu không có F là lời
 
 | SC | Giây | Lời đọc | Hình, chữ trên màn hình | F |
 | :--- | :--- | :--- | :--- | :--- |
-| SC-1 Câu mở | 0–8 | Can you find the barbarians? This Japanese screen was painted around 1600, and the people in it have a name: Southern Barbarians. | a) VA-01 cả hai bình phong, chữ "FIND THE BARBARIANS". b) Lia chậm trên bình phong trên, qua đám đông | F-1, F-3 |
-| SC-2 Họ đây | 8–24 | Here they are. Wide brims, puffed-out trousers, priests in black robes. They're Portuguese, and the priests are Catholic missionaries. The Portuguese first reached Japan in 1543, on the southern island of Tanegashima, and kept coming back to trade. | a) Phóng vào đoàn người đội mũ, quần phồng (bình phong trên, bên trái). b) Lia sang nhóm áo đen ở thềm nhà truyền giáo (bình phong trên, bên phải); chữ "PORTUGUESE · 1543". c) VA-04 bản đồ Nhật Bản: chấm Tanegashima | F-2, F-5 |
-| SC-3 Chữ "man di" | 24–38 | Why barbarians? The word, nanban, came to Japan from Chinese, where it meant the peoples of the south. The Europeans sailed in from the south, so the old word stuck to them. | VA-01 bình phong dưới: tàu lớn giữa sóng, lia theo cột buồm; chữ "NANBAN = SOUTHERN BARBARIANS" | F-4 |
-| SC-4 Người đứng xem | 38–58 | Now look away from the strangers. Look at the edges. Japanese faces at windows, on balconies, crowding the street. The painter spent as much care on the watchers as on the visitors: more than three hundred figures across two screens. This is a picture of surprise. | a) Phóng vào người nhìn ra cửa sổ (bình phong trên, giữa). b) Lia qua ban công và mép đường. c) Lùi ra cả bình phong; chữ "300+ FIGURES" | F-3 |
-| SC-5 Thành mốt | 58–70 | And the surprise turned into fashion. Writing in 1961, the art historian Sherman Lee noted it became fashionable to dress in the Portuguese manner, and to paint screens just like this one. | VA-01 cận quần phồng và áo choàng; câu trích VA-05 "FASHIONABLE TO DRESS IN THE PORTUGUESE MANNER" kèm "SHERMAN LEE, 1961" | F-6 |
-| SC-6 Hết thời | 70–80 | It didn't last. Within decades, Japan forced the Portuguese out. From 1641, the Dutch were the only Europeans allowed to trade, for more than two centuries, from one port near Nagasaki. | VA-04 bản đồ: chấm Nagasaki; chữ "1641–1853: ONE PORT" | F-7 |
-| SC-7 Hành trình | 80–92 | These screens belonged to a Nagasaki merchant who collected this kind of art. Around 1934, it's believed, they were sold. In 1960, a Tokyo dealer sold them to the Cleveland Museum of Art, in Ohio. | VA-01 bình phong dưới: thuyền nhỏ chở hàng vào bờ; chữ "NAGASAKI → TOKYO → CLEVELAND, 1960" | F-8, F-9 |
-| SC-8 Bản sao về nhà | 92–102 | In 2025, an exact copy, gilded by hand in Kyoto, was given to Nagasaki. The original is still in Ohio, on view this year. | VA-01 cả hai bình phong, lùi chậm; chữ "2025: A COPY GOES HOME" | F-10, F-11 |
-| SC-9 Bài học | 102–112 | So next time you see a picture of strangers arriving, find the people watching. They'll tell you who made the picture, and what amazed them. | VA-01 phóng lại vào người ở cửa sổ (khung của SC-4 a); chữ "FIND THE WATCHERS" | — |
+| SC-1 Câu mở | 0–8 | Can you find the "Southern Barbarians"? This Japanese screen was painted around 1600, and some of the people in it go by that name. | a) VA-01 cả hai bình phong, chữ "FIND THE 'SOUTHERN BARBARIANS'". b) Lia chậm trên bình phong trên, qua đám đông | F-1, F-3 |
+| SC-2 Họ đây | 8–25 | Here they are. Wide brims, puffed-out trousers, priests in black robes. They're almost certainly Portuguese, and the priests with them are Catholic missionaries. The Portuguese first reached Japan in 1543, on the southern island of Tanegashima, and kept coming back to trade. | a) Phóng vào đoàn người đội mũ rộng vành, quần phồng (bình phong trên, bên trái). b) Lia sang nhóm áo đen ở thềm nhà truyền giáo (bình phong trên, bên phải); chữ "PORTUGUESE · 1543". c) VA-04 bản đồ Nhật Bản: chấm Tanegashima | F-2, F-5 |
+| SC-3 Chữ "man di" | 25–40 | Why barbarians? Nanban was borrowed from Chinese, where it labelled the peoples of the south. The Europeans came by sea from the south, with customs that looked strange, so the label stuck. It tells you whose point of view the name comes from. | VA-01 bình phong dưới: tàu lớn giữa sóng, lia theo cột buồm; chữ "NANBAN: 'SOUTHERN BARBARIANS'" | F-4 |
+| SC-4 Người đứng xem | 40–58 | Now look away from the strangers. Look at who's around them. Japanese faces at windows, people on balconies, crowds in the street. The painter gave the watchers real space. Canon, which photographed the screens, counts more than three hundred figures in all. This is a picture of curiosity. | a) Phóng vào người nhìn ra cửa sổ (bình phong trên, giữa). b) Lia qua ban công và mép đường. c) Lùi ra cả bình phong; chữ "300+ FIGURES (CANON)" | F-3, F-10 |
+| SC-9 Bài học | 58–66 | So next time you see a picture of strangers arriving, look at who's watching. They often show you who made it, and what amazed them. | VA-01 phóng lại vào người ở cửa sổ (khung của SC-4 a); chữ "LOOK AT WHO'S WATCHING" | — |
+| SC-5 Thành mốt | 66–78 | The curiosity became a fashion. Sherman Lee, writing for the Cleveland museum in the early 1960s, noted it became fashionable to dress in the Portuguese manner, and to paint these new experiences. | VA-01 cận quần phồng và áo choàng; câu trích VA-05 "FASHIONABLE TO DRESS IN THE PORTUGUESE MANNER" kèm "SHERMAN E. LEE, 1961" | F-6 |
+| SC-6 Hết thời | 78–92 | It didn't last. In the late 1630s, Japan banned trade with Portugal. From 1641, for more than two centuries, the Dutch were the only Europeans allowed to trade, from a single island port in Nagasaki. | VA-04 bản đồ: chấm Nagasaki; thẻ chữ "LATE 1630s: PORTUGUESE TRADE BANNED", rồi "1641–1853: ONE ISLAND, DEJIMA" | F-7 |
+| SC-7 Hành trình | 92–104 | These screens once belonged to a Nagasaki merchant who collected this kind of art. Around 1934, it's believed, they were sold. In 1960, a Tokyo dealer sold them to the Cleveland Museum of Art, in Ohio. | VA-06 thẻ đường đi trên nền tối (kênh tự làm, không dữ liệu bản đồ): "NAGASAKI COLLECTOR → … → TOKYO DEALER → CLEVELAND, 1960" | F-8, F-9 |
+| SC-8 Bản sao | 104–116 | The museum in Cleveland still holds the original. But in 2025, a high-resolution copy, printed and then gilded by Kyoto craftsmen, was given to Nagasaki, the old centre of the trade these screens show. | VA-01 bình phong dưới, tàu cập bến, lùi chậm ra cả hai bình phong; chữ "2025: A COPY GOES TO NAGASAKI" | F-10, F-12 |
+
+Thứ tự phát là SC-1, 2, 3, 4, 9, 5, 6, 7, 8: bài học nằm giữa video, ngay sau phần người đứng xem, và video kết ở bản sao về Nagasaki (khác video 01, nơi bài học ở cuối, PB-21). ID SC giữ nguyên, không đánh số lại.
 
 Giới hạn về hình: một ảnh hiện vật (rất lớn, nhiều chi tiết), bản đồ và chữ. Không dùng ảnh bản sao của Canon (không có giấy phép CC0). Chuyển động lia và phóng trên ảnh 13751 px giảm nguy cơ "trình chiếu ảnh" (SRC-5), nhưng không loại hẳn (A10, R-14).
 
@@ -73,26 +77,26 @@ Giới hạn về hình: một ảnh hiện vật (rất lớn, nhiều chi ti�
 | Kyoto | `/ˈkjoʊtoʊ/` | Viết "Kyoh-toh" |
 
 ## 4. Đầu vào cho công cụ giọng AI
-- **Công cụ:** ElevenLabs Starter, Eleven v4, giọng Nichalia Schwartz (D-025). 1.787 ký tự kể cả thẻ và IPA (đếm 2026-11-07).
+- **Công cụ:** ElevenLabs Starter, Eleven v4, giọng Nichalia Schwartz (D-025). 2.026 ký tự kể cả thẻ và IPA (đếm 2026-11-07, bản 0.3).
 
 ```text
-Can you find the barbarians? [short pause] This Japanese screen was painted around 1600, and the people in it have a name: Southern Barbarians.
+Can you find the "Southern Barbarians"? [short pause] This Japanese screen was painted around 1600, and some of the people in it go by that name.
 
-Here they are. Wide brims, puffed-out trousers, priests in black robes. They're Portuguese, and the priests are Catholic missionaries. The Portuguese first reached Japan in 1543, on the southern island of /ˌtɑːnɛɡəˈʃiːmə/, and kept coming back to trade.
+Here they are. Wide brims, puffed-out trousers, priests in black robes. They're almost certainly Portuguese, and the priests with them are Catholic missionaries. The Portuguese first reached Japan in 1543, on the southern island of /ˌtɑːnɛɡəˈʃiːmə/, and kept coming back to trade.
 
-[thoughtfully] Why barbarians? The word, /ˈnɑːnbɑːn/, came to Japan from Chinese, where it meant the peoples of the south. The Europeans sailed in from the south, so the old word stuck to them.
+[thoughtfully] Why barbarians? /ˈnɑːnbɑːn/ was borrowed from Chinese, where it labelled the peoples of the south. The Europeans came by sea from the south, with customs that looked strange, so the label stuck. [short pause] It tells you whose point of view the name comes from.
 
-Now look away from the strangers. [short pause] Look at the edges. Japanese faces at windows, on balconies, crowding the street. The painter spent as much care on the watchers as on the visitors: more than three hundred figures across two screens. This is a picture of surprise.
+Now look away from the strangers. [short pause] Look at who's around them. Japanese faces at windows, people on balconies, crowds in the street. The painter gave the watchers real space. Canon, which photographed the screens, counts more than three hundred figures in all. This is a picture of curiosity.
 
-And the surprise turned into fashion. Writing in 1961, the art historian Sherman Lee noted it became fashionable to dress in the Portuguese manner, and to paint screens just like this one.
+[thoughtfully] So next time you see a picture of strangers arriving, look at who's watching. [short pause] They often show you who made it, and what amazed them.
 
-[somber] It didn't last. Within decades, Japan forced the Portuguese out. From 1641, the Dutch were the only Europeans allowed to trade, for more than two centuries, from one port near /ˌnɑːɡəˈsɑːki/.
+The curiosity became a fashion. Sherman Lee, writing for the Cleveland museum in the early 1960s, noted it became fashionable to dress in the Portuguese manner, and to paint these new experiences.
 
-These screens belonged to a /ˌnɑːɡəˈsɑːki/ merchant who collected this kind of art. Around 1934, it's believed, they were sold. In 1960, a Tokyo dealer sold them to the Cleveland Museum of Art, in Ohio.
+[somber] It didn't last. In the late 1630s, Japan banned trade with Portugal. From 1641, for more than two centuries, the Dutch were the only Europeans allowed to trade, from a single island port in /ˌnɑːɡəˈsɑːki/.
 
-In 2025, an exact copy, gilded by hand in /ˈkjoʊtoʊ/, was given to /ˌnɑːɡəˈsɑːki/. [short pause] The original is still in Ohio, on view this year.
+These screens once belonged to a /ˌnɑːɡəˈsɑːki/ merchant who collected this kind of art. Around 1934, it's believed, they were sold. In 1960, a Tokyo dealer sold them to the Cleveland Museum of Art, in Ohio.
 
-[thoughtfully] So next time you see a picture of strangers arriving, find the people watching. [short pause] They'll tell you who made the picture, and what amazed them.
+The museum in Cleveland still holds the original. [short pause] But in 2025, a high-resolution copy, printed and then gilded by /ˈkjoʊtoʊ/ craftsmen, was given to /ˌnɑːɡəˈsɑːki/, the old centre of the trade these screens show.
 ```
 
 - **Kiểm trước khi tạo:** `python3 .github/scripts/strip_voice_tags.py S2_facts-and-script.md --markdown --check --allow="short pause,thoughtfully,somber,quietly,pause,softly,slowly"`.
@@ -101,6 +105,7 @@ In 2025, an exact copy, gilded by hand in /ˈkjoʊtoʊ/, was given to /ˌnɑːɡ
 ## 5. Chữ trên màn hình và phụ đề
 - Kiểu chữ, cỡ, màu, vị trí: house style của video 01 ([Editor-Brief §4a của video 01](../dong-duong-planetary-deity-2026/Editor-Brief.md)): tiêu đề Bold 90 px, phụ đề 48 px đáy ở y 1460, điểm tập trung y 860 (D-029). Chữ tiêu đề viết khác video 01 (PB-21): không dùng cặp "1935 / TODAY".
 - Vùng cấm chữ: mặt những người đang được phóng vào ở SC-2, SC-4, SC-9 (khai báo `img.protect` khi dựng, CS-007).
+- Khung phóng ở SC-2 và SC-4 không tách riêng hay cắt người da màu trong đoàn tùy tùng thành "đạo cụ"; họ chỉ xuất hiện trong khung rộng như mọi người khác (PB-8).
 
 ## 6. Âm thanh
 Như video 01: chỉ giọng đọc, không nhạc, khoảng −14 LUFS, để KPI so được với video 01 (chỉ đổi một biến).
@@ -112,20 +117,21 @@ Như video 01: chỉ giọng đọc, không nhạc, khoảng −14 LUFS, để K
 | VA-02 | Font Be Vietnam Pro (Bold, Regular) | Google Fonts | SIL OFL 1.1 (SRC-154); owner duyệt (D-018) | 2026-11-07 |
 | VA-03 | File giọng đọc toàn bài (chưa tạo) | ElevenLabs Starter, Nichalia Schwartz, Eleven v4 (D-025); owner tạo | Điều khoản gói (SRC-27, D-006) | — |
 | VA-04 | Đoạn bản đồ Nhật Bản, chấm Tanegashima rồi Nagasaki (chưa làm) | Natural Earth (SRC-179), cách làm của D-022 | Miền công cộng; owner đã duyệt dùng Natural Earth (D-022) | — |
-| VA-05 | Câu trích Sherman Lee 1961 "fashionable to dress in the Portuguese manner" (chữ trên màn hình) | SRC-220 | Trích ngắn để bình luận | 2026-11-07 |
+| VA-05 | Câu trích Sherman E. Lee 1961 "fashionable to dress in the Portuguese manner" (chữ trên màn hình) | SRC-220 | Trích ngắn để bình luận | 2026-11-07 |
+| VA-06 | Thẻ đường đi Nagasaki → Tokyo → Cleveland cho SC-7 (chưa làm) | Kênh tự làm, không dùng dữ liệu bản đồ (như VA-08 của video 01) | Của kênh | — |
 
 Không dùng: ảnh bản sao của Canon và ảnh trên trang của Canon (bản quyền của Canon, không CC0).
 
 ## 8. Xuất file và đăng
 - **Xuất:** như video 01 (Editor-Brief §4): 1080×1920, H.264, BT.709, dưới 50 MiB (D-028); tên file `amn8-02-namban-screen-v1.mp4`.
-- **Tiêu đề (YouTube Shorts, nháp):** "Can you find the barbarians? A Japanese screen, c. 1600".
+- **Tiêu đề (YouTube Shorts, nháp):** "The Portuguese arrive in Japan, painted c. 1600: look at who's watching". Không cùng dạng "câu hỏi? + hiện vật + năm" của video 01 (PB-21).
 - **Mô tả (nháp):**
 
 ```text
-Around 1600, a Japanese painter showed the Portuguese arriving in Japan and called them "Southern Barbarians". Look at who is watching.
+Around 1600, a Japanese painter showed the Portuguese arriving in Japan, the "Southern Barbarians". Look at who is watching.
 
 Image: The Cleveland Museum of Art, Open Access (CC0), Arrival of the "Southern Barbarians", 1960.193.
-Sources: museum record; Sherman E. Lee, Japanese Decorative Style (1961); Canon Tsuzuri Project (2025).
+Sources: museum record; Sherman E. Lee, Japanese Decorative Style (1961); Canon Tsuzuri Project (2025); Wikipedia, "Nanban trade".
 Map data: Natural Earth.
 Narration: AI voice.
 
@@ -135,14 +141,15 @@ Narration: AI voice.
 - **Đăng:** chưa đăng trước khi số liệu 7 ngày của video 01 đã ghi (D-032).
 
 ## 9. Tự kiểm theo brief và chính sách
-- **PB-1, PB-21 (không đọc lại tài liệu, không theo khuôn):** câu mở là trò tìm trong tranh; phần giữa lật góc nhìn sang người Nhật đứng xem (lập luận của kênh, dựa trên F-3); nguồn ngoài bản ghi: Lee 1961, Canon 2025, Wikipedia. Khác video 01: không màn chia đôi, không cặp "1935 / TODAY", câu mở không phải "Who is he?". Trợ lý tự đánh giá; chờ kiểm độc lập.
-- **PB-3:** câu hỏi ở giây đầu ("Can you find the barbarians?"), trả lời ở SC-2 ("Here they are... Portuguese").
-- **PB-5:** bài học SC-9: tìm người đứng xem trong một bức tranh về người lạ đến.
-- **PB-8:** "barbarians" luôn đi kèm giải thích nguồn gốc chữ; không kể về người da màu trong đoàn vì chưa có nguồn; không nêu lý do trục xuất (bảo tàng nói do nhà truyền giáo; nói ngắn dễ thành phán xét tôn giáo).
+- **PB-1, PB-21 (không đọc lại tài liệu, không theo khuôn):** câu mở là trò tìm trong tranh; phần giữa lật góc nhìn sang người Nhật đứng xem (lập luận của kênh, dựa trên F-3); nguồn ngoài bản ghi: Lee, Canon, Wikipedia. Khác video 01: không màn chia đôi, không cặp "1935 / TODAY"; bài học ở giữa, kết ở bản sao; tiêu đề không theo dạng câu hỏi; câu giới thiệu chuyên gia không dùng dạng "Writing in [năm], [người]". Giống video 01: mở bằng một câu hỏi ngắn (PB-3 đòi), cùng giọng, không nhạc, dài khoảng 110 giây (giữ để KPI so được; Validation-Strategy §3).
+- **PB-3:** câu hỏi ở giây đầu, trả lời ở SC-2 ("Here they are... almost certainly Portuguese").
+- **PB-5:** bài học SC-9: nhìn xem ai đang đứng xem trong một bức tranh về người lạ đến; viết "often", không phải luật chung.
+- **PB-8:** chữ "barbarians" luôn trong ngoặc kép hoặc kèm giải thích gốc chữ; không kể về người da màu trong đoàn vì chưa có nguồn, và khung phóng không tách riêng họ; không nêu lý do cấm buôn (§1, không dùng).
 - **PB-16:** không lời kêu gọi follow.
-- **Đã kiểm bằng mắt trên ảnh print** (2026-11-07): mũ rộng vành và quần phồng ở đoàn người bên trái bình phong trên; nhóm áo đen ở thềm nhà truyền giáo bên phải; người nhìn ra cửa sổ; tàu có thủy thủ trên dây buồm ở bình phong dưới. Đây là mô tả hình của kênh, không phải dữ kiện của nguồn.
+- **Đã kiểm bằng mắt trên ảnh print** (2026-11-07, và kiểm độc lập lần 1): mũ rộng vành và quần phồng ở đoàn người bên trái bình phong trên; nhóm áo đen ở thềm nhà truyền giáo bên phải; người nhìn ra cửa sổ; tàu có thủy thủ trên dây buồm ở bình phong dưới. Đây là mô tả hình của kênh, không phải dữ kiện của nguồn.
 
 ## 10. Kiểm tra và duyệt
 | Lần | Ai | Kết quả | Đã sửa |
 | :--- | :--- | :--- | :--- |
-| — | — | Chưa kiểm | — |
+| 1 (2026-11-07) | Kiểm độc lập | Chưa đạt: 1 lỗi chặn ("on view this year": triển lãm đóng 14/6/2026), 12 cần sửa, 7 nit | Bỏ câu đang trưng bày; "almost certainly Portuguese"; bỏ "as much care", thay "gave the watchers real space"; giải thích cả chữ "barbarian" và câu "It tells you where the painter was standing"; "high-resolution copy… gilded by Kyoto craftsmen", chữ "A COPY GOES TO NAGASAKI"; chuỗi chủ có dấu "…" và VA-06 thẻ đường đi; Lee "in the early 1960s", không dùng dạng "Writing in [năm]"; "Canon… counts" và "300+ FIGURES (CANON)"; 1639 và "one small island in Nagasaki"; bài học dời lên giữa, kết ở bản sao; tiêu đề mới; "often" trong bài học; "barbarians" trong ngoặc kép; "curiosity" thay "surprise"; nguồn Wikipedia vào mô tả. Giữ: F-5 năm 1543 chỉ có Wikipedia (bách khoa, L1 theo quy tắc dữ liệu), thêm `TODO` tìm nguồn thứ hai trước khi đăng |
+| 2 (2026-11-07) | Kiểm độc lập | Đạt cho owner: 0 lỗi chặn, 3 cần sửa, 6 nit | Độ dài 307 từ, 115 đến 132 giây; "a single island port in Nagasaki", chữ "ONE ISLAND, DEJIMA"; "the late 1630s" (Wikipedia ghi 1638 và 1639); câu kết "the old centre of the trade these screens show" (chỉ Lee 1961 nói cảnh là Nagasaki); "Look at who's around them" (cửa sổ ở giữa tranh, không ở mép); "whose point of view the name comes from" (người vẽ không rõ); "three hundred figures in all"; "The museum in Cleveland still holds the original"; chữ "FIND THE 'SOUTHERN BARBARIANS'". Giữ: "gave the watchers real space" (lời bình của kênh) |

@@ -26,7 +26,7 @@ Video thử 01 không có số giờ làm (PB-13 Not met). Gate 3 và Plan cần
 | `Docs/Niches/AMN-8_Museum-Object-Stories/Videos/namban-screen-2026/` | Thư mục video 02 |
 
 ## Resume (optional; while unfinished)
-- **Last verified (2026-11-07):** [kịch bản S-2](../../../../Docs/Niches/AMN-8_Museum-Object-Stories/Videos/namban-screen-2026/S2_facts-and-script.md) 0.1 viết xong: 11 dữ kiện (SRC-219 đến SRC-223), 9 đoạn SC, khối giọng 1.787 ký tự, kiểm thẻ đạt; ảnh VA-01 đã tải. Kiểm độc lập lần 1 đang chạy.
-- **Unchecked:** tiêu chí 2 (kiểm độc lập, owner duyệt kịch bản), 3, 4.
-- **Next action:** sửa theo kiểm độc lập lần 1 (ghi §10), rồi gửi owner duyệt lời đọc và hỏi số phút đọc duyệt (Results §1). Sau khi duyệt: VA-04 bản đồ, mẫu dựng theo `segments.py` của video 01.
+- **Last verified (2026-11-07):** [kịch bản S-2](../../../../Docs/Niches/AMN-8_Museum-Object-Stories/Videos/namban-screen-2026/S2_facts-and-script.md) 0.3: kiểm độc lập lần 1 chưa đạt (đã sửa), lần 2 đạt cho owner (§10); khối giọng 2.026 ký tự, kiểm thẻ đạt. Đã gửi owner duyệt.
+- **Unchecked:** tiêu chí 2 (owner duyệt kịch bản), 3, 4.
+- **Next action:** chờ owner duyệt lời đọc (§2) và số phút đọc duyệt; ghi số phút vào Results §1, câu duyệt vào một decision record. Sau khi duyệt: owner tạo giọng theo §4 (hỏi số phút, số lần tạo lại, credit); song song trợ lý làm VA-04 (bản đồ Nhật Bản), VA-06 (thẻ đường đi) và mẫu dựng theo `segments.py` của video 01.
 - **Không được:** đăng video 02 trước khi EPIC-006E ghi xong KPI của video 01 (sớm nhất 2026-11-14).

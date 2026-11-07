@@ -62,8 +62,8 @@ Trang theo dõi cho owner (tự sinh từ các sổ): [Docs/Status.md](Status.md
 | [Kết quả video thử 01 AMN-8](Niches/AMN-8_Museum-Object-Stories/Videos/dong-duong-planetary-deity-2026/Results.md) | 3 De-risk (AMN-8, EPIC-006D, E) | Published 2026-11-07 (YouTube, TikTok); chờ số liệu 7 ngày |
 | [Quy trình làm một video của AMN-8](Niches/AMN-8_Museum-Object-Stories/Workflow/Video-Workflow.md) | 3 De-risk (AMN-8), D-026 | Owner duyệt (2026-11-06) |
 | [Gói giao việc dựng video thử 01 AMN-8](Niches/AMN-8_Museum-Object-Stories/Videos/dong-duong-planetary-deity-2026/Editor-Brief.md) | 3 De-risk (AMN-8, EPIC-006D) | Chưa gửi: chờ file giọng |
-| [Brief video thử 02 AMN-8 (bình phong namban)](Niches/AMN-8_Museum-Object-Stories/Videos/namban-screen-2026/Pilot-Brief.md) | 3 De-risk (AMN-8, EPIC-006J) | 0.1 Draft |
-| [S-2 AMN-8: dữ kiện và kịch bản video thử 02](Niches/AMN-8_Museum-Object-Stories/Videos/namban-screen-2026/S2_facts-and-script.md) | 3 De-risk (AMN-8, EPIC-006J) | 0.1 Draft: chờ kiểm độc lập |
+| [Brief video thử 02 AMN-8 (bình phong namban)](Niches/AMN-8_Museum-Object-Stories/Videos/namban-screen-2026/Pilot-Brief.md) | 3 De-risk (AMN-8, EPIC-006J) | 0.1: trạng thái PB theo S-2 0.3 |
+| [S-2 AMN-8: dữ kiện và kịch bản video thử 02](Niches/AMN-8_Museum-Object-Stories/Videos/namban-screen-2026/S2_facts-and-script.md) | 3 De-risk (AMN-8, EPIC-006J) | 0.3: kiểm độc lập lần 2 đạt; chờ owner duyệt |
 | [Kết quả video thử 02 AMN-8 (bình phong namban)](Niches/AMN-8_Museum-Object-Stories/Videos/namban-screen-2026/Results.md) | 3 De-risk (AMN-8, EPIC-006J) | Draft: bảng giờ làm, chưa có số đo |
 | [AMN-5 Vietnamese Legends for Sleep](Niches/AMN-5_Vietnamese-Legends-for-Sleep/Niche.md) | 2 Discover | 0.1 Ứng viên 1 |
 | [AMN-6 Asia Through Old Travelogues](Niches/AMN-6_Asia-Through-Old-Travelogues/Niche.md) | 2 Discover | 0.1 Ứng viên 2, chờ |

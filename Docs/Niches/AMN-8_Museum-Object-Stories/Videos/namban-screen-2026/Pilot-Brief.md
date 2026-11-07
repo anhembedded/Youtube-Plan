@@ -3,7 +3,7 @@
 | Field | Value |
 | :--- | :--- |
 | Version | 0.1 (2026-11-07) |
-| Status | Draft: chưa có kịch bản |
+| Status | Kịch bản S-2 0.3 qua kiểm độc lập lần 2; chờ owner duyệt |
 | Task | [EPIC-006J](../../../../../Tasks/epics/EPIC-006_derisk-museum-object-stories/incomplete/EPIC-006J_pilot-02-timed.md) ([D-032](../../../../Decisions/D-032_amn8-second-pilot-timed.md)) |
 | Subject | Hiện vật số 11 của [S-1](../../Research/S1_object-shortlist.md): *Arrival of the "Southern Barbarians"*, Cleveland 1960.193, Nhật Bản, thời Momoyama, khoảng 1600 (SRC-219) |
 | Next step | Dữ kiện có nguồn (F-n) và kịch bản S-2 của video này |
@@ -28,27 +28,27 @@ Trạng thái: Met, Partly, Not yet, Waiting.
 
 | ID | Requirement | Answers | Check | Status |
 | :--- | :--- | :--- | :--- | :--- |
-| PB-1 | Kịch bản tổng hợp ít nhất hai nguồn ngoài bản ghi của bảo tàng, có góc riêng; không câu nào diễn lại thẻ mô tả | R-14, R-17, A10, C5 b, DS-3 | So từng câu với bản ghi (SRC-219) | Not yet |
-| PB-2 | Mỗi dữ kiện truy được về một dòng F-n có nguồn; điều chưa chắc ghi là chưa chắc hoặc bỏ | R-8 | Bảng dữ kiện S-2 §1 | Not yet |
-| PB-3 | Câu mở trong khoảng 2 giây đầu đặt một câu hỏi về vật, video trả lời đúng câu đó; không lặp câu mở của video 01 | CR-43, KPI-1, DS-6 (PSY-4), R-16 | Đọc câu mở, rồi câu trả lời; so với video 01 | Not yet |
+| PB-1 | Kịch bản tổng hợp ít nhất hai nguồn ngoài bản ghi của bảo tàng, có góc riêng; không câu nào diễn lại thẻ mô tả | R-14, R-17, A10, C5 b, DS-3 | So từng câu với bản ghi (SRC-219) | Partly: lập luận "ai đang nhìn ai" và ba nguồn ngoài bản ghi (S-2 0.3); YouTube mới kết luận (A10) |
+| PB-2 | Mỗi dữ kiện truy được về một dòng F-n có nguồn; điều chưa chắc ghi là chưa chắc hoặc bỏ | R-8 | Bảng dữ kiện S-2 §1 | Met: F-1 đến F-12 (S-2 §1); hai kiểm độc lập đối chiếu nguồn |
+| PB-3 | Câu mở trong khoảng 2 giây đầu đặt một câu hỏi về vật, video trả lời đúng câu đó; không lặp câu mở của video 01 | CR-43, KPI-1, DS-6 (PSY-4), R-16 | Đọc câu mở, rồi câu trả lời; so với video 01 | Met: "Can you find the 'Southern Barbarians'?" ở giây đầu, trả lời ở SC-2 |
 | PB-4 | Dài trên 60 và dưới 180 giây; có một chỗ ngoặt ở giữa | KPI-2, C5 e | Đo file giọng | Not yet |
-| PB-5 | Có một bài học người xem áp dụng được ngoài video | O4, AC5 | Mục trong checklist | Not yet |
+| PB-5 | Có một bài học người xem áp dụng được ngoài video | O4, AC5 | Mục trong checklist | Met trên giấy: SC-9 "look at who's watching"; chờ owner duyệt |
 | PB-6 | Hình có chuyển động: lia và phóng vào chi tiết của bình phong, chữ trên màn hình; không trình chiếu ảnh tĩnh | R-14, C5 b | Bảng lời và hình S-2 §2 | Not yet |
 | PB-7 | Không có hình AI trông như ảnh chụp thật; khai báo AI theo D-018 và D-031 | C5 d, C5 e, R-6 | Kiểm từng hình | Not yet |
-| PB-8 | Nói về người châu Âu, nhà truyền giáo và người Nhật bằng giọng tôn trọng; chữ "barbarians" là tên gọi của thời đó, giải thích, không dùng để chê ai | R-15, DS-7 | Đọc lại; kiểm độc lập | Not yet |
-| PB-9 | Ghi dạng chuyện của video, khác video 01 | R-16 | Một dòng ở S-2 At a glance | Not yet |
+| PB-8 | Nói về người châu Âu, nhà truyền giáo và người Nhật bằng giọng tôn trọng; chữ "barbarians" là tên gọi của thời đó, giải thích, không dùng để chê ai | R-15, DS-7 | Đọc lại; kiểm độc lập | Met trên giấy: chữ luôn trong ngoặc hoặc có giải thích; không tách riêng người da màu; chờ owner duyệt |
+| PB-9 | Ghi dạng chuyện của video, khác video 01 | R-16 | Một dòng ở S-2 At a glance | Met: "đi tìm trong tranh, ai đang nhìn ai" (S-2 At a glance) |
 | PB-10 | Một file xuất cho ba nền tảng, không watermark hay logo; tiêu đề khớp với giây đầu | C5 e, C5 f, KPI-6, A8 | Checklist trước khi đăng | Not yet |
 | PB-11 | Ghi Cleveland là nguồn ảnh, không dùng logo hay tên bảo tàng như lời bảo trợ | C1, C7, DS-1 (SRC-127) | Đọc mô tả video | Not yet |
 | PB-12 | Chỉ dùng ảnh CC0, ảnh miền công cộng đã kiểm giấy phép và owner duyệt, và hình tự làm | C1, C7 (D-014) | Sổ tài nguyên S-2 §7 | Not yet |
 | PB-13 | Owner ghi số phút từng khâu của mình; trợ lý ghi thời gian máy chạy | R-18, KPI-7, C3 (D-032) | [Results §1, §2](Results.md) | Not yet |
 | PB-14 | Giọng nằm trong gói ElevenLabs Starter đã duyệt | R-4, C2, DS-5 (D-006) | Số ký tự kịch bản | Not yet |
-| PB-15 | Kiểm độc lập theo C5 b, c trước khi owner xem; trượt hai bản thì báo owner | R-17, C5 c | S-2 §9, §10 | Not yet |
-| PB-16 | Không lời kêu gọi follow, để KPI-3 so được với video 01 (chỉ đổi một biến) | KPI-3, A12, R-12 | Đọc kịch bản | Not yet |
+| PB-15 | Kiểm độc lập theo C5 b, c trước khi owner xem; trượt hai bản thì báo owner | R-17, C5 c | S-2 §9, §10 | Partly: kiểm độc lập lần 1 chưa đạt (không vì C5 b), lần 2 đạt |
+| PB-16 | Không lời kêu gọi follow, để KPI-3 so được với video 01 (chỉ đổi một biến) | KPI-3, A12, R-12 | Đọc kịch bản | Met |
 | PB-17 | Giọng AI đọc đúng tên riêng và từ Nhật (namban, Nagasaki, Momoyama) bằng IPA; chỉ dùng thẻ giọng đã chấp nhận | R-8, KPI-2 | S-2 §3, §4; owner nghe | Not yet |
 | PB-18 | Mọi tài nguyên có một dòng nguồn và giấy phép, mỗi cái một mã VA-n | C1, C7, DS-1 | S-2 §7; `editor_brief.py --check` | Not yet |
 | PB-19 | Chữ nằm trong vùng an toàn của giao diện từng nền tảng; không che mặt người trong tranh ở chi tiết đang kể; phụ đề đọc được | KPI-1, KPI-2, C5 e, C5 f | Chế độ `check` và ảnh tờ liên hoàn | Not yet |
 | PB-20 | Khâu dựng thuê ngoài theo gói giao việc | R-19, C1, C7, AC3 (D-021) | Editor-Brief §8 | Không dùng nếu trợ lý dựng bản cuối như video 01 (D-028, D-030) |
-| PB-21 | Không giống hàng làm theo khuôn: có lập luận riêng của kênh; khác video 01 về cấu trúc cảnh, câu mở và chữ tiêu đề | R-14, R-17, C5 b (SRC-189) | Kiểm độc lập so với video 01 | Not yet |
+| PB-21 | Không giống hàng làm theo khuôn: có lập luận riêng của kênh; khác video 01 về cấu trúc cảnh, câu mở và chữ tiêu đề | R-14, R-17, C5 b (SRC-189) | Kiểm độc lập so với video 01 | Partly: kiểm lần 2 xác nhận khác cấu trúc video 01; chỉ giống câu hỏi mở (PB-3 đòi) |
 
 ## 2. Coverage of known items
 | Item | Covered by |
