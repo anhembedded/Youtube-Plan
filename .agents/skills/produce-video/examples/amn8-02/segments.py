@@ -50,7 +50,7 @@ def sc1(vo, d):
     def f(t):
         if t < 2.6: fr = whole(t)
         else: fr = R.rgba(R.cam(SCREEN, *R.path([(2.6, CROWD_A), (d, CROWD_B)], t)))
-        R.put(fr, R.text("FIND THE 'SOUTHERN BARBARIANS'", 'title', cy=260 if t < 2.6 else R.TITLE_LOW_CY), R.fade(t, 0.2, d + 1))   # after 2.6 s the pan crosses the procession heads in the upper band
+        R.put(fr, R.text("FIND THE 'SOUTHERN BARBARIANS'", 'title', cy=140 if t < 2.6 else R.TITLE_LOW_CY), R.fade(t, 0.2, d + 1))   # after 2.6 s the pan crosses the procession heads in the upper band
         R.put(fr, R.text(CREDIT_REAL, 'credit'), R.fade(t, 0.0, 3.0)); return fr
     return f
 def sc2(vo, d):
@@ -72,7 +72,7 @@ def figure(dr, x, base, h, a):
     dr.rectangle([x - h * 0.09, base - h * 0.47, x - h * 0.015, base], fill=c); dr.rectangle([x + h * 0.015, base - h * 0.47, x + h * 0.09, base], fill=c)
 def sc10(vo, d):
     t300 = R.at(vo, d, 'with more than three hundred')
-    sw = 760; sh = int(sw * 146.7 / 337.2); x0 = 70; base = 860 + sh // 2   # one screen drawn to its real proportions
+    sw = 760; sh = int(sw * 146.7 / 337.2); x0 = 50; base = 860 + sh // 2   # one screen drawn to its real proportions
     small = TOP.resize((sw, sh), Image.LANCZOS)
     def f(t):
         fr = Image.new('RGBA', (R.W, R.H), R.BG + (255,)); a = R.ease(t / 0.6)
@@ -81,7 +81,7 @@ def sc10(vo, d):
         dr.line([(x0, base + 30), (x0 + sw, base + 30)], fill=R.GOLD + (int(255 * a),), width=4)
         R.put(fr, R.text('EACH SCREEN: 3.37 METRES WIDE', 'title'), R.fade(t, 0.3, t300))
         R.put(fr, R.text('300+ FIGURES (CANON)', 'title'), R.fade(t, t300, d + 1))
-        lab = Image.new('RGBA', (R.W, R.H), (0, 0, 0, 0)); ImageDraw.Draw(lab).text((x0 + sw + 120, base + 60), 'FIGURE ≈ 1.7 M,\nFOR SCALE', font=ImageFont.truetype(R.REG(), 28), fill=(255, 255, 255, 220), anchor='ma', align='center')
+        lab = Image.new('RGBA', (R.W, R.H), (0, 0, 0, 0)); ImageDraw.Draw(lab).text((x0 + sw + 120, base + 60), 'FIGURE ≈ 1.7 M,\nFOR SCALE', font=ImageFont.truetype(R.REG(), 36), fill=(255, 255, 255, 230), anchor='ma', align='center')
         R.put(fr, lab, R.fade(t, 1.0, d + 1)); return fr
     return f
 def sc4(vo, d):
@@ -101,7 +101,7 @@ def sc9(vo, d):
     return f
 def sc5(vo, d):
     def f(t):
-        fr = whole(t); R.put(fr, R.text('IT BECAME A FASHION', 'title', cy=260), R.fade(t, 0.3, d + 1))
+        fr = whole(t); R.put(fr, R.text('IT BECAME A FASHION', 'title', cy=140)   # above the credit line at y 250, R.fade(t, 0.3, d + 1))
         R.put(fr, R.text('V&A · SHERMAN E. LEE, 1961', 'credit'), R.fade(t, 0.3, d + 1)); return fr
     return f
 def sc6(vo, d):
