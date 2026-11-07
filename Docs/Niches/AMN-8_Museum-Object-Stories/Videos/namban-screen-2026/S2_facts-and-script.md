@@ -52,8 +52,8 @@ Mỗi đoạn có ID SC-n. Lời đọc tiếng Anh; câu không có F là lời
 
 | SC | Giây | Lời đọc | Hình, chữ trên màn hình | F |
 | :--- | :--- | :--- | :--- | :--- |
-| SC-1 Câu mở (S) | 0–6 | Can you find the "Southern Barbarians" in this pair of Japanese screens, painted around 1600? | a) VA-01 cả hai bình phong, chữ "FIND THE 'SOUTHERN BARBARIANS'". b) Lia chậm trên bình phong trên, qua đám đông | F-1 |
-| SC-2 Họ đây (S) | 6–17 | Here they are. Wide brims, puffed-out trousers, priests in black robes. They're almost certainly Portuguese, and the priests with them are Catholic missionaries. | a) Phóng vào đoàn người đội mũ rộng vành, quần phồng (bình phong trên, bên trái): nhận diện. b) Lia sang nhóm áo đen ở thềm nhà truyền giáo (bình phong trên, bên phải); chữ "PORTUGUESE" | F-2 |
+| SC-1 Câu mở (S) | 0–6 | Can you find the "Southern Barbarians" in this pair of Japanese screens, painted around 1600? | VA-01 giữ toàn cảnh cả hai bình phong suốt câu hỏi để người xem tự tìm (SRC-247), chữ "FIND THE 'SOUTHERN BARBARIANS'"; dòng "Real museum photograph · The Cleveland Museum of Art" ở 0–3 giây | F-1 |
+| SC-2 Họ đây (S) | 6–17 | Here they are. Wide brims, puffed-out trousers, priests in black robes. They're almost certainly Portuguese, and the priests with them are Catholic missionaries. | a) Zoom thẳng từ toàn cảnh vào đoàn người đội mũ rộng vành, quần phồng (bình phong trên, bên trái; rọi sáng chi tiết): nhận diện. b) Cắt về toàn cảnh rồi zoom vào nhóm áo đen ở thềm nhà truyền giáo (bình phong trên, bên phải; rọi sáng chi tiết); chữ "PORTUGUESE" | F-2 |
 | SC-3 Chữ "man di" (C) | 17–30 | Why "Southern Barbarians"? Because their ships came from the south, and their manners looked strange to Japanese eyes. The Japanese word, nanban, tells you right away whose point of view this painting comes from. | VA-01 bình phong dưới: tàu lớn giữa sóng, lia theo cột buồm; chữ "NANBAN: 'SOUTHERN BARBARIANS'" | F-4 |
 | SC-10 Độ lớn (S) | 30–39 | Step back for a moment. Each screen is more than three metres wide, in ink, colour and gold, with more than three hundred figures in all. | VA-01 lùi nhanh ra cả bình phong trên; chữ "EACH SCREEN: 3.37 METRES WIDE"; VA-07 hình người kênh tự vẽ đứng cạnh một bình phong (đo theo chiều cao 146,7 cm của một tấm), chữ nhỏ "FIGURE ≈ 1.7 M, FOR SCALE"; rồi "300+ FIGURES (CANON)" | F-1, F-3 |
 | SC-4 Người đứng xem (I) | 39–51 | Now look away from the strangers. Look at who's around them. Japanese faces at windows, people on balconies, crowds in the street. The painter gave the watchers real space. | Đổi kiểu chuyển động (lia ngang chậm thay phóng): người nhìn ra cửa sổ (bình phong trên, giữa, phía trên đoàn người), rồi ban công và mép đường: phát hiện | F-3 |
@@ -115,7 +115,7 @@ Cleveland still holds the original. [short pause] In 2025, Canon printed a high-
 
 ## 5. Chữ trên màn hình và phụ đề
 - Kiểu chữ, cỡ, màu, vị trí: house style của video 01 ([Editor-Brief §4a của video 01](../dong-duong-planetary-deity-2026/Editor-Brief.md)): tiêu đề Bold 90 px, phụ đề 48 px đáy ở y 1460, điểm tập trung y 860 (D-029). Chữ tiêu đề viết khác video 01 (PB-21): không dùng cặp "1935 / TODAY".
-- **Dấu hiệu tin cậy (D-033):** 0 đến 3 giây, góc trên bên phải, chữ nhỏ như dòng ghi nguồn ảnh 1918 của video 01: "Real museum photograph · The Cleveland Museum of Art". 3 giây cuối, đè lên cảnh lùi ra của SC-8, thẻ hiện vật:
+- **Dấu hiệu tin cậy (D-033):** 0 đến 3 giây, góc trên bên phải, chữ nhỏ như dòng ghi nguồn ảnh 1918 của video 01: "Real museum photograph · The Cleveland Museum of Art". 3 giây cuối, đè lên cảnh lùi ra của SC-11, thẻ hiện vật:
 
 ```text
 ARRIVAL OF THE "SOUTHERN BARBARIANS"
@@ -128,7 +128,7 @@ Narration: AI voice
 - Khung phóng ở SC-2 và SC-4 không tách riêng hay cắt người da màu trong đoàn tùy tùng thành "đạo cụ"; họ chỉ xuất hiện trong khung rộng như mọi người khác (PB-8).
 
 ## 6. Âm thanh
-Như video 01: chỉ giọng đọc, không nhạc, khoảng −14 LUFS, để KPI so được với video 01 (chỉ đổi một biến).
+Giọng đọc chuẩn hóa khoảng −14 LUFS, không dùng nhạc nền (như video 01); bổ sung tiếng động nhẹ tự tạo bằng công cụ dựng của kênh (`whoosh` khi zoom, `chime` khi rọi sáng chi tiết, `sea` ở cảnh tàu theo [D-039](../../../../Decisions/D-039_sound-effects-synthesised.md), ghi nhận khác biệt ở [Results §2a](Results.md)).
 
 ## 7. Sổ tài nguyên và quyền
 | ID | Tài nguyên, file | Nguồn | Giấy phép | Kiểm |
