@@ -11,7 +11,7 @@ Nguồn: [Docs/README.md §1a](README.md#1a-waiting-for-the-owner).
 
 ## 2. Khoảng cách tới video thử đầu tiên
 1 video thử đã đăng.
-- Epic De-risk trên bảng: [EPIC-006](../Tasks/epics/EPIC-006_derisk-museum-object-stories/README.md) (🟡 In progress (A xong))
+- Epic De-risk trên bảng: [EPIC-006](../Tasks/epics/EPIC-006_derisk-museum-object-stories/README.md) (🟡 In progress (video 01 đã đăng YouTube, TikTok))
 - Việc chờ owner: 1 (§1).
 
 ## 3. Ngách
@@ -66,4 +66,4 @@ Nguồn: [Bảng công việc](../Tasks/README.md).
 | [EPIC-003](../Tasks/epics/EPIC-003_discover-vietnamese-legends-sleep/README.md) | Discover ngách Truyền thuyết và truyện cổ Việt Nam để nghe trước khi ngủ (AMN-5) | ⏸️ Tạm dừng: giới hạn hai ngách cùng làm (PRO-002), ưu tiên AMN-8, AMN-9 (D-013) | Owner quyết có mở lại không |
 | [EPIC-004](../Tasks/epics/EPIC-004_discover-museum-object-stories/README.md) | Discover ngách Câu chuyện một hiện vật bảo tàng (AMN-8) | ✅ Discover xong; Gate 2 đã duyệt (2026-11-04) | De-risk ở EPIC-006 (D-017) |
 | [EPIC-005](../Tasks/epics/EPIC-005_project-operating-system/README.md) | Hệ vận hành dự án (PRO-002) | 🟡 R0 đến R4 xong | R5 chạy thử trên Discover AMN-9, sau De-risk AMN-8 (D-017) |
-| [EPIC-006](../Tasks/epics/EPIC-006_derisk-museum-object-stories/README.md) | De-risk AMN-8: video thử đầu tiên | 🟡 In progress (A xong) | EPIC-006C: owner chọn tên kênh, tạo tài khoản; rồi EPIC-006D: tạo giọng, giao dựng thuê ngoài (D-021), nghiệm thu |
+| [EPIC-006](../Tasks/epics/EPIC-006_derisk-museum-object-stories/README.md) | De-risk AMN-8: video thử đầu tiên | 🟡 In progress (video 01 đã đăng YouTube, TikTok) | EPIC-006E: đăng Reels, đọc KPI sau e.g. 7 ngày; EPIC-006J: video thử 02 có ghi giờ (D-032); rồi EPIC-006F: Gate 3 |

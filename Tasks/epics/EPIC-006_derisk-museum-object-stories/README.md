@@ -32,10 +32,11 @@
 | [EPIC-006C](incomplete/EPIC-006C_owner-limits-accounts.md) | Owner: trả lời Q-009 (lộ mặt, khai báo AI); tạo tài khoản YouTube, TikTok, Facebook cho ngách | None | 🟡 | 🟡 In progress |
 | [EPIC-006D](incomplete/EPIC-006D_s3-produce-measure.md) | S-3: tạo giọng, giao dựng thuê ngoài, nghiệm thu, ghi giờ và chi phí (KPI-7, R-18, R-19; D-021) | EPIC-006B, C | 🔴 | 🔵 Planned |
 | [EPIC-006E](incomplete/EPIC-006E_s4-publish-read.md) | S-4: đăng lên ba nền tảng; sau e.g. 7 ngày ghi KPI-1 đến KPI-4 và các biến gây nhiễu | EPIC-006D | 🔴 | 🟡 In progress |
-| [EPIC-006F](incomplete/EPIC-006F_gate3-verdict.md) | Gate 3 của AMN-8: kết luận A10, A11 (A12 chỉ có tín hiệu, kết luận ở loạt thử); cập nhật R-14 đến R-18 và mọi mã dựa trên chúng; kiểm tra độc lập; owner duyệt | EPIC-006A đến E | 🟡 | 🔵 Planned |
+| [EPIC-006F](incomplete/EPIC-006F_gate3-verdict.md) | Gate 3 của AMN-8: kết luận A10, A11 (A12 chỉ có tín hiệu, kết luận ở loạt thử); cập nhật R-14 đến R-18 và mọi mã dựa trên chúng; kiểm tra độc lập; owner duyệt | EPIC-006A đến E, J | 🟡 | 🔵 Planned |
 | [EPIC-006G](completed/EPIC-006G_channel-name-discover.md) | Discover tên kênh cho loạt thử; đề xuất cho owner | None | 🟢 | ✅ Done |
 | [EPIC-006H](completed/EPIC-006H_channel-art-discover.md) | Discover hình của kênh; bản nháp và đề xuất cho owner | EPIC-006G | 🟢 | ✅ Done |
 | [EPIC-006I](completed/EPIC-006I_youtube-settings-discover.md) | Discover thông số kênh YouTube; đề xuất cho owner | EPIC-006G | 🟡 | ✅ Done |
+| [EPIC-006J](incomplete/EPIC-006J_pilot-02-timed.md) | Video thử 02: làm theo quy trình đã viết, ghi giờ từng khâu (KPI-7); đăng sau khi đọc số liệu video 01 ([D-032](../../../Docs/Decisions/D-032_amn8-second-pilot-timed.md)) | EPIC-006A | 🔴 | 🟡 In progress |
 
 ## 4. Phase exit criteria
 | Phase | Required outcome | Evidence required to close |
@@ -46,4 +47,5 @@
 Loạt thử 20 video (Implement, sau Plan); AMN-9 (D-017); chọn ngách (G1).
 
 ## Notes (newest first)
+- **2026-11-07** — Thêm EPIC-006J theo D-032.
 - **2026-11-04** — Lập epic theo D-017.

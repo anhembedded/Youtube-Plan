@@ -10,7 +10,7 @@ Trang theo dõi cho owner (tự sinh từ các sổ): [Docs/Status.md](Status.md
 | Waiting for the owner | Bảng [§1a](#1a-waiting-for-the-owner) |
 | Done | PRO-001 (2026-10-29); solo owner (2026-11-02); Clarify duyệt lại 2.x (D-012, 2026-11-04); Gate 2 của AMN-8 (2026-11-04); PRO-002 chấp thuận (D-015). Lịch sử AMN-1 (Gate 2 ngày 2026-11-02, bỏ ngày 2026-11-03): mục §3 |
 | Biggest risk | R-17: video bị coi là nội dung tái sử dụng hoặc rập khuôn (mọi ngách; AMN-8 là R-14); R-13: Shorts chỉ chia tiền khi giữ 10 triệu lượt xem mỗi 90 ngày ([Approach §7](Project-Management/Initiation-phase/Approach.md#7-risk-register)) |
-| Next | (1) Video thử 01 của AMN-8 ([EPIC-006E](../Tasks/epics/EPIC-006_derisk-museum-object-stories/incomplete/EPIC-006E_s4-publish-read.md)): owner đăng Reels, ghi giờ đăng từng nền tảng; sau e.g. 7 ngày đọc KPI-1 đến KPI-4; rồi kết luận Gate 3 (EPIC-006F); (2) Discover mỏng của AMN-9 (EPIC-005 R5) sau De-risk của AMN-8 |
+| Next | (1) Video thử 01 của AMN-8 ([EPIC-006E](../Tasks/epics/EPIC-006_derisk-museum-object-stories/incomplete/EPIC-006E_s4-publish-read.md)): owner đăng Reels, ghi giờ đăng từng nền tảng; sau e.g. 7 ngày đọc KPI-1 đến KPI-4; song song làm video thử 02 có ghi giờ (EPIC-006J, D-032); rồi kết luận Gate 3 (EPIC-006F); (2) Discover mỏng của AMN-9 (EPIC-005 R5) sau De-risk của AMN-8 |
 
 ### 1a. Waiting for the owner
 | Việc | Phương án | Khuyến nghị | Hỏi ngày |
@@ -108,6 +108,7 @@ Trang theo dõi cho owner (tự sinh từ các sổ): [Docs/Status.md](Status.md
 | 2026-11-04 | Dùng ảnh di tích Đồng Dương trong sách Parmentier 1918 ([D-020](Decisions/D-020_use-public-domain-parmentier-1918-photos.md)) | The owner | *"ok. cập nhận lại Kịch bản: lời và hình nhé"* (chat, 2026-11-04) |
 | 2026-11-04 | Thuê người dựng 100.000 đồng cho video tới 3 phút ([D-021](Decisions/D-021_outsource-video-editing.md)); khoản chi do owner quyết | The owner | *"phần edit tui quyết định thuê người làm tui, 3 phút 100k vnd"* (chat, 2026-11-04) |
 | 2026-11-06 | Nghiệm thu bản cuối v5 của video thử 01 AMN-8 (Editor-Brief §8) | The owner | *"1. ok"* (chat, 2026-11-06), trả lời "xem v5 và nghiệm thu theo 15 mục" |
+| 2026-11-07 | Làm video thử 02 trong De-risk, ghi giờ, đăng sau khi đọc số liệu video 01 ([D-032](Decisions/D-032_amn8-second-pilot-timed.md)) | The owner | *"Làm A"* (chat, 2026-11-07) |
 | 2026-11-07 | Nhãn AI phương án A; giữ Reels, owner tạo Facebook Page và đăng ([D-031](Decisions/D-031_ai-label-and-reels-pilot.md)). Owner đã tự đăng video thử 01 lên YouTube và TikTok | The owner | *"A, có cần là Reels ko ta?"*; *"OK,, reels tui sẽ tạo page và đăng, tui đẵ đăng lên Youtobe vs top tiktok r đó"* (chat, 2026-11-07) |
 | 2026-11-06 | Xác nhận bốn điểm của [D-030](Decisions/D-030_record-corrections-review-7.md): trợ lý dựng bản cuối (người dựng là dự phòng), trợ lý làm phụ đề từ file giọng, phụ đề 48 px đáy y 1460, dòng ghi nguồn "Source: H. Parmentier, 1918"; và thêm truy vết mục tiêu vào brief | The owner | *"ok"* (chat, 2026-11-06), trả lời bốn câu hỏi có hoặc không và đề xuất truy vết mục tiêu |
 | 2026-11-06 | Kiểu dựng: điểm tập trung khung cận ở y 860, phụ đề 48 px đáy y 1460 ([D-029](Decisions/D-029_subtitles-lower-focal-point-higher.md)) | The owner | *"chọn D, đúng rùi, chỉnh tọa độ của điểm tập trung lên trên là được, nên updat spec chug nhé"*; *"thế thì cân nhắc dời sub xuống luôn"* (chat, 2026-11-06) |
@@ -153,6 +154,7 @@ Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nh�
 | D-029 | Kiểu dựng: điểm tập trung khung cận ở y 860; phụ đề 48 px, đáy y 1460 — [chi tiết](Decisions/D-029_subtitles-lower-focal-point-higher.md) | PB-6, PB-19, D-026 | Accepted | 2026-11-06 |
 | D-030 | Sửa ghi chép theo kiểm độc lập lần 7: phần owner duyệt và phần trợ lý đề xuất trong D-027, D-028, D-029; ước tính dung lượng — [chi tiết](Decisions/D-030_record-corrections-review-7.md) | D-027, D-028, D-029, C7 | Accepted; owner xác nhận (SRC-201) | 2026-11-06 |
 | D-031 | Nhãn AI phương án A (mô tả ghi "Narration: AI voice" cả ba nền tảng; chỉ Facebook bật nhãn AI); giữ Facebook Reels cho video thử 01 — [chi tiết](Decisions/D-031_ai-label-and-reels-pilot.md) | Q-017, D-018, KPI-6, A8 | Accepted | 2026-11-07 |
+| D-032 | AMN-8: làm video thử 02 trong De-risk, ghi giờ từng khâu, đăng sau khi đọc số liệu video 01 — [chi tiết](Decisions/D-032_amn8-second-pilot-timed.md) | KPI-7, C3, AC3, EPIC-006 | Accepted | 2026-11-07 |
 | D-020 | Dùng ảnh di tích Đồng Dương trong sách Parmentier 1918 (miền công cộng) cho video thử của AMN-8 — [chi tiết](Decisions/D-020_use-public-domain-parmentier-1918-photos.md) | Gate 3, C1, C7 | Accepted (dòng ghi nguồn đổi theo D-027) | 2026-11-04 |
 
 ## 5. Open-question register
@@ -418,6 +420,7 @@ Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. R
 | SRC-214 | Ảnh chụp YouTube Studio của owner (chat, 2026-11-06): danh sách Type của danh mục Education; Academic system là danh sách nước; Level khi Academic system là None gồm Beginner, Intermediate, Advanced, Professional training, Other | The owner | 2026-11-06 |
 | SRC-215 | Owner trong chat: *"A, có cần là Reels ko ta? tui đang cân nhắc tối giản"*, chọn phương án A của Q-017 | The owner | 2026-11-07 |
 | SRC-216 | Owner trong chat: *"OK,, reels tui sẽ tạo page và đăng, tui đẵ đăng lên Youtobe vs top tiktok r đó"* | The owner | 2026-11-07 |
+| SRC-217 | Owner trong chat: *"Làm A"*, chọn phương án A của D-032 (làm video thử 02 ngay, ghi giờ, đăng sau) | The owner | 2026-11-07 |
 | SRC-74 | Podcastor, "How to Start a True Crime YouTube Channel" — https://podcastor.ai/blog/how-to-start-a-true-crime-youtube-channel | Hướng dẫn của công ty bán công cụ (Assumption) | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-74.txt); nguồn an toàn hơn và cảnh báo AP, Reuters |
 
 ## 8. Case studies (Hồ sơ tình huống thực chiến)
