@@ -2,7 +2,7 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.1 (2026-11-10) |
+| Version | 0.2 (2026-11-10): thêm đồ vật gắn với con người, thời Pháp và thời Mỹ; quét Smithsonian và các bảo tàng Thụy Điển · 0.1 (2026-11-10) |
 | Status | Khảo sát xong, chưa chọn; chờ owner (Blueprint ready, không phải kết luận) |
 | Kiểm | A11, R-15, R-16, DS-10 ([Discover AMN-8](Discover.md)); [S-1](S1_object-shortlist.md) |
 | Next step | Owner chọn hiện vật và cách hiểu "chiến tranh"; rồi mở video |
@@ -33,3 +33,15 @@
 - **Đề xuất: A (bộ hai kiếm).** Là hiện vật chiến tranh Việt Nam duy nhất đủ ba điều kiện và dạng chuyện mới (lộ chức năng của hình dáng).
 - **Điều chưa có:** nguồn thứ hai ngoài bản ghi của Met (cần tài liệu về song kiếm Việt Nam, ví dụ sách vũ khí Việt Nam hay chú giải của George C. Stone về vũ khí, chưa đọc); trang Met chưa đọc được. Nếu không có hai nguồn, đổi sang B hoặc để C chờ owner.
 - **Câu hỏi cho owner:** (1) "chiến tranh ở Việt Nam" là chiến tranh 1955 đến 1975 hay vũ khí Việt Nam nói chung? Nếu 1955 đến 1975 thì chưa có hiện vật đủ điều kiện (nhạy cảm và chưa có ảnh mở). (2) Chấp nhận A, hay muốn nới quy tắc trước 1970 cho đồ Đông Sơn (C)? (3) Giọng kể cho đề tài chiến tranh: trung tính, không tôn vinh bạo lực, không nhắc hai quần đảo (D-022).
+
+## 4. Mở rộng: đồ vật gắn với con người, Việt Nam thời Pháp và thời Mỹ (owner, 2026-11-10)
+**Kết quả ngắn:** đồ vật của hai cuộc chiến (1946 đến 1954, 1955 đến 1975) có ảnh mở gần như không có ở các bảo tàng đã kiểm; nhiều nhất là ở kho Thụy Điển, nhưng chủ yếu là đồ dân tộc học từ thời Pháp thuộc và đồ cổ Đông Sơn, bản ghi mỏng.
+- **Smithsonian (NMAH), quét đủ 256 phần của bộ dữ liệu (SRC-303):** 2.249 bản ghi nhắc Việt Nam (áo và thắt lưng Việt Cộng, đồng phục lính Bắc Việt, thư của lính Mỹ năm 1968 đến 1970, vòng tay POW, tiền, phù hiệu, xe đạp chở hàng, dép), nhưng **chỉ 3 bản ghi có ảnh CC0**: hai áp phích phản chiến (1972) và khẩu súng trường dính vụ Kent State (1970). Súng Kent State quá nhạy cảm và không phải chuyện ở Việt Nam. Không bản ghi nào của hai bên chiến tranh có ảnh mở.
+- **Bảo tàng Thụy Điển trên Europeana, quyền dùng CC0 (SRC-304):** 983 bản ghi liên quan Việt Nam có ảnh mở. Ba nhóm: (1) khoảng một trăm rìu, mũi giáo, dao găm đồng Đông Sơn của Bảo tàng Cổ vật Viễn Đông (tỉnh Thanh Hóa, Hà Đông, Sơn Tây, Ninh Bình), mã `K-125xx`; (2) đồ dân tộc học 1925 đến 1938 của Bảo tàng Dân tộc học (dao, nỏ và mũi tên, giáo, dép), tức thời Pháp thuộc; (3) bộ năm 1978 của Bảo tàng Văn hóa Thế giới từ tỉnh Vĩnh Phú (rổ, đó, cuốc, võng, dao, kéo, cờ lê) và vài món 1960 đến 1963 (túi gạo, váy). Bộ 1978 vào kho sau 1970.
+- **Điều chưa biết:** ai sưu tầm nhóm (1) và năm nào (nhiều khả năng sưu tập thời Pháp thuộc, nhưng chưa đọc bản ghi), và bản ghi của cả ba nhóm đều rất ngắn (tên, nơi tìm thấy, số mã), nên chưa có chuyện để kể nếu không có nguồn ngoài.
+- **Không tìm thấy:** hiện vật của lính Pháp hay lính Mỹ có ảnh mở và bản ghi kể được chuyện người (không có thư, nhật ký, đồ dùng cá nhân có ảnh CC0 của Smithsonian). Chưa kiểm: Wikimedia Commons, Thư viện Quốc hội Mỹ và Cục Lưu trữ Quốc gia Mỹ (ảnh và tài liệu miền công cộng, không phải hiện vật bảo tàng), Imperial War Museum, Australian War Memorial.
+
+### Đề xuất cập nhật
+- Nếu "đồ vật gắn với con người" là mục tiêu: hướng khả thi là một bộ đồ Đông Sơn có người sưu tầm rõ (cần đọc bản ghi của Thụy Điển và tìm nguồn về người sưu tầm), hoặc đổi sang ảnh và tài liệu miền công cộng (Thư viện Quốc hội Mỹ) làm nguồn hình, nghĩa là đổi cách làm video từ "hiện vật bảo tàng" sang "tư liệu".
+- Hiện vật chiến tranh 1946 đến 1975 làm bằng ảnh bảo tàng mở: **chưa có**; nếu owner vẫn muốn, cần nới nguồn hình (ví dụ ảnh Wikimedia Commons miền công cộng hay xin quyền) và đó là việc của owner.
+

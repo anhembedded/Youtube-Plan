@@ -1,0 +1,91 @@
+{
+ "what": "Europeana Search API (khóa demo), lọc quyền dùng mở (CC0 hoặc nhãn miền công cộng), ba nhà cung cấp của Thụy Điển, các từ khóa Vietnam, Viet Nam, Indochina, Tonkin, Annam, Hanoi, Saigon, Dong Son; 2026-11-10",
+ "records_related_to_Vietnam": 983,
+ "by_provider": {
+  "Museum of World Culture": 220,
+  "Museum of Ethnography": 254,
+  "Museum of Far Eastern Antiquities": 509
+ },
+ "sample_weapon_records": [
+  {
+   "id": "/91608/SMVK_VKM_objekt_9572",
+   "title": "armborst, crossbow",
+   "desc": "Armborst\n95 cm / 1935.19.0006",
+   "provider": "Museum of World Culture",
+   "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "link": "https://collections.smvk.se/carlotta-vkm/web/object/9572"
+  },
+  {
+   "id": "/91609/SMVK_VKM_fotografi_1306201",
+   "title": "teckning, jaktredskap, armborst, bambu-gong, vapen, Teckning, drawing / Drawing",
+   "desc": "013724 / Lamet People",
+   "provider": "Museum of World Culture",
+   "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "link": "https://collections.smvk.se/carlotta-vkm/web/object/1306201"
+  },
+  {
+   "id": "/91643/SMVK_OM_objekt_578087",
+   "title": "Yxa, Vapen",
+   "desc": "Yxa av brons. Tonkin. / K-12524-001",
+   "provider": "Museum of Far Eastern Antiquities",
+   "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "link": "https://collections.smvk.se/carlotta-om/web/object/578087"
+  },
+  {
+   "id": "/91643/SMVK_OM_objekt_578116",
+   "title": "Spjutspets, Vapen",
+   "desc": "Spjutspets av brons. / K-12524-033",
+   "provider": "Museum of Far Eastern Antiquities",
+   "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "link": "https://collections.smvk.se/carlotta-om/web/object/578116"
+  },
+  {
+   "id": "/91643/SMVK_OM_objekt_578097",
+   "title": "Dolk, Kniv, Vapen",
+   "desc": "Dolkt av brons. Dong Son. / K-12524-014",
+   "provider": "Museum of Far Eastern Antiquities",
+   "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "link": "https://collections.smvk.se/carlotta-om/web/object/578097"
+  },
+  {
+   "id": "/91643/SMVK_OM_objekt_578405",
+   "title": "Pilspets, Vapen",
+   "desc": "K-12525-409 / Dong Son",
+   "provider": "Museum of Far Eastern Antiquities",
+   "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "link": "https://collections.smvk.se/carlotta-om/web/object/578405"
+  },
+  {
+   "id": "/91643/SMVK_OM_objekt_578092",
+   "title": "Dolk, Kniv, Vapen",
+   "desc": "Dolk av brons. / K-12524-007",
+   "provider": "Museum of Far Eastern Antiquities",
+   "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "link": "https://collections.smvk.se/carlotta-om/web/object/578092"
+  },
+  {
+   "id": "/91643/SMVK_OM_objekt_578129",
+   "title": "Spjutspets, Vapen",
+   "desc": "Spjutspets av brons. Son-tây. / K-12524-046",
+   "provider": "Museum of Far Eastern Antiquities",
+   "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "link": "https://collections.smvk.se/carlotta-om/web/object/578129"
+  },
+  {
+   "id": "/91643/SMVK_OM_objekt_578402",
+   "title": "Spjutspets, Vapen",
+   "desc": "K-12525-405 / Dong Son",
+   "provider": "Museum of Far Eastern Antiquities",
+   "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "link": "https://collections.smvk.se/carlotta-om/web/object/578402"
+  },
+  {
+   "id": "/91643/SMVK_OM_objekt_578404",
+   "title": "Spjutspets, Vapen",
+   "desc": "K-12525-407 / Dong Son",
+   "provider": "Museum of Far Eastern Antiquities",
+   "rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "link": "https://collections.smvk.se/carlotta-om/web/object/578404"
+  }
+ ]
+}
