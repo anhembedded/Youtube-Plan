@@ -88,7 +88,7 @@ Giây từng cảnh đo thực tế từ phụ đề `VA-09` (117,3 giây lời 
 TODO → De-risk phase: như video 01 (Results §4 của video 01); thêm: văn phong mới (D-034), độ dài 120,7 giây so với 111,2 giây, tiêu đề khác dạng. Video 02 không đủ để kết luận về văn phong; văn phong thử ở loạt thử (Plan).
 
 ## 5. Kiểm bản dựng (review-video)
-Tự kiểm của trợ lý, không có người kiểm độc lập (D-041). Âm thanh chỉ đo bằng máy, chưa nghe; giao diện ứng dụng chưa xem (việc của owner, Editor-Brief §8).
+Tự kiểm của trợ lý, không có người kiểm độc lập (D-041). Lấy mẫu: 130 khung đã xem (mỗi giây ở 10 giây đầu, mỗi 2 giây sau đó, sau mỗi lần cắt, và giữa mỗi dòng phụ đề); đoạn dài nhất không có khung là 2,0 giây; số đo nhấp nháy, chuyển động, khung đen, hình đứng yên đọc trên mọi khung. Lệnh `check` của `segments.py` (chữ đè mặt người trên từng khung) **chưa chạy**; việc kiểm chữ đè mặt ở trên làm bằng mắt trên các khung đã lấy. Âm thanh chỉ đo bằng máy, chưa nghe; giao diện ứng dụng chưa xem (việc của owner, Editor-Brief §8).
 
 | Bản | sha256 (12 ký tự đầu) | Ngày | Kết luận | Chặn / cao / thấp |
 | :--- | :--- | :--- | :--- | :--- |
