@@ -1,6 +1,6 @@
 # EPIC-007 — Discover ngách Tư duy kỹ sư phần mềm thời AI (AMN-11)
 
-- **Status:** 🟡 In progress — Discover mỏng 0.2 đã kiểm độc lập; chờ owner duyệt Gate 2
+- **Status:** 🟡 In progress — Discover mỏng 0.4 đã kiểm độc lập hai lần; chờ owner duyệt Gate 2
 - **Origin:** Owner, 2026-11-10: ý tưởng bài luận về hiểu lầm khi dùng AI để làm phần mềm, hoặc câu hỏi phỏng vấn, Việt Nam trước; *"hãy discover giúp toi"* (SRC-256, [D-040](../../../Docs/Decisions/D-040_discover-amn11-software-engineering-thinking.md))
 - **North star:** hồ sơ ngách [Niche.md](../../../Docs/Niches/AMN-11_Software-Engineering-Thinking/Niche.md); [Discover của ngách](../../../Docs/Niches/AMN-11_Software-Engineering-Thinking/Research/Discover.md); tiêu chí [Niche-Criteria](../../../Docs/Project-Management/Initiation-phase/Discover/Frameworks/Niche-Criteria.md)
 - **Phases:** Charter: skipped — Clarify 2.2 và D-040 cho phạm vi · Discover: written — output ở thư mục ngách; epic folder chỉ lập kế hoạch và theo dõi

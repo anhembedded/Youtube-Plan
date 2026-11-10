@@ -15,7 +15,7 @@ Trang theo dõi cho owner (tự sinh từ các sổ): [Docs/Status.md](Status.md
 ### 1a. Waiting for the owner
 | Việc | Phương án | Khuyến nghị | Hỏi ngày |
 | :--- | :--- | :--- | :--- |
-| Gate 2 của AMN-11 và các điều đi kèm: ngôn ngữ tiếng Việt (G2), công cụ hoạt hình (Manim hay phương án khác, G4), kênh riêng (DL1), câu chữ C1, AMN-11 chiếm chỗ thứ hai thay AMN-9 (D-040), Q-018 ([Discover AMN-11 §7](Niches/AMN-11_Software-Engineering-Thinking/Research/Discover.md)) | Vào De-risk với góc SL-04 cộng hình SL-06; hoặc chờ; hoặc bỏ | Vào De-risk với góc SL-04, phần hình là hoạt hình mô phỏng (SL-06), thử Manim bằng một đoạn 2 phút; trả lời Q-018 trước; giữ AMN-9 chờ | 2026-11-10 |
+| Gate 2 của AMN-11 và các điều đi kèm: ngôn ngữ tiếng Việt (G2), công cụ hoạt hình (Manim hay phương án khác, G4), kênh riêng (DL1), câu chữ C1, AMN-11 chiếm chỗ thứ hai thay AMN-9 (D-040), Q-018 ([Discover AMN-11 §7](Niches/AMN-11_Software-Engineering-Thinking/Research/Discover.md)) | Vào De-risk với góc SL-04 cộng hình SL-06; hoặc chờ; hoặc bỏ | Vào De-risk với góc SL-04, phần hình là hoạt hình mô phỏng (SL-06); cho phép thử Manim bằng một đoạn 2 phút rồi mới chọn công cụ; trả lời Q-018 trước; giữ AMN-9 chờ | 2026-11-10 |
 | Ảnh chụp thông số kênh YouTube, để kiểm theo [Discover thông số](Niches/AMN-8_Museum-Object-Stories/Research/YouTube-Channel-Settings.md) (EPIC-006C tiêu chí 4) | Gửi ảnh chụp; hoặc bỏ qua bước kiểm | Gửi ảnh chụp: thiết lập sai (ví dụ "made for kids") khó sửa sau khi đăng | 2026-11-05 |
 
 Đã trả lời ngày 2026-11-04: PRO-002 điểm 4, Q-016, đường kiếm tiền (giữ tới Plan), AMN-5 và AMN-7 ([D-016](Decisions/D-016_owner-queue-follow-recommendations.md)).
@@ -56,7 +56,7 @@ Trang theo dõi cho owner (tự sinh từ các sổ): [Docs/Status.md](Status.md
 | [Discover AMN-5 truyện cổ Việt Nam để ngủ](Niches/AMN-5_Vietnamese-Legends-for-Sleep/Research/Discover.md) | 2 Discover (EPIC-003) | 0.1 Độ phủ 20 truyện, mảng video để ngủ |
 | [Discover AMN-8 hiện vật bảo tàng](Niches/AMN-8_Museum-Object-Stories/Research/Discover.md) | 2 Discover (AMN-8, EPIC-004) | 1.4 Gate 2 đã duyệt (2026-11-04) |
 | [Hồ sơ chính thức của kênh AMN-8 (CH-1..CH-10, AX-1..AX-12)](Niches/AMN-8_Museum-Object-Stories/Channel/README.md) | 3 De-risk (AMN-8) | 1.0: tách hồ sơ chính thức khỏi `Research/` (D-024..D-036, SRC-240) |
-| [Discover AMN-11 Tư duy kỹ sư phần mềm thời AI](Niches/AMN-11_Software-Engineering-Thinking/Research/Discover.md) | 2 Discover (AMN-11) | 0.3 Mỏng (D-015): thêm góc hoạt hình mô phỏng; chờ Gate 2 |
+| [Discover AMN-11 Tư duy kỹ sư phần mềm thời AI](Niches/AMN-11_Software-Engineering-Thinking/Research/Discover.md) | 2 Discover (AMN-11) | 0.4 Mỏng (D-015): thêm góc hoạt hình mô phỏng, đã kiểm độc lập hai lần; chờ Gate 2 |
 | [S-1 AMN-8: danh sách 20 hiện vật](Niches/AMN-8_Museum-Object-Stories/Research/S1_object-shortlist.md) | 3 De-risk (AMN-8, EPIC-006A) | Done (2026-11-04): A11 Holds |
 | [Discover tên kênh AMN-8](Niches/AMN-8_Museum-Object-Stories/Research/Channel-Name.md) | 3 De-risk (AMN-8, EPIC-006G) | 0.1: chờ owner chọn |
 | [Discover hình kênh AMN-8](Niches/AMN-8_Museum-Object-Stories/Research/Channel-Art.md) | 3 De-risk (AMN-8, EPIC-006H) | 0.1: bản nháp, chờ owner chọn |

@@ -7,7 +7,7 @@ Nguồn: [Docs/README.md §1a](README.md#1a-waiting-for-the-owner).
 
 | Việc | Phương án | Khuyến nghị | Hỏi ngày |
 | :--- | :--- | :--- | :--- |
-| Gate 2 của AMN-11 và các điều đi kèm: ngôn ngữ tiếng Việt (G2), công cụ hoạt hình (Manim hay phương án khác, G4), kênh riêng (DL1), câu chữ C1, AMN-11 chiếm chỗ thứ hai thay AMN-9 (D-040), Q-018 ([Discover AMN-11 §7](Niches/AMN-11_Software-Engineering-Thinking/Research/Discover.md)) | Vào De-risk với góc SL-04 cộng hình SL-06; hoặc chờ; hoặc bỏ | Vào De-risk với góc SL-04, phần hình là hoạt hình mô phỏng (SL-06), thử Manim bằng một đoạn 2 phút; trả lời Q-018 trước; giữ AMN-9 chờ | 2026-11-10 |
+| Gate 2 của AMN-11 và các điều đi kèm: ngôn ngữ tiếng Việt (G2), công cụ hoạt hình (Manim hay phương án khác, G4), kênh riêng (DL1), câu chữ C1, AMN-11 chiếm chỗ thứ hai thay AMN-9 (D-040), Q-018 ([Discover AMN-11 §7](Niches/AMN-11_Software-Engineering-Thinking/Research/Discover.md)) | Vào De-risk với góc SL-04 cộng hình SL-06; hoặc chờ; hoặc bỏ | Vào De-risk với góc SL-04, phần hình là hoạt hình mô phỏng (SL-06); cho phép thử Manim bằng một đoạn 2 phút rồi mới chọn công cụ; trả lời Q-018 trước; giữ AMN-9 chờ | 2026-11-10 |
 | Ảnh chụp thông số kênh YouTube, để kiểm theo [Discover thông số](Niches/AMN-8_Museum-Object-Stories/Research/YouTube-Channel-Settings.md) (EPIC-006C tiêu chí 4) | Gửi ảnh chụp; hoặc bỏ qua bước kiểm | Gửi ảnh chụp: thiết lập sai (ví dụ "made for kids") khó sửa sau khi đăng | 2026-11-05 |
 
 ## 2. Khoảng cách tới video thử đầu tiên
@@ -73,4 +73,4 @@ Nguồn: [Bảng công việc](../Tasks/README.md).
 | [EPIC-004](../Tasks/epics/EPIC-004_discover-museum-object-stories/README.md) | Discover ngách Câu chuyện một hiện vật bảo tàng (AMN-8) | ✅ Discover xong; Gate 2 đã duyệt (2026-11-04) | De-risk ở EPIC-006 (D-017) |
 | [EPIC-005](../Tasks/epics/EPIC-005_project-operating-system/README.md) | Hệ vận hành dự án (PRO-002) | 🟡 R0 đến R4 xong | R5 chạy thử trên Discover AMN-9, sau De-risk AMN-8 (D-017) |
 | [EPIC-006](../Tasks/epics/EPIC-006_derisk-museum-object-stories/README.md) | De-risk AMN-8: video thử đầu tiên | 🟡 In progress (video 01 đã đăng YouTube, TikTok) | EPIC-006E: đăng Reels, đọc KPI sau e.g. 7 ngày; EPIC-006J: video thử 02 có ghi giờ (D-032); rồi EPIC-006F: Gate 3 |
-| [EPIC-007](../Tasks/epics/EPIC-007_discover-software-engineering-thinking/README.md) | Discover ngách Tư duy kỹ sư phần mềm thời AI (AMN-11) | 🟡 In progress (Discover mỏng 0.2, đã kiểm độc lập) | Owner duyệt Gate 2 AMN-11 |
+| [EPIC-007](../Tasks/epics/EPIC-007_discover-software-engineering-thinking/README.md) | Discover ngách Tư duy kỹ sư phần mềm thời AI (AMN-11) | 🟡 In progress (Discover mỏng 0.4, đã kiểm độc lập hai lần) | Owner duyệt Gate 2 AMN-11 |

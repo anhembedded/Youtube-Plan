@@ -16,7 +16,7 @@
 ## 1. Bảng so sánh, phần 1 (CR-30 đến CR-33)
 | Ứng viên | CR-30 Nhu cầu | CR-31 Cung trống | CR-32 Cầu kế bên | CR-33 Lợi thế owner |
 | :--- | :-: | :-: | :-: | :-: |
-| [AMN-11 Tư duy kỹ sư phần mềm thời AI](../../../../Niches/AMN-11_Software-Engineering-Thinking/Niche.md) | ✅ | ✅ | ✅ | 🟡 |
+| [AMN-11 Tư duy kỹ sư phần mềm thời AI](../../../../Niches/AMN-11_Software-Engineering-Thinking/Niche.md) | ✅ | 🟡 | ✅ | 🟡 |
 | [TP-1 Đời thường Việt Nam xưa](Niche-Screening-2026-11.md) (gồm TP-4, TP-5, DT-3, DT-4, DT-5) | ✅ | ✅ | ✅ | ✅ |
 | [AMN-5 Truyện cổ Việt Nam để ngủ](../../../../Niches/AMN-5_Vietnamese-Legends-for-Sleep/Niche.md) (gồm DT-1, DT-2, N5) | ✅ | ✅ | ✅ | ✅ |
 | [TP-7 Nghề trước và sau AI](Niche-Screening-2026-11.md) | ✅ | ✅ | ✅ | 🟡 |

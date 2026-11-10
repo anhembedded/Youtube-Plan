@@ -37,7 +37,7 @@ Chấm theo Niche-Criteria; phản chứng theo Failure-Traps; kiểm độc l�
 `python3 .github/scripts/check_docs.py`; kiểm độc lập.
 
 ## Resume
-- **Last verified (2026-11-10):** Discover 0.2 sau kiểm độc lập; các sổ cập nhật; bộ kiểm tài liệu chạy.
+- **Last verified (2026-11-10):** Discover 0.4 sau hai lần kiểm độc lập (thêm góc hoạt hình mô phỏng); các sổ cập nhật; bộ kiểm tài liệu chạy.
 - **Unchecked:** tiêu chí 6 (owner quyết Gate 2, G2, DL1, C1, chỗ của AMN-9, Q-018).
 - **Blocker:** chờ owner.
 - **Next action:** ghi quyết định của owner (Gate 2 ở `Docs/README.md` §3); nếu vào De-risk thì lập epic De-risk AMN-11 và kiểm giọng tiếng Việt 30 giây trước video thử.
