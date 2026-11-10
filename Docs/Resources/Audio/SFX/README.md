@@ -28,7 +28,7 @@ Mọi video trong bất kỳ ngách nào khi cần gọi hiệu ứng âm thanh 
 | **`SFX-03`** | `'sea'` | `SFX-03_sea-waves.mp3` | **`-27 dB`** | **Âm nền môi trường (Atmosphere):** Tiếng sóng biển êm đềm vỗ vào mạn thuyền gỗ cổ; dùng làm nền dưới các cảnh hàng hải, bến cảng, hành trình viễn dương. |
 | **`SFX-04`** | `'tick'` | `SFX-04_tick-card.mp3` | **`-22 dB`** | **Chuyển đổi đồ họa / Thẻ thông tin:** Tiếng chạm nhẹ của thẻ gỗ hoặc lật trang giấy tài liệu khi xuất hiện thẻ năm, thẻ chữ tiêu đề hoặc chuyển bố cục. |
 | **`SFX-05`** | `'card'` | `SFX-05_card-close.mp3` | **`-16 dB`** | **Đóng video / Thẻ hiện vật:** Hợp âm piano hoặc cello trầm ấm khi mở thẻ thông tin hiện vật cuối video (`Object Card`), tạo cảm giác trang trọng và trọn vẹn. |
-| **`SFX-06`** | `'ceramic'` | `SFX-06_ceramic-resonance.mp3` | **`-18 dB`** | **Chạm chất liệu gốm / hiện vật vật lý (Chờ owner tạo):** Một tiếng gõ tay cực khẽ, trầm ấm lên thân bình gốm sành men (không leng keng gắt), dùng khi soi chi tiết cốt đất, men gốm hoặc cắt sang hiện vật đối chứng. |
+| **`SFX-06`** | `'ceramic'` | `SFX-06_ceramic-resonance.mp3` | **`-18 dB`** | **Chạm chất liệu gốm / hiện vật vật lý (Đã có):** Một tiếng gõ tay cực khẽ, trầm ấm lên thân bình gốm sành men (không leng keng gắt), dùng khi soi chi tiết cốt đất, men gốm hoặc cắt sang hiện vật đối chứng. |
 
 ---
 

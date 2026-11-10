@@ -128,6 +128,7 @@ def sc2(vo, d):
     m = R.marks(vo, d)
     t_neck = R.at(vo, d, 'bare clay')
     t_foot = R.at(vo, d, 'iron-brown wash')
+    R.sound('ceramic', 0.15, db=2.0)
     R.sound('tick', max(0.05, t_neck - 0.10), db=5.0)
     R.sound('whoosh', max(0.2, m[1] - 0.10), db=3.5)
     R.sound('chime', max(0.05, t_foot - 0.15), db=5.0)
@@ -216,7 +217,7 @@ def sc5(vo, d):
     R.sound('tick', 0.25, db=4.5)
     R.sound('sea', m[1], dur=max(3.0, t_kiln - m[1] + 0.5), db=3.5)
     R.sound('whoosh', max(0.2, t_kiln - 0.2), db=4.0)
-    R.sound('chime', t_kiln + 0.1, db=3.5)
+    R.sound('ceramic', t_kiln + 0.1, db=2.0)
     c = clip('VA-06a_map-north-vn.mp4')
     def map_fn(t):
         return R.rgba(c.next())
@@ -242,7 +243,7 @@ def sc6(vo, d):
     R.sound('sea', 0.0, dur=max(3.0, d - 0.4), db=3.0)
     for ts in (t_th, t_jv, t_jp): R.sound('tick', max(0.05, ts - 0.1), db=5.0)
     R.sound('whoosh', max(0.2, t_cut - 0.2), db=4.0)
-    R.sound('chime', t_cut + 0.15, db=3.5)
+    R.sound('ceramic', t_cut + 0.15, db=2.0)
     c = clip('VA-06_map-distribution.mp4')
     def atlas_fn(t):
         return R.rgba(c.next())
@@ -262,7 +263,7 @@ def sc6(vo, d):
 def sc7(vo, d):
     t_buy = R.at(vo, d, 'distant buyers')
     R.sound('whoosh', 0.05, db=4.0)
-    R.sound('tick', 0.25, db=4.5)
+    R.sound('ceramic', 0.25, db=2.0)
     def f(t):
         fr = _split_ming_vs_vn(t, d)
         _scrim_top(fr, 145)
@@ -316,7 +317,7 @@ def sc8(vo, d):
     return f
 
 def _end_card():
-    """CH-9 / D-033 / Option 1 museum closing card clearly distinguishing real museum data vs AI voice."""
+    """CH-9 / D-033 / Option 1 museum closing card clearly distinguishing real museum data vs AI voice (no 'Verified' badge / 'no AI' phrase)."""
     L = Image.new('RGBA', (R.W, R.H), R.BG + (255,))
     dr = ImageDraw.Draw(L)
     dr.rounded_rectangle([120, 560, 960, 1260], radius=20, fill=(24, 28, 34, 255), outline=R.CARD_LINE + (255,), width=3)
@@ -324,11 +325,11 @@ def _end_card():
     dr.text((540, 718), 'Vietnam, 1500s–1600s · Stoneware · 23 × 21.8 cm', font=ImageFont.truetype(R.BOLD(), 32), fill=R.WHITE + (255,), anchor='mm')
     dr.text((540, 774), 'The Cleveland Museum of Art · Acc. 1998.285', font=ImageFont.truetype(R.REG(), 32), fill=R.CARD + (255,), anchor='mm')
     dr.line([(180, 832), (900, 832)], fill=R.CARD_LINE + (180,), width=2)
-    dr.text((540, 888), 'VERIFIED SOURCES & AUTHENTICITY', font=ImageFont.truetype(R.BOLD(), 30), fill=R.GOLD + (255,), anchor='mm')
-    dr.text((540, 950), 'Facts: Real museum & wreck records', font=ImageFont.truetype(R.BOLD(), 31), fill=R.WHITE + (255,), anchor='mm')
+    dr.text((540, 888), 'SOURCES & PRODUCTION', font=ImageFont.truetype(R.BOLD(), 30), fill=R.GOLD + (255,), anchor='mm')
+    dr.text((540, 950), 'Facts: Real museum & shipwreck records', font=ImageFont.truetype(R.BOLD(), 31), fill=R.WHITE + (255,), anchor='mm')
     dr.text((540, 996), '(Cleveland · V&A London · MIA · Hoi An)', font=ImageFont.truetype(R.REG(), 28), fill=R.CARD + (235,), anchor='mm')
-    dr.text((540, 1068), 'Visuals: Real museum & archival photos · Zero AI images', font=ImageFont.truetype(R.BOLD(), 29), fill=R.WHITE + (255,), anchor='mm')
-    dr.text((540, 1136), 'Audio: AI narration from human-researched script', font=ImageFont.truetype(R.REG(), 30), fill=R.CARD + (240,), anchor='mm')
+    dr.text((540, 1068), 'Photos: Real museum & archival artifacts (CC0 / PD)', font=ImageFont.truetype(R.BOLD(), 29), fill=R.WHITE + (255,), anchor='mm')
+    dr.text((540, 1136), 'Narration: AI voice (from human-researched script)', font=ImageFont.truetype(R.REG(), 30), fill=R.CARD + (240,), anchor='mm')
     dr.text((540, 1196), 'Full citations in description & pinned comment', font=ImageFont.truetype(R.REG(), 27), fill=R.GOLD + (225,), anchor='mm')
     return L
 
@@ -340,7 +341,7 @@ def sc9(vo, d):
     t_foot = R.at(vo, d, 'brown-washed foot')
     speech_end = max(m[1] + 2.5, d - 4.0)
     R.sound('whoosh', 0.05, db=3.5)
-    R.sound('tick', max(0.2, t_neck - 0.1), db=4.5)
+    R.sound('ceramic', max(0.2, t_neck - 0.1), db=2.0)
     R.sound('tick', max(0.2, t_foot - 0.1), db=4.5)
     R.sound('card', max(0.5, speech_end - 0.2), db=4.0)
     K = [(0, J4_UPPER), (speech_end, J4_WIDE)]

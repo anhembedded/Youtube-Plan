@@ -25,7 +25,7 @@ Chỉ ghi số đo thật; ước tính ghi rõ là ước tính.
 | Khâu | Phút | Ghi chú |
 | :--- | :--- | :--- |
 | Tìm nguồn, lập Brief, viết S-3 và tự kiểm 2 lăng kính | — | Trợ lý thực hiện từ dữ liệu bảo tàng CC0 (`SRC-270`..`SRC-275`) |
-| Dựng và xuất bản cuối | ~6 (máy chạy) | Đã xuất `final/amn8-03-vietnam-covered-jar-v1.mp4` (31,74 MiB, 1080×1920, BT.709, 30 fps, `-14.6 LUFS`, True Peak `-4.0 dBFS`, `32` lượt SFX, `c2pa = 0`) + `Publish-Pack.md` |
+| Dựng và xuất bản cuối | ~6 (máy chạy) | Đã xuất `final/amn8-03-vietnam-covered-jar-v1.mp4` (31,73 MiB, 1080×1920, BT.709, 30 fps, `-14.6 LUFS`, True Peak `-4.2 dBFS`, `33` lượt SFX gồm `SFX-06`, `c2pa = 0`) + `Publish-Pack.md` |
 | Credit ElevenLabs | 1.425 ký tự (233 từ) | Số ký tự đầu vào thực tế tại §4 của `S3_facts-and-script.md` |
 
 ## 2a. Khác video 01 và 02 ở hình và tiếng (để đọc số liệu cho đúng)
