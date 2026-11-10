@@ -1,6 +1,6 @@
-# D-047 — AMN-8: thử lời mời tương tác trong video, xen kẽ có và không có, từ video kế tiếp
+# D-049 — AMN-8: thử lời mời tương tác trong video, xen kẽ có và không có, từ video kế tiếp
 
-**Scope:** AMN-8, mọi video chưa có brief; thay yêu cầu PB-16 của video 01 và 02 ("không lời kêu gọi follow")
+**Scope:** AMN-8, mọi video chưa có brief (video 03 đã dựng xong nên chưa tính); thay yêu cầu PB-16 của video 01 và 02 ("không lời kêu gọi follow")
 **Date:** 2026-11-10
 **Status:** Accepted
 **Decided by:** The owner: *"chọn B"* (chat, 2026-11-10), trả lời ba phương án do trợ lý nêu, trong đó trợ lý đề xuất B.
