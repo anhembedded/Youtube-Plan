@@ -430,7 +430,7 @@ _ABBR = r'(?<!\bMr\.)(?<!\bMrs\.)(?<!\bMs\.)(?<!\bDr\.)(?<!\bSt\.)(?<!\bNo\.)(?<
 def sentences(t):
     """Sentences of a voice-over; abbreviations (Mr., Dr., St., No., ca., c., single initials) and curly quotes handled."""
     t = t.replace('\u201c', '"').replace('\u201d', '"').replace('\u2019', "'")
-    return [s for s in re.split(r'(?<=[.?!]")\s+|' + _ABBR + r'(?<=[.?!])\s+(?=[A-Z0-9"])', t) if s]
+    return [s for s in re.split(r'(?<=[.?!]")\s+|' + _ABBR + r'(?<=[.?!])\s+(?=[A-ZÀÁÂÃÈÉÊÌÍÒÓÔÕÙÚĂĐĨŨƠƯẠ-Ỹ0-9"])', t) if s]
 _ALIGN = {}   # voice-over text of a segment -> [(char offset of a word, second in the segment)], set from an SRT
 def _time_of(vo, dur, pos):
     words = _ALIGN.get(vo)
