@@ -52,7 +52,7 @@ Trạng thái: Met, Partly, Not yet, Waiting. Tách rõ thành **1.1. Quy tắc 
 ### 1.2. Quy tắc theo loại hiện vật và riêng của Video 04 (`hokusai-red-fuji-2026`: không chép máy móc sang video khác)
 | ID | Requirement (riêng của tranh khắc gỗ `1930.189`) | Answers | Check | Status |
 | :--- | :--- | :--- | :--- | :--- |
-| PB-8 | **[Ranh giới dữ kiện]** Điều "vân gỗ in lên giấy" chỉ nêu khi có nguồn thứ hai ngoài bản ghi của Cleveland; không viết rằng họa sĩ cố ý để lộ vân gỗ (hồ sơ không ghi); không nêu số bản in, giá hay độ hiếm khi chưa có nguồn | R-14, R-17, CH-7 | Bảng dữ kiện F-n của S-2 | Not yet |
+| PB-8 | **[Ranh giới dữ kiện]** Điều "vân gỗ in lên giấy" là lời của Cleveland về bản in của họ (SRC-291), nên chỉ nêu kèm "the Cleveland museum says" và không nói mọi bản in đều có; không viết rằng họa sĩ cố ý để lộ vân gỗ (hồ sơ không ghi); không nêu số bản in, giá hay độ hiếm khi chưa có nguồn | R-14, R-17, CH-7 | Bảng dữ kiện F-n của S-2 | Waiting: chưa có nguồn độc lập thứ hai |
 | PB-9 | **[Đa dạng dạng chuyện]** Dạng chuyện lộ công đoạn làm ra, khác dạng của video 01, 02 và 03 | R-16 | S-2 §2, so với video trước | Not yet |
 | PB-24 | **[Hình chứng minh lời hứa]** Lời nói về vân gỗ đi kèm cận cảnh thật của chính bức tranh (ảnh cỡ lớn của Cleveland, cắt đúng chỗ có vân), không đồ họa vẽ lại; nếu cần hình thứ hai để so (bản khắc, khuôn gỗ) thì dùng ảnh CC0 hay miền công cộng có nguồn (D-047) | AX-6, CH-9 | S-2 §7 và bản dựng | Not yet |
 | PB-27 | **[Loại hiện vật: tranh một tờ, ba ảnh chụp]** Ảnh ngang 3:2 phải đi vào khung dọc: lia theo đường thẳng và cận cảnh từ toàn cảnh, không cắt nhảy; giữ màu gốc (đỏ và xanh Phổ) | AX-12, CH-8 | `segments.py`; ảnh tờ | Not yet |
@@ -109,6 +109,7 @@ Trạng thái: Met, Partly, Not yet, Waiting. Tách rõ thành **1.1. Quy tắc 
 | AC6 | Như O5 | Như O5 | Cả loạt thử |
 
 ## 3. Open points
-- Cần nguồn thứ hai cho điều vân gỗ (một bảo tàng khác hoặc tài liệu về kỹ thuật in): nếu không có, đổi góc kể (PB-8).
+- **Nguồn thứ hai cho vân gỗ (tìm 2026-11-10): chưa có.** Tìm trên web chỉ thấy bản ghi của Cleveland nói điều này; bản ghi của Met và British Museum về cùng bức tranh dùng niên đại khác (khoảng 1830 đến 1832; 1831) và không nhắc vân gỗ; chỉ một trang bán tranh nói vân gỗ đôi khi in lên giấy (không dùng, nguồn thương mại). Nguồn về kỹ thuật in (blog của British Museum, mục *ita bokashi* của Columbia) mới thấy qua kết quả tìm, chưa đọc hết. Hướng: giữ góc vân gỗ như lời của Cleveland, hoặc đổi sang góc "màu đỏ chuyển sắc được tạo trên khuôn gỗ" nếu đọc nguồn kỹ thuật xong có đủ hai nguồn (PB-1, PB-8).
+- Niên đại: Cleveland ghi *early 1830s*, Met *ca. 1830–32*, British Museum *1831*; kịch bản chỉ nói "early 1830s".
 - Theo [D-041](../../../../Decisions/D-041_amn11-gate2-pass-to-derisk.md), các kiểm độc lập bằng trợ lý đang tạm ngưng; trợ lý tự kiểm hai lăng kính.
 - Bản tiếng Việt (D-048): owner chưa chọn video nguồn; nếu chọn video này thì dùng thư mục `vi/` theo Video-Workflow §5.

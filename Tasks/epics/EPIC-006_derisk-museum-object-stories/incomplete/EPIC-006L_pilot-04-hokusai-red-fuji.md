@@ -26,7 +26,7 @@ Video 04 đổi dạng chuyện (R-16) và mở nhóm có lời mời của phé
 | `Docs/Niches/AMN-8_Museum-Object-Stories/Videos/hokusai-red-fuji-2026/` | Thư mục video 04 |
 
 ## Resume (optional; while unfinished)
-- **Last verified (2026-11-10):** brief v0.1 và Results mở; chưa có dữ kiện hay kịch bản.
+- **Last verified (2026-11-10):** brief v0.1 và Results mở; bản ghi Cleveland đọc qua API (SRC-291); tìm nguồn thứ hai cho vân gỗ: chưa có (Met, British Museum không nhắc); chưa có kịch bản.
 - **Unchecked:** tiêu chí 1 đến 4.
 - **Blocker:** không; owner có thể đổi hiện vật (D-050).
-- **Next action:** tìm nguồn thứ hai cho vân gỗ, lập bảng F-n, viết kịch bản.
+- **Next action:** đọc nguồn về kỹ thuật in (British Museum, Columbia ita bokashi) để chọn góc (vân gỗ như lời Cleveland, hoặc màu chuyển sắc), rồi lập bảng F-n và viết kịch bản.
