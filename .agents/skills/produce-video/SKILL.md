@@ -47,7 +47,7 @@ flowchart TD
 
 (Posting: `.agents/skills/publish-video/SKILL.md` takes over once the owner accepts the cut.)
 
-**Language tracks (D-048):** one brief, one SC table and one VA register per video; the English cut is the source and a Vietnamese cut lives in `vi/` of the video folder, with its own script, on-screen text, voice, SRT, cut, Publish-Pack and `Results.md` (`Video-Workflow.md` §5). Vietnamese text is a remake, never a literal translation, and every fact still traces to its `F-n`.
+**Language tracks (D-048):** one brief, one SC table and one VA register per video; the English cut is the source and a Vietnamese cut lives in `vi/` of the video folder, with its own script, on-screen text, voice, SRT, cut, Publish-Pack and `Results.md` (`Video-Workflow.md` §5). Vietnamese text is a remake, never a literal translation, and every fact still traces to its `F-n`; follow `.agents/skills/adapt-video-vietnamese/SKILL.md` for the script, the name table and the checks.
 
 ## 3. Verification
 - `python3 .github/scripts/status_page.py`, then `python3 .github/scripts/check_docs.py` pass; `editor_brief.py --check` proves the SC, VA, file names and brief agree.

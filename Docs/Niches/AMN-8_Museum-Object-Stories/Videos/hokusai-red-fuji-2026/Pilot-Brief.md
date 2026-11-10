@@ -2,11 +2,11 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.2 (2026-11-10): thêm kịch bản S-2 bản 0.2 và trạng thái các PB · 0.1 (2026-11-10) |
-| Status | **Có kịch bản bản 0.2, đã tự kiểm**; chờ owner duyệt |
+| Version | 0.3 (2026-11-10): kịch bản S-2 bản 0.3 sau vòng rà lại · 0.2 (2026-11-10): thêm kịch bản S-2 bản 0.2 và trạng thái các PB · 0.1 (2026-11-10) |
+| Status | **Owner đã duyệt kịch bản bản 0.3** (2026-11-10); đang dựng mẫu |
 | Task | Video 04 của [AMN-8](../../Niche.md), nhịp D-038; thuộc nhóm có lời mời tương tác ([D-049](../../../../Decisions/D-049_amn8-cta-ab-test.md)) |
 | Subject | Hiện vật số 13 của [S-1](../../Research/S1_object-shortlist.md): *South Wind, Clear Sky (Red Fuji)*, Cleveland `1930.189`, Hokusai, đầu thập niên 1830, tranh khắc gỗ, 25,6 × 37,5 cm, CC0 |
-| Next step | Owner duyệt [S2_facts-and-script.md](S2_facts-and-script.md); rồi dựng mẫu, giọng, bản cuối ([Video-Workflow](../../Workflow/Video-Workflow.md) bước 4 đến 9) |
+| Next step | Dựng mẫu theo [S2_facts-and-script.md](S2_facts-and-script.md); rồi giọng, bản cuối ([Video-Workflow](../../Workflow/Video-Workflow.md) bước 4 đến 9) |
 
 **Hiện vật của video này:** *South Wind, Clear Sky, from Thirty-Six Views of Mount Fuji*, Nhật Bản, thời Edo, đầu thập niên 1830 (`early 1830s`); tranh khắc gỗ in màu; The Cleveland Museum of Art, số hiệu **1930.189**, [trang hiện vật](https://clevelandart.org/art/1930.189). Hồ sơ bảo tàng ghi: *"During the printing process, the natural grain of the cherry wood printing block was imprinted onto the paper along with the red-colored dye."* (trường `did_you_know` của bản ghi). Nguồn gốc: Yamanaka & Co. bán cho Edward L. Whittemore; Whittemore di tặng bảo tàng 1930 (trước 1970, đạt quy tắc của S-1). Ảnh: 3 góc chụp CC0 (cỡ lớn 3.400 × 2.329 px).
 
@@ -41,7 +41,7 @@ Trạng thái: Met, Partly, Not yet, Waiting. Tách rõ thành **1.1. Quy tắc 
 | PB-15 | Kiểm 2 lăng kính (dữ kiện & chính sách; người xem & biên tập) tối đa 2 vòng trước khi owner xem (tự kiểm theo D-041) | R-17, C5 c, D-035, D-041, CH-7 | S-2 §9, §10 | Met: tự kiểm hai lăng kính ở S-2 §10, ghi rõ không có người kiểm độc lập (D-041) |
 | PB-16 | **Nhóm CÓ lời mời (D-049):** một dòng mời trong cảnh cuối (câu hỏi mời bình luận và lời hứa video sau, khoảng 3 giây, không "like và subscribe", cùng khuôn chữ với các video có lời mời); video 04 không có lời mời nên video 04 thuộc nhóm có | KPI-3, A12, R-12 | Đọc kịch bản | Met: nhóm có lời mời, hai câu cuối của SC-8 (D-049) |
 | PB-17 | Giọng AI đọc đúng tên riêng bằng IPA; chỉ dùng thẻ giọng đã chấp nhận | R-8, KPI-2, AX-10, CH-8 | S-2 §3, §4 | Partly: IPA cho Hokusai và Fuji trong §4; nghe sau khi có giọng |
-| PB-18 | Mọi tài nguyên có một dòng nguồn và giấy phép, mỗi cái một mã VA-n | C1, C7, DS-1 | S-2 §7 | Partly: VA-01 đến VA-03 có file; VA-04 đến VA-06 dựng lúc làm mẫu |
+| PB-18 | Mọi tài nguyên có một dòng nguồn và giấy phép, mỗi cái một mã VA-n | C1, C7, DS-1 | S-2 §7 | Partly: VA-01 đến VA-03, VA-07, VA-08 có file (CC0 của Cleveland); VA-04 đến VA-06 dựng lúc làm mẫu |
 | PB-19 | Chữ nằm trong vùng an toàn `[120, 960]`; không che chi tiết đã khai báo bảo vệ | KPI-1, KPI-2, C5 e, C5 f, CH-8 | `segments.py check` | Not yet: `segments.py check` sau khi dựng |
 | PB-20 | Khâu dựng thuê ngoài dự phòng khi không dựng bằng công cụ kênh | R-19, C1, C7, AC3 (D-021) | Editor-Brief §8 | Không dùng: dựng bằng công cụ kênh (D-028, D-030) |
 | PB-21 | Khác video liền trước về cấu trúc cảnh, câu mở và chữ tiêu đề | R-14, R-17, C5 b (SRC-189), CH-7 | So với Video 04 | Met: mở bằng cận chi tiết trong hình quen thuộc, khác video 03 (truy tìm nguồn gốc) |

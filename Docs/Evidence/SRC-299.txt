@@ -1,0 +1,6 @@
+SRC-299: Từ điển Hán Nôm (hvdic.thivien.net): ví dụ tra chữ 北, âm Hán Việt bắc, bối, bội; một chữ có nhiều âm
+URL: https://hvdic.thivien.net/whv/%E5%8C%97
+Ngày tải: 2026-11-10 (curl, kiểm TLS bình thường)
+Ghi chú: văn bản trích tự động, chỉ giữ đoạn dùng.
+
+ Tra từ: 北 - Từ điển Hán Nôm 文 V Tra Hán Việt Tra Nôm Tra Pinyin Có 3 kết quả: bắc • bối • bội 北 Âm Hán Việt: bắc , bối , bội Tổng nét: 5 Bộ: tỷ 匕 (+3 nét) Lục thư: hội ý Hình thái: ⿰ 土 匕 Nét bút: 丨一一ノフ Thương Hiệt: LMP (中一心) Unicode: U+5317 Độ thông dụng trong Hán ngữ cổ: rất cao Độ thông dụng trong tiếng Trung hiện đại: rất cao Âm đọc khác Âm Quan thoại: běi ㄅㄟˇ , bèi ㄅㄟˋ Âm Nôm: bác , bắc , bấc , bước Âm Nhật (onyomi): ホク (hoku) Âm Nhật (kunyomi): きた (kita) Âm Hàn: 북 , 배 Âm Quảng Đông: baak1 , bak1 Tự hình 5 Dị thể 3 背 北 𧉥 Không hiện chữ? Chữ gần giống 1 北 Không hiện chữ? Một số bài thơ có 

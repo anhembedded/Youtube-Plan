@@ -139,3 +139,12 @@ Các trang web dùng làm nguồn (`Docs/README.md` §7) được tải về ng�
 **Chưa lưu:** các nguồn không có link (SRC-11 đến SRC-15, SRC-18, SRC-20, SRC-23 đến SRC-26), các bài báo 2021 của vụ Ngao Thái (SRC-32 đến SRC-38, vụ đã bỏ), ảnh chụp màn hình và tin nhắn của owner (SRC-52, SRC-53), và SRC-42 (aqscls.com, lỗi chứng chỉ TLS).
 
 Quan sát khi lưu: tiêu đề hiện tại của SRC-6 là "Disclosing use of GenAI content", khác tên "altered or synthetic content" mà các tài liệu cũ dùng; nội dung xem [S-5 v2 §2](../Niches/AMN-1_Extreme-Survival/Videos/baiyin-2021/S5_youtube-studio-audit.md).
+| SRC-291 | https://openaccess-api.clevelandart.org/api/artworks/?accession_number=1930.189 | 200 | .json (trích đoạn dùng) | 34bd17abfa08839a |
+| SRC-296 | https://collectionapi.metmuseum.org/public/collection/v1/objects/55736 | 200 | .json (trích đoạn dùng) | 5b27d4b47eebe0ca |
+| SRC-297 | https://openaccess-api.clevelandart.org/api/artworks/?accession_number=1917.835 và 1917.836 | 200 | .json (trích đoạn dùng) | 5c979c95e8f33225 |
+| SRC-292 | https://www.vam.ac.uk/articles/japanese-woodblock-prints-ukiyo-e | 200 | .txt (trích đoạn dùng) | 4be92f6c78486ec1 |
+| SRC-293 | https://www.loc.gov/loc/lcib/0109/ukiyoe.html | 200 | .txt (trích đoạn dùng) | ccddfcdfb9bce54f |
+| SRC-294 | https://www.loc.gov/exhibits/ukiyo-e/intro.html | 200 | .txt (trích đoạn dùng) | 092b87cfdff5b114 |
+| SRC-295 | https://projects.mcah.columbia.edu/jaanus/node/3720 | 200 | .txt (trích đoạn dùng) | 67951eaf6a26c2a4 |
+| SRC-298 | https://backlothelp.netflix.com/hc/en-us/articles/220447048-Vietnamese-Timed-Text-Style-Guide | 200 | .txt (trích đoạn dùng) | 1ef7a556dcccea1d |
+| SRC-299 | https://hvdic.thivien.net/whv/%E5%8C%97 | 200 | .txt (trích đoạn dùng) | eb7d005fa5f60eb1 |
