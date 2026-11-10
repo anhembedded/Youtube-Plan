@@ -80,7 +80,7 @@ Trang theo dõi cho owner (tự sinh từ các sổ): [Docs/Status.md](Status.md
 | [Văn phong của kênh AMN-8](Niches/AMN-8_Museum-Object-Stories/Research/Tone-Discover.md) | 3 De-risk (AMN-8, EPIC-006J) | 0.1: owner chọn OPT-A (D-034) |
 | [Kết quả video thử 02 AMN-8 (bình phong namban)](Niches/AMN-8_Museum-Object-Stories/Videos/namban-screen-2026/Results.md) | 3 De-risk (AMN-8, EPIC-006J) | Draft: bảng giờ làm, chưa có số đo |
 | [Brief video 03 AMN-8 (hũ gốm Việt Nam 1998.285)](Niches/AMN-8_Museum-Object-Stories/Videos/vietnam-covered-jar-2026/Pilot-Brief.md) | 3 De-risk / chuẩn bị Loạt thử (AMN-8) | 0.1: đủ PB 1.1 & 1.2, AX-1..AX-12 |
-| [S-3 AMN-8: dữ kiện và kịch bản video 03](Niches/AMN-8_Museum-Object-Stories/Videos/vietnam-covered-jar-2026/S3_facts-and-script.md) | 3 De-risk / chuẩn bị Loạt thử (AMN-8) | Bản 0.1: tự kiểm 2 lăng kính (D-041); chờ owner duyệt |
+| [S-3 AMN-8: dữ kiện và kịch bản video 03](Niches/AMN-8_Museum-Object-Stories/Videos/vietnam-covered-jar-2026/S3_facts-and-script.md) | 3 De-risk / chuẩn bị Loạt thử (AMN-8) | Bản 0.2: đã sửa sau review đối chứng nguồn; chờ owner duyệt & quyết định YouTube AI use |
 | [Kết quả video 03 AMN-8 (hũ gốm Việt Nam)](Niches/AMN-8_Museum-Object-Stories/Videos/vietnam-covered-jar-2026/Results.md) | 3 De-risk / chuẩn bị Loạt thử (AMN-8) | Draft: sẵn bảng giờ làm |
 | [AMN-5 Vietnamese Legends for Sleep](Niches/AMN-5_Vietnamese-Legends-for-Sleep/Niche.md) | 2 Discover | 0.1 Ứng viên 1 |
 | [AMN-6 Asia Through Old Travelogues](Niches/AMN-6_Asia-Through-Old-Travelogues/Niche.md) | 2 Discover | 0.1 Ứng viên 2, chờ |
