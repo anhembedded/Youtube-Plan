@@ -528,6 +528,7 @@ Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. R
 | SRC-272 | Ảnh chụp Analytics TikTok của video thử 02 (bản v9) sau khoảng 2 giờ: 18 lượt xem, thời gian xem trung bình 3,54 giây, 0 người theo dõi; lưu ở `Docs/Evidence/SRC-272.txt` (mã đổi từ SRC-265 do trùng) | Số đo của owner, trợ lý ghi | 2026-11-07 |
 | SRC-273 | Ảnh chụp YouTube Studio của kênh Objects of Asia, tab Overview, 28 ngày tới 2026-11-09: 412 lượt xem, 4,3 giờ xem, +2 sub; hai video 254 và 156 lượt xem; lưu ở `Docs/Evidence/SRC-273.png` | Số đo của owner | 2026-11-10 |
 | SRC-274 | Owner trong chat: *"back lại kệ asia obj đi, phân tích, cần gì thì nói tui chụp tiếp. tui cũng chưua biết là 2 vic đó có tiếp cận được thị trường nước ngoaoif chưua"* | The owner | 2026-11-10 |
+| SRC-275 | Hai ảnh chụp YouTube Studio của kênh Objects of Asia, 28 ngày tới 2026-11-09: tab Content (nguồn xem Shorts: Shorts feed 89,1%, tìm kiếm 3,4%; ở lại xem 62,7%, lướt qua 37,3%) và tab Audience (210 người xem trong tháng, 99,5% người mới, +2 sub); lưu ở `Docs/Evidence/SRC-275a.png` và `SRC-275b.png`; chưa có mục quốc gia | Số đo của owner | 2026-11-10 |
 | SRC-74 | Podcastor, "How to Start a True Crime YouTube Channel" — https://podcastor.ai/blog/how-to-start-a-true-crime-youtube-channel | Hướng dẫn của công ty bán công cụ (Assumption) | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-74.txt); nguồn an toàn hơn và cảnh báo AP, Reuters |
 
 ## 8. Case studies (Hồ sơ tình huống thực chiến)

@@ -47,7 +47,7 @@ So sánh số liệu với video 01 thì nhớ video 02 khác nhiều thứ cùn
 - **Ý nghĩa:** Khớp 100% với phán đoán của owner: trên điện thoại di động, khung hình toàn cảnh `WIDE` làm 300+ nhân vật thu bé lại còn ~10px, người xem không thấy rõ chủ thể sau 2 giây nên lướt qua (swipe away). Đây là căn cứ thực nghiệm quyết định nâng cấp lên bản **v10** (zoom cận cảnh 4x vào đường phố).
 
 ### 3.1a. YouTube Shorts, đọc ngày 2026-11-10 (SRC-273)
-Ảnh chụp YouTube Studio (Overview, 28 ngày tới 9/11): video này đăng 2026-11-08, 254 lượt xem trong bảng (thẻ "Latest content" ghi 257, lệch do thời điểm cập nhật), thời lượng xem trung bình 0:59 (49,3% của khoảng 2:00). Bản nào được đăng lên YouTube: TODO owner xác nhận (v10 theo hồ sơ dựng). Chưa có KPI-1 (cần "Viewed vs. swiped away"), chia sẻ và lưu. Phân tích đối chiếu với video 01 và với KPI e.g.: [Docs/README.md §1a](../../../../README.md) và phần trả lời trong chat 2026-11-10.
+Ảnh chụp YouTube Studio (Overview, 28 ngày tới 9/11): video này đăng 2026-11-08, 254 lượt xem trong bảng (thẻ "Latest content" ghi 257, lệch do thời điểm cập nhật), thời lượng xem trung bình 0:59 (49,3% của khoảng 2:00). Bản nào được đăng lên YouTube: TODO owner xác nhận (v10 theo hồ sơ dựng). KPI-1 cả kênh, hai video gộp: ở lại xem 62,7%, lướt qua 37,3% (SRC-275); chưa tách theo video. Chưa có chia sẻ và lưu. Phân tích đối chiếu với video 01 và với KPI e.g.: [Docs/README.md §1a](../../../../README.md) và phần trả lời trong chat 2026-11-10.
 
 ### 3.2. Số liệu tổng kết 7 ngày (Bản hoàn thiện v10 trên 3 nền tảng)
 TODO → De-risk phase: cập nhật sau 7 ngày đăng bản v10.
