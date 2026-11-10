@@ -29,7 +29,7 @@ WIDE = R.wide(PRINT)
 def wide(push): return R.wide(PRINT, push)
 M1 = (2450, 1000, 2400)                # medium view of the mountain (40 % of the print width), no empty band under the print
 G1 = (2500, 1350, 1300)                # grain of the red body, about 1.5x enlargement of the print JPEG
-G2A, G2B = (2700, 1500, 1100), (2700, 1500, 900)    # grain inside the red body, away from the sky and the trees (about 2x enlargement at the end)
+G2A, G2B = (2250, 1550, 1400), (2250, 1550, 1200)    # grain with the oval knots, inside the red body (about 1.6x enlargement at the end)
 SNOW, SLOPE = (2450, 900, 2200), (2450, 1550, 2200)  # pan from the snow streaks down the red slope
 SPOT_RED = (1650, 950, 3300, 2000)     # the red slope (R.spot, print pixels)
 BLK_WIDE = R.wide(BLOCK_B); BLK_WIDE_A = R.wide(BLOCK_A)
@@ -101,6 +101,9 @@ def sc5(vo, d):
         rot = Image.new('RGBA', (300, 60), (0, 0, 0, 0)); ImageDraw.Draw(rot).text((150, 30), '25.6 CM', font=f_dim, fill=(222, 180, 90, 245), anchor='mm')
         rot = rot.rotate(90, expand=True); lab.alpha_composite(rot, (x0 - 100, int(top + sh / 2 - rot.height / 2)))
         R.put(fr, lab, R.fade(t, 0.5, d + 1))
+        k = 1 + 0.04 * R.ease(t / d)       # a slow 4 % push on the drawing, so the card is never a dead picture (RE-6)
+        fr = fr.resize((int(R.W * k), int(R.H * k)), Image.LANCZOS); l, tp = (fr.width - R.W) // 2, (fr.height - R.H) // 2 + 60
+        fr = fr.crop((l, tp, l + R.W, tp + R.H))
         R.put(fr, R.text('THE WHOLE PRINT', 'title', cy=TITLE_Y), R.fade(t, 0.2, d + 1)); return fr
     return f
 
