@@ -7,7 +7,7 @@
 | Hiện vật | [Cleveland 1998.285](https://clevelandart.org/art/1998.285) (`1998.285`, `.a`, `.b`), số 2 của [S-1](../../Research/S1_object-shortlist.md); owner chọn (2026-11-10) |
 | Vì sao làm | Đưa mạch hiện vật Việt Nam (`DS-2`, `DS-10`) trở lại theo quy tắc đa dạng (`R-16`: tượng Champa → bình phong Nhật → gốm Việt), tiếp tục đo giờ làm (`KPI-7`) và kiểm chứng câu mở dạng truy xuất nguồn gốc |
 | Ai điền | Owner báo số phút sau mỗi khâu của mình; trợ lý ghi ngay. Thời gian máy chạy trợ lý ghi riêng, không tính vào giờ owner |
-| Next step | Owner xem bản cuối [final/amn8-03-vietnam-covered-jar-v1.mp4](final/amn8-03-vietnam-covered-jar-v1.mp4), mở [Publish-Pack.md](Publish-Pack.md) để đăng lên 3 nền tảng, rồi báo số phút đọc duyệt/tạo giọng/xem/đăng vào bảng §1 |
+| Next step | Sửa 5 lỗi mức cần sửa (và cân nhắc 4 lỗi mức nhỏ) từ vòng kiểm bản dựng ngày `2026-11-11` trên `v1` (`7a670e97ada7`), xuất bản `v2`, kiểm lại bản dựng, rồi owner xem trên điện thoại và mở [Publish-Pack.md](Publish-Pack.md) |
 
 Chỉ ghi số đo thật; ước tính ghi rõ là ước tính.
 
@@ -33,6 +33,13 @@ Video 03 là hiện vật Việt Nam thứ hai (sau tượng Đồng Dương c�
 - **Loại vật & Chất liệu:** Hũ gốm men hoa lam (1500s–1600s) có ba góc ảnh CC0 riêng (`1998.285`, `1998.285.a`, `1998.285.b`), kết hợp đối chiếu trực quan bằng ảnh bảo tàng thật cùng thời kỳ: bình sứ hoa lam nhà Minh `1917.13` (`VA-12`), bình gốm Chu Đậu thế kỷ 15 (`VA-13`), đĩa gốm tàu đắm Cù Lao Chàm (`VA-14`) và ảnh tư liệu phố Bangkok năm 1948 (`VA-15`), không phải tượng đá đơn (Video 01) hay bình phong đại cảnh (Video 02).
 - **Kiểu câu mở (`PB-3`):** Mở đầu bằng nghịch lý nguồn gốc (*"acquired at a Bangkok flea market by 1950"* $\rightarrow$ trông như gốm Trung Quốc nhưng là gốm Việt Nam).
 - **Khung hình 0–2s (`AX-1`):** Áp dụng ngay bài học `SRC-269` từ Video 02 — dùng khung trung-cận tràn 100% khung dọc 9:16 ngay từ giây 0.0s.
+
+## 2b. Kiểm bản dựng
+Theo quy trình kiểm bản dựng độc lập của dự án (`D-041`: mọi vòng kiểm của trợ lý — kể cả phiên tách ngữ cảnh theo yêu cầu của owner — đều là tự kiểm/tiền kiểm, chưa thay thế vòng owner xem trên điện thoại):
+
+| Phiên bản | SHA-256 (12) | Ngày | Kết luận | Chặn / Cần sửa / Nhỏ | Tóm tắt & lớp sửa |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| `v1` ([`amn8-03-vietnam-covered-jar-v1.mp4`](final/amn8-03-vietnam-covered-jar-v1.mp4)) | `7a670e97ada7` | 2026-11-11 | Cần sửa rồi kiểm lại | `0 / 5 / 4` | Kiểm bởi phiên độc lập `9d07a8fa-7d15-4fc7-a220-60b5b727036c`. **Cần sửa (5):** (1) thẻ kết chữ `< 40 px` (`27–32 px`); (2) `pad_studio()` kéo sọc dọc ở đáy `VA-13` (nhẹ ở `VA-12`, `VA-04`); (3) `SC-9` spotlight `FOOT_BOX` giữ tối thân gốm 50% ngay lúc nói *"and the brushwork"*; (4) `SC-6` tương phản nhãn bản đồ nền `< 4.5:1` (`2.39–2.89:1`, `Hue` không sáng); (5) `4` đoạn phụ đề `< 0.8 s` (`0.30–0.55 s`: 3 cue SRT + 1 tự tách ở `68.90 s`). **Nhỏ (4):** đồng bộ nhịp lia `SC-2`, `Hoi An` sáng trễ vào crossfade `SC-6`, hẹp dáng 2 bình `SC-7`, `8` dòng SRT `> 42` ký tự + chữ `'HIGH'` (`26 px`) + chú thích `SC-5` sát phụ đề. |
 
 ## 3. Số liệu sau 7 ngày (KPI-1 đến KPI-4)
 `TODO → De-risk / Implement phase: sau khi đăng.`
