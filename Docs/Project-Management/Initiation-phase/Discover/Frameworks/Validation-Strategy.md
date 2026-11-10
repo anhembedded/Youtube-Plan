@@ -46,7 +46,7 @@ Muốn nhanh thì làm gọn việc bên trong một gate, không bỏ qua gate.
 
 | Nền tảng | Vai trò trong kiểm chứng |
 | :--- | :--- |
-| TikTok | Đã bỏ (D-046): owner báo vướng ở Việt Nam; trước đó cũng không phải nguồn tiền cho owner (SRC-113) |
+| TikTok | Đã bỏ khỏi kiểm chứng bản tiếng Anh (D-046): owner báo vướng ở Việt Nam; không phải nguồn tiền cho owner (SRC-113). Chỉ dùng cho bản tiếng Việt của AMN-8 (D-048), không tính vào KPI-6 |
 | YouTube Shorts | Vừa đo, vừa tính vào ngưỡng kiếm tiền của YouTube (SRC-3, SRC-114) |
 | Facebook Reels | Nền tảng thứ hai để so tín hiệu; kiếm tiền ở Việt Nam chưa xác nhận (SRC-117, Assumption) |
 

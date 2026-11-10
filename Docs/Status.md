@@ -8,12 +8,13 @@ Nguồn: [Docs/README.md §1a](README.md#1a-waiting-for-the-owner).
 | Việc | Phương án | Khuyến nghị | Hỏi ngày |
 | :--- | :--- | :--- | :--- |
 | AMN-11: owner thu một mẫu 30–45 giây đọc đoạn thử ([S-2](Niches/AMN-11_Software-Engineering-Thinking/Research/S2_voice-test.md) §2, D-045) để kiểm độ ồn và âm lượng (EPIC-008C); owner tạo kênh YouTube riêng trước video thử đầu (D-043) | Tạo kênh ngay; hoặc chờ sau thử giọng | Tạo kênh trước khi đăng video 1; mời người nghe khi có mẫu giọng | 2026-11-10 |
+| AMN-8 bản tiếng Việt (D-048): video đầu, giọng, tài khoản TikTok tiếng Việt, Q-019 | Bản tiếng Việt của video 02, hoặc của video kế tiếp; giọng owner hoặc giọng AI | Video 02 (đủ hình và dữ kiện để đo giờ biên); giọng chọn sau khi nghe thử mẫu | 2026-11-10 |
 | Ảnh chụp thông số kênh YouTube, để kiểm theo [Discover thông số](Niches/AMN-8_Museum-Object-Stories/Research/YouTube-Channel-Settings.md) (EPIC-006C tiêu chí 4) | Gửi ảnh chụp; hoặc bỏ qua bước kiểm | Gửi ảnh chụp: thiết lập sai (ví dụ "made for kids") khó sửa sau khi đăng | 2026-11-05 |
 
 ## 2. Khoảng cách tới video thử đầu tiên
 1 video thử đã đăng.
 - Epic De-risk trên bảng: [EPIC-006](../Tasks/epics/EPIC-006_derisk-museum-object-stories/README.md) (🟡 In progress (video 01 đã đăng YouTube, TikTok)); [EPIC-008](../Tasks/epics/EPIC-008_derisk-software-engineering-thinking/README.md) (🟡 In progress)
-- Việc chờ owner: 2 (§1).
+- Việc chờ owner: 3 (§1).
 
 ## 3. Ngách
 Nguồn: [Sổ ngách](Niches/README.md).
@@ -61,6 +62,7 @@ Nguồn: [Docs/README.md §5](README.md#5-open-question-register).
 | Q-002 | Ngân sách hàng tháng cho công cụ là bao nhiêu (USD)? | The owner | Open: *"Chưa quyết định"*; chốt muộn nhất tại Plan gate |
 | Q-008 | Dự án có deadline hoàn thành không? | The owner | Open: *"Chưa quyết định"*; chốt muộn nhất tại Plan gate |
 | Q-014 | Hook 30 giây đầu: nêu mức đặt cược của câu chuyện ngay (ví dụ 21 người không về) để giữ chân, hay tránh từ khóa nhạy cảm trong 30 giây đầu để giữ quảng cáo? Cold open hiện nêu mức đặt cược ở khoảng giây 41 | The owner | Open; `TODO → De-risk phase`: quyết định sau khi có số Intro của video thử |
+| Q-019 | (AMN-8) Bản tiếng Việt trên TikTok để làm gì (thử khán giả Việt, thu nhập, hay đo giờ biên của quy trình), và chỗ "vướng" của TikTok ở Việt Nam là gì? | The owner | Open: owner chưa nêu; không chặn video tiếng Việt đầu |
 
 ## 6. Epic
 Nguồn: [Bảng công việc](../Tasks/README.md).

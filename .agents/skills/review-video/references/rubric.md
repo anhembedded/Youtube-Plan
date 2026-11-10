@@ -73,7 +73,7 @@ Severity (in a project document write "chặn", "cao", "thấp"; the guard reads
 ## 6. Text and subtitles (TX)
 | ID | Check | Pass |
 | :--- | :--- | :--- |
-| TX-1 | Reading speed | ≤ 20 characters per second for adults (SRC-195); the probe reads the source SRT, the burned text is split further, so read the frames |
+| TX-1 | Reading speed | ≤ 20 characters per second for adults (SRC-195, English only: for Vietnamese no verified limit exists, so report the figure, read it on a phone and mark it e.g.); the probe reads the source SRT, the burned text is split further, so read the frames |
 | TX-2 | Line length | ≤ 42 characters, ≤ 2 lines (SRC-195) |
 | TX-3 | Cue time | ≥ 0.8 s (e.g.), no overlap |
 | TX-4 | Sync | subtitles start with the voice; the last cue ends before the video |
