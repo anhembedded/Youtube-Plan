@@ -7,7 +7,7 @@
 | Hiện vật | [Cleveland 1998.285](https://clevelandart.org/art/1998.285) (`1998.285`, `.a`, `.b`), số 2 của [S-1](../../Research/S1_object-shortlist.md); owner chọn (2026-11-10) |
 | Vì sao làm | Đưa mạch hiện vật Việt Nam (`DS-2`, `DS-10`) trở lại theo quy tắc đa dạng (`R-16`: tượng Champa → bình phong Nhật → gốm Việt), tiếp tục đo giờ làm (`KPI-7`) và kiểm chứng câu mở dạng truy xuất nguồn gốc |
 | Ai điền | Owner báo số phút sau mỗi khâu của mình; trợ lý ghi ngay. Thời gian máy chạy trợ lý ghi riêng, không tính vào giờ owner |
-| Next step | Sửa 5 lỗi mức cần sửa (và cân nhắc 4 lỗi mức nhỏ) từ vòng kiểm bản dựng ngày `2026-11-11` trên `v1` (`7a670e97ada7`), xuất bản `v2`, kiểm lại bản dựng, rồi owner xem trên điện thoại và mở [Publish-Pack.md](Publish-Pack.md) |
+| Next step | Owner xem bản `v2` ([final/amn8-03-vietnam-covered-jar-v2.mp4](final/amn8-03-vietnam-covered-jar-v2.mp4), bản `v1` vẫn giữ nguyên) trên điện thoại (nghe `AU-6..AU-8`, kiểm che chữ trên app `PB-19`), mở [Publish-Pack.md](Publish-Pack.md) để đăng lên YouTube Shorts & Facebook Reels (`D-046`), rồi báo số phút vào bảng §1 |
 
 Chỉ ghi số đo thật; ước tính ghi rõ là ước tính.
 
@@ -40,6 +40,7 @@ Theo quy trình kiểm bản dựng độc lập của dự án (`D-041`: mọi 
 | Phiên bản | SHA-256 (12) | Ngày | Kết luận | Chặn / Cần sửa / Nhỏ | Tóm tắt & lớp sửa |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | `v1` ([`amn8-03-vietnam-covered-jar-v1.mp4`](final/amn8-03-vietnam-covered-jar-v1.mp4)) | `7a670e97ada7` | 2026-11-11 | Cần sửa rồi kiểm lại | `0 / 5 / 4` | Kiểm bởi phiên độc lập `9d07a8fa-7d15-4fc7-a220-60b5b727036c`. **Cần sửa (5):** (1) thẻ kết chữ `< 40 px` (`27–32 px`); (2) `pad_studio()` kéo sọc dọc ở đáy `VA-13` (nhẹ ở `VA-12`, `VA-04`); (3) `SC-9` spotlight `FOOT_BOX` giữ tối thân gốm 50% ngay lúc nói *"and the brushwork"*; (4) `SC-6` tương phản nhãn bản đồ nền `< 4.5:1` (`2.39–2.89:1`, `Hue` không sáng); (5) `4` đoạn phụ đề `< 0.8 s` (`0.30–0.55 s`: 3 cue SRT + 1 tự tách ở `68.90 s`). **Nhỏ (4):** đồng bộ nhịp lia `SC-2`, `Hoi An` sáng trễ vào crossfade `SC-6`, hẹp dáng 2 bình `SC-7`, `8` dòng SRT `> 42` ký tự + chữ `'HIGH'` (`26 px`) + chú thích `SC-5` sát phụ đề. |
+| `v2` ([`amn8-03-vietnam-covered-jar-v2.mp4`](final/amn8-03-vietnam-covered-jar-v2.mp4)) | `2795ff83d7eb` | 2026-11-11 | Sẵn sàng cho owner kiểm trên điện thoại | `0 / 0 / 0` | Kiểm lại (đối chiếu `v1 → v2`) bởi phiên độc lập `9d07a8fa-7d15-4fc7-a220-60b5b727036c`. Đã sửa sạch cả 5 lỗi cần sửa và 4 lỗi nhỏ (`31,0 MiB`, `103,70 s`, `-14,6 LUFS`, True peak `-4,0 dBFS`, `long=none`, `short=none`, tương phản bản đồ `6,46–13,44:1`, thẻ kết `40–54 px`, `orient 8/8`). Bản `v1` vẫn giữ nguyên tại `final/`. |
 
 ## 3. Số liệu sau 7 ngày (KPI-1 đến KPI-4)
 `TODO → De-risk / Implement phase: sau khi đăng.`
@@ -60,5 +61,9 @@ Ranh giới từng cảnh đo từ `clips/VA-09_subtitles.srt` (tổng thời l�
 | SC-9 (`88.9–103.8 s`) | | | Câu kết & thẻ hiện vật 4 giây cuối |
 
 ## 4. Biến gây nhiễu
-`TODO → sau khi đăng.`
+- **Biến khác với Video 02 (đã biết trước khi đăng):**
+  - **Dạng hook & nội dung:** Truy xuất nguồn gốc chợ trời Bangkok 1950 (hiện vật gốm Việt Nam `1998.285`, mở khung trung-cận 200% tràn 9:16), thay vì zoom tìm người trong bình phong Nhật `1960.193`.
+  - **Thời lượng & nhịp dựng:** `103,70 s` (so với `121,7 s`), `7` hard cuts; bổ sung ảnh bảo tàng thật đối chứng (`VA-12..VA-15`, `D-047`) và bản đồ 4 ô (`VA-06`); `33` lượt SFX gồm `SFX-06_ceramic-resonance.mp3` (so với `24` lượt).
+  - **Nền tảng đăng (`D-046`):** Bản tiếng Anh chỉ đăng **YouTube Shorts** và **Facebook Reels** (bỏ TikTok).
+- **Sau khi đăng (`TODO`):** Ghi thêm ngày giờ đăng (giờ Việt Nam), link từng nền tảng, tuổi tài khoản, thứ tự trong loạt, và mọi cảnh báo kiểm duyệt/bản quyền nếu có.
 

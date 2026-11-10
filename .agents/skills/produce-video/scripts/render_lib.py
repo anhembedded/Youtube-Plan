@@ -387,7 +387,7 @@ def text(txt, kind, x0=SAFE_L, x1=SAFE_R, cy=TITLE_CY, size=None):
             f = ImageFont.truetype(BOLD(), size); lines = _wrap(txt, f, x1 - x0, d)
             if len(lines) <= 2 or size <= 60: break
             size -= 6
-        lh = size * 1.15; top = cy - lh * len(lines) / 2
+        lh = size * (1.54 if len(lines) > 1 and any(c.isalpha() and ord(c) > 127 for c in txt) else 1.15); top = cy - lh * len(lines) / 2
     else:
         f = ImageFont.truetype(REG(), SUB_SIZE); lines = _wrap(txt, f, x1 - x0, d); lh = SUB_SIZE * 1.3
         if len(lines) == 2: lines = _balance(txt, f, x1 - x0, d)   # no one-word orphan on the second line (review of video 02 v6)
@@ -430,7 +430,7 @@ _ABBR = r'(?<!\bMr\.)(?<!\bMrs\.)(?<!\bMs\.)(?<!\bDr\.)(?<!\bSt\.)(?<!\bNo\.)(?<
 def sentences(t):
     """Sentences of a voice-over; abbreviations (Mr., Dr., St., No., ca., c., single initials) and curly quotes handled."""
     t = t.replace('\u201c', '"').replace('\u201d', '"').replace('\u2019', "'")
-    return [s for s in re.split(r'(?<=[.?!]")\s+|' + _ABBR + r'(?<=[.?!])\s+(?=[A-Z0-9"])', t) if s]
+    return [s for s in re.split(r'(?<=[.?!]")\s+|' + _ABBR + r'(?<=[.?!])\s+(?=[A-ZÀÁÂÃÈÉÊÌÍÒÓÔÕÙÚĂĐĨŨƠƯẠ-Ỹ0-9"])', t) if s]
 _ALIGN = {}   # voice-over text of a segment -> [(char offset of a word, second in the segment)], set from an SRT
 def _time_of(vo, dur, pos):
     words = _ALIGN.get(vo)
@@ -491,6 +491,23 @@ def subs(vo, dur):
         cur = t
         if w_[-1] in '.,:;?"' and len(cur) >= 20: chunks.append(cur); cur = ''
     if cur: chunks.append(cur)
+    # Never flash a short orphan chunk (< 0.8 s, TX-3): merge or rebalance with neighbor.
+    while len(chunks) >= 2:
+        tot = sum(len(c) for c in chunks) or 1
+        bad = next((i for i, c in enumerate(chunks) if dur * len(c) / tot < 0.8), None)
+        if bad is None: break
+        j = bad - 1 if bad > 0 else 0
+        merged = chunks[j] + ' ' + chunks[j + 1]
+        if len(merged) <= 68:
+            chunks[j:j + 2] = [merged]
+        else:
+            ws = merged.split()
+            best = min(range(1, len(ws)), key=lambda k: abs(len(' '.join(ws[:k])) - len(' '.join(ws[k:]))))
+            cand = [' '.join(ws[:best]), ' '.join(ws[best:])]
+            if min(len(cand[0]), len(cand[1])) * dur / tot >= 0.8:
+                chunks[j:j + 2] = cand
+            else:
+                chunks[j:j + 2] = [merged]
     tot = sum(len(c) for c in chunks); out, t0 = [], 0.
     for c in chunks:
         t1 = t0 + dur * len(c) / tot; out.append((t0, t1, c)); t0 = t1
