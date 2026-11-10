@@ -1,0 +1,218 @@
+URL: https://api.vam.ac.uk/v2/museumobject/O457759
+Web: https://collections.vam.ac.uk/item/O457759/
+Retrieved: 2026-11-10
+---
+{
+  "meta": {
+    "version": "2.1",
+    "_links": {
+      "self": {
+        "href": "https://api.vam.ac.uk/v2/object/O457759"
+      },
+      "collection_page": {
+        "href": "https://collections.vam.ac.uk/item/O457759/"
+      }
+    },
+    "images": {
+      "_primary_thumbnail": "https://framemark.vam.ac.uk/collections/2007BM7312/full/!100,100/0/default.jpg",
+      "_iiif_image": "https://framemark.vam.ac.uk/collections/2007BM7312/",
+      "_alt_iiif_image": [],
+      "imageResolution": "high",
+      "_images_meta": [
+        {
+          "assetRef": "2007BM7312",
+          "copyright": "© Victoria and Albert Museum, London",
+          "sensitiveImage": false
+        }
+      ]
+    },
+    "see_also": {
+      "_iiif_pres": "https://iiif.vam.ac.uk/collections/O457759/manifest.json",
+      "_alt_iiif_pres": []
+    }
+  },
+  "record": {
+    "systemNumber": "O457759",
+    "accessionNumber": "FE.10:1, 2-1987",
+    "objectType": "Dish and box",
+    "titles": [],
+    "summaryDescription": "The kilns of northern Vietnam produced a range of high-fired stoneware ceramics. At their height in the latter half of the fifteenth century, these rivalled the Chinese wares of Jingdezhen. Two strong styles had emerged over the preceding couple of centuries: an indigenous style, reflecting forms and functions associated with Vietnamese lifestyles, and a style following, to varying degrees, Chinese models. The latter were produced largely for South-East Asian and West Asian export markets, where they were traded in competition with Chinese wares. In some more distant markets they may also have been traded to less discerning clients as Chinese wares.\r\n\r\nVietnamese potters were quick to respond to shifts in demand and readily emulated Chinese forms and decorative motifs. The shape of this broad serving dish, for instance, was originally produced in Chinese porcelain for use in communal dining in the Middle East and the painted design - of a Buddhist lion among clouds surrounded by trefoils panels - is likewise Chinese in origin. The close emulation of Chinese ceramics suggests that some of the potters may have been expatriate Chinese, who are known to have settled in Vietnam to escape social disturbances and restrictions on foreign trade at home. Many dishes of this type have been excavated from residential sites in west Java and central Thailand, and enamelled wares featured prominently among those recovered from the Chu Lao Cham cargo (offshore from Cham Island, Hoi An), shipwrecked off the coast of central Vietnam in the late fifteenth century.",
+    "physicalDescription": "Dish, with flat, clear-glazed base and unglazed footring and mouth rim. In the centre is a painted Buddhist lion playing with a cloth ball trailing long ribbons, among clouds, and with a circular cash-diaper border. In the well are eight trefoil lappets containing alternate sprays ofpeony and lotus, in a wave-diaper ground. At the rim is a further diaper band. Outside are fourteen petal-shaped lappets of formal foliage. \r\nThe colours used a bright underglazed cobalt blue, a clear mid-green overglaze enamel, and a rich iron red. There is quite a lot of gilding left ont eh cavetto. With a wood box.",
+    "artistMakerPerson": [],
+    "artistMakerOrganisations": [],
+    "artistMakerPeople": [],
+    "materials": [],
+    "techniques": [],
+    "materialsAndTechniques": "Stoneware painted in underglaze blue, enamels and gilt",
+    "categories": [
+      {
+        "text": "Ceramics",
+        "id": "THES48982"
+      },
+      {
+        "text": "Containers",
+        "id": "THES48972"
+      }
+    ],
+    "styles": [],
+    "collectionCode": {
+      "text": "EAS",
+      "id": "THES48596"
+    },
+    "images": [
+      "2007BM7312"
+    ],
+    "imageResolution": "high",
+    "galleryLocations": [
+      {
+        "current": {
+          "text": "145 (VA)",
+          "id": "THES49865"
+        },
+        "free": "",
+        "case": "47",
+        "shelf": "",
+        "box": ""
+      },
+      {
+        "current": {
+          "text": "001",
+          "id": "THES398848"
+        },
+        "free": "",
+        "case": "",
+        "shelf": "",
+        "box": ""
+      }
+    ],
+    "partTypes": [
+      [
+        {
+          "text": "Dish",
+          "id": ""
+        }
+      ],
+      [
+        {
+          "text": "Storage box",
+          "id": ""
+        }
+      ]
+    ],
+    "contentWarnings": [
+      {
+        "apprise": "",
+        "note": ""
+      },
+      {
+        "apprise": "",
+        "note": ""
+      },
+      {
+        "apprise": "",
+        "note": ""
+      }
+    ],
+    "placesOfOrigin": [
+      {
+        "place": {
+          "text": "Vietnam",
+          "id": "x30019"
+        },
+        "association": {
+          "text": "made",
+          "id": "x28654"
+        },
+        "note": ""
+      }
+    ],
+    "productionDates": [
+      {
+        "date": {
+          "text": "1480 -1500",
+          "earliest": "1480-01-01",
+          "latest": "1500-12-31"
+        },
+        "association": {
+          "text": "made",
+          "id": "x28654"
+        },
+        "note": ""
+      }
+    ],
+    "associatedObjects": [],
+    "creditLine": "",
+    "dimensions": [
+      {
+        "dimension": "Diameter",
+        "value": "35.8",
+        "unit": "cm",
+        "qualifier": "",
+        "date": {
+          "text": "",
+          "earliest": null,
+          "latest": null
+        },
+        "part": "",
+        "note": ""
+      }
+    ],
+    "dimensionsNote": "",
+    "marksAndInscriptions": [],
+    "objectHistory": "",
+    "historicalContext": "",
+    "briefDescription": "Dish, stoneware painted in underglaze blue, polychrome enamels and gilded, Vietnam, Hai D'uong region, 1480-1500; with wood box",
+    "bibliographicReferences": [],
+    "production": "",
+    "productionType": {
+      "text": "",
+      "id": ""
+    },
+    "contentDescription": "",
+    "contentPlaces": [],
+    "associatedPlaces": [],
+    "contentPerson": [],
+    "associatedPerson": [],
+    "contentOrganisations": [],
+    "associatedOrganisations": [],
+    "contentPeople": [],
+    "associatedPeople": [],
+    "contentEvents": [],
+    "associatedEvents": [],
+    "contentOthers": [],
+    "contentConcepts": [],
+    "contentLiteraryRefs": [],
+    "galleryLabels": [
+      {
+        "text": "Dish with lion amid clouds\r\nVietnam, Hai Duong region\r\n1480–1500\r\n\r\nVietnamese stonewares reached a high point in 1450–1500. Some were produced in an indigenous style for local use. Others, such as this dish, followed Chinese models and were made for export. Many similar pieces have been excavated in Java and Thailand or recovered from shipwrecks in south-east Asian waters.\r\n\r\nStoneware, the blue painted before glazing, with enamelled and gilded decoration over the glaze\r\n\r\nMuseum no. FE.10-1987\r\n29 Wall tile with dragon\r\nIran, probably Takht-i\r\nSulayman\r\n1270–5\r\nThe Mongols took control of Iran in\r\n1256–8 and established the Ilkhanid\r\ndynasty. They brought with them\r\nChinese imperial symbols such as\r\nthe phoenix and the dragon, which\r\nbecame popular motifs. This example\r\nwas made for the summer palace\r\nof Takht-i Sulayman in north-west Iran,\r\nwhich was constructed in the 1270s.\r\nThe piece would have formed part of\r\na tilework dado, combined with crossshaped\r\ntiles.\r\nMoulded fritware, with decoration\r\npainted into and lustre over the glaze\r\nMuseum no. C.1970-1910\r\nGeorge Salting Bequest\r\n30 Flask with dragon\r\nChina, Jingdezhen\r\nYuan dynasty, 1300–68\r\nBlue-and-white decoration originated\r\nin the period of Mongol rule (1271–\r\n1368), when China was open to outside\r\ninfluences. It was created by applying\r\ndesigns in cobalt – probably a\r\nMiddle Eastern idea – to a white\r\nporcelain body. Blue-and-white was\r\nvery successful, at first in export\r\nmarkets and later in China itself. Its\r\nintroduction marks a revolution in the\r\nhistory of ceramics, as it became the\r\nmost widely imitated of Chinese wares.\r\nPorcelain, painted before glazing\r\nMuseum no.",
+        "date": {
+          "text": "September 2009",
+          "earliest": "2009-09-01",
+          "latest": "2009-09-30"
+        }
+      }
+    ],
+    "partNumbers": [
+      "FE.10:1-1987",
+      "FE.10:2-1987"
+    ],
+    "accessionNumberNum": "10",
+    "accessionNumberPrefix": "FE",
+    "accessionYear": 1987,
+    "otherNumbers": [],
+    "copyNumber": "",
+    "aspects": [
+      "WHOLE",
+      "Dish",
+      "Storage box"
+    ],
+    "assets": [
+      "2019LR5192",
+      "2019LT6668",
+      "2019LW0241"
+    ],
+    "recordModificationDate": "2026-05-05",
+    "recordCreationDate": "2009-06-25",
+    "availableToBook": false
+  }
+}

@@ -1,12 +1,12 @@
 # Nghiên cứu: Kinh tế học Video Ngắn, Tâm lý Khán giả và Vấn đề Phân phối Thị trường Tiếng Anh
 
-**Phiên bản:** 1.0 (2026-11-08) · **Phase:** Discover · **Nguồn:** mã SRC đăng ký ở [Docs/README.md §7](../../../../README.md), [Platforms-and-Monetization-2026-11.md](Platforms-and-Monetization-2026-11.md), [SRC-139](../../../../Evidence/SRC-139.txt), [SRC-249](../../../../Evidence/SRC-249.txt), [SRC-265](../../../../Evidence/SRC-265.txt)
+**Phiên bản:** 1.0 (2026-11-08) · **Phase:** Discover · **Nguồn:** mã SRC đăng ký ở [Docs/README.md §7](../../../../README.md), [Platforms-and-Monetization-2026-11.md](Platforms-and-Monetization-2026-11.md), [SRC-139](../../../../Evidence/SRC-139.txt), [SRC-249](../../../../Evidence/SRC-249.txt), [SRC-269](../../../../Evidence/SRC-269.txt)
 
 ## At a glance
 | | |
 | :--- | :--- |
 | **Vấn đề** | 1) Kênh chỉ làm video ngắn (Shorts-only) có tự nuôi sống được không dưới góc độ chính sách và tâm lý khán giả? 2) Video TikTok đăng từ Việt Nam bị thuật toán kẹt ở tệp người xem nội địa, làm sao tiếp cận thị trường nói tiếng Anh để kiểm chứng? |
-| **Phát hiện chính** | 1) Shorts RPM cực thấp ($0.02 – $0.08 so với $3 – $12 của video dài); chính sách YouTube 2027 bắt buộc duy trì 10M view/90 ngày mới được chia tiền (SRC-139); tâm lý người xem Shorts là tiêu thụ dopamine nhanh, mức độ gắn kết và khả năng chi tiền cực thấp. 2) TikTok định vị vùng ưu tiên số 1 qua thẻ SIM mạng và IP; nếu đăng từ máy có SIM VN thì seed audience là người Việt, dẫn tới lướt bỏ sớm (Average watch time ~3.54s như SRC-265), khiến thuật toán dìm video tiếng Anh. |
+| **Phát hiện chính** | 1) Shorts RPM cực thấp ($0.02 – $0.08 so với $3 – $12 của video dài); chính sách YouTube 2027 bắt buộc duy trì 10M view/90 ngày mới được chia tiền (SRC-139); tâm lý người xem Shorts là tiêu thụ dopamine nhanh, mức độ gắn kết và khả năng chi tiền cực thấp. 2) TikTok định vị vùng ưu tiên số 1 qua thẻ SIM mạng và IP; nếu đăng từ máy có SIM VN thì seed audience là người Việt, dẫn tới lướt bỏ sớm (Average watch time ~3.54s như SRC-269), khiến thuật toán dìm video tiếng Anh. |
 | **Giải pháp** | 1) Áp dụng đúng tinh thần D-012: Dùng Shorts làm đỉnh phễu (Top of Funnel) để kiểm chứng và hút tệp ban đầu, sau đó chuyển hóa sang Video dài (Long-form) để kiếm tiền bền vững. 2) Giải quyết rào cản TikTok: Lấy YouTube Shorts làm kênh kiểm chứng thị trường tiếng Anh chủ lực (YouTube không khóa theo SIM, phân phối theo ngôn ngữ nội dung); trên TikTok thì đăng qua Web PC, tối ưu metadata quốc tế hoặc dùng máy phụ không SIM VN. |
 | **Dùng ở** | [Chiến lược kiểm chứng](../Frameworks/Validation-Strategy.md), [D-012](../../../../Decisions/D-012_validate-niche-with-short-video-first.md), kịch bản phân phối tại [Publish-Pack.md](../../../../Niches/AMN-8_Museum-Object-Stories/Videos/namban-screen-2026/Publish-Pack.md) |
 | **Tiếp theo** | Owner phê duyệt các khuyến nghị kỹ thuật để áp dụng vào các đợt đăng thử nghiệm tiếp theo. |
@@ -57,7 +57,7 @@ Khi bạn đăng một video tiếng Anh chuyên sâu về lịch sử nghệ th
 flowchart TD
     SIM[Máy cắm SIM Việt Nam / IP Việt Nam] --> SEED[TikTok đẩy thử cho 50-100 người dùng đầu tiên tại VN]
     SEED --> BEHAVIOR[Khán giả đại trà VN không hiểu tiếng Anh / Không thích bảo tàng]
-    BEHAVIOR --> DROP[Người xem lướt qua sau 1-3 giây<br/>Average Watch Time: 3.54s như SRC-265]
+    BEHAVIOR --> DROP[Người xem lướt qua sau 1-3 giây<br/>Average Watch Time: 3.54s như SRC-269]
     DROP --> ALGO[Thuật toán TikTok chấm điểm: Video chất lượng kém, giữ chân tệ]
     ALGO --> SUPPRESS[Dìm video ngay lập tức - Không bao giờ được đẩy ra quốc tế]
 ```

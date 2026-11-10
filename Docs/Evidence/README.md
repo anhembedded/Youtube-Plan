@@ -125,6 +125,13 @@ Các trang web dùng làm nguồn (`Docs/README.md` §7) được tải về ng�
 | SRC-262 | https://metr.org/blog/2026-02-24-uplift-update/ | 200 | .txt | 2b937adf37179aa6 |
 | SRC-263 | https://support.google.com/youtube/answer/13429240 | 200 | .txt | b278c9c64f3cfcf4 |
 | SRC-266 | https://registry.npmjs.org/@motion-canvas/core ; https://pypi.org/pypi/manim/json | 200 | .txt | (dữ liệu sổ đăng ký, không lưu HTML) |
+| SRC-269 | Owner TikTok Analytics screenshot (Video 02 v9, 2026-11-07) | — | .txt | 0102825392ed0917 |
+| SRC-270 | https://openaccess-api.clevelandart.org/api/artworks/?q=1998.285 | 200 | .txt | 2ecb0c8c7d7519dc |
+| SRC-271 | https://api.vam.ac.uk/v2/objects/search?q=FE.10%3A1%2C%202-1987 (V&A `FE.10:1, 2-1987`) | 200 | .txt | 86f0223b16a73534 |
+| SRC-272 | https://en.wikipedia.org/wiki/Vietnamese_ceramics | 200 | .txt | e3952223ae0628df |
+| SRC-273 | https://en.wikipedia.org/wiki/Chatuchak_Weekend_Market | 200 | .txt | db54199da269e44a |
+| SRC-274 | https://en.wikipedia.org/wiki/Haijin | 200 | .txt | 48620f5b3b9414d9 |
+| SRC-275 | https://search.artsmia.org/Vietnam | 200 | .txt | 65362774e70bc14b |
 
 **Không tải được:** SRC-61 (Bigsby, HTTP 403), SRC-63 (Oosterwijk, bị chặn), SRC-16 (AdSense Terms: chỉ có bộ chọn quốc gia), SRC-19 (Transparency Report: chỉ có khung JavaScript), SRC-29 (Midjourney: HTTP 403). Các nguồn này vẫn chỉ là link trong sổ nguồn; xem lại bằng trình duyệt.
 
