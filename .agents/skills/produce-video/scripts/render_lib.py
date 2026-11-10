@@ -169,16 +169,17 @@ SFX, _OFFSET = [], [0.0]
 SFX_DIR = os.environ.get('SFX_DIR', os.path.join('Docs', 'Resources', 'Audio', 'SFX'))
 SFX_DIR_LEGACY = os.path.join('Docs', 'Niches', 'AMN-8_Museum-Object-Stories', 'Channel', 'SFX')
 SFX_FILES = {
-    'whoosh': 'SFX-01_whoosh-soft',
-    'chime':  'SFX-02_chime-spotlight',
-    'sea':    'SFX-03_sea-waves',
-    'tick':   'SFX-04_tick-card',
-    'card':   'SFX-05_card-close',
+    'whoosh':  'SFX-01_whoosh-soft',
+    'chime':   'SFX-02_chime-spotlight',
+    'sea':     'SFX-03_sea-waves',
+    'tick':    'SFX-04_tick-card',
+    'card':    'SFX-05_card-close',
+    'ceramic': 'SFX-06_ceramic-resonance',
 }
-SFX_DB = {'whoosh': -19, 'chime': -20, 'sea': -27, 'tick': -22, 'card': -16}
+SFX_DB = {'whoosh': -19, 'chime': -20, 'sea': -27, 'tick': -22, 'card': -16, 'ceramic': -18}
 def sound(kind, t, dur=None, db=0.0):
     """Schedule a sound effect from shared Docs/Resources/Audio/SFX/ (CH-11): 'whoosh' (a camera zoom), 'chime' (a spotlight; put it
-    in the pause before the phrase), 'tick' (a card or layout change), 'sea' (a bed of waves for dur s), or 'card'."""
+    in the pause before the phrase), 'tick' (a card or layout change), 'sea' (a bed of waves for dur s), 'card', or 'ceramic'."""
     SFX.append((kind, _OFFSET[0] + t, dur, db))
 
 _SFX_WAV_CACHE = {}
@@ -221,6 +222,10 @@ def _synth(kind, dur, sr, rng):
         n = int(sr * 0.09); t = np.arange(n) / sr; x = rng.standard_normal(n)
         y = np.convolve(x, np.ones(6) / 6, 'same') - np.convolve(x, np.ones(40) / 40, 'same')   # band-limited click
         return (y + 0.5 * np.sin(2 * np.pi * 1800 * t)) * np.exp(-t / 0.018)
+    if kind == 'ceramic':
+        n = int(sr * (dur or 0.9)); t = np.arange(n) / sr
+        y = sum(g * np.sin(2 * np.pi * f * t) * np.exp(-t / d_) for f, g, d_ in ((390, 0.8, 0.09), (740, 0.5, 0.06), (1180, 0.2, 0.035)))
+        return y * np.minimum(1, t / 0.004)
     if kind == 'sea':
         n = int(sr * dur); w = np.cumsum(rng.standard_normal(n)); w -= np.convolve(w, np.ones(sr // 4) / (sr // 4), 'same')   # brown noise, drift removed
         t = np.arange(n) / sr; env = 0.6 + 0.4 * np.sin(2 * np.pi * 0.11 * t) ** 2

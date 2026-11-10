@@ -17,21 +17,22 @@
 
 ---
 
-## 1. Danh mục Chỉ mục Tiếng động của Kênh (`SFX-01` đến `SFX-05`)
+## 1. Danh mục Chỉ mục Tiếng động của Kênh (`SFX-01` đến `SFX-06`)
 
 > **Hướng dẫn cho Owner khi tạo trên web ElevenLabs (`Sound Effects`):**
 > 1. Mở **ElevenLabs** $\rightarrow$ mục **Sound Effects**.
 > 2. Copy nguyên văn câu **Prompt tiếng Anh** ở bảng mục 2 bên dưới, chọn **Duration** tương ứng và tải file `.mp3` về.
-> 3. Đặt tên file đúng cột **Tên file trong `Channel/SFX/`** (ví dụ `SFX-01_whoosh-soft.mp3`) và bỏ vào thư mục `Docs/Niches/AMN-8_Museum-Object-Stories/Channel/SFX/`.
-> 4. Ba mã **`SFX-01`**, **`SFX-02`**, **`SFX-03`** là **cần ngay cho Video 02**; hai mã **`SFX-04`**, **`SFX-05`** là tùy chọn mở rộng cho các video sau.
+> 3. Đặt tên file đúng cột **Tên file trong `Channel/SFX/`** (ví dụ `SFX-06_ceramic-resonance.mp3`) và bỏ vào `Docs/Resources/Audio/SFX/` (và `Docs/Niches/AMN-8_Museum-Object-Stories/Channel/SFX/` nếu giữ bản sao theo kênh).
+> 4. `SFX-01`..`SFX-05` đã có file sẵn; **`SFX-06`** là hiệu ứng chạm gốm sành dùng chung từ Video 03+ trở đi.
 
 | Mã ID | Khóa gọi trong code (`kind`) | Tên file trong `Channel/SFX/` | Mức âm chuẩn (so với giọng) | Trạng thái & Nơi dùng |
 | :--- | :--- | :--- | :--- | :--- |
-| **`SFX-01`** | `'whoosh'` | `SFX-01_whoosh-soft.mp3` | **`-19 dB`** | **Cần ngay (Video 02+):** Cú máy phóng cận (`R.move` từ toàn cảnh vào chi tiết ở `SC-2`, `SC-3`, `SC-4`, `SC-5`, `SC-6`, `SC-8`, `SC-11`) |
-| **`SFX-02`** | `'chime'` | `SFX-02_chime-spotlight.mp3` | **`-20 dB`** | **Cần ngay (Video 02+):** Điểm nhấn nhẹ ở nhịp nghỉ trước khi rọi sáng (`R.spot`) vào chi tiết phát hiện (`SC-2`, `SC-4`, `SC-9`, `SC-11`) |
-| **`SFX-03`** | `'sea'` | `SFX-03_sea-waves.mp3` | **`-27 dB`** | **Cần ngay (Video 02):** Tiếng sóng biển và thân tàu gỗ rất nhẹ làm nền dưới cảnh con tàu Bồ Đào Nha (`SC-3`, `SC-6`) |
-| **`SFX-04`** | `'tick'` | `SFX-04_tick-card.mp3` | **`-22 dB`** | **Cần ngay (Video 02+):** Tiếng chuyển thẻ chữ / đổi bố cục nhẹ (`SC-5`, `SC-6`, `SC-8`, `SC-9`, `SC-10`, `SC-11`) |
-| **`SFX-05`** | `'card'` | `SFX-05_card-close.mp3` | **`-16 dB`** | **Dự phòng (Video 03+):** Âm trầm ấm khép lại video khi hiện thẻ thông tin hiện vật cuối video (`CH-9`) |
+| **`SFX-01`** | `'whoosh'` | `SFX-01_whoosh-soft.mp3` | **`-19 dB`** | **Đã có:** Cú máy phóng cận (`R.move`) và chuyển cảnh giữa các khung |
+| **`SFX-02`** | `'chime'` | `SFX-02_chime-spotlight.mp3` | **`-20 dB`** | **Đã có:** Điểm nhấn nhẹ ở nhịp nghỉ trước khi rọi sáng (`R.spot`) vào chi tiết phát hiện |
+| **`SFX-03`** | `'sea'` | `SFX-03_sea-waves.mp3` | **`-27 dB`** | **Đã có:** Tiếng sóng biển nhẹ làm nền dưới các cảnh hàng hải, bản đồ viễn dương |
+| **`SFX-04`** | `'tick'` | `SFX-04_tick-card.mp3` | **`-22 dB`** | **Đã có:** Tiếng chuyển thẻ chữ / đổi bố cục / chấm bản đồ nhẹ |
+| **`SFX-05`** | `'card'` | `SFX-05_card-close.mp3` | **`-16 dB`** | **Đã có:** Âm trầm ấm khép lại video khi hiện thẻ thông tin hiện vật cuối video (`CH-9`) |
+| **`SFX-06`** | `'ceramic'` | `SFX-06_ceramic-resonance.mp3` | **`-18 dB`** | **Chờ owner tạo (Video 03+):** Tiếng gõ tay thật khẽ, ấm lên gốm sành men khi soi cổ/chân đế hoặc chuyển sang hiện vật gốm đối chứng |
 
 ---
 
@@ -42,8 +43,9 @@
 | **`SFX-01`** | **2.0 giây** | `Soft, warm, low-pitched cinematic air whoosh transition, gentle felt camera movement in a quiet museum room, subtle and smooth, no harsh high frequencies or metallic hiss` | Chọn bản nghe trầm, êm như luồng gió nhẹ lướt qua vải/giấy, không có tiếng rít kim loại hay tiếng xì trắng |
 | **`SFX-02`** | **2.5 giây** | `Single soft warm antique bronze bell or gentle wooden marimba harmonic note, quiet documentary discovery accent, warm resonance with natural decay, not bright or electronic` | Chọn bản chỉ có **1 nốt đơn** ấm, ngân tự nhiên rồi tắt dần, không chọn bản có giai điệu nhiều nốt |
 | **`SFX-03`** | **12.0 giây** | `Gentle calm ocean waves lapping softly against an old wooden sailing ship hull, distant and peaceful maritime ambience, smooth continuous loopable texture, no seagulls or storm` | Chọn bản tiếng nước vỗ đều, êm, không có tiếng chim hải âu kêu chói hay tiếng gió bão lớn |
-| **`SFX-04`** | **0.5 giây** *(hoặc ngắn nhất)* | `Single subtle soft wooden page tap or quiet museum display card click, warm tactile UI transition sound, very short and clean, no metallic snap` | **Cần cho bản v9:** Chọn bản chỉ có 1 tiếng chạm gỗ/giấy cực ngắn và ấm khi đổi thẻ chữ trên màn hình |
-| **`SFX-05`** | **3.0 giây** | `Soft, deep, warm resonant low piano felt chord or subtle cello harmonic swell for a calm documentary ending card, gentle fade out` | (Tùy chọn) Chọn bản âm trầm ấm để đặt ở giây bắt đầu thẻ hiện vật cuối video |
+| **`SFX-04`** | **0.5 giây** *(hoặc ngắn nhất)* | `Single subtle soft wooden page tap or quiet museum display card click, warm tactile UI transition sound, very short and clean, no metallic snap` | Chọn bản chỉ có 1 tiếng chạm gỗ/giấy cực ngắn và ấm khi đổi thẻ chữ trên màn hình |
+| **`SFX-05`** | **3.0 giây** | `Soft, deep, warm resonant low piano felt chord or subtle cello harmonic swell for a calm documentary ending card, gentle fade out` | Chọn bản âm trầm ấm để đặt ở giây bắt đầu thẻ hiện vật cuối video |
+| **`SFX-06`** | **1.2 giây** | `Single gentle knuckle tap on a glazed antique stoneware ceramic jar in a quiet museum room, warm muted hollow porcelain resonance with natural soft decay, subtle tactile acoustic sound, no sharp metallic clink or echo` | Chọn bản chỉ có **1 tiếng gõ tay thật khẽ, trầm ấm** lên thân gốm (nghe có độ ấm đặc trưng của gốm sành, không kêu leng keng chói như thủy tinh) |
 
 ---
 

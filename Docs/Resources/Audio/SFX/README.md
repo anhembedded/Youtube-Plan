@@ -1,8 +1,8 @@
-# Thư viện Tiếng động Dùng chung Cấp Dự án (`SFX-01` đến `SFX-05`)
+# Thư viện Tiếng động Dùng chung Cấp Dự án (`SFX-01` đến `SFX-06`)
 
 | Trường | Giá trị |
 | :--- | :--- |
-| Phiên bản | 1.0 (2026-11-07): Chuyển thành tài nguyên âm thanh dùng chung toàn dự án |
+| Phiên bản | 1.1 (2026-11-11): Bổ sung spec `SFX-06` (`'ceramic'`, tiếng chạm gốm sành ấm) · 1.0 (2026-11-07) |
 | Trạng thái | **Chính thức (Official)** — Dùng chung cho mọi ngách (AMN-8, AMN-4, AMN-5, AMN-6, AMN-9,...) |
 | Thư mục lưu file | `Docs/Resources/Audio/SFX/` |
 | Công cụ sử dụng | `.agents/skills/produce-video/scripts/render_lib.py` (`R.sound(kind, t, dur, db)`) |
@@ -12,12 +12,12 @@
 | | |
 | :--- | :--- |
 | Mục đích | Cung cấp kho hiệu ứng âm thanh (SFX) chất lượng cao, ấm, chuẩn phong cách phim tài liệu, tạo một lần từ ElevenLabs Sound Effects và dùng chung cho mọi ngách trong dự án nhằm tiết kiệm thời gian và chi phí bản quyền |
-| Quy tắc âm lượng | Chuẩn hóa biên độ tự động theo độ lớn giọng đọc (RMS) của từng video để luôn nằm dưới lời dẫn: `whoosh` (`-19 dB`), `chime` (`-20 dB`), `sea` (`-27 dB`), `tick` (`-22 dB`), `card` (`-16 dB`) |
+| Quy tắc âm lượng | Chuẩn hóa biên độ tự động theo độ lớn giọng đọc (RMS) của từng video để luôn nằm dưới lời dẫn: `whoosh` (`-19 dB`), `chime` (`-20 dB`), `sea` (`-27 dB`), `tick` (`-22 dB`), `card` (`-16 dB`), `ceramic` (`-18 dB`) |
 | Định dạng kỹ thuật | Mono, 48 kHz, MP3/WAV, chuẩn âm thanh sạch, không chứa tạp âm điện tử hoặc rít tần số cao |
 
 ---
 
-## 1. Sổ Đăng ký Chỉ mục Tiếng động (`SFX-01` đến `SFX-05`)
+## 1. Sổ Đăng ký Chỉ mục Tiếng động (`SFX-01` đến `SFX-06`)
 
 Mọi video trong bất kỳ ngách nào khi cần gọi hiệu ứng âm thanh đều sử dụng chung mã ID và khóa gọi (`kind`) tại bảng này:
 
@@ -28,6 +28,7 @@ Mọi video trong bất kỳ ngách nào khi cần gọi hiệu ứng âm thanh 
 | **`SFX-03`** | `'sea'` | `SFX-03_sea-waves.mp3` | **`-27 dB`** | **Âm nền môi trường (Atmosphere):** Tiếng sóng biển êm đềm vỗ vào mạn thuyền gỗ cổ; dùng làm nền dưới các cảnh hàng hải, bến cảng, hành trình viễn dương. |
 | **`SFX-04`** | `'tick'` | `SFX-04_tick-card.mp3` | **`-22 dB`** | **Chuyển đổi đồ họa / Thẻ thông tin:** Tiếng chạm nhẹ của thẻ gỗ hoặc lật trang giấy tài liệu khi xuất hiện thẻ năm, thẻ chữ tiêu đề hoặc chuyển bố cục. |
 | **`SFX-05`** | `'card'` | `SFX-05_card-close.mp3` | **`-16 dB`** | **Đóng video / Thẻ hiện vật:** Hợp âm piano hoặc cello trầm ấm khi mở thẻ thông tin hiện vật cuối video (`Object Card`), tạo cảm giác trang trọng và trọn vẹn. |
+| **`SFX-06`** | `'ceramic'` | `SFX-06_ceramic-resonance.mp3` | **`-18 dB`** | **Chạm chất liệu gốm / hiện vật vật lý (Chờ owner tạo):** Một tiếng gõ tay cực khẽ, trầm ấm lên thân bình gốm sành men (không leng keng gắt), dùng khi soi chi tiết cốt đất, men gốm hoặc cắt sang hiện vật đối chứng. |
 
 ---
 
@@ -42,6 +43,7 @@ Khi cần bổ sung hoặc tạo lại âm thanh, truy cập **ElevenLabs $\righ
 | **`SFX-03`** | **12.0 s** | `Gentle calm ocean waves lapping softly against an old wooden sailing ship hull, distant and peaceful maritime ambience, smooth continuous loopable texture, no seagulls or storm` | Chọn bản tiếng sóng vỗ đều, không có tiếng chim hải âu kêu to hay bão gió |
 | **`SFX-04`** | **0.5 s** | `Single subtle soft wooden page tap or quiet museum display card click, warm tactile UI transition sound, very short and clean, no metallic snap` | Chọn tiếng gõ gỗ/giấy cực ngắn, dứt khoát và ấm |
 | **`SFX-05`** | **3.0 s** | `Soft, deep, warm resonant low piano felt chord or subtle cello harmonic swell for a calm documentary ending card, gentle fade out` | Chọn hợp âm trầm ngân sâu, phai dần êm ái |
+| **`SFX-06`** | **1.2 s** | `Single gentle knuckle tap on a glazed antique stoneware ceramic jar in a quiet museum room, warm muted hollow porcelain resonance with natural soft decay, subtle tactile acoustic sound, no sharp metallic clink or echo` | Chọn bản chỉ có **1 tiếng gõ cực khẽ, trầm ấm**, nghe rõ chất gốm sành thật chứ không chói như ly thủy tinh |
 
 ---
 
