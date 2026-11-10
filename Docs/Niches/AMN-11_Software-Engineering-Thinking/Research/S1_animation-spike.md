@@ -3,7 +3,7 @@
 | Field | Value |
 | :--- | :--- |
 | Version | 1.1 (2026-11-10): thêm demo Motion Canvas theo yêu cầu owner (SRC-267) · 1.0 (2026-11-10) |
-| Status | Xong phần thử Manim và Motion Canvas; chờ owner chọn công cụ (C7) |
+| Status | Xong; owner chọn Manim ([D-043](../../../Decisions/D-043_amn11-manim-and-channel-before-first-video.md)) |
 | Inputs | [D-041](../../../Decisions/D-041_amn11-gate2-pass-to-derisk.md) (cho phép thử trước khi chọn), [D-042](../../../Decisions/D-042_amn11-first-topic-deep-vs-shallow-copy.md) (chủ đề), [Channel/README](../Channel/README.md) CH-4 |
 | Kết quả | Manim: [S1_copy-spike-silent.mp4](S1/S1_copy-spike-silent.mp4) (37,7 giây, 1080×1920, 1,8 MB). Motion Canvas: [S1_motion-canvas-demo-silent.mp4](S1/S1_motion-canvas-demo-silent.mp4) (14,6 giây, 0,4 MB, nhãn nhỏ gọi tên điểm mạnh ở từng bước) và ảnh trình chỉnh sửa [S1_motion-canvas-editor.jpg](S1/S1_motion-canvas-editor.jpg) |
 | Next step | Owner chọn công cụ; rồi EPIC-008C (giọng), EPIC-008D video 1 |

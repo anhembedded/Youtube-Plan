@@ -7,14 +7,13 @@ Nguồn: [Docs/README.md §1a](README.md#1a-waiting-for-the-owner).
 
 | Việc | Phương án | Khuyến nghị | Hỏi ngày |
 | :--- | :--- | :--- | :--- |
-| AMN-11: khi nào tạo kênh riêng (EPIC-008A tiêu chí 5); mời 5–10 người làm kỹ thuật nghe thử giọng (EPIC-008C) | Tạo trước video thử đầu; hoặc sau khi có ba video | Tạo trước video thử đầu | 2026-11-10 |
-| AMN-11: chọn công cụ hoạt hình sau kiểm thử Manim và Motion Canvas ([S-1](Niches/AMN-11_Software-Engineering-Thinking/Research/S1_animation-spike.md)) | Manim; Motion Canvas; ghép hai công cụ | Manim cho loạt thử | 2026-11-10 |
+| AMN-11: owner tạo kênh YouTube riêng trước video thử đầu (D-043); mời 5–10 người làm kỹ thuật nghe thử giọng (EPIC-008C) | Tạo kênh ngay; hoặc chờ sau thử giọng | Tạo kênh trước khi đăng video 1; mời người nghe khi có mẫu giọng | 2026-11-10 |
 | Ảnh chụp thông số kênh YouTube, để kiểm theo [Discover thông số](Niches/AMN-8_Museum-Object-Stories/Research/YouTube-Channel-Settings.md) (EPIC-006C tiêu chí 4) | Gửi ảnh chụp; hoặc bỏ qua bước kiểm | Gửi ảnh chụp: thiết lập sai (ví dụ "made for kids") khó sửa sau khi đăng | 2026-11-05 |
 
 ## 2. Khoảng cách tới video thử đầu tiên
 1 video thử đã đăng.
 - Epic De-risk trên bảng: [EPIC-006](../Tasks/epics/EPIC-006_derisk-museum-object-stories/README.md) (🟡 In progress (video 01 đã đăng YouTube, TikTok)); [EPIC-008](../Tasks/epics/EPIC-008_derisk-software-engineering-thinking/README.md) (🟡 In progress)
-- Việc chờ owner: 3 (§1).
+- Việc chờ owner: 2 (§1).
 
 ## 3. Ngách
 Nguồn: [Sổ ngách](Niches/README.md).

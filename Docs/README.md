@@ -15,8 +15,7 @@ Trang theo dõi cho owner (tự sinh từ các sổ): [Docs/Status.md](Status.md
 ### 1a. Waiting for the owner
 | Việc | Phương án | Khuyến nghị | Hỏi ngày |
 | :--- | :--- | :--- | :--- |
-| AMN-11: khi nào tạo kênh riêng (EPIC-008A tiêu chí 5); mời 5–10 người làm kỹ thuật nghe thử giọng (EPIC-008C) | Tạo trước video thử đầu; hoặc sau khi có ba video | Tạo trước video thử đầu | 2026-11-10 |
-| AMN-11: chọn công cụ hoạt hình sau kiểm thử Manim và Motion Canvas ([S-1](Niches/AMN-11_Software-Engineering-Thinking/Research/S1_animation-spike.md)) | Manim; Motion Canvas; ghép hai công cụ | Manim cho loạt thử | 2026-11-10 |
+| AMN-11: owner tạo kênh YouTube riêng trước video thử đầu (D-043); mời 5–10 người làm kỹ thuật nghe thử giọng (EPIC-008C) | Tạo kênh ngay; hoặc chờ sau thử giọng | Tạo kênh trước khi đăng video 1; mời người nghe khi có mẫu giọng | 2026-11-10 |
 | Ảnh chụp thông số kênh YouTube, để kiểm theo [Discover thông số](Niches/AMN-8_Museum-Object-Stories/Research/YouTube-Channel-Settings.md) (EPIC-006C tiêu chí 4) | Gửi ảnh chụp; hoặc bỏ qua bước kiểm | Gửi ảnh chụp: thiết lập sai (ví dụ "made for kids") khó sửa sau khi đăng | 2026-11-05 |
 
 Đã trả lời ngày 2026-11-04: PRO-002 điểm 4, Q-016, đường kiếm tiền (giữ tới Plan), AMN-5 và AMN-7 ([D-016](Decisions/D-016_owner-queue-follow-recommendations.md)).
@@ -120,6 +119,7 @@ Trang theo dõi cho owner (tự sinh từ các sổ): [Docs/Status.md](Status.md
 | 2026-11-04 | Chấp thuận [PRO-002](../Tasks/proposal/PRO-002.md): hệ vận hành 5 tầng, Discover mỏng, kiểm độc lập (D-015); điểm 4 (bộ kiểm tra) chưa trả lời | The owner | *"duyệt PRO-002, discover mỏng, cho kiểm độc lập"* (chat, 2026-11-04) |
 | 2026-11-04 | Các khuyến nghị của hàng chờ §1a ([D-016](Decisions/D-016_owner-queue-follow-recommendations.md)) | The owner | *"lafm theo de xuat cua ban"* (chat, 2026-11-04) |
 | 2026-11-10 | Gate 2 của AMN-11 (tư duy kỹ sư phần mềm thời AI): PASS vào De-risk có điều kiện; tiếng Việt cho loạt thử; kênh riêng; C1 thêm ngoại lệ; tạm dừng kiểm độc lập bằng trợ lý ([D-041](Decisions/D-041_amn11-gate2-pass-to-derisk.md)) | The owner | *"update plan theo review này, và ko cần sonet review nữa, cho đến khi toi chỉ định"* (chat, 2026-11-10, SRC-264) |
+| 2026-11-10 | AMN-11: dùng Manim cho loạt thử; tạo kênh riêng trước video thử đầu ([D-043](Decisions/D-043_amn11-manim-and-channel-before-first-video.md)) | The owner | *"OK chọn Manim, tạo kênh trước video đầu."* (chat, 2026-11-10, SRC-268) |
 | 2026-11-10 | AMN-11: ngưỡng KPI, bảng tín hiệu thất bại và tiêu chí dừng của loạt thử (EPIC-008A tiêu chí 2 đến 4); chủ đề kiểm thử kỹ thuật và video thử đầu đổi sang deep copy và shallow copy ([D-042](Decisions/D-042_amn11-first-topic-deep-vs-shallow-copy.md)) | The owner | *"OK duyệt ngưỡng, làm bước 2 đi … tui muôn deepcopy vs shllow copy được ko?"* (chat, 2026-11-10, SRC-265) |
 | 2026-11-04 | Kịch bản video thử 01 của AMN-8 (S-2 bản 4), font Be Vietnam Pro, Q-009 ([D-018](Decisions/D-018_pilot01-script-font-and-q009.md)) | The owner | *"duyệt hết"* (chat, 2026-11-04) |
 | 2026-11-04 | Phần mềm dựng: Adobe Premiere Pro ([D-019](Decisions/D-019_editing-software-premiere-pro.md)) | The owner | *"Dựng bằng adobe-premiere-pro, tui có sẵn"* (chat, 2026-11-04) |
@@ -190,6 +190,7 @@ Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nh�
 | D-040 | Discover AMN-11 (tư duy kỹ sư phần mềm thời AI, Việt Nam trước) theo yêu cầu của owner; AMN-11 chiếm chỗ thứ hai của danh mục, AMN-9 chờ — [chi tiết](Decisions/D-040_discover-amn11-software-engineering-thinking.md) | G1, G2, D-017, Strategy §1 | Accepted (Discover); chỗ của AMN-9 chờ owner xác nhận | 2026-11-10 |
 | D-041 | AMN-11 qua Gate 2 vào De-risk có điều kiện; tiếng Việt cho loạt thử; kênh riêng; Clarify C1 thêm ngoại lệ bài giải thích kỹ thuật; Q-018 trả lời; kiểm độc lập bằng trợ lý tạm dừng tới khi owner chỉ định — [chi tiết](Decisions/D-041_amn11-gate2-pass-to-derisk.md) | G1, G2, G4, C1, DL1, O1, Q-018, D-015, D-035, D-040 | Accepted | 2026-11-10 |
 | D-042 | AMN-11: chủ đề kiểm thử kỹ thuật và video thử đầu là deep copy và shallow copy với tài nguyên bên ngoài (socket, file), thay race condition — [chi tiết](Decisions/D-042_amn11-first-topic-deep-vs-shallow-copy.md) | EPIC-008B, EPIC-008D, A19, CH-4 | Accepted | 2026-11-10 |
+| D-043 | AMN-11: dùng Manim cho loạt thử; tạo kênh riêng trước video thử đầu — [chi tiết](Decisions/D-043_amn11-manim-and-channel-before-first-video.md) | EPIC-008A, EPIC-008B, A15, D-041 | Accepted | 2026-11-10 |
 | D-020 | Dùng ảnh di tích Đồng Dương trong sách Parmentier 1918 (miền công cộng) cho video thử của AMN-8 — [chi tiết](Decisions/D-020_use-public-domain-parmentier-1918-photos.md) | Gate 3, C1, C7 | Accepted (dòng ghi nguồn đổi theo D-027) | 2026-11-04 |
 
 ## 5. Open-question register
@@ -514,6 +515,7 @@ Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. R
 | SRC-265 | Owner trong chat: *"OK duyệt ngưỡng, làm bước 2 đi. mà tại sao là race condition? tui muôn deepcopy vs shllow copy được ko? có nhiều người chỉ hiểu nó là copy luôn memory, nhưng thực chất là có thể là webscjet hoặc các tài nguyên khác v.v.. tui định giật tít bằng chủ để này, bạn có quyền bác bỏ"* | The owner | 2026-11-10 |
 | SRC-266 | npm registry (@motion-canvas/core) và PyPI (manim): Motion Canvas 3.17.2 phát hành 14/12/2024, chưa có bản mới; Manim 0.22.1 phát hành 27/10/2026; cả hai MIT; lưu ở `Docs/Evidence/SRC-266.txt` | Sổ đăng ký gói chính thức | Kiểm tra 2026-11-10 |
 | SRC-267 | Owner trong chat: *"làm 1 demo tương tự với Motion Canvas xem, nhưung phải nhấn mạng là sự khác biệt điểm mạng của công cụ này"* | The owner | 2026-11-10 |
+| SRC-268 | Owner trong chat: *"OK chọn Manim, tạo kênh trước video đầu."* | The owner | 2026-11-10 |
 | SRC-74 | Podcastor, "How to Start a True Crime YouTube Channel" — https://podcastor.ai/blog/how-to-start-a-true-crime-youtube-channel | Hướng dẫn của công ty bán công cụ (Assumption) | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-74.txt); nguồn an toàn hơn và cảnh báo AP, Reuters |
 
 ## 8. Case studies (Hồ sơ tình huống thực chiến)

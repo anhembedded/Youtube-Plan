@@ -1,6 +1,6 @@
 # EPIC-008B — Kiểm thử kỹ thuật hoạt hình: race condition, hai nguyên mẫu, chi phí lần đầu và chi phí biên
 
-**Status:** 🟡 In progress
+**Status:** ✅ Done (2026-11-10, D-043)
 **Source:** Gate 2 của AMN-11 ([D-041](../../../../Docs/Decisions/D-041_amn11-gate2-pass-to-derisk.md)); bản review owner dán (SRC-264)
 **Risk:** 🔴 — Chi phí hoạt hình chưa đo (CR-22, A15)
 **Size:** M
@@ -21,7 +21,7 @@ Chưa biết làm một đoạn hoạt hình mô phỏng tốn bao nhiêu giờ 
 - [x] 2. Hai nguyên mẫu: một biến đổi sơ đồ hoặc code (trước và sau); một mô phỏng có trạng thái và chuyển động.
 - [x] 3. Mô hình tách ba tầng (mô hình kỹ thuật → mô phỏng → vẽ) và có thẻ mô hình đủ mục của CH-4.
 - [x] 4. Đo cho từng công cụ thử: giờ lần đầu, giờ cho đoạn thứ hai dùng lại thành phần (chi phí biên, FIX-14), độ mượt, dễ sửa, đúng cơ chế, khả năng dùng lại (A15, CR-22).
-- [ ] 5. Đề xuất công cụ cho owner chọn (decision record); không xây hệ thống hoàn chỉnh.
+- [x] 5. Đề xuất công cụ cho owner chọn (decision record); không xây hệ thống hoàn chỉnh. Owner chọn Manim ([D-043](../../../../Docs/Decisions/D-043_amn11-manim-and-channel-before-first-video.md), SRC-268).
 
 ## 4. Approach
 Kiểm giả định trước, sản xuất sau (D-041). Ước tính ghi rõ là ước tính; số đo ghi nguồn.
@@ -36,6 +36,6 @@ Kiểm giả định trước, sản xuất sau (D-041). Ước tính ghi rõ l�
 
 ## Resume
 - **Last verified (2026-11-10):** hai nguyên mẫu Manim dựng xong ([S-1](../../../../Docs/Niches/AMN-11_Software-Engineering-Thinking/Research/S1_animation-spike.md)), bản dựng thử không tiếng ở `Docs/Niches/AMN-11_Software-Engineering-Thinking/Research/S1/`; tiêu chí 4 đo Manim và Motion Canvas (demo theo yêu cầu owner, SRC-267); phương án mở rộng công cụ dựng hiện có là ước tính.
-- **Unchecked:** tiêu chí 5 (owner chọn công cụ).
-- **Blocker:** chờ owner chọn công cụ.
-- **Next action:** ghi decision record khi owner chọn; rồi EPIC-008C.
+- **Unchecked:** không còn; tiêu chí 5 xong (owner chọn Manim, D-043).
+- **Blocker:** không.
+- **Next action:** chuyển EPIC-008B sang `completed/`, rồi EPIC-008C.

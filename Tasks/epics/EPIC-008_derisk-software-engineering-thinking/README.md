@@ -26,8 +26,8 @@
 ## 3. Child tasks, ordered by risk
 | Id | Task | Depends on | Risk | Status |
 | :--- | :--- | :--- | :-: | :--- |
-| [EPIC-008A](incomplete/EPIC-008A_editorial-validation-kpi.md) | Xác nhận biên tập; ngưỡng KPI và tiêu chí dừng; thời điểm tạo kênh | None | 🔴 | 🟡 Chờ owner |
-| [EPIC-008B](incomplete/EPIC-008B_production-spike.md) | Kiểm thử kỹ thuật hoạt hình: deep copy và shallow copy (D-042), hai nguyên mẫu, chi phí lần đầu và chi phí biên | None | 🔴 | 🟡 In progress |
+| [EPIC-008A](completed/EPIC-008A_editorial-validation-kpi.md) | Xác nhận biên tập; ngưỡng KPI và tiêu chí dừng; thời điểm tạo kênh | None | 🔴 | 🟡 Chờ owner |
+| [EPIC-008B](completed/EPIC-008B_production-spike.md) | Kiểm thử kỹ thuật hoạt hình: deep copy và shallow copy (D-042), hai nguyên mẫu, chi phí lần đầu và chi phí biên | None | 🔴 | 🟡 In progress |
 | [EPIC-008C](incomplete/EPIC-008C_voice-trust-spike.md) | Kiểm thử giọng tiếng Việt có thuật ngữ tiếng Anh, 5–10 người làm kỹ thuật nghe | None | 🟡 | ⬜ Not started |
 | [EPIC-008D](incomplete/EPIC-008D_content-pilot.md) | Ba video thử: deep copy và shallow copy; AI và nút thắt kiểm chứng; logic nghiệp vụ và GPIO | A, B, C | 🔴 | ⬜ Not started |
 | [EPIC-008E](incomplete/EPIC-008E_audience-validation.md) | Đọc khán giả theo tín hiệu thất bại (câu mở, mạch kể, giải thích, niềm tin, sản xuất) | D | 🔴 | ⬜ Not started |
