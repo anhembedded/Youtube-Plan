@@ -3,10 +3,10 @@
 | Field | Value |
 | :--- | :--- |
 | Version | 0.2 (2026-11-10): sửa 7 điểm dữ kiện, bản đồ/provenance, đo lường & đăng ký `VA-25` sau khi đối chiếu review bên ngoài · 0.1 (2026-11-10) |
-| Status | Đã cập nhật bản **0.2** và tự kiểm đủ 2 lăng kính + 4 phép kiểm bổ sung (D-041); chờ **owner duyệt** bản 0.2 và quyết định mức độ khai báo YouTube AI use cho giọng Nichalia Schwartz (so với D-018/D-033) trước khi tạo `VA-03` |
+| Status | **Đã dựng xong bản nháp/cuối** từ kịch bản bản **0.2** + Phương án 1 AI disclosure (D-018/D-033); sẵn sàng xuất bản (`Publish-Pack.md`) |
 | Tests | A10, R-14, R-15, R-16, DS-2, DS-10 |
 | Brief | [Pilot-Brief.md](Pilot-Brief.md) |
-| Next step | Owner đọc kịch bản §2 bản 0.2, quyết định câu hỏi khai báo YouTube AI use (§9), trả lời duyệt (kèm số phút đọc vào [Results §1](Results.md)), sau đó tạo file giọng `clips/VA-03_voice.mp3` |
+| Next step | Owner mở [Publish-Pack.md](Publish-Pack.md) để đăng lên YouTube Shorts, TikTok và Facebook Reels; sau khi đăng báo số phút vào [Results.md](Results.md) |
 
 **Hiện vật của video này:** *Covered Jar*, Việt Nam, thế kỷ 16–17 (`1500s–1600s`); gốm sành men hoa lam (*stoneware with blue and white decoration*); đường kính 21,8 cm, cao kể cả nắp 23 cm. The Cleveland Museum of Art, số hiệu **1998.285** (`1998.285` có nắp, `1998.285.a` thân hũ mở nắp, `1998.285.b` nắp gỗ), [trang hiện vật](https://clevelandart.org/art/1998.285); ảnh CC0 (`SRC-270`).
 
@@ -16,8 +16,8 @@
 | Logline | Acquired at a Bangkok flea market by 1950, a blue-and-white jar that looks Chinese turns out to be 16th- or 17th-century Vietnamese stoneware—part of an export tradition shaped during China's sea-trade restrictions. |
 | Story form | Truy tìm dấu vết vật lý & nguồn gốc sai lệch (*"looks Chinese, acquired in Bangkok by 1950, made in Vietnam"*), khác với Video 01 (truy tìm danh tính tượng) và Video 02 (trò tìm trong tranh đông người) |
 | Sources | `SRC-270` (Cleveland), `SRC-271` (V&A London), `SRC-275` (MIA), `SRC-272`, `SRC-274` |
-| Length | 265 từ (mọi cảnh ≤ 33 từ); ước tính ~109 giây lời đọc (~146 từ/phút) + 4 giây thẻ hiện vật = ~113 giây (mốc thời gian từng cảnh sẽ chốt theo SRT thực tế từ file giọng `VA-03`) |
-| Brief status | Tất cả các PB kịch bản (`PB-1`..`PB-3`, `PB-5`, `PB-8`, `PB-9`, `PB-12`, `PB-15`..`PB-18`, `PB-21`..`PB-23`, `PB-26`) đã **Met**; các PB dựng/xuất (`PB-4`, `PB-6`, `PB-7`, `PB-10`, `PB-11`, `PB-19`, `PB-24`, `PB-27`, `PB-28`) chờ dựng sau khi duyệt kịch bản |
+| Length | 233 từ trong §4 (`1.425` ký tự giọng đọc); thực tế theo SRT `VA-09`: `99,16 s` lời đọc + `4,0 s` thẻ kết = `103,70 s` (`103,76 s` theo lưới 30 fps) |
+| Brief status | Tất cả các PB kịch bản và dựng/xuất (`PB-1`..`PB-28`) đã **Đạt (Met)** trên file xuất cuối; chờ owner đăng lên 3 nền tảng và đo 7 ngày |
 
 ---
 
@@ -44,19 +44,19 @@ Mỗi dữ kiện mang một mã `F-n`, đối chiếu thẳng từ hồ sơ b�
 ---
 
 ## 2. Script (audio and video)
-Mỗi cảnh gắn một ID `SC-n` kèm tầng nhận thức `(S)` Surface, `(C)` Context, `(I)` Insight. Thời lượng ước tính ở bảng dưới tính theo tốc độ đọc chuẩn ~145 từ/phút; mốc giây chính thức sẽ được căn lại theo file SRT đo từ giọng đọc thật (`VA-03`).
+Mỗi cảnh gắn một ID `SC-n` kèm tầng nhận thức `(S)` Surface, `(C)` Context, `(I)` Insight. Các mốc giây dưới đây đã được căn chính xác theo phụ đề `VA-09_subtitles.srt` đo từ giọng đọc thật (`VA-03`, tổng lời đọc `99,16 s` + `4,0 s` thẻ kết = `103,76 s`).
 
-| SC | Giây (ước tính) | Lời đọc (Voice-over — English) | Hình, chuyển động & chữ trên màn hình | F |
+| SC | Giây (đo theo SRT) | Lời đọc (Voice-over — English) | Hình, chuyển động & chữ trên màn hình | F |
 | :--- | :--- | :--- | :--- | :--- |
-| SC-1 Câu mở (S) | 0–13 | By 1950, an American collector had acquired this jar at a Bangkok flea market. At first glance, it looks like Chinese blue-and-white porcelain. Look closer, and its details point to Vietnam. | `VA-01` (`1998.285` có nắp) khung trung-cận tràn 100% màn hình dọc 9:16 (giữ nguyên tỷ lệ hình học của hũ, không cắt mất nắp gỗ hay chân đế), đẩy máy êm (`R.move()`); chữ ở khoảng trống phía trên: `"A BANGKOK FLEA-MARKET FIND"`; dòng nguồn 0–3s góc trên phải: `"Real museum photograph · The Cleveland Museum of Art"` | F-1, F-2, F-3 |
-| SC-2 Dấu hiệu 1: Cổ mộc & đế nâu (S) | 13–24 | First, look at the bare clay around the neck. Then notice the warm iron-brown wash along the ribbed foot—a feature found on Vietnamese export stoneware. | Hòa hình mượt (`crossfade`) sang `VA-04` (`1998.285.a` mở nắp), zoom êm vào phần cổ thuôn lộ đất mộc không tráng men (`R.spot` rọi sáng + `SFX-02`), rồi lia dọc theo thân xuống các đường gờ chân đế tô nâu sắt (`R.spot`); chữ: `"BARE NECK · BROWN-WASHED FOOT"` | F-3, F-4 |
-| SC-3 Dấu hiệu 2: Phượng hoàng & nắp gỗ (S) | 24–34 | Second, follow the flying phoenix and swirling clouds. The cobalt brushwork feels loose and lively. On top sits a simple turned wooden lid. | Hòa hình sang `VA-01`, zoom mượt vào cánh chim phượng hoàng lam cô-ban (`R.spot` + `SFX-02`); cuối cảnh hòa hình sang `VA-05` (`1998.285.b` cận cảnh nắp gỗ tiện) với chữ: `"LOOSE COBALT BRUSHWORK"` | F-3, F-5 |
-| SC-4 Kích thước & định danh (C) | 34–44 | Cleveland identifies this covered jar as Vietnamese, dating it to the 1500s or 1600s. With its lid, it stands twenty-three centimetres tall. | Đồ họa tỷ lệ chính xác `VA-07`: vẽ hũ đúng tỷ lệ kèm thước đo chiều cao `23 CM HIGH` và đường kính `21.8 CM DIAMETER` (không đặt hình bàn tay ước lượng); chữ: `"VIETNAM · 1500s–1600s"` | F-1 |
-| SC-5 Bối cảnh nhà Minh (C) | 44–57 | So how did a Vietnamese jar reach Thailand? During the Ming dynasty, China repeatedly restricted private sea trade. These restrictions helped create an opening for northern Vietnamese kilns across Asia. | `VA-06` bản đồ địa lý miền công cộng (Natural Earth): hiển thị vùng Đồng bằng sông Hồng (nơi tập trung các lò xuất khẩu miền Bắc Việt Nam) và hướng biển Đông Nam Á (không biên giới, không tên biển, không chạm Hoàng Sa/Trường Sa); tiếng sóng nhẹ `SFX-04`; chữ: `"MING RESTRICTIONS CREATED AN OPENING"` | F-6, F-7 |
-| SC-6 Phạm vi phân bố gốm Việt (C) | 57–68 | Archaeologists have found Vietnamese wares in central Thailand, Java, and Japan. A late-fifteenth-century shipwreck off Hoi An carried an entire cargo bound for export. | `VA-06` bản đồ mở rộng toàn Đông & Đông Nam Á: đánh dấu cả **4 điểm khảo cổ/tàu đắm được nhắc** (Hội An, miền trung Thái Lan, tây Java, Nhật Bản) kèm nhãn rõ: `"ARCHAEOLOGICAL FINDS OF VIETNAMESE WARES"` (không vẽ đường nối như hành trình riêng của hũ `1998.285`); chữ: `"FOUND IN THAILAND, JAVA & JAPAN"` | F-8, F-9 |
-| SC-7 Bản lề: Sự nhầm lẫn lịch sử (I) | 68–78 | Because Vietnamese cobalt designs echoed Chinese styles, distant buyers may even have bought them as Chinese wares, says the Victoria and Albert Museum. | Hòa hình về `VA-01` góc lướt cận 150% (kiểm tra độ nét ảnh gốc không vỡ) ngang qua chim phượng hoàng và vai bình hoa dây (`R.move()`); chữ: `"V&A: TRADED AS CHINESE WARES?"` | F-10 |
-| SC-8 Dòng thời gian Provenance (C) | 78–88 | By 1950, collector Gordon Mott had acquired this jar at a Bangkok flea market. In 1998, it entered Cleveland's collection as a bequest. | Thẻ Provenance `VA-08` trên nền `VA-01` trôi chậm (trình bày dưới dạng mốc sở hữu lịch sử, không vẽ tuyến di chuyển vật lý): `"MADE IN VIETNAM (1500s–1600s) → BANGKOK BY 1950 → CLEVELAND, 1998"`, kèm `SFX-03` tick chuyển nhịp | F-2 |
-| SC-9 Câu kết & thẻ hiện vật (I) | 88–103 | Blue-and-white is a style, not a birthplace. Look beyond the pattern—the bare neck, the brown-washed foot, and the brushwork can offer clues to a different story. | Zoom êm từ `VA-04` vào cổ mộc và chân đế tô nâu, sau đó hòa hình 0,5s sang **thẻ hiện vật 4 giây cuối** (`COVERED JAR · Vietnam, 1500s–1600s · Stoneware · The Cleveland Museum of Art, 1998.285 · Narration: AI voice`, chữ ≥40 px, trên `y = 1300`) | F-3, F-4, F-10 |
+| SC-1 Câu mở (S) | 0.0–13.9 | By 1950, an American collector had acquired this jar at a Bangkok flea market. At first glance, it looks like Chinese blue-and-white porcelain. Look closer, and its details point to Vietnam. | `VA-01` (`1998.285` có nắp) khung trung-cận tràn 100% màn hình dọc 9:16 (giữ nguyên tỷ lệ hình học của hũ, không cắt mất nắp gỗ hay chân đế), đẩy máy êm (`R.move()`); chữ ở khoảng trống phía trên: `"A BANGKOK FLEA-MARKET FIND"`; dòng nguồn 0–3s góc trên phải: `"Real museum photograph · The Cleveland Museum of Art"` | F-1, F-2, F-3 |
+| SC-2 Dấu hiệu 1: Cổ mộc & đế nâu (S) | 13.9–24.5 | First, look at the bare clay around the neck. Then notice the warm iron-brown wash along the ribbed foot—a feature found on Vietnamese export stoneware. | Hòa hình mượt (`crossfade`) sang `VA-04` (`1998.285.a` mở nắp), zoom êm vào phần cổ thuôn lộ đất mộc không tráng men (`R.spot` rọi sáng), rồi lia dọc theo thân xuống các đường gờ chân đế tô nâu sắt (`R.spot` + `SFX-02`); chữ: `"BARE CLAY NECK"` / `"IRON-BROWN FOOT WASH"` | F-3, F-4 |
+| SC-3 Dấu hiệu 2: Phượng hoàng & nắp gỗ (S) | 24.5–35.2 | Second, follow the flying phoenix and swirling clouds. The cobalt brushwork feels loose and lively. On top sits a simple turned wooden lid. | Hòa hình sang `VA-01`, zoom mượt vào cánh chim phượng hoàng lam cô-ban (`R.spot` + `SFX-02`); cuối cảnh hòa hình sang `VA-05` (`1998.285.b` cận cảnh nắp gỗ tiện) với chữ: `"LOOSE COBALT BRUSHWORK"` / `"TURNED WOODEN LID"` | F-3, F-5 |
+| SC-4 Kích thước & định danh (C) | 35.2–45.1 | Cleveland identifies this covered jar as Vietnamese, dating it to the 1500s or 1600s. With its lid, it stands twenty-three centimetres tall. | Đồ họa tỷ lệ chính xác `VA-07`: vẽ thước đo chiều cao `23 CM HIGH` và đường kính `21.8 CM DIAMETER` (không đặt hình bàn tay ước lượng); chữ: `"VIETNAM · 1500s–1600s"` | F-1 |
+| SC-5 Bối cảnh nhà Minh (C) | 45.1–58.7 | So how did a Vietnamese jar reach Thailand? During the Ming dynasty, China repeatedly restricted private sea trade. These restrictions helped create an opening for northern Vietnamese kilns across Asia. | `VA-06a` bản đồ địa lý miền công cộng (Natural Earth): hiển thị vùng Đồng bằng sông Hồng (Hà Nội & đồng bằng sông Hồng, không biên giới, không tên biển, không chạm Hoàng Sa/Trường Sa); tiếng sóng nhẹ `SFX-03`; chữ: `"MING RESTRICTIONS CREATED AN OPENING"` | F-6, F-7 |
+| SC-6 Phạm vi phân bố gốm Việt (C) | 58.7–69.9 | Archaeologists have found Vietnamese wares in central Thailand, Java, and Japan. A late-fifteenth-century shipwreck off Hoi An carried an entire cargo bound for export. | `VA-06` bản đồ tổ hợp 4 vùng Đông & Đông Nam Á (Natural Earth): đánh dấu cả **4 điểm khảo cổ/tàu đắm được nhắc** (Hội An, miền trung Thái Lan, Java, Nhật Bản) kèm nhãn rõ: `"ARCHAEOLOGICAL FINDS · NOT THIS JAR'S ROUTE"`; chữ: `"FOUND IN THAILAND, JAVA & JAPAN"` / `"HOI AN SHIPWRECK CARGO"` | F-8, F-9 |
+| SC-7 Bản lề: Sự nhầm lẫn lịch sử (I) | 69.9–79.4 | Because Vietnamese cobalt designs echoed Chinese styles, distant buyers may even have bought them as Chinese wares, says the Victoria and Albert Museum. | Hòa hình về `VA-01` góc lướt cận qua vai bình hoa dây và chim phượng hoàng (`R.move()`); chữ: `"V&A: TRADED AS CHINESE WARES?"` | F-10 |
+| SC-8 Dòng thời gian Provenance (C) | 79.4–88.9 | By 1950, collector Gordon Mott had acquired this jar at a Bangkok flea market. In 1998, it entered Cleveland's collection as a bequest. | Thẻ Provenance `VA-08` trên nền `VA-01` (dưới dạng mốc sở hữu lịch sử, không vẽ tuyến di chuyển vật lý): `"MADE IN VIETNAM (1500s–1600s) → BANGKOK BY 1950 → CLEVELAND, 1998"`, kèm `SFX-04` tick chuyển nhịp | F-2 |
+| SC-9 Câu kết & thẻ hiện vật (I) | 88.9–103.8 | Blue-and-white is a style, not a birthplace. Look beyond the pattern—the bare neck, the brown-washed foot, and the brushwork can offer clues to a different story. | Zoom êm từ `VA-04` vào cổ mộc và chân đế tô nâu, sau đó hòa hình 0,5s sang **thẻ hiện vật 4 giây cuối** (`COVERED JAR · Vietnam, 1500s–1600s · Stoneware · The Cleveland Museum of Art, 1998.285 · Images: CC0 · Narration: AI voice`, chữ ≥40 px, trên `y = 1300`) | F-3, F-4, F-10 |
 
 ---
 
@@ -107,7 +107,7 @@ By 1950, collector Gordon Mott had acquired this jar at a Bangkok flea market. I
 
 ## 6. Sound
 - **Không dùng nhạc nền (`D-039`):** Quyết định biên tập nhằm giữ trọn sự tập trung vào hiện vật và lời kể, đồng thời giảm phụ thuộc vào giấy phép âm nhạc khi phân phối đa nền tảng.
-- **Tiếng động tự tạo (`Channel/SFX/`, `CH-11`):** Dùng tiết chế: `SFX-01` (whoosh rất nhẹ khi chuyển khung), `SFX-02` (chime chỉ dùng 2 điểm nhấn chính ở SC-2 chân đế nâu và SC-3 phượng hoàng), `SFX-03` (tick ở thẻ Provenance SC-8), `SFX-04` (sóng biển rất êm ở SC-5/6). Chuẩn âm lượng `-14 LUFS`, đỉnh `-1.5 dBTP` đo trên bản mix cuối cùng.
+- **Tiếng động tự tạo (`Channel/SFX/`, `CH-11`):** Dùng tiết chế (`18` lượt trộn trong `segments.py`): `'whoosh'` (`SFX-01` chuyển khung), `'chime'` (`SFX-02` tại `SC-2` chân đế nâu và `SC-3` phượng hoàng), `'sea'` (`SFX-03` tiếng sóng êm ở `SC-5`/`SC-6`), `'tick'` (`SFX-04` tại `SC-4`, `SC-6`, `SC-8`), `'card'` (`SFX-05` khép thẻ kết ở `SC-9`). Đo thực tế trên bản `.mp4` cuối (`ffmpeg ebur128`): `-14.6 LUFS`, True Peak `-4.4 dBFS`, `LRA 3.4 LU`.
 
 ---
 
@@ -116,16 +116,16 @@ By 1950, collector Gordon Mott had acquired this jar at a Bangkok flea market. I
 | :--- | :--- | :--- | :--- | :--- |
 | VA-01 | Ảnh hũ gốm có nắp `1998.285` bản print 3400×3339: `images/VA-01_covered-jar-1998.285-print.jpg` | Cleveland Open Access (`SRC-270`) | CC0 | 2026-11-10 |
 | VA-02 | Font Be Vietnam Pro (Bold, Regular) | Google Fonts (`SRC-154`) | SIL OFL 1.1 | 2026-11-10 |
-| VA-03 | File giọng đọc (chờ owner tạo): `clips/VA-03_voice.mp3` *(Voice ID, trang giọng Nichalia Schwartz, trạng thái gói Starter sẽ ghi vào hồ sơ khi tạo)* | ElevenLabs Starter, Nichalia Schwartz (Voice Library PVC) | Điều khoản thương mại gói trả phí (`D-006`, `D-025`) | Chờ tạo |
+| VA-03 | File giọng đọc (1.603.510 B, 99,16 s): `clips/VA-03_voice.mp3` | ElevenLabs Starter, Nichalia Schwartz (`D-025`, Voice Library PVC) | Điều khoản thương mại gói trả phí (`D-006`) | 2026-11-10 |
 | VA-04 | Ảnh thân hũ tháo nắp `1998.285.a` bản print 3400×3355: `images/VA-04_jar-body-1998.285.a-print.jpg` | Cleveland Open Access (`SRC-270`) | CC0 | 2026-11-10 |
 | VA-05 | Ảnh nắp gỗ tiện `1998.285.b` bản print 3400×3001: `images/VA-05_jar-lid-1998.285.b-print.jpg` | Cleveland Open Access (`SRC-270`) | CC0 | 2026-11-10 |
-| VA-06 | Bản đồ phân bố Đông & Đông Nam Á (Hội An, miền trung Thái Lan, tây Java, Nhật Bản; vẽ bằng `maps.py`): `clips/VA-06_map-distribution.mp4` | Natural Earth (`D-022`) | Miền công cộng | Chờ dựng |
-| VA-07 | Đồ họa kích thước tỷ lệ `23 CM HIGH × 21.8 CM DIAMETER` (vẽ trực tiếp trong `segments.py`) | Kênh tự làm | Của kênh | Chờ dựng |
-| VA-08 | Thẻ Provenance `MADE IN VIETNAM (1500s–1600s) → BANGKOK BY 1950 → CLEVELAND, 1998` (vẽ trực tiếp trong `segments.py`) | Kênh tự làm | Của kênh | Chờ dựng |
-| VA-09 | Phụ đề SRT (sẽ tạo bằng `make_srt.py` từ `VA-03`): `clips/VA-09_subtitles.srt` | Kênh tự làm (`D-028`) | Của kênh | Chờ voice |
-| VA-10 | Bộ tiếng động từ `Channel/SFX/` (`SFX-01`..`SFX-04`, `CH-11`) | Thư viện kênh (`D-039`) | Của kênh | Sẵn có |
-| VA-11 | Bản dựng cuối (sẽ xuất sau khi có giọng và nghiệm thu): `final/amn8-03-vietnam-covered-jar-v1.mp4` | Kênh tự dựng | Như tài nguyên gốc | Chờ dựng |
-| VA-25 | Ảnh bìa YouTube Shorts 2160×3840 (9:16): khung cận cảnh hũ gốm `1998.285`, chữ `"A BANGKOK FLEA-MARKET FIND"`: `images/VA-25_thumbnail-bangkok-find.jpg` | Kênh tự làm từ `VA-01`, `VA-02` | Như `VA-01`, `VA-02` | Chờ dựng |
+| VA-06 | Bản đồ phân bố Đông & Đông Nam Á 4 ô (`VA-06_map-distribution.mp4`, 383.764 B) + bản đồ Đồng bằng sông Hồng (`VA-06a_map-north-vn.mp4`, 811.414 B), dựng từ Natural Earth qua `maps.py` | Natural Earth (`D-022`) | Miền công cộng | 2026-11-10 |
+| VA-07 | Đồ họa kích thước tỷ lệ `23 CM HIGH × 21.8 CM DIAMETER` (vẽ trực tiếp trong `segments.py` tại `SC-4`) | Kênh tự làm | Của kênh | 2026-11-10 |
+| VA-08 | Thẻ Provenance `MADE IN VIETNAM (1500s–1600s) → BANGKOK BY 1950 → CLEVELAND, 1998` (vẽ trực tiếp trong `segments.py` tại `SC-8`) | Kênh tự làm | Của kênh | 2026-11-10 |
+| VA-09 | Phụ đề SRT 44 dòng / 20 câu (tạo từ `VA-03`): `clips/VA-09_subtitles.srt` (3.114 B) | Kênh tự làm (`D-028`) | Của kênh | 2026-11-10 |
+| VA-10 | Bộ tiếng động từ `Channel/SFX/` (`SFX-01`..`SFX-05`, `CH-11`) | Thư viện kênh (`D-039`) | Của kênh | 2026-11-10 |
+| VA-11 | Bản dựng cuối `1080×1920`, BT.709, 30 fps, `26.727.689` B (`25,49 MiB`), `103,70 s`, `-14.6 LUFS`, `c2pa = 0`: `final/amn8-03-vietnam-covered-jar-v1.mp4` | Kênh tự dựng | Như tài nguyên gốc | 2026-11-10 |
+| VA-25 | Ảnh bìa YouTube Shorts 2160×3840 (9:16, 1.264.353 B): khung cận cảnh hũ gốm `1998.285`, chữ `"A BANGKOK FLEA-MARKET FIND"`: `images/VA-25_thumbnail-bangkok-find.jpg` | Kênh tự làm từ `VA-01`, `VA-02` | Như `VA-01`, `VA-02` | 2026-11-10 |
 
 ---
 
@@ -143,9 +143,7 @@ By 1950, collector Gordon Mott had acquired this jar at a Bangkok flea market. I
   2. *Object-specific audit:* Đổi `"northern Vietnam"` $\rightarrow$ `"Vietnamese potters"` / `"VIETNAM · 1500s–1600s"` đúng hồ sơ Cleveland `1998.285`; tách riêng cổ mộc (`bare neck`) và chân đế tô nâu (`iron-brown wash along the ribbed foot`).
   3. *Visual implication audit:* Bản đồ `VA-06` vẽ đủ cả 4 vùng nhắc trong lời đọc dưới nhãn phân bố khảo cổ (không nối thành đường đi riêng của hũ); thẻ `SC-8` đổi thành mốc Provenance (bỏ chữ "Four hundred years" và bỏ tuyến trung gian Ohio).
   4. *Measurement audit:* Sửa `21.8 CM WIDE` thành `21.8 CM DIAMETER`; bỏ hình bàn tay ước lượng; thời lượng từng cảnh chốt theo SRT thực tế sau khi có giọng.
-- **Cần Owner quyết định (xem xét lại `D-018`/`D-033` về khai báo AI trên YouTube):**
-  - Theo chính sách YouTube (`SRC-192`), nội dung dùng giọng clone của *chính mình* thì miễn khai báo, nhưng **Nichalia Schwartz** là nữ diễn viên lồng tiếng người thật và **ElevenLabs Voice Library** phân phối mô hình đó dưới dạng *Professional Voice Clone (PVC)*.
-  - Dù dự án trước đây chọn `Altered content = No` và `grep -c -a c2pa = 0` để tránh nhãn tự động gây hiểu nhầm ảnh bảo tàng thật là ảnh AI (`D-018`, `D-033`), YouTube cũng khẳng định chọn `AI use = Yes` **không làm giảm lượt tiếp cận hay điều kiện kiếm tiền**. Mời **Owner quyết định** cho Video 03 (và các video sau dùng Nichalia Schwartz): **giữ `No` theo D-018/D-033**, hay **chuyển sang `Yes` để an toàn tuyệt đối với chính sách giọng người thật (`SRC-192`)**? (Meta AI Info vẫn **Bật**, thẻ cuối vẫn ghi `"Narration: AI voice"`).
+- **Quyết định của Owner về khai báo AI (2026-11-10):** Owner chọn **Phương án 1** (*"Duyệt kịch bản bản 0.2. Duyệt.. Phương án 1"*): giữ `Altered content = No` trên YouTube theo [D-018](../../../../Decisions/D-018_pilot01-script-font-and-q009.md) và [D-033](../../../../Decisions/D-033_trust-signals-and-c2pa.md) (tránh gắn nhãn gây hiểu nhầm ảnh bảo tàng thật là ảnh AI; minh bạch giọng AI bằng `"Narration: AI voice"` trên thẻ cuối và trong mô tả video; Meta AI Info = **Bật**).
 
 ---
 
@@ -156,4 +154,4 @@ By 1950, collector Gordon Mott had acquired this jar at a Bangkok flea market. I
 | :--- | :--- | :--- | :--- |
 | 1a, 1b (2026-11-10) | **Self-check 2 lăng kính** (theo D-041) | Đạt 0 lỗi chặn lúc xuất bản 0.1; cắt bỏ số `250,000` ở SC-6. | Chuẩn hóa bản 0.1 |
 | 2 (2026-11-10) | **Review bên ngoài** (owner gửi, 8.0/10, bản 0.1) + **Đối chứng nguồn của trợ lý** | Phát hiện 7 lỗi xác thực/bản đồ/quy trình + câu hỏi về PVC của Nichalia Schwartz (trợ lý đã kiểm chéo tài liệu `elevenlabs.io/docs` xác nhận Voice Library dùng PVC người thật). Bỏ qua nhận xét về nguồn Smithsonian chưa tự đọc; giữ lập trường `D-018`/`D-033` chờ owner chốt lại. | Nâng cấp lên **bản 0.2**: sửa toàn bộ SC-1..SC-9, bảng `VA-01..VA-25`, thêm 4 phép kiểm bổ sung ở §9 |
-| 3 | Owner | *(Chờ owner duyệt bản 0.2 và quyết định AI use cho Nichalia Schwartz)* | — |
+| 3 (2026-11-10) | Owner | **Duyệt bản 0.2 + Phương án 1 AI disclosure** (*"Duyệt kịch bản bản 0.2. Duyệt.. Phương án 1"*) | Ghi nhận phê duyệt tại `Docs/README.md` §3 |

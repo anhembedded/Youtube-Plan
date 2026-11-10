@@ -1,0 +1,278 @@
+#!/usr/bin/env python3
+"""Edit script of AMN-8 video 03 — Covered Jar (Vietnam, 1500s-1600s, CMA 1998.285).
+
+Usage (from the repository root):
+  FONTS=<Be Vietnam Pro folder> python .agents/skills/produce-video/examples/amn8-03/segments.py <out_dir> [check | stills N.. | srt=... voice=... final=<name.mp4> tail=4]
+"""
+import os, sys
+from PIL import Image, ImageDraw, ImageFont, ImageFilter
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..', '..', 'scripts'))
+from render_lib import *  # noqa: F401,F403
+import render_lib as R
+
+VID = 'Docs/Niches/AMN-8_Museum-Object-Stories/Videos/vietnam-covered-jar-2026'
+PY = 1400  # vertical seamless studio padding added top and bottom to fit 9:16 cleanly without cropping the jar
+
+def pad_studio(im, pt=PY, pb=PY):
+    """Extend top dark backdrop and bottom tabletop gradient smoothly for lossless 9:16 vertical framing."""
+    w, h = im.size
+    canvas = Image.new('RGB', (w, h + pt + pb))
+    top_strip = im.crop((0, 0, w, 4)).resize((w, pt), Image.BILINEAR)
+    bot_strip = im.crop((0, h - 4, w, h)).resize((w, pb), Image.BILINEAR)
+    canvas.paste(top_strip, (0, 0))
+    canvas.paste(im, (0, pt))
+    canvas.paste(bot_strip, (0, pt + h))
+    return canvas
+
+def img(n, pt=PY, pb=PY):
+    return pad_studio(Image.open(os.path.join(VID, 'images', n)).convert('RGB'), pt=pt, pb=pb)
+
+JAR1 = img('VA-01_covered-jar-1998.285-print.jpg', pt=PY, pb=PY)       # 3400 x 6139
+JAR4 = img('VA-04_jar-body-1998.285.a-print.jpg', pt=PY, pb=PY)        # 3400 x 6155
+JAR5 = img('VA-05_jar-lid-1998.285.b-print.jpg', pt=PY, pb=1600)       # 3400 x 6001
+
+def clip(n): return R.Clip(os.path.join(VID, 'clips', n))
+def p(cx, cy, ch): return (cx, cy + PY, ch)
+def bx(x0, y0, x1, y1): return (x0, y0 + PY, x1, y1 + PY)
+
+# Measured pixel anchors on original 3400-wide print images (+ PY shift inside helpers)
+J1_WIDE     = p(1700, 1770, 6044)
+J1_STAT     = p(1700, 2060, 6400)
+J1_MED      = p(1700, 1480, 4700)
+J1_PHOENIX0 = p(1640, 1900, 2350)
+J1_PHOENIX1 = p(1830, 1950, 1950)
+J1_SHLD     = p(1450, 1520, 2150)
+J1_SHLD2    = p(1900, 1920, 1950)
+PHOENIX_BOX = bx(1000, 1500, 2520, 2340)
+
+J4_WIDE     = p(1720, 1800, 6044)
+J4_NECK     = p(1760, 935,  2050)
+J4_BODY     = p(1730, 1880, 2450)
+J4_FOOT     = p(1720, 2785, 2000)
+J4_UPPER    = p(1740, 1320, 3450)
+NECK_BOX    = bx(1380, 730, 2140, 1140)
+FOOT_BOX    = bx(920, 2650, 2520, 2930)
+
+J5_LID0     = p(1650, 1650, 3300)
+J5_LID1     = p(1650, 1650, 2780)
+
+def sc1(vo, d):
+    m = R.marks(vo, d)
+    R.sound('whoosh', max(0.2, m[2] - 0.15))
+    def f(t):
+        fr = R.rgba(R.move(JAR1, [(0, J1_WIDE), (d, J1_MED)], t))
+        R.put(fr, R.text('A BANGKOK FLEA-MARKET FIND', 'title'), R.fade(t, 0.15, m[1] - 0.2))
+        R.put(fr, R.text('LOOKS LIKE CHINESE PORCELAIN?', 'title'), R.fade(t, m[1], m[2] - 0.2))
+        R.put(fr, R.text('LOOK CLOSER', 'title'), R.fade(t, m[2], d + 1))
+        R.put(fr, R.text('Real museum photograph · The Cleveland Museum of Art', 'credit'), R.fade(t, 0.0, 3.2))
+        return fr
+    return f
+
+def sc2(vo, d):
+    m = R.marks(vo, d)
+    t_neck = R.at(vo, d, 'bare clay')
+    t_foot = R.at(vo, d, 'iron-brown wash')
+    R.sound('chime', max(0.05, t_foot - 0.15))
+    K = [(0, J4_NECK), (m[1] - 0.2, J4_NECK), (t_foot + 0.8, J4_FOOT), (d, J4_FOOT)]
+    def f(t):
+        fr = R.rgba(R.move(JAR4, K, t))
+        sp_neck = R.fade(t, t_neck - 0.1, m[1] - 0.15, f=0.25)
+        if sp_neck > 0: R.spot(fr, NECK_BOX, sp_neck, dim=0.58)
+        sp_foot = R.fade(t, t_foot - 0.1, d + 1, f=0.3)
+        if sp_foot > 0: R.spot(fr, FOOT_BOX, sp_foot, dim=0.58)
+        R.put(fr, R.text('BARE CLAY NECK', 'title'), R.fade(t, 0.15, m[1] - 0.15))
+        R.put(fr, R.text('IRON-BROWN FOOT WASH', 'title'), R.fade(t, m[1], d + 1))
+        return fr
+    return f
+
+def sc3(vo, d):
+    m = R.marks(vo, d)
+    t_lid = m[2]
+    R.sound('chime', 0.15)
+    R.sound('whoosh', max(0.2, t_lid - 0.25))
+    def ph_fn(t):
+        fr = R.rgba(R.move(JAR1, [(0, J1_PHOENIX0), (max(1.0, t_lid), J1_PHOENIX1)], t))
+        sp = R.fade(t, 0.2, t_lid - 0.2, f=0.3)
+        if sp > 0: R.spot(fr, PHOENIX_BOX, sp, dim=0.52)
+        return fr
+    def lid_fn(t):
+        return R.rgba(R.move(JAR5, [(t_lid - 0.3, J5_LID0), (d, J5_LID1)], t))
+    def f(t):
+        fr = R.crossfade(ph_fn, lid_fn, t, t_lid - 0.3, dur=0.45)
+        R.put(fr, R.text('LOOSE COBALT BRUSHWORK', 'title'), R.fade(t, 0.15, t_lid - 0.2))
+        R.put(fr, R.text('TURNED WOODEN LID', 'title'), R.fade(t, t_lid, d + 1))
+        return fr
+    return f
+
+def sc4(vo, d):
+    m = R.marks(vo, d)
+    R.sound('whoosh', 0.05)
+    R.sound('tick', max(0.1, m[1] - 0.05))
+    bg = R.cam(JAR1, *J1_WIDE)
+    left, top, cw = R.rect_of(JAR1, *J1_WIDE)
+    s = R.W / cw
+    xL = (675 - left) * s
+    xR = (2720 - left) * s
+    yTop = (635 + PY - top) * s
+    yBot = (2905 + PY - top) * s
+    rx = int(xR + 24)
+    dy = int(yBot + 16)
+    f_num = ImageFont.truetype(R.BOLD(), 36)
+    f_unit = ImageFont.truetype(R.REG(), 26)
+    def f(t):
+        fr = Image.blend(R.rgba(bg), Image.new('RGBA', (R.W, R.H), R.BG + (255,)), 0.24)
+        u = R.ease((t - (m[1] - 0.2)) / 0.55) if t >= m[1] - 0.2 else R.ease(t / 0.6) * 0.25
+        if u > 0.02:
+            ov = Image.new('RGBA', (R.W, R.H), (0, 0, 0, 0))
+            dr = ImageDraw.Draw(ov)
+            col = R.GOLD + (int(240 * u),)
+            # Height gauge right of jar + high-contrast pill in empty upper-right shoulder backdrop
+            ym = (yTop + yBot) / 2
+            hy0 = ym - (ym - yTop) * u
+            hy1 = ym + (yBot - ym) * u
+            dr.line([(rx, hy0), (rx, hy1)], fill=col, width=4)
+            dr.line([(rx - 14, yTop), (rx + 14, yTop)], fill=col, width=4)
+            dr.line([(rx - 14, yBot), (rx + 14, yBot)], fill=col, width=4)
+            bx0, by0, bx1, by1 = rx - 150, int(yTop + 18), rx - 14, int(yTop + 104)
+            dr.rounded_rectangle([bx0, by0, bx1, by1], radius=10, fill=(24, 28, 34, int(225 * u)), outline=col, width=2)
+            dr.text(((bx0 + bx1) / 2, by0 + 26), '23 CM', font=f_num, fill=R.WHITE + (int(255 * u),), anchor='mm')
+            dr.text(((bx0 + bx1) / 2, by0 + 64), 'HIGH', font=f_unit, fill=R.GOLD + (int(255 * u),), anchor='mm')
+            # Diameter gauge below foot, well above subtitle band (1335..1460)
+            xm = (xL + xR) / 2
+            hx0 = xm - (xm - xL) * u
+            hx1 = xm + (xR - xm) * u
+            dr.line([(hx0, dy), (hx1, dy)], fill=col, width=4)
+            dr.line([(xL, dy - 14), (xL, dy + 14)], fill=col, width=4)
+            dr.line([(xR, dy - 14), (xR, dy + 14)], fill=col, width=4)
+            dr.text((xm, dy + 14), '21.8 CM DIAMETER', font=f_num, fill=R.WHITE + (int(255 * u),), anchor='mt', stroke_width=2, stroke_fill=R.OUTL + (255,))
+            fr.alpha_composite(ov)
+        R.put(fr, R.text('VIETNAM · 1500s–1600s', 'title'), R.fade(t, 0.15, d + 1))
+        return fr
+    return f
+
+def sc5(vo, d):
+    m = R.marks(vo, d)
+    R.sound('sea', m[1], dur=max(3.0, d - m[1] - 0.3))
+    c = clip('VA-06a_map-north-vn.mp4')
+    def f(t):
+        fr = R.rgba(c.next())
+        R.put(fr, R.text('HOW DID IT REACH THAILAND?', 'title'), R.fade(t, 0.15, m[1] - 0.2))
+        R.put(fr, R.text('MING RESTRICTIONS CREATED AN OPENING', 'title'), R.fade(t, m[1], d + 1))
+        R.put(fr, R.text('Northern Vietnam · Kiln heartland (Natural Earth)', 'note', cy=1255), R.fade(t, 0.3, d + 1))
+        return fr
+    return f
+
+def sc6(vo, d):
+    m = R.marks(vo, d)
+    t_th = R.at(vo, d, 'central Thailand')
+    t_jv = R.at(vo, d, 'Java')
+    t_jp = R.at(vo, d, 'Japan')
+    t_ha = R.at(vo, d, 'shipwreck')
+    R.sound('sea', 0.0, dur=max(3.0, d - 0.3))
+    for ts in (t_th, t_jv, t_jp, t_ha): R.sound('tick', max(0.05, ts - 0.1))
+    c = clip('VA-06_map-distribution.mp4')
+    def f(t):
+        fr = R.rgba(c.next())
+        R.put(fr, R.text('FOUND IN THAILAND, JAVA & JAPAN', 'title'), R.fade(t, 0.15, m[1] - 0.2))
+        R.put(fr, R.text('HOI AN SHIPWRECK CARGO', 'title'), R.fade(t, m[1], d + 1))
+        R.put(fr, R.text("ARCHAEOLOGICAL FINDS · NOT THIS JAR'S ROUTE", 'note', cy=1240, size=32), R.fade(t, 0.2, d + 1))
+        return fr
+    return f
+
+def sc7(vo, d):
+    t_buy = R.at(vo, d, 'distant buyers')
+    R.sound('whoosh', 0.05)
+    def f(t):
+        fr = R.rgba(R.move(JAR1, [(0, J1_SHLD), (d, J1_SHLD2)], t))
+        R.put(fr, R.text('V&A: TRADED AS CHINESE WARES?', 'title'), R.fade(t, 0.15, d + 1))
+        R.put(fr, R.text('Similar cobalt style · Different clay & brushwork', 'note', cy=1250), R.fade(t, t_buy - 0.2, d + 1))
+        return fr
+    return f
+
+def _prov_card_layer(steps, t):
+    """Build VA-08 Provenance Timeline rows revealed progressively."""
+    L = Image.new('RGBA', (R.W, R.H), (0, 0, 0, 0))
+    dr = ImageDraw.Draw(L)
+    f_hdr = ImageFont.truetype(R.BOLD(), 36)
+    f_sub = ImageFont.truetype(R.REG(), 30)
+    y0 = 560; card_h = 190; gap = 36
+    for i, (ts, main_txt, sub_txt) in enumerate(steps):
+        a = R.ease((t - ts) / 0.35) if t >= ts else 0.0
+        if a <= 0.02: continue
+        top = y0 + i * (card_h + gap)
+        dr.rounded_rectangle([140, top, 940, top + card_h], radius=16, fill=(24, 28, 34, int(220 * a)), outline=R.GOLD + (int(220 * a),), width=3)
+        dr.text((R.W / 2, top + 58), main_txt, font=f_hdr, fill=R.WHITE + (int(255 * a),), anchor='mm')
+        dr.text((R.W / 2, top + 122), sub_txt, font=f_sub, fill=R.GOLD + (int(245 * a),), anchor='mm')
+        if i < len(steps) - 1:
+            ay = top + card_h + gap / 2
+            dr.polygon([(540, ay + 12), (526, ay - 8), (554, ay - 8)], fill=R.GOLD + (int(220 * a),))
+    return L
+
+def sc8(vo, d):
+    m = R.marks(vo, d)
+    steps = [
+        (0.15, 'MADE IN VIETNAM · 1500s–1600s', 'Blue-and-white export stoneware'),
+        (1.40, 'BANGKOK FLEA MARKET · BY 1950', 'Acquired by collector Gordon K. Mott'),
+        (m[1], 'CLEVELAND MUSEUM OF ART · 1998', 'Entered collection as a bequest (1998.285)'),
+    ]
+    for ts, _, _ in steps: R.sound('tick', ts)
+    bg = R.cam(JAR1, *J1_WIDE).filter(ImageFilter.GaussianBlur(8))
+    bg = Image.blend(bg, Image.new('RGB', (R.W, R.H), R.BG), 0.72).convert('RGBA')
+    def f(t):
+        fr = bg.copy()
+        fr.alpha_composite(_prov_card_layer(steps, t))
+        R.put(fr, R.text('PROVENANCE TIMELINE', 'title'), R.fade(t, 0.15, d + 1))
+        return fr
+    return f
+
+def _end_card():
+    """CH-9 / D-033 / Owner Option 1 museum closing card (>= 40 px, positioned above y = 1300)."""
+    L = Image.new('RGBA', (R.W, R.H), R.BG + (255,))
+    dr = ImageDraw.Draw(L)
+    dr.rounded_rectangle([120, 680, 960, 1210], radius=18, fill=(24, 28, 34, 255), outline=R.CARD_LINE + (255,), width=3)
+    dr.text((540, 775), 'COVERED JAR', font=ImageFont.truetype(R.BOLD(), 62), fill=R.GOLD + (255,), anchor='mm')
+    dr.text((540, 865), 'Vietnam, 1500s–1600s · Stoneware', font=ImageFont.truetype(R.BOLD(), 42), fill=R.WHITE + (255,), anchor='mm')
+    dr.text((540, 955), 'The Cleveland Museum of Art, 1998.285', font=ImageFont.truetype(R.REG(), 40), fill=R.CARD + (255,), anchor='mm')
+    dr.line([(200, 1030), (880, 1030)], fill=R.CARD_LINE + (160,), width=2)
+    dr.text((540, 1110), 'Images: CC0 · Narration: AI voice', font=ImageFont.truetype(R.REG(), 40), fill=R.CARD + (235,), anchor='mm')
+    return L
+
+END_CARD = _end_card()
+
+def sc9(vo, d):
+    m = R.marks(vo, d)
+    t_neck = R.at(vo, d, 'bare neck')
+    t_foot = R.at(vo, d, 'brown-washed foot')
+    speech_end = max(m[1] + 2.5, d - 4.0)
+    R.sound('whoosh', 0.05)
+    R.sound('card', max(0.5, speech_end - 0.15))
+    K = [(0, J4_UPPER), (speech_end, J4_WIDE)]
+    def jar_fn(t):
+        fr = R.rgba(R.move(JAR4, K, t))
+        sn = R.fade(t, t_neck - 0.1, t_foot - 0.1, f=0.2)
+        if sn > 0: R.spot(fr, NECK_BOX, sn, dim=0.50)
+        sf = R.fade(t, t_foot - 0.1, speech_end, f=0.25)
+        if sf > 0: R.spot(fr, FOOT_BOX, sf, dim=0.50)
+        R.put(fr, R.text('STYLE IS NOT A BIRTHPLACE', 'title'), R.fade(t, 0.15, m[1] - 0.2))
+        R.put(fr, R.text('CLUES TO A DIFFERENT STORY', 'title'), R.fade(t, m[1], speech_end - 0.1))
+        return fr
+    def card_fn(t):
+        return END_CARD.copy()
+    def f(t):
+        return R.crossfade(jar_fn, card_fn, t, speech_end - 0.5, dur=0.5)
+    return f
+
+SEGMENTS = {
+    1: (13.90, sc1, 'sc1-hook.mp4'),
+    2: (10.63, sc2, 'sc2-neck-and-foot.mp4'),
+    3: (10.63, sc3, 'sc3-phoenix-and-lid.mp4'),
+    4: ( 9.90, sc4, 'sc4-size-date.mp4'),
+    5: (13.63, sc5, 'sc5-ming-restrictions.mp4'),
+    6: (11.20, sc6, 'sc6-finds-atlas.mp4'),
+    7: ( 9.43, sc7, 'sc7-va-chinese-wares.mp4'),
+    8: ( 9.50, sc8, 'sc8-provenance-timeline.mp4'),
+    9: (14.87, sc9, 'sc9-clues-and-card.mp4'),
+}
+
+if __name__ == '__main__':
+    R.run(VID, SEGMENTS, sys.argv[1], sys.argv[2:])

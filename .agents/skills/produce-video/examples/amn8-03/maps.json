@@ -1,0 +1,55 @@
+{
+  "north_vn": {
+    "coast": {
+      "center": [106.5, 20.5],
+      "scale": 210,
+      "frame_y": 920,
+      "zoom_end": 1.15,
+      "places": [
+        {"name": "Red River Delta", "lon": 106.45, "lat": 20.35, "main": true},
+        {"name": "Hanoi", "lon": 105.85, "lat": 21.03, "main": false}
+      ],
+      "clips": [{"file": "VA-06a_map-north-vn.mp4", "seconds": 14.0, "mode": "reveal"}],
+      "still": "map-north-vn.jpg"
+    }
+  },
+  "thailand": {
+    "coast": {
+      "center": [100.8, 13.7],
+      "scale": 210,
+      "frame_y": 920,
+      "places": [{"name": "Central Thailand", "lon": 100.55, "lat": 14.35, "main": true}],
+      "still": "map-thailand.jpg"
+    }
+  },
+  "java": {
+    "coast": {
+      "center": [107.2, -6.9],
+      "scale": 210,
+      "frame_y": 920,
+      "places": [{"name": "Java", "lon": 106.85, "lat": -6.20, "main": true}],
+      "still": "map-java.jpg"
+    }
+  },
+  "japan": {
+    "coast": {
+      "center": [132.5, 33.5],
+      "scale": 170,
+      "frame_y": 920,
+      "places": [{"name": "Japan", "lon": 130.40, "lat": 33.60, "main": true}],
+      "still": "map-japan.jpg"
+    }
+  },
+  "hoian": {
+    "coast": {
+      "center": [108.35, 15.88],
+      "scale": 340,
+      "frame_y": 920,
+      "places": [
+        {"name": "Hoi An", "lon": 108.33, "lat": 15.88, "main": true},
+        {"name": "Hue", "lon": 107.58, "lat": 16.46, "main": false}
+      ],
+      "still": "map-hoian.jpg"
+    }
+  }
+}

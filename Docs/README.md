@@ -79,9 +79,10 @@ Trang theo dõi cho owner (tự sinh từ các sổ): [Docs/Status.md](Status.md
 | [Dấu hiệu tin cậy AMN-8](Niches/AMN-8_Museum-Object-Stories/Research/Trust-Signals.md) | 3 De-risk (AMN-8, EPIC-006J) | 0.1: owner duyệt cả 5 và C2PA A (D-033) |
 | [Văn phong của kênh AMN-8](Niches/AMN-8_Museum-Object-Stories/Research/Tone-Discover.md) | 3 De-risk (AMN-8, EPIC-006J) | 0.1: owner chọn OPT-A (D-034) |
 | [Kết quả video thử 02 AMN-8 (bình phong namban)](Niches/AMN-8_Museum-Object-Stories/Videos/namban-screen-2026/Results.md) | 3 De-risk (AMN-8, EPIC-006J) | Draft: bảng giờ làm, chưa có số đo |
-| [Brief video 03 AMN-8 (hũ gốm Việt Nam 1998.285)](Niches/AMN-8_Museum-Object-Stories/Videos/vietnam-covered-jar-2026/Pilot-Brief.md) | 3 De-risk / chuẩn bị Loạt thử (AMN-8) | 0.1: đủ PB 1.1 & 1.2, AX-1..AX-12 |
-| [S-3 AMN-8: dữ kiện và kịch bản video 03](Niches/AMN-8_Museum-Object-Stories/Videos/vietnam-covered-jar-2026/S3_facts-and-script.md) | 3 De-risk / chuẩn bị Loạt thử (AMN-8) | Bản 0.2: đã sửa sau review đối chứng nguồn; chờ owner duyệt & quyết định YouTube AI use |
-| [Kết quả video 03 AMN-8 (hũ gốm Việt Nam)](Niches/AMN-8_Museum-Object-Stories/Videos/vietnam-covered-jar-2026/Results.md) | 3 De-risk / chuẩn bị Loạt thử (AMN-8) | Draft: sẵn bảng giờ làm |
+| [Brief video 03 AMN-8 (hũ gốm Việt Nam 1998.285)](Niches/AMN-8_Museum-Object-Stories/Videos/vietnam-covered-jar-2026/Pilot-Brief.md) | 3 De-risk / chuẩn bị Loạt thử (AMN-8) | 0.2: đủ PB 1.1 & 1.2, AX-1..AX-12 |
+| [S-3 AMN-8: dữ kiện và kịch bản video 03](Niches/AMN-8_Museum-Object-Stories/Videos/vietnam-covered-jar-2026/S3_facts-and-script.md) | 3 De-risk / chuẩn bị Loạt thử (AMN-8) | Bản 0.2: owner duyệt + Phương án 1; đã có giọng `VA-03`, bản đồ `VA-06`, phụ đề `VA-09`, ảnh bìa `VA-25` |
+| [Bản copy-paste đăng video 03 AMN-8 (Publish Pack)](Niches/AMN-8_Museum-Object-Stories/Videos/vietnam-covered-jar-2026/Publish-Pack.md) | 3 De-risk / chuẩn bị Loạt thử (AMN-8) | Đủ 3 nền tảng (YouTube Shorts, TikTok, Facebook Reels); chờ owner đăng |
+| [Kết quả video 03 AMN-8 (hũ gốm Việt Nam)](Niches/AMN-8_Museum-Object-Stories/Videos/vietnam-covered-jar-2026/Results.md) | 3 De-risk / chuẩn bị Loạt thử (AMN-8) | Draft: sẵn bảng giờ làm & giữ chỗ KPI |
 | [AMN-5 Vietnamese Legends for Sleep](Niches/AMN-5_Vietnamese-Legends-for-Sleep/Niche.md) | 2 Discover | 0.1 Ứng viên 1 |
 | [AMN-6 Asia Through Old Travelogues](Niches/AMN-6_Asia-Through-Old-Travelogues/Niche.md) | 2 Discover | 0.1 Ứng viên 2, chờ |
 | [AMN-7 Vietnam War for Sleep](Niches/AMN-7_Vietnam-War-for-Sleep/Niche.md) | 2 Discover | 0.1 Mới sàng lọc |
@@ -133,6 +134,7 @@ Trang theo dõi cho owner (tự sinh từ các sổ): [Docs/Status.md](Status.md
 | 2026-11-06 | Nghiệm thu bản cuối v5 của video thử 01 AMN-8 (Editor-Brief §8) | The owner | *"1. ok"* (chat, 2026-11-06), trả lời "xem v5 và nghiệm thu theo 15 mục" |
 | 2026-11-07 | Bỏ lệnh chờ; đăng khoảng 3 video một tuần ([D-038](Decisions/D-038_post-without-waiting-three-per-week.md)) | The owner | *"ok"* (chat, 2026-11-07), trả lời phương án A |
 | 2026-11-07 | Kịch bản video thử 02 bản 0.10 ([D-037](Decisions/D-037_pilot02-script-approved.md)); 10 phút đọc và duyệt | The owner | *"OK. duyệt kịnh bản 10 phút."* (chat, 2026-11-07) |
+| 2026-11-10 | Kịch bản video 03 AMN-8 bản 0.2 (Hũ gốm Việt Nam `1998.285`) và giữ `Altered content = No` theo D-018/D-033 (Phương án 1) | The owner | *"Duyệt kịch bản bản 0.2. Duyệt.. Phương án 1"* (chat, 2026-11-10) |
 | 2026-11-07 | Định vị "A new way of seeing" và Lưỡi dao biên tập ("Insight before information volume") tại Gate 3, ghi CS-009, tỉa kịch bản video 02 ([D-036](Decisions/D-036_editorial-razor-and-positioning-c.md)) | The owner | *"OKi, gi lại case study … sau đó lên plan làm theo ní đề xuất"*; *"ok"* (chat, 2026-11-07) |
 | 2026-11-07 | Sáu điểm sửa quy trình, góc nhìn người xem (AX, Insight, ba tầng, tiêu chuẩn biên tập), kịch bản video 02 bản 0.6 ([D-035](Decisions/D-035_audience-lens-and-review-process.md)) | The owner | *"dueyetj hết, nhưng cái tui quan trọng là quy trình hơn…"*; *"Don't just show people what an object is. Show them something they didn't notice before."* (chat, 2026-11-07) |
 | 2026-11-07 | Văn phong kể chuyện trò chuyện ấm áp ([D-034](Decisions/D-034_channel-tone-warm-conversational.md)) | The owner | *"A"* (chat, 2026-11-07) |
