@@ -56,7 +56,7 @@ Mỗi cảnh gắn một ID `SC-n` kèm tầng nhận thức `(S)` Surface, `(C)
 | SC-6 Phạm vi phân bố gốm Việt (C) | 58.7–69.9 | Archaeologists have found Vietnamese wares in central Thailand, Java, and Japan. A late-fifteenth-century shipwreck off Hoi An carried an entire cargo bound for export. | `VA-06` bản đồ tổ hợp 4 vùng (`0–5.4s`, nhãn `"ARCHAEOLOGICAL FINDS · NOT THIS JAR'S ROUTE"`), đến `5.4s` hòa hình sang `VA-14` (đĩa gốm hoa lam tàu đắm Cù Lao Chàm, `CC0`) minh họa lô hàng tàu đắm ngoài khơi Hội An | F-8, F-9 |
 | SC-7 Bản lề: Sự nhầm lẫn lịch sử (I) | 69.9–79.4 | Because Vietnamese cobalt designs echoed Chinese styles, distant buyers may even have bought them as Chinese wares, says the Victoria and Albert Museum. | Chia đôi 50/50 so sánh trực tiếp `VA-12` (`CHINA (1917.13)`, sứ Minh) bên trái và `VA-01` (`VIETNAM (1998.285)`) bên phải; chữ: `"V&A: TRADED AS CHINESE WARES?"` | F-10 |
 | SC-8 Dòng thời gian Provenance (C) | 79.4–88.9 | By 1950, collector Gordon Mott had acquired this jar at a Bangkok flea market. In 1998, it entered Cleveland's collection as a bequest. | Thẻ Provenance `VA-08`: nền tư liệu phố Bangkok 1948 (`VA-15`, `PD`, chú thích rõ `"Background: Bangkok street, 1948 (Public Domain)"`) khi nhắc mốc 1950, hòa hình sang `VA-01` khi nhắc mốc 1998 | F-2 |
-| SC-9 Câu kết & thẻ hiện vật (I) | 88.9–103.8 | Blue-and-white is a style, not a birthplace. Look beyond the pattern—the bare neck, the brown-washed foot, and the brushwork can offer clues to a different story. | Zoom êm từ `VA-04` vào cổ mộc và chân đế tô nâu, sau đó hòa hình 0,5s sang **thẻ hiện vật 4 giây cuối** (`COVERED JAR · Vietnam, 1500s–1600s · Stoneware · The Cleveland Museum of Art, 1998.285 · Images: CC0 · Narration: AI voice`, chữ ≥40 px, trên `y = 1300`) | F-3, F-4, F-10 |
+| SC-9 Câu kết & thẻ hiện vật (I) | 88.9–103.8 | Blue-and-white is a style, not a birthplace. Look beyond the pattern—the bare neck, the brown-washed foot, and the brushwork can offer clues to a different story. | Zoom êm từ `VA-04` vào cổ mộc và chân đế tô nâu, sau đó hòa hình 0,5s sang **thẻ hiện vật 4 giây cuối** (`COVERED JAR · Vietnam, 1500s–1600s · Stoneware · 23 × 21.8 cm · The Cleveland Museum of Art, 1998.285`, kèm khối xác thực `Facts: Real museum & wreck records · Visuals: Real museum & archival photos · Zero AI images · Audio: AI narration from human-researched script`, đặt trên `y = 1300`) | F-3, F-4, F-10 |
 
 ---
 
@@ -107,7 +107,7 @@ By 1950, collector Gordon Mott had acquired this jar at a Bangkok flea market. I
 
 ## 6. Sound
 - **Không dùng nhạc nền (`D-039`):** Quyết định biên tập nhằm giữ trọn sự tập trung vào hiện vật và lời kể, đồng thời giảm phụ thuộc vào giấy phép âm nhạc khi phân phối đa nền tảng.
-- **Tiếng động tự tạo (`Channel/SFX/`, `CH-11`):** Dùng tiết chế (`20` lượt trộn trong `segments.py`): `'whoosh'` (`SFX-01` chuyển khung), `'chime'` (`SFX-02` tại `SC-2` chân đế nâu và `SC-3` phượng hoàng), `'sea'` (`SFX-03` tiếng sóng êm ở `SC-5`/`SC-6`), `'tick'` (`SFX-04` tại `SC-4`, `SC-6`, `SC-8`), `'card'` (`SFX-05` khép thẻ kết ở `SC-9`). Đo thực tế trên bản `.mp4` cuối (`ffmpeg ebur128`): `-14.6 LUFS`, True Peak `-4.3 dBFS`, `LRA 3.4 LU`.
+- **Tiếng động tự tạo (`Channel/SFX/`, `CH-11`):** Dùng tiết chế nhưng đủ nhịp (`32` lượt trộn trong `segments.py` qua 5 file `SFX-01`..`SFX-05`, nâng `+3..+5 dB` để nghe rõ trên loa điện thoại mà không lấn lời đọc): `'whoosh'` (`SFX-01` chuyển khung), `'chime'` (`SFX-02` điểm nhấn phát hiện), `'sea'` (`SFX-03` tiếng sóng êm ở `SC-5`/`SC-6`), `'tick'` (`SFX-04` điểm dấu mốc, kích thước, vùng khảo cổ), `'card'` (`SFX-05` khép thẻ kết ở `SC-9`). Đo thực tế trên bản `.mp4` cuối (`ffmpeg ebur128`): `-14.6 LUFS`, True Peak `-4.0 dBFS`, `LRA 3.4 LU`.
 
 ---
 
@@ -124,7 +124,7 @@ By 1950, collector Gordon Mott had acquired this jar at a Bangkok flea market. I
 | VA-08 | Thẻ Provenance `MADE IN VIETNAM (1500s–1600s) → BANGKOK BY 1950 → CLEVELAND, 1998` (vẽ trực tiếp trong `segments.py` tại `SC-8`) | Kênh tự làm | Của kênh | 2026-11-10 |
 | VA-09 | Phụ đề SRT 44 dòng / 20 câu (tạo từ `VA-03`): `clips/VA-09_subtitles.srt` (3.114 B) | Kênh tự làm (`D-028`) | Của kênh | 2026-11-10 |
 | VA-10 | Bộ tiếng động từ `Channel/SFX/` (`SFX-01`..`SFX-05`, `CH-11`) | Thư viện kênh (`D-039`) | Của kênh | 2026-11-10 |
-| VA-11 | Bản dựng cuối `1080×1920`, BT.709, 30 fps, `33.341.283` B (`31,80 MiB`), `-14.6 LUFS`, `c2pa = 0`: `final/amn8-03-vietnam-covered-jar-v1.mp4` | Kênh tự dựng | Như tài nguyên gốc | 2026-11-10 |
+| VA-11 | Bản dựng cuối `1080×1920`, BT.709, 30 fps, `33.281.552` B (`31,74 MiB`), `-14.6 LUFS`, `c2pa = 0`: `final/amn8-03-vietnam-covered-jar-v1.mp4` | Kênh tự dựng | Như tài nguyên gốc | 2026-11-10 |
 | VA-12 | Ảnh bình sứ hoa lam nhà Minh (`1917.13`, 1522–66, Cảnh Đức Trấn) bản print 2613×3400: `images/VA-12_ming-jar-1917.13-print.jpg` | Cleveland Open Access (`SRC-276`) | CC0 | 2026-11-10 |
 | VA-13 | Ảnh bình gốm Chu Đậu TK 15 (3273×4549, Bảo tàng Lịch sử Quốc gia Hà Nội): `images/VA-13_chudau-vase-15c.jpg` | Wikimedia Commons / Bảo tàng Lịch sử Quốc gia (`SRC-276`) | CC0 | 2026-11-10 |
 | VA-14 | Ảnh đĩa gốm hoa lam tàu đắm Cù Lao Chàm (5184×3456): `images/VA-14_hoian-shipwreck-dish.jpg` | Wikimedia Commons (`SRC-276`) | CC0 | 2026-11-10 |
