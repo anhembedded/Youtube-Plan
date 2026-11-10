@@ -32,7 +32,7 @@ Chỉ ghi số đo thật; ước tính ghi rõ là ước tính.
 Video 03 là hiện vật Việt Nam thứ hai (sau tượng Đồng Dương của Video 01), nhưng khác hẳn hai video trước ở:
 - **Loại vật & Chất liệu:** Hũ gốm men hoa lam (1500s–1600s) có ba góc ảnh CC0 riêng (`1998.285`, `1998.285.a`, `1998.285.b`), kết hợp đối chiếu trực quan bằng ảnh bảo tàng thật cùng thời kỳ: bình sứ hoa lam nhà Minh `1917.13` (`VA-12`), bình gốm Chu Đậu thế kỷ 15 (`VA-13`), đĩa gốm tàu đắm Cù Lao Chàm (`VA-14`) và ảnh tư liệu phố Bangkok năm 1948 (`VA-15`), không phải tượng đá đơn (Video 01) hay bình phong đại cảnh (Video 02).
 - **Kiểu câu mở (`PB-3`):** Mở đầu bằng nghịch lý nguồn gốc (*"acquired at a Bangkok flea market by 1950"* $\rightarrow$ trông như gốm Trung Quốc nhưng là gốm Việt Nam).
-- **Khung hình 0–2s (`AX-1`):** Áp dụng ngay bài học `SRC-269` từ Video 02 — dùng khung trung-cận tràn 100% khung dọc 9:16 ngay từ giây 0.0s.
+- **Khung hình 0–2s (`AX-1`):** Áp dụng ngay bài học `SRC-272` từ Video 02 — dùng khung trung-cận tràn 100% khung dọc 9:16 ngay từ giây 0.0s.
 
 ## 2b. Kiểm bản dựng
 Theo quy trình kiểm bản dựng độc lập của dự án (`D-041`: mọi vòng kiểm của trợ lý — kể cả phiên tách ngữ cảnh theo yêu cầu của owner — đều là tự kiểm/tiền kiểm, chưa thay thế vòng owner xem trên điện thoại):
