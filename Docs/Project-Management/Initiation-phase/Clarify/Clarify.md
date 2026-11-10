@@ -13,7 +13,7 @@
 
 | Trường | Giá trị |
 | :--- | :--- |
-| Version | 2.9 (2026-11-10): C1 thêm ngoại lệ bài giải thích kỹ thuật (D-041) · 2.8 (2026-11-04): C2 ghi khoản thuê dựng (D-021) · 2.7 (2026-11-04): C5 d ghi câu trả lời Q-009 (D-018) · 2.6 (2026-11-04): A10 chuyển về Discover của AMN-8 (giả định của một ngách nằm ở tài liệu của ngách, D-016); 2.5: C1 thêm ngoại lệ ảnh CC0 của bảo tàng (D-014); 2.4, 2.3: C5 a thêm điều kiện Shorts hằng tháng; 2.2: C5 e, f từ trang chính thức của TikTok và Meta; 2.1 owner duyệt; 2.0 kiểm chứng ngách bằng video ngắn trước, tiền từ YouTube, video dài sau ([D-012](../../../Decisions/D-012_validate-niche-with-short-video-first.md)); bỏ nội dung riêng của AMN-1 |
+| Version | 2.10 (2026-11-10): G8 bỏ TikTok (D-046) · 2.9 (2026-11-10): C1 thêm ngoại lệ bài giải thích kỹ thuật (D-041) · 2.8 (2026-11-04): C2 ghi khoản thuê dựng (D-021) · 2.7 (2026-11-04): C5 d ghi câu trả lời Q-009 (D-018) · 2.6 (2026-11-04): A10 chuyển về Discover của AMN-8 (giả định của một ngách nằm ở tài liệu của ngách, D-016); 2.5: C1 thêm ngoại lệ ảnh CC0 của bảo tàng (D-014); 2.4, 2.3: C5 a thêm điều kiện Shorts hằng tháng; 2.2: C5 e, f từ trang chính thức của TikTok và Meta; 2.1 owner duyệt; 2.0 kiểm chứng ngách bằng video ngắn trước, tiền từ YouTube, video dài sau ([D-012](../../../Decisions/D-012_validate-niche-with-short-video-first.md)); bỏ nội dung riêng của AMN-1 |
 | Origin | Owner, ngày 2026-10-29: *"I want to make money by creating a youtube channel, the content i want to post is AI story copy from some social media on China."* Tinh chỉnh cùng ngày: kịch bản riêng, AI voice, không copy (lựa chọn "(c)"). Ngày 2026-11-04: *"Tui cần 1 prove cho thành công ở mảng content này"*, YouTube làm sau khi có nguồn tiền (SRC-116). |
 
 **Revision history (Lịch sử sửa đổi)**
@@ -113,7 +113,7 @@ Doanh thu sau khi bật kiếm tiền được theo dõi trong giai đoạn ongo
 | G5 | Nguồn câu chuyện (source) | Tùy ngách; ghi trong `Niche.md` của từng ngách | `TODO → Discover phase` (theo ngách được chọn) |
 | G6 | Nguồn thu nhập | Giai đoạn 2: doanh thu quảng cáo YouTube (SRC-114). Sau đó: tài trợ, affiliate, nền tảng khác khi trang chính thức xác nhận cho Việt Nam | ✅ Thứ tự chốt bởi D-012; nguồn thu sau giai đoạn 2 `TODO → Plan phase` |
 | G7 | Cơ chế tăng trưởng: tín hiệu đề xuất của từng nền tảng và rào cản chính | Giữ chân 30 giây đầu của video dài (SRC-56, [Growth-Signals](../Discover/Research/Growth-Signals.md)); tỷ lệ ở lại và xem hết của video ngắn (KPI-1, KPI-2) | `TODO → Discover phase, then De-risk phase`: đo trên video thật |
-| G8 | Nền tảng dùng để kiểm chứng | TikTok, YouTube Shorts, Facebook Reels ([Nền tảng và kiếm tiền](../Discover/Research/Platforms-and-Monetization-2026-11.md)) | `TODO → Discover phase`: đọc chính sách AI và nguyên bản của TikTok, Meta; `TODO → De-risk phase`: đo giờ đăng thêm và tác động của đăng chéo (A8) |
+| G8 | Nền tảng dùng để kiểm chứng | YouTube Shorts, Facebook Reels; TikTok bỏ ngày 2026-11-10 ([D-046](../../../Decisions/D-046_drop-tiktok-from-validation.md)); ban đầu TikTok, YouTube Shorts, Facebook Reels ([Nền tảng và kiếm tiền](../Discover/Research/Platforms-and-Monetization-2026-11.md)) | `TODO → Discover phase`: đọc chính sách AI và nguyên bản của TikTok, Meta; `TODO → De-risk phase`: đo giờ đăng thêm và tác động của đăng chéo (A8) |
 | G9 | Ngưỡng của KPI-1 đến KPI-7 và độ lớn một loạt thử | Ví dụ ở [Chiến lược kiểm chứng §4](../Discover/Frameworks/Validation-Strategy.md); không nguồn nào công bố ngưỡng chuẩn | `TODO → Plan phase`: owner chốt |
 
 ## 5. Constraints and assumptions

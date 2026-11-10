@@ -121,6 +121,7 @@ Trang theo dõi cho owner (tự sinh từ các sổ): [Docs/Status.md](Status.md
 | 2026-11-04 | Chấp thuận [PRO-002](../Tasks/proposal/PRO-002.md): hệ vận hành 5 tầng, Discover mỏng, kiểm độc lập (D-015); điểm 4 (bộ kiểm tra) chưa trả lời | The owner | *"duyệt PRO-002, discover mỏng, cho kiểm độc lập"* (chat, 2026-11-04) |
 | 2026-11-04 | Các khuyến nghị của hàng chờ §1a ([D-016](Decisions/D-016_owner-queue-follow-recommendations.md)) | The owner | *"lafm theo de xuat cua ban"* (chat, 2026-11-04) |
 | 2026-11-10 | Gate 2 của AMN-11 (tư duy kỹ sư phần mềm thời AI): PASS vào De-risk có điều kiện; tiếng Việt cho loạt thử; kênh riêng; C1 thêm ngoại lệ; tạm dừng kiểm độc lập bằng trợ lý ([D-041](Decisions/D-041_amn11-gate2-pass-to-derisk.md)) | The owner | *"update plan theo review này, và ko cần sonet review nữa, cho đến khi toi chỉ định"* (chat, 2026-11-10, SRC-264) |
+| 2026-11-10 | Bỏ TikTok khỏi các nền tảng kiểm chứng ([D-046](Decisions/D-046_drop-tiktok-from-validation.md)) | The owner | *"tiktok vướng ở Việt nam rùi, bỏ tiktok đi"* (chat, 2026-11-10, SRC-278) |
 | 2026-11-10 | AMN-11: owner tự thu âm lời đọc, thay giọng AI ([D-045](Decisions/D-045_amn11-owner-records-own-voice.md)) | The owner | *"tôi tự thu âm, ghi quyết định đi"* (chat, 2026-11-10, SRC-271) |
 | 2026-11-10 | AMN-11: từ tiếng Anh trong lời đọc viết bằng phiên âm ([D-044](Decisions/D-044_amn11-english-terms-phonetic.md)) | The owner | *"tiếng anh phải dùng phiên âm thui ní"* (chat, 2026-11-10, SRC-269) |
 | 2026-11-10 | AMN-11: dùng Manim cho loạt thử; tạo kênh riêng trước video thử đầu ([D-043](Decisions/D-043_amn11-manim-and-channel-before-first-video.md)) | The owner | *"OK chọn Manim, tạo kênh trước video đầu."* (chat, 2026-11-10, SRC-268) |
@@ -197,6 +198,7 @@ Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nh�
 | D-043 | AMN-11: dùng Manim cho loạt thử; tạo kênh riêng trước video thử đầu — [chi tiết](Decisions/D-043_amn11-manim-and-channel-before-first-video.md) | EPIC-008A, EPIC-008B, A15, D-041 | Accepted | 2026-11-10 |
 | D-044 | AMN-11: từ tiếng Anh trong lời đọc viết bằng phiên âm tiếng Việt — [chi tiết](Decisions/D-044_amn11-english-terms-phonetic.md) | A14, R-23, AX-7, EPIC-008C | Superseded by D-045 | 2026-11-10 |
 | D-045 | AMN-11: owner tự thu âm lời đọc, thay giọng AI — [chi tiết](Decisions/D-045_amn11-owner-records-own-voice.md) | A14, R-23, C3, A15, EPIC-008C | Accepted | 2026-11-10 |
+| D-046 | Bỏ TikTok khỏi các nền tảng kiểm chứng; còn YouTube Shorts và Facebook Reels — [chi tiết](Decisions/D-046_drop-tiktok-from-validation.md) | G8, DL1, A8, KPI-6, C8, D-012 | Accepted | 2026-11-10 |
 | D-020 | Dùng ảnh di tích Đồng Dương trong sách Parmentier 1918 (miền công cộng) cho video thử của AMN-8 — [chi tiết](Decisions/D-020_use-public-domain-parmentier-1918-photos.md) | Gate 3, C1, C7 | Accepted (dòng ghi nguồn đổi theo D-027) | 2026-11-04 |
 
 ## 5. Open-question register
@@ -532,6 +534,7 @@ Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. R
 | SRC-275 | Hai ảnh chụp YouTube Studio của kênh Objects of Asia, 28 ngày tới 2026-11-09: tab Content (nguồn xem Shorts: Shorts feed 89,1%, tìm kiếm 3,4%; ở lại xem 62,7%, lướt qua 37,3%) và tab Audience (210 người xem trong tháng, 99,5% người mới, +2 sub); lưu ở `Docs/Evidence/SRC-275a.png` và `SRC-275b.png`; chưa có mục quốc gia | Số đo của owner | 2026-11-10 |
 | SRC-276 | Ba ảnh chụp YouTube Studio, Advanced mode, kênh Objects of Asia, 28 ngày tới 2026-11-09: theo nội dung (video 02: 254 lượt, 2,7 giờ, 0 sub, 2:01; video 01: 156 lượt, 1,6 giờ, 1 sub, 1:52; tổng 412 lượt, 4,3 giờ, 2 sub, 125 lượt hiển thị hình bìa, CTR 7,2%), theo nguồn (Shorts feed 367 lượt; Bên ngoài 0; Trực tiếp 0), theo quốc gia (Hoa Kỳ 98 lượt, Ấn Độ 34; bảng cắt ở hai dòng, 280 lượt chưa thấy); lưu ở `Docs/Evidence/SRC-276a.png`, `b`, `c` | Số đo của owner | 2026-11-10 |
 | SRC-277 | Bốn ảnh chụp YouTube Studio theo quốc gia, 28 ngày tới 2026-11-09: cả kênh (có cột Engaged views: tổng 255; Hoa Kỳ 64, Ấn Độ 21), video 01 (tổng 156; Ấn Độ 18, Hoa Kỳ 17), video 02 (tổng 254; Hoa Kỳ 67, hai ảnh); lưu ở `Docs/Evidence/SRC-277a.png` đến `d` | Số đo của owner | 2026-11-10 |
+| SRC-278 | Owner trong chat: *"tiktok vướng ở Việt nam rùi, bỏ tiktok đi, reel thì chưua đủ đữ liệu, tui đang bảo gemini làm thêm video rùi"* | The owner | 2026-11-10 |
 | SRC-74 | Podcastor, "How to Start a True Crime YouTube Channel" — https://podcastor.ai/blog/how-to-start-a-true-crime-youtube-channel | Hướng dẫn của công ty bán công cụ (Assumption) | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-74.txt); nguồn an toàn hơn và cảnh báo AP, Reuters |
 
 ## 8. Case studies (Hồ sơ tình huống thực chiến)

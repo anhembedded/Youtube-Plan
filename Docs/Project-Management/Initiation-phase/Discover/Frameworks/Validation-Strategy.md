@@ -39,16 +39,16 @@ Muốn nhanh thì làm gọn việc bên trong một gate, không bỏ qua gate.
 | :--- | :--- |
 | Đơn vị | Một loạt thử là một ngách, một định dạng, e.g. 20 video trong 6 đến 8 tuần |
 | Video | Dọc, 1 đến 3 phút (TikTok chỉ tính video trên 1 phút cho chương trình trả tiền, SRC-113), kịch bản nguyên bản (C1) |
-| Đăng ở | Cùng một file lên TikTok, YouTube Shorts, Facebook Reels. File xuất thẳng từ phần mềm dựng, không tải lại từ nền tảng khác: không có watermark hay logo nền tảng (SRC-121, SRC-122). Hình AI trông như thật phải khai báo (SRC-6, SRC-120, SRC-123) |
+| Đăng ở | Cùng một file lên YouTube Shorts và Facebook Reels (TikTok bỏ ngày 2026-11-10, [D-046](../../../../Decisions/D-046_drop-tiktok-from-validation.md)). File xuất thẳng từ phần mềm dựng, không tải lại từ nền tảng khác: không có watermark hay logo nền tảng (SRC-121, SRC-122). Hình AI trông như thật phải khai báo (SRC-6, SRC-120, SRC-123) |
 | Ghi lại | Mỗi video một dòng số liệu theo §4, ở `Videos/<topic>-<year>/Results.md` của ngách (dòng đầu `**Status:** Draft` hoặc `**Status:** Published`; trang trạng thái đếm video đã đăng theo dòng này), kèm các biến có thể gây nhiễu: ngày và giờ đăng, tuổi tài khoản, thứ tự trong loạt, có lời kêu gọi follow không |
 | So hai ứng viên | Chạy cùng khoảng thời gian, cùng nhịp đăng, cùng cách viết câu mở; dùng tài khoản riêng hay chung: `TODO → De-risk phase` |
 | Chỉ đổi một thứ | Trong một loạt chỉ đổi một biến (câu mở, chủ đề trong ngách, độ dài) để biết cái gì gây ra kết quả |
 
 | Nền tảng | Vai trò trong kiểm chứng |
 | :--- | :--- |
-| TikTok | Phản hồi nhanh nhất cho kênh mới; không phải nguồn tiền theo lượt xem cho owner ở Việt Nam (SRC-113) |
+| TikTok | Đã bỏ (D-046): owner báo vướng ở Việt Nam; trước đó cũng không phải nguồn tiền cho owner (SRC-113) |
 | YouTube Shorts | Vừa đo, vừa tính vào ngưỡng kiếm tiền của YouTube (SRC-3, SRC-114) |
-| Facebook Reels | Nền tảng thứ ba để so tín hiệu; kiếm tiền ở Việt Nam chưa xác nhận (SRC-117, Assumption) |
+| Facebook Reels | Nền tảng thứ hai để so tín hiệu; kiếm tiền ở Việt Nam chưa xác nhận (SRC-117, Assumption) |
 
 Giờ làm thêm khi đăng ba nơi và phân phối thật của video đăng chéo: chưa đo, `TODO → De-risk phase` (A8). Chính sách cả ba nền tảng không phạt việc đăng nội dung tự làm ở nhiều nơi; Meta cho đăng cùng nội dung lên các Page của mình (SRC-122).
 
@@ -64,7 +64,7 @@ Ngưỡng chính thức đặt từ số đo nền của video thử và loạt 
 | KPI-3 | Follower hoặc sub mới trên 1.000 lượt xem | Người xem có muốn xem tiếp ngách này không | e.g. ≥ 5 |
 | KPI-4 | Chia sẻ và lưu trên 1.000 lượt xem | Nội dung có đáng giữ hoặc gửi người khác không | e.g. ≥ 10 |
 | KPI-5 | Độ đều: tỷ lệ video của loạt đạt KPI-1 và KPI-2 | Kết quả do ngách hay do một video may | e.g. ≥ 60% |
-| KPI-6 | Khớp giữa nền tảng: KPI-1 và KPI-2 đạt trên nhiều nền tảng | Tín hiệu là của ngách, không của một thuật toán | e.g. 2 trên 3 |
+| KPI-6 | Khớp giữa nền tảng: KPI-1 và KPI-2 đạt trên nhiều nền tảng | Tín hiệu là của ngách, không của một thuật toán | e.g. cả hai nền tảng (D-046); chưa đọc được khi một nền tảng thiếu dữ liệu |
 | KPI-7 | Giờ làm mỗi video của owner; khâu thuê ngoài ghi thêm chi phí, thời gian chờ và số lần sửa | Làm đều được trong 14 giờ một tuần (C3) và trong ngân sách (C2) không | e.g. ≤ 3 giờ |
 | KPI-8 | Đà tới ngưỡng YouTube: lượt xem Shorts 90 ngày và sub so với ngưỡng (SRC-3) | Bao lâu tới đồng tiền đầu tiên | Chỉ dự báo |
 
