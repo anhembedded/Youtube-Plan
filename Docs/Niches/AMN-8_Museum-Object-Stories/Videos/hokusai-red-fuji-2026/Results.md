@@ -15,7 +15,7 @@ Chỉ ghi số đo thật; ước tính ghi rõ là ước tính.
 | Khâu | Ngày | Phút | Ghi chú |
 | :--- | :--- | :--- | :--- |
 | Chọn hiện vật | 2026-11-10 | Không đo | Owner giao trợ lý tìm; trợ lý chọn #13 trong S-1 |
-| Đọc và duyệt kịch bản | | | |
+| Đọc và duyệt kịch bản | 2026-11-10 | Chờ owner báo | Owner duyệt bản 0.3: *"duyệt kịch bản bản 0.3, làm tiếp đi"* |
 | Tạo giọng (ElevenLabs) | | | |
 | Xem bản dựng, góp ý | | | |
 | Đăng | | | |
