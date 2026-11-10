@@ -4,20 +4,20 @@
 | :--- | :--- |
 | Video | `AMN-8`, bản tiếng Việt của video 03 — [S3_script_vi.md](S3_script_vi.md) (`D-048`, `EPIC-006K`) |
 | Nền tảng | **TikTok** (bản tiếng Anh đăng riêng YouTube Shorts & Facebook Reels ở [Publish-Pack.md](../Publish-Pack.md)) |
-| Trạng thái đăng | Chưa đăng — chờ file giọng tiếng Việt đầy đủ → dựng `vi/final/` → owner xem trên điện thoại → đăng TikTok |
-| File dự kiến | `vi/final/amn8-03-vietnam-covered-jar-vi-v1.mp4` + phụ đề `vi/VA-09_subtitles_vi.srt` |
+| Trạng thái đăng | Chưa đăng — đã dựng xong bản [`v1`](final/amn8-03-vietnam-covered-jar-vi-v1.mp4) (`d26cfc6075c7`, `-14,8 LUFS`, `c2pa=0`); chờ owner xem trên điện thoại → đăng TikTok |
+| File tải lên | [`final/amn8-03-vietnam-covered-jar-vi-v1.mp4`](final/amn8-03-vietnam-covered-jar-vi-v1.mp4) (`39,4 MiB`, `134,77 s`) + phụ đề [`VA-09_subtitles_vi.srt`](VA-09_subtitles_vi.srt) (`53` cues) |
 
 ---
 
 ## 1. TikTok (`TikTok Studio / App > Upload`)
 
-### 1.1. Caption / Description (Dòng 1 dài 63 ký tự ≤ 90 ký tự hiển thị trọn trước `...more` [`AX-1`, `D-029`]; Dòng 2 ghi nguồn [`AX-8`])
-- *Lưu ý `D-048 §4`: giữ dòng `"Lời đọc: Giọng đọc AI."` chỉ khi bản giọng dùng là giọng tổng hợp; nếu owner tự thu âm, xóa cụm đó trước khi dán.*
+### 1.1. Caption / Description (Dòng 1 dài 62 ký tự ≤ 90 ký tự hiển thị trọn trước `...more` [`AX-1`, `D-029`]; Dòng 2 ghi nguồn [`AX-8`])
+- *Xác nhận giọng đọc (`D-048 §4`): file giọng mang chữ ký `c2pa` của ElevenLabs nên bản `v1` giữ dòng khai báo giọng AI ở mô tả và thẻ cuối.*
 
 ```text
 Mua ở chợ trời Bangkok chậm nhất năm 1950—nhưng là gốm Việt Nam.
 
-Ảnh chụp thật (CC0): Covered Jar, Vietnam (1500s–1600s), The Cleveland Museum of Art, 1998.285 (https://clevelandart.org/art/1998.285); tư liệu đối chứng CC0 & Public Domain. Kịch bản & bản đồ do kênh thực hiện từ nguồn bảo tàng (Cleveland, V&A London, MIA, Natural Earth). #gomviet #lichsu #baotang #artstory
+Ảnh chụp thật (CC0): Covered Jar, Vietnam (1500s–1600s), The Cleveland Museum of Art, 1998.285 (https://clevelandart.org/art/1998.285); tư liệu đối chứng CC0 & Public Domain. Kịch bản & bản đồ do kênh thực hiện từ nguồn bảo tàng (Cleveland, V&A London, MIA, Natural Earth). Lời đọc: Giọng đọc AI (tổng hợp). #gomviet #lichsu #baotang #artstory
 ```
 
 ### 1.2. Các ô chọn trên TikTok (`CH-5`, `D-031`)

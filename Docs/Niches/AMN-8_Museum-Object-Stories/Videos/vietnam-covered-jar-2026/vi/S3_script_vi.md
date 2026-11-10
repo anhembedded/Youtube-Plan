@@ -2,8 +2,8 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.1 (2026-11-11): viết lại từ bản tiếng Anh `0.2` của [kịch bản gốc](../S3_facts-and-script.md), dùng chung dữ kiện `F-1..F-10` và tài nguyên `VA-01..VA-15` theo [D-048](../../../../../Decisions/D-048_amn8-vietnamese-track-tiktok.md) |
-| Status | **Đã có lời đọc do owner gửi** — chờ file giọng đầy đủ thay thế bản `clips/VA-03_voice_VN.mp3` đang chỉ dài `1,20 s` (`29.997 B`) và xác nhận giọng tự thu hay giọng tổng hợp (`D-048 §4`) |
+| Version | 0.2 (2026-11-11): khớp 100% file [`../clips/VA-03_voice_VN.mp3`](../clips/VA-03_voice_VN.mp3) (`130,43 s`) và đã xuất [`final/amn8-03-vietnam-covered-jar-vi-v1.mp4`](final/amn8-03-vietnam-covered-jar-vi-v1.mp4) (`d26cfc6075c7`) · 0.1 (2026-11-11) |
+| Status | **Đã dựng xong bản `v1`** — chờ owner kiểm tra trên điện thoại rồi đăng TikTok ([Publish-Pack_vi.md](Publish-Pack_vi.md)) |
 | Brief & Nguồn | Dùng chung [Pilot-Brief.md](../Pilot-Brief.md) và bảng `F-1`..`F-10` tại [kịch bản gốc §1](../S3_facts-and-script.md#1-facts) |
 | Kênh đăng | **TikTok** (tách riêng số đo khỏi bản tiếng Anh, [D-048](../../../../../Decisions/D-048_amn8-vietnamese-track-tiktok.md)) |
 | Kết quả đo | [vi/Results.md](Results.md) · Bộ chữ đăng: [vi/Publish-Pack_vi.md](Publish-Pack_vi.md) |

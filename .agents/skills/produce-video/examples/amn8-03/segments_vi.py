@@ -145,7 +145,7 @@ def sc6_vi(vo, d):
     for ts in (t_th, t_jv, t_jp): R.sound('tick', max(0.05, ts - 0.1), db=5.0)
     R.sound('whoosh', max(0.2, t_cut - 0.2), db=4.0)
     R.sound('ceramic', t_cut + 0.15, db=2.0)
-    c = S.clip('VA-06_map-distribution.mp4')
+    c = R.Clip(os.path.join(VID_VI, 'VA-06_map-distribution_vi.mp4'))
     def atlas_fn(t): return R.rgba(c.next())
     def wreck_fn(t): return S._scrim_top(R.rgba(R.move(S.WRECK, [(t_cut - 0.25, S.WR_0), (d, S.WR_1)], t)), 175)
     def f(t):

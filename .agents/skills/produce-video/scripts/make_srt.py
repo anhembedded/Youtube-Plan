@@ -10,18 +10,32 @@ Usage: python3 make_srt.py <video folder> <voice file> <out.srt> [--noise=-35dB]
 Prints one line per sentence with its measured and expected length; a sentence off by
 more than 40 % is flagged: listen to it before using the file.
 """
-import os, re, subprocess, sys
+import os, re, shutil, subprocess, sys
 sys.path.insert(0, os.path.dirname(__file__))
 import render_lib as R
+
+def _duration(voice):
+    if shutil.which('ffprobe'):
+        out = subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', voice], capture_output=True, text=True).stdout.strip()
+        if out:
+            try: return float(out)
+            except ValueError: pass
+    # Wait for exact decoded duration when ffprobe is absent (e.g. Windows without full ffmpeg suite)
+    err = subprocess.run(['ffmpeg', '-hide_banner', '-i', voice, '-f', 'null', '-'], capture_output=True, text=True).stderr
+    ts = re.findall(r'time=(\d+):(\d+):([\d.]+)', err)
+    if ts:
+        h, m, s = ts[-1]
+        return int(h) * 3600 + int(m) * 60 + float(s)
+    m = re.search(r'Duration:\s*(\d+):(\d+):([\d.]+)', err)
+    if m: return int(m.group(1)) * 3600 + int(m.group(2)) * 60 + float(m.group(3))
+    sys.exit(voice + ': cannot read the duration')
 
 def pauses(voice, noise, mind):
     err = subprocess.run(['ffmpeg', '-hide_banner', '-i', voice, '-af', f'silencedetect=noise={noise}:d={mind}', '-f', 'null', '-'],
                          capture_output=True, text=True).stderr
     starts = [max(0.0, float(x)) for x in re.findall(r'silence_start: (-?[\d.]+)', err)]
     ends = [float(x) for x in re.findall(r'silence_end: (-?[\d.]+)', err)]
-    out = subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', voice], capture_output=True, text=True).stdout.strip()
-    try: total = float(out)
-    except ValueError: sys.exit(voice + ': cannot read the duration')
+    total = _duration(voice)
     gaps = list(zip(starts, ends + [total] * (len(starts) - len(ends))))
     return gaps, total
 
