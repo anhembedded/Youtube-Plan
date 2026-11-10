@@ -1,0 +1,155 @@
+Source: Kết quả tìm kiếm công khai của YouTube (hl=vi, gl=VN) cho 10 truy vấn tiếng Việt về khái niệm phần mềm, tư duy hệ thống, Manim
+URL: https://www.youtube.com/results?hl=vi&gl=VN
+Checked: 2026-11-10 (curl, TLS on), HTTP 200
+SHA-256 of the downloaded file (16): b24a1bad09284848
+Note: Số đo của trợ lý ngày 2026-11-10; trang kết quả đầu; tiêu đề tiếng nước ngoài có thể đã được YouTube dịch tự động sang tiếng Việt.
+
+query	rank	title	length	channel	views	published	id
+race condition là gì	1	Race Condition là gì? Vì sao hệ thống vẫn chạy nhưng dữ liệu lại sai?	9:02	OneBitSolutions | Code Dễ Hiểu	337 lượt xem	5 tháng trước	JvOWcNo1s6w
+race condition là gì	2	Dev Senior họ giải thích và xử lý tình huống đồng thời cao như thế nào? Race Condition | Mysql ACID	18:51	Tips Javascript	10.255 lượt xem	7 tháng trước	GLqyIqWtRiA
+race condition là gì	3	Mình Từng Nghĩ Biết Race Condition Là Backend Xịn, Cho Tới Khi Đi Làm Thật	22:25	VDEV	5.209 lượt xem	4 tháng trước	Pyl9UDLisho
+race condition là gì	4	Vì sao hệ thống lớn không bị sai tồn kho? Bí mật nằm ở ‘chiếc khóa vô hình’ này  | System Design P17	6:02	TechCraft Official	744 lượt xem	11 tháng trước	lt5DoNFhjrM
+race condition là gì	5	Race Conditions and How to Prevent Them - A Look at Dekker's Algorithm	6:54	Spanning Tree	253.320 lượt xem	6 năm trước	MqnpIwN7dz0
+race condition là gì	6	DATABASE: Race condition - Code chạy đúng 99 lần, lần thứ 100 thì lại sai	1:30	Học lập trình	8 lượt xem	2 tuần trước	VBOWr1T-odM
+race condition là gì	7	Golang Cơ Bản #83: Tìm hiểu lỗi Race Condition và sử dụng sync.Mutex để khắc phục trong Golang	6:56	Code With Tuan	1.042 lượt xem	1 năm trước	l3B-T7bUAjk
+race condition là gì	8	Race Condition & Java Memory Model — Vì Sao Code Đúng Trên Máy Bạn Lại Sập Ở Production?	4:51	Open Learn Hub	72 lượt xem	3 tháng trước	7VllnZx8EAs
+race condition là gì	9	Giải thích Race Condition & Optimistic Lock trong Spring Boot qua ví dụ Claim Voucher thực tế	16:46	Holy_Dev	1.810 lượt xem	1 năm trước	366EfdXUJTg
+race condition là gì	10	Xử lý Race Condition trong Redis: Bài toán Tồn Kho Âm | Part 6	4:22	Tai Tien Tech	117 lượt xem	10 tháng trước	gn8JAUI3BMA
+race condition là gì	11	24. Distributed Lock với Redisson: Chống Overselling & Race Condition 🚨	37:22	Tập Làm Mentor	1.555 lượt xem	3 tháng trước	Vsp9CQfBmxw
+race condition là gì	12	Concurrency Fundamentals: Race Condition, Atomic & Thread-safe Explained	16:23	Holy_Dev	711 lượt xem	7 tháng trước	mqdkBKIYj8g
+race condition là gì	13	[Lập Trình ARM Assembly] Bài 19: Race Condition	11:41	Lập Trình Nhúng A-Z	581 lượt xem	5 năm trước	8QJHem-LU0A
+race condition là gì	14	[Nâng cao] Bài 6: Race condition	5:09	JHT Pwner	699 lượt xem	1 năm trước	iwQUv6ShtEM
+race condition là gì	15	TODO DEV SENIOR PRECISA SABER SOBRE (race conditions)	21:14	Augusto Galego	18.667 lượt xem	9 tháng trước	FJ5jSO9PJtc
+race condition là gì	16	What is Race condition	8:59	Chai aur Code	17.624 lượt xem	3 năm trước	NjEYntQK0Jo
+state machine là gì	1	Giải thích về Máy trạng thái: Hướng dẫn dành cho người mới bắt đầu	2:08	Mark Inman	20.254 lượt xem	2 năm trước	sosnUnI-vco
+state machine là gì	2	Understanding State Machines, Part 1: What Are They?	3:18	MATLAB	139.376 lượt xem	12 năm trước	-Yicg2TTMPs
+state machine là gì	3	State Machines Explained: Overview of Segments, Inputs, Transitions & More	4:49	LottieFiles	5.409 lượt xem	1 năm trước	iexkKjQ7Zy0
+state machine là gì	4	Giới thiệu về máy trạng thái hữu hạn và mô hình trạng thái để phát triển trò chơi	10:55	The Shaggy Dev	134.847 lượt xem	5 năm trước	-ZP2Xm-mY4E
+state machine là gì	5	Máy trạng thái và biểu đồ trạng thái là gì?	1:05	Stately	4.754 lượt xem	4 năm trước	Aixi0e53qAE
+state machine là gì	6	How to Program in Unity: State Machines Explained	18:56	iHeartGameDev	293.506 lượt xem	5 năm trước	Vt8aZDPzRjI
+state machine là gì	7	Rive 101 - State Machine Overview	2:39	Rive	20.452 lượt xem	1 năm trước	0Hb7SlEW6MI
+state machine là gì	8	Lecture 4: State Machines	1:21:16	MIT OpenCourseWare	42.631 lượt xem	1 năm trước	gVdrFsnOo_s
+state machine là gì	9	Làm game | State pattern trong lập trình game Unity | game dev toi	1:18:36	BugMaker	3.999 lượt xem	2 năm trước	9jVDJ3MVqXU
+state machine là gì	10	State machine diagram	15:50	Chu Thị Minh Huệ (FE FPTU HN)	2.611 lượt xem	2 năm trước	FF58RyDsgWw
+state machine là gì	11	What Is a State Machine (And When to Use It in C)	13:35	HenrikM Dev	486 lượt xem	1 tháng trước	TfrlyVUHmUE
+state machine là gì	12	What are state machines? (feat. Ash Framework)	12:28	Code and Stuff	8.749 lượt xem	1 năm trước	_x6TE7hbE1k
+state machine là gì	13	07 State machine diagram [Software Architecture Design]	7:27	HuLa Embedded	888 lượt xem	2 năm trước	2pRRakxV970
+state machine là gì	14	Devlog#3 Áp dụng design pattern state machine cho nhân vật chính	8:46	TDevGame	144 lượt xem	2 năm trước	z4XCvn-HWEc
+state machine là gì	15	Mastering PLC State Machines and Sequential Logic Programming 🚀	7:45	Engineering	600 lượt xem	3 tháng trước	VGqmI8Lbmz0
+technical debt là gì	1	Bài 2: Cái giá của Code bẩn - Technical Debt và chi phí bảo trì	6:13	Code toàn bug	1 lượt xem	2 tuần trước	NzuFpq6YVYk
+technical debt là gì	2	Product-Minded Engineer P17: Technical debt không xấu — xấu là không biết dùng nó	7:14	TechCraft Official	170 lượt xem	8 tháng trước	SkRaRSBxXxc
+technical debt là gì	3	What Is Technical Debt? Why Bad Code Costs More Over Time	7:45	Escoding	41 lượt xem	1 tháng trước	zhAD-Y-wbUo
+technical debt là gì	4	What is Technical Debt	8:54	orangeandbronze	335 lượt xem	2 năm trước	AEH-2Qicpgw
+technical debt là gì	5	Technical Debt là gì? | Panel Talk - Teaser #1	1:16	GetLinks Inc.	52 lượt xem	9 năm trước	ZQUCemmjUGI
+technical debt là gì	6	What is Technical Debt? (And How It's Quietly Killing Your Codebase)	5:56	SysSketch	118 lượt xem	2 tháng trước	YOiMRFJVK74
+technical debt là gì	7	What is Technical Debt? (as a software developer)	7:20	Be A Better Dev	21.055 lượt xem	6 năm trước	2nDxKYIajoU
+technical debt là gì	8	Define Technical Debt and Contributing Factors for Software Errors	12:33	Beachcasts Programming Videos	554 lượt xem	5 năm trước	ZJ5a4mxBbWw
+technical debt là gì	9	State of Technical Debt 2026	1:43:31	CODE Magazine	888 lượt xem	Phát trực tiếp 3 tháng trước	DtP3t7NX9OA
+technical debt là gì	10	Nợ kỹ thuật là gì và tại sao nợ kỹ thuật lại quan trọng?	2:10	Eye on Tech	14.102 lượt xem	6 năm trước	cdzUXv8SpjY
+technical debt là gì	11	Technical Debt: Simplified with Examples!	2:05	PM Expert	78 lượt xem	1 năm trước	86ev_-xDgY4
+technical debt là gì	12	What is Tech Debt?	2:46	Tech Index	1.351 lượt xem	1 năm trước	hxLXeKgIsjI
+technical debt là gì	13	What is Tech Debt? Is it Good or Bad || Software Engineering 101	6:03	Program Strategy HQ | AI Native Engineering	303 lượt xem	9 tháng trước	0R99qj1nc40
+technical debt là gì	14	Everything You NEED to Know About TECH DEBT	25:33	ForrestKnight	65.679 lượt xem	1 năm trước	ukgmp6uxQJc
+technical debt là gì	15	Technical Debt | Meaning of Technical Debt | Definition of Technical Debt | Technical Vocabulary	3:24	Technical Vocabulary	764 lượt xem	5 năm trước	cyy_FLsjTZw
+technical debt là gì	16	Nợ kỹ thuật là gì?	1:20	Black Box Code	5.921 lượt xem	11 năm trước	PHpPRcOIuEQ
+coupling và cohesion	1	Cohesion và Coupling là gì? Hiểu đúng để thiết kế hệ thống hiệu quả	6:22	Nolan Coder	115 lượt xem	1 năm trước	7Lp32GwPqXM
+coupling và cohesion	2	Cohesion and Coupling: Write BETTER PYTHON CODE Part 1	26:14	ArjanCodes	231.818 lượt xem	5 năm trước	eiDyK_ofPPM
+coupling và cohesion	3	Giải thích về sự kết hợp và sự gắn kết | QuiCap	4:31	QuiCap	38.978 lượt xem	5 năm trước	TCMGU7-Ir_k
+coupling và cohesion	4	Hài kịch Coupling vs Cohesion • Kent Beck • 2023	3:31	Couch Programmer	2.948 lượt xem	2 năm trước	2r6wUDtE6pc
+coupling và cohesion	5	Giải thích về sự kết hợp và sự gắn kết	11:43	Gui Ferreira	21.433 lượt xem	2 năm trước	7pdrZDqEPIw
+coupling và cohesion	6	Coupling and Cohesion	2:07	Udacity	17.124 lượt xem	11 năm trước	Df0WVO-c3Sw
+coupling và cohesion	7	Coupling and Cohesion in Software Engineering | Learn Coding	10:15	Learn Coding	560.412 lượt xem	4 năm trước	H1PAu3bhmEc
+coupling và cohesion	8	Coherence Cohesion - Sự liên kết trong IELTS Writing Task 1	14:25	Learning EnglishM	555 lượt xem	7 năm trước	VyCzQAr_WsQ
+coupling và cohesion	9	Nguyên tắc SOLID? Không, chỉ là sự kết hợp và gắn kết	13:56	CodeOpinion	40.312 lượt xem	4 năm trước	YDNR_gfBk0Q
+coupling và cohesion	10	Cải thiện Coherence/Cohesion trong IELTS Writing - NCS. TS 8.5 IELTS hướng dẫn chi tiết.	3:21	The Forum 	3.384 lượt xem	2 năm trước	Stk5ogzjMN8
+coupling và cohesion	11	Coherence and Cohesion - Tăng điểm Writing IELTS bằng sự liên kết	8:15	Learning EnglishM	1.028 lượt xem	7 năm trước	FDt_1CZpTDg
+coupling và cohesion	12	Mạch lạc & Liên kết (Coherence vs. Cohesion) – Lỗi lạm dụng từ nối	1:40	IELTS with Ania	2 lượt xem	7 ngày trước	4PvlYA2wEKM
+coupling và cohesion	13	Cohesion and Coupling in Software Engineering	12:47	Gate Smashers	722.131 lượt xem	5 năm trước	NweTzHYBgYU
+coupling và cohesion	14	Tính mạch lạc & Tính liên kết trong viết bài luận (Coherence & Cohesion) | DELFIN ENGLISH	16:24	DELFIN ENGLISH - Tiếng Anh Cá nhân hoá	4.280 lượt xem	5 năm trước	FBMq0m8FVV0
+coupling và cohesion	15	Coupling and Cohesion Levels	2:03:50	Learning Software Engineering with Prof. Trang	1.792 lượt xem	4 năm trước	En1ot61qfrk
+coupling và cohesion	16	Difference Between Cohesion and Coupling | cohesion VS coupling	2:32	Learn Coding	246.703 lượt xem	4 năm trước	Gi-Cwu2WL9M
+coupling và cohesion	17	SE 23: Coupling & Cohesion in Software Engineering with Examples @csittutorialsbyvrushali	13:45	CS & IT Tutorials by Vrushali 👩‍🎓	119.275 lượt xem	3 năm trước	vHdx0uMaO3E
+coupling và cohesion	18	Cohesion and Coherence with examples	5:54	Laiba's English Corner	28 lượt xem	11 ngày trước	GNOfg-CD01M
+coupling và cohesion	19	Cohesion and Coupling in Software Engineering in Hindi | Lec 19	16:29	Zeenat Hasan Academy	8.335 lượt xem	2 năm trước	Ya06rlo1fkg
+observer pattern là gì	1	Observer Pattern Là Gì ? - Design Pattern Tập 30 | Ngồi Ngẫm Code	1:29	Ngồi Ngẫm Code 	1.537 lượt xem	1 năm trước	m3y2xdkKOmw
+observer pattern là gì	2	Làm game | Observer pattern là gì?	11:13	BugMaker	2.670 lượt xem	2 năm trước	82D7jU8brHw
+observer pattern là gì	3	Observer Pattern trong Unity | Observer Design Pattern Explained in Unity C# (Game Đạo)	4:17	Game Đạo	308 lượt xem	1 năm trước	i502-CKbO6I
+observer pattern là gì	4	Design Patterns: Observer Pattern (Arabic)	23:27	DevGeeks Academy	28.213 lượt xem	5 năm trước	R-N7YWJSol8
+observer pattern là gì	5	Làm chủ Observer Pattern: Hệ thống thông báo thông minh trong Java (Observer Design Pattern)	7:23	Learn IT with Me	52 lượt xem	9 tháng trước	K2pCKmpfzh8
+observer pattern là gì	6	20. Observer Design Pattern - Khóa Học Tư Duy Giải Quyết Vấn Đề Trong Lập Trình	12:47	Teduco Labs	181 lượt xem	1 năm trước	Ro5yZP3Mvc4
+observer pattern là gì	7	Observer Design Pattern: Phân tích vấn đề	9:34	Ông Dev	19.240 lượt xem	7 năm trước	qHlSHoOCfbM
+observer pattern là gì	8	Observer Design Pattern in C++ | Real-World Example Explained	5:48	CppNuts	4.120 lượt xem	1 năm trước	8QJu74iW9Xk
+observer pattern là gì	9	How to Program in Unity: Observer Pattern Explained	15:57	iHeartGameDev	137.226 lượt xem	3 năm trước	NY_fzd8g5MU
+observer pattern là gì	10	Giải thích và triển khai mẫu Observer trong Java | Mẫu thiết kế hành vi | Geekific	6:49	Geekific	147.666 lượt xem	5 năm trước	-oLDJ2dbadA
+observer pattern là gì	11	51. Hiểu Về Observer Pattern	10:17	codelove	348 lượt xem	4 năm trước	Z48sxjelujY
+observer pattern là gì	12	What is Observer Design Pattern -Tutorial with Practical Example (For Beginners)	38:42	CodeBeauty	38.098 lượt xem	1 năm trước	N4q3KHJN8eI
+observer pattern là gì	13	[Design Patterns] Giới thiệu mẫu Observer	2:50	Thanh Duong Huu	296 lượt xem	1 năm trước	4SOstovsAOE
+observer pattern là gì	14	Observer Design Pattern: Thiết kế Class Diagram	9:50	Ông Dev	12.064 lượt xem	7 năm trước	Yn6xZ4wM8Kw
+observer pattern là gì	15	Observer Pattern Tutorial: I NEVER Knew Events Were THIS Powerful 🚀	15:17	ArjanCodes	221.024 lượt xem	5 năm trước	oNalXg67XEE
+observer pattern là gì	16	03.Observer Design Pattern شرح	12:32	Malik Abualzait	32.657 lượt xem	6 năm trước	WcivTsIdImw
+observer pattern là gì	17	Observer pattern được sử dụng triển khai news feed trong facebook và cách triển khai DOTA 2 vs IP 14	24:39	Tips Javascript	26.573 lượt xem	4 năm trước	7J5pRc2vzWk
+observer pattern là gì	18	Observer Design Pattern	22:27	Derek Banas	673.594 lượt xem	14 năm trước	wiQdrH2YpT4
+observer pattern là gì	19	Observer Design Pattern Explained | Real world Example + Code Walkthrough | LLD | Tamil	15:00	Devaraj Umapathi	3.481 lượt xem	1 năm trước	3URPH8bA6AY
+observer pattern là gì	20	What is the Observer Pattern? (Software Design Patterns)	21:49	Be A Better Dev	28.176 lượt xem	6 năm trước	lANfXJdXe34
+tư duy hệ thống	1	[ĐỌC SÂU 30 PHÚT] TƯ DUY HỆ THỐNG: 12 ĐIỂM ĐÒN BẨY Tạo Thay Đổi Lớn Nhất Trong Kinh Doanh & Đầu Tư	35:12	Thư Viện Internet	13.336 lượt xem	11 tháng trước	sNhWYjRkZxw
+tư duy hệ thống	2	TƯ DUY HỆ THỐNG | TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2026	7:17	TS Lê Thẩm Dương	2.899 lượt xem	10 tháng trước	DOU8s0lRdZg
+tư duy hệ thống	3	Tư duy hệ thống: bí quyết thay đổi cuộc đời bạn | bí quyết thành công - tóm tắt sách	1:12:32	Tủ Sách 5 Phút	8.340 lượt xem	1 năm trước	JgqFKxKEKXU
+tư duy hệ thống	4	Tư Duy Hệ Thống Của Ray Dalio: Học Cách Ra Quyết Định Sáng Suốt | Full Sách Nói NGUYÊN TẮC	3:03:29	Ý Chính Từ Sách	1.450 lượt xem	1 năm trước	2Y39rC0QiIA
+tư duy hệ thống	5	KỸ NĂNG CODING DUY NHẤT KHÔNG LỖI THỜI - KHÔNG SỢ AI: SYSTEM THINKING (No cut, no edit)	42:31	Thầy Hoàng CodeFarm	4.421 lượt xem	4 tháng trước	t8_M8Ql1Q1I
+tư duy hệ thống	6	[Sách Nói] Tư Duy Hệ Thống Trong Công Việc - Chương 1 | Steven Schuster	19:40	Fonos - Kho sách nói bản quyền	19.183 lượt xem	3 năm trước	8g2NLMixx90
+tư duy hệ thống	7	TƯ DUY HỆ THỐNG - SYSTEMS THINKING (PODCAST)	7:24	The Holistic Life	2.028 lượt xem	1 năm trước	nAzHgCd95d0
+tư duy hệ thống	8	Tại sao tuổi 30 là thời điểm lý tưởng nhất để học tư duy hệ thống?	13:01	 Vui Learn	23.921 lượt xem	1 tháng trước	oEcWIyCw9JM
+tư duy hệ thống	9	Rèn Luyện Tư Duy Sắc Sảo Để Nhìn Thấu Mọi Vấn Đề	40:39	Cổng Trí Tuệ	213.529 lượt xem	6 tháng trước	AmS5z3GR3fc
+tư duy hệ thống	10	Tại sao các triết gia Khắc Kỷ lại là BẬC THẦY TRONG TƯ DUY HỆ THỐNG? | Đồng Nhân	19:19	Spiderum	36.110 lượt xem	5 tháng trước	zKzzdINon7o
+tư duy hệ thống	11	Tư Duy Hệ Thống: Nhân Bản Mô Hình Kinh Doanh Nhỏ | Thuật Thương Nhân  #TưDuyHệThống	35:43	Thuật Thương Nhân 	10.926 lượt xem	1 năm trước	JQX3gy1YZng
+tư duy hệ thống	12	Sự cố gắng có đang làm bạn kiệt sức? | Tư duy hệ thống	12:30	Trung In Flow	6.061 lượt xem	10 tháng trước	afJhZdy2Sy0
+tư duy hệ thống	13	Tư Duy Hệ Thống | GS. Phan Văn Trường giải thích đơn giản qua kinh nghiệm 40 năm quản trị	1:01:25	Lương Tiến Hiệp	88.412 lượt xem	5 năm trước	VWKmU1jN-Ec
+tư duy hệ thống	14	TƯ DUY HỆ THỐNG - THE ESSENCE OF SYSTEMS THINKING (PODCAST)	6:37	The Holistic Life	602 lượt xem	1 năm trước	2ZX23wxrI04
+tư duy hệ thống	15	Nhân quả, tư duy hệ thống, và... vòng lặp số phận?	22:00	Cosmic Writer	46.617 lượt xem	1 năm trước	aTB5kgC9448
+tư duy hệ thống	16	[ TƯ DUY HỆ THỐNG LÀ GÌ? ] Các bước thực hiện hiệu quả	5:53	Aristino Academy	4.302 lượt xem	2 năm trước	XbhOXjSyeKk
+tư duy hệ thống	17	Tư duy Hệ Thống - Kỹ năng  "Sống còn" trong thời đại 4.0	26:14	Kiến Vàng Video	1.892 lượt xem	7 tháng trước	8f4O6Up2O3A
+tư duy hệ thống	18	16 phút giải thích chi tiết về TƯ DUY HỆ THỐNG	16:45	 Vui Learn	43.006 lượt xem	1 tháng trước	M6mPPkKvFZw
+tư duy hệ thống	19	KIM TỰ THÁP TƯ DUY - KỸ NĂNG GIẢI QUYẾT ĐẾN 80% VẤN ĐỀ TRONG CUỘC SỐNG CỦA BẠN	25:27	THE HIDDEN SELF	8.583 lượt xem	1 ngày trước	SNRsM0lwvhQ
+mô phỏng hệ thống phần mềm	1	HƯỚNG DẪN MÔ PHỎNG SẢN LƯỢNG ĐIỆN MẶT TRỜI BẰNG PHẦN MỀM PVSYST	18:32	Mai Văn Mạnh	442 lượt xem	1 tháng trước	zw1VpuG_5TU
+mô phỏng hệ thống phần mềm	2	Tin Học 9 - Bài 6. Thực hành: Khai thác phần mềm mô phỏng	21:33	IT-Master	3.371 lượt xem	11 tháng trước	rfhh97Yz9xw
+mô phỏng hệ thống phần mềm	3	Mô phỏng hệ thống treo 1/4 bằng phần mềm MATLAB Simulink	6:07	* HT Music * 	54 lượt xem	2 năm trước	vs4V8NTPS60
+mô phỏng hệ thống phần mềm	4	PHẦN MỀM MÔ PHỎNG HỆ THỐNG TỰ ĐỘNG HÓA - BÀI ASSEMBLER	3:12	Vũ Trọng Thuận	76 lượt xem	2 năm trước	kmWuyI_J9QE
+mô phỏng hệ thống phần mềm	5	[NHẬP MÔN ANYLOGIC] Buổi 1: Mô hình mô phỏng (Simulation Model) là gì? | SCTech	2:31	Logistics and Supply Chain Technology - SCTECH	347 lượt xem	8 tháng trước	KMwjqXrM9Jw
+mô phỏng hệ thống phần mềm	6	Phần mềm mô phỏng Hệ thống Common rail Diesel ( phần 1 demo )	4:05	ANH THỢ ĐIỆN Ô TÔ 86-B3	1.420 lượt xem	6 năm trước	15V_bbSt3u0
+mô phỏng hệ thống phần mềm	7	CADe-SIMU Bản 3D - Hướng Dẫn Vẽ Và Mô Phỏng Mạch Điện Giống Như Lắp Thực Tế	22:24	Mr HẢI Electric	86.786 lượt xem	5 năm trước	Okk6udcceKo
+mô phỏng hệ thống phần mềm	8	PHẦN MỀM MÔ PHỎNG HỆ THỐNG TỰ ĐỘNG HÓA FACTORY I/0 - BÀI PICK&PLACE (BASIC) - TRÊN TIA PORTAL V18	5:51	Vũ Trọng Thuận	29 lượt xem	2 năm trước	MTmpcvMBLp8
+mô phỏng hệ thống phần mềm	9	Hướng dẫn sử dụng phần mềm mô phỏng IIT	3:03	Hướng dẫn sử dụng IIT	2 lượt xem	11 tháng trước	uLDakOA97lY
+mô phỏng hệ thống phần mềm	10	Phần Mềm Thiết Kế Đấu Mạch Điện Dành Cho Người Mới Học Điện	5:38	Sơn Tiện Ích	68.365 lượt xem	6 năm trước	zskKSCH0-ag
+mô phỏng hệ thống phần mềm	11	ỨNG DỤNG PHẦN MỀM MATLABSIMULINK MÔ PHỎNG HỆ THỐNG TREO 12 TRÊN XE MITSUBISHI PAJERO SPORT 2020	10:27	Nguyễn Lê Lâm Thịnh	18 lượt xem	1 năm trước	OUKtEx1ClJU
+mô phỏng hệ thống phần mềm	12	Mô phỏng hệ thống treo bằng phần mềm Matlab simulink	5:16	LỢI Ô TÔ CŨ ĐỒNG NAI	25 lượt xem	2 năm trước	l1XIS6UKHlI
+mô phỏng hệ thống phần mềm	13	mô phỏng hệ thống treo bằng phần mềm matlad simulink	7:36	Hưng Minh	19 lượt xem	2 năm trước	UUjdr2oHvdI
+mô phỏng hệ thống phần mềm	14	Cách tải và cài đặt phần mềm mô phỏng về máy tính	9:39	Giang Nam - DẠY LÁI XE	4.095 lượt xem	1 năm trước	T37H_npXuaw
+mô phỏng hệ thống phần mềm	15	Dùng phần mềm CarSim để mô phỏng hệ thống phanh ABS	3:49	Automotive Engineering Vietnam	1.622 lượt xem	6 năm trước	0C31cH64MLo
+manim tiếng việt	1	Cách cài đặt Manim trên Windows	2:59	Vật Lý Chill	7.779 lượt xem	1 năm trước	vfNCjrRFpZA
+manim tiếng việt	2	ManimTutorialSeries E01: Hướng dẫn sử dụng đơn giản và nhanh chống lập trình Manim. NGUYEN HOANG DUY	28:23	Olympic Toán Giải Tích	5.004 lượt xem	1 năm trước	q_sZwyfIHG4
+manim tiếng việt	3	Cách Tạo Video Giống 3Blue1Brown Chỉ Bằng 1 Câu Lệnh AI | Lập Trình Manim	1:04	Thầy Ca - STEM	412 lượt xem	8 tháng trước	vlLZFdj5jNY
+manim tiếng việt	4	Làm video Toán học như Vật Lý Chill – từ PowerPoint đến Manim	3:32	Vật Lý Chill	13.641 lượt xem	1 năm trước	AmOkVdnZ_HA
+manim tiếng việt	5	HƯỚNG DẪN CÀI ĐẶT MANIM 2025	28:22	Bụi Phấn TV	434 lượt xem	11 tháng trước	tQk-jl1JnWM
+manim tiếng việt	6	Giới thiệu hoạt cảnh Manim	3:23	Trungnxv	125 lượt xem	11 ngày trước	I2WJD26qFvM
+manim tiếng việt	7	Giới thiệu Manim | Intro Manim | Manim tutorial | ManimCE | Animation with Manim	8:26	TOÁN HỌC MUÔN NƠI	2.936 lượt xem	2 năm trước	FjQ3qffEN8w
+manim tiếng việt	8	Khóa học online manim cơ bản hoạt hình video Toán|Video 0: Cách cài đặt	11:03	Techmathedu	677 lượt xem	1 năm trước	ULClHyPUsVY
+manim tiếng việt	9	Cách dịch chuyển đối tượng bằng shift_to() trong Manim	2:33	Vật Lý Chill	1.169 lượt xem	1 năm trước	G0fUGTZo_2w
+manim tiếng việt	10	Manim - Giải phương trình bậc hai	0:58	Tiếng Việt Tôi Yêu	61 lượt xem	1 năm trước	ZV4lDYvONX8
+manim tiếng việt	11	[Manim20] 1. Thực hành kiểm tra cài đặt render video và tool ghép nối video, ghép âm thanh.	40:06	Đức Ánh Nguyễn	139 lượt xem	7 tháng trước	2iLzucJo1-8
+AI viết code thì lập trình viên làm gì	1	✨ CURSOR AI – VIẾT CODE THÔNG MINH HƠN VỚI TRỢ LÝ AI	4:14	Trung tâm Thư viện và Tri thức số	359 lượt xem	3 tháng trước	F6QZWMwJwpg
+AI viết code thì lập trình viên làm gì	2	Khi AI gõ code, mình còn là lập trình viên không? | Fx Studio	11:54	Fx Studio	92 lượt xem	1 tháng trước	3mX4mp1h_EE
+AI viết code thì lập trình viên làm gì	3	Lập Trình Viên IT bị AI thay thế như thế nào? - Góc khuất phía sau	15:56	Cỏ Khong Ngu	30.715 lượt xem	1 tháng trước	pUy9taLxp18
+AI viết code thì lập trình viên làm gì	4	Vì Sao Lập Trình Viên Giỏi Vẫn Có Thể Bị AI Thay Thế?	8:59	Đi Làm Có Gì?	202 lượt xem	4 tuần trước	pqkC9cPQU0E
+AI viết code thì lập trình viên làm gì	5	Lập Trình Với AI | Chia Sẻ Thực Tế: Cách Dùng AI Hiệu Quả Khi Viết Code	10:05	Code với tui	3.179 lượt xem	11 tháng trước	lrHqMlGQK5c
+AI viết code thì lập trình viên làm gì	6	Ngành lập trình và IT năm 2026 ảm đạm ra sao??	13:14	Phạm Huy Hoàng	169.279 lượt xem	9 tháng trước	mOaakWt7txY
+AI viết code thì lập trình viên làm gì	7	AI có thể viết code rất nhanh, vậy lập trình viên có bị mất việc hay không?	4:17	Python & AI Tech Vlog 	23 lượt xem	3 tuần trước	tcESTtdCCD8
+AI viết code thì lập trình viên làm gì	8	Khi AI biết code: Lập trình viên còn lợi thế gì khi tuyển dụng 2026	3:06	MindX Tech & AI School 	234 lượt xem	8 tháng trước	jztfOue28e8
+AI viết code thì lập trình viên làm gì	9	AI CODING NÀO TỐT NHẤT CHO DEVELOPER ? | TRẢI NGHIỆM NHIỀU AI CODING NHẤT CÓ THỂ	26:19	The Final Commit	19.381 lượt xem	1 năm trước	1JVI-SIoFwQ
+AI viết code thì lập trình viên làm gì	10	Vì sao bạn không thể tự mình code được? Nguyên nhân và cách khắc phục	8:31	Việt Nguyễn AI	31.795 lượt xem	2 năm trước	97XhFhPrrPc
+AI viết code thì lập trình viên làm gì	11	Thứ Gì Sẽ Trở Nên Đắt Giá Khi AI Viết Code?	13:20	Biện Hữu Phước | AI Automation 	529 lượt xem	2 tháng trước	7OxyxY3Aa1o
+AI viết code thì lập trình viên làm gì	12	Cách Dùng AI Hỗ Trợ Học Lập Trình | Lời Khuyên Từ Mentor cho sinh viên IT	21:28	TuAnh In Tech	1.114 lượt xem	1 năm trước	OG6yA8OA7hg
+AI viết code thì lập trình viên làm gì	13	Thời buổi AI có còn nên học lập trình? | Quân IT	14:28	Quân IT	3.863 lượt xem	9 tháng trước	cTUnuef1DQk
+AI viết code thì lập trình viên làm gì	14	AI Viết Code, Lập Trình Viên Chịu Lỗi? Sự Thật Đáng Sợ!	11:04	Đi Làm Có Gì?	99 lượt xem	13 ngày trước	lMeBZB1SoZY
+AI viết code thì lập trình viên làm gì	15	Học Claude Code từ con số 0 → Build AI Projects, Sub-Agents & Automation từ A–Z trong 2 giờ	2:11:01	Thanh Trần - 5 Phút AI	538.941 lượt xem	7 tháng trước	g-ZtK5u-iiw
+AI viết code thì lập trình viên làm gì	16	Cursor vs Claude Code vs Windsurf: Lựa Chọn Tốt Nhất Cho Developer? | 200Lab	2:36	200Lab - Level Up Your AI Skills	34.196 lượt xem	1 năm trước	pXALDuq-kq0
+AI viết code thì lập trình viên làm gì	17	Tương lai của nghề Dev khi AI Agent có thể tự viết Code và Deploy.	4:12	Smart Code Solutions	45 lượt xem	6 tháng trước	RD_09pYSXMs
