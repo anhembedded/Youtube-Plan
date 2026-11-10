@@ -1,6 +1,6 @@
 # So sánh mọi ứng viên ngách theo tiêu chí nhu cầu (2026-11-03)
 
-**Phiên bản:** 0.4 (2026-11-04: N2 CR-44 ✅ thành 🟡, kho của N2 chưa đếm) · 0.3 (2026-11-04: thêm phần 4, CR-42 đến CR-44 cho video ngắn theo D-012; owner chưa chốt ngách) · 0.2 (thêm phần 3: CR-38 đến CR-41) · **Tiêu chí:** [Niche-Criteria](../Frameworks/Niche-Criteria.md) · **Nguồn đánh giá:** [Sàng lọc](Niche-Screening-2026-11.md), [EPIC-002](../../../../Niches/AMN-4_Chinese-History-Retold/Research/Discover.md), [EPIC-003](../../../../Niches/AMN-5_Vietnamese-Legends-for-Sleep/Research/Discover.md), [Sổ ngách](../../../../Niches/README.md)
+**Phiên bản:** 0.5 (2026-11-10: thêm AMN-11, Discover mỏng, [Discover AMN-11 §5](../../../../Niches/AMN-11_Software-Engineering-Thinking/Research/Discover.md)) · 0.4 (2026-11-04: N2 CR-44 ✅ thành 🟡, kho của N2 chưa đếm) · 0.3 (2026-11-04: thêm phần 4, CR-42 đến CR-44 cho video ngắn theo D-012; owner chưa chốt ngách) · 0.2 (thêm phần 3: CR-38 đến CR-41) · **Tiêu chí:** [Niche-Criteria](../Frameworks/Niche-Criteria.md) · **Nguồn đánh giá:** [Sàng lọc](Niche-Screening-2026-11.md), [EPIC-002](../../../../Niches/AMN-4_Chinese-History-Retold/Research/Discover.md), [EPIC-003](../../../../Niches/AMN-5_Vietnamese-Legends-for-Sleep/Research/Discover.md), [Sổ ngách](../../../../Niches/README.md)
 
 ## At a glance
 | | |
@@ -16,6 +16,7 @@
 ## 1. Bảng so sánh, phần 1 (CR-30 đến CR-33)
 | Ứng viên | CR-30 Nhu cầu | CR-31 Cung trống | CR-32 Cầu kế bên | CR-33 Lợi thế owner |
 | :--- | :-: | :-: | :-: | :-: |
+| [AMN-11 Tư duy kỹ sư phần mềm thời AI](../../../../Niches/AMN-11_Software-Engineering-Thinking/Niche.md) | ✅ | ✅ | ✅ | ❔ |
 | [TP-1 Đời thường Việt Nam xưa](Niche-Screening-2026-11.md) (gồm TP-4, TP-5, DT-3, DT-4, DT-5) | ✅ | ✅ | ✅ | ✅ |
 | [AMN-5 Truyện cổ Việt Nam để ngủ](../../../../Niches/AMN-5_Vietnamese-Legends-for-Sleep/Niche.md) (gồm DT-1, DT-2, N5) | ✅ | ✅ | ✅ | ✅ |
 | [TP-7 Nghề trước và sau AI](Niche-Screening-2026-11.md) | ✅ | ✅ | ✅ | 🟡 |
@@ -36,6 +37,7 @@
 ## 2. Bảng so sánh, phần 2 (CR-34 đến CR-37)
 | Ứng viên | CR-34 Nguồn và quyền | CR-35 Hình | CR-36 Chính sách, người thật | CR-37 Một người, giọng AI |
 | :--- | :-: | :-: | :-: | :-: |
+| [AMN-11 Tư duy kỹ sư phần mềm thời AI](../../../../Niches/AMN-11_Software-Engineering-Thinking/Niche.md) | ✅ | ✅ | ✅ | 🟡 |
 | TP-1 Đời thường Việt Nam xưa | ❔ | 🟡 | ✅ | ✅ |
 | AMN-5 Truyện cổ Việt Nam để ngủ | 🟡 | 🟡 | 🟡 | 🟡 |
 | TP-7 Nghề trước và sau AI | 🟡 | ✅ | 🟡 | 🟡 |
@@ -58,6 +60,7 @@ CR-40 và CR-41 là cổng (lớp 0): một ❌ là loại.
 
 | Ứng viên | CR-38 Doanh thu | CR-39 Lâu bền | CR-40 Remake, không copy | CR-41 Owner kiểm chứng được |
 | :--- | :-: | :-: | :-: | :-: |
+| [AMN-11 Tư duy kỹ sư phần mềm thời AI](../../../../Niches/AMN-11_Software-Engineering-Thinking/Niche.md) | ❔ | 🟡 | ✅ (khác câu chữ C1) | ✅ |
 | TP-1 Đời thường Việt Nam xưa | ❔ | ✅ | 🟡 | ✅ |
 | AMN-5 Truyện cổ Việt Nam để ngủ | ❔ | ✅ | ✅ | 🟡 |
 | TP-7 Nghề trước và sau AI | ❔ | 🟡 | ✅ | 🟡 |
@@ -85,6 +88,7 @@ CR-42 là cổng (lớp 0). Mọi ô là nhận định, chưa đo; CR-43 đo sa
 
 | Ứng viên | CR-42 Trọn chuyện 1–3 phút | CR-43 Câu mở | CR-44 Nhịp đăng | Qua cổng các phần trước? |
 | :--- | :-: | :-: | :-: | :--- |
+| [AMN-11 Tư duy kỹ sư phần mềm thời AI](../../../../Niches/AMN-11_Software-Engineering-Thinking/Niche.md) | ✅ | ✅ | 🟡 | Có; chờ owner quyết G2, C1 |
 | N2 Hiện vật bảo tàng | ✅ | ✅ | 🟡 | Có |
 | TP-7 Nghề trước và sau AI | ✅ | ✅ | 🟡 | Có |
 | Dữ liệu tự đo | ✅ | ✅ | 🟡 | Có |

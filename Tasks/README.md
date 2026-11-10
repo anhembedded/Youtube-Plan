@@ -21,6 +21,7 @@ Quy định tổ chức công việc (cấu trúc thư mục, quy tắc đặt I
 | [EPIC-004](epics/EPIC-004_discover-museum-object-stories/README.md) | Discover ngách Câu chuyện một hiện vật bảo tàng (AMN-8) | ✅ Discover xong; Gate 2 đã duyệt (2026-11-04) | De-risk ở EPIC-006 (D-017) |
 | [EPIC-005](epics/EPIC-005_project-operating-system/README.md) | Hệ vận hành dự án (PRO-002) | 🟡 R0 đến R4 xong | R5 chạy thử trên Discover AMN-9, sau De-risk AMN-8 (D-017) |
 | [EPIC-006](epics/EPIC-006_derisk-museum-object-stories/README.md) | De-risk AMN-8: video thử đầu tiên | 🟡 In progress (video 01 đã đăng YouTube, TikTok) | EPIC-006E: đăng Reels, đọc KPI sau e.g. 7 ngày; EPIC-006J: video thử 02 có ghi giờ (D-032); rồi EPIC-006F: Gate 3 |
+| [EPIC-007](epics/EPIC-007_discover-software-engineering-thinking/README.md) | Discover ngách Tư duy kỹ sư phần mềm thời AI (AMN-11) | 🟡 In progress (Discover mỏng viết xong) | EPIC-007C: kiểm độc lập, rồi owner duyệt Gate 2 |
 
 ## Standalone tasks
 

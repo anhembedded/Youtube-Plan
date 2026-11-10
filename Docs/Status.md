@@ -7,12 +7,13 @@ Nguồn: [Docs/README.md §1a](README.md#1a-waiting-for-the-owner).
 
 | Việc | Phương án | Khuyến nghị | Hỏi ngày |
 | :--- | :--- | :--- | :--- |
+| Gate 2 của AMN-11 và các điều đi kèm: ngôn ngữ tiếng Việt (G2), kênh riêng (DL1), câu chữ C1, AMN-11 chiếm chỗ thứ hai thay AMN-9 (D-040), Q-018 ([Discover AMN-11 §7](Niches/AMN-11_Software-Engineering-Thinking/Research/Discover.md)) | Vào De-risk với góc SL-04; hoặc chờ; hoặc bỏ | Vào De-risk với góc SL-04 sau khi trả lời Q-018; giữ AMN-9 chờ | 2026-11-10 |
 | Ảnh chụp thông số kênh YouTube, để kiểm theo [Discover thông số](Niches/AMN-8_Museum-Object-Stories/Research/YouTube-Channel-Settings.md) (EPIC-006C tiêu chí 4) | Gửi ảnh chụp; hoặc bỏ qua bước kiểm | Gửi ảnh chụp: thiết lập sai (ví dụ "made for kids") khó sửa sau khi đăng | 2026-11-05 |
 
 ## 2. Khoảng cách tới video thử đầu tiên
 1 video thử đã đăng.
 - Epic De-risk trên bảng: [EPIC-006](../Tasks/epics/EPIC-006_derisk-museum-object-stories/README.md) (🟡 In progress (video 01 đã đăng YouTube, TikTok))
-- Việc chờ owner: 1 (§1).
+- Việc chờ owner: 2 (§1).
 
 ## 3. Ngách
 Nguồn: [Sổ ngách](Niches/README.md).
@@ -27,6 +28,7 @@ Nguồn: [Sổ ngách](Niches/README.md).
 | [AMN-7_Vietnam-War-for-Sleep](Niches/AMN-7_Vietnam-War-for-Sleep/Niche.md) | Chiến tranh Việt Nam kể chậm để nghe trước khi ngủ | Chưa tạo | Tạm dừng (D-016) |
 | [AMN-8_Museum-Object-Stories](Niches/AMN-8_Museum-Object-Stories/Niche.md) | Câu chuyện một hiện vật bảo tàng (N2) | [EPIC-004](../Tasks/epics/EPIC-004_discover-museum-object-stories/README.md), [EPIC-006](../Tasks/epics/EPIC-006_derisk-museum-object-stories/README.md) | **Ứng viên làm video thử** ([D-013](Decisions/D-013_pilot-candidates-n2-and-tp7.md)); Gate 2 đã duyệt (2026-11-04); De-risk: S-1 xong, A11 Holds ([S-1](Niches/AMN-8_Museum-Object-Stories/Research/S1_object-shortlist.md)) |
 | [AMN-9_Jobs-Before-and-After-AI](Niches/AMN-9_Jobs-Before-and-After-AI/Niche.md) | Nghề trước và sau AI (TP-7) | Chưa tạo | **Ứng viên làm video thử** ([D-013](Decisions/D-013_pilot-candidates-n2-and-tp7.md)); Discover sau khi AMN-8 xong De-risk (D-017) |
+| [AMN-11_Software-Engineering-Thinking](Niches/AMN-11_Software-Engineering-Thinking/Niche.md) | Tư duy kỹ sư phần mềm thời AI, Việt Nam trước | [EPIC-007](../Tasks/epics/EPIC-007_discover-software-engineering-thinking/README.md) | **Discover mỏng xong** (2026-11-10), chờ Gate 2; chiếm chỗ thứ hai, AMN-9 chờ ([D-040](Decisions/D-040_discover-amn11-software-engineering-thinking.md)) |
 | (chưa có thư mục) | AMN-3 Oriental Rules Horror, Zhihu Drama, MN-1, MN-2, MN-3 | — | Đã chấm thấp hơn hoặc bị bác ở [Discover §2.6](Project-Management/Initiation-phase/Discover/Discover.md) |
 | (chưa có thư mục) | Ngách dự phòng kiểu "án Châu Á" (DS-14) | — | Chưa đủ bằng chứng; xem DS-14 trong Discover |
 
@@ -46,6 +48,9 @@ Nguồn: [Approach §7](Project-Management/Initiation-phase/Approach.md#7-risk-r
 | R-17 | (mọi ngách) Nếu video bị YouTube coi là nội dung tái sử dụng hoặc rập khuôn (C5 b, c; SRC-5), kênh không được bật hoặc bị tắt kiếm tiền. | 🔥 Very high |
 | R-18 | (mọi ngách) Nếu giờ làm một video vượt nhịp đăng của loạt thử trong 14 giờ/tuần (C3), quy trình không lặp lại được (AC3). | 🟠 High |
 | R-19 | (mọi ngách) Nếu người dựng thuê ngoài giao trễ, làm sai gói giao việc, hoặc tự thêm tài nguyên không rõ giấy phép (nhạc, ảnh kho, mẫu, ảnh AI), video phải làm lại, chậm loạt thử, hoặc bị khiếu nại bản quyền (C1, C5 b); phụ thuộc một người làm quy trình không lặp lại được (AC3). | 🟠 High |
+| R-20 | (AMN-11) Nếu khán giả lập trình viên tiếng Việt quá nhỏ (khoảng 530.000 người, SRC-255) để đạt ngưỡng Shorts (SRC-139), kênh qua kiểm chứng vẫn không ra tiền từ quảng cáo (O1, A16). | 🟠 High |
+| R-21 | (AMN-11) Nếu một video nói sai về kỹ thuật hay về một công cụ, người làm nghề bác công khai và uy tín kênh giảm (C5, A14). | 🟠 High |
+| R-23 | (AMN-11) Nếu người xem kỹ thuật không tin giọng AI không lộ mặt (Q-009), kênh có lượt xem nhưng không có người theo dõi (KPI-3, A14). | 🟠 High |
 
 ## 5. Câu hỏi mở
 Nguồn: [Docs/README.md §5](README.md#5-open-question-register).
@@ -55,6 +60,7 @@ Nguồn: [Docs/README.md §5](README.md#5-open-question-register).
 | Q-002 | Ngân sách hàng tháng cho công cụ là bao nhiêu (USD)? | The owner | Open: *"Chưa quyết định"*; chốt muộn nhất tại Plan gate |
 | Q-008 | Dự án có deadline hoàn thành không? | The owner | Open: *"Chưa quyết định"*; chốt muộn nhất tại Plan gate |
 | Q-014 | Hook 30 giây đầu: nêu mức đặt cược của câu chuyện ngay (ví dụ 21 người không về) để giữ chân, hay tránh từ khóa nhạy cảm trong 30 giây đầu để giữ quảng cáo? Cold open hiện nêu mức đặt cược ở khoảng giây 41 | The owner | Open; `TODO → De-risk phase`: quyết định sau khi có số Intro của video thử |
+| Q-018 | (AMN-11) Owner làm nghề gì trong ngành phần mềm, bao nhiêu năm, ở mảng nào (ví dụ nhúng, web), và kinh nghiệm đó được kể trong video ở mức nào (ví dụ tình huống dự án, không nêu tên công ty)? | The owner | Open: quyết ô CR-33 của AMN-11 ([Discover AMN-11 §5](Niches/AMN-11_Software-Engineering-Thinking/Research/Discover.md)) |
 
 ## 6. Epic
 Nguồn: [Bảng công việc](../Tasks/README.md).
@@ -67,3 +73,4 @@ Nguồn: [Bảng công việc](../Tasks/README.md).
 | [EPIC-004](../Tasks/epics/EPIC-004_discover-museum-object-stories/README.md) | Discover ngách Câu chuyện một hiện vật bảo tàng (AMN-8) | ✅ Discover xong; Gate 2 đã duyệt (2026-11-04) | De-risk ở EPIC-006 (D-017) |
 | [EPIC-005](../Tasks/epics/EPIC-005_project-operating-system/README.md) | Hệ vận hành dự án (PRO-002) | 🟡 R0 đến R4 xong | R5 chạy thử trên Discover AMN-9, sau De-risk AMN-8 (D-017) |
 | [EPIC-006](../Tasks/epics/EPIC-006_derisk-museum-object-stories/README.md) | De-risk AMN-8: video thử đầu tiên | 🟡 In progress (video 01 đã đăng YouTube, TikTok) | EPIC-006E: đăng Reels, đọc KPI sau e.g. 7 ngày; EPIC-006J: video thử 02 có ghi giờ (D-032); rồi EPIC-006F: Gate 3 |
+| [EPIC-007](../Tasks/epics/EPIC-007_discover-software-engineering-thinking/README.md) | Discover ngách Tư duy kỹ sư phần mềm thời AI (AMN-11) | 🟡 In progress (Discover mỏng viết xong) | EPIC-007C: kiểm độc lập, rồi owner duyệt Gate 2 |

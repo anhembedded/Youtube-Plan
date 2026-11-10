@@ -112,6 +112,12 @@ Các trang web dùng làm nguồn (`Docs/README.md` §7) được tải về ng�
 | SRC-138 | https://www.cambridge.org/core/product/B0D0E1E731F522F78A4E9CFDF56C11FD | 200 | .txt (HTML bỏ vì lớn) | 43bb91038f755a29 |
 | SRC-139 | https://support.google.com/youtube/answer/12504220 | 200 | .txt (HTML bỏ vì lớn) | 875fa80b500f630a |
 | SRC-140 | https://support.google.com/adsense/answer/7164703 | 200 | .txt (HTML bỏ vì lớn) | ac414d752330d408 |
+| SRC-250 | https://www.youtube.com/results?hl=vi&gl=VN | 200 | .tsv | d27815b0e79cb145 |
+| SRC-251 | https://survey.stackoverflow.co/2025/ai | 200 | .txt | c68783f84dfed8c1 |
+| SRC-252 | https://survey.stackoverflow.co/2026/ai | 200 | .txt | 8d4c91e212ce01c0 |
+| SRC-253 | https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/ | 200 | .txt | 0fcd9823c6307305 |
+| SRC-254 | https://elevenlabs.io/docs/overview/capabilities/text-to-speech/eleven-v4 | 200 | .txt | 71974ced6921fdf5 |
+| SRC-255 | https://daibieunhandan.vn/thieu-hut-so-luong-lon-nhan-su-nganh-it-10319493.html | 200 | .txt | a4a64a6b69de2553 |
 
 **Không tải được:** SRC-61 (Bigsby, HTTP 403), SRC-63 (Oosterwijk, bị chặn), SRC-16 (AdSense Terms: chỉ có bộ chọn quốc gia), SRC-19 (Transparency Report: chỉ có khung JavaScript), SRC-29 (Midjourney: HTTP 403). Các nguồn này vẫn chỉ là link trong sổ nguồn; xem lại bằng trình duyệt.
 

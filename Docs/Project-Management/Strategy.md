@@ -35,6 +35,7 @@ Nguồn duy nhất: [Sổ ngách](../Niches/README.md) (thư mục, epic, trạn
 | 2026-11-04 | Hệ vận hành mới; Discover mỏng | [D-015](../Decisions/D-015_operating-system-thin-discover-independent-review.md) |
 | 2026-11-04 | Giữ O1, AC1 tới Plan; AMN-5, AMN-7 tạm dừng | [D-016](../Decisions/D-016_owner-queue-follow-recommendations.md) |
 | 2026-11-04 | AMN-8 vào De-risk trước, AMN-9 sau | [D-017](../Decisions/D-017_amn8-derisk-first-amn9-later.md) |
+| 2026-11-10 | Discover AMN-11 (tư duy kỹ sư phần mềm thời AI, Việt Nam trước) theo yêu cầu owner; chiếm chỗ thứ hai, AMN-9 chờ | [D-040](../Decisions/D-040_discover-amn11-software-engineering-thinking.md) |
 
 ## 4. Checklist đổi hướng
 Khi một quyết định bỏ hay đổi một ngách, một định dạng, một nền tảng hoặc đường kiếm tiền, cùng một lần sửa phải:
