@@ -8,14 +8,14 @@
 | Brief | [Pilot-Brief.md](Pilot-Brief.md) |
 | Next step | Owner mở [Publish-Pack.md](Publish-Pack.md) để đăng lên YouTube Shorts, TikTok và Facebook Reels; sau khi đăng báo số phút vào [Results.md](Results.md) |
 
-**Hiện vật của video này:** *Covered Jar*, Việt Nam, thế kỷ 16–17 (`1500s–1600s`); gốm sành men hoa lam (*stoneware with blue and white decoration*); đường kính 21,8 cm, cao kể cả nắp 23 cm. The Cleveland Museum of Art, số hiệu **1998.285** (`1998.285` có nắp, `1998.285.a` thân hũ mở nắp, `1998.285.b` nắp gỗ), [trang hiện vật](https://clevelandart.org/art/1998.285); ảnh CC0 (`SRC-270`).
+**Hiện vật của video này:** *Covered Jar*, Việt Nam, thế kỷ 16–17 (`1500s–1600s`); gốm sành men hoa lam (*stoneware with blue and white decoration*); đường kính 21,8 cm, cao kể cả nắp 23 cm. The Cleveland Museum of Art, số hiệu **1998.285** (`1998.285` có nắp, `1998.285.a` thân hũ mở nắp, `1998.285.b` nắp gỗ), [trang hiện vật](https://clevelandart.org/art/1998.285); ảnh CC0 (`SRC-284`).
 
 ## At a glance
 | | |
 | :--- | :--- |
 | Logline | Acquired at a Bangkok flea market by 1950, a blue-and-white jar that looks Chinese turns out to be 16th- or 17th-century Vietnamese stoneware—part of an export tradition shaped during China's sea-trade restrictions. |
 | Story form | Truy tìm dấu vết vật lý & nguồn gốc sai lệch (*"looks Chinese, acquired in Bangkok by 1950, made in Vietnam"*), khác với Video 01 (truy tìm danh tính tượng) và Video 02 (trò tìm trong tranh đông người) |
-| Sources | `SRC-270` (Cleveland `1998.285`), `SRC-271` (V&A London), `SRC-275` (MIA), `SRC-276` (CMA `1917.13`, bảo tàng Hà Nội `VA-13`, tàu đắm Cù Lao Chàm `VA-14`, ảnh tư liệu Bangkok 1948 `VA-15`), `SRC-272`, `SRC-274` |
+| Sources | `SRC-284` (Cleveland `1998.285`), `SRC-285` (V&A London), `SRC-289` (MIA), `SRC-290` (CMA `1917.13`, bảo tàng Hà Nội `VA-13`, tàu đắm Cù Lao Chàm `VA-14`, ảnh tư liệu Bangkok 1948 `VA-15`), `SRC-286`, `SRC-288` |
 | Length | 233 từ trong §4 (`1.425` ký tự giọng đọc); thực tế theo SRT `VA-09`: `99,16 s` lời đọc + `4,0 s` thẻ kết = `103,70 s` (`103,76 s` theo lưới 30 fps) |
 | Brief status | Tất cả các PB kịch bản và dựng/xuất (`PB-1`..`PB-28`) đã **Đạt (Met)** trên file xuất cuối; chờ owner đăng lên 3 nền tảng và đo 7 ngày |
 
@@ -26,20 +26,20 @@ Mỗi dữ kiện mang một mã `F-n`, đối chiếu thẳng từ hồ sơ b�
 
 | ID | Fact | Source |
 | :--- | :--- | :--- |
-| F-1 | *Covered Jar*, `1500s–1600s`, Vietnam; `stoneware with blue and white decoration`; đường kính `21.8 cm (8 9/16 in.)`, cao cả nắp `23 cm (9 1/16 in.)`; The Cleveland Museum of Art, số hiệu `1998.285` (`1998.285`, `.a`, `.b`), giấy phép CC0 | `SRC-270` (Cleveland) |
-| F-2 | Nguồn gốc trước bảo tàng: được Gordon K. Mott (`1914–1998`, Lakewood, Ohio) mua tại `Bangkok Flea Market, Bangkok, Thailand` vào hoặc trước năm `1950` (`?–1950`), giữ đến năm `1998`, rồi di tặng Cleveland Museum of Art (`Bequest of Gordon K. Mott, 1998`) | `SRC-270` (Cleveland) |
-| F-3 | Quan sát trực tiếp trên 3 ảnh CC0 (`VA-01`, `VA-04`, `VA-05`): thân hũ tráng men trắng ngà có rạn nhẹ, vẽ lam cô-ban hình chim phượng hoàng đang sải cánh giữa mây cuộn, vai bình vẽ dây lá hoa; phần cổ thuôn lộ đất mộc không tráng men (có vết sậm màu tự nhiên/men cũ), tách biệt với các đường gờ chân đế có dải màu nâu sắt (*iron-brown wash*); phía trên đậy một nắp gỗ tiện tròn trơn (`1998.285.b`) | Ảnh CC0 `SRC-270` (`1998.285`, `.a`, `.b`) |
-| F-4 | Gốm Việt Nam thời kỳ này là gốm sành nung nhiệt cao (*high-fired stoneware*) chứ không phải sứ thấu quang (*translucent porcelain*) như gốm Trung Quốc; đặc trưng nhận diện phổ biến của gốm xuất khẩu Bắc Bộ là chân đế (và nhiều dáng bình/bát) tô lớp áo nâu oxit sắt (*brown washed on the base*) | `SRC-271` (V&A `FE.10:1, 2-1987`), `SRC-272` |
-| F-5 | Nét vẽ men lam dưới men trên gốm Việt Nam mang tính phóng khoáng, tự nhiên (*spontaneity of line*, *loose / dynamic brushwork*) hơn là khuôn mẫu cung đình cứng nhắc | `SRC-275` (MIA `2007.19.1`), `SRC-271` (V&A) |
-| F-6 | Các lò gốm miền Bắc Việt Nam (vùng Đồng bằng sông Hồng, tiêu biểu như Chu Đậu, Bát Tràng) phát triển rực rỡ nghề gốm xuất khẩu trong thế kỷ 15–16 trước khi suy giảm vào thế kỷ 17 | `SRC-271` (V&A), `SRC-272` |
-| F-7 | Trong nhiều giai đoạn thời nhà Minh (bắt đầu từ lệnh cấm biển *Haijin* năm 1371, đặc biệt giai đoạn 1436–1465 và các hạn chế ngoại thương tư nhân thế kỷ 16), việc triều đình Minh cấm hoặc siết chặt xuất khẩu gốm sứ tư nhân đã tạo ra khoảng trống thị trường lớn để lò gốm Việt Nam vươn lên chiếm lĩnh | `SRC-271` (V&A), `SRC-272`, `SRC-274` |
-| F-8 | Khảo cổ học tìm thấy gốm xuất khẩu Bắc Bộ Việt Nam tại các di chỉ cư trú ở **miền trung Thái Lan**, **tây Java (Indonesia)**, **Nhật Bản** (được gọi là đồ *An'nan*), và tận **Tây Á / Thổ Nhĩ Kỳ** (như bình gốm niên đại 1450 tại cung điện Topkapi) | `SRC-271` (V&A), `SRC-272` |
-| F-9 | Con tàu đắm cuối thế kỷ 15 được trục vớt ngoài khơi **Cù Lao Chàm (Hội An, miền Trung Việt Nam)** chở theo một lô hàng khổng lồ đồ gốm xuất khẩu Việt Nam | `SRC-271` (V&A), `SRC-272` |
-| F-10 | Do thợ gốm Việt Nam học hỏi và biến tấu nhuần nhuyễn kiểu dáng, họa tiết hoa lam Trung Quốc để đáp ứng thị hiếu xuất khẩu, V&A nhận định: *"In some more distant markets they may also have been traded to less discerning clients as Chinese wares"* (Ở những thị trường xa hơn, chúng thậm chí có thể đã được bán như hàng Trung Quốc cho những khách hàng ít sành sỏi hơn) | `SRC-271` (V&A `FE.10:1, 2-1987`) |
+| F-1 | *Covered Jar*, `1500s–1600s`, Vietnam; `stoneware with blue and white decoration`; đường kính `21.8 cm (8 9/16 in.)`, cao cả nắp `23 cm (9 1/16 in.)`; The Cleveland Museum of Art, số hiệu `1998.285` (`1998.285`, `.a`, `.b`), giấy phép CC0 | `SRC-284` (Cleveland) |
+| F-2 | Nguồn gốc trước bảo tàng: được Gordon K. Mott (`1914–1998`, Lakewood, Ohio) mua tại `Bangkok Flea Market, Bangkok, Thailand` vào hoặc trước năm `1950` (`?–1950`), giữ đến năm `1998`, rồi di tặng Cleveland Museum of Art (`Bequest of Gordon K. Mott, 1998`) | `SRC-284` (Cleveland) |
+| F-3 | Quan sát trực tiếp trên 3 ảnh CC0 (`VA-01`, `VA-04`, `VA-05`): thân hũ tráng men trắng ngà có rạn nhẹ, vẽ lam cô-ban hình chim phượng hoàng đang sải cánh giữa mây cuộn, vai bình vẽ dây lá hoa; phần cổ thuôn lộ đất mộc không tráng men (có vết sậm màu tự nhiên/men cũ), tách biệt với các đường gờ chân đế có dải màu nâu sắt (*iron-brown wash*); phía trên đậy một nắp gỗ tiện tròn trơn (`1998.285.b`) | Ảnh CC0 `SRC-284` (`1998.285`, `.a`, `.b`) |
+| F-4 | Gốm Việt Nam thời kỳ này là gốm sành nung nhiệt cao (*high-fired stoneware*) chứ không phải sứ thấu quang (*translucent porcelain*) như gốm Trung Quốc; đặc trưng nhận diện phổ biến của gốm xuất khẩu Bắc Bộ là chân đế (và nhiều dáng bình/bát) tô lớp áo nâu oxit sắt (*brown washed on the base*) | `SRC-285` (V&A `FE.10:1, 2-1987`), `SRC-286` |
+| F-5 | Nét vẽ men lam dưới men trên gốm Việt Nam mang tính phóng khoáng, tự nhiên (*spontaneity of line*, *loose / dynamic brushwork*) hơn là khuôn mẫu cung đình cứng nhắc | `SRC-289` (MIA `2007.19.1`), `SRC-285` (V&A) |
+| F-6 | Các lò gốm miền Bắc Việt Nam (vùng Đồng bằng sông Hồng, tiêu biểu như Chu Đậu, Bát Tràng) phát triển rực rỡ nghề gốm xuất khẩu trong thế kỷ 15–16 trước khi suy giảm vào thế kỷ 17 | `SRC-285` (V&A), `SRC-286` |
+| F-7 | Trong nhiều giai đoạn thời nhà Minh (bắt đầu từ lệnh cấm biển *Haijin* năm 1371, đặc biệt giai đoạn 1436–1465 và các hạn chế ngoại thương tư nhân thế kỷ 16), việc triều đình Minh cấm hoặc siết chặt xuất khẩu gốm sứ tư nhân đã tạo ra khoảng trống thị trường lớn để lò gốm Việt Nam vươn lên chiếm lĩnh | `SRC-285` (V&A), `SRC-286`, `SRC-288` |
+| F-8 | Khảo cổ học tìm thấy gốm xuất khẩu Bắc Bộ Việt Nam tại các di chỉ cư trú ở **miền trung Thái Lan**, **tây Java (Indonesia)**, **Nhật Bản** (được gọi là đồ *An'nan*), và tận **Tây Á / Thổ Nhĩ Kỳ** (như bình gốm niên đại 1450 tại cung điện Topkapi) | `SRC-285` (V&A), `SRC-286` |
+| F-9 | Con tàu đắm cuối thế kỷ 15 được trục vớt ngoài khơi **Cù Lao Chàm (Hội An, miền Trung Việt Nam)** chở theo một lô hàng khổng lồ đồ gốm xuất khẩu Việt Nam | `SRC-285` (V&A), `SRC-286` |
+| F-10 | Do thợ gốm Việt Nam học hỏi và biến tấu nhuần nhuyễn kiểu dáng, họa tiết hoa lam Trung Quốc để đáp ứng thị hiếu xuất khẩu, V&A nhận định: *"In some more distant markets they may also have been traded to less discerning clients as Chinese wares"* (Ở những thị trường xa hơn, chúng thậm chí có thể đã được bán như hàng Trung Quốc cho những khách hàng ít sành sỏi hơn) | `SRC-285` (V&A `FE.10:1, 2-1987`) |
 
 *Không dùng (theo Lưỡi dao biên tập D-036 và ranh giới dữ kiện PB-8):*
-- Con số "250.000 hiện vật" của tàu đắm Cù Lao Chàm mới thấy một nguồn bách khoa (`SRC-272`), V&A (`SRC-271`) không nêu số cụ thể $\rightarrow$ không nêu con số tuyệt đối, chỉ giữ phát biểu có nguồn bảo tàng V&A ("một chuyến tàu chìm ngoài khơi Hội An chở trọn lô hàng gốm xuất khẩu Việt Nam").
-- Công dụng bên trong hũ (đựng dầu, gia vị hay tro cốt) và nguồn gốc chiếc nắp gỗ tiện (`1998.285.b`): hồ sơ bảo tàng Cleveland (`SRC-270`) không ghi nhận $\rightarrow$ không suy diễn (`CH-7`, `PB-8`).
+- Con số "250.000 hiện vật" của tàu đắm Cù Lao Chàm mới thấy một nguồn bách khoa (`SRC-286`), V&A (`SRC-285`) không nêu số cụ thể $\rightarrow$ không nêu con số tuyệt đối, chỉ giữ phát biểu có nguồn bảo tàng V&A ("một chuyến tàu chìm ngoài khơi Hội An chở trọn lô hàng gốm xuất khẩu Việt Nam").
+- Công dụng bên trong hũ (đựng dầu, gia vị hay tro cốt) và nguồn gốc chiếc nắp gỗ tiện (`1998.285.b`): hồ sơ bảo tàng Cleveland (`SRC-284`) không ghi nhận $\rightarrow$ không suy diễn (`CH-7`, `PB-8`).
 
 ---
 
@@ -114,21 +114,21 @@ By 1950, collector Gordon Mott had acquired this jar at a Bangkok flea market. I
 ## 7. Asset register and rights
 | ID | Asset, file | Source | Licence | Checked |
 | :--- | :--- | :--- | :--- | :--- |
-| VA-01 | Ảnh hũ gốm có nắp `1998.285` bản print 3400×3339: `images/VA-01_covered-jar-1998.285-print.jpg` | Cleveland Open Access (`SRC-270`) | CC0 | 2026-11-10 |
+| VA-01 | Ảnh hũ gốm có nắp `1998.285` bản print 3400×3339: `images/VA-01_covered-jar-1998.285-print.jpg` | Cleveland Open Access (`SRC-284`) | CC0 | 2026-11-10 |
 | VA-02 | Font Be Vietnam Pro (Bold, Regular) | Google Fonts (`SRC-154`) | SIL OFL 1.1 | 2026-11-10 |
 | VA-03 | File giọng đọc (1.603.510 B, 99,16 s): `clips/VA-03_voice.mp3` | ElevenLabs Starter, Nichalia Schwartz (`D-025`, Voice Library PVC) | Điều khoản thương mại gói trả phí (`D-006`) | 2026-11-10 |
-| VA-04 | Ảnh thân hũ tháo nắp `1998.285.a` bản print 3400×3355: `images/VA-04_jar-body-1998.285.a-print.jpg` | Cleveland Open Access (`SRC-270`) | CC0 | 2026-11-10 |
-| VA-05 | Ảnh nắp gỗ tiện `1998.285.b` bản print 3400×3001: `images/VA-05_jar-lid-1998.285.b-print.jpg` | Cleveland Open Access (`SRC-270`) | CC0 | 2026-11-10 |
+| VA-04 | Ảnh thân hũ tháo nắp `1998.285.a` bản print 3400×3355: `images/VA-04_jar-body-1998.285.a-print.jpg` | Cleveland Open Access (`SRC-284`) | CC0 | 2026-11-10 |
+| VA-05 | Ảnh nắp gỗ tiện `1998.285.b` bản print 3400×3001: `images/VA-05_jar-lid-1998.285.b-print.jpg` | Cleveland Open Access (`SRC-284`) | CC0 | 2026-11-10 |
 | VA-06 | Bản đồ phân bố Đông & Đông Nam Á 4 ô (`VA-06_map-distribution.mp4`, 230.234 B) + bản đồ toàn dải chữ S Việt Nam & Bangkok (`VA-06a_map-north-vn.mp4`, 1.802.095 B), dựng từ Natural Earth | Natural Earth (`D-022`) | Miền công cộng | 2026-11-10 |
 | VA-07 | Đồ họa kích thước tỷ lệ `23 CM HIGH × 21.8 CM DIAMETER` (vẽ trực tiếp trong `segments.py` tại `SC-4`) | Kênh tự làm | Của kênh | 2026-11-10 |
 | VA-08 | Thẻ Provenance `MADE IN VIETNAM (1500s–1600s) → BANGKOK BY 1950 → CLEVELAND, 1998` (vẽ trực tiếp trong `segments.py` tại `SC-8`) | Kênh tự làm | Của kênh | 2026-11-10 |
 | VA-09 | Phụ đề SRT 44 dòng / 20 câu (tạo từ `VA-03`): `clips/VA-09_subtitles.srt` (3.114 B) | Kênh tự làm (`D-028`) | Của kênh | 2026-11-10 |
 | VA-10 | Bộ tiếng động từ `Docs/Resources/Audio/SFX/` & `Channel/SFX/` (`SFX-01`..`SFX-06`, `CH-11`) | Thư viện dự án/kênh (`D-039`) | Của kênh | 2026-11-11 |
 | VA-11 | Bản dựng cuối `1080×1920`, BT.709, 30 fps, `33.274.529` B (`31,73 MiB`), `-14.6 LUFS`, `c2pa = 0`: `final/amn8-03-vietnam-covered-jar-v1.mp4` | Kênh tự dựng | Như tài nguyên gốc | 2026-11-11 |
-| VA-12 | Ảnh bình sứ hoa lam nhà Minh (`1917.13`, 1522–66, Cảnh Đức Trấn) bản print 2613×3400: `images/VA-12_ming-jar-1917.13-print.jpg` | Cleveland Open Access (`SRC-276`) | CC0 | 2026-11-10 |
-| VA-13 | Ảnh bình gốm Chu Đậu TK 15 (3273×4549, Bảo tàng Lịch sử Quốc gia Hà Nội): `images/VA-13_chudau-vase-15c.jpg` | Wikimedia Commons / Bảo tàng Lịch sử Quốc gia (`SRC-276`) | CC0 | 2026-11-10 |
-| VA-14 | Ảnh đĩa gốm hoa lam tàu đắm Cù Lao Chàm (5184×3456): `images/VA-14_hoian-shipwreck-dish.jpg` | Wikimedia Commons (`SRC-276`) | CC0 | 2026-11-10 |
-| VA-15 | Ảnh tư liệu phố Bangkok năm 1948 (1111×791): `images/VA-15_bangkok-1948-silom.jpg` | Wikimedia Commons (`SRC-276`) | Miền công cộng (`Public domain`) | 2026-11-10 |
+| VA-12 | Ảnh bình sứ hoa lam nhà Minh (`1917.13`, 1522–66, Cảnh Đức Trấn) bản print 2613×3400: `images/VA-12_ming-jar-1917.13-print.jpg` | Cleveland Open Access (`SRC-290`) | CC0 | 2026-11-10 |
+| VA-13 | Ảnh bình gốm Chu Đậu TK 15 (3273×4549, Bảo tàng Lịch sử Quốc gia Hà Nội): `images/VA-13_chudau-vase-15c.jpg` | Wikimedia Commons / Bảo tàng Lịch sử Quốc gia (`SRC-290`) | CC0 | 2026-11-10 |
+| VA-14 | Ảnh đĩa gốm hoa lam tàu đắm Cù Lao Chàm (5184×3456): `images/VA-14_hoian-shipwreck-dish.jpg` | Wikimedia Commons (`SRC-290`) | CC0 | 2026-11-10 |
+| VA-15 | Ảnh tư liệu phố Bangkok năm 1948 (1111×791): `images/VA-15_bangkok-1948-silom.jpg` | Wikimedia Commons (`SRC-290`) | Miền công cộng (`Public domain`) | 2026-11-10 |
 | VA-25 | Ảnh bìa YouTube Shorts 2160×3840 (9:16, 1.264.353 B): khung cận cảnh hũ gốm `1998.285`, chữ `"A BANGKOK FLEA-MARKET FIND"`: `images/VA-25_thumbnail-bangkok-find.jpg` | Kênh tự làm từ `VA-01`, `VA-02` | Như `VA-01`, `VA-02` | 2026-11-10 |
 
 ---
@@ -141,7 +141,7 @@ By 1950, collector Gordon Mott had acquired this jar at a Bangkok flea market. I
 ---
 
 ## 9. Self-check against the brief and platform rules
-- **Nguyên bản & không rập khuôn (`SRC-189`, `SRC-228`):** Có lập luận giải mã dấu hiệu vật lý (cổ đất mộc, chân đế tô nâu, nét vẽ phóng khoáng) kết hợp bối cảnh lịch sử hạn chế hải vận và nhận định V&A (`SRC-271`).
+- **Nguyên bản & không rập khuôn (`SRC-189`, `SRC-228`):** Có lập luận giải mã dấu hiệu vật lý (cổ đất mộc, chân đế tô nâu, nét vẽ phóng khoáng) kết hợp bối cảnh lịch sử hạn chế hải vận và nhận định V&A (`SRC-285`).
 - **4 phép kiểm bổ sung (thực hiện từ bản 0.2):**
   1. *Claim-strength audit:* Đổi `"in 1950"` $\rightarrow$ `"by 1950"`; `"often assumed"` $\rightarrow$ `"V&A suggests... may even have been traded"`; `"that sudden gap"` $\rightarrow$ `"these restrictions helped create an opening"`.
   2. *Object-specific audit:* Đổi `"northern Vietnam"` $\rightarrow$ `"Vietnamese potters"` / `"VIETNAM · 1500s–1600s"` đúng hồ sơ Cleveland `1998.285`; tách riêng cổ mộc (`bare neck`) và chân đế tô nâu (`iron-brown wash along the ribbed foot`).

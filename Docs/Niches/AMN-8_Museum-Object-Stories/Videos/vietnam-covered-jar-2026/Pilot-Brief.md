@@ -5,14 +5,14 @@
 | Version | 0.2 (2026-11-10): đồng bộ theo S-3 bản 0.2 và bản dựng cuối (`VA-03`, `VA-06`, `VA-09`, `VA-11`, `VA-25`, `Publish-Pack.md`) · 0.1 (2026-11-10) |
 | Status | **Đã dựng xong bản cuối** (`final/amn8-03-vietnam-covered-jar-v1.mp4`) theo S-3 bản **0.2** + Phương án 1 AI disclosure; sẵn sàng đăng |
 | Task | Video 03 của [AMN-8](../../Niche.md) (theo [D-038](../../../../Decisions/D-038_post-without-waiting-three-per-week.md) nhịp ~3 video/tuần, chuẩn bị cho Gate 3/Loạt thử) |
-| Subject | Hiện vật số 2 của [S-1](../../Research/S1_object-shortlist.md): *Covered Jar*, Cleveland `1998.285` (`1998.285`, `.a`, `.b`), Việt Nam, thế kỷ 16–17 (1500s–1600s), `SRC-270` |
+| Subject | Hiện vật số 2 của [S-1](../../Research/S1_object-shortlist.md): *Covered Jar*, Cleveland `1998.285` (`1998.285`, `.a`, `.b`), Việt Nam, thế kỷ 16–17 (1500s–1600s), `SRC-284` |
 | Next step | Owner kiểm tra bản cuối trên điện thoại, mở [Publish-Pack.md](Publish-Pack.md) để đăng lên 3 nền tảng, rồi báo số phút vào [Results.md](Results.md) |
 
 **Hiện vật của video này** (đối chiếu trực tiếp từ 3 góc chụp CC0 của Cleveland Museum of Art):
 
 <img src="images/1998.285_web.jpg" alt="Covered Jar, Vietnam, 1500s-1600s, Cleveland Museum of Art 1998.285" width="320">
 
-*Covered Jar*, Việt Nam, thế kỷ 16–17 (`1500s–1600s`); gốm sành men hoa lam (*stoneware with blue and white decoration*); đường kính 21,8 cm, cao kể cả nắp 23 cm. The Cleveland Museum of Art, số hiệu **1998.285** (`1998.285`, `1998.285.a` thân hũ mở nắp, `1998.285.b` nắp gỗ tiện), [trang hiện vật](https://clevelandart.org/art/1998.285). Ảnh CC0 (`SRC-270`), tải 2026-11-10. Nguồn gốc: được Gordon K. Mott (`1914–1998`, Lakewood, Ohio) mua tại chợ trời Bangkok (Thái Lan) vào hoặc trước năm 1950 (`?–1950`), giữ đến 1998, rồi di tặng bảo tàng Cleveland năm 1998.
+*Covered Jar*, Việt Nam, thế kỷ 16–17 (`1500s–1600s`); gốm sành men hoa lam (*stoneware with blue and white decoration*); đường kính 21,8 cm, cao kể cả nắp 23 cm. The Cleveland Museum of Art, số hiệu **1998.285** (`1998.285`, `1998.285.a` thân hũ mở nắp, `1998.285.b` nắp gỗ tiện), [trang hiện vật](https://clevelandart.org/art/1998.285). Ảnh CC0 (`SRC-284`), tải 2026-11-10. Nguồn gốc: được Gordon K. Mott (`1914–1998`, Lakewood, Ohio) mua tại chợ trời Bangkok (Thái Lan) vào hoặc trước năm 1950 (`?–1950`), giữ đến 1998, rồi di tặng bảo tàng Cleveland năm 1998.
 
 ## At a glance
 | | |
@@ -30,7 +30,7 @@ Trạng thái: Met, Partly, Not yet, Waiting. Tách rõ thành **1.1. Quy tắc 
 ### 1.1. Quy tắc cố định của cả kênh (Channel-wide — áp dụng cho mọi video của `AMN-8`)
 | ID | Requirement (Chuẩn cố định của kênh) | Answers | Check | Status |
 | :--- | :--- | :--- | :--- | :--- |
-| PB-1 | Kịch bản tổng hợp ít nhất hai nguồn ngoài bản ghi của bảo tàng, có góc riêng; không câu nào diễn lại thẻ mô tả | R-14, R-17, A10, C5 b, DS-3, CH-6 | So từng câu với bản ghi Cleveland (`SRC-270`) | Met trong kịch bản: kết hợp `SRC-271` (V&A), `SRC-272` (`Vietnamese_ceramics`), `SRC-274` (`Haijin`), `SRC-275` (MIA) |
+| PB-1 | Kịch bản tổng hợp ít nhất hai nguồn ngoài bản ghi của bảo tàng, có góc riêng; không câu nào diễn lại thẻ mô tả | R-14, R-17, A10, C5 b, DS-3, CH-6 | So từng câu với bản ghi Cleveland (`SRC-284`) | Met trong kịch bản: kết hợp `SRC-285` (V&A), `SRC-286` (`Vietnamese_ceramics`), `SRC-288` (`Haijin`), `SRC-289` (MIA) |
 | PB-2 | Mỗi dữ kiện truy được về một dòng F-n có nguồn; điều chưa chắc ghi là chưa chắc hoặc bỏ | R-8, CH-7 | Bảng dữ kiện S-3 §1 | Met: `F-1` đến `F-10` (S-3 §1) |
 | PB-3 | Câu mở trong khoảng 2 giây đầu đặt một câu hỏi hoặc khoảng trống tò mò về vật trên khung hình lớn rõ cho điện thoại; không lặp kiểu câu mở của video liền trước | CR-43, KPI-1, DS-6 (PSY-4), R-16, AX-1 | Đọc câu mở, kiểm khung hình 0–2s; so với Video 01 & 02 | Met: mở đầu trên hũ gốm tràn màn hình dọc (rút kinh nghiệm `SRC-269`), đặt nghịch lý *"By 1950, an American collector had acquired this jar at a Bangkok flea market... looks like Chinese porcelain"* |
 | PB-4 | Dài trên 60 và dưới 180 giây; có một chỗ ngoặt ở giữa | KPI-2, C5 e, CH-8 | Đo file giọng & bản cuối | Met: giọng `99,16 s` + `4,0 s` thẻ kết = `103,70 s` (nằm gọn trong 61–180 giây) |
@@ -39,7 +39,7 @@ Trạng thái: Met, Partly, Not yet, Waiting. Tách rõ thành **1.1. Quy tắc 
 | PB-7 | Không có hình AI trông như ảnh chụp thật; khai báo AI và không giữ C2PA theo D-018, D-031, D-033 | C5 d, C5 e, R-6, AX-8, CH-9 | Kiểm từng hình; `grep -c -a c2pa` = 0 | Met trên `VA-11`: chỉ dùng ảnh CC0 + bản đồ Natural Earth + đồ họa phẳng; `c2pa = 0` |
 | PB-10 | Một file xuất cho ba nền tảng, không watermark hay logo; có `Publish-Pack.md` khớp quy tắc `AX` trên điện thoại | C5 e, C5 f, KPI-6, A8, CH-5 | `check_docs.py` (mục 7d) | Met: đã lập [Publish-Pack.md](Publish-Pack.md) cho đủ 3 nền tảng từ một file `.mp4` |
 | PB-11 | Ghi bảo tàng là nguồn ảnh kèm 5 dấu hiệu tin cậy (D-033); không dùng logo hay tên bảo tàng như lời bảo trợ | C1, C7, DS-1 (SRC-127), AX-8, CH-9 | Đọc mô tả video và thẻ đầu/cuối | Met: 0–3s góc trên phải + thẻ kết 4s cuối (`Images: CC0 · Narration: AI voice`) + khối mô tả `Publish-Pack.md` |
-| PB-12 | Chỉ dùng ảnh CC0, ảnh miền công cộng đã kiểm giấy phép và hình tự làm | C1, C7 (D-014), CH-6 | Sổ tài nguyên S-3 §7 | Met: ảnh bảo tàng `1998.285`, `.a`, `.b` (`SRC-270`), đối chiếu `VA-12` (`1917.13`), `VA-13`, `VA-14` đều là CC0 và `VA-15` là Public domain (`SRC-276`); bản đồ từ Natural Earth (`D-022`) |
+| PB-12 | Chỉ dùng ảnh CC0, ảnh miền công cộng đã kiểm giấy phép và hình tự làm | C1, C7 (D-014), CH-6 | Sổ tài nguyên S-3 §7 | Met: ảnh bảo tàng `1998.285`, `.a`, `.b` (`SRC-284`), đối chiếu `VA-12` (`1917.13`), `VA-13`, `VA-14` đều là CC0 và `VA-15` là Public domain (`SRC-290`); bản đồ từ Natural Earth (`D-022`) |
 | PB-13 | Owner ghi số phút từng khâu của mình; trợ lý ghi thời gian máy chạy | R-18, KPI-7, C3 (D-032) | [Results §1, §2](Results.md) | Waiting: máy chạy đã ghi; chờ owner báo số phút các khâu của mình |
 | PB-14 | Giọng nằm trong gói ElevenLabs Starter đã duyệt (Nichalia Schwartz, Eleven v4) | R-4, C2, DS-5 (D-006, D-025), CH-8 | Số ký tự kịch bản | Met: `1.425` ký tự (`233` từ), đã tạo `clips/VA-03_voice.mp3` |
 | PB-15 | Kiểm 2 lăng kính (dữ kiện & chính sách; người xem & biên tập) tối đa 2 vòng trước khi owner xem (tự kiểm theo D-041) | R-17, C5 c, D-035, D-041, CH-7 | S-3 §9, §10 | Met: trợ lý tự kiểm đủ 2 lăng kính và ghi rõ ở S-3 §10 (nêu rõ không chạy agent độc lập theo D-041) |
@@ -56,7 +56,7 @@ Trạng thái: Met, Partly, Not yet, Waiting. Tách rõ thành **1.1. Quy tắc 
 ### 1.2. Quy tắc theo Loại Hiện vật & Riêng của Video 03 (`vietnam-covered-jar-2026` — không chép máy móc sang Video 04)
 | ID | Requirement (Riêng của Hũ gốm Việt Nam `1998.285`) | Answers | Check | Status |
 | :--- | :--- | :--- | :--- | :--- |
-| PB-8 | **[Riêng Video 03 — Ranh giới dữ kiện, tránh suy diễn]** Không suy đoán bên trong hũ từng đựng gì (thuốc, dầu hay tro cốt) và không bịa niên đại/nguồn gốc cho chiếc nắp gỗ (`1998.285.b`) vì hồ sơ Cleveland (`SRC-270`) không ghi. Với câu chuyện gốm Việt được bán dưới danh nghĩa đồ Trung Quốc, bám sát diễn đạt dè dặt của V&A (`SRC-271`: *"may also have been traded to less discerning clients as Chinese wares"*). | R-15, CH-7 | Đối chiếu từng câu S-3 §2 với S-3 §1 | Met |
+| PB-8 | **[Riêng Video 03 — Ranh giới dữ kiện, tránh suy diễn]** Không suy đoán bên trong hũ từng đựng gì (thuốc, dầu hay tro cốt) và không bịa niên đại/nguồn gốc cho chiếc nắp gỗ (`1998.285.b`) vì hồ sơ Cleveland (`SRC-284`) không ghi. Với câu chuyện gốm Việt được bán dưới danh nghĩa đồ Trung Quốc, bám sát diễn đạt dè dặt của V&A (`SRC-285`: *"may also have been traded to less discerning clients as Chinese wares"*). | R-15, CH-7 | Đối chiếu từng câu S-3 §2 với S-3 §1 | Met |
 | PB-9 | **[Riêng Video 03 — Mạch Việt Nam & biến đa dạng]** Đưa mạch Việt Nam (`DS-2`, `DS-10`) quay trở lại sau Video 02 (Nhật Bản), đổi sang loại vật mới hoàn toàn là gốm men hoa lam để đáp ứng `R-16`. | R-16, DS-2, DS-10 | S-1 #2; đối chứng KPI với Video 01, 02 | Met |
 | PB-24 | **[Riêng Video 03 — Đồ họa minh họa lời hứa]** Mọi hình ảnh hứa trong lời đọc đều có đồ họa đối chiếu thật: (1) SC-4: hình vẽ kích thước tỷ lệ thực `23 CM HIGH × 21.8 CM DIAMETER` (`VA-07`); (2) SC-5 & SC-6: bản đồ địa lý miền công cộng (`VA-06`, Natural Earth) đánh dấu đủ 4 vùng khảo cổ/tàu đắm được nhắc (Hội An, miền trung Thái Lan, Java, Nhật Bản) dưới nhãn phân bố khảo cổ (không vẽ đường nối thành lộ trình của hũ); (3) SC-8: thẻ Provenance `MADE IN VIETNAM (1500s–1600s) → BANGKOK BY 1950 → CLEVELAND, 1998` (`VA-08`). | AX-6, CH-8 | Kiểm trên bản dựng & `stills` | Met |
 | PB-25 | **[Riêng Video 03 — Tiêu đề]** Nhấn thẳng nghịch lý nguồn gốc & Insight (tưởng gốm Trung Quốc nhưng là gốm Việt Nam từ chợ trời Bangkok): *"It Looked Chinese. A Flea-Market Jar Was Vietnamese"*. | AX-1, AX-7, KPI-1 | Chốt tại `Publish-Pack.md` | Met (`Publish-Pack.md` §1.1) |
@@ -89,7 +89,7 @@ Trạng thái: Met, Partly, Not yet, Waiting. Tách rõ thành **1.1. Quy tắc 
 | R-8 | PB-2, PB-17 |
 | R-12, A12 | PB-16 |
 | R-14, R-17, A10, DS-3 | PB-1, PB-6, PB-15, PB-21 |
-| R-15, DS-7 | PB-8; nguồn gốc trước 1970 đã kiểm sạch ở `S-1` (mua ở Bangkok 1950, tặng bảo tàng 1998, `SRC-270`) |
+| R-15, DS-7 | PB-8; nguồn gốc trước 1970 đã kiểm sạch ở `S-1` (mua ở Bangkok 1950, tặng bảo tàng 1998, `SRC-284`) |
 | R-16 | PB-3, PB-9, PB-21 |
 | R-18 | PB-13 |
 | R-19 | PB-20 |

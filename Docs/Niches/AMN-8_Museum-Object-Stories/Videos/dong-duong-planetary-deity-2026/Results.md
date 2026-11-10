@@ -60,7 +60,7 @@ Owner nghe năm giọng và chọn Nichalia Schwartz (2026-11-05, D-025); điể
 ## 3. Số liệu sau e.g. 7 ngày (KPI-1 đến KPI-4)
 | Nền tảng | Lượt xem | KPI-1 ở lại sau giây đầu | KPI-2 thời lượng xem trung bình (%) | KPI-3, KPI-4 trên 1.000 lượt xem |
 | :--- | :--- | :--- | :--- | :--- |
-| YouTube Shorts | | | | |
+| YouTube Shorts | 156 (đăng 2026-11-07, đọc 2026-11-10, khoảng 3 ngày; SRC-273) | Cả kênh 62,7% ở lại (SRC-275); suy ra riêng video này khoảng 57–62% (từ giờ xem và thời lượng trung bình, giả định A20; chưa phải số đo) | 56,0% theo Studio (1:02 trên 1:52), nhưng Studio có vẻ chỉ tính lượt ở lại (A20); tính mọi lượt xem: 1,6 giờ chia 156 lượt khoảng 37 giây, tức khoảng 33% (SRC-276) | Chưa tách theo video; cả kênh +2 sub trên 412 lượt xem 28 ngày, khoảng 4,9 sub trên 1.000 lượt xem (hai video cộng lại, mẫu rất nhỏ; SRC-273) |
 | TikTok | | | | |
 | Facebook Reels | | | | |
 
