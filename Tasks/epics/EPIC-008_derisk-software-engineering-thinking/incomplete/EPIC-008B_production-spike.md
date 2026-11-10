@@ -35,7 +35,7 @@ Kiểm giả định trước, sản xuất sau (D-041). Ước tính ghi rõ l�
 `python3 .github/scripts/check_docs.py`; đọc đối chiếu với tiêu chí ở §3.
 
 ## Resume
-- **Last verified (2026-11-10):** hai nguyên mẫu Manim dựng xong ([S-1](../../../../Docs/Niches/AMN-11_Software-Engineering-Thinking/Research/S1_animation-spike.md)), bản dựng thử không tiếng ở `Docs/Niches/AMN-11_Software-Engineering-Thinking/Research/S1/`; tiêu chí 4 chỉ đo Manim, hai phương án khác là ước tính.
+- **Last verified (2026-11-10):** hai nguyên mẫu Manim dựng xong ([S-1](../../../../Docs/Niches/AMN-11_Software-Engineering-Thinking/Research/S1_animation-spike.md)), bản dựng thử không tiếng ở `Docs/Niches/AMN-11_Software-Engineering-Thinking/Research/S1/`; tiêu chí 4 đo Manim và Motion Canvas (demo theo yêu cầu owner, SRC-267); phương án mở rộng công cụ dựng hiện có là ước tính.
 - **Unchecked:** tiêu chí 5 (owner chọn công cụ).
 - **Blocker:** chờ owner chọn công cụ.
 - **Next action:** ghi decision record khi owner chọn; rồi EPIC-008C.

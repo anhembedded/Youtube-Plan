@@ -124,6 +124,7 @@ Các trang web dùng làm nguồn (`Docs/README.md` §7) được tải về ng�
 | SRC-261 | https://topdev.vn/TopDev_VietnamITMarketReport2023_VietnamTechTalentsReport.pdf | 200 | .txt | 16ba5b6c28b84518 |
 | SRC-262 | https://metr.org/blog/2026-02-24-uplift-update/ | 200 | .txt | 2b937adf37179aa6 |
 | SRC-263 | https://support.google.com/youtube/answer/13429240 | 200 | .txt | b278c9c64f3cfcf4 |
+| SRC-266 | https://registry.npmjs.org/@motion-canvas/core ; https://pypi.org/pypi/manim/json | 200 | .txt | (dữ liệu sổ đăng ký, không lưu HTML) |
 
 **Không tải được:** SRC-61 (Bigsby, HTTP 403), SRC-63 (Oosterwijk, bị chặn), SRC-16 (AdSense Terms: chỉ có bộ chọn quốc gia), SRC-19 (Transparency Report: chỉ có khung JavaScript), SRC-29 (Midjourney: HTTP 403). Các nguồn này vẫn chỉ là link trong sổ nguồn; xem lại bằng trình duyệt.
 

@@ -16,7 +16,7 @@ Trang theo dõi cho owner (tự sinh từ các sổ): [Docs/Status.md](Status.md
 | Việc | Phương án | Khuyến nghị | Hỏi ngày |
 | :--- | :--- | :--- | :--- |
 | AMN-11: khi nào tạo kênh riêng (EPIC-008A tiêu chí 5); mời 5–10 người làm kỹ thuật nghe thử giọng (EPIC-008C) | Tạo trước video thử đầu; hoặc sau khi có ba video | Tạo trước video thử đầu | 2026-11-10 |
-| AMN-11: chọn công cụ hoạt hình sau kiểm thử ([S-1](Niches/AMN-11_Software-Engineering-Thinking/Research/S1_animation-spike.md)) | Manim; mở rộng công cụ dựng hiện có; Motion Canvas | Manim | 2026-11-10 |
+| AMN-11: chọn công cụ hoạt hình sau kiểm thử Manim và Motion Canvas ([S-1](Niches/AMN-11_Software-Engineering-Thinking/Research/S1_animation-spike.md)) | Manim; Motion Canvas; ghép hai công cụ | Manim cho loạt thử | 2026-11-10 |
 | Ảnh chụp thông số kênh YouTube, để kiểm theo [Discover thông số](Niches/AMN-8_Museum-Object-Stories/Research/YouTube-Channel-Settings.md) (EPIC-006C tiêu chí 4) | Gửi ảnh chụp; hoặc bỏ qua bước kiểm | Gửi ảnh chụp: thiết lập sai (ví dụ "made for kids") khó sửa sau khi đăng | 2026-11-05 |
 
 Đã trả lời ngày 2026-11-04: PRO-002 điểm 4, Q-016, đường kiếm tiền (giữ tới Plan), AMN-5 và AMN-7 ([D-016](Decisions/D-016_owner-queue-follow-recommendations.md)).
@@ -59,7 +59,7 @@ Trang theo dõi cho owner (tự sinh từ các sổ): [Docs/Status.md](Status.md
 | [Hồ sơ chính thức của kênh AMN-8 (CH-1..CH-10, AX-1..AX-12)](Niches/AMN-8_Museum-Object-Stories/Channel/README.md) | 3 De-risk (AMN-8) | 1.0: tách hồ sơ chính thức khỏi `Research/` (D-024..D-036, SRC-240) |
 | [Discover AMN-11 Tư duy kỹ sư phần mềm thời AI](Niches/AMN-11_Software-Engineering-Thinking/Research/Discover.md) | 2 Discover (AMN-11) | 0.5: Gate 2 PASS vào De-risk có điều kiện (D-041) |
 | [Hồ sơ chính thức của kênh AMN-11 (CH-1..CH-6, AX-1..AX-9)](Niches/AMN-11_Software-Engineering-Thinking/Channel/README.md) | 3 De-risk (AMN-11) | 1.0: lập khi qua Gate 2 (D-041) |
-| [AMN-11 S-1 Kiểm thử kỹ thuật hoạt hình](Niches/AMN-11_Software-Engineering-Thinking/Research/S1_animation-spike.md) | 3 De-risk (AMN-11) | 1.0: Manim, deep copy và shallow copy; chờ owner chọn công cụ |
+| [AMN-11 S-1 Kiểm thử kỹ thuật hoạt hình](Niches/AMN-11_Software-Engineering-Thinking/Research/S1_animation-spike.md) | 3 De-risk (AMN-11) | 1.1: Manim và Motion Canvas, deep copy và shallow copy; chờ owner chọn công cụ |
 | [S-1 AMN-8: danh sách 20 hiện vật](Niches/AMN-8_Museum-Object-Stories/Research/S1_object-shortlist.md) | 3 De-risk (AMN-8, EPIC-006A) | Done (2026-11-04): A11 Holds |
 | [Discover tên kênh AMN-8](Niches/AMN-8_Museum-Object-Stories/Research/Channel-Name.md) | 3 De-risk (AMN-8, EPIC-006G) | 0.1: chờ owner chọn |
 | [Discover hình kênh AMN-8](Niches/AMN-8_Museum-Object-Stories/Research/Channel-Art.md) | 3 De-risk (AMN-8, EPIC-006H) | 0.1: bản nháp, chờ owner chọn |
@@ -512,6 +512,8 @@ Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. R
 | SRC-263 | YouTube Help, "Overview of the expanded YouTube Partner Program" — https://support.google.com/youtube/answer/13429240 và "YouTube Partner Program overview & eligibility" — https://support.google.com/youtube/answer/72851 : bậc mở rộng 500 người đăng ký, 3 video công khai trong 90 ngày, 3.000 giờ xem trong 12 tháng hoặc 3 triệu lượt xem Shorts trong 90 ngày; chia doanh thu quảng cáo 1.000 người đăng ký, 4.000 giờ xem trong 12 tháng hoặc 10 triệu lượt xem Shorts trong 90 ngày; lưu ở `Docs/Evidence/SRC-263.txt` | Chính sách nền tảng | Kiểm tra 2026-11-10 |
 | SRC-264 | Owner trong chat: *"update plan theo review này, và ko cần sonet review nữa, cho đến khi toi chỉ định"*, kèm bản review bên ngoài của Discover AMN-11 0.4 (8,3/10; PASS vào De-risk có điều kiện; FIX-01 đến FIX-14; lộ trình De-risk sáu bước; nêu kinh nghiệm phần mềm nhúng của owner). Dữ kiện mới trong bản review đã kiểm ở SRC-261 đến SRC-263, trừ mẫu số 73% của Stack Overflow 2026 | The owner | 2026-11-10 |
 | SRC-265 | Owner trong chat: *"OK duyệt ngưỡng, làm bước 2 đi. mà tại sao là race condition? tui muôn deepcopy vs shllow copy được ko? có nhiều người chỉ hiểu nó là copy luôn memory, nhưng thực chất là có thể là webscjet hoặc các tài nguyên khác v.v.. tui định giật tít bằng chủ để này, bạn có quyền bác bỏ"* | The owner | 2026-11-10 |
+| SRC-266 | npm registry (@motion-canvas/core) và PyPI (manim): Motion Canvas 3.17.2 phát hành 14/12/2024, chưa có bản mới; Manim 0.22.1 phát hành 27/10/2026; cả hai MIT; lưu ở `Docs/Evidence/SRC-266.txt` | Sổ đăng ký gói chính thức | Kiểm tra 2026-11-10 |
+| SRC-267 | Owner trong chat: *"làm 1 demo tương tự với Motion Canvas xem, nhưung phải nhấn mạng là sự khác biệt điểm mạng của công cụ này"* | The owner | 2026-11-10 |
 | SRC-74 | Podcastor, "How to Start a True Crime YouTube Channel" — https://podcastor.ai/blog/how-to-start-a-true-crime-youtube-channel | Hướng dẫn của công ty bán công cụ (Assumption) | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-74.txt); nguồn an toàn hơn và cảnh báo AP, Reuters |
 
 ## 8. Case studies (Hồ sơ tình huống thực chiến)
