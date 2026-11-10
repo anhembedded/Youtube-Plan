@@ -387,7 +387,7 @@ def text(txt, kind, x0=SAFE_L, x1=SAFE_R, cy=TITLE_CY, size=None):
             f = ImageFont.truetype(BOLD(), size); lines = _wrap(txt, f, x1 - x0, d)
             if len(lines) <= 2 or size <= 60: break
             size -= 6
-        lh = size * 1.15; top = cy - lh * len(lines) / 2
+        lh = size * (1.54 if len(lines) > 1 and any(c.isalpha() and ord(c) > 127 for c in txt) else 1.15); top = cy - lh * len(lines) / 2
     else:
         f = ImageFont.truetype(REG(), SUB_SIZE); lines = _wrap(txt, f, x1 - x0, d); lh = SUB_SIZE * 1.3
         if len(lines) == 2: lines = _balance(txt, f, x1 - x0, d)   # no one-word orphan on the second line (review of video 02 v6)

@@ -4,8 +4,8 @@
 | :--- | :--- |
 | Video | `AMN-8`, bản tiếng Việt của video 03 — [S3_script_vi.md](S3_script_vi.md) (`D-048`, `EPIC-006K`) |
 | Nền tảng | **TikTok** (bản tiếng Anh đăng riêng YouTube Shorts & Facebook Reels ở [Publish-Pack.md](../Publish-Pack.md)) |
-| Trạng thái đăng | Chưa đăng — đã dựng xong bản [`v1`](final/amn8-03-vietnam-covered-jar-vi-v1.mp4) (`d26cfc6075c7`, `-14,8 LUFS`, `c2pa=0`); chờ owner xem trên điện thoại → đăng TikTok |
-| File tải lên | [`final/amn8-03-vietnam-covered-jar-vi-v1.mp4`](final/amn8-03-vietnam-covered-jar-vi-v1.mp4) (`39,4 MiB`, `134,77 s`) + phụ đề [`VA-09_subtitles_vi.srt`](VA-09_subtitles_vi.srt) (`53` cues) |
+| Trạng thái đăng | Chưa đăng — đã kiểm lại xong bản [`v2`](final/amn8-03-vietnam-covered-jar-vi-v2.mp4) (`e2df8acd437f`, đạt kiểm bản dựng, `-14,8 LUFS`, `c2pa=0`; bản `v1` giữ nguyên tại `vi/final/`); chờ owner xem trên điện thoại → đăng TikTok |
+| File tải lên | [`final/amn8-03-vietnam-covered-jar-vi-v2.mp4`](final/amn8-03-vietnam-covered-jar-vi-v2.mp4) (`40,0 MiB`, `134,77 s`) + phụ đề [`VA-09_subtitles_vi.srt`](VA-09_subtitles_vi.srt) (`53` cues) |
 
 ---
 
