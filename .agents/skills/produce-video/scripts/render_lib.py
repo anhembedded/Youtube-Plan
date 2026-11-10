@@ -491,6 +491,23 @@ def subs(vo, dur):
         cur = t
         if w_[-1] in '.,:;?"' and len(cur) >= 20: chunks.append(cur); cur = ''
     if cur: chunks.append(cur)
+    # Never flash a short orphan chunk (< 0.8 s, TX-3): merge or rebalance with neighbor.
+    while len(chunks) >= 2:
+        tot = sum(len(c) for c in chunks) or 1
+        bad = next((i for i, c in enumerate(chunks) if dur * len(c) / tot < 0.8), None)
+        if bad is None: break
+        j = bad - 1 if bad > 0 else 0
+        merged = chunks[j] + ' ' + chunks[j + 1]
+        if len(merged) <= 68:
+            chunks[j:j + 2] = [merged]
+        else:
+            ws = merged.split()
+            best = min(range(1, len(ws)), key=lambda k: abs(len(' '.join(ws[:k])) - len(' '.join(ws[k:]))))
+            cand = [' '.join(ws[:best]), ' '.join(ws[best:])]
+            if min(len(cand[0]), len(cand[1])) * dur / tot >= 0.8:
+                chunks[j:j + 2] = cand
+            else:
+                chunks[j:j + 2] = [merged]
     tot = sum(len(c) for c in chunks); out, t0 = [], 0.
     for c in chunks:
         t1 = t0 + dur * len(c) / tot; out.append((t0, t1, c)); t0 = t1

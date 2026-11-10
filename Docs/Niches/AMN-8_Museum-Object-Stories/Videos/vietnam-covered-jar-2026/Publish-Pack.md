@@ -11,7 +11,7 @@
 ## At a glance — File cần lấy để tải lên & Truy vết Góc nhìn Người xem (`AX` & `SRC`)
 | Hạng mục | Giá trị / Đường dẫn file | Căn cứ & Góc nhìn người xem (`AX-n`, `SRC-n`) |
 | :--- | :--- | :--- |
-| **File video cuối (`.mp4`)** | `final/amn8-03-vietnam-covered-jar-v1.mp4` | 1080×1920, H.264, BT.709, 30 fps, ≈ −14 LUFS, không C2PA (`grep -c -a c2pa` = 0, `D-033`) |
+| **File video cuối (`.mp4`)** | `final/amn8-03-vietnam-covered-jar-v2.mp4` | 1080×1920, H.264, BT.709, 30 fps, `-14.6 LUFS`, không C2PA (`0`, `D-033`, bản `v1` giữ nguyên tại `final/`) |
 | **File phụ đề (`.srt`)** | `clips/VA-09_subtitles.srt` | Giúp người xem tắt tiếng hoặc nghe tên riêng tiếng Việt (*Hội An*) vẫn hiểu trọn vẹn (`AX-10`, `SRC-206`) |
 | **Ảnh bìa 9:16 (`.jpg`)** | `images/VA-25_thumbnail-bangkok-find.jpg` | Tiêu đề `"A BANGKOK FLEA-MARKET FIND"` đặt gọn trên nền tối phía trên thân hũ, không cắt nắp gỗ (`AX-1`, `SRC-204`) |
 | **Quy tắc chống quên `AX` trên điện thoại** | Kiểm cơ học bởi `check_docs.py` | 1. **Title (`AX-1`, `AX-7`, `SRC-204`):** Hiển thị trọn ý cốt lõi trong ~50–55 ký tự đầu trên màn hình điện thoại.<br>2. **Caption TikTok/Reels (`AX-1`, `AX-8`, `D-029`):** Dòng 1 dài **≤ 90 ký tự** để không cần bấm `...more` (tránh bung hộp chữ che mất phụ đề `y = 1460`); phần nguồn và `"Narration: AI voice"` tách xuống dưới sau 1 dòng trống.<br>3. **Pinned Comment (`AX-9`, `AX-8`, `D-033`):** Tách **2 đoạn riêng biệt** (Đoạn 1 là câu hỏi kết thúc bằng dấu `?` cho `AX-9`; cách 1 dòng trống đến Đoạn 2 ghi nguồn và lời mời sửa lỗi cho `AX-8`).<br>4. **Tags YouTube (`SRC-204`):** Chỉ điền các từ dễ gõ sai chính tả hoặc tên riêng không dấu theo hướng dẫn của YouTube. |
