@@ -1,0 +1,18 @@
+SRC-279: EBU R 128 v5 (11/2023), chuẩn đo độ lớn tiếng
+URL: https://tech.ebu.ch/docs/r/r128.pdf
+Ngày tải: 2026-11-10 (curl, kiểm TLS bình thường)
+Ghi chú: văn bản trích tự động, chỉ giữ đoạn dùng; xem trang gốc để đọc đủ.
+
+ Revised                August 2011       V2; relative gate changed from −8 to −10 LU
+                        June 2014         V3; Target level (−23 LUFS) tolerance changed to
+                                          ± 0.5 LU (except Live-programmes)
+                        August 2020       V4; Tolerances updates and references to R 128 s1 and
+                        November 2023     V5; References to R 128 s3, s4 and Tech 3401 added
+   the measures LU (Loudness Unit) and LUFS (Loudness Units, referenced to Full Scale)1;
+h) that the Programme Loudness Level shall be normalised to a Target Level of −23.0 LUFS. Where
+   of ±1.0 LU is permitted. A broadcaster should ensure that a deviation from the Target Level towards
+   tolerance of ±0.2 LU is allowed in order to take account of measurement errors;
+   −23.0 LUFS on purpose. This exception shall be clearly indicated to ensure that such a lower
+  LUFS’ is equivalent to ‘LKFS’ (which is used in ITU-R BS.1770). The EBU uses ‘LUFS’ which is compliant with
+m) and that the True Peak Level of a programme shall not exceed −1 dBTP (dB True Peak) during
+                                      Programme Loudness Level is the value (in LUFS) of Programme

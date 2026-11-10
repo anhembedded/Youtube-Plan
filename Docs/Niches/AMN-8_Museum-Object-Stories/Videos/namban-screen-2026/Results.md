@@ -86,3 +86,16 @@ Giây từng cảnh đo thực tế từ phụ đề `VA-09` (117,3 giây lời 
 
 ## 4. Biến gây nhiễu
 TODO → De-risk phase: như video 01 (Results §4 của video 01); thêm: văn phong mới (D-034), độ dài 120,7 giây so với 111,2 giây, tiêu đề khác dạng. Video 02 không đủ để kết luận về văn phong; văn phong thử ở loạt thử (Plan).
+
+## 5. Kiểm bản dựng (review-video)
+Tự kiểm của trợ lý, không có người kiểm độc lập (D-041). Âm thanh chỉ đo bằng máy, chưa nghe; giao diện ứng dụng chưa xem (việc của owner, Editor-Brief §8).
+
+| Bản | sha256 (12 ký tự đầu) | Ngày | Kết luận | P0 / P1 / P2 |
+| :--- | :--- | :--- | :--- | :--- |
+| v10 (`final/amn8-02-namban-screen-v10.mp4`, 47,0 MiB, 120,7 giây) | `36a87f54c005` | 2026-11-10 | Đạt phần đo (kích thước, loudness −14,7 LUFS, đỉnh −4,3 dBTP, không khung đen, không nháy); có lỗi bố cục chữ và thiếu thẻ màu | 0 / 1 / 2 |
+
+- **P1, giây 104 (TX, đã xem khung đủ kích thước):** dòng chú thích "Shown here: the c. 1600 original in Cleveland" nằm kẹp giữa hai dòng của tiêu đề "THE COPY →" và "NAGASAKI"; chữ chồng lên chữ. Sửa ở lớp `segments.py` (tách vị trí chú thích khỏi tiêu đề), rồi chạy lại `check`.
+- **P2 (TE-4):** thẻ màu chỉ có ma trận bt709; thiếu `color_primaries` và `color_trc` (video 01 v5 có đủ ba thẻ). Lớp sửa: đường xuất bản cuối; `render_lib.py` `encode` đã ghi đủ ba thẻ, nên bản v10 có vẻ xuất bằng đường khác. Chỉ là thẻ, không đổi điểm ảnh.
+- **P2 (IM, từ ảnh tổng hợp, chưa xem đủ kích thước):** các cảnh đặt tranh ngang trọn bề rộng (giây 32–36, 68, 88–92, 104, 120) để dải tối lớn ở nửa dưới khung; nhãn nhỏ của thẻ tỷ lệ (giây 32–36) có thể dưới 40 px.
+- **Cần xem lại (REVIEW):** tốc độ đọc phụ đề của file SRT nguồn vượt 20 ký tự mỗi giây ở bốn dòng (số 4: 26,5; 22: 24,1; 30: 20,4; 46: 21,0), nhưng chữ gắn cứng được cắt nhỏ hơn nên phải xem trên khung; 4 đoạn hình đứng yên 1,5 đến 2,7 giây (giây 14, 32, 37, 113) là các đoạn giữ hình có chủ ý, chưa đối chiếu với kịch bản.
+

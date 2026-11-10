@@ -23,7 +23,7 @@ flowchart TD
 ## 2. When a Skill Is Right
 - **Create one** only for a repeatable multi-step workflow with a clear start and end (e.g. creating an epic, doing a task).
 - **Not a skill:** a static constraint belongs in `.agents/rules/*.md`; one-off work belongs in `Tasks/`.
-- **Existing skills** to reuse before writing a new one: `Project-Manager`, `create-epic`, `execute-task`, `create-skill`, `discover-niche`, `systems-thinking`, `produce-video`, `documentary-script-review`.
+- **Existing skills** to reuse before writing a new one: `Project-Manager`, `create-epic`, `execute-task`, `create-skill`, `discover-niche`, `systems-thinking`, `produce-video`, `documentary-script-review`, `review-video`.
 
 ## 3. Authoring Steps
 1. **Folder:** `.agents/skills/<name>/`, lowercase kebab-case verb-noun (e.g. `create-epic`).
