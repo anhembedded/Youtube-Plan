@@ -1,0 +1,19 @@
+SRC-265: Ảnh chụp màn hình phân tích số liệu thực tế (Analytics) video thử 02 (Namban screen) sau khi đăng thử nghiệm bản v9 (owner gửi ngày 2026-11-07).
+
+1. Bối cảnh:
+- Video được đăng thử nghiệm với tiêu đề: "Around 1600, a Japanese screen showed the Portuguese arriving. Look who w..."
+- Bản đăng là bản dựng v9 (bắt đầu bằng khung hình toàn cảnh WIDE ch=6044, hai bình phong chiếm 51% chiều cao khung hình 9:16, hơn 300 nhân vật hiển thị ở kích thước ~10px).
+
+2. Số liệu đo lường thực tế (sau ~2 giờ đăng):
+- Video views: 18 lượt xem
+- Total play time: 0h:00m:10s
+- Average watch time (Thời gian xem trung bình): 3.54 giây
+- Watched full video (Tỷ lệ xem hết video): 0%
+- New followers: 0
+- Tương tác: 0 Likes, 0 Comments, 0 Shares, 0 Saves
+- Đồ thị lượt xem theo giờ: 0h (0) -> 1h (0) -> 2h (3 lượt/giờ)
+
+3. Ý nghĩa thực nghiệm đối với hệ thống và bài học sản phẩm (AX-1, AX-2, KPI-1):
+- Xác nhận bằng số liệu thực tế giả thuyết của owner: người xem video ngắn trên điện thoại rời đi (swipe away) ngay sau 2 - 3,5 giây nếu hình ảnh mở đầu quá nhỏ, nhiều chi tiết rối rắm không có điểm nhấn nhận thức rõ ràng.
+- Trung bình người xem chỉ nán lại 3,54 giây — đúng lúc câu mở đầu vừa dứt và chuẩn bị chuyển sang SC-2. Do không nhìn rõ được nhân vật nào là "Southern Barbarians" trong bức tranh toàn cảnh thu nhỏ, người xem không đủ kiên nhẫn để đợi đến cú zoom.
+- Đây là cơ sở thực nghiệm vững chắc chứng minh quyết định làm bản v10 (bắt đầu thẳng bằng cú lướt cận cảnh đường phố Nagasaki ch=1600, nhân vật to gấp 4 lần, nhận diện rõ nét ngay từ 0.0s) là hoàn toàn chính xác để giải quyết nút thắt giữ chân người xem (Hook Retention Bottleneck).

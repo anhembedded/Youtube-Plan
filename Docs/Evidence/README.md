@@ -121,6 +121,9 @@ Các trang web dùng làm nguồn (`Docs/README.md` §7) được tải về ng�
 | SRC-257 | https://www.youtube.com/results?hl=vi&gl=VN | 200 | .tsv | b24a1bad09284848 |
 | SRC-258 | https://www.youtube.com/results?hl=en&gl=US | 200 | .tsv | ade310481552cb1d |
 | SRC-259 | https://raw.githubusercontent.com/ManimCommunity/manim/main/LICENSE | 200 | .txt | c6a922fc1cfaed7a |
+| SRC-261 | https://topdev.vn/TopDev_VietnamITMarketReport2023_VietnamTechTalentsReport.pdf | 200 | .txt | 16ba5b6c28b84518 |
+| SRC-262 | https://metr.org/blog/2026-02-24-uplift-update/ | 200 | .txt | 2b937adf37179aa6 |
+| SRC-263 | https://support.google.com/youtube/answer/13429240 | 200 | .txt | b278c9c64f3cfcf4 |
 
 **Không tải được:** SRC-61 (Bigsby, HTTP 403), SRC-63 (Oosterwijk, bị chặn), SRC-16 (AdSense Terms: chỉ có bộ chọn quốc gia), SRC-19 (Transparency Report: chỉ có khung JavaScript), SRC-29 (Midjourney: HTTP 403). Các nguồn này vẫn chỉ là link trong sổ nguồn; xem lại bằng trình duyệt.
 

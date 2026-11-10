@@ -1,11 +1,11 @@
 # EPIC-007 — Discover ngách Tư duy kỹ sư phần mềm thời AI (AMN-11)
 
-- **Status:** 🟡 In progress — Discover mỏng 0.4 đã kiểm độc lập hai lần; chờ owner duyệt Gate 2
+- **Status:** ✅ Done — Gate 2 của AMN-11 PASS vào De-risk có điều kiện (D-041, 2026-11-10); De-risk ở [EPIC-008](../EPIC-008_derisk-software-engineering-thinking/README.md)
 - **Origin:** Owner, 2026-11-10: ý tưởng bài luận về hiểu lầm khi dùng AI để làm phần mềm, hoặc câu hỏi phỏng vấn, Việt Nam trước; *"hãy discover giúp toi"* (SRC-256, [D-040](../../../Docs/Decisions/D-040_discover-amn11-software-engineering-thinking.md))
 - **North star:** hồ sơ ngách [Niche.md](../../../Docs/Niches/AMN-11_Software-Engineering-Thinking/Niche.md); [Discover của ngách](../../../Docs/Niches/AMN-11_Software-Engineering-Thinking/Research/Discover.md); tiêu chí [Niche-Criteria](../../../Docs/Project-Management/Initiation-phase/Discover/Frameworks/Niche-Criteria.md)
 - **Phases:** Charter: skipped — Clarify 2.2 và D-040 cho phạm vi · Discover: written — output ở thư mục ngách; epic folder chỉ lập kế hoạch và theo dõi
 - **Tracking:** [TRACKING.md](TRACKING.md)
-- **Decisions:** [D-040](../../../Docs/Decisions/D-040_discover-amn11-software-engineering-thinking.md)
+- **Decisions:** [D-041](../../../Docs/Decisions/D-041_amn11-gate2-pass-to-derisk.md), [D-040](../../../Docs/Decisions/D-040_discover-amn11-software-engineering-thinking.md)
 - **Dependencies:** D-012, D-015 (Discover mỏng), Strategy §1 (tối đa hai ngách). AMN-9 chờ (D-040).
 
 ---
@@ -27,7 +27,7 @@
 | :--- | :--- | :--- | :-: | :--- |
 | [EPIC-007A](completed/EPIC-007A_audience-and-market.md) | Định vị, tâm lý, xã hội, hành vi, thị trường (DA-1 đến DA-5) | None | 🔴 | ✅ Done (2026-11-10) |
 | [EPIC-007B](completed/EPIC-007B_sources-competitors-policy-production.md) | Nguồn và quyền, đối thủ, chính sách, sản xuất (DA-6 đến DA-9) | None | 🟡 | ✅ Done (2026-11-10) |
-| [EPIC-007C](incomplete/EPIC-007C_synthesis.md) | Tổng hợp: hệ thống và phản chứng (DA-10), chấm, đối chiếu Clarify, R, A, DS, Niche.md, kiểm độc lập, đề xuất Gate 2 | EPIC-007A, EPIC-007B | 🟡 | 🟡 In progress |
+| [EPIC-007C](completed/EPIC-007C_synthesis.md) | Tổng hợp: hệ thống và phản chứng (DA-10), chấm, đối chiếu Clarify, R, A, DS, Niche.md, kiểm độc lập, đề xuất Gate 2 | EPIC-007A, EPIC-007B | 🟡 | ✅ Done (2026-11-10) |
 
 ## 4. Phase exit criteria
 | Phase | Required outcome | Evidence required to close |
@@ -38,5 +38,6 @@
 Kịch bản, video thử, tài khoản, đăng bài, đo giờ thật (De-risk, sau Gate 2); AMN-9; ý tưởng AMN-10 Visual STEM.
 
 ## Notes (newest first)
+- **2026-11-10** — Owner duyệt Gate 2 theo bản review bên ngoài (D-041); Discover 0.5 sửa FIX-01 đến FIX-14; epic xong.
 - **2026-11-10** — Kiểm độc lập: 5 lỗi chặn (chấm quá tay ở CR-31, CR-23, CR-35, CR-36; CR-32 dẫn video AI nói chung; thiếu giả định về thỏa thuận bảo mật và chính sách); đã sửa ở bản 0.2.
 - **2026-11-10** — Lập epic theo yêu cầu owner; viết Discover mỏng với 6 nguồn mới (SRC-250 đến SRC-255) và số đo YouTube Việt Nam.

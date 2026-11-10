@@ -3,7 +3,7 @@
 ## At a glance
 | | |
 | :--- | :--- |
-| Tình trạng | Owner chưa chốt ngách. Đang làm: [AMN-8](AMN-8_Museum-Object-Stories/Niche.md) ở De-risk; [AMN-11](AMN-11_Software-Engineering-Thinking/Niche.md) Discover mỏng xong, chờ Gate 2; [AMN-9](AMN-9_Jobs-Before-and-After-AI/Niche.md) chờ ([D-040](../Decisions/D-040_discover-amn11-software-engineering-thinking.md)). Danh mục và quy tắc: [Strategy](../Project-Management/Strategy.md) |
+| Tình trạng | Owner chưa chốt ngách. Đang làm: [AMN-8](AMN-8_Museum-Object-Stories/Niche.md) ở De-risk; [AMN-11](AMN-11_Software-Engineering-Thinking/Niche.md) qua Gate 2, ở De-risk (D-041); [AMN-9](AMN-9_Jobs-Before-and-After-AI/Niche.md) chờ ([D-040](../Decisions/D-040_discover-amn11-software-engineering-thinking.md)). Danh mục và quy tắc: [Strategy](../Project-Management/Strategy.md) |
 | Mỗi ngách có | thư mục riêng (`Niche.md`, `Channel/` cho thông số và nguyên tắc chính thức đã duyệt, `Research/` cho các bản khảo sát chưa chính thức, `Workflow/`, `Videos/`) và một epic Discover riêng; đổi ngách không đụng vào ngách khác |
 | Dùng chung cho mọi ngách (không sửa khi đổi ngách) | Khung và tiêu chí ở thư mục cổng [Discover](../Project-Management/Initiation-phase/Discover/Discover.md): [CR-22](../Project-Management/Initiation-phase/Discover/Frameworks/CR-22_Visual-Cost-Test.md), [Crime-Niche-Visual-Sourcing](AMN-2_Dark-Asian-Investigative/Research/Crime-Niche-Visual-Sourcing.md), [Niche-Red-Team](../Project-Management/Initiation-phase/Discover/Research/Niche-Red-Team.md) |
 
@@ -18,7 +18,7 @@
 | [AMN-7_Vietnam-War-for-Sleep](AMN-7_Vietnam-War-for-Sleep/Niche.md) | Chiến tranh Việt Nam kể chậm để nghe trước khi ngủ | Chưa tạo | Tạm dừng (D-016) |
 | [AMN-8_Museum-Object-Stories](AMN-8_Museum-Object-Stories/Niche.md) | Câu chuyện một hiện vật bảo tàng (N2) | [EPIC-004](../../Tasks/epics/EPIC-004_discover-museum-object-stories/README.md), [EPIC-006](../../Tasks/epics/EPIC-006_derisk-museum-object-stories/README.md) | **Ứng viên làm video thử** ([D-013](../Decisions/D-013_pilot-candidates-n2-and-tp7.md)); Gate 2 đã duyệt (2026-11-04); De-risk: S-1 xong, A11 Holds ([S-1](AMN-8_Museum-Object-Stories/Research/S1_object-shortlist.md)) |
 | [AMN-9_Jobs-Before-and-After-AI](AMN-9_Jobs-Before-and-After-AI/Niche.md) | Nghề trước và sau AI (TP-7) | Chưa tạo | **Ứng viên làm video thử** ([D-013](../Decisions/D-013_pilot-candidates-n2-and-tp7.md)); Discover sau khi AMN-8 xong De-risk (D-017) |
-| [AMN-11_Software-Engineering-Thinking](AMN-11_Software-Engineering-Thinking/Niche.md) | Tư duy kỹ sư phần mềm thời AI, Việt Nam trước | [EPIC-007](../../Tasks/epics/EPIC-007_discover-software-engineering-thinking/README.md) | **Discover mỏng xong** (2026-11-10), chờ Gate 2; chiếm chỗ thứ hai, AMN-9 chờ ([D-040](../Decisions/D-040_discover-amn11-software-engineering-thinking.md)) |
+| [AMN-11_Software-Engineering-Thinking](AMN-11_Software-Engineering-Thinking/Niche.md) | Tư duy kỹ sư phần mềm thời AI, Việt Nam trước | [EPIC-007](../../Tasks/epics/EPIC-007_discover-software-engineering-thinking/README.md), [EPIC-008](../../Tasks/epics/EPIC-008_derisk-software-engineering-thinking/README.md) | **Gate 2 PASS vào De-risk có điều kiện** ([D-041](../Decisions/D-041_amn11-gate2-pass-to-derisk.md), 2026-11-10); AMN-9 tạm hoãn |
 | (chưa có thư mục) | AMN-3 Oriental Rules Horror, Zhihu Drama, MN-1, MN-2, MN-3 | — | Đã chấm thấp hơn hoặc bị bác ở [Discover §2.6](../Project-Management/Initiation-phase/Discover/Discover.md) |
 | (chưa có thư mục) | Ngách dự phòng kiểu "án Châu Á" (DS-14) | — | Chưa đủ bằng chứng; xem DS-14 trong Discover |
 
@@ -66,7 +66,7 @@ Tiêu chí chọn ngách (nguồn duy nhất): [Niche-Criteria](../Project-Manag
 | N5 Kể lần đầu bằng tiếng Anh truyện cổ chưa dịch | Trợ lý, 2026-11-03 | Sàng lọc: cung rất mỏng, nhu cầu chưa chứng minh | [Sàng lọc §2.7](../Project-Management/Initiation-phase/Discover/Research/Niche-Screening-2026-11.md) |
 | N6 Châu Á qua du ký cổ của người nước ngoài | Trợ lý, 2026-11-03 | Sàng lọc: nhu cầu có, nguồn tiếng Anh miền công cộng | [Sàng lọc §2.7](../Project-Management/Initiation-phase/Discover/Research/Niche-Screening-2026-11.md) |
 | AMN-10 Visual STEM (giải thích khoa học bằng hoạt hình) | Bản phân tích bên ngoài owner dán vào chat, 2026-11-10 | Chưa Discover; mã giữ chỗ (D-040) | — |
-| AMN-11 Tư duy kỹ sư phần mềm thời AI (hiểu lầm khi dùng AI, phỏng vấn, tư duy thiết kế), Việt Nam trước | Owner, 2026-11-10 | Discover mỏng xong, chờ Gate 2 | [Discover](AMN-11_Software-Engineering-Thinking/Research/Discover.md) |
+| AMN-11 Tư duy kỹ sư phần mềm thời AI (hiểu lầm khi dùng AI, phỏng vấn, tư duy thiết kế), Việt Nam trước | Owner, 2026-11-10 | Gate 2 PASS, De-risk (D-041) | [Discover](AMN-11_Software-Engineering-Thinking/Research/Discover.md) |
 
 ## Quy ước thư mục
 ```text

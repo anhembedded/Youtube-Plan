@@ -1,19 +1,65 @@
-SRC-261: Ảnh chụp màn hình phân tích số liệu thực tế (Analytics) video thử 02 (Namban screen) sau khi đăng thử nghiệm bản v9 (owner gửi ngày 2026-11-07).
+Source: TopDev, Vietnam IT Market Report 2023 — Vietnam Tech Talents Report (PDF), trang "Vietnam: outsourcing destination"
+URL: https://topdev.vn/TopDev_VietnamITMarketReport2023_VietnamTechTalentsReport.pdf
+Checked: 2026-11-10 (curl, TLS on), HTTP 200
+SHA-256 of the downloaded file (16): 16ba5b6c28b84518
+Note: Trích đoạn quanh số 530,000 (pdftotext -layout, dòng 821-880); PDF gốc 6,6 MB không lưu.
 
-1. Bối cảnh:
-- Video được đăng thử nghiệm với tiêu đề: "Around 1600, a Japanese screen showed the Portuguese arriving. Look who w..."
-- Bản đăng là bản dựng v9 (bắt đầu bằng khung hình toàn cảnh WIDE ch=6044, hai bình phong chiếm 51% chiều cao khung hình 9:16, hơn 300 nhân vật hiển thị ở kích thước ~10px).
+                                                                                            also good sources for developers to                                                                    • “Java Programming Masterclass” course
+                                      Podcast           5.5%                                look for news & updates about tech                • “The Complete Python Bootcamp” course
+                                                                                            industry.
 
-2. Số liệu đo lường thực tế (sau ~2 giờ đăng):
-- Video views: 18 lượt xem
-- Total play time: 0h:00m:10s
-- Average watch time (Thời gian xem trung bình): 3.54 giây
-- Watched full video (Tỷ lệ xem hết video): 0%
-- New followers: 0
-- Tương tác: 0 Likes, 0 Comments, 0 Shares, 0 Saves
-- Đồ thị lượt xem theo giờ: 0h (0) -> 1h (0) -> 2h (3 lượt/giờ)
 
-3. Ý nghĩa thực nghiệm đối với hệ thống và bài học sản phẩm (AX-1, AX-2, KPI-1):
-- Xác nhận bằng số liệu thực tế giả thuyết của owner: người xem video ngắn trên điện thoại rời đi (swipe away) ngay sau 2 - 3,5 giây nếu hình ảnh mở đầu quá nhỏ, nhiều chi tiết rối rắm không có điểm nhấn nhận thức rõ ràng.
-- Trung bình người xem chỉ nán lại 3,54 giây — đúng lúc câu mở đầu vừa dứt và chuẩn bị chuyển sang SC-2. Do không nhìn rõ được nhân vật nào là "Southern Barbarians" trong bức tranh toàn cảnh thu nhỏ, người xem không đủ kiên nhẫn để đợi đến cú zoom.
-- Đây là cơ sở thực nghiệm vững chắc chứng minh quyết định làm bản v10 (bắt đầu thẳng bằng cú lướt cận cảnh đường phố Nagasaki ch=1600, nhân vật to gấp 4 lần, nhận diện rõ nét ngay từ 0.0s) là hoàn toàn chính xác để giải quyết nút thắt giữ chân người xem (Hook Retention Bottleneck).
+                                                                                                                                                                                   Vietnam Tech Talents Report | © 2023 TopDev All Rights Reserved           14
+Top IT Jobs For Developers
+VIETNAM LABOR FORCE & DEVELOPERS RANKING                                                                                                                                                                              2023 Vietnam IT Market Report By TopDev
+
+
+
+
+                                                                                                                       VIETNAM: OUTSOURCING DESTINATION
+ TECH/ DIGITAL LABOR FORCE                                     ANNUAL STUDENTS
+                                                                                                                       UNESCO STATISTICS                          KEARNEY’S GLOBAL SERVICE                   ACCELERANCE
+        WORKING IN                                                 ENROLLMENT
+    COMPUTER SCIENCE                                          (COMPUTER SCIENCE                                        TOP 10                                     LOCATION INDEX                             TOP 2
+   & IT-RELATED SECTORS                                       & IT-RELATED MAJOR)                                      Countries That Produce The Most
+                                                                                                                       Engineers after Russia, USA, Iran,
+                                                                                                                                                                  6TH                                        Vietnam was one of the two leading
+                                                                                                                                                                                                             software outsourcing destinations in
+                                                                                                                                                                  Among the top countries for software
+               530,000                                      50,000 - 57,000                                            Japan, South Korea, Indonesia,
+                                                                                                                       Ukraine, Mexico & France.
+                                                                                                                                                                  outsourcing services (2021)                SEA     (2022    Global     Software
+                                                                                                                                                                                                             Outsourcing Trends and Rates Guide)
+  Based on the estimated ratio (1.0%+) of Tech & IT-     Based on annually report from MOET from 2019 -
+  related sectors labor force on total labor force       2022 in ratio of Information Technology related
+  from 15 years & above.                                 majors on annual general universities/ colleges               VIETNAM: ABUNDANT LABOR SUPPLY BUT LIMITED IN SKILL LEVEL
+                                                         enrollment quotas.
+                                                                                                                       TOTAL WORKFORCE INDEX TM                   TOTAL WORKFORCE INDEX TM REMOTE READINESS RANKING
+                                                                                                                       GLOBAL RANKING                             REGIONAL RANKING         51/60
+IT PERSONNELS DEMAND IN VIETNAM 2018 - 2024
+(COMPUTER SCIENCE & IT-RELATED SECTORS ONLY)                                                                           47/60                                      11/11
+    Need
+                                                                                                                       PROFICIENT IN ENGLISH                      HIGHLY SKILLED WORKERS                    RATIO OF R&D WORKERS
+
+
+
+
+                                                                                                          700,000
+                                                                                                                       ONLY 5%                                    11.67%                                    TO EVERY 1,000 IN WORKFORCE
+
+                                                                                          650,000
+    Lack
+                                                                                                                                                                                                             1.5 / 1000
+                                                                          550,000
+
+                                                                                                                       of the total workforce                     of the total workforce
+                                                            530,000
+
+
+
+
+                                                                                                    200,000
+                                              450,000
+
+
+

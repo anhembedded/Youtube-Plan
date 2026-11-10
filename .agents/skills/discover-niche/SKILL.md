@@ -47,7 +47,7 @@ flowchart TD
 - Every row of Niche-Criteria §5 has an answer, a phase or a named conflict; every risk has an R ID in Approach §7; the output sits in the niche's `Research/` folder and nothing but planning sits in the epic folder.
 - Every ✅ cell names its area and source; no criterion is defined outside Niche-Criteria (invariant 2).
 - Run `python3 .github/scripts/check_docs.py`; validate the epic's Gantt per `.agents/skills/execute-task/references/mermaid-validation.md`.
-- Before reporting, run the independent review of Framework §8 rule 1 (a fresh agent, authorised by the owner, D-015) on the output and fix its findings.
+- Before reporting, run the independent review of Framework §8 rule 1 (a fresh agent, authorised by the owner, D-015) on the output and fix its findings. **Paused since 2026-11-10 (D-041): do not spawn a reviewer agent until the owner names one again; check the output yourself against `.agents/rules/data-quality.md` and say in the report that no independent review ran.**
 - Acceptance criteria, checklists and human gates only tighten (invariants 7 and 8).
 
 ## 4. Reporting & Handoff
