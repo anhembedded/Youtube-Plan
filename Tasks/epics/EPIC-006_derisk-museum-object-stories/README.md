@@ -38,6 +38,8 @@
 | [EPIC-006I](completed/EPIC-006I_youtube-settings-discover.md) | Discover thông số kênh YouTube; đề xuất cho owner | EPIC-006G | 🟡 | ✅ Done |
 | [EPIC-006J](incomplete/EPIC-006J_pilot-02-timed.md) | Video thử 02: làm theo quy trình đã viết, ghi giờ từng khâu (KPI-7); đăng sau khi đọc số liệu video 01 ([D-032](../../../Docs/Decisions/D-032_amn8-second-pilot-timed.md)) | EPIC-006A | 🔴 | 🟡 In progress |
 
+| [EPIC-006K](incomplete/EPIC-006K_vietnamese-track-pilot.md) | Video tiếng Việt đầu tiên: bản tiếng Việt của một video, đo giờ biên, đăng TikTok ([D-048](../../../Docs/Decisions/D-048_amn8-vietnamese-track-tiktok.md)) | video nguồn | 🟡 | 🟡 In progress |
+
 ## 4. Phase exit criteria
 | Phase | Required outcome | Evidence required to close |
 | :--- | :--- | :--- |
@@ -47,5 +49,6 @@
 Loạt thử 20 video (Implement, sau Plan); AMN-9 (D-017); chọn ngách (G1).
 
 ## Notes (newest first)
+- **2026-11-10** — Thêm EPIC-006K theo D-048 (bản tiếng Việt, TikTok).
 - **2026-11-07** — Thêm EPIC-006J theo D-032.
 - **2026-11-04** — Lập epic theo D-017.

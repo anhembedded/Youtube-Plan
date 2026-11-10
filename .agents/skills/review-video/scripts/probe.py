@@ -235,7 +235,7 @@ def main():
     ap.add_argument('video'); ap.add_argument('--srt'); ap.add_argument('--out', default='review_out')
     ap.add_argument('--min-s', type=float, default=60); ap.add_argument('--max-s', type=float, default=180)
     ap.add_argument('--target-lufs', type=float, default=-14.0); ap.add_argument('--tol', type=float, default=1.0)
-    ap.add_argument('--times'); ap.add_argument('--step', type=float, default=2.0)
+    ap.add_argument('--times'); ap.add_argument('--step', type=float, default=2.0); ap.add_argument('--hook-s', type=float, default=10.0, help='seconds at the start sampled every 1 s')
     a = ap.parse_args()
     P = probe(a.video); fmt = P['format']
     v = next(s for s in P['streams'] if s['codec_type'] == 'video'); au = next((s for s in P['streams'] if s['codec_type'] == 'audio'), None)
@@ -278,12 +278,22 @@ def main():
         row('TX-2', 'Subtitle line <= 42 chars, <= 2 lines', 'long=%s lines>2=%s' % (long_ or 'none', many or 'none'), not long_ and not many, 'REVIEW')
         row('TX-3', 'Cue >= 0.8 s, no overlap', 'short=%s overlap=%s' % (short or 'none', ov or 'none'), not short and not ov, 'REVIEW')
         row('TX-4', 'Last cue ends before the video ends', '%.1f vs %.1f' % (cues[-1][1], dur), cues[-1][1] <= dur + 0.05)
-    times = [float(x) for x in a.times.split(',')] if a.times else [i * a.step for i in range(int(dur / a.step) + 1) if i * a.step < dur]
+    if a.times:
+        times = [float(x) for x in a.times.split(',')]
+    else:
+        times = set(float(i) for i in range(int(min(a.hook_s, dur))))            # the hook: every second
+        times |= set(i * a.step for i in range(int(dur / a.step) + 1) if i * a.step < dur)  # then every --step s
+        times |= set(min(dur - 0.05, c + 0.2) for c in M['cuts'])                # just after every detected cut
+        times = sorted(times)
     sheets = sheet(a.video, a.out, times)
     print('# Probe of %s\n\n- sha256 (first 12): `%s`\n- duration: %.2f s, size: %.1f MiB\n' % (os.path.basename(a.video), sha12(a.video), dur, size))
     print('| ID | Check | Measured | Verdict |\n| :--- | :--- | :--- | :--- |')
     for i, c, val, vd_ in R: print('| %s | %s | %s | %s |' % (i, c, val.replace('|', '/'), vd_))
     print('\nContact sheets (look at every one): ' + ', '.join(sheets))
+    seen = sorted(set(times) | set((x[0] + x[1]) / 2 for x in (cues if a.srt else [])))
+    gaps = [(round(x, 1), round(y, 1)) for x, y in zip([0.0] + seen, seen + [dur]) if y - x > 3.0]
+    print('Sampling: %d frames looked at (%d on contact sheets, %d on the storyboard); longest gap %.1f s; stretches over 3 s with no frame: %s' % (len(seen), len(times), len(seen) - len(times) if a.srt else 0, max([y - x for x, y in zip([0.0] + seen, seen + [dur])] or [0]), gaps or 'none'))
+    print('Per-frame checks that need no sampling: black, freeze, silence, flash, motion (every frame). The text-on-face check of the video\'s segments.py (`check`) is not run here: record "run" or "not run" in the report.')
     if a.srt:
         sb = storyboard(a.video, cues, a.out)
         print('Storyboard sheets, one tile per subtitle cue with its sentence (judge picture against words, AX-6): ' + ', '.join(sb))

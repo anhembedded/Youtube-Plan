@@ -79,5 +79,18 @@ Kể chuyện trò chuyện ấm áp: nói với người xem, câu ngắn; mở
   - Trên thẻ kết `4s` cuối (`CH-9`), tách rõ 3 lớp thông tin (dữ kiện bảo tàng & khảo cổ, ảnh thật `CC0`/`PD`, giọng AI đọc kịch bản người nghiên cứu) mà không dùng chữ `"no AI"` hay huy hiệu `"Verified"`.
   - Dùng đủ bộ tiếng động `SFX-01`..`SFX-06` (`CH-11`, kể cả `'ceramic'`) ở mức nghe rõ trên loa điện thoại mà vẫn nằm dưới giọng dẫn chuyện.
 
+## 5. Hai bản ngôn ngữ: tiếng Anh và tiếng Việt (D-048)
+Mỗi video có một brief, một bảng cảnh SC và một sổ tài nguyên VA; ngôn ngữ chỉ đổi lời, chữ và giọng. Bản tiếng Anh là bản gốc; bản tiếng Việt nằm trong thư mục con `vi/` của thư mục video.
+
+| Dùng chung (một bản) | Riêng từng ngôn ngữ |
+| :--- | :--- |
+| `Pilot-Brief.md`, dữ kiện F-n và nguồn, bảng cảnh SC (mã cảnh, thứ tự, hình từng cảnh), sổ VA, hình và bản đồ, kế hoạch máy quay và tiếng động | Lời đọc (`vi/S2_script_vi.md`), chữ trên hình và ghi nguồn, bảng tên riêng và phiên âm, giọng và file giọng, phụ đề SRT, bản dựng cuối (`vi/final/`), bộ chữ đăng (`vi/Publish-Pack_vi.md`), số đo (`vi/Results.md`) |
+
+- **Viết lại, không dịch từng chữ:** giọng trò chuyện của kênh (D-034), một ý mỗi cảnh (CH-7), mọi dữ kiện truy về F-n. Một dữ kiện chỉ có trong bản tiếng Việt thì phải có F-n và nguồn như dữ kiện khác.
+- **Tên riêng:** mỗi video có bảng tên riêng cho tiếng Việt (tên bảo tàng, hiện vật, địa danh; tên Đông Á ghi theo âm Hán Việt hay tên gốc thì ghi rõ lựa chọn). Bản đồ vẫn theo D-022 (không đường biên, không Hoàng Sa, Trường Sa).
+- **Chữ trên hình:** bản tiếng Việt thay chữ tiêu đề, ghi nguồn ảnh, thẻ hiện vật cuối bằng tiếng Việt; font Be Vietnam Pro có đủ dấu. Dòng khai báo giọng AI chỉ có khi lời đọc là giọng AI (D-018).
+- **Số đo tách riêng:** giờ owner và giờ máy của bản tiếng Việt ghi ở `vi/Results.md`, tách khỏi bản tiếng Anh, để biết giờ biên của một ngôn ngữ nữa (KPI-7). Số TikTok không gộp với số YouTube và Reels.
+- **Nền tảng:** tiếng Anh đăng YouTube Shorts và Facebook Reels; tiếng Việt đăng TikTok (D-046, D-048).
+
 ## Next
 Owner bắt đầu video 02 bằng cách chọn hiện vật trong [danh sách S-1](../Research/S1_object-shortlist.md); trợ lý làm từ bước 1.

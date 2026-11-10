@@ -61,7 +61,7 @@ So sánh số liệu với video 01 thì nhớ video 02 khác nhiều thứ cùn
 
 Hai dòng suy ra chỉ tính từ giờ xem (làm tròn một số lẻ) và thời lượng trung bình; khác biệt 5 điểm giữa hai video nhỏ hơn sai số của 254 và 156 lượt, nên chưa kết luận video nào giữ người xem tốt hơn. Hình bìa: 125 lượt hiển thị và CTR 7,2% cả kênh, chỉ tính chỗ hiện hình bìa; 89% lượt xem đến từ Shorts feed, nơi không có hình bìa, nên số này gần như không dùng được.
 
-Nguồn lượt xem (cả kênh): Shorts feed 367 (89,1%), YouTube khác 16, tìm kiếm 14, trang kênh 9, thông báo 3, duyệt 3, **bên ngoài 0, trực tiếp 0**; không có lượt đến từ liên kết dán ngoài YouTube. Quốc gia (SRC-276, SRC-277): dòng "Total" là tổng cả kênh hay cả video, gồm mọi quốc gia; Studio chỉ liệt kê vài quốc gia lớn nhất, nên các dòng không cộng ra Total (suy luận: các quốc gia nhỏ không được liệt kê, chưa đọc trang trợ giúp). Cả kênh: Hoa Kỳ 98 lượt (23,8%), Ấn Độ 34 (8,3%), 280 lượt (68%) ở các quốc gia không được liệt kê. Video 02: Hoa Kỳ 67 (26,4%), 187 lượt (73,6%) không liệt kê. Video 01: Ấn Độ 18 (11,5%), Hoa Kỳ 17 (10,9%), 121 lượt (77,6%) không liệt kê. Việt Nam không được liệt kê ở đâu, nên nhiều khả năng dưới 8,3% (suy luận). Cột "Engaged views" của cả kênh: tổng 255 trên 412 lượt (khoảng 62%), khớp với 62,7% ở lại xem của SRC-275 và với A20; Hoa Kỳ 64 trên 98 (65%), Ấn Độ 21 trên 34 (62%). Giả thuyết chưa kiểm: người Ấn Độ xem video 01 nhiều hơn video 02 vì tiêu đề nhắc Shiva (một video, 18 lượt). Tổng theo quốc gia và theo video chưa khớp hẳn (Hoa Kỳ 67 + 17 = 84, cả kênh ghi 98); chưa rõ nguyên nhân.
+Số đo cả kênh (nguồn lượt xem, quốc gia, người xem mới, KPI đối chiếu ngưỡng) ở [Channel-Results.md](../../Channel-Results.md). Riêng hai video: Hoa Kỳ 67 lượt (26,4%) ở video 02; Ấn Độ 18 (11,5%) và Hoa Kỳ 17 (10,9%) ở video 01.
 
 ### 3.2. Số liệu tổng kết 7 ngày (Bản hoàn thiện v10 trên 3 nền tảng)
 TODO → De-risk phase: cập nhật sau 7 ngày đăng bản v10.
@@ -88,7 +88,7 @@ Giây từng cảnh đo thực tế từ phụ đề `VA-09` (117,3 giây lời 
 TODO → De-risk phase: như video 01 (Results §4 của video 01); thêm: văn phong mới (D-034), độ dài 120,7 giây so với 111,2 giây, tiêu đề khác dạng. Video 02 không đủ để kết luận về văn phong; văn phong thử ở loạt thử (Plan).
 
 ## 5. Kiểm bản dựng (review-video)
-Tự kiểm của trợ lý, không có người kiểm độc lập (D-041). Âm thanh chỉ đo bằng máy, chưa nghe; giao diện ứng dụng chưa xem (việc của owner, Editor-Brief §8).
+Tự kiểm của trợ lý, không có người kiểm độc lập (D-041). Lấy mẫu: 130 khung đã xem (mỗi giây ở 10 giây đầu, mỗi 2 giây sau đó, sau mỗi lần cắt, và giữa mỗi dòng phụ đề); đoạn dài nhất không có khung là 2,0 giây; số đo nhấp nháy, chuyển động, khung đen, hình đứng yên đọc trên mọi khung. Lệnh `check` của `segments.py` (chữ đè mặt người trên từng khung) **chưa chạy**; việc kiểm chữ đè mặt ở trên làm bằng mắt trên các khung đã lấy. Âm thanh chỉ đo bằng máy, chưa nghe; giao diện ứng dụng chưa xem (việc của owner, Editor-Brief §8).
 
 | Bản | sha256 (12 ký tự đầu) | Ngày | Kết luận | Chặn / cao / thấp |
 | :--- | :--- | :--- | :--- | :--- |

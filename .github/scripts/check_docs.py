@@ -78,12 +78,15 @@ def check_project_ids(project_files):
     niche_a = set()
     for nf in md_files("Docs/Niches/*/Research/Discover.md"):
         niche_a |= table_ids(read(nf), r"A\d+")
+    local_sources = set()  # a niche or a video keeps its own sources in Sources.md (same SRC number series)
+    for sf in md_files("Docs/Niches/*/Sources.md", "Docs/Niches/*/Videos/*/Sources.md"):
+        local_sources |= table_ids(read(sf), r"SRC-\d+")
     homes = {
         "Clarify": (table_ids(clarify, r"(?:P|O|DL|G|C|A|AC)\d+") | niche_a, r"(?<![\w-])((?:P|O|DL|G|C|A|AC)\d+)(?![\w-])"),
         "Approach §7": (table_ids(approach, r"R-\d+"), r"(?<![\w-])(R-\d+)(?![\w-])"),
         "the question register": (table_ids(index, r"Q-\d{3}"), r"(?<![\w-])(Q-\d{3})(?![\w-])"),
         "the decision log": (table_ids(index, r"D-\d{3}"), r"(?<![\w-])(D-\d{3})(?![\w-])"),
-        "the source register": (table_ids(index, r"SRC-\d+"), r"(?<![\w-])(SRC-\d+)(?![\w-])"),
+        "the source register": (table_ids(index, r"SRC-\d+") | local_sources, r"(?<![\w-])(SRC-\d+)(?![\w-])"),
     }
     for f in project_files:
         # IDs of an epic's own documents are cited with the epic ("EPIC-002 AC1"); skip those.
