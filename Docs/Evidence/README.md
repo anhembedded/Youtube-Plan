@@ -118,6 +118,9 @@ Các trang web dùng làm nguồn (`Docs/README.md` §7) được tải về ng�
 | SRC-253 | https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/ | 200 | .txt | 0fcd9823c6307305 |
 | SRC-254 | https://elevenlabs.io/docs/overview/capabilities/text-to-speech/eleven-v4 | 200 | .txt | 71974ced6921fdf5 |
 | SRC-255 | https://daibieunhandan.vn/thieu-hut-so-luong-lon-nhan-su-nganh-it-10319493.html | 200 | .txt | a4a64a6b69de2553 |
+| SRC-257 | https://www.youtube.com/results?hl=vi&gl=VN | 200 | .tsv | b24a1bad09284848 |
+| SRC-258 | https://www.youtube.com/results?hl=en&gl=US | 200 | .tsv | ade310481552cb1d |
+| SRC-259 | https://raw.githubusercontent.com/ManimCommunity/manim/main/LICENSE | 200 | .txt | c6a922fc1cfaed7a |
 
 **Không tải được:** SRC-61 (Bigsby, HTTP 403), SRC-63 (Oosterwijk, bị chặn), SRC-16 (AdSense Terms: chỉ có bộ chọn quốc gia), SRC-19 (Transparency Report: chỉ có khung JavaScript), SRC-29 (Midjourney: HTTP 403). Các nguồn này vẫn chỉ là link trong sổ nguồn; xem lại bằng trình duyệt.
 

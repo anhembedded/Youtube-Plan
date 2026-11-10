@@ -87,6 +87,7 @@ Mức độ ưu tiên (Priority) = Impact × Uncertainty. Mọi rủi ro đượ
 | R-21 | (AMN-11) Nếu một video nói sai về kỹ thuật hay về một công cụ, người làm nghề bác công khai và uy tín kênh giảm (C5, A14). | 🟠 High (Impact: High, Uncertainty: Medium) | Mỗi khẳng định có nguồn hoặc code chạy được; kiểm độc lập dữ kiện (D-035); không chê công cụ hay người thật | Open |
 | R-22 | (AMN-11) Nếu mọi video là "hiểu lầm về AI", người xem nhờn và chủ đề cũ theo công cụ (CR-39). | Medium (Impact: Medium, Uncertainty: High) | Đổi dạng giữa hiểu lầm, tình huống dự án, trước và sau; bài học là nguyên lý bền | Open |
 | R-23 | (AMN-11) Nếu người xem kỹ thuật không tin giọng AI không lộ mặt (Q-009), kênh có lượt xem nhưng không có người theo dõi (KPI-3, A14); KPI-3 thấp sau hai loạt thử là tiêu chí bỏ ngách (Chiến lược kiểm chứng §5). | 🟠 High (Impact: High, Uncertainty: High) | Đo KPI-3 ở loạt thử; nếu thấp, owner cân nhắc giọng thật (owner quyết, C7) | Open |
+| R-24 | (AMN-11) Nếu một mô hình hệ thống trong video dùng tham số tự đặt mà người xem hiểu là dự báo hay số đo, video gây hiểu lầm và mất uy tín (A14, R-21). | Medium (Impact: Medium, Uncertainty: Medium) | Ghi rõ "mô hình minh họa", hiện giả định trên hình; tham số lấy từ nguồn khi có; kiểm dữ kiện như mọi kịch bản | Open |
 
 ### Chi tiết kế hoạch hành động xử lý rủi ro (Action plans):
 > Các kế hoạch R-1 đến R-10 dưới đây viết cho AMN-1 (đã bỏ) và chỉ còn là lịch sử. Cách xử lý hiện hành nằm ở cột Response của bảng; kế hoạch theo ngách nằm trong Discover của từng ngách.

@@ -15,7 +15,7 @@ Trang theo dõi cho owner (tự sinh từ các sổ): [Docs/Status.md](Status.md
 ### 1a. Waiting for the owner
 | Việc | Phương án | Khuyến nghị | Hỏi ngày |
 | :--- | :--- | :--- | :--- |
-| Gate 2 của AMN-11 và các điều đi kèm: ngôn ngữ tiếng Việt (G2), kênh riêng (DL1), câu chữ C1, AMN-11 chiếm chỗ thứ hai thay AMN-9 (D-040), Q-018 ([Discover AMN-11 §7](Niches/AMN-11_Software-Engineering-Thinking/Research/Discover.md)) | Vào De-risk với góc SL-04; hoặc chờ; hoặc bỏ | Vào De-risk với góc SL-04 sau khi trả lời Q-018; giữ AMN-9 chờ | 2026-11-10 |
+| Gate 2 của AMN-11 và các điều đi kèm: ngôn ngữ tiếng Việt (G2), công cụ hoạt hình (Manim hay phương án khác, G4), kênh riêng (DL1), câu chữ C1, AMN-11 chiếm chỗ thứ hai thay AMN-9 (D-040), Q-018 ([Discover AMN-11 §7](Niches/AMN-11_Software-Engineering-Thinking/Research/Discover.md)) | Vào De-risk với góc SL-04 cộng hình SL-06; hoặc chờ; hoặc bỏ | Vào De-risk với góc SL-04, phần hình là hoạt hình mô phỏng (SL-06), thử Manim bằng một đoạn 2 phút; trả lời Q-018 trước; giữ AMN-9 chờ | 2026-11-10 |
 | Ảnh chụp thông số kênh YouTube, để kiểm theo [Discover thông số](Niches/AMN-8_Museum-Object-Stories/Research/YouTube-Channel-Settings.md) (EPIC-006C tiêu chí 4) | Gửi ảnh chụp; hoặc bỏ qua bước kiểm | Gửi ảnh chụp: thiết lập sai (ví dụ "made for kids") khó sửa sau khi đăng | 2026-11-05 |
 
 Đã trả lời ngày 2026-11-04: PRO-002 điểm 4, Q-016, đường kiếm tiền (giữ tới Plan), AMN-5 và AMN-7 ([D-016](Decisions/D-016_owner-queue-follow-recommendations.md)).
@@ -56,7 +56,7 @@ Trang theo dõi cho owner (tự sinh từ các sổ): [Docs/Status.md](Status.md
 | [Discover AMN-5 truyện cổ Việt Nam để ngủ](Niches/AMN-5_Vietnamese-Legends-for-Sleep/Research/Discover.md) | 2 Discover (EPIC-003) | 0.1 Độ phủ 20 truyện, mảng video để ngủ |
 | [Discover AMN-8 hiện vật bảo tàng](Niches/AMN-8_Museum-Object-Stories/Research/Discover.md) | 2 Discover (AMN-8, EPIC-004) | 1.4 Gate 2 đã duyệt (2026-11-04) |
 | [Hồ sơ chính thức của kênh AMN-8 (CH-1..CH-10, AX-1..AX-12)](Niches/AMN-8_Museum-Object-Stories/Channel/README.md) | 3 De-risk (AMN-8) | 1.0: tách hồ sơ chính thức khỏi `Research/` (D-024..D-036, SRC-240) |
-| [Discover AMN-11 Tư duy kỹ sư phần mềm thời AI](Niches/AMN-11_Software-Engineering-Thinking/Research/Discover.md) | 2 Discover (AMN-11) | 0.2 Mỏng (D-015), đã kiểm độc lập; chờ Gate 2 |
+| [Discover AMN-11 Tư duy kỹ sư phần mềm thời AI](Niches/AMN-11_Software-Engineering-Thinking/Research/Discover.md) | 2 Discover (AMN-11) | 0.3 Mỏng (D-015): thêm góc hoạt hình mô phỏng; chờ Gate 2 |
 | [S-1 AMN-8: danh sách 20 hiện vật](Niches/AMN-8_Museum-Object-Stories/Research/S1_object-shortlist.md) | 3 De-risk (AMN-8, EPIC-006A) | Done (2026-11-04): A11 Holds |
 | [Discover tên kênh AMN-8](Niches/AMN-8_Museum-Object-Stories/Research/Channel-Name.md) | 3 De-risk (AMN-8, EPIC-006G) | 0.1: chờ owner chọn |
 | [Discover hình kênh AMN-8](Niches/AMN-8_Museum-Object-Stories/Research/Channel-Art.md) | 3 De-risk (AMN-8, EPIC-006H) | 0.1: bản nháp, chờ owner chọn |
@@ -234,6 +234,7 @@ Nhật ký toàn bộ giả định của dự án. Chi tiết nằm trong tài 
 | A16 | (AMN-11) Khán giả tiếng Việt đủ lớn để kênh vào Partner Program (C5 a, R-7) và có doanh thu sau đó (Shorts: 10 triệu lượt xem mỗi 90 ngày, R-13); nếu không, cần video dài hoặc đường tiền khác | [Discover AMN-11 §6a](Niches/AMN-11_Software-Engineering-Thinking/Research/Discover.md) | KPI-8; quyết ở Plan (R-13, R-20) | Open |
 | A17 | (AMN-11) Kinh nghiệm thật của owner và ví dụ code kể công khai được mà không vi phạm thỏa thuận bảo mật hay quyền sở hữu mã của nơi owner làm việc | [Discover AMN-11 §6a](Niches/AMN-11_Software-Engineering-Thinking/Research/Discover.md) | Q-018; ví dụ code viết mới, không lấy từ dự án thật | Open |
 | A18 | (AMN-11) Video giọng AI tiếng Việt với sơ đồ và code theo một kiểu trình bày được YouTube coi là nội dung nguyên bản, không phải "inauthentic content" | [Discover AMN-11 §6a](Niches/AMN-11_Software-Engineering-Thinking/Research/Discover.md) | Xét duyệt Partner Program; R-17, SRC-228 | Open |
+| A19 | (AMN-11) Hoạt hình mô phỏng cơ chế giữ người xem tốt hơn sơ đồ tĩnh và được chia sẻ nhiều hơn | [Discover AMN-11 §6a](Niches/AMN-11_Software-Engineering-Thinking/Research/Discover.md) | KPI-2, KPI-4; biểu đồ giữ người xem quanh đoạn mô phỏng | Open |
 
 ## 7. Source register
 Bản lưu của các nguồn có link (tải 2026-11-03, kèm hash) nằm ở [Evidence](Evidence/README.md); các nguồn không tải được ghi ở đó.
@@ -495,6 +496,10 @@ Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. R
 | SRC-254 | ElevenLabs Docs, Eleven v4 — https://elevenlabs.io/docs/overview/capabilities/text-to-speech/eleven-v4 : hơn 90 ngôn ngữ, có tiếng Việt; lưu ở `Docs/Evidence/SRC-254.txt` | Tài liệu chính thức của nhà cung cấp | Kiểm tra 2026-11-10 |
 | SRC-255 | Đại biểu Nhân dân, "Thiếu hụt số lượng lớn nhân sự ngành IT" (16/9/2023), trích Báo cáo thị trường IT Việt Nam 2023 của TopDev: khoảng 530.000 lập trình viên — https://daibieunhandan.vn/thieu-hut-so-luong-lon-nhan-su-nganh-it-10319493.html ; lưu ở `Docs/Evidence/SRC-255.txt` | Báo trích báo cáo ngành (L1, năm 2023; trang gốc TopDev 404) | Kiểm tra 2026-11-10 |
 | SRC-256 | Owner trong chat: muốn đánh giá ý tưởng *"Viết bài luận có cơ sở, nói về những hiểu lầm mà lập trình viên, non tay, nhận thức, và áp dụng sai về AI trong phát triển phần mềm … hoặc là làm về các câu hỏi phỏng vấn, cách tl hay, ngộ nhận giải đáp. tui muốn đánh thị trường việt nam trước"*, kèm một bản phân tích bên ngoài "Software Engineering Thinking" (số liệu trong đó chưa kiểm, không dùng làm Fact); *"hãy discover giúp toi"* | The owner | 2026-11-10 |
+| SRC-257 | Kết quả tìm kiếm công khai của YouTube (hl=vi, gl=VN) cho 10 truy vấn tiếng Việt về khái niệm phần mềm, tư duy hệ thống, Manim — https://www.youtube.com/results ; lưu ở `Docs/Evidence/SRC-257.tsv` | Số đo của trợ lý | Đo 2026-11-10 |
+| SRC-258 | Kết quả tìm kiếm công khai của YouTube (hl=en, gl=US) cho 6 truy vấn tiếng Anh về giải thích khái niệm phần mềm bằng hoạt hình và "vì sao vẫn cần kỹ sư phần mềm" — https://www.youtube.com/results ; lưu ở `Docs/Evidence/SRC-258.tsv` | Số đo của trợ lý | Đo 2026-11-10 |
+| SRC-259 | Manim Community, LICENSE — https://github.com/ManimCommunity/manim : giấy phép MIT; lưu ở `Docs/Evidence/SRC-259.txt` | Trang chính thức của dự án mã nguồn mở | Kiểm tra 2026-11-10 |
+| SRC-260 | Owner trong chat: phần "Visual storytelling" của bản phân tích bị bỏ sót; *"tui nghĩ đây mới là lợi thế, dử dụng các phần mềm Manim (Toán học) để mô tả các khái niệm, à víul sự ảnh ảnh hưởng của hệ thống … hoặc trả lời các câu hỏi khó như là, video AI có rùi, mà các công ty lớn vẫn cần lâphj trình viên, sẽ app dụng tư duy hệ thống mà tl, có thể làm mô hình hóa … hoặc dạy về tư duy hệ thống với mô hình hoá luôn"* | The owner | 2026-11-10 |
 | SRC-74 | Podcastor, "How to Start a True Crime YouTube Channel" — https://podcastor.ai/blog/how-to-start-a-true-crime-youtube-channel | Hướng dẫn của công ty bán công cụ (Assumption) | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-74.txt); nguồn an toàn hơn và cảnh báo AP, Reuters |
 
 ## 8. Case studies (Hồ sơ tình huống thực chiến)

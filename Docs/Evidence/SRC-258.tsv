@@ -1,0 +1,120 @@
+Source: Kết quả tìm kiếm công khai của YouTube (hl=en, gl=US) cho 6 truy vấn tiếng Anh về giải thích khái niệm phần mềm bằng hoạt hình
+URL: https://www.youtube.com/results?hl=en&gl=US
+Checked: 2026-11-10 (curl, TLS on), HTTP 200
+SHA-256 of the downloaded file (16): ade310481552cb1d
+Note: Số đo của trợ lý ngày 2026-11-10 bằng .github/scripts/youtube_search.py; trang kết quả đầu.
+
+query	rank	title	length	channel	views	published	id
+race condition explained animation	1	Race Conditions and How to Prevent Them - A Look at Dekker's Algorithm	6:54	Spanning Tree	253,320 views	6y ago	MqnpIwN7dz0
+race condition explained animation	2	The Weirdest Bug in Programming - Race Conditions	18:19	Core Dumped	166,245 views	1y ago	bhpzTWtee2A
+race condition explained animation	3	What is a Race Condition (Computer Programming)?	2:09	Eye on Tech	70,692 views	5y ago	KF8dF1QS8Go
+race condition explained animation	4	What Is a Race Condition? 🏁 Explained Simply with Real-World Example. 🔥	5:14	Nutshell	7,423 views	1y ago	XH_KVNGsKpA
+race condition explained animation	5	Race Condition and How to Solve it - threading.Lock | 2MinutesPy	1:58	2MinutesPy	10,975 views	2y ago	7vH7Ho4eMVQ
+race condition explained animation	6	Race Conditions - CompTIA Security+ SY0-701 - 2.3	4:58	Professor Messer	254,995 views	3y ago	MKptc1lPSw8
+race condition explained animation	7	Race Conditions on a Human Scale - Computerphile	20:14	Computerphile	124,526 views	1mo ago	W0jPTqIo5oE
+race condition explained animation	8	Data Races vs Race Conditions in Go (and how to avoid them)	11:49	Inel Pandzic	2,089 views	2y ago	CwDwFx7R5xE
+race condition explained animation	9	What is a Race Condition	8:59	Chai aur Code	17,624 views	3y ago	NjEYntQK0Jo
+race condition explained animation	10	Race Conditions Explained With An Example | C Programming Tutorial	12:11	Portfolio Courses	19,814 views	4y ago	K1aoimUYTK8
+race condition explained animation	11	Race Conditions - Explained	10:55	HeapSmith	43 views	13d ago	iKci-_-uog0
+race condition explained animation	12	What is a race condition	10:58	codeExplainedBadly	8 views	1mo ago	aROg6MfWb9o
+race condition explained animation	13	Understanding Race Conditions and how to prevent them in C#	6:25	Mark Inman	2,919 views	2y ago	MaWJ4jygtL0
+race condition explained animation	14	Go Concurrency: Race Conditions & Data Races Explained for Beginners	5:15	CodeLucky	241 views	1y ago	9UU9f4NM08Y
+race condition explained animation	15	Race Condition in SQL	1:24	CodeVerse	1,063 views	2y ago	UCSaXF17AcY
+race condition explained animation	16	What are Race Conditions?	13:09	CodeVault	123,905 views	5y ago	FY9livorrJI
+coupling and cohesion explained	1	Coupling and Cohesion Explained	11:43	Gui Ferreira	21,433 views	2y ago	7pdrZDqEPIw
+coupling and cohesion explained	2	Coupling vs Cohesion Explained | QuiCap	4:31	QuiCap	38,978 views	5y ago	TCMGU7-Ir_k
+coupling and cohesion explained	3	Coupling vs Cohesion comedy • Kent Beck • 2023	3:31	Couch Programmer	2,948 views	2y ago	2r6wUDtE6pc
+coupling and cohesion explained	4	Cohesion and Coupling: Write BETTER PYTHON CODE Part 1	26:14	ArjanCodes	231,818 views	5y ago	eiDyK_ofPPM
+coupling and cohesion explained	5	Coupling and Cohesion	2:07	Udacity	17,124 views	11y ago	Df0WVO-c3Sw
+coupling and cohesion explained	6	Part 2: Coupling and Cohesion	1:26	Andreas Olsson	531 views	3y ago	rGdjtIx8SJ4
+coupling and cohesion explained	7	SOLID Principles? Nope, just Coupling and Cohesion	13:56	CodeOpinion	40,312 views	4y ago	YDNR_gfBk0Q
+coupling and cohesion explained	8	Cohesion and Coupling Explained - High Cohesion and Low Coupling | 7/10	7:23	Learn with Manoj	190 views	5mo ago	WmOTB2x9k1E
+coupling and cohesion explained	9	Coupling and Cohesion	4:23	Vedisoft	546 views	2y ago	rhX_yNjh-fU
+coupling and cohesion explained	10	Coupling and Cohesion in Software Engineering | Learn Coding	10:15	Learn Coding	560,412 views	4y ago	H1PAu3bhmEc
+coupling and cohesion explained	11	LCOM Explained - Coupling vs. Cohesion - Improve Software Quality Immediately	14:14	Toby Solutions (EN) - Software Engineering	1,427 views	9mo ago	r7K2Cj9nHRE
+coupling and cohesion explained	12	Principles of Software Coupling and Cohesion Metrics	1:49	ACID	359 views	8mo ago	kqQWiDhxOWE
+coupling and cohesion explained	13	Cohesion and Coupling in Software Engineering 	17:07	PythonLife	985 views	9mo ago	ZxF16OgcPyk
+coupling and cohesion explained	14	High Cohesion & Low Coupling Explained with Real-Life Examples | Android Design Concept	8:40	WILP Wallah	835 views	9mo ago	boL5SW14Xc4
+coupling and cohesion explained	15	Cohesion and Coupling in Software Engineering	12:47	Gate Smashers	722,131 views	5y ago	NweTzHYBgYU
+coupling and cohesion explained	16	SE 23: Coupling & Cohesion in Software Engineering with Examples @csittutorialsbyvrushali	13:45	CS & IT Tutorials by Vrushali 👩‍🎓	119,275 views	3y ago	vHdx0uMaO3E
+coupling and cohesion explained	17	Cohesion and Coupling	11:34	TutorialsPoint	39,171 views	8y ago	bKYlMcyuvcM
+coupling and cohesion explained	18	Understanding and improving coupling and cohesion	59:17	Feabhas Ltd	3,910 views	7y ago	-XJk27254KA
+coupling and cohesion explained	19	Coupling Is The Biggest Challenge In Software Engineering	13:33	Modern Software Engineering	27,531 views	2y ago	plMttQWztRM
+coupling and cohesion explained	20	Cohesion and Coupling in Software Engineering-Coupling and Cohesion in Software Engineering-Cohesion	4:03	Software and Testing Training	80,436 views	9y ago	lt_USS_B-jg
+dependency injection explained animation	1	Dependency Injection in a Nutshell	2:44	Philipp Lackner	173,133 views	5y ago	yunF2PgJlHU
+dependency injection explained animation	2	Dependency Injection Finally Explained Properly!	15:09	CsMadeEz	34,736 views	3mo ago	HcjrVakEFJM
+dependency injection explained animation	3	Dependency Injection	4:47	Anthony Ferrara	962,513 views	13y ago	IKD2-MAkXyQ
+dependency injection explained animation	4	Dependency Injection Made Simple with Java Examples | Clean Code and Best Practices | Geekific	8:44	Geekific	95,525 views	4y ago	GATSXm7WAxU
+dependency injection explained animation	5	What is Dependency Injection? | Why | Spring	8:17	Telusko	748,014 views	8y ago	Eqi-hYX50MI
+dependency injection explained animation	6	Dependency Injection, The Best Pattern	13:16	CodeAesthetic	1,166,740 views	3y ago	J1f5b4vcxCQ
+dependency injection explained animation	7	Dependency Injection & Inversion of Control	11:00	Ryan Schachte	215,439 views	7y ago	EPv9-cHEmQw
+dependency injection explained animation	8	Dependency Injection Easily Explained	8:14	Software Developer Diaries	22,142 views	3y ago	l7Gu_XrwtZE
+dependency injection explained animation	9	Dependency Injection in 5 Minutes | Geekific	5:13	Geekific	2,734 views	5mo ago	Z-Ve7uHJy_o
+dependency injection explained animation	10	Dependency Injection explained in 3 minutes (Java Spring)	2:53	Hamza	642 views	5y ago	JlGF8uUeqzc
+dependency injection explained animation	11	Dependency Injection Makes Code Easier to Change and Test	7:11	ArjanCodes	112,628 views	2y ago	DpMGEhwuuyA
+dependency injection explained animation	12	Swift Dependency Injection - What is it? What are the benefits?	6:58	Sean Allen	33,262 views	3y ago	l0QehVWz2i0
+dependency injection explained animation	13	Dependency Injection Explained	11:08	Amigoscode	184,865 views	9y ago	oqYRl06DNHQ
+dependency injection explained animation	14	Dependency Injection Explained Like You’re 5 (with FastAPI Examples)	13:23	Eric Roby	46,251 views	2y ago	f270BoTicMA
+dependency injection explained animation	15	Learn Dependency Injection in less than 20 minutes! - C# DI - #csharp #dependencyinjection #net	21:24	tutorialsEU	124,253 views	2y ago	wwzhReyKV2Y
+dependency injection explained animation	16	What is Dependency Injection PHP - in 5 Minutes	5:06	Daily Tuition	20,275 views	6y ago	38zitS5EgW0
+dependency injection explained animation	17	Dependency Injection Explained	9:36	Jono Williams	5,216 views	2y ago	_tk5KftAJbU
+technical debt explained animation	1	What is Tech Debt?	2:46	Tech Index	1,351 views	1y ago	hxLXeKgIsjI
+technical debt explained animation	2	What is Technical Debt and Why Does Tech Debt Matter?	2:10	Eye on Tech	14,102 views	6y ago	cdzUXv8SpjY
+technical debt explained animation	3	Technical Debt Analysis through Software Analytics	16:04	Software Engineering Institute | Carnegie Mellon University	337 views	8y ago	uwWicvn8Yz0
+technical debt explained animation	4	Technical Debt - Improving the Production Pipeline - Extra Credits	8:02	Extra Credits	132,735 views	7y ago	L5NfbpLmMHI
+technical debt explained animation	5	The Real Problem with Technical Debt (And How to Actually Fix It)	3:16	Dev Tools Made Simple	3,978 views	1y ago	OWdz4EbSwkw
+technical debt explained animation	6	Technical Debt Explained for Non-Technical Founders	3:13	Coddy | Your Fractional CTO for Startups	10 views	4mo ago	IUZrbMMoENs
+technical debt explained animation	7	Why technical debt is inevitable | Kevlin Henney's Take	4:36	Dev Tools Made Simple	10,271 views	1y ago	L_JJfwDw_ns
+technical debt explained animation	8	The 3 Causes of Technical Debt	1:29	Dev Interrupted	443 views	5y ago	m2hZnWvqTPk
+technical debt explained animation	9	Tech Debts VS More Features	2:34	Developer Timeline	101,352 views	1y ago	fGmleoCnNag
+technical debt explained animation	10	What is technical debt?  Definition, Overview, and Best Practices	2:53	ProductPlan	29,665 views	6y ago	qGcm6GVyDNw
+technical debt explained animation	11	We'll Fix It Later | A Song About Technical Debt	3:29	Verse Engineering	2 views	20h ago	9B4MzomiMUM
+technical debt explained animation	12	Technical Debt Explained | Why It Happens | How To Solve It	11:09	DevPool	220 views	5y ago	7KNkkePrgNg
+technical debt explained animation	13	AI-Generated Code Is Creating a New Kind of Technical Debt	11:51	Imran Gardezi	56,247 views	8mo ago	S5kQRgJ-iug
+technical debt explained animation	14	Tech Debt: What is it and why should you care? | A non-technical explanation	6:35	Leonard Thiele	406 views	3y ago	2YsqONEoZpQ
+technical debt explained animation	15	Why do we have so much technical debt? – cartoon trailer	1:40	Behavioural Software Club	154 views	4y ago	1BmiV53ZpXg
+technical debt explained animation	16	What is technical debt? Technical Debt Explained Simply for Beginners	3:00	PM Techhub	No views	3w ago	dK57TKdOzec
+technical debt explained animation	17	Technical Debt Explained for Beginners | What is Technical Debt | SCALER	8:38	SCALER	6,346 views	4y ago	v4s-S-GkhjE
+technical debt explained animation	18	Reducing Technical Debt	3:04	LaSoft	602 views	2y ago	iL8aN64ml8s
+technical debt explained animation	19	What is Technical Debt	8:54	orangeandbronze	335 views	2y ago	AEH-2Qicpgw
+technical debt explained animation	20	Technical Debt | Meaning of Technical Debt | Definition of Technical Debt | Technical Vocabulary	3:24	Technical Vocabulary	764 views	5y ago	cyy_FLsjTZw
+systems thinking explained animation	1	Systems Thinking: Framing (Video 2 of 5)	2:19	Community Magic	601 views	5y ago	jmRpVRnprN8
+systems thinking explained animation	2	Award-Winning Animation: SystemsThinking - A New Direction in Healthcare Incident Investigation	3:56	Gyuchan Thomas Jun	106,999 views	9y ago	5oYV3Dqe0A8
+systems thinking explained animation	3	Systems Thinking in 8 minutes.	8:12	Microlots	5,369 views	1y ago	_XkNf5NgU1Y
+systems thinking explained animation	4	Systems Thinking!	5:12	james swanson	683,008 views	12y ago	GPW0j2Bo_eY
+systems thinking explained animation	5	Why Some People Understand Complex Things Effortlessly (Psychology of Systems Thinkers)	10:17	PsychAnimation	447 views	8d ago	KyZUZRVTmdg
+systems thinking explained animation	6	Systems Thinking / An Elementary Guide	4:47	Systems Thinking Schools	7,801 views	3y ago	jvf0N025sV0
+systems thinking explained animation	7	Systems Thinking Explained: How to See the Bigger Picture	6:14	IDEO U	32,631 views	8mo ago	InDvrG-8qOc
+systems thinking explained animation	8	Thinking in Systems	6:14	Bite Size Learning	4,146 views	11mo ago	dklOrAcNh8E
+systems thinking explained animation	9	Systems Thinking white boarding animation project	7:29	james swanson	338,601 views	14y ago	lhbLNBqhQkc
+systems thinking explained animation	10	Why Systems Thinking Is the Most Powerful Tech Skill	7:22	Tiff In Tech	322,950 views	1y ago	hMarCPjGEuw
+systems thinking explained animation	11	What is Systems Thinking?	5:43	Machinations	77,847 views	2y ago	Su8r4YKX_ls
+systems thinking explained animation	12	What is Systems Thinking?	3:56	Sustainability Science Education	196,360 views	7y ago	FW6MXqzeg7M
+systems thinking explained animation	13	Peter Senge Introduction to Systems Thinking	2:21	Kris Wile	288,764 views	12y ago	eXdzKBWDraM
+systems thinking explained animation	14	The Iceberg Model for Systems Thinkers	1:39	The Cloud Institute for Sustainability Education	57,639 views	12y ago	9I5YvLm5KXI
+systems thinking explained animation	15	Systems Thinking: Causal Loop Diagrams	16:41	DonnaGurule	188,391 views	8y ago	LgnBSdcxPD0
+systems thinking explained animation	16	Systems Thinking and Archetypes	4:40	DonnaGurule	7,081 views	8y ago	mZ7wAka3hLc
+systems thinking explained animation	17	Systems Thinking 101 | Anna Justice | TEDxFurmanU	14:20	TEDx Talks	187,771 views	4y ago	bNASybOzruM
+systems thinking explained animation	18	A Systems Story (Systems Thinking)	4:46	BEE Environmental Communication	295,371 views	12y ago	rDxOyJxgJeA
+systems thinking explained animation	19	Systems thinking: a cautionary tale (cats in Borneo)	3:09	Sustainability Illustrated	589,225 views	12y ago	17BP9n6g1F0
+systems thinking explained animation	20	Systems Thinking Explained in Under 10 Min	11:20	Seeing The System and Yassine Sellami	16,885 views	9mo ago	pVZ5S07q2Uo
+why companies still need software engineers AI	1	Is Software Engineering Dying in 2026? (What the Data Actually Says)	12:18	Tech With Tim	245,285 views	1mo ago	1PdgNyOy20w
+why companies still need software engineers AI	2	Kent Beck: Software Engineering in the Age of AI | Prodacity 2026	51:53	Rise8	390,938 views	1mo ago	F8fBgDCf2Y4
+why companies still need software engineers AI	3	The #1 Skill You Need to Survive the AI Era | OpenAI Engineer	9:31	Amigoscode	105,192 views	3d ago	KrlaBpyWH_k
+why companies still need software engineers AI	4	Learning Software Engineering During the Era of AI | Raymond Fu | TEDxCSTU	12:27	TEDx Talks	1,038,741 views	1y ago	w4rG5GY9IlA
+why companies still need software engineers AI	5	How Some Devs Get 10x From AI	18:36	ForrestKnight	31,345 views	21h ago	qCheZDyFX2U
+why companies still need software engineers AI	6	Why Companies Are Quietly Rehiring Software Engineers	9:00	Economy Media	738,752 views	6mo ago	OFmxKgaLN80
+why companies still need software engineers AI	7	Will AI Replace Software Engineers?	13:12	SuperSimpleDev	186,588 views	11mo ago	Oq8TUJuButM
+why companies still need software engineers AI	8	Software Engineers in 2028	1:06	Mark Rieck	576,275 views	2w ago	uYG1TAzexdo
+why companies still need software engineers AI	9	they are lying about ai	11:33	Michael Hoff	45,659 views	21h ago	5DGbpwBaFVs
+why companies still need software engineers AI	10	The New Job of a Software Engineer (It's Not Writing Code)	11:42	Tech With Tim	163,438 views	5d ago	v5FYtD1hy6w
+why companies still need software engineers AI	11	What the Top Companies Do Differently With AI Coding - Martin Harrysson & Prakhar Dixit, McKinsey	20:28	AI Engineer	31,755 views	1d ago	21tuT-e4NVo
+why companies still need software engineers AI	12	AI Coding Is Starting to Collapse	19:12	The Infographics Show	1,966,142 views	1mo ago	F91uY7QiZUs
+why companies still need software engineers AI	13	AI Will Replace Software Engineers? Here’s What’s Actually Happening	10:47	Chris Schwenk | Tech Jobber	190,815 views	2mo ago	l7JaE04t-ik
+why companies still need software engineers AI	14	Why Replacing Developers With AI is Going Horribly Wrong	6:14	DevForge	6,800 views	2mo ago	zeJA_W2VsB0
+why companies still need software engineers AI	15	Why Companies Are Quietly Rehiring Software Engineers...	15:33	Modern Software Engineering	95,575 views	3mo ago	VGE84CeeaMo
+why companies still need software engineers AI	16	Stanford AI Expert: These 3 Jobs Will EXPLODE in the Next 5 Years!	12:43	Sajjaad Khader	459,857 views	2mo ago	Ci7ZDQ3m8cc
+why companies still need software engineers AI	17	Principal Engineer: "AI is the great reset."	21:34	exit node	236,441 views	8d ago	KK-j8JQzqMQ
+why companies still need software engineers AI	18	Should You Still Become a Software Engineer in 2026? GitHub VP	25:00	Jean Lee	298,800 views	4mo ago	W6aOdLlEz1w
+why companies still need software engineers AI	19	how AI killed my software career.	13:31	Andrew Olsson	783,238 views	2w ago	cwsy-6gu5p4
+why companies still need software engineers AI	20	AI Was Supposed to Replace Developers... Until It Couldn't	5:51	DevForge	389,254 views	10mo ago	MjSUCg2NN4g

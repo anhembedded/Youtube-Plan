@@ -7,7 +7,7 @@ Nguồn: [Docs/README.md §1a](README.md#1a-waiting-for-the-owner).
 
 | Việc | Phương án | Khuyến nghị | Hỏi ngày |
 | :--- | :--- | :--- | :--- |
-| Gate 2 của AMN-11 và các điều đi kèm: ngôn ngữ tiếng Việt (G2), kênh riêng (DL1), câu chữ C1, AMN-11 chiếm chỗ thứ hai thay AMN-9 (D-040), Q-018 ([Discover AMN-11 §7](Niches/AMN-11_Software-Engineering-Thinking/Research/Discover.md)) | Vào De-risk với góc SL-04; hoặc chờ; hoặc bỏ | Vào De-risk với góc SL-04 sau khi trả lời Q-018; giữ AMN-9 chờ | 2026-11-10 |
+| Gate 2 của AMN-11 và các điều đi kèm: ngôn ngữ tiếng Việt (G2), công cụ hoạt hình (Manim hay phương án khác, G4), kênh riêng (DL1), câu chữ C1, AMN-11 chiếm chỗ thứ hai thay AMN-9 (D-040), Q-018 ([Discover AMN-11 §7](Niches/AMN-11_Software-Engineering-Thinking/Research/Discover.md)) | Vào De-risk với góc SL-04 cộng hình SL-06; hoặc chờ; hoặc bỏ | Vào De-risk với góc SL-04, phần hình là hoạt hình mô phỏng (SL-06), thử Manim bằng một đoạn 2 phút; trả lời Q-018 trước; giữ AMN-9 chờ | 2026-11-10 |
 | Ảnh chụp thông số kênh YouTube, để kiểm theo [Discover thông số](Niches/AMN-8_Museum-Object-Stories/Research/YouTube-Channel-Settings.md) (EPIC-006C tiêu chí 4) | Gửi ảnh chụp; hoặc bỏ qua bước kiểm | Gửi ảnh chụp: thiết lập sai (ví dụ "made for kids") khó sửa sau khi đăng | 2026-11-05 |
 
 ## 2. Khoảng cách tới video thử đầu tiên
