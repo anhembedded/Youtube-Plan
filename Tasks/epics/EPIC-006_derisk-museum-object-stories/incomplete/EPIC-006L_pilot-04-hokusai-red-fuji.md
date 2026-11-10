@@ -26,7 +26,7 @@ Video 04 đổi dạng chuyện (R-16) và mở nhóm có lời mời của phé
 | `Docs/Niches/AMN-8_Museum-Object-Stories/Videos/hokusai-red-fuji-2026/` | Thư mục video 04 |
 
 ## Resume (optional; while unfinished)
-- **Last verified (2026-11-10):** owner duyệt kịch bản bản 0.3; đã tìm ảnh bổ sung theo D-047: hai khuôn in gỗ thật của Cleveland (`VA-07`, `VA-08`, SRC-297, CC0); chưa dựng mẫu.
-- **Unchecked:** tiêu chí 3, 4.
+- **Last verified (2026-11-10):** owner duyệt kịch bản bản 0.3; ảnh bổ sung theo D-047 (hai khuôn in gỗ thật của Cleveland, SRC-297); đã viết `examples/amn8-04/segments.py` (8 cảnh), `check` đạt (không chữ trên vùng bảo vệ, không cắt vào cận cảnh), ảnh tờ đã xem và sửa (khung mở đầu, tiêu đề, chồng chữ); đang dựng bản ghép không tiếng để gửi owner.
+- **Unchecked:** tiêu chí 3 (bản dựng cuối và kiểm bản dựng), 4 (giờ owner và giờ máy).
 - **Blocker:** không.
-- **Next action:** dựng mẫu theo `examples/amn8-02/segments.py` cho video 04 (VA-04, VA-05, VA-06 là hình dẹt do kênh làm), chạy `check` và ảnh tờ, gửi bản ghép owner xem trên điện thoại (nhất là cảnh mở đầu); hỏi owner số phút đọc kịch bản.
+- **Next action:** xem bản ghép không tiếng (đặc biệt cảnh 1 trên điện thoại), gửi owner; hỏi số phút đọc kịch bản; owner tạo giọng từ khối §4 của S-2; làm SRT, bản cuối (`final=`, `tail=4`), chạy bộ kiểm bản dựng, rồi Publish-Pack.
