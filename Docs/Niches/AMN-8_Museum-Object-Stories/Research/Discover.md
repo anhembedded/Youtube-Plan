@@ -262,7 +262,7 @@ Xếp theo Impact × Uncertainty ([Approach §5](../../../Project-Management/Ini
 | A10 | (Chính sách, DA-8) Video dùng ảnh CC0 của bảo tàng với lời kể tổng hợp từ nhiều nguồn không bị YouTube coi là nội dung tái sử dụng (C5 b) | Video thử: kiểm theo C5 b trước khi đăng; kết quả xét duyệt Partner Program | Open |
 | A11 | (Nguồn và quyền, DA-6) Đủ hiện vật châu Á có ảnh CC0 hoặc miền công cộng đã đọc giấy phép từng ảnh, nguồn gốc không tranh chấp, đa dạng loại vật, cho e.g. 20 video của một loạt thử | Danh sách 20 hiện vật kèm giấy phép và nguồn gốc, lập trước video thử | **Holds** 2026-11-04: [S-1](S1_object-shortlist.md), SRC-149 |
 | A12 | (Mối nối với tiền, A9) Người xem video ngắn về hiện vật châu Á theo dõi kênh đủ để kênh tiến tới ngưỡng YouTube | KPI-3 và KPI-8 của video thử và loạt thử | Open |
-| A20 | "Thời lượng xem trung bình" của YouTube Studio chỉ tính lượt xem ở lại, không tính lượt lướt qua (giờ xem chia lượt xem ra khoảng 37 giây, trong khi Studio ghi 1:00; chia cho số lượt ở lại ra khớp) | Số liệu 7 ngày của hai video thử và trang trợ giúp của YouTube về chỉ số này | Open |
+| A20 | "Thời lượng xem trung bình" của YouTube Studio chỉ tính lượt xem ở lại, không tính lượt lướt qua (giờ xem chia lượt xem ra khoảng 37 giây, trong khi Studio ghi 1:00; chia cho số lượt ở lại ra khớp; cột Engaged views 255 trên 412 cũng khớp) | Số liệu 7 ngày của hai video thử và trang trợ giúp của YouTube về chỉ số này | Open |
 
 ## 8a. Rủi ro (ghi ở [Approach §7](../../../Project-Management/Initiation-phase/Approach.md#7-risk-register))
 | R | Rủi ro của ngách | Cách xử lý |
