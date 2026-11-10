@@ -15,7 +15,7 @@ Trang theo dõi cho owner (tự sinh từ các sổ): [Docs/Status.md](Status.md
 ### 1a. Waiting for the owner
 | Việc | Phương án | Khuyến nghị | Hỏi ngày |
 | :--- | :--- | :--- | :--- |
-| AMN-11: owner tạo kênh YouTube riêng trước video thử đầu (D-043); mời 5–10 người làm kỹ thuật nghe thử giọng (EPIC-008C) | Tạo kênh ngay; hoặc chờ sau thử giọng | Tạo kênh trước khi đăng video 1; mời người nghe khi có mẫu giọng | 2026-11-10 |
+| AMN-11: tạo giọng cho đoạn thử ([S-2](Niches/AMN-11_Software-Engineering-Thinking/Research/S2_voice-test.md) §2) và mời 5–10 người làm kỹ thuật nghe, gửi phiếu §3 (EPIC-008C); owner tạo kênh YouTube riêng trước video thử đầu (D-043) | Tạo kênh ngay; hoặc chờ sau thử giọng | Tạo kênh trước khi đăng video 1; mời người nghe khi có mẫu giọng | 2026-11-10 |
 | Ảnh chụp thông số kênh YouTube, để kiểm theo [Discover thông số](Niches/AMN-8_Museum-Object-Stories/Research/YouTube-Channel-Settings.md) (EPIC-006C tiêu chí 4) | Gửi ảnh chụp; hoặc bỏ qua bước kiểm | Gửi ảnh chụp: thiết lập sai (ví dụ "made for kids") khó sửa sau khi đăng | 2026-11-05 |
 
 Đã trả lời ngày 2026-11-04: PRO-002 điểm 4, Q-016, đường kiếm tiền (giữ tới Plan), AMN-5 và AMN-7 ([D-016](Decisions/D-016_owner-queue-follow-recommendations.md)).
@@ -56,6 +56,7 @@ Trang theo dõi cho owner (tự sinh từ các sổ): [Docs/Status.md](Status.md
 | [Discover AMN-5 truyện cổ Việt Nam để ngủ](Niches/AMN-5_Vietnamese-Legends-for-Sleep/Research/Discover.md) | 2 Discover (EPIC-003) | 0.1 Độ phủ 20 truyện, mảng video để ngủ |
 | [Discover AMN-8 hiện vật bảo tàng](Niches/AMN-8_Museum-Object-Stories/Research/Discover.md) | 2 Discover (AMN-8, EPIC-004) | 1.4 Gate 2 đã duyệt (2026-11-04) |
 | [Hồ sơ chính thức của kênh AMN-8 (CH-1..CH-10, AX-1..AX-12)](Niches/AMN-8_Museum-Object-Stories/Channel/README.md) | 3 De-risk (AMN-8) | 1.0: tách hồ sơ chính thức khỏi `Research/` (D-024..D-036, SRC-240) |
+| [S-2 AMN-11 Thử giọng tiếng Việt có thuật ngữ](Niches/AMN-11_Software-Engineering-Thinking/Research/S2_voice-test.md) | 3 De-risk (AMN-11) | 0.1 Kịch bản thử và phiếu nghe; chưa có số đo |
 | [Discover AMN-11 Tư duy kỹ sư phần mềm thời AI](Niches/AMN-11_Software-Engineering-Thinking/Research/Discover.md) | 2 Discover (AMN-11) | 0.5: Gate 2 PASS vào De-risk có điều kiện (D-041) |
 | [Hồ sơ chính thức của kênh AMN-11 (CH-1..CH-6, AX-1..AX-9)](Niches/AMN-11_Software-Engineering-Thinking/Channel/README.md) | 3 De-risk (AMN-11) | 1.0: lập khi qua Gate 2 (D-041) |
 | [AMN-11 S-1 Kiểm thử kỹ thuật hoạt hình](Niches/AMN-11_Software-Engineering-Thinking/Research/S1_animation-spike.md) | 3 De-risk (AMN-11) | 1.1: Manim và Motion Canvas, deep copy và shallow copy; chờ owner chọn công cụ |

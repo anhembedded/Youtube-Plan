@@ -35,7 +35,7 @@ Ngày sau EPIC-008A là ví dụ (e.g.), không phải cam kết; không có dea
 | :--- | :--- | :--- | :-: | :--- | :--- |
 | [EPIC-008A](completed/EPIC-008A_editorial-validation-kpi.md) | Biên tập, ngưỡng KPI, tiêu chí dừng | `main` | 🔴 | ✅ Done | 2026-11-10 |
 | [EPIC-008B](completed/EPIC-008B_production-spike.md) | Kiểm thử kỹ thuật hoạt hình | `main` | 🔴 | ✅ Done | 2026-11-10 |
-| [EPIC-008C](incomplete/EPIC-008C_voice-trust-spike.md) | Kiểm thử giọng và niềm tin | `main` | 🟡 | ⬜ | — |
+| [EPIC-008C](incomplete/EPIC-008C_voice-trust-spike.md) | Kiểm thử giọng và niềm tin | `main` | 🟡 | 🟡 Chờ owner | — |
 | [EPIC-008D](incomplete/EPIC-008D_content-pilot.md) | Ba video thử | `main` | 🔴 | ⬜ | — |
 | [EPIC-008E](incomplete/EPIC-008E_audience-validation.md) | Đọc khán giả | `main` | 🔴 | ⬜ | — |
 | [EPIC-008F](incomplete/EPIC-008F_investment-decision.md) | Quyết định đầu tư | `main` | 🟡 | ⬜ | — |
