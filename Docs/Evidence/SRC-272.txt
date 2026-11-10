@@ -1,4 +1,4 @@
-SRC-265: Ảnh chụp màn hình phân tích số liệu thực tế (Analytics) video thử 02 (Namban screen) sau khi đăng thử nghiệm bản v9 (owner gửi ngày 2026-11-07).
+SRC-272: Ảnh chụp màn hình phân tích số liệu thực tế (Analytics) video thử 02 (Namban screen) sau khi đăng thử nghiệm bản v9 (owner gửi ngày 2026-11-07).
 
 1. Bối cảnh:
 - Video được đăng thử nghiệm với tiêu đề: "Around 1600, a Japanese screen showed the Portuguese arriving. Look who w..."
