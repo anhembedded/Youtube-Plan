@@ -1,6 +1,6 @@
 # EPIC-007C — Tổng hợp: hệ thống và phản chứng, chấm, đối chiếu Clarify, kiểm độc lập, đề xuất Gate 2
 
-**Status:** 🟡 In progress
+**Status:** ✅ Done (2026-11-10)
 **Source:** Owner, 2026-11-10: *"hãy discover giúp toi"* (SRC-256)
 **Risk:** 🟡 — Kết luận phải có bằng chứng để owner duyệt Gate 2
 **Size:** M
@@ -22,7 +22,7 @@ Gom mười mảng thành kết luận Gate 2 cho AMN-11 ([Discover của ngách
 - [x] 3. Mọi dòng Niche-Criteria §5 có trả lời, phase hoặc mâu thuẫn (§6); R-20 đến R-23 ở Approach §7; A13 đến A18 ở sổ giả định; DS-1 đến DS-5.
 - [x] 4. Niche.md, sổ ngách, So sánh ứng viên, chỉ mục, bảng công việc cập nhật.
 - [x] 5. Kiểm độc lập (Framework §8 quy tắc 1) xong, 5 lỗi chặn đã sửa (Discover §8, bản 0.2).
-- [ ] 6. Owner quyết Gate 2 (C7), G2, DL1, C1, chỗ của AMN-9, Q-018.
+- [x] 6. Owner quyết Gate 2: PASS vào De-risk có điều kiện; G2, DL1, C1, chỗ của AMN-9, Q-018 (D-041).
 
 ## 4. Approach
 Chấm theo Niche-Criteria; phản chứng theo Failure-Traps; kiểm độc lập bằng một trợ lý mới.
@@ -36,8 +36,5 @@ Chấm theo Niche-Criteria; phản chứng theo Failure-Traps; kiểm độc l�
 ## 6. Verification
 `python3 .github/scripts/check_docs.py`; kiểm độc lập.
 
-## Resume
-- **Last verified (2026-11-10):** Discover 0.4 sau hai lần kiểm độc lập (thêm góc hoạt hình mô phỏng); các sổ cập nhật; bộ kiểm tài liệu chạy.
-- **Unchecked:** tiêu chí 6 (owner quyết Gate 2, G2, DL1, C1, chỗ của AMN-9, Q-018).
-- **Blocker:** chờ owner.
-- **Next action:** ghi quyết định của owner (Gate 2 ở `Docs/README.md` §3); nếu vào De-risk thì lập epic De-risk AMN-11 và kiểm giọng tiếng Việt 30 giây trước video thử.
+## Notes (written when done)
+Gate 2 qua ngày 2026-11-10 (D-041); De-risk ở EPIC-008.

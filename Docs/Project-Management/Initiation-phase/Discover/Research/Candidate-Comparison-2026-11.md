@@ -16,7 +16,7 @@
 ## 1. Bảng so sánh, phần 1 (CR-30 đến CR-33)
 | Ứng viên | CR-30 Nhu cầu | CR-31 Cung trống | CR-32 Cầu kế bên | CR-33 Lợi thế owner |
 | :--- | :-: | :-: | :-: | :-: |
-| [AMN-11 Tư duy kỹ sư phần mềm thời AI](../../../../Niches/AMN-11_Software-Engineering-Thinking/Niche.md) | ✅ | 🟡 | ✅ | 🟡 |
+| [AMN-11 Tư duy kỹ sư phần mềm thời AI](../../../../Niches/AMN-11_Software-Engineering-Thinking/Niche.md) | 🟡 | 🟡 | 🟡 | 🟡 |
 | [TP-1 Đời thường Việt Nam xưa](Niche-Screening-2026-11.md) (gồm TP-4, TP-5, DT-3, DT-4, DT-5) | ✅ | ✅ | ✅ | ✅ |
 | [AMN-5 Truyện cổ Việt Nam để ngủ](../../../../Niches/AMN-5_Vietnamese-Legends-for-Sleep/Niche.md) (gồm DT-1, DT-2, N5) | ✅ | ✅ | ✅ | ✅ |
 | [TP-7 Nghề trước và sau AI](Niche-Screening-2026-11.md) | ✅ | ✅ | ✅ | 🟡 |
@@ -60,7 +60,7 @@ CR-40 và CR-41 là cổng (lớp 0): một ❌ là loại.
 
 | Ứng viên | CR-38 Doanh thu | CR-39 Lâu bền | CR-40 Remake, không copy | CR-41 Owner kiểm chứng được |
 | :--- | :-: | :-: | :-: | :-: |
-| [AMN-11 Tư duy kỹ sư phần mềm thời AI](../../../../Niches/AMN-11_Software-Engineering-Thinking/Niche.md) | ❔ | 🟡 | ✅ (khác câu chữ C1) | ✅ |
+| [AMN-11 Tư duy kỹ sư phần mềm thời AI](../../../../Niches/AMN-11_Software-Engineering-Thinking/Niche.md) | ❔ | 🟡 | ✅ (ngoại lệ C1, D-041) | ✅ |
 | TP-1 Đời thường Việt Nam xưa | ❔ | ✅ | 🟡 | ✅ |
 | AMN-5 Truyện cổ Việt Nam để ngủ | ❔ | ✅ | ✅ | 🟡 |
 | TP-7 Nghề trước và sau AI | ❔ | 🟡 | ✅ | 🟡 |
@@ -88,7 +88,7 @@ CR-42 là cổng (lớp 0). Mọi ô là nhận định, chưa đo; CR-43 đo sa
 
 | Ứng viên | CR-42 Trọn chuyện 1–3 phút | CR-43 Câu mở | CR-44 Nhịp đăng | Qua cổng các phần trước? |
 | :--- | :-: | :-: | :-: | :--- |
-| [AMN-11 Tư duy kỹ sư phần mềm thời AI](../../../../Niches/AMN-11_Software-Engineering-Thinking/Niche.md) | ✅ | ✅ | 🟡 | Có; chờ owner quyết G2, C1 |
+| [AMN-11 Tư duy kỹ sư phần mềm thời AI](../../../../Niches/AMN-11_Software-Engineering-Thinking/Niche.md) | 🟡 | 🟡 | 🟡 | Có; Gate 2 PASS có điều kiện (D-041) |
 | N2 Hiện vật bảo tàng | ✅ | ✅ | 🟡 | Có |
 | TP-7 Nghề trước và sau AI | ✅ | ✅ | 🟡 | Có |
 | Dữ liệu tự đo | ✅ | ✅ | 🟡 | Có |

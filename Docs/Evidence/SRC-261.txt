@@ -1,0 +1,65 @@
+Source: TopDev, Vietnam IT Market Report 2023 — Vietnam Tech Talents Report (PDF), trang "Vietnam: outsourcing destination"
+URL: https://topdev.vn/TopDev_VietnamITMarketReport2023_VietnamTechTalentsReport.pdf
+Checked: 2026-11-10 (curl, TLS on), HTTP 200
+SHA-256 of the downloaded file (16): 16ba5b6c28b84518
+Note: Trích đoạn quanh số 530,000 (pdftotext -layout, dòng 821-880); PDF gốc 6,6 MB không lưu.
+
+                                                                                            also good sources for developers to                                                                    • “Java Programming Masterclass” course
+                                      Podcast           5.5%                                look for news & updates about tech                • “The Complete Python Bootcamp” course
+                                                                                            industry.
+
+
+                                                                                                                                                                                   Vietnam Tech Talents Report | © 2023 TopDev All Rights Reserved           14
+Top IT Jobs For Developers
+VIETNAM LABOR FORCE & DEVELOPERS RANKING                                                                                                                                                                              2023 Vietnam IT Market Report By TopDev
+
+
+
+
+                                                                                                                       VIETNAM: OUTSOURCING DESTINATION
+ TECH/ DIGITAL LABOR FORCE                                     ANNUAL STUDENTS
+                                                                                                                       UNESCO STATISTICS                          KEARNEY’S GLOBAL SERVICE                   ACCELERANCE
+        WORKING IN                                                 ENROLLMENT
+    COMPUTER SCIENCE                                          (COMPUTER SCIENCE                                        TOP 10                                     LOCATION INDEX                             TOP 2
+   & IT-RELATED SECTORS                                       & IT-RELATED MAJOR)                                      Countries That Produce The Most
+                                                                                                                       Engineers after Russia, USA, Iran,
+                                                                                                                                                                  6TH                                        Vietnam was one of the two leading
+                                                                                                                                                                                                             software outsourcing destinations in
+                                                                                                                                                                  Among the top countries for software
+               530,000                                      50,000 - 57,000                                            Japan, South Korea, Indonesia,
+                                                                                                                       Ukraine, Mexico & France.
+                                                                                                                                                                  outsourcing services (2021)                SEA     (2022    Global     Software
+                                                                                                                                                                                                             Outsourcing Trends and Rates Guide)
+  Based on the estimated ratio (1.0%+) of Tech & IT-     Based on annually report from MOET from 2019 -
+  related sectors labor force on total labor force       2022 in ratio of Information Technology related
+  from 15 years & above.                                 majors on annual general universities/ colleges               VIETNAM: ABUNDANT LABOR SUPPLY BUT LIMITED IN SKILL LEVEL
+                                                         enrollment quotas.
+                                                                                                                       TOTAL WORKFORCE INDEX TM                   TOTAL WORKFORCE INDEX TM REMOTE READINESS RANKING
+                                                                                                                       GLOBAL RANKING                             REGIONAL RANKING         51/60
+IT PERSONNELS DEMAND IN VIETNAM 2018 - 2024
+(COMPUTER SCIENCE & IT-RELATED SECTORS ONLY)                                                                           47/60                                      11/11
+    Need
+                                                                                                                       PROFICIENT IN ENGLISH                      HIGHLY SKILLED WORKERS                    RATIO OF R&D WORKERS
+
+
+
+
+                                                                                                          700,000
+                                                                                                                       ONLY 5%                                    11.67%                                    TO EVERY 1,000 IN WORKFORCE
+
+                                                                                          650,000
+    Lack
+                                                                                                                                                                                                             1.5 / 1000
+                                                                          550,000
+
+                                                                                                                       of the total workforce                     of the total workforce
+                                                            530,000
+
+
+
+
+                                                                                                    200,000
+                                              450,000
+
+
+
