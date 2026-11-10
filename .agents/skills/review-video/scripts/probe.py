@@ -81,9 +81,33 @@ def silence(path):
     return [(a, en[i] if i < len(en) else None) for i, a in enumerate(st)]
 
 def luma_series(path):
-    r = sh(['ffmpeg', '-nostats', '-i', path, '-vf', 'signalstats,metadata=print:key=lavfi.signal_stats.YAVG:file=-', '-an', '-f', 'null', '-'])
-    ys = [float(x) for x in re.findall(r'YAVG=([\d.]+)', r.stdout)]
-    return ys
+    """Per frame: mean luma (YAVG) and mean absolute luma difference to the previous frame (YDIF)."""
+    r = sh(['ffmpeg', '-nostats', '-i', path, '-vf', 'signalstats,metadata=print:file=-', '-an', '-f', 'null', '-'])
+    ys = [float(x) for x in re.findall(r'signalstats\.YAVG=([\d.]+)', r.stdout)]
+    yd = [float(x) for x in re.findall(r'signalstats\.YDIF=([\d.]+)', r.stdout)]
+    return ys, yd
+
+def motion_report(yd, fps):
+    """Cuts, shot lengths, motion per second and the longest near-static run, from YDIF.
+    Cut = a frame whose YDIF is >= 25 after three quiet frames (a crossfade does not register).
+    Relative numbers only: no source gives a limit, so they point the eye at seconds to look at."""
+    cuts = []
+    for i in range(3, len(yd)):
+        if yd[i] >= 25 and max(yd[i - 3:i]) <= 10: cuts.append(i / fps)
+    per = []
+    n = int(fps)
+    for k in range(0, len(yd) - n + 1, n): per.append(sum(yd[k:k + n]) / n)
+    run = best = 0; start = bs = 0
+    for k, v in enumerate(per):
+        if v < 0.15:
+            if run == 0: start = k
+            run += 1
+            if run > best: best, bs = run, start
+        else: run = 0
+    srt = sorted(per); med = srt[len(srt) // 2] if srt else 0; p95 = srt[int(len(srt) * .95)] if srt else 0
+    top = sorted(range(len(per)), key=lambda k: -per[k])[:5]
+    shots = [b - a for a, b in zip([0] + cuts, cuts + [len(yd) / fps])]
+    return dict(cuts=cuts, shots=shots, med=med, p95=p95, top=sorted(top), still=(bs, best), per=per)
 
 def flash_screen(ys, fps):
     """Screening only: count windows of 1 s with >3 opposing frame-to-frame swings of mean luma >= 10% of 255.
@@ -143,6 +167,29 @@ def sheet(path, out, times, w=216):
     for _, f in files: os.remove(f)
     return sheets
 
+def storyboard(path, cues, out, w=250, cols=4, per=12):
+    """One tile per subtitle cue: the frame at the middle of the cue with its sentence below,
+    so a reviewer can judge whether the picture and the motion fit what is said (AX-6)."""
+    from PIL import Image, ImageDraw
+    import textwrap
+    os.makedirs(out, exist_ok=True); tiles = []
+    for i, (a_, b_, body) in enumerate(cues):
+        t = (a_ + b_) / 2; f = os.path.join(out, 'sb_%03d.png' % i)
+        sh(['ffmpeg', '-y', '-v', 'error', '-ss', '%.3f' % t, '-i', path, '-frames:v', '1', '-vf', 'scale=%d:-2' % w, f])
+        if os.path.exists(f): tiles.append((i + 1, a_, b_, ' '.join(body), f))
+    sheets = []
+    for k in range(0, len(tiles), per):
+        part = tiles[k:k + per]; ims = [Image.open(x[4]) for x in part]; h = ims[0].height
+        cap = 70; rows = (len(part) + cols - 1) // cols
+        S = Image.new('RGB', (cols * w, rows * (h + cap)), (24, 24, 24)); d = ImageDraw.Draw(S)
+        for j, ((n, a_, b_, txt, _), im) in enumerate(zip(part, ims)):
+            x, y = (j % cols) * w, (j // cols) * (h + cap)
+            S.paste(im, (x, y)); d.text((x + 3, y + h + 2), '#%d %.1f-%.1fs' % (n, a_, b_), fill=(255, 255, 0))
+            for q, line in enumerate(textwrap.wrap(txt, 36)[:4]): d.text((x + 3, y + h + 14 + 12 * q), line, fill=(235, 235, 235))
+        p_ = os.path.join(out, 'storyboard_%02d.png' % (k // per + 1)); S.save(p_); sheets.append(p_)
+    for t_ in tiles: os.remove(t_[4])
+    return sheets
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('video'); ap.add_argument('--srt'); ap.add_argument('--out', default='review_out')
@@ -178,8 +225,13 @@ def main():
     row('AU-4', 'No silence >= 0.8 s inside the speech (list: start-end s)', ', '.join('%.1f-%s' % (s, '%.1f' % e if e else 'end') for s, e in sl) or 'none', not [s for s in sl if s[1] and s[0] > 0.1 and s[1] < dur - 0.1], 'REVIEW')
     bl = black(a.video); row('VI-1', 'No black frames >= 0.1 s', str(bl) or 'none', not bl)
     fz = freeze(a.video); row('VI-2', 'No frozen picture >= 1.5 s (the end card may freeze on purpose)', str([(round(s, 1), d and round(d, 1)) for s, d in fz]) or 'none', not fz, 'REVIEW')
-    ys = luma_series(a.video); sw, bad = flash_screen(ys, fps or 30)
-    row('VI-3', 'Flash screening: no >3 opposing luma swings in 1 s (not a WCAG test)', 'swings=%d windows=%s' % (len(sw), bad or 'none'), not bad)
+    ys, yd = luma_series(a.video); sw, bad = flash_screen(ys, fps or 30); M = motion_report(yd, fps or 30)
+    row('VI-3', 'Flash screening: no >3 opposing luma swings in 1 s (not a WCAG test)', 'frames=%d swings=%d windows=%s' % (len(ys), len(sw), bad or 'none'), len(ys) > 0 and not bad)
+    sh_ = M['shots']; ms = sorted(sh_)
+    row('MO-8', 'Cuts and shot length (s): count, shortest, median (cadence, AX-3)', '%d cuts, min %.1f, median %.1f' % (len(M['cuts']), ms[0] if ms else 0, ms[len(ms) // 2] if ms else 0), True); R[-1] = R[-1][:3] + ('INFO',)
+    row('MO-9', 'Motion per second (mean luma change): median, p95, busiest seconds', '%.2f, %.2f, %s' % (M['med'], M['p95'], M['top']), True); R[-1] = R[-1][:3] + ('INFO',)
+    row('MO-0', 'Motion data read (frames with YDIF)', str(len(yd)), len(yd) > 0)
+    row('MO-10', 'Longest near-static run (s): start s, length s (a hold is fine on a key detail, a dead picture is not)', '%d s, %d s' % M['still'], M['still'][1] < 6, 'REVIEW')
     if a.srt:
         cues = parse_srt(a.srt); fast, long_, many, short, ov = srt_report(cues)
         row('TX-1', 'Subtitle reading speed <= 20 cps (SRC-195); this is the source SRT, the burned text is split further', 'cues=%d over=%s' % (len(cues), fast or 'none'), not fast, 'REVIEW')
@@ -192,6 +244,9 @@ def main():
     print('| ID | Check | Measured | Verdict |\n| :--- | :--- | :--- | :--- |')
     for i, c, val, vd_ in R: print('| %s | %s | %s | %s |' % (i, c, val.replace('|', '/'), vd_))
     print('\nContact sheets (look at every one): ' + ', '.join(sheets))
+    if a.srt:
+        sb = storyboard(a.video, cues, a.out)
+        print('Storyboard sheets, one tile per subtitle cue with its sentence (judge picture against words, AX-6): ' + ', '.join(sb))
     print('FLAG = outside the threshold; REVIEW = needs a human look; INFO = reported only.')
 
 if __name__ == '__main__':
