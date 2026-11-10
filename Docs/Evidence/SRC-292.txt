@@ -1,0 +1,6 @@
+SRC-292: V&A, "Japanese woodblock prints (ukiyo-e)"
+URL: https://www.vam.ac.uk/articles/japanese-woodblock-prints-ukiyo-e
+Ngày tải: 2026-11-10 (curl, kiểm TLS bình thường)
+Ghi chú: văn bản trích tự động, chỉ giữ đoạn dùng.
+
+print the colours pink and green, but it wasn't until 1765 that the technique of using multiple colour woodblocks was perfected. The glorious full-colour prints that resulted were known as nishiki-e or 'brocade pictures'. Geisha in a Hurry, woodblock print, Utagawa Kuniyasu, c. 1816-1818, Japan. Museum no. E.10458-1886, © Victoria and Albert Museum, London The team involved in the production of ukiyo-e was known as the 'ukiyo-e quartet'. It comprised the publisher (who usually had ove
