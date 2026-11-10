@@ -25,12 +25,12 @@ Chỉ ghi số đo thật; ước tính ghi rõ là ước tính.
 | Khâu | Phút | Ghi chú |
 | :--- | :--- | :--- |
 | Tìm nguồn, lập Brief, viết S-3 và tự kiểm 2 lăng kính | — | Trợ lý thực hiện từ dữ liệu bảo tàng CC0 (`SRC-270`..`SRC-275`) |
-| Dựng và xuất bản cuối | ~4 (máy chạy) | Đã xuất `final/amn8-03-vietnam-covered-jar-v1.mp4` (25,49 MiB, 1080×1920, BT.709, 30 fps, `-14.6 LUFS`, `c2pa = 0`) + `Publish-Pack.md` |
+| Dựng và xuất bản cuối | ~6 (máy chạy) | Đã xuất `final/amn8-03-vietnam-covered-jar-v1.mp4` (30,84 MiB, 1080×1920, BT.709, 30 fps, `-14.6 LUFS`, True Peak `-4.3 dBFS`, `c2pa = 0`) + `Publish-Pack.md` |
 | Credit ElevenLabs | 1.425 ký tự (233 từ) | Số ký tự đầu vào thực tế tại §4 của `S3_facts-and-script.md` |
 
 ## 2a. Khác video 01 và 02 ở hình và tiếng (để đọc số liệu cho đúng)
 Video 03 là hiện vật Việt Nam thứ hai (sau tượng Đồng Dương của Video 01), nhưng khác hẳn hai video trước ở:
-- **Loại vật & Chất liệu:** Hũ gốm men hoa lam (1500s–1600s) có ba góc ảnh CC0 riêng (toàn thân có nắp gỗ `1998.285`, thân không nắp `1998.285.a`, và cận cảnh nắp gỗ `1998.285.b`), không phải tượng đá đơn (Video 01) hay bình phong đại cảnh (Video 02).
+- **Loại vật & Chất liệu:** Hũ gốm men hoa lam (1500s–1600s) có ba góc ảnh CC0 riêng (`1998.285`, `1998.285.a`, `1998.285.b`), kết hợp đối chiếu trực quan bằng ảnh bảo tàng thật cùng thời kỳ: bình sứ hoa lam nhà Minh `1917.13` (`VA-12`), bình gốm Chu Đậu thế kỷ 15 (`VA-13`), đĩa gốm tàu đắm Cù Lao Chàm (`VA-14`) và ảnh tư liệu phố Bangkok năm 1948 (`VA-15`), không phải tượng đá đơn (Video 01) hay bình phong đại cảnh (Video 02).
 - **Kiểu câu mở (`PB-3`):** Mở đầu bằng nghịch lý nguồn gốc (*"acquired at a Bangkok flea market by 1950"* $\rightarrow$ trông như gốm Trung Quốc nhưng là gốm Việt Nam).
 - **Khung hình 0–2s (`AX-1`):** Áp dụng ngay bài học `SRC-269` từ Video 02 — dùng khung trung-cận tràn 100% khung dọc 9:16 ngay từ giây 0.0s.
 

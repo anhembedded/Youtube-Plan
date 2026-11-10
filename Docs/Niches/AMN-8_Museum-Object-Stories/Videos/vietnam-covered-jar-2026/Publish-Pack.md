@@ -34,15 +34,16 @@ Wait—Is This "Chinese" Jar Actually Vietnamese?
 ```text
 Acquired at a Bangkok flea market by 1950, a blue-and-white jar that looks Chinese turns out to be 16th- or 17th-century Vietnamese export stoneware—revealed by its unglazed neck, iron-brown foot wash, and lively brushwork.
 
-Image: a real photograph (CC0) of Covered Jar, Vietnam, 1500s–1600s, stoneware with blue and white decoration, The Cleveland Museum of Art, 1998.285, https://clevelandart.org/art/1998.285
+Image: real photographs (CC0) of Covered Jar, Vietnam, 1500s–1600s, stoneware with blue and white decoration, The Cleveland Museum of Art, 1998.285 (https://clevelandart.org/art/1998.285); Ming comparison jar, China, 1522–66, CMA 1917.13 (CC0); Chu Dau vase, National Museum of Vietnamese History (CC0); Cu Lao Cham shipwreck ceramic dish (CC0); archival Bangkok street scene, 1948 (Public Domain).
 Script: written by this channel from the sources below. Maps and on-screen text: made by this channel.
 Narration: AI voice (synthetic).
 
 Sources:
-1. The Cleveland Museum of Art — Covered Jar (1998.285, 1998.285.a, 1998.285.b)
+1. The Cleveland Museum of Art — Covered Jar (1998.285, 1998.285.a, 1998.285.b) & Ming Jar (1917.13)
 2. Victoria and Albert Museum — Jar & Cover (FE.10:1, 2-1987) & Ming sea-ban context
 3. Minneapolis Institute of Art — Vietnamese blue-and-white brushwork (2007.19.1)
-4. Historical distribution summaries (Central Thailand, Java, Japan, Hoi An wreck)
+4. National Museum of Vietnamese History / Wikimedia Commons CC0 & Public Domain archival assets
+5. Historical distribution summaries (Central Thailand, Java, Japan, Hoi An wreck)
 Map data: Natural Earth.
 
 #Vietnam #Ceramics #MuseumObjects
@@ -130,3 +131,4 @@ Sources: Cleveland Museum of Art (1998.285), V&A London (FE.10:1, 2-1987), Minne
 
 ## 4. Sau khi đăng xong
 1. Chụp màn hình hoặc dán link bài đăng và báo **số phút thực tế owner đã dùng để đăng** cho trợ lý ghi vào [Results.md](Results.md) (`KPI-7`, `D-032`).
+

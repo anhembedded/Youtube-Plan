@@ -1,0 +1,31 @@
+URL: https://openaccess-api.clevelandart.org/api/artworks/?q=1917.13&cc0=1&has_image=1
+Retrieved: 2026-11-10
+---
+{
+  "cma_1917_13": {
+    "url": "https://clevelandart.org/art/1917.13",
+    "title": "Jar",
+    "creation_date": "1522–66",
+    "culture": [
+      "China, Jiangxi Province, Jingdezhen kilns, Ming dynasty (1368–1644), Jiajing mark and reign (1522–66)"
+    ],
+    "technique": "porcelain with underglaze blue decoration",
+    "license": "CC0",
+    "print_image": "https://openaccess-cdn.clevelandart.org/1917.13/1917.13_print.jpg"
+  },
+  "commons_assets": [
+    {
+      "file": "File:Yuhuchun vase, Chu Dau kiln, Hai Duong, Early Le dynasty, 15th century AD, blue & white glazed ceramic with polychrome - National Museum of Vietnamese History - Hanoi, Vietnam - DSC05692.JPG",
+      "license": "CC0"
+    },
+    {
+      "file": "File:Ceramic Vessel from Cham Island Shipwreck (15425591291).jpg",
+      "license": "CC0"
+    },
+    {
+      "file": "File:Silom-bkk-neighborhood-1948.jpg",
+      "license": "Public domain",
+      "date": "1948"
+    }
+  ]
+}

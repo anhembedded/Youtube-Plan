@@ -132,6 +132,7 @@ Các trang web dùng làm nguồn (`Docs/README.md` §7) được tải về ng�
 | SRC-273 | https://en.wikipedia.org/wiki/Chatuchak_Weekend_Market | 200 | .txt | db54199da269e44a |
 | SRC-274 | https://en.wikipedia.org/wiki/Haijin | 200 | .txt | 48620f5b3b9414d9 |
 | SRC-275 | https://search.artsmia.org/Vietnam | 200 | .txt | 65362774e70bc14b |
+| SRC-276 | https://openaccess-api.clevelandart.org/api/artworks/?q=1917.13&cc0=1&has_image=1 | 200 | .txt | 6581690030566687 |
 
 **Không tải được:** SRC-61 (Bigsby, HTTP 403), SRC-63 (Oosterwijk, bị chặn), SRC-16 (AdSense Terms: chỉ có bộ chọn quốc gia), SRC-19 (Transparency Report: chỉ có khung JavaScript), SRC-29 (Midjourney: HTTP 403). Các nguồn này vẫn chỉ là link trong sổ nguồn; xem lại bằng trình duyệt.
 

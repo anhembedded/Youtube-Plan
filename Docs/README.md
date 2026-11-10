@@ -530,6 +530,7 @@ Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. R
 | SRC-273 | Wikipedia, "Chatuchak Weekend Market" — https://en.wikipedia.org/wiki/Chatuchak_Weekend_Market : lịch sử chợ phiên cuối tuần Bangkok từ năm 1942–1948 tại Sanam Luang / Sanam Chai; lưu ở `Docs/Evidence/SRC-273.txt` | Bách khoa (L1, bối cảnh thị trường Bangkok) | 2026-11-10 |
 | SRC-274 | Wikipedia, "Haijin" — https://en.wikipedia.org/wiki/Haijin : lệnh cấm hải vận tư nhân thời nhà Minh (sea bans); lưu ở `Docs/Evidence/SRC-274.txt` | Bách khoa (L1, đối chiếu với SRC-271) | 2026-11-10 |
 | SRC-275 | Minneapolis Institute of Art (`search.artsmia.org`), hồ sơ giám tuyển 3 hiện vật gốm Việt Nam (`2007.19.1`, `2001.4.67a, b`, `2000.82.3a, b`) : đặc trưng phóng khoáng nét bút gốm Việt và đổi mới kiểu dáng xuất khẩu TK 11–14; lưu ở `Docs/Evidence/SRC-275.txt` | Bảo tàng (MIA) | 2026-11-10 |
+| SRC-276 | Cleveland Museum of Art `1917.13` (*Jar*, China Jingdezhen Ming 1522–66, CC0) & 3 ảnh CC0/PD bổ sung cho Video 03 (`VA-13` bình gốm Chu Đậu Bảo tàng Lịch sử Quốc gia HN, `VA-14` đĩa gốm tàu đắm Cù Lao Chàm, `VA-15` phố Bangkok năm 1948); lưu ở `Docs/Evidence/SRC-276.txt` | Bảo tàng & Lưu trữ CC0/PD | 2026-11-10 |
 | SRC-74 | Podcastor, "How to Start a True Crime YouTube Channel" — https://podcastor.ai/blog/how-to-start-a-true-crime-youtube-channel | Hướng dẫn của công ty bán công cụ (Assumption) | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-74.txt); nguồn an toàn hơn và cảnh báo AP, Reuters |
 
 ## 8. Case studies (Hồ sơ tình huống thực chiến)
