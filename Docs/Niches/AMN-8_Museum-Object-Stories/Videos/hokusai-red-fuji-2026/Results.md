@@ -24,6 +24,8 @@ Chỉ ghi số đo thật; ước tính ghi rõ là ước tính.
 ## 2. Thời gian máy chạy và chi phí
 | Khâu | Phút | Ghi chú |
 | :--- | :--- | :--- |
+| Tìm ảnh bổ sung và nguồn (D-047), viết kế hoạch dựng `segments.py` | khoảng 25 | Ước tính theo thời gian lệnh và các lần chạy, không phải giờ owner |
+| Dựng mẫu 8 cảnh, ảnh tờ, hai lần sửa, ghép không tiếng 94 giây | khoảng 20 | Máy chạy, ước tính theo thời gian lệnh: kiểm `check` mỗi lần khoảng 13 giây, ảnh tờ khoảng 3 phút, ghép đủ khoảng 2 phút; bản mẫu 94,0 giây, 19,3 MB, 5 lần cắt, không khung đen, không nháy (đo) |
 
 ## 3. Số liệu sau 7 ngày (KPI-1 đến KPI-4)
 TODO → De-risk phase: số liệu ghi theo quy trình đọc số liệu kênh sau 7 ngày đăng; nhóm có lời mời (D-049).
