@@ -254,6 +254,8 @@ Nhật ký toàn bộ giả định của dự án. Chi tiết nằm trong tài 
 | A19 | (AMN-11) Hoạt hình mô phỏng cơ chế giúp người xem ở lại, hiểu và áp dụng được sang tình huống khác, hơn sơ đồ tĩnh | [Discover AMN-11 §6a](Niches/AMN-11_Software-Engineering-Thinking/Research/Discover.md) | Ba chiều: KPI-2 quanh đoạn mô phỏng; hiểu; chuyển giao | Open |
 
 ## 7. Source register
+
+Nguồn chỉ của một ngách hoặc một video nằm ở `Sources.md` trong thư mục của nó, không ở đây: [AMN-8](Niches/AMN-8_Museum-Object-Stories/Sources.md) và [video 02 của AMN-8](Niches/AMN-8_Museum-Object-Stories/Videos/namban-screen-2026/Sources.md). Mã SRC dùng chung một dãy số.
 Bản lưu của các nguồn có link (tải 2026-11-03, kèm hash) nằm ở [Evidence](Evidence/README.md); các nguồn không tải được ghi ở đó.
 Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. Rà soát 2026-11-02: các nguồn đánh dấu ⚠️ chưa có link nên mọi Fact dựa trên chúng thực chất mới là Assumption cho tới khi bổ sung link. Tài liệu trích dẫn mã ID (ví dụ "Fact, SRC-1"). Nguồn có thể thay đổi (như trang chính sách) sẽ ghi ngày kiểm tra; khi kiểm tra lại, ngày được cập nhật và các Fact liên quan được rà soát lại.
 
@@ -528,12 +530,7 @@ Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. R
 | SRC-269 | Owner trong chat: *"tiếng anh phải dùng phiên âm thui ní"* | The owner | 2026-11-10 |
 | SRC-270 | Owner trong chat: *"móa, ghi âm nghe khiếp quá, có khi tôi phải tự thu âm quá"* | The owner | 2026-11-10 |
 | SRC-271 | Owner trong chat: *"tôi tự thu âm, ghi quyết định đi"* | The owner | 2026-11-10 |
-| SRC-272 | Ảnh chụp Analytics TikTok của video thử 02 (bản v9) sau khoảng 2 giờ: 18 lượt xem, thời gian xem trung bình 3,54 giây, 0 người theo dõi; lưu ở `Docs/Evidence/SRC-272.txt` (mã đổi từ SRC-265 do trùng) | Số đo của owner, trợ lý ghi | 2026-11-07 |
-| SRC-273 | Ảnh chụp YouTube Studio của kênh Objects of Asia, tab Overview, 28 ngày tới 2026-11-09: 412 lượt xem, 4,3 giờ xem, +2 sub; hai video 254 và 156 lượt xem; lưu ở `Docs/Evidence/SRC-273.png` | Số đo của owner | 2026-11-10 |
 | SRC-274 | Owner trong chat: *"back lại kệ asia obj đi, phân tích, cần gì thì nói tui chụp tiếp. tui cũng chưua biết là 2 vic đó có tiếp cận được thị trường nước ngoaoif chưua"* | The owner | 2026-11-10 |
-| SRC-275 | Hai ảnh chụp YouTube Studio của kênh Objects of Asia, 28 ngày tới 2026-11-09: tab Content (nguồn xem Shorts: Shorts feed 89,1%, tìm kiếm 3,4%; ở lại xem 62,7%, lướt qua 37,3%) và tab Audience (210 người xem trong tháng, 99,5% người mới, +2 sub); lưu ở `Docs/Evidence/SRC-275a.png` và `SRC-275b.png`; chưa có mục quốc gia | Số đo của owner | 2026-11-10 |
-| SRC-276 | Ba ảnh chụp YouTube Studio, Advanced mode, kênh Objects of Asia, 28 ngày tới 2026-11-09: theo nội dung (video 02: 254 lượt, 2,7 giờ, 0 sub, 2:01; video 01: 156 lượt, 1,6 giờ, 1 sub, 1:52; tổng 412 lượt, 4,3 giờ, 2 sub, 125 lượt hiển thị hình bìa, CTR 7,2%), theo nguồn (Shorts feed 367 lượt; Bên ngoài 0; Trực tiếp 0), theo quốc gia (Hoa Kỳ 98 lượt, Ấn Độ 34; bảng cắt ở hai dòng, 280 lượt chưa thấy); lưu ở `Docs/Evidence/SRC-276a.png`, `b`, `c` | Số đo của owner | 2026-11-10 |
-| SRC-277 | Bốn ảnh chụp YouTube Studio theo quốc gia, 28 ngày tới 2026-11-09: cả kênh (có cột Engaged views: tổng 255; Hoa Kỳ 64, Ấn Độ 21), video 01 (tổng 156; Ấn Độ 18, Hoa Kỳ 17), video 02 (tổng 254; Hoa Kỳ 67, hai ảnh); lưu ở `Docs/Evidence/SRC-277a.png` đến `d` | Số đo của owner | 2026-11-10 |
 | SRC-278 | Owner trong chat: *"tiktok vướng ở Việt nam rùi, bỏ tiktok đi, reel thì chưua đủ đữ liệu, tui đang bảo gemini làm thêm video rùi"* | The owner | 2026-11-10 |
 | SRC-279 | EBU R 128 v5 (11/2023), độ lớn tiếng: mức đích −23 LUFS, dung sai ± 0,5 LU từ bản V3 (6/2014), đỉnh thật không quá −1 dBTP — https://tech.ebu.ch/docs/r/r128.pdf ; lưu ở `Docs/Evidence/SRC-279.txt` | Chuẩn phát sóng châu Âu, trang chính thức | Kiểm tra 2026-11-10; mức −23 là của phát sóng, kênh dùng −14 (CH-8) |
 | SRC-280 | W3C, WCAG 2.2 Understanding SC 2.3.1 "Three Flashes or Below Threshold" — https://www.w3.org/WAI/WCAG22/Understanding/three-flashes-or-below-threshold.html : không quá ba lần nháy trong một giây, hoặc dưới ngưỡng nháy chung và nháy đỏ; lưu ở `Docs/Evidence/SRC-280.txt` | Chuẩn truy cập, trang chính thức | Kiểm tra 2026-11-10; kiểm đủ cần máy phân tích chuyên dụng |
