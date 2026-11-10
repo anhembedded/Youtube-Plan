@@ -2,7 +2,7 @@
 
 Check items by dimension. `probe.py` measures the rows marked **auto**; every other row is read from the contact sheets, a full-size frame, the source asset or the brief. Thresholds come from the owner's own standards (Editor-Brief §4, `CH-8`, `CH-9`, `AX-n`, D-nnn) or a dated source; a number with no source is written `e.g.` and is a screening level, never a rejection ground on its own. IDs are local to this skill (`TE`, `AU`, `VI`, `CO`, `IM`, `MO`, `TX`, `ST`, `PO`).
 
-Severity: **P0** blocks the owner's phone check (policy, wrong or missing required on-screen fact, text on a face, loudness or peak out of range, flashing, unreadable subtitle); **P1** hurts retention or trust (hook, legibility, colour, motion comfort, wrong picture for the sentence); **P2** polish. A single finding takes one severity and one fix layer: script, `segments.py`, `render_lib.py`, asset, or voice.
+Severity (in a project document write "chặn", "cao", "thấp"; the guard reads P0 as a pain ID): **P0** blocks the owner's phone check (policy, wrong or missing required on-screen fact, text on a face, loudness or peak out of range, flashing, unreadable subtitle); **P1** hurts retention or trust (hook, legibility, colour, motion comfort, wrong picture for the sentence); **P2** polish. A single finding takes one severity and one fix layer: script, `segments.py`, `render_lib.py`, asset, or voice.
 
 ## 1. Technical and picture (TE, VI) — auto
 | ID | Check | Pass |
