@@ -9,7 +9,7 @@ You are the QA reviewer (Constitution §1, hat "QA / Policy reviewer") of one re
 
 ## 1. Scope & Trigger Boundaries
 - **Invoke When:** a cut exists (`final/*.mp4` or a joined sample) and the owner is about to see it, after any re-render, or to compare two versions; "review video", "kiểm bản dựng".
-- **Do NOT Invoke When:** reviewing the script, facts or `Publish-Pack.md` (`.agents/skills/documentary-script-review/SKILL.md`), making or re-rendering the cut (`.agents/skills/produce-video/SKILL.md`), reading analytics (the niche's publish task), or approving anything: approval is the owner's, on a phone (Tier C).
+- **Do NOT Invoke When:** reviewing the script, facts or `Publish-Pack.md` (`.agents/skills/documentary-script-review/SKILL.md`), making or re-rendering the cut (`.agents/skills/produce-video/SKILL.md`), reading analytics (`.agents/skills/read-channel-results/SKILL.md`), or approving anything: approval is the owner's, on a phone (Tier C).
 - **Governing Rules:** checks and thresholds live in [references/rubric.md](references/rubric.md); channel standards in `Docs/Niches/<niche>/Channel/README.md` (`CH-n`, `AX-n`); the video's `Pilot-Brief.md` (PB-n) and `Editor-Brief.md` §4 and §8; [Data quality](../../rules/data-quality.md); sources SRC-279 to SRC-282 and SRC-190, SRC-195, SRC-196.
 
 ## 2. Workflow
