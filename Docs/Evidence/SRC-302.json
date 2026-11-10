@@ -1,0 +1,132 @@
+{
+ "query": "https://openaccess-api.clevelandart.org/api/artworks/?q=Vietnam&cc0=1&has_image=1&limit=60",
+ "date": "2026-11-10",
+ "records_with_Vietnam_in_culture": [
+  {
+   "accession_number": "1982.146",
+   "title": "Heraldic Lion",
+   "culture": [
+    "Vietnam (Champa)"
+   ],
+   "type": "Sculpture",
+   "creation_date": "900s"
+  },
+  {
+   "accession_number": "1982.10",
+   "title": "Elephant",
+   "culture": [
+    "Vietnam, Tra-Kieu, 1st half of 10th Century"
+   ],
+   "type": "Sculpture",
+   "creation_date": "900–950"
+  },
+  {
+   "accession_number": "1987.147",
+   "title": "Ganesha",
+   "culture": [
+    "Southern Cambodia or Vietnam"
+   ],
+   "type": "Sculpture",
+   "creation_date": "600s"
+  },
+  {
+   "accession_number": "1990.34",
+   "title": "Apsara Bracket",
+   "culture": [
+    "Vietnam (Champa)"
+   ],
+   "type": "Sculpture",
+   "creation_date": "900s"
+  },
+  {
+   "accession_number": "1935.147",
+   "title": "Enthroned planetary deity",
+   "culture": [
+    "Central Vietnam (Champa), Quang Nam province, Dong Duong monastery"
+   ],
+   "type": "Sculpture",
+   "creation_date": "850–75"
+  },
+  {
+   "accession_number": "1998.285",
+   "title": "Covered Jar",
+   "culture": [
+    "Vietnam"
+   ],
+   "type": "Ceramic",
+   "creation_date": "1500s–1600s"
+  },
+  {
+   "accession_number": "1998.285.a",
+   "title": "Covered Jar",
+   "culture": [
+    "Vietnam"
+   ],
+   "type": "Ceramic",
+   "creation_date": "1500s–1600s"
+  },
+  {
+   "accession_number": "1989.359",
+   "title": "Ewer in the Shape of a Dragon",
+   "culture": [
+    "Vietnam (Annam)"
+   ],
+   "type": "Ceramic",
+   "creation_date": "1400s"
+  },
+  {
+   "accession_number": "1972.40",
+   "title": "Storage Jar: Blue-and-White Ware",
+   "culture": [
+    "Vietnam (Annam)"
+   ],
+   "type": "Ceramic",
+   "creation_date": "1300s"
+  },
+  {
+   "accession_number": "1989.357",
+   "title": "Double Ducks Jar",
+   "culture": [
+    "Vietnam (Annam)"
+   ],
+   "type": "Ceramic",
+   "creation_date": "1400s"
+  },
+  {
+   "accession_number": "1989.360",
+   "title": "Stem Cup with Dragon Decoration",
+   "culture": [
+    "Vietnam (Annam)"
+   ],
+   "type": "Ceramic",
+   "creation_date": "1300s"
+  },
+  {
+   "accession_number": "1989.358",
+   "title": "Bird-Shaped Jar",
+   "culture": [
+    "Vietnam (Annam)"
+   ],
+   "type": "Ceramic",
+   "creation_date": "1400s"
+  },
+  {
+   "accession_number": "1998.285.b",
+   "title": "Covered Jar (lid)",
+   "culture": [
+    "Vietnam"
+   ],
+   "type": "Ceramic",
+   "creation_date": "1500s–1600s"
+  },
+  {
+   "accession_number": "1942.149",
+   "title": "Altarpiece with Buddha Enthroned",
+   "culture": [
+    "Cambodia, found in Vietnam, near Ho Chi Minh City, Reign of Suryavarman II, Angkor Wat Period, 1st half 12th Century"
+   ],
+   "type": "Sculpture",
+   "creation_date": "mid-1100s"
+  }
+ ]
+}
