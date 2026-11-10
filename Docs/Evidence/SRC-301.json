@@ -1,0 +1,108 @@
+{
+ "nmah_1272957": {
+  "title": "Viet Cong Uniform",
+  "usage": {
+   "access": "CC0"
+  },
+  "online_media": null,
+  "date": [
+   {
+    "label": "associated date",
+    "content": "1955-1975"
+   }
+  ],
+  "identifier": [
+   {
+    "label": "ID Number",
+    "content": "2004.0003.05"
+   },
+   {
+    "label": "accession number",
+    "content": "2004.0003"
+   },
+   {
+    "label": "catalog number",
+    "content": "2004.0003.05"
+   }
+  ],
+  "creditLine": null,
+  "place": [
+   {
+    "label": "worn",
+    "content": "Vietnam"
+   }
+  ]
+ },
+ "nmah_1272952": {
+  "title": "Bicycle",
+  "usage": {
+   "access": "CC0"
+  },
+  "online_media": null,
+  "date": [
+   {
+    "label": "associated date",
+    "content": "1955-1975"
+   }
+  ],
+  "identifier": [
+   {
+    "label": "ID Number",
+    "content": "2015.3140.01"
+   },
+   {
+    "label": "catalog number",
+    "content": "2015.3140.01"
+   },
+   {
+    "label": "nonaccession number",
+    "content": "2015.3140"
+   }
+  ],
+  "creditLine": null,
+  "place": [
+   {
+    "label": "Place Made",
+    "content": "Viet Nam: Hai Phong"
+   },
+   {
+    "label": "used",
+    "content": "Vietnam"
+   }
+  ]
+ },
+ "nmah_419816": {
+  "title": "Ho Chi Minh Sandals",
+  "usage": {
+   "access": "CC0"
+  },
+  "online_media": null,
+  "date": [
+   {
+    "label": "associated date",
+    "content": "1966 - 1973"
+   }
+  ],
+  "identifier": [
+   {
+    "label": "ID Number",
+    "content": "AF.73557M"
+   },
+   {
+    "label": "catalog number",
+    "content": "73557M"
+   },
+   {
+    "label": "accession number",
+    "content": "287160"
+   }
+  ],
+  "creditLine": [
+   {
+    "label": "Credit Line",
+    "content": "Cpt. William K. Emerson"
+   }
+  ],
+  "place": null
+ }
+}

@@ -1,0 +1,35 @@
+# S-1b — Hiện vật chiến tranh liên quan tới Việt Nam trong các bảo tàng có ảnh mở (AMN-8)
+
+| Field | Value |
+| :--- | :--- |
+| Version | 0.1 (2026-11-10) |
+| Status | Khảo sát xong, chưa chọn; chờ owner (Blueprint ready, không phải kết luận) |
+| Kiểm | A11, R-15, R-16, DS-10 ([Discover AMN-8](Discover.md)); [S-1](S1_object-shortlist.md) |
+| Next step | Owner chọn hiện vật và cách hiểu "chiến tranh"; rồi mở video |
+
+## At a glance
+| | |
+| :--- | :--- |
+| Kết quả | **Có hiện vật chiến tranh liên quan tới Việt Nam, nhưng ít hiện vật đủ ba điều kiện cùng lúc: ảnh mở, nguồn gốc trước 1970, và có đủ tư liệu để kể.** Đạt cả ba mới thấy 2 hiện vật, đều của The Met: một bộ hai kiếm chung một vỏ và một tấm chắn kiếm (tsuba) |
+| Hiện vật thời chiến tranh Việt Nam (1955 đến 1975) | Smithsonian có áo, xe đạp, dép nhưng bản ghi không có ảnh mở và nhập kho 2004, 2015; Met chỉ có ảnh chiến tranh của nhiếp ảnh gia (còn bản quyền) |
+| Hiện vật cổ hơn (Đông Sơn) | Met có dao găm, rìu, mũi giáo (500 TCN đến 300 SCN), ảnh rất đẹp, nhưng nhập kho 1998 đến 2001, chưa thấy nguồn gốc trước 1970 |
+| Không làm | Chưa chọn; chưa đọc phần mô tả của trang Met (bị chặn tải tự động) nên chưa có nguồn thứ hai cho câu chuyện |
+
+## 1. Cách kiểm (2026-11-10)
+- **The Met:** API mở, tìm "Vietnam" trong hiện vật có ảnh công khai: 197 kết quả, đọc 100 bản ghi đầu; lọc theo bộ phận Vũ khí và Áo giáp và từ khóa vũ khí, ra 7 hiện vật Việt Nam (Fact, SRC-300). Các ảnh chụp chiến tranh Việt Nam của Met là ảnh bản quyền (không công khai) nên loại.
+- **Smithsonian (NMAH):** bộ dữ liệu Open Access, ba bản ghi tìm qua tìm kiếm trên mạng (Fact, SRC-301). API công khai dùng khóa demo đã hết lượt; trang bảo tàng chặn tải tự động; chưa quét hết bộ sưu tập, nên còn thiếu có thể có.
+- **Cleveland:** không có vũ khí Việt Nam trong 15 bản ghi CC0 có ảnh (Fact, SRC-302). **Art Institute of Chicago:** tìm nhanh, chỉ thấy tượng đồng Champa, không thấy vũ khí Việt Nam (chưa quét kỹ).
+- Chưa kiểm: Imperial War Museum, Australian War Memorial, Bảo tàng Quân đội và bảo tàng Việt Nam (chưa có ảnh mở rõ ràng), Rijksmuseum, MFA Boston.
+
+## 2. Ứng viên
+| # | Hiện vật | Nguồn gốc | Ảnh | Đánh giá |
+| :-: | :--- | :--- | :--- | :--- |
+| A | **Met 36.25.1452a–c, Double Sword with Scabbard**, Việt Nam, thế kỷ 18 đến 19: hai thanh kiếm chung một vỏ (kiếm dài mỗi thanh khoảng 82 cm, vỏ 87,6 cm; thép, ngà, gỗ, xà cừ, đồng, bạc) | Bequest of George C. Stone, 1935: đạt quy tắc trước 1970 | 3 ảnh | Đạt ba điều kiện. Chuyện: vì sao hai kiếm một vỏ (kiếm song, theo một trang bán đồ cổ gọi là *song kiếm*, nguồn thứ cấp). Cần thêm nguồn |
+| B | **Met 36.120.178, Sword Guard (Tsuba)**, "probably Vietnamese", thế kỷ 18, sắt, đồng, đường kính 8,9 cm | Gift of Howard Mansfield, 1936: đạt | 2 ảnh | Hình tròn gắn khảm đẹp; câu chuyện là "có lẽ của Việt Nam" nên chỉ kể được phần nghi vấn; gần dạng nhận nhầm danh tính của video 01 |
+| C | **Met, đồ Đông Sơn**: dao găm cán hình người (2001.433.350), dao găm (2001.469), rìu hình thuyền, mũi giáo, đoản kiếm (2000.139) | nhập kho 1998 đến 2001 (Eilenberg, mua 2000 và 2001); chưa thấy nguồn gốc trước 1970 | 1 đến 2 ảnh | Hình mạnh nhất (cán dao hình người đứng), nhưng không đạt quy tắc nguồn gốc cho đến khi có bản ghi chứng minh; bỏ quy tắc là việc của owner |
+| D | **Smithsonian: áo Việt Cộng, xe đạp chở hàng trên đường mòn Hồ Chí Minh (làm ở Hải Phòng), dép** | nhập kho 2004, 2015, và dép 1966 đến 1973 do một đại úy Mỹ | không có ảnh mở | Không dùng được vì không có ảnh; chủ đề rất nhạy cảm |
+
+## 3. Đề xuất và điều cần owner quyết
+- **Đề xuất: A (bộ hai kiếm).** Là hiện vật chiến tranh Việt Nam duy nhất đủ ba điều kiện và dạng chuyện mới (lộ chức năng của hình dáng).
+- **Điều chưa có:** nguồn thứ hai ngoài bản ghi của Met (cần tài liệu về song kiếm Việt Nam, ví dụ sách vũ khí Việt Nam hay chú giải của George C. Stone về vũ khí, chưa đọc); trang Met chưa đọc được. Nếu không có hai nguồn, đổi sang B hoặc để C chờ owner.
+- **Câu hỏi cho owner:** (1) "chiến tranh ở Việt Nam" là chiến tranh 1955 đến 1975 hay vũ khí Việt Nam nói chung? Nếu 1955 đến 1975 thì chưa có hiện vật đủ điều kiện (nhạy cảm và chưa có ảnh mở). (2) Chấp nhận A, hay muốn nới quy tắc trước 1970 cho đồ Đông Sơn (C)? (3) Giọng kể cho đề tài chiến tranh: trung tính, không tôn vinh bạo lực, không nhắc hai quần đảo (D-022).
