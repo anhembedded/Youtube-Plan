@@ -9,7 +9,7 @@
 | Phát hiện chính | Chương trình trả tiền theo lượt xem tùy **nơi người làm sống**, không tùy nơi khán giả xem. Owner ở Việt Nam (SRC-116): YouTube Partner Program mở ở Việt Nam (SRC-114); TikTok Creator Rewards không mở (SRC-113); Spotify Partner Program không mở (SRC-115) |
 | Hệ quả | TikTok ở Việt Nam là nơi đo phản ứng khán giả nhanh, không phải nguồn tiền theo lượt xem. Nguồn tiền đã xác nhận cho owner là YouTube, kể cả YouTube Shorts |
 | Chưa làm | Facebook, Instagram, Snapchat chưa có trang chính thức xác nhận kiếm tiền cho Việt Nam |
-| Dùng ở | [Chiến lược kiểm chứng](../Frameworks/Validation-Strategy.md), dùng chung cho mọi ngách |
+| Dùng ở | [Chiến lược kiểm chứng](../Frameworks/Validation-Strategy.md), [Nghiên cứu video ngắn & tâm lý khán giả](Shorts-Monetization-and-Audience-Psychology.md), dùng chung cho mọi ngách |
 | Tiếp theo | Viết lại Clarify (P1, O1, AC1, G mới), Approach và rủi ro, sau khi owner duyệt |
 
 ---

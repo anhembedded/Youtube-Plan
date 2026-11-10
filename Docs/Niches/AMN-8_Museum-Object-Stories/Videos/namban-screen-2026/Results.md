@@ -17,7 +17,7 @@ Chỉ ghi số đo thật; ước tính ghi rõ là ước tính. Đăng ngay kh
 | Chọn hiện vật | 2026-11-07 | Không đo | Trả lời một câu hỏi trong chat |
 | Đọc và duyệt kịch bản | 2026-11-07 | 10 | Owner báo tổng số phút đọc và duyệt (SRC-237); số bản owner đọc: 0.3, 0.5, 0.8, 0.10 (bản 0.6 và 0.7 không gửi). Không gồm thời gian owner đọc các báo cáo quy trình và nhận xét bên ngoài |
 | Tạo giọng (ElevenLabs) | 2026-11-07 | 1 | Số lần tạo: 1 (không tạo lại); owner báo (SRC-239). File `clips/VA-03_voice.mp3`: 117,3 giây, 44,1 kHz mono, có chữ ký C2PA của ElevenLabs (đo) |
-| Xem bản dựng, góp ý | 2026-11-07 | Chưa báo | Vòng 1 (bản v1): owner góp ý nhảy ảnh làm người xem không biết đang ở đâu trong bức tranh; cần zoom từ toàn cảnh vào (SRC-242). Bản v2 dựng lại chuyển động máy, lời và chữ giữ nguyên. Vòng 2 (bản v2): zoom ra vào nhiều gây chóng mặt, quỹ đạo zoom lệch, không liên tục (SRC-243); bản v3 zoom quanh một điểm cố định, bỏ zoom lùi ra. Vòng 3 (bản v3): owner hỏi vì sao đoạn 1639 trống (SRC-244): nền mờ 6,2 giây không cho thấy điều lời kể nói; v4 dựng lại SC-6 và SC-7. Vòng 4 (bản v4): owner thấy đơn điệu, duyệt thêm rọi sáng chi tiết và âm thanh (SRC-246); v5 có rọi sáng. Vòng 5 (bản v5): owner duyệt tiếng động tự tạo (D-039) và chỉ ra giây 3 đã zoom vào đoàn người trước câu trả lời (SRC-247); v6 giữ toàn cảnh suốt câu hỏi. Sau đó hai vòng kiểm độc lập bản dựng (S2 §10, lần 8, 9), bản cuối v9. Số vòng sửa theo owner: 5 |
+| Xem bản dựng, góp ý | 2026-11-07 | Chưa báo | Vòng 1 (bản v1): owner góp ý nhảy ảnh làm người xem không biết đang ở đâu trong bức tranh; cần zoom từ toàn cảnh vào (SRC-242). Bản v2 dựng lại chuyển động máy, lời và chữ giữ nguyên. Vòng 2 (bản v2): zoom ra vào nhiều gây chóng mặt, quỹ đạo zoom lệch, không liên tục (SRC-243); bản v3 zoom quanh một điểm cố định, bỏ zoom lùi ra. Vòng 3 (bản v3): owner hỏi vì sao đoạn 1639 trống (SRC-244): nền mờ 6,2 giây không cho thấy điều lời kể nói; v4 dựng lại SC-6 và SC-7. Vòng 4 (bản v4): owner thấy đơn điệu, duyệt thêm rọi sáng chi tiết và âm thanh (SRC-246); v5 có rọi sáng. Vòng 5 (bản v5): owner duyệt tiếng động tự tạo (D-039) và chỉ ra giây 3 đã zoom vào đoàn người trước câu trả lời (SRC-247); v6 giữ toàn cảnh suốt câu hỏi. Sau đó hai vòng kiểm độc lập bản dựng (S2 §10, lần 8, 9), ra bản v9. Vòng 6 (sau đăng thử bản v9): số liệu TikTok thực tế sau 2 giờ cho thấy thời gian xem trung bình chỉ đạt 3,54 giây (SRC-265); owner chỉ ra intro WIDE quá nhỏ, nhiều chi tiết, người xem sau 2s không nhìn thấy gì là lướt qua; owner chọn Mẫu 2 (Zoom 200%, ch=3000, tràn 100% màn hình bao quát cả phố trên lẫn boong tàu dưới) và zoom mượt 1,2s vào cận cảnh mũ khi nghe "Here they are"; bản v10 hoàn thiện. Số vòng sửa theo owner: 6 |
 | Đăng ba nền tảng | | | |
 | **Tổng** | | | |
 
@@ -34,7 +34,20 @@ Chỉ ghi số đo thật; ước tính ghi rõ là ước tính. Đăng ngay kh
 So sánh số liệu với video 01 thì nhớ video 02 khác nhiều thứ cùng lúc, không chỉ nội dung: hiện vật và câu chuyện; văn phong trò chuyện (D-034); năm dấu hiệu tin cậy (D-033); máy quay zoom từ toàn cảnh, không cắt nhảy (AX-12); rọi sáng chi tiết (PB-28); âm thanh nền nếu owner chọn (SRC-246). Chênh lệch số liệu giữa hai video không quy được cho riêng một thay đổi nào.
 
 ## 3. Số liệu sau e.g. 7 ngày (KPI-1 đến KPI-4)
-TODO → De-risk phase: sau khi đăng.
+### 3.1. Dữ liệu thử nghiệm sớm sau 2 giờ (Bản v9 trên TikTok — SRC-265)
+- **Ngày đăng:** 2026-11-07
+- **Bản đăng:** v9 (Intro toàn cảnh `WIDE`, `ch = 6044`)
+- **Số liệu đo lường:**
+  - Lượt xem (Video views): **18**
+  - Thời gian phát tích lũy (Total play time): **0h:00m:10s**
+  - Thời gian xem trung bình (Average watch time): **3,54 giây** (người xem rời đi ngay sau 2–3 giây mở đầu)
+  - Tỷ lệ xem hết (Watched full video): **0%**
+  - Người theo dõi mới (New followers): **0**
+  - Tương tác (Like / Cmt / Share / Save): **0**
+- **Ý nghĩa:** Khớp 100% với phán đoán của owner: trên điện thoại di động, khung hình toàn cảnh `WIDE` làm 300+ nhân vật thu bé lại còn ~10px, người xem không thấy rõ chủ thể sau 2 giây nên lướt qua (swipe away). Đây là căn cứ thực nghiệm quyết định nâng cấp lên bản **v10** (zoom cận cảnh 4x vào đường phố).
+
+### 3.2. Số liệu tổng kết 7 ngày (Bản hoàn thiện v10 trên 3 nền tảng)
+TODO → De-risk phase: cập nhật sau 7 ngày đăng bản v10.
 
 ## 3a. Giữ người xem theo từng cảnh (đọc cùng ngày với §3)
 Biểu đồ giữ người xem (YouTube Studio, Analytics, video này, "Audience retention") đọc tại ranh giới từng cảnh, để biết cảnh nào làm người xem rời đi (AX-2, AX-3). Owner gửi ảnh chụp biểu đồ; trợ lý ghi.

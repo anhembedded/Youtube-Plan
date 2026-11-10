@@ -65,15 +65,15 @@ def glide_150(t, dur=10.0, start_x=1250, end_x=2150):
     k = [(0, (start_x, 1550, CH_150)), (dur, (end_x, 1550, CH_150))]
     return R.rgba(R.move(SCREEN, k, t))
 
-# Mobile-first intro framing (AX-1 / hook retention): figures are 4x larger than WIDE,
-# giving mobile viewers an immediate, vivid view of the procession and spectators within the first 2 seconds.
-INTRO_START = (950, 820, 1600)
-INTRO_END   = (1350, 820, 1600)
+# Mobile-first intro framing (AX-1 / hook retention): Zoom 200% (ch = 3000, 100% full frame),
+# balancing wide context (street procession + spectators + lower ship deck) with clear human figures.
+INTRO_START = (1100, 1200, 3000)
+INTRO_END   = (1450, 1200, 3000)
 
 def sc1(vo, d):
     def f(t):   # Visual purpose: immediate clear search on the street; calm glide across the crowd; credit fits cleanly inside safe zone
         fr = R.rgba(R.move(SCREEN, [(0, INTRO_START), (d, INTRO_END)], t))
-        R.put(fr, R.text("FIND THE 'SOUTHERN BARBARIANS'", 'title', cy=260), 1.0)
+        R.put(fr, R.text("FIND THE 'SOUTHERN BARBARIANS'", 'title', cy=300), 1.0)
         R.put(fr, R.text(CREDIT_REAL, 'credit'), R.fade(t, 0.0, 3.0)); return fr
     return f
 def sc2(vo, d):
