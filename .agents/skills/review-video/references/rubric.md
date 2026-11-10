@@ -1,6 +1,6 @@
 # Rubric of review-video
 
-Check items by dimension. `probe.py` measures the rows marked **auto**; every other row is read from the contact sheets, a full-size frame, the source asset or the brief. Thresholds come from the owner's own standards (Editor-Brief §4, `CH-8`, `CH-9`, `AX-n`, D-nnn) or a dated source; a number with no source is written `e.g.` and is a screening level, never a rejection ground on its own. IDs are local to this skill (`TE`, `AU`, `VI`, `CO`, `IM`, `MO`, `TX`, `ST`, `PO`).
+Check items by dimension. `probe.py` measures the rows marked **auto**; every other row is read from the contact sheets, a full-size frame, the source asset or the brief. Thresholds come from the owner's own standards (Editor-Brief §4, `CH-8`, `CH-9`, `AX-n`, D-nnn) or a dated source; a number with no source is written `e.g.` and is a screening level, never a rejection ground on its own. IDs are local to this skill (`TE`, `AU`, `VI`, `CO`, `IM`, `MO`, `TX`, `ST`, `RE`, `PO`).
 
 Severity (in a project document write "chặn", "cao", "thấp"; the guard reads P0 as a pain ID): **P0** blocks the owner's phone check (policy, wrong or missing required on-screen fact, text on a face, loudness or peak out of range, flashing, unreadable subtitle); **P1** hurts retention or trust (hook, legibility, colour, motion comfort, wrong picture for the sentence); **P2** polish. A single finding takes one severity and one fix layer: script, `segments.py`, `render_lib.py`, asset, or voice.
 
@@ -68,6 +68,7 @@ Severity (in a project document write "chặn", "cao", "thấp"; the guard reads
 | MO-5 | Comfort | no continuous large swings; total camera travel per scene is explainable by what the voice says |
 | MO-6 | Transitions | cut or crossfade only (Editor-Brief §8) |
 | MO-7 | Cadence | something new to see or learn about every 15–20 s (`AX-3`): count them on the sheets |
+| MO-8 to MO-10 | Measured shots and motion | **auto**: cut count and shot length; motion per second with the busiest seconds, to look at them first; longest near-static run. Numbers point the eye, they do not judge; whether a move is sensible is RE-1 and RE-6 |
 
 ## 6. Text and subtitles (TX)
 | ID | Check | Pass |
@@ -95,7 +96,22 @@ Script depth belongs to `documentary-script-review`. This skill checks what a vi
 | ST-7 | the last scene | the viewer can apply one thing (`AX-7`) and has a reason to comment (`AX-9`) |
 | ST-8 | whole cut | the trust signals are visible (`AX-8`, PO-1) |
 
-## 8. Policy and trust (PO)
+## 8. Reasonableness (RE)
+Matching asks whether the picture is the one the sentence names. Reasonableness asks whether the choice is sensible for a first-time viewer on a phone. Read it on the storyboard sheets, one tile per sentence; it is a judgement (data-quality level L3: say who judged and what was not checked), so each finding names the tile and the reason.
+| ID | Question | Fails when |
+| :--- | :--- | :--- |
+| RE-1 | Purpose: why this picture, framing and motion *here*? | the shot repeats the last one, or the motion has no cause in the sentence (decoration) |
+| RE-2 | Sequence: does the order of pictures tell the same story as the order of ideas? | the eye is sent to a place the next sentence does not use, or back to a place already shown with nothing new |
+| RE-3 | Truth: could the picture mislead? | it shows the copy while the voice says the original, an unrelated part of the object stands for the one named, a map or scale graphic implies a wrong size or place |
+| RE-4 | Legibility of the idea: can a viewer who knows nothing see the point in the time given? | the detail named is too small, off the focus line, covered by text, or on screen under about 2 s |
+| RE-5 | Density: one idea per scene (`AX-11`) | a scene carries a title, a credit line, a graphic and a caption that compete |
+| RE-6 | Proportion: does the motion cost more attention than it returns? | many moves per scene, or large empty areas (dark bands, a small picture in a big frame) on screen for long without a reason |
+| RE-7 | Metaphor and graphics: does the graphic show the mechanism it claims? | an arrow, highlight, dim or card points at something other than what the voice says, or needs reading time the scene does not give |
+| RE-8 | Tone: does the picture treat the subject as the script does (`CH-7`)? | a jolly effect on a solemn line, or a sound effect that jokes about a culture or religion |
+| RE-9 | Consistency: the same device means the same thing all video | a highlight, colour or title style changes meaning between scenes |
+| RE-10 | Return: what does the viewer know or notice after each scene that they did not before (`AX-3`, `AX-7`)? | a scene that only restates the one before |
+
+## 9. Policy and trust (PO)
 | ID | Check | Pass |
 | :--- | :--- | :--- |
 | PO-1 | Five trust signals (`CH-9`, D-033) | top-right "real photograph" line in the first 2–3 s; end card ≥ 3 s with object, place, date, museum and "Narration: AI voice" at ≥ 40 px above y 1300; the other three live in the description and channel page |
