@@ -48,9 +48,9 @@ Nguồn: [Approach §7](Project-Management/Initiation-phase/Approach.md#7-risk-r
 | R-17 | (mọi ngách) Nếu video bị YouTube coi là nội dung tái sử dụng hoặc rập khuôn (C5 b, c; SRC-5), kênh không được bật hoặc bị tắt kiếm tiền. | 🔥 Very high |
 | R-18 | (mọi ngách) Nếu giờ làm một video vượt nhịp đăng của loạt thử trong 14 giờ/tuần (C3), quy trình không lặp lại được (AC3). | 🟠 High |
 | R-19 | (mọi ngách) Nếu người dựng thuê ngoài giao trễ, làm sai gói giao việc, hoặc tự thêm tài nguyên không rõ giấy phép (nhạc, ảnh kho, mẫu, ảnh AI), video phải làm lại, chậm loạt thử, hoặc bị khiếu nại bản quyền (C1, C5 b); phụ thuộc một người làm quy trình không lặp lại được (AC3). | 🟠 High |
-| R-20 | (AMN-11) Nếu khán giả lập trình viên tiếng Việt quá nhỏ (khoảng 530.000 người, SRC-255) để đạt ngưỡng Shorts (SRC-139), kênh qua kiểm chứng vẫn không ra tiền từ quảng cáo (O1, A16). | 🟠 High |
+| R-20 | (AMN-11) Nếu khán giả cốt lõi tiếng Việt (khoảng 530.000 người làm phần mềm năm 2023, SRC-255, chưa tính sinh viên và người chuyển nghề) quá nhỏ cho mức chia doanh thu Shorts (SRC-139), kênh qua kiểm chứng vẫn không ra tiền từ quảng cáo Shorts (O1, A16). | 🟠 High |
 | R-21 | (AMN-11) Nếu một video nói sai về kỹ thuật hay về một công cụ, người làm nghề bác công khai và uy tín kênh giảm (C5, A14). | 🟠 High |
-| R-23 | (AMN-11) Nếu người xem kỹ thuật không tin giọng AI không lộ mặt (Q-009), kênh có lượt xem nhưng không có người theo dõi (KPI-3, A14). | 🟠 High |
+| R-23 | (AMN-11) Nếu người xem kỹ thuật không tin giọng AI không lộ mặt (Q-009), kênh có lượt xem nhưng không có người theo dõi (KPI-3, A14); KPI-3 thấp sau hai loạt thử là tiêu chí bỏ ngách (Chiến lược kiểm chứng §5). | 🟠 High |
 
 ## 5. Câu hỏi mở
 Nguồn: [Docs/README.md §5](README.md#5-open-question-register).
@@ -60,7 +60,7 @@ Nguồn: [Docs/README.md §5](README.md#5-open-question-register).
 | Q-002 | Ngân sách hàng tháng cho công cụ là bao nhiêu (USD)? | The owner | Open: *"Chưa quyết định"*; chốt muộn nhất tại Plan gate |
 | Q-008 | Dự án có deadline hoàn thành không? | The owner | Open: *"Chưa quyết định"*; chốt muộn nhất tại Plan gate |
 | Q-014 | Hook 30 giây đầu: nêu mức đặt cược của câu chuyện ngay (ví dụ 21 người không về) để giữ chân, hay tránh từ khóa nhạy cảm trong 30 giây đầu để giữ quảng cáo? Cold open hiện nêu mức đặt cược ở khoảng giây 41 | The owner | Open; `TODO → De-risk phase`: quyết định sau khi có số Intro của video thử |
-| Q-018 | (AMN-11) Owner làm nghề gì trong ngành phần mềm, bao nhiêu năm, ở mảng nào (ví dụ nhúng, web), và kinh nghiệm đó được kể trong video ở mức nào (ví dụ tình huống dự án, không nêu tên công ty)? | The owner | Open: quyết ô CR-33 của AMN-11 ([Discover AMN-11 §5](Niches/AMN-11_Software-Engineering-Thinking/Research/Discover.md)) |
+| Q-018 | (AMN-11) Owner làm nghề gì trong ngành phần mềm, bao nhiêu năm, ở mảng nào (ví dụ nhúng, web), và kinh nghiệm đó được kể trong video ở mức nào (ví dụ tình huống dự án, không nêu tên công ty), và có vướng thỏa thuận bảo mật hay quyền sở hữu mã của nơi làm việc không (A17)? | The owner | Open: quyết ô CR-33 của AMN-11 ([Discover AMN-11 §5](Niches/AMN-11_Software-Engineering-Thinking/Research/Discover.md)) |
 
 ## 6. Epic
 Nguồn: [Bảng công việc](../Tasks/README.md).
@@ -73,4 +73,4 @@ Nguồn: [Bảng công việc](../Tasks/README.md).
 | [EPIC-004](../Tasks/epics/EPIC-004_discover-museum-object-stories/README.md) | Discover ngách Câu chuyện một hiện vật bảo tàng (AMN-8) | ✅ Discover xong; Gate 2 đã duyệt (2026-11-04) | De-risk ở EPIC-006 (D-017) |
 | [EPIC-005](../Tasks/epics/EPIC-005_project-operating-system/README.md) | Hệ vận hành dự án (PRO-002) | 🟡 R0 đến R4 xong | R5 chạy thử trên Discover AMN-9, sau De-risk AMN-8 (D-017) |
 | [EPIC-006](../Tasks/epics/EPIC-006_derisk-museum-object-stories/README.md) | De-risk AMN-8: video thử đầu tiên | 🟡 In progress (video 01 đã đăng YouTube, TikTok) | EPIC-006E: đăng Reels, đọc KPI sau e.g. 7 ngày; EPIC-006J: video thử 02 có ghi giờ (D-032); rồi EPIC-006F: Gate 3 |
-| [EPIC-007](../Tasks/epics/EPIC-007_discover-software-engineering-thinking/README.md) | Discover ngách Tư duy kỹ sư phần mềm thời AI (AMN-11) | 🟡 In progress (Discover mỏng viết xong) | EPIC-007C: kiểm độc lập, rồi owner duyệt Gate 2 |
+| [EPIC-007](../Tasks/epics/EPIC-007_discover-software-engineering-thinking/README.md) | Discover ngách Tư duy kỹ sư phần mềm thời AI (AMN-11) | 🟡 In progress (Discover mỏng 0.2, đã kiểm độc lập) | Owner duyệt Gate 2 AMN-11 |

@@ -2,10 +2,10 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.1 (2026-11-10) |
+| Version | 0.2 (2026-11-10): sửa theo kiểm độc lập (§8) · 0.1 (2026-11-10) |
 | Độ dày | Mỏng (mặc định, D-015): mỗi mảng trả lời "có gì loại ngách này không?" với ít nhất một nguồn đã đọc |
 | Time-box | Một buổi làm việc của trợ lý (đặt trước khi bắt đầu, 2026-11-10) |
-| Status | Xong bản mỏng; chờ kiểm độc lập và owner duyệt Gate 2 |
+| Status | Xong bản mỏng, đã kiểm độc lập (§8); chờ owner duyệt Gate 2 |
 | Inputs | Yêu cầu và ý tưởng của owner (SRC-256); [Niche-Criteria](../../../Project-Management/Initiation-phase/Discover/Frameworks/Niche-Criteria.md); [Clarify](../../../Project-Management/Initiation-phase/Clarify/Clarify.md) 2.2; số đo YouTube Việt Nam ngày 2026-11-10 (SRC-250) |
 | Next step | Kiểm độc lập (Framework §8 quy tắc 1); owner quyết Gate 2, ngôn ngữ (G2) và chỗ của AMN-9 (§6, [Sổ chờ owner](../../../README.md#1a-waiting-for-the-owner)) |
 
@@ -14,14 +14,14 @@
 ## At a glance
 | | |
 | :--- | :--- |
-| Kết quả | **Không có gì loại ngách ở bản mỏng; ngách đi tiếp được, với hai điều owner phải quyết trước:** ngôn ngữ (tiếng Việt khác hướng tiếng Anh đang giữ, G2) và việc ngách chiếm chỗ thứ hai thay AMN-9 (giới hạn hai ngách). Khoảng trống rõ nhất: thiết kế và kiến trúc phần mềm bằng tiếng Việt có ít video và đã cũ; chủ đề AI trong lập trình có nhu cầu thật (SRC-250) |
-| Mạnh nhất | DA-6 nguồn và quyền: nội dung là lập luận và ví dụ code tự viết, không cần tư liệu bên thứ ba. DA-2: hiểu lầm về AI có số đo chính thức (người dùng AI tin mình nhanh hơn 20% trong khi chậm hơn 19%, SRC-253; 46% không tin độ chính xác của AI, SRC-251) |
+| Kết quả | **Không có gì loại ngách ở bản mỏng; ngách đi tiếp được, với hai điều owner phải quyết trước:** ngôn ngữ (tiếng Việt khác hướng tiếng Anh đang giữ, G2) và việc ngách chiếm chỗ thứ hai thay AMN-9 (giới hạn hai ngách). Khoảng trống chưa chứng minh: video dài tiếng Việt về "dùng AI sai cách" đã có người làm; góc dạy nguyên lý bền qua video ngắn (SL-04) có thể còn chỗ, nhưng chưa đo Shorts và TikTok (SRC-250, mẫu một ngày) |
+| Mạnh nhất | DA-6 nguồn và quyền: nội dung là lập luận và ví dụ code tự viết, không cần tư liệu bên thứ ba. DA-2: hiểu lầm về AI có số đo làm câu mở (trong một thí nghiệm 16 lập trình viên có kinh nghiệm, dùng công cụ AI đầu 2025, họ chậm hơn 19% nhưng tin mình nhanh hơn 20%, SRC-253; khảo sát 2025: 46% không tin độ chính xác của AI, SRC-251) |
 | Rủi ro lớn nhất | DA-5: khán giả lập trình viên Việt Nam nhỏ (khoảng 530.000 người theo TopDev 2023, SRC-255) so với ngưỡng 10 triệu lượt xem Shorts trong 90 ngày (R-13); RPM tiếng Việt chưa có nguồn đo. DA-1, CR-33: lợi thế phụ thuộc kinh nghiệm thật của owner, chưa ghi ở dự án (Q-018) |
-| Chuyển De-risk | Giữ chân và theo dõi của người xem với giọng AI không lộ mặt (A14); giờ làm một video sơ đồ và code (A15); tỷ lệ người xem ngoài giới lập trình (A13) |
+| Chuyển De-risk | Giữ chân và theo dõi của người xem với giọng AI không lộ mặt (A14); giờ làm một video sơ đồ và code (A15); người xem có phải người làm phần mềm không (A13); chất lượng giọng tiếng Việt khi đọc thuật ngữ tiếng Anh (A15) |
 | Giới hạn | Tìm kiếm YouTube một vùng (gl=VN), một ngày, chỉ trang kết quả đầu (khoảng 20 video mỗi truy vấn), không có số Shorts riêng; chưa đọc TikTok, Facebook; số lập trình viên là báo cáo năm 2023 qua báo trích lại |
 
 ## 1. Context
-Owner nêu ý tưởng ngày 2026-11-10 (SRC-256): bài luận có cơ sở về những hiểu lầm khi lập trình viên, người mới và người áp dụng AI vào phát triển phần mềm (nghĩ AI toàn năng, bỏ chia module, log, kiểm chứng, kiến trúc), hoặc câu hỏi phỏng vấn và cách trả lời, đánh thị trường Việt Nam trước; có thể gộp với khái niệm "Software Engineering Thinking" từ một bản phân tích bên ngoài owner dán vào chat. Bản phân tích đó dùng số liệu chưa kiểm (ví dụ các con số của Atlassian 2026): không dùng làm Fact ở đây; chỉ dùng như ý tưởng góc. Owner yêu cầu: *"hãy discover giúp toi"*.
+Owner nêu ý tưởng ngày 2026-11-10 (SRC-256): bài luận có cơ sở về những hiểu lầm khi lập trình viên, người mới và người áp dụng AI vào phát triển phần mềm (nghĩ AI toàn năng, bỏ chia module, log, kiểm chứng, kiến trúc), hoặc câu hỏi phỏng vấn và cách trả lời, đánh thị trường Việt Nam trước; có thể gộp với khái niệm "Software Engineering Thinking" từ một bản phân tích bên ngoài owner dán vào chat. Bản phân tích đó dùng số liệu chưa kiểm (ví dụ các con số của Atlassian 2026): không dùng làm Fact ở đây; chỉ dùng như ý tưởng góc, không dùng lại câu chữ hay số liệu của nó (Hiến pháp, bất biến 12). Owner yêu cầu: *"hãy discover giúp toi"*.
 
 Danh mục ngách cho tối đa hai ngách cùng ở Discover hoặc De-risk ([Strategy §1](../../../Project-Management/Strategy.md)). AMN-8 đang ở De-risk; AMN-9 (nghề trước và sau AI) được hẹn Discover sau ([D-017](../../../Decisions/D-017_amn8-derisk-first-amn9-later.md)) nhưng chưa bắt đầu. Ngách này chiếm chỗ thứ hai; AMN-9 chờ ([D-040](../../../Decisions/D-040_discover-amn11-software-engineering-thinking.md)).
 
@@ -29,8 +29,8 @@ Danh mục ngách cho tối đa hai ngách cùng ở Discover hoặc De-risk ([S
 | ID | Problem statement | Root cause / Failure mode | Affects |
 | :--- | :--- | :--- | :--- |
 | PRB-1 | Người làm phần mềm dùng AI nhiều nhưng không đo được AI giúp hay hại công việc của mình | Cảm nhận khác thực tế (SRC-253); thiếu thói quen kiểm chứng | CR-30, CR-43 |
-| PRB-2 | Nội dung tiếng Việt về thiết kế, kiến trúc, kiểm thử ít và cũ | Kênh lớn tiếng Việt thiên về học ngôn ngữ, lộ trình, nghề (SRC-250) | CR-31 |
-| PRB-3 | Khán giả lập trình viên Việt Nam nhỏ so với ngưỡng doanh thu Shorts | Quy mô ngành khoảng 530.000 người (SRC-255); ngưỡng 10 triệu lượt xem mỗi 90 ngày (SRC-139) | CR-38, R-13 |
+| PRB-2 | Nội dung tiếng Việt về thiết kế, kiến trúc, kiểm thử ít video mới (Assumption trên mẫu) | Kênh lớn tiếng Việt thiên về học ngôn ngữ, lộ trình, nghề, phỏng vấn thử (SRC-250) | CR-31 |
+| PRB-3 | Khán giả cốt lõi (người làm phần mềm Việt Nam) có thể nhỏ so với mức chia doanh thu Shorts | Quy mô ngành khoảng 530.000 người năm 2023 (SRC-255), chưa tính sinh viên, người chuyển nghề, người xem ngoài Việt Nam; mức 10 triệu lượt xem mỗi 90 ngày (SRC-139) | CR-38, R-13 |
 | PRB-4 | Người xem kỹ thuật cần tin người nói, trong khi kênh không lộ mặt và dùng giọng AI | Q-009 (không lộ mặt); uy tín trong giáo dục kỹ thuật thường gắn với người thật có tên (Assumption) | CR-37, CR-33 |
 | PRB-5 | Một lời khuyên kỹ thuật tuyệt đối dễ sai và bị người có kinh nghiệm bác | Kỹ thuật phần mềm là cân nhắc đánh đổi, không có đáp án chung | CR-36, CR-39 |
 
@@ -38,19 +38,25 @@ Danh mục ngách cho tối đa hai ngách cùng ở Discover hoặc De-risk ([S
 | ID | Góc | Ghi chú |
 | :--- | :--- | :--- |
 | SL-01 | Hiểu lầm khi dùng AI để làm phần mềm (ý gốc của owner) | Có số đo chính thức làm câu mở (SRC-251, SRC-252, SRC-253); thời sự nhưng dễ cũ khi công cụ đổi (CR-39) |
-| SL-02 | Câu hỏi phỏng vấn và cách trả lời, sửa ngộ nhận | Nhu cầu thật nhưng đông người làm ở dạng phỏng vấn thử dài (Việt Trí Đạo, Phạm Huy Hoàng, SRC-250); đáp án dễ bị chép |
+| SL-02 | Câu hỏi phỏng vấn và cách trả lời, sửa ngộ nhận | Nhu cầu thật; dạng phỏng vấn thử dài đã đông (Việt Trí Đạo, Phạm Huy Hoàng, SRC-250); dạng ngắn "một câu hỏi, một ngộ nhận" chưa đo trên Shorts, TikTok. Bền lâu (bù điểm yếu CR-39 của SL-01): **giữ làm một dạng video trong SL-04** |
 | SL-03 | Tư duy kỹ sư: thiết kế, hệ thống, thực thi, chất lượng ("Engineering Thinking", từ bản phân tích owner dán) | Bền lâu nhất; cần người nói có kinh nghiệm thật (Q-018) |
 | SL-04 | Ghép: dùng hiểu lầm về AI (SL-01) làm câu mở để dạy một nguyên lý bền (SL-03) | **Đề xuất:** câu mở thời sự, bài học không cũ; mỗi video một nguyên lý |
-| SL-05 | Nghề lập trình trước và sau AI | Trùng AMN-9; không chọn ở đây |
+| SL-05 | Nghề lập trình trước và sau AI ("AI thay lập trình viên", "ngành IT ảm đạm") | Thuộc AMN-9 (nghề trước và sau AI, cho mọi người xem); AMN-11 chỉ giữ phần "làm phần mềm thế nào cho đúng khi có AI", cho người làm nghề. Không chọn ở đây |
 
 ## 4. Evidence areas
 ### DA-1 Định vị và góc
-Câu hỏi mỏng: góc có còn chỗ không. Trên YouTube Việt Nam (SRC-250), các truy vấn về thiết kế phần mềm cho video hàng đầu ít lượt xem và cũ: "clean code là gì" 36 nghìn (3 năm), "SOLID là gì" 29 nghìn (7 năm), "kiến trúc phần mềm" 108 nghìn (5 năm), "design pattern tiếng việt" 139 nghìn (6 năm); trong khi chủ đề AI và lập trình có video trên 100 nghìn trong vòng một năm (515 nghìn, "99% người dùng AI không biết 5 nền tảng cơ bản này", 7 tháng). **Kết luận:** góc SL-04 còn chỗ ở tiếng Việt (judgement trên mẫu). Lợi thế khó sao chép (CR-33) phụ thuộc kinh nghiệm thật của owner: dự án chưa ghi owner làm nghề gì (Q-018).
+Câu hỏi mỏng: góc có còn chỗ không. Trên YouTube Việt Nam (SRC-250, 271 kết quả, 261 video, trang đầu, một ngày):
+- **Thiết kế phần mềm:** video hàng đầu có lượt xem từ thấp đến vừa và phần lớn đã cũ: "clean code là gì" 36 nghìn (3 năm), "SOLID là gì" 29 nghìn (7 năm), "kiến trúc phần mềm" 108 nghìn (5 năm), "design pattern tiếng việt" 139 nghìn (6 năm). Lượt xem cao của video cũ còn đứng đầu cũng có thể nghĩa là chưa ai làm tốt hơn, hoặc là chủ đề ít người tìm; mẫu không phân biệt được.
+- **Góc gốc của owner (SL-01) đã có người làm ở video dài:** "Bạn có đang sử dụng AI trong lập trình sai cách?" 23 nghìn (1 năm); "Lứa lập trình viên làm biếng, ngu và mất dạy nhất trong lịch sử!" (Phạm Huy Hoàng) 307 nghìn (3 tháng).
+- Không thấy kênh tiếng Việt chuyên dạy nguyên lý qua video ngắn (SL-04), nhưng đây là nhận định về sự vắng mặt trên một mẫu nhỏ, không có số Shorts, TikTok: **Assumption**, kiểm ở De-risk.
+- Người xem Việt Nam cũng xem video tiếng Anh: truy vấn "vibe coding" và nhiều truy vấn thuật ngữ (dependency injection, unit test, system design) trả về video tiếng Anh dẫn đầu; điều này đụng G2 (ngôn ngữ).
+
+**Kết luận:** chưa có gì loại ngách; SL-01 đơn lẻ đã đông ở video dài, SL-04 có thể còn chỗ ở video ngắn (chưa chứng minh). Lợi thế khó sao chép (CR-33) phụ thuộc kinh nghiệm thật của owner: dự án chưa ghi owner làm nghề gì (Q-018).
 
 ### DA-2 Tâm lý khán giả
-- Nhu cầu năng lực (ND-2, tự quyết) và lo lắng về AI (ND-5) áp vào người làm nghề: 17,1% người trả lời chọn "sợ mất kỹ năng" làm lý do tránh dùng AI ở chỗ làm hay trường học (Fact, SRC-252).
-- Hiểu lầm có số đo: trong thí nghiệm ngẫu nhiên có đối chứng, lập trình viên mã nguồn mở có kinh nghiệm mất thêm 19% thời gian khi dùng AI, trong khi trước đó đoán nhanh hơn 24% và sau đó vẫn tin nhanh hơn 20% (Fact, SRC-253; 16 người, 246 việc, công cụ đầu 2025, kho mã lớn quen thuộc; tác giả nói không suy ra cho mọi bối cảnh).
-- Niềm tin: 46% không tin độ chính xác của AI, 33% tin, 3% rất tin (Fact, SRC-251); 48% chỉ tin khi kiểm chứng được câu trả lời (Fact, SRC-252).
+- Nhu cầu năng lực (ND-2, tự quyết) và lo lắng về AI (ND-5) áp vào người làm nghề: khảo sát 2026: 17,1% người trả lời chọn lý do tránh dùng AI ở chỗ làm hay trường học là sợ mất kỹ năng hoặc dạy AI thay mình (41,3% không tránh) (Fact, SRC-252; khảo sát người tự chọn trả lời).
+- Hiểu lầm có số đo: trong thí nghiệm ngẫu nhiên có đối chứng, lập trình viên mã nguồn mở có kinh nghiệm mất thêm 19% thời gian khi dùng AI, trong khi trước đó đoán nhanh hơn 24% và sau đó vẫn tin nhanh hơn 20% (Fact, SRC-253; 16 người, 246 việc, công cụ đầu 2025, kho mã lớn quen thuộc; tác giả nói không suy ra cho mọi bối cảnh). Mọi câu mở dùng số này phải nói rõ bối cảnh (R-21).
+- Niềm tin: khảo sát 2025: 46% không tin độ chính xác của AI, 33% tin, 3% rất tin (Fact, SRC-251); khảo sát 2026: 48% tin AI khi kiểm chứng được câu trả lời (Fact, SRC-252). Cả hai là khảo sát người tự chọn trả lời, toàn cầu, không riêng Việt Nam.
 - **Kết luận:** cơ chế giữ người xem là khoảng trống tò mò giữa cảm nhận và số đo, cộng nhu cầu năng lực. Đầu ra: AX ở §4.2a.
 
 #### §4.2a Trải nghiệm người xem (AX), thêm 2026-11-10
@@ -68,19 +74,19 @@ Bản nháp cho ngách; mọi brief video của ngách kế thừa khi qua Gate 
 | AX-8 | Một câu hỏi để bình luận hoặc gửi đồng nghiệp | Assumption | KPI-4 |
 
 ### DA-3 Xã hội và văn hóa
-Nhóm thấy mình trong nội dung: người làm phần mềm Việt Nam, sinh viên, người chuyển nghề; nhiều người ở mức fresher, junior (Assumption: một nguồn giáo dục trích TopDev, chưa kiểm). Tranh luận xã hội gắn với ngách: "AI thay lập trình viên", "ngành IT ảm đạm" (video 169 nghìn lượt, SRC-250). Không có chủ đề nhạy cảm văn hóa hay tôn giáo. Điều cần tránh: chê một công ty, công cụ hay người thật (CR-36). **Kết luận:** không có gì loại ngách.
+Nhóm thấy mình trong nội dung: người làm phần mềm Việt Nam, sinh viên, người chuyển nghề; nhiều người ở mức fresher, junior (Assumption: một nguồn giáo dục trích TopDev, chưa kiểm). Tranh luận xã hội gần ngách: "AI thay lập trình viên", "ngành IT ảm đạm" (video 169 nghìn lượt, SRC-250); phần này thuộc chủ đề của AMN-9 (SL-05), AMN-11 chỉ chạm khi nó đổi cách làm phần mềm. Không có chủ đề nhạy cảm văn hóa hay tôn giáo. Điều cần tránh: chê một công ty, công cụ hay người thật (CR-36). **Kết luận:** không có gì loại ngách.
 
 ### DA-4 Hành vi trên nền tảng
-Người làm nghề dùng AI hằng ngày (73% người trả lời dùng trợ lý code hằng ngày, Fact, SRC-252), tức chủ đề nằm trong việc họ làm mỗi ngày. Video kỹ thuật tiếng Việt nhiều lượt xem nhất trong mẫu đều là video dài (SRC-250; công cụ không đếm Shorts riêng). Hành vi lướt, xem hết, theo dõi với video dọc kỹ thuật tiếng Việt: chưa có số đo → De-risk (A14, KPI-1 đến KPI-3). **Kết luận:** không có gì loại; phần lớn chuyển De-risk.
+Người làm nghề dùng AI hằng ngày (73% người trả lời dùng trợ lý code hằng ngày, Fact, SRC-252), tức chủ đề nằm trong việc họ làm mỗi ngày. Video kỹ thuật tiếng Việt nhiều lượt xem nhất trong mẫu đều là video dài (SRC-250; công cụ không đếm Shorts riêng). Hành vi lướt, xem hết, theo dõi với video dọc kỹ thuật tiếng Việt: chưa đọc nguồn nào, chưa có số đo → De-risk (A14, KPI-1 đến KPI-3). **Kết luận:** không có gì loại; phần lớn chuyển De-risk; mảng này không nuôi ô nào thành ✅.
 
 ### DA-5 Thị trường
 - Quy mô: khoảng 530.000 lập trình viên ở Việt Nam (TopDev 2023 qua báo trích, SRC-255); thêm sinh viên và người tự học (chưa có số).
 - Kiếm tiền: YouTube Partner Program mở cho Việt Nam (SRC-114). RPM của nội dung kỹ thuật tiếng Việt: **Unknown** (dự án chưa có nguồn đo, SRC-12 không có link).
-- Hệ quả với Shorts: một khán giả cỡ vài trăm nghìn người khó đạt 10 triệu lượt xem Shorts mỗi 90 ngày (R-13, SRC-139); video dài và đường ngoài quảng cáo (tài trợ, khóa học) hợp hơn, quyết ở Plan (Strategy §2). Đây là nhận định, không phải số đo.
+- Hai ngưỡng khác nhau: vào Partner Program (C5 a, R-7) và, sau khi vào, mức chia doanh thu Shorts 10 triệu lượt xem trong 90 ngày (R-13, SRC-139). Mức thứ hai bằng khoảng 111.000 lượt xem mỗi ngày; nếu chỉ người làm phần mềm Việt Nam xem, mỗi người phải xem khoảng 19 video ngắn của kênh trong 90 ngày. Người xem thật còn gồm sinh viên, người chuyển nghề, người ngoài Việt Nam, nên đây là phép tính cận dưới, không phải số đo. Video dài và đường ngoài quảng cáo (tài trợ, khóa học) có vẻ hợp hơn; quyết ở Plan (Strategy §2).
 - **Kết luận:** không loại ngách ở giai đoạn 1 (kiểm chứng khán giả), nhưng làm yếu mối nối video ngắn với tiền (A9, A16).
 
 ### DA-6 Nguồn và quyền
-Nguyên liệu là kinh nghiệm, lập luận và ví dụ code tự viết; số liệu lấy từ khảo sát và nghiên cứu công khai, chỉ dùng dữ kiện, có ghi nguồn (SRC-251 đến SRC-253). Video số 50: các nguyên lý thiết kế, hệ thống, kiểm thử, quy trình là kho rất lớn; ý tưởng SL-03 trong bản owner dán đã liệt kê khoảng 30 chủ đề. Không cần ảnh hay footage bên thứ ba (khác AMN-8). **Kết luận:** mạnh nhất; rủi ro chỉ ở việc kiểm chứng đúng sai kỹ thuật (R-21).
+Nguyên liệu là kinh nghiệm, lập luận và ví dụ code tự viết; số liệu lấy từ khảo sát và nghiên cứu công khai, chỉ dùng dữ kiện, có ghi nguồn (SRC-251 đến SRC-253). Video số 50: các nguyên lý thiết kế, hệ thống, kiểm thử, quy trình có vẻ là kho lớn, nhưng **chưa đếm** (judgement; danh sách chủ đề trong bản owner dán chưa kiểm). Không cần ảnh hay footage bên thứ ba (khác AMN-8). Hai rủi ro về quyền: (1) kinh nghiệm thật của owner kể thành tình huống dự án có thể đụng thỏa thuận bảo mật hay quyền sở hữu mã của nơi owner làm việc (A17, Q-018); (2) kiểm đúng sai kỹ thuật (R-21). **Kết luận:** không có gì loại ngách; đếm kho chủ đề và trả lời Q-018 trước khi viết kịch bản.
 
 ### DA-7 Đối thủ
 Mẫu SRC-250 (272 video, 16 truy vấn): kênh tiếng Việt lặp lại nhiều nhất là Việt Trí Đạo (20 lần, phỏng vấn thử), Phạm Huy Hoàng (12 lần, nghề và kiến thức tổng quát), TechCraft Official (11), Ngồi Ngẫm Code (7), Dũng Lại Lập Trình (5, AI). Kênh tiếng Anh xuất hiện trong kết quả tiếng Việt ở chủ đề system design, dependency injection, unit test (KodeKloud, Philipp Lackner, Andy Sterkowitz). Góc SL-02 (phỏng vấn) đã có người làm đều; góc SL-04 chưa thấy kênh tiếng Việt chuyên. Số người theo dõi từng kênh và tài khoản TikTok: chưa đo (giới hạn bản mỏng). **Kết luận:** không loại; tránh cạnh tranh trực diện ở phỏng vấn thử.
@@ -89,10 +95,10 @@ Mẫu SRC-250 (272 video, 16 truy vấn): kênh tiếng Việt lặp lại nhi�
 YouTube không kiếm tiền cho nội dung "inauthentic", sản xuất hàng loạt hoặc lặp khuôn (SRC-228); video giải thích nguyên bản có lập luận riêng là trường hợp được phép, nhưng giọng AI cộng sơ đồ theo mẫu là đúng kiểu dễ bị xét (R-17). Không có nội dung dành cho trẻ em, không bạo lực. Rủi ro riêng: nói sai về một công cụ hay công ty (R-21), lời khuyên kỹ thuật sai gây hại cho người áp dụng. Nhãn AI: như dự án (Q-009, SRC-192). **Kết luận:** không loại; R-17 áp như mọi ngách.
 
 ### DA-9 Sản xuất và chi phí
-Giọng: ElevenLabs Eleven v4 có tiếng Việt (Fact, SRC-254), dùng được gói đã mua (D-006) nếu owner chọn tiếng Việt. Hình: sơ đồ, đoạn code, trước và sau, dựng bằng công cụ dựng sẵn có của dự án (render_lib), không cần tư liệu ngoài; ước tính (không phải số đo): một video 60–90 giây khoảng 3–5 giờ, phần lớn ở kịch bản và kiểm đúng sai kỹ thuật. Đo ở De-risk (A15, KPI-7). **Kết luận:** không loại.
+Giọng: ElevenLabs Eleven v4 có tiếng Việt (Fact, SRC-254), nhưng chưa kiểm gói đã mua (D-006) có Eleven v4 không, và chưa nghe giọng tiếng Việt đọc thuật ngữ tiếng Anh ("dependency injection", "unit test"); kiểm bằng một đoạn mẫu 30 giây ở De-risk trước video thử (AX-7). Hình: sơ đồ, đoạn code, trước và sau, dựng bằng công cụ dựng sẵn có của dự án (render_lib), không cần tư liệu ngoài; ước tính (không phải số đo): một video 60–90 giây khoảng 3–5 giờ, phần lớn ở kịch bản và kiểm đúng sai kỹ thuật. Đo ở De-risk (A15, KPI-7). **Kết luận:** không loại.
 
 ### DA-10 Hệ thống và phản chứng
-- **Ba câu hỏi bác bỏ:** (1) Video số 50: kho nguyên lý lớn, không cạn (DA-6). (2) Nhờn sau 3 video: có nguy cơ nếu mọi video là "hiểu lầm về AI" → đổi dạng giữa hiểu lầm, tình huống dự án, trước và sau (R-22). (3) Biến bị bỏ sót có thể giết ngách: quy mô khán giả tiếng Việt và RPM (DA-5); uy tín người nói khi không lộ mặt (PRB-4).
+- **Ba câu hỏi bác bỏ:** (1) Video số 50: kho nguyên lý có vẻ lớn nhưng chưa đếm (DA-6, CR-23). (2) Nhờn sau 3 video: có nguy cơ nếu mọi video là "hiểu lầm về AI" → đổi dạng giữa hiểu lầm, tình huống dự án, trước và sau (R-22). (3) Biến bị bỏ sót có thể giết ngách: quy mô khán giả tiếng Việt và RPM (DA-5); uy tín người nói khi không lộ mặt (PRB-4).
 - **Vòng phản hồi:** uy tín tăng theo số video đúng và hữu ích → người làm nghề chia sẻ cho đồng nghiệp → thêm người xem (vòng tăng cường, có độ trễ dài); một lỗi kỹ thuật bị phát hiện công khai làm vòng này chạy ngược (R-21).
 - **Ba bẫy hệ thống:** đứt nguồn (không); nhờn cảm xúc (có, R-22); mất lợi thế bất đối xứng (có nếu owner không có góc người trong cuộc, Q-018).
 - **TR-1 đến TR-5** ([Failure-Traps](../../../Project-Management/Initiation-phase/Discover/Frameworks/Failure-Traps.md)): khuôn lặp (R-17), giờ làm (R-18), không ra tiền dù có khán giả (R-12, R-13, A16) là ba bẫy áp vào ngách; cách phòng ghi ở §6a2.
@@ -100,23 +106,23 @@ Giọng: ElevenLabs Eleven v4 có tiếng Việt (Fact, SRC-254), dùng được
 ## 5. Chấm theo Niche-Criteria
 | Lớp | Tiêu chí | Mức | Mảng | Bằng chứng |
 | :--- | :--- | :-: | :--- | :--- |
-| 0 | CR-36 An toàn chính sách | ✅ | DA-8 | SRC-228; không có nhóm nội dung bị hạn chế |
-| 0 | CR-35 Hình không cần dữ liệu khó | ✅ | DA-9 | Sơ đồ và code tự làm (judgement) |
+| 0 | CR-36 An toàn chính sách | 🟡 | DA-8 | Không có nhóm nội dung bị hạn chế (SRC-228); nhưng giọng AI cộng sơ đồ theo mẫu là kiểu dễ bị xét "không nguyên bản" (R-17, A18); không phải ❌ vì mỗi video có lập luận riêng |
+| 0 | CR-35 Hình không cần dữ liệu khó | 🟡 | DA-9 | Sơ đồ và code tự làm, không cần dữ liệu ngoài (judgement); chi phí hình CR-22 chưa đo |
 | 0 | CR-40 Remake, không copy | ✅ | DA-6 | Nội dung tự viết hoàn toàn; nhưng khác định nghĩa "kể lại câu chuyện" của Clarify (xem §6, C1) |
 | 0 | CR-42 Trọn trong một video ngắn | ✅ | DA-1 | Một hiểu lầm, một nguyên lý mỗi video (judgement) |
 | 0 | CR-41 Owner kiểm chứng được nguồn | ✅ | DA-6 | Nguồn tiếng Anh, tiếng Việt (SRC-251 đến SRC-255) |
-| 1 | CR-31 Chủ đề còn trống | ✅ | DA-1, DA-7 | SRC-250: video thiết kế tiếng Việt ít lượt và cũ |
+| 1 | CR-31 Chủ đề còn trống | 🟡 | DA-1, DA-7 | SRC-250: SL-01 đã có video dài; video thiết kế tiếng Việt phần lớn cũ; SL-04 ở video ngắn chưa đo (Assumption) |
 | 1 | CR-33 Lợi thế khó sao chép | ❔ | DA-1 | Phụ thuộc kinh nghiệm thật của owner (Q-018) |
 | 1 | CR-30 Chạm nhu cầu có nguồn | ✅ | DA-2 | ND-2, ND-5; SRC-252 |
 | 1 | CR-43 Câu mở giây đầu | ✅ | DA-2 | SRC-253 cho câu mở có số đo (judgement về từng video) |
-| 1 | CR-32 Nhu cầu kế bên trên 100.000 lượt | ✅ | DA-7 | SRC-250: 515 nghìn, 369 nghìn, 356 nghìn |
-| 2 | CR-23 Kho nguồn | ✅ | DA-6 | Judgement; danh sách chủ đề SL-03 |
+| 1 | CR-32 Nhu cầu kế bên trên 100.000 lượt | ✅ | DA-7 | SRC-250, video về nghề lập trình: 369 nghìn ("Nếu học Lập Trình lại…", 4 năm), 307 nghìn (lập trình viên và AI, 3 tháng), 169 nghìn (ngành IT 2026, 9 tháng); video 515 nghìn và 356 nghìn là AI nói chung, không tính |
+| 2 | CR-23 Kho nguồn | 🟡 | DA-6 | Chưa đếm có nguồn; judgement là kho lớn |
 | 2 | CR-34 Quyền của nguồn | ✅ | DA-6 | Chỉ dùng dữ kiện, có nguồn |
 | 2 | CR-38 Doanh thu | ❔ | DA-5 | RPM tiếng Việt chưa có nguồn đo |
-| 2 | CR-39 Lâu bền | 🟡 | DA-1, DA-10 | Nguyên lý bền; chủ đề công cụ AI cũ nhanh |
+| 2 | CR-39 Lâu bền | 🟡 | DA-1, DA-10 | Nguyên lý và câu hỏi phỏng vấn bền; chủ đề công cụ AI cũ nhanh (judgement) |
 | 2 | CR-37 Một người, giọng AI | 🟡 | DA-9, DA-2 | Eleven v4 có tiếng Việt (SRC-254); uy tín khi không lộ mặt chưa đo (A14) |
 | 2 | CR-22 Chi phí hình | ❔ | DA-9 | Ước tính; đo ở De-risk |
-| 2 | CR-44 Nhịp đăng loạt thử | 🟡 | DA-9 | Kho đủ; giờ làm phụ thuộc kiểm đúng sai kỹ thuật (A15) |
+| 2 | CR-44 Nhịp đăng loạt thử | 🟡 | DA-9 | Kho chưa đếm; giờ làm phụ thuộc kiểm đúng sai kỹ thuật (A15) |
 | 2 | CR-24 Khoảng trống tiếng Anh theo mẫu | — | — | Không áp: ngách nhắm tiếng Việt trước; khoảng trống tiếng Việt đo ở CR-31 |
 
 ## 6. Đối chiếu Clarify
@@ -165,26 +171,33 @@ Giọng: ElevenLabs Eleven v4 có tiếng Việt (Fact, SRC-254), dùng được
 | A13 | (AMN-11) Video về hiểu lầm khi dùng AI và nguyên lý thiết kế giữ được người xem Việt Nam làm phần mềm, không chỉ người tò mò về AI | KPI-1, KPI-2 của loạt thử; tỷ lệ bình luận có tình huống nghề |
 | A14 | (AMN-11) Người làm phần mềm tin và theo dõi một kênh giọng AI, không lộ mặt, khi mọi con số có nguồn và code chạy được | KPI-3; tỷ lệ bình luận nghi ngờ |
 | A15 | (AMN-11) Một video 60–90 giây (kịch bản, kiểm đúng sai kỹ thuật, sơ đồ, giọng) làm được trong e.g. 4 giờ | KPI-7 ở video thử đầu tiên |
-| A16 | (AMN-11) Khán giả tiếng Việt đủ lớn để một kênh của ngách tiến tới ngưỡng YouTube; nếu không, cần video dài hoặc đường tiền khác | KPI-8; quyết ở Plan (R-13) |
+| A16 | (AMN-11) Khán giả tiếng Việt đủ lớn để kênh của ngách vào Partner Program (C5 a, R-7) và sau đó có doanh thu (với Shorts: 10 triệu lượt xem mỗi 90 ngày, R-13); nếu không, cần video dài hoặc đường tiền khác. Mối nối video ngắn với tiền của mọi ngách là A9 | KPI-8; quyết ở Plan (R-13, R-20) |
+| A17 | (AMN-11) Kinh nghiệm thật của owner và ví dụ code kể công khai được mà không vi phạm thỏa thuận bảo mật hay quyền sở hữu mã của nơi owner làm việc (nguồn và quyền) | Q-018; owner xác nhận trước kịch bản đầu tiên; ví dụ code viết mới, không lấy từ dự án thật |
+| A18 | (AMN-11) Video giọng AI tiếng Việt với sơ đồ và code theo một kiểu trình bày được YouTube coi là nội dung nguyên bản, không phải "inauthentic content" (chính sách) | Xét duyệt Partner Program; C5 b, c; R-17, SRC-228 |
 
 ## 6a2. Rủi ro (ghi ở Approach §7)
 | R | Rủi ro của ngách | Cách xử lý |
 | :--- | :--- | :--- |
-| R-20 | (AMN-11) Nếu khán giả lập trình viên tiếng Việt quá nhỏ (khoảng 530.000 người, SRC-255) để đạt ngưỡng Shorts, kênh qua kiểm chứng vẫn không ra tiền từ quảng cáo | Kiểm chứng khán giả bằng video ngắn; quyết video dài, tiếng Anh song song hoặc đường tiền khác ở Plan |
+| R-20 | (AMN-11) Nếu khán giả cốt lõi tiếng Việt (khoảng 530.000 người làm phần mềm năm 2023, SRC-255, chưa tính sinh viên và người chuyển nghề) quá nhỏ cho mức chia doanh thu Shorts, kênh qua kiểm chứng vẫn không ra tiền từ quảng cáo Shorts | Kiểm chứng khán giả bằng video ngắn; quyết video dài, tiếng Anh song song hoặc đường tiền khác ở Plan |
 | R-21 | (AMN-11) Nếu một video nói sai về kỹ thuật hay về một công cụ, người làm nghề bác công khai và uy tín kênh giảm | Mỗi khẳng định có nguồn hoặc code chạy được; kiểm độc lập dữ kiện như AMN-8 (D-035); không chê công cụ hay người thật |
 | R-22 | (AMN-11) Nếu mọi video là "hiểu lầm về AI", người xem nhờn và chủ đề cũ theo công cụ | Đổi dạng giữa hiểu lầm, tình huống dự án, trước và sau; bài học là nguyên lý bền (SL-04) |
-| R-23 | (AMN-11) Nếu người xem kỹ thuật không tin giọng AI không lộ mặt, kênh không có người theo dõi dù có lượt xem | Đo KPI-3 ở loạt thử; nếu thấp, owner cân nhắc dùng giọng thật (owner quyết, C7) |
+| R-23 | (AMN-11) Nếu người xem kỹ thuật không tin giọng AI không lộ mặt, kênh không có người theo dõi dù có lượt xem; KPI-3 thấp sau hai loạt thử là tiêu chí bỏ ngách (Chiến lược kiểm chứng §5) | Đo KPI-3 ở loạt thử; nếu thấp, owner cân nhắc dùng giọng thật (owner quyết, C7) |
 
 ## 6b. Discover findings (AMN-11 DS)
 | ID | Phát hiện | Ảnh hưởng (mã P, O, AC, C, G, A, R) | Chứng minh bằng |
 | :--- | :--- | :--- | :--- |
-| DS-1 | Video tiếng Việt về thiết kế, kiến trúc, kiểm thử ít lượt xem và cũ; chủ đề AI trong lập trình có video trên 100 nghìn lượt trong năm qua | G1, CR-31, CR-32 | SRC-250 |
+| DS-1 | Video tiếng Việt về thiết kế, kiến trúc phần lớn đã cũ; góc "dùng AI sai cách" đã có video dài (đến 307 nghìn lượt); góc dạy nguyên lý qua video ngắn chưa đo | G1, CR-31, CR-32 | SRC-250 |
 | DS-2 | Có số đo chính thức cho khoảng cách giữa cảm nhận và thực tế khi dùng AI để làm phần mềm | O4, A13, AX-1 | SRC-253, SRC-251, SRC-252 |
-| DS-3 | Khán giả lập trình viên Việt Nam khoảng 530.000 người: nhỏ so với ngưỡng Shorts | O1, A9, A16, R-13, R-20 | SRC-255, SRC-139 |
+| DS-3 | Khán giả cốt lõi khoảng 530.000 người làm phần mềm (2023): nhỏ so với mức chia doanh thu Shorts (cận dưới, chưa tính người xem khác) | O1, A9, A16, R-13, R-20 | SRC-255, SRC-139 |
 | DS-4 | Eleven v4 đọc được tiếng Việt: đổi ngôn ngữ không cần công cụ mới | G2, G4, C2 | SRC-254 |
-| DS-5 | Nội dung không cần tư liệu bên thứ ba, nhưng khác câu chữ C1 (câu chuyện kể lại) | C1, CR-40 | Clarify C1 |
+| DS-5 | Nội dung không cần tư liệu bên thứ ba, nhưng khác câu chữ C1 (câu chuyện kể lại); kinh nghiệm thật của owner có thể vướng thỏa thuận bảo mật (A17) | C1, CR-40, A17 | Clarify C1 |
 
 ## 7. Bước tiếp
 1. Kiểm độc lập bản này (Framework §8 quy tắc 1).
-2. Owner quyết (C7): Gate 2 của AMN-11 (vào De-risk hay không); ngôn ngữ tiếng Việt (G2); kênh riêng (DL1); câu chữ C1; xác nhận AMN-11 chiếm chỗ thứ hai, AMN-9 chờ (D-040); và trả lời Q-018 (kinh nghiệm của owner dùng được trong video ở mức nào).
+2. Owner quyết (C7): Gate 2 của AMN-11 (vào De-risk hay không); ngôn ngữ tiếng Việt (G2); kênh riêng (DL1); câu chữ C1; xác nhận AMN-11 chiếm chỗ thứ hai, AMN-9 chờ (D-040); và trả lời Q-018 (kinh nghiệm của owner dùng được trong video ở mức nào, có vướng thỏa thuận bảo mật không).
 3. Nếu qua Gate 2: một video thử theo góc SL-04, đo A13 đến A15.
+
+## 8. Kiểm độc lập
+| Lần | Ai | Kết quả | Đã sửa |
+| :--- | :--- | :--- | :--- |
+| 1 (2026-11-10, bản 0.1) | Trợ lý độc lập, không viết bản này; mở SRC-250 đến SRC-255 để kiểm từng số | 5 lỗi chặn: CR-32 dẫn video AI nói chung; CR-31 ✅ dựa trên nhận định vắng mặt từ mẫu nhỏ; CR-23 ✅ không có số đếm; CR-35, CR-36 ✅ quá tay; thiếu giả định về quyền (thỏa thuận bảo mật) và chính sách. 8 góp ý nhỏ (số video, giới hạn của METR, chất lượng giọng tiếng Việt, góc phỏng vấn bị gạt nhanh, ranh giới với AMN-9, KPI-3 là tiêu chí bỏ ngách, phép tính khán giả, DA-4 không có nguồn). Mọi con số khác khớp bản lưu | Bản 0.2: CR-31, CR-23, CR-35, CR-36 thành 🟡; CR-32 dẫn video về nghề; A17, A18 thêm; A16 tách hai ngưỡng; SL-02 giữ làm dạng video; SL-05 ghi ranh giới với AMN-9; phép tính ở DA-5; giới hạn của METR ở At a glance. Không đổi: con số 369 nghìn (người kiểm cho là không có; có trong bản lưu: 368.974 lượt, "Nếu học Lập Trình lại từ đâu…") |

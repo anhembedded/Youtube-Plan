@@ -19,9 +19,9 @@ Gom mười mảng thành kết luận Gate 2 cho AMN-11 ([Discover của ngách
 ## 3. Acceptance criteria
 - [x] 1. DA-10: ba câu hỏi bác bỏ, ba bẫy, TR-1 đến TR-5, vòng phản hồi (Discover §4 DA-10).
 - [x] 2. Bốn lớp chấm, mỗi ô ✅ nêu mảng và nguồn (§5); CR-33 ❔ chờ Q-018.
-- [x] 3. Mọi dòng Niche-Criteria §5 có trả lời, phase hoặc mâu thuẫn (§6); R-20 đến R-23 ở Approach §7; A13 đến A16 ở sổ giả định; DS-1 đến DS-5.
+- [x] 3. Mọi dòng Niche-Criteria §5 có trả lời, phase hoặc mâu thuẫn (§6); R-20 đến R-23 ở Approach §7; A13 đến A18 ở sổ giả định; DS-1 đến DS-5.
 - [x] 4. Niche.md, sổ ngách, So sánh ứng viên, chỉ mục, bảng công việc cập nhật.
-- [ ] 5. Kiểm độc lập (Framework §8 quy tắc 1) xong, lỗi chặn đã sửa.
+- [x] 5. Kiểm độc lập (Framework §8 quy tắc 1) xong, 5 lỗi chặn đã sửa (Discover §8, bản 0.2).
 - [ ] 6. Owner quyết Gate 2 (C7), G2, DL1, C1, chỗ của AMN-9, Q-018.
 
 ## 4. Approach
@@ -37,7 +37,7 @@ Chấm theo Niche-Criteria; phản chứng theo Failure-Traps; kiểm độc l�
 `python3 .github/scripts/check_docs.py`; kiểm độc lập.
 
 ## Resume
-- **Last verified (2026-11-10):** Discover mỏng viết xong, các sổ đã cập nhật; bộ kiểm tài liệu chạy.
-- **Unchecked:** tiêu chí 5 (kiểm độc lập), 6 (owner).
-- **Blocker:** không.
-- **Next action:** chạy kiểm độc lập bản Discover, sửa lỗi chặn, rồi gửi owner đề xuất Gate 2 (§7 của Discover).
+- **Last verified (2026-11-10):** Discover 0.2 sau kiểm độc lập; các sổ cập nhật; bộ kiểm tài liệu chạy.
+- **Unchecked:** tiêu chí 6 (owner quyết Gate 2, G2, DL1, C1, chỗ của AMN-9, Q-018).
+- **Blocker:** chờ owner.
+- **Next action:** ghi quyết định của owner (Gate 2 ở `Docs/README.md` §3); nếu vào De-risk thì lập epic De-risk AMN-11 và kiểm giọng tiếng Việt 30 giây trước video thử.
