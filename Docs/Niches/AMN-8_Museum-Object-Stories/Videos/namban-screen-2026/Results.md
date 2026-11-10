@@ -49,6 +49,20 @@ So sánh số liệu với video 01 thì nhớ video 02 khác nhiều thứ cùn
 ### 3.1a. YouTube Shorts, đọc ngày 2026-11-10 (SRC-273)
 Ảnh chụp YouTube Studio (Overview, 28 ngày tới 9/11): video này đăng 2026-11-08, 254 lượt xem trong bảng (thẻ "Latest content" ghi 257, lệch do thời điểm cập nhật), thời lượng xem trung bình 0:59 (49,3% của khoảng 2:00). Bản nào được đăng lên YouTube: TODO owner xác nhận (v10 theo hồ sơ dựng). KPI-1 cả kênh, hai video gộp: ở lại xem 62,7%, lướt qua 37,3% (SRC-275); chưa tách theo video. Chưa có chia sẻ và lưu. Phân tích đối chiếu với video 01 và với KPI e.g.: [Docs/README.md §1a](../../../../README.md) và phần trả lời trong chat 2026-11-10.
 
+### 3.1b. Theo video, nguồn xem và quốc gia (SRC-276, đọc 2026-11-10)
+| Mục | Video 02 (2:01) | Video 01 (1:52) | Cả kênh |
+| :--- | :--- | :--- | :--- |
+| Lượt xem | 254 | 156 | 412 |
+| Giờ xem | 2,7 | 1,6 | 4,3 |
+| Xem trung bình mọi lượt (giờ xem chia lượt) | khoảng 38 giây (khoảng 32%) | khoảng 37 giây (khoảng 33%) | khoảng 38 giây |
+| Studio ghi "thời lượng xem trung bình" | 0:59 | 1:02 | 1:00 |
+| Ở lại xem (KPI-1) suy ra, giả định A20 | khoảng 63–67% | khoảng 57–62% | 62,7% (đo) |
+| Sub | 0 | 1 | 2 |
+
+Hai dòng suy ra chỉ tính từ giờ xem (làm tròn một số lẻ) và thời lượng trung bình; khác biệt 5 điểm giữa hai video nhỏ hơn sai số của 254 và 156 lượt, nên chưa kết luận video nào giữ người xem tốt hơn. Hình bìa: 125 lượt hiển thị và CTR 7,2% cả kênh, chỉ tính chỗ hiện hình bìa; 89% lượt xem đến từ Shorts feed, nơi không có hình bìa, nên số này gần như không dùng được.
+
+Nguồn lượt xem (cả kênh): Shorts feed 367 (89,1%), YouTube khác 16, tìm kiếm 14, trang kênh 9, thông báo 3, duyệt 3, **bên ngoài 0, trực tiếp 0**; không có lượt đến từ liên kết dán ngoài YouTube. Quốc gia (bảng chụp chỉ có hai dòng): Hoa Kỳ 98 lượt (23,8%), Ấn Độ 34 (8,3%); 280 lượt (68%) ở các quốc gia chưa thấy. Bảng xếp theo lượt xem giảm dần và Việt Nam không nằm trên Ấn Độ, nên nếu ảnh là bảng đã sắp xếp thì Việt Nam có tối đa 34 lượt (dưới 8,3%): suy luận, chờ ảnh đủ bảng.
+
 ### 3.2. Số liệu tổng kết 7 ngày (Bản hoàn thiện v10 trên 3 nền tảng)
 TODO → De-risk phase: cập nhật sau 7 ngày đăng bản v10.
 
