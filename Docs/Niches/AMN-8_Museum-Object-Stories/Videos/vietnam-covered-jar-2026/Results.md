@@ -61,5 +61,9 @@ Ranh giới từng cảnh đo từ `clips/VA-09_subtitles.srt` (tổng thời l�
 | SC-9 (`88.9–103.8 s`) | | | Câu kết & thẻ hiện vật 4 giây cuối |
 
 ## 4. Biến gây nhiễu
-`TODO → sau khi đăng.`
+- **Biến khác với Video 02 (đã biết trước khi đăng):**
+  - **Dạng hook & nội dung:** Truy xuất nguồn gốc chợ trời Bangkok 1950 (hiện vật gốm Việt Nam `1998.285`, mở khung trung-cận 200% tràn 9:16), thay vì zoom tìm người trong bình phong Nhật `1960.193`.
+  - **Thời lượng & nhịp dựng:** `103,70 s` (so với `121,7 s`), `7` hard cuts; bổ sung ảnh bảo tàng thật đối chứng (`VA-12..VA-15`, `D-047`) và bản đồ 4 ô (`VA-06`); `33` lượt SFX gồm `SFX-06_ceramic-resonance.mp3` (so với `24` lượt).
+  - **Nền tảng đăng (`D-046`):** Bản tiếng Anh chỉ đăng **YouTube Shorts** và **Facebook Reels** (bỏ TikTok).
+- **Sau khi đăng (`TODO`):** Ghi thêm ngày giờ đăng (giờ Việt Nam), link từng nền tảng, tuổi tài khoản, thứ tự trong loạt, và mọi cảnh báo kiểm duyệt/bản quyền nếu có.
 

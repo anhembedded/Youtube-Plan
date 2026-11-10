@@ -217,7 +217,8 @@ def check_backbone():
             for req_id in ("AX-1", "AX-7", "AX-8", "AX-9", "AX-10", "SRC-204"):
                 if req_id not in pp_text:
                     fail(pp_rel, f"Publish-Pack.md lacks required audience/evidence trace ID {req_id} (document rules 7b)")
-            for sec_hdr in ("### 2.1.", "### 3.1."):
+            cap_hdrs = [h for h in ("### 2.1.", "### 3.1.") if h in pp_text] or ["### 2.1."]
+            for sec_hdr in cap_hdrs:
                 m_cap = re.search(re.escape(sec_hdr) + r"[^\n]*\n+```text\n(.*?)\n```", pp_text, re.S)
                 if not m_cap:
                     fail(pp_rel, f"missing ```text``` block under {sec_hdr}")
@@ -225,7 +226,8 @@ def check_backbone():
                     paras = m_cap.group(1).strip().split("\n\n")
                     if len(paras) < 2 or len(paras[0].splitlines()[0]) > 90:
                         fail(pp_rel, f"{sec_hdr} caption must have Line 1 <= 90 chars followed by a blank line before sources so it does not cover mobile video (AX-1, D-029)")
-            for pin_hdr in ("### 1.5.", "### 2.3.", "### 3.3."):
+            pin_hdrs = ["### 1.5."] + ([h for h in ("### 2.3.", "### 3.3.") if h in pp_text] or ["### 2.3."])
+            for pin_hdr in pin_hdrs:
                 m_pin = re.search(re.escape(pin_hdr) + r"[^\n]*\n+```text\n(.*?)\n```", pp_text, re.S)
                 if not m_pin:
                     fail(pp_rel, f"missing ```text``` block under {pin_hdr}")

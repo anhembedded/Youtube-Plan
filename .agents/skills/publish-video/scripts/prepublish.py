@@ -32,7 +32,7 @@ def main():
     if not cut or not os.path.exists(cut):
         print('No cut found in %s/final' % d); return
     sh = sha12(cut); size = os.path.getsize(cut) / 2**20
-    c2 = int(subprocess.run(['grep', '-c', '-a', 'c2pa', cut], capture_output=True, text=True).stdout.strip() or 0)
+    c2 = open(cut, 'rb').read().count(b'c2pa')
     row('PP-1', 'Cut file, size <= 50 MiB (D-028)', '%s, %.1f MiB, sha256 %s' % (os.path.basename(cut), size, sh), size <= 50)
     row('PP-2', 'No C2PA signature (CH-9)', str(c2), c2 == 0)
     res = os.path.join(d, 'Results.md'); rt = open(res, encoding='utf-8').read() if os.path.exists(res) else ''
