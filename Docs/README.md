@@ -521,6 +521,7 @@ Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. R
 | SRC-267 | Owner trong chat: *"làm 1 demo tương tự với Motion Canvas xem, nhưung phải nhấn mạng là sự khác biệt điểm mạng của công cụ này"* | The owner | 2026-11-10 |
 | SRC-268 | Owner trong chat: *"OK chọn Manim, tạo kênh trước video đầu."* | The owner | 2026-11-10 |
 | SRC-269 | Owner trong chat: *"tiếng anh phải dùng phiên âm thui ní"* | The owner | 2026-11-10 |
+| SRC-270 | Owner trong chat: *"móa, ghi âm nghe khiếp quá, có khi tôi phải tự thu âm quá"* | The owner | 2026-11-10 |
 | SRC-74 | Podcastor, "How to Start a True Crime YouTube Channel" — https://podcastor.ai/blog/how-to-start-a-true-crime-youtube-channel | Hướng dẫn của công ty bán công cụ (Assumption) | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-74.txt); nguồn an toàn hơn và cảnh báo AP, Reuters |
 
 ## 8. Case studies (Hồ sơ tình huống thực chiến)

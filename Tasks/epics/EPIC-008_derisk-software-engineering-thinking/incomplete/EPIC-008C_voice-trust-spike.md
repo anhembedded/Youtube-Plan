@@ -35,6 +35,7 @@ Kiểm giả định trước, sản xuất sau (D-041). Ước tính ghi rõ l�
 
 ## Resume
 - **Last verified (2026-11-10):** kịch bản thử và phiếu nghe viết xong ([S-2](../../../../Docs/Niches/AMN-11_Software-Engineering-Thinking/Research/S2_voice-test.md)); chưa có giọng, chưa có người nghe, chưa có số đo.
+- **Tín hiệu (2026-11-10, SRC-270):** owner nghe bản giọng AI phiên âm, thấy tệ, nghĩ tới tự thu âm; chưa có tệp trong repo; chưa phải số đo.
 - **Unchecked:** tiêu chí 2 (tệp giọng của owner), 3 (5–10 người nghe), 4 (kết luận).
 - **Blocker:** owner tạo giọng trên ElevenLabs và mời người nghe (Q-016).
 - **Next action:** owner gửi tệp giọng hoặc báo độ dài thật và cách đọc từng thuật ngữ; trợ lý gộp phiếu, cập nhật A14, R-23.

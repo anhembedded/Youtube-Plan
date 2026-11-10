@@ -2,7 +2,7 @@
 
 | Mục | Nội dung |
 | :--- | :--- |
-| Status | Blueprint ready: kịch bản thử và phiếu nghe đã viết; chờ owner tạo giọng và mời người nghe (chưa có số đo) |
+| Status | Có phản ứng đầu của owner (§6); Blueprint ready: kịch bản thử và phiếu nghe đã viết; chờ owner tạo giọng và mời người nghe (chưa có số đo) |
 | Version | 0.1 (2026-11-10) |
 | Epic | [EPIC-008C](../../../../Tasks/epics/EPIC-008_derisk-software-engineering-thinking/incomplete/EPIC-008C_voice-trust-spike.md) |
 | Kiểm | A14, R-23, AX-6, AX-7 ([Discover §6a](Discover.md)) |
@@ -67,4 +67,5 @@ Giới hạn: mẫu 5–10 người owner mời là mẫu thuận tiện (thiên
 Owner tạo giọng và mời người nghe → trợ lý gộp phiếu, ghi §6, cập nhật A14 và R-23, viết D nếu đổi giọng. Duyệt: owner.
 
 ## 6. Kết quả
-Chưa có.
+- **Phản ứng đầu của owner (2026-11-10, SRC-270):** nghe bản giọng AI đọc phiên âm, owner thấy rất tệ và nghĩ tới việc tự thu âm. Đây là một người nghe (chính owner, đã biết kịch bản), chưa phải phiếu 5–10 người; chưa có tệp trong repo nên chưa biết lỗi nằm ở phiên âm, ở giọng hay ở nhịp. Chưa kết luận, nhưng R-23 đang có tín hiệu thật.
+- **So sánh đề xuất:** ba bản cùng đoạn: (1) giọng AI đọc phiên âm; (2) giọng AI đọc để nguyên chữ Anh; (3) owner tự đọc, nói thuật ngữ như vẫn nói với đồng nghiệp. Người nghe không biết bản nào là bản nào.
