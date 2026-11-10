@@ -15,7 +15,8 @@ Trang theo dõi cho owner (tự sinh từ các sổ): [Docs/Status.md](Status.md
 ### 1a. Waiting for the owner
 | Việc | Phương án | Khuyến nghị | Hỏi ngày |
 | :--- | :--- | :--- | :--- |
-| AMN-11 De-risk bước 1 ([EPIC-008A](../Tasks/epics/EPIC-008_derisk-software-engineering-thinking/incomplete/EPIC-008A_editorial-validation-kpi.md)): duyệt ngưỡng KPI và tiêu chí dừng; khi nào tạo kênh; tìm 5–10 người làm kỹ thuật nghe thử giọng (bước 3) | Theo đề xuất ở EPIC-008A; hoặc owner đặt ngưỡng | Duyệt ngưỡng đề xuất; tạo kênh trước video thử đầu | 2026-11-10 |
+| AMN-11: khi nào tạo kênh riêng (EPIC-008A tiêu chí 5); mời 5–10 người làm kỹ thuật nghe thử giọng (EPIC-008C) | Tạo trước video thử đầu; hoặc sau khi có ba video | Tạo trước video thử đầu | 2026-11-10 |
+| AMN-11: chọn công cụ hoạt hình sau kiểm thử ([S-1](Niches/AMN-11_Software-Engineering-Thinking/Research/S1_animation-spike.md)) | Manim; mở rộng công cụ dựng hiện có; Motion Canvas | Manim | 2026-11-10 |
 | Ảnh chụp thông số kênh YouTube, để kiểm theo [Discover thông số](Niches/AMN-8_Museum-Object-Stories/Research/YouTube-Channel-Settings.md) (EPIC-006C tiêu chí 4) | Gửi ảnh chụp; hoặc bỏ qua bước kiểm | Gửi ảnh chụp: thiết lập sai (ví dụ "made for kids") khó sửa sau khi đăng | 2026-11-05 |
 
 Đã trả lời ngày 2026-11-04: PRO-002 điểm 4, Q-016, đường kiếm tiền (giữ tới Plan), AMN-5 và AMN-7 ([D-016](Decisions/D-016_owner-queue-follow-recommendations.md)).
@@ -58,6 +59,7 @@ Trang theo dõi cho owner (tự sinh từ các sổ): [Docs/Status.md](Status.md
 | [Hồ sơ chính thức của kênh AMN-8 (CH-1..CH-10, AX-1..AX-12)](Niches/AMN-8_Museum-Object-Stories/Channel/README.md) | 3 De-risk (AMN-8) | 1.0: tách hồ sơ chính thức khỏi `Research/` (D-024..D-036, SRC-240) |
 | [Discover AMN-11 Tư duy kỹ sư phần mềm thời AI](Niches/AMN-11_Software-Engineering-Thinking/Research/Discover.md) | 2 Discover (AMN-11) | 0.5: Gate 2 PASS vào De-risk có điều kiện (D-041) |
 | [Hồ sơ chính thức của kênh AMN-11 (CH-1..CH-6, AX-1..AX-9)](Niches/AMN-11_Software-Engineering-Thinking/Channel/README.md) | 3 De-risk (AMN-11) | 1.0: lập khi qua Gate 2 (D-041) |
+| [AMN-11 S-1 Kiểm thử kỹ thuật hoạt hình](Niches/AMN-11_Software-Engineering-Thinking/Research/S1_animation-spike.md) | 3 De-risk (AMN-11) | 1.0: Manim, deep copy và shallow copy; chờ owner chọn công cụ |
 | [S-1 AMN-8: danh sách 20 hiện vật](Niches/AMN-8_Museum-Object-Stories/Research/S1_object-shortlist.md) | 3 De-risk (AMN-8, EPIC-006A) | Done (2026-11-04): A11 Holds |
 | [Discover tên kênh AMN-8](Niches/AMN-8_Museum-Object-Stories/Research/Channel-Name.md) | 3 De-risk (AMN-8, EPIC-006G) | 0.1: chờ owner chọn |
 | [Discover hình kênh AMN-8](Niches/AMN-8_Museum-Object-Stories/Research/Channel-Art.md) | 3 De-risk (AMN-8, EPIC-006H) | 0.1: bản nháp, chờ owner chọn |
@@ -118,6 +120,7 @@ Trang theo dõi cho owner (tự sinh từ các sổ): [Docs/Status.md](Status.md
 | 2026-11-04 | Chấp thuận [PRO-002](../Tasks/proposal/PRO-002.md): hệ vận hành 5 tầng, Discover mỏng, kiểm độc lập (D-015); điểm 4 (bộ kiểm tra) chưa trả lời | The owner | *"duyệt PRO-002, discover mỏng, cho kiểm độc lập"* (chat, 2026-11-04) |
 | 2026-11-04 | Các khuyến nghị của hàng chờ §1a ([D-016](Decisions/D-016_owner-queue-follow-recommendations.md)) | The owner | *"lafm theo de xuat cua ban"* (chat, 2026-11-04) |
 | 2026-11-10 | Gate 2 của AMN-11 (tư duy kỹ sư phần mềm thời AI): PASS vào De-risk có điều kiện; tiếng Việt cho loạt thử; kênh riêng; C1 thêm ngoại lệ; tạm dừng kiểm độc lập bằng trợ lý ([D-041](Decisions/D-041_amn11-gate2-pass-to-derisk.md)) | The owner | *"update plan theo review này, và ko cần sonet review nữa, cho đến khi toi chỉ định"* (chat, 2026-11-10, SRC-264) |
+| 2026-11-10 | AMN-11: ngưỡng KPI, bảng tín hiệu thất bại và tiêu chí dừng của loạt thử (EPIC-008A tiêu chí 2 đến 4); chủ đề kiểm thử kỹ thuật và video thử đầu đổi sang deep copy và shallow copy ([D-042](Decisions/D-042_amn11-first-topic-deep-vs-shallow-copy.md)) | The owner | *"OK duyệt ngưỡng, làm bước 2 đi … tui muôn deepcopy vs shllow copy được ko?"* (chat, 2026-11-10, SRC-265) |
 | 2026-11-04 | Kịch bản video thử 01 của AMN-8 (S-2 bản 4), font Be Vietnam Pro, Q-009 ([D-018](Decisions/D-018_pilot01-script-font-and-q009.md)) | The owner | *"duyệt hết"* (chat, 2026-11-04) |
 | 2026-11-04 | Phần mềm dựng: Adobe Premiere Pro ([D-019](Decisions/D-019_editing-software-premiere-pro.md)) | The owner | *"Dựng bằng adobe-premiere-pro, tui có sẵn"* (chat, 2026-11-04) |
 | 2026-11-04 | Dùng ảnh di tích Đồng Dương trong sách Parmentier 1918 ([D-020](Decisions/D-020_use-public-domain-parmentier-1918-photos.md)) | The owner | *"ok. cập nhận lại Kịch bản: lời và hình nhé"* (chat, 2026-11-04) |
@@ -186,6 +189,7 @@ Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nh�
 | D-039 | AMN-8: tiếng động tự tạo bằng công cụ dựng của kênh (gió khi zoom, chuông khi rọi sáng, sóng ở cảnh tàu); chưa dùng nhạc nền — [chi tiết](Decisions/D-039_sound-effects-synthesised.md) | PB-28, AX-3, AX-6, KPI-2, D-012 | Accepted | 2026-11-07 |
 | D-040 | Discover AMN-11 (tư duy kỹ sư phần mềm thời AI, Việt Nam trước) theo yêu cầu của owner; AMN-11 chiếm chỗ thứ hai của danh mục, AMN-9 chờ — [chi tiết](Decisions/D-040_discover-amn11-software-engineering-thinking.md) | G1, G2, D-017, Strategy §1 | Accepted (Discover); chỗ của AMN-9 chờ owner xác nhận | 2026-11-10 |
 | D-041 | AMN-11 qua Gate 2 vào De-risk có điều kiện; tiếng Việt cho loạt thử; kênh riêng; Clarify C1 thêm ngoại lệ bài giải thích kỹ thuật; Q-018 trả lời; kiểm độc lập bằng trợ lý tạm dừng tới khi owner chỉ định — [chi tiết](Decisions/D-041_amn11-gate2-pass-to-derisk.md) | G1, G2, G4, C1, DL1, O1, Q-018, D-015, D-035, D-040 | Accepted | 2026-11-10 |
+| D-042 | AMN-11: chủ đề kiểm thử kỹ thuật và video thử đầu là deep copy và shallow copy với tài nguyên bên ngoài (socket, file), thay race condition — [chi tiết](Decisions/D-042_amn11-first-topic-deep-vs-shallow-copy.md) | EPIC-008B, EPIC-008D, A19, CH-4 | Accepted | 2026-11-10 |
 | D-020 | Dùng ảnh di tích Đồng Dương trong sách Parmentier 1918 (miền công cộng) cho video thử của AMN-8 — [chi tiết](Decisions/D-020_use-public-domain-parmentier-1918-photos.md) | Gate 3, C1, C7 | Accepted (dòng ghi nguồn đổi theo D-027) | 2026-11-04 |
 
 ## 5. Open-question register
@@ -507,6 +511,7 @@ Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. R
 | SRC-262 | METR, "We are Changing our Developer Productivity Experiment Design" (24/2/2026) — https://metr.org/blog/2026-02-24-uplift-update/ : 57 lập trình viên, 143 kho mã, hơn 800 việc; dấu hiệu tăng tốc nhưng dữ liệu là tín hiệu không đáng tin vì hiệu ứng chọn mẫu; lưu ở `Docs/Evidence/SRC-262.txt` | Nghiên cứu (L2) | Kiểm tra 2026-11-10 |
 | SRC-263 | YouTube Help, "Overview of the expanded YouTube Partner Program" — https://support.google.com/youtube/answer/13429240 và "YouTube Partner Program overview & eligibility" — https://support.google.com/youtube/answer/72851 : bậc mở rộng 500 người đăng ký, 3 video công khai trong 90 ngày, 3.000 giờ xem trong 12 tháng hoặc 3 triệu lượt xem Shorts trong 90 ngày; chia doanh thu quảng cáo 1.000 người đăng ký, 4.000 giờ xem trong 12 tháng hoặc 10 triệu lượt xem Shorts trong 90 ngày; lưu ở `Docs/Evidence/SRC-263.txt` | Chính sách nền tảng | Kiểm tra 2026-11-10 |
 | SRC-264 | Owner trong chat: *"update plan theo review này, và ko cần sonet review nữa, cho đến khi toi chỉ định"*, kèm bản review bên ngoài của Discover AMN-11 0.4 (8,3/10; PASS vào De-risk có điều kiện; FIX-01 đến FIX-14; lộ trình De-risk sáu bước; nêu kinh nghiệm phần mềm nhúng của owner). Dữ kiện mới trong bản review đã kiểm ở SRC-261 đến SRC-263, trừ mẫu số 73% của Stack Overflow 2026 | The owner | 2026-11-10 |
+| SRC-265 | Owner trong chat: *"OK duyệt ngưỡng, làm bước 2 đi. mà tại sao là race condition? tui muôn deepcopy vs shllow copy được ko? có nhiều người chỉ hiểu nó là copy luôn memory, nhưng thực chất là có thể là webscjet hoặc các tài nguyên khác v.v.. tui định giật tít bằng chủ để này, bạn có quyền bác bỏ"* | The owner | 2026-11-10 |
 | SRC-74 | Podcastor, "How to Start a True Crime YouTube Channel" — https://podcastor.ai/blog/how-to-start-a-true-crime-youtube-channel | Hướng dẫn của công ty bán công cụ (Assumption) | Kiểm tra 2026-11-03; [bản lưu](Evidence/SRC-74.txt); nguồn an toàn hơn và cảnh báo AP, Reuters |
 
 ## 8. Case studies (Hồ sơ tình huống thực chiến)
