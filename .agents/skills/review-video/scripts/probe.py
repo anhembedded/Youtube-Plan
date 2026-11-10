@@ -9,14 +9,54 @@ Usage: probe.py VIDEO [--srt FILE] [--out DIR] [--min-s 60 --max-s 180] [--targe
                       [--times 0,1,2,...] [--step 2.0]
 Needs ffmpeg, ffprobe, Pillow. Exit code 0 always; read the table.
 """
-import argparse, hashlib, json, os, re, subprocess, sys
+import argparse, hashlib, json, os, re, shutil, subprocess, sys
+
+def _find_ffmpeg():
+    exe = shutil.which('ffmpeg')
+    if exe: return exe
+    try:
+        import imageio_ffmpeg
+        return imageio_ffmpeg.get_ffmpeg_exe()
+    except Exception:
+        return 'ffmpeg'
+
+FFMPEG_EXE = _find_ffmpeg()
 
 def sh(cmd):
+    if cmd[0] == 'ffmpeg': cmd = [FFMPEG_EXE] + cmd[1:]
     return subprocess.run(cmd, capture_output=True, text=True)
 
 def probe(path):
-    r = sh(['ffprobe', '-v', 'error', '-show_streams', '-show_format', '-of', 'json', path])
-    return json.loads(r.stdout)
+    if shutil.which('ffprobe'):
+        r = sh(['ffprobe', '-v', 'error', '-show_streams', '-show_format', '-of', 'json', path])
+        return json.loads(r.stdout)
+    # Fallback via ffmpeg -i stderr when ffprobe is absent (e.g. imageio_ffmpeg on Windows)
+    err = sh(['ffmpeg', '-hide_banner', '-i', path]).stderr
+    m_dur = re.search(r'Duration:\s*(\d+):(\d+):([\d.]+)', err)
+    dur = str(int(m_dur.group(1))*3600 + int(m_dur.group(2))*60 + float(m_dur.group(3))) if m_dur else '0'
+    m_br = re.search(r'bitrate:\s*(\d+)\s*kb/s', err)
+    br = str(int(m_br.group(1)) * 1000) if m_br else '0'
+    streams = []
+    mv = re.search(r'Stream #\d+:\d+[^\n]*?Video:\s*(\S+)(?:\s*\(([^)]+)\))?(?:\s*\([^)]+\))?,\s*([^,(\n]+)(?:\(([^)]+)\))?[^\n]*?(\d+)x(\d+)[^\n]*?([\d.]+)\s*fps', err)
+    if mv:
+        col_parts = [x.strip() for x in (mv.group(4) or '').split(',')]
+        rng = col_parts[0] if col_parts and col_parts[0] else 'tv'
+        cs = (col_parts[1].split('/')[0] if len(col_parts) > 1 else 'unknown')
+        fps_str = mv.group(7) + '/1'
+        streams.append({
+            'codec_type': 'video', 'codec_name': mv.group(1), 'profile': (mv.group(2) or '').split()[0] if mv.group(2) else '',
+            'pix_fmt': mv.group(3).strip(), 'width': int(mv.group(5)), 'height': int(mv.group(6)),
+            'r_frame_rate': fps_str, 'avg_frame_rate': fps_str, 'duration': dur,
+            'color_range': rng, 'color_space': cs, 'color_primaries': cs, 'color_transfer': cs,
+        })
+    ma = re.search(r'Stream #\d+:\d+[^\n]*?Audio:\s*(\S+)(?:\s*\(([^)]+)\))?(?:\s*\([^)]+\))?,\s*(\d+)\s*Hz,\s*(\w+)', err)
+    if ma:
+        ch = 2 if 'stereo' in ma.group(4) else (1 if 'mono' in ma.group(4) else 2)
+        streams.append({
+            'codec_type': 'audio', 'codec_name': ma.group(1), 'profile': ma.group(2) or '',
+            'sample_rate': ma.group(3), 'channels': ch, 'duration': dur,
+        })
+    return {'format': {'duration': dur, 'bit_rate': br}, 'streams': streams}
 
 def fnum(x, d=None):
     try:
@@ -214,7 +254,7 @@ def main():
     row('TE-7', 'Audio and video lengths agree (<= 0.1 s)', 'v=%.2f a=%s' % (vd, '%.2f' % ad if ad else '-'), ad is not None and abs(vd - ad) <= 0.1)
     row('TE-8', 'Size <= 50 MiB (D-028)', '%.1f MiB, %.2f Mbit/s' % (size, (fnum(fmt.get('bit_rate'), 0)) / 1e6), size <= 50)
     mf = moov_first(a.video); row('TE-9', 'Fast start (moov before mdat)', str(mf), mf is True)
-    c2 = int(sh(['grep', '-c', '-a', 'c2pa', a.video]).stdout.strip() or 0); row('TE-10', 'No C2PA signature (CH-9)', str(c2), c2 == 0)
+    c2 = open(a.video, 'rb').read().count(b'c2pa'); row('TE-10', 'No C2PA signature (CH-9)', str(c2), c2 == 0)
     L = loudness(a.video)
     row('AU-1', 'Integrated loudness (LUFS) target %.0f +/- %.1f' % (a.target_lufs, a.tol), str(L['I']), L['I'] is not None and abs(L['I'] - a.target_lufs) <= a.tol)
     row('AU-2', 'True peak <= -1.0 dBTP (R 128)', str(L['TP']), L['TP'] is not None and L['TP'] <= -1.0)
