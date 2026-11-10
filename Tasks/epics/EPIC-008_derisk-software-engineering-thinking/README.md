@@ -12,7 +12,7 @@
 
 ## 1. Decisions already made
 1. Không bắt đầu bằng sản xuất nhiều video; kiểm giả định có thể giết ngách trước (D-041).
-2. Video thử đầu là một chủ đề kỹ thuật thuần, không phụ thuộc phiên bản AI (race condition); không mở cả ba video bằng một hiểu lầm về AI.
+2. Video thử đầu là một chủ đề kỹ thuật thuần, không phụ thuộc phiên bản AI: deep copy và shallow copy (D-042, thay race condition); không mở cả ba video bằng một hiểu lầm về AI.
 3. Không xây hệ thống sản xuất lớn trước khi có tín hiệu; chỉ mở rộng khi đồng thời có khán giả phù hợp, giá trị học và kinh tế sản xuất.
 
 ## 2. Goals — measurable
@@ -26,10 +26,10 @@
 ## 3. Child tasks, ordered by risk
 | Id | Task | Depends on | Risk | Status |
 | :--- | :--- | :--- | :-: | :--- |
-| [EPIC-008A](incomplete/EPIC-008A_editorial-validation-kpi.md) | Xác nhận biên tập; ngưỡng KPI và tiêu chí dừng; thời điểm tạo kênh | None | 🔴 | 🟡 Chờ owner |
-| [EPIC-008B](incomplete/EPIC-008B_production-spike.md) | Kiểm thử kỹ thuật hoạt hình: race condition, hai nguyên mẫu, chi phí lần đầu và chi phí biên | None | 🔴 | ⬜ Not started |
+| [EPIC-008A](completed/EPIC-008A_editorial-validation-kpi.md) | Xác nhận biên tập; ngưỡng KPI và tiêu chí dừng; thời điểm tạo kênh | None | 🔴 | 🟡 Chờ owner |
+| [EPIC-008B](completed/EPIC-008B_production-spike.md) | Kiểm thử kỹ thuật hoạt hình: deep copy và shallow copy (D-042), hai nguyên mẫu, chi phí lần đầu và chi phí biên | None | 🔴 | 🟡 In progress |
 | [EPIC-008C](incomplete/EPIC-008C_voice-trust-spike.md) | Kiểm thử giọng tiếng Việt có thuật ngữ tiếng Anh, 5–10 người làm kỹ thuật nghe | None | 🟡 | ⬜ Not started |
-| [EPIC-008D](incomplete/EPIC-008D_content-pilot.md) | Ba video thử: race condition; AI và nút thắt kiểm chứng; logic nghiệp vụ và GPIO | A, B, C | 🔴 | ⬜ Not started |
+| [EPIC-008D](incomplete/EPIC-008D_content-pilot.md) | Ba video thử: deep copy và shallow copy; AI và nút thắt kiểm chứng; logic nghiệp vụ và GPIO | A, B, C | 🔴 | ⬜ Not started |
 | [EPIC-008E](incomplete/EPIC-008E_audience-validation.md) | Đọc khán giả theo tín hiệu thất bại (câu mở, mạch kể, giải thích, niềm tin, sản xuất) | D | 🔴 | ⬜ Not started |
 | [EPIC-008F](incomplete/EPIC-008F_investment-decision.md) | Quyết định đầu tư: mở rộng, thu hẹp, đổi định dạng, dừng | E | 🟡 | ⬜ Not started |
 

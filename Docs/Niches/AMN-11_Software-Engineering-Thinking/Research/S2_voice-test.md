@@ -1,0 +1,55 @@
+# S-2 (AMN-11) — Thử giọng tiếng Việt có thuật ngữ tiếng Anh, đo niềm tin
+
+| Mục | Nội dung |
+| :--- | :--- |
+| Status | Blueprint ready: kịch bản thử và phiếu nghe đã viết; chờ owner tạo giọng và mời người nghe (chưa có số đo) |
+| Version | 0.1 (2026-11-10) |
+| Epic | [EPIC-008C](../../../../Tasks/epics/EPIC-008_derisk-software-engineering-thinking/incomplete/EPIC-008C_voice-trust-spike.md) |
+| Kiểm | A14, R-23, AX-6, AX-7 ([Discover §6a](Discover.md)) |
+| Official spec | Chưa có; kết luận đi vào [Channel/README](../Channel/README.md) nếu owner duyệt |
+
+## At a glance
+- **Vấn đề:** người làm phần mềm có tin một kênh giọng AI, không lộ mặt, khi giọng đọc sai hoặc lạ ở thuật ngữ (A14)? Chưa nghe thử lần nào.
+- **Làm gì:** đoạn đọc 30–45 giây có năm thuật ngữ bắt buộc; 5–10 người làm kỹ thuật nghe và chấm theo phiếu §3.
+- **Chưa làm:** tạo giọng, mời người nghe, đọc kết quả. Mọi con số ở §4 là ngưỡng đề xuất (e.g.), chưa là số đo.
+- **Chờ owner:** tạo giọng trên ElevenLabs (Q-016: tài khoản và công cụ trả tiền do owner), mời người nghe, gửi lại phiếu đã gộp.
+- **Bước tiếp:** kết luận giữ giọng AI, đổi giọng, hay owner cân nhắc giọng thật (R-23), rồi EPIC-008D.
+
+## 1. Gói và model
+Fact (D-025, owner 2026-11-05): loạt AMN-8 dùng model Eleven v4 trên tài khoản của owner, nên model có trong gói đang dùng. Fact (SRC-254, kiểm 2026-11-10): Eleven v4 hỗ trợ tiếng Việt. Chưa biết: chất lượng tiếng Việt và cách đọc thuật ngữ tiếng Anh; đó là điều bài thử này đo (A14).
+
+## 2. Kịch bản thử (lời đọc, tiếng Việt)
+Chủ đề theo [D-042](../../../Decisions/D-042_amn11-first-topic-deep-vs-shallow-copy.md); dữ kiện đã chạy code kiểm ([S-1 §1](S1_animation-spike.md)). Năm thuật ngữ bắt buộc: dependency injection, race condition, unit testing, system architecture, RTOS.
+
+> Bạn nghĩ sao chép một đối tượng là chép hết mọi thứ bên trong? Với shallow copy, bản sao dùng chung socket với bản gốc. Đóng bản gốc, bản sao cũng mất kết nối. Còn deepcopy của Python thì báo lỗi, vì không thể sao chép một socket. Vậy sao chép là chuyện ai sở hữu tài nguyên, không chỉ là chép bộ nhớ. Cách hay dùng là dependency injection: đưa kết nối từ bên ngoài vào, để unit testing thay nó bằng một đối tượng giả, không cần mạng. Trong system architecture, quyết định này nằm ở ranh giới giữa các module. Còn trên RTOS, hai tác vụ cùng đụng một tài nguyên mà không có khóa sẽ gây ra race condition.
+
+Khoảng 115 từ; ước tính 35–45 giây khi đọc (Assumption: chưa đo, owner báo độ dài thật). Cách tạo: dán nguyên văn, không thêm thẻ cảm xúc ở lần đầu; nếu thuật ngữ đọc sai, thử lần hai với cách viết phiên âm trong ngoặc và ghi lại cả hai bản để so (đổi một thứ mỗi lần).
+
+## 3. Phiếu nghe (gửi người nghe; không thu tên hay dữ liệu cá nhân)
+Người nghe: 5–10 người đang làm phần mềm, nghe một lần trên điện thoại. Mỗi câu chấm 1 (rất kém) đến 5 (rất tốt).
+
+| Câu | Hỏi | Kiểm |
+| :--- | :--- | :--- |
+| 1 | Giọng nghe tự nhiên đến mức nào? | AX-6 |
+| 2 | Năm thuật ngữ (kể tên từng cái) phát âm đúng đến mức nào? Ghi thuật ngữ nào nghe sai | AX-7 |
+| 3 | Bạn tin nội dung đến mức nào khi nghe giọng này? | A14 |
+| 4 | Nếu kênh này ra video đều đặn, bạn có theo dõi không? (có / không / tùy giọng) | A14, KPI-3 |
+| 5 | Giọng thật của người làm nghề sẽ khiến bạn tin hơn không? (hơn / như nhau / kém hơn) | R-23 |
+| 6 | Một câu: điều làm bạn khó chịu nhất khi nghe | — |
+
+Mức kinh nghiệm (dưới 2 năm / 2–5 / trên 5) hỏi như một ô chọn, không hỏi nơi làm việc.
+
+## 4. Đọc kết quả (ngưỡng đề xuất, owner duyệt trước khi nghe)
+| Kết quả | Kết luận đề xuất |
+| :--- | :--- |
+| Trung vị câu 1–3 đều từ 4 trở lên (e.g.) và đa số "có/tùy giọng" ở câu 4 | Giữ giọng AI; A14 giữ nguyên Open tới khi có KPI-3 thật |
+| Câu 2 thấp nhưng câu 1 cao | Sửa cách đọc thuật ngữ (phiên âm, đổi voice), nghe lại |
+| Câu 1–3 thấp, hoặc đa số chọn "hơn" ở câu 5 | Đổi giọng; nếu vẫn thấp, owner cân nhắc giọng thật (cần owner quyết, C7 và Q-009) |
+
+Giới hạn: mẫu 5–10 người owner mời là mẫu thuận tiện (thiên lệch chọn mẫu, có thể quen owner nên chấm nhẹ tay); không thay KPI-3 đo trên người xem thật. Chỉ dùng để loại giọng rõ ràng tệ, không để khẳng định giọng tốt.
+
+## 5. Bước tiếp
+Owner tạo giọng và mời người nghe → trợ lý gộp phiếu, ghi §6, cập nhật A14 và R-23, viết D nếu đổi giọng. Duyệt: owner.
+
+## 6. Kết quả
+Chưa có.

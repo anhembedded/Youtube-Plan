@@ -1,0 +1,5 @@
+Source: npm registry (https://registry.npmjs.org/@motion-canvas/core) and PyPI (https://pypi.org/pypi/manim/json): release dates and licences
+Checked: 2026-11-10 (npm view, curl, TLS on)
+
+npm registry, @motion-canvas/core: latest 3.17.2 published 2024-12-14T20:26:50.907Z; registry 'modified' 2025-02-16T09:12:43.284Z; licence MIT (npm view).
+PyPI, manim: latest 0.22.1 uploaded 2026-10-27T20:47:25; licence MIT.

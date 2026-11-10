@@ -33,6 +33,7 @@
 | Technical debt | Có một hàm chung tính "lãi" cho mọi codebase |
 | Bottleneck | Chỗ nhiều việc nhất là nút thắt; phải xác định ràng buộc của hệ thống |
 | Conway's Law | Quy luật định mệnh; đây là quan sát về quan hệ cấu trúc giao tiếp và cấu trúc hệ thống |
+| Deep copy, shallow copy | "Deep copy chép luôn bộ nhớ, chép luôn WebSocket": deep copy chép đồ thị đối tượng trong chương trình; tài nguyên bên ngoài (socket, file, kết nối) không chép được theo cách đó, mỗi ngôn ngữ xử lý khác nhau (báo lỗi, chép handle, cấm sao chép) (D-042) |
 
 ## 2. Nguyên tắc trải nghiệm người xem (AX-1 đến AX-9)
 Bản đầy đủ có bằng chứng và cách đo: [Research/Discover §4.2a](../Research/Discover.md). AX-1 lý do dừng trong 2 giây; AX-2 nhận ra tình huống của mình; AX-3 thấy cơ chế chạy (đo giữ người xem, hiểu, chuyển giao); AX-4 thấy cái giá của lựa chọn; AX-5 mang về một câu kiểm tra; AX-6 tin người nói; AX-7 hiểu từng câu với thuật ngữ tiếng Anh giữ nguyên; AX-8 một câu hỏi để bình luận; AX-9 bối cảnh trước lời khuyên.

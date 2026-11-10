@@ -7,7 +7,7 @@ Nguồn: [Docs/README.md §1a](README.md#1a-waiting-for-the-owner).
 
 | Việc | Phương án | Khuyến nghị | Hỏi ngày |
 | :--- | :--- | :--- | :--- |
-| AMN-11 De-risk bước 1 ([EPIC-008A](../Tasks/epics/EPIC-008_derisk-software-engineering-thinking/incomplete/EPIC-008A_editorial-validation-kpi.md)): duyệt ngưỡng KPI và tiêu chí dừng; khi nào tạo kênh; tìm 5–10 người làm kỹ thuật nghe thử giọng (bước 3) | Theo đề xuất ở EPIC-008A; hoặc owner đặt ngưỡng | Duyệt ngưỡng đề xuất; tạo kênh trước video thử đầu | 2026-11-10 |
+| AMN-11: tạo giọng cho đoạn thử ([S-2](Niches/AMN-11_Software-Engineering-Thinking/Research/S2_voice-test.md) §2) và mời 5–10 người làm kỹ thuật nghe, gửi phiếu §3 (EPIC-008C); owner tạo kênh YouTube riêng trước video thử đầu (D-043) | Tạo kênh ngay; hoặc chờ sau thử giọng | Tạo kênh trước khi đăng video 1; mời người nghe khi có mẫu giọng | 2026-11-10 |
 | Ảnh chụp thông số kênh YouTube, để kiểm theo [Discover thông số](Niches/AMN-8_Museum-Object-Stories/Research/YouTube-Channel-Settings.md) (EPIC-006C tiêu chí 4) | Gửi ảnh chụp; hoặc bỏ qua bước kiểm | Gửi ảnh chụp: thiết lập sai (ví dụ "made for kids") khó sửa sau khi đăng | 2026-11-05 |
 
 ## 2. Khoảng cách tới video thử đầu tiên
