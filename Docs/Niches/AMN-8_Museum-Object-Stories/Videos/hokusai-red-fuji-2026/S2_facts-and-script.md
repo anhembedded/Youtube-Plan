@@ -2,8 +2,8 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.2 (2026-11-10): sau vòng tự kiểm 1 (cắt cảnh nổi tiếng của Phú Sĩ, tách ý vân gỗ khỏi số khuôn, mở đầu từ toàn tờ, đổi tiêu đề trung tính, đổi "gọi là Red Fuji vì" thành lời của Cleveland) · 0.1 (2026-11-10) |
-| Status | Đã tự kiểm hai lăng kính; chờ owner duyệt kịch bản |
+| Version | 0.3 (2026-11-10): sau vòng 3 owner yêu cầu (làm tròn cỡ đúng, "wood grain", câu của Library of Congress không chỉ bản này, IPA không kèm 's, mở cảnh 1 ở khung trung, tiêu đề nói "this print", thêm VA-07 chờ tìm) · 0.2 (2026-11-10): sau vòng tự kiểm 1 (cắt cảnh nổi tiếng của Phú Sĩ, tách ý vân gỗ khỏi số khuôn, mở đầu từ toàn tờ, đổi tiêu đề trung tính, đổi "gọi là Red Fuji vì" thành lời của Cleveland) · 0.1 (2026-11-10) |
+| Status | Đã tự kiểm hai lăng kính ba vòng (không có người kiểm độc lập); chờ owner duyệt kịch bản |
 | Tests | R-14, R-16, R-17, A10, A21 |
 | Brief | [Pilot-Brief.md](Pilot-Brief.md) |
 | Next step | Owner duyệt kịch bản (và đổi hiện vật nếu muốn); rồi dựng mẫu, giọng, bản cuối |
@@ -38,11 +38,11 @@
 ## 2. Script (audio and video)
 | ID | Seconds | Voice-over | Picture and on-screen text | F |
 | :--- | :--- | :--- | :--- | :--- |
-| SC-1 (S) | 0–7 | Look at the red of this mountain. Those lines look like brushstrokes. The museum says they're wood. | `VA-01`: từ toàn tờ (nhận ra ngay Phú Sĩ), 1,5 giây đầu; rồi zoom thẳng vào sườn núi đỏ tới vân gỗ rõ, giữ trên vân từ 2,5 giây; góc trên phải 0 đến 3 giây "Real museum photograph · The Cleveland Museum of Art"; tiêu đề "LOOK AT THE RED" | F-3, F-8 |
-| SC-2 (S) | 7–18 | This is Hokusai's Red Fuji, from the early 1830s. The Cleveland Museum says the grain of a cherry-wood block was imprinted on the paper, along with the red dye. | `VA-01`: zoom ra thẳng về toàn tờ; tiêu đề "RED FUJI · HOKUSAI · EARLY 1830s"; rọi sáng sườn núi khi nói "red dye" | F-1, F-3 |
-| SC-3 (C) | 18–29 | It's a woodblock print. An artist drew the design. A carver cut it into wood. A printer inked the block and printed it onto paper. | `VA-04`: thẻ ba bước vẽ, khắc, in (hình dẹt do kênh làm, mũi tên vẽ bằng hình); chữ "ARTIST", "CARVER", "PRINTER", ghi nguồn "Library of Congress" nhỏ | F-6 |
-| SC-4 (C) | 29–43 | Cherry was the wood of choice, says the Victoria and Albert Museum, for its fine, even grain. And the Library of Congress says that in these prints, the grain is often part of the design. | `VA-01`: cận chậm vào vân trên sườn núi (khác vị trí SC-1); tiêu đề "CHERRY WOOD"; hai dòng ghi nguồn nhỏ "V&A", "Library of Congress" | F-4, F-5 |
-| SC-5 (C) | 43–54 | Step back. The whole print is about twenty-five by thirty-seven centimetres. You could hold it in two hands. | `VA-05`: bản in vẽ đúng tỷ lệ 25,6 × 37,5 cm, ghi cả rộng và cao ("37.5 CM" ngang, "25.6 CM" dọc), hình hai bàn tay vẽ đúng cỡ nếu có nguồn cỡ tay; nếu không thì thước đo thôi | F-2 |
+| SC-1 (S) | 0–7 | Look at the red of this mountain. Those lines look like brushstrokes. The museum says they're wood grain. | `VA-01`: mở ở khung trung quanh thân núi đỏ (khoảng nửa bề rộng tờ, thấy đỉnh có tuyết và vệt vân mờ), zoom chậm thẳng tới vân rõ trong khoảng 2,5 giây đầu, giữ trên vân từ 2,5 giây (không phóng nhanh từ toàn tờ: dễ chóng mặt); đối chiếu bản dựng mẫu trên điện thoại; góc trên phải 0 đến 3 giây "Real museum photograph · The Cleveland Museum of Art"; tiêu đề "LOOK AT THE RED" | F-3, F-8 |
+| SC-2 (S) | 7–18 | This is Red Fuji, by Hokusai, from the early 1830s. The Cleveland Museum says the grain of a cherry-wood block was imprinted on the paper, along with the red dye. | `VA-01`: zoom ra thẳng về toàn tờ; tiêu đề "RED FUJI · HOKUSAI · EARLY 1830s"; rọi sáng sườn núi khi nói "red dye" | F-1, F-3 |
+| SC-3 (C) | 18–29 | It's a woodblock print. An artist drew the design. A carver cut it into wood. A printer inked the block and printed it onto paper. | `VA-04`: thẻ ba bước vẽ, khắc, in (hình dẹt do kênh làm, mũi tên vẽ bằng hình); nếu tìm được `VA-07` thì dùng ảnh khuôn thật làm nền của bước "khắc"; chữ "ARTIST", "CARVER", "PRINTER", ghi nguồn "Library of Congress" nhỏ | F-6 |
+| SC-4 (C) | 29–43 | Cherry was the wood of choice, says the Victoria and Albert Museum, for its fine, even grain. And the Library of Congress says that in this kind of Japanese print, the grain is often part of the design. | `VA-01`: cận chậm vào vân trên sườn núi (khác vị trí SC-1); nếu tìm được ảnh thật của một khuôn in gỗ (`VA-07`, ảnh bổ sung CC0 hoặc miền công cộng, D-047) thì hòa hình sang đó giữa cảnh; tiêu đề "CHERRY WOOD"; hai dòng ghi nguồn nhỏ "V&A", "Library of Congress" | F-4, F-5 |
+| SC-5 (C) | 43–54 | Step back. The whole print is about twenty-six by thirty-eight centimetres. You could hold it in two hands. | `VA-05`: bản in vẽ đúng tỷ lệ 25,6 × 37,5 cm (lời nói làm tròn 26 × 38), ghi cả rộng và cao ("37.5 CM" ngang, "25.6 CM" dọc), hình hai bàn tay vẽ đúng cỡ nếu có nguồn cỡ tay; nếu không thì thước đo thôi | F-2 |
 | SC-6 (S) | 54–65 | It's nicknamed Red Fuji. Cleveland says the scene is set between late summer and early autumn, when the mountain takes on a reddish hue. | `VA-01`: lia thẳng từ vệt tuyết xuống sườn đỏ; rọi sáng vùng đỏ; tiêu đề "WHY 'RED'?" | F-1, F-7 |
 | SC-7 (I) | 65–80 | So the red you're looking at is two things at once. A real mountain's colour, and a real tree's grain. [short pause] A woodblock print can carry the fingerprint of the wood it was cut from. | `VA-01`: trở lại cận vân gỗ (hình đôi với SC-1) rồi zoom ra thẳng về toàn tờ khi câu cuối bắt đầu; tiêu đề "THE WOOD LEFT ITS MARK" | F-3, F-5, F-8 |
 | SC-8 (A) | 80–90 | Next time you see a woodblock print, look past the picture for the wood. Spot some grain? Tell me in the comments. More objects soon. | `VA-01`: toàn tờ giữ yên; sau câu cuối là thẻ hiện vật `VA-06` (4 giây): "South Wind, Clear Sky (Red Fuji)", "Hokusai, Japan, early 1830s · colour woodblock · 25.6 × 37.5 cm", "The Cleveland Museum of Art, 1930.189", "Narration: AI voice (from human-researched script)" | F-1, F-2 |
@@ -64,15 +64,15 @@ Dòng mời của nhóm có lời mời (D-049) là hai câu cuối của SC-8 (
 - Khoảng 210 từ, 1.164 ký tự.
 
 ```text
-Look at the red of this mountain. Those lines look like brushstrokes. [short pause] The museum says they're wood.
+Look at the red of this mountain. Those lines look like brushstrokes. [short pause] The museum says they're wood grain.
 
-This is /ˈhoʊkuːsaɪ/'s Red /ˈfuːdʒiː/, from the early 1830s. The Cleveland Museum says the grain of a cherry-wood block was imprinted on the paper, along with the red dye.
+This is Red /ˈfuːdʒiː/, by /ˈhoʊkuːsaɪ/, from the early 1830s. The Cleveland Museum says the grain of a cherry-wood block was imprinted on the paper, along with the red dye.
 
 It's a woodblock print. An artist drew the design. A carver cut it into wood. A printer inked the block and printed it onto paper.
 
-Cherry was the wood of choice, says the Victoria and Albert Museum, for its fine, even grain. And the Library of Congress says that in these prints, the grain is often part of the design.
+Cherry was the wood of choice, says the Victoria and Albert Museum, for its fine, even grain. And the Library of Congress says that in this kind of Japanese print, the grain is often part of the design.
 
-Step back. The whole print is about twenty-five by thirty-seven centimetres. [short pause] You could hold it in two hands.
+Step back. The whole print is about twenty-six by thirty-eight centimetres. [short pause] You could hold it in two hands.
 
 It's nicknamed Red /ˈfuːdʒiː/. Cleveland says the scene is set between late summer and early autumn, when the mountain takes on a reddish hue.
 
@@ -96,11 +96,12 @@ Chỉ giọng đọc và bộ tiếng động chung của kênh (`CH-11`, D-039)
 | VA-04 | Thẻ ba bước vẽ, khắc, in (hình dẹt) | do kênh làm | của kênh | dựng lúc làm mẫu |
 | VA-05 | Hình bản in vẽ đúng tỷ lệ 25,6 × 37,5 cm với rộng và cao | do kênh làm, cỡ theo `SRC-291` và `SRC-296` | của kênh | dựng lúc làm mẫu |
 | VA-06 | Thẻ hiện vật cuối 4 giây | do kênh làm, dữ liệu theo `SRC-291` | của kênh | dựng lúc làm mẫu |
+| VA-07 | Ảnh thật một khuôn in gỗ hoặc dụng cụ in (chờ tìm sau khi owner duyệt, D-047); nếu không tìm được ảnh CC0 hoặc miền công cộng thì bỏ | chờ tìm (Cleveland, Met, Smithsonian, Wikimedia Commons đúng CC0 hoặc miền công cộng) | chờ kiểm | chưa làm |
 
-Bước tìm ảnh bổ sung sau khi owner duyệt (D-047): kịch bản này không cần ảnh ngoài ngoài ba ảnh của Cleveland; nếu owner muốn thêm một hình công đoạn thật (khuôn gỗ hay thợ in), tìm ảnh CC0 hoặc miền công cộng và báo owner.
+Bước tìm ảnh bổ sung sau khi owner duyệt (D-047): kịch bản chạy được chỉ với ba ảnh của Cleveland và đồ họa dẹt; vòng 3 thấy năm trên tám cảnh dùng cùng một ảnh, nên sẽ tìm `VA-07` (ảnh khuôn gỗ hoặc dụng cụ in thật) sau khi owner duyệt, và báo owner trước khi dùng nếu nguồn không phải CC0 hoặc miền công cộng.
 
 ## 8. Export and publishing
-Một file dọc 1080×1920 cho YouTube Shorts và Reels (D-046); khai báo giọng AI ở mô tả theo D-018; nhãn Facebook theo D-031; bộ chữ đăng ở `Publish-Pack.md` khi có bản dựng. Tiêu đề đề xuất (≤ 70 ký tự): *"The Lines in Hokusai's Red Fuji Are Wood"* (đếm 39) và *"Is That Brushwork? Hokusai's Red Fuji"* (đếm 38); câu hỏi cho bình luận ghim: *"Have you spotted wood grain in a print or painting?"*
+Một file dọc 1080×1920 cho YouTube Shorts và Reels (D-046); khai báo giọng AI ở mô tả theo D-018; nhãn Facebook theo D-031; bộ chữ đăng ở `Publish-Pack.md` khi có bản dựng. Tiêu đề đề xuất (≤ 70 ký tự): *"Wood Grain in This Hokusai Print: Look Closer"* (45 ký tự) và *"Is That Brushwork? A Hokusai Print Up Close"* (43) (nói "this print": vân gỗ là lời về bản in của Cleveland, không về mọi bản in); câu hỏi cho bình luận ghim: *"Have you spotted wood grain in a print or painting?"*
 
 ## 9. Self-check against the brief and the platform rules
 - **PB-1:** hai nguồn ngoài bản ghi Cleveland: V&A (`SRC-292`) và Library of Congress (`SRC-293`, `SRC-294`), cộng Met (`SRC-296`) cho cỡ; góc riêng là lộ công đoạn làm ra.
@@ -119,3 +120,6 @@ Một file dọc 1080×1920 cho YouTube Shorts và Reels (D-046); khai báo gi�
 | 1a (bản 0.1, 2026-11-10) | Tự kiểm lăng kính dữ kiện và chính sách | 3 điểm: SC-1 khẳng định "vân gỗ" khi chưa dẫn nguồn; "gọi là Red Fuji vì" là suy ra của trợ lý; tiêu đề SC-1 khẳng định thẳng | đổi SC-1 thành "The museum says they're wood"; SC-6 dùng lời của Cleveland; tiêu đề "LOOK AT THE RED" (bản 0.2) |
 | 1b (bản 0.1, 2026-11-10) | Tự kiểm lăng kính người xem và biên tập | 4 điểm: SC-1 bắt đầu bằng cận mà lời nói "this mountain" (không thấy núi); SC-4 gồm hai ý (gỗ anh đào và số khuôn); cảnh nổi tiếng của Phú Sĩ (sách du ký, bản đồ) làm chậm và không phục vụ Insight; "Edo period" khó với người chưa biết | SC-1 mở từ toàn tờ rồi zoom vào; bỏ số khuôn; bỏ cả cảnh Phú Sĩ trong du ký và bản đồ (bỏ luôn việc cần ảnh bổ sung); bỏ "Edo period" (bản 0.2) |
 | 2 (bản 0.2, 2026-11-10) | Tự kiểm lại các câu đã đổi | Mọi câu đổi truy về F-n: SC-1 (F-3, F-8), SC-4 (F-4, F-5), SC-6 (F-1, F-7); không còn lỗi chặn | không |
+| 3a (bản 0.2, 2026-11-10, owner yêu cầu rà lại) | Tự kiểm lăng kính dữ kiện và chính sách, đọc lại từng câu với bản lưu | 1 lỗi bằng chứng: file `SRC-292` lưu thiếu đoạn gỗ anh đào dù được trích (đã lưu lại đủ, kiểm đoạn có trong file); "twenty-five by thirty-seven" làm tròn xuống so với 25,6 × 37,5 cm; SC-1 "they're wood" bỏ chữ grain; "in these prints" của SC-4 có thể bị hiểu là bản này; tiêu đề nói về mọi bản in thay vì bản này | `SRC-292` lưu lại; "twenty-six by thirty-eight"; "wood grain"; "in this kind of Japanese print"; tiêu đề "this Hokusai print" (bản 0.3) |
+| 3b (bản 0.2, 2026-11-10, owner yêu cầu rà lại) | Tự kiểm lăng kính người xem và biên tập | 4 điểm: lời "those lines" vang lên khi hình chưa kịp thấy vân, và zoom từ toàn tờ phải rất nhanh; năm trên tám cảnh dùng cùng một ảnh; SC-3 là thẻ chữ, chưa có hình thật của việc khắc gỗ; IPA kèm 's có thể bị đọc sai | SC-1 mở ở khung trung rồi zoom chậm; thêm `VA-07` chờ tìm ảnh khuôn gỗ thật; viết lại "Red /ˈfuːdʒiː/, by /ˈhoʊkuːsaɪ/" (bản 0.3) |
+| 4 (bản 0.3, 2026-11-10) | Tự kiểm lại các câu đã đổi | SC-1 (F-3), SC-2 (F-1, F-3), SC-4 (F-4, F-5), SC-5 (F-2: 25,6 làm tròn 26, 37,5 làm tròn 38), tiêu đề (F-3, PB-8) đều truy về F-n; không còn lỗi chặn; điểm mở: SC-1 cần xem thử trên bản dựng mẫu, `VA-07` có thể không tìm được | không |

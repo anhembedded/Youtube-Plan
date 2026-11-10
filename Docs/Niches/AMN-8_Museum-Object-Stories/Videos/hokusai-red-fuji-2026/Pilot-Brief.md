@@ -2,8 +2,8 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.2 (2026-11-10): thêm kịch bản S-2 bản 0.2 và trạng thái các PB · 0.1 (2026-11-10) |
-| Status | **Có kịch bản bản 0.2, đã tự kiểm**; chờ owner duyệt |
+| Version | 0.3 (2026-11-10): kịch bản S-2 bản 0.3 sau vòng rà lại · 0.2 (2026-11-10): thêm kịch bản S-2 bản 0.2 và trạng thái các PB · 0.1 (2026-11-10) |
+| Status | **Có kịch bản bản 0.3, đã tự kiểm ba vòng (không có người kiểm độc lập)**; chờ owner duyệt |
 | Task | Video 04 của [AMN-8](../../Niche.md), nhịp D-038; thuộc nhóm có lời mời tương tác ([D-049](../../../../Decisions/D-049_amn8-cta-ab-test.md)) |
 | Subject | Hiện vật số 13 của [S-1](../../Research/S1_object-shortlist.md): *South Wind, Clear Sky (Red Fuji)*, Cleveland `1930.189`, Hokusai, đầu thập niên 1830, tranh khắc gỗ, 25,6 × 37,5 cm, CC0 |
 | Next step | Owner duyệt [S2_facts-and-script.md](S2_facts-and-script.md); rồi dựng mẫu, giọng, bản cuối ([Video-Workflow](../../Workflow/Video-Workflow.md) bước 4 đến 9) |
