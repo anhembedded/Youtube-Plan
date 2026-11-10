@@ -2,7 +2,7 @@
 
 **Scope:** AMN-11, lời đọc của mọi video và bài thử giọng (EPIC-008C)
 **Date:** 2026-11-10
-**Status:** Accepted
+**Status:** Superseded by [D-045](D-045_amn11-owner-records-own-voice.md) (còn đúng nếu dùng giọng AI)
 **Decided by:** The owner: *"tiếng anh phải dùng phiên âm thui ní"* (chat, 2026-11-10, SRC-269)
 
 | Label | Meaning |

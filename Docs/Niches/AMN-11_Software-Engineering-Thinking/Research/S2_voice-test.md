@@ -68,4 +68,5 @@ Owner tạo giọng và mời người nghe → trợ lý gộp phiếu, ghi §6
 
 ## 6. Kết quả
 - **Phản ứng đầu của owner (2026-11-10, SRC-270):** nghe bản giọng AI đọc phiên âm, owner thấy rất tệ và nghĩ tới việc tự thu âm. Đây là một người nghe (chính owner, đã biết kịch bản), chưa phải phiếu 5–10 người; chưa có tệp trong repo nên chưa biết lỗi nằm ở phiên âm, ở giọng hay ở nhịp. Chưa kết luận, nhưng R-23 đang có tín hiệu thật.
-- **So sánh đề xuất:** ba bản cùng đoạn: (1) giọng AI đọc phiên âm; (2) giọng AI đọc để nguyên chữ Anh; (3) owner tự đọc, nói thuật ngữ như vẫn nói với đồng nghiệp. Người nghe không biết bản nào là bản nào.
+- **Kết luận (D-045, SRC-271):** owner tự thu âm; không cần nghe thử 5–10 người để chọn giọng. §3 và §4 giữ lại làm tham khảo nếu sau này đổi sang giọng AI. Bước kế: mẫu thu của owner, đo âm lượng và độ ồn.
+- **So sánh đề xuất (không còn dùng):** ba bản cùng đoạn: (1) giọng AI đọc phiên âm; (2) giọng AI đọc để nguyên chữ Anh; (3) owner tự đọc, nói thuật ngữ như vẫn nói với đồng nghiệp. Người nghe không biết bản nào là bản nào.

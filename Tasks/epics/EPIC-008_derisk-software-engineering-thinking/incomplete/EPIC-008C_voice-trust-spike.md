@@ -18,9 +18,9 @@ Eleven v4 có tiếng Việt (SRC-254) nhưng chưa nghe cách đọc thuật ng
 
 ## 3. Acceptance criteria
 - [x] 1. Kiểm gói ElevenLabs đã mua có Eleven v4 (D-006): owner đã dùng Eleven v4 trên tài khoản này (D-025); v4 có tiếng Việt (SRC-254).
-- [ ] 2. (kịch bản viết xong, [S-2](../../../../Docs/Niches/AMN-11_Software-Engineering-Thinking/Research/S2_voice-test.md) §2; owner tạo giọng) Một đoạn 30–45 giây tiếng Việt chứa dependency injection, race condition, unit testing, system architecture, RTOS.
-- [ ] 3. 5–10 người làm kỹ thuật (owner mời) nghe, chấm độ tự nhiên, phát âm thuật ngữ, mức tin (A14, AX-6, AX-7); không ghi tên hay dữ liệu cá nhân của người nghe.
-- [ ] 4. Kết luận: giữ giọng AI, đổi giọng, hay owner cân nhắc giọng thật (R-23).
+- [ ] 2. Owner thu một mẫu 30–45 giây đọc đoạn thử ([S-2](../../../../Docs/Niches/AMN-11_Software-Engineering-Thinking/Research/S2_voice-test.md) §2, thuật ngữ nói tự nhiên): trợ lý đo âm lượng và độ ồn nền; đạt khi nghe rõ trên điện thoại và không cần thu lại vì ồn (ngưỡng e.g., owner chỉnh).
+- [x] 3. ~~5–10 người nghe~~ không còn cần để chọn giọng: owner tự thu âm ([D-045](../../../../Docs/Decisions/D-045_amn11-owner-records-own-voice.md), SRC-271); niềm tin đo bằng KPI-3 trên người xem thật (A14).
+- [x] 4. Kết luận: giữ giọng AI, đổi giọng, hay giọng thật (R-23): giọng thật của owner (D-045).
 
 ## 4. Approach
 Kiểm giả định trước, sản xuất sau (D-041). Ước tính ghi rõ là ước tính; số đo ghi nguồn.
@@ -34,8 +34,7 @@ Kiểm giả định trước, sản xuất sau (D-041). Ước tính ghi rõ l�
 `python3 .github/scripts/check_docs.py`; đọc đối chiếu với tiêu chí ở §3.
 
 ## Resume
-- **Last verified (2026-11-10):** kịch bản thử và phiếu nghe viết xong ([S-2](../../../../Docs/Niches/AMN-11_Software-Engineering-Thinking/Research/S2_voice-test.md)); chưa có giọng, chưa có người nghe, chưa có số đo.
-- **Tín hiệu (2026-11-10, SRC-270):** owner nghe bản giọng AI phiên âm, thấy tệ, nghĩ tới tự thu âm; chưa có tệp trong repo; chưa phải số đo.
-- **Unchecked:** tiêu chí 2 (tệp giọng của owner), 3 (5–10 người nghe), 4 (kết luận).
-- **Blocker:** owner tạo giọng trên ElevenLabs và mời người nghe (Q-016).
-- **Next action:** owner gửi tệp giọng hoặc báo độ dài thật và cách đọc từng thuật ngữ; trợ lý gộp phiếu, cập nhật A14, R-23.
+- **Last verified (2026-11-10):** owner nghe giọng AI phiên âm, thấy tệ (SRC-270) và quyết tự thu âm (D-045, SRC-271). Tiêu chí 3 và 4 đóng.
+- **Unchecked:** tiêu chí 2 (mẫu thu của owner để đo âm lượng, độ ồn).
+- **Blocker:** chờ owner thu mẫu.
+- **Next action:** nhận mẫu, đo bằng ffmpeg (LUFS, độ ồn nền), ghi vào S-2 §6, cập nhật A14 và R-23; chuyển EPIC-008C sang `completed/`; rồi EPIC-008D video 1.
