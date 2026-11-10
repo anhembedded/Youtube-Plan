@@ -146,3 +146,5 @@ Quan sát khi lưu: tiêu đề hiện tại của SRC-6 là "Disclosing use of 
 | SRC-293 | https://www.loc.gov/loc/lcib/0109/ukiyoe.html | 200 | .txt (trích đoạn dùng) | ccddfcdfb9bce54f |
 | SRC-294 | https://www.loc.gov/exhibits/ukiyo-e/intro.html | 200 | .txt (trích đoạn dùng) | 092b87cfdff5b114 |
 | SRC-295 | https://projects.mcah.columbia.edu/jaanus/node/3720 | 200 | .txt (trích đoạn dùng) | 67951eaf6a26c2a4 |
+| SRC-298 | https://backlothelp.netflix.com/hc/en-us/articles/220447048-Vietnamese-Timed-Text-Style-Guide | 200 | .txt (trích đoạn dùng) | 1ef7a556dcccea1d |
+| SRC-299 | https://hvdic.thivien.net/whv/%E5%8C%97 | 200 | .txt (trích đoạn dùng) | eb7d005fa5f60eb1 |
