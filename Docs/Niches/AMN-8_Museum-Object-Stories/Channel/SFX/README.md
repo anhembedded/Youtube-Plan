@@ -12,18 +12,19 @@
 | | |
 | :--- | :--- |
 | Mục đích | Thay thế tiếng động tổng hợp bằng toán học (`numpy`) bằng một bộ file tiếng động thật, ấm, chuẩn phim tài liệu bảo tàng, tạo sẵn từ ElevenLabs Sound Effects và dùng chung xuyên suốt các video để tiết kiệm credit và thời gian của owner |
-| Quy tắc âm lượng | Mọi tiếng động được chuẩn hóa theo độ lớn thực tế (RMS) của giọng đọc trong từng video để không bao giờ lấn át lời kể: `whoosh` (`-17 dB`), `chime` (`-15 dB`), `sea` (`-27 dB`), `paper` (`-18 dB`), `card` (`-16 dB`) |
+| Quy tắc âm lượng | Mọi tiếng động được chuẩn hóa theo độ lớn thực tế (RMS) của giọng đọc trong từng video để không bao giờ lấn át lời kể: `whoosh` (`-19 dB`), `chime` (`-20 dB`), `sea` (`-27 dB`), `tick` (`-22 dB`), `card` (`-16 dB`), `ceramic` (`-18 dB`), `linger` (`-16 dB`) |
+| Quy tắc kết video (owner, 2026-11-11) | Cuối mọi video `AMN-8` dùng chung **`SFX-07` (`'linger'`)** — âm mong lung, hồi tưởng, tiếc nuối quá khứ và dang dở, trải vào đoạn thẻ kết 4 giây cuối |
 | Quy tắc C2PA (`CH-9`) | File tải từ ElevenLabs có thể mang siêu dữ liệu C2PA; khi ghép qua `render_lib.py` (`ffmpeg` sang `.wav` PCM rồi nén AAC vào `.mp4`), toàn bộ siêu dữ liệu C2PA bị loại bỏ tự động (`grep -c -a c2pa` trên bản `.mp4` cuối = `0`) |
 
 ---
 
-## 1. Danh mục Chỉ mục Tiếng động của Kênh (`SFX-01` đến `SFX-06`)
+## 1. Danh mục Chỉ mục Tiếng động của Kênh (`SFX-01` đến `SFX-07`)
 
 > **Hướng dẫn cho Owner khi tạo trên web ElevenLabs (`Sound Effects`):**
 > 1. Mở **ElevenLabs** $\rightarrow$ mục **Sound Effects**.
 > 2. Copy nguyên văn câu **Prompt tiếng Anh** ở bảng mục 2 bên dưới, chọn **Duration** tương ứng và tải file `.mp3` về.
-> 3. Đặt tên file đúng cột **Tên file trong `Channel/SFX/`** (ví dụ `SFX-06_ceramic-resonance.mp3`) và bỏ vào `Docs/Resources/Audio/SFX/` (và `Docs/Niches/AMN-8_Museum-Object-Stories/Channel/SFX/` nếu giữ bản sao theo kênh).
-> 4. `SFX-01`..`SFX-05` đã có file sẵn; **`SFX-06`** là hiệu ứng chạm gốm sành dùng chung từ Video 03+ trở đi.
+> 3. Đặt tên file đúng cột **Tên file** (ví dụ `SFX-07_wistful-linger.mp3`) và bỏ vào `Docs/Resources/Audio/SFX/` (và `Docs/Niches/AMN-8_Museum-Object-Stories/Channel/SFX/` nếu giữ bản sao theo kênh).
+> 4. `SFX-01`..`SFX-06` đã có file sẵn; **`SFX-07`** là hiệu ứng kết mong lung / hồi tưởng / dang dở dùng chung ở cuối mọi video `AMN-8`.
 
 | Mã ID | Khóa gọi trong code (`kind`) | Tên file trong `Channel/SFX/` | Mức âm chuẩn (so với giọng) | Trạng thái & Nơi dùng |
 | :--- | :--- | :--- | :--- | :--- |
@@ -33,6 +34,7 @@
 | **`SFX-04`** | `'tick'` | `SFX-04_tick-card.mp3` | **`-22 dB`** | **Đã có:** Tiếng chuyển thẻ chữ / đổi bố cục / chấm bản đồ nhẹ |
 | **`SFX-05`** | `'card'` | `SFX-05_card-close.mp3` | **`-16 dB`** | **Đã có:** Âm trầm ấm khép lại video khi hiện thẻ thông tin hiện vật cuối video (`CH-9`) |
 | **`SFX-06`** | `'ceramic'` | `SFX-06_ceramic-resonance.mp3` | **`-18 dB`** | **Đã có (`Docs/Resources/Audio/SFX/`):** Tiếng gõ tay thật khẽ, ấm lên gốm sành men khi soi cổ/chân đế hoặc chuyển sang hiện vật gốm đối chứng |
+| **`SFX-07`** | `'linger'` | `SFX-07_wistful-linger.mp3` | **`-16 dB`** | **Tiêu chí chung mới (chờ owner tạo file):** Âm thanh kết video mong lung, hồi tưởng, tiếc nuối quá khứ và dang dở, trải ở 4 giây cuối cùng thẻ hiện vật |
 
 ---
 
@@ -46,6 +48,7 @@
 | **`SFX-04`** | **0.5 giây** *(hoặc ngắn nhất)* | `Single subtle soft wooden page tap or quiet museum display card click, warm tactile UI transition sound, very short and clean, no metallic snap` | Chọn bản chỉ có 1 tiếng chạm gỗ/giấy cực ngắn và ấm khi đổi thẻ chữ trên màn hình |
 | **`SFX-05`** | **3.0 giây** | `Soft, deep, warm resonant low piano felt chord or subtle cello harmonic swell for a calm documentary ending card, gentle fade out` | Chọn bản âm trầm ấm để đặt ở giây bắt đầu thẻ hiện vật cuối video |
 | **`SFX-06`** | **1.2 giây** | `Single gentle knuckle tap on a glazed antique stoneware ceramic jar in a quiet museum room, warm muted hollow porcelain resonance with natural soft decay, subtle tactile acoustic sound, no sharp metallic clink or echo` | Chọn bản chỉ có **1 tiếng gõ tay thật khẽ, trầm ấm** lên thân gốm (nghe có độ ấm đặc trưng của gốm sành, không kêu leng keng chói như thủy tinh) |
+| **`SFX-07`** | **4.0 giây** | `Wistful, bittersweet unresolved felt piano note and faint distant bowed cello harmonic, melancholic nostalgic museum atmosphere, gentle lingering reverb trailing off into silence as if a memory remains unfinished, subtle acoustic texture, no full resolution or melody` | Chọn bản nghe **mong lung, trầm ấm, mang cảm giác hồi tưởng/tiếc nuối quá khứ và ngân treo lơ lửng, dang dở** (tránh hợp âm kết tròn hay nhạc giai điệu) |
 
 ---
 
