@@ -21,7 +21,7 @@
 | **AS-13** | [Nữ nhạc công đàn hạc (`1931.450`)](https://clevelandart.org/art/1931.450) | Trung Quốc, Đường, giữa TK 8 | Tượng gốm | Rousset bán cho bảo tàng 1931 | Đàn hạc góc du nhập từ Tây Á trong dàn nhạc Đường | Chưa dùng |
 | **AS-14** | [Ngựa tam thái (`1955.295`)](https://clevelandart.org/art/1955.295) | Trung Quốc, Đường | Tượng gốm | M. Hosokawa (Tokyo) → Hollis; tặng 1955 | Ba màu men nói lên địa vị của chủ mộ | Chưa dùng |
 | **AS-15** | [Bùa ngọc người ngồi đầu bò (`1953.628`)](https://clevelandart.org/art/1953.628) | Trung Quốc, Hồng Sơn, 4700–2920 TCN | Ngọc | John Severance → Severance Millikin; tặng 1953 | Bảo tàng mua cổ vật mà không chắc mục đích dùng | Chưa dùng |
-| **AS-16** | [Giá đỡ nỏ khảm bạc (`1947.3`)](https://clevelandart.org/art/1947.3) | Trung Quốc, Chiến Quốc | Đồng khảm bạc | Heeramaneck Galleries bán cho bảo tàng 1947 | Bộ phận vũ khí thu nhỏ nhưng chạm khảm tinh xảo | Chưa dùng |
+| **AS-16** | [Giá đỡ nỏ khảm bạc (`1947.3`)](https://clevelandart.org/art/1947.3) | Trung Quốc, Chiến Quốc | Đồng khảm bạc | Heeramaneck Galleries bán cho bảo tàng 1947 | Bộ phận vũ khí thu nhỏ nhưng chạm khảm tinh xảo | **Đã dùng — Video 07** ([Brief](../../Videos/crossbow-support-2026/Pilot-Brief.md)) |
 
 ## 2. Đã sử dụng
 | Hiện vật | Bảo tàng & Mã | Video | Ghi chú |

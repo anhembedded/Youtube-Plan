@@ -41,6 +41,7 @@
 | [EPIC-006K](incomplete/EPIC-006K_vietnamese-track-pilot.md) | Video tiếng Việt đầu tiên: bản tiếng Việt của một video, đo giờ biên, đăng TikTok ([D-048](../../../Docs/Decisions/D-048_amn8-vietnamese-track-tiktok.md)) | video nguồn | 🟡 | 🟡 In progress |
 | [EPIC-006L](incomplete/EPIC-006L_pilot-04-hokusai-red-fuji.md) | Video thử 04: Hokusai "Phú Sĩ đỏ", nhóm có lời mời tương tác ([D-050](../../../Docs/Decisions/D-050_amn8-video04-hokusai-red-fuji.md)) | EPIC-006A | 🟡 | 🟡 In progress |
 | [EPIC-006M](incomplete/EPIC-006M_pilot-05-duc-pho-tunnel.md) | Video thử 05: "Một cái hầm ở Đức Phổ", tư liệu lưu trữ, nhóm không lời mời ([D-052](../../../Docs/Decisions/D-052_amn8-video05-duc-pho-tunnel.md)) | D-051 | 🟠 | 🟡 In progress |
+| [EPIC-006O](incomplete/EPIC-006O_pilot-07-crossbow-support.md) | Video thử 07: khung nỏ khảm bạc thời Chiến Quốc ([D-058](../../../Docs/Decisions/D-058_amn8-video07-crossbow-support.md)) | D-058 | 🟡 | 🟡 In progress |
 
 ## 4. Phase exit criteria
 | Phase | Required outcome | Evidence required to close |
@@ -51,6 +52,7 @@
 Loạt thử 20 video (Implement, sau Plan); AMN-9 (D-017); chọn ngách (G1).
 
 ## Notes (newest first)
+- **2026-11-11** — Thêm EPIC-006O theo D-058 (video 07).
 - **2026-11-11** — Thêm EPIC-006M theo D-052 (video 05, hướng 3).
 - **2026-11-10** — Thêm EPIC-006L theo D-050 (video 04).
 - **2026-11-10** — Thêm EPIC-006K theo D-048 (bản tiếng Việt, TikTok).

@@ -44,6 +44,7 @@ gantt
 | [EPIC-006H](completed/EPIC-006H_channel-art-discover.md) | Hình kênh | `main` | 🟢 | ✅ Done | 2026-11-04 |
 | [EPIC-006I](completed/EPIC-006I_youtube-settings-discover.md) | Thông số YouTube | `main` | 🟡 | ✅ Done | 2026-11-04 |
 | [EPIC-006N](incomplete/EPIC-006N_pilot-06-crowned-buddha-altarpiece.md) | Video 06: Khám thờ Phật (`1942.149`) | `main` | 🟡 | 🟡 In progress | — |
+| [EPIC-006O](incomplete/EPIC-006O_pilot-07-crossbow-support.md) | Video 07: Khung nỏ (`1947.3`) | `main` | 🟡 | 🟡 In progress | — |
 
 ---
 
