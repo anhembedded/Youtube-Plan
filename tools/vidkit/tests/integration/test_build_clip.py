@@ -7,7 +7,7 @@ from PIL import Image, ImageDraw
 
 from vidkit.audio import WaveTrackWriter
 from vidkit.core import Composition
-from vidkit.media import FfmpegEncoder, FfprobeProbe, MediaError
+from vidkit.media import FallbackProbe, FfmpegEncoder, FfmpegInfoProbe, FfprobeProbe, MediaError
 from vidkit.project import main
 
 
@@ -23,7 +23,7 @@ class TestBuildClip(unittest.TestCase):
         img.save(d / "in.png")
         code = main(["build", "--image", str(d / "in.png"), "--caption", "Short sword", "--source", "The Met", "--out", str(d / "out")])
         self.assertEqual(code, 0)
-        facts = FfprobeProbe().facts(d / "out" / "skeleton.mp4")
+        facts = FallbackProbe(FfprobeProbe(), FfmpegInfoProbe()).facts(d / "out" / "skeleton.mp4")
         self.assertEqual((facts.width, facts.height, facts.video_streams, facts.audio_streams), (1080, 1920, 1, 1))
         self.assertAlmostEqual(facts.fps, 30.0, places=2)
         self.assertLessEqual(abs(facts.duration - 2.0), 1 / 30)
@@ -59,5 +59,16 @@ class TestBuildClip(unittest.TestCase):
             WaveTrackWriter().silence(d / "a.wav", 0.2)
             for name in ("garbage.mp4", "a.wav", "missing.mp4"):
                 with self.assertRaises(MediaError) as cm:
-                    FfprobeProbe().facts(d / name)
+                    FallbackProbe(FfprobeProbe(), FfmpegInfoProbe()).facts(d / name)
                 self.assertIn(name, str(cm.exception))
+
+    def test_ffmpeg_only_probe_reads_a_real_clip(self):
+        """The fallback works on a real ffmpeg output, so a machine without ffprobe still gets correct facts."""
+        with tempfile.TemporaryDirectory() as tmp:
+            d = Path(tmp)
+            WaveTrackWriter().silence(d / "a.wav", 1.0)
+            FfmpegEncoder().encode(iter([b"\x10" * (16 * 16 * 3)] * 30), Composition(16, 16, 30, 1.0), d / "a.wav", d / "o.mp4")
+            facts = FfmpegInfoProbe().facts(d / "o.mp4")
+        self.assertEqual((facts.width, facts.height, facts.video_streams, facts.audio_streams), (16, 16, 1, 1))
+        self.assertAlmostEqual(facts.fps, 30.0, places=1)
+        self.assertLessEqual(abs(facts.duration - 1.0), 0.1)

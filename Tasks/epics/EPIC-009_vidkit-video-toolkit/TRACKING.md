@@ -18,7 +18,7 @@ gantt
     section Skeleton
     EPIC-009X Thiet ke skeleton :done, x, 2026-11-11, 1d
     EPIC-009Y Dung skeleton :done, y, after x, 3d
-    EPIC-009Z Xem skeleton cung owner :z, after y, 1d
+    EPIC-009Z Xem skeleton cung owner :active, z, after y, 1d
     Owner xem skeleton :milestone, m0, after z, 0d
 
     section Thiet ke
@@ -60,7 +60,7 @@ Ngày và số ngày là ví dụ (e.g.), không phải cam kết; không có de
 | :--- | :--- | :--- | :-: | :--- | :--- |
 | [EPIC-009X](completed/EPIC-009X_skeleton-design.md) | Thiết kế walking skeleton: lát cắt mỏng nhất chạy xuyên mười mô-đun | chưa có nhánh | 🟡 | ✅ Merged | 2026-11-11 |
 | [EPIC-009Y](completed/EPIC-009Y_skeleton-build.md) | Dựng walking skeleton: lát cắt chạy được, test bốn tầng xanh | chưa có nhánh | 🟡 | ✅ Merged | 2026-11-11 |
-| [EPIC-009Z](incomplete/EPIC-009Z_skeleton-demo.md) | Xem skeleton cùng owner và quyết định đi tiếp từng mô-đun | chưa có nhánh | 🟢 | 🔵 Planned | e.g. xem Gantt |
+| [EPIC-009Z](incomplete/EPIC-009Z_skeleton-demo.md) | Xem skeleton cùng owner và quyết định đi tiếp từng mô-đun | chưa có nhánh | 🟢 | 🟡 Active | e.g. xem Gantt |
 | [EPIC-009A](incomplete/EPIC-009A_contracts.md) | Hợp đồng chung của vidkit: kiểu dùng chung, mô hình thời gian, ngữ cảnh `ctx`, mô hình lỗi, quy ước cổng và sổ đăng ký | chưa có nhánh | 🟡 | 🔵 Planned | e.g. xem Gantt |
 | [EPIC-009B](incomplete/EPIC-009B_design-core.md) | Thiết kế mô-đun `core`: hình học, camera, nội suy, ghép lớp, chữ | chưa có nhánh | 🟡 | 🔵 Planned | e.g. xem Gantt |
 | [EPIC-009C](incomplete/EPIC-009C_design-scene.md) | Thiết kế mô-đun `scene`: cảnh, lớp, cảnh lồng, chuyển cảnh, sổ đăng ký | chưa có nhánh | 🟡 | 🔵 Planned | e.g. xem Gantt |

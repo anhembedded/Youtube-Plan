@@ -8,7 +8,7 @@ from pathlib import Path
 from vidkit.assets import FileFontSource, ImageStore
 from vidkit.audio import WaveTrackWriter
 from vidkit.core import Composition, Ctx, PillowTextRenderer, VidkitError
-from vidkit.media import FfmpegEncoder, FfprobeProbe
+from vidkit.media import FallbackProbe, FfmpegEncoder, FfmpegInfoProbe, FfprobeProbe
 from vidkit.niche import NicheProfile, SingleObjectUseCase
 from vidkit.qa import ProbeFactsChecker, RuleLinter, SourceLineRule
 from vidkit.render import FrameSceneRenderer
@@ -29,7 +29,7 @@ def compose() -> StandardClipBuilder:
     >>> compose().build.__name__
     'build'
     """
-    clock, probe, profile = SystemClock(), FfprobeProbe(), NicheProfile("skeleton", "BeVietnamPro")
+    clock, probe, profile = SystemClock(), FallbackProbe(FfprobeProbe(), FfmpegInfoProbe()), NicheProfile("skeleton", "BeVietnamPro")
     ctx = Ctx(profile.to_theme(), FileFontSource(profile.font_family), ConsoleReporter(), PillowTextRenderer())
     return StandardClipBuilder(Dependencies(ctx, ImageStore(), SingleObjectUseCase(), RuleLinter((SourceLineRule(),)), FrameSceneRenderer(),
                                             FfmpegEncoder(), WaveTrackWriter(), ProbeFactsChecker(probe), probe, JsonManifestWriter(clock)))

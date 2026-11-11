@@ -10,7 +10,7 @@ from pathlib import Path
 from vidkit.core import MediaFacts
 from vidkit.qa import MediaProbe
 
-from ..models.errors import MediaError
+from ..models.errors import MediaError, ToolNotFound
 
 __all__ = ["FfprobeProbe"]
 
@@ -28,7 +28,7 @@ class FfprobeProbe(MediaProbe):
     def facts(self, path: Path) -> MediaFacts:
         exe = shutil.which(self.executable)
         if exe is None:
-            raise MediaError("ffprobe was not found on PATH", fix="install ffmpeg (it includes ffprobe)")
+            raise ToolNotFound("ffprobe was not found on PATH", fix="install ffmpeg (it includes ffprobe)")
         run = subprocess.run([exe, "-v", "error", "-print_format", "json", "-show_format", "-show_streams", str(path)], capture_output=True, text=True)
         if run.returncode != 0:
             raise MediaError("ffprobe failed: " + run.stderr.strip(), file=str(path), fix="check that the file is a video")

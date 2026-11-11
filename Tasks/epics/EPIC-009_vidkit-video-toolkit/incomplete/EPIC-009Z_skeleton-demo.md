@@ -1,6 +1,6 @@
 # EPIC-009Z — Xem skeleton cùng owner và quyết định đi tiếp từng mô-đun
 
-**Status:** 🔵 Backlog
+**Status:** 🟡 In progress
 **Source:** Owner, chat 2026-11-11: *"tui muốn build walking skeleton trước sau đó mới đi sau từng module"*
 **Risk:** 🟢 — chỉ trình bày và ghi lại bài học
 **Size:** S — demo, số đo, cập nhật tài liệu
@@ -45,3 +45,6 @@ Trình bày ngắn rồi nghe owner; không thêm tính năng mới ở task nà
 
 ## 6. Verification
 Kiểm bằng phản hồi của owner và `check_docs.py`. Chưa làm: Not done.
+
+## Resume
+Bắt đầu 2026-11-11. Owner đã chạy trên Windows (Python 3.12): unit và module xanh; integration lỗi vì thiếu `ffprobe` trên PATH; có `ResourceWarning`. Đã sửa (`FfmpegInfoProbe`, `FallbackProbe`, đóng pipe stderr), đang chờ owner `git pull` và chạy lại `python run_tests.py` cùng lệnh `build`. Tiêu chí còn mở: gửi tệp `.mp4` và số đo cho owner, danh sách điều skeleton lộ ra, cập nhật SPEC, SAD, hợp đồng chung, ghi trạng thái Windows, lời owner quyết đi tiếp. Điều skeleton đã lộ ra tới giờ: (1) ffmpeg có thể không đi kèm ffprobe trên Windows; (2) cổng dạng lớp trừu tượng đảo chiều mũi tên của bộ cài đặt; (3) `Rect` và `ease` chưa cần ở skeleton; (4) cách đẩy khung qua ống chạy được trên cả hai hệ điều hành.

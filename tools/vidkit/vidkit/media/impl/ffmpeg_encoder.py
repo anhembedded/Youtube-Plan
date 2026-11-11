@@ -9,7 +9,7 @@ from typing import Iterator
 from vidkit.core import Composition
 from vidkit.render import Encoder
 
-from ..models.errors import MediaError
+from ..models.errors import MediaError, ToolNotFound
 
 __all__ = ["FfmpegEncoder"]
 
@@ -28,7 +28,7 @@ class FfmpegEncoder(Encoder):
     def _command(self, composition: Composition, audio: Path | None, out: Path) -> list[str]:
         exe = shutil.which(self.executable)
         if exe is None:
-            raise MediaError("ffmpeg was not found on PATH", fix="install ffmpeg and make sure `ffmpeg` runs in a terminal")
+            raise ToolNotFound("ffmpeg was not found on PATH", fix="install ffmpeg and make sure `ffmpeg` runs in a terminal")
         cmd = [exe, "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{composition.width}x{composition.height}",
                "-r", str(composition.fps), "-i", "-"]
         if audio is not None:
@@ -58,9 +58,11 @@ class FfmpegEncoder(Encoder):
             proc.kill()
             self._close(proc.stdin)
             proc.wait()
+            self._close(proc.stderr)
             Path(out).unlink(missing_ok=True)       # no half-written video is left behind
             raise
         self._close(proc.stdin)
         err = proc.stderr.read().decode(errors="replace")
+        self._close(proc.stderr)
         if proc.wait() != 0:
             raise MediaError("ffmpeg failed: " + err.strip(), file=str(out), fix="read the ffmpeg message and check the input frames")
