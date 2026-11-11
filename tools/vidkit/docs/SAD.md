@@ -1,0 +1,152 @@
+# vidkit — Tài liệu kiến trúc (SAD)
+
+**Trạng thái:** v0.1, chờ owner xem. **Đặc tả:** [SPEC.md](SPEC.md) (v0.2). **Quyết định:** [D-068](../../../Docs/Decisions/D-068_vidkit-architecture-layered-scene-graph.md).
+
+## At a glance
+- **Vấn đề:** cảnh hiện nay là hàm đóng chỉ dựng được, không nhìn vào trong được; trạng thái dùng chung làm khung hình không thuần; mọi thứ nằm trong một tệp `render_lib.py` (756 dòng) và các `segments.py` rời.
+- **Giải pháp:** chín mô-đun xếp tầng, phụ thuộc một chiều. Cảnh là danh sách lớp có siêu dữ liệu (khoảng thời gian, hộp bao, có chuyển động không, dòng nguồn) để kiểm lỗi mà không dựng. Hiệu ứng, chuyển cảnh, ngách và tình huống mẫu là phần cắm thêm được.
+- **Không làm:** giao diện đồ họa, tạo AI, thêm gói bên thứ ba (SPEC §5).
+- **Giới hạn:** Python, Pillow, ffmpeg; Windows và Linux.
+- **Xong khi:** mốc 1 chạy video 07 qua kiến trúc này, hình trùng bản 2026-11-11 (VK-30).
+- **Chờ:** owner xem và duyệt hướng này.
+- **Tiếp theo:** mốc 1 (`core`, `scene`, `fx`, `media` và phần tối thiểu của `assets`, `qa`).
+
+## 1. Mục tiêu chất lượng
+Lấy từ đặc tả; mỗi dòng nói thiết kế đáp ứng bằng cách nào.
+
+| Thuộc tính | Yêu cầu | Thiết kế đáp ứng bằng |
+| :--- | :--- | :--- |
+| Đúng và lặp lại được | VK-01, 04, 05, 12 | Khung là hàm thuần của `t` và `ctx`; phép biến đổi affine số thực; lớp trong suốt ghép riêng; ảnh vàng |
+| Kiểm được sớm | VK-15, 16, 28 | Siêu dữ liệu của lớp cho phép lint trước khi dựng |
+| Mở rộng được | VK-14, 36, 37 | Đăng ký hiệu ứng, chuyển cảnh, hồ sơ ngách, tình huống mẫu; không sửa lõi |
+| Chạy mọi nơi | VK-18, 34 | Mọi lệnh ffmpeg và đường dẫn qua `media`; font tìm từ thư mục repo |
+| Chuyển dần được | VK-30 | `FnLayer` bọc hàm cũ; `render_lib.py` giữ đến mốc 5 |
+
+## 2. Ràng buộc
+- Chỉ Pillow và ffmpeg như hiện nay; thêm gói là việc owner quyết (D-067, SPEC §5).
+- Mọi tệp trong repo dưới 50 MiB (D-028); bản dựng `.mp4` không nằm trong Git (D-056).
+- Bản đồ theo D-022; dòng nguồn trên mọi ảnh theo CH-9 mục 7.
+
+## 3. Bối cảnh
+Người dùng là trợ lý dựng video theo yêu cầu của owner; owner xem file và đăng bài. Vào: kịch bản (`S2_*.md`), giọng, ảnh, tiếng động, hồ sơ ngách. Ra: tệp `.mp4` (không vào Git), manifest, tờ ghép từng giây, báo cáo kiểm. Bên ngoài duy nhất mà bộ công cụ gọi là ffmpeg và ffprobe.
+
+## 4. Khối xây dựng
+
+```mermaid
+flowchart TB
+  project["project<br/>CLI, quy trình, manifest"]
+  niche["niche<br/>hồ sơ ngách, tình huống mẫu"]
+  qa["qa<br/>lint, probe, tờ ghép"]
+  render["render<br/>khung, mã hóa, song song"]
+  audio["audio<br/>cắt nghỉ, trộn, phụ đề"]
+  fx["fx<br/>FX-01 đến FX-10, chuyển cảnh"]
+  scene["scene<br/>Scene, Layer, Sequence, Timeline"]
+  assets["assets<br/>font, ảnh, bản đồ, sổ VA"]
+  core["core<br/>hình học, thời gian, ghép lớp, chữ"]
+  media["media<br/>ffmpeg và ffprobe"]
+  project --> niche
+  project --> qa
+  project --> render
+  project --> audio
+  niche --> fx
+  niche --> assets
+  fx --> scene
+  qa --> scene
+  qa --> media
+  render --> scene
+  render --> media
+  audio --> media
+  scene --> core
+  assets --> core
+```
+
+Mũi tên là "dùng". Quy tắc: chỉ được dùng theo chiều mũi tên (gián tiếp cũng được), không có vòng. Test quét các câu `import` và fail khi vi phạm (VK-43).
+
+| Mô-đun | Trách nhiệm | Nội dung chính | Dùng | Chuyển từ mã hiện nay |
+| :--- | :--- | :--- | :--- | :--- |
+| `core` | Toán và vẽ, không biết gì về video | `Rect`, `Affine`, `Camera` (khóa thời gian), easing và nội suy có kẹp, `Canvas` ghép lớp RGBA, chữ (xuống dòng, viền, lớp trong suốt), vùng an toàn | Pillow | `cam`, `move`, `wide`, `ease`, `lerp`, `text`, `put`, `fade` của `render_lib.py` |
+| `scene` | Mô hình dòng thời gian | `Composition` (khổ, fps), `Scene`, `Layer` (giao diện), `FnLayer`, `Sequence` (cảnh lồng), `Transition` (giao diện), sổ đăng ký | `core` | `SEGMENTS`, `crossfade`, `orient` |
+| `fx` | Hiệu ứng và chuyển cảnh | `FX-01` đến `FX-10` mỗi cái một class; chuyển cảnh chéo, mở mềm, quét | `scene`, `core` | `spot`, `loupe`, `caliper`, `_split`, `_route`, `card_in`, `_open` trong `segments.py` |
+| `assets` | Nạp và quản tài nguyên | font, ảnh (màu nền, cỡ), bản đồ, sổ `VA-nn`, `SFX-nn`, `BGM-nn` | `core` | `maps.py`, nạp ảnh, tìm `FONTS` |
+| `audio` | Giọng, tiếng động, phụ đề | cắt và nối khoảng nghỉ, trộn, chuẩn hóa âm lượng, SRT và gióng câu | `media` | `retime_voice.py`, `make_srt.py`, `mix_sfx`, `parse_srt`, `align` |
+| `media` | Chỗ duy nhất gọi ffmpeg và ffprobe | chạy lệnh, đường dẫn đa hệ điều hành, đo thời lượng và âm lượng | thư viện chuẩn | các lệnh `subprocess` rải rác |
+| `render` | Biến cảnh thành tệp | dựng khung `t`, mã hóa, dựng song song, mức nháp và cuối, (sau) bộ nhớ đệm | `scene`, `media` | `encode`, `run`, `Clip`, `jobs` |
+| `qa` | Kiểm chất lượng | lint tĩnh trên đồ thị lớp; kiểm trên video (`VI-1`, `VI-2`, `MO-8`, `MO-10`, `AU-1`, `AU-4`, `TX-*`); tờ ghép từng giây | `scene`, `media` | `probe.py`, `report`, `test_orient_rules` |
+| `niche` | Dữ liệu ngách và tình huống mẫu | hồ sơ (màu, font, vùng an toàn, thẻ cuối), hàm "dữ liệu thành cảnh": hiện vật đơn, so sánh, bản đồ, ảnh tư liệu, mốc thời gian | `fx`, `assets` | `sc1` đến `sc8` của `segments.py` |
+| `project` | Ghép thành quy trình | CLI, sáu bước D-056, manifest, kiểm bản cũ | tất cả | `build.py` |
+
+## 5. Giao diện của các khái niệm chính
+Đây là hợp đồng, không phải mã. Tên có thể đổi khi viết `core`.
+
+- **`Layer`:** `span` (từ giây nào đến giây nào), `bounds(t)` (hộp chiếm màn hình, để lint chồng chữ), `moving` (có chuyển động hay không, để lint đứng yên), `source` (dòng nguồn, bắt buộc với lớp ảnh), `min_luma` (độ sáng thấp nhất khi mở mềm), `draw(canvas, t, ctx)`.
+- **`Scene`:** thời lượng, danh sách lớp theo thứ tự z, `frame(t, ctx)` trả ảnh RGBA. Không giữ trạng thái giữa các lần gọi.
+- **`ctx`:** nơi duy nhất chứa trạng thái của một lần dựng (cấu hình ngách, bộ thu lỗi lint, bộ nhớ ảnh đã nạp), truyền rõ vào từng khung; thay `_PROT`, `_CTX`, `VIOLATIONS` toàn cục.
+- **`FnLayer`:** bọc hàm cũ `f(t)`; lint chỉ biết khoảng thời gian nên đánh dấu "mờ" và không bảo đảm gì về chồng chữ hay đứng yên. Dùng để chuyển video 07 ở mốc 1; thay bằng lớp thật dần đến mốc 4.
+- **`Transition`:** `blend(a, b, t)` trên hai ảnh; đăng ký theo tên.
+- **Đăng ký:** `register_effect(name, cls)` gọi tường minh từ mô-đun `fx`; không tự dò tệp (đơn giản, dễ test, giống nhau trên mọi hệ điều hành).
+
+## 6. Chạy: dựng một khung và lint trước khi dựng
+
+```mermaid
+sequenceDiagram
+  participant P as project
+  participant R as render
+  participant S as Scene
+  participant L as Layer
+  participant C as core.Canvas
+  P->>R: dựng cảnh 3, các khung 0 đến N
+  loop mỗi khung t = i / fps
+    R->>S: frame(t, ctx)
+    loop từng lớp theo thứ tự z
+      S->>L: active(t)?
+      L->>C: draw(canvas, t, ctx)
+    end
+    S-->>R: ảnh RGBA
+    R->>R: ghi khung vào bộ mã hóa
+  end
+  R-->>P: tệp cảnh, số đo
+```
+
+Lint (`qa`) không đi qua vòng này: nó đọc `span`, `bounds`, `moving`, `source`, `min_luma` của từng lớp theo `t` mẫu và trả lỗi trong vài giây, trước khi `render` chạy. Dựng song song là chia theo cảnh, mỗi cảnh một tiến trình, vì khung là hàm thuần (như `jobs` hiện nay).
+
+## 7. Quyết định thiết kế
+| Mã | Chọn | Bỏ | Lý do |
+| :--- | :--- | :--- | :--- |
+| AD-1 | Đồ thị lớp có siêu dữ liệu, thêm lối thoát `FnLayer` | Closure thuần; bộ lọc ffmpeg | D-068: lint tĩnh, ảnh vàng, dưới điểm ảnh chủ động |
+| AD-2 | Phụ thuộc một chiều, test kiểm bằng quét `import` | Tin vào kỷ luật | Mô-đun chia được và thay được; đúng bất biến "cơ chế hơn trí nhớ" |
+| AD-3 | Khung là ảnh RGBA của Pillow | Mảng số lớn | Giữ đúng công cụ hiện có; không thêm gói |
+| AD-4 | Ffmpeg chỉ qua `media` | Gọi rải rác | Một chỗ sửa lỗi đường dẫn Windows (VK-34) |
+| AD-5 | Dựng song song theo cảnh, tiến trình riêng | Chia khung trong cảnh | Đã chạy được; chỉ chia nhỏ hơn nếu đo thấy cần |
+| AD-6 | Đăng ký tường minh | Tự dò mô-đun | Dễ test, không phụ thuộc hệ điều hành |
+| AD-7 | Hồ sơ ngách là dữ liệu JSON có số phiên bản giản đồ | Mã Python cho từng ngách | Đổi ngách không sửa mã (VK-36) |
+| AD-8 | Mỗi mô-đun công khai qua `__all__`, tên nội bộ bắt đầu bằng `_` | Mọi thứ công khai | Biết cái gì được giữ ổn định |
+
+## 8. Việc xuyên suốt
+- **Tất định:** không số ngẫu nhiên không gieo hạt; thứ tự dựng không ảnh hưởng kết quả (VK-01, 12).
+- **Lỗi:** mỗi lỗi nêu tệp, cảnh, giây (VK-42).
+- **Đường dẫn:** ghi `/` trong mọi tệp lưu; mở tệp bằng `pathlib`; không dùng cú pháp của một shell (VK-34).
+- **Chạy test:** `unittest` có sẵn; guard chạy trước khi cho commit (VK-41).
+
+## 9. Rủi ro
+| Rủi ro | Mức | Cách giảm |
+| :--- | :--- | :--- |
+| Thiết kế đồ thị lớp thành quá tay | Trung bình | Giữ `Layer` mỏng; `FnLayer` cho mã cũ; mốc 1 phải chuyển video 07 mà không đổi hình rồi mới thêm |
+| Ảnh vàng lệch giữa Windows và Linux (font, làm mịn) | Trung bình | Đo độ lệch thật ở mốc 1 rồi chốt dung sai (VK-12, 29) |
+| Chuyển đổi làm đổi hình ngầm | Cao | VK-30: so từng giây với bản dựng 2026-11-11 |
+| Dựng song song chậm hơn dựng tuần tự trên máy owner | Thấp | Đo ở mốc 1; không đặt mục tiêu tốc độ trước khi đo |
+
+## 10. Lộ trình theo mô-đun
+| Mốc | Mô-đun làm | Cách chuyển video 07 |
+| :--- | :--- | :--- |
+| M1 | `core`, `scene`, `fx`, `media`; `assets` và `qa` phần tối thiểu | Mỗi `scN` bọc bằng `FnLayer` hoặc lớp thật; hình không đổi |
+| M2 | `audio`, `qa` đầy đủ | Thay `retime_voice.py`, `make_srt.py`, `probe.py` |
+| M3 | `project` | Thay `build.py`; manifest giản đồ 1 |
+| M4 | `niche`, tình huống mẫu | `sc1` đến `sc8` thành năm tình huống mẫu và hồ sơ AMN-8 |
+| M5 | chuyển video 06, tài liệu | Gỡ `render_lib.py` |
+
+## 11. Phủ yêu cầu
+Mô-đun sở hữu từng yêu cầu của [SPEC](SPEC.md): `core` VK-01, 03 đến 07, 09, 12; `scene` VK-10; `fx` VK-11, 13 đến 15, 17; `assets` VK-16 (dòng nguồn qua sổ tài nguyên), 18 đến 20; `audio` VK-21 đến 25; `media` VK-34; `render` VK-02, 32, 33; `qa` VK-08, 26 đến 29, 42; `niche` VK-36 đến 39; `project` VK-31, 35; chung VK-30, 40, 41, 43.
+
+## 12. Chờ và tiếp theo
+- **Chờ:** owner xem SAD; nếu muốn đổi hướng (ví dụ quay lại phương án A cho nhanh), nói để tôi ghi quyết định mới thay D-068.
+- **Tiếp theo:** mốc 1.
