@@ -2,7 +2,7 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.4.1 (2026-11-11): sửa toàn bộ 3 lỗi chặn và 3 mục cao sau thẩm định độc lập 2 lăng kính (`88428131`) — đồng bộ §2 & §4 tại SC-4, cô gọn và cân đối thời lượng SC-6 (56–80s), kết hợp bài học đối sánh PB-5 với câu hỏi suy ngẫm và lời mời follow ở SC-8, crop nửa trên các tháp cổ VA-06 loại bỏ du khách hiện đại, giải trình đầy đủ các mục REVIEW máy tại §10 |
+| Version | 0.4.1 (2026-11-11): sửa toàn bộ 3 lỗi chặn và 3 mục cao sau thẩm định độc lập 2 lăng kính (`88428131`) — đồng bộ §2 & §4 tại SC-4, cô gọn và cân đối thời lượng SC-6 (56–80s), kết hợp bài học đối sánh PB-5 với câu hỏi suy ngẫm và lời mời follow ở SC-8, crop nửa trên các tháp cổ VA-06 loại bỏ du khách hiện đại (mã nguồn ảnh SRC-331 tránh trùng Video 07), giải trình đầy đủ các mục REVIEW máy tại §10 |
 | Status | **Chờ owner đọc to và duyệt bản 0.4.1** (`D-053`, `D-055`) |
 | Tests | R-14, R-15, R-16, R-17, CS-007, D-057 |
 | Brief | [Pilot-Brief.md](Pilot-Brief.md) |
@@ -17,7 +17,7 @@
 | :--- | :--- |
 | Logline | Một pho tượng đồng cao chỉ 26,8 cm mang phong cách Angkor nhưng tìm thấy gần TP. Hồ Chí Minh lật mở hai nghịch lý: vì sao Đức Phật từ bỏ ngai vàng lại đội vương miện hoàng gia, và liệu Angkor thời Suryavarman II là Hindu giáo hay Phật giáo? |
 | Story form | Khám phá nghịch lý kép (nghịch lý hình tượng: vương miện vs áo tu giản dị → hé lộ cỡ nhỏ 26,8 cm → giải mã quyền uy tinh thần → nghịch lý lịch sử: Angkor Wat của Suryavarman II thờ Vishnu vs Mật tông thế kỷ 12 vs bước chuyển Jayavarman VII → xuất xứ Nam Bộ và hành trình Paris – Cleveland) |
-| Sources | `SRC-322`, `SRC-323`, `SRC-324`, `SRC-325`, `SRC-326`, `SRC-327`, `SRC-328`, `SRC-329` |
+| Sources | `SRC-322`, `SRC-323`, `SRC-324`, `SRC-325`, `SRC-326`, `SRC-327`, `SRC-328`, `SRC-331` |
 | Length | 256 từ lời đọc (`1.530` ký tự), ước tính ~110 giây nói ở 140 từ/phút, cộng 4 giây thẻ kết (`VA-05`) tổng ~114 giây (nằm gọn trong khung 61–120 giây `PB-4`); đo thật sau khi tạo giọng |
 | Brief status | PB-1..PB-27 cập nhật hoàn thiện theo cấu trúc nâng cấp; chi tiết ở §9 |
 
@@ -101,13 +101,13 @@ Next time you see a Buddha, look twice: notice whether it wears a simple robe or
 | VA-03 | Bản đồ Angkor – gần TP.HCM / Biên Hòa: `clips/VA-03_map-angkor-bienhoa.mp4` (chưa dựng) | `Natural Earth` (`D-022`) | Public Domain | — |
 | VA-04 | Ảnh đối chứng *Seated Shakyamuni Buddha* (`2720 × 3400 px`): `images/VA-04_shakyamuni-1970.63-print.jpg` | CMA Open Access `1970.63` (`SRC-324`) | CC0 | 2026-11-11 |
 | VA-05 | Thẻ nguồn 2 lớp 4 giây cuối: dựng trong `segments.py` (`CH-9`, chưa dựng) | Tác phẩm tự vẽ | In-house | — |
-| VA-06 | Ảnh toàn cảnh Angkor Wat (`13136 × 3904 px`, crop 55% đỉnh tháp cổ loại bỏ du khách sân dưới): `images/VA-06_angkor-wat-cc0.jpg` | Wikimedia Commons, KhalidAlzeyoudi (`SRC-329`) | CC0 | 2026-11-11 |
+| VA-06 | Ảnh toàn cảnh Angkor Wat (`13136 × 3904 px`, crop 55% đỉnh tháp cổ loại bỏ du khách sân dưới): `images/VA-06_angkor-wat-cc0.jpg` | Wikimedia Commons, KhalidAlzeyoudi (`SRC-331`) | CC0 | 2026-11-11 |
 
 ## 8. Export and publishing
 - Dọc `1080×1920`, `30 fps`, `H.264 High`, `bt709`, `< 50 MiB`, `c2pa = 0`; YouTube Shorts & Facebook Reels (`Publish-Pack.md`), tiếng Việt ở `vi/Publish-Pack_vi.md` (`TikTok`, `D-048`).
 
 ## 9. Self-check against the brief and the platform rules
-- PB-1..PB-27 (`Pilot-Brief.md`): mọi sự kiện truy `F-1`..`F-12`, đối chiếu đủ 8 nguồn (`SRC-322`, `SRC-323`, `SRC-324`, `SRC-325`, `SRC-326`, `SRC-327`, `SRC-328`, `SRC-329`); tôn trọng tuyệt đối `D-057`, khóa mặt `CS-007` trên `VA-01` & `VA-04`; câu kết thúc và lời mời follow trang nhã, không xin like/sub ồn ào; chuyển hóa thành công nghịch lý tôn giáo Angkor Wat.
+- PB-1..PB-27 (`Pilot-Brief.md`): mọi sự kiện truy `F-1`..`F-12`, đối chiếu đủ 8 nguồn (`SRC-322`, `SRC-323`, `SRC-324`, `SRC-325`, `SRC-326`, `SRC-327`, `SRC-328`, `SRC-331`); tôn trọng tuyệt đối `D-057`, khóa mặt `CS-007` trên `VA-01` & `VA-04`; câu kết thúc và lời mời follow trang nhã, không xin like/sub ồn ào; chuyển hóa thành công nghịch lý tôn giáo Angkor Wat.
 
 ## 10. Reviews and approval
 | Round | Who | Result | Changed |
@@ -116,7 +116,7 @@ Next time you see a Buddha, look twice: notice whether it wears a simple robe or
 | 1 | Biên tập cho tai (`edit-narration`, bản 0.2) | Trả lời `NR-5` (`29` từ tại SC-2) | SC-2 tách 1 câu 29 từ thành 2 câu (14 + 16 từ, `F-4`, *claim same*); SC-6 gọn mệnh đề & bỏ 1 em-dash (`F-6`, *claim same*); gửi kiểm độc lập 2 lăng kính |
 | 2 | Kiểm độc lập 2 lăng kính (phiên `88428131`, kiểm `bản 0.2`) | Trả về sửa trước khi gửi owner (3 lỗi chặn, 5 mức cao) | Đã sửa thành `bản 0.3`: tách Suryavarman II khỏi câu Mật tông ở SC-5; sửa thẻ `BIÊN HÒA (C. 1898 / 1919)`; rút SC-8 câu hỏi `CH-12` còn 13 từ + bài học `PB-5` + thêm thời lượng; khôi phục *"interpreted as"*, nối cây Bồ đề & nụ sen về Insight ở SC-4; giải thích rõ hơn ở SC-5; làm mượt SC-2, SC-6, SC-7, đồng bộ `§1`, `At a glance` & `§9` |
 | 3 | Kiểm độc lập 2 lăng kính vòng 2 (phiên `88428131`, kiểm `bản 0.3`) | Đạt (`0` lỗi chặn, `0` mức cao) | Khóa `bản 0.3` trình owner |
-| 4 | Nâng cấp theo đề xuất phân tích nghịch lý lịch sử (bản 0.4) | Kiểm 2 lăng kính trả về 3 lỗi chặn và 3 mức cao (`88428131`) | Bổ sung `F-9`..`F-12`, thêm `SRC-325`..`SRC-329` và `VA-06` CC0; nâng cấp SC-5 & SC-6 thành cao trào lịch sử Hindu/Buddhist |
+| 4 | Nâng cấp theo đề xuất phân tích nghịch lý lịch sử (bản 0.4) | Kiểm 2 lăng kính trả về 3 lỗi chặn và 3 mức cao (`88428131`) | Bổ sung `F-9`..`F-12`, thêm `SRC-325`..`SRC-328` và `VA-06` CC0 (`SRC-331`); nâng cấp SC-5 & SC-6 thành cao trào lịch sử Hindu/Buddhist |
 | 5 | Sửa toàn bộ lỗi chặn và mức cao theo báo cáo kiểm độc lập (`bản 0.4.1`) | **ĐẠT — sẵn sàng trình owner đọc to và duyệt (`D-053`, `D-055`)** | Đồng bộ §2 & §4 tại SC-4; loại bỏ duplicate "earlier" ở SC-2; cô gọn SC-6 (55 từ, 56–80s, 24 giây, 137 từ/phút), kết hợp bài học PB-5 và câu hỏi suy ngẫm + follow ở SC-8; crop nửa trên VA-06; cập nhật tổng 256 từ (~114s); ghi rõ giải trình các dòng REVIEW máy dưới đây |
 
 ### Giải trình các dòng REVIEW từ công cụ kiểm tra tự động:

@@ -2,16 +2,16 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.2 (2026-11-11): nâng cấp theo đề xuất phân tích nghịch lý lịch sử (Góc 1 & Góc 2) — bổ sung F-9..F-12 (SRC-325..SRC-328), ảnh CC0 Angkor Wat VA-06 (SRC-329), giải mã quyền uy tinh thần và nghịch lý tôn giáo Angkor Wat · 0.1 (2026-11-11) |
+| Version | 0.2 (2026-11-11): nâng cấp theo đề xuất phân tích nghịch lý lịch sử (Góc 1 & Góc 2) — bổ sung F-9..F-12 (SRC-325..SRC-328), ảnh CC0 Angkor Wat VA-06 (SRC-331), giải mã quyền uy tinh thần và nghịch lý tôn giáo Angkor Wat · 0.1 (2026-11-11) |
 | Status | Draft — lập theo [D-057](../../../../Decisions/D-057_amn8-video06-crowned-buddha-altarpiece.md) trước khi viết dữ kiện & kịch bản |
 | Task | [EPIC-006N](../../../../../Tasks/epics/EPIC-006_derisk-museum-object-stories/incomplete/EPIC-006N_pilot-06-crowned-buddha-altarpiece.md) |
-| Subject | *Altarpiece with Buddha Enthroned*, Cleveland Museum of Art **`1942.149`** (`121665`), Angkor Wat, giữa TK 12, tìm thấy tại Việt Nam gần TP. Hồ Chí Minh (`SRC-322`..`SRC-329`) |
-| Next step | Owner đọc to cả hai bản kịch bản `0.4` (`D-053`, `D-055`), ghi nhận phút và cho ý kiến duyệt; sau đó tạo giọng AI và dựng mẫu (`S-3`) |
+| Subject | *Altarpiece with Buddha Enthroned*, Cleveland Museum of Art **`1942.149`** (`121665`), Angkor Wat, giữa TK 12, tìm thấy tại Việt Nam gần TP. Hồ Chí Minh (`SRC-322`..`SRC-328`, `SRC-331`) |
+| Next step | Owner đọc to cả hai bản kịch bản `0.4.1` (`D-053`, `D-055`), ghi nhận phút và cho ý kiến duyệt; sau đó tạo giọng AI và dựng mẫu (`S-3`) |
 
 **Hiện vật của video này:**
 <img src="images/VA-01_buddha-altarpiece-1942.149-print.jpg" alt="Altarpiece with Buddha Enthroned, mid-1100s, Angkor Wat Period, found in Vietnam near Ho Chi Minh City, CMA 1942.149" width="280">
 
-*Altarpiece with Buddha Enthroned*, đồng thiếc (`bronze`), cao `26,8 cm`, niên đại giữa thế kỷ 12 (triều vua Suryavarman II, thời Angkor Wat), xuất xứ *Cambodia, found in Vietnam, near Ho Chi Minh City*. Bảo tàng Nghệ thuật Cleveland (`1942.149`), nguồn gốc `M. Bouasse Lebel` → `Paul Mallon` (Paris) → bán cho bảo tàng năm **1942** (`CC0`, `SRC-322`..`SRC-329`).
+*Altarpiece with Buddha Enthroned*, đồng thiếc (`bronze`), cao `26,8 cm`, niên đại giữa thế kỷ 12 (triều vua Suryavarman II, thời Angkor Wat), xuất xứ *Cambodia, found in Vietnam, near Ho Chi Minh City*. Bảo tàng Nghệ thuật Cleveland (`1942.149`), nguồn gốc `M. Bouasse Lebel` → `Paul Mallon` (Paris) → bán cho bảo tàng năm **1942** (`CC0`, `SRC-322`..`SRC-328`, `SRC-331`).
 
 ## At a glance
 | | |
@@ -27,7 +27,7 @@
 ### 1.1. Channel-wide requirements (inherited from `Channel/Editorial-and-Trust.md`)
 | ID | Requirement | Answers | Check | Status |
 | :--- | :--- | :--- | :--- | :--- |
-| PB-1 | Kịch bản đối chiếu ít nhất 2 nguồn ngoài bản ghi chính, có góc biên tập riêng (`CH-6`) | R-14, R-17, A10, C5 b, CH-6 | Đối chiếu câu thoại với `SRC-322`..`SRC-329` (CMA, Freer, APSARA, Sharrock 2009, Conti 2007, The Met) | Not yet |
+| PB-1 | Kịch bản đối chiếu ít nhất 2 nguồn ngoài bản ghi chính, có góc biên tập riêng (`CH-6`) | R-14, R-17, A10, C5 b, CH-6 | Đối chiếu câu thoại với `SRC-322`..`SRC-328`, `SRC-331` (CMA, Freer, APSARA, Sharrock 2009, Conti 2007, The Met) | Not yet |
 | PB-2 | Mọi dữ kiện truy về một dòng `F-n` có nguồn lưu ở `Docs/Evidence/` (`CH-7`) | R-8, CH-7 | Bảng `S-2 §1` | Not yet |
 | PB-3 | Hook 0–2s đặt khoảng trống tò mò trên khung hình lớn rõ cho điện thoại, kiểu mở khác Video 05 (`AX-1`) | KPI-1, DS-6, R-16, AX-1 | Kiểm khung 0–2s và câu mở | Not yet |
 | PB-4 | Dài > 60s và < 180s, có bước ngoặt rõ ràng ở khoảng giữa (`CH-8`) | KPI-2, C5 e, CH-8 | Đo từ file giọng thật | Not yet |
