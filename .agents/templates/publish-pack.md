@@ -22,12 +22,12 @@ description: The copy-paste publishing sheet for one video across YouTube Shorts
 
 ---
 
-## 0. Bình luận nguồn — bảng đối chiếu (D-053, `AX-8`, `CH-9`)
-<!-- Đoạn 2 của mỗi bình luận ghim (§1.5, §2.3, §3.3) là bình luận nguồn: mỗi dòng "What the records say" truy về một F-n của kịch bản đã nói trong lời đọc; "What we don't know" ghi giới hạn của nguồn. Ngôn ngữ của người xem, không có mã F-n hay SRC-n trong chữ đăng; mã chỉ nằm ở bảng này. Đường dẫn để ở mô tả (§1.2), không ở bình luận. Máy kiểm `prepublish.py` PP-12, PP-13. Bản tiếng Việt (`Publish-Pack_vi.md`) có bảng riêng. -->
-| Dòng trong bình luận | F-n của kịch bản | Nguồn (`SRC-n`) |
+## 0. Bảng đối chiếu nội bộ cho bình luận nguồn (`D-053`, `AX-8`, `CH-9` — KHÔNG copy mã `F-n` / `SRC-n` để đăng)
+*Lưu ý: Đoạn 2 của mỗi bình luận ghim (`§1.5`, `§2.3`, `§3.3`) là phần copy-paste gửi người xem — luôn viết **tên đầy đủ của kho lưu trữ, sách, bài viết, tác giả, năm và mã hiện vật** để người xem tự kiểm được, tuyệt đối **không** đưa mã nội bộ `F-n` / `SRC-n`; đường dẫn (`URL`) đặt ở phần mô tả (`§1.2`), không đặt ở bình luận. Bảng này dùng để truy vết cho `prepublish.py` (`PP-12`, `PP-13`); bản tiếng Việt (`Publish-Pack_vi.md`) có bảng riêng.*
+| Dòng trong bình luận | F-n của kịch bản | Tên nguồn đầy đủ & mã nội bộ (`SRC-n`) |
 | :--- | :--- | :--- |
-| {What the records say: …} | {F-n} | {SRC-n} |
-| {What we don't know: …} | {F-n hoặc "giới hạn của nguồn"} | {SRC-n} |
+| {What the records say: …} | {F-n} | {Tên bảo tàng / sách / bài viết · tác giả · năm (`SRC-n`)} |
+| {What we don't know: …} | {F-n hoặc "giới hạn của nguồn"} | {Tên bảo tàng / tài liệu gốc (`SRC-n`)} |
 
 Dữ kiện F-n có nói trong lời đọc mà không vào bình luận: {F-n: lý do, hoặc "không có"}.
 
