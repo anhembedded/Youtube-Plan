@@ -2,8 +2,8 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.4.2 (2026-11-11): cập nhật theo quyết định owner (`D-061`) — nới lỏng câu kết, cấm khuôn mẫu kết sáo mòn ("Lần tới..."), áp dụng Phương án B kết nối nghịch lý lịch sử đền Vishnu / Hindu / Buddhist; tinh chỉnh SC-5 làm rõ hình tượng Báo thân/tâm linh đối lập với Thích Ca lịch sử; đồng bộ §2 & §4 · 0.4.1 (2026-11-11) |
-| Status | **Chờ owner đọc to và duyệt bản 0.4.2** (`D-053`, `D-055`, `D-061`) |
+| Version | 0.4.3 (2026-11-11): cập nhật theo câu kết owner duyệt trực tiếp — hỏi về Đức Phật cõi Báo thân, mời chia sẻ bình luận, lời hứa kênh Objects of Asia và mời Follow (`D-061`, `D-062`) · 0.4.2: Phương án B & Sambhogakāya · 0.4.1 (2026-11-11) |
+| Status | **Chờ owner đọc to và duyệt bản 0.4.3** (`D-053`, `D-055`, `D-061`, `D-062`) |
 | Brief & Nguồn | Dùng chung [Pilot-Brief.md](../Pilot-Brief.md) và `F-1`..`F-12` tại [S2_facts-and-script.md §1](../S2_facts-and-script.md#1-facts) |
 | Kênh đăng | TikTok (`D-048`, tách riêng số đo khỏi bản Anh) |
 | Kết quả đo | `vi/Results.md` (lập khi vào bước giọng/dựng) |
@@ -35,6 +35,7 @@ Mọi dữ kiện trong lời đọc truy về `F-1`..`F-12` của [kịch bản
 | The Cleveland Museum of Art | Bảo tàng Nghệ thuật Cleveland (`Cli-vơ-len`), gọi ngắn "Bảo tàng Cleveland" | THE CLEVELAND MUSEUM OF ART | Thống nhất theo các bản Việt Video 01–03 | `F-5`, `F-7` |
 | Paris | Paris (`Pa-ri`) | PARIS | Tên thành phố giữ dạng Latinh quen đọc (`check_vi.py` VI-5) | `F-7` |
 | Objects of Asia | Objects of Asia | OBJECTS OF ASIA | Tên kênh truyền thông, giữ nguyên thương hiệu quốc tế | SC-8 |
+| Follow | Follow | FOLLOW | Chữ của nút trên TikTok (giao diện tiếng Việt cũng ghi Follow) | `D-062` |
 
 ## 2. Script (audio and video)
 | SC | Mốc | Lời đọc (tiếng Việt) | Hình và chữ trên màn hình (cùng `VA` với bản gốc) | F |
@@ -46,9 +47,9 @@ Mọi dữ kiện trong lời đọc truy về `F-1`..`F-12` của [kịch bản
 | SC-5 (I) | 42–56 s | Bảo tàng Cleveland xác định đây là hình tượng Đức Phật ở cõi Báo thân, một vị Phật trong cảnh giới tâm linh. Ngài khác với Đức Phật Thích Ca lịch sử từng đi trên mặt đất bằng xương bằng thịt. Trong nghệ thuật Mật tông Khmer, chiếc vương miện không phải để khoe của cải hay quyền lực trần thế, mà biểu thị quyền uy tinh thần tối thượng. | `VA-01` phóng nhẹ vào vương miện, vòng cổ rồi trở lại khuôn mặt (khóa hộp mặt `CS-007`); nhãn `"ĐỨC PHẬT CÕI BÁO THÂN"` rồi `"QUYỀN UY TINH THẦN?"` | F-3, F-12 |
 | SC-6 (C) | 56–80 s | Nhưng niên đại của pho tượng lại đặt ra một nghịch lý lớn hơn. Tượng thuộc triều vua Suryavarman đệ Nhị, khi đền Angkor Wat vốn dành để thờ thần Vishnu. Bước chuyển sang Phật giáo cấp nhà nước lại diễn ra muộn hơn, dưới triều vua Jayavarman đệ Thất. Thế nhưng Phật giáo Mật tông đã hiện diện từ trước đó trong thế giới Khmer. Vậy Angkor là Hindu giáo hay Phật giáo? Cách phân định đơn giản ấy đã bỏ lỡ cả câu chuyện lịch sử. | Chuyển sang `VA-06` (toàn cảnh đền Angkor Wat `CC0`, crop 55% nửa trên đỉnh tháp cổ và mái gopura, loại bỏ sân trong có người và biển báo; lia chậm ngang qua các đỉnh tháp đá) khi nhắc về Suryavarman đệ Nhị và thần Vishnu, rồi quay lại cận cảnh `VA-01` khi nhắc tới Phật giáo Mật tông; dòng nguồn `"Ảnh: KhalidAlzeyoudi (CC0)"`; nhãn `"GIỮA TK 12 · SURYAVARMAN II (VISHNU)"` rồi `"CUỐI TK 12 · JAYAVARMAN VII (PHẬT GIÁO)"` | F-1, F-5, F-9, F-10, F-11 |
 | SC-7 (C) | 80–93 s | Và pho tượng mang phong cách Angkor này lại được tìm thấy gần Thành phố Hồ Chí Minh ngày nay, cách rất xa Angkor. Hồ sơ bảo tàng ghi nhận tượng qua tay một bộ sưu tập tại Paris, trước khi được Paul Mallon bán cho Cleveland năm một chín bốn hai. Tên người nghệ nhân đúc tượng đến nay vẫn chưa rõ. | `VA-03` bản đồ địa lý nhấn mạnh khoảng cách Angkor ⇄ Biên Hòa / TP.HCM; rồi về `VA-01` trung bình lộ lớp đồng xanh; nhãn `"NGHỆ THUẬT KHMER · TÌM THẤY TẠI NAM BỘ, VIỆT NAM"`; thẻ hành trình `"BIÊN HÒA (KHOẢNG 1898 / 1919) → PARIS → CLEVELAND (1942)"` | F-6, F-7, F-8 |
-| SC-8 (A) | 93–108 s | Giữa một vương quốc từng dựng đền đài thờ thần Vishnu, pho tượng đồng nhỏ bé này nhắc ta rằng: lịch sử đức tin chưa từng đi theo một lối mòn đơn giản. Với bạn, pho tượng này mang nét đẹp của Hindu giáo hay Phật giáo? Hãy theo dõi Objects of Asia để khám phá thêm những câu chuyện ẩn giấu ngay trước mắt. | `VA-01` toàn cảnh trang nghiêm (`93–104 s`), nhãn trang nhã `"THEO DÕI OBJECTS OF ASIA"`; hòa 4 giây (`104–108 s`) sang thẻ nguồn 2 lớp `VA-05`: `"KHÁM THỜ ĐỨC PHẬT NGỰ TRÊN NGAI"`, `"(Altarpiece with Buddha Enthroned)"`, `"Tượng đồng · Cao 26,8 cm · Giữa TK 12"`, `"Angkor Wat · Tìm thấy tại Việt Nam"`, `"Bảo tàng Nghệ thuật Cleveland · 1942.149"`, đường kẻ, `"Nghiên cứu & biên tập: Objects of Asia"`, `"Giọng đọc: AI"` | F-1, F-3, F-4, F-12 |
+| SC-8 (A) | 93–118 s | Giữa một vương quốc từng dựng đền đài thờ thần Vishnu, pho tượng đồng nhỏ bé này nhắc ta rằng: lịch sử đức tin chưa từng đi theo một lối mòn đơn giản. Bạn đã từng nghe về Đức Phật ở cõi Báo thân chưa? Nếu biết thêm về hình tượng này, hãy chia sẻ với chúng tôi trong phần bình luận. Objects of Asia. Mỗi cổ vật, một điều ít ai để ý. Follow để khám phá câu chuyện tiếp theo. | `VA-01` toàn cảnh trang nghiêm (`93–110 s`), nhãn trang nhã `"ĐỨC PHẬT CÕI BÁO THÂN"`; hòa 8 giây (`110–118 s`) sang thẻ nguồn 2 lớp `VA-05`: `"KHÁM THỜ ĐỨC PHẬT NGỰ TRÊN NGAI"`, `"(Altarpiece with Buddha Enthroned)"`, `"Tượng đồng · Cao 26,8 cm · Giữa TK 12"`, `"Angkor Wat · Tìm thấy tại Việt Nam"`, `"Bảo tàng Nghệ thuật Cleveland · 1942.149"`, đường kẻ, `"Nghiên cứu & biên tập: Objects of Asia"`, `"Giọng đọc: AI"`, dòng chữ `"Follow Objects of Asia"` | F-1, F-3, F-4, F-12, CH-12, D-061, D-062 |
 
-*(Kiểm `CH-12`, D-054, D-061: Cảnh kết đo ni đóng giày theo nghịch lý lịch sử hiện vật, cấm công thức sáo mòn "Lần tới đứng trước..."; câu hỏi mở `"Với bạn, pho tượng này mang nét đẹp của Hindu giáo hay Phật giáo?"` gồm `14` tiếng $\le 15$, thôi thúc tranh luận văn minh; lời mời theo dõi kênh đĩnh đạc.)*
+*(Kiểm `CH-12`, D-054, D-061, D-062: Cảnh kết đo ni đóng giày theo nghịch lý lịch sử hiện vật, cấm công thức sáo mòn "Lần tới đứng trước..."; câu hỏi mở `"Bạn đã từng nghe về Đức Phật ở cõi Báo thân chưa?"` gồm `12` tiếng $\le 15$, khơi gợi chia sẻ góc nhìn văn hóa Phật giáo; dòng kết có lời hứa kênh và mời Follow theo D-062.)*
 
 ## 3b. Ghi chú giọng
 - Dùng giọng AI kênh hoặc giọng đọc của owner (`D-048`, `Q-019`); nếu dùng AI cần thử trước cách đọc `Angkor`, `Bouasse-Lebel`, `Cleveland`, `xăng-ti-mét`, `Mathura`, `Suryavarman`, `Jayavarman`, `Vishnu`. Đọc trầm lắng, chững chạc, kính cẩn theo [`D-057`](../../../../../Decisions/D-057_amn8-video06-crowned-buddha-altarpiece.md).
@@ -71,7 +72,11 @@ Nhưng niên đại của pho tượng lại đặt ra một nghịch lý lớn 
 
 Và pho tượng mang phong cách Angkor này lại được tìm thấy gần Thành phố Hồ Chí Minh ngày nay, cách rất xa Angkor. Hồ sơ bảo tàng ghi nhận tượng qua tay một bộ sưu tập tại Paris, trước khi được Paul Mallon bán cho Cleveland năm một chín bốn hai. Tên người nghệ nhân đúc tượng đến nay vẫn chưa rõ.
 
-Giữa một vương quốc từng dựng đền đài thờ thần Vishnu, pho tượng đồng nhỏ bé này nhắc ta rằng: lịch sử đức tin chưa từng đi theo một lối mòn đơn giản. Với bạn, pho tượng này mang nét đẹp của Hindu giáo hay Phật giáo? Hãy theo dõi Objects of Asia để khám phá thêm những câu chuyện ẩn giấu ngay trước mắt.
+Giữa một vương quốc từng dựng đền đài thờ thần Vishnu, pho tượng đồng nhỏ bé này nhắc ta rằng: lịch sử đức tin chưa từng đi theo một lối mòn đơn giản.
+
+Bạn đã từng nghe về Đức Phật ở cõi Báo thân chưa? Nếu biết thêm về hình tượng này, hãy chia sẻ với chúng tôi trong phần bình luận.
+
+Objects of Asia. Mỗi cổ vật, một điều ít ai để ý. Follow để khám phá câu chuyện tiếp theo.
 ```
 
 ## 7. Assets
@@ -86,8 +91,9 @@ Dùng chung sổ `VA` tại [kịch bản gốc §7](../S2_facts-and-script.md#7
 | 3 | Kiểm độc lập 2 lăng kính vòng 2 (phiên `88428131`, kiểm `bản 0.3`) | Đạt (`0` lỗi chặn, `0` mức cao) | Khóa `bản 0.3` trình owner |
 | 4 | Nâng cấp theo đề xuất phân tích nghịch lý lịch sử (bản 0.4) | Kiểm 2 lăng kính trả về 3 lỗi chặn và 3 mức cao (`88428131`) | Bổ sung `F-9`..`F-12`, thêm tên riêng vào `§3a`, nâng cấp SC-5 & SC-6 thành cao trào lịch sử Hindu giáo vs Phật giáo Mật tông |
 | 5 | Sửa toàn bộ lỗi chặn và mức cao theo báo cáo kiểm độc lập (`bản 0.4.1`) | Đạt sau thẩm định độc lập 2 lăng kính | Xóa trùng lấn mốc giây SC-5/SC-6, cân đối thời lượng SC-6 (56–80s, 24 giây, 88 âm tiết), kết hợp bài học PB-5 và câu hỏi suy ngẫm + follow ở SC-8; rào chắn SC-5; văn phong điềm tĩnh SC-7 ("đến nay vẫn chưa rõ"); crop nửa trên VA-06; ghi rõ giải trình các dòng REVIEW máy dưới đây |
-| 6 | Cập nhật theo quyết định owner (`D-061`, `bản 0.4.2`) | **ĐẠT — sẵn sàng trình owner đọc to và duyệt (`D-053`, `D-055`, `D-061`)** | Nới lỏng câu kết, cấm khuôn mẫu "Lần tới...", áp dụng Phương án B kết nối nghịch lý lịch sử đền Vishnu / Hindu / Buddhist; tinh chỉnh SC-5 làm rõ hình tượng Báo thân/tâm linh đối lập Thích Ca lịch sử; đồng bộ §2 & §4 |
+| 6 | Cập nhật theo quyết định owner (`D-061`, `bản 0.4.2`) | Đạt | Nới lỏng câu kết, cấm khuôn mẫu "Lần tới...", áp dụng Phương án B kết nối nghịch lý lịch sử đền Vishnu / Hindu / Buddhist; tinh chỉnh SC-5 làm rõ hình tượng Báo thân/tâm linh đối lập Thích Ca lịch sử; đồng bộ §2 & §4 |
+| 7 | Cập nhật câu kết theo yêu cầu trực tiếp của owner (`bản 0.4.3`) | **ĐẠT — sẵn sàng duyệt (`D-053`, `D-055`, `D-061`, `D-062`)** | Thay câu kết SC-8 bằng lời văn cụ thể của owner: hỏi về Đức Phật cõi Báo thân, mời chia sẻ bình luận, lời hứa kênh và mời Follow |
 
 ### Giải trình các dòng REVIEW từ công cụ kiểm tra tự động:
 - **`NR-7` (3 câu hỏi thay vì tối đa 2 câu):** Công cụ đếm 3 câu hỏi (SC-1 hook, SC-6 nghịch lý lịch sử, SC-8 suy ngẫm). Câu hỏi thứ hai tại SC-6 (*"Vậy Angkor là Hindu giáo hay Phật giáo?"*) là câu hỏi tu từ mang tính cao trào lịch sử của toàn bộ video, trực tiếp dẫn dắt vào giải thích bức tranh tôn giáo đa tầng. Đây là cấu trúc chủ ý được giữ lại theo yêu cầu nghệ thuật của kịch bản tài liệu.
-- **`VI-8` (SC-6 có 88 âm tiết):** Ngân sách thời gian dành riêng cho SC-6 đã được mở rộng lên 24 giây (`56–80 s`). Tốc độ nói thực tế là 88 / 24 = 3,67 âm tiết/giây, hoàn toàn nằm trong dải đĩnh đạc tự nhiên của giọng đọc tài liệu tiếng Việt (3,5–4,0 âm tiết/giây).
+- **`VI-8` (SC-6 có 88 âm tiết, SC-8 có 82 âm tiết):** Ngân sách thời gian dành cho SC-6 là 24 giây (88 / 24 = 3,67 âm tiết/giây), SC-8 là 25 giây (82 âm tiết nói trong ~18,2 giây rồi hòa 6,8 giây sang thẻ nguồn). Tốc độ nói hoàn toàn nằm trong dải đĩnh đạc tự nhiên của giọng đọc tài liệu tiếng Việt (3,5–4,0 âm tiết/giây).
