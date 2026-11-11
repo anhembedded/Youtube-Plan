@@ -42,7 +42,7 @@ Mọi dữ kiện trong lời đọc truy về `F-1`..`F-8` của [kịch bản 
 *(Kiểm `CH-12`, D-054: Câu hỏi cuối `"Ở nơi bạn sống, có pho tượng xưa nào mang chi tiết khiến bạn nhìn lại?"` gồm `15` tiếng/từ $\le 15$, mở, gắn trải nghiệm nơi người xem sống, không nhắc chữ "bình luận / thích / đăng ký".)*
 
 ## 3b. Ghi chú giọng
-- Dùng giọng AI kênh hoặc giọng đọc của owner (`D-048`, `Q-019`); nếu dùng AI cần thử trước cách đọc `Angkor`, `Bouasse-Lebel`, `Cleveland`, `xăng-ti-mét`. Đọc trầm lắng, chững chạc, kính cẩn theo [`D-056`](../../../../../Decisions/D-056_amn8-video06-crowned-buddha-altarpiece.md).
+- Dùng giọng AI kênh hoặc giọng đọc của owner (`D-048`, `Q-019`); nếu dùng AI cần thử trước cách đọc `Angkor`, `Bouasse-Lebel`, `Cleveland`, `xăng-ti-mét`. Đọc trầm lắng, chững chạc, kính cẩn theo [`D-057`](../../../../../Decisions/D-057_amn8-video06-crowned-buddha-altarpiece.md).
 
 ## 4. Khối văn bản tạo giọng đọc (tiếng Việt)
 - Kiểm thẻ: `python3 .github/scripts/strip_voice_tags.py Docs/Niches/AMN-8_Museum-Object-Stories/Videos/crowned-buddha-altarpiece-2026/vi/S2_script_vi.md --markdown --check --allow="short pause"`.
@@ -71,7 +71,7 @@ Dùng chung sổ `VA` tại [kịch bản gốc §7](../S2_facts-and-script.md#7
 ## 10. Reviews and approval
 | Round | Who | Result | Changed |
 | :--- | :--- | :--- | :--- |
-| 0 | Tác giả (nháp 0.1) | Khởi tạo theo `D-053`, `D-055`, `D-056` | Chờ chạy `check_vi.py`, `check_narration.py`, `edit-narration` và kiểm độc lập |
-| 1 | Biên tập cho tai (`edit-narration`, bản 0.2) | Trả lời `NR-5` (SC-2 `44` âm tiết) và `VI-5` (`Paris`) | Tách SC-2 thành 2 câu (`18 + 20` âm tiết, `F-4`, *claim same*); thêm `Paris` vào `§3a`; sửa link `D-056`; gửi kiểm độc lập 2 lăng kính |
+| 0 | Tác giả (nháp 0.1) | Khởi tạo theo `D-053`, `D-055`, `D-057` | Chờ chạy `check_vi.py`, `check_narration.py`, `edit-narration` và kiểm độc lập |
+| 1 | Biên tập cho tai (`edit-narration`, bản 0.2) | Trả lời `NR-5` (SC-2 `44` âm tiết) và `VI-5` (`Paris`) | Tách SC-2 thành 2 câu (`18 + 20` âm tiết, `F-4`, *claim same*); thêm `Paris` vào `§3a`; sửa link `D-057`; gửi kiểm độc lập 2 lăng kính |
 | 2 | Kiểm độc lập 2 lăng kính (phiên `88428131`, kiểm `bản 0.2`) | Trả về sửa trước khi gửi owner (3 lỗi chặn, 5 mức cao) | Đã sửa thành `bản 0.3`: bỏ gộp `Suryavarman II` khỏi SC-5, sửa `"tại Angkor"` → `"tại Campuchia"` & bỏ `"xuất lộ"` ở SC-6, sửa thẻ `C. 1898 / 1919`, rút câu hỏi `CH-12` còn 15 tiếng + thêm `PB-5`, nối cây Bồ đề & nụ sen về Insight + giữ *"được lý giải là"* và tách câu SC-4 trả lời `NR-5`, bổ sung `Campuchia` vào `§3a` (`VI-5`) |
 | 3 | Kiểm độc lập 2 lăng kính vòng 2 (phiên `88428131`, kiểm `bản 0.3`) | **Đạt — sẵn sàng gửi owner đọc to và duyệt** (`0` lỗi chặn, `0` mức cao, `0` sai lệch `CS-008`) | Sửa nhãn thẻ SC-7 sang `"KHOẢNG 1898 / 1919"` theo gợi ý nhỏ, cập nhật `Status` chờ owner đọc to và duyệt `bản 0.3` |

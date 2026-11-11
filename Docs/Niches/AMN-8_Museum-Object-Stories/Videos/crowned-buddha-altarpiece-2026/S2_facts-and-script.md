@@ -4,7 +4,7 @@
 | :--- | :--- |
 | Version | 0.3 (2026-11-11): sửa toàn bộ lỗi chặn và mục cao/vừa sau kiểm độc lập vòng 1 (`88428131`) — tách `Suryavarman II` khỏi tôn giáo nhà nước ở SC-5, nối cây Bồ đề & nụ sen với Insight ở SC-4 kèm "interpreted as", sửa thẻ hành trình `c. 1898 / 1919`, rút gọn SC-8 theo `CH-12` (13 từ) + trả về `PB-5`, làm mượt lời thoại và đồng bộ §1/§3/§4 · 0.2 (2026-11-11): `edit-narration` xử lý `NR-5` · 0.1 (2026-11-11) |
 | Status | **Chờ owner đọc to và duyệt bản 0.3** (`D-053`, `D-055`) |
-| Tests | R-14, R-15, R-16, R-17, CS-007, D-056 |
+| Tests | R-14, R-15, R-16, R-17, CS-007, D-057 |
 | Brief | [Pilot-Brief.md](Pilot-Brief.md) |
 | Next step | Owner đọc to cả hai bản `0.3` (`D-055`), đánh dấu câu vấp & báo số phút; sửa nếu cần rồi tạo giọng và dựng mẫu (`S-3`) |
 
@@ -50,7 +50,7 @@
 *(Kiểm `CH-12`, D-054: Câu hỏi cuối `"In your own city, which old statue hides a surprise in plain sight?"` dài `13` từ $\le 15$ từ, mở, gắn trải nghiệm nơi người xem sống, không nhắc "comment/like/subscribe", không chia phe.)*
 
 ## 3. Voice direction and pronunciation
-- **Giọng AI:** Nichalia Schwartz, model `Eleven v4`, tốc độ `1.0` (`D-025`). Tông điềm đạm, trang nghiêm nhưng ấm áp, không giật gân (`D-056`); SC-4 và SC-8 chậm nhẹ để tôn nét chi tiết.
+- **Giọng AI:** Nichalia Schwartz, model `Eleven v4`, tốc độ `1.0` (`D-025`). Tông điềm đạm, trang nghiêm nhưng ấm áp, không giật gân (`D-057`); SC-4 và SC-8 chậm nhẹ để tôn nét chi tiết.
 - **Phát âm trong §4:**
   - `Bodhi` → `Boh-dee`
   - `Bien Hoa` → `Byen Hwah`
@@ -98,12 +98,12 @@ Next time you see a museum bronze, notice whether it wears simple robes or a roy
 - Dọc `1080×1920`, `30 fps`, `H.264 High`, `bt709`, `< 50 MiB`, `c2pa = 0`; YouTube Shorts & Facebook Reels (`Publish-Pack.md`), tiếng Việt ở `vi/Publish-Pack_vi.md` (`TikTok`, `D-048`).
 
 ## 9. Self-check against the brief and the platform rules
-- PB-1..PB-27 (`Pilot-Brief.md`): mọi sự kiện truy `F-1`..`F-8`, tách rạch ròi niên đại triều Suryavarman II (`F-1`) với bối cảnh Phật giáo Mật tông thế kỷ 12 (`F-5`), đủ hai nguồn đối chứng (`SRC-322` CMA, `SRC-323` CMA Handbook 1958 + Smithsonian Freer `F1937.29`, `SRC-324` `1970.63`); tôn trọng tuyệt đối `D-056`, khóa mặt `CS-007` trên `VA-01` & `VA-04`, câu kết `CH-12` dưới 15 từ kèm bài học quan sát `PB-5`.
+- PB-1..PB-27 (`Pilot-Brief.md`): mọi sự kiện truy `F-1`..`F-8`, tách rạch ròi niên đại triều Suryavarman II (`F-1`) với bối cảnh Phật giáo Mật tông thế kỷ 12 (`F-5`), đủ hai nguồn đối chứng (`SRC-322` CMA, `SRC-323` CMA Handbook 1958 + Smithsonian Freer `F1937.29`, `SRC-324` `1970.63`); tôn trọng tuyệt đối `D-057`, khóa mặt `CS-007` trên `VA-01` & `VA-04`, câu kết `CH-12` dưới 15 từ kèm bài học quan sát `PB-5`.
 
 ## 10. Reviews and approval
 | Round | Who | Result | Changed |
 | :--- | :--- | :--- | :--- |
-| 0 | Tác giả (nháp 0.1) | Khởi tạo theo `D-053`, `D-055`, `D-056` | Chuẩn bị chạy `check_narration.py` + `edit-narration` |
+| 0 | Tác giả (nháp 0.1) | Khởi tạo theo `D-053`, `D-055`, `D-057` | Chuẩn bị chạy `check_narration.py` + `edit-narration` |
 | 1 | Biên tập cho tai (`edit-narration`, bản 0.2) | Trả lời `NR-5` (`29` từ tại SC-2) | SC-2 tách 1 câu 29 từ thành 2 câu (14 + 16 từ, `F-4`, *claim same*); SC-6 gọn mệnh đề & bỏ 1 em-dash (`F-6`, *claim same*); gửi kiểm độc lập 2 lăng kính |
 | 2 | Kiểm độc lập 2 lăng kính (phiên `88428131`, kiểm `bản 0.2`) | Trả về sửa trước khi gửi owner (3 lỗi chặn, 5 mức cao) | Đã sửa thành `bản 0.3`: tách Suryavarman II khỏi câu Mật tông ở SC-5; sửa thẻ `BIÊN HÒA (C. 1898 / 1919)`; rút SC-8 câu hỏi `CH-12` còn 13 từ + bài học `PB-5` + thêm thời lượng; khôi phục *"interpreted as"*, nối cây Bồ đề & nụ sen về Insight ở SC-4; giải thích rõ hơn ở SC-5; làm mượt SC-2, SC-6, SC-7, đồng bộ `§1`, `At a glance` & `§9` |
 | 3 | Kiểm độc lập 2 lăng kính vòng 2 (phiên `88428131`, kiểm `bản 0.3`) | **Đạt — sẵn sàng gửi owner đọc to và duyệt** (`0` lỗi chặn, `0` mức cao, `0` phát sinh ngoài nguồn `CS-008`) | Cập nhật `Status`, `Next step` và khóa `bản 0.3` trình owner (`D-053`, `D-055`) |

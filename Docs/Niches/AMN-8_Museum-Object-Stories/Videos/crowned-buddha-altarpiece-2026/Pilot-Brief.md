@@ -3,7 +3,7 @@
 | Field | Value |
 | :--- | :--- |
 | Version | 0.1 (2026-11-11) |
-| Status | Draft — lập theo [D-056](../../../../Decisions/D-056_amn8-video06-crowned-buddha-altarpiece.md) trước khi viết dữ kiện & kịch bản |
+| Status | Draft — lập theo [D-057](../../../../Decisions/D-057_amn8-video06-crowned-buddha-altarpiece.md) trước khi viết dữ kiện & kịch bản |
 | Task | [EPIC-006N](../../../../../Tasks/epics/EPIC-006_derisk-museum-object-stories/incomplete/EPIC-006N_pilot-06-crowned-buddha-altarpiece.md) |
 | Subject | *Altarpiece with Buddha Enthroned*, Cleveland Museum of Art **`1942.149`** (`121665`), Angkor Wat, giữa TK 12, tìm thấy tại Việt Nam gần TP. Hồ Chí Minh (`SRC-322`, `SRC-323`) |
 | Next step | Bảng dữ kiện `F-n` và kịch bản song ngữ `S2_facts-and-script.md` + `vi/S2_script_vi.md`; kiểm độc lập hai lăng kính; owner đọc to và duyệt (`D-053`, `D-055`) |
@@ -52,8 +52,8 @@
 ### 1.2. Object-type & Video-specific requirements (only for `1942.149`)
 | ID | Requirement (specific to this object / story) | Answers | Check | Status |
 | :--- | :--- | :--- | :--- | :--- |
-| PB-8 | **[Ranh giới tôn kính & địa lý, `D-056`]** (1) Giọng kể trang trọng tuyệt đối (thuần biểu tượng học Phật giáo và lịch sử nghệ thuật; tuyệt đối không đùa cợt); (2) Không dùng ảnh hay tên tác phẩm có dính nhà buôn bị loại trong `S-1` (không dẫn sách 2011 của Bunker–Latchford làm nguồn chính, chỉ dùng hồ sơ bảo tàng Cleveland `1942.149`, danh mục 1958, Howard Hollis 1944, Sherman E. Lee 1943 và hồ sơ Smithsonian Freer `F1937.29` Biên Hòa); (3) Nêu rõ hiện vật thuộc **phong cách Angkor Wat (Campuchia) tìm thấy tại Việt Nam gần TP. Hồ Chí Minh / vùng Biên Hòa**, không nhận sai là phong cách Đại Việt. | R-15, CH-7, CH-8, D-056 | So mọi câu thoại với `S-2 §1` | Not yet |
-| PB-9 | **[Mạch Việt Nam & đa dạng thể loại]** Đưa mạch Việt Nam quay lại bằng tượng đồng cổ thế kỷ 12 (khác tư liệu chiến tranh Video 05 và gốm Video 03). | R-16, DS-2, DS-10, D-056 | So với Video 03, 04, 05 | Met |
+| PB-8 | **[Ranh giới tôn kính & địa lý, `D-057`]** (1) Giọng kể trang trọng tuyệt đối (thuần biểu tượng học Phật giáo và lịch sử nghệ thuật; tuyệt đối không đùa cợt); (2) Không dùng ảnh hay tên tác phẩm có dính nhà buôn bị loại trong `S-1` (không dẫn sách 2011 của Bunker–Latchford làm nguồn chính, chỉ dùng hồ sơ bảo tàng Cleveland `1942.149`, danh mục 1958, Howard Hollis 1944, Sherman E. Lee 1943 và hồ sơ Smithsonian Freer `F1937.29` Biên Hòa); (3) Nêu rõ hiện vật thuộc **phong cách Angkor Wat (Campuchia) tìm thấy tại Việt Nam gần TP. Hồ Chí Minh / vùng Biên Hòa**, không nhận sai là phong cách Đại Việt. | R-15, CH-7, CH-8, D-057 | So mọi câu thoại với `S-2 §1` | Not yet |
+| PB-9 | **[Mạch Việt Nam & đa dạng thể loại]** Đưa mạch Việt Nam quay lại bằng tượng đồng cổ thế kỷ 12 (khác tư liệu chiến tranh Video 05 và gốm Video 03). | R-16, DS-2, DS-10, D-057 | So với Video 03, 04, 05 | Met |
 | PB-24 | **[Hình đối chứng khớp từng ý thoại, `D-047`]** Ngoài góc toàn cảnh/cận cảnh của `VA-01` (`1942.149`), dùng: (1) ảnh đối chứng `VA-04` (*Seated Shakyamuni Buddha* `1970.63`, `CC0`) để người xem thấy ngay sự khác biệt giữa tượng Phật sơ kỳ không đội vương miện với tượng đội vương miện `1942.149`; (2) đồ họa thước đo `26,8 cm` (`VA-02`) cho thấy kích thước nhỏ cầm tay; (3) bản đồ `Natural Earth` (`VA-03`) đặt Angkor và vùng gần TP. Hồ Chí Minh / Biên Hòa trong cùng không gian địa lý thế kỷ 12 (không đường biên, không Biển Đông có hai quần đảo, `D-022`). | AX-6, D-022, D-047 | Kiểm trên kịch bản và contact sheets | Not yet |
 | PB-25 | **[Khóa mặt tượng tôn giáo, `CS-007`]** Khai báo hộp bảo vệ quanh gương mặt và vương miện tượng trên `VA-01` và `VA-04`; `segments.py check` phải xác nhận 0 chữ hoặc đồ họa đè vào vùng mặt tượng. | CS-007, CH-8, PB-19 | `segments.py check` | Not yet |
 | PB-27 | **[Chuyển động cho tượng đồng sẫm màu cao 9:16]** Dùng ảnh in gốc `2479 × 3400 px` (hoặc `4472 × 6131 px` cho cảnh cận chi tiết vương miện, vòng cổ, búp sen, tán lá bồ đề); rọi sáng `R.spot` nhẹ giữ nguyên màu xanh rêu đồng cổ nguyên bản, không bẻ màu. | AX-12, CH-8 | Contact sheets & phone review | Not yet |
@@ -101,7 +101,7 @@
 | AC1 | Như O1 | Trạng thái xét duyệt YPP | Cả kênh |
 | O2 | Đo thời gian owner qua bước đọc to (`D-055`), thu giọng và nghiệm thu (`PB-13`) | `Results.md` §1, §2 | Sau loạt thử |
 | AC3 | Như O2 | Như O2 | Như O2 |
-| O3 | Áp dụng đủ chuẩn kênh (`CH-6`..`CH-12`) cho hiện vật tượng đồng tôn giáo đầu tiên sau ngoại lệ `D-056` | Tài liệu & bản dựng Video 06 | Video này |
+| O3 | Áp dụng đủ chuẩn kênh (`CH-6`..`CH-12`) cho hiện vật tượng đồng tôn giáo đầu tiên sau ngoại lệ `D-057` | Tài liệu & bản dựng Video 06 | Video này |
 | AC4 | Như O3 | Như O3 | Video này |
 | O4 | Bài học quan sát cách phân biệt tượng Phật giản dị và tượng Phật đội vương miện (`PB-5`) | Kịch bản duyệt & phản hồi xem | Video này |
 | AC5 | Như O4 | Như O4 | Video này |

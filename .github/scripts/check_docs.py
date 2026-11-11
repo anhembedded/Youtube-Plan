@@ -11,6 +11,8 @@ Usage: python3 .github/scripts/check_docs.py [--extract-mermaid DIR]
 """
 import argparse
 import glob
+import hashlib
+import json
 import os
 import re
 import sys
@@ -25,6 +27,34 @@ FENCE = re.compile(r"```.*?```", re.S)
 INLINE_CODE = re.compile(r"`[^`\n]*`")
 
 findings = []
+
+
+# D-056: from video 06 the final cut is built locally and stays out of Git; a build manifest locks what was reviewed.
+# Videos made before D-056 keep their final/*.mp4 (owner, 2026-11-11); this list may only shrink.
+FINAL_IN_REPO_ALLOWED = {"dong-duong-planetary-deity-2026", "namban-screen-2026", "vietnam-covered-jar-2026", "duc-pho-tunnel-1967"}
+MANIFEST_KEYS = ("schema", "lang", "script_file", "script_version", "voice_text_sha256_12", "inputs", "output", "probe", "built_at")
+
+
+def voice_text_sha12(script_rel):
+    """Same algorithm as .agents/skills/produce-video/scripts/build.py: the voice-over text of section 2, tags removed."""
+    t = read(script_rel)
+    m = re.search(r"\n## 2\. [^\n]*\n", t)
+    body = t[m.end():].split("\n## ", 1)[0] if m else ""
+    out = []
+    for line in body.splitlines():
+        c = [x.strip() for x in line.strip().strip("|").split("|")]
+        mm = re.match(r"SC-(\d+)", c[0]) if c else None
+        if mm and len(c) >= 4:
+            out.append("SC-%s:%s" % (mm.group(1), re.sub(r"\s+", " ", re.sub(r"\s*\[[^\]]*\]\s*", " ", c[2])).strip()))
+    return hashlib.sha256("\n".join(out).encode("utf-8")).hexdigest()[:12]
+
+
+def file_sha12(rel):
+    h = hashlib.sha256()
+    with open(os.path.join(ROOT, rel), "rb") as f:
+        for ch in iter(lambda: f.read(1 << 20), b""):
+            h.update(ch)
+    return h.hexdigest()[:12]
 
 
 def read(path):
@@ -209,8 +239,34 @@ def check_backbone():
         # 7d. Any video folder in De-risk that has a rendered final cut (final/*.mp4) must also have its Publish-Pack.md,
         #     and Publish-Pack.md is mechanically checked against the Audience Experience (AX) and mobile UI rules.
         pp_path = os.path.join(d, "Publish-Pack.md")
-        if glob.glob(os.path.join(d, "final/*.mp4")) and not os.path.exists(pp_path):
+        manifests = glob.glob(os.path.join(d, "build-manifest*.json")) + glob.glob(os.path.join(d, "vi", "build-manifest*.json"))
+        if (glob.glob(os.path.join(d, "final/*.mp4")) or manifests) and not os.path.exists(pp_path):
             fail(rel, "video folder has final/*.mp4 but lacks Publish-Pack.md for copy-paste uploading across YouTube, TikTok and Facebook Reels")
+        # 7e. D-056: a final cut in the repository only for the videos made before it; every build manifest is whole and current.
+        finals = glob.glob(os.path.join(d, "final/*.mp4")) + glob.glob(os.path.join(d, "vi", "final/*.mp4"))
+        if finals and os.path.basename(os.path.normpath(d)) not in FINAL_IN_REPO_ALLOWED:
+            fail(rel, "final/*.mp4 in the repository: since D-056 the final cut is built locally (build.py) and stays out of Git; commit the build manifest instead")
+        for mp in manifests:
+            mp_rel = os.path.relpath(mp, ROOT)
+            try:
+                man = json.loads(read(mp_rel))
+            except ValueError as e:
+                fail(mp_rel, f"build manifest is not valid JSON: {e}")
+                continue
+            lacking = [k for k in MANIFEST_KEYS if k not in man]
+            if lacking:
+                fail(mp_rel, f"build manifest lacks keys {lacking} (D-056)")
+                continue
+            if not os.path.exists(os.path.join(ROOT, man["script_file"])):
+                fail(mp_rel, f"build manifest names a script that does not exist: {man['script_file']}")
+            elif voice_text_sha12(man["script_file"]) != man["voice_text_sha256_12"]:
+                fail(mp_rel, "the spoken text of the script changed after this build: build again, then review the new cut (D-056, CS-008)")
+            for key in ("voice", "subtitles"):
+                inp = man["inputs"].get(key, {})
+                if not inp.get("file") or not os.path.exists(os.path.join(ROOT, inp["file"])):
+                    fail(mp_rel, f"build manifest input '{key}' is missing in the repository: {inp.get('file')}")
+                elif file_sha12(inp["file"]) != inp.get("sha256_12"):
+                    fail(mp_rel, f"input '{key}' ({inp['file']}) changed after this build: build again (D-056)")
         if os.path.exists(pp_path):
             pp_rel = os.path.relpath(pp_path, ROOT)
             pp_text = read(pp_rel)

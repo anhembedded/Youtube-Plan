@@ -1,18 +1,18 @@
 # EPIC-006N — Video thử 06: "Khám thờ Đức Phật đội vương miện" (`1942.149`), tượng đồng Angkor tìm thấy gần TP.HCM
 
 **Status:** 🟡 In progress
-**Source:** [D-056](../../../../Docs/Decisions/D-056_amn8-video06-crowned-buddha-altarpiece.md), [D-053](../../../../Docs/Decisions/D-053_amn8-script-stage-vi-review-facts-comment.md), [D-055](../../../../Docs/Decisions/D-055_amn8-voice-first-narration-and-owner-read-aloud.md)
+**Source:** [D-057](../../../../Docs/Decisions/D-057_amn8-video06-crowned-buddha-altarpiece.md), [D-053](../../../../Docs/Decisions/D-053_amn8-script-stage-vi-review-facts-comment.md), [D-055](../../../../Docs/Decisions/D-055_amn8-voice-first-narration-and-owner-read-aloud.md)
 **Risk:** 🟡
 **Size:** M
 **Epic:** [EPIC-006](../README.md)
 **Gate:** De-risk (Gate 3 của AMN-8)
-**Depends on:** D-056
+**Depends on:** D-057
 **Who:** Trợ lý làm brief, dữ kiện, kịch bản song ngữ, hình, dựng; phiên riêng kiểm 2 lăng kính; owner đọc to, duyệt, tạo giọng, ghi giờ, đăng
 
 ---
 
 ## 1. Context and problem
-Mở mạch tượng đồng cổ phát hiện tại Việt Nam (`VN-08`, Cleveland `1942.149`, ngoại lệ hẹp cho `S-1` theo [D-056](../../../../Docs/Decisions/D-056_amn8-video06-crowned-buddha-altarpiece.md)) để thử kể câu chuyện biểu tượng học Mật tông Angkor thế kỷ 12 với giọng trang trọng (`CH-7`, `CH-8`) và đổi dạng chuyện hoàn toàn sau Video 05 (`R-16`).
+Mở mạch tượng đồng cổ phát hiện tại Việt Nam (`VN-08`, Cleveland `1942.149`, ngoại lệ hẹp cho `S-1` theo [D-057](../../../../Docs/Decisions/D-057_amn8-video06-crowned-buddha-altarpiece.md)) để thử kể câu chuyện biểu tượng học Mật tông Angkor thế kỷ 12 với giọng trang trọng (`CH-7`, `CH-8`) và đổi dạng chuyện hoàn toàn sau Video 05 (`R-16`).
 
 ## 3. Acceptance criteria
 - [ ] 1. Brief & bảng dữ kiện `F-n` hoàn chỉnh dựa trên `SRC-322` (CMA `1942.149`), `SRC-323` (CMA Handbook 1958 + Freer `F1937.29a-d` Biên Hòa), `SRC-324` (`1970.63`), nêu rõ nguồn gốc Angkor Wat tìm thấy gần TP.HCM (`PB-8`, `R-15`).

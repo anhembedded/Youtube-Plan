@@ -218,3 +218,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# D-056: the final cut of a video is built locally and stays out of Git (build/ is already ignored above)
+Docs/Niches/*/Videos/*/build/
+Docs/Niches/*/Videos/*/vi/build/

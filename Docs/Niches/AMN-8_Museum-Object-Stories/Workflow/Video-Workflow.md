@@ -26,7 +26,7 @@
 | 5 | Mẫu dựng | Trợ lý | Một đoạn mẫu cho mỗi cảnh (chưa có tiếng), và một bản ghép cả video gửi owner xem | Máy kiểm mọi khung của cả video (chữ không đè vùng mặt); trợ lý xem ảnh xem trước; owner góp ý theo mã cảnh |
 | 6 | Gói giao việc | Trợ lý | `Editor-Brief.md`: file giao, bảng cảnh, kiểu chữ, màu và hiệu ứng (§4a), từng cảnh (§4b), nghiệm thu | Máy kiểm bảng cảnh khớp kịch bản và mã VA khớp sổ tài nguyên |
 | 7 | Giọng và phụ đề | Owner tạo giọng; trợ lý làm phụ đề | File giọng toàn bài (giọng Nichalia Schwartz, Eleven v4, D-025); file phụ đề SRT: chữ là lời đọc của kịch bản, thời điểm lấy từ khoảng lặng của file giọng (D-028) | Trợ lý nghe tên riêng, độ dài, giọng ở cảnh trầm; câu nào lệch nhiều so với dự kiến thì nghe lại |
-| 8 | Dựng bản cuối & gói đăng | Trợ lý (người dựng thuê ngoài là dự phòng, D-021) | Bản cuối có giọng, độ dài cảnh và phụ đề theo SRT, âm lượng khoảng −14 LUFS, lưu ở `final/` (D-028); tạo luôn **`Publish-Pack.md`** (bản copy-paste tiêu đề, mô tả, tags, bình luận ghim cho các nền tảng của chiến lược; đoạn 2 của bình luận ghim là **bình luận nguồn**: dữ kiện F-n đã nói trong lời đọc, kèm điều chưa biết, D-053) | Trợ lý xem từng khung trước khi gửi; máy kiểm khi có `final/*.mp4` bắt buộc có `Publish-Pack.md` |
+| 8 | Dựng bản cuối & gói đăng (từ video 06 dựng cục bộ bằng một lệnh, §6, D-056) | Trợ lý (người dựng thuê ngoài là dự phòng, D-021) | Bản cuối có giọng, độ dài cảnh và phụ đề theo SRT, âm lượng khoảng −14 LUFS, lưu ở `final/` (D-028); tạo luôn **`Publish-Pack.md`** (bản copy-paste tiêu đề, mô tả, tags, bình luận ghim cho các nền tảng của chiến lược; đoạn 2 của bình luận ghim là **bình luận nguồn**: dữ kiện F-n đã nói trong lời đọc, kèm điều chưa biết, D-053) | Trợ lý xem từng khung trước khi gửi; máy kiểm khi có `final/*.mp4` bắt buộc có `Publish-Pack.md` |
 | 9 | Nghiệm thu | Owner, trợ lý | Owner xem trên điện thoại (TikTok, YouTube); kiểm theo danh sách nghiệm thu của gói giao việc §8 | Đạt hết mới đăng; nếu dùng người dựng, đạt hết mới trả tiền |
 | 10 | Ghi số đo | Owner, trợ lý | `Results.md`: giờ từng bước, chi phí, thời gian chờ, số lần sửa | Số đo thật, không ghi ước tính thành số đo |
 
@@ -93,6 +93,28 @@ Mỗi video có một brief, một bảng cảnh SC và một sổ tài nguyên 
 - **Làm sớm (D-053):** bản tiếng Việt của kịch bản làm ngay ở bước 3, cùng lúc với kiểm độc lập, để owner duyệt cả hai bản một lần; giọng và đăng bản Việt vẫn theo D-048.
 - **Số đo tách riêng:** giờ owner và giờ máy của bản tiếng Việt ghi ở `vi/Results.md`, tách khỏi bản tiếng Anh, để biết giờ biên của một ngôn ngữ nữa (KPI-7). Số TikTok không gộp với số YouTube và Reels.
 - **Nền tảng:** tiếng Anh đăng YouTube Shorts và Facebook Reels; tiếng Việt đăng TikTok (D-046, D-048).
+
+## 6. Dựng bản cuối cục bộ (D-056, từ video 06)
+Video từ 06 trở đi không đưa file `.mp4` vào Git. Bản cuối dựng trên máy bằng một lệnh cho mỗi ngôn ngữ; bản dựng nằm ở `build/` trong thư mục video (Git bỏ qua); một file tóm tắt (manifest) được commit để khóa phiên bản đã kiểm. Video 01 đến 05 giữ file như cũ.
+
+```bash
+python3 .agents/skills/produce-video/scripts/build.py <thư mục video> --lang en --segments <segments.py của video>
+python3 .agents/skills/produce-video/scripts/build.py <thư mục video> --lang vi --segments <segments.py của video>
+```
+
+| Giai đoạn của lệnh | Làm gì | Dừng khi |
+| :--- | :--- | :--- |
+| 1. Kiểm đầu vào | Có ffmpeg, Pillow, font Be Vietnam Pro, đủ 7 file tiếng động, một file kịch bản, file giọng, `segments.py` | thiếu bất cứ thứ nào (nói rõ thiếu gì) |
+| 2. Phụ đề | Làm phụ đề từ file giọng nếu chưa có hoặc file giọng mới hơn (D-028) | câu bị đánh dấu: nghe lại rồi chạy lại với `--accept-srt` |
+| 3. Kiểm khung hình | Chạy `check` của `segments.py` trên mọi khung | chữ đè vùng bảo vệ hoặc cắt thẳng vào cận cảnh |
+| 4. Dựng | Dựng bản cuối: giọng chuẩn hóa khoảng −14 LUFS, tiếng động, thẻ cuối | lỗi dựng |
+| 5. Đo và kiểm | Đo độ dài, độ to, đỉnh, C2PA; chạy bộ kiểm bản dựng, lưu báo cáo ở `build/` | không (chỉ báo FLAG, REVIEW) |
+| 6. Manifest | Ghi `build-manifest.json` (tiếng Anh) hoặc `vi/build-manifest_vi.json` (tiếng Việt) | không |
+
+- **Cái nào vào Git, cái nào không:** vào Git: kịch bản, ảnh, file giọng, phụ đề, `segments.py` và manifest. Không vào Git: file `.mp4` và báo cáo trong `build/`.
+- **Gửi owner:** trợ lý gửi file qua chat để owner xem trên điện thoại (owner chốt 2026-11-11); owner cũng dựng lại được bằng cùng lệnh sau khi kéo repo về.
+- **Khóa phiên bản:** `Results.md` vẫn ghi mã băm bản đã kiểm. Mã băm video có thể khác giữa các máy (ffmpeg khác phiên bản), nên manifest khóa theo văn bản lời đọc, file giọng, phụ đề và số đo; guard báo lỗi khi các thứ đó đổi sau khi dựng, và phải dựng, kiểm lại.
+- **Publish-Pack:** ghi đường dẫn bản dựng bằng chữ, không bằng liên kết (file không có trong repo).
 
 ## Next
 Owner bắt đầu video 02 bằng cách chọn hiện vật trong [danh sách S-1](../Research/S1_object-shortlist.md); trợ lý làm từ bước 1.

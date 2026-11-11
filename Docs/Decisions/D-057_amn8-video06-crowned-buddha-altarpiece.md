@@ -1,4 +1,4 @@
-# D-056 — AMN-8: Video 06 là khám thờ Phật ngự trên ngai Cleveland `1942.149` (ngoại lệ S-1 có điều kiện)
+# D-057 — AMN-8: Video 06 là khám thờ Phật ngự trên ngai Cleveland `1942.149` (ngoại lệ S-1 có điều kiện)
 
 **Scope:** AMN-8, video 06 ([`Videos/crowned-buddha-altarpiece-2026/`](../Niches/AMN-8_Museum-Object-Stories/Videos/crowned-buddha-altarpiece-2026/Pilot-Brief.md)); ngoại lệ hẹp cho [S-1](../Niches/AMN-8_Museum-Object-Stories/Research/S1_object-shortlist.md)
 **Date:** 2026-11-11
