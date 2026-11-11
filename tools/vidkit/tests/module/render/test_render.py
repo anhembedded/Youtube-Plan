@@ -1,3 +1,4 @@
+import tempfile
 import unittest
 from pathlib import Path
 
@@ -8,6 +9,11 @@ from vidkit.scene import LayeredScene
 
 
 class TestRender(unittest.TestCase):
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.out = Path(tmp.name) / "fake.bin"
+
     def _scene(self):
         return LayeredScene("SC-1", Composition(40, 12, 30, 1.0), (FakeLayer((0.0, 1.0)),))
 
@@ -16,7 +22,7 @@ class TestRender(unittest.TestCase):
         runs = []
         for _ in range(2):
             enc = RecordingEncoder()
-            FrameSceneRenderer().render(self._scene(), make_ctx(), enc, None, Path("/tmp/vidkit_fake.bin"))
+            FrameSceneRenderer().render(self._scene(), make_ctx(), enc, None, self.out)
             runs.append(enc.frames)
         self.assertEqual(len(runs[0]), 30)
         self.assertEqual(runs[0], runs[1])
@@ -24,5 +30,5 @@ class TestRender(unittest.TestCase):
     def test_frame_alone_equals_frame_in_the_sequence(self):
         enc = RecordingEncoder()
         r = FrameSceneRenderer()
-        r.render(self._scene(), make_ctx(), enc, None, Path("/tmp/vidkit_fake.bin"))
+        r.render(self._scene(), make_ctx(), enc, None, self.out)
         self.assertEqual(r.frame(self._scene(), 17, make_ctx()).convert("RGB").tobytes(), enc.frames[17])

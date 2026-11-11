@@ -1,1 +1,1 @@
-"""contracts of the module (code rules 1c)."""
+"""impl of the module (code rules 1c)."""

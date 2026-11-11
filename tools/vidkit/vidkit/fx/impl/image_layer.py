@@ -11,7 +11,7 @@ __all__ = ["ImageLayer"]
 
 
 class ImageLayer(Layer):
-    """The padding around the picture takes the picture's own backdrop colour.
+    """The padding around the picture takes the picture's own backdrop colour. It paints the whole canvas, so it must be the bottom layer.
 
     >>> from PIL import Image
     >>> from vidkit.core import PillowCanvas, Theme

@@ -38,4 +38,8 @@ class FfprobeProbe(MediaProbe):
         if not video:
             raise MediaError("the file has no video stream", file=str(path))
         v = video[0]
-        return MediaFacts(int(v["width"]), int(v["height"]), float(Fraction(v["r_frame_rate"])), float(data["format"]["duration"]), len(video), len(audio))
+        try:
+            return MediaFacts(int(v["width"]), int(v["height"]), float(Fraction(v["r_frame_rate"])), float(data["format"]["duration"]),
+                              len(video), len(audio))
+        except (KeyError, ValueError, ZeroDivisionError) as e:
+            raise MediaError(f"ffprobe gave unusable facts ({e!r})", file=str(path), fix="check that the file is a complete video") from e

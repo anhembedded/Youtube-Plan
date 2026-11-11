@@ -4,7 +4,8 @@ from .contracts.clock import Clock
 from .impl.cli import compose, main
 from .impl.json_manifest_writer import JsonManifestWriter
 from .impl.standard_clip_builder import StandardClipBuilder
-from .impl.system_clock import ConsoleReporter, SystemClock
+from .impl.console_reporter import ConsoleReporter
+from .impl.system_clock import SystemClock
 from .models.build import BuildRequest, BuildResult
 from .models.dependencies import Dependencies
 

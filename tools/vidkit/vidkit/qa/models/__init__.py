@@ -1,1 +1,1 @@
-"""contracts of the module (code rules 1c)."""
+"""models of the module (code rules 1c)."""

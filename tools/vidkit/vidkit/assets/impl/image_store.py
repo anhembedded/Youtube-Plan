@@ -29,8 +29,11 @@ class ImageStore(ImageSource):
             raise AssetError("image file not found", file=str(path), fix="check the --image path")
         if path.stat().st_size > self._max:
             raise ImageTooLarge(f"image is {path.stat().st_size} bytes, over the {self._max} byte limit (D-028)", file=str(path), fix="shrink the file")
-        with Image.open(path) as im:
-            img = im.convert("RGBA")
+        try:
+            with Image.open(path) as im:
+                img = im.convert("RGBA")
+        except (OSError, ValueError, Image.DecompressionBombError) as e:
+            raise AssetError(f"cannot read the image: {e}", file=str(path), fix="use a PNG or JPEG that opens in an image viewer") from e
         w, h = img.size
         corners = [img.getpixel(p)[:3] for p in ((0, 0), (w - 1, 0), (0, h - 1), (w - 1, h - 1))]
         return Picture(img, tuple(round(sum(c[i] for c in corners) / 4) for i in range(3)))

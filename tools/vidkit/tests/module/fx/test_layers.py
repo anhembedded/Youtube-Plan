@@ -36,13 +36,30 @@ class TestFx(unittest.TestCase):
             MicroPush(0.05)
 
     def test_composition_change_reaches_every_real_layer(self):
-        """VK-03: the real image, caption and source-line layers follow the composition size."""
+        """VK-03: each real layer, drawn alone on two compositions, leaves its mark inside the band the theme gives it, scaled to the frame."""
+        theme = make_ctx().theme
+        bands = {"image": None, "caption": theme.title_y / 1920, "source": theme.source_y / 1920}
         for comp in (Composition(540, 960, 30, 2.0), Composition(270, 480, 30, 2.0)):
-            layers = (ImageLayer(make_picture(), (0.0, 2.0), "S"), SourceLineLayer("S", (0.0, 2.0)), TextLayer("Hi", (0.0, 2.0), fade=0))
-            frame = LayeredScene("SC-1", comp, layers).frame(1.0, make_ctx())
-            self.assertEqual(frame.size, comp.size)
-            rows = [y for y in range(comp.height) if any(frame.getpixel((x, y))[:3] != frame.getpixel((0, y))[:3] for x in range(comp.width))]
-            self.assertTrue(rows, "the layers left no mark on the frame")
+            layers = {"image": ImageLayer(make_picture(), (0.0, 2.0), "S"), "caption": TextLayer("Hi", (0.0, 2.0), fade=0),
+                      "source": SourceLineLayer("S", (0.0, 2.0))}
+            for name, layer in layers.items():
+                frame = LayeredScene("SC-1", comp, (layer,)).frame(1.0, make_ctx())
+                self.assertEqual(frame.size, comp.size)
+                bg = frame.getpixel((0, 0))
+                marked = [y for y in range(comp.height) if any(frame.getpixel((x, y)) != bg for x in range(comp.width))]
+                self.assertTrue(marked, f"{name} left no mark on {comp.size}")
+                if bands[name] is not None:
+                    centre = (marked[0] + marked[-1]) / 2
+                    self.assertAlmostEqual(centre, bands[name] * comp.height, delta=comp.height * 0.03, msg=f"{name} on {comp.size}")
+
+    def test_image_layer_applies_the_push_to_the_rendered_picture(self):
+        """FX-01: the picture is about 6 percent wider after two seconds (measured on the rendered pixels, not on the formula)."""
+        def width_at(t):
+            canvas = PillowCanvas((400, 800))
+            ImageLayer(make_picture(rect=(100, 100, 300, 200), colour=(250, 0, 0)), (0.0, 2.0), "S").draw(canvas, t, make_ctx())
+            xs = [x for x in range(400) if canvas.image.getpixel((x, 400))[0] > 200]
+            return xs[-1] - xs[0] + 1
+        self.assertAlmostEqual(width_at(2.0) / width_at(0.0), 1.06, delta=0.02)
 
     def test_image_padding_uses_backdrop_colour(self):
         """VK-07: the area around the picture is the picture's own backdrop colour."""

@@ -36,6 +36,7 @@ class TestFacts(unittest.TestCase):
         bad = MediaFacts(720, 1280, 25.0, 3.0, 1, 0)
         codes = {f.code for f in ProbeFactsChecker(FixedProbe(bad)).check(Path("a.mp4"), COMP)}
         self.assertEqual(codes, {"FACT-SIZE", "FACT-FPS", "FACT-DURATION", "FACT-STREAMS"})
+        self.assertTrue(all(f.file == "a.mp4" for f in ProbeFactsChecker(FixedProbe(bad)).check(Path("a.mp4"), COMP)), "the file must be named")
 
     def test_one_frame_of_duration_tolerance(self):
         near = MediaFacts(1080, 1920, 30.0, 2.03, 1, 1)

@@ -1,6 +1,7 @@
 """The affine implementation of Transform: float coefficients, no rounding between frames (VK-04)."""
 from __future__ import annotations
 
+import math
 from dataclasses import dataclass
 
 from PIL import Image
@@ -51,13 +52,18 @@ class Affine(Transform):
                       -self.d / det, self.a / det, (self.c * self.d - self.a * self.f) / det)
 
     def warp(self, image: Image.Image, size: tuple[int, int]) -> Image.Image:
-        """Resample into a transparent RGBA image of `size`; alpha is premultiplied while resampling so edges stay clean.
+        """Resample into a transparent RGBA image of `size`; alpha is premultiplied while resampling so edges stay clean, and a shrink of 2 or more averages blocks first so thin lines do not alias.
 
         >>> out = Affine.translate(1.5, 0).warp(Image.new("RGBA", (4, 4), (255, 0, 0, 255)), (8, 4))
         >>> (out.size, out.getpixel((0, 0))[3], out.getpixel((7, 0))[3])
         ((8, 4), 0, 0)
         """
-        inv = self.inverse()
         pre = image.convert("RGBa")
+        factor = int(1 / math.sqrt(abs(self.a * self.e - self.b * self.d))) if self.a * self.e - self.b * self.d else 1
+        m = self
+        if factor >= 2:                      # shrinking by 2 or more: average blocks first, or the resampling aliases
+            pre = pre.reduce(factor)
+            m = Affine.scale(factor).then(self)
+        inv = m.inverse()
         out = pre.transform(size, Image.Transform.AFFINE, (inv.a, inv.b, inv.c, inv.d, inv.e, inv.f), Image.Resampling.BICUBIC)
         return out.convert("RGBA")

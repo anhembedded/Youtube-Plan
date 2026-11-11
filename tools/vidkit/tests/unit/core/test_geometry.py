@@ -1,3 +1,4 @@
+import statistics
 import unittest
 
 from PIL import Image
@@ -29,7 +30,24 @@ class TestAffine(unittest.TestCase):
             Affine(0, 0, 0, 0, 0, 0).inverse()
 
 
+class TestShrink(unittest.TestCase):
+    def test_shrinking_thin_stripes_does_not_alias(self):
+        """A photo much larger than the frame must not shimmer: 1-pixel stripes shrunk by 0.36 average to a flat grey, not a moire."""
+        stripes = Image.new("RGBA", (3000, 40), (0, 0, 0, 255))
+        for x in range(0, 3000, 2):
+            stripes.paste((255, 255, 255, 255), (x, 0, x + 1, 40))
+        out = Affine.scale(0.36).warp(stripes, (1080, 20)).convert("L")
+        spread = statistics.pstdev([out.getpixel((x, 5)) for x in range(1080)])
+        self.assertLess(spread, 5.0, spread)
+
+
 class TestComposition(unittest.TestCase):
+    def test_unusable_compositions_are_refused_with_a_fix(self):
+        for args in ((0, 1920, 30, 2.0), (1081, 1920, 30, 2.0), (1080, 1920, 0, 2.0), (1080, 1920, 30, 0.0)):
+            with self.assertRaises(VidkitError) as cm:
+                Composition(*args)
+            self.assertIn("fix:", str(cm.exception))
+
     def test_composition_frame_count_and_time(self):
         """VK-03: two seconds at 30 fps are 60 frames and frame 45 is at 1.5 s."""
         c = Composition(1080, 1920, 30, 2.0)

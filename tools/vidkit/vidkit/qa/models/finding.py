@@ -20,6 +20,7 @@ class Finding:
     scene: str | None = None
     second: float | None = None
     severity: str = "error"
+    file: str | None = None
 
 
 class LintFailed(VidkitError):

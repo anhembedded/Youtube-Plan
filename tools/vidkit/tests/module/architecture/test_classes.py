@@ -4,50 +4,63 @@ import importlib
 import inspect
 import unittest
 
-from tests.module.architecture.source_tree import LAYERS, MODULES, PKG, py_files
+from tests.module.architecture.source_tree import LAYERS, MODULES, PKG, all_classdefs, py_files, trees
 
 MAX_FUNCTION_LINES = 40     # set at M0 from the measured code (longest function 22 lines); only ever lowered
 
-# VK-49: the only classes that may be concrete-only. Adding to this list needs the owner (D-072).
+# VK-49: the only classes that may be concrete-only, keyed `module.Class`. Adding to this list needs the owner (D-072).
 DATA_ALLOWLIST = {
-    "Composition": "immutable value", "Rect": "immutable value", "Picture": "immutable value", "Theme": "immutable value",
-    "MediaFacts": "immutable value", "Ctx": "immutable value", "NicheProfile": "immutable value", "SingleObjectRequest": "immutable value",
-    "BuildRequest": "immutable value", "BuildResult": "immutable value", "Dependencies": "immutable value", "Finding": "immutable value",
-    "VidkitError": "exception", "AssetError": "exception", "FontNotFound": "exception", "ImageTooLarge": "exception",
-    "MediaError": "exception", "LintFailed": "exception",
+    "core.Composition": "immutable value", "core.Picture": "immutable value", "core.Theme": "immutable value",
+    "core.MediaFacts": "immutable value", "core.Ctx": "immutable value", "niche.NicheProfile": "immutable value",
+    "niche.SingleObjectRequest": "immutable value", "project.BuildRequest": "immutable value", "project.BuildResult": "immutable value",
+    "project.Dependencies": "immutable value", "qa.Finding": "immutable value",
+    "core.VidkitError": "exception", "assets.AssetError": "exception", "assets.FontNotFound": "exception",
+    "assets.ImageTooLarge": "exception", "media.MediaError": "exception", "qa.LintFailed": "exception",
 }
 
 
 def classes_in(layer):
-    """Yield (module, file, class) for every class defined in `<module>/<layer>/`."""
+    """Yield (module, file, class) for every class defined in `<module>/<layer>/`; a class defined anywhere but the top level fails."""
     for m in MODULES:
         for f in py_files(PKG / m / layer):
             if f.name == "__init__.py":
                 continue
             name = ".".join(f.relative_to(PKG.parent).with_suffix("").parts)
             mod = importlib.import_module(name)
-            for _, c in inspect.getmembers(mod, inspect.isclass):
-                if c.__module__ == name:
-                    yield m, f, c
+            for node, top in all_classdefs(ast.parse(f.read_text(encoding="utf-8"))):
+                assert top, f"{f}: class {node.name} must be defined at the top level of the file"
+                yield m, f, getattr(mod, node.name)
 
 
 class TestAbstractByDefault(unittest.TestCase):
+    def test_no_class_is_defined_inside_a_function_or_class(self):
+        for path, tree in trees():
+            for node, top in all_classdefs(tree):
+                self.assertTrue(top, f"{path}: nested class {node.name}")
+
     def test_every_behaviour_class_is_abstract_with_implementation_and_exceptions_listed(self):
-        """VK-49: contracts hold abstract classes, impl classes implement one, models hold only listed values and errors."""
+        """VK-49: contracts hold abstract classes with abstract methods, impl classes are concrete and implement one, models hold only
+        listed values and errors."""
         abstract = []
         for m, f, c in classes_in("contracts"):
             self.assertTrue(inspect.isabstract(c), f"{f}: {c.__name__} in contracts/ must be abstract")
+            self.assertTrue(issubclass(c, __import__("abc").ABC), f"{f}: {c.__name__} must derive from abc.ABC (not Protocol)")
             abstract.append(c)
         self.assertTrue(abstract)
         for m, f, c in classes_in("impl"):
+            self.assertFalse(inspect.isabstract(c), f"{f}: {c.__name__} in impl/ must be concrete")
             self.assertTrue(any(issubclass(c, a) and c is not a for a in abstract), f"{f}: {c.__name__} implements no abstract class")
+        seen = set()
         for m, f, c in classes_in("models"):
+            key = f"{m}.{c.__name__}"
+            seen.add(key)
             is_value = dataclasses.is_dataclass(c) and c.__dataclass_params__.frozen
             self.assertTrue(is_value or issubclass(c, Exception), f"{f}: {c.__name__} in models/ must be a frozen dataclass or an exception")
-            self.assertIn(c.__name__, DATA_ALLOWLIST, f"{c.__name__} is concrete-only and not in the exception list (needs the owner)")
+            self.assertIn(key, DATA_ALLOWLIST, f"{key} is concrete-only and not in the exception list (needs the owner)")
+        self.assertEqual(set(DATA_ALLOWLIST) - seen, set(), "an allowlist entry no longer exists: remove it")
 
-    def test_public_api_has_docstring_with_runnable_example(self):
-        """VK-40: every public name has a docstring with a `>>>` example, and every example in the package runs."""
+    def test_public_api_has_docstring_with_example_and_all_examples_run(self):
+        """VK-40: every public class and function has a docstring with a `>>>` example (presence), and every example in the package runs."""
         import doctest
         import pkgutil
         failed = 0
@@ -64,8 +77,8 @@ class TestAbstractByDefault(unittest.TestCase):
 
 
 class TestLayout(unittest.TestCase):
-    def test_layout_one_level_per_directory_and_400_lines(self):
-        """VK-50: a module root holds only __init__.py; sub-folders are contracts, models or impl; no file is over 400 lines."""
+    def test_layout_one_level_per_directory_and_size_limits(self):
+        """VK-50: a module root holds only __init__.py; sub-folders are contracts, models or impl; no file is over 400 lines, no function over 40."""
         for m in MODULES:
             root = PKG / m
             self.assertEqual(sorted(p.name for p in root.glob("*.py")), ["__init__.py"], f"{m}: the module root must hold only __init__.py")

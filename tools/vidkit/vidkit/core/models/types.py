@@ -9,7 +9,9 @@ from dataclasses import dataclass
 
 from PIL import Image
 
-__all__ = ["Frame", "Colour", "Composition", "Rect", "Picture", "Theme", "MediaFacts"]
+from .errors import VidkitError
+
+__all__ = ["Frame", "Colour", "Composition", "Picture", "Theme", "MediaFacts"]
 
 Frame = Image.Image
 Colour = tuple[int, int, int]
@@ -28,6 +30,12 @@ class Composition:
     fps: int
     seconds: float
 
+    def __post_init__(self) -> None:
+        if self.width < 2 or self.height < 2 or self.width % 2 or self.height % 2:
+            raise VidkitError(f"size {self.width}x{self.height} is not usable", fix="use an even width and height of at least 2")
+        if self.fps < 1 or self.seconds <= 0:
+            raise VidkitError(f"fps {self.fps} and length {self.seconds} s are not usable", fix="use fps of at least 1 and a length above 0")
+
     @property
     def frames(self) -> int:
         return round(self.seconds * self.fps)
@@ -38,31 +46,6 @@ class Composition:
 
     def time_of(self, i: int) -> float:
         return i / self.fps
-
-
-@dataclass(frozen=True)
-class Rect:
-    """A rectangle in pixels with float edges.
-
-    >>> Rect(0, 0, 10.5, 4).width
-    10.5
-    """
-    x0: float
-    y0: float
-    x1: float
-    y1: float
-
-    def __post_init__(self) -> None:
-        if self.x1 < self.x0 or self.y1 < self.y0:
-            raise ValueError("Rect needs x1 >= x0 and y1 >= y0")
-
-    @property
-    def width(self) -> float:
-        return self.x1 - self.x0
-
-    @property
-    def height(self) -> float:
-        return self.y1 - self.y0
 
 
 @dataclass(frozen=True)

@@ -1,18 +1,19 @@
 import os
+import subprocess
+import sys
 import tempfile
 import unittest
 from pathlib import Path
 
-from PIL import Image, ImageChops, ImageFont, ImageStat
+from PIL import Image, ImageFont
 
 from tests.fakes.doubles import SMALL, make_ctx, make_picture
-from vidkit.assets import FileFontSource
 from vidkit.core import PillowCanvas, PillowTextRenderer
-from vidkit.fx import ImageLayer, SourceLineLayer, TextLayer
+from vidkit.fx import ImageLayer, MicroPush, SourceLineLayer, TextLayer
 from vidkit.scene import LayeredScene
 
 GOLDEN = Path(__file__).parent / "golden"
-GOLDEN_TOLERANCE_MEAN = 2.0   # mean absolute difference per channel; provisional for the skeleton, fixed at EPIC-009R, only ever tightened
+ROOT = Path(__file__).resolve().parents[2]           # tools/vidkit
 
 
 def golden_scene():
@@ -29,20 +30,25 @@ class TestRegressions(unittest.TestCase):
         self.assertTrue(all(p[3] == 255 for p in canvas.image.getdata()))
 
     def test_regression_font_found_from_other_working_directory(self):
-        """The build on the owner's Windows machine did not find Be Vietnam Pro (SPEC VK-18): the lookup must not depend on the working directory."""
-        old = os.getcwd()
-        try:
-            os.chdir(tempfile.mkdtemp())
-            FileFontSource("BeVietnamPro").load(20)
-        finally:
-            os.chdir(old)
+        """The build on the owner's Windows machine did not find Be Vietnam Pro (SPEC VK-18). A fresh process started in an unrelated folder must
+        still find the font: the lookup follows the location of the code, never the working directory."""
+        code = "from vidkit.assets import FileFontSource; print(FileFontSource('BeVietnamPro').load(20).size)"
+        with tempfile.TemporaryDirectory() as tmp:
+            run = subprocess.run([sys.executable, "-c", code], cwd=tmp, capture_output=True, text=True, env={**os.environ, "PYTHONPATH": str(ROOT)})
+        self.assertEqual((run.returncode, run.stdout.strip()), (0, "20"), run.stderr)
 
     def test_regression_golden_mid_and_last_frame(self):
-        """VK-29: frames 45 and 59 of the skeleton scene match the stored golden frames (past output stays the same)."""
+        """VK-29: frames 45 and 59 of the skeleton scene equal the stored golden frames exactly on this machine (past output stays the same),
+        and the test can fail: a scene without the caption, without the source line, or without the push gives different frames."""
         scene = golden_scene()
+        variants = {
+            "caption": LayeredScene("SC-1", SMALL, scene.layers[:2]),
+            "source line": LayeredScene("SC-1", SMALL, (scene.layers[0], scene.layers[2])),
+            "push": LayeredScene("SC-1", SMALL, (ImageLayer(make_picture(), (0.0, 2.0), "The Met", MicroPush(0.0)),) + scene.layers[1:]),
+        }
         for i in (45, 59):
             frame = scene.frame(SMALL.time_of(i), make_ctx()).convert("RGB")
             expected = Image.open(GOLDEN / f"frame_{i}.png").convert("RGB")
-            self.assertEqual(frame.size, expected.size)
-            mean = sum(ImageStat.Stat(ImageChops.difference(frame, expected)).mean) / 3
-            self.assertLessEqual(mean, GOLDEN_TOLERANCE_MEAN, f"frame {i} differs from the golden frame by {mean:.2f}")
+            self.assertEqual(frame.tobytes(), expected.tobytes(), f"frame {i} differs from the golden frame")
+            for name, other in variants.items():
+                self.assertNotEqual(other.frame(SMALL.time_of(i), make_ctx()).convert("RGB").tobytes(), expected.tobytes(), f"golden cannot see: {name}")

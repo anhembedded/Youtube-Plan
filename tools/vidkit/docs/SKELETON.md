@@ -33,7 +33,6 @@ Chỉ những gì lát cắt cần. EPIC-009A sẽ mở rộng và chốt chính
 | :--- | :--- | :--- |
 | `Frame` | ảnh RGBA của Pillow, 1080 × 1920 | Alpha thẳng (không nhân trước), sRGB 8 bit, gốc ở góc trên trái, y hướng xuống |
 | `Composition` | rộng, cao, fps, số giây | Khung `i` ứng với `t = i / fps`; số khung của cảnh bằng làm tròn của `giây × fps` |
-| `Rect` | `x0, y0, x1, y1` số thực, điểm ảnh | `x1 ≥ x0`, `y1 ≥ y0` |
 | `Affine` | sáu hệ số số thực, chỉ dịch và co giãn | Không làm tròn giữa các khung (VK-04) |
 | `Picture` | ảnh RGBA và màu nền (RGB) | Do cổng `ImageSource` trả về; khai báo ở `core` để `assets` tạo ra được mà không nhập `niche`; không mang chuỗi nguồn (chuỗi nguồn do `niche` gắn vào lớp ảnh từ tham số `--source`) |
 | `Theme` | bảng màu, tên font, vùng an toàn | Kiểu giá trị thuần khai báo ở `core`; `niche` chuyển `NicheProfile` thành `Theme` |
@@ -45,7 +44,7 @@ Chỉ những gì lát cắt cần. EPIC-009A sẽ mở rộng và chốt chính
 
 | Mô-đun | Thật trong skeleton | Giả hoặc chưa làm | Nâng cấp ở |
 | :--- | :--- | :--- | :--- |
-| `core` | `Rect`, `Affine` (dịch, co giãn), ghép lớp RGBA không để lỗ, chữ vẽ trên lớp trong suốt, `ease`, cổng `FontSource` và `Reporter` | Camera nhiều khóa, lò xo, xoay, vùng an toàn đầy đủ | EPIC-009B |
+| `core` | `Affine` (dịch, co giãn, tự lấy trung bình khối khi thu nhỏ từ 2 lần trở lên), ghép lớp RGBA không để lỗ, chữ vẽ trên lớp trong suốt, cổng `FontSource` và `Reporter` | Camera nhiều khóa, lò xo, xoay, vùng an toàn đầy đủ | EPIC-009B |
 | `scene` | `Composition`; giao diện `Layer` chỉ với `kind` (`image`, `text` hoặc `source_line`), `span` (khoảng thời gian), `source` (chuỗi nguồn của lớp ảnh), `text` (chuỗi của lớp dòng nguồn) và `draw(canvas, t, ctx)`; `Scene.frame(t, ctx)` | `bounds`, `moving`, `min_luma`, sổ đăng ký hiệu ứng, `Sequence`, `Transition`, `FnLayer`, mốc theo phụ đề | EPIC-009C |
 | `fx` | `FX-01` (đẩy chậm), lớp ảnh, lớp chữ, lớp dòng nguồn | `FX-02` đến `FX-10`, chuyển cảnh | EPIC-009D |
 | `assets` | Tìm font Be Vietnam Pro từ thư mục repo (VK-18); nạp ảnh, đo màu nền ảnh (tạm: trung bình bốn góc), từ chối tệp trên 50 MiB (VK-19) | Bản đồ, sổ `VA-nn`, `SFX-nn`, `BGM-nn` | EPIC-009F |
@@ -77,7 +76,7 @@ Mỗi mô-đun có `contracts/` (lớp trừu tượng), `models/` (kiểu giá 
 
 | Mô-đun | Lớp trừu tượng (`contracts/`) | Cài đặt (`impl/`) | Kiểu giá trị và lỗi (`models/`) |
 | :--- | :--- | :--- | :--- |
-| `core` | `Transform`, `Canvas`, `TextRenderer`, `FontSource`, `Reporter` | `Affine`, `PillowCanvas`, `PillowTextRenderer` | `Composition`, `Rect`, `Picture`, `Theme`, `MediaFacts`, `Ctx`, `VidkitError` |
+| `core` | `Transform`, `Canvas`, `TextRenderer`, `FontSource`, `Reporter` | `Affine`, `PillowCanvas`, `PillowTextRenderer` | `Composition`, `Picture`, `Theme`, `MediaFacts`, `Ctx`, `VidkitError` |
 | `scene` | `Layer`, `Scene` | `LayeredScene` | không có |
 | `fx` | `Motion` | `MicroPush`, `ImageLayer`, `TextLayer`, `SourceLineLayer` | không có |
 | `assets` | không khai báo cổng riêng | `FileFontSource` (cài `FontSource`), `ImageStore` (cài `ImageSource` của `niche`) | `AssetError` và các lỗi con |
@@ -86,9 +85,13 @@ Mỗi mô-đun có `contracts/` (lớp trừu tượng), `models/` (kiểu giá 
 | `render` | `Encoder`, `SceneRenderer` | `FrameSceneRenderer` | không có |
 | `qa` | `MediaProbe`, `LintRule`, `Linter` | `SourceLineRule`, `RuleLinter`, `FactsChecker` | `Finding`, `LintFailed` |
 | `niche` | `ImageSource`, `UseCase` | `SingleObjectUseCase` | `NicheProfile`, `SingleObjectRequest` |
-| `project` | `Clock`, `ManifestWriter`, `ClipBuilder` | `SystemClock`, `ConsoleReporter`, `JsonManifestWriter`, `StandardClipBuilder` | `BuildRequest`, `Dependencies` |
+| `project` | `Clock`, `ManifestWriter`, `ClipBuilder` | `SystemClock`, `ConsoleReporter` (tệp riêng), `JsonManifestWriter`, `StandardClipBuilder` | `BuildRequest`, `Dependencies` |
 
 Hai ca test mới ở tầng module (kiến trúc): `test_every_behaviour_class_is_abstract_with_implementation_and_exceptions_listed` (VK-49) và `test_layout_one_level_per_directory_and_400_lines` (VK-50). Các lớp trừu tượng nêu ở bảng thay các mục "cổng" ở §4; các mục §4 giữ nguyên vai trò, chỉ đổi dạng thành lớp trừu tượng. Vì cổng là lớp trừu tượng, `assets` nhập `niche` và `media` nhập `render`, `qa` để cài chúng (SAD §4 đã đổi chiều mũi tên). Khi dựng, `Theme` bỏ trường tên font (`FileFontSource` nhận họ font từ `NicheProfile`), `Ctx` thêm `TextRenderer`, `Layer.text` là chuỗi lớp hiển thị (rỗng với lớp ảnh).
+
+## 4c. Thay đổi so với thiết kế khi dựng (EPIC-009Y)
+Điều thiết kế chưa nêu hoặc nêu khác, đã sửa trong mã và ghi ở đây: `Rect` và `ease` bỏ khỏi skeleton (chưa có nơi dùng, để EPIC-009B); `Composition` từ chối kích thước lẻ hay không dương (lỗi có cách sửa); `Affine.warp` lấy trung bình khối trước khi thu nhỏ từ 2 lần (ảnh lớn hơn khung nhiều không bị nhấp nháy); `ImageStore` biến mọi lỗi đọc ảnh thành `AssetError` nêu tên tệp; `Finding` có trường `file`; bộ mã hóa dọn tệp dở khi nguồn khung lỗi; `ffprobe` lỗi dữ liệu thành `MediaError`; thư mục đầu ra có thêm `silence.wav` ngoài `skeleton.mp4` và manifest; chữ rộng hơn khung bị cắt mà chưa cảnh báo (VK-08 để EPIC-009I).
+Ảnh vàng so từng byte trên cùng một máy (không dung sai) và test có kiểm khả năng phát hiện: bỏ chữ, bỏ dòng nguồn hoặc bỏ đẩy chậm đều làm khung khác. Kiểm doctest (VK-40) hiện kiểm có ví dụ `>>>` ở mọi tên công khai và mọi ví dụ chạy được; chưa phân biệt ví dụ mô tả hành vi với ví dụ chỉ in tên thuộc tính, và nhiều ví dụ của lớp trừu tượng chỉ in `__abstractmethods__`. Phông chữ của `assets` nằm ở `Docs/Resources/Fonts` của repo, nên chép riêng `tools/vidkit/` ra ngoài repo thì các ví dụ của `assets` sẽ không chạy (VK-18 theo thiết kế).
 
 ## 5. Kế hoạch test của lát cắt
 Bốn thư mục trong `tools/vidkit/tests/` (quy tắc mã §3). Tên ca kiểm là tên dự kiến.

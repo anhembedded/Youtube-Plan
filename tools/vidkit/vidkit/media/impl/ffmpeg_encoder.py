@@ -47,6 +47,11 @@ class FfmpegEncoder(Encoder):
                 proc.stdin.write(raw)
         except BrokenPipeError:
             pass
+        except BaseException:
+            proc.kill()
+            proc.wait()
+            Path(out).unlink(missing_ok=True)       # no half-written video is left behind
+            raise
         finally:
             proc.stdin.close()
         err = proc.stderr.read().decode(errors="replace")

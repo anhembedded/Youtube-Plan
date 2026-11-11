@@ -17,11 +17,10 @@ from ..models.build import BuildRequest
 from ..models.dependencies import Dependencies
 from .json_manifest_writer import JsonManifestWriter
 from .standard_clip_builder import StandardClipBuilder
-from .system_clock import ConsoleReporter, SystemClock
+from .console_reporter import ConsoleReporter
+from .system_clock import SystemClock
 
 __all__ = ["compose", "main"]
-
-SKELETON_PROFILE = NicheProfile("skeleton", "BeVietnamPro")
 
 
 def compose() -> StandardClipBuilder:
@@ -30,8 +29,8 @@ def compose() -> StandardClipBuilder:
     >>> compose().build.__name__
     'build'
     """
-    clock, probe = SystemClock(), FfprobeProbe()
-    ctx = Ctx(SKELETON_PROFILE.to_theme(), FileFontSource(SKELETON_PROFILE.font_family), ConsoleReporter(), PillowTextRenderer())
+    clock, probe, profile = SystemClock(), FfprobeProbe(), NicheProfile("skeleton", "BeVietnamPro")
+    ctx = Ctx(profile.to_theme(), FileFontSource(profile.font_family), ConsoleReporter(), PillowTextRenderer())
     return StandardClipBuilder(Dependencies(ctx, ImageStore(), SingleObjectUseCase(), RuleLinter((SourceLineRule(),)), FrameSceneRenderer(),
                                             FfmpegEncoder(), WaveTrackWriter(), ProbeFactsChecker(probe), probe, JsonManifestWriter(clock)))
 
@@ -39,8 +38,9 @@ def compose() -> StandardClipBuilder:
 def main(argv: list[str] | None = None) -> int:
     """`python -m vidkit build --image A --caption B --source C --out D`; returns the exit code.
 
-    >>> main(["--help"]) if False else 0
-    0
+    >>> import tempfile
+    >>> main(["build", "--image", "/nonexistent.png", "--caption", "a", "--source", "b", "--out", tempfile.mkdtemp()])
+    1
     """
     parser = argparse.ArgumentParser(prog="vidkit")
     sub = parser.add_subparsers(dest="command", required=True)

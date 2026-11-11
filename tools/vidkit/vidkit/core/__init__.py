@@ -9,7 +9,7 @@ from .impl.pillow_canvas import PillowCanvas
 from .impl.pillow_text import PillowTextRenderer
 from .models.ctx import Ctx
 from .models.errors import VidkitError
-from .models.types import Colour, Composition, Frame, MediaFacts, Picture, Rect, Theme
+from .models.types import Colour, Composition, Frame, MediaFacts, Picture, Theme
 
 __all__ = ["Affine", "Canvas", "Colour", "Composition", "Ctx", "FontSource", "Frame", "MediaFacts", "Picture", "PillowCanvas",
-           "PillowTextRenderer", "Rect", "Reporter", "TextRenderer", "Theme", "Transform", "VidkitError"]
+           "PillowTextRenderer", "Reporter", "TextRenderer", "Theme", "Transform", "VidkitError"]

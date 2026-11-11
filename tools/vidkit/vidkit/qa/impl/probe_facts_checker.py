@@ -25,11 +25,11 @@ class ProbeFactsChecker(FactsChecker):
         f = self._probe.facts(path)
         out: list[Finding] = []
         if (f.width, f.height) != composition.size:
-            out.append(Finding("FACT-SIZE", f"size is {f.width}x{f.height}, expected {composition.width}x{composition.height}", str(path)))
+            out.append(Finding("FACT-SIZE", f"size is {f.width}x{f.height}, expected {composition.width}x{composition.height}", file=str(path)))
         if abs(f.fps - composition.fps) > 0.01:
-            out.append(Finding("FACT-FPS", f"fps is {f.fps}, expected {composition.fps}", str(path)))
+            out.append(Finding("FACT-FPS", f"fps is {f.fps}, expected {composition.fps}", file=str(path)))
         if abs(f.duration - composition.seconds) > self._tol / composition.fps:
-            out.append(Finding("FACT-DURATION", f"duration is {f.duration:.3f} s, expected {composition.seconds} s", str(path)))
+            out.append(Finding("FACT-DURATION", f"duration is {f.duration:.3f} s, expected {composition.seconds} s", file=str(path)))
         if f.video_streams != 1 or f.audio_streams != 1:
-            out.append(Finding("FACT-STREAMS", f"{f.video_streams} video and {f.audio_streams} audio streams, expected 1 and 1", str(path)))
+            out.append(Finding("FACT-STREAMS", f"{f.video_streams} video and {f.audio_streams} audio streams, expected 1 and 1", file=str(path)))
         return out
