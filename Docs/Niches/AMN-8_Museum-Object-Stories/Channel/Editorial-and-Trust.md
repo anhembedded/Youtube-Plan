@@ -117,3 +117,8 @@
 4. **Chủ đề nhạy cảm** (chiến tranh, tôn giáo): câu hỏi trung lập, hỏi về nơi chốn, ký ức hay cách đọc tư liệu, không gợi tranh cãi chọn phe (`PB-29` của video 05).
 5. **Bình luận ghim** đoạn 1 nói lại ý đó bằng chữ khác (`AX-9`); bản tiếng Việt có câu tương ứng viết lại, không dịch từng chữ.
 6. **Kiểm:** vòng kiểm kịch bản kiểm điều 1 đến 4; đo bằng bình luận trên 1.000 lượt xem, nhóm theo kiểu câu hỏi.
+
+### 7.1. Bổ sung của [D-061](../../../Decisions/D-061_amn8-closing-promise-and-follow-line.md) (từ video 07)
+- **Câu hỏi cuối** chọn sao cho người xem nói về chính mình (vật của họ, nơi của họ, quan điểm của họ), không chọn phe chính trị; vẫn không có chữ "comment", "like", "subscribe".
+- **Dòng kết của kênh:** một cảnh ngắn sau câu hỏi (khoảng 8 giây lời đọc rồi thẻ nguồn 4 giây): một câu lời hứa thật của kênh (ảnh bảo tàng thật, mọi điều có nguồn, mỗi video một cổ vật và một điều ít ai thấy) rồi một lời mời "follow". Không hứa lịch đăng hay lượng.
+- **Đo:** bình luận và follow trên 1.000 lượt xem, tách theo nền tảng; nếu Facebook Reels hạ hiển thị so với video trước thì bỏ lời mời ở bản Reels.

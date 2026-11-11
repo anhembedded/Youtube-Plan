@@ -221,6 +221,7 @@ Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nh�
 | D-058 | AMN-8: video 07 là khung nỏ Cleveland `1947.3` (Superseded bởi D-059) — [chi tiết](Decisions/D-058_amn8-video07-crossbow-support.md) | R-14, R-15, R-16, D-056 | Superseded | 2026-11-11 |
 | D-059 | AMN-8: video 07 là nữ nhạc công đàn hạc Đường Cleveland `1931.450` (Superseded bởi D-060) — [chi tiết](Decisions/D-059_amn8-video07-tang-harpist.md) | R-14, R-15, R-16, D-056 | Superseded | 2026-11-11 |
 | D-060 | AMN-8: video 07 về Việt Nam, đoản kiếm Đông Sơn của Met `2000.139` — [chi tiết](Decisions/D-060_amn8-video07-dong-son-sword.md) | R-14, R-15, R-16, D-051, D-054, D-056 | Accepted | 2026-11-11 |
+| D-061 | AMN-8: câu hỏi cuối cho người xem thể hiện mình, dòng kết có lời hứa kênh và lời mời follow (bổ sung CH-12) — [chi tiết](Decisions/D-061_amn8-closing-promise-and-follow-line.md) | A12, A21, R-12, KPI-3, AX-8, AX-9, D-054 | Accepted | 2026-11-11 |
 | D-049 | AMN-8: thử lời mời tương tác trong video, xen kẽ có và không có, từ video kế tiếp — [chi tiết](Decisions/D-049_amn8-cta-ab-test.md) | A12, A21, R-12, KPI-3, KPI-4 | Accepted | 2026-11-10 |
 | D-020 | Dùng ảnh di tích Đồng Dương trong sách Parmentier 1918 (miền công cộng) cho video thử của AMN-8 — [chi tiết](Decisions/D-020_use-public-domain-parmentier-1918-photos.md) | Gate 3, C1, C7 | Accepted (dòng ghi nguồn đổi theo D-027) | 2026-11-04 |
 

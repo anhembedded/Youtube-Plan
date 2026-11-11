@@ -6,7 +6,7 @@
 | Status | Draft — lập theo [D-060](../../../../Decisions/D-060_amn8-video07-dong-son-sword.md) trước khi viết dữ kiện và kịch bản |
 | Task | [EPIC-006O](../../../../../Tasks/epics/EPIC-006_derisk-museum-object-stories/incomplete/EPIC-006O_pilot-07-dong-son-sword.md); nhóm có câu mời bình luận tinh tế ([D-054](../../../../Decisions/D-054_amn8-subtle-comment-prompt-every-video.md)); dựng cục bộ ([D-056](../../../../Decisions/D-056_amn8-local-build-no-video-in-git.md)) |
 | Subject | *Short Sword*, The Metropolitan Museum of Art **`2000.139`**, văn hóa Đông Sơn (Việt Nam), ca. TK 5 đến TK 2 TCN, đồng và sắt, dài 61 cm, tên miền công cộng ([SRC-329](Sources.md)) |
-| Next step | Kịch bản 0.3 song ngữ sau hai vòng kiểm độc lập; owner đọc to và duyệt. Rủi ro còn lại (PB-1, PB-30): kịch bản bám thứ tự câu của Met và chỉ có một nguồn riêng cho thanh kiếm; owner dán thêm nguồn hoặc chấp nhận mức "chỉ lời Met" (D-060) ([D-053](../../../../Decisions/D-053_amn8-script-stage-vi-review-facts-comment.md), [D-055](../../../../Decisions/D-055_amn8-voice-first-narration-and-owner-read-aloud.md)) |
+| Next step | Kịch bản 0.4 (theo D-061: câu hỏi cuối mới, SC-8 lời hứa và follow) cần kiểm độc lập phần mới; owner đọc to và duyệt. Rủi ro còn lại (PB-1, PB-30): kịch bản bám thứ tự câu của Met và chỉ có một nguồn riêng cho thanh kiếm; owner dán thêm nguồn hoặc chấp nhận mức "chỉ lời Met" (D-060) ([D-053](../../../../Decisions/D-053_amn8-script-stage-vi-review-facts-comment.md), [D-055](../../../../Decisions/D-055_amn8-voice-first-narration-and-owner-read-aloud.md)) |
 
 **Hiện vật của video này:** *Short Sword*, Met `2000.139`: chuôi đồng thon đúc hoa văn xoắn ốc nối nhau, lưỡi sắt cong; Met viết chuôi hình này với hoa văn này "chưa từng có tiền lệ", loại kiếm có vẻ chỉ bản địa ở vùng này, và kiếm chuôi rất giống (không bằng đồng) còn dùng ở Việt Nam, đặc trưng ở Thái Lan đến thế kỷ 19, cho thấy một sự liên tục hơn hai nghìn năm. Nhập Met 2000 (Rogers Fund); dùng theo nới đồ Đông Sơn ở D-051. Ảnh: `images/VA-01` (4.000 × 2.627 px, màu, nền xám) và `images/VA-02` (1.676 × 1.248 px, đen trắng, tư liệu cũ), tên miền công cộng.
 
@@ -41,7 +41,8 @@ Trạng thái: Met, Partly, Not yet, Waiting. Tách **1.1. Quy tắc cố địn
 | PB-13 | Owner ghi số phút từng khâu của mình; trợ lý ghi thời gian máy chạy | R-18, KPI-7, C3 (D-032) | [Results §1, §2](Results.md) | Waiting: chờ owner báo số phút |
 | PB-14 | Giọng AI nằm trong gói ElevenLabs đã duyệt (Nichalia Schwartz, Eleven v4, D-025) | R-4, C2, DS-5 (D-006, D-025), CH-8 | Số ký tự kịch bản | Not yet |
 | PB-15 | Kiểm 2 lăng kính (dữ kiện & chính sách; người xem & biên tập) tối đa 2 vòng trước khi owner xem (tự kiểm theo D-041) | R-17, C5 c, D-035, D-041, CH-7 | S-2 §9, §10 | Not yet |
-| PB-16 | Câu mời bình luận tinh tế ở cảnh cuối (`CH-12`, D-054): một câu hỏi mở rút từ Insight, không chữ "comment", "like", "subscribe", không xin từ cụ thể, không chọn phe; bình luận ghim đoạn 1 nói lại ý đó; cả hai ngôn ngữ | KPI-3, A12, A21, R-12, AX-9 | Đọc SC-7 của S-2 và `vi/` | Not yet |
+| PB-16 | Câu hỏi cuối mời người xem nói về chính mình (`CH-12`, `D-054`, `D-061`): một câu hỏi mở rút từ Insight, không chữ "comment", "like", "subscribe", không xin từ cụ thể, không chọn phe; bình luận ghim đoạn 1 nói lại ý đó; cả hai ngôn ngữ | KPI-3, A12, A21, R-12, AX-9 | Đọc SC-7 của S-2 và `vi/` | Not yet |
+| PB-31 | **Dòng kết của kênh (`D-061`)**: SC-8 nói một lời hứa thật của kênh (ảnh bảo tàng thật, mọi điều có nguồn, mỗi video một cổ vật và một điều ít ai thấy) rồi một lời mời "follow"; không hứa lịch đăng; đúng với `CH-9`, `CH-3`; đo bình luận và follow trên 1.000 lượt xem, tách nền tảng | AX-8, AX-9, KPI-3, CH-3, CH-9, D-061 | Đọc SC-8 của S-2 và `vi/`; Results §3 | Not yet |
 | PB-17 | Giọng AI đọc đúng tên riêng bằng IPA; chỉ dùng thẻ giọng đã chấp nhận | R-8, KPI-2, AX-10, CH-8 | S-2 §3, §4 | Not yet |
 | PB-18 | Mọi tài nguyên có một dòng nguồn và giấy phép, mỗi cái một mã VA-n | C1, C7, DS-1 | S-2 §7 | Not yet |
 | PB-19 | Chữ nằm trong vùng an toàn `[120, 960]`; không che chi tiết đã khai báo bảo vệ | KPI-1, KPI-2, C5 e, C5 f, CH-8 | `segments.py check` | Not yet |
@@ -67,7 +68,7 @@ Trạng thái: Met, Partly, Not yet, Waiting. Tách **1.1. Quy tắc cố địn
 | :--- | :--- | :--- | :--- |
 | AX-1 | 0 đến 2 giây: cận chuôi kiếm với hoa văn xoắn ốc và một câu hỏi về vật này (SC-1 đến SC-2) | PB-3, PB-24 | KPI-1 |
 | AX-2 | Câu hỏi mở được trả lời ở giữa bài; không câu nghe như kết thúc trước 80% | PB-22 | Biểu đồ giữ người xem |
-| AX-3 | Đổi nhịp giữa cận chuôi, lưỡi, hoa văn, bản đồ Thanh Hóa, ảnh tư liệu, toàn cảnh (7 cảnh) | PB-6, PB-23 | Biểu đồ theo cảnh |
+| AX-3 | Đổi nhịp giữa cận chuôi, lưỡi, hoa văn, bản đồ Thanh Hóa, ảnh tư liệu, toàn cảnh (8 cảnh) | PB-6, PB-23 | Biểu đồ theo cảnh |
 | AX-4 | Không áp dụng ở bản 0.2: lời đọc không nói cỡ vật; thước 61 cm chỉ ghi trên thẻ cuối | PB-24 | KPI-4 |
 | AX-5 | Ngôi thứ hai, trò chuyện, nhịp câu đa dạng (D-034, D-055) | PB-23 | KPI-2 |
 | AX-6 | Điều lời nói hứa thì hình cho thấy | PB-24 | Kiểm trên bản dựng |
@@ -115,6 +116,6 @@ Trạng thái: Met, Partly, Not yet, Waiting. Tách **1.1. Quy tắc cố địn
 ## 3. Open points
 - **Nguồn thứ hai (2026-11-11):** chưa có cho chính thanh kiếm (trang Met chặn truy cập tự động, nay owner đã dán bản ghi; trang Roots của Singapore trả nội dung rỗng); xem PB-30 và [EPIC-006O](../../../../../Tasks/epics/EPIC-006_derisk-museum-object-stories/incomplete/EPIC-006O_pilot-07-dong-son-sword.md).
 - **Nơi khai quật:** Met nói "được cho là" Thanh Hóa; kịch bản nêu đúng mức đó.
-- **Tranh luận mở:** câu hỏi cảnh cuối là câu hỏi mở về hình dáng hay chất liệu (nối với Insight), không chọn phe, không bàn hồi hương.
+- **Tranh luận mở:** câu hỏi cảnh cuối là câu hỏi mở mời người xem nói về vật của mình (nối với Insight, D-061), không chọn phe, không bàn hồi hương.
 - Theo [D-041](../../../../Decisions/D-041_amn11-gate2-pass-to-derisk.md), các kiểm độc lập bằng trợ lý đã được owner chỉ định lại riêng cho kịch bản ([D-053](../../../../Decisions/D-053_amn8-script-stage-vi-review-facts-comment.md)).
 - Bản tiếng Việt (D-048): làm cùng kịch bản (D-053), ưu tiên vì bản tiếng Việt đang có view.

@@ -2,8 +2,8 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.3 (2026-11-11): sửa sau kiểm độc lập vòng 2 (câu hỏi cuối mới nối Insight: hình dáng hay chất liệu quan trọng hơn; nhãn trích đúng thứ tự Met; "characteristic of Thailand"; SC-4 gọn còn làng và Thanh Hóa; hai nhãn SC-5; VA-04 ghi bỏ) · 0.2: sửa sau kiểm độc lập vòng 1 (1 lỗi chặn, 3 mức cao, 8 mức vừa): giữ vế "up to this point" của Met, thẻ cuối ghi đúng "Vietnamese", nhãn SC-4 và SC-5 nói đúng điều hình cho thấy, câu hỏi cuối nối với Insight (hình dáng bền), "decorated" thay "covered", bỏ "hands once held" · 0.1: bản nháp đầu từ bản ghi Met do owner dán (`SRC-329`) |
-| Status | **Chờ owner đọc to và duyệt bản 0.3** (`D-053`, `D-055`); đã đủ hai vòng kiểm độc lập (`D-053`, `D-055`) |
+| Version | 0.4 (2026-11-11): theo owner (`D-061`): câu hỏi cuối mời người xem nói về vật của mình, thêm SC-8 lời hứa của kênh và lời mời follow; cần kiểm lại SC-7 và SC-8 · 0.3: sửa sau kiểm độc lập vòng 2 (câu hỏi cuối mới nối Insight: hình dáng hay chất liệu quan trọng hơn; nhãn trích đúng thứ tự Met; "characteristic of Thailand"; SC-4 gọn còn làng và Thanh Hóa; hai nhãn SC-5; VA-04 ghi bỏ) · 0.2: sửa sau kiểm độc lập vòng 1 (1 lỗi chặn, 3 mức cao, 8 mức vừa): giữ vế "up to this point" của Met, thẻ cuối ghi đúng "Vietnamese", nhãn SC-4 và SC-5 nói đúng điều hình cho thấy, câu hỏi cuối nối với Insight (hình dáng bền), "decorated" thay "covered", bỏ "hands once held" · 0.1: bản nháp đầu từ bản ghi Met do owner dán (`SRC-329`) |
+| Status | Nháp 0.4; kiểm độc lập SC-7 và SC-8 (phần mới), rồi owner đọc to (`D-053`, `D-055`) (`D-053`, `D-055`) |
 | Tests | R-14, R-15, R-16, R-17, A10, D-051, D-060 |
 | Brief | [Pilot-Brief.md](Pilot-Brief.md) |
 | Next step | Owner đọc to cả hai bản ([vi/S2_script_vi.md](vi/S2_script_vi.md)); owner đọc to cả hai bản |
@@ -45,9 +45,10 @@
 | SC-4 (C) | 34–50 | Dong Son is a village in northern Vietnam. Finds there in the nineteen twenties and thirties first drew Western archaeologists' attention to material like this. This sword is said to come from the same region, Thanh Hoa province. | `VA-03` (bản đồ `Natural Earth`, không biên giới, `D-022`): đánh dấu vùng Thanh Hóa; dòng nguồn `"The Metropolitan Museum of Art · 2000.139"`; nhãn `"SAID TO COME FROM: THANH HOA (THE MET)"` | F-4, F-5 |
 | SC-5 (I) | 50–65 | Swords with a very similar handle, though not of bronze, and the same blade shape were still in use in Vietnam in the nineteenth century. They were especially characteristic of Thailand. | `VA-02` (ảnh đen trắng của chính thanh kiếm này, tư liệu của Met) lia chậm; hai nhãn nối nhau: `"ARCHIVE PHOTO OF THIS SWORD · THE MET"` rồi `"SIMILAR SWORDS STILL USED IN THE 1800s (NOT SHOWN)"` | F-7 |
 | SC-6 (I) | 65–79 | The museum reads this as a continuity of more than two thousand years: the shape carried on, even when the material changed. | `VA-01` toàn cảnh, lùi êm; nhãn `"THE MET: 2,000+ YEARS OF CONTINUITY"` | F-8 |
-| SC-7 (A) | 79–95 | Next time you see an old blade, study the handle. In an object, which matters more: its shape, or its material? | `VA-01` lùi êm sang toàn cảnh (`79–91 s`), rồi hòa 4 giây sang thẻ nguồn hai lớp `VA-05`: `"SHORT SWORD"`, `"Bronze, iron · L 61 cm"`, `"Vietnamese, ca. 5th–2nd century BCE"`, `"The Metropolitan Museum of Art · 2000.139"`, đường tin cậy `CH-9` | F-8 |
+| SC-7 (A) | 79–91 | Next time you see an old blade, study the handle. What object of yours should still be recognised in two thousand years? | `VA-01` lùi êm sang toàn cảnh, giữ chuôi trong khung | F-8 |
+| SC-8 (A) | 91–99 | Objects of Asia: one artifact, one thing most people miss. Real museum photos, every claim sourced. Follow for the next one. | `VA-01` toàn cảnh hòa 4 giây (`99–103 s`) sang thẻ nguồn hai lớp `VA-05`: `"SHORT SWORD"`, `"Bronze, iron · L 61 cm"`, `"Vietnamese, ca. 5th–2nd century BCE"`, `"The Metropolitan Museum of Art · 2000.139"`, `"Script & fact-check: Objects of Asia team · Narration: AI voice"`, dòng `"Follow Objects of Asia"` (`CH-9`, `D-061`) | CH-9, CH-3 |
 
-*(Kiểm `CH-12`, D-054: câu hỏi cuối `"In an object, which matters more: its shape, or its material?"` gồm 11 từ, mở, nối với Insight (hình dáng đi tiếp dù chất liệu đổi, SC-6), đối tượng giống bản Việt; không nhắc "comment/like/subscribe", không chọn phe chính trị hay hồi hương.)*
+*(Kiểm `CH-12`, D-054, D-061: câu hỏi cuối `"What object of yours should still be recognised in two thousand years?"` gồm 12 từ, mở, nối với Insight (hình dáng đi tiếp, được nhận ra, SC-6), mời người xem nói về vật của chính họ; không nhắc "comment/like/subscribe", không chọn phe. Dòng kết SC-8 (D-061): lời hứa thật của kênh (`CH-9`, `CH-3`: ảnh bảo tàng thật, mọi điều có nguồn) rồi một lời mời "follow", không hứa lịch đăng.)*
 
 ## 3. Voice direction and pronunciation
 - **Giọng AI:** Nichalia Schwartz, model `Eleven v4`, tốc độ `1.0` (`D-025`). Điềm đạm, trang trọng, không giật gân (`PB-29`); SC-1 chậm rõ, SC-7 ngập ngừng nhẹ ở câu hỏi cuối.
@@ -69,7 +70,9 @@ Swords with a very similar handle, though not of bronze, and the same blade shap
 
 The museum reads this as a continuity of more than two thousand years: the shape carried on, even when the material changed.
 
-Next time you see an old blade, study the handle. In an object, which matters more: its shape, or its material?
+Next time you see an old blade, study the handle. What object of yours should still be recognised in two thousand years?
+
+Objects of Asia: one artifact, one thing most people miss. Real museum photos, every claim sourced. Follow for the next one.
 ```
 
 ## 5. On-screen text and captions
@@ -85,7 +88,7 @@ Next time you see an old blade, study the handle. In an object, which matters mo
 | VA-02 | Ảnh đen trắng tư liệu của Met (`1676 × 1248 px`): `images/VA-02_dong-son-short-sword-2000.139-2.jpg` | Met Open Access `2000.139` (`SRC-329`) | Public Domain | 2026-11-11 |
 | VA-04 | (bỏ: chưa từng cấp) | — | — | — |
 | VA-03 | Bản đồ vùng Thanh Hóa (không biên giới): `clips/VA-03_map-thanh-hoa.mp4` (chưa dựng) | `Natural Earth` (`D-022`) | Public Domain | — |
-| VA-05 | Thẻ nguồn hai lớp 4 giây cuối: dựng trong `segments.py` (`CH-9`, chưa dựng) | Tác phẩm tự vẽ | In-house | — |
+| VA-05 | Thẻ nguồn hai lớp 4 giây cuối, kèm dòng "Follow Objects of Asia": dựng trong `segments.py` (`CH-9`, chưa dựng) | Tác phẩm tự vẽ | In-house | — |
 
 ## 8. Export and publishing
 - Dọc `1080×1920`, `30 fps`, `H.264 High`, `bt709`, `< 50 MiB`, `c2pa = 0`; YouTube Shorts và Facebook Reels (`Publish-Pack.md`); bản tiếng Việt ở `vi/` cho TikTok (`D-048`), dựng cục bộ theo `D-056`, không để file `.mp4` trong Git.
@@ -102,3 +105,4 @@ Next time you see an old blade, study the handle. In an object, which matters mo
 | 1 | Biên tập cho tai (`edit-narration`, bản 0.1) | `NR-1` và `NR-5` xử lý; đã sửa mở câu SC-2, SC-3 và rút câu dài ở SC-4 (`claim same`) | Bản 0.1 |
 | 2 | Kiểm độc lập 2 lăng kính (phiên riêng, bản 0.1) | Sửa trước khi gửi owner: 1 lỗi chặn (B1 `unprecedented` bỏ "up to this point"), 3 mức cao (thẻ "Dong Son culture", nhãn SC-5, câu hỏi cuối), 8 mức vừa | Đã sửa thành bản 0.2 (xem Version); PB-1, PB-30 còn hở: kịch bản bám thứ tự câu của Met, owner quyết dán thêm nguồn hay chấp nhận mức "chỉ lời Met" (D-060) |
 | 3 | Kiểm độc lập 2 lăng kính vòng 2 (phiên riêng, bản 0.2) | Sửa trước khi gửi owner: 1 lỗi mức cao mới (câu hỏi cuối đưa ra ý chưa dựng), 8 mức vừa (nhãn trích sai thứ tự, "until the 1800s", "especially in Thailand", SC-4 nhiều ý, nhãn dài, đồng bộ), 7 mức nhẹ | Đã sửa thành bản 0.3 (xem Version); hết số vòng tối đa, bản 0.3 trình owner đọc to |
+| 4 | Owner (chat, bản 0.3) | Muốn câu hỏi mở cho khán giả thể hiện mình, lời mời follow và lời hứa, triết lý của kênh (`D-061`) | Bản 0.4: SC-7 đổi câu hỏi, thêm SC-8; cần kiểm độc lập phần mới |

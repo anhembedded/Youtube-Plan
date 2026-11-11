@@ -2,8 +2,8 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.3 (2026-11-11): sửa cùng bản Anh sau vòng 2 (câu hỏi cuối mới, SC-4 gọn, "đặc trưng của Thái Lan") · 0.2: sửa cùng bản Anh sau kiểm độc lập vòng 1 (giữ "cho đến nay", "trang trí bằng", nhãn đúng điều hình cho thấy, câu hỏi cuối nối Insight, lời nói tự nhiên hơn) · 0.1: bản nháp đầu theo `D-053` |
-| Status | **Chờ owner đọc to và duyệt bản 0.3** (`D-053`, `D-055`) (`D-053`, `D-055`) |
+| Version | 0.4 (2026-11-11): theo owner (`D-061`): câu hỏi cuối mới, thêm SC-8 lời hứa kênh và Follow · 0.3: sửa cùng bản Anh sau vòng 2 (câu hỏi cuối mới, SC-4 gọn, "đặc trưng của Thái Lan") · 0.2: sửa cùng bản Anh sau kiểm độc lập vòng 1 (giữ "cho đến nay", "trang trí bằng", nhãn đúng điều hình cho thấy, câu hỏi cuối nối Insight, lời nói tự nhiên hơn) · 0.1: bản nháp đầu theo `D-053` |
+| Status | Nháp 0.4; kiểm độc lập SC-7 và SC-8 (phần mới), rồi owner đọc to (`D-053`, `D-055`) |
 | Brief & Nguồn | Dùng chung [Pilot-Brief.md](../Pilot-Brief.md) và `F-1`..`F-9` tại [S2_facts-and-script.md §1](../S2_facts-and-script.md#1-facts) |
 | Kênh đăng | TikTok (`D-048`, tách riêng số đo khỏi bản Anh) |
 | Kết quả đo | `vi/Results.md` (lập khi vào bước giọng và dựng) |
@@ -18,6 +18,8 @@ Mọi dữ kiện trong lời đọc truy về `F-1`..`F-9` của [kịch bản 
 | Dong Son | Đông Sơn | ĐÔNG SƠN | Tên Việt Nam nguyên gốc | `F-3`, `F-4` |
 | Thanh Hoa | Thanh Hóa | THANH HÓA | Tên tỉnh Việt Nam nguyên gốc | `F-4` |
 | The Metropolitan Museum of Art | Bảo tàng Metropolitan (`Mê-trô-pô-li-tần`) | THE METROPOLITAN MUSEUM OF ART | Cách gọi quen dùng; thử giọng trước | `F-1` |
+| Objects of Asia | Objects of Asia (đọc tên kênh nguyên văn; thử giọng) | OBJECTS OF ASIA | Tên kênh, thống nhất (`D-024`) | `SC-8` |
+| Follow | Follow | FOLLOW | Chữ của nút trên TikTok (giao diện tiếng Việt cũng ghi Follow) | `D-061` |
 | Thailand | Thái Lan | THÁI LAN | Tên quốc gia quen dùng (`check_vi.py` VI-5) | `F-7` |
 | unprecedented | chưa từng có tiền lệ | CHƯA TỪNG CÓ TIỀN LỆ | Dịch lời Met | `F-3` |
 
@@ -30,9 +32,10 @@ Mọi dữ kiện trong lời đọc truy về `F-1`..`F-9` của [kịch bản 
 | SC-4 (C) | 34–50 s | Đông Sơn là một ngôi làng ở miền Bắc Việt Nam. Thanh kiếm này được cho là đến từ cùng vùng ấy, tỉnh Thanh Hóa. | `VA-03` (bản đồ `Natural Earth`, không biên giới, `D-022`): đánh dấu vùng Thanh Hóa; dòng nguồn `"The Metropolitan Museum of Art · 2000.139"`; nhãn `"SAID TO COME FROM: THANH HOA (THE MET)"` | F-4, F-5 |
 | SC-5 (I) | 50–65 s | Những thanh kiếm có chuôi rất giống, dù không làm bằng đồng, cùng hình lưỡi ấy, vẫn còn được dùng ở Việt Nam đến thế kỷ mười chín. Loại kiếm này đặc biệt tiêu biểu ở Thái Lan. | `VA-02` (ảnh đen trắng của chính thanh kiếm này, tư liệu của Met) lia chậm; hai nhãn nối nhau: `"ARCHIVE PHOTO OF THIS SWORD · THE MET"` rồi `"SIMILAR SWORDS STILL USED IN THE 1800s (NOT SHOWN)"` | F-7 |
 | SC-6 (I) | 65–79 s | Bảo tàng cho rằng đây là một sự liên tục hơn hai nghìn năm: hình dáng vẫn tiếp tục, dù chất liệu đã đổi. | `VA-01` toàn cảnh, lùi êm; nhãn `"THE MET: 2,000+ YEARS OF CONTINUITY"` | F-8 |
-| SC-7 (A) | 79–95 s | Lần tới nhìn một thanh kiếm cổ, hãy quan sát kỹ phần chuôi. Với một món đồ, hình dáng hay chất liệu quan trọng hơn? | `VA-01` lùi êm sang toàn cảnh (`79–91 s`), rồi hòa 4 giây sang thẻ nguồn hai lớp `VA-05`: `"SHORT SWORD"`, `"Bronze, iron · L 61 cm"`, `"Vietnamese, ca. 5th–2nd century BCE"`, `"The Metropolitan Museum of Art · 2000.139"`, đường tin cậy `CH-9` | F-8 |
+| SC-7 (A) | 79–91 s | Lần tới nhìn một thanh kiếm cổ, hãy quan sát kỹ phần chuôi. Vật nào của bạn đáng được người ta nhận ra sau hai nghìn năm nữa? | `VA-01` lùi êm sang toàn cảnh, giữ chuôi trong khung | F-8 |
+| SC-8 (A) | 91–99 s | Objects of Asia: mỗi lần một cổ vật, một điều ít ai thấy. Ảnh bảo tàng thật, mọi điều đều có nguồn. Bấm Follow để xem vật tiếp theo. | `VA-01` toàn cảnh hòa 4 giây sang thẻ nguồn `VA-05` kèm dòng `"Follow Objects of Asia"` (`CH-9`, `D-061`) | CH-9, CH-3 |
 
-*(Kiểm `CH-12`, D-054: câu hỏi cuối `"Với một món đồ, hình dáng hay chất liệu quan trọng hơn?"` là câu hỏi mở, nối với Insight, cùng đối tượng với bản Anh, không nhắc chữ "bình luận", "thích", "đăng ký", không chọn phe chính trị hay hồi hương.)*
+*(Kiểm `CH-12`, D-054, D-061: câu hỏi cuối `"Vật nào của bạn đáng được người ta nhận ra sau hai nghìn năm nữa?"` là câu hỏi mở, mời người xem nói về vật của chính họ, nối với Insight (SC-6), cùng ý với bản Anh; dòng kết SC-8 nói lời hứa thật của kênh rồi mời Follow; không nhắc "bình luận", "thích", "đăng ký", không chọn phe.)*
 
 ## 3b. Ghi chú giọng
 - Giọng AI kênh hoặc giọng đọc của owner (`D-048`, `Q-019`); thử trước cách đọc `Metropolitan`, `Đông Sơn`, `Thanh Hóa`. Đọc điềm đạm, trang trọng, không giật gân (`PB-29`).
@@ -53,7 +56,9 @@ Những thanh kiếm có chuôi rất giống, dù không làm bằng đồng, c
 
 Bảo tàng cho rằng đây là một sự liên tục hơn hai nghìn năm: hình dáng vẫn tiếp tục, dù chất liệu đã đổi.
 
-Lần tới nhìn một thanh kiếm cổ, hãy quan sát kỹ phần chuôi. Với một món đồ, hình dáng hay chất liệu quan trọng hơn?
+Lần tới nhìn một thanh kiếm cổ, hãy quan sát kỹ phần chuôi. Vật nào của bạn đáng được người ta nhận ra sau hai nghìn năm nữa?
+
+Objects of Asia: mỗi lần một cổ vật, một điều ít ai thấy. Ảnh bảo tàng thật, mọi điều đều có nguồn. Bấm Follow để xem vật tiếp theo.
 ```
 
 ## 7. Assets
@@ -66,3 +71,4 @@ Dùng chung sổ `VA` tại [kịch bản gốc §7](../S2_facts-and-script.md#7
 | 1 | Biên tập cho tai (`edit-narration`, bản 0.1) | Còn `NR-2` REVIEW ở SC-1: hai câu 7 âm tiết liền nhau là câu mở có chủ ý (mệnh lệnh dẫn mắt vào chuôi), giữ | Bản 0.1 |
 | 2 | Kiểm độc lập 2 lăng kính (phiên riêng, bản 0.1) | Sửa trước khi gửi owner (cùng các lỗi của bản Anh, thêm M7 lời nói) | Đã sửa thành bản 0.2: "cho đến nay", "trang trí bằng", "cho rằng", "những năm hai mươi và ba mươi của thế kỷ hai mươi", "quan sát kỹ", câu hỏi cuối thống nhất với bản Anh |
 | 3 | Kiểm độc lập 2 lăng kính vòng 2 (phiên riêng, bản 0.2) | Sửa trước khi gửi owner (cùng các lỗi của bản Anh) | Đã sửa thành bản 0.3; hết số vòng tối đa, trình owner đọc to |
+| 4 | Owner (chat, bản 0.3) | Muốn câu hỏi mở, lời mời follow, lời hứa của kênh (`D-061`) | Bản 0.4: SC-7 đổi câu hỏi, thêm SC-8 |
