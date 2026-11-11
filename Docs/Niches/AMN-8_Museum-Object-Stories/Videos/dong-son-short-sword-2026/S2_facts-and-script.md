@@ -2,11 +2,11 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.1 (2026-11-11): bản nháp đầu từ bản ghi Met do owner dán (`SRC-329`); mọi điều riêng về thanh kiếm là lời Met, nêu kèm "the Metropolitan Museum says" hoặc "according to the Metropolitan Museum"; nguồn thứ hai riêng cho thanh kiếm chưa có (xem §9) |
-| Status | Nháp; chờ `edit-narration`, kiểm độc lập hai lăng kính, rồi owner đọc to (`D-053`, `D-055`) |
+| Version | 0.2 (2026-11-11): sửa sau kiểm độc lập vòng 1 (1 lỗi chặn, 3 mức cao, 8 mức vừa): giữ vế "up to this point" của Met, thẻ cuối ghi đúng "Vietnamese", nhãn SC-4 và SC-5 nói đúng điều hình cho thấy, câu hỏi cuối nối với Insight (hình dáng bền), "decorated" thay "covered", bỏ "hands once held" · 0.1: bản nháp đầu từ bản ghi Met do owner dán (`SRC-329`) |
+| Status | Nháp 0.2; chờ kiểm độc lập vòng 2, rồi owner đọc to (`D-053`, `D-055`) |
 | Tests | R-14, R-15, R-16, R-17, A10, D-051, D-060 |
 | Brief | [Pilot-Brief.md](Pilot-Brief.md) |
-| Next step | Chạy kiểm câu chữ, bản dịch tiếng Việt kiểm cùng lúc ([vi/S2_script_vi.md](vi/S2_script_vi.md)); gửi phiên riêng kiểm; owner đọc to cả hai bản |
+| Next step | Kiểm độc lập vòng 2 cả hai bản ([vi/S2_script_vi.md](vi/S2_script_vi.md)); owner đọc to cả hai bản |
 
 **Hiện vật chính:** *Short Sword*, The Metropolitan Museum of Art **`2000.139`** ([`SRC-329`](Sources.md)), ảnh tên miền công cộng (`VA-01`, 4.000 × 2.627 px).
 
@@ -24,30 +24,30 @@
 ## 1. Facts
 | ID | Fact | Source |
 | :--- | :--- | :--- |
-| F-1 | Hồ sơ Met `2000.139` (*Short Sword*): niên đại ca. TK 5 đến TK 2 TCN, văn hóa ghi "Vietnamese", chất liệu đồng và sắt (`Bronze, iron`), dài `61 cm` (`24 in.`), Rogers Fund 2000, tên miền công cộng. Quan sát `VA-01`: chuôi đồng màu xanh, lưỡi sắt gỉ sẫm, cong nhẹ. | `SRC-329`, quan sát `VA-01` |
+| F-1 | Hồ sơ Met `2000.139` (*Short Sword*): niên đại ca. TK 5 đến TK 2 TCN, văn hóa ghi "Vietnamese", chất liệu đồng và sắt (`Bronze, iron`), dài `61 cm` (`24 in.`), Rogers Fund 2000, tên miền công cộng. Quan sát `VA-01`: chuôi màu xanh đồng, lưỡi sẫm màu gỉ, cong nhẹ; "lưỡi sắt" suy từ trường `Medium` (đồng, sắt) cộng văn bản Met nói chuôi bằng đồng. | `SRC-329`, quan sát `VA-01` |
 | F-2 | Met: chuôi thon và thanh nhã (`slender and elegant hilt`), là ví dụ tốt về trình độ cao của kỹ thuật đúc đồng ở Đông Nam Á vào lúc văn hóa Đông Sơn thịnh nhất. | `SRC-329` |
-| F-3 | Met: chuôi được trang trí bằng họa tiết xoắn ốc nối nhau lặp lại (`repeating pattern of linked spiral motifs`), có trên các đồ đồng và gốm Đông Sơn khác; nhưng một chuôi kiếm hình này và với họa tiết này là "chưa từng có tiền lệ cho đến nay" (`unprecedented`; câu viết khi nhập kho năm 2000). | `SRC-329` |
+| F-3 | Met: chuôi được trang trí bằng họa tiết xoắn ốc nối nhau lặp lại (`repeating pattern of linked spiral motifs`), có trên các đồ đồng và gốm Đông Sơn khác; nhưng một chuôi kiếm hình này và với họa tiết này là "cho đến nay chưa từng có tiền lệ" (`up to this point, unprecedented`); trang không ghi ngày viết câu này nên không biết còn đúng hôm nay không. | `SRC-329` |
 | F-4 | Met: kiếm được cho là (`said to come from`) từ tỉnh Thanh Hóa, miền Bắc Việt Nam, vùng có các phát hiện thập niên 1920 và 1930 ở làng Đông Sơn, lần đầu đưa đồ vật loại này đến với giới khảo cổ phương Tây. | `SRC-329` |
 | F-5 | Đông Sơn là văn hóa Thời đại Đồng tập trung ở đồng bằng sông Hồng, đặt theo trống đồng khai quật đầu tiên ở Thanh Hóa năm 1924 (M. Pajot); thợ đúc đồng điêu luyện. Chỉ là bối cảnh; không dùng thêm. | `SRC-330` (bối cảnh, không đứng một mình) |
-| F-6 | Met: loại kiếm này có vẻ chỉ bản địa ở vùng ấy của Đông Nam Á (`appears to be indigenous only to that particular region`). | `SRC-329` |
+| F-6 | Met: loại kiếm này có vẻ chỉ bản địa ở vùng ấy của Đông Nam Á (`appears to be indigenous only to that particular region`). Chưa dùng trong lời đọc. | `SRC-329` |
 | F-7 | Met: kiếm có chuôi rất giống, tuy không bằng đồng, cùng hình lưỡi, vẫn được dùng ở Việt Nam và đặc trưng ở Thái Lan đến thế kỷ 19. | `SRC-329` |
 | F-8 | Met: kiếm này "cho thấy một sự liên tục chưa từng ngờ tới, hơn hai nghìn năm, của kiểu kiếm này"; đây là cách đọc của bảo tàng, không phải số đo. | `SRC-329` |
 | F-9 | Quan sát `VA-01`, `VA-02`: chuôi và đầu chuôi có các vòng xoắn ốc đồng tâm khắc nổi nối nhau theo dải. | quan sát `VA-01`, `VA-02` |
 
-*Không dùng (Lưỡi dao biên tập, D-036; `PB-8`):* ai dùng và dùng thế nào, cách chế tạo, nơi khai quật chắc chắn (Met chỉ nói "được cho là"), lý do chuôi bằng đồng mà lưỡi bằng sắt, số lượng kiếm cùng loại, chuyện hồi hương hiện vật.
+*Không dùng (Lưỡi dao biên tập, D-036; `PB-8`):* F-6 (chưa đưa vào lời đọc), ai dùng và dùng thế nào, cách chế tạo, nơi khai quật chắc chắn (Met chỉ nói "được cho là"), lý do chuôi bằng đồng mà lưỡi bằng sắt, số lượng kiếm cùng loại, chuyện hồi hương hiện vật.
 
 ## 2. Script (audio and video)
 | ID | Seconds | Voice-over | Picture and on-screen text | F |
 | :--- | :--- | :--- | :--- | :--- |
 | SC-1 (S) | 0–8 | This sword is more than two thousand years old. Look at the handle, not the blade. | `VA-01`: mở ở khung cận chuôi đồng, kéo chậm sang phải; tiêu đề góc trên `"LOOK AT THE HANDLE"`; dòng nguồn `"Real museum photograph · The Metropolitan Museum of Art"` (0–3 s) | F-1 |
-| SC-2 (S) | 8–20 | The blade is iron, rusted dark. Its slender handle is bronze, covered with a pattern of linked spirals. | `VA-01` lia theo đường thẳng từ lưỡi sắt sang chuôi đồng; nhãn `"IRON BLADE"` rồi `"BRONZE HANDLE"` | F-1, F-2, F-3 |
-| SC-3 (C) | 20–34 | According to the Metropolitan Museum, this spiral pattern appears on other Dong Son bronzes and pottery. A handle of this shape, with these spirals, it calls unprecedented. | `VA-01` cận vòng xoắn ốc trên chuôi (đẩy 4%); nhãn `"LINKED SPIRALS"` rồi `"THE MET: UNPRECEDENTED FORM"` | F-3, F-4 |
-| SC-4 (C) | 34–50 | Dong Son is a village in northern Vietnam. Finds there in the nineteen twenties and thirties first brought material like this to Western archaeologists. This sword is said to come from the same region, Thanh Hoa province. | `VA-03` (bản đồ `Natural Earth`, không biên giới, `D-022`): đánh dấu vùng Thanh Hóa; dòng nguồn `"The Metropolitan Museum of Art · 2000.139"`; nhãn `"DONG SON · THANH HOA · 1920s–30s FINDS"` | F-4, F-5 |
-| SC-5 (I) | 50–65 | Here is the surprise. Swords with a very similar handle were still in use in Vietnam in the nineteenth century, though not made of bronze. They were especially typical of Thailand. | `VA-02` (ảnh đen trắng tư liệu của Met, ghi rõ nguồn) lia chậm theo hướng thanh kiếm; nhãn `"SIMILAR HANDLE · NOT BRONZE · IN USE UNTIL THE 1800s"` | F-7 |
-| SC-6 (I) | 65–79 | The museum reads this as a continuity of more than two thousand years: the shape carried on, even when the material changed. | `VA-01` toàn cảnh, lùi êm; nhãn `"THE MET: 2,000+ YEARS OF CONTINUITY"` | F-6, F-8 |
-| SC-7 (A) | 79–95 | Next time you see an old blade, study the handle, the part hands once held. So is this one a tool, or a work of art? | `VA-01` lùi êm sang toàn cảnh (`79–91 s`), rồi hòa 4 giây sang thẻ nguồn hai lớp `VA-05`: `"SHORT SWORD"`, `"Bronze, iron · L 61 cm"`, `"Dong Son culture, ca. 5th–2nd century BCE"`, `"The Metropolitan Museum of Art · 2000.139"`, đường tin cậy `CH-9` | F-2, F-9 |
+| SC-2 (S) | 8–20 | The blade is dark, rusted iron. Its slender handle is bronze, decorated with a pattern of linked spirals. | `VA-01` lia theo đường thẳng từ lưỡi sắt sang chuôi đồng; nhãn `"IRON BLADE"` rồi `"BRONZE HANDLE"` | F-1, F-2, F-3 |
+| SC-3 (C) | 20–34 | According to the Metropolitan Museum, this spiral pattern appears on other Dong Son bronzes and pottery. A handle of this shape, with these spirals, was in the museum's words unprecedented up to this point. | `VA-01` cận vòng xoắn ốc trên chuôi (đẩy 4%); nhãn `"LINKED SPIRALS"` rồi `"THE MET: “UNPRECEDENTED, UP TO THIS POINT”"` | F-3, F-4 |
+| SC-4 (C) | 34–50 | Dong Son is a village in northern Vietnam. Finds there in the nineteen twenties and thirties first drew Western archaeologists' attention to material like this. This sword is said to come from the same region, Thanh Hoa province. | `VA-03` (bản đồ `Natural Earth`, không biên giới, `D-022`): đánh dấu vùng Thanh Hóa; dòng nguồn `"The Metropolitan Museum of Art · 2000.139"`; nhãn `"SAID TO COME FROM: THANH HOA (THE MET)"` | F-4, F-5 |
+| SC-5 (I) | 50–65 | Swords with a very similar handle and blade shape, though not bronze, were still used in Vietnam in the nineteenth century, and especially in Thailand. | `VA-02` (ảnh đen trắng của chính thanh kiếm này, tư liệu của Met) lia chậm; nhãn `"ARCHIVE PHOTO OF THIS SWORD · THE MET: SIMILAR SWORDS USED UNTIL THE 1800s (NOT SHOWN)"` | F-7 |
+| SC-6 (I) | 65–79 | The museum reads this as a continuity of more than two thousand years: the shape carried on, even when the material changed. | `VA-01` toàn cảnh, lùi êm; nhãn `"THE MET: 2,000+ YEARS OF CONTINUITY"` | F-8 |
+| SC-7 (A) | 79–95 | Next time you see an old blade, study the handle. A shape that lasts two thousand years: tool, or work of art? | `VA-01` lùi êm sang toàn cảnh (`79–91 s`), rồi hòa 4 giây sang thẻ nguồn hai lớp `VA-05`: `"SHORT SWORD"`, `"Bronze, iron · L 61 cm"`, `"Vietnamese, ca. 5th–2nd century BCE"`, `"The Metropolitan Museum of Art · 2000.139"`, đường tin cậy `CH-9` | F-8 |
 
-*(Kiểm `CH-12`, D-054: câu cuối `"So is this one a tool, or a work of art?"` gồm 11 từ, mở, rút từ chính điều Met mô tả (đồ chế tác tinh xảo), không nhắc "comment/like/subscribe", không chọn phe chính trị hay hồi hương.)*
+*(Kiểm `CH-12`, D-054: câu hỏi cuối `"A shape that lasts two thousand years: tool, or work of art?"` gồm 12 từ, mở, nối với Insight (hình dáng bền hơn chất liệu, SC-5 và SC-6), đối tượng giống bản Việt; không nhắc "comment/like/subscribe", không chọn phe chính trị hay hồi hương.)*
 
 ## 3. Voice direction and pronunciation
 - **Giọng AI:** Nichalia Schwartz, model `Eleven v4`, tốc độ `1.0` (`D-025`). Điềm đạm, trang trọng, không giật gân (`PB-29`); SC-1 chậm rõ, SC-7 ngập ngừng nhẹ ở câu hỏi cuối.
@@ -59,17 +59,17 @@
 ```text
 This sword is more than two thousand years old. Look at the handle, not the blade.
 
-The blade is iron, rusted dark. Its slender handle is bronze, covered with a pattern of linked spirals.
+The blade is dark, rusted iron. Its slender handle is bronze, decorated with a pattern of linked spirals.
 
-According to the Metropolitan Museum, this spiral pattern appears on other Dawng Suhn bronzes and pottery. A handle of this shape, with these spirals, it calls unprecedented.
+According to the Metropolitan Museum, this spiral pattern appears on other Dawng Suhn bronzes and pottery. A handle of this shape, with these spirals, was in the museum's words unprecedented up to this point.
 
-Dawng Suhn is a village in northern Vietnam. Finds there in the nineteen twenties and thirties first brought material like this to Western archaeologists. This sword is said to come from the same region, Tahng Hwah province.
+Dawng Suhn is a village in northern Vietnam. Finds there in the nineteen twenties and thirties first drew Western archaeologists' attention to material like this. This sword is said to come from the same region, Tahng Hwah province.
 
-Here is the surprise. Swords with a very similar handle were still in use in Vietnam in the nineteenth century, though not made of bronze. They were especially typical of Thailand.
+Swords with a very similar handle and blade shape, though not bronze, were still used in Vietnam in the nineteenth century, and especially in Thailand.
 
 The museum reads this as a continuity of more than two thousand years: the shape carried on, even when the material changed.
 
-Next time you see an old blade, study the handle, the part hands once held. So is this one a tool, or a work of art?
+Next time you see an old blade, study the handle. A shape that lasts two thousand years: tool, or work of art?
 ```
 
 ## 5. On-screen text and captions
@@ -98,3 +98,4 @@ Next time you see an old blade, study the handle, the part hands once held. So i
 | :--- | :--- | :--- | :--- |
 | 0 | Tác giả (nháp 0.1) | Khởi tạo theo `D-053`, `D-055`, `D-060` | Chạy `check_narration.py` và `check_vi.py`, rồi gửi phiên riêng kiểm |
 | 1 | Biên tập cho tai (`edit-narration`, bản 0.1) | `NR-1` và `NR-5` xử lý; đã sửa mở câu SC-2, SC-3 và rút câu dài ở SC-4 (`claim same`) | Bản 0.1 |
+| 2 | Kiểm độc lập 2 lăng kính (phiên riêng, bản 0.1) | Sửa trước khi gửi owner: 1 lỗi chặn (B1 `unprecedented` bỏ "up to this point"), 3 mức cao (thẻ "Dong Son culture", nhãn SC-5, câu hỏi cuối), 8 mức vừa | Đã sửa thành bản 0.2 (xem Version); PB-1, PB-30 còn hở: kịch bản bám thứ tự câu của Met, owner quyết dán thêm nguồn hay chấp nhận mức "chỉ lời Met" (D-060) |

@@ -6,7 +6,7 @@
 | Status | Draft — lập theo [D-060](../../../../Decisions/D-060_amn8-video07-dong-son-sword.md) trước khi viết dữ kiện và kịch bản |
 | Task | [EPIC-006O](../../../../../Tasks/epics/EPIC-006_derisk-museum-object-stories/incomplete/EPIC-006O_pilot-07-dong-son-sword.md); nhóm có câu mời bình luận tinh tế ([D-054](../../../../Decisions/D-054_amn8-subtle-comment-prompt-every-video.md)); dựng cục bộ ([D-056](../../../../Decisions/D-056_amn8-local-build-no-video-in-git.md)) |
 | Subject | *Short Sword*, The Metropolitan Museum of Art **`2000.139`**, văn hóa Đông Sơn (Việt Nam), ca. TK 5 đến TK 2 TCN, đồng và sắt, dài 61 cm, tên miền công cộng ([SRC-329](Sources.md)) |
-| Next step | Nguồn thứ hai về đàn hạc góc và nhạc cung đình Đường, bảng dữ kiện `F-n`, kịch bản song ngữ Anh–Việt; kiểm độc lập hai lăng kính; owner đọc to và duyệt ([D-053](../../../../Decisions/D-053_amn8-script-stage-vi-review-facts-comment.md), [D-055](../../../../Decisions/D-055_amn8-voice-first-narration-and-owner-read-aloud.md)) |
+| Next step | Kịch bản 0.2 song ngữ sau kiểm độc lập vòng 1; kiểm vòng 2; owner đọc to và duyệt. Rủi ro còn lại (PB-1, PB-30): kịch bản bám thứ tự câu của Met và chỉ có một nguồn riêng cho thanh kiếm; owner dán thêm nguồn hoặc chấp nhận mức "chỉ lời Met" (D-060) ([D-053](../../../../Decisions/D-053_amn8-script-stage-vi-review-facts-comment.md), [D-055](../../../../Decisions/D-055_amn8-voice-first-narration-and-owner-read-aloud.md)) |
 
 **Hiện vật của video này:** *Short Sword*, Met `2000.139`: chuôi đồng thon đúc hoa văn xoắn ốc nối nhau, lưỡi sắt cong; Met viết chuôi hình này với hoa văn này "chưa từng có tiền lệ", loại kiếm có vẻ chỉ bản địa ở vùng này, và kiếm chuôi rất giống (không bằng đồng) còn dùng ở Việt Nam, đặc trưng ở Thái Lan đến thế kỷ 19, cho thấy một sự liên tục hơn hai nghìn năm. Nhập Met 2000 (Rogers Fund); dùng theo nới đồ Đông Sơn ở D-051. Ảnh: `images/VA-01` (4.000 × 2.627 px, màu, nền xám) và `images/VA-02` (1.676 × 1.248 px, đen trắng, tư liệu cũ), tên miền công cộng.
 
@@ -16,7 +16,7 @@
 | | |
 | :--- | :--- |
 | Khán giả và lời hứa | Người xem Việt Nam và người thích lịch sử vật thật (`DS-9`); bản tiếng Việt đang có view tăng. Lời hứa: nhìn một thanh kiếm 2.000 năm tuổi và hiểu vì sao cái chuôi của nó nói lên điều gì về cách người xưa làm đồ. |
-| Insight | `TODO → bước dữ kiện`: giả thuyết (lời của Met) là chuôi kiếm đồng đúc hoa văn xoắn ốc cho thấy trình độ đúc đồng Đông Sơn, và dạng kiếm này sống sót hơn 2.000 năm; chỉ giữ điều nguồn nói và nêu rõ "the Met says". |
+| Insight | Theo cách đọc của Met (nêu kèm "the museum reads this as"): hình dáng của loại kiếm này bền hơn chất liệu, vì kiếm chuôi rất giống nhưng không bằng đồng còn được dùng đến thế kỷ 19 (`F-7`, `F-8`). |
 | Định dạng | Dọc 1080×1920, 61 đến 120 giây, YouTube Shorts và Facebook Reels (D-046); bản tiếng Việt cho TikTok (D-048). |
 | Khác video 06 và 05 | Dạng chuyện *một chi tiết chế tác kể điều gì*: một vật Việt Nam cổ, tay nghề đúc, không phải biểu tượng tôn giáo (06) hay ảnh tư liệu chiến tranh (05). |
 | Không làm | Nhạc nền; tiếng chém hay tiếng kim loại giả; tôn vinh bạo lực; nêu điều bản ghi không nói (ai dùng, trận đánh, số lượng, cách chế tạo) khi chưa có nguồn; khẳng định chắc nơi khai quật (Met nói "được cho là" Thanh Hóa); vẽ biên giới hay nêu chủ quyền; bàn chuyện hồi hương hiện vật (nhạy cảm, không chọn phe). |
@@ -36,12 +36,12 @@ Trạng thái: Met, Partly, Not yet, Waiting. Tách **1.1. Quy tắc cố địn
 | PB-6 | Hình có chuyển động êm theo đường thẳng (`R.move()`), hòa hình mượt giữa các ảnh CC0 của hiện vật, không zoom lùi gây chóng mặt; không trình chiếu ảnh tĩnh | R-14, C5 b, AX-12, CH-8 | Bảng lời và hình S-2 §2; `segments.py` | Not yet |
 | PB-7 | Không có hình AI trông như ảnh chụp thật; khai báo AI và không giữ C2PA theo D-018, D-031, D-033 | C5 d, C5 e, R-6, AX-8, CH-9 | Kiểm từng hình; `grep -c -a c2pa` = 0 | Not yet |
 | PB-10 | Một file xuất cho YouTube Shorts và Facebook Reels (TikTok chỉ có bản tiếng Việt, D-048), không watermark hay logo; có `Publish-Pack.md` khớp quy tắc `AX` trên điện thoại | C5 e, C5 f, KPI-6, A8, CH-5 | `check_docs.py` (mục 7d) | Not yet |
-| PB-11 | Ghi bảo tàng là nguồn ảnh kèm 5 dấu hiệu tin cậy (D-033): dòng "Real museum photograph · The Cleveland Museum of Art" 0–3 giây, thẻ hiện vật cuối, khối minh bạch ở mô tả; không dùng logo bảo tàng như lời bảo trợ | C1, C7, DS-1 (SRC-127), AX-8, CH-9 | Đọc mô tả video và thẻ đầu/cuối | Not yet |
-| PB-12 | Chỉ dùng ảnh CC0 của Cleveland, ảnh miền công cộng đã kiểm giấy phép và hình tự làm; mỗi ảnh có bằng chứng quyền | C1, C7 (D-014), CH-6 | Sổ tài nguyên S-2 §7 | Not yet |
+| PB-11 | Ghi bảo tàng là nguồn ảnh kèm 5 dấu hiệu tin cậy (D-033): dòng "Real museum photograph · The Metropolitan Museum of Art" 0–3 giây, thẻ hiện vật cuối, khối minh bạch ở mô tả; không dùng logo bảo tàng như lời bảo trợ | C1, C7, DS-1 (SRC-127), AX-8, CH-9 | Đọc mô tả video và thẻ đầu/cuối | Not yet |
+| PB-12 | Chỉ dùng ảnh tên miền công cộng của Met, ảnh miền công cộng khác đã kiểm giấy phép và hình tự làm; mỗi ảnh có bằng chứng quyền | C1, C7 (D-014), CH-6 | Sổ tài nguyên S-2 §7 | Not yet |
 | PB-13 | Owner ghi số phút từng khâu của mình; trợ lý ghi thời gian máy chạy | R-18, KPI-7, C3 (D-032) | [Results §1, §2](Results.md) | Waiting: chờ owner báo số phút |
 | PB-14 | Giọng AI nằm trong gói ElevenLabs đã duyệt (Nichalia Schwartz, Eleven v4, D-025) | R-4, C2, DS-5 (D-006, D-025), CH-8 | Số ký tự kịch bản | Not yet |
 | PB-15 | Kiểm 2 lăng kính (dữ kiện & chính sách; người xem & biên tập) tối đa 2 vòng trước khi owner xem (tự kiểm theo D-041) | R-17, C5 c, D-035, D-041, CH-7 | S-2 §9, §10 | Not yet |
-| PB-16 | Câu mời bình luận tinh tế ở cảnh cuối (`CH-12`, D-054): một câu hỏi mở rút từ Insight, không chữ "comment", "like", "subscribe", không xin từ cụ thể, không chọn phe; bình luận ghim đoạn 1 nói lại ý đó; cả hai ngôn ngữ | KPI-3, A12, A21, R-12, AX-9 | Đọc SC-8 của S-2 và `vi/` | Not yet |
+| PB-16 | Câu mời bình luận tinh tế ở cảnh cuối (`CH-12`, D-054): một câu hỏi mở rút từ Insight, không chữ "comment", "like", "subscribe", không xin từ cụ thể, không chọn phe; bình luận ghim đoạn 1 nói lại ý đó; cả hai ngôn ngữ | KPI-3, A12, A21, R-12, AX-9 | Đọc SC-7 của S-2 và `vi/` | Not yet |
 | PB-17 | Giọng AI đọc đúng tên riêng bằng IPA; chỉ dùng thẻ giọng đã chấp nhận | R-8, KPI-2, AX-10, CH-8 | S-2 §3, §4 | Not yet |
 | PB-18 | Mọi tài nguyên có một dòng nguồn và giấy phép, mỗi cái một mã VA-n | C1, C7, DS-1 | S-2 §7 | Not yet |
 | PB-19 | Chữ nằm trong vùng an toàn `[120, 960]`; không che chi tiết đã khai báo bảo vệ | KPI-1, KPI-2, C5 e, C5 f, CH-8 | `segments.py check` | Not yet |
@@ -65,10 +65,10 @@ Trạng thái: Met, Partly, Not yet, Waiting. Tách **1.1. Quy tắc cố địn
 ## 1b. Trải nghiệm người xem
 | AX | Ở đâu trong video này | PB | Đọc sau khi đăng |
 | :--- | :--- | :--- | :--- |
-| AX-1 | 0 đến 2 giây: cận chuôi kiếm với hoa văn xoắn ốc và một câu hỏi về vật này (`TODO → kịch bản`) | PB-3, PB-24 | KPI-1 |
+| AX-1 | 0 đến 2 giây: cận chuôi kiếm với hoa văn xoắn ốc và một câu hỏi về vật này (SC-1 đến SC-2) | PB-3, PB-24 | KPI-1 |
 | AX-2 | Câu hỏi mở được trả lời ở giữa bài; không câu nghe như kết thúc trước 80% | PB-22 | Biểu đồ giữ người xem |
-| AX-3 | Đổi nhịp giữa toàn thanh kiếm, cận chuôi, lưỡi sắt, trở lại chuôi (`TODO → kịch bản`: số cảnh) | PB-6, PB-23 | Biểu đồ theo cảnh |
-| AX-4 | Cỡ thật 61 cm đặt cạnh một vật quen (đồ họa dẹt, ghi rõ minh họa) | PB-24 | KPI-4 |
+| AX-3 | Đổi nhịp giữa toàn thanh kiếm, cận chuôi, lưỡi sắt, trở lại chuôi (7 cảnh) | PB-6, PB-23 | Biểu đồ theo cảnh |
+| AX-4 | Không áp dụng ở bản 0.2: lời đọc không nói cỡ vật; thước 61 cm chỉ ghi trên thẻ cuối | PB-24 | KPI-4 |
 | AX-5 | Ngôi thứ hai, trò chuyện, nhịp câu đa dạng (D-034, D-055) | PB-23 | KPI-2 |
 | AX-6 | Điều lời nói hứa thì hình cho thấy | PB-24 | Kiểm trên bản dựng |
 | AX-7 | Bài học: nhìn một chi tiết nhỏ của đồ cổ và hỏi người làm ra nó giỏi đến đâu (cách nhìn của kênh) | PB-5 | KPI-3, bình luận |
@@ -88,7 +88,7 @@ Trạng thái: Met, Partly, Not yet, Waiting. Tách **1.1. Quy tắc cố địn
 | R-8 | PB-2, PB-17 |
 | R-12, A12 | PB-16 |
 | R-14, R-17, A10, DS-2 | PB-1, PB-6, PB-15, PB-21 |
-| R-15, DS-7 | PB-8; nhập 2000; dùng theo nới Đông Sơn của D-051, bản ghi Cleveland (SRC-329) |
+| R-15, DS-7 | PB-8; nhập 2000; dùng theo nới Đông Sơn của D-051, bản ghi Met (SRC-329) |
 | R-16 | PB-3, PB-9, PB-21 |
 | R-18 | PB-13 |
 | R-19 | PB-20 |
