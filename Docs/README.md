@@ -213,6 +213,7 @@ Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nh�
 | D-051 | AMN-8: tư liệu miền công cộng (ảnh chính phủ Mỹ, CC0) làm nguồn hình cho chủ đề Việt Nam thời chiến — [chi tiết](Decisions/D-051_amn8-public-domain-archive-for-vietnam-wartime.md) | R-14, R-16, C5, D-022 | Accepted | 2026-11-11 |
 | D-052 | AMN-8: video 05 là "Một cái hầm ở Đức Phổ" (ảnh lưu trữ Mỹ 1967, nguồn Việt), nhóm không lời mời — [chi tiết](Decisions/D-052_amn8-video05-duc-pho-tunnel.md) | R-14, R-16, R-17, D-049, D-051 | Accepted | 2026-11-11 |
 | D-053 | AMN-8: bước kịch bản có bản tiếng Việt và kiểm bởi phiên làm việc riêng; bảng dữ kiện thành bình luận nguồn khi đăng — [chi tiết](Decisions/D-053_amn8-script-stage-vi-review-facts-comment.md) | R-17, R-18, D-035, D-041, D-048 | Accepted | 2026-11-11 |
+| D-054 | AMN-8: mọi video có một câu mời bình luận tinh tế; thay nhóm không lời mời của D-049 — [chi tiết](Decisions/D-054_amn8-subtle-comment-prompt-every-video.md) | A12, A21, R-12, KPI-3, AX-9, D-049 | Accepted | 2026-11-11 |
 | D-049 | AMN-8: thử lời mời tương tác trong video, xen kẽ có và không có, từ video kế tiếp — [chi tiết](Decisions/D-049_amn8-cta-ab-test.md) | A12, A21, R-12, KPI-3, KPI-4 | Accepted | 2026-11-10 |
 | D-020 | Dùng ảnh di tích Đồng Dương trong sách Parmentier 1918 (miền công cộng) cho video thử của AMN-8 — [chi tiết](Decisions/D-020_use-public-domain-parmentier-1918-photos.md) | Gate 3, C1, C7 | Accepted (dòng ghi nguồn đổi theo D-027) | 2026-11-04 |
 

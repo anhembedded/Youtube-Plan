@@ -16,7 +16,7 @@
 
 ---
 
-## 1. Sổ đăng ký Thông số & Tiêu chuẩn Chính thức của Kênh (`CH-1` đến `CH-11`)
+## 1. Sổ đăng ký Thông số & Tiêu chuẩn Chính thức của Kênh (`CH-1` đến `CH-12`)
 
 Mọi thông số chính thức của kênh `Objects of Asia` đều mang mã `CH-n` (khi trích dẫn ngoài ngách ghi `AMN-8 CH-n`):
 
@@ -33,6 +33,7 @@ Mọi thông số chính thức của kênh `Objects of Asia` đều mang mã `C
 | **CH-9** | **Năm dấu hiệu tin cậy & Xử lý C2PA** | (1) 0–3s dòng ảnh thật góc trên; (2) 3s cuối thẻ hiện vật + giọng AI; (3) khối minh bạch đầu mô tả; (4) bình luận ghim nguồn + nhận sửa lỗi; (5) trang giới thiệu kênh (`CH-3`); bản xuất ffmpeg không mang chữ ký C2PA (`grep -c -a c2pa` = 0) | [Editorial-and-Trust §4](Editorial-and-Trust.md#4-ch-9--năm-dấu-hiệu-tin-cậy-và-quy-tắc-c2pa) | [Research/Trust-Signals](../Research/Trust-Signals.md); [D-033](../../../Decisions/D-033_trust-signals-and-c2pa.md) |
 | **CH-10** | **Hệ thống 12 nguyên tắc Trải nghiệm Khán giả (`AX-1`..`AX-12`)** | Bộ 12 nguyên tắc tâm lý & biên tập theo từng giây của người xem, bắt buộc truy vết vào mọi `Pilot-Brief.md` (§1b) và dùng cho vòng kiểm độc lập lăng kính người xem | [Editorial-and-Trust §5](Editorial-and-Trust.md#5-ch-10--bảng-12-nguyên-tắc-trải-nghiệm-người-xem-ax-1-đến-ax-12) & Bảng §2 dưới đây | [Research/Discover §4.7, §4.7a](../Research/Discover.md); [D-035](../../../Decisions/D-035_audience-lens-and-review-process.md), [D-036](../../../Decisions/D-036_editorial-razor-and-positioning-c.md) |
 | **CH-11** | **Thư viện Tiếng động Dùng chung của Kênh (`SFX-01`..`SFX-05`)** | Bộ file tiếng động chuẩn tạo 1 lần từ ElevenLabs Sound Effects (`whoosh`, `chime`, `sea`, `paper`, `card`), lưu tại `Channel/SFX/` và được `render_lib.py` tự động ghép theo độ lớn giọng đọc | [SFX/README.md](SFX/README.md) & [Editorial-and-Trust §6](Editorial-and-Trust.md#6-ch-11--thư-viện-tiếng-động-dùng-chung-của-kênh-sfx-01-đến-sfx-05) | [D-039](../../../Decisions/D-039_sound-effects-synthesised.md), [D-006](../../../Decisions/D-006_use-elevenlabs-starter-for-pilot.md) |
+| **CH-12** | **Câu mời bình luận tinh tế (mọi video)** | Một câu hỏi mở rút từ Insight trong cảnh cuối, không mệnh lệnh, không mồi tương tác, trung lập ở chủ đề nhạy cảm; bình luận ghim nói lại ý đó (`AX-9`) | [`Editorial-and-Trust.md §7`](Editorial-and-Trust.md#7-ch-12--câu-mời-bình-luận-tinh-tế-mọi-video) |
 
 ---
 

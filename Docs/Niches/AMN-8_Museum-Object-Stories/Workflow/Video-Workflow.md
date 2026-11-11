@@ -42,6 +42,7 @@ Font, cỡ, màu, vị trí chữ, hiệu ứng và khung cận nằm ở một 
 - **Kiểm kịch bản (D-053):** một phiên làm việc riêng, không phải người viết, kiểm cả bản tiếng Anh và bản tiếng Việt. Hai người, hai lăng kính (dữ kiện và chính sách; người xem không biết gì kiêm biên tập phim tài liệu, theo các nguyên tắc AX ở [Discover §4.7a](../Research/Discover.md) và hồ sơ chính thức [Biên tập & Tin cậy (`CH-6`..`CH-10`)](../Channel/Editorial-and-Trust.md)). Tối đa hai vòng; owner nhận đúng bản đã kiểm.
 
 ## 2b. Văn phong (D-034)
+- **Câu mời bình luận tinh tế (D-054, `CH-12`):** mọi video có một câu hỏi mở trong cảnh cuối, rút từ Insight, không mệnh lệnh, không chữ "comment" hay "like"; bình luận ghim nói lại ý đó ([Editorial-and-Trust §7](../Channel/Editorial-and-Trust.md#7-ch-12--câu-mời-bình-luận-tinh-tế-mọi-video)).
 Kể chuyện trò chuyện ấm áp: nói với người xem, câu ngắn; mở bằng một khoảng trống tò mò, kiểu câu mở đổi giữa các video; có một điều đáng kinh ngạc và một câu áp dụng được; chỉ đùa nhẹ về chính hiện vật, không về văn hóa hay tôn giáo; câu đùa không bao giờ làm sai dữ kiện (bản chính thức `CH-8`: [Biên tập & Tin cậy](../Channel/Editorial-and-Trust.md); nghiên cứu gốc: [Văn phong của kênh](../Research/Tone-Discover.md)).
 
 ## 2a. Dấu hiệu tin cậy (mọi video từ video 02, D-033)

@@ -2,9 +2,9 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.7 (2026-11-11): hook nhắc địa đạo Củ Chi theo đề nghị của owner (S-2 bản 0.4) · 0.6 (2026-11-11): S-2 bản 0.3 sau review ngoài, Insight mới, sửa lẫn giọng · 0.5 (2026-11-11): thêm kịch bản S-2 bản 0.2 và trạng thái các PB · 0.4 (2026-11-11): owner thêm bản quét lớn 3.000 px của ảnh 530613 · 0.3 (2026-11-11): thêm ảnh lớn của 530613 và ảnh miệng hầm Tam giác Sắt (hướng 1) · 0.2 (2026-11-11): đã đối chiếu catalog NARA, sửa mô tả ảnh 2 · 0.1 (2026-11-11) |
+| Version | 0.8 (2026-11-11): PB-16 thành câu mời bình luận tinh tế theo D-054; S-2 bản 0.5 · 0.7 (2026-11-11): hook nhắc địa đạo Củ Chi theo đề nghị của owner (S-2 bản 0.4) · 0.6 (2026-11-11): S-2 bản 0.3 sau review ngoài, Insight mới, sửa lẫn giọng · 0.5 (2026-11-11): thêm kịch bản S-2 bản 0.2 và trạng thái các PB · 0.4 (2026-11-11): owner thêm bản quét lớn 3.000 px của ảnh 530613 · 0.3 (2026-11-11): thêm ảnh lớn của 530613 và ảnh miệng hầm Tam giác Sắt (hướng 1) · 0.2 (2026-11-11): đã đối chiếu catalog NARA, sửa mô tả ảnh 2 · 0.1 (2026-11-11) |
 | Status | Kịch bản S-2 bản 0.3 đã sửa theo review ngoài; chờ owner duyệt |
-| Task | Video 05 của [AMN-8](../../Niche.md), nhịp D-038; [D-051](../../../../Decisions/D-051_amn8-public-domain-archive-for-vietnam-wartime.md) (nguồn hình miền công cộng), [D-052](../../../../Decisions/D-052_amn8-video05-duc-pho-tunnel.md); nhóm **không** lời mời ([D-049](../../../../Decisions/D-049_amn8-cta-ab-test.md)) |
+| Task | Video 05 của [AMN-8](../../Niche.md), nhịp D-038; [D-051](../../../../Decisions/D-051_amn8-public-domain-archive-for-vietnam-wartime.md) (nguồn hình miền công cộng), [D-052](../../../../Decisions/D-052_amn8-video05-duc-pho-tunnel.md); có câu mời bình luận tinh tế ([D-054](../../../../Decisions/D-054_amn8-subtle-comment-prompt-every-video.md), thay nhóm không lời mời của D-049) |
 | Subject | Hầm ở Đức Phổ (Quảng Ngãi): ảnh Signal Corps 24/04/1967 (NAID 530613, lính được thả xuống hầm), ảnh 26/10/1967 (NAID 17331470, bốn lính đi trên lối mòn; chú thích nói họ vừa ra khỏi một hầm, nhưng trong ảnh không thấy miệng hầm), bài báo Sài Gòn Giải Phóng về hầm rừng Sầu Đâu (xã Phổ Minh, đào 1945–1950) |
 | Next step | Owner duyệt kịch bản [S2_facts-and-script.md](S2_facts-and-script.md); rồi dựng mẫu, giọng, bản cuối ([Video-Workflow](../../Workflow/Video-Workflow.md) bước 2 đến 4) |
 
@@ -39,7 +39,7 @@ Trạng thái: Met, Partly, Not yet, Waiting. Tách **1.1. Quy tắc cố địn
 | PB-13 | Owner ghi số phút từng khâu của mình; trợ lý ghi thời gian máy chạy | R-18, KPI-7, C3 (D-032) | [Results §1, §2](Results.md) | Waiting: chờ owner báo số phút |
 | PB-14 | Giọng nằm trong gói ElevenLabs Starter đã duyệt (Nichalia Schwartz, Eleven v4) | R-4, C2, DS-5 (D-006, D-025), CH-8 | Số ký tự kịch bản | Not yet: chờ số ký tự của kịch bản |
 | PB-15 | Kiểm 2 lăng kính (dữ kiện & chính sách; người xem & biên tập) tối đa 2 vòng trước khi owner xem (tự kiểm theo D-041) | R-17, C5 c, D-035, D-041, CH-7 | S-2 §9, §10 | Met: tự kiểm hai vòng và một review ngoài do owner gửi, đã kiểm với nguồn, ở S-2 §10; không có người kiểm độc lập (D-041) |
-| PB-16 | **Nhóm KHÔNG lời mời (D-049, xen kẽ: 03 không, 04 có, 05 không):** không có dòng mời nào trong cảnh cuối; không "like và subscribe"; cùng khung giờ và nhịp (D-038) | KPI-3, A12, R-12 | Đọc kịch bản | Met: nhóm không lời mời, SC-8 không có dòng mời |
+| PB-16 | **Câu mời bình luận tinh tế (`CH-12`, [D-054](../../../../Decisions/D-054_amn8-subtle-comment-prompt-every-video.md)):** SC-8 có một câu hỏi mở rút từ Insight, người xem trả lời từ nơi chốn của mình; không chữ "comment", "like", "subscribe"; không xin từ cụ thể; không chọn phe; bình luận ghim đoạn 1 nói lại ý đó; cả hai bản ngôn ngữ | KPI-3, A12, A21, R-12, AX-9 | Đọc SC-8 của S-2 và `vi/` | Met trong kịch bản: "Where you live, which place holds more than one story?"; còn kiểm bởi phiên kiểm độc lập |
 | PB-17 | Giọng AI đọc đúng tên riêng bằng IPA; chỉ dùng thẻ giọng đã chấp nhận | R-8, KPI-2, AX-10, CH-8 | S-2 §3, §4 | Not yet |
 | PB-18 | Mọi tài nguyên có một dòng nguồn và giấy phép, mỗi cái một mã VA-n | C1, C7, DS-1 | S-2 §7 | Partly: VA-01 đến VA-04 có file; VA-05 đến VA-08 dựng lúc làm mẫu |
 | PB-19 | Chữ nằm trong vùng an toàn `[120, 960]`; không che chi tiết đã khai báo bảo vệ | KPI-1, KPI-2, C5 e, C5 f, CH-8 | `segments.py check` | Not yet |
@@ -71,7 +71,7 @@ Trạng thái: Met, Partly, Not yet, Waiting. Tách **1.1. Quy tắc cố địn
 | AX-6 | Điều lời nói hứa thì hình cho thấy | PB-24 | Kiểm trên bản dựng |
 | AX-7 | Bài học: một nơi có thể có hai câu chuyện, hãy hỏi ai đào, ai tìm (cách nhìn của kênh) | PB-5 | KPI-3, bình luận |
 | AX-8 | Dòng nguồn ảnh 0 đến 3 giây, thẻ nguồn cuối, khối minh bạch | PB-11, PB-30 | Bình luận |
-| AX-9 | Bình luận ghim nói rõ hai nguồn đã dùng và điều chưa biết (hầm nào trong ảnh); **không có dòng mời trong cảnh cuối (nhóm không lời mời, D-049)** | PB-10, PB-16 | Bình luận, KPI-3 trên 1.000 lượt xem |
+| AX-9 | Bình luận ghim nói rõ hai nguồn đã dùng và điều chưa biết (hầm nào trong ảnh); **câu hỏi mời bình luận tinh tế ở SC-8 (CH-12, D-054)** | PB-10, PB-16 | Bình luận, KPI-3 trên 1.000 lượt xem |
 | AX-10 | Tên Việt (Đức Phổ, Phổ Minh, Sầu Đâu) nói rõ bằng IPA; thuật ngữ giải thích trong câu | PB-17 | Kiểm lại từ bảng IPA |
 | AX-11 | Gắn tầng S, C, I từng cảnh; câu kết quay về Insight | PB-26 | Biểu đồ giữ người xem |
 | AX-12 | Chuyển động êm, không zoom lùi, giữ cận cảnh từ 2,5 giây; màu gốc | PB-27 | Ảnh tờ kiểm định |
@@ -107,7 +107,7 @@ Trạng thái: Met, Partly, Not yet, Waiting. Tách **1.1. Quy tắc cố địn
 | AC4 | Như O3 | Như O3 | Video này |
 | O4 | Bài học nhìn bản in như dấu vết của khuôn (`PB-5`) | Kịch bản owner duyệt | Video này |
 | AC5 | Như O4 | Như O4 | Video này |
-| O5 | Thêm một điểm đo cho dạng chuyện mới và cho nhóm không lời mời (D-049) | Số liệu KPI-1 đến KPI-4 sau 7 ngày đăng | Cả loạt thử |
+| O5 | Thêm một điểm đo cho dạng chuyện mới và cho câu mời bình luận tinh tế (D-054) | Số liệu KPI-1 đến KPI-4 sau 7 ngày đăng | Cả loạt thử |
 | AC6 | Như O5 | Như O5 | Cả loạt thử |
 
 ## 3. Open points

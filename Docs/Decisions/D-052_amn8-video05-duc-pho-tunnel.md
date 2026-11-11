@@ -20,7 +20,7 @@ Hướng 3 ([D-051](D-051_amn8-public-domain-archive-for-vietnam-wartime.md)) ch
 | C. Chờ ảnh khác | Có thể chặt hơn | Chậm; chưa có ảnh nào tốt hơn |
 
 ## 3. Decision
-🔴 Phương án A, giữ giới hạn của D-051 và S1b §5.4: không gọi hầm trong ảnh là Sầu Đâu hay Củ Chi; số liệu Củ Chi chỉ để so và nói rõ là nơi khác. Nhóm **không** lời mời (xen kẽ theo D-049: 03 không, 04 có, 05 không). Brief: [Videos/duc-pho-tunnel-1967](../Niches/AMN-8_Museum-Object-Stories/Videos/duc-pho-tunnel-1967/Pilot-Brief.md).
+🔴 Phương án A, giữ giới hạn của D-051 và S1b §5.4: không gọi hầm trong ảnh là Sầu Đâu hay Củ Chi; số liệu Củ Chi chỉ để so và nói rõ là nơi khác. Nhóm lời mời: ban đầu "không lời mời" (xen kẽ theo D-049); từ 2026-11-11 mọi video có câu mời bình luận tinh tế theo [D-054](D-054_amn8-subtle-comment-prompt-every-video.md). Brief: [Videos/duc-pho-tunnel-1967](../Niches/AMN-8_Museum-Object-Stories/Videos/duc-pho-tunnel-1967/Pilot-Brief.md).
 
 ## 4. Consequences
 - Brief và Results đã mở; bước kế là dữ kiện F-n, kịch bản S-2 và đối chiếu trang catalog gốc của NARA.

@@ -28,6 +28,7 @@ description: The format of a video brief (Docs/Niches/<niche>/Videos/<topic>-<ye
 | ID | Requirement | Answers | Check | Status |
 | :--- | :--- | :--- | :--- | :--- |
 | PB-1 | {Channel rule, generic wording without this video's proper nouns} | {R-n, C5 b, CH-n} | {…} | {Not yet} |
+| PB-16 | One subtle comment-inviting question in the last scene (`CH-12`, D-054): open, drawn from the Insight, answered from the viewer's own place or experience; no "comment", "like" or "subscribe", no request for a specific word or emoji, no side to pick; the pinned comment's paragraph 1 echoes it (`AX-9`) | {KPI-3, A12, A21, R-12, AX-9} | {Read the last scene; both language versions} | {Not yet} |
 
 ### 1.2. Object-type & Video-specific requirements (only for this video — do not copy blindly to the next video)
 | ID | Requirement (specific to this object / story / visual type) | Answers | Check | Status |

@@ -2,7 +2,7 @@
 
 **Scope:** AMN-8, mọi video chưa có brief (video 03 đã dựng xong nên chưa tính); thay yêu cầu PB-16 của video 01 và 02 ("không lời kêu gọi follow")
 **Date:** 2026-11-10
-**Status:** Accepted
+**Status:** Accepted; nhóm "không lời mời" hết hiệu lực từ video 05 theo [D-054](D-054_amn8-subtle-comment-prompt-every-video.md)
 **Decided by:** The owner: *"chọn B"* (chat, 2026-11-10), trả lời ba phương án do trợ lý nêu, trong đó trợ lý đề xuất B.
 
 | Label | Meaning |

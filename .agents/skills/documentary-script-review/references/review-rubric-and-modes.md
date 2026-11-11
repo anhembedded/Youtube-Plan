@@ -110,3 +110,5 @@ Scores are **qualitative editorial judgements (`L3` in `data-quality.md`)**, nev
 - **J. Final Decision:** Verdict + exact next step and owner gate.
 - **K. Targeted Rewrites (Optional):** At most 2 options per line, stating which is preferred, preserving factual qualifiers, and reminding that any accepted script edit requires `F-n` trace + re-verification (`CS-008`).
 
+## Added by D-054: comment prompt check
+In the audience lens, check the last scene for the subtle comment-inviting question of `CH-12`: one question, about 15 words or fewer, drawn from the Insight, answerable from the viewer's own place or experience; flag any "comment", "like", "subscribe" wording, any request for a specific word, emoji or number, any side to pick, and (for war, religion) any wording that invites a quarrel. Check both language versions and that the pinned comment's paragraph 1 echoes it.

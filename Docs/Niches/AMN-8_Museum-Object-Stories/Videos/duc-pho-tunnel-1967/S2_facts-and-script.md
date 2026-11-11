@@ -2,7 +2,7 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.4 (2026-11-11): owner đề nghị liên hệ địa đạo Củ Chi: SC-1 mở bằng "You may know the Cu Chi tunnels. This is a different one.", thêm F-11, nhãn "NOT CỦ CHI" · 0.3 (2026-11-11): sau review ngoài do owner gửi (§10 vòng 3): bỏ câu hồi ký Mỹ, SC-3 nói rõ ảnh không cho biết ai đào, SC-3 và SC-4 không dùng ảnh Mỹ làm nền, SC-4 đúng chữ của báo, bỏ `VA-04`, SC-7 đổi Insight, sửa lẫn giọng (AMN-8 dùng giọng AI theo D-025, không phải D-045) · 0.2 (2026-11-11): sau vòng tự kiểm 1 (SC-1 không nói chiều xuống, SC-3 đến SC-5 chỉ nói về một hầm trong bài báo, thêm F-10, SC-6 dùng chữ "cave" của chú thích, SC-7 rút gọn, SC-4 đổi nền) · 0.1 (2026-11-11) |
+| Version | 0.5 (2026-11-11): SC-8 thêm câu hỏi mời bình luận tinh tế theo CH-12 / D-054 · 0.4 (2026-11-11): owner đề nghị liên hệ địa đạo Củ Chi: SC-1 mở bằng "You may know the Cu Chi tunnels. This is a different one.", thêm F-11, nhãn "NOT CỦ CHI" · 0.3 (2026-11-11): sau review ngoài do owner gửi (§10 vòng 3): bỏ câu hồi ký Mỹ, SC-3 nói rõ ảnh không cho biết ai đào, SC-3 và SC-4 không dùng ảnh Mỹ làm nền, SC-4 đúng chữ của báo, bỏ `VA-04`, SC-7 đổi Insight, sửa lẫn giọng (AMN-8 dùng giọng AI theo D-025, không phải D-045) · 0.2 (2026-11-11): sau vòng tự kiểm 1 (SC-1 không nói chiều xuống, SC-3 đến SC-5 chỉ nói về một hầm trong bài báo, thêm F-10, SC-6 dùng chữ "cave" của chú thích, SC-7 rút gọn, SC-4 đổi nền) · 0.1 (2026-11-11) |
 | Status | Draft, đã tự kiểm hai vòng và kiểm một review ngoài (§10); chờ owner duyệt |
 | Tests | R-14, R-16, R-17, A10, D-051 |
 | Brief | [Pilot-Brief.md](Pilot-Brief.md) |
@@ -18,7 +18,7 @@
 | Logline | Hai bức ảnh năm 1967 chụp ở Đức Phổ cho thấy lính Mỹ xuống hầm; một tờ báo Việt mô tả một hầm khác trong cùng huyện, hoàn thành 1945–1950: một vùng đất, hai hồ sơ, và các nguồn không chứng minh chúng là cùng một cái hầm. |
 | Story form | Hai cách nhìn một nơi: hỏi "ai đào, ai xuống" (khác nhận nhầm danh tính 01, góc nhìn trong tranh 02, hành trình mua bán 03, lộ công đoạn làm ra 04) |
 | Sources | `SRC-313`, `SRC-314`, `SRC-315`, `SRC-311`, `SRC-310` (thời kỳ chiến tranh và Củ Chi ở hook), `SRC-305` (quyền); `SRC-308` chỉ là bối cảnh, không nêu trong lời |
-| Length | khoảng 189 từ lời đọc, ước tính 77 đến 87 giây ở 130 đến 150 từ mỗi phút, cộng 4 giây thẻ cuối; đo thật sau khi có file giọng |
+| Length | khoảng 199 từ lời đọc, ước tính 80 đến 90 giây ở 130 đến 150 từ mỗi phút, cộng 4 giây thẻ cuối; đo thật sau khi có file giọng |
 | Brief status | Xem [Pilot-Brief §1](Pilot-Brief.md); các PB về kịch bản có trạng thái ở §9 |
 
 ## 1. Facts
@@ -48,9 +48,9 @@
 | SC-5 (C) | 40–51 | Today, it says, the entrance is only sixty to eighty centimetres across. Parts have collapsed. | `VA-05`: đồ họa dẹt vòng tròn 60–80 cm cạnh hình người 1,7 m, ghi "ILLUSTRATION · NEWSPAPER ESTIMATE FOR THAT TUNNEL"; không ảnh | F-8 |
 | SC-6 (S) | 51–62 | Months later, eight kilometres west of the same town, another photograph. Soldiers on a dirt path. The caption says they have just come out of a cave. The picture doesn't show it. | `VA-02`: lia thẳng từ trên xuống theo lối đất; dòng "CAPTION: 26 OCTOBER 1967"; không nêu tên lính | F-2, F-4 |
 | SC-7 (I) | 62–73 | One record remembers a tunnel built for shelter. Another shows soldiers searching underground. [short pause] Same district. Different stories beneath the ground. | `VA-01`: trở lại cận cái hố (hình đôi với SC-1), rồi zoom ra thẳng; tiêu đề "SAME DISTRICT · DIFFERENT STORIES" | F-1, F-6 |
-| SC-8 (A) | 73–81 | Next time you see a wartime photograph, ask who took it, and who isn't in the frame. | `VA-01` giữ yên; sau câu cuối là thẻ nguồn `VA-07` (4 giây): "US Army Signal Corps photographs · National Archives · NAID 530613, 17331470", "Newspaper: Sài Gòn Giải Phóng, 6 March 2019", "Narration: AI voice (from human-researched script)" | F-1, F-2, F-6 |
+| SC-8 (A) | 73–81 | Next time you see a wartime photograph, ask who took it, and who isn't in the frame. Where you live, which place holds more than one story? | `VA-01` giữ yên; sau câu cuối là thẻ nguồn `VA-07` (4 giây): "US Army Signal Corps photographs · National Archives · NAID 530613, 17331470", "Newspaper: Sài Gòn Giải Phóng, 6 March 2019", "Narration: AI voice (from human-researched script)" | F-1, F-2, F-6 |
 
-Không có dòng mời tương tác trong cảnh cuối (nhóm không lời mời, D-049).
+Câu hỏi cuối của SC-8 là câu mời bình luận tinh tế (`CH-12`, D-054); không có dòng mời rõ kiểu video 04.
 
 ## 3. Voice direction and pronunciation
 - **Giọng đọc:** giọng AI của kênh: Nichalia Schwartz, Eleven v4, tốc độ 1.0 (D-025), như video 01 đến 04. D-045 chỉ áp cho AMN-11, không áp cho AMN-8; nếu owner muốn tự thu giọng cho video này thì báo, thẻ cuối và mô tả sẽ đổi theo (không ghi "AI voice"). Trầm, chậm, trung lập, không kịch tính; SC-6 và SC-7 chậm hơn. Thử giọng ở khoảng 135–140 từ mỗi phút; thời lượng cảnh đo lại từ file giọng.
@@ -64,7 +64,7 @@ Không có dòng mời tương tác trong cảnh cuối (nhóm không lời mờ
 
 ## 4. Input for the AI voice tool
 - Kiểm tag: `python3 .github/scripts/strip_voice_tags.py <file này> --markdown --check --allow="short pause"`.
-- Lời đọc, khoảng 189 từ.
+- Lời đọc, khoảng 199 từ.
 
 ```text
 You may know the Coo Chee tunnels. This is a different one. Somebody is down in this hole, in nineteen sixty-seven. Who dug it, and why?
@@ -81,7 +81,7 @@ Months later, eight kilometres west of the same town, another photograph. Soldie
 
 One record remembers a tunnel built for shelter. Another shows soldiers searching underground. [short pause] Same district. Different stories beneath the ground.
 
-Next time you see a wartime photograph, ask who took it, and who isn't in the frame.
+Next time you see a wartime photograph, ask who took it, and who isn't in the frame. Where you live, which place holds more than one story?
 ```
 
 ## 5. On-screen text and captions
@@ -105,7 +105,7 @@ Chỉ giọng đọc và bộ tiếng động chung của kênh (`CH-11`, D-039)
 Bước tìm ảnh bổ sung (D-047): đã tìm ở bước brief (S1b §5), không tìm thêm sau duyệt trừ khi owner yêu cầu.
 
 ## 8. Export and publishing
-Một file dọc 1080×1920 cho YouTube Shorts và Reels (D-046); khai báo giọng AI ở mô tả (D-018, D-031); bộ chữ đăng ở `Publish-Pack.md` khi có bản dựng. Tiêu đề đề xuất (≤ 70 ký tự): *"Who Dug This Hole? Duc Pho, 1967"* (32) và *"One Tunnel, Two Stories: A 1967 Photograph"* (41). Nhóm không lời mời (D-049).
+Một file dọc 1080×1920 cho YouTube Shorts và Reels (D-046); khai báo giọng AI ở mô tả (D-018, D-031); bộ chữ đăng ở `Publish-Pack.md` khi có bản dựng. Tiêu đề đề xuất (≤ 70 ký tự): *"Who Dug This Hole? Duc Pho, 1967"* (32) và *"One Tunnel, Two Stories: A 1967 Photograph"* (41). Câu mời bình luận tinh tế theo CH-12 (D-054).
 
 ## 9. Self-check against the brief and the platform rules
 - **PB-1 / PB-30:** nguồn ngoài chú thích là bài báo Việt (`SRC-311`) ở SC-3, SC-4, SC-5; hồi ký Mỹ (`SRC-308`) không còn trong lời đọc từ bản 0.3 (một nguồn, một ý, khỏi cần ghi công).
@@ -113,7 +113,7 @@ Một file dọc 1080×1920 cho YouTube Shorts và Reels (D-046); khai báo gi�
 - **PB-29:** giọng trung lập; không tên lính; không ảnh người bị giam; SC-7 không đánh giá bên nào và không nói hai hồ sơ là cùng một hầm.
 - **PB-3 / AX-1:** 7 giây đầu có hình cái hố, tên Củ Chi làm mốc quen thuộc và câu hỏi "who dug it, and why?".
 - **PB-4:** ước tính 75 đến 85 giây lời đọc + 4 giây thẻ, trong 61 đến 180; đo thật sau khi có giọng.
-- **PB-16 / D-049:** nhóm không lời mời; SC-8 là bài học, không có dòng mời.
+- **PB-16 / CH-12 / D-054:** SC-8 có một câu hỏi mở rút từ Insight ("Where you live, which place holds more than one story?"): không chữ "comment" hay "like", không xin từ cụ thể, không chọn phe; bình luận ghim đoạn 1 nói lại ý đó khi làm Publish-Pack.
 - **PB-21:** khác video 04 (tranh bảo tàng, cận chi tiết); đề tài chiến tranh, ảnh lưu trữ.
 - **Chính sách:** ảnh quyền rõ, giọng AI khai báo, không C2PA, không "no AI", không logo cơ quan; lời viết mới, góc riêng, hai phía nguồn (SRC-189, SRC-228).
 
@@ -129,3 +129,4 @@ Một file dọc 1080×1920 cho YouTube Shorts và Reels (D-046); khai báo gi�
 | 4 (bản 0.3, 2026-11-11) | Tự kiểm lại các câu đã đổi | SC-3 (F-6, F-10), SC-4 (F-7), SC-5 (F-8), SC-7 (F-1, F-6): truy về F-n; không còn lỗi chặn; điểm mở: nghe thử giọng AI đọc "Duk Faw", kiểm thẻ cuối đọc được trong 4 giây | không |
 | 5 (bản 0.3, 2026-11-11) | **Owner đề nghị** thêm liên hệ địa đạo Củ Chi, có thể làm hook | Chấp nhận có điều kiện: Củ Chi chỉ ở SC-1, nói rõ "a different one", nhãn "NOT CỦ CHI"; không so số đo (hầm Củ Chi 62 × 104 cm là bên trong tầng một, còn 60–80 cm là cửa hầm hôm nay ở nơi khác), không nói hầm trong ảnh liên quan tới Củ Chi; không nói "famous" hay "most people know" vì chưa đo (dùng "you may know"); phát âm "Coo Chee" cho giọng AI | bản 0.4 |
 | 6 (bản 0.4, 2026-11-11) | Tự kiểm lại câu đã đổi | SC-1 (F-3, F-11) truy về nguồn; 189 từ, 7 giây đầu có câu hỏi; không còn lỗi chặn; điểm mở: nghe thử giọng AI đọc "Coo Chee" và "Duk Faw" | không |
+| 7 (bản 0.4, 2026-11-11) | **Owner thêm tiêu chí CH-12** (câu mời bình luận tinh tế, D-054) | SC-8 thêm "Where you live, which place holds more than one story?": mở, rút từ Insight, hỏi nơi chốn của người xem, không chữ "comment"/"like", không chọn phe, trung lập với chủ đề chiến tranh; chữ mới nên phải qua kiểm độc lập (D-053) | bản 0.5 |

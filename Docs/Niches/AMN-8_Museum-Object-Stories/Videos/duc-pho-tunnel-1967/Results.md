@@ -5,7 +5,7 @@
 | Field | Value |
 | :--- | :--- |
 | Tư liệu | Ảnh Signal Corps NAID 530613 và 17331470 ([SRC-312](../../Sources.md), [SRC-307](../../Sources.md)), bài báo [SRC-311](../../Sources.md) |
-| Vì sao làm | Phép thử hướng 3 ([D-051](../../../../Decisions/D-051_amn8-public-domain-archive-for-vietnam-wartime.md)): chủ đề Việt Nam thời chiến bằng tư liệu miền công cộng; nhóm không lời mời ([D-049](../../../../Decisions/D-049_amn8-cta-ab-test.md)) |
+| Vì sao làm | Phép thử hướng 3 ([D-051](../../../../Decisions/D-051_amn8-public-domain-archive-for-vietnam-wartime.md)): chủ đề Việt Nam thời chiến bằng tư liệu miền công cộng; câu mời bình luận tinh tế (D-054)) |
 | Ai điền | Owner báo số phút sau mỗi khâu của mình; trợ lý ghi ngay. Thời gian máy chạy trợ lý ghi riêng |
 | Next step | Dữ kiện F-n và kịch bản S-2; owner duyệt kịch bản |
 
@@ -27,7 +27,7 @@ Chỉ ghi số đo thật; ước tính ghi rõ là ước tính.
 | Tìm nguồn phía Việt và ảnh thứ hai | Chưa ghi | Sẽ ghi khi có số đo |
 
 ## 3. Số liệu sau 7 ngày (KPI-1 đến KPI-4)
-TODO → De-risk phase: ghi theo quy trình đọc số liệu kênh sau 7 ngày đăng; nhóm không lời mời (D-049).
+TODO → De-risk phase: ghi theo quy trình đọc số liệu kênh sau 7 ngày đăng; câu mời bình luận tinh tế (D-054).
 
 ## 4. Biến gây nhiễu
 TODO → De-risk phase: ghi khi có bản đăng: giờ đăng, kiểu câu mở, không có lời mời (D-049), chủ đề chiến tranh.
