@@ -22,11 +22,12 @@ HOLE = Image.open(os.path.join(VID, 'images', 'VA-01_NARA-530613_tunnel-lowering
 HOLE.orient_from_wide = True
 HOLE.protect = [(520, 1040, 820, 1320),     # seated soldier, face
                 (860, 820, 1160, 1060),     # soldier with smoke, face
-                (800, 1300, 1260, 1700),    # soldier bending over the hole, helmet
+                (800, 1300, 1260, 1630),    # soldier bending over the hole, helmet
                 (2080, 580, 2480, 920)]     # standing soldier, head
 _T = Image.open(os.path.join(VID, 'images', 'VA-02_NARA-17331470_trail-patrol.jpg')).convert('RGB').reduce(2)
-_t = (1050 // 2, 1780 // 2, 1700 // 2, 1950 // 2)                       # name tape, ribbon and "U.S. ARMY" tape (PB-29): blurred
-_T.paste(_T.crop(_t).filter(ImageFilter.GaussianBlur(26)), _t[:2])
+_t = (1050 // 2, 1780 // 2, 1700 // 2, 1950 // 2)                       # name tape, ribbon and "U.S. ARMY" tape (PB-29): softened, feathered edge
+_m = Image.new('L', (_t[2] - _t[0], _t[3] - _t[1]), 0); ImageDraw.Draw(_m).ellipse([6, 4, _m.width - 6, _m.height - 4], fill=255); _m = _m.filter(ImageFilter.GaussianBlur(10))
+_T.paste(_T.crop(_t).filter(ImageFilter.GaussianBlur(14)), _t[:2], _m)
 TRAIL = _T; TRAIL.box_scale = 0.5; TRAIL.orient_from_wide = True
 TRAIL.protect = [(1000, 750, 1700, 1480),   # leading soldier, helmet and face
                  (2300, 750, 3000, 1500)]   # two soldiers behind
@@ -38,7 +39,8 @@ def wide(push): return R.wide(HOLE, push)
 M0 = (700, 2300, 1700)                      # medium view of the hole and the soldiers at its edge
 G1 = (540, 2400, 1000)                      # the hole and the man in it, about 3 x enlargement of the scan
 SPOT_HOLE = (80, 2000, 900, 2820)           # R.spot: the hole (crop pixels)
-T1, T2 = (1500, 1700, 2400), (1700, 3500, 2400)   # VA-02: the leading soldier, then down the dirt path
+VIEW_A, VIEW_B = (1000, 1435, 2870), (1200, 1435, 2640)   # vertical establishing view of VA-01 (a square scan: the whole height, 56 % of the width)
+T1, T2 = (2011, 2600, 4600), (2011, 3900, 3600)   # VA-02: the three soldiers and the path, then a slow move down the path
 
 def go(img, keys, t): return R.rgba(R.move(img, keys, t))
 
@@ -55,11 +57,11 @@ def sc1(vo, d):
 
 def sc2(vo, d):
     t_l = R.at(vo, d, 'lowered into')
-    K = [(0, WIDE), (d, wide(0.04))]
+    K = [(0, VIEW_A), (d, VIEW_B)]
     R.sound('whoosh', 0.1, 1.2)
     def f(t):
         fr = go(HOLE, K, t); R.spot(fr, SPOT_HOLE, R.fade(t, t_l - 0.2, d - 0.3, 0.4))
-        R.put(fr, R.text('DUC PHO, 24 APRIL 1967', 'title', cy=TITLE_Y), R.fade(t, 0.2, d + 1))
+        R.put(fr, R.text('DUC PHO, 24 APRIL 1967', 'title', cy=TITLE_Y), R.fade(t, 0.2, 8.0))   # off before the drift brings a face under it
         R.put(fr, R.text('TODAY: DUC PHO WARD,', 'note', cy=1215, size=40), R.fade(t, 1.0, d + 1))
         R.put(fr, R.text('QUẢNG NGÃI PROVINCE, CENTRAL VIETNAM', 'note', cy=1268, size=40), R.fade(t, 1.0, d + 1)); return fr
     return f
@@ -82,7 +84,7 @@ NEWS_CARD = _news_card()
 
 def sc3(vo, d):
     t_c = R.at(vo, d, "Here's a different kind")
-    Kp = [(0, WIDE), (d, wide(0.04))]
+    Kp = [(0, VIEW_A), (d, VIEW_B)]
     R.sound('card', max(0.5, t_c - 0.1))
     def f(t):
         return R.crossfade(lambda tt: go(HOLE, Kp, tt), lambda tt: NEWS_CARD.copy(), t, t_c - 0.2, 0.5)
@@ -91,8 +93,8 @@ def sc3(vo, d):
 def sc5(vo, d):
     """VA-05: the entrance of the newspaper's tunnel (60 to 80 cm) beside a person 1.7 m tall, drawn to one scale. An illustration."""
     sc_ = 400                                      # pixels per metre
-    ph = int(1.7 * sc_); x_p = 290; base = 1150; top = base - ph
-    cx_c, cy_c = 720, 880
+    ph = int(1.7 * sc_); x_p = 290; base = 1110; top = base - ph
+    cx_c, cy_c = 720, 840
     R.sound('tick', 0.3)
     def f(t):
         fr = Image.new('RGBA', (R.W, R.H), R.BG + (255,)); a = R.ease(t / 0.6); dr = ImageDraw.Draw(fr); col = R.GOLD + (int(255 * a),)
@@ -112,7 +114,7 @@ def sc5(vo, d):
         fr = fr.resize((int(R.W * k), int(R.H * k)), Image.LANCZOS); l, tp = (fr.width - R.W) // 2, (fr.height - R.H) // 2 + 40
         fr = fr.crop((l, tp, l + R.W, tp + R.H))
         R.put(fr, R.text('THE ENTRANCE, 2019', 'title', cy=TITLE_Y), R.fade(t, 0.2, d + 1))
-        R.put(fr, R.text('ILLUSTRATION · NEWSPAPER ESTIMATE', 'note', cy=1300, size=40), R.fade(t, 0.8, d + 1)); return fr
+        R.put(fr, R.text('ILLUSTRATION · NEWSPAPER ESTIMATE', 'note', cy=1200, size=40), R.fade(t, 0.8, d + 1)); return fr
     return f
 
 def sc6(vo, d):
@@ -126,11 +128,11 @@ def sc6(vo, d):
 
 def sc7(vo, d):
     t_n = R.at(vo, d, 'None of them')
-    K1 = [(0, M0), (3.0, G1), (t_n, G1)]; K2 = [(t_n - 0.4, WIDE), (d, wide(0.03))]
+    K1 = [(0, M0), (3.0, G1), (t_n, G1)]; K2 = [(t_n - 0.4, VIEW_A), (d, VIEW_B)]
     R.sound('whoosh', 0.2, 1.6)
     def f(t):
         fr = R.crossfade(lambda tt: go(HOLE, K1, tt), lambda tt: go(HOLE, K2, tt), t, t_n - 0.3, 0.6)
-        R.put(fr, R.text('NO SINGLE RECORD IS THE WHOLE PLACE', 'title', cy=TITLE_Y), R.fade(t, 1.4, d + 1))   # after the zoom has left the faces; return fr
+        R.put(fr, R.text('NO SINGLE RECORD IS THE WHOLE PLACE', 'title', cy=1230), R.fade(t, 1.4, d + 1)); return fr   # title after the zoom has left the faces
     return f
 
 def _end_card():
@@ -150,7 +152,7 @@ END_CARD = _end_card()
 
 def sc8(vo, d):
     t_card = d - 4.0
-    K = [(0, WIDE), (d, wide(0.03))]
+    K = [(0, VIEW_A), (d, VIEW_B)]
     R.sound('card', max(0.5, t_card - 0.1))
     def f(t):
         return R.crossfade(lambda tt: go(HOLE, K, tt), lambda tt: END_CARD.copy(), t, t_card - 0.3, 0.5)
