@@ -22,7 +22,7 @@ IMG = lambda n: Image.open(os.path.join(VID, 'images', n)).convert('RGB')
 BUDDHA = IMG('VA-01_buddha-altarpiece-1942.149-print.jpg')    # 2479 x 3400
 MATHURA = IMG('VA-04_shakyamuni-1970.63-print.jpg')         # 2720 x 3400
 ANGKOR = IMG('VA-06_angkor-wat-cc0.jpg')                    # 13136 x 3904
-MAP = IMG('VA-03_map-angkor-bienhoa.jpg')                   # 1080 x 1920
+MAP = IMG('VA-03_map-angkor-bienhoa.jpg' if VI else 'VA-03_map-angkor-bienhoa_en.jpg') # 1080 x 1920
 
 # Protect sacred face and crown (CS-007): no text or graphics may touch this box
 BUDDHA.protect = [(1060, 1530, 1420, 1960)]
@@ -90,7 +90,7 @@ def _make_timeline_hud():
     L = Image.new('RGBA', (R.W, R.H), (0, 0, 0, 0)); dr = ImageDraw.Draw(L)
     box = [100, 270, 980, 1260]
     dr.rounded_rectangle(box, radius=24, fill=(16, 20, 26, 245), outline=R.GOLD + (230,), width=3)
-    dr.text((540, 310), tr("12TH CENTURY KHMER HISTORICAL TIMELINE", "TIẾN TRÌNH LỊCH SỬ KHMER (TK 12)"), font=ImageFont.truetype(R.BOLD(), 38), fill=R.GOLD + (255,), anchor='mt')
+    dr.text((540, 310), tr("12TH CENTURY KHMER HISTORICAL TIMELINE", "TIẾN TRÌNH LỊCH SỬ KHMER (TK 12)"), font=ImageFont.truetype(R.BOLD(), 32), fill=R.GOLD + (255,), anchor='mt')
     dr.line([(140, 370), (940, 370)], fill=R.CARD_LINE + (160,), width=1)
     
     ax_x = 160
@@ -119,8 +119,8 @@ def _make_timeline_hud():
     
     # Bottom Insight Section
     dr.line([(140, 1020), (940, 1020)], fill=R.CARD_LINE + (160,), width=1)
-    dr.text((540, 1050), tr("GOD VISHNU: SUPREME PRESERVER DEITY OF HINDUISM", "THẦN VISHNU: ĐẤNG BẢO HỘ TỐI CAO ĐẠO HINDU"), font=ImageFont.truetype(R.BOLD(), 32), fill=R.GOLD + (255,), anchor='mt')
-    dr.text((540, 1100), tr("Paradox: Buddhist altarpiece cast during a glorious Hindu period", "Nghịch lý: Tượng Phật Mật tông đúc trong thời kỳ Hindu rực rỡ"), font=ImageFont.truetype(R.REG(), 26), fill=R.WHITE + (245,), anchor='mt')
+    dr.text((540, 1050), tr("GOD VISHNU: SUPREME PRESERVER DEITY OF HINDUISM", "THẦN VISHNU: ĐẤNG BẢO HỘ TỐI CAO ĐẠO HINDU"), font=ImageFont.truetype(R.BOLD(), 26), fill=R.GOLD + (255,), anchor='mt')
+    dr.text((540, 1098), tr("Paradox: Buddhist altarpiece cast during a glorious Hindu period", "Nghịch lý: Tượng Phật Mật tông đúc trong thời kỳ Hindu rực rỡ"), font=ImageFont.truetype(R.REG(), 24), fill=R.WHITE + (245,), anchor='mt')
     
     L.info["bbox"] = R._ink(L)
     return L
@@ -349,15 +349,15 @@ def sc7(vo, d):
         fr = R.crossfade(lambda tt: go(MAP, Km, tt), lambda tt: go(BUDDHA, Kb, tt), t, t_prov - 0.4, 0.6)
         if t < t_prov - 0.4:
             R.put(fr, R.text(tr('KHMER ART · FOUND IN SOUTHERN VIETNAM (NEAR HCM CITY)',
-                                'NGHỆ THUẬT KHMER · TÌM THẤY TẠI NAM BỘ (GẦN TP.HCM)'), 'note', cy=NOTE_Y, size=34), R.fade(t, 0.3, t_prov - 0.5))
+                                'NGHỆ THUẬT KHMER · TÌM THẤY TẠI NAM BỘ (GẦN TP.HCM)'), 'note', cy=NOTE_Y, size=28), R.fade(t, 0.3, t_prov - 0.5))
         else:
             R.put(fr, R.text(SRC_01, 'credit'), R.fade(t, t_prov, d + 1))
             if t < 9.6:
                 R.put(fr, R.text(tr('BIÊN HÒA (C. 1898 / 1919) → PARIS → CLEVELAND (1942)',
-                                    'BIÊN HÒA (KHOẢNG 1898 / 1919) → PARIS → CLEVELAND (1942)'), 'note', cy=NOTE_Y, size=34), R.fade(t, t_prov + 0.2, 9.6))
+                                    'BIÊN HÒA (KHOẢNG 1898 / 1919) → PARIS → CLEVELAND (1942)'), 'note', cy=NOTE_Y, size=30), R.fade(t, t_prov + 0.2, 9.6))
             else:
                 R.put(fr, R.text(tr('ARTISAN IDENTITY: REMAINS UNKNOWN TO THIS DAY',
-                                    'NGHỆ NHÂN ĐÚC TƯỢNG: ĐẾN NAY VẪN CHƯA RÕ DANH TÍNH'), 'note', cy=NOTE_Y, size=34), R.fade(t, 9.6, d + 1))
+                                    'NGHỆ NHÂN ĐÚC TƯỢNG: ĐẾN NAY VẪN CHƯA RÕ DANH TÍNH'), 'note', cy=NOTE_Y, size=30), R.fade(t, 9.6, d + 1))
         return fr
     return f
 
