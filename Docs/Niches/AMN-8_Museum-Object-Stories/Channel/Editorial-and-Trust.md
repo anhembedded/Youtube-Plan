@@ -109,11 +109,12 @@
 ---
 
 ## 7. `CH-12` — Câu mời bình luận tinh tế (mọi video)
-- **Nguồn & Quyết định:** [D-054](../../../Decisions/D-054_amn8-subtle-comment-prompt-every-video.md) (2026-11-11); lý do tránh mồi tương tác: SRC-317; liên quan [D-049](../../../Decisions/D-049_amn8-cta-ab-test.md), `AX-9`.
+- **Nguồn & Quyết định:** [D-054](../../../Decisions/D-054_amn8-subtle-comment-prompt-every-video.md) (2026-11-11), [D-061](../../../Decisions/D-061_amn8-creative-object-specific-closings.md) (2026-11-11); lý do tránh mồi tương tác: SRC-317; liên quan [D-049](../../../Decisions/D-049_amn8-cta-ab-test.md), `AX-9`, `PB-5`, `PB-21`.
 
 1. **Có đúng một câu** mời bình luận trong cảnh cuối (hoặc cảnh áp dụng), tối đa khoảng 15 từ, nằm trong giới hạn 40 từ của cảnh (`CH-7`).
-2. **Là câu hỏi mở rút ra từ Insight:** người xem trả lời bằng nơi chốn, kinh nghiệm hay hiểu biết của chính họ ("Where you live, which place has a story that no single record tells?"), không phải mệnh lệnh.
-3. **Không có** chữ "comment", "like", "subscribe", "tell me in the comments"; không xin một từ, emoji hay con số cụ thể; không bắt chọn phe (Facebook coi những cách đó là engagement bait và hạ mức hiển thị, SRC-317).
-4. **Chủ đề nhạy cảm** (chiến tranh, tôn giáo): câu hỏi trung lập, hỏi về nơi chốn, ký ức hay cách đọc tư liệu, không gợi tranh cãi chọn phe (`PB-29` của video 05).
-5. **Bình luận ghim** đoạn 1 nói lại ý đó bằng chữ khác (`AX-9`); bản tiếng Việt có câu tương ứng viết lại, không dịch từng chữ.
-6. **Kiểm:** vòng kiểm kịch bản kiểm điều 1 đến 4; đo bằng bình luận trên 1.000 lượt xem, nhóm theo kiểu câu hỏi.
+2. **Là câu hỏi mở rút ra từ Insight:** người xem trả lời bằng nơi chốn, kinh nghiệm, cảm nhận hay suy ngẫm của chính họ, không phải mệnh lệnh.
+3. **Cấm khuôn mẫu kết sáo mòn (`D-061`):** Nghiêm cấm việc lặp lại công thức rập khuôn mở đầu cảnh kết bằng *"Next time you see X... / Lần tới đứng trước X..."* giữa các video liên tiếp (`PB-21`). Cảnh kết phải được sáng tạo riêng ("đo ni đóng giày") từ linh hồn, nghịch lý lịch sử hoặc cảm xúc thẩm mỹ của chính hiện vật đó (`PB-5`).
+4. **Không có** chữ "comment", "like", "subscribe", "tell me in the comments"; không xin một từ, emoji hay con số cụ thể; không bắt chọn phe (Facebook coi những cách đó là engagement bait và hạ mức hiển thị, SRC-317).
+5. **Chủ đề nhạy cảm** (chiến tranh, tôn giáo): câu hỏi trung lập, gợi mở cảm nhận, ký ức hay góc nhìn lịch sử đa chiều, không khơi gợi tranh cãi thù địch (`PB-29`).
+6. **Bình luận ghim** đoạn 1 nói lại ý đó bằng chữ khác (`AX-9`); bản tiếng Việt có câu tương ứng viết lại, không dịch từng chữ.
+7. **Kiểm:** vòng kiểm kịch bản kiểm điều 1 đến 5; đo bằng bình luận trên 1.000 lượt xem, nhóm theo kiểu câu hỏi.

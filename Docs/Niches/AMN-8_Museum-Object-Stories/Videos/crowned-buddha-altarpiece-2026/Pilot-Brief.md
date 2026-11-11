@@ -31,7 +31,7 @@
 | PB-2 | Mọi dữ kiện truy về một dòng `F-n` có nguồn lưu ở `Docs/Evidence/` (`CH-7`) | R-8, CH-7 | Bảng `S-2 §1` | Not yet |
 | PB-3 | Hook 0–2s đặt khoảng trống tò mò trên khung hình lớn rõ cho điện thoại, kiểu mở khác Video 05 (`AX-1`) | KPI-1, DS-6, R-16, AX-1 | Kiểm khung 0–2s và câu mở | Not yet |
 | PB-4 | Dài > 60s và < 180s, có bước ngoặt rõ ràng ở khoảng giữa (`CH-8`) | KPI-2, C5 e, CH-8 | Đo từ file giọng thật | Not yet |
-| PB-5 | Một bài học cách quan sát áp dụng được ngoài video (`AX-7`, `CH-7`) | O4, AC5, AX-7, CH-7 | Cảnh kết trả về cách đọc vương miện/trang sức trên tượng Phật cổ | Not yet |
+| PB-5 | Một bài học cách quan sát áp dụng được ngoài video (`AX-7`, `CH-7`, `D-061`) | O4, AC5, AX-7, CH-7, D-061 | Cảnh kết đúc kết từ nghịch lý đức tin và lịch sử Angkor của hiện vật, không rập khuôn "Lần tới..." (`D-061`) | Not yet |
 | PB-6 | Chuyển động `R.move()` êm, không trình chiếu ảnh tĩnh, giữ nhịp cho mắt xem trên điện thoại (`AX-12`, `CH-8`) | R-14, C5 b, AX-12, CH-8 | `segments.py check` & contact sheets | Not yet |
 | PB-7 | Không hình AI giả làm ảnh chụp thật; tự khai báo giọng AI; xóa chữ ký C2PA (`CH-9`, `D-018`, `D-031`, `D-033`) | C5 d, R-6, AX-8, CH-9 | `probe.py` kiểm `c2pa = 0` | Not yet |
 | PB-10 | Bộ chữ đăng (`Publish-Pack.md` & `vi/Publish-Pack_vi.md`) có tiêu đề 50–60 ký tự, dòng 1 caption ≤ 90 ký tự, bình luận ghim tách 2 đoạn (`AX-1`, `D-029`, `D-053`) | C5 e, f, KPI-6, A8, CH-5 | `prepublish.py` & `check_docs.py` | Not yet |
@@ -40,7 +40,7 @@
 | PB-13 | Owner báo giờ từng bước thật vào `Results.md`, không ước tính (`KPI-7`, `D-032`) | R-18, KPI-7, C3 | `Results.md` §1 | Partly |
 | PB-14 | Giọng AI theo chuẩn kênh (Nichalia Schwartz, Eleven v4, `D-025`) với IPA rõ tên riêng (`Suryavarman`, `Angkor`, `Biên Hòa`) | R-4, C2, R-8, AX-10, CH-8 | `§3`, `§4` và kiểm nghe | Not yet |
 | PB-15 | Quy trình `D-053` & `D-055`: song ngữ Anh–Việt ngay từ bước kịch bản, biên tập lời kể cho tai (`check_narration.py` + `edit-narration`), kiểm độc lập bởi phiên riêng tối đa 2 vòng trước khi gửi owner đọc to | R-17, C5 c, D-035, D-053, D-055 | `S-2 §10` trên cả 2 bản | Not yet |
-| PB-16 | Câu hỏi mở mời bình luận tinh tế trong cảnh cuối (`CH-12`, `D-054`): rút từ Insight, không ép "comment/like/subscribe", không chia phe; bình luận ghim lặp lại câu hỏi ở đoạn 1 (`AX-9`) | KPI-3, A12, A21, R-12, AX-9 | Đọc cảnh cuối Anh & Việt | Not yet |
+| PB-16 | Câu hỏi mở mời bình luận tinh tế trong cảnh cuối (`CH-12`, `D-054`, `D-061`): rút từ nghịch lý hiện vật, không ép tương tác, không dùng khuôn mẫu sáo mòn "Next time...", bình luận ghim lặp lại câu hỏi ở đoạn 1 (`AX-9`) | KPI-3, A12, A21, R-12, AX-9, D-061 | Đọc cảnh cuối Anh & Việt | Not yet |
 | PB-18 | Mọi tài nguyên có mã `VA-nn` riêng trong `§7`, khớp file thật | C1, C7, DS-1 | `editor_brief.py --check` | Not yet |
 | PB-19 | Chữ an toàn `[120, 960]`, phụ đề `48 px` đáy `y = 1460`, điểm tập trung `y ≈ 860` (`D-029`, `CH-8`) | KPI-1, KPI-2, C5 e, CH-8 | `segments.py check` | Not yet |
 | PB-20 | Dựng bằng công cụ tự động của kênh (`render_lib`), thuê dựng là dự phòng (`D-021`, `D-028`) | R-19, C1, C7, AC3 | Không dùng thuê ngoài | Not yet |
