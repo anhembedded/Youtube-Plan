@@ -193,19 +193,19 @@ BGM = []
 BGM_DIR = os.environ.get('BGM_DIR', os.path.join('Docs', 'Resources', 'Audio', 'BGM'))
 BGM_DIR_LEGACY = os.path.join('Docs', 'Niches', 'AMN-8_Museum-Object-Stories', 'Channel', 'BGM')
 BGM_FILES = {
-    'BGM-01': 'BGM-01_minimal-museum-drone_75s',
-    'BGM-02': 'BGM-02_piano-cello-history-take1_75s',
-    'BGM-03': 'BGM-03_piano-cello-history-take2_75s',
-    'BGM-04': 'BGM-04_piano-cello-history-take3_75s',
-    'BGM-05': 'BGM-05_piano-cello-history-take4_75s',
-    'BGM-06': 'BGM-06_ancient-temple-sunset-take1_75s',
-    'BGM-07': 'BGM-07_ancient-temple-sunset-take2_75s',
+    'BGM-01': 'BGM-01_minimal-museum-drone',
+    'BGM-02': 'BGM-02_piano-cello-history-take1',
+    'BGM-03': 'BGM-03_piano-cello-history-take2',
+    'BGM-04': 'BGM-04_piano-cello-history-take3',
+    'BGM-05': 'BGM-05_piano-cello-history-take4',
+    'BGM-06': 'BGM-06_ancient-temple-sunset-take1',
+    'BGM-07': 'BGM-07_ancient-temple-sunset-take2',
 }
 def music(kind_or_path, db=-28.0):
     """Schedule background music from common BGM library or path (CH-11, D-065)."""
     BGM.clear(); BGM.append((kind_or_path, db))
 
-def _load_bgm_file(kind_or_path, dur, sr):
+def _load_bgm_file(kind_or_path, dur, sr, fade_in=1.0, fade_out=3.0, xfade=2.5):
     import numpy as np
     stem = BGM_FILES.get(kind_or_path, kind_or_path)
     dirs = [d for d in (BGM_DIR, BGM_DIR_LEGACY) if os.path.isdir(d)]
@@ -215,12 +215,34 @@ def _load_bgm_file(kind_or_path, dur, sr):
     r = subprocess.run(['ffmpeg', '-loglevel', 'error', '-i', path, '-ac', '1', '-ar', str(sr), '-f', 's16le', '-'], capture_output=True, check=True)
     y = np.frombuffer(r.stdout, np.int16).astype(float) / 32768.0
     if dur:
-        n = int(sr * dur)
-        if len(y) < n:
-            reps = int(np.ceil(n / len(y)))
-            y = np.tile(y, reps)[:n]
+        n_target = int(sr * dur)
+        if len(y) < n_target:
+            n_xfade = int(xfade * sr)
+            if len(y) <= n_xfade * 2: n_xfade = len(y) // 4
+            unit_step = len(y) - n_xfade
+            repeats = int(np.ceil((n_target - len(y)) / unit_step)) + 1
+            total_len = len(y) + repeats * unit_step
+            buf = np.zeros(total_len)
+            weights = np.zeros(total_len)
+            w_in = np.linspace(0, 1, n_xfade)
+            w_out = np.linspace(1, 0, n_xfade)
+            pos = 0
+            for rep in range(repeats + 1):
+                w = np.ones(len(y))
+                if rep > 0: w[:n_xfade] = w_in
+                w[-n_xfade:] = w_out
+                buf[pos:pos + len(y)] += y * w
+                weights[pos:pos + len(y)] += w
+                pos += unit_step
+            valid = weights > 1e-6
+            buf[valid] /= weights[valid]
+            y = buf[:n_target]
         else:
-            y = y[:n]
+            y = y[:n_target]
+        n_fi = int(fade_in * sr)
+        if n_fi > 0 and len(y) > n_fi: y[:n_fi] *= np.linspace(0, 1, n_fi)
+        n_fo = int(fade_out * sr)
+        if n_fo > 0 and len(y) > n_fo: y[-n_fo:] *= np.linspace(1, 0, n_fo)
     return y
 
 _SFX_WAV_CACHE = {}
@@ -533,7 +555,7 @@ def align(vo_by_sc, cues):
     sw = []  # (sc, char offset) of every script word
     for sc in vo_by_sc:  # play order = row order of the scene table
         for m in re.finditer(r'\S+', vo_by_sc[sc]): sw.append((sc, m.start()))
-    norm = lambda w: re.sub(r"[^\w']", '', w.lower())
+    norm = lambda w: re.sub(r"[^\w']", '', w.replace('\u2019', "'").lower())
     srt_words = [norm(w) for _, _, txt in cues for w in txt.split()]
     script_words = [norm(vo_by_sc[sc][p:].split(None, 1)[0]) for sc, p in sw]
     if srt_words != script_words:
