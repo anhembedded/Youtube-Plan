@@ -1,6 +1,6 @@
 # vidkit — Đặc tả yêu cầu (SPEC)
 
-**Trạng thái:** v0.2, owner đã duyệt v0.1 (2026-11-11); v0.2 thêm VK-43. **Kiến trúc:** [SAD](SAD.md). **Quyết định gốc:** [D-067](../../../Docs/Decisions/D-067_video-toolkit-vidkit-python.md).
+**Trạng thái:** v0.3, owner đã duyệt v0.1 (2026-11-11); v0.2 thêm VK-43; v0.3 thêm VK-44 đến VK-48 theo [D-069](../../../Docs/Decisions/D-069_vidkit-code-rules-solid-di-four-test-levels.md). **Quy tắc mã:** [vidkit-code-rules](../../../.agents/rules/vidkit-code-rules.md). **Kiến trúc:** [SAD](SAD.md). **Quyết định gốc:** [D-067](../../../Docs/Decisions/D-067_video-toolkit-vidkit-python.md).
 
 ## At a glance
 - **Vấn đề:** mỗi video tự viết `segments.py` và dùng chung một `render_lib.py` không có test; dựng video 07 lộ nhiều lỗi mã (rung hình, chữ đục nền, rọi sáng lệch, khung gần đen, phụ đề cũ, đường dẫn Windows).
@@ -101,12 +101,17 @@ Cột Mốc ghi mốc đầu tiên cần yêu cầu đó (M1 đến M5, theo D-0
 | VK-40 | Mọi lớp công khai có docstring và ví dụ chạy được; thiếu thì test fail | D-067 §3 | Test quét lớp công khai | M1 · B |
 | VK-41 | Test dùng `unittest` có sẵn trong Python, không thêm gói; guard chạy test trước khi cho commit; thời gian chạy test đo ở M1 | D-067 §3; thêm gói là việc chọn công cụ, owner quyết | Guard fail khi test fail | M1 · B |
 | VK-43 | Hướng phụ thuộc giữa các mô-đun một chiều (`core` ← `scene` ← `fx` ← `niche` ← `project`, và `media` là chỗ duy nhất gọi ffmpeg) | SAD §4, D-068 | Test quét câu `import`, fail khi có vòng hay đi ngược | M1 · B |
+| VK-44 | Tiêm phụ thuộc: lớp nhận cộng tác viên qua hàm khởi tạo; `core`, `scene`, `fx` không vào ra tệp hay tiến trình; không biến toàn cục có trạng thái; chỉ `project` và test được nhập lớp cụ thể (gốc ghép nối) | D-069; `render_lib.py` đang dùng `_PROT`, `_CTX` toàn cục | Test quét `import` và biến cấp mô-đun | M1 · B |
+| VK-45 | Bốn tầng test trong bốn thư mục `unit`, `module`, `integration`, `regression`, đối tượng giả trong `tests/fakes/`; guard chạy theo thứ tự đó | D-069 | Cấu trúc thư mục và guard; tầng media không được bỏ qua âm thầm | M1 · B |
+| VK-46 | Mỗi yêu cầu `VK-nn` mức B hoặc N được nêu tên trong ít nhất một test | Bất biến "cơ chế hơn trí nhớ" | Test đối chiếu SPEC với các test, fail khi thiếu | M1 · B |
+| VK-47 | Mọi triển khai đã đăng ký của một cổng (`Layer`, `Transition`, bộ mã hóa) qua cùng bộ test hợp đồng (Liskov) | D-069 | Test hợp đồng tự chạy trên mọi triển khai trong sổ đăng ký | M1 · B |
+| VK-48 | Mỗi lỗi đã sửa để lại một test hồi quy `test_regression_<lỗi>` ghi sự cố; các lỗi đã biết của video 07 là test đầu tiên | D-067 §1 | Danh sách lỗi có test tương ứng | M1 · B |
 | VK-42 | Thông báo lỗi nêu tệp, cảnh, giây gây lỗi và cách sửa | Lỗi "SRT words differ at word 178" khó hiểu khi gặp | Test: ba lỗi thường gặp có thông báo đủ ba thông tin | M1 · N |
 
 ## 4. Mốc và yêu cầu
 | Mốc | Phạm vi | Yêu cầu bắt buộc | Xong khi |
 | :--- | :--- | :--- | :--- |
-| M1 | `core`, `fx`, tài nguyên cơ bản | VK-01 đến 08, 10 đến 16, 18, 29, 30, 34, 40, 41, 43 | VK-30: video 07 qua vidkit trùng bản 2026-11-11 trong dung sai; guard chạy test |
+| M1 | `core`, `fx`, tài nguyên cơ bản | VK-01 đến 08, 10 đến 16, 18, 29, 30, 34, 40, 41, 43 đến 48 | VK-30: video 07 qua vidkit trùng bản 2026-11-11 trong dung sai; guard chạy test |
 | M2 | `audio`, `qa` | VK-21 đến 24, 26 đến 28 | Bộ kiểm cũ và mới cho cùng kết quả trên video 07 |
 | M3 | `project` | VK-20, 31 | Dựng video 07 bằng một lệnh, manifest đúng giản đồ |
 | M4 | `niche`, tình huống mẫu | VK-17, 36 đến 38 | Hồ sơ AMN-8 và năm tình huống mẫu có test |

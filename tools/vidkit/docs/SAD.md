@@ -1,6 +1,6 @@
 # vidkit — Tài liệu kiến trúc (SAD)
 
-**Trạng thái:** v0.1, chờ owner xem. **Đặc tả:** [SPEC.md](SPEC.md) (v0.2). **Quyết định:** [D-068](../../../Docs/Decisions/D-068_vidkit-architecture-layered-scene-graph.md).
+**Trạng thái:** v0.2, owner đã xem v0.1 (2026-11-11). **Đặc tả:** [SPEC.md](SPEC.md) (v0.3). **Quy tắc mã:** [vidkit-code-rules](../../../.agents/rules/vidkit-code-rules.md). **Quyết định:** [D-068](../../../Docs/Decisions/D-068_vidkit-architecture-layered-scene-graph.md).
 
 ## At a glance
 - **Vấn đề:** cảnh hiện nay là hàm đóng chỉ dựng được, không nhìn vào trong được; trạng thái dùng chung làm khung hình không thuần; mọi thứ nằm trong một tệp `render_lib.py` (756 dòng) và các `segments.py` rời.
@@ -60,7 +60,7 @@ flowchart TB
   assets --> core
 ```
 
-Mũi tên là "dùng". Quy tắc: chỉ được dùng theo chiều mũi tên (gián tiếp cũng được), không có vòng. Test quét các câu `import` và fail khi vi phạm (VK-43).
+Mũi tên là "dùng" ở mức thiết kế. Quy tắc: chỉ được dùng theo chiều mũi tên, không có vòng. Ở mức mã (AD-9), mô-đun phụ thuộc vào **cổng** (`Protocol`) do chính nó khai báo, còn lớp cụ thể (ví dụ bộ mã hóa ffmpeg của `media`) chỉ được `project` ghép vào; vì vậy `render` không nhập `media`, mà nhận một bộ mã hóa qua hàm khởi tạo. Test quét các câu `import` và fail khi vi phạm (VK-43, VK-44).
 
 | Mô-đun | Trách nhiệm | Nội dung chính | Dùng | Chuyển từ mã hiện nay |
 | :--- | :--- | :--- | :--- | :--- |
@@ -120,12 +120,13 @@ Lint (`qa`) không đi qua vòng này: nó đọc `span`, `bounds`, `moving`, `s
 | AD-6 | Đăng ký tường minh | Tự dò mô-đun | Dễ test, không phụ thuộc hệ điều hành |
 | AD-7 | Hồ sơ ngách là dữ liệu JSON có số phiên bản giản đồ | Mã Python cho từng ngách | Đổi ngách không sửa mã (VK-36) |
 | AD-8 | Mỗi mô-đun công khai qua `__all__`, tên nội bộ bắt đầu bằng `_` | Mọi thứ công khai | Biết cái gì được giữ ổn định |
+| AD-9 | Cổng `Protocol` do mô-đun cần nó khai báo; lớp cụ thể tiêm qua hàm khởi tạo; gốc ghép nối duy nhất là `project` | Nhập lớp cụ thể khắp nơi, biến toàn cục | D-069: thay bộ vẽ hay bộ mã hóa mà không sửa mô-đun khác; test dùng đối tượng giả (VK-44) |
 
 ## 8. Việc xuyên suốt
 - **Tất định:** không số ngẫu nhiên không gieo hạt; thứ tự dựng không ảnh hưởng kết quả (VK-01, 12).
 - **Lỗi:** mỗi lỗi nêu tệp, cảnh, giây (VK-42).
 - **Đường dẫn:** ghi `/` trong mọi tệp lưu; mở tệp bằng `pathlib`; không dùng cú pháp của một shell (VK-34).
-- **Chạy test:** `unittest` có sẵn; guard chạy trước khi cho commit (VK-41).
+- **Chạy test:** `unittest` có sẵn, bốn tầng `unit`, `module`, `integration`, `regression`; guard chạy trước khi cho commit (VK-41, VK-45).
 
 ## 9. Rủi ro
 | Rủi ro | Mức | Cách giảm |
@@ -145,7 +146,7 @@ Lint (`qa`) không đi qua vòng này: nó đọc `span`, `bounds`, `moving`, `s
 | M5 | chuyển video 06, tài liệu | Gỡ `render_lib.py` |
 
 ## 11. Phủ yêu cầu
-Mô-đun sở hữu từng yêu cầu của [SPEC](SPEC.md): `core` VK-01, 03 đến 07, 09, 12; `scene` VK-10; `fx` VK-11, 13 đến 15, 17; `assets` VK-16 (dòng nguồn qua sổ tài nguyên), 18 đến 20; `audio` VK-21 đến 25; `media` VK-34; `render` VK-02, 32, 33; `qa` VK-08, 26 đến 29, 42; `niche` VK-36 đến 39; `project` VK-31, 35; chung VK-30, 40, 41, 43.
+Mô-đun sở hữu từng yêu cầu của [SPEC](SPEC.md): `core` VK-01, 03 đến 07, 09, 12; `scene` VK-10; `fx` VK-11, 13 đến 15, 17; `assets` VK-16 (dòng nguồn qua sổ tài nguyên), 18 đến 20; `audio` VK-21 đến 25; `media` VK-34; `render` VK-02, 32, 33; `qa` VK-08, 26 đến 29, 42; `niche` VK-36 đến 39; `project` VK-31, 35; chung VK-30, 40, 41, 43 đến 48 (quy tắc mã và test, xem [vidkit-code-rules](../../../.agents/rules/vidkit-code-rules.md)).
 
 ## 12. Chờ và tiếp theo
 - **Chờ:** owner xem SAD; nếu muốn đổi hướng (ví dụ quay lại phương án A cho nhanh), nói để tôi ghi quyết định mới thay D-068.
