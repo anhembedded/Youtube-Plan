@@ -67,3 +67,9 @@ Chưa đối chiếu trang catalog gốc của NARA (SRC-307 là trang giáo d�
 
 ### 5.3 Nguồn chữ phía Việt đã đọc (2026-11-11)
 Trang UNESCO về địa đạo Củ Chi (SRC-310, nguồn phía Việt Nam) đã có: năm đào đầu tiên là 1946 (không phải 1948 như SRC-309, nên SRC-309 bị loại ở điểm này); đến 1947 đã nối thành khoảng 17 km; đào bằng tay với giỏ và cuốc; tầng một sâu khoảng 4 m, rộng 62 cm, cao 104 cm; con số 250 km **không** có trên trang này nên không dùng. Giới hạn: đây là Củ Chi, còn ảnh H1 chụp ở Quảng Ngãi gần Đức Phổ; video không được nói hầm trong ảnh là địa đạo Củ Chi. Chưa có nguồn riêng cho hầm Đức Phổ.
+
+### 5.4 Nguồn riêng cho hầm ở Đức Phổ (2026-11-11)
+- **Phía Việt (SRC-311):** hầm địa đạo rừng Sầu Đâu, xã Phổ Minh, Đức Phổ, đào 1945–1950; năm 1948 cả huyện Đức Phổ được Cục Dân quân công nhận chất lượng hầm hào cao nhất; hầm có lỗ thông hơi và ngách chống hun khói; nay miệng hầm chỉ còn 60–80 cm. Một nguồn báo, số đo là ước lượng.
+- **Phía Mỹ, ảnh thứ hai (SRC-312):** ảnh NAID 530613 chụp ngày 24/04/1967 cách Đức Phổ 3 km về phía tây, một lính được thả xuống hầm; cùng huyện, cùng năm với ảnh H1 (SRC-307). Ghép hai ảnh cho ra một cảnh trước và một cảnh sau khi xuống hầm.
+- **Giới hạn:** hầm trong hai ảnh không được xác định là hầm Sầu Đâu; video chỉ nói "hầm ở Đức Phổ" và đặt chúng cạnh nhau như cùng một vùng. Không dùng con số 250 km, không đặt tên bên nào là "địch".
+- Câu chuyện đề xuất: "Một cái hầm ở Đức Phổ": người làng đào năm 1945–50 (SRC-311, SRC-310 cho thông số tham chiếu của Củ Chi), một ảnh Mỹ năm 1967 lính xuống hầm (SRC-312), ảnh lính ra khỏi hầm (SRC-307), và miệng hầm 60–80 cm ngày nay (SRC-311).
