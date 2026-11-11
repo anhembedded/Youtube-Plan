@@ -1,0 +1,51 @@
+{
+ "schema": 1,
+ "decision": "D-056",
+ "lang": "vi",
+ "built_at": "2026-11-11T20:33:50+0700",
+ "script_file": "Docs\\Niches\\AMN-8_Museum-Object-Stories\\Videos\\crowned-buddha-altarpiece-2026\\vi\\S2_script_vi.md",
+ "script_version": "0.4.3",
+ "voice_text_sha256_12": "fa2887841b09",
+ "inputs": {
+  "voice": {
+   "file": "Docs\\Niches\\AMN-8_Museum-Object-Stories\\Videos\\crowned-buddha-altarpiece-2026\\vi\\clips\\VA-07_voice_vi.mp3",
+   "sha256_12": "971b20ab5cb8"
+  },
+  "subtitles": {
+   "file": "Docs\\Niches\\AMN-8_Museum-Object-Stories\\Videos\\crowned-buddha-altarpiece-2026\\vi\\clips\\VA-07_subtitles_vi.srt",
+   "sha256_12": "d58ff1b8caf6"
+  },
+  "segments": {
+   "file": ".agents/skills/produce-video/examples/amn8-06/segments.py",
+   "sha256_12": "f589a6e17bc2"
+  },
+  "render_lib": {
+   "file": ".agents/skills/produce-video/scripts/render_lib.py",
+   "sha256_12": "3f5fab95cf2f"
+  }
+ },
+ "output": {
+  "file_name": "crowned-buddha-altarpiece-2026_vi.mp4",
+  "kept_in_repo": false,
+  "sha256_12": "8e3ca87e2ce8",
+  "size_bytes": 41020923,
+  "duration_s": 119.53,
+  "integrated_lufs": -14.9,
+  "true_peak_db": -4.1,
+  "c2pa_count": 0
+ },
+ "probe": {
+  "flag": [],
+  "review": [
+   "TX-1",
+   "TX-2",
+   "VI-2"
+  ],
+  "report": "Docs/Niches/AMN-8_Museum-Object-Stories/Videos/crowned-buddha-altarpiece-2026/vi/build/probe-report.md"
+ },
+ "tools": {
+  "ffmpeg": "ffmpeg version 9.0.2-essentials_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+  "python": "3.12.10",
+  "pillow": "13.0.0"
+ }
+}

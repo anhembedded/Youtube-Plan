@@ -26,6 +26,13 @@ Chỉ ghi số đo thật; ước tính ghi rõ là ước tính.
 | :--- | :--- | :--- |
 | Kiểm tra nguồn `1942.149`, tải ảnh `CC0` (`VA-01`, `VA-04`) | Chưa ghi | Sẽ ghi khi khép bước dựng |
 
+## 2b. Kiểm bản dựng
+Kiểm tra độc lập bởi Independent Video Cut Reviewer theo rubric `.agents/skills/review-video/references/rubric.md` (8 chiều TE, VI, AU, CO, IM, MO, TX, ST, RE, PO). Đã xem toàn bộ 6 tờ ảnh tiếp xúc (`sheet_01.png`..`sheet_06.png`, 71 khung), 5 tờ storyboard (`storyboard_01.png`..`storyboard_05.png`, 51 ô tương ứng 51 câu thoại), và trích xuất khung hình độ phân giải cao tại các điểm chuyển tiếp. `segments.py check` xác nhận 0 vi phạm vùng mặt thiêng liêng (`CS-007`). Trợ lý không nghe trực tiếp được bằng tai người: các chỉ số âm thanh đo bằng máy (-14,9 LUFS, Peak -4,1 dBTP, BGM-02 tại -28 dB); vòng thẩm định tai nghe thực tế và giao diện ứng dụng bàn giao cho owner kiểm trên điện thoại.
+
+| Phiên bản | SHA-256 (12) | Ngày | Kết luận | Chặn / Cần sửa / Nhỏ | Tóm tắt |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| `vi/build` ([`build-manifest_vi.json`](vi/build-manifest_vi.json)) | `8e3ca87e2ce8` | 2026-11-11 | Sẵn sàng cho owner kiểm trên điện thoại | `0 / 0 / 1` | Đo: 119.53 s, 39.1 MiB, 1080 × 1920 (9:16), 30 fps h264 yuv420p, BT.709 limited, AAC 48 kHz stereo; -14,9 LUFS, true peak -4,1 dBTP, 0 C2PA, không khung đen. Không có hình đứng yên > 1,5s trừ các khoảng dừng ngắm hiện vật có chủ ý và 4,0s thẻ cuối (`VI-2`, `MO-10`). Vùng mặt thiêng liêng (`CS-007`, `D-057`) của tượng Phật Cleveland và tượng Mathura an toàn tuyệt đối (0 vi phạm). Thử nghiệm nhạc nền (`D-065`, `CH-11`): BGM-02 phối ở mức -28 dB dưới giọng đọc, âm nền êm, không lấn át. Phụ đề: không có câu nào vượt 2 dòng (`TX-2`), căn chỉnh cân đối, phông Be Vietnam Pro. Thẻ nguồn cuối giữ tĩnh 4,0 giây đầy đủ 5 dấu hiệu tin cậy (`PO-1`, `D-033`), tuyên bố bản quyền CC0 Cleveland, cam kết kênh Objects of Asia và khai báo giọng AI. Nhỏ: Cue 31-32 và 35-37 nhịp đọc phụ đề nhanh (34-41 cps) theo tốc độ giọng AI; chưa kiểm được loa ngoài điện thoại (`AU-8`), ngữ điệu tên riêng (`AU-7`) và che khuất giao diện TikTok (`TX-7`) do thuộc khâu kiểm trên điện thoại của owner. |
+
 ## 3. Số liệu sau 7 ngày (`KPI-1` đến `KPI-4`)
 TODO → De-risk phase: ghi theo quy trình đọc số liệu kênh sau 7 ngày đăng (`read-channel-results`).
 
