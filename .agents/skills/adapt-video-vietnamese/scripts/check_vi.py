@@ -10,8 +10,8 @@ facts stay with a person (references/vi-rules.md). Output: Markdown table of PAS
 """
 import argparse, re, sys, unicodedata
 
-NEW_STYLE = re.compile(r'(?<![qQ])(?:[oO][àáảãạ]|[oO][èéẻẽẹ]|[uU][ỳýỷỹỵ])', re.U)   # hoà, khoẻ, thuý
-OLD_STYLE = re.compile(r'(?<![qQ])(?:[òóỏõọ][aA]|[òóỏõọ][eE]|[ùúủũụ][yY])', re.U)  # hòa, khỏe, thúy
+NEW_STYLE = re.compile(r'(?<![qQ])(?:[oO][àáảãạ]|[oO][èéẻẽẹ]|[uU][ỳýỷỹỵ])\b', re.U)   # hoà, khoẻ, thuý (open syllables only)
+OLD_STYLE = re.compile(r'(?<![qQ])(?:[òóỏõọ][aA]|[òóỏõọ][eE]|[ùúủũụ][yY])\b', re.U)  # hòa, khỏe, thúy (open syllables only)
 # an ASCII-only token that cannot be a Vietnamese syllable: letters f j w z, an initial or final no Vietnamese syllable has
 INIT = r'(?:ngh|ng|nh|gh|gi|ch|th|tr|ph|kh|qu|[bcdghklmnpqrstvx])?'
 SYLL = re.compile(r'^' + INIT + r'[aeiouy]{1,3}(?:ch|ng|nh|[cmnpt])?$', re.I)
