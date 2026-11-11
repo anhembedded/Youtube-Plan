@@ -16,7 +16,7 @@ import argparse, glob, hashlib, json, os, re, shutil, subprocess, sys, tempfile,
 ROOT = os.getcwd()
 SKILL = os.path.join(ROOT, '.agents', 'skills')
 SFX_FILES = ['SFX-01_whoosh-soft', 'SFX-02_chime-spotlight', 'SFX-03_sea-waves', 'SFX-04_tick-card', 'SFX-05_card-close',
-             'SFX-06_ceramic-resonance', 'SFX-07_wistful-linger']
+             'SFX-06_ceramic-resonance', 'SFX-07_wistful-linger', 'SFX-08_singing-bowl']
 
 def sha(path, n=12):
     h = hashlib.sha256()

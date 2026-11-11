@@ -176,12 +176,14 @@ SFX_FILES = {
     'card':    'SFX-05_card-close',
     'ceramic': 'SFX-06_ceramic-resonance',
     'linger':  'SFX-07_wistful-linger',
+    'bowl':    'SFX-08_singing-bowl',
+    'singing_bowl': 'SFX-08_singing-bowl',
 }
-SFX_DB = {'whoosh': -19, 'chime': -20, 'sea': -27, 'tick': -22, 'card': -16, 'ceramic': -18, 'linger': -16}
+SFX_DB = {'whoosh': -19, 'chime': -20, 'sea': -27, 'tick': -22, 'card': -16, 'ceramic': -18, 'linger': -16, 'bowl': -22, 'singing_bowl': -22}
 def sound(kind, t, dur=None, db=0.0):
     """Schedule a sound effect from shared Docs/Resources/Audio/SFX/ (CH-11): 'whoosh' (a camera zoom), 'chime' (a spotlight; put it
-    in the pause before the phrase), 'tick' (a card or layout change), 'sea' (a bed of waves for dur s), 'card', 'ceramic', or
-    'linger' (SFX-07, wistful unresolved ending across the final 4s card)."""
+    in the pause before the phrase), 'tick' (a card or layout change), 'sea' (a bed of waves for dur s), 'card', 'ceramic',
+    'linger' (SFX-07, wistful unresolved ending across the final 4s card), or 'bowl' (SFX-08, meditative singing bowl)."""
     SFX.append((kind, _OFFSET[0] + t, dur, db))
 
 _SFX_WAV_CACHE = {}
@@ -239,6 +241,17 @@ def _synth(kind, dur, sr, rng):
              + 0.35 * np.sin(2 * np.pi * 440.00 * t) * np.exp(-t / 3.0)
              + 0.15 * np.sin(2 * np.pi * 146.83 * t) * np.exp(-t / 2.8))
         return y * np.minimum(1.0, t / 0.35) * np.exp(-np.maximum(0.0, t - d_ * 0.55) / 1.1)
+    if kind in ('bowl', 'singing_bowl'):
+        d_ = dur or 3.5; n = int(sr * d_); t = np.arange(n) / sr
+        f0 = 216.0; beat = 1.0 + 0.15 * np.sin(2 * np.pi * 2.2 * t)
+        y = (1.00 * np.sin(2 * np.pi * f0 * t) * beat * np.exp(-t / 2.6)
+             + 0.55 * np.sin(2 * np.pi * (f0 * 2.76) * t) * (1.0 + 0.1 * np.sin(2 * np.pi * 3.1 * t)) * np.exp(-t / 1.8)
+             + 0.25 * np.sin(2 * np.pi * (f0 * 5.40) * t) * np.exp(-t / 1.1)
+             + 0.10 * np.sin(2 * np.pi * (f0 * 8.90) * t) * np.exp(-t / 0.6)
+             + 0.04 * np.sin(2 * np.pi * (f0 * 13.2) * t) * np.exp(-t / 0.3))
+        tap = np.exp(-t / 0.015) * np.sin(2 * np.pi * 180 * t) * 0.3
+        y = (y + tap) * np.minimum(1.0, t / 0.015) * np.minimum(1.0, (d_ - t) / 0.3)
+        return y / (np.max(np.abs(y)) + 1e-9)
     raise ValueError(kind)
 
 def mix_sfx(voice_wav, out_wav, sr=48000):

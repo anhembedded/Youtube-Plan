@@ -2,11 +2,11 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.4.3 (2026-11-11): cập nhật theo câu kết owner duyệt trực tiếp — hỏi về transcendent Buddha, mời chia sẻ bình luận, lời hứa kênh Objects of Asia và mời Follow (`D-061`, `D-062`) · 0.4.2: Phương án B & Sambhogakāya · 0.4.1 (2026-11-11) |
-| Status | **Chờ owner đọc to và duyệt bản 0.4.3** (`D-053`, `D-055`, `D-061`, `D-062`) |
+| Version | 0.4.3 (2026-11-11): cập nhật theo câu kết owner duyệt trực tiếp — hỏi về transcendent Buddha, mời chia sẻ bình luận, lời hứa kênh Objects of Asia và mời Follow (`D-061`, `D-062`); bổ sung `SFX-08` chuông xoay Mật tông theo yêu cầu owner · 0.4.2: Phương án B & Sambhogakāya · 0.4.1 (2026-11-11) |
+| Status | **Approved (bản 0.4.3)** (owner duyệt: *"ok duyetej script"*, chat 2026-11-11, `D-053`, `D-055`, `D-061`, `D-062`) |
 | Tests | R-14, R-15, R-16, R-17, CS-007, D-057, D-061 |
 | Brief | [Pilot-Brief.md](Pilot-Brief.md) |
-| Next step | Owner đọc to cả hai bản `0.4.2` (`D-055`), đánh dấu câu vấp & báo số phút; sửa nếu cần rồi tạo giọng và dựng mẫu (`S-3`) |
+| Next step | Tạo giọng đọc AI (Nichalia Schwartz cho EN, giọng AI cho VI theo D-025, D-048), sinh phụ đề SRT, và dựng video cục bộ (`build.py`, D-056) |
 
 **Hiện vật chính:** *Altarpiece with Buddha Enthroned*, Cleveland Museum of Art **`1942.149`** ([`SRC-322`](../../Sources.md)), ảnh `CC0` (`2479 × 3400 px`, `VA-01`).
 
@@ -95,7 +95,7 @@ Objects of Asia. Every object, a detail rarely noticed. Follow to discover the n
 - **Ràng buộc khung hình `VA-06`:** Chỉ lia góc quay trên 55% nửa trên của ảnh (các tháp đá và mái vòm cổ kính), loại bỏ toàn bộ phần sân gạch có người đi lại và biển báo/cầu thang hiện đại bên dưới để giữ bầu không khí thiêng liêng cổ xưa (`D-057`).
 
 ## 6. Sound
-- Dùng đủ bộ tiếng động tổng hợp `CH-11` (`D-039`: `'whoosh'`, `'chime'`, `'tick'`, `'card'`) từ `Docs/Resources/Audio/SFX/`, kèm âm kết **`SFX-07_wistful-linger.mp3` (`'linger'`)** ở 4 giây thẻ nguồn cuối; không nhạc nền; đích `-14 LUFS`, đỉnh <= `-1.5 dBTP`.
+- Dùng bộ tiếng động chuẩn `CH-11` (`'whoosh'`, `'chime'`, `'tick'`, `'card'`) từ `Docs/Resources/Audio/SFX/`, bổ sung **`SFX-08_singing-bowl.mp3` (`'bowl'`, `-22 dB`)** ngân sâu tĩnh tại ở SC-1, SC-4 (tán Bồ đề) & SC-5 (cõi Báo thân), và âm kết **`SFX-07_wistful-linger.mp3` (`'linger'`)** ở 4 giây thẻ nguồn cuối; không nhạc nền; đích `-14 LUFS`, đỉnh <= `-1.5 dBTP`.
 
 ## 7. Asset register and rights
 | ID | Asset, file | Source | Licence | Checked |
