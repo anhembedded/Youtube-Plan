@@ -117,6 +117,7 @@ Trạng thái: Met, Partly, Not yet, Waiting. Tách **1.1. Quy tắc cố địn
 - **Giải pháp (hướng 1, owner chọn 2026-11-11):**
   - VA-03: bản 1.672 × 1.100 px của chính ảnh 530613 (SRC-315): đủ nét cho khung dọc, thấy người được kéo lên hay thả xuống, không thấy miệng hầm; VA-01 (600 px, thấy miệng hầm) chỉ dùng làm cảnh phụ rất ngắn hoặc bỏ.
   - VA-04: ảnh miệng hầm cận cảnh ở Tam giác Sắt (SRC-316), **không phải Đức Phổ**; chỉ dùng kèm nhãn trên hình "Iron Triangle, 1967 — a different place" để cho thấy miệng hầm hẹp thế nào; không nêu tên người trong ảnh.
+  - VA-02 giữ lại (owner nhắc 2026-11-11: ảnh cao): 4.022 × 6.000 px, khung dọc, nét nhất; dùng làm cảnh "lính đi trên lối mòn cách Đức Phổ 8 km" kể theo chú thích NARA, lia từ trên xuống, không nói đó là cảnh ra khỏi hầm.
   - `TODO → De-risk phase`: đối chiếu trang catalog gốc cho VA-04 (owner có thể dán trang).
 - **Hầm nào:** hầm trong hai ảnh chưa xác định; kịch bản không được nói đó là hầm Sầu Đâu (S1b §5.4).
 - **Số đo:** các số 60–80 cm, nóc dày trên 5 m là ước lượng của một bài báo (SRC-311); cần một nguồn thứ hai (tài liệu bảo tàng hay sử Đảng bộ) hoặc nêu rõ là lời báo.
