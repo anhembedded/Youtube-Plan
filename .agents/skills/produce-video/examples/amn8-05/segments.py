@@ -66,6 +66,7 @@ def sc2(vo, d):
         fr = R.crossfade(lambda tt: R.crossfade(ph, mp, tt, t_m - 0.2, 0.5), ph, t, t_b, 0.5)
         if t < t_m - 0.2 or t > t_b + 0.5: R.spot(fr, SPOT_HOLE, R.fade(t, t_l - 0.2, d - 0.3, 0.4))
         R.put(fr, R.text('DUC PHO, 24 APRIL 1967', 'title', cy=TITLE_Y), R.fade(t, 0.2, t_m - 0.3))   # off before the map; the zoomed photo has faces under it later
+        R.put(fr, R.text('US National Archives · NAID 530613', 'credit'), R.fade(t, t_b + 0.3, d + 1))   # which archive: named while its caption is read
         R.put(fr, R.text('TODAY: DUC PHO WARD,', 'note', cy=1215, size=40), R.fade(t, t_m, t_b + 0.3))
         R.put(fr, R.text('QUẢNG NGÃI PROVINCE, CENTRAL VIETNAM', 'note', cy=1268, size=40), R.fade(t, t_m, t_b + 0.3)); return fr
     return f
@@ -73,15 +74,16 @@ def sc2(vo, d):
 def _news_card():
     """The newspaper card of S-2 SC-3: dark neutral archive card, no photograph (the card must not read as a picture of the tunnel)."""
     L = Image.new('RGBA', (R.W, R.H), R.BG + (255,)); dr = ImageDraw.Draw(L)
-    dr.rounded_rectangle([70, 470, 1010, 1330], radius=20, fill=(24, 28, 34, 255), outline=R.CARD_LINE + (255,), width=3)
+    dr.rounded_rectangle([70, 440, 1010, 1330], radius=20, fill=(24, 28, 34, 255), outline=R.CARD_LINE + (255,), width=3)
     rows = [('A TUNNEL IN ONE COMMUNE', R.BOLD(), 46, R.GOLD), ('OF DUC PHO DISTRICT', R.BOLD(), 46, R.GOLD), ('(2019 BOUNDARY)', R.REG(), 40, R.CARD), None,
             ('Sài Gòn Giải Phóng', R.BOLD(), 48, R.WHITE), ('Vietnamese newspaper · 6 March 2019', R.REG(), 40, R.CARD),
+            ('"Địa đạo giữa rừng thiêng"', R.REG(), 40, R.CARD),
             ('Sầu Đâu forest, Phổ Minh commune', R.REG(), 40, R.CARD), None,
             ('Commune tunnel works: 1945–1950', R.BOLD(), 40, R.WHITE), ('(commune party history, as quoted)', R.REG(), 40, R.CARD), None,
             ('NO SOURCE LINKS IT TO THE PHOTO', R.BOLD(), 40, R.GOLD)]
-    y = 520
+    y = 480
     for r in rows:
-        if r is None: dr.line([(150, y + 8), (930, y + 8)], fill=R.CARD_LINE + (180,), width=2); y += 30; continue
+        if r is None: dr.line([(150, y + 8), (930, y + 8)], fill=R.CARD_LINE + (180,), width=2); y += 26; continue
         txt, fn, size, col = r; dr.text((540, y), txt, font=ImageFont.truetype(fn, size), fill=col + (255,), anchor='mt'); y += size + 22
     return L
 NEWS_CARD = _news_card()
@@ -121,6 +123,7 @@ def sc5(vo, d):
         k = 1 + 0.04 * R.ease(t / d)
         fr = fr.resize((int(R.W * k), int(R.H * k)), Image.LANCZOS); l, tp = (fr.width - R.W) // 2, (fr.height - R.H) // 2 + 40
         fr = fr.crop((l, tp, l + R.W, tp + R.H))
+        R.put(fr, R.text('Sài Gòn Giải Phóng · 6 March 2019', 'credit'), R.fade(t, 0.3, d + 1))
         R.put(fr, R.text('THE ENTRANCE, 2019', 'title', cy=TITLE_Y), R.fade(t, 0.2, d + 1))
         R.put(fr, R.text('ILLUSTRATION · NEWSPAPER ESTIMATE', 'note', cy=1200, size=40), R.fade(t, 0.8, d + 1)); return fr
     return f
@@ -130,6 +133,7 @@ def sc6(vo, d):
     R.sound('tick', 0.3)
     def f(t):
         fr = go(TRAIL, K, t)
+        R.put(fr, R.text('US National Archives · NAID 17331470', 'credit'), R.fade(t, 4.8, d + 1))   # after the camera has moved below the faces
         R.put(fr, R.text('NARA CAPTION · 26 OCT 1967', 'note', cy=1215, size=40), R.fade(t, 0.6, d + 1))
         R.put(fr, R.text("SOLDIER RE-IDENTIFIED LATER", 'note', cy=1268, size=40), R.fade(t, 0.6, d + 1)); return fr
     return f
@@ -148,7 +152,7 @@ def _end_card():
     L = Image.new('RGBA', (R.W, R.H), R.BG + (255,)); dr = ImageDraw.Draw(L)
     dr.rounded_rectangle([70, 540, 1010, 1310], radius=20, fill=(24, 28, 34, 255), outline=R.CARD_LINE + (255,), width=3)
     rows = [('DUC PHO, 1967', R.BOLD(), 52, R.GOLD), ('Two US Army Signal Corps photographs', R.BOLD(), 40, R.WHITE),
-            ('National Archives', R.REG(), 40, R.CARD), ('NAID 530613 · NAID 17331470', R.REG(), 40, R.CARD), None,
+            ('US National Archives (College Park, Maryland)', R.REG(), 40, R.CARD), ('NAID 530613 · NAID 17331470', R.REG(), 40, R.CARD), None,
             ('Newspaper: Sài Gòn Giải Phóng,', R.BOLD(), 40, R.WHITE), ('6 March 2019', R.BOLD(), 40, R.WHITE), None,
             ('Script & fact-check: Objects of Asia team', R.REG(), 40, R.GOLD), ('Narration: AI voice', R.REG(), 40, R.CARD)]
     y = 590
