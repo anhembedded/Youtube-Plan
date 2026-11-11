@@ -6,8 +6,8 @@
 | Status | Done: danh sách lập từ dữ liệu thật của bảo tàng (SRC-149) |
 | Kiểm | A11 ([Discover AMN-8 §8b](Discover.md), §8b); R-15 ([Approach §7](../../../Project-Management/Initiation-phase/Approach.md#7-risk-register)) |
 | Task | [EPIC-006A](../../../../Tasks/epics/EPIC-006_derisk-museum-object-stories/completed/EPIC-006A_s1-object-shortlist.md) |
-| Mở rộng | [S-1b](S1b_vietnam-war-objects.md): hiện vật chiến tranh liên quan tới Việt Nam ở các bảo tàng khác (2026-11-10) |
-| Next step | S-2: chọn một hiện vật trong danh sách, viết kịch bản video thử ([EPIC-006B](../../../../Tasks/epics/EPIC-006_derisk-museum-object-stories/completed/EPIC-006B_s2-pilot-script.md)) |
+| Mở rộng | [S-1b](S1b_vietnam-war-objects.md): hiện vật chiến tranh liên quan tới Việt Nam ở các bảo tàng khác (2026-11-10) · [Kho ứng viên tổng hợp `Object-Pool/`](Object-Pool/README.md) (theo dõi trạng thái đã dùng/chưa dùng & các món mới kiểm) |
+| Next step | Đọc tại [Object-Pool/README.md](Object-Pool/README.md) để chọn hiện vật chưa dùng, rồi mở video thử tiếp theo |
 
 ## At a glance
 | | |

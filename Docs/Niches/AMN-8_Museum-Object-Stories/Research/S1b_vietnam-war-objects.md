@@ -5,7 +5,8 @@
 | Version | 0.2 (2026-11-10): thêm đồ vật gắn với con người, thời Pháp và thời Mỹ; quét Smithsonian và các bảo tàng Thụy Điển · 0.1 (2026-11-10) |
 | Status | Khảo sát xong, chưa chọn; chờ owner (Blueprint ready, không phải kết luận) |
 | Kiểm | A11, R-15, R-16, DS-10 ([Discover AMN-8](Discover.md)); [S-1](S1_object-shortlist.md) |
-| Next step | Owner chọn hiện vật và cách hiểu "chiến tranh"; rồi mở video |
+| Mở rộng | Đã hợp nhất vào [Kho ứng viên Việt Nam (`Object-Pool/Vietnam.md`)](Object-Pool/Vietnam.md) và [Nhật ký loại (`Object-Pool/Rejected-Log.md`)](Object-Pool/Rejected-Log.md) |
+| Next step | Đọc [Object-Pool/Vietnam.md](Object-Pool/Vietnam.md) để chọn ứng viên Việt Nam chưa dùng tiếp theo |
 
 ## At a glance
 | | |
