@@ -1,6 +1,6 @@
-# D-061 — AMN-8: câu hỏi cuối cho người xem thể hiện mình, và một dòng kết có lời hứa của kênh kèm lời mời follow
+# D-062 — AMN-8: câu hỏi cuối cho người xem thể hiện mình, và một dòng kết có lời hứa của kênh kèm lời mời follow
 
-**Scope:** AMN-8, mọi video từ video 07; sửa [`CH-12`](../Niches/AMN-8_Museum-Object-Stories/Channel/Editorial-and-Trust.md#7-ch-12--câu-mời-bình-luận-tinh-tế-mọi-video) (bổ sung, không bỏ [D-054](D-054_amn8-subtle-comment-prompt-every-video.md))
+**Scope:** AMN-8, mọi video từ video 07; sửa [`CH-12`](../Niches/AMN-8_Museum-Object-Stories/Channel/Editorial-and-Trust.md#7-ch-12--câu-mời-bình-luận-tinh-tế-mọi-video) (bổ sung, không bỏ [D-054](D-054_amn8-subtle-comment-prompt-every-video.md) và [D-061](D-061_amn8-creative-object-specific-closings.md))
 **Date:** 2026-11-11
 **Status:** Accepted
 **Decided by:** Owner, chat 2026-11-11, khi đọc kịch bản video 07: *"ko thấy gì gây tranh cãi, hay câu hỏi mở, phải có gì đó cho tụi khán giả comment thể hiện cái tôi, với chưa thấy kêu gọi follow, và nên kèm theo cam kết và triết lý của kênh"*
@@ -20,6 +20,8 @@ D-054 yêu cầu câu hỏi cuối rất tinh tế, trung lập, không có ch�
 | C. Kêu gọi mạnh ("bình luận ngay", "follow đi") | Có thể tăng tương tác ngắn hạn | Vi phạm tinh thần SRC-317; mất tin cậy của kênh |
 
 ## 3. Decision
+Tương thích với [D-061](D-061_amn8-creative-object-specific-closings.md) của owner (cùng ngày): câu kết không mở bằng khuôn "Lần tới…", viết riêng cho hiện vật; D-062 chỉ thêm dòng kết lời hứa và lời mời follow, và cho phép câu hỏi mời người xem nói về chính mình.
+
 🔴 Phương án B. Quy tắc bổ sung vào `CH-12` (mục 7.1):
 1. **Câu hỏi cuối** vẫn là một câu hỏi mở rút từ Insight, nhưng được chọn để người xem nói điều về chính họ (vật của họ, nơi của họ, quan điểm của họ), không phải chọn phe chính trị.
 2. **Dòng kết của kênh** (một cảnh ngắn sau câu hỏi, khoảng 8 giây lời đọc trên hình cuối rồi thẻ nguồn 4 giây): một câu lời hứa thật của kênh (ví dụ: ảnh bảo tàng thật, mọi điều có nguồn, mỗi video một cổ vật và một điều ít ai thấy) rồi một lời mời follow, chỉ dùng chữ "follow" (hoặc tương đương tiếng Việt), không "like", "subscribe", "comment" hay xin từ khóa.

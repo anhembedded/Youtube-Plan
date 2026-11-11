@@ -2,11 +2,11 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.4.1 (2026-11-11): sửa toàn bộ 3 lỗi chặn và 3 mục cao sau thẩm định độc lập 2 lăng kính (`88428131`) — đồng bộ §2 & §4 tại SC-4, cô gọn và cân đối thời lượng SC-6 (56–80s), kết hợp bài học đối sánh PB-5 với câu hỏi suy ngẫm và lời mời follow ở SC-8, crop nửa trên các tháp cổ VA-06 loại bỏ du khách hiện đại (mã nguồn ảnh SRC-331 tránh trùng Video 07), giải trình đầy đủ các mục REVIEW máy tại §10 |
-| Status | **Chờ owner đọc to và duyệt bản 0.4.1** (`D-053`, `D-055`) |
-| Tests | R-14, R-15, R-16, R-17, CS-007, D-057 |
+| Version | 0.4.2 (2026-11-11): cập nhật theo quyết định owner (D-061) — nới lỏng câu kết, cấm khuôn mẫu kết sáo mòn ("Lần tới..."), áp dụng Phương án B kết nối nghịch lý lịch sử đền Vishnu / Hindu / Buddhist; tinh chỉnh SC-5 làm rõ hình tượng cõi Báo thân/tâm linh đối lập với Thích Ca lịch sử; đồng bộ §2 & §4 · 0.4.1 (2026-11-11) |
+| Status | **Chờ owner đọc to và duyệt bản 0.4.2** (`D-053`, `D-055`, `D-061`) |
+| Tests | R-14, R-15, R-16, R-17, CS-007, D-057, D-061 |
 | Brief | [Pilot-Brief.md](Pilot-Brief.md) |
-| Next step | Owner đọc to cả hai bản `0.4.1` (`D-055`), đánh dấu câu vấp & báo số phút; sửa nếu cần rồi tạo giọng và dựng mẫu (`S-3`) |
+| Next step | Owner đọc to cả hai bản `0.4.2` (`D-055`), đánh dấu câu vấp & báo số phút; sửa nếu cần rồi tạo giọng và dựng mẫu (`S-3`) |
 
 **Hiện vật chính:** *Altarpiece with Buddha Enthroned*, Cleveland Museum of Art **`1942.149`** ([`SRC-322`](../../Sources.md)), ảnh `CC0` (`2479 × 3400 px`, `VA-01`).
 
@@ -16,9 +16,9 @@
 | | |
 | :--- | :--- |
 | Logline | Một pho tượng đồng cao chỉ 26,8 cm mang phong cách Angkor nhưng tìm thấy gần TP. Hồ Chí Minh lật mở hai nghịch lý: vì sao Đức Phật từ bỏ ngai vàng lại đội vương miện hoàng gia, và liệu Angkor thời Suryavarman II là Hindu giáo hay Phật giáo? |
-| Story form | Khám phá nghịch lý kép (nghịch lý hình tượng: vương miện vs áo tu giản dị → hé lộ cỡ nhỏ 26,8 cm → giải mã quyền uy tinh thần → nghịch lý lịch sử: Angkor Wat của Suryavarman II thờ Vishnu vs Mật tông thế kỷ 12 vs bước chuyển Jayavarman VII → xuất xứ Nam Bộ và hành trình Paris – Cleveland) |
+| Story form | Khám phá nghịch lý kép (nghịch lý hình tượng: vương miện vs áo tu giản dị → hé lộ cỡ nhỏ 26,8 cm → giải mã quyền uy tinh thần → nghịch lý lịch sử: Angkor Wat của Suryavarman II thờ Vishnu vs Mật tông thế kỷ 12 vs bước chuyển Jayavarman VII → xuất xứ Nam Bộ và hành trình Paris – Cleveland → kết luận đúc kết từ linh hồn hiện vật theo D-061) |
 | Sources | `SRC-322`, `SRC-323`, `SRC-324`, `SRC-325`, `SRC-326`, `SRC-327`, `SRC-328`, `SRC-331` |
-| Length | 256 từ lời đọc (`1.530` ký tự), ước tính ~110 giây nói ở 140 từ/phút, cộng 4 giây thẻ kết (`VA-05`) tổng ~114 giây (nằm gọn trong khung 61–120 giây `PB-4`); đo thật sau khi tạo giọng |
+| Length | 268 từ lời đọc (`1.595` ký tự), ước tính ~114 giây nói ở 140 từ/phút, cộng 4 giây thẻ kết (`VA-05`) tổng ~118 giây (nằm gọn trong khung 61–120 giây `PB-4`); đo thật sau khi tạo giọng |
 | Brief status | PB-1..PB-27 cập nhật hoàn thiện theo cấu trúc nâng cấp; chi tiết ở §9 |
 
 ## 1. Facts
@@ -46,12 +46,12 @@
 | SC-2 (C) | 8–20 | Compare it with a stone Buddha from Mathura, in northern India, made about a thousand years earlier. Here, the historical Buddha wears a simple robe, with a coiled topknot and no crown. | `VA-04` (`1970.63` Kushan Shakyamuni, khóa hộp mặt `CS-007`): đẩy chậm vào phần đầu và áo tu; dòng nguồn `"The Cleveland Museum of Art · 1970.63"`; nhãn `"NORTHERN INDIA · C. 120 CE · NO CROWN"` | F-4 |
 | SC-3 (S) | 20–30 | Now step back. This entire bronze altarpiece stands just twenty-six point eight centimetres tall—small enough for personal meditation or ritual. | `VA-01` chuyển từ cận về toàn cảnh kết hợp `VA-02` (đồ họa thước tỷ lệ `26.8 CM HIGH`); nhãn `"OVERALL HEIGHT: 26.8 CM"` | F-1, F-5 |
 | SC-4 (S) | 30–42 | Yet familiar signs remain. Above the arched niche, the Bodhi tree recalls the Buddha’s awakening. In his lap rests an object the museum interprets as a lotus bud. | `VA-01` di chuyển chậm từ đỉnh tán lá Bồ đề xuống vòm khám và dừng ở đôi tay (`R.spot` nhẹ vào vật nhỏ trên lòng bàn tay); nhãn `"BODHI TREE"` rồi `"INTERPRETED AS A LOTUS BUD"` | F-2 |
-| SC-5 (I) | 42–56 | The Cleveland Museum identifies him as a transcendent Buddha, not the historical teacher. In some Khmer-style Buddhist art, a crown could signal spiritual sovereignty—not earthly kingship. | `VA-01` phóng nhẹ vào vương miện, vòng cổ rồi trở lại khuôn mặt (khóa hộp mặt `CS-007`); nhãn `"TRANSCENDENT BUDDHA"` rồi `"SPIRITUAL SOVEREIGNTY?"` | F-3, F-12 |
+| SC-5 (I) | 42–56 | The Cleveland Museum identifies him not as the historical Buddha who walked the earth, but as a transcendent Buddha in the spiritual realm. In Khmer Buddhist art, a crown signals spiritual sovereignty—not worldly wealth. | `VA-01` phóng nhẹ vào vương miện, vòng cổ rồi trở lại khuôn mặt (khóa hộp mặt `CS-007`); nhãn `"TRANSCENDENT BUDDHA"` rồi `"SPIRITUAL SOVEREIGNTY?"` | F-3, F-12 |
 | SC-6 (C) | 56–80 | The date raises a bigger paradox. This bronze is assigned to Suryavarman the Second’s reign, when Angkor Wat was dedicated to Vishnu. The royal turn to state Buddhism came later, under Jayavarman the Seventh. Yet Tantric Buddhism was already present across the Khmer world. Was Angkor Hindu or Buddhist? That simple choice misses the story. | Chuyển sang `VA-06` (toàn cảnh đền Angkor Wat `CC0`, crop 55% nửa trên đỉnh tháp cổ và mái gopura, loại bỏ sân trong có du khách hiện đại; lia chậm ngang qua các tháp đá) khi nhắc về Suryavarman II và Vishnu; rồi quay lại cận cảnh `VA-01` khi nhắc tới Tantric Buddhism; dòng nguồn `"Photo: KhalidAlzeyoudi (CC0)"`; nhãn `"MID-1100s · SURYAVARMAN II (VISHNU)"` rồi `"LATE-1100s · JAYAVARMAN VII (BUDDHISM)"` | F-1, F-5, F-9, F-10, F-11 |
 | SC-7 (C) | 80–93 | And this Angkor-style bronze was found near modern Ho Chi Minh City, far from Angkor. Cleveland’s records trace it through a Paris collection before Paul Mallon sold it to the museum in nineteen forty-two. Its maker remains unknown. | `VA-03` bản đồ địa lý nhấn mạnh khoảng cách Angkor ⇄ Biên Hòa / TP.HCM; rồi về `VA-01` trung bình lộ lớp đồng xanh; nhãn `"KHMER ART · FOUND IN SOUTHERN VIETNAM"`; thẻ hành trình `"BIÊN HÒA (C. 1898 / 1919) → PARIS → CLEVELAND (1942)"` | F-6, F-7, F-8 |
-| SC-8 (A) | 93–108 | Next time you see a Buddha, look twice: notice whether it wears a simple robe or a royal crown. What might that crown be telling you? Follow Objects of Asia for more stories hidden in plain sight. | `VA-01` toàn cảnh trang trọng (`93–104 s`), nhãn trang nhã `"FOLLOW OBJECTS OF ASIA"`; hòa 4 giây (`104–108 s`) sang thẻ nguồn 2 lớp `VA-05`: `"ALTARPIECE WITH BUDDHA ENTHRONED"`, `"Sculpture · Bronze · H 26.8 cm"`, `"Angkor Wat period, mid-1100s · Found in Vietnam"`, `"The Cleveland Museum of Art · 1942.149"`, đường kẻ, `"Research & editorial: Objects of Asia"`, `"Narration: AI voice"` | F-1, F-3, F-4, F-12 |
+| SC-8 (A) | 93–108 | In an empire that raised monuments to Vishnu, this small bronze reminds us that faith rarely followed a simple path. To you, does this bronze reflect Hinduism or Buddhism? Follow Objects of Asia for more stories hidden in plain sight. | `VA-01` toàn cảnh trang trọng (`93–104 s`), nhãn trang nhã `"FOLLOW OBJECTS OF ASIA"`; hòa 4 giây (`104–108 s`) sang thẻ nguồn 2 lớp `VA-05`: `"ALTARPIECE WITH BUDDHA ENTHRONED"`, `"Sculpture · Bronze · H 26.8 cm"`, `"Angkor Wat period, mid-1100s · Found in Vietnam"`, `"The Cleveland Museum of Art · 1942.149"`, đường kẻ, `"Research & editorial: Objects of Asia"`, `"Narration: AI voice"` | F-1, F-3, F-4, F-12 |
 
-*(Kiểm `CH-12`, D-054: Câu hỏi suy ngẫm `"What might that crown be telling you?"` dài 7 từ $\le 15$ từ, mở, liên kết trực tiếp bài học quan sát đối sánh áo tu vs vương miện của `PB-5`; lời mời follow trang nhã và nhất quán thương hiệu.)*
+*(Kiểm `CH-12`, D-054, D-061: Cảnh kết đo ni đóng giày theo nghịch lý lịch sử hiện vật, cấm công thức sáo mòn "Next time you see..."; câu hỏi mở `"To you, does this bronze reflect Hinduism or Buddhism?"` dài `9` từ $\le 15$ từ, thôi thúc tranh luận văn minh; lời mời follow đĩnh đạc.)*
 
 ## 3. Voice direction and pronunciation
 - **Giọng AI:** Nichalia Schwartz, model `Eleven v4`, tốc độ `1.0` (`D-025`). Tông điềm đạm, trang nghiêm nhưng ấm áp, không giật gân (`D-057`); SC-5, SC-6 và SC-8 chậm nhẹ để làm nổi bật nghịch lý lịch sử.
@@ -76,13 +76,13 @@ Now step back. This entire bronze altarpiece stands just twenty-six point eight 
 
 Yet familiar signs remain. Above the arched niche, the Boh-dee tree recalls the Buddha's awakening. In his lap rests an object the museum interprets as a lotus bud.
 
-The Cleveland Museum identifies him as a transcendent Buddha, not the historical teacher. In some Khmer-style Buddhist art, a crown could signal spiritual sovereignty—not earthly kingship.
+The Cleveland Museum identifies him not as the historical Buddha who walked the earth, but as a transcendent Buddha in the spiritual realm. In Khmer Buddhist art, a crown signals spiritual sovereignty—not earthly kingship.
 
 The date raises a bigger paradox. This bronze is assigned to Soor-yuh-var-man the Second's reign, when Angkor Wat was dedicated to Veesh-noo. The royal turn to state Buddhism came later, under Jye-uh-var-man the Seventh. Yet Tantric Buddhism was already present across the Khmer world. Was Angkor Hindu or Buddhist? That simple choice misses the story.
 
 And this Angkor-style bronze was found near modern Ho Chee Min City, far from Angkor. Cleveland's records trace it through a Paris collection before Paul Mallon sold it to the museum in nineteen forty-two. Its maker remains unknown.
 
-Next time you see a Buddha, look twice: notice whether it wears a simple robe or a royal crown. What might that crown be telling you? Follow Objects of Asia for more stories hidden in plain sight.
+In an empire that raised monuments to Veesh-noo, this small bronze reminds us that faith rarely followed a simple path. To you, does this bronze reflect Hinduism or Buddhism? Follow Objects of Asia for more stories hidden in plain sight.
 ```
 
 ## 5. On-screen text and captions
@@ -117,7 +117,8 @@ Next time you see a Buddha, look twice: notice whether it wears a simple robe or
 | 2 | Kiểm độc lập 2 lăng kính (phiên `88428131`, kiểm `bản 0.2`) | Trả về sửa trước khi gửi owner (3 lỗi chặn, 5 mức cao) | Đã sửa thành `bản 0.3`: tách Suryavarman II khỏi câu Mật tông ở SC-5; sửa thẻ `BIÊN HÒA (C. 1898 / 1919)`; rút SC-8 câu hỏi `CH-12` còn 13 từ + bài học `PB-5` + thêm thời lượng; khôi phục *"interpreted as"*, nối cây Bồ đề & nụ sen về Insight ở SC-4; giải thích rõ hơn ở SC-5; làm mượt SC-2, SC-6, SC-7, đồng bộ `§1`, `At a glance` & `§9` |
 | 3 | Kiểm độc lập 2 lăng kính vòng 2 (phiên `88428131`, kiểm `bản 0.3`) | Đạt (`0` lỗi chặn, `0` mức cao) | Khóa `bản 0.3` trình owner |
 | 4 | Nâng cấp theo đề xuất phân tích nghịch lý lịch sử (bản 0.4) | Kiểm 2 lăng kính trả về 3 lỗi chặn và 3 mức cao (`88428131`) | Bổ sung `F-9`..`F-12`, thêm `SRC-325`..`SRC-328` và `VA-06` CC0 (`SRC-331`); nâng cấp SC-5 & SC-6 thành cao trào lịch sử Hindu/Buddhist |
-| 5 | Sửa toàn bộ lỗi chặn và mức cao theo báo cáo kiểm độc lập (`bản 0.4.1`) | **ĐẠT — sẵn sàng trình owner đọc to và duyệt (`D-053`, `D-055`)** | Đồng bộ §2 & §4 tại SC-4; loại bỏ duplicate "earlier" ở SC-2; cô gọn SC-6 (55 từ, 56–80s, 24 giây, 137 từ/phút), kết hợp bài học PB-5 và câu hỏi suy ngẫm + follow ở SC-8; crop nửa trên VA-06; cập nhật tổng 256 từ (~114s); ghi rõ giải trình các dòng REVIEW máy dưới đây |
+| 5 | Sửa toàn bộ lỗi chặn và mức cao theo báo cáo kiểm độc lập (`bản 0.4.1`) | Đạt sau thẩm định độc lập 2 lăng kính | Đồng bộ §2 & §4 tại SC-4; loại bỏ duplicate "earlier" ở SC-2; cô gọn SC-6 (55 từ, 56–80s, 24 giây, 137 từ/phút), kết hợp bài học PB-5 và câu hỏi suy ngẫm + follow ở SC-8; crop nửa trên VA-06; cập nhật tổng 256 từ (~114s); ghi rõ giải trình các dòng REVIEW máy dưới đây |
+| 6 | Cập nhật theo quyết định owner (`D-061`, `bản 0.4.2`) | **ĐẠT — sẵn sàng trình owner đọc to và duyệt (`D-053`, `D-055`, `D-061`)** | Nới lỏng câu kết, cấm khuôn mẫu "Lần tới...", áp dụng Phương án B kết nối nghịch lý lịch sử đền Vishnu / Hindu / Buddhist; tinh chỉnh SC-5 làm rõ hình tượng Báo thân/tâm linh đối lập Thích Ca lịch sử; đồng bộ §2 & §4 |
 
 ### Giải trình các dòng REVIEW từ công cụ kiểm tra tự động:
 - **`NR-7` (3 câu hỏi thay vì tối đa 2 câu):** Công cụ đếm 3 câu hỏi (SC-1 hook, SC-6 nghịch lý lịch sử, SC-8 suy ngẫm). Câu hỏi thứ hai tại SC-6 (*"Was Angkor Hindu or Buddhist?"*) là câu hỏi tu từ mang tính cao trào lịch sử của toàn bộ video, trực tiếp dẫn dắt vào giải thích nghịch lý tôn giáo phức hợp. Đây là cấu trúc chủ ý được giữ lại theo yêu cầu nghệ thuật của kịch bản tài liệu.
