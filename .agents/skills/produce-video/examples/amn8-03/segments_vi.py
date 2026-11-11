@@ -241,7 +241,7 @@ def sc9_vi(vo, d):
     R.sound('whoosh', 0.05, db=3.5)
     R.sound('ceramic', max(0.2, t_neck - 0.1), db=2.0)
     R.sound('tick', max(0.2, t_foot - 0.1), db=4.5)
-    R.sound('card', max(0.5, speech_end - 0.2), db=4.0)
+    R.sound('linger', max(0.5, speech_end - 0.1), 3.9, db=3.0)
     K = [(0, S.J4_UPPER), (speech_end, S.J4_WIDE)]
     def jar_fn(t):
         fr = R.rgba(R.move(S.JAR4, K, t))

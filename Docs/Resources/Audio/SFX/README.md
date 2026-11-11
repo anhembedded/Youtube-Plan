@@ -29,7 +29,7 @@ Mọi video trong bất kỳ ngách nào khi cần gọi hiệu ứng âm thanh 
 | **`SFX-04`** | `'tick'` | `SFX-04_tick-card.mp3` | **`-22 dB`** | **Chuyển đổi đồ họa / Thẻ thông tin:** Tiếng chạm nhẹ của thẻ gỗ hoặc lật trang giấy tài liệu khi xuất hiện thẻ năm, thẻ chữ tiêu đề hoặc chuyển bố cục. |
 | **`SFX-05`** | `'card'` | `SFX-05_card-close.mp3` | **`-16 dB`** | **Đóng video / Thẻ hiện vật:** Hợp âm piano hoặc cello trầm ấm khi mở thẻ thông tin hiện vật cuối video (`Object Card`), tạo cảm giác trang trọng và trọn vẹn. |
 | **`SFX-06`** | `'ceramic'` | `SFX-06_ceramic-resonance.mp3` | **`-18 dB`** | **Chạm chất liệu gốm / hiện vật vật lý (Đã có):** Một tiếng gõ tay cực khẽ, trầm ấm lên thân bình gốm sành men (không leng keng gắt), dùng khi soi chi tiết cốt đất, men gốm hoặc cắt sang hiện vật đối chứng. |
-| **`SFX-07`** | `'linger'` | `SFX-07_wistful-linger.mp3` | **`-16 dB`** | **Âm kết hồi tưởng, dang dở (Tiêu chí chung cuối mọi video AMN-8, chờ owner tạo file):** Âm vang mong lung, tiếc nuối quá khứ, kết lơ lửng không giải về âm chủ (nốt piano nỉ + âm bội cello xa nhẹ), trải dưới 4 giây thẻ hiện vật cuối để đọng dư âm. |
+| **`SFX-07`** | `'linger'` | `SFX-07_wistful-linger.mp3` | **`-16 dB`** | **Âm kết hồi tưởng, dang dở (Đã có, tiêu chí chung cuối mọi video AMN-8):** Âm vang mong lung, tiếc nuối quá khứ, kết lơ lửng không giải về âm chủ, trải dưới `4 giây` thẻ hiện vật cuối để đọng dư âm. |
 
 ---
 

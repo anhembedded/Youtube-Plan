@@ -4,8 +4,8 @@
 | :--- | :--- |
 | Video | `AMN-8`, bản tiếng Việt của video 02 — [S2_script_vi.md](S2_script_vi.md) (`D-048`, [EPIC-006K](../../../../../../Tasks/epics/EPIC-006_derisk-museum-object-stories/incomplete/EPIC-006K_vietnamese-track-pilot.md)) |
 | Nền tảng | **TikTok** (bản tiếng Anh đăng riêng YouTube Shorts & Facebook Reels ở [Publish-Pack.md](../Publish-Pack.md), [D-046](../../../../../Decisions/D-046_drop-tiktok-from-validation.md)) |
-| Trạng thái đăng | Chưa đăng — bản dựng [amn8-02-namban-screen-vi-v2.mp4](final/amn8-02-namban-screen-vi-v2.mp4) (`sha256: 7d06722c73db`) đã qua tự kiểm `review-video`, chờ owner xem trên điện thoại rồi đăng TikTok |
-| File dự kiến | [amn8-02-namban-screen-vi-v2.mp4](final/amn8-02-namban-screen-vi-v2.mp4) (`vi/final/amn8-02-namban-screen-vi-v2.mp4`, 46,8 MiB) + phụ đề `vi/VA-09_subtitles_vi.srt` |
+| Trạng thái đăng | Chưa đăng — bản dựng [amn8-02-namban-screen-vi-v3.mp4](final/amn8-02-namban-screen-vi-v3.mp4) (`sha256: c67a4b1d2991`) đã qua tự kiểm `review-video`, chờ owner xem trên điện thoại rồi đăng TikTok |
+| File dự kiến | [amn8-02-namban-screen-vi-v3.mp4](final/amn8-02-namban-screen-vi-v3.mp4) (`vi/final/amn8-02-namban-screen-vi-v3.mp4`, 46,9 MiB) + phụ đề `vi/VA-09_subtitles_vi.srt` |
 
 ---
 

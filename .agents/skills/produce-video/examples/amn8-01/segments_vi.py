@@ -222,6 +222,7 @@ END_CARD_VI = _end_card_vi()
 
 def sc9_vi(vo, d):
     speech_end = max(2.5, d - 4.0)
+    R.sound('linger', speech_end, 3.9)
     f_q = ImageFont.truetype(R.BOLD(), 40)
     def dots_fn(t):
         fr = R.rgba(R.move(STATUE, [(0, C_FACE), (speech_end, C_FULL)], t))

@@ -145,7 +145,7 @@ END_CARD = _end_card()
 def sc8(vo, d):
     t_card = d - 4.0; t_sp = R.at(vo, d, 'Spot some grain')
     K = [(0, WIDE), (d, wide(0.03))]
-    R.sound('card', max(0.5, t_card - 0.1))
+    R.sound('linger', max(0.5, t_card - 0.1), 3.9)
     def f(t):
         return R.crossfade(lambda tt: go(PRINT, K, tt), lambda tt: END_CARD.copy(), t, t_card - 0.3, 0.5)
     return f

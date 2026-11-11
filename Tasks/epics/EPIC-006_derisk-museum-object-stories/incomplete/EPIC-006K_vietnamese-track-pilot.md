@@ -17,7 +17,7 @@ Owner thêm một bản tiếng Việt cho TikTok (D-048). Chưa biết giờ bi
 ## 3. Acceptance criteria
 - [x] 1. Owner chọn video nguồn và giọng (D-048); không tạo tài khoản hay chi tiền thay owner (C7). *(Video 02 `namban-screen-2026`; owner chốt toàn ngách AMN-8 dùng giọng AI và gửi `clips/VA-03_voice_vi.mp3` ngày 2026-11-11).*
 - [x] 2. `vi/S2_script_vi.md`: viết lại theo giọng kênh (D-034), cùng mã SC và VA, mỗi dữ kiện truy về F-n (CH-7), bảng tên riêng có lựa chọn Hán Việt hay tên gốc; tự kiểm hai lăng kính như kịch bản tiếng Anh ([Video-Workflow bước 3](../../../../Docs/Niches/AMN-8_Museum-Object-Stories/Workflow/Video-Workflow.md); kiểm độc lập tạm dừng, D-041). *(Bản 0.2 đã tiếp thu góp ý đọc thành tiếng của owner, đạt `check_vi.py` 0 FLAG).*
-- [ ] 3. Giọng và phụ đề SRT tiếng Việt từ chữ của kịch bản; bản dựng `vi/final/` đạt kiểm bản dựng (loudness, thẻ màu, chữ có dấu không lỗi, chữ không đè mặt); owner nghiệm thu trên điện thoại. *(Đã xong `vi/VA-09_subtitles_vi.srt`, bản dựng `v2` `sha256: 7d06722c73db` đạt `review-video` 0/0/0; chờ owner kiểm trên điện thoại).*
+- [ ] 3. Giọng và phụ đề SRT tiếng Việt từ chữ của kịch bản; bản dựng `vi/final/` đạt kiểm bản dựng (loudness, thẻ màu, chữ có dấu không lỗi, chữ không đè mặt); owner nghiệm thu trên điện thoại. *(Đã xong `vi/VA-09_subtitles_vi.srt`, bản dựng `v3` `sha256: c67a4b1d2991` kèm âm kết `SFX-07` đạt `review-video` 0/0/0; chờ owner kiểm trên điện thoại).*
 - [ ] 4. Giờ owner và giờ máy của bản tiếng Việt ghi ở `vi/Results.md`, tách bản tiếng Anh (KPI-7, R-18); không ước tính thay số đo.
 - [ ] 5. Owner đăng TikTok theo `vi/Publish-Pack_vi.md`; sau 7 ngày ghi số đo ở `vi/Results.md`; không gộp vào KPI-6 của bản tiếng Anh (D-046).
 
@@ -28,7 +28,7 @@ Owner thêm một bản tiếng Việt cho TikTok (D-048). Chưa biết giờ bi
 | [Video-Workflow §5](../../../../Docs/Niches/AMN-8_Museum-Object-Stories/Workflow/Video-Workflow.md) | Sửa theo giờ biên đo được |
 
 ## Resume (optional; while unfinished)
-- **Last verified (2026-11-11):** đã xuất bản dựng tiếng Việt `v2` cho Video 02 (`namban-screen-2026/vi/final/amn8-02-namban-screen-vi-v2.mp4`, `sha256: 7d06722c73db`, `46,8 MiB`, `121,20 s`, ảnh `6800 px` HIRES, thẻ cuối tách rõ `Kịch bản & kiểm chứng: Objects of Asia` & `Giọng đọc: AI`), đạt `segments_vi.py check` + `review-video` (`0` lỗi kỹ thuật). Ngoài ra đã viết sẵn nháp `vi/S2_script_vi.md` cho Video 01 (`dong-duong-planetary-deity-2026`) chờ owner duyệt và gửi giọng.
+- **Last verified (2026-11-11):** đã xuất bản dựng tiếng Việt `v3` cho Video 02 (`namban-screen-2026/vi/final/amn8-02-namban-screen-vi-v3.mp4`, `sha256: c67a4b1d2991`, `46,9 MiB`, `121,20 s`, ảnh `6800 px` HIRES, thẻ cuối `Kịch bản & kiểm chứng: Objects of Asia` / `Giọng đọc: AI`, âm kết `SFX-07` `'linger'`), đạt `segments_vi.py check` + `review-video` (`0` lỗi kỹ thuật). Ngoài ra đã viết sẵn nháp `vi/S2_script_vi.md` cho Video 01 (`dong-duong-planetary-deity-2026`) chờ owner duyệt và gửi giọng.
 - **Unchecked:** phần nghiệm thu trên điện thoại của tiêu chí 3, tiêu chí 4 (báo giờ owner), tiêu chí 5 (đăng TikTok + đọc số liệu ngày 7).
-- **Blocker:** chờ owner kiểm bản cắt `v2` trên điện thoại, báo số phút làm (`KPI-7`), và đăng TikTok (tài khoản do owner tạo, `C7`).
-- **Next action:** nhận phản hồi/số phút của owner sau khi xem `amn8-02-namban-screen-vi-v2.mp4` trên điện thoại; nếu đạt, chạy `publish-video` handoff TikTok theo `vi/Publish-Pack_vi.md`.
+- **Blocker:** chờ owner kiểm bản cắt `v3` trên điện thoại, báo số phút làm (`KPI-7`), và đăng TikTok (tài khoản do owner tạo, `C7`).
+- **Next action:** nhận phản hồi/số phút của owner sau khi xem `amn8-02-namban-screen-vi-v3.mp4` trên điện thoại; nếu đạt, chạy `publish-video` handoff TikTok theo `vi/Publish-Pack_vi.md`.
