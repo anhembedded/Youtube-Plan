@@ -163,17 +163,20 @@ def sc8_vi(vo, d):
     return f
 
 def card_layer_vi():
-    """CH-9 / PO-1 / D-048 Vietnamese end card: >= 40 px above y=1300."""
+    """CH-9 / PO-1 / D-048 Vietnamese end card: >= 40 px above y=1300, two layers separated by rule."""
     L = Image.new('RGBA', (R.W, R.H), (0, 0, 0, 0))
     dr = ImageDraw.Draw(L)
-    dr.rounded_rectangle([65, 760, R.W - 65, 1255], radius=20, fill=(18, 22, 26, 238), outline=R.GOLD + (255,), width=3)
-    dr.text((R.W / 2, 835), 'NGƯỜI PHƯƠNG NAM XA LẠ ĐẾN', font=ImageFont.truetype(R.BOLD(), 46), fill=R.GOLD + (255,), anchor='mm')
-    dr.text((R.W / 2, 900), "Arrival of the 'Southern Barbarians'", font=ImageFont.truetype(R.REG(), 40), fill=R.CARD + (245,), anchor='mm')
-    dr.text((R.W / 2, 965), 'Nhật Bản, khoảng 1600 · 146,7 × 337,2 cm', font=ImageFont.truetype(R.BOLD(), 40), fill=R.WHITE + (255,), anchor='mm')
-    dr.text((R.W / 2, 1030), 'The Cleveland Museum of Art · 1960.193', font=ImageFont.truetype(R.REG(), 40), fill=R.WHITE + (255,), anchor='mm')
-    dr.text((R.W / 2, 1118), 'Kịch bản & kiểm chứng: Objects of Asia', font=ImageFont.truetype(R.BOLD(), 40), fill=R.GOLD + (255,), anchor='mm')
+    dr.rounded_rectangle([65, 650, R.W - 65, 1255], radius=20, fill=(18, 22, 26, 240), outline=R.GOLD + (255,), width=3)
+    dr.text((R.W / 2, 710), 'NGƯỜI PHƯƠNG NAM XA LẠ ĐẾN', font=ImageFont.truetype(R.BOLD(), 46), fill=R.GOLD + (255,), anchor='mm')
+    dr.text((R.W / 2, 772), 'Arrival of the "Southern Barbarians"', font=ImageFont.truetype(R.REG(), 40), fill=R.CARD + (245,), anchor='mm')
+    dr.text((R.W / 2, 838), 'Nhật Bản · Thời Momoyama · Khoảng 1600', font=ImageFont.truetype(R.BOLD(), 40), fill=R.WHITE + (255,), anchor='mm')
+    dr.text((R.W / 2, 900), 'Bình phong 6 tấm · Mực, màu, vàng trên giấy', font=ImageFont.truetype(R.REG(), 40), fill=R.WHITE + (255,), anchor='mm')
+    dr.text((R.W / 2, 962), 'Mỗi tấm: 146,7 × 337,2 cm (cao × rộng)', font=ImageFont.truetype(R.REG(), 40), fill=R.CARD + (245,), anchor='mm')
+    dr.text((R.W / 2, 1026), 'The Cleveland Museum of Art · 1960.193', font=ImageFont.truetype(R.BOLD(), 40), fill=R.WHITE + (255,), anchor='mm')
+    dr.line([(125, 1072), (R.W - 125, 1072)], fill=R.CARD_LINE + (180,), width=2)
+    dr.text((R.W / 2, 1122), 'Nghiên cứu & biên tập: Objects of Asia', font=ImageFont.truetype(R.BOLD(), 40), fill=R.GOLD + (255,), anchor='mm')
     voice_line = 'Giọng đọc: Tự thu âm' if os.environ.get('VI_VOICE') == 'human' else 'Giọng đọc: AI'
-    dr.text((R.W / 2, 1184), voice_line, font=ImageFont.truetype(R.BOLD(), 40), fill=R.CARD + (255,), anchor='mm')
+    dr.text((R.W / 2, 1188), voice_line, font=ImageFont.truetype(R.BOLD(), 40), fill=R.CARD + (255,), anchor='mm')
     return L
 
 def sc11_vi(vo, d):

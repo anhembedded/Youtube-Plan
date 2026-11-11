@@ -55,8 +55,9 @@ Mỗi video khi đăng lên YouTube (và bản rút gọn trên TikTok / Faceboo
 [One-to-two sentence hook/summary of the video from S-2 §8.]
 
 Image: a real photograph (CC0) of [Object Title], [Country/Period, Date], [Museum Name], [Accession Number], [Direct Object URL]
-Script: written and fact-checked by the Objects of Asia team from the sources below. Maps and on-screen text: made by the team.
+Script: researched and edited independently by Objects of Asia (maps and on-screen text made in-house from the sources below).
 Narration: AI voice.
+Independent educational project; not affiliated with or endorsed by the museum.
 
 Sources:
 1. [Museum object record]

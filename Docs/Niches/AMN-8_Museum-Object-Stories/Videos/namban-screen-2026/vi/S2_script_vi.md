@@ -96,13 +96,15 @@ Cleveland vẫn giữ bản gốc. [short pause] Năm hai nghìn không trăm ha
 
 ```text
 NGƯỜI PHƯƠNG NAM XA LẠ ĐẾN
-Arrival of the "Southern Barbarians" · Nhật Bản, khoảng 1600
-Bình phong 6 tấm · 146,7 × 337,2 cm
+Arrival of the "Southern Barbarians"
+Nhật Bản · Thời Momoyama · Khoảng 1600
+Bình phong 6 tấm · Mực, màu, vàng trên giấy
+Mỗi tấm: 146,7 × 337,2 cm (cao × rộng)
 The Cleveland Museum of Art · 1960.193
-Kịch bản & kiểm chứng: Objects of Asia
+Nghiên cứu & biên tập: Objects of Asia
 Giọng đọc: AI
 ```
-*(Ghi chú: dòng `"Kịch bản & kiểm chứng: Objects of Asia"` tách riêng với `"Giọng đọc: AI"` theo chuẩn `CH-9` cập nhật 2026-11-11.)*
+*(Ghi chú: tách hai lớp bằng đường kẻ giữa hồ sơ hiện vật bảo tàng và trách nhiệm biên tập độc lập `"Nghiên cứu & biên tập: Objects of Asia"` / `"Giọng đọc: AI"` theo chuẩn `CH-9` đã cập nhật 2026-11-11.)*
 
 ---
 

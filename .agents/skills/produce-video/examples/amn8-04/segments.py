@@ -133,7 +133,7 @@ def _end_card():
             ('Hokusai · Japan, early 1830s', R.BOLD(), 40, R.WHITE), ('Colour woodblock · 25.6 × 37.5 cm', R.REG(), 40, R.CARD),
             ('The Cleveland Museum of Art, 1930.189', R.REG(), 40, R.CARD), None,
             ('Photos: Cleveland, CC0 (print and', R.BOLD(), 40, R.WHITE), ('two Edo print blocks)', R.BOLD(), 40, R.WHITE),
-            ('Script & fact-check: Objects of Asia team', R.REG(), 40, R.GOLD),
+            ('Research & editorial: Objects of Asia', R.REG(), 40, R.GOLD),
             ('Narration: AI voice', R.REG(), 40, R.CARD)]
     y = 610
     for r in rows:

@@ -53,10 +53,10 @@
 | :--- | :--- |
 | **1. Truth before drama** | Không bóp méo, thổi phồng dữ kiện hay gán ghép nhân quả quá mức nguồn dẫn để tạo kịch tính |
 | **2. Context before judgment** | Không phán xét quá khứ, văn hóa hay tôn giáo bằng cách đơn giản hóa bối cảnh (`PB-8`) |
-| **3. Curiosity before certainty** | Không giả vờ biết điều nguồn chưa rõ; khi các nguồn mâu thuẫn hoặc khuyết tên người làm, nói thẳng là chưa rõ hoặc bỏ qua (`PB-2`) |
+| **3. Curiosity before certainty** | Không giả vờ biết điều nguồn chưa rõ; khi các nguồn mâu thuẫn hoặc khuyết tên người làm, nói thẳng là chưa rõ hoặc bỏ qua (`PB-2`). **Không bao giờ dùng sự tự tin hay trôi chảy của giọng đọc AI để thay thế mức độ chắc chắn của bằng chứng:** giả thuyết phải được đọc đúng như giả thuyết |
 | **4. Insight before information volume** | Ưu tiên chiều sâu của phát hiện trung tâm hơn số lượng dữ kiện liệt kê (`D-036`) |
 | **5. Respect before entertainment** | Không biến con người, trang phục hay tín ngưỡng thành đạo cụ gây cười hoặc giật gân (`D-034`, `PB-8`) |
-| **6. Transparency before authority** | Nêu rõ nguồn, phân biệt rõ dữ kiện của nguồn với lời bình/cách đọc của kênh (`AX-7`, `D-033`) |
+| **6. Transparency before authority** | Nêu rõ nguồn, phân biệt rõ dữ kiện của nguồn với lời bình/cách đọc của kênh (`AX-7`, `D-033`). *Objects of Asia không tự nhận là cơ quan có thẩm quyền về di sản châu Á, mà là một người dẫn đường độc lập giúp khán giả hiểu chúng* |
 
 ---
 
@@ -78,8 +78,10 @@
 - **Nguồn nghiên cứu & Quyết định:** [Research/Trust-Signals.md](../Research/Trust-Signals.md); phê duyệt tại [D-033](../../../Decisions/D-033_trust-signals-and-c2pa.md) (2026-11-07).
 
 1. **Giây 0–3 (Góc trên bên phải):** Dòng chữ nhỏ `"Real museum photograph · [Tên bảo tàng]"` để khán giả biết ngay hình ảnh là ảnh chụp thật, không phải ảnh AI.
-2. **3–4 giây cuối (Thẻ hiện vật):** Ghi tên hiện vật, nước/niên đại, chất liệu, kích thước, tên bảo tàng, số hiệu (`accession number`), **tách rõ hai phần** (owner chốt 2026-11-11): phần viết kịch bản và kiểm chứng thông tin là **đội ngũ Objects of Asia** (`"Script & fact-check: Objects of Asia team"` / tiếng Việt `"Kịch bản & kiểm chứng: Objects of Asia"`) và giọng đọc là **AI** (`"Narration: AI voice"` / tiếng Việt `"Giọng đọc: AI"`, không dùng từ `"tổng hợp"` để tránh hiểu nhầm AI tổng hợp thông tin).
-3. **Đầu phần mô tả video:** Khối minh bạch chuẩn ghi rõ kịch bản và kiểm chứng thông tin do đội ngũ Objects of Asia thực hiện và giọng đọc là AI (xem [`Platform-Settings.md §2.2`](Platform-Settings.md#22-khung-mô-tả-video-chính-thức-khối-minh-bạch-d-033-ở-đầu-mô-tả)).
+2. **3–4 giây cuối (Thẻ hiện vật):** Ghi đầy đủ hai lớp tách nhau bằng đường kẻ rõ ràng:
+   - *Lớp hồ sơ hiện vật bảo tàng:* tên hiện vật (kèm tên gốc trong hồ sơ nếu bản Việt hóa làm mềm sắc thái), nước/thời kỳ/niên đại, **loại hình & chất liệu**, kích thước ghi rõ đơn vị và `(cao × rộng)` (hoặc `mỗi tấm`), tên bảo tàng và mã số hiệu (`accession number`).
+   - *Lớp trách nhiệm biên tập độc lập & AI:* `"Research & editorial: Objects of Asia"` (tiếng Việt `"Nghiên cứu & biên tập: Objects of Asia"`) và `"Narration: AI voice"` (tiếng Việt `"Giọng đọc: AI"`, không dùng từ `"tổng hợp"` để tránh hiểu nhầm AI tổng hợp thông tin). Không tự nhận có hội đồng cố vấn học thuật trừ khi nêu tên học giả thực sự đã đọc duyệt và đồng ý ghi nhận.
+3. **Đầu phần mô tả video:** Khối minh bạch chuẩn ghi rõ kịch bản do đội ngũ Objects of Asia nghiên cứu & biên tập từ nguồn trích dẫn, giọng đọc là AI, kèm dòng tuyên bố dự án giáo dục độc lập không liên kết hay được bảo trợ bởi bảo tàng (xem [`Platform-Settings.md §2.2`](Platform-Settings.md#22-khung-mô-tả-video-chính-thức-khối-minh-bạch-d-033-ở-đầu-mô-tả)).
 4. **Bình luận ghim:** Câu hỏi tương tác + danh sách nguồn chính + lời mời báo lỗi công khai.
 5. **Trang giới thiệu kênh (`About / Description`):** Mục `"HOW WE MAKE THESE VIDEOS"` (xem [`Identity-and-Profile.md §3.1`](Identity-and-Profile.md#31-youtube-youtube-studio--customization--profile)).
 6. **Quy tắc chữ ký C2PA (Phương án A):** Bản video cuối cùng dựng qua `ffmpeg` không mang siêu dữ liệu C2PA của file âm thanh (`grep -c -a c2pa` trên file `.mp4` cuối phải ra `0`), kênh chủ động minh bạch bằng chữ để tránh nền tảng gắn nhãn tự động gây hiểu lầm hình ảnh hiện vật là AI (`SRC-224`, `SRC-226`).
