@@ -42,6 +42,8 @@
 
 ### `FX-04` — Thước Đo Tỷ Lệ & Khung Kỹ Thuật HUD (Scale HUD & Calipers Bracket)
 - **Bản chất kỹ thuật:** Vẽ đồ họa vector bằng Pillow/PIL: đường caliper thẳng đứng màu vàng kim (`GOLD = (222, 180, 90)`) hoặc trắng (`WHITE`), hai đầu có vạch giới hạn (tick marks), mũi tên hai chiều, và chữ số đo chính xác (`H 26.8 CM / 10.5 IN`). Có thể bổ sung hình bóng bàn tay người (`HAND SCALE ≈ 18 CM`) để đối chiếu.
+- **Chuẩn căn chỉnh vật lý (Physical Alignment Guard):** Hai vạch giới hạn ngang (ticks) của caliper **bắt buộc phải gióng đúng vào điểm chóp cao nhất (spire pinnacle) và chân đế thấp nhất (pedestal base)** của hiện vật trên màn hình. Tuyệt đối không để vạch thước lơ lửng giữa thân (ví dụ ngang đầu gối/bụng) gây sai lệch trực quan về chiều cao hiện vật.
+- **Khớp 100% số đo với phụ đề & lời đọc (Number Integrity):** Phụ đề tuyệt đối không được ngắt dòng hay tách cue làm gãy số đo (ví dụ: tách chữ "hai" ở câu trước, "mươi sáu phẩy tám" ở câu sau khiến người xem ngộ nhận là 16.8 cm thay vì 26.8 cm).
 - **Ứng dụng điển hình:** Dùng ở phân đoạn nhắc về kích thước thực tế của hiện vật (SC-3).
 - **Cảm giác thị giác ("Wow"):** Cung cấp sự kinh ngạc trực quan (Awe factor) khi người xem nhận ra một kiệt tác chi tiết phi thường thực chất "nhỏ hơn gang tay của bạn".
 - **Âm thanh phối hợp:** Tiếng gõ thước kỹ thuật [`SFX-04_tick-card`](SFX/README.md).
@@ -52,20 +54,24 @@
 - **Cảm giác thị giác ("Wow"):** Trải nghiệm như một chuyên gia giám định bảo tàng cầm kính lúp soi từng milimét cổ vật.
 - **Âm thanh phối hợp:** [`SFX-04_tick-card`](SFX/README.md) khi khung kính lúp xuất hiện.
 
-### `FX-06` — Chia Màn Hình Đối Chiếu (Comparative Split-Screen / Angle Juxtaposition)
-- **Bản chất kỹ thuật:** Dựng khung đôi 50/50 dọc hoặc quét góc chéo (diagonal wipe). Bên trái là hiện vật đối chứng, bên phải là hiện vật chính (hoặc hai góc chụp khác nhau trước/sau).
-- **Ứng dụng điển hình:** Đối lập bức tượng Phật Mathura (Ấn Độ, thế kỷ 2, y tu mộc mạc không vương miện) với tượng Phật Khmer Angkor (thế kỷ 12, vương miện hoàng gia châu báu); hoặc đền Angkor Wat thờ thần Hindu giáo vs tượng Phật Mật tông.
-- **Cảm giác thị giác ("Wow"):** Trực quan hóa xung đột tư tưởng / nghịch lý lịch sử ngay trong một khung hình duy nhất.
-- **Âm thanh phối hợp:** Tiếng vút gió chuyển cảnh [`SFX-01_whoosh-soft`](SFX/README.md).
+### `FX-06` — Chia Màn Hình Đối Chiếu & Đồng Bộ Tiêu Điểm (Comparative Split-Screen & Dual Focus Zoom)
+- **Bản chất kỹ thuật:** Dựng khung đôi 50/50 dọc (540x1920 mỗi bên) với thanh ngăn cách màu vàng kim sang trọng. Bên trái là hiện vật chính, bên phải là hiện vật đối chứng.
+- **Đồng bộ tiêu điểm phóng đại (Synchronized Dual Focus Zoom):** Khi mở đầu cảnh, cả hai bên hiển thị toàn cảnh; khi lời đọc nhắc đến chi tiết đối chiếu cụ thể nào (ví dụ vương miện hoàng gia vs búi tóc đơn sơ, vòng ngọc vs áo tu mộc mạc), **cả hai khung hình phải đồng thời phóng to (zoom)** vào đúng chi tiết tương ứng đó.
+- **Ứng dụng điển hình:** Đối lập bức tượng Phật Mathura (Ấn Độ, thế kỷ 2, y tu mộc mạc không vương miện) với tượng Phật Khmer Angkor (thế kỷ 12, vương miện hoàng gia châu báu).
+- **Cảm giác thị giác ("Wow"):** Trực quan hóa xung đột tư tưởng / nghịch lý lịch sử ngay trong một khung hình duy nhất với camera chuyển động song hành.
+- **Âm thanh phối hợp:** Tiếng vút gió chuyển cảnh [`SFX-01_whoosh-soft`](SFX/README.md) và chime [`SFX-02_chime-spotlight`](SFX/README.md).
 
-### `FX-07` — Thẻ Đồ Họa Trượt Chuyển Động (Glassmorphism Slide-In Card)
-- **Bản chất kỹ thuật:** Bảng chữ đồ họa cao cấp trên nền kính mờ tối màu (`RGBA(24, 28, 34, 235)`), góc bo tròn (`radius=20`), viền chỉ mảnh màu vàng kim, chuyển động trượt nhẹ nhàng (Slide up hoặc Slide from side) từ ngoài khung hình vào vị trí trung tâm hoặc 1/3 dưới.
-- **Ứng dụng điển hình:** Hiển thị mốc lịch sử đối lập, trích dẫn học thuật của bảo tàng, hoặc nghịch lý đức tin.
+### `FX-07` — Thẻ Ngữ Cảnh, Tiến Trình Lịch Sử & Nhận Diện Kênh (Context, Timeline & Signature Badge)
+- **Bản chất kỹ thuật:** Khung đồ họa kính mờ bán trong suốt (alpha composite), viền đôi màu vàng kim.
+- **Trục tiến trình lịch sử (Historical Timeline HUD):** Khi nhắc đến các triều đại, thế kỷ và nghịch lý tôn giáo (ví dụ vua Suryavarman II đền Angkor Wat thờ Vishnu vs vua Jayavarman VII Phật giáo), bắt buộc phải có trục thời gian hiển thị niên đại và chú thích làm rõ truyền thống tôn giáo (ví dụ: `Thần Vishnu: Đấng bảo trợ tối cao của Ấn Độ giáo / Hinduism`).
+- **Ứng dụng điển hình:** SC-6 (Tiến trình lịch sử thế kỷ 12), SC-8 (Nhận diện kênh Objects of Asia và mời Follow).
 - **Cảm giác thị giác ("Wow"):** Đẳng cấp đồ họa documentary của các đài truyền hình quốc tế (BBC, Discovery, Vox Borders).
-- **Âm thanh phối hợp:** [`SFX-05_card-close`](SFX/README.md) hoặc [`SFX-04_tick-card`](SFX/README.md).
+- **Âm thanh phối hợp:** [`SFX-05_card-close`](SFX/README.md), [`SFX-04_tick-card`](SFX/README.md) hoặc [`SFX-08_singing-bowl`](SFX/README.md).
 
-### `FX-08` — Bản Đồ Hải Trình & Tuyến Địa Lý Động (Geographic Route & Provenance Journey)
-- **Bản chất kỹ thuật:** Chuyển động lia máy trên bản đồ địa hình cao độ Natural Earth (`VA-03`), vẽ cung đường hành trình phát sáng (glow arc) nối các trạm dừng chân: `BIÊN HÒA / NAM BỘ → PARIS → CLEVELAND`, kèm nhịp đập điểm sáng (pulsing waypoint dot) tại từng địa danh.
+### `FX-08` — Bản Đồ Địa Lý Động & Biên Giới Quốc Gia (Animated Geographic Journey & Borders)
+- **Bản chất kỹ thuật:** Chuyển động lia máy trên bản đồ địa hình cao độ Natural Earth (`VA-03`), vẽ cung đường hành trình phát sáng nối các trạm dừng chân, kết hợp **đường biên giới quốc gia (`ne_10m_admin_0_boundary_lines_land.geojson`)** và tên quốc gia (`CAMPUCHIA`, `VIỆT NAM`).
+- **Khớp 100% địa danh được nhắc:** Nếu lời đọc nhắc đến địa danh nào (ví dụ: "Thành phố Hồ Chí Minh", "Biên Hòa", "Angkor"), bản đồ bắt buộc phải có đầy đủ các điểm mốc đó kèm đường vòng cung kết nối và thẻ khoảng cách (`~ 400 KM`).
+- **Khớp thời lượng thoại (Narration-Sync):** Bản đồ chỉ hiển thị đúng khoảng thời gian lời đọc nói về vị trí địa lý; khi lời kể chuyển sang hồ sơ bảo tàng / bộ sưu tập, phải chuyển cảnh ngay sang thẻ hành trình bảo tàng hoặc hiện vật.
 - **Ứng dụng điển hình:** Cảnh nguồn gốc lai lịch và hành trình lưu lạc của hiện vật qua các châu lục (SC-7).
 - **Cảm giác thị giác ("Wow"):** Mở rộng tầm vóc không gian của cổ vật, kết nối mảnh đất Việt Nam với dòng chảy sưu tập nghệ thuật toàn cầu.
 - **Âm thanh phối hợp:** [`SFX-04_tick-card`](SFX/README.md) tại mỗi điểm dừng hoặc [`SFX-03_sea-waves`](SFX/README.md).
