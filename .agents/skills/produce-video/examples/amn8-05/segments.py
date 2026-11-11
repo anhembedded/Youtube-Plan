@@ -31,6 +31,7 @@ _T.paste(_T.crop(_t).filter(ImageFilter.GaussianBlur(14)), _t[:2], _m)
 TRAIL = _T; TRAIL.box_scale = 0.5; TRAIL.orient_from_wide = True
 TRAIL.protect = [(1000, 750, 1700, 1480),   # leading soldier, helmet and face
                  (2300, 750, 3000, 1500)]   # two soldiers behind
+MAP = Image.open(os.path.join(VID, 'images', 'VA-09_map-duc-pho.jpg')).convert('RGB')   # Natural Earth coast and land only (D-022): Củ Chi and Đức Phổ
 CREDIT = 'US Army photograph · National Archives'
 
 TITLE_Y = 380
@@ -57,13 +58,16 @@ def sc1(vo, d):
 
 def sc2(vo, d):
     t_l = R.at(vo, d, 'lowered into')
-    K = [(0, VIEW_A), (d, VIEW_B)]
+    t_m, t_b = R.at(vo, d, 'today a coastal'), R.at(vo, d, 'The National Archives caption')
+    K = [(0, VIEW_A), (d, VIEW_B)]; Km = [(t_m - 0.2, R.wide(MAP)), (t_b + 0.5, R.wide(MAP, 0.04))]
     R.sound('whoosh', 0.1, 1.2)
     def f(t):
-        fr = go(HOLE, K, t); R.spot(fr, SPOT_HOLE, R.fade(t, t_l - 0.2, d - 0.3, 0.4))
-        R.put(fr, R.text('DUC PHO, 24 APRIL 1967', 'title', cy=TITLE_Y), R.fade(t, 0.2, 8.0))   # off before the drift brings a face under it
-        R.put(fr, R.text('TODAY: DUC PHO WARD,', 'note', cy=1215, size=40), R.fade(t, 1.0, d + 1))
-        R.put(fr, R.text('QUẢNG NGÃI PROVINCE, CENTRAL VIETNAM', 'note', cy=1268, size=40), R.fade(t, 1.0, d + 1)); return fr
+        ph = lambda tt: go(HOLE, K, tt); mp = lambda tt: go(MAP, Km, tt)
+        fr = R.crossfade(lambda tt: R.crossfade(ph, mp, tt, t_m - 0.2, 0.5), ph, t, t_b, 0.5)
+        if t < t_m - 0.2 or t > t_b + 0.5: R.spot(fr, SPOT_HOLE, R.fade(t, t_l - 0.2, d - 0.3, 0.4))
+        R.put(fr, R.text('DUC PHO, 24 APRIL 1967', 'title', cy=TITLE_Y), R.fade(t, 0.2, t_m - 0.3))   # off before the map; the zoomed photo has faces under it later
+        R.put(fr, R.text('TODAY: DUC PHO WARD,', 'note', cy=1215, size=40), R.fade(t, t_m, t_b + 0.3))
+        R.put(fr, R.text('QUẢNG NGÃI PROVINCE, CENTRAL VIETNAM', 'note', cy=1268, size=40), R.fade(t, t_m, t_b + 0.3)); return fr
     return f
 
 def _news_card():
