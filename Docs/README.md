@@ -229,6 +229,8 @@ Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nh�
 | D-063 | AMN-8: lớp diễn giải biên tập giữa dữ kiện và kịch bản, và Tuyên ngôn Biên tập (`CH-13`) — [chi tiết](Decisions/D-063_amn8-editorial-interpretation-layer-and-manifesto.md) | R-14, R-17, A12, KPI-3, AX-7, AX-8, AX-9, D-062 | Accepted | 2026-11-11 |
 | D-065 | AMN-8: thử nghiệm nhạc nền (BGM) cho video tài liệu cổ vật ngắn (`CH-11`) — [chi tiết](Decisions/D-065_amn8-background-music-trial.md) | CH-8, CH-11, D-025, D-039 | Accepted | 2026-11-11 |
 | D-064 | AMN-8: thử định dạng The Artifact Showdown, nguyên tắc kênh không phán xử thay người xem (`CH-14`) — [chi tiết](Decisions/D-064_amn8-artifact-showdown-format-trial.md) | R-14, R-17, A12, KPI-3, AX-7, AX-9, CH-12, CH-13, D-062 | Accepted | 2026-11-11 |
+| D-066 | AMN-8: dòng kết đọc thành tiếng chỉ còn lời mời follow, lời hứa kênh ở thẻ cuối bằng chữ (sửa D-062) — [chi tiết](Decisions/D-066_amn8-closing-line-follow-only.md) | A12, A21, R-12, KPI-3, AX-8, AX-9, D-062 | Accepted | 2026-11-11 |
+| D-067 | Bộ công cụ dựng video `vidkit` bằng Python, đặt ở `tools/vidkit/` (sửa quy tắc repo không chứa mã sản phẩm) — [chi tiết](Decisions/D-067_video-toolkit-vidkit-python.md) | R-14, R-19, C1, D-021, D-056, D-065 | Accepted | 2026-11-11 |
 | D-049 | AMN-8: thử lời mời tương tác trong video, xen kẽ có và không có, từ video kế tiếp — [chi tiết](Decisions/D-049_amn8-cta-ab-test.md) | A12, A21, R-12, KPI-3, KPI-4 | Accepted | 2026-11-10 |
 | D-020 | Dùng ảnh di tích Đồng Dương trong sách Parmentier 1918 (miền công cộng) cho video thử của AMN-8 — [chi tiết](Decisions/D-020_use-public-domain-parmentier-1918-photos.md) | Gate 3, C1, C7 | Accepted (dòng ghi nguồn đổi theo D-027) | 2026-11-04 |
 

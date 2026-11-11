@@ -330,7 +330,7 @@ END_CARD = _end_card()
 
 def sc8(vo, d):
     """[FX-01] [FX-07] [FX-10] The whole sword in a strong slow push while the channel's line is said, a glass signature card slides in (FX-07), then the two-layer museum card for 4 s with SFX-07 (FX-10)."""
-    t_b = R.at(vo, d, 'Objects of Asia'); t_card = d - 4.0
+    t_b = 0.5; t_card = d - 4.0                 # the voice now says only the follow line (D-066)
     K = [(0, R.wide(SW)), (t_card, R.wide(SW, 0.18))]
     R.sound('card', max(0.4, t_b - 0.1)); R.sound('chime', t_b + 0.3)
     R.sound('card', max(0.5, t_card - 0.1)); R.sound('linger', t_card, 4.0)    # CH-11 (owner, 2026-11-11): SFX-07 under the last 4 s of every AMN-8 video
@@ -339,9 +339,7 @@ def sc8(vo, d):
         _open(fr, t, DARK)
         if t < t_card - 0.3:
             R.put(fr, R.text(SRC_01, 'credit'), R.fade(t, 0.2, t_card - 0.2))
-            card_in(fr, [('OBJECTS OF ASIA', True, 40, GOLD), (tr('Each artifact, one thing most people miss.', 'Mỗi cổ vật, một điều ít ai để ý.'), False, 32, WHITE),
-                         (tr('Real museum pieces, every claim sourced.', 'Hiện vật thật, thông tin có nguồn.'), False, 32, CARD), (tr('Follow to find the next one.', 'Follow để khám phá vật tiếp theo.'), True, 34, GOLD)],
-                    t, max(0.5, t_b - 0.1), t_card - 0.4, y=620, w=900)
+            card_in(fr, [('OBJECTS OF ASIA', True, 40, GOLD), (tr('Follow to find the next one.', 'Follow để khám phá vật tiếp theo.'), True, 36, WHITE)], t, max(0.4, t_b - 0.1), t_card - 0.4, y=620, w=900)
         return fr
     return f
 

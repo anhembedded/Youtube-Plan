@@ -111,17 +111,5 @@ If you had to carry just one on a long
 journey, which would you choose?
 
 29
-00:01:07,328 --> 00:01:08,498
-Objects of Asia.
-
-30
-00:01:09,045 --> 00:01:11,688
-Each artifact, one thing most people miss.
-
-31
-00:01:12,238 --> 00:01:14,863
-Real museum pieces, every claim sourced.
-
-32
-00:01:15,400 --> 00:01:17,061
+00:01:07,375 --> 00:01:08,498
 Follow to find the next one.

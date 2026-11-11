@@ -77,7 +77,8 @@ def main():
     env = dict(os.environ, FONTS=fonts, **({'VI': '1'} if a.lang == 'vi' else {}))
     print('1/6 preflight OK: script %s, voice %s, fonts %s' % (os.path.relpath(script, ROOT), os.path.basename(voice), fonts))
     # 2. subtitles
-    if not os.path.exists(srt):
+    if not os.path.exists(srt) or os.path.getmtime(srt) <= max(os.path.getmtime(voice), os.path.getmtime(script)):    # make it again when the voice or the script is newer
+        if os.path.exists(srt): os.remove(srt)
         cmd = [sys.executable, os.path.join(SKILL, 'produce-video', 'scripts', 'make_srt.py'), sdir, voice, srt] + (['--accept=yes'] if a.accept_srt else [])
         r = run(cmd)
         if r.returncode or not os.path.exists(srt): die('subtitle file not made; listen to the flagged sentences, then repeat with --accept-srt')

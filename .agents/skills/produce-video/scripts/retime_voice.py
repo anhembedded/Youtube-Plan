@@ -4,11 +4,13 @@
 The words, voice and delivery of every sentence stay as generated; only the silence between sentences changes. The sentence limits
 come from make_srt.py (the pauses of the audio matched to the sentences of the script), so the script and the voice must agree.
 
-Usage: python3 retime_voice.py <video folder> <voice in> <voice out.mp3> [--sentence-gap=0.45] [--scene-gap=0.85] [--before-last=1.1] [--lead=0.15]
+Usage: python3 retime_voice.py <video folder> <voice in> <voice out.mp3> [--sentence-gap=0.45] [--scene-gap=0.85] [--before-last=1.1] [--lead=0.15] [--drop=15,16,17]
   --sentence-gap  pause between two sentences of one scene (seconds)
   --scene-gap     pause between two scenes
   --before-last   pause before the last scene (the closing line of the channel)
   --lead          silence kept at the start
+  --drop          sentences to leave out, by their number in the script (1-based, comma separated); run it with the script that still holds them,
+                  then edit the script (owner, video 07: the channel's tagline lines were cut from the end)
 The input is never changed. Run make_srt.py (or build.py) again on the new file: its timings are new.
 """
 import os, re, subprocess, sys, tempfile
@@ -18,13 +20,15 @@ def run(cmd): subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL, stderr=
 
 def main():
     folder, vin, vout = sys.argv[1:4]
-    opt = {a[2:].split('=')[0]: float(a.split('=')[1]) for a in sys.argv[4:] if a.startswith('--') and '=' in a}
+    raw = {a[2:].split('=')[0]: a.split('=')[1] for a in sys.argv[4:] if a.startswith('--') and '=' in a}
+    drop = {int(x) for x in raw.pop('drop', '').split(',') if x}; opt = {k: float(v) for k, v in raw.items()}
     g_sent, g_scene, g_last, lead = opt.get('sentence-gap', 0.45), opt.get('scene-gap', 0.85), opt.get('before-last', 1.1), opt.get('lead', 0.15)
     tmp = tempfile.mkdtemp(prefix='retime_')
     out = subprocess.run([sys.executable, os.path.join(HERE, 'make_srt.py'), folder, vin, os.path.join(tmp, 't.srt'), '--accept=yes'],
                          capture_output=True, text=True)
     spans = [(int(m.group(1)), float(m.group(2)), float(m.group(3))) for m in re.finditer(r'^SC-(\d+)\s+([\d.]+)-\s*([\d.]+)s', out.stdout, re.M)]
     if not spans: sys.exit('could not read the sentence limits from make_srt.py:\n' + out.stdout[-600:] + out.stderr[-600:])
+    spans = [sp for i_, sp in enumerate(spans, 1) if i_ not in drop]
     last_sc = spans[-1][0]; parts, lst = [], []
     def silence(sec, name):
         p = os.path.join(tmp, name); run(['ffmpeg', '-y', '-f', 'lavfi', '-i', 'anullsrc=r=44100:cl=mono', '-t', f'{sec:.3f}', '-c:a', 'pcm_s16le', p]); return p

@@ -125,6 +125,7 @@
 ### 7.1. Bổ sung của [D-062](../../../Decisions/D-062_amn8-closing-promise-and-follow-line.md) (từ video 07)
 - **Câu hỏi cuối** chọn sao cho người xem nói về chính mình (vật của họ, nơi của họ, quan điểm của họ), không chọn phe chính trị; vẫn không có chữ "comment", "like", "subscribe".
 - **Dòng kết của kênh:** một cảnh ngắn sau câu hỏi (khoảng 8 giây lời đọc rồi thẻ nguồn 4 giây): một câu lời hứa thật của kênh (ảnh bảo tàng thật, mọi điều có nguồn, mỗi video một cổ vật và một điều ít ai thấy) rồi một lời mời "follow". Không hứa lịch đăng hay lượng.
+- **Cập nhật [D-066](../../../Decisions/D-066_amn8-closing-line-follow-only.md):** dòng kết đọc thành tiếng chỉ còn một lời mời "follow"; lời hứa của kênh nằm ở thẻ cuối bằng chữ, không đọc thành tiếng.
 - **Đo:** bình luận và follow trên 1.000 lượt xem, tách theo nền tảng; nếu Facebook Reels hạ hiển thị so với video trước thì bỏ lời mời ở bản Reels.
 
 ---

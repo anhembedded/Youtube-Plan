@@ -115,21 +115,5 @@ Nếu chỉ được mang một thanh đi đường xa,
 bạn sẽ chọn thanh nào?
 
 30
-00:01:07,702 --> 00:01:08,327
-Objects of Asia.
-
-31
-00:01:08,862 --> 00:01:10,226
-Mỗi cổ vật, một điều ít ai để ý.
-
-32
-00:01:10,774 --> 00:01:11,947
-Hiện vật bảo tàng thật,
-
-33
-00:01:11,947 --> 00:01:13,477
-thông tin có nguồn kiểm chứng.
-
-34
-00:01:14,020 --> 00:01:15,903
+00:01:07,704 --> 00:01:09,583
 Follow để khám phá vật tiếp theo.
