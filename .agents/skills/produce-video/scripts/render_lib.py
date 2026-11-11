@@ -23,6 +23,8 @@ FOCUS_Y = 860                            # D-029: the focal point of a camera bo
 MAX_BYTES = 50 * 1024 * 1024            # D-028: every file under 50 MiB (GitHub warns above it, SRC-186)
 LOUD_I, LOUD_TP, LOUD_LRA = -14, -1.5, 11   # editor brief section 4: about -14 LUFS (a convention), true peak at or below -1 dBTP
 FONTS = os.environ.get('FONTS', '')     # folder with BeVietnamPro-Bold.ttf and -Regular.ttf
+if (not FONTS or not os.path.isdir(FONTS)) and os.path.isdir(os.path.join('Docs', 'Resources', 'Fonts')):
+    FONTS = os.path.join('Docs', 'Resources', 'Fonts')
 def BOLD(): return os.path.join(FONTS, 'BeVietnamPro-Bold.ttf')
 def REG(): return os.path.join(FONTS, 'BeVietnamPro-Regular.ttf')
 
@@ -186,6 +188,41 @@ def sound(kind, t, dur=None, db=0.0):
     'linger' (SFX-07, wistful unresolved ending across the final 4s card), or 'bowl' (SFX-08, meditative singing bowl)."""
     SFX.append((kind, _OFFSET[0] + t, dur, db))
 
+# Background music (CH-11, D-065, Docs/Resources/Audio/BGM/README.md)
+BGM = []
+BGM_DIR = os.environ.get('BGM_DIR', os.path.join('Docs', 'Resources', 'Audio', 'BGM'))
+BGM_DIR_LEGACY = os.path.join('Docs', 'Niches', 'AMN-8_Museum-Object-Stories', 'Channel', 'BGM')
+BGM_FILES = {
+    'BGM-01': 'BGM-01_minimal-museum-drone_75s',
+    'BGM-02': 'BGM-02_piano-cello-history-take1_75s',
+    'BGM-03': 'BGM-03_piano-cello-history-take2_75s',
+    'BGM-04': 'BGM-04_piano-cello-history-take3_75s',
+    'BGM-05': 'BGM-05_piano-cello-history-take4_75s',
+    'BGM-06': 'BGM-06_ancient-temple-sunset-take1_75s',
+    'BGM-07': 'BGM-07_ancient-temple-sunset-take2_75s',
+}
+def music(kind_or_path, db=-28.0):
+    """Schedule background music from common BGM library or path (CH-11, D-065)."""
+    BGM.clear(); BGM.append((kind_or_path, db))
+
+def _load_bgm_file(kind_or_path, dur, sr):
+    import numpy as np
+    stem = BGM_FILES.get(kind_or_path, kind_or_path)
+    dirs = [d for d in (BGM_DIR, BGM_DIR_LEGACY) if os.path.isdir(d)]
+    path = next((os.path.join(d, stem + ext) for d in dirs for ext in ('', '.mp3', '.wav') if os.path.isfile(os.path.join(d, stem + ext))), None)
+    if not path and os.path.isfile(kind_or_path): path = kind_or_path
+    if not path: return None
+    r = subprocess.run(['ffmpeg', '-loglevel', 'error', '-i', path, '-ac', '1', '-ar', str(sr), '-f', 's16le', '-'], capture_output=True, check=True)
+    y = np.frombuffer(r.stdout, np.int16).astype(float) / 32768.0
+    if dur:
+        n = int(sr * dur)
+        if len(y) < n:
+            reps = int(np.ceil(n / len(y)))
+            y = np.tile(y, reps)[:n]
+        else:
+            y = y[:n]
+    return y
+
 _SFX_WAV_CACHE = {}
 def _load_sfx_file(kind, dur, sr):
     import numpy as np
@@ -270,6 +307,14 @@ def mix_sfx(voice_wav, out_wav, sr=48000):
             y = _synth(k, d, sr, rng)
         y = y / (np.sqrt(np.mean(y ** 2)) + 1e-9) * ref * 10 ** ((SFX_DB[k] + db) / 20)
         i = int(t0 * sr); out[i:i + len(y)] += y[:n - i]
+    if BGM:
+        k_bgm, db_bgm = BGM[0]
+        y_bgm = _load_bgm_file(k_bgm, len(out) / sr, sr)
+        if y_bgm is not None:
+            tgt_b = ref * 10 ** (db_bgm / 20)
+            scale_b = tgt_b / (np.sqrt(np.mean(y_bgm ** 2)) + 1e-9)
+            L = min(len(out), len(y_bgm))
+            out[:L] += y_bgm[:L] * scale_b
     out = np.clip(out, -0.99, 0.99)
     with wave.open(out_wav, 'w') as f: f.setnchannels(1); f.setsampwidth(2); f.setframerate(sr); f.writeframes((out * 32767).astype(np.int16).tobytes())
     return len(SFX)
@@ -671,10 +716,12 @@ def run(video_dir, segments, out_dir, argv):
         for sc in order:   # collect the effects of every scene in play order (a partial render still mixes them all)
             _OFFSET[0] = off; segments[sc][1](vo[sc], segments[sc][0]); off += segments[sc][0]
         _OFFSET[0] = 0.0
-        if SFX:
+        if 'bgm' in opt or 'music' in opt:
+            music(opt.get('bgm') or opt.get('music'), db=float(opt.get('bgm_db', -28.0)))
+        if SFX or BGM:
             vw, mw = os.path.join(out_dir, 'voice.wav'), os.path.join(out_dir, 'voice+sfx.wav')
             subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', opt['voice'], '-ac', '1', '-ar', '48000', '-c:a', 'pcm_s16le', vw], check=True)
-            print('sound effects mixed:', mix_sfx(vw, mw)); opt['voice'] = mw
+            print('sound effects & bgm mixed:', mix_sfx(vw, mw)); opt['voice'] = mw
         first = f'loudnorm=I={LOUD_I}:TP={LOUD_TP}:LRA={LOUD_LRA}'
         err = subprocess.run(['ffmpeg', '-hide_banner', '-i', opt['voice'], '-af', first + ':print_format=json', '-f', 'null', '-'], capture_output=True, text=True).stderr
         import json as _j; m = _j.loads(err[err.rindex('{'):err.rindex('}') + 1])   # pass 1: measure

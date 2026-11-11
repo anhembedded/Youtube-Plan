@@ -1,0 +1,29 @@
+# Thư viện Nhạc nền Dùng chung Cấp Dự án (`BGM-01` trở đi)
+
+| Trường | Giá trị |
+| :--- | :--- |
+| Phiên bản | 1.3 (2026-11-11): Lưu và lập chỉ mục thêm 2 bản Ancient Kingdom Soundtrack `BGM-06`, `BGM-07` (tứ tấu dây & sáo gỗ) · 1.2: `BGM-02..05` · 1.1: `BGM-01` |
+| Trạng thái | **Thử nghiệm (Trial / Experimental)** — Đánh giá trên Video 06 trước khi mở rộng kênh (`D-065`) |
+| Thư mục lưu file | `Docs/Resources/Audio/BGM/` |
+| Tích hợp dựng | `.agents/skills/produce-video/scripts/render_lib.py` (`R.music(path, db=-28)`) |
+| Chuẩn kỹ thuật | 48 kHz stereo MP3 · Âm lượng mix: `-26 dB` đến `-30 dB` (dưới giọng đọc `-14 LUFS`) |
+
+## 1. Bảng Đăng ký Nhạc nền Chính thức
+
+| ID | Tên file & Quy ước | Phong cách / Nhạc cụ | Thời lượng | Âm lượng mix | Trạng thái & Prompt |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **`BGM-01`** | `BGM-01_minimal-museum-drone.mp3` | Minimalist museum ambient, warm analog pad drone, zero percussion | 14.6 s gốc (bản loop: 75 s `BGM-01_minimal-museum-drone_75s.mp3`) | `-28 dB` đến `-30 dB` | **Sẵn sàng** · Prompt: *"Minimalist museum exhibition ambient soundscape. Ultra-soft, warm continuous analog pad drone with gentle harmonic resonance..."* |
+| **`BGM-02`** | `BGM-02_piano-cello-history-take1.mp3` | BBC History style: Soft piano, warm acoustic cello, slow emotional strings (Take 1) | 26.4 s gốc (bản loop: 75 s `BGM-02_piano-cello-history-take1_75s.mp3`) | `-28 dB` | **Sẵn sàng** · Prompt: *"An elegant and introspective documentary score. Soft acoustic piano playing slow, thoughtful notes, joined by a warm, rich solo cello and gentle background string ensemble..."* |
+| **`BGM-03`** | `BGM-03_piano-cello-history-take2.mp3` | BBC History style: Soft piano, warm acoustic cello, slow emotional strings (Take 2) | 26.4 s gốc (bản loop: 75 s `BGM-03_piano-cello-history-take2_75s.mp3`) | `-28 dB` | **Sẵn sàng** · Cùng prompt với `BGM-02`, biến thể 2 |
+| **`BGM-04`** | `BGM-04_piano-cello-history-take3.mp3` | BBC History style: Soft piano, warm acoustic cello, slow emotional strings (Take 3) | 26.4 s gốc (bản loop: 75 s `BGM-04_piano-cello-history-take3_75s.mp3`) | `-28 dB` | **Sẵn sàng** · Cùng prompt với `BGM-02`, biến thể 3 |
+| **`BGM-05`** | `BGM-05_piano-cello-history-take4.mp3` | BBC History style: Soft piano, warm acoustic cello, slow emotional strings (Take 4) | 26.4 s gốc (bản loop: 75 s `BGM-05_piano-cello-history-take4_75s.mp3`) | `-28 dB` | **Sẵn sàng** · Cùng prompt với `BGM-02`, biến thể 4 |
+| **`BGM-06`** | `BGM-06_ancient-temple-sunset-take1.mp3` | Ancient Kingdom: Tứ tấu dây ấm, sáo gỗ mộc, acoustic plucking hoàng hôn đền đài (Take 1) | 26.4 s gốc (bản loop: 75 s `BGM-06_ancient-temple-sunset-take1_75s.mp3`) | `-28 dB` | **Sẵn sàng** · Prompt: *"A lyrical, serene historical film soundtrack. Evoking the quiet beauty of an ancient stone temple at sunset. Warm string quartet playing a slow emotional theme, subtle wooden acoustic flute..."* |
+| **`BGM-07`** | `BGM-07_ancient-temple-sunset-take2.mp3` | Ancient Kingdom: Tứ tấu dây ấm, sáo gỗ mộc, acoustic plucking hoàng hôn đền đài (Take 2) | 26.4 s gốc (bản loop: 75 s `BGM-07_ancient-temple-sunset-take2_75s.mp3`) | `-28 dB` | **Sẵn sàng** · Cùng prompt với `BGM-06`, biến thể 2 |
+
+## 2. Tiêu chuẩn Kỹ thuật Mix Nhạc nền (BGM Standard)
+
+1. **Tôn trọng Nguyên tắc Voice-First (`CH-8`, `CH-11`):** Giọng đọc AI (`-14 LUFS`) là tâm điểm. Nhạc nền không bao giờ được tranh chấp dải tần giọng nói (300 Hz – 3.500 Hz).
+2. **Không tiết tấu mạnh (No intrusive beats):** Không dùng trống dồn dập, kick, snare EDM hay nhịp gõ phân tán sự tập trung.
+3. **Cắt tần số (EQ):** Low-cut dưới 50 Hz (tránh đục sub-bass), dìm nhẹ 1–2 dB ở dải 1 kHz – 2.5 kHz.
+4. **Âm lượng tự động hạ khi kết thúc (Fade-out):** Fade out nhẹ từ giây thứ 50 để nhường trọn sự chú ý cho câu kết và Thẻ bảo tàng (`SC-8`).
+
