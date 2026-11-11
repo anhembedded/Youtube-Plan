@@ -48,4 +48,14 @@
 
 ## 5. Hướng 3 đã chọn (2026-11-11)
 Owner chọn nguồn hình là ảnh và tài liệu miền công cộng, ghi ở [D-051](../../../Decisions/D-051_amn8-public-domain-archive-for-vietnam-wartime.md). Cơ sở: SRC-305. Ứng viên đầu: xe đạp thồ và người khuân vác; ảnh JUSPAO 1967 (SRC-306) quá nhỏ và chưa kiểm quyền ở nguồn. Dữ kiện về tải trọng chưa có nguồn đáng tin nên chưa nêu con số nào. Chưa mở thư mục video.
-- Câu hỏi còn mở cho owner: (1) "chiến tranh ở Việt Nam" là 1955–75 hay vũ khí Việt Nam nói chung; (2) giọng: mặc định trung lập, không tôn vinh bạo lực; (3) có nới quy tắc trước 1970 cho đồ Đông Sơn không.
+- Owner đã trả lời cả ba câu (2026-11-11, ghi ở D-051): phạm vi 1955–75 và vũ khí Việt Nam nói chung, ưu tiên kháng chiến Pháp và Mỹ; giọng trung lập; nới quy tắc trước 1970 cho đồ Đông Sơn.
+- Ba câu đã hỏi: (1) "chiến tranh ở Việt Nam" là 1955–75 hay vũ khí Việt Nam nói chung; (2) giọng: mặc định trung lập, không tôn vinh bạo lực; (3) có nới quy tắc trước 1970 cho đồ Đông Sơn không.
+
+### 5.1 Ứng viên có quyền ảnh kiểm được (2026-11-11)
+Ghi chú: Commons và Thư viện Quốc hội chặn truy vấn tự động, nên dùng trang DocsTeach của cơ quan lưu trữ Mỹ (SRC-307), mỗi trang có số NAID và dòng quyền miền công cộng.
+| Ứng viên | Hình | Chuyện có thể kể | Hạn chế |
+| :--- | :--- | :--- | :--- |
+| H1 | Ảnh 1967 lính Mỹ ra khỏi hầm (NAID 17331470), 1.498 × 986 px | Hầm và địa đạo ở Quảng Ngãi: một vật "ngôi nhà dưới đất" | Chỉ thấy lính Mỹ; cần nguồn chữ phía Việt (sử học) cho phần bên trong hầm; ảnh vừa đủ nhỏ, cần zoom nhẹ |
+| H2 | Ảnh 1968 một chiến sĩ trong hầm với súng SKS (NAID 530624), 2.043 × 1344 px | Khẩu SKS và nguồn gốc của nó | Người nhận ra được còn sống hay mất chưa rõ; góc nhìn một phía |
+| H3 | Xe đạp thồ (Điện Biên Phủ) | Hậu cần bằng xe đạp | Chưa có ảnh miền công cộng kiểm được; số tải trọng chưa có nguồn |
+Chưa đối chiếu trang catalog gốc của NARA (SRC-307 là trang giáo dục). H1 và H2 mới là ảnh, chưa phải chuyện: dữ kiện F-n và nguồn chữ độc lập còn phải tìm trước khi chọn.

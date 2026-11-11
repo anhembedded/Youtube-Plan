@@ -58,3 +58,4 @@ Số đo YouTube Studio của kênh và của cả hai video thử (đã chụp 
 
 | SRC-305 | 17 U.S.C. §105: không có bảo hộ bản quyền cho tác phẩm của chính phủ Hoa Kỳ; lưu trích ở `Docs/Evidence/SRC-305.txt` | Bộ luật Hoa Kỳ trên Cornell LII | Đọc 2026-11-11 |
 | SRC-306 | Trang tệp `Trailporters.jpg` trên en.wikipedia.org: ảnh người khuân vác 1967, nguồn ghi là kho JUSPAO, nhãn miền công cộng do người tải lên gắn, kích thước 477 × 326 px; lưu ở `Docs/Evidence/SRC-306.txt` | Wikipedia, người tải lên tự khai | Đọc 2026-11-11; quyền chưa kiểm ở nguồn gốc |
+| SRC-307 | DocsTeach của Cục Lưu trữ Quốc gia Mỹ: ba ảnh Signal Corps (NAID 530624, 17331470, 531447), mỗi trang ghi quyền "Public Domain, Free of Known Copyright Restrictions"; hai ảnh đầu 2043 × 1344 và 1498 × 986 px; lưu ở `Docs/Evidence/SRC-307.txt` | Trang giáo dục của cơ quan lưu trữ chính phủ | Đọc 2026-11-11; chưa đối chiếu trang catalog gốc của NARA |

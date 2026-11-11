@@ -27,6 +27,12 @@ Khảo sát S-1b ([S1b](../Niches/AMN-8_Museum-Object-Stories/Research/S1b_vietn
 4. **Giảm lệch một phía:** mỗi video có thêm ít nhất một nguồn chữ độc lập nói góc nhìn khác (sử học, báo, hồi ký); số liệu chỉ nêu khi có nguồn đáng tin.
 5. **Kích thước ảnh:** ảnh dưới khoảng 1.000 px cạnh dài không dùng làm cảnh chính của khung dọc; ghi kích thước ở sổ tài sản VA.
 
+### Trả lời của owner (2026-11-11)
+Owner: *"Chiến tranh ở Việt Nam 1955–75, hay gồm cả vũ khí Việt Nam nói chung, nhưng ưu tiên kháng chiến Pháp và Mỹ. Giọng kể mặc định trung lập, không tôn vinh bạo lực. 3. Có"* (chat).
+- Phạm vi: chiến tranh ở Việt Nam và vũ khí Việt Nam nói chung, ưu tiên kháng chiến chống Pháp và chống Mỹ.
+- Giọng: trung lập, không tôn vinh bạo lực (như mục 3.3).
+- Quy tắc trước 1970 được nới cho đồ Đông Sơn: cho phép xét hiện vật Đông Sơn, nhưng vẫn phải có nguồn gốc kiểm được trước khi dùng (R-14).
+
 ## 4. Consequences
 - Cập nhật S-1b: mục hướng 3, ba câu hỏi còn mở cho owner (phạm vi thời gian, giọng, quy tắc trước 1970).
 - Chưa mở thư mục video. Bước kế: tìm 2–3 ứng viên có trang nguồn kiểm được, gửi owner chọn.
