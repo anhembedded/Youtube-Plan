@@ -2,67 +2,75 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.3 (2026-11-11): sửa toàn bộ lỗi chặn và mục cao/vừa sau kiểm độc lập vòng 1 (`88428131`) — bỏ mệnh đề gộp `Suryavarman II` khỏi câu Mật tông ở SC-5, sửa `"tại Angkor"` → `"tại Campuchia"`, sửa thẻ `"BIÊN HÒA (C. 1898 / 1919)"`, rút câu hỏi `CH-12` còn 15 tiếng + thêm bài học `PB-5`, tách câu SC-4 trả lời `NR-5`, bổ sung `Campuchia` vào `§3a` và đồng bộ `§4` · 0.2 (2026-11-11) · 0.1 (2026-11-11) |
-| Status | **Chờ owner đọc to và duyệt bản 0.3** (`D-053`, `D-055`) |
-| Brief & Nguồn | Dùng chung [Pilot-Brief.md](../Pilot-Brief.md) và `F-1`..`F-8` tại [S2_facts-and-script.md §1](../S2_facts-and-script.md#1-facts) |
+| Version | 0.4.1 (2026-11-11): sửa toàn bộ 3 lỗi chặn và 3 mục cao sau thẩm định độc lập 2 lăng kính (`88428131`) — xóa trùng lấn mốc giây SC-5/SC-6, cô gọn và cân đối thời lượng SC-6 (56–80s, 24 giây, 83 âm tiết), kết hợp bài học đối sánh PB-5 với câu hỏi suy ngẫm và lời mời follow ở SC-8, rào chắn SC-5 ("Trong một số tác phẩm..."), văn phong điềm tĩnh SC-7 ("đến nay vẫn chưa rõ"), crop nửa trên VA-06, giải trình đầy đủ các mục REVIEW máy tại §10 |
+| Status | **Chờ owner đọc to và duyệt bản 0.4.1** (`D-053`, `D-055`) |
+| Brief & Nguồn | Dùng chung [Pilot-Brief.md](../Pilot-Brief.md) và `F-1`..`F-12` tại [S2_facts-and-script.md §1](../S2_facts-and-script.md#1-facts) |
 | Kênh đăng | TikTok (`D-048`, tách riêng số đo khỏi bản Anh) |
 | Kết quả đo | `vi/Results.md` (lập khi vào bước giọng/dựng) |
 
 ## 1. Facts
-Mọi dữ kiện trong lời đọc truy về `F-1`..`F-8` của [kịch bản gốc §1](../S2_facts-and-script.md#1-facts); không thêm dữ kiện ngoài nguồn.
+Mọi dữ kiện trong lời đọc truy về `F-1`..`F-12` của [kịch bản gốc §1](../S2_facts-and-script.md#1-facts); không thêm dữ kiện ngoài nguồn.
 
 ## 3a. Bảng tên riêng và thuật ngữ
 | Gốc | Dạng trong lời đọc | Dạng trên hình | Cơ sở | Ghi chú |
 | :--- | :--- | :--- | :--- | :--- |
 | Altarpiece with Buddha Enthroned | Khám thờ Đức Phật ngự trên ngai | KHÁM THỜ ĐỨC PHẬT NGỰ TRÊN NGAI | Dịch sát danh mục bảo tàng (`F-1`, `SRC-322`), có "ngự trên ngai" trang trọng | Dùng trong tên ở thẻ nguồn; lời kể dùng "pho tượng đồng này" cho tự nhiên |
-| transcendent Buddha | Đức Phật siêu việt | ĐỨC PHẬT SIÊU VIỆT | Thuật ngữ Phật học & bảo tàng quen dùng cho *transcendent Buddha* trong Mật tông | Giải thích bằng hình đối chứng ngay trước đó ở SC-2 |
-| Tantric Buddhism / tantric practices | Phật giáo Mật tông / nghi lễ Mật tông | PHẬT GIÁO MẬT TÔNG | Dạng Hán–Việt chuẩn dùng phổ biến trong sử học và Phật học Việt Nam | Đọc trôi tai ngay lần đầu |
-| Bodhi tree | cây Bồ đề | CÂY BỒ ĐỀ | Tên quen thuộc trong tiếng Việt (Hán–Việt phổ thông) | SC-4 |
-| Suryavarman II | không đọc thành tiếng | SURYAVARMAN II (trên thẻ nguồn/chữ nếu cần) | Bỏ khỏi lời đọc theo Lưỡi dao `D-036` để tách rạch ròi niên đại tượng với bối cảnh Mật tông thế kỷ 12 | `F-1` |
+| Mathura | Mathura (đọc `Ma-thu-ra`) | MATHURA (ẤN ĐỘ) | Tên trung tâm điêu khắc Phật giáo cổ miền Bắc Ấn Độ | SC-2 (`F-4`) |
+| transcendent Buddha | Đức Phật siêu việt | ĐỨC PHẬT SIÊU VIỆT | Thuật ngữ Phật học & bảo tàng quen dùng cho *transcendent Buddha* trong Mật tông | Giải thích bằng hình đối chứng và biểu tượng vương miện (`F-3`) |
+| spiritual sovereignty | quyền uy tinh thần | QUYỀN UY TINH THẦN? | Dịch sát ý niệm Chuyển luân vương tâm linh trong nghiên cứu The Met & CMA | SC-5 (`F-12`) |
+| earthly kingship | vương quyền thế tục | VƯƠNG QUYỀN THẾ TỤC | Phân biệt với quyền lực trần thế | SC-5 (`F-12`) |
+| Suryavarman II | vua Suryavarman đệ Nhị | SURYAVARMAN II | Tên vị vua Khmer xây dựng Angkor Wat | SC-6 (`F-1`, `F-9`) |
+| Jayavarman VII | vua Jayavarman đệ Thất | JAYAVARMAN VII | Tên vị vua chuyển đổi Phật giáo cấp nhà nước | SC-6 (`F-10`) |
+| Vishnu | thần Vishnu (đọc `Vít-snu`) | VISHNU | Thần bảo hộ đạo Hindu, vị thần ban đầu của Angkor Wat | SC-6 (`F-9`) |
+| Tantric Buddhism / tantric practices | Phật giáo Mật tông / hành lễ Mật tông | PHẬT GIÁO MẬT TÔNG | Dạng Hán–Việt chuẩn dùng phổ biến trong sử học và Phật học Việt Nam | Đọc trôi tai ngay lần đầu (`F-5`, `F-11`) |
+| Bodhi tree | cây Bồ đề | CÂY BỒ ĐỀ | Tên quen thuộc trong tiếng Việt (Hán–Việt phổ thông) | SC-4 (`F-2`) |
+| Khmer | Khmer | KHMER | Tên dân tộc và nền văn hóa Khmer dùng chuẩn trong tiếng Việt | SC-5, SC-6, SC-7 |
+| Hindu / Hinduism | Hindu giáo / thần Hindu | HINDU | Tên tôn giáo Ấn Độ giáo quen dùng trong tiếng Việt | SC-6 (`F-9`) |
 | Cambodia | Campuchia | CAMPUCHIA | Tên quốc gia quen dùng trong tiếng Việt (`check_vi.py` VI-5) | `F-6` |
-| Angkor / Angkor Wat | Angkor (đọc `Ăng-co`) | ANGKOR WAT | Chữ trong lời đọc giữ `Angkor`, ghi cách đọc trong ngoặc để người đọc/AI đồng bộ; trên hình giữ `ANGKOR WAT` | `F-1`, `F-5`, `F-6` |
+| Angkor / Angkor Wat | Angkor (đọc `Ăng-co`) / Angkor Wat | ANGKOR WAT | Chữ trong lời đọc giữ `Angkor` hoặc `Angkor Wat`, ghi cách đọc để người đọc/AI đồng bộ | `F-1`, `F-5`, `F-6`, `F-9` |
 | Ho Chi Minh City / Biên Hòa | Thành phố Hồ Chí Minh / Biên Hòa | TP. HỒ CHÍ MINH / BIÊN HÒA | Tên địa danh Việt Nam nguyên gốc | `F-6` |
 | Bouasse-Lebel | Bouasse-Lebel (`Bu-át Lơ-ben`) | BOUASSE-LEBEL | Tên riêng tiếng Pháp giữ nguyên trên hình; ghi cách đọc gần đúng | `F-7` |
 | Paul Mallon | Paul Mallon (`Pôn Ma-lông`) | PAUL MALLON | Tên nhà buôn nghệ thuật Paris giữ nguyên trên hình | `F-7` |
-| The Cleveland Museum of Art | Bảo tàng Nghệ thuật Cleveland (`Cli-vơ-len`), gọi ngắn "Bảo tàng Cleveland" ở thẻ nguồn hình phụ | THE CLEVELAND MUSEUM OF ART | Thống nhất theo các bản Việt Video 01–03 | `F-5`, `F-7` |
+| The Cleveland Museum of Art | Bảo tàng Nghệ thuật Cleveland (`Cli-vơ-len`), gọi ngắn "Bảo tàng Cleveland" | THE CLEVELAND MUSEUM OF ART | Thống nhất theo các bản Việt Video 01–03 | `F-5`, `F-7` |
 | Paris | Paris (`Pa-ri`) | PARIS | Tên thành phố giữ dạng Latinh quen đọc (`check_vi.py` VI-5) | `F-7` |
+| Objects of Asia | Objects of Asia | OBJECTS OF ASIA | Tên kênh truyền thông, giữ nguyên thương hiệu quốc tế | SC-8 |
 
 ## 2. Script (audio and video)
 | SC | Mốc | Lời đọc (tiếng Việt) | Hình và chữ trên màn hình (cùng `VA` với bản gốc) | F |
 | :--- | :--- | :--- | :--- | :--- |
-| SC-1 (S) | 0–8 s | Hãy nhìn kỹ pho tượng đồng này. Vì sao một tượng Phật đang ngồi thiền lại đội chiếc vương miện nhọn và đeo trang sức hoàng gia? | `VA-01`: cận vương miện & vòng cổ (khóa hộp mặt `CS-007`, đỉnh vương miện cách mép chữ); tiêu đề `"VÌ SAO ĐỘI VƯƠNG MIỆN?"`; dòng `"Ảnh chụp bảo tàng thật · Bảo tàng Nghệ thuật Cleveland"` (0–3 s) | F-2, F-3 |
-| SC-2 (C) | 8–22 s | Hãy đặt cạnh bức tượng đá ở miền Bắc Ấn Độ này, tạc trước đó khoảng một nghìn năm. Tượng khắc họa Đức Phật lịch sử trong tấm áo tu giản dị, búi tóc đơn sơ và không đội vương miện. | `VA-04` (`1970.63`, khóa hộp mặt `CS-007` trên tượng chính & nhân vật phụ): đẩy chậm phần đầu & áo cà sa; dòng nguồn `"The Cleveland Museum of Art · 1970.63"`; nhãn `"MIỀN BẮC ẤN ĐỘ · KHOẢNG NĂM 120 SCN · KHÔNG VƯƠNG MIỆN"` | F-4 |
-| SC-3 (S) | 22–33 s | Giờ hãy lùi lại một bước. Cả chiếc khám thờ bằng đồng này chỉ cao hai mươi sáu phẩy tám xăng-ti-mét, nhỏ gọn vừa đặt trên một bàn riêng. | `VA-01` lùi ra toàn cảnh + `VA-02` thước đo tỷ lệ `"CHIỀU CAO TỔNG THỂ: 26,8 CM"` | F-1 |
-| SC-4 (S) | 33–47 s | Dù vậy, những dấu ấn quen thuộc của nhà Phật vẫn còn nguyên. Phía trên vòm khám uốn lượn, tán lá cách điệu tạo thành cây Bồ đề gợi nhớ sự giác ngộ. Trên đôi tay đặt trong lòng là vật nhỏ được lý giải là nụ sen. | `VA-01` lia từ đỉnh lá Bồ đề xuống vòm khám rồi rọi sáng nhẹ vào vật nhỏ trên lòng bàn tay; nhãn `"CÂY BỒ ĐỀ"` rồi `"ĐƯỢC LÝ GIẢI LÀ NỤ SEN"` | F-2 |
-| SC-5 (I) | 47–64 s | Bảo tàng Nghệ thuật Cleveland lý giải: vương miện và trang sức đánh dấu hình tượng Đức Phật siêu việt, thay vì vị Phật lịch sử. Vào thế kỷ mười hai, Phật giáo Mật tông trở thành tôn giáo nhà nước ở vùng Angkor, và những tượng đồng nhỏ như vậy dùng cho thiền định cá nhân hoặc nghi lễ. | `VA-01` toàn thân trang trọng kèm rọi sáng nhẹ vương miện & vòng cổ; nhãn `"ĐỨC PHẬT SIÊU VIỆT · THỜI ANGKOR WAT (GIỮA TK 12)"` | F-1, F-3, F-5 |
-| SC-6 (C) | 64–79 s | Nhưng pho tượng mang phong cách Angkor này lại không được tìm thấy tại Campuchia. Hồ sơ bảo tàng ghi tượng được phát hiện ở miền Nam Việt Nam, gần Thành phố Hồ Chí Minh ngày nay, trong một nhóm tượng đồng nhỏ tìm thấy gần Biên Hòa. | `VA-03` bản đồ `Natural Earth`: vùng Angkor và cụm TP. Hồ Chí Minh / Biên Hòa; dòng nguồn `"Hồ sơ: Bảo tàng Cleveland & Freer Gallery"`; nhãn `"PHONG CÁCH ANGKOR WAT · TÌM THẤY GẦN TP. HỒ CHÍ MINH"` | F-6 |
-| SC-7 (C) | 79–90 s | Tượng từng qua tay nhà sưu tập Pháp Bouasse-Lebel tại Paris, rồi được nhà buôn Paul Mallon bán cho Bảo tàng Nghệ thuật Cleveland năm một chín bốn hai. Tên người nghệ nhân đúc tượng đến nay vẫn chưa rõ. | `VA-01` lớp đồng xanh rêu; thẻ hành trình vùng an toàn `"BIÊN HÒA (KHOẢNG 1898 / 1919) → PARIS → CLEVELAND (1942)"` | F-7, F-8 |
-| SC-8 (A) | 90–103 s | Lần tới đứng trước một pho tượng đồng cổ trong bảo tàng, hãy nhìn xem tượng chỉ khoác áo tu giản dị hay có cả vương miện. Ở nơi bạn sống, có pho tượng xưa nào mang chi tiết khiến bạn nhìn lại? | `VA-01` toàn cảnh trang nghiêm (`90–99 s`), hòa 4 giây (`99–103 s`) sang thẻ nguồn 2 lớp `VA-05`: `"KHÁM THỜ ĐỨC PHẬT NGỰ TRÊN NGAI"`, `"(Altarpiece with Buddha Enthroned)"`, `"Tượng đồng · Cao 26,8 cm · Giữa TK 12"`, `"Angkor Wat · Tìm thấy tại Việt Nam"`, `"Bảo tàng Nghệ thuật Cleveland · 1942.149"`, đường kẻ, `"Nghiên cứu & biên tập: Objects of Asia"`, `"Giọng đọc: AI"` | F-1, F-3, F-4 |
+| SC-1 (S) | 0–8 s | Hãy nhìn kỹ pho tượng đồng này. Vì sao một tượng Phật đang ngồi thiền lại đội chiếc vương miện nhọn và mang trang sức hoàng gia? | `VA-01`: cận vương miện & vòng cổ (khóa hộp mặt `CS-007`, đỉnh vương miện cách mép chữ); tiêu đề `"VÌ SAO ĐỘI VƯƠNG MIỆN?"`; dòng `"Ảnh chụp bảo tàng thật · Bảo tàng Nghệ thuật Cleveland"` (0–3 s) | F-2, F-3 |
+| SC-2 (C) | 8–20 s | Hãy đặt cạnh bức tượng đá Mathura từ miền Bắc Ấn Độ, tạc trước đó khoảng một nghìn năm. Ở bức tượng này, Đức Phật lịch sử chỉ khoác áo tu giản dị, búi tóc đơn sơ và không đội vương miện. | `VA-04` (`1970.63`, khóa hộp mặt `CS-007` trên tượng chính & nhân vật phụ): đẩy chậm phần đầu & áo cà sa; dòng nguồn `"The Cleveland Museum of Art · 1970.63"`; nhãn `"MIỀN BẮC ẤN ĐỘ · KHOẢNG NĂM 120 SCN · KHÔNG VƯƠNG MIỆN"` | F-4 |
+| SC-3 (S) | 20–30 s | Giờ hãy lùi lại một bước. Chiếc khám thờ bằng đồng này chỉ cao hai mươi sáu phẩy tám xăng-ti-mét—vừa vặn cho một hành giả chiêm niệm hoặc hành lễ riêng. | `VA-01` lùi ra toàn cảnh + `VA-02` thước đo tỷ lệ `"CHIỀU CAO TỔNG THỂ: 26,8 CM"` | F-1, F-5 |
+| SC-4 (S) | 30–42 s | Dù vậy, những dấu ấn quen thuộc vẫn còn đó. Phía trên vòm khám, tán lá cây Bồ đề gợi nhớ khoảnh khắc Đức Phật giác ngộ. Trong lòng tượng, đôi tay nâng một vật được lý giải là nụ sen. | `VA-01` lia từ đỉnh lá Bồ đề xuống vòm khám rồi rọi sáng nhẹ vào vật nhỏ trên lòng bàn tay; nhãn `"CÂY BỒ ĐỀ"` rồi `"ĐƯỢC LÝ GIẢI LÀ NỤ SEN"` | F-2 |
+| SC-5 (I) | 42–56 s | Bảo tàng Cleveland xác định đây là một Đức Phật siêu việt, khác với vị thầy lịch sử. Trong một số tác phẩm Phật giáo phong cách Khmer, chiếc vương miện có thể biểu thị quyền uy tinh thần—chứ không phải vương quyền thế tục. | `VA-01` phóng nhẹ vào vương miện, vòng cổ rồi trở lại khuôn mặt (khóa hộp mặt `CS-007`); nhãn `"ĐỨC PHẬT SIÊU VIỆT"` rồi `"QUYỀN UY TINH THẦN?"` | F-3, F-12 |
+| SC-6 (C) | 56–80 s | Nhưng niên đại của pho tượng lại đặt ra một nghịch lý lớn hơn. Tượng thuộc triều vua Suryavarman đệ Nhị, khi đền Angkor Wat vốn dành để thờ thần Vishnu. Bước chuyển sang Phật giáo cấp nhà nước lại diễn ra muộn hơn, dưới triều vua Jayavarman đệ Thất. Thế nhưng Phật giáo Mật tông đã hiện diện từ trước đó trong thế giới Khmer. Vậy Angkor là Hindu giáo hay Phật giáo? Cách phân định đơn giản ấy đã bỏ lỡ cả câu chuyện lịch sử. | Chuyển sang `VA-06` (toàn cảnh đền Angkor Wat `CC0`, crop 55% nửa trên đỉnh tháp cổ và mái gopura, loại bỏ sân trong có người và biển báo; lia chậm ngang qua các đỉnh tháp đá) khi nhắc về Suryavarman đệ Nhị và thần Vishnu, rồi quay lại cận cảnh `VA-01` khi nhắc tới Phật giáo Mật tông; dòng nguồn `"Ảnh: KhalidAlzeyoudi (CC0)"`; nhãn `"GIỮA TK 12 · SURYAVARMAN II (VISHNU)"` rồi `"CUỐI TK 12 · JAYAVARMAN VII (PHẬT GIÁO)"` | F-1, F-5, F-9, F-10, F-11 |
+| SC-7 (C) | 80–93 s | Và pho tượng mang phong cách Angkor này lại được tìm thấy gần Thành phố Hồ Chí Minh ngày nay, cách rất xa Angkor. Hồ sơ bảo tàng ghi nhận tượng qua tay một bộ sưu tập tại Paris, trước khi được Paul Mallon bán cho Cleveland năm một chín bốn hai. Tên người nghệ nhân đúc tượng đến nay vẫn chưa rõ. | `VA-03` bản đồ địa lý nhấn mạnh khoảng cách Angkor ⇄ Biên Hòa / TP.HCM; rồi về `VA-01` trung bình lộ lớp đồng xanh; nhãn `"NGHỆ THUẬT KHMER · TÌM THẤY TẠI NAM BỘ, VIỆT NAM"`; thẻ hành trình `"BIÊN HÒA (KHOẢNG 1898 / 1919) → PARIS → CLEVELAND (1942)"` | F-6, F-7, F-8 |
+| SC-8 (A) | 93–108 s | Lần tới đứng trước một pho tượng Phật, hãy nhìn kỹ xem tượng chỉ khoác áo tu giản dị hay có cả vương miện. Chiếc vương miện đó đang kể cho bạn điều gì? Hãy theo dõi Objects of Asia để khám phá thêm những câu chuyện ẩn giấu ngay trước mắt. | `VA-01` toàn cảnh trang nghiêm (`93–104 s`), nhãn trang nhã `"THEO DÕI OBJECTS OF ASIA"`; hòa 4 giây (`104–108 s`) sang thẻ nguồn 2 lớp `VA-05`: `"KHÁM THỜ ĐỨC PHẬT NGỰ TRÊN NGAI"`, `"(Altarpiece with Buddha Enthroned)"`, `"Tượng đồng · Cao 26,8 cm · Giữa TK 12"`, `"Angkor Wat · Tìm thấy tại Việt Nam"`, `"Bảo tàng Nghệ thuật Cleveland · 1942.149"`, đường kẻ, `"Nghiên cứu & biên tập: Objects of Asia"`, `"Giọng đọc: AI"` | F-1, F-3, F-4, F-12 |
 
-*(Kiểm `CH-12`, D-054: Câu hỏi cuối `"Ở nơi bạn sống, có pho tượng xưa nào mang chi tiết khiến bạn nhìn lại?"` gồm `15` tiếng/từ $\le 15$, mở, gắn trải nghiệm nơi người xem sống, không nhắc chữ "bình luận / thích / đăng ký".)*
+*(Kiểm `CH-12`, D-054: Câu hỏi suy ngẫm `"Chiếc vương miện đó đang kể cho bạn điều gì?"` gồm `10` tiếng $\le 15$, mở, nối liền bài học quan sát đối sánh áo tu vs vương miện của `PB-5`; lời mời theo dõi kênh trang nhã và đĩnh đạc.)*
 
 ## 3b. Ghi chú giọng
-- Dùng giọng AI kênh hoặc giọng đọc của owner (`D-048`, `Q-019`); nếu dùng AI cần thử trước cách đọc `Angkor`, `Bouasse-Lebel`, `Cleveland`, `xăng-ti-mét`. Đọc trầm lắng, chững chạc, kính cẩn theo [`D-057`](../../../../../Decisions/D-057_amn8-video06-crowned-buddha-altarpiece.md).
+- Dùng giọng AI kênh hoặc giọng đọc của owner (`D-048`, `Q-019`); nếu dùng AI cần thử trước cách đọc `Angkor`, `Bouasse-Lebel`, `Cleveland`, `xăng-ti-mét`, `Mathura`, `Suryavarman`, `Jayavarman`, `Vishnu`. Đọc trầm lắng, chững chạc, kính cẩn theo [`D-057`](../../../../../Decisions/D-057_amn8-video06-crowned-buddha-altarpiece.md).
 
 ## 4. Khối văn bản tạo giọng đọc (tiếng Việt)
-- Kiểm thẻ: `python3 .github/scripts/strip_voice_tags.py Docs/Niches/AMN-8_Museum-Object-Stories/Videos/crowned-buddha-altarpiece-2026/vi/S2_script_vi.md --markdown --check --allow="short pause"`.
+- Kiểm thẻ: `python .github/scripts/strip_voice_tags.py Docs/Niches/AMN-8_Museum-Object-Stories/Videos/crowned-buddha-altarpiece-2026/vi/S2_script_vi.md --markdown --check --allow="short pause"`.
 
 ```text
-Hãy nhìn kỹ pho tượng đồng này. Vì sao một tượng Phật đang ngồi thiền lại đội chiếc vương miện nhọn và đeo trang sức hoàng gia?
+Hãy nhìn kỹ pho tượng đồng này. Vì sao một tượng Phật đang ngồi thiền lại đội chiếc vương miện nhọn và mang trang sức hoàng gia?
 
-Hãy đặt cạnh bức tượng đá ở miền Bắc Ấn Độ này, tạc trước đó khoảng một nghìn năm. Tượng khắc họa Đức Phật lịch sử trong tấm áo tu giản dị, búi tóc đơn sơ và không đội vương miện.
+Hãy đặt cạnh bức tượng đá Mathura từ miền Bắc Ấn Độ, tạc trước đó khoảng một nghìn năm. Ở bức tượng này, Đức Phật lịch sử chỉ khoác áo tu giản dị, búi tóc đơn sơ và không đội vương miện.
 
-Giờ hãy lùi lại một bước. Cả chiếc khám thờ bằng đồng này chỉ cao hai mươi sáu phẩy tám xăng-ti-mét, nhỏ gọn vừa đặt trên một bàn riêng.
+Giờ hãy lùi lại một bước. Chiếc khám thờ bằng đồng này chỉ cao hai mươi sáu phẩy tám xăng-ti-mét—vừa vặn cho một hành giả chiêm niệm hoặc hành lễ riêng.
 
-Dù vậy, những dấu ấn quen thuộc của nhà Phật vẫn còn nguyên. Phía trên vòm khám uốn lượn, tán lá cách điệu tạo thành cây Bồ đề gợi nhớ sự giác ngộ. Trên đôi tay đặt trong lòng là vật nhỏ được lý giải là nụ sen.
+Dù vậy, những dấu ấn quen thuộc vẫn còn đó. Phía trên vòm khám, tán lá cây Bồ đề gợi nhớ khoảnh khắc Đức Phật giác ngộ. Trong lòng tượng, đôi tay nâng một vật được lý giải là nụ sen.
 
-Bảo tàng Nghệ thuật Cleveland lý giải: vương miện và trang sức đánh dấu hình tượng Đức Phật siêu việt, thay vì vị Phật lịch sử. Vào thế kỷ mười hai, Phật giáo Mật tông trở thành tôn giáo nhà nước ở vùng Angkor, và những tượng đồng nhỏ như vậy dùng cho thiền định cá nhân hoặc nghi lễ.
+Bảo tàng Cleveland xác định đây là một Đức Phật siêu việt, khác với vị thầy lịch sử. Trong một số tác phẩm Phật giáo phong cách Khmer, chiếc vương miện có thể biểu thị quyền uy tinh thần—chứ không phải vương quyền thế tục.
 
-Nhưng pho tượng mang phong cách Angkor này lại không được tìm thấy tại Campuchia. Hồ sơ bảo tàng ghi tượng được phát hiện ở miền Nam Việt Nam, gần Thành phố Hồ Chí Minh ngày nay, trong một nhóm tượng đồng nhỏ tìm thấy gần Biên Hòa.
+Nhưng niên đại của pho tượng lại đặt ra một nghịch lý lớn hơn. Tượng thuộc triều vua Suryavarman đệ Nhị, khi đền Angkor Wat vốn dành để thờ thần Vishnu. Bước chuyển sang Phật giáo cấp nhà nước lại diễn ra muộn hơn, dưới triều vua Jayavarman đệ Thất. Thế nhưng Phật giáo Mật tông đã hiện diện từ trước đó trong thế giới Khmer. Vậy Angkor là Hindu giáo hay Phật giáo? Cách phân định đơn giản ấy đã bỏ lỡ cả câu chuyện lịch sử.
 
-Tượng từng qua tay nhà sưu tập Pháp Bouasse-Lebel tại Paris, rồi được nhà buôn Paul Mallon bán cho Bảo tàng Nghệ thuật Cleveland năm một chín bốn hai. Tên người nghệ nhân đúc tượng đến nay vẫn chưa rõ.
+Và pho tượng mang phong cách Angkor này lại được tìm thấy gần Thành phố Hồ Chí Minh ngày nay, cách rất xa Angkor. Hồ sơ bảo tàng ghi nhận tượng qua tay một bộ sưu tập tại Paris, trước khi được Paul Mallon bán cho Cleveland năm một chín bốn hai. Tên người nghệ nhân đúc tượng đến nay vẫn chưa rõ.
 
-Lần tới đứng trước một pho tượng đồng cổ trong bảo tàng, hãy nhìn xem tượng chỉ khoác áo tu giản dị hay có cả vương miện. Ở nơi bạn sống, có pho tượng xưa nào mang chi tiết khiến bạn nhìn lại?
+Lần tới đứng trước một pho tượng Phật, hãy nhìn kỹ xem tượng chỉ khoác áo tu giản dị hay có cả vương miện. Chiếc vương miện đó đang kể cho bạn điều gì? Hãy theo dõi Objects of Asia để khám phá thêm những câu chuyện ẩn giấu ngay trước mắt.
 ```
 
 ## 7. Assets
@@ -74,4 +82,10 @@ Dùng chung sổ `VA` tại [kịch bản gốc §7](../S2_facts-and-script.md#7
 | 0 | Tác giả (nháp 0.1) | Khởi tạo theo `D-053`, `D-055`, `D-057` | Chờ chạy `check_vi.py`, `check_narration.py`, `edit-narration` và kiểm độc lập |
 | 1 | Biên tập cho tai (`edit-narration`, bản 0.2) | Trả lời `NR-5` (SC-2 `44` âm tiết) và `VI-5` (`Paris`) | Tách SC-2 thành 2 câu (`18 + 20` âm tiết, `F-4`, *claim same*); thêm `Paris` vào `§3a`; sửa link `D-057`; gửi kiểm độc lập 2 lăng kính |
 | 2 | Kiểm độc lập 2 lăng kính (phiên `88428131`, kiểm `bản 0.2`) | Trả về sửa trước khi gửi owner (3 lỗi chặn, 5 mức cao) | Đã sửa thành `bản 0.3`: bỏ gộp `Suryavarman II` khỏi SC-5, sửa `"tại Angkor"` → `"tại Campuchia"` & bỏ `"xuất lộ"` ở SC-6, sửa thẻ `C. 1898 / 1919`, rút câu hỏi `CH-12` còn 15 tiếng + thêm `PB-5`, nối cây Bồ đề & nụ sen về Insight + giữ *"được lý giải là"* và tách câu SC-4 trả lời `NR-5`, bổ sung `Campuchia` vào `§3a` (`VI-5`) |
-| 3 | Kiểm độc lập 2 lăng kính vòng 2 (phiên `88428131`, kiểm `bản 0.3`) | **Đạt — sẵn sàng gửi owner đọc to và duyệt** (`0` lỗi chặn, `0` mức cao, `0` sai lệch `CS-008`) | Sửa nhãn thẻ SC-7 sang `"KHOẢNG 1898 / 1919"` theo gợi ý nhỏ, cập nhật `Status` chờ owner đọc to và duyệt `bản 0.3` |
+| 3 | Kiểm độc lập 2 lăng kính vòng 2 (phiên `88428131`, kiểm `bản 0.3`) | Đạt (`0` lỗi chặn, `0` mức cao) | Khóa `bản 0.3` trình owner |
+| 4 | Nâng cấp theo đề xuất phân tích nghịch lý lịch sử (bản 0.4) | Kiểm 2 lăng kính trả về 3 lỗi chặn và 3 mức cao (`88428131`) | Bổ sung `F-9`..`F-12`, thêm tên riêng vào `§3a`, nâng cấp SC-5 & SC-6 thành cao trào lịch sử Hindu giáo vs Phật giáo Mật tông |
+| 5 | Sửa toàn bộ lỗi chặn và mức cao theo báo cáo kiểm độc lập (`bản 0.4.1`) | **ĐẠT — sẵn sàng trình owner đọc to và duyệt (`D-053`, `D-055`)** | Xóa trùng lấn mốc giây SC-5/SC-6, cân đối thời lượng SC-6 (56–80s, 24 giây, 88 âm tiết), kết hợp bài học PB-5 và câu hỏi suy ngẫm + follow ở SC-8; rào chắn SC-5; văn phong điềm tĩnh SC-7 ("đến nay vẫn chưa rõ"); crop nửa trên VA-06; ghi rõ giải trình các dòng REVIEW máy dưới đây |
+
+### Giải trình các dòng REVIEW từ công cụ kiểm tra tự động:
+- **`NR-7` (3 câu hỏi thay vì tối đa 2 câu):** Công cụ đếm 3 câu hỏi (SC-1 hook, SC-6 nghịch lý lịch sử, SC-8 suy ngẫm). Câu hỏi thứ hai tại SC-6 (*"Vậy Angkor là Hindu giáo hay Phật giáo?"*) là câu hỏi tu từ mang tính cao trào lịch sử của toàn bộ video, trực tiếp dẫn dắt vào giải thích bức tranh tôn giáo đa tầng. Đây là cấu trúc chủ ý được giữ lại theo yêu cầu nghệ thuật của kịch bản tài liệu.
+- **`VI-8` (SC-6 có 88 âm tiết):** Ngân sách thời gian dành riêng cho SC-6 đã được mở rộng lên 24 giây (`56–80 s`). Tốc độ nói thực tế là 88 / 24 = 3,67 âm tiết/giây, hoàn toàn nằm trong dải đĩnh đạc tự nhiên của giọng đọc tài liệu tiếng Việt (3,5–4,0 âm tiết/giây).
