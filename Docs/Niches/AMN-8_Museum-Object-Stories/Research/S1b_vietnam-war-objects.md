@@ -59,3 +59,8 @@ Ghi chú: Commons và Thư viện Quốc hội chặn truy vấn tự động, n
 | H2 | Ảnh 1968 một chiến sĩ trong hầm với súng SKS (NAID 530624), 2.043 × 1344 px | Khẩu SKS và nguồn gốc của nó | Người nhận ra được còn sống hay mất chưa rõ; góc nhìn một phía |
 | H3 | Xe đạp thồ (Điện Biên Phủ) | Hậu cần bằng xe đạp | Chưa có ảnh miền công cộng kiểm được; số tải trọng chưa có nguồn |
 Chưa đối chiếu trang catalog gốc của NARA (SRC-307 là trang giáo dục). H1 và H2 mới là ảnh, chưa phải chuyện: dữ kiện F-n và nguồn chữ độc lập còn phải tìm trước khi chọn.
+
+### 5.2 H1 đã chọn: hầm ở Đức Phổ, 1967 (owner chọn 2026-11-11)
+- Chắc chắn (có trang nguồn): ảnh, số NAID, ngày 26/10/1967, nơi chốn Quảng Ngãi cách Đức Phổ 8 km về phía tây, và lời chú thích gốc của quân đội (SRC-307). Đức Phổ là vùng Việt Minh cứng từ thời chống Pháp (SRC-308, một nguồn).
+- Chưa chắc: địa đạo ở Củ Chi bắt đầu năm 1946 hay 1948 (hai nguồn lệch nhau: một đoạn trích tìm kiếm về trang UNESCO và SRC-309); độ dài 250 km chỉ có ở nguồn du lịch và Wikipedia. Chưa nêu con số nào.
+- Còn thiếu cho Gate của video: một nguồn chữ phía Việt đọc được (trang UNESCO, tài liệu bảo tàng, hoặc sách sử), dữ kiện về chính hầm ở Đức Phổ (không phải Củ Chi), và trang catalog gốc của NARA. Chưa mở thư mục video 05 vì chưa đủ dữ kiện cho kịch bản (PB về dữ kiện, R-14).
