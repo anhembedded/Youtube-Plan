@@ -36,6 +36,16 @@
 
 *Không dùng (Lưỡi dao biên tập, D-036; `PB-8`):* F-6 (chưa đưa vào lời đọc), ai dùng và dùng thế nào, cách chế tạo, nơi khai quật chắc chắn (Met chỉ nói "được cho là"), lý do chuôi bằng đồng mà lưỡi bằng sắt, số lượng kiếm cùng loại, chuyện hồi hương hiện vật.
 
+## 1b. Editorial interpretation (D-063)
+| ID | Question | Answer |
+| :--- | :--- | :--- |
+| EI-1 | Core discovery | Điều đáng kể không phải niên đại mà là cái chuôi: Met viết chuôi hình này với hoa văn xoắn ốc này "cho đến nay chưa từng có tiền lệ", và kiếm chuôi rất giống (không bằng đồng) còn dùng đến thế kỷ 19 (`F-3`, `F-7`). |
+| EI-2 | Central insight | Hình dáng của một vật có thể đi tiếp dù chất liệu đổi; nhìn vào chuôi để thấy (cách đọc của Met, `F-8`, nêu kèm "the museum reads this as"). |
+| EI-3 | Intellectual tension | Không có xung đột lịch sử trong nguồn, và kịch bản không tạo phe. Có một câu hỏi mở thật về cách hiểu hiện nay: khi chất liệu đổi mà hình dáng ở lại, đó là "cùng một vật" hay "vật khác"? Hai cách hiểu cùng hợp lý, không phe nào là phe của nguồn; video chỉ hỏi người xem. |
+| EI-4 | Evidence boundary | **Nói được (lời Met):** `F-1` đến `F-4`, `F-7`. **Diễn giải (gắn nhãn "the museum reads this as"):** sự liên tục hơn hai nghìn năm (`F-8`). **Tuyệt đối không khẳng định:** ai dùng và dùng thế nào, cách chế tạo, nơi khai quật chắc chắn, đây là gốc của kiểu kiếm Thái, chủ quyền, hồi hương, lý do chuôi đồng lưỡi sắt. |
+| EI-5 | Audience participation | "What object of yours should still be recognised in two thousand years?": người xem nói vật và lý do của riêng họ (SC-7). |
+| EI-6 | Brand connection | `CH-13` nguyên tắc 1 và 2: ngỏ còn hơn bịa, nói rõ ai nói; cam kết cốt lõi nằm trên thẻ cuối (SC-8). |
+
 ## 2. Script (audio and video)
 | ID | Seconds | Voice-over | Picture and on-screen text | F |
 | :--- | :--- | :--- | :--- | :--- |
@@ -46,7 +56,7 @@
 | SC-5 (I) | 50–65 | Swords with a very similar handle, though not of bronze, and the same blade shape were still in use in Vietnam in the nineteenth century. They were especially characteristic of Thailand. | `VA-02` (ảnh đen trắng của chính thanh kiếm này, tư liệu của Met) lia chậm; hai nhãn nối nhau: `"ARCHIVE PHOTO OF THIS SWORD · THE MET"` rồi `"SIMILAR SWORDS STILL USED IN THE 1800s (NOT SHOWN)"` | F-7 |
 | SC-6 (I) | 65–79 | The museum reads this as a continuity of more than two thousand years: the shape carried on, even when the material changed. | `VA-01` toàn cảnh, lùi êm; nhãn `"THE MET: 2,000+ YEARS OF CONTINUITY"` | F-8 |
 | SC-7 (A) | 79–91 | A shape can outlast its material. What object of yours should still be recognised in two thousand years? | `VA-01` lùi êm sang toàn cảnh, giữ chuôi trong khung | F-8 |
-| SC-8 (A) | 91–99 | Objects of Asia: one artifact, one thing most people miss. Real museum photos, every claim sourced. Follow for the next one. | `VA-01` toàn cảnh hòa 4 giây (`99–103 s`) sang thẻ nguồn hai lớp `VA-05`: `"SHORT SWORD"`, `"Bronze, iron · L 61 cm"`, `"Vietnamese, ca. 5th–2nd century BCE"`, `"The Metropolitan Museum of Art · 2000.139"`, `"Script & fact-check: Objects of Asia team · Narration: AI voice"`, dòng `"Follow Objects of Asia"` (`CH-9`, `D-062`) | CH-9, CH-3 |
+| SC-8 (A) | 91–99 | Objects of Asia: one artifact, one thing most people miss. Real museum photos, every claim sourced. Follow for the next one. | `VA-01` toàn cảnh hòa 4 giây (`99–103 s`) sang thẻ nguồn hai lớp `VA-05`: `"SHORT SWORD"`, `"Bronze, iron · L 61 cm"`, `"Vietnamese, ca. 5th–2nd century BCE"`, `"The Metropolitan Museum of Art · 2000.139"`, `"Script & fact-check: Objects of Asia team · Narration: AI voice"`, dòng `"Follow Objects of Asia"`, và một dòng chữ nhỏ cam kết của kênh `"We would rather leave a question unanswered than give an answer the evidence cannot support."` (`CH-9`, `CH-13`, `D-062`) | CH-9, CH-3 |
 
 *(Kiểm `CH-12`, D-054, D-062: câu hỏi cuối `"What object of yours should still be recognised in two thousand years?"` gồm 12 từ, mở, nối với Insight (hình dáng đi tiếp, được nhận ra, SC-6), mời người xem nói về vật của chính họ; không nhắc "comment/like/subscribe", không chọn phe. Dòng kết SC-8 (D-062): lời hứa thật của kênh (`CH-9`, `CH-3`: ảnh bảo tàng thật, mọi điều có nguồn) rồi một lời mời "follow", không hứa lịch đăng.)*
 

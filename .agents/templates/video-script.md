@@ -29,6 +29,17 @@ description: The format of a video script (Docs/Niches/<niche>/Videos/<topic>-<y
 | :--- | :--- | :--- |
 | F-1 | {…} | {SRC-n} |
 
+## 1b. Editorial interpretation (D-063)
+<!-- Between the facts and the script. EI-3: only a conflict that exists in the sources; never invent two sides; if none, write "none: pure observation". -->
+| ID | Question | Answer (traced to F-n, or labelled interpretation) |
+| :--- | :--- | :--- |
+| EI-1 | Core discovery: what makes this object worth telling beyond date and material? | {…} |
+| EI-2 | Central insight: what should the viewer understand differently afterwards? | {…} |
+| EI-3 | Intellectual tension: two reasonable readings that could start a discussion (historical; else modern; else none) | {…} |
+| EI-4 | Evidence boundary: can say / interpretation (label) / must never claim | {…} |
+| EI-5 | Audience participation: the question that makes a viewer want to share their own thought (`CH-12`, `D-062`) | {…} |
+| EI-6 | Brand connection: which principle of the Editorial Manifesto (`CH-13`) the video shows | {…} |
+
 ## 2. Script (audio and video)
 <!-- One row per segment SC-n (document rules 5). Voice-over, picture and on-screen text side by side, so the editor reads one table. Name every image, clip and text asset by its VA-n from section 7, never by file name; every row cites at least one VA. -->
 | ID | Seconds | Voice-over | Picture and on-screen text | F |

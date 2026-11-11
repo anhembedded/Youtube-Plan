@@ -29,6 +29,7 @@ description: The format of a video brief (Docs/Niches/<niche>/Videos/<topic>-<ye
 | :--- | :--- | :--- | :--- | :--- |
 | PB-1 | {Channel rule, generic wording without this video's proper nouns} | {R-n, C5 b, CH-n} | {…} | {Not yet} |
 | PB-16 | One subtle comment-inviting question in the last scene (`CH-12`, D-054): open, drawn from the Insight, answered from the viewer's own place or experience; no "comment", "like" or "subscribe", no request for a specific word or emoji, no side to pick; the pinned comment's paragraph 1 echoes it (`AX-9`) | {KPI-3, A12, A21, R-12, AX-9} | {Read the last scene; both language versions} | {Not yet} |
+| PB-32 | Editorial interpretation done before the script (D-063): section 1b of the script has EI-1 to EI-6; EI-3 holds only a conflict found in the sources (never two invented sides, or "none: pure observation"); EI-4 matches the F table and the "not used" list; EI-5 is the last-scene question; EI-6 names a principle of `CH-13` | R-14, R-17, A12, AX-7, AX-9, CH-13 | Read section 1b of the script | Not yet |
 
 ### 1.2. Object-type & Video-specific requirements (only for this video — do not copy blindly to the next video)
 | ID | Requirement (specific to this object / story / visual type) | Answers | Check | Status |
