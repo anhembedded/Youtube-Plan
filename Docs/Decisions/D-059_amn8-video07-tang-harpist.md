@@ -1,8 +1,8 @@
 # D-059 — AMN-8: video 07 đổi sang tượng nữ nhạc công đàn hạc thời Đường của Cleveland (`1931.450`)
 
-**Scope:** AMN-8, video 07 ([`Videos/tang-harpist-2026/`](../Niches/AMN-8_Museum-Object-Stories/Videos/tang-harpist-2026/Pilot-Brief.md)); thay [D-058](D-058_amn8-video07-crossbow-support.md)
+**Scope:** AMN-8, video 07 (thư mục đã bỏ; xem D-060); thay [D-058](D-058_amn8-video07-crossbow-support.md)
 **Date:** 2026-11-11
-**Status:** Accepted
+**Status:** Superseded bởi [D-060](D-060_amn8-video07-dong-son-sword.md) (2026-11-11): owner yêu cầu video 07 về Việt Nam
 **Decided by:** Đúng điều kiện đổi mà D-058 mục 3 đã nêu, theo lời owner giao chọn video 07: *"nên chọn video 7 thì hơn"* (chat, 2026-11-11). Trợ lý chọn và báo owner; owner đổi được.
 
 | Label | Meaning |
@@ -23,6 +23,6 @@ D-058 chọn khung nỏ `1947.3` với điều kiện phải có nguồn thứ h
 🟡 Phương án B. Video 07 là nữ nhạc công đàn hạc Đường, nhóm có câu mời bình luận tinh tế (D-054), dựng cục bộ (D-056), kịch bản song ngữ kiểm bởi phiên riêng và đọc to (D-053, D-055). Giới hạn: không nhạc nền và không tiếng đàn tạo ra (không dùng nhạc bên thứ ba, tiếng đàn thật không có nguồn); chỉ nêu điều bản ghi và nguồn thứ hai nói; tên nhạc cụ và nơi gốc theo nguồn học thuật, ghi chưa chắc khi các nguồn khác nhau (Trung Á, Ba Tư, Ấn Độ); không đoán danh tính người được tạc. `AS-16` (khung nỏ) trả về `Chưa dùng` trong kho ứng viên.
 
 ## 4. Consequences
-- Đã chuyển thư mục video sang `Videos/tang-harpist-2026/`, đổi tên và nội dung EPIC-006O, cập nhật [Asia-Region.md](../Niches/AMN-8_Museum-Object-Stories/Research/Object-Pool/Asia-Region.md).
+- Thư mục video, EPIC-006O và Asia-Region.md được cập nhật theo D-060.
 - Bước kế: nguồn thứ hai (Lawergren, Smithsonian), bảng dữ kiện F-n, kịch bản song ngữ.
 - Ảnh hưởng (mã): R-14, R-15, R-16, CH-7, CH-8, D-053, D-054, D-055, D-056.

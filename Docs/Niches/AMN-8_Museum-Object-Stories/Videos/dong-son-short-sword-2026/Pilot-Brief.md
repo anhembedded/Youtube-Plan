@@ -1,25 +1,25 @@
-# Brief — Nữ nhạc công đàn hạc thời Đường (`1931.450`, `AMN-8`, video 07)
+# Brief — Đoản kiếm Đông Sơn (`2000.139`, `AMN-8`, video 07)
 
 | Field | Value |
 | :--- | :--- |
 | Version | 0.1 (2026-11-11) |
-| Status | Draft — lập theo [D-059](../../../../Decisions/D-059_amn8-video07-tang-harpist.md) trước khi viết dữ kiện và kịch bản |
-| Task | [EPIC-006O](../../../../../Tasks/epics/EPIC-006_derisk-museum-object-stories/incomplete/EPIC-006O_pilot-07-tang-harpist.md); nhóm có câu mời bình luận tinh tế ([D-054](../../../../Decisions/D-054_amn8-subtle-comment-prompt-every-video.md)); dựng cục bộ ([D-056](../../../../Decisions/D-056_amn8-local-build-no-video-in-git.md)) |
-| Subject | *Harpist*, Cleveland Museum of Art **`1931.450`**, Bắc Trung Quốc, thời Đường (618–907), giữa thế kỷ 8, gốm nung có men, cao toàn bộ 32,1 cm, CC0 ([SRC-326](Sources.md)) |
+| Status | Draft — lập theo [D-060](../../../../Decisions/D-060_amn8-video07-dong-son-sword.md) trước khi viết dữ kiện và kịch bản |
+| Task | [EPIC-006O](../../../../../Tasks/epics/EPIC-006_derisk-museum-object-stories/incomplete/EPIC-006O_pilot-07-dong-son-sword.md); nhóm có câu mời bình luận tinh tế ([D-054](../../../../Decisions/D-054_amn8-subtle-comment-prompt-every-video.md)); dựng cục bộ ([D-056](../../../../Decisions/D-056_amn8-local-build-no-video-in-git.md)) |
+| Subject | *Short Sword*, The Metropolitan Museum of Art **`2000.139`**, văn hóa Đông Sơn (Việt Nam), ca. TK 5 đến TK 2 TCN, đồng và sắt, dài 61 cm, tên miền công cộng ([SRC-329](Sources.md)) |
 | Next step | Nguồn thứ hai về đàn hạc góc và nhạc cung đình Đường, bảng dữ kiện `F-n`, kịch bản song ngữ Anh–Việt; kiểm độc lập hai lăng kính; owner đọc to và duyệt ([D-053](../../../../Decisions/D-053_amn8-script-stage-vi-review-facts-comment.md), [D-055](../../../../Decisions/D-055_amn8-voice-first-narration-and-owner-read-aloud.md)) |
 
-**Hiện vật của video này:** *Harpist*, Cleveland `1931.450`: nữ nhạc công ngồi trên bệ tròn, đàn hạc đặt trên đùi phải, tóc búi cuộn trước trán, áo dài lưng cao; "did you know" của bảo tàng: đàn hạc góc giữ vị trí nổi bật trong dàn nhạc cung đình vào giữa thế kỷ 8. Nguồn gốc: Robert Rousset (New York) bán cho bảo tàng, nhập 1931 (Edward L. Whittemore Fund). Ảnh: `images/VA-01` (2.344 × 3.400 px) và `images/VA-02` (2.500 × 3.400 px), dọc, CC0.
+**Hiện vật của video này:** *Short Sword*, Met `2000.139`: chuôi đồng thon đúc hoa văn xoắn ốc nối nhau, lưỡi sắt cong; Met viết chuôi hình này với hoa văn này "chưa từng có tiền lệ", loại kiếm có vẻ chỉ bản địa ở vùng này, và kiếm chuôi rất giống (không bằng đồng) còn dùng ở Việt Nam, đặc trưng ở Thái Lan đến thế kỷ 19, cho thấy một sự liên tục hơn hai nghìn năm. Nhập Met 2000 (Rogers Fund); dùng theo nới đồ Đông Sơn ở D-051. Ảnh: `images/VA-01` (4.000 × 2.627 px, màu, nền xám) và `images/VA-02` (1.676 × 1.248 px, đen trắng, tư liệu cũ), tên miền công cộng.
 
-<img src="images/VA-01_harpist-1931.450-print.jpg" alt="Harpist, mid-700s, North China, Tang dynasty, Cleveland Museum of Art 1931.450" width="320">
+<img src="images/VA-01_dong-son-short-sword-2000.139-1.jpg" alt="Short Sword, Dong Son culture, Met 2000.139" width="480">
 
 ## At a glance
 | | |
 | :--- | :--- |
-| Khán giả và lời hứa | Người xem thích lịch sử và vật cụ thể (`DS-9`). Lời hứa: nhìn một nữ nhạc công bằng gốm 1.200 năm tuổi và biết chiếc đàn nàng ôm cho thấy nhạc của triều đình Đường đến từ đâu. |
-| Insight | `TODO → bước dữ kiện`: giả thuyết là chiếc đàn hạc góc trong tay tượng là nhạc cụ có nguồn gốc ngoài Trung Quốc, cho thấy cung đình Đường nghe nhạc của nhiều nơi; chỉ giữ nếu nguồn thứ hai (Lawergren, Smithsonian) ủng hộ và nêu rõ chỗ các nguồn chưa chắc. |
+| Khán giả và lời hứa | Người xem Việt Nam và người thích lịch sử vật thật (`DS-9`); bản tiếng Việt đang có view tăng. Lời hứa: nhìn một thanh kiếm 2.000 năm tuổi và hiểu vì sao cái chuôi của nó nói lên điều gì về cách người xưa làm đồ. |
+| Insight | `TODO → bước dữ kiện`: giả thuyết (lời của Met) là chuôi kiếm đồng đúc hoa văn xoắn ốc cho thấy trình độ đúc đồng Đông Sơn, và dạng kiếm này sống sót hơn 2.000 năm; chỉ giữ điều nguồn nói và nêu rõ "the Met says". |
 | Định dạng | Dọc 1080×1920, 61 đến 120 giây, YouTube Shorts và Facebook Reels (D-046); bản tiếng Việt cho TikTok (D-048). |
-| Khác video 06 | Dạng chuyện *cái vật này cho biết cái gì đến từ đâu* (một nhạc cụ), không phải giải mã biểu tượng tôn giáo (06); khác video 03 ở chỗ trọng tâm là người chơi và âm nhạc, không phải tuyến thương mại. |
-| Không làm | Nhạc nền và tiếng đàn tạo ra (không có nguồn âm thanh hợp lệ); đoán danh tính người được tạc; nêu điều bản ghi và nguồn không nói (tên bài, cách chơi, số dây, người sở hữu) khi chưa có nguồn; chọn một nơi gốc duy nhất khi nguồn khác nhau (Trung Á, Ba Tư, Ấn Độ). |
+| Khác video 06 và 05 | Dạng chuyện *một chi tiết chế tác kể điều gì*: một vật Việt Nam cổ, tay nghề đúc, không phải biểu tượng tôn giáo (06) hay ảnh tư liệu chiến tranh (05). |
+| Không làm | Nhạc nền; tiếng chém hay tiếng kim loại giả; tôn vinh bạo lực; nêu điều bản ghi không nói (ai dùng, trận đánh, số lượng, cách chế tạo) khi chưa có nguồn; khẳng định chắc nơi khai quật (Met nói "được cho là" Thanh Hóa); vẽ biên giới hay nêu chủ quyền; bàn chuyện hồi hương hiện vật (nhạy cảm, không chọn phe). |
 | Xong khi | Mọi PB có trạng thái; kiểm độc lập hai lăng kính trên cả hai bản; owner đọc to và duyệt kịch bản, rồi bản dựng trên điện thoại; giờ owner ghi ở [Results §1](Results.md). |
 
 ## 1. Requirements
@@ -51,27 +51,27 @@ Trạng thái: Met, Partly, Not yet, Waiting. Tách **1.1. Quy tắc cố địn
 | PB-23 | Mỗi cảnh một ý chính, khoảng 40 từ trở xuống; ý thứ hai thì tách nhịp hình | AX-3, AX-5, KPI-2, CH-7 | Đếm từ từng SC (S-2 §2) | Not yet |
 | PB-26 | Mỗi cảnh ghi tầng (S, C, I); áp dụng Lưỡi dao biên tập (D-036); câu kết quay về Insight | AX-11, AX-7, KPI-2, CH-7 | Đọc kịch bản S-2 §2 | Not yet |
 
-### 1.2. Quy tắc theo loại hiện vật và riêng của video 07 (`tang-harpist-2026`: không chép máy móc sang video khác)
-| ID | Requirement (riêng của nữ nhạc công `1931.450`) | Answers | Check | Status |
+### 1.2. Quy tắc theo loại hiện vật và riêng của video 07 (`dong-son-short-sword-2026`: không chép máy móc sang video khác)
+| ID | Requirement (riêng của đoản kiếm `2000.139`) | Answers | Check | Status |
 | :--- | :--- | :--- | :--- | :--- |
-| PB-8 | **[Ranh giới dữ kiện]** Điều đàn hạc góc nổi bật trong dàn nhạc cung đình giữa thế kỷ 8 là lời của Cleveland (`SRC-326`), nêu kèm "the Cleveland Museum says"; nguồn gốc nhạc cụ chỉ nêu theo nguồn thứ hai và ghi chưa chắc khi các nguồn khác nhau; không đoán danh tính, tên bài hay cách chơi | R-14, R-17, CH-7 | Bảng `F-n` của S-2 | Not yet |
-| PB-9 | **[Đa dạng dạng chuyện]** Dạng chuyện *vật này cho biết cái gì đến từ đâu*, khác dạng của 01 đến 06 | R-16 | S-2 §2, so với video trước | Not yet |
-| PB-24 | **[Hình chứng minh lời hứa]** Mỗi câu nói về đàn, tư thế hay áo đi kèm cận cảnh thật của chính tượng (ảnh Cleveland); bản đồ đường tơ lụa chỉ khi có nguồn, không đường biên giới hay đảo tranh chấp (D-022) và ghi rõ là minh họa | AX-6, CH-9 | S-2 §7 và bản dựng | Not yet |
-| PB-27 | **[Loại hiện vật: tượng đứng dọc]** Ảnh 2.344 × 3.400 và 2.500 × 3.400 px vừa khung dọc: lia theo đường thẳng từ cận đàn lên mặt rồi toàn thân, không cắt nhảy; giữ màu men gốc | AX-12, CH-8 | `segments.py`; ảnh tờ | Not yet |
-| PB-28 | **[Âm thanh]** Bộ tiếng động chung của kênh gồm `SFX-07` ở thẻ cuối (`CH-11`, D-039); không nhạc và không tiếng đàn giả | CH-11, D-039 | Kiểm hỗn hợp âm thanh | Not yet |
-| PB-29 | **[Giọng về hiện vật mộ táng]** Tượng là đồ tùy táng; nói trang trọng, không đùa về cái chết, không khẳng định ý nghĩa nghi lễ khi chưa có nguồn | CH-7, CH-8 | Đọc kịch bản | Not yet |
-| PB-30 | **[Nguồn thứ hai]** Có ít nhất một nguồn đọc được ngoài bản ghi Cleveland về đàn hạc góc và nhạc cung đình Đường (Lawergren; Smithsonian về nhạc Sogdiana; Sounds of Angkor); nếu không đủ thì đổi hiện vật theo D-059 | R-14, A10, DS-2 | `Sources.md` của video | Not yet |
+| PB-8 | **[Ranh giới dữ kiện]** Điều riêng về thanh kiếm (hoa văn xoắn ốc, "chưa từng có tiền lệ", liên tục hơn 2.000 năm, chuôi tương tự ở Thái Lan) là lời của Met (`SRC-329`), nêu kèm "the Met says"; Thanh Hóa nêu là "được cho là"; không nêu cách chế tạo, người dùng, trận đánh | R-14, R-17, CH-7 | Bảng `F-n` của S-2 | Not yet |
+| PB-9 | **[Đa dạng dạng chuyện]** Dạng chuyện *một chi tiết chế tác kể điều gì*, khác 01 đến 06 | R-16 | S-2 §2, so với video trước | Not yet |
+| PB-24 | **[Hình chứng minh lời hứa]** Câu về chuôi, hoa văn và lưỡi đi kèm cận cảnh thật của chính thanh kiếm (ảnh Met); không vẽ lại thanh kiếm; bản đồ chỉ khi có nguồn, không biên giới, không Hoàng Sa, Trường Sa (D-022), ghi rõ là minh họa | AX-6, CH-9 | S-2 §7 và bản dựng | Not yet |
+| PB-27 | **[Loại hiện vật: ảnh ngang 3:2, vật dài]** Ảnh 4.000 × 2.627 px đi vào khung dọc: lia theo đường thẳng từ chuôi sang mũi, cận hoa văn xoắn ốc, không cắt nhảy; giữ màu xanh đồng và nâu sắt; ảnh `VA-02` đen trắng chỉ dùng như tư liệu cũ, ghi rõ | AX-12, CH-8 | `segments.py`; ảnh tờ | Not yet |
+| PB-28 | **[Âm thanh]** Bộ tiếng động chung của kênh gồm `SFX-07` ở thẻ cuối (`CH-11`, D-039); không nhạc, không tiếng chém hay tiếng kim loại giả | CH-11, D-039 | Kiểm hỗn hợp âm thanh | Not yet |
+| PB-29 | **[Giọng về vũ khí]** Trung lập, không tôn vinh bạo lực; kiếm nói như đồ chế tác của một nền văn hóa | CH-7, CH-8, D-051 | Đọc kịch bản | Not yet |
+| PB-30 | **[Nguồn ngoài bản ghi]** Bối cảnh Đông Sơn lấy từ nguồn đọc được (hiện có `SRC-330`); điều khẳng định ngoài lời Met cần nguồn thứ hai; nếu không có thì kịch bản chỉ giữ lời Met kèm "the Met says" hoặc owner dán thêm nguồn (D-060 mục 3) | R-14, A10, DS-2 | `Sources.md` của video | Partly: mới có nguồn bối cảnh |
 
 ## 1b. Trải nghiệm người xem
 | AX | Ở đâu trong video này | PB | Đọc sau khi đăng |
 | :--- | :--- | :--- | :--- |
-| AX-1 | 0 đến 2 giây: cận chiếc đàn trên đùi nàng và một câu hỏi nó từ đâu đến (`TODO → kịch bản`) | PB-3, PB-24 | KPI-1 |
+| AX-1 | 0 đến 2 giây: cận chuôi kiếm với hoa văn xoắn ốc và một câu hỏi về vật này (`TODO → kịch bản`) | PB-3, PB-24 | KPI-1 |
 | AX-2 | Câu hỏi mở được trả lời ở giữa bài; không câu nghe như kết thúc trước 80% | PB-22 | Biểu đồ giữ người xem |
-| AX-3 | Đổi nhịp giữa cận đàn, toàn thân, nguồn gốc nhạc cụ, trở lại tượng (`TODO → kịch bản`: số cảnh) | PB-6, PB-23 | Biểu đồ theo cảnh |
-| AX-4 | Cỡ thật 32,1 cm đặt cạnh một vật quen (đồ họa dẹt, ghi rõ minh họa) | PB-24 | KPI-4 |
+| AX-3 | Đổi nhịp giữa toàn thanh kiếm, cận chuôi, lưỡi sắt, trở lại chuôi (`TODO → kịch bản`: số cảnh) | PB-6, PB-23 | Biểu đồ theo cảnh |
+| AX-4 | Cỡ thật 61 cm đặt cạnh một vật quen (đồ họa dẹt, ghi rõ minh họa) | PB-24 | KPI-4 |
 | AX-5 | Ngôi thứ hai, trò chuyện, nhịp câu đa dạng (D-034, D-055) | PB-23 | KPI-2 |
 | AX-6 | Điều lời nói hứa thì hình cho thấy | PB-24 | Kiểm trên bản dựng |
-| AX-7 | Bài học: nhìn một nhạc cụ hay đồ vật trong tay một bức tượng và hỏi nó đến từ đâu (cách nhìn của kênh) | PB-5 | KPI-3, bình luận |
+| AX-7 | Bài học: nhìn một chi tiết nhỏ của đồ cổ và hỏi người làm ra nó giỏi đến đâu (cách nhìn của kênh) | PB-5 | KPI-3, bình luận |
 | AX-8 | Dòng ảnh thật 0 đến 3 giây, thẻ hiện vật cuối, khối minh bạch, bình luận nguồn (D-053) | PB-11 | Bình luận |
 | AX-9 | Câu hỏi mời bình luận tinh tế ở cảnh cuối (D-054); bình luận ghim nói lại ý đó | PB-10, PB-16 | Bình luận, KPI-3 trên 1.000 lượt xem |
 | AX-10 | Tên Hán và thuật ngữ nói rõ bằng tiếng Anh phổ thông, giải thích ngay trong câu | PB-17 | Kiểm lại từ bảng tên |
@@ -88,7 +88,7 @@ Trạng thái: Met, Partly, Not yet, Waiting. Tách **1.1. Quy tắc cố địn
 | R-8 | PB-2, PB-17 |
 | R-12, A12 | PB-16 |
 | R-14, R-17, A10, DS-2 | PB-1, PB-6, PB-15, PB-21 |
-| R-15, DS-7 | PB-8; nguồn gốc nhập 1931, trước 1970, bản ghi Cleveland (SRC-326) |
+| R-15, DS-7 | PB-8; nhập 2000; dùng theo nới Đông Sơn của D-051, bản ghi Cleveland (SRC-329) |
 | R-16 | PB-3, PB-9, PB-21 |
 | R-18 | PB-13 |
 | R-19 | PB-20 |
@@ -105,16 +105,16 @@ Trạng thái: Met, Partly, Not yet, Waiting. Tách **1.1. Quy tắc cố địn
 | AC1 | Như O1 | Trạng thái Partner Program | Cả kênh |
 | O2 | Tiếp tục đo thời gian owner làm mỗi khâu trên quy trình chuẩn hóa (`PB-13`, `KPI-7`) | `Results.md` §1, §2 | Sau loạt thử |
 | AC3 | Như O2 | Như O2 | Như O2 |
-| O3 | Áp dụng đầy đủ hệ thống `CH-n`, `AX-n`, `D-039` vào hiện vật mộ táng | Tài liệu video 07 | Video này |
+| O3 | Áp dụng đầy đủ hệ thống `CH-n`, `AX-n`, `D-039` vào hiện vật Đông Sơn | Tài liệu video 07 | Video này |
 | AC4 | Như O3 | Như O3 | Video này |
-| O4 | Bài học nhìn nhạc cụ trong tay tượng để hỏi nó từ đâu đến (`PB-5`) | Kịch bản owner duyệt | Video này |
+| O4 | Bài học nhìn chi tiết chế tác như dấu vết của tay nghề (`PB-5`) | Kịch bản owner duyệt | Video này |
 | AC5 | Như O4 | Như O4 | Video này |
 | O5 | Thêm một điểm đo cho dạng chuyện mới và cho câu mời bình luận tinh tế (D-054) | Số liệu KPI-1 đến KPI-4 sau 7 ngày đăng | Cả loạt thử |
 | AC6 | Như O5 | Như O5 | Cả loạt thử |
 
 ## 3. Open points
-- **Nguồn thứ hai (2026-11-11):** chưa đọc; xem PB-30 và [EPIC-006O](../../../../../Tasks/epics/EPIC-006_derisk-museum-object-stories/incomplete/EPIC-006O_pilot-07-tang-harpist.md).
-- **Nơi gốc của đàn hạc góc:** nguồn có thể khác nhau (Trung Á, Ba Tư, Ấn Độ); kịch bản chỉ nêu điều các nguồn thống nhất và ghi chưa chắc phần còn lại.
-- **Nối với Việt Nam:** mặc định không nêu; chỉ khi có nguồn rõ.
+- **Nguồn thứ hai (2026-11-11):** chưa có cho chính thanh kiếm (trang Met chặn truy cập tự động, nay owner đã dán bản ghi; trang Roots của Singapore trả nội dung rỗng); xem PB-30 và [EPIC-006O](../../../../../Tasks/epics/EPIC-006_derisk-museum-object-stories/incomplete/EPIC-006O_pilot-07-dong-son-sword.md).
+- **Nơi khai quật:** Met nói "được cho là" Thanh Hóa; kịch bản nêu đúng mức đó.
+- **Tranh luận mở:** câu hỏi cảnh cuối là câu hỏi mở về chi tiết (ví dụ vũ khí hay biểu tượng địa vị), không chọn phe, không bàn hồi hương.
 - Theo [D-041](../../../../Decisions/D-041_amn11-gate2-pass-to-derisk.md), các kiểm độc lập bằng trợ lý đã được owner chỉ định lại riêng cho kịch bản ([D-053](../../../../Decisions/D-053_amn8-script-stage-vi-review-facts-comment.md)).
-- Bản tiếng Việt (D-048): làm cùng kịch bản (D-053); giọng và đăng theo D-048.
+- Bản tiếng Việt (D-048): làm cùng kịch bản (D-053), ưu tiên vì bản tiếng Việt đang có view.
