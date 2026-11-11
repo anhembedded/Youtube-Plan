@@ -2,7 +2,7 @@
  "schema": 1,
  "decision": "D-056",
  "lang": "vi",
- "built_at": "2026-11-11T13:04:14+0000",
+ "built_at": "2026-11-11T13:18:32+0000",
  "script_file": "Docs/Niches/AMN-8_Museum-Object-Stories/Videos/dong-son-short-sword-2026/vi/S2_script_vi.md",
  "script_version": "0.7",
  "voice_text_sha256_12": "29046765db41",
@@ -17,7 +17,7 @@
   },
   "segments": {
    "file": ".agents/skills/produce-video/examples/amn8-07/segments.py",
-   "sha256_12": "b48daa4c4198"
+   "sha256_12": "29b3cac48f17"
   },
   "render_lib": {
    "file": ".agents/skills/produce-video/scripts/render_lib.py",
@@ -27,8 +27,8 @@
  "output": {
   "file_name": "dong-son-short-sword-2026_vi.mp4",
   "kept_in_repo": false,
-  "sha256_12": "14c8b42b3ad6",
-  "size_bytes": 20025398,
+  "sha256_12": "a6e01eb7f6c5",
+  "size_bytes": 19488110,
   "duration_s": 80.47,
   "integrated_lufs": -14.9,
   "true_peak_db": -4.2,

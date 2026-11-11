@@ -43,6 +43,15 @@ H_CLOSE2 = (620, 1420, 900)
 B_TIP = (3100, 1380, 1700)                  # the rusted blade
 B_MID = (1900, 1480, 1700)
 def go(img, keys, t): return R.rgba(R.move(img, keys, t))
+_SCRIM = {}
+def _scrim(fr, k=0.55):
+    """A soft dark gradient behind the source line (top) and the subtitles (bottom) on bright photographs, so that the white text stays legible (CH-9 item 7, TX-7)."""
+    if k not in _SCRIM:
+        g = Image.new('RGBA', (R.W, R.H), (0, 0, 0, 0)); d_ = ImageDraw.Draw(g)
+        for y in range(0, 330): d_.line([(0, y), (R.W, y)], fill=(14, 18, 22, int(255 * k * (1 - y / 330.0) ** 1.4)))
+        for y in range(1180, 1700): d_.line([(0, y), (R.W, y)], fill=(14, 18, 22, int(255 * k * min(1.0, (y - 1180) / 160.0) * (1 - (y - 1180) / 520.0) ** 1.0)))
+        _SCRIM[k] = g
+    fr.alpha_composite(_SCRIM[k]); return fr
 
 def sc1(vo, d):
     """The whole sword first (owner, 2026-11-11: the viewer must see which object it is), held for the first sentence, then the camera goes in to the handle."""
@@ -72,12 +81,13 @@ D_WIDE, D_BAND, D_BAND2 = (1000, 1250, 2300), (1750, 1680, 1000), (1000, 950, 10
 def sc3(vo, d):
     t_o = R.at(vo, d, tr('appears on other', 'còn xuất hiện trên'))
     t_u = R.at(vo, d, tr('in the museum', 'theo lời bảo tàng'))
-    K = [(0, H_WIDE), (2.0, H_CLOSE), (t_o - 0.2, H_CLOSE2)]; Kd = [(t_o - 0.4, D_WIDE), (t_o + 1.2, D_BAND), (t_u - 0.3, D_BAND2)]; K2 = [(t_u - 0.4, H_CLOSE2), (d, H_CLOSE)]
+    K = [(0, (1450, 420, 900)), (t_o - 0.2, (1390, 330, 600))]; Kd = [(t_o - 0.4, D_WIDE), (t_o + 1.2, D_BAND), (t_u - 0.3, D_BAND2)]; K2 = [(t_u - 0.4, H_CLOSE2), (d, H_CLOSE)]   # shot 1: the handle end in the archive photograph (a different look from the colour photograph just before)
     R.sound('chime', max(0.5, t_u - 0.2)); R.sound('whoosh', t_o - 0.3, 1.0)
     def f(t):
-        a = lambda tt: go(SW, K, tt); b = lambda tt: go(DRUM, Kd, tt); c = lambda tt: go(SW, K2, tt)
+        a = lambda tt: go(OLD, K, tt); b = lambda tt: go(DRUM, Kd, tt); c = lambda tt: go(SW, K2, tt)
         fr = R.crossfade(lambda tt: R.crossfade(a, b, tt, t_o - 0.3, 0.5), c, t, t_u - 0.4, 0.5)
-        R.put(fr, R.text(SRC_01, 'credit'), R.fade(t, 0.2, t_o - 0.6, 0.2))                 # the source line follows the picture: never two at once
+        _scrim(fr, 0.5)
+        R.put(fr, R.text(SRC_02, 'credit'), R.fade(t, 0.2, t_o - 0.6, 0.2))                 # the source line follows the picture: never two at once
         R.put(fr, R.text(SRC_08, 'credit'), R.fade(t, t_o - 0.1, t_u - 0.5, 0.2))
         R.put(fr, R.text(SRC_01, 'credit'), R.fade(t, t_u - 0.2, d + 1, 0.2))
         R.put(fr, R.text(tr('THE MET: “LINKED SPIRAL MOTIFS”', 'MET: “HOA VĂN XOẮN ỐC NỐI NHAU”'), 'note', cy=1215, size=40), R.fade(t, 0.4, t_o - 0.4))
@@ -102,6 +112,7 @@ def sc5(vo, d):
     R.sound('tick', 0.4); R.sound('whoosh', t_n - 0.4, 1.0)
     def f(t):
         fr = R.crossfade(lambda tt: go(OLD, Ka, tt), lambda tt: go(OLD, Kb, tt), t, t_n - 0.6, 0.6)
+        _scrim(fr, 0.6)
         R.put(fr, R.text(SRC_02, 'credit'), R.fade(t, 0.2, d + 1))
         R.put(fr, R.text(tr('ARCHIVE PHOTO OF THIS SWORD · THE MET', 'ẢNH TƯ LIỆU CỦA CHÍNH THANH KIẾM NÀY · MET'), 'note', cy=1215, size=40), R.fade(t, 0.4, t_n - 0.6))
         R.put(fr, R.text(tr('SIMILAR SWORDS STILL USED IN THE 1800s (NOT SHOWN)', 'KIẾM TƯƠNG TỰ VẪN ĐƯỢC DÙNG THẾ KỶ 19 (KHÔNG CÓ ẢNH)'), 'note', cy=1215, size=40), R.fade(t, t_n - 0.5, d + 1)); return fr
@@ -109,20 +120,20 @@ def sc5(vo, d):
 
 def _timeline(t, d):
     """VA-11: an original graphic: this sword (ca. 5th–2nd c. BCE) and "similar swords still in use" (19th c.), joined by one line; dates are the Met's, no scale is implied."""
-    fr = Image.new('RGBA', (R.W, R.H), R.BG + (255,)); dr = ImageDraw.Draw(fr); a = R.ease(t / 0.7)
+    fr = Image.new('RGBA', (R.W, R.H), R.BG + (255,)); dr = ImageDraw.Draw(fr); a = R.ease(t / 0.4)
     x, y0, y1 = 300, 560, 1150; col = R.GOLD + (int(255 * a),)
-    n = R.ease((t - 0.7) / 2.2); yy = y0 + (y1 - y0) * n
+    n = R.ease((t - 0.3) / 1.5); yy = y0 + (y1 - y0) * n
     dr.line([(x, y0), (x, yy)], fill=col, width=8)
-    for yv, lit in ((y0, 1.0), (y1, R.ease((t - 2.4) / 0.6))):
+    for yv, lit in ((y0, 1.0), (y1, R.ease((t - 1.5) / 0.5))):
         dr.ellipse([x - 22, yv - 22, x + 22, yv + 22], fill=R.GOLD + (int(255 * a * lit),))
     f1, f2 = ImageFont.truetype(R.BOLD(), 48), ImageFont.truetype(R.REG(), 40)
     dr.text((x + 60, y0 - 34), tr('ca. 5th–2nd c. BCE', 'khoảng TK 5–2 TCN'), font=f1, fill=R.WHITE + (int(255 * a),), anchor='lm')
     dr.text((x + 60, y0 + 24), tr('THIS SWORD (THE MET)', 'THANH KIẾM NÀY (MET)'), font=f2, fill=R.CARD + (int(255 * a),), anchor='lm')
-    b = R.ease((t - 2.4) / 0.6)
+    b = R.ease((t - 1.5) / 0.5)
     dr.text((x + 60, y1 - 34), tr('19th century', 'thế kỷ 19'), font=f1, fill=R.WHITE + (int(255 * b),), anchor='lm')
     dr.text((x + 60, y1 + 24), tr('SIMILAR SWORDS STILL IN USE', 'KIẾM TƯƠNG TỰ VẪN ĐƯỢC DÙNG'), font=f2, fill=R.CARD + (int(255 * b),), anchor='lm')
     dr.text((x + 60, y1 + 70), tr('(THE MET, NOT SHOWN)', '(THEO MET, KHÔNG CÓ ẢNH)'), font=f2, fill=R.CARD + (int(255 * b),), anchor='lm')
-    c = R.ease((t - 3.0) / 0.6)
+    c = R.ease((t - 1.9) / 0.5)
     dr.text((x + 90, (y0 + y1) // 2 - 30), tr('2,000+', '2.000+'), font=ImageFont.truetype(R.BOLD(), 92), fill=R.GOLD + (int(255 * c),), anchor='lm')
     dr.text((x + 90, (y0 + y1) // 2 + 50), tr('YEARS (THE MET)', 'NĂM (THEO MET)'), font=f2, fill=R.WHITE + (int(255 * c),), anchor='lm')
     return fr
@@ -132,9 +143,9 @@ def _push(fr, u, k0=0.04):
     return im.crop((l, tp, l + R.W, tp + R.H))
 
 def sc6(vo, d):
-    t_g = max(3.0, d * 0.45)
+    t_g = max(2.4, d * 0.3)
     K = [(0, R.wide(SW)), (t_g, R.wide(SW, 0.05))]
-    R.sound('chime', 0.4); R.sound('tick', t_g + 0.9); R.sound('tick', t_g + 3.0)
+    R.sound('chime', 0.4); R.sound('tick', t_g + 0.6); R.sound('tick', t_g + 1.8)
     def f(t):
         fr = R.crossfade(lambda tt: go(SW, K, tt), lambda tt: _push(_timeline(max(0.0, tt - t_g), d), (tt - t_g) / max(1.0, d - t_g)), t, t_g - 0.3, 0.6)
         R.put(fr, R.text(SRC_01, 'credit'), R.fade(t, 0.2, t_g - 0.2))
