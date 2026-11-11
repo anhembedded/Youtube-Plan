@@ -1,0 +1,17 @@
+{
+  "coast": {
+    "center": [105.3, 12.1],
+    "scale": 180,
+    "frame_y": 960,
+    "zoom_end": 1.08,
+    "places": [
+      {"name": "Angkor", "lon": 103.87, "lat": 13.41, "main": false},
+      {"name": "Biên Hòa", "lon": 106.82, "lat": 10.95, "main": true}
+    ],
+    "clips": [
+      {"file": "VA-03_map-angkor-bienhoa.mp4", "seconds": 8, "mode": "reveal"}
+    ],
+    "still": "VA-03_map-angkor-bienhoa.jpg"
+  }
+}
+

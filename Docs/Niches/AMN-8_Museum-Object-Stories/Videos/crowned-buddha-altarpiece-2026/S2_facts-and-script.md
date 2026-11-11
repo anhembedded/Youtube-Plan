@@ -106,6 +106,8 @@ Objects of Asia. Every object, a detail rarely noticed. Follow to discover the n
 | VA-04 | Ảnh đối chứng *Seated Shakyamuni Buddha* (`2720 × 3400 px`): `images/VA-04_shakyamuni-1970.63-print.jpg` | CMA Open Access `1970.63` (`SRC-324`) | CC0 | 2026-11-11 |
 | VA-05 | Thẻ nguồn 2 lớp 4 giây cuối: dựng trong `segments.py` (`CH-9`, chưa dựng) | Tác phẩm tự vẽ | In-house | — |
 | VA-06 | Ảnh toàn cảnh Angkor Wat (`13136 × 3904 px`, crop 55% đỉnh tháp cổ loại bỏ du khách sân dưới): `images/VA-06_angkor-wat-cc0.jpg` | Wikimedia Commons, KhalidAlzeyoudi (`SRC-331`) | CC0 | 2026-11-11 |
+| VA-07 | Giọng đọc AI (EN: `clips/VA-07_voice.mp3`, VI: `clips/VA-07_voice_vi.mp3`): tạo từ ElevenLabs / TTS theo kịch bản duyệt | In-house AI voice (`D-025`) | In-house | 2026-11-11 |
+| VA-08 | Nhạc nền thử nghiệm `BGM-01` (`clips/BGM-01_minimal-museum-drone.mp3`, bản loop 75s: `clips/BGM-01_minimal-museum-drone_75s.mp3`): ambient pad tối giản | AI Music (`D-065`), `Docs/Resources/Audio/BGM/` | In-house | 2026-11-11 |
 
 ## 8. Export and publishing
 - Dọc `1080×1920`, `30 fps`, `H.264 High`, `bt709`, `< 50 MiB`, `c2pa = 0`; YouTube Shorts & Facebook Reels (`Publish-Pack.md`), tiếng Việt ở `vi/Publish-Pack_vi.md` (`TikTok`, `D-048`).

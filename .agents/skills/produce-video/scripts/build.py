@@ -50,6 +50,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('video_dir'); ap.add_argument('--lang', choices=['en', 'vi'], required=True); ap.add_argument('--segments', required=True)
     ap.add_argument('--voice'); ap.add_argument('--tail', default='4'); ap.add_argument('--out'); ap.add_argument('--manifest-dir')
+    ap.add_argument('--bgm', help='BGM ID (e.g. BGM-01) or file path from common audio library')
     ap.add_argument('--accept-srt', action='store_true', help='accept the sentences make_srt.py flags (listen to them first)')
     ap.add_argument('--check-only', action='store_true'); ap.add_argument('--no-probe', action='store_true'); ap.add_argument('--scenes', nargs='*', default=[])
     a = ap.parse_args()
@@ -92,6 +93,7 @@ def main():
     out = a.out or os.path.join(sdir, 'build'); os.makedirs(out, exist_ok=True)
     name = '%s_%s.mp4' % (topic, a.lang); t0 = time.time()
     cmd = [sys.executable, a.segments, out] + a.scenes + ['full', 'srt=' + srt, 'voice=' + voice, 'final=' + name, 'tail=' + a.tail]
+    if a.bgm: cmd.append('bgm=' + a.bgm)
     r = run(cmd, env=env, quiet=True)
     if r.returncode or not os.path.exists(os.path.join(out, name)): print(r.stdout[-1500:]); die('render failed', 1)
     cut = os.path.join(out, name); print('4/6 render done in %.0f s: %s' % (time.time() - t0, os.path.relpath(cut, ROOT)))
