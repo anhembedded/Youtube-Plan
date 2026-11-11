@@ -218,7 +218,8 @@ Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nh�
 | D-055 | AMN-8: lời kể viết cho tai (nhịp câu đa dạng, câu chuyển ý được phép, thay "câu ngắn" của D-034); owner đọc to cả hai bản trước khi duyệt — [chi tiết](Decisions/D-055_amn8-voice-first-narration-and-owner-read-aloud.md) | O2, C3, KPI-7, AX-5, R-17, D-034, D-036 | Accepted | 2026-11-11 |
 | D-056 | AMN-8: dựng bản cuối cục bộ bằng một lệnh, video không đưa vào Git, manifest khóa phiên bản (từ video 06) — [chi tiết](Decisions/D-056_amn8-local-build-no-video-in-git.md) | R-18, D-028, D-053, C3 | Accepted | 2026-11-11 |
 | D-057 | AMN-8: Video 06 là khám thờ Phật ngự trên ngai Cleveland `1942.149` (ngoại lệ hẹp S-1, giọng trang trọng, nêu rõ Angkor Wat tìm thấy gần TP.HCM) — [chi tiết](Decisions/D-057_amn8-video06-crowned-buddha-altarpiece.md) | R-15, R-16, CS-007, CH-7, CH-8, D-053 | Accepted | 2026-11-11 |
-| D-058 | AMN-8: video 07 là khung nỏ khảm bạc thời Chiến Quốc của Cleveland (`1947.3`) — [chi tiết](Decisions/D-058_amn8-video07-crossbow-support.md) | R-14, R-15, R-16, D-056 | Accepted | 2026-11-11 |
+| D-058 | AMN-8: video 07 là khung nỏ Cleveland `1947.3` (Superseded bởi D-059) — [chi tiết](Decisions/D-058_amn8-video07-crossbow-support.md) | R-14, R-15, R-16, D-056 | Superseded | 2026-11-11 |
+| D-059 | AMN-8: video 07 đổi sang nữ nhạc công đàn hạc Đường của Cleveland (`1931.450`) — [chi tiết](Decisions/D-059_amn8-video07-tang-harpist.md) | R-14, R-15, R-16, D-056 | Accepted | 2026-11-11 |
 | D-049 | AMN-8: thử lời mời tương tác trong video, xen kẽ có và không có, từ video kế tiếp — [chi tiết](Decisions/D-049_amn8-cta-ab-test.md) | A12, A21, R-12, KPI-3, KPI-4 | Accepted | 2026-11-10 |
 | D-020 | Dùng ảnh di tích Đồng Dương trong sách Parmentier 1918 (miền công cộng) cho video thử của AMN-8 — [chi tiết](Decisions/D-020_use-public-domain-parmentier-1918-photos.md) | Gate 3, C1, C7 | Accepted (dòng ghi nguồn đổi theo D-027) | 2026-11-04 |
 

@@ -18,10 +18,10 @@
 | **AS-10** | [Đàn koto (`1918.359`)](https://clevelandart.org/art/1918.359) | Nhật Bản, Edo, TK 19 | Nhạc cụ | Ralph King tặng 1918 | Họ hàng của đàn tranh Việt: cùng gốc cổ tranh | Chưa dùng |
 | **AS-11** | [Rồng và hổ, Sesson (`1959.136`)](https://clevelandart.org/art/1959.136) | Nhật Bản, ca. 1546–1556 | Bình phong | H. Mitsui, C. Satomi → Hollis; bảo tàng mua 1959 | Kiệt tác vẽ mực của một thiền sư | Chưa dùng |
 | **AS-12** | [Chặn chiếu hình con gấu (`1994.203`)](https://clevelandart.org/art/1994.203) | Trung Quốc, Tây Hán | Đồng | Adolphe Stoclet (Brussels) từ năm 1929; mua 1994 | Vật nặng giữ góc chiếu khi xưa chưa dùng ghế cao | Chưa dùng |
-| **AS-13** | [Nữ nhạc công đàn hạc (`1931.450`)](https://clevelandart.org/art/1931.450) | Trung Quốc, Đường, giữa TK 8 | Tượng gốm | Rousset bán cho bảo tàng 1931 | Đàn hạc góc du nhập từ Tây Á trong dàn nhạc Đường | Chưa dùng |
+| **AS-13** | [Nữ nhạc công đàn hạc (`1931.450`)](https://clevelandart.org/art/1931.450) | Trung Quốc, Đường, giữa TK 8 | Tượng gốm | Rousset bán cho bảo tàng 1931 | Đàn hạc góc du nhập từ Tây Á trong dàn nhạc Đường | **Đã dùng — Video 07** ([Brief](../../Videos/tang-harpist-2026/Pilot-Brief.md)) |
 | **AS-14** | [Ngựa tam thái (`1955.295`)](https://clevelandart.org/art/1955.295) | Trung Quốc, Đường | Tượng gốm | M. Hosokawa (Tokyo) → Hollis; tặng 1955 | Ba màu men nói lên địa vị của chủ mộ | Chưa dùng |
 | **AS-15** | [Bùa ngọc người ngồi đầu bò (`1953.628`)](https://clevelandart.org/art/1953.628) | Trung Quốc, Hồng Sơn, 4700–2920 TCN | Ngọc | John Severance → Severance Millikin; tặng 1953 | Bảo tàng mua cổ vật mà không chắc mục đích dùng | Chưa dùng |
-| **AS-16** | [Giá đỡ nỏ khảm bạc (`1947.3`)](https://clevelandart.org/art/1947.3) | Trung Quốc, Chiến Quốc | Đồng khảm bạc | Heeramaneck Galleries bán cho bảo tàng 1947 | Bộ phận vũ khí thu nhỏ nhưng chạm khảm tinh xảo | **Đã dùng — Video 07** ([Brief](../../Videos/crossbow-support-2026/Pilot-Brief.md)) |
+| **AS-16** | [Giá đỡ nỏ khảm bạc (`1947.3`)](https://clevelandart.org/art/1947.3) | Trung Quốc, Chiến Quốc | Đồng khảm bạc | Heeramaneck Galleries bán cho bảo tàng 1947 | Bộ phận vũ khí thu nhỏ nhưng chạm khảm tinh xảo | Chưa dùng (cân nhắc cho video 07 rồi đổi: chưa có nguồn thứ hai đọc được về khung nỏ, D-059) |
 
 ## 2. Đã sử dụng
 | Hiện vật | Bảo tàng & Mã | Video | Ghi chú |

@@ -1,8 +1,8 @@
 # D-058 — AMN-8: video 07 là khung nỏ khảm bạc thời Chiến Quốc của Cleveland (`1947.3`)
 
-**Scope:** AMN-8, video 07 ([`Videos/crossbow-support-2026/`](../Niches/AMN-8_Museum-Object-Stories/Videos/crossbow-support-2026/Pilot-Brief.md))
+**Scope:** AMN-8, video 07 (đã chuyển sang D-059)
 **Date:** 2026-11-11
-**Status:** Accepted
+**Status:** Superseded bởi [D-059](D-059_amn8-video07-tang-harpist.md) (2026-11-11): không tìm được nguồn thứ hai đọc được về khung nỏ, đúng điều kiện đổi của mục 3
 **Decided by:** The owner giao: *"Video 6 đã chọn rùi, bạn fetch, và nên chọn video 7 thì hơn"* (chat, 2026-11-11). Trợ lý chọn trong kho ứng viên [Object-Pool](../Niches/AMN-8_Museum-Object-Stories/Research/Object-Pool/README.md) và báo owner; owner đổi được.
 
 | Label | Meaning |
@@ -24,6 +24,6 @@ Video 06 đã được owner chọn và làm ([D-057](D-057_amn8-video06-crowned
 🟡 Phương án A, video 07 của `AMN-8`, nhóm có câu mời bình luận tinh tế theo [D-054](D-054_amn8-subtle-comment-prompt-every-video.md), dựng cục bộ theo [D-056](D-056_amn8-local-build-no-video-in-git.md), kịch bản song ngữ kiểm bởi phiên riêng và đọc to theo [D-053](D-053_amn8-script-stage-vi-review-facts-comment.md), [D-055](D-055_amn8-voice-first-narration-and-owner-read-aloud.md). Giới hạn: giọng trung lập về vũ khí (không tôn vinh bạo lực, không tiếng súng hay nổ); chỉ nêu điều bản ghi và nguồn thứ hai nói; nếu có nhắc nỏ trong sử Việt (Cổ Loa) thì tách rõ truyền thuyết và khảo cổ, và chỉ khi có nguồn đọc được. Nếu không tìm được nguồn thứ hai đủ tốt, đổi sang phương án B hoặc D và ghi lại.
 
 ## 4. Consequences
-- Đã đánh dấu `AS-16` thành `Đã dùng — Video 07` trong [Asia-Region.md](../Niches/AMN-8_Museum-Object-Stories/Research/Object-Pool/Asia-Region.md); mở [EPIC-006O](../../Tasks/epics/EPIC-006_derisk-museum-object-stories/incomplete/EPIC-006O_pilot-07-crossbow-support.md) và thư mục video.
+- Đã đánh dấu `AS-16` thành đã dùng; đã hoàn lại sau khi D-059 đổi hiện vật; thư mục video và EPIC-006O đã chuyển theo D-059.
 - Bước kế: nguồn thứ hai về khung nỏ, bảng dữ kiện F-n, kịch bản song ngữ.
 - Ảnh hưởng (mã): R-14, R-15, R-16, CH-7, CH-8, D-053, D-054, D-055, D-056.
