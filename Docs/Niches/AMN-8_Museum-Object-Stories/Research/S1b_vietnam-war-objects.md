@@ -79,3 +79,6 @@ Owner lưu hai trang catalog gốc và hai ảnh vào thư mục video 05 (SRC-3
 
 ### 5.6 Hướng 1 đã làm (2026-11-11)
 Thêm hai ảnh cho video 05 ở thư mục video: ảnh 530613 bản 1.672 × 1.100 px (SRC-315) và ảnh miệng hầm Tam giác Sắt 111-CC-44868, 1.055 × 694 px, ghi rõ không phải Đức Phổ (SRC-316). Chưa tìm được ảnh miệng hầm miền công cộng chụp đúng ở Quảng Ngãi.
+
+### 5.7 Bản quét lớn của ảnh 530613 (2026-11-11)
+Owner tải bản quét 3.000 × 2.998 px từ trang catalog NARA (SRC-313): thấy trọn miệng hầm ở Đức Phổ, giải quyết thiếu hình miệng hầm cho video 05 mà không cần ảnh ở nơi khác; ảnh Tam giác Sắt (SRC-316) chỉ còn là hình phụ.

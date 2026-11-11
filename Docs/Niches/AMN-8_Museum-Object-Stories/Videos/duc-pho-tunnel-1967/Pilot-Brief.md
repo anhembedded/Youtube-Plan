@@ -2,7 +2,7 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.3 (2026-11-11): thêm ảnh lớn của 530613 và ảnh miệng hầm Tam giác Sắt (hướng 1) · 0.2 (2026-11-11): đã đối chiếu catalog NARA, sửa mô tả ảnh 2 · 0.1 (2026-11-11) |
+| Version | 0.4 (2026-11-11): owner thêm bản quét lớn 3.000 px của ảnh 530613 · 0.3 (2026-11-11): thêm ảnh lớn của 530613 và ảnh miệng hầm Tam giác Sắt (hướng 1) · 0.2 (2026-11-11): đã đối chiếu catalog NARA, sửa mô tả ảnh 2 · 0.1 (2026-11-11) |
 | Status | Draft: chưa có kịch bản; quyền ảnh đã đối chiếu ở catalog gốc (SRC-313, SRC-314); còn chờ quyết định về ảnh 2 |
 | Task | Video 05 của [AMN-8](../../Niche.md), nhịp D-038; [D-051](../../../../Decisions/D-051_amn8-public-domain-archive-for-vietnam-wartime.md) (nguồn hình miền công cộng), [D-052](../../../../Decisions/D-052_amn8-video05-duc-pho-tunnel.md); nhóm **không** lời mời ([D-049](../../../../Decisions/D-049_amn8-cta-ab-test.md)) |
 | Subject | Hầm ở Đức Phổ (Quảng Ngãi): ảnh Signal Corps 24/04/1967 (NAID 530613, lính được thả xuống hầm), ảnh 26/10/1967 (NAID 17331470, bốn lính đi trên lối mòn; chú thích nói họ vừa ra khỏi một hầm, nhưng trong ảnh không thấy miệng hầm), bài báo Sài Gòn Giải Phóng về hầm rừng Sầu Đâu (xã Phổ Minh, đào 1945–1950) |
@@ -112,10 +112,10 @@ Trạng thái: Met, Partly, Not yet, Waiting. Tách **1.1. Quy tắc cố địn
 
 ## 3. Open points
 - **Quyền ảnh (2026-11-11):** catalog gốc của NARA ghi "Use: Unrestricted" cho cả hai ảnh (SRC-313, SRC-314); ảnh do quân đội Mỹ chụp trong công vụ (người chụp ảnh 2: Robert C. Lafoon), thuộc diện 17 U.S.C. §105 (SRC-305).
-- **Ảnh 1 (NAID 530613):** đúng cảnh hứa (lính được thả xuống hầm), nhưng file NARA cho tải chỉ 600 × 600 px, dưới ngưỡng 1.000 px của D-051 (PB-27): chỉ làm cảnh phụ ngắn hoặc cần bản lớn hơn (`TODO → De-risk phase`: hỏi NARA hoặc tìm bản TIFF).
+- **Ảnh 1 (NAID 530613):** đúng cảnh hứa (lính được thả xuống hầm, miệng hầm thấy rõ ở góc dưới trái). Bản NARA cho tải thẳng chỉ 600 × 600 px, nhưng owner đã tải bản quét lớn 3.000 × 2.998 px (VA-01, SRC-313): đủ nét cho khung dọc khi cắt, đạt ngưỡng 1.000 px của D-051 (PB-27); khi cắt phải bỏ viền đen và vạch phim ở mép.
 - **Ảnh 2 (NAID 17331470):** 4.022 × 6.000 px, rất nét, khung dọc đúng, nhưng **không thấy miệng hầm**: bốn lính đi trên lối mòn; chú thích của NARA nói họ vừa ra khỏi một hầm, và kịch bản chỉ được nói điều đó kèm "the National Archives caption says". Không dùng làm "ảnh ra khỏi hầm". Lính đi đầu: theo chú thích là Stadig, người chụp sau xác định là Bass; kịch bản không nêu tên riêng của lính (PB-29).
 - **Giải pháp (hướng 1, owner chọn 2026-11-11):**
-  - VA-03: bản 1.672 × 1.100 px của chính ảnh 530613 (SRC-315): đủ nét cho khung dọc, thấy người được kéo lên hay thả xuống, không thấy miệng hầm; VA-01 (600 px, thấy miệng hầm) chỉ dùng làm cảnh phụ rất ngắn hoặc bỏ.
+  - VA-01 (bản quét 3.000 px) là ảnh chính cho cảnh mở đầu: thấy cả miệng hầm lẫn người; VA-03 (bản cắt chặt 1.672 × 1.100 px của DocsTeach, SRC-315) chỉ là phương án dự phòng.
   - VA-04: ảnh miệng hầm cận cảnh ở Tam giác Sắt (SRC-316), **không phải Đức Phổ**; chỉ dùng kèm nhãn trên hình "Iron Triangle, 1967 — a different place" để cho thấy miệng hầm hẹp thế nào; không nêu tên người trong ảnh.
   - VA-02 giữ lại (owner nhắc 2026-11-11: ảnh cao): 4.022 × 6.000 px, khung dọc, nét nhất; dùng làm cảnh "lính đi trên lối mòn cách Đức Phổ 8 km" kể theo chú thích NARA, lia từ trên xuống, không nói đó là cảnh ra khỏi hầm.
   - `TODO → De-risk phase`: đối chiếu trang catalog gốc cho VA-04 (owner có thể dán trang).
