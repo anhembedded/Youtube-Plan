@@ -102,6 +102,28 @@ def caliper(dr, x0, x1, y, label, a=255):
     dr.rounded_rectangle([cx - tw / 2 - 16, y - 24, cx + tw / 2 + 16, y + 24], radius=12, fill=(20, 24, 30, 235), outline=col, width=2)
     dr.text((cx, y), label, font=f, fill=GOLD + (255,), anchor='mm')
 
+
+def _cam(img, keys, t):
+    """The crop (left, top, width) in source pixels that R.move shows at time t (the same interpolation as R.move)."""
+    R_ = [(tk, R.rect_of(img, *b)) for tk, b in keys]
+    if t <= R_[0][0]: return R_[0][1]
+    if t >= R_[-1][0]: return R_[-1][1]
+    for (t0, a), (t1, b) in zip(R_, R_[1:]):
+        if t <= t1: break
+    u = R.ease((t - t0) / (t1 - t0)) if t1 > t0 else 1; r = b[2] / a[2]
+    if abs(r - 1) < 1e-4: return R.lerp(a[0], b[0], u), R.lerp(a[1], b[1], u), a[2]
+    fx, fy = (b[0] - r * a[0]) / (1 - r), (b[1] - r * a[1]) / (1 - r); q = r ** u
+    return fx + (a[0] - fx) * q, fy + (a[1] - fy) * q, a[2] * q
+
+def spot2(fr, img, keys, t, box, a, dim=0.55, pad=24, soft=36):
+    """FX-03: a spotlight on a box of the picture (source pixels), placed with the camera of this shot (so it sits on the detail while the camera moves)."""
+    if R._CHECK[0] or a <= 0: return fr
+    l, tp, cw = _cam(img, keys, t); s_ = R.W / cw
+    r = [(box[0] - l) * s_ - pad, (box[1] - tp) * s_ - pad, (box[2] - l) * s_ + pad, (box[3] - tp) * s_ + pad]
+    m = Image.new('L', (R.W, R.H), 0); ImageDraw.Draw(m).rounded_rectangle(r, radius=soft, fill=255)
+    m = m.resize((R.W // 4, R.H // 4)).filter(ImageFilter.GaussianBlur(soft / 4)).resize((R.W, R.H))
+    shade = Image.new('RGBA', (R.W, R.H), (0, 0, 0, 0)); shade.putalpha(m.point(lambda v: int((255 - v) * dim * a))); fr.alpha_composite(shade); return fr
+
 # ---------- scenes ----------
 def sc1(vo, d):
     """[FX-01] [FX-02] [FX-03] The whole sword first (the viewer must see which object it is), then the camera goes in to the handle; a spotlight on the circles."""
@@ -110,7 +132,7 @@ def sc1(vo, d):
     R.sound('bowl', 0.2, 3.0); R.sound('whoosh', t_l - 0.1, 1.6); R.sound('chime', t_l + 2.4)
     def f(t):
         fr = go(SW, K, t)
-        fr = R.spot(fr, SPOT_CIRCLES, R.fade(t, t_l + 2.4, d + 1, 0.4), dim=0.45)
+        fr = spot2(fr, SW, K, t, SPOT_CIRCLES, R.fade(t, t_l + 2.4, d + 1, 0.4), dim=0.45)
         R.put(fr, R.text(tr('LOOK AT THE HANDLE', 'NHÌN VÀO CHUÔI'), 'title', cy=TITLE_Y), R.fade(t, t_l, d + 1))
         R.put(fr, R.text(tr('Real museum photograph · The Metropolitan Museum of Art · 2000.139', 'Ảnh bảo tàng thật · The Metropolitan Museum of Art · 2000.139'), 'credit'), R.fade(t, 0.2, d + 1))
         return fr
@@ -123,7 +145,7 @@ def sc2(vo, d):
     R.sound('tick', 0.4); R.sound('chime', 0.3); R.sound('tick', t_h); R.sound('card', t_s - 0.1)
     def f(t):
         def blade(tt):                                                         # the spotlight is applied inside the shot, while the camera of this shot is the current one
-            fr_ = go(SW, Ka, tt); return R.spot(fr_, SPOT_RUST, R.fade(tt, 0.3, t_h - 0.2, 0.4), dim=0.5)
+            fr_ = go(SW, Ka, tt); return spot2(fr_, SW, Ka, tt, SPOT_RUST, R.fade(tt, 0.3, t_h - 0.2, 0.4), dim=0.5)
         fr = R.crossfade(blade, lambda tt: go(SW, Kb, tt), t, t_h - 0.3, 0.5)
         R.put(fr, R.text(SRC_01, 'credit'), R.fade(t, 0.2, d + 1))
         R.put(fr, R.text(tr('IRON BLADE', 'LƯỠI SẮT'), 'note', cy=NOTE_Y, size=44), R.fade(t, 0.4, t_h - 0.1))
@@ -190,7 +212,7 @@ def sc5(vo, d):
         _scrim(fr, 0.6)
         R.put(fr, R.text(SRC_02, 'credit'), R.fade(t, 0.2, d + 1))
         R.put(fr, R.text(tr('ARCHIVE PHOTO OF THIS SWORD · THE MET', 'ẢNH TƯ LIỆU CỦA CHÍNH THANH KIẾM NÀY · MET'), 'note', cy=NOTE_Y, size=40), R.fade(t, 0.4, t_n - 0.6))
-        card_in(fr, [(tr('THE MET: SIMILAR SWORDS', 'MET: KIẾM TƯƠNG TỰ'), True, 34, GOLD), (tr('STILL USED IN THE 1800s', 'VẪN ĐƯỢC DÙNG THẾ KỶ 19'), True, 46, WHITE), (tr('(no photograph shown)', '(không có ảnh)'), False, 32, CARD)], t, t_n - 0.2, d + 1, y=1160, w=900)
+        card_in(fr, [(tr('THE MET: SIMILAR SWORDS', 'MET: KIẾM TƯƠNG TỰ'), True, 34, GOLD), (tr('STILL USED IN THE 1800s', 'VẪN ĐƯỢC DÙNG THẾ KỶ 19'), True, 46, WHITE), (tr('(no photograph shown)', '(không có ảnh)'), False, 32, CARD)], t, t_n - 0.2, d + 1, y=560, w=900)
         return fr
     return f
 
