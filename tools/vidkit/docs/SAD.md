@@ -119,7 +119,7 @@ Lint (`qa`) không đi qua vòng này: nó đọc `span`, `bounds`, `moving`, `s
 | AD-1 | Đồ thị lớp có siêu dữ liệu, thêm lối thoát `FnLayer` | Closure thuần; bộ lọc ffmpeg | D-068: lint tĩnh, ảnh vàng, dưới điểm ảnh chủ động |
 | AD-2 | Phụ thuộc một chiều, test kiểm bằng quét `import` | Tin vào kỷ luật | Mô-đun chia được và thay được; đúng bất biến "cơ chế hơn trí nhớ" |
 | AD-3 | Khung là ảnh RGBA của Pillow | Mảng số lớn | Giữ đúng công cụ hiện có; không thêm gói |
-| AD-4 | Ffmpeg chỉ qua `media` | Gọi rải rác | Một chỗ sửa lỗi đường dẫn Windows (VK-34) |
+| AD-4 | Ffmpeg chỉ qua `media`; khung vào ffmpeg qua ống `rawvideo`; đo tệp bằng `ffprobe`, lùi về `ffmpeg -i` khi thiếu (D-073) | Gọi rải rác; tệp tạm | Một chỗ sửa lỗi đường dẫn Windows (VK-34); chạy trên máy chỉ có `ffmpeg` |
 | AD-5 | Dựng song song theo cảnh, tiến trình riêng | Chia khung trong cảnh | Đã chạy được; chỉ chia nhỏ hơn nếu đo thấy cần |
 | AD-6 | Đăng ký tường minh | Tự dò mô-đun | Dễ test, không phụ thuộc hệ điều hành |
 | AD-7 | Hồ sơ ngách là dữ liệu JSON có số phiên bản giản đồ | Mã Python cho từng ngách | Đổi ngách không sửa mã (VK-36) |

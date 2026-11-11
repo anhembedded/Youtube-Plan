@@ -236,6 +236,7 @@ Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nh�
 | D-070 | Nhịp rà soát độc lập của `vidkit`: mỗi mô-đun thiết kế một lượt, cài đặt ba task một lượt — [chi tiết](Decisions/D-070_vidkit-independent-review-cadence.md) | R-14, R-19, C1, D-069 | Accepted | 2026-11-11 |
 | D-071 | `vidkit`: dựng walking skeleton trước (mốc M0), rồi đi sâu từng mô-đun — [chi tiết](Decisions/D-071_vidkit-walking-skeleton-first.md) | R-14, R-19, C1, D-067, D-068 | Accepted | 2026-11-11 |
 | D-072 | Mã `vidkit`: lớp trừu tượng là mặc định, mỗi tệp tối đa 400 dòng, thư mục chỉ chứa cùng một cấp — [chi tiết](Decisions/D-072_vidkit-abstract-by-default-and-layout.md) | R-14, R-19, C1, D-069, D-071 | Accepted | 2026-11-11 |
+| D-073 | `vidkit`: đẩy khung vào ffmpeg qua ống; đo tệp bằng ffprobe, tự lùi về `ffmpeg -i` khi thiếu ffprobe — [chi tiết](Decisions/D-073_vidkit-frames-by-pipe-and-probe-fallback.md) | R-14, R-19, C1, D-071, D-072 | Accepted | 2026-11-11 |
 | D-049 | AMN-8: thử lời mời tương tác trong video, xen kẽ có và không có, từ video kế tiếp — [chi tiết](Decisions/D-049_amn8-cta-ab-test.md) | A12, A21, R-12, KPI-3, KPI-4 | Accepted | 2026-11-10 |
 | D-020 | Dùng ảnh di tích Đồng Dương trong sách Parmentier 1918 (miền công cộng) cho video thử của AMN-8 — [chi tiết](Decisions/D-020_use-public-domain-parmentier-1918-photos.md) | Gate 3, C1, C7 | Accepted (dòng ghi nguồn đổi theo D-027) | 2026-11-04 |
 

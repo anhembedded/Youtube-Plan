@@ -1,6 +1,6 @@
 # vidkit — Đặc tả yêu cầu (SPEC)
 
-**Trạng thái:** v0.4 (thêm VK-49, VK-50 theo D-072); v0.3, owner đã duyệt v0.1 (2026-11-11); v0.2 thêm VK-43; v0.3 thêm VK-44 đến VK-48 theo [D-069](../../../Docs/Decisions/D-069_vidkit-code-rules-solid-di-four-test-levels.md). **Quy tắc mã:** [vidkit-code-rules](../../../.agents/rules/vidkit-code-rules.md). **Kiến trúc:** [SAD](SAD.md). **Quyết định gốc:** [D-067](../../../Docs/Decisions/D-067_video-toolkit-vidkit-python.md).
+**Trạng thái:** v0.5 (thêm VK-51 theo D-073); v0.4 (thêm VK-49, VK-50 theo D-072); v0.3, owner đã duyệt v0.1 (2026-11-11); v0.2 thêm VK-43; v0.3 thêm VK-44 đến VK-48 theo [D-069](../../../Docs/Decisions/D-069_vidkit-code-rules-solid-di-four-test-levels.md). **Quy tắc mã:** [vidkit-code-rules](../../../.agents/rules/vidkit-code-rules.md). **Kiến trúc:** [SAD](SAD.md). **Quyết định gốc:** [D-067](../../../Docs/Decisions/D-067_video-toolkit-vidkit-python.md).
 
 ## At a glance
 - **Vấn đề:** mỗi video tự viết `segments.py` và dùng chung một `render_lib.py` không có test; dựng video 07 lộ nhiều lỗi mã (rung hình, chữ đục nền, rọi sáng lệch, khung gần đen, phụ đề cũ, đường dẫn Windows).
@@ -108,6 +108,7 @@ Cột Mốc ghi mốc đầu tiên cần yêu cầu đó (M1 đến M5, theo D-0
 | VK-48 | Mỗi lỗi đã sửa để lại một test hồi quy `test_regression_<lỗi>` ghi sự cố; các lỗi đã biết của video 07 là test đầu tiên | D-067 §1 | Danh sách lỗi có test tương ứng | M1 · B |
 | VK-49 | Trừu tượng là mặc định: mọi lớp có hành vi là lớp trừu tượng (`abc.ABC`) trong `contracts/` cộng cài đặt trong `impl/`; chỉ kiểu giá trị bất biến và lỗi ở `models/` được là lớp cụ thể và nằm trong danh sách ngoại lệ của test | D-072 (owner) | Test kiến trúc quét mã nguồn theo vị trí và loại lớp | M0 · B |
 | VK-50 | Bố cục mã: mỗi tệp tối đa 400 dòng; gốc mô-đun chỉ có `__init__.py`; `contracts/`, `models/`, `impl/` tách nhau; nhập giữa mô-đun chỉ qua gói gốc | D-072 (owner) | Test kiến trúc đếm dòng và quét vị trí, câu `import` | M0 · B |
+| VK-51 | Đo thông tin tệp chạy được cả khi máy chỉ có `ffmpeg` mà không có `ffprobe`: thử `ffprobe`, thiếu công cụ thì đọc `ffmpeg -i` | D-073; máy Windows của owner (2026-11-11) | Test parser banner (module) và test đọc clip thật bằng đường lui (integration) | M0 · B |
 | VK-42 | Thông báo lỗi nêu tệp, cảnh, giây gây lỗi và cách sửa | Lỗi "SRT words differ at word 178" khó hiểu khi gặp | Test: ba lỗi thường gặp có thông báo đủ ba thông tin | M1 · N |
 
 ## 4. Mốc và yêu cầu
