@@ -347,7 +347,7 @@ def _end_card():
     dr.line([(140, 774), (940, 774)], fill=R.CARD_LINE + (180,), width=2)
     dr.text((540, 846), 'Facts & CC0 photos: Museum records', font=ImageFont.truetype(R.BOLD(), 40), fill=R.WHITE + (255,), anchor='mm')
     dr.text((540, 910), 'Cleveland · V&A · MIA · Hoi An', font=ImageFont.truetype(R.REG(), 40), fill=R.CARD + (240,), anchor='mm')
-    dr.text((540, 990), 'Script: Objects of Asia team', font=ImageFont.truetype(R.BOLD(), 40), fill=R.GOLD + (255,), anchor='mm')
+    dr.text((540, 990), 'Script & fact-check: Objects of Asia team', font=ImageFont.truetype(R.BOLD(), 40), fill=R.GOLD + (255,), anchor='mm')
     dr.text((540, 1052), 'Narration: AI voice', font=ImageFont.truetype(R.BOLD(), 40), fill=R.WHITE + (255,), anchor='mm')
     dr.text((540, 1136), 'Sources in description & comment', font=ImageFont.truetype(R.REG(), 40), fill=R.CARD + (230,), anchor='mm')
     return L

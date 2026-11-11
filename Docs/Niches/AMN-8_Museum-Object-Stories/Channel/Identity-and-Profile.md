@@ -53,7 +53,7 @@ Objects of Asia makes short documentaries (1–3 minutes) that help you read Asi
 
 HOW WE MAKE THESE VIDEOS
 • Real photographs: Every object shown is a real museum photograph released under Open Access (CC0) or in the public domain, cited with its museum accession number.
-• Sourced writing: Every script is researched and written by the Objects of Asia team from museum records and historical studies. Maps and diagrams are made in-house.
+• Sourced writing: Every script is researched, fact-checked, and written by the Objects of Asia team from museum records and historical studies. Maps and diagrams are made in-house.
 • Voice: Narration is generated with an AI voice.
 • Corrections: Spotted an error? Comment on the video—we verify, correct, and log it in the pinned comment.
 

@@ -1,0 +1,32 @@
+# Editing English narration — anti-patterns and examples
+
+Companion of [edit-narration](../SKILL.md). Pronunciation (IPA in `/…/`), voice tags and pace (about 145–150 words a minute) stay in `CH-8` and `documentary-script-review`; this file is only about how the narration sounds. Examples are the channel's own lines (video 05, script bản 0.7); the "after" lines illustrate a fix and are still traced to their F-n before use.
+
+## 1. Tell it, then write it
+- Say the scene's idea aloud as you would to one curious person, then write what you said. Check the draft for facts and qualifiers afterwards, not while finding the words.
+- One clear doer per sentence; a date or a document is not the doer of a human action.
+
+## 2. Anti-patterns
+| ID | Pattern | Sign | Fix |
+| :--- | :--- | :--- | :--- |
+| EN-1 | Fragment chain | "Soldiers on a dirt path." after "another photograph." | Give the image a verb or fold it into the sentence before |
+| EN-2 | Parallel triplet as a habit | "A photograph shows… A caption shows… A newspaper describes…" | Keep one contrast where it earns emphasis; tell the rest in plain sentences |
+| EN-3 | Overloaded sentence | two dates, two subjects and a recollection in one sentence | Split into listening units, one date each |
+| EN-4 | Bare connector as transition | "A Vietnamese newspaper describes a tunnel in Duk Faw too." | Say why the narrator turns to the other source |
+| EN-5 | Formula transition | "But the story doesn't end there", "Here's where it gets interesting" | Write a transition for this scene or none |
+| EN-6 | Nominalisation and noun stacks | "the identification of the deity's iconography" | Use the verb: "how people recognised the god" |
+| EN-7 | Upgrading to sound professional | "The museum's current interpretation has changed significantly" | Prefer the line a listener follows: "Today the museum tells it differently" |
+| EN-8 | Rhetorical question as a tic | a question in every scene | Keep the hook question and the comment question (`CH-12`); state the rest |
+
+## 3. Before and after (video 05, bản 0.7)
+| Before | Pattern | After (illustration) |
+| :--- | :--- | :--- |
+| The commune dug tunnels from nineteen forty-five to fifty, and a village head recalls people inside in nineteen seventy-three. | EN-3 | The commune dug its tunnels between nineteen forty-five and nineteen fifty. Decades later, a village head remembered people still inside in nineteen seventy-three. |
+| Months later, eight kilometres west of Duk Faw, another photograph. Soldiers on a dirt path. | EN-1 | Months later, eight kilometres west of Duk Faw, another photograph shows soldiers on a dirt path. |
+
+"Decades later" and "still" are new wording about time: mark "claim changed" and keep them only if F-6 supports them; otherwise drop them.
+
+## 4. Rhythm and voice
+- Mix short sentences for emphasis, medium ones to tell, longer ones to explain; never a run of fragments.
+- The narrator is knowledgeable, calm, curious and approachable: no lecture syntax, no slang, no hype, no verdict the viewer should reach alone.
+- Read the whole script once more after local edits: local fixes often repeat one shape.

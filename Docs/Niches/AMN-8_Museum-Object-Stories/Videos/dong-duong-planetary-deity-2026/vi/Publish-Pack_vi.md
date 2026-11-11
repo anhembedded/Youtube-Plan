@@ -12,12 +12,12 @@
 ## 1. TikTok (`TikTok Studio / App > Upload`)
 
 ### 1.1. Caption / Description (Dòng 1 dài 62 ký tự ≤ 90 ký tự hiển thị trọn trước `...more` [`AX-1`, `D-029`]; Dòng 2 ghi nguồn [`AX-8`])
-- *Lưu ý `D-048 §4` & `CH-9`: tách rõ `"Kịch bản gốc: Đội ngũ Objects of Asia."` và `"Giọng đọc: AI (tổng hợp)."` (xóa cụm giọng AI nếu tự thu âm).*
+- *Lưu ý `D-048 §4` & `CH-9`: tách rõ `"Kịch bản & kiểm chứng thông tin: Đội ngũ Objects of Asia."` và `"Giọng đọc: AI."` (tránh dùng từ "tổng hợp").*
 
 ```text
 Năm 1935 gọi là thần Shiva. Nay bảo tàng lại đọc hoàn toàn khác.
 
-Ảnh chụp thật (CC0): Enthroned planetary deity (Champa, Đồng Dương, 850–875), The Cleveland Museum of Art, 1935.147 (https://clevelandart.org/art/1935.147); ảnh di tích 1918: H. Parmentier (Miền công cộng). Nguồn: Cleveland Museum Bulletin (10/1935), TTXVN, Natural Earth. Kịch bản gốc: Đội ngũ Objects of Asia. Giọng đọc: AI (tổng hợp). #Champa #DongDuong #baotang #lichsuVietNam
+Ảnh chụp thật (CC0): Enthroned planetary deity (Champa, Đồng Dương, 850–875), The Cleveland Museum of Art, 1935.147 (https://clevelandart.org/art/1935.147); ảnh di tích 1918: H. Parmentier (Miền công cộng). Nguồn: Cleveland Museum Bulletin (10/1935), TTXVN, Natural Earth. Kịch bản & kiểm chứng thông tin: Đội ngũ Objects of Asia. Giọng đọc: AI. #Champa #DongDuong #baotang #lichsuVietNam
 ```
 
 ### 1.2. Các ô chọn trên TikTok (`CH-5`, `D-031`)

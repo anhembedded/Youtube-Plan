@@ -1,0 +1,100 @@
+#!/usr/bin/env python3
+"""Machine screening of a narration for the ear (edit-narration, D-055), English or Vietnamese.
+
+Reads the first ```text block under the '## 4' heading of a script file (the voice text) and prints
+a Markdown table of PASS / REVIEW rows: parallel runs, fragment runs, dates per sentence, long
+sentences, formula transitions, question count, repeated openers, passive and noun-stack signals.
+It screens patterns only: it cannot hear and does not judge taste; every REVIEW is answered by a
+person or the reviewing session in the script's section 10 (references/vi.md, references/en.md).
+
+Usage: check_narration.py <script.md> [<script.md> ...] [--lang en|vi]
+"""
+import argparse, re, sys, unicodedata
+from collections import Counter
+
+VI_MARKS = re.compile(r'[ăâđêôơưạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹ]', re.I)
+TAG = re.compile(r'\[[^\]]*\]')
+IPA = re.compile(r'/[^/\n]+/')
+SPLIT = re.compile(r'(?<=[.!?…])\s+')
+YEAR = {
+    'en': re.compile(r'\b(1[0-9]{3}|20[0-9]{2})\b|\b(eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty)[ -](hundred|oh|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety)\b', re.I),
+    'vi': re.compile(r'\b(1[0-9]{3}|20[0-9]{2})\b|năm (một|hai) (nghìn|ngàn|chín|tám|bảy|sáu|không)', re.I),
+}
+FORMULA = {
+    'en': ["doesn't end there", 'does not end there', "here's where", 'here is where', 'what makes this even more',
+           "here's the thing", 'but wait', 'little did', 'it turns out', 'the answer may surprise'],
+    'vi': ['không dừng lại ở đó', 'chưa phải là tất cả', 'điều thú vị là', 'điều đáng nói là', 'bất ngờ hơn nữa',
+           'câu trả lời có thể khiến', 'hóa ra', 'hoá ra'],
+}
+SHORT = {'en': 5, 'vi': 7}      # words or syllables: a fragment-like sentence (e.g.)
+LONG = {'en': 25, 'vi': 35}     # e.g.: a sentence a listener may not hold in one hearing
+
+def voice_text(path):
+    text = open(path, encoding='utf-8').read()
+    m = re.search(r'^## 4[^\n]*\n(.*?)(?=^## )', text, re.S | re.M)
+    block = m.group(1) if m else text
+    b = re.search(r'```text\n(.*?)```', block, re.S)
+    return (b.group(1) if b else block).strip()
+
+def sentences(text):
+    clean = IPA.sub('X', TAG.sub(' ', unicodedata.normalize('NFC', text)))
+    out = []
+    for para in [p for p in clean.split('\n') if p.strip()]:
+        out += [s.strip() for s in SPLIT.split(para.strip()) if s.strip()]
+    return out
+
+def words(s):
+    return re.findall(r"[\w'’-]+", s)
+
+def check(path, lang):
+    text = voice_text(path)
+    lang = lang or ('vi' if len(VI_MARKS.findall(text)) > 20 else 'en')
+    S = sentences(text); W = [words(s) for s in S]; n = len(S) or 1
+    R = []
+    def row(i, c, hits, ok=None):
+        ok = (not hits) if ok is None else ok
+        R.append((i, c, '; '.join(hits) if hits else 'none', 'PASS' if ok else 'REVIEW'))
+    first = [w[0].lower() if w else '' for w in W]
+    par = []
+    for i in range(len(S) - 2):
+        if first[i] and first[i] == first[i + 1] == first[i + 2]:
+            par.append('"%s…" x3 from sentence %d' % (W[i][0], i + 1))
+    row('NR-1', 'No run of 3 sentences opening with the same word (parallel triplet, trailer rhythm)', par)
+    short = [len(w) <= SHORT[lang] for w in W]
+    frag = ['sentences %d-%d' % (i + 1, i + 2) for i in range(len(S) - 1) if short[i] and short[i + 1]]
+    row('NR-2', 'No two fragment-like sentences in a row (<= %d %s each)' % (SHORT[lang], 'words' if lang == 'en' else 'syllables'), frag)
+    share = sum(short) / n
+    row('NR-3', 'Short sentences are at most half of all (rhythm varies; measured %d of %d)' % (sum(short), len(S)), [] if share <= .5 else ['%.0f%% short' % (share * 100)])
+    dates = ['sentence %d: %d dates' % (i + 1, len(YEAR[lang].findall(s))) for i, s in enumerate(S) if len(YEAR[lang].findall(s)) >= 2]
+    row('NR-4', 'At most one date per sentence (listening load)', dates)
+    long_ = ['sentence %d: %d' % (i + 1, len(w)) for i, w in enumerate(W) if len(w) > LONG[lang]]
+    row('NR-5', 'No sentence over %d %s (e.g.)' % (LONG[lang], 'words' if lang == 'en' else 'syllables'), long_)
+    low = text.lower()
+    row('NR-6', 'No formula transition', [f for f in FORMULA[lang] if f in low])
+    q = sum(1 for s in S if s.endswith('?'))
+    row('NR-7', 'At most two questions (hook and comment question, CH-12); measured %d' % q, [] if q <= 2 else ['%d questions' % q])
+    op = Counter(' '.join(w[:2]).lower() for w in W if len(w) >= 2)
+    row('NR-8', 'No two-word opener used 3 times or more', ['"%s" x%d' % (k, v) for k, v in op.items() if v >= 3])
+    if lang == 'vi':
+        sig = ['sentence %d' % (i + 1) for i, s in enumerate(S) if re.search(r'\bđược\b[^.?!]*\bbởi\b', s, re.I)]
+        row('NR-9', 'No "được … bởi" passive (English calque)', sig)
+    else:
+        sig = ['sentence %d' % (i + 1) for i, s in enumerate(S) if re.search(r'\b\w+(tion|ment|ance|ence)s? of the\b', s, re.I)]
+        row('NR-9', 'No nominalisation "…tion of the" (prefer a verb)', sig)
+    print('# Narration screening of %s (%s, %d sentences)\n' % (path, lang, len(S)))
+    print('| ID | Check | Found | Verdict |\n| :--- | :--- | :--- | :--- |')
+    for i, c, v, vd in R:
+        print('| %s | %s | %s | %s |' % (i, c, v.replace('|', '/'), vd))
+    print('\nSentence lengths: ' + ' '.join(str(len(w)) for w in W))
+    print('REVIEW = a person or the reviewing session answers it in section 10; a pattern can be right where it earns its place.\n')
+    return sum(1 for r in R if r[3] == 'REVIEW')
+
+def main():
+    a = argparse.ArgumentParser(description=__doc__.split('\n')[0])
+    a.add_argument('scripts', nargs='+'); a.add_argument('--lang', choices=['en', 'vi'])
+    args = a.parse_args()
+    total = sum(check(p, args.lang) for p in args.scripts)
+    print('Total REVIEW rows: %d' % total)
+
+if __name__ == '__main__':
+    main()

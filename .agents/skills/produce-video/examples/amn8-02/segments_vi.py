@@ -171,8 +171,8 @@ def card_layer_vi():
     dr.text((R.W / 2, 900), "Arrival of the 'Southern Barbarians'", font=ImageFont.truetype(R.REG(), 40), fill=R.CARD + (245,), anchor='mm')
     dr.text((R.W / 2, 965), 'Nhật Bản, khoảng 1600 · 146,7 × 337,2 cm', font=ImageFont.truetype(R.BOLD(), 40), fill=R.WHITE + (255,), anchor='mm')
     dr.text((R.W / 2, 1030), 'The Cleveland Museum of Art · 1960.193', font=ImageFont.truetype(R.REG(), 40), fill=R.WHITE + (255,), anchor='mm')
-    dr.text((R.W / 2, 1118), 'Kịch bản gốc: Đội ngũ Objects of Asia', font=ImageFont.truetype(R.BOLD(), 40), fill=R.GOLD + (255,), anchor='mm')
-    voice_line = 'Giọng đọc: Tự thu âm' if os.environ.get('VI_VOICE') == 'human' else 'Giọng đọc: AI (tổng hợp)'
+    dr.text((R.W / 2, 1118), 'Kịch bản & kiểm chứng: Objects of Asia', font=ImageFont.truetype(R.BOLD(), 40), fill=R.GOLD + (255,), anchor='mm')
+    voice_line = 'Giọng đọc: Tự thu âm' if os.environ.get('VI_VOICE') == 'human' else 'Giọng đọc: AI'
     dr.text((R.W / 2, 1184), voice_line, font=ImageFont.truetype(R.BOLD(), 40), fill=R.CARD + (255,), anchor='mm')
     return L
 

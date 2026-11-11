@@ -50,7 +50,7 @@ Classify material claims into six buckets:
 - **Attribution & Maker Intent (`CH-7`, `SRC-248`):** Do not attribute printing to craftspeople who only applied gold; **never ascribe personal intent, emotions, or conscious point of view to an unidentified/unnamed artist** when evidence only supports interpreting the artwork itself; never write `"a [nationality] painter"` in the description if `F-1` says the maker is unknown.
 
 ### Step 8, 9 & 10 — Voice, Visuals, Packaging & Production State Sync
-- **Spoken English & Voice (`CH-8`):** Natural aloud at ~145–150 wpm; unambiguous pronouns; IPA `/…/` for proper nouns; only allowed voice tags (`.github/scripts/strip_voice_tags.py --check`).
+- **Spoken language & Voice (`CH-8`, D-055), both versions:** English ~145–150 wpm, Vietnamese by its measured syllables per second; IPA `/…/` for proper nouns; only allowed voice tags (`.github/scripts/strip_voice_tags.py --check`). Three listener layers, judged apart: (1) *written* — grammar, meaning, ambiguity; (2) *spoken* — natural aloud, clear doer, no dropped subject or translated order, listening load (names, dates, terms per sentence), first-hearing comprehension; (3) *narrative voice* — transitions with a purpose, rhythm across neighbouring sentences, no trailer fragments, parallel habits or formula lines, one consistent calm narrator. Input: `check_narration.py` output; anti-patterns in `.agents/skills/edit-narration/references/`. A line can pass layer 1 and fail layer 2; a passage can pass both and fail layer 3.
 - **Visual function, Sound Effects & Restraint (`CH-8`, `CH-11`, `AX-6`, `AX-12`):** Every camera move (`R.move()`) or graphic (`VA-nn`) must serve a cognitive purpose (identify, orient, show scale, contrast, pay off). Spotlights (`R.spot()`) must remain subtle and museum-grade. Sound effects (`R.sound()`) must come from the shared channel library [`Channel/SFX/README.md`](../../../../Docs/Niches/AMN-8_Museum-Object-Stories/Channel/SFX/README.md) (`SFX-01`..`SFX-05`, `D-039`) and stay calibrated below narration (`-15` to `-27 dB`). On-screen text must match spoken vocabulary (`COPY` when voice says `"copy"`).
 - **Packaging (`Publish-Pack.md`, `CH-5`, `CH-9`):** Title matches `Insight` (`AX-1`, `AX-7`); TikTok/Reels Line 1 ≤ 90 chars before blank line (`D-029`); 2-paragraph Pinned Comment (`?` + `Sources:`); 5 trust signals (`D-033`) and `0` C2PA in final MP4.
 - **Production State Sync (`SRC-248`):** Check that `Status`, `Next step`, `At a glance` duration, `§2` scene timecodes (from `VA-nn.srt`), `§7` asset manifest (`VA-nn` completion & check dates, exact file size in MB/MiB), `Results.md` (`§1` owner minutes, `§3a` retention table) and `Publish-Pack.md` all agree with one another.
@@ -74,7 +74,7 @@ Scores are **qualitative editorial judgements (`L3` in `data-quality.md`)**, nev
 | 3 | Story architecture & progression | Scene order, hinge transitions (`AX-2`), cognitive flow (`Whole → Scale → Detail → Meaning`) |
 | 4 | Hook & retention design | 0–3 s stop power (`AX-1`), visual resets (`AX-3`), absence of false endings (`AX-2`) |
 | 5 | Factual integrity & interpretive discipline | Primary-source grounding (`F-n`), qualifiers, maker-intent boundary (`CH-7`) |
-| 6 | Spoken language & voice | Conversational warmth (`D-034`), rhythm, clarity, IPA & tag hygiene (`CH-8`) |
+| 6 | Spoken language & voice | Written, spoken and narrative-voice layers (`D-055`), conversational warmth (`D-034`), rhythm variety, first-hearing clarity, IPA & tag hygiene (`CH-8`) |
 | 7 | Visual storytelling & sound | Purposeful camera moves (`AX-12`), promise-matching graphics (`AX-6`), restraint |
 | 8 | Packaging & discoverability | Title, description, mobile-safe caption, pinned comment, tags (`Publish-Pack.md`) |
 | 9 | Production feasibility & state sync | Rights (`CC0`), single-source-of-truth consistency across `§2`, `§7`, `Results.md` (`SRC-248`) |
@@ -91,7 +91,7 @@ Scores are **qualitative editorial judgements (`L3` in `data-quality.md`)**, nev
 2. **`fast`**: `A` (Executive verdict), Top 3 strengths, Top 3 risks, `I` (`P0/P1` actions), `J` (Final decision).
 3. **`two-lens`** (`produce-video` Step 4, `D-035`):
    - *Lens A (Facts & Policy):* `F` (Claim ledger vs. `F-n` & `Docs/Evidence/`, YouTube inauthentic/reused policy `SRC-228`, cultural respect `PB-8`, AI disclosure `D-031`/`D-033`, comparison with prior video `PB-21`).
-   - *Lens B (Audience & Editor):* `D`, `E`, `G` (0–2 s hook, false endings, >1 idea or >40 words per scene, unfulfilled visual promises, specialist jargon, unnatural English, title & packaging against `AX-1`..`AX-12` and `D-036`).
+   - *Lens B (Audience & Editor):* `D`, `E`, `G` (0–2 s hook, false endings, >1 idea or >40 words per scene, unfulfilled visual promises, specialist jargon, the three listener layers of Step 8 on both language versions with every `check_narration.py` REVIEW row answered, title & packaging against `AX-1`..`AX-12` and `D-036`).
 4. **`retention`**: `B`, `D`, `E` focused on hook, curiosity gaps, cognitive load, visual resets, false endings, payoff.
 5. **`fact-check`**: `F` (Claim ledger, sources, uncertainty, provenance, chronology, attribution) + `I` (`P0` corrections).
 6. **`philosophy`**: `A`, `C`, `D` focused on mission, viewer transformation, `S/C/I` balance, and system leverage (`Step 11`).

@@ -26,7 +26,7 @@ Phép thử đầu tiên của hướng 3: chủ đề Việt Nam thời chiến
 | `Docs/Niches/AMN-8_Museum-Object-Stories/Videos/duc-pho-tunnel-1967/` | Thư mục video 05 |
 
 ## Resume (optional; while unfinished)
-- **Last verified (2026-11-11):** S-2 bản 0.7 (174 từ, ước tính khoảng 77 giây) và bản Việt 0.4: hai vòng kiểm độc lập bởi phiên làm việc riêng xong (D-053; vòng 1: 5 lỗi chặn, vòng 2: không còn lỗi chặn), chữ đổi sau vòng 2 chỉ được tự kiểm; `strip_voice_tags.py`, `check_vi.py`, `check_docs.py` đạt.
-- **Unchecked:** owner duyệt cả hai bản (tiêu chí 2), tiêu chí 3, 4; `VA-04` bỏ khỏi bản dựng; quyền ảnh `VA-01`, `VA-02` đã đối chiếu catalog.
-- **Blocker:** chờ owner duyệt. Câu hỏi mở cho owner: cụm "human-researched script" trên thẻ cuối (Pilot-Brief §3).
-- **Next action:** gửi owner hai bản; sau khi owner duyệt: viết `examples/amn8-05/segments.py` (cắt bỏ viền đen và vạch phim của VA-01, tránh băng tên của VA-02), dựng mẫu, ghi số phút đọc ở Results §1, giọng AI theo D-025, SRT, bản cuối, `review-video`, Publish-Pack với bình luận nguồn (D-053).
+- **Last verified (2026-11-11):** S-2 bản 0.9 và bản Việt 0.6 sau biên tập lời kể (D-055: máy rà `check_narration.py`, `edit-narration`) và vòng 1 kiểm độc lập của chu kỳ mới (1 chặn, 4 cao, đã sửa; lời kể 1973 bỏ); `strip_voice_tags.py`, `check_vi.py`, `check_docs.py` đạt.
+- **Unchecked:** vòng 2 kiểm độc lập phần đổi; owner đọc to cả hai bản và đánh dấu câu (D-055), rồi duyệt (tiêu chí 2); tiêu chí 3, 4; `VA-04` bỏ khỏi bản dựng.
+- **Blocker:** chờ vòng 2 kiểm độc lập rồi owner đọc to. Câu hỏi mở cho owner: cụm "human-researched script" trên thẻ cuối (Pilot-Brief §3).
+- **Next action:** chạy vòng 2; gửi owner hai bản để đọc to; ghi số phút và số câu bị đánh dấu ở Results §1; sửa các câu đó; owner duyệt; rồi `examples/amn8-05/segments.py`, dựng mẫu, giọng AI (D-025), SRT, bản cuối, `review-video`, Publish-Pack với bình luận nguồn (D-053).
