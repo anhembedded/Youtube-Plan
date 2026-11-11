@@ -26,6 +26,13 @@ Chỉ ghi số đo thật; ước tính ghi rõ là ước tính.
 | :--- | :--- | :--- |
 | Chọn hiện vật, mở thư mục video | Chưa ghi | Sẽ ghi khi có số đo |
 
+## 2b. Kiểm bản dựng
+Tự kiểm của trợ lý bằng bộ kiểm bản dựng (D-041: không có người kiểm độc lập; chưa thay vòng owner xem trên điện thoại). Trợ lý không nghe được giọng. Bản dựng không nằm trong Git (D-056); gửi owner qua chat.
+
+| Phiên bản | SHA-256 (12) | Ngày | Kết luận | Chặn / Cần sửa / Nhỏ | Tóm tắt |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| `build` ([`build-manifest.json`](build-manifest.json)) | `caedb51836fb` | 2026-11-11 | Sẵn sàng cho owner kiểm trên điện thoại | `0 / 0 / 3` | Đo: 81,67 s, 19,5 MiB, 1080 × 1920, BT.709, −14,6 LUFS, đỉnh thật −4,1 dBTP, không C2PA, không khung đen. Giọng của owner (73,1 s, 18 câu khớp kịch bản) được giãn khoảng nghỉ bằng `retime_voice.py` (0,45 s giữa câu, 0,85 s giữa cảnh, 1,1 s trước dòng kết), nên `AU-4` báo REVIEW ở tám chỗ nghỉ giữa cảnh, đúng ý owner. Nhỏ: một đoạn giữ cận chuôi 1,7 s ở giây 4,4 (`VI-2`, giữ một chi tiết chính của cảnh 1); phụ đề của hai câu ngắn đọc nhanh hơn 20 ký tự/giây (`SRC-195`); thẻ cuối đứng yên có chủ ý (`MO-10`) |
+
 ## 3. Số liệu sau 7 ngày (KPI-1 đến KPI-4)
 TODO → De-risk phase: ghi theo quy trình đọc số liệu kênh sau 7 ngày đăng; nhóm có câu mời bình luận tinh tế (D-054).
 
