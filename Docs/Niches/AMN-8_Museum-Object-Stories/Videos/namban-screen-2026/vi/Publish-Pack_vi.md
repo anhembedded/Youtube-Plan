@@ -9,23 +9,6 @@
 
 ---
 
-## 0. Bảng đối chiếu nội bộ cho bình luận nguồn (`D-053`, `AX-8`, `CH-9` — KHÔNG copy mã `F-n` / `SRC-n` để đăng)
-*Đây chỉ là bảng truy vết nội bộ. Phần chữ thực tế để copy-paste đăng TikTok nằm ở **Mục 1.1** (Caption kèm tên sách/bài/link đầy đủ) và **Mục 1.3** (Bình luận ghim ghi chi tiết từng nguồn bằng ngôn ngữ người xem, không có `F-n` hay `SRC-n`).*
-
-| Dòng trong bình luận | F-n của kịch bản | Tên nguồn đầy đủ & mã nội bộ (`SRC-n`) |
-| :--- | :--- | :--- |
-| Cặp bình phong 6 tấm, khoảng 1600, Nhật Bản, mực/màu/vàng trên giấy, mỗi tấm 146,7 × 337,2 cm, hơn 300 nhân vật | `F-1`, `F-3` | Hồ sơ hiện vật *Arrival of the "Southern Barbarians"* — The Cleveland Museum of Art, mã `1960.193` (`SRC-219`); thông cáo 7/3/2025 & trang *"Namban Screens"* — Canon Tsuzuri Project (`SRC-221`, `SRC-222`) |
-| Đoàn khách gần như chắc chắn là người Bồ Đào Nha đi cùng giáo sĩ Công giáo; người Nhật nhìn từ cửa sổ, ban công | `F-2`, `F-3` | Hồ sơ hiện vật Cleveland `1960.193` (`SRC-219`); Canon Tsuzuri Project (`SRC-221`, `SRC-222`) |
-| Gọi *nanban* ("man di phương Nam") vì tàu đến từ phía nam và phong tục xa lạ; từng thành mốt | `F-4`, `F-6` | Hồ sơ Cleveland `1960.193` (`SRC-219`); Sherman E. Lee, *Japanese Decorative Style* (1961, mục cat. 96, `SRC-220`); Canon Tsuzuri Project (`SRC-222`); V&A London *"Japan's encounter with Europe, 1573 – 1853"* (`SRC-232`); Nagasaki Museum of History and Culture (`SRC-233`); Mihoko Oka *"The Nanban and Shuinsen Trade..."* (2018, `SRC-248`) |
-| Từ 1639 cấm người Bồ Đào Nha; từ 1641 chỉ người Hà Lan buôn bán tại Dejima (Nagasaki) | `F-7` | Hồ sơ Cleveland `1960.193` (`SRC-219`); V&A London *"Japan's encounter with Europe, 1573 – 1853"* (`SRC-232`) |
-| Từng thuộc nhà sưu tập Nagami Tokutarō ở Nagasaki (rời bộ sưu tập khoảng 1934); 1960 hãng Mayuyama ở Tokyo bán cho Bảo tàng Cleveland | `F-8`, `F-9` | Hồ sơ Cleveland `1960.193` (`SRC-219`); Canon Tsuzuri Project *"Namban Screens"* (`SRC-222`) |
-| Năm 2025 Canon in bản sao độ phân giải cao, nghệ nhân Kyoto thếp vàng, trao tặng cho tỉnh Nagasaki | `F-10`, `F-12` | Sherman E. Lee (1961, `SRC-220`); Canon thông cáo 7/3/2025 & *"Namban Screens"* (`SRC-221`, `SRC-222`) |
-| Điều tư liệu chưa rõ: khuyết tên người vẽ và chưa rõ đủ chuỗi chủ sở hữu ban đầu tại Nhật | `F-1`, `F-8`, `F-9` | Hồ sơ Cleveland `1960.193` (`SRC-219`); Sherman E. Lee *Japanese Decorative Style* cat. 96 `"Unknown artist"` (`SRC-220`) |
-
-Dữ kiện F-n có nói trong lời đọc mà không vào bình luận: không có.
-
----
-
 ## 1. TikTok (`TikTok Studio / App > Upload`)
 
 ### 1.1. Caption / Description (Dòng 1 dài 67 ký tự ≤ 90 ký tự hiển thị trọn trước `...more` [`AX-1`, `D-029`]; phần dưới ghi chi tiết từng nguồn & link kiểm chứng [`AX-8`, `D-053`])
@@ -45,16 +28,23 @@ Bình phong Nhật vẽ người lạ phương Nam. Nhưng hãy xem ai đứng n
 | **Quyền riêng tư ban đầu (`Who can watch`)** | Đặt **Riêng tư (`Private`)** trước → xem trên điện thoại (giọng, tên Nhật, dấu tiếng Việt, phụ đề `y = 1460`) → chuyển **Mọi người (`Everyone`)** |
 | **Bình luận / Duet / Stitch** | **Bật (`On`)** |
 
-### 1.3. Bình luận ghim trên TikTok (Tách 2 đoạn: câu hỏi tương tác `AX-9` + bình luận nguồn đầy đủ chi tiết để người xem tự kiểm chứng `D-053`, `AX-8`)
+### 1.3. Bình luận ghim trên TikTok — Câu hỏi & Nguồn dữ kiện chi tiết (copy trực tiếp, không mã nội bộ)
 ```text
 Bạn thấy ai trước trong bức bình phong này: đoàn khách Bồ Đào Nha hay những người Nhật đứng nhìn?
 
-Nguồn kiểm chứng: Bảo tàng Nghệ thuật Cleveland (The Cleveland Museum of Art, hồ sơ hiện vật "Arrival of the 'Southern Barbarians'", mã 1960.193) · Sách "Japanese Decorative Style" của Sherman E. Lee (Cleveland, 1961, mục cat. 96) · Bảo tàng Victoria & Albert London, bài "Japan's encounter with Europe, 1573 – 1853" · Chương sách "The Nanban and Shuinsen Trade in Sixteenth and Seventeenth-Century Japan" của Mihoko Oka (2018) · Thông cáo báo chí ngày 7/3/2025 và trang tác phẩm "Namban Screens" của Canon Tsuzuri Project · Bản đồ dùng dữ liệu Natural Earth.
+Những gì tư liệu ghi:
+• Cặp bình phong 6 tấm, khoảng năm 1600, Nhật Bản; mực, màu và vàng trên giấy; mỗi tấm 146,7 × 337,2 cm; hơn 300 nhân vật — Bảo tàng Nghệ thuật Cleveland (hồ sơ "Arrival of the 'Southern Barbarians'", mã 1960.193) & Canon Tsuzuri Project (thông cáo 7/3/2025; trang tác phẩm "Namban Screens").
+• Đoàn khách đi cùng giáo sĩ Công giáo gần như chắc là người Bồ Đào Nha; người Nhật quan sát từ cửa sổ và ban công — Hồ sơ Cleveland 1960.193 & Canon Tsuzuri Project.
+• Gọi "nanban" ("man di phương Nam") vì tàu đến từ phía nam và phong tục xa lạ; trang phục kiểu Bồ Đào Nha từng thành mốt — Hồ sơ Cleveland 1960.193; sách "Japanese Decorative Style" của Sherman E. Lee (Cleveland, 1961, mục cat. 96); Bảo tàng Victoria & Albert London (bài "Japan's encounter with Europe, 1573 – 1853"); chương sách "The Nanban and Shuinsen Trade in Sixteenth and Seventeenth-Century Japan" của Mihoko Oka (2018).
+• Năm 1639 cấm người Bồ Đào Nha; từ 1641 chỉ người Hà Lan được buôn bán tại Dejima (Nagasaki) — Hồ sơ Cleveland 1960.193 & Bảo tàng Victoria & Albert London.
+• Từng thuộc nhà sưu tập Nagami Tokutarō ở Nagasaki (rời bộ sưu tập khoảng 1934); năm 1960 hãng Mayuyama ở Tokyo bán cho Bảo tàng Cleveland — Hồ sơ Cleveland 1960.193 & Canon Tsuzuri Project ("Namban Screens").
+• Năm 2025 Canon in bản sao độ phân giải cao và nghệ nhân Kyoto thếp vàng, trao tặng tỉnh Nagasaki — Canon thông cáo báo chí 7/3/2025 & trang "Namban Screens".
+• Điều tư liệu chưa rõ: khuyết tên họa sĩ và chưa rõ đầy đủ chuỗi chủ sở hữu ban đầu tại Nhật — Hồ sơ Cleveland 1960.193 & sách "Japanese Decorative Style" (cat. 96, "Unknown artist").
 
-Chi tiết tư liệu: cặp bình phong 6 tấm, khoảng năm 1600, Nhật Bản, mực/màu/vàng trên giấy, mỗi tấm 146,7 × 337,2 cm, hơn 300 nhân vật; đoàn khách đi cùng giáo sĩ Công giáo gần như chắc là người Bồ Đào Nha; từ 1639 cấm người Bồ Đào Nha, từ 1641 chỉ người Hà Lan buôn bán tại Dejima (Nagasaki); từng thuộc nhà sưu tập Nagami Tokutarō ở Nagasaki (rời bộ sưu tập khoảng 1934), năm 1960 hãng Mayuyama ở Tokyo bán cho Bảo tàng Cleveland; năm 2025 Canon và nghệ nhân Kyoto làm bản sao trao tặng tỉnh Nagasaki. Điều tư liệu chưa rõ: khuyết tên người vẽ và chưa rõ đủ chuỗi chủ sở hữu ban đầu tại Nhật. Nếu bạn thấy chi tiết nào chưa chuẩn, hãy bình luận để kênh kiểm tra và đính chính (đường dẫn nguồn ở phần mô tả).
+Nếu bạn thấy chi tiết nào chưa chuẩn, hãy bình luận để kênh kiểm tra và đính chính (đường dẫn nguồn đặt ở phần mô tả).
 ```
 
-*(Ghi chú khi dán trên điện thoại (`D-053 §4`): nếu ô bình luận TikTok giới hạn số ký tự và không nhận hết một lần, hãy đăng & ghim đoạn câu hỏi + dòng nguồn chính trước, rồi bấm **Trả lời** ngay dưới bình luận ghim đó để dán tiếp phần **Chi tiết tư liệu**; đồng thời báo lại giới hạn ký tự trên máy bạn để ghi vào `Results.md`.)*
+*(Ghi chú khi dán trên điện thoại (`D-053 §4`): nếu ô bình luận TikTok giới hạn số ký tự và không nhận hết một lần, bạn cứ đăng & ghim đoạn câu hỏi + 2 gạch đầu dòng đầu trước, rồi bấm **Trả lời** ngay dưới bình luận ghim đó để dán nốt các gạch đầu dòng còn lại; báo giúp mình giới hạn ký tự trên máy bạn để ghi vào `Results.md`.)*
 
 ---
 
