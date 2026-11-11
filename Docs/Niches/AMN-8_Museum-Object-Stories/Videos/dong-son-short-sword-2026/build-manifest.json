@@ -2,36 +2,36 @@
  "schema": 1,
  "decision": "D-056",
  "lang": "en",
- "built_at": "2026-11-11T21:18:58+0700",
- "script_file": "Docs\\Niches\\AMN-8_Museum-Object-Stories\\Videos\\dong-son-short-sword-2026\\S2_facts-and-script.md",
+ "built_at": "2026-11-11T15:05:02+0000",
+ "script_file": "Docs/Niches/AMN-8_Museum-Object-Stories/Videos/dong-son-short-sword-2026/S2_facts-and-script.md",
  "script_version": "0.7",
  "voice_text_sha256_12": "14ef75cb407b",
  "inputs": {
   "voice": {
-   "file": "Docs\\Niches\\AMN-8_Museum-Object-Stories\\Videos\\dong-son-short-sword-2026\\clips\\VA-10_voice.mp3",
+   "file": "Docs/Niches/AMN-8_Museum-Object-Stories/Videos/dong-son-short-sword-2026/clips/VA-10_voice.mp3",
    "sha256_12": "cf0738288285"
   },
   "subtitles": {
-   "file": "Docs\\Niches\\AMN-8_Museum-Object-Stories\\Videos\\dong-son-short-sword-2026\\clips\\VA-10_subtitles.srt",
+   "file": "Docs/Niches/AMN-8_Museum-Object-Stories/Videos/dong-son-short-sword-2026/clips/VA-10_subtitles.srt",
    "sha256_12": "e2bb25aa1f41"
   },
   "segments": {
-   "file": ".agents\\skills\\produce-video\\examples\\amn8-07\\segments.py",
-   "sha256_12": "32d4bf8e746b"
+   "file": ".agents/skills/produce-video/examples/amn8-07/segments.py",
+   "sha256_12": "3240cc09cb7f"
   },
   "render_lib": {
    "file": ".agents/skills/produce-video/scripts/render_lib.py",
-   "sha256_12": "3f5fab95cf2f"
+   "sha256_12": "a8f60f2388ff"
   }
  },
  "output": {
   "file_name": "dong-son-short-sword-2026_en.mp4",
   "kept_in_repo": false,
-  "sha256_12": "ceb3ec7f1c7d",
-  "size_bytes": 19381490,
+  "sha256_12": "d5e9412dca7a",
+  "size_bytes": 20300732,
   "duration_s": 81.67,
   "integrated_lufs": -14.6,
-  "true_peak_db": -4.4,
+  "true_peak_db": -4.2,
   "c2pa_count": 0
  },
  "probe": {
@@ -43,11 +43,11 @@
    "TX-2",
    "VI-2"
   ],
-  "report": "Docs\\Niches\\AMN-8_Museum-Object-Stories\\Videos\\dong-son-short-sword-2026\\build\\probe-report.md"
+  "report": "Docs/Niches/AMN-8_Museum-Object-Stories/Videos/dong-son-short-sword-2026/build/probe-report.md"
  },
  "tools": {
-  "ffmpeg": "ffmpeg version 9.0.2-essentials_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
-  "python": "3.12.10",
-  "pillow": "13.0.0"
+  "ffmpeg": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers",
+  "python": "3.13.17",
+  "pillow": "12.3.0"
  }
 }
