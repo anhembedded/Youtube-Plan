@@ -75,6 +75,7 @@ Independent educational guide—does not claim institutional authority; not affi
 | Trường trên TikTok | Giá trị chính thức | Ghi chú |
 | :--- | :--- | :--- |
 | **Bio (Phương án chính thức — 73 ký tự)** | `One Asian artifact. What most people miss.`<br>`Real museum photos · Sourced` | Bản dự phòng 1 dòng (60 ký tự): `Learning to read Asian museum objects. Real photos, sourced.` |
+| **Bio tiếng Việt (cho tài khoản đăng bản tiếng Việt, 2026-11-11; 74 ký tự)** | `1 cổ vật châu Á, 1 điều ít ai thấy`<br>`Follow để xem tiếp · Ảnh thật, có nguồn` | Nêu ngay điều người xem nhận được (mỗi video một cổ vật và một điều ít ai để ý, `AX-1`, `AX-7`), lời mời follow nhẹ ở dòng hai, và dấu hiệu tin cậy ảnh thật có nguồn (`AX-8`, `CH-9`); không hứa lịch đăng vì chưa đo. Bản 1 dòng dự phòng: `Cổ vật châu Á: điều ít ai để ý · Ảnh bảo tàng thật, có nguồn` |
 | **Social Links (`Social > YouTube`)** | Kết nối tới kênh YouTube `Objects of Asia` (`https://www.youtube.com/channel/UCiQI8bljZ0Zdfus1Lil6x_w`) | Mở sẵn ngay cả khi chưa đủ 1.000 followers |
 
 ---
