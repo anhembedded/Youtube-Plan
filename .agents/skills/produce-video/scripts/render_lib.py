@@ -175,11 +175,13 @@ SFX_FILES = {
     'tick':    'SFX-04_tick-card',
     'card':    'SFX-05_card-close',
     'ceramic': 'SFX-06_ceramic-resonance',
+    'linger':  'SFX-07_wistful-linger',
 }
-SFX_DB = {'whoosh': -19, 'chime': -20, 'sea': -27, 'tick': -22, 'card': -16, 'ceramic': -18}
+SFX_DB = {'whoosh': -19, 'chime': -20, 'sea': -27, 'tick': -22, 'card': -16, 'ceramic': -18, 'linger': -16}
 def sound(kind, t, dur=None, db=0.0):
     """Schedule a sound effect from shared Docs/Resources/Audio/SFX/ (CH-11): 'whoosh' (a camera zoom), 'chime' (a spotlight; put it
-    in the pause before the phrase), 'tick' (a card or layout change), 'sea' (a bed of waves for dur s), 'card', or 'ceramic'."""
+    in the pause before the phrase), 'tick' (a card or layout change), 'sea' (a bed of waves for dur s), 'card', 'ceramic', or
+    'linger' (SFX-07, wistful unresolved ending across the final 4s card)."""
     SFX.append((kind, _OFFSET[0] + t, dur, db))
 
 _SFX_WAV_CACHE = {}
@@ -230,6 +232,13 @@ def _synth(kind, dur, sr, rng):
         n = int(sr * dur); w = np.cumsum(rng.standard_normal(n)); w -= np.convolve(w, np.ones(sr // 4) / (sr // 4), 'same')   # brown noise, drift removed
         t = np.arange(n) / sr; env = 0.6 + 0.4 * np.sin(2 * np.pi * 0.11 * t) ** 2
         fade = np.minimum(1, np.minimum(t, dur - t) / 1.0); return w * env * fade
+    if kind == 'linger':
+        d_ = dur or 4.0; n = int(sr * d_); t = np.arange(n) / sr
+        y = (0.55 * np.sin(2 * np.pi * 293.66 * t) * np.exp(-t / 2.2)
+             + 0.45 * np.sin(2 * np.pi * 329.63 * t) * np.exp(-t / 2.6)
+             + 0.35 * np.sin(2 * np.pi * 440.00 * t) * np.exp(-t / 3.0)
+             + 0.15 * np.sin(2 * np.pi * 146.83 * t) * np.exp(-t / 2.8))
+        return y * np.minimum(1.0, t / 0.35) * np.exp(-np.maximum(0.0, t - d_ * 0.55) / 1.1)
     raise ValueError(kind)
 
 def mix_sfx(voice_wav, out_wav, sr=48000):

@@ -78,7 +78,7 @@ Kể chuyện trò chuyện ấm áp, viết cho tai (*"Nghiên cứu nghiêm t�
   - Đệm dọc nền studio đủ rộng (`PB_WIDE`) khi dựng khung toàn cảnh + thước đo để `rect_of()` không ép hiện vật chạm phụ đề (`y = 1335..1460`).
   - Trên bản đồ tối màu, giữ độ tương phản đất/biển rõ ràng (`#303942` / `#0e1218`) và lấy dải bờ biển nhận diện được ngay thay vì zoom quá hẹp dễ gây nhầm đất với biển; tách bạch bản đồ phân bố khảo cổ khỏi dòng thời gian Provenance sở hữu.
   - Trên thẻ kết `4s` cuối (`CH-9`), tách rõ 3 lớp thông tin (dữ kiện bảo tàng & khảo cổ, ảnh thật `CC0`/`PD`, giọng AI đọc kịch bản người nghiên cứu) mà không dùng chữ `"no AI"` hay huy hiệu `"Verified"`.
-  - Dùng đủ bộ tiếng động `SFX-01`..`SFX-06` (`CH-11`, kể cả `'ceramic'`) ở mức nghe rõ trên loa điện thoại mà vẫn nằm dưới giọng dẫn chuyện.
+  - Dùng đủ bộ tiếng động `SFX-01`..`SFX-07` (`CH-11`, kể cả `'ceramic'`); đặc biệt ở `4 giây` cuối mọi video của ngách dùng chung **`SFX-07` (`'linger'`)** mang sắc thái mong lung, hồi tưởng, tiếc nuối quá khứ và dang dở, ở mức nghe rõ trên loa điện thoại mà vẫn nằm dưới giọng dẫn chuyện.
 
 ## 5. Hai bản ngôn ngữ: tiếng Anh và tiếng Việt (D-048)
 Mỗi video có một brief, một bảng cảnh SC và một sổ tài nguyên VA; ngôn ngữ chỉ đổi lời, chữ và giọng. Bản tiếng Anh là bản gốc; bản tiếng Việt nằm trong thư mục con `vi/` của thư mục video.

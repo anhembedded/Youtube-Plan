@@ -92,15 +92,17 @@
 
 ---
 
-## 6. `CH-11` — Thư viện Tiếng động Dùng chung của Kênh (`SFX-01` đến `SFX-05`)
-- **Chỉ mục & Prompt chính thức:** [`Channel/SFX/README.md`](SFX/README.md); quyết định tại [D-039](../../../Decisions/D-039_sound-effects-synthesised.md).
-- Kênh duy trì một bộ file tiếng động dùng chung lưu tại `Docs/Niches/AMN-8_Museum-Object-Stories/Channel/SFX/` (do owner tạo 1 lần trên giao diện web **ElevenLabs Sound Effects** và dùng lại cho mọi video để không tốn thêm credit hay thời gian ở các video sau):
-  - **`SFX-01`** (`'whoosh'`, `-17 dB`): Tiếng chuyển máy phóng cận êm (`SFX-01_whoosh-soft.mp3`).
-  - **`SFX-02`** (`'chime'`, `-15 dB`): Nốt chuông/marimba ấm khi rọi sáng chi tiết phát hiện (`SFX-02_chime-spotlight.mp3`).
+## 6. `CH-11` — Thư viện Tiếng động Dùng chung của Kênh (`SFX-01` đến `SFX-07`)
+- **Chỉ mục & Prompt chính thức:** [`Channel/SFX/README.md`](SFX/README.md) và [`Docs/Resources/Audio/SFX/README.md`](../../../Resources/Audio/SFX/README.md); quyết định tại [D-039](../../../Decisions/D-039_sound-effects-synthesised.md).
+- Kênh duy trì một bộ file tiếng động dùng chung lưu tại `Docs/Resources/Audio/SFX/` (và `Docs/Niches/AMN-8_Museum-Object-Stories/Channel/SFX/`, do owner tạo 1 lần trên giao diện web **ElevenLabs Sound Effects** và dùng lại cho mọi video để không tốn thêm credit hay thời gian ở các video sau):
+  - **`SFX-01`** (`'whoosh'`, `-19 dB`): Tiếng chuyển máy phóng cận êm (`SFX-01_whoosh-soft.mp3`).
+  - **`SFX-02`** (`'chime'`, `-20 dB`): Nốt chuông/marimba ấm khi rọi sáng chi tiết phát hiện (`SFX-02_chime-spotlight.mp3`).
   - **`SFX-03`** (`'sea'`, `-27 dB`): Tiếng sóng biển nhẹ dưới cảnh tàu thuyền (`SFX-03_sea-waves.mp3`).
-  - **`SFX-04`** (`'paper'`, `-18 dB`): Tiếng lật giấy/bản đồ tư liệu (`SFX-04_paper-page.mp3`).
-  - **`SFX-05`** (`'card'`, `-16 dB`): Âm trầm ấm mở thẻ thông tin hiện vật cuối video (`SFX-05_card-close.mp3`).
-- Công cụ dựng (`render_lib.py`) tự động đọc file từ `Channel/SFX/` theo khóa `R.sound(kind, t, dur, db)` và chỉ dùng âm tổng hợp toán học (`_synth`) làm phương án dự phòng khi file chưa được tải về.
+  - **`SFX-04`** (`'tick'`, `-22 dB`): Tiếng chuyển thẻ chữ / lật trang nhẹ (`SFX-04_tick-card.mp3`).
+  - **`SFX-05`** (`'card'`, `-16 dB`): Âm trầm ấm mở thẻ thông tin hiện vật (`SFX-05_card-close.mp3`).
+  - **`SFX-06`** (`'ceramic'`, `-18 dB`): Tiếng gõ tay thật khẽ lên gốm sành men (`SFX-06_ceramic-resonance.mp3`).
+  - **`SFX-07`** (`'linger'`, `-16 dB`): **Tiêu chí tổng cuối mọi video AMN-8 (owner, 2026-11-11):** âm vang **mong lung, hồi tưởng, tiếc nuối quá khứ và dang dở** trải ở `4 giây` cuối cùng thẻ hiện vật (`SFX-07_wistful-linger.mp3`), giữ dư âm mở thay cho tiếng kết khép tròn.
+- Công cụ dựng (`render_lib.py`) tự động đọc file theo khóa `R.sound(kind, t, dur, db)` và chỉ dùng âm tổng hợp toán học (`_synth`) làm phương án dự phòng khi file chưa được tải về.
 
 ---
 
