@@ -30,4 +30,4 @@ Chỉ ghi số đo thật; ước tính ghi rõ là ước tính.
 TODO → De-risk phase: ghi theo quy trình đọc số liệu kênh sau 7 ngày đăng; câu mời bình luận tinh tế (D-054).
 
 ## 4. Biến gây nhiễu
-TODO → De-risk phase: ghi khi có bản đăng: giờ đăng, kiểu câu mở, không có lời mời (D-049), chủ đề chiến tranh.
+TODO → De-risk phase: ghi khi có bản đăng: giờ đăng, kiểu câu mở, câu mời bình luận tinh tế (D-054), chủ đề chiến tranh.

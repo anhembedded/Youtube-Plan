@@ -24,6 +24,6 @@
 
 ## 4. Consequences
 - Sửa mẫu brief (PB-16), bước kịch bản của quy trình, vòng kiểm kịch bản, Video-Workflow §2b.
-- Video 05: SC-8 có câu hỏi "Where you live, which place holds more than one story?" và bản Việt tương ứng.
+- Video 05: SC-8 có câu hỏi "Where you live, which place has a story that no single record tells?" và bản Việt tương ứng (câu hỏi đổi sau kiểm độc lập vòng 1 để tránh câu trả lời có/không).
 - Đo: bình luận trên 1.000 lượt xem (AX-9), nhóm theo kiểu câu hỏi; chưa đo được, `TODO → De-risk phase`.
 - Ảnh hưởng (mã): A12, A21, R-12, KPI-3, AX-9, D-049.

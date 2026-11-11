@@ -26,7 +26,7 @@ Phép thử đầu tiên của hướng 3: chủ đề Việt Nam thời chiến
 | `Docs/Niches/AMN-8_Museum-Object-Stories/Videos/duc-pho-tunnel-1967/` | Thư mục video 05 |
 
 ## Resume (optional; while unfinished)
-- **Last verified (2026-11-11):** S-2 bản 0.3 (khoảng 185 từ) đã tự kiểm hai vòng và kiểm một review ngoài do owner gửi (D-041); catalog NARA đối chiếu cho VA-01 và VA-02; VA-01 là bản quét 3.000 px của owner; `strip_voice_tags.py` và `check_docs.py` đạt.
-- **Unchecked:** tiêu chí 2 (owner duyệt), 3, 4; VA-04 chưa đối chiếu catalog gốc.
-- **Blocker:** không; chờ owner duyệt kịch bản.
-- **Next action:** sau khi owner duyệt: viết `examples/amn8-05/segments.py` (VA-01 làm cảnh mở, cắt bỏ viền đen và vạch phim), dựng mẫu và bản ghép không tiếng, ghi số phút đọc kịch bản của owner ở Results §1, owner tạo giọng AI (D-025), SRT, bản cuối, `review-video`, Publish-Pack.
+- **Last verified (2026-11-11):** S-2 bản 0.6 (169 từ, ước tính khoảng 75 giây) và bản Việt 0.3 đã sửa sau kiểm độc lập vòng 1 (phiên làm việc riêng, D-053; 5 lỗi chặn, sửa hết); `strip_voice_tags.py`, `check_vi.py` và `check_docs.py` đạt.
+- **Unchecked:** vòng 2 kiểm lại phần đổi (§10 vòng 9, bản Việt vòng 2); owner duyệt (tiêu chí 2); tiêu chí 3, 4; `VA-04` bỏ khỏi bản dựng; quyền ảnh `VA-01`, `VA-02` đã đối chiếu catalog.
+- **Blocker:** không. Câu hỏi mở cho owner: cụm "human-researched script" trên thẻ cuối (Pilot-Brief §3).
+- **Next action:** chạy vòng 2 kiểm độc lập; gửi owner hai bản và các điểm còn mở; sau khi owner duyệt: viết `examples/amn8-05/segments.py` (cắt bỏ viền đen và vạch phim của VA-01, tránh băng tên của VA-02), dựng mẫu, ghi số phút đọc ở Results §1, giọng AI theo D-025, SRT, bản cuối, `review-video`, Publish-Pack với bình luận nguồn (D-053).

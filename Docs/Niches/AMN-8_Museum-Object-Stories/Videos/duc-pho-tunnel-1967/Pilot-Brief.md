@@ -2,8 +2,8 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.8 (2026-11-11): PB-16 thành câu mời bình luận tinh tế theo D-054; S-2 bản 0.5 · 0.7 (2026-11-11): hook nhắc địa đạo Củ Chi theo đề nghị của owner (S-2 bản 0.4) · 0.6 (2026-11-11): S-2 bản 0.3 sau review ngoài, Insight mới, sửa lẫn giọng · 0.5 (2026-11-11): thêm kịch bản S-2 bản 0.2 và trạng thái các PB · 0.4 (2026-11-11): owner thêm bản quét lớn 3.000 px của ảnh 530613 · 0.3 (2026-11-11): thêm ảnh lớn của 530613 và ảnh miệng hầm Tam giác Sắt (hướng 1) · 0.2 (2026-11-11): đã đối chiếu catalog NARA, sửa mô tả ảnh 2 · 0.1 (2026-11-11) |
-| Status | Kịch bản S-2 bản 0.3 đã sửa theo review ngoài; chờ owner duyệt |
+| Version | 0.9 (2026-11-11): S-2 bản 0.6 sau kiểm độc lập vòng 1, Insight mới · 0.8 (2026-11-11): PB-16 thành câu mời bình luận tinh tế theo D-054; S-2 bản 0.5 · 0.7 (2026-11-11): hook nhắc địa đạo Củ Chi theo đề nghị của owner (S-2 bản 0.4) · 0.6 (2026-11-11): S-2 bản 0.3 sau review ngoài, Insight mới, sửa lẫn giọng · 0.5 (2026-11-11): thêm kịch bản S-2 bản 0.2 và trạng thái các PB · 0.4 (2026-11-11): owner thêm bản quét lớn 3.000 px của ảnh 530613 · 0.3 (2026-11-11): thêm ảnh lớn của 530613 và ảnh miệng hầm Tam giác Sắt (hướng 1) · 0.2 (2026-11-11): đã đối chiếu catalog NARA, sửa mô tả ảnh 2 · 0.1 (2026-11-11) |
+| Status | Kịch bản S-2 bản 0.6 và bản Việt 0.3 đã sửa sau kiểm độc lập vòng 1; chờ vòng 2 rồi owner duyệt |
 | Task | Video 05 của [AMN-8](../../Niche.md), nhịp D-038; [D-051](../../../../Decisions/D-051_amn8-public-domain-archive-for-vietnam-wartime.md) (nguồn hình miền công cộng), [D-052](../../../../Decisions/D-052_amn8-video05-duc-pho-tunnel.md); có câu mời bình luận tinh tế ([D-054](../../../../Decisions/D-054_amn8-subtle-comment-prompt-every-video.md), thay nhóm không lời mời của D-049) |
 | Subject | Hầm ở Đức Phổ (Quảng Ngãi): ảnh Signal Corps 24/04/1967 (NAID 530613, lính được thả xuống hầm), ảnh 26/10/1967 (NAID 17331470, bốn lính đi trên lối mòn; chú thích nói họ vừa ra khỏi một hầm, nhưng trong ảnh không thấy miệng hầm), bài báo Sài Gòn Giải Phóng về hầm rừng Sầu Đâu (xã Phổ Minh, đào 1945–1950) |
 | Next step | Owner duyệt kịch bản [S2_facts-and-script.md](S2_facts-and-script.md); rồi dựng mẫu, giọng, bản cuối ([Video-Workflow](../../Workflow/Video-Workflow.md) bước 2 đến 4) |
@@ -13,8 +13,8 @@
 ## At a glance
 | | |
 | :--- | :--- |
-| Khán giả và lời hứa | Người xem tiếng Anh thích lịch sử kể bằng vật cụ thể (`DS-9`). Lời hứa: nhìn một cái lỗ trong lòng đất qua hai cách nhìn của cùng một năm, một người đào nó để tránh bom và một người xuống tìm trong đó. |
-| Insight | One record remembers a tunnel built for shelter, another shows soldiers searching underground in the same district; together they hold two stories beneath the same ground, though no source proves they are the same tunnel. |
+| Khán giả và lời hứa | Người xem tiếng Anh thích lịch sử kể bằng vật cụ thể (`DS-9`). Lời hứa: nhìn một cái hố trong ảnh 1967 qua ba loại tài liệu (ảnh, chú thích, bài báo) và biết chính xác điều chưa tài liệu nào nói. |
+| Insight | A photograph shows a moment, a caption shows what the army recorded, a newspaper describes what villagers built; none of them says who dug the hole in the photograph, and no single record is the whole place. |
 | Định dạng | Dọc 1080×1920, 61 đến 180 giây, một file cho YouTube Shorts và Facebook Reels (D-046); bản tiếng Việt cho TikTok nếu owner chọn video này (D-048). |
 | Khác video 04 | Tư liệu lưu trữ (ảnh lính và hầm), không phải tranh bảo tàng; chủ đề chiến tranh, giọng trung lập (D-051). |
 | Không làm | Nhạc nền; ảnh người bị giam hay người chết nhận ra được; từ miệt thị; con số 250 km; gọi hầm trong ảnh là địa đạo Củ Chi hay Sầu Đâu; nhắc hai quần đảo (D-022); tôn vinh bạo lực. |
@@ -26,11 +26,11 @@ Trạng thái: Met, Partly, Not yet, Waiting. Tách **1.1. Quy tắc cố địn
 ### 1.1. Quy tắc cố định của cả kênh (Channel-wide — áp dụng cho mọi video của `AMN-8`)
 | ID | Requirement (Chuẩn cố định của kênh) | Answers | Check | Status |
 | :--- | :--- | :--- | :--- | :--- |
-| PB-1 | Kịch bản tổng hợp ít nhất hai nguồn ngoài ảnh lưu trữ (một phía Việt, một phía Mỹ), có góc riêng; không câu nào chỉ diễn lại chú thích của ảnh | R-14, R-17, A10, C5 b, DS-2, CH-6 | So từng câu với bảng F-n | Met: bài báo Việt (SRC-311) và hồi ký Mỹ (SRC-308) ngoài chú thích; S-2 §9 |
-| PB-2 | Mỗi dữ kiện truy được về một dòng F-n có nguồn; điều chưa chắc ghi là chưa chắc hoặc bỏ | R-8, CH-7 | Bảng dữ kiện S-2 §1 | Met: F-1 đến F-10 (S-2 §1) |
-| PB-3 | Câu mở trong khoảng 2 giây đầu đặt một câu hỏi hoặc khoảng trống tò mò về vật trên khung hình lớn rõ cho điện thoại; không lặp kiểu câu mở của video liền trước | CR-43, KPI-1, DS-6 (PSY-4), R-16, AX-1 | Đọc câu mở, kiểm khung hình 0–2s; so với Video 01 & 02 | Partly: SC-1 mở bằng cái hố và câu hỏi; kiểm khung 0–2 giây sau khi dựng |
-| PB-4 | Dài trên 60 và dưới 180 giây; có một chỗ ngoặt ở giữa | KPI-2, C5 e, CH-8 | Đo file giọng & bản cuối | Partly: ước tính khoảng 82 giây gồm thẻ cuối; đo sau khi có giọng |
-| PB-5 | Có một bài học người xem áp dụng được ngoài video (ghi rõ là cách nhận biết của kênh) | O4, AC5, AX-7, CH-7 | Mục trong checklist | Met: SC-8 "ask who took it, and who isn't in the frame" |
+| PB-1 | Kịch bản tổng hợp ít nhất hai nguồn ngoài ảnh lưu trữ (một phía Việt, một phía Mỹ), có góc riêng; không câu nào chỉ diễn lại chú thích của ảnh | R-14, R-17, A10, C5 b, DS-2, CH-6 | So từng câu với bảng F-n | Partly: nguồn ngoài chú thích là bài báo Việt (SRC-311) và hồ sơ UNESCO (SRC-310, chỉ ở hook); chưa có nguồn thứ hai về chính hầm ở Đức Phổ; hồi ký Mỹ (SRC-308) đã bỏ khỏi lời đọc |
+| PB-2 | Mỗi dữ kiện truy được về một dòng F-n có nguồn; điều chưa chắc ghi là chưa chắc hoặc bỏ | R-8, CH-7 | Bảng dữ kiện S-2 §1 | Met: F-1 đến F-12 (S-2 §1) |
+| PB-3 | Câu mở trong khoảng 2 giây đầu đặt một câu hỏi hoặc khoảng trống tò mò về vật trên khung hình lớn rõ cho điện thoại; không lặp kiểu câu mở của video liền trước | CR-43, KPI-1, DS-6 (PSY-4), R-16, AX-1 | Đọc câu mở, kiểm khung hình 0–2s; so với Video 01 & 02 | Partly: hook 16 từ, mốc khoảng 7 giây là ước tính; đo sau khi có giọng |
+| PB-4 | Dài trên 60 và dưới 180 giây; có một chỗ ngoặt ở giữa | KPI-2, C5 e, CH-8 | Đo file giọng & bản cuối | Partly: ước tính khoảng 75 giây lời đọc + 4 giây thẻ; đo sau khi có giọng |
+| PB-5 | Có một bài học người xem áp dụng được ngoài video (ghi rõ là cách nhận biết của kênh) | O4, AC5, AX-7, CH-7 | Mục trong checklist | Met: Insight "None of them says who dug this hole" và câu hỏi SC-8 cho người xem áp dụng vào nơi mình sống |
 | PB-6 | Hình có chuyển động êm theo đường thẳng (`R.move()`), hòa hình mượt giữa các ảnh CC0 của hiện vật, không zoom lùi gây chóng mặt; không trình chiếu ảnh tĩnh | R-14, C5 b, AX-12, CH-8 | Bảng lời và hình S-2 §2; `segments.py` | Not yet |
 | PB-7 | Không có hình AI trông như ảnh chụp thật; khai báo AI và không giữ C2PA theo D-018, D-031, D-033 | C5 d, C5 e, R-6, AX-8, CH-9 | Kiểm từng hình; `grep -c -a c2pa` = 0 | Not yet |
 | PB-10 | Một file xuất cho YouTube Shorts và Facebook Reels (TikTok chỉ có bản tiếng Việt, D-048), không watermark hay logo; có `Publish-Pack.md` khớp quy tắc `AX` trên điện thoại | C5 e, C5 f, KPI-6, A8, CH-5 | `check_docs.py` (mục 7d) | Not yet |
@@ -46,7 +46,7 @@ Trạng thái: Met, Partly, Not yet, Waiting. Tách **1.1. Quy tắc cố địn
 | PB-20 | Khâu dựng thuê ngoài dự phòng khi không dựng bằng công cụ kênh | R-19, C1, C7, AC3 (D-021) | Editor-Brief §8 | Not yet |
 | PB-21 | Khác video liền trước (04) về cấu trúc cảnh, câu mở và chữ tiêu đề | R-14, R-17, C5 b (SRC-189), CH-7 | So với Video 04 | Met: khác video 04 về đề tài, cấu trúc và câu mở |
 | PB-22 | Không có đoạn nghe như kết thúc trước ~80% thời lượng, có một bản lề giữa bài | AX-2, KPI-2, CH-7 | Đọc kịch bản theo thứ tự | Met: không có câu nghe như kết thúc trước SC-8 |
-| PB-23 | Mỗi cảnh một ý chính, khoảng 40 từ trở xuống; ý thứ hai thì tách nhịp hình | AX-3, AX-5, KPI-2, CH-7 | Đếm từ từng SC (S-2 §2) | Met: mọi cảnh không quá 38 từ |
+| PB-23 | Mỗi cảnh một ý chính, khoảng 40 từ trở xuống; ý thứ hai thì tách nhịp hình | AX-3, AX-5, KPI-2, CH-7 | Đếm từ từng SC (S-2 §2) | Met: mọi cảnh không quá 33 từ |
 | PB-26 | Mỗi cảnh ghi tầng (S, C, I); áp dụng Lưỡi dao biên tập (D-036); câu kết quay về Insight | AX-11, AX-7, KPI-2, CH-7 | Đọc kịch bản S-2 §2 | Met: mỗi cảnh có tầng S, C, I, A; SC-7 là Insight |
 
 ### 1.2. Quy tắc theo loại tư liệu và riêng của Video 05 (`duc-pho-tunnel-1967`: không chép máy móc sang video khác)
@@ -54,18 +54,18 @@ Trạng thái: Met, Partly, Not yet, Waiting. Tách **1.1. Quy tắc cố địn
 | :--- | :--- | :--- | :--- | :--- |
 | PB-8 | **[Ranh giới dữ kiện]** Số đo của hầm chỉ nêu kèm "a Vietnamese newspaper reports" (SRC-311, ước lượng của báo); số đo của địa đạo Củ Chi (UNESCO, SRC-310) chỉ dùng để so và nói rõ đó là một nơi khác; không viết rằng hầm trong ảnh là hầm Sầu Đâu hay Củ Chi; không nêu số lính, số hầm hay số thương vong khi chưa có nguồn | R-14, R-17, CH-7 | Bảng F-n của S-2 | Met trong kịch bản: số đo kèm "the newspaper says"; không gọi hầm trong ảnh là Sầu Đâu hay Củ Chi; SC-6 nói ảnh không thấy hầm |
 | PB-9 | **[Đa dạng dạng chuyện]** Dạng chuyện "hai cách nhìn một nơi", khác dạng của video 01 đến 04 | R-16 | S-2 §2, so với video trước | Met: hai cách nhìn một nơi |
-| PB-24 | **[Hình chứng minh lời hứa]** Mỗi câu nói về hầm đi kèm hình thật của kho lưu trữ (ảnh 530613 và 17331470, cắt đúng chỗ có miệng hầm), không đồ họa vẽ lại cái hầm; nếu cần hình thứ ba thì dùng ảnh miền công cộng đã kiểm trang nguồn (D-047, D-051) | AX-6, CH-9 | S-2 §7 và bản dựng | Not yet |
+| PB-24 | **[Hình chứng minh lời hứa]** Mỗi câu nói về hầm đi kèm hình thật của kho lưu trữ (ảnh 530613 và 17331470, cắt đúng chỗ có miệng hầm), không đồ họa vẽ lại cái hầm; nếu cần hình thứ ba thì dùng ảnh miền công cộng đã kiểm trang nguồn (D-047, D-051) | AX-6, CH-9 | S-2 §7 và bản dựng | Partly: VA-01, VA-02 là hình thật của kho lưu trữ; hầm của bài báo không có ảnh được phép dùng nên SC-3, SC-5 là thẻ chữ và đồ họa có nhãn (không phải ảnh hầm thật) |
 | PB-27 | **[Loại tư liệu: ảnh màu ngang 3:2]** Ảnh 1.672 × 1.100 và 1.498 × 986 px phải đi vào khung dọc: lia theo đường thẳng, cận cảnh từ toàn cảnh, không cắt nhảy; giữ màu gốc; nếu cạnh dài dưới 1.000 px khi cắt cận thì không dùng làm cảnh chính | AX-12, CH-8, D-051 | `segments.py`; ảnh tờ | Not yet |
 | PB-28 | **[Âm thanh]** Bộ tiếng động chung của kênh (`CH-11`, D-039); không nhạc; không tiếng súng hay tiếng nổ | CH-11, D-039, D-051 | Kiểm hỗn hợp âm thanh | Not yet |
 | PB-29 | **[Nhạy cảm, D-051]** Giọng trung lập; không tôn vinh bạo lực; không ảnh người bị giam, người chết hay mặt nhận ra được ngoài hai ảnh đã duyệt; gọi các bên bằng tên trung tính (the US Army, the people of Đức Phổ) | D-051, D-022, CH-7, R-17 | Đọc kịch bản và xem từng khung | Met trong kịch bản: giọng trung lập, không tên lính, không ảnh người bị giam |
-| PB-30 | **[Hai phía]** Mỗi cảnh có hình Mỹ phải có ít nhất một cảnh phía Việt trong video (bài báo SRC-311) để không kể một phía; nêu rõ ai chụp, ai kể | D-051 mục 3.4, AX-8 | S-2 §2 | Met trong kịch bản: SC-3 đến SC-5 là phía Việt |
+| PB-30 | **[Hai phía]** Mỗi cảnh có hình Mỹ phải có ít nhất một cảnh phía Việt trong video (bài báo SRC-311) để không kể một phía; nêu rõ ai chụp, ai kể | D-051 mục 3.4, AX-8 | S-2 §2 | Met trong kịch bản: SC-3 và SC-5 là phía Việt (bài báo 2019); SC-3 nói rõ không nối với bức ảnh |
 
 ## 1b. Trải nghiệm người xem
 | AX | Ở đâu trong video này | PB | Đọc sau khi đăng |
 | :--- | :--- | :--- | :--- |
 | AX-1 | SC-1, 0 đến 7 giây: miệng hầm trong ảnh 1967, tên Củ Chi làm mốc quen thuộc và một câu hỏi ("who dug it, and why?") | PB-3, PB-24 | KPI-1 |
 | AX-2 | Câu hỏi mở ở SC-1 được trả lời ở giữa bài; không có đoạn nghe như kết thúc trước 80% | PB-22 | Biểu đồ giữ người xem |
-| AX-3 | Đổi nhịp: ảnh lính xuống hầm, lời kể người làng, ảnh lính ra khỏi hầm, miệng hầm 60–80 cm hôm nay (`TODO → De-risk phase`: số cảnh) | PB-6, PB-23 | Biểu đồ theo cảnh |
+| AX-3 | Đổi nhịp: ảnh lính xuống hầm, bài báo, ảnh lính ra khỏi hầm, miệng hầm 60–80 cm hôm nay (`TODO → De-risk phase`: số cảnh) | PB-6, PB-23 | Biểu đồ theo cảnh |
 | AX-4 | Cỡ thật: miệng hầm 60–80 cm đặt cạnh một người (đồ họa dẹt, ghi rõ ước lượng) | PB-8, PB-24 | KPI-4 |
 | AX-5 | Ngôi thứ hai, câu ngắn trò chuyện (D-034) | PB-23 | KPI-2 |
 | AX-6 | Điều lời nói hứa thì hình cho thấy | PB-24 | Kiểm trên bản dựng |
@@ -124,3 +124,4 @@ Trạng thái: Met, Partly, Not yet, Waiting. Tách **1.1. Quy tắc cố địn
 - **Giọng nói:** giọng AI của kênh theo D-025 (D-045 chỉ áp cho AMN-11); tên Việt nói bằng phiên âm thường ("Duk Faw"); owner muốn tự thu thì báo để đổi thẻ cuối.
 - Theo [D-041](../../../../Decisions/D-041_amn11-gate2-pass-to-derisk.md), các kiểm độc lập bằng trợ lý tạm ngưng; trợ lý tự kiểm hai lăng kính.
 - Bản tiếng Việt (D-048): owner chưa chọn video nguồn.
+- **Câu hỏi cho owner (từ kiểm độc lập vòng 1):** dòng thẻ cuối trong hướng dẫn dựng của dự án là "Narration: AI voice (from human-researched script)", còn chuẩn CH-9 chỉ là "Narration: AI voice". Kịch bản do trợ lý soạn rồi owner duyệt nên cụm "human-researched" chưa chắc đúng. Video 05 dùng dòng chuẩn của CH-9; quyết định cụm từ chung cho cả kênh là của owner.
