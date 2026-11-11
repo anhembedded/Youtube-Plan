@@ -1,0 +1,125 @@
+# vidkit — Đặc tả yêu cầu (SPEC)
+
+**Trạng thái:** v0.1, chờ owner duyệt. **Quyết định gốc:** [D-067](../../../Docs/Decisions/D-067_video-toolkit-vidkit-python.md).
+
+## At a glance
+- **Vấn đề:** mỗi video tự viết `segments.py` và dùng chung một `render_lib.py` không có test; dựng video 07 lộ nhiều lỗi mã (rung hình, chữ đục nền, rọi sáng lệch, khung gần đen, phụ đề cũ, đường dẫn Windows).
+- **Mục tiêu:** một bộ công cụ Python dựng video dọc 1080 × 1920 dùng được cho nhiều ngách, mỗi hiệu ứng là một class có tài liệu và test; thay `render_lib.py` sau mốc 5.
+- **Không làm:** giao diện đồ họa, tạo ảnh hay giọng bằng AI, đăng bài, thêm gói bên thứ ba, C++ (xem §5).
+- **Giới hạn:** chạy được trên Windows của owner và trên Linux; chỉ Pillow và ffmpeg như hiện nay; mọi giá trị tốc độ và dung sai đo ở mốc 1 rồi mới chốt.
+- **Xong khi:** mốc 1 chuyển video 07 sang vidkit mà khung hình trùng bản dựng 2026-11-11 trong dung sai đo được (VK-30); các mốc sau theo §4.
+- **Chờ:** owner duyệt đặc tả này.
+- **Tiếp theo:** thiết kế mỏng `DESIGN.md` (một trang), rồi mốc 1.
+
+## 1. Cách đọc đặc tả
+Mỗi yêu cầu `VK-nn` nêu một kết quả kiểm được, nguồn của nó (lỗi đã gặp, quy tắc của kênh hoặc công cụ khác) và cách kiểm. Đặc tả không nêu lớp hay hàm nào (đó là việc của thiết kế). Hiệu ứng `FX-nn` và mục `CK-nn` lấy từ [CH-15](../../../Docs/Niches/AMN-8_Museum-Object-Stories/Channel/Visual-Effects-Checklist.md); đặc tả này chỉ trỏ tới, không chép lại.
+
+## 2. Đối chiếu với công cụ dựng video khác
+Năm công cụ được xem để tìm tính năng cơ bản mà danh sách của D-067 còn thiếu. Kết quả tìm được chủ yếu là tóm tắt thứ cấp, tôi chưa mở tài liệu chính thức của từng công cụ, nên bảng chỉ dùng làm danh sách tính năng cần cân nhắc, không phải đánh giá chất lượng (xem dữ liệu ở SRC-333 đến SRC-337 trong [`Docs/README.md`](../../../Docs/README.md) §7).
+
+| Công cụ | Điều đáng học | Không lấy | Sinh ra | Nguồn |
+| :--- | :--- | :--- | :--- | :--- |
+| Remotion | Khung hình là hàm của số khung (CSS animation không chạy khi dựng); khai báo khổ khung, fps, thời lượng ở một chỗ; Sequence đặt theo thời gian, có tải trước; `interpolate` có kẹp và `spring`; dựng một ảnh tĩnh; tham số mặc định cho dữ liệu | Nền React và trình duyệt | VK-01, 02, 03, 08, 09, 34 | SRC-333 |
+| Editly | Mô tả dựng bằng dữ liệu (clip gồm các lớp xếp chồng); chuyển cảnh theo thư viện; tự đưa mọi clip về một khổ và fps | Chuyển cảnh GPU (khó cài ở một số máy) | VK-10, 36 | SRC-334 |
+| Manim | Cảnh chia đoạn; giá trị cập nhật theo thời gian; bộ nhớ đệm khi dựng lại; mức chất lượng nháp đến cao; hệ thống plugin | Mô hình đối tượng toán học | VK-11, 32, 33 | SRC-335 |
+| OpenTimelineIO | Mô hình dòng thời gian trung gian: track, clip, khoảng trống, chuyển cảnh, marker, metadata; tệp gốc chỉ được tham chiếu, không nhúng | Bộ chuyển đổi định dạng; hiệu ứng chưa được hỗ trợ | VK-35 | SRC-336 |
+| MoviePy 2 | Hiệu ứng là class áp bằng `with_effects`; mô-đun ghép lớp; hiệu ứng âm thanh (âm lượng, mờ dần) | Hiệu năng chậm khi phức tạp, tự viết lại nhiều thứ | VK-14, 24 | SRC-337 |
+
+## 3. Yêu cầu
+Cột Mốc ghi mốc đầu tiên cần yêu cầu đó (M1 đến M5, theo D-067) và mức: **B** bắt buộc, **N** nên có, **S** sau (chỉ chừa chỗ, làm khi có trường hợp thật).
+
+### 3.1. Lõi dựng hình (`core`)
+| ID | Yêu cầu | Nguồn | Cách kiểm | Mốc |
+| :--- | :--- | :--- | :--- | :--- |
+| VK-01 | Mỗi khung là hàm thuần của thời gian `t` và dữ liệu đầu vào; không giữ trạng thái chung giữa các khung. Dựng riêng khung `t` cho đúng từng byte như khung `t` trong lần dựng cả video | Remotion (SRC-333); `render_lib.py` đang giữ trạng thái chung `_PROT`, `_CTX` | Test: dựng khung 100 riêng và trong chuỗi, so byte | M1 · B |
+| VK-02 | Dựng được một khung hoặc một đoạn giây mà không dựng cả video (phục vụ xem từng giây, ảnh vàng) | Remotion ảnh tĩnh (SRC-333); owner cần xem từng giây | Lệnh dựng khung `t`; test chạy dưới vài giây | M1 · B |
+| VK-03 | Khổ khung, fps, thời lượng khai báo một chỗ: 1080 × 1920, 30 fps (hiện có trong `render_lib.py`); mọi lớp lấy từ đó | Remotion composition (SRC-333) | Test: đổi khai báo, mọi lớp đổi theo | M1 · B |
+| VK-04 | Di chuyển, phóng, xoay dùng phép biến đổi affine với tham số số thực; không làm tròn vị trí giữa các khung | Hình rung ở cảnh 7 video 07 (D-067 §1) | Test: ảnh trôi 0,1 điểm ảnh mỗi khung, sai số vị trí tâm giữa hai khung liền nhau dưới dung sai (đo ở M1) | M1 · B |
+| VK-05 | Lớp có độ trong suốt (chữ, thẻ, bóng) vẽ trên lớp trong suốt riêng rồi mới ghép; ghép lên nền đục không để lỗ | Chữ "2,000+" mờ bóng; chữ nửa trong suốt đục nền (D-067 §1) | Test: ghép chữ lên nền đục, alpha kết quả là 255 mọi nơi, điểm ảnh ngoài chữ không đổi | M1 · B |
+| VK-06 | Một camera (các khóa thời gian) dùng chung cho mọi lớp cần thẳng hàng (ảnh, rọi sáng, chú thích) | Rọi sáng lệch vị trí (D-067 §1) | Test: vùng sáng luôn chứa hộp mục tiêu ở mọi khung | M1 · B |
+| VK-07 | Khoảng đệm quanh ảnh lấy đúng màu nền của ảnh hiện vật (xám của ảnh màu, trắng của ảnh đen trắng) | Owner, video 07: *"sao ko chọn màu nền giống màu nền hiện vật"* | Test: điểm ảnh khoảng đệm bằng màu nền ghi cho ảnh | M1 · B |
+| VK-08 | Vùng an toàn và dải phụ đề khai báo một chỗ (hiện `SAFE_L`, `SAFE_R`, `SUB_BOTTOM`, `SUB_SIZE` trong `render_lib.py`); lúc lint báo lớp chữ, dòng nguồn, thẻ chồng lên nhau hoặc lên phụ đề | Dòng nguồn bị phụ đề che ở cảnh 7; `TX-7` | Test: hai hộp chữ chồng nhau bị báo kèm tên cảnh và giây | M1 · B |
+| VK-09 | Có thư viện làm mượt và nội suy: easing, nội suy có kẹp giá trị, và chuyển động kiểu lò xo | Remotion `interpolate` và `spring` (SRC-333); hiện `ease` và `lerp` | Test: giá trị tại đầu, cuối, ngoài khoảng đúng kỳ vọng | M1 · N |
+| VK-10 | Cảnh (scene) có thời lượng và độ lệch; cảnh lồng được cảnh; mốc thời gian lấy từ phụ đề hoặc giọng (như `at(phrase)`), không ghi cứng số giây | Remotion Sequence, OpenTimelineIO nested stack (SRC-333, SRC-336); `render_lib.at` | Test: đổi giọng dài ra, cảnh và hiệu ứng dịch theo | M1 · B |
+| VK-11 | Chuyển cảnh là thành phần mở rộng được: chéo, mở mềm, quét; có tham số và thư viện đăng ký thêm | Editly chuyển cảnh theo thư viện (SRC-334); owner: chuyển cảnh mềm hơn | Test: mỗi chuyển cảnh có ảnh vàng; màu mở mềm luôn trên ngưỡng khung đen (độ sáng 26/255) | M1 · B |
+| VK-12 | Dựng tất định: cùng dữ liệu cho cùng khung hình trên Windows và Linux, trong dung sai đo ở M1 (font và làm mịn có thể lệch chút) | Cần cho ảnh vàng; owner dựng trên Windows | Test: khung mẫu từ hai hệ điều hành, độ lệch trung bình dưới dung sai | M1 · B |
+
+### 3.2. Hiệu ứng (`fx`)
+| ID | Yêu cầu | Nguồn | Cách kiểm | Mốc |
+| :--- | :--- | :--- | :--- | :--- |
+| VK-13 | Mỗi hiệu ứng `FX-01` đến `FX-10` là một class có tham số, docstring, ví dụ chạy được và ảnh vàng; tên class ghi `FX-nn` | CH-15 (danh mục hiệu ứng) | Test: đủ mười class, mỗi class có ảnh vàng | M1 · B |
+| VK-14 | Thêm hiệu ứng mới là thêm một class và đăng ký, không sửa lõi | MoviePy hiệu ứng là class (SRC-337); Manim plugin (SRC-335) | Test: ví dụ trong tài liệu thêm một hiệu ứng giả và dùng được | M1 · B |
+| VK-15 | Mỗi hiệu ứng khai báo mình có chuyển động hay không; lint báo mọi đoạn đứng yên quá 2,5 đến 3 giây (trừ thẻ cuối đánh dấu có chủ ý) | CH-15 quy tắc chống đóng băng; `MO-10` | Test: dòng thời gian có ảnh tĩnh 4 giây bị báo | M1 · B |
+| VK-16 | Mỗi lớp ảnh bắt buộc có dòng nguồn trên màn hình; thiếu thì lỗi trước khi dựng | CH-9 mục 7; `PB-35` của video 07 | Test: lớp ảnh không có nguồn thì dừng, nêu cảnh | M1 · B |
+| VK-17 | Bản đồ không vẽ biên giới quốc gia, không có Hoàng Sa, Trường Sa; ranh giới tỉnh chỉ vẽ với tỉnh khác của Việt Nam | D-022 | Test: cấu hình có biên giới quốc gia bị từ chối | M4 · B |
+
+### 3.3. Tài nguyên (`assets`)
+| ID | Yêu cầu | Nguồn | Cách kiểm | Mốc |
+| :--- | :--- | :--- | :--- | :--- |
+| VK-18 | Tìm font từ thư mục `Docs/Resources/Fonts` của repo trên mọi hệ điều hành; thiếu thì báo đường dẫn đã tìm | Lỗi dựng trên Windows của owner (không thấy Be Vietnam Pro) | Test: chạy từ thư mục lạ vẫn thấy font; thiếu font cho lỗi nêu đường dẫn | M1 · B |
+| VK-19 | Nạp ảnh ghi kích thước và màu nền; từ chối tệp lớn hơn 50 MiB; giữ ảnh đã nạp hoặc đã đổi cỡ trong một lần dựng | D-028 | Test: tệp 51 MiB bị từ chối | M1 · N |
+| VK-20 | Sổ tài sản `VA-nn` đọc từ mục 7 của kịch bản: kiểm tệp tồn tại, ID khớp, nguồn và giấy phép đã ghi | Quy tắc `VA-nn` trong tài liệu dự án; OpenTimelineIO tham chiếu tệp, không nhúng (SRC-336) | Test: tài sản thiếu tệp hay thiếu giấy phép bị báo | M3 · B |
+
+### 3.4. Âm thanh (`audio`)
+| ID | Yêu cầu | Nguồn | Cách kiểm | Mốc |
+| :--- | :--- | :--- | :--- | :--- |
+| VK-21 | Cắt giọng theo câu rồi nối lại với khoảng nghỉ chọn được (giữa câu, giữa cảnh, trước câu cuối, đầu bài); lời, giọng, ngữ điệu từng câu giữ nguyên; có thể bỏ câu theo số thứ tự | `retime_voice.py` đã làm cho video 07 | Test trên tín hiệu tổng hợp: thời lượng bằng tổng đoạn và khoảng nghỉ | M2 · B |
+| VK-22 | Không đoạn nào bị câm sau khi cắt (lỗi cắt bằng seek đầu ra làm câm đoạn sau) | Lỗi `retime_voice.py` bản đầu | Test: mức âm RMS của từng đoạn trên ngưỡng | M2 · B |
+| VK-23 | Trộn nhạc nền dưới giọng −26 đến −30 dB, tiếng động theo ID `SFX-nn`; chuẩn hóa khoảng −14 LUFS, đỉnh thật không quá −1,5 dBTP | CH-11; hằng `LOUD_*` trong `render_lib.py` | Test: bản trộn mẫu đo trong khoảng cho phép | M2 · B |
+| VK-24 | Phụ đề SRT sinh từ giọng và kịch bản, tự làm lại khi cũ hơn giọng hoặc kịch bản; số từ lệch thì lỗi. Chừa chỗ cho kiểu phụ đề tô sáng từng từ | Lỗi phụ đề cũ ở video 07; Remotion captions (SRC-333) | Test: cắt một câu thì phụ đề được làm lại; kiểu tô từng từ để mốc S | M2 · B (tô từ: S) |
+| VK-25 | Cắt, chỉnh âm lượng và tốc độ từng clip âm thanh theo cảnh | Remotion `Audio` (SRC-333); MoviePy hiệu ứng âm thanh (SRC-337) | Test: clip chỉnh âm lượng đúng dB | M2 · N |
+
+### 3.5. Kiểm chất lượng (`qa`)
+| ID | Yêu cầu | Nguồn | Cách kiểm | Mốc |
+| :--- | :--- | :--- | :--- | :--- |
+| VK-26 | Các dòng kiểm giữ nguyên ID của bộ kiểm hiện nay: `VI-1` khung đen, `VI-2` hình đứng yên, `MO-8`, `MO-10`, `AU-1`, `AU-4`, `TX-1` đến `TX-3` | review-video, `probe.py` | Test: so kết quả với `probe.py` trên cùng video | M2 · B |
+| VK-27 | Tờ ghép từng giây: ô 270 điểm ảnh, 4 cột, 12 ô mỗi tờ, nhãn giây | review-video (owner: *"từng giây luôn cho tôi"*) | Test: video 73 giây ra 7 tờ đủ ô | M2 · B |
+| VK-28 | Lint dòng thời gian chạy trước khi dựng, báo lỗi trong vài giây: đứng yên quá lâu, thiếu dòng nguồn, chồng chữ, khoảng sáng quá thấp ở mở mềm | Các lỗi video 07 | Test: mỗi lỗi có một dòng thời gian mẫu bị bắt | M2 · B |
+| VK-29 | Ảnh vàng có dung sai ghi rõ; cập nhật ảnh vàng cần ghi lý do trong cùng commit | Bất biến "chỉ siết, không nới" (hiến pháp của dự án) | Test: ảnh vàng lệch quá dung sai thì fail | M1 · B |
+| VK-30 | Chuyển video 07 sang vidkit không đổi hình: các khung mẫu (mỗi giây) khớp bản dựng 2026-11-11 trong dung sai | D-067 mốc 1 | Test: so từng giây với khung lưu từ bản dựng đó | M1 · B |
+
+### 3.5b. Quy trình dựng (`project`)
+| ID | Yêu cầu | Nguồn | Cách kiểm | Mốc |
+| :--- | :--- | :--- | :--- | :--- |
+| VK-31 | Quy trình sáu bước của D-056; manifest giản đồ 1, đường dẫn ghi bằng `/`; lỗi khi giọng, phụ đề hoặc kịch bản mới hơn manifest; manifest mang số phiên bản giản đồ | D-056; lỗi đường dẫn Windows ở video 06 | Test: manifest viết trên Windows đọc được trên Linux | M3 · B |
+| VK-32 | Hai mức chất lượng (nháp, cuối); báo tiến độ và thời gian từng bước; dựng song song nhiều khung vì khung là hàm thuần (VK-01). Không đặt mục tiêu tốc độ trước khi đo | Manim mức chất lượng (SRC-335); hai bản dựng hiện mất khoảng 6 phút, owner phải chờ | Test: nháp nhanh hơn cuối; số khung hai chế độ bằng nhau; đo thời gian ghi vào `Results` mỗi mốc | M3 · N |
+| VK-33 | Bộ nhớ đệm: chỉ dựng lại cảnh có mã hay dữ liệu đổi (khóa là băm của đầu vào). Chỉ làm khi đo thấy dựng lại quá chậm | Manim bộ nhớ đệm (SRC-335); bất biến "không thêm công cụ khi chưa có lý do đo được" | Test: sửa một cảnh chỉ dựng lại cảnh đó | M3 · S |
+| VK-34 | Chạy được và test được trên Windows và Linux; đường dẫn, mã hóa tệp, lệnh gọi ffmpeg không phụ thuộc hệ điều hành | D-067 §3 | Test chạy ở cả hai hệ điều hành | M1 · B |
+| VK-35 | Xuất dòng thời gian ra tệp mô tả (JSON, mô hình track, clip, marker, metadata, tham chiếu tệp) cho người dựng thuê ngoài; chuyển sang định dạng chuẩn như OpenTimelineIO chỉ khi có người dùng thật | R-19; OpenTimelineIO (SRC-336) | Test: tệp xuất đọc lại ra đúng dòng thời gian | M3 · S |
+
+### 3.6. Ngách và tình huống mẫu (`niche`, ví dụ)
+| ID | Yêu cầu | Nguồn | Cách kiểm | Mốc |
+| :--- | :--- | :--- | :--- | :--- |
+| VK-36 | Hồ sơ ngách là dữ liệu: bảng màu, font, vùng an toàn, thẻ cuối, bộ tiếng động, lời kêu gọi; hồ sơ AMN-8 tái hiện đúng diện mạo hiện nay | D-067 §3; Remotion tham số mặc định (SRC-333) | Test: đổi hồ sơ ngách, màu và font đổi theo mà không sửa hiệu ứng | M4 · B |
+| VK-37 | Tình huống mẫu: hiện vật đơn, so sánh hai hiện vật, bản đồ có đường đi, ảnh tư liệu, mốc thời gian; mỗi cái là hàm nhận dữ liệu và trả về cảnh, có ví dụ chạy và test | Video 06 và 07; Editly clip gồm lớp (SRC-334) | Test: mỗi ví dụ dựng ra video ngắn không bị lint | M4 · B |
+| VK-38 | Cùng một dòng thời gian cho hai ngôn ngữ: chỉ đổi dữ liệu (chữ, giọng, phụ đề); lệch thời lượng giọng thì cảnh co giãn theo | Hai bản EN và VI của video 07 | Test: cùng cảnh dựng hai ngôn ngữ, lint đều qua | M4 · B |
+| VK-39 | Khai báo cảnh bằng tệp dữ liệu (JSON) bên cạnh API Python; chỉ chừa chỗ, làm khi có người dùng không viết Python | Editly mô tả bằng dữ liệu (SRC-334) | Chưa kiểm (mốc S) | M4 · S |
+
+### 3.7. Chung
+| ID | Yêu cầu | Nguồn | Cách kiểm | Mốc |
+| :--- | :--- | :--- | :--- | :--- |
+| VK-40 | Mọi lớp công khai có docstring và ví dụ chạy được; thiếu thì test fail | D-067 §3 | Test quét lớp công khai | M1 · B |
+| VK-41 | Test dùng `unittest` có sẵn trong Python, không thêm gói; guard chạy test trước khi cho commit; thời gian chạy test đo ở M1 | D-067 §3; thêm gói là việc chọn công cụ, owner quyết | Guard fail khi test fail | M1 · B |
+| VK-42 | Thông báo lỗi nêu tệp, cảnh, giây gây lỗi và cách sửa | Lỗi "SRT words differ at word 178" khó hiểu khi gặp | Test: ba lỗi thường gặp có thông báo đủ ba thông tin | M1 · N |
+
+## 4. Mốc và yêu cầu
+| Mốc | Phạm vi | Yêu cầu bắt buộc | Xong khi |
+| :--- | :--- | :--- | :--- |
+| M1 | `core`, `fx`, tài nguyên cơ bản | VK-01 đến 08, 10 đến 16, 18, 29, 30, 34, 40, 41 | VK-30: video 07 qua vidkit trùng bản 2026-11-11 trong dung sai; guard chạy test |
+| M2 | `audio`, `qa` | VK-21 đến 24, 26 đến 28 | Bộ kiểm cũ và mới cho cùng kết quả trên video 07 |
+| M3 | `project` | VK-20, 31 | Dựng video 07 bằng một lệnh, manifest đúng giản đồ |
+| M4 | `niche`, tình huống mẫu | VK-17, 36 đến 38 | Hồ sơ AMN-8 và năm tình huống mẫu có test |
+| M5 | Video 06 và tài liệu | Toàn bộ yêu cầu B còn lại | Video 06 dựng lại bằng vidkit; `render_lib.py` có thể gỡ |
+
+Mục N (nên có) làm khi mốc của nó còn chỗ; mục S (sau) không làm cho tới khi có trường hợp thật và được ghi quyết định riêng.
+
+## 5. Ngoài phạm vi
+- Giao diện đồ họa xem trước (Remotion Studio, SRC-333): đã có dựng một khung (VK-02) và tờ ghép từng giây (VK-27).
+- Tạo ảnh, giọng, nhạc bằng AI; đăng bài; đọc số liệu kênh.
+- Thư viện bên thứ ba thay Pillow và ffmpeg (MoviePy, Editly, Remotion): thêm công cụ là việc owner quyết (Tier C của dự án) và chỉ cân nhắc khi đo được cái cản.
+- Chuyển cảnh GPU (Editly cần `headless-gl`, khó cài ở một số máy, SRC-334).
+- C++: chỉ cân nhắc cho hàm đo được là chỗ chậm (D-067 §3 mục 5).
+
+## 6. Chờ và tiếp theo
+- **Chờ owner:** duyệt đặc tả; chọn ngôn ngữ của tên và docstring trong mã (đề xuất tiếng Anh, đặc tả giữ tiếng Việt).
+- **Tiếp theo:** `DESIGN.md` một trang (ranh giới giữa các lớp, quy tắc phụ thuộc một chiều), rồi mốc 1.
