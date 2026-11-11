@@ -26,7 +26,7 @@ Phép thử đầu tiên của hướng 3: chủ đề Việt Nam thời chiến
 | `Docs/Niches/AMN-8_Museum-Object-Stories/Videos/duc-pho-tunnel-1967/` | Thư mục video 05 |
 
 ## Resume (optional; while unfinished)
-- **Last verified (2026-11-11):** S-2 bản 0.9 và bản Việt 0.6 sau biên tập lời kể (D-055: máy rà `check_narration.py`, `edit-narration`) và vòng 1 kiểm độc lập của chu kỳ mới (1 chặn, 4 cao, đã sửa; lời kể 1973 bỏ); `strip_voice_tags.py`, `check_vi.py`, `check_docs.py` đạt.
-- **Unchecked:** vòng 2 kiểm độc lập phần đổi; owner đọc to cả hai bản và đánh dấu câu (D-055), rồi duyệt (tiêu chí 2); tiêu chí 3, 4; `VA-04` bỏ khỏi bản dựng.
-- **Blocker:** chờ vòng 2 kiểm độc lập rồi owner đọc to. Câu hỏi mở cho owner: cụm "human-researched script" trên thẻ cuối (Pilot-Brief §3).
-- **Next action:** chạy vòng 2; gửi owner hai bản để đọc to; ghi số phút và số câu bị đánh dấu ở Results §1; sửa các câu đó; owner duyệt; rồi `examples/amn8-05/segments.py`, dựng mẫu, giọng AI (D-025), SRT, bản cuối, `review-video`, Publish-Pack với bình luận nguồn (D-053).
+- **Last verified (2026-11-11):** owner đọc to và duyệt kịch bản bản 0.12 và bản Việt 0.9 (D-053, D-055); `examples/amn8-05/segments.py` (7 cảnh, SC-4 bỏ) `check` đạt (không chữ trên vùng bảo vệ, không cắt vào cận cảnh); bản ghép không tiếng 84,0 giây, 14,5 MB, không khung đen, không đứng hình quá 2,5 giây trừ thẻ cuối; đã gửi owner xem (2026-11-11).
+- **Unchecked:** owner xem bản mẫu trên điện thoại; số phút đọc kịch bản của owner (Results §1); owner tạo giọng AI từ khối §4 của S-2 (D-025); tiêu chí 3, 4.
+- **Blocker:** chờ owner: xem bản mẫu, tạo giọng, báo số phút.
+- **Next action:** sửa theo góp ý của owner về bản mẫu; khi có file giọng: `make_srt.py`, bản cuối (`final=`, `tail=4`), chạy bộ kiểm bản dựng (`review-video`), rồi Publish-Pack với bình luận nguồn (D-053) và `Publish-Pack_vi.md` khi owner chọn đăng bản Việt (D-048).

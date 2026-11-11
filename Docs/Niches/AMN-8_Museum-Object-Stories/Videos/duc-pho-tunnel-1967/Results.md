@@ -25,6 +25,7 @@ Chỉ ghi số đo thật; ước tính ghi rõ là ước tính.
 | Khâu | Phút | Ghi chú |
 | :--- | :--- | :--- |
 | Tìm nguồn phía Việt và ảnh thứ hai | Chưa ghi | Sẽ ghi khi có số đo |
+| Viết kế hoạch dựng `segments.py`, sửa khung, dựng mẫu 7 cảnh và bản ghép không tiếng 84 giây | khoảng 45 | Máy chạy, ước tính theo thời gian lệnh: `check` mỗi lần khoảng 37 giây, ảnh tờ mỗi cảnh khoảng 20 đến 60 giây, ghép đủ khoảng 4 phút; bản mẫu 84,0 giây, 14,5 MB, 1080 × 1920, BT.709 (đo), không khung đen, không đứng hình quá 2,5 giây trừ thẻ cuối 3,4 giây (đo) |
 
 ## 3. Số liệu sau 7 ngày (KPI-1 đến KPI-4)
 TODO → De-risk phase: ghi theo quy trình đọc số liệu kênh sau 7 ngày đăng; câu mời bình luận tinh tế (D-054).
