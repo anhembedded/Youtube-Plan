@@ -50,8 +50,8 @@ Dữ kiện F-n có nói trong lời đọc mà không vào bình luận: {F-n: 
 {1-2 sentence hook/summary}
 
 Image: a real photograph (CC0) of {Object Title}, {Country/Period, Date}, {Museum Name}, {Accession Number}, {Direct Object URL}
-Script: written by this channel from the sources below. Maps and on-screen text: made by this channel.
-Narration: AI voice (synthetic).
+Script: written and fact-checked by the Objects of Asia team from the sources below. Maps and on-screen text: made by the team.
+Narration: AI voice.
 
 Sources:
 1. {Source 1}
@@ -99,7 +99,7 @@ Spotted an error? Reply here — we correct it and note the change.
 ```text
 {Single punchy line <= 90 chars that fits before ...more}
 
-Image: real photograph (CC0), {Object Title}, {Museum Name}, {Accession Number}. Script & maps: made by this channel from historical sources. Narration: AI voice. #{Tag1} #{Tag2} #museum #arthistory
+Image: real photograph (CC0), {Object Title}, {Museum Name}, {Accession Number}. Script & fact-check: Objects of Asia team. Narration: AI voice. #{Tag1} #{Tag2} #museum #arthistory
 ```
 
 ### 2.2. Các ô chọn trên TikTok (`CH-5`)
@@ -128,7 +128,7 @@ Spotted an error? Reply here — we correct it and note the change.
 ```text
 {Single punchy line <= 90 chars that fits before ...more}
 
-Image: real photograph (CC0), {Object Title}, {Museum Name}, {Accession Number}. Script & maps: made by this channel from historical sources. Narration: AI voice (synthetic). #{Tag1} #{Tag2} #museum #arthistory
+Image: real photograph (CC0), {Object Title}, {Museum Name}, {Accession Number}. Script & fact-check: Objects of Asia team. Narration: AI voice. #{Tag1} #{Tag2} #museum #arthistory
 ```
 
 ### 3.2. Các ô chọn trên Facebook Reels (`CH-5`, `D-031`)

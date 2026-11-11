@@ -114,7 +114,7 @@ Matching asks whether the picture is the one the sentence names. Reasonableness 
 ## 9. Policy and trust (PO)
 | ID | Check | Pass |
 | :--- | :--- | :--- |
-| PO-1 | Five trust signals (`CH-9`, D-033) | top-right "real photograph" line in the first 2–3 s; end card ≥ 3 s with object, place, date, museum and "Narration: AI voice" at ≥ 40 px above y 1300; the other three live in the description and channel page |
+| PO-1 | Five trust signals (`CH-9`, D-033) | top-right "real photograph" line in the first 2–3 s; end card ≥ 3 s with object, place, date, museum, `"Script & fact-check: Objects of Asia team"` (VI: `"Kịch bản & kiểm chứng: Objects of Asia"`) and `"Narration: AI voice"` (VI: `"Giọng đọc: AI"`) at ≥ 40 px above y 1300; the other three live in the description and channel page |
 | PO-2 | Claims | no "no AI", no "Verified" badge, no museum logo (D-033) |
 | PO-3 | Audio rights | voice and effects only from the approved sources (`CH-11`) |
 | PO-4 | Reused-content risk | this cut differs from the last in hook type, structure and wording (PB-21; SRC-189, SRC-228) |

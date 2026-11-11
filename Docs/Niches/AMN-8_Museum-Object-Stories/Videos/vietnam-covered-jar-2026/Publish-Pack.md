@@ -35,8 +35,8 @@ Wait—Is This "Chinese" Jar Actually Vietnamese?
 Acquired at a Bangkok flea market by 1950, a blue-and-white jar that looks Chinese turns out to be 16th- or 17th-century Vietnamese export stoneware—revealed by its unglazed neck, iron-brown foot wash, and lively brushwork.
 
 Image: real photographs (CC0) of Covered Jar, Vietnam, 1500s–1600s, stoneware with blue and white decoration, The Cleveland Museum of Art, 1998.285 (https://clevelandart.org/art/1998.285); Ming comparison jar, China, 1522–66, CMA 1917.13 (CC0); Chu Dau vase, National Museum of Vietnamese History (CC0); Cu Lao Cham shipwreck ceramic dish (CC0); archival Bangkok street scene, 1948 (Public Domain).
-Script: written by this channel from the sources below. Maps and on-screen text: made by this channel.
-Narration: AI voice (synthetic).
+Script: written and fact-checked by the Objects of Asia team from the sources below. Maps and on-screen text: made by the team.
+Narration: AI voice.
 
 Sources:
 1. The Cleveland Museum of Art — Covered Jar (1998.285, 1998.285.a, 1998.285.b) & Ming Jar (1917.13)
@@ -84,7 +84,7 @@ Sources: Cleveland Museum of Art (1998.285), V&A London (FE.10:1, 2-1987), Minne
 ```text
 Acquired in Bangkok by 1950—and it wasn't Chinese after all.
 
-Image: real photograph (CC0), Covered Jar, The Cleveland Museum of Art, 1998.285. Script & maps: made by this channel from museum sources. Narration: AI voice (synthetic). #vietnam #ceramics #museum #arthistory
+Image: real photograph (CC0), Covered Jar, The Cleveland Museum of Art, 1998.285. Script & fact-check: Objects of Asia team. Narration: AI voice. #vietnam #ceramics #museum #arthistory
 ```
 
 ### 2.2. Các ô chọn trên Facebook Reels (`CH-5`, `D-031`)

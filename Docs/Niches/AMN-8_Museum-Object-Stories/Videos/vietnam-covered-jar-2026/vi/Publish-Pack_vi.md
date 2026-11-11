@@ -17,7 +17,7 @@
 ```text
 Mua ở chợ trời Bangkok chậm nhất năm 1950—nhưng là gốm Việt Nam.
 
-Ảnh chụp thật (CC0): Covered Jar, Vietnam (1500s–1600s), The Cleveland Museum of Art, 1998.285 (https://clevelandart.org/art/1998.285); tư liệu đối chứng CC0 & Public Domain. Kịch bản & bản đồ do kênh thực hiện từ nguồn bảo tàng (Cleveland, V&A London, MIA, Natural Earth). Lời đọc: Giọng đọc AI (tổng hợp). #gomviet #lichsu #baotang #artstory
+Ảnh chụp thật (CC0): Covered Jar, Vietnam (1500s–1600s), The Cleveland Museum of Art, 1998.285 (https://clevelandart.org/art/1998.285); tư liệu đối chứng CC0 & Public Domain. Kịch bản & kiểm chứng thông tin: Đội ngũ Objects of Asia; bản đồ thực hiện từ nguồn bảo tàng (Cleveland, V&A London, MIA, Natural Earth). Giọng đọc: AI. #gomviet #lichsu #baotang #artstory
 ```
 
 ### 1.2. Các ô chọn trên TikTok (`CH-5`, `D-031`)

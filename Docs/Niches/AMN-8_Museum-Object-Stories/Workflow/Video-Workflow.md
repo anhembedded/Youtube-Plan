@@ -47,8 +47,8 @@ Kể chuyện trò chuyện ấm áp, viết cho tai (*"Nghiên cứu nghiêm t�
 
 ## 2a. Dấu hiệu tin cậy (mọi video từ video 02, D-033)
 - 2 đến 3 giây đầu, góc trên bên phải: "Real museum photograph · [bảo tàng]".
-- 3 giây cuối: thẻ hiện vật theo dạng ghi nguồn của bảo tàng (tên, niên đại, chất liệu, kích thước, bảo tàng, số hiệu) và "Narration: AI voice".
-- Mô tả mở đầu bằng khối minh bạch: ảnh thật và số hiệu; kịch bản do kênh viết; bản đồ và chữ do kênh làm; "Narration: AI voice (synthetic)"; nguồn đánh số.
+- 3–4 giây cuối: thẻ hiện vật theo dạng ghi nguồn của bảo tàng (tên, niên đại, chất liệu, kích thước, bảo tàng, số hiệu), tác giả & kiểm chứng (`"Script & fact-check: Objects of Asia team"` / tiếng Việt `"Kịch bản & kiểm chứng: Objects of Asia"`) và giọng đọc (`"Narration: AI voice"` / tiếng Việt `"Giọng đọc: AI"`, tránh từ `"tổng hợp"`).
+- Mô tả mở đầu bằng khối minh bạch: ảnh thật và số hiệu; kịch bản và kiểm chứng thông tin do đội ngũ Objects of Asia thực hiện; bản đồ và chữ do nhóm làm; `"Narration: AI voice"` / `"Giọng đọc: AI"`; nguồn đánh số.
 - Owner ghim một bình luận có nguồn và đường báo lỗi; trang giới thiệu kênh có mục "How we make these videos".
 - Bản cuối không mang C2PA của file giọng (kiểm: `grep -c -a c2pa` trên bản cuối ra 0); kênh tự khai báo bằng chữ.
 - Không viết "no AI", không huy hiệu "Verified", không logo hay chữ "official" của bảo tàng (bản chính thức `CH-9`: [Biên tập & Tin cậy](../Channel/Editorial-and-Trust.md); nghiên cứu gốc: [Dấu hiệu tin cậy](../Research/Trust-Signals.md)).
