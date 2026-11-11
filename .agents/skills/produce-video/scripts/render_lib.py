@@ -344,7 +344,7 @@ def _show(img, left, top, cw, w, h):
         key = id(img); pad = _PAD.get(key)
         if not pad or pad[0] < px or pad[1] < py:
             mx, my = int(px // 256 + 1) * 256, int(py // 256 + 1) * 256
-            big = Image.new('RGB', (IW + 2 * mx, IH + 2 * my), BG); big.paste(img, (mx, my)); pad = _PAD[key] = (mx, my, big)
+            big = Image.new('RGB', (IW + 2 * mx, IH + 2 * my), getattr(orig_img, 'bg', BG)); big.paste(img, (mx, my)); pad = _PAD[key] = (mx, my, big)   # an image may carry bg: the colour of its own backdrop (owner, video 07)
         img_src, left, top = pad[2], left + pad[0], top + pad[1]
     else: img_src = img
     res = img_src.resize((w, h), Image.LANCZOS, box=(left, top, left + cw, top + chh))

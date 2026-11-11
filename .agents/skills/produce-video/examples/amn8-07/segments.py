@@ -29,6 +29,8 @@ MAP = IMG('VA-03_map-thanh-hoa_vi.jpg' if VI else 'VA-03_map-thanh-hoa.jpg')   #
 MAP_W = IMG('VA-03_map-thanh-hoa_wide_vi.jpg' if VI else 'VA-03_map-thanh-hoa_wide.jpg')
 DRUM = IMG('VA-08_dong-son-miniature-drum-met-2000.284.57.jpg')   # 3402 x 2560, another Dong Son bronze of the Met (2000.284.57)
 for _i in (SW, OLD, CN, DRUM): _i.orient_from_wide = True
+SW.bg = (140, 137, 138)       # the frame around a wide view takes the colour of the photograph's own backdrop (owner, 2026-11-11)
+OLD.bg = (243, 243, 243)
 
 SRC_01 = tr('Image: The Metropolitan Museum of Art · 2000.139', 'Ảnh: The Metropolitan Museum of Art · 2000.139')
 SRC_02 = tr('Image: The Metropolitan Museum of Art · 2000.139 (archive photo)', 'Ảnh: The Metropolitan Museum of Art · 2000.139 (ảnh tư liệu)')
