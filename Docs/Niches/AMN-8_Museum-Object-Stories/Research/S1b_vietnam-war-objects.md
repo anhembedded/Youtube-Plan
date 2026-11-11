@@ -76,3 +76,6 @@ Trang UNESCO về địa đạo Củ Chi (SRC-310, nguồn phía Việt Nam) đ�
 
 ### 5.5 Đối chiếu catalog NARA (2026-11-11)
 Owner lưu hai trang catalog gốc và hai ảnh vào thư mục video 05 (SRC-313, SRC-314): quyền ảnh "Unrestricted" đã xác nhận. Hiệu chỉnh cho 5.1 và 5.4: ảnh NAID 17331470 chỉ cho thấy lính đi trên lối mòn, không thấy hầm (chú thích nói họ vừa ra khỏi hầm); ảnh NAID 530613 đúng cảnh lính xuống hầm nhưng chỉ 600 × 600 px.
+
+### 5.6 Hướng 1 đã làm (2026-11-11)
+Thêm hai ảnh cho video 05 ở thư mục video: ảnh 530613 bản 1.672 × 1.100 px (SRC-315) và ảnh miệng hầm Tam giác Sắt 111-CC-44868, 1.055 × 694 px, ghi rõ không phải Đức Phổ (SRC-316). Chưa tìm được ảnh miệng hầm miền công cộng chụp đúng ở Quảng Ngãi.
