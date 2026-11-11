@@ -132,7 +132,7 @@ Các cơ chế ở §4.7 chỉ trả lời "ngách có người xem không". B�
 | AX-2 | Một câu hỏi để ngỏ được giữ tới phần trả lời; không có đoạn nghe như kết thúc trước khoảng 80% thời lượng | PSY-4; nhận xét biên tập video 02 (SRC-234) | Biểu đồ giữ người xem quanh từng cảnh (Results §3a) |
 | AX-3 | Cứ khoảng 15 đến 20 giây có một điều mới: một phát hiện, một góc nhìn khác, một không gian hình khác | Assumption: chưa có nghiên cứu cho video bảo tàng ngắn; PSY-2 (nhờn khi lặp) | Biểu đồ giữ người xem theo cảnh |
 | AX-4 | Một khoảnh khắc kinh ngạc: tuổi, kích thước, tay nghề của vật | SRC-136 (awe); SRC-229 (cảm xúc mạnh tích cực được chia sẻ nhiều hơn) | KPI-4 (chia sẻ, lưu) |
-| AX-5 | Được nói chuyện cùng, không bị giảng: "you", câu ngắn, mỗi cảnh một ý | SRC-230 (văn phong trò chuyện tăng ghi nhớ, áp dụng); D-034 | KPI-2; kiểm đọc |
+| AX-5 | Được nói chuyện cùng, không bị giảng: "you", nhịp câu đa dạng, nghe hiểu ngay lần đầu, mỗi cảnh một ý (thay "câu ngắn" từ 2026-11-11) | SRC-230 (văn phong trò chuyện tăng ghi nhớ, áp dụng); D-034, D-055 | KPI-2; kiểm đọc |
 | AX-6 | Điều lời kể hứa thì hình cho thấy; người xem không phải tưởng tượng thay cho hình | Assumption; trường hợp SC-8 video 02 (SRC-234) | Kiểm biên tập trên bản dựng |
 | AX-7 | Thấy được điều mình chưa để ý, và mang về một cách nhìn áp dụng được; cách nhìn đó ghi rõ là cách đọc của kênh | SRC-137 (động cơ khám phá); O4, PSY-6 | KPI-3; bình luận |
 | AX-8 | Tin điều mình thấy: ảnh thật, có nguồn, giọng AI được nói rõ | D-033; SRC-224, SRC-225 | Bình luận; tỷ lệ bình luận nghi ngờ |

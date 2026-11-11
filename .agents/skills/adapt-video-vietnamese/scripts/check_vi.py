@@ -80,11 +80,11 @@ def main():
             if n in en:
                 es = seconds(en[n][0]); 
                 if es and est[n] > 1.3 * es: ratio.append((n, round(est[n], 1), round(es, 1)))
-        row('VI-9', 'Estimated Vietnamese seconds <= 1.3 x the English seconds of the same scene (rate %.1f syllables/s)' % a.rate, str(ratio) if ratio else 'none', not ratio, 'REVIEW')
+        row('VI-9', 'INFO only (D-055): scenes estimated over 1.3 x the English seconds (rate %.1f syllables/s); the Vietnamese voice times the cut, so give the scene seconds before cutting words' % a.rate, str(ratio) if ratio else 'none', not ratio, 'INFO')
     print('# Check of %s\n' % a.vi); print('| ID | Check | Measured | Verdict |\n| :--- | :--- | :--- | :--- |')
     for i, c, v, vd in R: print('| %s | %s | %s | %s |' % (i, c, v.replace('|', '/'), vd))
     print('\nEstimated seconds per scene: ' + ', '.join('SC-%d %.1f' % (n, s) for n, s in sorted(est.items())))
-    print('FLAG = fix before review; REVIEW = a person decides. Names, Hán-Việt choices, register, facts: references/vi-rules.md.')
+    print('FLAG = fix before review; REVIEW = a person decides; INFO = no action required. Names, Hán-Việt choices, register, facts: references/vi-rules.md.')
 
 if __name__ == '__main__':
     main()

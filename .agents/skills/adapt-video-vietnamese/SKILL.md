@@ -18,7 +18,7 @@ flowchart TD
     Start(["English script written (D-053)"]) --> Lock["1. Lock the source<br/>version, F-n, SC, VA"]
     Lock --> Terms["2. Name and term table<br/>ladder, basis, sources"]
     Terms --> Remake["3. Remake scene by scene<br/>same SC, same facts"]
-    Remake --> Check["4. Run check_vi.py<br/>fix every FLAG"]
+    Remake --> Check["4. Run check_vi.py, check_narration.py<br/>fix every FLAG, edit-narration"]
     Check --> Review["5. Two lenses<br/>facts and names, listener"]
     Review --> Owner(["Owner approves both versions"])
     Owner --> Next["6. Voice, SRT, cut<br/>review-video, publish-video"]
@@ -26,9 +26,9 @@ flowchart TD
 
 1. **Lock the source:** name the English script version and its `F-n` (if the English changes later, redo the matching Vietnamese scenes); the Vietnamese cut changes no fact and keeps every SC and VA ID.
 2. **Table first:** build §3a ("Bảng tên riêng và thuật ngữ") before any sentence, by the ladder of the reference; look up forms in Vietnamese sources and in hvdic (https://hvdic.thivien.net) and write the basis of each row; a disputed choice goes to the owner with options.
-3. **Remake:** write `vi/S2_script_vi.md` scene by scene by the reference §4 and §5; the voice text spells out numbers.
-4. **Check:** `python3 .agents/skills/adapt-video-vietnamese/scripts/check_vi.py vi/S2_script_vi.md --en <English script>`; fix every FLAG; answer every REVIEW. Pass the measured syllables per second of the first Vietnamese voice as `--rate` afterwards.
-5. **Review:** the Vietnamese script is reviewed with the English one by the separate session of D-053 (`documentary-script-review`, two lenses, two §10 rows with the version, `bản 0.x`, of `vi/S2_script_vi.md`); that session cannot hear, so the sound of names and tone is checked by the owner on a recorded sample.
+3. **Remake:** write `vi/S2_script_vi.md` scene by scene by the reference §4 and §5: per scene, read the English, close it, tell the scene's idea aloud in Vietnamese and write that; compare with the English only for facts and qualifiers (D-055); the voice text spells out numbers.
+4. **Check:** `python3 .agents/skills/adapt-video-vietnamese/scripts/check_vi.py vi/S2_script_vi.md --en <English script>`; fix every FLAG; answer every REVIEW. Pass the measured syllables per second of the first Vietnamese voice as `--rate` afterwards. Then run the machine screen and the narration edit on both versions (`produce-video` step 3b: `.agents/skills/edit-narration/scripts/check_narration.py`, `.agents/skills/edit-narration/SKILL.md`).
+5. **Review:** the Vietnamese script is reviewed with the English one by the separate session of D-053 (`documentary-script-review`, two lenses, two §10 rows with the version, `bản 0.x`, of `vi/S2_script_vi.md`); that session cannot hear, so the sound of names and tone is checked by the owner on a recorded sample, and the owner reads both versions aloud before approving (D-055).
 6. **Hand over:** after approval the owner makes or chooses the voice; make the SRT from the Vietnamese text, render with the Vietnamese script folder, run `review-video`, then `publish-video` (TikTok only, D-048).
 
 ## 3. Verification

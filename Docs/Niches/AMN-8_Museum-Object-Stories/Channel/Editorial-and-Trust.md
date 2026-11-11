@@ -6,7 +6,7 @@
 | Trạng thái | **Chính thức (Official)** — kim chỉ nam biên tập và sản xuất cho mọi video của AMN-8 |
 | Chỉ mục kênh | [`Channel/README.md`](README.md) (`CH-6` đến `CH-10`, `AX-1` đến `AX-12`) |
 | Nguồn khảo sát (`Research/`) | [Research/Discover.md](../Research/Discover.md), [Research/S1_object-shortlist.md](../Research/S1_object-shortlist.md), [Research/Tone-Discover.md](../Research/Tone-Discover.md), [Research/Trust-Signals.md](../Research/Trust-Signals.md) |
-| Quyết định phê duyệt | [D-025](../../../Decisions/D-025_amn8-pilot-voice-nichalia-schwartz.md), [D-029](../../../Decisions/D-029_subtitles-lower-focal-point-higher.md), [D-033](../../../Decisions/D-033_trust-signals-and-c2pa.md), [D-034](../../../Decisions/D-034_channel-tone-warm-conversational.md), [D-035](../../../Decisions/D-035_audience-lens-and-review-process.md), [D-036](../../../Decisions/D-036_editorial-razor-and-positioning-c.md) |
+| Quyết định phê duyệt | [D-025](../../../Decisions/D-025_amn8-pilot-voice-nichalia-schwartz.md), [D-029](../../../Decisions/D-029_subtitles-lower-focal-point-higher.md), [D-033](../../../Decisions/D-033_trust-signals-and-c2pa.md), [D-034](../../../Decisions/D-034_channel-tone-warm-conversational.md), [D-035](../../../Decisions/D-035_audience-lens-and-review-process.md), [D-036](../../../Decisions/D-036_editorial-razor-and-positioning-c.md), [D-055](../../../Decisions/D-055_amn8-voice-first-narration-and-owner-read-aloud.md) |
 
 ## At a glance
 | | |
@@ -45,6 +45,7 @@
 ### 2.2. Lưỡi dao Biên tập (*Editorial Razor — Insight before information volume*)
 - **Một phát hiện sâu sắc giá trị hơn mười dữ kiện rời rạc.**
 - Bất kỳ dữ kiện `Surface` hay `Context` nào (dù đúng sự thật và thú vị trong nguồn) nếu làm một cảnh vượt quá **1 ý chính / khoảng 40 từ**, hoặc cạnh tranh làm loãng `Insight` trung tâm, thì **bắt buộc phải cắt bỏ** — tuyệt đối không giữ lại hết rồi cố viết một câu nối gượng ép ở cuối cảnh để lách qua bài kiểm quy trình.
+- **Lưỡi dao cắt dữ kiện, không cắt câu chuyển ý ([D-055](../../../Decisions/D-055_amn8-voice-first-narration-and-owner-read-aloud.md)):** một câu chuyển ý không mang dữ kiện mới, chỉ dẫn người nghe từ ý trước sang ý sau, là được phép và cần có. Giới hạn "1 ý / khoảng 40 từ" là ngân sách ý của một cảnh, không phải giới hạn độ dài câu.
 - **Ranh giới giữa dữ kiện và diễn giải tác phẩm (`SRC-248`):** Khi người làm hiện vật khuyết danh hoặc không có tư liệu về ý đồ sáng tác, lời kể và mô tả diễn giải dựa trên những gì xuất hiện trên hiện vật và bối cảnh thời đại (*"invite us to see..."*, *"how newcomers were seen"*), **không gán ý đồ chủ quan cho cá nhân người nghệ sĩ** và không viết *"a [nationality] painter/sculptor"* trong mô tả khi bản ghi ghi rõ không xác định tác giả.
 
 ### 2.3. Sáu nguyên tắc biên tập không đánh đổi
@@ -64,7 +65,7 @@
 
 | Hạng mục | Thông số chính thức | Nguồn / Quyết định |
 | :--- | :--- | :--- |
-| **Văn phong (Tone)** | **Kể chuyện trò chuyện ấm áp (*Warm Conversational*):** Xưng hô *"you"*, câu ngắn, mở bằng khoảng trống tò mò (đổi kiểu câu mở giữa các video để tránh lặp khuôn `PB-21`), chỉ đùa nhẹ về bản thân hiện vật, không đùa về văn hóa/tôn giáo | [Research/Tone-Discover](../Research/Tone-Discover.md) (`SRC-230`); [D-034](../../../Decisions/D-034_channel-tone-warm-conversational.md) |
+| **Văn phong (Tone)** | **Kể chuyện trò chuyện ấm áp (*Warm Conversational*), viết cho tai:** *"Nghiên cứu nghiêm túc, lời kể nhẹ nhàng"*. Xưng hô *"you"*; **nhịp câu đa dạng** (câu ngắn để nhấn, câu vừa để kể, câu dài hơn khi một ý cần giải thích; mỗi câu nghe hiểu ngay lần đầu, rõ ai làm gì; câu chuyển ý được phép); owner đọc to cả hai bản trước khi duyệt; mở bằng khoảng trống tò mò (đổi kiểu câu mở giữa các video để tránh lặp khuôn `PB-21`), chỉ đùa nhẹ về bản thân hiện vật, không đùa về văn hóa/tôn giáo | [Research/Tone-Discover](../Research/Tone-Discover.md) (`SRC-230`); [D-034](../../../Decisions/D-034_channel-tone-warm-conversational.md), [D-055](../../../Decisions/D-055_amn8-voice-first-narration-and-owner-read-aloud.md) |
 | **Giọng đọc AI** | **Nichalia Schwartz**, model **Eleven v4** (gói ElevenLabs Starter); từ riêng ghi phiên âm **IPA** giữa hai dấu `/…/`; danh sách thẻ giọng cho phép: `short pause, thoughtfully, somber, quietly, pause, softly, slowly` | [D-006](../../../Decisions/D-006_use-elevenlabs-starter-for-pilot.md), [D-025](../../../Decisions/D-025_amn8-pilot-voice-nichalia-schwartz.md) (`SRC-153`) |
 | **Âm lượng, Tiếng động & Nhạc** | Giọng đọc chuẩn hóa khoảng **−14 LUFS** (hai lượt `loudnorm`); tiếng động dùng chung từ thư viện [`Channel/SFX/README.md`](SFX/README.md) (`CH-11`: `SFX-01`..`SFX-05`, đặt ở mức `-15 dB` đến `-27 dB` dưới giọng đọc); **không dùng nhạc nền** trong loạt thử để giữ nguyên biến đo lường | [Video-Workflow §1](../Workflow/Video-Workflow.md); [D-039](../../../Decisions/D-039_sound-effects-synthesised.md) |
 | **Khung hình & Hệ màu** | Video dọc **1080×1920**, H.264, hệ màu **BT.709**, dung lượng dưới **50 MiB** lưu trong repo | [D-028](../../../Decisions/D-028_store-videos-and-assistant-final-edit.md) |

@@ -20,7 +20,7 @@ Record each decision in §3a with its basis; reuse the same form in every later 
 Museum topics invite Hán-Việt words (bảo tàng, cổ vật, niên đại, tác phẩm). Use them when a viewer who has not studied Hán Nôm still follows; prefer the plain word when meaning is equal (bức tranh, not họa phẩm). At most one unfamiliar Hán-Việt term per scene, glossed in the same sentence. Watch homophones in a voice-over: a word that sounds like two words with different meaning is rewritten.
 
 ## 4. Remake, not translation
-Same SC, same facts, new sentences: second person and short sentences (D-034), one idea per scene (CH-7), the hook of the English cut as a viewer in Vietnam would hear it. No calque of English word order; no English words left except names in §3a. No new fact without an `F-n`. Read each scene aloud: if a sentence needs a breath in the middle, split it.
+Same SC, same facts, new sentences: second person and short sentences (D-034), one idea per scene (CH-7), the hook of the English cut as a viewer in Vietnam would hear it. No calque of English word order; no English words left except names in §3a. No new fact without an `F-n`. Write from the idea of the scene, not from the English sentences: tell it aloud in Vietnamese, then write it (D-055). Read each scene aloud: if a sentence needs a breath in the middle, split it where the idea splits, not inside "who did what when"; vary sentence length and keep the doer of every action. Spoken-language anti-patterns and examples: [edit-narration vi.md](../../edit-narration/references/vi.md).
 
 ## 5. Numbers, units, marks
 - **Voice text:** every number spelled out as it is spoken; metric units; decimals as "phẩy" ("hai mươi lăm phẩy sáu").
@@ -28,12 +28,12 @@ Same SC, same facts, new sentences: second person and short sentences (D-034), o
 - **Spelling:** Unicode NFC; one tone-mark style in the whole channel (default: kiểu cũ, hòa, thúy; both styles are in use and the owner may choose the other; `check_vi.py` flags a mix); diacritics kept in all names.
 
 ## 6. Subtitles and layout
-At most 42 characters a line and two lines; reading speed up to 17 characters a second for adults (SRC-298; the English cut uses 20, SRC-195, so Vietnamese cues need more time or fewer words); a bottom-heavy pair of lines, never one or two words alone on the top line; no word broken across lines. On-screen text at least 40 px in Be Vietnam Pro (all diacritics present). Vietnamese runs longer than English: expect 30 % more syllables (e.g., measure on the first cut) and give the scene more seconds or cut a clause.
+At most 42 characters a line and two lines; reading speed up to 17 characters a second for adults (SRC-298; the English cut uses 20, SRC-195, so Vietnamese cues need more time or fewer words); a bottom-heavy pair of lines, never one or two words alone on the top line; no word broken across lines. On-screen text at least 40 px in Be Vietnam Pro (all diacritics present). Vietnamese runs longer than English: expect 30 % more syllables (e.g., measure on the first cut); give the scene more seconds (the cut is timed from the Vietnamese voice) before cutting words, and cut a clause only when the scene holds more than one idea (D-055).
 
 ## 7. Voice
 The owner decides AI or own voice (D-048, D-045). The assistant cannot hear: names and tone are checked by the owner or a listener on a recorded sample. With an AI voice, test the names of §3a on a 20-second sample before the whole text; add a respelling in the voice text only for a name the model reads wrongly, and keep both versions to compare (change one thing at a time).
 
 ## 8. Review (two lenses, self-check while D-041 stands)
 - **Facts and names:** every sentence against its English SC and `F-n`; every name against §3a and its basis; no added claim; the disclosure line of the niche (D-018) in Vietnamese only if the voice is AI.
-- **Listener:** read aloud; natural spoken Vietnamese, neutral across northern and southern vocabulary, no calque, no homophone trap, pace, Hán-Việt density, the same tone as the English cut.
+- **Listener:** `check_narration.py` output answered; the three listener layers of `documentary-script-review` (written, spoken, narrative voice); read aloud; natural spoken Vietnamese, neutral across northern and southern vocabulary, no calque, no homophone trap, pace, Hán-Việt density, the same tone as the English cut.
 Log each lens in §10 with the version; the owner approves the version last reviewed.
