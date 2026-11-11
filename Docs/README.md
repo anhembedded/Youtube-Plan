@@ -210,6 +210,7 @@ Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nh�
 | D-046 | Bỏ TikTok khỏi các nền tảng kiểm chứng; còn YouTube Shorts và Facebook Reels — [chi tiết](Decisions/D-046_drop-tiktok-from-validation.md) | G8, DL1, A8, KPI-6, C8, D-012 | Accepted | 2026-11-10 |
 | D-048 | AMN-8: thêm bản tiếng Việt của video, đăng TikTok; bản tiếng Anh giữ YouTube Shorts và Reels — [chi tiết](Decisions/D-048_amn8-vietnamese-track-tiktok.md) | C3, C8, KPI-6, KPI-7, D-046 | Accepted | 2026-11-10 |
 | D-050 | AMN-8: video 04 là tranh Hokusai "Phú Sĩ đỏ" của Cleveland (`1930.189`), nhóm có lời mời — [chi tiết](Decisions/D-050_amn8-video04-hokusai-red-fuji.md) | R-16, A11, A21, D-049 | Accepted | 2026-11-10 |
+| D-051 | AMN-8: tư liệu miền công cộng (ảnh chính phủ Mỹ, CC0) làm nguồn hình cho chủ đề Việt Nam thời chiến — [chi tiết](Decisions/D-051_amn8-public-domain-archive-for-vietnam-wartime.md) | R-14, R-16, C5, D-022 | Accepted | 2026-11-11 |
 | D-049 | AMN-8: thử lời mời tương tác trong video, xen kẽ có và không có, từ video kế tiếp — [chi tiết](Decisions/D-049_amn8-cta-ab-test.md) | A12, A21, R-12, KPI-3, KPI-4 | Accepted | 2026-11-10 |
 | D-020 | Dùng ảnh di tích Đồng Dương trong sách Parmentier 1918 (miền công cộng) cho video thử của AMN-8 — [chi tiết](Decisions/D-020_use-public-domain-parmentier-1918-photos.md) | Gate 3, C1, C7 | Accepted (dòng ghi nguồn đổi theo D-027) | 2026-11-04 |
 

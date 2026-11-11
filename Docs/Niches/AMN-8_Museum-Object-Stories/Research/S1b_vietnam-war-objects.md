@@ -45,3 +45,7 @@
 - Nếu "đồ vật gắn với con người" là mục tiêu: hướng khả thi là một bộ đồ Đông Sơn có người sưu tầm rõ (cần đọc bản ghi của Thụy Điển và tìm nguồn về người sưu tầm), hoặc đổi sang ảnh và tài liệu miền công cộng (Thư viện Quốc hội Mỹ) làm nguồn hình, nghĩa là đổi cách làm video từ "hiện vật bảo tàng" sang "tư liệu".
 - Hiện vật chiến tranh 1946 đến 1975 làm bằng ảnh bảo tàng mở: **chưa có**; nếu owner vẫn muốn, cần nới nguồn hình (ví dụ ảnh Wikimedia Commons miền công cộng hay xin quyền) và đó là việc của owner.
 
+
+## 5. Hướng 3 đã chọn (2026-11-11)
+Owner chọn nguồn hình là ảnh và tài liệu miền công cộng, ghi ở [D-051](../../../Decisions/D-051_amn8-public-domain-archive-for-vietnam-wartime.md). Cơ sở: SRC-305. Ứng viên đầu: xe đạp thồ và người khuân vác; ảnh JUSPAO 1967 (SRC-306) quá nhỏ và chưa kiểm quyền ở nguồn. Dữ kiện về tải trọng chưa có nguồn đáng tin nên chưa nêu con số nào. Chưa mở thư mục video.
+- Câu hỏi còn mở cho owner: (1) "chiến tranh ở Việt Nam" là 1955–75 hay vũ khí Việt Nam nói chung; (2) giọng: mặc định trung lập, không tôn vinh bạo lực; (3) có nới quy tắc trước 1970 cho đồ Đông Sơn không.
