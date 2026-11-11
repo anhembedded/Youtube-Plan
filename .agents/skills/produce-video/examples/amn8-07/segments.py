@@ -58,10 +58,10 @@ def sc1(vo, d):
 
 def sc2(vo, d):
     t_h = R.at(vo, d, tr('Its slender handle', 'Chuôi thon'))
-    K = [(0, B_TIP), (t_h - 0.3, B_MID), (d, H_WIDE)]
+    Ka = [(0, B_TIP), (t_h, B_MID)]; Kb = [(t_h - 0.4, H_WIDE), (d, (800, 1440, 1500))]                  # shot 1: the blade; shot 2: the handle (a cut every few seconds, owner 2026-11-11)
     R.sound('tick', 0.4); R.sound('tick', t_h)
     def f(t):
-        fr = go(SW, K, t)
+        fr = R.crossfade(lambda tt: go(SW, Ka, tt), lambda tt: go(SW, Kb, tt), t, t_h - 0.3, 0.5)
         R.put(fr, R.text(SRC_01, 'credit'), R.fade(t, 0.2, d + 1))
         R.put(fr, R.text(tr('IRON BLADE', 'LƯỠI SẮT'), 'note', cy=1215, size=44), R.fade(t, 0.4, t_h - 0.1))
         R.put(fr, R.text(tr('BRONZE HANDLE', 'CHUÔI ĐỒNG'), 'note', cy=1215, size=44), R.fade(t, t_h, d + 1)); return fr
@@ -97,10 +97,10 @@ def sc4(vo, d):
 
 def sc5(vo, d):
     t_n = R.at(vo, d, tr('nineteenth century', 'thế kỷ mười chín'))
-    K = [(0, (1380, 420, 900)), (d, (520, 800, 900))]
-    R.sound('tick', 0.4)
+    Ka = [(0, (1380, 420, 900)), (t_n - 0.5, (1100, 560, 900))]; Kb = [(t_n - 0.7, R.wide(OLD)), (d, R.wide(OLD, 0.05))]   # shot 1: the handle; shot 2: the whole sword while the 19th century is named
+    R.sound('tick', 0.4); R.sound('whoosh', t_n - 0.4, 1.0)
     def f(t):
-        fr = go(OLD, K, t)
+        fr = R.crossfade(lambda tt: go(OLD, Ka, tt), lambda tt: go(OLD, Kb, tt), t, t_n - 0.6, 0.6)
         R.put(fr, R.text(SRC_02, 'credit'), R.fade(t, 0.2, d + 1))
         R.put(fr, R.text(tr('ARCHIVE PHOTO OF THIS SWORD · THE MET', 'ẢNH TƯ LIỆU CỦA CHÍNH THANH KIẾM NÀY · MET'), 'note', cy=1215, size=40), R.fade(t, 0.4, t_n - 0.6))
         R.put(fr, R.text(tr('SIMILAR SWORDS STILL USED IN THE 1800s (NOT SHOWN)', 'KIẾM TƯƠNG TỰ VẪN ĐƯỢC DÙNG THẾ KỶ 19 (KHÔNG CÓ ẢNH)'), 'note', cy=1215, size=40), R.fade(t, t_n - 0.5, d + 1)); return fr
@@ -126,12 +126,16 @@ def _timeline(t, d):
     dr.text((x + 90, (y0 + y1) // 2 + 50), tr('YEARS (THE MET)', 'NĂM (THEO MET)'), font=f2, fill=R.WHITE + (int(255 * c),), anchor='lm')
     return fr
 
+def _push(fr, u, k0=0.04):
+    k = 1 + k0 * R.ease(u); im = fr.resize((int(R.W * k), int(R.H * k)), Image.LANCZOS); l, tp = (im.width - R.W) // 2, (im.height - R.H) // 2
+    return im.crop((l, tp, l + R.W, tp + R.H))
+
 def sc6(vo, d):
     t_g = max(3.0, d * 0.45)
     K = [(0, R.wide(SW)), (t_g, R.wide(SW, 0.05))]
     R.sound('chime', 0.4); R.sound('tick', t_g + 0.9); R.sound('tick', t_g + 3.0)
     def f(t):
-        fr = R.crossfade(lambda tt: go(SW, K, tt), lambda tt: _timeline(max(0.0, tt - t_g), d), t, t_g - 0.3, 0.6)
+        fr = R.crossfade(lambda tt: go(SW, K, tt), lambda tt: _push(_timeline(max(0.0, tt - t_g), d), (tt - t_g) / max(1.0, d - t_g)), t, t_g - 0.3, 0.6)
         R.put(fr, R.text(SRC_01, 'credit'), R.fade(t, 0.2, t_g - 0.2))
         R.put(fr, R.text(tr('Original graphic · dates: The Metropolitan Museum of Art', 'Đồ họa tự làm · niên đại: The Metropolitan Museum of Art'), 'credit'), R.fade(t, t_g, d + 1))
         return fr
@@ -142,21 +146,24 @@ def sc6(vo, d):
 TILE_W, TILE_H = 1000, 330
 S1 = TILE_W / 3850.0                                           # tile pixels per source pixel of VA-01
 S6 = S1 * (3680 / 61.0) / (3540 / 46.7)                        # the same tile pixels per centimetre for VA-06
-def _tile(img, s, cx, cy, bg):
-    t = Image.new('RGB', (TILE_W, TILE_H), bg); sc_ = img.resize((int(img.width * s), int(img.height * s)), Image.LANCZOS)
-    t.paste(sc_, (int(TILE_W / 2 - cx * s), int(TILE_H / 2 - cy * s))); return t.convert('RGBA')
+def _tile(img, s, cx, cy, bg):      # 40 px of the museum backdrop on each side, so the photograph can drift inside its window
+    t = Image.new('RGB', (TILE_W + 80, TILE_H), bg); sc_ = img.resize((int(img.width * s), int(img.height * s)), Image.LANCZOS)
+    t.paste(sc_, (int(TILE_W / 2 + 40 - cx * s), int(TILE_H / 2 - cy * s))); return t.convert('RGBA')
 T_SW = _tile(SW, S1, 2030, 1405, (145, 142, 144))
 T_CN = _tile(CN, S6, 1930, 1125, (237, 236, 235))
 def _compare(t, d, a):
-    fr = Image.new('RGBA', (R.W, R.H), R.BG + (255,))
-    lay = Image.new('RGBA', (R.W, R.H), (0, 0, 0, 0)); lay.alpha_composite(T_SW, ((R.W - TILE_W) // 2, 470)); lay.alpha_composite(T_CN, ((R.W - TILE_W) // 2, 935))
+    """Both photographs drift by the same distance in opposite directions (equal motion for both, SH-3); visible from the first frame."""
+    fr = Image.new('RGBA', (R.W, R.H), R.BG + (255,)); u = R.ease(t / max(1.0, d)); dx = int(36 * (u - 0.5) * 2)
+    lay = Image.new('RGBA', (R.W, R.H), (0, 0, 0, 0)); x0 = (R.W - TILE_W) // 2
+    for tile, y, sgn in ((T_SW, 470, -1), (T_CN, 935, 1)):
+        lay.alpha_composite(tile.crop((40 + sgn * dx, 0, 40 + sgn * dx + TILE_W, tile.height)), (x0, y))
     R.put(fr, lay, a); return fr
 
 def sc7(vo, d):
     t_q = R.at(vo, d, tr('If you had to', 'Nếu chỉ được'))
     R.sound('whoosh', 0.2, 1.4); R.sound('tick', 1.6)
     def f(t):
-        fr = _compare(t, d, R.fade(t, 0.3, d + 1))
+        fr = _compare(t, d, 1.0)
         a = R.fade(t, 1.6, d + 1)                                           # both swords, both labels and both source lines appear together (SH-3)
         R.put(fr, R.text(tr('THE MET · VIETNAMESE · ca. 5th–2nd c. BCE · L 61 cm', 'MET · VIỆT NAM · khoảng TK 5–2 TCN · DÀI 61 cm'), 'note', cy=430, size=40), a)
         R.put(fr, R.text(SRC_01, 'note', cy=830, size=40), a)
