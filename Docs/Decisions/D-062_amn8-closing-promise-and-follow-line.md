@@ -28,6 +28,8 @@ Tương thích với [D-061](D-061_amn8-creative-object-specific-closings.md) c�
 3. Lời hứa chỉ nói điều kênh làm thật và có thể kiểm (đúng với `CH-9`, `CH-3`); không hứa lịch đăng hay lượng.
 4. Đo: bình luận và follow trên 1.000 lượt xem, tách theo nền tảng; nếu Facebook Reels hạ hiển thị rõ rệt so với video trước thì bỏ lời mời follow ở bản Reels (`TODO → De-risk phase`).
 
+5. **Cập nhật của owner (2026-11-11, video 07):** câu hỏi cuối có thể là một câu hỏi lựa chọn đẹp xấu giữa ba hiện vật cùng thời của ba nền văn hóa (video 07: kiếm Đông Sơn, Trung Quốc, Nhật Bản), không nêu bên nào hơn. Điều kiện để không thành mồi tranh cãi dân tộc: mỗi hiện vật có hồ sơ bảo tàng và niên đại của chính bảo tàng, lời đọc không xếp hạng, không so tài nghệ giữa các nước, câu hỏi mang tính thẩm mỹ cá nhân. Ngoại lệ so với `CH-12` mục 1 (một câu hỏi) chỉ cho cảnh so sánh này. Rủi ro: nền tảng có thể hạ hiển thị hoặc người xem kéo sang tranh cãi quốc gia; đo và gỡ nếu xảy ra.
+
 ## 4. Consequences
 - Cập nhật `CH-12`, mẫu brief (PB-16, thêm PB-31), vòng kiểm kịch bản (kiểm mục 7.1).
 - Video 07: thêm SC-8 với lời hứa và lời mời follow; câu hỏi cuối đổi.

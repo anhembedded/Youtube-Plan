@@ -2,8 +2,8 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.4 (2026-11-11): theo owner (`D-062`): câu hỏi cuối mời người xem nói về vật của mình, thêm SC-8 lời hứa của kênh và lời mời follow; cần kiểm lại SC-7 và SC-8; SC-7 không mở bằng "Next time you see…" theo D-061 · 0.3: sửa sau kiểm độc lập vòng 2 (câu hỏi cuối mới nối Insight: hình dáng hay chất liệu quan trọng hơn; nhãn trích đúng thứ tự Met; "characteristic of Thailand"; SC-4 gọn còn làng và Thanh Hóa; hai nhãn SC-5; VA-04 ghi bỏ) · 0.2: sửa sau kiểm độc lập vòng 1 (1 lỗi chặn, 3 mức cao, 8 mức vừa): giữ vế "up to this point" của Met, thẻ cuối ghi đúng "Vietnamese", nhãn SC-4 và SC-5 nói đúng điều hình cho thấy, câu hỏi cuối nối với Insight (hình dáng bền), "decorated" thay "covered", bỏ "hands once held" · 0.1: bản nháp đầu từ bản ghi Met do owner dán (`SRC-329`) |
-| Status | Nháp 0.4; kiểm độc lập SC-7 và SC-8 (phần mới), rồi owner đọc to (`D-053`, `D-055`) (`D-053`, `D-055`) |
+| Version | 0.5 (2026-11-11): theo owner viết lại SC-7 (kiếm Đông Sơn cạnh kiếm Trung Quốc và Nhật Bản cùng thời, ba lựa chọn) và SC-8 (lời kênh), mở bằng tuổi thanh kiếm ở SC-1; cần ảnh `VA-06`, `VA-07` · 0.4: theo owner (`D-062`): câu hỏi cuối mời người xem nói về vật của mình, thêm SC-8 lời hứa của kênh và lời mời follow; cần kiểm lại SC-7 và SC-8; SC-7 không mở bằng "Next time you see…" theo D-061 · 0.3: sửa sau kiểm độc lập vòng 2 (câu hỏi cuối mới nối Insight: hình dáng hay chất liệu quan trọng hơn; nhãn trích đúng thứ tự Met; "characteristic of Thailand"; SC-4 gọn còn làng và Thanh Hóa; hai nhãn SC-5; VA-04 ghi bỏ) · 0.2: sửa sau kiểm độc lập vòng 1 (1 lỗi chặn, 3 mức cao, 8 mức vừa): giữ vế "up to this point" của Met, thẻ cuối ghi đúng "Vietnamese", nhãn SC-4 và SC-5 nói đúng điều hình cho thấy, câu hỏi cuối nối với Insight (hình dáng bền), "decorated" thay "covered", bỏ "hands once held" · 0.1: bản nháp đầu từ bản ghi Met do owner dán (`SRC-329`) |
+| Status | Nháp 0.4; kiểm độc lập SC-7 và SC-8 (phần mới), rồi owner đọc to (`D-053`, `D-055`) |
 | Tests | R-14, R-15, R-16, R-17, A10, D-051, D-060 |
 | Brief | [Pilot-Brief.md](Pilot-Brief.md) |
 | Next step | Owner đọc to cả hai bản ([vi/S2_script_vi.md](vi/S2_script_vi.md)); owner đọc to cả hai bản |
@@ -33,6 +33,7 @@
 | F-7 | Met: kiếm có chuôi rất giống, tuy không bằng đồng, cùng hình lưỡi, vẫn được dùng ở Việt Nam và đặc trưng ở Thái Lan đến thế kỷ 19. | `SRC-329` |
 | F-8 | Met: kiếm này "cho thấy một sự liên tục chưa từng ngờ tới, hơn hai nghìn năm, của kiểu kiếm này"; đây là cách đọc của bảo tàng, không phải số đo. | `SRC-329` |
 | F-9 | Quan sát `VA-01`, `VA-02`: ở đầu chuôi và vòng cổ chuôi có các vòng tròn đồng tâm xếp thành dải, giữa chuôi trơn; Met gọi là họa tiết xoắn ốc (`spiral motifs`), nhãn trên hình dùng chữ của Met. | quan sát `VA-01`, `VA-02` |
+| F-10 | **Chờ nguồn:** hồ sơ bảo tàng của kiếm Trung Quốc (`VA-06`) và kiếm Nhật Bản (`VA-07`) cùng thời với `F-1` (tên, niên đại, nơi, chất liệu theo chính bảo tàng, giấy phép ảnh). Chưa có; lời đọc SC-7 chỉ nói "of its time" và không nêu niên đại cụ thể. | chưa có (§9) |
 
 *Không dùng (Lưỡi dao biên tập, D-036; `PB-8`):* F-6 (chưa đưa vào lời đọc), ai dùng và dùng thế nào, cách chế tạo, nơi khai quật chắc chắn (Met chỉ nói "được cho là"), lý do chuôi bằng đồng mà lưỡi bằng sắt, số lượng kiếm cùng loại, chuyện hồi hương hiện vật.
 
@@ -43,20 +44,20 @@
 | EI-2 | Central insight | Hình dáng của một vật có thể đi tiếp dù chất liệu đổi; nhìn vào chuôi để thấy (cách đọc của Met, `F-8`, nêu kèm "the museum reads this as"). |
 | EI-3 | Intellectual tension | Không có xung đột lịch sử trong nguồn, và kịch bản không tạo phe. Có một câu hỏi mở thật về cách hiểu hiện nay: khi chất liệu đổi mà hình dáng ở lại, đó là "cùng một vật" hay "vật khác"? Hai cách hiểu cùng hợp lý, không phe nào là phe của nguồn; video chỉ hỏi người xem. |
 | EI-4 | Evidence boundary | **Nói được (lời Met):** `F-1` đến `F-4`, `F-7`. **Diễn giải (gắn nhãn "the museum reads this as"):** sự liên tục hơn hai nghìn năm (`F-8`). **Tuyệt đối không khẳng định:** ai dùng và dùng thế nào, cách chế tạo, nơi khai quật chắc chắn, đây là gốc của kiểu kiếm Thái, chủ quyền, hồi hương, lý do chuôi đồng lưỡi sắt. |
-| EI-5 | Audience participation | "What object of yours should still be recognised in two thousand years?": người xem nói vật và lý do của riêng họ (SC-7). |
+| EI-5 | Audience participation | Theo owner (2026-11-11): đặt thanh kiếm cạnh kiếm Trung Quốc và Nhật Bản cùng thời rồi hỏi "Dong Son, China, or Japan? Which looks the finest to you?" Đây là câu hỏi thẩm mỹ của người xem; kịch bản không nêu bên nào hơn, không tuyên bố xếp hạng (SC-7). |
 | EI-6 | Brand connection | `CH-13` nguyên tắc 1 và 2: ngỏ còn hơn bịa, nói rõ ai nói; cam kết cốt lõi nằm trên thẻ cuối (SC-8). |
 
 ## 2. Script (audio and video)
 | ID | Seconds | Voice-over | Picture and on-screen text | F |
 | :--- | :--- | :--- | :--- | :--- |
-| SC-1 (S) | 0–8 | This sword is more than two thousand years old. Look at the handle, not the blade. | `VA-01`: mở ở khung cận chuôi đồng, kéo chậm sang phải; tiêu đề góc trên `"LOOK AT THE HANDLE"`; dòng nguồn `"Real museum photograph · The Metropolitan Museum of Art"` (0–3 s) | F-1 |
+| SC-1 (S) | 0–8 | This sword from Vietnam is more than two thousand years old. Look at the handle, not the blade. | `VA-01`: mở ở khung cận chuôi đồng, kéo chậm sang phải; tiêu đề góc trên `"LOOK AT THE HANDLE"`; dòng nguồn `"Real museum photograph · The Metropolitan Museum of Art"` (0–3 s) | F-1 |
 | SC-2 (S) | 8–20 | The blade is dark, rusted iron. Its slender handle is bronze, decorated with a pattern of linked spirals. | `VA-01` lia theo đường thẳng từ lưỡi sắt sang chuôi đồng; nhãn `"IRON BLADE"` rồi `"BRONZE HANDLE"` | F-1, F-2, F-3 |
 | SC-3 (C) | 20–34 | According to the Metropolitan Museum, this spiral pattern appears on other Dong Son bronzes and pottery. But in the museum's words, a handle of this shape, with these spirals, is unprecedented up to this point. | `VA-01` cận vòng xoắn ốc trên chuôi (đẩy 4%); nhãn `"THE MET: “LINKED SPIRAL MOTIFS”"` rồi `"THE MET: “UP TO THIS POINT, UNPRECEDENTED”"` | F-3, F-4 |
 | SC-4 (C) | 34–50 | Dong Son is a village in northern Vietnam. Finds there in the nineteen twenties and thirties first drew Western archaeologists' attention to material like this. This sword is said to come from the same region, Thanh Hoa province. | `VA-03` (bản đồ `Natural Earth`, không biên giới, `D-022`): đánh dấu vùng Thanh Hóa; dòng nguồn `"The Metropolitan Museum of Art · 2000.139"`; nhãn `"SAID TO COME FROM: THANH HOA (THE MET)"` | F-4, F-5 |
 | SC-5 (I) | 50–65 | Swords with a very similar handle, though not of bronze, and the same blade shape were still in use in Vietnam in the nineteenth century. They were especially characteristic of Thailand. | `VA-02` (ảnh đen trắng của chính thanh kiếm này, tư liệu của Met) lia chậm; hai nhãn nối nhau: `"ARCHIVE PHOTO OF THIS SWORD · THE MET"` rồi `"SIMILAR SWORDS STILL USED IN THE 1800s (NOT SHOWN)"` | F-7 |
 | SC-6 (I) | 65–79 | The museum reads this as a continuity of more than two thousand years: the shape carried on, even when the material changed. | `VA-01` toàn cảnh, lùi êm; nhãn `"THE MET: 2,000+ YEARS OF CONTINUITY"` | F-8 |
-| SC-7 (A) | 79–91 | A shape can outlast its material. What object of yours should still be recognised in two thousand years? | `VA-01` lùi êm sang toàn cảnh, giữ chuôi trong khung | F-8 |
-| SC-8 (A) | 91–99 | Objects of Asia: one artifact, one thing most people miss. Real museum photos, every claim sourced. Follow for the next one. | `VA-01` toàn cảnh hòa 4 giây (`99–103 s`) sang thẻ nguồn hai lớp `VA-05`: `"SHORT SWORD"`, `"Bronze, iron · L 61 cm"`, `"Vietnamese, ca. 5th–2nd century BCE"`, `"The Metropolitan Museum of Art · 2000.139"`, `"Script & fact-check: Objects of Asia team · Narration: AI voice"`, dòng `"Follow Objects of Asia"`, và một dòng chữ nhỏ cam kết của kênh `"We would rather leave a question unanswered than give an answer the evidence cannot support."` (`CH-9`, `CH-13`, `D-062`) | CH-9, CH-3 |
+| SC-7 (A) | 79–91 | A shape can outlast its material. But set this sword beside Chinese and Japanese swords of its time: which would you choose? Dong Son, China, or Japan? Which looks the finest to you? | `VA-01`, `VA-06`, `VA-07` chia ba khung dọc, mỗi khung ghi tên bảo tàng và niên đại của chính bảo tàng đó; **`VA-06` (kiếm Trung Quốc) và `VA-07` (kiếm Nhật Bản) cùng thời chưa có, chờ owner duyệt nguồn (§9)**; không chữ so sánh hơn kém | F-8, F-10 |
+| SC-8 (A) | 91–99 | Objects of Asia. Each artifact, one thing most people miss. Real museum pieces, every claim sourced. Follow to find the next one. | `VA-01` toàn cảnh hòa 4 giây (`99–103 s`) sang thẻ nguồn hai lớp `VA-05`: `"SHORT SWORD"`, `"Bronze, iron · L 61 cm"`, `"Vietnamese, ca. 5th–2nd century BCE"`, `"The Metropolitan Museum of Art · 2000.139"`, `"Script & fact-check: Objects of Asia team · Narration: AI voice"`, dòng `"Follow Objects of Asia"`, và một dòng chữ nhỏ cam kết của kênh `"We would rather leave a question unanswered than give an answer the evidence cannot support."` (`CH-9`, `CH-13`, `D-062`) | CH-9, CH-3 |
 
 *(Kiểm `CH-12`, D-054, D-062: câu hỏi cuối `"What object of yours should still be recognised in two thousand years?"` gồm 12 từ, mở, nối với Insight (hình dáng đi tiếp, được nhận ra, SC-6), mời người xem nói về vật của chính họ; không nhắc "comment/like/subscribe", không chọn phe. Dòng kết SC-8 (D-062): lời hứa thật của kênh (`CH-9`, `CH-3`: ảnh bảo tàng thật, mọi điều có nguồn) rồi một lời mời "follow", không hứa lịch đăng.)*
 
@@ -68,7 +69,7 @@
 - Kiểm thẻ trước khi xuất: `python3 .github/scripts/strip_voice_tags.py Docs/Niches/AMN-8_Museum-Object-Stories/Videos/dong-son-short-sword-2026/S2_facts-and-script.md --markdown --check --allow="short pause"`.
 
 ```text
-This sword is more than two thousand years old. Look at the handle, not the blade.
+This sword from Vietnam is more than two thousand years old. Look at the handle, not the blade.
 
 The blade is dark, rusted iron. Its slender handle is bronze, decorated with a pattern of linked spirals.
 
@@ -80,9 +81,9 @@ Swords with a very similar handle, though not of bronze, and the same blade shap
 
 The museum reads this as a continuity of more than two thousand years: the shape carried on, even when the material changed.
 
-A shape can outlast its material. What object of yours should still be recognised in two thousand years?
+A shape can outlast its material. But set this sword beside Chinese and Japanese swords of its time: which would you choose? Dong Son, China, or Japan? Which looks the finest to you?
 
-Objects of Asia: one artifact, one thing most people miss. Real museum photos, every claim sourced. Follow for the next one.
+Objects of Asia. Each artifact, one thing most people miss. Real museum pieces, every claim sourced. Follow to find the next one.
 ```
 
 ## 5. On-screen text and captions
@@ -98,6 +99,8 @@ Objects of Asia: one artifact, one thing most people miss. Real museum photos, e
 | VA-02 | Ảnh đen trắng tư liệu của Met (`1676 × 1248 px`): `images/VA-02_dong-son-short-sword-2000.139-2.jpg` | Met Open Access `2000.139` (`SRC-329`) | Public Domain | 2026-11-11 |
 | VA-04 | (bỏ: chưa từng cấp) | — | — | — |
 | VA-03 | Bản đồ vùng Thanh Hóa (không biên giới): `clips/VA-03_map-thanh-hoa.mp4` (chưa dựng) | `Natural Earth` (`D-022`) | Public Domain | — |
+| VA-06 | Ảnh kiếm Trung Quốc cùng thời (**chưa có**) | chờ owner duyệt nguồn | cần Public Domain hoặc CC0 | — |
+| VA-07 | Ảnh kiếm Nhật Bản cùng thời (**chưa có**) | chờ owner duyệt nguồn | cần Public Domain hoặc CC0 | — |
 | VA-05 | Thẻ nguồn hai lớp 4 giây cuối, kèm dòng "Follow Objects of Asia": dựng trong `segments.py` (`CH-9`, chưa dựng) | Tác phẩm tự vẽ | In-house | — |
 
 ## 8. Export and publishing
@@ -106,6 +109,7 @@ Objects of Asia: one artifact, one thing most people miss. Real museum photos, e
 ## 9. Self-check against the brief and the platform rules
 - Mọi điều riêng về thanh kiếm truy được về `F-1` đến `F-9` và nêu là lời Met; Thanh Hóa nêu là "được cho là"; không nêu người dùng, cách chế tạo hay chủ quyền; không bàn hồi hương; câu cuối `CH-12`.
 - Thời gian ở §2 là mốc cấp phát cho nhịp hình (SC-5 đến SC-7 dài hơn lời đọc vài giây); đo thật sau khi có giọng. "Lưỡi sắt" là suy từ trường `Medium` (xem F-1), không phải câu của Met.
+- **Cảnh so sánh (owner, 2026-11-11):** cần ảnh kiếm Trung Quốc và Nhật Bản cùng thời, mỗi ảnh có hồ sơ bảo tàng và giấy phép rõ. Đã tìm: Cleveland `1915.232` *Sword* (Hán, 206 TCN đến 220 SCN, CC0) và Met `26566` *Short Sword (Duan Jian)* (ca. TK 4 đến TK 1 TCN, bảo tàng ghi "Eastern Central Asian", không phải Trung Quốc); chưa có kiếm Nhật Bản thời Yayoi nào có ảnh miễn phí đã kiểm (Cleveland chỉ có chuông *dōtaku*, không phải kiếm). Nguồn mới ngoài các kho đã duyệt là việc của owner. Chưa dựng được cảnh này khi chưa có hai ảnh; lời đọc không nêu niên đại các kiếm kia.
 - **Còn hở:** `PB-1` (hai nguồn ngoài bảo tàng) và `PB-30`: mới có `SRC-330` làm bối cảnh; nguồn học thuật thứ hai về chính thanh kiếm chưa tìm được (trang Met chặn truy cập tự động, trang Roots trả nội dung rỗng). Kịch bản vì thế chỉ nói điều Met nói, kèm "the Metropolitan Museum says" hoặc "according to the Metropolitan Museum" và "the museum reads this as"; nếu owner dán nguồn thêm, cập nhật `F-n` ở bản sau.
 
 ## 10. Reviews and approval
