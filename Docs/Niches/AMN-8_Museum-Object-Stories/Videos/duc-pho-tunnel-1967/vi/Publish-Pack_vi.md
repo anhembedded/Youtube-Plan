@@ -4,8 +4,8 @@
 | :--- | :--- |
 | Video | `AMN-8`, bản tiếng Việt của video 05 — [S2_script_vi.md](S2_script_vi.md) (`D-048`, `D-053`, `D-054`) |
 | Nền tảng | **TikTok** (bản tiếng Anh đăng riêng YouTube Shorts và Facebook Reels ở [Publish-Pack.md](../Publish-Pack.md)) |
-| Trạng thái đăng | Chưa đăng — chờ owner xem [`v1`](final/amn8-05-duc-pho-tunnel-vi-v1.mp4) (`d0e8c1632242`, đạt kiểm bản dựng, `−15,0 LUFS`, `c2pa=0`) trên điện thoại, rồi đăng TikTok |
-| File tải lên | [`final/amn8-05-duc-pho-tunnel-vi-v1.mp4`](final/amn8-05-duc-pho-tunnel-vi-v1.mp4) (`28,4 MiB`, `85,07 s`) + phụ đề [`clips/VA-10_subtitles_vi.srt`](clips/VA-10_subtitles_vi.srt) (`31` cues) |
+| Trạng thái đăng | Chưa đăng — chờ owner xem [`v2`](final/amn8-05-duc-pho-tunnel-vi-v2.mp4) (`1b38020fd70b`, đạt kiểm bản dựng, `−15,0 LUFS`, đỉnh thật `−4,1 dBTP`, `c2pa=0`) trên điện thoại, rồi đăng TikTok |
+| File tải lên | [`final/amn8-05-duc-pho-tunnel-vi-v2.mp4`](final/amn8-05-duc-pho-tunnel-vi-v2.mp4) (`28,3 MiB`, `85,07 s`) + phụ đề [`clips/VA-10_subtitles_vi.srt`](clips/VA-10_subtitles_vi.srt) (`31` cues) |
 
 ## 0. Bình luận nguồn — bảng đối chiếu (D-053, `AX-8`, `CH-9`)
 | Dòng trong bình luận | F-n của kịch bản | Nguồn (`SRC-n`) |

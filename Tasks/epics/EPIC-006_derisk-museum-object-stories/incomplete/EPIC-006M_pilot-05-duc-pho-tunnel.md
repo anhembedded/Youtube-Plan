@@ -26,7 +26,7 @@ Phép thử đầu tiên của hướng 3: chủ đề Việt Nam thời chiến
 | `Docs/Niches/AMN-8_Museum-Object-Stories/Videos/duc-pho-tunnel-1967/` | Thư mục video 05 |
 
 ## Resume (optional; while unfinished)
-- **Last verified (2026-11-11):** hai bản cuối đã dựng và kiểm bản dựng (Results §2b, vi/Results §2b): tiếng Anh `final/amn8-05-duc-pho-tunnel-en-v2.mp4` (74,33 s, `2e2a78ad96c3`) và tiếng Việt `vi/final/amn8-05-duc-pho-tunnel-vi-v1.mp4` (85,07 s, `d0e8c1632242`); phụ đề cả hai; `Publish-Pack.md` (YouTube Shorts, Facebook Reels) và `vi/Publish-Pack_vi.md` (TikTok) có bình luận nguồn; guard đạt.
+- **Last verified (2026-11-11):** hai bản cuối đã dựng và kiểm bản dựng (Results §2b, vi/Results §2b): tiếng Anh `final/amn8-05-duc-pho-tunnel-en-v3.mp4` (74,33 s, `c68f041e9ad4`) và tiếng Việt `vi/final/amn8-05-duc-pho-tunnel-vi-v2.mp4` (85,07 s, `1b38020fd70b`), đủ bộ tiếng động CH-11 gồm `SFX-07` ở thẻ cuối; phụ đề cả hai; `Publish-Pack.md` (YouTube Shorts, Facebook Reels) và `vi/Publish-Pack_vi.md` (TikTok) có bình luận nguồn; guard đạt.
 - **Unchecked:** owner xem cả hai bản trên điện thoại (cách giọng đọc tên, tốc độ giọng, chữ dưới giao diện); số phút đọc, xem, đăng của owner; tiêu chí 3 và 4.
 - **Blocker:** chờ owner xem hai bản.
 - **Next action:** sửa theo góp ý của owner; khi owner đồng ý, nhờ owner đăng (YouTube Shorts và Facebook Reels bản tiếng Anh; TikTok bản tiếng Việt, tài khoản TikTok là việc của owner), chạy `publish-video` cho phần ghi nhận sau đăng, rồi hẹn đọc số liệu 7 ngày (`read-channel-results`).
