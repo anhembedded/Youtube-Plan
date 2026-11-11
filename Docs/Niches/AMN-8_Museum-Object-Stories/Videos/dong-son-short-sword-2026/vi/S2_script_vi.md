@@ -2,7 +2,7 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.5 (2026-11-11): theo owner (cảnh so sánh ba thanh kiếm, SC-8 lời kênh, SC-1 mở bằng tuổi) · 0.4: theo owner (`D-062`): câu hỏi cuối mới, thêm SC-8 lời hứa kênh và Follow · 0.3: sửa cùng bản Anh sau vòng 2 (câu hỏi cuối mới, SC-4 gọn, "đặc trưng của Thái Lan") · 0.2: sửa cùng bản Anh sau kiểm độc lập vòng 1 (giữ "cho đến nay", "trang trí bằng", nhãn đúng điều hình cho thấy, câu hỏi cuối nối Insight, lời nói tự nhiên hơn) · 0.1: bản nháp đầu theo `D-053` |
+| Version | 0.5 (2026-11-11): theo owner (cảnh so sánh hai thanh kiếm Đông Sơn và Trung Quốc, SC-8 lời kênh, SC-1 mở bằng tuổi) · 0.4: theo owner (`D-062`): câu hỏi cuối mới, thêm SC-8 lời hứa kênh và Follow · 0.3: sửa cùng bản Anh sau vòng 2 (câu hỏi cuối mới, SC-4 gọn, "đặc trưng của Thái Lan") · 0.2: sửa cùng bản Anh sau kiểm độc lập vòng 1 (giữ "cho đến nay", "trang trí bằng", nhãn đúng điều hình cho thấy, câu hỏi cuối nối Insight, lời nói tự nhiên hơn) · 0.1: bản nháp đầu theo `D-053` |
 | Status | Nháp 0.4; kiểm độc lập SC-7 và SC-8 (phần mới), rồi owner đọc to (`D-053`, `D-055`) |
 | Brief & Nguồn | Dùng chung [Pilot-Brief.md](../Pilot-Brief.md) và `F-1`..`F-9` tại [S2_facts-and-script.md §1](../S2_facts-and-script.md#1-facts) |
 | Kênh đăng | TikTok (`D-048`, tách riêng số đo khỏi bản Anh) |
@@ -32,7 +32,7 @@ Mọi dữ kiện trong lời đọc truy về `F-1`..`F-9` của [kịch bản 
 | SC-4 (C) | 34–50 s | Đông Sơn là một ngôi làng ở miền Bắc Việt Nam. Thanh kiếm này được cho là đến từ cùng vùng ấy, tỉnh Thanh Hóa. | `VA-03` (bản đồ `Natural Earth`, không biên giới, `D-022`): đánh dấu vùng Thanh Hóa; dòng nguồn `"The Metropolitan Museum of Art · 2000.139"`; nhãn `"SAID TO COME FROM: THANH HOA (THE MET)"` | F-4, F-5 |
 | SC-5 (I) | 50–65 s | Những thanh kiếm có chuôi rất giống, dù không làm bằng đồng, cùng hình lưỡi ấy, vẫn còn được dùng ở Việt Nam đến thế kỷ mười chín. Loại kiếm này đặc biệt tiêu biểu ở Thái Lan. | `VA-02` (ảnh đen trắng của chính thanh kiếm này, tư liệu của Met) lia chậm; hai nhãn nối nhau: `"ARCHIVE PHOTO OF THIS SWORD · THE MET"` rồi `"SIMILAR SWORDS STILL USED IN THE 1800s (NOT SHOWN)"` | F-7 |
 | SC-6 (I) | 65–79 s | Bảo tàng cho rằng đây là một sự liên tục hơn hai nghìn năm: hình dáng vẫn tiếp tục, dù chất liệu đã đổi. | `VA-01` toàn cảnh, lùi êm; nhãn `"THE MET: 2,000+ YEARS OF CONTINUITY"` | F-8 |
-| SC-7 (A) | 79–91 s | Một hình dáng có thể sống lâu hơn chất liệu tạo nên nó. Nhưng nếu đặt thanh kiếm này cạnh những thanh kiếm Trung Quốc và Nhật Bản cùng thời, bạn sẽ chọn thanh nào? Đông Sơn, Trung Quốc hay Nhật Bản? Bạn thấy thanh nào đẹp nhất? | `VA-01`, `VA-06`, `VA-07` chia ba khung dọc, mỗi khung ghi tên bảo tàng và niên đại của chính bảo tàng đó (`THE MET · ca. 5th–2nd c. BCE` và hai thẻ tương ứng); **`VA-06` (kiếm Trung Quốc) và `VA-07` (kiếm Nhật Bản) cùng thời chưa có, chờ owner duyệt nguồn (§9)**; không chữ so sánh hơn kém | F-8, F-10 |
+| SC-7 (A) | 79–91 s | Một hình dáng có thể sống lâu hơn chất liệu tạo nên nó. Nhưng nếu đặt thanh kiếm này cạnh một thanh kiếm Trung Quốc cùng thời, bạn sẽ chọn thanh nào? Đông Sơn hay Trung Quốc? Bạn thấy thanh nào đẹp hơn? | `VA-01` và `VA-06` chia hai khung dọc, mỗi khung ghi tên bảo tàng và niên đại của chính Met: `"THE MET · VIETNAMESE · ca. 5th–2nd c. BCE"` và `"THE MET · CHINESE · 5th–4th c. BCE"`; không chữ so sánh hơn kém | F-8, F-10 |
 | SC-8 (A) | 91–99 s | Objects of Asia. Mỗi cổ vật, một điều ít ai để ý. Hiện vật bảo tàng thật, thông tin có nguồn kiểm chứng. Follow để khám phá vật tiếp theo. | `VA-01` toàn cảnh hòa 4 giây sang thẻ nguồn `VA-05` kèm dòng `"Follow Objects of Asia"`, và một dòng chữ nhỏ cam kết của kênh `"Thà để ngỏ một câu hỏi còn hơn đưa ra câu trả lời mà bằng chứng không bảo vệ được."` (`CH-9`, `CH-13`, `D-062`) | CH-9, CH-3 |
 
 *(Kiểm `CH-12`, D-054, D-062: câu hỏi cuối `"Vật nào của bạn đáng được người ta nhận ra sau hai nghìn năm nữa?"` là câu hỏi mở, mời người xem nói về vật của chính họ, nối với Insight (SC-6), cùng ý với bản Anh; dòng kết SC-8 nói lời hứa thật của kênh rồi mời Follow; không nhắc "bình luận", "thích", "đăng ký", không chọn phe.)*
@@ -56,7 +56,7 @@ Những thanh kiếm có chuôi rất giống, dù không làm bằng đồng, c
 
 Bảo tàng cho rằng đây là một sự liên tục hơn hai nghìn năm: hình dáng vẫn tiếp tục, dù chất liệu đã đổi.
 
-Một hình dáng có thể sống lâu hơn chất liệu tạo nên nó. Nhưng nếu đặt thanh kiếm này cạnh những thanh kiếm Trung Quốc và Nhật Bản cùng thời, bạn sẽ chọn thanh nào? Đông Sơn, Trung Quốc hay Nhật Bản? Bạn thấy thanh nào đẹp nhất?
+Một hình dáng có thể sống lâu hơn chất liệu tạo nên nó. Nhưng nếu đặt thanh kiếm này cạnh một thanh kiếm Trung Quốc cùng thời, bạn sẽ chọn thanh nào? Đông Sơn hay Trung Quốc? Bạn thấy thanh nào đẹp hơn?
 
 Objects of Asia. Mỗi cổ vật, một điều ít ai để ý. Hiện vật bảo tàng thật, thông tin có nguồn kiểm chứng. Follow để khám phá vật tiếp theo.
 ```

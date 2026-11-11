@@ -2,7 +2,7 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.5 (2026-11-11): theo owner viết lại SC-7 (kiếm Đông Sơn cạnh kiếm Trung Quốc và Nhật Bản cùng thời, ba lựa chọn) và SC-8 (lời kênh), mở bằng tuổi thanh kiếm ở SC-1; cần ảnh `VA-06`, `VA-07` · 0.4: theo owner (`D-062`): câu hỏi cuối mời người xem nói về vật của mình, thêm SC-8 lời hứa của kênh và lời mời follow; cần kiểm lại SC-7 và SC-8; SC-7 không mở bằng "Next time you see…" theo D-061 · 0.3: sửa sau kiểm độc lập vòng 2 (câu hỏi cuối mới nối Insight: hình dáng hay chất liệu quan trọng hơn; nhãn trích đúng thứ tự Met; "characteristic of Thailand"; SC-4 gọn còn làng và Thanh Hóa; hai nhãn SC-5; VA-04 ghi bỏ) · 0.2: sửa sau kiểm độc lập vòng 1 (1 lỗi chặn, 3 mức cao, 8 mức vừa): giữ vế "up to this point" của Met, thẻ cuối ghi đúng "Vietnamese", nhãn SC-4 và SC-5 nói đúng điều hình cho thấy, câu hỏi cuối nối với Insight (hình dáng bền), "decorated" thay "covered", bỏ "hands once held" · 0.1: bản nháp đầu từ bản ghi Met do owner dán (`SRC-329`) |
+| Version | 0.5 (2026-11-11): theo owner viết lại SC-7 (kiếm Đông Sơn cạnh kiếm Trung Quốc cùng thời của Met, hai lựa chọn vì chưa có ảnh kiếm Nhật Bản) và SC-8 (lời kênh), mở bằng tuổi thanh kiếm ở SC-1 · 0.4: theo owner (`D-062`): câu hỏi cuối mời người xem nói về vật của mình, thêm SC-8 lời hứa của kênh và lời mời follow; cần kiểm lại SC-7 và SC-8; SC-7 không mở bằng "Next time you see…" theo D-061 · 0.3: sửa sau kiểm độc lập vòng 2 (câu hỏi cuối mới nối Insight: hình dáng hay chất liệu quan trọng hơn; nhãn trích đúng thứ tự Met; "characteristic of Thailand"; SC-4 gọn còn làng và Thanh Hóa; hai nhãn SC-5; VA-04 ghi bỏ) · 0.2: sửa sau kiểm độc lập vòng 1 (1 lỗi chặn, 3 mức cao, 8 mức vừa): giữ vế "up to this point" của Met, thẻ cuối ghi đúng "Vietnamese", nhãn SC-4 và SC-5 nói đúng điều hình cho thấy, câu hỏi cuối nối với Insight (hình dáng bền), "decorated" thay "covered", bỏ "hands once held" · 0.1: bản nháp đầu từ bản ghi Met do owner dán (`SRC-329`) |
 | Status | Nháp 0.4; kiểm độc lập SC-7 và SC-8 (phần mới), rồi owner đọc to (`D-053`, `D-055`) |
 | Tests | R-14, R-15, R-16, R-17, A10, D-051, D-060 |
 | Brief | [Pilot-Brief.md](Pilot-Brief.md) |
@@ -33,7 +33,7 @@
 | F-7 | Met: kiếm có chuôi rất giống, tuy không bằng đồng, cùng hình lưỡi, vẫn được dùng ở Việt Nam và đặc trưng ở Thái Lan đến thế kỷ 19. | `SRC-329` |
 | F-8 | Met: kiếm này "cho thấy một sự liên tục chưa từng ngờ tới, hơn hai nghìn năm, của kiểu kiếm này"; đây là cách đọc của bảo tàng, không phải số đo. | `SRC-329` |
 | F-9 | Quan sát `VA-01`, `VA-02`: ở đầu chuôi và vòng cổ chuôi có các vòng tròn đồng tâm xếp thành dải, giữa chuôi trơn; Met gọi là họa tiết xoắn ốc (`spiral motifs`), nhãn trên hình dùng chữ của Met. | quan sát `VA-01`, `VA-02` |
-| F-10 | **Chờ nguồn:** hồ sơ bảo tàng của kiếm Trung Quốc (`VA-06`) và kiếm Nhật Bản (`VA-07`) cùng thời với `F-1` (tên, niên đại, nơi, chất liệu theo chính bảo tàng, giấy phép ảnh). Chưa có; lời đọc SC-7 chỉ nói "of its time" và không nêu niên đại cụ thể. | chưa có (§9) |
+| F-10 | Met `12.37.145` (*Sword*): "Chinese", 5th–4th century BCE, đồng, dài 46,7 cm, Rogers Fund 1912, tên miền công cộng (`VA-06`); Met `2000.139` (`F-1`) là ca. 5th–2nd century BCE; hai niên đại của Met chồng nhau nên gọi là "cùng thời", ghi niên đại của từng cái trên hình, không so tài nghệ. | `SRC-331`, `SRC-329` |
 
 *Không dùng (Lưỡi dao biên tập, D-036; `PB-8`):* F-6 (chưa đưa vào lời đọc), ai dùng và dùng thế nào, cách chế tạo, nơi khai quật chắc chắn (Met chỉ nói "được cho là"), lý do chuôi bằng đồng mà lưỡi bằng sắt, số lượng kiếm cùng loại, chuyện hồi hương hiện vật.
 
@@ -44,7 +44,7 @@
 | EI-2 | Central insight | Hình dáng của một vật có thể đi tiếp dù chất liệu đổi; nhìn vào chuôi để thấy (cách đọc của Met, `F-8`, nêu kèm "the museum reads this as"). |
 | EI-3 | Intellectual tension | Không có xung đột lịch sử trong nguồn, và kịch bản không tạo phe. Có một câu hỏi mở thật về cách hiểu hiện nay: khi chất liệu đổi mà hình dáng ở lại, đó là "cùng một vật" hay "vật khác"? Hai cách hiểu cùng hợp lý, không phe nào là phe của nguồn; video chỉ hỏi người xem. |
 | EI-4 | Evidence boundary | **Nói được (lời Met):** `F-1` đến `F-4`, `F-7`. **Diễn giải (gắn nhãn "the museum reads this as"):** sự liên tục hơn hai nghìn năm (`F-8`). **Tuyệt đối không khẳng định:** ai dùng và dùng thế nào, cách chế tạo, nơi khai quật chắc chắn, đây là gốc của kiểu kiếm Thái, chủ quyền, hồi hương, lý do chuôi đồng lưỡi sắt. |
-| EI-5 | Audience participation | Theo owner (2026-11-11): đặt thanh kiếm cạnh kiếm Trung Quốc và Nhật Bản cùng thời rồi hỏi "Dong Son, China, or Japan? Which looks the finest to you?" Đây là câu hỏi thẩm mỹ của người xem; kịch bản không nêu bên nào hơn, không tuyên bố xếp hạng (SC-7). |
+| EI-5 | Audience participation | Theo owner (2026-11-11): đặt thanh kiếm cạnh một kiếm Trung Quốc cùng thời của Met rồi hỏi "Dong Son, or China? Which looks finer to you?" Đây là câu hỏi thẩm mỹ của người xem; kịch bản không nêu bên nào hơn, không tuyên bố xếp hạng (SC-7). |
 | EI-6 | Brand connection | `CH-13` nguyên tắc 1 và 2: ngỏ còn hơn bịa, nói rõ ai nói; cam kết cốt lõi nằm trên thẻ cuối (SC-8). |
 
 ## 2. Script (audio and video)
@@ -99,8 +99,8 @@ Objects of Asia. Each artifact, one thing most people miss. Real museum pieces, 
 | VA-02 | Ảnh đen trắng tư liệu của Met (`1676 × 1248 px`): `images/VA-02_dong-son-short-sword-2000.139-2.jpg` | Met Open Access `2000.139` (`SRC-329`) | Public Domain | 2026-11-11 |
 | VA-04 | (bỏ: chưa từng cấp) | — | — | — |
 | VA-03 | Bản đồ vùng Thanh Hóa (không biên giới): `clips/VA-03_map-thanh-hoa.mp4` (chưa dựng) | `Natural Earth` (`D-022`) | Public Domain | — |
-| VA-06 | Ảnh kiếm Trung Quốc cùng thời (**chưa có**) | chờ owner duyệt nguồn | cần Public Domain hoặc CC0 | — |
-| VA-07 | Ảnh kiếm Nhật Bản cùng thời (**chưa có**) | chờ owner duyệt nguồn | cần Public Domain hoặc CC0 | — |
+| VA-06 | Ảnh *Sword* của Met, Trung Quốc (`4000 × 2250 px`): `images/VA-06_chinese-sword-met-25653-1.jpg` | Met Open Access `12.37.145` (`SRC-331`) | Public Domain | 2026-11-11 |
+| VA-07 | (bỏ: ảnh kiếm Nhật Bản không tìm được nguồn miễn phí đã kiểm; owner chọn phương án hai lựa chọn) | — | — | — |
 | VA-05 | Thẻ nguồn hai lớp 4 giây cuối, kèm dòng "Follow Objects of Asia": dựng trong `segments.py` (`CH-9`, chưa dựng) | Tác phẩm tự vẽ | In-house | — |
 
 ## 8. Export and publishing
@@ -109,7 +109,7 @@ Objects of Asia. Each artifact, one thing most people miss. Real museum pieces, 
 ## 9. Self-check against the brief and the platform rules
 - Mọi điều riêng về thanh kiếm truy được về `F-1` đến `F-9` và nêu là lời Met; Thanh Hóa nêu là "được cho là"; không nêu người dùng, cách chế tạo hay chủ quyền; không bàn hồi hương; câu cuối `CH-12`.
 - Thời gian ở §2 là mốc cấp phát cho nhịp hình (SC-5 đến SC-7 dài hơn lời đọc vài giây); đo thật sau khi có giọng. "Lưỡi sắt" là suy từ trường `Medium` (xem F-1), không phải câu của Met.
-- **Cảnh so sánh (owner, 2026-11-11):** cần ảnh kiếm Trung Quốc và Nhật Bản cùng thời, mỗi ảnh có hồ sơ bảo tàng và giấy phép rõ. Đã tìm: Cleveland `1915.232` *Sword* (Hán, 206 TCN đến 220 SCN, CC0) và Met `26566` *Short Sword (Duan Jian)* (ca. TK 4 đến TK 1 TCN, bảo tàng ghi "Eastern Central Asian", không phải Trung Quốc); chưa có kiếm Nhật Bản thời Yayoi nào có ảnh miễn phí đã kiểm (Cleveland chỉ có chuông *dōtaku*, không phải kiếm). Nguồn mới ngoài các kho đã duyệt là việc của owner. Chưa dựng được cảnh này khi chưa có hai ảnh; lời đọc không nêu niên đại các kiếm kia.
+- **Cảnh so sánh (owner, 2026-11-11):** ban đầu ba lựa chọn (Đông Sơn, Trung Quốc, Nhật Bản); không tìm được ảnh kiếm Nhật Bản cùng thời có giấy phép đã kiểm (Cleveland chỉ có chuông *dōtaku*; ảnh của Bảo tàng Quốc gia Tokyo ghi "Attribution", ngoài giới hạn CC0/Public Domain của D-014, owner chưa duyệt), nên theo owner làm **hai lựa chọn**: kiếm Đông Sơn của Met và kiếm Trung Quốc của Met (`12.37.145`). Hai hiện vật cùng bảo tàng nên nhãn ngang nhau. Thêm kiếm Nhật Bản sau khi có ảnh là việc của một bản sau.
 - **Còn hở:** `PB-1` (hai nguồn ngoài bảo tàng) và `PB-30`: mới có `SRC-330` làm bối cảnh; nguồn học thuật thứ hai về chính thanh kiếm chưa tìm được (trang Met chặn truy cập tự động, trang Roots trả nội dung rỗng). Kịch bản vì thế chỉ nói điều Met nói, kèm "the Metropolitan Museum says" hoặc "according to the Metropolitan Museum" và "the museum reads this as"; nếu owner dán nguồn thêm, cập nhật `F-n` ở bản sau.
 
 ## 10. Reviews and approval
