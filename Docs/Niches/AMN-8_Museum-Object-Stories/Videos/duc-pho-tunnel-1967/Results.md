@@ -15,7 +15,7 @@ Chỉ ghi số đo thật; ước tính ghi rõ là ước tính.
 | Khâu | Ngày | Phút | Ghi chú |
 | :--- | :--- | :--- | :--- |
 | Chọn đề tài | 2026-11-11 | Không đo | Owner chọn H1 và hướng nguồn: *"chọn H1, làm tiếp đi"*, *"làm 2. tìm thêm đi"*, *"ok"* |
-| Đọc và duyệt kịch bản | | | |
+| Đọc to và duyệt kịch bản (cả hai bản) | 2026-11-11 | Chờ owner báo | Owner: *"đọc xong rồi, duyệt"*; số phút chưa báo, không ghi ước tính |
 | Tạo giọng | | | |
 | Xem bản dựng, góp ý | | | |
 | Đăng | | | |
