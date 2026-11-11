@@ -62,7 +62,8 @@ def sc2(vo, d):
     t_l = R.at(vo, d, tr('lowered into', 'được hạ xuống'))
     t_m, t_b = R.at(vo, d, tr('today a coastal', 'Ngày nay')), R.at(vo, d, tr('The National Archives caption', 'Chú thích trong kho'))
     K = [(0, VIEW_A), (d, VIEW_B)]; Km = [(t_m - 0.2, R.wide(MAP)), (t_b + 0.5, R.wide(MAP, 0.04))]
-    R.sound('whoosh', 0.1, 1.2)
+    R.sound('whoosh', 0.1, 1.2); R.sound('sea', t_m - 0.1, t_b - t_m + 0.6)   # waves under the coast map (CH-11)
+    R.sound('chime', max(0.5, t_l - 0.4))                                       # the pause before the spotlight on the hole
     def f(t):
         ph = lambda tt: go(HOLE, K, tt); mp = lambda tt: go(MAP, Km, tt)
         fr = R.crossfade(lambda tt: R.crossfade(ph, mp, tt, t_m - 0.2, 0.5), ph, t, t_b, 0.5)
@@ -99,7 +100,7 @@ NEWS_CARD = _news_card()
 def sc3(vo, d):
     t_c = R.at(vo, d, tr("Here's a different kind", 'Có một nguồn khác'))
     Kp = [(0, VIEW_A), (d, VIEW_B)]
-    R.sound('card', max(0.5, t_c - 0.1))
+    R.sound('tick', max(0.5, t_c - 0.1))                                        # a card appears (CH-11: tick, not the closing chord)
     def card(tt):                                   # a slow 4 % push, so the card is never a dead picture (RE-6)
         k = 1 + 0.04 * R.ease((tt - t_c) / max(1.0, d - t_c)); im = NEWS_CARD.resize((int(R.W * k), int(R.H * k)), Image.LANCZOS)
         l, tp = (im.width - R.W) // 2, (im.height - R.H) // 2
@@ -149,7 +150,7 @@ def sc6(vo, d):
 def sc7(vo, d):
     t_n = R.at(vo, d, tr('None of them', 'Chẳng tài liệu nào'))
     K1 = [(0, M0), (3.0, G1), (t_n, G1)]; K2 = [(t_n - 0.4, VIEW_A), (d, VIEW_B)]
-    R.sound('whoosh', 0.2, 1.6)
+    R.sound('whoosh', 0.2, 1.6); R.sound('chime', max(0.5, t_n - 0.5)); R.sound('whoosh', t_n - 0.3, 1.0)   # the answer, then the wide view
     def f(t):
         fr = R.crossfade(lambda tt: go(HOLE, K1, tt), lambda tt: go(HOLE, K2, tt), t, t_n - 0.3, 0.6)
         R.put(fr, R.text(tr('NO SINGLE RECORD IS THE WHOLE PLACE', 'KHÔNG TÀI LIỆU NÀO KỂ HẾT MỘT NƠI'), 'title', cy=1230), R.fade(t, 1.4, d + 1)); return fr   # title after the zoom has left the faces
@@ -177,7 +178,7 @@ END_CARD = _end_card()
 def sc8(vo, d):
     t_card = d - 4.0
     K = [(0, VIEW_A), (d, VIEW_B)]
-    R.sound('card', max(0.5, t_card - 0.1))
+    R.sound('card', max(0.5, t_card - 0.1)); R.sound('linger', t_card, 4.0)    # CH-11 (owner, 2026-11-11): SFX-07 under the last 4 s of every AMN-8 video
     def f(t):
         return R.crossfade(lambda tt: go(HOLE, K, tt), lambda tt: END_CARD.copy(), t, t_card - 0.3, 0.5)
     return f
