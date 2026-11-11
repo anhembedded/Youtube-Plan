@@ -6,7 +6,9 @@ flash screening, subtitle timing, and contact sheets to look at. It measures; a 
 at the sheets) judges. Thresholds mirror Editor-Brief section 4 and the sources named in references/rubric.md.
 
 Usage: probe.py VIDEO [--srt FILE] [--out DIR] [--min-s 60 --max-s 180] [--target-lufs -14 --tol 1.0]
-                      [--times 0,1,2,...] [--step 2.0]
+                      [--times 0,1,2,...] [--step 1.0] [--tile-w 270] [--cols 4] [--per 12]
+  Default sampling (owner, 2026-11-11): one frame every second for the whole video (--step 1.0), each tile 270 px wide (a quarter of the
+  1080 px frame, enough to read an on-screen line), 4 tiles across and 12 per sheet, plus one frame just after every detected cut.
 Needs ffmpeg, ffprobe, Pillow. Exit code 0 always; read the table.
 """
 import argparse, hashlib, json, os, re, shutil, subprocess, sys
@@ -188,17 +190,17 @@ def srt_report(cues):
         if i and a < cues[i - 1][1] - 0.001: overlap.append(i + 1)
     return fast, long_, many, short, overlap
 
-def sheet(path, out, times, w=216):
+def sheet(path, out, times, w=270, cols=4, per=12):
     from PIL import Image, ImageDraw
     os.makedirs(out, exist_ok=True); files = []
     for t in times:
         f = os.path.join(out, 'f_%07.2f.png' % t)
         sh(['ffmpeg', '-y', '-v', 'error', '-ss', '%.3f' % t, '-i', path, '-frames:v', '1', '-vf', 'scale=%d:-2' % w, f])
         if os.path.exists(f): files.append((t, f))
-    sheets = []; per = 12
+    sheets = []
     for k in range(0, len(files), per):
         part = files[k:k + per]; ims = [Image.open(f) for _, f in part]
-        h = max(i.height for i in ims); cols = 6; rows = (len(ims) + cols - 1) // cols
+        h = max(i.height for i in ims); rows = (len(ims) + cols - 1) // cols
         S = Image.new('RGB', (cols * w, rows * (h + 18)), (24, 24, 24)); d = ImageDraw.Draw(S)
         for j, ((t, _), im) in enumerate(zip(part, ims)):
             x, y = (j % cols) * w, (j // cols) * (h + 18)
@@ -235,7 +237,7 @@ def main():
     ap.add_argument('video'); ap.add_argument('--srt'); ap.add_argument('--out', default='review_out')
     ap.add_argument('--min-s', type=float, default=60); ap.add_argument('--max-s', type=float, default=180)
     ap.add_argument('--target-lufs', type=float, default=-14.0); ap.add_argument('--tol', type=float, default=1.0)
-    ap.add_argument('--times'); ap.add_argument('--step', type=float, default=2.0); ap.add_argument('--hook-s', type=float, default=10.0, help='seconds at the start sampled every 1 s')
+    ap.add_argument('--times'); ap.add_argument('--step', type=float, default=1.0); ap.add_argument('--tile-w', type=int, default=270); ap.add_argument('--cols', type=int, default=4); ap.add_argument('--per', type=int, default=12); ap.add_argument('--hook-s', type=float, default=10.0, help='seconds at the start sampled every 1 s')
     a = ap.parse_args()
     P = probe(a.video); fmt = P['format']
     v = next(s for s in P['streams'] if s['codec_type'] == 'video'); au = next((s for s in P['streams'] if s['codec_type'] == 'audio'), None)
@@ -285,7 +287,7 @@ def main():
         times |= set(i * a.step for i in range(int(dur / a.step) + 1) if i * a.step < dur)  # then every --step s
         times |= set(min(dur - 0.05, c + 0.2) for c in M['cuts'])                # just after every detected cut
         times = sorted(times)
-    sheets = sheet(a.video, a.out, times)
+    sheets = sheet(a.video, a.out, times, a.tile_w, a.cols, a.per)
     print('# Probe of %s\n\n- sha256 (first 12): `%s`\n- duration: %.2f s, size: %.1f MiB\n' % (os.path.basename(a.video), sha12(a.video), dur, size))
     print('| ID | Check | Measured | Verdict |\n| :--- | :--- | :--- | :--- |')
     for i, c, val, vd_ in R: print('| %s | %s | %s | %s |' % (i, c, val.replace('|', '/'), vd_))

@@ -257,6 +257,9 @@ def check_backbone():
             if lacking:
                 fail(mp_rel, f"build manifest lacks keys {lacking} (D-056)")
                 continue
+            norm = lambda x: (x or "").replace("\\", "/")        # a manifest written on Windows has backslashes
+            man["script_file"] = norm(man["script_file"])
+            for _k in man.get("inputs", {}): man["inputs"][_k]["file"] = norm(man["inputs"][_k].get("file"))
             if not os.path.exists(os.path.join(ROOT, man["script_file"])):
                 fail(mp_rel, f"build manifest names a script that does not exist: {man['script_file']}")
             elif voice_text_sha12(man["script_file"]) != man["voice_text_sha256_12"]:

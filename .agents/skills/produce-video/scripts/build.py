@@ -120,9 +120,9 @@ def main():
     ffv = (run(['ffmpeg', '-version'], quiet=True).stdout.splitlines() or ['?'])[0]
     import PIL
     man = {'schema': 1, 'decision': 'D-056', 'lang': a.lang, 'built_at': time.strftime('%Y-%m-%dT%H:%M:%S%z'),
-           'script_file': os.path.relpath(script, ROOT), 'script_version': ver.group(1) if ver else None, 'voice_text_sha256_12': vts,
-           'inputs': {'voice': {'file': os.path.relpath(voice, ROOT), 'sha256_12': sha(voice)}, 'subtitles': {'file': os.path.relpath(srt, ROOT), 'sha256_12': sha(srt)},
-                      'segments': {'file': os.path.relpath(a.segments, ROOT), 'sha256_12': sha(a.segments)},
+           'script_file': os.path.relpath(script, ROOT).replace(os.sep, '/'), 'script_version': ver.group(1) if ver else None, 'voice_text_sha256_12': vts,
+           'inputs': {'voice': {'file': os.path.relpath(voice, ROOT).replace(os.sep, '/'), 'sha256_12': sha(voice)}, 'subtitles': {'file': os.path.relpath(srt, ROOT).replace(os.sep, '/'), 'sha256_12': sha(srt)},
+                      'segments': {'file': os.path.relpath(a.segments, ROOT).replace(os.sep, '/'), 'sha256_12': sha(a.segments)},
                       'render_lib': {'file': '.agents/skills/produce-video/scripts/render_lib.py', 'sha256_12': sha(os.path.join(SKILL, 'produce-video', 'scripts', 'render_lib.py'))}},
            'output': {'file_name': name, 'kept_in_repo': False, 'sha256_12': sha(cut), 'size_bytes': os.path.getsize(cut), 'duration_s': round(dur, 2),
                       'integrated_lufs': float(lufs[-1]) if lufs else None, 'true_peak_db': float(tp[-1]) if tp else None, 'c2pa_count': c2pa},
