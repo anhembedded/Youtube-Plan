@@ -104,7 +104,7 @@ def sc5(vo, d):
     """VA-05: the entrance of the newspaper's tunnel (60 to 80 cm) beside a person 1.7 m tall, drawn to one scale. An illustration."""
     sc_ = 400                                      # pixels per metre
     ph = int(1.7 * sc_); x_p = 290; base = 1190; top = base - ph          # head below the title (y 380)
-    cx_c, cy_c = 720, 920
+    cx_c, cy_c = 800, 920
     R.sound('tick', 0.3)
     def f(t):
         fr = Image.new('RGBA', (R.W, R.H), R.BG + (255,)); a = R.ease(t / 0.6); dr = ImageDraw.Draw(fr); col = R.GOLD + (int(255 * a),)
