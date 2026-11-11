@@ -9,12 +9,13 @@ Config (see examples/amn8-01/maps.json):
   "coast": {"center": [lon, lat], "scale": px per degree of latitude, "frame_y": y of the centre,
             "places": [{"name", "lon", "lat", "main": bool}],
             "clips": [{"file", "seconds", "mode": "reveal" | "pulse"}], "still": file, "zoom_end": 1.15}
+  "province": {"admin": "Vietnam", "highlight": "Thanh Hóa"}  (optional: soft fill and the line against Vietnamese neighbours only)
   "route": {"from": {"name", "x", "y"}, "to": {...}, "seconds", "clip", "still", "still_noline"}
 Rules enforced: coastline and land only (no national borders); the frame must not reach
 the Paracel (Hoàng Sa) or Spratly (Trường Sa) islands; no sea names are drawn.
 """
 import json, math, os, sys, urllib.request
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw, ImageFont, ImageFilter
 sys.path.insert(0, os.path.dirname(__file__))
 import render_lib as R
 
@@ -44,6 +45,18 @@ def coast(cfg, out, cache):
         g = f['geometry']
         for poly in (g['coordinates'] if g['type'] == 'MultiPolygon' else [g['coordinates']]):
             if inb(poly[0]): d.polygon([Q(x, y) for x, y in poly[0]], fill=LAND)
+    if cfg.get('province'):      # one Vietnamese province: a soft fill and its line against its Vietnamese neighbours only (D-022: no national border, no coast line of its own)
+        pv = cfg['province']; adm = data(cache, 'ne_10m_admin_1_states_provinces.geojson')['features']
+        vn = [f for f in adm if f['properties'].get('admin') == pv.get('admin', 'Vietnam')]
+        rings = lambda f: [r for poly in (f['geometry']['coordinates'] if f['geometry']['type'] == 'MultiPolygon' else [f['geometry']['coordinates']]) for r in [poly[0]]]
+        hit = next(f for f in vn if f['properties']['name'] == pv['highlight'])
+        key = lambda x, y: (round(x, 3), round(y, 3)); others = {key(x, y) for f in vn if f is not hit for r in rings(f) for x, y in r}
+        fill = Image.new('RGBA', base.size, (0, 0, 0, 0)); fd = ImageDraw.Draw(fill); ln = Image.new('RGBA', base.size, (0, 0, 0, 0)); ld = ImageDraw.Draw(ln)
+        for r in rings(hit):
+            fd.polygon([Q(x, y) for x, y in r], fill=R.GOLD + (46,))
+            for (x0, y0), (x1, y1) in zip(r, r[1:]):
+                if key(x0, y0) in others and key(x1, y1) in others: ld.line([Q(x0, y0), Q(x1, y1)], fill=R.GOLD + (210,), width=7)
+        fill = fill.filter(ImageFilter.GaussianBlur(14)); base = base.convert('RGBA'); base.alpha_composite(fill); base.alpha_composite(ln); base = base.convert('RGB'); d = ImageDraw.Draw(base)
     for f in line['features']:
         g = f['geometry']
         for p in (g['coordinates'] if g['type'] == 'MultiLineString' else [g['coordinates']]):

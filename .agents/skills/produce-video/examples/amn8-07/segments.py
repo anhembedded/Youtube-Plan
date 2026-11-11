@@ -25,11 +25,14 @@ IMG = lambda n: Image.open(os.path.join(VID, 'images', n)).convert('RGB')
 SW = IMG('VA-01_dong-son-short-sword-2000.139-1.jpg')            # 4000 x 2627, handle on the left, blade on the right
 OLD = IMG('VA-02_dong-son-short-sword-2000.139-2.jpg')           # 1676 x 1248, black and white archive photograph of the same sword
 CN = IMG('VA-06_chinese-sword-met-25653-1.jpg')                  # 4000 x 2250, Chinese sword, Met 12.37.145
-MAP = IMG('VA-03_map-thanh-hoa_vi.jpg' if VI else 'VA-03_map-thanh-hoa.jpg')   # Natural Earth coast and land only (D-022)
-for _i in (SW, OLD, CN): _i.orient_from_wide = True
+MAP = IMG('VA-03_map-thanh-hoa_vi.jpg' if VI else 'VA-03_map-thanh-hoa.jpg')   # Natural Earth coast and land; the Thanh Hoa line is drawn only against Vietnamese provinces (D-022: no national border)
+MAP_W = IMG('VA-03_map-thanh-hoa_wide_vi.jpg' if VI else 'VA-03_map-thanh-hoa_wide.jpg')
+DRUM = IMG('VA-08_dong-son-miniature-drum-met-2000.284.57.jpg')   # 3402 x 2560, another Dong Son bronze of the Met (2000.284.57)
+for _i in (SW, OLD, CN, DRUM): _i.orient_from_wide = True
 
 SRC_01 = tr('Image: The Metropolitan Museum of Art · 2000.139', 'Ảnh: The Metropolitan Museum of Art · 2000.139')
 SRC_02 = tr('Image: The Metropolitan Museum of Art · 2000.139 (archive photo)', 'Ảnh: The Metropolitan Museum of Art · 2000.139 (ảnh tư liệu)')
+SRC_08 = tr('Image: The Metropolitan Museum of Art · 2000.284.57', 'Ảnh: The Metropolitan Museum of Art · 2000.284.57')
 SRC_06 = tr('Image: The Metropolitan Museum of Art · 12.37.145', 'Ảnh: The Metropolitan Museum of Art · 12.37.145')
 TITLE_Y = 380
 
@@ -64,23 +67,28 @@ def sc2(vo, d):
         R.put(fr, R.text(tr('BRONZE HANDLE', 'CHUÔI ĐỒNG'), 'note', cy=1215, size=44), R.fade(t, t_h, d + 1)); return fr
     return f
 
+D_WIDE, D_BAND, D_BAND2 = (1000, 1250, 2300), (1750, 1680, 1000), (1000, 950, 1000)   # the miniature drum: whole, the lower band of linked circles, the upper band
 def sc3(vo, d):
+    t_o = R.at(vo, d, tr('appears on other', 'còn xuất hiện trên'))
     t_u = R.at(vo, d, tr('in the museum', 'theo lời bảo tàng'))
-    K = [(0, H_WIDE), (2.0, H_CLOSE), (d, H_CLOSE2)]
-    R.sound('chime', max(0.5, t_u - 0.2))
+    K = [(0, H_WIDE), (2.0, H_CLOSE), (t_o - 0.2, H_CLOSE2)]; Kd = [(t_o - 0.4, D_WIDE), (t_o + 1.2, D_BAND), (t_u - 0.3, D_BAND2)]; K2 = [(t_u - 0.4, H_CLOSE2), (d, H_CLOSE)]
+    R.sound('chime', max(0.5, t_u - 0.2)); R.sound('whoosh', t_o - 0.3, 1.0)
     def f(t):
-        fr = go(SW, K, t)
-        R.put(fr, R.text(SRC_01, 'credit'), R.fade(t, 0.2, d + 1))
-        R.put(fr, R.text(tr('THE MET: “LINKED SPIRAL MOTIFS”', 'MET: “HOA VĂN XOẮN ỐC NỐI NHAU”'), 'note', cy=1215, size=40), R.fade(t, 0.4, t_u - 0.1))
+        a = lambda tt: go(SW, K, tt); b = lambda tt: go(DRUM, Kd, tt); c = lambda tt: go(SW, K2, tt)
+        fr = R.crossfade(lambda tt: R.crossfade(a, b, tt, t_o - 0.3, 0.5), c, t, t_u - 0.4, 0.5)
+        if t < t_o - 0.3 or t > t_u - 0.3: R.put(fr, R.text(SRC_01, 'credit'), R.fade(t, 0.2, t_o - 0.3) + R.fade(t, t_u - 0.4, d + 1))
+        else: R.put(fr, R.text(SRC_08, 'credit'), R.fade(t, t_o - 0.3, t_u - 0.3))
+        R.put(fr, R.text(tr('THE MET: “LINKED SPIRAL MOTIFS”', 'MET: “HOA VĂN XOẮN ỐC NỐI NHAU”'), 'note', cy=1215, size=40), R.fade(t, 0.4, t_o - 0.4))
+        R.put(fr, R.text(tr('ANOTHER DONG SON BRONZE · THE MET', 'MỘT ĐỒ ĐỒNG ĐÔNG SƠN KHÁC · MET'), 'note', cy=1215, size=40), R.fade(t, t_o - 0.2, t_u - 0.4))
         R.put(fr, R.text(tr('THE MET: “UP TO THIS POINT, UNPRECEDENTED”', 'MET: “CHO ĐẾN NAY, CHƯA TỪNG CÓ TIỀN LỆ”'), 'note', cy=1215, size=40), R.fade(t, t_u, d + 1)); return fr
     return f
 
 def sc4(vo, d):
     t_s = R.at(vo, d, tr('This sword is said', 'Thanh kiếm này được cho là'))
-    Km = [(0, R.wide(MAP)), (d, R.wide(MAP, 0.05))]
+    Kw = [(0, R.wide(MAP_W)), (t_s, R.wide(MAP_W, 0.05))]; Km = [(t_s - 0.6, R.wide(MAP)), (d, R.wide(MAP, 0.05))]
     R.sound('whoosh', 0.1, 1.2); R.sound('tick', t_s)
     def f(t):
-        fr = go(MAP, Km, t)
+        fr = R.crossfade(lambda tt: go(MAP_W, Kw, tt), lambda tt: go(MAP, Km, tt), t, t_s - 0.5, 0.7)
         R.put(fr, R.text(tr('Map: Natural Earth', 'Bản đồ: Natural Earth'), 'credit'), R.fade(t, 0.2, d + 1))
         R.put(fr, R.text(tr('SAID TO COME FROM: THANH HOA', 'ĐƯỢC CHO LÀ TỪ THANH HÓA'), 'note', cy=1215, size=40), R.fade(t, t_s, d + 1))
         R.put(fr, R.text(tr('(THE MET)', '(THEO MET)'), 'note', cy=1268, size=40), R.fade(t, t_s, d + 1)); return fr
@@ -97,13 +105,35 @@ def sc5(vo, d):
         R.put(fr, R.text(tr('SIMILAR SWORDS STILL USED IN THE 1800s (NOT SHOWN)', 'KIẾM TƯƠNG TỰ VẪN ĐƯỢC DÙNG THẾ KỶ 19 (KHÔNG CÓ ẢNH)'), 'note', cy=1215, size=40), R.fade(t, t_n - 0.5, d + 1)); return fr
     return f
 
+def _timeline(t, d):
+    """VA-11: an original graphic: this sword (ca. 5th–2nd c. BCE) and "similar swords still in use" (19th c.), joined by one line; dates are the Met's, no scale is implied."""
+    fr = Image.new('RGBA', (R.W, R.H), R.BG + (255,)); dr = ImageDraw.Draw(fr); a = R.ease(t / 0.7)
+    x, y0, y1 = 300, 560, 1150; col = R.GOLD + (int(255 * a),)
+    n = R.ease((t - 0.7) / 2.2); yy = y0 + (y1 - y0) * n
+    dr.line([(x, y0), (x, yy)], fill=col, width=8)
+    for yv, lit in ((y0, 1.0), (y1, R.ease((t - 2.4) / 0.6))):
+        dr.ellipse([x - 22, yv - 22, x + 22, yv + 22], fill=R.GOLD + (int(255 * a * lit),))
+    f1, f2 = ImageFont.truetype(R.BOLD(), 48), ImageFont.truetype(R.REG(), 40)
+    dr.text((x + 60, y0 - 34), tr('ca. 5th–2nd c. BCE', 'khoảng TK 5–2 TCN'), font=f1, fill=R.WHITE + (int(255 * a),), anchor='lm')
+    dr.text((x + 60, y0 + 24), tr('THIS SWORD (THE MET)', 'THANH KIẾM NÀY (MET)'), font=f2, fill=R.CARD + (int(255 * a),), anchor='lm')
+    b = R.ease((t - 2.4) / 0.6)
+    dr.text((x + 60, y1 - 34), tr('19th century', 'thế kỷ 19'), font=f1, fill=R.WHITE + (int(255 * b),), anchor='lm')
+    dr.text((x + 60, y1 + 24), tr('SIMILAR SWORDS STILL IN USE', 'KIẾM TƯƠNG TỰ VẪN ĐƯỢC DÙNG'), font=f2, fill=R.CARD + (int(255 * b),), anchor='lm')
+    dr.text((x + 60, y1 + 70), tr('(THE MET, NOT SHOWN)', '(THEO MET, KHÔNG CÓ ẢNH)'), font=f2, fill=R.CARD + (int(255 * b),), anchor='lm')
+    c = R.ease((t - 3.0) / 0.6)
+    dr.text((x + 90, (y0 + y1) // 2 - 30), tr('2,000+', '2.000+'), font=ImageFont.truetype(R.BOLD(), 92), fill=R.GOLD + (int(255 * c),), anchor='lm')
+    dr.text((x + 90, (y0 + y1) // 2 + 50), tr('YEARS (THE MET)', 'NĂM (THEO MET)'), font=f2, fill=R.WHITE + (int(255 * c),), anchor='lm')
+    return fr
+
 def sc6(vo, d):
-    K = [(0, R.wide(SW)), (d, R.wide(SW, 0.05))]
-    R.sound('chime', 0.4)
+    t_g = max(3.0, d * 0.45)
+    K = [(0, R.wide(SW)), (t_g, R.wide(SW, 0.05))]
+    R.sound('chime', 0.4); R.sound('tick', t_g + 0.9); R.sound('tick', t_g + 3.0)
     def f(t):
-        fr = go(SW, K, t)
-        R.put(fr, R.text(SRC_01, 'credit'), R.fade(t, 0.2, d + 1))
-        R.put(fr, R.text(tr('THE MET: 2,000+ YEARS OF CONTINUITY', 'MET: HƠN 2.000 NĂM LIÊN TỤC'), 'note', cy=1215, size=40), R.fade(t, 0.8, d + 1)); return fr
+        fr = R.crossfade(lambda tt: go(SW, K, tt), lambda tt: _timeline(max(0.0, tt - t_g), d), t, t_g - 0.3, 0.6)
+        R.put(fr, R.text(SRC_01, 'credit'), R.fade(t, 0.2, t_g - 0.2))
+        R.put(fr, R.text(tr('Original graphic · dates: The Metropolitan Museum of Art', 'Đồ họa tự làm · niên đại: The Metropolitan Museum of Art'), 'credit'), R.fade(t, t_g, d + 1))
+        R.put(fr, R.text(tr('THE MET: 2,000+ YEARS OF CONTINUITY', 'MET: HƠN 2.000 NĂM LIÊN TỤC'), 'note', cy=1300, size=40), R.fade(t, t_g + 3.2, d + 1)); return fr
     return f
 
 # SC-7: two tiles of the same size, the same pixels per centimetre, each photograph untouched (the object is never cut out or retouched; only the
