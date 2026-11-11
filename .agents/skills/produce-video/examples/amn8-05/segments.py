@@ -86,8 +86,12 @@ def sc3(vo, d):
     t_c = R.at(vo, d, "Here's a different kind")
     Kp = [(0, VIEW_A), (d, VIEW_B)]
     R.sound('card', max(0.5, t_c - 0.1))
+    def card(tt):                                   # a slow 4 % push, so the card is never a dead picture (RE-6)
+        k = 1 + 0.04 * R.ease((tt - t_c) / max(1.0, d - t_c)); im = NEWS_CARD.resize((int(R.W * k), int(R.H * k)), Image.LANCZOS)
+        l, tp = (im.width - R.W) // 2, (im.height - R.H) // 2
+        return im.crop((l, tp, l + R.W, tp + R.H))
     def f(t):
-        return R.crossfade(lambda tt: go(HOLE, Kp, tt), lambda tt: NEWS_CARD.copy(), t, t_c - 0.2, 0.5)
+        return R.crossfade(lambda tt: go(HOLE, Kp, tt), card, t, t_c - 0.2, 0.5)
     return f
 
 def sc5(vo, d):
