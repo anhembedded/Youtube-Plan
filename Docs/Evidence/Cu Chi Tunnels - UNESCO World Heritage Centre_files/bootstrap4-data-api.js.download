@@ -1,0 +1,45 @@
+/* Copy Bootstrap 4 data attributes onto the Bootstrap 5 names before Bootstrap starts. */
+(function () {
+  var names = ["toggle", "target", "dismiss", "ride", "slide", "slide-to", "parent", "spy", "placement", "content", "html", "trigger", "interval", "keyboard", "backdrop", "offset"];
+
+  function upgrade(el) {
+    var i, from, to;
+    if (!el || !el.getAttribute) {
+      return;
+    }
+    for (i = 0; i < names.length; i++) {
+      from = "data-" + names[i];
+      to = "data-bs-" + names[i];
+      if (el.hasAttribute(from) && !el.hasAttribute(to)) {
+        el.setAttribute(to, el.getAttribute(from));
+      }
+    }
+  }
+
+  function upgradeTree(root) {
+    var nodes, i;
+    upgrade(root);
+    if (!root || !root.querySelectorAll) {
+      return;
+    }
+    nodes = root.querySelectorAll("[data-toggle], [data-target], [data-dismiss], [data-ride], [data-slide], [data-parent], [data-spy], [data-placement], [data-content]");
+    for (i = 0; i < nodes.length; i++) {
+      upgrade(nodes[i]);
+    }
+  }
+
+  upgradeTree(document);
+  if (window.MutationObserver) {
+    new MutationObserver(function (records) {
+      var i, j, nodes;
+      for (i = 0; i < records.length; i++) {
+        nodes = records[i].addedNodes;
+        for (j = 0; j < nodes.length; j++) {
+          if (nodes[j].nodeType === 1) {
+            upgradeTree(nodes[j]);
+          }
+        }
+      }
+    }).observe(document.documentElement, { childList: true, subtree: true });
+  }
+})();
