@@ -2,7 +2,7 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.8 (2026-11-11): thêm "Ngày nay, Đức Phổ là một phường ven biển của tỉnh Quảng Ngãi, miền Trung" ở SC-2 (F-13) theo câu hỏi của owner · 0.7 (2026-11-11): sau vòng 2 của chu kỳ D-055: SC-3 gắn đúng một xã, "người dân ở đó đã hoàn thành công sự đào hầm" · 0.6 (2026-11-11): sau kiểm độc lập vòng 1 của chu kỳ D-055: bỏ lời kể 1973, "huyện Đức Phổ", "hoàn thành", SC-5 một ý, "nhưng cái hố này không nằm ở đó", "Chẳng tài liệu nào" · 0.5 (2026-11-11): biên tập lời kể cho tai theo D-055 (SC-1, 3, 6, 7 viết lại theo ý của cảnh; dữ kiện và lời hứa không đổi) · 0.4 (2026-11-11): sau kiểm độc lập vòng 2 (sửa cùng bản Anh 0.7: bỏ "vẫn", gán lời kể 1973 cho trưởng thôn, "cái hố này không phải địa đạo Củ Chi", năm đọc nhất quán, tiêu đề SC-7) · 0.3 (2026-11-11): làm từ kịch bản tiếng Anh bản 0.6 sau kiểm độc lập vòng 1 (bỏ cảnh lỗ thông hơi, Insight mới, câu hỏi cuối mới, sửa câu cụt và calque, đọc năm kiểu nói "một chín sáu bảy") · 0.2 (2026-11-11): bản 0.5 · 0.1 (2026-11-11) |
+| Version | 0.9 (2026-11-11): thống nhất từ theo quy ước hố / đường hầm / hang (§3a): SC-7 "đường hầm người dân đào" thay "cái hầm" · 0.8 (2026-11-11): thêm "Ngày nay, Đức Phổ là một phường ven biển của tỉnh Quảng Ngãi, miền Trung" ở SC-2 (F-13) theo câu hỏi của owner · 0.7 (2026-11-11): sau vòng 2 của chu kỳ D-055: SC-3 gắn đúng một xã, "người dân ở đó đã hoàn thành công sự đào hầm" · 0.6 (2026-11-11): sau kiểm độc lập vòng 1 của chu kỳ D-055: bỏ lời kể 1973, "huyện Đức Phổ", "hoàn thành", SC-5 một ý, "nhưng cái hố này không nằm ở đó", "Chẳng tài liệu nào" · 0.5 (2026-11-11): biên tập lời kể cho tai theo D-055 (SC-1, 3, 6, 7 viết lại theo ý của cảnh; dữ kiện và lời hứa không đổi) · 0.4 (2026-11-11): sau kiểm độc lập vòng 2 (sửa cùng bản Anh 0.7: bỏ "vẫn", gán lời kể 1973 cho trưởng thôn, "cái hố này không phải địa đạo Củ Chi", năm đọc nhất quán, tiêu đề SC-7) · 0.3 (2026-11-11): làm từ kịch bản tiếng Anh bản 0.6 sau kiểm độc lập vòng 1 (bỏ cảnh lỗ thông hơi, Insight mới, câu hỏi cuối mới, sửa câu cụt và calque, đọc năm kiểu nói "một chín sáu bảy") · 0.2 (2026-11-11): bản 0.5 · 0.1 (2026-11-11) |
 | Status | Draft; vừa biên tập lời kể (D-055), chờ kiểm độc lập kiểm lại phần đổi, rồi owner đọc to và duyệt cùng bản tiếng Anh |
 | Brief & Nguồn | Dùng chung [Pilot-Brief.md](../Pilot-Brief.md) và bảng `F-1`..`F-12` tại [kịch bản gốc §1](../S2_facts-and-script.md#1-facts); không thêm dữ kiện nào |
 | Kênh đăng | TikTok (số đo tách riêng, [D-048](../../../../../Decisions/D-048_amn8-vietnamese-track-tiktok.md)); giọng và đăng theo D-048 và Q-019 |
@@ -16,6 +16,7 @@ Mọi câu trong lời đọc truy về `F-n` của [kịch bản gốc §1](../
 | :--- | :--- | :--- | :--- | :--- |
 | Duc Pho (Đức Phổ) | Đức Phổ | ĐỨC PHỔ, PHƯỜNG ĐỨC PHỔ (nay) | tên Việt, viết đúng dấu như báo Sài Gòn Giải Phóng (`SRC-311`); catalog NARA viết "Duc Pho" không dấu | giữ dấu trong bản Việt; không gọi "thị xã" hay "thị trấn" vì chưa kiểm cấp hành chính năm 1967 |
 | Cu Chi tunnels | địa đạo Củ Chi | ĐỊA ĐẠO CỦ CHI | tên Việt; hồ sơ UNESCO của Việt Nam (`SRC-310`) và Wikipedia tiếng Việt (`SRC-309`) cùng dùng "Củ Chi" | chỉ ở hook (`F-11`) |
+| hố / đường hầm / hang (quy ước từ của video) | "cái hố" khi tả điều thấy trong ảnh (SC-1, SC-7); "đường hầm" khi kể lại chú thích hoặc bài báo (SC-2, SC-3, SC-5, SC-7); "hang" chỉ khi trích chữ "cave" của chú thích ảnh thứ hai (SC-6) | như lời đọc | theo owner (2026-11-11): *"thống nhất hố với đường hầm"*; bản Anh dùng "hole", "tunnel", "cave" theo cùng quy ước | không dùng "hầm" đứng một mình trong lời đọc, trừ "công sự đào hầm" (chữ của bài báo, SC-3) |
 | "địa đạo" (tên báo dùng) | "đường hầm" trong lời đọc | "đường hầm" | báo gọi "địa đạo" (`SRC-311`); lời đọc dùng "đường hầm" cho cả hai nơi để đồng nhất với bản Anh "tunnel" | ghi lựa chọn theo vòng 1 |
 | Sầu Đâu, Phổ Minh | không đọc | Rừng Sầu Đâu, xã Phổ Minh, Đức Phổ | tên Việt trong bài báo (`SRC-311`) | chỉ trên thẻ chữ |
 | Sài Gòn Giải Phóng | không đọc | Sài Gòn Giải Phóng, 6/3/2019 | tên báo (`SRC-311`) | chỉ trên thẻ chữ; trong lời đọc nói "một tờ báo Việt Nam" |
@@ -33,7 +34,7 @@ Mọi câu trong lời đọc truy về `F-n` của [kịch bản gốc §1](../
 | SC-4 | (bỏ từ bản 0.3) | (cảnh lỗ thông hơi đã bỏ cùng bản gốc; ID giữ lại) | — | — |
 | SC-5 (C) | 39–49 s | Theo tờ báo, tính đến năm hai không một chín, cửa đường hầm ấy chỉ còn rộng khoảng sáu mươi đến tám mươi xăng-ti-mét, và một số đoạn đã sập. | `VA-05`: "MINH HỌA · ƯỚC TÍNH CỦA BÁO, TÍNH ĐẾN NĂM 2019" | F-8 |
 | SC-6 (S) | 49–64 s | Mấy tháng sau, cách Đức Phổ tám ki-lô-mét về phía tây, có thêm một bức ảnh: mấy người lính đang đi trên con đường đất. Chú thích nói họ vừa chui ra khỏi một cái hang. [short pause] Ảnh không cho thấy cái hang đó. | `VA-02`, cắt khung tránh băng tên; dòng "CHÚ THÍCH CỦA NARA · 26/10/1967 · NGƯỜI LÍNH SAU ĐÓ ĐƯỢC XÁC ĐỊNH LẠI"; không nêu tên lính | F-2, F-4 |
-| SC-7 (I) | 64–77 s | Bức ảnh giữ lại một khoảnh khắc, còn chú thích cho biết quân đội đã ghi lại điều gì. Tờ báo thì kể về cái hầm người dân đào. [short pause] Chẳng tài liệu nào nói ai đã đào cái hố này. | `VA-01`, hình đôi với SC-1; tiêu đề "KHÔNG TÀI LIỆU NÀO KỂ HẾT MỘT NƠI" | F-1, F-2, F-6 |
+| SC-7 (I) | 64–77 s | Bức ảnh giữ lại một khoảnh khắc, còn chú thích cho biết quân đội đã ghi lại điều gì. Tờ báo thì kể về đường hầm người dân đào. [short pause] Chẳng tài liệu nào nói ai đã đào cái hố này. | `VA-01`, hình đôi với SC-1; tiêu đề "KHÔNG TÀI LIỆU NÀO KỂ HẾT MỘT NƠI" | F-1, F-2, F-6 |
 | SC-8 (A) | 77–83 s | Ở nơi bạn sống, chỗ nào có một câu chuyện mà không tài liệu nào kể trọn? | `VA-02` hoặc `VA-01` giữ yên; thẻ nguồn `VA-07` 4 giây: "Ảnh: Binh chủng Thông tin Lục quân Mỹ (US Army Signal Corps), National Archives, NAID 530613, 17331470", "Báo: Sài Gòn Giải Phóng, 6/3/2019", dòng khai báo giọng chỉ khi giọng là AI (D-018) | F-6 |
 
 ## 3b. Ghi chú giọng
@@ -53,7 +54,7 @@ Theo tờ báo, tính đến năm hai không một chín, cửa đường hầm 
 
 Mấy tháng sau, cách Đức Phổ tám ki-lô-mét về phía tây, có thêm một bức ảnh: mấy người lính đang đi trên con đường đất. Chú thích nói họ vừa chui ra khỏi một cái hang. [short pause] Ảnh không cho thấy cái hang đó.
 
-Bức ảnh giữ lại một khoảnh khắc, còn chú thích cho biết quân đội đã ghi lại điều gì. Tờ báo thì kể về cái hầm người dân đào. [short pause] Chẳng tài liệu nào nói ai đã đào cái hố này.
+Bức ảnh giữ lại một khoảnh khắc, còn chú thích cho biết quân đội đã ghi lại điều gì. Tờ báo thì kể về đường hầm người dân đào. [short pause] Chẳng tài liệu nào nói ai đã đào cái hố này.
 
 Ở nơi bạn sống, chỗ nào có một câu chuyện mà không tài liệu nào kể trọn?
 ```
@@ -72,3 +73,4 @@ Dùng chung sổ `VA` của [kịch bản gốc §7](../S2_facts-and-script.md#7
 | 5 (bản 0.6, 2026-11-11) | Chờ vòng 2 của chu kỳ này | chờ | |
 | 6 (bản 0.6, 2026-11-11) | Phiên làm việc riêng, vòng 2 của chu kỳ D-055 | không còn lỗi chặn; cao: SC-3 "những hầm ở đó được hoàn thành" nới nguồn từ xã ra cả huyện, bị động kiểu dịch | đã sửa (bản 0.7): "ở một xã thuộc huyện Đức Phổ… người dân ở đó đã hoàn thành công sự đào hầm"; hết hai vòng của chu kỳ, chữ đổi chỉ được tự kiểm (D-055); máy rà NR-4 (câu 7 là SC-3, "từ năm 1945 đến năm 1950" là một giai đoạn): giữ |
 | 7 (bản 0.7→0.8, 2026-11-11) | Trợ lý thêm câu "Ngày nay, Đức Phổ là một phường ven biển của tỉnh Quảng Ngãi, miền Trung" theo câu hỏi của owner; chữ mới chưa qua kiểm độc lập (D-055) | F-13 (SRC-318, SRC-319); SC-2 còn ba câu, một ý (nơi chụp) | không | bản 0.8 |
+| 8 (bản 0.8→0.9, 2026-11-11) | Trợ lý thống nhất từ theo ý owner (chữ đổi chỉ ở SC-7, không đổi nghĩa; chưa qua kiểm độc lập, D-055) | "cái hầm người dân đào" thành "đường hầm người dân đào"; quy ước hố / đường hầm / hang thêm vào §3a | không | bản 0.9 |
