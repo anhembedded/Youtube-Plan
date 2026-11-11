@@ -103,8 +103,8 @@ def sc3(vo, d):
 def sc5(vo, d):
     """VA-05: the entrance of the newspaper's tunnel (60 to 80 cm) beside a person 1.7 m tall, drawn to one scale. An illustration."""
     sc_ = 400                                      # pixels per metre
-    ph = int(1.7 * sc_); x_p = 290; base = 1110; top = base - ph
-    cx_c, cy_c = 720, 840
+    ph = int(1.7 * sc_); x_p = 290; base = 1190; top = base - ph          # head below the title (y 380)
+    cx_c, cy_c = 720, 920
     R.sound('tick', 0.3)
     def f(t):
         fr = Image.new('RGBA', (R.W, R.H), R.BG + (255,)); a = R.ease(t / 0.6); dr = ImageDraw.Draw(fr); col = R.GOLD + (int(255 * a),)
@@ -125,7 +125,7 @@ def sc5(vo, d):
         fr = fr.crop((l, tp, l + R.W, tp + R.H))
         R.put(fr, R.text('Sài Gòn Giải Phóng · 6 March 2019', 'credit'), R.fade(t, 0.3, d + 1))
         R.put(fr, R.text('THE ENTRANCE, 2019', 'title', cy=TITLE_Y), R.fade(t, 0.2, d + 1))
-        R.put(fr, R.text('ILLUSTRATION · NEWSPAPER ESTIMATE', 'note', cy=1200, size=40), R.fade(t, 0.8, d + 1)); return fr
+        R.put(fr, R.text('ILLUSTRATION · NEWSPAPER ESTIMATE', 'note', cy=1285, size=40), R.fade(t, 0.8, d + 1)); return fr
     return f
 
 def sc6(vo, d):
