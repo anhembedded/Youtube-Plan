@@ -57,3 +57,9 @@ A fix is not done until the same commit adds a regression test named `test_regre
 
 ## 6. Definition of done for a change in `tools/vidkit/`
 A change is done only when: it cites the `VK-nn` it serves; its tests exist at the right level (§3) and pass at all four levels; a fixed bug has its regression test (§4); the import-direction test and the public-API test pass; the SPEC and SAD change in the same commit if the change touches them; and `python3 .github/scripts/check_docs.py` passes.
+
+## 7. Independent review
+1. **A design or a code change is reviewed by someone other than its writer** (Constitution §1, QA hat: never verify your own work). Design: one review per module, right after it is written. Code: one review per group of up to three tasks, ending at a milestone boundary (D-070).
+2. **Independent means a separate read with its own context:** a fresh agent given only the SPEC, the SAD, these rules, the contracts already approved and the artifact under review, never the writer's reasoning. This is independent in context, not in model: state that limit in the log, and the owner's approval at EPIC-009L is the human check.
+3. **The reviewer checks, in this order:** the contract is complete (pre/post conditions, invariants, errors, units); every `VK-nn` it claims has a named test; dependency direction and ports follow §2; no hidden global state; the four test levels are planned or run; migration notes keep the behaviour that fixed a past bug.
+4. **The review leaves a log** (design: section 10 of the module design; code: Notes of the task) with findings sorted into blocking, needs fixing and minor. A blocking finding stops the task; it is fixed and re-reviewed.

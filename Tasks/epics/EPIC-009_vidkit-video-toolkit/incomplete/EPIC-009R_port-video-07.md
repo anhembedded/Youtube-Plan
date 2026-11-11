@@ -28,6 +28,7 @@ Chi tiết viết sau khi duyệt thiết kế. Bọc `sc1` đến `sc8` bằng 
 
 ## 3. Acceptance criteria
 - [ ] 1. Chi tiết viết sau khi duyệt thiết kế. Bọc `sc1` đến `sc8` bằng `FnLayer` hoặc lớp thật; so từng giây với bản dựng 2026-11-11 (VK-30); chín lỗi đã biết thành chín test hồi quy (VK-48); đo thời gian dựng, ghi vào Results; chốt dung sai. (Chi tiết viết sau khi owner duyệt bộ thiết kế, EPIC-009L.) Phục vụ R-14, R-19 và C1 qua D-067.
+- [ ] 2. Rà soát độc lập cho nhóm task P, Q, R (khép mốc 1): một lượt đọc và chạy riêng, không phải người viết mã, kiểm mã theo thiết kế đã duyệt, quy tắc mã và bốn tầng test; phát hiện chặn đã sửa; kết quả ghi ở mục Notes của task này (D-070).
 
 
 ## 4. Approach

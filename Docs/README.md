@@ -233,6 +233,7 @@ Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nh�
 | D-067 | Bộ công cụ dựng video `vidkit` bằng Python, đặt ở `tools/vidkit/` (sửa quy tắc repo không chứa mã sản phẩm) — [chi tiết](Decisions/D-067_video-toolkit-vidkit-python.md) | R-14, R-19, C1, D-021, D-056, D-065 | Accepted | 2026-11-11 |
 | D-068 | Kiến trúc `vidkit`: mô-đun xếp tầng, cảnh là đồ thị lớp có siêu dữ liệu — [chi tiết](Decisions/D-068_vidkit-architecture-layered-scene-graph.md) | R-14, R-19, C1, D-067 | Accepted | 2026-11-11 |
 | D-069 | Quy tắc mã của `vidkit`: SOLID, tiêm phụ thuộc, bốn tầng test (unit, module, integration, regression) — [chi tiết](Decisions/D-069_vidkit-code-rules-solid-di-four-test-levels.md) | R-14, R-19, C1, D-067, D-068 | Accepted | 2026-11-11 |
+| D-070 | Nhịp rà soát độc lập của `vidkit`: mỗi mô-đun thiết kế một lượt, cài đặt ba task một lượt — [chi tiết](Decisions/D-070_vidkit-independent-review-cadence.md) | R-14, R-19, C1, D-069 | Accepted | 2026-11-11 |
 | D-049 | AMN-8: thử lời mời tương tác trong video, xen kẽ có và không có, từ video kế tiếp — [chi tiết](Decisions/D-049_amn8-cta-ab-test.md) | A12, A21, R-12, KPI-3, KPI-4 | Accepted | 2026-11-10 |
 | D-020 | Dùng ảnh di tích Đồng Dương trong sách Parmentier 1918 (miền công cộng) cho video thử của AMN-8 — [chi tiết](Decisions/D-020_use-public-domain-parmentier-1918-photos.md) | Gate 3, C1, C7 | Accepted (dòng ghi nguồn đổi theo D-027) | 2026-11-04 |
 

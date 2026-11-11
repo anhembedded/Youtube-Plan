@@ -28,6 +28,7 @@ Chi tiết viết sau khi duyệt thiết kế. Gồm: `Layer`, `Scene`, `FnLaye
 
 ## 3. Acceptance criteria
 - [ ] 1. Chi tiết viết sau khi duyệt thiết kế. Gồm: `Layer`, `Scene`, `FnLayer`, `Sequence`, sổ đăng ký, bộ test hợp đồng; bộ cài ffmpeg; dựng một khung và dựng cảnh ra tệp. Đo cách đẩy khung (ống hay tệp tạm) và ghi vào D-nnn nếu cần. (Chi tiết viết sau khi owner duyệt bộ thiết kế, EPIC-009L.) Phục vụ R-14, R-19 và C1 qua D-067.
+- [ ] 2. Rà soát độc lập cho nhóm task M, N, O: một lượt đọc và chạy riêng, không phải người viết mã, kiểm mã theo thiết kế đã duyệt, quy tắc mã và bốn tầng test; phát hiện chặn đã sửa; kết quả ghi ở mục Notes của task này (D-070).
 
 
 ## 4. Approach

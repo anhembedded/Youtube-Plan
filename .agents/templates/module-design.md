@@ -64,3 +64,9 @@ description: The format of the design of one vidkit module (tools/vidkit/docs/mo
 
 ## 9. Điều còn mở và tiếp theo
 {Điều chưa quyết (chốt ở đâu), task thi hành, ai duyệt.}
+
+## 10. Nhật ký rà soát độc lập
+<!-- Mỗi lượt rà soát (D-070) do một lượt đọc riêng, không phải lượt viết thiết kế. Ghi cả phát hiện đã sửa. -->
+| Ngày | Người rà soát | Phát hiện chặn / cần sửa / nhỏ | Kết luận |
+| :--- | :--- | :--- | :--- |
+| {YYYY-MM-DD} | {ngữ cảnh riêng hoặc owner} | {số lượng, mỗi phát hiện một dòng bên dưới} | {Đạt / Sửa rồi rà soát lại} |

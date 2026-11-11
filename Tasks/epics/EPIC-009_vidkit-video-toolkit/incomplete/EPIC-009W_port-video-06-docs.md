@@ -28,6 +28,7 @@ Chi tiết viết sau khi duyệt thiết kế. Video 06 dựng lại bằng vid
 
 ## 3. Acceptance criteria
 - [ ] 1. Chi tiết viết sau khi duyệt thiết kế. Video 06 dựng lại bằng vidkit, hình không đổi; tài liệu sử dụng; cập nhật hướng dẫn dựng video `produce-video`; gỡ `render_lib.py` khi không còn ai gọi. (Chi tiết viết sau khi owner duyệt bộ thiết kế, EPIC-009L.) Phục vụ R-14, R-19 và C1 qua D-067.
+- [ ] 2. Rà soát độc lập cho nhóm task V, W (khép mốc 5): một lượt đọc và chạy riêng, không phải người viết mã, kiểm mã theo thiết kế đã duyệt, quy tắc mã và bốn tầng test; phát hiện chặn đã sửa; kết quả ghi ở mục Notes của task này (D-070).
 
 
 ## 4. Approach
