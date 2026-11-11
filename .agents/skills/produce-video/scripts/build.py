@@ -105,7 +105,7 @@ def main():
         pr = run([sys.executable, os.path.join(SKILL, 'review-video', 'scripts', 'probe.py'), cut, '--srt', srt, '--out', os.path.join(out, 'probe')], quiet=True)
         rep = os.path.join(out, 'probe-report.md'); open(rep, 'w', encoding='utf-8').write(pr.stdout)
         rows = re.findall(r'^\| ([A-Z]{2}-\d+) \|.*\| (PASS|FLAG|REVIEW|INFO) \|$', pr.stdout, re.M)
-        probe = {'flag': sorted(i for i, v in rows if v == 'FLAG'), 'review': sorted(i for i, v in rows if v == 'REVIEW'), 'report': os.path.relpath(rep, ROOT)}
+        probe = {'flag': sorted(i for i, v in rows if v == 'FLAG'), 'review': sorted(i for i, v in rows if v == 'REVIEW'), 'report': (os.path.relpath(rep, ROOT) if os.path.abspath(rep).startswith(ROOT + os.sep) else os.path.basename(rep))}
     print('5/6 measured: %.2f s, %.1f MiB, %s LUFS, true peak %s, c2pa %d; probe FLAG %s REVIEW %s' % (
         dur, os.path.getsize(cut) / 2**20, lufs[-1] if lufs else '?', tp[-1] if tp else '?', c2pa, probe['flag'], probe['review']))
     # 6. manifest
