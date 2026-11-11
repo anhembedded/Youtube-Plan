@@ -1,0 +1,63 @@
+"""The affine implementation of Transform: float coefficients, no rounding between frames (VK-04)."""
+from __future__ import annotations
+
+from dataclasses import dataclass
+
+from PIL import Image
+
+from ..contracts.transform import Transform
+
+__all__ = ["Affine"]
+
+
+@dataclass(frozen=True)
+class Affine(Transform):
+    """The map `x' = a*x + b*y + c`, `y' = d*x + e*y + f` from source pixels to frame pixels.
+
+    >>> Affine.translate(0.25, 0).apply_point(1, 1)
+    (1.25, 1)
+    >>> Affine.scale(2, 2, cx=1, cy=1).apply_point(2, 1)
+    (3, 1)
+    """
+    a: float = 1.0
+    b: float = 0.0
+    c: float = 0.0
+    d: float = 0.0
+    e: float = 1.0
+    f: float = 0.0
+
+    @staticmethod
+    def translate(dx: float, dy: float) -> "Affine":
+        return Affine(1, 0, dx, 0, 1, dy)
+
+    @staticmethod
+    def scale(sx: float, sy: float | None = None, cx: float = 0.0, cy: float = 0.0) -> "Affine":
+        sy = sx if sy is None else sy
+        return Affine(sx, 0, cx - sx * cx, 0, sy, cy - sy * cy)
+
+    def then(self, other: "Affine") -> "Affine":
+        """Apply `self` first, then `other`."""
+        return Affine(other.a * self.a + other.b * self.d, other.a * self.b + other.b * self.e, other.a * self.c + other.b * self.f + other.c,
+                      other.d * self.a + other.e * self.d, other.d * self.b + other.e * self.e, other.d * self.c + other.e * self.f + other.f)
+
+    def apply_point(self, x: float, y: float) -> tuple[float, float]:
+        return (self.a * x + self.b * y + self.c, self.d * x + self.e * y + self.f)
+
+    def inverse(self) -> "Affine":
+        det = self.a * self.e - self.b * self.d
+        if det == 0:
+            raise ValueError("a singular affine map has no inverse")
+        return Affine(self.e / det, -self.b / det, (self.b * self.f - self.c * self.e) / det,
+                      -self.d / det, self.a / det, (self.c * self.d - self.a * self.f) / det)
+
+    def warp(self, image: Image.Image, size: tuple[int, int]) -> Image.Image:
+        """Resample into a transparent RGBA image of `size`; alpha is premultiplied while resampling so edges stay clean.
+
+        >>> out = Affine.translate(1.5, 0).warp(Image.new("RGBA", (4, 4), (255, 0, 0, 255)), (8, 4))
+        >>> (out.size, out.getpixel((0, 0))[3], out.getpixel((7, 0))[3])
+        ((8, 4), 0, 0)
+        """
+        inv = self.inverse()
+        pre = image.convert("RGBa")
+        out = pre.transform(size, Image.Transform.AFFINE, (inv.a, inv.b, inv.c, inv.d, inv.e, inv.f), Image.Resampling.BICUBIC)
+        return out.convert("RGBA")

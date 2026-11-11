@@ -1,0 +1,30 @@
+"""What a check reports."""
+from __future__ import annotations
+
+from dataclasses import dataclass
+
+from vidkit.core import VidkitError
+
+__all__ = ["Finding", "LintFailed"]
+
+
+@dataclass(frozen=True)
+class Finding:
+    """One problem found by lint or by a file check.
+
+    >>> Finding("LINT-SOURCE-LINE", "image has no source line", scene="SC-1", second=0.0).severity
+    'error'
+    """
+    code: str
+    message: str
+    scene: str | None = None
+    second: float | None = None
+    severity: str = "error"
+
+
+class LintFailed(VidkitError):
+    """Raised when a build must stop on error findings.
+
+    >>> str(LintFailed("1 finding", scene="SC-1"))
+    '1 finding (scene: SC-1)'
+    """

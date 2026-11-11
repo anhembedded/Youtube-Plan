@@ -1,0 +1,26 @@
+"""The shared contract test of every Layer implementation (VK-47, part)."""
+from vidkit.core import PillowCanvas
+
+from tests.fakes.doubles import make_ctx
+
+
+class LayerContract:
+    """Mix into a TestCase and set `make_layer()`."""
+
+    def make_layer(self):
+        raise NotImplementedError
+
+    def test_layer_contract_for_every_layer_kind(self):
+        layer = self.make_layer()
+        self.assertIn(layer.kind, {"image", "text", "source_line"})
+        start, end = layer.span
+        self.assertLess(start, end)
+        if layer.kind == "image":
+            self.assertTrue(layer.source.strip())
+        else:
+            self.assertEqual(layer.source, "")
+        a, b = PillowCanvas((60, 100)), PillowCanvas((60, 100))
+        t = (start + end) / 2
+        layer.draw(a, t, make_ctx())
+        layer.draw(b, t, make_ctx())
+        self.assertEqual(a.image.tobytes(), b.image.tobytes(), "draw must not change state shared between calls")

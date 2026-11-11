@@ -51,20 +51,20 @@ flowchart TB
   project --> qa
   project --> render
   project --> audio
+  project --> assets
+  project --> media
   niche --> fx
-  niche --> assets
   niche --> scene
   fx --> scene
   qa --> scene
-  qa --> media
   render --> scene
-  render --> media
-  audio --> media
+  assets --> niche
+  media --> render
+  media --> qa
   scene --> core
-  assets --> core
 ```
 
-Mũi tên là "dùng" ở mức thiết kế. Ngoài các mũi tên vẽ, mọi mô-đun được nhập `core` (kiểu, lỗi, cổng dùng chung như `Reporter`). Quy tắc: chỉ được dùng theo chiều mũi tên, không có vòng. Ở mức mã (AD-9), mô-đun phụ thuộc vào **cổng** (`Protocol`) do chính nó khai báo, còn lớp cụ thể (ví dụ bộ mã hóa ffmpeg của `media`) chỉ được `project` ghép vào; vì vậy `render` không nhập `media`, mà nhận một bộ mã hóa qua hàm khởi tạo. Test quét các câu `import` và fail khi vi phạm (VK-43, VK-44).
+Mũi tên là "nhập" (import) ở mức mã, theo D-072: cổng là lớp trừu tượng nên bộ cài đặt phải nhập mô-đun khai báo cổng của nó (`assets` nhập `niche` để cài `ImageSource`; `media` nhập `render` và `qa` để cài `Encoder` và `MediaProbe`), còn mô-đun khai báo không bao giờ nhập bộ cài đặt. Ngoài các mũi tên vẽ, mọi mô-đun được nhập `core` (kiểu, lỗi, cổng dùng chung như `Reporter`). Chỉ `project` (gốc ghép nối) nhập `media`, `assets`, `audio` để nối chúng vào. Mô-đun khác chỉ nhập qua gói gốc của mô-đun. Test quét các câu `import` và fail khi vi phạm (VK-43, VK-44, VK-50).
 
 | Mô-đun | Trách nhiệm | Nội dung chính | Dùng | Chuyển từ mã hiện nay |
 | :--- | :--- | :--- | :--- | :--- |
@@ -123,8 +123,9 @@ Lint (`qa`) không đi qua vòng này: nó đọc `span`, `bounds`, `moving`, `s
 | AD-5 | Dựng song song theo cảnh, tiến trình riêng | Chia khung trong cảnh | Đã chạy được; chỉ chia nhỏ hơn nếu đo thấy cần |
 | AD-6 | Đăng ký tường minh | Tự dò mô-đun | Dễ test, không phụ thuộc hệ điều hành |
 | AD-7 | Hồ sơ ngách là dữ liệu JSON có số phiên bản giản đồ | Mã Python cho từng ngách | Đổi ngách không sửa mã (VK-36) |
+| AD-10 | Trừu tượng là mặc định: mọi lớp có hành vi là lớp trừu tượng trong `contracts/` cộng cài đặt trong `impl/`; kiểu giá trị và lỗi ở `models/`; mỗi tệp tối đa 400 dòng; gốc mô-đun chỉ có `__init__.py`; nhập giữa mô-đun chỉ qua gói gốc | Lớp cụ thể dùng trực tiếp; thư mục trộn nhiều cấp | D-072 (owner): chưa biết sẽ mở rộng tới đâu |
 | AD-8 | Mỗi mô-đun công khai qua `__all__`, tên nội bộ bắt đầu bằng `_` | Mọi thứ công khai | Biết cái gì được giữ ổn định |
-| AD-9 | Cổng `Protocol` do mô-đun cần nó khai báo; lớp cụ thể tiêm qua hàm khởi tạo; gốc ghép nối duy nhất là `project` | Nhập lớp cụ thể khắp nơi, biến toàn cục | D-069: thay bộ vẽ hay bộ mã hóa mà không sửa mô-đun khác; test dùng đối tượng giả (VK-44) |
+| AD-9 | Cổng là lớp trừu tượng (`abc.ABC`, D-072) do mô-đun cần nó khai báo; lớp cụ thể tiêm qua hàm khởi tạo; gốc ghép nối duy nhất là `project` | Nhập lớp cụ thể khắp nơi, biến toàn cục | D-069: thay bộ vẽ hay bộ mã hóa mà không sửa mô-đun khác; test dùng đối tượng giả (VK-44) |
 
 ## 8. Việc xuyên suốt
 - **Tất định:** không số ngẫu nhiên không gieo hạt; thứ tự dựng không ảnh hưởng kết quả (VK-01, 12).

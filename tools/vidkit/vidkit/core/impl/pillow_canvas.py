@@ -1,0 +1,41 @@
+"""The Pillow implementation of Canvas."""
+from __future__ import annotations
+
+from PIL import Image
+
+from ..contracts.canvas import Canvas
+from ..models.types import Colour
+
+__all__ = ["PillowCanvas"]
+
+
+class PillowCanvas(Canvas):
+    """The frame being built. It starts opaque, so compositing never leaves a hole.
+
+    >>> c = PillowCanvas((4, 4), (10, 20, 30))
+    >>> c.composite(Image.new("RGBA", (4, 4), (255, 255, 255, 128)))
+    >>> c.image.getpixel((0, 0))
+    (133, 138, 143, 255)
+    """
+
+    def __init__(self, size: tuple[int, int], background: Colour = (0, 0, 0)) -> None:
+        self._image = Image.new("RGBA", size, background + (255,))
+
+    @property
+    def image(self) -> Image.Image:
+        return self._image
+
+    @property
+    def size(self) -> tuple[int, int]:
+        return self._image.size
+
+    def fill(self, colour: Colour) -> None:
+        self._image.paste(colour + (255,), (0, 0, *self._image.size))
+
+    def composite(self, layer: Image.Image, opacity: float = 1.0) -> None:
+        if layer.size != self._image.size:
+            raise ValueError(f"layer size {layer.size} differs from canvas size {self._image.size}")
+        if opacity < 1.0:
+            layer = layer.copy()
+            layer.putalpha(layer.getchannel("A").point(lambda v: round(v * max(0.0, opacity))))
+        self._image.alpha_composite(layer)

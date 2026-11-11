@@ -15,6 +15,7 @@ import hashlib
 import json
 import os
 import re
+import subprocess
 import sys
 import urllib.parse
 
@@ -410,6 +411,18 @@ def check_python():
             fail(path, f"line {e.lineno}: Python syntax error: {e.msg}")
 
 
+def check_vidkit_tests():
+    """The four test levels of tools/vidkit run in order and must pass (D-069, VK-41); a skipped media level is printed, never silent."""
+    runner = os.path.join(ROOT, "tools", "vidkit", "run_tests.py")
+    if not os.path.exists(runner):
+        return
+    run = subprocess.run([sys.executable, runner], capture_output=True, text=True)
+    if run.returncode != 0:
+        fail("tools/vidkit", "tests failed:\n" + (run.stdout + run.stderr)[-2000:])
+    else:
+        print(run.stdout.rstrip())
+
+
 AGENT_FILES = ("CLAUDE.md", "GEMINI.md")
 AGENT_PATH = re.compile(r"(?:`|@)((?:\.agents|\.claude|\.github|Docs|Tasks)/[^`\s)]+)")
 
@@ -496,6 +509,7 @@ def main():
     check_file_sizes()
     check_resume()
     check_python()
+    check_vidkit_tests()
     if args.extract_mermaid:
         extract_mermaid(all_md, args.extract_mermaid)
 

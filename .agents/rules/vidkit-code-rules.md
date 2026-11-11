@@ -1,25 +1,37 @@
 # vidkit code rules
 
-Apply these rules to every line of code under `tools/vidkit/` (D-067, D-068, D-069). They sit below the Constitution and `CLAUDE.md` and above skills (Constitution §4). The requirements they serve are in [SPEC](../../tools/vidkit/docs/SPEC.md) (`VK-nn`); the architecture is in [SAD](../../tools/vidkit/docs/SAD.md). A rule marked **[test]** is enforced by a test that fails the guard; a rule without it is checked by reading.
+Apply these rules to every line of code under `tools/vidkit/` (D-067, D-068, D-069, D-072). They sit below the Constitution and `CLAUDE.md` and above skills (Constitution §4). The requirements they serve are in [SPEC](../../tools/vidkit/docs/SPEC.md) (`VK-nn`); the architecture is in [SAD](../../tools/vidkit/docs/SAD.md). A rule marked **[test]** is enforced by a test that fails the guard; a rule without it is checked by reading.
 
 ## 1. SOLID, as it applies in Python
 
 | Principle | Rule | Check |
 | :--- | :--- | :--- |
-| **S** Single responsibility | A module does only what its row in SAD §4 says; a class or function has one reason to change. A function that does two jobs (draw and measure, render and write a file) is split. Size limits, e.g. a function up to 40 lines and a file up to 400 lines, are set at milestone 1 from measured code and then only fall | [test] size limits; reading |
+| **S** Single responsibility | A module does only what its row in SAD §4 says; a class or function has one reason to change. A function that does two jobs (draw and measure, render and write a file) is split. A file has at most 400 lines (owner, D-072); a function has at most 40 lines (set at M0 from measured code, longest 22) and the limit only falls | [test] file and function size; reading |
 | **O** Open/closed | Add an effect, transition, use case or niche by adding a class and registering it (VK-14). Never edit `core` or `scene` for that, and never write an `if name == "..."` chain over effect names | Reading; the "dummy effect" test of VK-14 |
 | **L** Liskov | Every implementation of `Layer`, `Transition`, `Encoder` or another port passes the shared contract tests of its port. A test base class (the contract) runs against every registered implementation automatically, so a new effect is checked the moment it is registered | [test] contract tests (VK-47) |
-| **I** Interface segregation | Ports are small `typing.Protocol` classes with only what the consumer calls (for example `Clock`, `AssetStore`, `Encoder`, `Meter`). A consumer depends on the narrowest port, never on a concrete class or a fat interface | Reading |
+| **I** Interface segregation | Ports are small abstract classes (`abc.ABC`, never `typing.Protocol`, D-072) with only what the consumer calls (for example `Clock`, `ImageSource`, `Encoder`, `MediaProbe`). A consumer depends on the narrowest port, never on a concrete class or a fat interface | Reading |
 | **D** Dependency inversion | See §2 | [test] import direction (VK-43) |
 
 ## 2. Dependency injection
 
-1. **A port is declared by the module that needs it**, as a `Protocol` in that module. A concrete adapter lives in the module that owns the technology (the ffmpeg adapter in `media`, the Pillow canvas in `core`, file access in `assets`). A port used by several modules (for example `Reporter`) is declared in `core`, the one module every other module may import; say so in its design.
+1. **A port is declared by the module that needs it**, as an abstract class in that module's `contracts/`. A concrete adapter lives in the module that owns the technology (the ffmpeg adapter in `media`, the Pillow canvas in `core`, file access in `assets`). A port used by several modules (for example `Reporter`) is declared in `core`, the one module every other module may import; say so in its design.
 2. **Constructor injection only.** A class receives its collaborators as constructor arguments. No module-level instances, no singletons, no mutable module-level state, no reaching into `os.environ`, the clock, the file system or a subprocess from inside logic (`ctx` of SAD §5 is the injected context for a render).
-3. **One composition root: `project`.** Only `project` (the CLI and the build pipeline) and tests may import a concrete adapter and wire it to the modules that need it. Every other module imports only the modules its row in SAD §4 allows (the arrows) and, from them, only types and ports, never a concrete adapter (`media`, `assets`, `audio`).
+3. **One composition root: `project`.** Only `project` (the CLI and the build pipeline) and tests may import a concrete adapter and wire it to the modules that need it. Every other module imports only the modules its row in SAD §4 allows (the arrows), through their module root, and never a concrete adapter (`media`, `assets`, `audio`). An adapter imports the module that declares the abstract class it implements (D-072); the declaring module never imports the adapter.
 4. **`core`, `scene` and `fx` are pure.** They do no file, process or network input or output; frames depend only on `t` and `ctx` (VK-01).
 5. **Determinism is injected too.** Random numbers come from a seeded generator passed in; time comes from a `Clock`; neither is read from the environment.
 6. **Test doubles are hand-written fakes** kept in `tools/vidkit/tests/fakes/`, one per port, reused by every test. `unittest.mock` is allowed only for a single call that is too small for a fake; a test that mocks the thing it claims to test is a defect.
+
+## 1b. Abstract by default (owner, D-072)
+1. **Every class that has behaviour is an abstract class plus an implementation.** The abstract class (`abc.ABC`, methods marked `@abstractmethod`) lives in `contracts/`; each implementation in `impl/` subclasses it. Code that uses a behaviour depends only on the abstract class.
+2. **The only exceptions are things that are 100% certain never to need a second form:** immutable value types (frozen dataclasses without behaviour that could vary) and exception classes, both in `models/`. When unsure, make it abstract.
+3. **The exception list is mechanical [test]:** the architecture test lists every allowed concrete-only class with its reason; adding to the list needs the owner.
+4. **Free functions** are allowed only as stateless helpers inside `impl/`; a helper that could be replaced or extended becomes a class behind an abstract class.
+
+## 1c. Layout of the code (owner, D-072)
+1. **One level per directory.** In each module (a directory under `vidkit/`) the root holds only `__init__.py`; code goes in `contracts/` (abstract classes), `models/` (value types and errors) or `impl/` (implementations). Abstract classes never sit in `models/` or `impl/`; concrete classes never sit in `contracts/`. A subfolder of `impl/` groups implementations of one concern when `impl/` grows. **[test]**
+2. **At most 400 lines per file**, comments and blank lines included. A file that grows past that is split by concern, not squeezed. **[test]**
+3. **Imports across modules go through the module root** (`from vidkit.core import X`), never into `contracts/`, `models/` or `impl/` of another module; inside a module, nothing imports `impl/` except the module's own `__init__.py`. **[test]**
+4. **Tests mirror the source tree** under `tests/<level>/<module>/`; files of different levels never share a directory (§3).
 
 ## 3. Tests: four levels, each with its own job
 
@@ -53,7 +65,7 @@ A fix is not done until the same commit adds a regression test named `test_regre
 5. Paths are built with `pathlib` and saved with `/` (VK-34); never a shell-specific command.
 6. Errors are subclasses of one `VidkitError` and name the file, scene and second at fault and how to fix it (VK-42).
 7. A new third-party package is a Tier C decision: never add it in a code change (D-067).
-8. The minimum Python version is fixed at milestone 1 after checking the owner's machine, and written once in the package metadata.
+8. The minimum Python version is written once in `tools/vidkit/pyproject.toml` (3.12, the version of CI; tested locally on 3.13; lower versions untested).
 
 ## 6. Definition of done for a change in `tools/vidkit/`
 A change is done only when: it cites the `VK-nn` it serves; its tests exist at the right level (§3) and pass at all four levels; a fixed bug has its regression test (§4); the import-direction test and the public-API test pass; the SPEC and SAD change in the same commit if the change touches them; and `python3 .github/scripts/check_docs.py` passes.

@@ -1,6 +1,6 @@
 # EPIC-009Y — Dựng walking skeleton: lát cắt chạy được, test bốn tầng xanh
 
-**Status:** 🔵 Backlog
+**Status:** 🟡 In progress
 **Source:** Owner, chat 2026-11-11: *"tui muốn build walking skeleton trước sau đó mới đi sau từng module"*
 **Risk:** 🟡 — mã mới lần đầu, dễ phình to; giữ đúng lát cắt đã thiết kế
 **Size:** L — mười mô-đun mỏng, khung test bốn tầng, lát cắt đầu cuối
@@ -49,3 +49,6 @@ Viết test trước cho từng mảnh (đỏ rồi xanh), mỗi mô-đun một 
 
 ## 6. Verification
 Mỗi tiêu chí kiểm bằng lệnh chạy thật (dựng clip, `ffprobe`, bốn lệnh `unittest`, `check_docs.py`). Chưa làm: Not done.
+
+## Resume
+Bắt đầu 2026-11-11. Thiết kế: [SKELETON.md](../../../../tools/vidkit/docs/SKELETON.md) v0.3. Môi trường: Python 3.13, Pillow 12.3, ffmpeg 6.1 trên Linux; CI dùng Python 3.12. Việc kế tiếp: dựng `tools/vidkit/vidkit/` (mười gói) và `tools/vidkit/tests/` bốn tầng, chạy bốn tầng, nối vào guard và workflow, đo, rà soát độc lập (D-070), đóng.

@@ -23,7 +23,12 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Links, IDs, registers, maps, two layers, secrets
+      - name: Pillow and ffmpeg for the vidkit tests
+        run: |
+          python3 -m pip install pillow
+          ffmpeg -version | head -1
+
+      - name: Links, IDs, registers, maps, two layers, secrets, vidkit tests
         run: python3 .github/scripts/check_docs.py --extract-mermaid "$RUNNER_TEMP/mermaid"
 
       - uses: actions/setup-node@v4

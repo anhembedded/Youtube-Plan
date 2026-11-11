@@ -1,0 +1,37 @@
+"""The abstract scene: a frame as a pure function of time (VK-01)."""
+from __future__ import annotations
+
+from abc import ABC, abstractmethod
+
+from vidkit.core import Composition, Ctx, Frame
+
+from .layer import Layer
+
+__all__ = ["Scene"]
+
+
+class Scene(ABC):
+    """A named set of layers on a composition.
+
+    >>> sorted(Scene.__abstractmethods__)
+    ['composition', 'frame', 'layers', 'name']
+    """
+
+    @property
+    @abstractmethod
+    def name(self) -> str:
+        """A label such as `SC-1`, used in errors."""
+
+    @property
+    @abstractmethod
+    def composition(self) -> Composition:
+        """Size, fps and length."""
+
+    @property
+    @abstractmethod
+    def layers(self) -> tuple[Layer, ...]:
+        """Layers from bottom to top."""
+
+    @abstractmethod
+    def frame(self, t: float, ctx: Ctx) -> Frame:
+        """The frame at second `t`; same inputs give the same pixels, in any call order."""

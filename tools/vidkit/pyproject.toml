@@ -1,0 +1,8 @@
+[project]
+name = "vidkit"
+version = "0.0.1"
+description = "A toolkit that makes short vertical videos (D-067, D-068, D-069, D-072)."
+requires-python = ">=3.12"
+dependencies = ["Pillow"]
+
+# Run from this folder: python -m vidkit build ...   and   python run_tests.py

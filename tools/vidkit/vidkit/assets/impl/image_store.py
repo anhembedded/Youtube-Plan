@@ -1,0 +1,36 @@
+"""Loads pictures and measures their backdrop colour (VK-07, VK-19)."""
+from __future__ import annotations
+
+from pathlib import Path
+
+from PIL import Image
+
+from vidkit.core import Picture
+from vidkit.niche import ImageSource
+
+from ..models.errors import AssetError, ImageTooLarge
+
+__all__ = ["ImageStore"]
+
+
+class ImageStore(ImageSource):
+    """Backdrop colour is the mean of the four corner pixels (a skeleton choice, EPIC-009F refines it); files over `max_bytes` are refused.
+
+    >>> ImageStore().load.__name__
+    'load'
+    """
+
+    def __init__(self, max_bytes: int = 50 * 1024 * 1024) -> None:
+        self._max = max_bytes
+
+    def load(self, path: Path) -> Picture:
+        path = Path(path)
+        if not path.is_file():
+            raise AssetError("image file not found", file=str(path), fix="check the --image path")
+        if path.stat().st_size > self._max:
+            raise ImageTooLarge(f"image is {path.stat().st_size} bytes, over the {self._max} byte limit (D-028)", file=str(path), fix="shrink the file")
+        with Image.open(path) as im:
+            img = im.convert("RGBA")
+        w, h = img.size
+        corners = [img.getpixel(p)[:3] for p in ((0, 0), (w - 1, 0), (0, h - 1), (w - 1, h - 1))]
+        return Picture(img, tuple(round(sum(c[i] for c in corners) / 4) for i in range(3)))

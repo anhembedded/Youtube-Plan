@@ -1,6 +1,6 @@
 # vidkit — Thiết kế walking skeleton (M0)
 
-**Trạng thái:** v0.3, đã sửa theo hai lượt rà soát độc lập (§10); hết hai vòng nên không có lượt ba, xem §10. **Quyết định:** [D-071](../../../Docs/Decisions/D-071_vidkit-walking-skeleton-first.md). **Task:** EPIC-009X. **Đặc tả:** [SPEC](SPEC.md). **Kiến trúc:** [SAD](SAD.md). **Quy tắc mã:** [vidkit-code-rules](../../../.agents/rules/vidkit-code-rules.md).
+**Trạng thái:** v0.4: v0.3 đã qua hai lượt rà soát độc lập (§10, không có lượt ba); v0.4 thêm §4b theo D-072 (lớp trừu tượng mặc định, bố cục thư mục, 400 dòng), chưa rà soát lại phần này. **Quyết định:** [D-071](../../../Docs/Decisions/D-071_vidkit-walking-skeleton-first.md). **Task:** EPIC-009X. **Đặc tả:** [SPEC](SPEC.md). **Kiến trúc:** [SAD](SAD.md). **Quy tắc mã:** [vidkit-code-rules](../../../.agents/rules/vidkit-code-rules.md).
 
 ## At a glance
 - **Vấn đề:** thiết kế mười mô-đun trên giấy có thể sai ở chỗ giao nhau (cổng, kiểu dùng chung, cách đẩy khung vào ffmpeg) mà chỉ lộ ra khi chạy.
@@ -72,6 +72,24 @@ Track im lặng không cần cổng: `audio` ghi một tệp WAV, `project` đư
 
 Quy tắc nhập (test kiểm ở §5): cạnh được phép là các mũi tên của SAD §4, cộng hai cạnh ngầm mà SAD §4 sẽ ghi thêm trong cùng commit: mọi mô-đun được nhập `core` (kiểu, lỗi, cổng dùng chung) và `niche` được nhập `scene` (nó dựng `Scene`). Từ mô-đun được nhập chỉ lấy kiểu và cổng (quy tắc mã §2.3); chỉ `project` và test được nhập `media`, `assets` và `audio` (các lớp cụ thể). Test dùng đúng tập cạnh này, không dùng bao đóng bắc cầu.
 
+## 4b. Lớp trừu tượng và bố cục (D-072)
+Mỗi mô-đun có `contracts/` (lớp trừu tượng), `models/` (kiểu giá trị, lỗi), `impl/` (cài đặt); gốc mô-đun chỉ có `__init__.py`; mỗi tệp tối đa 400 dòng. Cổng là lớp trừu tượng `abc.ABC`, không còn `Protocol`. Lớp trừu tượng và cài đặt trong lát cắt:
+
+| Mô-đun | Lớp trừu tượng (`contracts/`) | Cài đặt (`impl/`) | Kiểu giá trị và lỗi (`models/`) |
+| :--- | :--- | :--- | :--- |
+| `core` | `Transform`, `Canvas`, `TextRenderer`, `FontSource`, `Reporter` | `Affine`, `PillowCanvas`, `PillowTextRenderer` | `Composition`, `Rect`, `Picture`, `Theme`, `MediaFacts`, `Ctx`, `VidkitError` |
+| `scene` | `Layer`, `Scene` | `LayeredScene` | không có |
+| `fx` | `Motion` | `MicroPush`, `ImageLayer`, `TextLayer`, `SourceLineLayer` | không có |
+| `assets` | không khai báo cổng riêng | `FileFontSource` (cài `FontSource`), `ImageStore` (cài `ImageSource` của `niche`) | `AssetError` và các lỗi con |
+| `audio` | `TrackWriter` | `WaveTrackWriter` | không có |
+| `media` | không khai báo cổng riêng | `FfmpegEncoder` (cài `Encoder`), `FfprobeProbe` (cài `MediaProbe`) | `MediaError` |
+| `render` | `Encoder`, `SceneRenderer` | `FrameSceneRenderer` | không có |
+| `qa` | `MediaProbe`, `LintRule`, `Linter` | `SourceLineRule`, `RuleLinter`, `FactsChecker` | `Finding`, `LintFailed` |
+| `niche` | `ImageSource`, `UseCase` | `SingleObjectUseCase` | `NicheProfile`, `SingleObjectRequest` |
+| `project` | `Clock`, `ManifestWriter`, `ClipBuilder` | `SystemClock`, `ConsoleReporter`, `JsonManifestWriter`, `StandardClipBuilder` | `BuildRequest`, `Dependencies` |
+
+Hai ca test mới ở tầng module (kiến trúc): `test_every_behaviour_class_is_abstract_with_implementation_and_exceptions_listed` (VK-49) và `test_layout_one_level_per_directory_and_400_lines` (VK-50). Các lớp trừu tượng nêu ở bảng thay các mục "cổng" ở §4; các mục §4 giữ nguyên vai trò, chỉ đổi dạng thành lớp trừu tượng. Vì cổng là lớp trừu tượng, `assets` nhập `niche` và `media` nhập `render`, `qa` để cài chúng (SAD §4 đã đổi chiều mũi tên). Khi dựng, `Theme` bỏ trường tên font (`FileFontSource` nhận họ font từ `NicheProfile`), `Ctx` thêm `TextRenderer`, `Layer.text` là chuỗi lớp hiển thị (rỗng với lớp ảnh).
+
 ## 5. Kế hoạch test của lát cắt
 Bốn thư mục trong `tools/vidkit/tests/` (quy tắc mã §3). Tên ca kiểm là tên dự kiến.
 
@@ -81,7 +99,7 @@ Bốn thư mục trong `tools/vidkit/tests/` (quy tắc mã §3). Tên ca kiểm
 | Unit | `test_core_text_alpha_leaves_no_hole` (chữ có độ trong suốt ghép lên nền đục, alpha còn 255 mọi nơi) | `FontSource` giả trả về font mặc định của Pillow | VK-05 |
 | Unit | `test_composition_frame_count_and_time` (60 khung, `t = i / fps`) | không | VK-03 |
 | Unit | `test_vidkit_error_carries_context` (tệp, cảnh, giây, cách sửa) | không | VK-42 |
-| Module `core` | `test_missing_font_error_names_searched_paths` | thư mục tạm | VK-18, VK-42 |
+| Module `assets` | `test_missing_font_error_names_searched_paths` | thư mục tạm | VK-18, VK-42 |
 | Module `scene` | `test_scene_frame_is_pure_function_of_t` (gọi `frame` theo hai thứ tự, cùng byte; khung riêng bằng khung trong chuỗi) | lớp giả | VK-01 |
 | Module `scene` | `test_layer_contract_for_every_layer_kind` (bộ test hợp đồng của `Layer` chạy trên lớp ảnh, chữ và dòng nguồn: `span` hợp lệ, `draw` không đổi trạng thái chung, `kind` khớp trường bắt buộc) | không | VK-47 (một phần) |
 | Module `fx` | `test_push_scale_grows_linearly_with_time` (tỉ lệ phóng 1,00 đến 1,06 theo `t`, không làm tròn) | ảnh tổng hợp | `FX-01`, VK-04 |
