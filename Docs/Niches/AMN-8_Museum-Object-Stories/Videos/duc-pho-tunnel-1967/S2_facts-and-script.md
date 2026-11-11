@@ -2,7 +2,7 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.3 (2026-11-11): sau review ngoài do owner gửi (§10 vòng 3): bỏ câu hồi ký Mỹ, SC-3 nói rõ ảnh không cho biết ai đào, SC-3 và SC-4 không dùng ảnh Mỹ làm nền, SC-4 đúng chữ của báo, bỏ `VA-04`, SC-7 đổi Insight, sửa lẫn giọng (AMN-8 dùng giọng AI theo D-025, không phải D-045) · 0.2 (2026-11-11): sau vòng tự kiểm 1 (SC-1 không nói chiều xuống, SC-3 đến SC-5 chỉ nói về một hầm trong bài báo, thêm F-10, SC-6 dùng chữ "cave" của chú thích, SC-7 rút gọn, SC-4 đổi nền) · 0.1 (2026-11-11) |
+| Version | 0.4 (2026-11-11): owner đề nghị liên hệ địa đạo Củ Chi: SC-1 mở bằng "You may know the Cu Chi tunnels. This is a different one.", thêm F-11, nhãn "NOT CỦ CHI" · 0.3 (2026-11-11): sau review ngoài do owner gửi (§10 vòng 3): bỏ câu hồi ký Mỹ, SC-3 nói rõ ảnh không cho biết ai đào, SC-3 và SC-4 không dùng ảnh Mỹ làm nền, SC-4 đúng chữ của báo, bỏ `VA-04`, SC-7 đổi Insight, sửa lẫn giọng (AMN-8 dùng giọng AI theo D-025, không phải D-045) · 0.2 (2026-11-11): sau vòng tự kiểm 1 (SC-1 không nói chiều xuống, SC-3 đến SC-5 chỉ nói về một hầm trong bài báo, thêm F-10, SC-6 dùng chữ "cave" của chú thích, SC-7 rút gọn, SC-4 đổi nền) · 0.1 (2026-11-11) |
 | Status | Draft, đã tự kiểm hai vòng và kiểm một review ngoài (§10); chờ owner duyệt |
 | Tests | R-14, R-16, R-17, A10, D-051 |
 | Brief | [Pilot-Brief.md](Pilot-Brief.md) |
@@ -17,8 +17,8 @@
 | :--- | :--- |
 | Logline | Hai bức ảnh năm 1967 chụp ở Đức Phổ cho thấy lính Mỹ xuống hầm; một tờ báo Việt mô tả một hầm khác trong cùng huyện, hoàn thành 1945–1950: một vùng đất, hai hồ sơ, và các nguồn không chứng minh chúng là cùng một cái hầm. |
 | Story form | Hai cách nhìn một nơi: hỏi "ai đào, ai xuống" (khác nhận nhầm danh tính 01, góc nhìn trong tranh 02, hành trình mua bán 03, lộ công đoạn làm ra 04) |
-| Sources | `SRC-313`, `SRC-314`, `SRC-315`, `SRC-311`, `SRC-310` (chỉ để biết thời kỳ chiến tranh), `SRC-305` (quyền); `SRC-308` chỉ là bối cảnh, không nêu trong lời |
-| Length | khoảng 182 từ lời đọc, ước tính 75 đến 85 giây ở 130 đến 150 từ mỗi phút, cộng 4 giây thẻ cuối; đo thật sau khi có file giọng |
+| Sources | `SRC-313`, `SRC-314`, `SRC-315`, `SRC-311`, `SRC-310` (thời kỳ chiến tranh và Củ Chi ở hook), `SRC-305` (quyền); `SRC-308` chỉ là bối cảnh, không nêu trong lời |
+| Length | khoảng 189 từ lời đọc, ước tính 77 đến 87 giây ở 130 đến 150 từ mỗi phút, cộng 4 giây thẻ cuối; đo thật sau khi có file giọng |
 | Brief status | Xem [Pilot-Brief §1](Pilot-Brief.md); các PB về kịch bản có trạng thái ở §9 |
 
 ## 1. Facts
@@ -34,13 +34,14 @@
 | F-8 | Cùng bài báo: nay miệng địa đạo ở rừng Sầu Đâu chỉ còn đường kính khoảng 60–80 cm, một phần miệng bị vùi lấp, một số đoạn sập (số đo của báo, không phải đo bảo tàng) | `SRC-311` |
 | F-9 | (Không dùng từ bản 0.3) Ảnh 111-CC-44868, 27/11/1967, "Operation Atlanta": một lính trồi lên từ một hầm ở Tam giác Sắt, cách Sài Gòn 35 dặm về phía bắc, không phải Đức Phổ | `SRC-316` |
 | F-10 | Giai đoạn 1945–1950 nằm trong chiến tranh Pháp–Việt: hồi ký nói Đức Phổ sau 1945 là vùng Việt Minh chống Pháp trở lại; UNESCO ghi Chiến tranh Đông Dương lần thứ nhất là 1945–1954 | `SRC-308`, `SRC-310` |
+| F-11 | Địa đạo Củ Chi là một hệ thống địa đạo khác, cách trung tâm Thành phố Hồ Chí Minh khoảng 70 km về phía tây bắc, đào từ 1946, đào hoàn toàn bằng tay với giỏ và cuốc; hồ sơ do Việt Nam nộp UNESCO ngày 15/07/2026. Chỉ dùng để nói đó là một nơi khác; không dùng số đo (hai thông số làm lệch Insight) | `SRC-310` |
 
-*Không dùng (Lưỡi dao biên tập, D-036, D-051):* số đo hầm Củ Chi của UNESCO (62 × 104 cm, `SRC-310`: nơi khác, hai thông số làm lệch Insight); việc dời dân Đức Phổ năm 1967 (`SRC-308`, một nguồn hồi ký, ý thứ hai); tên người lính (danh tính đã đổi, PB-29); con số 250 km; tên hầm Sầu Đâu gắn vào ảnh (PB-8); ảnh người bị giam, ảnh người xác định được ngoài hai ảnh đã duyệt.
+*Không dùng (Lưỡi dao biên tập, D-036, D-051):* số đo hầm Củ Chi của UNESCO (62 × 104 cm, `SRC-310`: nơi khác, hai thông số làm lệch Insight; Củ Chi chỉ xuất hiện ở hook, F-11); việc dời dân Đức Phổ năm 1967 (`SRC-308`, một nguồn hồi ký, ý thứ hai); tên người lính (danh tính đã đổi, PB-29); con số 250 km; tên hầm Sầu Đâu gắn vào ảnh (PB-8); ảnh người bị giam, ảnh người xác định được ngoài hai ảnh đã duyệt.
 
 ## 2. Script (audio and video)
 | ID | Seconds | Voice-over | Picture and on-screen text | F |
 | :--- | :--- | :--- | :--- | :--- |
-| SC-1 (S) | 0–6 | Somebody is down in this hole. Vietnam, 1967. But who dug it, and why? | `VA-01`: mở ở khung hẹp quanh cái hố (góc dưới trái: đầu mũ sắt trong hố, tay kéo), zoom chậm thẳng ra khung rộng trong khoảng 2,5 giây; không chữ nặng; tiêu đề "WHO DUG THIS?" | F-3 |
+| SC-1 (S) | 0–7 | You may know the Coo Chee tunnels. This is a different one. Somebody is down in this hole, in 1967. Who dug it, and why? | `VA-01`: mở ở khung hẹp quanh cái hố (góc dưới trái: đầu mũ sắt trong hố, tay kéo), zoom chậm thẳng ra khung rộng trong khoảng 2,5 giây; tiêu đề "NOT CỦ CHI" rồi "WHO DUG THIS?" (hai dòng, không chữ nặng) | F-3, F-11 |
 | SC-2 (S) | 6–17 | The US Army photographed this on April 24th, 1967, three kilometres west of a town called Duk Faw. The National Archives caption says a soldier is being lowered into a tunnel. | `VA-01`: khung rộng; dòng nguồn "US Army photograph · National Archives"; rọi sáng cái hố khi nói "lowered into a tunnel"; tiêu đề "DUC PHO, 24 APRIL 1967" | F-1 |
 | SC-3 (C) | 17–29 | But the photograph doesn't say who dug this tunnel. A Vietnamese newspaper describes a different tunnel in the same district, completed between 1945 and 1950, during the war against the French. | `VA-06`: thẻ trích bài báo trên nền trung tính tối kiểu hồ sơ lưu trữ, không dùng ảnh Mỹ làm nền; chữ "A DIFFERENT TUNNEL · SAME DISTRICT", "Sài Gòn Giải Phóng, 6 March 2019", "Sầu Đâu forest, Phổ Minh commune, Duc Pho", câu dịch "completed the tunnel works in 1945–1950" | F-6, F-10 |
 | SC-4 (C) | 29–40 | The newspaper describes air vents and connected side passages, meant to make it harder to smoke people out. | `VA-06`: thẻ thứ hai cùng nền trung tính, chữ "AIR VENTS · SIDE PASSAGES"; không vẽ sơ đồ hầm, không ảnh Mỹ | F-7 |
@@ -63,10 +64,10 @@ Không có dòng mời tương tác trong cảnh cuối (nhóm không lời mờ
 
 ## 4. Input for the AI voice tool
 - Kiểm tag: `python3 .github/scripts/strip_voice_tags.py <file này> --markdown --check --allow="short pause"`.
-- Lời đọc, khoảng 182 từ.
+- Lời đọc, khoảng 189 từ.
 
 ```text
-Somebody is down in this hole. Vietnam, 1967. But who dug it, and why?
+You may know the Coo Chee tunnels. This is a different one. Somebody is down in this hole, in nineteen sixty-seven. Who dug it, and why?
 
 The US Army photographed this on April twenty-fourth, nineteen sixty-seven, three kilometres west of a town called Duk Faw. The National Archives caption says a soldier is being lowered into a tunnel.
 
@@ -110,7 +111,7 @@ Một file dọc 1080×1920 cho YouTube Shorts và Reels (D-046); khai báo gi�
 - **PB-1 / PB-30:** nguồn ngoài chú thích là bài báo Việt (`SRC-311`) ở SC-3, SC-4, SC-5; hồi ký Mỹ (`SRC-308`) không còn trong lời đọc từ bản 0.3 (một nguồn, một ý, khỏi cần ghi công).
 - **PB-8:** số 60–80 cm kèm "it says" (bài báo); SC-3 nói rõ ảnh không cho biết ai đào và hầm của bài báo là một hầm khác; không nêu Củ Chi; SC-6 nói rõ ảnh không cho thấy hầm.
 - **PB-29:** giọng trung lập; không tên lính; không ảnh người bị giam; SC-7 không đánh giá bên nào và không nói hai hồ sơ là cùng một hầm.
-- **PB-3 / AX-1:** 6 giây đầu có hình cái hố và câu hỏi "who dug it, and why?".
+- **PB-3 / AX-1:** 7 giây đầu có hình cái hố, tên Củ Chi làm mốc quen thuộc và câu hỏi "who dug it, and why?".
 - **PB-4:** ước tính 75 đến 85 giây lời đọc + 4 giây thẻ, trong 61 đến 180; đo thật sau khi có giọng.
 - **PB-16 / D-049:** nhóm không lời mời; SC-8 là bài học, không có dòng mời.
 - **PB-21:** khác video 04 (tranh bảo tàng, cận chi tiết); đề tài chiến tranh, ảnh lưu trữ.
@@ -126,3 +127,5 @@ Một file dọc 1080×1920 cho YouTube Shorts và Reels (D-046); khai báo gi�
 | 2 (bản 0.2, 2026-11-11) | Tự kiểm lại các câu đã đổi | SC-1 (F-3), SC-3 (F-5, F-6, F-10), SC-4 (F-7), SC-5 (F-8), SC-6 (F-2, F-4), SC-7 (F-1, F-6): mỗi câu truy về F-n; không còn lỗi chặn; điểm mở: kiểm SC-1 trên bản dựng mẫu, đối chiếu catalog gốc cho `VA-04` | không |
 | 3 (bản 0.2, 2026-11-11) | **Review ngoài do owner gửi** (một trợ lý khác); trợ lý của dự án kiểm từng điểm với nguồn, vì bản review có thể sai | Nhận và sửa: (1) SC-3 và SC-4 dùng ảnh Mỹ làm nền cho tin về hầm Sầu Đâu, gây liên tưởng hai hầm là một: đã bỏ, dùng nền trung tính; (2) kịch bản chưa nói ảnh không cho biết ai đào: đã thêm ở SC-3; (3) SC-4 "so that smoke blown in would not fill the whole tunnel" thêm cơ chế bài báo không nói; sửa theo chữ báo "meant to make it harder to smoke people out"; (4) SC-7 gần như khẳng định người dân đào cái hầm trong ảnh: đổi Insight; (5) `VA-04` là nơi khác: bỏ; (6) §3 ghi nhầm "owner tự thu (D-045)": D-045 chỉ áp cho AMN-11; AMN-8 dùng giọng AI (D-025) nên thẻ cuối "Narration: AI voice" đúng, đã sửa §3 và §4. Không nhận hoặc nhận khác: "villagers did not dig it" là sai, bài báo nói "người dân đào hầm"; tôi vẫn bỏ chữ "villagers" cho gọn; HistoryNet không cần ghi công vì đã bỏ khỏi lời đọc (bài đăng 2006 bởi HistoryNet Staff, tác giả không nêu); SC-3 40 từ là đếm lệch (38), nay còn ngắn hơn; "Objects of Asia" là tên kênh do review tự nêu, chưa có trong dự án; phần chấm điểm không dùng; ba ảnh minh họa trong review (Posterazzi, Picryl, Báo Văn hóa) không phải nguồn của dự án | bản 0.3 |
 | 4 (bản 0.3, 2026-11-11) | Tự kiểm lại các câu đã đổi | SC-3 (F-6, F-10), SC-4 (F-7), SC-5 (F-8), SC-7 (F-1, F-6): truy về F-n; không còn lỗi chặn; điểm mở: nghe thử giọng AI đọc "Duk Faw", kiểm thẻ cuối đọc được trong 4 giây | không |
+| 5 (bản 0.3, 2026-11-11) | **Owner đề nghị** thêm liên hệ địa đạo Củ Chi, có thể làm hook | Chấp nhận có điều kiện: Củ Chi chỉ ở SC-1, nói rõ "a different one", nhãn "NOT CỦ CHI"; không so số đo (hầm Củ Chi 62 × 104 cm là bên trong tầng một, còn 60–80 cm là cửa hầm hôm nay ở nơi khác), không nói hầm trong ảnh liên quan tới Củ Chi; không nói "famous" hay "most people know" vì chưa đo (dùng "you may know"); phát âm "Coo Chee" cho giọng AI | bản 0.4 |
+| 6 (bản 0.4, 2026-11-11) | Tự kiểm lại câu đã đổi | SC-1 (F-3, F-11) truy về nguồn; 189 từ, 7 giây đầu có câu hỏi; không còn lỗi chặn; điểm mở: nghe thử giọng AI đọc "Coo Chee" và "Duk Faw" | không |

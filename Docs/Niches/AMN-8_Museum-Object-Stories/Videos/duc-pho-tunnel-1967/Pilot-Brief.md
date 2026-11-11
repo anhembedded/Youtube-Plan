@@ -2,7 +2,7 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.6 (2026-11-11): S-2 bản 0.3 sau review ngoài, Insight mới, sửa lẫn giọng · 0.5 (2026-11-11): thêm kịch bản S-2 bản 0.2 và trạng thái các PB · 0.4 (2026-11-11): owner thêm bản quét lớn 3.000 px của ảnh 530613 · 0.3 (2026-11-11): thêm ảnh lớn của 530613 và ảnh miệng hầm Tam giác Sắt (hướng 1) · 0.2 (2026-11-11): đã đối chiếu catalog NARA, sửa mô tả ảnh 2 · 0.1 (2026-11-11) |
+| Version | 0.7 (2026-11-11): hook nhắc địa đạo Củ Chi theo đề nghị của owner (S-2 bản 0.4) · 0.6 (2026-11-11): S-2 bản 0.3 sau review ngoài, Insight mới, sửa lẫn giọng · 0.5 (2026-11-11): thêm kịch bản S-2 bản 0.2 và trạng thái các PB · 0.4 (2026-11-11): owner thêm bản quét lớn 3.000 px của ảnh 530613 · 0.3 (2026-11-11): thêm ảnh lớn của 530613 và ảnh miệng hầm Tam giác Sắt (hướng 1) · 0.2 (2026-11-11): đã đối chiếu catalog NARA, sửa mô tả ảnh 2 · 0.1 (2026-11-11) |
 | Status | Kịch bản S-2 bản 0.3 đã sửa theo review ngoài; chờ owner duyệt |
 | Task | Video 05 của [AMN-8](../../Niche.md), nhịp D-038; [D-051](../../../../Decisions/D-051_amn8-public-domain-archive-for-vietnam-wartime.md) (nguồn hình miền công cộng), [D-052](../../../../Decisions/D-052_amn8-video05-duc-pho-tunnel.md); nhóm **không** lời mời ([D-049](../../../../Decisions/D-049_amn8-cta-ab-test.md)) |
 | Subject | Hầm ở Đức Phổ (Quảng Ngãi): ảnh Signal Corps 24/04/1967 (NAID 530613, lính được thả xuống hầm), ảnh 26/10/1967 (NAID 17331470, bốn lính đi trên lối mòn; chú thích nói họ vừa ra khỏi một hầm, nhưng trong ảnh không thấy miệng hầm), bài báo Sài Gòn Giải Phóng về hầm rừng Sầu Đâu (xã Phổ Minh, đào 1945–1950) |
@@ -63,7 +63,7 @@ Trạng thái: Met, Partly, Not yet, Waiting. Tách **1.1. Quy tắc cố địn
 ## 1b. Trải nghiệm người xem
 | AX | Ở đâu trong video này | PB | Đọc sau khi đăng |
 | :--- | :--- | :--- | :--- |
-| AX-1 | SC-1, 0 đến 2 giây: miệng hầm trong ảnh 1967 và một câu hỏi ("who was this hole built for?") | PB-3, PB-24 | KPI-1 |
+| AX-1 | SC-1, 0 đến 7 giây: miệng hầm trong ảnh 1967, tên Củ Chi làm mốc quen thuộc và một câu hỏi ("who dug it, and why?") | PB-3, PB-24 | KPI-1 |
 | AX-2 | Câu hỏi mở ở SC-1 được trả lời ở giữa bài; không có đoạn nghe như kết thúc trước 80% | PB-22 | Biểu đồ giữ người xem |
 | AX-3 | Đổi nhịp: ảnh lính xuống hầm, lời kể người làng, ảnh lính ra khỏi hầm, miệng hầm 60–80 cm hôm nay (`TODO → De-risk phase`: số cảnh) | PB-6, PB-23 | Biểu đồ theo cảnh |
 | AX-4 | Cỡ thật: miệng hầm 60–80 cm đặt cạnh một người (đồ họa dẹt, ghi rõ ước lượng) | PB-8, PB-24 | KPI-4 |
