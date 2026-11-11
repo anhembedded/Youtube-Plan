@@ -103,26 +103,19 @@ def caliper(dr, x0, x1, y, label, a=255):
     dr.text((cx, y), label, font=f, fill=GOLD + (255,), anchor='mm')
 
 
-def _cam(img, keys, t):
-    """The crop (left, top, width) in source pixels that R.move shows at time t (the same interpolation as R.move)."""
-    R_ = [(tk, R.rect_of(img, *b)) for tk, b in keys]
-    if t <= R_[0][0]: return R_[0][1]
-    if t >= R_[-1][0]: return R_[-1][1]
-    for (t0, a), (t1, b) in zip(R_, R_[1:]):
-        if t <= t1: break
-    u = R.ease((t - t0) / (t1 - t0)) if t1 > t0 else 1; r = b[2] / a[2]
-    if abs(r - 1) < 1e-4: return R.lerp(a[0], b[0], u), R.lerp(a[1], b[1], u), a[2]
-    fx, fy = (b[0] - r * a[0]) / (1 - r), (b[1] - r * a[1]) / (1 - r); q = r ** u
-    return fx + (a[0] - fx) * q, fy + (a[1] - fy) * q, a[2] * q
-
-def spot2(fr, img, keys, t, box, a, dim=0.55, pad=24, soft=36):
-    """FX-03: a spotlight on a box of the picture (source pixels), placed with the camera of this shot (so it sits on the detail while the camera moves)."""
+_MASKS = {}
+def spot2(fr, img, keys, t, box, a, dim=0.55, pad=40, soft=45):
+    """FX-03: a spotlight on a box of the picture (source pixels). The box is drawn on a black copy of the photograph and sent through the same camera
+    (R.move with the same keys), so the lit area stays exactly on the detail whatever the crop rules do."""
     if R._CHECK[0] or a <= 0: return fr
-    l, tp, cw = _cam(img, keys, t); s_ = R.W / cw
-    r = [(box[0] - l) * s_ - pad, (box[1] - tp) * s_ - pad, (box[2] - l) * s_ + pad, (box[3] - tp) * s_ + pad]
-    m = Image.new('L', (R.W, R.H), 0); ImageDraw.Draw(m).rounded_rectangle(r, radius=soft, fill=255)
-    m = m.resize((R.W // 4, R.H // 4)).filter(ImageFilter.GaussianBlur(soft / 4)).resize((R.W, R.H))
-    shade = Image.new('RGBA', (R.W, R.H), (0, 0, 0, 0)); shade.putalpha(m.point(lambda v: int((255 - v) * dim * a))); fr.alpha_composite(shade); return fr
+    key = (id(img), tuple(box))
+    if key not in _MASKS:
+        m = Image.new('RGB', img.size, (0, 0, 0)); ImageDraw.Draw(m).rounded_rectangle([box[0] - pad, box[1] - pad, box[2] + pad, box[3] + pad], radius=60, fill=(255, 255, 255))
+        m = m.filter(ImageFilter.GaussianBlur(soft)); m.orient_from_wide = True; m.bg = (0, 0, 0)
+        if hasattr(img, 'box_scale'): m.box_scale = img.box_scale
+        _MASKS[key] = m
+    lit = R.move(_MASKS[key], keys, t).getchannel('R')
+    shade = Image.new('RGBA', (R.W, R.H), (0, 0, 0, 0)); shade.putalpha(lit.point(lambda v: int((255 - v) * dim * a))); fr.alpha_composite(shade); return fr
 
 # ---------- scenes ----------
 def sc1(vo, d):
