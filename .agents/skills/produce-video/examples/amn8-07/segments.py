@@ -45,12 +45,13 @@ B_MID = (1900, 1480, 1700)
 def go(img, keys, t): return R.rgba(R.move(img, keys, t))
 
 def sc1(vo, d):
-    K = [(0, H_WIDE), (2.4, H_CLOSE), (d, H_CLOSE)]
-    R.sound('whoosh', 0.2, 1.6)
-    t_t = 1.2
+    """The whole sword first (owner, 2026-11-11: the viewer must see which object it is), held for the first sentence, then the camera goes in to the handle."""
+    t_l = R.at(vo, d, tr('Look at the handle', 'Hãy nhìn vào chuôi'))
+    K = [(0, R.wide(SW)), (t_l - 0.3, R.wide(SW, 0.05)), (t_l + 1.7, H_WIDE), (t_l + 3.2, H_CLOSE), (d, H_CLOSE2)]
+    R.sound('whoosh', t_l - 0.1, 1.6)
     def f(t):
         fr = go(SW, K, t)
-        R.put(fr, R.text(tr('LOOK AT THE HANDLE', 'NHÌN VÀO CHUÔI'), 'title', cy=TITLE_Y), R.fade(t, t_t, d + 1))
+        R.put(fr, R.text(tr('LOOK AT THE HANDLE', 'NHÌN VÀO CHUÔI'), 'title', cy=TITLE_Y), R.fade(t, t_l, d + 1))
         R.put(fr, R.text(tr('Real museum photograph · The Metropolitan Museum of Art · 2000.139',
                             'Ảnh bảo tàng thật · The Metropolitan Museum of Art · 2000.139'), 'credit'), R.fade(t, 0.2, d + 1))   # CH-9: one source line, first seconds
         return fr
