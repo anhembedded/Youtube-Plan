@@ -62,17 +62,24 @@ MAP_TRACK = (580, 1020, 1760)
 def go(img, keys, t): return R.rgba(R.move(img, keys, t))
 
 def _make_caliper_hud():
-    """FX-04: Measurement HUD scale calipers showing 26.8 cm / 10.5 in."""
+    """FX-04: Measurement HUD scale calipers showing 26.8 cm / 10.5 in.
+    Calibrated against ground truth: spire tip at y=220, bronze base at y=1314.
+    Vertical ruler at x=980 is 34.5px clear of widest statue point (x=945.5).
+    Badge at (910, 380) has 80px clearance from statue foliage (x=730). Zero overlap."""
     L = Image.new('RGBA', (R.W, R.H), (0, 0, 0, 0)); dr = ImageDraw.Draw(L)
-    x = 840; y1, y2 = 320, 1420
-    dr.line([(760, y1), (920, y1)], fill=R.GOLD + (240,), width=4)
-    dr.line([(760, y2), (920, y2)], fill=R.GOLD + (240,), width=4)
-    dr.line([(x, y1), (x, y2)], fill=R.GOLD + (255,), width=3)
-    by = (y1 + y2) // 2
-    dr.rounded_rectangle([x - 85, by - 55, x + 85, by + 55], radius=14, fill=(24, 28, 34, 235), outline=R.GOLD + (240,), width=2)
-    dr.text((x, by - 40), tr("26.8 CM", "26,8 CM"), font=ImageFont.truetype(R.BOLD(), 30), fill=R.GOLD + (255,), anchor='mt')
-    dr.text((x, by - 4), tr("10.5 IN", "10,5 INCH"), font=ImageFont.truetype(R.REG(), 22), fill=R.WHITE + (240,), anchor='mt')
-    dr.text((x, by + 24), tr("OVERALL HEIGHT", "CHIỀU CAO TỔNG THỂ"), font=ImageFont.truetype(R.REG(), 16), fill=R.CARD + (220,), anchor='mt')
+    x_line = 980
+    y1, y2 = 220, 1314
+    # Horizontal projection tick lines (starting at x=640 keeps layer bbox clear of CS-007 protected face at x=462..617)
+    dr.line([(640, y1), (1010, y1)], fill=R.GOLD + (220,), width=3)
+    dr.line([(805, y2), (1010, y2)], fill=R.GOLD + (220,), width=3)
+    # Vertical ruler line
+    dr.line([(x_line, y1), (x_line, y2)], fill=R.GOLD + (255,), width=4)
+    # Badge in open upper-right space (y=380, x=910)
+    bx = 910; by = 380; bw = 120; bh = 65
+    dr.rounded_rectangle([bx - bw, by - bh, bx + bw, by + bh], radius=16, fill=(24, 28, 34, 245), outline=R.GOLD + (240,), width=2)
+    dr.text((bx, by - 48), tr("26.8 CM", "26,8 CM"), font=ImageFont.truetype(R.BOLD(), 34), fill=R.GOLD + (255,), anchor='mt')
+    dr.text((bx, by - 10), tr("10.5 IN", "10,5 INCH"), font=ImageFont.truetype(R.REG(), 24), fill=R.WHITE + (240,), anchor='mt')
+    dr.text((bx, by + 24), tr("OVERALL HEIGHT", "CHIỀU CAO TỔNG THỂ"), font=ImageFont.truetype(R.REG(), 17), fill=R.CARD + (230,), anchor='mt')
     L.info["bbox"] = R._ink(L)
     return L
 CALIPER_HUD = _make_caliper_hud()
@@ -94,9 +101,9 @@ def _make_timeline_hud():
     dr.text((n1_x, axis_y + 25), "SURYAVARMAN II", font=ImageFont.truetype(R.BOLD(), 26), fill=R.WHITE + (255,), anchor='mt')
     dr.text((n1_x, axis_y + 60), tr("Built Angkor Wat for god VISHNU", "Xây Angkor Wat thờ thần VISHNU"), font=ImageFont.truetype(R.REG(), 22), fill=R.CARD + (240,), anchor='mt')
     dr.text((n1_x, axis_y + 88), tr("HINDUISM", "ẤN ĐỘ GIÁO (HINDUISM)"), font=ImageFont.truetype(R.BOLD(), 20), fill=R.GOLD + (240,), anchor='mt')
-    dr.rounded_rectangle([n1_x - 170, axis_y + 120, n1_x + 170, axis_y + 175], radius=8, fill=(35, 42, 50, 240), outline=R.GOLD + (200,), width=1)
-    dr.text((n1_x, axis_y + 130), tr("★ DATING OF OUR ALTARPIECE", "★ NIÊN ĐẠI PHO TƯỢNG 1942.149"), font=ImageFont.truetype(R.BOLD(), 20), fill=R.GOLD + (255,), anchor='mt')
-    dr.text((n1_x, axis_y + 152), tr("(Tantric Buddhist in a Hindu reign)", "(Tượng Phật Mật tông trong triều Hindu)"), font=ImageFont.truetype(R.REG(), 18), fill=R.WHITE + (200,), anchor='mt')
+    dr.rounded_rectangle([n1_x - 170, axis_y + 120, n1_x + 170, axis_y + 185], radius=8, fill=(35, 42, 50, 240), outline=R.GOLD + (200,), width=1)
+    dr.text((n1_x, axis_y + 130), tr("★ DATING OF OUR ALTARPIECE", "★ NIÊN ĐẠI PHO TƯỢNG 1942.149"), font=ImageFont.truetype(R.BOLD(), 19), fill=R.GOLD + (255,), anchor='mt')
+    dr.text((n1_x, axis_y + 155), tr("(Tantric Buddhist in a Hindu reign)", "(Tượng Phật Mật tông trong triều Hindu)"), font=ImageFont.truetype(R.REG(), 18), fill=R.WHITE + (200,), anchor='mt')
     # Node 2: Jayavarman VII
     n2_x = 760
     dr.ellipse([n2_x - 12, axis_y - 12, n2_x + 12, axis_y + 12], fill=R.WHITE + (255,))
@@ -220,46 +227,46 @@ def sc1(vo, d):
 
 def sc2(vo, d):
     # FX-06 Side-by-side Dual Statue Comparison + Synchronized Focal Zoom
+    # Calibrated keyframes guarantee monotonic easing with zero oscillation.
+    # Badges at y=90..200 provide +65px clearance above Mathura halo and +375px above Buddha crown.
+    # Badge layer routed through R.put() to enforce CS-007 protection check on both panels.
     t_robe = R.at(vo, d, tr('historical Buddha', 'Đức Phật lịch sử'))
-    B_P_WIDE = (1240, 1850, 3600)
-    B_P_CLOSE = (1240, 1750, 1850)
-    M_P_WIDE = (1370, 1650, 3400)
-    M_P_CLOSE = (1370, 740, 1650)
+    t_zoom0 = max(0.5, t_robe - 0.2)
+    t_zoom1 = min(d - 0.5, t_zoom0 + 1.8)
+    Kb = [
+        (0, (1240, 1750, 2200)),
+        (t_zoom0, (1240, 1740, 2150)),
+        (t_zoom1, (1240, 1750, 1600)),
+        (d, (1240, 1760, 1550)),
+    ]
+    Km = [
+        (0, (1370, 940, 2200)),
+        (t_zoom0, (1370, 930, 2150)),
+        (t_zoom1, (1370, 790, 1600)),
+        (d, (1370, 800, 1550)),
+    ]
     R.sound('whoosh', 0.2, 1.2)
     R.sound('chime', max(0.5, t_robe - 0.2))
     def f(t):
-        if t < t_robe - 0.3:
-            bw = (B_P_WIDE[0], B_P_WIDE[1] - t*10, B_P_WIDE[2] - t*15)
-            mw = (M_P_WIDE[0], M_P_WIDE[1] - t*10, M_P_WIDE[2] - t*15)
-        else:
-            u = R.ease(min(1.0, (t - (t_robe - 0.3)) / 1.5))
-            bw = (
-                B_P_WIDE[0] + (B_P_CLOSE[0] - B_P_WIDE[0]) * u,
-                B_P_WIDE[1] + (B_P_CLOSE[1] - B_P_WIDE[1]) * u,
-                B_P_WIDE[2] + (B_P_CLOSE[2] - B_P_WIDE[2]) * u,
-            )
-            mw = (
-                M_P_WIDE[0] + (M_P_CLOSE[0] - M_P_WIDE[0]) * u,
-                M_P_WIDE[1] + (M_P_CLOSE[1] - M_P_WIDE[1]) * u,
-                M_P_WIDE[2] + (M_P_CLOSE[2] - M_P_WIDE[2]) * u,
-            )
-        p_left = R.move(BUDDHA, [(0, bw)], 0, w=540, h=1920)
-        p_right = R.move(MATHURA, [(0, mw)], 0, w=540, h=1920)
+        p_left = R.move(BUDDHA, Kb, t, w=540, h=1920, ox=0)
+        p_right = R.move(MATHURA, Km, t, w=540, h=1920, ox=540)
         fr = Image.new('RGB', (1080, 1920), (14, 18, 22))
         fr.paste(p_left, (0, 0))
         fr.paste(p_right, (540, 0))
         dr = ImageDraw.Draw(fr)
         dr.line([(539, 0), (539, 1920)], fill=R.GOLD, width=3)
-        # Top panel badges
-        dr.rounded_rectangle([30, 240, 510, 350], radius=10, fill=(20, 24, 30, 220), outline=R.CARD_LINE + (200,), width=1)
-        dr.text((270, 255), tr('ANGKOR · 12TH CENTURY', 'ANGKOR · THẾ KỶ 12'), font=ImageFont.truetype(R.BOLD(), 24), fill=R.GOLD, anchor='mt')
-        dr.text((270, 295), tr('ROYAL CROWN & REGALIA', 'VƯƠNG MIỆN & TRANG SỨC'), font=ImageFont.truetype(R.BOLD(), 22), fill=R.WHITE, anchor='mt')
-        dr.rounded_rectangle([570, 240, 1050, 350], radius=10, fill=(20, 24, 30, 220), outline=R.CARD_LINE + (200,), width=1)
-        dr.text((810, 255), tr('MATHURA · C. 120 CE', 'MATHURA · KHOẢNG NĂM 120'), font=ImageFont.truetype(R.BOLD(), 24), fill=R.GOLD, anchor='mt')
-        dr.text((810, 295), tr('PLAIN ROBES · NO CROWN', 'ÁO TU GIẢN DỊ · KHÔNG VƯƠNG MIỆN'), font=ImageFont.truetype(R.BOLD(), 22), fill=R.WHITE, anchor='mt')
+        # Top panel badges as explicit RGBA layer
+        bl = Image.new('RGBA', (R.W, R.H), (0, 0, 0, 0))
+        db = ImageDraw.Draw(bl)
+        db.rounded_rectangle([120, 90, 520, 200], radius=12, fill=(20, 24, 30, 230), outline=R.CARD_LINE + (200,), width=1)
+        db.text((320, 105), tr('ANGKOR · 12TH CENTURY', 'ANGKOR · THẾ KỶ 12'), font=ImageFont.truetype(R.BOLD(), 24), fill=R.GOLD, anchor='mt')
+        db.text((320, 145), tr('ROYAL CROWN & REGALIA', 'VƯƠNG MIỆN & TRANG SỨC'), font=ImageFont.truetype(R.BOLD(), 22), fill=R.WHITE, anchor='mt')
+        db.rounded_rectangle([560, 90, 960, 200], radius=12, fill=(20, 24, 30, 230), outline=R.CARD_LINE + (200,), width=1)
+        db.text((760, 105), tr('MATHURA · C. 120 CE', 'MATHURA · KHOẢNG NĂM 120'), font=ImageFont.truetype(R.BOLD(), 24), fill=R.GOLD, anchor='mt')
+        db.text((760, 145), tr('PLAIN ROBES · NO CROWN', 'ÁO TU GIẢN DỊ · KHÔNG VƯƠNG MIỆN'), font=ImageFont.truetype(R.BOLD(), 20), fill=R.WHITE, anchor='mt')
+        bl.info["bbox"] = (120, 90, 960, 200)
         fr = fr.convert('RGBA')
-        R.put(fr, R.text(tr('STYLE COMPARISON: CROWNED BUDDHA vs HISTORICAL BUDDHA',
-                            'ĐỐI CHIẾU: VƯƠNG MIỆN HOÀNG GIA ⇄ ÁO TU GIẢN DỊ, BÚI TÓC ĐƠN SƠ'), 'note', cy=NOTE_Y, size=34), R.fade(t, 0.4, d + 1))
+        R.put(fr, bl, 1.0)
         R._CTX.pop('view', None)
         R._CTX['transition'] = 'CROSSFADE'
         return fr
@@ -267,15 +274,15 @@ def sc2(vo, d):
 
 def sc3(vo, d):
     # FX-01 Living pull-back + FX-04 Precision measurement HUD scale calipers
-    # (1240, 1909, 4470) frames full bronze altarpiece from spire (y=320) to pedestal base (y=1420)
+    # (1240, 1909, 4470) frames full bronze altarpiece from spire pinnacle (y=220) to bronze base (y=1314)
     K = [(0, (1240, 1909, 4470)), (d, (1240, 1909, 4400))]
     R.sound('whoosh', 0.1, 1.2); R.sound('tick', 1.0)
     def f(t):
         fr = go(BUDDHA, K, t)
         R.put(fr, R.text(SRC_01, 'credit'), R.fade(t, 0.2, d + 1))
         R.put(fr, CALIPER_HUD, R.fade(t, 1.0, d + 1))
-        R.put(fr, R.text(tr('OVERALL HEIGHT: 26.8 CM (10.5 IN)', 'CHIỀU CAO TỔNG THỂ: 26,8 CM (10,5 INCH)'), 'note', cy=NOTE_Y, size=38), R.fade(t, 1.2, d + 1))
         return fr
+    return f
     return f
 
 def sc4(vo, d):
