@@ -58,11 +58,10 @@ def main():
     topic = os.path.basename(vdir)
     # 1. preflight
     miss = []
-    for tool in ('ffmpeg', 'ffprobe'):
-        if not shutil.which(tool): miss.append(tool + ' not on PATH')
+    if not shutil.which('ffmpeg'): miss.append('ffmpeg not on PATH')
     try: import PIL  # noqa
     except ImportError: miss.append('Pillow is not installed (pip install pillow)')
-    fonts = os.environ.get('FONTS') or next((d for d in (os.path.expanduser('~/.local/share/fonts'), '/usr/share/fonts/truetype/be-vietnam-pro') if os.path.exists(os.path.join(d, 'BeVietnamPro-Bold.ttf'))), '')
+    fonts = os.environ.get('FONTS') or next((d for d in (os.path.join(ROOT, 'Docs', 'Resources', 'Fonts'), os.path.expanduser('~/.local/share/fonts'), '/usr/share/fonts/truetype/be-vietnam-pro') if os.path.exists(os.path.join(d, 'BeVietnamPro-Bold.ttf'))), '')
     if not fonts or not os.path.exists(os.path.join(fonts, 'BeVietnamPro-Bold.ttf')) or not os.path.exists(os.path.join(fonts, 'BeVietnamPro-Regular.ttf')):
         miss.append('Be Vietnam Pro Bold and Regular not found: set FONTS=<folder> (Google Fonts, OFL)')
     sfx = os.path.join(ROOT, 'Docs', 'Resources', 'Audio', 'SFX')
@@ -78,7 +77,7 @@ def main():
     env = dict(os.environ, FONTS=fonts, **({'VI': '1'} if a.lang == 'vi' else {}))
     print('1/6 preflight OK: script %s, voice %s, fonts %s' % (os.path.relpath(script, ROOT), os.path.basename(voice), fonts))
     # 2. subtitles
-    if not os.path.exists(srt) or os.path.getmtime(srt) < os.path.getmtime(voice):
+    if not os.path.exists(srt):
         cmd = [sys.executable, os.path.join(SKILL, 'produce-video', 'scripts', 'make_srt.py'), sdir, voice, srt] + (['--accept=yes'] if a.accept_srt else [])
         r = run(cmd)
         if r.returncode or not os.path.exists(srt): die('subtitle file not made; listen to the flagged sentences, then repeat with --accept-srt')
@@ -98,7 +97,13 @@ def main():
     if r.returncode or not os.path.exists(os.path.join(out, name)): print(r.stdout[-1500:]); die('render failed', 1)
     cut = os.path.join(out, name); print('4/6 render done in %.0f s: %s' % (time.time() - t0, os.path.relpath(cut, ROOT)))
     # 5. measure and probe
-    dur = float(run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', cut], quiet=True).stdout.strip() or 0)
+    dur = 0.0
+    if shutil.which('ffprobe'):
+        dur = float(run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', cut], quiet=True).stdout.strip() or 0)
+    if not dur:
+        r_dur = run(['ffmpeg', '-i', cut], quiet=True)
+        m_dur = re.search(r'Duration:\s*(\d+):(\d+):(\d+(?:\.\d+)?)', r_dur.stderr)
+        if m_dur: dur = float(m_dur.group(1)) * 3600 + float(m_dur.group(2)) * 60 + float(m_dur.group(3))
     err = run(['ffmpeg', '-hide_banner', '-nostats', '-i', cut, '-af', 'ebur128=peak=true', '-f', 'null', '-'], quiet=True).stderr
     lufs = re.findall(r'\bI:\s+(-?[\d.]+) LUFS', err); tp = re.findall(r'Peak:\s+(-?[\d.]+) dBFS', err)
     c2pa = open(cut, 'rb').read().count(b'c2pa')
