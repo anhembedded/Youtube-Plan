@@ -232,7 +232,7 @@ def sc5(vo, d):
 
 def _timeline(t, d):
     """VA-11: an original graphic: this sword (ca. 5th–2nd c. BCE) and "similar swords still in use" (19th c.), joined by one line; dates are the Met's, no scale is implied."""
-    fr = Image.new('RGBA', (R.W, R.H), R.BG + (255,)); dr = ImageDraw.Draw(fr); a = R.ease(t / 0.4)
+    fr = Image.new('RGBA', (R.W, R.H), (0, 0, 0, 0)); dr = ImageDraw.Draw(fr); a = R.ease(t / 0.4)      # drawn on a transparent layer, then composited: text with a part alpha must not punch holes in an opaque card
     x, y0, y1 = 300, 560, 1150; col = GOLD + (int(255 * a),)
     n = R.ease((t - 0.3) / 1.5); yy = y0 + (y1 - y0) * n
     dr.line([(x, y0), (x, yy)], fill=col, width=8)
@@ -247,7 +247,7 @@ def _timeline(t, d):
     c = R.ease((t - 1.9) / 0.5)
     dr.text((x + 90, (y0 + y1) // 2 - 30), tr('2,000+', '2.000+'), font=ImageFont.truetype(R.BOLD(), 92), fill=GOLD + (int(255 * c),), anchor='lm')
     dr.text((x + 90, (y0 + y1) // 2 + 50), tr('YEARS (THE MET)', 'NĂM (THEO MET)'), font=f2, fill=WHITE + (int(255 * c),), anchor='lm')
-    return fr
+    base = Image.new('RGBA', (R.W, R.H), R.BG + (255,)); base.alpha_composite(fr); return base
 
 def sc6(vo, d):
     """[FX-01] [FX-07] The whole sword in a slow push, then the timeline card (a line draws from the sword's age to the 19th century)."""
