@@ -60,10 +60,10 @@ def _scrim(fr, k=0.55):
     fr.alpha_composite(_SCRIM[k]); return fr
 
 def _push(fr, u, k0=0.04, c=None):
-    """FX-01: a slow push of a whole frame about a point (the living camera for a graphic or a map)."""
-    k = 1 + k0 * R.ease(u); im = fr.resize((int(R.W * k), int(R.H * k)), Image.LANCZOS)
-    cx, cy = c or (R.W / 2, R.H / 2); l, tp = int(cx * k - cx), int(cy * k - cy)
-    return im.crop((l, tp, l + R.W, tp + R.H))
+    """FX-01: a slow push of a whole frame about a point (the living camera for a graphic or a map). An affine transform at sub-pixel precision:
+    cropping at whole pixels made the picture tremble."""
+    k = 1 + k0 * R.ease(u); cx, cy = c or (R.W / 2, R.H / 2)
+    return fr.transform(fr.size, Image.AFFINE, (1 / k, 0, cx - cx / k, 0, 1 / k, cy - cy / k), resample=Image.BICUBIC)
 
 def _glass(rows, y=900, w=900, pad=26, accent=GOLD):
     """FX-07: a glass card (dark, rounded, thin gold edge) holding rows of (text, bold, size, colour); returns a layer centred at y."""
@@ -91,7 +91,7 @@ def loupe(fr, src, box, t, t0, t1, c=(790, 960), r=210, zoom=1.0):
     L = Image.new('RGBA', (R.W, R.H), (0, 0, 0, 0)); sh = Image.new('RGBA', (2 * r + 60, 2 * r + 60), (0, 0, 0, 0)); ImageDraw.Draw(sh).ellipse([30, 38, 2 * r + 30, 2 * r + 38], fill=(0, 0, 0, 150))
     L.alpha_composite(sh.filter(ImageFilter.GaussianBlur(14)), (c[0] - r - 30, c[1] - r - 30)); L.paste(crop, (c[0] - r, c[1] - r), m)
     ImageDraw.Draw(L).ellipse([c[0] - r, c[1] - r, c[0] + r, c[1] + r], outline=GOLD + (255,), width=5)
-    if k != 1: L = L.resize((int(R.W * k), int(R.H * k)), Image.LANCZOS).crop((int(c[0] * k - c[0]), int(c[1] * k - c[1]), int(c[0] * k - c[0]) + R.W, int(c[1] * k - c[1]) + R.H))
+    if k != 1: L = L.transform(L.size, Image.AFFINE, (1 / k, 0, c[0] - c[0] / k, 0, 1 / k, c[1] - c[1] / k), resample=Image.BICUBIC)
     R.put(fr, L, a)
 
 def caliper(dr, x0, x1, y, label, a=255):
@@ -272,12 +272,13 @@ def _tile(img, s, cx, cy, bg):
 T_SW = _tile(SW, S1, 2030, 1405, (145, 142, 144)); T_CN = _tile(CN, S6, 1930, 1125, (237, 236, 235))
 LEN_SW = 3680 * S1; LEN_CN = 3540 * S6                      # tile pixels of the two swords: the same pixels per centimetre
 def _compare(t, d):
-    """[FX-06] [FX-04] Two tiles, equal drift in opposite directions (SH-3), calipers of the same scale; a slow push of the whole group (FX-01)."""
-    u = R.ease(t / max(1.0, d)); dx = int(36 * (u - 0.5) * 2); x0 = (R.W - TILE_W) // 2
-    fr = Image.new('RGBA', (R.W, R.H), R.BG + (255,)); lay = Image.new('RGBA', (R.W, R.H), (0, 0, 0, 0)); dr = ImageDraw.Draw(lay)
+    """[FX-06] [FX-04] Two tiles, equal drift in opposite directions (SH-3), calipers of the same scale drawn on the tile so that they move with the photograph; a slow push of the whole group (FX-01).
+    Every move is at sub-pixel precision (an affine transform), so nothing trembles."""
+    u = R.ease(t / max(1.0, d)); dx = 36 * (u - 0.5) * 2; x0 = (R.W - TILE_W) // 2
+    fr = Image.new('RGBA', (R.W, R.H), R.BG + (255,)); lay = Image.new('RGBA', (R.W, R.H), (0, 0, 0, 0))
     for tile, y, sgn, ln, lab in ((T_SW, 470, -1, LEN_SW, '61 cm'), (T_CN, 935, 1, LEN_CN, '46.7 cm')):
-        lay.alpha_composite(tile.crop((40 + sgn * dx, 0, 40 + sgn * dx + TILE_W, tile.height)), (x0, y))
-        caliper(dr, R.W / 2 - ln / 2 + sgn * dx, R.W / 2 + ln / 2 + sgn * dx, y + TILE_H - 36, tr(lab, lab.replace('.', ',')))
+        t2 = tile.copy(); cx = TILE_W / 2 + 40; caliper(ImageDraw.Draw(t2), cx - ln / 2, cx + ln / 2, TILE_H - 36, tr(lab, lab.replace('.', ',')))
+        lay.alpha_composite(t2.transform((TILE_W, TILE_H), Image.AFFINE, (1, 0, 40 + sgn * dx, 0, 1, 0), resample=Image.BICUBIC), (x0, y))
     fr.alpha_composite(lay); return _push(fr, u, 0.035)
 
 def _question_card():
