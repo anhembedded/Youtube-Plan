@@ -44,7 +44,7 @@ GOLD, CARD, WHITE = R.GOLD, R.CARD, R.WHITE
 # camera boxes on SW: the circles are at the left end of the handle (x 200 to 1000) and on the ring near the guard (x 1450); the blade runs to x 3860
 H_WIDE, H_CLOSE, H_CLOSE2, H_MID = (900, 1430, 1900), (560, 1420, 1100), (620, 1420, 900), (800, 1440, 1500)
 B_TIP, B_MID = (3100, 1380, 1700), (1900, 1480, 1700)
-SPOT_CIRCLES, SPOT_RUST = (200, 1250, 1000, 1560), (2100, 1320, 3300, 1520)        # FX-03 boxes (source pixels)
+SPOT_CIRCLES, SPOT_RUST = (200, 1250, 1000, 1560), (2000, 1330, 3500, 1580)        # FX-03 boxes (source pixels)
 SPOT_BAND = (1100, 1560, 2500, 1830)                                                # on DRUM: the lower band of linked circles
 def go(img, keys, t): return R.rgba(R.move(img, keys, t))
 
