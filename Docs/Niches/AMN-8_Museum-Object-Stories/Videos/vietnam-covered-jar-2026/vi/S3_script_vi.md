@@ -41,7 +41,7 @@ Mọi dữ kiện trong kịch bản này đối chiếu thẳng `F-1`..`F-10` �
 ---
 
 ## 3. Ghi chú giọng đọc & Chữ trên thẻ kết (`D-048 §4`)
-- **Đã khóa nguồn giọng:** File [`../clips/VA-03_voice_VN.mp3`](../clips/VA-03_voice_VN.mp3) (`130,43 s`) là giọng đọc tổng hợp AI (mang chữ ký `c2pa = 21` từ ElevenLabs gốc; file xuất `.mp4` đã xóa `c2pa = 0`), giữ dòng khai báo `"Lời đọc: Giọng đọc AI (kịch bản gốc)"` trên thẻ cuối (`≥ 40 px`) và dòng khai báo giọng AI trong mô tả TikTok.
+- **Đã khóa nguồn giọng:** File [`../clips/VA-03_voice_VN.mp3`](../clips/VA-03_voice_VN.mp3) (`130,43 s`) là giọng đọc tổng hợp AI (mang chữ ký `c2pa = 21` từ ElevenLabs gốc; file xuất `.mp4` đã xóa `c2pa = 0`), tách rõ `"Kịch bản gốc: Đội ngũ Objects of Asia"` và `"Giọng đọc: AI (tổng hợp)"` trên thẻ cuối (`≥ 40 px`) và trong mô tả TikTok theo chuẩn `CH-9` (cập nhật 2026-11-11).
 
 ---
 

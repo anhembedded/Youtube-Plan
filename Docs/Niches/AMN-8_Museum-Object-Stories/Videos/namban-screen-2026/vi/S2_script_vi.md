@@ -99,9 +99,10 @@ NGƯỜI PHƯƠNG NAM XA LẠ ĐẾN
 Arrival of the "Southern Barbarians" · Nhật Bản, khoảng 1600
 Bình phong 6 tấm · 146,7 × 337,2 cm
 The Cleveland Museum of Art · 1960.193
-Lời đọc: Giọng đọc AI (kịch bản gốc)
+Kịch bản gốc: Đội ngũ Objects of Asia
+Giọng đọc: AI (tổng hợp)
 ```
-*(Ghi chú: dòng `"Lời đọc: Giọng đọc AI (kịch bản gốc)"` chỉ hiển thị nếu dùng giọng tổng hợp; nếu owner tự thu âm thì đổi thành `"Giọng đọc: Tự thu âm"` hoặc bỏ theo D-048 §4.)*
+*(Ghi chú: dòng `"Kịch bản gốc: Đội ngũ Objects of Asia"` tách riêng với `"Giọng đọc: AI (tổng hợp)"` theo chuẩn `CH-9` đã cập nhật 2026-11-11.)*
 
 ---
 

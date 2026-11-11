@@ -77,8 +77,8 @@
 - **Nguồn nghiên cứu & Quyết định:** [Research/Trust-Signals.md](../Research/Trust-Signals.md); phê duyệt tại [D-033](../../../Decisions/D-033_trust-signals-and-c2pa.md) (2026-11-07).
 
 1. **Giây 0–3 (Góc trên bên phải):** Dòng chữ nhỏ `"Real museum photograph · [Tên bảo tàng]"` để khán giả biết ngay hình ảnh là ảnh chụp thật, không phải ảnh AI.
-2. **3 giây cuối (Thẻ hiện vật):** Ghi tên hiện vật, nước/niên đại, chất liệu, kích thước, tên bảo tàng, số hiệu (`accession number`) và dòng `"Narration: AI voice"`.
-3. **Đầu phần mô tả video:** Khối minh bạch chuẩn (xem [`Platform-Settings.md §2.2`](Platform-Settings.md#22-khung-mô-tả-video-chính-thức-khối-minh-bạch-d-033-ở-đầu-mô-tả)).
+2. **3–4 giây cuối (Thẻ hiện vật):** Ghi tên hiện vật, nước/niên đại, chất liệu, kích thước, tên bảo tàng, số hiệu (`accession number`), **tách rõ hai phần** (owner chốt 2026-11-11): kịch bản gốc là **đội ngũ Objects of Asia** (`"Script: Objects of Asia team"` / tiếng Việt `"Kịch bản gốc: Đội ngũ Objects of Asia"`) và giọng đọc là **AI** (`"Narration: AI voice"` / tiếng Việt `"Giọng đọc: AI"`).
+3. **Đầu phần mô tả video:** Khối minh bạch chuẩn ghi rõ kịch bản do đội ngũ Objects of Asia thực hiện và giọng đọc là AI (xem [`Platform-Settings.md §2.2`](Platform-Settings.md#22-khung-mô-tả-video-chính-thức-khối-minh-bạch-d-033-ở-đầu-mô-tả)).
 4. **Bình luận ghim:** Câu hỏi tương tác + danh sách nguồn chính + lời mời báo lỗi công khai.
 5. **Trang giới thiệu kênh (`About / Description`):** Mục `"HOW WE MAKE THESE VIDEOS"` (xem [`Identity-and-Profile.md §3.1`](Identity-and-Profile.md#31-youtube-youtube-studio--customization--profile)).
 6. **Quy tắc chữ ký C2PA (Phương án A):** Bản video cuối cùng dựng qua `ffmpeg` không mang siêu dữ liệu C2PA của file âm thanh (`grep -c -a c2pa` trên file `.mp4` cuối phải ra `0`), kênh chủ động minh bạch bằng chữ để tránh nền tảng gắn nhãn tự động gây hiểu lầm hình ảnh hiện vật là AI (`SRC-224`, `SRC-226`).
