@@ -31,7 +31,7 @@ MAP = IMG('VA-03_map-thanh-hoa_vi.jpg' if VI else 'VA-03_map-thanh-hoa.jpg')
 MAP_W = IMG('VA-03_map-thanh-hoa_wide_vi.jpg' if VI else 'VA-03_map-thanh-hoa_wide.jpg')
 DRUM = IMG('VA-08_dong-son-miniature-drum-met-2000.284.57.jpg')   # 3402 x 2560, another Dong Son bronze of the Met
 for _i in (SW, OLD, CN, DRUM): _i.orient_from_wide = True
-SW.bg = (140, 137, 138)       # the frame around a wide view takes the colour of the photograph's own backdrop (owner, 2026-11-11)
+SW.bg = (143, 140, 142)       # the frame around a wide view takes the colour of the photograph's own backdrop (owner, 2026-11-11)
 OLD.bg = (243, 243, 243)
 
 SRC_01 = tr('Image: The Metropolitan Museum of Art · 2000.139', 'Ảnh: The Metropolitan Museum of Art · 2000.139')
@@ -122,12 +122,13 @@ def sc2(vo, d):
     Ka = [(0, B_TIP), (t_h, B_MID)]; Kb = [(t_h - 0.4, H_WIDE), (d, (760, 1440, 1400))]
     R.sound('tick', 0.4); R.sound('chime', 0.3); R.sound('tick', t_h); R.sound('card', t_s - 0.1)
     def f(t):
-        fr = R.crossfade(lambda tt: go(SW, Ka, tt), lambda tt: go(SW, Kb, tt), t, t_h - 0.3, 0.5)
-        if t < t_h: fr = R.spot(fr, SPOT_RUST, R.fade(t, 0.3, t_h, 0.4), dim=0.5)
+        def blade(tt):                                                         # the spotlight is applied inside the shot, while the camera of this shot is the current one
+            fr_ = go(SW, Ka, tt); return R.spot(fr_, SPOT_RUST, R.fade(tt, 0.3, t_h - 0.2, 0.4), dim=0.5)
+        fr = R.crossfade(blade, lambda tt: go(SW, Kb, tt), t, t_h - 0.3, 0.5)
         R.put(fr, R.text(SRC_01, 'credit'), R.fade(t, 0.2, d + 1))
         R.put(fr, R.text(tr('IRON BLADE', 'LƯỠI SẮT'), 'note', cy=NOTE_Y, size=44), R.fade(t, 0.4, t_h - 0.1))
         R.put(fr, R.text(tr('BRONZE HANDLE', 'CHUÔI ĐỒNG'), 'note', cy=NOTE_Y, size=44), R.fade(t, t_h, d + 1))
-        loupe(fr, SW, (280, 1260, 760, 1500 + 240), t, t_s, d + 0.5)      # the circles of the handle end, magnified
+        loupe(fr, SW, (410, 1280, 590, 1460), t, t_s, d + 0.5)      # the circles of the handle end, about 2.3 times larger than on the screen
         return fr
     return f
 
@@ -152,7 +153,7 @@ def sc3(vo, d):
         R.put(fr, R.text(SRC_01, 'credit'), R.fade(t, t_u - 0.2, d + 1, 0.2))
         R.put(fr, R.text(tr('THE MET: “LINKED SPIRAL MOTIFS”', 'MET: “HOA VĂN XOẮN ỐC NỐI NHAU”'), 'note', cy=NOTE_Y, size=40), R.fade(t, 0.4, t_o - 0.4))
         R.put(fr, R.text(tr('ANOTHER DONG SON BRONZE · THE MET', 'MỘT ĐỒ ĐỒNG ĐÔNG SƠN KHÁC · MET'), 'note', cy=NOTE_Y, size=40), R.fade(t, t_o - 0.2, t_u - 0.4))
-        card_in(fr, [(tr('THE MET, ABOUT THIS HILT', 'MET NÓI VỀ CHUÔI NÀY'), True, 34, GOLD), (tr('“up to this point,', '“cho đến nay,'), False, 48, WHITE), (tr('unprecedented”', 'chưa từng có tiền lệ”'), True, 56, WHITE)], t, t_u, d + 1, y=860, w=880)
+        card_in(fr, [(tr('THE MET, ABOUT THIS HILT', 'MET NÓI VỀ CHUÔI NÀY'), True, 34, GOLD), (tr('“up to this point,', '“cho đến nay,'), False, 48, WHITE), (tr('unprecedented”', 'chưa từng có tiền lệ”'), True, 56, WHITE)], t, t_u, d + 1, y=1160, w=880)
         return fr
     return f
 
@@ -189,7 +190,7 @@ def sc5(vo, d):
         _scrim(fr, 0.6)
         R.put(fr, R.text(SRC_02, 'credit'), R.fade(t, 0.2, d + 1))
         R.put(fr, R.text(tr('ARCHIVE PHOTO OF THIS SWORD · THE MET', 'ẢNH TƯ LIỆU CỦA CHÍNH THANH KIẾM NÀY · MET'), 'note', cy=NOTE_Y, size=40), R.fade(t, 0.4, t_n - 0.6))
-        card_in(fr, [(tr('THE MET: SIMILAR SWORDS', 'MET: KIẾM TƯƠNG TỰ'), True, 34, GOLD), (tr('STILL USED IN THE 1800s', 'VẪN ĐƯỢC DÙNG THẾ KỶ 19'), True, 46, WHITE), (tr('(no photograph shown)', '(không có ảnh)'), False, 32, CARD)], t, t_n - 0.2, d + 1, y=1010, w=900)
+        card_in(fr, [(tr('THE MET: SIMILAR SWORDS', 'MET: KIẾM TƯƠNG TỰ'), True, 34, GOLD), (tr('STILL USED IN THE 1800s', 'VẪN ĐƯỢC DÙNG THẾ KỶ 19'), True, 46, WHITE), (tr('(no photograph shown)', '(không có ảnh)'), False, 32, CARD)], t, t_n - 0.2, d + 1, y=1160, w=900)
         return fr
     return f
 
