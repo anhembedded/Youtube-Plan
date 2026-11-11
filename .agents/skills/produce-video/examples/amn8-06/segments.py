@@ -85,37 +85,43 @@ def _make_caliper_hud():
 CALIPER_HUD = _make_caliper_hud()
 
 def _make_timeline_hud():
-    """FX-07: Historical timeline HUD for 12th century Khmer Empire."""
+    """FX-07: Upgraded High-Contrast Vertical Timeline HUD for 12th century Khmer Empire.
+    Designed specifically for mobile portrait display (large fonts 26-38px, vertical axis, zero squinting)."""
     L = Image.new('RGBA', (R.W, R.H), (0, 0, 0, 0)); dr = ImageDraw.Draw(L)
-    box = [70, 380, 1010, 880]
-    dr.rounded_rectangle(box, radius=20, fill=(20, 24, 30, 230), outline=R.GOLD + (220,), width=2)
-    dr.text((540, 410), tr("12TH CENTURY KHMER HISTORICAL TIMELINE", "TIẾN TRÌNH LỊCH SỬ ĐẾ CHẾ KHMER (THẾ KỶ 12)"), font=ImageFont.truetype(R.BOLD(), 30), fill=R.GOLD + (255,), anchor='mt')
-    dr.line([(120, 455), (960, 455)], fill=R.CARD_LINE + (160,), width=1)
-    axis_y = 530
-    dr.line([(140, axis_y), (940, axis_y)], fill=R.CARD_LINE + (220,), width=4)
+    box = [100, 270, 980, 1260]
+    dr.rounded_rectangle(box, radius=24, fill=(16, 20, 26, 245), outline=R.GOLD + (230,), width=3)
+    dr.text((540, 310), tr("12TH CENTURY KHMER HISTORICAL TIMELINE", "TIẾN TRÌNH LỊCH SỬ KHMER (TK 12)"), font=ImageFont.truetype(R.BOLD(), 38), fill=R.GOLD + (255,), anchor='mt')
+    dr.line([(140, 370), (940, 370)], fill=R.CARD_LINE + (160,), width=1)
+    
+    ax_x = 160
+    dr.line([(ax_x, 445), (ax_x, 845)], fill=R.GOLD + (220,), width=4)
+    
     # Node 1: Suryavarman II
-    n1_x = 320
-    dr.ellipse([n1_x - 14, axis_y - 14, n1_x + 14, axis_y + 14], fill=R.GOLD + (255,))
-    dr.ellipse([n1_x - 6, axis_y - 6, n1_x + 6, axis_y + 6], fill=(20, 24, 30, 255))
-    dr.text((n1_x, axis_y - 35), "1113 – 1150", font=ImageFont.truetype(R.BOLD(), 26), fill=R.GOLD + (255,), anchor='mb')
-    dr.text((n1_x, axis_y + 25), "SURYAVARMAN II", font=ImageFont.truetype(R.BOLD(), 26), fill=R.WHITE + (255,), anchor='mt')
-    dr.text((n1_x, axis_y + 60), tr("Built Angkor Wat for god VISHNU", "Xây Angkor Wat thờ thần VISHNU"), font=ImageFont.truetype(R.REG(), 22), fill=R.CARD + (240,), anchor='mt')
-    dr.text((n1_x, axis_y + 88), tr("HINDUISM", "ẤN ĐỘ GIÁO (HINDUISM)"), font=ImageFont.truetype(R.BOLD(), 20), fill=R.GOLD + (240,), anchor='mt')
-    dr.rounded_rectangle([n1_x - 170, axis_y + 120, n1_x + 170, axis_y + 185], radius=8, fill=(35, 42, 50, 240), outline=R.GOLD + (200,), width=1)
-    dr.text((n1_x, axis_y + 130), tr("★ DATING OF OUR ALTARPIECE", "★ NIÊN ĐẠI PHO TƯỢNG 1942.149"), font=ImageFont.truetype(R.BOLD(), 19), fill=R.GOLD + (255,), anchor='mt')
-    dr.text((n1_x, axis_y + 155), tr("(Tantric Buddhist in a Hindu reign)", "(Tượng Phật Mật tông trong triều Hindu)"), font=ImageFont.truetype(R.REG(), 18), fill=R.WHITE + (200,), anchor='mt')
+    n1_y = 450
+    dr.ellipse([ax_x - 18, n1_y - 18, ax_x + 18, n1_y + 18], fill=R.GOLD + (255,))
+    dr.ellipse([ax_x - 9, n1_y - 9, ax_x + 9, n1_y + 9], fill=(16, 20, 26, 255))
+    dr.text((210, n1_y - 32), "1113 – 1150 · SURYAVARMAN II", font=ImageFont.truetype(R.BOLD(), 36), fill=R.GOLD + (255,), anchor='lt')
+    dr.text((210, n1_y + 15), tr("Built Angkor Wat for god VISHNU (Hinduism)", "Xây Angkor Wat thờ thần VISHNU (Ấn Độ giáo)"), font=ImageFont.truetype(R.REG(), 29), fill=R.WHITE + (245,), anchor='lt')
+    
+    # Badge for altarpiece
+    badge_box = [210, n1_y + 65, 950, n1_y + 175]
+    dr.rounded_rectangle(badge_box, radius=14, fill=(30, 38, 50, 250), outline=R.GOLD + (220,), width=2)
+    dr.text((580, n1_y + 85), tr("★ DATING OF OUR ALTARPIECE (1942.149)", "★ NIÊN ĐẠI PHO TƯỢNG ĐỒNG 1942.149"), font=ImageFont.truetype(R.BOLD(), 30), fill=R.GOLD + (255,), anchor='mt')
+    dr.text((580, n1_y + 128), tr("(Tantric Buddhist in a Hindu reign)", "(Đúc dưới triều Hindu — mang phong cách Mật tông)"), font=ImageFont.truetype(R.REG(), 26), fill=R.WHITE + (230,), anchor='mt')
+    
     # Node 2: Jayavarman VII
-    n2_x = 760
-    dr.ellipse([n2_x - 12, axis_y - 12, n2_x + 12, axis_y + 12], fill=R.WHITE + (255,))
-    dr.ellipse([n2_x - 5, axis_y - 5, n2_x + 5, axis_y + 5], fill=(20, 24, 30, 255))
-    dr.text((n2_x, axis_y - 35), "1181 – 1218", font=ImageFont.truetype(R.BOLD(), 26), fill=R.WHITE + (255,), anchor='mb')
-    dr.text((n2_x, axis_y + 25), "JAYAVARMAN VII", font=ImageFont.truetype(R.BOLD(), 26), fill=R.WHITE + (255,), anchor='mt')
-    dr.text((n2_x, axis_y + 60), tr("State conversion to Buddhism", "Phật giáo cấp nhà nước"), font=ImageFont.truetype(R.REG(), 22), fill=R.CARD + (240,), anchor='mt')
-    dr.text((n2_x, axis_y + 88), tr("MAHAYANA & TANTRIC", "ĐẠI THỪA & MẬT TÔNG"), font=ImageFont.truetype(R.BOLD(), 20), fill=R.CARD_LINE + (240,), anchor='mt')
-    # Clarification
-    dr.line([(120, 750), (960, 750)], fill=R.CARD_LINE + (140,), width=1)
-    dr.text((540, 775), tr("GOD VISHNU: SUPREME PRESERVER DEITY OF HINDUISM", "THẦN VISHNU: ĐẤNG BẢO TRỢ TỐI CAO CỦA ẤN ĐỘ GIÁO (HINDUISM)"), font=ImageFont.truetype(R.BOLD(), 23), fill=R.GOLD + (255,), anchor='mt')
-    dr.text((540, 815), tr("Paradox: Buddhist altarpiece cast during a glorious Hindu period", "Nghịch lý: Pho tượng Phật Mật tông được đúc ngay trong thời kỳ Hindu giáo rực rỡ"), font=ImageFont.truetype(R.REG(), 21), fill=R.WHITE + (230,), anchor='mt')
+    n2_y = 835
+    dr.ellipse([ax_x - 18, n2_y - 18, ax_x + 18, n2_y + 18], fill=R.WHITE + (255,))
+    dr.ellipse([ax_x - 9, n2_y - 9, ax_x + 9, n2_y + 9], fill=(16, 20, 26, 255))
+    dr.text((210, n2_y - 32), "1181 – 1218 · JAYAVARMAN VII", font=ImageFont.truetype(R.BOLD(), 36), fill=R.WHITE + (255,), anchor='lt')
+    dr.text((210, n2_y + 15), tr("State conversion to Buddhism", "Bước chuyển sang Phật giáo cấp nhà nước"), font=ImageFont.truetype(R.REG(), 29), fill=R.CARD + (245,), anchor='lt')
+    dr.text((210, n2_y + 55), tr("MAHAYANA & TANTRIC BUDDHISM", "ĐẠI THỪA & MẬT TÔNG TRỞ THÀNH QUỐC GIÁO"), font=ImageFont.truetype(R.BOLD(), 27), fill=R.GOLD + (230,), anchor='lt')
+    
+    # Bottom Insight Section
+    dr.line([(140, 1020), (940, 1020)], fill=R.CARD_LINE + (160,), width=1)
+    dr.text((540, 1050), tr("GOD VISHNU: SUPREME PRESERVER DEITY OF HINDUISM", "THẦN VISHNU: ĐẤNG BẢO HỘ TỐI CAO ĐẠO HINDU"), font=ImageFont.truetype(R.BOLD(), 32), fill=R.GOLD + (255,), anchor='mt')
+    dr.text((540, 1100), tr("Paradox: Buddhist altarpiece cast during a glorious Hindu period", "Nghịch lý: Tượng Phật Mật tông đúc trong thời kỳ Hindu rực rỡ"), font=ImageFont.truetype(R.REG(), 26), fill=R.WHITE + (245,), anchor='mt')
+    
     L.info["bbox"] = R._ink(L)
     return L
 TIMELINE_HUD = _make_timeline_hud()

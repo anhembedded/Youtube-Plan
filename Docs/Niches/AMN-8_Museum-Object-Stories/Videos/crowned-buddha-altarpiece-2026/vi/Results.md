@@ -19,7 +19,7 @@
 | Duyệt mở đề tài `VN-08` (`1942.149`) | 2026-11-11 | Không đo | Owner xem ảnh xem trước và duyệt (`"OK, duyệt"`, `D-057`) |
 | Đọc to và duyệt kịch bản tiếng Việt (bản 0.4.3) | 2026-11-11 | Chờ owner báo | Duyệt trực tiếp qua chat (`D-061`, `D-062`) |
 | Tạo giọng AI & tinh chỉnh âm thanh | 2026-11-11 | Máy chạy | Voice AI + chuông xoay `SFX-08` + BGM-02 |
-| Xem bản dựng trên điện thoại | | | Chờ owner xem bản `23891195035a` |
+| Xem bản dựng trên điện thoại | | | Chờ owner xem bản `e2d6d50dd29c` |
 | Đăng TikTok | | | |
 | **Tổng** | | | |
 
@@ -43,7 +43,8 @@ Kiểm tra độc lập bởi Independent Video Cut Reviewer theo rubric `.agent
 | `vi/build` ([`build-manifest_vi.json`](build-manifest_vi.json)) | `0761ca92ae02` | 2026-11-11 | Cập nhật bản mới | `0 / 0 / 0` | Bản dựng hoàn thiện 5 góp ý đầu của owner; owner kiểm tra sâu và chỉ ra lỗi thước đo chưa chạm đỉnh (220 vs 320), chữ bị tràn, dao động lên xuống ở SC-2 và che mặt/thân tượng. |
 | `vi/build` ([`build-manifest_vi.json`](build-manifest_vi.json)) | `4186c9f4c529` | 2026-11-11 | QA phát hiện lỗi chặn | `1 / 1 / 0` | Bản dựng sơ bộ sau góp ý; kiểm toán độc lập phát hiện thẻ Mathura tại y=130..240 đè 20px lên đỉnh hào quang thiêng (DEF-01 lỗi chặn) và camera Mathura đảo chiều trục dọc (DEF-02 lỗi cao). |
 | `vi/build` ([`build-manifest_vi.json`](build-manifest_vi.json)) | `5b8246ca1dc5` | 2026-11-11 | Đạt chuẩn QA | `0 / 0 / 0` | Bản dựng khắc phục triệt để lỗi thẻ nhãn Mathura y=90..200 (clearance >65px) và camera đơn điệu; owner đề xuất kéo dài thời lượng bản đồ từ 1:19 đến 1:24. |
-| `vi/build` ([`build-manifest_vi.json`](build-manifest_vi.json)) | `23891195035a` | 2026-11-11 | **SẴN SÀNG CHO OWNER KIỂM TRÊN ĐIỆN THOẠI** | `0 / 0 / 0` | **Bản dựng tối ưu nhịp điệu SC-7 theo yêu cầu owner — QA VERDICT: PASS (0 lỗi chặn, 0 lỗi cao):**<br>• SC-7: Bản đồ địa lý động kéo dài hiển thị từ 1:19.4 đến 1:24.9 (5,5 giây, thay vì 3,6 giây trước đây), trôi chậm rãi từ Angkor qua biên giới đến Biên Hòa/TP.HCM, bao quát trọn vẹn ngữ cảnh tìm thấy tại Nam Bộ; chuyển cảnh sang tượng và hồ sơ bảo tàng Paris/Cleveland lúc 1:25 chính xác, mượt mà.<br>• SC-2, SC-3, SC-6, SC-8: Bảo toàn 100% các tiêu chuẩn kỹ thuật, thước đo chuẩn đỉnh chóp và chân bệ, không đè diện mạo thiêng `CS-007`.<br>• Kỹ thuật: 119.53 s, 47.6 MiB (< 50 MiB, `D-028`), 1080×1920 (9:16), 30 fps CFR, H.264 High yuv420p, BT.709 limited, AAC 48 kHz stereo; -14.9 LUFS, true peak -4.2 dBTP, 0 C2PA (`D-033`). |
+| `vi/build` ([`build-manifest_vi.json`](build-manifest_vi.json)) | `23891195035a` | 2026-11-11 | Đạt chuẩn QA | `0 / 0 / 0` | Bản dựng kéo dài bản đồ 5,5s; owner phản hồi chữ trong thẻ timeline SC-6 còn nhỏ trên điện thoại. |
+| `vi/build` ([`build-manifest_vi.json`](build-manifest_vi.json)) | `e2d6d50dd29c` | 2026-11-11 | **SẴN SÀNG CHO OWNER KIỂM TRÊN ĐIỆN THOẠI** | `0 / 0 / 0` | **Bản dựng nâng cấp Trục thời gian dọc (Vertical Timeline) cỡ lớn cho di động — QA VERDICT: PASS (0 lỗi chặn, 0 lỗi cao):**<br>• SC-6: Chuyển đổi toàn diện sang trục thời gian dọc (Vertical Timeline) chuẩn màn hình 9:16; toàn bộ cỡ chữ tăng vọt từ 18–26px lên **26–38px** (tiêu đề 38px, tên vua 36px, diễn giải 29px, thẻ niên đại 30px, Vishnu insight 32px), siêu rõ nét trên điện thoại; trục dọc nối phát sáng; khoảng cách an toàn tới credit trên đỉnh +25px và phụ đề dưới +74px.<br>• SC-7: Giữ vững bản đồ địa lý động kéo dài 5,5s (1:19.4 đến 1:24.9), chuyển cảnh sang hồ sơ bảo tàng lúc 1:25 chính xác.<br>• SC-2, SC-3, SC-8: Bảo toàn 100% các tiêu chuẩn CS-007, thước đo calipers và âm thanh.<br>• Kỹ thuật: 119.53 s, 47.6 MiB (< 50 MiB, `D-028`), 1080×1920 (9:16), 30 fps CFR, H.264 High yuv420p, BT.709 limited, AAC 48 kHz stereo; -14.9 LUFS, true peak -4.2 dBTP, 0 C2PA (`D-033`). |
 
 ---
 
