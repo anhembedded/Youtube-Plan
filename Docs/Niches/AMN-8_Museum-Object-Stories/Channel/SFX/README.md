@@ -34,7 +34,7 @@
 | **`SFX-04`** | `'tick'` | `SFX-04_tick-card.mp3` | **`-22 dB`** | **Đã có:** Tiếng chuyển thẻ chữ / đổi bố cục / chấm bản đồ nhẹ |
 | **`SFX-05`** | `'card'` | `SFX-05_card-close.mp3` | **`-16 dB`** | **Đã có:** Âm trầm ấm khép lại video khi hiện thẻ thông tin hiện vật cuối video (`CH-9`) |
 | **`SFX-06`** | `'ceramic'` | `SFX-06_ceramic-resonance.mp3` | **`-18 dB`** | **Đã có (`Docs/Resources/Audio/SFX/`):** Tiếng gõ tay thật khẽ, ấm lên gốm sành men khi soi cổ/chân đế hoặc chuyển sang hiện vật gốm đối chứng |
-| **`SFX-07`** | `'linger'` | `SFX-07_wistful-linger.mp3` | **`-16 dB`** | **Tiêu chí chung mới (chờ owner tạo file):** Âm thanh kết video mong lung, hồi tưởng, tiếc nuối quá khứ và dang dở, trải ở 4 giây cuối cùng thẻ hiện vật |
+| **`SFX-07`** | `'linger'` | `SFX-07_wistful-linger.mp3` | **`-16 dB`** | **Đã có (`Docs/Resources/Audio/SFX/`):** Tiêu chí chung cuối mọi video AMN-8 — âm kết mong lung, hồi tưởng, tiếc nuối quá khứ và dang dở, trải ở `4 giây` cuối cùng thẻ hiện vật |
 
 ---
 

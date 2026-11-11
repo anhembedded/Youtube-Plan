@@ -182,7 +182,7 @@ def sc11_vi(vo, d):
     tw = R.at(vo, d, 'tìm cả những người đang đứng xem')
     tf = R.at(vo, d, 'Những gương mặt nơi khung cửa')
     K = [(0, S.UPPER_WIDE_C), (0.5, S.UPPER_WIDE_C), (tw + 0.4, S.WIN_CLOSE), (d, S.WIN_CLOSE)]
-    R.sound('tick', 0.0); R.sound('whoosh', 0.5, 1.5); R.sound('chime', tf - 0.4); R.sound('tick', t_card)
+    R.sound('tick', 0.0); R.sound('whoosh', 0.5, 1.5); R.sound('chime', tf - 0.4); R.sound('linger', t_card, 3.9)
     def f(t):
         def _win(tt):
             im = S.go(K, tt); R.spot(im, S.SPOT_WINDOWS, R.fade(tt, tf, t_card, 0.4)); return im

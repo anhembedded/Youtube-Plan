@@ -7,7 +7,7 @@
 | Kịch bản | [S2_script_vi.md](S2_script_vi.md) (bản 0.2, viết lại từ bản tiếng Anh `0.10`, dùng chung dữ kiện `F-1`..`F-12` và ảnh/bản đồ/SFX của [kịch bản gốc](../S2_facts-and-script.md), [D-048](../../../../../Decisions/D-048_amn8-vietnamese-track-tiktok.md)) |
 | Nền tảng áp dụng | **TikTok** (tách hoàn toàn khỏi số đo YouTube Shorts & Facebook Reels bản tiếng Anh, `D-046`, `D-048`) |
 | Ai điền | Owner báo số phút thực tế cho phần tiếng Việt (KPI-7); trợ lý ghi thời gian máy chạy riêng |
-| Next step | Owner xem bản dựng [amn8-02-namban-screen-vi-v2.mp4](final/amn8-02-namban-screen-vi-v2.mp4) trên điện thoại (nghe tên Nhật/giọng AI, kiểm vùng chữ TikTok), báo số phút đọc kịch bản/tạo giọng/xem bản cắt (`KPI-7`), rồi đăng TikTok theo [vi/Publish-Pack_vi.md](Publish-Pack_vi.md) |
+| Next step | Owner xem bản dựng [amn8-02-namban-screen-vi-v3.mp4](final/amn8-02-namban-screen-vi-v3.mp4) trên điện thoại (nghe tên Nhật/giọng AI & âm kết `SFX-07`, kiểm vùng chữ TikTok), báo số phút đọc kịch bản/tạo giọng/xem bản cắt (`KPI-7`), rồi đăng TikTok theo [vi/Publish-Pack_vi.md](Publish-Pack_vi.md) |
 
 ---
 
@@ -16,7 +16,7 @@
 | :--- | :--- | :--- | :--- |
 | Đọc, góp ý và duyệt kịch bản tiếng Việt | 2026-11-11 | | Chờ owner báo số phút thật; đã chốt bản `0.2` |
 | Tạo giọng AI tiếng Việt (`clips/VA-03_voice_vi.mp3`) | 2026-11-11 | | Đã nhận file (`1,80 MiB`, `116,66 s` lời đọc); chờ owner báo số phút |
-| Xem bản dựng `v2` trên điện thoại | | | |
+| Xem bản dựng `v3` trên điện thoại | | | |
 | Đăng TikTok | | | |
 | **Tổng** | | | |
 
@@ -25,8 +25,9 @@
 ## 2. Thời gian máy chạy & nhật ký bản dựng (`vi/final/`)
 | Phiên bản | SHA-256 (12) | Ngày | Kết luận | Ghi chú |
 | :--- | :--- | :--- | :--- | :--- |
-| v1 (`đã thay bằng v2`) | `86488a3de4f4` | 2026-11-11 | Thay thẻ cuối theo yêu cầu tách `"Đội ngũ Objects of Asia"` & `"Giọng đọc AI"` | `47,4 MiB`, `121,20 s`; bỏ bản cũ để thay bằng `v2` |
-| v2 ([amn8-02-namban-screen-vi-v2.mp4](final/amn8-02-namban-screen-vi-v2.mp4)) | `7d06722c73db` | 2026-11-11 | Đạt mọi chỉ số kỹ thuật & bố cục | Ảnh nguồn `6800 × 6195` (`HIRES` từ `SRC-219`), `1080×1920`, `30 fps`, `H.264 High`, `bt709/tv`, `121,20 s` (gồm 4 s thẻ cuối `Kịch bản & kiểm chứng: Objects of Asia` / `Giọng đọc: AI`), `46,8 MiB`, `−14,9 LUFS`, đỉnh `−3,8 dBTP`, `0` C2PA, `24` tiếng động (`CH-11`), `VA-09_subtitles_vi.srt` (`53` dòng) |
+| v1 (`đã thay bằng v2/v3`) | `86488a3de4f4` | 2026-11-11 | Thay thẻ cuối theo chuẩn `CH-9` mới | `47,4 MiB`, `121,20 s`; bỏ bản cũ |
+| v2 (`đã thay bằng v3`) | `7d06722c73db` | 2026-11-11 | Gắn thêm âm kết `SFX-07` (`'linger'`) theo tiêu chí `CH-11` | `46,8 MiB`, `121,20 s`; bỏ bản cũ |
+| v3 ([amn8-02-namban-screen-vi-v3.mp4](final/amn8-02-namban-screen-vi-v3.mp4)) | `c67a4b1d2991` | 2026-11-11 | Đạt mọi chỉ số kỹ thuật & bố cục | Ảnh nguồn `6800 × 6195` (`HIRES` từ `SRC-219`), `1080×1920`, `30 fps`, `H.264 High`, `bt709/tv`, `121,20 s` (gồm 4 s thẻ cuối `Kịch bản & kiểm chứng: Objects of Asia` / `Giọng đọc: AI` + âm kết `SFX-07_wistful-linger.mp3`), `46,9 MiB`, `−14,9 LUFS`, đỉnh `−4,1 dBTP`, `0` C2PA, `24` tiếng động (`CH-11`), `VA-09_subtitles_vi.srt` (`53` dòng) |
 
 ---
 
@@ -56,7 +57,8 @@ Tự kiểm của trợ lý, không có người kiểm độc lập (`D-041`). 
 | Bản | SHA-256 (12) | Ngày | Kết luận | Chặn / cao / thấp |
 | :--- | :--- | :--- | :--- | :---: |
 | `v1` (`47,4 MiB`, `121,20 s`) | `86488a3de4f4` | 2026-11-11 | Đạt kỹ thuật; cập nhật thẻ cuối ở `v2` theo `CH-9` mới | `0 / 0 / 0` |
-| `v2` (`46,8 MiB`, `121,20 s`) | `7d06722c73db` | 2026-11-11 | Sẵn sàng cho owner kiểm trên điện thoại (`0` lỗi kỹ thuật, thẻ màu đủ 3 thẻ `bt709`, ảnh `6800 px` nét, thẻ cuối tách rõ `"Kịch bản & kiểm chứng: Objects of Asia"` và `"Giọng đọc: AI"`) | `0 / 0 / 0` |
+| `v2` (`46,8 MiB`, `121,20 s`) | `7d06722c73db` | 2026-11-11 | Đạt kỹ thuật; cập nhật âm kết `SFX-07` ở `v3` | `0 / 0 / 0` |
+| `v3` (`46,9 MiB`, `121,20 s`) | `c67a4b1d2991` | 2026-11-11 | Sẵn sàng cho owner kiểm trên điện thoại (`0` lỗi kỹ thuật, `0` đoạn im lặng ở cuối nhờ `SFX-07`, thẻ màu đủ 3 thẻ `bt709`, ảnh `6800 px` nét, thẻ cuối tách rõ `"Kịch bản & kiểm chứng: Objects of Asia"` và `"Giọng đọc: AI"`) | `0 / 0 / 0` |
 
 - **Các mục `REVIEW` đã đối chiếu:**
   - `VI-2` (`(28.1, 2.3), (30.4, 2.0), (32.9, 1.6)` ở `SC-10`; `(112.6, 1.8), (114.6, 2.0)` ở `SC-11`): đều là giữ khung tĩnh có chủ đích (đồ họa tỷ lệ để người xem đọc số kích thước và cảnh cận mặt người ở khung cửa trước khi nối thẻ cuối), khớp kịch bản `SC-10`, `SC-11`.
