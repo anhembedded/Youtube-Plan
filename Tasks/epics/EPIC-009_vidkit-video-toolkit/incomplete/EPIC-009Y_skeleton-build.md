@@ -31,7 +31,7 @@ Dựng đúng lát cắt của EPIC-009X bằng mã thật. Mỗi mô-đun chỉ
 - [ ] 1. Cấu trúc `tools/vidkit/vidkit/` với đủ mười gói (`core`, `scene`, `fx`, `assets`, `audio`, `media`, `render`, `qa`, `niche`, `project`) và `tools/vidkit/tests/` với `unit`, `module`, `integration`, `regression`, `fakes`; mỗi gói có `__all__` (VK-45, quy tắc mã §5).
 - [ ] 2. Lệnh dựng của lát cắt chạy và tạo `.mp4`: ffprobe cho 1080 × 1920, 30 fps, thời lượng 2,0 s sai không quá một khung (VK-03).
 - [ ] 3. Gốc ghép nối ở `project` là nơi duy nhất nhập lớp cụ thể và tiêm vào mô-đun khác; test quét `import` xanh, không có vòng hay đi ngược (VK-43, VK-44).
-- [ ] 4. Test bốn tầng xanh, mỗi tầng ít nhất một ca: unit (hình học hoặc ghép lớp), module (hiệu ứng với ảnh vàng), integration (dựng clip, `ffprobe`), regression (khung đầu khớp ảnh vàng); guard chạy cả bốn tầng, thiếu ffmpeg thì fail trừ khi đặt `VIDKIT_SKIP_MEDIA=1` (VK-41, VK-45).
+- [ ] 4. Test bốn tầng xanh, mỗi tầng ít nhất một ca: unit (hình học hoặc ghép lớp), module (hiệu ứng với ảnh vàng), integration (dựng clip, `ffprobe`), regression (khung giữa và khung cuối khớp ảnh vàng); guard chạy cả bốn tầng, thiếu ffmpeg thì fail trừ khi đặt `VIDKIT_SKIP_MEDIA=1` (VK-41, VK-45).
 - [ ] 5. Lát cắt dùng đúng yêu cầu của nó: khung dựng riêng bằng khung trong chuỗi (VK-01), vị trí dưới điểm ảnh (VK-04), chữ trong suốt không lỗ (VK-05), dòng nguồn bắt buộc (VK-16), dựng hai lần cho cùng khung (VK-12 sơ bộ).
 - [ ] 6. Không thêm gói ngoài Pillow và ffmpeg (D-067); giới hạn kích thước hàm và tệp và phiên bản Python tối thiểu được chốt từ mã thật (quy tắc mã §1, §5 mục 8).
 - [ ] 7. Số đo ghi lại: thời gian dựng clip, kích thước tệp, thời gian chạy bốn tầng test.

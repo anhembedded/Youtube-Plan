@@ -53,6 +53,7 @@ flowchart TB
   project --> audio
   niche --> fx
   niche --> assets
+  niche --> scene
   fx --> scene
   qa --> scene
   qa --> media
@@ -63,7 +64,7 @@ flowchart TB
   assets --> core
 ```
 
-Mũi tên là "dùng" ở mức thiết kế. Quy tắc: chỉ được dùng theo chiều mũi tên, không có vòng. Ở mức mã (AD-9), mô-đun phụ thuộc vào **cổng** (`Protocol`) do chính nó khai báo, còn lớp cụ thể (ví dụ bộ mã hóa ffmpeg của `media`) chỉ được `project` ghép vào; vì vậy `render` không nhập `media`, mà nhận một bộ mã hóa qua hàm khởi tạo. Test quét các câu `import` và fail khi vi phạm (VK-43, VK-44).
+Mũi tên là "dùng" ở mức thiết kế. Ngoài các mũi tên vẽ, mọi mô-đun được nhập `core` (kiểu, lỗi, cổng dùng chung như `Reporter`). Quy tắc: chỉ được dùng theo chiều mũi tên, không có vòng. Ở mức mã (AD-9), mô-đun phụ thuộc vào **cổng** (`Protocol`) do chính nó khai báo, còn lớp cụ thể (ví dụ bộ mã hóa ffmpeg của `media`) chỉ được `project` ghép vào; vì vậy `render` không nhập `media`, mà nhận một bộ mã hóa qua hàm khởi tạo. Test quét các câu `import` và fail khi vi phạm (VK-43, VK-44).
 
 | Mô-đun | Trách nhiệm | Nội dung chính | Dùng | Chuyển từ mã hiện nay |
 | :--- | :--- | :--- | :--- | :--- |

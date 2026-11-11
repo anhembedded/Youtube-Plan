@@ -57,6 +57,15 @@ def file_sha12(rel):
     return h.hexdigest()[:12]
 
 
+def text_sha12_variants(rel):
+    """For a text input (.srt): the hash of the bytes as stored, with LF line ends, and with CRLF line ends. A manifest written on Windows hashes
+    CRLF while Git stores LF; the line ending is not content, so any of the three matches (D-056)."""
+    with open(os.path.join(ROOT, rel), "rb") as f:
+        b = f.read()
+    lf = b.replace(b"\r\n", b"\n")
+    return {hashlib.sha256(x).hexdigest()[:12] for x in (b, lf, lf.replace(b"\n", b"\r\n"))}
+
+
 def read(path):
     with open(os.path.join(ROOT, path), encoding="utf-8") as f:
         return f.read()
@@ -268,7 +277,7 @@ def check_backbone():
                 inp = man["inputs"].get(key, {})
                 if not inp.get("file") or not os.path.exists(os.path.join(ROOT, inp["file"])):
                     fail(mp_rel, f"build manifest input '{key}' is missing in the repository: {inp.get('file')}")
-                elif file_sha12(inp["file"]) != inp.get("sha256_12"):
+                elif inp.get("sha256_12") not in (text_sha12_variants(inp["file"]) if inp["file"].endswith(".srt") else {file_sha12(inp["file"])}):
                     fail(mp_rel, f"input '{key}' ({inp['file']}) changed after this build: build again (D-056)")
         if os.path.exists(pp_path):
             pp_rel = os.path.relpath(pp_path, ROOT)
