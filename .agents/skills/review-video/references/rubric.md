@@ -52,13 +52,13 @@ Severity (in a project document write "chặn", "cao", "thấp"; the guard reads
 | IM-2 | No distortion | aspect kept; a circle stays a circle; no stretch to fill |
 | IM-3 | Sharpness | output pixels per source pixel: crop height in the source against 1920; above about 2.5× (e.g.) look at a 100% frame for softness or blocks |
 | IM-4 | Subject framing | the key detail sits at the focus line (y 860, D-029); no face or key detail cut; no cut into a close-up (`AX-12`) |
-| IM-5 | Text on faces | none, on any frame (`render_lib` `check`, `CH-8`) |
+| IM-5 | Text on faces & objects | none, on any frame (`render_lib` `check`, `CH-8`, `CS-007`); badges and labels must maintain clear margins from the subject; redundant notes must not cover pedestals or bodies |
 | IM-6 | Credit line | present when its picture shows (`CH-9`, D-020) |
 | IM-7 | Provenance | every picture is a `VA-nn` of the register with a licence; no stock, no AI-made picture, no logo of a third party |
 | IM-8 | Maps and graphics | approved sources (D-022); national borders and country labels present on cross-border maps; all spoken locations (e.g. TP. Hồ Chí Minh, Angkor) shown with markers; map duration strictly matches geographic narration and transitions when provenance begins |
 | IM-9 | Respect | culture and religion shown without mockery; a sensitive image has its context on screen (`CH-7`) |
-| IM-10 | Comparative dual framing | when comparing two objects/styles (`FX-06`), display side-by-side split screen (50/50); both panels must simultaneously zoom into compared details as spoken by voice |
-| IM-11 | Caliper alignment | measurement calipers (`FX-04`) must physically touch the topmost pinnacle and bottommost base of the measured object; never stop mid-body |
+| IM-10 | Comparative dual framing | when comparing two objects/styles (`FX-06`), display side-by-side split screen (50/50); camera moves must be continuous and monotonic without jerks, jumps, or bobbing/oscillation (dao động lên xuống); both panels simultaneously zoom into compared details; offset panels must register protected regions with `ox` to guarantee head/halo protection |
+| IM-11 | Caliper alignment & clearance | measurement calipers (`FX-04`) must physically touch the topmost pinnacle and bottommost base of the measured object calibrated against pixel ground truth (never stop mid-body); vertical ruler line and measurement badges must maintain ≥ 30 px clearance from the object's body and regalia with zero overlap |
 
 ## 5. Motion and pace (MO)
 | ID | Check | Pass |
@@ -84,7 +84,7 @@ Severity (in a project document write "chặn", "cao", "thấp"; the guard reads
 | TX-7 | Platform UI | text not hidden by the app overlay: the owner's phone preview (PB-19) |
 | TX-8 | Dwell | a title stays long enough to read, about 0.3 s per word plus 1 s (e.g.) |
 | TX-9 | Font | Be Vietnam Pro (`CH-8`) |
-| TX-10 | Number & measurement integrity | spoken numbers and units must never be split across subtitle cues in a way that creates misleading fragments (e.g. splitting "hai" from "mươi sáu"); on-screen measurement text must match spoken numbers 100% |
+| TX-10 | Number & measurement integrity | spoken numbers and units must never be split across subtitle cues in a way that creates misleading fragments (e.g. splitting "hai" from "mươi sáu"); on-screen measurement text must match spoken numbers 100%; text inside badges, HUD cards and boxes must strictly fit within containers with ≥ 12 px internal padding (no text overflow or clipping, chữ không bị tràn) |
 | TX-11 | Contextual & religious clarity | when deities or opposing religious traditions are cited (e.g. Vishnu vs Buddha), on-screen annotations must clarify traditions (e.g. Vishnu = Hinduism) |
 | TX-12 | Historical timeline graphic | when reigns and dating paradoxes are discussed across centuries, a clear timeline graphic (`FX-07`) must visualize the periods |
 

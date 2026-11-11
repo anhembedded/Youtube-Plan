@@ -2,7 +2,7 @@
  "schema": 1,
  "decision": "D-056",
  "lang": "vi",
- "built_at": "2026-11-11T22:23:54+0700",
+ "built_at": "2026-11-11T23:13:24+0700",
  "script_file": "Docs/Niches/AMN-8_Museum-Object-Stories/Videos/crowned-buddha-altarpiece-2026/vi/S2_script_vi.md",
  "script_version": "0.4.3",
  "voice_text_sha256_12": "fa2887841b09",
@@ -17,7 +17,7 @@
   },
   "segments": {
    "file": ".agents/skills/produce-video/examples/amn8-06/segments.py",
-   "sha256_12": "1103ee197cf6"
+   "sha256_12": "b4467cb249b6"
   },
   "render_lib": {
    "file": ".agents/skills/produce-video/scripts/render_lib.py",
@@ -27,8 +27,8 @@
  "output": {
   "file_name": "crowned-buddha-altarpiece-2026_vi.mp4",
   "kept_in_repo": false,
-  "sha256_12": "0761ca92ae02",
-  "size_bytes": 50034764,
+  "sha256_12": "5b8246ca1dc5",
+  "size_bytes": 50156126,
   "duration_s": 119.53,
   "integrated_lufs": -14.9,
   "true_peak_db": -4.2,
