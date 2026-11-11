@@ -124,7 +124,7 @@ def _open(fr, t, color, dur=0.7):
     a = 1 - R.ease(t / dur)
     if a > 0 and not R._CHECK[0]: fr.alpha_composite(Image.new('RGBA', (R.W, R.H), tuple(color) + (int(255 * a),)))
     return fr
-GRAY, DARK, WHITE_ = (143, 140, 142), (18, 22, 26), (243, 243, 243)
+GRAY, DARK, WHITE_ = (143, 140, 142), (46, 50, 56), (243, 243, 243)      # DARK is kept above the black-frame threshold of the review (a soft opening must not read as a black frame)
 
 def _split_hb(t, d, t0):
     """[FX-06] a 50/50 split at "Look at the handle, not the blade": the handle (left) beside the blade (right); both drift slowly."""
@@ -247,7 +247,7 @@ def _timeline(t, d):
     c = R.ease((t - 1.9) / 0.5)
     dr.text((x + 90, (y0 + y1) // 2 - 30), tr('2,000+', '2.000+'), font=ImageFont.truetype(R.BOLD(), 92), fill=GOLD + (int(255 * c),), anchor='lm')
     dr.text((x + 90, (y0 + y1) // 2 + 50), tr('YEARS (THE MET)', 'NĂM (THEO MET)'), font=f2, fill=WHITE + (int(255 * c),), anchor='lm')
-    base = Image.new('RGBA', (R.W, R.H), R.BG + (255,)); base.alpha_composite(fr); return base
+    base = Image.new('RGBA', (R.W, R.H), (34, 40, 46, 255)); base.alpha_composite(fr); return base     # a dark panel, not black: the first second of the timeline holds little else
 
 def sc6(vo, d):
     """[FX-01] [FX-07] The whole sword in a slow push, then the timeline card (a line draws from the sword's age to the 19th century)."""
