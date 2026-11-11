@@ -28,23 +28,27 @@ Bình phong Nhật vẽ người lạ phương Nam. Nhưng hãy xem ai đứng n
 | **Quyền riêng tư ban đầu (`Who can watch`)** | Đặt **Riêng tư (`Private`)** trước → xem trên điện thoại (giọng, tên Nhật, dấu tiếng Việt, phụ đề `y = 1460`) → chuyển **Mọi người (`Everyone`)** |
 | **Bình luận / Duet / Stitch** | **Bật (`On`)** |
 
-### 1.3. Bình luận ghim trên TikTok — Câu hỏi & Nguồn dữ kiện chi tiết (copy trực tiếp, không mã nội bộ)
+### 1.3. Bình luận trên TikTok — tách 2 bình luận copy riêng (`AX-9`, `D-053`, `AX-8`)
+
+**1) Bình luận hook (đăng & ghim đầu tiên — `97` ký tự):**
 ```text
 Bạn thấy ai trước trong bức bình phong này: đoàn khách Bồ Đào Nha hay những người Nhật đứng nhìn?
-
-Những gì tư liệu ghi:
-• Cặp bình phong 6 tấm, khoảng năm 1600, Nhật Bản; mực, màu và vàng trên giấy; mỗi tấm 146,7 × 337,2 cm; hơn 300 nhân vật — Bảo tàng Nghệ thuật Cleveland (hồ sơ "Arrival of the 'Southern Barbarians'", mã 1960.193) & Canon Tsuzuri Project (thông cáo 7/3/2025; trang tác phẩm "Namban Screens").
-• Đoàn khách đi cùng giáo sĩ Công giáo gần như chắc là người Bồ Đào Nha; người Nhật quan sát từ cửa sổ và ban công — Hồ sơ Cleveland 1960.193 & Canon Tsuzuri Project.
-• Gọi "nanban" ("man di phương Nam") vì tàu đến từ phía nam và phong tục xa lạ; trang phục kiểu Bồ Đào Nha từng thành mốt — Hồ sơ Cleveland 1960.193; sách "Japanese Decorative Style" của Sherman E. Lee (Cleveland, 1961, mục cat. 96); Bảo tàng Victoria & Albert London (bài "Japan's encounter with Europe, 1573 – 1853"); chương sách "The Nanban and Shuinsen Trade in Sixteenth and Seventeenth-Century Japan" của Mihoko Oka (2018).
-• Năm 1639 cấm người Bồ Đào Nha; từ 1641 chỉ người Hà Lan được buôn bán tại Dejima (Nagasaki) — Hồ sơ Cleveland 1960.193 & Bảo tàng Victoria & Albert London.
-• Từng thuộc nhà sưu tập Nagami Tokutarō ở Nagasaki (rời bộ sưu tập khoảng 1934); năm 1960 hãng Mayuyama ở Tokyo bán cho Bảo tàng Cleveland — Hồ sơ Cleveland 1960.193 & Canon Tsuzuri Project ("Namban Screens").
-• Năm 2025 Canon in bản sao độ phân giải cao và nghệ nhân Kyoto thếp vàng, trao tặng tỉnh Nagasaki — Canon thông cáo báo chí 7/3/2025 & trang "Namban Screens".
-• Điều tư liệu chưa rõ: khuyết tên họa sĩ và chưa rõ đầy đủ chuỗi chủ sở hữu ban đầu tại Nhật — Hồ sơ Cleveland 1960.193 & sách "Japanese Decorative Style" (cat. 96, "Unknown artist").
-
-Nếu bạn thấy chi tiết nào chưa chuẩn, hãy bình luận để kênh kiểm tra và đính chính (đường dẫn nguồn đặt ở phần mô tả).
 ```
 
-*(Ghi chú khi dán trên điện thoại (`D-053 §4`): nếu ô bình luận TikTok giới hạn số ký tự và không nhận hết một lần, bạn cứ đăng & ghim đoạn câu hỏi + 2 gạch đầu dòng đầu trước, rồi bấm **Trả lời** ngay dưới bình luận ghim đó để dán nốt các gạch đầu dòng còn lại; báo giúp mình giới hạn ký tự trên máy bạn để ghi vào `Results.md`.)*
+**2) Bình luận nguồn & dữ kiện chi tiết (trả lời ngay dưới bình luận ghim — không mã nội bộ `SRC-n`/`F-n`):**
+```text
+Nguồn kiểm chứng:
+• Bảo tàng Nghệ thuật Cleveland — hồ sơ Arrival of the "Southern Barbarians" (mã 1960.193): cặp bình phong 6 tấm, khoảng 1600, Nhật Bản; mực, màu và vàng trên giấy; mỗi tấm 146,7 × 337,2 cm; đoàn khách đi cùng giáo sĩ Công giáo gần như chắc là người Bồ Đào Nha; từng thuộc nhà sưu tập Nagami Tokutarō (Nagasaki), 1960 hãng Mayuyama (Tokyo) bán cho Bảo tàng Cleveland; chưa rõ tên họa sĩ và đủ chuỗi chủ sở hữu ban đầu.
+• Sherman E. Lee — sách "Japanese Decorative Style" (The Cleveland Museum of Art, 1961, cat. 96): ghi "Unknown artist" và trang phục kiểu Bồ Đào Nha từng thành mốt.
+• Bảo tàng Victoria & Albert London — bài "Japan's encounter with Europe, 1573 – 1853": năm 1639 cấm người Bồ Đào Nha; từ 1641 chỉ người Hà Lan tại Dejima (Nagasaki).
+• Mihoko Oka — chương sách "The Nanban and Shuinsen Trade in Sixteenth and Seventeenth-Century Japan" (2018): bối cảnh tên gọi "nanban" (man di phương Nam).
+• Canon Tsuzuri Project — thông cáo 7/3/2025 & trang "Namban Screens": hơn 300 nhân vật, rời bộ sưu tập Nagami khoảng 1934; năm 2025 Canon cùng nghệ nhân Kyoto làm bản sao tặng tỉnh Nagasaki.
+• Bản đồ dùng dữ liệu công cộng Natural Earth.
+
+Nếu thấy chi tiết nào chưa chuẩn, hãy bình luận để kênh kiểm tra và đính chính (link nguồn đặt ở phần mô tả).
+```
+
+*(Ghi chú khi dán trên điện thoại (`D-053 §4`): ô bình luận của TikTok có thể giới hạn ký tự ngắn hơn YouTube — bạn ghim **Bình luận hook** trước, rồi dán **Bình luận nguồn** vào ô trả lời bên dưới; nếu vẫn bị cắt ký tự, tách làm 2–3 trả lời nhỏ theo từng gạch đầu dòng và báo lại giúp mình giới hạn ký tự trên máy để ghi vào `Results.md`.)*
 
 ---
 
