@@ -2,23 +2,23 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.1 (2026-11-11) |
+| Version | 0.2 (2026-11-11): nâng cấp theo đề xuất phân tích nghịch lý lịch sử (Góc 1 & Góc 2) — bổ sung F-9..F-12 (SRC-325..SRC-328), ảnh CC0 Angkor Wat VA-06 (SRC-329), giải mã quyền uy tinh thần và nghịch lý tôn giáo Angkor Wat · 0.1 (2026-11-11) |
 | Status | Draft — lập theo [D-057](../../../../Decisions/D-057_amn8-video06-crowned-buddha-altarpiece.md) trước khi viết dữ kiện & kịch bản |
 | Task | [EPIC-006N](../../../../../Tasks/epics/EPIC-006_derisk-museum-object-stories/incomplete/EPIC-006N_pilot-06-crowned-buddha-altarpiece.md) |
-| Subject | *Altarpiece with Buddha Enthroned*, Cleveland Museum of Art **`1942.149`** (`121665`), Angkor Wat, giữa TK 12, tìm thấy tại Việt Nam gần TP. Hồ Chí Minh (`SRC-322`, `SRC-323`) |
-| Next step | Bảng dữ kiện `F-n` và kịch bản song ngữ `S2_facts-and-script.md` + `vi/S2_script_vi.md`; kiểm độc lập hai lăng kính; owner đọc to và duyệt (`D-053`, `D-055`) |
+| Subject | *Altarpiece with Buddha Enthroned*, Cleveland Museum of Art **`1942.149`** (`121665`), Angkor Wat, giữa TK 12, tìm thấy tại Việt Nam gần TP. Hồ Chí Minh (`SRC-322`..`SRC-329`) |
+| Next step | Owner đọc to cả hai bản kịch bản `0.4` (`D-053`, `D-055`), ghi nhận phút và cho ý kiến duyệt; sau đó tạo giọng AI và dựng mẫu (`S-3`) |
 
 **Hiện vật của video này:**
 <img src="images/VA-01_buddha-altarpiece-1942.149-print.jpg" alt="Altarpiece with Buddha Enthroned, mid-1100s, Angkor Wat Period, found in Vietnam near Ho Chi Minh City, CMA 1942.149" width="280">
 
-*Altarpiece with Buddha Enthroned*, đồng thiếc (`bronze`), cao `26,8 cm`, niên đại giữa thế kỷ 12 (triều vua Suryavarman II, thời Angkor Wat), xuất xứ *Cambodia, found in Vietnam, near Ho Chi Minh City*. Bảo tàng Nghệ thuật Cleveland (`1942.149`), nguồn gốc `M. Bouasse Lebel` → `Paul Mallon` (Paris) → bán cho bảo tàng năm **1942** (`CC0`, `SRC-322`, `SRC-323`).
+*Altarpiece with Buddha Enthroned*, đồng thiếc (`bronze`), cao `26,8 cm`, niên đại giữa thế kỷ 12 (triều vua Suryavarman II, thời Angkor Wat), xuất xứ *Cambodia, found in Vietnam, near Ho Chi Minh City*. Bảo tàng Nghệ thuật Cleveland (`1942.149`), nguồn gốc `M. Bouasse Lebel` → `Paul Mallon` (Paris) → bán cho bảo tàng năm **1942** (`CC0`, `SRC-322`..`SRC-329`).
 
 ## At a glance
 | | |
 | :--- | :--- |
-| Audience and promise | Người xem thích lịch sử nghệ thuật và hiện vật bảo tàng (`DS-9`). Lời hứa: nhìn cận một bức tượng đồng nhỏ hơn một gang tay tìm thấy gần Sài Gòn và nhận ra vì sao một Đức Phật đang thiền định lại đội vương miện hoàng gia và đeo trang sức. |
-| Insight | Trong hình dung phổ thông, Đức Phật từ bỏ ngai vàng nên tượng cổ thường mặc áo cà sa giản dị; chiếc vương miện nhọn và vòng cổ hoàng gia trên pho tượng đồng cao 26,8 cm này đánh dấu bước chuyển sang hình tượng Đức Phật siêu việt trong Phật giáo Mật tông thời Angkor Wat, để hành giả chiêm niệm trong tay thay vì ở đền đá khổng lồ. |
-| Format | Dọc 1080×1920, 61–120 giây (cố gắng gọn ~75–90 giây), xuất bản Anh (`YouTube Shorts` & `Facebook Reels`) và Việt (`TikTok`, `D-048`). |
+| Audience and promise | Người xem thích lịch sử nghệ thuật và hiện vật bảo tàng (`DS-9`). Lời hứa: nhìn cận một bức tượng đồng nhỏ hơn một gang tay tìm thấy gần Sài Gòn và lật mở hai nghịch lý: vì sao Đức Phật từ bỏ ngai vàng lại đội vương miện hoàng gia, và liệu Angkor thời hoàng kim là Hindu giáo hay Phật giáo? |
+| Insight | (1) Đức Phật từ bỏ vương quyền trần thế, nhưng vương miện và trang sức trong nghệ thuật Phật giáo Mật tông biểu thị quyền uy tinh thần (*spiritual sovereignty* / *chakravartin*) chứ không phải quyền lực thế tục. (2) Tượng được xếp vào triều Suryavarman II—thời điểm Angkor Wat được xây dựng để thờ thần Hindu Vishnu; trong khi bước chuyển sang Phật giáo cấp nhà nước lại gắn với Jayavarman VII muộn hơn. Nhưng pho tượng nhỏ này chứng minh các truyền thống Mật tông đã hiện diện từ trước. Angkor không thể bị đóng khung trong nhãn giản đơn là Hindu hay Buddhist. |
+| Format | Dọc 1080×1920, 61–120 giây (gọn ~100–108 giây), xuất bản Anh (`YouTube Shorts` & `Facebook Reels`) và Việt (`TikTok`, `D-048`). |
 | Differs from Video 05 | Video 05 là tư liệu chiến tranh năm 1967 về một cái hầm không rõ người đào; Video 06 quay lại hiện vật bảo tàng `CC0` thời cổ trung đại (tượng đồng xanh thế kỷ 12) với câu chuyện giải mã biểu tượng tôn giáo và hành trình Biên Hòa – Paris – Cleveland (`R-16`). |
 | Not done | Không bịa đặt tên vị sư hay hành giả cụ thể từng sở hữu tượng, không gắn thêm chi tiết không có trong hồ sơ Cleveland hoặc Freer (`PB-8`). |
 | Done when | Mọi PB đạt trạng thái; kiểm độc lập đủ 2 lăng kính trên cả hai bản (`D-053`); owner đọc to & duyệt kịch bản (`D-055`) và bản dựng trên điện thoại; giờ thật ghi tại [`Results.md`](Results.md). |
@@ -27,7 +27,7 @@
 ### 1.1. Channel-wide requirements (inherited from `Channel/Editorial-and-Trust.md`)
 | ID | Requirement | Answers | Check | Status |
 | :--- | :--- | :--- | :--- | :--- |
-| PB-1 | Kịch bản đối chiếu ít nhất 2 nguồn ngoài bản ghi chính, có góc biên tập riêng (`CH-6`) | R-14, R-17, A10, C5 b, CH-6 | Đối chiếu câu thoại với `SRC-322`, `SRC-323`, `SRC-324` | Not yet |
+| PB-1 | Kịch bản đối chiếu ít nhất 2 nguồn ngoài bản ghi chính, có góc biên tập riêng (`CH-6`) | R-14, R-17, A10, C5 b, CH-6 | Đối chiếu câu thoại với `SRC-322`..`SRC-329` (CMA, Freer, APSARA, Sharrock 2009, Conti 2007, The Met) | Not yet |
 | PB-2 | Mọi dữ kiện truy về một dòng `F-n` có nguồn lưu ở `Docs/Evidence/` (`CH-7`) | R-8, CH-7 | Bảng `S-2 §1` | Not yet |
 | PB-3 | Hook 0–2s đặt khoảng trống tò mò trên khung hình lớn rõ cho điện thoại, kiểu mở khác Video 05 (`AX-1`) | KPI-1, DS-6, R-16, AX-1 | Kiểm khung 0–2s và câu mở | Not yet |
 | PB-4 | Dài > 60s và < 180s, có bước ngoặt rõ ràng ở khoảng giữa (`CH-8`) | KPI-2, C5 e, CH-8 | Đo từ file giọng thật | Not yet |
@@ -54,7 +54,7 @@
 | :--- | :--- | :--- | :--- | :--- |
 | PB-8 | **[Ranh giới tôn kính & địa lý, `D-057`]** (1) Giọng kể trang trọng tuyệt đối (thuần biểu tượng học Phật giáo và lịch sử nghệ thuật; tuyệt đối không đùa cợt); (2) Không dùng ảnh hay tên tác phẩm có dính nhà buôn bị loại trong `S-1` (không dẫn sách 2011 của Bunker–Latchford làm nguồn chính, chỉ dùng hồ sơ bảo tàng Cleveland `1942.149`, danh mục 1958, Howard Hollis 1944, Sherman E. Lee 1943 và hồ sơ Smithsonian Freer `F1937.29` Biên Hòa); (3) Nêu rõ hiện vật thuộc **phong cách Angkor Wat (Campuchia) tìm thấy tại Việt Nam gần TP. Hồ Chí Minh / vùng Biên Hòa**, không nhận sai là phong cách Đại Việt. | R-15, CH-7, CH-8, D-057 | So mọi câu thoại với `S-2 §1` | Not yet |
 | PB-9 | **[Mạch Việt Nam & đa dạng thể loại]** Đưa mạch Việt Nam quay lại bằng tượng đồng cổ thế kỷ 12 (khác tư liệu chiến tranh Video 05 và gốm Video 03). | R-16, DS-2, DS-10, D-057 | So với Video 03, 04, 05 | Met |
-| PB-24 | **[Hình đối chứng khớp từng ý thoại, `D-047`]** Ngoài góc toàn cảnh/cận cảnh của `VA-01` (`1942.149`), dùng: (1) ảnh đối chứng `VA-04` (*Seated Shakyamuni Buddha* `1970.63`, `CC0`) để người xem thấy ngay sự khác biệt giữa tượng Phật sơ kỳ không đội vương miện với tượng đội vương miện `1942.149`; (2) đồ họa thước đo `26,8 cm` (`VA-02`) cho thấy kích thước nhỏ cầm tay; (3) bản đồ `Natural Earth` (`VA-03`) đặt Angkor và vùng gần TP. Hồ Chí Minh / Biên Hòa trong cùng không gian địa lý thế kỷ 12 (không đường biên, không Biển Đông có hai quần đảo, `D-022`). | AX-6, D-022, D-047 | Kiểm trên kịch bản và contact sheets | Not yet |
+| PB-24 | **[Hình đối chứng khớp từng ý thoại, `D-047`]** Ngoài góc toàn cảnh/cận cảnh của `VA-01` (`1942.149`), dùng: (1) ảnh đối chứng `VA-04` (*Seated Shakyamuni Buddha* `1970.63`, `CC0`) để người xem thấy ngay sự khác biệt giữa tượng Phật sơ kỳ không đội vương miện với tượng đội vương miện `1942.149`; (2) đồ họa thước đo `26,8 cm` (`VA-02`) cho thấy kích thước nhỏ cầm tay; (3) ảnh toàn cảnh Angkor Wat `CC0` (`VA-06`) khi mở ra nghịch lý tôn giáo Suryavarman II / Vishnu / Mật tông; (4) bản đồ `Natural Earth` (`VA-03`) đặt Angkor và vùng gần TP. Hồ Chí Minh / Biên Hòa trong cùng không gian địa lý thế kỷ 12 (không đường biên, không Biển Đông có hai quần đảo, `D-022`). | AX-6, D-022, D-047 | Kiểm trên kịch bản và contact sheets | Not yet |
 | PB-25 | **[Khóa mặt tượng tôn giáo, `CS-007`]** Khai báo hộp bảo vệ quanh gương mặt và vương miện tượng trên `VA-01` và `VA-04`; `segments.py check` phải xác nhận 0 chữ hoặc đồ họa đè vào vùng mặt tượng. | CS-007, CH-8, PB-19 | `segments.py check` | Not yet |
 | PB-27 | **[Chuyển động cho tượng đồng sẫm màu cao 9:16]** Dùng ảnh in gốc `2479 × 3400 px` (hoặc `4472 × 6131 px` cho cảnh cận chi tiết vương miện, vòng cổ, búp sen, tán lá bồ đề); rọi sáng `R.spot` nhẹ giữ nguyên màu xanh rêu đồng cổ nguyên bản, không bẻ màu. | AX-12, CH-8 | Contact sheets & phone review | Not yet |
 
@@ -62,8 +62,8 @@
 | AX | Where in this video | PB | Read after posting |
 | :--- | :--- | :--- | :--- |
 | AX-1 | SC-1, 0–2s: Hiện diện rõ vương miện và vòng cổ trên gương mặt tượng đồng, câu hỏi mở vì sao Đức Phật lại đội vương miện | PB-3 | KPI-1 (viewed vs swiped away) |
-| AX-2 | Mở câu hỏi vương miện ở SC-1 → đối chứng tượng Thích Ca không vương miện ở SC-2 → hé lộ kích thước 26,8 cm ở SC-3 → giải mã Mật tông thời Angkor ở SC-4..SC-5 → nơi tìm thấy gần Sài Gòn & đường về Cleveland ở SC-6..SC-7 → kết nối lại ở SC-8 | PB-22, PB-24 | Biểu đồ giữ chân theo cảnh |
-| AX-3 | Đổi nhịp liên tục: cận vương miện → đối sánh 2 tượng → thước tỷ lệ 26,8 cm → cận lá bồ đề & búp sen → bản đồ Angkor – Nam Bộ → hành trình Biên Hòa (c. 1898 / 1919) – Cleveland 1942 | PB-6, PB-23, PB-27 | Biểu đồ theo giây |
+| AX-2 | Mở câu hỏi vương miện ở SC-1 → đối chứng tượng Thích Ca không vương miện ở SC-2 → hé lộ kích thước 26,8 cm ở SC-3 → giải mã quyền uy tinh thần Mật tông ở SC-4..SC-5 → bẻ góc nhìn lịch sử: Angkor Wat của Suryavarman II (Vishnu) vs Mật tông vs Jayavarman VII ở SC-6 → nơi tìm thấy gần Sài Gòn & đường về Cleveland ở SC-7 → kết nối suy ngẫm & mời follow điềm tĩnh ở SC-8 | PB-22, PB-24 | Biểu đồ giữ chân theo cảnh |
+| AX-3 | Đổi nhịp liên tục: cận vương miện → đối sánh 2 tượng → thước tỷ lệ 26,8 cm → cận lá bồ đề & búp sen → toàn cảnh đền Angkor Wat CC0 → bản đồ Angkor – Nam Bộ → hành trình Biên Hòa (c. 1898 / 1919) – Cleveland 1942 | PB-6, PB-23, PB-27 | Biểu đồ theo giây |
 | AX-4 | Chiều cao chỉ `26,8 cm` tương phản với đền đài Angkor Wat thế kỷ 12 | PB-24 | KPI-4 |
 | AX-5 | Ngôi thứ hai ("you"), câu rõ ràng ngay lần nghe đầu, nhịp văn đa dạng (`D-055`) | PB-23 | KPI-2 |
 | AX-6 | Ảnh đối chứng `1970.63` (`CC0`), thước đo `26,8 cm`, bản đồ Angkor – gần TP.HCM | PB-24 | Kiểm trên bản dựng |
