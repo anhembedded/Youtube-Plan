@@ -28,6 +28,8 @@ Video 07 mở đầu thử đặt kiếm Đông Sơn cạnh một kiếm Trung Q
 5. **Câu hỏi cuối** thẩm mỹ cá nhân, mời chọn, không bắt chọn phe quốc gia (`D-062` mục 5); không bản đồ biên giới (`D-022`); không so tài nghệ giữa các quốc gia.
 6. **Đo trước khi lặp lại:** sau 7 ngày đọc bình luận và follow trên 1.000 lượt xem (`KPI-3`), tách nền tảng; nếu có dấu hiệu tranh cãi quốc gia hoặc hạ hiển thị thì sửa hoặc dừng. Chưa có lịch lặp cho đến khi owner quyết sau số đo của video thử.
 
+7. **Bổ sung của owner (2026-11-11):** tiêu chí của câu hỏi đổi giữa các video (đẹp hơn, thực dụng hơn…); mọi hình có dòng nguồn trên màn hình (`CH-9` mục 7). Video 07 là "Showdown nhẹ" (một cảnh so sánh), owner chọn cách này cho video thử đầu tiên.
+
 ## 4. Consequences
 - Tiêu chí kịch bản chung `CH-14`; quy trình sản xuất, mẫu brief (PB-34 cho video Showdown), vòng kiểm kịch bản; từ vựng; Tuyên ngôn Biên tập thêm nguyên tắc 6.
 - Video 07: PB-33 dẫn `CH-14`; bản 0.5 phải kiểm lại lời đọc SC-7 với tiêu chí công bằng (chữ "finer" trong câu hỏi cuối do owner chọn, là câu hỏi cho người xem, không phải lời của kênh).

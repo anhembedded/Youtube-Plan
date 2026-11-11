@@ -86,6 +86,8 @@
 5. **Trang giới thiệu kênh (`About / Description`):** Mục `"HOW WE MAKE THESE VIDEOS"` (xem [`Identity-and-Profile.md §3.1`](Identity-and-Profile.md#31-youtube-youtube-studio--customization--profile)).
 6. **Quy tắc chữ ký C2PA (Phương án A):** Bản video cuối cùng dựng qua `ffmpeg` không mang siêu dữ liệu C2PA của file âm thanh (`grep -c -a c2pa` trên file `.mp4` cuối phải ra `0`), kênh chủ động minh bạch bằng chữ để tránh nền tảng gắn nhãn tự động gây hiểu lầm hình ảnh hiện vật là AI (`SRC-224`, `SRC-226`).
 
+7. **Dòng nguồn trên mọi hình (owner, 2026-11-11, D-064):** mỗi hình trên màn hình (ảnh hiện vật, ảnh so sánh, ảnh tư liệu, bản đồ, đồ họa tự vẽ) có một dòng nguồn nhỏ và rõ: tên bảo tàng hoặc kho, mã hiện vật, khi cần giấy phép (`"The Metropolitan Museum of Art · 2000.139"`); bản đồ ghi `"Map: Natural Earth"`, hình tự vẽ ghi `"Original graphic"`. Dòng nguồn đứng cùng cảnh với hình, không chờ thẻ cuối.
+
 ---
 
 ## 5. `CH-10` — Bảng 12 Nguyên tắc Trải nghiệm Người xem (`AX-1` đến `AX-12`)
@@ -137,5 +139,5 @@
 | SH-2 | Hai hoặc ba hiện vật cùng thời, cùng loại hoặc cùng chức năng; mỗi cái có hồ sơ bảo tàng, niên đại của chính bảo tàng, ảnh miền công cộng hoặc CC0 | `Sources.md`, §7 của kịch bản |
 | SH-3 | Công bằng: thời lượng hình và độ dài thông tin ngang nhau, chất lượng ảnh gần nhau, nhãn cùng kiểu, ưu tiên cùng một bảo tàng, đổi thứ tự giữa các video | So từng hiện vật với bảng dữ kiện |
 | SH-4 | Mỗi hiện vật có một dữ kiện có nguồn ở độ sâu ngang nhau và ranh giới bằng chứng riêng (`EI-4`) | Mục 1 và 1b của kịch bản |
-| SH-5 | Câu hỏi cuối thẩm mỹ cá nhân; không chọn phe quốc gia; không bản đồ biên giới (`D-022`); không so tài nghệ giữa các quốc gia; không "comment/like/subscribe" (`CH-12`) | Đọc cảnh cuối |
+| SH-5 | Câu hỏi cuối mời chọn theo một tiêu chí cá nhân, đổi tiêu chí giữa các video (đẹp, thực dụng, mang theo đường xa, dễ giữ gìn…), không chọn phe quốc gia; không bản đồ biên giới (`D-022`); không so tài nghệ giữa các quốc gia (hỏi "bạn chọn thanh nào" theo tình huống, không hỏi "nước nào làm giỏi hơn"); không "comment/like/subscribe" (`CH-12`) | Đọc cảnh cuối |
 | SH-6 | Đo sau 7 ngày (bình luận và follow trên 1.000 lượt xem, tách nền tảng); dấu hiệu tranh cãi quốc gia hoặc hạ hiển thị thì sửa hoặc dừng | `Results.md` §3 |
