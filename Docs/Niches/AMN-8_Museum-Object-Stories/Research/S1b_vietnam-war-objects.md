@@ -64,3 +64,6 @@ Chưa đối chiếu trang catalog gốc của NARA (SRC-307 là trang giáo d�
 - Chắc chắn (có trang nguồn): ảnh, số NAID, ngày 26/10/1967, nơi chốn Quảng Ngãi cách Đức Phổ 8 km về phía tây, và lời chú thích gốc của quân đội (SRC-307). Đức Phổ là vùng Việt Minh cứng từ thời chống Pháp (SRC-308, một nguồn).
 - Chưa chắc: địa đạo ở Củ Chi bắt đầu năm 1946 hay 1948 (hai nguồn lệch nhau: một đoạn trích tìm kiếm về trang UNESCO và SRC-309); độ dài 250 km chỉ có ở nguồn du lịch và Wikipedia. Chưa nêu con số nào.
 - Còn thiếu cho Gate của video: một nguồn chữ phía Việt đọc được (trang UNESCO, tài liệu bảo tàng, hoặc sách sử), dữ kiện về chính hầm ở Đức Phổ (không phải Củ Chi), và trang catalog gốc của NARA. Chưa mở thư mục video 05 vì chưa đủ dữ kiện cho kịch bản (PB về dữ kiện, R-14).
+
+### 5.3 Nguồn chữ phía Việt đã đọc (2026-11-11)
+Trang UNESCO về địa đạo Củ Chi (SRC-310, nguồn phía Việt Nam) đã có: năm đào đầu tiên là 1946 (không phải 1948 như SRC-309, nên SRC-309 bị loại ở điểm này); đến 1947 đã nối thành khoảng 17 km; đào bằng tay với giỏ và cuốc; tầng một sâu khoảng 4 m, rộng 62 cm, cao 104 cm; con số 250 km **không** có trên trang này nên không dùng. Giới hạn: đây là Củ Chi, còn ảnh H1 chụp ở Quảng Ngãi gần Đức Phổ; video không được nói hầm trong ảnh là địa đạo Củ Chi. Chưa có nguồn riêng cho hầm Đức Phổ.
