@@ -2,8 +2,8 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.4.3 (2026-11-11): cập nhật theo câu kết owner duyệt trực tiếp — hỏi về Đức Phật cõi Báo thân, mời chia sẻ bình luận, lời hứa kênh Objects of Asia và mời Follow (`D-061`, `D-062`) · 0.4.2: Phương án B & Sambhogakāya · 0.4.1 (2026-11-11) |
-| Status | **Chờ owner đọc to và duyệt bản 0.4.3** (`D-053`, `D-055`, `D-061`, `D-062`) |
+| Version | 0.4.3 (2026-11-11): cập nhật theo câu kết owner duyệt trực tiếp — hỏi về Đức Phật cõi Báo thân, mời chia sẻ bình luận, lời hứa kênh Objects of Asia và mời Follow (`D-061`, `D-062`); bổ sung `SFX-08` chuông xoay Mật tông theo yêu cầu owner · 0.4.2: Phương án B & Sambhogakāya · 0.4.1 (2026-11-11) |
+| Status | **Approved (bản 0.4.3)** (owner duyệt: *"ok duyetej script"*, chat 2026-11-11, `D-053`, `D-055`, `D-061`, `D-062`) |
 | Brief & Nguồn | Dùng chung [Pilot-Brief.md](../Pilot-Brief.md) và `F-1`..`F-12` tại [S2_facts-and-script.md §1](../S2_facts-and-script.md#1-facts) |
 | Kênh đăng | TikTok (`D-048`, tách riêng số đo khỏi bản Anh) |
 | Kết quả đo | `vi/Results.md` (lập khi vào bước giọng/dựng) |
@@ -52,7 +52,7 @@ Mọi dữ kiện trong lời đọc truy về `F-1`..`F-12` của [kịch bản
 *(Kiểm `CH-12`, D-054, D-061, D-062: Cảnh kết đo ni đóng giày theo nghịch lý lịch sử hiện vật, cấm công thức sáo mòn "Lần tới đứng trước..."; câu hỏi mở `"Bạn đã từng nghe về Đức Phật ở cõi Báo thân chưa?"` gồm `12` tiếng $\le 15$, khơi gợi chia sẻ góc nhìn văn hóa Phật giáo; dòng kết có lời hứa kênh và mời Follow theo D-062.)*
 
 ## 3b. Ghi chú giọng
-- Dùng giọng AI kênh hoặc giọng đọc của owner (`D-048`, `Q-019`); nếu dùng AI cần thử trước cách đọc `Angkor`, `Bouasse-Lebel`, `Cleveland`, `xăng-ti-mét`, `Mathura`, `Suryavarman`, `Jayavarman`, `Vishnu`. Đọc trầm lắng, chững chạc, kính cẩn theo [`D-057`](../../../../../Decisions/D-057_amn8-video06-crowned-buddha-altarpiece.md).
+- Dùng giọng AI kênh (`D-048`, `Q-019`, owner chọn: *"dùng giọng AI"*, chat 2026-11-11); thử trước cách đọc `Angkor`, `Bouasse-Lebel`, `Cleveland`, `xăng-ti-mét`, `Mathura`, `Suryavarman`, `Jayavarman`, `Vishnu`. Đọc trầm lắng, chững chạc, kính cẩn theo [`D-057`](../../../../../Decisions/D-057_amn8-video06-crowned-buddha-altarpiece.md). Bổ sung tiếng chuông xoay thiền Mật tông `SFX-08_singing-bowl.mp3` (`'bowl'`, `-22 dB`) ở SC-1, SC-4 & SC-5.
 
 ## 4. Khối văn bản tạo giọng đọc (tiếng Việt)
 - Kiểm thẻ: `python .github/scripts/strip_voice_tags.py Docs/Niches/AMN-8_Museum-Object-Stories/Videos/crowned-buddha-altarpiece-2026/vi/S2_script_vi.md --markdown --check --allow="short pause"`.

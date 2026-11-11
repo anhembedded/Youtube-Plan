@@ -12,19 +12,19 @@
 | | |
 | :--- | :--- |
 | Mục đích | Thay thế tiếng động tổng hợp bằng toán học (`numpy`) bằng một bộ file tiếng động thật, ấm, chuẩn phim tài liệu bảo tàng, tạo sẵn từ ElevenLabs Sound Effects và dùng chung xuyên suốt các video để tiết kiệm credit và thời gian của owner |
-| Quy tắc âm lượng | Mọi tiếng động được chuẩn hóa theo độ lớn thực tế (RMS) của giọng đọc trong từng video để không bao giờ lấn át lời kể: `whoosh` (`-19 dB`), `chime` (`-20 dB`), `sea` (`-27 dB`), `tick` (`-22 dB`), `card` (`-16 dB`), `ceramic` (`-18 dB`), `linger` (`-16 dB`) |
+| Quy tắc âm lượng | Mọi tiếng động được chuẩn hóa theo độ lớn thực tế (RMS) của giọng đọc trong từng video để không bao giờ lấn át lời kể: `whoosh` (`-19 dB`), `chime` (`-20 dB`), `sea` (`-27 dB`), `tick` (`-22 dB`), `card` (`-16 dB`), `ceramic` (`-18 dB`), `linger` (`-16 dB`), `bowl` (`-22 dB`) |
 | Quy tắc kết video (owner, 2026-11-11) | Cuối mọi video `AMN-8` dùng chung **`SFX-07` (`'linger'`)** — âm mong lung, hồi tưởng, tiếc nuối quá khứ và dang dở, trải vào đoạn thẻ kết 4 giây cuối |
 | Quy tắc C2PA (`CH-9`) | File tải từ ElevenLabs có thể mang siêu dữ liệu C2PA; khi ghép qua `render_lib.py` (`ffmpeg` sang `.wav` PCM rồi nén AAC vào `.mp4`), toàn bộ siêu dữ liệu C2PA bị loại bỏ tự động (`grep -c -a c2pa` trên bản `.mp4` cuối = `0`) |
 
 ---
 
-## 1. Danh mục Chỉ mục Tiếng động của Kênh (`SFX-01` đến `SFX-07`)
+## 1. Danh mục Chỉ mục Tiếng động của Kênh (`SFX-01` đến `SFX-08`)
 
 > **Hướng dẫn cho Owner khi tạo trên web ElevenLabs (`Sound Effects`):**
 > 1. Mở **ElevenLabs** $\rightarrow$ mục **Sound Effects**.
 > 2. Copy nguyên văn câu **Prompt tiếng Anh** ở bảng mục 2 bên dưới, chọn **Duration** tương ứng và tải file `.mp3` về.
-> 3. Đặt tên file đúng cột **Tên file** (ví dụ `SFX-07_wistful-linger.mp3`) và bỏ vào `Docs/Resources/Audio/SFX/` (và `Docs/Niches/AMN-8_Museum-Object-Stories/Channel/SFX/` nếu giữ bản sao theo kênh).
-> 4. `SFX-01`..`SFX-06` đã có file sẵn; **`SFX-07`** là hiệu ứng kết mong lung / hồi tưởng / dang dở dùng chung ở cuối mọi video `AMN-8`.
+> 3. Đặt tên file đúng cột **Tên file** (ví dụ `SFX-08_singing-bowl.mp3`) và bỏ vào `Docs/Resources/Audio/SFX/` (và `Docs/Niches/AMN-8_Museum-Object-Stories/Channel/SFX/` nếu giữ bản sao theo kênh).
+> 4. `SFX-01`..`SFX-06` đã có file sẵn; `SFX-07` là hiệu ứng kết mong lung / hồi tưởng / dang dở cuối mọi video; **`SFX-08`** là tiếng chuông xoay Mật tông / chuông đồng thiền cho hiện vật Phật giáo.
 
 | Mã ID | Khóa gọi trong code (`kind`) | Tên file trong `Channel/SFX/` | Mức âm chuẩn (so với giọng) | Trạng thái & Nơi dùng |
 | :--- | :--- | :--- | :--- | :--- |
@@ -35,6 +35,7 @@
 | **`SFX-05`** | `'card'` | `SFX-05_card-close.mp3` | **`-16 dB`** | **Đã có:** Âm trầm ấm khép lại video khi hiện thẻ thông tin hiện vật cuối video (`CH-9`) |
 | **`SFX-06`** | `'ceramic'` | `SFX-06_ceramic-resonance.mp3` | **`-18 dB`** | **Đã có (`Docs/Resources/Audio/SFX/`):** Tiếng gõ tay thật khẽ, ấm lên gốm sành men khi soi cổ/chân đế hoặc chuyển sang hiện vật gốm đối chứng |
 | **`SFX-07`** | `'linger'` | `SFX-07_wistful-linger.mp3` | **`-16 dB`** | **Đã có (`Docs/Resources/Audio/SFX/`):** Tiêu chí chung cuối mọi video AMN-8 — âm kết mong lung, hồi tưởng, tiếc nuối quá khứ và dang dở, trải ở `4 giây` cuối cùng thẻ hiện vật |
+| **`SFX-08`** | `'bowl'` / `'singing_bowl'` | `SFX-08_singing-bowl.mp3` | **`-22 dB`** | **Đã có (`Docs/Resources/Audio/SFX/`):** Tiếng chuông xoay đồng Tây Tạng (Tibetan singing bowl) gõ đơn, ngân sâu trầm ấm với dải sóng điều biến chậm 2,2 Hz, ngân dài 3,5 giây tan dần vào tĩnh lặng. Dùng khi ngắm tượng Phật ngồi thiền, rọi sáng tán lá Bồ đề hoặc mở ra cõi Báo thân Mật tông. |
 
 ---
 
@@ -49,6 +50,7 @@
 | **`SFX-05`** | **3.0 giây** | `Soft, deep, warm resonant low piano felt chord or subtle cello harmonic swell for a calm documentary ending card, gentle fade out` | Chọn bản âm trầm ấm để đặt ở giây bắt đầu thẻ hiện vật cuối video |
 | **`SFX-06`** | **1.2 giây** | `Single gentle knuckle tap on a glazed antique stoneware ceramic jar in a quiet museum room, warm muted hollow porcelain resonance with natural soft decay, subtle tactile acoustic sound, no sharp metallic clink or echo` | Chọn bản chỉ có **1 tiếng gõ tay thật khẽ, trầm ấm** lên thân gốm (nghe có độ ấm đặc trưng của gốm sành, không kêu leng keng chói như thủy tinh) |
 | **`SFX-07`** | **4.0 giây** | `Wistful, bittersweet unresolved felt piano note and faint distant bowed cello harmonic, melancholic nostalgic museum atmosphere, gentle lingering reverb trailing off into silence as if a memory remains unfinished, subtle acoustic texture, no full resolution or melody` | Chọn bản nghe **mong lung, trầm ấm, mang cảm giác hồi tưởng/tiếc nuối quá khứ và ngân treo lơ lửng, dang dở** (tránh hợp âm kết tròn hay nhạc giai điệu) |
+| **`SFX-08`** | **3.5 giây** | `Single deep warm Tibetan singing bowl strike with long meditative harmonic resonance in a quiet temple room, peaceful spiritual Buddhist ambient tone, slow smooth natural decay into silence, warm acoustic bronze, no harsh mallet click, no electronic distortion` | Chọn bản chỉ có **1 tiếng gõ chuông xoay bằng vồ nỉ êm**, âm ngân trầm sâu (~216 Hz) rung đều đặn, không có tạp âm gõ đanh chói |
 
 ---
 
