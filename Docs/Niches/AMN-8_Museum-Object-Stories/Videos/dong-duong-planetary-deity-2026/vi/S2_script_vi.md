@@ -93,10 +93,10 @@ THẦN TINH TÚ ĐỒNG DƯƠNG
 Champa, 850–875 · Sa thạch · Cao 86,5 cm
 The Cleveland Museum of Art · 1935.147
 Dữ kiện & ảnh CC0 / Miền công cộng (H. Parmentier, 1918)
-Kịch bản & kiểm chứng: Objects of Asia
+Nghiên cứu & biên tập: Objects of Asia
 Giọng đọc: AI
 ```
-*(Ghi chú: tách rõ kịch bản & kiểm chứng thông tin do đội ngũ Objects of Asia thực hiện, giọng đọc là AI theo chuẩn `CH-9` cập nhật 2026-11-11.)*
+*(Ghi chú: tách rõ trách nhiệm biên tập độc lập `"Nghiên cứu & biên tập: Objects of Asia"` và `"Giọng đọc: AI"` theo chuẩn `CH-9` cập nhật 2026-11-11.)*
 
 ---
 

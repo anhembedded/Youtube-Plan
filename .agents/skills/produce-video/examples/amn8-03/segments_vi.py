@@ -224,7 +224,7 @@ def _end_card_vi():
     dr.line([(125, 762), (955, 762)], fill=R.CARD_LINE + (180,), width=2)
     dr.text((540, 836), 'Dữ kiện & ảnh CC0: Hồ sơ bảo tàng', font=ImageFont.truetype(R.BOLD(), 40), fill=R.WHITE + (255,), anchor='mm')
     dr.text((540, 902), 'Cleveland · V&A · MIA · Hội An', font=ImageFont.truetype(R.REG(), 40), fill=R.CARD + (240,), anchor='mm')
-    dr.text((540, 986), 'Kịch bản & kiểm chứng: Objects of Asia', font=ImageFont.truetype(R.BOLD(), 40), fill=R.GOLD + (255,), anchor='mm')
+    dr.text((540, 986), 'Nghiên cứu & biên tập: Objects of Asia', font=ImageFont.truetype(R.BOLD(), 40), fill=R.GOLD + (255,), anchor='mm')
     voice_line = 'Giọng đọc: Tự thu âm' if os.environ.get('VI_VOICE') == 'human' else 'Giọng đọc: AI'
     dr.text((540, 1050), voice_line, font=ImageFont.truetype(R.BOLD(), 40), fill=R.WHITE + (255,), anchor='mm')
     dr.text((540, 1134), 'Nguồn chi tiết ở phần mô tả & ghim', font=ImageFont.truetype(R.REG(), 40), fill=R.CARD + (230,), anchor='mm')

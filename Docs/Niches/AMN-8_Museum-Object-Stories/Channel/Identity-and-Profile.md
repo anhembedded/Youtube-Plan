@@ -57,7 +57,7 @@ HOW WE MAKE THESE VIDEOS
 • Voice: Narration is generated with an AI voice.
 • Corrections: Spotted an error? Comment on the video—we verify, correct, and log it in the pinned comment.
 
-Independent project; not affiliated with or endorsed by any museum.
+Independent educational guide—does not claim institutional authority; not affiliated with or endorsed by any museum.
 ```
 
 #### B. Các trường khác trong `YouTube Studio > Customization > Profile`:
