@@ -1,6 +1,6 @@
 # Checklist of publish-video
 
-`prepublish.py` runs the rows PP-1 to PP-11 (file, version lock, placeholders, lengths, links, state). The rows below are read by a person; each cites where the rule lives, none repeats it.
+`prepublish.py` runs the rows PP-1 to PP-13 (file, version lock, placeholders, lengths, links, state). The rows below are read by a person; each cites where the rule lives, none repeats it.
 
 ## 1. Read before the owner uploads (PM)
 | ID | Check | Where the rule lives |
@@ -16,6 +16,7 @@
 | PM-9 | Anything that differs from the previous video (title style, caption style, length, cover, hook type) is listed as a confounder, one change at a time | Validation-Strategy §3, invariant 7 |
 | PM-10 | Only the platforms of the current strategy; no new platform or account without the owner | `D-046`, Validation-Strategy, Tier C |
 | PM-11 | No personal data, no secrets in any file (no account e-mail, no token in a link) | document rules 16 |
+| PM-12 | The facts comment (paragraph 2 of each pinned comment) says only what the voice-over says and what the sources say; one line states what is not known; no internal IDs; links stay in the description; the owner posts it; a later fact fix edits the comment and is logged | `D-053`, `AX-8`, `CH-9`; the Pack's section 0 |
 
 ## 2. Record after the owner posts
 Capture, per platform, from the owner's message or screenshot; never write a post as done from the assistant's own belief.

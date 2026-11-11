@@ -3,7 +3,7 @@
 
 Usage: prepublish.py VIDEO_DIR [--cut FILE] [--title-max 70] [--line-max 90]
 Prints a Markdown table of PASS/FLAG/REVIEW rows. It checks what a script can check (version lock, unfilled
-placeholders, lengths, links, state drift); wording, policy and fit stay with a person (references/checklist.md).
+placeholders, lengths, links, state drift, facts comment); wording, policy and fit stay with a person (references/checklist.md).
 """
 import argparse, glob, hashlib, os, re, subprocess
 
@@ -59,6 +59,23 @@ def main():
         row('PP-10', 'Every final/*.mp4 link in the Pack points to the cut', 'links: %s' % (sorted(set(os.path.basename(l) for l in linked)) or 'none'), not wrong)
         st = re.search(r'\| Trạng thái đăng \| (.*?) \|', t)
         row('PP-11', 'Status of posting in the Pack (state drift: must match what the owner reported)', (st.group(1)[:90] if st else 'no line'), False, 'REVIEW')
+    # PP-12, PP-13: facts comment (D-053): the Pack's trace table covers every F-n the script speaks
+    if os.path.exists(pp):
+        t = open(pp, encoding='utf-8').read()
+        m = re.search(r'^## 0\. .*?(?=^## 1\.)', t, re.M | re.S)
+        sec = m.group(0) if m else ''
+        cell = [r for r in re.findall(r'^\|[^\n]*\|\s*$', sec, re.M) if re.search(r'F-\d+', r)]
+        traced = set(re.findall(r'F-\d+', ' '.join(cell)))
+        row('PP-12', 'Facts comment trace table (section 0 of the Pack) lists F-n for its lines', ', '.join(sorted(traced)) or 'none', bool(traced))
+        scripts = sorted(glob.glob(os.path.join(d, 'S*_*.md')))
+        if scripts:
+            st = open(scripts[0], encoding='utf-8').read()
+            m2 = re.search(r'^## 2\. .*?(?=^## 3\.)', st, re.M | re.S)
+            spoken = set(re.findall(r'F-\d+', ' '.join(re.findall(r'^\| SC-[^\n]*\|\s*$', m2.group(0), re.M)))) if m2 else set()
+            note = re.search(r'Dữ kiện F-n có nói trong lời đọc mà không vào bình luận:([^\n]*)', sec)
+            omitted = set(re.findall(r'F-\d+', note.group(1))) if note else set()
+            missing = sorted(spoken - traced - omitted)
+            row('PP-13', 'Every F-n spoken in the script is in the facts comment or listed as omitted with a reason', 'missing: %s' % (missing or 'none'), not missing)
     print('# Pre-publish check of %s\n' % d)
     print('| ID | Check | Measured | Verdict |\n| :--- | :--- | :--- | :--- |')
     for i, c, v, vd in R: print('| %s | %s | %s | %s |' % (i, c, v.replace('|', '/'), vd))

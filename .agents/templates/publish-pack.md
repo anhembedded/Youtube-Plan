@@ -22,6 +22,17 @@ description: The copy-paste publishing sheet for one video across YouTube Shorts
 
 ---
 
+## 0. Bình luận nguồn — bảng đối chiếu (D-053, `AX-8`, `CH-9`)
+<!-- Đoạn 2 của mỗi bình luận ghim (§1.5, §2.3, §3.3) là bình luận nguồn: mỗi dòng "What the records say" truy về một F-n của kịch bản đã nói trong lời đọc; "What we don't know" ghi giới hạn của nguồn. Ngôn ngữ của người xem, không có mã F-n hay SRC-n trong chữ đăng; mã chỉ nằm ở bảng này. Đường dẫn để ở mô tả (§1.2), không ở bình luận. Máy kiểm `prepublish.py` PP-12, PP-13. Bản tiếng Việt (`Publish-Pack_vi.md`) có bảng riêng. -->
+| Dòng trong bình luận | F-n của kịch bản | Nguồn (`SRC-n`) |
+| :--- | :--- | :--- |
+| {What the records say: …} | {F-n} | {SRC-n} |
+| {What we don't know: …} | {F-n hoặc "giới hạn của nguồn"} | {SRC-n} |
+
+Dữ kiện F-n có nói trong lời đọc mà không vào bình luận: {F-n: lý do, hoặc "không có"}.
+
+---
+
 ## 1. YouTube Shorts (`YouTube Studio > Create > Upload videos`)
 
 ### 1.1. Title (Tiêu đề — căn cứ `SRC-204`, phục vụ `AX-1` & `AX-7`, copy-paste)
@@ -74,7 +85,10 @@ Map data: Natural Earth.
 ```text
 {Short viewer question ending with ?}
 
-Sources: {compact source list}. Spotted an error? Reply here — we correct it and note the change.
+Sources: {archive or museum, record ID, date; newspaper, date}.
+What the records say: {one line per spoken fact, plain words, no internal IDs}.
+What we don't know: {one line on the limit of the sources}.
+Spotted an error? Reply here — we correct it and note the change.
 ```
 
 ---
@@ -100,7 +114,10 @@ Image: real photograph (CC0), {Object Title}, {Museum Name}, {Accession Number}.
 ```text
 {Short viewer question ending with ?}
 
-Sources: {compact source list}. Spotted an error? Reply here — we correct it and note the change.
+Sources: {archive or museum, record ID, date; newspaper, date}.
+What the records say: {one line per spoken fact, plain words, no internal IDs}.
+What we don't know: {one line on the limit of the sources}.
+Spotted an error? Reply here — we correct it and note the change.
 ```
 
 ---
@@ -125,7 +142,10 @@ Image: real photograph (CC0), {Object Title}, {Museum Name}, {Accession Number}.
 ```text
 {Short viewer question ending with ?}
 
-Sources: {compact source list}. Spotted an error? Reply here — we correct it and note the change.
+Sources: {archive or museum, record ID, date; newspaper, date}.
+What the records say: {one line per spoken fact, plain words, no internal IDs}.
+What we don't know: {one line on the limit of the sources}.
+Spotted an error? Reply here — we correct it and note the change.
 ```
 
 ---
