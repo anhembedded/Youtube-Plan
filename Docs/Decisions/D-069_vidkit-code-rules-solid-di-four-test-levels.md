@@ -10,7 +10,7 @@
 | 🔴 Owner decision | owner đặt chuẩn mã và chuẩn test cho bộ công cụ |
 
 ## 1. Context
-D-068 chia `vidkit` thành chín mô-đun xếp tầng. Để chia thật được (thay một bộ vẽ hay bộ mã hóa mà không sửa mô-đun khác) và để mỗi lỗi đã gặp không quay lại, cần quy tắc viết mã và quy tắc test ghi thành văn bản, kiểm được bằng test.
+D-068 chia `vidkit` thành mười mô-đun xếp tầng. Để chia thật được (thay một bộ vẽ hay bộ mã hóa mà không sửa mô-đun khác) và để mỗi lỗi đã gặp không quay lại, cần quy tắc viết mã và quy tắc test ghi thành văn bản, kiểm được bằng test.
 
 ## 2. Decision
 🔴 Áp dụng toàn bộ [`vidkit-code-rules.md`](../../.agents/rules/vidkit-code-rules.md):

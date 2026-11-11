@@ -30,7 +30,7 @@
 
 ## 4. Decision
 🟡 Phương án B. Chi tiết, sơ đồ và ranh giới mô-đun ở [SAD](../../tools/vidkit/docs/SAD.md). Các điểm chốt:
-1. Chín mô-đun, phụ thuộc một chiều (`core` ← `scene` ← `fx` ← `niche` ← `project`; `media` là chỗ duy nhất gọi ffmpeg), có test kiểm hướng phụ thuộc (VK-43).
+1. Mười mô-đun, phụ thuộc một chiều (`core` ← `scene` ← `fx` ← `niche` ← `project`; `media` là chỗ duy nhất gọi ffmpeg), có test kiểm hướng phụ thuộc (VK-43).
 2. Lớp (`Layer`) có siêu dữ liệu cho lint; `FnLayer` bọc hàm cũ và được lint đánh dấu "mờ", để chuyển video 07 ở mốc 1 mà không đổi hình.
 3. Trạng thái dùng chung trong `render_lib.py` (`_PROT`, `_CTX`, `VIOLATIONS`) chuyển thành một đối tượng `ctx` truyền rõ vào từng khung.
 4. Đăng ký hiệu ứng bằng gọi tường minh, không tự dò.

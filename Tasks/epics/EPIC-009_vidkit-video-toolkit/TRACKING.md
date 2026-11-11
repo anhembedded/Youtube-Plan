@@ -1,0 +1,94 @@
+# EPIC-009 — Tracking
+
+- **Epic:** [README](README.md)
+- **Status:** 🔵 Planned
+- **Target completion:** None — không có deadline ([Clarify §5.1](../../../Docs/Project-Management/Initiation-phase/Clarify/Clarify.md), C4)
+- **Renders:** GitHub Markdown, VS Code Mermaid preview, or mermaid.live.
+
+---
+
+## 1. Schedule (Gantt)
+
+```mermaid
+gantt
+    title EPIC-009 - vidkit
+    dateFormat  YYYY-MM-DD
+    axisFormat  %d/%m
+
+    section Thiet ke
+    EPIC-009A Hop dong chung :a, 2026-11-12, 1d
+    EPIC-009B Thiet ke core :b, after a, 1d
+    EPIC-009C Thiet ke scene :c, after a, 1d
+    EPIC-009D Thiet ke fx :d, after b c, 2d
+    EPIC-009E Thiet ke media :e, after a, 1d
+    EPIC-009F Thiet ke assets :f, after a, 1d
+    EPIC-009G Thiet ke audio :g, after a e, 1d
+    EPIC-009H Thiet ke render :h, after a c e, 1d
+    EPIC-009I Thiet ke qa :i, after a c, 1d
+    EPIC-009J Thiet ke niche :j, after a c d, 1d
+    EPIC-009K Thiet ke project :k, after a e f g h i, 1d
+    EPIC-009L Ra soat cheo va owner duyet :crit, l, after b c d e f g h i j k, 1d
+    Owner duyet bo thiet ke :milestone, m0, after l, 0d
+
+    section Cai dat
+    EPIC-009M Khung test bon tang :m, after l, 2d
+    EPIC-009N Cai dat core :n, after m b, 3d
+    EPIC-009O Cai dat scene media render :o, after m c e h, 3d
+    EPIC-009P Cai dat fx :p, after n o d, 4d
+    EPIC-009Q assets va qa toi thieu :q, after n f i, 2d
+    EPIC-009R Chuyen video 07 :r, after p q, 3d
+    EPIC-009S Cai dat audio :s, after r g, 3d
+    EPIC-009T Cai dat qa day du :t, after r i, 2d
+    EPIC-009U Cai dat project :u, after s t k, 3d
+    EPIC-009V niche va tinh huong mau :v, after u j, 4d
+    EPIC-009W Chuyen video 06 va tai lieu :w, after v, 4d
+    Epic xong :milestone, m1, after w, 0d
+```
+
+Ngày và số ngày là ví dụ (e.g.), không phải cam kết; không có deadline (C4). Mỗi ngày tính cho một người làm; thời gian thật được đo ở EPIC-009O và EPIC-009R.
+
+---
+
+## 2. Task matrix
+
+| Id | Task | Branch / PR | Risk | Status | Target / Merged |
+| :--- | :--- | :--- | :-: | :--- | :--- |
+| [EPIC-009A](incomplete/EPIC-009A_contracts.md) | Hợp đồng chung của vidkit: kiểu dùng chung, mô hình thời gian, ngữ cảnh `ctx`, mô hình lỗi, quy ước cổng và sổ đăng ký | chưa có nhánh | 🟡 | 🔵 Planned | e.g. xem Gantt |
+| [EPIC-009B](incomplete/EPIC-009B_design-core.md) | Thiết kế mô-đun `core`: hình học, camera, nội suy, ghép lớp, chữ | chưa có nhánh | 🟡 | 🔵 Planned | e.g. xem Gantt |
+| [EPIC-009C](incomplete/EPIC-009C_design-scene.md) | Thiết kế mô-đun `scene`: cảnh, lớp, cảnh lồng, chuyển cảnh, sổ đăng ký | chưa có nhánh | 🟡 | 🔵 Planned | e.g. xem Gantt |
+| [EPIC-009D](incomplete/EPIC-009D_design-fx.md) | Thiết kế mô-đun `fx`: mười hiệu ứng FX-01 đến FX-10 và các chuyển cảnh | chưa có nhánh | 🟡 | 🔵 Planned | e.g. xem Gantt |
+| [EPIC-009E](incomplete/EPIC-009E_design-media.md) | Thiết kế mô-đun `media`: cổng gọi ffmpeg và ffprobe | chưa có nhánh | 🟢 | 🔵 Planned | e.g. xem Gantt |
+| [EPIC-009F](incomplete/EPIC-009F_design-assets.md) | Thiết kế mô-đun `assets`: font, ảnh, bản đồ, sổ tài nguyên | chưa có nhánh | 🟡 | 🔵 Planned | e.g. xem Gantt |
+| [EPIC-009G](incomplete/EPIC-009G_design-audio.md) | Thiết kế mô-đun `audio`: cắt nghỉ, trộn, chuẩn hóa, phụ đề | chưa có nhánh | 🟡 | 🔵 Planned | e.g. xem Gantt |
+| [EPIC-009H](incomplete/EPIC-009H_design-render.md) | Thiết kế mô-đun `render`: dựng khung, mã hóa, song song, mức chất lượng | chưa có nhánh | 🟡 | 🔵 Planned | e.g. xem Gantt |
+| [EPIC-009I](incomplete/EPIC-009I_design-qa.md) | Thiết kế mô-đun `qa`: lint tĩnh, kiểm video, tờ ghép từng giây | chưa có nhánh | 🟡 | 🔵 Planned | e.g. xem Gantt |
+| [EPIC-009J](incomplete/EPIC-009J_design-niche.md) | Thiết kế mô-đun `niche`: hồ sơ ngách và năm tình huống mẫu | chưa có nhánh | 🟡 | 🔵 Planned | e.g. xem Gantt |
+| [EPIC-009K](incomplete/EPIC-009K_design-project.md) | Thiết kế mô-đun `project`: gốc ghép nối, CLI, quy trình, manifest | chưa có nhánh | 🟡 | 🔵 Planned | e.g. xem Gantt |
+| [EPIC-009L](incomplete/EPIC-009L_design-review.md) | Rà soát chéo thiết kế mười mô-đun và xin owner duyệt | chưa có nhánh | 🟡 | 🔵 Planned | e.g. xem Gantt |
+| [EPIC-009M](incomplete/EPIC-009M_test-scaffold.md) | Dựng khung test bốn tầng, đối tượng giả và các test kiến trúc | chưa có nhánh | 🟡 | 🔵 Planned | e.g. xem Gantt |
+| [EPIC-009N](incomplete/EPIC-009N_impl-core.md) | Cài đặt `core` theo thiết kế, test bốn tầng | chưa có nhánh | 🟡 | 🔵 Planned | e.g. xem Gantt |
+| [EPIC-009O](incomplete/EPIC-009O_impl-scene-render-media.md) | Cài đặt `scene`, `media` và `render` theo thiết kế | chưa có nhánh | 🟡 | 🔵 Planned | e.g. xem Gantt |
+| [EPIC-009P](incomplete/EPIC-009P_impl-fx.md) | Cài đặt `fx`: FX-01 đến FX-10 và các chuyển cảnh, mỗi cái có ảnh vàng | chưa có nhánh | 🟡 | 🔵 Planned | e.g. xem Gantt |
+| [EPIC-009Q](incomplete/EPIC-009Q_impl-assets-qa-min.md) | Cài đặt phần tối thiểu của `assets` và `qa` cho mốc 1 | chưa có nhánh | 🟡 | 🔵 Planned | e.g. xem Gantt |
+| [EPIC-009R](incomplete/EPIC-009R_port-video-07.md) | Mốc 1: chuyển video 07 sang vidkit, hình không đổi, đo tốc độ | chưa có nhánh | 🔴 | 🔵 Planned | e.g. xem Gantt |
+| [EPIC-009S](incomplete/EPIC-009S_impl-audio.md) | Mốc 2a: cài đặt `audio` (cắt nghỉ, trộn, chuẩn hóa, phụ đề) | chưa có nhánh | 🟡 | 🔵 Planned | e.g. xem Gantt |
+| [EPIC-009T](incomplete/EPIC-009T_impl-qa-full.md) | Mốc 2b: cài đặt `qa` đầy đủ (dòng kiểm video, tờ ghép, lint) | chưa có nhánh | 🟡 | 🔵 Planned | e.g. xem Gantt |
+| [EPIC-009U](incomplete/EPIC-009U_impl-project.md) | Mốc 3: cài đặt `project`, gốc ghép nối, CLI, manifest, sổ tài nguyên | chưa có nhánh | 🟡 | 🔵 Planned | e.g. xem Gantt |
+| [EPIC-009V](incomplete/EPIC-009V_impl-niche-usecases.md) | Mốc 4: cài đặt `niche` và năm tình huống mẫu, bản đồ | chưa có nhánh | 🟡 | 🔵 Planned | e.g. xem Gantt |
+| [EPIC-009W](incomplete/EPIC-009W_port-video-06-docs.md) | Mốc 5: chuyển video 06, hoàn thiện tài liệu, gỡ `render_lib.py` | chưa có nhánh | 🔴 | 🔵 Planned | e.g. xem Gantt |
+
+---
+
+## 3. Log
+
+| Date | Item | Event and outcome |
+| :--- | :--- | :--- |
+| 2026-11-11 | Scaffold | Epic tạo, 23 task chia (A đến L thiết kế, M đến W cài đặt). |
+
+---
+
+## 4. Blockers and dependencies
+
+| Blocker or dependency | Tasks affected | Resolution / owner | Status |
+| :--- | :--- | :--- | :--- |
+| Owner duyệt bộ thiết kế các mô-đun | EPIC-009M đến EPIC-009W | Owner, sau EPIC-009L | 🟡 Open |

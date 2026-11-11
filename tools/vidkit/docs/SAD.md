@@ -4,12 +4,15 @@
 
 ## At a glance
 - **Vấn đề:** cảnh hiện nay là hàm đóng chỉ dựng được, không nhìn vào trong được; trạng thái dùng chung làm khung hình không thuần; mọi thứ nằm trong một tệp `render_lib.py` (756 dòng) và các `segments.py` rời.
-- **Giải pháp:** chín mô-đun xếp tầng, phụ thuộc một chiều. Cảnh là danh sách lớp có siêu dữ liệu (khoảng thời gian, hộp bao, có chuyển động không, dòng nguồn) để kiểm lỗi mà không dựng. Hiệu ứng, chuyển cảnh, ngách và tình huống mẫu là phần cắm thêm được.
+- **Giải pháp:** mười mô-đun xếp tầng, phụ thuộc một chiều. Cảnh là danh sách lớp có siêu dữ liệu (khoảng thời gian, hộp bao, có chuyển động không, dòng nguồn) để kiểm lỗi mà không dựng. Hiệu ứng, chuyển cảnh, ngách và tình huống mẫu là phần cắm thêm được.
 - **Không làm:** giao diện đồ họa, tạo AI, thêm gói bên thứ ba (SPEC §5).
 - **Giới hạn:** Python, Pillow, ffmpeg; Windows và Linux.
 - **Xong khi:** mốc 1 chạy video 07 qua kiến trúc này, hình trùng bản 2026-11-11 (VK-30).
 - **Chờ:** owner xem và duyệt hướng này.
 - **Tiếp theo:** mốc 1 (`core`, `scene`, `fx`, `media` và phần tối thiểu của `assets`, `qa`).
+
+## 0. Kiểu kiến trúc (tên gọi)
+Kiến trúc là **phân tầng nghiêm ngặt trong một modular monolith**, kết hợp **Ports and Adapters (Hexagonal)** qua tiêm phụ thuộc với **Composition Root** ở `project` (D-069), một **Scene Graph** theo mẫu Composite cho cảnh (D-068), và **Plugin/Registry** theo nguyên tắc Open/Closed cho hiệu ứng, chuyển cảnh, ngách. Phần dựng video ở `project` là một **pipeline** sáu bước (D-056). Không chọn microservice hay ECS: một người dùng, một tiến trình.
 
 ## 1. Mục tiêu chất lượng
 Lấy từ đặc tả; mỗi dòng nói thiết kế đáp ứng bằng cách nào.
