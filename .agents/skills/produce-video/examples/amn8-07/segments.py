@@ -76,8 +76,9 @@ def sc3(vo, d):
     def f(t):
         a = lambda tt: go(SW, K, tt); b = lambda tt: go(DRUM, Kd, tt); c = lambda tt: go(SW, K2, tt)
         fr = R.crossfade(lambda tt: R.crossfade(a, b, tt, t_o - 0.3, 0.5), c, t, t_u - 0.4, 0.5)
-        if t < t_o - 0.3 or t > t_u - 0.3: R.put(fr, R.text(SRC_01, 'credit'), R.fade(t, 0.2, t_o - 0.3) + R.fade(t, t_u - 0.4, d + 1))
-        else: R.put(fr, R.text(SRC_08, 'credit'), R.fade(t, t_o - 0.3, t_u - 0.3))
+        R.put(fr, R.text(SRC_01, 'credit'), R.fade(t, 0.2, t_o - 0.6, 0.2))                 # the source line follows the picture: never two at once
+        R.put(fr, R.text(SRC_08, 'credit'), R.fade(t, t_o - 0.1, t_u - 0.5, 0.2))
+        R.put(fr, R.text(SRC_01, 'credit'), R.fade(t, t_u - 0.2, d + 1, 0.2))
         R.put(fr, R.text(tr('THE MET: “LINKED SPIRAL MOTIFS”', 'MET: “HOA VĂN XOẮN ỐC NỐI NHAU”'), 'note', cy=1215, size=40), R.fade(t, 0.4, t_o - 0.4))
         R.put(fr, R.text(tr('ANOTHER DONG SON BRONZE · THE MET', 'MỘT ĐỒ ĐỒNG ĐÔNG SƠN KHÁC · MET'), 'note', cy=1215, size=40), R.fade(t, t_o - 0.2, t_u - 0.4))
         R.put(fr, R.text(tr('THE MET: “UP TO THIS POINT, UNPRECEDENTED”', 'MET: “CHO ĐẾN NAY, CHƯA TỪNG CÓ TIỀN LỆ”'), 'note', cy=1215, size=40), R.fade(t, t_u, d + 1)); return fr
@@ -133,7 +134,7 @@ def sc6(vo, d):
         fr = R.crossfade(lambda tt: go(SW, K, tt), lambda tt: _timeline(max(0.0, tt - t_g), d), t, t_g - 0.3, 0.6)
         R.put(fr, R.text(SRC_01, 'credit'), R.fade(t, 0.2, t_g - 0.2))
         R.put(fr, R.text(tr('Original graphic · dates: The Metropolitan Museum of Art', 'Đồ họa tự làm · niên đại: The Metropolitan Museum of Art'), 'credit'), R.fade(t, t_g, d + 1))
-        R.put(fr, R.text(tr('THE MET: 2,000+ YEARS OF CONTINUITY', 'MET: HƠN 2.000 NĂM LIÊN TỤC'), 'note', cy=1300, size=40), R.fade(t, t_g + 3.2, d + 1)); return fr
+        return fr
     return f
 
 # SC-7: two tiles of the same size, the same pixels per centimetre, each photograph untouched (the object is never cut out or retouched; only the
