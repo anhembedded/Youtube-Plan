@@ -22,6 +22,7 @@ Mỗi thuật ngữ có một cách viết (tiếng Anh) và một ngữ nghĩa 
 | **LUFS** | Đơn vị đo độ lớn âm thanh tiêu chuẩn; narration của video thường chuẩn hóa ở mức -14 LUFS theo khuyến nghị của YouTube. |
 | **Editorial interpretation (diễn giải biên tập)** | Bước giữa dữ kiện và kịch bản của một video: sáu câu hỏi (phát hiện cốt lõi, insight trung tâm, căng thẳng trí tuệ, ranh giới bằng chứng, câu mời người xem, kết nối với Tuyên ngôn), ghi ở mục 1b của kịch bản (D-063) |
 | **Editorial Manifesto (Tuyên ngôn Biên tập)** | Cam kết và nguyên tắc của kênh Objects of Asia, trong đó có "thà để ngỏ một câu hỏi còn hơn đưa ra câu trả lời mà bằng chứng không bảo vệ được" (`CH-13`) |
+| **The Artifact Showdown** | Định dạng thử của kênh: hai hoặc ba hiện vật cùng thời, cùng loại hoặc cùng chức năng cạnh nhau để người xem chọn; kênh không phán xử thay người xem (`CH-14`, D-064) |
 
 ## 2. Thuật ngữ YouTube & Kiếm tiền (Monetization)
 | Thuật ngữ | Ý nghĩa trong dự án |

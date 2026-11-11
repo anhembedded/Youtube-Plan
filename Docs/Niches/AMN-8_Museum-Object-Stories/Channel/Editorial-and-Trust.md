@@ -123,3 +123,19 @@
 - **Câu hỏi cuối** chọn sao cho người xem nói về chính mình (vật của họ, nơi của họ, quan điểm của họ), không chọn phe chính trị; vẫn không có chữ "comment", "like", "subscribe".
 - **Dòng kết của kênh:** một cảnh ngắn sau câu hỏi (khoảng 8 giây lời đọc rồi thẻ nguồn 4 giây): một câu lời hứa thật của kênh (ảnh bảo tàng thật, mọi điều có nguồn, mỗi video một cổ vật và một điều ít ai thấy) rồi một lời mời "follow". Không hứa lịch đăng hay lượng.
 - **Đo:** bình luận và follow trên 1.000 lượt xem, tách theo nền tảng; nếu Facebook Reels hạ hiển thị so với video trước thì bỏ lời mời ở bản Reels.
+
+---
+
+## 8. `CH-14` — The Artifact Showdown (định dạng thử, tiêu chí kịch bản chung)
+- **Nguồn & Quyết định:** [D-064](../../../Decisions/D-064_amn8-artifact-showdown-format-trial.md) (2026-11-11); liên quan [D-062](../../../Decisions/D-062_amn8-closing-promise-and-follow-line.md) mục 5, `CH-12`, `CH-13`, `CH-7`.
+- **Là gì:** một video đặt hai hoặc ba hiện vật cùng thời, cùng loại hoặc cùng chức năng cạnh nhau để người xem chọn. Video 07 là video thử đầu; chưa có lịch lặp (đến khi đọc số 7 ngày và owner quyết).
+- **Nguyên tắc cốt lõi:** *kênh không phán xử thay người xem.* Kênh cung cấp hiện vật thật, bối cảnh thật, và một cuộc tranh luận thú vị; người xem tự chọn.
+
+| ID | Tiêu chí của một video Showdown | Kiểm |
+| :--- | :--- | :--- |
+| SH-1 | Không so sánh hơn kém, không nêu bên thắng, không cho điểm, không "tốt hơn / tiến bộ hơn / đẹp hơn" trong lời đọc và chữ trên hình (câu hỏi cuối cho người xem được hỏi "bạn thấy gì", không phải kênh phán) | Đọc lời đọc và nhãn |
+| SH-2 | Hai hoặc ba hiện vật cùng thời, cùng loại hoặc cùng chức năng; mỗi cái có hồ sơ bảo tàng, niên đại của chính bảo tàng, ảnh miền công cộng hoặc CC0 | `Sources.md`, §7 của kịch bản |
+| SH-3 | Công bằng: thời lượng hình và độ dài thông tin ngang nhau, chất lượng ảnh gần nhau, nhãn cùng kiểu, ưu tiên cùng một bảo tàng, đổi thứ tự giữa các video | So từng hiện vật với bảng dữ kiện |
+| SH-4 | Mỗi hiện vật có một dữ kiện có nguồn ở độ sâu ngang nhau và ranh giới bằng chứng riêng (`EI-4`) | Mục 1 và 1b của kịch bản |
+| SH-5 | Câu hỏi cuối thẩm mỹ cá nhân; không chọn phe quốc gia; không bản đồ biên giới (`D-022`); không so tài nghệ giữa các quốc gia; không "comment/like/subscribe" (`CH-12`) | Đọc cảnh cuối |
+| SH-6 | Đo sau 7 ngày (bình luận và follow trên 1.000 lượt xem, tách nền tảng); dấu hiệu tranh cãi quốc gia hoặc hạ hiển thị thì sửa hoặc dừng | `Results.md` §3 |

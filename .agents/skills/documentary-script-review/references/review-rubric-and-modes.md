@@ -115,3 +115,6 @@ In the audience lens, check the last scene for the subtle comment-inviting quest
 
 ## Added by D-063: editorial interpretation check
 Read section 1b of the script (EI-1 to EI-6). Flag: an EI-3 that names two sides the sources do not show (blocking: invented opposition), an EI-4 that disagrees with the F table or the "not used" list, an EI-5 that is not the last-scene question, an EI-2 the script never delivers, a voice-over line that gives an answer the evidence cannot support (the Manifesto commitment, `CH-13`: leave the question open). "None: pure observation" in EI-3 is valid, not a gap.
+
+## Added by D-064: Artifact Showdown check
+For a script that sets two or three objects side by side (`CH-14`), flag as blocking: any ranking or "better" wording from the channel in the voice-over or on-screen text (SH-1), unequal screen time or information depth for the objects (SH-3), a national-camp frame or a skill comparison between countries (SH-5), an object without its own museum record and open-licence image (SH-2). The last question may ask the viewer which looks finer; the channel must not answer it.
