@@ -1,0 +1,11 @@
+SRC-323: Primary museum catalog & sibling hoard documentation for CMA 1942.149 (verified 2026-11-11).
+
+1. The Cleveland Museum of Art Handbook (1958), Archive.org OCR (CMAHandbook1958 / 2993-CMAHandbook1958_reduced_djvu.txt):
+- Line 3112: "790 BUDDHA ENTHRONED WITH ATTENDANTS"
+- Line 3114-3115: "Cambodian, XII century; Wade Fund / H. 10-5/8 in. Acc. no. 42.149"
+- Line 6341: "represented here by an excellent series beginning with a small bronze image of the Buddha Enthroned (790), of the period of Angkor Vat and the reign of Suryavarman II (c. 1112-53)..."
+
+2. Smithsonian National Museum of Asian Art (Freer Gallery of Art) record F1937.29a-d ("Seated Buddha", 12th century, Angkor period, bronze):
+- Provenance documented via Smithsonian record (verified via search 2026-11-11 on si.edu): unearthed by an unidentified French official / forest ranger near Biên Hòa, Đồng Nai, Vietnam (c. 1898 per Paul Mallon letter dated April 15, 1937; Sherman E. Lee dated collection entry to c. 1919 in "A Cambodian Bronze Hoard", Art in America vol. 31, no. 2, April 1943, pp. 78–83); entered collection of M. Albert Bouasse-Lebel (Paris), then Paul Mallon, then Freer Gallery of Art (purchased June 2, 1937).
+- CMA 1942.149 follows the same Bouasse Lebel -> Paul Mallon (Paris) -> Cleveland (1942) provenance chain and is published in the same Sherman E. Lee 1943 Art in America group (fig. 3, pp. 80-81) and Howard Hollis, "A Cambodian Bronze Altarpiece", The Bulletin of the Cleveland Museum of Art 31, no. 7 (1944): 138-39.
+

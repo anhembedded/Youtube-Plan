@@ -1,0 +1,10 @@
+SRC-324: Cleveland Museum of Art Open Access record 1970.63 ("Seated Shakyamuni Buddha"), queried 2026-11-11.
+- Accession number: 1970.63
+- Title: Seated Shakyamuni Buddha
+- Date: c. 120 CE
+- Culture: Northern India, Uttar Pradesh, Mathura, Kushan period
+- License: CC0 (https://clevelandart.org/art/1970.63)
+- Provenance: Stendahl Art Gallery, Los Angeles, CA -> Cleveland Museum of Art, 1970
+- Description excerpt: "This early form of the Buddha image depicts him seated on an altar under the Bodhi tree. A coiled topknot of hair and elongated earlobes refer to his life as a prince when he wore a turban and heavy earrings." (No royal crown or jeweled necklace — contrasts visually with 12th-c. crowned transcendent Buddha 1942.149.)
+- Print image saved: VA-04_shakyamuni-1970.63-print.jpg (2720 x 3400 px).
+
