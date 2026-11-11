@@ -1,0 +1,33 @@
+{
+ "coast": {
+  "center": [
+   107.7,
+   12.9
+  ],
+  "scale": 300,
+  "frame_y": 820,
+  "zoom_end": 1.0,
+  "places": [
+   {
+    "name": "Củ Chi",
+    "lon": 106.46,
+    "lat": 11.146,
+    "main": false
+   },
+   {
+    "name": "Đức Phổ",
+    "lon": 108.96,
+    "lat": 14.81,
+    "main": true
+   }
+  ],
+  "clips": [
+   {
+    "file": "VA-09_map-duc-pho.mp4",
+    "seconds": 5.0,
+    "mode": "reveal"
+   }
+  ],
+  "still": "VA-09_map-duc-pho.jpg"
+ }
+}

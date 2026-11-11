@@ -31,6 +31,7 @@ _T.paste(_T.crop(_t).filter(ImageFilter.GaussianBlur(14)), _t[:2], _m)
 TRAIL = _T; TRAIL.box_scale = 0.5; TRAIL.orient_from_wide = True
 TRAIL.protect = [(1000, 750, 1700, 1480),   # leading soldier, helmet and face
                  (2300, 750, 3000, 1500)]   # two soldiers behind
+MAP = Image.open(os.path.join(VID, 'images', 'VA-09_map-duc-pho.jpg')).convert('RGB')   # Natural Earth coast and land only (D-022): Củ Chi and Đức Phổ
 CREDIT = 'US Army photograph · National Archives'
 
 TITLE_Y = 380
@@ -57,27 +58,32 @@ def sc1(vo, d):
 
 def sc2(vo, d):
     t_l = R.at(vo, d, 'lowered into')
-    K = [(0, VIEW_A), (d, VIEW_B)]
+    t_m, t_b = R.at(vo, d, 'today a coastal'), R.at(vo, d, 'The National Archives caption')
+    K = [(0, VIEW_A), (d, VIEW_B)]; Km = [(t_m - 0.2, R.wide(MAP)), (t_b + 0.5, R.wide(MAP, 0.04))]
     R.sound('whoosh', 0.1, 1.2)
     def f(t):
-        fr = go(HOLE, K, t); R.spot(fr, SPOT_HOLE, R.fade(t, t_l - 0.2, d - 0.3, 0.4))
-        R.put(fr, R.text('DUC PHO, 24 APRIL 1967', 'title', cy=TITLE_Y), R.fade(t, 0.2, 8.0))   # off before the drift brings a face under it
-        R.put(fr, R.text('TODAY: DUC PHO WARD,', 'note', cy=1215, size=40), R.fade(t, 1.0, d + 1))
-        R.put(fr, R.text('QUẢNG NGÃI PROVINCE, CENTRAL VIETNAM', 'note', cy=1268, size=40), R.fade(t, 1.0, d + 1)); return fr
+        ph = lambda tt: go(HOLE, K, tt); mp = lambda tt: go(MAP, Km, tt)
+        fr = R.crossfade(lambda tt: R.crossfade(ph, mp, tt, t_m - 0.2, 0.5), ph, t, t_b, 0.5)
+        if t < t_m - 0.2 or t > t_b + 0.5: R.spot(fr, SPOT_HOLE, R.fade(t, t_l - 0.2, d - 0.3, 0.4))
+        R.put(fr, R.text('DUC PHO, 24 APRIL 1967', 'title', cy=TITLE_Y), R.fade(t, 0.2, t_m - 0.3))   # off before the map; the zoomed photo has faces under it later
+        R.put(fr, R.text('US National Archives · NAID 530613', 'credit'), R.fade(t, t_b + 0.3, d + 1))   # which archive: named while its caption is read
+        R.put(fr, R.text('TODAY: DUC PHO WARD,', 'note', cy=1215, size=40), R.fade(t, t_m, t_b + 0.3))
+        R.put(fr, R.text('QUẢNG NGÃI PROVINCE, CENTRAL VIETNAM', 'note', cy=1268, size=40), R.fade(t, t_m, t_b + 0.3)); return fr
     return f
 
 def _news_card():
     """The newspaper card of S-2 SC-3: dark neutral archive card, no photograph (the card must not read as a picture of the tunnel)."""
     L = Image.new('RGBA', (R.W, R.H), R.BG + (255,)); dr = ImageDraw.Draw(L)
-    dr.rounded_rectangle([70, 470, 1010, 1330], radius=20, fill=(24, 28, 34, 255), outline=R.CARD_LINE + (255,), width=3)
+    dr.rounded_rectangle([70, 440, 1010, 1330], radius=20, fill=(24, 28, 34, 255), outline=R.CARD_LINE + (255,), width=3)
     rows = [('A TUNNEL IN ONE COMMUNE', R.BOLD(), 46, R.GOLD), ('OF DUC PHO DISTRICT', R.BOLD(), 46, R.GOLD), ('(2019 BOUNDARY)', R.REG(), 40, R.CARD), None,
             ('Sài Gòn Giải Phóng', R.BOLD(), 48, R.WHITE), ('Vietnamese newspaper · 6 March 2019', R.REG(), 40, R.CARD),
+            ('"Địa đạo giữa rừng thiêng"', R.REG(), 40, R.CARD),
             ('Sầu Đâu forest, Phổ Minh commune', R.REG(), 40, R.CARD), None,
             ('Commune tunnel works: 1945–1950', R.BOLD(), 40, R.WHITE), ('(commune party history, as quoted)', R.REG(), 40, R.CARD), None,
             ('NO SOURCE LINKS IT TO THE PHOTO', R.BOLD(), 40, R.GOLD)]
-    y = 520
+    y = 480
     for r in rows:
-        if r is None: dr.line([(150, y + 8), (930, y + 8)], fill=R.CARD_LINE + (180,), width=2); y += 30; continue
+        if r is None: dr.line([(150, y + 8), (930, y + 8)], fill=R.CARD_LINE + (180,), width=2); y += 26; continue
         txt, fn, size, col = r; dr.text((540, y), txt, font=ImageFont.truetype(fn, size), fill=col + (255,), anchor='mt'); y += size + 22
     return L
 NEWS_CARD = _news_card()
@@ -86,15 +92,19 @@ def sc3(vo, d):
     t_c = R.at(vo, d, "Here's a different kind")
     Kp = [(0, VIEW_A), (d, VIEW_B)]
     R.sound('card', max(0.5, t_c - 0.1))
+    def card(tt):                                   # a slow 4 % push, so the card is never a dead picture (RE-6)
+        k = 1 + 0.04 * R.ease((tt - t_c) / max(1.0, d - t_c)); im = NEWS_CARD.resize((int(R.W * k), int(R.H * k)), Image.LANCZOS)
+        l, tp = (im.width - R.W) // 2, (im.height - R.H) // 2
+        return im.crop((l, tp, l + R.W, tp + R.H))
     def f(t):
-        return R.crossfade(lambda tt: go(HOLE, Kp, tt), lambda tt: NEWS_CARD.copy(), t, t_c - 0.2, 0.5)
+        return R.crossfade(lambda tt: go(HOLE, Kp, tt), card, t, t_c - 0.2, 0.5)
     return f
 
 def sc5(vo, d):
     """VA-05: the entrance of the newspaper's tunnel (60 to 80 cm) beside a person 1.7 m tall, drawn to one scale. An illustration."""
     sc_ = 400                                      # pixels per metre
-    ph = int(1.7 * sc_); x_p = 290; base = 1110; top = base - ph
-    cx_c, cy_c = 720, 840
+    ph = int(1.7 * sc_); x_p = 290; base = 1190; top = base - ph          # head below the title (y 380)
+    cx_c, cy_c = 720, 920
     R.sound('tick', 0.3)
     def f(t):
         fr = Image.new('RGBA', (R.W, R.H), R.BG + (255,)); a = R.ease(t / 0.6); dr = ImageDraw.Draw(fr); col = R.GOLD + (int(255 * a),)
@@ -113,8 +123,9 @@ def sc5(vo, d):
         k = 1 + 0.04 * R.ease(t / d)
         fr = fr.resize((int(R.W * k), int(R.H * k)), Image.LANCZOS); l, tp = (fr.width - R.W) // 2, (fr.height - R.H) // 2 + 40
         fr = fr.crop((l, tp, l + R.W, tp + R.H))
+        R.put(fr, R.text('Sài Gòn Giải Phóng · 6 March 2019', 'credit'), R.fade(t, 0.3, d + 1))
         R.put(fr, R.text('THE ENTRANCE, 2019', 'title', cy=TITLE_Y), R.fade(t, 0.2, d + 1))
-        R.put(fr, R.text('ILLUSTRATION · NEWSPAPER ESTIMATE', 'note', cy=1200, size=40), R.fade(t, 0.8, d + 1)); return fr
+        R.put(fr, R.text('ILLUSTRATION · NEWSPAPER ESTIMATE', 'note', cy=1285, size=40), R.fade(t, 0.8, d + 1)); return fr
     return f
 
 def sc6(vo, d):
@@ -122,6 +133,7 @@ def sc6(vo, d):
     R.sound('tick', 0.3)
     def f(t):
         fr = go(TRAIL, K, t)
+        R.put(fr, R.text('US National Archives · NAID 17331470', 'credit'), R.fade(t, 4.8, d + 1))   # after the camera has moved below the faces
         R.put(fr, R.text('NARA CAPTION · 26 OCT 1967', 'note', cy=1215, size=40), R.fade(t, 0.6, d + 1))
         R.put(fr, R.text("SOLDIER RE-IDENTIFIED LATER", 'note', cy=1268, size=40), R.fade(t, 0.6, d + 1)); return fr
     return f
@@ -140,7 +152,7 @@ def _end_card():
     L = Image.new('RGBA', (R.W, R.H), R.BG + (255,)); dr = ImageDraw.Draw(L)
     dr.rounded_rectangle([70, 540, 1010, 1310], radius=20, fill=(24, 28, 34, 255), outline=R.CARD_LINE + (255,), width=3)
     rows = [('DUC PHO, 1967', R.BOLD(), 52, R.GOLD), ('Two US Army Signal Corps photographs', R.BOLD(), 40, R.WHITE),
-            ('National Archives', R.REG(), 40, R.CARD), ('NAID 530613 · NAID 17331470', R.REG(), 40, R.CARD), None,
+            ('US National Archives (College Park, Maryland)', R.REG(), 40, R.CARD), ('NAID 530613 · NAID 17331470', R.REG(), 40, R.CARD), None,
             ('Newspaper: Sài Gòn Giải Phóng,', R.BOLD(), 40, R.WHITE), ('6 March 2019', R.BOLD(), 40, R.WHITE), None,
             ('Script & fact-check: Objects of Asia team', R.REG(), 40, R.GOLD), ('Narration: AI voice', R.REG(), 40, R.CARD)]
     y = 590
