@@ -142,3 +142,21 @@
 | SH-4 | Mỗi hiện vật có một dữ kiện có nguồn ở độ sâu ngang nhau và ranh giới bằng chứng riêng (`EI-4`) | Mục 1 và 1b của kịch bản |
 | SH-5 | Câu hỏi cuối mời chọn theo một tiêu chí cá nhân, đổi tiêu chí giữa các video (đẹp, thực dụng, mang theo đường xa, dễ giữ gìn…), không chọn phe quốc gia; không bản đồ biên giới (`D-022`); không so tài nghệ giữa các quốc gia (hỏi "bạn chọn thanh nào" theo tình huống, không hỏi "nước nào làm giỏi hơn"); không "comment/like/subscribe" (`CH-12`) | Đọc cảnh cuối |
 | SH-6 | Đo sau 7 ngày (bình luận và follow trên 1.000 lượt xem, tách nền tảng); dấu hiệu tranh cãi quốc gia hoặc hạ hiển thị thì sửa hoặc dừng | `Results.md` §3 |
+
+---
+
+## 9. `CH-15` — Bảng kiểm Hiệu ứng Thị giác & Chuyển động Kỹ thuật (`FX-01` đến `FX-10`)
+- **Tài liệu đầy đủ:** [`Visual-Effects-Checklist.md`](Visual-Effects-Checklist.md)
+- **Quy tắc chống chết hình (Anti-Freeze Rule):** Không để khung hình đứng yên tuyệt đối $\ge 2,5\text{–}3,0\text{ s}$. Camera luôn thở bằng chuyển động Ken Burns vi mô trôi chậm (`FX-01`) hoặc quét đa trục (`FX-02`).
+- **Danh mục 10 hiệu ứng kỹ thuật cao:**
+  - `FX-01`: Ken Burns động học liên tục (Continuous Micro-Push / Pull)
+  - `FX-02`: Lia & Quét đa trục thăng trầm (Multi-Axis Pan & Tilt Reveal)
+  - `FX-03`: Vùng sáng tiêu điểm & làm dịu nền (`R.spot()`, Dynamic Spotlight & Feathered Vignette)
+  - `FX-04`: Thước đo tỷ lệ & Khung kỹ thuật HUD (Scale HUD & Calipers Bracket)
+  - `FX-05`: Kính lúp vi mô & Vòng tròn phóng đại (Focus Loupe & Circular Inset)
+  - `FX-06`: Chia màn hình đối chiếu (Comparative Split-Screen Wipe)
+  - `FX-07`: Thẻ đồ họa trượt chuyển động (Glassmorphism Slide-In Card)
+  - `FX-08`: Bản đồ hải trình & Tuyến địa lý động (Geographic Route & Provenance Journey)
+  - `FX-09`: Thẻ câu hỏi cao trào tương tác (Climax Interactive Question Card)
+  - `FX-10`: Thẻ bảo tàng hai lớp & Âm vang lưu luyến (Two-Layer Museum Card & Wistful Linger, `tail=4`)
+- **Quy trình kịch bản:** Mọi cảnh `SC-n` trong kịch bản phải đối chiếu 8 tiêu chí kiểm tra (`CK-01` đến `CK-08`) tại [`Visual-Effects-Checklist.md`](Visual-Effects-Checklist.md) trước khi bước vào dựng bản mẫu.

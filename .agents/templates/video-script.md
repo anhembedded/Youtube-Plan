@@ -41,10 +41,10 @@ description: The format of a video script (Docs/Niches/<niche>/Videos/<topic>-<y
 | EI-6 | Brand connection: which principle of the Editorial Manifesto (`CH-13`) the video shows | {…} |
 
 ## 2. Script (audio and video)
-<!-- One row per segment SC-n (document rules 5). Voice-over, picture and on-screen text side by side, so the editor reads one table. Name every image, clip and text asset by its VA-n from section 7, never by file name; every row cites at least one VA. -->
+<!-- One row per segment SC-n (document rules 5). Voice-over, picture and on-screen text side by side, so the editor reads one table. Name every image, clip and text asset by its VA-n from section 7, never by file name; every row cites at least one VA. Visual timeline check (CH-15, Visual-Effects-Checklist.md): designate active technical visual effects [FX-01]..[FX-10] in each scene; anti-freeze rule: no frame remains static >= 3s. -->
 | ID | Seconds | Voice-over | Picture and on-screen text | F |
 | :--- | :--- | :--- | :--- | :--- |
-| SC-1 | {0–5} | {…} | {asset IDs VA-n; shot; motion; exact on-screen words} | {F-n} |
+| SC-1 | {0–5} | {…} | {asset IDs VA-n; [FX-xx]; shot; motion; exact on-screen words} | {F-n} |
 
 ## 3. Voice direction and pronunciation
 - Tone, pace (the tool's speed setting), where to pause, words to stress.

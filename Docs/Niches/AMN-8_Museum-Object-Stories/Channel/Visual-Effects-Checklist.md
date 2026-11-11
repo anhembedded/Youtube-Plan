@@ -1,0 +1,119 @@
+# Catalog & Bảng Kiểm Hiệu Ứng Thị Giác và Chuyển Động Kỹ Thuật (Visual & Motion Effects Checklist)
+
+| Trường | Giá trị |
+| :--- | :--- |
+| **Mã tài liệu** | `CH-15` (Bổ sung bộ tiêu chuẩn kênh AMN-8, sau `CH-14`) |
+| **Phiên bản** | 1.0 (2026-11-11) |
+| **Trạng thái** | **Chính thức (Official)** — Bắt buộc áp dụng cho mọi kịch bản và bản dựng video ngắn |
+| **Quy định gốc** | [`Editorial-and-Trust.md`](Editorial-and-Trust.md) (`AX-12`, `CH-8`, `CH-11`), Quyết định [`D-029`](../../../Decisions/D-029_subtitles-lower-focal-point-higher.md), [`D-033`](../../../Decisions/D-033_trust-signals-and-c2pa.md), [`D-057`](../../../Decisions/D-057_amn8-video06-crowned-buddha-altarpiece.md) |
+| **Mục đích** | Chuẩn hóa danh mục 10 hiệu ứng thị giác kỹ thuật cao ("wow", điện ảnh, chuẩn bảo tàng); cung cấp bảng kiểm chi tiết từng giây khi viết timeline kịch bản; **triệt tiêu hoàn toàn hiện tượng hình đứng yên ("dead picture / frozen screen")** |
+
+---
+
+## 1. Nguyên Tắc Cốt Lõi: Quy Tắc Chống Chết Hình (Anti-Freeze Rule)
+
+> [!IMPORTANT]
+> **Quy tắc bất khả xâm phạm về chuyển động thị giác:**
+> 1. **Thời gian giữ hình tĩnh tối đa $\le 2,5\text{–}3,0\text{ giây}$:** Tuyệt đối không bao giờ để một bức ảnh hiện vật đứng yên bất động suốt hơn 3 giây trên màn hình dọc điện thoại. Người xem lướt video ngắn sẽ lập tức có cảm giác video bị đứng/lỗi ứng dụng và lướt qua nếu hình ảnh bị "đóng băng".
+> 2. **Camera luôn thở (Living Camera):** Mọi cảnh quay hiện vật phải có chuyển động camera tinh tế (`R.move()` với độ trôi điểm nhìn sub-pixel hoặc zoom chậm 0,5%–1,2%/giây) để khung hình luôn sống động và có chiều sâu điện ảnh.
+> 3. **Nhịp đổi mới thị giác (Visual Pulse):** Mỗi 5–8 giây trên dòng thời gian (timeline), người xem phải được chiêm ngưỡng một biến chuyển thị giác mới: phóng vào chi tiết, quét góc nhìn, bật luồng sáng rọi tiêu điểm, xuất hiện thước đo tỷ lệ, trượt thẻ câu hỏi hoặc chuyển đổi ngữ cảnh lịch sử.
+
+---
+
+## 2. Danh Mục 10 Hiệu Ứng Thị Giác Kỹ Thuật (FX-01 đến FX-10)
+
+### `FX-01` — Ken Burns Động Học Liên Tục (Continuous Micro-Push / Micro-Pull)
+- **Bản chất kỹ thuật:** Dùng hàm `R.move(img, keys, t)` với đường cong làm mượt `ease()`. Camera không dừng đột ngột mà luôn trôi nhẹ nhàng từ góc rộng sang góc cận (hoặc lùi chậm rãi). Tỉ lệ co giãn từ `1.0x` đến `1.12x–1.18x`.
+- **Cảm giác thị giác ("Wow"):** Tạo cảm giác người xem đang bước chân lại gần pho tượng trong bảo tàng tĩnh lặng, từng chi tiết dần hiện rõ trước mắt.
+- **Tham số chuẩn:** Tốc độ biến thiên bán kính khung hình `dz <= 0.04/giây`. Khóa an toàn không để điểm hội tụ rơi vào vùng phụ đề (`FOCUS_Y = 860`).
+- **Âm thanh phối hợp:** Không gian nền drone tĩnh lặng hoặc hơi thở âm trầm.
+
+### `FX-02` — Quét Đa Trục Thăng Trầm (Multi-Axis Pan & Tilt Reveal)
+- **Bản chất kỹ thuật:** Chuyển động lia máy đồng thời theo trục ngang (Pan) và trục dọc (Tilt) qua nhiều điểm mốc (`keys = [(0, BOX_BASE), (dur, BOX_CROWN)]`).
+- **Ứng dụng điển hình:** Quét từ bệ ngai sen đa tầng và lớp rỉ đồng cổ kính phía chân tượng, lướt qua nếp y áo thiền định, bàn tay ấn quyết, vòng ngọc trên ngực, diện mạo trang nghiêm, và vươn tới chóp vương miện nhọn nhiều tầng.
+- **Cảm giác thị giác ("Wow"):** Tôn vinh tính hoành tráng và sự đồ sộ của nghệ thuật chạm khắc cổ xưa, dù hiện vật thực tế có thể rất nhỏ gọn.
+- **Tham số chuẩn:** Bước chuyển dịch tâm khung hình `dc <= 0.08/giây` để mắt người xem kịp thưởng lãm hoa văn.
+
+### `FX-03` — Vùng Sáng Tiêu Điểm & Làm Dịu Nền (Dynamic Spotlight & Feathered Vignette)
+- **Bản chất kỹ thuật:** Hàm `R.spot(fr, box, a, dim=0.6..0.75, pad=24, soft=36)`. Làm tối 60%–75% diện tích nền xung quanh với mặt nạ mềm (Gaussian blur), dồn toàn bộ ánh sáng thị giác vào chi tiết đang được nhắc đến.
+- **Ứng dụng điển hình:** Rọi sáng đóa sen bí ẩn trong lòng bàn tay Phật, hoa văn chạm lọng trên vòm lá Bồ đề, vòng cổ vương giả, hoặc vết nứt đồng cổ.
+- **Cảm giác thị giác ("Wow"):** Tập trung tuyệt đối sự chú ý của người xem vào "điều ít ai để ý", xóa nhòa sự phân tâm của các chi tiết nền.
+- **Âm thanh phối hợp:** Âm thanh chuông sáng nhẹ [`SFX-02_chime-spotlight`](SFX/README.md) hoặc chuông xoay thiền [`SFX-08_singing-bowl`](SFX/README.md).
+
+### `FX-04` — Thước Đo Tỷ Lệ & Khung Kỹ Thuật HUD (Scale HUD & Calipers Bracket)
+- **Bản chất kỹ thuật:** Vẽ đồ họa vector bằng Pillow/PIL: đường caliper thẳng đứng màu vàng kim (`GOLD = (222, 180, 90)`) hoặc trắng (`WHITE`), hai đầu có vạch giới hạn (tick marks), mũi tên hai chiều, và chữ số đo chính xác (`H 26.8 CM / 10.5 IN`). Có thể bổ sung hình bóng bàn tay người (`HAND SCALE ≈ 18 CM`) để đối chiếu.
+- **Ứng dụng điển hình:** Dùng ở phân đoạn nhắc về kích thước thực tế của hiện vật (SC-3).
+- **Cảm giác thị giác ("Wow"):** Cung cấp sự kinh ngạc trực quan (Awe factor) khi người xem nhận ra một kiệt tác chi tiết phi thường thực chất "nhỏ hơn gang tay của bạn".
+- **Âm thanh phối hợp:** Tiếng gõ thước kỹ thuật [`SFX-04_tick-card`](SFX/README.md).
+
+### `FX-05` — Kính Lúp Vi Mô & Vòng Tròn Phóng Đại (Focus Loupe & Circular Inset)
+- **Bản chất kỹ thuật:** Cắt một vùng ảnh siêu phân giải (Super-res crop), áp vào mặt nạ hình tròn bo viền vàng ánh kim 3 px, bóng đổ mềm, kèm đường chỉ dẫn thanh mảnh (leader line) nối từ chi tiết gốc trên hiện vật tới khung tròn phóng đại 2,5x–3,5x.
+- **Ứng dụng điển hình:** Phóng to 5 vị Phật thiền định (Dhyani Buddhas) tí hon chạm nổi trên các cánh vương miện, hoặc hoa văn rèn đồng vi mô.
+- **Cảm giác thị giác ("Wow"):** Trải nghiệm như một chuyên gia giám định bảo tàng cầm kính lúp soi từng milimét cổ vật.
+- **Âm thanh phối hợp:** [`SFX-04_tick-card`](SFX/README.md) khi khung kính lúp xuất hiện.
+
+### `FX-06` — Chia Màn Hình Đối Chiếu (Comparative Split-Screen / Angle Juxtaposition)
+- **Bản chất kỹ thuật:** Dựng khung đôi 50/50 dọc hoặc quét góc chéo (diagonal wipe). Bên trái là hiện vật đối chứng, bên phải là hiện vật chính (hoặc hai góc chụp khác nhau trước/sau).
+- **Ứng dụng điển hình:** Đối lập bức tượng Phật Mathura (Ấn Độ, thế kỷ 2, y tu mộc mạc không vương miện) với tượng Phật Khmer Angkor (thế kỷ 12, vương miện hoàng gia châu báu); hoặc đền Angkor Wat thờ thần Hindu giáo vs tượng Phật Mật tông.
+- **Cảm giác thị giác ("Wow"):** Trực quan hóa xung đột tư tưởng / nghịch lý lịch sử ngay trong một khung hình duy nhất.
+- **Âm thanh phối hợp:** Tiếng vút gió chuyển cảnh [`SFX-01_whoosh-soft`](SFX/README.md).
+
+### `FX-07` — Thẻ Đồ Họa Trượt Chuyển Động (Glassmorphism Slide-In Card)
+- **Bản chất kỹ thuật:** Bảng chữ đồ họa cao cấp trên nền kính mờ tối màu (`RGBA(24, 28, 34, 235)`), góc bo tròn (`radius=20`), viền chỉ mảnh màu vàng kim, chuyển động trượt nhẹ nhàng (Slide up hoặc Slide from side) từ ngoài khung hình vào vị trí trung tâm hoặc 1/3 dưới.
+- **Ứng dụng điển hình:** Hiển thị mốc lịch sử đối lập, trích dẫn học thuật của bảo tàng, hoặc nghịch lý đức tin.
+- **Cảm giác thị giác ("Wow"):** Đẳng cấp đồ họa documentary của các đài truyền hình quốc tế (BBC, Discovery, Vox Borders).
+- **Âm thanh phối hợp:** [`SFX-05_card-close`](SFX/README.md) hoặc [`SFX-04_tick-card`](SFX/README.md).
+
+### `FX-08` — Bản Đồ Hải Trình & Tuyến Địa Lý Động (Geographic Route & Provenance Journey)
+- **Bản chất kỹ thuật:** Chuyển động lia máy trên bản đồ địa hình cao độ Natural Earth (`VA-03`), vẽ cung đường hành trình phát sáng (glow arc) nối các trạm dừng chân: `BIÊN HÒA / NAM BỘ → PARIS → CLEVELAND`, kèm nhịp đập điểm sáng (pulsing waypoint dot) tại từng địa danh.
+- **Ứng dụng điển hình:** Cảnh nguồn gốc lai lịch và hành trình lưu lạc của hiện vật qua các châu lục (SC-7).
+- **Cảm giác thị giác ("Wow"):** Mở rộng tầm vóc không gian của cổ vật, kết nối mảnh đất Việt Nam với dòng chảy sưu tập nghệ thuật toàn cầu.
+- **Âm thanh phối hợp:** [`SFX-04_tick-card`](SFX/README.md) tại mỗi điểm dừng hoặc [`SFX-03_sea-waves`](SFX/README.md).
+
+### `FX-09` — Thẻ Câu Hỏi Cao Trào Tương Tác (Climax Interactive Question Card — "WOW" Climax)
+- **Bản chất kỹ thuật:** Xuất hiện ở phân đoạn cao trào cuối kịch bản (80%–90% thời lượng, trước thẻ bảo tàng). Tác phẩm được lùi nhẹ hoặc làm dịu nền, một tấm thẻ câu hỏi trang trọng trượt lên:
+  - Khung viền vàng kim kép, bốn góc có họa tiết góc trang nhã.
+  - Tiêu đề câu hỏi suy ngẫm màu vàng kim rực rỡ (`GOLD`).
+  - Dòng kêu gọi chia sẻ bình luận màu trắng/kem nhẹ nhàng, trang trọng, tôn trọng người xem.
+- **Ứng dụng điển hình:** SC-8 phân đoạn mời người xem chia sẻ góc nhìn về "Đức Phật cõi Báo thân" hoặc nghịch lý đức tin lịch sử.
+- **Cảm giác thị giác ("Wow"):** Chấm dứt sự thụ động của người xem, nâng tầm video từ một bài giảng thành một cuộc đối thoại văn hóa sâu sắc.
+- **Âm thanh phối hợp:** Tiếng chuông xoay Mật tông ngân vang [`SFX-08_singing-bowl`](SFX/README.md) kết hợp [`SFX-02_chime-spotlight`](SFX/README.md).
+
+### `FX-10` — Thẻ Bảo Tàng Hai Lớp & Âm Vang Lưu Luyến (Two-Layer Museum Card & Wistful Linger)
+- **Bản chất kỹ thuật:** Chuẩn hóa theo [`D-033`](../../../Decisions/D-033_trust-signals-and-c2pa.md) và [`Editorial-and-Trust.md §4`](Editorial-and-Trust.md#4-ch-9--năm-dấu-hiệu-tin-cậy-và-quy-tắc-c2pa). Giữ tĩnh trọn vẹn 4 giây cuối (`tail=4`). Phân tách 2 tầng thông tin:
+  1. Tầng dữ liệu bảo tàng: Tên hiện vật, chất liệu, kích thước, niên đại, bảo tàng lưu giữ & số định danh, bản quyền ảnh CC0.
+  2. Tầng ranh giới biên tập: "Nghiên cứu & biên tập: Objects of Asia", "Giọng đọc: AI", lời hứa kênh và tuyên ngôn biên tập.
+- **Cảm giác thị giác ("Wow"):** Khẳng định uy tín học thuật tối thượng, biến video thành một tư liệu bảo tàng số đáng tin cậy.
+- **Âm thanh phối hợp:** [`SFX-07_wistful-linger`](SFX/README.md) kéo dài 4 giây, để lại dư ba suy ngẫm sâu lắng sau khi video kết thúc.
+
+---
+
+## 3. Bảng Kiểm Bắt Buộc Khi Viết Kịch Bản Timeline (Timeline Writing Checklist)
+
+Trước khi kịch bản được gửi cho kiểm độc lập hoặc bắt đầu dựng bản mẫu (`segments.py`), người viết kịch bản và người dựng **bắt buộc phải đối chiếu và đánh dấu đạt** cho toàn bộ 8 tiêu chí kiểm tra dưới đây:
+
+| Mã | Hạng mục kiểm tra | Tiêu chuẩn đạt | Cách khắc phục nếu không đạt |
+| :--- | :--- | :--- | :--- |
+| **CK-01** | **Chống đóng băng khung hình** | Không có bất kỳ khoảng thời gian nào $\ge 3,0\text{ s}$ mà camera đứng yên 100% | Bổ sung chuyển động trôi chậm (`FX-01`), quét góc (`FX-02`) hoặc trượt thẻ (`FX-07`) |
+| **CK-02** | **Định danh hiệu ứng từng cảnh** | Cột "Hình và chữ" của mỗi cảnh `SC-n` trong kịch bản phải ghi rõ ít nhất một mã hiệu ứng (`[FX-01]` đến `[FX-10]`) | Thêm mã hiệu ứng kỹ thuật tương ứng vào bảng phân cảnh kịch bản |
+| **CK-03** | **Điểm nhấn kích thước vật lý** | Cảnh nhắc đến chiều cao/kích thước (thường là SC-3) bắt buộc có thước đo kỹ thuật (`FX-04`) | Thiết kế thước đo đồ họa hai bên hiện vật thay vì chỉ dùng dòng chữ đơn điệu |
+| **CK-04** | **Chi tiết đặc tả phải có rọi sáng** | Khi giọng đọc nhắc đến hoa văn/bộ phận cụ thể (lá sen, bàn tay, nụ sen, vòng cổ), phải bật tiêu điểm rọi sáng (`FX-03`) hoặc kính lúp (`FX-05`) | Thiết lập hàm `R.spot()` đúng tọa độ chi tiết và canh mốc giây theo SRT |
+| **CK-05** | **Bản đồ phải có chuyển động hành trình** | Khi chiếu bản đồ địa lý (SC-7), không để bản đồ đứng yên; phải có chuyển động camera hoặc tuyến hành trình phát sáng (`FX-08`) | Thiết lập camera trôi từ toàn cảnh bán đảo Đông Dương vào tọa độ phát hiện |
+| **CK-06** | **Cao trào cuối phải có thẻ tương tác** | Cảnh kết thúc (SC-8) từ mốc 80% thời lượng trở đi không được để ảnh tĩnh; phải có chuyển động nâng tầm và Thẻ câu hỏi cao trào (`FX-09`) | Thiết kế thẻ đồ họa trượt kính mờ cho câu hỏi suy ngẫm trước khi vào thẻ bảo tàng |
+| **CK-07** | **Khóa vùng thiêng bảo vệ (`CS-007`)** | Toàn bộ chữ, thước đo, thẻ trượt, kính lúp tuyệt đối không được chạm vào vùng mặt thiêng và vương miện (`BUDDHA.protect`) | Chạy lệnh `python segments.py check` để đảm bảo 0 vi phạm |
+| **CK-08** | **Đồng bộ âm thanh tiếng động** | Mỗi hiệu ứng thị giác (`FX-03`, `FX-04`, `FX-07`, `FX-09`, `FX-10`) phải được gán đúng mã âm thanh tương ứng (`SFX-01`..`SFX-08`) | Thêm `R.sound()` khớp đúng giây bắt đầu của hiệu ứng |
+
+---
+
+## 4. Bảng Tra Cứu Mã Hiệu Ứng Cho AMN-8
+
+| Cảnh | Nội dung kể | Hiệu ứng kỹ thuật bắt buộc (`FX`) | Âm thanh phối hợp (`SFX`) |
+| :--- | :--- | :--- | :--- |
+| **SC-1** (Hook) | Đặt câu hỏi vì sao Phật ngồi thiền đội vương miện | `FX-01` (Ken Burns trôi vào cận cảnh) + `FX-02` (Quét từ ngực lên vương miện) | `SFX-08` (chuông xoay Mật tông) |
+| **SC-2** (Context) | Đối lập tượng Mathura không vương miện | `FX-06` (Đối chiếu phong cách) + Lia xuống nếp áo tu giản dị | `SFX-01` (whoosh chuyển cảnh) |
+| **SC-3** (Surface) | Kích thước nhỏ bé 26,8 cm | `FX-04` (Thước đo kỹ thuật HUD hai bên hiện vật) + `FX-01` (Lùi nhẹ toàn cảnh) | `SFX-04` (tick thước đo) |
+| **SC-4** (Surface) | Vòm lá Bồ đề và nụ sen trong lòng tượng | `FX-03` (Rọi tiêu điểm sáng mềm vào bàn tay nâng nụ sen) | `SFX-02` (chime rọi sáng) |
+| **SC-5** (Insight) | Đức Phật cõi Báo thân & quyền uy tinh thần | `FX-02` (Lia chậm đa trục từ ngực lên đỉnh vương miện rực rỡ) | `SFX-08` (chuông xoay Mật tông) |
+| **SC-6** (Context) | Nghịch lý đền Angkor Wat Hindu vs Phật giáo | `FX-01` (Lia ngang toàn cảnh tháp đá) + `FX-07` (Thẻ phân kỳ lịch sử) | `SFX-01` (whoosh) |
+| **SC-7** (Context) | Nơi tìm thấy Nam Bộ & hành trình Paris - Cleveland | `FX-08` (Hành trình địa lý động) + `FX-02` (Quét từ bệ ngai sen lên toàn thân) | `SFX-04` (tick hành trình) |
+| **SC-8** (Climax) | Suy ngẫm lịch sử đức tin, cõi Báo thân, mời bình luận & kết | `FX-01` (Ken Burns thăng hoa) $\to$ `FX-09` (Thẻ câu hỏi cao trào tương tác) $\to$ `FX-10` (Thẻ bảo tàng 4s) | `SFX-08` + `SFX-05` (card) + `SFX-07` (linger) |

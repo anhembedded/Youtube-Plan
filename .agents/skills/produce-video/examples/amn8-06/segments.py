@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Edit of AMN-8 video 06, "Khám thờ Đức Phật đội vương miện / Altarpiece with Buddha Enthroned" (Cleveland 1942.149):
 CC0 photographs from The Cleveland Museum of Art, a CC0 Angkor Wat panorama, and a Natural Earth map.
+Visual & Motion Effects align with CH-15 (FX-01..FX-10), anti-freeze rule, and CS-007 sacred face protection.
 
 Usage (from the repository root):
   python3 .agents/skills/produce-video/examples/amn8-06/segments.py <out_dir> \
@@ -36,8 +37,11 @@ NOTE_Y = 1270
 
 # Camera boxes on BUDDHA (2479 x 3400)
 B_WIDE = R.wide(BUDDHA)                     # (1239.5, 1470.5, 4407)
+B_WIDE_IN = R.wide(BUDDHA, push=0.08)       # living camera micro-drift
 B_HEAD = (1240, 1750, 1400)                 # head, crown, necklace
 B_FACE = (1240, 1750, 1200)                 # close on face and crown
+B_CHEST = (1240, 2000, 1350)                # royal necklace and torso
+B_CROWN_TOP = (1240, 1500, 1100)            # ornate crown pinnacles
 B_LEAF = (1240, 650, 900)                   # Bodhi leaves at top of arch
 B_HANDS = (1240, 2450, 1100)                # hands in lap holding lotus bud
 B_BASE = (1240, 2850, 1300)                 # throne pedestal and patina
@@ -45,106 +49,91 @@ B_BASE = (1240, 2850, 1300)                 # throne pedestal and patina
 # Camera boxes on MATHURA (2720 x 3400)
 M_WIDE = R.wide(MATHURA)
 M_HEAD = (1370, 700, 1500)
+M_ROBE = (1370, 1000, 1450)
 
 # Camera boxes on ANGKOR panorama (13136 x 3904)
-# Crop top 55% (ancient stone towers only, no modern courtyard tourists)
 A_TOWER1 = (4500, 1100, 2000)
 A_TOWER2 = (8200, 1100, 2000)
 
-MAP_BOX = R.wide(MAP)
+# Map camera boxes (1080 x 1920)
+MAP_START = (540, 960, 1920)
+MAP_TRACK = (580, 1020, 1760)
 
 def go(img, keys, t): return R.rgba(R.move(img, keys, t))
 
-def sc1(vo, d):
-    K = [(0, B_WIDE), (2.5, B_HEAD), (d, B_HEAD)]
-    R.sound('bowl', 0.2, 3.5)
-    def f(t):
-        fr = go(BUDDHA, K, t)
-        R.put(fr, R.text(tr('WHY WEAR A CROWN?', 'VÌ SAO ĐỘI VƯƠNG MIỆN?'), 'title', cy=TITLE_Y), R.fade(t, 1.2, d + 1))
-        R.put(fr, R.text(tr('Real museum photograph · The Cleveland Museum of Art · 1942.149',
-                            'Ảnh bảo tàng thật · Bảo tàng Nghệ thuật Cleveland · 1942.149'), 'credit'), R.fade(t, 0.2, d + 1))
-        return fr
-    return f
+def _make_caliper_hud():
+    """FX-04: Measurement HUD scale calipers showing 26.8 cm / 10.5 in."""
+    L = Image.new('RGBA', (R.W, R.H), (0, 0, 0, 0)); dr = ImageDraw.Draw(L)
+    x = 880; y1, y2 = 360, 1280
+    dr.line([(x - 24, y1), (x + 24, y1)], fill=R.GOLD + (240,), width=3)
+    dr.line([(x - 24, y2), (x + 24, y2)], fill=R.GOLD + (240,), width=3)
+    dr.line([(x, y1), (x, y2)], fill=R.CARD_LINE + (200,), width=2)
+    by = (y1 + y2) // 2
+    dr.rounded_rectangle([x - 72, by - 55, x + 72, by + 55], radius=12, fill=(24, 28, 34, 230), outline=R.GOLD + (230,), width=2)
+    dr.text((x, by - 42), "26.8 CM", font=ImageFont.truetype(R.BOLD(), 28), fill=R.GOLD + (255,), anchor='mt')
+    dr.text((x, by - 6), "10.5 IN", font=ImageFont.truetype(R.REG(), 22), fill=R.CARD + (230,), anchor='mt')
+    dr.text((x, by + 22), "H", font=ImageFont.truetype(R.REG(), 18), fill=R.WHITE + (180,), anchor='mt')
+    L.info["bbox"] = R._ink(L)
+    return L
+CALIPER_HUD = _make_caliper_hud()
 
-def sc2(vo, d):
-    t_robe = R.at(vo, d, tr('historical Buddha', 'Đức Phật lịch sử'))
-    K = [(0, M_WIDE), (t_robe - 0.2, M_HEAD), (d, M_HEAD)]
-    R.sound('whoosh', 0.2, 1.2)
-    def f(t):
-        fr = go(MATHURA, K, t)
-        R.put(fr, R.text(SRC_04, 'credit'), R.fade(t, 0.2, d + 1))
-        R.put(fr, R.text(tr('NORTHERN INDIA · C. 120 CE · NO CROWN', 'MIỀN BẮC ẤN ĐỘ · KHOẢNG NĂM 120 SCN · KHÔNG VƯƠNG MIỆN'), 'note', cy=NOTE_Y, size=38), R.fade(t, t_robe, d + 1))
-        return fr
-    return f
+def _make_climax_card():
+    """FX-09: Climax interactive question card with blurred altarpiece background."""
+    bg_crop = BUDDHA.crop((500, 1000, 2000, 2500)).resize((R.W, R.H)).filter(ImageFilter.GaussianBlur(35))
+    dark = Image.new('RGBA', (R.W, R.H), (10, 14, 18, 195))
+    L = bg_crop.convert('RGBA'); L.alpha_composite(dark)
+    dr = ImageDraw.Draw(L)
+    box = [90, 460, 990, 1180]
+    dr.rounded_rectangle(box, radius=24, fill=(20, 24, 30, 235), outline=R.CARD_LINE + (220,), width=3)
+    c_len = 24
+    for cx, cy in [(90, 460), (990, 460), (90, 1180), (990, 1180)]:
+        dx = 1 if cx == 90 else -1
+        dy = 1 if cy == 460 else -1
+        dr.line([(cx, cy + dy * 4), (cx, cy + dy * c_len)], fill=R.GOLD + (255,), width=4)
+        dr.line([(cx + dx * 4, cy), (cx + dx * c_len, cy)], fill=R.GOLD + (255,), width=4)
+    if VI:
+        dr.text((540, 495), "CÕI BÁO THÂN · SAMBHOGAKĀYA", font=ImageFont.truetype(R.BOLD(), 32), fill=R.GOLD + (255,), anchor='mt')
+        dr.line([(180, 545), (900, 545)], fill=R.CARD_LINE + (160,), width=2)
+        dr.text((540, 580), "BẠN ĐÃ TỪNG NGHE VỀ", font=ImageFont.truetype(R.BOLD(), 48), fill=R.WHITE + (255,), anchor='mt')
+        dr.text((540, 645), "HÌNH TƯỢNG NÀY CHƯA?", font=ImageFont.truetype(R.BOLD(), 48), fill=R.GOLD + (255,), anchor='mt')
+        dr.text((540, 740), "Nếu biết thêm về Đức Phật cõi Báo thân,", font=ImageFont.truetype(R.REG(), 34), fill=R.CARD + (240,), anchor='mt')
+        dr.text((540, 790), "hãy chia sẻ cùng chúng tôi trong phần bình luận.", font=ImageFont.truetype(R.REG(), 34), fill=R.CARD + (240,), anchor='mt')
+        dr.line([(280, 860), (800, 860)], fill=R.CARD_LINE + (120,), width=1)
+        dr.text((540, 890), "Khám thờ Phật ngự trên ngai · Cleveland 1942.149", font=ImageFont.truetype(R.REG(), 28), fill=R.CARD_LINE + (220,), anchor='mt')
+        dr.text((540, 935), "Nghệ thuật Phật giáo Mật tông Angkor · Giữa TK 12", font=ImageFont.truetype(R.REG(), 26), fill=R.WHITE + (180,), anchor='mt')
+    else:
+        dr.text((540, 495), "TRANSCENDENT BUDDHA · SAMBHOGAKĀYA", font=ImageFont.truetype(R.BOLD(), 30), fill=R.GOLD + (255,), anchor='mt')
+        dr.line([(180, 545), (900, 545)], fill=R.CARD_LINE + (160,), width=2)
+        dr.text((540, 580), "HAVE YOU EVER HEARD OF", font=ImageFont.truetype(R.BOLD(), 46), fill=R.WHITE + (255,), anchor='mt')
+        dr.text((540, 645), "A TRANSCENDENT BUDDHA?", font=ImageFont.truetype(R.BOLD(), 46), fill=R.GOLD + (255,), anchor='mt')
+        dr.text((540, 740), "If you know more about this iconography,", font=ImageFont.truetype(R.REG(), 34), fill=R.CARD + (240,), anchor='mt')
+        dr.text((540, 790), "share your thoughts with us in the comments.", font=ImageFont.truetype(R.REG(), 34), fill=R.CARD + (240,), anchor='mt')
+        dr.line([(280, 860), (800, 860)], fill=R.CARD_LINE + (120,), width=1)
+        dr.text((540, 890), "Altarpiece with Buddha Enthroned · Cleveland 1942.149", font=ImageFont.truetype(R.REG(), 28), fill=R.CARD_LINE + (220,), anchor='mt')
+        dr.text((540, 935), "Khmer Tantric Buddhist Art · Mid-1100s", font=ImageFont.truetype(R.REG(), 26), fill=R.WHITE + (180,), anchor='mt')
+    return L
+CLIMAX_CARD = _make_climax_card()
 
-def sc3(vo, d):
-    K = [(0, B_HEAD), (2.0, B_WIDE), (d, B_WIDE)]
-    R.sound('whoosh', 0.1, 1.2)
-    def f(t):
-        fr = go(BUDDHA, K, t)
-        R.put(fr, R.text(SRC_01, 'credit'), R.fade(t, 0.2, d + 1))
-        R.put(fr, R.text(tr('OVERALL HEIGHT: 26.8 CM', 'CHIỀU CAO TỔNG THỂ: 26,8 CM'), 'note', cy=NOTE_Y, size=40), R.fade(t, 1.5, d + 1))
-        return fr
-    return f
-
-def sc4(vo, d):
-    t_lap = R.at(vo, d, tr('In his lap', 'Trong lòng tượng'))
-    R.sound('bowl', 0.2, 3.5); R.sound('chime', max(0.5, t_lap - 0.2))
-    def f(t):
-        fr = R.crossfade(lambda tt: go(BUDDHA, [(0, B_LEAF), (t_lap, B_LEAF)], tt),
-                         lambda tt: go(BUDDHA, [(t_lap - 0.4, B_HANDS), (d, B_HANDS)], tt),
-                         t, t_lap - 0.4, 0.5)
-        R.put(fr, R.text(SRC_01, 'credit'), R.fade(t, 0.2, d + 1))
-        R.put(fr, R.text(tr('BODHI TREE', 'CÂY BỒ ĐỀ'), 'note', cy=NOTE_Y, size=40), R.fade(t, 0.4, t_lap - 0.5, 0.3))
-        R.put(fr, R.text(tr('INTERPRETED AS A LOTUS BUD', 'ĐƯỢC LÝ GIẢI LÀ NỤ SEN'), 'note', cy=NOTE_Y, size=38), R.fade(t, t_lap, d + 1, 0.3))
-        return fr
-    return f
-
-def sc5(vo, d):
-    t_sp = R.at(vo, d, tr('spiritual sovereignty', 'quyền uy tinh thần'))
-    K = [(0, B_HEAD), (2.0, B_FACE), (d, B_FACE)]
-    R.sound('bowl', 0.2, 3.5)
-    def f(t):
-        fr = go(BUDDHA, K, t)
-        R.put(fr, R.text(SRC_01, 'credit'), R.fade(t, 0.2, d + 1))
-        R.put(fr, R.text(tr('TRANSCENDENT BUDDHA', 'ĐỨC PHẬT CÕI BÁO THÂN'), 'note', cy=NOTE_Y, size=40), R.fade(t, 0.4, t_sp - 0.3))
-        R.put(fr, R.text(tr('SPIRITUAL SOVEREIGNTY', 'QUYỀN UY TINH THẦN'), 'note', cy=NOTE_Y, size=40), R.fade(t, t_sp, d + 1))
-        return fr
-    return f
-
-def sc6(vo, d):
-    t_jay = R.at(vo, d, tr('Jayavarman', 'Jayavarman'))
-    t_tan = R.at(vo, d, tr('Tantric Buddhism', 'Phật giáo Mật tông'))
-    Ka1 = [(0, A_TOWER1), (t_tan - 0.4, A_TOWER2)]
-    Kb = [(t_tan - 0.5, B_WIDE), (d, B_HEAD)]
-    R.sound('whoosh', 0.2, 1.5); R.sound('bowl', t_tan, 3.5)
-    def f(t):
-        fr = R.crossfade(lambda tt: go(ANGKOR, Ka1, tt), lambda tt: go(BUDDHA, Kb, tt), t, t_tan - 0.4, 0.6)
-        if t < t_tan - 0.4:
-            R.put(fr, R.text(SRC_06, 'credit'), R.fade(t, 0.2, t_tan - 0.5))
-            R.put(fr, R.text(tr('MID-1100s · SURYAVARMAN II (VISHNU)', 'GIỮA TK 12 · SURYAVARMAN II (VISHNU)'), 'note', cy=NOTE_Y, size=38), R.fade(t, 0.4, t_jay - 0.3))
-            R.put(fr, R.text(tr('LATE-1100s · JAYAVARMAN VII (BUDDHISM)', 'CUỐI TK 12 · JAYAVARMAN VII (PHẬT GIÁO)'), 'note', cy=NOTE_Y, size=38), R.fade(t, t_jay, t_tan - 0.5))
-        else:
-            R.put(fr, R.text(SRC_01, 'credit'), R.fade(t, t_tan, d + 1))
-            R.put(fr, R.text(tr('TANTRIC BUDDHIST ROOTS', 'MẬT TÔNG TRONG THẾ GIỚI KHMER'), 'note', cy=NOTE_Y, size=38), R.fade(t, t_tan + 0.2, d + 1))
-        return fr
-    return f
-
-def sc7(vo, d):
-    t_rec = R.at(vo, d, tr('Paris collection', 'Paris'))
-    Km = [(0, MAP_BOX), (t_rec, MAP_BOX)]
-    Kb = [(t_rec - 0.4, B_WIDE), (d, B_WIDE)]
-    R.sound('tick', 0.5); R.sound('whoosh', max(0.5, t_rec - 0.3), 1.2)
-    def f(t):
-        fr = R.crossfade(lambda tt: go(MAP, Km, tt), lambda tt: go(BUDDHA, Kb, tt), t, t_rec - 0.4, 0.6)
-        if t < t_rec - 0.4:
-            R.put(fr, R.text(SRC_MAP, 'credit'), R.fade(t, 0.2, t_rec - 0.5))
-            R.put(fr, R.text(tr('KHMER ART · FOUND IN SOUTHERN VIETNAM', 'NGHỆ THUẬT KHMER · TÌM THẤY TẠI NAM BỘ, VIỆT NAM'), 'note', cy=NOTE_Y, size=36), R.fade(t, 0.4, t_rec - 0.5))
-        else:
-            R.put(fr, R.text(SRC_01, 'credit'), R.fade(t, t_rec, d + 1))
-            R.put(fr, R.text(tr('BIÊN HÒA (C. 1898 / 1919) → PARIS → CLEVELAND (1942)', 'BIÊN HÒA (KHOẢNG 1898 / 1919) → PARIS → CLEVELAND (1942)'), 'note', cy=NOTE_Y, size=34), R.fade(t, t_rec + 0.2, d + 1))
-        return fr
-    return f
+def _make_top_badge():
+    """FX-07: Official channel signature card."""
+    L = Image.new('RGBA', (R.W, R.H), (0, 0, 0, 0)); dr = ImageDraw.Draw(L)
+    box = [130, 360, 950, 680]
+    dr.rounded_rectangle(box, radius=18, fill=(20, 24, 30, 230), outline=R.CARD_LINE + (220,), width=2)
+    if VI:
+        dr.text((540, 385), "OBJECTS OF ASIA", font=ImageFont.truetype(R.BOLD(), 38), fill=R.GOLD + (255,), anchor='mt')
+        dr.line([(240, 435), (840, 435)], fill=R.CARD_LINE + (160,), width=1)
+        dr.text((540, 455), "Mỗi cổ vật, một điều ít ai để ý.", font=ImageFont.truetype(R.REG(), 32), fill=R.WHITE + (255,), anchor='mt')
+        dr.text((540, 510), "Follow để khám phá câu chuyện tiếp theo", font=ImageFont.truetype(R.BOLD(), 30), fill=R.GOLD + (255,), anchor='mt')
+        dr.text((540, 565), "YouTube Shorts · Facebook Reels", font=ImageFont.truetype(R.REG(), 24), fill=R.CARD + (200,), anchor='mt')
+    else:
+        dr.text((540, 385), "OBJECTS OF ASIA", font=ImageFont.truetype(R.BOLD(), 38), fill=R.GOLD + (255,), anchor='mt')
+        dr.line([(240, 435), (840, 435)], fill=R.CARD_LINE + (160,), width=1)
+        dr.text((540, 455), "Every object, a detail rarely noticed.", font=ImageFont.truetype(R.REG(), 32), fill=R.WHITE + (255,), anchor='mt')
+        dr.text((540, 510), "Follow to discover the next story", font=ImageFont.truetype(R.BOLD(), 30), fill=R.GOLD + (255,), anchor='mt')
+        dr.text((540, 565), "YouTube Shorts · Facebook Reels", font=ImageFont.truetype(R.REG(), 24), fill=R.CARD + (200,), anchor='mt')
+    L.info["bbox"] = R._ink(L)
+    return L
+TOP_BADGE = _make_top_badge()
 
 def _end_card():
     """CH-9 / D-033 / CH-13: Two-layer object card + channel promise + follow line."""
@@ -181,15 +170,137 @@ def _end_card():
     return L
 END_CARD = _end_card()
 
-def sc8(vo, d):
-    t_card = d - 4.0
-    K = [(0, B_WIDE), (d, B_WIDE)]
-    R.sound('card', max(0.5, t_card - 0.1)); R.sound('linger', t_card, 4.0)
+def sc1(vo, d):
+    # FX-01 Continuous Ken Burns push + FX-02 tilt reveal to crown crest
+    K = [(0, B_WIDE), (2.5, B_HEAD), (d, B_FACE)]
+    R.sound('bowl', 0.2, 3.5)
     def f(t):
-        fr = R.crossfade(lambda tt: go(BUDDHA, K, tt), lambda tt: END_CARD.copy(), t, t_card - 0.3, 0.5)
-        if t < t_card - 0.3:
-            R.put(fr, R.text(SRC_01, 'credit'), R.fade(t, 0.2, t_card - 0.2))
+        fr = go(BUDDHA, K, t)
+        R.put(fr, R.text(tr('WHY WEAR A CROWN?', 'VÌ SAO ĐỘI VƯƠNG MIỆN?'), 'title', cy=TITLE_Y), R.fade(t, 1.2, d + 1))
+        R.put(fr, R.text(tr('Real museum photograph · The Cleveland Museum of Art · 1942.149',
+                            'Ảnh bảo tàng thật · Bảo tàng Nghệ thuật Cleveland · 1942.149'), 'credit'), R.fade(t, 0.2, d + 1))
         return fr
+    return f
+
+def sc2(vo, d):
+    # FX-06 Comparative style + FX-01 continuous micro-push on Mathura head
+    t_robe = R.at(vo, d, tr('historical Buddha', 'Đức Phật lịch sử'))
+    K = [(0, M_WIDE), (t_robe - 0.2, M_HEAD), (d, (1370, 700, 1360))]
+    R.sound('whoosh', 0.2, 1.2)
+    def f(t):
+        fr = go(MATHURA, K, t)
+        R.put(fr, R.text(SRC_04, 'credit'), R.fade(t, 0.2, d + 1))
+        R.put(fr, R.text(tr('NORTHERN INDIA · C. 120 CE · NO CROWN', 'MIỀN BẮC ẤN ĐỘ · KHOẢNG NĂM 120 SCN · KHÔNG VƯƠNG MIỆN'), 'note', cy=NOTE_Y, size=38), R.fade(t, t_robe, d + 1))
+        return fr
+    return f
+
+def sc3(vo, d):
+    # FX-01 Living pull-back + FX-04 Precision measurement HUD scale calipers
+    K = [(0, B_HEAD), (2.5, B_WIDE), (d, B_WIDE_IN)]
+    R.sound('whoosh', 0.1, 1.2); R.sound('tick', 1.8)
+    def f(t):
+        fr = go(BUDDHA, K, t)
+        R.put(fr, R.text(SRC_01, 'credit'), R.fade(t, 0.2, d + 1))
+        R.put(fr, CALIPER_HUD, R.fade(t, 1.8, d + 1))
+        R.put(fr, R.text(tr('OVERALL HEIGHT: 26.8 CM', 'CHIỀU CAO TỔNG THỂ: 26,8 CM'), 'note', cy=NOTE_Y, size=40), R.fade(t, 1.5, d + 1))
+        return fr
+    return f
+
+def sc4(vo, d):
+    # FX-02 tilt from Bodhi arch + FX-03 dynamic spotlight on meditating hands holding lotus bud
+    t_lap = R.at(vo, d, tr('In his lap', 'Trong lòng tượng'))
+    Ka = [(0, B_LEAF), (t_lap, (1240, 850, 1000))]
+    Kb = [(t_lap - 0.4, B_HANDS), (d, (1240, 2400, 1000))]
+    R.sound('bowl', 0.2, 3.5); R.sound('chime', max(0.5, t_lap - 0.2))
+    def f(t):
+        fr = R.crossfade(lambda tt: go(BUDDHA, Ka, tt), lambda tt: go(BUDDHA, Kb, tt), t, t_lap - 0.4, 0.5)
+        if t >= t_lap - 0.2:
+            fr = R.spot(fr, (1040, 2250, 1440, 2600), R.fade(t, t_lap, d + 1, 0.4), dim=0.65)
+        R.put(fr, R.text(SRC_01, 'credit'), R.fade(t, 0.2, d + 1))
+        R.put(fr, R.text(tr('BODHI TREE', 'CÂY BỒ ĐỀ'), 'note', cy=NOTE_Y, size=40), R.fade(t, 0.4, t_lap - 0.5, 0.3))
+        R.put(fr, R.text(tr('INTERPRETED AS A LOTUS BUD', 'ĐƯỢC LÝ GIẢI LÀ NỤ SEN'), 'note', cy=NOTE_Y, size=38), R.fade(t, t_lap, d + 1, 0.3))
+        return fr
+    return f
+
+def sc5(vo, d):
+    # FX-02 Continuous Ken Burns push into crowned face & regalia: 1400 -> 1200 -> 1080
+    t_sp = R.at(vo, d, tr('spiritual sovereignty', 'quyền uy tinh thần'))
+    K = [(0, B_HEAD), (2.0, B_FACE), (d, (1240, 1750, 1080))]
+    R.sound('bowl', 0.2, 3.5)
+    def f(t):
+        fr = go(BUDDHA, K, t)
+        R.put(fr, R.text(SRC_01, 'credit'), R.fade(t, 0.2, d + 1))
+        R.put(fr, R.text(tr('TRANSCENDENT BUDDHA', 'ĐỨC PHẬT CÕI BÁO THÂN'), 'note', cy=NOTE_Y, size=40), R.fade(t, 0.4, t_sp - 0.3))
+        R.put(fr, R.text(tr('SPIRITUAL SOVEREIGNTY', 'QUYỀN UY TINH THẦN'), 'note', cy=NOTE_Y, size=40), R.fade(t, t_sp, d + 1))
+        return fr
+    return f
+
+def sc6(vo, d):
+    # FX-01 Angkor stone tower pan + FX-07 historical paradox cards + dissolve into BUDDHA
+    t_jay = R.at(vo, d, tr('Jayavarman', 'Jayavarman'))
+    t_tan = R.at(vo, d, tr('Tantric Buddhism', 'Phật giáo Mật tông'))
+    Ka1 = [(0, A_TOWER1), (t_tan - 0.4, A_TOWER2)]
+    Kb = [(t_tan - 0.5, B_WIDE), (d, B_HEAD)]
+    R.sound('whoosh', 0.2, 1.5); R.sound('bowl', t_tan, 3.5)
+    def f(t):
+        fr = R.crossfade(lambda tt: go(ANGKOR, Ka1, tt), lambda tt: go(BUDDHA, Kb, tt), t, t_tan - 0.4, 0.6)
+        if t < t_tan - 0.4:
+            R.put(fr, R.text(SRC_06, 'credit'), R.fade(t, 0.2, t_tan - 0.5))
+            R.put(fr, R.text(tr('MID-1100s · SURYAVARMAN II (VISHNU)', 'GIỮA TK 12 · SURYAVARMAN II (VISHNU)'), 'note', cy=NOTE_Y, size=38), R.fade(t, 0.4, t_jay - 0.3))
+            R.put(fr, R.text(tr('LATE-1100s · JAYAVARMAN VII (BUDDHISM)', 'CUỐI TK 12 · JAYAVARMAN VII (PHẬT GIÁO)'), 'note', cy=NOTE_Y, size=38), R.fade(t, t_jay, t_tan - 0.5))
+        else:
+            R.put(fr, R.text(SRC_01, 'credit'), R.fade(t, t_tan, d + 1))
+            R.put(fr, R.text(tr('TANTRIC BUDDHIST ROOTS', 'MẬT TÔNG TRONG THẾ GIỚI KHMER'), 'note', cy=NOTE_Y, size=38), R.fade(t, t_tan + 0.2, d + 1))
+        return fr
+    return f
+
+def sc7(vo, d):
+    # FX-08 Dynamic geographic tracking + FX-01 living camera drift on BUDDHA
+    t_rec = R.at(vo, d, tr('Paris collection', 'Paris'))
+    Km = [(0, MAP_START), (t_rec, MAP_TRACK)]
+    Kb = [(t_rec - 0.4, B_WIDE), (d, B_WIDE_IN)]
+    R.sound('tick', 0.5); R.sound('whoosh', max(0.5, t_rec - 0.3), 1.2)
+    def f(t):
+        fr = R.crossfade(lambda tt: go(MAP, Km, tt), lambda tt: go(BUDDHA, Kb, tt), t, t_rec - 0.4, 0.6)
+        if t < t_rec - 0.4:
+            R.put(fr, R.text(SRC_MAP, 'credit'), R.fade(t, 0.2, t_rec - 0.5))
+            R.put(fr, R.text(tr('KHMER ART · FOUND IN SOUTHERN VIETNAM', 'NGHỆ THUẬT KHMER · TÌM THẤY TẠI NAM BỘ, VIỆT NAM'), 'note', cy=NOTE_Y, size=36), R.fade(t, 0.4, t_rec - 0.5))
+        else:
+            R.put(fr, R.text(SRC_01, 'credit'), R.fade(t, t_rec, d + 1))
+            R.put(fr, R.text(tr('BIÊN HÒA (C. 1898 / 1919) → PARIS → CLEVELAND (1942)', 'BIÊN HÒA (KHOẢNG 1898 / 1919) → PARIS → CLEVELAND (1942)'), 'note', cy=NOTE_Y, size=34), R.fade(t, t_rec + 0.2, d + 1))
+        return fr
+    return f
+
+def sc8(vo, d):
+    # Grand Climax (FX-01 slow awe push -> FX-09 Climax Question Card -> FX-07 Channel Signature -> FX-10 4s Museum Card)
+    t_qcard = R.at(vo, d, tr('Have you ever heard', 'Bạn đã từng nghe'))
+    t_badge = R.at(vo, d, 'Objects of Asia')
+    t_card = d - 4.0
+    
+    Ka = [(0, B_WIDE), (t_qcard, B_HEAD)]
+    Kb = [(t_badge - 0.4, B_WIDE), (t_card, B_WIDE_IN)]
+    
+    R.sound('bowl', 0.2, 3.5)
+    R.sound('card', max(0.5, t_qcard - 0.1)); R.sound('chime', t_qcard + 0.3)
+    R.sound('card', max(0.5, t_card - 0.1)); R.sound('linger', t_card, 4.0)
+    
+    def f(t):
+        if t < t_qcard - 0.4:
+            fr = go(BUDDHA, Ka, t)
+            R.put(fr, R.text(SRC_01, 'credit'), R.fade(t, 0.2, t_qcard - 0.5))
+            R.put(fr, R.text(tr('TRANSCENDENT BUDDHA', 'ĐỨC PHẬT CÕI BÁO THÂN'), 'note', cy=NOTE_Y, size=38), R.fade(t, 0.4, t_qcard - 0.5))
+            return fr
+        elif t < t_badge - 0.4:
+            fr = R.crossfade(lambda tt: go(BUDDHA, Ka, tt), lambda tt: CLIMAX_CARD.copy(), t, t_qcard - 0.4, 0.5)
+            return fr
+        elif t < t_card - 0.4:
+            fr = R.crossfade(lambda tt: CLIMAX_CARD.copy(), lambda tt: go(BUDDHA, Kb, tt), t, t_badge - 0.4, 0.5)
+            R.put(fr, TOP_BADGE, R.fade(t, t_badge + 0.2, t_card - 0.2))
+            R.put(fr, R.text(SRC_01, 'credit'), R.fade(t, t_badge + 0.2, t_card - 0.2))
+            return fr
+        else:
+            fr = R.crossfade(lambda tt: go(BUDDHA, Kb, tt), lambda tt: END_CARD.copy(), t, t_card - 0.4, 0.5)
+            return fr
     return f
 
 SEGMENTS = {

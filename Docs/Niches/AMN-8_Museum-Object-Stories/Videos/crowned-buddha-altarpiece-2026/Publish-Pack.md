@@ -123,3 +123,4 @@ Spotted an error? Reply here — we correct it and note the change.
 
 ## 3. Sau khi đăng xong
 1. Chụp màn hình hoặc dán link bài đăng và báo **số phút thực tế owner đã dùng để đăng** cho trợ lý ghi vào `[Results.md](Results.md)` (`KPI-7`, `D-032`).
+
