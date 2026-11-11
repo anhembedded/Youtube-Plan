@@ -334,8 +334,8 @@ def sc6(vo, d):
 
 def sc7(vo, d):
     # FX-08 Upgraded dynamic map + Provenance journey
-    # Map shows for 0..3.6s while discussing discovery near Ho Chi Minh City, far from Angkor
-    t_prov = 3.6
+    # Map shows for 0..5.5s (1:19.4 to 1:24.9) covering full context of discovery near Ho Chi Minh City, far from Angkor
+    t_prov = 5.5
     Km = [(0, MAP_START), (t_prov, MAP_TRACK)]
     Kb = [(t_prov - 0.4, B_WIDE), (d, B_WIDE_IN)]
     R.sound('tick', 0.5); R.sound('whoosh', t_prov - 0.3, 1.2)
@@ -346,12 +346,12 @@ def sc7(vo, d):
                                 'NGHỆ THUẬT KHMER · TÌM THẤY TẠI NAM BỘ (GẦN TP.HCM)'), 'note', cy=NOTE_Y, size=34), R.fade(t, 0.3, t_prov - 0.5))
         else:
             R.put(fr, R.text(SRC_01, 'credit'), R.fade(t, t_prov, d + 1))
-            if t < 9.2:
+            if t < 9.6:
                 R.put(fr, R.text(tr('BIÊN HÒA (C. 1898 / 1919) → PARIS → CLEVELAND (1942)',
-                                    'BIÊN HÒA (KHOẢNG 1898 / 1919) → PARIS → CLEVELAND (1942)'), 'note', cy=NOTE_Y, size=34), R.fade(t, t_prov + 0.2, 9.2))
+                                    'BIÊN HÒA (KHOẢNG 1898 / 1919) → PARIS → CLEVELAND (1942)'), 'note', cy=NOTE_Y, size=34), R.fade(t, t_prov + 0.2, 9.6))
             else:
                 R.put(fr, R.text(tr('ARTISAN IDENTITY: REMAINS UNKNOWN TO THIS DAY',
-                                    'NGHỆ NHÂN ĐÚC TƯỢNG: ĐẾN NAY VẪN CHƯA RÕ DANH TÍNH'), 'note', cy=NOTE_Y, size=34), R.fade(t, 9.2, d + 1))
+                                    'NGHỆ NHÂN ĐÚC TƯỢNG: ĐẾN NAY VẪN CHƯA RÕ DANH TÍNH'), 'note', cy=NOTE_Y, size=34), R.fade(t, 9.6, d + 1))
         return fr
     return f
 
