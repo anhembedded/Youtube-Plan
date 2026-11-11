@@ -1,0 +1,8 @@
+# Nguồn riêng của video 05 (Một cái hầm ở Đức Phổ)
+
+Nguồn chỉ dùng cho video này, kể cả tài liệu owner lưu (thư mục `evidence/`, ảnh ở `images/`). Nguồn dùng chung cả dự án nằm ở [Docs/README.md §7](../../../../README.md#7-source-register); nguồn của ngách ở [Sources.md](../../Sources.md) (SRC-305 đến SRC-312 cũng dùng cho video này); mã SRC dùng chung một dãy số.
+
+| Nguồn | Nội dung | Loại | Ngày |
+| :--- | :--- | :--- | :--- |
+| SRC-313 | Trang catalog gốc của NARA, NAID 530613 (`111-C-CC39781`), Record Group 111, series "Photographs of American Military Activities": ảnh sản xuất 24/04/1967; chú thích: chiến dịch "Oregon", một trung đội Troop B, 1st Reconnaissance Squadron, 9th Cavalry, 1st Cavalry Division, cách Đức Phổ 3 km về phía tây, một lính bộ binh được thả xuống hầm; trang ghi "Access: Unrestricted, Use: Unrestricted"; file ảnh NARA cho tải là `36-2861a.gif`, 600 × 600 px; trang lưu ở `evidence/NARA-530613.html`, ảnh ở `images/VA-01_NARA-530613_tunnel-lowering.gif` | Catalog chính thức của cơ quan lưu trữ chính phủ Mỹ, owner lưu | Lưu 2026-11-11 |
+| SRC-314 | Trang catalog gốc của NARA, NAID 17331470 (`111-CC-44327`): ảnh sản xuất 26/10/1967; chú thích gốc: lính của Co D, 2nd Bn, 35th Inf, 3rd Bde, 4th Inf Div "come out of a Viet Cong cave" trong một cuộc lục soát một ngày, 8 km phía tây Đức Phổ; ghi chú chung: lính đi đầu theo chú thích là Stadig, nhưng người chụp sau xác định là Larry W. Bass; người chụp Robert C. Lafoon; "Access: Unrestricted, Use: Unrestricted"; file ảnh `111-CC-44327.jpg` 4.022 × 6.000 px (khung dọc); trang lưu ở `evidence/NARA-17331470.html`, ảnh ở `images/VA-02_NARA-17331470_trail-patrol.jpg` | Catalog chính thức của cơ quan lưu trữ chính phủ Mỹ, owner lưu | Lưu 2026-11-11 |

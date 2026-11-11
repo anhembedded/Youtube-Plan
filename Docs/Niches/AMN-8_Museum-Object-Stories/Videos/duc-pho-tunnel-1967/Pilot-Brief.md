@@ -2,13 +2,13 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.1 (2026-11-11) |
-| Status | Draft: chưa có kịch bản; còn chờ trang catalog gốc của NARA cho hai ảnh |
+| Version | 0.2 (2026-11-11): đã đối chiếu catalog NARA, sửa mô tả ảnh 2 · 0.1 (2026-11-11) |
+| Status | Draft: chưa có kịch bản; quyền ảnh đã đối chiếu ở catalog gốc (SRC-313, SRC-314); còn chờ quyết định về ảnh 2 |
 | Task | Video 05 của [AMN-8](../../Niche.md), nhịp D-038; [D-051](../../../../Decisions/D-051_amn8-public-domain-archive-for-vietnam-wartime.md) (nguồn hình miền công cộng), [D-052](../../../../Decisions/D-052_amn8-video05-duc-pho-tunnel.md); nhóm **không** lời mời ([D-049](../../../../Decisions/D-049_amn8-cta-ab-test.md)) |
-| Subject | Hầm ở Đức Phổ (Quảng Ngãi): ảnh Signal Corps 24/04/1967 (NAID 530613, lính được thả xuống hầm), ảnh 26/10/1967 (NAID 17331470, lính ra khỏi hầm), bài báo Sài Gòn Giải Phóng về hầm rừng Sầu Đâu (xã Phổ Minh, đào 1945–1950) |
+| Subject | Hầm ở Đức Phổ (Quảng Ngãi): ảnh Signal Corps 24/04/1967 (NAID 530613, lính được thả xuống hầm), ảnh 26/10/1967 (NAID 17331470, bốn lính đi trên lối mòn; chú thích nói họ vừa ra khỏi một hầm, nhưng trong ảnh không thấy miệng hầm), bài báo Sài Gòn Giải Phóng về hầm rừng Sầu Đâu (xã Phổ Minh, đào 1945–1950) |
 | Next step | Dữ kiện F-n và kịch bản S-2; owner duyệt kịch bản ([Video-Workflow](../../Workflow/Video-Workflow.md) bước 2 đến 4) |
 
-**Tư liệu của video này (không phải hiện vật bảo tàng):** hai ảnh màu của Signal Corps (Quân đoàn Thông tin Hoa Kỳ) trang DocsTeach của Cục Lưu trữ Quốc gia Mỹ, mỗi trang ghi "Public Domain" ([SRC-307](../../Sources.md), [SRC-312](../../Sources.md)); nguồn chữ phía Việt là bài báo [SRC-311](../../Sources.md) và, cho số đo tham chiếu của địa đạo nói chung, trang UNESCO ([SRC-310](../../Sources.md)). Hầm trong hai ảnh **không** được xác định là hầm Sầu Đâu: video chỉ nói "hầm ở Đức Phổ" (S1b §5.4).
+**Tư liệu của video này (không phải hiện vật bảo tàng):** hai ảnh màu của Signal Corps (Quân đoàn Thông tin Hoa Kỳ), mỗi trang catalog gốc của Cục Lưu trữ Quốc gia Mỹ ghi "Use: Unrestricted" ([SRC-313](Sources.md), [SRC-314](Sources.md); thêm [SRC-307](../../Sources.md), [SRC-312](../../Sources.md)); nguồn chữ phía Việt là bài báo [SRC-311](../../Sources.md) và, cho số đo tham chiếu của địa đạo nói chung, trang UNESCO ([SRC-310](../../Sources.md)). Hầm trong hai ảnh **không** được xác định là hầm Sầu Đâu: video chỉ nói "hầm ở Đức Phổ" (S1b §5.4).
 
 ## At a glance
 | | |
@@ -111,7 +111,10 @@ Trạng thái: Met, Partly, Not yet, Waiting. Tách **1.1. Quy tắc cố địn
 | AC6 | Như O5 | Như O5 | Cả loạt thử |
 
 ## 3. Open points
-- **Quyền ảnh:** mới đọc trang giáo dục DocsTeach (SRC-307, SRC-312); `TODO → De-risk phase`: đối chiếu trang catalog gốc của NARA cho NAID 530613 và 17331470 (owner có thể dán trang, vì catalog chặn truy cập tự động).
+- **Quyền ảnh (2026-11-11):** catalog gốc của NARA ghi "Use: Unrestricted" cho cả hai ảnh (SRC-313, SRC-314); ảnh do quân đội Mỹ chụp trong công vụ (người chụp ảnh 2: Robert C. Lafoon), thuộc diện 17 U.S.C. §105 (SRC-305).
+- **Ảnh 1 (NAID 530613):** đúng cảnh hứa (lính được thả xuống hầm), nhưng file NARA cho tải chỉ 600 × 600 px, dưới ngưỡng 1.000 px của D-051 (PB-27): chỉ làm cảnh phụ ngắn hoặc cần bản lớn hơn (`TODO → De-risk phase`: hỏi NARA hoặc tìm bản TIFF).
+- **Ảnh 2 (NAID 17331470):** 4.022 × 6.000 px, rất nét, khung dọc đúng, nhưng **không thấy miệng hầm**: bốn lính đi trên lối mòn; chú thích của NARA nói họ vừa ra khỏi một hầm, và kịch bản chỉ được nói điều đó kèm "the National Archives caption says". Không dùng làm "ảnh ra khỏi hầm". Lính đi đầu: theo chú thích là Stadig, người chụp sau xác định là Bass; kịch bản không nêu tên riêng của lính (PB-29).
+- **Hệ quả:** thiếu một hình rõ của miệng hầm cho cảnh mở đầu (PB-24); cần hình thứ ba miền công cộng hoặc đổi cảnh mở sang ảnh 1 kèm zoom nhẹ.
 - **Hầm nào:** hầm trong hai ảnh chưa xác định; kịch bản không được nói đó là hầm Sầu Đâu (S1b §5.4).
 - **Số đo:** các số 60–80 cm, nóc dày trên 5 m là ước lượng của một bài báo (SRC-311); cần một nguồn thứ hai (tài liệu bảo tàng hay sử Đảng bộ) hoặc nêu rõ là lời báo.
 - **Giọng nói:** tên Việt phải có IPA; owner tự thu giọng (D-045).

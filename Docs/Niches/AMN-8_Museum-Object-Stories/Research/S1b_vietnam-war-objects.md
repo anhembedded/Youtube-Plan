@@ -73,3 +73,6 @@ Trang UNESCO về địa đạo Củ Chi (SRC-310, nguồn phía Việt Nam) đ�
 - **Phía Mỹ, ảnh thứ hai (SRC-312):** ảnh NAID 530613 chụp ngày 24/04/1967 cách Đức Phổ 3 km về phía tây, một lính được thả xuống hầm; cùng huyện, cùng năm với ảnh H1 (SRC-307). Ghép hai ảnh cho ra một cảnh trước và một cảnh sau khi xuống hầm.
 - **Giới hạn:** hầm trong hai ảnh không được xác định là hầm Sầu Đâu; video chỉ nói "hầm ở Đức Phổ" và đặt chúng cạnh nhau như cùng một vùng. Không dùng con số 250 km, không đặt tên bên nào là "địch".
 - Câu chuyện đề xuất: "Một cái hầm ở Đức Phổ": người làng đào năm 1945–50 (SRC-311, SRC-310 cho thông số tham chiếu của Củ Chi), một ảnh Mỹ năm 1967 lính xuống hầm (SRC-312), ảnh lính ra khỏi hầm (SRC-307), và miệng hầm 60–80 cm ngày nay (SRC-311).
+
+### 5.5 Đối chiếu catalog NARA (2026-11-11)
+Owner lưu hai trang catalog gốc và hai ảnh vào thư mục video 05 (SRC-313, SRC-314): quyền ảnh "Unrestricted" đã xác nhận. Hiệu chỉnh cho 5.1 và 5.4: ảnh NAID 17331470 chỉ cho thấy lính đi trên lối mòn, không thấy hầm (chú thích nói họ vừa ra khỏi hầm); ảnh NAID 530613 đúng cảnh lính xuống hầm nhưng chỉ 600 × 600 px.
