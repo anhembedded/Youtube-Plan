@@ -15,8 +15,14 @@ gantt
     dateFormat  YYYY-MM-DD
     axisFormat  %d/%m
 
+    section Skeleton
+    EPIC-009X Thiet ke skeleton :x, 2026-11-12, 1d
+    EPIC-009Y Dung skeleton :y, after x, 3d
+    EPIC-009Z Xem skeleton cung owner :z, after y, 1d
+    Owner xem skeleton :milestone, m0, after z, 0d
+
     section Thiet ke
-    EPIC-009A Hop dong chung :a, 2026-11-12, 1d
+    EPIC-009A Hop dong chung :a, after z, 1d
     EPIC-009B Thiet ke core :b, after a, 1d
     EPIC-009C Thiet ke scene :c, after a, 1d
     EPIC-009D Thiet ke fx :d, after b c, 2d
@@ -27,11 +33,10 @@ gantt
     EPIC-009I Thiet ke qa :i, after a c, 1d
     EPIC-009J Thiet ke niche :j, after a c d, 1d
     EPIC-009K Thiet ke project :k, after a e f g h i, 1d
-    EPIC-009L Ra soat cheo va owner duyet :crit, l, after b c d e f g h i j k, 1d
-    Owner duyet bo thiet ke :milestone, m0, after l, 0d
+    EPIC-009L Ra soat cheo :crit, l, after b c d e f g h i j k, 1d
 
     section Cai dat
-    EPIC-009M Khung test bon tang :m, after l, 2d
+    EPIC-009M Khung test day du :m, after z, 2d
     EPIC-009N Cai dat core :n, after m b, 3d
     EPIC-009O Cai dat scene media render :o, after m c e h, 3d
     EPIC-009P Cai dat fx :p, after n o d, 4d
@@ -45,7 +50,7 @@ gantt
     Epic xong :milestone, m1, after w, 0d
 ```
 
-Ngày và số ngày là ví dụ (e.g.), không phải cam kết; không có deadline (C4). Mỗi ngày tính cho một người làm; thời gian thật được đo ở EPIC-009O và EPIC-009R.
+Ngày và số ngày là ví dụ (e.g.), không phải cam kết; không có deadline (C4). Mỗi ngày tính cho một người làm; thời gian thật được đo ở EPIC-009Y và EPIC-009R.
 
 ---
 
@@ -53,6 +58,9 @@ Ngày và số ngày là ví dụ (e.g.), không phải cam kết; không có de
 
 | Id | Task | Branch / PR | Risk | Status | Target / Merged |
 | :--- | :--- | :--- | :-: | :--- | :--- |
+| [EPIC-009X](incomplete/EPIC-009X_skeleton-design.md) | Thiết kế walking skeleton: lát cắt mỏng nhất chạy xuyên mười mô-đun | chưa có nhánh | 🟡 | 🔵 Planned | e.g. xem Gantt |
+| [EPIC-009Y](incomplete/EPIC-009Y_skeleton-build.md) | Dựng walking skeleton: lát cắt chạy được, test bốn tầng xanh | chưa có nhánh | 🟡 | 🔵 Planned | e.g. xem Gantt |
+| [EPIC-009Z](incomplete/EPIC-009Z_skeleton-demo.md) | Xem skeleton cùng owner và quyết định đi tiếp từng mô-đun | chưa có nhánh | 🟢 | 🔵 Planned | e.g. xem Gantt |
 | [EPIC-009A](incomplete/EPIC-009A_contracts.md) | Hợp đồng chung của vidkit: kiểu dùng chung, mô hình thời gian, ngữ cảnh `ctx`, mô hình lỗi, quy ước cổng và sổ đăng ký | chưa có nhánh | 🟡 | 🔵 Planned | e.g. xem Gantt |
 | [EPIC-009B](incomplete/EPIC-009B_design-core.md) | Thiết kế mô-đun `core`: hình học, camera, nội suy, ghép lớp, chữ | chưa có nhánh | 🟡 | 🔵 Planned | e.g. xem Gantt |
 | [EPIC-009C](incomplete/EPIC-009C_design-scene.md) | Thiết kế mô-đun `scene`: cảnh, lớp, cảnh lồng, chuyển cảnh, sổ đăng ký | chưa có nhánh | 🟡 | 🔵 Planned | e.g. xem Gantt |
@@ -84,6 +92,7 @@ Ngày và số ngày là ví dụ (e.g.), không phải cam kết; không có de
 | Date | Item | Event and outcome |
 | :--- | :--- | :--- |
 | 2026-11-11 | Scaffold | Epic tạo, 23 task chia (A đến L thiết kế, M đến W cài đặt). |
+| 2026-11-11 | D-071 | Owner đổi thứ tự: walking skeleton trước; thêm EPIC-009X, Y, Z; A và M phụ thuộc Z. |
 
 ---
 
@@ -91,4 +100,4 @@ Ngày và số ngày là ví dụ (e.g.), không phải cam kết; không có de
 
 | Blocker or dependency | Tasks affected | Resolution / owner | Status |
 | :--- | :--- | :--- | :--- |
-| Owner duyệt bộ thiết kế các mô-đun | EPIC-009M đến EPIC-009W | Owner, sau EPIC-009L | 🟡 Open |
+| Owner xem skeleton và quyết đi tiếp | EPIC-009A đến EPIC-009W | Owner, ở EPIC-009Z | 🟡 Open |

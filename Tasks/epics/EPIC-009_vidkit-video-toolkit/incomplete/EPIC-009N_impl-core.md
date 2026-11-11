@@ -13,7 +13,7 @@
 ## 1. Context and problem
 
 ### 1.1 Context
-Chi tiết viết sau khi duyệt thiết kế. Lần lượt: `Rect`, `Affine`, `Camera`, easing, `Canvas`, chữ; mỗi hợp đồng có test trước (đỏ rồi xanh); đo độ lệch Windows và Linux để chốt dung sai (VK-12). Nguồn: [SPEC](../../../../tools/vidkit/docs/SPEC.md), [SAD](../../../../tools/vidkit/docs/SAD.md), [quy tắc mã](../../../../.agents/rules/vidkit-code-rules.md), D-067, D-068, D-069.
+Chi tiết viết khi tới lượt, sau thiết kế của mô-đun đó. Lần lượt: `Rect`, `Affine`, `Camera`, easing, `Canvas`, chữ; mỗi hợp đồng có test trước (đỏ rồi xanh); đo độ lệch Windows và Linux để chốt dung sai (VK-12). Nguồn: [SPEC](../../../../tools/vidkit/docs/SPEC.md), [SAD](../../../../tools/vidkit/docs/SAD.md), [quy tắc mã](../../../../.agents/rules/vidkit-code-rules.md), D-067, D-068, D-069.
 
 ### 1.2 Core problems (PRB-1, PRB-2...)
 | ID | Problem statement | Root cause / Failure mode | Affects |
@@ -27,7 +27,7 @@ Chi tiết viết sau khi duyệt thiết kế. Lần lượt: `Rect`, `Affine`,
 | CR-2 | Test bốn tầng | Có kế hoạch hoặc có test chạy ở cả bốn tầng, hoặc ghi lý do không áp dụng | PRB-1 |
 
 ## 3. Acceptance criteria
-- [ ] 1. Chi tiết viết sau khi duyệt thiết kế. Lần lượt: `Rect`, `Affine`, `Camera`, easing, `Canvas`, chữ; mỗi hợp đồng có test trước (đỏ rồi xanh); đo độ lệch Windows và Linux để chốt dung sai (VK-12). (Chi tiết viết sau khi owner duyệt bộ thiết kế, EPIC-009L.) Phục vụ R-14, R-19 và C1 qua D-067.
+- [ ] 1. Chi tiết viết khi tới lượt, sau thiết kế của mô-đun đó. Lần lượt: `Rect`, `Affine`, `Camera`, easing, `Canvas`, chữ; mỗi hợp đồng có test trước (đỏ rồi xanh); đo độ lệch Windows và Linux để chốt dung sai (VK-12). (Chi tiết viết khi tới lượt, sau thiết kế của mô-đun đó.) Phục vụ R-14, R-19 và C1 qua D-067.
 
 
 ## 4. Approach

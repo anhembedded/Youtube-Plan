@@ -31,7 +31,7 @@ Mỗi thiết kế viết riêng có thể lệch nhau ở chỗ giao nhau giữ
 - [ ] 2. Rà soát chéo bằng cách đọc: mọi cổng được khai báo đúng một lần và có bên cài đặt; không có vòng phụ thuộc; kiểu dùng chung khớp CONTRACTS; ghi từng phát hiện và cách sửa.
 - [ ] 3. Mọi `VK-nn` mức bắt buộc và nên có của SPEC xuất hiện ở ít nhất một bảng phủ yêu cầu; yêu cầu nào chưa ai nhận thì liệt kê và gán (VK-46).
 - [ ] 4. Việc rà soát do một lượt đọc riêng thực hiện, không phải lượt viết thiết kế (hiến pháp: không tự kiểm việc của mình); ghi ai và khi nào.
-- [ ] 5. Owner duyệt bộ thiết kế, ghi vào sổ phê duyệt của `Docs/README.md` §3 kèm lời của owner và ngày; chưa duyệt thì không mở EPIC-009M.
+- [ ] 5. Owner xem bộ thiết kế (các lượt rà soát từng mô-đun đã xong ở các task B đến K) và ghi lời duyệt hoặc yêu cầu sửa vào `Docs/README.md` §3; việc này chỉ kiểm chỗ giao nhau giữa các mô-đun, không chặn việc cài đặt mô-đun đã được rà soát (D-071).
 - [ ] 6. Tệp `tools/vidkit/docs/modules/README.md` theo mẫu `.agents/templates/module-design.md`, đủ chín mục, không còn ngoặc chưa điền.
 - [ ] 7. Mỗi kiểu, cổng `Protocol`, lớp và hàm công khai có ký hiệu, tiền điều kiện, hậu điều kiện, bất biến, lỗi ném ra và đơn vị (hợp đồng, không có thân hàm).
 - [ ] 8. Mỗi yêu cầu VK-43, VK-44, VK-46, VK-47 được ánh xạ tới một mục hợp đồng và một ca kiểm có tên ở bảng phủ yêu cầu (quy tắc mã §3 mục 3, VK-46).

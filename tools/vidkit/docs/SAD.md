@@ -142,6 +142,7 @@ Lint (`qa`) không đi qua vòng này: nó đọc `span`, `bounds`, `moving`, `s
 ## 10. Lộ trình theo mô-đun
 | Mốc | Mô-đun làm | Cách chuyển video 07 |
 | :--- | :--- | :--- |
+| M0 | Walking skeleton: lát cắt mỏng chạy xuyên cả mười mô-đun (D-071, EPIC-009X đến Z) | Chưa chuyển; chỉ dựng một clip ngắn từ một ảnh |
 | M1 | `core`, `scene`, `fx`, `media`; `assets` và `qa` phần tối thiểu | Mỗi `scN` bọc bằng `FnLayer` hoặc lớp thật; hình không đổi |
 | M2 | `audio`, `qa` đầy đủ | Thay `retime_voice.py`, `make_srt.py`, `probe.py` |
 | M3 | `project` | Thay `build.py`; manifest giản đồ 1 |

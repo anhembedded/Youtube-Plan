@@ -1,37 +1,41 @@
-# EPIC-009 — Bộ công cụ dựng video `vidkit`: thiết kế từng mô-đun rồi cài đặt
+# EPIC-009 — Bộ công cụ dựng video `vidkit`: walking skeleton trước, rồi từng mô-đun
 
-- **Status:** 🔵 Planned (giai đoạn Thiết kế: EPIC-009A đến EPIC-009L chưa bắt đầu)
-- **Origin:** Owner, chat 2026-11-11: *"phải xây một framework chỉnh chu luôn, có các module, các use case, tiện ích... vì sau này sẽ dùng nhiều, có thể cho các ngách khác"* (D-067), rồi *"bạn tạo epic đã, chia từng task rồi mới làm, phải design từng module nha, các hợp đồng với từng module nữa"*
+- **Status:** 🔵 Planned (chưa bắt đầu task nào; EPIC-009X là việc đầu tiên)
+- **Origin:** Owner, chat 2026-11-11: *"phải xây một framework chỉnh chu luôn, có các module, các use case, tiện ích... vì sau này sẽ dùng nhiều, có thể cho các ngách khác"* (D-067); *"bạn tạo epic đã, chia từng task rồi mới làm, phải design từng module nha, các hợp đồng với từng module nữa"*; *"tui muốn build walking skeleton trước sau đó mới đi sau từng module"* (D-071)
 - **North star:** [SPEC](../../../tools/vidkit/docs/SPEC.md) (48 yêu cầu `VK-nn`, v0.3) và [SAD](../../../tools/vidkit/docs/SAD.md); quy tắc mã [vidkit-code-rules](../../../.agents/rules/vidkit-code-rules.md)
-- **Phases:** Charter: skipped — D-067 cùng SPEC đã nêu phạm vi và tiêu chí · Discover: skipped — SPEC §2 đã đối chiếu năm công cụ khác (SRC-333 đến SRC-337) · De-risk: skipped — không có tiền hay công cụ trả phí; các giả định (tốc độ, dung sai giữa hai hệ điều hành) được đo bằng task thường ở EPIC-009O và EPIC-009R · Decisions: written (D-067, D-068, D-069, D-070)
+- **Phases:** Charter: skipped — D-067 cùng SPEC đã nêu phạm vi và tiêu chí · Discover: skipped — SPEC §2 đã đối chiếu năm công cụ khác (SRC-333 đến SRC-337) · De-risk: skipped — không có tiền hay công cụ trả phí; các giả định (tốc độ, dung sai giữa hai hệ điều hành) được đo bằng task thường ở EPIC-009Y và EPIC-009R · Decisions: written (D-067, D-068, D-069, D-070, D-071)
 - **Tracking:** [TRACKING.md](TRACKING.md)
-- **Decisions:** [D-070](../../../Docs/Decisions/D-070_vidkit-independent-review-cadence.md) nhịp rà soát độc lập; [D-067](../../../Docs/Decisions/D-067_video-toolkit-vidkit-python.md) công cụ Python; [D-068](../../../Docs/Decisions/D-068_vidkit-architecture-layered-scene-graph.md) kiến trúc; [D-069](../../../Docs/Decisions/D-069_vidkit-code-rules-solid-di-four-test-levels.md) quy tắc mã và bốn tầng test
+- **Decisions:** [D-071](../../../Docs/Decisions/D-071_vidkit-walking-skeleton-first.md) walking skeleton trước; [D-070](../../../Docs/Decisions/D-070_vidkit-independent-review-cadence.md) nhịp rà soát độc lập; [D-069](../../../Docs/Decisions/D-069_vidkit-code-rules-solid-di-four-test-levels.md) quy tắc mã và bốn tầng test; [D-068](../../../Docs/Decisions/D-068_vidkit-architecture-layered-scene-graph.md) kiến trúc; [D-067](../../../Docs/Decisions/D-067_video-toolkit-vidkit-python.md) công cụ Python
 - **Dependencies:** [EPIC-006](../EPIC-006_derisk-museum-object-stories/README.md) (video 07 là nguồn chuyển đổi và là bản vàng); không phụ thuộc việc owner đăng video
 
 ---
 
 ## 1. Decisions already made
 1. Python, đặt ở `tools/vidkit/` (D-067).
-2. Phân tầng nghiêm ngặt, Ports and Adapters, Scene Graph, Plugin/Registry; chín mô-đun (D-068, SAD §0 và §4).
+2. Phân tầng nghiêm ngặt, Ports and Adapters, Scene Graph, Plugin/Registry; mười mô-đun (D-068, SAD §0 và §4).
 3. SOLID, tiêm phụ thuộc, bốn tầng test, mỗi lỗi để lại một test hồi quy (D-069).
 4. Rà soát độc lập: mỗi thiết kế một lượt, cài đặt ba task một lượt (D-070).
-5. Thứ tự: thiết kế và hợp đồng từng mô-đun trước, rà soát chéo, owner duyệt, rồi mới viết mã (owner, 2026-11-11).
+5. **Walking skeleton trước (mốc M0), rồi mới đi từng mô-đun**: hợp đồng chung, rồi mỗi mô-đun thiết kế, cài đặt sâu, rà soát (D-071).
 
 ## 2. Goals — measurable
 | Metric | Today (measured 2026-11-11) | When the epic is done |
 | :--- | :-: | :-: |
-| Mô-đun có thiết kế và hợp đồng đã duyệt | 0 trên 9 (có SAD, chưa có hợp đồng) | 9 trên 9 trước khi viết mã |
+| Walking skeleton: một lệnh dựng clip 2 giây qua mười mô-đun | chưa có | chạy, ffprobe đúng khổ, fps, thời lượng (M0) |
+| Mô-đun có thiết kế và hợp đồng đã rà soát | 0 trên 10 (có SAD, chưa có hợp đồng) | 10 trên 10 |
 | Yêu cầu `VK-nn` mức B và N có test nêu tên | 0 trên 48 | tất cả (VK-46 kiểm bằng test) |
 | Tầng test có test chạy được | 0 trên 4 | 4 trên 4, guard chạy cả bốn (VK-41, VK-45) |
 | Khung hình video 07 khớp bản dựng 2026-11-11 | chưa chuyển | khớp từng giây trong dung sai đo ở mốc 1 (VK-30) |
 | Video dựng bằng vidkit | 0 | 2 (video 07 và 06), `render_lib.py` gỡ được |
 
 ## 3. Child tasks, ordered by dependency
-Giai đoạn Thiết kế (A đến L) chạy trước; giai đoạn Cài đặt (M đến W) chỉ chi tiết hóa sau khi owner duyệt bộ thiết kế. Rủi ro 🔴 là hai task chuyển video (hình có thể đổi). Thiết kế gồm hợp đồng chung (A) và chín mô-đun (B đến K), L là rà soát chéo.
+Ba giai đoạn: **Skeleton (X, Y, Z)** trước hết; rồi **thiết kế** (A hợp đồng chung, B đến K mười mô-đun, L rà soát chéo); rồi **cài đặt sâu** (M đến W) theo từng mô-đun, chi tiết hóa khi tới lượt. Rủi ro 🔴 là hai task chuyển video (hình có thể đổi).
 
 | Id | Task | Depends on | Risk | Status |
 | :--- | :--- | :--- | :-: | :--- |
-| [EPIC-009A](incomplete/EPIC-009A_contracts.md) | Hợp đồng chung của vidkit: kiểu dùng chung, mô hình thời gian, ngữ cảnh `ctx`, mô hình lỗi, quy ước cổng và sổ đăng ký | None | 🟡 | 🔵 Planned |
+| [EPIC-009X](incomplete/EPIC-009X_skeleton-design.md) | Thiết kế walking skeleton: lát cắt mỏng nhất chạy xuyên mười mô-đun | None | 🟡 | 🔵 Planned |
+| [EPIC-009Y](incomplete/EPIC-009Y_skeleton-build.md) | Dựng walking skeleton: lát cắt chạy được, test bốn tầng xanh | EPIC-009X | 🟡 | 🔵 Planned |
+| [EPIC-009Z](incomplete/EPIC-009Z_skeleton-demo.md) | Xem skeleton cùng owner và quyết định đi tiếp từng mô-đun | EPIC-009Y | 🟢 | 🔵 Planned |
+| [EPIC-009A](incomplete/EPIC-009A_contracts.md) | Hợp đồng chung của vidkit: kiểu dùng chung, mô hình thời gian, ngữ cảnh `ctx`, mô hình lỗi, quy ước cổng và sổ đăng ký | EPIC-009Z | 🟡 | 🔵 Planned |
 | [EPIC-009B](incomplete/EPIC-009B_design-core.md) | Thiết kế mô-đun `core`: hình học, camera, nội suy, ghép lớp, chữ | EPIC-009A | 🟡 | 🔵 Planned |
 | [EPIC-009C](incomplete/EPIC-009C_design-scene.md) | Thiết kế mô-đun `scene`: cảnh, lớp, cảnh lồng, chuyển cảnh, sổ đăng ký | EPIC-009A | 🟡 | 🔵 Planned |
 | [EPIC-009D](incomplete/EPIC-009D_design-fx.md) | Thiết kế mô-đun `fx`: mười hiệu ứng FX-01 đến FX-10 và các chuyển cảnh | EPIC-009B, EPIC-009C | 🟡 | 🔵 Planned |
@@ -43,7 +47,7 @@ Giai đoạn Thiết kế (A đến L) chạy trước; giai đoạn Cài đặt
 | [EPIC-009J](incomplete/EPIC-009J_design-niche.md) | Thiết kế mô-đun `niche`: hồ sơ ngách và năm tình huống mẫu | EPIC-009A, EPIC-009C, EPIC-009D | 🟡 | 🔵 Planned |
 | [EPIC-009K](incomplete/EPIC-009K_design-project.md) | Thiết kế mô-đun `project`: gốc ghép nối, CLI, quy trình, manifest | EPIC-009A, EPIC-009E, EPIC-009F, EPIC-009G, EPIC-009H, EPIC-009I | 🟡 | 🔵 Planned |
 | [EPIC-009L](incomplete/EPIC-009L_design-review.md) | Rà soát chéo thiết kế mười mô-đun và xin owner duyệt | EPIC-009B, EPIC-009C, EPIC-009D, EPIC-009E, EPIC-009F, EPIC-009G, EPIC-009H, EPIC-009I, EPIC-009J, EPIC-009K | 🟡 | 🔵 Planned |
-| [EPIC-009M](incomplete/EPIC-009M_test-scaffold.md) | Dựng khung test bốn tầng, đối tượng giả và các test kiến trúc | EPIC-009L | 🟡 | 🔵 Planned |
+| [EPIC-009M](incomplete/EPIC-009M_test-scaffold.md) | Dựng khung test bốn tầng, đối tượng giả và các test kiến trúc | EPIC-009Z | 🟡 | 🔵 Planned |
 | [EPIC-009N](incomplete/EPIC-009N_impl-core.md) | Cài đặt `core` theo thiết kế, test bốn tầng | EPIC-009M, EPIC-009B | 🟡 | 🔵 Planned |
 | [EPIC-009O](incomplete/EPIC-009O_impl-scene-render-media.md) | Cài đặt `scene`, `media` và `render` theo thiết kế | EPIC-009M, EPIC-009C, EPIC-009E, EPIC-009H | 🟡 | 🔵 Planned |
 | [EPIC-009P](incomplete/EPIC-009P_impl-fx.md) | Cài đặt `fx`: FX-01 đến FX-10 và các chuyển cảnh, mỗi cái có ảnh vàng | EPIC-009N, EPIC-009O, EPIC-009D | 🟡 | 🔵 Planned |
@@ -58,7 +62,8 @@ Giai đoạn Thiết kế (A đến L) chạy trước; giai đoạn Cài đặt
 ## 4. Phase exit criteria
 | Phase | Required outcome | Evidence required to close |
 | :--- | :--- | :--- |
-| Thiết kế (A đến L) | Hợp đồng chung và chín thiết kế mô-đun, đủ chín mục, bốn tầng test được lên kế hoạch, rà soát chéo xong | Chỉ mục `tools/vidkit/docs/modules/README.md` và lời duyệt của owner trong `Docs/README.md` §3. Not done |
+| Skeleton (M0: X đến Z) | Lệnh dựng clip 2 giây chạy xuyên mười mô-đun; bốn tầng test xanh; owner đã xem | Tệp `.mp4`, ffprobe, kết quả bốn tầng, số đo; lời owner quyết đi tiếp. Not done |
+| Thiết kế (A đến L) | Hợp đồng chung và mười thiết kế mô-đun, đủ chín mục, mỗi thiết kế có nhật ký rà soát độc lập | `tools/vidkit/docs/modules/README.md`, nhật ký mục 10 mỗi thiết kế; owner xem ở L. Not done |
 | Mốc 1 (M đến R) | Video 07 chạy qua vidkit, hình khớp bản 2026-11-11 | Test hồi quy VK-30 xanh; số đo thời gian dựng trong Results của video 07. Not done |
 | Mốc 2 đến 4 (S đến V) | Âm thanh, kiểm chất lượng, quy trình, ngách | Kết quả khớp công cụ cũ trên video 07; ví dụ và test cho năm tình huống. Not done |
 | Mốc 5 (W) | Video 06 dựng bằng vidkit, `render_lib.py` gỡ | Hình khớp, không còn ai gọi `render_lib.py`. Not done |
@@ -67,4 +72,5 @@ Giai đoạn Thiết kế (A đến L) chạy trước; giai đoạn Cài đặt
 Giao diện đồ họa, tạo AI, đăng bài, thêm gói bên thứ ba và framework đồ họa khác (SPEC §5; mỗi cái là quyết định riêng của owner), C++ (D-067 §3 mục 5), việc chọn niche và làm video mới (thuộc EPIC-006).
 
 ## Notes (newest first)
-- **2026-11-11** — Epic tạo ra từ yêu cầu của owner; 23 task chia xong (A đến L thiết kế, M đến W cài đặt, chi tiết sau khi duyệt thiết kế).
+- **2026-11-11** — Owner đổi thứ tự: walking skeleton trước, rồi từng mô-đun (D-071); thêm EPIC-009X, Y, Z; A và M phụ thuộc Z; L không còn chặn cài đặt.
+- **2026-11-11** — Epic tạo ra từ yêu cầu của owner; 23 task chia (A đến L thiết kế, M đến W cài đặt).
