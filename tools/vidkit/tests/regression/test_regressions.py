@@ -9,7 +9,9 @@ from PIL import Image, ImageFont
 
 from tests.fakes.doubles import SMALL, make_ctx, make_picture
 from vidkit.core import PillowCanvas, PillowTextRenderer
-from vidkit.fx import ImageLayer, MicroPush, SourceLineLayer, TextLayer
+from vidkit.fx import ImageLayer, MicroPush
+from vidkit.niche import SingleObjectRequest, SingleObjectUseCase
+from vidkit.scene import LayeredScene
 from vidkit.scene import LayeredScene
 
 GOLDEN = Path(__file__).parent / "golden"
@@ -17,8 +19,8 @@ ROOT = Path(__file__).resolve().parents[2]           # tools/vidkit
 
 
 def golden_scene():
-    layers = (ImageLayer(make_picture(), (0.0, 2.0), "The Met"), SourceLineLayer("The Met", (0.0, 2.0)), TextLayer("Short sword", (0.0, 2.0)))
-    return LayeredScene("SC-1", SMALL, layers)
+    """The scene the real command builds, from the real use case (not a hand-made copy)."""
+    return SingleObjectUseCase().build(SingleObjectRequest(make_picture(), "Short sword", "The Met", SMALL))
 
 
 class TestRegressions(unittest.TestCase):

@@ -5,6 +5,7 @@ from pathlib import Path
 
 from PIL import Image, ImageDraw
 
+from vidkit.audio import WaveTrackWriter
 from vidkit.core import Composition
 from vidkit.media import FfmpegEncoder, FfprobeProbe, MediaError
 from vidkit.project import main
@@ -37,3 +38,26 @@ class TestBuildClip(unittest.TestCase):
             with self.assertRaises(MediaError) as cm:
                 FfmpegEncoder().encode(iter([b"\x00" * (2 * 2 * 3)]), Composition(2, 2, 30, 1.0), Path(tmp) / "nope.wav", Path(tmp) / "o.mp4")
         self.assertIn("o.mp4", str(cm.exception))
+
+    def test_failing_frame_source_leaves_no_half_written_file(self):
+        """A frame generator that raises after one frame: the caller sees that error and no partial video remains."""
+        def frames():
+            yield b"\x00" * (2 * 2 * 3)
+            raise RuntimeError("frame boom")
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp) / "o.mp4"
+            with self.assertRaises(RuntimeError) as cm:
+                FfmpegEncoder().encode(frames(), Composition(2, 2, 30, 1.0), None, out)
+            self.assertEqual(str(cm.exception), "frame boom")
+            self.assertFalse(out.exists())
+
+    def test_ffprobe_errors_become_media_errors_naming_the_file(self):
+        """VK-42: a garbage file, an audio-only file and a missing file give a MediaError that names the file."""
+        with tempfile.TemporaryDirectory() as tmp:
+            d = Path(tmp)
+            (d / "garbage.mp4").write_bytes(b"not a video")
+            WaveTrackWriter().silence(d / "a.wav", 0.2)
+            for name in ("garbage.mp4", "a.wav", "missing.mp4"):
+                with self.assertRaises(MediaError) as cm:
+                    FfprobeProbe().facts(d / name)
+                self.assertIn(name, str(cm.exception))

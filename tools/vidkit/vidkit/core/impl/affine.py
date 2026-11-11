@@ -29,10 +29,12 @@ class Affine(Transform):
 
     @staticmethod
     def translate(dx: float, dy: float) -> "Affine":
+        """Move by `dx`, `dy` pixels (floats, never rounded)."""
         return Affine(1, 0, dx, 0, 1, dy)
 
     @staticmethod
     def scale(sx: float, sy: float | None = None, cx: float = 0.0, cy: float = 0.0) -> "Affine":
+        """Scale by `sx`, `sy` (default `sx`) about the point `cx`, `cy`."""
         sy = sx if sy is None else sy
         return Affine(sx, 0, cx - sx * cx, 0, sy, cy - sy * cy)
 
@@ -42,9 +44,11 @@ class Affine(Transform):
                       other.d * self.a + other.e * self.d, other.d * self.b + other.e * self.e, other.d * self.c + other.e * self.f + other.f)
 
     def apply_point(self, x: float, y: float) -> tuple[float, float]:
+        """Map one point."""
         return (self.a * x + self.b * y + self.c, self.d * x + self.e * y + self.f)
 
     def inverse(self) -> "Affine":
+        """The map back; raises ValueError when the map is singular."""
         det = self.a * self.e - self.b * self.d
         if det == 0:
             raise ValueError("a singular affine map has no inverse")
@@ -52,7 +56,7 @@ class Affine(Transform):
                       -self.d / det, self.a / det, (self.c * self.d - self.a * self.f) / det)
 
     def warp(self, image: Image.Image, size: tuple[int, int]) -> Image.Image:
-        """Resample into a transparent RGBA image of `size`; alpha is premultiplied while resampling so edges stay clean, and a shrink of 2 or more averages blocks first so thin lines do not alias.
+        """Resample into a transparent RGBA image of `size`; alpha is premultiplied while resampling so edges stay clean, and a shrink of 2 or more averages blocks first so thin lines do not alias. The block size comes from the square root of the determinant, so a strongly stretched map is only approximately filtered, and sharpness steps where the shrink crosses 1/2, 1/3 and so on (skeleton limits, EPIC-009B).
 
         >>> out = Affine.translate(1.5, 0).warp(Image.new("RGBA", (4, 4), (255, 0, 0, 255)), (8, 4))
         >>> (out.size, out.getpixel((0, 0))[3], out.getpixel((7, 0))[3])

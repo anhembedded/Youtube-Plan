@@ -5,7 +5,7 @@ from dataclasses import dataclass
 
 from vidkit.core import VidkitError
 
-__all__ = ["Finding", "LintFailed"]
+__all__ = ["CheckFailed", "Finding", "LintFailed"]
 
 
 @dataclass(frozen=True)
@@ -21,6 +21,14 @@ class Finding:
     second: float | None = None
     severity: str = "error"
     file: str | None = None
+
+
+class CheckFailed(VidkitError):
+    """Raised when a rendered file does not match its composition.
+
+    >>> str(CheckFailed("wrong size", file="a.mp4"))
+    'wrong size (file: a.mp4)'
+    """
 
 
 class LintFailed(VidkitError):

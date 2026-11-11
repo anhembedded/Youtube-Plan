@@ -11,11 +11,11 @@ MAX_FUNCTION_LINES = 40     # set at M0 from the measured code (longest function
 # VK-49: the only classes that may be concrete-only, keyed `module.Class`. Adding to this list needs the owner (D-072).
 DATA_ALLOWLIST = {
     "core.Composition": "immutable value", "core.Picture": "immutable value", "core.Theme": "immutable value",
-    "core.MediaFacts": "immutable value", "core.Ctx": "immutable value", "niche.NicheProfile": "immutable value",
+    "core.MediaFacts": "immutable value", "core.Ctx": "immutable value", "niche.NicheProfile": "immutable value with one pure conversion (to_theme), no behaviour that could vary",
     "niche.SingleObjectRequest": "immutable value", "project.BuildRequest": "immutable value", "project.BuildResult": "immutable value",
     "project.Dependencies": "immutable value", "qa.Finding": "immutable value",
     "core.VidkitError": "exception", "assets.AssetError": "exception", "assets.FontNotFound": "exception",
-    "assets.ImageTooLarge": "exception", "media.MediaError": "exception", "qa.LintFailed": "exception",
+    "assets.ImageTooLarge": "exception", "media.MediaError": "exception", "qa.LintFailed": "exception", "qa.CheckFailed": "exception",
 }
 
 
@@ -66,6 +66,7 @@ class TestAbstractByDefault(unittest.TestCase):
         failed = 0
         for m in MODULES:
             root = importlib.import_module(f"vidkit.{m}")
+            self.assertTrue(hasattr(root, "__all__"), f"vidkit.{m} declares no __all__ (code rules 5.3)")
             for name in root.__all__:
                 obj = getattr(root, name)
                 if not (inspect.isclass(obj) or inspect.isfunction(obj)) or not obj.__module__.startswith("vidkit"):

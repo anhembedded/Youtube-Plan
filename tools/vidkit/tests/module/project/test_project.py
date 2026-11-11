@@ -9,7 +9,7 @@ from vidkit.core import MediaFacts
 from vidkit.core import Composition, PillowTextRenderer
 from vidkit.niche import SingleObjectUseCase
 from vidkit.project import BuildRequest, Dependencies, JsonManifestWriter, StandardClipBuilder
-from vidkit.qa import LintFailed, ProbeFactsChecker, RuleLinter, SourceLineRule
+from vidkit.qa import CheckFailed, LintFailed, ProbeFactsChecker, RuleLinter, SourceLineRule
 from vidkit.render import FrameSceneRenderer
 
 
@@ -24,8 +24,8 @@ class TestProject(unittest.TestCase):
         self.assertEqual((doc["schema"], doc["built_at"], doc["output"]["duration_s"]), (1, "2026-01-02T03:04:05Z", 2.0))
         self.assertEqual(len(doc["output"]["sha256_12"]), 12)
 
-    def _builder(self, enc, ctx):
-        probe = FixedProbe(MediaFacts(270, 480, 30.0, 2.0, 1, 1))
+    def _builder(self, enc, ctx, facts=MediaFacts(270, 480, 30.0, 2.0, 1, 1)):
+        probe = FixedProbe(facts)
         return StandardClipBuilder(Dependencies(ctx, FakeImageSource(make_picture()), SingleObjectUseCase(), RuleLinter((SourceLineRule(),)),
                                                 FrameSceneRenderer(), enc, WaveTrackWriter(), ProbeFactsChecker(probe), probe,
                                                 JsonManifestWriter(FixedClock())))
@@ -48,3 +48,11 @@ class TestProject(unittest.TestCase):
             with self.assertRaises(LintFailed):
                 self._builder(enc, ctx).build(BuildRequest(Path("x.png"), "Hi", " ", Path(tmp), Composition(270, 480, 30, 2.0)))
         self.assertEqual(enc.calls, [])
+
+    def test_wrong_file_facts_fail_the_build(self):
+        """Invariant 4: a file that does not match its composition is an error, never a green build."""
+        ctx = make_ctx()
+        with tempfile.TemporaryDirectory() as tmp:
+            with self.assertRaises(CheckFailed):
+                self._builder(RecordingEncoder(), ctx, MediaFacts(720, 1280, 25.0, 3.0, 1, 0)).build(
+                    BuildRequest(Path("x.png"), "Hi", "S", Path(tmp), Composition(270, 480, 30, 2.0)))

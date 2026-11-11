@@ -41,9 +41,25 @@ class TestShrink(unittest.TestCase):
         self.assertLess(spread, 5.0, spread)
 
 
+class TestShrinkPosition(unittest.TestCase):
+    def test_shrunk_square_lands_where_the_map_says(self):
+        """A white square shrunk by 2.5 or 4 and moved stays centred on `apply_point` of its centre (the block averaging must not shift it)."""
+        for factor in (2.5, 4.0):
+            img = Image.new("RGBA", (600, 600), (0, 0, 0, 255))
+            img.paste((255, 255, 255, 255), (200, 250, 400, 350))
+            m = Affine.scale(1 / factor).then(Affine.translate(37.5, 12.25))
+            out = m.warp(img, (400, 300)).convert("L")
+            px = [(x, y, out.getpixel((x, y))) for x in range(400) for y in range(300)]
+            mass = sum(v for _, _, v in px)
+            cx, cy = sum(x * v for x, _, v in px) / mass, sum(y * v for _, y, v in px) / mass
+            ex, ey = m.apply_point(300, 300)
+            self.assertAlmostEqual(cx + 0.5, ex, delta=0.4, msg=f"x at factor {factor}")
+            self.assertAlmostEqual(cy + 0.5, ey, delta=0.4, msg=f"y at factor {factor}")
+
+
 class TestComposition(unittest.TestCase):
     def test_unusable_compositions_are_refused_with_a_fix(self):
-        for args in ((0, 1920, 30, 2.0), (1081, 1920, 30, 2.0), (1080, 1920, 0, 2.0), (1080, 1920, 30, 0.0)):
+        for args in ((0, 1920, 30, 2.0), (1081, 1920, 30, 2.0), (1080, 1920, 0, 2.0), (1080, 1920, 30, 0.0), (1080, 1920, 30, 0.01)):
             with self.assertRaises(VidkitError) as cm:
                 Composition(*args)
             self.assertIn("fix:", str(cm.exception))

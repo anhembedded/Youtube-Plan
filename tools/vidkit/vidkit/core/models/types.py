@@ -33,8 +33,8 @@ class Composition:
     def __post_init__(self) -> None:
         if self.width < 2 or self.height < 2 or self.width % 2 or self.height % 2:
             raise VidkitError(f"size {self.width}x{self.height} is not usable", fix="use an even width and height of at least 2")
-        if self.fps < 1 or self.seconds <= 0:
-            raise VidkitError(f"fps {self.fps} and length {self.seconds} s are not usable", fix="use fps of at least 1 and a length above 0")
+        if self.fps < 1 or self.seconds <= 0 or round(self.seconds * self.fps) < 1:
+            raise VidkitError(f"fps {self.fps} and length {self.seconds} s give no frame", fix="use fps of at least 1 and a length of at least one frame")
 
     @property
     def frames(self) -> int:

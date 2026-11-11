@@ -11,7 +11,7 @@ ALLOWED = {
 }
 ADAPTERS = {"media", "assets", "audio"}               # concrete adapters: only `project` may import them
 PURE = {"core", "scene", "fx"}                        # no file, process, network or environment access (code rules 2.4)
-FORBIDDEN_IN_PURE = {"os", "sys", "subprocess", "socket", "shutil", "tempfile", "urllib", "http"}
+FORBIDDEN_IN_PURE = {"os", "sys", "subprocess", "socket", "shutil", "tempfile", "urllib", "http", "importlib"}
 
 
 class TestDependencies(unittest.TestCase):
@@ -54,14 +54,21 @@ class TestDependencies(unittest.TestCase):
         for path, tree in trees():
             if "impl" in path.parts or (path.name == "__init__.py" and path.parent.name == module_of(path)):
                 continue
+            own = module_of(path)
             for node in ast.walk(tree):
-                if isinstance(node, ast.ImportFrom) and node.level > 0 and "impl" in (node.module or "").split("."):
-                    self.fail(f"{path} imports impl")
+                if isinstance(node, ast.ImportFrom):
+                    parts = (node.module or "").split(".")
+                    if node.level > 0 and ("impl" in parts or any(a.name == "impl" for a in node.names)):
+                        self.fail(f"{path} imports impl")
+                    if node.level == 0 and parts[:3] == ["vidkit", own, "impl"]:
+                        self.fail(f"{path} imports its own module's impl by absolute path")
 
     def test_no_module_level_state_or_instances(self):
         """VK-44, code rules 2.2: no module-level list, dict, set or object created by a call (except `__all__`)."""
         for path, tree in trees():
             for node in tree.body:
+                if isinstance(node, ast.Expr) and isinstance(node.value, ast.Call):
+                    self.fail(f"{path}: a call at module level (side effect)")
                 if isinstance(node, (ast.Assign, ast.AnnAssign)) and node.value is not None:
                     targets = node.targets if isinstance(node, ast.Assign) else [node.target]
                     names = [t.id for t in targets if isinstance(t, ast.Name)]

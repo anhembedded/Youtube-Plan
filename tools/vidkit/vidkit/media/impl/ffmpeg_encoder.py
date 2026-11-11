@@ -40,6 +40,13 @@ class FfmpegEncoder(Encoder):
             cmd += ["-c:a", "aac", "-b:a", "128k", "-shortest"]
         return cmd + ["-movflags", "+faststart", str(out)]
 
+    @staticmethod
+    def _close(stream) -> None:
+        try:
+            stream.close()
+        except OSError:
+            pass                                    # the pipe is already broken; the caller reports the real error
+
     def encode(self, frames: Iterator[bytes], composition: Composition, audio: Path | None, out: Path) -> None:
         proc = subprocess.Popen(self._command(composition, audio, Path(out)), stdin=subprocess.PIPE, stderr=subprocess.PIPE)
         try:
@@ -49,11 +56,11 @@ class FfmpegEncoder(Encoder):
             pass
         except BaseException:
             proc.kill()
+            self._close(proc.stdin)
             proc.wait()
             Path(out).unlink(missing_ok=True)       # no half-written video is left behind
             raise
-        finally:
-            proc.stdin.close()
+        self._close(proc.stdin)
         err = proc.stderr.read().decode(errors="replace")
         if proc.wait() != 0:
             raise MediaError("ffmpeg failed: " + err.strip(), file=str(out), fix="read the ffmpeg message and check the input frames")
