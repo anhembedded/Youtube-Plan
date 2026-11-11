@@ -103,25 +103,27 @@ def caliper(dr, x0, x1, y, label, a=255):
     dr.text((cx, y), label, font=f, fill=GOLD + (255,), anchor='mm')
 
 
-_MASKS = {}
+_DIMMED = {}
 def spot2(fr, img, keys, t, box, a, dim=0.55, pad=40, soft=45):
-    """FX-03: a spotlight on a box of the picture (source pixels). The box is drawn on a black copy of the photograph and sent through the same camera
-    (R.move with the same keys), so the lit area stays exactly on the detail whatever the crop rules do."""
+    """FX-03: a spotlight on a box of the picture (source pixels). A darkened copy of the photograph is made once in source pixels (dark everywhere except the soft box)
+    and blended over the frame through the same camera keys, so the lit area is exactly the box of the picture whatever the camera does."""
     if R._CHECK[0] or a <= 0: return fr
     key = (id(img), tuple(box))
-    if key not in _MASKS:
-        m = Image.new('RGB', img.size, (0, 0, 0)); ImageDraw.Draw(m).rounded_rectangle([box[0] - pad, box[1] - pad, box[2] + pad, box[3] + pad], radius=60, fill=(255, 255, 255))
-        m = m.filter(ImageFilter.GaussianBlur(soft)); m.orient_from_wide = True; m.bg = (0, 0, 0)
-        if hasattr(img, 'box_scale'): m.box_scale = img.box_scale
-        _MASKS[key] = m
-    lit = R.move(_MASKS[key], keys, t).getchannel('R')
-    shade = Image.new('RGBA', (R.W, R.H), (0, 0, 0, 0)); shade.putalpha(lit.point(lambda v: int((255 - v) * dim * a))); fr.alpha_composite(shade); return fr
+    if key not in _DIMMED:
+        m = Image.new('L', img.size, 0); ImageDraw.Draw(m).rounded_rectangle([box[0] - pad, box[1] - pad, box[2] + pad, box[3] + pad], radius=60, fill=255)
+        m = m.filter(ImageFilter.GaussianBlur(soft)).point(lambda v: int(255 * (1 - dim) + v * dim))        # 255 inside the box, 255 * (1 - dim) outside
+        d_ = Image.composite(img, Image.new('RGB', img.size, (0, 0, 0)), m)                                 # image where lit, black where dimmed (weighted by the mask)
+        d_.orient_from_wide = True; d_.bg = getattr(img, 'bg', R.BG)
+        if hasattr(img, 'box_scale'): d_.box_scale = img.box_scale
+        _DIMMED[key] = d_
+    dimmed = R.rgba(R.move(_DIMMED[key], keys, t))
+    return Image.blend(fr.convert('RGBA'), dimmed, min(1.0, a))
 
 # ---------- scenes ----------
 def sc1(vo, d):
     """[FX-01] [FX-02] [FX-03] The whole sword first (the viewer must see which object it is), then the camera goes in to the handle; a spotlight on the circles."""
     t_l = R.at(vo, d, tr('Look at the handle', 'Hãy nhìn vào chuôi'))
-    K = [(0, R.wide(SW)), (t_l - 0.3, R.wide(SW, 0.06)), (t_l + 1.7, H_WIDE), (t_l + 3.2, H_CLOSE), (d, (600, 1420, 1000))]
+    K = [(0, R.wide(SW)), (t_l - 0.3, R.wide(SW, 0.16)), (t_l + 1.7, H_WIDE), (t_l + 3.2, H_CLOSE), (d, (600, 1420, 1000))]
     R.sound('bowl', 0.2, 3.0); R.sound('whoosh', t_l - 0.1, 1.6); R.sound('chime', t_l + 2.4)
     def f(t):
         fr = go(SW, K, t)
@@ -158,7 +160,7 @@ def _split(t, d, t0):
 def sc3(vo, d):
     """[FX-01] [FX-06] [FX-07] The archive photograph, then a split screen of the handle and another Dong Son bronze, then the Met's words on a glass card."""
     t_o = R.at(vo, d, tr('appears on other', 'còn xuất hiện trên')); t_u = R.at(vo, d, tr('in the museum', 'theo lời bảo tàng'))
-    Ka = [(0, (1450, 420, 900)), (t_o - 0.2, (1390, 330, 600))]; Kc = [(t_u - 0.4, H_CLOSE2), (d, H_CLOSE)]
+    Ka = [(0, (1450, 420, 900)), (t_o - 0.2, (1390, 330, 600))]; Kc = [(t_u - 0.4, H_CLOSE2), (d, (1150, 1470, 760))]
     R.sound('whoosh', t_o - 0.3, 1.0); R.sound('tick', t_o + 0.3); R.sound('card', t_u - 0.1); R.sound('chime', t_u + 0.4)
     def f(t):
         fr = R.crossfade(lambda tt: R.crossfade(lambda x: go(OLD, Ka, x), lambda x: R.rgba(_split(x, d, t_o - 0.3)), tt, t_o - 0.3, 0.5), lambda tt: go(SW, Kc, tt), t, t_u - 0.4, 0.5)
@@ -188,7 +190,7 @@ def sc4(vo, d):
     def f(t):
         u = min(1.0, max(0.0, (t - t_s + 0.8) / 2.2)); ring = ((t - t_s) % 1.6) / 1.6 if t >= t_s else 0
         wide = R.rgba(MAP_W); close = _route(MAP, u, ring)
-        a = _push(wide, t / max(1.0, t_s), 0.06, (P_TH[0] * 0.55, P_TH[1] * 0.7)); b = _push(close, (t - t_s) / max(1.0, d - t_s), 0.05, P_TH)
+        a = _push(wide, t / max(1.0, t_s), 0.14, (P_TH[0] * 0.55, P_TH[1] * 0.7)); b = _push(close, (t - t_s) / max(1.0, d - t_s), 0.05, P_TH)
         fr = R.crossfade(lambda tt: a, lambda tt: b, t, t_s - 0.5, 0.7)
         R.put(fr, R.text(tr('Map: Natural Earth', 'Bản đồ: Natural Earth'), 'credit'), R.fade(t, 0.2, d + 1))
         card_in(fr, [(tr('SAID TO COME FROM', 'ĐƯỢC CHO LÀ TỪ'), True, 34, GOLD), (tr('Thanh Hoa province', 'tỉnh Thanh Hóa'), True, 54, WHITE), (tr('(THE MET)', '(THEO MET)'), False, 34, CARD)], t, t_s, d + 1, y=1150, w=860)
@@ -230,8 +232,8 @@ def _timeline(t, d):
 
 def sc6(vo, d):
     """[FX-01] [FX-07] The whole sword in a slow push, then the timeline card (a line draws from the sword's age to the 19th century)."""
-    t_g = max(2.4, d * 0.3)
-    K = [(0, R.wide(SW)), (t_g, R.wide(SW, 0.06))]
+    t_g = max(2.2, d * 0.27)
+    K = [(0, R.wide(SW)), (t_g, R.wide(SW, 0.14))]
     R.sound('chime', 0.4); R.sound('tick', t_g + 0.6); R.sound('tick', t_g + 1.8)
     def f(t):
         fr = R.crossfade(lambda tt: go(SW, K, tt), lambda tt: _push(_timeline(max(0.0, tt - t_g), d), (tt - t_g) / max(1.0, d - t_g)), t, t_g - 0.3, 0.6)
@@ -306,13 +308,18 @@ def _end_card():
 END_CARD = _end_card()
 
 def sc8(vo, d):
-    """[FX-01] [FX-10] The whole sword in a slow push while the channel's line is said, then the two-layer museum card for 4 s with SFX-07."""
-    t_card = d - 4.0
-    K = [(0, R.wide(SW)), (t_card, R.wide(SW, 0.07))]
+    """[FX-01] [FX-07] [FX-10] The whole sword in a strong slow push while the channel's line is said, a glass signature card slides in (FX-07), then the two-layer museum card for 4 s with SFX-07 (FX-10)."""
+    t_b = R.at(vo, d, 'Objects of Asia'); t_card = d - 4.0
+    K = [(0, R.wide(SW)), (t_card, R.wide(SW, 0.18))]
+    R.sound('card', max(0.4, t_b - 0.1)); R.sound('chime', t_b + 0.3)
     R.sound('card', max(0.5, t_card - 0.1)); R.sound('linger', t_card, 4.0)    # CH-11 (owner, 2026-11-11): SFX-07 under the last 4 s of every AMN-8 video
     def f(t):
         fr = R.crossfade(lambda tt: go(SW, K, tt), lambda tt: END_CARD.copy(), t, t_card - 0.3, 0.5)
-        if t < t_card - 0.3: R.put(fr, R.text(SRC_01, 'credit'), R.fade(t, 0.2, t_card - 0.2))
+        if t < t_card - 0.3:
+            R.put(fr, R.text(SRC_01, 'credit'), R.fade(t, 0.2, t_card - 0.2))
+            card_in(fr, [('OBJECTS OF ASIA', True, 40, GOLD), (tr('Each artifact, one thing most people miss.', 'Mỗi cổ vật, một điều ít ai để ý.'), False, 32, WHITE),
+                         (tr('Real museum pieces, every claim sourced.', 'Hiện vật thật, thông tin có nguồn.'), False, 32, CARD), (tr('Follow to find the next one.', 'Follow để khám phá vật tiếp theo.'), True, 34, GOLD)],
+                    t, max(0.5, t_b - 0.1), t_card - 0.4, y=620, w=900)
         return fr
     return f
 
