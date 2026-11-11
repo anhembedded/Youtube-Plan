@@ -26,7 +26,7 @@ Phép thử đầu tiên của hướng 3: chủ đề Việt Nam thời chiến
 | `Docs/Niches/AMN-8_Museum-Object-Stories/Videos/duc-pho-tunnel-1967/` | Thư mục video 05 |
 
 ## Resume (optional; while unfinished)
-- **Last verified (2026-11-11):** S-2 bản 0.2 (198 từ, ước tính khoảng 82 giây) đã tự kiểm hai vòng (D-041); catalog NARA đối chiếu cho VA-01 và VA-02; VA-01 là bản quét 3.000 px của owner; `strip_voice_tags.py` và `check_docs.py` đạt.
+- **Last verified (2026-11-11):** S-2 bản 0.3 (khoảng 185 từ) đã tự kiểm hai vòng và kiểm một review ngoài do owner gửi (D-041); catalog NARA đối chiếu cho VA-01 và VA-02; VA-01 là bản quét 3.000 px của owner; `strip_voice_tags.py` và `check_docs.py` đạt.
 - **Unchecked:** tiêu chí 2 (owner duyệt), 3, 4; VA-04 chưa đối chiếu catalog gốc.
 - **Blocker:** không; chờ owner duyệt kịch bản.
-- **Next action:** sau khi owner duyệt: viết `examples/amn8-05/segments.py` (VA-01 làm cảnh mở, cắt bỏ viền đen và vạch phim), dựng mẫu và bản ghép không tiếng, ghi số phút đọc kịch bản của owner ở Results §1, owner tự thu giọng (D-045), SRT, bản cuối, `review-video`, Publish-Pack.
+- **Next action:** sau khi owner duyệt: viết `examples/amn8-05/segments.py` (VA-01 làm cảnh mở, cắt bỏ viền đen và vạch phim), dựng mẫu và bản ghép không tiếng, ghi số phút đọc kịch bản của owner ở Results §1, owner tạo giọng AI (D-025), SRT, bản cuối, `review-video`, Publish-Pack.

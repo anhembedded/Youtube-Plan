@@ -2,8 +2,8 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.5 (2026-11-11): thêm kịch bản S-2 bản 0.2 và trạng thái các PB · 0.4 (2026-11-11): owner thêm bản quét lớn 3.000 px của ảnh 530613 · 0.3 (2026-11-11): thêm ảnh lớn của 530613 và ảnh miệng hầm Tam giác Sắt (hướng 1) · 0.2 (2026-11-11): đã đối chiếu catalog NARA, sửa mô tả ảnh 2 · 0.1 (2026-11-11) |
-| Status | Kịch bản S-2 bản 0.2 đã tự kiểm hai vòng; chờ owner duyệt |
+| Version | 0.6 (2026-11-11): S-2 bản 0.3 sau review ngoài, Insight mới, sửa lẫn giọng · 0.5 (2026-11-11): thêm kịch bản S-2 bản 0.2 và trạng thái các PB · 0.4 (2026-11-11): owner thêm bản quét lớn 3.000 px của ảnh 530613 · 0.3 (2026-11-11): thêm ảnh lớn của 530613 và ảnh miệng hầm Tam giác Sắt (hướng 1) · 0.2 (2026-11-11): đã đối chiếu catalog NARA, sửa mô tả ảnh 2 · 0.1 (2026-11-11) |
+| Status | Kịch bản S-2 bản 0.3 đã sửa theo review ngoài; chờ owner duyệt |
 | Task | Video 05 của [AMN-8](../../Niche.md), nhịp D-038; [D-051](../../../../Decisions/D-051_amn8-public-domain-archive-for-vietnam-wartime.md) (nguồn hình miền công cộng), [D-052](../../../../Decisions/D-052_amn8-video05-duc-pho-tunnel.md); nhóm **không** lời mời ([D-049](../../../../Decisions/D-049_amn8-cta-ab-test.md)) |
 | Subject | Hầm ở Đức Phổ (Quảng Ngãi): ảnh Signal Corps 24/04/1967 (NAID 530613, lính được thả xuống hầm), ảnh 26/10/1967 (NAID 17331470, bốn lính đi trên lối mòn; chú thích nói họ vừa ra khỏi một hầm, nhưng trong ảnh không thấy miệng hầm), bài báo Sài Gòn Giải Phóng về hầm rừng Sầu Đâu (xã Phổ Minh, đào 1945–1950) |
 | Next step | Owner duyệt kịch bản [S2_facts-and-script.md](S2_facts-and-script.md); rồi dựng mẫu, giọng, bản cuối ([Video-Workflow](../../Workflow/Video-Workflow.md) bước 2 đến 4) |
@@ -14,7 +14,7 @@
 | | |
 | :--- | :--- |
 | Khán giả và lời hứa | Người xem tiếng Anh thích lịch sử kể bằng vật cụ thể (`DS-9`). Lời hứa: nhìn một cái lỗ trong lòng đất qua hai cách nhìn của cùng một năm, một người đào nó để tránh bom và một người xuống tìm trong đó. |
-| Insight | The same hole in the ground was built to hide in (the people of Đức Phổ dug such tunnels from 1945–1950, with side branches against smoke) and was searched in 1967 by soldiers lowered into it, so it holds two stories at once. |
+| Insight | One record remembers a tunnel built for shelter, another shows soldiers searching underground in the same district; together they hold two stories beneath the same ground, though no source proves they are the same tunnel. |
 | Định dạng | Dọc 1080×1920, 61 đến 180 giây, một file cho YouTube Shorts và Facebook Reels (D-046); bản tiếng Việt cho TikTok nếu owner chọn video này (D-048). |
 | Khác video 04 | Tư liệu lưu trữ (ảnh lính và hầm), không phải tranh bảo tàng; chủ đề chiến tranh, giọng trung lập (D-051). |
 | Không làm | Nhạc nền; ảnh người bị giam hay người chết nhận ra được; từ miệt thị; con số 250 km; gọi hầm trong ảnh là địa đạo Củ Chi hay Sầu Đâu; nhắc hai quần đảo (D-022); tôn vinh bạo lực. |
@@ -38,7 +38,7 @@ Trạng thái: Met, Partly, Not yet, Waiting. Tách **1.1. Quy tắc cố địn
 | PB-12 | Chỉ dùng ảnh miền công cộng đã kiểm trang nguồn (D-051), ảnh CC0 và hình tự làm; mỗi ảnh có bằng chứng quyền lưu ở `Docs/Evidence/` | C1, C7 (D-014), CH-6 | Sổ tài nguyên S-2 §7 | Partly: VA-01 đến VA-04 có file; VA-04 chưa đối chiếu catalog gốc |
 | PB-13 | Owner ghi số phút từng khâu của mình; trợ lý ghi thời gian máy chạy | R-18, KPI-7, C3 (D-032) | [Results §1, §2](Results.md) | Waiting: chờ owner báo số phút |
 | PB-14 | Giọng nằm trong gói ElevenLabs Starter đã duyệt (Nichalia Schwartz, Eleven v4) | R-4, C2, DS-5 (D-006, D-025), CH-8 | Số ký tự kịch bản | Not yet: chờ số ký tự của kịch bản |
-| PB-15 | Kiểm 2 lăng kính (dữ kiện & chính sách; người xem & biên tập) tối đa 2 vòng trước khi owner xem (tự kiểm theo D-041) | R-17, C5 c, D-035, D-041, CH-7 | S-2 §9, §10 | Met: tự kiểm hai lăng kính hai vòng ở S-2 §10, không có người kiểm độc lập (D-041) |
+| PB-15 | Kiểm 2 lăng kính (dữ kiện & chính sách; người xem & biên tập) tối đa 2 vòng trước khi owner xem (tự kiểm theo D-041) | R-17, C5 c, D-035, D-041, CH-7 | S-2 §9, §10 | Met: tự kiểm hai vòng và một review ngoài do owner gửi, đã kiểm với nguồn, ở S-2 §10; không có người kiểm độc lập (D-041) |
 | PB-16 | **Nhóm KHÔNG lời mời (D-049, xen kẽ: 03 không, 04 có, 05 không):** không có dòng mời nào trong cảnh cuối; không "like và subscribe"; cùng khung giờ và nhịp (D-038) | KPI-3, A12, R-12 | Đọc kịch bản | Met: nhóm không lời mời, SC-8 không có dòng mời |
 | PB-17 | Giọng AI đọc đúng tên riêng bằng IPA; chỉ dùng thẻ giọng đã chấp nhận | R-8, KPI-2, AX-10, CH-8 | S-2 §3, §4 | Not yet |
 | PB-18 | Mọi tài nguyên có một dòng nguồn và giấy phép, mỗi cái một mã VA-n | C1, C7, DS-1 | S-2 §7 | Partly: VA-01 đến VA-04 có file; VA-05 đến VA-08 dựng lúc làm mẫu |
@@ -116,11 +116,11 @@ Trạng thái: Met, Partly, Not yet, Waiting. Tách **1.1. Quy tắc cố địn
 - **Ảnh 2 (NAID 17331470):** 4.022 × 6.000 px, rất nét, khung dọc đúng, nhưng **không thấy miệng hầm**: bốn lính đi trên lối mòn; chú thích của NARA nói họ vừa ra khỏi một hầm, và kịch bản chỉ được nói điều đó kèm "the National Archives caption says". Không dùng làm "ảnh ra khỏi hầm". Lính đi đầu: theo chú thích là Stadig, người chụp sau xác định là Bass; kịch bản không nêu tên riêng của lính (PB-29).
 - **Giải pháp (hướng 1, owner chọn 2026-11-11):**
   - VA-01 (bản quét 3.000 px) là ảnh chính cho cảnh mở đầu: thấy cả miệng hầm lẫn người; VA-03 (bản cắt chặt 1.672 × 1.100 px của DocsTeach, SRC-315) chỉ là phương án dự phòng.
-  - VA-04: ảnh miệng hầm cận cảnh ở Tam giác Sắt (SRC-316), **không phải Đức Phổ**; chỉ dùng kèm nhãn trên hình "Iron Triangle, 1967 — a different place" để cho thấy miệng hầm hẹp thế nào; không nêu tên người trong ảnh.
+  - VA-04 (Tam giác Sắt, SRC-316): bỏ từ S-2 bản 0.3 vì là nơi khác, dễ gây liên tưởng sai (review ngoài, đã kiểm).
   - VA-02 giữ lại (owner nhắc 2026-11-11: ảnh cao): 4.022 × 6.000 px, khung dọc, nét nhất; dùng làm cảnh "lính đi trên lối mòn cách Đức Phổ 8 km" kể theo chú thích NARA, lia từ trên xuống, không nói đó là cảnh ra khỏi hầm.
   - `TODO → De-risk phase`: đối chiếu trang catalog gốc cho VA-04 (owner có thể dán trang).
 - **Hầm nào:** hầm trong hai ảnh chưa xác định; kịch bản không được nói đó là hầm Sầu Đâu (S1b §5.4).
 - **Số đo:** các số 60–80 cm, nóc dày trên 5 m là ước lượng của một bài báo (SRC-311); cần một nguồn thứ hai (tài liệu bảo tàng hay sử Đảng bộ) hoặc nêu rõ là lời báo.
-- **Giọng nói:** tên Việt phải có IPA; owner tự thu giọng (D-045).
+- **Giọng nói:** giọng AI của kênh theo D-025 (D-045 chỉ áp cho AMN-11); tên Việt nói bằng phiên âm thường ("Duk Faw"); owner muốn tự thu thì báo để đổi thẻ cuối.
 - Theo [D-041](../../../../Decisions/D-041_amn11-gate2-pass-to-derisk.md), các kiểm độc lập bằng trợ lý tạm ngưng; trợ lý tự kiểm hai lăng kính.
 - Bản tiếng Việt (D-048): owner chưa chọn video nguồn.
