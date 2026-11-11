@@ -26,7 +26,7 @@ Video 07 mở dạng chuyện *cái nàng đang chơi cho biết âm nhạc đ�
 | `Docs/Niches/AMN-8_Museum-Object-Stories/Videos/dong-son-short-sword-2026/` | Thư mục video 07 |
 
 ## Resume (optional; while unfinished)
-- **Last verified (2026-11-11):** D-060 chọn kiếm Đông Sơn `2000.139`; bản ghi Met do owner dán (`SRC-329`), ảnh VA-01 (4.000 × 2.627 px) và VA-02 (đen trắng) lưu; brief v0.1 mở; chưa có nguồn thứ hai riêng cho thanh kiếm (`SRC-330` chỉ bối cảnh).
-- **Unchecked:** tiêu chí 1 đến 4.
-- **Blocker:** không chặn; nguồn thứ hai còn mỏng, kịch bản giữ lời Met kèm "the Met says" nếu không có thêm.
-- **Next action:** bảng `F-n`, kịch bản song ngữ (ưu tiên bản tiếng Việt), kiểm độc lập, gửi owner đọc to.
+- **Last verified (2026-11-11):** kịch bản 0.7 hai ngôn ngữ đã qua hai vòng kiểm độc lập và owner đã đọc to, duyệt; `examples/amn8-07/segments.py` qua `check`; bản đồ `VA-03` và Publish-Pack hai ngôn ngữ đã có (chưa có giọng, chưa dựng).
+- **Unchecked:** dựng bản cuối, kiểm bản dựng, đăng, số liệu 7 ngày (tiêu chí 2 đến 4).
+- **Blocker:** chờ owner tạo giọng tiếng Anh và tiếng Việt (ElevenLabs) và báo số phút đọc.
+- **Next action:** khi có giọng, đặt vào `clips/VA-10_voice*.mp3`, chạy `build.py --lang en` và `--lang vi` với `segments.py`, `review-video`, điền Publish-Pack theo số đo thật, gửi file qua chat.

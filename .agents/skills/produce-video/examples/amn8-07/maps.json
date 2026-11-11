@@ -1,0 +1,13 @@
+{
+  "coast": {
+    "center": [105.5, 19.6],
+    "scale": 210,
+    "frame_y": 930,
+    "zoom_end": 1.05,
+    "places": [
+      {"name": "Hanoi", "lon": 105.85, "lat": 21.03, "main": false},
+      {"name": "Thanh Hoa", "lon": 105.78, "lat": 19.81, "main": true}
+    ],
+    "still": "map-thanh-hoa.jpg"
+  }
+}

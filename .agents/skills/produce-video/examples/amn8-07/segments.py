@@ -1,0 +1,172 @@
+#!/usr/bin/env python3
+"""Edit of AMN-8 video 07, "A handle that outlived its bronze" (Short Sword, Met 2000.139): Public Domain photographs from The Metropolitan
+Museum of Art, a Natural Earth map and an end card. First "light Artifact Showdown" (D-064, CH-14): one comparison scene (SC-7) that puts
+the sword beside a Chinese sword of the Met (12.37.145) in two tiles of one size at one scale (pixels per centimetre), with labels of the same kind.
+
+Usage (from the repository root):
+  FONTS=<Be Vietnam Pro folder> python3 .agents/skills/produce-video/examples/amn8-07/segments.py <out_dir> \
+    [check | stills N.. | N.. | full] [srt=<srt> voice=<mp3> final=<name.mp4> tail=4]
+  (Vietnamese cut: VI=1; or use .agents/skills/produce-video/scripts/build.py with --lang en|vi --segments <this file>.)
+Camera boxes are (focal x, focal y, crop height) in pixels of VA-01 (4000 x 2627) and of the archive photograph VA-02 (1676 x 1248).
+Rules kept here (S-2 §1b, PB-24, PB-27, PB-28, PB-35, CH-9 item 7): every picture carries its source line in its own scene; the two swords of SC-7
+are shown with the same time, the same tile size, the same pixels per centimetre and the same kind of label, and no text ranks them
+(CH-14 SH-1, SH-3); no music, no weapon sounds (PB-28); the map has no borders or sea names (D-022).
+"""
+import os, sys
+from PIL import Image, ImageDraw, ImageFont, ImageFilter
+Image.MAX_IMAGE_PIXELS = None
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..', '..', 'scripts'))
+import render_lib as R
+
+VID = 'Docs/Niches/AMN-8_Museum-Object-Stories/Videos/dong-son-short-sword-2026'
+VI = bool(os.environ.get('VI'))                # VI=1: the Vietnamese cut (on-screen text in Vietnamese; script and subtitles from vi/, D-048)
+def tr(en, vi): return vi if VI else en
+IMG = lambda n: Image.open(os.path.join(VID, 'images', n)).convert('RGB')
+SW = IMG('VA-01_dong-son-short-sword-2000.139-1.jpg')            # 4000 x 2627, handle on the left, blade on the right
+OLD = IMG('VA-02_dong-son-short-sword-2000.139-2.jpg')           # 1676 x 1248, black and white archive photograph of the same sword
+CN = IMG('VA-06_chinese-sword-met-25653-1.jpg')                  # 4000 x 2250, Chinese sword, Met 12.37.145
+MAP = IMG('VA-03_map-thanh-hoa_vi.jpg' if VI else 'VA-03_map-thanh-hoa.jpg')   # Natural Earth coast and land only (D-022)
+for _i in (SW, OLD, CN): _i.orient_from_wide = True
+
+SRC_01 = tr('Image: The Metropolitan Museum of Art · 2000.139', 'Ảnh: The Metropolitan Museum of Art · 2000.139')
+SRC_02 = tr('Image: The Metropolitan Museum of Art · 2000.139 (archive photo)', 'Ảnh: The Metropolitan Museum of Art · 2000.139 (ảnh tư liệu)')
+SRC_06 = tr('Image: The Metropolitan Museum of Art · 12.37.145', 'Ảnh: The Metropolitan Museum of Art · 12.37.145')
+TITLE_Y = 380
+
+# camera boxes on SW (the handle with its circles is at the left end; the guard is near x 1500; the blade runs to x 3860)
+H_WIDE = (900, 1430, 1900)                  # the whole handle and the guard
+H_CLOSE = (560, 1420, 1100)                 # the circles at the end of the handle
+H_CLOSE2 = (620, 1420, 900)
+B_TIP = (3100, 1380, 1700)                  # the rusted blade
+B_MID = (1900, 1480, 1700)
+def go(img, keys, t): return R.rgba(R.move(img, keys, t))
+
+def sc1(vo, d):
+    K = [(0, H_WIDE), (2.4, H_CLOSE), (d, H_CLOSE)]
+    R.sound('whoosh', 0.2, 1.6)
+    t_t = 1.2
+    def f(t):
+        fr = go(SW, K, t)
+        R.put(fr, R.text(tr('LOOK AT THE HANDLE', 'NHÌN VÀO CHUÔI'), 'title', cy=TITLE_Y), R.fade(t, t_t, d + 1))
+        R.put(fr, R.text(tr('Real museum photograph · The Metropolitan Museum of Art · 2000.139',
+                            'Ảnh bảo tàng thật · The Metropolitan Museum of Art · 2000.139'), 'credit'), R.fade(t, 0.2, d + 1))   # CH-9: one source line, first seconds
+        return fr
+    return f
+
+def sc2(vo, d):
+    t_h = R.at(vo, d, tr('Its slender handle', 'Chuôi thon'))
+    K = [(0, B_TIP), (t_h - 0.3, B_MID), (d, H_WIDE)]
+    R.sound('tick', 0.4); R.sound('tick', t_h)
+    def f(t):
+        fr = go(SW, K, t)
+        R.put(fr, R.text(SRC_01, 'credit'), R.fade(t, 0.2, d + 1))
+        R.put(fr, R.text(tr('IRON BLADE', 'LƯỠI SẮT'), 'note', cy=1215, size=44), R.fade(t, 0.4, t_h - 0.1))
+        R.put(fr, R.text(tr('BRONZE HANDLE', 'CHUÔI ĐỒNG'), 'note', cy=1215, size=44), R.fade(t, t_h, d + 1)); return fr
+    return f
+
+def sc3(vo, d):
+    t_u = R.at(vo, d, tr('in the museum', 'theo lời bảo tàng'))
+    K = [(0, H_WIDE), (2.0, H_CLOSE), (d, H_CLOSE2)]
+    R.sound('chime', max(0.5, t_u - 0.2))
+    def f(t):
+        fr = go(SW, K, t)
+        R.put(fr, R.text(SRC_01, 'credit'), R.fade(t, 0.2, d + 1))
+        R.put(fr, R.text(tr('THE MET: “LINKED SPIRAL MOTIFS”', 'MET: “HOA VĂN XOẮN ỐC NỐI NHAU”'), 'note', cy=1215, size=40), R.fade(t, 0.4, t_u - 0.1))
+        R.put(fr, R.text(tr('THE MET: “UP TO THIS POINT, UNPRECEDENTED”', 'MET: “CHO ĐẾN NAY, CHƯA TỪNG CÓ TIỀN LỆ”'), 'note', cy=1215, size=40), R.fade(t, t_u, d + 1)); return fr
+    return f
+
+def sc4(vo, d):
+    t_s = R.at(vo, d, tr('This sword is said', 'Thanh kiếm này được cho là'))
+    Km = [(0, R.wide(MAP)), (d, R.wide(MAP, 0.05))]
+    R.sound('whoosh', 0.1, 1.2); R.sound('tick', t_s)
+    def f(t):
+        fr = go(MAP, Km, t)
+        R.put(fr, R.text(tr('Map: Natural Earth', 'Bản đồ: Natural Earth'), 'credit'), R.fade(t, 0.2, d + 1))
+        R.put(fr, R.text(tr('SAID TO COME FROM: THANH HOA', 'ĐƯỢC CHO LÀ TỪ THANH HÓA'), 'note', cy=1215, size=40), R.fade(t, t_s, d + 1))
+        R.put(fr, R.text(tr('(THE MET)', '(THEO MET)'), 'note', cy=1268, size=40), R.fade(t, t_s, d + 1)); return fr
+    return f
+
+def sc5(vo, d):
+    t_n = R.at(vo, d, tr('nineteenth century', 'thế kỷ mười chín'))
+    K = [(0, (1380, 420, 900)), (d, (520, 800, 900))]
+    R.sound('tick', 0.4)
+    def f(t):
+        fr = go(OLD, K, t)
+        R.put(fr, R.text(SRC_02, 'credit'), R.fade(t, 0.2, d + 1))
+        R.put(fr, R.text(tr('ARCHIVE PHOTO OF THIS SWORD · THE MET', 'ẢNH TƯ LIỆU CỦA CHÍNH THANH KIẾM NÀY · MET'), 'note', cy=1215, size=40), R.fade(t, 0.4, t_n - 0.6))
+        R.put(fr, R.text(tr('SIMILAR SWORDS STILL USED IN THE 1800s (NOT SHOWN)', 'KIẾM TƯƠNG TỰ VẪN ĐƯỢC DÙNG THẾ KỶ 19 (KHÔNG CÓ ẢNH)'), 'note', cy=1215, size=40), R.fade(t, t_n - 0.5, d + 1)); return fr
+    return f
+
+def sc6(vo, d):
+    K = [(0, R.wide(SW)), (d, R.wide(SW, 0.05))]
+    R.sound('chime', 0.4)
+    def f(t):
+        fr = go(SW, K, t)
+        R.put(fr, R.text(SRC_01, 'credit'), R.fade(t, 0.2, d + 1))
+        R.put(fr, R.text(tr('THE MET: 2,000+ YEARS OF CONTINUITY', 'MET: HƠN 2.000 NĂM LIÊN TỤC'), 'note', cy=1215, size=40), R.fade(t, 0.8, d + 1)); return fr
+    return f
+
+# SC-7: two tiles of the same size, the same pixels per centimetre, each photograph untouched (the object is never cut out or retouched; only the
+# flat museum backdrop is extended to the tile, SH-3). Native scale: the sword of VA-01 spans 3680 px for 61 cm, the sword of VA-06 spans 3540 px for 46.7 cm.
+TILE_W, TILE_H = 1000, 330
+S1 = TILE_W / 3850.0                                           # tile pixels per source pixel of VA-01
+S6 = S1 * (3680 / 61.0) / (3540 / 46.7)                        # the same tile pixels per centimetre for VA-06
+def _tile(img, s, cx, cy, bg):
+    t = Image.new('RGB', (TILE_W, TILE_H), bg); sc_ = img.resize((int(img.width * s), int(img.height * s)), Image.LANCZOS)
+    t.paste(sc_, (int(TILE_W / 2 - cx * s), int(TILE_H / 2 - cy * s))); return t.convert('RGBA')
+T_SW = _tile(SW, S1, 2030, 1405, (145, 142, 144))
+T_CN = _tile(CN, S6, 1930, 1125, (237, 236, 235))
+def _compare(t, d, a):
+    fr = Image.new('RGBA', (R.W, R.H), R.BG + (255,))
+    lay = Image.new('RGBA', (R.W, R.H), (0, 0, 0, 0)); lay.alpha_composite(T_SW, ((R.W - TILE_W) // 2, 470)); lay.alpha_composite(T_CN, ((R.W - TILE_W) // 2, 935))
+    R.put(fr, lay, a); return fr
+
+def sc7(vo, d):
+    t_q = R.at(vo, d, tr('If you had to', 'Nếu chỉ được'))
+    R.sound('whoosh', 0.2, 1.4); R.sound('tick', 1.6)
+    def f(t):
+        fr = _compare(t, d, R.fade(t, 0.3, d + 1))
+        a = R.fade(t, 1.6, d + 1)                                           # both swords, both labels and both source lines appear together (SH-3)
+        R.put(fr, R.text(tr('THE MET · VIETNAMESE · ca. 5th–2nd c. BCE · L 61 cm', 'MET · VIỆT NAM · khoảng TK 5–2 TCN · DÀI 61 cm'), 'note', cy=430, size=40), a)
+        R.put(fr, R.text(SRC_01, 'note', cy=830, size=40), a)
+        R.put(fr, R.text(tr('THE MET · CHINESE · 5th–4th c. BCE · L 46.7 cm', 'MET · TRUNG QUỐC · TK 5–4 TCN · DÀI 46,7 cm'), 'note', cy=900, size=40), a)
+        R.put(fr, R.text(SRC_06, 'note', cy=1295, size=40), a); return fr
+    return f
+
+def _end_card():
+    """CH-9 / D-033 / CH-13: the object's record, the sources of the picture and of the words, the follow line and the commitment of the channel."""
+    L = Image.new('RGBA', (R.W, R.H), R.BG + (255,)); dr = ImageDraw.Draw(L)
+    dr.rounded_rectangle([70, 360, 1010, 1260], radius=20, fill=(24, 28, 34, 255), outline=R.CARD_LINE + (255,), width=3)
+    rows = ([('SHORT SWORD', R.BOLD(), 52, R.GOLD), ('Bronze, iron · L 61 cm', R.BOLD(), 40, R.WHITE),
+             ('Vietnamese, ca. 5th–2nd century BCE', R.REG(), 40, R.CARD), ('The Metropolitan Museum of Art · 2000.139', R.REG(), 40, R.CARD),
+             ('Image: Public Domain · Card: original graphic', R.REG(), 40, R.CARD), None,
+             ('Script & fact-check: Objects of Asia team', R.REG(), 40, R.GOLD), ('Narration: AI voice', R.REG(), 40, R.CARD), None,
+             ('Follow Objects of Asia', R.BOLD(), 46, R.WHITE), None,
+             ('We would rather leave a question', R.REG(), 40, R.CARD), ('unanswered than give an answer', R.REG(), 40, R.CARD), ('the evidence cannot support.', R.REG(), 40, R.CARD)] if not VI else
+            [('ĐOẢN KIẾM', R.BOLD(), 52, R.GOLD), ('Đồng, sắt · dài 61 cm', R.BOLD(), 40, R.WHITE),
+             ('Việt Nam, khoảng TK 5–2 TCN', R.REG(), 40, R.CARD), ('The Metropolitan Museum of Art · 2000.139', R.REG(), 40, R.CARD),
+             ('Ảnh: miền công cộng · Thẻ: đồ họa tự làm', R.REG(), 40, R.CARD), None,
+             ('Kịch bản & kiểm chứng: Objects of Asia', R.REG(), 40, R.GOLD), ('Giọng đọc: AI', R.REG(), 40, R.CARD), None,
+             ('Follow Objects of Asia', R.BOLD(), 46, R.WHITE), None,
+             ('Thà để ngỏ một câu hỏi còn hơn', R.REG(), 40, R.CARD), ('đưa ra câu trả lời mà bằng chứng', R.REG(), 40, R.CARD), ('không bảo vệ được.', R.REG(), 40, R.CARD)])
+    y = 400
+    for r in rows:
+        if r is None: dr.line([(150, y + 6), (930, y + 6)], fill=R.CARD_LINE + (180,), width=2); y += 26; continue
+        txt, fn, size, col = r; dr.text((540, y), txt, font=ImageFont.truetype(fn, size), fill=col + (255,), anchor='mt'); y += size + 20
+    return L
+END_CARD = _end_card()
+
+def sc8(vo, d):
+    t_card = d - 4.0
+    K = [(0, R.wide(SW)), (d, R.wide(SW, 0.05))]
+    R.sound('card', max(0.5, t_card - 0.1)); R.sound('linger', t_card, 4.0)    # CH-11 (owner, 2026-11-11): SFX-07 under the last 4 s of every AMN-8 video
+    def f(t):
+        fr = R.crossfade(lambda tt: go(SW, K, tt), lambda tt: END_CARD.copy(), t, t_card - 0.3, 0.5)
+        if t < t_card - 0.3: R.put(fr, R.text(SRC_01, 'credit'), R.fade(t, 0.2, t_card - 0.2))
+        return fr
+    return f
+
+SEGMENTS = {1: (8, sc1, 'sc1.mp4'), 2: (12, sc2, 'sc2.mp4'), 3: (14, sc3, 'sc3.mp4'), 4: (13, sc4, 'sc4.mp4'), 5: (14, sc5, 'sc5.mp4'),
+            6: (11, sc6, 'sc6.mp4'), 7: (14, sc7, 'sc7.mp4'), 8: (12, sc8, 'sc8.mp4')}
+if __name__ == '__main__':
+    R.run(os.path.join(VID, 'vi') if VI else VID, SEGMENTS, sys.argv[1], sys.argv[2:])

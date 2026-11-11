@@ -3,7 +3,7 @@
 | Field | Value |
 | :--- | :--- |
 | Version | 0.7 (2026-11-11): sửa cùng bản Anh sau vòng 2 của phần mới (bỏ \"Đông Sơn hay Trung Quốc?\", một câu hỏi thực dụng, \"từ Việt Nam\", \"mà bảo tàng gọi là\") · 0.6 (2026-11-11): câu hỏi cuối thực dụng (đường xa), mọi hình có dòng nguồn · 0.5 (2026-11-11): theo owner (cảnh so sánh hai thanh kiếm Đông Sơn và Trung Quốc, SC-8 lời kênh, SC-1 mở bằng tuổi) · 0.4: theo owner (`D-062`): câu hỏi cuối mới, thêm SC-8 lời hứa kênh và Follow · 0.3: sửa cùng bản Anh sau vòng 2 (câu hỏi cuối mới, SC-4 gọn, "đặc trưng của Thái Lan") · 0.2: sửa cùng bản Anh sau kiểm độc lập vòng 1 (giữ "cho đến nay", "trang trí bằng", nhãn đúng điều hình cho thấy, câu hỏi cuối nối Insight, lời nói tự nhiên hơn) · 0.1: bản nháp đầu theo `D-053` |
-| Status | **Chờ owner đọc to và duyệt bản 0.7** (`D-053`, `D-055`) (`D-053`, `D-055`) |
+| Status | **Owner đã đọc to và duyệt bản 0.7** (2026-11-11, `D-053`, `D-055`); chờ giọng của owner (`D-053`, `D-055`) |
 | Brief & Nguồn | Dùng chung [Pilot-Brief.md](../Pilot-Brief.md) và `F-1`..`F-9` tại [S2_facts-and-script.md §1](../S2_facts-and-script.md#1-facts) |
 | Kênh đăng | TikTok (`D-048`, tách riêng số đo khỏi bản Anh) |
 | Kết quả đo | `vi/Results.md` (lập khi vào bước giọng và dựng) |
@@ -73,3 +73,4 @@ Dùng chung sổ `VA` tại [kịch bản gốc §7](../S2_facts-and-script.md#7
 | 3 | Kiểm độc lập 2 lăng kính vòng 2 (phiên riêng, bản 0.2) | Sửa trước khi gửi owner (cùng các lỗi của bản Anh) | Đã sửa thành bản 0.3; hết số vòng tối đa, trình owner đọc to |
 | 4 | Owner (chat, bản 0.3) | Muốn câu hỏi mở, lời mời follow, lời hứa của kênh (`D-062`) | Bản 0.4: SC-7 đổi câu hỏi, thêm SC-8 |
 | 5 | Kiểm độc lập 2 lăng kính, vòng 2 của phần mới (phiên riêng, bản 0.6) | Sửa trước khi gửi owner (cùng các lỗi của bản Anh, thêm SC-7 lệch bản Anh) | Đã sửa thành bản 0.7; hết hai vòng, trình owner đọc to |
+| 6 | Owner (đọc to cả hai bản 0.7) | **Duyệt** (2026-11-11), giờ đọc: chờ owner báo | Dựng mẫu `examples/amn8-07/segments.py`, bản đồ `VA-03`, Publish-Pack hai ngôn ngữ; chờ giọng |

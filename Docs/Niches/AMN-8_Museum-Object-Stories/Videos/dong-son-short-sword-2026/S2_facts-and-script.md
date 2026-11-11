@@ -3,7 +3,7 @@
 | Field | Value |
 | :--- | :--- |
 | Version | 0.7 (2026-11-11): sửa sau kiểm độc lập vòng 2 của phần mới (5 mức cao, 9 mức vừa): bỏ \"Dong Son, or China?\" (chọn phe quốc gia), một câu hỏi 15 từ nối Insight, SC-4 đồng bộ, ảnh hai kiếm cùng tỉ lệ và nền, EI-1/3/4 khớp kịch bản, một dòng nguồn ở SC-1 · 0.6 (2026-11-11): câu hỏi cuối theo tiêu chí thực dụng (đường xa) thay "đẹp hơn"; mọi hình có dòng nguồn trên màn hình; chọn cách "Showdown nhẹ" · 0.5 (2026-11-11): theo owner viết lại SC-7 (kiếm Đông Sơn cạnh kiếm Trung Quốc cùng thời của Met, hai lựa chọn vì chưa có ảnh kiếm Nhật Bản) và SC-8 (lời kênh), mở bằng tuổi thanh kiếm ở SC-1 · 0.4: theo owner (`D-062`): câu hỏi cuối mời người xem nói về vật của mình, thêm SC-8 lời hứa của kênh và lời mời follow; cần kiểm lại SC-7 và SC-8; SC-7 không mở bằng "Next time you see…" theo D-061 · 0.3: sửa sau kiểm độc lập vòng 2 (câu hỏi cuối mới nối Insight: hình dáng hay chất liệu quan trọng hơn; nhãn trích đúng thứ tự Met; "characteristic of Thailand"; SC-4 gọn còn làng và Thanh Hóa; hai nhãn SC-5; VA-04 ghi bỏ) · 0.2: sửa sau kiểm độc lập vòng 1 (1 lỗi chặn, 3 mức cao, 8 mức vừa): giữ vế "up to this point" của Met, thẻ cuối ghi đúng "Vietnamese", nhãn SC-4 và SC-5 nói đúng điều hình cho thấy, câu hỏi cuối nối với Insight (hình dáng bền), "decorated" thay "covered", bỏ "hands once held" · 0.1: bản nháp đầu từ bản ghi Met do owner dán (`SRC-329`) |
-| Status | **Chờ owner đọc to và duyệt bản 0.7** (`D-053`, `D-055`); đã đủ hai vòng kiểm độc lập của các phần mới (`D-035`) (`D-053`, `D-055`) |
+| Status | **Owner đã đọc to và duyệt bản 0.7** (2026-11-11, `D-053`, `D-055`); `segments.py` đã dựng mẫu và qua `check`; chờ giọng của owner (`D-053`, `D-055`) |
 | Tests | R-14, R-15, R-16, R-17, A10, D-051, D-060 |
 | Brief | [Pilot-Brief.md](Pilot-Brief.md) |
 | Next step | Owner đọc to cả hai bản ([vi/S2_script_vi.md](vi/S2_script_vi.md)) |
@@ -98,7 +98,7 @@ Objects of Asia. Each artifact, one thing most people miss. Real museum pieces, 
 | VA-01 | Ảnh chính *Short Sword* (`4000 × 2627 px`): `images/VA-01_dong-son-short-sword-2000.139-1.jpg` | Met Open Access `2000.139` (`SRC-329`) | Public Domain | 2026-11-11 |
 | VA-02 | Ảnh đen trắng tư liệu của Met (`1676 × 1248 px`): `images/VA-02_dong-son-short-sword-2000.139-2.jpg` | Met Open Access `2000.139` (`SRC-329`) | Public Domain | 2026-11-11 |
 | VA-04 | (bỏ: chưa từng cấp) | — | — | — |
-| VA-03 | Bản đồ vùng Thanh Hóa (không biên giới): `clips/VA-03_map-thanh-hoa.mp4` (chưa dựng) | `Natural Earth` (`D-022`) | Public Domain | — |
+| VA-03 | Bản đồ vùng Thanh Hóa (không biên giới, không tên biển): `images/VA-03_map-thanh-hoa.jpg` (bản Anh) và `images/VA-03_map-thanh-hoa_vi.jpg` (bản Việt), làm bằng `maps.py` từ `examples/amn8-07/maps.json` | `Natural Earth` (`D-022`) | Public Domain | 2026-11-11 |
 | VA-06 | Ảnh *Sword* của Met, Trung Quốc (`4000 × 2250 px`): `images/VA-06_chinese-sword-met-25653-1.jpg` | Met Open Access `12.37.145` (`SRC-331`) | Public Domain | 2026-11-11 |
 | VA-07 | (bỏ: ảnh kiếm Nhật Bản không tìm được nguồn miễn phí đã kiểm; owner chọn phương án hai lựa chọn) | — | — | — |
 | VA-05 | Thẻ nguồn hai lớp 4 giây cuối, kèm dòng "Follow Objects of Asia": dựng trong `segments.py` (`CH-9`, chưa dựng) | Tác phẩm tự vẽ | In-house | — |
@@ -121,3 +121,4 @@ Objects of Asia. Each artifact, one thing most people miss. Real museum pieces, 
 | 3 | Kiểm độc lập 2 lăng kính vòng 2 (phiên riêng, bản 0.2) | Sửa trước khi gửi owner: 1 lỗi mức cao mới (câu hỏi cuối đưa ra ý chưa dựng), 8 mức vừa (nhãn trích sai thứ tự, "until the 1800s", "especially in Thailand", SC-4 nhiều ý, nhãn dài, đồng bộ), 7 mức nhẹ | Đã sửa thành bản 0.3 (xem Version); hết số vòng tối đa, bản 0.3 trình owner đọc to |
 | 4 | Owner (chat, bản 0.3) | Muốn câu hỏi mở cho khán giả thể hiện mình, lời mời follow và lời hứa, triết lý của kênh (`D-062`) | Bản 0.4: SC-7 đổi câu hỏi, thêm SC-8; cần kiểm độc lập phần mới |
 | 5 | Kiểm độc lập 2 lăng kính, vòng 2 của phần mới (phiên riêng, bản 0.6) | Sửa trước khi gửi owner: 0 chặn, 5 cao ("Dong Son, or China?" chọn phe, hai câu hỏi 19 từ, SC-4 lệch §2/§4, ảnh hai kiếm không công bằng, mục 1b tự mâu thuẫn), 9 vừa, 4 nhẹ | Đã sửa thành bản 0.7; hết hai vòng, trình owner đọc to |
+| 6 | Owner (đọc to cả hai bản 0.7) | **Duyệt** (2026-11-11), giờ đọc: chờ owner báo | Dựng mẫu `examples/amn8-07/segments.py`, bản đồ `VA-03`, Publish-Pack hai ngôn ngữ; chờ giọng |
