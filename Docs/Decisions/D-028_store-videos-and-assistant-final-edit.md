@@ -2,7 +2,7 @@
 
 **Scope:** cả dự án (lưu video); AMN-8 video thử 01 và các video sau (cách dựng)
 **Date:** 2026-11-06
-**Status:** Accepted. Thay D-023 (chỉ cho đoạn tài nguyên dưới 5 MB). Thay một phần D-021: người dựng thuê ngoài thành phương án dự phòng
+**Status:** Accepted; phần lưu video trong repo bị [D-056](D-056_amn8-local-build-no-video-in-git.md) thay cho video AMN-8 từ video 06. Thay D-023 (chỉ cho đoạn tài nguyên dưới 5 MB). Thay một phần D-021: người dựng thuê ngoài thành phương án dự phòng
 **Decided by:** The owner: *"vẫn lưu video, sửa quy tắt đi, bạn ko cầnn gen script đâu, sau khi có voice, tui tự bảo phần mềm gen script. sau đó nhờ sonet đánh giá […] luôn nhé, nhớ cập kiến thức trên internet nữa"* (chat, 2026-11-06, SRC-187), trả lời câu hỏi "có nên dùng luôn video trợ lý làm" và đề xuất A, B, C. Dịch: vẫn lưu video, sửa quy tắc đi; bạn không cần tự làm phần chữ theo giọng, có giọng rồi tôi tự cho phần mềm tạo file phụ đề; sau đó nhờ Sonnet đánh giá [quy trình], nhớ cập nhật kiến thức trên internet. Rồi owner hỏi thêm: *"hay tui post voice, để bạn làm phụ đề luôn?"* (SRC-188); trợ lý nhận làm phụ đề từ file giọng.
 
 | Label | Meaning |

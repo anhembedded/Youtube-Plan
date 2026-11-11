@@ -5,7 +5,7 @@ Usage: prepublish.py VIDEO_DIR [--cut FILE] [--title-max 70] [--line-max 90]
 Prints a Markdown table of PASS/FLAG/REVIEW rows. It checks what a script can check (version lock, unfilled
 placeholders, lengths, links, state drift, facts comment); wording, policy and fit stay with a person (references/checklist.md).
 """
-import argparse, glob, hashlib, os, re, subprocess
+import argparse, glob, hashlib, json, os, re, subprocess
 
 def sha12(p):
     h = hashlib.sha256()
@@ -29,11 +29,16 @@ def main():
     def row(i, c, v, ok, flag='FLAG'): R.append((i, c, v, 'PASS' if ok else flag))
     cuts = sorted(glob.glob(os.path.join(d, 'final', '*.mp4')), key=os.path.getmtime)
     cut = a.cut or (cuts[-1] if cuts else None)
-    if not cut or not os.path.exists(cut):
-        print('No cut found in %s/final' % d); return
-    sh = sha12(cut); size = os.path.getsize(cut) / 2**20
-    c2 = open(cut, 'rb').read().count(b'c2pa')
-    row('PP-1', 'Cut file, size <= 50 MiB (D-028)', '%s, %.1f MiB, sha256 %s' % (os.path.basename(cut), size, sh), size <= 50)
+    mfs = sorted(glob.glob(os.path.join(d, 'build-manifest*.json')))
+    if cut and os.path.exists(cut):
+        sh = sha12(cut); size = os.path.getsize(cut) / 2**20; c2 = open(cut, 'rb').read().count(b'c2pa'); cutname = os.path.basename(cut); src = 'file in the repository'
+    elif mfs:   # D-056: the cut is built locally and is not in the repository; the manifest carries what was measured at the build
+        man = json.load(open(mfs[0], encoding='utf-8')); o = man['output']
+        sh = o['sha256_12']; size = o['size_bytes'] / 2**20; c2 = o['c2pa_count']; cutname = o['file_name']; src = 'from %s (D-056, built locally)' % os.path.basename(mfs[0])
+        cut = os.path.join(d, 'final', cutname)
+    else:
+        print('No cut found in %s/final and no build-manifest*.json' % d); return
+    row('PP-1', 'Cut file, size <= 50 MiB (D-028, D-056)', '%s, %.1f MiB, sha256 %s, %s' % (cutname, size, sh, src), size <= 50)
     row('PP-2', 'No C2PA signature (CH-9)', str(c2), c2 == 0)
     res = os.path.join(d, 'Results.md'); rt = open(res, encoding='utf-8').read() if os.path.exists(res) else ''
     row('PP-3', 'Version lock: Results.md logs a review of exactly this file (sha256)', 'found' if sh in rt else 'not found', sh in rt)

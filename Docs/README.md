@@ -215,6 +215,7 @@ Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nh�
 | D-053 | AMN-8: bước kịch bản có bản tiếng Việt và kiểm bởi phiên làm việc riêng; bảng dữ kiện thành bình luận nguồn khi đăng — [chi tiết](Decisions/D-053_amn8-script-stage-vi-review-facts-comment.md) | R-17, R-18, D-035, D-041, D-048 | Accepted | 2026-11-11 |
 | D-054 | AMN-8: mọi video có một câu mời bình luận tinh tế; thay nhóm không lời mời của D-049 — [chi tiết](Decisions/D-054_amn8-subtle-comment-prompt-every-video.md) | A12, A21, R-12, KPI-3, AX-9, D-049 | Accepted | 2026-11-11 |
 | D-055 | AMN-8: lời kể viết cho tai (nhịp câu đa dạng, câu chuyển ý được phép, thay "câu ngắn" của D-034); owner đọc to cả hai bản trước khi duyệt — [chi tiết](Decisions/D-055_amn8-voice-first-narration-and-owner-read-aloud.md) | O2, C3, KPI-7, AX-5, R-17, D-034, D-036 | Accepted | 2026-11-11 |
+| D-056 | AMN-8: dựng bản cuối cục bộ bằng một lệnh, video không đưa vào Git, manifest khóa phiên bản (từ video 06) — [chi tiết](Decisions/D-056_amn8-local-build-no-video-in-git.md) | R-18, D-028, D-053, C3 | Accepted | 2026-11-11 |
 | D-049 | AMN-8: thử lời mời tương tác trong video, xen kẽ có và không có, từ video kế tiếp — [chi tiết](Decisions/D-049_amn8-cta-ab-test.md) | A12, A21, R-12, KPI-3, KPI-4 | Accepted | 2026-11-10 |
 | D-020 | Dùng ảnh di tích Đồng Dương trong sách Parmentier 1918 (miền công cộng) cho video thử của AMN-8 — [chi tiết](Decisions/D-020_use-public-domain-parmentier-1918-photos.md) | Gate 3, C1, C7 | Accepted (dòng ghi nguồn đổi theo D-027) | 2026-11-04 |
 
