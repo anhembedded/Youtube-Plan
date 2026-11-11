@@ -64,18 +64,54 @@ def go(img, keys, t): return R.rgba(R.move(img, keys, t))
 def _make_caliper_hud():
     """FX-04: Measurement HUD scale calipers showing 26.8 cm / 10.5 in."""
     L = Image.new('RGBA', (R.W, R.H), (0, 0, 0, 0)); dr = ImageDraw.Draw(L)
-    x = 880; y1, y2 = 360, 1280
-    dr.line([(x - 24, y1), (x + 24, y1)], fill=R.GOLD + (240,), width=3)
-    dr.line([(x - 24, y2), (x + 24, y2)], fill=R.GOLD + (240,), width=3)
-    dr.line([(x, y1), (x, y2)], fill=R.CARD_LINE + (200,), width=2)
+    x = 840; y1, y2 = 320, 1420
+    dr.line([(760, y1), (920, y1)], fill=R.GOLD + (240,), width=4)
+    dr.line([(760, y2), (920, y2)], fill=R.GOLD + (240,), width=4)
+    dr.line([(x, y1), (x, y2)], fill=R.GOLD + (255,), width=3)
     by = (y1 + y2) // 2
-    dr.rounded_rectangle([x - 72, by - 55, x + 72, by + 55], radius=12, fill=(24, 28, 34, 230), outline=R.GOLD + (230,), width=2)
-    dr.text((x, by - 42), "26.8 CM", font=ImageFont.truetype(R.BOLD(), 28), fill=R.GOLD + (255,), anchor='mt')
-    dr.text((x, by - 6), "10.5 IN", font=ImageFont.truetype(R.REG(), 22), fill=R.CARD + (230,), anchor='mt')
-    dr.text((x, by + 22), "H", font=ImageFont.truetype(R.REG(), 18), fill=R.WHITE + (180,), anchor='mt')
+    dr.rounded_rectangle([x - 85, by - 55, x + 85, by + 55], radius=14, fill=(24, 28, 34, 235), outline=R.GOLD + (240,), width=2)
+    dr.text((x, by - 40), tr("26.8 CM", "26,8 CM"), font=ImageFont.truetype(R.BOLD(), 30), fill=R.GOLD + (255,), anchor='mt')
+    dr.text((x, by - 4), tr("10.5 IN", "10,5 INCH"), font=ImageFont.truetype(R.REG(), 22), fill=R.WHITE + (240,), anchor='mt')
+    dr.text((x, by + 24), tr("OVERALL HEIGHT", "CHIỀU CAO TỔNG THỂ"), font=ImageFont.truetype(R.REG(), 16), fill=R.CARD + (220,), anchor='mt')
     L.info["bbox"] = R._ink(L)
     return L
 CALIPER_HUD = _make_caliper_hud()
+
+def _make_timeline_hud():
+    """FX-07: Historical timeline HUD for 12th century Khmer Empire."""
+    L = Image.new('RGBA', (R.W, R.H), (0, 0, 0, 0)); dr = ImageDraw.Draw(L)
+    box = [70, 380, 1010, 880]
+    dr.rounded_rectangle(box, radius=20, fill=(20, 24, 30, 230), outline=R.GOLD + (220,), width=2)
+    dr.text((540, 410), tr("12TH CENTURY KHMER HISTORICAL TIMELINE", "TIẾN TRÌNH LỊCH SỬ ĐẾ CHẾ KHMER (THẾ KỶ 12)"), font=ImageFont.truetype(R.BOLD(), 30), fill=R.GOLD + (255,), anchor='mt')
+    dr.line([(120, 455), (960, 455)], fill=R.CARD_LINE + (160,), width=1)
+    axis_y = 530
+    dr.line([(140, axis_y), (940, axis_y)], fill=R.CARD_LINE + (220,), width=4)
+    # Node 1: Suryavarman II
+    n1_x = 320
+    dr.ellipse([n1_x - 14, axis_y - 14, n1_x + 14, axis_y + 14], fill=R.GOLD + (255,))
+    dr.ellipse([n1_x - 6, axis_y - 6, n1_x + 6, axis_y + 6], fill=(20, 24, 30, 255))
+    dr.text((n1_x, axis_y - 35), "1113 – 1150", font=ImageFont.truetype(R.BOLD(), 26), fill=R.GOLD + (255,), anchor='mb')
+    dr.text((n1_x, axis_y + 25), "SURYAVARMAN II", font=ImageFont.truetype(R.BOLD(), 26), fill=R.WHITE + (255,), anchor='mt')
+    dr.text((n1_x, axis_y + 60), tr("Built Angkor Wat for god VISHNU", "Xây Angkor Wat thờ thần VISHNU"), font=ImageFont.truetype(R.REG(), 22), fill=R.CARD + (240,), anchor='mt')
+    dr.text((n1_x, axis_y + 88), tr("HINDUISM", "ẤN ĐỘ GIÁO (HINDUISM)"), font=ImageFont.truetype(R.BOLD(), 20), fill=R.GOLD + (240,), anchor='mt')
+    dr.rounded_rectangle([n1_x - 170, axis_y + 120, n1_x + 170, axis_y + 175], radius=8, fill=(35, 42, 50, 240), outline=R.GOLD + (200,), width=1)
+    dr.text((n1_x, axis_y + 130), tr("★ DATING OF OUR ALTARPIECE", "★ NIÊN ĐẠI PHO TƯỢNG 1942.149"), font=ImageFont.truetype(R.BOLD(), 20), fill=R.GOLD + (255,), anchor='mt')
+    dr.text((n1_x, axis_y + 152), tr("(Tantric Buddhist in a Hindu reign)", "(Tượng Phật Mật tông trong triều Hindu)"), font=ImageFont.truetype(R.REG(), 18), fill=R.WHITE + (200,), anchor='mt')
+    # Node 2: Jayavarman VII
+    n2_x = 760
+    dr.ellipse([n2_x - 12, axis_y - 12, n2_x + 12, axis_y + 12], fill=R.WHITE + (255,))
+    dr.ellipse([n2_x - 5, axis_y - 5, n2_x + 5, axis_y + 5], fill=(20, 24, 30, 255))
+    dr.text((n2_x, axis_y - 35), "1181 – 1218", font=ImageFont.truetype(R.BOLD(), 26), fill=R.WHITE + (255,), anchor='mb')
+    dr.text((n2_x, axis_y + 25), "JAYAVARMAN VII", font=ImageFont.truetype(R.BOLD(), 26), fill=R.WHITE + (255,), anchor='mt')
+    dr.text((n2_x, axis_y + 60), tr("State conversion to Buddhism", "Phật giáo cấp nhà nước"), font=ImageFont.truetype(R.REG(), 22), fill=R.CARD + (240,), anchor='mt')
+    dr.text((n2_x, axis_y + 88), tr("MAHAYANA & TANTRIC", "ĐẠI THỪA & MẬT TÔNG"), font=ImageFont.truetype(R.BOLD(), 20), fill=R.CARD_LINE + (240,), anchor='mt')
+    # Clarification
+    dr.line([(120, 750), (960, 750)], fill=R.CARD_LINE + (140,), width=1)
+    dr.text((540, 775), tr("GOD VISHNU: SUPREME PRESERVER DEITY OF HINDUISM", "THẦN VISHNU: ĐẤNG BẢO TRỢ TỐI CAO CỦA ẤN ĐỘ GIÁO (HINDUISM)"), font=ImageFont.truetype(R.BOLD(), 23), fill=R.GOLD + (255,), anchor='mt')
+    dr.text((540, 815), tr("Paradox: Buddhist altarpiece cast during a glorious Hindu period", "Nghịch lý: Pho tượng Phật Mật tông được đúc ngay trong thời kỳ Hindu giáo rực rỡ"), font=ImageFont.truetype(R.REG(), 21), fill=R.WHITE + (230,), anchor='mt')
+    L.info["bbox"] = R._ink(L)
+    return L
+TIMELINE_HUD = _make_timeline_hud()
 
 def _make_climax_card():
     """FX-09: Climax interactive question card with blurred altarpiece background."""
@@ -183,26 +219,62 @@ def sc1(vo, d):
     return f
 
 def sc2(vo, d):
-    # FX-06 Comparative style + FX-01 continuous micro-push on Mathura head
+    # FX-06 Side-by-side Dual Statue Comparison + Synchronized Focal Zoom
     t_robe = R.at(vo, d, tr('historical Buddha', 'Đức Phật lịch sử'))
-    K = [(0, M_WIDE), (t_robe - 0.2, M_HEAD), (d, (1370, 700, 1360))]
+    B_P_WIDE = (1240, 1850, 3600)
+    B_P_CLOSE = (1240, 1750, 1850)
+    M_P_WIDE = (1370, 1650, 3400)
+    M_P_CLOSE = (1370, 740, 1650)
     R.sound('whoosh', 0.2, 1.2)
+    R.sound('chime', max(0.5, t_robe - 0.2))
     def f(t):
-        fr = go(MATHURA, K, t)
-        R.put(fr, R.text(SRC_04, 'credit'), R.fade(t, 0.2, d + 1))
-        R.put(fr, R.text(tr('NORTHERN INDIA · C. 120 CE · NO CROWN', 'MIỀN BẮC ẤN ĐỘ · KHOẢNG NĂM 120 SCN · KHÔNG VƯƠNG MIỆN'), 'note', cy=NOTE_Y, size=38), R.fade(t, t_robe, d + 1))
+        if t < t_robe - 0.3:
+            bw = (B_P_WIDE[0], B_P_WIDE[1] - t*10, B_P_WIDE[2] - t*15)
+            mw = (M_P_WIDE[0], M_P_WIDE[1] - t*10, M_P_WIDE[2] - t*15)
+        else:
+            u = R.ease(min(1.0, (t - (t_robe - 0.3)) / 1.5))
+            bw = (
+                B_P_WIDE[0] + (B_P_CLOSE[0] - B_P_WIDE[0]) * u,
+                B_P_WIDE[1] + (B_P_CLOSE[1] - B_P_WIDE[1]) * u,
+                B_P_WIDE[2] + (B_P_CLOSE[2] - B_P_WIDE[2]) * u,
+            )
+            mw = (
+                M_P_WIDE[0] + (M_P_CLOSE[0] - M_P_WIDE[0]) * u,
+                M_P_WIDE[1] + (M_P_CLOSE[1] - M_P_WIDE[1]) * u,
+                M_P_WIDE[2] + (M_P_CLOSE[2] - M_P_WIDE[2]) * u,
+            )
+        p_left = R.move(BUDDHA, [(0, bw)], 0, w=540, h=1920)
+        p_right = R.move(MATHURA, [(0, mw)], 0, w=540, h=1920)
+        fr = Image.new('RGB', (1080, 1920), (14, 18, 22))
+        fr.paste(p_left, (0, 0))
+        fr.paste(p_right, (540, 0))
+        dr = ImageDraw.Draw(fr)
+        dr.line([(539, 0), (539, 1920)], fill=R.GOLD, width=3)
+        # Top panel badges
+        dr.rounded_rectangle([30, 240, 510, 350], radius=10, fill=(20, 24, 30, 220), outline=R.CARD_LINE + (200,), width=1)
+        dr.text((270, 255), tr('ANGKOR · 12TH CENTURY', 'ANGKOR · THẾ KỶ 12'), font=ImageFont.truetype(R.BOLD(), 24), fill=R.GOLD, anchor='mt')
+        dr.text((270, 295), tr('ROYAL CROWN & REGALIA', 'VƯƠNG MIỆN & TRANG SỨC'), font=ImageFont.truetype(R.BOLD(), 22), fill=R.WHITE, anchor='mt')
+        dr.rounded_rectangle([570, 240, 1050, 350], radius=10, fill=(20, 24, 30, 220), outline=R.CARD_LINE + (200,), width=1)
+        dr.text((810, 255), tr('MATHURA · C. 120 CE', 'MATHURA · KHOẢNG NĂM 120'), font=ImageFont.truetype(R.BOLD(), 24), fill=R.GOLD, anchor='mt')
+        dr.text((810, 295), tr('PLAIN ROBES · NO CROWN', 'ÁO TU GIẢN DỊ · KHÔNG VƯƠNG MIỆN'), font=ImageFont.truetype(R.BOLD(), 22), fill=R.WHITE, anchor='mt')
+        fr = fr.convert('RGBA')
+        R.put(fr, R.text(tr('STYLE COMPARISON: CROWNED BUDDHA vs HISTORICAL BUDDHA',
+                            'ĐỐI CHIẾU: VƯƠNG MIỆN HOÀNG GIA ⇄ ÁO TU GIẢN DỊ, BÚI TÓC ĐƠN SƠ'), 'note', cy=NOTE_Y, size=34), R.fade(t, 0.4, d + 1))
+        R._CTX.pop('view', None)
+        R._CTX['transition'] = 'CROSSFADE'
         return fr
     return f
 
 def sc3(vo, d):
     # FX-01 Living pull-back + FX-04 Precision measurement HUD scale calipers
-    K = [(0, B_HEAD), (2.5, B_WIDE), (d, B_WIDE_IN)]
-    R.sound('whoosh', 0.1, 1.2); R.sound('tick', 1.8)
+    # (1240, 1909, 4470) frames full bronze altarpiece from spire (y=320) to pedestal base (y=1420)
+    K = [(0, (1240, 1909, 4470)), (d, (1240, 1909, 4400))]
+    R.sound('whoosh', 0.1, 1.2); R.sound('tick', 1.0)
     def f(t):
         fr = go(BUDDHA, K, t)
         R.put(fr, R.text(SRC_01, 'credit'), R.fade(t, 0.2, d + 1))
-        R.put(fr, CALIPER_HUD, R.fade(t, 1.8, d + 1))
-        R.put(fr, R.text(tr('OVERALL HEIGHT: 26.8 CM', 'CHIỀU CAO TỔNG THỂ: 26,8 CM'), 'note', cy=NOTE_Y, size=40), R.fade(t, 1.5, d + 1))
+        R.put(fr, CALIPER_HUD, R.fade(t, 1.0, d + 1))
+        R.put(fr, R.text(tr('OVERALL HEIGHT: 26.8 CM (10.5 IN)', 'CHIỀU CAO TỔNG THỂ: 26,8 CM (10,5 INCH)'), 'note', cy=NOTE_Y, size=38), R.fade(t, 1.2, d + 1))
         return fr
     return f
 
@@ -236,8 +308,7 @@ def sc5(vo, d):
     return f
 
 def sc6(vo, d):
-    # FX-01 Angkor stone tower pan + FX-07 historical paradox cards + dissolve into BUDDHA
-    t_jay = R.at(vo, d, tr('Jayavarman', 'Jayavarman'))
+    # FX-01 Angkor stone tower pan + FX-07 historical timeline HUD + dissolve into BUDDHA
     t_tan = R.at(vo, d, tr('Tantric Buddhism', 'Phật giáo Mật tông'))
     Ka1 = [(0, A_TOWER1), (t_tan - 0.4, A_TOWER2)]
     Kb = [(t_tan - 0.5, B_WIDE), (d, B_HEAD)]
@@ -246,28 +317,34 @@ def sc6(vo, d):
         fr = R.crossfade(lambda tt: go(ANGKOR, Ka1, tt), lambda tt: go(BUDDHA, Kb, tt), t, t_tan - 0.4, 0.6)
         if t < t_tan - 0.4:
             R.put(fr, R.text(SRC_06, 'credit'), R.fade(t, 0.2, t_tan - 0.5))
-            R.put(fr, R.text(tr('MID-1100s · SURYAVARMAN II (VISHNU)', 'GIỮA TK 12 · SURYAVARMAN II (VISHNU)'), 'note', cy=NOTE_Y, size=38), R.fade(t, 0.4, t_jay - 0.3))
-            R.put(fr, R.text(tr('LATE-1100s · JAYAVARMAN VII (BUDDHISM)', 'CUỐI TK 12 · JAYAVARMAN VII (PHẬT GIÁO)'), 'note', cy=NOTE_Y, size=38), R.fade(t, t_jay, t_tan - 0.5))
+            R.put(fr, TIMELINE_HUD, R.fade(t, 0.5, t_tan - 0.5))
         else:
             R.put(fr, R.text(SRC_01, 'credit'), R.fade(t, t_tan, d + 1))
-            R.put(fr, R.text(tr('TANTRIC BUDDHIST ROOTS', 'MẬT TÔNG TRONG THẾ GIỚI KHMER'), 'note', cy=NOTE_Y, size=38), R.fade(t, t_tan + 0.2, d + 1))
+            R.put(fr, R.text(tr('IS ANGKOR HINDU OR BUDDHIST? A COMPLEX HISTORY',
+                                'VẬY ANGKOR LÀ HINDU GIÁO HAY PHẬT GIÁO?'), 'note', cy=NOTE_Y, size=38), R.fade(t, t_tan + 0.2, d + 1))
         return fr
     return f
 
 def sc7(vo, d):
-    # FX-08 Dynamic geographic tracking + FX-01 living camera drift on BUDDHA
-    t_rec = R.at(vo, d, tr('Paris collection', 'Paris'))
-    Km = [(0, MAP_START), (t_rec, MAP_TRACK)]
-    Kb = [(t_rec - 0.4, B_WIDE), (d, B_WIDE_IN)]
-    R.sound('tick', 0.5); R.sound('whoosh', max(0.5, t_rec - 0.3), 1.2)
+    # FX-08 Upgraded dynamic map + Provenance journey
+    # Map shows for 0..3.6s while discussing discovery near Ho Chi Minh City, far from Angkor
+    t_prov = 3.6
+    Km = [(0, MAP_START), (t_prov, MAP_TRACK)]
+    Kb = [(t_prov - 0.4, B_WIDE), (d, B_WIDE_IN)]
+    R.sound('tick', 0.5); R.sound('whoosh', t_prov - 0.3, 1.2)
     def f(t):
-        fr = R.crossfade(lambda tt: go(MAP, Km, tt), lambda tt: go(BUDDHA, Kb, tt), t, t_rec - 0.4, 0.6)
-        if t < t_rec - 0.4:
-            R.put(fr, R.text(SRC_MAP, 'credit'), R.fade(t, 0.2, t_rec - 0.5))
-            R.put(fr, R.text(tr('KHMER ART · FOUND IN SOUTHERN VIETNAM', 'NGHỆ THUẬT KHMER · TÌM THẤY TẠI NAM BỘ, VIỆT NAM'), 'note', cy=NOTE_Y, size=36), R.fade(t, 0.4, t_rec - 0.5))
+        fr = R.crossfade(lambda tt: go(MAP, Km, tt), lambda tt: go(BUDDHA, Kb, tt), t, t_prov - 0.4, 0.6)
+        if t < t_prov - 0.4:
+            R.put(fr, R.text(tr('KHMER ART · FOUND IN SOUTHERN VIETNAM (NEAR HCM CITY)',
+                                'NGHỆ THUẬT KHMER · TÌM THẤY TẠI NAM BỘ (GẦN TP.HCM)'), 'note', cy=NOTE_Y, size=34), R.fade(t, 0.3, t_prov - 0.5))
         else:
-            R.put(fr, R.text(SRC_01, 'credit'), R.fade(t, t_rec, d + 1))
-            R.put(fr, R.text(tr('BIÊN HÒA (C. 1898 / 1919) → PARIS → CLEVELAND (1942)', 'BIÊN HÒA (KHOẢNG 1898 / 1919) → PARIS → CLEVELAND (1942)'), 'note', cy=NOTE_Y, size=34), R.fade(t, t_rec + 0.2, d + 1))
+            R.put(fr, R.text(SRC_01, 'credit'), R.fade(t, t_prov, d + 1))
+            if t < 9.2:
+                R.put(fr, R.text(tr('BIÊN HÒA (C. 1898 / 1919) → PARIS → CLEVELAND (1942)',
+                                    'BIÊN HÒA (KHOẢNG 1898 / 1919) → PARIS → CLEVELAND (1942)'), 'note', cy=NOTE_Y, size=34), R.fade(t, t_prov + 0.2, 9.2))
+            else:
+                R.put(fr, R.text(tr('ARTISAN IDENTITY: REMAINS UNKNOWN TO THIS DAY',
+                                    'NGHỆ NHÂN ĐÚC TƯỢNG: ĐẾN NAY VẪN CHƯA RÕ DANH TÍNH'), 'note', cy=NOTE_Y, size=34), R.fade(t, 9.2, d + 1))
         return fr
     return f
 

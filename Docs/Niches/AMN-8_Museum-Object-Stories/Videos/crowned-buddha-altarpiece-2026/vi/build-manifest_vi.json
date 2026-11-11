@@ -2,22 +2,22 @@
  "schema": 1,
  "decision": "D-056",
  "lang": "vi",
- "built_at": "2026-11-11T21:15:35+0700",
- "script_file": "Docs\\Niches\\AMN-8_Museum-Object-Stories\\Videos\\crowned-buddha-altarpiece-2026\\vi\\S2_script_vi.md",
+ "built_at": "2026-11-11T22:23:54+0700",
+ "script_file": "Docs/Niches/AMN-8_Museum-Object-Stories/Videos/crowned-buddha-altarpiece-2026/vi/S2_script_vi.md",
  "script_version": "0.4.3",
  "voice_text_sha256_12": "fa2887841b09",
  "inputs": {
   "voice": {
-   "file": "Docs\\Niches\\AMN-8_Museum-Object-Stories\\Videos\\crowned-buddha-altarpiece-2026\\vi\\clips\\VA-07_voice_vi.mp3",
+   "file": "Docs/Niches/AMN-8_Museum-Object-Stories/Videos/crowned-buddha-altarpiece-2026/vi/clips/VA-07_voice_vi.mp3",
    "sha256_12": "971b20ab5cb8"
   },
   "subtitles": {
-   "file": "Docs\\Niches\\AMN-8_Museum-Object-Stories\\Videos\\crowned-buddha-altarpiece-2026\\vi\\clips\\VA-07_subtitles_vi.srt",
-   "sha256_12": "d58ff1b8caf6"
+   "file": "Docs/Niches/AMN-8_Museum-Object-Stories/Videos/crowned-buddha-altarpiece-2026/vi/clips/VA-07_subtitles_vi.srt",
+   "sha256_12": "7faa4f412496"
   },
   "segments": {
-   "file": ".agents\\skills\\produce-video\\examples\\amn8-06\\segments.py",
-   "sha256_12": "1937ce86e533"
+   "file": ".agents/skills/produce-video/examples/amn8-06/segments.py",
+   "sha256_12": "1103ee197cf6"
   },
   "render_lib": {
    "file": ".agents/skills/produce-video/scripts/render_lib.py",
@@ -27,11 +27,11 @@
  "output": {
   "file_name": "crowned-buddha-altarpiece-2026_vi.mp4",
   "kept_in_repo": false,
-  "sha256_12": "01612a462b1b",
-  "size_bytes": 48492923,
+  "sha256_12": "0761ca92ae02",
+  "size_bytes": 50034764,
   "duration_s": 119.53,
   "integrated_lufs": -14.9,
-  "true_peak_db": -4.3,
+  "true_peak_db": -4.2,
   "c2pa_count": 0
  },
  "probe": {

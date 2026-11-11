@@ -55,8 +55,10 @@ Severity (in a project document write "chặn", "cao", "thấp"; the guard reads
 | IM-5 | Text on faces | none, on any frame (`render_lib` `check`, `CH-8`) |
 | IM-6 | Credit line | present when its picture shows (`CH-9`, D-020) |
 | IM-7 | Provenance | every picture is a `VA-nn` of the register with a licence; no stock, no AI-made picture, no logo of a third party |
-| IM-8 | Maps and graphics | only the approved sources (D-022); both W and H on scale graphics; text legible (see TX-6) |
+| IM-8 | Maps and graphics | approved sources (D-022); national borders and country labels present on cross-border maps; all spoken locations (e.g. TP. Hồ Chí Minh, Angkor) shown with markers; map duration strictly matches geographic narration and transitions when provenance begins |
 | IM-9 | Respect | culture and religion shown without mockery; a sensitive image has its context on screen (`CH-7`) |
+| IM-10 | Comparative dual framing | when comparing two objects/styles (`FX-06`), display side-by-side split screen (50/50); both panels must simultaneously zoom into compared details as spoken by voice |
+| IM-11 | Caliper alignment | measurement calipers (`FX-04`) must physically touch the topmost pinnacle and bottommost base of the measured object; never stop mid-body |
 
 ## 5. Motion and pace (MO)
 | ID | Check | Pass |
@@ -82,6 +84,9 @@ Severity (in a project document write "chặn", "cao", "thấp"; the guard reads
 | TX-7 | Platform UI | text not hidden by the app overlay: the owner's phone preview (PB-19) |
 | TX-8 | Dwell | a title stays long enough to read, about 0.3 s per word plus 1 s (e.g.) |
 | TX-9 | Font | Be Vietnam Pro (`CH-8`) |
+| TX-10 | Number & measurement integrity | spoken numbers and units must never be split across subtitle cues in a way that creates misleading fragments (e.g. splitting "hai" from "mươi sáu"); on-screen measurement text must match spoken numbers 100% |
+| TX-11 | Contextual & religious clarity | when deities or opposing religious traditions are cited (e.g. Vishnu vs Buddha), on-screen annotations must clarify traditions (e.g. Vishnu = Hinduism) |
+| TX-12 | Historical timeline graphic | when reigns and dating paradoxes are discussed across centuries, a clear timeline graphic (`FX-07`) must visualize the periods |
 
 ## 7. Story as seen and heard (ST)
 Script depth belongs to `documentary-script-review`. This skill checks what a viewer actually sees and hears in the cut. Definitions: `Channel/README.md` §2 (`AX-1`..`AX-12`).
