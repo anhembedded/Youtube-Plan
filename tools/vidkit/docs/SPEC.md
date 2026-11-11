@@ -111,7 +111,7 @@ Cột Mốc ghi mốc đầu tiên cần yêu cầu đó (M1 đến M5, theo D-0
 ## 4. Mốc và yêu cầu
 | Mốc | Phạm vi | Yêu cầu bắt buộc | Xong khi |
 | :--- | :--- | :--- | :--- |
-| M0 | Walking skeleton: lát cắt mỏng xuyên mười mô-đun (D-071) | Một phần mỏng của VK-01, 03, 04, 05, 07, 12, 16, 43 đến 45 | Dựng được clip 2 giây qua một lệnh, bốn tầng test xanh |
+| M0 | Walking skeleton: lát cắt mỏng xuyên mười mô-đun (D-071) | Một phần mỏng của VK-01, 03, 04, 05, 07, 12, 16, 18, 19, 29, 40, 42 đến 45, 48 (chi tiết ở [SKELETON](SKELETON.md) §9) | Dựng được clip 2 giây qua một lệnh, bốn tầng test xanh |
 | M1 | `core`, `fx`, tài nguyên cơ bản | VK-01 đến 08, 10 đến 16, 18, 29, 30, 34, 40, 41, 43 đến 48 | VK-30: video 07 qua vidkit trùng bản 2026-11-11 trong dung sai; guard chạy test |
 | M2 | `audio`, `qa` | VK-21 đến 24, 26 đến 28 | Bộ kiểm cũ và mới cho cùng kết quả trên video 07 |
 | M3 | `project` | VK-20, 31 | Dựng video 07 bằng một lệnh, manifest đúng giản đồ |

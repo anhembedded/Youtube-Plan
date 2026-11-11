@@ -1,6 +1,6 @@
 # EPIC-009 — Bộ công cụ dựng video `vidkit`: walking skeleton trước, rồi từng mô-đun
 
-- **Status:** 🔵 Planned (chưa bắt đầu task nào; EPIC-009X là việc đầu tiên)
+- **Status:** 🟡 In progress (EPIC-009X đang làm)
 - **Origin:** Owner, chat 2026-11-11: *"phải xây một framework chỉnh chu luôn, có các module, các use case, tiện ích... vì sau này sẽ dùng nhiều, có thể cho các ngách khác"* (D-067); *"bạn tạo epic đã, chia từng task rồi mới làm, phải design từng module nha, các hợp đồng với từng module nữa"*; *"tui muốn build walking skeleton trước sau đó mới đi sau từng module"* (D-071)
 - **North star:** [SPEC](../../../tools/vidkit/docs/SPEC.md) (48 yêu cầu `VK-nn`, v0.3) và [SAD](../../../tools/vidkit/docs/SAD.md); quy tắc mã [vidkit-code-rules](../../../.agents/rules/vidkit-code-rules.md)
 - **Phases:** Charter: skipped — D-067 cùng SPEC đã nêu phạm vi và tiêu chí · Discover: skipped — SPEC §2 đã đối chiếu năm công cụ khác (SRC-333 đến SRC-337) · De-risk: skipped — không có tiền hay công cụ trả phí; các giả định (tốc độ, dung sai giữa hai hệ điều hành) được đo bằng task thường ở EPIC-009Y và EPIC-009R · Decisions: written (D-067, D-068, D-069, D-070, D-071)
@@ -32,7 +32,7 @@ Ba giai đoạn: **Skeleton (X, Y, Z)** trước hết; rồi **thiết kế** (
 
 | Id | Task | Depends on | Risk | Status |
 | :--- | :--- | :--- | :-: | :--- |
-| [EPIC-009X](incomplete/EPIC-009X_skeleton-design.md) | Thiết kế walking skeleton: lát cắt mỏng nhất chạy xuyên mười mô-đun | None | 🟡 | 🔵 Planned |
+| [EPIC-009X](incomplete/EPIC-009X_skeleton-design.md) | Thiết kế walking skeleton: lát cắt mỏng nhất chạy xuyên mười mô-đun | None | 🟡 | 🟡 In progress |
 | [EPIC-009Y](incomplete/EPIC-009Y_skeleton-build.md) | Dựng walking skeleton: lát cắt chạy được, test bốn tầng xanh | EPIC-009X | 🟡 | 🔵 Planned |
 | [EPIC-009Z](incomplete/EPIC-009Z_skeleton-demo.md) | Xem skeleton cùng owner và quyết định đi tiếp từng mô-đun | EPIC-009Y | 🟢 | 🔵 Planned |
 | [EPIC-009A](incomplete/EPIC-009A_contracts.md) | Hợp đồng chung của vidkit: kiểu dùng chung, mô hình thời gian, ngữ cảnh `ctx`, mô hình lỗi, quy ước cổng và sổ đăng ký | EPIC-009Z | 🟡 | 🔵 Planned |

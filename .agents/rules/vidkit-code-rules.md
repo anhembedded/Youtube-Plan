@@ -14,9 +14,9 @@ Apply these rules to every line of code under `tools/vidkit/` (D-067, D-068, D-0
 
 ## 2. Dependency injection
 
-1. **A port is declared by the module that needs it**, as a `Protocol` in that module. A concrete adapter lives in the module that owns the technology (the ffmpeg adapter in `media`, the Pillow canvas in `core`, file access in `assets`).
+1. **A port is declared by the module that needs it**, as a `Protocol` in that module. A concrete adapter lives in the module that owns the technology (the ffmpeg adapter in `media`, the Pillow canvas in `core`, file access in `assets`). A port used by several modules (for example `Reporter`) is declared in `core`, the one module every other module may import; say so in its design.
 2. **Constructor injection only.** A class receives its collaborators as constructor arguments. No module-level instances, no singletons, no mutable module-level state, no reaching into `os.environ`, the clock, the file system or a subprocess from inside logic (`ctx` of SAD §5 is the injected context for a render).
-3. **One composition root: `project`.** Only `project` (the CLI and the build pipeline) and tests may import a concrete adapter and wire it to the modules that need it. Every other module imports only `core`, `scene` and its own ports.
+3. **One composition root: `project`.** Only `project` (the CLI and the build pipeline) and tests may import a concrete adapter and wire it to the modules that need it. Every other module imports only the modules its row in SAD §4 allows (the arrows) and, from them, only types and ports, never a concrete adapter (`media`, `assets`, `audio`).
 4. **`core`, `scene` and `fx` are pure.** They do no file, process or network input or output; frames depend only on `t` and `ctx` (VK-01).
 5. **Determinism is injected too.** Random numbers come from a seeded generator passed in; time comes from a `Clock`; neither is read from the environment.
 6. **Test doubles are hand-written fakes** kept in `tools/vidkit/tests/fakes/`, one per port, reused by every test. `unittest.mock` is allowed only for a single call that is too small for a fake; a test that mocks the thing it claims to test is a defect.

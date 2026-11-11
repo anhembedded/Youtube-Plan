@@ -1,6 +1,6 @@
 # EPIC-009X — Thiết kế walking skeleton: lát cắt mỏng nhất chạy xuyên mười mô-đun
 
-**Status:** 🔵 Backlog
+**Status:** 🟡 In progress
 **Source:** Owner, chat 2026-11-11: *"tui muốn build walking skeleton trước sau đó mới đi sau từng module"*
 **Risk:** 🟡 — chọn lát cắt quá to thì không còn là skeleton, quá nhỏ thì không lộ ra lỗi ở chỗ giao nhau
 **Size:** S — một tài liệu ngắn
@@ -28,7 +28,7 @@ Owner muốn dựng bộ khung chạy được xuyên suốt trước, rồi m�
 | CR-2 | Có test bốn tầng | Mỗi tầng có ít nhất một test xanh | PRB-1, PRB-2 |
 
 ## 3. Acceptance criteria
-- [ ] 1. Tệp `tools/vidkit/docs/SKELETON.md` mô tả kịch bản của lát cắt: lệnh `vidkit build <thư mục ví dụ>` dựng clip 2 giây, 1080 × 1920, 30 fps từ một ảnh có màu nền (VK-03, VK-07), đẩy chậm (`FX-01`), một dòng chữ có viền (VK-05), một dòng nguồn (VK-16) và âm thanh im lặng; ra `.mp4`, manifest và một dòng kiểm của `qa`.
+- [ ] 1. Tệp `tools/vidkit/docs/SKELETON.md` mô tả kịch bản của lát cắt: lệnh `python -m vidkit build --image … --caption … --source … --out …` (tham số trên dòng lệnh thay cho thư mục ví dụ, vì khai báo bằng tệp là VK-39 mức Sau) dựng clip 2 giây, 1080 × 1920, 30 fps từ một ảnh có màu nền (VK-03, VK-07), đẩy chậm (`FX-01`), một dòng chữ có viền (VK-05), một dòng nguồn (VK-16) và âm thanh im lặng; ra `.mp4`, manifest và một dòng kiểm của `qa`.
 - [ ] 2. Bảng mười mô-đun: phần nào là thật trong skeleton, phần nào giả (stub) và task nào nâng cấp nó (EPIC-009B đến K); mỗi mô-đun có ít nhất một hàm hoặc class thật chạy trong lát cắt.
 - [ ] 3. Kiểu dùng chung tối thiểu cho skeleton (`Frame`, `Composition`, `Rect`, `Affine` tối thiểu, `ctx`, `VidkitError` gốc) và phần EPIC-009A sẽ mở rộng; không chốt sớm điều skeleton chưa cần.
 - [ ] 4. Danh sách cổng được nối trong skeleton và lớp cụ thể do `project` tiêm vào từng cổng (VK-43, VK-44).
@@ -48,3 +48,6 @@ Viết lát cắt từ SPEC §3 và SAD §4: lấy một yêu cầu thật mỏn
 
 ## 6. Verification
 Mỗi tiêu chí kiểm bằng cách đọc đối chiếu SPEC và SAD, rồi `check_docs.py`. Chưa làm: Not done.
+
+## Resume
+Cập nhật 2026-11-11. `tools/vidkit/docs/SKELETON.md` v0.2 đã viết; lượt rà soát độc lập thứ nhất (2 chặn, 12 cần sửa, 7 nhỏ) đã sửa; lượt thứ hai đang chạy. Tiêu chí còn mở: tiêu chí 7 (rà soát độc lập xong) và tiêu chí cuối (guard, bảng epic). Việc kế tiếp: đọc kết quả lượt 2, sửa nếu có, ghi nhật ký rà soát ở mục 10 của SKELETON.md, rồi đóng task (`git mv` sang `completed/`, cập nhật README, TRACKING, Tasks/README).
