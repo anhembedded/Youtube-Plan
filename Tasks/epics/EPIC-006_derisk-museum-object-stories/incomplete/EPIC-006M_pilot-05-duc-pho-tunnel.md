@@ -26,7 +26,7 @@ Phép thử đầu tiên của hướng 3: chủ đề Việt Nam thời chiến
 | `Docs/Niches/AMN-8_Museum-Object-Stories/Videos/duc-pho-tunnel-1967/` | Thư mục video 05 |
 
 ## Resume (optional; while unfinished)
-- **Last verified (2026-11-11):** owner đã duyệt kịch bản và gửi giọng tiếng Anh (69,7 s) và tiếng Việt (80,5 s); phụ đề tiếng Anh `clips/VA-10_subtitles.srt`; bản cuối tiếng Anh `final/amn8-05-duc-pho-tunnel-en-v2.mp4` (74,33 s, 25,2 MiB, −14,8 LUFS, không C2PA, sha256 `2e2a78ad96c3`), kiểm bản dựng đã ghi ở Results §2b; `Publish-Pack.md` có bình luận nguồn (D-053), `prepublish.py` PP-3, PP-10, PP-12, PP-13 đạt.
-- **Unchecked:** owner xem bản tiếng Anh trên điện thoại; bản Việt (phụ đề, dựng với chữ tiếng Việt, `Publish-Pack_vi.md`, đăng TikTok theo D-048); số phút đọc của owner; tiêu chí 3, 4.
-- **Blocker:** chờ owner xem bản tiếng Anh.
-- **Next action:** gửi owner bản tiếng Anh; làm bản Việt: `make_srt.py` từ `vi/S2_script_vi.md` và `vi/clips/VA-10_voice_vi.mp3`, tham số hóa `segments.py` cho chữ tiếng Việt, dựng `vi/final/`, kiểm bản dựng, `Publish-Pack_vi.md`.
+- **Last verified (2026-11-11):** hai bản cuối đã dựng và kiểm bản dựng (Results §2b, vi/Results §2b): tiếng Anh `final/amn8-05-duc-pho-tunnel-en-v2.mp4` (74,33 s, `2e2a78ad96c3`) và tiếng Việt `vi/final/amn8-05-duc-pho-tunnel-vi-v1.mp4` (85,07 s, `d0e8c1632242`); phụ đề cả hai; `Publish-Pack.md` (YouTube Shorts, Facebook Reels) và `vi/Publish-Pack_vi.md` (TikTok) có bình luận nguồn; guard đạt.
+- **Unchecked:** owner xem cả hai bản trên điện thoại (cách giọng đọc tên, tốc độ giọng, chữ dưới giao diện); số phút đọc, xem, đăng của owner; tiêu chí 3 và 4.
+- **Blocker:** chờ owner xem hai bản.
+- **Next action:** sửa theo góp ý của owner; khi owner đồng ý, nhờ owner đăng (YouTube Shorts và Facebook Reels bản tiếng Anh; TikTok bản tiếng Việt, tài khoản TikTok là việc của owner), chạy `publish-video` cho phần ghi nhận sau đăng, rồi hẹn đọc số liệu 7 ngày (`read-channel-results`).
