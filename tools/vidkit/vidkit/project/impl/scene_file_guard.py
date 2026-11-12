@@ -33,7 +33,7 @@ def guarded(file: str, scene: str | None = None) -> Iterator[None]:
         raise VidkitError(f"a value in the scene file is not usable: {e}", file=file, scene=scene, fix="check the numbers and lists written for this scene") from e
 
 
-def localize(data, lang: str, file: str):
+def localize(data, lang: str, file: str, where: str = "$"):
     """The scene data for one language: an object `{"$lang": {"en": ..., "vi": ...}}` anywhere in it is replaced by the value of `lang`; a language that is not
     there is a `VidkitError` naming the file (the two languages of a video share one timeline and differ only in such values, VK-38).
 
@@ -41,11 +41,14 @@ def localize(data, lang: str, file: str):
     {'lines': ['Chào']}
     """
     if isinstance(data, dict):
-        if set(data) == {"$lang"}:
-            if lang not in data["$lang"]:
-                raise VidkitError(f"a text of the scene file has no `{lang}` version", file=file, fix=f"add `{lang}` to the `$lang` object (it has: {', '.join(data['$lang'])})")
-            return localize(data["$lang"][lang], lang, file)
-        return {key: localize(value, lang, file) for key, value in data.items()}
+        if "$lang" in data:
+            options = data["$lang"]
+            if set(data) != {"$lang"} or not isinstance(options, dict):
+                raise VidkitError(f"a `$lang` object at {where} must be alone and hold one value for each language", file=file, fix='write {"$lang": {"en": ..., "vi": ...}} with no other key')
+            if lang not in options or options[lang] is None:
+                raise VidkitError(f"the text at {where} has no `{lang}` version", file=file, fix=f"add `{lang}` to the `$lang` object (it has: {', '.join(options)})")
+            return localize(options[lang], lang, file, f"{where}.$lang.{lang}")
+        return {key: localize(value, lang, file, f"{where}.{key}") for key, value in data.items()}
     if isinstance(data, list):
-        return [localize(value, lang, file) for value in data]
+        return [localize(value, lang, file, f"{where}[{k}]") for k, value in enumerate(data)]
     return data

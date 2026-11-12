@@ -84,6 +84,8 @@ class SubtitleLayer(Overlay):
             return None
         s, e, text = cue
         weights = [len(w) + 1 for w in text.split()]
+        if not weights or e <= s:
+            return None
         done, total = 0.0, float(sum(weights))
         for i, weight in enumerate(weights):
             done += weight
@@ -97,6 +99,8 @@ class SubtitleLayer(Overlay):
         k, w, h = size[0] / ctx.theme.reference_width, *size
         pitch = font.size * 1.3
         index, seen = self.spoken_word(t), 0
+        if index is None:
+            return Image.new("RGBA", size, (0, 0, 0, 0))
         for j, line in enumerate(lines):
             words = line.split()
             if index < seen + len(words):

@@ -78,3 +78,54 @@ class TestMapPolicy(unittest.TestCase):
         self.assertTrue(all(f.scene == "SC-4" for f in found))
         self.assertEqual(checker.check({"layers": ["coastline", "provinces"], "names": ["Hà Nội", "Thanh Hóa"]}), [])
         self.assertEqual(PolicyMapChecker(MapPolicy()).check({"layers": ["country_borders"], "names": ["Hoàng Sa"]}), [])
+
+
+class TestPackValueChecks(unittest.TestCase):
+    """Gaps found by the independent review of task V (D-070, D-082): a wrong kind of value must not leave a rule off silently."""
+
+    def fails(self, data, key):
+        with tempfile.TemporaryDirectory() as tmp:
+            pack_in(Path(tmp), "X", {"schema": 1, **data}, "X_a")
+            with self.assertRaises(VidkitError) as cm:
+                JsonNichePackLoader(Path(tmp)).load("X")
+        self.assertIn("pack.json", str(cm.exception), data)
+        self.assertIn(key, str(cm.exception), data)
+
+    def test_regression_a_string_for_a_list_or_a_number_for_text_or_a_bool_for_a_number_is_refused(self):
+        """Review of V (2026-11-12): `forbidden_layers` written as a string loaded and the map ban turned off (it iterated characters); strings for numbers, numbers for
+        text, a bool for a number and a list for a scalar all loaded and failed late. Each is now a VidkitError naming the key."""
+        self.fails({"map": {"forbidden_layers": "country_borders"}}, "forbidden_layers")
+        self.fails({"script": {"dropped": "bỏ"}}, "dropped")
+        self.fails({"voice": {"abbreviations": "Mr."}}, "abbreviations")
+        self.fails({"font_family": 5}, "font_family")
+        self.fails({"join": {"seconds": "0.5"}}, "seconds")
+        self.fails({"subtitles": {"highlight": "false"}}, "highlight")
+        self.fails({"lint": {"still_seconds": "3"}}, "still_seconds")
+        self.fails({"lint": {"still_seconds": True}}, "still_seconds")
+        self.fails({"focus_height": [0.5]}, "focus_height")
+        self.fails({"bed_below_db": [26]}, "bed_below_db")
+        self.fails({"bed_below_db": "26"}, "bed_below_db")
+        self.fails({"script": {"column": "2"}}, "column")
+
+    def test_values_that_cannot_work_are_refused_with_the_key(self):
+        """VK-36: a focus outside the frame, a step of 0, a negative limit or cap, an inverted bed range and a join fx written as a number are refused."""
+        self.fails({"focus_height": 5}, "focus_height")
+        self.fails({"sheet_step": 0}, "sheet_step")
+        self.fails({"lint": {"still_seconds": -1}}, "still_seconds")
+        self.fails({"assets": {"max_image_bytes": -5}}, "max_image_bytes")
+        self.fails({"bed_below_db": [30, 26]}, "bed_below_db")
+        self.fails({"subtitles": {"bottom": 1.5}}, "bottom")
+        self.fails({"join": {"fx": 11}}, "fx")
+
+    def test_a_pattern_that_does_not_compile_or_can_take_for_ever_is_refused(self):
+        """VK-36: `^## (2` is an invalid pattern and `(a+)+$` repeats a group that repeats (it hung the matcher for minutes); both are VidkitErrors naming the key."""
+        self.fails({"script": {"heading": "^## (2"}}, "heading")
+        self.fails({"script": {"name_pattern": "(a+)+$"}}, "name_pattern")
+
+    def test_a_niche_name_that_is_empty_or_leaves_the_folder_is_refused(self):
+        """VK-36: an empty name (it matched every folder starting with `_`) and a name with `/` or `..` are not niche names."""
+        with tempfile.TemporaryDirectory() as tmp:
+            pack_in(Path(tmp), "x", {"schema": 1}, "_x")
+            for name in ("", "../X", "a/b", ".hidden"):
+                with self.assertRaises(VidkitError):
+                    JsonNichePackLoader(Path(tmp)).load(name)

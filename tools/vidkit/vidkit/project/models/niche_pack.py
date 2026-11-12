@@ -92,13 +92,15 @@ class AssetSettings:
 
 @dataclass(frozen=True)
 class MapPolicy:
-    """What a niche forbids on a map: layers that may not be drawn and names that may not appear (VK-17, D-022). Empty lists forbid nothing.
+    """What a niche forbids on a map: layers that may not be drawn and names that may not appear (VK-17, D-022), and the effects (`FX-nn`) whose scene entry must
+    declare the map it shows, so that a forgotten declaration cannot pass the check unseen. Empty lists forbid and require nothing.
 
     >>> MapPolicy().forbidden_layers
     ()
     """
     forbidden_layers: tuple[str, ...] = ()
     forbidden_names: tuple[str, ...] = ()
+    declare_for: tuple[str, ...] = ()
 
 
 @dataclass(frozen=True)

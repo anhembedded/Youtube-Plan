@@ -20,8 +20,9 @@ class SpeechMomentResolver(MomentResolver):
     """
 
     def __init__(self, aligner: SceneAligner, cues: Sequence[Cue], texts: Mapping[str, str], spans: Mapping[str, SceneSpan],
-                 phrases: Mapping[str, str] | None = None) -> None:
+                 phrases: Mapping[str, str] | None = None, translated: bool = False) -> None:
         self._aligner, self._cues, self._texts, self._spans, self._phrases = aligner, tuple(cues), texts, spans, dict(phrases or {})
+        self._translated = translated
 
     def at(self, scene: str, moment: object) -> float:
         if scene not in self._spans:
@@ -33,6 +34,9 @@ class SpeechMomentResolver(MomentResolver):
             return span.end - span.start
         if isinstance(moment, dict) and "say" in moment:
             phrase = self._phrases.get(str(moment["say"]), str(moment["say"]))     # the same moment in the language of the voice (VK-38)
+            if self._translated and str(moment["say"]) not in self._phrases:
+                raise VidkitError(f"the phrase {moment['say']!r} has no version in `phrases` for the language of the voice", scene=scene,
+                                  fix=f'add "{moment["say"]}" to `phrases.<language>` in the scene file, written as the voice says it')
             said = self._aligner.time_of(phrase, self._texts[scene], span, self._cues)
             return said - span.start + float(moment.get("plus", 0.0))
         raise VidkitError(f"a time must be a number, \"end\" or {{\"say\": ...}}, got {moment!r}", scene=scene, fix="write the time as seconds or as a phrase of the voice-over")

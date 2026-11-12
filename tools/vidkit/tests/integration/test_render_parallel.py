@@ -191,6 +191,16 @@ class TestRealVideoProjects(unittest.TestCase):
         from vidkit.project import main
         video = self.ROOT / "Docs" / "Niches" / "AMN-8_Museum-Object-Stories" / "Videos" / "dong-son-short-sword-2026" / "produce" / "VP-002_vi"
         self.assertEqual(main(["video-build", str(video), "--lint-only", "--repo", str(self.ROOT)]), 0)
+        from vidkit.project import JsonProjectLoader
+        from vidkit.project.impl.video_build_cli import compose_video, load_pack
+        project = JsonProjectLoader(self.ROOT).load(video)
+        built, _, _ = compose_video(project, load_pack(project, self.ROOT))
+        english = JsonProjectLoader(self.ROOT).load(video.parent / "VP-001_en")
+        built_en, _, _ = compose_video(english, load_pack(english, self.ROOT))
+        names = lambda b: [p.scene_name for p in b.scene.placed_layers() if p.scene_name][::1]
+        self.assertEqual(sorted(set(names(built))), sorted(set(names(built_en))))
+        self.assertEqual(sorted(set(names(built))), [f"SC-{k}" for k in range(1, 9)])
+        self.assertNotEqual(built.seconds, built_en.seconds)       # each language has the length of its own voice
 
     def test_video_frame_writes_the_frame_asked_for_and_refuses_a_second_outside_the_video(self):
         """VK-02: `video-frame --at 5 5.004` of VP-001 writes two PNG files of the video's size (named to the millisecond, so they do not overwrite each other) and

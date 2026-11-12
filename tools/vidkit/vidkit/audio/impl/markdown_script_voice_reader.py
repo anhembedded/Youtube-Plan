@@ -19,7 +19,10 @@ class MarkdownScriptVoiceReader(ScriptVoiceReader):
     """
 
     def __init__(self, heading: str = r"^## 2\.", name_pattern: str = r"SC-\d+", column: int = 2) -> None:
-        self._heading, self._name, self._column = re.compile(heading, re.M), re.compile(name_pattern), column
+        try:
+            self._heading, self._name, self._column = re.compile(heading, re.M), re.compile(name_pattern), column
+        except re.error as e:
+            raise AudioError(f"a pattern of the script template is not valid: {e}", fix="fix `heading` or `name_pattern`") from e
 
     def read(self, script: Path) -> list[tuple[str, str]]:
         text = Path(script).read_text(encoding="utf-8")

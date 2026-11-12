@@ -277,3 +277,124 @@ class TestNichePackAndLanguages(unittest.TestCase):
         self.assertIn("scenes.json", str(cm.exception))
         self.assertIn("en", str(cm.exception))
         self.assertEqual(localize({"a": [{"$lang": {"en": 1, "vi": 2}}]}, "vi", "f"), {"a": [2]})
+
+
+class TestReviewFindingsOfV(unittest.TestCase):
+    """Gaps found by the independent review of task V (D-070, D-082)."""
+
+    def build_with(self, pack, data=None, lang=None):
+        from dataclasses import replace
+        from vidkit.project.impl.video_build_cli import compose_video
+        with tempfile.TemporaryDirectory() as tmp:
+            project = make_project(Path(tmp), data or scenes_file())
+            if lang:
+                project = replace(project, lang=lang)
+            return compose_video(project, pack)
+
+    def test_compose_video_hands_the_pack_to_the_image_store_the_camera_and_the_map_check(self):
+        """VK-36: `compose_video` wires the pack: a cap smaller than the picture file stops the build (ImageTooLarge), the focus of the camera planner is the pack's, and
+        a map the pack forbids stops the build; with a roomy cap and no map the same project builds."""
+        from unittest import mock
+        from vidkit.assets import ImageTooLarge
+        from vidkit.project import AssetSettings, MapPolicy, NichePack
+        with self.assertRaises(ImageTooLarge):
+            self.build_with(NichePack("p", assets=AssetSettings(10)))
+        built, ctx, linter = self.build_with(NichePack("p", assets=AssetSettings(10_000_000)))
+        self.assertEqual(len(built.scene.joins), 1)
+        with mock.patch("vidkit.project.impl.video_build_cli.FocusCropPlanner") as planner:
+            planner.side_effect = lambda focus, height: __import__("vidkit.core", fromlist=["FocusCropPlanner"]).FocusCropPlanner(focus, height)
+            self.build_with(NichePack("p", focus_height=0.7))
+        self.assertEqual(planner.call_args.args, (0.7, 160))
+        data = scenes_file()
+        data["scenes"][0]["layers"].append({"fx": "FX-01", "picture": "VA-01", "map": {"layers": ["country_borders"]}})
+        with self.assertRaises(VidkitError) as cm:
+            self.build_with(NichePack("p", map=MapPolicy(("country_borders",))), data)
+        self.assertEqual(cm.exception.scene, "SC-1")
+
+    def test_a_map_entry_without_its_declaration_is_refused_when_the_pack_requires_it(self):
+        """VK-17: with `declare_for` naming FX-08, an FX-08 entry that does not say what its map draws is a VidkitError naming the scene (MAP-UNDECLARED); declared, it
+        builds; a pack that requires nothing lets it pass."""
+        from vidkit.project import MapPolicy, NichePack
+        data = scenes_file()
+        data["scenes"][0]["layers"] = [{"fx": "FX-08", "camera": "main", "points": [[10, 10], [50, 50]]}]
+        data["scenes"][0]["cameras"] = {"main": {"picture": "VA-01", "keys": [{"t": 0, "x": 32, "y": 32, "w": 40}]}}
+        strict = NichePack("p", map=MapPolicy(("country_borders",), (), ("FX-08",)))
+        with self.assertRaises(VidkitError) as cm:
+            self.build_with(strict, data)
+        self.assertIn("MAP-UNDECLARED", str(cm.exception))
+        self.assertEqual(cm.exception.scene, "SC-1")
+        self.build_with(NichePack("p"), data)
+        data["scenes"][0]["layers"][0]["map"] = {"layers": ["coastline"], "names": ["Hanoi"]}
+        self.build_with(strict, data)
+
+    def test_a_phrase_with_no_version_for_the_language_of_the_voice_says_which_table_is_missing_it(self):
+        """VK-38: a scene file written in `en` and built for `vi` with a `say` phrase that has no entry in `phrases.vi` is a VidkitError naming the scene and the phrase
+        (it said the phrase was not in the voice-over, which blamed the wrong thing)."""
+        data = scenes_file()
+        data["lang"], data["phrases"] = "en", {"vi": {"three": "ba"}}
+        data["scenes"][1]["sfx"][0]["at"] = {"say": "seven"}
+        data["phrases"]["vi"]["other"] = "khác"
+
+        def to_vi(tmp):
+            (tmp / "script.md").write_text("## 2. Scenes\n| SC-1 | 0 | Một hai ba bốn |\n| SC-2 | 1 | Năm sáu bảy tám |\n", encoding="utf-8")
+            (tmp / "s.srt").write_text("1\n00:00:00,000 --> 00:00:04,000\nMột hai ba bốn\n\n2\n00:00:04,000 --> 00:00:08,000\nNăm sáu bảy tám\n", encoding="utf-8")
+            return {"lang": "vi"}
+        with tempfile.TemporaryDirectory() as tmp:
+            from dataclasses import replace
+            project = make_project(Path(tmp), data)
+            project = replace(project, **to_vi(Path(tmp)))
+            with self.assertRaises(VidkitError) as cm:
+                builder().build(project)
+        self.assertEqual(cm.exception.scene, "SC-2")
+        self.assertIn("phrases", str(cm.exception))
+        self.assertIn("seven", str(cm.exception))
+
+    def test_the_scenes_follow_a_longer_voice_in_the_second_language_and_keep_their_order(self):
+        """VK-38: when the Vietnamese voice is 12 s instead of 8 s (scene 2 is 8 s, not 4 s), the second scene is longer in the build, the order of the scenes is the same and
+        the sound at its phrase moves with the voice."""
+        data = scenes_file()
+        data["lang"], data["phrases"] = "en", {"vi": {"three": "ba", "seven": "bảy"}}
+
+        def to_vi(tmp):
+            (tmp / "script.md").write_text("## 2. Scenes\n| SC-1 | 0 | Một hai ba bốn |\n| SC-2 | 1 | Năm sáu bảy tám |\n", encoding="utf-8")
+            (tmp / "s.srt").write_text("1\n00:00:00,000 --> 00:00:04,000\nMột hai ba bốn\n\n2\n00:00:04,000 --> 00:00:12,000\nNăm sáu bảy tám\n", encoding="utf-8")
+            return {"lang": "vi"}
+        en = TestNichePackAndLanguages().build(data)
+        vi = TestNichePackAndLanguages().build(data, to_vi)
+        self.assertEqual(vi.seconds - en.seconds, 4.0)
+        self.assertEqual([c.start for c in vi.cues[1:]], [2.5, 4.0 + 4.0 * 2 / 4 * 2])
+        self.assertEqual([p.scene_name for p in vi.scene.placed_layers()][:1], ["SC-1"])
+
+
+class TestLocalizeEdges(unittest.TestCase):
+    def test_regression_odd_lang_objects_are_errors_naming_where_they_are(self):
+        """Review of V (2026-11-12): a `$lang` object with a sibling key was left in the data, a non-object value raised TypeError and `null` gave None; each is a VidkitError
+        that names the place in the file."""
+        from vidkit.project.impl.scene_file_guard import localize
+        for bad in ({"a": {"$lang": {"en": 1}, "x": 3}}, {"a": {"$lang": 5}}, {"a": [{"$lang": [1, 2]}]}, {"a": {"$lang": {"vi": None}}}):
+            with self.assertRaises(VidkitError) as cm:
+                localize(bad, "vi" if "vi" in str(bad) else "en", "scenes.json")
+            self.assertIn("scenes.json", str(cm.exception))
+            self.assertIn("$.a", str(cm.exception))
+
+
+class TestSituationInputs(unittest.TestCase):
+    def test_bad_input_is_a_vidkit_error_with_a_fix(self):
+        """VK-37: an empty source, a route of one point, a map camera outside the picture are VidkitErrors; the archive note is a parameter (a Vietnamese video can say `ảnh tư
+        liệu`)."""
+        from tests.fakes.doubles import make_picture
+        from vidkit.core import CameraBox, Composition, FocusCropPlanner, PaddedLanczosSampler, PlannedCameraFactory, SmoothStep
+        from vidkit.niche import ArchivePhotoRequest, ArchivePhotoUseCase, ComparisonRequest, ComparisonUseCase, MapJourneyRequest, MapJourneyUseCase
+        comp, pic = Composition(136, 240, 10, 3.0), make_picture()
+        cameras = PlannedCameraFactory(FocusCropPlanner(0.5, 240), SmoothStep())
+        with self.assertRaises(VidkitError):
+            ArchivePhotoUseCase().build(ArchivePhotoRequest(pic, "x", "  ", comp))
+        with self.assertRaises(VidkitError):
+            ComparisonUseCase(PaddedLanczosSampler()).build(ComparisonRequest(pic, pic, (0, 0, 10, 10), (0, 0, 10, 10), "", comp))
+        with self.assertRaises(VidkitError) as cm:
+            MapJourneyUseCase(PaddedLanczosSampler(), cameras).build(MapJourneyRequest(pic, CameraBox(100, 100, 200), ((1, 1),), "NE", comp))
+        self.assertIn("two points", str(cm.exception))
+        with self.assertRaises(VidkitError):
+            MapJourneyUseCase(PaddedLanczosSampler(), cameras).build(MapJourneyRequest(pic, CameraBox(9999, 100, 200), ((1, 1), (5, 5)), "NE", comp))
+        scene = ArchivePhotoUseCase().build(ArchivePhotoRequest(pic, "x", "Bảo tàng Met", comp, "(ảnh tư liệu)"))
+        self.assertIn("(ảnh tư liệu)", " ".join(getattr(layer, "text", "") for layer in scene.layers))

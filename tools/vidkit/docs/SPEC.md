@@ -51,7 +51,7 @@ Cột Mốc ghi mốc đầu tiên cần yêu cầu đó (M1 đến M5, theo D-0
 | VK-14 | Thêm hiệu ứng mới là thêm một class và đăng ký, không sửa lõi | MoviePy hiệu ứng là class (SRC-337); Manim plugin (SRC-335) | Test: ví dụ trong tài liệu thêm một hiệu ứng giả và dùng được | M1 · B |
 | VK-15 | Mỗi hiệu ứng khai báo mình có chuyển động hay không; **quy tắc kiểm định bật được** (`qa`, D-076): lint báo mọi đoạn đứng yên quá ngưỡng của hồ sơ (kênh hiện nay 2,5 đến 3 giây; trừ thẻ cuối đánh dấu có chủ ý) | CH-15 quy tắc chống đóng băng; `MO-10` | Test: dòng thời gian có ảnh tĩnh 4 giây bị báo | M1 · B |
 | VK-16 | **Quy tắc kiểm định bật được** (`qa`, D-076): khi hồ sơ bật, mỗi lớp ảnh phải có dòng nguồn trên màn hình, thiếu thì lỗi trước khi dựng (kênh hiện nay bật) | CH-9 mục 7; `PB-35` của video 07 | Test: lớp ảnh không có nguồn thì dừng, nêu cảnh | M1 · B |
-| VK-17 | Bản đồ không vẽ biên giới quốc gia, không có Hoàng Sa, Trường Sa; ranh giới tỉnh chỉ vẽ với tỉnh khác của Việt Nam | D-022 | Test: cấu hình có biên giới quốc gia bị từ chối | M4 · B |
+| VK-17 | Bản đồ không vẽ biên giới quốc gia, không có Hoàng Sa, Trường Sa: kiểm trên **bản đồ được khai báo** (`map` trong mục hiệu ứng; gói ngách bắt buộc khai báo cho hiệu ứng nào qua `declare_for`). Luật "ranh giới tỉnh chỉ vẽ với tỉnh khác của Việt Nam" cần dữ liệu địa lý, chưa kiểm (mở, `niche.md` mục 10) | D-022 | Test: cấu hình có biên giới quốc gia bị từ chối | M4 · B |
 
 ### 3.3. Tài nguyên (`assets`)
 | ID | Yêu cầu | Nguồn | Cách kiểm | Mốc |

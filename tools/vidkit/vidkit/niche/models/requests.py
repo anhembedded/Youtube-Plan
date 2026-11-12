@@ -77,7 +77,7 @@ class MapJourneyRequest:
 
 @dataclass(frozen=True)
 class ArchivePhotoRequest:
-    """An archive photograph with a caption and the archive it came from; the source line says it is an archive photo.
+    """An archive photograph with a caption and the archive it came from; the source line adds `note` to say it is an archive photo.
 
     >>> from PIL import Image
     >>> ArchivePhotoRequest(Picture(Image.new("RGBA", (2, 2)), (0, 0, 0)), "In use", "The Met", Composition(10, 20, 30, 2.0)).caption
@@ -87,6 +87,7 @@ class ArchivePhotoRequest:
     caption: str
     source: str
     composition: Composition
+    note: str = "(archive photo)"      # the words that say so, in the language of the video
 
 
 @dataclass(frozen=True)

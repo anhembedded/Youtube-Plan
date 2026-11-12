@@ -9,7 +9,7 @@
 - **Hai ngôn ngữ một dòng thời gian (VK-38):** dự án tiếng Việt trỏ `inputs.scenes` vào tệp cảnh của dự án tiếng Anh; chữ khác nhau nằm trong `{"$lang": {...}}` và bảng `phrases` của từng ngôn ngữ; độ dài cảnh theo giọng của ngôn ngữ đó.
 - **Phụ thuộc:** `niche` nhập `core`, `scene`, `fx`; gói ngách sống ở `project` (gốc ghép nối) vì tham chiếu mô hình của `qa` và `audio`.
 - **Yêu cầu phục vụ:** VK-17, VK-36, VK-37, VK-38; D-076, D-077.
-- **Giới hạn:** gói là một tệp JSON lên một thư mục ngách, chưa có kế thừa giữa các gói; chính sách bản đồ kiểm tên lớp và tên địa danh một bản đồ **khai báo** (`"map": {...}` trong mục lớp), chưa kiểm ảnh bản đồ; luật "ranh giới tỉnh chỉ vẽ với tỉnh khác của Việt Nam" cần dữ liệu địa lý nên chưa kiểm; bảng `phrases` của ngôn ngữ thứ hai phải khớp từng cụm trong lời của cảnh đó (không khớp thì lỗi nêu cảnh); tình huống mẫu dựng cảnh 3 giây bằng đúng hiệu ứng của danh mục, chưa có thẻ chữ riêng.
+- **Giới hạn:** gói là một tệp JSON lên một thư mục ngách, chưa có kế thừa giữa các gói; chính sách bản đồ kiểm tên lớp và tên địa danh một bản đồ **khai báo** (`"map": {...}` trong mục lớp), chưa kiểm ảnh bản đồ (người viết cảnh khai điều bản đồ vẽ, và gói bắt buộc khai báo cho hiệu ứng có bản đồ qua `map.declare_for`, nên quên khai báo là lỗi `MAP-UNDECLARED`); luật "ranh giới tỉnh chỉ vẽ với tỉnh khác của Việt Nam" cần dữ liệu địa lý nên chưa kiểm; bảng `phrases` của ngôn ngữ thứ hai phải khớp từng cụm trong lời của cảnh đó (không khớp thì lỗi nêu cảnh); tình huống mẫu dựng cảnh 3 giây bằng đúng hiệu ứng của danh mục, chưa có thẻ chữ riêng.
 - **Xong khi:** gói AMN-8 tái hiện số đã nằm trong mã; một gói thứ hai khác quy tắc dựng cùng cảnh mà không sửa lõi; năm tình huống có test và dựng ra video ngắn; VP-001 và VP-002 dựng bằng một lệnh.
 - **Chờ:** rà soát độc lập (D-070); owner xem ở EPIC-009L.
 - **Tiếp theo:** thêm ngách thứ hai thật khi có (chỉ một thư mục và một `pack.json`).
@@ -55,11 +55,11 @@ classDiagram
 | Tên | Hợp đồng | Lỗi |
 | :--- | :--- | :--- |
 | `NichePack` và các mục (`LintSettings`, `SubtitleStyle`, `ScriptTemplate`, `VoiceSettings`, `JoinSettings`, `AssetSettings`, `MapPolicy`) | giá trị bất biến; mỗi mục có mặc định, nên gói chỉ ghi điều ngách quyết; quy tắc lint mặc định là **tắt** (lõi không có ý kiến, D-076) | `ValueError` ở hàm tạo |
-| `JsonNichePackLoader(repo_root)` | `load(niche)`: tìm `Docs/Niches/<niche>/pack.json` hay `<niche>_*/pack.json` (tên đứng trước dấu gạch dưới, không khớp tiền tố khác); giản đồ 1; khóa không ai đọc là lỗi (gõ sai không được để quy tắc tắt âm thầm); `comment` để ghi nguồn của từng số | `VidkitError` nêu tệp và khóa |
-| `PolicyMapChecker(policy)` | `check({"layers": [...], "names": [...]}, scene)`: mỗi lớp cấm và mỗi tên cấm một phát hiện (không phân biệt hoa thường) | `Finding` `MAP-LAYER`, `MAP-NAME` |
+| `JsonNichePackLoader(repo_root)` | `load(niche)`: kiểm **kiểu và miền** của từng giá trị (chuỗi thay cho danh sách, số thay cho chữ, bool thay cho số, giới hạn không dương, mẫu regex hỏng hay có lặp lồng lặp đều là lỗi nêu khóa); tìm `Docs/Niches/<niche>/pack.json` hay `<niche>_*/pack.json` (tên đứng trước dấu gạch dưới, không khớp tiền tố khác); giản đồ 1; khóa không ai đọc là lỗi (gõ sai không được để quy tắc tắt âm thầm); `comment` để ghi nguồn của từng số | `VidkitError` nêu tệp và khóa |
+| `PolicyMapChecker(policy)` | `check({"layers": [...], "names": [...]}, scene)`: mỗi lớp cấm và mỗi tên cấm một phát hiện (không phân biệt hoa thường); `declare_for` liệt kê hiệu ứng bắt buộc khai báo bản đồ | `Finding` `MAP-LAYER`, `MAP-NAME`; lỗi `MAP-UNDECLARED` của trình dựng |
 | `ComparisonUseCase`, `MapJourneyUseCase`, `ArchivePhotoUseCase`, `TimelineUseCase` | mỗi cái nhận yêu cầu của nó (`ComparisonRequest`...) và trả một cảnh theo cỡ của yêu cầu | `VidkitError` từ hiệu ứng khi dữ liệu sai |
 | `{"$lang": {"vi": ...}}` trong tệp cảnh | thay bằng giá trị của ngôn ngữ dự án; thiếu ngôn ngữ là lỗi nêu tệp | `VidkitError` |
-| `phrases.<lang>` trong tệp cảnh | cụm trong `{"say": ...}` được tra bằng cụm của ngôn ngữ giọng | `AudioError` khi cụm không có trong lời của cảnh |
+| `lang` và `phrases.<lang>` trong tệp cảnh | `lang` là ngôn ngữ các cụm `say` được viết; dự án ngôn ngữ khác tra cụm bằng `phrases.<ngôn ngữ>`; thiếu cụm là lỗi nêu cảnh và cụm | `VidkitError`; `AudioError` khi cụm không có trong lời của cảnh |
 
 ## 4. Phụ thuộc
 `niche`: `core`, `scene`, `fx`. Gói ngách: `project` (đọc) và mọi nơi nhận một `NichePack`; không mô-đun thấp nào nhập `project`.
@@ -75,7 +75,7 @@ classDiagram
 ## 7. Kế hoạch test
 | Tầng | Ca |
 | :--- | :--- |
-| Mô-đun | gói: mặc định, AMN-8 giữ số cũ, thiếu gói, khóa gõ sai, schema sai, JSON hỏng, hai thư mục một ngách, giá trị sai, tiền tố tên; chính sách bản đồ; trình dựng đọc nối cảnh, độ lớn, kiểu phụ đề từ gói và cảnh ghi đè; hai gói khác quy tắc lint; `$lang` và `phrases`; năm tình huống dựng được, vẽ được, qua lint |
+| Mô-đun | gói (kiểu và miền từng giá trị, regex, tên ngách): mặc định, AMN-8 giữ số cũ, thiếu gói, khóa gõ sai, schema sai, JSON hỏng, hai thư mục một ngách, giá trị sai, tiền tố tên; chính sách bản đồ; trình dựng đọc nối cảnh, độ lớn, kiểu phụ đề từ gói và cảnh ghi đè; hai gói khác quy tắc lint; `$lang` và `phrases`; năm tình huống dựng được, vẽ được, qua lint |
 | Tích hợp | năm tình huống mã hóa ra mp4 khớp bố cục; VP-002 dựng từ tệp cảnh của VP-001 và lint sạch; `video-make` trên VP-001 và VP-002 (chạy tay) |
 | Hồi quy | (các lỗi cũ của video 07) |
 

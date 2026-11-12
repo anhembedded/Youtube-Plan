@@ -41,7 +41,7 @@ def _pack_findings(project, repo: Path) -> list:
     try:
         JsonNichePackLoader(repo).load(project.niche)
     except VidkitError as e:
-        return [Finding("NICHE-PACK", str(e), project.name, None, severity="warning")]
+        return [Finding("NICHE-PACK", str(e), project.name, None, severity="error")]
     return []
 
 

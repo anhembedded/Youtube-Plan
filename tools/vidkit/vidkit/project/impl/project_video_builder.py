@@ -50,7 +50,7 @@ class ProjectVideoBuilder(VideoBuilder):
         cues, texts = self._subtitles.read(project.subtitles), self._voices.read(project.script)
         with guarded(name):
             spans = {s.name: s for s in self._aligner.align(texts, cues, float(data.get("tail", 0.0)))}
-            resolver = SpeechMomentResolver(self._aligner, cues, dict(texts), spans, data.get("phrases", {}).get(project.lang, {}))
+            resolver = SpeechMomentResolver(self._aligner, cues, dict(texts), spans, data.get("phrases", {}).get(project.lang, {}), "lang" in data and project.lang != data["lang"])
             pictures = {va: self._images.load(project.images / name_) for va, name_ in data["pictures"].items()}
             size, fps = (project.width, project.height), project.fps
             self._check_order(data["scenes"], spans, name)
@@ -80,7 +80,9 @@ class ProjectVideoBuilder(VideoBuilder):
     def _loudness(data: dict, pack: NichePack) -> Loudness | None:
         """The loudness of the scene file when it has one, else the niche's (None: the track is left as mixed)."""
         spec = data.get("loudness")
-        return pack.loudness if spec is None else Loudness(float(spec["lufs"]), float(spec.get("true_peak_db", -1.5)))   # -1.5 dBTP: the limit of CH-11   # default: the true-peak limit of CH-11 (-1.5 dBTP)
+        if spec is None:
+            return pack.loudness
+        return Loudness(float(spec["lufs"]), *([float(spec["true_peak_db"])] if "true_peak_db" in spec else []))     # the true peak defaults to the one of `Loudness`   # default: the true-peak limit of CH-11 (-1.5 dBTP)
 
     def _join(self, data: dict, fps: int) -> Join:
         spec = data.get("join", {"fx": self._pack.join.fx, "seconds": self._pack.join.seconds})     # the niche's join unless the file says otherwise
@@ -98,10 +100,11 @@ class ProjectVideoBuilder(VideoBuilder):
 
     def _check_maps(self, spec: dict, scene: str) -> None:
         """A layer entry may describe the map it shows (`"map": {"layers": [...], "names": [...]}`); the niche's map policy refuses forbidden layers and names (VK-17)."""
-        if self._maps is None:
-            return
         for entry in spec.get("layers", []):
-            problems = self._maps.check(entry["map"], scene) if "map" in entry else []
+            if "map" not in entry and entry.get("fx") in self._pack.map.declare_for:
+                raise VidkitError(f"the {entry['fx']} entry shows a map but does not declare it (MAP-UNDECLARED)", scene=scene,
+                                  fix='add `"map": {"layers": [...], "names": [...]}` listing what the map draws, so the niche policy can check it')
+            problems = self._maps.check(entry["map"], scene) if "map" in entry and self._maps is not None else []
             if problems:
                 raise VidkitError("; ".join(f.message for f in problems), scene=scene, fix="remove the forbidden layer or name from the map (the niche pack lists them)")
 

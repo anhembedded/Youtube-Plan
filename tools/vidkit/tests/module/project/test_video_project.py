@@ -141,3 +141,25 @@ class TestVideoCheckManifest(unittest.TestCase):
             with contextlib.redirect_stdout(out):
                 self.assertEqual(main(["video-check", str(folder), "--repo", str(tmp)]), 1)
             self.assertIn("MANIFEST-STALE", out.getvalue())
+
+
+class TestVideoCheckPack(unittest.TestCase):
+    def test_a_project_whose_niche_pack_is_broken_or_missing_fails_the_check(self):
+        """VK-36 (review of V): `video-check` on a project whose pack has a typo or is missing reports NICHE-PACK as an error and exits 1 (it was a warning that let a broken
+        pack through, and the asset check then ran with the template defaults)."""
+        import contextlib
+        import io
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp = Path(tmp)
+            folder = make(tmp)
+            pack = tmp / "Docs" / "Niches" / "N_test" / "pack.json"
+            for text in ('{"schema": 1, "lnt": {}}', None):
+                if text is None:
+                    pack.unlink()
+                else:
+                    pack.write_text(text, encoding="utf-8")
+                out = io.StringIO()
+                with contextlib.redirect_stdout(out):
+                    code = main(["video-check", str(folder), "--repo", str(tmp)])
+                self.assertEqual(code, 1, text)
+                self.assertIn("NICHE-PACK", out.getvalue())

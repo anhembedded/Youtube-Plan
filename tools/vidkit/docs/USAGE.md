@@ -43,12 +43,13 @@ Docs/Niches/<ngách>/Videos/<chủ đề>-<năm>/
 ```
 **`project.json`** (giản đồ 1): `id` (`VP-nnn`, bắt đầu tên thư mục), `name`, `niche`, `lang`, `composition` (`width`, `height`, `fps`), `inputs` (`script`, `voice`, `subtitles`, `images`, `sounds`, tùy chọn `register`, `scenes`, `legacy_segments`), `output`. Đường dẫn tính từ tệp, viết bằng `/`; `repo:` tính từ gốc repo. Số `VP` dùng một lần cho cả repo và được ghi trong `Videos/README.md` của ngách.
 
-**`pack.json`** (gói ngách, giản đồ 1): chỉ ghi điều ngách quyết, phần còn lại lấy mặc định. Các mục: `font_family`, `theme`, `lint` (`still_seconds`, `luma_floor`, `source_line`, `text_overlap`; mặc định đều tắt), `review` (ngưỡng kiểm video), `sheet_step`, `subtitles` (`size`, `bottom`, `edge`, `highlight`, giới hạn một phụ đề), `script` (`heading`, `name_pattern`, `column`, `dropped`), `voice` (`noise_db`, `min_pause`, `abbreviations`, `plan`), `join`, `assets.max_image_bytes`, `map`, `loudness`, `bed_below_db`, `focus_height`, `comment` để ghi nguồn các số. Khóa không ai đọc là lỗi. Ví dụ: `Docs/Niches/AMN-8_Museum-Object-Stories/pack.json`. Thêm ngách mới = thêm một thư mục và một `pack.json`, không sửa mã.
+**`pack.json`** (gói ngách, giản đồ 1): chỉ ghi điều ngách quyết, phần còn lại lấy mặc định. Các mục: `font_family`, `theme`, `lint` (`still_seconds`, `luma_floor`, `source_line`, `text_overlap`; mặc định đều tắt), `review` (ngưỡng kiểm video), `sheet_step`, `subtitles` (`size`, `bottom`, `edge`, `highlight`, giới hạn một phụ đề), `script` (`heading`, `name_pattern`, `column`, `dropped`), `voice` (`noise_db`, `min_pause`, `abbreviations`, `plan`), `join`, `assets.max_image_bytes`, `map` (`forbidden_layers`, `forbidden_names`, `declare_for`), `loudness`, `bed_below_db`, `focus_height`, `comment` để ghi nguồn các số. Khóa không ai đọc là lỗi. Ví dụ: `Docs/Niches/AMN-8_Museum-Object-Stories/pack.json`. Thêm ngách mới = thêm một thư mục và một `pack.json`, không sửa mã.
 
 ## 4. `scenes.json`
 Ví dụ đầy đủ: `produce/VP-001_en/scenes.json` của video 07. Khung:
 ```json
 {
+  "lang": "en",
   "tail": 4.0,
   "pictures": {"VA-01": "tên-tệp.jpg"},
   "voice_mean_db": -18.9,
@@ -83,8 +84,8 @@ Ví dụ đầy đủ: `produce/VP-001_en/scenes.json` của video 07. Khung:
 | FX-15 | `entries`, `figure`, `span` |
 | FX-14 (phụ đề) | tự thêm theo kiểu phụ đề; `highlight` tô từ đang nói |
 
-  Một mục có thể kèm `"map": {"layers": [...], "names": [...]}` để gói ngách kiểm chính sách bản đồ.
-- **Hai ngôn ngữ một dòng thời gian:** dự án thứ hai đặt `inputs.scenes` trỏ vào tệp này; chữ khác nhau viết `{"$lang": {"en": ..., "vi": ...}}`; cụm `say` đổi sang tiếng của giọng qua `phrases.<ngôn ngữ>`.
+  Một mục có thể kèm `"map": {"layers": [...], "names": [...]}` ghi điều bản đồ vẽ, để gói ngách kiểm chính sách bản đồ; nếu gói đặt `map.declare_for` (ví dụ `["FX-08"]`), hiệu ứng đó bắt buộc khai báo, quên là lỗi `MAP-UNDECLARED`.
+- **Hai ngôn ngữ một dòng thời gian:** dự án thứ hai đặt `inputs.scenes` trỏ vào tệp này; chữ khác nhau viết `{"$lang": {"en": ..., "vi": ...}}`; `lang` ghi ngôn ngữ các cụm `say` đang viết; cụm `say` đổi sang tiếng của giọng qua `phrases.<ngôn ngữ>` (thiếu cụm là lỗi nêu cảnh).
 - Hộp camera và hộp hiệu ứng tính bằng điểm ảnh của ảnh gốc. Chỉnh bằng `video-frame --at ...` rồi dựng cả video.
 
 ## 5. Lỗi thường gặp

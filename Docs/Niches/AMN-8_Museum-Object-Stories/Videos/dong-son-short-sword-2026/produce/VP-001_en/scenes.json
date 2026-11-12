@@ -1,4 +1,5 @@
 {
+ "lang": "en",
  "schema": 1,
  "tail": 4.0,
  "join": {
@@ -427,7 +428,17 @@
        "plus": 0.2
       },
       "end"
-     ]
+     ],
+     "map": {
+      "layers": [
+       "coastline",
+       "province_highlight"
+      ],
+      "names": [
+       "Hanoi",
+       "Thanh Hoa"
+      ]
+     }
     },
     {
      "fx": "FX-07",

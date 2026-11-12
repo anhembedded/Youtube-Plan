@@ -2,7 +2,10 @@
 from __future__ import annotations
 
 import json
-from dataclasses import fields, is_dataclass
+import re
+import types
+import typing
+from dataclasses import fields
 from pathlib import Path
 
 from vidkit.audio import PausePlan
@@ -13,6 +16,37 @@ from ..contracts.niche_packs import NichePackLoader
 from ..models.niche_pack import AssetSettings, JoinSettings, LintSettings, MapPolicy, NichePack, ScriptTemplate, SubtitleStyle, VoiceSettings
 
 __all__ = ["JsonNichePackLoader"]
+
+
+def _valid(value, hint) -> bool:
+    """Whether a JSON value has the type a field is declared with: a bool is never a number, a list is a tuple of the declared items, `None` only where it is allowed.
+
+    >>> (_valid(3, float), _valid(True, float), _valid([1, 2], tuple[int, int]), _valid("3", float | None))
+    (True, False, True, False)
+    """
+    origin, args = typing.get_origin(hint), typing.get_args(hint)
+    if origin in (typing.Union, types.UnionType):
+        return any(_valid(value, a) for a in args)
+    if hint is type(None):
+        return value is None
+    if hint is bool:
+        return isinstance(value, bool)
+    if hint is int:
+        return isinstance(value, int) and not isinstance(value, bool)
+    if hint is float:
+        return isinstance(value, (int, float)) and not isinstance(value, bool)
+    if hint is str:
+        return isinstance(value, str)
+    if origin is tuple:
+        if not isinstance(value, (list, tuple)):
+            return False
+        if len(args) == 2 and args[1] is Ellipsis:
+            return all(_valid(v, args[0]) for v in value)
+        return len(value) == len(args) and all(_valid(v, a) for v, a in zip(value, args))
+    return True
+
+
+NESTED_REPEAT = r"[(][^)]*[+*][^)]*[)][+*{]"      # a repeated group that contains a repeat, such as (a+)+ : a pattern that can take for ever
 
 
 def _plain(value):
@@ -35,6 +69,8 @@ class JsonNichePackLoader(NichePackLoader):
         self._repo, self._niches = Path(repo_root), niches
 
     def _file(self, niche: str) -> Path:
+        if not niche or "/" in niche or chr(92) in niche or niche.startswith("."):
+            raise VidkitError(f"`{niche}` is not a niche name", file=str(self._repo), fix="use the name in `niche` of project.json, such as AMN-8")
         base = self._repo / self._niches
         found = sorted(d / "pack.json" for d in base.glob("*") if d.is_dir() and (d.name == niche or d.name.startswith(niche + "_")) and (d / "pack.json").is_file())
         if not found:
@@ -51,6 +87,10 @@ class JsonNichePackLoader(NichePackLoader):
         for key in data:
             if key not in names:
                 raise VidkitError(f"`{where}` has a key nobody reads: `{key}`", file=str(file), fix=f"use one of: {', '.join(sorted(names))}")
+        hints = typing.get_type_hints(cls)
+        for key, value in data.items():
+            if not _valid(value, hints[key]):
+                raise VidkitError(f"`{where}.{key}` has the wrong kind of value: {value!r}", file=str(file), fix=f"write `{key}` as {hints[key]}".replace("typing.", ""))
         try:
             return cls(**{k: _plain(v) for k, v in data.items()})
         except (TypeError, ValueError) as e:
@@ -89,7 +129,33 @@ class JsonNichePackLoader(NichePackLoader):
             args["voice"] = self._voice(data["voice"], file)
         if "loudness" in data:
             args["loudness"] = self._make(Loudness, data["loudness"], "loudness", file)
+        hints = typing.get_type_hints(NichePack)
         for key in ("font_family", "sheet_step", "bed_below_db", "focus_height"):
             if key in data:
+                if not _valid(data[key], hints[key]):
+                    raise VidkitError(f"`{key}` has the wrong kind of value: {data[key]!r}", file=str(file), fix=f"write `{key}` as {hints[key]}".replace("typing.", ""))
                 args[key] = _plain(data[key])
-        return NichePack(**args)
+        pack = NichePack(**args)
+        self._ranges(pack, file)
+        return pack
+
+    @staticmethod
+    def _ranges(pack: NichePack, file: Path) -> None:
+        """Values that have the right kind but cannot work: a limit at or below zero, a fraction outside the frame, a pattern that does not compile or can take for ever."""
+        checks = ((pack.sheet_step > 0, "sheet_step", "above 0"), (0 < pack.focus_height <= 1, "focus_height", "between 0 (not included) and 1"),
+                  (0 < pack.subtitles.bottom <= 1, "subtitles.bottom", "between 0 (not included) and 1"),
+                  (pack.lint.still_seconds is None or pack.lint.still_seconds > 0, "lint.still_seconds", "above 0"),
+                  (pack.lint.luma_floor is None or 0 <= pack.lint.luma_floor <= 255, "lint.luma_floor", "from 0 to 255"),
+                  (pack.assets.max_image_bytes is None or pack.assets.max_image_bytes > 0, "assets.max_image_bytes", "above 0"),
+                  (pack.join.seconds >= 0, "join.seconds", "0 or more"), (0 < pack.bed_below_db[0] <= pack.bed_below_db[1], "bed_below_db", "two numbers from lowest to highest, above 0"),
+                  (pack.script.column >= 0, "script.column", "0 or more"), (pack.voice.min_pause > 0, "voice.min_pause", "above 0"))
+        for ok, key, wanted in checks:
+            if not ok:
+                raise VidkitError(f"`{key}` must be {wanted}", file=str(file), fix=f"change `{key}` in the pack")
+        for key, pattern in (("script.heading", pack.script.heading), ("script.name_pattern", pack.script.name_pattern)):
+            try:
+                re.compile(pattern)
+            except re.error as e:
+                raise VidkitError(f"`{key}` is not a valid pattern: {e}", file=str(file), fix=f"fix the pattern in `{key}`") from e
+            if re.search(NESTED_REPEAT, pattern):
+                raise VidkitError(f"`{key}` repeats a group that already repeats, which can take for ever to match", file=str(file), fix=f"write `{key}` without a repeat inside a repeated group")
