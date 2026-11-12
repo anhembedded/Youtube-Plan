@@ -25,7 +25,7 @@ class FileProjectChecker(ProjectChecker):
     def check(self, project: VideoProject) -> list[Finding]:
         found = []
         wanted = (("script", project.script, True), ("voice", project.voice, True), ("subtitles", project.subtitles, True), ("images", project.images, False),
-                  ("sounds", project.sounds, False), ("legacy_segments", project.legacy_segments, True), ("register", project.register, True))
+                  ("sounds", project.sounds, False), ("legacy_segments", project.legacy_segments, True), ("scenes", project.scenes, True), ("register", project.register, True))
         for name, path, is_file in wanted:
             if path is not None and not (path.is_file() if is_file else path.is_dir()):
                 found.append(Finding("PROJECT-INPUT", f"input `{name}` does not exist: {path}", project.name, None, file=str(path)))

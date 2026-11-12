@@ -58,18 +58,15 @@ def renderer(workers: int) -> SceneRenderer:
     return FrameSceneRenderer(MonotonicStopwatch()) if workers <= 1 else ParallelSceneRenderer(MonotonicStopwatch(), workers)
 
 
-MAX_IMAGE_BYTES = 50 * 1024 * 1024   # the repo's file cap (D-028), a rule of this channel's workflow, handed to the image store here
-
-
-def compose(workers: int = 1) -> StandardClipBuilder:
-    """Wire the real adapters; `workers` above 1 renders frames on that many processes.
+def compose(workers: int = 1, max_image_bytes: int | None = None) -> StandardClipBuilder:
+    """Wire the real adapters; `workers` above 1 renders frames on that many processes; `max_image_bytes` is the cap on a picture file (none by default: a niche pack gives it).
 
     >>> compose().build.__name__
     'build'
     """
     clock, probe, profile = SystemClock(), FallbackProbe(FfprobeProbe(), FfmpegInfoProbe()), NicheProfile("skeleton", "BeVietnamPro")
     ctx = Ctx(profile.to_theme(), FileFontSource(profile.font_family), ConsoleReporter(), PillowTextRenderer())
-    return StandardClipBuilder(Dependencies(ctx, ImageStore(MAX_IMAGE_BYTES), SingleObjectUseCase(), RuleLinter((SourceLineRule(),)), renderer(workers),
+    return StandardClipBuilder(Dependencies(ctx, ImageStore(max_image_bytes), SingleObjectUseCase(), RuleLinter((SourceLineRule(),)), renderer(workers),
                                             FfmpegEncoder(), WaveTrackWriter(), ProbeFactsChecker(probe), probe, JsonManifestWriter(clock)))
 
 

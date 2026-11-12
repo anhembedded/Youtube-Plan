@@ -17,7 +17,7 @@ class TestAudio(unittest.TestCase):
 
 class TestFreshnessEdges(unittest.TestCase):
     def test_equal_times_are_fresh_a_later_input_is_stale_and_a_missing_input_is_an_error(self):
-        """VK-24: an output written at the same instant as its input is fresh (it is not made again), one nanosecond older is stale, a missing output is stale and a
+        """VK-24: an output written at the same instant as its input is fresh (it is not made again), one millisecond older is stale, a missing output is stale and a
         missing input is an AudioError naming it."""
         import os
         import tempfile
@@ -30,7 +30,7 @@ class TestFreshnessEdges(unittest.TestCase):
             os.utime(b, ns=(1_000_000_000, 1_000_000_000))
             os.utime(a, ns=(1_000_000_000, 1_000_000_000))
             self.assertFalse(MtimeFreshness().is_stale(b, [a]))
-            os.utime(a, ns=(1_000_000_001, 1_000_000_001))
+            os.utime(a, ns=(1_001_000_000, 1_001_000_000))          # 1 ms later: Windows NTFS keeps time in 100 ns ticks, other file systems coarser
             self.assertTrue(MtimeFreshness().is_stale(b, [a]))
             self.assertTrue(MtimeFreshness().is_stale(Path(tmp) / "none.srt", [a]))
             with self.assertRaises(AudioError) as cm:

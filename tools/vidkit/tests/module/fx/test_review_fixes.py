@@ -25,3 +25,32 @@ class TestTimelineReview(unittest.TestCase):
         for extra in ({"real_widths": (5.0,)}, {"labels": ("only one",)}):
             with self.assertRaises(VidkitError):
                 SplitCompare(None, None, (0, 0, 10, 10), (0, 0, 10, 10), None, "A | B", (0.0, 2.0), **extra)
+
+
+class TestWordHighlight(unittest.TestCase):
+    CUE = [(0.0, 4.0, "alpha beta gamma delta")]
+
+    def accent_pixels(self, layer, t):
+        accent = make_ctx().theme.accent
+        frame = drawn(layer, t)
+        hits = [x for x in range(SIZE[0]) for y in range(SIZE[1]) if all(abs(a - b) < 30 for a, b in zip(frame.getpixel((x, y)), accent))]
+        return hits
+
+    def test_the_word_being_said_is_found_by_the_share_of_characters(self):
+        """VK-24 (D-082): in a cue of 4 s with words of 5, 4, 5 and 5 characters (each with its space) the words are said from 0 s, 1.2 s, 2.1 s and 3.3 s: at the
+        middle of each the spoken word is that one, and between cues there is none."""
+        from vidkit.fx import SubtitleLayer
+        layer = SubtitleLayer(self.CUE, (0.0, 5.0))
+        self.assertEqual([layer.spoken_word(t) for t in (0.3, 1.5, 2.5, 3.8)], [0, 1, 2, 3])
+        self.assertEqual((layer.spoken_word(4.5), layer.spoken_word(0.0)), (None, 0))
+
+    def test_the_spoken_word_is_drawn_in_the_accent_colour_and_moves_along_the_line(self):
+        """VK-24 (D-082): with `highlight` there are accent-coloured pixels while the cue shows, they sit further right when a later word is said, and without
+        `highlight` there are none."""
+        from vidkit.fx import SubtitleLayer
+        on, off = SubtitleLayer(self.CUE, (0.0, 5.0), highlight=True), SubtitleLayer(self.CUE, (0.0, 5.0))
+        early, late = self.accent_pixels(on, 0.5), self.accent_pixels(on, 3.7)
+        self.assertGreater(len(early), 20)
+        self.assertGreater(len(late), 20)
+        self.assertGreater(sum(late) / len(late), sum(early) / len(early) + 20)
+        self.assertEqual(self.accent_pixels(off, 0.5), [])

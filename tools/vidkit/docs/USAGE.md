@@ -1,0 +1,98 @@
+# vidkit — Cách dùng (cho người và cho AI làm video)
+
+**Dành cho:** ai cần làm hoặc dựng lại một video bằng bộ công cụ, không cần sửa mã. Muốn sửa mã: xem [skill `develop-vidkit`](../../../.agents/skills/develop-vidkit/SKILL.md) và [SAD](SAD.md). Thuật ngữ: [Vocabulary §4](../../../Docs/VOCABULARY/README.md#4-thuật-ngữ-bộ-công-cụ-dựng-video-vidkit).
+
+## At a glance
+- **Việc:** từ kịch bản, giọng, phụ đề, ảnh và tiếng động của một video, một lệnh `video-make` kiểm đầu vào, làm phụ đề nếu cũ, dựng video, kiểm chất lượng và ghi manifest.
+- **Cần có:** Python 3.12 trở lên, Pillow, ffmpeg và ffprobe trên PATH, font Be Vietnam Pro trong `Docs/Resources/Fonts` (hoặc font của ngách).
+- **Đã kiểm:** Linux, một video (video 07, hai ngôn ngữ). Windows và CI chưa chạy.
+- **Giới hạn:** `scenes.json` viết tay (chưa có công cụ sinh); chữ trên hình của bản tiếng Việt phải tự cung cấp qua `$lang`; chưa có bộ nhớ đệm nên mỗi lần dựng 72 giây mất khoảng 5 đến 6 phút (4 nhân).
+- **Tiếp theo:** thêm bước nào cần thì ghi ở [SPEC](SPEC.md).
+
+## 1. Chạy một video
+Chạy từ `tools/vidkit` (thêm `--repo <gốc repo>` nếu thư mục video không nằm trong repo Git):
+```bash
+python3 -m vidkit video-check  <thư mục video>                 # đầu vào đủ chưa, manifest còn khớp không
+python3 -m vidkit video-make   <thư mục video>/produce/VP-001_en   # cả quy trình
+```
+`video-make` làm: (1) kiểm đầu vào và sổ tài sản, (2) làm lại phụ đề nếu cũ, (3) dựng cảnh, lint, trộn tiếng, dựng khung, kiểm tệp, (4) kiểm video và vẽ tờ ghép, (5) ghi `build-manifest.json`. Dừng ở bước hỏng đầu tiên. Thoát 1 khi có hàng kiểm `FLAG`. Video nằm ở `build/` (Git bỏ qua), manifest cạnh `project.json` (trong Git).
+
+## 2. Các lệnh
+| Lệnh | Việc | Ghi chú |
+| :--- | :--- | :--- |
+| `video-check <video\|dự án>` | đầu vào, sổ tài sản `VA-nn`, gói ngách, manifest còn khớp không | báo `MANIFEST-STALE` khi giọng, phụ đề, kịch bản, `scenes.json` hay `project.json` đổi sau lần dựng |
+| `video-frame <dự án> --at 12.5 40` | vẽ vài khung (giây của video) ra PNG, không dựng cả video | để chỉnh hộp camera, nhanh |
+| `video-subtitles <dự án> [--force] [--accept]` | làm SRT từ giọng và kịch bản khi tệp cũ hơn | có ghi chú "nghe lại" thì không ghi cho tới khi `--accept` |
+| `video-retime <dự án> [--drop 15,16] [--sentence-gap ...]` | cắt giọng theo câu, nối lại với khoảng nghỉ chọn được | ra WAV, đầu vào không đổi; làm phụ đề lại sau đó |
+| `video-build <dự án> [--lint-only] [--quality final]` | dựng cảnh, lint, trộn, dựng, kiểm tệp | `--lint-only` nhanh (khoảng 30 giây) |
+| `video-review <video.mp4> [--srt f] [--niche N]` | bảng kiểm `AU-`, `VI-`, `MO-`, `TX-` và tờ ghép từng giây | thay `probe.py` |
+| `video-make <dự án>` | cả năm bước ở mục 1 | |
+| `fx-demos` | dựng clip mẫu từng hiệu ứng có tiếng động | xem [danh mục hiệu ứng](fx/README.md) |
+| `--workers N` | số tiến trình dựng | mặc định số nhân trừ một |
+
+## 3. Một video gồm gì
+```
+Docs/Niches/<ngách>/pack.json                 gói ngách (diện mạo và quy tắc của ngách)
+Docs/Niches/<ngách>/Videos/<chủ đề>-<năm>/
+    script.md (hay S2_*.md)                   kịch bản: bảng cảnh, sổ tài sản VA-nn
+    voice.mp3, subtitles.srt, images/         giọng, phụ đề, ảnh
+    produce/VP-001_en/project.json            một lần dựng, một ngôn ngữ (D-080)
+    produce/VP-001_en/scenes.json             các cảnh khai bằng dữ liệu
+    produce/VP-001_en/build/                  video, tờ ghép (không vào Git)
+    produce/VP-001_en/build-manifest.json     mã băm đầu vào, số đo đầu ra (vào Git)
+```
+**`project.json`** (giản đồ 1): `id` (`VP-nnn`, bắt đầu tên thư mục), `name`, `niche`, `lang`, `composition` (`width`, `height`, `fps`), `inputs` (`script`, `voice`, `subtitles`, `images`, `sounds`, tùy chọn `register`, `scenes`, `legacy_segments`), `output`. Đường dẫn tính từ tệp, viết bằng `/`; `repo:` tính từ gốc repo. Số `VP` dùng một lần cho cả repo và được ghi trong `Videos/README.md` của ngách.
+
+**`pack.json`** (gói ngách, giản đồ 1): chỉ ghi điều ngách quyết, phần còn lại lấy mặc định. Các mục: `font_family`, `theme`, `lint` (`still_seconds`, `luma_floor`, `source_line`, `text_overlap`; mặc định đều tắt), `review` (ngưỡng kiểm video), `sheet_step`, `subtitles` (`size`, `bottom`, `edge`, `highlight`, giới hạn một phụ đề), `script` (`heading`, `name_pattern`, `column`, `dropped`), `voice` (`noise_db`, `min_pause`, `abbreviations`, `plan`), `join`, `assets.max_image_bytes`, `map`, `loudness`, `bed_below_db`, `focus_height`, `comment` để ghi nguồn các số. Khóa không ai đọc là lỗi. Ví dụ: `Docs/Niches/AMN-8_Museum-Object-Stories/pack.json`. Thêm ngách mới = thêm một thư mục và một `pack.json`, không sửa mã.
+
+## 4. `scenes.json`
+Ví dụ đầy đủ: `produce/VP-001_en/scenes.json` của video 07. Khung:
+```json
+{
+  "tail": 4.0,
+  "pictures": {"VA-01": "tên-tệp.jpg"},
+  "voice_mean_db": -18.9,
+  "sound_levels": {"SFX-04": -14},
+  "loudness": {"lufs": -14, "true_peak_db": -1.5},
+  "join": {"fx": "FX-11", "seconds": 0.5},
+  "phrases": {"vi": {"Look at the handle": "nhìn vào chuôi"}},
+  "scenes": [
+    {"name": "SC-1", "source": "Image: ...",
+     "cameras": {"main": {"picture": "VA-01", "keys": [{"t": 0, "x": 100, "y": 200, "w": 800}, {"t": "end", "x": 300, "y": 200, "w": 600}]}},
+     "title": {"text": "LOOK AT THE HANDLE", "at": {"say": "Look at the handle"}},
+     "layers": [{"fx": "FX-02", "camera": "main", "picture": "VA-01"}],
+     "sfx": [{"id": "SFX-04", "at": {"say": "Look at the handle"}}]}
+  ]
+}
+```
+- **Thời điểm** (`at`, `span`, `t`): số giây của cảnh, `"end"` (hết cảnh) hay `{"say": "cụm trong lời", "plus": giây}` (lúc cụm được đọc). Độ dài cảnh lấy từ giọng, không viết tay.
+- **`sound_levels`**: `[độ_lệch_dB, mức_trung_bình_tệp]` hoặc chỉ độ lệch (kit tự đo tệp); `voice_mean_db` bỏ trống thì kit đo tệp giọng.
+- **Mỗi cảnh tự có** dòng nguồn (`source`), tiêu đề (`title`) và phụ đề (`subtitles: false` để tắt; `subtitle: {...}` ghi đè kiểu của gói cho cảnh đó).
+- **`layers`**: mỗi mục có `fx` là mã hiệu ứng, kèm các khóa của hiệu ứng đó và tùy chọn `span: [từ, đến]`:
+
+| Mã | Khóa |
+| :--- | :--- |
+| FX-01 | `picture`, `dz` |
+| FX-02 | `camera`, `picture` |
+| FX-03 | `camera`, `box`, `span` |
+| FX-04 | `camera`, `box`, `label` |
+| FX-05 | `picture`, `camera`, `box` |
+| FX-06 | `pictures`, `boxes`, `real_widths`, `labels` |
+| FX-07, FX-09, FX-10 | `lines`, `span` |
+| FX-08 | `camera`, `points`, `draw_seconds` |
+| FX-15 | `entries`, `figure`, `span` |
+| FX-14 (phụ đề) | tự thêm theo kiểu phụ đề; `highlight` tô từ đang nói |
+
+  Một mục có thể kèm `"map": {"layers": [...], "names": [...]}` để gói ngách kiểm chính sách bản đồ.
+- **Hai ngôn ngữ một dòng thời gian:** dự án thứ hai đặt `inputs.scenes` trỏ vào tệp này; chữ khác nhau viết `{"$lang": {"en": ..., "vi": ...}}`; cụm `say` đổi sang tiếng của giọng qua `phrases.<ngôn ngữ>`.
+- Hộp camera và hộp hiệu ứng tính bằng điểm ảnh của ảnh gốc. Chỉnh bằng `video-frame --at ...` rồi dựng cả video.
+
+## 5. Lỗi thường gặp
+| Thấy | Nghĩa là | Làm |
+| :--- | :--- | :--- |
+| `the niche X has no pack` | ngách chưa có `pack.json` | tạo `Docs/Niches/X_<tên>/pack.json` |
+| `found N pauses for M sentences` | giọng đọc liền, ít khoảng nghỉ hơn câu | hạ `--min` hay nâng `--noise`, hoặc nghe lại giọng |
+| lỗi nêu tên cảnh và khóa | `scenes.json` thiếu khóa, tên ảnh, camera hay tiếng động sai | sửa theo lời nhắc `fix:` |
+| `MANIFEST-STALE` | đầu vào đổi sau lần dựng | `video-make` lại |
+| `LINT-STILL`, `LINT-SOURCE-LINE`... | quy tắc lint của ngách bắt | thêm chuyển động, dòng nguồn... hoặc ghi lý do rồi chỉnh gói |
+| hàng `REVIEW` của `video-review` | cần người xem | mở tờ ghép và nghe thử |

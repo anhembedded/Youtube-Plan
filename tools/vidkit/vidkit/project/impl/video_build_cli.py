@@ -9,23 +9,18 @@ from vidkit.assets import FileFontSource, ImageStore
 from vidkit.audio import MarkdownScriptVoiceReader, SrtReader, SrtWriter, WordSceneAligner
 from vidkit.core import Ctx, FocusCropPlanner, PaddedLanczosSampler, PillowFrameBlender, PillowTextRenderer, PlannedCameraFactory, SmoothStep, VidkitError
 from vidkit.media import EncodeProfile, FfmpegEncoder, FfmpegInfoProbe, FfmpegLevelMeter, FfmpegSoundMixer, FfprobeProbe, FallbackProbe
-from vidkit.niche import NicheProfile
 from vidkit.qa import ProbeFactsChecker, RuleLinter, SourceLineRule, StillnessRule, TextOverlapRule, TransitionFloorRule, UnknownLayerRule
 from vidkit.scene import CumulativeBoundary
 
 from .console_reporter import ConsoleReporter
+from .json_niche_pack_loader import JsonNichePackLoader
 from .json_project_loader import JsonProjectLoader
+from .policy_map_checker import PolicyMapChecker
 from .layer_factories import standard_layer_registry
 from .project_video_builder import ProjectVideoBuilder
 from .transition_factories import standard_transition_registry
 
-__all__ = ["add_build_arguments", "compose_video", "run_video_build"]
-
-# Rules the AMN-8 channel switches on (CH-9, CH-15) and their limits; D-077 moves them into the niche pack, until then the command carries them here.
-STILL_SECONDS, LUMA_FLOOR = 3.0, 26.0
-# Where the camera planner puts the focus point in the frame (a fraction of its height): the value of the old build, `render_lib.py`.
-FOCUS_HEIGHT = 0.5
-
+__all__ = ["add_build_arguments", "compose_video", "lint_rules", "load_pack", "run_video_build"]
 
 def add_build_arguments(parser: argparse.ArgumentParser) -> None:
     """Options of `video-build`.
@@ -40,19 +35,46 @@ def add_build_arguments(parser: argparse.ArgumentParser) -> None:
     parser.add_argument("--lint-only", action="store_true", help="build the scenes and lint them without rendering")
 
 
-def compose_video(project):
-    """Wire the builder and the context for a project; returns `(built video, ctx, linter)`.
+def compose_video(project, pack):
+    """Wire the builder and the context for a project from the pack of its niche; returns `(built video, ctx, linter)`. The pack decides the look, the font, the cap on
+    a picture file, the focus of the camera, the join, the subtitle style, the loudness and which lint rules run with which limits (VK-36).
 
     >>> compose_video.__name__
     'compose_video'
     """
-    profile = NicheProfile(project.niche, "BeVietnamPro")
-    ctx = Ctx(profile.to_theme(), FileFontSource(profile.font_family), ConsoleReporter(), PillowTextRenderer())
-    builder = ProjectVideoBuilder(ImageStore(), SrtReader(), MarkdownScriptVoiceReader(), WordSceneAligner(), standard_layer_registry(), standard_transition_registry(),
-                                  PaddedLanczosSampler(), PillowFrameBlender(), PlannedCameraFactory(FocusCropPlanner(FOCUS_HEIGHT, project.height), SmoothStep()),
-                                  CumulativeBoundary(), FfmpegLevelMeter())
-    linter = RuleLinter((SourceLineRule(), StillnessRule(STILL_SECONDS), TextOverlapRule(ctx), TransitionFloorRule(LUMA_FLOOR), UnknownLayerRule()))
-    return builder.build(project), ctx, linter
+    ctx = Ctx(pack.theme, FileFontSource(pack.font_family), ConsoleReporter(), PillowTextRenderer())
+    builder = ProjectVideoBuilder(ImageStore(pack.assets.max_image_bytes), SrtReader(), MarkdownScriptVoiceReader(pack.script.heading, pack.script.name_pattern, pack.script.column),
+                                  WordSceneAligner(), standard_layer_registry(), standard_transition_registry(), PaddedLanczosSampler(), PillowFrameBlender(),
+                                  PlannedCameraFactory(FocusCropPlanner(pack.focus_height, project.height), SmoothStep()), CumulativeBoundary(), FfmpegLevelMeter(), pack,
+                                  PolicyMapChecker(pack.map))
+    return builder.build(project), ctx, RuleLinter(lint_rules(pack, ctx))
+
+
+def lint_rules(pack, ctx) -> tuple:
+    """The lint rules a niche switched on, each with its limit; the check for layers the lint does not know always runs.
+
+    >>> lint_rules.__name__
+    'lint_rules'
+    """
+    lint, rules = pack.lint, []
+    if lint.source_line:
+        rules.append(SourceLineRule())
+    if lint.still_seconds is not None:
+        rules.append(StillnessRule(lint.still_seconds))
+    if lint.text_overlap:
+        rules.append(TextOverlapRule(ctx))
+    if lint.luma_floor is not None:
+        rules.append(TransitionFloorRule(lint.luma_floor))
+    return tuple(rules) + (UnknownLayerRule(),)
+
+
+def load_pack(project, repo: Path):
+    """The niche pack of a project, found by its `niche` name.
+
+    >>> load_pack.__name__
+    'load_pack'
+    """
+    return JsonNichePackLoader(repo).load(project.niche)
 
 
 def run_video_build(args: argparse.Namespace, workers: int) -> int:
@@ -64,8 +86,9 @@ def run_video_build(args: argparse.Namespace, workers: int) -> int:
     from .cli import renderer
     from .video_project_cli import _repo_root
     try:
-        project = JsonProjectLoader(args.repo or _repo_root(args.folder)).load(args.folder)
-        built, ctx, linter = compose_video(project)
+        repo = args.repo or _repo_root(args.folder)
+        project = JsonProjectLoader(repo).load(args.folder)
+        built, ctx, linter = compose_video(project, load_pack(project, repo))
         findings = linter.run(built.scene)
         for f in findings:
             print(f"{f.severity.upper()} {f.code} {f.scene} {f.second if f.second is None else format(f.second, '.1f')} s: {f.message}")

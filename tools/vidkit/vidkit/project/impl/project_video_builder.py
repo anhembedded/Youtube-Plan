@@ -11,9 +11,11 @@ from vidkit.niche import ImageSource
 from vidkit.scene import Join, Layer, LayeredScene, Scene, Scheduler, SequentialScene
 
 from ..contracts.video_builder import VideoBuilder
+from ..contracts.map_checker import MapChecker
+from ..models.niche_pack import NichePack
 from ..models.video_build import BuiltVideo, SceneScope
 from ..models.video_project import VideoProject
-from .scene_file_guard import guarded
+from .scene_file_guard import guarded, localize
 from .speech_moment_resolver import SpeechMomentResolver
 
 __all__ = ["ProjectVideoBuilder"]
@@ -29,23 +31,26 @@ class ProjectVideoBuilder(VideoBuilder):
     """
 
     def __init__(self, images: ImageSource, subtitles: SubtitleReader, voices: ScriptVoiceReader, aligner: SceneAligner, layers: Registry, transitions: Registry,
-                 sampler: ImageSampler, blender: FrameBlender, cameras: CameraFactory, scheduler: Scheduler, meter: LevelMeter | None = None) -> None:
+                 sampler: ImageSampler, blender: FrameBlender, cameras: CameraFactory, scheduler: Scheduler, meter: LevelMeter | None = None, pack: NichePack | None = None,
+                 maps: MapChecker | None = None) -> None:
         self._images, self._subtitles, self._voices, self._aligner, self._meter = images, subtitles, voices, aligner, meter
         self._layers, self._transitions, self._sampler, self._blender, self._cameras, self._scheduler = layers, transitions, sampler, blender, cameras, scheduler
+        self._pack, self._maps = pack or NichePack("default"), maps
 
     def build(self, project: VideoProject) -> BuiltVideo:
-        file = project.folder / "scenes.json"
+        file = project.scenes or project.folder / "scenes.json"
         if not file.is_file():
-            raise VidkitError("the project has no scene file", file=str(file), fix="create scenes.json next to project.json")
+            raise VidkitError("the project has no scene file", file=str(file), fix="create scenes.json next to project.json, or name the file in `inputs.scenes`")
         try:
             data = json.loads(file.read_text(encoding="utf-8"))
         except json.JSONDecodeError as e:
             raise VidkitError(f"the scene file is not valid JSON: {e.msg} at line {e.lineno}", file=str(file), fix="fix the syntax of scenes.json") from e
+        data = localize(data, project.lang, str(file))
         name = str(file)
         cues, texts = self._subtitles.read(project.subtitles), self._voices.read(project.script)
         with guarded(name):
             spans = {s.name: s for s in self._aligner.align(texts, cues, float(data.get("tail", 0.0)))}
-            resolver = SpeechMomentResolver(self._aligner, cues, dict(texts), spans)
+            resolver = SpeechMomentResolver(self._aligner, cues, dict(texts), spans, data.get("phrases", {}).get(project.lang, {}))
             pictures = {va: self._images.load(project.images / name_) for va, name_ in data["pictures"].items()}
             size, fps = (project.width, project.height), project.fps
             self._check_order(data["scenes"], spans, name)
@@ -58,7 +63,7 @@ class ProjectVideoBuilder(VideoBuilder):
         total = slots[-1].start + slots[-1].frames
         video = SequentialScene(project.name, Composition(*size, fps, total / fps), scenes, slots, [join] * (len(scenes) - 1), SmoothStep())
         with guarded(name):
-            return BuiltVideo(video, self._sounds(project, data, spans, resolver, name), project.voice, total / fps, self._loudness(data))
+            return BuiltVideo(video, self._sounds(project, data, spans, resolver, name), project.voice, total / fps, self._loudness(data, self._pack))
 
     @staticmethod
     def _check_order(scenes: list[dict], spans: dict[str, SceneSpan], file: str) -> None:
@@ -72,12 +77,13 @@ class ProjectVideoBuilder(VideoBuilder):
             last = s["name"]
 
     @staticmethod
-    def _loudness(data: dict) -> Loudness | None:
+    def _loudness(data: dict, pack: NichePack) -> Loudness | None:
+        """The loudness of the scene file when it has one, else the niche's (None: the track is left as mixed)."""
         spec = data.get("loudness")
-        return None if spec is None else Loudness(float(spec["lufs"]), float(spec.get("true_peak_db", -1.5)))   # default: the true-peak limit of CH-11 (-1.5 dBTP)
+        return pack.loudness if spec is None else Loudness(float(spec["lufs"]), float(spec.get("true_peak_db", -1.5)))   # -1.5 dBTP: the limit of CH-11   # default: the true-peak limit of CH-11 (-1.5 dBTP)
 
     def _join(self, data: dict, fps: int) -> Join:
-        spec = data.get("join", {"fx": "FX-11", "seconds": 0.5})   # default: the cross-fade of the old build (`render_lib.py`, 0.5 s); a file may say otherwise
+        spec = data.get("join", {"fx": self._pack.join.fx, "seconds": self._pack.join.seconds})     # the niche's join unless the file says otherwise
         transition = self._transitions.get(spec["fx"])()
         return Join(round(float(spec["seconds"]) * fps), transition.make(spec, self._blender))
 
@@ -86,8 +92,18 @@ class ProjectVideoBuilder(VideoBuilder):
         scope = SceneScope(span.name, spec.get("source", ""), seconds, size, pictures, {}, self._sampler, self._blender, self._cameras, resolver)
         cameras = {name: self._camera(name, c, scope) for name, c in spec.get("cameras", {}).items()}
         scope = SceneScope(span.name, scope.source, seconds, size, pictures, cameras, self._sampler, self._blender, self._cameras, resolver)
+        self._check_maps(spec, span.name)
         layers = [self._layers.get(e["fx"])().make(e, scope) for e in spec.get("layers", [])] + self._frame_layers(spec, scope, span, cues)
         return LayeredScene(span.name, Composition(*size, fps, max(frames, 1) / fps), tuple(layers))
+
+    def _check_maps(self, spec: dict, scene: str) -> None:
+        """A layer entry may describe the map it shows (`"map": {"layers": [...], "names": [...]}`); the niche's map policy refuses forbidden layers and names (VK-17)."""
+        if self._maps is None:
+            return
+        for entry in spec.get("layers", []):
+            problems = self._maps.check(entry["map"], scene) if "map" in entry else []
+            if problems:
+                raise VidkitError("; ".join(f.message for f in problems), scene=scene, fix="remove the forbidden layer or name from the map (the niche pack lists them)")
 
     def _camera(self, name: str, spec: dict, scope: SceneScope):
         picture = scope.pictures[spec["picture"]]
@@ -102,7 +118,10 @@ class ProjectVideoBuilder(VideoBuilder):
             out.append(TextLayer(spec["title"]["text"], (scope.at(spec["title"].get("at", 0.0)), scope.at(spec["title"].get("until", scope.seconds + 1.0)))))
         if spec.get("subtitles", True):
             mine = [(c.start - span.start, c.end - span.start, c.text) for c in cues if c.end > span.start and c.start < span.end]
-            out.append(SubtitleLayer(mine, whole))
+            style = self._pack.subtitles
+            override = spec.get("subtitle", {})
+            out.append(SubtitleLayer(mine, whole, int(override.get("size", style.size)), float(override.get("bottom", style.bottom)), float(override.get("edge", style.edge)),
+                                     bool(override.get("highlight", style.highlight))))
         return out
 
     def _mean(self, path: Path, scene: str | None, file: str) -> float:

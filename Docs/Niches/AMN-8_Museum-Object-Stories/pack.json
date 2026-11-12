@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "name": "AMN-8",
+  "comment": "Niche pack of AMN-8 for vidkit (D-077): the values the tool used to carry in code, now this niche's data. Sources: look and safe zone CH-9; loudness CH-8 and CH-11; lint limits CH-9 and CH-15 (still picture 3 s, soft opening floor 26 of 255); subtitle and caption limits the review-video rubric TX-1 to TX-3; file cap D-028; map rule D-022; pauses of a retimed voice the owner's choice for video 07.",
+  "font_family": "BeVietnamPro",
+  "lint": {"still_seconds": 3.0, "luma_floor": 26.0, "source_line": true, "text_overlap": true},
+  "subtitles": {"size": 48, "bottom": 0.84, "edge": 0.12, "highlight": false},
+  "script": {"heading": "^## 2[.]", "name_pattern": "SC-[0-9]+", "column": 2, "dropped": ["bỏ", "dropped"]},
+  "voice": {"noise_db": -35.0, "min_pause": 0.18, "plan": {"sentence_gap": 0.45, "scene_gap": 0.85, "before_last": 1.1, "lead": 0.15, "end": 0.4}},
+  "join": {"fx": "FX-11", "seconds": 0.5},
+  "assets": {"max_image_bytes": 52428800},
+  "loudness": {"lufs": -14.0, "true_peak_db": -1.5},
+  "bed_below_db": [26.0, 30.0],
+  "focus_height": 0.5,
+  "sheet_step": 1.0,
+  "map": {"forbidden_layers": ["country_borders", "admin_0_boundary_lines_land", "admin_0_countries_outline"], "forbidden_names": ["Hoàng Sa", "Trường Sa", "Paracel Islands", "Spratly Islands"]}
+}

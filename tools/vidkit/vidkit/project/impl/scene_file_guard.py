@@ -6,7 +6,7 @@ from contextlib import contextmanager
 
 from vidkit.core import VidkitError
 
-__all__ = ["guarded"]
+__all__ = ["guarded", "localize"]
 
 
 @contextmanager
@@ -31,3 +31,21 @@ def guarded(file: str, scene: str | None = None) -> Iterator[None]:
                           fix="check the names of the pictures, cameras, scenes and sounds, and that every required key is written") from e
     except (ValueError, TypeError, IndexError) as e:
         raise VidkitError(f"a value in the scene file is not usable: {e}", file=file, scene=scene, fix="check the numbers and lists written for this scene") from e
+
+
+def localize(data, lang: str, file: str):
+    """The scene data for one language: an object `{"$lang": {"en": ..., "vi": ...}}` anywhere in it is replaced by the value of `lang`; a language that is not
+    there is a `VidkitError` naming the file (the two languages of a video share one timeline and differ only in such values, VK-38).
+
+    >>> localize({"lines": {"$lang": {"en": ["Hi"], "vi": ["Chào"]}}}, "vi", "s.json")
+    {'lines': ['Chào']}
+    """
+    if isinstance(data, dict):
+        if set(data) == {"$lang"}:
+            if lang not in data["$lang"]:
+                raise VidkitError(f"a text of the scene file has no `{lang}` version", file=file, fix=f"add `{lang}` to the `$lang` object (it has: {', '.join(data['$lang'])})")
+            return localize(data["$lang"][lang], lang, file)
+        return {key: localize(value, lang, file) for key, value in data.items()}
+    if isinstance(data, list):
+        return [localize(value, lang, file) for value in data]
+    return data

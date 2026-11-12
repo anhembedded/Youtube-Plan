@@ -21,7 +21,6 @@ EXCEPTIONS = {
     ("project/impl/amn_fx_demo_specs.py", 1920): "the height of the demo map picture in picture pixels, not a frame size",
     ("project/impl/fx_demo_cli.py", 720): "fx-demos default width; --width overrides it",
     ("project/impl/fx_demo_cli.py", 1280): "fx-demos default height; --height overrides it",
-    ("project/impl/cli.py", CAP): "the repo's file cap (D-028), chosen at the composition root and handed to the image store",
 }
 
 

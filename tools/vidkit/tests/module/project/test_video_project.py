@@ -23,6 +23,8 @@ def make(tmp: Path, project=None, files=("script.md", "voice.mp3", "subs.srt", "
     project_folder.mkdir(parents=True, exist_ok=True)
     (project_folder / "project.json").write_text(json.dumps(project or base), encoding="utf-8")
     (tmp / "shared" / "sounds").mkdir(parents=True, exist_ok=True)
+    (tmp / "Docs" / "Niches" / "N_test").mkdir(parents=True, exist_ok=True)
+    (tmp / "Docs" / "Niches" / "N_test" / "pack.json").write_text('{"schema": 1}', encoding="utf-8")
     return project_folder
 
 

@@ -66,7 +66,7 @@ Cột Mốc ghi mốc đầu tiên cần yêu cầu đó (M1 đến M5, theo D-0
 | VK-21 | Cắt giọng theo câu rồi nối lại với khoảng nghỉ chọn được (giữa câu, giữa cảnh, trước câu cuối, đầu bài); lời, giọng, ngữ điệu từng câu giữ nguyên; có thể bỏ câu theo số thứ tự | `retime_voice.py` đã làm cho video 07 | Test trên tín hiệu tổng hợp: thời lượng bằng tổng đoạn và khoảng nghỉ | M2 · B |
 | VK-22 | Không đoạn nào bị câm sau khi cắt (lỗi cắt bằng seek đầu ra làm câm đoạn sau) | Lỗi `retime_voice.py` bản đầu | Test: mức âm RMS của từng đoạn trên ngưỡng | M2 · B |
 | VK-23 | Trộn nhạc nền dưới giọng −26 đến −30 dB, tiếng động theo ID `SFX-nn`; chuẩn hóa khoảng −14 LUFS, đỉnh thật không quá −1,5 dBTP | CH-11; hằng `LOUD_*` trong `render_lib.py` | Test: bản trộn mẫu đo trong khoảng cho phép | M2 · B |
-| VK-24 | Phụ đề SRT sinh từ giọng và kịch bản, tự làm lại khi cũ hơn giọng hoặc kịch bản; số từ lệch thì lỗi. Chừa chỗ cho kiểu phụ đề tô sáng từng từ | Lỗi phụ đề cũ ở video 07; Remotion captions (SRC-333) | Test: cắt một câu thì phụ đề được làm lại; kiểu tô từng từ để mốc S | M2 · B (tô từ: S) |
+| VK-24 | Phụ đề SRT sinh từ giọng và kịch bản, tự làm lại khi cũ hơn giọng hoặc kịch bản; số từ lệch thì lỗi. Có kiểu phụ đề tô sáng từng từ (`subtitles.highlight`, thời gian từng từ chia theo ký tự, D-082) | Lỗi phụ đề cũ ở video 07; Remotion captions (SRC-333) | Test: cắt một câu thì phụ đề được làm lại; từ đang nói được tô và dịch dần sang phải | M2 · B |
 | VK-25 | Cắt, chỉnh âm lượng và tốc độ từng clip âm thanh theo cảnh | Remotion `Audio` (SRC-333); MoviePy hiệu ứng âm thanh (SRC-337) | Test: clip chỉnh âm lượng đúng dB | M2 · N |
 
 ### 3.5. Kiểm chất lượng (`qa`)

@@ -8,7 +8,7 @@ from pathlib import Path
 from vidkit.core import VidkitError
 
 from .json_project_loader import JsonProjectLoader
-from .video_build_cli import compose_video
+from .video_build_cli import compose_video, load_pack
 
 __all__ = ["add_frame_arguments", "run_video_frame"]
 
@@ -33,8 +33,9 @@ def run_video_frame(args: argparse.Namespace) -> int:
     """
     from .video_project_cli import _repo_root
     try:
-        project = JsonProjectLoader(args.repo or _repo_root(args.folder)).load(args.folder)
-        built, ctx, _ = compose_video(project)
+        repo = args.repo or _repo_root(args.folder)
+        project = JsonProjectLoader(repo).load(args.folder)
+        built, ctx, _ = compose_video(project, load_pack(project, repo))
         out = args.out or project.output / "frames"
         out.mkdir(parents=True, exist_ok=True)
         for t in args.at:

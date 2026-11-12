@@ -9,18 +9,16 @@ from vidkit.assets import MarkdownAssetRegister
 from vidkit.audio import SrtReader
 from vidkit.core import VidkitError
 from vidkit.media import FallbackProbe, FfmpegFrameGrabber, FfmpegInfoProbe, FfmpegMeter, FfprobeProbe
-from vidkit.qa import GridSheetMaker, MeterVideoChecks, ReviewProfile, SubtitleLine
+from vidkit.qa import GridSheetMaker, MeterVideoChecks, SubtitleLine
 
 from .file_project_checker import FileProjectChecker
 from .json_build_manifest import JsonBuildManifest
 from .json_project_loader import JsonProjectLoader
 from .system_clock import SystemClock
-from .video_build_cli import run_video_build
-from .video_project_cli import DROPPED, _repo_root
+from .video_build_cli import load_pack, run_video_build
+from .video_project_cli import _repo_root
 from .video_review_cli import sample_times, table
-from .voice_cli import PAUSE_MIN_SECONDS, PAUSE_NOISE_DB, run_video_subtitles
-
-SHEET_STEP = 1.0      # one frame on the contact sheets for every second of the video (owner, 2026-11-11)
+from .voice_cli import run_video_subtitles
 
 __all__ = ["add_make_arguments", "run_video_make"]
 
@@ -54,8 +52,9 @@ def run_video_make(args: argparse.Namespace, workers: int) -> int:
     try:
         repo = args.repo or _repo_root(args.folder)
         project = JsonProjectLoader(repo).load(args.folder)
+        pack = load_pack(project, repo)
         _step(1, "check the inputs")
-        problems = FileProjectChecker(MarkdownAssetRegister(dropped=DROPPED)).check(project)
+        problems = FileProjectChecker(MarkdownAssetRegister(dropped=pack.script.dropped)).check(project)
         for f in problems:
             print(f"{f.severity.upper()} {f.code}: {f.message}")
         if any(f.severity == "error" for f in problems):
@@ -65,7 +64,7 @@ def run_video_make(args: argparse.Namespace, workers: int) -> int:
         if (project.folder / manifest.NAME).is_file() and not manifest.check(project):
             print("the manifest says the voice, the script and the subtitles are as they were at the last build: the subtitles are kept")
         else:
-            code = run_video_subtitles(argparse.Namespace(folder=args.folder, out=None, force=False, accept=args.accept, noise=PAUSE_NOISE_DB, min=PAUSE_MIN_SECONDS, repo=repo))
+            code = run_video_subtitles(argparse.Namespace(folder=args.folder, out=None, force=False, accept=args.accept, noise=None, min=None, repo=repo))
             if code:
                 return code
         (project.folder / manifest.NAME).unlink(missing_ok=True)     # a failed build must not leave the record of the one before it
@@ -73,22 +72,22 @@ def run_video_make(args: argparse.Namespace, workers: int) -> int:
         code = run_video_build(argparse.Namespace(folder=args.folder, quality=args.quality, workers=args.workers, repo=repo, lint_only=False), workers)
         if code:
             return code
-        return _review_and_record(project, repo, args)
+        return _review_and_record(project, repo, args, pack)
     except (VidkitError, OSError) as e:
         print("ERROR: " + str(e), file=sys.stderr)
         return 1
 
 
-def _review_and_record(project, repo: Path, args: argparse.Namespace) -> int:
+def _review_and_record(project, repo: Path, args: argparse.Namespace, pack) -> int:
     video = project.output / f"{project.name}.mp4"
     facts = FallbackProbe(FfprobeProbe(), FfmpegInfoProbe()).facts(video)
     meter = FfmpegMeter()
     cues = [SubtitleLine(c.start, c.end, c.lines or (c.text,)) for c in SrtReader().read(project.subtitles)]
     _step(4, "review the video and draw the sheets")
-    rows = MeterVideoChecks(meter, ReviewProfile()).rows(video, facts.duration, facts.fps, cues)
+    rows = MeterVideoChecks(meter, pack.review).rows(video, facts.duration, facts.fps, cues)
     print(table(rows))
     if not args.no_sheets:
-        sheets = GridSheetMaker(FfmpegFrameGrabber()).make(video, sample_times(facts.duration, SHEET_STEP), project.output / "sheets")
+        sheets = GridSheetMaker(FfmpegFrameGrabber()).make(video, sample_times(facts.duration, pack.sheet_step), project.output / "sheets")
         print("Contact sheets (look at every one): " + ", ".join(str(p) for p in sheets.pages))
     _step(5, "manifest")
     path = JsonBuildManifest(repo, SystemClock()).write(project, video, facts, meter.levels(video), rows)

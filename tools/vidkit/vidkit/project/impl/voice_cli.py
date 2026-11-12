@@ -11,54 +11,62 @@ from vidkit.core import VidkitError
 from vidkit.media import FfmpegAudioDecoder, FfmpegPauseDetector
 
 from .json_project_loader import JsonProjectLoader
+from .video_build_cli import load_pack
 
-PAUSE_NOISE_DB, PAUSE_MIN_SECONDS = -35.0, 0.18      # the thresholds of the old `make_srt.py` for finding the pauses of a voice
-
-__all__ = ["PAUSE_MIN_SECONDS", "PAUSE_NOISE_DB", "add_retime_arguments", "add_subtitle_arguments", "run_video_retime", "run_video_subtitles"]
+__all__ = ["add_retime_arguments", "add_subtitle_arguments", "run_video_retime", "run_video_subtitles"]
 
 
 def add_subtitle_arguments(parser: argparse.ArgumentParser) -> None:
     """Options of `video-subtitles`.
 
-    >>> p = argparse.ArgumentParser(); add_subtitle_arguments(p); p.parse_args(["f"]).noise
-    -35.0
+    >>> p = argparse.ArgumentParser(); add_subtitle_arguments(p); p.parse_args(["f"]).noise is None
+    True
     """
     parser.add_argument("folder", type=Path, help="the project folder")
     parser.add_argument("--out", type=Path, default=None, help="where to write the SRT (default: the subtitles file of the project)")
     parser.add_argument("--force", action="store_true", help="make the subtitles even when the file is newer than the voice and the script")
     parser.add_argument("--accept", action="store_true", help="write the file even when sentences are noted for a listen")
-    parser.add_argument("--noise", type=float, default=PAUSE_NOISE_DB, help="dB below which the voice is silent")
-    parser.add_argument("--min", type=float, default=PAUSE_MIN_SECONDS, help="shortest pause in seconds")
+    parser.add_argument("--noise", type=float, default=None, help="dB below which the voice is silent (default: the niche pack)")
+    parser.add_argument("--min", type=float, default=None, help="shortest pause in seconds (default: the niche pack)")
     parser.add_argument("--repo", type=Path, default=None)
 
 
 def add_retime_arguments(parser: argparse.ArgumentParser) -> None:
-    """Options of `video-retime`: the defaults are the pauses of the old tool.
+    """Options of `video-retime`: the pauses default to those of the niche pack.
 
-    >>> p = argparse.ArgumentParser(); add_retime_arguments(p); p.parse_args(["f"]).scene_gap
-    0.85
+    >>> p = argparse.ArgumentParser(); add_retime_arguments(p); p.parse_args(["f"]).scene_gap is None
+    True
     """
     parser.add_argument("folder", type=Path, help="the project folder")
     parser.add_argument("--out", type=Path, default=None, help="the WAV to write (default: build/<name>_voice.wav in the project)")
-    plan = PausePlan()
-    parser.add_argument("--sentence-gap", type=float, default=plan.sentence_gap)
-    parser.add_argument("--scene-gap", type=float, default=plan.scene_gap)
-    parser.add_argument("--before-last", type=float, default=plan.before_last)
-    parser.add_argument("--lead", type=float, default=plan.lead)
-    parser.add_argument("--end", type=float, default=plan.end)
+    for name in ("sentence-gap", "scene-gap", "before-last", "lead", "end"):
+        parser.add_argument("--" + name, type=float, default=None, help="seconds (default: the niche pack)")
     parser.add_argument("--drop", default="", help="sentences to leave out by their number in the script, e.g. 15,16,17")
-    parser.add_argument("--noise", type=float, default=PAUSE_NOISE_DB)
-    parser.add_argument("--min", type=float, default=PAUSE_MIN_SECONDS)
+    parser.add_argument("--noise", type=float, default=None)
+    parser.add_argument("--min", type=float, default=None)
     parser.add_argument("--repo", type=Path, default=None)
 
 
-def _timeline(noise: float, shortest: float) -> PauseVoiceTimeline:
-    return PauseVoiceTimeline(AbbreviationSentenceSplitter(), PauseSentenceTimer(), FfmpegPauseDetector(), noise, shortest)
+def _timeline(pack, noise: float | None, shortest: float | None) -> PauseVoiceTimeline:
+    voice = pack.voice
+    return PauseVoiceTimeline(AbbreviationSentenceSplitter(voice.abbreviations), PauseSentenceTimer(), FfmpegPauseDetector(),
+                              voice.noise_db if noise is None else noise, voice.min_pause if shortest is None else shortest)
 
 
 def _project(args: argparse.Namespace):
     from .video_project_cli import _repo_root
-    return JsonProjectLoader(args.repo or _repo_root(args.folder)).load(args.folder)
+    repo = args.repo or _repo_root(args.folder)
+    project = JsonProjectLoader(repo).load(args.folder)
+    return project, load_pack(project, repo)
+
+
+def _pick(value, default):
+    """The value given on the command line, else the pack's."""
+    return default if value is None else value
+
+
+def _reader(pack) -> MarkdownScriptVoiceReader:
+    return MarkdownScriptVoiceReader(pack.script.heading, pack.script.name_pattern, pack.script.column)
 
 
 def run_video_subtitles(args: argparse.Namespace) -> int:
@@ -68,13 +76,15 @@ def run_video_subtitles(args: argparse.Namespace) -> int:
     'run_video_subtitles'
     """
     try:
-        project = _project(args)
+        project, pack = _project(args)
         out = args.out or project.subtitles
         if not args.force and not MtimeFreshness().is_stale(out, [project.voice, project.script]):
             print(f"{out} is newer than the voice and the script: nothing to do (use --force to make it again)")
             return 0
-        scenes = MarkdownScriptVoiceReader().read(project.script)
-        draft = VoiceSubtitleMaker(_timeline(args.noise, args.min), CharShareCaptionSplitter()).make(scenes, project.voice)
+        scenes = _reader(pack).read(project.script)
+        style = pack.subtitles
+        captions = CharShareCaptionSplitter(style.max_chars, style.punctuation_min, style.min_seconds, style.merge_max)
+        draft = VoiceSubtitleMaker(_timeline(pack, args.noise, args.min), captions, max_cps=pack.review.max_chars_per_second).make(scenes, project.voice)
         for note in draft.notes:
             print("NOTE " + note)
         if draft.notes and not args.accept:
@@ -95,12 +105,14 @@ def run_video_retime(args: argparse.Namespace) -> int:
     'run_video_retime'
     """
     try:
-        project = _project(args)
+        project, pack = _project(args)
         drop = frozenset(int(x) for x in args.drop.split(",") if x.strip())
-        plan = PausePlan(args.sentence_gap, args.scene_gap, args.before_last, args.lead, args.end, drop)
+        base = pack.voice.plan
+        plan = PausePlan(_pick(args.sentence_gap, base.sentence_gap), _pick(args.scene_gap, base.scene_gap), _pick(args.before_last, base.before_last), _pick(args.lead, base.lead),
+                         _pick(args.end, base.end), drop)
         out = args.out or project.output / f"{project.name}_voice.wav"
-        scenes = MarkdownScriptVoiceReader().read(project.script)
-        path = WavVoiceRetimer(_timeline(args.noise, args.min), FfmpegAudioDecoder()).retime(scenes, project.voice, plan, out)
+        scenes = _reader(pack).read(project.script)
+        path = WavVoiceRetimer(_timeline(pack, args.noise, args.min), FfmpegAudioDecoder()).retime(scenes, project.voice, plan, out)
         print(f"wrote {path}; make the subtitles again for it (video-subtitles): its timings are new")
         return 0
     except (VidkitError, OSError, ValueError) as e:

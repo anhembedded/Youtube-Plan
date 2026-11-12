@@ -3,6 +3,8 @@ from __future__ import annotations
 
 from collections.abc import Sequence
 
+from PIL import Image
+
 from vidkit.core import Canvas, Ctx, Rect, TextShadow, TextStyle
 
 from ..contracts.overlay import Overlay
@@ -22,9 +24,10 @@ class SubtitleLayer(Overlay):
     kind, source = "text", ""
 
     # Defaults of the old build (`render_lib.py`) for the 1080 x 1920 frame of the AMN-8 channel (CH-9 safe zone): text size 48 px at the reference frame, the last line
-    # ending at 84 % of the height, fades of 0.12 s. A video that needs other values passes them (D-076).
-    def __init__(self, cues: Sequence[tuple[float, float, str]], span: tuple[float, float], size: int = 48, bottom: float = 0.84, edge: float = 0.12) -> None:
-        self._cues, self._span, self._size, self._bottom, self._edge = tuple(cues), span, size, bottom, edge
+    # ending at 84 % of the height, fades of 0.12 s. With `highlight` the word being said is drawn again in the accent colour (VK-24). A video that needs other values passes them (D-076).
+    def __init__(self, cues: Sequence[tuple[float, float, str]], span: tuple[float, float], size: int = 48, bottom: float = 0.84, edge: float = 0.12,
+                 highlight: bool = False) -> None:
+        self._cues, self._span, self._size, self._bottom, self._edge, self._highlight = tuple(cues), span, size, bottom, edge, highlight
 
     @property
     def span(self) -> tuple[float, float]:
@@ -66,3 +69,43 @@ class SubtitleLayer(Overlay):
         text, a = self._current(t), self.amount(t)
         if text is not None and a > 0:
             canvas.composite(self._render(text, canvas.size, ctx, a))
+            if self._highlight:
+                canvas.composite(self._word(t, text, canvas.size, ctx, a))
+
+    def spoken_word(self, t: float) -> int | None:
+        """The number (from 0) of the word being said at `t` in the cue shown then: the cue's seconds are shared out by the characters of its words, each with the space
+        after it (the method of the captions, no speech recognition, D-082). `None` between cues.
+
+        >>> SubtitleLayer([(0.0, 4.0, "aa bbbbbb cc")], (0.0, 5.0)).spoken_word(0.5)
+        0
+        """
+        cue = next(((s, e, text) for s, e, text in self._cues if s <= t < e), None)
+        if cue is None:
+            return None
+        s, e, text = cue
+        weights = [len(w) + 1 for w in text.split()]
+        done, total = 0.0, float(sum(weights))
+        for i, weight in enumerate(weights):
+            done += weight
+            if (t - s) / (e - s) < done / total:
+                return i
+        return len(weights) - 1
+
+    def _word(self, t: float, text: str, size: tuple[int, int], ctx: Ctx, amount: float):
+        """The spoken word again, in the accent colour, exactly over its place in the subtitle."""
+        font, lines = self._lines(text, size, ctx)
+        k, w, h = size[0] / ctx.theme.reference_width, *size
+        pitch = font.size * 1.3
+        index, seen = self.spoken_word(t), 0
+        for j, line in enumerate(lines):
+            words = line.split()
+            if index < seen + len(words):
+                before = words[:index - seen]
+                width = ctx.text.measure([" ".join(before + [words[index - seen]])], font)[0]
+                own = ctx.text.measure([words[index - seen]], font)[0]
+                x = w / 2 - ctx.text.measure([line], font)[0] / 2 + width - own / 2
+                y = h * self._bottom - pitch * len(lines) / 2 + (j - (len(lines) - 1) / 2) * pitch
+                style = TextStyle(ctx.theme.accent, round(255 * amount), ctx.theme.stroke, max(1, round(2 * k)))
+                return ctx.text.render(size, words[index - seen], font, (x, y), style)
+            seen += len(words)
+        return Image.new("RGBA", size, (0, 0, 0, 0))

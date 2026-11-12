@@ -7,16 +7,16 @@ from pathlib import Path
 
 from vidkit.assets import MarkdownAssetRegister
 from vidkit.core import VidkitError
+from vidkit.qa import Finding
 
 from .file_project_checker import FileProjectChecker
 from .json_build_manifest import JsonBuildManifest
+from .json_niche_pack_loader import JsonNichePackLoader
 from .json_project_loader import JsonProjectLoader
 from .system_clock import SystemClock
+from ..models.niche_pack import ScriptTemplate
 
 __all__ = ["add_video_arguments", "run_video_check"]
-
-# Words of this repo's script template: dropped rows begin with the Vietnamese or English marker (D-076: a niche that words them differently passes its own).
-DROPPED = ("bỏ", "dropped")
 
 
 def add_video_arguments(parser: argparse.ArgumentParser) -> None:
@@ -36,6 +36,15 @@ def _repo_root(video: Path) -> Path:
     raise VidkitError("no repository root found above the video folder", file=str(video), fix="pass --repo")
 
 
+def _pack_findings(project, repo: Path) -> list:
+    """A project whose niche has no readable pack still gets its other checks, with the template defaults and a finding that says so."""
+    try:
+        JsonNichePackLoader(repo).load(project.niche)
+    except VidkitError as e:
+        return [Finding("NICHE-PACK", str(e), project.name, None, severity="warning")]
+    return []
+
+
 def run_video_check(args: argparse.Namespace) -> int:
     """Check one project, or every project of a video (its inputs, its asset register and, when it was built, whether the build manifest still matches the inputs, VK-31); print the findings and return the exit code (0 when all are complete).
 
@@ -48,10 +57,12 @@ def run_video_check(args: argparse.Namespace) -> int:
         folders = [args.folder] if (Path(args.folder) / "project.json").is_file() else loader.find(args.folder)
         if not folders:
             raise VidkitError("no video project found", file=str(args.folder), fix="create produce/VP-nnn_<name>/project.json in the video folder")
-        checker, worst = FileProjectChecker(MarkdownAssetRegister(dropped=DROPPED)), 0
+        worst = 0
         for folder in folders:
             project = loader.load(folder)
-            findings = checker.check(project) + JsonBuildManifest(repo, SystemClock()).check(project)
+            findings = _pack_findings(project, repo)
+            dropped = ScriptTemplate().dropped if findings else JsonNichePackLoader(repo).load(project.niche).script.dropped
+            findings = findings + FileProjectChecker(MarkdownAssetRegister(dropped=dropped)).check(project) + JsonBuildManifest(repo, SystemClock()).check(project)
             for f in findings:
                 print(f"{f.severity.upper()} {f.code}: {f.message}")
             print(f"{project.id} {project.name}: {'complete' if not findings else str(len(findings)) + ' problem(s)'}")

@@ -5,18 +5,16 @@ from abc import ABC, abstractmethod
 
 from vidkit.scene import Scene
 
-from ..models.requests import SingleObjectRequest
-
 __all__ = ["UseCase"]
 
 
 class UseCase(ABC):
-    """Builds a scene from a request.
+    """Builds a scene from a request: data in, scene out; one subclass per situation (single object, comparison, map journey, archive photo, timeline).
 
     >>> sorted(UseCase.__abstractmethods__)
     ['build']
     """
 
     @abstractmethod
-    def build(self, request: SingleObjectRequest) -> Scene:
-        """A scene for the request."""
+    def build(self, request) -> Scene:
+        """A scene for the request (each use case reads its own request type); `VidkitError` when the request cannot make a scene."""

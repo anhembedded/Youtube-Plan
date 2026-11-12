@@ -64,4 +64,5 @@ class JsonProjectLoader(ProjectLoader):
         c = data["composition"]
         return VideoProject(data["id"], data["name"], data["niche"], data["lang"], int(c["width"]), int(c["height"]), int(c["fps"]), folder, **paths,
                             legacy_segments=self._path(folder, legacy) if legacy else None, output=self._path(folder, data["output"]),
-                            register=self._path(folder, register) if register else None)
+                            register=self._path(folder, register) if register else None,
+                            scenes=self._path(folder, data["inputs"]["scenes"]) if data["inputs"].get("scenes") else None)

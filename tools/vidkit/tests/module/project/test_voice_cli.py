@@ -20,6 +20,8 @@ def make_project(tmp: Path) -> Path:
     folder.mkdir(parents=True)
     (video / "script.md").write_text(SCRIPT, encoding="utf-8")
     write_voice(video / "voice.wav", [(1.0, 9000), (1.2, 12000), (1.1, 15000), (1.1, 20000)])
+    (tmp / "Docs" / "Niches" / "N_test").mkdir(parents=True)
+    (tmp / "Docs" / "Niches" / "N_test" / "pack.json").write_text('{"schema": 1}', encoding="utf-8")
     (video / "images").mkdir()
     (video / "sounds").mkdir()
     (folder / "project.json").write_text(json.dumps({"schema": 1, "id": "VP-001", "name": "v", "niche": "N", "lang": "en", "composition": {"width": 90, "height": 160, "fps": 10},

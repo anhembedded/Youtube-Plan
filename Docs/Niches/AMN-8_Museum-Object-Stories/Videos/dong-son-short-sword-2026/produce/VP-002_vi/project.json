@@ -11,6 +11,7 @@
     "subtitles": "../../vi/clips/VA-10_subtitles_vi.srt",
     "images": "../../images",
     "register": "../../S2_facts-and-script.md",
+    "scenes": "../VP-001_en/scenes.json",
     "sounds": "repo:Docs/Resources/Audio/SFX",
     "legacy_segments": "repo:.agents/skills/produce-video/examples/amn8-07/segments.py"
   },

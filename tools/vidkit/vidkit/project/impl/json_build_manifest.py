@@ -33,7 +33,7 @@ class JsonBuildManifest(BuildManifest):
         self._repo, self._clock = Path(repo_root).resolve(), clock
 
     def _inputs(self, project: VideoProject) -> dict[str, Path]:
-        found = {"script": project.script, "voice": project.voice, "subtitles": project.subtitles, "scenes": project.folder / "scenes.json", "project": project.folder / "project.json"}
+        found = {"script": project.script, "voice": project.voice, "subtitles": project.subtitles, "scenes": project.scenes or project.folder / "scenes.json", "project": project.folder / "project.json"}
         return {name: path for name, path in found.items() if Path(path).is_file()}
 
     def _required(self, project: VideoProject) -> dict[str, Path]:

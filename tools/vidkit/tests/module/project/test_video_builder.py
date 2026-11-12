@@ -183,3 +183,97 @@ class TestMeasuredLevels(unittest.TestCase):
                 builder().build(make_project(Path(tmp), data))
         self.assertIn("scenes.json", str(cm.exception))
         self.assertIn("fix:", str(cm.exception))
+
+
+class TestNichePackAndLanguages(unittest.TestCase):
+    """VK-36 (D-077) and VK-38: what a niche decides comes from its pack, and the two languages of a video share one timeline."""
+
+    def build(self, data, project_changes=None, pack=None, maps=None):
+        from dataclasses import replace
+        from vidkit.project import NichePack
+        with tempfile.TemporaryDirectory() as tmp:
+            project = make_project(Path(tmp), data)
+            if project_changes:
+                project = replace(project, **project_changes(Path(tmp)))
+            b = builder()
+            b._pack, b._maps = pack or NichePack("default"), maps
+            return b.build(project)
+
+    def test_a_second_pack_with_other_rules_builds_the_same_scenes_with_other_lint_and_no_core_change(self):
+        """VK-36: the same scene file (no source line on any scene) gives lint errors under a pack that requires source lines and none under a pack that switches every
+        rule off; only the pack changed."""
+        from vidkit.project import LintSettings, NichePack
+        from vidkit.project.impl.video_build_cli import lint_rules
+        from vidkit.qa import RuleLinter
+        from tests.fakes.doubles import make_ctx
+        data = scenes_file()
+        for sc in data["scenes"]:
+            sc["source"] = ""
+        strict, lax = NichePack("a", lint=LintSettings(None, None, True, False)), NichePack("b", lint=LintSettings())
+        ctx = make_ctx()
+        for pack, expected in ((strict, True), (lax, False)):
+            scene = self.build(data, pack=pack).scene
+            errors = [f for f in RuleLinter(lint_rules(pack, ctx)).run(scene) if f.severity == "error"]
+            self.assertEqual(bool(errors), expected, pack.name)
+
+    def test_the_default_join_the_loudness_and_the_subtitle_style_come_from_the_pack_and_the_file_can_override_them(self):
+        """VK-36: the pack's join seconds set the overlap, its loudness reaches the build when the file has none, its subtitle style (word highlight) reaches the subtitle
+        layers, and a `subtitle` entry of a scene overrides the pack for that scene."""
+        from vidkit.core import Loudness
+        from vidkit.project import JoinSettings, NichePack, SubtitleStyle
+        pack = NichePack("p", join=JoinSettings("FX-11", 1.0), loudness=Loudness(-16.0, -2.0), subtitles=SubtitleStyle(highlight=True))
+        built = self.build(scenes_file(), pack=pack)
+        self.assertEqual(built.scene.joins[0].frames, 10)
+        self.assertEqual((built.loudness.lufs, built.loudness.true_peak_db), (-16.0, -2.0))
+        layers = {p.scene_name: p.layer for p in built.scene.placed_layers() if isinstance(p.layer, SubtitleLayer)}
+        self.assertTrue(layers["SC-1"]._highlight)
+        data = scenes_file()
+        data["scenes"][1]["subtitle"] = {"highlight": False}
+        layers = {p.scene_name: p.layer for p in self.build(data, pack=pack).scene.placed_layers() if isinstance(p.layer, SubtitleLayer)}
+        self.assertEqual((layers["SC-1"]._highlight, layers["SC-2"]._highlight), (True, False))
+
+    def test_a_map_the_niche_forbids_stops_the_build_naming_the_scene(self):
+        """VK-17: a layer entry that says its map draws a forbidden layer is a VidkitError naming the scene; a clean map builds."""
+        from vidkit.project import MapPolicy, PolicyMapChecker
+        maps = PolicyMapChecker(MapPolicy(("country_borders",), ("Hoàng Sa",)))
+        data = scenes_file()
+        data["scenes"][0]["layers"].append({"fx": "FX-01", "picture": "VA-01", "map": {"layers": ["coastline"], "names": ["Hà Nội"]}})
+        self.assertEqual(len(self.build(data, maps=maps).scene.joins), 1)
+        data["scenes"][0]["layers"][-1]["map"]["layers"].append("country_borders")
+        with tempfile.TemporaryDirectory() as tmp:
+            b = builder()
+            b._maps = maps
+            with self.assertRaises(VidkitError) as cm:
+                b.build(make_project(Path(tmp), data))
+        self.assertEqual(cm.exception.scene, "SC-1")
+        self.assertIn("country_borders", str(cm.exception))
+
+    def test_the_same_scene_file_serves_two_languages_with_their_own_texts_and_phrases(self):
+        """VK-38: one scene file with a `$lang` text and a `phrases` table for `vi` builds for `en` with the English text and the English phrase, and for `vi` with the
+        Vietnamese text and the moment found by the Vietnamese phrase; the timeline (the scenes and their order) is the same."""
+        data = scenes_file()
+        data["scenes"][0]["layers"].append({"fx": "FX-09", "lines": {"$lang": {"en": ["Which one?"], "vi": ["Chọn thanh nào?"]}}})
+        data["phrases"] = {"vi": {"three": "ba"}}
+        en = self.build(data)
+        text_en = [getattr(p.layer, "text", "") for p in en.scene.placed_layers()]
+        self.assertIn("Which one?", " ".join(text_en))
+        def to_vi(tmp):
+            (tmp / "script.md").write_text("## 2. Scenes\n| SC-1 | 0 | Một hai ba bốn |\n| SC-2 | 1 | Năm sáu bảy tám |\n", encoding="utf-8")
+            (tmp / "s.srt").write_text("1\n00:00:00,000 --> 00:00:04,000\nMột hai ba bốn\n\n2\n00:00:04,000 --> 00:00:08,000\nNăm sáu bảy tám\n", encoding="utf-8")
+            return {"lang": "vi"}
+        data["scenes"][1]["sfx"][0]["at"] = {"say": "seven"}
+        data["phrases"]["vi"]["seven"] = "bảy"
+        data["scenes"][0]["sfx"][0]["at"] = {"say": "three", "plus": 0.5}
+        vi = self.build(data, to_vi)
+        self.assertIn("Chọn thanh nào?", " ".join(getattr(p.layer, "text", "") for p in vi.scene.placed_layers()))
+        self.assertEqual([(c.start, c.gain_db) for c in vi.cues[1:]], [(c.start, c.gain_db) for c in en.cues[1:]])
+        self.assertEqual((vi.seconds, [p.scene_name for p in vi.scene.placed_layers()][:1]), (en.seconds, ["SC-1"]))
+
+    def test_a_text_without_the_language_asked_for_is_an_error_naming_the_file(self):
+        """VK-38: a `$lang` object that has no `vi` version, built for `vi`, is a VidkitError that names the scene file and lists the languages it has."""
+        from vidkit.project.impl.scene_file_guard import localize
+        with self.assertRaises(VidkitError) as cm:
+            localize({"lines": {"$lang": {"en": ["Hi"]}}}, "vi", "scenes.json")
+        self.assertIn("scenes.json", str(cm.exception))
+        self.assertIn("en", str(cm.exception))
+        self.assertEqual(localize({"a": [{"$lang": {"en": 1, "vi": 2}}]}, "vi", "f"), {"a": [2]})

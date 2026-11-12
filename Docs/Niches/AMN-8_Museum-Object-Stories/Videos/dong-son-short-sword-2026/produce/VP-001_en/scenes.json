@@ -649,11 +649,20 @@
     },
     {
      "fx": "FX-09",
-     "lines": [
-      "If you carried just one",
-      "on a long journey,",
-      "which would you choose?"
-     ],
+     "lines": {
+      "$lang": {
+       "en": [
+        "If you carried just one",
+        "on a long journey,",
+        "which would you choose?"
+       ],
+       "vi": [
+        "Nếu chỉ được mang một thanh",
+        "đi đường xa,",
+        "bạn sẽ chọn thanh nào?"
+       ]
+      }
+     },
      "y": 0.5,
      "span": [
       {
@@ -730,5 +739,17 @@
  "loudness": {
   "lufs": -14,
   "true_peak_db": -1.5
+ },
+ "phrases": {
+  "vi": {
+   "Look at the handle": "nhìn vào chuôi",
+   "said to come from": "được cho là đến từ",
+   "nineteenth century": "thế kỷ mười chín",
+   "in the museum's words": "theo lời bảo tàng",
+   "Its slender handle": "Chuôi thon",
+   "appears on other": "còn xuất hiện trên",
+   "If you had to": "Nếu chỉ được mang",
+   "decorated with": "trang trí bằng"
+  }
  }
 }

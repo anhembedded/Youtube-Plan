@@ -185,6 +185,13 @@ class TestRealVideoProjects(unittest.TestCase):
         video = self.ROOT / "Docs" / "Niches" / "AMN-8_Museum-Object-Stories" / "Videos" / "dong-son-short-sword-2026" / "produce" / "VP-001_en"
         self.assertEqual(main(["video-build", str(video), "--lint-only", "--repo", str(self.ROOT)]), 0)
 
+    def test_the_vietnamese_project_builds_from_the_scene_file_of_the_english_one_and_lints_clean(self):
+        """VK-38: VP-002 (Vietnamese) names the scene file of VP-001 (English) in its `inputs.scenes`; with its own voice, subtitles, `phrases` and `$lang` texts it builds
+        the same eight scenes and the lint finds no error."""
+        from vidkit.project import main
+        video = self.ROOT / "Docs" / "Niches" / "AMN-8_Museum-Object-Stories" / "Videos" / "dong-son-short-sword-2026" / "produce" / "VP-002_vi"
+        self.assertEqual(main(["video-build", str(video), "--lint-only", "--repo", str(self.ROOT)]), 0)
+
     def test_video_frame_writes_the_frame_asked_for_and_refuses_a_second_outside_the_video(self):
         """VK-02: `video-frame --at 5 5.004` of VP-001 writes two PNG files of the video's size (named to the millisecond, so they do not overwrite each other) and
         a second beyond the end or before the start is an error (exit 1) that writes nothing."""

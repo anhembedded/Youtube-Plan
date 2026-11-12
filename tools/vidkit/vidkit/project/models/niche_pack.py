@@ -1,0 +1,126 @@
+"""The values of a niche pack: everything one niche decides, as plain data (VK-36, D-076, D-077)."""
+from __future__ import annotations
+
+from dataclasses import dataclass, field
+
+from vidkit.audio import PausePlan
+from vidkit.core import Loudness, Theme
+from vidkit.qa import ReviewProfile
+
+__all__ = ["AssetSettings", "JoinSettings", "LintSettings", "MapPolicy", "NichePack", "ScriptTemplate", "SubtitleStyle", "VoiceSettings"]
+
+
+@dataclass(frozen=True)
+class LintSettings:
+    """Which lint rules of the timeline a niche switches on, with their limits. A rule that is `None` or `False` is off: the tool has no opinion (D-076).
+
+    >>> LintSettings().source_line
+    False
+    """
+    still_seconds: float | None = None        # longest a picture may stand still, in seconds (VK-15)
+    luma_floor: float | None = None           # the darkest a soft opening may go, of 255 (VK-11)
+    source_line: bool = False                 # every picture needs a source line over it (VK-16)
+    text_overlap: bool = False                # texts may not cover each other (VK-08)
+
+
+@dataclass(frozen=True)
+class SubtitleStyle:
+    """How subtitles look and are cut: text size (for the theme's reference frame), the fraction of the frame height where the last line ends, the fade, whether the
+    word being said is drawn in the accent colour (VK-24, D-082), and the limits of a caption.
+
+    >>> SubtitleStyle().max_chars
+    44
+    """
+    size: int = 48
+    bottom: float = 0.84
+    edge: float = 0.12
+    highlight: bool = False
+    max_chars: int = 44
+    punctuation_min: int = 20
+    min_seconds: float = 0.8
+    merge_max: int = 68
+
+
+@dataclass(frozen=True)
+class ScriptTemplate:
+    """The words of a niche's script template: the heading of the scene table, the pattern of a scene's name, the column that holds the voice-over (from 0) and the
+    words that mark a dropped row of the asset register.
+
+    >>> ScriptTemplate().column
+    2
+    """
+    heading: str = "^## 2[.]"
+    name_pattern: str = "SC-[0-9]+"
+    column: int = 2
+    dropped: tuple[str, ...] = ("dropped",)
+
+
+@dataclass(frozen=True)
+class VoiceSettings:
+    """How the voice is read: the noise level and shortest pause that count as a pause of the speech, the abbreviations that do not end a sentence and the pauses
+    put back when a voice is retimed.
+
+    >>> VoiceSettings().noise_db
+    -35.0
+    """
+    noise_db: float = -35.0
+    min_pause: float = 0.18
+    abbreviations: tuple[str, ...] = ("Mr.", "Mrs.", "Ms.", "Dr.", "St.", "No.", "ca.", "vs.", "c.")
+    plan: PausePlan = field(default_factory=PausePlan)
+
+
+@dataclass(frozen=True)
+class JoinSettings:
+    """The default join between two scenes: an effect `FX-nn` and its seconds.
+
+    >>> JoinSettings().fx
+    'FX-11'
+    """
+    fx: str = "FX-11"
+    seconds: float = 0.5
+
+
+@dataclass(frozen=True)
+class AssetSettings:
+    """The cap on one picture file in bytes (`None`: no cap).
+
+    >>> AssetSettings().max_image_bytes is None
+    True
+    """
+    max_image_bytes: int | None = None
+
+
+@dataclass(frozen=True)
+class MapPolicy:
+    """What a niche forbids on a map: layers that may not be drawn and names that may not appear (VK-17, D-022). Empty lists forbid nothing.
+
+    >>> MapPolicy().forbidden_layers
+    ()
+    """
+    forbidden_layers: tuple[str, ...] = ()
+    forbidden_names: tuple[str, ...] = ()
+
+
+@dataclass(frozen=True)
+class NichePack:
+    """One niche as data: its look, the lint rules it switches on, the review thresholds, the subtitle style, the script template, the voice settings, the loudness,
+    the join, the asset cap, the map policy and the sound level of a music bed below the voice (lowest and highest dB). Chosen by `name`, never edited into the core.
+
+    >>> NichePack("N").theme.title_y
+    400
+    """
+    name: str
+    font_family: str = "BeVietnamPro"
+    theme: Theme = field(default_factory=Theme)
+    lint: LintSettings = field(default_factory=LintSettings)
+    review: ReviewProfile = field(default_factory=ReviewProfile)
+    sheet_step: float = 1.0
+    subtitles: SubtitleStyle = field(default_factory=SubtitleStyle)
+    script: ScriptTemplate = field(default_factory=ScriptTemplate)
+    voice: VoiceSettings = field(default_factory=VoiceSettings)
+    join: JoinSettings = field(default_factory=JoinSettings)
+    assets: AssetSettings = field(default_factory=AssetSettings)
+    map: MapPolicy = field(default_factory=MapPolicy)
+    loudness: Loudness | None = None
+    bed_below_db: tuple[float, float] = (26.0, 30.0)
+    focus_height: float = 0.5

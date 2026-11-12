@@ -11,7 +11,8 @@ __all__ = ["VideoProject"]
 class VideoProject:
     """`id` is its permanent number (`VP-001`), also the start of its folder name. Everything the video is built from, as absolute paths and plain values: its script (with the asset register), the voice and subtitle files, the folders
     of pictures and sound effects, an optional old scene definition still being ported, and where the build goes. `register` is the file that holds the asset register when it is not the
-    script (a translation shares its pictures with the original); `None` means the script. Nothing here names a niche's habits.
+    script (a translation shares its pictures with the original); `None` means the script. `scenes` is the scene file when it is not `scenes.json` beside `project.json`
+    (the two languages of a video share one timeline, VK-38); `None` means that file. Nothing here names a niche's habits.
 
     >>> p = VideoProject("VP-001", "v", "AMN-8", "en", 1080, 1920, 30, Path("/r/vidkit"), Path("/r/s.md"), Path("/r/v.mp3"), Path("/r/s.srt"), Path("/r/img"), Path("/r/sfx"), None, Path("/r/out"))
     >>> (p.id, p.name, p.fps)
@@ -33,3 +34,4 @@ class VideoProject:
     legacy_segments: Path | None
     output: Path
     register: Path | None = None
+    scenes: Path | None = None

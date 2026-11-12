@@ -13,10 +13,7 @@ TESTS = ROOT / "tests"
 SPEC = ROOT / "docs" / "SPEC.md"
 
 # requirement -> epic that will add its test (set at EPIC-009M, 2026-11-12)
-PENDING = {
-    "VK-17": "EPIC-009V",
-    "VK-36": "EPIC-009V", "VK-38": "EPIC-009V",
-}
+PENDING = {}
 
 
 def required() -> dict[str, str]:
@@ -54,7 +51,7 @@ class TestTraceability(unittest.TestCase):
         """VK-46: the scanner is not blind: an id that other test files name is found, and ids that sit only in this file's data are not."""
         named = named_in_tests()
         self.assertIn("VK-" + "05", named)
-        self.assertNotIn("VK-" + "17", named)
+        self.assertNotIn("VK-" + "33", named)
 
 
 # VK-48: the known defects of video 07 (code rules section 4). A defect maps to its regression test, or to the epic that will add it (None as test).
