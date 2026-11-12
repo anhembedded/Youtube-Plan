@@ -12,7 +12,7 @@ __all__ = ["MarkdownScriptVoiceReader"]
 
 class MarkdownScriptVoiceReader(ScriptVoiceReader):
     """The table under the heading that matches `heading`: each row whose first cell matches `name_pattern` gives a scene, and its voice-over is the cell
-    at `column` (0-based) with bracketed tags such as `[FX-01]` removed. The words that belong to a niche's script template are parameters (D-076).
+    at `column` (0-based) with bracketed tags such as `[FX-01]` removed (a tag touching a word leaves the word whole) and `\\|` read as a pipe inside the cell. The words that belong to a niche's script template are parameters (D-076).
 
     >>> MarkdownScriptVoiceReader().read.__name__
     'read'
@@ -29,10 +29,10 @@ class MarkdownScriptVoiceReader(ScriptVoiceReader):
         body = re.split(r"^## ", text[m.end():], maxsplit=1, flags=re.M)[0]
         rows = []
         for line in body.splitlines():
-            cells = [c.strip() for c in line.strip().strip("|").split("|")]
+            cells = [c.strip().replace("\\|", "|") for c in re.split(r"(?<!\\)\|", line.strip().strip("|"))]
             found = self._name.match(cells[0]) if cells else None
             if found and len(cells) > self._column:
-                rows.append((found.group(0), re.sub(r"\s*\[[^\]]*\]\s*", " ", cells[self._column]).strip()))
+                rows.append((found.group(0), " ".join(re.sub(r"\[[^\]]*\]", "", cells[self._column]).split())))
         if not rows:
             raise AudioError("the scene table has no scene rows", file=str(script), fix=f"start each row with a name that matches {self._name.pattern!r}")
         return rows

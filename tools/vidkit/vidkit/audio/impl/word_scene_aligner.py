@@ -38,12 +38,19 @@ class WordSceneAligner(SceneAligner):
         script = [(name, _norm(w)) for name, text in scenes for w in text.split()]
         if [w for w, _ in spoken] != [w for _, w in script]:
             bad = next((i for i, (a, b) in enumerate(zip([w for w, _ in spoken], [w for _, w in script])) if a != b), min(len(spoken), len(script)))
+            where = script[bad][0] if bad < len(script) else scenes[-1][0]
+            second = spoken[bad][1] if bad < len(spoken) else cues[-1].end
             raise AudioError(f"the subtitle words differ from the script at word {bad} ({[w for w, _ in spoken][bad:bad + 3]} against {[w for _, w in script][bad:bad + 3]})",
-                             fix="make the subtitles from the script again")
+                             scene=where, second=second, fix="make the subtitles from the script again")
+        names = [n for n, _ in scenes]
+        if len(set(names)) != len(names):
+            raise AudioError("two scenes of the script have the same name", scene=next(n for n in names if names.count(n) > 1), fix="give every scene its own name")
         first: dict[str, float] = {}
         for (name, _), (_, t) in zip(script, spoken):
             first.setdefault(name, t)
-        names = [n for n, _ in scenes]
+        empty = next((n for i, n in enumerate(names) if i and n not in first), None)
+        if empty is not None:
+            raise AudioError("a scene has no voice-over words, so its time cannot be found", scene=empty, fix="write its voice-over in the script table or remove the scene")
         starts = [0.0 if i == 0 else first[n] for i, n in enumerate(names)]
         ends = starts[1:] + [cues[-1].end + tail]
         return [SceneSpan(n, s, e) for n, s, e in zip(names, starts, ends)]

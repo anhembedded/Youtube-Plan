@@ -218,3 +218,12 @@ class TestJoinOverlap(unittest.TestCase):
         self.assertEqual(TextOverlapRule(ctx, step=0.25).check(joined), [])
         clash = scene([TextLayer("First", (0.0, 4.0)), TextLayer("Second", (1.0, 3.0))], Composition(270, 480, 10, 4.0), "C")
         self.assertEqual(len(TextOverlapRule(ctx).check(clash)), 1)
+
+
+class TestStillnessWithSubtitles(unittest.TestCase):
+    def test_regression_a_still_picture_under_subtitles_is_still_reported(self):
+        """VK-15, VK-28: subtitles (FX-14) are on every scene of a built video; words appearing are not picture motion, so a 4 s still picture under them is
+        reported (the review of tasks P, Q, R found the lint could never fire in a real video build)."""
+        from vidkit.fx import SubtitleLayer
+        s = scene([image((0.0, 6.0), push=0.0), SubtitleLayer([(0.0, 6.0, "talking all the time")], (0.0, 7.0))], Composition(270, 480, 10, 6.0))
+        self.assertEqual([f.code for f in StillnessRule(2.5).check(s)], ["LINT-STILL"])

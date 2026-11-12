@@ -3,7 +3,7 @@ from __future__ import annotations
 
 from PIL import Image, ImageDraw
 
-from vidkit.core import Canvas, Crop, Ctx, ImageSampler, Picture, TextStyle
+from vidkit.core import Canvas, Crop, Ctx, ImageSampler, Picture, TextStyle, VidkitError
 
 from ..contracts.overlay import Overlay
 from .drawing import check_box, check_positive, ease
@@ -17,7 +17,7 @@ class SplitCompare(Overlay):
     the bottom layer; the source line names both pictures.
 
     With `real_widths` (the width of each box in centimetres) both halves are drawn at **one scale**: the same number of frame pixels per centimetre, so the
-    larger object looks larger; `margin` then applies to the larger one. With `labels` a measuring line with that label is drawn once: under the upper object and over the lower one, so both face the divider and stay clear of the subtitles
+    larger object looks larger; `margin` then applies to the larger one. With `labels` a measuring line with that label is drawn once: under the upper object and over the lower one, so both face the divider and stay clear of the subtitles. The measuring lines are drawn once
     the halves are in place.
 
     >>> SplitCompare(None, None, (0, 0, 10, 10), (0, 0, 10, 10), None, "A | B", (0.0, 2.0)).fx_id
@@ -32,6 +32,9 @@ class SplitCompare(Overlay):
         check_box(focus_a, "FX-06")
         check_box(focus_b, "FX-06")
         check_positive(slide, "slide", "FX-06")
+        for given, what in ((real_widths, "real_widths"), (labels, "labels")):
+            if given is not None and len(given) != 2:
+                raise VidkitError(f"FX-06 `{what}` needs exactly two values (upper, lower), got {len(given)}", fix=f"write two values for `{what}`")
         if real_widths is not None:
             for width in real_widths:
                 check_positive(width, "real width", "FX-06")

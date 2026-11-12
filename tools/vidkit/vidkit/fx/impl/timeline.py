@@ -5,7 +5,7 @@ from collections.abc import Sequence
 
 from PIL import Image, ImageDraw
 
-from vidkit.core import Canvas, Ctx, Rect, TextStyle
+from vidkit.core import Canvas, Ctx, Rect, TextStyle, VidkitError
 
 from ..contracts.overlay import Overlay
 from .drawing import check_positive, ease, fade
@@ -22,12 +22,13 @@ class Timeline(Overlay):
     'FX-15'
     """
     fx_id, title = "FX-15", "Timeline"
+    RIGHT = 0.95          # the right edge of the text as a fraction of the width: a longer line is wrapped, so the bounds hold
     kind, source = "text", ""
 
     def __init__(self, entries: Sequence[tuple[str, str]], span: tuple[float, float], figure: tuple[str, str] | None = None, x: float = 0.28, top: float = 0.30,
                  bottom: float = 0.62, grow: float = 1.6, edge: float = 0.4, panel: float = 0.82) -> None:
         if len(entries) < 2:
-            raise ValueError("a timeline needs at least two entries")
+            raise VidkitError("FX-15 needs at least two entries", fix="write two or more [heading, line] entries")
         check_positive(grow, "grow", "FX-15")
         self._entries, self._span, self._figure, self._x, self._top, self._bottom = tuple(entries), span, figure, x, top, bottom
         self._grow, self._edge, self._panel = grow, edge, panel
@@ -51,7 +52,8 @@ class Timeline(Overlay):
         if self.amount(t) <= 0:
             return None
         w, h = size
-        return Rect(w * self._x - 40, h * self._top - 90, w * 0.95, h * self._bottom + 120)
+        k = w / ctx.theme.reference_width
+        return Rect(w * self._x - 40 * k, h * self._top - 90 * k, w * self.RIGHT, h * self._bottom + 120 * k)
 
     def draw(self, canvas: Canvas, t: float, ctx: Ctx) -> None:
         a = self.amount(t)
@@ -83,6 +85,7 @@ class Timeline(Overlay):
         if amount <= 0:
             return
         font = ctx.fonts.load(max(8, round(size * k)), bold=bold)
-        width = ctx.text.measure([text], font)[0]
         style = TextStyle(ctx.theme.accent if accent else ctx.theme.text, round(255 * amount), ctx.theme.stroke, max(1, round(2 * k)))
-        layer.alpha_composite(ctx.text.render(layer.size, text, font, (at[0] + width / 2, at[1]), style))
+        for j, line in enumerate(ctx.text.wrap(text, font, max(1.0, layer.size[0] * Timeline.RIGHT - at[0]), balance=False)):
+            width = ctx.text.measure([line], font)[0]
+            layer.alpha_composite(ctx.text.render(layer.size, line, font, (at[0] + width / 2, at[1] + j * 1.15 * size * k), style))

@@ -46,5 +46,5 @@ class TextLayer(Layer):
         return ctx.text.ink_bounds(self._ink(size, ctx))
 
     def draw(self, canvas: Canvas, t: float, ctx: Ctx) -> None:
-        opacity = min(1.0, (t - self._span[0]) / self._fade) if self._fade > 0 else 1.0
+        opacity = max(0.0, min(1.0, (t - self._span[0]) / self._fade)) if self._fade > 0 else 1.0
         canvas.composite(self._ink(canvas.size, ctx), opacity)

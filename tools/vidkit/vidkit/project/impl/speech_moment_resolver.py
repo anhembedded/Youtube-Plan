@@ -23,8 +23,10 @@ class SpeechMomentResolver(MomentResolver):
         self._aligner, self._cues, self._texts, self._spans = aligner, tuple(cues), texts, spans
 
     def at(self, scene: str, moment: object) -> float:
+        if scene not in self._spans:
+            raise VidkitError(f"the scene {scene} is not in the script", scene=scene, fix="use the scene names of the script table")
         span = self._spans[scene]
-        if isinstance(moment, (int, float)):
+        if isinstance(moment, (int, float)) and not isinstance(moment, bool):
             return float(moment)
         if moment == "end":
             return span.end - span.start

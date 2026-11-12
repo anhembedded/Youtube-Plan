@@ -1,5 +1,7 @@
 import unittest
 
+from vidkit.core import VidkitError
+
 from PIL import Image, ImageChops, ImageStat
 
 from tests.fakes.doubles import make_ctx, make_picture
@@ -259,7 +261,7 @@ class TestSubtitleLayer(unittest.TestCase):
         k = SIZE[0] / ctx.theme.reference_width
         self.assertGreaterEqual(box.x0, ctx.theme.safe_left * k - 4)
         self.assertLessEqual(box.x1, ctx.theme.safe_right * k + 4)
-        self.assertLess(box.y1, SIZE[1])
+        self.assertAlmostEqual(box.y1, SIZE[1] * 0.84, delta=SIZE[1] * 0.02)   # the last line ends on the subtitle band, wherever the block starts
         self.assertGreater(box.y1 - box.y0, 30)                      # more than one line
         self.assertIsNone(layer.bounds(1.25, ctx, SIZE))
 
@@ -377,7 +379,7 @@ class TestTimeline(unittest.TestCase):
         self.assertLess(gold(0.4), gold(2.5))                       # the line grows and the figure appears
         self.assertEqual(gold(4.5), 0)
         self.assertFalse(differs(drawn(layer, 4.5), BASE))
-        with self.assertRaises(ValueError):
+        with self.assertRaises(VidkitError):
             Timeline([("only", "one")], (0.0, 3.0))
 
     def test_the_timeline_reports_the_area_it_covers_only_while_shown(self):
@@ -386,3 +388,4 @@ class TestTimeline(unittest.TestCase):
         box = layer.bounds(2.0, ctx, SIZE)
         self.assertTrue(0 <= box.x0 and box.x1 <= SIZE[0] + 1 and box.y1 <= SIZE[1] + 130)
         self.assertIsNone(layer.bounds(5.0, ctx, SIZE))
+

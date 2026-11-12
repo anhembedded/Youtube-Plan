@@ -13,6 +13,7 @@ from vidkit.scene import Join, Layer, LayeredScene, Scene, Scheduler, Sequential
 from ..contracts.video_builder import VideoBuilder
 from ..models.video_build import BuiltVideo, SceneScope
 from ..models.video_project import VideoProject
+from .scene_file_guard import guarded
 from .speech_moment_resolver import SpeechMomentResolver
 
 __all__ = ["ProjectVideoBuilder"]
@@ -36,27 +37,47 @@ class ProjectVideoBuilder(VideoBuilder):
         file = project.folder / "scenes.json"
         if not file.is_file():
             raise VidkitError("the project has no scene file", file=str(file), fix="create scenes.json next to project.json")
-        data = json.loads(file.read_text(encoding="utf-8"))
+        try:
+            data = json.loads(file.read_text(encoding="utf-8"))
+        except json.JSONDecodeError as e:
+            raise VidkitError(f"the scene file is not valid JSON: {e.msg} at line {e.lineno}", file=str(file), fix="fix the syntax of scenes.json") from e
+        name = str(file)
         cues, texts = self._subtitles.read(project.subtitles), self._voices.read(project.script)
-        spans = {s.name: s for s in self._aligner.align(texts, cues, float(data.get("tail", 0.0)))}
-        resolver = SpeechMomentResolver(self._aligner, cues, dict(texts), spans)
-        pictures = {va: self._images.load(project.images / name) for va, name in data["pictures"].items()}
-        size, fps = (project.width, project.height), project.fps
-        slots = self._scheduler.schedule([0.0] + [spans[s["name"]].end for s in data["scenes"]], fps)
-        join, tail_frames = self._join(data, fps), 0
-        scenes = [self._scene(s, spans[s["name"]], slots[k].frames + (join.frames if k < len(slots) - 1 else 0), size, fps, pictures, resolver, cues)
-                  for k, s in enumerate(data["scenes"])]
+        with guarded(name):
+            spans = {s.name: s for s in self._aligner.align(texts, cues, float(data.get("tail", 0.0)))}
+            resolver = SpeechMomentResolver(self._aligner, cues, dict(texts), spans)
+            pictures = {va: self._images.load(project.images / name_) for va, name_ in data["pictures"].items()}
+            size, fps = (project.width, project.height), project.fps
+            self._check_order(data["scenes"], spans, name)
+            slots = self._scheduler.schedule([0.0] + [spans[s["name"]].end for s in data["scenes"]], fps)
+            join = self._join(data, fps)
+        scenes = []
+        for k, s in enumerate(data["scenes"]):
+            with guarded(name, s.get("name")):
+                scenes.append(self._scene(s, spans[s["name"]], slots[k].frames + (join.frames if k < len(slots) - 1 else 0), size, fps, pictures, resolver, cues))
         total = slots[-1].start + slots[-1].frames
         video = SequentialScene(project.name, Composition(*size, fps, total / fps), scenes, slots, [join] * (len(scenes) - 1), SmoothStep())
-        return BuiltVideo(video, self._sounds(project, data, spans, resolver), project.voice, total / fps, self._loudness(data))
+        with guarded(name):
+            return BuiltVideo(video, self._sounds(project, data, spans, resolver, name), project.voice, total / fps, self._loudness(data))
+
+    @staticmethod
+    def _check_order(scenes: list[dict], spans: dict[str, SceneSpan], file: str) -> None:
+        """The scenes of the file must be in the order the voice says them."""
+        last = None
+        for s in scenes:
+            if s["name"] not in spans:
+                raise VidkitError(f"the scene {s['name']} is not in the script", file=file, scene=s["name"], fix="use the scene names of the script table")
+            if last is not None and spans[s["name"]].start < spans[last].start:
+                raise VidkitError(f"the scene {s['name']} is listed after {last} but is said before it", file=file, scene=s["name"], fix="list the scenes in the order of the script")
+            last = s["name"]
 
     @staticmethod
     def _loudness(data: dict) -> Loudness | None:
         spec = data.get("loudness")
-        return None if spec is None else Loudness(float(spec["lufs"]), float(spec.get("true_peak_db", -1.5)))
+        return None if spec is None else Loudness(float(spec["lufs"]), float(spec.get("true_peak_db", -1.5)))   # default: the true-peak limit of CH-11 (-1.5 dBTP)
 
     def _join(self, data: dict, fps: int) -> Join:
-        spec = data.get("join", {"fx": "FX-11", "seconds": 0.5})
+        spec = data.get("join", {"fx": "FX-11", "seconds": 0.5})   # default: the cross-fade of the old build (`render_lib.py`, 0.5 s); a file may say otherwise
         transition = self._transitions.get(spec["fx"])()
         return Join(round(float(spec["seconds"]) * fps), transition.make(spec, self._blender))
 
@@ -75,7 +96,7 @@ class ProjectVideoBuilder(VideoBuilder):
         return self._cameras.build(keys, picture.image.size, scope.size)
 
     def _frame_layers(self, spec: dict, scope: SceneScope, span: SceneSpan, cues: list[Cue]) -> list[Layer]:
-        whole = (0.0, scope.seconds + 1.0)
+        whole = (0.0, scope.seconds + 1.0)       # a layer lasts one second past its scene, so it is still there while the next scene fades in (the join is 0.5 s)
         out: list[Layer] = [SourceLineLayer(scope.source, whole)] if scope.source else []
         if "title" in spec:
             out.append(TextLayer(spec["title"]["text"], (scope.at(spec["title"].get("at", 0.0)), scope.at(spec["title"].get("until", scope.seconds + 1.0)))))
@@ -84,7 +105,7 @@ class ProjectVideoBuilder(VideoBuilder):
             out.append(SubtitleLayer(mine, whole))
         return out
 
-    def _sounds(self, project: VideoProject, data: dict, spans: dict[str, SceneSpan], resolver) -> tuple[SoundCue, ...]:
+    def _sounds(self, project: VideoProject, data: dict, spans: dict[str, SceneSpan], resolver, file: str) -> tuple[SoundCue, ...]:
         levels, voice_db = data["sound_levels"], float(data["voice_mean_db"])
         cues = [SoundCue(project.voice, 0.0, 0.0)]
         for scene in data["scenes"]:
@@ -94,5 +115,7 @@ class ProjectVideoBuilder(VideoBuilder):
                 if not files:
                     raise VidkitError(f"sound file {sfx['id']} not found", scene=scene["name"], file=str(project.sounds), fix="point `sounds` at the folder of the SFX files")
                 at = spans[scene["name"]].start + resolver.at(scene["name"], sfx["at"])
-                cues.append(SoundCue(files[0], max(0.0, at), voice_db + float(offset) - float(mean)))
+                if at < 0:
+                    raise VidkitError(f"sound {sfx['id']} would start before the video", file=file, scene=scene["name"], second=at, fix="move its `at` later")
+                cues.append(SoundCue(files[0], at, voice_db + float(offset) - float(mean)))
         return tuple(cues)

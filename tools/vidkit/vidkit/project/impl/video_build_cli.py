@@ -23,6 +23,8 @@ __all__ = ["add_build_arguments", "compose_video", "run_video_build"]
 
 # Rules the AMN-8 channel switches on (CH-9, CH-15) and their limits; D-077 moves them into the niche pack, until then the command carries them here.
 STILL_SECONDS, LUMA_FLOOR = 3.0, 26.0
+# Where the camera planner puts the focus point in the frame (a fraction of its height): the value of the old build, `render_lib.py`.
+FOCUS_HEIGHT = 0.5
 
 
 def add_build_arguments(parser: argparse.ArgumentParser) -> None:
@@ -38,16 +40,16 @@ def add_build_arguments(parser: argparse.ArgumentParser) -> None:
     parser.add_argument("--lint-only", action="store_true", help="build the scenes and lint them without rendering")
 
 
-def compose_video(project, workers: int):
+def compose_video(project):
     """Wire the builder and the context for a project; returns `(built video, ctx, linter)`.
 
     >>> compose_video.__name__
     'compose_video'
     """
-    profile = NicheProfile("AMN-8", "BeVietnamPro")
+    profile = NicheProfile(project.niche, "BeVietnamPro")
     ctx = Ctx(profile.to_theme(), FileFontSource(profile.font_family), ConsoleReporter(), PillowTextRenderer())
     builder = ProjectVideoBuilder(ImageStore(), SrtReader(), MarkdownScriptVoiceReader(), WordSceneAligner(), standard_layer_registry(), standard_transition_registry(),
-                                  PaddedLanczosSampler(), PillowFrameBlender(), PlannedCameraFactory(FocusCropPlanner(0.5, project.height), SmoothStep()),
+                                  PaddedLanczosSampler(), PillowFrameBlender(), PlannedCameraFactory(FocusCropPlanner(FOCUS_HEIGHT, project.height), SmoothStep()),
                                   CumulativeBoundary())
     linter = RuleLinter((SourceLineRule(), StillnessRule(STILL_SECONDS), TextOverlapRule(ctx), TransitionFloorRule(LUMA_FLOOR), UnknownLayerRule()))
     return builder.build(project), ctx, linter
@@ -63,7 +65,7 @@ def run_video_build(args: argparse.Namespace, workers: int) -> int:
     from .video_project_cli import _repo_root
     try:
         project = JsonProjectLoader(args.repo or _repo_root(args.folder)).load(args.folder)
-        built, ctx, linter = compose_video(project, workers)
+        built, ctx, linter = compose_video(project)
         findings = linter.run(built.scene)
         for f in findings:
             print(f"{f.severity.upper()} {f.code} {f.scene} {f.second if f.second is None else format(f.second, '.1f')} s: {f.message}")
@@ -80,6 +82,6 @@ def run_video_build(args: argparse.Namespace, workers: int) -> int:
         problems = ProbeFactsChecker(probe).check(video, built.scene.composition)
         print(f"{video}: {'matches its composition' if not problems else '; '.join(p.message for p in problems)}")
         return 1 if any(p.severity == "error" for p in problems) else 0
-    except VidkitError as e:
+    except (VidkitError, OSError) as e:
         print("ERROR: " + str(e), file=sys.stderr)
         return 1

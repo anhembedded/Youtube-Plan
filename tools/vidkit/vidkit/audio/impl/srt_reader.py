@@ -13,6 +13,11 @@ __all__ = ["SrtReader"]
 TIME = r"(\d+):(\d+):(\d+)[,.](\d+)"
 
 
+def _fraction(digits: str) -> float:
+    """The fraction of a second written as the digits after the comma: `5` is 0.5 s, `050` is 0.05 s."""
+    return int(digits) / 10 ** len(digits)
+
+
 class SrtReader(SubtitleReader):
     """Blocks separated by a blank line: an optional number, a `start --> end` line, then the words (joined by spaces). Accepts Windows line endings and a
     byte-order mark; times are hours:minutes:seconds with `,` or `.` before the milliseconds.
@@ -43,8 +48,9 @@ class SrtReader(SubtitleReader):
             m = re.match(rf"\s*{TIME}\s*-->\s*{TIME}", lines[at])
             if not m:
                 raise AudioError(f"a time line is not valid: {lines[at]!r}", file=str(path), fix="write times as 00:00:01,500 --> 00:00:03,000")
-            g = [int(x) for x in m.groups()]
-            start, end = g[0] * 3600 + g[1] * 60 + g[2] + g[3] / 1000, g[4] * 3600 + g[5] * 60 + g[6] + g[7] / 1000
+            g = m.groups()
+            start = int(g[0]) * 3600 + int(g[1]) * 60 + int(g[2]) + _fraction(g[3])
+            end = int(g[4]) * 3600 + int(g[5]) * 60 + int(g[6]) + _fraction(g[7])
             words = " ".join(lines[at + 1:]).strip()
             if words:
                 if end < start:

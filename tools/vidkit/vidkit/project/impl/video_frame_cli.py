@@ -21,7 +21,7 @@ def add_frame_arguments(parser: argparse.ArgumentParser) -> None:
     """
     parser.add_argument("folder", type=Path, help="the project folder")
     parser.add_argument("--at", type=float, nargs="+", required=True, help="video seconds to render")
-    parser.add_argument("--out", type=Path, default=None, help="folder for the PNG files (default: build/frames in the project)")
+    parser.add_argument("--out", type=Path, default=None, help="folder for the PNG files (default: build/frames in the project; files are named by the second to the millisecond)")
     parser.add_argument("--repo", type=Path, default=None)
 
 
@@ -34,14 +34,16 @@ def run_video_frame(args: argparse.Namespace) -> int:
     from .video_project_cli import _repo_root
     try:
         project = JsonProjectLoader(args.repo or _repo_root(args.folder)).load(args.folder)
-        built, ctx, _ = compose_video(project, 1)
+        built, ctx, _ = compose_video(project)
         out = args.out or project.output / "frames"
         out.mkdir(parents=True, exist_ok=True)
         for t in args.at:
-            path = out / f"t{t:07.2f}.png"
+            if not 0 <= t < built.seconds:
+                raise VidkitError(f"the second {t:g} is outside the video (0 to {built.seconds:g} s)", fix="ask for a second inside the video")
+            path = out / f"t{t:08.3f}.png"
             built.scene.frame(t, ctx).convert("RGB").save(path)
             print(path)
-    except VidkitError as e:
+    except (VidkitError, OSError) as e:
         print("ERROR: " + str(e), file=sys.stderr)
         return 1
     return 0

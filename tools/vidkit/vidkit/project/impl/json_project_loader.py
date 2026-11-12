@@ -29,7 +29,12 @@ class JsonProjectLoader(ProjectLoader):
         self._repo, self._produce, self._id = Path(repo_root), produce, re.compile(rf"^{id_pattern}$")
 
     def _path(self, base: Path, text: str) -> Path:
-        return self._repo / text[5:] if text.startswith("repo:") else (base / text).resolve()
+        if not text.startswith("repo:"):
+            return (base / text).resolve()
+        path = (self._repo / text[5:]).resolve()
+        if not path.is_relative_to(self._repo.resolve()):
+            raise VidkitError(f"the path {text!r} leaves the repository", fix="write a `repo:` path that stays inside the repository")
+        return path
 
     def find(self, video_folder: Path) -> list[Path]:
         base = Path(video_folder) / self._produce

@@ -21,6 +21,8 @@ class SubtitleLayer(Overlay):
     fx_id, title = "FX-14", "Subtitles"
     kind, source = "text", ""
 
+    # Defaults of the old build (`render_lib.py`) for the 1080 x 1920 frame of the AMN-8 channel (CH-9 safe zone): text size 48 px at the reference frame, the last line
+    # ending at 84 % of the height, fades of 0.12 s. A video that needs other values passes them (D-076).
     def __init__(self, cues: Sequence[tuple[float, float, str]], span: tuple[float, float], size: int = 48, bottom: float = 0.84, edge: float = 0.12) -> None:
         self._cues, self._span, self._size, self._bottom, self._edge = tuple(cues), span, size, bottom, edge
 
@@ -34,7 +36,7 @@ class SubtitleLayer(Overlay):
 
     @property
     def moving(self) -> bool:
-        return True
+        return False  # words appearing are not picture motion: a still picture under subtitles is still (VK-15)
 
     def amount(self, t: float) -> float:
         return max((fade(t, s, e, min(self._edge, (e - s) / 2)) for s, e, _ in self._cues), default=0.0)

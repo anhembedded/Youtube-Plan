@@ -109,3 +109,42 @@ class TestSrtWriter(unittest.TestCase):
                     SrtWriter().write(bad, Path(tmp) / "b.srt")
                 self.assertIn("b.srt", str(caught.exception))
             self.assertFalse((Path(tmp) / "b.srt").exists())
+
+
+class TestReviewFixes(unittest.TestCase):
+    """Defects found by the independent review of tasks P, Q, R (D-070)."""
+
+    def test_regression_srt_milliseconds_are_a_fraction_not_a_count(self):
+        """Review of P, Q, R (incident 2026-11-12): `00:00:01,5` is 1.5 s (it was read as 1.005 s) and `,050` is 0.05 s."""
+        with tempfile.TemporaryDirectory() as tmp:
+            cues = SrtReader().read(write(Path(tmp), "m.srt", "1\n00:00:01,5 --> 00:00:02,050\nhi\n"))
+        self.assertEqual((cues[0].start, cues[0].end), (1.5, 2.05))
+
+    def test_a_byte_order_mark_before_the_time_line_is_skipped(self):
+        """Review of P, Q, R: with no cue number the mark sits in front of the time line, and the cue is still read."""
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "bom.srt"
+            path.write_bytes("﻿00:00:01,000 --> 00:00:02,000\nhi\n".encode("utf-8"))
+            self.assertEqual(SrtReader().read(path), [Cue(1.0, 2.0, "hi")])
+
+    def test_regression_an_escaped_pipe_and_a_glued_tag_keep_the_voice_over_whole(self):
+        """Review of P, Q, R (incident 2026-11-12): `A \\| B` stays one cell (it was cut at the pipe) and `Look[FX-01].` becomes `Look.` (it became the two tokens `Look` and `.`)."""
+        text = "## 2. Scenes\n| SC-1 | 0 | Look[FX-01]. A \\| B [FX-02] now |\n| SC-2 | 1 | Two |\n"
+        with tempfile.TemporaryDirectory() as tmp:
+            rows = MarkdownScriptVoiceReader().read(write(Path(tmp), "e.md", text))
+        self.assertEqual(rows, [("SC-1", "Look. A | B now"), ("SC-2", "Two")])
+
+    def test_a_scene_with_no_words_or_a_repeated_scene_name_is_an_error_naming_the_scene(self):
+        """Review of P, Q, R: an empty voice-over cell (it was a raw KeyError) and a duplicate name (it gave overlapping spans) are AudioErrors with the scene."""
+        cues = [Cue(0.0, 2.0, "one two")]
+        for scenes, name in (([("SC-1", "one two"), ("SC-2", "")], "SC-2"), ([("SC-1", "one"), ("SC-1", "two")], "SC-1")):
+            with self.assertRaises(AudioError) as cm:
+                WordSceneAligner().align(scenes, cues)
+            self.assertEqual(cm.exception.scene, name)
+
+    def test_a_word_mismatch_names_the_scene_and_the_second(self):
+        """Review of P, Q, R: the error of a changed word says which scene and when it is said (it gave only a word number)."""
+        cues = [Cue(0.0, 2.0, "one two"), Cue(3.0, 5.0, "three four")]
+        with self.assertRaises(AudioError) as cm:
+            WordSceneAligner().align([("SC-1", "one two"), ("SC-2", "three FIVE")], cues)
+        self.assertEqual((cm.exception.scene, cm.exception.second), ("SC-2", 4.0))

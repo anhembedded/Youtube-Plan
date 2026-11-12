@@ -67,12 +67,15 @@ KNOWN_DEFECTS = {
     "any change of the video 07 output (golden frames)": ("test_regression_golden_mid_and_last_frame", None),
     "video cut short by a shorter audio, silently (review 2026-11-12)": ("test_regression_short_audio_does_not_silently_cut_the_video", None),
     "half-written file after a frame-source error (review 2026-11-12)": ("test_regression_frame_source_error_after_ffmpeg_started_leaves_no_file", None),
-    "spotlight offset": (None, "EPIC-009P"),
-    "near-black frames": (None, "EPIC-009P"),
+    "still picture under subtitles never reported by the stillness lint (review 2026-11-12)": ("test_regression_a_still_picture_under_subtitles_is_still_reported", None),
+    "SRT milliseconds read as a count, not a fraction (review 2026-11-12)": ("test_regression_srt_milliseconds_are_a_fraction_not_a_count", None),
+    "escaped pipe and glued tag cut the voice-over of a scene (review 2026-11-12)": ("test_regression_an_escaped_pipe_and_a_glued_tag_keep_the_voice_over_whole", None),
+    "spotlight offset": ("test_regression_spotlight_stays_on_its_box_while_the_camera_moves", None),
+    "near-black frames": ("test_regression_a_soft_open_join_never_shows_a_near_black_frame", None),
     "silent chunk after cutting": (None, "EPIC-009S"),
     "stale subtitles": (None, "EPIC-009S"),
     "backslash paths in a manifest": (None, "EPIC-009U"),
-    "source line hidden under subtitles": (None, "EPIC-009Q"),
+    "source line hidden under subtitles": ("test_regression_the_source_line_and_the_subtitles_are_never_in_the_same_place", None),
 }
 
 

@@ -1,3 +1,4 @@
+from PIL import Image
 import tempfile
 import unittest
 from pathlib import Path
@@ -183,6 +184,22 @@ class TestRealVideoProjects(unittest.TestCase):
         from vidkit.project import main
         video = self.ROOT / "Docs" / "Niches" / "AMN-8_Museum-Object-Stories" / "Videos" / "dong-son-short-sword-2026" / "produce" / "VP-001_en"
         self.assertEqual(main(["video-build", str(video), "--lint-only", "--repo", str(self.ROOT)]), 0)
+
+    def test_video_frame_writes_the_frame_asked_for_and_refuses_a_second_outside_the_video(self):
+        """VK-02: `video-frame --at 5 5.004` of VP-001 writes two PNG files of the video's size (named to the millisecond, so they do not overwrite each other) and
+        a second beyond the end or before the start is an error (exit 1) that writes nothing."""
+        import tempfile
+        from vidkit.project import main
+        video = self.ROOT / "Docs" / "Niches" / "AMN-8_Museum-Object-Stories" / "Videos" / "dong-son-short-sword-2026" / "produce" / "VP-001_en"
+        with tempfile.TemporaryDirectory() as tmp:
+            self.assertEqual(main(["video-frame", str(video), "--at", "5", "5.004", "--out", tmp, "--repo", str(self.ROOT)]), 0)
+            files = sorted(Path(tmp).glob("*.png"))
+            self.assertEqual([f.name for f in files], ["t0005.000.png", "t0005.004.png"])
+            self.assertEqual(Image.open(files[0]).size, (1080, 1920))
+        with tempfile.TemporaryDirectory() as tmp:
+            for bad in ("999", "-1"):
+                self.assertEqual(main(["video-frame", str(video), "--at", bad, "--out", tmp, "--repo", str(self.ROOT)]), 1)
+            self.assertEqual(list(Path(tmp).glob("*.png")), [])
 
     def test_project_ids_are_unique_in_the_whole_repo_start_their_folder_and_are_listed_in_the_niche_index(self):
         """D-080: every `produce/VP-*` folder of every niche has a distinct id that starts its name and appears in the `Videos/README.md` of its niche, so a

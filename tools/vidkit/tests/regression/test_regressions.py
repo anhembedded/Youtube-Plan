@@ -71,3 +71,52 @@ class TestRegressions(unittest.TestCase):
             self.assertEqual(frame.tobytes(), expected.tobytes(), f"frame {i} differs from the golden frame")
             for name, other in variants.items():
                 self.assertNotEqual(other.frame(SMALL.time_of(i), make_ctx()).convert("RGB").tobytes(), expected.tobytes(), f"golden cannot see: {name}")
+
+
+class TestKnownDefectsOfVideo07(unittest.TestCase):
+    def test_regression_spotlight_stays_on_its_box_while_the_camera_moves(self):
+        """Video 07 (2026-11-11 build, VK-06, VK-48): the spotlight was drawn at the box of the first camera position and drifted off the detail as the camera
+        moved; at every second the patch inside the box as the camera shows it is brighter than the dimmed corner."""
+        from PIL import ImageStat
+        from tests.module.fx.test_effects import BOX, CAM, SPAN, drawn
+        from vidkit.core import Rect
+        from vidkit.fx import Spotlight
+        layer = Spotlight(CAM, BOX, SPAN)
+        for t in (1.5, 2.5, 3.5):
+            m = CAM.transform_at(t).map_rect(Rect(*BOX))
+            frame = drawn(layer, t)
+            inside = ImageStat.Stat(frame.crop((round(m.x0) + 4, round(m.y0) + 4, round(m.x1) - 4, round(m.y1) - 4))).mean[0]
+            corner = ImageStat.Stat(frame.crop((0, 0, 20, 20))).mean[0]
+            self.assertGreater(inside, corner + 15, f"the bright patch is not on the box at {t} s")
+
+    def test_regression_a_soft_open_join_never_shows_a_near_black_frame(self):
+        """Video 07 (2026-11-11 build, VK-11, VK-48): the scene joins dipped to near-black frames; with the floor set, every frame of the join of two dark
+        scenes stays at or above it."""
+        from PIL import ImageStat
+        from vidkit.core import Composition, PillowFrameBlender, SmoothStep
+        from vidkit.fx import SoftOpen
+        from vidkit.scene import Join, SequentialScene, Slot
+        dark = Image.new("RGB", (64, 64), (40, 40, 40))
+        ctx = make_ctx()
+        from vidkit.fx import ImageLayer, MicroPush
+        from vidkit.core import Picture
+        pic = Picture(dark.convert("RGBA"), (40, 40, 40))
+        comp = Composition(64, 64, 10, 3.0)
+        a = LayeredScene("A", Composition(64, 64, 10, 2.0), (ImageLayer(pic, (0.0, 3.0), "s", MicroPush(0.0)),))
+        b = LayeredScene("B", Composition(64, 64, 10, 2.0), (ImageLayer(pic, (0.0, 3.0), "s", MicroPush(0.0)),))
+        seq = SequentialScene("Q", comp, [a, b], [Slot(0, 15), Slot(15, 15)], [Join(5, SoftOpen(PillowFrameBlender(), floor=(30, 30, 30)))], SmoothStep())
+        lows = [ImageStat.Stat(seq.frame(i / 10, ctx).convert("L")).mean[0] for i in range(10, 20)]
+        self.assertGreaterEqual(min(lows), 29.5)
+
+    def test_regression_the_source_line_and_the_subtitles_are_never_in_the_same_place(self):
+        """Video 07 (2026-11-11 build, VK-08, VK-48): a credit line was hidden under the subtitles; in the default layout the two never touch, and the overlap rule
+        reports it when they do."""
+        from vidkit.core import Composition, Rect
+        from vidkit.fx import SourceLineLayer, SubtitleLayer
+        from vidkit.qa import TextOverlapRule
+        ctx, comp = make_ctx(), Composition(270, 480, 10, 3.0)
+        cue = [(0.0, 3.0, "Look at the handle and not the blade")]
+        apart = LayeredScene("SC-1", comp, (SourceLineLayer("Image: The Met", (0.0, 3.0)), SubtitleLayer(cue, (0.0, 3.0))))
+        self.assertEqual(TextOverlapRule(ctx, step=0.5).check(apart), [])
+        together = LayeredScene("SC-1", comp, (SourceLineLayer("Image: The Met", (0.0, 3.0)), SubtitleLayer(cue, (0.0, 3.0), bottom=0.07)))
+        self.assertEqual(len(TextOverlapRule(ctx, step=0.5).check(together)) >= 1, True)

@@ -1,6 +1,6 @@
 # EPIC-009 — Bộ công cụ dựng video `vidkit`: walking skeleton trước, rồi từng mô-đun
 
-- **Status:** 🟡 In progress (M0 skeleton xong: X, Y, Z; EPIC-009A, B, C, M, N, O, P, Q xong; kế tiếp EPIC-009R)
+- **Status:** 🟡 In progress (M0 skeleton xong: X, Y, Z; EPIC-009A, B, C, M, N, O, P, Q, R xong; kế tiếp EPIC-009S và T)
 - **Origin:** Owner, chat 2026-11-11: *"phải xây một framework chỉnh chu luôn, có các module, các use case, tiện ích... vì sau này sẽ dùng nhiều, có thể cho các ngách khác"* (D-067); *"bạn tạo epic đã, chia từng task rồi mới làm, phải design từng module nha, các hợp đồng với từng module nữa"*; *"tui muốn build walking skeleton trước sau đó mới đi sau từng module"* (D-071)
 - **North star:** [SPEC](../../../tools/vidkit/docs/SPEC.md) (48 yêu cầu `VK-nn`, v0.3) và [SAD](../../../tools/vidkit/docs/SAD.md); quy tắc mã [vidkit-code-rules](../../../.agents/rules/vidkit-code-rules.md)
 - **Phases:** Charter: skipped — D-067 cùng SPEC đã nêu phạm vi và tiêu chí · Discover: skipped — SPEC §2 đã đối chiếu năm công cụ khác (SRC-333 đến SRC-337) · De-risk: skipped — không có tiền hay công cụ trả phí; các giả định (tốc độ, dung sai giữa hai hệ điều hành) được đo bằng task thường ở EPIC-009Y và EPIC-009R · Decisions: written (D-067 đến D-075)
@@ -52,7 +52,7 @@ Ba giai đoạn: **Skeleton (X, Y, Z)** trước hết; rồi **thiết kế** (
 | [EPIC-009O](completed/EPIC-009O_impl-scene-render-media.md) | Cài đặt `scene`, `media` và `render` theo thiết kế | EPIC-009M, EPIC-009C, EPIC-009N | 🟡 | ✅ Done (2026-11-12) |
 | [EPIC-009P](completed/EPIC-009P_impl-fx.md) | Cài đặt `fx`: FX-01 đến FX-10 và các chuyển cảnh, mỗi cái có ảnh vàng | EPIC-009N, EPIC-009O | 🟡 | ✅ Done (2026-11-12) |
 | [EPIC-009Q](completed/EPIC-009Q_impl-assets-qa-min.md) | Cài đặt phần tối thiểu của `assets` và `qa` cho mốc 1 | EPIC-009N | 🟡 | ✅ Done (2026-11-12) |
-| [EPIC-009R](incomplete/EPIC-009R_port-video-07.md) | Mốc 1: chuyển video 07 sang vidkit, hình không đổi, đo tốc độ | EPIC-009P, EPIC-009Q | 🔴 | 🟡 In progress |
+| [EPIC-009R](completed/EPIC-009R_port-video-07.md) | Mốc 1: chuyển video 07 sang vidkit, hình không đổi, đo tốc độ | EPIC-009P, EPIC-009Q | 🔴 | ✅ Done (2026-11-12) |
 | [EPIC-009S](incomplete/EPIC-009S_impl-audio.md) | Mốc 2a: cài đặt `audio` (cắt nghỉ, trộn, chuẩn hóa, phụ đề) | EPIC-009R | 🟡 | 🔵 Planned |
 | [EPIC-009T](incomplete/EPIC-009T_impl-qa-full.md) | Mốc 2b: cài đặt `qa` đầy đủ (dòng kiểm video, tờ ghép, lint) | EPIC-009R | 🟡 | 🔵 Planned |
 | [EPIC-009U](incomplete/EPIC-009U_impl-project.md) | Mốc 3: cài đặt `project`, gốc ghép nối, CLI, manifest, sổ tài nguyên | EPIC-009S, EPIC-009T | 🟡 | 🔵 Planned |
@@ -72,6 +72,7 @@ Ba giai đoạn: **Skeleton (X, Y, Z)** trước hết; rồi **thiết kế** (
 Giao diện đồ họa, tạo AI, đăng bài, thêm gói bên thứ ba và framework đồ họa khác (SPEC §5; mỗi cái là quyết định riêng của owner), C++ (D-067 §3 mục 5), việc chọn niche và làm video mới (thuộc EPIC-006).
 
 ## Notes (newest first)
+- **2026-11-12** — EPIC-009R xong: video 07 dựng lại bằng vidkit, báo cáo khả thi, rà soát độc lập. Việc kế tiếp: EPIC-009S (audio) và T (qa đầy đủ).
 - **2026-11-12** — EPIC-009Q xong: lint bật được, sổ tài sản, hai thiết kế. Việc kế tiếp: EPIC-009R (chuyển video 07, VK-30).
 - **2026-11-12** — EPIC-009P xong: 13 hiệu ứng có mã FX-nn, danh mục, ảnh vàng, clip mẫu được owner duyệt. Việc kế tiếp: EPIC-009Q (`assets`, `qa` tối thiểu).
 - **2026-11-12** — EPIC-009O xong: `scene`, `media`, `render` cài cùng thiết kế, đo tốc độ thật, D-076 và D-077. Việc kế tiếp: EPIC-009P (`fx`).
