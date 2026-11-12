@@ -5,6 +5,7 @@ from abc import ABC, abstractmethod
 
 from vidkit.core import Composition, Ctx, Frame
 
+from ..models.slots import PlacedLayer
 from .layer import Layer
 
 __all__ = ["Scene"]
@@ -14,7 +15,7 @@ class Scene(ABC):
     """A named set of layers on a composition.
 
     >>> sorted(Scene.__abstractmethods__)
-    ['composition', 'frame', 'layers', 'name']
+    ['composition', 'frame', 'layers', 'name', 'placed_layers']
     """
 
     @property
@@ -35,3 +36,7 @@ class Scene(ABC):
     @abstractmethod
     def frame(self, t: float, ctx: Ctx) -> Frame:
         """The frame at second `t`; same inputs give the same pixels, in any call order."""
+
+    @abstractmethod
+    def placed_layers(self) -> tuple[PlacedLayer, ...]:
+        """Every layer of the scene, and of the scenes inside it, with the frame where its scene starts; this is what `qa` reads."""

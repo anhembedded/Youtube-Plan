@@ -3,7 +3,7 @@ from __future__ import annotations
 
 from abc import ABC, abstractmethod
 
-from vidkit.core import Canvas, Ctx
+from vidkit.core import Canvas, Ctx, Rect, Span
 
 __all__ = ["Layer"]
 
@@ -40,6 +40,39 @@ class Layer(ABC):
     @abstractmethod
     def draw(self, canvas: Canvas, t: float, ctx: Ctx) -> None:
         """Draw onto `canvas` at second `t`; must not change any state shared between frames."""
+
+    @property
+    def known(self) -> bool:
+        """True when `moving`, `min_luma` and the other metadata can be trusted; a wrapped legacy function says False."""
+        return True
+
+    @property
+    def moving(self) -> bool:
+        """True when the layer changes with `t`; only meaningful when `known`."""
+        return False
+
+    @property
+    def min_luma(self) -> float | None:
+        """Lowest brightness (0..255) at the first and last frame of the layer, or None when it does not apply."""
+        return None
+
+    @property
+    def plane(self) -> str | None:
+        """Camera plane the layer belongs to, or None."""
+        return None
+
+    @property
+    def transitions(self) -> tuple[Span, ...]:
+        """Spans (scene time) where the layer is inside a valid transition."""
+        return ()
+
+    def bounds(self, t: float, ctx: Ctx) -> Rect | None:
+        """The pixels the layer's ink covers at `t`, or None when empty or unknown."""
+        return None
+
+    def protected_regions(self, t: float) -> tuple[Rect, ...]:
+        """Regions that text must not cover at `t`."""
+        return ()
 
     def active(self, t: float) -> bool:
         start, end = self.span

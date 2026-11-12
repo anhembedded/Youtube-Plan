@@ -1,6 +1,6 @@
 # EPIC-009O — Cài đặt `scene`, `media` và `render` theo thiết kế
 
-**Status:** 🔵 Backlog
+**Status:** 🟡 In progress
 **Source:** Owner, chat 2026-11-11: *"bạn tạo epic đã, chia từng task rồi mới làm, phải design từng module nha, các hợp đồng với từng module nữa"*
 **Risk:** 🟡 — đổi mã làm hình hay âm thanh lệch bản đang dùng; chặn bằng ảnh vàng và test hồi quy
 **Size:** L — mã, test bốn tầng và đo; chi tiết sau khi duyệt thiết kế
@@ -43,3 +43,6 @@ Làm theo thiết kế đã duyệt, test trước, bốn tầng, mỗi hợp đ
 
 ## 6. Verification
 Mỗi tiêu chí ở mục 3 được kiểm bằng cách đọc tài liệu đối chiếu SPEC (và chạy `check_docs.py`). Chưa làm: Not done.
+
+## Resume
+Bắt đầu 2026-11-12. **Nhóm 1 (`scene`) xong và đã đẩy:** `Slot`, `Join`, `PlacedLayer`, `SceneError`, `Transition`/`Crossfade`, `Scheduler` (`PerSceneRounding`, `CumulativeBoundary`), `SequentialScene`, `DissolveLayer`, `FnLayer`, siêu dữ liệu `Layer`, `placed_layers`; bốn tầng xanh (54 đơn vị, 99 mô-đun, 5 tích hợp, 5 hồi quy), `check_docs.py` xanh; `modules/scene.md` v0.3 có mục 7b nêu test đã có và chưa có. VK-10 ra khỏi `PENDING`. **Việc kế tiếp:** nhóm 2: `media` (`modules/media.md` mới, có sơ đồ Mermaid; `FfmpegEncoder` đã có ở skeleton, cần hợp đồng, đo cách đẩy khung, test), nhóm 3: `render` (`modules/render.md`: dựng một khung VK-02, dựng cảnh ra tệp, chất lượng nháp và cuối VK-32), rồi các test còn thiếu của `scene` (`Registry` VK-14, ca tích hợp hai cảnh có `Join`), rà soát độc lập cho M, N, O (D-070), Notes, đóng task.

@@ -85,6 +85,24 @@ class FakeLayer(Layer):
         canvas.composite(layer)
 
 
+class FlatLayer(Layer):
+    """Fills the whole canvas with one colour, or with a grey that encodes the scene time when `colour` is None (grey = round(t x 100))."""
+    kind = "image"
+    source = "fake"
+    text = ""
+
+    def __init__(self, colour=None, span=(0.0, 100.0)):
+        self._colour, self._span = colour, span
+
+    @property
+    def span(self):
+        return self._span
+
+    def draw(self, canvas: Canvas, t, ctx):
+        g = round(t * 100)
+        canvas.paste(Image.new("RGBA", canvas.size, (self._colour or (g, g, g)) + (255,)), (0, 0))
+
+
 def make_picture(w=400, h=300, backdrop=(143, 140, 142), rect=(100, 120, 300, 180), colour=(60, 70, 60)) -> Picture:
     img = Image.new("RGBA", (w, h), backdrop + (255,))
     ImageDraw.Draw(img).rectangle(rect, fill=colour + (255,))

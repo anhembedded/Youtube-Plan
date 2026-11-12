@@ -1,14 +1,19 @@
 import unittest
 
+from PIL import Image
+
 from tests.contracts import check_samples
 from tests.fakes.doubles import make_ctx, make_picture
 from vidkit.core import PillowCanvas
 from vidkit.fx import ImageLayer, SourceLineLayer, TextLayer
-from vidkit.scene import Layer
+from vidkit.core import PillowFrameBlender, SmoothStep
+from vidkit.scene import Crossfade, DissolveLayer, FnLayer, Layer
 
 SPAN = (0.0, 3.0)
 SAMPLES = {ImageLayer: lambda: ImageLayer(make_picture(), SPAN, "The Met"), TextLayer: lambda: TextLayer("Hello", SPAN),
-           SourceLineLayer: lambda: SourceLineLayer("The Met", SPAN)}
+           SourceLineLayer: lambda: SourceLineLayer("The Met", SPAN),
+           DissolveLayer: lambda: DissolveLayer(TextLayer("A", SPAN), TextLayer("B", SPAN), 0.5, 1.0, Crossfade(PillowFrameBlender()), SmoothStep()),
+           FnLayer: lambda: FnLayer(lambda t: Image.new("RGB", (270, 480), (30, 40, 50)), SPAN)}
 
 
 class TestEveryLayer(unittest.TestCase):
@@ -18,7 +23,8 @@ class TestEveryLayer(unittest.TestCase):
         ctx = make_ctx()
         for cls, layer in check_samples(self, Layer, SAMPLES):
             with self.subTest(cls.__name__):
-                self.assertIn(layer.kind, ("image", "text", "source_line"))
+                self.assertIn(layer.kind, ("image", "text", "source_line", "legacy", "transition"))
+                self.assertEqual(layer.known, layer.kind != "legacy")
                 self.assertLess(layer.span[0], layer.span[1])
                 if layer.kind == "image":
                     self.assertTrue(layer.source)

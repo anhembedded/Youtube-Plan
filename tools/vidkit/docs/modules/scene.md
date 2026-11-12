@@ -1,6 +1,6 @@
 # vidkit — Thiết kế mô-đun `scene`
 
-**Trạng thái:** v0.2 (tài liệu sống theo D-075), đã sửa theo lượt rà soát độc lập thứ nhất (§10); sẽ cập nhật cùng mã ở EPIC-009O. **Kiến trúc:** `tools/vidkit/docs/SAD.md` §4. **Quy tắc mã:** `.agents/rules/vidkit-code-rules.md`. **Hợp đồng chung:** `tools/vidkit/docs/CONTRACTS.md` (mọi quy ước ở đó áp dụng, nhất là §1.1 mô hình thời gian). **Thiết kế `core`:** `tools/vidkit/docs/modules/core.md`.
+**Trạng thái:** v0.3 (tài liệu sống theo D-075): nhóm cài đặt 1 của EPIC-009O xong (kiểu `Slot`, `Join`, `PlacedLayer`, `SceneError`; `Transition`, `Crossfade`, `Scheduler` hai cài đặt, `SequentialScene`, `DissolveLayer`, `FnLayer`, siêu dữ liệu `Layer`, `placed_layers`); chưa có: đăng ký lớp qua `Registry` (VK-14), `Layer.span` kiểu `Span` (vẫn là bộ đôi số thực), ca so với `render_lib.py` cũ, test tích hợp. **Kiến trúc:** `tools/vidkit/docs/SAD.md` §4. **Quy tắc mã:** `.agents/rules/vidkit-code-rules.md`. **Hợp đồng chung:** `tools/vidkit/docs/CONTRACTS.md` (mọi quy ước ở đó áp dụng, nhất là §1.1 mô hình thời gian). **Thiết kế `core`:** `tools/vidkit/docs/modules/core.md`.
 
 ## At a glance
 - **Việc của mô-đun:** mô hình dòng thời gian: lớp (`Layer`) có thời gian và siêu dữ liệu cho lint; cảnh (`Scene`) là khung hình như hàm thuần của thời gian; chuỗi cảnh nối tiếp (`SequentialScene`) với độ lệch bằng số khung nguyên; chuyển cảnh (`Transition`) dùng **trong một cảnh** (`DissolveLayer`, đúng cách mã cũ dùng `crossfade`) và **giữa hai cảnh** (`Join`, tính năng mới); lịch cảnh từ mốc phụ đề (`Scheduler`); cầu nối cho mã cũ (`FnLayer`).
@@ -83,10 +83,10 @@ Quy ước chung ở CONTRACTS. **Hiện có** nghĩa là skeleton đã có mã;
 ### 3.1. Kiểu dữ liệu
 | Tên | Gồm | Đơn vị | Bất biến, lỗi | Trạng thái |
 | :--- | :--- | :--- | :--- | :--- |
-| `Slot` | `start`, `frames` | khung nguyên toàn video | `start >= 0`, `frames >= 1`; vi phạm: `SceneError` | đích |
-| `Part` | `scene`, `offset` | `offset` khung nguyên toàn video | **chỉ do `SequentialScene` suy ra** từ `Slot.start`, không do người gọi đặt; cỡ và `fps` của `scene.composition` bằng của chuỗi, vi phạm: `SceneError` | đích |
-| `Join` | `frames`, `transition` | số khung nguyên | `frames >= 0`; **`frames = 0` là cắt cứng** (cách video 07 đang nối cảnh); `frames >= 1` cần `transition` | đích |
-| `PlacedLayer` | `layer`, `offset`, `scene_name` | khung nguyên | `offset` là độ lệch của cảnh chứa lớp trong video | đích |
+| `Slot` | `start`, `frames` | khung nguyên toàn video | `start >= 0`, `frames >= 1`; vi phạm: `SceneError` | đã cài (EPIC-009O) |
+| `Part` | `scene`, `offset` | `offset` khung nguyên toàn video | **chỉ do `SequentialScene` suy ra** từ `Slot.start`, không do người gọi đặt; cỡ và `fps` của `scene.composition` bằng của chuỗi, vi phạm: `SceneError` | đã cài (EPIC-009O) |
+| `Join` | `frames`, `transition` | số khung nguyên | `frames >= 0`; **`frames = 0` là cắt cứng** (cách video 07 đang nối cảnh); `frames >= 1` cần `transition` | đã cài (EPIC-009O) |
+| `PlacedLayer` | `layer`, `offset`, `scene_name` | khung nguyên | `offset` là độ lệch của cảnh chứa lớp trong video | đã cài (EPIC-009O) |
 
 ### 3.2. Cổng do `scene` khai báo
 | Cổng | Phương thức | Tiền và hậu điều kiện | Lỗi |
@@ -100,25 +100,25 @@ Quy ước chung ở CONTRACTS. **Hiện có** nghĩa là skeleton đã có mã;
 | Thành phần | Hợp đồng | Đơn vị, kiểu | Trạng thái |
 | :--- | :--- | :--- | :--- |
 | `kind` | `image`, `text`, `source_line`, `legacy` (chỉ `FnLayer`), `transition` (chỉ `DissolveLayer`) | chuỗi | `image`, `text`, `source_line` hiện có |
-| `span` | khoảng hiện của lớp, nửa mở | `Span` (thời gian cảnh); skeleton còn bộ đôi số thực | đích |
+| `span` | khoảng hiện của lớp, nửa mở | `Span` (thời gian cảnh); skeleton còn bộ đôi số thực | đã cài (EPIC-009O) |
 | `source` | bắt buộc là chuỗi; rỗng khi `kind` khác `image`; ở lớp `image`, rỗng là một phát hiện lint, không phải vi phạm hợp đồng | chuỗi | hiện có |
 | `text` | chuỗi lớp hiển thị; rỗng khi `kind` là `image`, `legacy`, `transition` | chuỗi | hiện có |
 | `draw(canvas, t, ctx)` | `t` trong `span`; không đổi trạng thái dùng chung (**trừ `FnLayer`**, xem 4.6) | giây thời gian cảnh | hiện có |
-| `bounds(t, ctx)` | `Rect` mực của lớp chiếm trên khung, hoặc `None` khi trống | điểm ảnh | đích |
-| `known` | `bool`: siêu dữ liệu đáng tin; `False` ở `FnLayer` | — | đích |
-| `moving` | `bool`: có chuyển động theo `t`; chỉ có nghĩa khi `known` | — | đích |
-| `min_luma` | `float` 0..255 hoặc `None`: độ sáng thấp nhất ở khung đầu và cuối | mức xám | đích |
-| `protected_regions(t)` | danh sách `Rect` mà chữ không được đè | điểm ảnh, tọa độ khung | đích |
-| `plane` | định danh mặt phẳng camera hoặc `None` | chuỗi | đích |
-| `transitions` | các `Span` (thời gian cảnh) mà lớp đang trong một chuyển cảnh hợp lệ; rỗng khi không có; `qa` dùng thay cờ `_CTX['transition']` của `orient` cũ | `tuple[Span, ...]` | đích |
+| `bounds(t, ctx)` | `Rect` mực của lớp chiếm trên khung, hoặc `None` khi trống | điểm ảnh | đã cài (EPIC-009O) |
+| `known` | `bool`: siêu dữ liệu đáng tin; `False` ở `FnLayer` | — | đã cài (EPIC-009O) |
+| `moving` | `bool`: có chuyển động theo `t`; chỉ có nghĩa khi `known` | — | đã cài (EPIC-009O) |
+| `min_luma` | `float` 0..255 hoặc `None`: độ sáng thấp nhất ở khung đầu và cuối | mức xám | đã cài (EPIC-009O) |
+| `protected_regions(t)` | danh sách `Rect` mà chữ không được đè | điểm ảnh, tọa độ khung | đã cài (EPIC-009O) |
+| `plane` | định danh mặt phẳng camera hoặc `None` | chuỗi | đã cài (EPIC-009O) |
+| `transitions` | các `Span` (thời gian cảnh) mà lớp đang trong một chuyển cảnh hợp lệ; rỗng khi không có; `qa` dùng thay cờ `_CTX['transition']` của `orient` cũ | `tuple[Span, ...]` | đã cài (EPIC-009O) |
 
 ### 3.3. Lớp cài đặt
 | Tên | Ký hiệu | Tiền và hậu điều kiện | Lỗi |
 | :--- | :--- | :--- | :--- |
 | `LayeredScene` (hiện có; `placed_layers` đích) | `LayeredScene(name, composition, layers)` | vẽ các lớp có `active(t)` từ dưới lên trên mặt đục màu nền của `Theme`; không trạng thái giữa các lần gọi; `placed_layers()` trả lớp với độ lệch 0 | — |
-| `SequentialScene` (đích) | `SequentialScene(name, composition, scenes, slots, joins, easing)` | `scenes[k]` đặt tại `slots[k].start` (độ lệch **suy ra**, bằng số khung nguyên); `joins[k]` nối `scenes[k]` với `scenes[k + 1]` (một phần tử cho mỗi cặp liền kề); **cảnh `k` kéo dài quá khe của nó thêm `joins[k].frames` khung**, nên thời gian cục bộ trong cảnh không đổi và mốc giọng vẫn đúng; tổng độ dài bằng hết khe cuối; bất biến `joins[k−1].frames + joins[k].frames <= số khung của cảnh k` (không chồng ba cảnh); `frame(t)`: `i = round(t · fps)`, chọn cảnh theo số nguyên, thời gian cảnh là `time_of(i − offset)`; trong phần chồng `u = clamp(easing.value(j / n), 0, 1)` với `j` là chỉ số khung từ 0 và `n = joins[k].frames`; `layers` rỗng, `placed_layers()` trả lớp của mọi cảnh kèm độ lệch | `SceneError` |
+| `SequentialScene` (đã cài) | `SequentialScene(name, composition, scenes, slots, joins, easing)` | `scenes[k]` đặt tại `slots[k].start` (độ lệch **suy ra**, bằng số khung nguyên); `joins[k]` nối `scenes[k]` với `scenes[k + 1]` (một phần tử cho mỗi cặp liền kề); **cảnh `k` kéo dài quá khe của nó thêm `joins[k].frames` khung**, nên thời gian cục bộ trong cảnh không đổi và mốc giọng vẫn đúng; tổng độ dài bằng hết khe cuối; bất biến `joins[k−1].frames + joins[k].frames <= số khung của cảnh k` (không chồng ba cảnh); `frame(t)`: `i = round(t · fps)`, chọn cảnh theo số nguyên, thời gian cảnh là `time_of(i − offset)`; trong phần chồng `u = clamp(easing.value(j / n), 0, 1)` với `j` là chỉ số khung từ 0 và `n = joins[k].frames`; `layers` rỗng, `placed_layers()` trả lớp của mọi cảnh kèm độ lệch | `SceneError` |
 | `Crossfade` | `Crossfade(blender)` | trộn từng kênh theo `u` bằng `FrameBlender` của `core` (đích, xem core.md; `scene` không nhập Pillow trực tiếp) | `ValueError` |
-| `DissolveLayer` (đích) | `DissolveLayer(layer_a, layer_b, start, duration, transition, easing)` | **cả hai lớp con vẽ cùng thời gian cảnh `t`** (đúng cách mã cũ dùng `crossfade`); trước `start`: chỉ `layer_a`; trong `[start, start + duration)`: `transition.blend(a, b, u)` với `u = clamp(easing.value((t − start) / duration), 0, 1)` liên tục theo `t`, **không lượng tử hóa** (`start` có thể lệch lưới như `t_l − 0,4` của mã cũ); từ `start + duration`: chỉ `layer_b`; `kind = "transition"`, `known` và `moving` là `or` của hai lớp con, `transitions = (Span(start, start + duration),)` | `SceneError` khi `duration <= 0` |
+| `DissolveLayer` (đã cài) | `DissolveLayer(layer_a, layer_b, start, duration, transition, easing)` | **cả hai lớp con vẽ cùng thời gian cảnh `t`** (đúng cách mã cũ dùng `crossfade`); trước `start`: chỉ `layer_a`; trong `[start, start + duration)`: `transition.blend(a, b, u)` với `u = clamp(easing.value((t − start) / duration), 0, 1)` liên tục theo `t`, **không lượng tử hóa** (`start` có thể lệch lưới như `t_l − 0,4` của mã cũ); từ `start + duration`: chỉ `layer_b`; `kind = "transition"`, `known` và `moving` là `or` của hai lớp con, `transitions = (Span(start, start + duration),)` | `SceneError` khi `duration <= 0` |
 | `PerSceneRounding` | `schedule` | độ dài cảnh là `round((biên_{k+1} − biên_k) · fps)`, `start` là tổng các độ dài trước; **đúng phép của `run` cũ**, nên có thể trôi so với giọng tới nửa khung mỗi cảnh | `SceneError` |
 | `CumulativeBoundary` | `schedule` | mỗi biên làm tròn một lần; độ dài là hiệu hai biên đã làm tròn; **tổng đúng `round(biên_cuối · fps)`, không trôi**. Giữ làm cổng thứ hai vì tiêu chí đồng bộ với giọng; dùng khi EPIC-009R so xong | `SceneError` |
 | `FnLayer` | `FnLayer(fn, span)` | bọc `fn(t) -> ảnh` của mã cũ; `kind = "legacy"`, `known = False`, `draw` dán `fn(t)` đã chuyển RGB bằng `Canvas.paste(image, (0, 0))`; `fn` chỉ được trả ảnh cùng cỡ canvas | `ValueError` khi khác cỡ |
@@ -132,7 +132,7 @@ Quy ước chung ở CONTRACTS. **Hiện có** nghĩa là skeleton đã có mã;
 ## 5. Hành vi và thuật toán
 1. **Lớp và cảnh.** `LayeredScene.frame` tạo mặt đục, gọi `draw` của từng lớp có `active(t)` từ dưới lên. Lớp ảnh phủ cả khung phải đứng dưới cùng; `qa` kiểm.
 2. **Chuyển cảnh trong một cảnh (`DissolveLayer`).** Mã cũ gọi `crossfade(fn_a, fn_b, t, t0, dur)` bên trong hàm cảnh, mọi chỗ (cảnh 1 đến 6 và 8 của video 07), với `u = ease((t − t0)/dur)` theo `t` liên tục và `t0` lấy từ giọng (lệch lưới). `DissolveLayer` giữ đúng cách đó, nên `u` bằng nhau ở mọi khung khi `Easing` là `SmoothStep` (đã so số với mã cũ: giống nhau chừng nào `t0` và `dur` cho cùng phép so `t >= t0 + dur`; mã cũ có chỗ sai lệch dấu phẩy động ở khung ngay sau phần chồng với `t0 = 0,9; dur = 0,8` và `t0 = 5,7; dur = 0,9`, nơi khung đó vẫn còn trộn với `u` gần 1; `DissolveLayer` dùng `t < start + duration` chặt nên khung đó là lớp B hẳn, một khác biệt nhỏ có chủ ý, ghi vào dung sai VK-30).
-3. **Chuyển cảnh giữa hai cảnh (`Join`).** Video 07 nối cảnh bằng cắt cứng (`ffmpeg concat`), nên `Join` với `frames >= 1` là **tính năng mới, chưa có người dùng cũ**; mặc định của mốc 1 là `Join(0)` (cắt cứng). Phần chồng dùng số khung nguyên `j / n`: khác công thức liên tục của `DissolveLayer`, vì độ lệch giữa hai cảnh là số khung nguyên (CONTRACTS §1.1 điểm 4).
+3. **Chuyển cảnh giữa hai cảnh (`Join`).** Video 07 nối cảnh bằng cắt cứng (`ffmpeg concat`), nên `Join` với `frames >= 1` là **tính năng mới, chưa có người dùng cũ**; mặc định của mốc 1 là `Join(0)` (cắt cứng). Phần chồng dùng số khung nguyên: với `n` khung chồng, khung thứ `j` (đếm từ 0 tính từ khung đầu của cảnh sau) có `u = ease(j / n)` kẹp vào 0..1, nên khung đầu của phần chồng vẫn là cảnh trước hoàn toàn và khung ngay sau phần chồng là cảnh sau hoàn toàn: khác công thức liên tục của `DissolveLayer`, vì độ lệch giữa hai cảnh là số khung nguyên (CONTRACTS §1.1 điểm 4).
 4. **Lịch cảnh từ mốc phụ đề (VK-10).** `audio` đưa biên cảnh theo thời gian video (số thực); `Scheduler` đổi thành `Slot`. **M1 dùng `PerSceneRounding`** để khớp từng khung với bản 2026-11-11; chuyển sang `CumulativeBoundary` là quyết định riêng sau khi so. **Hai điều ngầm của mã cũ phải nhập vào dữ liệu đầu vào, không nằm ở `Scheduler`:** (a) `tail` (giây thêm cho thẻ cuối, D-033): mã cũ làm tròn hai lần, `round((round(d·fps)/fps + tail) · fps)`; thiết kế này cộng `tail` vào biên cuối rồi làm tròn một lần, hai cách cho cùng kết quả khi `tail · fps` là số nguyên (tail 2, 2,5, 3, 4: 0 lệch trong 20000 thử) và lệch 1 khung khi không (tail 3,3333: 15 trên 20000); (b) `align` của mã cũ đặt biên cuối của cảnh cuối ở `cue_cuối.end + 0,6` giây, một hằng số ngầm ảnh hưởng VK-30; `audio` (EPIC-009S) ghi nó thành tham số rõ.
 5. **Cảnh nối tiếp và lint.** `SequentialScene.layers` là `()` có chủ ý; mọi bên đọc lớp (đặc biệt `qa`: nguồn ở lớp ảnh VK-16, vùng bảo vệ, siêu dữ liệu chuyển động) phải gọi `placed_layers()` để thấy lớp của mọi cảnh kèm độ lệch; `SourceLineRule` hiện đọc `layers` nên sẽ **không thấy gì ở cảnh nối tiếp**, và EPIC-009T sửa nó dùng `placed_layers()` (test `test_lint_reports_a_finding_inside_a_part_of_a_sequence`). Chuyển cảnh hợp lệ cho kiểm AX-12 lấy từ `Layer.transitions` và từ `Join` của cảnh nối tiếp.
 6. **`FnLayer` và mã cũ.** Hàm cảnh cũ dựa vào trạng thái toàn cục của `render_lib.py` (`_frame_start`, `_CTX`, `_PROT`, `orient`), nên `FnLayer` **không** thuần: bộ test hợp đồng `LayerContract` được mở rộng cho loại `legacy` và bỏ kiểm tính thuần ở loại đó. Lớp ảnh bên trong `FnLayer` vô hình với `SourceLineRule`; `qa` (EPIC-009T) phải có một quy tắc tạo `Finding` mức `warning` cho mọi lớp có `known = False`, và ở mốc 1 dòng nguồn của video 07 vẫn do mã cũ vẽ. Ở mốc 1, `crossfade` của `render_lib.py` còn nằm trong các hàm cảnh bọc bởi `FnLayer`; nó chỉ hết cần khi `fx` thay các hàm cảnh bằng lớp thật.
@@ -190,6 +190,9 @@ Tiêu chí: **Unit** chỉ cho toán thuần không dùng Pillow (lịch, độ 
 | `Clip` (đọc clip có sẵn từng khung qua ffmpeg) | không ở `scene`: nguồn khung cho lớp thuộc `media` (đọc) và `assets` (tệp), quyết ở EPIC-009O và EPIC-009Q | Đọc một lần; `sys.exit` khi hỏng thành `VidkitError` |
 | `at`, `marks`, `sentences`, `read_voice`, `align`, `_cue_chunks`, `subs` | không ở `scene`: `audio` (EPIC-009S) cho biên cảnh, phụ đề và `Cue` | Mốc theo thời gian thật của câu |
 | `rgba(im)` | không cần: khung của vidkit luôn là RGBA đục | — |
+
+### 7b. Trạng thái test (nhóm 1, 2026-11-12)
+Đã có: `SchedulerContract` trên hai bộ lập lịch, `test_per_scene_rounding_reproduces_the_old_run_lengths` (độ dài mẫu, chưa phải bản dựng 2026-11-11), `test_cumulative_boundary_*`, `test_slot_and_join_reject_unusable_values`, `test_layer_active_is_half_open_at_start_and_end`, toàn bộ ca của `SequentialScene` (ngoại trừ `test_part_offsets_come_from_slots`, đã gộp vào `test_placed_layers_carry_the_offset`), `DissolveLayer` (bốn ca và ca `duration <= 0`), `FnLayer` (hai ca), `test_transition_contract_for_crossfade`, `test_every_layer_satisfies_the_contract` (thêm `DissolveLayer`, `FnLayer`). Chưa có: `test_crossfade_golden_frame_at_half`, `test_a_new_layer_can_be_added_without_editing_scene`, `SceneContract` tách riêng, `test_fnlayer_frame_equals_the_closure_frame` và hai ca hồi quy so với mã cũ (EPIC-009R), ca tích hợp hai cảnh có `Join`.
 
 ## 10. Điều còn mở và tiếp theo
 | Câu hỏi | Quyết ở | Ghi chú |

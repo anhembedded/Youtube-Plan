@@ -5,6 +5,7 @@ from vidkit.core import Composition, Ctx, Frame, PillowCanvas
 
 from ..contracts.layer import Layer
 from ..contracts.scene import Scene
+from ..models.slots import PlacedLayer
 
 __all__ = ["LayeredScene"]
 
@@ -39,3 +40,6 @@ class LayeredScene(Scene):
             if layer.active(t):
                 layer.draw(canvas, t, ctx)
         return canvas.image
+
+    def placed_layers(self) -> tuple[PlacedLayer, ...]:
+        return tuple(PlacedLayer(layer, 0, self._name) for layer in self._layers)
