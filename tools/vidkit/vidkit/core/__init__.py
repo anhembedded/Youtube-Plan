@@ -1,15 +1,27 @@
 """core: maths and drawing that know nothing about video (SAD section 4). Other modules import only from here (code rules 1c)."""
 from .contracts.canvas import Canvas
+from .contracts.easing import Easing
 from .contracts.fonts import FontSource
+from .contracts.frame_blender import FrameBlender
+from .contracts.interpolator import Interpolator
+from .contracts.registry import Registry
 from .contracts.reporter import Reporter
 from .contracts.text import TextRenderer
 from .contracts.transform import Transform
 from .impl.affine import Affine
+from .impl.dict_registry import DictRegistry
+from .impl.easings import LinearEasing, SmoothStep, SpringEasing
+from .impl.linear_interpolator import LinearInterpolator
 from .impl.pillow_canvas import PillowCanvas
+from .impl.pillow_frame_blender import PillowFrameBlender
 from .impl.pillow_text import PillowTextRenderer
 from .models.ctx import Ctx
 from .models.errors import VidkitError
+from .models.camera import CameraBox, CameraKey, Crop, CropKey
+from .models.rect import Rect
+from .models.span import Span
+from .models.text import TextShadow, TextStyle
 from .models.types import Colour, Composition, Frame, MediaFacts, Picture, Theme
 
-__all__ = ["Affine", "Canvas", "Colour", "Composition", "Ctx", "FontSource", "Frame", "MediaFacts", "Picture", "PillowCanvas",
+__all__ = ["Affine", "DictRegistry", "Easing", "FrameBlender", "Interpolator", "LinearEasing", "LinearInterpolator", "PillowFrameBlender", "Registry", "SmoothStep", "SpringEasing", "CameraBox", "CameraKey", "Canvas", "Crop", "CropKey", "Rect", "Span", "TextShadow", "TextStyle", "Colour", "Composition", "Ctx", "FontSource", "Frame", "MediaFacts", "Picture", "PillowCanvas",
            "PillowTextRenderer", "Reporter", "TextRenderer", "Theme", "Transform", "VidkitError"]

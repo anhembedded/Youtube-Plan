@@ -10,7 +10,7 @@ MAX_FUNCTION_LINES = 40     # set at M0 from the measured code (longest function
 
 # VK-49: the only classes that may be concrete-only, keyed `module.Class`. Adding to this list needs the owner (D-072).
 DATA_ALLOWLIST = {
-    "core.Composition": "immutable value", "core.Picture": "immutable value", "core.Theme": "immutable value",
+    "core.Composition": "immutable value", "core.Span": "immutable value", "core.Rect": "immutable value", "core.CameraBox": "immutable value", "core.CameraKey": "immutable value", "core.Crop": "immutable value", "core.CropKey": "immutable value", "core.TextShadow": "immutable value", "core.TextStyle": "immutable value", "core.Picture": "immutable value", "core.Theme": "immutable value",
     "core.MediaFacts": "immutable value", "core.Ctx": "immutable value", "niche.NicheProfile": "immutable value with one pure conversion (to_theme), no behaviour that could vary",
     "niche.SingleObjectRequest": "immutable value", "project.BuildRequest": "immutable value", "project.BuildResult": "immutable value",
     "project.Dependencies": "immutable value", "qa.Finding": "immutable value",

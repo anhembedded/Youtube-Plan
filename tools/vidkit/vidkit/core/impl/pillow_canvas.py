@@ -16,6 +16,9 @@ class PillowCanvas(Canvas):
     >>> c.composite(Image.new("RGBA", (4, 4), (255, 255, 255, 128)))
     >>> c.image.getpixel((0, 0))
     (133, 138, 143, 255)
+    >>> c.paste(Image.new("RGB", (2, 2), (1, 2, 3)), (1, 1))
+    >>> c.image.getpixel((1, 1))
+    (1, 2, 3, 255)
     """
 
     def __init__(self, size: tuple[int, int], background: Colour = (0, 0, 0)) -> None:
@@ -39,3 +42,8 @@ class PillowCanvas(Canvas):
             layer = layer.copy()
             layer.putalpha(layer.getchannel("A").point(lambda v: round(v * max(0.0, opacity))))
         self._image.alpha_composite(layer)
+
+    def paste(self, image: Image.Image, origin: tuple[int, int]) -> None:
+        if not all(isinstance(v, int) for v in origin):
+            raise ValueError("paste needs an integer origin: a float would be rounded and break sub-pixel exactness")
+        self._image.paste(image.convert("RGBA"), origin)

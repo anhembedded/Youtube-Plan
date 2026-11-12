@@ -74,7 +74,8 @@ class TestDependencies(unittest.TestCase):
                     names = [t.id for t in targets if isinstance(t, ast.Name)]
                     if "__all__" in names:
                         continue
-                    bad = isinstance(node.value, (ast.List, ast.Dict, ast.Set, ast.ListComp, ast.DictComp, ast.SetComp, ast.Call))
+                    is_typevar = isinstance(node.value, ast.Call) and getattr(node.value.func, "id", "") == "TypeVar"   # a type variable is not state
+                    bad = not is_typevar and isinstance(node.value, (ast.List, ast.Dict, ast.Set, ast.ListComp, ast.DictComp, ast.SetComp, ast.Call))
                     self.assertFalse(bad, f"{path}: module-level state or instance {names}")
 
     def test_pure_modules_do_no_input_or_output(self):

@@ -7,6 +7,7 @@ from dataclasses import dataclass
 from PIL import Image
 
 from ..contracts.transform import Transform
+from ..models.rect import Rect
 
 __all__ = ["Affine"]
 
@@ -37,6 +38,27 @@ class Affine(Transform):
         """Scale by `sx`, `sy` (default `sx`) about the point `cx`, `cy`."""
         sy = sx if sy is None else sy
         return Affine(sx, 0, cx - sx * cx, 0, sy, cy - sy * cy)
+
+    @staticmethod
+    def rotate(degrees: float, cx: float = 0.0, cy: float = 0.0) -> "Affine":
+        """Turn by `degrees` about the point `cx`, `cy` (counter-clockwise on screen, where y points down).
+
+        >>> p = Affine.rotate(90).apply_point(1, 0)
+        >>> (round(p[0], 9), round(p[1], 9))
+        (0.0, -1.0)
+        """
+        r = math.radians(degrees); c, s = math.cos(r), math.sin(r)
+        return Affine(c, s, cx - c * cx - s * cy, -s, c, cy + s * cx - c * cy)
+
+    def map_rect(self, rect: Rect) -> Rect:
+        """The bounding box of the four mapped corners.
+
+        >>> Affine.scale(2).map_rect(Rect(1, 1, 2, 3))
+        Rect(x0=2.0, y0=2.0, x1=4.0, y1=6.0)
+        """
+        pts = [self.apply_point(x, y) for x in (rect.x0, rect.x1) for y in (rect.y0, rect.y1)]
+        xs, ys = [p[0] for p in pts], [p[1] for p in pts]
+        return Rect(min(xs), min(ys), max(xs), max(ys))
 
     def then(self, other: "Affine") -> "Affine":
         """Apply `self` first, then `other`."""

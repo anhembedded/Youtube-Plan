@@ -1,6 +1,6 @@
 # EPIC-009N — Cài đặt `core` theo thiết kế, test bốn tầng
 
-**Status:** 🔵 Backlog
+**Status:** 🟡 In progress
 **Source:** Owner, chat 2026-11-11: *"bạn tạo epic đã, chia từng task rồi mới làm, phải design từng module nha, các hợp đồng với từng module nữa"*
 **Risk:** 🟡 — đổi mã làm hình hay âm thanh lệch bản đang dùng; chặn bằng ảnh vàng và test hồi quy
 **Size:** L — mã, test bốn tầng và đo; chi tiết sau khi duyệt thiết kế
@@ -42,3 +42,6 @@ Làm theo thiết kế đã duyệt, test trước, bốn tầng, mỗi hợp đ
 
 ## 6. Verification
 Mỗi tiêu chí ở mục 3 được kiểm bằng cách đọc tài liệu đối chiếu SPEC (và chạy `check_docs.py`). Chưa làm: Not done.
+
+## Resume
+Bắt đầu 2026-11-12 (D-075: mã và thiết kế `modules/core.md` cùng lúc; skill `develop-vidkit`). Thứ tự: kiểu dữ liệu (`Span`, `Rect`, camera, chữ), easing và nội suy, `Affine` (xoay, `map_rect`), `Canvas.paste`, `FrameBlender`, `Registry`, camera (`FocusCropPlanner`, `FixedPointCropPath`, `ImageCamera`, `PlannedCameraFactory`), `PaddedLanczosSampler`, chữ (`TextStyle`, `wrap`, `measure`, `render_lines`). Mỗi nhóm: test đỏ, mã, bốn tầng xanh, cập nhật `core.md`. Nhóm đã xong: chưa có.

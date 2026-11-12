@@ -14,7 +14,7 @@ class Canvas(ABC):
     """An opaque RGBA surface; compositing onto it never leaves a hole.
 
     >>> sorted(Canvas.__abstractmethods__)
-    ['composite', 'fill', 'image', 'size']
+    ['composite', 'fill', 'image', 'paste', 'size']
     """
 
     @property
@@ -34,3 +34,7 @@ class Canvas(ABC):
     @abstractmethod
     def composite(self, layer: Image.Image, opacity: float = 1.0) -> None:
         """Alpha-composite a same-size RGBA layer on top, scaling its alpha by `opacity`."""
+
+    @abstractmethod
+    def paste(self, image: Image.Image, origin: tuple[int, int]) -> None:
+        """Replace the region at `origin` (a pair of integers) with an opaque image that may be smaller than the canvas; what falls outside is cut off."""

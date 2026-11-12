@@ -5,6 +5,8 @@ from abc import ABC, abstractmethod
 
 from PIL import Image
 
+from ..models.rect import Rect
+
 __all__ = ["Transform"]
 
 
@@ -12,12 +14,16 @@ class Transform(ABC):
     """A map from source pixels to frame pixels that can resample an image.
 
     >>> sorted(Transform.__abstractmethods__)
-    ['apply_point', 'inverse', 'warp']
+    ['apply_point', 'inverse', 'map_rect', 'warp']
     """
 
     @abstractmethod
     def apply_point(self, x: float, y: float) -> tuple[float, float]:
         """Map one point; no rounding."""
+
+    @abstractmethod
+    def map_rect(self, rect: Rect) -> Rect:
+        """The bounding box of the four mapped corners."""
 
     @abstractmethod
     def inverse(self) -> "Transform":
