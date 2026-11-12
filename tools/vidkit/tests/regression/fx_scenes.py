@@ -1,0 +1,76 @@
+"""The scene behind each golden frame of an effect (VK-13): small, deterministic, built only from the fakes and the kit's own classes.
+
+Run `python3 -m tests.regression.fx_scenes` from tools/vidkit to rewrite the golden files after a change that is meant to alter an effect; the reason
+goes into tests/regression/golden/GOLDEN.md in the same commit (VK-29).
+"""
+from __future__ import annotations
+
+from pathlib import Path
+
+from PIL import Image
+
+from tests.fakes.doubles import make_ctx, make_picture
+from vidkit.core import (CameraBox, CameraKey, FocusCropPlanner, PaddedLanczosSampler, PillowCanvas, PillowFrameBlender, PlannedCameraFactory, SmoothStep)
+from vidkit.fx import (ImageLayer, InfoCard, Loupe, MapJourney, MicroPush, PanTiltReveal, QuestionCard, ScaleBracket, SoftOpen, SplitCompare, Spotlight,
+                       TwoLayerCard, Wipe)
+from vidkit.scene import Crossfade
+
+GOLDEN = Path(__file__).parent / "golden" / "fx"
+SIZE, SPAN = (270, 480), (0.0, 4.0)
+PIC, OTHER = make_picture(), make_picture(rect=(250, 60, 380, 200), colour=(200, 40, 40))
+CAM = PlannedCameraFactory(FocusCropPlanner(0.5, SIZE[1]), SmoothStep()).build(
+    [CameraKey(0.0, CameraBox(200, 150, 300)), CameraKey(4.0, CameraBox(230, 150, 200))], PIC.image.size, SIZE)
+BOX = (120, 120, 280, 180)
+T = 2.0
+
+
+def sampler() -> PaddedLanczosSampler:
+    return PaddedLanczosSampler()
+
+
+def base():
+    return PanTiltReveal(PIC, CAM, sampler(), "The Met", SPAN)
+
+
+def frame_of(*layers, t: float = T) -> Image.Image:
+    canvas = PillowCanvas(SIZE, (18, 22, 26))
+    ctx = make_ctx()
+    for layer in layers:
+        layer.draw(canvas, t, ctx)
+    return canvas.image.convert("RGB")
+
+
+def blended(transition, u: float = 0.5) -> Image.Image:
+    a, b = frame_of(ImageLayer(PIC, SPAN, "x", MicroPush(0.0))), frame_of(ImageLayer(OTHER, SPAN, "x", MicroPush(0.0)))
+    return transition.blend(a.convert("RGBA"), b.convert("RGBA"), u).convert("RGB")
+
+
+def cases() -> dict[str, tuple]:
+    """`FX-nn -> (frame with the effect, the same frame without it)`; both are built on demand so a golden cannot hide a missing effect."""
+    plain = ImageLayer(PIC, SPAN, "x", MicroPush(0.0))
+    return {
+        "FX-01": (frame_of(ImageLayer(PIC, SPAN, "x", MicroPush(0.06))), frame_of(plain)),
+        "FX-02": (frame_of(base()), frame_of(plain)),
+        "FX-03": (frame_of(base(), Spotlight(CAM, BOX, SPAN)), frame_of(base())),
+        "FX-04": (frame_of(base(), ScaleBracket(CAM, BOX, "26.8 cm", SPAN)), frame_of(base())),
+        "FX-05": (frame_of(base(), Loupe(PIC, CAM, sampler(), BOX, SPAN)), frame_of(base())),
+        "FX-06": (frame_of(SplitCompare(PIC, OTHER, BOX, (250, 60, 380, 200), sampler(), "A | B", SPAN)), frame_of(base())),
+        "FX-07": (frame_of(base(), InfoCard(["Thanh Hoa", "2,000 BCE"], SPAN)), frame_of(base())),
+        "FX-08": (frame_of(base(), MapJourney(CAM, [(100, 100), (300, 200), (350, 80)], SPAN, draw_seconds=2.0)), frame_of(base())),
+        "FX-09": (frame_of(base(), QuestionCard(["Why was it buried?"], SPAN)), frame_of(base())),
+        "FX-10": (frame_of(base(), TwoLayerCard(["Short sword", "The Met"], SPAN)), frame_of(base())),
+        "FX-11": (blended(Crossfade(PillowFrameBlender())), blended(Crossfade(PillowFrameBlender()), 0.0)),
+        "FX-12": (blended(SoftOpen(PillowFrameBlender()), 0.4), blended(SoftOpen(PillowFrameBlender()), 0.0)),
+        "FX-13": (blended(Wipe()), blended(Wipe(), 0.0)),
+    }
+
+
+def update() -> None:
+    GOLDEN.mkdir(parents=True, exist_ok=True)
+    for fx_id, (frame, _) in cases().items():
+        frame.save(GOLDEN / f"{fx_id}.png")
+        print("wrote", GOLDEN / f"{fx_id}.png")
+
+
+if __name__ == "__main__":
+    update()

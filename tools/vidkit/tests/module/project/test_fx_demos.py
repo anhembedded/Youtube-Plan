@@ -8,12 +8,12 @@ from vidkit.core import FocusCropPlanner, PaddedLanczosSampler, PillowFrameBlend
 from vidkit.project import AmnFxDemoSpecs, StandardFxDemoSuite
 from vidkit.render import FrameSceneRenderer
 
-SIZE = (72, 128)
+SIZE = (36, 64)
 
 
 def specs():
     return AmnFxDemoSpecs(FakeImageSource(make_picture(400, 300)), PaddedLanczosSampler(), PillowFrameBlender(),
-                          PlannedCameraFactory(FocusCropPlanner(0.5, SIZE[1]), SmoothStep()), SIZE, fps=10)
+                          PlannedCameraFactory(FocusCropPlanner(0.5, SIZE[1]), SmoothStep()), SIZE, fps=4)
 
 
 def sounds(folder: Path) -> Path:

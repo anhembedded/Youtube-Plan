@@ -1,0 +1,122 @@
+# vidkit — Thiết kế mô-đun `fx`
+
+**Trạng thái:** v0.1 (tài liệu sống theo D-075), viết cùng mã ở EPIC-009P; bản cài đặt đầu của mười ba hiệu ứng có clip mẫu và ảnh vàng; chưa qua rà soát độc lập. **Thuật ngữ:** [Vocabulary §4](../../../../Docs/VOCABULARY/README.md#4-thuật-ngữ-bộ-công-cụ-dựng-video-vidkit). **Kiến trúc:** [SAD](../SAD.md) §4. **Quy tắc mã:** `.agents/rules/vidkit-code-rules.md`. **Danh mục:** [fx/README.md](../fx/README.md). **Clip mẫu:** [demos/fx](../../demos/fx/README.md).
+
+## At a glance
+- **Việc của mô-đun:** các lớp hiệu ứng và chuyển cảnh trực quan, mỗi hiệu ứng một class có mã `FX-nn` (D-078): chuyển động của ảnh, lia camera, rọi sáng, thước đo, kính lúp, so sánh hai ảnh, ba loại thẻ, hành trình trên bản đồ, và hai chuyển cảnh (mở mềm, quét).
+- **Không làm:** nội dung riêng của kênh (chữ trong thẻ, quy tắc "bản đồ không vẽ biên giới", trần tốc độ đẩy, nhãn nào đi với cảnh nào): là dữ liệu hay quy tắc của gói ngách (D-076, D-077). Không đọc tệp, không tạo camera hay bộ lấy mẫu (nhận qua hàm khởi tạo).
+- **Phụ thuộc:** `core` và `scene` qua gói gốc, Pillow để vẽ hình; không nhập mô-đun nào khác.
+- **Yêu cầu phục vụ:** VK-04, VK-05, VK-06, VK-11, VK-13, VK-14; D-076, D-078.
+- **Giới hạn:** bản đầu: mỗi hiệu ứng làm phần kỹ thuật chung, chưa chỉnh mắt nhìn; chưa có sổ đăng ký hiệu ứng nối vào `project` (VK-14 mới được chứng minh bằng test lớp lạ, EPIC-009V nối); mỗi tệp tối đa 400 dòng, mỗi hàm 40 dòng.
+- **Xong khi:** owner duyệt từng hiệu ứng qua clip mẫu; mọi hiệu ứng có ảnh vàng (đã có), test hợp đồng chung tự chạy (đã có), thiết kế qua rà soát độc lập.
+- **Chờ:** nhận xét của owner; rà soát độc lập (D-070).
+- **Tiếp theo:** sửa theo nhận xét; gói ngách mang quy tắc kênh (EPIC-009V).
+
+## 1. Trách nhiệm và ranh giới
+| Thuộc `fx` | Không thuộc `fx`, nhận bởi |
+| :--- | :--- |
+| `Overlay` (lớp hiệu ứng có `amount(t)`), `Motion`, `CardPainter` | Cổng `Effect`, `Camera`, `ImageSampler`, `TextRenderer`: `core`; `Layer`, `Transition`: `scene` |
+| Mười một lớp hiệu ứng và hai chuyển cảnh (xem danh mục) | `Crossfade` (FX-11): `scene`, vì cảnh cần chuyển cảnh cơ bản |
+| Hình vẽ (mặt nạ, đường, thẻ) trên lớp trong suốt | Chọn hiệu ứng nào cho cảnh nào, nhãn, màu thương hiệu: gói ngách |
+
+## 2. Sơ đồ
+```mermaid
+classDiagram
+  class Effect { <<abstract, core>> fx_id title }
+  class Layer { <<abstract, scene>> draw(canvas, t, ctx) }
+  class Transition { <<abstract, scene>> blend(a, b, u) }
+  class Overlay { <<abstract>> amount(t) }
+  class CardPainter { <<abstract>> paint(canvas, ctx, lines, progress, amount, y, size, pulse) }
+  Effect <|-- Overlay
+  Layer <|-- Overlay
+  Overlay <|-- Spotlight
+  Overlay <|-- ScaleBracket
+  Overlay <|-- Loupe
+  Overlay <|-- MapJourney
+  Overlay <|-- PanTiltReveal
+  Overlay <|-- SplitCompare
+  Overlay <|-- InfoCard
+  InfoCard <|-- QuestionCard
+  InfoCard <|-- TwoLayerCard
+  CardPainter <|-- PanelCardPainter
+  InfoCard --> CardPainter
+  Effect <|-- Motion
+  Motion <|-- MicroPush
+  Transition <|-- SoftOpen
+  Transition <|-- Wipe
+  Effect <|-- SoftOpen
+  Effect <|-- Wipe
+```
+
+```mermaid
+flowchart LR
+  C["Camera dùng chung (core): crop_at(t), transform_at(t)"] --> B["PanTiltReveal: vẽ ảnh qua camera"]
+  C --> O["Spotlight, ScaleBracket, Loupe, MapJourney: đổi hộp ảnh sang khung bằng transform_at"]
+  B --> F["khung"]
+  O --> F
+  T["TextRenderer, FontSource (ctx)"] --> K["InfoCard, QuestionCard, TwoLayerCard, ScaleBracket"]
+  K --> F
+```
+
+## 3. Hợp đồng công khai
+| Tên | Ký hiệu | Hợp đồng | Lỗi |
+| :--- | :--- | :--- | :--- |
+| `Overlay` | `amount(t)` 0..1; là `Layer` và `Effect` | `amount` bằng 0 ngoài `span`, tăng dần ở đầu và giảm dần ở cuối; `moving` mặc định `False`, hiệu ứng chỉ khai `True` khi hình của chính nó đổi theo `t` (tránh nói dối với lint chống hình đứng) | — |
+| `Motion` (cổng) | `scale_at(t)` | hệ số phóng của lớp ảnh theo thời gian từ khi lớp bắt đầu | — |
+| `MicroPush(dz, max_dz=None)` FX-01 | `scale_at` | `1 + dz·t`; không trần mặc định, kênh truyền `max_dz` (D-076) | `VidkitError` khi `abs(dz) > max_dz` |
+| `PanTiltReveal(picture, camera, sampler, source, span)` FX-02 | `draw` | vẽ cả khung từ `sampler.sample(picture, camera.crop_at(t))`; lớp dưới cùng; `kind = image`, có `source` | — |
+| `Spotlight(camera, box, span, dim, pad, soft, edge)` FX-03 | `draw` | tối khung ngoài `box` (điểm ảnh của ảnh) đi `dim`, hộp theo camera (VK-06); `pad`, `soft` tính trên khung tham chiếu của `Theme` | — |
+| `ScaleBracket(camera, box, label, span, grow, edge, horizontal=True)` FX-04 | `draw` | đường đo ngang dưới hộp (hoặc hai đường dọc hai bên), mọc trong `grow` giây, nhãn lớn ở cạnh | — |
+| `Loupe(picture, camera, sampler, box, span, size, anchor, zoom_in, edge, room)` FX-05 | `region()`, `ring(t)`, `draw` | vòng tròn lớn hiện **đúng** vùng tròn của ảnh (`region`: tâm hộp, bán kính đủ ôm hết hộp nhân `room`), vòng nhỏ ở khung chính khoanh **đúng** vùng đó (`ring(t)`, theo camera); đường nối hai vòng | — |
+| `SplitCompare(picture_a, picture_b, focus_a, focus_b, sampler, source, span, slide, push, margin=1.7)` FX-06 | `draw` | nửa trên và dưới, mỗi nửa một chi tiết cùng lề `margin` lần, trượt vào từ hai phía; lớp dưới cùng | — |
+| `InfoCard`, `QuestionCard`, `TwoLayerCard(lines, span, y, edge, painter)` FX-07, 09, 10 | `draw` | thẻ mờ có chữ ngắt dòng ở phân số chiều cao `y`; `QuestionCard` có vòng đập nhịp (`moving = True`); chữ vẽ qua `CardPainter` | — |
+| `MapJourney(camera, points, span, draw_seconds, edge, curve=True)` FX-08 | `draw` | tuyến sáng qua các điểm (đường cong Catmull-Rom đi qua đúng từng điểm), vẽ dần trong `draw_seconds`, chấm dừng ở từng điểm khi tuyến tới | `ValueError` khi dưới hai điểm |
+| `SoftOpen(blender, floor)` FX-12, `Wipe(softness)` FX-13 | `blend(a, b, u)` | `u = 0` đúng `a`, `u = 1` đúng `b`; mở mềm xuống mức sàn rồi lên khung sau (không bao giờ đen hơn sàn); quét từ trái sang phải với mép mềm | `ValueError` khi khác cỡ hay `softness` ngoài 0..1 |
+
+## 4. Phụ thuộc
+Nhập `core` (`Effect`, `Camera`, `ImageSampler`, `Picture`, `Canvas`, `Ctx`, `Rect`, `TextStyle`, `Crop`, `FrameBlender`) và `scene` (`Layer`, `Transition`). Camera, bộ lấy mẫu, bộ trộn khung và bộ vẽ thẻ đều nhận qua hàm khởi tạo; `project` ghép (D-072). Tọa độ và cỡ tính theo khung thật so với khung tham chiếu của `Theme` (D-076): không có số khổ khung nào trong mã.
+
+## 5. Hành vi chính
+1. **Camera dùng chung (VK-06).** Mọi hiệu ứng bám ảnh nhận cùng một `Camera`: hộp trong tọa độ ảnh được đổi sang khung bằng `transform_at(t)`, nên vòng sáng, thước, vòng nhỏ của kính lúp và tuyến luôn đứng đúng chỗ khi máy quay di chuyển.
+2. **Kính lúp (FX-05).** Vùng phóng là một hình tròn (không phải hộp chữ nhật) vì vòng tròn lớn cắt hình vuông lấy mẫu; nên vòng nhỏ ở khung chính phải là **cùng hình tròn đó** (tâm, bán kính tính bằng `transform_at`), nếu không hình trong hai vòng sẽ khác nhau (lỗi owner tìm ra 2026-11-12, test `test_loupe_ring_marks_exactly_what_the_big_circle_shows` so điểm ảnh).
+3. **Chuyển cảnh.** Hai chuyển cảnh nhận `FrameBlender` hay tự vẽ mặt nạ, và đều đúng hai đầu (`u = 0`, `u = 1`).
+4. **Chuyển động và lint.** Hiệu ứng chỉ khai `moving` khi hình của chính nó đổi trong lúc hiện; thẻ thông tin và thẻ đóng đứng yên nên không khai.
+
+## 6. Lỗi
+`VidkitError` cho tham số vi phạm giới hạn do bên gọi đặt (`MicroPush max_dz`); `ValueError` cho tham số sai kiểu hay khoảng (`MapJourney` dưới hai điểm, `Wipe softness`, hai khung khác cỡ).
+
+## 7. Kế hoạch test
+| Tầng | Ca kiểm | Yêu cầu |
+| :--- | :--- | :--- |
+| Module | `test_every_layer_satisfies_the_contract` (mọi lớp hiệu ứng tự được kiểm), `test_index_and_code_agree`, `test_every_effect_class_has_a_valid_unique_id`, `test_index_ids_run_without_gaps_or_reuse` (đã có) | VK-47, D-078 |
+| Module | `test_an_overlay_draws_nothing_outside_its_span_and_something_inside`, `test_an_overlay_moves_while_it_is_shown`, `test_effects_fade_in_and_out`, `test_spotlight_dims_outside_the_box_and_keeps_the_box_bright`, `test_loupe_ring_marks_exactly_what_the_big_circle_shows`, `test_scale_bracket_grows_along_the_object_and_sits_under_it`, `test_map_journey_*`, `test_split_compare_*`, `test_cards_*`, `test_soft_open_*`, `test_wipe_reveals_from_left_to_right` (đã có) | VK-05, VK-06, VK-11 |
+| Module | `test_push_has_no_ceiling_unless_the_caller_sets_one`, `test_a_new_layer_can_be_added_without_editing_scene` (đã có) | D-076, VK-14 |
+| Regression | `test_each_installed_effect_has_a_golden_frame_and_matches_it_exactly`: mười ba ảnh vàng, mỗi cái kèm khung "không có hiệu ứng" để ảnh vàng thấy được hiệu ứng (đã có) | VK-13, VK-29 |
+
+## 8. Phủ yêu cầu
+| Yêu cầu | Hợp đồng | Test |
+| :--- | :--- | :--- |
+| VK-13 | mọi lớp trong bảng ở mục 3 | `test_each_installed_effect_has_a_golden_frame_and_matches_it_exactly` |
+| VK-14 | `Effect`, danh mục | `test_a_new_layer_can_be_added_without_editing_scene`, `test_index_and_code_agree` |
+| VK-11 | `SoftOpen`, `Wipe` (và `Crossfade` ở `scene`) | `test_soft_open_never_goes_darker_than_its_floor`, `test_soft_open_and_wipe_start_on_a_and_end_on_b` |
+| VK-06 | camera dùng chung | `test_spotlight_dims_outside_the_box_and_keeps_the_box_bright`, `test_loupe_ring_marks_exactly_what_the_big_circle_shows` |
+
+## 9. Chuyển từ mã hiện nay
+| Mã hiện nay (`render_lib.py`) | Đích trong `fx` | Giữ, tránh |
+| :--- | :--- | :--- |
+| `spot` (rọi sáng) | `Spotlight` | mặt nạ bo góc làm mờ, tính trên ảnh nhỏ rồi phóng (nhanh); hộp theo camera thay `_CTX['rect']` |
+| `mark` (khoanh vùng), `move`/`path` (camera) | `Loupe`, `ScaleBracket`, `PanTiltReveal` dùng `Camera` của `core` | Không trạng thái chung |
+| các hiệu ứng FX-04 đến FX-10 thiết kế trong danh mục kênh nhưng **chưa có mã cũ** | bản cài đặt mới ở đây | Mã mới, chưa có bản vàng của video 07 |
+
+## 10. Điều còn mở
+| Câu hỏi | Quyết ở | Ghi chú |
+| :--- | :--- | :--- |
+| Hiệu ứng nào giữ, sửa, bỏ; mức tiếng đi cùng | owner, xem clip mẫu | clip ở `demos/fx` |
+| Nối hiệu ứng vào gói ngách và sổ đăng ký | EPIC-009V | VK-14 |
+| Hiệu ứng thẻ có hỗ trợ chữ Việt dài (ngắt dòng, dấu) | EPIC-009V | test với chữ Việt thật |
+| Bản đồ không vẽ biên giới (VK-17) | EPIC-009V | là quy tắc của gói ngách |
+
+## 11. Nhật ký rà soát độc lập
+| Ngày | Người rà soát | Phát hiện | Kết luận |
+| :--- | :--- | :--- | :--- |
+| — | chưa có | — | chờ rà soát độc lập cho nhóm P |

@@ -5,3 +5,4 @@ Reason log (VK-29): a golden frame changes only with a reason written here in th
 | Date | Files | Reason |
 | :--- | :--- | :--- |
 | 2026-11-11 | `frame_45.png`, `frame_59.png` | First golden frames of the skeleton scene (synthetic 400 x 300 picture on a 270 x 480 composition, Pillow's built-in font): frame 45 has the caption fully visible and the push at 1.045; frame 59 is the last frame. Frame 0 is not used: the caption is still transparent and the zoom is 1.00. |
+| 2026-11-12 | `fx/FX-01.png` to `fx/FX-13.png` | First golden frame of each installed effect (VK-13): a synthetic 400 x 300 picture on a 270 x 480 frame, Pillow's built-in font, scenes defined in `tests/regression/fx_scenes.py` (frame at 2.0 s; the three transitions at the middle of the blend, FX-12 at 0.4 so it is on its way down to the floor). Exact bytes on this machine, as for the skeleton frames. Rewrite with `python3 -m tests.regression.fx_scenes`. |
