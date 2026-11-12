@@ -70,3 +70,63 @@ class TestRegister(unittest.TestCase):
             script.write_text(text, encoding="utf-8")
             records = MarkdownAssetRegister(heading=r"sổ tài sản", id_pattern=r"IMG-\d+", dropped=("bỏ",)).read(script)
         self.assertEqual([(r.id, r.dropped) for r in records], [("IMG-1", False), ("IMG-2", True)])
+
+
+def read(text: str, **kw):
+    with tempfile.TemporaryDirectory() as tmp:
+        script = Path(tmp) / "s.md"
+        script.write_text(text, encoding="utf-8")
+        return MarkdownAssetRegister(**kw).read(script)
+
+
+def check(text: str, files=(), **kw):
+    with tempfile.TemporaryDirectory() as tmp:
+        root = Path(tmp)
+        for f in files:
+            (root / f).parent.mkdir(parents=True, exist_ok=True)
+            (root / f).write_bytes(b"x")
+        script = root / "s.md"
+        script.write_text(text, encoding="utf-8")
+        reg = MarkdownAssetRegister(**kw)
+        return reg.check(reg.read(script), root)
+
+
+HEAD = "## 7. Asset register\n"
+
+
+class TestReviewFindings(unittest.TestCase):
+    def test_a_row_that_looks_like_an_id_but_cannot_be_read_is_never_skipped(self):
+        """VK-20 (review 2026-11-12): a row with 3 cells is an AssetError naming the line, a lowercase or bold ID is still read, a sub-heading or a code
+        fence inside the register does not end it."""
+        with self.assertRaises(AssetError) as cm:
+            read(HEAD + "| VA-02 | `a/VA-02_x.jpg` | S |\n")
+        self.assertIn("s.md:2", str(cm.exception))
+        rows = read(HEAD + "| va-01 | `a/va-01_x.jpg` | S | L |\n| **VA-02** | `a/VA-02_x.jpg` | S | L |\n### Extra\n| VA-03 | `a/VA-03_x.jpg` | S | L |\n"
+                    "```\n# not a heading\n```\n| VA-04 | `a/VA-04_x.jpg` | S | L |\n")
+        self.assertEqual([r.id for r in rows], ["va-01", "VA-02", "VA-03", "VA-04"])
+        stop = read(HEAD + "| VA-01 | `a/VA-01_x.jpg` | S | L |\n## 8. Next\n| VA-02 | `a/VA-02_x.jpg` | S | L |\n")
+        self.assertEqual([r.id for r in stop], ["VA-01"])
+
+    def test_an_id_must_end_at_a_boundary_in_the_file_name(self):
+        """VK-20: asset VA-1 is not satisfied by the file VA-10_x.jpg; VA-10 is satisfied by it."""
+        text = HEAD + "| VA-1 | `images/VA-10_x.jpg` | S | L |\n"
+        self.assertEqual([i.message.split(" (")[0] for i in check(text, ["images/VA-10_x.jpg"])], ["no file named with the asset ID"])
+        self.assertEqual(check(HEAD + "| VA-10 | `images/VA-10_x.jpg` | S | L |\n", ["images/VA-10_x.jpg"]), [])
+
+    def test_dropped_is_decided_by_the_asset_cell_start_only(self):
+        """VK-20: a row is dropped when its asset cell starts with the marker (after brackets or punctuation); the word inside a file name or later in
+        the cell does not drop it, so the missing file is reported."""
+        rows = read(HEAD + "| VA-01 | (dropped: no source) | — | — |\n| VA-02 | photo of a dropped sword `a/VA-02_dropped.jpg` | S | L |\n")
+        self.assertEqual([r.dropped for r in rows], [True, False])
+
+    def test_licences_that_need_no_file_are_matched_without_case_and_a_niche_may_name_them(self):
+        """D-076, VK-20: `no_file_licences` is compared in lower case, so a niche's own wording works."""
+        text = HEAD + "| VA-01 | drawn here | own work | Tự làm |\n"
+        self.assertEqual(check(text, no_file_licences=("Tự Làm",)), [])
+        self.assertEqual(len(check(text)), 1)
+
+    def test_paths_with_spaces_duplicate_ids_and_files_outside_the_folder(self):
+        """VK-20: a backticked path with spaces is found; two rows with one ID are reported; a file that is outside the video folder (`..`) is reported."""
+        text = HEAD + "| VA-01 | `my dir/VA-01 x.jpg` | S | L |\n| VA-01 | `my dir/VA-01 x.jpg` | S | L |\n| VA-02 | `../VA-02_x.jpg` | S | L |\n"
+        issues = check(text, ["my dir/VA-01 x.jpg"])
+        self.assertEqual(sorted(i.message.split(" (")[0] for i in issues), ["file is outside the video folder", "the ID appears twice in the register"])

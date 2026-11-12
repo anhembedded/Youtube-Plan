@@ -9,6 +9,8 @@ from .timeline import items
 
 __all__ = ["StillnessRule"]
 
+TOLERANCE = 1e-6          # seconds: a gap of exactly the limit is not a finding, whatever the float rounding of frame times
+
 
 class StillnessRule(LintRule):
     """Reports every stretch of the video longer than `max_seconds` in which no layer that declares motion is shown. Layers whose metadata cannot be trusted
@@ -30,16 +32,16 @@ class StillnessRule(LintRule):
 
     def check(self, scene: Scene) -> list[Finding]:
         total = scene.composition.frames / scene.composition.fps
-        spans = sorted((i.start, i.end, i.scene) for i in items(scene) if not i.layer.known or i.layer.moving)
+        spans = sorted((min(i.start, total), min(i.end, total), i.scene) for i in items(scene) if (not i.layer.known or i.layer.moving) and i.end > i.start)
         found, cursor = [], 0.0
         for start, end, _ in [*spans, (total, total, "")]:
-            if start - cursor > self._max:
+            if start - cursor > self._max + TOLERANCE:
                 found.extend(self._gap(scene, cursor, min(start, self._ignore) if self._ignore is not None else start))
             cursor = max(cursor, end)
         return found
 
     def _gap(self, scene: Scene, a: float, b: float) -> list[Finding]:
-        if b - a <= self._max:
+        if b - a <= self._max + TOLERANCE:
             return []
         holder = next((i.scene for i in items(scene) if i.start <= a < i.end), scene.name)
         return [Finding(self.code, f"nothing moves from {a:.1f} s to {b:.1f} s ({b - a:.1f} s, the limit is {self._max:g} s)", holder, a)]

@@ -55,10 +55,10 @@ flowchart LR
 | `Finding` | `code`, `message`, `scene`, `second`, `severity`, `file` | một phát hiện; `second` là **giây của video** (không phải giây trong cảnh); `severity` là `error` hoặc `warning` | — |
 | `LintRule` (cổng) | `code`, `check(scene)` | trả các `Finding` (rỗng khi qua), không dựng khung, không đọc tệp | — |
 | `Linter` (cổng), `RuleLinter(rules)` | `run(scene)` | chạy mọi quy tắc theo thứ tự, nối các phát hiện | — |
-| `StillnessRule(max_seconds, ignore_from=None)` | `check` | báo mỗi khoảng dài hơn `max_seconds` không lớp nào đang hiện **khai** chuyển động; lớp `known = False` tính như đang chuyển động (và bị `UnknownLayerRule` cảnh báo); không báo sau `ignore_from` (thẻ cuối chủ ý đứng yên) | `ValueError` khi `max_seconds <= 0` |
+| `StillnessRule(max_seconds, ignore_from=None)` | `check` | báo mỗi khoảng dài hơn `max_seconds` (khoảng đúng bằng ngưỡng không bị báo, dung sai 1e-6 giây cho sai số số thực; khoảng bị cắt ở độ dài video; lớp có khoảng hiện rỗng không tính là chuyển động) không lớp nào đang hiện **khai** chuyển động; lớp `known = False` tính như đang chuyển động (và bị `UnknownLayerRule` cảnh báo); không báo sau `ignore_from` (thẻ cuối chủ ý đứng yên) | `ValueError` khi `max_seconds <= 0` |
 | `SourceLineRule` | `check` | mỗi lớp ảnh phải có `source` khác rỗng và một lớp `source_line` cùng cảnh, cùng chữ, phủ hết khoảng hiện của ảnh; thấy cả lớp trong cảnh nối tiếp | — |
-| `TextOverlapRule(ctx, step=0.25, band=None)` | `check` | mỗi `step` giây, `bounds` của các lớp chữ và dòng nguồn đang hiện không được giao nhau, không chạm `band` (dải phụ đề, điểm ảnh khung); mỗi cặp báo một lần ở giây đầu tiên | `ValueError` khi `step <= 0` |
-| `TransitionFloorRule(floor)` | `check` | mỗi `Join` có chuyển cảnh khai `min_luma` dưới `floor` là một phát hiện (kênh giữ trên 26 của 255) | — |
+| `TextOverlapRule(ctx, step=0.25, band=None)` | `check` | mỗi `step` giây **và tại lúc mỗi chữ xuất hiện** (nên chữ ngắn không bị sót), `bounds` của các lớp chữ và dòng nguồn đang hiện không được giao nhau, không giao `band` (dải phụ đề, điểm ảnh khung; hai cạnh chỉ chạm nhau không tính); mỗi cặp báo một lần ở **giây lấy mẫu đầu tiên thấy chồng** (không phải giây chồng bắt đầu chính xác) | `ValueError` khi `step <= 0` |
+| `TransitionFloorRule(floor)` | `check` | mỗi `Join` **có chồng khung (`frames` ≥ 1)** mà chuyển cảnh khai `min_luma` dưới `floor` là một phát hiện (kênh giữ trên 26 của 255; độ sáng tính theo trọng số 0,299/0,587/0,114; cắt cứng thì không có chuyển cảnh để kiểm; **chuỗi lồng trong chuỗi chưa được duyệt**, chỉ các `Join` của cảnh ngoài; khung tối nhất thực tế của một chuyển cảnh N khung sáng hơn sàn vì không có khung nào đúng `u = 0,5`, nên quy tắc thận trọng) | — |
 | `UnknownLayerRule` | `check` | mỗi lớp `known = False` là một cảnh báo | — |
 | `FactsChecker`, `ProbeFactsChecker` | `check(path, composition)` | khổ, fps, thời lượng sai quá một khung, số luồng | lỗi của `MediaProbe` |
 
@@ -83,7 +83,7 @@ Quy tắc không ném lỗi nghiệp vụ: chúng trả `Finding`. `LintFailed` 
 | Module | `test_a_soft_open_floor_below_the_limit_is_reported`, `test_a_legacy_layer_is_a_warning_not_an_error`, `test_the_linter_joins_the_findings_of_all_rules` (đã có) | VK-28 |
 | Module | các ca kiểm tệp của skeleton (`test_qa.py`) (đã có) | VK-42 |
 
-Kiểm đột biến (2026-11-12): nới ngưỡng đứng yên, tắt phép giao chữ, đảo so sánh sàn sáng làm test đỏ; bỏ vế "cùng cảnh" của quy tắc nguồn không làm đỏ vì hai cảnh không chồng nhau về thời gian (vế đó chỉ bảo vệ phần chồng của `Join`, ghi trong test).
+Kiểm đột biến: sau rà soát độc lập, 38 đột biến được thử; những cái sống sót ban đầu (làm tròn thời gian của cảnh, điều kiện `<` ở cuối khoảng hiện, dải phụ đề, trọng số độ sáng, biên của sàn, hàng ngắn trong sổ, ranh giới của mã) đều đã có test riêng và bị bắt. Chỉ còn một đột biến tương đương: bỏ vế "cùng cảnh" của quy tắc nguồn (hai cảnh không chồng nhau về thời gian; vế đó bảo vệ phần chồng của `Join`).
 
 ## 8. Phủ yêu cầu
 | Yêu cầu | Hợp đồng | Test |
@@ -103,10 +103,11 @@ Kiểm đột biến (2026-11-12): nới ngưỡng đứng yên, tắt phép gia
 | Câu hỏi | Quyết ở | Ghi chú |
 | :--- | :--- | :--- |
 | Thẻ chữ khai `bounds` để vào kiểm chồng chữ | EPIC-009T | cần cỡ thẻ từ `CardPainter` |
+| Duyệt chuỗi lồng chuỗi cho quy tắc sàn sáng; tính chính xác khoảng chồng chữ (hiện chỉ lấy mẫu) | EPIC-009T | ghi từ rà soát 2026-11-12 |
 | Tính khoảng chuyển cảnh chồng là chuyển động | EPIC-009T | |
 | Ngưỡng 2,5 đến 3 giây và 26 của 255 | gói ngách (EPIC-009V) | giá trị của kênh, chưa đo ở đây |
 
 ## 11. Nhật ký rà soát độc lập
 | Ngày | Người rà soát | Phát hiện | Kết luận |
 | :--- | :--- | :--- | :--- |
-| — | chưa có | — | gộp với rà soát của nhóm Q (D-070) |
+| 2026-11-12 | Agent mới, cùng loại mô hình, ngữ cảnh riêng; 38 đột biến | Không chặn; 10 cần sửa và nhiều đột biến sống sót; đã sửa: sổ tài sản bỏ sót hàng (hàng ngắn, ID viết thường hay in đậm, tiêu đề phụ, khối mã), tiền tố ID (VA-1 và VA-10), từ "bỏ" chỉ tính ở đầu ô tài sản, giấy phép không cần tệp so không phân biệt hoa thường, đường dẫn có dấu cách, ID trùng, tệp ngoài thư mục; chữ ngắn không bị sót khi lấy mẫu, đứng yên đúng bằng ngưỡng và sai số số thực, lớp rỗng không tách khoảng đứng yên, khoảng bị cắt ở độ dài video, cắt cứng không bị báo sàn sáng; test mới cho mọi đột biến sống sót | Một lượt; owner xem ở EPIC-009L |

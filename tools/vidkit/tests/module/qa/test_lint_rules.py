@@ -115,3 +115,93 @@ class TestFloorAndUnknown(unittest.TestCase):
         bad = scene([image((0.0, 6.0), push=0.0, source="")], Composition(270, 480, 10, 6.0))
         found = RuleLinter((SourceLineRule(), StillnessRule(2.5), UnknownLayerRule())).run(bad)
         self.assertEqual(sorted({f.code for f in found}), ["LINT-SOURCE-LINE", "LINT-STILL"])
+
+
+class Tracking(TextLayer):
+    """A text whose ink moves with the scene time, so a wrong video-to-scene time conversion shows."""
+
+    def bounds(self, t, ctx, size):
+        return Rect(10 + 100 * t, 200, 60 + 100 * t, 230)
+
+
+class TestReviewFindings(unittest.TestCase):
+    def test_a_stillness_of_exactly_the_limit_is_not_a_finding_whatever_the_float_rounding(self):
+        """VK-15 (review 2026-11-12): 2.5 s of stillness with a limit of 2.5 s is clean, also when the frame times add up to 2.5000000000000004 (57 frames
+        at 30 fps then a moving layer at 2.5 s); 2.6 s is reported."""
+        comp = Composition(270, 480, 30, 5.0)
+        a = scene([image((0.0, 1.9), push=0.0)], Composition(270, 480, 30, 1.9), "A")
+        exact = scene([image((0.0, 1.0)), image((3.5, 5.0))], comp)
+        self.assertEqual(StillnessRule(2.5).check(exact), [])
+        seq = SequentialScene("Q", Composition(270, 480, 30, 4.4), [a, scene([image((0.0, 2.5))], Composition(270, 480, 30, 2.5), "B")],
+                              [Slot(0, 57), Slot(57, 75)], [Join(0)], None)
+        self.assertEqual(StillnessRule(1.9, ignore_from=None).check(seq), [])
+        longer = scene([image((0.0, 1.0)), image((3.6, 5.0))], comp)
+        self.assertEqual(len(StillnessRule(2.5).check(longer)), 1)
+
+    def test_a_zero_length_moving_layer_does_not_split_a_still_stretch(self):
+        """VK-15: a moving layer with an empty span (start = end) is not a moment of motion; the 8 s still stretch is one finding."""
+        s = scene([image((0.0, 1.0)), image((1.0, 9.0), push=0.0), image((5.0, 5.0)), image((9.0, 10.0))], Composition(270, 480, 10, 10.0))
+        self.assertEqual(len(StillnessRule(5.0).check(s)), 1)
+
+    def test_a_layer_that_hides_its_content_counts_as_moving_and_a_gap_is_clipped_to_the_video(self):
+        """VK-15: a legacy layer (known = False) over a still stretch silences the rule (it is reported by the unknown-layer rule instead); a layer placed
+        beyond the end of the video does not stretch the reported gap past the video's length."""
+        legacy = scene([image((0.0, 1.0)), FnLayer(lambda t: Image.new("RGB", (270, 480)), (1.0, 6.0))], Composition(270, 480, 10, 6.0))
+        self.assertEqual(StillnessRule(2.5).check(legacy), [])
+        beyond = scene([image((0.0, 1.0)), image((20.0, 21.0))], Composition(270, 480, 10, 6.0))
+        found = StillnessRule(2.5).check(beyond)
+        self.assertEqual(len(found), 1)
+        self.assertIn("(5.0 s", found[0].message)
+
+    def test_a_short_text_is_not_missed_and_is_reported_at_the_second_it_appears(self):
+        """VK-08: a 0.15 s text over a long one is found even with a coarse step (it is sampled where it appears); the finding's second is that moment."""
+        ctx = make_ctx()
+        s = scene([TextLayer("Hello", (0.0, 4.0)), TextLayer("World", (1.05, 1.2))])
+        for step in (0.25, 5.0):
+            found = TextOverlapRule(ctx, step=step).check(s)
+            self.assertEqual([round(f.second, 2) for f in found], [1.05], step)
+
+    def test_text_overlap_converts_video_seconds_to_scene_seconds_and_sees_source_lines(self):
+        """VK-08: in a sequence the ink is asked for at the scene's own second (the second scene starts at 3 s); a source line counts as text; a text that
+        ended is not drawn; the band is only a finding when it is touched."""
+        ctx = make_ctx()
+        a = scene([Tracking("A", (0.0, 3.0))], Composition(270, 480, 10, 3.0), "A")
+        b = scene([Tracking("B", (0.0, 3.0)), SourceLineLayer("The Met", (0.0, 3.0))], Composition(270, 480, 10, 3.0), "B")
+        seq = SequentialScene("Q", Composition(270, 480, 10, 6.0), [a, b], [Slot(0, 30), Slot(30, 30)], [Join(0)], None)
+        band = Rect(0, 0, 270, 50)                                    # the source line sits at the top (theme source_y), the tracking text in the middle
+        found = TextOverlapRule(ctx, step=0.5, band=band).check(seq)
+        self.assertEqual([f.message for f in found], ["'The Met' covers the subtitle band"])
+        far = TextOverlapRule(ctx, step=0.5, band=Rect(0, 100, 10, 110)).check(seq)
+        self.assertEqual(far, [])
+        overlap = scene([TextLayer("Hello", (0.0, 1.0)), TextLayer("World", (1.0, 2.0))], Composition(270, 480, 10, 2.0))
+        self.assertEqual(TextOverlapRule(ctx, step=0.5).check(overlap), [])        # the first ended exactly when the second starts
+
+    def test_a_source_line_covering_only_part_of_the_picture_is_reported(self):
+        """VK-16: the source line must cover the picture's whole span: a line for 0 to 2 s under a picture shown 0 to 4 s is a finding."""
+        s = scene([image((0.0, 4.0)), SourceLineLayer("The Met", (0.0, 2.0))], Composition(270, 480, 10, 4.0))
+        self.assertEqual(len(SourceLineRule().check(s)), 1)
+        whole = scene([image((0.0, 4.0)), SourceLineLayer("The Met", (0.0, 4.0))], Composition(270, 480, 10, 4.0))
+        self.assertEqual(SourceLineRule().check(whole), [])
+
+    def test_the_luma_of_the_floor_uses_the_perceptual_weights_and_the_limit_is_inclusive(self):
+        """VK-28: a red floor (200, 0, 0) has luma 59.8 (not the plain mean 66.7), so a limit of 60 reports it and 59 does not; a limit equal to the luma is
+        clean; a hard cut (0 frames) with a black floor is not a finding because its transition never runs."""
+        a = scene([image((0.0, 3.0))], Composition(270, 480, 10, 3.0), "A")
+        b = scene([image((0.0, 3.0))], Composition(270, 480, 10, 3.0), "B")
+
+        def seq(join):
+            return SequentialScene("Q", Composition(270, 480, 10, 6.0), [a, b], [Slot(0, 30), Slot(30, 30)], [join], SmoothStep())
+        red = Join(5, SoftOpen(PillowFrameBlender(), floor=(200, 0, 0)))
+        self.assertEqual(len(TransitionFloorRule(60).check(seq(red))), 1)
+        self.assertEqual(TransitionFloorRule(59).check(seq(red)), [])
+        self.assertEqual(TransitionFloorRule(red.transition.min_luma).check(seq(red)), [])
+        self.assertEqual(TransitionFloorRule(26).check(seq(Join(0, SoftOpen(PillowFrameBlender(), floor=(0, 0, 0))))), [])
+
+    def test_the_ink_of_a_later_scene_is_asked_for_at_the_scene_second(self):
+        """VK-08: the text of the second scene (starting at video second 3) is at x 10 to 60 at its own second 0; a band at x 0 to 100 touches it only if
+        the rule asks for scene second 0, not video second 3 (where the text would be at x 310)."""
+        a = scene([image((0.0, 3.0))], Composition(270, 480, 10, 3.0), "A")
+        b = scene([Tracking("B", (0.0, 3.0))], Composition(270, 480, 10, 3.0), "B")
+        seq = SequentialScene("Q", Composition(270, 480, 10, 6.0), [a, b], [Slot(0, 30), Slot(30, 30)], [Join(0)], None)
+        found = TextOverlapRule(make_ctx(), step=1.0, band=Rect(0, 200, 100, 230)).check(seq)
+        self.assertEqual([(f.scene, f.second) for f in found], [("B", 3.0)])

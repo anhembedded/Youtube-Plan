@@ -12,7 +12,7 @@ __all__ = ["TextOverlapRule"]
 
 
 class TextOverlapRule(LintRule):
-    """Every `step` seconds, the ink of the text and source-line layers shown at that moment must not overlap each other, nor the `band` (the subtitle band
+    """Every `step` seconds and at the moment each text appears (so a short text is never missed), the ink of the text and source-line layers shown at that moment must not overlap each other, nor the `band` (the subtitle band
     in frame pixels, when the profile has one). Needs a `Ctx` because the ink depends on the font.
 
     >>> TextOverlapRule(None).code
@@ -32,8 +32,8 @@ class TextOverlapRule(LintRule):
         total, size = scene.composition.frames / scene.composition.fps, scene.composition.size
         texts = [i for i in items(scene) if i.layer.kind in ("text", "source_line")]
         found, seen = [], set()
-        for n in range(int(total / self._step) + 1):
-            t = n * self._step
+        moments = sorted({n * self._step for n in range(int(total / self._step) + 1)} | {i.start for i in texts if i.start < total})
+        for t in moments:
             shown = [(i, i.layer.bounds(t - i.origin, self._ctx, size)) for i in texts if i.start <= t < i.end]
             shown = [(i, r) for i, r in shown if r is not None]
             for k, (a, ra) in enumerate(shown):

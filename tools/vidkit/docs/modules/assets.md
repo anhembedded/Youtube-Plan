@@ -48,7 +48,7 @@ flowchart LR
 | `AssetRecord` | `id`, `files`, `source`, `licence`, `dropped` | giá trị bất biến, `files` là đường dẫn viết trong ô | — |
 | `AssetIssue` | `id`, `message`, `file` | một vấn đề, nêu mã tài sản | — |
 | `AssetRegister` (cổng) | `read(script)`, `check(records, root)` | `read` trả các hàng theo thứ tự; `check` trả mọi vấn đề, hàng "bỏ" không bao giờ là vấn đề | `AssetError` khi không có sổ |
-| `MarkdownAssetRegister(heading, id_pattern, dropped, no_file_licences)` | như trên | bảng dưới tiêu đề khớp `heading`: cột 1 mã, cột 2 tài sản và tệp trong dấu nháy ngược, cột 3 nguồn, cột 4 giấy phép; một hàng cần **ít nhất một tệp có tên bắt đầu bằng mã**, tệp đó phải có trên đĩa (tệp khác trong hàng, như mã dựng bản đồ, là tham chiếu, không kiểm); hàng có giấy phép thuộc `no_file_licences` (làm trong dự án) không cần tệp; nguồn hay giấy phép trống hoặc "—" là vấn đề | `AssetError` |
+| `MarkdownAssetRegister(heading, id_pattern, dropped, no_file_licences)` | như trên | bảng dưới tiêu đề khớp `heading`: cột 1 mã, cột 2 tài sản và tệp trong dấu nháy ngược, cột 3 nguồn, cột 4 giấy phép; hàng nào có ô đầu giống mã đều được đọc (không viết thường hay in đậm làm mất; hàng dưới 4 ô là `AssetError` nêu dòng; tiêu đề phụ và khối mã không kết thúc sổ); hàng bị bỏ khi ô tài sản **bắt đầu bằng** từ đánh dấu; một hàng cần **ít nhất một tệp có tên bắt đầu bằng mã tại ranh giới** (VA-1 không khớp VA-10_x.jpg), tệp đó phải có trên đĩa (tệp khác trong hàng, như mã dựng bản đồ, là tham chiếu, không kiểm); hàng có giấy phép thuộc `no_file_licences` (làm trong dự án) không cần tệp; nguồn hay giấy phép trống hoặc "—" là vấn đề; mã trùng và tệp ngoài thư mục video là vấn đề | `AssetError` |
 
 ## 4. Phụ thuộc
 Nhập `core` (`FontSource`, `Picture`, `VidkitError`), `niche` (`ImageSource`), Pillow, thư viện chuẩn. Cả ba bộ cài đặt nhận tham số qua hàm khởi tạo; không đọc biến môi trường. Thư mục font là bố cục của repo, là tham số `folder`.
@@ -92,4 +92,4 @@ Nhập `core` (`FontSource`, `Picture`, `VidkitError`), `niche` (`ImageSource`),
 ## 11. Nhật ký rà soát độc lập
 | Ngày | Người rà soát | Phát hiện | Kết luận |
 | :--- | :--- | :--- | :--- |
-| — | chưa có | — | gộp với rà soát của nhóm Q (D-070) |
+| 2026-11-12 | Agent mới, cùng loại mô hình; 38 đột biến | Xem nhật ký của `qa.md` mục 11 (cùng một lượt): năm lỗi của sổ tài sản (bỏ sót hàng, va chạm tiền tố, từ bỏ, giấy phép, dấu cách) đã sửa kèm test | Một lượt; owner xem ở EPIC-009L |
