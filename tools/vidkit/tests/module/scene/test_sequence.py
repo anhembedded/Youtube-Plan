@@ -37,9 +37,9 @@ class TestSequence(unittest.TestCase):
         self.assertEqual((grey(seq.frame(0.4, make_ctx())), grey(seq.frame(0.5, make_ctx()))), (40, 0))
 
     def test_sequence_rounds_off_grid_time_to_the_nearest_frame(self):
-        """VK-10: t = 0.52 s is frame 5 (not an error); t beyond the end holds the last frame."""
+        """VK-10: t = 0.58 s is frame 6 (rounded up, not cut down to 5: local 0.1 s, grey 10); t beyond the end holds the last frame."""
         seq = sequence([5, 5], [Join(0)])
-        self.assertEqual(grey(seq.frame(0.52, make_ctx())), 0)
+        self.assertEqual((grey(seq.frame(0.52, make_ctx())), grey(seq.frame(0.58, make_ctx()))), (0, 10))
         self.assertEqual(grey(seq.frame(99.0, make_ctx())), grey(seq.frame(0.9, make_ctx())))
 
     def test_sequence_is_pure_in_any_call_order(self):

@@ -46,7 +46,7 @@ class TestRender(unittest.TestCase):
         """VK-02: a frame or a run that leaves the scene is a ValueError, and so is a negative start."""
         r = FrameSceneRenderer(FakeStopwatch())
         for bad in (lambda: r.frame(self._scene(), 30, make_ctx()), lambda: r.frame(self._scene(), -1, make_ctx()),
-                    lambda: list(r.frames(self._scene(), make_ctx(), 28, 5))):
+                    lambda: r.frames(self._scene(), make_ctx(), 28, 5)):             # refused at the call, not at the first frame
             with self.assertRaises(ValueError):
                 bad()
 
@@ -59,4 +59,5 @@ class TestRender(unittest.TestCase):
         self.assertIn("10/30 frames", text)
         self.assertIn("20/30 frames", text)
         self.assertIn("frames/s", text)
+        self.assertNotIn("30/30 frames", text)               # the last frame is reported once, in the summary line
         self.assertRegex(text, r"30 frames in [\d.]+ s, \d+ ms per frame")

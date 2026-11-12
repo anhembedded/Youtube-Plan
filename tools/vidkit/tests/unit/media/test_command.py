@@ -20,6 +20,13 @@ class TestCommand(unittest.TestCase):
                          ("1080x1920", "30", "-", "rgb24", "high", "4.1"))
         self.assertIn("format=yuv420p", opt(cmd, "-vf"))
         self.assertEqual((opt(cmd, "-colorspace"), opt(cmd, "-color_range"), cmd[0], cmd[-1]), ("bt709", "tv", "ffmpeg", "out.mp4"))
+        self.assertEqual((opt(cmd, "-g"), opt(cmd, "-sc_threshold"), opt(cmd, "-movflags")), ("60", "0", "+faststart"))
+
+    def test_key_frame_distance_follows_the_fps_and_level_and_audio_rate_follow_the_profile(self):
+        """D-076: nothing is fixed to 30 fps or to one level: 2 s of key frames is 120 frames at 60 fps; level and audio rate come from the profile."""
+        prof = EncodeProfile("hd", 20, 9000, "medium", level="5.1", audio_kbps=192, keyframe_seconds=2.0)
+        cmd = B.build("f", Composition(3840, 2160, 60, 1.0), Path("a.wav"), Path("o.mp4"), prof)
+        self.assertEqual((opt(cmd, "-g"), opt(cmd, "-level"), opt(cmd, "-b:a")), ("120", "5.1", "192k"))
 
     def test_quality_profiles_set_crf_and_bit_rate_cap(self):
         """VK-32 (quality levels only), D-028: sample is crf 23 under 1700 kbit/s, final is crf 18 under 3200 kbit/s with a buffer of twice the cap (the old QUALITY table)."""
@@ -28,19 +35,22 @@ class TestCommand(unittest.TestCase):
         self.assertEqual((opt(final, "-crf"), opt(final, "-maxrate"), opt(final, "-bufsize"), opt(final, "-preset")), ("18", "3200k", "6400k", "slow"))
 
     def test_audio_adds_one_input_and_the_aac_stream_only_when_given(self):
-        """VK-21: no audio gives no audio input and no audio codec; with audio there is one extra input and AAC, cut at the shorter stream."""
+        """VK-21: no audio gives no audio input and no audio codec; with audio there is one extra input and AAC, and the output is cut at the video's length, never at the audio's (no `-shortest`)."""
         silent, voiced = B.build("f", C, None, Path("o.mp4"), EncodeProfile.sample()), B.build("f", C, Path("v.wav"), Path("o.mp4"), EncodeProfile.sample())
         self.assertEqual((silent.count("-i"), "-c:a" in silent), (1, False))
-        self.assertEqual((voiced.count("-i"), opt(voiced, "-c:a"), "-shortest" in voiced), (2, "aac", True))
+        self.assertEqual((voiced.count("-i"), opt(voiced, "-c:a"), "-shortest" in voiced, opt(voiced, "-t")), (2, "aac", False, "2"))
 
     def test_paths_are_written_with_forward_slashes(self):
         """VK-34: a Windows path reaches ffmpeg with `/`, never with a backslash (a manifest and a command line must not depend on the system)."""
-        win = Path(PureWindowsPath("C:/work/out/o.mp4").as_posix())
-        cmd = B.build("f", C, win, win, EncodeProfile.sample())
+        win_audio, win_out = PureWindowsPath("C:\\work files\\v.wav"), PureWindowsPath("C:\\work files\\o.mp4")
+        cmd = B.build("f", C, win_audio, win_out, EncodeProfile.sample())
         self.assertFalse(any("\\" in part for part in cmd))
+        self.assertEqual((cmd[cmd.index("-i", cmd.index("-i") + 1) + 1], cmd[-1]), ("C:/work files/v.wav", "C:/work files/o.mp4"))
 
     def test_profile_rejects_nonsense(self):
         with self.assertRaises(ValueError):
             EncodeProfile("x", 60, 1000, "fast")
         with self.assertRaises(ValueError):
             EncodeProfile("x", 20, 0, "fast")
+        with self.assertRaises(ValueError):
+            EncodeProfile("x", 20, 1000, "fast", keyframe_seconds=0)

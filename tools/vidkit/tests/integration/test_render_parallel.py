@@ -65,3 +65,32 @@ class TestEveryEncoder(unittest.TestCase):
                 with self.assertRaises(RuntimeError):
                     enc.encode(broken(), comp, None, bad)
                 self.assertFalse(bad.exists())
+
+
+class TestEncoderCutShort(unittest.TestCase):
+    def test_regression_short_audio_does_not_silently_cut_the_video(self):
+        """Found by the independent review of EPIC-009O (2026-11-12): a 3 s video with 1 s of audio ended with exit 0 and a 1 s file, 20 frames never
+        read (`-shortest`). Now the video keeps its length (3 s, all frames read) and the audio simply ends early; a longer audio is cut at the video's end."""
+        from vidkit.audio import WaveTrackWriter
+        probe = FallbackProbe(FfprobeProbe(), FfmpegInfoProbe())
+        frame = b"\x20" * (16 * 16 * 3)
+        with tempfile.TemporaryDirectory() as tmp:
+            short_audio, long_audio = WaveTrackWriter().silence(Path(tmp) / "s.wav", 1.0), WaveTrackWriter().silence(Path(tmp) / "l.wav", 4.0)
+            for name, seconds, wav, frames in (("short", 3.0, short_audio, 90), ("long", 2.0, long_audio, 60)):
+                out = Path(tmp) / f"{name}.mp4"
+                FfmpegEncoder().encode(iter([frame] * frames), Composition(16, 16, 30, seconds), wav, out)
+                facts = probe.facts(out)
+                self.assertAlmostEqual(facts.duration, seconds, delta=1 / 30, msg=name)
+                self.assertEqual(facts.audio_streams, 1, name)
+
+    def test_regression_frame_source_error_after_ffmpeg_started_leaves_no_file(self):
+        """VK-42, found by the review of 2026-11-12 (incident: untested cleanup path): ffmpeg has already created the output when the frame source fails on frame 11; the encoder kills it and removes the file."""
+        def frames():
+            for _ in range(10):
+                yield b"\x20" * (16 * 16 * 3)
+            raise RuntimeError("source failed on frame 11")
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp) / "o.mp4"
+            with self.assertRaises(RuntimeError):
+                FfmpegEncoder().encode(frames(), Composition(16, 16, 30, 1.0), None, out)
+            self.assertFalse(out.exists())

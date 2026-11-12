@@ -2,7 +2,7 @@
 from __future__ import annotations
 
 from abc import ABC, abstractmethod
-from pathlib import Path
+from pathlib import PurePath
 
 from vidkit.core import Composition
 
@@ -19,5 +19,5 @@ class CommandBuilder(ABC):
     """
 
     @abstractmethod
-    def build(self, executable: str, composition: Composition, audio: Path | None, out: Path, profile: EncodeProfile) -> list[str]:
+    def build(self, executable: str, composition: Composition, audio: PurePath | None, out: PurePath, profile: EncodeProfile) -> list[str]:
         """The full command: `executable` first, raw RGB24 frames on stdin, `out` last. Paths are written with `/` on every system."""

@@ -80,7 +80,7 @@ def main(argv: list[str] | None = None) -> int:
     b.add_argument("--caption", required=True)
     b.add_argument("--source", required=True)
     b.add_argument("--out", required=True, type=Path)
-    b.add_argument("--seconds", type=float, default=2.0)
+    b.add_argument("--seconds", type=float, default=2.0)    # demo defaults: this command only builds the walking-skeleton clip; real builds take a niche pack (D-077)
     b.add_argument("--width", type=int, default=1080)
     b.add_argument("--height", type=int, default=1920)
     b.add_argument("--fps", type=int, default=30)

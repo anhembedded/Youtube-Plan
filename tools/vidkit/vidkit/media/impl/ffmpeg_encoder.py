@@ -44,11 +44,13 @@ class FfmpegEncoder(Encoder):
 
     def encode(self, frames: Iterator[bytes], composition: Composition, audio: Path | None, out: Path) -> None:
         proc = subprocess.Popen(self._command(composition, audio, Path(out)), stdin=subprocess.PIPE, stderr=subprocess.PIPE)
+        written, cut = 0, False
         try:
             for raw in frames:
                 proc.stdin.write(raw)
+                written += 1
         except BrokenPipeError:
-            pass
+            cut = True                              # ffmpeg stopped reading; the exit code and the frame count say why
         except BaseException:
             proc.kill()
             self._close(proc.stdin)
@@ -59,6 +61,11 @@ class FfmpegEncoder(Encoder):
         self._close(proc.stdin)
         err = proc.stderr.read().decode(errors="replace")
         self._close(proc.stderr)
-        if proc.wait() != 0:
+        code = proc.wait()
+        if code != 0:
             Path(out).unlink(missing_ok=True)       # a failed run never leaves a partial video
             raise MediaError("ffmpeg failed: " + err.strip(), file=str(out), fix="read the ffmpeg message and check the input frames")
+        if cut:
+            Path(out).unlink(missing_ok=True)
+            raise MediaError(f"ffmpeg stopped reading after {written} of {composition.frames} frames, so the video would be cut short",
+                             file=str(out), fix="make the audio at least as long as the video")

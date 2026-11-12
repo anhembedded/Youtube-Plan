@@ -24,6 +24,9 @@ class SchedulerContract:
         for bad in ([0.0], [1.0, 2.0], [0.0, 2.0, 2.0], [0.0, 2.0, 1.0], [0.0, 0.01, 1.0]):
             with self.subTest(bad), self.assertRaises(SceneError):
                 self.make().schedule(bad, 30)
+        with self.assertRaises(SceneError) as cm:
+            self.make().schedule([0.0, 0.01, 1.0], 30)
+        self.assertIn("shorter than one frame", str(cm.exception))
 
 
 class TestPerSceneRounding(SchedulerContract, unittest.TestCase):
@@ -44,7 +47,7 @@ class TestCumulativeBoundary(SchedulerContract, unittest.TestCase):
         self.assertEqual(sum(s.frames for s in CumulativeBoundary().schedule(b, 30)), round(b[-1] * 30))
 
     def test_cumulative_boundary_has_no_drift_where_per_scene_rounding_has(self):
-        """VK-10: ten scenes of 3.4 frames: 34 frames in total by per-scene rounding, 34 would be right; here the rounding of 3.4 loses 4."""
+        """VK-10: ten scenes of 3.4 frames are 34 frames in all; per-scene rounding gives 30 (it loses 0.4 frame per scene), the cumulative one gives 34."""
         b = [0.0] + [3.4 / 30 * k for k in range(1, 11)]
         self.assertEqual(sum(s.frames for s in PerSceneRounding().schedule(b, 30)), 30)
         self.assertEqual(sum(s.frames for s in CumulativeBoundary().schedule(b, 30)), 34)

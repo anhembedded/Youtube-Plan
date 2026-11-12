@@ -65,6 +65,8 @@ KNOWN_DEFECTS = {
     "font not found": ("test_regression_font_found_from_other_working_directory", None),
     "zoom-out shake over the padded margin": ("test_regression_zoom_out_of_the_wide_view_does_not_shake", None),
     "any change of the video 07 output (golden frames)": ("test_regression_golden_mid_and_last_frame", None),
+    "video cut short by a shorter audio, silently (review 2026-11-12)": ("test_regression_short_audio_does_not_silently_cut_the_video", None),
+    "half-written file after a frame-source error (review 2026-11-12)": ("test_regression_frame_source_error_after_ffmpeg_started_leaves_no_file", None),
     "spotlight offset": (None, "EPIC-009P"),
     "near-black frames": (None, "EPIC-009P"),
     "silent chunk after cutting": (None, "EPIC-009S"),

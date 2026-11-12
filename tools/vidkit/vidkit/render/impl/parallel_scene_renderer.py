@@ -5,8 +5,9 @@ import pickle
 from collections import deque
 from collections.abc import Iterator
 from concurrent.futures import Future, ProcessPoolExecutor
+from concurrent.futures.process import BrokenProcessPool
 
-from vidkit.core import Ctx
+from vidkit.core import Ctx, VidkitError
 from vidkit.scene import Scene
 
 from ..contracts.stopwatch import Stopwatch
@@ -52,19 +53,33 @@ class ParallelSceneRenderer(FrameSceneRenderer):
             raise RenderError(f"the scene cannot be sent to worker processes: {e}", scene=scene.name,
                               fix="render with one worker, or replace the closure or lambda in a layer with a class") from e
 
+    @staticmethod
+    def _result(scene: Scene, future: Future, first: int, count: int) -> list[bytes]:
+        """The chunk's frames, or a RenderError that names the scene and the frames (a VidkitError of the scene's own layers is passed on as it is)."""
+        try:
+            return future.result()
+        except VidkitError:
+            raise
+        except BrokenProcessPool as e:
+            raise RenderError(f"a worker process died while rendering frames {first}..{first + count - 1}", scene=scene.name,
+                              fix="render with fewer workers (memory may have run out) or with one worker to see the cause") from e
+        except Exception as e:
+            raise RenderError(f"rendering frames {first}..{first + count - 1} failed: {type(e).__name__}: {e}", scene=scene.name,
+                              fix="render with one worker to see the full error") from e
+
     def _raw(self, scene: Scene, ctx: Ctx) -> Iterator[bytes]:
         self._sendable(scene, ctx)
         total = scene.composition.frames
-        spans = [(first, min(self._chunk, total - first)) for first in range(0, total, self._chunk)]
-        pending: deque[Future] = deque()
+        pending: deque[tuple[Future, int, int]] = deque()
         with ProcessPoolExecutor(self._workers, initializer=_start, initargs=(scene, ctx)) as pool:
             try:
-                for first, count in spans:
-                    pending.append(pool.submit(_chunk, first, count))
+                for first in range(0, total, self._chunk):
+                    count = min(self._chunk, total - first)
+                    pending.append((pool.submit(_chunk, first, count), first, count))
                     while len(pending) >= 2 * self._workers:
-                        yield from pending.popleft().result()
+                        yield from self._result(scene, *pending.popleft())
                 while pending:
-                    yield from pending.popleft().result()
+                    yield from self._result(scene, *pending.popleft())
             finally:
-                for future in pending:
+                for future, _, _ in pending:
                     future.cancel()

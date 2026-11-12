@@ -38,9 +38,8 @@ class FrameSceneRenderer(SceneRenderer):
         return scene.frame(scene.composition.time_of(i), ctx)
 
     def frames(self, scene: Scene, ctx: Ctx, first: int, count: int) -> Iterator[Frame]:
-        self._check(scene, first, count)
-        for i in range(first, first + count):
-            yield scene.frame(scene.composition.time_of(i), ctx)
+        self._check(scene, first, count)                 # at the call, not at the first frame
+        return (scene.frame(scene.composition.time_of(i), ctx) for i in range(first, first + count))
 
     def _raw(self, scene: Scene, ctx: Ctx) -> Iterator[bytes]:
         """RGB bytes of every frame in order; a parallel renderer replaces this."""

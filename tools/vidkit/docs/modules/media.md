@@ -52,14 +52,14 @@ flowchart LR
 ### 3.1. Kiểu dữ liệu
 | Tên | Gồm | Đơn vị | Bất biến, lỗi |
 | :--- | :--- | :--- | :--- |
-| `EncodeProfile` | `name`, `crf`, `maxrate_kbps`, `preset` | crf 0..51, kbit/s | `ValueError` khi ngoài khoảng; `sample()` = crf 23, 1700 kbit/s, preset medium; `final()` = crf 18, 3200 kbit/s, preset slow (đúng `QUALITY` cũ, riêng preset của `sample` là `medium` thay vì `slow`, một khác biệt chủ ý để bản nháp nhanh; chưa đo) |
+| `EncodeProfile` | `name`, `crf`, `maxrate_kbps`, `preset`, `level` (4.1), `audio_kbps` (128), `keyframe_seconds` (2,0) | crf 0..51, kbit/s, giây | `ValueError` khi ngoài khoảng; khoảng cách khóa hình tính theo fps (`-g` = giây × fps, không còn 60 cứng, D-076); `sample()` = crf 23, 1700 kbit/s, preset medium; `final()` = crf 18, 3200 kbit/s, preset slow (đúng `QUALITY` cũ, riêng preset của `sample` là `medium` thay vì `slow`, một khác biệt chủ ý để bản nháp nhanh; chưa đo) |
 | `MediaError`, `ToolNotFound` | lớp con của `VidkitError` | — | `ToolNotFound` là lỗi riêng "thiếu công cụ" để `FallbackProbe` bắt được |
 
 ### 3.2. Cổng do `media` khai báo và lớp cài đặt
 | Tên | Phương thức | Tiền và hậu điều kiện | Lỗi |
 | :--- | :--- | :--- | :--- |
 | `CommandBuilder` (cổng) | `build(executable, composition, audio, out, profile) -> list[str]` | thuần, không gọi công cụ; `executable` đầu, đầu vào `rawvideo` rgb24 theo `composition` trên stdin, `out` cuối; **đường dẫn viết bằng `/`** trên mọi hệ điều hành (VK-34) | — |
-| `FfmpegCommandBuilder` | `build` | H.264 high 4.1, yuv420p, BT.709 dải tv, khóa hình mỗi 60 khung, tắt khóa theo cảnh, `-maxrate` và `-bufsize` gấp đôi theo hồ sơ, `+faststart`; khi có `audio`: AAC 128k, `-shortest` | — |
+| `FfmpegCommandBuilder` | `build` | H.264 high ở mức của hồ sơ, yuv420p, BT.709 dải tv, khóa hình mỗi 60 khung, tắt khóa theo cảnh, `-maxrate` và `-bufsize` gấp đôi theo hồ sơ, `+faststart`; khi có `audio`: AAC theo hồ sơ (mặc định 128 kbit/s), **cắt ở độ dài video (`-t`), không bao giờ ở độ dài âm thanh**: âm thanh ngắn hơn không làm video ngắn đi (rà soát độc lập 2026-11-12 tìm ra `-shortest` cắt im lặng video 3 s còn 1 s) | — |
 | `FfmpegEncoder(ffmpeg, profile, builder)` | `encode(frames, composition, audio, out)` | `profile` mặc định `sample()`; tìm `ffmpeg` trên PATH; mọi khung vào ống; **lỗi nguồn khung được ném lại nguyên và không để tệp dở; ffmpeg trả mã khác 0 thì xóa tệp và ném `MediaError` nêu tệp** | `ToolNotFound`, `MediaError` |
 | `FfprobeProbe`, `FfmpegInfoProbe`, `FallbackProbe` | `facts(path)` | CONTRACTS §5.3: `MediaFacts` đo từ tệp; `FallbackProbe` chỉ lùi khi nhận `ToolNotFound` (VK-51) | `MediaError` nêu tệp |
 
@@ -69,8 +69,9 @@ Nhập `core` qua gói gốc (`Composition`, `MediaFacts`, `VidkitError`), `rend
 ## 5. Hành vi và thuật toán
 1. **Ống `rawvideo` (D-073).** Khung đi từ trình sinh khung vào stdin của ffmpeg, không tệp tạm. **Đo 2026-11-12 (Linux, ffmpeg 6.1.1, khung 1080 × 1920 giống hệt nhau, 90 khung):** mã hóa trọn vẹn `sample` 0,87 s và `final` 0,91 s, trong đó `Image.tobytes` của 90 khung đã tốn 0,43 s. Kết luận: ống không phải nút cổ chai, thời gian sẽ do việc dựng khung quyết định. **Giới hạn của số đo:** khung giống hệt nên x264 gần như không phải làm việc; số thật với nội dung thật chỉ có khi dựng video 07 (EPIC-009R); một máy, một lần chạy.
 2. **Hai mức chất lượng (VK-32, phần chất lượng).** `sample` để duyệt nhanh, `final` để giao. Trần bit rate giữ tệp dưới 50 MiB (D-028) cho video tới khoảng hai phút (ghi chú của mã cũ, chưa đo lại).
-3. **Lỗi sạch.** Trình sinh khung ném lỗi: kill ffmpeg, đóng ống, xóa tệp, ném lại lỗi gốc. ffmpeg lỗi: xóa tệp, `MediaError` nêu tệp. `BrokenPipeError` được bỏ qua để lỗi thật của ffmpeg (stderr) là thứ báo lên.
-4. **Đo tệp (VK-51).** Như CONTRACTS §5.3: `ffprobe` trước, thiếu công cụ thì đọc banner của `ffmpeg -i`.
+3. **Âm thanh ngắn hơn video.** Encoder không biết độ dài âm thanh và không im lặng cắt video: video luôn đủ độ dài khai báo, âm thanh dừng sớm; kiểm âm thanh có đủ độ dài là việc của quy tắc kiểm định (`qa`, `AU-*`). Nếu ffmpeg vẫn dừng đọc khung giữa chừng (ống bị đóng) mà thoát mã 0, encoder xóa tệp và báo `MediaError` nêu số khung đã nhận.
+4. **Lỗi sạch.** Trình sinh khung ném lỗi: kill ffmpeg, đóng ống, xóa tệp, ném lại lỗi gốc. ffmpeg lỗi: xóa tệp, `MediaError` nêu tệp. `BrokenPipeError` được bỏ qua để lỗi thật của ffmpeg (stderr) là thứ báo lên.
+5. **Đo tệp (VK-51).** Như CONTRACTS §5.3: `ffprobe` trước, thiếu công cụ thì đọc banner của `ffmpeg -i`.
 
 ## 6. Lỗi
 | Điều kiện | Lỗi | Nêu |
