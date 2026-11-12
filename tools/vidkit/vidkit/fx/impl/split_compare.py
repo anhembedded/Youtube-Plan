@@ -12,7 +12,7 @@ __all__ = ["SplitCompare"]
 
 
 class SplitCompare(Overlay):
-    """The top half shows `focus_a` of `picture_a`, the bottom half `focus_b` of `picture_b` (boxes in picture pixels); each half slides in from its own
+    """The top half shows `focus_a` of `picture_a`, the bottom half `focus_b` of `picture_b` (boxes in picture pixels); each half shows its box with `margin` times its size around it (so the detail is not cut), slides in from its own
     side over `slide` seconds and pushes in slowly. It paints the whole frame, so it is the bottom layer; the source line names both pictures.
 
     >>> SplitCompare(None, None, (0, 0, 10, 10), (0, 0, 10, 10), None, "A | B", (0.0, 2.0)).fx_id
@@ -22,9 +22,9 @@ class SplitCompare(Overlay):
     kind, text = "image", ""
 
     def __init__(self, picture_a: Picture, picture_b: Picture, focus_a: tuple[float, float, float, float], focus_b: tuple[float, float, float, float],
-                 sampler: ImageSampler, source: str, span: tuple[float, float], slide: float = 0.6, push: float = 0.05) -> None:
+                 sampler: ImageSampler, source: str, span: tuple[float, float], slide: float = 0.6, push: float = 0.05, margin: float = 1.7) -> None:
         self._pa, self._pb, self._fa, self._fb, self._sampler = picture_a, picture_b, focus_a, focus_b, sampler
-        self._source, self._span, self._slide, self._push = source, span, slide, push
+        self._source, self._span, self._slide, self._push, self._margin = source, span, slide, push, margin
 
     @property
     def moving(self) -> bool:
@@ -43,7 +43,7 @@ class SplitCompare(Overlay):
 
     def _half(self, picture: Picture, focus, size: tuple[int, int], t: float) -> Image.Image:
         x0, y0, x1, y1 = focus
-        width = max(x1 - x0, (y1 - y0) * size[0] / size[1]) * 1.25 / (1 + self._push * (t - self._span[0]))
+        width = max(x1 - x0, (y1 - y0) * size[0] / size[1]) * self._margin / (1 + self._push * (t - self._span[0]))
         cx, cy = (x0 + x1) / 2, (y0 + y1) / 2
         return self._sampler.sample(picture, Crop(cx - width / 2, cy - width * size[1] / size[0] / 2, width), size)
 

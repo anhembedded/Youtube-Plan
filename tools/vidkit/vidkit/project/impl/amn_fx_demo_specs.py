@@ -79,7 +79,7 @@ class AmnFxDemoSpecs(FxDemoSpecs):
         return FxDemo("FX-03", "Spotlight", self._scene("FX-03", "Spotlight", layers), (self._cue(art, "SFX-02", 1.0),), "everything but the green handle is dimmed")
 
     def _bracket(self, art: DemoArt) -> FxDemo:
-        cam = self._camera(art.sword, [(0.0, self._box(2030, 1440, 4900)), (5.0, self._box(2030, 1440, 4700))])
+        cam = self._camera(art.sword, [(0.0, self._box(2030, 1500, 4500)), (5.0, self._box(2030, 1500, 4300))])
         layers = [self._base(art.sword, cam), ScaleBracket(cam, LENGTH, "00 cm (demo)", (1.0, 4.4))]
         return FxDemo("FX-04", "Scale bracket", self._scene("FX-04", "Scale bracket", layers), (self._cue(art, "SFX-04", 1.0), self._cue(art, "SFX-04", 1.7)),
                       "a bracket grows along the sword and a size label appears")
@@ -100,12 +100,12 @@ class AmnFxDemoSpecs(FxDemoSpecs):
         return FxDemo("FX-07", "Info card", self._scene("FX-07", "Info card", layers), (self._cue(art, "SFX-05", 0.9), self._cue(art, "SFX-04", 1.0)), "a context card slides in")
 
     def _journey(self, art: DemoArt) -> FxDemo:
-        cam = self._camera(art.route_map, [(0.0, CameraBox(540, 960, 1920)), (5.0, CameraBox(570, 980, 1700))])
-        route = [(637, 453), (611, 968), (575, 1340)]
-        layers = [self._base(art.route_map, cam), MapJourney(cam, route, (1.0, 4.6), draw_seconds=2.4)]
+        cam = self._camera(art.route_map, [(0.0, CameraBox(540, 960, 1920)), (2.4, CameraBox(600, 800, 1500)), (5.0, CameraBox(590, 1060, 1400))])
+        route = [(637, 453), (500, 700), (611, 968), (560, 1200), (620, 1480)]
+        layers = [self._base(art.route_map, cam), MapJourney(cam, route, (0.8, 4.6), draw_seconds=3.2)]
         return FxDemo("FX-08", "Map journey", self._scene("FX-08", "Map journey", layers),
-                      (self._cue(art, "SFX-03", 0.2), self._cue(art, "SFX-04", 1.0), self._cue(art, "SFX-04", 2.4), self._cue(art, "SFX-04", 3.4)),
-                      "a glowing route is drawn from Hanoi through Thanh Hoa, with a tick at each stop")
+                      (self._cue(art, "SFX-03", 0.2), self._cue(art, "SFX-04", 0.9), self._cue(art, "SFX-04", 1.7), self._cue(art, "SFX-04", 2.5), self._cue(art, "SFX-04", 3.2)),
+                      "a curved route is drawn from Hanoi through Thanh Hoa and on along the coast while the camera follows, a tick at each stop")
 
     def _question(self, art: DemoArt) -> FxDemo:
         cam = self._camera(art.sword, [(0.0, self._box(1900, 1440, 3600)), (5.0, self._box(2600, 1440, 2400))])

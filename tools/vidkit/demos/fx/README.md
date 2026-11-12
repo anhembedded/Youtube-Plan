@@ -5,7 +5,7 @@
 ## At a glance
 - **Việc:** 13 clip mẫu, mỗi hiệu ứng một clip 5 giây (FX-10: 6 giây), dựng bằng chính bộ công cụ, kèm tiếng động của kênh đặt đúng chỗ; `FX-all_reel.mp4` nối cả 13 clip (66 giây) để xem một mạch.
 - **Không làm:** đây không phải video của kênh, không có giọng đọc, không đăng ở đâu cả. Chữ trong clip ("00 cm (demo)", "c. 500 BCE (demo text)") là chữ giữ chỗ, không phải dữ kiện.
-- **Giới hạn:** bản cài đặt đầu tiên của từng hiệu ứng; chưa có ảnh vàng (VK-13), chưa qua rà soát hình ảnh; khổ 720 × 1280, 30 fps, hồ sơ mã hóa `sample`; ảnh lấy từ video 07 (`dong-son-short-sword-2026`, ảnh bảo tàng đã có trong repo).
+- **Giới hạn:** bản chỉnh lần 1 (sau nhận xét của owner: thẻ FX-07 không đè nhãn, tuyến FX-08 cong và máy theo, thước FX-04 ngang và lớn, lề FX-06 rộng hơn); bản cài đặt đầu tiên của từng hiệu ứng; chưa có ảnh vàng (VK-13), chưa qua rà soát hình ảnh; khổ 720 × 1280, 30 fps, hồ sơ mã hóa `sample`; ảnh lấy từ video 07 (`dong-son-short-sword-2026`, ảnh bảo tàng đã có trong repo).
 - **Xong khi:** owner xem và cho biết hiệu ứng nào giữ, sửa, bỏ; chốt mức tiếng động.
 - **Chờ:** ý kiến của owner.
 - **Tiếp theo:** sửa theo nhận xét, rồi ảnh vàng cho từng hiệu ứng (VK-13).
@@ -16,11 +16,11 @@
 | `FX-01_micro-push` | Micro push | Đẩy vào chậm và đều trên cả hiện vật | SFX-01 whoosh (0,2) |
 | `FX-02_pan-and-tilt-reveal` | Pan and tilt reveal | Máy lia từ cán sang mũi kiếm | SFX-01 whoosh (0,1), SFX-08 chuông xoay (0,6) |
 | `FX-03_spotlight` | Spotlight | Cả khung tối đi, chỉ phần cán xanh sáng | SFX-02 chime (1,0) |
-| `FX-04_scale-bracket` | Scale bracket | Thước đo mọc dần dọc thanh kiếm, hiện nhãn kích thước | SFX-04 tick (1,0 và 1,7) |
+| `FX-04_scale-bracket` | Scale bracket | Thước đo ngang mọc dần từ đầu này sang đầu kia dưới thanh kiếm, có mốc hai đầu và nhãn kích thước lớn | SFX-04 tick (1,0 và 1,7) |
 | `FX-05_loupe-inset` | Loupe inset | Vòng tròn phóng to hoa văn ở cán, có đường nối về vị trí thật | SFX-04 tick (1,0) |
-| `FX-06_split-compare` | Split compare | Hai hiện vật trên và dưới, mỗi bên một chi tiết, trượt vào từ hai phía | SFX-01 whoosh (0,1), SFX-02 chime (0,8) |
-| `FX-07_info-card` | Info card | Thẻ ngữ cảnh trượt lên | SFX-05 card (0,9), SFX-04 tick (1,0) |
-| `FX-08_map-journey` | Map journey | Tuyến sáng vẽ từ Hà Nội qua Thanh Hóa xuống phía nam | SFX-03 sóng (0,2), SFX-04 tick (1,0; 2,4; 3,4) |
+| `FX-06_split-compare` | Split compare | Hai hiện vật trên và dưới, mỗi bên một chi tiết có chừa lề (không cắt sát), trượt vào từ hai phía | SFX-01 whoosh (0,1), SFX-02 chime (0,8) |
+| `FX-07_info-card` | Info card | Thẻ ngữ cảnh trượt lên, nằm dưới nhãn clip (không còn đè) | SFX-05 card (0,9), SFX-04 tick (1,0) |
+| `FX-08_map-journey` | Map journey | Tuyến sáng cong vẽ từ Hà Nội qua Thanh Hóa rồi dọc bờ biển xuống phía nam, máy quay đi theo | SFX-03 sóng (0,2), SFX-04 tick (0,9; 1,7; 2,5; 3,2) |
 | `FX-09_question-card` | Question card | Thẻ câu hỏi cao trào, vòng sáng đập nhịp | SFX-08 chuông xoay và SFX-02 chime (1,0) |
 | `FX-10_two-layer-card` | Two-layer card | Thẻ đóng: tên hiện vật và nguồn, rồi âm kéo dài | SFX-05 card (1,0), SFX-07 linger (1,6) |
 | `FX-11_crossfade` | Crossfade | Hiện vật này tan vào hiện vật kia | SFX-01 whoosh (2,2) |

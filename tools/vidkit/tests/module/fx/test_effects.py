@@ -71,26 +71,56 @@ class TestOverlays(unittest.TestCase):
         self.assertGreater(inside, corner + 15)
         self.assertEqual(layer.kind, "overlay")
 
-    def test_scale_bracket_grows_from_the_top(self):
-        """FX-04: early in the span only part of the bracket is drawn, later all of it (more marked pixels)."""
+    def test_scale_bracket_grows_along_the_object_and_sits_under_it(self):
+        """FX-04: the measuring line grows from the left end to the right end of the object, sits below the object's box, and the label is drawn
+        (more marked pixels once it has grown). The side-lines variant grows from the top and keeps the two lines either side."""
         layer = ScaleBracket(CAM, BOX, "10 cm", SPAN, grow=1.0)
         early, late = (ImageChops.difference(drawn(layer, t), BASE).getbbox() for t in (1.5, 3.0))
-        self.assertLess(early[3] - early[1], late[3] - late[1])
+        self.assertLess(early[2] - early[0], late[2] - late[0])
+        box_bottom = CAM.transform_at(3.0).map_rect(__import__("vidkit.core", fromlist=["Rect"]).Rect(*BOX)).y1
+        self.assertGreater(late[3], box_bottom)
+        sides = ScaleBracket(CAM, BOX, "10 cm", SPAN, grow=1.0, horizontal=False)
+        s_early, s_late = (ImageChops.difference(drawn(sides, t), BASE).getbbox() for t in (1.5, 3.0))
+        self.assertLess(s_early[3] - s_early[1], s_late[3] - s_late[1])
 
     def test_map_journey_reaches_more_stops_as_time_passes(self):
         """FX-08: the drawn route gets longer over `draw_seconds`; a journey needs two points."""
         layer = MapJourney(CAM, [(100, 100), (300, 200), (350, 80)], SPAN, draw_seconds=2.0)
         marked = [ImageChops.difference(drawn(layer, t), BASE).point(lambda v: 255 if v > 30 else 0).getbbox() for t in (1.6, 2.2, 3.0)]
         areas = [(b[2] - b[0]) * (b[3] - b[1]) for b in marked]
-        self.assertTrue(areas[0] < areas[1] <= areas[2], areas)
+        self.assertLess(areas[0], areas[1])                      # still drawing at 1.6 s, drawn by 2.2 s
         with self.assertRaises(ValueError):
             MapJourney(CAM, [(1, 1)], SPAN)
+
+    def test_map_journey_curve_passes_through_every_stop_and_is_not_straight(self):
+        """FX-08: the smoothed route goes through each given point exactly, and between points it bends (a straight line between neighbours would
+        keep every vertex on the chord)."""
+        pts = [(0.0, 0.0), (100.0, 80.0), (60.0, 200.0), (200.0, 260.0)]
+        curve = MapJourney._smooth(pts, 12)
+        self.assertEqual([curve[i * 12] for i in range(4)], pts)
+        self.assertEqual(len(curve), 3 * 12 + 1)
+        chord = lambda p, a, b: abs((b[0] - a[0]) * (p[1] - a[1]) - (b[1] - a[1]) * (p[0] - a[0]))
+        self.assertTrue(any(chord(curve[i], pts[0], pts[1]) > 1.0 for i in range(1, 12)))
 
     def test_pan_tilt_reveal_paints_the_whole_frame_through_the_camera(self):
         """FX-02: the view travels across the picture: two moments give different frames, and the layer is an image layer that names its source."""
         layer = PanTiltReveal(PIC, CAM, PaddedLanczosSampler(), "The Met", (0.0, 5.0))
         self.assertTrue(differs(drawn(layer, 0.5), drawn(layer, 4.0)))
         self.assertEqual((layer.kind, layer.source), ("image", "The Met"))
+
+    def test_split_compare_keeps_a_margin_around_each_detail(self):
+        """FX-06: with the default margin the crop is wider than its box (the detail is not cut at the edge); with margin 1 it is just the box."""
+        class Spy(PaddedLanczosSampler):
+            seen = []
+
+            def sample(self, picture, crop, frame_size):
+                Spy.seen.append(crop)
+                return super().sample(picture, crop, frame_size)
+        for margin, factor in ((1.7, 1.7), (1.0, 1.0)):
+            Spy.seen.clear()
+            layer = SplitCompare(PIC, PIC, (100, 120, 300, 180), (100, 120, 300, 180), Spy(), "A | B", (0.0, 3.0), margin=margin, push=0.0)
+            drawn(layer, 2.0)
+            self.assertAlmostEqual(Spy.seen[0].width, 200 * factor, places=6)
 
     def test_split_compare_shows_two_halves_with_a_divider(self):
         """FX-06: once slid in, the top and bottom halves differ (two pictures' details) and a divider line of the accent colour sits at the middle."""

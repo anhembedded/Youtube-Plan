@@ -23,10 +23,11 @@ class MapJourney(Overlay):
     fx_id, title = "FX-08", "Map journey"
     kind, source, text = "overlay", "", ""
 
-    def __init__(self, camera: Camera, points: Sequence[tuple[float, float]], span: tuple[float, float], draw_seconds: float = 2.0, edge: float = 0.4) -> None:
+    def __init__(self, camera: Camera, points: Sequence[tuple[float, float]], span: tuple[float, float], draw_seconds: float = 2.0, edge: float = 0.4, curve: bool = True) -> None:
         if len(points) < 2:
             raise ValueError("a journey needs at least two points")
-        self._camera, self._points, self._span, self._draw, self._edge = camera, tuple(points), span, draw_seconds, edge
+        self._camera, self._points, self._span, self._draw, self._edge, self._curve = camera, tuple(points), span, draw_seconds, edge, curve
+        self._steps = 12 if curve else 1
 
     @property
     def moving(self) -> bool:
@@ -39,10 +40,23 @@ class MapJourney(Overlay):
     def amount(self, t: float) -> float:
         return fade(t, self._span[0], self._span[1], self._edge)
 
+    @staticmethod
+    def _smooth(pts: list[tuple[float, float]], steps: int) -> list[tuple[float, float]]:
+        """A smooth curve through the points (Catmull-Rom), `steps` pieces between neighbours; the original points stay on it."""
+        padded = [pts[0], *pts, pts[-1]]
+        out = [pts[0]]
+        for i in range(1, len(padded) - 2):
+            p0, p1, p2, p3 = padded[i - 1], padded[i], padded[i + 1], padded[i + 2]
+            for s in range(1, steps + 1):
+                u = s / steps
+                out.append(tuple(0.5 * (2 * p1[j] + (-p0[j] + p2[j]) * u + (2 * p0[j] - 5 * p1[j] + 4 * p2[j] - p3[j]) * u * u
+                                       + (-p0[j] + 3 * p1[j] - 3 * p2[j] + p3[j]) * u ** 3) for j in range(2)))
+        return out
+
     def _route(self, t: float) -> tuple[list[tuple[float, float]], int]:
         """The frame-space polyline reached at `t` and how many stops it has reached."""
         to_frame = self._camera.transform_at(t)
-        pts = [to_frame.apply_point(*p) for p in self._points]
+        pts = [to_frame.apply_point(*p) for p in (self._smooth(list(self._points), self._steps) if self._curve else self._points)]
         lengths = [((b[0] - a[0]) ** 2 + (b[1] - a[1]) ** 2) ** 0.5 for a, b in zip(pts, pts[1:])]
         reach = max(0.0, min(1.0, (t - self._span[0]) / self._draw)) * sum(lengths)
         out, done = [pts[0]], 1
@@ -54,7 +68,7 @@ class MapJourney(Overlay):
                 u = reach / n if n else 0
                 out.append((a[0] + (b[0] - a[0]) * u, a[1] + (b[1] - a[1]) * u))
                 break
-        return out, done
+        return out, (done - 1) // self._steps + 1
 
     def draw(self, canvas: Canvas, t: float, ctx: Ctx) -> None:
         a = self.amount(t)
