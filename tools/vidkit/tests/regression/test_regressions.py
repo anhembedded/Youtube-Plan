@@ -8,10 +8,9 @@ from pathlib import Path
 from PIL import Image, ImageFont
 
 from tests.fakes.doubles import SMALL, make_ctx, make_picture
-from vidkit.core import PillowCanvas, PillowTextRenderer
+from vidkit.core import PillowCanvas, PillowTextRenderer, TextStyle
 from vidkit.fx import ImageLayer, MicroPush
 from vidkit.niche import SingleObjectRequest, SingleObjectUseCase
-from vidkit.scene import LayeredScene
 from vidkit.scene import LayeredScene
 
 GOLDEN = Path(__file__).parent / "golden"
@@ -28,7 +27,7 @@ class TestRegressions(unittest.TestCase):
         """Video 07 dong-son-short-sword-2026, timeline text "2,000+" (D-067 section 1): text with partial opacity punched holes in the frame.
         Here a 40 percent opaque caption is composited and every pixel must stay opaque."""
         canvas = PillowCanvas((200, 80), (30, 30, 30))
-        canvas.composite(PillowTextRenderer().render((200, 80), "2,000+", ImageFont.load_default(40), (100, 40), alpha=102, stroke_width=2))
+        canvas.composite(PillowTextRenderer().render((200, 80), "2,000+", ImageFont.load_default(40), (100, 40), TextStyle((255, 255, 255), 102, (20, 20, 20), 2)))
         self.assertTrue(all(p[3] == 255 for p in canvas.image.getdata()))
 
     def test_regression_font_found_from_other_working_directory(self):

@@ -1,7 +1,7 @@
 """A caption that fades in, drawn on a transparent layer (VK-05)."""
 from __future__ import annotations
 
-from vidkit.core import Canvas, Ctx
+from vidkit.core import Canvas, Ctx, TextStyle
 from vidkit.scene import Layer
 
 __all__ = ["TextLayer"]
@@ -31,6 +31,6 @@ class TextLayer(Layer):
         w, h = canvas.size
         opacity = min(1.0, (t - self._span[0]) / self._fade) if self._fade > 0 else 1.0
         font = ctx.fonts.load(max(8, round(self._base * w / 1080)), bold=True)
-        layer = ctx.text.render(canvas.size, self._text, font, (w / 2, ctx.theme.title_y * h / 1920), ctx.theme.text, 255, ctx.theme.stroke,
-                                max(1, round(3 * w / 1080)))
+        layer = ctx.text.render(canvas.size, self._text, font, (w / 2, ctx.theme.title_y * h / 1920), TextStyle(ctx.theme.text, 255, ctx.theme.stroke,
+                                max(1, round(3 * w / 1080))))
         canvas.composite(layer, opacity)

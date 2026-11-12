@@ -1,25 +1,97 @@
 """The Pillow implementation of TextRenderer."""
 from __future__ import annotations
 
-from PIL import Image, ImageDraw, ImageFont
+from collections.abc import Sequence
 
-from ..contracts.text import TextRenderer
-from ..models.types import Colour
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
+
+from ..contracts.text import Font, TextRenderer
+from ..models.rect import Rect
+from ..models.text import TextStyle
 
 __all__ = ["PillowTextRenderer"]
 
+INK_ALPHA = 32            # a pixel counts as ink above this alpha
+PUNCTUATION = ",;:—"
+PUNCTUATION_BONUS = 0.25  # of max_width, for a break after punctuation
+
+
+def _size(font: Font) -> float:
+    return float(getattr(font, "size", 10))
+
 
 class PillowTextRenderer(TextRenderer):
-    """Text on a transparent layer (VK-05).
+    """Text on a transparent layer (VK-05), with an outline and a blurred shadow behind it.
 
-    >>> layer = PillowTextRenderer().render((40, 20), "A", ImageFont.load_default(14), (20, 10), alpha=128)
+    >>> r = PillowTextRenderer()
+    >>> font = ImageFont.load_default(14)
+    >>> layer = r.render((40, 20), "A", font, (20, 10), TextStyle((255, 255, 255), 128))
     >>> (layer.size, layer.getpixel((0, 0)))
     ((40, 20), (0, 0, 0, 0))
+    >>> r.wrap("", font, 100)
+    ['']
     """
 
-    def render(self, size: tuple[int, int], text: str, font: ImageFont.FreeTypeFont | ImageFont.ImageFont, centre: tuple[float, float],
-               fill: Colour = (255, 255, 255), alpha: int = 255, stroke: Colour = (20, 20, 20), stroke_width: int = 0) -> Image.Image:
-        layer = Image.new("RGBA", size, (0, 0, 0, 0))
-        ImageDraw.Draw(layer).text(centre, text, font=font, fill=fill + (alpha,), anchor="mm", stroke_width=stroke_width,
-                                   stroke_fill=stroke + (alpha,))
-        return layer
+    def render(self, size: tuple[int, int], text: str, font: Font, centre: tuple[float, float], style: TextStyle) -> Image.Image:
+        return self.render_lines(size, [text], font, centre, style)
+
+    def render_lines(self, size: tuple[int, int], lines: Sequence[str], font: Font, centre: tuple[float, float], style: TextStyle,
+                     line_height: float = 1.15) -> Image.Image:
+        pitch = _size(font) * line_height
+        first = centre[1] - pitch * len(lines) / 2 + pitch / 2
+        text = Image.new("RGBA", size, (0, 0, 0, 0))
+        draw = ImageDraw.Draw(text)
+        shadow = Image.new("RGBA", size, (0, 0, 0, 0)) if style.shadow else None
+        for i, line in enumerate(lines):
+            xy = (centre[0], first + i * pitch)
+            if style.shadow:
+                s = style.shadow
+                ImageDraw.Draw(shadow).text((xy[0] + s.dx, xy[1] + s.dy), line, font=font, fill=s.colour + (s.alpha,), anchor="mm",
+                                            stroke_width=s.spread, stroke_fill=s.colour + (s.alpha,))
+            draw.text(xy, line, font=font, fill=style.fill + (style.alpha,), anchor="mm", stroke_width=style.stroke_width,
+                      stroke_fill=style.stroke + (style.alpha,))
+        if shadow is None:
+            return text
+        if style.shadow.blur > 0:
+            shadow = shadow.filter(ImageFilter.GaussianBlur(style.shadow.blur))
+        shadow.alpha_composite(text)
+        return shadow
+
+    def wrap(self, text: str, font: Font, max_width: float, balance: bool = True) -> list[str]:
+        lines = self._greedy(text, font, max_width)
+        if balance and len(lines) == 2:
+            return self._balanced(text.split(), font, max_width) or lines
+        return lines
+
+    @staticmethod
+    def _greedy(text: str, font: Font, max_width: float) -> list[str]:
+        out, current = [], ""
+        for word in text.split():
+            trial = (current + " " + word).strip()
+            if font.getlength(trial) <= max_width or not current:
+                current = trial
+            else:
+                out.append(current)
+                current = word
+        out.append(current)
+        return out
+
+    @staticmethod
+    def _balanced(words: list[str], font: Font, max_width: float) -> list[str] | None:
+        best = None
+        for i in range(1, len(words)):
+            a, b = " ".join(words[:i]), " ".join(words[i:])
+            wa, wb = font.getlength(a), font.getlength(b)
+            if max(wa, wb) > max_width:
+                continue
+            cost = abs(wa - wb) - (PUNCTUATION_BONUS * max_width if words[i - 1][-1] in PUNCTUATION else 0)
+            if best is None or cost < best[0]:
+                best = (cost, [a, b])
+        return best[1] if best else None
+
+    def measure(self, lines: Sequence[str], font: Font, line_height: float = 1.15) -> tuple[float, float]:
+        return max((font.getlength(line) for line in lines), default=0.0), len(lines) * _size(font) * line_height
+
+    def ink_bounds(self, layer: Image.Image) -> Rect | None:
+        box = layer.getchannel("A").point(lambda v: 255 if v > INK_ALPHA else 0).getbbox()
+        return Rect(*box) if box else None
