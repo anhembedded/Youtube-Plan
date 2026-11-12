@@ -33,11 +33,13 @@ class TestBuildClip(unittest.TestCase):
         self.assertEqual(len(manifest["output"]["sha256_12"]), 12)
 
     def test_real_encoder_failure_is_a_media_error_naming_the_file(self):
-        """VK-42: ffmpeg given an audio file that does not exist fails with a MediaError, not a traceback."""
+        """VK-42: ffmpeg given an audio file that does not exist fails with a MediaError, and no partial video is left."""
         with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp) / "o.mp4"
             with self.assertRaises(MediaError) as cm:
-                FfmpegEncoder().encode(iter([b"\x00" * (2 * 2 * 3)]), Composition(2, 2, 30, 1.0), Path(tmp) / "nope.wav", Path(tmp) / "o.mp4")
-        self.assertIn("o.mp4", str(cm.exception))
+                FfmpegEncoder().encode(iter([b"\x00" * (2 * 2 * 3)]), Composition(2, 2, 30, 1.0), Path(tmp) / "nope.wav", out)
+            self.assertIn("o.mp4", str(cm.exception))
+            self.assertFalse(out.exists(), "a failed run must not leave a partial video")
 
     def test_failing_frame_source_leaves_no_half_written_file(self):
         """A frame generator that raises after one frame: the caller sees that error and no partial video remains."""

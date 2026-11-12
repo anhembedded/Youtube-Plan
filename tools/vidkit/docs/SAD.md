@@ -68,7 +68,7 @@ Mũi tên là "nhập" (import) ở mức mã, theo D-072: cổng là lớp tr�
 
 | Mô-đun | Trách nhiệm | Nội dung chính | Dùng | Chuyển từ mã hiện nay |
 | :--- | :--- | :--- | :--- | :--- |
-| `core` | Toán và vẽ, kiểu dùng chung, không biết gì về video | `Composition`, `Span`, `Rect`, `Finding`, `Registry`, `Affine`, `Camera` (khóa thời gian), easing và nội suy có kẹp, `Canvas` ghép lớp RGBA, chữ (xuống dòng, viền, lớp trong suốt), vùng an toàn | Pillow | `cam`, `move`, `wide`, `ease`, `lerp`, `text`, `put`, `fade` của `render_lib.py` |
+| `core` | Toán và vẽ, kiểu dùng chung, không biết gì về video | `Composition`, `Span`, `Rect`, `Registry`, `Affine`, `Camera` (khóa thời gian), easing và nội suy có kẹp, `Canvas` ghép lớp RGBA, chữ (xuống dòng, viền, lớp trong suốt), vùng an toàn | Pillow | `cam`, `move`, `wide`, `ease`, `lerp`, `text`, `put`, `fade` của `render_lib.py` |
 | `scene` | Mô hình dòng thời gian | `Scene`, `Layer` (giao diện), `FnLayer`, `Sequence` (cảnh lồng), `Transition` (giao diện) | `core` | `SEGMENTS`, `crossfade`, `orient` |
 | `fx` | Hiệu ứng và chuyển cảnh | `FX-01` đến `FX-10` mỗi cái một class; chuyển cảnh chéo, mở mềm, quét | `scene`, `core` | `spot`, `loupe`, `caliper`, `_split`, `_route`, `card_in`, `_open` trong `segments.py` |
 | `assets` | Nạp và quản tài nguyên | font, ảnh (màu nền, cỡ), bản đồ, sổ `VA-nn`, `SFX-nn`, `BGM-nn` | `core` | `maps.py`, nạp ảnh, tìm `FONTS` |

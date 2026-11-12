@@ -65,4 +65,5 @@ class FfmpegEncoder(Encoder):
         err = proc.stderr.read().decode(errors="replace")
         self._close(proc.stderr)
         if proc.wait() != 0:
+            Path(out).unlink(missing_ok=True)       # a failed run never leaves a partial video
             raise MediaError("ffmpeg failed: " + err.strip(), file=str(out), fix="read the ffmpeg message and check the input frames")

@@ -16,7 +16,7 @@ class LayerContract:
         start, end = layer.span
         self.assertLess(start, end)
         if layer.kind == "image":
-            self.assertTrue(layer.source.strip())
+            self.assertEqual(layer.text, "")        # an empty source is a lint finding (LINT-SOURCE-LINE), not a contract breach
         else:
             self.assertEqual(layer.source, "")
         a, b = PillowCanvas((60, 100)), PillowCanvas((60, 100))

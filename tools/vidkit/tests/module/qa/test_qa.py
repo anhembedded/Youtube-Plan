@@ -38,6 +38,11 @@ class TestFacts(unittest.TestCase):
         self.assertEqual(codes, {"FACT-SIZE", "FACT-FPS", "FACT-DURATION", "FACT-STREAMS"})
         self.assertTrue(all(f.file == "a.mp4" for f in ProbeFactsChecker(FixedProbe(bad)).check(Path("a.mp4"), COMP)), "the file must be named")
 
+    def test_no_audio_expected_when_the_clip_has_none(self):
+        silent = MediaFacts(1080, 1920, 30.0, 2.0, 1, 0)
+        self.assertEqual(ProbeFactsChecker(FixedProbe(silent), expect_audio=False).check(Path("a.mp4"), COMP), [])
+        self.assertEqual({f.code for f in ProbeFactsChecker(FixedProbe(silent)).check(Path("a.mp4"), COMP)}, {"FACT-STREAMS"})
+
     def test_one_frame_of_duration_tolerance(self):
         near = MediaFacts(1080, 1920, 30.0, 2.03, 1, 1)
         self.assertEqual(ProbeFactsChecker(FixedProbe(near)).check(Path("a.mp4"), COMP), [])
