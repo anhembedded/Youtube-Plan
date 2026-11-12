@@ -36,5 +36,7 @@ class FocusCropPlanner(CropPlanner):
         (iw, ih), (w, h) = image_size, frame_size
         if min(iw, ih, w, h) <= 0:
             raise ValueError("sizes must be above 0")
+        if push <= -1:
+            raise ValueError("push must be above -1")
         ch = iw * h / w / (1 + push)
         return CameraBox(iw / 2, ih / 2 + ch * (self._fraction(frame_size) - 0.5), ch)

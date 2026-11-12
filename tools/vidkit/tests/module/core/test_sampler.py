@@ -77,3 +77,31 @@ class TestSampler(unittest.TestCase):
             xs.append(red_centroid(c)[0])
         steps = [b - a for a, b in zip(xs, xs[1:])]
         self.assertTrue(all(abs(st) < 8 for st in steps), steps)
+
+
+class TestSamplerAgreesWithCamera(unittest.TestCase):
+    def test_transform_at_matches_the_sampler_output(self):
+        """VK-06: the marker's pixel in the sampled frame is where the camera's transform says, at every reduction factor (crop width 100 to 2400)."""
+        from vidkit.core import Affine, SmoothStep, FocusCropPlanner, PlannedCameraFactory, CameraBox, CameraKey
+        pic, s = soft_picture(), PaddedLanczosSampler()
+        planner = FocusCropPlanner(0.5, 100)
+        for ch in (100, 300, 700, 1500, 2400):
+            cam = PlannedCameraFactory(planner, SmoothStep()).build([CameraKey(0.0, CameraBox(120, 80, ch))], pic.image.size, (100, 100))
+            frame = s.sample(pic, cam.crop_at(0.0), (100, 100))
+            ex, ey = cam.transform_at(0.0).apply_point(120, 80)             # centre of the marker in picture pixels
+            if 0 <= ex < 100 and 0 <= ey < 100:
+                got = red_centroid(frame)
+                self.assertAlmostEqual(got[0], ex, delta=1.2, msg=f"x at height {ch}")
+                self.assertAlmostEqual(got[1], ey, delta=1.2, msg=f"y at height {ch}")
+
+    def test_wide_crop_larger_than_the_picture_with_reduction_keeps_backdrop_and_picture(self):
+        """VK-07: a view 8 times wider than the picture (reduce factor above 1) shows the picture small and the backdrop all around."""
+        pic = picture()
+        frame = PaddedLanczosSampler().sample(pic, Crop(-1050, -700, 2400), (100, 100))
+        self.assertEqual(frame.getpixel((1, 1)), (143, 140, 142, 255))
+        self.assertEqual(frame.getpixel((98, 98)), (143, 140, 142, 255))
+        self.assertTrue(any(frame.getpixel((x, y))[0] > 200 for x in range(100) for y in range(100)))
+
+    def test_cache_size_must_be_positive(self):
+        with self.assertRaises(ValueError):
+            PaddedLanczosSampler(max_cached=0)

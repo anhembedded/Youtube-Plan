@@ -37,7 +37,7 @@ gantt
 
     section Cai dat
     EPIC-009M Khung test day du :m, after z, 2d
-    EPIC-009N Cai dat core :active, n, after m b, 3d
+    EPIC-009N Cai dat core :done, n, after m b, 3d
     EPIC-009O Cai dat scene media render :o, after m c n, 3d
     EPIC-009P Cai dat fx :p, after n o, 4d
     EPIC-009Q assets va qa toi thieu :q, after n, 2d
@@ -74,7 +74,7 @@ Ngày và số ngày là ví dụ (e.g.), không phải cam kết; không có de
 | [EPIC-009K](cancelled/EPIC-009K_design-project.md) | Thiết kế mô-đun `project`: gốc ghép nối, CLI, quy trình, manifest | chưa có nhánh | 🟡 | ❌ Cancelled | e.g. xem Gantt |
 | [EPIC-009L](incomplete/EPIC-009L_design-review.md) | Rà soát chéo thiết kế mười mô-đun và xin owner duyệt | chưa có nhánh | 🟡 | 🔵 Planned | e.g. xem Gantt |
 | [EPIC-009M](incomplete/EPIC-009M_test-scaffold.md) | Dựng khung test bốn tầng, đối tượng giả và các test kiến trúc | chưa có nhánh | 🟡 | 🔵 Planned | e.g. xem Gantt |
-| [EPIC-009N](incomplete/EPIC-009N_impl-core.md) | Cài đặt `core` theo thiết kế, test bốn tầng | chưa có nhánh | 🟡 | 🟡 Active | e.g. xem Gantt |
+| [EPIC-009N](completed/EPIC-009N_impl-core.md) | Cài đặt `core` theo thiết kế, test bốn tầng | chưa có nhánh | 🟡 | ✅ Merged | 2026-11-12 |
 | [EPIC-009O](incomplete/EPIC-009O_impl-scene-render-media.md) | Cài đặt `scene`, `media` và `render` theo thiết kế | chưa có nhánh | 🟡 | 🔵 Planned | e.g. xem Gantt |
 | [EPIC-009P](incomplete/EPIC-009P_impl-fx.md) | Cài đặt `fx`: FX-01 đến FX-10 và các chuyển cảnh, mỗi cái có ảnh vàng | chưa có nhánh | 🟡 | 🔵 Planned | e.g. xem Gantt |
 | [EPIC-009Q](incomplete/EPIC-009Q_impl-assets-qa-min.md) | Cài đặt phần tối thiểu của `assets` và `qa` cho mốc 1 | chưa có nhánh | 🟡 | 🔵 Planned | e.g. xem Gantt |
@@ -93,6 +93,7 @@ Ngày và số ngày là ví dụ (e.g.), không phải cam kết; không có de
 | :--- | :--- | :--- |
 | 2026-11-11 | Scaffold | Epic tạo, 23 task chia (A đến L thiết kế, M đến W cài đặt). |
 | 2026-11-11 | EPIC-009X | Xong: SKELETON.md v0.3, hai lượt rà soát độc lập (lượt 3 không có do hết hai vòng). |
+| 2026-11-12 | EPIC-009N | Xong: `core` cài đặt cùng `modules/core.md`, bốn tầng xanh, một lượt rà soát độc lập (6 cần sửa đã sửa). |
 | 2026-11-12 | EPIC-009C | Xong: modules/scene.md v0.2, một lượt rà soát (D-075: thiết kế và mã rà soát cùng lúc từ đây). |
 | 2026-11-12 | D-075 | Owner: thiết kế và mã viết cùng lúc; hủy EPIC-009D đến K (gộp vào task cài đặt). |
 | 2026-11-12 | EPIC-009B | Xong: modules/core.md v0.3, hai lượt rà soát độc lập (không có lượt ba). |

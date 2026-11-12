@@ -117,8 +117,9 @@ class TestPlannedCameraFactory(unittest.TestCase):
         self.assertEqual(t.apply_point(c.left, c.top), (0.0, 0.0))
         self.assertAlmostEqual(t.apply_point(c.left + c.width, c.top)[0], 1080)
 
-    def test_camera_is_the_same_for_every_layer_sharing_it(self):
-        """VK-06: two layers asking one camera at the same time get the same transform."""
+    def test_camera_gives_the_same_answer_whatever_was_asked_before(self):
+        """VK-06: two layers sharing a camera ask in any order; the answer for a time depends on the time alone."""
         cam = PlannedCameraFactory(PLANNER, SmoothStep()).build([CameraKey(0.0, CameraBox(1700, 2400, 1800)), CameraKey(2.0, CameraBox(3300, 200, 600))], IMG, FULL)
-        picture_layer, spotlight_layer = cam.transform_at(1.3), cam.transform_at(1.3)
-        self.assertEqual(picture_layer, spotlight_layer)
+        forward = [cam.transform_at(t / 10) for t in range(21)]
+        backward = [cam.transform_at(t / 10) for t in range(20, -1, -1)][::-1]
+        self.assertEqual(forward, backward)

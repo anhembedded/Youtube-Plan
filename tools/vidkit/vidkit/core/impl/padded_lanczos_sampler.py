@@ -29,6 +29,8 @@ class PaddedLanczosSampler(ImageSampler):
     """
 
     def __init__(self, max_cached: int = 4) -> None:
+        if max_cached < 1:
+            raise ValueError("the sampler cache must hold at least one copy")
         self._max = max_cached
         self._cache: OrderedDict[tuple, tuple[Picture, Image.Image]] = OrderedDict()
 

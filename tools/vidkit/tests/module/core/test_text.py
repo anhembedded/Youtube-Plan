@@ -88,8 +88,16 @@ class TestWrapMeasure(unittest.TestCase):
         self.assertTrue(all(self.width(ln) <= limit for ln in bal))
 
     def test_wrap_prefers_a_break_after_punctuation(self):
-        lines = R.wrap("aa bb cc, dd ee ff", FONT, self.width("aa bb cc, dd ee ff") - 5)
-        self.assertEqual(lines[0].endswith(","), True)
+        """The reward moves the break: with no reward the widths alone break after the second "hhhhh"; with it the break follows the comma."""
+        import vidkit.core.impl.pillow_text as module
+        text = "dddddd hhhhh, hhhhh dddddd ff dddddd"
+        limit = self.width(text) - 3
+        self.assertEqual(R.wrap(text, FONT, limit)[0], "dddddd hhhhh,")
+        saved, module.PUNCTUATION_BONUS = module.PUNCTUATION_BONUS, 0
+        try:
+            self.assertEqual(R.wrap(text, FONT, limit)[0], "dddddd hhhhh, hhhhh")
+        finally:
+            module.PUNCTUATION_BONUS = saved
 
     def test_wrap_empty_text_gives_one_empty_line(self):
         self.assertEqual(R.wrap("", FONT, 100), [""])

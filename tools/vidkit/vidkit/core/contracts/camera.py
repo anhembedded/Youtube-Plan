@@ -35,7 +35,7 @@ class CropPath(ABC):
 
     @abstractmethod
     def crop_at(self, t: float) -> Crop:
-        """Before the first key the first crop, after the last the last. At the exact time of two keys with equal times the earlier one, as the old `move` did (it keeps frames identical, VK-30); just after it, the later one."""
+        """Before the first key the first crop, after the last the last. At the exact time of two keys with equal times, the earlier one when it is not the first key (as the old `move` did, which keeps frames identical, VK-30); just after it, the later one."""
 
 
 class Camera(ABC):

@@ -17,7 +17,8 @@ class TestAffineMaths(unittest.TestCase):
         r = Affine.rotate(90, 10, 10)
         self.assertEqual(tuple(round(v, 9) for v in r.apply_point(11, 10)), (10.0, 9.0))
         self.assertEqual(tuple(round(v, 9) for v in r.apply_point(10, 10)), (10.0, 10.0))
-        self.assertAlmostEqual(r.apply_point(7, 3)[0] ** 2 + 0, r.apply_point(7, 3)[0] ** 2)
+        x, y = r.apply_point(7, 3)                                   # a turn keeps the distance to the centre
+        self.assertAlmostEqual((x - 10) ** 2 + (y - 10) ** 2, 3 ** 2 + 7 ** 2)
         x, y = Affine.rotate(30, 4, 5).then(Affine.rotate(-30, 4, 5)).apply_point(8, 1)
         self.assertAlmostEqual(x, 8)
         self.assertAlmostEqual(y, 1)

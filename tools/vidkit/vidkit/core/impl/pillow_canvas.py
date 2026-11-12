@@ -44,6 +44,9 @@ class PillowCanvas(Canvas):
         self._image.alpha_composite(layer)
 
     def paste(self, image: Image.Image, origin: tuple[int, int]) -> None:
-        if not all(isinstance(v, int) for v in origin):
+        if not all(type(v) is int for v in origin):
             raise ValueError("paste needs an integer origin: a float would be rounded and break sub-pixel exactness")
-        self._image.paste(image.convert("RGBA"), origin)
+        rgba = image.convert("RGBA")
+        if rgba.getchannel("A").getextrema()[0] < 255:
+            raise ValueError("paste needs an opaque image (alpha 255 everywhere): a translucent one would leave a hole in the canvas; composite it instead")
+        self._image.paste(rgba, origin)

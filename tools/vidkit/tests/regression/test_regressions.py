@@ -8,7 +8,8 @@ from pathlib import Path
 from PIL import Image, ImageFont
 
 from tests.fakes.doubles import SMALL, make_ctx, make_picture
-from vidkit.core import PillowCanvas, PillowTextRenderer, TextStyle
+from tests.module.core.test_sampler import picture as sampler_picture, red_centroid
+from vidkit.core import Crop, PaddedLanczosSampler, PillowCanvas, PillowTextRenderer, TextStyle
 from vidkit.fx import ImageLayer, MicroPush
 from vidkit.niche import SingleObjectRequest, SingleObjectUseCase
 from vidkit.scene import LayeredScene
@@ -23,6 +24,23 @@ def golden_scene():
 
 
 class TestRegressions(unittest.TestCase):
+    def test_regression_zoom_out_of_the_wide_view_does_not_shake(self):
+        """Video 07 (D-067 section 1, VK-07, VK-48): the wide view drawn over a growing margin shook; the content now moves in even steps."""
+        s, pic, xs = PaddedLanczosSampler(), sampler_picture(), []
+        for i in range(12):
+            xs.append(red_centroid(s.sample(pic, Crop(-30.0 * i, -20.0 * i, 100 + 40.0 * i), (100, 100)))[0])
+        steps = [b - a for a, b in zip(xs, xs[1:])]
+        self.assertLess(max(steps) - min(steps), 6.0, steps)
+
+    def test_regression_camera_subpixel_push_has_no_jitter(self):
+        """Video 07 (D-067 section 1, VK-04, VK-48): a push of 0.1 pixel per frame moved the picture a pixel at a time; now the content drifts steadily: no step near a whole pixel, and the total is 0.7 pixel."""
+        from tests.module.core.test_sampler import soft_picture
+        s, pic = PaddedLanczosSampler(), soft_picture()
+        cs = [red_centroid(s.sample(pic, Crop(70 + 0.1 * i, 40.0, 100), (100, 100)))[0] for i in range(8)]
+        steps = [a - b for a, b in zip(cs, cs[1:])]
+        self.assertTrue(all(0 <= st < 0.3 for st in steps), steps)      # 8-bit rounding blurs a single step; a jump would be near 1
+        self.assertAlmostEqual(cs[0] - cs[-1], 0.7, delta=0.1)
+
     def test_regression_translucent_text_leaves_no_hole(self):
         """Video 07 dong-son-short-sword-2026, timeline text "2,000+" (D-067 section 1): text with partial opacity punched holes in the frame.
         Here a 40 percent opaque caption is composited and every pixel must stay opaque."""
