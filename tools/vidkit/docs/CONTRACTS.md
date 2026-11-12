@@ -91,7 +91,7 @@ VidkitError                    core    gốc; message, file, scene, second, fix
 
 Quy tắc:
 1. **Gốc theo mô-đun:** mô-đun có từ hai lỗi riêng thì có một gốc `<Mô-đun>Error` (hiện `AssetError`, `MediaError`, `QaError`); mô-đun khác bắt theo gốc đó. Mô-đun chỉ có một lỗi dùng thẳng `VidkitError` hoặc một lớp con trực tiếp. Các mô-đun `scene`, `render`, `audio`, `niche`, `project` hiện chưa có lỗi riêng; thiết kế của từng mô-đun liệt kê lỗi của nó vào bảng này. Kiểm tra đầu vào của `core` (`Composition`) và quy tắc kênh trong `fx` (`MicroPush` ngoài trần CH-15) ném thẳng `VidkitError` có cách sửa.
-2. **`ValueError` chỉ cho lỗi dùng sai ở mức lập trình**, với danh sách đầy đủ hiện nay: `Affine.inverse` khi ma trận suy biến; `PillowCanvas.composite` khi lớp khác cỡ canvas; sau khi `core` cài đặt thêm: `Rect` đảo thứ tự, tham số easing sai, nội suy hình học với giá trị không dương (`Span` rỗng là `VidkitError`, vì dữ liệu có thể từ mốc phụ đề). Lỗi mà người dùng có thể gặp không bao giờ là `ValueError`.
+2. **`ValueError` chỉ cho lỗi dùng sai ở mức lập trình**, với danh sách đầy đủ hiện nay: `Affine.inverse` khi ma trận suy biến; `PillowCanvas.composite` khi lớp khác cỡ canvas; sau khi `core` cài đặt thêm: `Rect` đảo thứ tự, `CameraBox.height`, `Crop.width`, `TextStyle.alpha`, `stroke_width`, `TextShadow.blur` và `spread` ngoài miền, kích thước không dương ở `CropPlanner`, tham số easing sai, `Interpolator` khác kiểu hay độ dài (`Span` rỗng là `VidkitError`, vì dữ liệu có thể từ mốc phụ đề). Lỗi mà người dùng có thể gặp không bao giờ là `ValueError`.
 3. **Lỗi từ thư viện ngoài được bọc thành lỗi của mô-đun ở chỗ gọi, kèm tên tệp.** Đây là **mục tiêu**; mã skeleton còn các chỗ lọt, mỗi chỗ do task của mô-đun đó sửa: `FileFontSource.load` để `OSError` của `ImageFont.truetype` lọt (EPIC-009F); `FfprobeProbe.facts` chưa bọc lỗi JSON và `KeyError` ở `data["streams"]` (EPIC-009E), và các `ToolNotFound` của nó chưa nêu tệp; `subprocess` có thể ném `OSError` (EPIC-009E); `JsonManifestWriter`, `WaveTrackWriter` và `mkdir` có thể ném `OSError` (EPIC-009K, 009G).
 4. **Chỉ `project` biến lỗi thành đầu ra:** bắt `VidkitError`, in một dòng `ERROR: …` ra stderr, trả mã thoát 1. Lỗi không phải `VidkitError` là lỗi chương trình và để lộ traceback.
 5. **Phát hiện không phải lỗi:** một `Finding` (kết quả lint hoặc kiểm tệp) là dữ liệu; lỗi chỉ phát sinh khi `project` quyết dừng (`LintFailed`, `CheckFailed`).
@@ -110,7 +110,7 @@ Quy tắc:
 ### 5.2. Chỉ mục cổng hiện có
 | Cổng | Khai báo ở | Phương thức | Cài đặt (thật; giả) | Yêu cầu |
 | :--- | :--- | :--- | :--- | :--- |
-| `Transform` | `core` | `apply_point`, `inverse`, `warp` | `Affine` | VK-04 |
+| `Transform` | `core` | `apply_point`, `inverse`, `warp`, `map_rect` (đích) | `Affine` | VK-04 |
 | `Canvas` | `core` | `image`, `size`, `fill`, `composite` | `PillowCanvas` | VK-05 |
 | `TextRenderer` | `core` | `render` | `PillowTextRenderer` | VK-05 |
 | `FontSource` | `core` | `load` | `assets.FileFontSource`; `FakeFontSource` | VK-18 |
@@ -127,6 +127,8 @@ Quy tắc:
 | `TrackWriter` | `audio` | `silence` | `WaveTrackWriter` | VK-21 |
 | `Clock`, `ManifestWriter`, `ClipBuilder` | `project` | `now_iso`, `write`, `build` | `SystemClock`, `JsonManifestWriter`, `StandardClipBuilder`; `FixedClock` | VK-31 |
 | `Registry` (đích) | `core` | `register`, `get`, `names` | `DictRegistry` | VK-14 |
+| `Easing`, `Interpolator` (đích) | `core` | `value`; `blend` | `SmoothStep`, `LinearEasing`, `SpringEasing`; `LinearInterpolator` | VK-09 |
+| `CropPlanner`, `CropPath`, `Camera`, `CameraFactory`, `ImageSampler` (đích) | `core` | `plan`, `whole_image`; `crop_at`; `crop_at`, `transform_at`; `build`; `sample` | `FocusCropPlanner`, `FixedPointCropPath`, `ImageCamera`, `PlannedCameraFactory`, `PaddedLanczosSampler` | VK-06, VK-07 |
 
 ### 5.3. Hợp đồng từng cổng
 Tiền điều kiện là điều bên gọi bảo đảm; hậu điều kiện là điều bên cài đặt bảo đảm. Đơn vị: điểm ảnh, giây, trừ khi nói khác. **Lỗi ở mức cổng** là một lớp con của `VidkitError` nêu tệp (mô-đun khai báo cổng không nhập được lỗi của bộ cài đặt); lớp lỗi cụ thể của từng bộ cài đặt ghi ở bảng sau và bộ test hợp đồng chỉ kiểm "lớp con của `VidkitError` có nêu tệp".
@@ -135,13 +137,20 @@ Tiền điều kiện là điều bên gọi bảo đảm; hậu điều kiện 
 | :--- | :--- | :--- | :--- |
 | `Transform.apply_point(x, y)` | số thực | trả điểm đã biến đổi, không làm tròn | — |
 | `Transform.inverse()` | — | trả phép biến đổi ngược | `ValueError` khi suy biến |
-| `Transform.then(other)`, `map_rect(rect)` (đích) | — | `then` áp dụng phép này trước, `other` sau; `map_rect` trả hình bao của bốn góc đã biến đổi | — |
+| `Transform.map_rect(rect)` (đích) | — | trả hình bao của bốn góc đã biến đổi (`then` chỉ có ở `Affine`) | — |
 | `Transform.warp(image, size)` | `image` RGBA | trả ảnh RGBA trong suốt cỡ `size`, alpha thẳng; lấy mẫu với alpha nhân trước và lọc khối khi thu nhỏ từ 2 lần | — |
 | `Canvas.image`, `size` | — | ảnh RGBA đục (alpha 255), cỡ cố định | — |
 | `Canvas.fill(colour)` | `colour` hợp lệ | phủ cả mặt một màu đục | — |
-| `Canvas.paste(image, origin)` (đích) | `image` đục, có thể nhỏ hơn canvas | thay hẳn vùng tại `origin`, cắt phần ngoài canvas | — |
+| `Canvas.paste(image, origin)` (đích) | `image` đục, có thể nhỏ hơn canvas; `origin` là cặp số nguyên | thay hẳn vùng tại `origin`, cắt phần ngoài canvas | — |
 | `Canvas.composite(layer, opacity=1.0)` | `layer` RGBA cùng cỡ canvas; `opacity` 0,0 đến 1,0 | canvas vẫn đục, ngoài chữ không đổi | `ValueError` khác cỡ |
-| `TextRenderer.render(size, text, font, centre, fill, alpha, stroke, stroke_width)` (đích: nhận `TextStyle` thay các tham số kiểu) | `alpha` 0 đến 255 | lớp RGBA trong suốt cỡ `size`, chữ canh giữa tại `centre`, không cắt hay xuống dòng | — |
+| `TextRenderer.render(size, text, font, centre, fill, alpha, stroke, stroke_width)` (đích: nhận `TextStyle` và `TextShadow`; thêm `render_lines` vẽ nhiều dòng chung một bóng) | `alpha` 0 đến 255 | lớp RGBA trong suốt cỡ `size`, chữ canh giữa tại `centre`, không cắt hay xuống dòng | — |
+| `Easing.value(u)` (đích) | — | `u` kẹp vào 0..1; `value(0) = 0`, `value(1) = 1` đúng và liên tục; giữa chừng có thể vượt 1 (lò xo) | — |
+| `Interpolator.blend(a, b, t)` (đích) | `a`, `b` cùng kiểu (số thực hoặc bộ số cùng độ dài) | không kẹp `t`; `blend(a, b, 0) = a`, `blend(a, b, 1) = b` | `ValueError` khi khác kiểu |
+| `CropPlanner.plan(box, image_size, frame_size)`, `whole_image(...)` (đích) | `box` theo ảnh thật; kích thước dương | `Crop` đã kẹp (kẹp riêng từng trục; tiêu điểm theo chiều cao khung); `whole_image` trả hộp ôm cả ảnh | `ValueError` |
+| `CropPath.crop_at(t)` (đích) | `t` thời gian cảnh | giữ hộp đầu trước khóa đầu và hộp cuối sau khóa cuối; hai khóa cùng thời điểm thì lấy khóa sau | — |
+| `ImageSampler.sample(picture, crop, frame_size)` (đích) | — | ảnh RGBA đục cỡ `frame_size`; ảnh có alpha được trải lên màu nền; kết quả không phụ thuộc lịch sử gọi | — |
+| `Camera.crop_at(t)`, `transform_at(t)` (đích) | — | cùng `Camera` và `t` cho cùng kết quả cho mọi lớp dùng chung; `transform_at` ánh xạ ảnh thật lên khung con mà sampler vẽ | — |
+| `CameraFactory.build(keys, image_size, frame_size)` (đích) | `keys` sắp xếp; `image_size` đúng cỡ ảnh | một `Camera` | `VidkitError` khi khóa rỗng hay không sắp xếp |
 | `FontSource.load(size, bold)` | `size` điểm ảnh | cùng đối số cho cùng font | lớp con của `VidkitError` nêu tệp (`assets`: `FontNotFound` liệt kê mọi nơi đã tìm) |
 | `Reporter.info(msg)`, `warn(msg)` | — | không trả gì, không ném lỗi | — |
 | `Layer.kind`, `span`, `source`, `text` | — | `kind` ∈ {`image`, `text`, `source_line`}; `span.start < span.end`; `source` rỗng khi `kind` không phải `image` (với lớp ảnh, `source` rỗng là một phát hiện lint `LINT-SOURCE-LINE`, không phải vi phạm hợp đồng); `text` rỗng khi `kind` là `image` | — |
@@ -183,13 +192,13 @@ Skeleton chỉ có `kind`, `span`, `source`, `text`, `draw`. Hợp đồng đíc
 | `min_luma` | `float` 0 đến 255 hoặc `None`: độ sáng thấp nhất lớp có thể cho ở khung đầu và cuối của nó | lint khung gần đen (VK-28) |
 | `protected_regions(t)` | danh sách `Rect` (tọa độ khung) mà chữ không được đè (vùng khuôn mặt, D-029); rỗng khi không có | lint "chữ trên vùng bảo vệ" (thay `protect`, `VIOLATIONS` của mã cũ) |
 | `plane` | chuỗi định danh mặt phẳng camera hoặc `None` | lint chuyển camera hợp lệ (AX-12, thay `orient`) |
-| `TextRenderer.wrap(text, font, max_width, max_lines=None, balance=True)` | trả danh sách dòng (xuống dòng tham lam, cân hai dòng có thưởng dấu câu, như `_wrap` và `_balance` của mã cũ); `render` hiện vẽ một dòng, không cắt hay xuống dòng (giới hạn của skeleton) | chữ nhiều dòng (chi tiết ở `modules/core.md`) |
+| `TextRenderer.wrap(text, font, max_width, balance=True)` | trả danh sách dòng (xuống dòng tham lam, cân hai dòng có thưởng dấu câu, như `_wrap` và `_balance` của mã cũ); `render` hiện vẽ một dòng, không cắt hay xuống dòng (giới hạn của skeleton) | chữ nhiều dòng (chi tiết ở `modules/core.md`) |
 | `TextRenderer.measure(lines, font, line_height=1.15)`, `ink_bounds(layer)` | `(rộng, cao)` điểm ảnh; hình bao điểm có alpha lớn hơn 32 | `bounds` (chi tiết ở `modules/core.md`) |
 
 Các thành phần này làm `Layer` và `TextRenderer` có thêm phương thức trừu tượng; đó là thay đổi phá vỡ có chủ ý, ghi ở D-074, và task nêu bên trên cập nhật mọi bộ cài đặt cùng commit.
 
 ### 5.5. Cổng sẽ thêm (do thiết kế mô-đun quyết, không chốt ở đây)
-`Camera` và `Easing` (core, B); `Transition`, `Sequence` (scene, C); `FX-02` đến `FX-10` (fx, D); `Executor` và mức chất lượng (render, H); `MapBuilder`, `AssetRegister`, `SfxLibrary` (assets, F); `Retimer`, `Mixer`, `SubtitleMaker` (audio, G); các dòng kiểm video, `ContactSheet` (qa, I); `ProfileLoader` và các tình huống mẫu khác (niche, J); các bước quy trình sáu bước (project, K). Mỗi cổng mới vào bảng 5.2 và 5.3 trong cùng commit với thiết kế của nó.
+`Transition`, `Sequence` (scene, C); `FX-02` đến `FX-10` (fx, D); `Executor` và mức chất lượng (render, H); `MapBuilder`, `AssetRegister`, `SfxLibrary` (assets, F); `Retimer`, `Mixer`, `SubtitleMaker` (audio, G); các dòng kiểm video, `ContactSheet` (qa, I); `ProfileLoader` và các tình huống mẫu khác (niche, J); các bước quy trình sáu bước (project, K). Mỗi cổng mới vào bảng 5.2 và 5.3 trong cùng commit với thiết kế của nó.
 
 ### 5.6. Sổ đăng ký
 Hiệu ứng, chuyển cảnh, quy tắc lint, tình huống mẫu cần thêm được mà không sửa lõi (VK-14), trong khi quy tắc mã cấm trạng thái cấp mô-đun. Hợp đồng:

@@ -21,6 +21,7 @@ SAD §4 và §5 là bản nháp trước khi có mã. Skeleton cho thấy vài c
 5. **Hai hệ thời gian:** thời gian video (mốc phụ đề, số thực) và thời gian cảnh (`Scene.frame(t)`); độ lệch giữa chúng là số khung nguyên, không phải số giây thực.
 6. **`Finding` ở lại `qa`** (chỉ `qa` và `project` dùng).
 7. **`vidkit-manifest.json`** là tên manifest riêng cho tới khi `project` thay `build.py`.
+8. **Bổ sung từ thiết kế `core` (EPIC-009B):** `Transform.map_rect`, `Canvas.paste(image, origin)`, `TextRenderer` có `TextStyle`, `TextShadow`, `render_lines`, `wrap`, `measure`, `ink_bounds`; các cổng mới `Easing`, `Interpolator`, `CropPlanner`, `CropPath`, `Camera`, `CameraFactory`, `ImageSampler`; ảnh nền camera đi qua `ImageSampler` (lề màu nền, lề là hàm thuần của yêu cầu) thay vì `Affine.warp`. Đây là thay đổi phá vỡ cho `TextRenderer` và `Canvas`: bộ cài đặt hiện có được cập nhật cùng commit cài đặt ở EPIC-009N.
 
 ## 3. Consequences
 - `CONTRACTS.md` v0.3 và SAD §4, §5, AD-6 theo các điểm trên; mã skeleton chưa theo điểm 1 và 3 (EPIC-009B, 009C, 009D, 009I làm).
