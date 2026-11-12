@@ -1,6 +1,6 @@
 # EPIC-009C — Thiết kế mô-đun `scene`: cảnh, lớp, cảnh lồng, chuyển cảnh, sổ đăng ký
 
-**Status:** 🔵 Backlog
+**Status:** 🟡 In progress
 **Source:** Owner, chat 2026-11-11: *"bạn tạo epic đã, chia từng task rồi mới làm, phải design từng module nha, các hợp đồng với từng module nữa"*
 **Risk:** 🟡 — thiết kế sai làm lệch mọi mô-đun dùng nó
 **Size:** M — một tài liệu thiết kế có hợp đồng và kế hoạch test
@@ -53,3 +53,6 @@ Viết theo mẫu `.agents/templates/module-design.md`, dựa trên mã hiện n
 
 ## 6. Verification
 Mỗi tiêu chí ở mục 3 được kiểm bằng cách đọc tài liệu đối chiếu SPEC (và chạy `check_docs.py`). Chưa làm: Not done.
+
+## Resume
+Bắt đầu 2026-11-12. Đã có: CONTRACTS.md v0.3, core.md v0.3, mã `scene` của skeleton, đã đọc `crossfade`, `orient`, `run`, `Clip`, `_cue_chunks` của `render_lib.py`. Việc kế tiếp: viết `tools/vidkit/docs/modules/scene.md`, đồng bộ CONTRACTS (kiểu `Cue` ở `core`, loại lớp `legacy`, cổng `Transition`, `Scheduler`, `Sequence`) và D-074, rà soát độc lập (D-070), đóng.

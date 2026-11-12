@@ -24,7 +24,7 @@ gantt
     section Thiet ke
     EPIC-009A Hop dong chung :done, a, after z, 1d
     EPIC-009B Thiet ke core :done, b, after a, 1d
-    EPIC-009C Thiet ke scene :c, after a, 1d
+    EPIC-009C Thiet ke scene :active, c, after a, 1d
     EPIC-009D Thiet ke fx :d, after b c, 2d
     EPIC-009E Thiet ke media :e, after a, 1d
     EPIC-009F Thiet ke assets :f, after a, 1d
@@ -63,7 +63,7 @@ Ngày và số ngày là ví dụ (e.g.), không phải cam kết; không có de
 | [EPIC-009Z](completed/EPIC-009Z_skeleton-demo.md) | Xem skeleton cùng owner và quyết định đi tiếp từng mô-đun | chưa có nhánh | 🟢 | ✅ Merged | 2026-11-12 |
 | [EPIC-009A](completed/EPIC-009A_contracts.md) | Hợp đồng chung của vidkit: kiểu dùng chung, mô hình thời gian, ngữ cảnh `ctx`, mô hình lỗi, quy ước cổng và sổ đăng ký | chưa có nhánh | 🟡 | ✅ Merged | 2026-11-12 |
 | [EPIC-009B](completed/EPIC-009B_design-core.md) | Thiết kế mô-đun `core`: hình học, camera, nội suy, ghép lớp, chữ | chưa có nhánh | 🟡 | ✅ Merged | 2026-11-12 |
-| [EPIC-009C](incomplete/EPIC-009C_design-scene.md) | Thiết kế mô-đun `scene`: cảnh, lớp, cảnh lồng, chuyển cảnh, sổ đăng ký | chưa có nhánh | 🟡 | 🔵 Planned | e.g. xem Gantt |
+| [EPIC-009C](incomplete/EPIC-009C_design-scene.md) | Thiết kế mô-đun `scene`: cảnh, lớp, cảnh lồng, chuyển cảnh, sổ đăng ký | chưa có nhánh | 🟡 | 🟡 Active | e.g. xem Gantt |
 | [EPIC-009D](incomplete/EPIC-009D_design-fx.md) | Thiết kế mô-đun `fx`: mười hiệu ứng FX-01 đến FX-10 và các chuyển cảnh | chưa có nhánh | 🟡 | 🔵 Planned | e.g. xem Gantt |
 | [EPIC-009E](incomplete/EPIC-009E_design-media.md) | Thiết kế mô-đun `media`: cổng gọi ffmpeg và ffprobe | chưa có nhánh | 🟢 | 🔵 Planned | e.g. xem Gantt |
 | [EPIC-009F](incomplete/EPIC-009F_design-assets.md) | Thiết kế mô-đun `assets`: font, ảnh, bản đồ, sổ tài nguyên | chưa có nhánh | 🟡 | 🔵 Planned | e.g. xem Gantt |

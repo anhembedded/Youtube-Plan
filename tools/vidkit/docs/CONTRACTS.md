@@ -54,6 +54,7 @@ Kiểu giá trị bất biến (dataclass đóng băng) khai báo ở `core/mode
 | :--- | :--- | :--- |
 | `Span(start, end)` | Kiểu giá trị ở `core/models`, `start < end` (vi phạm là `VidkitError` có cách sửa, vì mốc có thể từ phụ đề), đơn vị giây; có `duration`, `contains(t)` nửa mở; thay bộ đôi số thực `Layer.span` hiện nay | EPIC-009B (thiết kế: `modules/core.md`), 009N |
 | `Rect(x0, y0, x1, y1)` | Kiểu giá trị ở `core/models`, điểm ảnh số thực, `x1 >= x0`, `y1 >= y0`; có `intersects` chặt, `intersection`, `clip`; skeleton đã bỏ vì chưa dùng; `Layer.bounds(t, ctx)` trả `Rect` | EPIC-009B (thiết kế), 009N |
+| `Cue(start, end, text)` | Kiểu giá trị ở `core/models`: một câu có thời gian (giây, thời gian video), `start < end`; `audio` tạo từ SRT, `scene` và `niche` đọc (đóng một phần điều còn mở ở mục 11) | EPIC-009C (thiết kế: `modules/scene.md`), 009N |
 | `Finding` | **Ở lại `qa`** (chỉ `qa` tạo, `project` đọc): `severity` ∈ {`error`, `warning`}, bước dựng dừng khi có `error`; `code` có tiền tố theo nguồn (`LINT-…`, `FACT-…`); `scene` là nhãn cảnh, `second` là thời gian cảnh; `file` cho lỗi về tệp | EPIC-009I |
 
 ## 3. Ngữ cảnh `Ctx`
@@ -116,7 +117,8 @@ Quy tắc:
 | `FontSource` | `core` | `load` | `assets.FileFontSource`; `FakeFontSource` | VK-18 |
 | `Reporter` | `core` | `info`, `warn` | `project.ConsoleReporter`; `RecordingReporter` | VK-42 |
 | `Layer` | `scene` | `kind`, `span`, `source`, `text`, `draw`, `active` | `fx.ImageLayer`, `TextLayer`, `SourceLineLayer`; `FakeLayer` | VK-01, VK-47 |
-| `Scene` | `scene` | `name`, `composition`, `layers`, `frame` | `LayeredScene` | VK-01 |
+| `Scene` | `scene` | `name`, `composition`, `layers`, `frame` | `LayeredScene`; đích: `SequentialScene` (thêm `parts`, `overlaps`) | VK-01, VK-10 |
+| `Transition`, `Scheduler` (đích) | `scene` | `blend`; `schedule` | `Crossfade`; `PerSceneRounding`, `CumulativeBoundary` | VK-11, VK-10 |
 | `Motion` | `fx` | `scale_at` | `MicroPush` | VK-13 |
 | `Encoder` | `render` | `encode` | `media.FfmpegEncoder`; `RecordingEncoder` | VK-03 |
 | `SceneRenderer` | `render` | `frame`, `render` | `FrameSceneRenderer` | VK-02 |
@@ -153,7 +155,7 @@ Tiền điều kiện là điều bên gọi bảo đảm; hậu điều kiện 
 | `CameraFactory.build(keys, image_size, frame_size)` (đích) | `keys` sắp xếp; `image_size` đúng cỡ ảnh | một `Camera` | `VidkitError` khi khóa rỗng hay không sắp xếp |
 | `FontSource.load(size, bold)` | `size` điểm ảnh | cùng đối số cho cùng font | lớp con của `VidkitError` nêu tệp (`assets`: `FontNotFound` liệt kê mọi nơi đã tìm) |
 | `Reporter.info(msg)`, `warn(msg)` | — | không trả gì, không ném lỗi | — |
-| `Layer.kind`, `span`, `source`, `text` | — | `kind` ∈ {`image`, `text`, `source_line`}; `span.start < span.end`; `source` rỗng khi `kind` không phải `image` (với lớp ảnh, `source` rỗng là một phát hiện lint `LINT-SOURCE-LINE`, không phải vi phạm hợp đồng); `text` rỗng khi `kind` là `image` | — |
+| `Layer.kind`, `span`, `source`, `text` | — | `kind` ∈ {`image`, `text`, `source_line`, `legacy` (chỉ `FnLayer`)}; `span.start < span.end`; `source` rỗng khi `kind` không phải `image` (với lớp ảnh, `source` rỗng là một phát hiện lint `LINT-SOURCE-LINE`, không phải vi phạm hợp đồng); `text` rỗng khi `kind` là `image` | — |
 | `Layer.active(t)` | — | `span.start <= t < span.end` | — |
 | `Layer.draw(canvas, t, ctx)` | `canvas` đục, `t` trong `span` | vẽ xác định (cùng đầu vào cùng điểm ảnh), không đổi trạng thái dùng chung | — |
 | `Scene.name`, `composition` | — | nhãn cảnh dùng trong lỗi; `Composition` của cảnh | — |
@@ -198,7 +200,7 @@ Skeleton chỉ có `kind`, `span`, `source`, `text`, `draw`. Hợp đồng đíc
 Các thành phần này làm `Layer` và `TextRenderer` có thêm phương thức trừu tượng; đó là thay đổi phá vỡ có chủ ý, ghi ở D-074, và task nêu bên trên cập nhật mọi bộ cài đặt cùng commit.
 
 ### 5.5. Cổng sẽ thêm (do thiết kế mô-đun quyết, không chốt ở đây)
-`Transition`, `Sequence` (scene, C); `FX-02` đến `FX-10` (fx, D); `Executor` và mức chất lượng (render, H); `MapBuilder`, `AssetRegister`, `SfxLibrary` (assets, F); `Retimer`, `Mixer`, `SubtitleMaker` (audio, G); các dòng kiểm video, `ContactSheet` (qa, I); `ProfileLoader` và các tình huống mẫu khác (niche, J); các bước quy trình sáu bước (project, K). Mỗi cổng mới vào bảng 5.2 và 5.3 trong cùng commit với thiết kế của nó.
+`FX-02` đến `FX-10` (fx, D); `Executor` và mức chất lượng (render, H); `MapBuilder`, `AssetRegister`, `SfxLibrary` (assets, F); `Retimer`, `Mixer`, `SubtitleMaker` (audio, G); các dòng kiểm video, `ContactSheet` (qa, I); `ProfileLoader` và các tình huống mẫu khác (niche, J); các bước quy trình sáu bước (project, K). Mỗi cổng mới vào bảng 5.2 và 5.3 trong cùng commit với thiết kế của nó.
 
 ### 5.6. Sổ đăng ký
 Hiệu ứng, chuyển cảnh, quy tắc lint, tình huống mẫu cần thêm được mà không sửa lõi (VK-14), trong khi quy tắc mã cấm trạng thái cấp mô-đun. Hợp đồng:
@@ -299,7 +301,7 @@ Quy tắc đổi giản đồ:
 ## 11. Điều còn mở
 | Câu hỏi | Quyết ở | Ghi chú |
 | :--- | :--- | :--- |
-| Hình dạng chính xác của kiểu "mốc theo phụ đề" truyền từ `audio` sang bên dựng cảnh | EPIC-009C và EPIC-009G | Mục 1.1 điểm 6 chỉ chốt đơn vị và nguồn |
+| Hình dạng của kiểu "mốc theo phụ đề" truyền từ `audio` sang bên dựng cảnh | EPIC-009G | Đã chốt phần `scene`: `Cue` ở `core` và biên cảnh là dãy số thực đưa vào `Scheduler`; còn việc `audio` gióng câu kịch bản với cảnh |
 | `UseCase.build` và `ClipBuilder.build` gắn với một kiểu yêu cầu cụ thể (`SingleObjectRequest`, `BuildRequest`); năm tình huống sẽ có năm kiểu yêu cầu | EPIC-009J, 009K | Hướng: lớp trừu tượng có tham số kiểu, hoặc một kiểu yêu cầu gốc |
 | Dung sai khi so khung giữa Windows và Linux | EPIC-009R | Ảnh vàng skeleton so từng byte trên một máy, đã chạy trên hai máy riêng |
 | Phiên bản Python tối thiểu thấp hơn 3.12 | khi có nhu cầu | `pyproject.toml` ghi 3.12 theo CI |
