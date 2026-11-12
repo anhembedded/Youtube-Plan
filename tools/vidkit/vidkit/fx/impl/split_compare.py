@@ -6,7 +6,7 @@ from PIL import Image, ImageDraw
 from vidkit.core import Canvas, Crop, Ctx, ImageSampler, Picture
 
 from ..contracts.overlay import Overlay
-from .drawing import ease
+from .drawing import check_box, check_positive, ease
 
 __all__ = ["SplitCompare"]
 
@@ -23,6 +23,9 @@ class SplitCompare(Overlay):
 
     def __init__(self, picture_a: Picture, picture_b: Picture, focus_a: tuple[float, float, float, float], focus_b: tuple[float, float, float, float],
                  sampler: ImageSampler, source: str, span: tuple[float, float], slide: float = 0.6, push: float = 0.05, margin: float = 1.7) -> None:
+        check_box(focus_a, "FX-06")
+        check_box(focus_b, "FX-06")
+        check_positive(slide, "slide", "FX-06")
         self._pa, self._pb, self._fa, self._fb, self._sampler = picture_a, picture_b, focus_a, focus_b, sampler
         self._source, self._span, self._slide, self._push, self._margin = source, span, slide, push, margin
 
@@ -55,5 +58,5 @@ class SplitCompare(Overlay):
         canvas.paste(self._half(self._pa, self._fa, (w, half), t), (round(-w * move), 0))
         canvas.paste(self._half(self._pb, self._fb, (w, h - half), t), (round(w * move), half))
         line = Image.new("RGBA", (w, h), (0, 0, 0, 0))
-        ImageDraw.Draw(line).rectangle((0, half - 3, w, half + 3), fill=ctx.theme.accent + (255,))
+        ImageDraw.Draw(line).rectangle((0, half - max(1, round(3 * w / ctx.theme.reference_width)), w, half + max(1, round(3 * w / ctx.theme.reference_width))), fill=ctx.theme.accent + (255,))
         canvas.composite(line)

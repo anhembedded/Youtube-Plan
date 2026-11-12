@@ -1,6 +1,7 @@
 """Renders the effect demos with their sounds."""
 from __future__ import annotations
 
+import tempfile
 from pathlib import Path
 
 from vidkit.core import Ctx, SoundMixer
@@ -25,12 +26,12 @@ class StandardFxDemoSuite(FxDemoSuite):
         out = Path(out)
         out.mkdir(parents=True, exist_ok=True)
         clips = []
-        for demo in self._specs.demos(images, sounds):
-            slug = demo.title.lower().replace(" ", "-")
-            track = self._mixer.mix(demo.cues, demo.scene.composition.seconds, out / f"{demo.fx_id}_{slug}.wav")
-            clip = out / f"{demo.fx_id}_{slug}.mp4"
-            self._ctx.reporter.info(f"{demo.fx_id} {demo.title}: {demo.note}")
-            self._renderer.render(demo.scene, self._ctx, self._encoder, track, clip)
-            track.unlink(missing_ok=True)
-            clips.append(clip)
+        with tempfile.TemporaryDirectory() as scratch:                 # the mixed sound lives here, so a failed render leaves nothing in `out`
+            for demo in self._specs.demos(images, sounds):
+                slug = demo.title.lower().replace(" ", "-")
+                track = self._mixer.mix(demo.cues, demo.scene.composition.seconds, Path(scratch) / f"{demo.fx_id}_{slug}.wav")
+                clip = out / f"{demo.fx_id}_{slug}.mp4"
+                self._ctx.reporter.info(f"{demo.fx_id} {demo.title}: {demo.note}")
+                self._renderer.render(demo.scene, self._ctx, self._encoder, track, clip)
+                clips.append(clip)
         return clips

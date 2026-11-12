@@ -6,7 +6,7 @@ from PIL import Image, ImageDraw
 from vidkit.core import Camera, Canvas, Crop, Ctx, ImageSampler, Picture
 
 from ..contracts.overlay import Overlay
-from .drawing import ease, fade
+from .drawing import check_box, check_positive, ease, fade
 
 __all__ = ["Loupe"]
 
@@ -24,6 +24,8 @@ class Loupe(Overlay):
 
     def __init__(self, picture: Picture, camera: Camera, sampler: ImageSampler, box: tuple[float, float, float, float], span: tuple[float, float],
                  size: float = 0.46, anchor: tuple[float, float] = (0.68, 0.76), zoom_in: float = 0.45, edge: float = 0.4, room: float = 1.1) -> None:
+        check_box(box, "FX-05")
+        check_positive(zoom_in, "zoom_in", "FX-05")
         self._picture, self._camera, self._sampler, self._box, self._span = picture, camera, sampler, box, span
         self._size, self._anchor, self._zoom_in, self._edge, self._room = size, anchor, zoom_in, edge, room
 

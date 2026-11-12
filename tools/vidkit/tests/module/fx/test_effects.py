@@ -195,3 +195,44 @@ class TestTransitions(unittest.TestCase):
         frame = Wipe().blend(self.A, self.B, 0.5)
         self.assertEqual((frame.getpixel((5, 100))[:3], frame.getpixel((SIZE[0] - 5, 100))[:3]), (self.B.getpixel((0, 0))[:3], self.A.getpixel((0, 0))[:3]))
         self.assertNotIn(frame.getpixel((SIZE[0] // 2, 100))[:3], (self.A.getpixel((0, 0))[:3], self.B.getpixel((0, 0))[:3]))
+
+
+class TestReviewFindings(unittest.TestCase):
+    def test_map_journey_shows_every_stop_once_the_route_is_drawn_whatever_the_points(self):
+        """FX-08 (review 2026-11-12): after `draw_seconds` all stops are reached, also for points whose segment lengths leave a float remainder; this failed
+        for 237 of 600 random point sets (curve or not) when `reach` was decremented segment by segment."""
+        import random
+        rng = random.Random(7)
+        for curve in (False, True):
+            for _ in range(60):
+                pts = [(rng.uniform(0, 400), rng.uniform(0, 300)) for _ in range(rng.randint(2, 6))]
+                layer = MapJourney(CAM, pts, SPAN, draw_seconds=2.0, curve=curve)
+                self.assertEqual(layer._route(3.5)[1], len(pts), (curve, pts))
+        pts = [(304, 198), (365, 218), (202, 295)]
+        self.assertEqual(MapJourney(CAM, pts, SPAN, draw_seconds=2.0, curve=False)._route(3.0)[1], 3)
+
+    def test_degenerate_parameters_are_vidkit_errors_with_a_fix(self):
+        """FX-03 to FX-08 (review): zero-length animations and boxes with no size are refused when the effect is made, with a fix, not as a
+        ZeroDivisionError at draw time."""
+        from vidkit.core import VidkitError
+        bad = (lambda: Loupe(PIC, CAM, PaddedLanczosSampler(), BOX, SPAN, zoom_in=0), lambda: Loupe(PIC, CAM, PaddedLanczosSampler(), (150, 150, 150, 150), SPAN),
+               lambda: ScaleBracket(CAM, BOX, "x", SPAN, grow=0), lambda: MapJourney(CAM, [(0, 0), (9, 9)], SPAN, draw_seconds=0),
+               lambda: SplitCompare(PIC, PIC, BOX, BOX, PaddedLanczosSampler(), "x", SPAN, slide=0), lambda: SplitCompare(PIC, PIC, (10, 10, 10, 10), BOX,
+                                                                                                                          PaddedLanczosSampler(), "x", SPAN),
+               lambda: Spotlight(CAM, (300, 200, 100, 100), SPAN))
+        for make in bad:
+            with self.assertRaises(VidkitError) as cm:
+                make()
+            self.assertIn("fix:", str(cm.exception))
+
+    def test_fade_edges_grow_and_floor_are_not_decorative(self):
+        """FX-03 to FX-12 (review): the fade edge changes the amount near the span's ends, the bracket's `grow` changes how long it takes, a different
+        SoftOpen floor changes the middle frame, and a list floor works."""
+        slow, quick = Spotlight(CAM, BOX, SPAN, edge=1.0), Spotlight(CAM, BOX, SPAN, edge=0.1)
+        self.assertLess(slow.amount(1.3), quick.amount(1.3))
+        long_grow, short_grow = ScaleBracket(CAM, BOX, "x", SPAN, grow=2.0), ScaleBracket(CAM, BOX, "x", SPAN, grow=0.2)
+        self.assertTrue(differs(drawn(long_grow, 1.8), drawn(short_grow, 1.8)))
+        a, b = Image.new("RGBA", SIZE, (200, 40, 40, 255)), Image.new("RGBA", SIZE, (40, 60, 200, 255))
+        dark, light = SoftOpen(PillowFrameBlender(), floor=[5, 5, 5]), SoftOpen(PillowFrameBlender(), floor=(90, 90, 90))
+        self.assertEqual(dark.blend(a, b, 0.5).getpixel((0, 0))[:3], (5, 5, 5))
+        self.assertEqual(light.blend(a, b, 0.5).getpixel((0, 0))[:3], (90, 90, 90))

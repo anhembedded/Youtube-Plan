@@ -65,3 +65,19 @@ class TestFxDemos(unittest.TestCase):
             self.assertEqual(sorted(p.suffix for p in out.iterdir()), [".mp4"] * 13)
         self.assertEqual([s for _, s in mixer.calls][:2], [5.0, 5.0])
         self.assertEqual(mixer.calls[9][1], 6.0)
+
+
+class FailingRenderer(FrameSceneRenderer):
+    def render(self, scene, ctx, encoder, audio, out):
+        raise RuntimeError("render failed")
+
+
+class TestSuiteFailure(unittest.TestCase):
+    def test_a_failed_render_leaves_no_sound_file_in_the_output_folder(self):
+        """Review of EPIC-009P: the mixed sound is kept in a scratch folder, so when a render fails nothing but the clips already finished stays in `out`."""
+        suite = StandardFxDemoSuite(specs(), make_ctx(), FailingRenderer(FakeStopwatch()), RecordingEncoder(), RecordingMixer())
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp) / "out"
+            with self.assertRaises(RuntimeError):
+                suite.build(Path(tmp), sounds(Path(tmp)), out)
+            self.assertEqual(list(out.glob("*.wav")), [])

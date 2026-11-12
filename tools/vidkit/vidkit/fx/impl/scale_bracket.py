@@ -6,7 +6,7 @@ from PIL import Image, ImageDraw
 from vidkit.core import Camera, Canvas, Ctx, Rect, TextStyle
 
 from ..contracts.overlay import Overlay
-from .drawing import ease, fade
+from .drawing import check_box, check_positive, ease, fade
 
 __all__ = ["ScaleBracket"]
 
@@ -24,6 +24,8 @@ class ScaleBracket(Overlay):
 
     def __init__(self, camera: Camera, box: tuple[float, float, float, float], label: str, span: tuple[float, float], grow: float = 0.9, edge: float = 0.4,
                  horizontal: bool = True) -> None:
+        check_box(box, "FX-04")
+        check_positive(grow, "grow", "FX-04")
         self._camera, self._box, self._label, self._span, self._grow, self._edge, self._horizontal = camera, box, label, span, grow, edge, horizontal
 
     @property

@@ -3,9 +3,9 @@ from __future__ import annotations
 
 from PIL import Image, ImageDraw, ImageFilter
 
-from vidkit.core import Colour
+from vidkit.core import Colour, VidkitError
 
-__all__ = ["fade", "ease", "panel", "tint"]
+__all__ = ["check_box", "check_positive", "fade", "ease", "panel", "tint"]
 
 
 def ease(u: float) -> float:
@@ -45,3 +45,21 @@ def panel(size: tuple[int, int], box: tuple[float, float, float, float], fill: C
     draw = ImageDraw.Draw(layer)
     draw.rounded_rectangle(box, radius=radius, fill=fill + (round(215 * opacity),), outline=outline + (round(255 * opacity),), width=max(1, round(line)))
     return layer
+
+
+def check_box(box: tuple[float, float, float, float], effect: str) -> None:
+    """Raise a VidkitError unless `box` has a positive width and height.
+
+    >>> check_box((0, 0, 10, 5), "FX-03")
+    """
+    if not (box[2] > box[0] and box[3] > box[1]):
+        raise VidkitError(f"{effect}: the box {box} has no size", fix="give a box (x0, y0, x1, y1) with x1 > x0 and y1 > y0, in picture pixels")
+
+
+def check_positive(value: float, name: str, effect: str) -> None:
+    """Raise a VidkitError unless `value` is above 0.
+
+    >>> check_positive(0.5, "grow", "FX-04")
+    """
+    if not value > 0:
+        raise VidkitError(f"{effect}: {name} is {value}", fix=f"use a {name} above 0 seconds")

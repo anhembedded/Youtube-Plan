@@ -21,10 +21,13 @@ class InfoCard(Overlay):
     """
     fx_id, title = "FX-07", "Info card"
     kind, source = "text", ""
-    size, pulse = 54, None
+    pulse = None
+    default_size = 54
 
-    def __init__(self, lines: Sequence[str], span: tuple[float, float], y: float = 0.26, edge: float = 0.45, painter: CardPainter | None = None) -> None:
+    def __init__(self, lines: Sequence[str], span: tuple[float, float], y: float = 0.26, edge: float = 0.45, painter: CardPainter | None = None,
+                 size: int | None = None) -> None:
         self._lines, self._span, self._y, self._edge = tuple(lines), span, y, edge
+        self.size = size or self.default_size
         self._painter = painter or PanelCardPainter()
 
     @property
@@ -51,14 +54,14 @@ class QuestionCard(InfoCard):
     'FX-09'
     """
     fx_id, title = "FX-09", "Question card"
-    size, pulse = 66, 1.2
+    pulse, default_size = 1.2, 66
 
     @property
     def moving(self) -> bool:
         return True
 
-    def __init__(self, lines: Sequence[str], span: tuple[float, float], y: float = 0.62, edge: float = 0.45, painter: CardPainter | None = None) -> None:
-        super().__init__(lines, span, y, edge, painter)
+    def __init__(self, lines: Sequence[str], span: tuple[float, float], y: float = 0.62, edge: float = 0.45, painter: CardPainter | None = None, size: int | None = None) -> None:
+        super().__init__(lines, span, y, edge, painter, size)
 
 
 class TwoLayerCard(InfoCard):
@@ -68,7 +71,7 @@ class TwoLayerCard(InfoCard):
     'FX-10'
     """
     fx_id, title = "FX-10", "Two-layer card"
-    size = 60
+    default_size = 60
 
-    def __init__(self, lines: Sequence[str], span: tuple[float, float], y: float = 0.5, edge: float = 0.8, painter: CardPainter | None = None) -> None:
-        super().__init__(lines, span, y, edge, painter)
+    def __init__(self, lines: Sequence[str], span: tuple[float, float], y: float = 0.5, edge: float = 0.8, painter: CardPainter | None = None, size: int | None = None) -> None:
+        super().__init__(lines, span, y, edge, painter, size)

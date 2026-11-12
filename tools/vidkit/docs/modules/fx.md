@@ -16,7 +16,7 @@
 | Thuộc `fx` | Không thuộc `fx`, nhận bởi |
 | :--- | :--- |
 | `Overlay` (lớp hiệu ứng có `amount(t)`), `Motion`, `CardPainter` | Cổng `Effect`, `Camera`, `ImageSampler`, `TextRenderer`: `core`; `Layer`, `Transition`: `scene` |
-| Mười một lớp hiệu ứng và hai chuyển cảnh (xem danh mục) | `Crossfade` (FX-11): `scene`, vì cảnh cần chuyển cảnh cơ bản |
+| Chín lớp hiệu ứng phủ lên ảnh (FX-02 đến FX-10), `MicroPush` (FX-01) và hai chuyển cảnh (FX-12, FX-13), xem danh mục | `Crossfade` (FX-11): `scene`, vì cảnh cần chuyển cảnh cơ bản |
 | Hình vẽ (mặt nạ, đường, thẻ) trên lớp trong suốt | Chọn hiệu ứng nào cho cảnh nào, nhãn, màu thương hiệu: gói ngách |
 
 ## 2. Sơ đồ
@@ -61,7 +61,7 @@ flowchart LR
 ## 3. Hợp đồng công khai
 | Tên | Ký hiệu | Hợp đồng | Lỗi |
 | :--- | :--- | :--- | :--- |
-| `Overlay` | `amount(t)` 0..1; là `Layer` và `Effect` | `amount` bằng 0 ngoài `span`, tăng dần ở đầu và giảm dần ở cuối; `moving` mặc định `False`, hiệu ứng chỉ khai `True` khi hình của chính nó đổi theo `t` (tránh nói dối với lint chống hình đứng) | — |
+| `Overlay` | `amount(t)` 0..1; là `Layer` và `Effect` | `amount` bằng 0 ngoài `span`, tăng dần ở đầu và giảm dần ở cuối (**trừ `PanTiltReveal` và `SplitCompare`: hai lớp phủ cả khung, `amount` chỉ là 0 hoặc 1 theo `span`**); `moving` mặc định `False`, hiệu ứng chỉ khai `True` khi hình của chính nó đổi theo `t` (tránh nói dối với lint chống hình đứng) | — |
 | `Motion` (cổng) | `scale_at(t)` | hệ số phóng của lớp ảnh theo thời gian từ khi lớp bắt đầu | — |
 | `MicroPush(dz, max_dz=None)` FX-01 | `scale_at` | `1 + dz·t`; không trần mặc định, kênh truyền `max_dz` (D-076) | `VidkitError` khi `abs(dz) > max_dz` |
 | `PanTiltReveal(picture, camera, sampler, source, span)` FX-02 | `draw` | vẽ cả khung từ `sampler.sample(picture, camera.crop_at(t))`; lớp dưới cùng; `kind = image`, có `source` | — |
@@ -73,6 +73,8 @@ flowchart LR
 | `MapJourney(camera, points, span, draw_seconds, edge, curve=True)` FX-08 | `draw` | tuyến sáng qua các điểm (đường cong Catmull-Rom đi qua đúng từng điểm), vẽ dần trong `draw_seconds`, chấm dừng ở từng điểm khi tuyến tới | `ValueError` khi dưới hai điểm |
 | `SoftOpen(blender, floor)` FX-12, `Wipe(softness)` FX-13 | `blend(a, b, u)` | `u = 0` đúng `a`, `u = 1` đúng `b`; mở mềm xuống mức sàn rồi lên khung sau (không bao giờ đen hơn sàn); quét từ trái sang phải với mép mềm | `ValueError` khi khác cỡ hay `softness` ngoài 0..1 |
 
+**Giá trị mặc định:** các số mặc định của hiệu ứng (độ tối, bo góc, cỡ chữ thẻ, vị trí, nhịp vòng đập, mức sàn của mở mềm) là giá trị **chọn bằng mắt trên clip mẫu và được owner duyệt ngày 2026-11-12, chưa đo**; mọi cái đều là tham số hay nằm trong `Theme`, và giá trị riêng của một ngách đặt ở gói ngách (D-077). Các hằng số hình học nhỏ trong hàm vẽ (độ dài đầu mút thước, khoảng cách nhãn, lề thẻ) tính theo khung tham chiếu và chưa là tham số (ghi ở mục 10).
+
 ## 4. Phụ thuộc
 Nhập `core` (`Effect`, `Camera`, `ImageSampler`, `Picture`, `Canvas`, `Ctx`, `Rect`, `TextStyle`, `Crop`, `FrameBlender`) và `scene` (`Layer`, `Transition`). Camera, bộ lấy mẫu, bộ trộn khung và bộ vẽ thẻ đều nhận qua hàm khởi tạo; `project` ghép (D-072). Tọa độ và cỡ tính theo khung thật so với khung tham chiếu của `Theme` (D-076): không có số khổ khung nào trong mã.
 
@@ -83,7 +85,7 @@ Nhập `core` (`Effect`, `Camera`, `ImageSampler`, `Picture`, `Canvas`, `Ctx`, `
 4. **Chuyển động và lint.** Hiệu ứng chỉ khai `moving` khi hình của chính nó đổi trong lúc hiện; thẻ thông tin và thẻ đóng đứng yên nên không khai.
 
 ## 6. Lỗi
-`VidkitError` cho tham số vi phạm giới hạn do bên gọi đặt (`MicroPush max_dz`); `ValueError` cho tham số sai kiểu hay khoảng (`MapJourney` dưới hai điểm, `Wipe softness`, hai khung khác cỡ).
+`VidkitError` (nêu hiệu ứng và cách sửa) cho tham số không dùng được: hộp không có kích thước, thời lượng chuyển động bằng 0, vượt giới hạn do bên gọi đặt (`MicroPush max_dz`); `ValueError` cho `MapJourney` dưới hai điểm, `Wipe softness` ngoài 0..1 và hai khung khác cỡ.
 
 ## 7. Kế hoạch test
 | Tầng | Ca kiểm | Yêu cầu |
@@ -114,9 +116,10 @@ Nhập `core` (`Effect`, `Camera`, `ImageSampler`, `Picture`, `Canvas`, `Ctx`, `
 | Hiệu ứng nào giữ, sửa, bỏ; mức tiếng đi cùng | owner, xem clip mẫu | clip ở `demos/fx` |
 | Nối hiệu ứng vào gói ngách và sổ đăng ký | EPIC-009V | VK-14 |
 | Hiệu ứng thẻ có hỗ trợ chữ Việt dài (ngắt dòng, dấu) | EPIC-009V | test với chữ Việt thật |
+| Hằng số hình học nhỏ trong hàm vẽ thành tham số; nhãn thước có thể tràn khung khi hộp sát mép; `Wipe` dựng dải bằng vòng lặp Python mỗi khung | sau khi owner chọn hiệu ứng giữ | ghi từ rà soát 2026-11-12 |
 | Bản đồ không vẽ biên giới (VK-17) | EPIC-009V | là quy tắc của gói ngách |
 
 ## 11. Nhật ký rà soát độc lập
 | Ngày | Người rà soát | Phát hiện | Kết luận |
 | :--- | :--- | :--- | :--- |
-| — | chưa có | — | chờ rà soát độc lập cho nhóm P |
+| 2026-11-12 | Agent mới, cùng loại mô hình, ngữ cảnh riêng; đột biến bằng monkeypatch trong tiến trình | Không chặn; 4 cần sửa, 5 nhỏ. Đã sửa: chấm dừng cuối của `MapJourney` mất với 237 trên 600 bộ điểm ngẫu nhiên (số thực còn dư), tham số suy biến thành `VidkitError` có cách sửa, tệp `.wav` còn lại khi dựng lỗi (nay dùng thư mục tạm), vạch chia `SplitCompare` co theo khung (ảnh vàng FX-06 đổi, ghi lý do), `SoftOpen` nhận danh sách, cỡ chữ thẻ thành tham số, ghi nguồn giá trị mặc định, ba đột biến sống sót (lề tối, thước, mức sàn) có test riêng, đếm lại bảng ở mục 1. Chưa sửa: ghi ở mục 10 | Một lượt, owner đã duyệt hình ở clip mẫu (2026-11-12) |

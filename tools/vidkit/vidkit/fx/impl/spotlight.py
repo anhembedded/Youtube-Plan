@@ -6,7 +6,7 @@ from PIL import Image, ImageChops, ImageDraw, ImageFilter
 from vidkit.core import Camera, Canvas, Ctx, Rect
 
 from ..contracts.overlay import Overlay
-from .drawing import fade
+from .drawing import check_box, fade
 
 __all__ = ["Spotlight"]
 
@@ -23,6 +23,7 @@ class Spotlight(Overlay):
 
     def __init__(self, camera: Camera, box: tuple[float, float, float, float], span: tuple[float, float], dim: float = 0.6, pad: float = 24,
                  soft: float = 36, edge: float = 0.4) -> None:
+        check_box(box, "FX-03")
         self._camera, self._box, self._span, self._dim, self._pad, self._soft, self._edge = camera, box, span, dim, pad, soft, edge
 
     @property

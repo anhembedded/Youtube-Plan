@@ -21,7 +21,7 @@ class SoftOpen(Transition, Effect):
     fx_id, title = "FX-12", "Soft open"
 
     def __init__(self, blender: FrameBlender, floor: Colour = (30, 30, 30)) -> None:
-        self._blender, self._floor = blender, floor
+        self._blender, self._floor = blender, tuple(floor)
 
     def blend(self, a: Frame, b: Frame, u: float) -> Frame:
         if a.size != b.size:
