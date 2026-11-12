@@ -1,8 +1,10 @@
 """core: maths and drawing that know nothing about video (SAD section 4). Other modules import only from here (code rules 1c)."""
+from .contracts.camera import Camera, CameraFactory, CropPath, CropPlanner
 from .contracts.canvas import Canvas
 from .contracts.easing import Easing
 from .contracts.fonts import FontSource
 from .contracts.frame_blender import FrameBlender
+from .contracts.image_sampler import ImageSampler
 from .contracts.interpolator import Interpolator
 from .contracts.registry import Registry
 from .contracts.reporter import Reporter
@@ -11,9 +13,14 @@ from .contracts.transform import Transform
 from .impl.affine import Affine
 from .impl.dict_registry import DictRegistry
 from .impl.easings import LinearEasing, SmoothStep, SpringEasing
+from .impl.fixed_point_crop_path import FixedPointCropPath
+from .impl.focus_crop_planner import FocusCropPlanner
+from .impl.image_camera import ImageCamera
 from .impl.linear_interpolator import LinearInterpolator
+from .impl.padded_lanczos_sampler import PaddedLanczosSampler
 from .impl.pillow_canvas import PillowCanvas
 from .impl.pillow_frame_blender import PillowFrameBlender
+from .impl.planned_camera_factory import PlannedCameraFactory
 from .impl.pillow_text import PillowTextRenderer
 from .models.ctx import Ctx
 from .models.errors import VidkitError
@@ -23,5 +30,5 @@ from .models.span import Span
 from .models.text import TextShadow, TextStyle
 from .models.types import Colour, Composition, Frame, MediaFacts, Picture, Theme
 
-__all__ = ["Affine", "DictRegistry", "Easing", "FrameBlender", "Interpolator", "LinearEasing", "LinearInterpolator", "PillowFrameBlender", "Registry", "SmoothStep", "SpringEasing", "CameraBox", "CameraKey", "Canvas", "Crop", "CropKey", "Rect", "Span", "TextShadow", "TextStyle", "Colour", "Composition", "Ctx", "FontSource", "Frame", "MediaFacts", "Picture", "PillowCanvas",
+__all__ = ["Affine", "PaddedLanczosSampler", "Camera", "CameraFactory", "CropPath", "CropPlanner", "FixedPointCropPath", "FocusCropPlanner", "ImageCamera", "ImageSampler", "PlannedCameraFactory", "DictRegistry", "Easing", "FrameBlender", "Interpolator", "LinearEasing", "LinearInterpolator", "PillowFrameBlender", "Registry", "SmoothStep", "SpringEasing", "CameraBox", "CameraKey", "Canvas", "Crop", "CropKey", "Rect", "Span", "TextShadow", "TextStyle", "Colour", "Composition", "Ctx", "FontSource", "Frame", "MediaFacts", "Picture", "PillowCanvas",
            "PillowTextRenderer", "Reporter", "TextRenderer", "Theme", "Transform", "VidkitError"]
