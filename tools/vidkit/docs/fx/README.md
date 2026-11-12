@@ -10,6 +10,8 @@
 - **Chờ:** cài các hiệu ứng dự kiến ở EPIC-009P.
 - **Tiếp theo:** FX-02 đến FX-10 theo thứ tự bảng.
 
+Clip demo của từng hiệu ứng (có tiếng động): [demos/fx](../../demos/fx/README.md).
+
 ## 1. Danh mục
 Cột "Loại": `motion` (đưa hệ số phóng theo thời gian cho lớp ảnh), `layer` (một lớp vẽ trên cảnh), `transition` (trộn hai khung). "Động": hiệu ứng có chuyển động theo thời gian hay không (VK-15). "Mã CH-15" chỉ để tra chéo sang danh mục hiệu ứng của kênh AMN-8, không phải ràng buộc.
 

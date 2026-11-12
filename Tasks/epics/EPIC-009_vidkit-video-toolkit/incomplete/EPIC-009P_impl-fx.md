@@ -1,6 +1,6 @@
 # EPIC-009P — Cài đặt `fx`: FX-01 đến FX-10 và các chuyển cảnh, mỗi cái có ảnh vàng
 
-**Status:** 🔵 Backlog
+**Status:** 🟡 In progress
 **Source:** Owner, chat 2026-11-11: *"bạn tạo epic đã, chia từng task rồi mới làm, phải design từng module nha, các hợp đồng với từng module nữa"*
 **Risk:** 🟡 — đổi mã làm hình hay âm thanh lệch bản đang dùng; chặn bằng ảnh vàng và test hồi quy
 **Size:** L — mã, test bốn tầng và đo; chi tiết sau khi duyệt thiết kế
@@ -42,3 +42,6 @@ Làm theo thiết kế đã duyệt, test trước, bốn tầng, mỗi hợp đ
 
 ## 6. Verification
 Mỗi tiêu chí ở mục 3 được kiểm bằng cách đọc tài liệu đối chiếu SPEC (và chạy `check_docs.py`). Chưa làm: Not done.
+
+## Resume
+Bắt đầu 2026-11-12. **Đã có:** `Effect` và danh mục `docs/fx/README.md` (D-078) với test giữ khớp mã; bản cài đặt đầu của FX-01 đến FX-13 (FX-11 ở `scene`); cổng `SoundMixer` và bộ trộn ffmpeg; lệnh `python -m vidkit fx-demos` dựng 13 clip mẫu kèm tiếng động, đã đưa vào `tools/vidkit/demos/fx/` để owner xem. Bốn tầng xanh: 62 đơn vị, 140 mô-đun, 14 tích hợp, 5 hồi quy. **Việc kế tiếp:** nhận xét của owner về từng hiệu ứng và mức tiếng động; sửa; ảnh vàng cho từng hiệu ứng (VK-13, vẫn trong `PENDING`); `modules/fx.md` có sơ đồ Mermaid; hợp đồng chung cho `Transition`; rà soát độc lập; chuyển quy tắc kênh (VK-15, VK-16, trần 0,04 của FX-01) vào gói ngách (EPIC-009V).

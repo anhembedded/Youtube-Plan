@@ -19,6 +19,7 @@ from ..models.dependencies import Dependencies
 from .json_manifest_writer import JsonManifestWriter
 from .standard_clip_builder import StandardClipBuilder
 from .console_reporter import ConsoleReporter
+from .fx_demo_cli import add_fx_demo_arguments, run_fx_demos
 from .system_clock import SystemClock
 
 __all__ = ["compose", "main"]
@@ -66,6 +67,17 @@ def compose(workers: int = 1) -> StandardClipBuilder:
                                             FfmpegEncoder(), WaveTrackWriter(), ProbeFactsChecker(probe), probe, JsonManifestWriter(clock)))
 
 
+def _fx_demos(args: argparse.Namespace) -> int:
+    """Run the `fx-demos` command and return its exit code."""
+    try:
+        clips = run_fx_demos(args, workers_for(available_cores(), args.workers))
+    except VidkitError as e:
+        print("ERROR: " + str(e), file=sys.stderr)
+        return 1
+    print("wrote " + ", ".join(str(c) for c in clips))
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     """`python -m vidkit build --image A --caption B --source C --out D`; returns the exit code.
 
@@ -85,7 +97,10 @@ def main(argv: list[str] | None = None) -> int:
     b.add_argument("--height", type=int, default=1920)
     b.add_argument("--fps", type=int, default=30)
     b.add_argument("--workers", type=int, default=None, help="processes that render frames at once (default: every core but one)")
+    add_fx_demo_arguments(sub.add_parser("fx-demos", help="render one demo clip per effect, with its sounds"))
     args = parser.parse_args(argv)
+    if args.command == "fx-demos":
+        return _fx_demos(args)
     try:
         result = compose(workers_for(available_cores(), args.workers)).build(BuildRequest(args.image, args.caption, args.source, args.out, Composition(args.width, args.height, args.fps, args.seconds)))
     except VidkitError as e:

@@ -17,6 +17,10 @@ EXCEPTIONS = {
     ("core/models/types.py", 1920): "Theme default reference height: a value of the profile, overridable",
     ("project/impl/cli.py", 1080): "demo command default width; --width overrides it",
     ("project/impl/cli.py", 1920): "demo command default height; --height overrides it",
+    ("project/impl/amn_fx_demo_specs.py", 1280): "a coordinate in a demo picture (pixels of the museum photo), not a frame size",
+    ("project/impl/amn_fx_demo_specs.py", 1920): "the height of the demo map picture in picture pixels, not a frame size",
+    ("project/impl/fx_demo_cli.py", 720): "fx-demos default width; --width overrides it",
+    ("project/impl/fx_demo_cli.py", 1280): "fx-demos default height; --height overrides it",
     ("project/impl/cli.py", CAP): "the repo's file cap (D-028), chosen at the composition root and handed to the image store",
 }
 
