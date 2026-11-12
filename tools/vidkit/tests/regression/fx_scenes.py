@@ -12,7 +12,7 @@ from PIL import Image
 from tests.fakes.doubles import make_ctx, make_picture
 from vidkit.core import (CameraBox, CameraKey, FocusCropPlanner, PaddedLanczosSampler, PillowCanvas, PillowFrameBlender, PlannedCameraFactory, SmoothStep)
 from vidkit.fx import (ImageLayer, InfoCard, Loupe, MapJourney, MicroPush, PanTiltReveal, QuestionCard, ScaleBracket, SoftOpen, SplitCompare, Spotlight,
-                       TwoLayerCard, Wipe)
+                       SubtitleLayer, TwoLayerCard, Wipe)
 from vidkit.scene import Crossfade
 
 GOLDEN = Path(__file__).parent / "golden" / "fx"
@@ -62,6 +62,7 @@ def cases() -> dict[str, tuple]:
         "FX-11": (blended(Crossfade(PillowFrameBlender())), blended(Crossfade(PillowFrameBlender()), 0.0)),
         "FX-12": (blended(SoftOpen(PillowFrameBlender()), 0.4), blended(SoftOpen(PillowFrameBlender()), 0.0)),
         "FX-13": (blended(Wipe()), blended(Wipe(), 0.0)),
+        "FX-14": (frame_of(base(), SubtitleLayer([(0.0, 4.0, "This sword is more than two thousand years old.")], SPAN)), frame_of(base())),
     }
 
 

@@ -236,3 +236,29 @@ class TestReviewFindings(unittest.TestCase):
         dark, light = SoftOpen(PillowFrameBlender(), floor=[5, 5, 5]), SoftOpen(PillowFrameBlender(), floor=(90, 90, 90))
         self.assertEqual(dark.blend(a, b, 0.5).getpixel((0, 0))[:3], (5, 5, 5))
         self.assertEqual(light.blend(a, b, 0.5).getpixel((0, 0))[:3], (90, 90, 90))
+
+
+class TestSubtitleLayer(unittest.TestCase):
+    CUES = [(0.0, 1.0, "First line of speech"), (1.5, 3.0, "Second line of speech that is long enough to wrap over two lines")]
+
+    def test_a_cue_shows_only_while_it_is_said_and_fades_at_its_ends(self):
+        """FX-14: nothing between two cues or outside the span; a cue shows at its middle, is fainter near its ends, and the amount is 0 outside."""
+        from vidkit.fx import SubtitleLayer
+        layer = SubtitleLayer(self.CUES, (0.0, 3.0))
+        self.assertFalse(differs(drawn(layer, 1.25), BASE))
+        self.assertTrue(differs(drawn(layer, 0.5), BASE))
+        self.assertLess(layer.amount(0.02), layer.amount(0.5))
+        self.assertEqual((layer.amount(1.25), layer.amount(3.5)), (0.0, 0.0))
+
+    def test_a_long_cue_wraps_inside_the_safe_zone_above_the_bottom_and_reports_its_ink(self):
+        """FX-14: the ink of a long cue lies between the safe margins of the theme (scaled to the frame) and above the bottom of the frame; `bounds` is that
+        ink, and `None` between cues (so the overlap rule sees only what is on screen)."""
+        from vidkit.fx import SubtitleLayer
+        layer, ctx = SubtitleLayer(self.CUES, (0.0, 3.0)), make_ctx()
+        box = layer.bounds(2.0, ctx, SIZE)
+        k = SIZE[0] / ctx.theme.reference_width
+        self.assertGreaterEqual(box.x0, ctx.theme.safe_left * k - 4)
+        self.assertLessEqual(box.x1, ctx.theme.safe_right * k + 4)
+        self.assertLess(box.y1, SIZE[1])
+        self.assertGreater(box.y1 - box.y0, 30)                      # more than one line
+        self.assertIsNone(layer.bounds(1.25, ctx, SIZE))

@@ -11,10 +11,11 @@ from .impl.panel_card_painter import PanelCardPainter
 from .impl.pan_tilt_reveal import PanTiltReveal
 from .impl.scale_bracket import ScaleBracket
 from .impl.source_line_layer import SourceLineLayer
+from .impl.subtitle_layer import SubtitleLayer
 from .impl.split_compare import SplitCompare
 from .impl.spotlight import Spotlight
 from .impl.text_layer import TextLayer
 from .impl.transitions import SoftOpen, Wipe
 
 __all__ = ["CardPainter", "ImageLayer", "InfoCard", "Loupe", "MapJourney", "MicroPush", "Motion", "Overlay", "PanTiltReveal", "PanelCardPainter", "QuestionCard", "ScaleBracket", "SoftOpen",
-           "SourceLineLayer", "SplitCompare", "Spotlight", "TextLayer", "TwoLayerCard", "Wipe"]
+           "SourceLineLayer", "SplitCompare", "SubtitleLayer", "Spotlight", "TextLayer", "TwoLayerCard", "Wipe"]

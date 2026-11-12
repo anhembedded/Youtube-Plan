@@ -6,8 +6,8 @@ from tests.contracts import check_samples
 from tests.fakes.doubles import make_ctx, make_picture
 from vidkit.core import PillowCanvas
 from vidkit.core import CameraBox, CameraKey, FocusCropPlanner, PaddedLanczosSampler, PlannedCameraFactory
-from vidkit.fx import (ImageLayer, InfoCard, Loupe, MapJourney, PanTiltReveal, QuestionCard, ScaleBracket, SourceLineLayer, SplitCompare, Spotlight, TextLayer,
-                       TwoLayerCard)
+from vidkit.fx import (ImageLayer, InfoCard, Loupe, MapJourney, PanTiltReveal, QuestionCard, ScaleBracket, SourceLineLayer, SplitCompare, Spotlight, SubtitleLayer,
+                       TextLayer, TwoLayerCard)
 from vidkit.core import PillowFrameBlender, SmoothStep
 from vidkit.scene import Crossfade, DissolveLayer, FnLayer, Layer
 
@@ -25,6 +25,7 @@ SAMPLES = {ImageLayer: lambda: ImageLayer(make_picture(), SPAN, "The Met"), Text
            SplitCompare: lambda: SplitCompare(PIC, PIC, BOX, BOX, PaddedLanczosSampler(), "The Met | The Met", SPAN),
            InfoCard: lambda: InfoCard(["Thanh Hoa, 2,000 BCE"], SPAN), QuestionCard: lambda: QuestionCard(["Why was it buried?"], SPAN),
            TwoLayerCard: lambda: TwoLayerCard(["Short sword", "The Met"], SPAN), MapJourney: lambda: MapJourney(CAMERA, [(100, 100), (300, 200)], SPAN),
+           SubtitleLayer: lambda: SubtitleLayer([(0.0, 3.0, "Look at the handle, not the blade.")], SPAN),
            FnLayer: lambda: FnLayer(lambda t: Image.new("RGB", (270, 480), (30, 40, 50)), SPAN)}
 
 

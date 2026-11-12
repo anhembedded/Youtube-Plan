@@ -1,0 +1,66 @@
+"""FX-14: the spoken words at the bottom of the frame."""
+from __future__ import annotations
+
+from collections.abc import Sequence
+
+from vidkit.core import Canvas, Ctx, Rect, TextShadow, TextStyle
+
+from ..contracts.overlay import Overlay
+from .drawing import fade
+
+__all__ = ["SubtitleLayer"]
+
+
+class SubtitleLayer(Overlay):
+    """Shows each cue (`(start, end, text)` in the scene's own seconds) wrapped to the width of the safe zone and sitting on the subtitle band: the last line
+    ends at `bottom` (a fraction of the frame height). A cue fades in and out over `edge` seconds. `size` is for the theme's reference frame.
+
+    >>> SubtitleLayer([(0.0, 1.0, "Hello")], (0.0, 2.0)).fx_id
+    'FX-14'
+    """
+    fx_id, title = "FX-14", "Subtitles"
+    kind, source = "text", ""
+
+    def __init__(self, cues: Sequence[tuple[float, float, str]], span: tuple[float, float], size: int = 48, bottom: float = 0.84, edge: float = 0.12) -> None:
+        self._cues, self._span, self._size, self._bottom, self._edge = tuple(cues), span, size, bottom, edge
+
+    @property
+    def span(self) -> tuple[float, float]:
+        return self._span
+
+    @property
+    def text(self) -> str:
+        return " ".join(c[2] for c in self._cues)
+
+    @property
+    def moving(self) -> bool:
+        return True
+
+    def amount(self, t: float) -> float:
+        return max((fade(t, s, e, min(self._edge, (e - s) / 2)) for s, e, _ in self._cues), default=0.0)
+
+    def _current(self, t: float) -> str | None:
+        return next((text for s, e, text in self._cues if s <= t < e), None)
+
+    def _lines(self, text: str, size: tuple[int, int], ctx: Ctx):
+        k = size[0] / ctx.theme.reference_width
+        font = ctx.fonts.load(max(8, round(self._size * k)), bold=False)
+        left, right = ctx.theme.safe_left * k, ctx.theme.safe_right * k
+        return font, ctx.text.wrap(text, font, right - left)
+
+    def bounds(self, t: float, ctx: Ctx, size: tuple[int, int]) -> Rect | None:
+        text = self._current(t)
+        return None if text is None else ctx.text.ink_bounds(self._render(text, size, ctx, 1.0))
+
+    def _render(self, text: str, size: tuple[int, int], ctx: Ctx, amount: float):
+        font, lines = self._lines(text, size, ctx)
+        k, w, h = size[0] / ctx.theme.reference_width, *size
+        pitch = font.size * 1.3
+        centre_y = h * self._bottom - pitch * len(lines) / 2
+        style = TextStyle(ctx.theme.text, round(255 * amount), ctx.theme.stroke, max(1, round(2 * k)), TextShadow((0, 0, 0), round(200 * amount), 5 * k, round(6 * k), round(2 * k), round(3 * k)))
+        return ctx.text.render_lines(size, lines, font, (w / 2, centre_y), style, 1.3)
+
+    def draw(self, canvas: Canvas, t: float, ctx: Ctx) -> None:
+        text, a = self._current(t), self.amount(t)
+        if text is not None and a > 0:
+            canvas.composite(self._render(text, canvas.size, ctx, a))
