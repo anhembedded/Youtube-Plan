@@ -110,3 +110,31 @@ class TestNumberedProjects(unittest.TestCase):
             (first.parent / "notes.md").write_text("x", encoding="utf-8")
             found = JsonProjectLoader(Path(tmp)).find(first.parents[1])
         self.assertEqual([f.name for f in found], ["VP-001_en", "VP-002_vi"])
+
+
+class TestVideoCheckManifest(unittest.TestCase):
+    def test_video_check_reports_a_manifest_that_no_longer_matches_the_inputs(self):
+        """VK-31: `video-check` on a project with a manifest is clean until the voice changes, then reports MANIFEST-STALE and exits 1; with no manifest it is unchanged."""
+        import contextlib
+        import io
+        from vidkit.core import MediaFacts
+        from vidkit.project import Clock, JsonBuildManifest
+        from vidkit.qa import Levels
+
+        class Now(Clock):
+            def now_iso(self):
+                return "2026-11-12T00:00:00Z"
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp = Path(tmp)
+            folder = make(tmp)
+            project = JsonProjectLoader(tmp).load(folder)
+            (folder / "out.mp4").write_bytes(b"x")
+            JsonBuildManifest(tmp, Now()).write(project, folder / "out.mp4", MediaFacts(90, 160, 10.0, 1.0, 1, 1), Levels(-14.0, 1.0, -2.0), [])
+            out = io.StringIO()
+            with contextlib.redirect_stdout(out):
+                self.assertEqual(main(["video-check", str(folder), "--repo", str(tmp)]), 0)
+            project.voice.write_text("changed voice", encoding="utf-8")
+            out = io.StringIO()
+            with contextlib.redirect_stdout(out):
+                self.assertEqual(main(["video-check", str(folder), "--repo", str(tmp)]), 1)
+            self.assertIn("MANIFEST-STALE", out.getvalue())

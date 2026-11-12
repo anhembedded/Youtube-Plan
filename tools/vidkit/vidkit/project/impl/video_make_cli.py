@@ -1,0 +1,89 @@
+"""The `video-make` command: the whole build of one video in one command (D-056, VK-31)."""
+from __future__ import annotations
+
+import argparse
+import sys
+from pathlib import Path
+
+from vidkit.assets import MarkdownAssetRegister
+from vidkit.audio import SrtReader
+from vidkit.core import VidkitError
+from vidkit.media import FallbackProbe, FfmpegFrameGrabber, FfmpegInfoProbe, FfmpegMeter, FfprobeProbe
+from vidkit.qa import GridSheetMaker, MeterVideoChecks, ReviewProfile, SubtitleLine
+
+from .file_project_checker import FileProjectChecker
+from .json_build_manifest import JsonBuildManifest
+from .json_project_loader import JsonProjectLoader
+from .system_clock import SystemClock
+from .video_build_cli import run_video_build
+from .video_project_cli import DROPPED, _repo_root
+from .video_review_cli import sample_times, table
+from .voice_cli import run_video_subtitles
+
+__all__ = ["add_make_arguments", "run_video_make"]
+
+
+def add_make_arguments(parser: argparse.ArgumentParser) -> None:
+    """Options of `video-make`.
+
+    >>> p = argparse.ArgumentParser(); add_make_arguments(p); p.parse_args(["f"]).quality
+    'sample'
+    """
+    parser.add_argument("folder", type=Path, help="the project folder")
+    parser.add_argument("--quality", choices=("sample", "final"), default="sample")
+    parser.add_argument("--workers", type=int, default=None)
+    parser.add_argument("--accept", action="store_true", help="accept subtitles that were noted for a listen")
+    parser.add_argument("--no-sheets", action="store_true", help="do not write the contact sheets")
+    parser.add_argument("--repo", type=Path, default=None)
+
+
+def _step(number: int, text: str) -> None:
+    print(f"\n== step {number}: {text}")
+
+
+def run_video_make(args: argparse.Namespace, workers: int) -> int:
+    """The steps of D-056 for one project, stopping at the first that fails: (1) check the inputs and the asset register, (2) make the subtitles when they are
+    out of date, (3) build the scenes, lint them, render with the sound and check the file (D-056 lists lint and render apart; here they are one command),
+    (4) review the video and draw the contact sheets, (5) write the manifest. The exit code is 1 when a step fails or a review row is `FLAG`.
+
+    >>> run_video_make.__name__
+    'run_video_make'
+    """
+    try:
+        repo = args.repo or _repo_root(args.folder)
+        project = JsonProjectLoader(repo).load(args.folder)
+        _step(1, "check the inputs")
+        problems = FileProjectChecker(MarkdownAssetRegister(dropped=DROPPED)).check(project)
+        for f in problems:
+            print(f"{f.severity.upper()} {f.code}: {f.message}")
+        if any(f.severity == "error" for f in problems):
+            return 1
+        _step(2, "subtitles")
+        code = run_video_subtitles(argparse.Namespace(folder=args.folder, out=None, force=False, accept=args.accept, noise=-35.0, min=0.18, repo=repo))
+        if code:
+            return code
+        _step(3, "build, lint, render and check the file")
+        code = run_video_build(argparse.Namespace(folder=args.folder, quality=args.quality, workers=args.workers, repo=repo, lint_only=False), workers)
+        if code:
+            return code
+        return _review_and_record(project, repo, args)
+    except (VidkitError, OSError) as e:
+        print("ERROR: " + str(e), file=sys.stderr)
+        return 1
+
+
+def _review_and_record(project, repo: Path, args: argparse.Namespace) -> int:
+    video = project.output / f"{project.name}.mp4"
+    facts = FallbackProbe(FfprobeProbe(), FfmpegInfoProbe()).facts(video)
+    meter = FfmpegMeter()
+    cues = [SubtitleLine(c.start, c.end, c.lines or (c.text,)) for c in SrtReader().read(project.subtitles)]
+    _step(4, "review the video and draw the sheets")
+    rows = MeterVideoChecks(meter, ReviewProfile()).rows(video, facts.duration, facts.fps, cues)
+    print(table(rows))
+    if not args.no_sheets:
+        sheets = GridSheetMaker(FfmpegFrameGrabber()).make(video, sample_times(facts.duration, 1.0), project.output / "sheets")
+        print("Contact sheets (look at every one): " + ", ".join(str(p) for p in sheets.pages))
+    _step(5, "manifest")
+    path = JsonBuildManifest(repo, SystemClock()).write(project, video, facts, meter.levels(video), rows)
+    print(f"wrote {path}")
+    return 1 if any(r.verdict == "FLAG" for r in rows) else 0

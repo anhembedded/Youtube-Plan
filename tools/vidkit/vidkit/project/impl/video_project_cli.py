@@ -9,7 +9,9 @@ from vidkit.assets import MarkdownAssetRegister
 from vidkit.core import VidkitError
 
 from .file_project_checker import FileProjectChecker
+from .json_build_manifest import JsonBuildManifest
 from .json_project_loader import JsonProjectLoader
+from .system_clock import SystemClock
 
 __all__ = ["add_video_arguments", "run_video_check"]
 
@@ -35,7 +37,7 @@ def _repo_root(video: Path) -> Path:
 
 
 def run_video_check(args: argparse.Namespace) -> int:
-    """Check one project, or every project of a video; print the findings and return the exit code (0 when all are complete).
+    """Check one project, or every project of a video (its inputs, its asset register and, when it was built, whether the build manifest still matches the inputs, VK-31); print the findings and return the exit code (0 when all are complete).
 
     >>> run_video_check.__name__
     'run_video_check'
@@ -49,7 +51,7 @@ def run_video_check(args: argparse.Namespace) -> int:
         checker, worst = FileProjectChecker(MarkdownAssetRegister(dropped=DROPPED)), 0
         for folder in folders:
             project = loader.load(folder)
-            findings = checker.check(project)
+            findings = checker.check(project) + JsonBuildManifest(repo, SystemClock()).check(project)
             for f in findings:
                 print(f"{f.severity.upper()} {f.code}: {f.message}")
             print(f"{project.id} {project.name}: {'complete' if not findings else str(len(findings)) + ' problem(s)'}")

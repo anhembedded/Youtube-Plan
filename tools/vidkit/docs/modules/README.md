@@ -21,4 +21,4 @@ Mỗi mô-đun một tệp, theo mẫu `.agents/templates/module-design.md`: h�
 | `render` | [render.md](render.md) | v0.1, chưa rà soát độc lập; dựng khung, đoạn, song song, tiến độ | EPIC-009O |
 | `qa` | [qa.md](qa.md) | v0.1, chưa rà soát độc lập; năm quy tắc lint và kiểm tệp tối thiểu | EPIC-009Q, EPIC-009T |
 | `niche` | chưa viết | skeleton có một tình huống mẫu | EPIC-009V |
-| `project` | chưa viết | skeleton có gốc ghép nối và CLI | EPIC-009U |
+| `project` | [project.md](project.md) | v0.1, chưa rà soát độc lập; gốc ghép nối, các lệnh `video-*`, manifest | EPIC-009U |

@@ -1,0 +1,84 @@
+"""The build manifest as a JSON file."""
+from __future__ import annotations
+
+import hashlib
+import json
+from collections.abc import Sequence
+from pathlib import Path
+
+from vidkit.core import MediaFacts
+from vidkit.qa import CheckRow, Finding, Levels
+
+from ..contracts.clock import Clock
+from ..contracts.manifest import BuildManifest
+from ..models.video_project import VideoProject
+
+__all__ = ["JsonBuildManifest"]
+
+TEXT_SUFFIXES = (".md", ".srt", ".json", ".txt")
+
+
+class JsonBuildManifest(BuildManifest):
+    """Schema 1. An input is named by its path from the repository root, written with `/` on every system (a manifest made on Windows reads on Linux: a path with
+    a backslash is read as `/`), and by the first 12 characters of the SHA-256 of its bytes; a text file is hashed with its Windows line ends turned to Unix ones so a checkout with
+    other line ends does not look changed. The check compares hashes, not times, so it holds on any machine.
+
+    >>> JsonBuildManifest(Path("/repo"), None).SCHEMA
+    1
+    """
+    SCHEMA = 1
+    NAME = "build-manifest.json"
+
+    def __init__(self, repo_root: Path, clock: Clock) -> None:
+        self._repo, self._clock = Path(repo_root).resolve(), clock
+
+    def _inputs(self, project: VideoProject) -> dict[str, Path]:
+        found = {"script": project.script, "voice": project.voice, "subtitles": project.subtitles, "scenes": project.folder / "scenes.json", "project": project.folder / "project.json"}
+        return {name: path for name, path in found.items() if Path(path).is_file()}
+
+    def _hash(self, path: Path) -> str:
+        data = Path(path).read_bytes()
+        if Path(path).suffix.lower() in TEXT_SUFFIXES:
+            data = data.replace(b"\r\n", b"\n")
+        return hashlib.sha256(data).hexdigest()[:12]
+
+    @staticmethod
+    def _posix(text: object) -> str:
+        """A path written on Windows with backslashes, read as the same path with `/`."""
+        return str(text).replace(chr(92), "/")
+
+    def _relative(self, path: Path) -> str:
+        resolved = Path(path).resolve()
+        return resolved.relative_to(self._repo).as_posix() if resolved.is_relative_to(self._repo) else resolved.as_posix()
+
+    def write(self, project: VideoProject, video: Path, facts: MediaFacts, levels: Levels, rows: Sequence[CheckRow]) -> Path:
+        data = Path(video).read_bytes()
+        doc = {"schema": self.SCHEMA, "project": project.id, "name": project.name, "lang": project.lang, "built_at": self._clock.now_iso(),
+               "inputs": {name: {"file": self._relative(path), "sha256_12": self._hash(path)} for name, path in self._inputs(project).items()},
+               "output": {"file_name": Path(video).name, "kept_in_repo": False, "size_bytes": len(data), "duration_s": round(facts.duration, 3),
+                          "integrated_lufs": levels.integrated, "true_peak_db": levels.peak, "sha256_12": hashlib.sha256(data).hexdigest()[:12]},
+               "checks": {"flag": [r.id for r in rows if r.verdict == "FLAG"], "review": [r.id for r in rows if r.verdict == "REVIEW"]}}
+        path = project.folder / self.NAME
+        path.write_text(json.dumps(doc, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
+        return path
+
+    def check(self, project: VideoProject) -> list[Finding]:
+        path = project.folder / self.NAME
+        if not path.is_file():
+            return []
+        try:
+            doc = json.loads(path.read_text(encoding="utf-8"))
+            schema, inputs = doc["schema"], doc["inputs"]
+        except (ValueError, KeyError, TypeError) as e:
+            return [Finding("MANIFEST-INVALID", f"the manifest cannot be read: {e}", project.name, None, file=str(path))]
+        if not isinstance(schema, int) or schema > self.SCHEMA:
+            return [Finding("MANIFEST-SCHEMA", f"the manifest has schema {schema!r}, this tool reads up to {self.SCHEMA}", project.name, None, file=str(path))]
+        found = []
+        now = {name: p for name, p in self._inputs(project).items()}
+        for name, entry in inputs.items():
+            current = now.get(name)
+            if current is None:
+                found.append(Finding("MANIFEST-STALE", f"the {name} the video was built from ({self._posix(entry.get('file', ''))}) is missing now", project.name, None, file=str(path)))
+            elif self._hash(current) != entry.get("sha256_12"):
+                found.append(Finding("MANIFEST-STALE", f"the {name} changed after the build ({self._relative(current)}): build and review the video again", project.name, None, file=str(current)))
+        return found

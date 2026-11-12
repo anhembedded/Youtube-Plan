@@ -1,0 +1,100 @@
+# vidkit — Thiết kế mô-đun `project`
+
+**Trạng thái:** v0.1 (tài liệu sống theo D-075), viết cùng mã ở EPIC-009U; chưa qua rà soát độc lập (D-070). **Thuật ngữ:** [Vocabulary §4](../../../../Docs/VOCABULARY/README.md#4-thuật-ngữ-bộ-công-cụ-dựng-video-vidkit). **Kiến trúc:** [SAD](../SAD.md) §4. **Quy tắc mã:** `.agents/rules/vidkit-code-rules.md`.
+
+## At a glance
+- **Việc của mô-đun:** gốc ghép nối (composition root): chỉ `project` nhập các bộ cài đặt cụ thể và nối chúng. Đọc dự án video (`project.json`), kiểm đầu vào và sổ tài sản (VK-20), dựng cảnh từ dữ liệu (`scenes.json`), và các lệnh: `video-check`, `video-frame`, `video-subtitles`, `video-retime`, `video-build`, `video-review`, **`video-make`** (cả quy trình một lệnh) và `fx-demos`. **Manifest bản dựng giản đồ 1** (VK-31).
+- **Không làm:** quy tắc riêng của kênh (ngưỡng lint, hồ sơ rà soát, vùng an toàn): vào gói ngách (EPIC-009V, D-077); logic dựng hình, âm thanh hay đo: ở các mô-đun khác.
+- **Phụ thuộc:** mọi mô-đun khác (là gốc ghép nối).
+- **Yêu cầu phục vụ:** VK-20, VK-30, VK-31, VK-34, VK-42, VK-44, VK-52; D-056, D-076, D-080, D-081.
+- **Giới hạn:** `video-make` chạy năm bước một lệnh nhưng mỗi bước vẫn là lệnh riêng gọi lại được; manifest khóa theo mã băm đầu vào, không khóa mã nguồn của công cụ (chưa ghi phiên bản `vidkit`); manifest của kit nằm cạnh `project.json` (trong Git) và chưa thay manifest cũ của quy trình `build.py` mà guard `check_docs.py` đọc; chưa có bộ nhớ đệm (VK-33) và chưa xuất dòng thời gian cho người dựng thuê ngoài (VK-35), cả hai chỉ làm khi có lý do đo được; giá trị của kênh (`STILL_SECONDS`, `LUMA_FLOOR`, `ReviewProfile`, `NicheProfile("...", "BeVietnamPro")`) còn là hằng của lệnh cho tới EPIC-009V.
+- **Xong khi:** một lệnh dựng được video 07 từ dự án `VP-001` và ghi manifest đúng giản đồ; manifest viết trên Windows đọc được trên Linux; đổi giọng, phụ đề hay kịch bản thì `video-check` báo cũ (đã có).
+- **Chờ:** rà soát độc lập của nhóm U; owner xem ở EPIC-009L.
+- **Tiếp theo:** gói ngách (EPIC-009V), chuyển guard sang đọc manifest của kit khi owner muốn bỏ `build.py`.
+
+## 1. Trách nhiệm và ranh giới
+| Thuộc `project` | Không thuộc `project`, nhận bởi |
+| :--- | :--- |
+| Đọc `project.json`, đường dẫn viết bằng `/` và `repo:` | Quy tắc đặt tên và đánh số dự án (D-080): tài liệu, `video-check` kiểm |
+| Nối bộ cài đặt cụ thể (`FfmpegMeter`, `FfmpegSoundMixer`, `ImageStore`...) vào các cổng | Định nghĩa cổng: mô-đun cần cổng đó |
+| Quy trình `video-make` và manifest | Việc đo, dựng, trộn: các mô-đun làm việc đó |
+
+## 2. Sơ đồ
+```mermaid
+flowchart TD
+  P["project.json + scenes.json"] --> C["1. video-check: đầu vào, sổ tài sản"]
+  C --> S["2. video-subtitles: làm lại khi cũ"]
+  S --> B["3. video-build: dựng cảnh, lint, trộn tiếng, dựng khung, kiểm tệp"]
+  B --> R["4. video-review: bảng kiểm, tờ ghép"]
+  R --> M["5. build-manifest.json: mã băm đầu vào, số đo đầu ra"]
+  M -.->|đổi giọng, phụ đề, kịch bản| X["video-check báo MANIFEST-STALE"]
+```
+
+```mermaid
+classDiagram
+  class BuildManifest { <<abstract>> write(project, video, facts, levels, rows) check(project) }
+  class ProjectChecker { <<abstract>> check(project) }
+  class ProjectLoader { <<abstract>> load find }
+  class VideoBuilder { <<abstract>> build(project) }
+  BuildManifest <|-- JsonBuildManifest
+  ProjectChecker <|-- FileProjectChecker
+  ProjectLoader <|-- JsonProjectLoader
+  VideoBuilder <|-- ProjectVideoBuilder
+  JsonBuildManifest o-- Clock
+  ProjectVideoBuilder o-- LevelMeter
+```
+
+## 3. Hợp đồng công khai (phần mới ở EPIC-009U)
+| Tên | Ký hiệu | Hợp đồng | Lỗi |
+| :--- | :--- | :--- | :--- |
+| `BuildManifest` (cổng) | `write`, `check` | `write` ghi `build-manifest.json` cạnh `project.json`; `check` báo bản dựng cũ so với đầu vào, giản đồ lạ hay tệp hỏng; không có manifest thì không có phát hiện | `Finding` (`MANIFEST-STALE`, `MANIFEST-SCHEMA`, `MANIFEST-INVALID`) |
+| `JsonBuildManifest(repo_root, clock)` | | giản đồ 1: dự án, thời gian, đầu vào (`script`, `voice`, `subtitles`, `scenes`, `project`) mỗi cái một đường dẫn từ gốc repo viết bằng `/` và 12 ký tự băm SHA-256; đầu ra (tên tệp, `kept_in_repo` sai, cỡ, độ dài, LUFS, đỉnh, băm); số `FLAG` và `REVIEW`. Tệp văn bản băm sau khi đổi `\\r\\n` thành `\\n` nên checkout Windows không làm manifest cũ giả. So mã băm, không so giờ: đúng trên mọi máy. Đường dẫn có `\\` đọc như `/` | |
+| `ProjectVideoBuilder(..., meter)` | `build(project)` | thêm: `voice_mean_db` bỏ trống thì đo tệp giọng; `sound_levels` chỉ ghi độ lệch thì đo tệp tiếng động; bảng đầy đủ không cần máy đo | `VidkitError` nêu tệp và cảnh khi cần đo mà không có máy đo |
+| Lệnh `video-make` | `run_video_make(args, workers)` | năm bước, dừng ở bước đầu tiên hỏng; thoát 1 khi bước hỏng hay có hàng kiểm `FLAG` | |
+| Lệnh `video-check` | | thêm kiểm manifest | |
+
+## 4. Phụ thuộc
+Tất cả mô-đun qua gói gốc. Không mô-đun nào nhập `project` (kiểm tự động).
+
+## 5. Hành vi chính
+1. **Khóa theo đầu vào, không theo video.** Video không nằm trong Git (D-056) và hai máy dựng ra hai tệp khác byte (phiên bản ffmpeg khác nhau), nên manifest ghi mã băm của đầu vào và số đo của đầu ra; mã băm của video chỉ để nhận biết bản đã kiểm.
+2. **Một lệnh, nhiều bước tách được.** `video-make` gọi đúng các hàm của `video-check`, `video-subtitles`, `video-build` và `video-review`, nên mỗi bước chạy riêng được và có test riêng.
+3. **Đo thay bảng tay.** Mức giọng và tiếng động có thể bỏ khỏi `scenes.json`: cổng `LevelMeter` đo.
+
+## 6. Lỗi
+Lỗi là `VidkitError` hay con của nó, nêu tệp, cảnh, giây và cách sửa; lệnh in `ERROR: ...` ra stderr và thoát 1.
+
+## 7. Kế hoạch test
+| Tầng | Ca |
+| :--- | :--- |
+| Đơn vị | (các phần thuần ở `core`, `scene`, `audio`) |
+| Mô-đun | manifest: nội dung, mã băm đổi thì cũ (từng đầu vào), đầu dòng Windows, đường dẫn có `\\`, giản đồ lạ, tệp hỏng; `video-check` báo manifest cũ; trình dựng đo mức khi bỏ trống, lỗi khi thiếu máy đo; lỗi `scenes.json`; lệnh giọng |
+| Tích hợp | `video-build --lint-only` và `video-frame` trên `VP-001`; id dự án duy nhất; chạy tay `video-make` trên `VP-001` (5 phút, ghi ở EPIC-009U, Notes) |
+| Hồi quy | (các lỗi cũ của video 07 ở `tests/regression`) |
+
+## 8. Phủ yêu cầu
+| Yêu cầu | Ca |
+| :--- | :--- |
+| VK-20 | `video-check` và sổ tài sản (EPIC-009Q) |
+| VK-30 | `TestProjectVideoBuilder`, `TestMeasuredLevels`, tích hợp trên `VP-001` |
+| VK-31 | `TestBuildManifest`, `TestVideoCheckManifest` |
+| VK-52 | tích hợp: dự án video 07 đủ, id duy nhất và có trong mục lục |
+
+## 9. Chuyển từ mã hiện nay
+| Mã cũ | Nay | Ghi chú |
+| :--- | :--- | :--- |
+| `build.py` (sáu bước, D-056) | `video-make` | năm lệnh con; lint và dựng là một lệnh |
+| manifest của `build.py` (`build-manifest.json` ở thư mục video) | `JsonBuildManifest` (cạnh `project.json`) | hai manifest cùng tồn tại tới khi owner chuyển guard |
+| `prepublish.py`, guard 7d, 7e | chưa chuyển | guard vẫn đọc manifest cũ |
+
+## 10. Điều còn mở
+| Câu hỏi | Quyết ở | Ghi chú |
+| :--- | :--- | :--- |
+| Guard `check_docs.py` đọc manifest của kit | owner | khi bỏ `build.py` |
+| Ghi phiên bản `vidkit` và commit vào manifest | khi cần | để biết bản dựng từ mã nào |
+| Bộ nhớ đệm theo cảnh (VK-33), xuất dòng thời gian (VK-35) | khi đo thấy cần | mốc S |
+
+## 11. Nhật ký rà soát độc lập
+| Ngày | Người rà soát | Phát hiện | Kết luận |
+| :--- | :--- | :--- | :--- |
+| chưa | — | — | xem EPIC-009U, Notes |

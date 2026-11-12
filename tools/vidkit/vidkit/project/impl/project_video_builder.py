@@ -4,7 +4,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
-from vidkit.audio import Cue, SceneAligner, SceneSpan, ScriptVoiceReader, SubtitleReader
+from vidkit.audio import Cue, LevelMeter, SceneAligner, SceneSpan, ScriptVoiceReader, SubtitleReader
 from vidkit.core import CameraBox, CameraFactory, CameraKey, Composition, FrameBlender, ImageSampler, Loudness, Picture, Registry, SmoothStep, SoundCue, VidkitError
 from vidkit.fx import SourceLineLayer, SubtitleLayer, TextLayer
 from vidkit.niche import ImageSource
@@ -29,8 +29,8 @@ class ProjectVideoBuilder(VideoBuilder):
     """
 
     def __init__(self, images: ImageSource, subtitles: SubtitleReader, voices: ScriptVoiceReader, aligner: SceneAligner, layers: Registry, transitions: Registry,
-                 sampler: ImageSampler, blender: FrameBlender, cameras: CameraFactory, scheduler: Scheduler) -> None:
-        self._images, self._subtitles, self._voices, self._aligner = images, subtitles, voices, aligner
+                 sampler: ImageSampler, blender: FrameBlender, cameras: CameraFactory, scheduler: Scheduler, meter: LevelMeter | None = None) -> None:
+        self._images, self._subtitles, self._voices, self._aligner, self._meter = images, subtitles, voices, aligner, meter
         self._layers, self._transitions, self._sampler, self._blender, self._cameras, self._scheduler = layers, transitions, sampler, blender, cameras, scheduler
 
     def build(self, project: VideoProject) -> BuiltVideo:
@@ -105,17 +105,28 @@ class ProjectVideoBuilder(VideoBuilder):
             out.append(SubtitleLayer(mine, whole))
         return out
 
+    def _mean(self, path: Path, scene: str | None, file: str) -> float:
+        """The mean level of a sound file as the injected meter reads it; a clear error when the file writes no level and no meter was given."""
+        if self._meter is None:
+            raise VidkitError(f"the level of {path.name} is not in the scene file and there is no meter to measure it", file=file, scene=scene,
+                              fix="write `[offset, file_mean_db]` in `sound_levels` or build with the level meter")
+        return self._meter.mean_db(path)
+
     def _sounds(self, project: VideoProject, data: dict, spans: dict[str, SceneSpan], resolver, file: str) -> tuple[SoundCue, ...]:
-        levels, voice_db = data["sound_levels"], float(data["voice_mean_db"])
+        """The voice cue and a cue for every sound effect. `sound_levels` gives, for each sound ID, `[offset_db, file_mean_db]` or only `offset_db` (the file is then
+        measured), and `voice_mean_db` may be left out (the voice file is measured): the level of a sound is the voice's mean level plus its offset minus the file's mean."""
+        levels = data["sound_levels"]
+        voice_db = float(data["voice_mean_db"]) if "voice_mean_db" in data else self._mean(project.voice, None, file)
         cues = [SoundCue(project.voice, 0.0, 0.0)]
         for scene in data["scenes"]:
             for sfx in scene.get("sfx", []):
-                offset, mean = levels[sfx["id"]]
+                entry = levels[sfx["id"]]
                 files = sorted(Path(project.sounds).glob(f"{sfx['id']}_*.mp3"))
                 if not files:
                     raise VidkitError(f"sound file {sfx['id']} not found", scene=scene["name"], file=str(project.sounds), fix="point `sounds` at the folder of the SFX files")
+                offset, mean = (float(entry), self._mean(files[0], scene["name"], file)) if isinstance(entry, (int, float)) else (float(entry[0]), float(entry[1]))
                 at = spans[scene["name"]].start + resolver.at(scene["name"], sfx["at"])
                 if at < 0:
                     raise VidkitError(f"sound {sfx['id']} would start before the video", file=file, scene=scene["name"], second=at, fix="move its `at` later")
-                cues.append(SoundCue(files[0], at, voice_db + float(offset) - float(mean)))
+                cues.append(SoundCue(files[0], at, voice_db + offset - mean))
         return tuple(cues)

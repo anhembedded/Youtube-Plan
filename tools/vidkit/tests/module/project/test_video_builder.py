@@ -141,3 +141,45 @@ class TestBadSceneFiles(unittest.TestCase):
         data = scenes_file()
         data["scenes"][0]["sfx"] = [{"id": "SFX-01", "at": -9.0}]
         self.fails(data, "SC-1")
+
+
+class FakeLevels:
+    """A level meter that knows the mean level of each file by name and records what it was asked."""
+
+    def __init__(self, levels):
+        self._levels, self.asked = levels, []
+
+    def mean_db(self, path):
+        self.asked.append(path.name)
+        return self._levels[path.name]
+
+
+class TestMeasuredLevels(unittest.TestCase):
+    def build(self, data, meter):
+        with tempfile.TemporaryDirectory() as tmp:
+            b = builder()
+            b._meter = meter
+            return b.build(make_project(Path(tmp), data))
+
+    def test_levels_left_out_of_the_scene_file_are_measured(self):
+        """VK-30 (D-081): with `voice_mean_db` left out and the sound's file mean left out (`sound_levels` has only the offset), the voice file and the sound file are
+        measured and the gain is voice mean (-20) + offset (-12) - file mean (-30) = -2 dB, the same as when they were written."""
+        data = scenes_file()
+        del data["voice_mean_db"]
+        data["sound_levels"] = {"SFX-01": -12}
+        meter = FakeLevels({"v.mp3": -20.0, "SFX-01_x.mp3": -30.0})
+        cues = self.build(data, meter).cues
+        self.assertEqual([c.gain_db for c in cues[1:]], [-2.0, -2.0])
+        self.assertIn("v.mp3", meter.asked)
+
+    def test_written_levels_need_no_meter_and_missing_ones_without_a_meter_are_an_error(self):
+        """VK-30: the full table works with no meter (nothing is measured); a table with only the offset and no meter is a VidkitError that names the file and says what to
+        write."""
+        self.assertEqual(len(self.build(scenes_file(), None).cues), 3)
+        data = scenes_file()
+        data["sound_levels"] = {"SFX-01": -12}
+        with tempfile.TemporaryDirectory() as tmp:
+            with self.assertRaises(VidkitError) as cm:
+                builder().build(make_project(Path(tmp), data))
+        self.assertIn("scenes.json", str(cm.exception))
+        self.assertIn("fix:", str(cm.exception))

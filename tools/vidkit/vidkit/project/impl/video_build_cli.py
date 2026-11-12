@@ -8,7 +8,7 @@ from pathlib import Path
 from vidkit.assets import FileFontSource, ImageStore
 from vidkit.audio import MarkdownScriptVoiceReader, SrtReader, SrtWriter, WordSceneAligner
 from vidkit.core import Ctx, FocusCropPlanner, PaddedLanczosSampler, PillowFrameBlender, PillowTextRenderer, PlannedCameraFactory, SmoothStep, VidkitError
-from vidkit.media import EncodeProfile, FfmpegEncoder, FfmpegInfoProbe, FfmpegSoundMixer, FfprobeProbe, FallbackProbe
+from vidkit.media import EncodeProfile, FfmpegEncoder, FfmpegInfoProbe, FfmpegLevelMeter, FfmpegSoundMixer, FfprobeProbe, FallbackProbe
 from vidkit.niche import NicheProfile
 from vidkit.qa import ProbeFactsChecker, RuleLinter, SourceLineRule, StillnessRule, TextOverlapRule, TransitionFloorRule, UnknownLayerRule
 from vidkit.scene import CumulativeBoundary
@@ -50,7 +50,7 @@ def compose_video(project):
     ctx = Ctx(profile.to_theme(), FileFontSource(profile.font_family), ConsoleReporter(), PillowTextRenderer())
     builder = ProjectVideoBuilder(ImageStore(), SrtReader(), MarkdownScriptVoiceReader(), WordSceneAligner(), standard_layer_registry(), standard_transition_registry(),
                                   PaddedLanczosSampler(), PillowFrameBlender(), PlannedCameraFactory(FocusCropPlanner(FOCUS_HEIGHT, project.height), SmoothStep()),
-                                  CumulativeBoundary())
+                                  CumulativeBoundary(), FfmpegLevelMeter())
     linter = RuleLinter((SourceLineRule(), StillnessRule(STILL_SECONDS), TextOverlapRule(ctx), TransitionFloorRule(LUMA_FLOOR), UnknownLayerRule()))
     return builder.build(project), ctx, linter
 
