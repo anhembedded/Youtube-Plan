@@ -61,10 +61,11 @@ flowchart TB
   assets --> niche
   media --> render
   media --> qa
+  media --> audio
   scene --> core
 ```
 
-Mũi tên là "nhập" (import) ở mức mã, theo D-072: cổng là lớp trừu tượng nên bộ cài đặt phải nhập mô-đun khai báo cổng của nó (`assets` nhập `niche` để cài `ImageSource`; `media` nhập `render` và `qa` để cài `Encoder` và `MediaProbe`), còn mô-đun khai báo không bao giờ nhập bộ cài đặt. Ngoài các mũi tên vẽ, mọi mô-đun được nhập `core` (kiểu, lỗi, cổng dùng chung như `Reporter`). Chỉ `project` (gốc ghép nối) nhập `media`, `assets`, `audio` để nối chúng vào. Mô-đun khác chỉ nhập qua gói gốc của mô-đun. Test quét các câu `import` và fail khi vi phạm (VK-43, VK-44, VK-50).
+Mũi tên là "nhập" (import) ở mức mã, theo D-072: cổng là lớp trừu tượng nên bộ cài đặt phải nhập mô-đun khai báo cổng của nó (`assets` nhập `niche` để cài `ImageSource`; `media` nhập `render`, `qa` và `audio` để cài `Encoder`, `MediaProbe`, `MediaMeter` và các cổng giọng), còn mô-đun khai báo không bao giờ nhập bộ cài đặt. Ngoài các mũi tên vẽ, mọi mô-đun được nhập `core` (kiểu, lỗi, cổng dùng chung như `Reporter`). Chỉ `project` (gốc ghép nối) nhập `media`, `assets`, `audio` để nối chúng vào. Mô-đun khác chỉ nhập qua gói gốc của mô-đun. Test quét các câu `import` và fail khi vi phạm (VK-43, VK-44, VK-50).
 
 | Mô-đun | Trách nhiệm | Nội dung chính | Dùng | Chuyển từ mã hiện nay |
 | :--- | :--- | :--- | :--- | :--- |

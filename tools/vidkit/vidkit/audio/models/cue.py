@@ -1,7 +1,7 @@
 """A line of speech with its time."""
 from __future__ import annotations
 
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 
 __all__ = ["Cue", "SceneSpan"]
 
@@ -16,6 +16,7 @@ class Cue:
     start: float
     end: float
     text: str
+    lines: tuple[str, ...] = field(default=(), compare=False)    # the lines as written in the file, when it had them (`text` is them joined by spaces)
 
 
 @dataclass(frozen=True)

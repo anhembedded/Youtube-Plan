@@ -22,6 +22,8 @@ from .console_reporter import ConsoleReporter
 from .video_build_cli import add_build_arguments, run_video_build
 from .video_frame_cli import add_frame_arguments, run_video_frame
 from .video_project_cli import add_video_arguments, run_video_check
+from .video_review_cli import add_review_arguments, run_video_review
+from .voice_cli import add_retime_arguments, add_subtitle_arguments, run_video_retime, run_video_subtitles
 from .fx_demo_cli import add_fx_demo_arguments, run_fx_demos
 from .system_clock import SystemClock
 
@@ -81,6 +83,25 @@ def _fx_demos(args: argparse.Namespace) -> int:
     return 0
 
 
+def _add_video_commands(sub) -> None:
+    """Register the commands that work on the video of a project or on a rendered file."""
+    add_fx_demo_arguments(sub.add_parser("fx-demos", help="render one demo clip per effect, with its sounds"))
+    add_video_arguments(sub.add_parser("video-check", help="check the vidkit project of a video folder"))
+    add_build_arguments(sub.add_parser("video-build", help="build, lint, render and check the video of a project"))
+    add_frame_arguments(sub.add_parser("video-frame", help="render single frames of a project (seconds of the video)"))
+    add_review_arguments(sub.add_parser("video-review", help="the numbered checks and contact sheets of a rendered video"))
+    add_subtitle_arguments(sub.add_parser("video-subtitles", help="make the SRT of a project from its voice and script when it is out of date"))
+    add_retime_arguments(sub.add_parser("video-retime", help="cut the voice into sentences and join them again with chosen pauses"))
+
+
+def _run_video_command(args: argparse.Namespace) -> int | None:
+    """Run the command of a project or a rendered file and return its exit code; `None` when the command is another one."""
+    runs = {"fx-demos": lambda: _fx_demos(args), "video-check": lambda: run_video_check(args), "video-frame": lambda: run_video_frame(args),
+            "video-review": lambda: run_video_review(args), "video-subtitles": lambda: run_video_subtitles(args), "video-retime": lambda: run_video_retime(args),
+            "video-build": lambda: run_video_build(args, workers_for(available_cores(), args.workers))}
+    return runs[args.command]() if args.command in runs else None
+
+
 def main(argv: list[str] | None = None) -> int:
     """`python -m vidkit build --image A --caption B --source C --out D`; returns the exit code.
 
@@ -100,19 +121,11 @@ def main(argv: list[str] | None = None) -> int:
     b.add_argument("--height", type=int, default=1920)
     b.add_argument("--fps", type=int, default=30)
     b.add_argument("--workers", type=int, default=None, help="processes that render frames at once (default: every core but one)")
-    add_fx_demo_arguments(sub.add_parser("fx-demos", help="render one demo clip per effect, with its sounds"))
-    add_video_arguments(sub.add_parser("video-check", help="check the vidkit project of a video folder"))
-    add_build_arguments(sub.add_parser("video-build", help="build, lint, render and check the video of a project"))
-    add_frame_arguments(sub.add_parser("video-frame", help="render single frames of a project (seconds of the video)"))
+    _add_video_commands(sub)
     args = parser.parse_args(argv)
-    if args.command == "fx-demos":
-        return _fx_demos(args)
-    if args.command == "video-check":
-        return run_video_check(args)
-    if args.command == "video-frame":
-        return run_video_frame(args)
-    if args.command == "video-build":
-        return run_video_build(args, workers_for(available_cores(), args.workers))
+    handled = _run_video_command(args)
+    if handled is not None:
+        return handled
     try:
         result = compose(workers_for(available_cores(), args.workers)).build(BuildRequest(args.image, args.caption, args.source, args.out, Composition(args.width, args.height, args.fps, args.seconds)))
     except VidkitError as e:

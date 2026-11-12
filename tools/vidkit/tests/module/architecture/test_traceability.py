@@ -15,7 +15,6 @@ SPEC = ROOT / "docs" / "SPEC.md"
 # requirement -> epic that will add its test (set at EPIC-009M, 2026-11-12)
 PENDING = {
     "VK-17": "EPIC-009V",
-    "VK-22": "EPIC-009S", "VK-23": "EPIC-009S", "VK-24": "EPIC-009S", "VK-26": "EPIC-009T", "VK-27": "EPIC-009T",
     "VK-36": "EPIC-009V", "VK-38": "EPIC-009V",
 }
 

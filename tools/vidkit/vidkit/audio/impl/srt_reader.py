@@ -55,7 +55,7 @@ class SrtReader(SubtitleReader):
             if words:
                 if end < start:
                     raise AudioError(f"a cue ends before it starts: {lines[at]!r}", file=str(path), fix="fix the times of that cue")
-                cues.append(Cue(start, end, words))
+                cues.append(Cue(start, end, words, tuple(line.strip() for line in lines[at + 1:] if line.strip())))
         if not cues:
             raise AudioError("no subtitle cues found", file=str(path), fix="check that the file is an SRT with timed lines")
         return cues

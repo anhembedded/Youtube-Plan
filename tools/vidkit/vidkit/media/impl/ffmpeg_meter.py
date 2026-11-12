@@ -1,0 +1,64 @@
+"""Measures a video file with ffmpeg filters."""
+from __future__ import annotations
+
+import re
+import shutil
+import subprocess
+from pathlib import Path
+
+from vidkit.qa import Levels, MediaMeter
+
+from ..models.errors import MediaError, ToolNotFound
+
+__all__ = ["FfmpegMeter"]
+
+
+class FfmpegMeter(MediaMeter):
+    """Runs one ffmpeg pass per question and reads the filter's report: `ebur128` (loudness, true peak), `blackdetect`, `freezedetect`, `silencedetect` and
+    `signalstats` (luma of every frame).
+
+    >>> FfmpegMeter(ffmpeg="ffmpeg").executable
+    'ffmpeg'
+    """
+
+    def __init__(self, ffmpeg: str = "ffmpeg") -> None:
+        self.executable = ffmpeg
+
+    def _run(self, path: Path, args: list[str], what: str) -> subprocess.CompletedProcess:
+        exe = shutil.which(self.executable)
+        if exe is None:
+            raise ToolNotFound("ffmpeg was not found on PATH", fix="install ffmpeg and make sure `ffmpeg` runs in a terminal")
+        run = subprocess.run([exe, "-nostats", "-i", Path(path).as_posix(), *args, "-f", "null", "-"], capture_output=True, text=True)
+        if run.returncode != 0:
+            raise MediaError(f"ffmpeg could not measure the {what}: " + run.stderr.strip()[-300:], file=str(path), fix="check that the file is a video with the stream measured")
+        return run
+
+    @staticmethod
+    def _number(text: str, pattern: str) -> float | None:
+        found = re.search(pattern, text)
+        return float(found.group(1)) if found else None
+
+    def levels(self, path: Path) -> Levels:
+        text = self._run(path, ["-af", "ebur128=peak=true"], "loudness").stderr
+        summary = text[text.rfind("Summary:"):] if "Summary:" in text else ""
+        return Levels(self._number(summary, r"I: +(-?[0-9.]+) LUFS"), self._number(summary, r"LRA: +(-?[0-9.]+) LU"), self._number(summary, r"Peak: +(-?[0-9.]+) dBFS"))
+
+    def black(self, path: Path, seconds: float, picture: float) -> list[tuple[float, float]]:
+        text = self._run(path, ["-vf", f"blackdetect=d={seconds:g}:pic_th={picture:g}"], "black frames").stderr
+        return [(float(a), float(b)) for a, b in re.findall(r"black_start:([0-9.]+) black_end:([0-9.]+)", text)]
+
+    def freeze(self, path: Path, seconds: float, noise: float) -> list[tuple[float, float | None]]:
+        text = self._run(path, ["-vf", f"freezedetect=n={noise:g}:d={seconds:g}"], "frozen picture").stderr
+        starts = [float(x) for x in re.findall(r"freeze_start: ([0-9.]+)", text)]
+        lengths = [float(x) for x in re.findall(r"freeze_duration: ([0-9.]+)", text)]
+        return [(s, lengths[i] if i < len(lengths) else None) for i, s in enumerate(starts)]
+
+    def silence(self, path: Path, seconds: float, noise_db: float) -> list[tuple[float, float | None]]:
+        text = self._run(path, ["-af", f"silencedetect=n={noise_db:g}dB:d={seconds:g}"], "silence").stderr
+        starts = [float(x) for x in re.findall(r"silence_start: ([0-9.]+)", text)]
+        ends = [float(x) for x in re.findall(r"silence_end: ([0-9.]+)", text)]
+        return [(s, ends[i] if i < len(ends) else None) for i, s in enumerate(starts)]
+
+    def luma(self, path: Path) -> tuple[list[float], list[float]]:
+        text = self._run(path, ["-vf", "signalstats,metadata=print:file=-", "-an"], "luma").stdout
+        return [float(x) for x in re.findall(r"signalstats[.]YAVG=([0-9.]+)", text)], [float(x) for x in re.findall(r"signalstats[.]YDIF=([0-9.]+)", text)]

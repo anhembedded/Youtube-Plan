@@ -9,7 +9,8 @@ __all__ = ["Loudness", "SoundCue"]
 
 @dataclass(frozen=True)
 class SoundCue:
-    """A sound file that starts `start` seconds into the video, `gain_db` louder (negative: quieter) than the file itself.
+    """A sound file that starts `start` seconds into the video, `gain_db` louder (negative: quieter) than the file itself; with `loop` it repeats until the track ends
+    (a music bed shorter than the video).
 
     >>> SoundCue(Path("whoosh.mp3"), 1.5, -19.0).start
     1.5
@@ -17,6 +18,7 @@ class SoundCue:
     path: Path
     start: float
     gain_db: float = 0.0
+    loop: bool = False
 
     def __post_init__(self) -> None:
         if self.start < 0:

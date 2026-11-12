@@ -9,7 +9,8 @@ from vidkit.core import Canvas, Composition, Ctx, FontSource, MediaFacts, Pictur
 from vidkit.core import PillowTextRenderer
 from vidkit.niche import ImageSource
 from vidkit.project import Clock
-from vidkit.qa import MediaProbe
+from vidkit.audio import AudioDecoder, Pause, PauseDetector, Pauses
+from vidkit.qa import FrameGrabber, Levels, MediaMeter, MediaProbe
 from vidkit.render import Encoder, Stopwatch
 from vidkit.scene import Layer
 
@@ -126,3 +127,62 @@ def make_ctx(theme=None) -> Ctx:
 
 SMALL = Composition(270, 480, 30, 2.0)
 FACTS_OK = MediaFacts(1080, 1920, 30.0, 2.0, 1, 1)
+
+
+class FakeMeter(MediaMeter):
+    """A meter that returns what it was given and records how often each question was asked."""
+
+    def __init__(self, levels=Levels(-14.0, 5.0, -2.0), black=(), freeze=(), silence=(), luma=([100.0] * 300, [1.0] * 300)):
+        self._levels, self._black, self._freeze, self._silence, self._luma = levels, list(black), list(freeze), list(silence), luma
+        self.asked: list[str] = []
+
+    def levels(self, path):
+        self.asked.append("levels")
+        return self._levels
+
+    def black(self, path, seconds, picture):
+        self.asked.append("black")
+        return self._black
+
+    def freeze(self, path, seconds, noise):
+        self.asked.append("freeze")
+        return self._freeze
+
+    def silence(self, path, seconds, noise_db):
+        self.asked.append("silence")
+        return self._silence
+
+    def luma(self, path):
+        self.asked.append("luma")
+        return self._luma
+
+
+class FakeGrabber(FrameGrabber):
+    """Gives a flat tile whose grey level is the second, so a test can see which second landed where."""
+
+    def __init__(self, fail_at=()):
+        self.seconds: list[float] = []
+        self._fail = set(fail_at)
+
+    def grab(self, path, second, width):
+        self.seconds.append(second)
+        return Image.new("RGB", (width, width * 2), (min(255, int(second * 3)),) * 3)
+
+
+class FakePauseDetector(PauseDetector):
+    """Returns the pauses it was given, whatever file it is asked about, and records the thresholds it was asked with."""
+
+    def __init__(self, gaps, total):
+        self._pauses, self.asked = Pauses(tuple(Pause(a, b) for a, b in gaps), total), []
+
+    def pauses(self, path, noise_db, min_seconds):
+        self.asked.append((noise_db, min_seconds))
+        return self._pauses
+
+
+class CopyDecoder(AudioDecoder):
+    """Treats the source as a WAV already and copies it, so a test can hand in a synthetic voice."""
+
+    def decode(self, source, out):
+        Path(out).write_bytes(Path(source).read_bytes())
+        return Path(out)

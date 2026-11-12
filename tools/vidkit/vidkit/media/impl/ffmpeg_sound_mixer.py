@@ -33,7 +33,8 @@ class FfmpegSoundMixer(SoundMixer):
         for k, cue in enumerate(cues, 1):
             cmd += ["-i", cue.path.as_posix()]
             ms = round(cue.start * 1000)
-            parts.append(f"[{k}:a]aformat=sample_rates={rate}:channel_layouts=stereo,volume={cue.gain_db:g}dB,adelay={ms}|{ms}[c{k}]")
+            loop = "aloop=loop=-1:size=2147483647," if cue.loop else ""
+            parts.append(f"[{k}:a]aformat=sample_rates={rate}:channel_layouts=stereo,{loop}volume={cue.gain_db:g}dB,adelay={ms}|{ms}[c{k}]")
         labels = "[0:a]" + "".join(f"[c{k}]" for k in range(1, len(cues) + 1))
         parts.append(f"{labels}amix=inputs={len(cues) + 1}:normalize=0:duration=first" + ("[m]" if loudness is None else "[x]"))
         if loudness is not None:

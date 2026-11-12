@@ -4,13 +4,13 @@
 
 ## At a glance
 - **Việc của mô-đun:** kiểm chất lượng: lint tĩnh trên đồ thị lớp của một cảnh, không cần dựng (chống đứng yên, dòng nguồn, chữ chồng nhau và chồng dải phụ đề, sàn độ sáng của chuyển cảnh, lớp "mờ"), và kiểm tệp đã dựng (`ProbeFactsChecker`).
-- **Không làm:** quyết định quy tắc nào bật cho kênh nào (`project` ghép theo gói ngách, D-076, D-077); dựng khung; đo âm thanh (EPIC-009T).
+- **Không làm:** quyết định quy tắc nào bật cho kênh nào (`project` ghép theo gói ngách, D-076, D-077); dựng khung; chạy ffmpeg (cổng `MediaMeter`, `FrameGrabber` do `qa` khai báo, `media` cài).
 - **Phụ thuộc:** `core` và `scene` qua gói gốc, thư viện chuẩn. `media` nhập `qa` để cài `MediaProbe`.
-- **Yêu cầu phục vụ:** VK-08, VK-15, VK-16, VK-28, VK-42; D-076.
+- **Yêu cầu phục vụ:** VK-08, VK-15, VK-16, VK-26, VK-27, VK-28, VK-42; D-076.
 - **Giới hạn:** mỗi quy tắc dùng siêu dữ liệu mà lớp tự khai (`moving`, `known`, `bounds`, `min_luma`), nên lớp khai sai thì quy tắc sai; chữ trong thẻ (`InfoCard`...) chưa khai `bounds` nên chưa vào kiểm chồng chữ; ngưỡng là tham số, chưa đo.
 - **Xong khi:** mỗi lỗi của video 07 trong VK-28 có một dòng thời gian mẫu bị bắt (đã có bốn: đứng yên, thiếu nguồn, chồng chữ, sàn sáng) và lint chạy trong vài giây.
 - **Chờ:** rà soát độc lập của nhóm Q; owner xem ở EPIC-009L.
-- **Tiếp theo:** gói ngách bật các quy tắc kèm ngưỡng của kênh (EPIC-009V); kiểm video và tờ ghép (EPIC-009T).
+- **Tiếp theo:** gói ngách bật các quy tắc kèm ngưỡng của kênh và `ReviewProfile` của kênh (EPIC-009V). Kiểm video và tờ ghép đã có ở mục 12.
 
 ## 1. Trách nhiệm và ranh giới
 | Thuộc `qa` | Không thuộc `qa`, nhận bởi |
@@ -111,3 +111,32 @@ Kiểm đột biến: sau rà soát độc lập, 38 đột biến được th�
 | Ngày | Người rà soát | Phát hiện | Kết luận |
 | :--- | :--- | :--- | :--- |
 | 2026-11-12 | Agent mới, cùng loại mô hình, ngữ cảnh riêng; 38 đột biến | Không chặn; 10 cần sửa và nhiều đột biến sống sót; đã sửa: sổ tài sản bỏ sót hàng (hàng ngắn, ID viết thường hay in đậm, tiêu đề phụ, khối mã), tiền tố ID (VA-1 và VA-10), từ "bỏ" chỉ tính ở đầu ô tài sản, giấy phép không cần tệp so không phân biệt hoa thường, đường dẫn có dấu cách, ID trùng, tệp ngoài thư mục; chữ ngắn không bị sót khi lấy mẫu, đứng yên đúng bằng ngưỡng và sai số số thực, lớp rỗng không tách khoảng đứng yên, khoảng bị cắt ở độ dài video, cắt cứng không bị báo sàn sáng; test mới cho mọi đột biến sống sót | Một lượt; owner xem ở EPIC-009L |
+
+## 12. Kiểm video đã dựng và tờ ghép (EPIC-009T; VK-26, VK-27)
+**Việc:** thay `probe.py`: đo tệp video và ghi bảng kiểm với đúng mã ID của rubric `review-video`, rồi dựng tờ ghép từng giây.
+
+```mermaid
+classDiagram
+  class MediaMeter { <<abstract>> levels black freeze silence luma }
+  class FrameGrabber { <<abstract>> grab(path, second, width) }
+  class VideoChecks { <<abstract>> rows(path, seconds, fps, cues) }
+  class SheetMaker { <<abstract>> make(path, times, out) }
+  VideoChecks <|-- MeterVideoChecks
+  SheetMaker <|-- GridSheetMaker
+  MeterVideoChecks o-- MediaMeter
+  GridSheetMaker o-- FrameGrabber
+  MeterVideoChecks ..> ReviewProfile
+  MeterVideoChecks ..> CheckRow
+```
+
+| Tên | Hợp đồng | Lỗi |
+| :--- | :--- | :--- |
+| `ReviewProfile` | mọi ngưỡng của rubric (−14 LUFS ± 1, đỉnh −1,0 dBTP, nghỉ 0,8 giây, đen 0,1 giây, đứng yên 1,5 giây, nhịp cắt, 20 ký tự mỗi giây, 42 ký tự, 2 dòng, cue 0,8 giây); mỗi ngưỡng ghi hàng rubric của nó; là giá trị của kênh nên gói ngách đưa bản riêng (D-076) | `ValueError` khi dung sai âm hay thời gian không dương |
+| `MeterVideoChecks(meter, profile)` | `rows(path, seconds, fps, cues)`: `AU-1` đến `AU-5`, `VI-1` đến `VI-3`, `MO-0`, `MO-8` đến `MO-10`, và `TX-1` đến `TX-4` khi có cue; mỗi hàng `PASS`, `FLAG`, `REVIEW` hay `INFO`; các khung được đọc một lần cho cả hàng chớp sáng lẫn hàng chuyển động; đo không được thì `FLAG`, không bao giờ `PASS` | `MediaError` từ máy đo |
+| `GridSheetMaker(grabber, tile=270, columns=4, per_sheet=12)` | một khung mỗi giây, ô 270 điểm ảnh, nhãn giây màu vàng trên nền xám đậm, trang `sheet_01.png`...; video 73 giây ra 7 trang (VK-27) | `ValueError` khi cỡ dưới 1 |
+| `FfmpegMeter`, `FfmpegFrameGrabber` (trong `media`) | cài hai cổng bằng ffmpeg | `MediaError` nêu tệp |
+| Lệnh `video-review` (trong `project`) | in bảng Markdown và đường dẫn các trang; thoát 1 khi có hàng `FLAG`, hàng `REVIEW` cần người xem | |
+
+**Đã so với `probe.py` (VK-26):** trên video 07 dựng lại và trên một clip tổng hợp có đoạn đen, đoạn đứng hình và đoạn lặng, mọi mã ID hai bên đều cùng kết luận (test tích hợp chạy cả hai). Khác biệt duy nhất là cách in danh sách rỗng (`none`, không phải `[]`) và số khoảng thời gian.
+
+**Giới hạn:** không có hàng `TE-n` (khổ, mã hóa, màu, dung lượng): `ProbeFactsChecker` kiểm khổ, fps, độ dài và số luồng, còn mã hóa, thẻ màu và `moov` chưa chuyển; tờ ghép chưa thêm khung sau mỗi điểm cắt và chưa có bảng phân cảnh theo từng cue (`probe.py` có cả hai); sàn sáng ở chuyển cảnh vẫn là kiểm tĩnh.

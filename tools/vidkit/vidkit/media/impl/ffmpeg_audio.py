@@ -1,0 +1,78 @@
+"""Audio work done by ffmpeg: pauses, decoding and mean level."""
+from __future__ import annotations
+
+import re
+import shutil
+import subprocess
+from pathlib import Path
+
+from vidkit.audio import AudioDecoder, LevelMeter, Pause, PauseDetector, Pauses
+
+from ..models.errors import MediaError, ToolNotFound
+
+__all__ = ["FfmpegAudioDecoder", "FfmpegLevelMeter", "FfmpegPauseDetector"]
+
+
+def _run(executable: str, args: list[str], path: Path, what: str) -> subprocess.CompletedProcess:
+    exe = shutil.which(executable)
+    if exe is None:
+        raise ToolNotFound("ffmpeg was not found on PATH", fix="install ffmpeg and make sure `ffmpeg` runs in a terminal")
+    run = subprocess.run([exe, "-hide_banner", *args], capture_output=True, text=True)
+    if run.returncode != 0:
+        raise MediaError(f"ffmpeg could not {what}: " + run.stderr.strip()[-300:], file=str(path), fix="check that the file exists and is an audio or video file")
+    return run
+
+
+class FfmpegPauseDetector(PauseDetector):
+    """The `silencedetect` filter, and the length of the file from the last progress line of the same pass.
+
+    >>> FfmpegPauseDetector().executable
+    'ffmpeg'
+    """
+
+    def __init__(self, ffmpeg: str = "ffmpeg") -> None:
+        self.executable = ffmpeg
+
+    def pauses(self, path: Path, noise_db: float, min_seconds: float) -> Pauses:
+        text = _run(self.executable, ["-i", Path(path).as_posix(), "-af", f"silencedetect=n={noise_db:g}dB:d={min_seconds:g}", "-f", "null", "-"], path, "find the pauses").stderr
+        times = re.findall(r"time=([0-9]+):([0-9]+):([0-9.]+)", text)
+        if not times:
+            raise MediaError("ffmpeg did not report the length of the file", file=str(path), fix="check that the file is audio or video")
+        h, m, s = times[-1]
+        total = int(h) * 3600 + int(m) * 60 + float(s)
+        starts = [max(0.0, float(x)) for x in re.findall(r"silence_start: (-?[0-9.]+)", text)]
+        ends = [float(x) for x in re.findall(r"silence_end: (-?[0-9.]+)", text)]
+        return Pauses(tuple(Pause(a, ends[i] if i < len(ends) else total) for i, a in enumerate(starts)), total)
+
+
+class FfmpegAudioDecoder(AudioDecoder):
+    """Mono 16-bit PCM at `rate` Hz.
+
+    >>> FfmpegAudioDecoder().rate
+    44100
+    """
+
+    def __init__(self, ffmpeg: str = "ffmpeg", rate: int = 44100) -> None:
+        self.executable, self.rate = ffmpeg, rate
+
+    def decode(self, source: Path, out: Path) -> Path:
+        _run(self.executable, ["-y", "-loglevel", "error", "-i", Path(source).as_posix(), "-ac", "1", "-ar", str(self.rate), "-c:a", "pcm_s16le", Path(out).as_posix()], source, "decode the audio")
+        return Path(out)
+
+
+class FfmpegLevelMeter(LevelMeter):
+    """The `volumedetect` filter.
+
+    >>> FfmpegLevelMeter().executable
+    'ffmpeg'
+    """
+
+    def __init__(self, ffmpeg: str = "ffmpeg") -> None:
+        self.executable = ffmpeg
+
+    def mean_db(self, path: Path) -> float:
+        text = _run(self.executable, ["-i", Path(path).as_posix(), "-af", "volumedetect", "-vn", "-f", "null", "-"], path, "measure the level").stderr
+        found = re.search(r"mean_volume: (-?[0-9.]+) dB", text)
+        if not found:
+            raise MediaError("ffmpeg did not report a mean volume", file=str(path), fix="check that the file has an audio stream")
+        return float(found.group(1))

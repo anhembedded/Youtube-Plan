@@ -6,10 +6,10 @@ from tests.module.architecture.source_tree import MODULES, imports, module_of, t
 # SAD section 4 as amended by D-072: an adapter imports the module that declares the abstract class it implements.
 ALLOWED = {
     "core": set(), "scene": {"core"}, "fx": {"core", "scene"}, "niche": {"core", "scene", "fx"}, "qa": {"core", "scene"},
-    "render": {"core", "scene"}, "assets": {"core", "niche"}, "media": {"core", "render", "qa"}, "audio": {"core"},
+    "render": {"core", "scene"}, "assets": {"core", "niche"}, "media": {"core", "render", "qa", "audio"}, "audio": {"core"},
     "project": set(MODULES) - {"project"},
 }
-ADAPTERS = {"media", "assets", "audio"}               # concrete adapters: only `project` may import them
+ADAPTERS = {"media", "assets"}                        # concrete adapters: only `project` may import them (`audio` declares the ports `media` implements, so `media` imports it)
 PURE = {"core", "scene", "fx"}                        # no file, process, network or environment access (code rules 2.4)
 FORBIDDEN_IN_PURE = {"os", "sys", "subprocess", "socket", "shutil", "tempfile", "urllib", "http", "importlib"}
 
@@ -46,7 +46,7 @@ class TestDependencies(unittest.TestCase):
                 visit(m)
 
     def test_concrete_adapters_imported_only_by_project(self):
-        """VK-44: media, assets and audio are imported only by `project` (the composition root), never by a library module."""
+        """VK-44: media and assets are imported only by `project` (the composition root), never by a library module."""
         self.assertEqual([e for e in self.edges() if e[1] in ADAPTERS and e[0] != "project"], [])
 
     def test_nothing_imports_impl_except_the_module_root(self):

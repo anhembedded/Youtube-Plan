@@ -1,0 +1,49 @@
+"""Draws contact sheets of a video."""
+from __future__ import annotations
+
+from collections.abc import Sequence
+from pathlib import Path
+
+from PIL import Image, ImageDraw
+
+from ..contracts.review import FrameGrabber, SheetMaker
+
+__all__ = ["GridSheetMaker"]
+
+
+class GridSheetMaker(SheetMaker):
+    """Tiles of `tile` pixels wide in `columns` columns and `per_sheet` tiles to a page, each under a label of its second in yellow on dark grey, pages named
+    `sheet_01.png`, `sheet_02.png` ... The defaults are the owner's choice for a 1080-pixel-wide video (2026-11-11): a quarter of the frame, enough to read a line of
+    text. A frame that cannot be taken is left out of the sheet and its second is not on any page.
+
+    >>> GridSheetMaker(None).per_sheet
+    12
+    """
+    LABEL = 18
+
+    def __init__(self, grabber: FrameGrabber, tile: int = 270, columns: int = 4, per_sheet: int = 12) -> None:
+        if tile < 1 or columns < 1 or per_sheet < 1:
+            raise ValueError("a sheet needs a tile width, a column count and a page size of at least 1")
+        self._grabber, self.tile, self.columns, self.per_sheet = grabber, tile, columns, per_sheet
+
+    def make(self, path: Path, times: Sequence[float], out: Path) -> list[Path]:
+        out = Path(out)
+        out.mkdir(parents=True, exist_ok=True)
+        frames = [(t, self._grabber.grab(path, t, self.tile)) for t in times]
+        pages = []
+        for k in range(0, len(frames), self.per_sheet):
+            page = out / f"sheet_{k // self.per_sheet + 1:02d}.png"
+            self._page(frames[k:k + self.per_sheet]).save(page)
+            pages.append(page)
+        return pages
+
+    def _page(self, part: Sequence[tuple[float, Image.Image]]) -> Image.Image:
+        height = max(image.height for _, image in part)
+        rows = (len(part) + self.columns - 1) // self.columns
+        sheet = Image.new("RGB", (self.columns * self.tile, rows * (height + self.LABEL)), (24, 24, 24))
+        draw = ImageDraw.Draw(sheet)
+        for j, (t, image) in enumerate(part):
+            x, y = (j % self.columns) * self.tile, (j // self.columns) * (height + self.LABEL)
+            sheet.paste(image.convert("RGB"), (x, y + self.LABEL))
+            draw.text((x + 4, y + 3), f"{t:.1f}s", fill=(255, 255, 0))
+        return sheet
