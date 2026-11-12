@@ -24,6 +24,8 @@ class SoftOpen(Transition, Effect):
         self._blender, self._floor = blender, floor
 
     def blend(self, a: Frame, b: Frame, u: float) -> Frame:
+        if a.size != b.size:
+            raise ValueError(f"frames differ in size: {a.size} and {b.size}")
         floor = Image.new("RGBA", a.size, self._floor + (255,))
         if u < 0.5:
             return self._blender.blend(a, floor, ease(u * 2))
