@@ -1,0 +1,40 @@
+"""FX-02: the picture seen through a moving camera."""
+from __future__ import annotations
+
+from vidkit.core import Camera, Canvas, Ctx, ImageSampler, Picture
+
+from ..contracts.overlay import Overlay
+
+__all__ = ["PanTiltReveal"]
+
+
+class PanTiltReveal(Overlay):
+    """Draws `picture` through a shared `camera` (keys give the pan, tilt and zoom), sampled by an injected `ImageSampler`. It paints the whole frame, so it
+    is the bottom layer, like `ImageLayer`; unlike it, the view can travel across the picture.
+
+    >>> PanTiltReveal(None, None, None, "The Met", (0.0, 2.0)).fx_id
+    'FX-02'
+    """
+    fx_id, title = "FX-02", "Pan and tilt reveal"
+    kind, text = "image", ""
+
+    def __init__(self, picture: Picture, camera: Camera, sampler: ImageSampler, source: str, span: tuple[float, float]) -> None:
+        self._picture, self._camera, self._sampler, self._source, self._span = picture, camera, sampler, source, span
+
+    @property
+    def moving(self) -> bool:
+        return True
+
+    @property
+    def span(self) -> tuple[float, float]:
+        return self._span
+
+    @property
+    def source(self) -> str:
+        return self._source
+
+    def amount(self, t: float) -> float:
+        return 1.0 if self._span[0] <= t < self._span[1] else 0.0
+
+    def draw(self, canvas: Canvas, t: float, ctx: Ctx) -> None:
+        canvas.paste(self._sampler.sample(self._picture, self._camera.crop_at(t), canvas.size), (0, 0))

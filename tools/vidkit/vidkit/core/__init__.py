@@ -8,6 +8,7 @@ from .contracts.frame_blender import FrameBlender
 from .contracts.image_sampler import ImageSampler
 from .contracts.interpolator import Interpolator
 from .contracts.registry import Registry
+from .contracts.sound_mixer import SoundMixer
 from .contracts.reporter import Reporter
 from .contracts.text import TextRenderer
 from .contracts.transform import Transform
@@ -27,9 +28,10 @@ from .models.ctx import Ctx
 from .models.errors import VidkitError
 from .models.camera import CameraBox, CameraKey, Crop, CropKey
 from .models.rect import Rect
+from .models.sound import SoundCue
 from .models.span import Span
 from .models.text import TextShadow, TextStyle
 from .models.types import Colour, Composition, Frame, MediaFacts, Picture, Theme
 
-__all__ = ["Affine", "Effect", "PaddedLanczosSampler", "Camera", "CameraFactory", "CropPath", "CropPlanner", "FixedPointCropPath", "FocusCropPlanner", "ImageCamera", "ImageSampler", "PlannedCameraFactory", "DictRegistry", "Easing", "FrameBlender", "Interpolator", "LinearEasing", "LinearInterpolator", "PillowFrameBlender", "Registry", "SmoothStep", "SpringEasing", "CameraBox", "CameraKey", "Canvas", "Crop", "CropKey", "Rect", "Span", "TextShadow", "TextStyle", "Colour", "Composition", "Ctx", "FontSource", "Frame", "MediaFacts", "Picture", "PillowCanvas",
+__all__ = ["Affine", "Effect", "PaddedLanczosSampler", "Camera", "CameraFactory", "CropPath", "CropPlanner", "FixedPointCropPath", "FocusCropPlanner", "ImageCamera", "ImageSampler", "PlannedCameraFactory", "DictRegistry", "Easing", "FrameBlender", "Interpolator", "LinearEasing", "LinearInterpolator", "PillowFrameBlender", "Registry", "SoundCue", "SoundMixer", "SmoothStep", "SpringEasing", "CameraBox", "CameraKey", "Canvas", "Crop", "CropKey", "Rect", "Span", "TextShadow", "TextStyle", "Colour", "Composition", "Ctx", "FontSource", "Frame", "MediaFacts", "Picture", "PillowCanvas",
            "PillowTextRenderer", "Reporter", "TextRenderer", "Theme", "Transform", "VidkitError"]

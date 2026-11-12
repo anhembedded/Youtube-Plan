@@ -1,0 +1,47 @@
+"""Small stateless drawing helpers shared by the effects."""
+from __future__ import annotations
+
+from PIL import Image, ImageDraw, ImageFilter
+
+from vidkit.core import Colour
+
+__all__ = ["fade", "ease", "panel", "tint"]
+
+
+def ease(u: float) -> float:
+    """Smooth step on 0..1 (input clamped).
+
+    >>> (ease(0.0), ease(0.5), ease(2.0))
+    (0.0, 0.5, 1.0)
+    """
+    u = max(0.0, min(1.0, u))
+    return u * u * (3 - 2 * u)
+
+
+def fade(t: float, start: float, end: float, edge: float) -> float:
+    """0 outside `[start, end]`, rising over `edge` seconds after `start` and falling over `edge` before `end`.
+
+    >>> (fade(0.0, 1.0, 3.0, 0.5), fade(1.25, 1.0, 3.0, 0.5), fade(2.0, 1.0, 3.0, 0.5))
+    (0.0, 0.5, 1.0)
+    """
+    if not start <= t <= end:
+        return 0.0
+    return min(ease((t - start) / edge), ease((end - t) / edge)) if edge > 0 else 1.0
+
+
+def tint(size: tuple[int, int], colour: Colour, alpha: float) -> Image.Image:
+    """A flat RGBA layer of one colour at `alpha` (0..1)."""
+    return Image.new("RGBA", size, colour + (round(255 * max(0.0, min(1.0, alpha))),))
+
+
+def panel(size: tuple[int, int], box: tuple[float, float, float, float], fill: Colour, outline: Colour, opacity: float, radius: float,
+          line: float, glow: float = 0.0) -> Image.Image:
+    """A rounded translucent panel with an outline on a transparent layer; `glow` > 0 adds a soft halo of the outline colour."""
+    layer = Image.new("RGBA", size, (0, 0, 0, 0))
+    if glow > 0:
+        halo = Image.new("RGBA", size, (0, 0, 0, 0))
+        ImageDraw.Draw(halo).rounded_rectangle(box, radius=radius, outline=outline + (round(150 * opacity),), width=max(1, round(line * 2)))
+        layer.alpha_composite(halo.filter(ImageFilter.GaussianBlur(glow)))
+    draw = ImageDraw.Draw(layer)
+    draw.rounded_rectangle(box, radius=radius, fill=fill + (round(215 * opacity),), outline=outline + (round(255 * opacity),), width=max(1, round(line)))
+    return layer

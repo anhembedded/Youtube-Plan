@@ -16,18 +16,18 @@ Cột "Loại": `motion` (đưa hệ số phóng theo thời gian cho lớp ản
 | ID | Tên | Lớp | Loại | Động | Trạng thái | Mã CH-15 |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | FX-01 | Micro push | `MicroPush` | motion | có | đã cài | FX-01 |
-| FX-02 | Pan and tilt reveal | chưa có | motion | có | dự kiến | FX-02 |
-| FX-03 | Spotlight | chưa có | layer | có | dự kiến | FX-03 |
-| FX-04 | Scale bracket | chưa có | layer | có | dự kiến | FX-04 |
-| FX-05 | Loupe inset | chưa có | layer | có | dự kiến | FX-05 |
-| FX-06 | Split compare | chưa có | layer | có | dự kiến | FX-06 |
-| FX-07 | Info card | chưa có | layer | có | dự kiến | FX-07 |
-| FX-08 | Map journey | chưa có | layer | có | dự kiến | FX-08 |
-| FX-09 | Question card | chưa có | layer | có | dự kiến | FX-09 |
-| FX-10 | Two-layer card | chưa có | layer | có | dự kiến | FX-10 |
+| FX-02 | Pan and tilt reveal | `PanTiltReveal` | layer | có | đã cài | FX-02 |
+| FX-03 | Spotlight | `Spotlight` | layer | có | đã cài | FX-03 |
+| FX-04 | Scale bracket | `ScaleBracket` | layer | có | đã cài | FX-04 |
+| FX-05 | Loupe inset | `Loupe` | layer | có | đã cài | FX-05 |
+| FX-06 | Split compare | `SplitCompare` | layer | có | đã cài | FX-06 |
+| FX-07 | Info card | `InfoCard` | layer | có | đã cài | FX-07 |
+| FX-08 | Map journey | `MapJourney` | layer | có | đã cài | FX-08 |
+| FX-09 | Question card | `QuestionCard` | layer | có | đã cài | FX-09 |
+| FX-10 | Two-layer card | `TwoLayerCard` | layer | có | đã cài | FX-10 |
 | FX-11 | Crossfade | `Crossfade` | transition | có | đã cài | — |
-| FX-12 | Soft open | chưa có | transition | có | dự kiến | — |
-| FX-13 | Wipe | chưa có | transition | có | dự kiến | — |
+| FX-12 | Soft open | `SoftOpen` | transition | có | đã cài | — |
+| FX-13 | Wipe | `Wipe` | transition | có | đã cài | — |
 
 Ghi chú: tên và số thứ tự của FX-01 đến FX-10 giữ trùng danh mục của kênh AMN-8 để tra chéo cho dễ, nhưng bộ công cụ chỉ cài phần **kỹ thuật chung** của mỗi hiệu ứng (ví dụ thẻ có chữ và bản đồ có tuyến); nội dung riêng của kênh (chữ trong thẻ, quy tắc "bản đồ không vẽ biên giới", VK-17) là dữ liệu hay quy tắc của gói ngách.
 

@@ -1,0 +1,49 @@
+"""Mixes sound cues with ffmpeg."""
+from __future__ import annotations
+
+import shutil
+import subprocess
+from collections.abc import Sequence
+from pathlib import Path
+
+from vidkit.core import SoundCue, SoundMixer
+
+from ..models.errors import MediaError, ToolNotFound
+
+__all__ = ["FfmpegSoundMixer"]
+
+
+class FfmpegSoundMixer(SoundMixer):
+    """One input per cue, each delayed to its start and set to its gain, summed without normalising (so a cue keeps the level it was given), padded with
+    silence and cut to the length asked for; written as 48 kHz stereo PCM.
+
+    >>> cmd = FfmpegSoundMixer.command("ffmpeg", [SoundCue(Path("a.wav"), 1.0, -6.0)], 3.0, Path("o.wav"))
+    >>> (cmd[0], "adelay=1000|1000" in cmd[cmd.index("-filter_complex") + 1])
+    ('ffmpeg', True)
+    """
+
+    def __init__(self, ffmpeg: str = "ffmpeg", rate: int = 48000) -> None:
+        self.executable, self._rate = ffmpeg, rate
+
+    @staticmethod
+    def command(exe: str, cues: Sequence[SoundCue], seconds: float, out: Path, rate: int = 48000) -> list[str]:
+        """The ffmpeg argument list (pure; paths are written with `/`)."""
+        cmd = [exe, "-y", "-loglevel", "error", "-f", "lavfi", "-t", f"{seconds:g}", "-i", f"anullsrc=r={rate}:cl=stereo"]
+        parts = []
+        for k, cue in enumerate(cues, 1):
+            cmd += ["-i", cue.path.as_posix()]
+            ms = round(cue.start * 1000)
+            parts.append(f"[{k}:a]aformat=sample_rates={rate}:channel_layouts=stereo,volume={cue.gain_db:g}dB,adelay={ms}|{ms}[c{k}]")
+        labels = "[0:a]" + "".join(f"[c{k}]" for k in range(1, len(cues) + 1))
+        parts.append(f"{labels}amix=inputs={len(cues) + 1}:normalize=0:duration=first[m]")
+        return cmd + ["-filter_complex", ";".join(parts), "-map", "[m]", "-t", f"{seconds:g}", "-c:a", "pcm_s16le", out.as_posix()]
+
+    def mix(self, cues: Sequence[SoundCue], seconds: float, out: Path) -> Path:
+        exe = shutil.which(self.executable)
+        if exe is None:
+            raise ToolNotFound("ffmpeg was not found on PATH", fix="install ffmpeg and make sure `ffmpeg` runs in a terminal")
+        run = subprocess.run(self.command(exe, cues, seconds, Path(out), self._rate), capture_output=True, text=True)
+        if run.returncode != 0:
+            Path(out).unlink(missing_ok=True)
+            raise MediaError("ffmpeg could not mix the sounds: " + run.stderr.strip(), file=str(out), fix="check that every sound file exists and opens")
+        return Path(out)

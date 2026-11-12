@@ -1,0 +1,75 @@
+"""FX-08: a route drawn across a map."""
+from __future__ import annotations
+
+from collections.abc import Sequence
+
+from PIL import Image, ImageDraw, ImageFilter
+
+from vidkit.core import Camera, Canvas, Ctx
+
+from ..contracts.overlay import Overlay
+from .drawing import fade
+
+__all__ = ["MapJourney"]
+
+
+class MapJourney(Overlay):
+    """A glowing route through `points` (picture pixels of the map), drawn from the first point to the last over `draw_seconds`, with a dot at each stop
+    that pulses when the route reaches it. The route follows the shared camera. What a map may or may not show (borders, names) is not decided here.
+
+    >>> MapJourney(None, [(0, 0), (10, 10)], (0.0, 3.0)).fx_id
+    'FX-08'
+    """
+    fx_id, title = "FX-08", "Map journey"
+    kind, source, text = "overlay", "", ""
+
+    def __init__(self, camera: Camera, points: Sequence[tuple[float, float]], span: tuple[float, float], draw_seconds: float = 2.0, edge: float = 0.4) -> None:
+        if len(points) < 2:
+            raise ValueError("a journey needs at least two points")
+        self._camera, self._points, self._span, self._draw, self._edge = camera, tuple(points), span, draw_seconds, edge
+
+    @property
+    def moving(self) -> bool:
+        return True
+
+    @property
+    def span(self) -> tuple[float, float]:
+        return self._span
+
+    def amount(self, t: float) -> float:
+        return fade(t, self._span[0], self._span[1], self._edge)
+
+    def _route(self, t: float) -> tuple[list[tuple[float, float]], int]:
+        """The frame-space polyline reached at `t` and how many stops it has reached."""
+        to_frame = self._camera.transform_at(t)
+        pts = [to_frame.apply_point(*p) for p in self._points]
+        lengths = [((b[0] - a[0]) ** 2 + (b[1] - a[1]) ** 2) ** 0.5 for a, b in zip(pts, pts[1:])]
+        reach = max(0.0, min(1.0, (t - self._span[0]) / self._draw)) * sum(lengths)
+        out, done = [pts[0]], 1
+        for (a, b), n in zip(zip(pts, pts[1:]), lengths):
+            if reach >= n:
+                out.append(b)
+                reach, done = reach - n, done + 1
+            else:
+                u = reach / n if n else 0
+                out.append((a[0] + (b[0] - a[0]) * u, a[1] + (b[1] - a[1]) * u))
+                break
+        return out, done
+
+    def draw(self, canvas: Canvas, t: float, ctx: Ctx) -> None:
+        a = self.amount(t)
+        if a <= 0:
+            return
+        w, h = canvas.size
+        k = w / ctx.theme.reference_width
+        route, stops = self._route(t)
+        glow, line = Image.new("RGBA", (w, h), (0, 0, 0, 0)), Image.new("RGBA", (w, h), (0, 0, 0, 0))
+        ImageDraw.Draw(glow).line(route, fill=ctx.theme.accent + (round(230 * a),), width=max(4, round(16 * k)), joint="curve")
+        canvas.composite(glow.filter(ImageFilter.GaussianBlur(8 * k)))
+        draw = ImageDraw.Draw(line)
+        draw.line(route, fill=(255, 255, 255, round(255 * a)), width=max(2, round(5 * k)), joint="curve")
+        for i, p in enumerate(self._points[:stops]):
+            x, y = self._camera.transform_at(t).apply_point(*p)
+            r = max(4, round((12 + (6 if i == stops - 1 else 0)) * k))
+            draw.ellipse((x - r, y - r, x + r, y + r), fill=ctx.theme.accent + (round(255 * a),), outline=(255, 255, 255, round(255 * a)), width=max(1, round(3 * k)))
+        canvas.composite(line)

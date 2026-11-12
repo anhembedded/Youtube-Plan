@@ -5,14 +5,26 @@ from PIL import Image
 from tests.contracts import check_samples
 from tests.fakes.doubles import make_ctx, make_picture
 from vidkit.core import PillowCanvas
-from vidkit.fx import ImageLayer, SourceLineLayer, TextLayer
+from vidkit.core import CameraBox, CameraKey, FocusCropPlanner, PaddedLanczosSampler, PlannedCameraFactory
+from vidkit.fx import (ImageLayer, InfoCard, Loupe, MapJourney, PanTiltReveal, QuestionCard, ScaleBracket, SourceLineLayer, SplitCompare, Spotlight, TextLayer,
+                       TwoLayerCard)
 from vidkit.core import PillowFrameBlender, SmoothStep
 from vidkit.scene import Crossfade, DissolveLayer, FnLayer, Layer
 
 SPAN = (0.0, 3.0)
+PIC = make_picture()
+CAMERA = PlannedCameraFactory(FocusCropPlanner(0.5, 480), SmoothStep()).build([CameraKey(0.0, CameraBox(200, 150, 300)), CameraKey(3.0, CameraBox(220, 140, 220))],
+                                                                         PIC.image.size, (270, 480))
+BOX = (120, 120, 280, 180)
 SAMPLES = {ImageLayer: lambda: ImageLayer(make_picture(), SPAN, "The Met"), TextLayer: lambda: TextLayer("Hello", SPAN),
            SourceLineLayer: lambda: SourceLineLayer("The Met", SPAN),
            DissolveLayer: lambda: DissolveLayer(TextLayer("A", SPAN), TextLayer("B", SPAN), 0.5, 1.0, Crossfade(PillowFrameBlender()), SmoothStep()),
+           PanTiltReveal: lambda: PanTiltReveal(PIC, CAMERA, PaddedLanczosSampler(), "The Met", SPAN),
+           Spotlight: lambda: Spotlight(CAMERA, BOX, SPAN), ScaleBracket: lambda: ScaleBracket(CAMERA, BOX, "26.8 cm", SPAN),
+           Loupe: lambda: Loupe(PIC, CAMERA, PaddedLanczosSampler(), BOX, SPAN),
+           SplitCompare: lambda: SplitCompare(PIC, PIC, BOX, BOX, PaddedLanczosSampler(), "The Met | The Met", SPAN),
+           InfoCard: lambda: InfoCard(["Thanh Hoa, 2,000 BCE"], SPAN), QuestionCard: lambda: QuestionCard(["Why was it buried?"], SPAN),
+           TwoLayerCard: lambda: TwoLayerCard(["Short sword", "The Met"], SPAN), MapJourney: lambda: MapJourney(CAMERA, [(100, 100), (300, 200)], SPAN),
            FnLayer: lambda: FnLayer(lambda t: Image.new("RGB", (270, 480), (30, 40, 50)), SPAN)}
 
 
@@ -23,7 +35,7 @@ class TestEveryLayer(unittest.TestCase):
         ctx = make_ctx()
         for cls, layer in check_samples(self, Layer, SAMPLES):
             with self.subTest(cls.__name__):
-                self.assertIn(layer.kind, ("image", "text", "source_line", "legacy", "transition"))
+                self.assertIn(layer.kind, ("image", "text", "source_line", "legacy", "transition", "overlay"))
                 self.assertEqual(layer.known, layer.kind != "legacy")
                 self.assertLess(layer.span[0], layer.span[1])
                 if layer.kind == "image":

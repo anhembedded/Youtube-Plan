@@ -94,3 +94,33 @@ class TestEncoderCutShort(unittest.TestCase):
             with self.assertRaises(RuntimeError):
                 FfmpegEncoder().encode(frames(), Composition(16, 16, 30, 1.0), None, out)
             self.assertFalse(out.exists())
+
+
+class TestSoundMixer(unittest.TestCase):
+    def test_mixed_track_has_the_length_asked_for_and_the_cue_sits_at_its_start(self):
+        """Sound mixer (loudness and voice levels are not covered here): two 1 s tones mixed at 0.5 s and 2.0 s into a 3 s track give a 3 s file that is silent before the first cue and between them, loud
+        where a cue plays; a cue running past the end is cut."""
+        import math
+        import struct
+        import wave
+        from vidkit.core import SoundCue
+        from vidkit.media import FfmpegSoundMixer
+        with tempfile.TemporaryDirectory() as tmp:
+            tone = Path(tmp) / "tone.wav"
+            with wave.open(str(tone), "wb") as w:
+                w.setnchannels(1), w.setsampwidth(2), w.setframerate(48000)
+                w.writeframes(b"".join(struct.pack("<h", int(12000 * math.sin(2 * math.pi * 440 * i / 48000))) for i in range(48000)))
+            out = FfmpegSoundMixer().mix([SoundCue(tone, 0.5, 0.0), SoundCue(tone, 2.5, -6.0)], 3.0, Path(tmp) / "mix.wav")
+            with wave.open(str(out), "rb") as w:
+                rate, n, ch = w.getframerate(), w.getnframes(), w.getnchannels()
+                data = w.readframes(n)
+            self.assertEqual((rate, ch), (48000, 2))
+            self.assertAlmostEqual(n / rate, 3.0, delta=0.02)
+
+            def peak(a, b):
+                seg = struct.unpack("<%dh" % ((int(b * rate) - int(a * rate)) * 2), data[int(a * rate) * 4:int(b * rate) * 4])
+                return max(abs(v) for v in seg)
+            self.assertLess(peak(0.0, 0.4), 50)                  # silent before the first cue
+            self.assertGreater(peak(0.6, 1.4), 8000)             # first cue at full level
+            self.assertLess(peak(1.7, 2.4), 50)                  # silent between cues
+            self.assertTrue(4000 < peak(2.6, 2.9) < 8000)        # second cue 6 dB quieter, cut at 3.0 s

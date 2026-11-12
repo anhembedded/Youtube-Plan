@@ -1,0 +1,74 @@
+"""FX-07, FX-09 and FX-10: translucent text cards."""
+from __future__ import annotations
+
+from collections.abc import Sequence
+
+from vidkit.core import Canvas, Ctx
+
+from ..contracts.card_painter import CardPainter
+from ..contracts.overlay import Overlay
+from .drawing import fade
+from .panel_card_painter import PanelCardPainter
+
+__all__ = ["InfoCard", "QuestionCard", "TwoLayerCard"]
+
+
+class InfoCard(Overlay):
+    """A context card in the upper part of the frame (a date, a place, a label). `y` is a fraction of the frame height.
+
+    >>> InfoCard(["1,200 BCE"], (0.0, 2.0)).fx_id
+    'FX-07'
+    """
+    fx_id, title = "FX-07", "Info card"
+    kind, source = "text", ""
+    size, pulse = 54, None
+
+    def __init__(self, lines: Sequence[str], span: tuple[float, float], y: float = 0.26, edge: float = 0.45, painter: CardPainter | None = None) -> None:
+        self._lines, self._span, self._y, self._edge = tuple(lines), span, y, edge
+        self._painter = painter or PanelCardPainter()
+
+    @property
+    def span(self) -> tuple[float, float]:
+        return self._span
+
+    @property
+    def text(self) -> str:
+        return " ".join(self._lines)
+
+    def amount(self, t: float) -> float:
+        return fade(t, self._span[0], self._span[1], self._edge)
+
+    def draw(self, canvas: Canvas, t: float, ctx: Ctx) -> None:
+        a = self.amount(t)
+        if a > 0:
+            self._painter.paint(canvas, ctx, self._lines, t - self._span[0], a, self._y, self.size, self.pulse)
+
+
+class QuestionCard(InfoCard):
+    """A large card with a question at the lower middle of the frame; a ring around it pulses (every 1.2 s) while it is shown.
+
+    >>> QuestionCard(["Why?"], (0.0, 2.0)).fx_id
+    'FX-09'
+    """
+    fx_id, title = "FX-09", "Question card"
+    size, pulse = 66, 1.2
+
+    @property
+    def moving(self) -> bool:
+        return True
+
+    def __init__(self, lines: Sequence[str], span: tuple[float, float], y: float = 0.62, edge: float = 0.45, painter: CardPainter | None = None) -> None:
+        super().__init__(lines, span, y, edge, painter)
+
+
+class TwoLayerCard(InfoCard):
+    """The closing card: the object's name on the first line and its credit on the second, shown long and faded out slowly.
+
+    >>> TwoLayerCard(["Short sword", "The Met"], (0.0, 4.0)).fx_id
+    'FX-10'
+    """
+    fx_id, title = "FX-10", "Two-layer card"
+    size = 60
+
+    def __init__(self, lines: Sequence[str], span: tuple[float, float], y: float = 0.5, edge: float = 0.8, painter: CardPainter | None = None) -> None:
+        super().__init__(lines, span, y, edge, painter)
