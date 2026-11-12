@@ -52,8 +52,8 @@ Kiểu giá trị bất biến (dataclass đóng băng) khai báo ở `core/mode
 
 | Kiểu | Quyết định | Task |
 | :--- | :--- | :--- |
-| `Span(start, end)` | Kiểu giá trị ở `core/models`, `start < end`, đơn vị giây; thay bộ đôi số thực `Layer.span` hiện nay | EPIC-009B |
-| `Rect(x0, y0, x1, y1)` | Kiểu giá trị ở `core/models`, điểm ảnh số thực, `x1 >= x0`, `y1 >= y0`; skeleton đã bỏ vì chưa dùng; `Layer.bounds(t)` trả `Rect` | EPIC-009B |
+| `Span(start, end)` | Kiểu giá trị ở `core/models`, `start < end` (vi phạm là `VidkitError` có cách sửa, vì mốc có thể từ phụ đề), đơn vị giây; có `duration`, `contains(t)` nửa mở; thay bộ đôi số thực `Layer.span` hiện nay | EPIC-009B (thiết kế: `modules/core.md`), 009N |
+| `Rect(x0, y0, x1, y1)` | Kiểu giá trị ở `core/models`, điểm ảnh số thực, `x1 >= x0`, `y1 >= y0`; có `intersects` chặt, `intersection`, `clip`; skeleton đã bỏ vì chưa dùng; `Layer.bounds(t, ctx)` trả `Rect` | EPIC-009B (thiết kế), 009N |
 | `Finding` | **Ở lại `qa`** (chỉ `qa` tạo, `project` đọc): `severity` ∈ {`error`, `warning`}, bước dựng dừng khi có `error`; `code` có tiền tố theo nguồn (`LINT-…`, `FACT-…`); `scene` là nhãn cảnh, `second` là thời gian cảnh; `file` cho lỗi về tệp | EPIC-009I |
 
 ## 3. Ngữ cảnh `Ctx`
@@ -91,7 +91,7 @@ VidkitError                    core    gốc; message, file, scene, second, fix
 
 Quy tắc:
 1. **Gốc theo mô-đun:** mô-đun có từ hai lỗi riêng thì có một gốc `<Mô-đun>Error` (hiện `AssetError`, `MediaError`, `QaError`); mô-đun khác bắt theo gốc đó. Mô-đun chỉ có một lỗi dùng thẳng `VidkitError` hoặc một lớp con trực tiếp. Các mô-đun `scene`, `render`, `audio`, `niche`, `project` hiện chưa có lỗi riêng; thiết kế của từng mô-đun liệt kê lỗi của nó vào bảng này. Kiểm tra đầu vào của `core` (`Composition`) và quy tắc kênh trong `fx` (`MicroPush` ngoài trần CH-15) ném thẳng `VidkitError` có cách sửa.
-2. **`ValueError` chỉ cho lỗi dùng sai ở mức lập trình**, với danh sách đầy đủ hiện nay: `Affine.inverse` khi ma trận suy biến; `PillowCanvas.composite` khi lớp khác cỡ canvas. Lỗi mà người dùng có thể gặp không bao giờ là `ValueError`.
+2. **`ValueError` chỉ cho lỗi dùng sai ở mức lập trình**, với danh sách đầy đủ hiện nay: `Affine.inverse` khi ma trận suy biến; `PillowCanvas.composite` khi lớp khác cỡ canvas; sau khi `core` cài đặt thêm: `Rect` đảo thứ tự, tham số easing sai, nội suy hình học với giá trị không dương (`Span` rỗng là `VidkitError`, vì dữ liệu có thể từ mốc phụ đề). Lỗi mà người dùng có thể gặp không bao giờ là `ValueError`.
 3. **Lỗi từ thư viện ngoài được bọc thành lỗi của mô-đun ở chỗ gọi, kèm tên tệp.** Đây là **mục tiêu**; mã skeleton còn các chỗ lọt, mỗi chỗ do task của mô-đun đó sửa: `FileFontSource.load` để `OSError` của `ImageFont.truetype` lọt (EPIC-009F); `FfprobeProbe.facts` chưa bọc lỗi JSON và `KeyError` ở `data["streams"]` (EPIC-009E), và các `ToolNotFound` của nó chưa nêu tệp; `subprocess` có thể ném `OSError` (EPIC-009E); `JsonManifestWriter`, `WaveTrackWriter` và `mkdir` có thể ném `OSError` (EPIC-009K, 009G).
 4. **Chỉ `project` biến lỗi thành đầu ra:** bắt `VidkitError`, in một dòng `ERROR: …` ra stderr, trả mã thoát 1. Lỗi không phải `VidkitError` là lỗi chương trình và để lộ traceback.
 5. **Phát hiện không phải lỗi:** một `Finding` (kết quả lint hoặc kiểm tệp) là dữ liệu; lỗi chỉ phát sinh khi `project` quyết dừng (`LintFailed`, `CheckFailed`).
@@ -135,11 +135,13 @@ Tiền điều kiện là điều bên gọi bảo đảm; hậu điều kiện 
 | :--- | :--- | :--- | :--- |
 | `Transform.apply_point(x, y)` | số thực | trả điểm đã biến đổi, không làm tròn | — |
 | `Transform.inverse()` | — | trả phép biến đổi ngược | `ValueError` khi suy biến |
+| `Transform.then(other)`, `map_rect(rect)` (đích) | — | `then` áp dụng phép này trước, `other` sau; `map_rect` trả hình bao của bốn góc đã biến đổi | — |
 | `Transform.warp(image, size)` | `image` RGBA | trả ảnh RGBA trong suốt cỡ `size`, alpha thẳng; lấy mẫu với alpha nhân trước và lọc khối khi thu nhỏ từ 2 lần | — |
 | `Canvas.image`, `size` | — | ảnh RGBA đục (alpha 255), cỡ cố định | — |
 | `Canvas.fill(colour)` | `colour` hợp lệ | phủ cả mặt một màu đục | — |
+| `Canvas.paste(image, origin)` (đích) | `image` đục, có thể nhỏ hơn canvas | thay hẳn vùng tại `origin`, cắt phần ngoài canvas | — |
 | `Canvas.composite(layer, opacity=1.0)` | `layer` RGBA cùng cỡ canvas; `opacity` 0,0 đến 1,0 | canvas vẫn đục, ngoài chữ không đổi | `ValueError` khác cỡ |
-| `TextRenderer.render(size, text, font, centre, fill, alpha, stroke, stroke_width)` | `alpha` 0 đến 255 | lớp RGBA trong suốt cỡ `size`, chữ canh giữa tại `centre`, không cắt hay xuống dòng | — |
+| `TextRenderer.render(size, text, font, centre, fill, alpha, stroke, stroke_width)` (đích: nhận `TextStyle` thay các tham số kiểu) | `alpha` 0 đến 255 | lớp RGBA trong suốt cỡ `size`, chữ canh giữa tại `centre`, không cắt hay xuống dòng | — |
 | `FontSource.load(size, bold)` | `size` điểm ảnh | cùng đối số cho cùng font | lớp con của `VidkitError` nêu tệp (`assets`: `FontNotFound` liệt kê mọi nơi đã tìm) |
 | `Reporter.info(msg)`, `warn(msg)` | — | không trả gì, không ném lỗi | — |
 | `Layer.kind`, `span`, `source`, `text` | — | `kind` ∈ {`image`, `text`, `source_line`}; `span.start < span.end`; `source` rỗng khi `kind` không phải `image` (với lớp ảnh, `source` rỗng là một phát hiện lint `LINT-SOURCE-LINE`, không phải vi phạm hợp đồng); `text` rỗng khi `kind` là `image` | — |
@@ -181,8 +183,8 @@ Skeleton chỉ có `kind`, `span`, `source`, `text`, `draw`. Hợp đồng đíc
 | `min_luma` | `float` 0 đến 255 hoặc `None`: độ sáng thấp nhất lớp có thể cho ở khung đầu và cuối của nó | lint khung gần đen (VK-28) |
 | `protected_regions(t)` | danh sách `Rect` (tọa độ khung) mà chữ không được đè (vùng khuôn mặt, D-029); rỗng khi không có | lint "chữ trên vùng bảo vệ" (thay `protect`, `VIOLATIONS` của mã cũ) |
 | `plane` | chuỗi định danh mặt phẳng camera hoặc `None` | lint chuyển camera hợp lệ (AX-12, thay `orient`) |
-| `TextRenderer.wrap(text, font, max_width)` | trả danh sách dòng (xuống dòng và cân dòng, như `_wrap` và `_balance` của mã cũ); `render` hiện vẽ một dòng, không cắt hay xuống dòng (giới hạn của skeleton) | chữ nhiều dòng (EPIC-009B) |
-| `TextRenderer.measure(lines, font)` | trả `(rộng, cao)` điểm ảnh | `bounds` (EPIC-009B) |
+| `TextRenderer.wrap(text, font, max_width, max_lines=None, balance=True)` | trả danh sách dòng (xuống dòng tham lam, cân hai dòng có thưởng dấu câu, như `_wrap` và `_balance` của mã cũ); `render` hiện vẽ một dòng, không cắt hay xuống dòng (giới hạn của skeleton) | chữ nhiều dòng (chi tiết ở `modules/core.md`) |
+| `TextRenderer.measure(lines, font, line_height=1.15)`, `ink_bounds(layer)` | `(rộng, cao)` điểm ảnh; hình bao điểm có alpha lớn hơn 32 | `bounds` (chi tiết ở `modules/core.md`) |
 
 Các thành phần này làm `Layer` và `TextRenderer` có thêm phương thức trừu tượng; đó là thay đổi phá vỡ có chủ ý, ghi ở D-074, và task nêu bên trên cập nhật mọi bộ cài đặt cùng commit.
 
