@@ -324,3 +324,65 @@ class TestCardBounds(unittest.TestCase):
         clash = LayeredScene("C", comp, (SubtitleLayer([(0.0, 4.0, "Spoken words at the bottom")], (0.0, 4.0)), QuestionCard(["Why?"], (0.0, 4.0), y=0.83)))
         found = TextOverlapRule(ctx, step=0.5).check(clash)
         self.assertTrue(found and found[0].code == "LINT-OVERLAP")
+
+
+class TestSplitScale(unittest.TestCase):
+    A, B = (120, 100, 320, 160), (100, 60, 300, 200)
+
+    def layer(self, **kw):
+        return SplitCompare(PIC, PIC, self.A, self.B, PaddedLanczosSampler(), "A | B", (0.0, 5.0), **kw)
+
+    def test_with_real_widths_both_halves_have_the_same_pixels_per_centimetre(self):
+        """FX-06 (video 07, SC-7: 61 cm and 46.7 cm at one scale): the pixels per centimetre are equal in the two halves at every moment, the larger object
+        is drawn larger, and without real widths there is no common scale."""
+        layer = self.layer(real_widths=(61.0, 46.7))
+        for t in (0.5, 2.0, 4.5):
+            a, b = layer.pixels_per_cm(t, SIZE)
+            self.assertAlmostEqual(a, b, places=9)
+        a_crop, b_crop = layer.crop(0, (270, 240), 2.0), layer.crop(1, (270, 240), 2.0)
+        self.assertGreater((self.A[2] - self.A[0]) / a_crop.width, 0)
+        self.assertNotAlmostEqual(a_crop.width, b_crop.width)
+        self.assertIsNone(self.layer().pixels_per_cm(2.0, SIZE))
+
+    def test_labels_draw_a_measuring_line_under_each_object_after_the_halves_slide_in(self):
+        """FX-06: before the halves are in place there is no measuring line; after, each half has accent-coloured pixels under its object (and without
+        labels there are none)."""
+        accent, ctx = make_ctx().theme.accent, make_ctx()
+
+        def hits(frame, y0, y1):
+            return sum(1 for x in range(0, 270, 2) for y in range(y0, y1) if frame.getpixel((x, y))[:3] == accent)
+        labelled, plain = self.layer(real_widths=(61.0, 46.7), labels=("61 cm", "46.7 cm")), self.layer(real_widths=(61.0, 46.7))
+        self.assertGreater(hits(drawn(labelled, 3.0), 10, 230), 20)
+        self.assertGreater(hits(drawn(labelled, 3.0), 250, 470), 20)
+        self.assertEqual(hits(drawn(plain, 3.0), 10, 230) + hits(drawn(plain, 3.0), 250, 470), 0)
+        self.assertEqual(hits(drawn(labelled, 0.1), 10, 230), 0)
+
+
+class TestTimeline(unittest.TestCase):
+    def layer(self):
+        from vidkit.fx import Timeline
+        return Timeline([("ca. 5th c. BCE", "this sword"), ("19th century", "later swords")], (0.0, 4.0), figure=("2,000+", "YEARS"), grow=1.0)
+
+    def test_the_line_draws_itself_and_the_figure_comes_last(self):
+        """FX-15 (video 07, SC-6): early in the span the line and the first entry are drawn and the figure is not; once drawn all entries and the figure are
+        there; outside the span nothing is shown and it needs two entries."""
+        from vidkit.fx import Timeline
+        layer = self.layer()
+
+        accent = make_ctx().theme.accent
+
+        def gold(t):
+            frame = drawn(layer, t)
+            return sum(1 for x in range(0, 270) for y in range(0, 480) if all(abs(a - b) < 40 for a, b in zip(frame.getpixel((x, y)), accent)))
+        self.assertLess(gold(0.4), gold(2.5))                       # the line grows and the figure appears
+        self.assertEqual(gold(4.5), 0)
+        self.assertFalse(differs(drawn(layer, 4.5), BASE))
+        with self.assertRaises(ValueError):
+            Timeline([("only", "one")], (0.0, 3.0))
+
+    def test_the_timeline_reports_the_area_it_covers_only_while_shown(self):
+        """FX-15: `bounds` is a rectangle inside the frame while shown and None otherwise (so lint can see it)."""
+        layer, ctx = self.layer(), make_ctx()
+        box = layer.bounds(2.0, ctx, SIZE)
+        self.assertTrue(0 <= box.x0 and box.x1 <= SIZE[0] + 1 and box.y1 <= SIZE[1] + 130)
+        self.assertIsNone(layer.bounds(5.0, ctx, SIZE))

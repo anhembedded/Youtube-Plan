@@ -2,13 +2,13 @@
 from __future__ import annotations
 
 from vidkit.core import DictRegistry, Registry, VidkitError
-from vidkit.fx import (ImageLayer, InfoCard, Loupe, MapJourney, MicroPush, PanTiltReveal, QuestionCard, ScaleBracket, SplitCompare, Spotlight, TwoLayerCard)
+from vidkit.fx import (Timeline, ImageLayer, InfoCard, Loupe, MapJourney, MicroPush, PanTiltReveal, QuestionCard, ScaleBracket, SplitCompare, Spotlight, TwoLayerCard)
 from vidkit.scene import Layer
 
 from ..contracts.video_builder import LayerFactory
 from ..models.video_build import SceneScope
 
-__all__ = ["BracketFactory", "CardFactory", "JourneyFactory", "LoupeFactory", "PanFactory", "PushFactory", "SpotlightFactory", "SplitFactory", "standard_layer_registry"]
+__all__ = ["BracketFactory", "CardFactory", "JourneyFactory", "LoupeFactory", "PanFactory", "PushFactory", "SpotlightFactory", "SplitFactory", "TimelineFactory", "standard_layer_registry"]
 
 
 def need(spec: dict, key: str, scope: SceneScope):
@@ -88,7 +88,8 @@ class LoupeFactory(LayerFactory):
 
 
 class SplitFactory(LayerFactory):
-    """FX-06: `{"fx": "FX-06", "pictures": ["VA-01", "VA-08"], "boxes": [[...], [...]]}`: two pictures, one above the other.
+    """FX-06: `{"fx": "FX-06", "pictures": ["VA-01", "VA-08"], "boxes": [[...], [...]]}`: two pictures, one above the other; with `"real_widths": [61, 46.7]` (cm) both
+    are at one scale, with `"labels": ["...", "..."]` a measuring line is drawn under each.
 
     >>> SplitFactory().make.__name__
     'make'
@@ -97,7 +98,12 @@ class SplitFactory(LayerFactory):
     def make(self, spec: dict, scope: SceneScope) -> Layer:
         a, b = need(spec, "pictures", scope)
         fa, fb = (tuple(float(v) for v in box) for box in need(spec, "boxes", scope))
-        return SplitCompare(scope.pictures[a], scope.pictures[b], fa, fb, scope.sampler, scope.source, span_of(spec, scope))
+        extra = {}
+        if "real_widths" in spec:
+            extra["real_widths"] = tuple(float(v) for v in spec["real_widths"])
+        if "labels" in spec:
+            extra["labels"] = tuple(str(v) for v in spec["labels"])
+        return SplitCompare(scope.pictures[a], scope.pictures[b], fa, fb, scope.sampler, scope.source, span_of(spec, scope), **extra)
 
 
 class CardFactory(LayerFactory):
@@ -126,6 +132,19 @@ class JourneyFactory(LayerFactory):
         return MapJourney(scope.cameras[need(spec, "camera", scope)], points, span_of(spec, scope), draw_seconds=float(spec.get("draw_seconds", 2.0)))
 
 
+class TimelineFactory(LayerFactory):
+    """FX-15: `{"fx": "FX-15", "entries": [["heading", "line"], ...], "figure": ["2,000+", "YEARS"]}`.
+
+    >>> TimelineFactory().make.__name__
+    'make'
+    """
+
+    def make(self, spec: dict, scope: SceneScope) -> Layer:
+        entries = [(str(h), str(t)) for h, t in need(spec, "entries", scope)]
+        figure = tuple(spec["figure"]) if "figure" in spec else None
+        return Timeline(entries, span_of(spec, scope), figure)
+
+
 CARDS = (("FX-07", InfoCard), ("FX-09", QuestionCard), ("FX-10", TwoLayerCard))
 
 
@@ -137,7 +156,7 @@ def standard_layer_registry() -> Registry:
     """
     registry = DictRegistry()
     for fx_id, factory in (("FX-01", PushFactory), ("FX-02", PanFactory), ("FX-03", SpotlightFactory), ("FX-04", BracketFactory), ("FX-05", LoupeFactory),
-                           ("FX-06", SplitFactory), ("FX-08", JourneyFactory)):
+                           ("FX-06", SplitFactory), ("FX-08", JourneyFactory), ("FX-15", TimelineFactory)):
         registry.register(fx_id, factory)
     for fx_id, card in CARDS:
         registry.register(fx_id, lambda card=card: CardFactory(card))

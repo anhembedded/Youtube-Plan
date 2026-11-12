@@ -578,13 +578,21 @@
      "camera": "main"
     },
     {
-     "fx": "FX-07",
-     "lines": [
-      "ca. 5th–2nd c. BCE · this sword",
-      "19th century · similar swords still in use",
-      "2,000+ years (the Met)"
+     "fx": "FX-15",
+     "entries": [
+      [
+       "ca. 5th–2nd c. BCE",
+       "THIS SWORD (THE MET)"
+      ],
+      [
+       "19th century",
+       "SIMILAR SWORDS STILL IN USE"
+      ]
      ],
-     "y": 0.5,
+     "figure": [
+      "2,000+",
+      "YEARS (THE MET)"
+     ],
      "span": [
       2.2,
       "end"
@@ -629,15 +637,24 @@
        3680,
        1320
       ]
+     ],
+     "real_widths": [
+      61,
+      46.7
+     ],
+     "labels": [
+      "THE MET · VIETNAMESE · L 61 cm",
+      "THE MET · CHINESE · L 46.7 cm"
      ]
     },
     {
      "fx": "FX-09",
      "lines": [
-      "If you had to carry just one",
+      "If you carried just one",
       "on a long journey,",
       "which would you choose?"
      ],
+     "y": 0.5,
      "span": [
       {
        "say": "If you had to"

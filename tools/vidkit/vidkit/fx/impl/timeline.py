@@ -1,0 +1,88 @@
+"""FX-15: a vertical timeline that draws itself."""
+from __future__ import annotations
+
+from collections.abc import Sequence
+
+from PIL import Image, ImageDraw
+
+from vidkit.core import Canvas, Ctx, Rect, TextStyle
+
+from ..contracts.overlay import Overlay
+from .drawing import check_positive, ease, fade
+
+__all__ = ["Timeline"]
+
+
+class Timeline(Overlay):
+    """A line that draws itself from the first entry down to the last, each entry a dot with a heading (a date) and a line under it, and an optional big
+    figure with its caption in the middle of the line once it is drawn. A translucent panel of the theme's background colour keeps the text legible over any
+    picture. Positions are fractions of the frame (`x` of the width, the line from `top` to `bottom` of the height).
+
+    >>> Timeline([("1st", "first thing"), ("2nd", "second thing")], (0.0, 4.0)).fx_id
+    'FX-15'
+    """
+    fx_id, title = "FX-15", "Timeline"
+    kind, source = "text", ""
+
+    def __init__(self, entries: Sequence[tuple[str, str]], span: tuple[float, float], figure: tuple[str, str] | None = None, x: float = 0.28, top: float = 0.30,
+                 bottom: float = 0.62, grow: float = 1.6, edge: float = 0.4, panel: float = 0.82) -> None:
+        if len(entries) < 2:
+            raise ValueError("a timeline needs at least two entries")
+        check_positive(grow, "grow", "FX-15")
+        self._entries, self._span, self._figure, self._x, self._top, self._bottom = tuple(entries), span, figure, x, top, bottom
+        self._grow, self._edge, self._panel = grow, edge, panel
+
+    @property
+    def span(self) -> tuple[float, float]:
+        return self._span
+
+    @property
+    def text(self) -> str:
+        return " ".join(f"{head} {sub}" for head, sub in self._entries) + (f" {self._figure[0]} {self._figure[1]}" if self._figure else "")
+
+    @property
+    def moving(self) -> bool:
+        return True
+
+    def amount(self, t: float) -> float:
+        return fade(t, self._span[0], self._span[1], self._edge)
+
+    def bounds(self, t: float, ctx: Ctx, size: tuple[int, int]) -> Rect | None:
+        if self.amount(t) <= 0:
+            return None
+        w, h = size
+        return Rect(w * self._x - 40, h * self._top - 90, w * 0.95, h * self._bottom + 120)
+
+    def draw(self, canvas: Canvas, t: float, ctx: Ctx) -> None:
+        a = self.amount(t)
+        if a <= 0:
+            return
+        w, h = canvas.size
+        k = w / ctx.theme.reference_width
+        drawn = ease((t - self._span[0]) / self._grow)
+        layer = Image.new("RGBA", canvas.size, ctx.theme.background + (round(255 * self._panel * a),))
+        draw, colour = ImageDraw.Draw(layer), ctx.theme.accent + (round(255 * a),)
+        x, y0, y1 = w * self._x, h * self._top, h * self._bottom
+        draw.line([(x, y0), (x, y0 + (y1 - y0) * drawn)], fill=colour, width=max(3, round(8 * k)))
+        n = len(self._entries)
+        for i, (head, sub) in enumerate(self._entries):
+            y = y0 + (y1 - y0) * i / (n - 1)
+            lit = ease((drawn * (n - 1) - i + 1) / 1.0) if i else 1.0
+            r = 22 * k
+            draw.ellipse((x - r, y - r, x + r, y + r), fill=ctx.theme.accent + (round(255 * a * lit),))
+            self._text(layer, ctx, head, (x + 60 * k, y - 28 * k), 48, True, a * lit, k)
+            self._text(layer, ctx, sub, (x + 60 * k, y + 28 * k), 38, False, a * lit, k)
+        if self._figure:
+            c = ease((drawn - 0.85) / 0.15)
+            self._text(layer, ctx, self._figure[0], (x + 90 * k, (y0 + y1) / 2 - 30 * k), 92, True, a * c, k, accent=True)
+            self._text(layer, ctx, self._figure[1], (x + 90 * k, (y0 + y1) / 2 + 52 * k), 38, False, a * c, k)
+        canvas.composite(layer)
+
+    @staticmethod
+    def _text(layer: Image.Image, ctx: Ctx, text: str, at: tuple[float, float], size: int, bold: bool, amount: float, k: float, accent: bool = False) -> None:
+        if amount <= 0:
+            return
+        font = ctx.fonts.load(max(8, round(size * k)), bold=bold)
+        width = ctx.text.measure([text], font)[0]
+        style = TextStyle(ctx.theme.accent if accent else ctx.theme.text, round(255 * amount), ctx.theme.stroke, max(1, round(2 * k)))
+        layer.alpha_composite(ctx.text.render(layer.size, text, font, (at[0] + width / 2, at[1]), style))

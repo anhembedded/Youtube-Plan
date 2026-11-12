@@ -31,6 +31,7 @@ Cột "Loại": `motion` (đưa hệ số phóng theo thời gian cho lớp ản
 | FX-12 | Soft open | `SoftOpen` | transition | có | đã cài | — |
 | FX-13 | Wipe | `Wipe` | transition | có | đã cài | — |
 | FX-14 | Subtitles | `SubtitleLayer` | layer | có | đã cài | — |
+| FX-15 | Timeline | `Timeline` | layer | có | đã cài | — |
 
 Ghi chú: tên và số thứ tự của FX-01 đến FX-10 giữ trùng danh mục của kênh AMN-8 để tra chéo cho dễ, nhưng bộ công cụ chỉ cài phần **kỹ thuật chung** của mỗi hiệu ứng (ví dụ thẻ có chữ và bản đồ có tuyến); nội dung riêng của kênh (chữ trong thẻ, quy tắc "bản đồ không vẽ biên giới", VK-17) là dữ liệu hay quy tắc của gói ngách.
 

@@ -15,7 +15,8 @@ from .impl.subtitle_layer import SubtitleLayer
 from .impl.split_compare import SplitCompare
 from .impl.spotlight import Spotlight
 from .impl.text_layer import TextLayer
+from .impl.timeline import Timeline
 from .impl.transitions import SoftOpen, Wipe
 
 __all__ = ["CardPainter", "ImageLayer", "InfoCard", "Loupe", "MapJourney", "MicroPush", "Motion", "Overlay", "PanTiltReveal", "PanelCardPainter", "QuestionCard", "ScaleBracket", "SoftOpen",
-           "SourceLineLayer", "SplitCompare", "SubtitleLayer", "Spotlight", "TextLayer", "TwoLayerCard", "Wipe"]
+           "SourceLineLayer", "SplitCompare", "SubtitleLayer", "Spotlight", "TextLayer", "Timeline", "TwoLayerCard", "Wipe"]
