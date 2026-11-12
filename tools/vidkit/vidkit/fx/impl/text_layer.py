@@ -8,7 +8,8 @@ __all__ = ["TextLayer"]
 
 
 class TextLayer(Layer):
-    """One centred line at the title band of the theme; sizes scale with the frame width relative to the theme's reference width.
+    """A title centred on the title band of the theme: wrapped to the safe zone over as many lines as it needs and shrunk (to 60 percent) when a single word is
+    still too wide; sizes scale with the frame width relative to the theme's reference width.
 
     >>> TextLayer("Hello", (0.0, 2.0)).kind
     'text'
@@ -29,9 +30,17 @@ class TextLayer(Layer):
 
     def _ink(self, size: tuple[int, int], ctx: Ctx):
         w, h = size
-        font = ctx.fonts.load(max(8, round(self._base * w / ctx.theme.reference_width)), bold=True)
-        style = TextStyle(ctx.theme.text, 255, ctx.theme.stroke, max(1, round(3 * w / ctx.theme.reference_width)))
-        return ctx.text.render(size, self._text, font, (w / 2, ctx.theme.title_y * h / ctx.theme.reference_height), style)
+        k = w / ctx.theme.reference_width
+        room = (ctx.theme.safe_right - ctx.theme.safe_left) * k
+        pixels = max(8, round(self._base * k))
+        font = ctx.fonts.load(pixels, bold=True)
+        lines = ctx.text.wrap(self._text, font, room)
+        while pixels > max(8, round(self._base * k * 0.6)) and ctx.text.measure(lines, font)[0] > room:      # one word too wide: shrink, to 60 percent at most
+            pixels -= 1
+            font = ctx.fonts.load(pixels, bold=True)
+            lines = ctx.text.wrap(self._text, font, room)
+        style = TextStyle(ctx.theme.text, 255, ctx.theme.stroke, max(1, round(3 * k)))
+        return ctx.text.render_lines(size, lines, font, (w / 2, ctx.theme.title_y * h / ctx.theme.reference_height), style, 1.15)
 
     def bounds(self, t: float, ctx: Ctx, size: tuple[int, int]) -> Rect | None:
         return ctx.text.ink_bounds(self._ink(size, ctx))

@@ -3,7 +3,7 @@ from __future__ import annotations
 
 from collections.abc import Sequence
 
-from vidkit.core import Canvas, Ctx
+from vidkit.core import Canvas, Ctx, Rect
 
 from ..contracts.card_painter import CardPainter
 from ..contracts.overlay import Overlay
@@ -40,6 +40,9 @@ class InfoCard(Overlay):
 
     def amount(self, t: float) -> float:
         return fade(t, self._span[0], self._span[1], self._edge)
+
+    def bounds(self, t: float, ctx: Ctx, size: tuple[int, int]) -> Rect | None:
+        return self._painter.box(size, ctx, self._lines, max(0.0, t - self._span[0]), self._y, self.size) if self.amount(t) > 0 else None
 
     def draw(self, canvas: Canvas, t: float, ctx: Ctx) -> None:
         a = self.amount(t)

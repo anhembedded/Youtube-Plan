@@ -73,7 +73,7 @@ class ProjectVideoBuilder(VideoBuilder):
         whole = (0.0, scope.seconds + 1.0)
         out: list[Layer] = [SourceLineLayer(scope.source, whole)] if scope.source else []
         if "title" in spec:
-            out.append(TextLayer(spec["title"]["text"], (scope.at(spec["title"].get("at", 0.0)), scope.seconds + 1.0)))
+            out.append(TextLayer(spec["title"]["text"], (scope.at(spec["title"].get("at", 0.0)), scope.at(spec["title"].get("until", scope.seconds + 1.0)))))
         if spec.get("subtitles", True):
             mine = [(c.start - span.start, c.end - span.start, c.text) for c in cues if c.end > span.start and c.start < span.end]
             out.append(SubtitleLayer(mine, whole))

@@ -5,7 +5,7 @@ from collections.abc import Sequence
 
 from PIL import Image, ImageDraw
 
-from vidkit.core import Canvas, Ctx, TextStyle
+from vidkit.core import Canvas, Ctx, Rect, TextStyle
 
 from ..contracts.card_painter import CardPainter
 from .drawing import ease, panel
@@ -23,15 +23,24 @@ class PanelCardPainter(CardPainter):
     def __init__(self, slide: float = 0.45) -> None:
         self._slide = slide
 
-    def paint(self, canvas: Canvas, ctx: Ctx, lines: Sequence[str], progress: float, amount: float, y: float, size: int, pulse: float | None) -> None:
-        w, h = canvas.size
+    def _layout(self, frame_size: tuple[int, int], ctx: Ctx, lines: Sequence[str], progress: float, y: float, size: int):
+        """The wrapped rows, the font, the panel box and the centre line of the text."""
+        w, h = frame_size
         k = w / ctx.theme.reference_width
         font = ctx.fonts.load(max(8, round(size * k)), bold=True)
         rows = [row for line in lines for row in ctx.text.wrap(line, font, w * 0.74, balance=False)]
         tw, th = ctx.text.measure(rows, font, 1.25)
         pad = 44 * k
         cy = h * y + (1 - ease(progress / self._slide)) * 60 * k
-        box = (w / 2 - tw / 2 - pad, cy - th / 2 - pad, w / 2 + tw / 2 + pad, cy + th / 2 + pad)
+        return rows, font, (w / 2 - tw / 2 - pad, cy - th / 2 - pad, w / 2 + tw / 2 + pad, cy + th / 2 + pad), cy
+
+    def box(self, frame_size: tuple[int, int], ctx: Ctx, lines: Sequence[str], progress: float, y: float, size: int) -> Rect:
+        return Rect(*self._layout(frame_size, ctx, lines, progress, y, size)[2])
+
+    def paint(self, canvas: Canvas, ctx: Ctx, lines: Sequence[str], progress: float, amount: float, y: float, size: int, pulse: float | None) -> None:
+        w, h = canvas.size
+        k = w / ctx.theme.reference_width
+        rows, font, box, cy = self._layout(canvas.size, ctx, lines, progress, y, size)
         canvas.composite(panel(canvas.size, box, ctx.theme.background, ctx.theme.accent, amount, 28 * k, max(2, 4 * k), glow=10 * k))
         if pulse:
             phase = progress % pulse / pulse

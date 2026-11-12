@@ -470,7 +470,11 @@
    "source": "Image: The Metropolitan Museum of Art · 2000.139 (archive photo)",
    "title": {
     "text": "ARCHIVE PHOTO OF THIS SWORD · THE MET",
-    "at": 0.4
+    "at": 0.4,
+    "until": {
+     "say": "nineteenth century",
+     "plus": -0.6
+    }
    },
    "cameras": {
     "main": {

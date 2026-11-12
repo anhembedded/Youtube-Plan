@@ -4,7 +4,7 @@ from __future__ import annotations
 from abc import ABC, abstractmethod
 from collections.abc import Sequence
 
-from vidkit.core import Canvas, Ctx
+from vidkit.core import Canvas, Ctx, Rect
 
 __all__ = ["CardPainter"]
 
@@ -13,7 +13,7 @@ class CardPainter(ABC):
     """Draws a translucent panel with wrapped text on a canvas.
 
     >>> sorted(CardPainter.__abstractmethods__)
-    ['paint']
+    ['box', 'paint']
     """
 
     @abstractmethod
@@ -21,3 +21,7 @@ class CardPainter(ABC):
         """Draw `lines` on a panel centred at fraction `y` of the height with text of `size` pixels (on the theme's reference frame). `progress` is the seconds
         since the card appeared (it drives the slide-in), `amount` its visibility 0..1, and `pulse` (None for none) the seconds a ring around the panel
         takes to grow and fade."""
+
+    @abstractmethod
+    def box(self, frame_size: tuple[int, int], ctx: Ctx, lines: Sequence[str], progress: float, y: float, size: int) -> Rect:
+        """The rectangle the card's panel covers at `progress` seconds after it appeared on a frame of `frame_size` (what the overlap lint reads)."""

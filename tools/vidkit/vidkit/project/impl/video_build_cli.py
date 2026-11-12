@@ -19,7 +19,7 @@ from .layer_factories import standard_layer_registry
 from .project_video_builder import ProjectVideoBuilder
 from .transition_factories import standard_transition_registry
 
-__all__ = ["add_build_arguments", "run_video_build"]
+__all__ = ["add_build_arguments", "compose_video", "run_video_build"]
 
 # Rules the AMN-8 channel switches on (CH-9, CH-15) and their limits; D-077 moves them into the niche pack, until then the command carries them here.
 STILL_SECONDS, LUMA_FLOOR = 3.0, 26.0
@@ -38,6 +38,21 @@ def add_build_arguments(parser: argparse.ArgumentParser) -> None:
     parser.add_argument("--lint-only", action="store_true", help="build the scenes and lint them without rendering")
 
 
+def compose_video(project, workers: int):
+    """Wire the builder and the context for a project; returns `(built video, ctx, linter)`.
+
+    >>> compose_video.__name__
+    'compose_video'
+    """
+    profile = NicheProfile("AMN-8", "BeVietnamPro")
+    ctx = Ctx(profile.to_theme(), FileFontSource(profile.font_family), ConsoleReporter(), PillowTextRenderer())
+    builder = ProjectVideoBuilder(ImageStore(), SrtReader(), MarkdownScriptVoiceReader(), WordSceneAligner(), standard_layer_registry(), standard_transition_registry(),
+                                  PaddedLanczosSampler(), PillowFrameBlender(), PlannedCameraFactory(FocusCropPlanner(0.5, project.height), SmoothStep()),
+                                  CumulativeBoundary())
+    linter = RuleLinter((SourceLineRule(), StillnessRule(STILL_SECONDS), TextOverlapRule(ctx), TransitionFloorRule(LUMA_FLOOR), UnknownLayerRule()))
+    return builder.build(project), ctx, linter
+
+
 def run_video_build(args: argparse.Namespace, workers: int) -> int:
     """Build the video of the project, lint it, render it with its sound and check the file; return the exit code.
 
@@ -48,13 +63,8 @@ def run_video_build(args: argparse.Namespace, workers: int) -> int:
     from .video_project_cli import _repo_root
     try:
         project = JsonProjectLoader(args.repo or _repo_root(args.folder)).load(args.folder)
-        profile = NicheProfile("AMN-8", "BeVietnamPro")
-        ctx = Ctx(profile.to_theme(), FileFontSource(profile.font_family), ConsoleReporter(), PillowTextRenderer())
-        builder = ProjectVideoBuilder(ImageStore(), SrtReader(), MarkdownScriptVoiceReader(), WordSceneAligner(), standard_layer_registry(), standard_transition_registry(),
-                                      PaddedLanczosSampler(), PillowFrameBlender(), PlannedCameraFactory(FocusCropPlanner(0.5, project.height), SmoothStep()),
-                                      CumulativeBoundary())
-        built = builder.build(project)
-        findings = RuleLinter((SourceLineRule(), StillnessRule(STILL_SECONDS), TextOverlapRule(ctx), TransitionFloorRule(LUMA_FLOOR), UnknownLayerRule())).run(built.scene)
+        built, ctx, linter = compose_video(project, workers)
+        findings = linter.run(built.scene)
         for f in findings:
             print(f"{f.severity.upper()} {f.code} {f.scene} {f.second if f.second is None else format(f.second, '.1f')} s: {f.message}")
         if args.lint_only or any(f.severity == "error" for f in findings):

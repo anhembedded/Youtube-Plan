@@ -20,6 +20,7 @@ from .json_manifest_writer import JsonManifestWriter
 from .standard_clip_builder import StandardClipBuilder
 from .console_reporter import ConsoleReporter
 from .video_build_cli import add_build_arguments, run_video_build
+from .video_frame_cli import add_frame_arguments, run_video_frame
 from .video_project_cli import add_video_arguments, run_video_check
 from .fx_demo_cli import add_fx_demo_arguments, run_fx_demos
 from .system_clock import SystemClock
@@ -102,11 +103,14 @@ def main(argv: list[str] | None = None) -> int:
     add_fx_demo_arguments(sub.add_parser("fx-demos", help="render one demo clip per effect, with its sounds"))
     add_video_arguments(sub.add_parser("video-check", help="check the vidkit project of a video folder"))
     add_build_arguments(sub.add_parser("video-build", help="build, lint, render and check the video of a project"))
+    add_frame_arguments(sub.add_parser("video-frame", help="render single frames of a project (seconds of the video)"))
     args = parser.parse_args(argv)
     if args.command == "fx-demos":
         return _fx_demos(args)
     if args.command == "video-check":
         return run_video_check(args)
+    if args.command == "video-frame":
+        return run_video_frame(args)
     if args.command == "video-build":
         return run_video_build(args, workers_for(available_cores(), args.workers))
     try:

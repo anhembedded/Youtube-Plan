@@ -279,3 +279,48 @@ class TestSourceLineFit(unittest.TestCase):
         self.assertLessEqual(long_.width, room + 6)
         self.assertLess(long_.height, short.height)                  # drawn smaller than the short line
         self.assertGreater(SourceLineLayer("x" * 300, SPAN).bounds(2.0, ctx, self.BIG).width, room)
+
+
+from vidkit.fx import TextLayer
+
+
+class TestTitleFit(unittest.TestCase):
+    BIG = (1080, 1920)
+
+    def test_a_long_title_wraps_inside_the_safe_zone_and_stays_centred_on_the_title_band(self):
+        """Found on video 07: a title as wide as the frame ran off both sides. It now wraps to the safe zone over two or more lines, stays inside the margins
+        of the theme, and its block is centred on the theme's title position; a short title is still one line."""
+        ctx = make_ctx()
+        long_ = TextLayer("ARCHIVE PHOTO OF THIS SWORD · THE MET AND ITS LONG LONG CAPTION", (0.0, 4.0)).bounds(2.0, ctx, self.BIG)
+        one = TextLayer("SHORT", (0.0, 4.0)).bounds(2.0, ctx, self.BIG)
+        self.assertGreaterEqual(long_.x0, ctx.theme.safe_left - 8)
+        self.assertLessEqual(long_.x1, ctx.theme.safe_right + 8)
+        self.assertGreater(long_.height, one.height * 1.5)                                 # more than one line
+        self.assertAlmostEqual((long_.y0 + long_.y1) / 2, ctx.theme.title_y, delta=40)
+
+    def test_one_word_wider_than_the_zone_is_shrunk_not_cut(self):
+        """A single word that is too wide at full size is drawn smaller until it fits (down to 60 percent)."""
+        ctx = make_ctx()
+        box = TextLayer("ABCDEFGHIJKLMNOPQRSTUVWXYZ", (0.0, 4.0)).bounds(2.0, ctx, self.BIG)
+        self.assertLessEqual(box.width, ctx.theme.safe_right - ctx.theme.safe_left + 8)
+
+
+class TestCardBounds(unittest.TestCase):
+    def test_a_card_reports_the_panel_it_covers_and_the_lint_sees_it_over_a_subtitle(self):
+        """Found on video 07: a question card sat over the subtitles and lint could not see it. A card now reports the rectangle of its panel (the ink of the
+        painted card is inside it, and it is None when the card is not shown), so the overlap rule finds a card over a subtitle."""
+        from vidkit.core import Composition
+        from vidkit.fx import SubtitleLayer
+        from vidkit.qa import TextOverlapRule
+        from vidkit.scene import LayeredScene
+        ctx, card = make_ctx(), QuestionCard(["Why was it buried?"], SPAN)
+        box = card.bounds(2.5, ctx, SIZE)
+        ink = ImageChops.difference(drawn(card, 2.5), BASE).getbbox()
+        halo = 14                                                      # the glow and the pulsing ring reach a little beyond the panel
+        self.assertTrue(ink[0] <= box.x0 + 2 and ink[1] <= box.y0 + 2 and box.x1 - 2 <= ink[2] and box.y1 - 2 <= ink[3], (box, ink))      # the panel is inside the ink
+        self.assertTrue(box.x0 - halo <= ink[0] and box.y0 - halo <= ink[1] and ink[2] <= box.x1 + halo and ink[3] <= box.y1 + halo, (box, ink))
+        self.assertIsNone(card.bounds(0.5, ctx, SIZE))
+        comp = Composition(270, 480, 10, 4.0)
+        clash = LayeredScene("C", comp, (SubtitleLayer([(0.0, 4.0, "Spoken words at the bottom")], (0.0, 4.0)), QuestionCard(["Why?"], (0.0, 4.0), y=0.83)))
+        found = TextOverlapRule(ctx, step=0.5).check(clash)
+        self.assertTrue(found and found[0].code == "LINT-OVERLAP")
