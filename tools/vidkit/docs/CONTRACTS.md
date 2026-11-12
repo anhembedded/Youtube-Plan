@@ -178,7 +178,7 @@ Bốn ca "sẽ thêm" thuộc các task nêu trong ngoặc; tài liệu này ch�
 | :--- | :--- | :--- |
 | Hằng `W, H, FPS = 1080, 1920, 30` | `Composition` (mục 2) | Mặc định kênh giữ 1080 × 1920, 30 fps; không còn là hằng toàn cục |
 | `SAFE_L, SAFE_R, TITLE_CY, SUB_BOTTOM, FOCUS_Y` | `Theme` (`safe_left`, `safe_right`, `title_y`); `SUB_BOTTOM` và `FOCUS_Y` để `fx` và `qa` quyết (EPIC-009D, 009I) | Giữ giá trị 120, 960, 400; lớp chữ không chồng dải phụ đề |
-| `_PROT`, `_CTX`, `VIOLATIONS`, `ORIENT` (trạng thái chung) | `Ctx` (mục 3) và `Finding` ở `qa` | Khung không phụ thuộc thứ tự dựng (VK-01); lỗi hhậu quả của trạng thái chung đã gặp ở video 07 |
+| `_PROT`, `_CTX`, `VIOLATIONS`, `ORIENT` (trạng thái chung) | `Ctx` (mục 3) và `Finding` ở `qa` | Khung không phụ thuộc thứ tự dựng (VK-01); lỗi do trạng thái chung đã gặp ở video 07 |
 | `sys.exit('…')` trong thư viện | `VidkitError` có cách sửa (mục 4) | Thư viện không thoát tiến trình; chỉ `project` quyết mã thoát |
 | `FONTS` lấy từ biến môi trường | `FontSource` (mục 5.2) | Tìm font theo vị trí của mã, không theo thư mục làm việc (lỗi đã gặp trên Windows) |
 | `BG`, màu nền ảnh gán tay (`SW.bg`) | `Picture.backdrop` (mục 2) | Màu nền khung lấy theo ảnh (yêu cầu owner, VK-07) |
