@@ -56,7 +56,36 @@ Mỗi thuật ngữ có một cách viết (tiếng Anh) và một ngữ nghĩa 
 | **Epic** | Một nhóm các công việc lớn hướng tới một outcome đo lường được (EPIC-nnn). |
 | **Proposal** | Đề xuất bổ sung scope hoặc thay đổi quy trình cần owner phê duyệt (PRO-nnn). |
 
-## 4. Thuật ngữ đã ngừng sử dụng (Retired terms)
+## 4. Thuật ngữ bộ công cụ dựng video (vidkit)
+Bộ công cụ nằm ở [`tools/vidkit/`](../../tools/vidkit/docs/README.md) (D-067). Mỗi thuật ngữ giữ cách viết dưới đây trong mọi tài liệu của bộ công cụ.
+
+| Thuật ngữ | Ý nghĩa trong dự án |
+| :--- | :--- |
+| **vidkit** | Bộ công cụ Python dựng video dọc 1080 × 1920 của dự án (Pillow và ffmpeg), dùng được cho nhiều ngách (D-067). |
+| **Walking skeleton** | Lát cắt mỏng nhất chạy xuyên cả mười mô-đun (một lệnh dựng clip 2 giây từ một ảnh), dựng trước khi đào sâu từng mô-đun (D-071). |
+| **Mô-đun (module)** | Một trong mười gói của vidkit: `core`, `scene`, `fx`, `assets`, `audio`, `media`, `render`, `qa`, `niche`, `project` (SAD §4). Mỗi mô-đun có `contracts/`, `models/`, `impl/`. |
+| **Cổng (port)** | Lớp trừu tượng (`abc.ABC`) do mô-đun cần nó khai báo; bộ cài đặt (adapter) kế thừa nó (D-072, CONTRACTS §5). |
+| **Bộ cài đặt (adapter / implementation)** | Lớp cụ thể kế thừa một cổng, ví dụ `FfmpegEncoder` cài `Encoder`. Chỉ `project` được nhập các bộ cài đặt của `media`, `assets`, `audio`. |
+| **Gốc ghép nối (composition root)** | Nơi duy nhất nối các bộ cài đặt vào các mô-đun cần chúng: mô-đun `project` (D-069). |
+| **Tiêm phụ thuộc (dependency injection)** | Lớp nhận cộng tác viên qua hàm khởi tạo, không tạo hay tra cứu toàn cục (D-069). |
+| **Hợp đồng (contract)** | Mô tả một cổng hay kiểu dùng chung: chữ ký, tiền điều kiện, hậu điều kiện, bất biến, lỗi, đơn vị ([CONTRACTS](../../tools/vidkit/docs/CONTRACTS.md)). |
+| **Hợp đồng đích** | Hợp đồng đã chốt trong tài liệu nhưng mã chưa theo; task nêu bên cạnh làm cho mã khớp. |
+| **Lớp (layer)** | Một thứ vẽ được trong cảnh, có khoảng thời gian và siêu dữ liệu cho lint (`Layer`): ảnh, chữ, dòng nguồn, chuyển cảnh hay lớp bọc mã cũ. |
+| **Cảnh (scene)** | Khung hình như hàm thuần của thời gian (`Scene.frame(t, ctx)`); gồm các lớp xếp từ dưới lên, hay một chuỗi cảnh. |
+| **Khung (frame)** | Ảnh RGBA đục của Pillow, 1080 × 1920; khung `i` ứng với `t = i / fps`. |
+| **Thời gian video, thời gian cảnh** | Hai hệ thời gian, đơn vị giây: từ đầu video (mốc phụ đề, âm thanh) và từ đầu cảnh (`Scene.frame`, `Layer.span`); độ lệch giữa chúng là số khung nguyên (CONTRACTS §1.1). |
+| **Chuyển cảnh (transition)** | Cách trộn hai khung theo `u` từ 0 đến 1 (`Transition`); dùng trong một cảnh (`DissolveLayer`) hay giữa hai cảnh (`Join`). |
+| **Cắt cứng (hard cut)** | Nối hai cảnh không trộn (`Join` có 0 khung), như video 07 đang nối. |
+| **Lịch cảnh (schedule)** | Dãy `Slot` (khung bắt đầu, số khung) đổi từ biên cảnh theo giây thực (`Scheduler`). |
+| **Lớp mờ (opaque layer)** | Lớp bọc hàm cũ (`FnLayer`) mà siêu dữ liệu không đáng tin; kiểm chất lượng chỉ cảnh báo, không kết luận. |
+| **Camera** | Đường đi của vùng cắt trên ảnh nguồn theo thời gian, dùng chung cho mọi lớp cần thẳng hàng (VK-06, [core](../../tools/vidkit/docs/modules/core.md)). |
+| **Lint tĩnh** | Kiểm lỗi trên mô tả cảnh mà không dựng khung (đứng yên quá lâu, thiếu dòng nguồn, chồng chữ). |
+| **Ảnh vàng (golden frame)** | Khung đã lưu để so với khung dựng ra; đổi ảnh vàng cần lý do ghi cùng commit. |
+| **Bốn tầng test** | unit, module, integration, regression, mỗi tầng chứng minh một việc khác nhau (quy tắc mã §3). |
+| **Mã `VK-nn`** | Yêu cầu của bộ công cụ ([SPEC](../../tools/vidkit/docs/SPEC.md)). |
+| **Mốc M0 đến M5** | Các mốc cài đặt của vidkit (D-067, D-071); M0 là walking skeleton. |
+
+## 5. Thuật ngữ đã ngừng sử dụng (Retired terms)
 | Thuật ngữ | Ngày ngừng | Lý do | Thay thế bằng |
 | :--- | :--- | :--- | :--- |
 | **The owners** | 2026-11-02 | Chuyển từ dự án 2 người sang dự án 1 người (solo owner) theo quyết định D-001 | The owner |

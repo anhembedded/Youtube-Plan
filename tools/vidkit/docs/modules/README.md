@@ -1,0 +1,24 @@
+# vidkit — Mục lục thiết kế mô-đun
+
+Mỗi mô-đun một tệp, theo mẫu `.agents/templates/module-design.md`: hợp đồng, sơ đồ Mermaid, phụ thuộc, hành vi, lỗi, kế hoạch test, phủ yêu cầu, bảng chuyển từ mã cũ, điều còn mở, nhật ký rà soát. Quy ước chung ở [CONTRACTS](../CONTRACTS.md); thuật ngữ ở [Vocabulary §4](../../../../Docs/VOCABULARY/README.md#4-thuật-ngữ-bộ-công-cụ-dựng-video-vidkit). Thiết kế được cập nhật cùng mã (D-075).
+
+## At a glance
+- **Việc:** chỉ mục thiết kế mười mô-đun, phiên bản và trạng thái.
+- **Không làm:** chép nội dung thiết kế.
+- **Giới hạn:** thiết kế viết cùng lúc với mã nên có thể đi trước hoặc sau mã một chút; mục "đích" là hợp đồng chưa có mã.
+- **Xong khi:** đủ mười hàng, mỗi hàng có thiết kế đã qua rà soát cùng mã của nhóm task của nó.
+- **Chờ:** owner xem bộ thiết kế ở EPIC-009L.
+- **Tiếp theo:** thêm hàng khi mô-đun được thiết kế.
+
+| Mô-đun | Thiết kế | Phiên bản, trạng thái | Task |
+| :--- | :--- | :--- | :--- |
+| `core` | [core.md](core.md) | v0.3, hai lượt rà soát; mã skeleton có phần hiện có | EPIC-009B xong, EPIC-009N |
+| `scene` | [scene.md](scene.md) | v0.2, một lượt rà soát; mã skeleton có phần hiện có | EPIC-009C, EPIC-009O |
+| `fx` | chưa viết | skeleton có `FX-01` | EPIC-009P |
+| `assets` | chưa viết | skeleton có tìm phông, nạp ảnh | EPIC-009Q |
+| `audio` | chưa viết | skeleton có track im lặng | EPIC-009S |
+| `media` | chưa viết | skeleton có ffmpeg và ffprobe | EPIC-009O |
+| `render` | chưa viết | skeleton có dựng tuần tự | EPIC-009O |
+| `qa` | chưa viết | skeleton có lint nguồn và kiểm tệp | EPIC-009Q, EPIC-009T |
+| `niche` | chưa viết | skeleton có một tình huống mẫu | EPIC-009V |
+| `project` | chưa viết | skeleton có gốc ghép nối và CLI | EPIC-009U |

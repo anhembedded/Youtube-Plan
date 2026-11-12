@@ -54,7 +54,7 @@ Kiểu giá trị bất biến (dataclass đóng băng) khai báo ở `core/mode
 | :--- | :--- | :--- |
 | `Span(start, end)` | Kiểu giá trị ở `core/models`, `start < end` (vi phạm là `VidkitError` có cách sửa, vì mốc có thể từ phụ đề), đơn vị giây; có `duration`, `contains(t)` nửa mở; thay bộ đôi số thực `Layer.span` hiện nay | EPIC-009B (thiết kế: `modules/core.md`), 009N |
 | `Rect(x0, y0, x1, y1)` | Kiểu giá trị ở `core/models`, điểm ảnh số thực, `x1 >= x0`, `y1 >= y0`; có `intersects` chặt, `intersection`, `clip`; skeleton đã bỏ vì chưa dùng; `Layer.bounds(t, ctx)` trả `Rect` | EPIC-009B (thiết kế), 009N |
-| `Cue(start, end, text)` | Kiểu giá trị ở `core/models`: một câu có thời gian (giây, thời gian video), `start < end`; `audio` tạo từ SRT, `scene` và `niche` đọc (đóng một phần điều còn mở ở mục 11) | EPIC-009C (thiết kế: `modules/scene.md`), 009N |
+| `Cue(start, end, text)` | Kiểu giá trị ở `core/models`: một câu có thời gian (giây, thời gian video), `start < end`; `audio` tạo từ SRT, `niche` đọc (`scene` không dùng `Cue`: nó nhận biên cảnh là số thực) (đóng một phần điều còn mở ở mục 11) | EPIC-009C (thiết kế: `modules/scene.md`), 009N |
 | `Finding` | **Ở lại `qa`** (chỉ `qa` tạo, `project` đọc): `severity` ∈ {`error`, `warning`}, bước dựng dừng khi có `error`; `code` có tiền tố theo nguồn (`LINT-…`, `FACT-…`); `scene` là nhãn cảnh, `second` là thời gian cảnh; `file` cho lỗi về tệp | EPIC-009I |
 
 ## 3. Ngữ cảnh `Ctx`
@@ -117,8 +117,9 @@ Quy tắc:
 | `FontSource` | `core` | `load` | `assets.FileFontSource`; `FakeFontSource` | VK-18 |
 | `Reporter` | `core` | `info`, `warn` | `project.ConsoleReporter`; `RecordingReporter` | VK-42 |
 | `Layer` | `scene` | `kind`, `span`, `source`, `text`, `draw`, `active` | `fx.ImageLayer`, `TextLayer`, `SourceLineLayer`; `FakeLayer` | VK-01, VK-47 |
-| `Scene` | `scene` | `name`, `composition`, `layers`, `frame` | `LayeredScene`; đích: `SequentialScene` (thêm `parts`, `overlaps`) | VK-01, VK-10 |
-| `Transition`, `Scheduler` (đích) | `scene` | `blend`; `schedule` | `Crossfade`; `PerSceneRounding`, `CumulativeBoundary` | VK-11, VK-10 |
+| `Scene` | `scene` | `name`, `composition`, `layers`, `frame`; đích: `placed_layers` | `LayeredScene`; đích: `SequentialScene` | VK-01, VK-10 |
+| `Transition`, `Scheduler` (đích) | `scene` | `blend`; `schedule` | `Crossfade`, `DissolveLayer` dùng nó; `PerSceneRounding`, `CumulativeBoundary` | VK-11, VK-10 |
+| `FrameBlender` (đích) | `core` | `blend` | `PillowFrameBlender` | VK-11 |
 | `Motion` | `fx` | `scale_at` | `MicroPush` | VK-13 |
 | `Encoder` | `render` | `encode` | `media.FfmpegEncoder`; `RecordingEncoder` | VK-03 |
 | `SceneRenderer` | `render` | `frame`, `render` | `FrameSceneRenderer` | VK-02 |
@@ -155,10 +156,13 @@ Tiền điều kiện là điều bên gọi bảo đảm; hậu điều kiện 
 | `CameraFactory.build(keys, image_size, frame_size)` (đích) | `keys` sắp xếp; `image_size` đúng cỡ ảnh | một `Camera` | `VidkitError` khi khóa rỗng hay không sắp xếp |
 | `FontSource.load(size, bold)` | `size` điểm ảnh | cùng đối số cho cùng font | lớp con của `VidkitError` nêu tệp (`assets`: `FontNotFound` liệt kê mọi nơi đã tìm) |
 | `Reporter.info(msg)`, `warn(msg)` | — | không trả gì, không ném lỗi | — |
-| `Layer.kind`, `span`, `source`, `text` | — | `kind` ∈ {`image`, `text`, `source_line`, `legacy` (chỉ `FnLayer`)}; `span.start < span.end`; `source` rỗng khi `kind` không phải `image` (với lớp ảnh, `source` rỗng là một phát hiện lint `LINT-SOURCE-LINE`, không phải vi phạm hợp đồng); `text` rỗng khi `kind` là `image` | — |
+| `Layer.kind`, `span`, `source`, `text` | — | `kind` ∈ {`image`, `text`, `source_line`, `legacy` (chỉ `FnLayer`), `transition` (chỉ `DissolveLayer`)}; `span.start < span.end`; `source` rỗng khi `kind` không phải `image` (với lớp ảnh, `source` rỗng là một phát hiện lint `LINT-SOURCE-LINE`, không phải vi phạm hợp đồng); `text` rỗng khi `kind` là `image` | — |
 | `Layer.active(t)` | — | `span.start <= t < span.end` | — |
 | `Layer.draw(canvas, t, ctx)` | `canvas` đục, `t` trong `span` | vẽ xác định (cùng đầu vào cùng điểm ảnh), không đổi trạng thái dùng chung | — |
 | `Scene.name`, `composition` | — | nhãn cảnh dùng trong lỗi; `Composition` của cảnh | — |
+| `Scene.placed_layers()` (đích) | — | mọi lớp kèm độ lệch (khung nguyên) trong video; **nơi `qa` đọc** (`layers` của cảnh nối tiếp rỗng) | — |
+| `Transition.blend(frame_a, frame_b, u)` (đích) | `u` trong 0..1 (bên gọi kẹp); hai khung đục cùng cỡ | `blend(a, b, 0) = a`, `blend(a, b, 1) = b`; khung đục cùng cỡ | `ValueError` khi khác cỡ |
+| `Scheduler.schedule(boundaries, fps)` (đích) | `boundaries[0] = 0,0`, tăng chặt, giây thực | các `Slot` liền nhau, `frames >= 1` | `SceneError` |
 | `Scene.frame(t, ctx)` | — | khung RGBA đục cỡ `composition`; kết quả không phụ thuộc thứ tự gọi | — |
 | `Scene.layers` | — | từ dưới lên; lớp ảnh phủ cả khung phải đứng dưới cùng | — |
 | `Motion.scale_at(t)` | `t` giây từ đầu lớp | hệ số phóng; 1,0 là cỡ vừa khung | — |
@@ -191,6 +195,7 @@ Skeleton chỉ có `kind`, `span`, `source`, `text`, `draw`. Hợp đồng đíc
 | `bounds(t, ctx)` | `Rect` mà mực của lớp chiếm trên khung tại `t` (điểm ảnh), hoặc `None` khi lớp trống; có `ctx` để đo chữ qua `FontSource` và `TextRenderer` | lint chồng chữ và chữ tràn khung (VK-08) |
 | `known` | `bool`: siêu dữ liệu (`bounds`, `moving`, ...) đáng tin; `FnLayer` đặt `False`, lint đánh dấu "mờ" | phân biệt "trống" với "không biết" |
 | `moving` | `bool`: lớp có chuyển động theo `t`; chỉ có nghĩa khi `known` | lint đứng yên quá lâu (VK-15) |
+| `transitions` | `tuple[Span, ...]`: đoạn lớp đang trong chuyển cảnh hợp lệ | lint chuyển camera hợp lệ (AX-12) |
 | `min_luma` | `float` 0 đến 255 hoặc `None`: độ sáng thấp nhất lớp có thể cho ở khung đầu và cuối của nó | lint khung gần đen (VK-28) |
 | `protected_regions(t)` | danh sách `Rect` (tọa độ khung) mà chữ không được đè (vùng khuôn mặt, D-029); rỗng khi không có | lint "chữ trên vùng bảo vệ" (thay `protect`, `VIOLATIONS` của mã cũ) |
 | `plane` | chuỗi định danh mặt phẳng camera hoặc `None` | lint chuyển camera hợp lệ (AX-12, thay `orient`) |

@@ -1,6 +1,6 @@
 # EPIC-009 — Bộ công cụ dựng video `vidkit`: walking skeleton trước, rồi từng mô-đun
 
-- **Status:** 🟡 In progress (M0 skeleton xong: X, Y, Z; EPIC-009A và EPIC-009B xong; EPIC-009C đang làm)
+- **Status:** 🟡 In progress (M0 skeleton xong: X, Y, Z; EPIC-009A, B, C xong; EPIC-009N là việc kế tiếp)
 - **Origin:** Owner, chat 2026-11-11: *"phải xây một framework chỉnh chu luôn, có các module, các use case, tiện ích... vì sau này sẽ dùng nhiều, có thể cho các ngách khác"* (D-067); *"bạn tạo epic đã, chia từng task rồi mới làm, phải design từng module nha, các hợp đồng với từng module nữa"*; *"tui muốn build walking skeleton trước sau đó mới đi sau từng module"* (D-071)
 - **North star:** [SPEC](../../../tools/vidkit/docs/SPEC.md) (48 yêu cầu `VK-nn`, v0.3) và [SAD](../../../tools/vidkit/docs/SAD.md); quy tắc mã [vidkit-code-rules](../../../.agents/rules/vidkit-code-rules.md)
 - **Phases:** Charter: skipped — D-067 cùng SPEC đã nêu phạm vi và tiêu chí · Discover: skipped — SPEC §2 đã đối chiếu năm công cụ khác (SRC-333 đến SRC-337) · De-risk: skipped — không có tiền hay công cụ trả phí; các giả định (tốc độ, dung sai giữa hai hệ điều hành) được đo bằng task thường ở EPIC-009Y và EPIC-009R · Decisions: written (D-067 đến D-075)
@@ -37,7 +37,7 @@ Ba giai đoạn: **Skeleton (X, Y, Z)** trước hết; rồi **thiết kế** (
 | [EPIC-009Z](completed/EPIC-009Z_skeleton-demo.md) | Xem skeleton cùng owner và quyết định đi tiếp từng mô-đun | EPIC-009Y | 🟢 | ✅ Done (2026-11-12) |
 | [EPIC-009A](completed/EPIC-009A_contracts.md) | Hợp đồng chung của vidkit: kiểu dùng chung, mô hình thời gian, ngữ cảnh `ctx`, mô hình lỗi, quy ước cổng và sổ đăng ký | EPIC-009Z | 🟡 | ✅ Done (2026-11-12) |
 | [EPIC-009B](completed/EPIC-009B_design-core.md) | Thiết kế mô-đun `core`: hình học, camera, nội suy, ghép lớp, chữ | EPIC-009A | 🟡 | ✅ Done (2026-11-12) |
-| [EPIC-009C](incomplete/EPIC-009C_design-scene.md) | Thiết kế mô-đun `scene`: cảnh, lớp, cảnh lồng, chuyển cảnh, sổ đăng ký | EPIC-009A | 🟡 | 🟡 In progress |
+| [EPIC-009C](completed/EPIC-009C_design-scene.md) | Thiết kế mô-đun `scene`: cảnh, lớp, cảnh lồng, chuyển cảnh, sổ đăng ký | EPIC-009A | 🟡 | ✅ Done (2026-11-12) |
 | [EPIC-009D](cancelled/EPIC-009D_design-fx.md) | Thiết kế mô-đun `fx`: mười hiệu ứng FX-01 đến FX-10 và các chuyển cảnh | EPIC-009B, EPIC-009C | 🟡 | ❌ Cancelled (gộp, D-075) |
 | [EPIC-009E](cancelled/EPIC-009E_design-media.md) | Thiết kế mô-đun `media`: cổng gọi ffmpeg và ffprobe | EPIC-009A | 🟢 | ❌ Cancelled (gộp, D-075) |
 | [EPIC-009F](cancelled/EPIC-009F_design-assets.md) | Thiết kế mô-đun `assets`: font, ảnh, bản đồ, sổ tài nguyên | EPIC-009A | 🟡 | ❌ Cancelled (gộp, D-075) |
@@ -72,6 +72,7 @@ Ba giai đoạn: **Skeleton (X, Y, Z)** trước hết; rồi **thiết kế** (
 Giao diện đồ họa, tạo AI, đăng bài, thêm gói bên thứ ba và framework đồ họa khác (SPEC §5; mỗi cái là quyết định riêng của owner), C++ (D-067 §3 mục 5), việc chọn niche và làm video mới (thuộc EPIC-006).
 
 ## Notes (newest first)
+- **2026-11-12** — EPIC-009C xong: `modules/scene.md` v0.2; thêm Vocabulary §4 và mục lục tài liệu vidkit. Việc kế tiếp: EPIC-009N code `core` cùng thiết kế.
 - **2026-11-12** — Owner đổi cách làm (D-075, *"vừa code vừa vẽ design luôn"*): thiết kế và mã viết cùng lúc; hủy EPIC-009D đến K (gộp vào task cài đặt); EPIC-009L thành rà soát chéo sau mốc 1; mỗi thiết kế mô-đun có sơ đồ Mermaid.
 - **2026-11-12** — EPIC-009B xong: `modules/core.md` v0.3 sau hai lượt rà soát độc lập (không có lượt ba); CONTRACTS và D-074 cập nhật. Việc kế tiếp: EPIC-009C thiết kế `scene`.
 - **2026-11-12** — EPIC-009A xong: `CONTRACTS.md` v0.3 sau hai lượt rà soát độc lập (không có lượt ba), D-074. Việc kế tiếp: EPIC-009B thiết kế `core`.

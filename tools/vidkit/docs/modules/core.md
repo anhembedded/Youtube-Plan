@@ -53,6 +53,7 @@ Quy ước chung (tọa độ, alpha, thời gian) ở CONTRACTS §1. **Hiện c
 | `ImageSampler` | `sample(picture, crop, frame_size)` | trả ảnh RGBA **đục** cỡ `frame_size`; ảnh nguồn có alpha nhỏ hơn 255 được **trải lên màu nền** của `Picture` trước; vùng ngoài ảnh mang màu `backdrop`; **kết quả chỉ phụ thuộc `picture`, `crop`, `frame_size`, không phụ thuộc lịch sử gọi** (VK-01) | — |
 | `Camera` | `crop_at(t)`, `transform_at(t)` | cùng `Camera` và cùng `t` cho cùng kết quả cho mọi lớp dùng chung (VK-06); `transform_at` ánh xạ điểm ảnh ảnh thật lên điểm ảnh **của khung con mà sampler vẽ** (lớp khung con ghép thêm `Affine.translate(origin)` bằng `then`) | — |
 | `CameraFactory` | `build(keys, image_size, frame_size) -> Camera` | `keys` là `CameraKey` sắp xếp; `image_size` phải đúng cỡ ảnh của `Picture` mà sampler sẽ nhận | `VidkitError` khi khóa rỗng hay không sắp xếp |
+| `FrameBlender` | `blend(a, b, u)` | hai khung đục cùng cỡ; `u` trong 0..1; `blend(a, b, 0) = a`, `blend(a, b, 1) = b`; trả khung đục cùng cỡ (cho `scene.Crossfade`, VK-11) | `ValueError` khi khác cỡ |
 | `Registry[T]` | `register(name, factory, samples=())`, `get`, `names` | CONTRACTS §5.3 và §5.6 (cổng khai báo ở đây, cài đặt đầu tiên dùng ở EPIC-009C) | `VidkitError` |
 
 ### 2.3. Lớp cài đặt
@@ -69,7 +70,55 @@ Quy ước chung (tọa độ, alpha, thời gian) ở CONTRACTS §1. **Hiện c
 | `PlannedCameraFactory(planner, easing)` | `build` | `plan` từng `CameraKey` thành `CropKey`, dựng `FixedPointCropPath` rồi `ImageCamera`: việc dựng các lớp cụ thể này **là nhiệm vụ của nhà máy**; `planner` và `easing` được tiêm vào | như `CameraFactory` |
 | `ImageCamera(path: CropPath, image_size, frame_size)` | `crop_at`, `transform_at` | `crop_at` ủy cho `path`; `transform_at(t)` trả `Affine` tỉ lệ `frame/width` và dịch theo `Crop`; thuần theo `t` | — |
 | `PaddedLanczosSampler(max_cached)` | `sample` | lấy mẫu bằng `resize` LANCZOS với hộp số thực (chính xác dưới điểm ảnh); ảnh nguồn được trải lên màu nền rồi **đệm lề màu nền**; **lề là hàm thuần của yêu cầu** (bội số nhỏ nhất của 256 điểm ảnh đủ phủ vùng cắt), không phụ thuộc lịch sử gọi; nhìn rộng thì dùng bản thu nhỏ trước theo bội 2 (tối đa 8, ví dụ như `_show`) để còn ít nhất 1,5 điểm ảnh nguồn mỗi điểm ảnh ra; bộ nhớ đệm **riêng của thể hiện**, khóa theo (đối tượng `Picture` được giữ tham chiếu, lề, bội thu nhỏ) để một `id` tái dùng không trả điểm ảnh cũ; giới hạn `max_cached` mục, đuổi mục cũ nhất; **đuổi mục không đổi kết quả**, chỉ tốn thời gian dựng lại | — |
+| `PillowFrameBlender` | `blend` | trộn tuyến tính từng kênh (như `Image.blend` của mã cũ) | `ValueError` |
 | `DictRegistry` | cài đặt `Registry` | một `dict` riêng của thể hiện | `VidkitError` |
+
+### 2.4. Sơ đồ
+```mermaid
+classDiagram
+  class Transform { <<abstract>> }
+  class Canvas { <<abstract>> }
+  class TextRenderer { <<abstract>> }
+  class Easing { <<abstract>> }
+  class Interpolator { <<abstract>> }
+  class CropPlanner { <<abstract>> }
+  class CropPath { <<abstract>> }
+  class Camera { <<abstract>> }
+  class CameraFactory { <<abstract>> }
+  class ImageSampler { <<abstract>> }
+  class FrameBlender { <<abstract>> }
+  class Registry { <<abstract>> }
+  Transform <|-- Affine
+  Canvas <|-- PillowCanvas
+  TextRenderer <|-- PillowTextRenderer
+  Easing <|-- SmoothStep
+  Easing <|-- LinearEasing
+  Easing <|-- SpringEasing
+  Interpolator <|-- LinearInterpolator
+  CropPlanner <|-- FocusCropPlanner
+  CropPath <|-- FixedPointCropPath
+  Camera <|-- ImageCamera
+  CameraFactory <|-- PlannedCameraFactory
+  ImageSampler <|-- PaddedLanczosSampler
+  FrameBlender <|-- PillowFrameBlender
+  Registry <|-- DictRegistry
+  PlannedCameraFactory --> CropPlanner
+  PlannedCameraFactory --> Easing
+  PlannedCameraFactory ..> FixedPointCropPath : dựng
+  ImageCamera --> CropPath
+  FixedPointCropPath --> Easing
+```
+
+```mermaid
+flowchart LR
+  K["CameraKey (hộp nhìn)"] --> P["CropPlanner.plan: kẹp trong ảnh, tiêu điểm"]
+  P --> C["CropKey (vùng cắt đã kẹp)"]
+  C --> F["FixedPointCropPath: lia hoặc phóng quanh điểm cố định"]
+  F --> T["Camera.crop_at(t)"]
+  T --> S["ImageSampler.sample: lề màu nền, LANCZOS"]
+  S --> D["khung đục"]
+  T --> X["Camera.transform_at(t): Affine cho các lớp khác"]
+```
 
 ## 3. Phụ thuộc
 - **Nhập:** chỉ Pillow và thư viện chuẩn (`dataclasses`, `abc`, `math`, `typing`).

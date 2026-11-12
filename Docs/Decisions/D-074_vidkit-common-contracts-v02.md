@@ -22,7 +22,7 @@ SAD §4 và §5 là bản nháp trước khi có mã. Skeleton cho thấy vài c
 6. **`Finding` ở lại `qa`** (chỉ `qa` và `project` dùng).
 7. **`vidkit-manifest.json`** là tên manifest riêng cho tới khi `project` thay `build.py`.
 8. **Bổ sung từ thiết kế `core` (EPIC-009B):** `Transform.map_rect`, `Canvas.paste(image, origin)`, `TextRenderer` có `TextStyle`, `TextShadow`, `render_lines`, `wrap`, `measure`, `ink_bounds`; các cổng mới `Easing`, `Interpolator`, `CropPlanner`, `CropPath`, `Camera`, `CameraFactory`, `ImageSampler`; ảnh nền camera đi qua `ImageSampler` (lề màu nền, lề là hàm thuần của yêu cầu) thay vì `Affine.warp`.
-9. **Bổ sung từ thiết kế `scene` (EPIC-009C):** `Sequence` (là một `Scene`) có `parts` và `overlaps`, độ lệch bằng số khung nguyên; cổng `Transition` và `Scheduler` (hai cài đặt `PerSceneRounding` giữ phép làm tròn cũ cho VK-30 và `CumulativeBoundary` không trôi); loại lớp `legacy` cho `FnLayer`; kiểu `Cue` ở `core`.
+9. **Bổ sung từ thiết kế `scene` (EPIC-009C):** `SequentialScene` (một cài đặt của `Scene`, có `Join` và `placed_layers`), độ lệch bằng số khung nguyên; `DissolveLayer` cho chuyển cảnh trong một cảnh; cổng `Transition` và `Scheduler` (hai cài đặt `PerSceneRounding` giữ phép làm tròn cũ cho VK-30 và `CumulativeBoundary` không trôi); loại lớp `legacy` cho `FnLayer`; kiểu `Cue` ở `core`.
 
 Các điểm 8 và 9 là thay đổi phá vỡ cho `TextRenderer`, `Canvas`, `Layer` và `Scene`: bộ cài đặt hiện có được cập nhật cùng commit cài đặt ở EPIC-009N.
 
