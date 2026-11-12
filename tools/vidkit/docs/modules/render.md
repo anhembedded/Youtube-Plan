@@ -1,0 +1,107 @@
+# vidkit — Thiết kế mô-đun `render`
+
+**Trạng thái:** v0.1 (tài liệu sống theo D-075), viết cùng mã ở EPIC-009O nhóm 3; chưa qua rà soát độc lập (gộp với nhóm M, N, O, D-070). **Thuật ngữ:** [Vocabulary §4](../../../../Docs/VOCABULARY/README.md#4-thuật-ngữ-bộ-công-cụ-dựng-video-vidkit). **Kiến trúc:** [SAD](../SAD.md) §4. **Quy tắc mã:** `.agents/rules/vidkit-code-rules.md`. **Hợp đồng chung:** [CONTRACTS](../CONTRACTS.md).
+
+## At a glance
+- **Việc của mô-đun:** biến một cảnh (`Scene`) thành khung hình và thành tệp: dựng một khung, một đoạn khung, cả cảnh; báo tiến độ và thời gian từng khung; dựng song song nhiều tiến trình vì khung là hàm thuần của `t` (VK-01).
+- **Không làm:** chạy ffmpeg (`media` cài `Encoder`), chọn hồ sơ chất lượng, kiểm trần tệp (quy tắc kiểm định, D-076), quyết định có dựng song song hay không (`project`).
+- **Phụ thuộc:** `core` và `scene` qua gói gốc, thư viện chuẩn. Không nhập `media`; `media` nhập `render` để cài `Encoder` (D-072). Chỉ `project` ghép.
+- **Yêu cầu phục vụ:** VK-01, VK-02, VK-32, VK-42; theo D-072, D-073, D-076.
+- **Giới hạn:** không bộ nhớ đệm giữa các lần dựng; không dựng lại chỉ khung đổi; chia việc theo khoảng khung liền nhau, không theo cảnh.
+- **Xong khi:** mọi hợp đồng có test ở bốn tầng và tốc độ trên nội dung thật được đo (đã đo một cảnh đơn, xem 5.3); khung của video 07 khớp bản vàng qua `render` (VK-30, EPIC-009R).
+- **Chờ:** rà soát độc lập chung của M, N, O; owner xem ở EPIC-009L.
+- **Tiếp theo:** các test còn thiếu của `scene`, rà soát, đóng EPIC-009O.
+
+## 1. Trách nhiệm và ranh giới
+| Thuộc `render` | Không thuộc `render`, nhận bởi |
+| :--- | :--- |
+| `SceneRenderer`: `frame`, `frames`, `render` | Mã hóa ra tệp: `media` (`Encoder` do `render` khai báo) |
+| Tiến độ và thời gian từng khung qua `Reporter` và `Stopwatch` | In ra màn hình: `project` (`ConsoleReporter`) |
+| Dựng song song theo khoảng khung (`ParallelSceneRenderer`) | Số tiến trình: `project` quyết (cờ `--workers`) |
+| `RenderError` | Lỗi khác: mô-đun đó |
+
+## 2. Sơ đồ
+```mermaid
+classDiagram
+  class SceneRenderer { <<abstract>> frame(scene, i, ctx) frames(scene, ctx, first, count) render(scene, ctx, encoder, audio, out) }
+  class Encoder { <<abstract>> encode(frames, composition, audio, out) }
+  class Stopwatch { <<abstract>> seconds() }
+  SceneRenderer <|-- FrameSceneRenderer
+  FrameSceneRenderer <|-- ParallelSceneRenderer
+  Stopwatch <|-- MonotonicStopwatch
+  FrameSceneRenderer --> Stopwatch
+  FrameSceneRenderer --> Encoder
+```
+
+```mermaid
+flowchart LR
+  S["Scene.frame(t, ctx)"] --> R["_raw: byte RGB từng khung"]
+  P["ParallelSceneRenderer._raw: các tiến trình chia khoảng khung"] -. thay .-> R
+  R --> G["_reported: tiến độ, tốc độ, ms mỗi khung"]
+  G --> E["Encoder.encode (media)"]
+  E --> F["tệp"]
+```
+
+## 3. Hợp đồng công khai
+| Tên | Phương thức | Tiền và hậu điều kiện | Lỗi |
+| :--- | :--- | :--- | :--- |
+| `SceneRenderer` (cổng) | `frame(scene, i, ctx)` | khung `i` dựng riêng bằng đúng khung trong lần dựng đầy đủ (VK-01, VK-02) | `ValueError` khi `i` ngoài `0 <= i < frames` |
+| | `frames(scene, ctx, first, count)` | trình sinh `count` khung từ `first` (một đoạn giây, VK-02) | `ValueError` khi đoạn ra ngoài cảnh |
+| | `render(scene, ctx, encoder, audio, out)` | đưa mọi khung RGB theo thứ tự vào `encoder.encode`; báo tiến độ và thời gian từng khung (VK-32) | lỗi của `Encoder` giữ nguyên |
+| `Stopwatch` (cổng) | `seconds()` | số giây trên đồng hồ chỉ đi tới; chỉ hiệu hai lần đọc có nghĩa | — |
+| `FrameSceneRenderer(stopwatch, report_every=30)` | như `SceneRenderer` | tuần tự; cứ `report_every` khung một dòng "đã dựng/tổng, khung/giây"; dòng cuối "N khung trong X s, Y ms mỗi khung" | `ValueError` khi `report_every < 1` |
+| `ParallelSceneRenderer(stopwatch, workers, chunk=8, report_every=30)` | `render` | `workers` tiến trình, mỗi việc `chunk` khung liên tiếp; kết quả trả **đúng thứ tự**, **không quá `2 × workers` khoảng đang chờ** nên bộ nhớ có giới hạn với video bao dài; cảnh và `ctx` gửi một lần cho mỗi tiến trình | `RenderError` khi cảnh không gửi được (đóng gói `pickle` lỗi, ví dụ hàm lambda trong lớp, `FnLayer`); `ValueError` khi `workers` hay `chunk` dưới 1 |
+| `MonotonicStopwatch` | `seconds` | `time.perf_counter` | — |
+| `RenderError` | — | lớp con `VidkitError`, nêu cảnh và cách sửa | — |
+
+## 4. Phụ thuộc
+Nhập `core` (`Ctx`, `Frame`, `VidkitError`), `scene` (`Scene`) và thư viện chuẩn (`concurrent.futures`, `pickle`, `time`). Nhận `Stopwatch` qua hàm khởi tạo (không đọc đồng hồ hệ thống trong logic, quy tắc mã 2.5). `Encoder` do `project` đưa vào từng lần gọi `render`.
+
+## 5. Hành vi và thuật toán
+1. **Một khung và một đoạn (VK-02).** `frame` và `frames` gọi `Scene.frame(time_of(i))`, nên khung dựng riêng bằng khung trong cả video (VK-01).
+2. **Song song.** Khung là hàm thuần của `t` nên chia khoảng khung liền nhau cho các tiến trình mà không đổi kết quả (test so từng byte với bản tuần tự). Mỗi tiến trình nhận cảnh một lần qua `initializer`; trạng thái đó là thuộc tính của hàm làm việc, chỉ tồn tại trong tiến trình con, là chỗ duy nhất cần trạng thái sống lâu hơn một lần gọi. Cửa sổ `2 × workers` khoảng đang chờ giữ bộ nhớ có giới hạn (một khung 1080 × 1920 RGB là 6 MB).
+3. **Đo tốc độ trên nội dung thật (2026-11-12).** Máy 4 nhân, Linux, ffmpeg 6.1.1; cảnh đơn hiện vật: ảnh 3400 × 4800, một lớp ảnh có đẩy nhẹ, chữ tiêu đề, dòng nguồn; khung 1080 × 1920, 90 khung, hồ sơ `sample`: **tuần tự 274 ms mỗi khung (24,7 s), bốn tiến trình 88 ms mỗi khung (7,9 s), nhanh gấp 3,1 lần.** Ngoại suy tuyến tính (chưa đo): video 10 phút, 18.000 khung, ước chừng 82 phút tuần tự hay 26 phút với bốn tiến trình trên máy này. **Giới hạn của số đo:** một cảnh đơn giản, một máy, một lần chạy, ảnh nguồn lớn (lấy mẫu từ ảnh 3400 × 4800 mỗi khung có thể chiếm phần lớn thời gian, chưa tách); cảnh có nhiều lớp, hiệu ứng và chuyển cảnh sẽ chậm hơn; số của máy owner (Windows, `spawn`) chưa có. Việc làm nhanh hơn nữa (bộ nhớ đệm, ảnh thu nhỏ sẵn) là quyết định sau khi đo video 07 thật (EPIC-009R).
+4. **Windows.** Tiến trình con khởi động bằng `spawn`, nên cảnh phải đóng gói được và mã gọi phải nằm sau `if __name__ == "__main__"` (`project` đã làm vậy). Chưa chạy trên Windows.
+5. **Lỗi.** Cảnh không đóng gói được: `RenderError` nêu cảnh và cách sửa (một tiến trình, hay thay lambda bằng lớp). Lỗi trong tiến trình con nổi lên ở bên gọi qua `Future.result()`; các khoảng đang chờ bị hủy.
+
+## 6. Lỗi
+| Điều kiện | Lỗi | Nêu |
+| :--- | :--- | :--- |
+| Cảnh hay `ctx` không gửi được tới tiến trình con | `RenderError` | cảnh, cách sửa |
+| Khung hay đoạn ngoài cảnh, thiết đặt không hợp lệ | `ValueError` | lỗi lập trình |
+| Lỗi của `Encoder` hay của lớp trong cảnh | giữ nguyên | — |
+
+## 7. Kế hoạch test
+| Tầng | Ca kiểm | Yêu cầu |
+| :--- | :--- | :--- |
+| Module | `test_frame_alone_equals_frame_in_the_sequence`, `test_a_run_of_frames_has_the_asked_count_and_matches_the_full_render`, `test_frames_outside_the_scene_are_refused`, `test_two_renders_give_identical_frames` (đã có) | VK-01, VK-02, VK-12 |
+| Module | `test_progress_and_time_per_frame_are_reported` (đã có) | VK-32 |
+| Module | `test_parallel_render_gives_the_same_bytes_in_the_same_order_as_sequential`, `test_parallel_render_reports_progress_like_the_sequential_one`, `test_a_scene_that_cannot_be_pickled_is_a_render_error_with_a_fix`, `test_parallel_renderer_rejects_bad_settings` (đã có) | VK-01, VK-32, VK-42 |
+| Integration | `test_parallel_and_sequential_renders_give_clips_of_the_same_size_and_length` (đã có, ffmpeg thật) | VK-03, VK-32 |
+| Contract (VK-47) | `SceneRendererContract` cho hai cài đặt: **chưa có** (các ca trên chạy riêng cho từng cài đặt) | VK-47 |
+
+## 8. Phủ yêu cầu
+| Yêu cầu | Hợp đồng | Test |
+| :--- | :--- | :--- |
+| VK-01, VK-02 | `frame`, `frames` | `test_frame_alone_equals_frame_in_the_sequence`, `test_a_run_of_frames_has_the_asked_count_and_matches_the_full_render` |
+| VK-32 | `render`, `ParallelSceneRenderer`, `Stopwatch` | các ca ở mục 7; **hai mức chất lượng ở `media`** |
+| VK-42 | `RenderError` | `test_a_scene_that_cannot_be_pickled_is_a_render_error_with_a_fix` |
+
+## 9. Chuyển từ mã hiện nay
+| Mã hiện nay (`render_lib.py`) | Đích trong `render` | Giữ, tránh |
+| :--- | :--- | :--- |
+| `run`, `encode`, `nframes` | `FrameSceneRenderer.render` | đếm khung bằng `Composition.frames`; không `sys.exit` |
+| `jobs`, `_parallel`, biến môi trường `_RENDER_WORKER`, `_RENDER_QUALITY` | `ParallelSceneRenderer` | chia theo khoảng khung và trả đúng thứ tự; không dùng biến môi trường để truyền việc |
+| kiểm 50 MiB sau khi mã hóa | quy tắc kiểm định (`qa` hay gói ngách, D-076), không ở `render` | — |
+
+## 10. Điều còn mở
+| Câu hỏi | Quyết ở | Ghi chú |
+| :--- | :--- | :--- |
+| Tách thời gian lấy mẫu ảnh lớn khỏi phần còn lại của khung | EPIC-009R | cần đo trên video 07 |
+| Chạy song song trên Windows (`spawn`) | EPIC-009L | owner chạy lại |
+| Chia việc theo cảnh khi `SequentialScene` có `Join` | EPIC-009R | khung phần chồng cần cả hai cảnh (scene.md mục 10) |
+
+## 11. Nhật ký rà soát độc lập
+| Ngày | Người rà soát | Phát hiện | Kết luận |
+| :--- | :--- | :--- | :--- |
+| — | chưa có | — | gộp với rà soát chung của M, N, O (D-070) |

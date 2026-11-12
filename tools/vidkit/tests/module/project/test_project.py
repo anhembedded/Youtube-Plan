@@ -3,7 +3,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from tests.fakes.doubles import FACTS_OK, FakeImageSource, FixedClock, FixedProbe, RecordingEncoder, RecordingReporter, make_ctx, make_picture
+from tests.fakes.doubles import FACTS_OK, FakeImageSource, FakeStopwatch, FixedClock, FixedProbe, RecordingEncoder, RecordingReporter, make_ctx, make_picture
 from vidkit.audio import WaveTrackWriter
 from vidkit.core import MediaFacts
 from vidkit.core import Composition, PillowTextRenderer
@@ -27,7 +27,7 @@ class TestProject(unittest.TestCase):
     def _builder(self, enc, ctx, facts=MediaFacts(270, 480, 30.0, 2.0, 1, 1)):
         probe = FixedProbe(facts)
         return StandardClipBuilder(Dependencies(ctx, FakeImageSource(make_picture()), SingleObjectUseCase(), RuleLinter((SourceLineRule(),)),
-                                                FrameSceneRenderer(), enc, WaveTrackWriter(), ProbeFactsChecker(probe), probe,
+                                                FrameSceneRenderer(FakeStopwatch()), enc, WaveTrackWriter(), ProbeFactsChecker(probe), probe,
                                                 JsonManifestWriter(FixedClock())))
 
     def test_build_prints_one_check_line(self):

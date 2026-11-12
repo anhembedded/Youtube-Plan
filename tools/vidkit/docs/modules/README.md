@@ -18,7 +18,7 @@ Mỗi mô-đun một tệp, theo mẫu `.agents/templates/module-design.md`: h�
 | `assets` | chưa viết | skeleton có tìm phông, nạp ảnh | EPIC-009Q |
 | `audio` | chưa viết | skeleton có track im lặng | EPIC-009S |
 | `media` | [media.md](media.md) | v0.1, chưa rà soát độc lập; hồ sơ chất lượng và bộ dựng lệnh đã cài | EPIC-009O |
-| `render` | chưa viết | skeleton có dựng tuần tự | EPIC-009O |
+| `render` | [render.md](render.md) | v0.1, chưa rà soát độc lập; dựng khung, đoạn, song song, tiến độ | EPIC-009O |
 | `qa` | chưa viết | skeleton có lint nguồn và kiểm tệp | EPIC-009Q, EPIC-009T |
 | `niche` | chưa viết | skeleton có một tình huống mẫu | EPIC-009V |
 | `project` | chưa viết | skeleton có gốc ghép nối và CLI | EPIC-009U |

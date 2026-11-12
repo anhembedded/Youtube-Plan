@@ -122,7 +122,8 @@ Quy tắc:
 | `FrameBlender` (đích) | `core` | `blend` | `PillowFrameBlender` | VK-11 |
 | `Motion` | `fx` | `scale_at` | `MicroPush` | VK-13 |
 | `Encoder` | `render` | `encode` | `media.FfmpegEncoder`; `RecordingEncoder` | VK-03 |
-| `SceneRenderer` | `render` | `frame`, `render` | `FrameSceneRenderer` | VK-02 |
+| `SceneRenderer` | `render` | `frame`, `frames`, `render` | `FrameSceneRenderer`, `ParallelSceneRenderer` | VK-02, VK-32 |
+| `Stopwatch` | `render` | `seconds` | `MonotonicStopwatch`; `FakeStopwatch` | VK-32 |
 | `MediaProbe` | `qa` | `facts` | `media.FfprobeProbe`, `FfmpegInfoProbe`, `FallbackProbe`; `FixedProbe` | VK-51 |
 | `LintRule`, `Linter`, `FactsChecker` | `qa` | `code`/`check`, `run`, `check` | `SourceLineRule`, `RuleLinter`, `ProbeFactsChecker` | VK-16, VK-28 |
 | `ImageSource` | `niche` | `load` | `assets.ImageStore`; `FakeImageSource` | VK-07, VK-19 |
@@ -168,7 +169,8 @@ Tiền điều kiện là điều bên gọi bảo đảm; hậu điều kiện 
 | `Motion.scale_at(t)` | `t` giây từ đầu lớp | hệ số phóng; 1,0 là cỡ vừa khung | — |
 | `Encoder.encode(frames, composition, audio, out)` | `frames` sinh RGB24 `rộng × cao × 3` byte mỗi khung; `audio` là `Path` hoặc `None` | ghi `out` H.264, yuv420p, BT.709 dải tv; một luồng hình và, khi có `audio`, một luồng tiếng AAC (cắt theo cái ngắn hơn); không có `audio` thì không có luồng tiếng | lớp con của `VidkitError`; khi lỗi không để tệp dở (xóa khi nguồn khung lỗi hoặc ffmpeg trả mã khác 0; trường hợp ffmpeg không tạo tệp thì không có gì để xóa, và test chỉ kiểm kết quả "không còn tệp"); lỗi của nguồn khung được ném lại nguyên |
 | `SceneRenderer.frame(scene, i, ctx)` | `0 <= i < composition.frames` | bằng `scene.frame(time_of(i))` | — |
-| `SceneRenderer.render(scene, ctx, encoder, audio, out)` | — | gọi `encoder.encode` một lần với mọi khung đã làm phẳng; báo một dòng qua `ctx.reporter.info` | lỗi của `Encoder` |
+| `SceneRenderer.frames(scene, ctx, first, count)` | `0 <= first`, `first + count <= composition.frames` | trình sinh `count` khung từ `first` | `ValueError` |
+| `SceneRenderer.render(scene, ctx, encoder, audio, out)` | — | gọi `encoder.encode` một lần với mọi khung đã làm phẳng; báo tiến độ và thời gian từng khung qua `ctx.reporter.info` (VK-32) | lỗi của `Encoder`; `RenderError` khi dựng song song mà cảnh không gửi được |
 | `MediaProbe.facts(path)` | — | `MediaFacts` đo từ tệp | lớp con của `VidkitError` nêu tệp; riêng lỗi "thiếu công cụ" phải là `ToolNotFound` của `media` để `FallbackProbe` bắt được (cổng này khai báo ở `qa`, `FallbackProbe` ở `media`) |
 | `LintRule.code` | — | mã quy tắc, có tiền tố `LINT-` | — |
 | `LintRule.check(scene)` | — | danh sách `Finding`, không dựng khung (được đo chữ qua `ctx`, xem 5.4) | — |

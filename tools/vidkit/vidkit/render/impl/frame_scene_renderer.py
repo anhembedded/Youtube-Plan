@@ -1,32 +1,61 @@
 """Sequential rendering of one scene."""
 from __future__ import annotations
 
+from collections.abc import Iterator
 from pathlib import Path
-from typing import Iterator
 
 from vidkit.core import Ctx, Frame
 from vidkit.scene import Scene
 
 from ..contracts.encoder import Encoder
 from ..contracts.scene_renderer import SceneRenderer
+from ..contracts.stopwatch import Stopwatch
 
 __all__ = ["FrameSceneRenderer"]
 
 
 class FrameSceneRenderer(SceneRenderer):
-    """Renders frame by frame; each frame comes from `Scene.frame` alone, so order never matters (VK-01).
+    """Renders frame by frame; each frame comes from `Scene.frame` alone, so order never matters (VK-01). A progress line is sent every
+    `report_every` frames with the rate, and a last line gives the time per frame (VK-32).
 
-    >>> sorted(FrameSceneRenderer.__abstractmethods__)
-    []
+    >>> from vidkit.render import MonotonicStopwatch
+    >>> FrameSceneRenderer(MonotonicStopwatch()).frame.__name__
+    'frame'
     """
 
+    def __init__(self, stopwatch: Stopwatch, report_every: int = 30) -> None:
+        if report_every < 1:
+            raise ValueError("report_every must be at least 1")
+        self._watch, self._every = stopwatch, report_every
+
+    def _check(self, scene: Scene, first: int, count: int) -> None:
+        n = scene.composition.frames
+        if first < 0 or count < 0 or first + count > n:
+            raise ValueError(f"frames {first}..{first + count - 1} are outside the scene ({n} frames)")
+
     def frame(self, scene: Scene, i: int, ctx: Ctx) -> Frame:
+        self._check(scene, i, 1)
         return scene.frame(scene.composition.time_of(i), ctx)
 
-    def _frames(self, scene: Scene, ctx: Ctx) -> Iterator[bytes]:
-        for i in range(scene.composition.frames):
-            yield self.frame(scene, i, ctx).convert("RGB").tobytes()
+    def frames(self, scene: Scene, ctx: Ctx, first: int, count: int) -> Iterator[Frame]:
+        self._check(scene, first, count)
+        for i in range(first, first + count):
+            yield scene.frame(scene.composition.time_of(i), ctx)
+
+    def _raw(self, scene: Scene, ctx: Ctx) -> Iterator[bytes]:
+        """RGB bytes of every frame in order; a parallel renderer replaces this."""
+        for frame in self.frames(scene, ctx, 0, scene.composition.frames):
+            yield frame.convert("RGB").tobytes()
+
+    def _reported(self, scene: Scene, ctx: Ctx) -> Iterator[bytes]:
+        total, start = scene.composition.frames, self._watch.seconds()
+        for done, raw in enumerate(self._raw(scene, ctx), 1):
+            yield raw
+            if done % self._every == 0 and done < total:
+                ctx.reporter.info(f"{scene.name}: {done}/{total} frames, {done / max(self._watch.seconds() - start, 1e-9):.1f} frames/s")
+        elapsed = self._watch.seconds() - start
+        ctx.reporter.info(f"{scene.name}: {total} frames in {elapsed:.1f} s, {elapsed / total * 1000:.0f} ms per frame")
 
     def render(self, scene: Scene, ctx: Ctx, encoder: Encoder, audio: Path | None, out: Path) -> None:
         ctx.reporter.info(f"{scene.name}: rendering {scene.composition.frames} frames")
-        encoder.encode(self._frames(scene, ctx), scene.composition, audio, out)
+        encoder.encode(self._reported(scene, ctx), scene.composition, audio, out)

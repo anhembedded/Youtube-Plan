@@ -10,7 +10,7 @@ from vidkit.core import PillowTextRenderer
 from vidkit.niche import ImageSource
 from vidkit.project import Clock
 from vidkit.qa import MediaProbe
-from vidkit.render import Encoder
+from vidkit.render import Encoder, Stopwatch
 from vidkit.scene import Layer
 
 
@@ -63,6 +63,17 @@ class FakeImageSource(ImageSource):
 
     def load(self, path):
         return self._picture
+
+
+class FakeStopwatch(Stopwatch):
+    """Advances by `step` seconds at every reading, so elapsed times are known."""
+
+    def __init__(self, step=0.5):
+        self._t, self._step = 0.0, step
+
+    def seconds(self):
+        self._t += self._step
+        return self._t
 
 
 class FakeLayer(Layer):
