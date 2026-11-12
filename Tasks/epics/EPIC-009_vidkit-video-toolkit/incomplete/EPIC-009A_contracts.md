@@ -1,6 +1,6 @@
 # EPIC-009A — Hợp đồng chung của vidkit: kiểu dùng chung, mô hình thời gian, ngữ cảnh `ctx`, mô hình lỗi, quy ước cổng và sổ đăng ký
 
-**Status:** 🔵 Backlog
+**Status:** 🟡 In progress
 **Source:** Owner, chat 2026-11-11: *"bạn tạo epic đã, chia từng task rồi mới làm, phải design từng module nha, các hợp đồng với từng module nữa"*
 **Risk:** 🟡 — thiết kế sai làm lệch mọi mô-đun dùng nó
 **Size:** M — một tài liệu thiết kế có hợp đồng và kế hoạch test
@@ -33,8 +33,8 @@ Mọi mô-đun nhắc cùng một vài khái niệm (khung, thời gian, ngữ c
 - [ ] 4. Chốt cây lỗi `VidkitError`: mỗi lỗi mang tệp, cảnh, giây, cách sửa (VK-42), và danh sách lỗi gốc cho từng mô-đun.
 - [ ] 5. Chốt quy ước cổng và sổ đăng ký: đặt tên, nơi khai báo, đăng ký tường minh, bộ test hợp đồng cho mỗi cổng (VK-47); bảng chỉ mục mọi cổng và mô-đun khai báo nó.
 - [ ] 6. Chốt phiên bản giản đồ cho manifest và hồ sơ ngách, và quy tắc thay đổi phá vỡ.
-- [ ] 7. Tệp `tools/vidkit/docs/CONTRACTS.md` theo mẫu `.agents/templates/module-design.md`, đủ chín mục, không còn ngoặc chưa điền.
-- [ ] 8. Mỗi kiểu, cổng `Protocol`, lớp và hàm công khai có ký hiệu, tiền điều kiện, hậu điều kiện, bất biến, lỗi ném ra và đơn vị (hợp đồng, không có thân hàm).
+- [ ] 7. Tệp `tools/vidkit/docs/CONTRACTS.md` có các mục: quy ước, kiểu dùng chung, `Ctx`, cây lỗi, cổng và sổ đăng ký, giản đồ, quy tắc đổi hợp đồng, kế hoạch test, phủ yêu cầu, chuyển từ mã hiện nay, điều còn mở (mẫu `module-design.md` thích nghi cho tài liệu chung), không còn ngoặc chưa điền.
+- [ ] 8. Mỗi kiểu, lớp trừu tượng, lớp và hàm công khai có ký hiệu, tiền điều kiện, hậu điều kiện, bất biến, lỗi ném ra và đơn vị (hợp đồng, không có thân hàm).
 - [ ] 9. Mỗi yêu cầu VK-01, VK-03, VK-04, VK-05, VK-42, VK-44 được ánh xạ tới một mục hợp đồng và một ca kiểm có tên ở bảng phủ yêu cầu (quy tắc mã §3 mục 3, VK-46).
 - [ ] 10. Kế hoạch test nêu ca kiểm cho cả bốn tầng (unit, module, integration, regression) và các đối tượng giả cần dùng, hoặc ghi rõ tầng nào không áp dụng và vì sao (VK-45).
 - [ ] 11. Bảng chuyển từ mã hiện nay nêu hàm nguồn trong `render_lib.py`, `segments.py` hay script cũ, hành vi phải giữ và lỗi cần tránh.
@@ -54,3 +54,6 @@ Viết theo mẫu `.agents/templates/module-design.md`, dựa trên mã hiện n
 
 ## 6. Verification
 Mỗi tiêu chí ở mục 3 được kiểm bằng cách đọc tài liệu đối chiếu SPEC (và chạy `check_docs.py`). Chưa làm: Not done.
+
+## Resume
+Bắt đầu 2026-11-12. Đã có: SKELETON §2 (kiểu dùng chung tối thiểu), mã skeleton chạy được và các điều nó lộ ra. Việc kế tiếp: viết `tools/vidkit/docs/CONTRACTS.md` (quy ước, kiểu dùng chung, `ctx`, cây lỗi, cổng và sổ đăng ký, giản đồ), rà soát độc lập (D-070), đóng.
