@@ -12,15 +12,20 @@ __all__ = ["ProjectChecker", "ProjectLoader"]
 
 
 class ProjectLoader(ABC):
-    """Reads the project file of a video folder.
+    """Reads the project file of a project folder.
 
     >>> sorted(ProjectLoader.__abstractmethods__)
-    ['load']
+    ['find', 'load']
     """
 
     @abstractmethod
-    def load(self, video_folder: Path) -> VideoProject:
-        """The project of the video in `video_folder`; `VidkitError` (naming the file and the field) when the file is missing or wrong."""
+    def load(self, project_folder: Path) -> VideoProject:
+        """The project in `project_folder` (the folder that holds `project.json`); `VidkitError` (naming the file and the field) when the file is missing,
+        wrong, or its `id` does not start the folder name."""
+
+    @abstractmethod
+    def find(self, video_folder: Path) -> list[Path]:
+        """The project folders of a video, sorted by ID: the `VP-*` folders of its `produce` folder that hold a `project.json`."""
 
 
 class ProjectChecker(ABC):

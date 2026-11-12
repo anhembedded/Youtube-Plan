@@ -10,18 +10,20 @@ from vidkit.project import FileProjectChecker, JsonProjectLoader, main
 SCRIPT = "## 7. Asset register\n| VA-01 | `images/VA-01_a.jpg` | Museum | Public Domain |\n"
 
 
-def make(tmp: Path, project=None, files=("script.md", "voice.mp3", "subs.srt", "images/VA-01_a.jpg", "sounds/x.mp3")) -> Path:
+def make(tmp: Path, project=None, files=("script.md", "voice.mp3", "subs.srt", "images/VA-01_a.jpg", "sounds/x.mp3"), folder="VP-001_en") -> Path:
+    """A video folder with its inputs and one project folder `produce/<folder>/`; returns the project folder."""
     video = tmp / "video"
     for f in files:
         (video / f).parent.mkdir(parents=True, exist_ok=True)
         (video / f).write_text(SCRIPT if f == "script.md" else "x", encoding="utf-8")
-    base = {"schema": 1, "name": "v", "niche": "N", "lang": "en", "composition": {"width": 1080, "height": 1920, "fps": 30},
-            "inputs": {"script": "../script.md", "voice": "../voice.mp3", "subtitles": "../subs.srt", "images": "../images", "sounds": "repo:shared/sounds"},
-            "output": "../build/vidkit"}
-    (video / "vidkit").mkdir(exist_ok=True)
-    (video / "vidkit" / "project.json").write_text(json.dumps(project or base), encoding="utf-8")
+    base = {"schema": 1, "id": "VP-001", "name": "v", "niche": "N", "lang": "en", "composition": {"width": 1080, "height": 1920, "fps": 30},
+            "inputs": {"script": "../../script.md", "voice": "../../voice.mp3", "subtitles": "../../subs.srt", "images": "../../images", "sounds": "repo:shared/sounds"},
+            "output": "build"}
+    project_folder = video / "produce" / folder
+    project_folder.mkdir(parents=True, exist_ok=True)
+    (project_folder / "project.json").write_text(json.dumps(project or base), encoding="utf-8")
     (tmp / "shared" / "sounds").mkdir(parents=True, exist_ok=True)
-    return video
+    return project_folder
 
 
 class TestLoader(unittest.TestCase):
@@ -30,8 +32,8 @@ class TestLoader(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             video = make(Path(tmp))
             p = JsonProjectLoader(Path(tmp)).load(video)
-            self.assertEqual((p.script, p.sounds, p.output), ((video / "script.md").resolve(), Path(tmp) / "shared/sounds", (video / "build/vidkit").resolve()))
-            self.assertEqual((p.width, p.height, p.fps, p.lang, p.legacy_segments, p.register), (1080, 1920, 30, "en", None, None))
+            self.assertEqual((p.script, p.sounds, p.output), ((video.parents[1] / "script.md").resolve(), Path(tmp) / "shared/sounds", (video / "build").resolve()))
+            self.assertEqual((p.id, p.width, p.height, p.fps, p.lang, p.legacy_segments, p.register), ("VP-001", 1080, 1920, 30, "en", None, None))
 
     def test_a_missing_or_incomplete_project_file_is_an_error_naming_the_file_and_the_field(self):
         """A video with no project, invalid JSON, or a missing field gives a VidkitError that names the file and says what to add."""
@@ -39,11 +41,11 @@ class TestLoader(unittest.TestCase):
             with self.assertRaises(VidkitError) as cm:
                 JsonProjectLoader(Path(tmp)).load(Path(tmp) / "none")
             self.assertIn("project.json", str(cm.exception))
-            video = make(Path(tmp), project={"schema": 1, "name": "v"})
+            video = make(Path(tmp), project={"schema": 1, "id": "VP-001", "name": "v"})
             with self.assertRaises(VidkitError) as cm:
                 JsonProjectLoader(Path(tmp)).load(video)
             self.assertIn("`niche`", str(cm.exception))
-            (video / "vidkit" / "project.json").write_text("{not json", encoding="utf-8")
+            (video / "project.json").write_text("{not json", encoding="utf-8")
             with self.assertRaises(VidkitError):
                 JsonProjectLoader(Path(tmp)).load(video)
 
@@ -68,10 +70,10 @@ class TestChecker(unittest.TestCase):
         """A translation shares its pictures with the original: `register` points at the original script and the check passes."""
         with tempfile.TemporaryDirectory() as tmp:
             video = make(Path(tmp))
-            (video / "other.md").write_text("no register here", encoding="utf-8")
-            data = json.loads((video / "vidkit" / "project.json").read_text())
-            data["inputs"].update(script="../other.md", register="../script.md")
-            (video / "vidkit" / "project.json").write_text(json.dumps(data), encoding="utf-8")
+            (video.parents[1] / "other.md").write_text("no register here", encoding="utf-8")
+            data = json.loads((video / "project.json").read_text())
+            data["inputs"].update(script="../../other.md", register="../../script.md")
+            (video / "project.json").write_text(json.dumps(data), encoding="utf-8")
             self.assertEqual(self.check(Path(tmp), video), [])
 
     def test_the_video_check_command_returns_the_exit_code(self):
@@ -80,6 +82,31 @@ class TestChecker(unittest.TestCase):
             video = make(Path(tmp))
             (Path(tmp) / ".git").mkdir()
             self.assertEqual(main(["video-check", str(video), "--repo", tmp]), 0)
-            (video / "voice.mp3").unlink()
+            (video.parents[1] / "voice.mp3").unlink()
             self.assertEqual(main(["video-check", str(video), "--repo", tmp]), 1)
+            self.assertEqual(main(["video-check", str(video.parents[1]), "--repo", tmp]), 1)       # the video folder: its projects are all checked
             self.assertEqual(main(["video-check", str(Path(tmp) / "nowhere"), "--repo", tmp]), 1)
+
+
+class TestNumberedProjects(unittest.TestCase):
+    def test_the_id_must_look_like_vp_nnn_and_start_the_folder_name(self):
+        """VK-52, D-080: a folder name that does not start with the project's id, or an id that is not VP-nnn, is an error that names the file."""
+        with tempfile.TemporaryDirectory() as tmp:
+            wrong_folder = make(Path(tmp), folder="VP-009_en")
+            with self.assertRaises(VidkitError) as cm:
+                JsonProjectLoader(Path(tmp)).load(wrong_folder)
+            self.assertIn("start the folder name", str(cm.exception))
+            bad_id = make(Path(tmp), folder="X-1_en", project={"schema": 1, "id": "X-1", "name": "v", "niche": "N", "lang": "en",
+                                                               "composition": {"width": 2, "height": 2, "fps": 1}, "inputs": {}, "output": "b"})
+            with self.assertRaises(VidkitError):
+                JsonProjectLoader(Path(tmp)).load(bad_id)
+
+    def test_a_video_folder_lists_its_projects_in_id_order(self):
+        """VK-52: `find` returns the `VP-*` folders of `produce`, sorted; a folder without project.json and a file are not projects."""
+        with tempfile.TemporaryDirectory() as tmp:
+            first = make(Path(tmp), folder="VP-002_vi")
+            make(Path(tmp), folder="VP-001_en")
+            (first.parent / "VP-003_draft").mkdir()
+            (first.parent / "notes.md").write_text("x", encoding="utf-8")
+            found = JsonProjectLoader(Path(tmp)).find(first.parents[1])
+        self.assertEqual([f.name for f in found], ["VP-001_en", "VP-002_vi"])

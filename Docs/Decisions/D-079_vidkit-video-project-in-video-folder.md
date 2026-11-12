@@ -2,7 +2,7 @@
 
 **Scope:** EPIC-009 (EPIC-009R trở đi), mỗi thư mục video trong `Docs/Niches/<ngách>/Videos/`
 **Date:** 2026-11-12
-**Status:** Accepted
+**Status:** Accepted; vị trí thay bởi [D-080](D-080_vidkit-produce-folder-and-project-ids.md) (thư mục `produce/VP-nnn_<tên>/`)
 **Decided by:** Owner, chat 2026-11-12: *"giờ tạo video project trong dir của video đó luôn đi cho dễ kiểm soát"*
 
 | Label | Meaning |

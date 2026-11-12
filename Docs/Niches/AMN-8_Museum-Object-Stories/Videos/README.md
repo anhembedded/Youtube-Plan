@@ -1,0 +1,19 @@
+# AMN-8 — Videos và dự án video
+
+**Thuật ngữ:** [Vocabulary §4](../../../VOCABULARY/README.md#4-thuật-ngữ-bộ-công-cụ-dựng-video-vidkit). **Quyết định:** [D-080](../../../Decisions/D-080_vidkit-produce-folder-and-project-ids.md).
+
+## At a glance
+- **Việc:** mục lục các video của ngách AMN-8 và các dự án dựng (video project) của chúng; mỗi dự án có mã `VP-nnn` vĩnh viễn, không dùng lại, một dãy số chung cho cả repo.
+- **Không làm:** chép nội dung kịch bản hay kết quả (nằm trong thư mục từng video).
+- **Giới hạn:** chỉ video 07 đã có dự án vidkit; test `test_project_ids_are_unique_in_the_whole_repo_start_their_folder_and_are_listed_in_the_niche_index` bắt dự án thiếu mã, trùng mã hay chưa vào mục lục này.
+- **Xong khi:** mọi dự án của ngách có hàng ở bảng dưới.
+- **Chờ:** chuyển các video khác sang vidkit (EPIC-009W và sau đó).
+- **Tiếp theo:** số tiếp theo là `VP-003`.
+
+## 1. Dự án video
+Thư mục `produce/` nằm trong thư mục của mỗi video; mỗi dự án là một thư mục con `produce/VP-nnn_<tên>/` có `project.json` và `README.md` (tiến độ chuyển cảnh). Một video có nhiều dự án khi có nhiều bản (ngôn ngữ, bản thử).
+
+| ID | Video | Bản | Thư mục dự án | Trạng thái |
+| :--- | :--- | :--- | :--- | :--- |
+| VP-001 | `dong-son-short-sword-2026` (video 07) | tiếng Anh | [`dong-son-short-sword-2026/produce/VP-001_en/`](dong-son-short-sword-2026/produce/VP-001_en/README.md) | khai báo đầy đủ, chưa chuyển cảnh (EPIC-009R) |
+| VP-002 | `dong-son-short-sword-2026` (video 07) | tiếng Việt | [`dong-son-short-sword-2026/produce/VP-002_vi/`](dong-son-short-sword-2026/produce/VP-002_vi/project.json) | khai báo đầy đủ, chưa chuyển cảnh (EPIC-009R) |

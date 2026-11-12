@@ -1,4 +1,4 @@
-"""The description of one video's vidkit project."""
+"""The description of one video project (a numbered build of one video in one language)."""
 from __future__ import annotations
 
 from dataclasses import dataclass
@@ -9,14 +9,15 @@ __all__ = ["VideoProject"]
 
 @dataclass(frozen=True)
 class VideoProject:
-    """Everything one video is built from, as absolute paths and plain values: its script (with the asset register), the voice and subtitle files, the folders
+    """`id` is its permanent number (`VP-001`), also the start of its folder name. Everything the video is built from, as absolute paths and plain values: its script (with the asset register), the voice and subtitle files, the folders
     of pictures and sound effects, an optional old scene definition still being ported, and where the build goes. `register` is the file that holds the asset register when it is not the
     script (a translation shares its pictures with the original); `None` means the script. Nothing here names a niche's habits.
 
-    >>> p = VideoProject("v", "AMN-8", "en", 1080, 1920, 30, Path("/r/vidkit"), Path("/r/s.md"), Path("/r/v.mp3"), Path("/r/s.srt"), Path("/r/img"), Path("/r/sfx"), None, Path("/r/out"))
-    >>> (p.name, p.fps)
-    ('v', 30)
+    >>> p = VideoProject("VP-001", "v", "AMN-8", "en", 1080, 1920, 30, Path("/r/vidkit"), Path("/r/s.md"), Path("/r/v.mp3"), Path("/r/s.srt"), Path("/r/img"), Path("/r/sfx"), None, Path("/r/out"))
+    >>> (p.id, p.name, p.fps)
+    ('VP-001', 'v', 30)
     """
+    id: str
     name: str
     niche: str
     lang: str

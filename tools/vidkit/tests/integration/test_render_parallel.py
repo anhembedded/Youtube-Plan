@@ -139,10 +139,25 @@ class TestRealAssetRegister(unittest.TestCase):
 
 
 class TestRealVideoProjects(unittest.TestCase):
+    ROOT = Path(__file__).resolve().parents[4]
+
     def test_the_vidkit_projects_of_video_07_are_complete(self):
-        """VK-52: the English and Vietnamese projects in the folder of video 07 load and check clean: every input exists and the asset register matches the files."""
+        """VK-52: the English and Vietnamese projects of video 07 (found under its `produce` folder) load and check clean: every input exists and the asset
+        register matches the files."""
         from vidkit.project import main
-        root = Path(__file__).resolve().parents[4]
-        video = root / "Docs" / "Niches" / "AMN-8_Museum-Object-Stories" / "Videos" / "dong-son-short-sword-2026"
-        self.assertEqual(main(["video-check", str(video), "--repo", str(root)]), 0)
-        self.assertEqual(main(["video-check", str(video / "vi"), "--repo", str(root)]), 0)
+        video = self.ROOT / "Docs" / "Niches" / "AMN-8_Museum-Object-Stories" / "Videos" / "dong-son-short-sword-2026"
+        self.assertEqual(main(["video-check", str(video), "--repo", str(self.ROOT)]), 0)
+
+    def test_project_ids_are_unique_in_the_whole_repo_start_their_folder_and_are_listed_in_the_niche_index(self):
+        """D-080: every `produce/VP-*` folder of every niche has a distinct id that starts its name and appears in the `Videos/README.md` of its niche, so a
+        project cannot be added without being numbered and indexed."""
+        from vidkit.project import JsonProjectLoader
+        loader, seen = JsonProjectLoader(self.ROOT), {}
+        for video in sorted((self.ROOT / "Docs" / "Niches").glob("*/Videos/*")):
+            for folder in loader.find(video):
+                project = loader.load(folder)
+                self.assertNotIn(project.id, seen, f"{project.id} is used by {seen.get(project.id)} and {folder}")
+                seen[project.id] = folder
+                index = (video.parent / "README.md").read_text(encoding="utf-8")
+                self.assertIn(project.id, index, f"{project.id} is not listed in {video.parent / 'README.md'}")
+        self.assertGreaterEqual(len(seen), 2)

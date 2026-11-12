@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "VP-002",
+  "name": "dong-son-short-sword-2026-vi",
+  "niche": "AMN-8",
+  "lang": "vi",
+  "composition": {"width": 1080, "height": 1920, "fps": 30},
+  "inputs": {
+    "script": "../../vi/S2_script_vi.md",
+    "voice": "../../vi/clips/VA-10_voice_vi.mp3",
+    "subtitles": "../../vi/clips/VA-10_subtitles_vi.srt",
+    "images": "../../images",
+    "register": "../../S2_facts-and-script.md",
+    "sounds": "repo:Docs/Resources/Audio/SFX",
+    "legacy_segments": "repo:.agents/skills/produce-video/examples/amn8-07/segments.py"
+  },
+  "output": "build"
+}

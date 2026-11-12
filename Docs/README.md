@@ -242,7 +242,8 @@ Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nh�
 | D-076 | `vidkit` chỉ dựng video: không ràng buộc ngách, giả định phải cấu hình được hoặc nằm ở mô-đun kiểm định — [chi tiết](Decisions/D-076_vidkit-no-hard-assumptions.md) | R-14, R-19, C1, D-012, D-028, D-067 | Accepted | 2026-11-12 |
 | D-077 | `vidkit`: giả định và thông số của ngách nằm trong gói ngách riêng, cắm vào được — [chi tiết](Decisions/D-077_vidkit-niche-packs.md) | R-14, R-19, C1, D-067, D-076 | Accepted | 2026-11-12 |
 | D-078 | `vidkit`: mỗi hiệu ứng có mã `FX-nn`, lớp cơ sở `Effect` và bảng danh mục được test giữ khớp mã — [chi tiết](Decisions/D-078_vidkit-fx-catalog.md) | R-14, R-19, C1, D-076, D-077 | Accepted | 2026-11-12 |
-| D-079 | `vidkit`: dự án dựng của mỗi video nằm trong thư mục của video đó — [chi tiết](Decisions/D-079_vidkit-video-project-in-video-folder.md) | R-14, R-19, C1, D-067, D-076, D-077 | Accepted | 2026-11-12 |
+| D-079 | `vidkit`: dự án dựng của mỗi video nằm trong thư mục của video đó — [chi tiết](Decisions/D-079_vidkit-video-project-in-video-folder.md) | R-14, R-19, C1, D-067, D-076, D-077 | Accepted (vị trí thay bởi D-080) | 2026-11-12 |
+| D-080 | `vidkit`: mỗi video có thư mục `produce/`, mỗi dự án dựng một thư mục riêng và mã `VP-nnn` — [chi tiết](Decisions/D-080_vidkit-produce-folder-and-project-ids.md) | R-14, R-19, C1, D-079 | Accepted | 2026-11-12 |
 | D-049 | AMN-8: thử lời mời tương tác trong video, xen kẽ có và không có, từ video kế tiếp — [chi tiết](Decisions/D-049_amn8-cta-ab-test.md) | A12, A21, R-12, KPI-3, KPI-4 | Accepted | 2026-11-10 |
 | D-020 | Dùng ảnh di tích Đồng Dương trong sách Parmentier 1918 (miền công cộng) cho video thử của AMN-8 — [chi tiết](Decisions/D-020_use-public-domain-parmentier-1918-photos.md) | Gate 3, C1, C7 | Accepted (dòng ghi nguồn đổi theo D-027) | 2026-11-04 |
 

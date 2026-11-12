@@ -63,7 +63,8 @@ Bộ công cụ nằm ở [`tools/vidkit/`](../../tools/vidkit/docs/README.md) (
 | :--- | :--- |
 | **vidkit** | Bộ công cụ Python dựng video của dự án (Pillow và ffmpeg), khổ và độ dài bất kỳ, dùng được cho mọi ngách; không có giả định cứng của kênh (D-067, D-076). |
 | **Gói ngách** (niche pack) | Một mô-đun riêng gom mọi thứ của một ngách (hồ sơ, hồ sơ mã hóa, bộ quy tắc kiểm định, tình huống mẫu), đăng ký theo tên và cắm vào bộ dựng mà không sửa lõi (D-077). Gói đầu tiên là AMN-8. |
-| **Dự án video** (video project) | Tệp `vidkit/project.json` trong thư mục của một video, khai báo đầu vào, khổ khung và nơi ra để dựng video đó bằng vidkit; kèm `vidkit/README.md` theo dõi tiến độ chuyển cảnh (D-079). |
+| **Dự án video** (video project) | Một bản dựng có số `VP-nnn` của một video bằng một ngôn ngữ: thư mục `produce/VP-nnn_<tên>/` trong thư mục của video, có `project.json` (đầu vào, khổ khung, nơi ra) và `README.md` theo dõi tiến độ chuyển cảnh (D-079, D-080). |
+| **Thư mục dựng** (`produce/`) | Thư mục trong thư mục của mỗi video, chứa các dự án video của nó (D-080). |
 | **Hiệu ứng** (FX) | Một thành phần trực quan của bộ công cụ, có mã `FX-nn` vĩnh viễn, một lớp kế thừa `Effect` và một hàng ở bảng danh mục `tools/vidkit/docs/fx/README.md` (D-078). Khác với danh mục hiệu ứng của một kênh, chỉ dùng để tra chéo. |
 | **Walking skeleton** | Lát cắt mỏng nhất chạy xuyên cả mười mô-đun (một lệnh dựng clip 2 giây từ một ảnh), dựng trước khi đào sâu từng mô-đun (D-071). |
 | **Mô-đun (module)** | Một trong mười gói của vidkit: `core`, `scene`, `fx`, `assets`, `audio`, `media`, `render`, `qa`, `niche`, `project` (SAD §4). Mỗi mô-đun có `contracts/`, `models/`, `impl/`. |

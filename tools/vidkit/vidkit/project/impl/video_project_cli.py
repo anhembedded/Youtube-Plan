@@ -20,10 +20,10 @@ DROPPED = ("bỏ", "dropped")
 def add_video_arguments(parser: argparse.ArgumentParser) -> None:
     """Options of `video-check`.
 
-    >>> p = argparse.ArgumentParser(); add_video_arguments(p); p.parse_args(["some/folder"]).video.name
+    >>> p = argparse.ArgumentParser(); add_video_arguments(p); p.parse_args(["some/folder"]).folder.name
     'folder'
     """
-    parser.add_argument("video", type=Path, help="the video folder (it holds vidkit/project.json)")
+    parser.add_argument("folder", type=Path, help="a project folder (holds project.json) or a video folder (its produce/VP-* projects are all checked)")
     parser.add_argument("--repo", type=Path, default=None, help="the repository root (default: found above the video folder)")
 
 
@@ -35,19 +35,26 @@ def _repo_root(video: Path) -> Path:
 
 
 def run_video_check(args: argparse.Namespace) -> int:
-    """Load the project, check it, print the findings and return the exit code (0 when complete).
+    """Check one project, or every project of a video; print the findings and return the exit code (0 when all are complete).
 
     >>> run_video_check.__name__
     'run_video_check'
     """
     try:
-        repo = args.repo or _repo_root(args.video)
-        project = JsonProjectLoader(repo).load(args.video)
-        findings = FileProjectChecker(MarkdownAssetRegister(dropped=DROPPED)).check(project)
+        repo = args.repo or _repo_root(args.folder)
+        loader = JsonProjectLoader(repo)
+        folders = [args.folder] if (Path(args.folder) / "project.json").is_file() else loader.find(args.folder)
+        if not folders:
+            raise VidkitError("no video project found", file=str(args.folder), fix="create produce/VP-nnn_<name>/project.json in the video folder")
+        checker, worst = FileProjectChecker(MarkdownAssetRegister(dropped=DROPPED)), 0
+        for folder in folders:
+            project = loader.load(folder)
+            findings = checker.check(project)
+            for f in findings:
+                print(f"{f.severity.upper()} {f.code}: {f.message}")
+            print(f"{project.id} {project.name}: {'complete' if not findings else str(len(findings)) + ' problem(s)'}")
+            worst = max(worst, 1 if any(f.severity == "error" for f in findings) else 0)
     except VidkitError as e:
         print("ERROR: " + str(e), file=sys.stderr)
         return 1
-    for f in findings:
-        print(f"{f.severity.upper()} {f.code}: {f.message}")
-    print(f"{project.name}: {'complete' if not findings else str(len(findings)) + ' problem(s)'}")
-    return 1 if any(f.severity == "error" for f in findings) else 0
+    return worst

@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import json
+import re
 from pathlib import Path
 
 from vidkit.core import VidkitError
@@ -11,29 +12,34 @@ from ..models.video_project import VideoProject
 
 __all__ = ["JsonProjectLoader"]
 
-REQUIRED = ("name", "niche", "lang", "composition", "inputs", "output")
+REQUIRED = ("id", "name", "niche", "lang", "composition", "inputs", "output")
 INPUTS = ("script", "voice", "subtitles", "images", "sounds")
 
 
 class JsonProjectLoader(ProjectLoader):
-    """The file is `<video folder>/<subfolder>/project.json`. A path in it is relative to the file, written with `/`; one that starts with `repo:` is
-    relative to the repository root (given to the loader), for resources shared between videos.
+    """The file is `<project folder>/project.json`, the project folder is `<video folder>/produce/VP-nnn_<name>/` and its name starts with the `id` in the
+    file. A path in the file is relative to the file, written with `/`; one that starts with `repo:` is relative to the repository root (given to the loader),
+    for resources shared between videos.
 
     >>> JsonProjectLoader(Path("/repo")).load.__name__
     'load'
     """
 
-    def __init__(self, repo_root: Path, subfolder: str = "vidkit") -> None:
-        self._repo, self._sub = Path(repo_root), subfolder
+    def __init__(self, repo_root: Path, produce: str = "produce", id_pattern: str = r"VP-\d{3,}") -> None:
+        self._repo, self._produce, self._id = Path(repo_root), produce, re.compile(rf"^{id_pattern}$")
 
     def _path(self, base: Path, text: str) -> Path:
         return self._repo / text[5:] if text.startswith("repo:") else (base / text).resolve()
 
-    def load(self, video_folder: Path) -> VideoProject:
-        folder = Path(video_folder) / self._sub
+    def find(self, video_folder: Path) -> list[Path]:
+        base = Path(video_folder) / self._produce
+        return sorted(d for d in base.glob("*") if d.is_dir() and (d / "project.json").is_file() and re.match(r"^[A-Za-z]+-\d+", d.name)) if base.is_dir() else []
+
+    def load(self, project_folder: Path) -> VideoProject:
+        folder = Path(project_folder)
         file = folder / "project.json"
         if not file.is_file():
-            raise VidkitError("this video has no vidkit project", file=str(file), fix=f"create {self._sub}/project.json in the video folder")
+            raise VidkitError("there is no project file here", file=str(file), fix="create project.json in the project folder (produce/VP-nnn_<name>/)")
         try:
             data = json.loads(file.read_text(encoding="utf-8"))
         except json.JSONDecodeError as e:
@@ -41,6 +47,9 @@ class JsonProjectLoader(ProjectLoader):
         for key in REQUIRED:
             if key not in data:
                 raise VidkitError(f"project.json has no `{key}`", file=str(file), fix=f"add `{key}`")
+        if not self._id.match(str(data["id"])) or not (folder.name == data["id"] or folder.name.startswith(data["id"] + "_")):
+            raise VidkitError(f"the project id {data['id']!r} must look like VP-001 and start the folder name {folder.name!r}", file=str(file),
+                              fix="rename the folder to <id>_<name> or correct the id")
         missing = [k for k in INPUTS if k not in data["inputs"]]
         if missing or not all(k in data["composition"] for k in ("width", "height", "fps")):
             raise VidkitError("project.json needs inputs " + ", ".join(INPUTS) + " and a composition with width, height and fps", file=str(file),
@@ -48,6 +57,6 @@ class JsonProjectLoader(ProjectLoader):
         paths = {k: self._path(folder, data["inputs"][k]) for k in INPUTS}
         legacy, register = data["inputs"].get("legacy_segments"), data["inputs"].get("register")
         c = data["composition"]
-        return VideoProject(data["name"], data["niche"], data["lang"], int(c["width"]), int(c["height"]), int(c["fps"]), folder, **paths,
+        return VideoProject(data["id"], data["name"], data["niche"], data["lang"], int(c["width"]), int(c["height"]), int(c["fps"]), folder, **paths,
                             legacy_segments=self._path(folder, legacy) if legacy else None, output=self._path(folder, data["output"]),
                             register=self._path(folder, register) if register else None)
