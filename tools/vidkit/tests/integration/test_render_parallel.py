@@ -148,6 +148,13 @@ class TestRealVideoProjects(unittest.TestCase):
         video = self.ROOT / "Docs" / "Niches" / "AMN-8_Museum-Object-Stories" / "Videos" / "dong-son-short-sword-2026"
         self.assertEqual(main(["video-check", str(video), "--repo", str(self.ROOT)]), 0)
 
+    def test_the_scenes_of_video_07_build_from_the_project_and_lint_clean(self):
+        """VK-30 (D-081): the scene file, script, subtitles and voice of VP-001 build into a video (eight scenes timed by the voice) and the lint rules find
+        no error; this is the fast check of the rebuild (the full render takes minutes and is run by hand)."""
+        from vidkit.project import main
+        video = self.ROOT / "Docs" / "Niches" / "AMN-8_Museum-Object-Stories" / "Videos" / "dong-son-short-sword-2026" / "produce" / "VP-001_en"
+        self.assertEqual(main(["video-build", str(video), "--lint-only", "--repo", str(self.ROOT)]), 0)
+
     def test_project_ids_are_unique_in_the_whole_repo_start_their_folder_and_are_listed_in_the_niche_index(self):
         """D-080: every `produce/VP-*` folder of every niche has a distinct id that starts its name and appears in the `Videos/README.md` of its niche, so a
         project cannot be added without being numbered and indexed."""
