@@ -6,7 +6,7 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import TYPE_CHECKING
 
-from vidkit.core import Camera, CameraFactory, FrameBlender, ImageSampler, Picture, SoundCue
+from vidkit.core import Camera, CameraFactory, FrameBlender, ImageSampler, Loudness, Picture, SoundCue
 from vidkit.scene import Scene
 
 if TYPE_CHECKING:
@@ -17,7 +17,7 @@ __all__ = ["BuiltVideo", "SceneScope"]
 
 @dataclass(frozen=True)
 class BuiltVideo:
-    """What the builder gives the renderer: the whole scene, the sound cues (the voice first, then the sound effects, in video seconds), and the voice file.
+    """What the builder gives the renderer: the whole scene, the sound cues (the voice first, then the sound effects, in video seconds), the voice file and the loudness the track is set to (None: left as mixed).
 
     >>> BuiltVideo(None, (), Path("v.mp3"), 10.0).seconds
     10.0
@@ -26,6 +26,7 @@ class BuiltVideo:
     cues: tuple[SoundCue, ...]
     voice: Path
     seconds: float
+    loudness: Loudness | None = None
 
 
 @dataclass(frozen=True)

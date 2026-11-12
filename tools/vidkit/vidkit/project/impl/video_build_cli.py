@@ -6,7 +6,7 @@ import sys
 from pathlib import Path
 
 from vidkit.assets import FileFontSource, ImageStore
-from vidkit.audio import MarkdownScriptVoiceReader, SrtReader, WordSceneAligner
+from vidkit.audio import MarkdownScriptVoiceReader, SrtReader, SrtWriter, WordSceneAligner
 from vidkit.core import Ctx, FocusCropPlanner, PaddedLanczosSampler, PillowFrameBlender, PillowTextRenderer, PlannedCameraFactory, SmoothStep, VidkitError
 from vidkit.media import EncodeProfile, FfmpegEncoder, FfmpegInfoProbe, FfmpegSoundMixer, FfprobeProbe, FallbackProbe
 from vidkit.niche import NicheProfile
@@ -71,8 +71,9 @@ def run_video_build(args: argparse.Namespace, workers: int) -> int:
             return 1 if any(f.severity == "error" for f in findings) else 0
         out = project.output
         out.mkdir(parents=True, exist_ok=True)
-        track = FfmpegSoundMixer().mix(built.cues, built.seconds, out / f"{project.name}_mix.wav")
+        track = FfmpegSoundMixer().mix(built.cues, built.seconds, out / f"{project.name}_mix.wav", built.loudness)
         video = out / f"{project.name}.mp4"
+        SrtWriter().write(SrtReader().read(project.subtitles), out / f"{project.name}.srt")
         encoder = FfmpegEncoder(profile=EncodeProfile.final() if args.quality == "final" else EncodeProfile.sample())
         renderer(workers).render(built.scene, ctx, encoder, track, video)
         probe = FallbackProbe(FfprobeProbe(), FfmpegInfoProbe())

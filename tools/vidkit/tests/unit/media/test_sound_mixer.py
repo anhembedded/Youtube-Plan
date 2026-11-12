@@ -19,3 +19,23 @@ class TestMixCommand(unittest.TestCase):
     def test_cue_rejects_a_negative_start(self):
         with self.assertRaises(ValueError):
             SoundCue(Path("a.mp3"), -0.1)
+
+
+class TestLoudnessFilter(unittest.TestCase):
+    def test_loudness_adds_one_loudnorm_after_the_mix_and_without_it_there_is_none(self):
+        from vidkit.core import Loudness
+        cues = [SoundCue(Path("a.wav"), 0.0, 0.0)]
+        plain = FfmpegSoundMixer.command("ffmpeg", cues, 2.0, Path("o.wav"))
+        set_ = FfmpegSoundMixer.command("ffmpeg", cues, 2.0, Path("o.wav"), 48000, Loudness(-14.0, -1.5))
+        self.assertNotIn("loudnorm", " ".join(plain))
+        graph = set_[set_.index("-filter_complex") + 1]
+        self.assertEqual(graph.count("loudnorm"), 1)
+        self.assertIn("loudnorm=I=-14:TP=-1.5", graph)
+        self.assertLess(graph.index("amix"), graph.index("loudnorm"))
+        self.assertEqual(set_[set_.index("-map") + 1], "[m]")
+
+    def test_loudness_refuses_values_that_cannot_be_measured(self):
+        from vidkit.core import Loudness
+        for args in ((-80.0,), (5.0,), (-14.0, 1.0)):
+            with self.assertRaises(ValueError):
+                Loudness(*args)

@@ -5,7 +5,7 @@ from abc import ABC, abstractmethod
 from collections.abc import Sequence
 from pathlib import Path
 
-from ..models.sound import SoundCue
+from ..models.sound import Loudness, SoundCue
 
 __all__ = ["SoundMixer"]
 
@@ -18,5 +18,5 @@ class SoundMixer(ABC):
     """
 
     @abstractmethod
-    def mix(self, cues: Sequence[SoundCue], seconds: float, out: Path) -> Path:
-        """Write `out` (a stereo WAV exactly `seconds` long: silence where no cue plays, a cue cut at the end) and return it. A cue's own length is kept."""
+    def mix(self, cues: Sequence[SoundCue], seconds: float, out: Path, loudness: Loudness | None = None) -> Path:
+        """Write `out` (a stereo WAV exactly `seconds` long: silence where no cue plays, a cue cut at the end) and return it. A cue's own length is kept. With `loudness` the whole track is set to that integrated loudness and true peak."""

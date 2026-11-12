@@ -2,7 +2,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from vidkit.audio import AudioError, Cue, MarkdownScriptVoiceReader, SceneSpan, SrtReader, WordSceneAligner
+from vidkit.audio import AudioError, Cue, MarkdownScriptVoiceReader, SceneSpan, SrtReader, SrtWriter, WordSceneAligner
 
 SRT = "﻿1\r\n00:00:00,500 --> 00:00:02,500\r\nThis sword is old.\r\n\r\n2\r\n00:00:03,000 --> 00:00:05,000\r\nLook at the\r\nhandle, not the blade.\r\n\r\n3\r\n00:00:06,000 --> 00:00:08,000\r\nFollow us.\r\n"
 SCRIPT = """# Script
@@ -84,3 +84,28 @@ class TestAligner(unittest.TestCase):
         with self.assertRaises(AudioError) as cm:
             WordSceneAligner().align(self.SCENES, changed)
         self.assertIn("word 1", str(cm.exception))
+
+
+class TestSrtWriter(unittest.TestCase):
+    def test_stamp_rounds_to_the_millisecond_and_carries_hours(self):
+        self.assertEqual(SrtWriter.stamp(0.0), "00:00:00,000")
+        self.assertEqual(SrtWriter.stamp(59.9996), "00:01:00,000")
+        self.assertEqual(SrtWriter.stamp(3661.5), "01:01:01,500")
+
+    def test_written_cues_are_read_back_unchanged(self):
+        cues = [Cue(0.0, 1.25, "Look at the handle"), Cue(1.25, 4.0, "two lines\nof words"), Cue(70.001, 71.0, "Cafe\u0301 \u00e9")]
+        with tempfile.TemporaryDirectory() as tmp:
+            path = SrtWriter().write(cues, Path(tmp) / "deep" / "a.srt")
+            self.assertEqual(path.read_text(encoding="utf-8").split("\n")[:3], ["1", "00:00:00,000 --> 00:00:01,250", "Look at the handle"])
+            self.assertNotIn(b"\r", path.read_bytes())
+            back = SrtReader().read(path)
+        self.assertEqual([(c.start, c.end) for c in back], [(c.start, c.end) for c in cues])
+        self.assertEqual([c.text for c in back], ["Look at the handle", "two lines of words", cues[2].text])
+
+    def test_no_cues_and_backwards_cue_are_refused_with_the_file_named(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            for bad in ([], [Cue(2.0, 1.0, "x")]):
+                with self.assertRaises(AudioError) as caught:
+                    SrtWriter().write(bad, Path(tmp) / "b.srt")
+                self.assertIn("b.srt", str(caught.exception))
+            self.assertFalse((Path(tmp) / "b.srt").exists())

@@ -4,7 +4,7 @@ from __future__ import annotations
 from dataclasses import dataclass
 from pathlib import Path
 
-__all__ = ["SoundCue"]
+__all__ = ["Loudness", "SoundCue"]
 
 
 @dataclass(frozen=True)
@@ -21,3 +21,18 @@ class SoundCue:
     def __post_init__(self) -> None:
         if self.start < 0:
             raise ValueError("a sound cannot start before the video does")
+
+
+@dataclass(frozen=True)
+class Loudness:
+    """The level a finished track is set to: integrated loudness in LUFS and the highest true peak in dBTP. Both belong to the channel or the platform, not to the tool (D-076).
+
+    >>> Loudness(-14.0, -1.5).true_peak_db
+    -1.5
+    """
+    lufs: float
+    true_peak_db: float = -1.5
+
+    def __post_init__(self) -> None:
+        if not -70 <= self.lufs <= 0 or self.true_peak_db > 0:
+            raise ValueError("loudness needs a target between -70 and 0 LUFS and a true peak at or below 0 dBTP")

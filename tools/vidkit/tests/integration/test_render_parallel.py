@@ -126,6 +126,35 @@ class TestSoundMixer(unittest.TestCase):
             self.assertTrue(4000 < peak(2.6, 2.9) < 8000)        # second cue 6 dB quieter, cut at 3.0 s
 
 
+class TestSoundMixerLoudness(unittest.TestCase):
+    def test_track_is_set_to_the_target_loudness_and_peak(self):
+        """Loudness: a quiet 10 s speech-like tone (about -35 LUFS) mixed with a `Loudness(-14, -1.5)` reads -14 LUFS (within 1.5) and no true peak above -1.5 dBTP,
+        measured with ffmpeg `ebur128`; the same mix without it stays quiet (the target is what moved it)."""
+        import math
+        import re
+        import struct
+        import subprocess
+        import wave
+        from vidkit.core import Loudness, SoundCue
+        from vidkit.media import FfmpegSoundMixer
+
+        def measure(path):
+            run = subprocess.run(["ffmpeg", "-nostats", "-i", str(path), "-af", "ebur128=peak=true", "-f", "null", "-"], capture_output=True, text=True)
+            summary = run.stderr[run.stderr.rindex("Summary:"):]
+            return float(re.search(r"I:\s+(-?[\d.]+) LUFS", summary).group(1)), float(re.search(r"Peak:\s+(-?[\d.]+) dBFS", summary).group(1))
+        with tempfile.TemporaryDirectory() as tmp:
+            tone = Path(tmp) / "tone.wav"
+            with wave.open(str(tone), "wb") as w:
+                w.setnchannels(1), w.setsampwidth(2), w.setframerate(48000)
+                w.writeframes(b"".join(struct.pack("<h", int(300 * math.sin(2 * math.pi * 440 * i / 48000) * (1 + math.sin(i / 5000)))) for i in range(480000)))
+            mixer = FfmpegSoundMixer()
+            plain = measure(mixer.mix([SoundCue(tone, 0.0, 0.0)], 10.0, Path(tmp) / "plain.wav"))
+            set_ = measure(mixer.mix([SoundCue(tone, 0.0, 0.0)], 10.0, Path(tmp) / "set.wav", Loudness(-14.0, -1.5)))
+            self.assertLess(plain[0], -25)
+            self.assertAlmostEqual(set_[0], -14.0, delta=1.5)
+            self.assertLessEqual(set_[1], -1.5 + 0.3)
+
+
 class TestRealAssetRegister(unittest.TestCase):
     def test_the_asset_register_of_video_07_has_no_problems(self):
         """VK-20: the register in section 7 of the real script of video 07 reads and every row is complete (files exist, IDs match, source and licence

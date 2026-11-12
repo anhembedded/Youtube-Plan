@@ -5,7 +5,7 @@ import json
 from pathlib import Path
 
 from vidkit.audio import Cue, SceneAligner, SceneSpan, ScriptVoiceReader, SubtitleReader
-from vidkit.core import CameraBox, CameraFactory, CameraKey, Composition, FrameBlender, ImageSampler, Picture, Registry, SmoothStep, SoundCue, VidkitError
+from vidkit.core import CameraBox, CameraFactory, CameraKey, Composition, FrameBlender, ImageSampler, Loudness, Picture, Registry, SmoothStep, SoundCue, VidkitError
 from vidkit.fx import SourceLineLayer, SubtitleLayer, TextLayer
 from vidkit.niche import ImageSource
 from vidkit.scene import Join, Layer, LayeredScene, Scene, Scheduler, SequentialScene
@@ -48,7 +48,12 @@ class ProjectVideoBuilder(VideoBuilder):
                   for k, s in enumerate(data["scenes"])]
         total = slots[-1].start + slots[-1].frames
         video = SequentialScene(project.name, Composition(*size, fps, total / fps), scenes, slots, [join] * (len(scenes) - 1), SmoothStep())
-        return BuiltVideo(video, self._sounds(project, data, spans, resolver), project.voice, total / fps)
+        return BuiltVideo(video, self._sounds(project, data, spans, resolver), project.voice, total / fps, self._loudness(data))
+
+    @staticmethod
+    def _loudness(data: dict) -> Loudness | None:
+        spec = data.get("loudness")
+        return None if spec is None else Loudness(float(spec["lufs"]), float(spec.get("true_peak_db", -1.5)))
 
     def _join(self, data: dict, fps: int) -> Join:
         spec = data.get("join", {"fx": "FX-11", "seconds": 0.5})

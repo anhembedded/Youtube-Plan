@@ -26,7 +26,7 @@ class RecordingMixer(SoundMixer):
     def __init__(self):
         self.calls = []
 
-    def mix(self, cues, seconds, out):
+    def mix(self, cues, seconds, out, loudness=None):
         self.calls.append((list(cues), seconds))
         Path(out).write_bytes(b"wav")
         return Path(out)

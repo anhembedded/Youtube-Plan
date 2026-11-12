@@ -726,5 +726,9 @@
     }
    ]
   }
- ]
+ ],
+ "loudness": {
+  "lufs": -14,
+  "true_peak_db": -1.5
+ }
 }

@@ -32,13 +32,13 @@ Giới hạn của số đo: một máy, một lần chạy, cảnh có ảnh 40
 ## 3. Còn thiếu hoặc lỗi thấy khi xem video
 | # | Điều thấy | Nguyên nhân trong kit | Việc |
 | :--- | :--- | :--- | :--- |
-| 1 | Tiêu đề SC-5 ("ARCHIVE PHOTO OF THIS SWORD · THE MET") tràn khỏi khung | `TextLayer` không ngắt dòng hay thu nhỏ (dòng nguồn đã sửa trong lần này) | làm `TextLayer` ngắt dòng và thu nhỏ trong vùng an toàn |
-| 2 | Thẻ câu hỏi SC-7 che phụ đề và che ảnh | các thẻ chưa khai `bounds` nên lint không thấy chồng chữ với thẻ | thẻ khai vùng chiếm (qua `CardPainter`), thêm vào kiểm chồng chữ (EPIC-009T) |
-| 3 | SC-7: hai thanh kiếm nhỏ, không cùng tỉ lệ px/cm; không có thước (FX-04) bên trong khung chia đôi | `SplitCompare` chỉ nhận hộp và lề, không có tỉ lệ chung hay thước | thêm tham số tỉ lệ chung và thước cho khung chia |
-| 4 | SC-6: chưa có đồ họa mốc thời gian (VA-11), tạm dùng thẻ chữ | kit chưa có hiệu ứng mốc thời gian | thêm hiệu ứng mới vào danh mục FX |
-| 5 | Âm thanh chưa chuẩn hóa độ lớn (−14 LUFS) và chưa đo đỉnh thật | `audio` chưa có chuẩn hóa (VK-23) | EPIC-009S |
-| 6 | Không xuất tệp SRT mới khi lời đổi; phụ đề chỉ vẽ lên hình | VK-24 chưa làm | EPIC-009S |
-| 7 | Chỉnh hộp camera phải đoán toạ độ ảnh rồi dựng lại cả video để xem | chưa có lệnh dựng một khung (VK-02) cho dự án | thêm lệnh `video-frame` (xem một khung hay một giây) |
+| 1 | Tiêu đề SC-5 tràn khỏi khung | `TextLayer` không ngắt dòng hay thu nhỏ | **Đã sửa**: ngắt dòng và thu nhỏ trong vùng an toàn |
+| 2 | Thẻ câu hỏi SC-7 che phụ đề và che ảnh | thẻ chưa khai vùng chiếm nên lint không thấy | **Đã sửa**: thẻ khai `bounds`, kiểm chồng chữ tính cả thẻ; thẻ SC-7 rút gọn dòng |
+| 3 | SC-7: hai thanh kiếm nhỏ, không cùng tỉ lệ; không có thước | `SplitCompare` không có tỉ lệ chung | **Đã sửa**: `real_widths` (cm) đặt hai nửa cùng px/cm, `labels` vẽ thước đo (trên cho nửa trên, dưới cho nửa dưới, cùng hướng về đường chia, tránh phụ đề) |
+| 4 | SC-6 dùng thẻ chữ thay mốc thời gian | kit chưa có hiệu ứng mốc thời gian | **Đã sửa**: hiệu ứng mới FX-15 `Timeline` |
+| 5 | Âm thanh chưa chuẩn hóa độ lớn | chưa có chuẩn hóa | **Đã sửa một phần**: `Loudness` (−14 LUFS, đỉnh thật −1,5 dBTP) trong `scenes.json`, đo bằng `ebur128` trong test; nhạc nền dưới giọng và mã `SFX-nn` (phần còn lại của VK-23) ở EPIC-009S |
+| 6 | Không xuất tệp SRT | chưa có bộ ghi | **Đã sửa một phần**: `SrtWriter` ghi tệp `.srt` cạnh video; việc tạo thời điểm từ giọng (VK-24) cần công cụ nhận dạng giọng, cần owner quyết định chọn công cụ nên chưa làm |
+| 7 | Chỉnh hộp camera phải dựng lại cả video | chưa có lệnh dựng một khung | **Đã sửa**: lệnh `video-frame --at <giây>` |
 
 ## 4. Phải làm tay (chưa có công cụ)
 - Viết `scenes.json`: hộp camera và hộp hiệu ứng tính bằng điểm ảnh của ảnh gốc, chọn khung nhìn theo mắt; thời điểm và tiếng động của từng cảnh.
