@@ -39,15 +39,18 @@ class TestImages(unittest.TestCase):
             img.save(Path(tmp) / "a.png")
             self.assertEqual(ImageStore().load(Path(tmp) / "a.png").backdrop, (143, 140, 142))
 
-    def test_image_over_50mib_rejected_with_file_in_error(self):
-        """VK-19, VK-42: a file over the limit is refused and named."""
+    def test_image_over_the_cap_rejected_with_file_in_error(self):
+        """VK-19, VK-42: a file over the cap given by the caller (here 50 MiB, the channel's) is refused and named; with no cap given, there is none (D-076)."""
         with tempfile.TemporaryDirectory() as tmp:
             p = Path(tmp) / "big.png"
             with open(p, "wb") as f:
                 f.truncate(51 * 1024 * 1024)
             with self.assertRaises(ImageTooLarge) as cm:
+                ImageStore(50 * 1024 * 1024).load(p)
+            self.assertIn("big.png", str(cm.exception))
+            with self.assertRaises(AssetError) as other:                  # no cap: the size is not the reason to refuse (the zero-filled file is not an image)
                 ImageStore().load(p)
-        self.assertIn("big.png", str(cm.exception))
+            self.assertNotIsInstance(other.exception, ImageTooLarge)
 
     def test_unreadable_image_is_an_asset_error_naming_the_file(self):
         """VK-42: a text file called .png gives an AssetError, not a raw traceback."""

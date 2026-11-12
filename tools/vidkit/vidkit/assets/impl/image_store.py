@@ -14,21 +14,21 @@ __all__ = ["ImageStore"]
 
 
 class ImageStore(ImageSource):
-    """Backdrop colour is the mean of the four corner pixels (a skeleton choice, EPIC-009F refines it); files over `max_bytes` are refused.
+    """Backdrop colour is the mean of the four corner pixels (a skeleton choice, EPIC-009F refines it); a file over `max_bytes` is refused (no limit when `max_bytes` is None: a cap is the caller's rule, D-076).
 
     >>> ImageStore().load.__name__
     'load'
     """
 
-    def __init__(self, max_bytes: int = 50 * 1024 * 1024) -> None:
+    def __init__(self, max_bytes: int | None = None) -> None:
         self._max = max_bytes
 
     def load(self, path: Path) -> Picture:
         path = Path(path)
         if not path.is_file():
             raise AssetError("image file not found", file=str(path), fix="check the --image path")
-        if path.stat().st_size > self._max:
-            raise ImageTooLarge(f"image is {path.stat().st_size} bytes, over the {self._max} byte limit (D-028)", file=str(path), fix="shrink the file")
+        if self._max is not None and path.stat().st_size > self._max:
+            raise ImageTooLarge(f"image is {path.stat().st_size} bytes, over the {self._max} byte limit", file=str(path), fix="shrink the file")
         try:
             with Image.open(path) as im:
                 img = im.convert("RGBA")

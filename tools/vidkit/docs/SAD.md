@@ -124,6 +124,7 @@ Lint (`qa`) không đi qua vòng này: nó đọc `span`, `bounds`, `moving`, `s
 | AD-6 | Đăng ký tường minh, sổ đăng ký theo thể hiện do `project` tạo | Tự dò mô-đun; sổ đăng ký toàn cục | Dễ test, không phụ thuộc hệ điều hành, không trạng thái cấp mô-đun (VK-44) |
 | AD-7 | Hồ sơ ngách là dữ liệu JSON có số phiên bản giản đồ | Mã Python cho từng ngách | Đổi ngách không sửa mã (VK-36) |
 | AD-10 | Trừu tượng là mặc định: mọi lớp có hành vi là lớp trừu tượng trong `contracts/` cộng cài đặt trong `impl/`; kiểu giá trị và lỗi ở `models/`; mỗi tệp tối đa 400 dòng; gốc mô-đun chỉ có `__init__.py`; nhập giữa mô-đun chỉ qua gói gốc | Lớp cụ thể dùng trực tiếp; thư mục trộn nhiều cấp | D-072 (owner): chưa biết sẽ mở rộng tới đâu |
+| AD-11 | Lõi không biết ngách hay kênh (D-076); mọi thứ riêng của ngách là một gói ngách cắm vào được qua `Registry`, chọn bởi `project` theo tên (D-077) | Giả định cứng trong lõi; một gói chung cho mọi ngách | Đổi hay thêm ngách không đụng lõi |
 | AD-8 | Mỗi mô-đun công khai qua `__all__`, tên nội bộ bắt đầu bằng `_` | Mọi thứ công khai | Biết cái gì được giữ ổn định |
 | AD-9 | Cổng là lớp trừu tượng (`abc.ABC`, D-072) do mô-đun cần nó khai báo; lớp cụ thể tiêm qua hàm khởi tạo; gốc ghép nối duy nhất là `project` | Nhập lớp cụ thể khắp nơi, biến toàn cục | D-069: thay bộ vẽ hay bộ mã hóa mà không sửa mô-đun khác; test dùng đối tượng giả (VK-44) |
 

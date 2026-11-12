@@ -80,3 +80,10 @@ A change is done only when: it cites the `VK-nn` it serves; its tests exist at t
 1. **Names follow the project Vocabulary** (`Docs/VOCABULARY/README.md` section 4): class, document and commit wording use the defined spelling; no second name for a defined term (document rules 15).
 2. **A new term, class family or concept is added to Vocabulary section 4 in the same change** that introduces it; a renamed term is changed everywhere; a retired term moves to the retired section.
 3. **Every design document and every `docs/` index links the Vocabulary** at its head; the `develop-vidkit` skill reads it first (`.agents/skills/develop-vidkit/SKILL.md`).
+
+## 9. No hard assumptions (owner, D-076)
+1. **The core only builds video.** `core`, `scene`, `fx`, `audio`, `media` and `render` know nothing about a channel, niche, platform, frame size or length.
+2. **Every assumption is either a parameter or a validation rule.** A parameter has a default whose source is written next to it and arrives through a profile (`Theme`, `Composition`, `EncodeProfile`, the niche profile) or a constructor. A channel rule (mandatory source line, no still shot over a threshold, a file-size cap, a safe zone) is a switchable rule of `qa` or a field of the niche profile, never a constant in the core.
+3. **Layout scales from the profile, not from literals.** A position or size is computed from the frame size and the reference size of the `Theme`; no `1080`, `1920` or `50 MiB` in the code outside the listed exceptions. **[test]** (`tests/module/architecture/test_no_hard_assumptions.py`; the exception list only shrinks and adding to it needs the owner).
+4. **When adding a constant that looks like a number from the channel, ask: is it the tool's or the channel's?** The channel's goes to a profile or a rule.
+

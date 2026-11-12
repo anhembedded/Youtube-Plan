@@ -61,7 +61,8 @@ Bộ công cụ nằm ở [`tools/vidkit/`](../../tools/vidkit/docs/README.md) (
 
 | Thuật ngữ | Ý nghĩa trong dự án |
 | :--- | :--- |
-| **vidkit** | Bộ công cụ Python dựng video dọc 1080 × 1920 của dự án (Pillow và ffmpeg), dùng được cho nhiều ngách (D-067). |
+| **vidkit** | Bộ công cụ Python dựng video của dự án (Pillow và ffmpeg), khổ và độ dài bất kỳ, dùng được cho mọi ngách; không có giả định cứng của kênh (D-067, D-076). |
+| **Gói ngách** (niche pack) | Một mô-đun riêng gom mọi thứ của một ngách (hồ sơ, hồ sơ mã hóa, bộ quy tắc kiểm định, tình huống mẫu), đăng ký theo tên và cắm vào bộ dựng mà không sửa lõi (D-077). Gói đầu tiên là AMN-8. |
 | **Walking skeleton** | Lát cắt mỏng nhất chạy xuyên cả mười mô-đun (một lệnh dựng clip 2 giây từ một ảnh), dựng trước khi đào sâu từng mô-đun (D-071). |
 | **Mô-đun (module)** | Một trong mười gói của vidkit: `core`, `scene`, `fx`, `assets`, `audio`, `media`, `render`, `qa`, `niche`, `project` (SAD §4). Mỗi mô-đun có `contracts/`, `models/`, `impl/`. |
 | **Cổng (port)** | Lớp trừu tượng (`abc.ABC`) do mô-đun cần nó khai báo; bộ cài đặt (adapter) kế thừa nó (D-072, CONTRACTS §5). |

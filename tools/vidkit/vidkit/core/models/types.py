@@ -61,10 +61,11 @@ class Picture:
 
 @dataclass(frozen=True)
 class Theme:
-    """Colours and layout bands of one niche, as plain values `core` can use.
+    """Colours and layout bands of one niche, as plain values `core` can use. Positions (`title_y`, `source_y`, `safe_*`) and the base font sizes are written
+    for a frame of `reference_width` x `reference_height` pixels and are scaled to the real frame, so any frame size works (D-076).
 
-    >>> Theme().title_y
-    400
+    >>> (Theme().title_y, Theme().reference_width)
+    (400, 1080)
     """
     background: Colour = (18, 22, 26)
     text: Colour = (255, 255, 255)
@@ -74,6 +75,8 @@ class Theme:
     source_y: int = 90
     safe_left: int = 120
     safe_right: int = 960
+    reference_width: int = 1080
+    reference_height: int = 1920
 
 
 @dataclass(frozen=True)

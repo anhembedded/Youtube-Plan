@@ -27,6 +27,7 @@ Chi tiết viết khi tới lượt, sau thiết kế của mô-đun đó. Hồ 
 | CR-2 | Test bốn tầng | Có kế hoạch hoặc có test chạy ở cả bốn tầng, hoặc ghi lý do không áp dụng | PRB-1 |
 
 ## 3. Acceptance criteria
+- [ ] 00. **Gói ngách cắm vào được (D-077):** cơ chế đăng ký và chọn gói theo tên; gói AMN-8 chứa hồ sơ, trần 50 MiB, quy tắc dòng nguồn và chống hình đứng yên của kênh hiện nay; các ngoại lệ tương ứng trong `test_no_hard_assumptions.py` bị xóa; một gói giả thứ hai (khổ ngang, không có dòng nguồn) dựng được video mà không sửa mã nào có sẵn (test).
 - [ ] 0. **Thiết kế viết cùng lúc (D-075):** `tools/vidkit/docs/modules/<mô-đun>.md` của niche được viết hoặc cập nhật trong cùng commit với mã, có sơ đồ Mermaid đã kiểm cú pháp (lớp trừu tượng và cài đặt; luồng chính), mục chuyển từ mã cũ và nhật ký rà soát; đối chiếu hợp đồng chung CONTRACTS.
 - [ ] 1. Chi tiết viết khi tới lượt, sau thiết kế của mô-đun đó. Hồ sơ AMN-8 và năm tình huống có ví dụ chạy và test. (Chi tiết viết khi tới lượt, sau thiết kế của mô-đun đó.) Phục vụ R-14, R-19 và C1 qua D-067.
 

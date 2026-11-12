@@ -8,7 +8,7 @@ __all__ = ["TextLayer"]
 
 
 class TextLayer(Layer):
-    """One centred line at the title band of the theme; sizes scale with the frame width (base 1080).
+    """One centred line at the title band of the theme; sizes scale with the frame width relative to the theme's reference width.
 
     >>> TextLayer("Hello", (0.0, 2.0)).kind
     'text'
@@ -30,7 +30,7 @@ class TextLayer(Layer):
     def draw(self, canvas: Canvas, t: float, ctx: Ctx) -> None:
         w, h = canvas.size
         opacity = min(1.0, (t - self._span[0]) / self._fade) if self._fade > 0 else 1.0
-        font = ctx.fonts.load(max(8, round(self._base * w / 1080)), bold=True)
-        layer = ctx.text.render(canvas.size, self._text, font, (w / 2, ctx.theme.title_y * h / 1920), TextStyle(ctx.theme.text, 255, ctx.theme.stroke,
-                                max(1, round(3 * w / 1080))))
+        font = ctx.fonts.load(max(8, round(self._base * w / ctx.theme.reference_width)), bold=True)
+        layer = ctx.text.render(canvas.size, self._text, font, (w / 2, ctx.theme.title_y * h / ctx.theme.reference_height), TextStyle(ctx.theme.text, 255, ctx.theme.stroke,
+                                max(1, round(3 * w / ctx.theme.reference_width))))
         canvas.composite(layer, opacity)

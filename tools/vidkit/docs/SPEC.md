@@ -4,7 +4,7 @@
 
 ## At a glance
 - **Vấn đề:** mỗi video tự viết `segments.py` và dùng chung một `render_lib.py` không có test; dựng video 07 lộ nhiều lỗi mã (rung hình, chữ đục nền, rọi sáng lệch, khung gần đen, phụ đề cũ, đường dẫn Windows).
-- **Mục tiêu:** một bộ công cụ Python dựng video dọc 1080 × 1920 dùng được cho nhiều ngách, mỗi hiệu ứng là một class có tài liệu và test; thay `render_lib.py` sau mốc 5.
+- **Mục tiêu:** một bộ công cụ Python dựng video (khổ, fps, độ dài bất kỳ) dùng được cho mọi ngách và mọi nền tảng; bộ công cụ chỉ dựng, mọi giả định của một kênh là tham số hoặc quy tắc của mô-đun kiểm định (D-076); mỗi hiệu ứng là một class có tài liệu và test; thay `render_lib.py` sau mốc 5.
 - **Không làm:** giao diện đồ họa, tạo ảnh hay giọng bằng AI, đăng bài, thêm gói bên thứ ba, C++ (xem §5).
 - **Giới hạn:** chạy được trên Windows của owner và trên Linux; chỉ Pillow và ffmpeg như hiện nay; mọi giá trị tốc độ và dung sai đo ở mốc 1 rồi mới chốt.
 - **Xong khi:** mốc 1 chuyển video 07 sang vidkit mà khung hình trùng bản dựng 2026-11-11 trong dung sai đo được (VK-30); các mốc sau theo §4.
@@ -33,7 +33,7 @@ Cột Mốc ghi mốc đầu tiên cần yêu cầu đó (M1 đến M5, theo D-0
 | :--- | :--- | :--- | :--- | :--- |
 | VK-01 | Mỗi khung là hàm thuần của thời gian `t` và dữ liệu đầu vào; không giữ trạng thái chung giữa các khung. Dựng riêng khung `t` cho đúng từng byte như khung `t` trong lần dựng cả video | Remotion (SRC-333); `render_lib.py` đang giữ trạng thái chung `_PROT`, `_CTX` | Test: dựng khung 100 riêng và trong chuỗi, so byte | M1 · B |
 | VK-02 | Dựng được một khung hoặc một đoạn giây mà không dựng cả video (phục vụ xem từng giây, ảnh vàng) | Remotion ảnh tĩnh (SRC-333); owner cần xem từng giây | Lệnh dựng khung `t`; test chạy dưới vài giây | M1 · B |
-| VK-03 | Khổ khung, fps, thời lượng khai báo một chỗ: 1080 × 1920, 30 fps (hiện có trong `render_lib.py`); mọi lớp lấy từ đó | Remotion composition (SRC-333) | Test: đổi khai báo, mọi lớp đổi theo | M1 · B |
+| VK-03 | Khổ khung, fps, thời lượng khai báo một chỗ (`Composition`; kênh hiện nay dùng 1080 × 1920, 30 fps, chỉ là giá trị của hồ sơ, không có trong lõi, D-076); mọi lớp lấy từ đó, kể cả vị trí và cỡ chữ | Remotion composition (SRC-333) | Test: đổi khai báo, mọi lớp đổi theo | M1 · B |
 | VK-04 | Di chuyển, phóng, xoay dùng phép biến đổi affine với tham số số thực; không làm tròn vị trí giữa các khung | Hình rung ở cảnh 7 video 07 (D-067 §1) | Test: ảnh trôi 0,1 điểm ảnh mỗi khung, sai số vị trí tâm giữa hai khung liền nhau dưới dung sai (đo ở M1) | M1 · B |
 | VK-05 | Lớp có độ trong suốt (chữ, thẻ, bóng) vẽ trên lớp trong suốt riêng rồi mới ghép; ghép lên nền đục không để lỗ | Chữ "2,000+" mờ bóng; chữ nửa trong suốt đục nền (D-067 §1) | Test: ghép chữ lên nền đục, alpha kết quả là 255 mọi nơi, điểm ảnh ngoài chữ không đổi | M1 · B |
 | VK-06 | Một camera (các khóa thời gian) dùng chung cho mọi lớp cần thẳng hàng (ảnh, rọi sáng, chú thích) | Rọi sáng lệch vị trí (D-067 §1) | Test: vùng sáng luôn chứa hộp mục tiêu ở mọi khung | M1 · B |
@@ -49,15 +49,15 @@ Cột Mốc ghi mốc đầu tiên cần yêu cầu đó (M1 đến M5, theo D-0
 | :--- | :--- | :--- | :--- | :--- |
 | VK-13 | Mỗi hiệu ứng `FX-01` đến `FX-10` là một class có tham số, docstring, ví dụ chạy được và ảnh vàng; tên class ghi `FX-nn` | CH-15 (danh mục hiệu ứng) | Test: đủ mười class, mỗi class có ảnh vàng | M1 · B |
 | VK-14 | Thêm hiệu ứng mới là thêm một class và đăng ký, không sửa lõi | MoviePy hiệu ứng là class (SRC-337); Manim plugin (SRC-335) | Test: ví dụ trong tài liệu thêm một hiệu ứng giả và dùng được | M1 · B |
-| VK-15 | Mỗi hiệu ứng khai báo mình có chuyển động hay không; lint báo mọi đoạn đứng yên quá 2,5 đến 3 giây (trừ thẻ cuối đánh dấu có chủ ý) | CH-15 quy tắc chống đóng băng; `MO-10` | Test: dòng thời gian có ảnh tĩnh 4 giây bị báo | M1 · B |
-| VK-16 | Mỗi lớp ảnh bắt buộc có dòng nguồn trên màn hình; thiếu thì lỗi trước khi dựng | CH-9 mục 7; `PB-35` của video 07 | Test: lớp ảnh không có nguồn thì dừng, nêu cảnh | M1 · B |
+| VK-15 | Mỗi hiệu ứng khai báo mình có chuyển động hay không; **quy tắc kiểm định bật được** (`qa`, D-076): lint báo mọi đoạn đứng yên quá ngưỡng của hồ sơ (kênh hiện nay 2,5 đến 3 giây; trừ thẻ cuối đánh dấu có chủ ý) | CH-15 quy tắc chống đóng băng; `MO-10` | Test: dòng thời gian có ảnh tĩnh 4 giây bị báo | M1 · B |
+| VK-16 | **Quy tắc kiểm định bật được** (`qa`, D-076): khi hồ sơ bật, mỗi lớp ảnh phải có dòng nguồn trên màn hình, thiếu thì lỗi trước khi dựng (kênh hiện nay bật) | CH-9 mục 7; `PB-35` của video 07 | Test: lớp ảnh không có nguồn thì dừng, nêu cảnh | M1 · B |
 | VK-17 | Bản đồ không vẽ biên giới quốc gia, không có Hoàng Sa, Trường Sa; ranh giới tỉnh chỉ vẽ với tỉnh khác của Việt Nam | D-022 | Test: cấu hình có biên giới quốc gia bị từ chối | M4 · B |
 
 ### 3.3. Tài nguyên (`assets`)
 | ID | Yêu cầu | Nguồn | Cách kiểm | Mốc |
 | :--- | :--- | :--- | :--- | :--- |
 | VK-18 | Tìm font từ thư mục `Docs/Resources/Fonts` của repo trên mọi hệ điều hành; thiếu thì báo đường dẫn đã tìm | Lỗi dựng trên Windows của owner (không thấy Be Vietnam Pro) | Test: chạy từ thư mục lạ vẫn thấy font; thiếu font cho lỗi nêu đường dẫn | M1 · B |
-| VK-19 | Nạp ảnh ghi kích thước và màu nền; từ chối tệp lớn hơn 50 MiB; giữ ảnh đã nạp hoặc đã đổi cỡ trong một lần dựng | D-028 | Test: tệp 51 MiB bị từ chối | M1 · N |
+| VK-19 | Nạp ảnh ghi kích thước và màu nền; từ chối tệp lớn hơn trần do bên gọi đặt (không có trần mặc định; kênh hiện nay đặt 50 MiB, D-028); giữ ảnh đã nạp hoặc đã đổi cỡ trong một lần dựng | D-028 | Test: tệp 51 MiB bị từ chối | M1 · N |
 | VK-20 | Sổ tài sản `VA-nn` đọc từ mục 7 của kịch bản: kiểm tệp tồn tại, ID khớp, nguồn và giấy phép đã ghi | Quy tắc `VA-nn` trong tài liệu dự án; OpenTimelineIO tham chiếu tệp, không nhúng (SRC-336) | Test: tài sản thiếu tệp hay thiếu giấy phép bị báo | M3 · B |
 
 ### 3.4. Âm thanh (`audio`)
@@ -90,7 +90,7 @@ Cột Mốc ghi mốc đầu tiên cần yêu cầu đó (M1 đến M5, theo D-0
 ### 3.6. Ngách và tình huống mẫu (`niche`, ví dụ)
 | ID | Yêu cầu | Nguồn | Cách kiểm | Mốc |
 | :--- | :--- | :--- | :--- | :--- |
-| VK-36 | Hồ sơ ngách là dữ liệu: bảng màu, font, vùng an toàn, thẻ cuối, bộ tiếng động, lời kêu gọi; hồ sơ AMN-8 tái hiện đúng diện mạo hiện nay | D-067 §3; Remotion tham số mặc định (SRC-333) | Test: đổi hồ sơ ngách, màu và font đổi theo mà không sửa hiệu ứng | M4 · B |
+| VK-36 | **Gói ngách cắm vào được (D-077):** mọi thứ riêng của một ngách nằm trong một gói riêng chọn theo tên, không sửa lõi; hồ sơ ngách là dữ liệu của gói: bảng màu, font, vùng an toàn, thẻ cuối, bộ tiếng động, lời kêu gọi; hồ sơ AMN-8 tái hiện đúng diện mạo hiện nay | D-067 §3; Remotion tham số mặc định (SRC-333) | Test: đổi hồ sơ ngách, màu và font đổi theo mà không sửa hiệu ứng | M4 · B |
 | VK-37 | Tình huống mẫu: hiện vật đơn, so sánh hai hiện vật, bản đồ có đường đi, ảnh tư liệu, mốc thời gian; mỗi cái là hàm nhận dữ liệu và trả về cảnh, có ví dụ chạy và test | Video 06 và 07; Editly clip gồm lớp (SRC-334) | Test: mỗi ví dụ dựng ra video ngắn không bị lint | M4 · B |
 | VK-38 | Cùng một dòng thời gian cho hai ngôn ngữ: chỉ đổi dữ liệu (chữ, giọng, phụ đề); lệch thời lượng giọng thì cảnh co giãn theo | Hai bản EN và VI của video 07 | Test: cùng cảnh dựng hai ngôn ngữ, lint đều qua | M4 · B |
 | VK-39 | Khai báo cảnh bằng tệp dữ liệu (JSON) bên cạnh API Python; chỉ chừa chỗ, làm khi có người dùng không viết Python | Editly mô tả bằng dữ liệu (SRC-334) | Chưa kiểm (mốc S) | M4 · S |

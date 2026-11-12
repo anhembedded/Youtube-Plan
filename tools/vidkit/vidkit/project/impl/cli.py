@@ -23,6 +23,9 @@ from .system_clock import SystemClock
 __all__ = ["compose", "main"]
 
 
+MAX_IMAGE_BYTES = 50 * 1024 * 1024   # the repo's file cap (D-028), a rule of this channel's workflow, handed to the image store here
+
+
 def compose() -> StandardClipBuilder:
     """Wire the real adapters.
 
@@ -31,7 +34,7 @@ def compose() -> StandardClipBuilder:
     """
     clock, probe, profile = SystemClock(), FallbackProbe(FfprobeProbe(), FfmpegInfoProbe()), NicheProfile("skeleton", "BeVietnamPro")
     ctx = Ctx(profile.to_theme(), FileFontSource(profile.font_family), ConsoleReporter(), PillowTextRenderer())
-    return StandardClipBuilder(Dependencies(ctx, ImageStore(), SingleObjectUseCase(), RuleLinter((SourceLineRule(),)), FrameSceneRenderer(),
+    return StandardClipBuilder(Dependencies(ctx, ImageStore(MAX_IMAGE_BYTES), SingleObjectUseCase(), RuleLinter((SourceLineRule(),)), FrameSceneRenderer(),
                                             FfmpegEncoder(), WaveTrackWriter(), ProbeFactsChecker(probe), probe, JsonManifestWriter(clock)))
 
 
@@ -50,9 +53,12 @@ def main(argv: list[str] | None = None) -> int:
     b.add_argument("--source", required=True)
     b.add_argument("--out", required=True, type=Path)
     b.add_argument("--seconds", type=float, default=2.0)
+    b.add_argument("--width", type=int, default=1080)
+    b.add_argument("--height", type=int, default=1920)
+    b.add_argument("--fps", type=int, default=30)
     args = parser.parse_args(argv)
     try:
-        result = compose().build(BuildRequest(args.image, args.caption, args.source, args.out, Composition(1080, 1920, 30, args.seconds)))
+        result = compose().build(BuildRequest(args.image, args.caption, args.source, args.out, Composition(args.width, args.height, args.fps, args.seconds)))
     except VidkitError as e:
         print("ERROR: " + str(e), file=sys.stderr)
         return 1

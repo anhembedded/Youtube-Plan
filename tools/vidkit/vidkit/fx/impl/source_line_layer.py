@@ -29,7 +29,7 @@ class SourceLineLayer(Layer):
 
     def draw(self, canvas: Canvas, t: float, ctx: Ctx) -> None:
         w, h = canvas.size
-        font = ctx.fonts.load(max(8, round(self._base * w / 1080)), bold=False)
-        layer = ctx.text.render(canvas.size, self._text, font, (w / 2, ctx.theme.source_y * h / 1920), TextStyle(ctx.theme.text, 255, ctx.theme.stroke,
-                                max(1, round(2 * w / 1080))))
+        font = ctx.fonts.load(max(8, round(self._base * w / ctx.theme.reference_width)), bold=False)
+        layer = ctx.text.render(canvas.size, self._text, font, (w / 2, ctx.theme.source_y * h / ctx.theme.reference_height), TextStyle(ctx.theme.text, 255, ctx.theme.stroke,
+                                max(1, round(2 * w / ctx.theme.reference_width))))
         canvas.composite(layer)

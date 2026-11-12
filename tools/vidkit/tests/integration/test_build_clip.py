@@ -98,3 +98,17 @@ class TestEncoderOutput(unittest.TestCase):
                 FfmpegEncoder().encode(iter([b"\x00" * 5]), Composition(4, 4, 30, 1.0), None, out)
             except MediaError:
                 self.assertFalse(out.exists())
+
+
+class TestOtherFrameSize(unittest.TestCase):
+    def test_build_command_makes_a_landscape_clip_when_asked(self):
+        """D-076, VK-03, VK-34: the demo command builds a 1280 x 720 clip at 24 fps; no frame size is fixed in the tool."""
+        with tempfile.TemporaryDirectory() as tmp:
+            d = Path(tmp)
+            Image.new("RGB", (800, 600), (143, 140, 142)).save(d / "in.png")
+            code = main(["build", "--image", str(d / "in.png"), "--caption", "A", "--source", "B", "--out", str(d / "o"), "--width", "1280", "--height", "720",
+                         "--fps", "24", "--seconds", "1"])
+            self.assertEqual(code, 0)
+            facts = FallbackProbe(FfprobeProbe(), FfmpegInfoProbe()).facts(d / "o" / "skeleton.mp4")
+            self.assertEqual((facts.width, facts.height), (1280, 720))
+            self.assertAlmostEqual(facts.fps, 24.0, places=2)
