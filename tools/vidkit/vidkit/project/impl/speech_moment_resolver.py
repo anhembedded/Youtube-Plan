@@ -1,0 +1,34 @@
+"""Turns the times written in a scene file into scene seconds, using the voice."""
+from __future__ import annotations
+
+from collections.abc import Mapping, Sequence
+
+from vidkit.audio import Cue, SceneAligner, SceneSpan
+from vidkit.core import VidkitError
+
+from ..contracts.video_builder import MomentResolver
+
+__all__ = ["SpeechMomentResolver"]
+
+
+class SpeechMomentResolver(MomentResolver):
+    """A number is scene seconds, `"end"` the length of the scene, and `{"say": phrase, "plus": x}` the second the phrase is said (looked up in the subtitles by
+    the injected aligner) relative to the start of the scene, plus `x`.
+
+    >>> SpeechMomentResolver.at.__name__
+    'at'
+    """
+
+    def __init__(self, aligner: SceneAligner, cues: Sequence[Cue], texts: Mapping[str, str], spans: Mapping[str, SceneSpan]) -> None:
+        self._aligner, self._cues, self._texts, self._spans = aligner, tuple(cues), texts, spans
+
+    def at(self, scene: str, moment: object) -> float:
+        span = self._spans[scene]
+        if isinstance(moment, (int, float)):
+            return float(moment)
+        if moment == "end":
+            return span.end - span.start
+        if isinstance(moment, dict) and "say" in moment:
+            said = self._aligner.time_of(str(moment["say"]), self._texts[scene], span, self._cues)
+            return said - span.start + float(moment.get("plus", 0.0))
+        raise VidkitError(f"a time must be a number, \"end\" or {{\"say\": ...}}, got {moment!r}", scene=scene, fix="write the time as seconds or as a phrase of the voice-over")

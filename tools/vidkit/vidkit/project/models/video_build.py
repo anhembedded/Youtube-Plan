@@ -1,0 +1,52 @@
+"""Values of a video build."""
+from __future__ import annotations
+
+from collections.abc import Mapping
+from dataclasses import dataclass
+from pathlib import Path
+from typing import TYPE_CHECKING
+
+from vidkit.core import Camera, CameraFactory, FrameBlender, ImageSampler, Picture, SoundCue
+from vidkit.scene import Scene
+
+if TYPE_CHECKING:
+    from ..contracts.video_builder import MomentResolver
+
+__all__ = ["BuiltVideo", "SceneScope"]
+
+
+@dataclass(frozen=True)
+class BuiltVideo:
+    """What the builder gives the renderer: the whole scene, the sound cues (the voice first, then the sound effects, in video seconds), and the voice file.
+
+    >>> BuiltVideo(None, (), Path("v.mp3"), 10.0).seconds
+    10.0
+    """
+    scene: Scene
+    cues: tuple[SoundCue, ...]
+    voice: Path
+    seconds: float
+
+
+@dataclass(frozen=True)
+class SceneScope:
+    """What an effect factory may use while it makes the layers of one scene: the scene's name, source line text and length, the pictures of the video by VA ID,
+    the cameras of the scene by name, and the tools the effects are made with. `moment` turns a time written in the scene file into scene seconds (`scope.at(x)` is `moment.at(scope.name, x)`).
+
+    >>> "moment" in SceneScope.__dataclass_fields__
+    True
+    """
+    name: str
+    source: str
+    seconds: float
+    size: tuple[int, int]
+    pictures: Mapping[str, Picture]
+    cameras: Mapping[str, Camera]
+    sampler: ImageSampler
+    blender: FrameBlender
+    camera_factory: CameraFactory
+    moment: MomentResolver
+
+    def at(self, moment: object) -> float:
+        """Scene seconds of a time written in the scene file."""
+        return self.moment.at(self.name, moment)

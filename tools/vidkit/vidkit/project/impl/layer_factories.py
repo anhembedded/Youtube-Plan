@@ -1,0 +1,144 @@
+"""The factories that make the layers of a scene from its file: one class per effect."""
+from __future__ import annotations
+
+from vidkit.core import DictRegistry, Registry, VidkitError
+from vidkit.fx import (ImageLayer, InfoCard, Loupe, MapJourney, MicroPush, PanTiltReveal, QuestionCard, ScaleBracket, SplitCompare, Spotlight, TwoLayerCard)
+from vidkit.scene import Layer
+
+from ..contracts.video_builder import LayerFactory
+from ..models.video_build import SceneScope
+
+__all__ = ["BracketFactory", "CardFactory", "JourneyFactory", "LoupeFactory", "PanFactory", "PushFactory", "SpotlightFactory", "SplitFactory", "standard_layer_registry"]
+
+
+def need(spec: dict, key: str, scope: SceneScope):
+    """The value of `key` in the entry, or a VidkitError that names the scene and the effect."""
+    if key not in spec:
+        raise VidkitError(f"the {spec.get('fx', 'effect')} entry has no `{key}`", scene=scope.name, fix=f"add `{key}` to the entry")
+    return spec[key]
+
+
+def span_of(spec: dict, scope: SceneScope) -> tuple[float, float]:
+    """`span` of an entry as scene seconds; the whole scene and the overlap with the next one when it is not given."""
+    start, end = spec.get("span", [0, scope.seconds + 1.0])      # by default the effect lasts through the join into the next scene
+    return (scope.at(start), scope.at(end))
+
+
+def box_of(spec: dict, scope: SceneScope, key: str = "box") -> tuple[float, float, float, float]:
+    box = need(spec, key, scope)
+    if len(box) != 4:
+        raise VidkitError(f"`{key}` needs four numbers (x0, y0, x1, y1)", scene=scope.name, fix="write the box in picture pixels")
+    return tuple(float(v) for v in box)
+
+
+class PushFactory(LayerFactory):
+    """FX-01: `{"fx": "FX-01", "picture": "VA-01", "dz": 0.03}`: the picture fitted into the frame with a slow push.
+
+    >>> PushFactory().make.__name__
+    'make'
+    """
+
+    def make(self, spec: dict, scope: SceneScope) -> Layer:
+        return ImageLayer(scope.pictures[need(spec, "picture", scope)], span_of(spec, scope), scope.source, MicroPush(float(spec.get("dz", 0.03))))
+
+
+class PanFactory(LayerFactory):
+    """FX-02: `{"fx": "FX-02", "camera": "main"}`: the picture seen through the scene's camera `main` (cameras are listed at the scene level).
+
+    >>> PanFactory().make.__name__
+    'make'
+    """
+
+    def make(self, spec: dict, scope: SceneScope) -> Layer:
+        camera = scope.cameras[need(spec, "camera", scope)]
+        return PanTiltReveal(scope.pictures[need(spec, "picture", scope)], camera, scope.sampler, scope.source, span_of(spec, scope))
+
+
+class SpotlightFactory(LayerFactory):
+    """FX-03: `{"fx": "FX-03", "camera": "main", "box": [x0, y0, x1, y1], "span": [from, to]}`.
+
+    >>> SpotlightFactory().make.__name__
+    'make'
+    """
+
+    def make(self, spec: dict, scope: SceneScope) -> Layer:
+        return Spotlight(scope.cameras[need(spec, "camera", scope)], box_of(spec, scope), span_of(spec, scope), dim=float(spec.get("dim", 0.6)))
+
+
+class BracketFactory(LayerFactory):
+    """FX-04: `{"fx": "FX-04", "camera": "main", "box": [...], "label": "26.8 cm"}`.
+
+    >>> BracketFactory().make.__name__
+    'make'
+    """
+
+    def make(self, spec: dict, scope: SceneScope) -> Layer:
+        return ScaleBracket(scope.cameras[need(spec, "camera", scope)], box_of(spec, scope), str(need(spec, "label", scope)), span_of(spec, scope))
+
+
+class LoupeFactory(LayerFactory):
+    """FX-05: `{"fx": "FX-05", "picture": "VA-01", "camera": "main", "box": [...]}`: the ring marks the region the big circle shows.
+
+    >>> LoupeFactory().make.__name__
+    'make'
+    """
+
+    def make(self, spec: dict, scope: SceneScope) -> Layer:
+        return Loupe(scope.pictures[need(spec, "picture", scope)], scope.cameras[need(spec, "camera", scope)], scope.sampler, box_of(spec, scope), span_of(spec, scope))
+
+
+class SplitFactory(LayerFactory):
+    """FX-06: `{"fx": "FX-06", "pictures": ["VA-01", "VA-08"], "boxes": [[...], [...]]}`: two pictures, one above the other.
+
+    >>> SplitFactory().make.__name__
+    'make'
+    """
+
+    def make(self, spec: dict, scope: SceneScope) -> Layer:
+        a, b = need(spec, "pictures", scope)
+        fa, fb = (tuple(float(v) for v in box) for box in need(spec, "boxes", scope))
+        return SplitCompare(scope.pictures[a], scope.pictures[b], fa, fb, scope.sampler, scope.source, span_of(spec, scope))
+
+
+class CardFactory(LayerFactory):
+    """FX-07, FX-09 and FX-10: `{"fx": "FX-07", "lines": ["...", "..."], "span": [from, to]}`; the class is chosen by the entry's `fx`.
+
+    >>> CardFactory(InfoCard).make.__name__
+    'make'
+    """
+
+    def __init__(self, card: type) -> None:
+        self._card = card
+
+    def make(self, spec: dict, scope: SceneScope) -> Layer:
+        return self._card(list(need(spec, "lines", scope)), span_of(spec, scope), **({"y": float(spec["y"])} if "y" in spec else {}))
+
+
+class JourneyFactory(LayerFactory):
+    """FX-08: `{"fx": "FX-08", "camera": "main", "points": [[x, y], ...], "draw_seconds": 2.0}`.
+
+    >>> JourneyFactory().make.__name__
+    'make'
+    """
+
+    def make(self, spec: dict, scope: SceneScope) -> Layer:
+        points = [(float(x), float(y)) for x, y in need(spec, "points", scope)]
+        return MapJourney(scope.cameras[need(spec, "camera", scope)], points, span_of(spec, scope), draw_seconds=float(spec.get("draw_seconds", 2.0)))
+
+
+CARDS = (("FX-07", InfoCard), ("FX-09", QuestionCard), ("FX-10", TwoLayerCard))
+
+
+def standard_layer_registry() -> Registry:
+    """The layer factories of the catalogue by effect ID (FX-01 to FX-10); a new effect is one more `register` call (VK-14).
+
+    >>> standard_layer_registry().names()[:3]
+    ['FX-01', 'FX-02', 'FX-03']
+    """
+    registry = DictRegistry()
+    for fx_id, factory in (("FX-01", PushFactory), ("FX-02", PanFactory), ("FX-03", SpotlightFactory), ("FX-04", BracketFactory), ("FX-05", LoupeFactory),
+                           ("FX-06", SplitFactory), ("FX-08", JourneyFactory)):
+        registry.register(fx_id, factory)
+    for fx_id, card in CARDS:
+        registry.register(fx_id, lambda card=card: CardFactory(card))
+    return registry

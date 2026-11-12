@@ -1,0 +1,93 @@
+"""Builds a whole video from a project: the scene file, the script, the subtitles and the voice."""
+from __future__ import annotations
+
+import json
+from pathlib import Path
+
+from vidkit.audio import Cue, SceneAligner, SceneSpan, ScriptVoiceReader, SubtitleReader
+from vidkit.core import CameraBox, CameraFactory, CameraKey, Composition, FrameBlender, ImageSampler, Picture, Registry, SmoothStep, SoundCue, VidkitError
+from vidkit.fx import SourceLineLayer, SubtitleLayer, TextLayer
+from vidkit.niche import ImageSource
+from vidkit.scene import Join, Layer, LayeredScene, Scene, Scheduler, SequentialScene
+
+from ..contracts.video_builder import VideoBuilder
+from ..models.video_build import BuiltVideo, SceneScope
+from ..models.video_project import VideoProject
+from .speech_moment_resolver import SpeechMomentResolver
+
+__all__ = ["ProjectVideoBuilder"]
+
+
+class ProjectVideoBuilder(VideoBuilder):
+    """The scene file (`scenes.json`, next to `project.json`) lists the scenes in order; the length of each scene comes from the voice (the subtitles aligned with
+    the script), the layers from the effect registry (one factory per `FX-nn`), and a source line, a title and the subtitles are added to every scene.
+    Pictures are named by VA ID in the file and loaded through the injected `ImageSource`.
+
+    >>> ProjectVideoBuilder.build.__name__
+    'build'
+    """
+
+    def __init__(self, images: ImageSource, subtitles: SubtitleReader, voices: ScriptVoiceReader, aligner: SceneAligner, layers: Registry, transitions: Registry,
+                 sampler: ImageSampler, blender: FrameBlender, cameras: CameraFactory, scheduler: Scheduler) -> None:
+        self._images, self._subtitles, self._voices, self._aligner = images, subtitles, voices, aligner
+        self._layers, self._transitions, self._sampler, self._blender, self._cameras, self._scheduler = layers, transitions, sampler, blender, cameras, scheduler
+
+    def build(self, project: VideoProject) -> BuiltVideo:
+        file = project.folder / "scenes.json"
+        if not file.is_file():
+            raise VidkitError("the project has no scene file", file=str(file), fix="create scenes.json next to project.json")
+        data = json.loads(file.read_text(encoding="utf-8"))
+        cues, texts = self._subtitles.read(project.subtitles), self._voices.read(project.script)
+        spans = {s.name: s for s in self._aligner.align(texts, cues, float(data.get("tail", 0.0)))}
+        resolver = SpeechMomentResolver(self._aligner, cues, dict(texts), spans)
+        pictures = {va: self._images.load(project.images / name) for va, name in data["pictures"].items()}
+        size, fps = (project.width, project.height), project.fps
+        slots = self._scheduler.schedule([0.0] + [spans[s["name"]].end for s in data["scenes"]], fps)
+        join, tail_frames = self._join(data, fps), 0
+        scenes = [self._scene(s, spans[s["name"]], slots[k].frames + (join.frames if k < len(slots) - 1 else 0), size, fps, pictures, resolver, cues)
+                  for k, s in enumerate(data["scenes"])]
+        total = slots[-1].start + slots[-1].frames
+        video = SequentialScene(project.name, Composition(*size, fps, total / fps), scenes, slots, [join] * (len(scenes) - 1), SmoothStep())
+        return BuiltVideo(video, self._sounds(project, data, spans, resolver), project.voice, total / fps)
+
+    def _join(self, data: dict, fps: int) -> Join:
+        spec = data.get("join", {"fx": "FX-11", "seconds": 0.5})
+        transition = self._transitions.get(spec["fx"])()
+        return Join(round(float(spec["seconds"]) * fps), transition.make(spec, self._blender))
+
+    def _scene(self, spec: dict, span: SceneSpan, frames: int, size, fps: int, pictures: dict[str, Picture], resolver, cues: list[Cue]) -> Scene:
+        seconds = (span.end - span.start)
+        scope = SceneScope(span.name, spec.get("source", ""), seconds, size, pictures, {}, self._sampler, self._blender, self._cameras, resolver)
+        cameras = {name: self._camera(name, c, scope) for name, c in spec.get("cameras", {}).items()}
+        scope = SceneScope(span.name, scope.source, seconds, size, pictures, cameras, self._sampler, self._blender, self._cameras, resolver)
+        layers = [self._layers.get(e["fx"])().make(e, scope) for e in spec.get("layers", [])] + self._frame_layers(spec, scope, span, cues)
+        return LayeredScene(span.name, Composition(*size, fps, max(frames, 1) / fps), tuple(layers))
+
+    def _camera(self, name: str, spec: dict, scope: SceneScope):
+        picture = scope.pictures[spec["picture"]]
+        ratio = scope.size[1] / scope.size[0]
+        keys = sorted((CameraKey(scope.at(k["t"]), CameraBox(float(k["x"]), float(k["y"]), float(k["w"]) * ratio)) for k in spec["keys"]), key=lambda k: k.time)
+        return self._cameras.build(keys, picture.image.size, scope.size)
+
+    def _frame_layers(self, spec: dict, scope: SceneScope, span: SceneSpan, cues: list[Cue]) -> list[Layer]:
+        whole = (0.0, scope.seconds + 1.0)
+        out: list[Layer] = [SourceLineLayer(scope.source, whole)] if scope.source else []
+        if "title" in spec:
+            out.append(TextLayer(spec["title"]["text"], (scope.at(spec["title"].get("at", 0.0)), scope.seconds + 1.0)))
+        if spec.get("subtitles", True):
+            mine = [(c.start - span.start, c.end - span.start, c.text) for c in cues if c.end > span.start and c.start < span.end]
+            out.append(SubtitleLayer(mine, whole))
+        return out
+
+    def _sounds(self, project: VideoProject, data: dict, spans: dict[str, SceneSpan], resolver) -> tuple[SoundCue, ...]:
+        levels, voice_db = data["sound_levels"], float(data["voice_mean_db"])
+        cues = [SoundCue(project.voice, 0.0, 0.0)]
+        for scene in data["scenes"]:
+            for sfx in scene.get("sfx", []):
+                offset, mean = levels[sfx["id"]]
+                files = sorted(Path(project.sounds).glob(f"{sfx['id']}_*.mp3"))
+                if not files:
+                    raise VidkitError(f"sound file {sfx['id']} not found", scene=scene["name"], file=str(project.sounds), fix="point `sounds` at the folder of the SFX files")
+                at = spans[scene["name"]].start + resolver.at(scene["name"], sfx["at"])
+                cues.append(SoundCue(files[0], max(0.0, at), voice_db + float(offset) - float(mean)))
+        return tuple(cues)

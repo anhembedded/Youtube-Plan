@@ -205,3 +205,16 @@ class TestReviewFindings(unittest.TestCase):
         seq = SequentialScene("Q", Composition(270, 480, 10, 6.0), [a, b], [Slot(0, 30), Slot(30, 30)], [Join(0)], None)
         found = TextOverlapRule(make_ctx(), step=1.0, band=Rect(0, 200, 100, 230)).check(seq)
         self.assertEqual([(f.scene, f.second) for f in found], [("B", 3.0)])
+
+
+class TestJoinOverlap(unittest.TestCase):
+    def test_texts_of_two_scenes_in_a_join_are_not_an_overlap_but_texts_of_one_scene_are(self):
+        """VK-08: while a join dissolves scene A into scene B their texts are both on the frame and that is not a finding (found on video 07); two texts of one
+        scene at the same place still are."""
+        ctx = make_ctx()
+        a = scene([TextLayer("First scene", (0.0, 3.5))], Composition(270, 480, 10, 3.0), "A")
+        b = scene([TextLayer("Second scene", (0.0, 3.0))], Composition(270, 480, 10, 3.0), "B")
+        joined = SequentialScene("Q", Composition(270, 480, 10, 6.0), [a, b], [Slot(0, 30), Slot(30, 30)], [Join(5, Crossfade(PillowFrameBlender()))], SmoothStep())
+        self.assertEqual(TextOverlapRule(ctx, step=0.25).check(joined), [])
+        clash = scene([TextLayer("First", (0.0, 4.0)), TextLayer("Second", (1.0, 3.0))], Composition(270, 480, 10, 4.0), "C")
+        self.assertEqual(len(TextOverlapRule(ctx).check(clash)), 1)

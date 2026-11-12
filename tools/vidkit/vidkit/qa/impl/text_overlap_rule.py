@@ -12,7 +12,7 @@ __all__ = ["TextOverlapRule"]
 
 
 class TextOverlapRule(LintRule):
-    """Every `step` seconds and at the moment each text appears (so a short text is never missed), the ink of the text and source-line layers shown at that moment must not overlap each other, nor the `band` (the subtitle band
+    """Every `step` seconds and at the moment each text appears (so a short text is never missed), texts of the same scene (the texts of two scenes meet only while a join dissolves one into the other), the ink of the text and source-line layers shown at that moment must not overlap each other, nor the `band` (the subtitle band
     in frame pixels, when the profile has one). Needs a `Ctx` because the ink depends on the font.
 
     >>> TextOverlapRule(None).code
@@ -41,7 +41,7 @@ class TextOverlapRule(LintRule):
                     seen.add(("band", id(a.layer)))
                     found.append(Finding(self.code, f"{a.layer.text!r} covers the subtitle band", a.scene, t))
                 for b, rb in shown[k + 1:]:
-                    if ra.intersects(rb) and (id(a.layer), id(b.layer)) not in seen:
+                    if a.scene == b.scene and ra.intersects(rb) and (id(a.layer), id(b.layer)) not in seen:      # texts of two scenes meet only in a join, where they dissolve
                         seen.add((id(a.layer), id(b.layer)))
                         found.append(Finding(self.code, f"{a.layer.text!r} and {b.layer.text!r} overlap", a.scene, t))
         return found

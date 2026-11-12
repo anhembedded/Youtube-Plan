@@ -22,13 +22,13 @@ Cảnh cũ nằm trong `.agents/skills/produce-video/examples/amn8-07/segments.p
 
 | Cảnh | Hàm cũ, giây | Hiệu ứng theo kịch bản | Trạng thái chuyển |
 | :--- | :--- | :--- | :--- |
-| SC-1 | `sc1`, 8 | FX-01, FX-02 | chưa chuyển |
-| SC-2 | `sc2`, 12 | FX-06 | chưa chuyển |
-| SC-3 | `sc3`, 14 | FX-04, FX-01 | chưa chuyển |
-| SC-4 | `sc4`, 13 | FX-03 | chưa chuyển |
-| SC-5 | `sc5`, 14 | FX-02 | chưa chuyển |
+| SC-1 | `sc1`, 8 | FX-01, FX-02, FX-03 | chưa chuyển |
+| SC-2 | `sc2`, 12 | FX-02, FX-03, FX-05 | chưa chuyển |
+| SC-3 | `sc3`, 14 | FX-01, FX-06, FX-07 | chưa chuyển |
+| SC-4 | `sc4`, 13 | FX-08, FX-01, FX-07 | chưa chuyển |
+| SC-5 | `sc5`, 14 | FX-01, FX-02, FX-07 | chưa chuyển |
 | SC-6 | `sc6`, 11 | FX-01, FX-07 | chưa chuyển |
-| SC-7 | `sc7`, 14 | FX-08, FX-02 | chưa chuyển |
-| SC-8 | `sc8`, 12 | FX-01, FX-09, FX-10 | chưa chuyển |
+| SC-7 | `sc7`, 14 | FX-06, FX-04, FX-01, FX-09 | chưa chuyển |
+| SC-8 | `sc8`, 12 | FX-01, FX-10 | chưa chuyển |
 
 Mỗi hàng đổi sang "đã chuyển" chỉ khi cảnh dựng qua vidkit khớp bản cũ trong dung sai đo được (VK-30), kèm số liệu ở `Results.md` của video.

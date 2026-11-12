@@ -262,3 +262,20 @@ class TestSubtitleLayer(unittest.TestCase):
         self.assertLess(box.y1, SIZE[1])
         self.assertGreater(box.y1 - box.y0, 30)                      # more than one line
         self.assertIsNone(layer.bounds(1.25, ctx, SIZE))
+
+
+class TestSourceLineFit(unittest.TestCase):
+    BIG = (1080, 1920)
+
+    def test_a_long_source_line_shrinks_to_the_safe_width_down_to_sixty_percent(self):
+        """A source line wider than the safe zone is drawn smaller until it fits (found on video 07: a long credit ran off the frame); a short one keeps its
+        size; one too long even at 60 percent is drawn at 60 percent (it is a lint matter then)."""
+        from vidkit.fx import SourceLineLayer
+        ctx = make_ctx()
+        room = ctx.theme.safe_right - ctx.theme.safe_left
+        short = SourceLineLayer("The Met", SPAN).bounds(2.0, ctx, self.BIG)
+        text = "Real museum photograph · The Metropolitan Museum of Art · 2000.139 · Public Domain"
+        long_ = SourceLineLayer(text, SPAN).bounds(2.0, ctx, self.BIG)
+        self.assertLessEqual(long_.width, room + 6)
+        self.assertLess(long_.height, short.height)                  # drawn smaller than the short line
+        self.assertGreater(SourceLineLayer("x" * 300, SPAN).bounds(2.0, ctx, self.BIG).width, room)

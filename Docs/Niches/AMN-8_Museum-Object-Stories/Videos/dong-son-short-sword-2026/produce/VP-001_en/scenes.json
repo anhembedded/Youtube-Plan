@@ -1,0 +1,709 @@
+{
+ "schema": 1,
+ "tail": 4.0,
+ "join": {
+  "fx": "FX-11",
+  "seconds": 0.5
+ },
+ "voice_mean_db": -18.9,
+ "sound_levels": {
+  "SFX-01": [
+   -19,
+   -41.1
+  ],
+  "SFX-02": [
+   -20,
+   -24.6
+  ],
+  "SFX-03": [
+   -27,
+   -39.6
+  ],
+  "SFX-04": [
+   -22,
+   -53.2
+  ],
+  "SFX-05": [
+   -16,
+   -30.2
+  ],
+  "SFX-06": [
+   -18,
+   -52.3
+  ],
+  "SFX-07": [
+   -16,
+   -40.2
+  ],
+  "SFX-08": [
+   -22,
+   -39.7
+  ]
+ },
+ "pictures": {
+  "VA-01": "VA-01_dong-son-short-sword-2000.139-1.jpg",
+  "VA-02": "VA-02_dong-son-short-sword-2000.139-2.jpg",
+  "VA-03": "VA-03_map-thanh-hoa.jpg",
+  "VA-03-wide": "VA-03_map-thanh-hoa_wide.jpg",
+  "VA-06": "VA-06_chinese-sword-met-25653-1.jpg",
+  "VA-08": "VA-08_dong-son-miniature-drum-met-2000.284.57.jpg"
+ },
+ "scenes": [
+  {
+   "name": "SC-1",
+   "source": "Real museum photograph · The Metropolitan Museum of Art · 2000.139 · Public Domain",
+   "title": {
+    "text": "LOOK AT THE HANDLE",
+    "at": {
+     "say": "Look at the handle"
+    }
+   },
+   "cameras": {
+    "main": {
+     "picture": "VA-01",
+     "keys": [
+      {
+       "t": 0,
+       "x": 2000,
+       "y": 1320,
+       "w": 4300
+      },
+      {
+       "t": {
+        "say": "Look at the handle",
+        "plus": -0.3
+       },
+       "x": 2000,
+       "y": 1320,
+       "w": 4300
+      },
+      {
+       "t": {
+        "say": "Look at the handle",
+        "plus": 1.4
+       },
+       "x": 900,
+       "y": 1440,
+       "w": 1000
+      }
+     ]
+    }
+   },
+   "layers": [
+    {
+     "fx": "FX-02",
+     "picture": "VA-01",
+     "camera": "main"
+    },
+    {
+     "fx": "FX-03",
+     "camera": "main",
+     "box": [
+      200,
+      1250,
+      1000,
+      1560
+     ],
+     "span": [
+      {
+       "say": "Look at the handle",
+       "plus": 1.2
+      },
+      "end"
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "id": "SFX-08",
+     "at": 0.2
+    },
+    {
+     "id": "SFX-01",
+     "at": {
+      "say": "Look at the handle",
+      "plus": -0.1
+     }
+    },
+    {
+     "id": "SFX-02",
+     "at": {
+      "say": "Look at the handle",
+      "plus": 1.1
+     }
+    }
+   ]
+  },
+  {
+   "name": "SC-2",
+   "source": "Image: The Metropolitan Museum of Art · 2000.139",
+   "title": {
+    "text": "IRON BLADE, BRONZE HANDLE",
+    "at": 0.4
+   },
+   "cameras": {
+    "main": {
+     "picture": "VA-01",
+     "keys": [
+      {
+       "t": 0,
+       "x": 3100,
+       "y": 1380,
+       "w": 956
+      },
+      {
+       "t": {
+        "say": "Its slender handle",
+        "plus": -0.4
+       },
+       "x": 1900,
+       "y": 1480,
+       "w": 956
+      },
+      {
+       "t": {
+        "say": "Its slender handle",
+        "plus": 0.6
+       },
+       "x": 760,
+       "y": 1440,
+       "w": 790
+      }
+     ]
+    }
+   },
+   "layers": [
+    {
+     "fx": "FX-02",
+     "picture": "VA-01",
+     "camera": "main"
+    },
+    {
+     "fx": "FX-03",
+     "camera": "main",
+     "box": [
+      2000,
+      1330,
+      3500,
+      1580
+     ],
+     "span": [
+      0.3,
+      {
+       "say": "Its slender handle",
+       "plus": -0.2
+      }
+     ]
+    },
+    {
+     "fx": "FX-05",
+     "picture": "VA-01",
+     "camera": "main",
+     "box": [
+      410,
+      1280,
+      590,
+      1460
+     ],
+     "span": [
+      {
+       "say": "decorated with"
+      },
+      "end"
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "id": "SFX-04",
+     "at": 0.4
+    },
+    {
+     "id": "SFX-02",
+     "at": 0.3
+    },
+    {
+     "id": "SFX-04",
+     "at": {
+      "say": "Its slender handle"
+     }
+    },
+    {
+     "id": "SFX-05",
+     "at": {
+      "say": "decorated with",
+      "plus": -0.1
+     }
+    }
+   ]
+  },
+  {
+   "name": "SC-3",
+   "source": "Images: The Metropolitan Museum of Art · 2000.139 · 2000.284.57",
+   "cameras": {
+    "main": {
+     "picture": "VA-01",
+     "keys": [
+      {
+       "t": 0,
+       "x": 900,
+       "y": 1430,
+       "w": 1069
+      },
+      {
+       "t": "end",
+       "x": 560,
+       "y": 1420,
+       "w": 560
+      }
+     ]
+    }
+   },
+   "layers": [
+    {
+     "fx": "FX-02",
+     "picture": "VA-01",
+     "camera": "main"
+    },
+    {
+     "fx": "FX-06",
+     "pictures": [
+      "VA-01",
+      "VA-08"
+     ],
+     "boxes": [
+      [
+       200,
+       1250,
+       1000,
+       1560
+      ],
+      [
+       1100,
+       1560,
+       2500,
+       1830
+      ]
+     ],
+     "span": [
+      {
+       "say": "appears on other",
+       "plus": -0.3
+      },
+      {
+       "say": "in the museum's words",
+       "plus": -0.4
+      }
+     ]
+    },
+    {
+     "fx": "FX-07",
+     "lines": [
+      "THE MET, ABOUT THIS HILT",
+      "“up to this point, unprecedented”"
+     ],
+     "span": [
+      {
+       "say": "in the museum's words"
+      },
+      "end"
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "id": "SFX-01",
+     "at": {
+      "say": "appears on other",
+      "plus": -0.3
+     }
+    },
+    {
+     "id": "SFX-04",
+     "at": {
+      "say": "appears on other",
+      "plus": 0.3
+     }
+    },
+    {
+     "id": "SFX-05",
+     "at": {
+      "say": "in the museum's words",
+      "plus": -0.1
+     }
+    },
+    {
+     "id": "SFX-02",
+     "at": {
+      "say": "in the museum's words",
+      "plus": 0.4
+     }
+    }
+   ]
+  },
+  {
+   "name": "SC-4",
+   "source": "Map: Natural Earth",
+   "cameras": {
+    "wide": {
+     "picture": "VA-03-wide",
+     "keys": [
+      {
+       "t": 0,
+       "x": 540,
+       "y": 960,
+       "w": 1080
+      },
+      {
+       "t": "end",
+       "x": 560,
+       "y": 1000,
+       "w": 960
+      }
+     ]
+    },
+    "close": {
+     "picture": "VA-03",
+     "keys": [
+      {
+       "t": 0,
+       "x": 600,
+       "y": 900,
+       "w": 900
+      },
+      {
+       "t": "end",
+       "x": 590,
+       "y": 1000,
+       "w": 800
+      }
+     ]
+    }
+   },
+   "layers": [
+    {
+     "fx": "FX-02",
+     "picture": "VA-03-wide",
+     "camera": "wide",
+     "span": [
+      0,
+      {
+       "say": "said to come from"
+      }
+     ]
+    },
+    {
+     "fx": "FX-02",
+     "picture": "VA-03",
+     "camera": "close",
+     "span": [
+      {
+       "say": "said to come from"
+      },
+      "end"
+     ]
+    },
+    {
+     "fx": "FX-08",
+     "camera": "close",
+     "points": [
+      [
+       640,
+       455
+      ],
+      [
+       560,
+       700
+      ],
+      [
+       611,
+       968
+      ]
+     ],
+     "draw_seconds": 2.0,
+     "span": [
+      {
+       "say": "said to come from",
+       "plus": 0.2
+      },
+      "end"
+     ]
+    },
+    {
+     "fx": "FX-07",
+     "lines": [
+      "SAID TO COME FROM",
+      "Thanh Hoa province",
+      "(THE MET)"
+     ],
+     "span": [
+      {
+       "say": "said to come from",
+       "plus": 0.3
+      },
+      "end"
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "id": "SFX-01",
+     "at": 0.1
+    },
+    {
+     "id": "SFX-04",
+     "at": {
+      "say": "said to come from"
+     }
+    },
+    {
+     "id": "SFX-05",
+     "at": {
+      "say": "said to come from",
+      "plus": 0.3
+     }
+    }
+   ]
+  },
+  {
+   "name": "SC-5",
+   "source": "Image: The Metropolitan Museum of Art · 2000.139 (archive photo)",
+   "title": {
+    "text": "ARCHIVE PHOTO OF THIS SWORD · THE MET",
+    "at": 0.4
+   },
+   "cameras": {
+    "main": {
+     "picture": "VA-02",
+     "keys": [
+      {
+       "t": 0,
+       "x": 1380,
+       "y": 420,
+       "w": 506
+      },
+      {
+       "t": {
+        "say": "nineteenth century",
+        "plus": -0.5
+       },
+       "x": 1100,
+       "y": 560,
+       "w": 506
+      },
+      {
+       "t": {
+        "say": "nineteenth century",
+        "plus": 0.5
+       },
+       "x": 838,
+       "y": 624,
+       "w": 1676
+      }
+     ]
+    }
+   },
+   "layers": [
+    {
+     "fx": "FX-02",
+     "picture": "VA-02",
+     "camera": "main"
+    },
+    {
+     "fx": "FX-07",
+     "lines": [
+      "THE MET: SIMILAR SWORDS",
+      "STILL USED IN THE 1800s",
+      "(no photograph shown)"
+     ],
+     "span": [
+      {
+       "say": "nineteenth century"
+      },
+      "end"
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "id": "SFX-04",
+     "at": 0.4
+    },
+    {
+     "id": "SFX-01",
+     "at": {
+      "say": "nineteenth century",
+      "plus": -0.4
+     }
+    },
+    {
+     "id": "SFX-05",
+     "at": {
+      "say": "nineteenth century",
+      "plus": 0.1
+     }
+    }
+   ]
+  },
+  {
+   "name": "SC-6",
+   "source": "Image: The Metropolitan Museum of Art · 2000.139",
+   "cameras": {
+    "main": {
+     "picture": "VA-01",
+     "keys": [
+      {
+       "t": 0,
+       "x": 2000,
+       "y": 1320,
+       "w": 4300
+      },
+      {
+       "t": "end",
+       "x": 2000,
+       "y": 1320,
+       "w": 3900
+      }
+     ]
+    }
+   },
+   "layers": [
+    {
+     "fx": "FX-02",
+     "picture": "VA-01",
+     "camera": "main"
+    },
+    {
+     "fx": "FX-07",
+     "lines": [
+      "ca. 5th–2nd c. BCE · this sword",
+      "19th century · similar swords still in use",
+      "2,000+ years (the Met)"
+     ],
+     "y": 0.5,
+     "span": [
+      2.2,
+      "end"
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "id": "SFX-02",
+     "at": 0.4
+    },
+    {
+     "id": "SFX-04",
+     "at": 2.8
+    },
+    {
+     "id": "SFX-04",
+     "at": 4.0
+    }
+   ]
+  },
+  {
+   "name": "SC-7",
+   "source": "Image: The Metropolitan Museum of Art · 2000.139 · 12.37.145",
+   "layers": [
+    {
+     "fx": "FX-06",
+     "pictures": [
+      "VA-01",
+      "VA-06"
+     ],
+     "boxes": [
+      [
+       200,
+       1250,
+       3860,
+       1640
+      ],
+      [
+       160,
+       920,
+       3680,
+       1320
+      ]
+     ]
+    },
+    {
+     "fx": "FX-09",
+     "lines": [
+      "If you had to carry just one",
+      "on a long journey,",
+      "which would you choose?"
+     ],
+     "span": [
+      {
+       "say": "If you had to"
+      },
+      "end"
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "id": "SFX-01",
+     "at": 0.2
+    },
+    {
+     "id": "SFX-04",
+     "at": 1.6
+    },
+    {
+     "id": "SFX-04",
+     "at": 1.9
+    },
+    {
+     "id": "SFX-08",
+     "at": {
+      "say": "If you had to",
+      "plus": -0.1
+     }
+    },
+    {
+     "id": "SFX-02",
+     "at": {
+      "say": "If you had to",
+      "plus": 0.5
+     }
+    }
+   ]
+  },
+  {
+   "name": "SC-8",
+   "source": "Image: The Metropolitan Museum of Art · 2000.139 · Public Domain",
+   "layers": [
+    {
+     "fx": "FX-01",
+     "picture": "VA-01",
+     "dz": 0.03
+    },
+    {
+     "fx": "FX-10",
+     "lines": [
+      "SHORT SWORD",
+      "Bronze, iron · L 61 cm",
+      "Vietnamese, ca. 5th–2nd century BCE",
+      "The Metropolitan Museum of Art · 2000.139"
+     ],
+     "span": [
+      1.0,
+      "end"
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "id": "SFX-05",
+     "at": 1.2
+    },
+    {
+     "id": "SFX-07",
+     "at": 1.7
+    }
+   ]
+  }
+ ]
+}

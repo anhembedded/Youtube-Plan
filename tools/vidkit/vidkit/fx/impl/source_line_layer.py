@@ -29,8 +29,14 @@ class SourceLineLayer(Layer):
 
     def _ink(self, size: tuple[int, int], ctx: Ctx):
         w, h = size
-        font = ctx.fonts.load(max(8, round(self._base * w / ctx.theme.reference_width)), bold=False)
-        style = TextStyle(ctx.theme.text, 255, ctx.theme.stroke, max(1, round(2 * w / ctx.theme.reference_width)))
+        k = w / ctx.theme.reference_width
+        room = (ctx.theme.safe_right - ctx.theme.safe_left) * k
+        pixels = max(8, round(self._base * k))
+        font = ctx.fonts.load(pixels, bold=False)
+        while pixels > max(8, round(self._base * k * 0.6)) and ctx.text.measure([self._text], font)[0] > room:      # shrink to fit, to 60 percent at most
+            pixels -= 1
+            font = ctx.fonts.load(pixels, bold=False)
+        style = TextStyle(ctx.theme.text, 255, ctx.theme.stroke, max(1, round(2 * k)))
         return ctx.text.render(size, self._text, font, (w / 2, ctx.theme.source_y * h / ctx.theme.reference_height), style)
 
     def bounds(self, t: float, ctx: Ctx, size: tuple[int, int]) -> Rect | None:
