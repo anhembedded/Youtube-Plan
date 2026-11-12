@@ -25,10 +25,11 @@ class Fixed(MediaProbe):
 
 class TestInfoParser(unittest.TestCase):
     def test_banner_of_a_real_clip_is_parsed(self):
-        """The ffmpeg-only fallback reads size, fps, duration and stream counts from the banner (text taken from a real ffmpeg run)."""
+        """VK-51: the ffmpeg-only fallback reads size, fps, duration and stream counts from the banner (text taken from a real ffmpeg run)."""
         self.assertEqual(FfmpegInfoProbe.parse(BANNER, "a.mp4"), MediaFacts(1080, 1920, 30.0, 2.0, 1, 1))
 
     def test_banner_without_a_video_stream_is_a_media_error_naming_the_file(self):
+        """VK-51: a banner with no video stream is a MediaError that names the file."""
         with self.assertRaises(MediaError) as cm:
             FfmpegInfoProbe.parse("a.wav: Invalid data found when processing input", "a.wav")
         self.assertIn("a.wav", str(cm.exception))
@@ -36,6 +37,7 @@ class TestInfoParser(unittest.TestCase):
 
 class TestFallback(unittest.TestCase):
     def test_fallback_used_only_when_the_tool_is_missing(self):
+        """VK-51: ffmpeg's banner is used only when ffprobe is missing; both missing is an error."""
         self.assertEqual(FallbackProbe(Missing(), Fixed()).facts(Path("a.mp4")), FACTS_OK)
         with self.assertRaises(MediaError):
             FallbackProbe(Missing(), Missing()).facts(Path("a.mp4"))

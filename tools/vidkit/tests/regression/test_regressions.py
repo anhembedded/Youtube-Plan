@@ -57,7 +57,7 @@ class TestRegressions(unittest.TestCase):
         self.assertEqual((run.returncode, run.stdout.strip()), (0, "20"), run.stderr)
 
     def test_regression_golden_mid_and_last_frame(self):
-        """VK-29: frames 45 and 59 of the skeleton scene equal the stored golden frames exactly on this machine (past output stays the same),
+        """VK-29 (D-067 section 1, video 07 output must not drift): frames 45 and 59 of the skeleton scene equal the stored golden frames exactly on this machine (past output stays the same),
         and the test can fail: a scene without the caption, without the source line, or without the push gives different frames."""
         scene = golden_scene()
         variants = {

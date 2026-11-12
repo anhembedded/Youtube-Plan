@@ -1,0 +1,101 @@
+"""VK-46: every requirement of the SPEC marked B or N is named in at least one test.
+
+A requirement that no test names yet must be listed in PENDING with the epic that will build it. The list may only shrink: a requirement that
+has a test but is still listed fails (remove it), and so does a requirement that has no test and is not listed. Adding to PENDING needs the owner.
+"""
+import ast
+import re
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[3]
+TESTS = ROOT / "tests"
+SPEC = ROOT / "docs" / "SPEC.md"
+
+# requirement -> epic that will add its test (set at EPIC-009M, 2026-11-12)
+PENDING = {
+    "VK-02": "EPIC-009O",
+    "VK-10": "EPIC-009O", "VK-13": "EPIC-009P", "VK-15": "EPIC-009Q", "VK-17": "EPIC-009V", "VK-20": "EPIC-009Q",
+    "VK-22": "EPIC-009S", "VK-23": "EPIC-009S", "VK-24": "EPIC-009S", "VK-26": "EPIC-009T", "VK-27": "EPIC-009T", "VK-28": "EPIC-009Q",
+    "VK-32": "EPIC-009O", "VK-36": "EPIC-009V", "VK-38": "EPIC-009V",
+}
+
+
+def required() -> dict[str, str]:
+    """`VK-nn -> milestone` for each requirement the SPEC marks B or N."""
+    out = {}
+    for line in SPEC.read_text(encoding="utf-8").splitlines():
+        m = re.match(r"\| (VK-\d+) \|.*\| (M\d) · ([BNS])", line)
+        if m and m[3] in "BN":
+            out[m[1]] = m[2]
+    return out
+
+
+def named_in_tests() -> set[str]:
+    """Requirement ids found in the name or docstring of a test function or test class (comments and data do not count)."""
+    found: set[str] = set()
+    for path in TESTS.rglob("*.py"):
+        for node in ast.walk(ast.parse(path.read_text(encoding="utf-8"))):
+            if isinstance(node, ast.ClassDef) or (isinstance(node, ast.FunctionDef) and node.name.startswith("test")):
+                found |= set(re.findall(r"VK-\d+", node.name + " " + (ast.get_docstring(node) or "")))
+    return found
+
+
+class TestTraceability(unittest.TestCase):
+    def test_every_required_requirement_has_a_test_or_a_pending_entry(self):
+        """VK-46: a requirement of the SPEC with no test that is not in PENDING fails, and so does a PENDING entry that already has a test."""
+        req, named = required(), named_in_tests()
+        untested = sorted(k for k in req if k not in named and k not in PENDING)
+        self.assertEqual(untested, [], "requirements with no test: write one that names the id, or list it in PENDING with its epic (owner approval)")
+        done = sorted(k for k in PENDING if k in named)
+        self.assertEqual(done, [], "these have a test now: remove them from PENDING (the list only shrinks)")
+        gone = sorted(k for k in PENDING if k not in req)
+        self.assertEqual(gone, [], "PENDING names requirements that are not B or N in the SPEC")
+
+    def test_the_finder_sees_a_known_test(self):
+        """VK-46: the scanner is not blind: an id that other test files name is found, and ids that sit only in this file's data are not."""
+        named = named_in_tests()
+        self.assertIn("VK-" + "05", named)
+        self.assertNotIn("VK-" + "17", named)
+
+
+# VK-48: the known defects of video 07 (code rules section 4). A defect maps to its regression test, or to the epic that will add it (None as test).
+KNOWN_DEFECTS = {
+    "sub-pixel jitter": ("test_regression_camera_subpixel_push_has_no_jitter", None),
+    "hole under translucent text": ("test_regression_translucent_text_leaves_no_hole", None),
+    "font not found": ("test_regression_font_found_from_other_working_directory", None),
+    "zoom-out shake over the padded margin": ("test_regression_zoom_out_of_the_wide_view_does_not_shake", None),
+    "any change of the video 07 output (golden frames)": ("test_regression_golden_mid_and_last_frame", None),
+    "spotlight offset": (None, "EPIC-009P"),
+    "near-black frames": (None, "EPIC-009P"),
+    "silent chunk after cutting": (None, "EPIC-009S"),
+    "stale subtitles": (None, "EPIC-009S"),
+    "backslash paths in a manifest": (None, "EPIC-009U"),
+    "source line hidden under subtitles": (None, "EPIC-009Q"),
+}
+
+
+def regression_test_names() -> dict[str, str]:
+    """`test name -> docstring` of every `test_regression_*` function in the tests."""
+    out = {}
+    for path in TESTS.rglob("*.py"):
+        for node in ast.walk(ast.parse(path.read_text(encoding="utf-8"))):
+            if isinstance(node, ast.FunctionDef) and node.name.startswith("test_regression_"):
+                out[node.name] = ast.get_docstring(node) or ""
+    return out
+
+
+class TestKnownDefects(unittest.TestCase):
+    def test_each_known_defect_has_a_regression_test_that_names_its_incident(self):
+        """VK-48: a known defect with a test points at a real `test_regression_*` whose docstring names the incident; one without is pending an epic,
+        and a pending entry whose test already exists must be turned into a link (the list only shrinks)."""
+        tests = regression_test_names()
+        for defect, (name, epic) in KNOWN_DEFECTS.items():
+            with self.subTest(defect):
+                if name:
+                    self.assertIn(name, tests)
+                    self.assertTrue(re.search(r"video|incident|D-0|owner|20\d\d", tests[name], re.I), "the docstring must cite the incident")
+                else:
+                    self.assertTrue(epic)
+        linked = {n for n, _ in KNOWN_DEFECTS.values() if n}
+        self.assertEqual(sorted(set(tests) - linked), [], "a regression test not listed in KNOWN_DEFECTS: add its defect")
