@@ -245,6 +245,7 @@ Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nh�
 | D-079 | `vidkit`: dự án dựng của mỗi video nằm trong thư mục của video đó — [chi tiết](Decisions/D-079_vidkit-video-project-in-video-folder.md) | R-14, R-19, C1, D-067, D-076, D-077 | Accepted (vị trí thay bởi D-080) | 2026-11-12 |
 | D-080 | `vidkit`: mỗi video có thư mục `produce/`, mỗi dự án dựng một thư mục riêng và mã `VP-nnn` — [chi tiết](Decisions/D-080_vidkit-produce-folder-and-project-ids.md) | R-14, R-19, C1, D-079 | Accepted | 2026-11-12 |
 | D-081 | `vidkit`: video 07 dựng lại bằng vidkit để thử tính khả thi, không khớp từng khung bản cũ — [chi tiết](Decisions/D-081_vidkit-rebuild-video-07-for-feasibility.md) | R-14, R-19, C1, D-067, D-080 | Accepted | 2026-11-12 |
+| D-082 | `vidkit`: rà soát bằng tác nhân cùng loại mô hình được chấp nhận; phụ đề tô sáng từng từ được duyệt làm, không thêm công cụ — [chi tiết](Decisions/D-082_vidkit-same-model-review-and-word-highlight.md) | R-14, R-19, C1, D-067, D-070 | Accepted | 2026-11-12 |
 | D-049 | AMN-8: thử lời mời tương tác trong video, xen kẽ có và không có, từ video kế tiếp — [chi tiết](Decisions/D-049_amn8-cta-ab-test.md) | A12, A21, R-12, KPI-3, KPI-4 | Accepted | 2026-11-10 |
 | D-020 | Dùng ảnh di tích Đồng Dương trong sách Parmentier 1918 (miền công cộng) cho video thử của AMN-8 — [chi tiết](Decisions/D-020_use-public-domain-parmentier-1918-photos.md) | Gate 3, C1, C7 | Accepted (dòng ghi nguồn đổi theo D-027) | 2026-11-04 |
 
