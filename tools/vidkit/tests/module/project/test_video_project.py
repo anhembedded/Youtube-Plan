@@ -129,6 +129,7 @@ class TestVideoCheckManifest(unittest.TestCase):
             folder = make(tmp)
             project = JsonProjectLoader(tmp).load(folder)
             (folder / "out.mp4").write_bytes(b"x")
+            (folder / "scenes.json").write_text("{}", encoding="utf-8")
             JsonBuildManifest(tmp, Now()).write(project, folder / "out.mp4", MediaFacts(90, 160, 10.0, 1.0, 1, 1), Levels(-14.0, 1.0, -2.0), [])
             out = io.StringIO()
             with contextlib.redirect_stdout(out):

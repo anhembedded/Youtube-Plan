@@ -12,7 +12,9 @@ from vidkit.media import FfmpegAudioDecoder, FfmpegPauseDetector
 
 from .json_project_loader import JsonProjectLoader
 
-__all__ = ["add_retime_arguments", "add_subtitle_arguments", "run_video_retime", "run_video_subtitles"]
+PAUSE_NOISE_DB, PAUSE_MIN_SECONDS = -35.0, 0.18      # the thresholds of the old `make_srt.py` for finding the pauses of a voice
+
+__all__ = ["PAUSE_MIN_SECONDS", "PAUSE_NOISE_DB", "add_retime_arguments", "add_subtitle_arguments", "run_video_retime", "run_video_subtitles"]
 
 
 def add_subtitle_arguments(parser: argparse.ArgumentParser) -> None:
@@ -25,8 +27,8 @@ def add_subtitle_arguments(parser: argparse.ArgumentParser) -> None:
     parser.add_argument("--out", type=Path, default=None, help="where to write the SRT (default: the subtitles file of the project)")
     parser.add_argument("--force", action="store_true", help="make the subtitles even when the file is newer than the voice and the script")
     parser.add_argument("--accept", action="store_true", help="write the file even when sentences are noted for a listen")
-    parser.add_argument("--noise", type=float, default=-35.0, help="dB below which the voice is silent")
-    parser.add_argument("--min", type=float, default=0.18, help="shortest pause in seconds")
+    parser.add_argument("--noise", type=float, default=PAUSE_NOISE_DB, help="dB below which the voice is silent")
+    parser.add_argument("--min", type=float, default=PAUSE_MIN_SECONDS, help="shortest pause in seconds")
     parser.add_argument("--repo", type=Path, default=None)
 
 
@@ -45,8 +47,8 @@ def add_retime_arguments(parser: argparse.ArgumentParser) -> None:
     parser.add_argument("--lead", type=float, default=plan.lead)
     parser.add_argument("--end", type=float, default=plan.end)
     parser.add_argument("--drop", default="", help="sentences to leave out by their number in the script, e.g. 15,16,17")
-    parser.add_argument("--noise", type=float, default=-35.0)
-    parser.add_argument("--min", type=float, default=0.18)
+    parser.add_argument("--noise", type=float, default=PAUSE_NOISE_DB)
+    parser.add_argument("--min", type=float, default=PAUSE_MIN_SECONDS)
     parser.add_argument("--repo", type=Path, default=None)
 
 

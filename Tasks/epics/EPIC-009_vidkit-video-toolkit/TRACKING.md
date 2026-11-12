@@ -44,7 +44,7 @@ gantt
     EPIC-009R Chuyen video 07 :done, r, after p q, 3d
     EPIC-009S Cai dat audio :done, s, after r, 3d
     EPIC-009T Cai dat qa day du :done, t, after r, 2d
-    EPIC-009U Cai dat project :u, after s t, 3d
+    EPIC-009U Cai dat project :done, u, after s t, 3d
     EPIC-009V niche va tinh huong mau :v, after u, 4d
     EPIC-009W Chuyen video 06 va tai lieu :w, after v, 4d
     Epic xong :milestone, m1, after w, 0d
@@ -81,7 +81,7 @@ Ngày và số ngày là ví dụ (e.g.), không phải cam kết; không có de
 | [EPIC-009R](completed/EPIC-009R_port-video-07.md) | Mốc 1: chuyển video 07 sang vidkit, hình không đổi, đo tốc độ | chưa có nhánh | 🔴 | ✅ Merged | 2026-11-12 |
 | [EPIC-009S](completed/EPIC-009S_impl-audio.md) | Mốc 2a: cài đặt `audio` (cắt nghỉ, trộn, chuẩn hóa, phụ đề) | chưa có nhánh | 🟡 | ✅ Merged | 2026-11-12 |
 | [EPIC-009T](completed/EPIC-009T_impl-qa-full.md) | Mốc 2b: cài đặt `qa` đầy đủ (dòng kiểm video, tờ ghép, lint) | chưa có nhánh | 🟡 | ✅ Merged | 2026-11-12 |
-| [EPIC-009U](incomplete/EPIC-009U_impl-project.md) | Mốc 3: cài đặt `project`, gốc ghép nối, CLI, manifest, sổ tài nguyên | chưa có nhánh | 🟡 | 🔵 Planned | e.g. xem Gantt |
+| [EPIC-009U](completed/EPIC-009U_impl-project.md) | Mốc 3: cài đặt `project`, gốc ghép nối, CLI, manifest, sổ tài nguyên | chưa có nhánh | 🟡 | ✅ Merged | 2026-11-12 |
 | [EPIC-009V](incomplete/EPIC-009V_impl-niche-usecases.md) | Mốc 4: cài đặt `niche` và năm tình huống mẫu, bản đồ | chưa có nhánh | 🟡 | 🔵 Planned | e.g. xem Gantt |
 | [EPIC-009W](incomplete/EPIC-009W_port-video-06-docs.md) | Mốc 5: chuyển video 06, hoàn thiện tài liệu, gỡ `render_lib.py` | chưa có nhánh | 🔴 | 🔵 Planned | e.g. xem Gantt |
 
@@ -93,6 +93,7 @@ Ngày và số ngày là ví dụ (e.g.), không phải cam kết; không có de
 | :--- | :--- | :--- |
 | 2026-11-11 | Scaffold | Epic tạo, 23 task chia (A đến L thiết kế, M đến W cài đặt). |
 | 2026-11-11 | EPIC-009X | Xong: SKELETON.md v0.3, hai lượt rà soát độc lập (lượt 3 không có do hết hai vòng). |
+| 2026-11-12 | EPIC-009U | Xong: manifest bản dựng (VK-31), `video-make` một lệnh dựng video 07 (6 phút 5 giây), đo mức tiếng động tự động; một lượt rà soát độc lập (không chặn). |
 | 2026-11-12 | EPIC-009S, EPIC-009T | Xong: `audio` (giọng, phụ đề từ giọng, nhạc nền) và `qa` đầy đủ (kiểm video, tờ ghép); một lượt rà soát độc lập (một chặn đã sửa); phụ đề video 07 làm lại giống hệt tệp đã duyệt. |
 | 2026-11-12 | EPIC-009R | Xong: video 07 dựng lại bằng vidkit (72,5 s, 124 ms mỗi khung, −14 LUFS), FX-15, bảy chỗ thiếu đã sửa, một lượt rà soát độc lập (ba chặn đã sửa). |
 | 2026-11-12 | EPIC-009Q | Xong: năm quy tắc lint, sổ tài sản, `assets.md` và `qa.md`, một lượt rà soát độc lập (đã sửa, 38 đột biến). |

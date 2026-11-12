@@ -6,7 +6,7 @@ import json
 from collections.abc import Sequence
 from pathlib import Path
 
-from vidkit.core import MediaFacts
+from vidkit.core import MediaFacts, VidkitError
 from vidkit.qa import CheckRow, Finding, Levels
 
 from ..contracts.clock import Clock
@@ -36,11 +36,19 @@ class JsonBuildManifest(BuildManifest):
         found = {"script": project.script, "voice": project.voice, "subtitles": project.subtitles, "scenes": project.folder / "scenes.json", "project": project.folder / "project.json"}
         return {name: path for name, path in found.items() if Path(path).is_file()}
 
+    def _required(self, project: VideoProject) -> dict[str, Path]:
+        """The inputs, every one of which must exist when the manifest is written."""
+        inputs = self._inputs(project)
+        for name in ("script", "voice", "subtitles", "scenes", "project"):
+            if name not in inputs:
+                raise VidkitError(f"the {name} the video is built from does not exist", file=str(project.folder), fix="check the inputs of the project before writing the manifest")
+        return inputs
+
     def _hash(self, path: Path) -> str:
-        data = Path(path).read_bytes()
         if Path(path).suffix.lower() in TEXT_SUFFIXES:
-            data = data.replace(b"\r\n", b"\n")
-        return hashlib.sha256(data).hexdigest()[:12]
+            return hashlib.sha256(Path(path).read_bytes().replace(b"\r\n", b"\n")).hexdigest()[:12]
+        with open(path, "rb") as f:
+            return hashlib.file_digest(f, "sha256").hexdigest()[:12]
 
     @staticmethod
     def _posix(text: object) -> str:
@@ -49,12 +57,17 @@ class JsonBuildManifest(BuildManifest):
 
     def _relative(self, path: Path) -> str:
         resolved = Path(path).resolve()
-        return resolved.relative_to(self._repo).as_posix() if resolved.is_relative_to(self._repo) else resolved.as_posix()
+        if not resolved.is_relative_to(self._repo):
+            raise VidkitError("an input of the video is outside the repository, so the manifest could not name it on another machine", file=str(path),
+                              fix="keep the inputs of a video inside the repository")
+        return resolved.relative_to(self._repo).as_posix()
 
     def write(self, project: VideoProject, video: Path, facts: MediaFacts, levels: Levels, rows: Sequence[CheckRow]) -> Path:
+        if not Path(video).is_file():
+            raise VidkitError("the video to describe does not exist", file=str(video), fix="build the video before writing its manifest")
         data = Path(video).read_bytes()
         doc = {"schema": self.SCHEMA, "project": project.id, "name": project.name, "lang": project.lang, "built_at": self._clock.now_iso(),
-               "inputs": {name: {"file": self._relative(path), "sha256_12": self._hash(path)} for name, path in self._inputs(project).items()},
+               "inputs": {name: {"file": self._relative(path), "sha256_12": self._hash(path)} for name, path in self._required(project).items()},
                "output": {"file_name": Path(video).name, "kept_in_repo": False, "size_bytes": len(data), "duration_s": round(facts.duration, 3),
                           "integrated_lufs": levels.integrated, "true_peak_db": levels.peak, "sha256_12": hashlib.sha256(data).hexdigest()[:12]},
                "checks": {"flag": [r.id for r in rows if r.verdict == "FLAG"], "review": [r.id for r in rows if r.verdict == "REVIEW"]}}
@@ -69,6 +82,8 @@ class JsonBuildManifest(BuildManifest):
         try:
             doc = json.loads(path.read_text(encoding="utf-8"))
             schema, inputs = doc["schema"], doc["inputs"]
+            if not isinstance(inputs, dict) or not all(isinstance(v, dict) for v in inputs.values()):
+                raise TypeError("`inputs` must map each input to its file and hash")
         except (ValueError, KeyError, TypeError) as e:
             return [Finding("MANIFEST-INVALID", f"the manifest cannot be read: {e}", project.name, None, file=str(path))]
         if not isinstance(schema, int) or schema > self.SCHEMA:
@@ -80,5 +95,8 @@ class JsonBuildManifest(BuildManifest):
             if current is None:
                 found.append(Finding("MANIFEST-STALE", f"the {name} the video was built from ({self._posix(entry.get('file', ''))}) is missing now", project.name, None, file=str(path)))
             elif self._hash(current) != entry.get("sha256_12"):
-                found.append(Finding("MANIFEST-STALE", f"the {name} changed after the build ({self._relative(current)}): build and review the video again", project.name, None, file=str(current)))
+                found.append(Finding("MANIFEST-STALE", f"the {name} changed after the build ({self._relative(current)}): build and review the video again (video-make)", project.name, None, file=str(current)))
+        flags = doc.get("checks", {}).get("flag", []) if isinstance(doc.get("checks"), dict) else []
+        if flags:
+            found.append(Finding("MANIFEST-FLAG", f"the build was recorded with failing checks: {', '.join(map(str, flags))}", project.name, None, severity="warning", file=str(path)))
         return found

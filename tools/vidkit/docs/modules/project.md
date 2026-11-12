@@ -1,13 +1,13 @@
 # vidkit — Thiết kế mô-đun `project`
 
-**Trạng thái:** v0.1 (tài liệu sống theo D-075), viết cùng mã ở EPIC-009U; chưa qua rà soát độc lập (D-070). **Thuật ngữ:** [Vocabulary §4](../../../../Docs/VOCABULARY/README.md#4-thuật-ngữ-bộ-công-cụ-dựng-video-vidkit). **Kiến trúc:** [SAD](../SAD.md) §4. **Quy tắc mã:** `.agents/rules/vidkit-code-rules.md`.
+**Trạng thái:** v0.2 (tài liệu sống theo D-075), viết cùng mã ở EPIC-009U; một lượt rà soát cùng loại mô hình (D-070). **Thuật ngữ:** [Vocabulary §4](../../../../Docs/VOCABULARY/README.md#4-thuật-ngữ-bộ-công-cụ-dựng-video-vidkit). **Kiến trúc:** [SAD](../SAD.md) §4. **Quy tắc mã:** `.agents/rules/vidkit-code-rules.md`.
 
 ## At a glance
 - **Việc của mô-đun:** gốc ghép nối (composition root): chỉ `project` nhập các bộ cài đặt cụ thể và nối chúng. Đọc dự án video (`project.json`), kiểm đầu vào và sổ tài sản (VK-20), dựng cảnh từ dữ liệu (`scenes.json`), và các lệnh: `video-check`, `video-frame`, `video-subtitles`, `video-retime`, `video-build`, `video-review`, **`video-make`** (cả quy trình một lệnh) và `fx-demos`. **Manifest bản dựng giản đồ 1** (VK-31).
 - **Không làm:** quy tắc riêng của kênh (ngưỡng lint, hồ sơ rà soát, vùng an toàn): vào gói ngách (EPIC-009V, D-077); logic dựng hình, âm thanh hay đo: ở các mô-đun khác.
 - **Phụ thuộc:** mọi mô-đun khác (là gốc ghép nối).
 - **Yêu cầu phục vụ:** VK-20, VK-30, VK-31, VK-34, VK-42, VK-44, VK-52; D-056, D-076, D-080, D-081.
-- **Giới hạn:** `video-make` chạy năm bước một lệnh nhưng mỗi bước vẫn là lệnh riêng gọi lại được; manifest khóa theo mã băm đầu vào, không khóa mã nguồn của công cụ (chưa ghi phiên bản `vidkit`); manifest của kit nằm cạnh `project.json` (trong Git) và chưa thay manifest cũ của quy trình `build.py` mà guard `check_docs.py` đọc; chưa có bộ nhớ đệm (VK-33) và chưa xuất dòng thời gian cho người dựng thuê ngoài (VK-35), cả hai chỉ làm khi có lý do đo được; giá trị của kênh (`STILL_SECONDS`, `LUMA_FLOOR`, `ReviewProfile`, `NicheProfile("...", "BeVietnamPro")`) còn là hằng của lệnh cho tới EPIC-009V.
+- **Giới hạn:** manifest khóa cả tệp kịch bản (D-056 chỉ khóa phần lời đọc), nên sửa mục nhật ký của kịch bản cũng làm manifest cũ; `video-make` chạy năm bước một lệnh nhưng mỗi bước vẫn là lệnh riêng gọi lại được; manifest khóa theo mã băm đầu vào, không khóa mã nguồn của công cụ (chưa ghi phiên bản `vidkit`); manifest của kit nằm cạnh `project.json` (trong Git) và chưa thay manifest cũ của quy trình `build.py` mà guard `check_docs.py` đọc; chưa có bộ nhớ đệm (VK-33) và chưa xuất dòng thời gian cho người dựng thuê ngoài (VK-35), cả hai chỉ làm khi có lý do đo được; giá trị của kênh (`STILL_SECONDS`, `LUMA_FLOOR`, `ReviewProfile`, `NicheProfile("...", "BeVietnamPro")`) còn là hằng của lệnh cho tới EPIC-009V.
 - **Xong khi:** một lệnh dựng được video 07 từ dự án `VP-001` và ghi manifest đúng giản đồ; manifest viết trên Windows đọc được trên Linux; đổi giọng, phụ đề hay kịch bản thì `video-check` báo cũ (đã có).
 - **Chờ:** rà soát độc lập của nhóm U; owner xem ở EPIC-009L.
 - **Tiếp theo:** gói ngách (EPIC-009V), chuyển guard sang đọc manifest của kit khi owner muốn bỏ `build.py`.
@@ -77,7 +77,7 @@ Lỗi là `VidkitError` hay con của nó, nêu tệp, cảnh, giây và cách s
 | :--- | :--- |
 | VK-20 | `video-check` và sổ tài sản (EPIC-009Q) |
 | VK-30 | `TestProjectVideoBuilder`, `TestMeasuredLevels`, tích hợp trên `VP-001` |
-| VK-31 | `TestBuildManifest`, `TestVideoCheckManifest` |
+| VK-31 | `TestBuildManifest`, `TestManifestEdges`, `TestVideoCheckManifest` (manifest); `TestVideoMake` (thứ tự các bước, dừng ở bước hỏng, hàng `FLAG`, phụ đề được manifest bảo chứng không làm lại; dựng và đo được thay bằng giả, bản chạy thật là lần chạy tay trên `VP-001`) |
 | VK-52 | tích hợp: dự án video 07 đủ, id duy nhất và có trong mục lục |
 
 ## 9. Chuyển từ mã hiện nay
@@ -97,4 +97,4 @@ Lỗi là `VidkitError` hay con của nó, nêu tệp, cảnh, giây và cách s
 ## 11. Nhật ký rà soát độc lập
 | Ngày | Người rà soát | Phát hiện | Kết luận |
 | :--- | :--- | :--- | :--- |
-| chưa | — | — | xem EPIC-009U, Notes |
+| 2026-11-12 | Agent mới, cùng loại mô hình, ngữ cảnh riêng; 11 đột biến (10 bị bắt) | Không chặn; 4 cần sửa, 8 nhỏ; đã sửa: thiếu test cho `video-make`, manifest sai hình dạng làm `check` đổ, phụ đề đã duyệt có thể bị làm lại sau checkout mới, mã băm đầu ra chưa có test, đầu vào thiếu hay ngoài repo, manifest cũ còn lại khi dựng lại hỏng, `FLAG` thành cảnh báo | Một lượt, cùng loại mô hình |
