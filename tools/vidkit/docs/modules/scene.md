@@ -1,6 +1,7 @@
 # vidkit — Thiết kế mô-đun `scene`
 
 **Trạng thái:** v0.3 (tài liệu sống theo D-075): nhóm cài đặt 1 của EPIC-009O xong (kiểu `Slot`, `Join`, `PlacedLayer`, `SceneError`; `Transition`, `Crossfade`, `Scheduler` hai cài đặt, `SequentialScene`, `DissolveLayer`, `FnLayer`, siêu dữ liệu `Layer`, `placed_layers`); chưa có: đăng ký lớp qua `Registry` (VK-14), `Layer.span` kiểu `Span` (vẫn là bộ đôi số thực), ca so với `render_lib.py` cũ, test tích hợp. **Kiến trúc:** `tools/vidkit/docs/SAD.md` §4. **Quy tắc mã:** `.agents/rules/vidkit-code-rules.md`. **Hợp đồng chung:** `tools/vidkit/docs/CONTRACTS.md` (mọi quy ước ở đó áp dụng, nhất là §1.1 mô hình thời gian). **Thiết kế `core`:** `tools/vidkit/docs/modules/core.md`.
+**Thuật ngữ:** [Vocabulary §4](../../../../Docs/VOCABULARY/README.md#4-thuật-ngữ-bộ-công-cụ-dựng-video-vidkit).
 
 ## At a glance
 - **Việc của mô-đun:** mô hình dòng thời gian: lớp (`Layer`) có thời gian và siêu dữ liệu cho lint; cảnh (`Scene`) là khung hình như hàm thuần của thời gian; chuỗi cảnh nối tiếp (`SequentialScene`) với độ lệch bằng số khung nguyên; chuyển cảnh (`Transition`) dùng **trong một cảnh** (`DissolveLayer`, đúng cách mã cũ dùng `crossfade`) và **giữa hai cảnh** (`Join`, tính năng mới); lịch cảnh từ mốc phụ đề (`Scheduler`); cầu nối cho mã cũ (`FnLayer`).

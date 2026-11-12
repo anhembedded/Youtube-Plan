@@ -1,6 +1,7 @@
 # vidkit — Thiết kế mô-đun `core`
 
 **Trạng thái:** v0.3, đã sửa theo hai lượt rà soát độc lập (§10); hết hai vòng nên không có lượt ba. **Kiến trúc:** `tools/vidkit/docs/SAD.md` §4. **Quy tắc mã:** `.agents/rules/vidkit-code-rules.md`. **Hợp đồng chung:** `tools/vidkit/docs/CONTRACTS.md` (mọi quy ước ở đó áp dụng; tài liệu này không chép lại).
+**Thuật ngữ:** [Vocabulary §4](../../../../Docs/VOCABULARY/README.md#4-thuật-ngữ-bộ-công-cụ-dựng-video-vidkit).
 
 ## At a glance
 - **Việc của mô-đun:** toán và vẽ không biết gì về video: hình học (khoảng thời gian, hình chữ nhật, phép biến đổi affine), đường cong làm mượt và nội suy, camera (đường đi của vùng cắt, ánh xạ, lấy mẫu ảnh có nền đệm), mặt phẳng ghép lớp, chữ, sổ đăng ký, và các kiểu giá trị dùng chung.

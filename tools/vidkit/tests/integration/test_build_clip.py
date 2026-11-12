@@ -7,7 +7,7 @@ from PIL import Image, ImageDraw
 
 from vidkit.audio import WaveTrackWriter
 from vidkit.core import Composition
-from vidkit.media import FallbackProbe, FfmpegEncoder, FfmpegInfoProbe, FfprobeProbe, MediaError
+from vidkit.media import EncodeProfile, FallbackProbe, FfmpegEncoder, FfmpegInfoProbe, FfprobeProbe, MediaError
 from vidkit.project import main
 
 
@@ -74,3 +74,27 @@ class TestBuildClip(unittest.TestCase):
         self.assertEqual((facts.width, facts.height, facts.video_streams, facts.audio_streams), (16, 16, 1, 1))
         self.assertAlmostEqual(facts.fps, 30.0, places=1)
         self.assertLessEqual(abs(facts.duration - 1.0), 0.1)
+
+
+class TestEncoderOutput(unittest.TestCase):
+    def test_both_profiles_give_a_clip_of_the_composition_with_the_cap_respected(self):
+        """VK-03, VK-32, D-028: the sample and the final profile both give 1 video stream of the composition's size, fps and length, under 50 MiB."""
+        comp = Composition(64, 112, 30, 1.0)
+        frames = [bytes([(i * 8) % 256, 90, 40]) * (64 * 112) for i in range(30)]
+        with tempfile.TemporaryDirectory() as tmp:
+            for profile in (EncodeProfile.sample(), EncodeProfile.final()):
+                out = Path(tmp) / f"{profile.name}.mp4"
+                FfmpegEncoder(profile=profile).encode(iter(frames), comp, None, out)
+                facts = FallbackProbe(FfprobeProbe(), FfmpegInfoProbe()).facts(out)
+                self.assertEqual((facts.width, facts.height, facts.video_streams, facts.audio_streams), (64, 112, 1, 0), profile.name)
+                self.assertAlmostEqual(facts.duration, 1.0, delta=1 / 30)
+                self.assertLess(out.stat().st_size, 50 * 1024 * 1024)
+
+    def test_wrong_sized_frames_are_reported_not_hung(self):
+        """VK-42: frames shorter than width x height x 3 bytes make ffmpeg fail or give no video; the encoder returns an error or a file, never hangs."""
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp) / "o.mp4"
+            try:
+                FfmpegEncoder().encode(iter([b"\x00" * 5]), Composition(4, 4, 30, 1.0), None, out)
+            except MediaError:
+                self.assertFalse(out.exists())

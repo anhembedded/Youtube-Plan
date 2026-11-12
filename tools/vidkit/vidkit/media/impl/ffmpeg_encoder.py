@@ -9,7 +9,10 @@ from typing import Iterator
 from vidkit.core import Composition
 from vidkit.render import Encoder
 
+from ..contracts.command_builder import CommandBuilder
 from ..models.errors import MediaError, ToolNotFound
+from ..models.profile import EncodeProfile
+from .ffmpeg_command_builder import FfmpegCommandBuilder
 
 __all__ = ["FfmpegEncoder"]
 
@@ -21,24 +24,16 @@ class FfmpegEncoder(Encoder):
     'ffmpeg'
     """
 
-    def __init__(self, ffmpeg: str = "ffmpeg", crf: int = 20, preset: str = "medium") -> None:
+    def __init__(self, ffmpeg: str = "ffmpeg", profile: EncodeProfile | None = None, builder: CommandBuilder | None = None) -> None:
         self.executable = ffmpeg
-        self._crf, self._preset = crf, preset
+        self._profile = profile or EncodeProfile.sample()
+        self._builder = builder or FfmpegCommandBuilder()
 
     def _command(self, composition: Composition, audio: Path | None, out: Path) -> list[str]:
         exe = shutil.which(self.executable)
         if exe is None:
             raise ToolNotFound("ffmpeg was not found on PATH", fix="install ffmpeg and make sure `ffmpeg` runs in a terminal")
-        cmd = [exe, "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{composition.width}x{composition.height}",
-               "-r", str(composition.fps), "-i", "-"]
-        if audio is not None:
-            cmd += ["-i", str(audio)]
-        cmd += ["-vf", "scale=out_color_matrix=bt709:out_range=tv,format=yuv420p", "-colorspace", "bt709", "-color_primaries", "bt709",
-                "-color_trc", "bt709", "-color_range", "tv", "-c:v", "libx264", "-profile:v", "high", "-crf", str(self._crf),
-                "-preset", self._preset, "-g", "60"]
-        if audio is not None:
-            cmd += ["-c:a", "aac", "-b:a", "128k", "-shortest"]
-        return cmd + ["-movflags", "+faststart", str(out)]
+        return self._builder.build(exe, composition, audio, out, self._profile)
 
     @staticmethod
     def _close(stream) -> None:

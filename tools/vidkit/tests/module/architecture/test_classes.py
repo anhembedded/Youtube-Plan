@@ -14,7 +14,7 @@ DATA_ALLOWLIST = {
     "core.MediaFacts": "immutable value", "core.Ctx": "immutable value", "niche.NicheProfile": "immutable value with one pure conversion (to_theme), no behaviour that could vary",
     "niche.SingleObjectRequest": "immutable value", "project.BuildRequest": "immutable value", "project.BuildResult": "immutable value",
     "project.Dependencies": "immutable value", "qa.Finding": "immutable value", "scene.Slot": "immutable value", "scene.Join": "immutable value",
-    "scene.PlacedLayer": "immutable value",
+    "scene.PlacedLayer": "immutable value", "media.EncodeProfile": "immutable value (two named levels, no behaviour that could vary)",
     "core.VidkitError": "exception", "assets.AssetError": "exception", "assets.FontNotFound": "exception",
     "assets.ImageTooLarge": "exception", "media.MediaError": "exception", "media.ToolNotFound": "exception", "qa.LintFailed": "exception", "qa.CheckFailed": "exception", "qa.QaError": "exception", "scene.SceneError": "exception",
 }
