@@ -1,0 +1,86 @@
+import tempfile
+import unittest
+from pathlib import Path
+
+from vidkit.audio import AudioError, Cue, MarkdownScriptVoiceReader, SceneSpan, SrtReader, WordSceneAligner
+
+SRT = "﻿1\r\n00:00:00,500 --> 00:00:02,500\r\nThis sword is old.\r\n\r\n2\r\n00:00:03,000 --> 00:00:05,000\r\nLook at the\r\nhandle, not the blade.\r\n\r\n3\r\n00:00:06,000 --> 00:00:08,000\r\nFollow us.\r\n"
+SCRIPT = """# Script
+## 1. Brief
+| SC-9 | not here | x |
+## 2. Scenes
+| Scene | Time | Voice-over | Picture |
+| :--- | :--- | :--- | :--- |
+| SC-1 (S) | 0-8 | This sword is old. [FX-01] | a |
+| SC-2 (C) | 8-20 | Look at the handle, not the blade. | b |
+| SC-3 (A) | 20-30 | Follow us. | c |
+## 3. Next
+| SC-4 | 1 | not this | x |
+"""
+
+
+def write(tmp: Path, name: str, text: str) -> Path:
+    path = tmp / name
+    path.write_text(text, encoding="utf-8", newline="")
+    return path
+
+
+class TestSrt(unittest.TestCase):
+    def test_srt_with_windows_line_endings_and_a_byte_order_mark_is_read_into_timed_cues(self):
+        """Subtitles (reading and checking only; making them is later work): three cues with their seconds on the voice clock; the lines of a two-line cue are joined by a space."""
+        with tempfile.TemporaryDirectory() as tmp:
+            cues = SrtReader().read(write(Path(tmp), "a.srt", SRT))
+        self.assertEqual(cues, [Cue(0.5, 2.5, "This sword is old."), Cue(3.0, 5.0, "Look at the handle, not the blade."), Cue(6.0, 8.0, "Follow us.")])
+
+    def test_a_file_without_cues_or_with_a_bad_time_is_an_audio_error_naming_the_file(self):
+        """Subtitles (reading and checking only; making them is later work): an empty file, a time line that is not a time and a cue that ends before it starts are errors with a fix."""
+        with tempfile.TemporaryDirectory() as tmp:
+            for text in ("nothing here\n", "1\n00:00 --> 00:01\nhi\n", "1\n00:00:05,000 --> 00:00:01,000\nhi\n"):
+                with self.assertRaises(AudioError) as cm:
+                    SrtReader().read(write(Path(tmp), "b.srt", text))
+                self.assertIn("b.srt", str(cm.exception))
+                self.assertIn("fix:", str(cm.exception))
+
+
+class TestScriptVoice(unittest.TestCase):
+    def test_the_voice_over_column_of_the_scene_table_is_read_without_tags_and_without_other_tables(self):
+        """VK-10: the rows under the scene heading give (name, voice-over) in order, `[FX-01]` removed, rows of other sections ignored."""
+        with tempfile.TemporaryDirectory() as tmp:
+            rows = MarkdownScriptVoiceReader().read(write(Path(tmp), "s.md", SCRIPT))
+        self.assertEqual(rows, [("SC-1", "This sword is old."), ("SC-2", "Look at the handle, not the blade."), ("SC-3", "Follow us.")])
+
+    def test_a_script_without_the_table_is_an_error_and_the_template_words_are_parameters(self):
+        """D-076: another heading, name pattern and column read another template; a script with no such table is an AudioError."""
+        text = "## Cảnh\n| C1 | Xin chào bạn |\n| C2 | Tạm biệt |\n"
+        with tempfile.TemporaryDirectory() as tmp:
+            path = write(Path(tmp), "v.md", text)
+            self.assertEqual(MarkdownScriptVoiceReader(heading=r"^## Cảnh", name_pattern=r"C\d", column=1).read(path), [("C1", "Xin chào bạn"), ("C2", "Tạm biệt")])
+            with self.assertRaises(AudioError):
+                MarkdownScriptVoiceReader().read(path)
+
+
+class TestAligner(unittest.TestCase):
+    CUES = [Cue(0.5, 2.5, "This sword is old."), Cue(3.0, 5.0, "Look at the handle, not the blade."), Cue(6.0, 8.0, "Follow us.")]
+    SCENES = [("SC-1", "This sword is old."), ("SC-2", "Look at the handle, not the blade."), ("SC-3", "Follow us.")]
+
+    def test_each_scene_starts_where_its_first_word_is_said_and_the_last_ends_with_the_tail(self):
+        """VK-10: scene 1 starts at 0, scene 2 at the second its first word is said (3.0), scene 3 at 6.0; the last ends at the last cue plus the tail; spans
+        are contiguous."""
+        spans = WordSceneAligner().align(self.SCENES, self.CUES, tail=4.0)
+        self.assertEqual(spans, [SceneSpan("SC-1", 0.0, 3.0), SceneSpan("SC-2", 3.0, 6.0), SceneSpan("SC-3", 6.0, 12.0)])
+
+    def test_a_phrase_is_found_at_the_second_its_words_are_said(self):
+        """VK-10: "the handle" in scene 2 (words: Look at the handle ...; seven words spread over 3.0 to 5.0) is word 2, said at 3.0 + 2 x 2/7."""
+        aligner = WordSceneAligner()
+        spans = aligner.align(self.SCENES, self.CUES)
+        self.assertAlmostEqual(aligner.time_of("the handle", self.SCENES[1][1], spans[1], self.CUES), 3.0 + 2 * 2.0 / 7, places=9)
+        self.assertAlmostEqual(aligner.time_of("Follow", self.SCENES[2][1], spans[2], self.CUES), 6.0, places=9)
+        with self.assertRaises(AudioError):
+            aligner.time_of("a different phrase", self.SCENES[1][1], spans[1], self.CUES)
+
+    def test_words_that_differ_from_the_script_are_reported_at_the_first_difference(self):
+        """Subtitles (reading and checking only; making them is later work): subtitles made from another text are refused with the word position, so a stale subtitle file cannot be used silently."""
+        changed = [Cue(0.5, 2.5, "This blade is old."), *self.CUES[1:]]
+        with self.assertRaises(AudioError) as cm:
+            WordSceneAligner().align(self.SCENES, changed)
+        self.assertIn("word 1", str(cm.exception))

@@ -1,0 +1,38 @@
+"""Reads the voice-over of each scene from a Markdown script table."""
+from __future__ import annotations
+
+import re
+from pathlib import Path
+
+from ..contracts.speech import ScriptVoiceReader
+from ..models.errors import AudioError
+
+__all__ = ["MarkdownScriptVoiceReader"]
+
+
+class MarkdownScriptVoiceReader(ScriptVoiceReader):
+    """The table under the heading that matches `heading`: each row whose first cell matches `name_pattern` gives a scene, and its voice-over is the cell
+    at `column` (0-based) with bracketed tags such as `[FX-01]` removed. The words that belong to a niche's script template are parameters (D-076).
+
+    >>> MarkdownScriptVoiceReader().read.__name__
+    'read'
+    """
+
+    def __init__(self, heading: str = r"^## 2\.", name_pattern: str = r"SC-\d+", column: int = 2) -> None:
+        self._heading, self._name, self._column = re.compile(heading, re.M), re.compile(name_pattern), column
+
+    def read(self, script: Path) -> list[tuple[str, str]]:
+        text = Path(script).read_text(encoding="utf-8")
+        m = self._heading.search(text)
+        if not m:
+            raise AudioError("the script has no scene table", file=str(script), fix=f"add a table under a heading that matches {self._heading.pattern!r}")
+        body = re.split(r"^## ", text[m.end():], maxsplit=1, flags=re.M)[0]
+        rows = []
+        for line in body.splitlines():
+            cells = [c.strip() for c in line.strip().strip("|").split("|")]
+            found = self._name.match(cells[0]) if cells else None
+            if found and len(cells) > self._column:
+                rows.append((found.group(0), re.sub(r"\s*\[[^\]]*\]\s*", " ", cells[self._column]).strip()))
+        if not rows:
+            raise AudioError("the scene table has no scene rows", file=str(script), fix=f"start each row with a name that matches {self._name.pattern!r}")
+        return rows
