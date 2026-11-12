@@ -162,7 +162,7 @@ Trang theo dõi cho owner (tự sinh từ các sổ): [Docs/Status.md](Status.md
 | 2026-11-05 | Bản đồ video thử 01 vẽ từ dữ liệu miền công cộng Natural Earth; trợ lý làm sẵn hình và đoạn chuyển động bản đồ ([D-022](Decisions/D-022_map-from-natural-earth.md)) | The owner | *"duyệt A. bạn có gen cái video cho phần đó dc ko"* (chat, 2026-11-05) |
 | 2026-11-04 | AMN-8 vào De-risk trước, AMN-9 sau ([D-017](Decisions/D-017_amn8-derisk-first-amn9-later.md)) | The owner | *"lamf xong AMN-8 rui lam AMN-9 sau"* (chat, 2026-11-04) |
 Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nhất của owner (Clarify C7).
-
+| 2026-11-12 | Duyệt bộ thiết kế mười mô-đun của `vidkit` (EPIC-009L): [modules/](../tools/vidkit/docs/modules/README.md) | The owner | *"EPIC-009L: duyệt. làm EPIC-009W"* (chat, 2026-11-12) |
 ## 4. Decision log
 | ID | Quyết định (Decision) | Phạm vi | Trạng thái | Ngày |
 | :--- | :--- | :--- | :--- | :--- |
@@ -246,6 +246,7 @@ Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nh�
 | D-080 | `vidkit`: mỗi video có thư mục `produce/`, mỗi dự án dựng một thư mục riêng và mã `VP-nnn` — [chi tiết](Decisions/D-080_vidkit-produce-folder-and-project-ids.md) | R-14, R-19, C1, D-079 | Accepted | 2026-11-12 |
 | D-081 | `vidkit`: video 07 dựng lại bằng vidkit để thử tính khả thi, không khớp từng khung bản cũ — [chi tiết](Decisions/D-081_vidkit-rebuild-video-07-for-feasibility.md) | R-14, R-19, C1, D-067, D-080 | Accepted | 2026-11-12 |
 | D-082 | `vidkit`: rà soát bằng tác nhân cùng loại mô hình được chấp nhận; phụ đề tô sáng từng từ được duyệt làm, không thêm công cụ — [chi tiết](Decisions/D-082_vidkit-same-model-review-and-word-highlight.md) | R-14, R-19, C1, D-067, D-070 | Accepted | 2026-11-12 |
+| D-083 | `vidkit`: cách gỡ `render_lib.py` và công cụ dựng cũ (đề xuất B rồi C, chờ owner) — [chi tiết](Decisions/D-083_vidkit-retire-render-lib.md) | R-14, R-19, C1, D-056, D-067, D-081 | Proposed | 2026-11-12 |
 | D-049 | AMN-8: thử lời mời tương tác trong video, xen kẽ có và không có, từ video kế tiếp — [chi tiết](Decisions/D-049_amn8-cta-ab-test.md) | A12, A21, R-12, KPI-3, KPI-4 | Accepted | 2026-11-10 |
 | D-020 | Dùng ảnh di tích Đồng Dương trong sách Parmentier 1918 (miền công cộng) cho video thử của AMN-8 — [chi tiết](Decisions/D-020_use-public-domain-parmentier-1918-photos.md) | Gate 3, C1, C7 | Accepted (dòng ghi nguồn đổi theo D-027) | 2026-11-04 |
 

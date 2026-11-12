@@ -1,13 +1,13 @@
 # vidkit — Thiết kế mô-đun `fx`
 
-**Trạng thái:** v0.1 (tài liệu sống theo D-075), viết cùng mã ở EPIC-009P; bản cài đặt đầu của mười ba hiệu ứng có clip mẫu và ảnh vàng; chưa qua rà soát độc lập. **Thuật ngữ:** [Vocabulary §4](../../../../Docs/VOCABULARY/README.md#4-thuật-ngữ-bộ-công-cụ-dựng-video-vidkit). **Kiến trúc:** [SAD](../SAD.md) §4. **Quy tắc mã:** `.agents/rules/vidkit-code-rules.md`. **Danh mục:** [fx/README.md](../fx/README.md). **Clip mẫu:** [demos/fx](../../demos/fx/README.md).
+**Trạng thái:** v0.1 (tài liệu sống theo D-075), viết cùng mã ở EPIC-009P; bản cài đặt đầu của mười bốn hiệu ứng trong `fx` (mười lăm trong danh mục, `Crossfade` FX-11 ở `scene`) có clip mẫu và ảnh vàng; chưa qua rà soát độc lập. **Thuật ngữ:** [Vocabulary §4](../../../../Docs/VOCABULARY/README.md#4-thuật-ngữ-bộ-công-cụ-dựng-video-vidkit). **Kiến trúc:** [SAD](../SAD.md) §4. **Quy tắc mã:** `.agents/rules/vidkit-code-rules.md`. **Danh mục:** [fx/README.md](../fx/README.md). **Clip mẫu:** [demos/fx](../../demos/fx/README.md).
 
 ## At a glance
 - **Việc của mô-đun:** các lớp hiệu ứng và chuyển cảnh trực quan, mỗi hiệu ứng một class có mã `FX-nn` (D-078): chuyển động của ảnh, lia camera, rọi sáng, thước đo, kính lúp, so sánh hai ảnh, ba loại thẻ, hành trình trên bản đồ, và hai chuyển cảnh (mở mềm, quét).
 - **Không làm:** nội dung riêng của kênh (chữ trong thẻ, quy tắc "bản đồ không vẽ biên giới", trần tốc độ đẩy, nhãn nào đi với cảnh nào): là dữ liệu hay quy tắc của gói ngách (D-076, D-077). Không đọc tệp, không tạo camera hay bộ lấy mẫu (nhận qua hàm khởi tạo).
 - **Phụ thuộc:** `core` và `scene` qua gói gốc, Pillow để vẽ hình; không nhập mô-đun nào khác.
 - **Yêu cầu phục vụ:** VK-04, VK-05, VK-06, VK-11, VK-13, VK-14; D-076, D-078.
-- **Giới hạn:** bản đầu: mỗi hiệu ứng làm phần kỹ thuật chung, chưa chỉnh mắt nhìn; chưa có sổ đăng ký hiệu ứng nối vào `project` (VK-14 mới được chứng minh bằng test lớp lạ, EPIC-009V nối); mỗi tệp tối đa 400 dòng, mỗi hàm 40 dòng.
+- **Giới hạn:** bản đầu: mỗi hiệu ứng làm phần kỹ thuật chung, chưa chỉnh mắt nhìn; sổ đăng ký hiệu ứng nằm ở `project` (`standard_layer_registry`, `standard_transition_registry`, một nhà máy cho mỗi `FX-nn`, EPIC-009P đến V); mỗi tệp tối đa 400 dòng, mỗi hàm 40 dòng.
 - **Xong khi:** owner duyệt từng hiệu ứng qua clip mẫu; mọi hiệu ứng có ảnh vàng (đã có), test hợp đồng chung tự chạy (đã có), thiết kế qua rà soát độc lập.
 - **Chờ:** nhận xét của owner; rà soát độc lập (D-070).
 - **Tiếp theo:** sửa theo nhận xét; gói ngách mang quy tắc kênh (EPIC-009V).
@@ -95,7 +95,7 @@ Nhập `core` (`Effect`, `Camera`, `ImageSampler`, `Picture`, `Canvas`, `Ctx`, `
 | Module | `test_every_layer_satisfies_the_contract` (mọi lớp hiệu ứng tự được kiểm), `test_index_and_code_agree`, `test_every_effect_class_has_a_valid_unique_id`, `test_index_ids_run_without_gaps_or_reuse` (đã có) | VK-47, D-078 |
 | Module | `test_an_overlay_draws_nothing_outside_its_span_and_something_inside`, `test_an_overlay_moves_while_it_is_shown`, `test_effects_fade_in_and_out`, `test_spotlight_dims_outside_the_box_and_keeps_the_box_bright`, `test_loupe_ring_marks_exactly_what_the_big_circle_shows`, `test_scale_bracket_grows_along_the_object_and_sits_under_it`, `test_map_journey_*`, `test_split_compare_*`, `test_cards_*`, `test_soft_open_*`, `test_wipe_reveals_from_left_to_right` (đã có) | VK-05, VK-06, VK-11 |
 | Module | `test_push_has_no_ceiling_unless_the_caller_sets_one`, `test_a_new_layer_can_be_added_without_editing_scene` (đã có) | D-076, VK-14 |
-| Regression | `test_each_installed_effect_has_a_golden_frame_and_matches_it_exactly`: mười ba ảnh vàng, mỗi cái kèm khung "không có hiệu ứng" để ảnh vàng thấy được hiệu ứng (đã có) | VK-13, VK-29 |
+| Regression | `test_each_installed_effect_has_a_golden_frame_and_matches_it_exactly`: mười lăm ảnh vàng, mỗi cái kèm khung "không có hiệu ứng" để ảnh vàng thấy được hiệu ứng (đã có) | VK-13, VK-29 |
 
 ## 8. Phủ yêu cầu
 | Yêu cầu | Hợp đồng | Test |

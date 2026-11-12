@@ -1,0 +1,693 @@
+{
+ "lang": "en",
+ "schema": 1,
+ "tail": 4.0,
+ "join": {
+  "fx": "FX-11",
+  "seconds": 0.5
+ },
+ "sound_levels": {
+  "SFX-01": -19,
+  "SFX-02": -20,
+  "SFX-04": -22,
+  "SFX-05": -16,
+  "SFX-07": -16,
+  "SFX-08": -22
+ },
+ "pictures": {
+  "VA-01": "VA-01_buddha-altarpiece-1942.149-print.jpg",
+  "VA-03": "VA-03_map-angkor-bienhoa_en.jpg",
+  "VA-04": "VA-04_shakyamuni-1970.63-print.jpg"
+ },
+ "loudness": {
+  "lufs": -14,
+  "true_peak_db": -1.5
+ },
+ "phrases": {
+  "vi": {
+   "royal crown": "bảo quan",
+   "Mathura": "Mathura",
+   "twenty-six point eight": "hai mươi sáu phẩy tám",
+   "Vajrayana": "Kim Cương thừa",
+   "lotus bud": "nụ sen",
+   "Sambhogakaya": "Báo thân",
+   "southern Vietnam": "Thành phố Hồ Chí Minh",
+   "Why do you think": "Theo bạn",
+   "Objects of Asia": "Objects of Asia",
+   "overlooked story": "ít ai để ý"
+  }
+ },
+ "scenes": [
+  {
+   "name": "SC-1",
+   "source": "Real museum photograph · The Cleveland Museum of Art · 1942.149 · CC0",
+   "title": {
+    "text": {
+     "$lang": {
+      "en": "WHY A ROYAL CROWN?",
+      "vi": "VÌ SAO ĐỘI BẢO QUAN?"
+     }
+    },
+    "at": 0.4
+   },
+   "cameras": {
+    "main": {
+     "picture": "VA-01",
+     "keys": [
+      {
+       "t": 0,
+       "x": 1239,
+       "y": 1900,
+       "w": 2300
+      },
+      {
+       "t": {
+        "say": "royal crown",
+        "plus": -0.3
+       },
+       "x": 1239,
+       "y": 1900,
+       "w": 2300
+      },
+      {
+       "t": {
+        "say": "royal crown",
+        "plus": 1.6
+       },
+       "x": 1204,
+       "y": 1750,
+       "w": 1000
+      }
+     ]
+    }
+   },
+   "layers": [
+    {
+     "fx": "FX-02",
+     "picture": "VA-01",
+     "camera": "main"
+    },
+    {
+     "fx": "FX-03",
+     "camera": "main",
+     "box": [
+      1062,
+      1558,
+      1380,
+      1982
+     ],
+     "span": [
+      {
+       "say": "royal crown",
+       "plus": 1.2
+      },
+      "end"
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "id": "SFX-08",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "name": "SC-2",
+   "source": "Images: The Cleveland Museum of Art · 1942.149 · 1970.63 · CC0",
+   "layers": [
+    {
+     "fx": "FX-06",
+     "pictures": [
+      "VA-01",
+      "VA-04"
+     ],
+     "boxes": [
+      [
+       900,
+       1500,
+       1560,
+       2250
+      ],
+      [
+       1000,
+       300,
+       1700,
+       1100
+      ]
+     ]
+    },
+    {
+     "fx": "FX-07",
+     "lines": {
+      "$lang": {
+       "en": [
+        "ANGKOR · 12TH CENTURY / CROWN & REGALIA",
+        "MATHURA · CA. 120 CE / MONASTIC ROBE · NO CROWN"
+       ],
+       "vi": [
+        "ANGKOR · THẾ KỶ 12 / BẢO QUAN & TRANG SỨC",
+        "MATHURA · KHOẢNG NĂM 120 / PHÁP Y GIẢN DỊ · KHÔNG BẢO QUAN"
+       ]
+      }
+     },
+     "span": [
+      {
+       "say": "Mathura"
+      },
+      "end"
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "id": "SFX-01",
+     "at": 0.2
+    },
+    {
+     "id": "SFX-02",
+     "at": {
+      "say": "Mathura",
+      "plus": 0.4
+     }
+    }
+   ]
+  },
+  {
+   "name": "SC-3",
+   "source": "Real museum photograph · The Cleveland Museum of Art · 1942.149 · CC0",
+   "cameras": {
+    "main": {
+     "picture": "VA-01",
+     "keys": [
+      {
+       "t": 0,
+       "x": 1239,
+       "y": 1700,
+       "w": 1700
+      },
+      {
+       "t": "end",
+       "x": 1239,
+       "y": 1700,
+       "w": 2900
+      }
+     ]
+    }
+   },
+   "layers": [
+    {
+     "fx": "FX-02",
+     "picture": "VA-01",
+     "camera": "main"
+    },
+    {
+     "fx": "FX-04",
+     "camera": "main",
+     "box": [
+      708,
+      425,
+      1770,
+      2956
+     ],
+     "label": {
+      "$lang": {
+       "en": "OVERALL HEIGHT: 26.8 CM / 10.5 IN",
+       "vi": "26,8 CM / 10,5 INCH · CHIỀU CAO TỔNG THỂ"
+      }
+     },
+     "span": [
+      {
+       "say": "twenty-six point eight",
+       "plus": -0.5
+      },
+      "end"
+     ]
+    },
+    {
+     "fx": "FX-07",
+     "lines": {
+      "$lang": {
+       "en": [
+        "VAJRAYANA: MEDITATION ICON & RITUAL AID"
+       ],
+       "vi": [
+        "KIM CƯƠNG THỪA: BỔN TÔN QUÁN TƯỞNG & NGHI LỄ"
+       ]
+      }
+     },
+     "span": [
+      {
+       "say": "Vajrayana",
+       "plus": -0.3
+      },
+      "end"
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "id": "SFX-04",
+     "at": {
+      "say": "twenty-six point eight",
+      "plus": -0.3
+     }
+    }
+   ]
+  },
+  {
+   "name": "SC-4",
+   "source": "Real museum photograph · The Cleveland Museum of Art · 1942.149 · CC0",
+   "cameras": {
+    "main": {
+     "picture": "VA-01",
+     "keys": [
+      {
+       "t": 0,
+       "x": 1239,
+       "y": 900,
+       "w": 1100
+      },
+      {
+       "t": {
+        "say": "lotus bud",
+        "plus": -0.6
+       },
+       "x": 1239,
+       "y": 1300,
+       "w": 1100
+      },
+      {
+       "t": {
+        "say": "lotus bud",
+        "plus": 0.4
+       },
+       "x": 1239,
+       "y": 2300,
+       "w": 1000
+      }
+     ]
+    }
+   },
+   "layers": [
+    {
+     "fx": "FX-02",
+     "picture": "VA-01",
+     "camera": "main"
+    },
+    {
+     "fx": "FX-03",
+     "camera": "main",
+     "box": [
+      1062,
+      2336,
+      1416,
+      2513
+     ],
+     "span": [
+      {
+       "say": "lotus bud",
+       "plus": 0.2
+      },
+      "end"
+     ]
+    },
+    {
+     "fx": "FX-07",
+     "lines": {
+      "$lang": {
+       "en": [
+        "BODHI TREE · SITE OF ENLIGHTENMENT"
+       ],
+       "vi": [
+        "TÁN CÂY BỒ ĐỀ · NƠI THÀNH ĐẠO"
+       ]
+      }
+     },
+     "span": [
+      0.5,
+      {
+       "say": "lotus bud",
+       "plus": -0.8
+      }
+     ]
+    },
+    {
+     "fx": "FX-07",
+     "lines": {
+      "$lang": {
+       "en": [
+        "LOTUS BUD · SYMBOL OF AWAKENING"
+       ],
+       "vi": [
+        "NỤ SEN · BIỂU TƯỢNG GIÁC NGỘ"
+       ]
+      }
+     },
+     "span": [
+      {
+       "say": "lotus bud",
+       "plus": -0.2
+      },
+      "end"
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "id": "SFX-02",
+     "at": {
+      "say": "lotus bud",
+      "plus": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "name": "SC-5",
+   "source": "Real museum photograph · The Cleveland Museum of Art · 1942.149 · CC0",
+   "cameras": {
+    "main": {
+     "picture": "VA-01",
+     "keys": [
+      {
+       "t": 0,
+       "x": 1239,
+       "y": 2150,
+       "w": 1300
+      },
+      {
+       "t": "end",
+       "x": 1204,
+       "y": 1700,
+       "w": 900
+      }
+     ]
+    }
+   },
+   "layers": [
+    {
+     "fx": "FX-02",
+     "picture": "VA-01",
+     "camera": "main"
+    },
+    {
+     "fx": "FX-10",
+     "lines": {
+      "$lang": {
+       "en": [
+        "SAMBHOGAKĀYA · ENJOYMENT BODY OF THE BUDDHA",
+        "PERFECTED ENLIGHTENMENT (NOT WORLDLY POWER)"
+       ],
+       "vi": [
+        "BÁO THÂN PHẬT · SAMBHOGAKĀYA",
+        "BIỂU TƯỢNG GIÁC NGỘ VIÊN MÃN (KHÔNG PHẢI QUYỀN LỰC THẾ GIAN)"
+       ]
+      }
+     },
+     "span": [
+      {
+       "say": "Sambhogakaya"
+      },
+      {
+       "say": "Sambhogakaya",
+       "plus": 9.0
+      }
+     ]
+    },
+    {
+     "fx": "FX-07",
+     "lines": {
+      "$lang": {
+       "en": [
+        "CLEVELAND: MAHAYANA / TANTRIC · IDENTITY UNKNOWN"
+       ],
+       "vi": [
+        "CLEVELAND: ĐẠI THỪA / MẬT GIÁO · KHUYẾT DANH"
+       ]
+      }
+     },
+     "span": [
+      {
+       "say": "Sambhogakaya",
+       "plus": 12.0
+      },
+      "end"
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "id": "SFX-08",
+     "at": {
+      "say": "Sambhogakaya",
+      "plus": -0.2
+     }
+    }
+   ]
+  },
+  {
+   "name": "SC-6",
+   "source": "Map: Natural Earth",
+   "cameras": {
+    "main": {
+     "picture": "VA-03",
+     "keys": [
+      {
+       "t": 0,
+       "x": 540,
+       "y": 960,
+       "w": 1080
+      },
+      {
+       "t": "end",
+       "x": 560,
+       "y": 1000,
+       "w": 960
+      }
+     ]
+    }
+   },
+   "layers": [
+    {
+     "fx": "FX-02",
+     "picture": "VA-03",
+     "camera": "main"
+    },
+    {
+     "fx": "FX-08",
+     "camera": "main",
+     "points": [
+      [
+       290,
+       724
+      ],
+      [
+       600,
+       900
+      ],
+      [
+       780,
+       1200
+      ]
+     ],
+     "draw_seconds": 2.5,
+     "span": [
+      {
+       "say": "southern Vietnam",
+       "plus": -3.0
+      },
+      "end"
+     ],
+     "map": {
+      "layers": [
+       "coastline",
+       "country_borders"
+      ],
+      "names": [
+       "Angkor",
+       "Cambodia",
+       "Vietnam",
+       "Bien Hoa",
+       "Ho Chi Minh City"
+      ]
+     }
+    },
+    {
+     "fx": "FX-07",
+     "lines": {
+      "$lang": {
+       "en": [
+        "ANGKOR KHMER STYLE · MID-12TH CENTURY"
+       ],
+       "vi": [
+        "NGHỆ THUẬT KHMER THỜI ANGKOR (THẾ KỶ 12)"
+       ]
+      }
+     },
+     "span": [
+      0.4,
+      {
+       "say": "southern Vietnam",
+       "plus": -0.6
+      }
+     ]
+    },
+    {
+     "fx": "FX-07",
+     "lines": {
+      "$lang": {
+       "en": [
+        "FINDSPOT: NEAR HO CHI MINH CITY (SOUTHERN VIETNAM)"
+       ],
+       "vi": [
+        "NƠI TÌM THẤY: GẦN TP. HỒ CHÍ MINH (NAM BỘ)"
+       ]
+      }
+     },
+     "span": [
+      {
+       "say": "southern Vietnam",
+       "plus": -0.3
+      },
+      "end"
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "id": "SFX-01",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "name": "SC-7",
+   "source": "Image: The Cleveland Museum of Art · 1942.149 · CC0",
+   "layers": [
+    {
+     "fx": "FX-01",
+     "picture": "VA-01",
+     "dz": 0.03
+    },
+    {
+     "fx": "FX-07",
+     "lines": {
+      "$lang": {
+       "en": [
+        "PARIS (BOUASSE-LEBEL) → CLEVELAND (1942)",
+        "ARTISAN: UNKNOWN"
+       ],
+       "vi": [
+        "PARIS (BOUASSE-LEBEL) → CLEVELAND (1942)",
+        "NGHỆ NHÂN: KHUYẾT DANH"
+       ]
+      }
+     },
+     "span": [
+      1.0,
+      "end"
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "id": "SFX-08",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "name": "SC-8",
+   "source": "Image: The Cleveland Museum of Art · 1942.149 · CC0",
+   "layers": [
+    {
+     "fx": "FX-01",
+     "picture": "VA-01",
+     "dz": 0.03
+    },
+    {
+     "fx": "FX-09",
+     "lines": {
+      "$lang": {
+       "en": [
+        "WHY PORTRAY THE BUDDHA WITH ROYAL REGALIA?"
+       ],
+       "vi": [
+        "VÌ SAO THỂ HIỆN ĐỨC PHẬT NHƯ MỘT PHÁP VƯƠNG?"
+       ]
+      }
+     },
+     "y": 0.5,
+     "span": [
+      {
+       "say": "Why do you think"
+      },
+      {
+       "say": "Objects of Asia",
+       "plus": -0.3
+      }
+     ]
+    },
+    {
+     "fx": "FX-07",
+     "lines": {
+      "$lang": {
+       "en": [
+        "Objects of Asia · Every object, an overlooked story"
+       ],
+       "vi": [
+        "Objects of Asia · Mỗi cổ vật, một điều ít ai để ý"
+       ]
+      }
+     },
+     "span": [
+      {
+       "say": "Objects of Asia"
+      },
+      {
+       "say": "overlooked story",
+       "plus": 0.8
+      }
+     ]
+    },
+    {
+     "fx": "FX-10",
+     "lines": [
+      "ALTARPIECE WITH BUDDHA ENTHRONED",
+      "Bronze · H 26.8 cm",
+      "Khmer, Angkor style, mid-12th century",
+      "The Cleveland Museum of Art · 1942.149"
+     ],
+     "span": [
+      {
+       "say": "overlooked story",
+       "plus": 1.0
+      },
+      "end"
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "id": "SFX-08",
+     "at": 0.2
+    },
+    {
+     "id": "SFX-05",
+     "at": {
+      "say": "overlooked story",
+      "plus": 1.1
+     }
+    },
+    {
+     "id": "SFX-07",
+     "at": {
+      "say": "overlooked story",
+      "plus": 1.6
+     }
+    }
+   ]
+  }
+ ]
+}

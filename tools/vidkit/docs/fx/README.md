@@ -7,8 +7,8 @@
 - **Không làm:** nêu quy tắc của kênh hay ngách (ví dụ "cảnh nào phải có hiệu ứng nào", CH-15 của AMN-8): đó là bộ quy tắc của gói ngách (D-076, D-077).
 - **Giới hạn:** bảng là đăng ký, có thể rộng hơn năm cột (quy tắc tài liệu 14). Test `test_effect_index.py` bắt máy việc bảng và mã lệch nhau.
 - **Xong khi:** mọi hiệu ứng ở trạng thái "đã cài" có lớp, ví dụ chạy được, ảnh vàng (VK-13) và test; hiệu ứng "dự kiến" chưa có lớp.
-- **Chờ:** cài các hiệu ứng dự kiến ở EPIC-009P.
-- **Tiếp theo:** FX-02 đến FX-10 theo thứ tự bảng.
+- **Chờ:** owner xem clip mẫu của các hiệu ứng mới (đã cài đủ FX-01 đến FX-15) ở EPIC-009P.
+- **Tiếp theo:** thêm hiệu ứng mới khi cần (một hàng mới, một class, một ảnh vàng) theo thứ tự bảng.
 
 Clip demo của từng hiệu ứng (có tiếng động): [demos/fx](../../demos/fx/README.md).
 

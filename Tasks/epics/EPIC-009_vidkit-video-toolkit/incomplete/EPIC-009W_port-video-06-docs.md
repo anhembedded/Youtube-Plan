@@ -1,6 +1,6 @@
 # EPIC-009W — Mốc 5: chuyển video 06, hoàn thiện tài liệu, gỡ `render_lib.py`
 
-**Status:** 🔵 Backlog
+**Status:** 🟡 In progress
 **Source:** Owner, chat 2026-11-11: *"bạn tạo epic đã, chia từng task rồi mới làm, phải design từng module nha, các hợp đồng với từng module nữa"*
 **Risk:** 🔴 — đổi mã làm hình hay âm thanh lệch bản đang dùng; chặn bằng ảnh vàng và test hồi quy
 **Size:** L — mã, test bốn tầng và đo; chi tiết sau khi duyệt thiết kế
@@ -42,3 +42,6 @@ Làm theo thiết kế đã duyệt, test trước, bốn tầng, mỗi hợp đ
 
 ## 6. Verification
 Mỗi tiêu chí ở mục 3 được kiểm bằng cách đọc tài liệu đối chiếu SPEC (và chạy `check_docs.py`). Chưa làm: Not done.
+
+## Resume
+Bắt đầu 2026-11-12 (sau khi owner duyệt EPIC-009L). **Đã có:** hai dự án video 06 `VP-003_en` và `VP-004_vi` (`produce/` của `crowned-buddha-altarpiece-2026`): `project.json`, `README.md`, `scenes.json` tám cảnh khai theo kịch bản 0.5.0 (hộp camera đọc từ ảnh, chữ Việt qua `$lang` lấy từ kịch bản Việt, `phrases.vi`), có trong `Videos/README.md`; kiểm trên bản sao tạm với giọng tổng hợp (không vào repo): lint sạch ở cả hai ngôn ngữ, mọi cụm `say` tìm thấy, bảng khung xem được. Tài liệu: `USAGE.md`, hướng dẫn dựng video `produce-video` trỏ tới `video-make`, README các dự án video 07 cập nhật, [D-083](../../../../Docs/Decisions/D-083_vidkit-retire-render-lib.md) đề xuất cách gỡ `render_lib.py` (chờ owner). **Chặn, cần owner:** (1) giọng và phụ đề cho kịch bản 0.5.0 (hiện `clips/VA-07_voice.mp3` là của bản 0.4.3) và bản Việt; (2) bản đồ `VA-03`: ảnh hiện vẽ đường ranh giới giữa các nước và nhãn CAMBODIA, VIETNAM, trái D-022; gói ngách AMN-8 từ chối dựng SC-6 (`MAP-LAYER`) cho tới khi có bản đồ chỉ có đường bờ biển (kịch bản mới cũng đổi điểm đến thành vùng TP. Hồ Chí Minh); (3) hàng `VA-02` của sổ tài sản (đồ họa thước, nay là FX-04) không có tệp: ghi "bỏ" hoặc nêu tệp; (4) D-083. **Việc kế tiếp sau khi có giọng và bản đồ:** `video-subtitles`, chỉnh mốc thẻ SC-5 (độ lệch giây đặt thử) và hộp bằng `video-frame`, `video-make` cả hai bản, rồi sửa guard và gỡ công cụ cũ theo D-083; rà soát độc lập nhóm V, W; ghi Notes, đóng task.

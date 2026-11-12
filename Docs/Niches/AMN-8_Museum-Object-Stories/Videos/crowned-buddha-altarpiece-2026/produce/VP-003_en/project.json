@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "VP-003",
+  "name": "crowned-buddha-altarpiece-2026",
+  "niche": "AMN-8",
+  "lang": "en",
+  "composition": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "inputs": {
+    "script": "../../S2_facts-and-script.md",
+    "voice": "../../clips/VA-07_voice.mp3",
+    "subtitles": "../../clips/VA-07_subtitles.srt",
+    "images": "../../images",
+    "sounds": "repo:Docs/Resources/Audio/SFX"
+  },
+  "output": "build"
+}

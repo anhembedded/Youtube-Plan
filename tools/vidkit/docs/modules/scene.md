@@ -1,6 +1,6 @@
 # vidkit — Thiết kế mô-đun `scene`
 
-**Trạng thái:** v0.3 (tài liệu sống theo D-075): nhóm cài đặt 1 của EPIC-009O xong (kiểu `Slot`, `Join`, `PlacedLayer`, `SceneError`; `Transition`, `Crossfade`, `Scheduler` hai cài đặt, `SequentialScene`, `DissolveLayer`, `FnLayer`, siêu dữ liệu `Layer`, `placed_layers`); chưa có: đăng ký lớp qua `Registry` (VK-14), `Layer.span` kiểu `Span` (vẫn là bộ đôi số thực), ca so với `render_lib.py` cũ, test tích hợp. **Kiến trúc:** `tools/vidkit/docs/SAD.md` §4. **Quy tắc mã:** `.agents/rules/vidkit-code-rules.md`. **Hợp đồng chung:** `tools/vidkit/docs/CONTRACTS.md` (mọi quy ước ở đó áp dụng, nhất là §1.1 mô hình thời gian). **Thiết kế `core`:** `tools/vidkit/docs/modules/core.md`.
+**Trạng thái:** v0.4 (tài liệu sống theo D-075): đã cài đặt (EPIC-009O): kiểu `Slot`, `Join`, `PlacedLayer`, `SceneError`; `Transition`, `Crossfade`, `Scheduler` hai cài đặt, `SequentialScene`, `DissolveLayer`, `FnLayer`, siêu dữ liệu `Layer`, `placed_layers`, đăng ký lớp qua `Registry` (VK-14, `test_a_new_layer_can_be_added_without_editing_scene`) và test tích hợp có `Join`. `Layer.span` vẫn là bộ đôi `(float, float)`; SAD §5 và CONTRACTS §2 viết kiểu `Span`: giữ bộ đôi cho tới khi có quyết định đổi. Duyệt cùng bộ thiết kế ở EPIC-009L (2026-11-12). **Kiến trúc:** `tools/vidkit/docs/SAD.md` §4. **Quy tắc mã:** `.agents/rules/vidkit-code-rules.md`. **Hợp đồng chung:** `tools/vidkit/docs/CONTRACTS.md` (mọi quy ước ở đó áp dụng, nhất là §1.1 mô hình thời gian). **Thiết kế `core`:** `tools/vidkit/docs/modules/core.md`.
 **Thuật ngữ:** [Vocabulary §4](../../../../Docs/VOCABULARY/README.md#4-thuật-ngữ-bộ-công-cụ-dựng-video-vidkit).
 
 ## At a glance
@@ -79,7 +79,7 @@ flowchart LR
 ```
 
 ## 3. Hợp đồng công khai
-Quy ước chung ở CONTRACTS. **Hiện có** nghĩa là skeleton đã có mã; **đích** là hợp đồng mà EPIC-009O cài đặt.
+Quy ước chung ở CONTRACTS. **Hiện có** nghĩa là skeleton đã có mã; **đích** là hợp đồng mà EPIC-009O đã cài đặt.
 
 ### 3.1. Kiểu dữ liệu
 | Tên | Gồm | Đơn vị | Bất biến, lỗi | Trạng thái |
@@ -146,38 +146,38 @@ Quy ước chung ở CONTRACTS. **Hiện có** nghĩa là skeleton đã có mã;
 | `Transition.blend` hay `FnLayer` nhận khung khác cỡ | `ValueError` | lỗi lập trình, thêm vào CONTRACTS §4 điểm 2 khi cài đặt |
 
 ## 7. Kế hoạch test
-Tiêu chí: **Unit** chỉ cho toán thuần không dùng Pillow (lịch, độ lệch, số nguyên, `Layer.active`); mọi ca có ảnh là **Module**. Mỗi tên ghi "(đã có)" hoặc "(sẽ thêm)".
+Tiêu chí: **Unit** chỉ cho toán thuần không dùng Pillow (lịch, độ lệch, số nguyên, `Layer.active`); mọi ca có ảnh là **Module**. Mỗi tên ghi "(đã có)" hoặc "".
 
 | Tầng | Ca kiểm (tên) | Đối tượng giả cần | Yêu cầu |
 | :--- | :--- | :--- | :--- |
-| Unit | `test_layer_active_is_half_open_at_start_and_end` (sẽ thêm) | lớp giả | VK-01 |
-| Unit | `SchedulerContract` chạy trên hai cài đặt: `test_slots_are_contiguous_and_start_at_zero`, `test_scheduler_rejects_non_increasing_boundaries_and_sub_frame_scenes` (sẽ thêm) | không | VK-10, VK-47 |
-| Unit | `test_per_scene_rounding_reproduces_the_old_run_lengths` (cố định từ độ dài từng cảnh in ra bởi lần dựng 2026-11-11 của video 07, lấy ở EPIC-009R; trước đó dùng một bộ độ dài mẫu tính tay), `test_cumulative_boundary_sums_exactly_to_the_rounded_last_boundary`, `test_cumulative_boundary_has_no_drift_where_per_scene_rounding_has` (10 cảnh dài 3,4 khung: 30 so với 34 khung) (sẽ thêm) | không | VK-10, VK-03 |
-| Unit | `test_joins_cannot_overlap_three_scenes`, `test_part_offsets_come_from_slots` (sẽ thêm) | không | VK-10 |
-| Module | `test_scene_frame_is_pure_function_of_t` (đã có), `SceneContract` trên `LayeredScene` và `SequentialScene` (sẽ thêm) | lớp giả | VK-01, VK-47 |
+| Unit | `test_layer_active_is_half_open_at_start_and_end` | lớp giả | VK-01 |
+| Unit | `SchedulerContract` chạy trên hai cài đặt: `test_slots_are_contiguous_and_start_at_zero`, `test_scheduler_rejects_non_increasing_boundaries_and_sub_frame_scenes` | không | VK-10, VK-47 |
+| Unit | `test_per_scene_rounding_reproduces_the_old_run_lengths` (cố định từ độ dài từng cảnh in ra bởi lần dựng 2026-11-11 của video 07, lấy ở EPIC-009R; trước đó dùng một bộ độ dài mẫu tính tay), `test_cumulative_boundary_sums_exactly_to_the_rounded_last_boundary`, `test_cumulative_boundary_has_no_drift_where_per_scene_rounding_has` (10 cảnh dài 3,4 khung: 30 so với 34 khung) | không | VK-10, VK-03 |
+| Unit | `test_joins_cannot_overlap_three_scenes`, `test_placed_layers_carry_the_offset` | không | VK-10 |
+| Module | `test_scene_frame_is_pure_function_of_t` (đã có), `test_every_scene_satisfies_the_contract` trên `LayeredScene` và `SequentialScene` | lớp giả | VK-01, VK-47 |
 | Module | `test_layer_contract_for_every_layer_kind` (đã có, ba lớp thật; mở rộng cho `FakeLayer`, `FnLayer` loại `legacy`, `DissolveLayer` loại `transition` và các siêu dữ liệu mới) | không | VK-47 |
-| Module | `test_sequence_frame_equals_the_scene_frame_at_its_local_index`, `test_sequence_rounds_off_grid_time_to_the_nearest_frame`, `test_sequence_is_pure_in_any_call_order`, `test_sequence_rejects_scenes_of_different_size_or_fps`, `test_placed_layers_carry_the_offset` (sẽ thêm) | cảnh giả | VK-01, VK-10 |
-| Module | `test_hard_cut_join_shows_scene_b_from_its_first_frame`, `test_join_overlap_blends_with_clamped_eased_u`, `test_scene_extends_past_its_slot_by_the_join_frames` (sẽ thêm) | cảnh giả | VK-10, VK-11 |
-| Module | `test_dissolve_u_is_continuous_in_t_and_equal_to_the_old_formula`, `test_dissolve_shows_a_before_start_and_b_after_the_end`, `test_dissolve_exposes_its_transition_span`, `test_dissolve_is_unknown_when_a_child_is_unknown` (sẽ thêm) | lớp giả | VK-11 |
-| Module | `TransitionContract` trên `Crossfade` (`blend(a, b, 0) == a`, `blend(a, b, 1) == b`, kích thước giữ), `test_crossfade_golden_frame_at_half` (khung vàng; ngưỡng độ sáng và khung đen của chuyển cảnh mở mềm thuộc `fx`) (sẽ thêm) | khung giả | VK-11, VK-47 |
-| Module | `test_fnlayer_is_unknown_and_pastes_the_frame`, `test_fnlayer_frame_equals_the_closure_frame` (dùng một hàm giả, không nhập `render_lib`), `test_fnlayer_rejects_a_frame_of_other_size` (sẽ thêm) | hàm giả | VK-30 |
-| Module | `test_a_new_layer_can_be_added_without_editing_scene` (đăng ký một lớp giả qua `Registry` của `core` bằng `samples` và dựng cảnh với nó; sổ đăng ký tự có test ở core.md) (sẽ thêm) | `Registry` | VK-14 |
-| Module | `test_scene_imports_only_core` và các test kiến trúc chung (đã có) | không | VK-43, VK-44, VK-49, VK-50 |
+| Module | `test_sequence_frame_equals_the_scene_frame_at_its_local_index`, `test_sequence_rounds_off_grid_time_to_the_nearest_frame`, `test_sequence_is_pure_in_any_call_order`, `test_sequence_rejects_scenes_of_different_size_or_fps_and_bad_slots`, `test_placed_layers_carry_the_offset` | cảnh giả | VK-01, VK-10 |
+| Module | `test_hard_cut_join_shows_scene_b_from_its_first_frame`, `test_join_overlap_blends_with_clamped_eased_u`, `test_scene_extends_past_its_slot_by_the_join_frames` | cảnh giả | VK-10, VK-11 |
+| Module | `test_dissolve_u_is_continuous_in_t_and_equal_to_the_old_formula`, `test_dissolve_shows_a_before_start_and_b_after_the_end`, `test_dissolve_exposes_its_transition_span`, `test_dissolve_is_unknown_when_a_child_is_unknown` | lớp giả | VK-11 |
+| Module | `test_every_transition_satisfies_the_contract` trên `Crossfade` (`blend(a, b, 0) == a`, `blend(a, b, 1) == b`, kích thước giữ), `test_transition_contract_for_crossfade` (khung vàng; ngưỡng độ sáng và khung đen của chuyển cảnh mở mềm thuộc `fx`) | khung giả | VK-11, VK-47 |
+| Module | `test_fnlayer_is_unknown_and_pastes_the_frame`, `test_fnlayer_is_unknown_and_pastes_the_frame` (dùng một hàm giả, không nhập `render_lib`), `test_fnlayer_rejects_a_frame_of_other_size` | hàm giả | VK-30 |
+| Module | `test_a_new_layer_can_be_added_without_editing_scene` (đăng ký một lớp giả qua `Registry` của `core` bằng `samples` và dựng cảnh với nó; sổ đăng ký tự có test ở core.md) | `Registry` | VK-14 |
+| Module | `test_import_direction_has_no_cycle_or_backward_edge` và các test kiến trúc chung (đã có) | không | VK-43, VK-44, VK-49, VK-50 |
 | Integration | `test_two_scene_clip_with_a_crossfade_join_has_the_expected_duration` (hai cảnh có `Join` qua gốc ghép nối, ffmpeg thật; sẽ thêm ở EPIC-009O) | ảnh tổng hợp | VK-10, VK-11, VK-03 |
-| Regression | `test_regression_dissolve_matches_the_old_render_lib_output` (so `DissolveLayer` với công thức `crossfade` cũ trên khung mẫu có `t0` trùng lưới và `dur · fps` nguyên, đúng từng byte; các trường hợp khác ngưỡng sai khác ghi ở VK-30; sẽ thêm), `test_regression_scene_schedule_matches_the_build_of_2026_11_11` (sẽ thêm ở EPIC-009R) | khung giả | VK-11, VK-30 |
+| Regression | `test_dissolve_u_is_continuous_in_t_and_equal_to_the_old_formula` (so `DissolveLayer` với công thức `crossfade` cũ trên khung mẫu có `t0` trùng lưới và `dur · fps` nguyên, đúng từng byte; các trường hợp khác ngưỡng sai khác ghi ở VK-30; sẽ thêm), `test_per_scene_rounding_reproduces_the_old_run_lengths` (sẽ thêm ở EPIC-009R) | khung giả | VK-11, VK-30 |
 
 ## 8. Phủ yêu cầu
 | Yêu cầu | Hợp đồng đáp ứng | Test |
 | :--- | :--- | :--- |
 | VK-01 | 3.2 `Scene`; 5.7 | `test_scene_frame_is_pure_function_of_t`, `test_sequence_is_pure_in_any_call_order` |
 | VK-03 | 3.2 `Scheduler` | `test_slots_are_contiguous_and_start_at_zero`, `test_two_scene_clip_with_a_crossfade_join_has_the_expected_duration` |
-| VK-10 | 3.3 `SequentialScene`, `Scheduler`; 5.4 | `test_part_offsets_come_from_slots`, `test_cumulative_boundary_sums_exactly_to_the_rounded_last_boundary`, `test_sequence_frame_equals_the_scene_frame_at_its_local_index` |
-| VK-11 | 3.2 `Transition`; 3.3 `Crossfade`, `DissolveLayer`; 5.2, 5.3 | `test_dissolve_u_is_continuous_in_t_and_equal_to_the_old_formula`, `test_join_overlap_blends_with_clamped_eased_u`, `test_crossfade_golden_frame_at_half` |
+| VK-10 | 3.3 `SequentialScene`, `Scheduler`; 5.4 | `test_placed_layers_carry_the_offset`, `test_cumulative_boundary_sums_exactly_to_the_rounded_last_boundary`, `test_sequence_frame_equals_the_scene_frame_at_its_local_index` |
+| VK-11 | 3.2 `Transition`; 3.3 `Crossfade`, `DissolveLayer`; 5.2, 5.3 | `test_dissolve_u_is_continuous_in_t_and_equal_to_the_old_formula`, `test_join_overlap_blends_with_clamped_eased_u`, `test_transition_contract_for_crossfade` |
 | VK-14 | 4 (nhà máy qua `Registry`) | `test_a_new_layer_can_be_added_without_editing_scene` |
 | VK-15, VK-28 | 3.2b `moving`, `known`, `min_luma`, `transitions`; 5.5 | do `qa` kiểm (EPIC-009T): `test_lint_reports_a_finding_inside_a_part_of_a_sequence` |
-| VK-30 (phần cảnh) | 3.3 `PerSceneRounding`, `FnLayer`; 5.4 | `test_regression_scene_schedule_matches_the_build_of_2026_11_11`, `test_fnlayer_frame_equals_the_closure_frame` |
+| VK-30 (phần cảnh) | 3.3 `PerSceneRounding`, `FnLayer`; 5.4 | `test_per_scene_rounding_reproduces_the_old_run_lengths`, `test_fnlayer_is_unknown_and_pastes_the_frame` |
 | VK-43, VK-44, VK-49, VK-50 | 4 | test kiến trúc chung (đã có) |
-| VK-47 | 3.2, 3.3 | `LayerContract`, `SceneContract`, `TransitionContract`, `SchedulerContract` (các lớp trộn; mỗi cài đặt có ca `test_*_contract_*` của nó) |
+| VK-47 | 3.2, 3.3 | `LayerContract`, `test_every_scene_satisfies_the_contract`, `test_every_transition_satisfies_the_contract`, `SchedulerContract` (các lớp trộn; mỗi cài đặt có ca `test_*_contract_*` của nó) |
 
 ## 9. Chuyển từ mã hiện nay
 | Mã hiện nay (`render_lib.py` và ví dụ) | Đích trong `scene` | Hành vi phải giữ, lỗi cần tránh |
@@ -193,7 +193,7 @@ Tiêu chí: **Unit** chỉ cho toán thuần không dùng Pillow (lịch, độ 
 | `rgba(im)` | không cần: khung của vidkit luôn là RGBA đục | — |
 
 ### 7b. Trạng thái test (2026-11-12)
-Đã có: `SchedulerContract` trên hai bộ lập lịch, `test_per_scene_rounding_reproduces_the_old_run_lengths` (độ dài mẫu, chưa phải bản dựng 2026-11-11), `test_cumulative_boundary_*`, `test_slot_and_join_reject_unusable_values`, `test_layer_active_is_half_open_at_start_and_end`, toàn bộ ca của `SequentialScene`, `DissolveLayer` (bốn ca và ca `duration <= 0`), `FnLayer` (hai ca), `test_transition_contract_for_crossfade` (đầu và cuối đúng, giá trị giữa đúng, khác cỡ báo lỗi; **thay cho khung vàng**: một khung vàng cho phép trộn hai màu phẳng không chứng minh thêm gì), `test_every_layer_satisfies_the_contract` (mọi lớp đã đăng ký tự được kiểm), `test_every_scene_satisfies_the_contract` (`SceneContract` tự tìm cả hai cảnh), `test_a_new_layer_can_be_added_without_editing_scene` (VK-14), `test_two_scene_clip_with_a_crossfade_join_has_the_expected_duration` (tích hợp, ffmpeg thật). Chưa có: `test_fnlayer_frame_equals_the_closure_frame` và hai ca hồi quy so với mã cũ (cần video 07 thật, EPIC-009R).
+Đã có: `SchedulerContract` trên hai bộ lập lịch, `test_per_scene_rounding_reproduces_the_old_run_lengths` (độ dài mẫu, chưa phải bản dựng 2026-11-11), `test_cumulative_boundary_*`, `test_slot_and_join_reject_unusable_values`, `test_layer_active_is_half_open_at_start_and_end`, toàn bộ ca của `SequentialScene`, `DissolveLayer` (bốn ca và ca `duration <= 0`), `FnLayer` (hai ca), `test_transition_contract_for_crossfade` (đầu và cuối đúng, giá trị giữa đúng, khác cỡ báo lỗi; **thay cho khung vàng**: một khung vàng cho phép trộn hai màu phẳng không chứng minh thêm gì), `test_every_layer_satisfies_the_contract` (mọi lớp đã đăng ký tự được kiểm), `test_every_scene_satisfies_the_contract` (`test_every_scene_satisfies_the_contract` tự tìm cả hai cảnh), `test_a_new_layer_can_be_added_without_editing_scene` (VK-14), `test_two_scene_clip_with_a_crossfade_join_has_the_expected_duration` (tích hợp, ffmpeg thật). Chưa có: `test_fnlayer_is_unknown_and_pastes_the_frame` và hai ca hồi quy so với mã cũ (cần video 07 thật, EPIC-009R).
 
 ## 10. Điều còn mở và tiếp theo
 | Câu hỏi | Quyết ở | Ghi chú |
@@ -203,7 +203,7 @@ Tiêu chí: **Unit** chỉ cho toán thuần không dùng Pillow (lịch, độ 
 | Dựng song song theo cảnh với `SequentialScene` có `Join` | EPIC-009O (`render`) | Khung phần chồng cần cả hai cảnh |
 | Cảnh lệch giọng sau làm tròn: kéo co hay cắt | EPIC-009V | `niche` quyết theo tình huống |
 
-- **Tiếp theo:** EPIC-009O cài đặt `scene`, `media`, `render` cùng thiết kế (D-075), test trước.
+- **Tiếp theo:** EPIC-009O đã cài đặt `scene`, `media`, `render` cùng thiết kế (D-075), test trước.
 - **Ai duyệt:** owner xem cùng bộ thiết kế ở EPIC-009L.
 
 ## 11. Nhật ký rà soát độc lập

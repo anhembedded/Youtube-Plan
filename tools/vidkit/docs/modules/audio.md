@@ -104,6 +104,7 @@ Mọi lỗi là `AudioError` (con của `VidkitError`) nêu tệp, cảnh, giây
 | VK-21 | `TestRetimer`: độ dài, bỏ câu, khoảng nghỉ trước cảnh cuối; tích hợp cắt qua ffmpeg |
 | VK-22 | `test_no_piece_is_silent_after_cutting_and_each_keeps_its_own_level` |
 | VK-23 | `TestMusicBed`, `TestMusicBedMix` (nền 28 dB dưới giọng trong bản trộn), `TestSoundMixerLoudness` (−14 LUFS), tiếng động theo `SFX-nn` ở bộ dựng video |
+| VK-25 | `TestClipAndSpeed` (`tests/unit/media/test_sound_mixer.py`), `TestClipAndSpeedMix` (cắt đoạn, tốc độ, độ lợi qua ffmpeg thật) |
 | VK-24 | `TestTimelineAndSubtitles`, `TestPauseTimer`, `TestCaptions`, tích hợp cắt rồi làm lại phụ đề, `MtimeFreshness` |
 
 ## 9. Chuyển từ mã hiện nay

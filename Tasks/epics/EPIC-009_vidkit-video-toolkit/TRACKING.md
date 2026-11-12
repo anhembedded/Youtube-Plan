@@ -33,7 +33,7 @@ gantt
     EPIC-009I Thiet ke qa (cancelled) :i, after a c, 1d
     EPIC-009J Thiet ke niche (cancelled) :j, after a c d, 1d
     EPIC-009K Thiet ke project (cancelled) :k, after a e f g h i, 1d
-    EPIC-009L Ra soat cheo :crit, l, after r, 1d
+    EPIC-009L Ra soat cheo :done, l, after r, 1d
 
     section Cai dat
     EPIC-009M Khung test day du :done, m, after z, 2d
@@ -72,7 +72,7 @@ Ngày và số ngày là ví dụ (e.g.), không phải cam kết; không có de
 | [EPIC-009I](cancelled/EPIC-009I_design-qa.md) | Thiết kế mô-đun `qa`: lint tĩnh, kiểm video, tờ ghép từng giây | chưa có nhánh | 🟡 | ❌ Cancelled | e.g. xem Gantt |
 | [EPIC-009J](cancelled/EPIC-009J_design-niche.md) | Thiết kế mô-đun `niche`: hồ sơ ngách và năm tình huống mẫu | chưa có nhánh | 🟡 | ❌ Cancelled | e.g. xem Gantt |
 | [EPIC-009K](cancelled/EPIC-009K_design-project.md) | Thiết kế mô-đun `project`: gốc ghép nối, CLI, quy trình, manifest | chưa có nhánh | 🟡 | ❌ Cancelled | e.g. xem Gantt |
-| [EPIC-009L](incomplete/EPIC-009L_design-review.md) | Rà soát chéo thiết kế mười mô-đun và xin owner duyệt | chưa có nhánh | 🟡 | 🔵 Planned | e.g. xem Gantt |
+| [EPIC-009L](completed/EPIC-009L_design-review.md) | Rà soát chéo thiết kế mười mô-đun và xin owner duyệt | chưa có nhánh | 🟡 | ✅ Merged | 2026-11-12 |
 | [EPIC-009M](completed/EPIC-009M_test-scaffold.md) | Dựng khung test bốn tầng, đối tượng giả và các test kiến trúc | chưa có nhánh | 🟡 | ✅ Merged | 2026-11-12 |
 | [EPIC-009N](completed/EPIC-009N_impl-core.md) | Cài đặt `core` theo thiết kế, test bốn tầng | chưa có nhánh | 🟡 | ✅ Merged | 2026-11-12 |
 | [EPIC-009O](completed/EPIC-009O_impl-scene-render-media.md) | Cài đặt `scene`, `media` và `render` theo thiết kế | chưa có nhánh | 🟡 | ✅ Merged | 2026-11-12 |
@@ -83,7 +83,7 @@ Ngày và số ngày là ví dụ (e.g.), không phải cam kết; không có de
 | [EPIC-009T](completed/EPIC-009T_impl-qa-full.md) | Mốc 2b: cài đặt `qa` đầy đủ (dòng kiểm video, tờ ghép, lint) | chưa có nhánh | 🟡 | ✅ Merged | 2026-11-12 |
 | [EPIC-009U](completed/EPIC-009U_impl-project.md) | Mốc 3: cài đặt `project`, gốc ghép nối, CLI, manifest, sổ tài nguyên | chưa có nhánh | 🟡 | ✅ Merged | 2026-11-12 |
 | [EPIC-009V](completed/EPIC-009V_impl-niche-usecases.md) | Mốc 4: cài đặt `niche` và năm tình huống mẫu, bản đồ | chưa có nhánh | 🟡 | ✅ Merged | 2026-11-12 |
-| [EPIC-009W](incomplete/EPIC-009W_port-video-06-docs.md) | Mốc 5: chuyển video 06, hoàn thiện tài liệu, gỡ `render_lib.py` | chưa có nhánh | 🔴 | 🔵 Planned | e.g. xem Gantt |
+| [EPIC-009W](incomplete/EPIC-009W_port-video-06-docs.md) | Mốc 5: chuyển video 06, hoàn thiện tài liệu, gỡ `render_lib.py` | chưa có nhánh | 🔴 | 🟡 Active | e.g. xem Gantt |
 
 ---
 
@@ -93,6 +93,7 @@ Ngày và số ngày là ví dụ (e.g.), không phải cam kết; không có de
 | :--- | :--- | :--- |
 | 2026-11-11 | Scaffold | Epic tạo, 23 task chia (A đến L thiết kế, M đến W cài đặt). |
 | 2026-11-11 | EPIC-009X | Xong: SKELETON.md v0.3, hai lượt rà soát độc lập (lượt 3 không có do hết hai vòng). |
+| 2026-11-12 | EPIC-009L | Xong: rà soát chéo mười thiết kế bằng một lượt đọc riêng, owner duyệt (chat 2026-11-12). EPIC-009W bắt đầu. |
 | 2026-11-12 | EPIC-009V | Xong: gói ngách `pack.json`, chính sách bản đồ, năm tình huống mẫu, hai ngôn ngữ một dòng thời gian, phụ đề tô từ, `USAGE.md`; một lượt rà soát độc lập (bốn chặn đã sửa). |
 | 2026-11-12 | EPIC-009U | Xong: manifest bản dựng (VK-31), `video-make` một lệnh dựng video 07 (6 phút 5 giây), đo mức tiếng động tự động; một lượt rà soát độc lập (không chặn). |
 | 2026-11-12 | EPIC-009S, EPIC-009T | Xong: `audio` (giọng, phụ đề từ giọng, nhạc nền) và `qa` đầy đủ (kiểm video, tờ ghép); một lượt rà soát độc lập (một chặn đã sửa); phụ đề video 07 làm lại giống hệt tệp đã duyệt. |

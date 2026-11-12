@@ -2,6 +2,9 @@
 
 **Trạng thái:** v0.3, đã sửa theo hai lượt rà soát độc lập (§12); hết hai vòng nên không có lượt ba. **Task:** EPIC-009A. **Kiến trúc:** [SAD](SAD.md). **Đặc tả:** [SPEC](SPEC.md). **Skeleton đã chạy:** [SKELETON](SKELETON.md). **Quy tắc mã:** [vidkit-code-rules](../../../.agents/rules/vidkit-code-rules.md).
 
+> **Cập nhật 2026-11-12 (cross-review EPIC-009L):** mọi hợp đồng "đích" của tài liệu này đã có mã (EPIC-009N đến V) và các chỗ ghi "đích" hay "chưa có mã" đã đổi thành "đã cài". Khác với bản viết đầu: `Cue` nằm ở `audio` (không ở `core`); `SceneError`, `RenderError`, `AudioError` đều là con của `VidkitError` (cây lỗi §4 có thêm ba lớp này, `niche` và `project` dùng `VidkitError` trực tiếp); `Layer.bounds` nhận `(t, ctx, size)`; kiểu chung thêm `SoundCue` và `Loudness` (`core/models/sound.py`). **Chỉ mục cổng đầy đủ** (khoảng 50 cổng) không chép ở đây: mỗi mô-đun liệt kê cổng của mình ở mục 3 của `modules/<mô-đun>.md`, và test `test_dependencies.py` giữ chiều phụ thuộc.
+
+
 ## At a glance
 - **Việc của tài liệu:** chốt những điều mà mọi mô-đun dùng chung, một lần, để mười thiết kế mô-đun (EPIC-009B đến K) không tự định nghĩa lệch nhau: quy ước, mô hình thời gian, kiểu dùng chung, `Ctx`, cây lỗi, hợp đồng của từng cổng, sổ đăng ký, giản đồ có số phiên bản, quy tắc đổi hợp đồng.
 - **Không làm:** thiết kế bên trong từng mô-đun (việc của B đến K), hiệu ứng, âm thanh, quy trình dựng.
@@ -21,7 +24,7 @@ Mọi mô-đun theo các quy ước này; mô-đun nào cần khác phải sửa
 | Khung hình | `Frame` là ảnh RGBA của Pillow, alpha **thẳng** (không nhân trước) ở mọi ranh giới giữa các mô-đun; khung hoàn chỉnh luôn đục (alpha 255); lớp (`layer`) đưa vào `Canvas` luôn **cùng cỡ với khung** | `core/models/types.py`, `core/impl/pillow_canvas.py` |
 | Giao cho bộ mã hóa | `render` làm phẳng khung thành RGB và đưa **RGB24, `rộng × cao × 3` byte mỗi khung**, theo thứ tự khung; bộ mã hóa đổi sang yuv420p, ma trận BT.709, dải tv, H.264; yuv420p cần cạnh chẵn (ghi chú kỹ thuật của x264, kiểm lại ở EPIC-009E) | `render/impl/frame_scene_renderer.py`, `media/impl/ffmpeg_encoder.py` |
 | Màu | `Colour` là bộ ba số nguyên 0 đến 255 (R, G, B); độ trong suốt đi riêng: `alpha` 0 đến 255 hoặc `opacity` 0,0 đến 1,0 | `core/models/types.py` |
-| Đơn vị âm thanh | dB cho độ lệch, LUFS cho âm lượng tích hợp, dBTP cho đỉnh thật; giá trị mục tiêu của kênh chốt ở thiết kế `audio` (VK-23) | chưa có mã (EPIC-009G) |
+| Đơn vị âm thanh | dB cho độ lệch, LUFS cho âm lượng tích hợp, dBTP cho đỉnh thật; giá trị mục tiêu của kênh chốt ở thiết kế `audio` (VK-23) | đã có mã: `SoundCue`, `Loudness` ở `core`, các cổng giọng ở `audio` (EPIC-009S) |
 | Đường dẫn | `pathlib.Path`; tên tệp ghi trong tệp lưu dùng dấu `/` (VK-34); bên đọc chấp nhận cả `\` | `project` (manifest chỉ ghi tên tệp) |
 | Chuỗi | UTF-8; tên và docstring trong mã bằng tiếng Anh (quy tắc mã §5) | toàn bộ |
 | Tất định | Cùng đầu vào cho cùng khung trên cùng một máy, theo thứ tự gọi bất kỳ (VK-01); số ngẫu nhiên và thời gian được tiêm vào | `scene/impl/layered_scene.py` |
@@ -53,8 +56,8 @@ Kiểu giá trị bất biến (dataclass đóng băng) khai báo ở `core/mode
 | Kiểu | Quyết định | Task |
 | :--- | :--- | :--- |
 | `Span(start, end)` | Kiểu giá trị ở `core/models`, `start < end` (vi phạm là `VidkitError` có cách sửa, vì mốc có thể từ phụ đề), đơn vị giây; có `duration`, `contains(t)` nửa mở; thay bộ đôi số thực `Layer.span` hiện nay | EPIC-009B (thiết kế: `modules/core.md`), 009N |
-| `Rect(x0, y0, x1, y1)` | Kiểu giá trị ở `core/models`, điểm ảnh số thực, `x1 >= x0`, `y1 >= y0`; có `intersects` chặt, `intersection`, `clip`; skeleton đã bỏ vì chưa dùng; `Layer.bounds(t, ctx)` trả `Rect` | EPIC-009B (thiết kế), 009N |
-| `Cue(start, end, text)` | Kiểu giá trị ở `core/models`: một câu có thời gian (giây, thời gian video), `start < end`; `audio` tạo từ SRT, `niche` đọc (`scene` không dùng `Cue`: nó nhận biên cảnh là số thực) (đóng một phần điều còn mở ở mục 11) | EPIC-009C (thiết kế: `modules/scene.md`), 009N |
+| `Rect(x0, y0, x1, y1)` | Kiểu giá trị ở `core/models`, điểm ảnh số thực, `x1 >= x0`, `y1 >= y0`; có `intersects` chặt, `intersection`, `clip`; skeleton đã bỏ vì chưa dùng; `Layer.bounds(t, ctx, size)` trả `Rect` | EPIC-009B (thiết kế), 009N |
+| `Cue(start, end, text)` | Kiểu giá trị ở `audio/models/cue.py` (không phải `core`): một câu có thời gian (giây, thời gian video), `start < end`; `audio` tạo từ SRT, `niche` đọc (`scene` không dùng `Cue`: nó nhận biên cảnh là số thực) (đóng một phần điều còn mở ở mục 11) | EPIC-009C (thiết kế: `modules/scene.md`), 009N |
 | `Finding` | **Ở lại `qa`** (chỉ `qa` tạo, `project` đọc): `severity` ∈ {`error`, `warning`}, bước dựng dừng khi có `error`; `code` có tiền tố theo nguồn (`LINT-…`, `FACT-…`); `scene` là nhãn cảnh, `second` là thời gian cảnh; `file` cho lỗi về tệp | EPIC-009I |
 
 ## 3. Ngữ cảnh `Ctx`
@@ -111,15 +114,15 @@ Quy tắc:
 ### 5.2. Chỉ mục cổng hiện có
 | Cổng | Khai báo ở | Phương thức | Cài đặt (thật; giả) | Yêu cầu |
 | :--- | :--- | :--- | :--- | :--- |
-| `Transform` | `core` | `apply_point`, `inverse`, `warp`, `map_rect` (đích) | `Affine` | VK-04 |
+| `Transform` | `core` | `apply_point`, `inverse`, `warp`, `map_rect` (đã cài) | `Affine` | VK-04 |
 | `Canvas` | `core` | `image`, `size`, `fill`, `composite` | `PillowCanvas` | VK-05 |
 | `TextRenderer` | `core` | `render` | `PillowTextRenderer` | VK-05 |
 | `FontSource` | `core` | `load` | `assets.FileFontSource`; `FakeFontSource` | VK-18 |
 | `Reporter` | `core` | `info`, `warn` | `project.ConsoleReporter`; `RecordingReporter` | VK-42 |
 | `Layer` | `scene` | `kind`, `span`, `source`, `text`, `draw`, `active` | `fx.ImageLayer`, `TextLayer`, `SourceLineLayer`; `FakeLayer` | VK-01, VK-47 |
-| `Scene` | `scene` | `name`, `composition`, `layers`, `frame`; đích: `placed_layers` | `LayeredScene`; đích: `SequentialScene` | VK-01, VK-10 |
-| `Transition`, `Scheduler` (đích) | `scene` | `blend`; `schedule` | `Crossfade`, `DissolveLayer` dùng nó; `PerSceneRounding`, `CumulativeBoundary` | VK-11, VK-10 |
-| `FrameBlender` (đích) | `core` | `blend` | `PillowFrameBlender` | VK-11 |
+| `Scene` | `scene` | `name`, `composition`, `layers`, `frame`; đã cài: `placed_layers` | `LayeredScene`; đã cài: `SequentialScene` | VK-01, VK-10 |
+| `Transition`, `Scheduler` (đã cài) | `scene` | `blend`; `schedule` | `Crossfade`, `DissolveLayer` dùng nó; `PerSceneRounding`, `CumulativeBoundary` | VK-11, VK-10 |
+| `FrameBlender` (đã cài) | `core` | `blend` | `PillowFrameBlender` | VK-11 |
 | `Motion` | `fx` | `scale_at` | `MicroPush` | VK-13 |
 | `Encoder` | `render` | `encode` | `media.FfmpegEncoder`; `RecordingEncoder` | VK-03 |
 | `SceneRenderer` | `render` | `frame`, `frames`, `render` | `FrameSceneRenderer`, `ParallelSceneRenderer` | VK-02, VK-32 |
@@ -130,9 +133,9 @@ Quy tắc:
 | `UseCase` | `niche` | `build` | `SingleObjectUseCase` | VK-37 |
 | `TrackWriter` | `audio` | `silence` | `WaveTrackWriter` | VK-21 |
 | `Clock`, `ManifestWriter`, `ClipBuilder` | `project` | `now_iso`, `write`, `build` | `SystemClock`, `JsonManifestWriter`, `StandardClipBuilder`; `FixedClock` | VK-31 |
-| `Registry` (đích) | `core` | `register`, `get`, `names` | `DictRegistry` | VK-14 |
-| `Easing`, `Interpolator` (đích) | `core` | `value`; `blend` | `SmoothStep`, `LinearEasing`, `SpringEasing`; `LinearInterpolator` | VK-09 |
-| `CropPlanner`, `CropPath`, `Camera`, `CameraFactory`, `ImageSampler` (đích) | `core` | `plan`, `whole_image`; `crop_at`; `crop_at`, `transform_at`; `build`; `sample` | `FocusCropPlanner`, `FixedPointCropPath`, `ImageCamera`, `PlannedCameraFactory`, `PaddedLanczosSampler` | VK-06, VK-07 |
+| `Registry` (đã cài) | `core` | `register`, `get`, `names` | `DictRegistry` | VK-14 |
+| `Easing`, `Interpolator` (đã cài) | `core` | `value`; `blend` | `SmoothStep`, `LinearEasing`, `SpringEasing`; `LinearInterpolator` | VK-09 |
+| `CropPlanner`, `CropPath`, `Camera`, `CameraFactory`, `ImageSampler` (đã cài) | `core` | `plan`, `whole_image`; `crop_at`; `crop_at`, `transform_at`; `build`; `sample` | `FocusCropPlanner`, `FixedPointCropPath`, `ImageCamera`, `PlannedCameraFactory`, `PaddedLanczosSampler` | VK-06, VK-07 |
 
 ### 5.3. Hợp đồng từng cổng
 Tiền điều kiện là điều bên gọi bảo đảm; hậu điều kiện là điều bên cài đặt bảo đảm. Đơn vị: điểm ảnh, giây, trừ khi nói khác. **Lỗi ở mức cổng** là một lớp con của `VidkitError` nêu tệp (mô-đun khai báo cổng không nhập được lỗi của bộ cài đặt); lớp lỗi cụ thể của từng bộ cài đặt ghi ở bảng sau và bộ test hợp đồng chỉ kiểm "lớp con của `VidkitError` có nêu tệp".
@@ -141,29 +144,29 @@ Tiền điều kiện là điều bên gọi bảo đảm; hậu điều kiện 
 | :--- | :--- | :--- | :--- |
 | `Transform.apply_point(x, y)` | số thực | trả điểm đã biến đổi, không làm tròn | — |
 | `Transform.inverse()` | — | trả phép biến đổi ngược | `ValueError` khi suy biến |
-| `Transform.map_rect(rect)` (đích) | — | trả hình bao của bốn góc đã biến đổi (`then` chỉ có ở `Affine`) | — |
+| `Transform.map_rect(rect)` (đã cài) | — | trả hình bao của bốn góc đã biến đổi (`then` chỉ có ở `Affine`) | — |
 | `Transform.warp(image, size)` | `image` RGBA | trả ảnh RGBA trong suốt cỡ `size`, alpha thẳng; lấy mẫu với alpha nhân trước và lọc khối khi thu nhỏ từ 2 lần | — |
 | `Canvas.image`, `size` | — | ảnh RGBA đục (alpha 255), cỡ cố định | — |
 | `Canvas.fill(colour)` | `colour` hợp lệ | phủ cả mặt một màu đục | — |
-| `Canvas.paste(image, origin)` (đích) | `image` đục, có thể nhỏ hơn canvas; `origin` là cặp số nguyên | thay hẳn vùng tại `origin`, cắt phần ngoài canvas | — |
+| `Canvas.paste(image, origin)` (đã cài) | `image` đục, có thể nhỏ hơn canvas; `origin` là cặp số nguyên | thay hẳn vùng tại `origin`, cắt phần ngoài canvas | — |
 | `Canvas.composite(layer, opacity=1.0)` | `layer` RGBA cùng cỡ canvas; `opacity` 0,0 đến 1,0 | canvas vẫn đục, ngoài chữ không đổi | `ValueError` khác cỡ |
-| `TextRenderer.render(size, text, font, centre, fill, alpha, stroke, stroke_width)` (đích: nhận `TextStyle` và `TextShadow`; thêm `render_lines` vẽ nhiều dòng chung một bóng) | `alpha` 0 đến 255 | lớp RGBA trong suốt cỡ `size`, chữ canh giữa tại `centre`, không cắt hay xuống dòng | — |
-| `Easing.value(u)` (đích) | — | `u` kẹp vào 0..1; `value(0) = 0`, `value(1) = 1` đúng và liên tục; giữa chừng có thể vượt 1 (lò xo) | — |
-| `Interpolator.blend(a, b, t)` (đích) | `a`, `b` cùng kiểu (số thực hoặc bộ số cùng độ dài) | không kẹp `t`; `blend(a, b, 0) = a`, `blend(a, b, 1) = b` | `ValueError` khi khác kiểu |
-| `CropPlanner.plan(box, image_size, frame_size)`, `whole_image(...)` (đích) | `box` theo ảnh thật; kích thước dương | `Crop` đã kẹp (kẹp riêng từng trục; tiêu điểm theo chiều cao khung); `whole_image` trả hộp ôm cả ảnh | `ValueError` |
-| `CropPath.crop_at(t)` (đích) | `t` thời gian cảnh | giữ hộp đầu trước khóa đầu và hộp cuối sau khóa cuối; hai khóa cùng thời điểm thì lấy khóa sau | — |
-| `ImageSampler.sample(picture, crop, frame_size)` (đích) | — | ảnh RGBA đục cỡ `frame_size`; ảnh có alpha được trải lên màu nền; kết quả không phụ thuộc lịch sử gọi | — |
-| `Camera.crop_at(t)`, `transform_at(t)` (đích) | — | cùng `Camera` và `t` cho cùng kết quả cho mọi lớp dùng chung; `transform_at` ánh xạ ảnh thật lên khung con mà sampler vẽ | — |
-| `CameraFactory.build(keys, image_size, frame_size)` (đích) | `keys` sắp xếp; `image_size` đúng cỡ ảnh | một `Camera` | `VidkitError` khi khóa rỗng hay không sắp xếp |
+| `TextRenderer.render(size, text, font, centre, fill, alpha, stroke, stroke_width)` (đã cài: nhận `TextStyle` và `TextShadow`; thêm `render_lines` vẽ nhiều dòng chung một bóng) | `alpha` 0 đến 255 | lớp RGBA trong suốt cỡ `size`, chữ canh giữa tại `centre`, không cắt hay xuống dòng | — |
+| `Easing.value(u)` (đã cài) | — | `u` kẹp vào 0..1; `value(0) = 0`, `value(1) = 1` đúng và liên tục; giữa chừng có thể vượt 1 (lò xo) | — |
+| `Interpolator.blend(a, b, t)` (đã cài) | `a`, `b` cùng kiểu (số thực hoặc bộ số cùng độ dài) | không kẹp `t`; `blend(a, b, 0) = a`, `blend(a, b, 1) = b` | `ValueError` khi khác kiểu |
+| `CropPlanner.plan(box, image_size, frame_size)`, `whole_image(...)` (đã cài) | `box` theo ảnh thật; kích thước dương | `Crop` đã kẹp (kẹp riêng từng trục; tiêu điểm theo chiều cao khung); `whole_image` trả hộp ôm cả ảnh | `ValueError` |
+| `CropPath.crop_at(t)` (đã cài) | `t` thời gian cảnh | giữ hộp đầu trước khóa đầu và hộp cuối sau khóa cuối; hai khóa cùng thời điểm thì lấy khóa sau | — |
+| `ImageSampler.sample(picture, crop, frame_size)` (đã cài) | — | ảnh RGBA đục cỡ `frame_size`; ảnh có alpha được trải lên màu nền; kết quả không phụ thuộc lịch sử gọi | — |
+| `Camera.crop_at(t)`, `transform_at(t)` (đã cài) | — | cùng `Camera` và `t` cho cùng kết quả cho mọi lớp dùng chung; `transform_at` ánh xạ ảnh thật lên khung con mà sampler vẽ | — |
+| `CameraFactory.build(keys, image_size, frame_size)` (đã cài) | `keys` sắp xếp; `image_size` đúng cỡ ảnh | một `Camera` | `VidkitError` khi khóa rỗng hay không sắp xếp |
 | `FontSource.load(size, bold)` | `size` điểm ảnh | cùng đối số cho cùng font | lớp con của `VidkitError` nêu tệp (`assets`: `FontNotFound` liệt kê mọi nơi đã tìm) |
 | `Reporter.info(msg)`, `warn(msg)` | — | không trả gì, không ném lỗi | — |
 | `Layer.kind`, `span`, `source`, `text` | — | `kind` ∈ {`image`, `text`, `source_line`, `legacy` (chỉ `FnLayer`), `transition` (chỉ `DissolveLayer`)}; `span.start < span.end`; `source` rỗng khi `kind` không phải `image` (với lớp ảnh, `source` rỗng là một phát hiện lint `LINT-SOURCE-LINE`, không phải vi phạm hợp đồng); `text` rỗng khi `kind` là `image` | — |
 | `Layer.active(t)` | — | `span.start <= t < span.end` | — |
 | `Layer.draw(canvas, t, ctx)` | `canvas` đục, `t` trong `span` | vẽ xác định (cùng đầu vào cùng điểm ảnh), không đổi trạng thái dùng chung | — |
 | `Scene.name`, `composition` | — | nhãn cảnh dùng trong lỗi; `Composition` của cảnh | — |
-| `Scene.placed_layers()` (đích) | — | mọi lớp kèm độ lệch (khung nguyên) trong video; **nơi `qa` đọc** (`layers` của cảnh nối tiếp rỗng) | — |
-| `Transition.blend(frame_a, frame_b, u)` (đích) | `u` trong 0..1 (bên gọi kẹp); hai khung đục cùng cỡ | `blend(a, b, 0) = a`, `blend(a, b, 1) = b`; khung đục cùng cỡ | `ValueError` khi khác cỡ |
-| `Scheduler.schedule(boundaries, fps)` (đích) | `boundaries[0] = 0,0`, tăng chặt, giây thực | các `Slot` liền nhau, `frames >= 1` | `SceneError` |
+| `Scene.placed_layers()` (đã cài) | — | mọi lớp kèm độ lệch (khung nguyên) trong video; **nơi `qa` đọc** (`layers` của cảnh nối tiếp rỗng) | — |
+| `Transition.blend(frame_a, frame_b, u)` (đã cài) | `u` trong 0..1 (bên gọi kẹp); hai khung đục cùng cỡ | `blend(a, b, 0) = a`, `blend(a, b, 1) = b`; khung đục cùng cỡ | `ValueError` khi khác cỡ |
+| `Scheduler.schedule(boundaries, fps)` (đã cài) | `boundaries[0] = 0,0`, tăng chặt, giây thực | các `Slot` liền nhau, `frames >= 1` | `SceneError` |
 | `Scene.frame(t, ctx)` | — | khung RGBA đục cỡ `composition`; kết quả không phụ thuộc thứ tự gọi | — |
 | `Scene.layers` | — | từ dưới lên; lớp ảnh phủ cả khung phải đứng dưới cùng | — |
 | `Motion.scale_at(t)` | `t` giây từ đầu lớp | hệ số phóng; 1,0 là cỡ vừa khung | — |
@@ -181,9 +184,9 @@ Tiền điều kiện là điều bên gọi bảo đảm; hậu điều kiện 
 | `TrackWriter.silence(path, seconds)` | `seconds > 0` | tệp WAV đơn kênh 16 bit đúng độ dài, trả `path` | — |
 | `Clock.now_iso()` | — | giờ UTC dạng `YYYY-MM-DDTHH:MM:SSZ` | — |
 | `ManifestWriter.write(path, video, facts)` | `video` tồn tại | ghi manifest giản đồ 1, trả `path` | — |
-| `Registry.register(name, factory, samples=())` (đích) | `name` khác rỗng, `factory` gọi được; `samples` là các bộ đối số mẫu | lưu nhà máy; mỗi thể hiện sổ đăng ký chỉ chứa một loại | `VidkitError` khi tên trùng |
-| `Registry.get(name)` (đích) | — | trả **nhà máy**, bên gọi gọi nó với đối số của mình | `VidkitError` liệt kê tên đang có khi không thấy |
-| `Registry.names()` (đích) | — | danh sách tên đã sắp xếp | — |
+| `Registry.register(name, factory, samples=())` (đã cài) | `name` khác rỗng, `factory` gọi được; `samples` là các bộ đối số mẫu | lưu nhà máy; mỗi thể hiện sổ đăng ký chỉ chứa một loại | `VidkitError` khi tên trùng |
+| `Registry.get(name)` (đã cài) | — | trả **nhà máy**, bên gọi gọi nó với đối số của mình | `VidkitError` liệt kê tên đang có khi không thấy |
+| `Registry.names()` (đã cài) | — | danh sách tên đã sắp xếp | — |
 | `ClipBuilder.build(request)` | — | trả `BuildResult`; thứ tự: nạp ảnh, lint, dựng, kiểm, ghi manifest | `LintFailed` trước khi dựng; `CheckFailed` sau khi dựng; lỗi của mô-đun khác |
 
 **Lỗi cụ thể của bộ cài đặt hiện có:** `FileFontSource` → `FontNotFound`; `ImageStore` → `AssetError`, `ImageTooLarge`; `FfmpegEncoder`, `FfprobeProbe`, `FfmpegInfoProbe` → `MediaError`, `ToolNotFound`; `project` → `LintFailed`, `CheckFailed` (qua `qa`).
@@ -308,7 +311,7 @@ Quy tắc đổi giản đồ:
 ## 11. Điều còn mở
 | Câu hỏi | Quyết ở | Ghi chú |
 | :--- | :--- | :--- |
-| Hình dạng của kiểu "mốc theo phụ đề" truyền từ `audio` sang bên dựng cảnh | EPIC-009G | Đã chốt phần `scene`: `Cue` ở `core` và biên cảnh là dãy số thực đưa vào `Scheduler`; còn việc `audio` gióng câu kịch bản với cảnh |
+| Hình dạng của kiểu "mốc theo phụ đề" truyền từ `audio` sang bên dựng cảnh | EPIC-009G | Đã chốt phần `scene`: `Cue` ở `audio` và biên cảnh là dãy số thực đưa vào `Scheduler`; còn việc `audio` gióng câu kịch bản với cảnh |
 | `UseCase.build` và `ClipBuilder.build` gắn với một kiểu yêu cầu cụ thể (`SingleObjectRequest`, `BuildRequest`); năm tình huống sẽ có năm kiểu yêu cầu | EPIC-009J, 009K | Hướng: lớp trừu tượng có tham số kiểu, hoặc một kiểu yêu cầu gốc |
 | Dung sai khi so khung giữa Windows và Linux | EPIC-009R | Ảnh vàng skeleton so từng byte trên một máy, đã chạy trên hai máy riêng |
 | Phiên bản Python tối thiểu thấp hơn 3.12 | khi có nhu cầu | `pyproject.toml` ghi 3.12 theo CI |

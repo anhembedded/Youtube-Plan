@@ -1,6 +1,6 @@
 # vidkit — Tài liệu kiến trúc (SAD)
 
-**Trạng thái:** v0.2, owner đã xem v0.1 (2026-11-11). **Đặc tả:** [SPEC.md](SPEC.md) (v0.3). **Quy tắc mã:** [vidkit-code-rules](../../../.agents/rules/vidkit-code-rules.md). **Quyết định:** [D-068](../../../Docs/Decisions/D-068_vidkit-architecture-layered-scene-graph.md).
+**Trạng thái:** v0.3: các mốc 0 đến 4 đã cài (mười mô-đun, `video-make` dựng video 07); owner duyệt cùng bộ thiết kế (EPIC-009L, 2026-11-12). **Đặc tả:** [SPEC.md](SPEC.md) (v0.3). **Quy tắc mã:** [vidkit-code-rules](../../../.agents/rules/vidkit-code-rules.md). **Quyết định:** [D-068](../../../Docs/Decisions/D-068_vidkit-architecture-layered-scene-graph.md).
 
 ## At a glance
 - **Vấn đề:** cảnh hiện nay là hàm đóng chỉ dựng được, không nhìn vào trong được; trạng thái dùng chung làm khung hình không thuần; mọi thứ nằm trong một tệp `render_lib.py` (756 dòng) và các `segments.py` rời.
@@ -9,7 +9,7 @@
 - **Giới hạn:** Python, Pillow, ffmpeg; Windows và Linux.
 - **Xong khi:** mốc 1 chạy video 07 qua kiến trúc này, hình trùng bản 2026-11-11 (VK-30).
 - **Chờ:** owner xem và duyệt hướng này.
-- **Tiếp theo:** mốc 1 (`core`, `scene`, `fx`, `media` và phần tối thiểu của `assets`, `qa`).
+- **Tiếp theo:** mốc 5 (EPIC-009W): chuyển video 06, gỡ `render_lib.py` khi owner quyết (D-083).
 
 ## 0. Kiểu kiến trúc (tên gọi)
 Kiến trúc là **phân tầng nghiêm ngặt trong một modular monolith**, kết hợp **Ports and Adapters (Hexagonal)** qua tiêm phụ thuộc với **Composition Root** ở `project` (D-069), một **Scene Graph** theo mẫu Composite cho cảnh (D-068), và **Plugin/Registry** theo nguyên tắc Open/Closed cho hiệu ứng, chuyển cảnh, ngách. Phần dựng video ở `project` là một **pipeline** sáu bước (D-056). Không chọn microservice hay ECS: một người dùng, một tiến trình.
@@ -71,14 +71,14 @@ Mũi tên là "nhập" (import) ở mức mã, theo D-072: cổng là lớp tr�
 | :--- | :--- | :--- | :--- | :--- |
 | `core` | Toán và vẽ, kiểu dùng chung, không biết gì về video | `Composition`, `Span`, `Rect`, `Registry`, `Affine`, `Camera` (khóa thời gian), easing và nội suy có kẹp, `Canvas` ghép lớp RGBA, chữ (xuống dòng, viền, lớp trong suốt), vùng an toàn | Pillow | `cam`, `move`, `wide`, `ease`, `lerp`, `text`, `put`, `fade` của `render_lib.py` |
 | `scene` | Mô hình dòng thời gian | `Scene`, `Layer` (giao diện), `FnLayer`, `SequentialScene` (chuỗi cảnh, `Join`), `Transition` (giao diện), `DissolveLayer`, `Scheduler`, `SceneError` | `core` | `SEGMENTS`, `crossfade`, `orient` |
-| `fx` | Hiệu ứng và chuyển cảnh | `FX-01` đến `FX-10` mỗi cái một class; chuyển cảnh chéo, mở mềm, quét | `scene`, `core` | `spot`, `loupe`, `caliper`, `_split`, `_route`, `card_in`, `_open` trong `segments.py` |
-| `assets` | Nạp và quản tài nguyên | font, ảnh (màu nền, cỡ), bản đồ, sổ `VA-nn`, `SFX-nn`, `BGM-nn` | `core` | `maps.py`, nạp ảnh, tìm `FONTS` |
-| `audio` | Giọng, tiếng động, phụ đề | cắt và nối khoảng nghỉ, trộn, chuẩn hóa âm lượng, SRT và gióng câu | `media` | `retime_voice.py`, `make_srt.py`, `mix_sfx`, `parse_srt`, `align` |
-| `media` | Chỗ duy nhất gọi ffmpeg và ffprobe | chạy lệnh, đường dẫn đa hệ điều hành, đo thời lượng và âm lượng | thư viện chuẩn | các lệnh `subprocess` rải rác |
-| `render` | Biến cảnh thành tệp | dựng khung `t`, mã hóa, dựng song song, mức nháp và cuối, (sau) bộ nhớ đệm | `scene`, `media` | `encode`, `run`, `Clip`, `jobs` |
-| `qa` | Kiểm chất lượng | lint tĩnh trên đồ thị lớp; kiểm trên video (`VI-1`, `VI-2`, `MO-8`, `MO-10`, `AU-1`, `AU-4`, `TX-*`); tờ ghép từng giây | `scene`, `media` | `probe.py`, `report`, `test_orient_rules` |
-| `niche` | Dữ liệu ngách và tình huống mẫu | hồ sơ (màu, font, vùng an toàn, thẻ cuối), hàm "dữ liệu thành cảnh": hiện vật đơn, so sánh, bản đồ, ảnh tư liệu, mốc thời gian | `fx`, `assets` | `sc1` đến `sc8` của `segments.py` |
-| `project` | Ghép thành quy trình | CLI, sáu bước D-056, manifest, kiểm bản cũ | tất cả | `build.py` |
+| `fx` | Hiệu ứng và chuyển cảnh | `FX-01` đến `FX-15` (`FX-11` ở `scene`), mỗi cái một class; chuyển cảnh chéo, mở mềm, quét | `scene`, `core` | `spot`, `loupe`, `caliper`, `_split`, `_route`, `card_in`, `_open` trong `segments.py` |
+| `assets` | Nạp và quản tài nguyên | font, ảnh (màu nền, cỡ), bản đồ, sổ `VA-nn`, `SFX-nn`, `BGM-nn` | `core`, `niche` (cổng `ImageSource`) | `maps.py`, nạp ảnh, tìm `FONTS` |
+| `audio` | Giọng, tiếng động, phụ đề | cắt và nối khoảng nghỉ, mức nhạc nền, SRT, phụ đề từ giọng và gióng câu (khai báo cổng cho `media` cài) | `core` | `retime_voice.py`, `make_srt.py`, `mix_sfx`, `parse_srt`, `align` |
+| `media` | Chỗ duy nhất gọi ffmpeg và ffprobe | chạy lệnh, đường dẫn đa hệ điều hành, đo thời lượng và âm lượng; cài các cổng của `render`, `qa` và `audio` | `core`, `render`, `qa`, `audio` | các lệnh `subprocess` rải rác |
+| `render` | Biến cảnh thành tệp | dựng khung `t`, mã hóa (cổng `Encoder`), dựng song song theo dãy khung liên tiếp, mức nháp và cuối, (sau) bộ nhớ đệm | `core`, `scene` | `encode`, `run`, `Clip`, `jobs` |
+| `qa` | Kiểm chất lượng | lint tĩnh trên đồ thị lớp; kiểm trên video (`VI-1`, `VI-2`, `MO-8`, `MO-10`, `AU-1`, `AU-4`, `TX-*`); tờ ghép từng giây (khai báo cổng đo cho `media` cài) | `core`, `scene` | `probe.py`, `report`, `test_orient_rules` |
+| `niche` | Dữ liệu ngách và tình huống mẫu | hồ sơ (màu, font, vùng an toàn, thẻ cuối), hàm "dữ liệu thành cảnh": hiện vật đơn, so sánh, bản đồ, ảnh tư liệu, mốc thời gian | `core`, `scene`, `fx` | `sc1` đến `sc8` của `segments.py` |
+| `project` | Ghép thành quy trình | CLI, quy trình D-056 (`video-make`), manifest, gói ngách; **nhập mọi mô-đun** (gốc ghép nối) | tất cả | `build.py` |
 
 ## 5. Giao diện của các khái niệm chính
 Đây là hợp đồng, không phải mã. Tên có thể đổi khi viết `core`.
@@ -121,7 +121,7 @@ Lint (`qa`) không đi qua vòng này: nó đọc `span`, `bounds`, `moving`, `s
 | AD-2 | Phụ thuộc một chiều, test kiểm bằng quét `import` | Tin vào kỷ luật | Mô-đun chia được và thay được; đúng bất biến "cơ chế hơn trí nhớ" |
 | AD-3 | Khung là ảnh RGBA của Pillow | Mảng số lớn | Giữ đúng công cụ hiện có; không thêm gói |
 | AD-4 | Ffmpeg chỉ qua `media`; khung vào ffmpeg qua ống `rawvideo`; đo tệp bằng `ffprobe`, lùi về `ffmpeg -i` khi thiếu (D-073) | Gọi rải rác; tệp tạm | Một chỗ sửa lỗi đường dẫn Windows (VK-34); chạy trên máy chỉ có `ffmpeg` |
-| AD-5 | Dựng song song theo cảnh, tiến trình riêng | Chia khung trong cảnh | Đã chạy được; chỉ chia nhỏ hơn nếu đo thấy cần |
+| AD-5 | Dựng song song theo dãy khung liên tiếp, tiến trình riêng | Chia khung trong cảnh | Đã chạy được; chỉ chia nhỏ hơn nếu đo thấy cần |
 | AD-6 | Đăng ký tường minh, sổ đăng ký theo thể hiện do `project` tạo | Tự dò mô-đun; sổ đăng ký toàn cục | Dễ test, không phụ thuộc hệ điều hành, không trạng thái cấp mô-đun (VK-44) |
 | AD-7 | Hồ sơ ngách là dữ liệu JSON có số phiên bản giản đồ | Mã Python cho từng ngách | Đổi ngách không sửa mã (VK-36) |
 | AD-10 | Trừu tượng là mặc định: mọi lớp có hành vi là lớp trừu tượng trong `contracts/` cộng cài đặt trong `impl/`; kiểu giá trị và lỗi ở `models/`; mỗi tệp tối đa 400 dòng; gốc mô-đun chỉ có `__init__.py`; nhập giữa mô-đun chỉ qua gói gốc | Lớp cụ thể dùng trực tiếp; thư mục trộn nhiều cấp | D-072 (owner): chưa biết sẽ mở rộng tới đâu |
@@ -154,8 +154,8 @@ Lint (`qa`) không đi qua vòng này: nó đọc `span`, `bounds`, `moving`, `s
 | M5 | chuyển video 06, tài liệu | Gỡ `render_lib.py` |
 
 ## 11. Phủ yêu cầu
-Mô-đun sở hữu từng yêu cầu của [SPEC](SPEC.md): `core` VK-01, 03 đến 07, 09, 12; `scene` VK-10; `fx` VK-11, 13 đến 15, 17; `assets` VK-16 (dòng nguồn qua sổ tài nguyên), 18 đến 20; `audio` VK-21 đến 25; `media` VK-34; `render` VK-02, 32, 33; `qa` VK-08, 26 đến 29, 42; `niche` VK-36 đến 39; `project` VK-31, 35; chung VK-30, 40, 41, 43 đến 48 (quy tắc mã và test, xem [vidkit-code-rules](../../../.agents/rules/vidkit-code-rules.md)).
+Mô-đun sở hữu từng yêu cầu của [SPEC](SPEC.md): `core` VK-01, 03 đến 07, 09, 12; `scene` VK-10; `fx` VK-11, 13 đến 15; `assets` VK-16 (dòng nguồn qua sổ tài nguyên), 18 đến 20; `audio` VK-21 đến 25; `media` VK-34; `render` VK-02, 32, 33; `qa` VK-08, 26 đến 29, 42; `niche` VK-17 (chính sách bản đồ), 36 đến 39; `project` VK-30, 31, 35, 51, 52; chung VK-40, 41, 43 đến 48 (quy tắc mã và test, xem [vidkit-code-rules](../../../.agents/rules/vidkit-code-rules.md); VK-40 kiểm bằng `test_public_api_has_docstring_with_example_and_all_examples_run`, VK-41 và VK-45 bằng `test_scaffold.py`, VK-46 bằng `test_traceability.py`).
 
 ## 12. Chờ và tiếp theo
 - **Chờ:** owner xem SAD; nếu muốn đổi hướng (ví dụ quay lại phương án A cho nhanh), nói để tôi ghi quyết định mới thay D-068.
-- **Tiếp theo:** mốc 1.
+- **Tiếp theo:** mốc 5 (EPIC-009W).
