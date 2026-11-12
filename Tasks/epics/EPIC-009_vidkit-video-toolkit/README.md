@@ -52,7 +52,7 @@ Ba giai đoạn: **Skeleton (X, Y, Z)** trước hết; rồi **thiết kế** (
 | [EPIC-009O](completed/EPIC-009O_impl-scene-render-media.md) | Cài đặt `scene`, `media` và `render` theo thiết kế | EPIC-009M, EPIC-009C, EPIC-009N | 🟡 | ✅ Done (2026-11-12) |
 | [EPIC-009P](completed/EPIC-009P_impl-fx.md) | Cài đặt `fx`: FX-01 đến FX-10 và các chuyển cảnh, mỗi cái có ảnh vàng | EPIC-009N, EPIC-009O | 🟡 | ✅ Done (2026-11-12) |
 | [EPIC-009Q](completed/EPIC-009Q_impl-assets-qa-min.md) | Cài đặt phần tối thiểu của `assets` và `qa` cho mốc 1 | EPIC-009N | 🟡 | ✅ Done (2026-11-12) |
-| [EPIC-009R](incomplete/EPIC-009R_port-video-07.md) | Mốc 1: chuyển video 07 sang vidkit, hình không đổi, đo tốc độ | EPIC-009P, EPIC-009Q | 🔴 | 🔵 Planned |
+| [EPIC-009R](incomplete/EPIC-009R_port-video-07.md) | Mốc 1: chuyển video 07 sang vidkit, hình không đổi, đo tốc độ | EPIC-009P, EPIC-009Q | 🔴 | 🟡 In progress |
 | [EPIC-009S](incomplete/EPIC-009S_impl-audio.md) | Mốc 2a: cài đặt `audio` (cắt nghỉ, trộn, chuẩn hóa, phụ đề) | EPIC-009R | 🟡 | 🔵 Planned |
 | [EPIC-009T](incomplete/EPIC-009T_impl-qa-full.md) | Mốc 2b: cài đặt `qa` đầy đủ (dòng kiểm video, tờ ghép, lint) | EPIC-009R | 🟡 | 🔵 Planned |
 | [EPIC-009U](incomplete/EPIC-009U_impl-project.md) | Mốc 3: cài đặt `project`, gốc ghép nối, CLI, manifest, sổ tài nguyên | EPIC-009S, EPIC-009T | 🟡 | 🔵 Planned |

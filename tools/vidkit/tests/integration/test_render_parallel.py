@@ -136,3 +136,13 @@ class TestRealAssetRegister(unittest.TestCase):
         records = reg.read(root / "S2_facts-and-script.md")
         self.assertGreaterEqual(len(records), 9)
         self.assertEqual(reg.check(records, root), [])
+
+
+class TestRealVideoProjects(unittest.TestCase):
+    def test_the_vidkit_projects_of_video_07_are_complete(self):
+        """VK-52: the English and Vietnamese projects in the folder of video 07 load and check clean: every input exists and the asset register matches the files."""
+        from vidkit.project import main
+        root = Path(__file__).resolve().parents[4]
+        video = root / "Docs" / "Niches" / "AMN-8_Museum-Object-Stories" / "Videos" / "dong-son-short-sword-2026"
+        self.assertEqual(main(["video-check", str(video), "--repo", str(root)]), 0)
+        self.assertEqual(main(["video-check", str(video / "vi"), "--repo", str(root)]), 0)

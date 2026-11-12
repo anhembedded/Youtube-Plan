@@ -109,6 +109,7 @@ Cột Mốc ghi mốc đầu tiên cần yêu cầu đó (M1 đến M5, theo D-0
 | VK-49 | Trừu tượng là mặc định: mọi lớp có hành vi là lớp trừu tượng (`abc.ABC`) trong `contracts/` cộng cài đặt trong `impl/`; chỉ kiểu giá trị bất biến và lỗi ở `models/` được là lớp cụ thể và nằm trong danh sách ngoại lệ của test | D-072 (owner) | Test kiến trúc quét mã nguồn theo vị trí và loại lớp | M0 · B |
 | VK-50 | Bố cục mã: mỗi tệp tối đa 400 dòng; gốc mô-đun chỉ có `__init__.py`; `contracts/`, `models/`, `impl/` tách nhau; nhập giữa mô-đun chỉ qua gói gốc | D-072 (owner) | Test kiến trúc đếm dòng và quét vị trí, câu `import` | M0 · B |
 | VK-51 | Đo thông tin tệp chạy được cả khi máy chỉ có `ffmpeg` mà không có `ffprobe`: thử `ffprobe`, thiếu công cụ thì đọc `ffmpeg -i` | D-073; máy Windows của owner (2026-11-11) | Test parser banner (module) và test đọc clip thật bằng đường lui (integration) | M0 · B |
+| VK-52 | Mỗi video có một dự án vidkit trong thư mục của nó (`vidkit/project.json`: đầu vào, khổ khung, nơi ra, đường dẫn tương đối hoặc `repo:`); lệnh `video-check` kiểm đầu vào và sổ tài sản trước khi dựng | D-079; owner, 2026-11-12 | Test: dự án đầy đủ không có phát hiện, thiếu đầu vào hay tài sản thì báo; hai dự án của video 07 qua kiểm | M1 · B |
 | VK-42 | Thông báo lỗi nêu tệp, cảnh, giây gây lỗi và cách sửa | Lỗi "SRT words differ at word 178" khó hiểu khi gặp | Test: ba lỗi thường gặp có thông báo đủ ba thông tin | M1 · N |
 
 ## 4. Mốc và yêu cầu

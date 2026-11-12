@@ -1,6 +1,6 @@
 # EPIC-009R — Mốc 1: chuyển video 07 sang vidkit, hình không đổi, đo tốc độ
 
-**Status:** 🔵 Backlog
+**Status:** 🟡 In progress
 **Source:** Owner, chat 2026-11-11: *"bạn tạo epic đã, chia từng task rồi mới làm, phải design từng module nha, các hợp đồng với từng module nữa"*
 **Risk:** 🔴 — đổi mã làm hình hay âm thanh lệch bản đang dùng; chặn bằng ảnh vàng và test hồi quy
 **Size:** L — mã, test bốn tầng và đo; chi tiết sau khi duyệt thiết kế
@@ -42,3 +42,6 @@ Làm theo thiết kế đã duyệt, test trước, bốn tầng, mỗi hợp đ
 
 ## 6. Verification
 Mỗi tiêu chí ở mục 3 được kiểm bằng cách đọc tài liệu đối chiếu SPEC (và chạy `check_docs.py`). Chưa làm: Not done.
+
+## Resume
+Bắt đầu 2026-11-12. **Đã có (D-079):** dự án vidkit nằm trong thư mục video 07: `vidkit/project.json` (bản gốc) và `vi/vidkit/project.json` (bản dịch), `vidkit/README.md` với bảng tiến độ chuyển cảnh (SC-1 đến SC-8 đều "chưa chuyển"); lệnh `python -m vidkit video-check <thư mục video>` kiểm đầu vào và sổ tài sản, hai dự án đều "đầy đủ"; VK-52 trong SPEC. **Việc kế tiếp:** đọc `segments.py` cũ (349 dòng) và `render_lib.py` để chuyển từng cảnh (cầu nối `FnLayer` trước, rồi lớp thật của `fx`), dựng cảnh 1 qua vidkit, so khung với bản 2026-11-11 (VK-30, dung sai đo được), đo tốc độ, ghi `Results.md`; mỗi cảnh đạt thì đổi hàng trong `vidkit/README.md`.
