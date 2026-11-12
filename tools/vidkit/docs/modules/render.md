@@ -78,7 +78,7 @@ Nhập `core` (`Ctx`, `Frame`, `VidkitError`), `scene` (`Scene`) và thư viện
 | Module | `test_progress_and_time_per_frame_are_reported` (đã có) | VK-32 |
 | Module | `test_parallel_render_gives_the_same_bytes_in_the_same_order_as_sequential`, `test_parallel_render_reports_progress_like_the_sequential_one`, `test_a_scene_that_cannot_be_pickled_is_a_render_error_with_a_fix`, `test_parallel_renderer_rejects_bad_settings` (đã có) | VK-01, VK-32, VK-42 |
 | Integration | `test_parallel_and_sequential_renders_give_clips_of_the_same_size_and_length` (đã có, ffmpeg thật) | VK-03, VK-32 |
-| Contract (VK-47) | `SceneRendererContract` cho hai cài đặt: **chưa có** (các ca trên chạy riêng cho từng cài đặt) | VK-47 |
+| Contract (VK-47) | `test_every_renderer_satisfies_the_contract` (tự tìm hai cài đặt; khung `i` bằng khung của lần dựng đầy đủ, ngoài cảnh báo lỗi, đúng số khung và số byte cho bộ mã hóa) (đã có) | VK-47 |
 
 ## 8. Phủ yêu cầu
 | Yêu cầu | Hợp đồng | Test |

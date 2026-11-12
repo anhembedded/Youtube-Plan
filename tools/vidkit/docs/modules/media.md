@@ -85,7 +85,7 @@ Nhập `core` qua gói gốc (`Composition`, `MediaFacts`, `VidkitError`), `rend
 | Unit | `test_command_describes_the_channel_format`, `test_quality_profiles_set_crf_and_bit_rate_cap`, `test_audio_adds_one_input_and_the_aac_stream_only_when_given`, `test_paths_are_written_with_forward_slashes`, `test_profile_rejects_nonsense` (đã có) | VK-03, VK-32, VK-34 |
 | Module | `test_banner_of_a_real_clip_is_parsed`, `test_banner_without_a_video_stream_is_a_media_error_naming_the_file`, `test_fallback_used_only_when_the_tool_is_missing` (đã có) | VK-51 |
 | Integration | `test_real_encoder_failure_is_a_media_error_naming_the_file`, `test_failing_frame_source_leaves_no_half_written_file`, `test_ffprobe_errors_become_media_errors_naming_the_file`, `test_both_profiles_give_a_clip_of_the_composition_with_the_cap_respected`, `test_wrong_sized_frames_are_reported_not_hung` (đã có) | VK-03, VK-32, VK-42, VK-51 |
-| Contract (VK-47) | `EncoderContract` cho `FfmpegEncoder` và `RecordingEncoder`: **chưa có** (cần ffmpeg nên ở tầng tích hợp; làm khi có cài đặt `Encoder` thứ hai) | VK-47 |
+| Contract (VK-47) | `test_every_encoder_writes_the_file_and_leaves_none_on_failure` (tầng tích hợp vì cần ffmpeg; tự tìm mọi cài đặt thật của `Encoder`, hiện chỉ `FfmpegEncoder`) (đã có) | VK-47 |
 
 ## 8. Phủ yêu cầu
 | Yêu cầu | Hợp đồng | Test |
