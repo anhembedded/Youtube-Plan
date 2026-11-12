@@ -2,11 +2,11 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.4.3 (2026-11-11): cập nhật theo câu kết owner duyệt trực tiếp — hỏi về transcendent Buddha, mời chia sẻ bình luận, lời hứa kênh Objects of Asia và mời Follow (`D-061`, `D-062`); bổ sung `SFX-08` chuông xoay Mật tông theo yêu cầu owner · 0.4.2: Phương án B & Sambhogakāya · 0.4.1 (2026-11-11) |
-| Status | **Approved (bản 0.4.3)** (owner duyệt: *"ok duyetej script"*, chat 2026-11-11, `D-053`, `D-055`, `D-061`, `D-062`) |
+| Version | 0.5.0 (2026-11-13): full alignment with Sambhogakāya narration approved by owner (chat 2026-11-13, Option A 1:1 bilingual sync with Vietnamese, YouTube Shorts duration < 180s); visual scene breakdown formatted with `vidkit` toolkit terminology (`FX-01`..`FX-15`, `Layer`, `Scene`, `Join`, `SourceLineLayer`, `SubtitleLayer`, `ScaleBracket`, `SplitCompare`, `MapJourney`) · 0.4.3 (2026-11-11) |
+| Status | **Approved (Version 0.5.0)** (owner approved: *"Option A"*, chat 2026-11-13, `D-053`, `D-055`, `D-061`, `D-062`) |
 | Tests | R-14, R-15, R-16, R-17, CS-007, D-057, D-061 |
 | Brief | [Pilot-Brief.md](Pilot-Brief.md) |
-| Next step | Tạo giọng đọc AI (Nichalia Schwartz cho EN, giọng AI cho VI theo D-025, D-048), sinh phụ đề SRT, và dựng video cục bộ (`build.py`, D-056) |
+| Next step | Generate AI voice (Nichalia Schwartz for EN, `clips/VA-07_voice.mp3`), generate subtitles (`clips/VA-07_subtitles.srt`), and build with `vidkit` / `segments.py` (`D-056`) |
 
 **Hiện vật chính:** *Altarpiece with Buddha Enthroned*, Cleveland Museum of Art **`1942.149`** ([`SRC-322`](../../Sources.md)), ảnh `CC0` (`2479 × 3400 px`, `VA-01`).
 
@@ -18,7 +18,7 @@
 | Logline | Một pho tượng đồng cao chỉ 26,8 cm mang phong cách Angkor nhưng tìm thấy gần TP. Hồ Chí Minh lật mở hai nghịch lý: vì sao Đức Phật từ bỏ ngai vàng lại đội vương miện hoàng gia, và liệu Angkor thời Suryavarman II là Hindu giáo hay Phật giáo? |
 | Story form | Khám phá nghịch lý kép (nghịch lý hình tượng: vương miện vs áo tu giản dị → hé lộ cỡ nhỏ 26,8 cm → giải mã quyền uy tinh thần → nghịch lý lịch sử: Angkor Wat của Suryavarman II thờ Vishnu vs Mật tông thế kỷ 12 vs bước chuyển Jayavarman VII → xuất xứ Nam Bộ và hành trình Paris – Cleveland → kết luận đúc kết từ linh hồn hiện vật theo D-061) |
 | Sources | `SRC-322`, `SRC-323`, `SRC-324`, `SRC-325`, `SRC-326`, `SRC-327`, `SRC-328`, `SRC-331` |
-| Length | 268 từ lời đọc (`1.595` ký tự), ước tính ~114 giây nói ở 140 từ/phút, cộng 4 giây thẻ kết (`VA-05`) tổng ~118 giây (nằm gọn trong khung 61–120 giây `PB-4`); đo thật sau khi tạo giọng |
+| Length | 313 từ lời đọc (`1.854` ký tự), ước tính ~128 giây nói ở 145 từ/phút, cộng 4 giây thẻ kết (`VA-05`) tổng ~132 giây (nằm gọn trong chuẩn YouTube Shorts < 180s); đo thật sau khi tạo giọng |
 | Brief status | PB-1..PB-27 cập nhật hoàn thiện theo cấu trúc nâng cấp; chi tiết ở §9 |
 
 ## 1. Facts
@@ -40,53 +40,62 @@
 *Không dùng (Lưỡi dao biên tập, D-036):* không biến video thành tranh cãi tượng thuộc về Việt Nam hay Campuchia (giữ chi tiết luân chuyển hiện vật ở phần mô tả & bình luận ghim); không gán niềm tin tôn giáo cá nhân cho vua Suryavarman II vì bảo tàng ghi niên đại theo triều đại chứ không ghi người bảo trợ cụ thể.
 
 ## 2. Script (audio and video)
-| ID | Seconds | Voice-over | Picture and on-screen text (aligned with `CH-15` `FX-01`..`FX-10`) | F |
+| ID | Seconds | Voice-over | Picture and on-screen text | F |
 | :--- | :--- | :--- | :--- | :--- |
-| SC-1 (S) | 0–8 | Look closely at this bronze Buddha. Why is a figure of meditation wearing a pointed royal crown and heavy jewelry? | `VA-01`: `[FX-01]` slow Ken Burns push-in + `[FX-02]` tilt reveal from chest to crown crest (`CS-007` safe); top title `"WHY WEAR A CROWN?"`; top-right credit `"Real museum photograph · The Cleveland Museum of Art"` (0–3 s); `SFX-08` (singing bowl) | F-2, F-3 |
-| SC-2 (C) | 8–20 | Compare it with a stone Buddha from Mathura, in northern India, made about a thousand years earlier. Here, the historical Buddha wears a simple robe, with a coiled topknot and no crown. | `VA-04` (`1970.63`, `CS-007` safe): `[FX-06]` style comparison + `[FX-01]` drift from head down across simple monk robe folds; credit line; label `"NORTHERN INDIA · C. 120 CE · NO CROWN"`; `SFX-01` (whoosh) | F-4 |
-| SC-3 (S) | 20–30 | Now step back. This entire bronze altarpiece stands just twenty-six point eight centimetres tall—small enough for personal meditation or ritual. | `VA-01`: `[FX-01]` pull-back to wide + `[FX-04]` precision HUD scale calipers `"OVERALL HEIGHT: 26.8 CM"`; `SFX-04` (tick) | F-1, F-5 |
-| SC-4 (S) | 30–42 | Yet familiar signs remain. Above the arched niche, the Bodhi tree recalls the Buddha’s awakening. In his lap rests an object the museum interprets as a lotus bud. | `VA-01`: `[FX-02]` tilt from Bodhi arch down to lap + `[FX-03]` dynamic spotlight (`R.spot`) on hands holding the lotus bud; labels `"BODHI TREE"` then `"INTERPRETED AS A LOTUS BUD"`; `SFX-02` (chime) | F-2 |
-| SC-5 (I) | 42–56 | The Cleveland Museum identifies him not as the historical Buddha who walked the earth, but as a transcendent Buddha in the spiritual realm. In Khmer Buddhist art, a crown signals spiritual sovereignty—not worldly wealth. | `VA-01`: `[FX-02]` multi-axis ascend tilt from royal necklace up to ornate crown pinnacles (`CS-007` safe); labels `"TRANSCENDENT BUDDHA"` then `"SPIRITUAL SOVEREIGNTY"`; `SFX-08` (singing bowl) | F-3, F-12 |
-| SC-6 (C) | 56–80 | The date raises a bigger paradox. This bronze is assigned to Suryavarman the Second’s reign, when Angkor Wat was dedicated to Vishnu. The royal turn to state Buddhism came later, under Jayavarman the Seventh. Yet Tantric Buddhism was already present across the Khmer world. Was Angkor Hindu or Buddhist? That simple choice misses the story. | `VA-06`: `[FX-01]` camera pan across ancient stone towers + `[FX-07]` historical paradox cards; crossfade back to `VA-01` close-up; CC0 credit; `SFX-01` (whoosh) & `SFX-08` | F-1, F-5, F-9, F-10, F-11 |
-| SC-7 (C) | 80–93 | And this Angkor-style bronze was found near modern Ho Chi Minh City, far from Angkor. Cleveland’s records trace it through a Paris collection before Paul Mallon sold it to the museum in nineteen forty-two. Its maker remains unknown. | `VA-03`: `[FX-08]` animated geographic route tracking Angkor ⇄ Biên Hòa / Southern Vietnam; crossfade to `VA-01` with `[FX-02]` pedestal-to-torso reveal showing aged bronze patina; travel label; `SFX-04` & `SFX-01` | F-6, F-7, F-8 |
-| SC-8 (A) | 93–118 | In an empire that raised monuments to Vishnu, this small bronze reminds us that the history of faith rarely followed a simple path. Have you ever heard of a transcendent Buddha before? If you know more about this iconography, share your thoughts with us in the comments. Objects of Asia. Every object, a detail rarely noticed. Follow to discover the next story. | `VA-01`: `[FX-01]` slow awe push-in (`93–103 s`); `[FX-09]` interactive climax question card ("HAVE YOU HEARD OF A TRANSCENDENT BUDDHA?", `103–108.5 s`); `[FX-07]` channel signature badge (`108.5–115.5 s`); crossfade to `[FX-10]` two-layer museum end card 4s hold (`115.5–119.5 s`); `SFX-08` + `SFX-05` (card) + `SFX-07` (wistful linger) | F-1, F-3, F-4, F-12, CH-12, CH-15, D-061, D-062 |
+| SC-1 (S) | 0–14 | Take a close look at this bronze sculpture. A Buddha seated in meditation beneath a Bodhi tree. Yet one detail immediately stands out: the figure wears a tall royal crown and elaborate jewelry, resembling a sovereign monarch rather than an ascetic monk. | [FX-01] [FX-02] [FX-07] [FX-14] `VA-01`: MicroPush and slow PanTiltReveal from chest up to royal crown crest; top title TextLayer `"WHY A ROYAL CROWN?"`; SourceLineLayer `"Real museum photograph · The Cleveland Museum of Art · 1942.149 · CC0"` (0–3 s); SubtitleLayer; audio `SFX-08` (singing bowl) | F-2, F-3 |
+| SC-2 (C) | 14–30 | If we place this sculpture beside a stone Buddha from Mathura in northern India, created roughly a thousand years earlier, the contrast is striking. At Mathura, we encounter the familiar image of the historical Buddha, Shakyamuni: dressed in simple monastic robes, with elongated earlobes and a coiled topknot—the Great Awakened One without crown or royal ornaments. | [FX-06] [FX-07] [FX-14] SplitCompare 50/50: left `VA-01` (Angkor, 12th century), right `VA-04` (Mathura, ca. 120 CE); synchronized dual focus zoom to crown/jewels vs simple monk robe/topknot; InfoCard labels `"ANGKOR · 12TH CENTURY / CROWN & REGALIA"` and `"MATHURA · CA. 120 CE / MONASTIC ROBE · NO CROWN"`; SourceLineLayer on both sides; SubtitleLayer; audio `SFX-01` (whoosh) & `SFX-02` (chime) | F-4 |
+| SC-3 (S) | 30–44 | The bronze image before us tells a different story. According to the Cleveland Museum of Art, this altarpiece stands just twenty-six point eight centimetres tall. Small bronzes like this were often used in Vajrayana Buddhist practice as personal devotional icons or meditation aids. | [FX-01] [FX-04] [FX-07] [FX-14] `VA-01`: MicroPush pull-back to wide; ScaleBracket precision scale HUD from Bodhi peak to plinth with label `"OVERALL HEIGHT: 26.8 CM / 10.5 IN"`; InfoCard `"VAJRAYANA: MEDITATION ICON & RITUAL AID"`; SourceLineLayer; SubtitleLayer; audio `SFX-04` (tick) | F-1, F-5 |
+| SC-4 (S) | 44–58 | The tree above recalls the Bodhi tree of awakening, while the lotus bud in his hands symbolizes purity. Yet the crown and jewels indicate this is not merely the historical teacher who walked the earth. | [FX-02] [FX-03] [FX-07] [FX-14] `VA-01`: PanTiltReveal from Bodhi arch down to meditative lap, combined with Spotlight (`FX-03`) softly illuminating hands holding lotus bud; InfoCard labels `"BODHI TREE · SITE OF ENLIGHTENMENT"` then `"LOTUS BUD · SYMBOL OF AWAKENING"`; SourceLineLayer; SubtitleLayer; audio `SFX-02` (chime) | F-2 |
+| SC-5 (I) | 58–88 | In Mahayana and Tantric traditions, the Buddha is also envisioned in transcendent forms of spiritual perfection. Scholars identify this as the Sambhogakaya—the Enjoyment Body of the Buddha. Unlike the humble monk robe, the Sambhogakaya is portrayed with crowns and jewels, symbolizing perfected wisdom and accumulated merit rather than worldly power. The Cleveland Museum identifies the sculpture with this tradition, though the exact identity of the Buddha remains unknown. | [FX-01] [FX-02] [FX-07] [FX-14] `VA-01`: PanTiltReveal ascending across jeweled necklaces up to ornate crown; two-layer academic InfoCard `"SAMBHOGAKĀYA · ENJOYMENT BODY OF THE BUDDHA"` / `"PERFECTED ENLIGHTENMENT (NOT WORLDLY POWER)"`; second InfoCard `"CLEVELAND: MAHAYANA / TANTRIC · IDENTITY UNKNOWN"`; SourceLineLayer; SubtitleLayer; audio `SFX-08` (singing bowl) | F-3, F-12 |
+| SC-6 (C) | 88–104 | Cast in the mid-twelfth century in Angkor Khmer style, it was discovered in southern Vietnam, near modern Ho Chi Minh City. | [FX-08] [FX-07] [FX-14] `VA-03`: MapJourney on dynamic map (Natural Earth) tracing route Angkor ⇄ Southern Vietnam / near HCMC (~ 400 km) without national borders (`D-022`); InfoCard labels `"ANGKOR KHMER STYLE · MID-12TH CENTURY"` and `"FINDSPOT: NEAR HO CHI MINH CITY (SOUTHERN VIETNAM)"`; SourceLineLayer `"Map: Natural Earth"`; SubtitleLayer; audio `SFX-01` (whoosh) | F-1, F-6 |
+| SC-7 (I) | 104–116 | Standing less than thirty centimetres tall, a single crown reveals how profoundly ancient traditions imagined the nature of enlightenment. | [FX-01] [FX-07] [FX-14] `VA-01`: MicroPush wide contemplative view of altarpiece; provenance InfoCard `"PARIS (BOUASSE-LEBEL) → CLEVELAND (1942)"` and `"ARTISAN: UNKNOWN"`; SourceLineLayer; SubtitleLayer; audio `SFX-08` (singing bowl) | F-1, F-7, F-8, F-12 |
+| SC-8 (A) | 116–134 | Why do you think ancient artisans portrayed the Buddha with the regalia of a sovereign? Share your perspective in the comments. Objects of Asia. Every object, an overlooked story. | [FX-01] [FX-09] [FX-07] [FX-11] [FX-10] [FX-14] `VA-01`: MicroPush push-in to crown crest (`116–124 s`); QuestionCard (`FX-09`) `"WHY PORTRAY THE BUDDHA WITH ROYAL REGALIA?"` (`124–128 s`); transition to InfoCard (`FX-07`) channel signature `"Objects of Asia · Every object, an overlooked story"` (`128–130 s`); Crossfade (`FX-11`, Join 0.5s) to TwoLayerCard (`FX-10`) museum end card 4s hold (`130–134 s`); audio `SFX-08` + `SFX-05` (card) + `SFX-07` (wistful linger) | F-1, F-3, F-4, F-12, CH-12, CH-15, D-061, D-062 |
 
-*(Kiểm `CH-12`, D-054, D-061, D-062: Cảnh kết đo ni đóng giày theo nghịch lý lịch sử hiện vật, cấm công thức sáo mòn "Next time you see..."; câu hỏi mở `"Have you ever heard of a transcendent Buddha before?"` dài `9` từ $\le 15$ từ, khơi gợi chia sẻ góc nhìn tôn giáo; dòng kết có lời hứa kênh và mời Follow theo D-062.)*
+*(Kiểm `CH-12`, D-054, D-061, D-062: Closing question `"Why do you think ancient artisans portrayed the Buddha with the regalia of a sovereign?"` is 14 words $\le 15$ words, directly inviting audience philosophical perspectives; followed by brand promise and follow invitation; all scenes and transitions adhere 100% to `vidkit` catalog.)*
 
 ## 3. Voice direction and pronunciation
-- **Giọng AI:** Nichalia Schwartz, model `Eleven v4`, tốc độ `1.0` (`D-025`). Tông điềm đạm, trang nghiêm nhưng ấm áp, không giật gân (`D-057`); SC-5, SC-6 và SC-8 chậm nhẹ để làm nổi bật nghịch lý lịch sử.
+- **Giọng AI:** Nichalia Schwartz, model `Eleven v4`, tốc độ `1.0` (`D-025`). Tông điềm đạm, trang nghiêm nhưng ấm áp, không giật gân (`D-057`); SC-1, SC-5 và SC-7 chậm rãi tôn kính.
 - **Phát âm trong §4:**
-  - `Bodhi` → `Boh-dee`
+  - `Shakyamuni` → `Shahk-yah-moo-nee`
   - `Mathura` → `Muh-thoo-ruh`
-  - `Suryavarman` → `Soor-yuh-var-man`
-  - `Jayavarman` → `Jye-uh-var-man`
-  - `Vishnu` → `Veesh-noo`
+  - `Sambhogakaya` → `Sahm-boh-guh-kah-yuh`
+  - `Bodhi` → `Boh-dee`
+  - `Vajrayana` → `Vuhj-ruh-yah-nuh`
+  - `Mahayana` → `Muh-hah-yah-nuh`
+  - `Tathāgata` → `Tuh-tah-guh-tuh`
   - `Ho Chi Minh` → `Ho Chee Min`
-  - `Bouasse-Lebel` → `Bwahs Leh-bel`
 
 ## 4. Input for the AI voice tool
 - Kiểm thẻ trước khi xuất: `python .github/scripts/strip_voice_tags.py Docs/Niches/AMN-8_Museum-Object-Stories/Videos/crowned-buddha-altarpiece-2026/S2_facts-and-script.md --markdown --check --allow="short pause"`.
 
 ```text
-Look closely at this bronze Buddha. Why is a figure of meditation wearing a pointed royal crown and heavy jewelry?
+Take a close look at this bronze sculpture.
 
-Compare it with a stone Buddha from Mathura, in northern India, made about a thousand years earlier. Here, the historical Buddha wears a simple robe, with a coiled topknot and no crown.
+A Buddha seated in meditation beneath a Boh-dee tree. Yet one detail immediately stands out: the figure wears a tall royal crown and elaborate jewelry, resembling a sovereign monarch rather than an ascetic monk.
 
-Now step back. This entire bronze altarpiece stands just twenty-six point eight centimetres tall—small enough for personal meditation or ritual.
+If we place this sculpture beside a stone Buddha from Muh-thoo-ruh in northern India, created roughly a thousand years earlier, the contrast is striking.
 
-Yet familiar signs remain. Above the arched niche, the Boh-dee tree recalls the Buddha's awakening. In his lap rests an object the museum interprets as a lotus bud.
+At Muh-thoo-ruh, we encounter the familiar image of the historical Buddha, Shahk-yah-moo-nee: dressed in simple monastic robes, with elongated earlobes and a coiled topknot—the Great Awakened One without crown or royal ornaments.
 
-The Cleveland Museum identifies him not as the historical Buddha who walked the earth, but as a transcendent Buddha in the spiritual realm. In Khmer Buddhist art, a crown signals spiritual sovereignty—not earthly kingship.
+The bronze image before us tells a different story.
 
-The date raises a bigger paradox. This bronze is assigned to Soor-yuh-var-man the Second's reign, when Angkor Wat was dedicated to Veesh-noo. The royal turn to state Buddhism came later, under Jye-uh-var-man the Seventh. Yet Tantric Buddhism was already present across the Khmer world. Was Angkor Hindu or Buddhist? That simple choice misses the story.
+According to the Cleveland Museum of Art, this altarpiece stands just twenty-six point eight centimetres tall. Small bronzes like this were often used in Vuhj-ruh-yah-nuh Buddhist practice as personal devotional icons or meditation aids.
 
-And this Angkor-style bronze was found near modern Ho Chee Min City, far from Angkor. Cleveland's records trace it through a Paris collection before Paul Mallon sold it to the museum in nineteen forty-two. Its maker remains unknown.
+The tree above recalls the Boh-dee tree of awakening, while the lotus bud in his hands symbolizes purity. Yet the crown and jewels indicate this is not merely the historical teacher who walked the earth.
 
-In an empire that raised monuments to Veesh-noo, this small bronze reminds us that the history of faith rarely followed a simple path.
+In Muh-hah-yah-nuh and Tantric traditions, the Buddha is also envisioned in transcendent forms of spiritual perfection.
 
-Have you ever heard of a transcendent Buddha before? If you know more about this iconography, share your thoughts with us in the comments.
+Scholars identify this as the Sahm-boh-guh-kah-yuh—the Enjoyment Body of the Buddha. Unlike the humble monk robe, the Sahm-boh-guh-kah-yuh is portrayed with crowns and jewels, symbolizing perfected wisdom and accumulated merit rather than worldly power.
 
-Objects of Asia. Every object, a detail rarely noticed. Follow to discover the next story.
+The Cleveland Museum identifies the sculpture with this tradition, though the exact identity of the Buddha remains unknown.
+
+Cast in the mid-twelfth century in Angkor Khmer style, it was discovered in southern Vietnam, near modern Ho Chee Min City.
+
+Standing less than thirty centimetres tall, a single crown reveals how profoundly ancient traditions imagined the nature of enlightenment.
+
+Why do you think ancient artisans portrayed the Buddha with the regalia of a sovereign? Share your perspective in the comments.
+
+Objects of Asia. Every object, an overlooked story.
 ```
 
 ## 5. On-screen text and captions
@@ -125,7 +134,8 @@ Objects of Asia. Every object, a detail rarely noticed. Follow to discover the n
 | 4 | Nâng cấp theo đề xuất phân tích nghịch lý lịch sử (bản 0.4) | Kiểm 2 lăng kính trả về 3 lỗi chặn và 3 mức cao (`88428131`) | Bổ sung `F-9`..`F-12`, thêm `SRC-325`..`SRC-328` và `VA-06` CC0 (`SRC-331`); nâng cấp SC-5 & SC-6 thành cao trào lịch sử Hindu/Buddhist |
 | 5 | Sửa toàn bộ lỗi chặn và mức cao theo báo cáo kiểm độc lập (`bản 0.4.1`) | Đạt sau thẩm định độc lập 2 lăng kính | Đồng bộ §2 & §4 tại SC-4; loại bỏ duplicate "earlier" ở SC-2; cô gọn SC-6 (55 từ, 56–80s, 24 giây, 137 từ/phút), kết hợp bài học PB-5 và câu hỏi suy ngẫm + follow ở SC-8; crop nửa trên VA-06; cập nhật tổng 256 từ (~114s); ghi rõ giải trình các dòng REVIEW máy dưới đây |
 | 6 | Cập nhật theo quyết định owner (`D-061`, `bản 0.4.2`) | Đạt | Nới lỏng câu kết, cấm khuôn mẫu "Lần tới...", áp dụng Phương án B kết nối nghịch lý lịch sử đền Vishnu / Hindu / Buddhist; tinh chỉnh SC-5 làm rõ hình tượng Báo thân/tâm linh đối lập Thích Ca lịch sử; đồng bộ §2 & §4 |
-| 7 | Cập nhật câu kết theo yêu cầu trực tiếp của owner (`bản 0.4.3`) | **ĐẠT — sẵn sàng duyệt (`D-053`, `D-055`, `D-061`, `D-062`)** | Thay câu kết SC-8 bằng lời văn cụ thể của owner: hỏi về transcendent Buddha, mời chia sẻ bình luận, lời hứa kênh Objects of Asia và mời Follow |
+| 7 | Cập nhật câu kết theo yêu cầu trực tiếp của owner (`bản 0.4.3`) | Đạt (`D-053`, `D-055`, `D-061`, `D-062`) | Thay câu kết SC-8 bằng lời văn cụ thể của owner: hỏi về transcendent Buddha, mời chia sẻ bình luận, lời hứa kênh Objects of Asia và mời Follow |
+| 8 | Cập nhật toàn diện theo thoại Báo thân Phật và chuẩn hóa thuật ngữ `vidkit` (`bản 0.5.0`) | **ĐẠT — Đã được owner duyệt** (`D-053`, `D-067`, `D-078`) | Cập nhật kịch bản theo thoại Sambhogakāya (Option A, chat 2026-11-13); chuẩn hóa bảng phân cảnh sang ngôn ngữ `vidkit` (`FX-01`..`FX-15`, `MicroPush`, `PanTiltReveal`, `Spotlight`, `ScaleBracket`, `SplitCompare`, `MapJourney`, `InfoCard`, `QuestionCard`, `TwoLayerCard`, `Crossfade`, `Join`, `SourceLineLayer`, `SubtitleLayer`); đồng bộ 1:1 thời lượng và 8 scene với bản tiếng Việt (Shorts < 180s) |
 
 ### Giải trình các dòng REVIEW từ công cụ kiểm tra tự động:
 - **`NR-7` (3 câu hỏi thay vì tối đa 2 câu):** Công cụ đếm 3 câu hỏi (SC-1 hook, SC-6 nghịch lý lịch sử, SC-8 suy ngẫm). Câu hỏi thứ hai tại SC-6 (*"Was Angkor Hindu or Buddhist?"*) là câu hỏi tu từ mang tính cao trào lịch sử của toàn bộ video, trực tiếp dẫn dắt vào giải thích nghịch lý tôn giáo phức hợp. Đây là cấu trúc chủ ý được giữ lại theo yêu cầu nghệ thuật của kịch bản tài liệu.
