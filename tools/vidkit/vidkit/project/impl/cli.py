@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import argparse
+import os
 import sys
 from pathlib import Path
 
@@ -21,6 +22,24 @@ from .console_reporter import ConsoleReporter
 from .system_clock import SystemClock
 
 __all__ = ["compose", "main"]
+
+
+def workers_for(cores: int, requested: int | None = None) -> int:
+    """How many render processes to use: the one asked for, else every core but one (so the machine stays usable), and never fewer than one.
+
+    >>> (workers_for(8), workers_for(2), workers_for(1), workers_for(8, 3))
+    (7, 1, 1, 3)
+    """
+    return max(1, requested) if requested is not None else max(1, cores - 1)
+
+
+def available_cores() -> int:
+    """The cores this process may use (respects a container or affinity limit), else the machine's count.
+
+    >>> available_cores() >= 1
+    True
+    """
+    return len(os.sched_getaffinity(0)) if hasattr(os, "sched_getaffinity") else (os.cpu_count() or 1)
 
 
 def renderer(workers: int) -> SceneRenderer:
@@ -65,10 +84,10 @@ def main(argv: list[str] | None = None) -> int:
     b.add_argument("--width", type=int, default=1080)
     b.add_argument("--height", type=int, default=1920)
     b.add_argument("--fps", type=int, default=30)
-    b.add_argument("--workers", type=int, default=1, help="processes that render frames at once")
+    b.add_argument("--workers", type=int, default=None, help="processes that render frames at once (default: every core but one)")
     args = parser.parse_args(argv)
     try:
-        result = compose(args.workers).build(BuildRequest(args.image, args.caption, args.source, args.out, Composition(args.width, args.height, args.fps, args.seconds)))
+        result = compose(workers_for(available_cores(), args.workers)).build(BuildRequest(args.image, args.caption, args.source, args.out, Composition(args.width, args.height, args.fps, args.seconds)))
     except VidkitError as e:
         print("ERROR: " + str(e), file=sys.stderr)
         return 1

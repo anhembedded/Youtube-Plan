@@ -4,7 +4,7 @@
 
 ## At a glance
 - **Việc của mô-đun:** biến một cảnh (`Scene`) thành khung hình và thành tệp: dựng một khung, một đoạn khung, cả cảnh; báo tiến độ và thời gian từng khung; dựng song song nhiều tiến trình vì khung là hàm thuần của `t` (VK-01).
-- **Không làm:** chạy ffmpeg (`media` cài `Encoder`), chọn hồ sơ chất lượng, kiểm trần tệp (quy tắc kiểm định, D-076), quyết định có dựng song song hay không (`project`).
+- **Không làm:** chạy ffmpeg (`media` cài `Encoder`), chọn hồ sơ chất lượng, kiểm trần tệp (quy tắc kiểm định, D-076), quyết định có dựng song song hay không và bao nhiêu tiến trình (`project`: mặc định số nhân trừ một).
 - **Phụ thuộc:** `core` và `scene` qua gói gốc, thư viện chuẩn. Không nhập `media`; `media` nhập `render` để cài `Encoder` (D-072). Chỉ `project` ghép.
 - **Yêu cầu phục vụ:** VK-01, VK-02, VK-32, VK-42; theo D-072, D-073, D-076.
 - **Giới hạn:** không bộ nhớ đệm giữa các lần dựng; không dựng lại chỉ khung đổi; chia việc theo khoảng khung liền nhau, không theo cảnh.
@@ -17,7 +17,7 @@
 | :--- | :--- |
 | `SceneRenderer`: `frame`, `frames`, `render` | Mã hóa ra tệp: `media` (`Encoder` do `render` khai báo) |
 | Tiến độ và thời gian từng khung qua `Reporter` và `Stopwatch` | In ra màn hình: `project` (`ConsoleReporter`) |
-| Dựng song song theo khoảng khung (`ParallelSceneRenderer`) | Số tiến trình: `project` quyết (cờ `--workers`) |
+| Dựng song song theo khoảng khung (`ParallelSceneRenderer`) | Số tiến trình: `project` quyết; mặc định **số nhân trừ một** (owner, 2026-11-12), tối thiểu một, đọc số nhân ở gốc ghép nối (`project`, tôn trọng giới hạn của vùng chứa), cờ `--workers` ghi đè |
 | `RenderError` | Lỗi khác: mô-đun đó |
 
 ## 2. Sơ đồ
