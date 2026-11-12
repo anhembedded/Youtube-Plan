@@ -18,3 +18,13 @@ class Motion(Effect):
     @abstractmethod
     def scale_at(self, t: float) -> float:
         """Zoom factor at `t` seconds since the layer started; 1.0 means the fitted size."""
+
+    @property
+    def moving(self) -> bool:
+        """True when the zoom differs between the start and one second later (a still motion keeps it at 1.0).
+
+        >>> from vidkit.fx import MicroPush
+        >>> (MicroPush(0.03).moving, MicroPush(0.0).moving)
+        (True, False)
+        """
+        return self.scale_at(1.0) != self.scale_at(0.0)

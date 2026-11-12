@@ -1,0 +1,112 @@
+# vidkit — Thiết kế mô-đun `qa`
+
+**Trạng thái:** v0.1 (tài liệu sống theo D-075), viết cùng mã ở EPIC-009Q (phần lint tĩnh và kiểm tệp tối thiểu; kiểm video đầy đủ và tờ ghép từng giây ở EPIC-009T); chưa qua rà soát độc lập (D-070). **Thuật ngữ:** [Vocabulary §4](../../../../Docs/VOCABULARY/README.md#4-thuật-ngữ-bộ-công-cụ-dựng-video-vidkit). **Kiến trúc:** [SAD](../SAD.md) §4. **Quy tắc mã:** `.agents/rules/vidkit-code-rules.md`. **Hợp đồng chung:** [CONTRACTS](../CONTRACTS.md).
+
+## At a glance
+- **Việc của mô-đun:** kiểm chất lượng: lint tĩnh trên đồ thị lớp của một cảnh, không cần dựng (chống đứng yên, dòng nguồn, chữ chồng nhau và chồng dải phụ đề, sàn độ sáng của chuyển cảnh, lớp "mờ"), và kiểm tệp đã dựng (`ProbeFactsChecker`).
+- **Không làm:** quyết định quy tắc nào bật cho kênh nào (`project` ghép theo gói ngách, D-076, D-077); dựng khung; đo âm thanh (EPIC-009T).
+- **Phụ thuộc:** `core` và `scene` qua gói gốc, thư viện chuẩn. `media` nhập `qa` để cài `MediaProbe`.
+- **Yêu cầu phục vụ:** VK-08, VK-15, VK-16, VK-28, VK-42; D-076.
+- **Giới hạn:** mỗi quy tắc dùng siêu dữ liệu mà lớp tự khai (`moving`, `known`, `bounds`, `min_luma`), nên lớp khai sai thì quy tắc sai; chữ trong thẻ (`InfoCard`...) chưa khai `bounds` nên chưa vào kiểm chồng chữ; ngưỡng là tham số, chưa đo.
+- **Xong khi:** mỗi lỗi của video 07 trong VK-28 có một dòng thời gian mẫu bị bắt (đã có bốn: đứng yên, thiếu nguồn, chồng chữ, sàn sáng) và lint chạy trong vài giây.
+- **Chờ:** rà soát độc lập của nhóm Q; owner xem ở EPIC-009L.
+- **Tiếp theo:** gói ngách bật các quy tắc kèm ngưỡng của kênh (EPIC-009V); kiểm video và tờ ghép (EPIC-009T).
+
+## 1. Trách nhiệm và ranh giới
+| Thuộc `qa` | Không thuộc `qa`, nhận bởi |
+| :--- | :--- |
+| `LintRule`, `Linter`, các quy tắc lint, `Finding` | Quyết bật quy tắc nào và ngưỡng: `project`, gói ngách |
+| `FactsChecker`, `MediaProbe` (cổng) | Chạy ffprobe: `media` |
+| Dòng thời gian phẳng của cảnh (`items`): mọi lớp kèm tên cảnh và giây của video | Mô hình thời gian: `scene` |
+
+## 2. Sơ đồ
+```mermaid
+classDiagram
+  class LintRule { <<abstract>> code check(scene) }
+  class Linter { <<abstract>> run(scene) }
+  LintRule <|-- SourceLineRule
+  LintRule <|-- StillnessRule
+  LintRule <|-- TextOverlapRule
+  LintRule <|-- TransitionFloorRule
+  LintRule <|-- UnknownLayerRule
+  Linter <|-- RuleLinter
+  RuleLinter o-- LintRule
+  LintRule ..> Finding
+```
+
+```mermaid
+flowchart LR
+  S["Scene.placed_layers + joins"] --> T["items: lớp, tên cảnh, giây video"]
+  T --> A["StillnessRule: khoảng không lớp nào chuyển động"]
+  T --> B["SourceLineRule: ảnh có dòng nguồn cùng cảnh phủ hết"]
+  T --> C["TextOverlapRule: bounds của chữ giao nhau hay chạm dải phụ đề"]
+  S --> D["TransitionFloorRule: min_luma của chuyển cảnh"]
+  T --> E["UnknownLayerRule: lớp known = False"]
+  A --> F["Finding: mã, thông điệp, cảnh, giây"]
+  B --> F
+  C --> F
+  D --> F
+  E --> F
+```
+
+## 3. Hợp đồng công khai
+| Tên | Ký hiệu | Hợp đồng | Lỗi |
+| :--- | :--- | :--- | :--- |
+| `Finding` | `code`, `message`, `scene`, `second`, `severity`, `file` | một phát hiện; `second` là **giây của video** (không phải giây trong cảnh); `severity` là `error` hoặc `warning` | — |
+| `LintRule` (cổng) | `code`, `check(scene)` | trả các `Finding` (rỗng khi qua), không dựng khung, không đọc tệp | — |
+| `Linter` (cổng), `RuleLinter(rules)` | `run(scene)` | chạy mọi quy tắc theo thứ tự, nối các phát hiện | — |
+| `StillnessRule(max_seconds, ignore_from=None)` | `check` | báo mỗi khoảng dài hơn `max_seconds` không lớp nào đang hiện **khai** chuyển động; lớp `known = False` tính như đang chuyển động (và bị `UnknownLayerRule` cảnh báo); không báo sau `ignore_from` (thẻ cuối chủ ý đứng yên) | `ValueError` khi `max_seconds <= 0` |
+| `SourceLineRule` | `check` | mỗi lớp ảnh phải có `source` khác rỗng và một lớp `source_line` cùng cảnh, cùng chữ, phủ hết khoảng hiện của ảnh; thấy cả lớp trong cảnh nối tiếp | — |
+| `TextOverlapRule(ctx, step=0.25, band=None)` | `check` | mỗi `step` giây, `bounds` của các lớp chữ và dòng nguồn đang hiện không được giao nhau, không chạm `band` (dải phụ đề, điểm ảnh khung); mỗi cặp báo một lần ở giây đầu tiên | `ValueError` khi `step <= 0` |
+| `TransitionFloorRule(floor)` | `check` | mỗi `Join` có chuyển cảnh khai `min_luma` dưới `floor` là một phát hiện (kênh giữ trên 26 của 255) | — |
+| `UnknownLayerRule` | `check` | mỗi lớp `known = False` là một cảnh báo | — |
+| `FactsChecker`, `ProbeFactsChecker` | `check(path, composition)` | khổ, fps, thời lượng sai quá một khung, số luồng | lỗi của `MediaProbe` |
+
+## 4. Phụ thuộc
+Nhập `core` (`Composition`, `Ctx`, `Rect`, `MediaFacts`) và `scene` (`Scene`, `Layer`); không đọc tệp. Quy tắc cần `Ctx` (kiểm chồng chữ, vì mực chữ phụ thuộc font) nhận qua hàm khởi tạo. **Mọi quy tắc của kênh là quy tắc bật được** (D-076): `project` hay gói ngách chọn tập quy tắc và ngưỡng; không quy tắc nào được lõi gọi.
+
+## 5. Hành vi chính
+1. **Giây của video.** `items` đổi giây trong cảnh sang giây của video bằng độ lệch khung của cảnh (CONTRACTS §1.1), nên phát hiện ở cảnh thứ hai nêu giây trong video.
+2. **Siêu dữ liệu tự khai.** Quy tắc đứng yên chỉ biết lớp nào chuyển động vì lớp tự khai (`ImageLayer` khai theo `Motion`, lớp phủ khai theo hình của chính nó). Lớp bọc hàm cũ không khai được nên bị cảnh báo.
+3. **Chuyển cảnh.** Sàn độ sáng nằm ở chuyển cảnh (`SoftOpen.min_luma` tính từ màu sàn), không phải ở việc dựng khung: kiểm tĩnh, không cần dựng.
+4. **Cái chưa phủ:** chữ trong thẻ chưa khai `bounds`, nên thẻ có thể chồng chữ mà lint chưa thấy; khoảng đứng yên trong lúc chuyển cảnh chồng (`Join`) chưa được tính là chuyển động.
+
+## 6. Lỗi
+Quy tắc không ném lỗi nghiệp vụ: chúng trả `Finding`. `LintFailed` và `CheckFailed` do `project` ném khi có phát hiện mức `error`.
+
+## 7. Kế hoạch test
+| Tầng | Ca kiểm | Yêu cầu |
+| :--- | :--- | :--- |
+| Module | `test_a_still_picture_longer_than_the_limit_is_reported_with_scene_and_second`, `test_moving_pictures_and_a_raised_limit_are_clean`, `test_an_end_card_after_ignore_from_may_stand_still`, `test_stillness_is_found_inside_a_sequence_at_the_video_second` (đã có) | VK-15, VK-28 |
+| Module | `test_an_image_without_a_source_line_is_reported_in_a_sequence_too`, `test_a_source_line_of_the_next_scene_does_not_cover_the_picture` (đã có) | VK-16 |
+| Module | `test_two_texts_on_top_of_each_other_are_reported_once_with_the_second`, `test_a_text_over_the_subtitle_band_is_reported` (đã có) | VK-08, VK-28 |
+| Module | `test_a_soft_open_floor_below_the_limit_is_reported`, `test_a_legacy_layer_is_a_warning_not_an_error`, `test_the_linter_joins_the_findings_of_all_rules` (đã có) | VK-28 |
+| Module | các ca kiểm tệp của skeleton (`test_qa.py`) (đã có) | VK-42 |
+
+Kiểm đột biến (2026-11-12): nới ngưỡng đứng yên, tắt phép giao chữ, đảo so sánh sàn sáng làm test đỏ; bỏ vế "cùng cảnh" của quy tắc nguồn không làm đỏ vì hai cảnh không chồng nhau về thời gian (vế đó chỉ bảo vệ phần chồng của `Join`, ghi trong test).
+
+## 8. Phủ yêu cầu
+| Yêu cầu | Hợp đồng | Test |
+| :--- | :--- | :--- |
+| VK-08 | `TextOverlapRule` | hai ca chồng chữ |
+| VK-15 | `StillnessRule`, siêu dữ liệu `moving` | bốn ca đứng yên |
+| VK-16 | `SourceLineRule` | hai ca nguồn |
+| VK-28 | cả bộ quy tắc, `RuleLinter` | `test_the_linter_joins_the_findings_of_all_rules` và các ca trên |
+
+## 9. Chuyển từ mã hiện nay
+| Mã hiện nay | Đích trong `qa` | Giữ, tránh |
+| :--- | :--- | :--- |
+| `test_orient_rules`, `orient`, `_CTX['transition']` (kiểm chuyển camera AX-12) | chưa chuyển: dùng `Layer.transitions`, `plane` (EPIC-009T) | không trạng thái chung |
+| kiểm `VI-1`, `VI-2`, `MO-8`, `MO-10`, `AU-*`, `TX-*` trong `probe.py` | EPIC-009T (kiểm video) | giữ nguyên mã ID kiểm (VK-26) |
+
+## 10. Điều còn mở
+| Câu hỏi | Quyết ở | Ghi chú |
+| :--- | :--- | :--- |
+| Thẻ chữ khai `bounds` để vào kiểm chồng chữ | EPIC-009T | cần cỡ thẻ từ `CardPainter` |
+| Tính khoảng chuyển cảnh chồng là chuyển động | EPIC-009T | |
+| Ngưỡng 2,5 đến 3 giây và 26 của 255 | gói ngách (EPIC-009V) | giá trị của kênh, chưa đo ở đây |
+
+## 11. Nhật ký rà soát độc lập
+| Ngày | Người rà soát | Phát hiện | Kết luận |
+| :--- | :--- | :--- | :--- |
+| — | chưa có | — | gộp với rà soát của nhóm Q (D-070) |

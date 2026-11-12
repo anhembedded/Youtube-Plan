@@ -71,6 +71,11 @@ class SequentialScene(Scene):
         return self._composition
 
     @property
+    def joins(self) -> tuple[Join, ...]:
+        """The joins between neighbouring scenes (a lint rule reads their transitions)."""
+        return self._joins
+
+    @property
     def layers(self) -> tuple[Layer, ...]:
         return ()
 

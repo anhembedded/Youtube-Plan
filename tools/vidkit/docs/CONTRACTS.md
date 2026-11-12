@@ -194,7 +194,7 @@ Skeleton chỉ có `kind`, `span`, `source`, `text`, `draw`. Hợp đồng đíc
 | Thành phần | Hợp đồng | Dùng để |
 | :--- | :--- | :--- |
 | `span` | `Span` (mục 2), không còn bộ đôi số thực | lint, dựng |
-| `bounds(t, ctx)` | `Rect` mà mực của lớp chiếm trên khung tại `t` (điểm ảnh), hoặc `None` khi lớp trống; có `ctx` để đo chữ qua `FontSource` và `TextRenderer` | lint chồng chữ và chữ tràn khung (VK-08) |
+| `bounds(t, ctx, size)` | `Rect` mà mực của lớp chiếm trên khung tại `t` (điểm ảnh), hoặc `None` khi lớp trống; có `ctx` để đo chữ qua `FontSource` và `TextRenderer` | lint chồng chữ và chữ tràn khung (VK-08) |
 | `known` | `bool`: siêu dữ liệu (`bounds`, `moving`, ...) đáng tin; `FnLayer` đặt `False`, lint đánh dấu "mờ" | phân biệt "trống" với "không biết" |
 | `moving` | `bool`: lớp có chuyển động theo `t`; chỉ có nghĩa khi `known` | lint đứng yên quá lâu (VK-15) |
 | `transitions` | `tuple[Span, ...]`: đoạn lớp đang trong chuyển cảnh hợp lệ | lint chuyển camera hợp lệ (AX-12) |

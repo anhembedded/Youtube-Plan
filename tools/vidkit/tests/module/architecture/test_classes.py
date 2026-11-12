@@ -13,7 +13,7 @@ DATA_ALLOWLIST = {
     "core.Composition": "immutable value", "core.Span": "immutable value", "core.Rect": "immutable value", "core.CameraBox": "immutable value", "core.CameraKey": "immutable value", "core.Crop": "immutable value", "core.CropKey": "immutable value", "core.TextShadow": "immutable value", "core.TextStyle": "immutable value", "core.Picture": "immutable value", "core.SoundCue": "immutable value", "core.Theme": "immutable value",
     "core.MediaFacts": "immutable value", "core.Ctx": "immutable value", "niche.NicheProfile": "immutable value with one pure conversion (to_theme), no behaviour that could vary",
     "niche.SingleObjectRequest": "immutable value", "project.BuildRequest": "immutable value", "project.BuildResult": "immutable value",
-    "project.Dependencies": "immutable value", "qa.Finding": "immutable value", "scene.Slot": "immutable value", "scene.Join": "immutable value",
+    "project.Dependencies": "immutable value", "qa.Finding": "immutable value", "qa.Item": "immutable value", "assets.AssetRecord": "immutable value", "assets.AssetIssue": "immutable value", "scene.Slot": "immutable value", "scene.Join": "immutable value",
     "scene.PlacedLayer": "immutable value", "project.FxDemo": "immutable value", "project.DemoArt": "immutable value", "media.EncodeProfile": "immutable value (two named levels, no behaviour that could vary)",
     "core.VidkitError": "exception", "assets.AssetError": "exception", "assets.FontNotFound": "exception",
     "assets.ImageTooLarge": "exception", "media.MediaError": "exception", "media.ToolNotFound": "exception", "qa.LintFailed": "exception", "qa.CheckFailed": "exception", "qa.QaError": "exception", "scene.SceneError": "exception", "render.RenderError": "exception",

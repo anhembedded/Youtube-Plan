@@ -66,8 +66,8 @@ class Layer(ABC):
         """Spans (scene time) where the layer is inside a valid transition."""
         return ()
 
-    def bounds(self, t: float, ctx: Ctx) -> Rect | None:
-        """The pixels the layer's ink covers at `t`, or None when empty or unknown."""
+    def bounds(self, t: float, ctx: Ctx, size: tuple[int, int]) -> Rect | None:
+        """The pixels the layer's ink covers at `t` on a frame of `size`, or None when empty or unknown."""
         return None
 
     def protected_regions(self, t: float) -> tuple[Rect, ...]:

@@ -40,7 +40,7 @@ gantt
     EPIC-009N Cai dat core :done, n, after m b, 3d
     EPIC-009O Cai dat scene media render :done, o, after m c n, 3d
     EPIC-009P Cai dat fx :done, p, after n o, 4d
-    EPIC-009Q assets va qa toi thieu :q, after n, 2d
+    EPIC-009Q assets va qa toi thieu :active, q, after n, 2d
     EPIC-009R Chuyen video 07 :r, after p q, 3d
     EPIC-009S Cai dat audio :s, after r, 3d
     EPIC-009T Cai dat qa day du :t, after r, 2d
@@ -77,7 +77,7 @@ Ngày và số ngày là ví dụ (e.g.), không phải cam kết; không có de
 | [EPIC-009N](completed/EPIC-009N_impl-core.md) | Cài đặt `core` theo thiết kế, test bốn tầng | chưa có nhánh | 🟡 | ✅ Merged | 2026-11-12 |
 | [EPIC-009O](completed/EPIC-009O_impl-scene-render-media.md) | Cài đặt `scene`, `media` và `render` theo thiết kế | chưa có nhánh | 🟡 | ✅ Merged | 2026-11-12 |
 | [EPIC-009P](completed/EPIC-009P_impl-fx.md) | Cài đặt `fx`: FX-01 đến FX-10 và các chuyển cảnh, mỗi cái có ảnh vàng | chưa có nhánh | 🟡 | ✅ Merged | 2026-11-12 |
-| [EPIC-009Q](incomplete/EPIC-009Q_impl-assets-qa-min.md) | Cài đặt phần tối thiểu của `assets` và `qa` cho mốc 1 | chưa có nhánh | 🟡 | 🔵 Planned | e.g. xem Gantt |
+| [EPIC-009Q](incomplete/EPIC-009Q_impl-assets-qa-min.md) | Cài đặt phần tối thiểu của `assets` và `qa` cho mốc 1 | chưa có nhánh | 🟡 | 🟡 Active | e.g. xem Gantt |
 | [EPIC-009R](incomplete/EPIC-009R_port-video-07.md) | Mốc 1: chuyển video 07 sang vidkit, hình không đổi, đo tốc độ | chưa có nhánh | 🔴 | 🔵 Planned | e.g. xem Gantt |
 | [EPIC-009S](incomplete/EPIC-009S_impl-audio.md) | Mốc 2a: cài đặt `audio` (cắt nghỉ, trộn, chuẩn hóa, phụ đề) | chưa có nhánh | 🟡 | 🔵 Planned | e.g. xem Gantt |
 | [EPIC-009T](incomplete/EPIC-009T_impl-qa-full.md) | Mốc 2b: cài đặt `qa` đầy đủ (dòng kiểm video, tờ ghép, lint) | chưa có nhánh | 🟡 | 🔵 Planned | e.g. xem Gantt |

@@ -23,6 +23,11 @@ class SoftOpen(Transition, Effect):
     def __init__(self, blender: FrameBlender, floor: Colour = (30, 30, 30)) -> None:
         self._blender, self._floor = blender, tuple(floor)
 
+    @property
+    def min_luma(self) -> float:
+        r, g, b = self._floor
+        return 0.299 * r + 0.587 * g + 0.114 * b
+
     def blend(self, a: Frame, b: Frame, u: float) -> Frame:
         if a.size != b.size:
             raise ValueError(f"frames differ in size: {a.size} and {b.size}")

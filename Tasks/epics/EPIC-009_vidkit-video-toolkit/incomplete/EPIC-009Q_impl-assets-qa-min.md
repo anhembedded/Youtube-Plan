@@ -1,6 +1,6 @@
 # EPIC-009Q — Cài đặt phần tối thiểu của `assets` và `qa` cho mốc 1
 
-**Status:** 🔵 Backlog
+**Status:** 🟡 In progress
 **Source:** Owner, chat 2026-11-11: *"bạn tạo epic đã, chia từng task rồi mới làm, phải design từng module nha, các hợp đồng với từng module nữa"*
 **Risk:** 🟡 — đổi mã làm hình hay âm thanh lệch bản đang dùng; chặn bằng ảnh vàng và test hồi quy
 **Size:** M — mã, test bốn tầng và đo; chi tiết sau khi duyệt thiết kế
@@ -42,3 +42,6 @@ Làm theo thiết kế đã duyệt, test trước, bốn tầng, mỗi hợp đ
 
 ## 6. Verification
 Mỗi tiêu chí ở mục 3 được kiểm bằng cách đọc tài liệu đối chiếu SPEC (và chạy `check_docs.py`). Chưa làm: Not done.
+
+## Resume
+Bắt đầu 2026-11-12. **Đã có:** `qa`: năm quy tắc lint bật được (`StillnessRule` VK-15, `SourceLineRule` thấy cả cảnh nối tiếp VK-16, `TextOverlapRule` VK-08 gồm dải phụ đề, `TransitionFloorRule` sàn độ sáng, `UnknownLayerRule`), siêu dữ liệu `moving`, `known`, `bounds(t, ctx, size)`, `min_luma`; `assets`: sổ tài sản `MarkdownAssetRegister` (VK-20; sổ của video 07 đọc và kiểm sạch), `FileFontSource` có tham số thư mục; thiết kế `assets.md`, `qa.md` v0.1 (bốn sơ đồ Mermaid đã kiểm); VK-15, VK-20, VK-28 ra khỏi `PENDING`. Bốn tầng xanh: 62 đơn vị, 163 mô-đun, 15 tích hợp, 6 hồi quy. **Việc kế tiếp:** rà soát độc lập cho nhóm Q (D-070), sửa, ghi Notes, đóng task; sau đó EPIC-009R (chuyển video 07, VK-30).

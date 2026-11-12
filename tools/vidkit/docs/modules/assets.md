@@ -1,0 +1,95 @@
+# vidkit — Thiết kế mô-đun `assets`
+
+**Trạng thái:** v0.1 (tài liệu sống theo D-075), viết cùng mã ở EPIC-009Q; chưa qua rà soát độc lập (D-070). **Thuật ngữ:** [Vocabulary §4](../../../../Docs/VOCABULARY/README.md#4-thuật-ngữ-bộ-công-cụ-dựng-video-vidkit). **Kiến trúc:** [SAD](../SAD.md) §4. **Quy tắc mã:** `.agents/rules/vidkit-code-rules.md`. **Hợp đồng chung:** [CONTRACTS](../CONTRACTS.md).
+
+## At a glance
+- **Việc của mô-đun:** mọi thứ chạm vào tệp tài nguyên: tìm font (`FileFontSource`), nạp ảnh với màu nền (`ImageStore`), và đọc kiểm sổ tài sản của một kịch bản (`MarkdownAssetRegister`).
+- **Không làm:** quyết định giấy phép nào chấp nhận được (người kiểm quyết); tải tài nguyên từ mạng; xử lý ảnh (cắt, đổi cỡ) cho cảnh (`core` lấy mẫu).
+- **Phụ thuộc:** `core` (`FontSource`, `Picture`, `VidkitError`), `niche` (nhập `ImageSource` để cài đặt, D-072), thư viện chuẩn và Pillow. Chỉ `project` nhập `assets`.
+- **Yêu cầu phục vụ:** VK-18, VK-19, VK-20, VK-42; D-076.
+- **Giới hạn:** `ImageStore` chưa giữ ảnh đã nạp trong một lần dựng (VK-19 vế sau); sổ tài sản chỉ đọc bảng Markdown, chưa đọc tệp dữ liệu; không kiểm giấy phép có hợp lệ, chỉ kiểm có ghi.
+- **Xong khi:** mọi hợp đồng có test bốn tầng; sổ tài sản của video 07 đọc và kiểm sạch (đã có).
+- **Chờ:** rà soát độc lập chung của nhóm Q; owner xem ở EPIC-009L.
+- **Tiếp theo:** nối kiểm sổ tài sản vào `project` (EPIC-009U).
+
+## 1. Trách nhiệm và ranh giới
+| Thuộc `assets` | Không thuộc `assets`, nhận bởi |
+| :--- | :--- |
+| Tìm font theo họ và độ đậm trong thư mục do bên gọi cho | Chọn họ font: hồ sơ ngách (`niche`) |
+| Nạp ảnh, màu nền là trung bình bốn góc, từ chối tệp vượt trần do bên gọi đặt | Giá trị của trần (kênh dùng 50 MiB, D-028): `project` |
+| Đọc bảng sổ tài sản, kiểm tệp, ID, nguồn, giấy phép | Cách đặt tên mục, tiêu đề, từ "bỏ", loại giấy phép không cần tệp: tham số của bên gọi |
+
+## 2. Sơ đồ
+```mermaid
+classDiagram
+  class FontSource { <<abstract, core>> load(size, bold) }
+  class ImageSource { <<abstract, niche>> load(path) }
+  class AssetRegister { <<abstract>> read(script) check(records, root) }
+  FontSource <|-- FileFontSource
+  ImageSource <|-- ImageStore
+  AssetRegister <|-- MarkdownAssetRegister
+  MarkdownAssetRegister ..> AssetRecord
+  MarkdownAssetRegister ..> AssetIssue
+```
+
+```mermaid
+flowchart LR
+  S["script.md: bảng dưới tiêu đề sổ tài sản"] --> R["read: AssetRecord (ID, tệp, nguồn, giấy phép, bỏ)"]
+  R --> C["check(records, root)"]
+  F["tệp trong thư mục video"] --> C
+  C --> I["AssetIssue theo ID: thiếu tệp, tên không bắt đầu bằng ID, thiếu nguồn, thiếu giấy phép"]
+```
+
+## 3. Hợp đồng công khai
+| Tên | Ký hiệu | Hợp đồng | Lỗi |
+| :--- | :--- | :--- | :--- |
+| `FileFontSource(family, roots, folder)` | `load(size, bold)` | tìm `<family>-Regular/Bold.ttf` trong `folder` (mặc định `Docs/Resources/Fonts`, bố cục của repo) dưới từng gốc, từ mọi thư mục cha của tệp mã; **từ thư mục làm việc nào cũng thấy** (VK-18) | `FontNotFound` nêu mọi đường dẫn đã thử |
+| `ImageStore(max_bytes=None)` | `load(path)` | ảnh RGBA và màu nền; không trần mặc định (D-076) | `AssetError` (không có tệp, không đọc được), `ImageTooLarge` |
+| `AssetRecord` | `id`, `files`, `source`, `licence`, `dropped` | giá trị bất biến, `files` là đường dẫn viết trong ô | — |
+| `AssetIssue` | `id`, `message`, `file` | một vấn đề, nêu mã tài sản | — |
+| `AssetRegister` (cổng) | `read(script)`, `check(records, root)` | `read` trả các hàng theo thứ tự; `check` trả mọi vấn đề, hàng "bỏ" không bao giờ là vấn đề | `AssetError` khi không có sổ |
+| `MarkdownAssetRegister(heading, id_pattern, dropped, no_file_licences)` | như trên | bảng dưới tiêu đề khớp `heading`: cột 1 mã, cột 2 tài sản và tệp trong dấu nháy ngược, cột 3 nguồn, cột 4 giấy phép; một hàng cần **ít nhất một tệp có tên bắt đầu bằng mã**, tệp đó phải có trên đĩa (tệp khác trong hàng, như mã dựng bản đồ, là tham chiếu, không kiểm); hàng có giấy phép thuộc `no_file_licences` (làm trong dự án) không cần tệp; nguồn hay giấy phép trống hoặc "—" là vấn đề | `AssetError` |
+
+## 4. Phụ thuộc
+Nhập `core` (`FontSource`, `Picture`, `VidkitError`), `niche` (`ImageSource`), Pillow, thư viện chuẩn. Cả ba bộ cài đặt nhận tham số qua hàm khởi tạo; không đọc biến môi trường. Thư mục font là bố cục của repo, là tham số `folder`.
+
+## 5. Hành vi chính
+1. **Sổ tài sản (VK-20).** Quy tắc tài liệu của dự án: mỗi tài sản có mã `VA-nn`, tên tệp bắt đầu bằng mã, nguồn và giấy phép được ghi. `MarkdownAssetRegister` kiểm máy móc đúng các điều đó; mọi từ riêng của ngách (tiêu đề, mẫu mã, từ "bỏ", giấy phép tự làm) là tham số (D-076).
+2. **Tệp tham chiếu.** Một hàng có thể nhắc tệp không phải tài sản (ví dụ tệp sinh bản đồ); chỉ tệp có tên bắt đầu bằng mã được coi là tài sản.
+3. **Phát hiện lúc thử thật:** lần đầu chạy trên sổ của video 07, kiểm "mọi tệp trong hàng phải bắt đầu bằng mã" báo sai ở VA-03 (tệp sinh bản đồ); đổi thành "ít nhất một tệp bắt đầu bằng mã".
+
+## 6. Lỗi
+`FontNotFound`, `AssetError`, `ImageTooLarge` (đều là `VidkitError` nêu tệp và cách sửa).
+
+## 7. Kế hoạch test
+| Tầng | Ca kiểm | Yêu cầu |
+| :--- | :--- | :--- |
+| Module | `test_reads_only_the_register_table_with_files_sources_and_dropped_rows`, `test_missing_files_wrong_names_and_missing_licences_are_reported_by_asset`, `test_a_script_without_a_register_is_an_asset_error_with_a_fix`, `test_the_words_of_a_niche_are_parameters` (đã có) | VK-20, D-076 |
+| Module | các ca font và ảnh của skeleton (`test_assets.py`: tìm font từ thư mục lạ, thiếu font nêu đường dẫn, ảnh vượt trần, ảnh hỏng, màu nền) (đã có) | VK-18, VK-19, VK-42 |
+| Integration | `test_the_asset_register_of_video_07_has_no_problems` (tệp thật) (đã có) | VK-20 |
+| Regression | `test_regression_font_found_from_other_working_directory` (đã có) | VK-18, VK-48 |
+
+## 8. Phủ yêu cầu
+| Yêu cầu | Hợp đồng | Test |
+| :--- | :--- | :--- |
+| VK-18 | `FileFontSource` | `test_regression_font_found_from_other_working_directory` |
+| VK-19 | `ImageStore` | `test_image_over_the_cap_rejected_with_file_in_error` (vế "giữ ảnh đã nạp": chưa làm) |
+| VK-20 | `AssetRegister` | các ca ở mục 7 |
+
+## 9. Chuyển từ mã hiện nay
+| Mã hiện nay | Đích trong `assets` | Giữ, tránh |
+| :--- | :--- | :--- |
+| `FONTS`, `BOLD()`, `REG()` trong `render_lib.py` | `FileFontSource` | tìm theo vị trí mã, không theo thư mục làm việc (lỗi Windows) |
+| `Image.open` rải rác, `MAX_BYTES` | `ImageStore` | trần là tham số của bên gọi |
+| `.github/scripts/editor_brief.py --check` (kiểm sổ trong tài liệu) | `MarkdownAssetRegister` kiểm cùng điều ở mã | hai nơi kiểm cùng luật: về sau cần một nơi (ghi ở mục 10) |
+
+## 10. Điều còn mở
+| Câu hỏi | Quyết ở | Ghi chú |
+| :--- | :--- | :--- |
+| `editor_brief.py` và `MarkdownAssetRegister` kiểm cùng một luật ở hai nơi | EPIC-009U | gộp về một |
+| Giữ ảnh đã nạp trong một lần dựng (VK-19 vế sau) | EPIC-009R | đo xem có cần |
+
+## 11. Nhật ký rà soát độc lập
+| Ngày | Người rà soát | Phát hiện | Kết luận |
+| :--- | :--- | :--- | :--- |
+| — | chưa có | — | gộp với rà soát của nhóm Q (D-070) |

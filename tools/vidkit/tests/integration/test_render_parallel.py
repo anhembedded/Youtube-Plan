@@ -124,3 +124,15 @@ class TestSoundMixer(unittest.TestCase):
             self.assertGreater(peak(0.6, 1.4), 8000)             # first cue at full level
             self.assertLess(peak(1.7, 2.4), 50)                  # silent between cues
             self.assertTrue(4000 < peak(2.6, 2.9) < 8000)        # second cue 6 dB quieter, cut at 3.0 s
+
+
+class TestRealAssetRegister(unittest.TestCase):
+    def test_the_asset_register_of_video_07_has_no_problems(self):
+        """VK-20: the register in section 7 of the real script of video 07 reads and every row is complete (files exist, IDs match, source and licence
+        recorded); a real file is the point of this test, so it lives with the integration tests."""
+        from vidkit.assets import MarkdownAssetRegister
+        root = Path(__file__).resolve().parents[4] / "Docs" / "Niches" / "AMN-8_Museum-Object-Stories" / "Videos" / "dong-son-short-sword-2026"
+        reg = MarkdownAssetRegister(dropped=("bỏ", "dropped"))
+        records = reg.read(root / "S2_facts-and-script.md")
+        self.assertGreaterEqual(len(records), 9)
+        self.assertEqual(reg.check(records, root), [])

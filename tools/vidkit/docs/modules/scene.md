@@ -105,7 +105,7 @@ Quy ước chung ở CONTRACTS. **Hiện có** nghĩa là skeleton đã có mã;
 | `source` | bắt buộc là chuỗi; rỗng khi `kind` khác `image`; ở lớp `image`, rỗng là một phát hiện lint, không phải vi phạm hợp đồng | chuỗi | hiện có |
 | `text` | chuỗi lớp hiển thị; rỗng khi `kind` là `image`, `legacy`, `transition` | chuỗi | hiện có |
 | `draw(canvas, t, ctx)` | `t` trong `span`; không đổi trạng thái dùng chung (**trừ `FnLayer`**, xem 4.6) | giây thời gian cảnh | hiện có |
-| `bounds(t, ctx)` | `Rect` mực của lớp chiếm trên khung, hoặc `None` khi trống | điểm ảnh | đã cài (EPIC-009O) |
+| `bounds(t, ctx, size)` | `Rect` mực của lớp chiếm trên khung, hoặc `None` khi trống | điểm ảnh | đã cài (EPIC-009O) |
 | `known` | `bool`: siêu dữ liệu đáng tin; `False` ở `FnLayer` | — | đã cài (EPIC-009O) |
 | `moving` | `bool`: có chuyển động theo `t`; chỉ có nghĩa khi `known` | — | đã cài (EPIC-009O) |
 | `min_luma` | `float` 0..255 hoặc `None`: độ sáng thấp nhất ở khung đầu và cuối | mức xám | đã cài (EPIC-009O) |

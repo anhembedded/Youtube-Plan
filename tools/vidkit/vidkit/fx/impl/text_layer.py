@@ -1,7 +1,7 @@
 """A caption that fades in, drawn on a transparent layer (VK-05)."""
 from __future__ import annotations
 
-from vidkit.core import Canvas, Ctx, TextStyle
+from vidkit.core import Canvas, Ctx, Rect, TextStyle
 from vidkit.scene import Layer
 
 __all__ = ["TextLayer"]
@@ -27,10 +27,15 @@ class TextLayer(Layer):
     def span(self) -> tuple[float, float]:
         return self._span
 
-    def draw(self, canvas: Canvas, t: float, ctx: Ctx) -> None:
-        w, h = canvas.size
-        opacity = min(1.0, (t - self._span[0]) / self._fade) if self._fade > 0 else 1.0
+    def _ink(self, size: tuple[int, int], ctx: Ctx):
+        w, h = size
         font = ctx.fonts.load(max(8, round(self._base * w / ctx.theme.reference_width)), bold=True)
-        layer = ctx.text.render(canvas.size, self._text, font, (w / 2, ctx.theme.title_y * h / ctx.theme.reference_height), TextStyle(ctx.theme.text, 255, ctx.theme.stroke,
-                                max(1, round(3 * w / ctx.theme.reference_width))))
-        canvas.composite(layer, opacity)
+        style = TextStyle(ctx.theme.text, 255, ctx.theme.stroke, max(1, round(3 * w / ctx.theme.reference_width)))
+        return ctx.text.render(size, self._text, font, (w / 2, ctx.theme.title_y * h / ctx.theme.reference_height), style)
+
+    def bounds(self, t: float, ctx: Ctx, size: tuple[int, int]) -> Rect | None:
+        return ctx.text.ink_bounds(self._ink(size, ctx))
+
+    def draw(self, canvas: Canvas, t: float, ctx: Ctx) -> None:
+        opacity = min(1.0, (t - self._span[0]) / self._fade) if self._fade > 0 else 1.0
+        canvas.composite(self._ink(canvas.size, ctx), opacity)

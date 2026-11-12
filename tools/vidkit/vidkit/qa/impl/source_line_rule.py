@@ -1,16 +1,18 @@
-"""VK-16: every picture carries an on-screen source line."""
+"""VK-16: a picture carries a source line on the screen (a switchable rule, D-076)."""
 from __future__ import annotations
 
 from vidkit.scene import Scene
 
 from ..contracts.checks import LintRule
 from ..models.finding import Finding
+from .timeline import items
 
 __all__ = ["SourceLineRule"]
 
 
 class SourceLineRule(LintRule):
-    """An image layer needs a non-empty `source` and a `source_line` layer with the same text that covers its whole span.
+    """Each image layer needs a non-empty `source` and a `source_line` layer of the same scene with the same text that covers the image's whole span.
+    Works on the layers of a sequence too (through `placed_layers`).
 
     >>> SourceLineRule().code
     'LINT-SOURCE-LINE'
@@ -21,14 +23,13 @@ class SourceLineRule(LintRule):
         return "LINT-SOURCE-LINE"
 
     def check(self, scene: Scene) -> list[Finding]:
-        found: list[Finding] = []
-        lines = [layer for layer in scene.layers if layer.kind == "source_line"]
-        for layer in scene.layers:
-            if layer.kind != "image":
+        every, found = items(scene), []
+        for item in every:
+            if item.layer.kind != "image":
                 continue
-            start, end = layer.span
-            if not layer.source.strip():
-                found.append(Finding(self.code, "image layer has an empty source", scene.name, start))
-            elif not any(line.text == layer.source and line.span[0] <= start and line.span[1] >= end for line in lines):
-                found.append(Finding(self.code, f"image source {layer.source!r} has no source line covering its span", scene.name, start))
+            if not item.layer.source.strip():
+                found.append(Finding(self.code, "image layer has an empty source", item.scene, item.start))
+            elif not any(o.layer.kind == "source_line" and o.scene == item.scene and o.layer.text == item.layer.source and o.start <= item.start and o.end >= item.end
+                         for o in every):
+                found.append(Finding(self.code, f"image source {item.layer.source!r} has no source line covering its span", item.scene, item.start))
         return found

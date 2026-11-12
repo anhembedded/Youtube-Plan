@@ -40,3 +40,8 @@ class Scene(ABC):
     @abstractmethod
     def placed_layers(self) -> tuple[PlacedLayer, ...]:
         """Every layer of the scene, and of the scenes inside it, with the frame where its scene starts; this is what `qa` reads."""
+
+    @property
+    def joins(self) -> tuple:
+        """The joins between neighbouring scenes when the scene is a sequence, else none (a lint rule reads their transitions)."""
+        return ()

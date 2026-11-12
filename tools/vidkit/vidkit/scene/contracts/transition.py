@@ -18,3 +18,8 @@ class Transition(ABC):
     @abstractmethod
     def blend(self, a: Frame, b: Frame, u: float) -> Frame:
         """`a` at `u = 0`, `b` at `u = 1`; an opaque frame of the same size; `ValueError` when the sizes differ. The caller keeps `u` in 0..1."""
+
+    @property
+    def min_luma(self) -> float | None:
+        """The darkest brightness (0..255) the transition lets the picture reach, or None when it never goes below its inputs (a lint rule reads this)."""
+        return None

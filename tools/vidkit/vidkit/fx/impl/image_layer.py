@@ -30,6 +30,10 @@ class ImageLayer(Layer):
         self._motion = motion if motion is not None else MicroPush()
 
     @property
+    def moving(self) -> bool:
+        return self._motion.moving
+
+    @property
     def span(self) -> tuple[float, float]:
         return self._span
 

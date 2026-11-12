@@ -15,10 +15,10 @@ Mỗi mô-đun một tệp, theo mẫu `.agents/templates/module-design.md`: h�
 | `core` | [core.md](core.md) | v0.3, hai lượt rà soát; mã skeleton có phần hiện có | EPIC-009B xong, EPIC-009N |
 | `scene` | [scene.md](scene.md) | v0.3, một lượt rà soát; nhóm 1 cài xong | EPIC-009C, EPIC-009O |
 | `fx` | [fx.md](fx.md); danh mục hiệu ứng: [fx/README.md](../fx/README.md) | v0.1, chưa rà soát độc lập; 13 hiệu ứng bản đầu, clip mẫu, ảnh vàng | EPIC-009P |
-| `assets` | chưa viết | skeleton có tìm phông, nạp ảnh | EPIC-009Q |
+| `assets` | [assets.md](assets.md) | v0.1, chưa rà soát độc lập; font, ảnh, sổ tài sản | EPIC-009Q |
 | `audio` | chưa viết | skeleton có track im lặng | EPIC-009S |
 | `media` | [media.md](media.md) | v0.1, chưa rà soát độc lập; hồ sơ chất lượng và bộ dựng lệnh đã cài | EPIC-009O |
 | `render` | [render.md](render.md) | v0.1, chưa rà soát độc lập; dựng khung, đoạn, song song, tiến độ | EPIC-009O |
-| `qa` | chưa viết | skeleton có lint nguồn và kiểm tệp | EPIC-009Q, EPIC-009T |
+| `qa` | [qa.md](qa.md) | v0.1, chưa rà soát độc lập; năm quy tắc lint và kiểm tệp tối thiểu | EPIC-009Q, EPIC-009T |
 | `niche` | chưa viết | skeleton có một tình huống mẫu | EPIC-009V |
 | `project` | chưa viết | skeleton có gốc ghép nối và CLI | EPIC-009U |
