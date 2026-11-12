@@ -17,7 +17,7 @@
 | `FX-02_pan-and-tilt-reveal` | Pan and tilt reveal | Máy lia từ cán sang mũi kiếm | SFX-01 whoosh (0,1), SFX-08 chuông xoay (0,6) |
 | `FX-03_spotlight` | Spotlight | Cả khung tối đi, chỉ phần cán xanh sáng | SFX-02 chime (1,0) |
 | `FX-04_scale-bracket` | Scale bracket | Thước đo ngang mọc dần từ đầu này sang đầu kia dưới thanh kiếm, có mốc hai đầu và nhãn kích thước lớn | SFX-04 tick (1,0 và 1,7) |
-| `FX-05_loupe-inset` | Loupe inset | Vòng tròn phóng to hoa văn ở cán, có đường nối về vị trí thật | SFX-04 tick (1,0) |
+| `FX-05_loupe-inset` | Loupe inset | Vòng nhỏ khoanh đúng vùng nào thì vòng lớn phóng to đúng vùng đó (đã kiểm bằng test so điểm ảnh), có đường nối | SFX-04 tick (1,0) |
 | `FX-06_split-compare` | Split compare | Hai hiện vật trên và dưới, mỗi bên một chi tiết có chừa lề (không cắt sát), trượt vào từ hai phía | SFX-01 whoosh (0,1), SFX-02 chime (0,8) |
 | `FX-07_info-card` | Info card | Thẻ ngữ cảnh trượt lên, nằm dưới nhãn clip (không còn đè) | SFX-05 card (0,9), SFX-04 tick (1,0) |
 | `FX-08_map-journey` | Map journey | Tuyến sáng cong vẽ từ Hà Nội qua Thanh Hóa rồi dọc bờ biển xuống phía nam, máy quay đi theo | SFX-03 sóng (0,2), SFX-04 tick (0,9; 1,7; 2,5; 3,2) |

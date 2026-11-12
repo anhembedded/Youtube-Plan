@@ -3,7 +3,7 @@ from __future__ import annotations
 
 from PIL import Image, ImageDraw
 
-from vidkit.core import Camera, Canvas, Crop, Ctx, ImageSampler, Picture, Rect
+from vidkit.core import Camera, Canvas, Crop, Ctx, ImageSampler, Picture
 
 from ..contracts.overlay import Overlay
 from .drawing import ease, fade
@@ -12,8 +12,9 @@ __all__ = ["Loupe"]
 
 
 class Loupe(Overlay):
-    """A circle (diameter `size` of the frame width, centred at `anchor`, fractions of the frame) showing `box` (picture pixels) magnified; a ring joins it
-    to the detail's place in the frame, which follows the shared camera.
+    """A circle (diameter `size` of the frame width, centred at `anchor`, fractions of the frame) showing the round region of the picture that contains `box`
+    (picture pixels) magnified. A ring in the main view marks exactly that region, so what the big circle shows is what the small ring encloses; a line
+    joins them. The ring follows the shared camera.
 
     >>> Loupe(None, None, None, (0, 0, 10, 10), (0.0, 2.0)).fx_id
     'FX-05'
@@ -22,9 +23,9 @@ class Loupe(Overlay):
     kind, source, text = "overlay", "", ""
 
     def __init__(self, picture: Picture, camera: Camera, sampler: ImageSampler, box: tuple[float, float, float, float], span: tuple[float, float],
-                 size: float = 0.46, anchor: tuple[float, float] = (0.68, 0.76), zoom_in: float = 0.45, edge: float = 0.4) -> None:
+                 size: float = 0.46, anchor: tuple[float, float] = (0.68, 0.76), zoom_in: float = 0.45, edge: float = 0.4, room: float = 1.1) -> None:
         self._picture, self._camera, self._sampler, self._box, self._span = picture, camera, sampler, box, span
-        self._size, self._anchor, self._zoom_in, self._edge = size, anchor, zoom_in, edge
+        self._size, self._anchor, self._zoom_in, self._edge, self._room = size, anchor, zoom_in, edge, room
 
     @property
     def moving(self) -> bool:
@@ -37,6 +38,18 @@ class Loupe(Overlay):
     def amount(self, t: float) -> float:
         return fade(t, self._span[0], self._span[1], self._edge)
 
+    def region(self) -> tuple[float, float, float]:
+        """The round region the inset shows, `(cx, cy, radius)` in picture pixels: centred on the box, just large enough to hold all of it."""
+        x0, y0, x1, y1 = self._box
+        return ((x0 + x1) / 2, (y0 + y1) / 2, ((x1 - x0) ** 2 + (y1 - y0) ** 2) ** 0.5 / 2 * self._room)
+
+    def ring(self, t: float) -> tuple[float, float, float]:
+        """Where that region is in the frame at `t`, `(x, y, radius)` in pixels (it follows the camera)."""
+        cx, cy, r = self.region()
+        to_frame = self._camera.transform_at(t)
+        x, y = to_frame.apply_point(cx, cy)
+        return (x, y, abs(to_frame.apply_point(cx + r, cy)[0] - x))
+
     def draw(self, canvas: Canvas, t: float, ctx: Ctx) -> None:
         a = self.amount(t)
         if a <= 0:
@@ -46,9 +59,7 @@ class Loupe(Overlay):
         d = max(8, round(w * self._size * grow))
         if d < 16:
             return
-        x0, y0, x1, y1 = self._box
-        half = max(x1 - x0, y1 - y0) / 2 * 1.15
-        cx, cy = (x0 + x1) / 2, (y0 + y1) / 2
+        cx, cy, half = self.region()
         inset = self._sampler.sample(self._picture, Crop(cx - half, cy - half, 2 * half), (d, d))
         mask = Image.new("L", (d * 3, d * 3), 0)
         ImageDraw.Draw(mask).ellipse((0, 0, d * 3 - 1, d * 3 - 1), fill=round(255 * a))
@@ -57,8 +68,7 @@ class Loupe(Overlay):
         draw, k = ImageDraw.Draw(layer), w / ctx.theme.reference_width
         ring = ctx.theme.accent + (round(255 * a),)
         draw.ellipse((centre[0] - d // 2, centre[1] - d // 2, centre[0] + d // 2, centre[1] + d // 2), outline=ring, width=max(2, round(6 * k)))
-        r = self._camera.transform_at(t).map_rect(Rect(*self._box))
-        mid = ((r.x0 + r.x1) / 2, (r.y0 + r.y1) / 2)
-        draw.ellipse((mid[0] - 22 * k, mid[1] - 22 * k, mid[0] + 22 * k, mid[1] + 22 * k), outline=ring, width=max(2, round(4 * k)))
-        draw.line([mid, centre], fill=ctx.theme.accent + (round(120 * a),), width=max(1, round(3 * k)))
+        rx, ry, rr = self.ring(t)
+        draw.ellipse((rx - rr, ry - rr, rx + rr, ry + rr), outline=ring, width=max(2, round(4 * k)))
+        draw.line([(rx, ry), centre], fill=ctx.theme.accent + (round(120 * a),), width=max(1, round(3 * k)))
         canvas.composite(layer)

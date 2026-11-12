@@ -71,6 +71,29 @@ class TestOverlays(unittest.TestCase):
         self.assertGreater(inside, corner + 15)
         self.assertEqual(layer.kind, "overlay")
 
+    def test_loupe_ring_marks_exactly_what_the_big_circle_shows(self):
+        """FX-05: the picture inside the small ring in the main view and the picture inside the big circle are the same region: the ring is placed and
+        sized from the region the inset samples, it follows the camera, and the pixels agree (the ring's content shrunk or grown to the circle's size
+        matches the circle's content)."""
+        layer = Loupe(PIC, CAM, PaddedLanczosSampler(), BOX, SPAN, size=0.4, anchor=(0.5, 0.8))
+        for t in (2.0, 3.5):
+            rx, ry, rr = layer.ring(t)
+            cx, cy, r = layer.region()
+            x, y = CAM.transform_at(t).apply_point(cx, cy)
+            self.assertEqual((round(rx, 6), round(ry, 6)), (round(x, 6), round(y, 6)))
+            self.assertGreater(rr, 0)
+            main = drawn(PanTiltReveal(PIC, CAM, PaddedLanczosSampler(), "x", (0.0, 5.0)), t)
+            full = drawn(layer, t)
+            d = round(SIZE[0] * 0.4)
+            small = main.crop((round(rx - rr), round(ry - rr), round(rx + rr), round(ry + rr))).resize((d, d), Image.Resampling.LANCZOS)
+            big = full.crop((round(SIZE[0] * 0.5) - d // 2, round(SIZE[1] * 0.8) - d // 2, round(SIZE[0] * 0.5) + d // 2, round(SIZE[1] * 0.8) + d // 2))
+            inner = (d // 4, d // 4, d - d // 4, d - d // 4)                       # away from the ring line and the round edge
+            diff = ImageStat.Stat(ImageChops.difference(small.crop(inner), big.crop(inner))).mean
+            self.assertLess(max(diff), 14, (t, diff))
+        box = BOX
+        cx, cy, r = layer.region()
+        self.assertTrue(all((px - cx) ** 2 + (py - cy) ** 2 <= r * r for px in (box[0], box[2]) for py in (box[1], box[3])), "the region must hold the whole box")
+
     def test_scale_bracket_grows_along_the_object_and_sits_under_it(self):
         """FX-04: the measuring line grows from the left end to the right end of the object, sits below the object's box, and the label is drawn
         (more marked pixels once it has grown). The side-lines variant grows from the top and keeps the two lines either side."""
