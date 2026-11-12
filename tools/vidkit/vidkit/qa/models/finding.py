@@ -5,7 +5,7 @@ from dataclasses import dataclass
 
 from vidkit.core import VidkitError
 
-__all__ = ["CheckFailed", "Finding", "LintFailed"]
+__all__ = ["CheckFailed", "Finding", "LintFailed", "QaError"]
 
 
 @dataclass(frozen=True)
@@ -23,7 +23,15 @@ class Finding:
     file: str | None = None
 
 
-class CheckFailed(VidkitError):
+class QaError(VidkitError):
+    """Root of the errors of the qa module.
+
+    >>> issubclass(QaError, VidkitError)
+    True
+    """
+
+
+class CheckFailed(QaError):
     """Raised when a rendered file does not match its composition.
 
     >>> str(CheckFailed("wrong size", file="a.mp4"))
@@ -31,7 +39,7 @@ class CheckFailed(VidkitError):
     """
 
 
-class LintFailed(VidkitError):
+class LintFailed(QaError):
     """Raised when a build must stop on error findings.
 
     >>> str(LintFailed("1 finding", scene="SC-1"))

@@ -22,7 +22,7 @@ Clip dựng ra: 1080 × 1920, 30 fps, 2,0 giây (60 khung), một cảnh, gồm 
 | 2 | Dòng nguồn | Chữ nhỏ cố định ở trên cùng; nội dung bằng trường `source` của lớp ảnh | VK-16 |
 | 3 | Chữ | Một dòng chữ có viền ở vị trí tiêu đề (`TITLE_CY` = 400 trong `render_lib.py`), tránh dải phụ đề để không vi phạm lint VK-08 về sau; hiện dần trong 0,3 giây | VK-05 |
 
-Âm thanh: một track im lặng 2,0 giây. Đầu ra: `<out>/skeleton.mp4`, `<out>/build-manifest.json`, và một dòng kết quả kiểm in ra màn hình.
+Âm thanh: một track im lặng 2,0 giây. Đầu ra: `<out>/skeleton.mp4`, `<out>/vidkit-manifest.json`, và một dòng kết quả kiểm in ra màn hình.
 
 Mọi con số ở bảng (dz, 0,3 giây) là giá trị ví dụ cho lát cắt; các task mô-đun (B đến K) chốt giá trị chính thức.
 
@@ -130,7 +130,7 @@ Bốn thư mục trong `tools/vidkit/tests/` (quy tắc mã §3). Tên ca kiểm
 
 ## 6. "Skeleton xong" bằng số đo
 EPIC-009Y chỉ đóng khi tất cả cùng đúng, mỗi điều có bằng chứng:
-1. Lệnh `build` trả mã 0 và tạo `skeleton.mp4` cùng `build-manifest.json`.
+1. Lệnh `build` trả mã 0 và tạo `skeleton.mp4` cùng `vidkit-manifest.json`.
 2. `ffprobe`: 1080 × 1920, 30 fps, 2,0 giây sai không quá 1/30 giây, một luồng hình và một luồng tiếng.
 3. Bốn lệnh `python -m unittest discover` (một cho mỗi thư mục tầng) đều xanh; số ca kiểm mỗi tầng được ghi.
 4. Các test kiến trúc (§5: hướng phụ thuộc, lớp cụ thể chỉ nhập ở `project`, không trạng thái cấp mô-đun) xanh; test docstring cùng ví dụ chạy được xanh.

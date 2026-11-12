@@ -68,8 +68,8 @@ Mũi tên là "nhập" (import) ở mức mã, theo D-072: cổng là lớp tr�
 
 | Mô-đun | Trách nhiệm | Nội dung chính | Dùng | Chuyển từ mã hiện nay |
 | :--- | :--- | :--- | :--- | :--- |
-| `core` | Toán và vẽ, không biết gì về video | `Rect`, `Affine`, `Camera` (khóa thời gian), easing và nội suy có kẹp, `Canvas` ghép lớp RGBA, chữ (xuống dòng, viền, lớp trong suốt), vùng an toàn | Pillow | `cam`, `move`, `wide`, `ease`, `lerp`, `text`, `put`, `fade` của `render_lib.py` |
-| `scene` | Mô hình dòng thời gian | `Composition` (khổ, fps), `Scene`, `Layer` (giao diện), `FnLayer`, `Sequence` (cảnh lồng), `Transition` (giao diện), sổ đăng ký | `core` | `SEGMENTS`, `crossfade`, `orient` |
+| `core` | Toán và vẽ, kiểu dùng chung, không biết gì về video | `Composition`, `Span`, `Rect`, `Finding`, `Registry`, `Affine`, `Camera` (khóa thời gian), easing và nội suy có kẹp, `Canvas` ghép lớp RGBA, chữ (xuống dòng, viền, lớp trong suốt), vùng an toàn | Pillow | `cam`, `move`, `wide`, `ease`, `lerp`, `text`, `put`, `fade` của `render_lib.py` |
+| `scene` | Mô hình dòng thời gian | `Scene`, `Layer` (giao diện), `FnLayer`, `Sequence` (cảnh lồng), `Transition` (giao diện) | `core` | `SEGMENTS`, `crossfade`, `orient` |
 | `fx` | Hiệu ứng và chuyển cảnh | `FX-01` đến `FX-10` mỗi cái một class; chuyển cảnh chéo, mở mềm, quét | `scene`, `core` | `spot`, `loupe`, `caliper`, `_split`, `_route`, `card_in`, `_open` trong `segments.py` |
 | `assets` | Nạp và quản tài nguyên | font, ảnh (màu nền, cỡ), bản đồ, sổ `VA-nn`, `SFX-nn`, `BGM-nn` | `core` | `maps.py`, nạp ảnh, tìm `FONTS` |
 | `audio` | Giọng, tiếng động, phụ đề | cắt và nối khoảng nghỉ, trộn, chuẩn hóa âm lượng, SRT và gióng câu | `media` | `retime_voice.py`, `make_srt.py`, `mix_sfx`, `parse_srt`, `align` |
@@ -82,12 +82,12 @@ Mũi tên là "nhập" (import) ở mức mã, theo D-072: cổng là lớp tr�
 ## 5. Giao diện của các khái niệm chính
 Đây là hợp đồng, không phải mã. Tên có thể đổi khi viết `core`.
 
-- **`Layer`:** `span` (từ giây nào đến giây nào), `bounds(t)` (hộp chiếm màn hình, để lint chồng chữ), `moving` (có chuyển động hay không, để lint đứng yên), `source` (dòng nguồn, bắt buộc với lớp ảnh), `min_luma` (độ sáng thấp nhất khi mở mềm), `draw(canvas, t, ctx)`.
+- **`Layer`:** `span` (kiểu `Span` của `core`), `bounds(t)` (kiểu `Rect` của `core`, hộp chiếm màn hình, để lint chồng chữ), `moving` (có chuyển động hay không, để lint đứng yên), `source` (dòng nguồn, bắt buộc với lớp ảnh), `min_luma` (độ sáng thấp nhất khi mở mềm), `draw(canvas, t, ctx)`. Hợp đồng chi tiết ở [CONTRACTS](CONTRACTS.md) §5; skeleton mới có `kind`, `span`, `source`, `text`, `draw`.
 - **`Scene`:** thời lượng, danh sách lớp theo thứ tự z, `frame(t, ctx)` trả ảnh RGBA. Không giữ trạng thái giữa các lần gọi.
-- **`ctx`:** nơi duy nhất chứa trạng thái của một lần dựng (cấu hình ngách, bộ thu lỗi lint, bộ nhớ ảnh đã nạp), truyền rõ vào từng khung; thay `_PROT`, `_CTX`, `VIOLATIONS` toàn cục.
+- **`ctx`:** nơi duy nhất chứa trạng thái của một lần dựng (`Theme`, nguồn phông, bộ báo cáo, bộ vẽ chữ; không có bộ thu lỗi lint vì lint là tĩnh, không có bộ nhớ ảnh vì cài đặt `ImageSource` tự giữ; khác bản nháp đầu của SAD có chủ ý, xem CONTRACTS §3), truyền rõ vào từng khung; thay `_PROT`, `_CTX`, `VIOLATIONS` toàn cục.
 - **`FnLayer`:** bọc hàm cũ `f(t)`; lint chỉ biết khoảng thời gian nên đánh dấu "mờ" và không bảo đảm gì về chồng chữ hay đứng yên. Dùng để chuyển video 07 ở mốc 1; thay bằng lớp thật dần đến mốc 4.
 - **`Transition`:** `blend(a, b, t)` trên hai ảnh; đăng ký theo tên.
-- **Đăng ký:** `register_effect(name, cls)` gọi tường minh từ mô-đun `fx`; không tự dò tệp (đơn giản, dễ test, giống nhau trên mọi hệ điều hành).
+- **Đăng ký:** `Registry` là lớp trừu tượng ở `core`, mỗi loại (hiệu ứng, chuyển cảnh, quy tắc lint) có một thể hiện do `project` tạo và truyền vào; đăng ký tường minh bằng lời gọi ở `project`, không tự dò tệp (đơn giản, dễ test, giống nhau trên mọi hệ điều hành); thêm một hiệu ứng là một lớp trong `fx` cộng một dòng đăng ký ở `project`.
 
 ## 6. Chạy: dựng một khung và lint trước khi dựng
 
@@ -121,7 +121,7 @@ Lint (`qa`) không đi qua vòng này: nó đọc `span`, `bounds`, `moving`, `s
 | AD-3 | Khung là ảnh RGBA của Pillow | Mảng số lớn | Giữ đúng công cụ hiện có; không thêm gói |
 | AD-4 | Ffmpeg chỉ qua `media`; khung vào ffmpeg qua ống `rawvideo`; đo tệp bằng `ffprobe`, lùi về `ffmpeg -i` khi thiếu (D-073) | Gọi rải rác; tệp tạm | Một chỗ sửa lỗi đường dẫn Windows (VK-34); chạy trên máy chỉ có `ffmpeg` |
 | AD-5 | Dựng song song theo cảnh, tiến trình riêng | Chia khung trong cảnh | Đã chạy được; chỉ chia nhỏ hơn nếu đo thấy cần |
-| AD-6 | Đăng ký tường minh | Tự dò mô-đun | Dễ test, không phụ thuộc hệ điều hành |
+| AD-6 | Đăng ký tường minh, sổ đăng ký theo thể hiện do `project` tạo | Tự dò mô-đun; sổ đăng ký toàn cục | Dễ test, không phụ thuộc hệ điều hành, không trạng thái cấp mô-đun (VK-44) |
 | AD-7 | Hồ sơ ngách là dữ liệu JSON có số phiên bản giản đồ | Mã Python cho từng ngách | Đổi ngách không sửa mã (VK-36) |
 | AD-10 | Trừu tượng là mặc định: mọi lớp có hành vi là lớp trừu tượng trong `contracts/` cộng cài đặt trong `impl/`; kiểu giá trị và lỗi ở `models/`; mỗi tệp tối đa 400 dòng; gốc mô-đun chỉ có `__init__.py`; nhập giữa mô-đun chỉ qua gói gốc | Lớp cụ thể dùng trực tiếp; thư mục trộn nhiều cấp | D-072 (owner): chưa biết sẽ mở rộng tới đâu |
 | AD-8 | Mỗi mô-đun công khai qua `__all__`, tên nội bộ bắt đầu bằng `_` | Mọi thứ công khai | Biết cái gì được giữ ổn định |

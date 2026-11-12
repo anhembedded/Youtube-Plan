@@ -1,14 +1,14 @@
 # vidkit — Hợp đồng chung
 
-**Trạng thái:** v0.1, chờ rà soát độc lập (D-070). **Task:** EPIC-009A. **Kiến trúc:** [SAD](SAD.md). **Đặc tả:** [SPEC](SPEC.md). **Skeleton đã chạy:** [SKELETON](SKELETON.md). **Quy tắc mã:** [vidkit-code-rules](../../../.agents/rules/vidkit-code-rules.md).
+**Trạng thái:** v0.2, đã sửa theo lượt rà soát độc lập thứ nhất (§12); chờ lượt thứ hai. **Task:** EPIC-009A. **Kiến trúc:** [SAD](SAD.md). **Đặc tả:** [SPEC](SPEC.md). **Skeleton đã chạy:** [SKELETON](SKELETON.md). **Quy tắc mã:** [vidkit-code-rules](../../../.agents/rules/vidkit-code-rules.md).
 
 ## At a glance
-- **Việc của tài liệu:** chốt những điều mà mọi mô-đun dùng chung, một lần, để mười thiết kế mô-đun (EPIC-009B đến K) không tự định nghĩa lệch nhau: quy ước (tọa độ, đơn vị, thời gian, màu), kiểu dùng chung, ngữ cảnh `Ctx`, cây lỗi, quy ước cổng và sổ đăng ký, giản đồ có số phiên bản, quy tắc đổi hợp đồng.
+- **Việc của tài liệu:** chốt những điều mà mọi mô-đun dùng chung, một lần, để mười thiết kế mô-đun (EPIC-009B đến K) không tự định nghĩa lệch nhau: quy ước, mô hình thời gian, kiểu dùng chung, `Ctx`, cây lỗi, hợp đồng của từng cổng, sổ đăng ký, giản đồ có số phiên bản, quy tắc đổi hợp đồng.
 - **Không làm:** thiết kế bên trong từng mô-đun (việc của B đến K), hiệu ứng, âm thanh, quy trình dựng.
-- **Nguồn:** mã skeleton đã chạy trên Linux và Windows (EPIC-009Y), không phải đoán; mỗi mục ghi nơi mã hiện có.
-- **Yêu cầu phục vụ:** VK-01, VK-03, VK-04, VK-05, VK-42, VK-44, VK-47, VK-49, VK-50.
-- **Xong khi:** các mục dưới đây đủ, có ca kiểm có tên, và qua một lượt rà soát độc lập.
-- **Chờ:** rà soát độc lập.
+- **Nguồn:** mã skeleton đã chạy trên Linux và Windows (EPIC-009Y, EPIC-009Z). Mục nào là **hợp đồng đích** (mã chưa có, task nào cài đặt) được ghi rõ.
+- **Truy vết:** phục vụ R-14 (dựng lại được, không phụ thuộc người dựng ngoài), R-19 và ràng buộc C1 qua D-067; kiến trúc theo D-068, quy tắc mã D-069, nhịp rà soát D-070, skeleton D-071, lớp trừu tượng và bố cục D-072, ống khung và đo tệp D-073; yêu cầu VK-01, 03, 04, 05, 14, 31, 42, 43, 44, 47, 49, 50, 51.
+- **Xong khi:** các mục đủ, mỗi ca kiểm có tên (đã có hay sẽ thêm ở task nào), và qua rà soát độc lập.
+- **Chờ:** lượt rà soát thứ hai (vòng cuối); owner xem cùng bộ thiết kế ở EPIC-009L.
 - **Tiếp theo:** EPIC-009B (thiết kế `core`).
 
 ## 1. Quy ước chung
@@ -16,80 +16,94 @@ Mọi mô-đun theo các quy ước này; mô-đun nào cần khác phải sửa
 
 | Chủ đề | Quy ước | Có trong mã ở |
 | :--- | :--- | :--- |
-| Hệ tọa độ | Gốc ở góc trên trái của khung; x sang phải, y hướng xuống; đơn vị điểm ảnh số thực; tọa độ liên tục, điểm ảnh `i` phủ khoảng `[i, i+1)` (tâm ở `i + 0,5`) | `core/impl/affine.py` (`warp`) |
-| Khung hình | `Frame` là ảnh RGBA của Pillow, alpha thẳng (không nhân trước), sRGB 8 bit; khung hoàn chỉnh luôn đục (alpha 255) | `core/models/types.py`, `core/impl/pillow_canvas.py` |
-| Màu | `Colour` là bộ ba số nguyên 0 đến 255 (R, G, B); độ trong suốt đi riêng bằng `alpha` 0 đến 255 hoặc `opacity` 0,0 đến 1,0 | `core/models/types.py` |
-| Thời gian | Giây, số thực. Khung `i` ứng với `t = i / fps`. Một lớp hiện khi `bắt đầu <= t < kết thúc` | `core/models/types.py` (`Composition.time_of`), `scene/contracts/layer.py` (`active`) |
-| Số khung | `frames = round(seconds * fps)`; phải từ 1 trở lên | `Composition` |
-| Khổ khung | Rộng và cao là số nguyên chẵn từ 2 trở lên (bộ mã hóa yuv420p cần số chẵn); mặc định của kênh 1080 × 1920, 30 fps | `Composition.__post_init__` |
-| Âm lượng | dB cho độ lệch, LUFS cho âm lượng tích hợp, dBTP cho đỉnh thật; mục tiêu kênh khoảng −14 LUFS và đỉnh không quá −1,5 dBTP (VK-23, giá trị chốt ở thiết kế `audio`) | chưa có mã (EPIC-009G) |
-| Đường dẫn | Dùng `pathlib.Path`; ghi vào tệp lưu bằng dấu `/` (VK-34) | `project/impl/json_manifest_writer.py` |
-| Chuỗi | Văn bản UTF-8; tên và docstring trong mã bằng tiếng Anh (quy tắc mã §5) | toàn bộ |
-| Tất định | Cùng đầu vào cho cùng khung trên cùng một máy, theo thứ tự gọi bất kỳ (VK-01); số ngẫu nhiên và thời gian được tiêm vào, không đọc từ môi trường | `scene/impl/layered_scene.py` |
+| Hệ tọa độ | Gốc ở góc trên trái; x sang phải, y hướng xuống; đơn vị điểm ảnh số thực; điểm ảnh `i` phủ khoảng `[i, i+1)`, tâm ở `i + 0,5` | `core/impl/affine.py` (`warp`) |
+| Khung hình | `Frame` là ảnh RGBA của Pillow, alpha **thẳng** (không nhân trước) ở mọi ranh giới giữa các mô-đun; khung hoàn chỉnh luôn đục (alpha 255); lớp (`layer`) đưa vào `Canvas` luôn **cùng cỡ với khung** | `core/models/types.py`, `core/impl/pillow_canvas.py` |
+| Giao cho bộ mã hóa | `render` làm phẳng khung thành RGB và đưa **RGB24, `rộng × cao × 3` byte mỗi khung**, theo thứ tự khung; bộ mã hóa đổi sang yuv420p, ma trận BT.709, dải tv, H.264; yuv420p cần cạnh chẵn (ghi chú kỹ thuật của x264, kiểm lại ở EPIC-009E) | `render/impl/frame_scene_renderer.py`, `media/impl/ffmpeg_encoder.py` |
+| Màu | `Colour` là bộ ba số nguyên 0 đến 255 (R, G, B); độ trong suốt đi riêng: `alpha` 0 đến 255 hoặc `opacity` 0,0 đến 1,0 | `core/models/types.py` |
+| Đơn vị âm thanh | dB cho độ lệch, LUFS cho âm lượng tích hợp, dBTP cho đỉnh thật; giá trị mục tiêu của kênh chốt ở thiết kế `audio` (VK-23) | chưa có mã (EPIC-009G) |
+| Đường dẫn | `pathlib.Path`; tên tệp ghi trong tệp lưu dùng dấu `/` (VK-34); bên đọc chấp nhận cả `\` | `project` (manifest chỉ ghi tên tệp) |
+| Chuỗi | UTF-8; tên và docstring trong mã bằng tiếng Anh (quy tắc mã §5) | toàn bộ |
+| Tất định | Cùng đầu vào cho cùng khung trên cùng một máy, theo thứ tự gọi bất kỳ (VK-01); số ngẫu nhiên và thời gian được tiêm vào | `scene/impl/layered_scene.py` |
 
-Điều chưa chốt ở đây (để thiết kế mô-đun quyết, ghi ở mục 9): quy ước làm tròn khi một cảnh có độ dài lệch giọng; cách tính độ trong suốt khi nhiều lớp chồng; dung sai khi so khung giữa hai hệ điều hành (VK-12).
+### 1.1. Mô hình thời gian
+Quyết định ở đây, mô-đun không được đổi riêng (VK-01, VK-03).
+1. **Đơn vị:** giây, số thực, tính từ đầu video (mốc tuyệt đối) hoặc từ đầu lớp (`t - span.start`, như `Motion.scale_at`); tên tham số nói rõ là loại nào.
+2. **Khung `i` ứng với `t = i / fps`**, tính bằng `Composition.time_of(i)`.
+3. **Số khung** `frames = round(seconds * fps)` theo `round` của Python (làm tròn về số chẵn khi đúng một nửa: `round(2,5) = 2`); phải từ 1 trở lên (`Composition` từ chối).
+4. **Ai làm tròn độ dài:** bên tạo `Composition` (với độ dài lấy từ giọng, đó là `project` theo thiết kế `scene`) đưa vào `seconds` đã là bội của `1/fps`, bằng `round(x * fps) / fps`, như `run` của `render_lib.py` đang làm. `Composition.frames` chỉ để chuyển ngược, không phải chỗ làm tròn đầu tiên.
+5. **Khoảng nửa mở:** một lớp hiện khi `start <= t < end`. Mọi `start` và `end` được tạo bằng `time_of(i)` (cùng một biểu thức với `t` của khung) nên so sánh số thực khớp tuyệt đối; **không dùng dung sai**. Ngoại lệ có chủ ý so với mã cũ: `fade` của `render_lib.py` dùng khoảng đóng `t0 <= t <= t1`; mã mới dùng nửa mở.
+6. **Mốc cảnh lấy từ phụ đề:** mốc là số giây thực (từ đầu video) đọc từ thời gian của câu trong tệp SRT do `audio` tạo; `audio` đưa chúng cho bên dựng cảnh dưới dạng dữ liệu (dãy số thực), `niche` hay `scene` đặt `Span` theo đó. Hình dạng chính xác của kiểu mốc là việc của EPIC-009C và EPIC-009G (mục 11).
+7. **`fps` là số nguyên** (30 cho kênh); 29,97 và 23,976 không biểu diễn được. `MediaFacts.fps` là số thực vì đo từ tệp, và so với `Composition.fps` bằng dung sai 0,01 (`ProbeFactsChecker`).
 
 ## 2. Kiểu dùng chung
-Các kiểu giá trị bất biến (dataclass đóng băng) khai báo ở `core/models/` và xuất ra từ gói gốc `vidkit.core`; mô-đun khác chỉ nhập qua gói gốc. Một kiểu chỉ được vào đây khi từ hai mô-đun trở lên dùng; kiểu của riêng một mô-đun ở lại mô-đun đó.
+Kiểu giá trị bất biến (dataclass đóng băng) khai báo ở `core/models/` và xuất ra từ gói gốc `vidkit.core`; mô-đun khác nhập qua gói gốc. Một kiểu chỉ vào đây khi từ hai mô-đun trở lên dùng.
 
-| Kiểu | Trường | Bất biến | Ai tạo, ai đọc |
-| :--- | :--- | :--- | :--- |
-| `Composition` | `width`, `height`, `fps`, `seconds` | Rộng và cao chẵn từ 2; `fps` từ 1; `seconds` lớn hơn 0 và cho ít nhất 1 khung; vi phạm thì ném `VidkitError` có cách sửa | `project` tạo; `scene`, `fx`, `render`, `qa`, `media` đọc |
-| `Picture` | `image` (RGBA), `backdrop` (`Colour`) | `backdrop` là màu nền của chính ảnh | `ImageSource` (cài đặt ở `assets`) tạo; `fx`, `niche` đọc |
-| `Theme` | `background`, `text`, `stroke`, `accent`, `title_y`, `source_y`, `safe_left`, `safe_right` | Vị trí `title_y`, `source_y` tính trên khung cao 1920 và co theo khổ; `safe_left < safe_right` là quy ước mà mã skeleton chưa kiểm (EPIC-009B thêm kiểm tra) | `niche` đổi từ `NicheProfile`; `core`, `fx` đọc |
-| `MediaFacts` | `width`, `height`, `fps`, `duration`, `video_streams`, `audio_streams` | Đo từ tệp thật, không từ khai báo | `media` tạo; `qa` đọc |
-| `Ctx` | xem mục 3 | bất biến | `project` tạo; `scene`, `fx` đọc |
+| Kiểu | Trường | Bất biến | Ai tạo, ai đọc | Yêu cầu |
+| :--- | :--- | :--- | :--- | :--- |
+| `Composition` | `width`, `height`, `fps`, `seconds` | Rộng, cao chẵn từ 2; `fps` từ 1; `seconds` > 0 và cho ít nhất 1 khung; vi phạm thì `VidkitError` có cách sửa | `project` tạo; `scene`, `fx`, `render`, `qa`, `media` đọc | VK-03 |
+| `Picture` | `image` (RGBA), `backdrop` (`Colour`) | `backdrop` là màu nền của chính ảnh | `ImageSource` tạo; `fx`, `niche` đọc | VK-07 |
+| `Theme` | `background`, `text`, `stroke`, `accent`, `title_y`, `source_y`, `safe_left`, `safe_right` | `title_y` và `source_y` tính trên khung cao 1920 và `fx` co theo `cao/1920`; `safe_left`, `safe_right` tính trên khung rộng 1080, co theo `rộng/1080`; `safe_left < safe_right` là quy ước mà skeleton chưa kiểm | `niche` đổi từ `NicheProfile`; `fx` và `scene` đọc | VK-08 |
+| `MediaFacts` | `width`, `height`, `fps`, `duration`, `video_streams`, `audio_streams` | Đo từ tệp thật, không từ khai báo | `media` tạo; `qa` đọc | VK-03 |
+| `Ctx` | xem mục 3 | bất biến | `project` tạo; `scene`, `fx`, `render` đọc | VK-44 |
 
-Kiểu được thêm khi các thiết kế mô-đun cần, bằng cách sửa bảng này: `Span` (khoảng thời gian bắt đầu, kết thúc; hiện là bộ đôi số thực trong `Layer.span`), `Rect` (hộp bao để lint chồng chữ, VK-08), `Finding` hiện ở `qa` (chuyển lên `core` nếu `project` hoặc mô-đun khác cần tạo nó). Skeleton đã bỏ `Rect` và `ease` vì chưa có nơi dùng.
+**Hợp đồng đích** (chốt ở đây, mã chưa theo; task nêu bên phải làm cho mã khớp):
 
-Quy tắc chung cho kiểu giá trị: đóng băng; không có hành vi có thể đổi theo cài đặt (có thì thành lớp trừu tượng, quy tắc mã §1b); mỗi kiểu có ví dụ `>>>` chạy được và nằm trong danh sách ngoại lệ của test kiến trúc (`DATA_ALLOWLIST`).
+| Kiểu | Quyết định | Task |
+| :--- | :--- | :--- |
+| `Span(start, end)` | Kiểu giá trị ở `core/models`, `start < end`, đơn vị giây; thay bộ đôi số thực `Layer.span` hiện nay | EPIC-009B |
+| `Rect(x0, y0, x1, y1)` | Kiểu giá trị ở `core/models`, điểm ảnh số thực, `x1 >= x0`, `y1 >= y0`; skeleton đã bỏ vì chưa dùng; `Layer.bounds(t)` trả `Rect` | EPIC-009B |
+| `Finding` | Chuyển từ `qa` lên `core/models` để `fx` và `project` dùng mà không nhập `qa`; có trường `file` (đã có ở mã hiện nay) | EPIC-009I |
 
 ## 3. Ngữ cảnh `Ctx`
-`Ctx` gom những thứ mà mọi lớp vẽ cần, để truyền rõ vào từng khung thay cho trạng thái toàn cục (VK-44).
+`Ctx` gom những thứ mà một lớp vẽ cần, truyền rõ vào từng khung thay cho trạng thái toàn cục (VK-44).
 
 | Trường | Kiểu | Nguồn | Ai đọc |
 | :--- | :--- | :--- | :--- |
-| `theme` | `Theme` | `niche.NicheProfile.to_theme()` | `fx` (vị trí và màu), `scene` (nền) |
-| `fonts` | `FontSource` | `assets.FileFontSource` | `fx` (chữ) |
-| `reporter` | `Reporter` | `project.ConsoleReporter` | `render`, `qa`, `project` |
-| `text` | `TextRenderer` | `core.PillowTextRenderer` | `fx` (chữ) |
+| `theme` | `Theme` | `niche.NicheProfile.to_theme()` | `fx`, `scene` |
+| `fonts` | `FontSource` | `assets.FileFontSource` | `fx` |
+| `reporter` | `Reporter` | `project.ConsoleReporter` | `render`; `project` giữ bản của riêng nó |
+| `text` | `TextRenderer` | `core.PillowTextRenderer` | `fx` |
 
 Quy tắc:
-1. `Ctx` nằm ở `core` và chỉ chứa kiểu và lớp trừu tượng khai báo ở `core`, để `core` tự dựng được mà không nhập mô-đun nào khác. Cổng của mô-đun khác (`Encoder`, `ImageSource`, `MediaProbe`) đi qua hàm khởi tạo của bên dùng, không qua `Ctx`.
-2. Chỉ `project` tạo `Ctx`; sau khi tạo không đổi.
-3. Thêm một trường là sửa hợp đồng: phải sửa bảng này, thêm ca kiểm và ghi lý do; chỉ thêm khi từ hai mô-đun cần cùng thứ đó. Tiền điều kiện: các trường khác `None` chỉ được dùng trong ví dụ và test.
-4. Một lớp (`Layer.draw`) chỉ đọc `ctx`; ghi vào trạng thái dùng chung giữa các khung là vi phạm VK-01 (test hợp đồng của `Layer` kiểm hai lần vẽ cho cùng điểm ảnh).
+1. `Ctx` nằm ở `core` và chỉ chứa kiểu và lớp trừu tượng khai báo ở `core`, để `core` tự dựng được. Cổng của mô-đun khác (`Encoder`, `ImageSource`, `MediaProbe`) đi qua hàm khởi tạo của bên dùng, không qua `Ctx`.
+2. Chỉ `project` tạo `Ctx`; sau khi tạo không đổi. Trong ví dụ và test được để trường là `None` khi lớp đang thử không dùng nó.
+3. **Khác bản nháp đầu của SAD §5 có chủ ý:** không có bộ thu lỗi lint (lint là tĩnh, đọc siêu dữ liệu của lớp, không cần bộ thu trong lúc vẽ) và không có bộ nhớ ảnh (cài đặt `ImageSource` tự giữ bộ nhớ đệm nếu cần). SAD §5 đã sửa cho khớp.
+4. Thêm một trường là sửa hợp đồng: sửa bảng này, thêm ca kiểm và ghi lý do; chỉ thêm khi từ hai mô-đun cần cùng thứ đó.
+5. Lớp (`Layer.draw`) chỉ đọc `ctx`; không ghi vào trạng thái dùng chung giữa các khung (VK-01).
+6. **Dựng song song (AD-5):** mỗi tiến trình dựng nhận dữ liệu mô tả đầu vào và tự dựng `Ctx`, `Scene`, `Layer` qua `project`; các đối tượng này **không cần pickle được**. Phông chữ tải theo lần gọi `FontSource.load` (cài đặt có thể giữ bộ nhớ đệm trong thể hiện của nó).
 
 ## 4. Cây lỗi
-Mọi lỗi nghiệp vụ là lớp con của `VidkitError` (`core/models/errors.py`) và nêu **tệp, cảnh, giây và cách sửa** khi có dữ liệu (VK-42). `str(e)` có dạng `thông điệp (file: …, scene: …, second: 1,50) - fix: …`.
+Mọi lỗi người dùng có thể gặp là lớp con của `VidkitError` (`core/models/errors.py`) và nêu **tệp, cảnh, giây và cách sửa** khi có dữ liệu (VK-42). `str(e)` có dạng `thông điệp (file: …, scene: …, second: 1.50) - fix: …`.
 
 ```text
-VidkitError                    core    gốc; trường message, file, scene, second, fix
+VidkitError                    core    gốc; message, file, scene, second, fix
 ├── AssetError                 assets  tệp cần thiết thiếu hoặc không dùng được
 │   ├── FontNotFound           assets  không thấy font; `fix` liệt kê mọi nơi đã tìm
 │   └── ImageTooLarge          assets  ảnh quá 50 MiB (D-028)
 ├── MediaError                 media   ffmpeg hoặc ffprobe lỗi
 │   └── ToolNotFound           media   không thấy công cụ trên PATH
-├── LintFailed                 qa      lint có lỗi, dừng trước khi dựng
-└── CheckFailed                qa      tệp dựng ra không khớp khung
+└── QaError                    qa      gốc lỗi của qa
+    ├── LintFailed             qa      lint có lỗi, dừng trước khi dựng
+    └── CheckFailed            qa      tệp dựng ra không khớp khung
 ```
 
 Quy tắc:
-1. Mỗi mô-đun đặt lỗi của mình ở `models/` và chỉ ném lớp con của `VidkitError`; mô-đun khác bắt theo lớp gốc mô-đun đó xuất ra.
-2. Lỗi dùng sai ở mức lập trình (đối số ngoài miền, ví dụ ma trận suy biến) là `ValueError` và chỉ ở mã thuần của `core`; mọi lỗi mà người dùng có thể gặp là `VidkitError`.
-3. Lỗi từ thư viện ngoài (Pillow, `subprocess`, đọc tệp) được bọc thành lỗi của mô-đun ở chỗ gọi, kèm tên tệp; không để `OSError` hay lỗi của Pillow lọt qua ranh giới mô-đun.
-4. Chỉ `project` biến lỗi thành đầu ra: bắt `VidkitError`, in một dòng `ERROR: …` ra stderr và trả mã thoát 1; lỗi không phải `VidkitError` là lỗi chương trình và để lộ traceback.
-5. Một `Finding` (kết quả lint hoặc kiểm tệp) không phải lỗi: nó là dữ liệu; lỗi chỉ phát sinh khi `project` quyết dừng (`LintFailed`, `CheckFailed`).
+1. **Gốc theo mô-đun:** mô-đun có từ hai lỗi riêng thì có một gốc `<Mô-đun>Error` (hiện `AssetError`, `MediaError`, `QaError`); mô-đun khác bắt theo gốc đó. Mô-đun chỉ có một lỗi dùng thẳng `VidkitError` hoặc một lớp con trực tiếp. Các mô-đun `scene`, `render`, `audio`, `niche`, `project` hiện chưa có lỗi riêng; thiết kế của từng mô-đun liệt kê lỗi của nó vào bảng này. Kiểm tra đầu vào của `core` (`Composition`) và quy tắc kênh trong `fx` (`MicroPush` ngoài trần CH-15) ném thẳng `VidkitError` có cách sửa.
+2. **`ValueError` chỉ cho lỗi dùng sai ở mức lập trình**, với danh sách đầy đủ hiện nay: `Affine.inverse` khi ma trận suy biến; `PillowCanvas.composite` khi lớp khác cỡ canvas. Lỗi mà người dùng có thể gặp không bao giờ là `ValueError`.
+3. **Lỗi từ thư viện ngoài được bọc thành lỗi của mô-đun ở chỗ gọi, kèm tên tệp.** Đây là **mục tiêu**; mã skeleton còn các chỗ lọt, mỗi chỗ do task của mô-đun đó sửa: `FileFontSource.load` để `OSError` của `ImageFont.truetype` lọt (EPIC-009F); `FfprobeProbe.facts` chưa bọc lỗi JSON (EPIC-009E); `subprocess` có thể ném `OSError` (EPIC-009E); `JsonManifestWriter`, `WaveTrackWriter` và `mkdir` có thể ném `OSError` (EPIC-009K, 009G).
+4. **Chỉ `project` biến lỗi thành đầu ra:** bắt `VidkitError`, in một dòng `ERROR: …` ra stderr, trả mã thoát 1. Lỗi không phải `VidkitError` là lỗi chương trình và để lộ traceback.
+5. **Phát hiện không phải lỗi:** một `Finding` (kết quả lint hoặc kiểm tệp) là dữ liệu; lỗi chỉ phát sinh khi `project` quyết dừng (`LintFailed`, `CheckFailed`).
+6. **Cảnh báo không gây dừng:** `Reporter.warn` dành cho `project` và các bước (`render`, kiểm) báo điều bất thường ở mức bước. **Một lớp không gọi `Reporter.warn` trong `draw`** (sẽ lặp theo từng khung và làm khung không thuần). Điều có thể biết tĩnh (chữ rộng hơn khung, chữ chồng dòng nguồn) là `Finding` do một `LintRule` ở `qa` tạo, đọc siêu dữ liệu `bounds` của lớp; `fx` chỉ cung cấp siêu dữ liệu, không tạo `Finding`.
 
 ## 5. Cổng, lớp trừu tượng và sổ đăng ký
 
 ### 5.1. Quy ước
-1. **Cổng là lớp trừu tượng** (`abc.ABC` với `@abstractmethod`), không dùng `typing.Protocol` (D-072). Đặt tên theo vai trò (`Encoder`, `MediaProbe`), không có tiền tố `I` hay hậu tố `Base`, `Abstract`.
+1. **Cổng là lớp trừu tượng** (`abc.ABC` với `@abstractmethod`), không dùng `typing.Protocol` (D-072). Đặt tên theo vai trò (`Encoder`, `MediaProbe`), không tiền tố `I`, không hậu tố `Base` hay `Abstract`.
 2. **Khai báo ở `contracts/` của mô-đun cần nó** (quy tắc mã §2.1); cổng nhiều mô-đun dùng thì khai báo ở `core` và nói rõ trong thiết kế.
 3. **Bộ cài đặt nhập mô-đun khai báo cổng** (`assets` nhập `niche`; `media` nhập `render` và `qa`); mô-đun khai báo không bao giờ nhập bộ cài đặt (SAD §4).
-4. **Mỗi cổng nhỏ**, chỉ có điều bên dùng gọi (chữ I của SOLID). Một cổng có hơn khoảng bảy phương thức thì tách.
-5. **Mỗi lớp trừu tượng có docstring với ví dụ `>>>`** (VK-40), thường là `sorted(X.__abstractmethods__)`.
-6. **Cổng có từ hai cài đặt trở lên** (thật và giả đã tính) có bộ test hợp đồng: một lớp trộn `<Cổng>Contract` đặt ở `tests/module/<mô-đun khai báo>/`, các cài đặt thừa kế nó (VK-47). Hiện có `LayerContract` cho `Layer`.
+4. **Mỗi cổng nhỏ**, chỉ có điều bên dùng gọi (chữ I của SOLID); một cổng có quá khoảng bảy phương thức (con số ví dụ, thiết kế mô-đun được quyết khác kèm lý do) thì cân nhắc tách.
+5. **Mỗi lớp trừu tượng có docstring với ví dụ `>>>`** (VK-40).
+6. **Bộ test hợp đồng (VK-47, một phần):** cổng có từ hai cài đặt trở lên (kể cả giả) có một lớp trộn `<Cổng>Contract` đặt ở `tests/module/<mô-đun khai báo>/`, mỗi cài đặt thừa kế nó. Hiện có `LayerContract` cho ba lớp thật (chưa cho `FakeLayer`); các cổng còn lại ghi ở mục 8. Với cổng có sổ đăng ký, test duyệt các thể hiện sổ đăng ký do `project` dựng (hàm `compose_registries`, thêm cùng `Registry`) để cài đặt mới được kiểm ngay khi đăng ký.
 
 ### 5.2. Chỉ mục cổng hiện có
 | Cổng | Khai báo ở | Phương thức | Cài đặt thật | Giả cho test |
@@ -111,37 +125,83 @@ Quy tắc:
 | `TrackWriter` | `audio` | `silence` | `WaveTrackWriter` | — |
 | `Clock`, `ManifestWriter`, `ClipBuilder` | `project` | `now_iso`, `write`, `build` | `SystemClock`, `JsonManifestWriter`, `StandardClipBuilder` | `FixedClock` |
 
-### 5.3. Cổng sẽ thêm (do thiết kế mô-đun quyết, không chốt ở đây)
-`Camera` và `Easing` (core, B); `Transition`, `Sequence` (scene, C); các hiệu ứng `FX-02` đến `FX-10` (fx, D); `Executor` và mức chất lượng (render, H); `MapBuilder`, `AssetRegister`, `SfxLibrary` (assets, F); `Retimer`, `Mixer`, `SubtitleMaker` (audio, G); các dòng kiểm video, `ContactSheet` (qa, I); `ProfileLoader`, các tình huống mẫu khác (niche, J); các bước của quy trình sáu bước (project, K). Mỗi cổng mới ghi vào bảng 5.2 trong cùng commit với thiết kế của nó.
+### 5.3. Hợp đồng từng cổng
+Tiền điều kiện là điều bên gọi bảo đảm; hậu điều kiện là điều bên cài đặt bảo đảm. Đơn vị: điểm ảnh, giây, trừ khi nói khác.
 
-### 5.4. Sổ đăng ký
-Hiệu ứng, chuyển cảnh, quy tắc lint, tình huống mẫu và hồ sơ ngách cần thêm được mà không sửa lõi (VK-14), nhưng quy tắc mã cấm trạng thái cấp mô-đun. Hợp đồng:
-1. `Registry` là lớp trừu tượng khai báo ở `core` với `register(name, item)`, `get(name)`, `names()`; cài đặt đầu tiên `DictRegistry` giữ một `dict` **riêng của từng thể hiện**.
-2. Mỗi loại (hiệu ứng, chuyển cảnh, quy tắc lint) có một thể hiện riêng, **do `project` tạo và truyền vào** bên dùng; không có sổ đăng ký toàn cục.
-3. Đăng ký bằng lời gọi tường minh ở `project` (không tự dò tệp); tên trùng thì ném `VidkitError` với cách sửa; tên không có thì ném `VidkitError` liệt kê các tên đang có.
-4. Thêm một hiệu ứng là: một lớp trong `impl/` của mô-đun `fx`, một dòng đăng ký ở `project`, một bộ test hợp đồng của `Layer` (VK-14, VK-47).
-Skeleton chưa có sổ đăng ký (chưa ai cần); thiết kế `scene` (EPIC-009C) và `fx` (EPIC-009D) cài đặt `Registry` lần đầu.
+| Phương thức | Tiền điều kiện | Hậu điều kiện | Lỗi |
+| :--- | :--- | :--- | :--- |
+| `Transform.apply_point(x, y)` | số thực | trả điểm đã biến đổi, không làm tròn | — |
+| `Transform.inverse()` | — | trả phép biến đổi ngược | `ValueError` khi suy biến |
+| `Transform.warp(image, size)` | `image` RGBA | trả ảnh RGBA trong suốt cỡ `size`, alpha thẳng; lấy mẫu với alpha nhân trước và lọc khối khi thu nhỏ từ 2 lần | — |
+| `Canvas.image`, `size` | — | ảnh RGBA đục (alpha 255), cỡ cố định | — |
+| `Canvas.fill(colour)` | `colour` hợp lệ | phủ cả mặt một màu đục | — |
+| `Canvas.composite(layer, opacity=1.0)` | `layer` RGBA cùng cỡ canvas; `opacity` 0,0 đến 1,0 | canvas vẫn đục, ngoài chữ không đổi | `ValueError` khác cỡ |
+| `TextRenderer.render(size, text, font, centre, fill, alpha, stroke, stroke_width)` | `alpha` 0 đến 255 | lớp RGBA trong suốt cỡ `size`, chữ canh giữa tại `centre`, không cắt hay xuống dòng | — |
+| `FontSource.load(size, bold)` | `size` điểm ảnh | cùng đối số cho cùng font | `FontNotFound` liệt kê mọi nơi đã tìm |
+| `Reporter.info(msg)`, `warn(msg)` | — | không trả gì, không ném lỗi | — |
+| `Layer.kind`, `span`, `source`, `text` | — | `kind` ∈ {`image`, `text`, `source_line`}; `span.start < span.end`; `source` khác rỗng khi và chỉ khi `kind` là `image`; `text` rỗng khi là `image` | — |
+| `Layer.draw(canvas, t, ctx)` | `canvas` đục, `t` trong `span` | vẽ xác định (cùng đầu vào cùng điểm ảnh), không đổi trạng thái dùng chung | — |
+| `Scene.frame(t, ctx)` | — | khung RGBA đục cỡ `composition`; kết quả không phụ thuộc thứ tự gọi | — |
+| `Scene.layers` | — | từ dưới lên; lớp ảnh phủ cả khung phải đứng dưới cùng | — |
+| `Motion.scale_at(t)` | `t` giây từ đầu lớp | hệ số phóng; 1,0 là cỡ vừa khung | — |
+| `Encoder.encode(frames, composition, audio, out)` | `frames` sinh RGB24 `rộng × cao × 3` byte mỗi khung; `audio` là `Path` hoặc `None` | ghi `out` H.264, yuv420p, BT.709 dải tv; âm thanh AAC khi có, cắt theo cái ngắn hơn | `MediaError`, `ToolNotFound`; khi lỗi xóa tệp dở; lỗi của nguồn khung được ném lại nguyên |
+| `SceneRenderer.frame(scene, i, ctx)` | `0 <= i < composition.frames` | bằng `scene.frame(time_of(i))` | — |
+| `SceneRenderer.render(scene, ctx, encoder, audio, out)` | — | gọi `encoder.encode` một lần với mọi khung đã làm phẳng; báo một dòng qua `ctx.reporter.info` | lỗi của `Encoder` |
+| `MediaProbe.facts(path)` | — | `MediaFacts` đo từ tệp | `ToolNotFound` khi thiếu công cụ (`FallbackProbe` dựa vào đó); `MediaError` nêu tệp khi không đọc được |
+| `LintRule.check(scene)` | — | danh sách `Finding`, tĩnh, không dựng khung | — |
+| `Linter.run(scene)` | — | mọi phát hiện của mọi quy tắc | — |
+| `FactsChecker.check(path, composition)` | — | danh sách `Finding` (khổ, fps, thời lượng sai quá một khung, số luồng) | lỗi của `MediaProbe` |
+| `ImageSource.load(path)` | — | `Picture` RGBA kèm màu nền | `AssetError` (thiếu, đọc không được), `ImageTooLarge` |
+| `UseCase.build(request)` | `request` hợp lệ | `Scene` có lớp từ dưới lên, lớp ảnh đầu tiên | — |
+| `TrackWriter.silence(path, seconds)` | `seconds > 0` | tệp WAV đơn kênh 16 bit đúng độ dài, trả `path` | — |
+| `Clock.now_iso()` | — | giờ UTC dạng `YYYY-MM-DDTHH:MM:SSZ` | — |
+| `ManifestWriter.write(path, video, facts)` | `video` tồn tại | ghi manifest giản đồ 1, trả `path` | — |
+| `ClipBuilder.build(request)` | — | trả `BuildResult`; thứ tự: nạp ảnh, lint, dựng, kiểm, ghi manifest | `LintFailed` trước khi dựng; `CheckFailed` sau khi dựng; lỗi của mô-đun khác |
+
+### 5.4. Hợp đồng đích của `Layer`
+Skeleton chỉ có `kind`, `span`, `source`, `text`, `draw`. Hợp đồng đích, mà thiết kế `scene` (EPIC-009C) và `core` (EPIC-009B) cài đặt:
+
+| Thành phần | Hợp đồng | Dùng để |
+| :--- | :--- | :--- |
+| `span` | `Span` (mục 2), không còn bộ đôi số thực | lint, dựng |
+| `bounds(t)` | `Rect` mà mực của lớp chiếm trên khung tại `t` (điểm ảnh), hoặc `None` khi lớp trống hoặc không biết | lint chồng chữ (VK-08) |
+| `moving` | `bool`: lớp có chuyển động theo `t` hay không | lint đứng yên quá lâu (VK-15) |
+| `min_luma` | `float` 0 đến 255 hoặc `None`: độ sáng thấp nhất lớp có thể cho ở khung đầu và cuối của nó | lint khung gần đen (VK-28) |
+| `FnLayer` | bọc hàm `f(t)` cũ; `bounds` là `None`, `moving` không biết; lint đánh dấu "mờ" | chuyển video 07 (EPIC-009R) |
+
+### 5.5. Cổng sẽ thêm (do thiết kế mô-đun quyết, không chốt ở đây)
+`Camera` và `Easing` (core, B); `Transition`, `Sequence` (scene, C); `FX-02` đến `FX-10` (fx, D); `Executor` và mức chất lượng (render, H); `MapBuilder`, `AssetRegister`, `SfxLibrary` (assets, F); `Retimer`, `Mixer`, `SubtitleMaker` (audio, G); các dòng kiểm video, `ContactSheet` (qa, I); `ProfileLoader` và các tình huống mẫu khác (niche, J); các bước quy trình sáu bước (project, K). Mỗi cổng mới vào bảng 5.2 và 5.3 trong cùng commit với thiết kế của nó.
+
+### 5.6. Sổ đăng ký
+Hiệu ứng, chuyển cảnh, quy tắc lint, tình huống mẫu cần thêm được mà không sửa lõi (VK-14), trong khi quy tắc mã cấm trạng thái cấp mô-đun. Hợp đồng:
+1. **`Registry` là lớp trừu tượng ở `core/contracts/`** (dùng chung nên ở `core`, SAD §4 đã sửa) với `register(name, factory)`, `get(name)`, `names()`; cài đặt đầu tiên `DictRegistry` ở `core/impl/` giữ một `dict` **riêng của từng thể hiện**. Vì thế nó không vi phạm quy tắc cấm trạng thái cấp mô-đun, và đúng với lớp trừu tượng mặc định và bố cục.
+2. **Mục lưu là nhà máy** (hàm gọi được, trả về một thể hiện), để mỗi lần dùng tạo thể hiện mới với tham số riêng; một sổ đăng ký chỉ chứa một loại.
+3. Mỗi loại (hiệu ứng, chuyển cảnh, quy tắc lint) có một thể hiện riêng do `project` tạo và truyền vào bên dùng; không có sổ đăng ký toàn cục. Đăng ký bằng lời gọi tường minh ở `project`: **thêm một hiệu ứng là một lớp trong `impl/` của `fx` cộng một dòng đăng ký ở `project`** (VK-14 nói không sửa `core` và `scene`; sửa gốc ghép nối là có chủ ý).
+4. Tên trùng thì `VidkitError` kèm cách sửa; tên không có thì `VidkitError` liệt kê các tên đang có.
+
+Skeleton chưa có sổ đăng ký; thiết kế `scene` (EPIC-009C) và `fx` (EPIC-009D) cài đặt lần đầu.
 
 ## 6. Giản đồ có số phiên bản
-Mọi tệp mà vidkit ghi hoặc đọc có trường `schema` là số nguyên.
+Mọi tệp vidkit ghi hoặc đọc có trường `schema` là số nguyên.
 
-| Tệp | Giản đồ hiện tại | Trường (phiên bản 1) | Nơi ghi |
+| Tệp | Giản đồ | Trường (phiên bản 1) | Nơi ghi |
 | :--- | :--- | :--- | :--- |
-| `build-manifest.json` | 1 | `schema`, `built_at` (UTC, `…Z`), `output.file_name`, `output.size_bytes`, `output.duration_s`, `output.sha256_12` (12 ký tự đầu của SHA-256 byte tệp `.mp4`) | `project.JsonManifestWriter` |
-| Hồ sơ ngách (tệp dữ liệu) | chưa có tệp (VK-39 mức Sau) | do thiết kế `niche` (EPIC-009J) quyết | — |
+| `vidkit-manifest.json` | 1 | `schema`, `built_at` (UTC, `…Z`), `output.file_name`, `output.size_bytes`, `output.duration_s`, `output.sha256_12` (12 ký tự đầu của SHA-256 byte tệp `.mp4`) | `project.JsonManifestWriter` |
+| Hồ sơ ngách (tệp dữ liệu) | chưa có (VK-39 mức Sau) | do thiết kế `niche` quyết | — |
+
+**Tên tệp khác `build-manifest.json`** của bộ công cụ cũ (D-056): guard đọc mọi tệp `build-manifest*.json` và đòi các trường `lang`, `script_file`, `inputs`, `probe`, `tools`, nên manifest của vidkit dùng tên riêng cho đến khi `project` thay `build.py` (EPIC-009U); lúc đó hoặc manifest mới giữ các trường guard cần, hoặc guard được sửa cùng commit.
 
 Quy tắc đổi giản đồ:
 1. **Thêm trường tùy chọn** không đổi số phiên bản; bên đọc bỏ qua trường lạ.
-2. **Đổi tên, xóa hoặc đổi nghĩa trường** là thay đổi phá vỡ: tăng `schema`, bên đọc nhận mọi phiên bản từ 1 đến phiên bản hiện tại hoặc báo lỗi rõ nếu gặp phiên bản mới hơn, và ghi một `D-nnn`.
-3. Manifest của bộ công cụ cũ (`build-manifest.json` của `build.py`, D-056) có giản đồ riêng (`schema` 1 nhưng trường khác: `script_file`, `inputs`, `tools`); guard đọc nó. Khi `project` thay `build.py` (EPIC-009U), manifest mới phải giữ các trường guard cần hoặc guard được sửa cùng commit.
-4. Mọi đường dẫn trong tệp lưu dùng dấu `/`; bên đọc chấp nhận cả `\`.
+2. **Đổi tên, xóa hay đổi nghĩa trường** là thay đổi phá vỡ: tăng `schema`; bên đọc nhận mọi phiên bản từ 1 đến hiện tại và báo lỗi rõ khi gặp phiên bản mới hơn; ghi một `D-nnn`.
+3. Đường dẫn trong tệp lưu dùng `/`; bên đọc chấp nhận cả `\`.
 
 ## 7. Quy tắc đổi hợp đồng
 1. **API công khai** là mọi tên trong `__all__` của gói gốc mỗi mô-đun (quy tắc mã §5.3). Tên bắt đầu bằng `_` và mọi thứ trong `contracts/`, `models/`, `impl/` không xuất ra là nội bộ.
 2. **Thêm** tên, phương thức hay trường tùy chọn là thay đổi cộng thêm; **đổi chữ ký**, **xóa** hay **đổi nghĩa** là thay đổi phá vỡ và cần `D-nnn`.
-3. Thêm phương thức trừu tượng vào một lớp trừu tượng có cài đặt là thay đổi phá vỡ cho mọi bộ cài đặt; chỉ làm khi cập nhật hết bộ cài đặt trong cùng commit.
+3. Thêm phương thức trừu tượng vào lớp trừu tượng đã có cài đặt là thay đổi phá vỡ cho mọi bộ cài đặt; chỉ làm khi cập nhật hết bộ cài đặt trong cùng commit.
 4. Mọi thay đổi hợp đồng cập nhật tài liệu này (bảng liên quan), ca kiểm có tên, và SPEC hoặc SAD nếu chạm tới.
-5. Phiên bản gói ghi ở `pyproject.toml`; bản `0.x` được phép đổi hợp đồng nhưng vẫn theo các bước trên.
+5. Phiên bản gói ghi ở `pyproject.toml`; bản `0.x` được đổi hợp đồng nhưng vẫn theo các bước trên.
 
 ## 8. Test của hợp đồng chung
 | Tầng | Ca kiểm (tên) | Đối tượng giả cần | Yêu cầu |
@@ -149,51 +209,65 @@ Quy tắc đổi giản đồ:
 | Unit | `test_composition_frame_count_and_time`, `test_unusable_compositions_are_refused_with_a_fix` (đã có) | không | VK-03 |
 | Unit | `test_vidkit_error_carries_context` (đã có) | không | VK-42 |
 | Unit | `test_affine_translate_keeps_float_position`, `test_shrunk_square_lands_where_the_map_says` (đã có) | không | VK-04 |
-| Unit | `test_core_text_alpha_leaves_no_hole` (đã có) | `FontSource` giả | VK-05 |
+| Unit | `test_core_text_alpha_leaves_no_hole` (đã có) | font mặc định của Pillow | VK-05 |
 | Module | `test_scene_frame_is_pure_function_of_t` (đã có) | lớp giả | VK-01 |
-| Module | `test_layer_contract_for_every_layer_kind` (đã có, `LayerContract`) | không | VK-47 |
-| Module | `test_no_module_level_state_or_instances`, `test_import_direction_has_no_cycle_or_backward_edge`, `test_concrete_adapters_imported_only_by_project` (đã có) | không | VK-43, VK-44 |
-| Module | `test_every_behaviour_class_is_abstract_with_implementation_and_exceptions_listed` (đã có) | không | VK-49 |
-| Module | `test_every_vk_requirement_has_a_test` (sẽ thêm ở EPIC-009M) | không | VK-46 |
-| Module | `test_registry_rejects_duplicate_and_unknown_names`, `test_registry_instances_do_not_share_state` (sẽ thêm cùng `Registry`) | không | VK-14, VK-44 |
-| Module | `test_manifest_reader_ignores_unknown_fields_and_rejects_newer_schema` (sẽ thêm cùng bộ đọc manifest) | thư mục tạm | VK-31 |
-| Regression | `test_regression_translucent_text_leaves_no_hole`, `test_regression_font_found_from_other_working_directory`, `test_regression_golden_mid_and_last_frame` (đã có) | font giả | VK-05, VK-18, VK-29 |
+| Module | `test_layer_contract_for_every_layer_kind` (đã có, `LayerContract`, ba lớp thật) | không | VK-47 (một phần) |
+| Module | `FontSourceContract`, `ReporterContract`, `EncoderContract`, `MediaProbeContract`, `ImageSourceContract`, `ClockContract` (sẽ thêm ở thiết kế và cài đặt mô-đun khai báo cổng đó) | các giả đã có | VK-47 |
+| Module | `test_no_module_level_state_or_instances`, `test_pure_modules_do_no_input_or_output`, `test_import_direction_has_no_cycle_or_backward_edge`, `test_concrete_adapters_imported_only_by_project` (đã có) | không | VK-43, VK-44 |
+| Module | `test_every_behaviour_class_is_abstract_with_implementation_and_exceptions_listed`, `test_layout_one_level_per_directory_and_size_limits` (đã có) | không | VK-49, VK-50 |
+| Module | `test_every_vk_requirement_has_a_test` (sẽ thêm, EPIC-009M) | không | VK-46 |
+| Module | `test_registry_rejects_duplicate_and_unknown_names`, `test_registry_instances_do_not_share_state` (sẽ thêm cùng `Registry`, EPIC-009C) | không | VK-14, VK-44 |
+| Module | `test_manifest_reader_ignores_unknown_fields_and_rejects_newer_schema` (sẽ thêm cùng bộ đọc manifest, EPIC-009K) | thư mục tạm | VK-31 |
+| Regression | `test_regression_translucent_text_leaves_no_hole`, `test_regression_font_found_from_other_working_directory`, `test_regression_golden_mid_and_last_frame` (đã có) | font mặc định của Pillow | VK-05, VK-18, VK-29 |
 
-Bốn ca "sẽ thêm" thuộc các task nêu trong ngoặc; tài liệu này chỉ chốt hợp đồng của chúng.
-
-## 9. Phủ yêu cầu
+## 9. Phủ yêu cầu và vết
 | Yêu cầu | Hợp đồng đáp ứng | Test |
 | :--- | :--- | :--- |
-| VK-01 | Mục 1 (tất định, thời gian), mục 3 (`Ctx` chỉ đọc) | `test_scene_frame_is_pure_function_of_t` |
-| VK-03 | Mục 1 (khổ khung, số khung), mục 2 (`Composition`) | `test_composition_frame_count_and_time` |
-| VK-04 | Mục 1 (tọa độ số thực), cổng `Transform` | `test_affine_translate_keeps_float_position` |
-| VK-05 | Mục 1 (alpha thẳng, khung đục), cổng `Canvas`, `TextRenderer` | `test_core_text_alpha_leaves_no_hole` |
+| VK-01 | Mục 1, 1.1 (tất định, thời gian), mục 3 (`Ctx` chỉ đọc) | `test_scene_frame_is_pure_function_of_t` |
+| VK-03 | Mục 1.1, mục 2 (`Composition`) | `test_composition_frame_count_and_time` |
+| VK-04 | Mục 1 (tọa độ số thực), mục 5.3 (`Transform`) | `test_affine_translate_keeps_float_position` |
+| VK-05 | Mục 1 (alpha thẳng, khung đục), mục 5.3 (`Canvas`, `TextRenderer`) | `test_core_text_alpha_leaves_no_hole` |
+| VK-14 | Mục 5.6 (sổ đăng ký) | `test_registry_*` (sẽ thêm) |
+| VK-31 | Mục 6 (giản đồ) | `test_manifest_reader_*` (sẽ thêm) |
 | VK-42 | Mục 4 (cây lỗi) | `test_vidkit_error_carries_context` |
-| VK-44 | Mục 3 (`Ctx`), mục 5.4 (sổ đăng ký theo thể hiện) | `test_no_module_level_state_or_instances` |
-| VK-47 | Mục 5.1 điểm 6 | `test_layer_contract_for_every_layer_kind` |
-| VK-49, VK-50 | Mục 5.1 (lớp trừu tượng, bố cục) | `test_every_behaviour_class_is_abstract_with_implementation_and_exceptions_listed`, `test_layout_one_level_per_directory_and_size_limits` |
+| VK-43, VK-44 | Mục 3, 5.1, 5.6 | `test_import_direction_*`, `test_no_module_level_state_or_instances`, `test_pure_modules_do_no_input_or_output` |
+| VK-47 (một phần) | Mục 5.1 điểm 6 | `test_layer_contract_for_every_layer_kind` |
+| VK-49, VK-50 | Mục 5.1 | `test_every_behaviour_class_*`, `test_layout_*` |
+| VK-51 | Mục 5.3 (`MediaProbe.facts`) | `test_fallback_used_only_when_the_tool_is_missing` |
 
 ## 10. Chuyển từ mã hiện nay
-| Mã hiện nay (`render_lib.py` và các script cũ) | Chỗ trong hợp đồng này | Hành vi phải giữ, lỗi cần tránh |
+| Mã hiện nay (`render_lib.py` và script cũ) | Chỗ trong hợp đồng này | Hành vi phải giữ, lỗi cần tránh |
 | :--- | :--- | :--- |
-| Hằng `W, H, FPS = 1080, 1920, 30` | `Composition` (mục 2) | Mặc định kênh giữ 1080 × 1920, 30 fps; không còn là hằng toàn cục |
-| `SAFE_L, SAFE_R, TITLE_CY, SUB_BOTTOM, FOCUS_Y` | `Theme` (`safe_left`, `safe_right`, `title_y`); `SUB_BOTTOM` và `FOCUS_Y` để `fx` và `qa` quyết (EPIC-009D, 009I) | Giữ giá trị 120, 960, 400; lớp chữ không chồng dải phụ đề |
-| `_PROT`, `_CTX`, `VIOLATIONS`, `ORIENT` (trạng thái chung) | `Ctx` (mục 3) và `Finding` ở `qa` | Khung không phụ thuộc thứ tự dựng (VK-01); lỗi do trạng thái chung đã gặp ở video 07 |
-| `sys.exit('…')` trong thư viện | `VidkitError` có cách sửa (mục 4) | Thư viện không thoát tiến trình; chỉ `project` quyết mã thoát |
-| `FONTS` lấy từ biến môi trường | `FontSource` (mục 5.2) | Tìm font theo vị trí của mã, không theo thư mục làm việc (lỗi đã gặp trên Windows) |
-| `BG`, màu nền ảnh gán tay (`SW.bg`) | `Picture.backdrop` (mục 2) | Màu nền khung lấy theo ảnh (yêu cầu owner, VK-07) |
+| `W, H, FPS = 1080, 1920, 30` | `Composition` (mục 2) | Mặc định kênh giữ 1080 × 1920, 30 fps; không còn là hằng toàn cục |
+| `nframes(dur) = int(round(dur*FPS))` và làm tròn ở `run` (`round((end-start)*FPS)/FPS`) | Mục 1.1 điểm 3 và 4 | Giữ phép làm tròn về bội của `1/fps`; chỉ đổi chỗ làm tròn sang bên tạo `Composition` |
+| `at`, `_time_of`, `marks`, `parse_srt`, `align` (mốc theo giọng và phụ đề) | Mục 1.1 điểm 6; `audio` (EPIC-009G) | Mốc lấy từ thời gian thật của câu; lỗi "SRT words differ" đã gặp |
+| `SAFE_L, SAFE_R, TITLE_CY, SUB_BOTTOM, FOCUS_Y` | `Theme` (`safe_left`, `safe_right`, `title_y`); `SUB_BOTTOM`, `FOCUS_Y` do `fx` và `qa` quyết (EPIC-009D, 009I) | Giữ giá trị 120, 960, 400; chữ không chồng dải phụ đề |
+| `ease`, `lerp`, `fade` | `Easing` ở `core` (EPIC-009B); `fade` dùng khoảng nửa mở (mục 1.1 điểm 5) | Giữ đường cong làm mượt `t*t*(3-2t)`; `fade` đóng `t0 <= t <= t1` đổi thành nửa mở có chủ ý |
+| `text`, `put`, `_ink` | `TextRenderer`, `Canvas.composite` (mục 5.3) | Chữ trên lớp trong suốt rồi ghép, không vẽ thẳng lên khung (lỗi lỗ dưới chữ trong suốt ở video 07) |
+| `rect_of`, `cam`, `move`, `wide` | `Camera` ở `core` (EPIC-009B) | Dưới điểm ảnh, không làm tròn (lỗi rung hình ở video 07) |
+| `crossfade`, `spot`, `orient` | `Transition` ở `scene` (C), `fx` (D), lint `qa` (I) | Màu mở trên ngưỡng khung đen; chuyển camera hợp lệ (AX-12) |
+| `_PROT`, `_CTX`, `VIOLATIONS`, `ORIENT` (trạng thái chung) | `Ctx` (mục 3) và `Finding` | Khung không phụ thuộc thứ tự dựng (VK-01) |
+| `encode` (ống `rawvideo`, kiểm kích thước 50 MiB `MAX_BYTES`) | `Encoder` (mục 5.3); kiểm 50 MiB chuyển sang bước kiểm đầu ra của `qa` hoặc `project` (EPIC-009I, 009K) | Giữ ống rawvideo, BT.709, `-movflags +faststart`; giữ giới hạn D-028 |
+| `sys.exit('…')` trong thư viện | `VidkitError` có cách sửa (mục 4) | Thư viện không thoát tiến trình |
+| `FONTS` lấy từ biến môi trường | `FontSource` | Tìm font theo vị trí của mã, không theo thư mục làm việc (lỗi đã gặp trên Windows) |
+| `SW.bg` gán tay | `Picture.backdrop` | Nền khung theo ảnh (yêu cầu owner, VK-07) |
 | `subprocess` rải rác | `media` (SAD §4) | Một chỗ gọi ffmpeg; đường dẫn đa hệ điều hành |
-| Manifest của `build.py` (D-056) | mục 6 | Giữ trường guard cần khi thay `build.py` |
+| `build-manifest.json` của `build.py` (D-056) | Mục 6 | Giữ các trường guard cần khi thay `build.py` |
 
 ## 11. Điều còn mở
 | Câu hỏi | Quyết ở | Ghi chú |
 | :--- | :--- | :--- |
-| Làm tròn thời lượng cảnh theo giọng; quy ước khi nhiều lớp chồng độ trong suốt | EPIC-009C (`scene`) | Skeleton chỉ có một cảnh |
-| Có thêm `Span` và `Rect` vào `core/models` hay để ở `scene` | EPIC-009B và EPIC-009C | Skeleton bỏ `Rect` vì chưa dùng |
-| `Finding` ở `qa` hay `core` | EPIC-009I | `project` hiện nhập nó từ `qa` |
-| Dung sai khi so khung giữa Windows và Linux | EPIC-009R | Ảnh vàng skeleton so từng byte trên một máy |
+| Hình dạng chính xác của kiểu "mốc theo phụ đề" truyền từ `audio` sang bên dựng cảnh | EPIC-009C và EPIC-009G | Mục 1.1 điểm 6 chỉ chốt đơn vị và nguồn |
+| `UseCase.build` và `ClipBuilder.build` gắn với một kiểu yêu cầu cụ thể (`SingleObjectRequest`, `BuildRequest`); năm tình huống sẽ có năm kiểu yêu cầu | EPIC-009J, 009K | Hướng: lớp trừu tượng có tham số kiểu, hoặc một kiểu yêu cầu gốc |
+| Dung sai khi so khung giữa Windows và Linux | EPIC-009R | Ảnh vàng skeleton so từng byte trên một máy, đã chạy trên hai máy riêng |
 | Phiên bản Python tối thiểu thấp hơn 3.12 | khi có nhu cầu | `pyproject.toml` ghi 3.12 theo CI |
+| Cách thực thi chi tiết của `compose_registries` và test duyệt sổ đăng ký | EPIC-009C và EPIC-009M | Mục 5.1 điểm 6 chỉ nêu mục tiêu |
 
-## 12. Chờ và tiếp theo
-- **Chờ:** rà soát độc lập (D-070); owner xem cùng bộ thiết kế ở EPIC-009L.
+## 12. Nhật ký rà soát độc lập
+| Ngày | Người rà soát | Phát hiện chặn / cần sửa / nhỏ | Kết luận |
+| :--- | :--- | :--- | :--- |
+| 2026-11-12 | Lượt 1: agent mới, ngữ cảnh riêng, cùng loại mô hình với người viết | 3 chặn, 13 cần sửa, 12 nhỏ; đã sửa trong v0.2: hợp đồng từng cổng (mục 5.3), mô hình thời gian đầy đủ (mục 1.1), hợp đồng đích của `Layer`, `Span`, `Rect`, `Finding` (mục 2 và 5.4), cây lỗi có gốc theo mô-đun và danh sách chỗ lọt (mục 4), điều hòa sổ đăng ký với SAD (mục 5.6, SAD §4, §5, AD-6), cổng còn thiếu test hợp đồng (mục 8), đường cảnh báo (mục 4 điểm 6), tên manifest riêng (mục 6), bảng chuyển đủ hàm (mục 10), truy vết (đầu tài liệu), `Ctx` và dựng song song (mục 3); sửa mã: `MicroPush` ném `VidkitError`, thêm `QaError`, manifest `vidkit-manifest.json` | Sửa rồi rà soát lại (lượt 2) |
+
+## 13. Chờ và tiếp theo
+- **Chờ:** lượt rà soát thứ hai (vòng cuối theo quy trình; nếu còn phát hiện sau vòng này thì ghi rõ chưa được xác nhận độc lập); owner xem cùng bộ thiết kế ở EPIC-009L.
 - **Tiếp theo:** EPIC-009B, thiết kế `core`, theo các quy ước ở đây.

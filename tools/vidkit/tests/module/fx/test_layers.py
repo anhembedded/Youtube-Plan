@@ -4,7 +4,7 @@ from PIL import Image
 
 from tests.fakes.doubles import make_ctx, make_picture
 from tests.module.scene.layer_contract import LayerContract
-from vidkit.core import Composition, PillowCanvas
+from vidkit.core import Composition, PillowCanvas, VidkitError
 from vidkit.fx import ImageLayer, MicroPush, SourceLineLayer, TextLayer
 from vidkit.scene import LayeredScene
 
@@ -32,8 +32,9 @@ class TestFx(unittest.TestCase):
         self.assertAlmostEqual(push.scale_at(0.5) - push.scale_at(0.25), 0.0075)
 
     def test_push_rejects_speed_above_the_ch15_ceiling(self):
-        with self.assertRaises(ValueError):
+        with self.assertRaises(VidkitError) as cm:
             MicroPush(0.05)
+        self.assertIn("fix:", str(cm.exception))
 
     def test_composition_change_reaches_every_real_layer(self):
         """VK-03: each real layer, drawn alone on two compositions, leaves its mark inside the band the theme gives it, scaled to the frame."""

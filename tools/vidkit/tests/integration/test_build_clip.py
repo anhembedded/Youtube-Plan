@@ -27,7 +27,7 @@ class TestBuildClip(unittest.TestCase):
         self.assertEqual((facts.width, facts.height, facts.video_streams, facts.audio_streams), (1080, 1920, 1, 1))
         self.assertAlmostEqual(facts.fps, 30.0, places=2)
         self.assertLessEqual(abs(facts.duration - 2.0), 1 / 30)
-        manifest = json.loads((d / "out" / "build-manifest.json").read_text())
+        manifest = json.loads((d / "out" / "vidkit-manifest.json").read_text())
         self.assertEqual(manifest["schema"], 1)
         self.assertEqual(manifest["output"]["file_name"], "skeleton.mp4")
         self.assertEqual(len(manifest["output"]["sha256_12"]), 12)

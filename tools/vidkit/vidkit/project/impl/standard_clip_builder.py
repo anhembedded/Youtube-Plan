@@ -14,7 +14,7 @@ __all__ = ["StandardClipBuilder"]
 
 
 class StandardClipBuilder(ClipBuilder):
-    """Builds `skeleton.mp4` and `build-manifest.json` in the output folder.
+    """Builds `skeleton.mp4` and `vidkit-manifest.json` in the output folder.
 
     >>> StandardClipBuilder.build.__name__
     'build'
@@ -42,5 +42,5 @@ class StandardClipBuilder(ClipBuilder):
         if any(f.severity == "error" for f in found):
             raise CheckFailed("the rendered file does not match its composition: " + "; ".join(f.message for f in found), file=str(video),
                               fix="check the encoder and the composition")
-        manifest = d.manifest.write(out / "build-manifest.json", video, facts)
+        manifest = d.manifest.write(out / "vidkit-manifest.json", video, facts)
         return BuildResult(video, manifest, facts, tuple(findings + found))

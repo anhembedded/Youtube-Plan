@@ -15,7 +15,7 @@ DATA_ALLOWLIST = {
     "niche.SingleObjectRequest": "immutable value", "project.BuildRequest": "immutable value", "project.BuildResult": "immutable value",
     "project.Dependencies": "immutable value", "qa.Finding": "immutable value",
     "core.VidkitError": "exception", "assets.AssetError": "exception", "assets.FontNotFound": "exception",
-    "assets.ImageTooLarge": "exception", "media.MediaError": "exception", "media.ToolNotFound": "exception", "qa.LintFailed": "exception", "qa.CheckFailed": "exception",
+    "assets.ImageTooLarge": "exception", "media.MediaError": "exception", "media.ToolNotFound": "exception", "qa.LintFailed": "exception", "qa.CheckFailed": "exception", "qa.QaError": "exception",
 }
 
 
