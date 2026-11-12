@@ -75,3 +75,8 @@ A change is done only when: it cites the `VK-nn` it serves; its tests exist at t
 2. **Independent means a separate read with its own context:** a fresh agent given only the SPEC, the SAD, these rules, the contracts already approved and the artifact under review, never the writer's reasoning. This is independent in context, not in model: state that limit in the log, and the owner's approval at EPIC-009L is the human check.
 3. **The reviewer checks, in this order:** the contract is complete (pre/post conditions, invariants, errors, units); every `VK-nn` it claims has a named test; dependency direction and ports follow §2; no hidden global state; the four test levels are planned or run; migration notes keep the behaviour that fixed a past bug.
 4. **The review leaves a log** (design: section 10 of the module design; code: Notes of the task) with findings sorted into blocking, needs fixing and minor. A blocking finding stops the task; it is fixed and re-reviewed.
+
+## 8. Vocabulary
+1. **Names follow the project Vocabulary** (`Docs/VOCABULARY/README.md` section 4): class, document and commit wording use the defined spelling; no second name for a defined term (document rules 15).
+2. **A new term, class family or concept is added to Vocabulary section 4 in the same change** that introduces it; a renamed term is changed everywhere; a retired term moves to the retired section.
+3. **Every design document and every `docs/` index links the Vocabulary** at its head; the `develop-vidkit` skill reads it first (`.agents/skills/develop-vidkit/SKILL.md`).
