@@ -1,16 +1,18 @@
 """The abstract camera motion of an image."""
 from __future__ import annotations
 
-from abc import ABC, abstractmethod
+from abc import abstractmethod
+
+from vidkit.core import Effect
 
 __all__ = ["Motion"]
 
 
-class Motion(ABC):
+class Motion(Effect):
     """Gives the zoom factor of an image at a time since its start.
 
     >>> sorted(Motion.__abstractmethods__)
-    ['scale_at']
+    ['fx_id', 'scale_at', 'title']
     """
 
     @abstractmethod

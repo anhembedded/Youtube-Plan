@@ -47,7 +47,7 @@ Cột Mốc ghi mốc đầu tiên cần yêu cầu đó (M1 đến M5, theo D-0
 ### 3.2. Hiệu ứng (`fx`)
 | ID | Yêu cầu | Nguồn | Cách kiểm | Mốc |
 | :--- | :--- | :--- | :--- | :--- |
-| VK-13 | Mỗi hiệu ứng `FX-01` đến `FX-10` là một class có tham số, docstring, ví dụ chạy được và ảnh vàng; tên class ghi `FX-nn` | CH-15 (danh mục hiệu ứng) | Test: đủ mười class, mỗi class có ảnh vàng | M1 · B |
+| VK-13 | Mỗi hiệu ứng là một class kế thừa `Effect` có mã `FX-nn` vĩnh viễn (D-078), một hàng ở bảng danh mục `docs/fx/README.md`, tham số, docstring, ví dụ chạy được và ảnh vàng; `FX-01` đến `FX-10` là phần kỹ thuật chung của danh mục hiệu ứng kênh hiện nay | CH-15 (danh mục hiệu ứng) | Test: đủ mười class, mỗi class có ảnh vàng | M1 · B |
 | VK-14 | Thêm hiệu ứng mới là thêm một class và đăng ký, không sửa lõi | MoviePy hiệu ứng là class (SRC-337); Manim plugin (SRC-335) | Test: ví dụ trong tài liệu thêm một hiệu ứng giả và dùng được | M1 · B |
 | VK-15 | Mỗi hiệu ứng khai báo mình có chuyển động hay không; **quy tắc kiểm định bật được** (`qa`, D-076): lint báo mọi đoạn đứng yên quá ngưỡng của hồ sơ (kênh hiện nay 2,5 đến 3 giây; trừ thẻ cuối đánh dấu có chủ ý) | CH-15 quy tắc chống đóng băng; `MO-10` | Test: dòng thời gian có ảnh tĩnh 4 giây bị báo | M1 · B |
 | VK-16 | **Quy tắc kiểm định bật được** (`qa`, D-076): khi hồ sơ bật, mỗi lớp ảnh phải có dòng nguồn trên màn hình, thiếu thì lỗi trước khi dựng (kênh hiện nay bật) | CH-9 mục 7; `PB-35` của video 07 | Test: lớp ảnh không có nguồn thì dừng, nêu cảnh | M1 · B |

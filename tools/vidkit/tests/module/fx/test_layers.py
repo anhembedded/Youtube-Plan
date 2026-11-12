@@ -31,10 +31,15 @@ class TestFx(unittest.TestCase):
         self.assertEqual((push.scale_at(0.0), round(push.scale_at(2.0), 6)), (1.0, 1.06))
         self.assertAlmostEqual(push.scale_at(0.5) - push.scale_at(0.25), 0.0075)
 
-    def test_push_rejects_speed_above_the_ch15_ceiling(self):
+    def test_push_has_no_ceiling_unless_the_caller_sets_one(self):
+        """D-076, FX-01: the tool accepts any speed; a channel that wants a ceiling (0.04 per second in CH-15) passes `max_dz`, and a push above it is
+        an error with a fix. A pull (negative dz) is a push in reverse."""
+        self.assertAlmostEqual(MicroPush(0.2).scale_at(1.0), 1.2)
+        self.assertAlmostEqual(MicroPush(-0.03).scale_at(2.0), 0.94)
         with self.assertRaises(VidkitError) as cm:
-            MicroPush(0.05)
+            MicroPush(0.05, max_dz=0.04)
         self.assertIn("fix:", str(cm.exception))
+        MicroPush(0.04, max_dz=0.04)
 
     def test_composition_change_reaches_every_real_layer(self):
         """VK-03: each real layer, drawn alone on two compositions, leaves its mark inside the band the theme gives it, scaled to the frame."""
