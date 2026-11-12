@@ -39,3 +39,23 @@ class TestLoudnessFilter(unittest.TestCase):
         for args in ((-80.0,), (5.0,), (-14.0, 1.0)):
             with self.assertRaises(ValueError):
                 Loudness(*args)
+
+
+class TestClipAndSpeed(unittest.TestCase):
+    def graph(self, cue):
+        cmd = FfmpegSoundMixer.command("ffmpeg", [cue], 5.0, Path("o.wav"))
+        return cmd[cmd.index("-filter_complex") + 1]
+
+    def test_a_clip_and_a_speed_become_atrim_and_atempo_before_the_gain_and_the_delay(self):
+        """VK-25: a cue with clip 1.0 to 2.5 s and speed 1.5 gets `atrim` with a zeroed clock and `atempo=1.5` ahead of its `volume` and `adelay`; a plain cue gets neither."""
+        graph = self.graph(SoundCue(Path("a.wav"), 1.0, -6.0, clip=(1.0, 2.5), speed=1.5))
+        self.assertIn("atrim=start=1:end=2.5,asetpts=PTS-STARTPTS,atempo=1.5,volume=-6dB,adelay=1000|1000", graph)
+        plain = self.graph(SoundCue(Path("a.wav"), 1.0, -6.0))
+        self.assertNotIn("atrim", plain)
+        self.assertNotIn("atempo", plain)
+
+    def test_a_speed_or_a_clip_the_filters_cannot_do_is_refused(self):
+        """VK-25: a speed outside 0.5 to 2.0 and a clip that ends before it starts are ValueErrors at construction."""
+        for kw in ({"speed": 0.4}, {"speed": 2.1}, {"clip": (2.0, 1.0)}, {"clip": (-1.0, 1.0)}):
+            with self.assertRaises(ValueError):
+                SoundCue(Path("a.wav"), 0.0, **kw)

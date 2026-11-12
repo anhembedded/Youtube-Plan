@@ -4,6 +4,8 @@ from __future__ import annotations
 from collections.abc import Sequence
 from pathlib import Path
 
+from vidkit.core import VidkitError
+
 from ..contracts.review import MediaMeter, VideoChecks
 from ..models.review import CheckRow, ReviewProfile, SubtitleLine
 from .cue_report import cue_problems
@@ -36,6 +38,8 @@ class MeterVideoChecks(VideoChecks):
         self._meter, self._p = meter, profile or ReviewProfile()
 
     def rows(self, path: Path, seconds: float, fps: float, cues: Sequence[SubtitleLine] | None = None) -> list[CheckRow]:
+        if not fps > 0:
+            raise VidkitError(f"the frame rate read from the file is {fps:g}", file=str(path), fix="check that the file has a video stream with a frame rate")
         mean, change = self._meter.luma(path)             # one pass over the frames serves the flash and the motion rows
         out = self._audio(path, seconds) + self._picture(path, fps, mean) + self._motion(fps, change)
         return out + (self._text(cues, seconds) if cues is not None else [])
@@ -47,6 +51,11 @@ class MeterVideoChecks(VideoChecks):
         onset = lead[0] if lead else 0.0
         inside = [s for s in silences if s[1] is not None and s[0] > 0.1 and s[1] < seconds - 0.1]
         on = levels.integrated
+        if on is None and not silences:                       # nothing could be heard or measured: no audio stream, so the silence rows prove nothing
+            return [_row("AU-1", f"Integrated loudness (LUFS) target {p.target_lufs:.0f} +/- {p.lufs_tolerance:.1f}", "no audio stream", False),
+                    _row("AU-2", f"True peak <= {p.max_true_peak:.1f} dBTP (R 128)", "no audio stream", False), _info("AU-3", "Loudness range (LU), info", "no audio stream"),
+                    _row("AU-5", f"First speech starts <= {p.first_speech:g} s (AX-1)", "no audio stream", False),
+                    _row("AU-4", f"No silence >= {p.silence_seconds:g} s inside the speech (list: start-end s)", "no audio stream", False)]
         return [
             _row("AU-1", f"Integrated loudness (LUFS) target {p.target_lufs:.0f} +/- {p.lufs_tolerance:.1f}", str(on), on is not None and abs(on - p.target_lufs) <= p.lufs_tolerance),
             _row("AU-2", f"True peak <= {p.max_true_peak:.1f} dBTP (R 128)", str(levels.peak), levels.peak is not None and levels.peak <= p.max_true_peak),

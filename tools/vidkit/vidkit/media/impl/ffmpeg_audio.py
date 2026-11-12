@@ -12,6 +12,8 @@ from ..models.errors import MediaError, ToolNotFound
 
 __all__ = ["FfmpegAudioDecoder", "FfmpegLevelMeter", "FfmpegPauseDetector"]
 
+SILENT_FLOOR_DB = -90.0     # `volumedetect` reports -91 dB for a file of zeros (the floor of 16-bit samples): at or below this there is no level
+
 
 def _run(executable: str, args: list[str], path: Path, what: str) -> subprocess.CompletedProcess:
     exe = shutil.which(executable)
@@ -24,7 +26,7 @@ def _run(executable: str, args: list[str], path: Path, what: str) -> subprocess.
 
 
 class FfmpegPauseDetector(PauseDetector):
-    """The `silencedetect` filter, and the length of the file from the last progress line of the same pass.
+    """The `silencedetect` filter, and the length of the file from the header the tool prints (the last progress line when the header has none).
 
     >>> FfmpegPauseDetector().executable
     'ffmpeg'
@@ -35,10 +37,10 @@ class FfmpegPauseDetector(PauseDetector):
 
     def pauses(self, path: Path, noise_db: float, min_seconds: float) -> Pauses:
         text = _run(self.executable, ["-i", Path(path).as_posix(), "-af", f"silencedetect=n={noise_db:g}dB:d={min_seconds:g}", "-f", "null", "-"], path, "find the pauses").stderr
-        times = re.findall(r"time=([0-9]+):([0-9]+):([0-9.]+)", text)
+        times = re.findall(r"Duration: ([0-9]+):([0-9]+):([0-9.]+)", text) or re.findall(r"time=([0-9]+):([0-9]+):([0-9.]+)", text)
         if not times:
             raise MediaError("ffmpeg did not report the length of the file", file=str(path), fix="check that the file is audio or video")
-        h, m, s = times[-1]
+        h, m, s = times[0] if "Duration:" in text else times[-1]
         total = int(h) * 3600 + int(m) * 60 + float(s)
         starts = [max(0.0, float(x)) for x in re.findall(r"silence_start: (-?[0-9.]+)", text)]
         ends = [float(x) for x in re.findall(r"silence_end: (-?[0-9.]+)", text)]
@@ -73,6 +75,8 @@ class FfmpegLevelMeter(LevelMeter):
     def mean_db(self, path: Path) -> float:
         text = _run(self.executable, ["-i", Path(path).as_posix(), "-af", "volumedetect", "-vn", "-f", "null", "-"], path, "measure the level").stderr
         found = re.search(r"mean_volume: (-?[0-9.]+) dB", text)
-        if not found:
-            raise MediaError("ffmpeg did not report a mean volume", file=str(path), fix="check that the file has an audio stream")
+        silent = "mean_volume: -inf" in text or (found is not None and float(found.group(1)) <= SILENT_FLOOR_DB)
+        if not found or silent:
+            raise MediaError("the file is silent: it has no level to measure" if silent else "ffmpeg did not report a mean volume (is there an audio stream?)", file=str(path),
+                             fix="use a file with sound" if silent else "check that the file has an audio stream")
         return float(found.group(1))

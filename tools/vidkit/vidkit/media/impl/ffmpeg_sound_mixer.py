@@ -34,11 +34,13 @@ class FfmpegSoundMixer(SoundMixer):
             cmd += ["-i", cue.path.as_posix()]
             ms = round(cue.start * 1000)
             loop = "aloop=loop=-1:size=2147483647," if cue.loop else ""
-            parts.append(f"[{k}:a]aformat=sample_rates={rate}:channel_layouts=stereo,{loop}volume={cue.gain_db:g}dB,adelay={ms}|{ms}[c{k}]")
+            cut = f"atrim=start={cue.clip[0]:g}:end={cue.clip[1]:g},asetpts=PTS-STARTPTS," if cue.clip else ""
+            tempo = f"atempo={cue.speed:g}," if cue.speed != 1.0 else ""
+            parts.append(f"[{k}:a]aformat=sample_rates={rate}:channel_layouts=stereo,{cut}{tempo}{loop}volume={cue.gain_db:g}dB,adelay={ms}|{ms}[c{k}]")
         labels = "[0:a]" + "".join(f"[c{k}]" for k in range(1, len(cues) + 1))
         parts.append(f"{labels}amix=inputs={len(cues) + 1}:normalize=0:duration=first" + ("[m]" if loudness is None else "[x]"))
         if loudness is not None:
-            parts.append(f"[x]loudnorm=I={loudness.lufs:g}:TP={loudness.true_peak_db:g}:LRA=11,aresample={rate}[m]")
+            parts.append(f"[x]loudnorm=I={loudness.lufs:g}:TP={loudness.true_peak_db:g}:LRA=11,aresample={rate}[m]")   # LRA 11 LU is the filter's own default target range
         return cmd + ["-filter_complex", ";".join(parts), "-map", "[m]", "-t", f"{seconds:g}", "-c:a", "pcm_s16le", out.as_posix()]
 
     def mix(self, cues: Sequence[SoundCue], seconds: float, out: Path, loudness: Loudness | None = None) -> Path:

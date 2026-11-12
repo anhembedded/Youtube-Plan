@@ -35,7 +35,7 @@ class TestCommand(unittest.TestCase):
         self.assertEqual((opt(final, "-crf"), opt(final, "-maxrate"), opt(final, "-bufsize"), opt(final, "-preset")), ("18", "3200k", "6400k", "slow"))
 
     def test_audio_adds_one_input_and_the_aac_stream_only_when_given(self):
-        """VK-21: no audio gives no audio input and no audio codec; with audio there is one extra input and AAC, and the output is cut at the video's length, never at the audio's (no `-shortest`)."""
+        """Encoder command (audio input): no audio gives no audio input and no audio codec; with audio there is one extra input and AAC, and the output is cut at the video's length, never at the audio's (no `-shortest`)."""
         silent, voiced = B.build("f", C, None, Path("o.mp4"), EncodeProfile.sample()), B.build("f", C, Path("v.wav"), Path("o.mp4"), EncodeProfile.sample())
         self.assertEqual((silent.count("-i"), "-c:a" in silent), (1, False))
         self.assertEqual((voiced.count("-i"), opt(voiced, "-c:a"), "-shortest" in voiced, opt(voiced, "-t")), (2, "aac", False, "2"))

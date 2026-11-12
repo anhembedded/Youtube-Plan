@@ -78,7 +78,7 @@ class TestContactSheets(unittest.TestCase):
         is grabbed once and in order."""
         grabber, times = FakeGrabber(), [float(i) for i in range(73)]
         with tempfile.TemporaryDirectory() as tmp:
-            pages = GridSheetMaker(grabber).make(PATH, times, Path(tmp))
+            pages = GridSheetMaker(grabber).make(PATH, times, Path(tmp)).pages
             sizes = []
             for p in pages:
                 with Image.open(p) as im:
@@ -92,7 +92,7 @@ class TestContactSheets(unittest.TestCase):
         """VK-27: tile j of a page is at column j % 4 and row j // 4 under a label strip: the grey level of the tile (the second x 3 in the fake) is found there,
         and the label strip is not the tile's colour."""
         with tempfile.TemporaryDirectory() as tmp:
-            with Image.open(GridSheetMaker(FakeGrabber(), tile=20, columns=3, per_sheet=6).make(PATH, [10.0, 20.0, 30.0, 40.0, 50.0], Path(tmp))[0]) as opened:
+            with Image.open(GridSheetMaker(FakeGrabber(), tile=20, columns=3, per_sheet=6).make(PATH, [10.0, 20.0, 30.0, 40.0, 50.0], Path(tmp)).pages[0]) as opened:
                 page = opened.copy()
         for j, second in enumerate([10, 20, 30, 40, 50]):
             x, y = (j % 3) * 20 + 10, (j // 3) * (40 + 18) + 18 + 20
@@ -104,3 +104,44 @@ class TestContactSheets(unittest.TestCase):
         for kw in ({"tile": 0}, {"columns": 0}, {"per_sheet": 0}):
             with self.assertRaises(ValueError):
                 GridSheetMaker(FakeGrabber(), **kw)
+
+    def test_regression_a_second_without_a_frame_is_skipped_and_listed_not_fatal(self):
+        """VK-27: a video whose audio is longer than its picture has seconds with no frame (review of EPIC-009S and T, 2026-11-12: the whole review aborted); the sheet is
+        made from the frames there are and the missing seconds are listed."""
+        grabber = FakeGrabber(fail_at={3.0, 4.0})
+        with tempfile.TemporaryDirectory() as tmp:
+            result = GridSheetMaker(grabber, per_sheet=4).make(PATH, [float(i) for i in range(5)], Path(tmp))
+        self.assertEqual((len(result.pages), result.skipped), (1, (3.0, 4.0)))
+
+
+class TestReviewFindings(unittest.TestCase):
+    """Gaps found by the independent review of tasks S and T (D-070, 2026-11-12)."""
+
+    def test_a_silence_that_ends_just_before_the_end_is_the_end_card_and_one_that_ends_earlier_is_inside_the_speech(self):
+        """VK-26 (AU-4): a silence ending at 9.95 s of a 10 s video is the closing silence (PASS); one ending at 9.8 s is inside the speech (REVIEW)."""
+        self.assertEqual(rows(FakeMeter(silence=[(8.9, 9.95)]))["AU-4"].verdict, "PASS")
+        self.assertEqual(rows(FakeMeter(silence=[(8.9, 9.8)]))["AU-4"].verdict, "REVIEW")
+
+    def test_swings_in_the_same_direction_are_not_a_flash(self):
+        """VK-26 (VI-3): luma that jumps up again and again (a fast fade-in staircase) has many swings but none opposite to another, so it is not flagged; the same count of
+        alternating swings is."""
+        rising = [0, 40, 80, 120, 160, 200, 240] * 1
+        flashing = [0, 100, 0, 100, 0, 100, 0]
+        self.assertEqual(rows(FakeMeter(luma=(rising, [1.0] * 7)), fps=7.0, profile=ReviewProfile(flash_flips=3))["VI-3"].verdict, "PASS")
+        self.assertEqual(rows(FakeMeter(luma=(flashing, [1.0] * 7)), fps=7.0, profile=ReviewProfile(flash_flips=3))["VI-3"].verdict, "FLAG")
+
+    def test_a_frame_rate_that_is_not_positive_is_an_error_naming_the_file(self):
+        """VK-26: fps 0 or NaN from a stream with no rate is a VidkitError that names the file (it was a ZeroDivisionError)."""
+        from vidkit.core import VidkitError
+        for fps in (0.0, -1.0, float("nan")):
+            with self.assertRaises(VidkitError) as cm:
+                MeterVideoChecks(FakeMeter()).rows(PATH, 10.0, fps)
+            self.assertIn("v.mp4", str(cm.exception))
+
+    def test_a_video_with_no_audio_flags_every_audio_row_and_never_passes_the_silence_rows(self):
+        """VK-26 (AU-1 to AU-5): no loudness and no silence found means no audio stream: all audio rows are FLAG with the value `no audio stream` (the silence rows
+        used to PASS)."""
+        got = rows(FakeMeter(Levels(None, None, None)))
+        self.assertEqual({got[i].verdict for i in ("AU-1", "AU-2", "AU-4", "AU-5")}, {"FLAG"})
+        self.assertEqual(got["AU-4"].value, "no audio stream")
+        self.assertEqual(got["AU-3"].verdict, "INFO")

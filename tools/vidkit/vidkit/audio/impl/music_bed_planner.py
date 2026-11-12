@@ -1,6 +1,7 @@
 """Plans the level of a music bed under the voice."""
 from __future__ import annotations
 
+import math
 from pathlib import Path
 
 from vidkit.core import SoundCue
@@ -26,6 +27,8 @@ class BelowVoiceBedPlanner(BedPlanner):
         self._lowest, self._highest = lowest, highest
 
     def cue(self, path: Path, voice_mean_db: float, file_mean_db: float, below_db: float = 28.0) -> SoundCue:
+        if not all(math.isfinite(v) for v in (voice_mean_db, file_mean_db, below_db)):
+            raise AudioError("a level of the bed is not a number", file=str(path), fix="measure the voice and the bed file again")
         if not self._lowest <= below_db <= self._highest:
             raise AudioError(f"the bed would sit {below_db:g} dB under the voice, outside {self._lowest:g} to {self._highest:g} dB", file=str(path),
                              fix=f"choose a level from {self._lowest:g} to {self._highest:g} dB below the voice")

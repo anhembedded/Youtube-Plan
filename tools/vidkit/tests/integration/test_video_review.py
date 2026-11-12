@@ -64,17 +64,18 @@ class TestFfmpegMeter(unittest.TestCase):
         self.assertIn("x.mp4", str(cm.exception))
 
     def test_frames_are_grabbed_at_the_width_asked_for_and_one_sheet_holds_them(self):
-        """VK-27: the grabber returns the frame scaled to 90 px wide (height in proportion), a second beyond the end is a MediaError naming the file, and a sheet of
-        the 6 seconds is one page of 4 columns."""
+        """VK-27: the grabber returns the frame scaled to 90 px wide (height in proportion), a second beyond the end gives None, a missing file is a MediaError naming it, and a sheet of
+        the 6 seconds plus one second past the end is one page of 4 columns with that second listed as skipped."""
         grabber = FfmpegFrameGrabber()
         self.assertEqual(grabber.grab(self.clip, 1.0, 90).size, (90, 160))
+        self.assertIsNone(grabber.grab(self.clip, 99.0, 90))
         with self.assertRaises(MediaError) as cm:
-            grabber.grab(self.clip, 99.0, 90)
-        self.assertIn("clip.mp4", str(cm.exception))
+            grabber.grab(Path("missing.mp4"), 1.0, 90)
+        self.assertIn("missing.mp4", str(cm.exception))
         with tempfile.TemporaryDirectory() as tmp:
-            pages = GridSheetMaker(grabber, tile=90).make(self.clip, [float(i) for i in range(6)], Path(tmp))
-            with Image.open(pages[0]) as page:
-                self.assertEqual((len(pages), page.size[0]), (1, 360))
+            result = GridSheetMaker(grabber, tile=90).make(self.clip, [float(i) for i in range(6)] + [99.0], Path(tmp))
+            with Image.open(result.pages[0]) as page:
+                self.assertEqual((len(result.pages), page.size[0], result.skipped), (1, 360, (99.0,)))
 
 
 class TestAgainstTheOldProbe(unittest.TestCase):

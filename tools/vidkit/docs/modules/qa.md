@@ -139,4 +139,4 @@ classDiagram
 
 **Đã so với `probe.py` (VK-26):** trên video 07 dựng lại và trên một clip tổng hợp có đoạn đen, đoạn đứng hình và đoạn lặng, mọi mã ID hai bên đều cùng kết luận (test tích hợp chạy cả hai). Khác biệt duy nhất là cách in danh sách rỗng (`none`, không phải `[]`) và số khoảng thời gian.
 
-**Giới hạn:** không có hàng `TE-n` (khổ, mã hóa, màu, dung lượng): `ProbeFactsChecker` kiểm khổ, fps, độ dài và số luồng, còn mã hóa, thẻ màu và `moov` chưa chuyển; tờ ghép chưa thêm khung sau mỗi điểm cắt và chưa có bảng phân cảnh theo từng cue (`probe.py` có cả hai); sàn sáng ở chuyển cảnh vẫn là kiểm tĩnh.
+**Giới hạn:** không có hàng `TE-n` (khổ, mã hóa, màu, dung lượng): `ProbeFactsChecker` kiểm khổ, fps, độ dài và số luồng, còn mã hóa, thẻ màu và `moov` chưa chuyển; cắt và đổi tốc độ cho từng cue (VK-25) nằm ở `SoundCue` của `core` và bộ trộn của `media`; tờ ghép chưa thêm khung sau mỗi điểm cắt, khung đầu 10 giây chỉ lấy mỗi giây khi `--step 1` và chưa có bảng phân cảnh theo từng cue (`probe.py` có cả hai); sàn sáng ở chuyển cảnh vẫn là kiểm tĩnh.

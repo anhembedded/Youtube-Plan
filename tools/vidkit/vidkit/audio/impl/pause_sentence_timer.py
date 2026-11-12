@@ -28,7 +28,7 @@ class PauseSentenceTimer(SentenceTimer):
         if n < 2:
             raise AudioError("fewer than two sentences: nothing to match to the pauses", fix="give the script at least two sentences")
         gaps = [(g.start, g.end) for g in pauses.gaps]
-        lead = gaps[0][1] if gaps and gaps[0][0] < 0.05 else 0.0
+        lead = gaps[0][1] if gaps and gaps[0][0] < 0.05 else 0.0         # 0.05 s: a silence this close to 0 is the start of the file (the old tool)
         tail = gaps[-1][0] if gaps and gaps[-1][1] >= total - 0.05 else total
         inner = [g for g in gaps if g[0] > lead + 0.05 and g[1] < tail - 0.05]
         if len(inner) < n - 1:

@@ -129,7 +129,7 @@ class TestSoundMixer(unittest.TestCase):
 
 class TestSoundMixerLoudness(unittest.TestCase):
     def test_track_is_set_to_the_target_loudness_and_peak(self):
-        """Loudness: a quiet 10 s speech-like tone (about -35 LUFS) mixed with a `Loudness(-14, -1.5)` reads -14 LUFS (within 1.5) and no true peak above -1.5 dBTP,
+        """VK-23 (loudness): a quiet 10 s speech-like tone (about -35 LUFS) mixed with a `Loudness(-14, -1.5)` reads -14 LUFS (within 1.5) and no true peak above -1.5 dBTP,
         measured with ffmpeg `ebur128`; the same mix without it stays quiet (the target is what moved it)."""
         import math
         import re

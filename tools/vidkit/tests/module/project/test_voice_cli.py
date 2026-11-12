@@ -1,0 +1,85 @@
+import contextlib
+import io
+import json
+import os
+import tempfile
+import unittest
+from pathlib import Path
+
+from tests.fakes.voices import seconds_of, write_voice
+from vidkit.audio import SrtReader
+from vidkit.project import main
+
+SCRIPT = "## 2. Scenes\n| SC-1 | 0 | First line is here. Second line is here. |\n| SC-2 | 1 | Third line is here. Last line is here. |\n"
+
+
+def make_project(tmp: Path) -> Path:
+    """A project whose voice is a synthetic WAV of four tones (a real file, so ffmpeg reads it)."""
+    video = tmp / "video"
+    folder = video / "produce" / "VP-001_en"
+    folder.mkdir(parents=True)
+    (video / "script.md").write_text(SCRIPT, encoding="utf-8")
+    write_voice(video / "voice.wav", [(1.0, 9000), (1.2, 12000), (1.1, 15000), (1.1, 20000)])
+    (video / "images").mkdir()
+    (video / "sounds").mkdir()
+    (folder / "project.json").write_text(json.dumps({"schema": 1, "id": "VP-001", "name": "v", "niche": "N", "lang": "en", "composition": {"width": 90, "height": 160, "fps": 10},
+        "inputs": {"script": "../../script.md", "voice": "../../voice.wav", "subtitles": "../../v.srt", "images": "../../images", "sounds": "../../sounds"}, "output": "build"}), encoding="utf-8")
+    return folder
+
+
+def run(*argv):
+    out, err = io.StringIO(), io.StringIO()
+    with contextlib.redirect_stdout(out), contextlib.redirect_stderr(err):
+        code = main(list(argv))
+    return code, out.getvalue(), err.getvalue()
+
+
+class TestVoiceCommands(unittest.TestCase):
+    def test_subtitles_are_made_when_missing_left_alone_when_fresh_and_made_again_when_the_voice_is_newer(self):
+        """VK-24: `video-subtitles` writes the SRT when there is none, says nothing to do when it is newer than the voice and script, and makes it again (with a different
+        time) once the voice file is newer; `--force` makes it anyway."""
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp = Path(tmp)
+            folder = make_project(tmp)
+            srt = tmp / "video" / "v.srt"
+            code, out, _ = run("video-subtitles", str(folder), "--repo", str(tmp))
+            self.assertEqual((code, srt.is_file(), "wrote" in out), (0, True, True))
+            first = [c.start for c in SrtReader().read(srt)]
+            self.assertIn("nothing to do", run("video-subtitles", str(folder), "--repo", str(tmp))[1])
+            voice = tmp / "video" / "voice.wav"
+            write_voice(voice, [(1.0, 9000), (1.2, 12000), (1.1, 15000), (1.1, 20000)], lead=0.6)       # a new voice, a little later
+            os.utime(voice, (srt.stat().st_atime + 9, srt.stat().st_mtime + 9))
+            code, out, _ = run("video-subtitles", str(folder), "--repo", str(tmp))
+            self.assertEqual((code, "wrote" in out), (0, True))
+            self.assertAlmostEqual(SrtReader().read(srt)[0].start - first[0], 0.4, delta=0.06)
+            self.assertIn("wrote", run("video-subtitles", str(folder), "--repo", str(tmp), "--force", "--out", str(tmp / "o.srt"))[1])
+            self.assertTrue((tmp / "o.srt").is_file())
+
+    def test_a_sentence_noted_for_a_listen_stops_the_write_until_accept(self):
+        """VK-24: a voice whose first sentence is much longer than its words suggest prints a NOTE and exits 1 without writing; `--accept` writes it."""
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp = Path(tmp)
+            folder = make_project(tmp)
+            write_voice(tmp / "video" / "voice.wav", [(0.3, 9000), (3.0, 12000), (0.3, 15000), (3.0, 20000)])
+            code, out, err = run("video-subtitles", str(folder), "--repo", str(tmp))
+            self.assertEqual(code, 1)
+            self.assertIn("NOTE", out)
+            self.assertFalse((tmp / "video" / "v.srt").exists())
+            self.assertEqual(run("video-subtitles", str(folder), "--repo", str(tmp), "--accept")[0], 0)
+            self.assertTrue((tmp / "video" / "v.srt").exists())
+
+    def test_retime_writes_the_voice_with_the_pauses_asked_for_and_dropped_sentences_and_refuses_bad_values(self):
+        """VK-21: `video-retime --drop 2 --sentence-gap 0.1` writes a shorter WAV than the input would give with the defaults; a negative pause and a drop of every
+        sentence are errors (exit 1), and the voice file is unchanged."""
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp = Path(tmp)
+            folder = make_project(tmp)
+            voice = tmp / "video" / "voice.wav"
+            before = voice.read_bytes()
+            plain, short = tmp / "a.wav", tmp / "b.wav"
+            self.assertEqual(run("video-retime", str(folder), "--repo", str(tmp), "--out", str(plain))[0], 0)
+            self.assertEqual(run("video-retime", str(folder), "--repo", str(tmp), "--out", str(short), "--drop", "2", "--sentence-gap", "0.1")[0], 0)
+            self.assertLess(seconds_of(short), seconds_of(plain) - 1.2)
+            self.assertEqual(run("video-retime", str(folder), "--repo", str(tmp), "--out", str(tmp / "c.wav"), "--sentence-gap", "-1")[0], 1)
+            self.assertEqual(run("video-retime", str(folder), "--repo", str(tmp), "--out", str(tmp / "d.wav"), "--drop", "1,2,3,4")[0], 1)
+            self.assertEqual(voice.read_bytes(), before)

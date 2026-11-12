@@ -7,7 +7,7 @@ from pathlib import Path
 
 from PIL import Image
 
-from ..models.review import CheckRow, Levels, ReviewProfile, SubtitleLine
+from ..models.review import CheckRow, Levels, Sheets, SubtitleLine
 
 __all__ = ["FrameGrabber", "MediaMeter", "SheetMaker", "VideoChecks"]
 
@@ -48,8 +48,9 @@ class FrameGrabber(ABC):
     """
 
     @abstractmethod
-    def grab(self, path: Path, second: float, width: int) -> Image.Image:
-        """The frame at `second`, scaled to `width` pixels wide with its height in proportion; `MediaError` naming the file and the second when there is none."""
+    def grab(self, path: Path, second: float, width: int) -> Image.Image | None:
+        """The frame at `second`, scaled to `width` pixels wide with its height in proportion; `None` when the picture has no frame there (a video stream shorter than the
+        file); an error naming the file when the tool fails."""
 
 
 class VideoChecks(ABC):
@@ -72,5 +73,5 @@ class SheetMaker(ABC):
     """
 
     @abstractmethod
-    def make(self, path: Path, times: Sequence[float], out: Path) -> list[Path]:
-        """Write the sheets (`sheet_01.png`, ...) into `out` and return their paths in order; every time asked for is on exactly one sheet."""
+    def make(self, path: Path, times: Sequence[float], out: Path) -> Sheets:
+        """Write the sheets (`sheet_01.png`, ...) into `out`; every time that has a frame is on exactly one sheet, a time without a frame is listed as skipped."""

@@ -69,6 +69,8 @@ KNOWN_DEFECTS = {
     "still picture under subtitles never reported by the stillness lint (review 2026-11-12)": ("test_regression_a_still_picture_under_subtitles_is_still_reported", None),
     "SRT milliseconds read as a count, not a fraction (review 2026-11-12)": ("test_regression_srt_milliseconds_are_a_fraction_not_a_count", None),
     "escaped pipe and glued tag cut the voice-over of a scene (review 2026-11-12)": ("test_regression_an_escaped_pipe_and_a_glued_tag_keep_the_voice_over_whole", None),
+    "second without a frame aborted the whole video review (review 2026-11-12)": ("test_regression_a_second_without_a_frame_is_skipped_and_listed_not_fatal", None),
+    "lower-case no. taken for the abbreviation No. and two sentences joined (review 2026-11-12)": ("test_regression_lower_case_no_is_a_word_not_an_abbreviation", None),
     "spotlight offset": ("test_regression_spotlight_stays_on_its_box_while_the_camera_moves", None),
     "near-black frames": ("test_regression_a_soft_open_join_never_shows_a_near_black_frame", None),
     "silent chunk after cutting": (None, "EPIC-009S"),

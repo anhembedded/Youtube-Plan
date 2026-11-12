@@ -14,7 +14,7 @@ class TestSentences(unittest.TestCase):
     def test_abbreviations_and_initials_do_not_end_a_sentence_and_the_list_is_a_parameter(self):
         """VK-24 (D-076): `Dr.`, `ca.` and a single initial such as `A.` stay inside the sentence; a language with its own abbreviations passes them."""
         self.assertEqual(SPLIT.split("Dr. Who met A. Lincoln ca. 1860. Then left."), ["Dr. Who met A. Lincoln ca. 1860.", "Then left."])
-        self.assertEqual(AbbreviationSentenceSplitter(("tp.",)).split("Tp. Hue dep. Rat dep."), ["Tp. Hue dep.", "Rat dep."])
+        self.assertEqual(AbbreviationSentenceSplitter(("Tp.",)).split("Tp. Hue dep. Rat dep."), ["Tp. Hue dep.", "Rat dep."])
         self.assertEqual(AbbreviationSentenceSplitter(()).split("Dr. Who."), ["Dr.", "Who."])
 
     def test_a_closing_quote_after_the_stop_ends_the_sentence_and_no_word_is_lost(self):
@@ -80,7 +80,7 @@ class TestPauseTimer(unittest.TestCase):
 
 class TestPausePlan(unittest.TestCase):
     def test_a_negative_pause_is_refused(self):
-        """VK-21: a pause below zero cannot be built."""
+        """A pause plan with a pause below zero cannot be built (the plan of VK-21 is checked at construction)."""
         with self.assertRaises(ValueError):
             PausePlan(sentence_gap=-0.1)
         self.assertEqual(PausePlan(drop=frozenset({2})).drop, frozenset({2}))
@@ -111,3 +111,37 @@ class TestMusicBed(unittest.TestCase):
         self.assertEqual(BelowVoiceBedPlanner(10.0, 12.0).cue(Path("b.mp3"), -19.0, -17.0, 11.0).gain_db, -13.0)
         with self.assertRaises(ValueError):
             BelowVoiceBedPlanner(30.0, 26.0)
+
+
+class TestReviewFindings(unittest.TestCase):
+    """Defects and gaps found by the independent review of tasks S and T (D-070, 2026-11-12)."""
+
+    def test_regression_lower_case_no_is_a_word_not_an_abbreviation(self):
+        """Review of S and T (2026-11-12): `The answer is no. Nobody came.` is two sentences (the lower-case `no.` was taken for `No.` and the two were joined); `No.` with
+        a capital still is an abbreviation, as in the old tool."""
+        self.assertEqual(SPLIT.split("The answer is no. Nobody came."), ["The answer is no.", "Nobody came."])
+        self.assertEqual(SPLIT.split("See No. 5 now. Then go."), ["See No. 5 now.", "Then go."])
+        self.assertEqual(SPLIT.split("It was ca. 500. Then it ended."), ["It was ca. 500.", "Then it ended."])
+
+    def test_a_longer_pause_wins_between_two_that_are_equally_near(self):
+        """VK-24: two candidate pauses at the same distance from where the words say the sentence ends: the longer one is chosen (the reward for long pauses)."""
+        pauses = Pauses((Pause(0.0, 0.2), Pause(2.5, 2.6), Pause(3.5, 4.1), Pause(9.0, 10.0)), 10.0)
+        spans = PauseSentenceTimer().time(["a" * 30, "b" * 30], pauses)
+        self.assertEqual(spans[0][1], 3.5)
+
+    def test_short_captions_are_merged_into_a_neighbour_when_the_two_fit_the_limit(self):
+        """VK-24 (TX-3): a last caption that would show under 0.8 s is merged with the caption before it when the two are at most 68 characters; they are not merged when
+        a lower cap forbids it (the cap is a parameter and the rebalanced pair is used instead or the merge refused)."""
+        text = "Look closely at the handle, now see."
+        self.assertEqual(len(CharShareCaptionSplitter().split(text, 0.0, 2.0)), 1)
+        rebalanced = CharShareCaptionSplitter(merge_max=10).split(text, 0.0, 2.0)
+        self.assertEqual(len(rebalanced), 2)
+        self.assertGreaterEqual(min(c.end - c.start for c in rebalanced), 0.8)
+        self.assertEqual(" ".join(c.text for c in rebalanced), text)
+
+    def test_nan_levels_of_the_bed_are_refused(self):
+        """VK-23: a level that is not a number is an AudioError, not a silent NaN gain."""
+        from pathlib import Path
+        from vidkit.audio import BelowVoiceBedPlanner
+        with self.assertRaises(AudioError):
+            BelowVoiceBedPlanner().cue(Path("b.mp3"), float("nan"), -17.0)

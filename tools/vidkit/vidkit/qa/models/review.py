@@ -2,8 +2,9 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from pathlib import Path
 
-__all__ = ["CheckRow", "Levels", "ReviewProfile", "SubtitleLine"]
+__all__ = ["CheckRow", "Levels", "ReviewProfile", "Sheets", "SubtitleLine"]
 
 
 @dataclass(frozen=True)
@@ -77,3 +78,14 @@ class CheckRow:
     value: str
     verdict: str
     detail: tuple[float, ...] = field(default=(), compare=False)
+
+
+@dataclass(frozen=True)
+class Sheets:
+    """What a sheet maker wrote: the pages in order and the seconds that had no frame (a stream that ends before the file does), so a reader knows what is missing.
+
+    >>> Sheets((Path("sheet_01.png"),), (99.0,)).skipped
+    (99.0,)
+    """
+    pages: tuple[Path, ...]
+    skipped: tuple[float, ...] = ()

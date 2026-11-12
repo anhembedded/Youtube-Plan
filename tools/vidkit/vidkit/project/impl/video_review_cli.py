@@ -60,7 +60,9 @@ def run_video_review(args: argparse.Namespace) -> int:
         print(f"# Review of {args.video.name}\n\n- duration: {facts.duration:.2f} s, {facts.width}x{facts.height} at {facts.fps:g} fps\n\n{table(rows)}")
         if not args.no_sheets:
             sheets = GridSheetMaker(FfmpegFrameGrabber()).make(args.video, sample_times(facts.duration, args.step), args.out)
-            print("\nContact sheets (look at every one): " + ", ".join(str(s) for s in sheets))
+            print("\nContact sheets (look at every one): " + ", ".join(str(s) for s in sheets.pages))
+            if sheets.skipped:
+                print("No frame at these seconds (the picture ends before the file does): " + ", ".join(f"{t:g}" for t in sheets.skipped))
         print("\nFLAG = outside the threshold; REVIEW = needs a human look; INFO = reported only.")
         return 1 if any(r.verdict == "FLAG" for r in rows) else 0
     except (VidkitError, OSError) as e:

@@ -49,6 +49,7 @@ class TestFfmpegAudio(unittest.TestCase):
             with wave.open(str(out), "rb") as w:
                 self.assertEqual((w.getnchannels(), w.getsampwidth(), w.getframerate()), (1, 2, 44100))
             self.assertAlmostEqual(seconds_of(out), 2.0, delta=0.1)
+            self.assertGreaterEqual(FfmpegPauseDetector().pauses(mp3, -35.0, 0.18).total, 2.03)    # the length of the header (2.04 s), not the progress line (1.98 s)
             quiet = Path(tmp) / "q.wav"
             write_voice(quiet, [(2.0, 8000)], gap=0.0, lead=0.0, tail=0.0)
             self.assertAlmostEqual(FfmpegLevelMeter().mean_db(wav) - FfmpegLevelMeter().mean_db(quiet), 6.0, delta=0.3)
@@ -106,3 +107,37 @@ class TestMusicBedMix(unittest.TestCase):
             self.assertGreater(bed_part, 1.0)                                # the bed is still playing at 5 s: it looped
             import math
             self.assertAlmostEqual(20 * math.log10(voice_part / bed_part), 28.0, delta=1.5)
+
+
+class TestSilentFile(unittest.TestCase):
+    def test_a_silent_file_is_named_silent_not_blamed_on_a_missing_stream(self):
+        """VK-23: the mean level of a file of zeros is minus infinity; the error says the file is silent and names it (it said to check for an audio stream)."""
+        with tempfile.TemporaryDirectory() as tmp:
+            quiet = Path(tmp) / "zero.wav"
+            write_voice(quiet, [(1.0, 0)], gap=0.0, lead=0.0, tail=0.0)
+            with self.assertRaises(MediaError) as cm:
+                FfmpegLevelMeter().mean_db(quiet)
+        self.assertIn("silent", str(cm.exception))
+        self.assertIn("zero.wav", str(cm.exception))
+
+
+class TestClipAndSpeedMix(unittest.TestCase):
+    def test_a_clip_plays_only_its_part_and_a_speed_changes_its_length_and_a_gain_its_level(self):
+        """VK-25: from a 4 s tone, the clip 1 to 3 s plays 2 s; at speed 2.0 it plays 1 s; a cue 6 dB quieter has half the level of the same cue at 0 dB (within 0.02); the mixed track is
+        silent after the clip ends."""
+        from vidkit.core import SoundCue
+        from vidkit.media import FfmpegSoundMixer
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp = Path(tmp)
+            tone = tmp / "tone.wav"
+            write_voice(tone, [(4.0, 16000)], gap=0.0, lead=0.0, tail=0.0)
+            mixer = FfmpegSoundMixer()
+            mixer.mix([SoundCue(tone, 0.0, 0.0, clip=(1.0, 3.0))], 5.0, tmp / "clip.wav")
+            self.assertGreater(rms(tmp / "clip.wav", 0.2, 1.8), 5000)
+            self.assertLess(rms(tmp / "clip.wav", 2.3, 4.0), 50)
+            mixer.mix([SoundCue(tone, 0.0, 0.0, clip=(1.0, 3.0), speed=2.0)], 5.0, tmp / "fast.wav")
+            self.assertGreater(rms(tmp / "fast.wav", 0.1, 0.9), 5000)
+            self.assertLess(rms(tmp / "fast.wav", 1.3, 4.0), 50)
+            mixer.mix([SoundCue(tone, 0.0, 0.0)], 5.0, tmp / "plain.wav")
+            mixer.mix([SoundCue(tone, 0.0, -6.0)], 5.0, tmp / "quiet.wav")
+            self.assertAlmostEqual(rms(tmp / "quiet.wav", 0.5, 3.5) / rms(tmp / "plain.wav", 0.5, 3.5), 0.5, delta=0.02)

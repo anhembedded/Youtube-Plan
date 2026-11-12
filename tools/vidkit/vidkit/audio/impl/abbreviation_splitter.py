@@ -7,22 +7,22 @@ from ..contracts.voice import SentenceSplitter
 
 __all__ = ["AbbreviationSentenceSplitter"]
 
-ENGLISH_ABBREVIATIONS = ("mr.", "mrs.", "ms.", "dr.", "st.", "no.", "ca.", "vs.", "c.")     # the list of the old `render_lib.sentences`; a niche passes its own
+ENGLISH_ABBREVIATIONS = ("Mr.", "Mrs.", "Ms.", "Dr.", "St.", "No.", "ca.", "vs.", "c.")     # the list of the old `render_lib.sentences`, case as written there (`no.` is a word); a niche passes its own
 
 
 class AbbreviationSentenceSplitter(SentenceSplitter):
     """A sentence ends at a word that ends with `.`, `?` or `!` when the next word starts with a capital letter, a digit or a quote; a word that ends with one of those
-    followed by a closing quote always ends it. An abbreviation (the list given, or a single capital letter and a dot) does not end it. Curly quotes are straightened.
+    followed by a closing quote always ends it. An abbreviation (the list given, matched with the case it is written in, or a single capital letter and a dot) does not end it. Curly quotes are straightened.
 
     >>> AbbreviationSentenceSplitter().split("Dr. Who came. Did he? Yes.")
     ['Dr. Who came.', 'Did he?', 'Yes.']
     """
 
     def __init__(self, abbreviations: Iterable[str] = ENGLISH_ABBREVIATIONS) -> None:
-        self._abbreviations = frozenset(a.lower() for a in abbreviations)
+        self._abbreviations = frozenset(abbreviations)
 
     def _abbreviation(self, word: str) -> bool:
-        return word.lower() in self._abbreviations or (len(word) == 2 and word[0].isupper() and word[1] == ".")
+        return word in self._abbreviations or (len(word) == 2 and word[0].isupper() and word[1] == ".")
 
     def _ends(self, word: str, following: str | None) -> bool:
         if following is None:

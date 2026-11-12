@@ -73,10 +73,10 @@ class TestRetimer(unittest.TestCase):
         """VK-21: four sentences of 1.0, 1.0, 1.0 and 0.8 s with a lead of 0.15, 0.45 s inside a scene, 0.85 between scenes and 1.1 before the last scene and 0.4 at
         the end make 0.15 + 3.8 s of tones (plus the 0.09 s of padding of each piece) + 0.45 + 0.85 + 1.1 + 0.4 seconds; the input file is unchanged."""
         with tempfile.TemporaryDirectory() as tmp:
-            before = (Path(tmp) / "v.wav")
+            import hashlib
+            before = hashlib.sha256((write_voice(Path(tmp) / "v.wav", LENGTHS) and Path(tmp) / "v.wav").read_bytes()).hexdigest()
             path, out, _ = self.retime(Path(tmp), PausePlan())
-            data = path.read_bytes()
-            self.assertEqual(data, before.read_bytes())
+            self.assertEqual(hashlib.sha256(path.read_bytes()).hexdigest(), before)
             # each piece is its sentence plus 0.04 s before and 0.05 s after (the pause is 0.4 s, the middle is further away)
             expected = 0.15 + (3.8 + 4 * 0.09) + 0.45 + 0.85 + 1.1 + 0.4
             self.assertAlmostEqual(seconds_of(out), expected, delta=0.01)
@@ -127,3 +127,65 @@ class TestRetimer(unittest.TestCase):
                     return Path(out)
             with self.assertRaises(AudioError):
                 WavVoiceRetimer(timeline(detector), Stereo()).retime(SCENES, path, PausePlan(), Path(tmp) / "o.wav")
+
+
+class TestReviewFindings(unittest.TestCase):
+    """Gaps found by the independent review of tasks S and T (D-070, 2026-11-12)."""
+
+    def test_pieces_never_overlap_when_the_pauses_are_shorter_than_the_pads(self):
+        """VK-22: with 0.05 s pauses (less than the 0.04 + 0.05 s of padding) the cuts fall in the middle of each pause: no sample is in two pieces, so the new file is
+        exactly the pieces, the gaps and the lead and end."""
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp = Path(tmp)
+            spans = write_voice(tmp / "v.wav", [(1.0, 9000), (1.0, 12000), (1.0, 15000), (1.0, 20000)], gap=0.05, lead=0.2, tail=0.3)
+            gaps = [(0.0, spans[0][0])] + [(spans[i][1], spans[i + 1][0]) for i in range(3)] + [(spans[3][1], seconds_of(tmp / "v.wav"))]
+            plan = PausePlan(sentence_gap=0.0, scene_gap=0.0, before_last=0.0, lead=0.0, end=0.0)
+            out = WavVoiceRetimer(timeline(FakePauseDetector(gaps, seconds_of(tmp / "v.wav"))), CopyDecoder()).retime(SCENES, tmp / "v.wav", plan, tmp / "o.wav")
+            # the first piece starts 0.04 s before its sentence, the last ends 0.05 s after: all in between is shared once
+            expected = (spans[3][1] + 0.05) - (spans[0][0] - 0.04)
+            self.assertAlmostEqual(seconds_of(out), expected, delta=0.001)
+
+    def test_each_piece_fades_in_and_out_so_a_join_does_not_click(self):
+        """VK-22: a voice of constant level (a hard cut of it would start and end at full level) cut with no padding starts its first piece near zero, is at full level after
+        the 12 ms fade-in, and ends near zero."""
+        import struct
+        import wave
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp = Path(tmp)
+            frames, t, gaps = [bytes(2 * round(0.2 * RATE))], 0.2, [(0.0, 0.2)]
+            for k in range(2):
+                frames.append(struct.pack("<h", 10000) * RATE)
+                t += 1.0
+                gaps.append((t, t + 0.4))
+                frames.append(bytes(2 * round(0.4 * RATE)))
+                t += 0.4
+            with wave.open(str(tmp / "c.wav"), "wb") as w:
+                w.setnchannels(1), w.setsampwidth(2), w.setframerate(RATE)
+                w.writeframes(b"".join(frames))
+            gaps[-1] = (gaps[-1][0], t)
+            detector = FakePauseDetector(gaps, t)
+            retimer = WavVoiceRetimer(timeline(detector), CopyDecoder(), pad_before=0.0, pad_after=0.0)
+            out = retimer.retime([("SC-1", "One here. Two here.")], tmp / "c.wav", PausePlan(lead=0.0, end=0.0), tmp / "o.wav")
+            with wave.open(str(out), "rb") as w:
+                data = w.readframes(w.getnframes())
+        samples = struct.unpack("<%dh" % (len(data) // 2), data)
+        self.assertLess(abs(samples[0]), 100)
+        self.assertGreater(samples[round(0.02 * RATE)], 9900)
+        self.assertLess(abs(samples[round(1.0 * RATE) - 1]), 600)
+
+    def test_the_new_voice_cannot_overwrite_the_old_one(self):
+        """VK-21: asking for the same path as the input is an AudioError (the input is never touched)."""
+        with tempfile.TemporaryDirectory() as tmp:
+            path, detector, _ = voice_and_detector(Path(tmp))
+            with self.assertRaises(AudioError):
+                WavVoiceRetimer(timeline(detector), CopyDecoder()).retime(SCENES, path, PausePlan(), path)
+
+    def test_the_default_tolerance_of_the_subtitle_maker_is_forty_percent(self):
+        """VK-24: a sentence 30 percent off the length its words predict is not noted and one 50 percent off is, with the default tolerance."""
+        def notes(first):
+            # two sentences of equal length of text; the first gets `first` seconds of 10 s of speech
+            detector = FakePauseDetector([(0.0, 0.0), (first, first + 0.2), (10.2, 11.0)], 11.0)
+            maker = VoiceSubtitleMaker(timeline(detector), CharShareCaptionSplitter())
+            return [n for n in maker.make([("SC-1", "Aaaa bbbb cccc dddd. Eeee ffff gggg hhhh.")], Path("v.wav")).notes if "listen" in n]
+        self.assertEqual(notes(6.5), [])                 # 6.5 s of about 10.2 s: 30 percent over its share of 5.1
+        self.assertTrue(notes(7.7))                      # 7.7 s: 50 percent over

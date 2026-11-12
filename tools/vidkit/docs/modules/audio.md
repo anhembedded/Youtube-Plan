@@ -1,6 +1,6 @@
 # vidkit — Thiết kế mô-đun `audio`
 
-**Trạng thái:** v0.1 (tài liệu sống theo D-075), viết cùng mã ở EPIC-009S; chưa qua rà soát độc lập (D-070). **Thuật ngữ:** [Vocabulary §4](../../../../Docs/VOCABULARY/README.md#4-thuật-ngữ-bộ-công-cụ-dựng-video-vidkit).
+**Trạng thái:** v0.2 (tài liệu sống theo D-075), viết cùng mã ở EPIC-009S; một lượt rà soát cùng loại mô hình (D-070). **Thuật ngữ:** [Vocabulary §4](../../../../Docs/VOCABULARY/README.md#4-thuật-ngữ-bộ-công-cụ-dựng-video-vidkit).
 
 ## At a glance
 - **Việc của mô-đun:** mọi thứ về giọng đọc và phụ đề: đọc SRT và bảng lời của kịch bản, gióng câu với cảnh (EPIC-009R), **tách câu, khớp câu với khoảng nghỉ của giọng, chia phụ đề, ghi SRT** và **làm lại phụ đề khi cũ hơn giọng hay kịch bản** (VK-24); **cắt giọng theo câu rồi nối lại với khoảng nghỉ chọn được** (VK-21, VK-22); **đặt mức nhạc nền dưới giọng** (VK-23).
@@ -125,4 +125,4 @@ Mọi lỗi là `AudioError` (con của `VidkitError`) nêu tệp, cảnh, giây
 ## 11. Nhật ký rà soát độc lập
 | Ngày | Người rà soát | Phát hiện | Kết luận |
 | :--- | :--- | :--- | :--- |
-| chưa | — | — | xem EPIC-009S, Notes |
+| 2026-11-12 | Agent mới, cùng loại mô hình, ngữ cảnh riêng; 18 đột biến | 1 chặn, 9 cần sửa, 7 nhỏ; đã sửa chặn và cần sửa (xem EPIC-009S, Notes): `no.` viết thường, đầu ra trùng đầu vào, độ dài tệp từ phần đầu, tệp im lặng, nhiều test yếu | Một lượt, cùng loại mô hình |

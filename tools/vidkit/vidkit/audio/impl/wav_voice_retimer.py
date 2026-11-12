@@ -19,16 +19,16 @@ class WavVoiceRetimer(VoiceRetimer):
     """The voice is decoded once to a mono 16-bit WAV and every piece is a slice of its samples, so a piece cannot come out silent (the old tool seeked on the
     output and left later pieces mute, VK-22). A piece starts `pad_before` seconds before its sentence and ends `pad_after` after it, never past the middle of the
     pause it shares with its neighbour, and fades in over `fade_in` and out over `fade_out` seconds so a join does not click. Only the silences between pieces
-    are set by the plan: `sentence_gap` inside a scene, `before_last` before the last scene, `scene_gap` between other scenes.
+    are set by the plan (when two sentences are closer than `join_gap` seconds, 0.09 in the old tool, the cut falls in the middle of the gap): `sentence_gap` inside a scene, `before_last` before the last scene, `scene_gap` between other scenes.
 
     >>> WavVoiceRetimer.retime.__name__
     'retime'
     """
 
     def __init__(self, timeline: VoiceTimeline, decoder: AudioDecoder, pad_before: float = 0.04, pad_after: float = 0.05, fade_in: float = 0.012,
-                 fade_out: float = 0.02) -> None:
+                 fade_out: float = 0.02, join_gap: float = 0.09) -> None:
         self._timeline, self._decoder = timeline, decoder
-        self._before, self._after, self._fade_in, self._fade_out = pad_before, pad_after, fade_in, fade_out
+        self._before, self._after, self._fade_in, self._fade_out, self._join = pad_before, pad_after, fade_in, fade_out, join_gap
 
     @staticmethod
     def _read(path: Path) -> tuple[int, array]:
@@ -45,7 +45,7 @@ class WavVoiceRetimer(VoiceRetimer):
     def _window(self, kept: Sequence[SentenceSpan], i: int) -> tuple[float, float]:
         a, b = kept[i].start, kept[i].end
         t0, t1 = max(0.0, a - self._before), b + self._after
-        if i > 0 and a - kept[i - 1].end < 0.09:
+        if i > 0 and a - kept[i - 1].end < self._join:
             t0 = max(t0, (kept[i - 1].end + a) / 2)
         if i + 1 < len(kept):
             t1 = min(t1, (b + kept[i + 1].start) / 2)
@@ -66,6 +66,8 @@ class WavVoiceRetimer(VoiceRetimer):
         return plan.before_last if following.scene == last_scene else plan.scene_gap
 
     def retime(self, scenes: Sequence[tuple[str, str]], voice: Path, plan: PausePlan, out: Path) -> Path:
+        if Path(out).resolve() == Path(voice).resolve():
+            raise AudioError("the output would overwrite the voice file", file=str(voice), fix="write the new voice to another file")
         kept = [s for k, s in enumerate(self._timeline.spans(scenes, voice), 1) if k not in plan.drop]
         if not kept:
             raise AudioError("every sentence was dropped", file=str(voice), fix="keep at least one sentence")

@@ -7,6 +7,7 @@ from pathlib import Path
 from PIL import Image, ImageDraw
 
 from ..contracts.review import FrameGrabber, SheetMaker
+from ..models.review import Sheets
 
 __all__ = ["GridSheetMaker"]
 
@@ -26,16 +27,17 @@ class GridSheetMaker(SheetMaker):
             raise ValueError("a sheet needs a tile width, a column count and a page size of at least 1")
         self._grabber, self.tile, self.columns, self.per_sheet = grabber, tile, columns, per_sheet
 
-    def make(self, path: Path, times: Sequence[float], out: Path) -> list[Path]:
+    def make(self, path: Path, times: Sequence[float], out: Path) -> Sheets:
         out = Path(out)
         out.mkdir(parents=True, exist_ok=True)
-        frames = [(t, self._grabber.grab(path, t, self.tile)) for t in times]
+        grabbed = [(t, self._grabber.grab(path, t, self.tile)) for t in times]
+        frames = [(t, image) for t, image in grabbed if image is not None]
         pages = []
         for k in range(0, len(frames), self.per_sheet):
             page = out / f"sheet_{k // self.per_sheet + 1:02d}.png"
             self._page(frames[k:k + self.per_sheet]).save(page)
             pages.append(page)
-        return pages
+        return Sheets(tuple(pages), tuple(t for t, image in grabbed if image is None))
 
     def _page(self, part: Sequence[tuple[float, Image.Image]]) -> Image.Image:
         height = max(image.height for _, image in part)

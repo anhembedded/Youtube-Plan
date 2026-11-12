@@ -158,7 +158,7 @@ class FakeMeter(MediaMeter):
 
 
 class FakeGrabber(FrameGrabber):
-    """Gives a flat tile whose grey level is the second, so a test can see which second landed where."""
+    """Gives a flat tile whose grey level is the second, so a test can see which second landed where; the seconds in `fail_at` have no frame."""
 
     def __init__(self, fail_at=()):
         self.seconds: list[float] = []
@@ -166,6 +166,8 @@ class FakeGrabber(FrameGrabber):
 
     def grab(self, path, second, width):
         self.seconds.append(second)
+        if second in self._fail:
+            return None
         return Image.new("RGB", (width, width * 2), (min(255, int(second * 3)),) * 3)
 
 
