@@ -6,7 +6,7 @@
 **Size:** M — một tài liệu thiết kế có hợp đồng và kế hoạch test
 **Epic:** [EPIC-009](../README.md)
 **Gate:** Implement
-**Depends on:** EPIC-009B, EPIC-009C, EPIC-009D, EPIC-009E, EPIC-009F, EPIC-009G, EPIC-009H, EPIC-009I, EPIC-009J, EPIC-009K
+**Depends on:** EPIC-009R
 
 ---
 

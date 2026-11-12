@@ -1,19 +1,21 @@
-# EPIC-009G — Thiết kế mô-đun `audio`: cắt nghỉ, trộn, chuẩn hóa, phụ đề
+> **Hủy 2026-11-12:** owner đổi cách làm (D-075, *"vừa code vừa vẽ design luôn"*); nội dung thiết kế này được làm trong task cài đặt EPIC-009O.
 
-**Status:** 🔵 Backlog
+# EPIC-009E — Thiết kế mô-đun `media`: cổng gọi ffmpeg và ffprobe
+
+**Status:** ❌ Cancelled (2026-11-12; gộp vào EPIC-009O theo D-075: thiết kế viết cùng lúc với mã)
 **Source:** Owner, chat 2026-11-11: *"bạn tạo epic đã, chia từng task rồi mới làm, phải design từng module nha, các hợp đồng với từng module nữa"*
-**Risk:** 🟡 — thiết kế sai làm lệch mọi mô-đun dùng nó
-**Size:** M — một tài liệu thiết kế có hợp đồng và kế hoạch test
+**Risk:** 🟢 — thiết kế sai làm lệch mọi mô-đun dùng nó
+**Size:** S — một tài liệu thiết kế có hợp đồng và kế hoạch test
 **Epic:** [EPIC-009](../README.md)
 **Gate:** Implement
-**Depends on:** EPIC-009A, EPIC-009E
+**Depends on:** EPIC-009A
 
 ---
 
 ## 1. Context and problem
 
 ### 1.1 Context
-Hiện `retime_voice.py`, `make_srt.py`, `mix_sfx`, `parse_srt`, `align`; lỗi phụ đề cũ ("SRT words differ") và đoạn câm sau cắt đã gặp ở video 07. Nguồn: [SPEC](../../../../tools/vidkit/docs/SPEC.md), [SAD](../../../../tools/vidkit/docs/SAD.md), [quy tắc mã](../../../../.agents/rules/vidkit-code-rules.md), D-067, D-068, D-069.
+Hiện lệnh `subprocess` rải rác trong `render_lib.py`, `build.py`, `retime_voice.py`, `probe.py`; lỗi đường dẫn Windows ở video 06 và lỗi seek đầu ra làm câm đoạn đều đến từ đây. Nguồn: [SPEC](../../../../tools/vidkit/docs/SPEC.md), [SAD](../../../../tools/vidkit/docs/SAD.md), [quy tắc mã](../../../../.agents/rules/vidkit-code-rules.md), D-067, D-068, D-069.
 
 ### 1.2 Core problems (PRB-1, PRB-2...)
 | ID | Problem statement | Root cause / Failure mode | Affects |
@@ -23,16 +25,16 @@ Hiện `retime_voice.py`, `make_srt.py`, `mix_sfx`, `parse_srt`, `align`; lỗi 
 ## 2. Evaluation criteria (CR-1, CR-2...)
 | ID | Criterion | Target & Measurement | Addresses |
 | :--- | :--- | :--- | :--- |
-| CR-1 | Yêu cầu phục vụ được phủ | Mỗi VK-21, VK-22, VK-23, VK-24, VK-25 có hợp đồng và ca kiểm có tên | PRB-1 |
+| CR-1 | Yêu cầu phục vụ được phủ | Mỗi VK-34, VK-42, VK-44 có hợp đồng và ca kiểm có tên | PRB-1 |
 | CR-2 | Test bốn tầng | Có kế hoạch hoặc có test chạy ở cả bốn tầng, hoặc ghi lý do không áp dụng | PRB-1 |
 
 ## 3. Acceptance criteria
-- [ ] 1. Hợp đồng `Retimer`: cắt giọng theo câu rồi nối lại với khoảng nghỉ, bỏ câu theo số thứ tự, lời và ngữ điệu giữ nguyên, không đoạn nào câm (VK-21, VK-22).
-- [ ] 2. Hợp đồng `Mixer`: nhạc nền dưới giọng −26 đến −30 dB theo CH-11, tiếng động theo `SFX-nn`, chuẩn hóa khoảng −14 LUFS và đỉnh thật không quá −1,5 dBTP (VK-23); cắt, chỉnh âm lượng và tốc độ clip (VK-25).
-- [ ] 3. Hợp đồng phụ đề: sinh SRT từ giọng và kịch bản, làm lại khi cũ, lệch từ là lỗi, chừa chỗ cho tô sáng từng từ (VK-24).
-- [ ] 4. Tệp `tools/vidkit/docs/modules/audio.md` theo mẫu `.agents/templates/module-design.md`, đủ chín mục, không còn ngoặc chưa điền.
+- [ ] 1. Hợp đồng cổng `Media` (đo thông tin tệp, đo âm lượng, mã hóa chuỗi khung ra `.mp4`, cắt, nối, trích khung) và bộ cài đặt ffmpeg.
+- [ ] 2. Quy tắc tìm ffmpeg, đường dẫn đa hệ điều hành, mã thoát và lỗi dịch ra `VidkitError` có ngữ cảnh.
+- [ ] 3. Quyết định mở ghi chú ở SAD: đẩy khung qua ống hay tệp tạm; cách đo ở mốc 1 và tiêu chí chọn.
+- [ ] 4. Tệp `tools/vidkit/docs/modules/media.md` theo mẫu `.agents/templates/module-design.md`, đủ chín mục, không còn ngoặc chưa điền.
 - [ ] 5. Mỗi kiểu, cổng `Protocol`, lớp và hàm công khai có ký hiệu, tiền điều kiện, hậu điều kiện, bất biến, lỗi ném ra và đơn vị (hợp đồng, không có thân hàm).
-- [ ] 6. Mỗi yêu cầu VK-21, VK-22, VK-23, VK-24, VK-25 được ánh xạ tới một mục hợp đồng và một ca kiểm có tên ở bảng phủ yêu cầu (quy tắc mã §3 mục 3, VK-46).
+- [ ] 6. Mỗi yêu cầu VK-34, VK-42, VK-44 được ánh xạ tới một mục hợp đồng và một ca kiểm có tên ở bảng phủ yêu cầu (quy tắc mã §3 mục 3, VK-46).
 - [ ] 7. Kế hoạch test nêu ca kiểm cho cả bốn tầng (unit, module, integration, regression) và các đối tượng giả cần dùng, hoặc ghi rõ tầng nào không áp dụng và vì sao (VK-45).
 - [ ] 8. Bảng chuyển từ mã hiện nay nêu hàm nguồn trong `render_lib.py`, `segments.py` hay script cũ, hành vi phải giữ và lỗi cần tránh.
 - [ ] 9. Thiết kế phục vụ R-14 và R-19 (video dựng lại được, không phụ thuộc người dựng ngoài) và ràng buộc C1 qua D-067: mọi kiểu và cổng nêu trong thiết kế đều truy ngược được tới một `VK-nn`.
@@ -46,7 +48,7 @@ Viết theo mẫu `.agents/templates/module-design.md`, dựa trên mã hiện n
 ## 5. Output
 | File or place | Change |
 | :--- | :--- |
-| `tools/vidkit/docs/modules/audio.md` | thiết kế mô-đun có hợp đồng |
+| `tools/vidkit/docs/modules/media.md` | thiết kế mô-đun có hợp đồng |
 | `Tasks/epics/EPIC-009_vidkit-video-toolkit/` | bảng, Gantt, nhật ký cập nhật |
 
 ## 6. Verification

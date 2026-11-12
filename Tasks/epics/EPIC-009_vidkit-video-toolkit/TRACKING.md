@@ -25,27 +25,27 @@ gantt
     EPIC-009A Hop dong chung :done, a, after z, 1d
     EPIC-009B Thiet ke core :done, b, after a, 1d
     EPIC-009C Thiet ke scene :active, c, after a, 1d
-    EPIC-009D Thiet ke fx :d, after b c, 2d
-    EPIC-009E Thiet ke media :e, after a, 1d
-    EPIC-009F Thiet ke assets :f, after a, 1d
-    EPIC-009G Thiet ke audio :g, after a e, 1d
-    EPIC-009H Thiet ke render :h, after a c e, 1d
-    EPIC-009I Thiet ke qa :i, after a c, 1d
-    EPIC-009J Thiet ke niche :j, after a c d, 1d
-    EPIC-009K Thiet ke project :k, after a e f g h i, 1d
-    EPIC-009L Ra soat cheo :crit, l, after b c d e f g h i j k, 1d
+    EPIC-009D Thiet ke fx (cancelled) :d, after b c, 2d
+    EPIC-009E Thiet ke media (cancelled) :e, after a, 1d
+    EPIC-009F Thiet ke assets (cancelled) :f, after a, 1d
+    EPIC-009G Thiet ke audio (cancelled) :g, after a e, 1d
+    EPIC-009H Thiet ke render (cancelled) :h, after a c e, 1d
+    EPIC-009I Thiet ke qa (cancelled) :i, after a c, 1d
+    EPIC-009J Thiet ke niche (cancelled) :j, after a c d, 1d
+    EPIC-009K Thiet ke project (cancelled) :k, after a e f g h i, 1d
+    EPIC-009L Ra soat cheo :crit, l, after r, 1d
 
     section Cai dat
     EPIC-009M Khung test day du :m, after z, 2d
     EPIC-009N Cai dat core :n, after m b, 3d
-    EPIC-009O Cai dat scene media render :o, after m c e h, 3d
-    EPIC-009P Cai dat fx :p, after n o d, 4d
-    EPIC-009Q assets va qa toi thieu :q, after n f i, 2d
+    EPIC-009O Cai dat scene media render :o, after m c n, 3d
+    EPIC-009P Cai dat fx :p, after n o, 4d
+    EPIC-009Q assets va qa toi thieu :q, after n, 2d
     EPIC-009R Chuyen video 07 :r, after p q, 3d
-    EPIC-009S Cai dat audio :s, after r g, 3d
-    EPIC-009T Cai dat qa day du :t, after r i, 2d
-    EPIC-009U Cai dat project :u, after s t k, 3d
-    EPIC-009V niche va tinh huong mau :v, after u j, 4d
+    EPIC-009S Cai dat audio :s, after r, 3d
+    EPIC-009T Cai dat qa day du :t, after r, 2d
+    EPIC-009U Cai dat project :u, after s t, 3d
+    EPIC-009V niche va tinh huong mau :v, after u, 4d
     EPIC-009W Chuyen video 06 va tai lieu :w, after v, 4d
     Epic xong :milestone, m1, after w, 0d
 ```
@@ -64,14 +64,14 @@ Ngày và số ngày là ví dụ (e.g.), không phải cam kết; không có de
 | [EPIC-009A](completed/EPIC-009A_contracts.md) | Hợp đồng chung của vidkit: kiểu dùng chung, mô hình thời gian, ngữ cảnh `ctx`, mô hình lỗi, quy ước cổng và sổ đăng ký | chưa có nhánh | 🟡 | ✅ Merged | 2026-11-12 |
 | [EPIC-009B](completed/EPIC-009B_design-core.md) | Thiết kế mô-đun `core`: hình học, camera, nội suy, ghép lớp, chữ | chưa có nhánh | 🟡 | ✅ Merged | 2026-11-12 |
 | [EPIC-009C](incomplete/EPIC-009C_design-scene.md) | Thiết kế mô-đun `scene`: cảnh, lớp, cảnh lồng, chuyển cảnh, sổ đăng ký | chưa có nhánh | 🟡 | 🟡 Active | e.g. xem Gantt |
-| [EPIC-009D](incomplete/EPIC-009D_design-fx.md) | Thiết kế mô-đun `fx`: mười hiệu ứng FX-01 đến FX-10 và các chuyển cảnh | chưa có nhánh | 🟡 | 🔵 Planned | e.g. xem Gantt |
-| [EPIC-009E](incomplete/EPIC-009E_design-media.md) | Thiết kế mô-đun `media`: cổng gọi ffmpeg và ffprobe | chưa có nhánh | 🟢 | 🔵 Planned | e.g. xem Gantt |
-| [EPIC-009F](incomplete/EPIC-009F_design-assets.md) | Thiết kế mô-đun `assets`: font, ảnh, bản đồ, sổ tài nguyên | chưa có nhánh | 🟡 | 🔵 Planned | e.g. xem Gantt |
-| [EPIC-009G](incomplete/EPIC-009G_design-audio.md) | Thiết kế mô-đun `audio`: cắt nghỉ, trộn, chuẩn hóa, phụ đề | chưa có nhánh | 🟡 | 🔵 Planned | e.g. xem Gantt |
-| [EPIC-009H](incomplete/EPIC-009H_design-render.md) | Thiết kế mô-đun `render`: dựng khung, mã hóa, song song, mức chất lượng | chưa có nhánh | 🟡 | 🔵 Planned | e.g. xem Gantt |
-| [EPIC-009I](incomplete/EPIC-009I_design-qa.md) | Thiết kế mô-đun `qa`: lint tĩnh, kiểm video, tờ ghép từng giây | chưa có nhánh | 🟡 | 🔵 Planned | e.g. xem Gantt |
-| [EPIC-009J](incomplete/EPIC-009J_design-niche.md) | Thiết kế mô-đun `niche`: hồ sơ ngách và năm tình huống mẫu | chưa có nhánh | 🟡 | 🔵 Planned | e.g. xem Gantt |
-| [EPIC-009K](incomplete/EPIC-009K_design-project.md) | Thiết kế mô-đun `project`: gốc ghép nối, CLI, quy trình, manifest | chưa có nhánh | 🟡 | 🔵 Planned | e.g. xem Gantt |
+| [EPIC-009D](cancelled/EPIC-009D_design-fx.md) | Thiết kế mô-đun `fx`: mười hiệu ứng FX-01 đến FX-10 và các chuyển cảnh | chưa có nhánh | 🟡 | ❌ Cancelled | e.g. xem Gantt |
+| [EPIC-009E](cancelled/EPIC-009E_design-media.md) | Thiết kế mô-đun `media`: cổng gọi ffmpeg và ffprobe | chưa có nhánh | 🟢 | ❌ Cancelled | e.g. xem Gantt |
+| [EPIC-009F](cancelled/EPIC-009F_design-assets.md) | Thiết kế mô-đun `assets`: font, ảnh, bản đồ, sổ tài nguyên | chưa có nhánh | 🟡 | ❌ Cancelled | e.g. xem Gantt |
+| [EPIC-009G](cancelled/EPIC-009G_design-audio.md) | Thiết kế mô-đun `audio`: cắt nghỉ, trộn, chuẩn hóa, phụ đề | chưa có nhánh | 🟡 | ❌ Cancelled | e.g. xem Gantt |
+| [EPIC-009H](cancelled/EPIC-009H_design-render.md) | Thiết kế mô-đun `render`: dựng khung, mã hóa, song song, mức chất lượng | chưa có nhánh | 🟡 | ❌ Cancelled | e.g. xem Gantt |
+| [EPIC-009I](cancelled/EPIC-009I_design-qa.md) | Thiết kế mô-đun `qa`: lint tĩnh, kiểm video, tờ ghép từng giây | chưa có nhánh | 🟡 | ❌ Cancelled | e.g. xem Gantt |
+| [EPIC-009J](cancelled/EPIC-009J_design-niche.md) | Thiết kế mô-đun `niche`: hồ sơ ngách và năm tình huống mẫu | chưa có nhánh | 🟡 | ❌ Cancelled | e.g. xem Gantt |
+| [EPIC-009K](cancelled/EPIC-009K_design-project.md) | Thiết kế mô-đun `project`: gốc ghép nối, CLI, quy trình, manifest | chưa có nhánh | 🟡 | ❌ Cancelled | e.g. xem Gantt |
 | [EPIC-009L](incomplete/EPIC-009L_design-review.md) | Rà soát chéo thiết kế mười mô-đun và xin owner duyệt | chưa có nhánh | 🟡 | 🔵 Planned | e.g. xem Gantt |
 | [EPIC-009M](incomplete/EPIC-009M_test-scaffold.md) | Dựng khung test bốn tầng, đối tượng giả và các test kiến trúc | chưa có nhánh | 🟡 | 🔵 Planned | e.g. xem Gantt |
 | [EPIC-009N](incomplete/EPIC-009N_impl-core.md) | Cài đặt `core` theo thiết kế, test bốn tầng | chưa có nhánh | 🟡 | 🔵 Planned | e.g. xem Gantt |
@@ -93,6 +93,7 @@ Ngày và số ngày là ví dụ (e.g.), không phải cam kết; không có de
 | :--- | :--- | :--- |
 | 2026-11-11 | Scaffold | Epic tạo, 23 task chia (A đến L thiết kế, M đến W cài đặt). |
 | 2026-11-11 | EPIC-009X | Xong: SKELETON.md v0.3, hai lượt rà soát độc lập (lượt 3 không có do hết hai vòng). |
+| 2026-11-12 | D-075 | Owner: thiết kế và mã viết cùng lúc; hủy EPIC-009D đến K (gộp vào task cài đặt). |
 | 2026-11-12 | EPIC-009B | Xong: modules/core.md v0.3, hai lượt rà soát độc lập (không có lượt ba). |
 | 2026-11-12 | EPIC-009A | Xong: CONTRACTS.md v0.3, hai lượt rà soát độc lập (không có lượt ba), D-074. |
 | 2026-11-12 | EPIC-009Z | Xong: owner chạy bốn tầng xanh trên Windows, quyết đi tiếp ("Tiếp"); D-073. |

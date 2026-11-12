@@ -6,7 +6,7 @@
 **Size:** L — mã, test bốn tầng và đo; chi tiết sau khi duyệt thiết kế
 **Epic:** [EPIC-009](../README.md)
 **Gate:** Implement
-**Depends on:** EPIC-009M, EPIC-009C, EPIC-009E, EPIC-009H
+**Depends on:** EPIC-009M, EPIC-009C, EPIC-009N
 
 ---
 
@@ -27,6 +27,7 @@ Chi tiết viết khi tới lượt, sau thiết kế của mô-đun đó. Gồm
 | CR-2 | Test bốn tầng | Có kế hoạch hoặc có test chạy ở cả bốn tầng, hoặc ghi lý do không áp dụng | PRB-1 |
 
 ## 3. Acceptance criteria
+- [ ] 0. **Thiết kế viết cùng lúc (D-075):** `tools/vidkit/docs/modules/<mô-đun>.md` của scene, media, render được viết hoặc cập nhật trong cùng commit với mã, có sơ đồ Mermaid đã kiểm cú pháp (lớp trừu tượng và cài đặt; luồng chính), mục chuyển từ mã cũ và nhật ký rà soát; đối chiếu hợp đồng chung CONTRACTS.
 - [ ] 1. Chi tiết viết khi tới lượt, sau thiết kế của mô-đun đó. Gồm: `Layer`, `Scene`, `FnLayer`, `Sequence`, sổ đăng ký, bộ test hợp đồng; bộ cài ffmpeg; dựng một khung và dựng cảnh ra tệp. Đo cách đẩy khung (ống hay tệp tạm) và ghi vào D-nnn nếu cần. (Chi tiết viết khi tới lượt, sau thiết kế của mô-đun đó.) Phục vụ R-14, R-19 và C1 qua D-067.
 - [ ] 2. Rà soát độc lập cho nhóm task M, N, O: một lượt đọc và chạy riêng, không phải người viết mã, kiểm mã theo thiết kế đã duyệt, quy tắc mã và bốn tầng test; phát hiện chặn đã sửa; kết quả ghi ở mục Notes của task này (D-070).
 

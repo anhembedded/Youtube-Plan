@@ -3,9 +3,9 @@
 - **Status:** 🟡 In progress (M0 skeleton xong: X, Y, Z; EPIC-009A và EPIC-009B xong; EPIC-009C đang làm)
 - **Origin:** Owner, chat 2026-11-11: *"phải xây một framework chỉnh chu luôn, có các module, các use case, tiện ích... vì sau này sẽ dùng nhiều, có thể cho các ngách khác"* (D-067); *"bạn tạo epic đã, chia từng task rồi mới làm, phải design từng module nha, các hợp đồng với từng module nữa"*; *"tui muốn build walking skeleton trước sau đó mới đi sau từng module"* (D-071)
 - **North star:** [SPEC](../../../tools/vidkit/docs/SPEC.md) (48 yêu cầu `VK-nn`, v0.3) và [SAD](../../../tools/vidkit/docs/SAD.md); quy tắc mã [vidkit-code-rules](../../../.agents/rules/vidkit-code-rules.md)
-- **Phases:** Charter: skipped — D-067 cùng SPEC đã nêu phạm vi và tiêu chí · Discover: skipped — SPEC §2 đã đối chiếu năm công cụ khác (SRC-333 đến SRC-337) · De-risk: skipped — không có tiền hay công cụ trả phí; các giả định (tốc độ, dung sai giữa hai hệ điều hành) được đo bằng task thường ở EPIC-009Y và EPIC-009R · Decisions: written (D-067, D-068, D-069, D-070, D-071)
+- **Phases:** Charter: skipped — D-067 cùng SPEC đã nêu phạm vi và tiêu chí · Discover: skipped — SPEC §2 đã đối chiếu năm công cụ khác (SRC-333 đến SRC-337) · De-risk: skipped — không có tiền hay công cụ trả phí; các giả định (tốc độ, dung sai giữa hai hệ điều hành) được đo bằng task thường ở EPIC-009Y và EPIC-009R · Decisions: written (D-067 đến D-075)
 - **Tracking:** [TRACKING.md](TRACKING.md)
-- **Decisions:** [D-071](../../../Docs/Decisions/D-071_vidkit-walking-skeleton-first.md) walking skeleton trước; [D-070](../../../Docs/Decisions/D-070_vidkit-independent-review-cadence.md) nhịp rà soát độc lập; [D-069](../../../Docs/Decisions/D-069_vidkit-code-rules-solid-di-four-test-levels.md) quy tắc mã và bốn tầng test; [D-068](../../../Docs/Decisions/D-068_vidkit-architecture-layered-scene-graph.md) kiến trúc; [D-067](../../../Docs/Decisions/D-067_video-toolkit-vidkit-python.md) công cụ Python
+- **Decisions:** [D-075](../../../Docs/Decisions/D-075_vidkit-design-and-code-together.md) thiết kế và mã viết cùng lúc; [D-071](../../../Docs/Decisions/D-071_vidkit-walking-skeleton-first.md) walking skeleton trước; [D-070](../../../Docs/Decisions/D-070_vidkit-independent-review-cadence.md) nhịp rà soát độc lập; [D-069](../../../Docs/Decisions/D-069_vidkit-code-rules-solid-di-four-test-levels.md) quy tắc mã và bốn tầng test; [D-068](../../../Docs/Decisions/D-068_vidkit-architecture-layered-scene-graph.md) kiến trúc; [D-067](../../../Docs/Decisions/D-067_video-toolkit-vidkit-python.md) công cụ Python
 - **Dependencies:** [EPIC-006](../EPIC-006_derisk-museum-object-stories/README.md) (video 07 là nguồn chuyển đổi và là bản vàng); không phụ thuộc việc owner đăng video
 
 ---
@@ -38,25 +38,25 @@ Ba giai đoạn: **Skeleton (X, Y, Z)** trước hết; rồi **thiết kế** (
 | [EPIC-009A](completed/EPIC-009A_contracts.md) | Hợp đồng chung của vidkit: kiểu dùng chung, mô hình thời gian, ngữ cảnh `ctx`, mô hình lỗi, quy ước cổng và sổ đăng ký | EPIC-009Z | 🟡 | ✅ Done (2026-11-12) |
 | [EPIC-009B](completed/EPIC-009B_design-core.md) | Thiết kế mô-đun `core`: hình học, camera, nội suy, ghép lớp, chữ | EPIC-009A | 🟡 | ✅ Done (2026-11-12) |
 | [EPIC-009C](incomplete/EPIC-009C_design-scene.md) | Thiết kế mô-đun `scene`: cảnh, lớp, cảnh lồng, chuyển cảnh, sổ đăng ký | EPIC-009A | 🟡 | 🟡 In progress |
-| [EPIC-009D](incomplete/EPIC-009D_design-fx.md) | Thiết kế mô-đun `fx`: mười hiệu ứng FX-01 đến FX-10 và các chuyển cảnh | EPIC-009B, EPIC-009C | 🟡 | 🔵 Planned |
-| [EPIC-009E](incomplete/EPIC-009E_design-media.md) | Thiết kế mô-đun `media`: cổng gọi ffmpeg và ffprobe | EPIC-009A | 🟢 | 🔵 Planned |
-| [EPIC-009F](incomplete/EPIC-009F_design-assets.md) | Thiết kế mô-đun `assets`: font, ảnh, bản đồ, sổ tài nguyên | EPIC-009A | 🟡 | 🔵 Planned |
-| [EPIC-009G](incomplete/EPIC-009G_design-audio.md) | Thiết kế mô-đun `audio`: cắt nghỉ, trộn, chuẩn hóa, phụ đề | EPIC-009A, EPIC-009E | 🟡 | 🔵 Planned |
-| [EPIC-009H](incomplete/EPIC-009H_design-render.md) | Thiết kế mô-đun `render`: dựng khung, mã hóa, song song, mức chất lượng | EPIC-009A, EPIC-009C, EPIC-009E | 🟡 | 🔵 Planned |
-| [EPIC-009I](incomplete/EPIC-009I_design-qa.md) | Thiết kế mô-đun `qa`: lint tĩnh, kiểm video, tờ ghép từng giây | EPIC-009A, EPIC-009C | 🟡 | 🔵 Planned |
-| [EPIC-009J](incomplete/EPIC-009J_design-niche.md) | Thiết kế mô-đun `niche`: hồ sơ ngách và năm tình huống mẫu | EPIC-009A, EPIC-009C, EPIC-009D | 🟡 | 🔵 Planned |
-| [EPIC-009K](incomplete/EPIC-009K_design-project.md) | Thiết kế mô-đun `project`: gốc ghép nối, CLI, quy trình, manifest | EPIC-009A, EPIC-009E, EPIC-009F, EPIC-009G, EPIC-009H, EPIC-009I | 🟡 | 🔵 Planned |
-| [EPIC-009L](incomplete/EPIC-009L_design-review.md) | Rà soát chéo thiết kế mười mô-đun và xin owner duyệt | EPIC-009B, EPIC-009C, EPIC-009D, EPIC-009E, EPIC-009F, EPIC-009G, EPIC-009H, EPIC-009I, EPIC-009J, EPIC-009K | 🟡 | 🔵 Planned |
+| [EPIC-009D](cancelled/EPIC-009D_design-fx.md) | Thiết kế mô-đun `fx`: mười hiệu ứng FX-01 đến FX-10 và các chuyển cảnh | EPIC-009B, EPIC-009C | 🟡 | ❌ Cancelled (gộp, D-075) |
+| [EPIC-009E](cancelled/EPIC-009E_design-media.md) | Thiết kế mô-đun `media`: cổng gọi ffmpeg và ffprobe | EPIC-009A | 🟢 | ❌ Cancelled (gộp, D-075) |
+| [EPIC-009F](cancelled/EPIC-009F_design-assets.md) | Thiết kế mô-đun `assets`: font, ảnh, bản đồ, sổ tài nguyên | EPIC-009A | 🟡 | ❌ Cancelled (gộp, D-075) |
+| [EPIC-009G](cancelled/EPIC-009G_design-audio.md) | Thiết kế mô-đun `audio`: cắt nghỉ, trộn, chuẩn hóa, phụ đề | EPIC-009A, EPIC-009E | 🟡 | ❌ Cancelled (gộp, D-075) |
+| [EPIC-009H](cancelled/EPIC-009H_design-render.md) | Thiết kế mô-đun `render`: dựng khung, mã hóa, song song, mức chất lượng | EPIC-009A, EPIC-009C, EPIC-009E | 🟡 | ❌ Cancelled (gộp, D-075) |
+| [EPIC-009I](cancelled/EPIC-009I_design-qa.md) | Thiết kế mô-đun `qa`: lint tĩnh, kiểm video, tờ ghép từng giây | EPIC-009A, EPIC-009C | 🟡 | ❌ Cancelled (gộp, D-075) |
+| [EPIC-009J](cancelled/EPIC-009J_design-niche.md) | Thiết kế mô-đun `niche`: hồ sơ ngách và năm tình huống mẫu | EPIC-009A, EPIC-009C, EPIC-009D | 🟡 | ❌ Cancelled (gộp, D-075) |
+| [EPIC-009K](cancelled/EPIC-009K_design-project.md) | Thiết kế mô-đun `project`: gốc ghép nối, CLI, quy trình, manifest | EPIC-009A, EPIC-009E, EPIC-009F, EPIC-009G, EPIC-009H, EPIC-009I | 🟡 | ❌ Cancelled (gộp, D-075) |
+| [EPIC-009L](incomplete/EPIC-009L_design-review.md) | Rà soát chéo thiết kế mười mô-đun và xin owner duyệt | EPIC-009R | 🟡 | 🔵 Planned |
 | [EPIC-009M](incomplete/EPIC-009M_test-scaffold.md) | Dựng khung test bốn tầng, đối tượng giả và các test kiến trúc | EPIC-009Z | 🟡 | 🔵 Planned |
 | [EPIC-009N](incomplete/EPIC-009N_impl-core.md) | Cài đặt `core` theo thiết kế, test bốn tầng | EPIC-009M, EPIC-009B | 🟡 | 🔵 Planned |
-| [EPIC-009O](incomplete/EPIC-009O_impl-scene-render-media.md) | Cài đặt `scene`, `media` và `render` theo thiết kế | EPIC-009M, EPIC-009C, EPIC-009E, EPIC-009H | 🟡 | 🔵 Planned |
-| [EPIC-009P](incomplete/EPIC-009P_impl-fx.md) | Cài đặt `fx`: FX-01 đến FX-10 và các chuyển cảnh, mỗi cái có ảnh vàng | EPIC-009N, EPIC-009O, EPIC-009D | 🟡 | 🔵 Planned |
-| [EPIC-009Q](incomplete/EPIC-009Q_impl-assets-qa-min.md) | Cài đặt phần tối thiểu của `assets` và `qa` cho mốc 1 | EPIC-009N, EPIC-009F, EPIC-009I | 🟡 | 🔵 Planned |
+| [EPIC-009O](incomplete/EPIC-009O_impl-scene-render-media.md) | Cài đặt `scene`, `media` và `render` theo thiết kế | EPIC-009M, EPIC-009C, EPIC-009N | 🟡 | 🔵 Planned |
+| [EPIC-009P](incomplete/EPIC-009P_impl-fx.md) | Cài đặt `fx`: FX-01 đến FX-10 và các chuyển cảnh, mỗi cái có ảnh vàng | EPIC-009N, EPIC-009O | 🟡 | 🔵 Planned |
+| [EPIC-009Q](incomplete/EPIC-009Q_impl-assets-qa-min.md) | Cài đặt phần tối thiểu của `assets` và `qa` cho mốc 1 | EPIC-009N | 🟡 | 🔵 Planned |
 | [EPIC-009R](incomplete/EPIC-009R_port-video-07.md) | Mốc 1: chuyển video 07 sang vidkit, hình không đổi, đo tốc độ | EPIC-009P, EPIC-009Q | 🔴 | 🔵 Planned |
-| [EPIC-009S](incomplete/EPIC-009S_impl-audio.md) | Mốc 2a: cài đặt `audio` (cắt nghỉ, trộn, chuẩn hóa, phụ đề) | EPIC-009R, EPIC-009G | 🟡 | 🔵 Planned |
-| [EPIC-009T](incomplete/EPIC-009T_impl-qa-full.md) | Mốc 2b: cài đặt `qa` đầy đủ (dòng kiểm video, tờ ghép, lint) | EPIC-009R, EPIC-009I | 🟡 | 🔵 Planned |
-| [EPIC-009U](incomplete/EPIC-009U_impl-project.md) | Mốc 3: cài đặt `project`, gốc ghép nối, CLI, manifest, sổ tài nguyên | EPIC-009S, EPIC-009T, EPIC-009K | 🟡 | 🔵 Planned |
-| [EPIC-009V](incomplete/EPIC-009V_impl-niche-usecases.md) | Mốc 4: cài đặt `niche` và năm tình huống mẫu, bản đồ | EPIC-009U, EPIC-009J | 🟡 | 🔵 Planned |
+| [EPIC-009S](incomplete/EPIC-009S_impl-audio.md) | Mốc 2a: cài đặt `audio` (cắt nghỉ, trộn, chuẩn hóa, phụ đề) | EPIC-009R | 🟡 | 🔵 Planned |
+| [EPIC-009T](incomplete/EPIC-009T_impl-qa-full.md) | Mốc 2b: cài đặt `qa` đầy đủ (dòng kiểm video, tờ ghép, lint) | EPIC-009R | 🟡 | 🔵 Planned |
+| [EPIC-009U](incomplete/EPIC-009U_impl-project.md) | Mốc 3: cài đặt `project`, gốc ghép nối, CLI, manifest, sổ tài nguyên | EPIC-009S, EPIC-009T | 🟡 | 🔵 Planned |
+| [EPIC-009V](incomplete/EPIC-009V_impl-niche-usecases.md) | Mốc 4: cài đặt `niche` và năm tình huống mẫu, bản đồ | EPIC-009U | 🟡 | 🔵 Planned |
 | [EPIC-009W](incomplete/EPIC-009W_port-video-06-docs.md) | Mốc 5: chuyển video 06, hoàn thiện tài liệu, gỡ `render_lib.py` | EPIC-009V | 🔴 | 🔵 Planned |
 
 ## 4. Phase exit criteria
@@ -72,6 +72,7 @@ Ba giai đoạn: **Skeleton (X, Y, Z)** trước hết; rồi **thiết kế** (
 Giao diện đồ họa, tạo AI, đăng bài, thêm gói bên thứ ba và framework đồ họa khác (SPEC §5; mỗi cái là quyết định riêng của owner), C++ (D-067 §3 mục 5), việc chọn niche và làm video mới (thuộc EPIC-006).
 
 ## Notes (newest first)
+- **2026-11-12** — Owner đổi cách làm (D-075, *"vừa code vừa vẽ design luôn"*): thiết kế và mã viết cùng lúc; hủy EPIC-009D đến K (gộp vào task cài đặt); EPIC-009L thành rà soát chéo sau mốc 1; mỗi thiết kế mô-đun có sơ đồ Mermaid.
 - **2026-11-12** — EPIC-009B xong: `modules/core.md` v0.3 sau hai lượt rà soát độc lập (không có lượt ba); CONTRACTS và D-074 cập nhật. Việc kế tiếp: EPIC-009C thiết kế `scene`.
 - **2026-11-12** — EPIC-009A xong: `CONTRACTS.md` v0.3 sau hai lượt rà soát độc lập (không có lượt ba), D-074. Việc kế tiếp: EPIC-009B thiết kế `core`.
 - **2026-11-12** — EPIC-009Z xong: owner chạy bốn tầng xanh trên Windows và quyết đi tiếp (*"Tiếp"*); M0 skeleton hoàn tất. Việc kế tiếp: EPIC-009A hợp đồng chung.

@@ -6,7 +6,7 @@
 **Size:** M — mã, test bốn tầng và đo; chi tiết sau khi duyệt thiết kế
 **Epic:** [EPIC-009](../README.md)
 **Gate:** Implement
-**Depends on:** EPIC-009N, EPIC-009F, EPIC-009I
+**Depends on:** EPIC-009N
 
 ---
 
@@ -27,6 +27,7 @@ Chi tiết viết khi tới lượt, sau thiết kế của mô-đun đó. Gồm
 | CR-2 | Test bốn tầng | Có kế hoạch hoặc có test chạy ở cả bốn tầng, hoặc ghi lý do không áp dụng | PRB-1 |
 
 ## 3. Acceptance criteria
+- [ ] 0. **Thiết kế viết cùng lúc (D-075):** `tools/vidkit/docs/modules/<mô-đun>.md` của assets, qa tối thiểu được viết hoặc cập nhật trong cùng commit với mã, có sơ đồ Mermaid đã kiểm cú pháp (lớp trừu tượng và cài đặt; luồng chính), mục chuyển từ mã cũ và nhật ký rà soát; đối chiếu hợp đồng chung CONTRACTS.
 - [ ] 1. Chi tiết viết khi tới lượt, sau thiết kế của mô-đun đó. Gồm tìm font, nạp ảnh (màu nền, giới hạn 50 MiB) và lint tĩnh (đứng yên, thiếu nguồn, chồng chữ). (Chi tiết viết khi tới lượt, sau thiết kế của mô-đun đó.) Phục vụ R-14, R-19 và C1 qua D-067.
 
 

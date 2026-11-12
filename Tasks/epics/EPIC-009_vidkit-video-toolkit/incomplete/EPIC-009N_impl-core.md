@@ -27,6 +27,7 @@ Chi tiết viết khi tới lượt, sau thiết kế của mô-đun đó. Lần
 | CR-2 | Test bốn tầng | Có kế hoạch hoặc có test chạy ở cả bốn tầng, hoặc ghi lý do không áp dụng | PRB-1 |
 
 ## 3. Acceptance criteria
+- [ ] 0. **Thiết kế viết cùng lúc (D-075):** `tools/vidkit/docs/modules/<mô-đun>.md` của core được viết hoặc cập nhật trong cùng commit với mã, có sơ đồ Mermaid đã kiểm cú pháp (lớp trừu tượng và cài đặt; luồng chính), mục chuyển từ mã cũ và nhật ký rà soát; đối chiếu hợp đồng chung CONTRACTS.
 - [ ] 1. Chi tiết viết khi tới lượt, sau thiết kế của mô-đun đó. Lần lượt: `Rect`, `Affine`, `Camera`, easing, `Canvas`, chữ; mỗi hợp đồng có test trước (đỏ rồi xanh); đo độ lệch Windows và Linux để chốt dung sai (VK-12). (Chi tiết viết khi tới lượt, sau thiết kế của mô-đun đó.) Phục vụ R-14, R-19 và C1 qua D-067.
 
 

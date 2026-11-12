@@ -1,6 +1,8 @@
+> **Hủy 2026-11-12:** owner đổi cách làm (D-075, *"vừa code vừa vẽ design luôn"*); nội dung thiết kế này được làm trong task cài đặt EPIC-009T.
+
 # EPIC-009I — Thiết kế mô-đun `qa`: lint tĩnh, kiểm video, tờ ghép từng giây
 
-**Status:** 🔵 Backlog
+**Status:** ❌ Cancelled (2026-11-12; gộp vào EPIC-009T theo D-075: thiết kế viết cùng lúc với mã)
 **Source:** Owner, chat 2026-11-11: *"bạn tạo epic đã, chia từng task rồi mới làm, phải design từng module nha, các hợp đồng với từng module nữa"*
 **Risk:** 🟡 — thiết kế sai làm lệch mọi mô-đun dùng nó
 **Size:** M — một tài liệu thiết kế có hợp đồng và kế hoạch test
