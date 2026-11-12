@@ -7,7 +7,7 @@
 - **Mục tiêu:** một bộ công cụ Python dựng video (khổ, fps, độ dài bất kỳ) dùng được cho mọi ngách và mọi nền tảng; bộ công cụ chỉ dựng, mọi giả định của một kênh là tham số hoặc quy tắc của mô-đun kiểm định (D-076); mỗi hiệu ứng là một class có tài liệu và test; thay `render_lib.py` sau mốc 5.
 - **Không làm:** giao diện đồ họa, tạo ảnh hay giọng bằng AI, đăng bài, thêm gói bên thứ ba, C++ (xem §5).
 - **Giới hạn:** chạy được trên Windows của owner và trên Linux; chỉ Pillow và ffmpeg như hiện nay; mọi giá trị tốc độ và dung sai đo ở mốc 1 rồi mới chốt.
-- **Xong khi:** mốc 1 chuyển video 07 sang vidkit mà khung hình trùng bản dựng 2026-11-11 trong dung sai đo được (VK-30); các mốc sau theo §4.
+- **Xong khi:** mốc 1 dựng lại video 07 bằng vidkit thành một video đủ cảnh, phụ đề, giọng và tiếng động, kèm báo cáo khả thi (VK-30, D-081); các mốc sau theo §4.
 - **Chờ:** owner duyệt đặc tả này.
 - **Tiếp theo:** thiết kế mỏng `DESIGN.md` (một trang), rồi mốc 1.
 
@@ -76,7 +76,7 @@ Cột Mốc ghi mốc đầu tiên cần yêu cầu đó (M1 đến M5, theo D-0
 | VK-27 | Tờ ghép từng giây: ô 270 điểm ảnh, 4 cột, 12 ô mỗi tờ, nhãn giây | review-video (owner: *"từng giây luôn cho tôi"*) | Test: video 73 giây ra 7 tờ đủ ô | M2 · B |
 | VK-28 | Lint dòng thời gian chạy trước khi dựng, báo lỗi trong vài giây: đứng yên quá lâu, thiếu dòng nguồn, chồng chữ, khoảng sáng quá thấp ở mở mềm | Các lỗi video 07 | Test: mỗi lỗi có một dòng thời gian mẫu bị bắt | M2 · B |
 | VK-29 | Ảnh vàng có dung sai ghi rõ; cập nhật ảnh vàng cần ghi lý do trong cùng commit | Bất biến "chỉ siết, không nới" (hiến pháp của dự án) | Test: ảnh vàng lệch quá dung sai thì fail | M1 · B |
-| VK-30 | Chuyển video 07 sang vidkit không đổi hình: các khung mẫu (mỗi giây) khớp bản dựng 2026-11-11 trong dung sai | D-067 mốc 1 | Test: so từng giây với khung lưu từ bản dựng đó | M1 · B |
+| VK-30 | Dựng lại video 07 bằng vidkit từ kịch bản, giọng, phụ đề, ảnh và tiếng động của dự án `VP-001` để thử tính khả thi: ra một video đủ cảnh, phụ đề, giọng và tiếng động, qua lint và kiểm tệp; **không cần khớp khung bản 2026-11-11** (D-081) | D-067 mốc 1; D-081; owner, 2026-11-12 | Test: dự án dựng ra tệp đúng khổ, fps, thời lượng, hai luồng; báo cáo khả thi liệt kê chỗ còn thiếu | M1 · B |
 
 ### 3.5b. Quy trình dựng (`project`)
 | ID | Yêu cầu | Nguồn | Cách kiểm | Mốc |
@@ -116,7 +116,7 @@ Cột Mốc ghi mốc đầu tiên cần yêu cầu đó (M1 đến M5, theo D-0
 | Mốc | Phạm vi | Yêu cầu bắt buộc | Xong khi |
 | :--- | :--- | :--- | :--- |
 | M0 | Walking skeleton: lát cắt mỏng xuyên mười mô-đun (D-071) | Một phần mỏng của VK-01, 03, 04, 05, 07, 12, 16, 18, 19, 29, 40, 42 đến 45, 48 (chi tiết ở [SKELETON](SKELETON.md) §9) | Dựng được clip 2 giây qua một lệnh, bốn tầng test xanh |
-| M1 | `core`, `fx`, tài nguyên cơ bản | VK-01 đến 08, 10 đến 16, 18, 29, 30, 34, 40, 41, 43 đến 48 | VK-30: video 07 qua vidkit trùng bản 2026-11-11 trong dung sai; guard chạy test |
+| M1 | `core`, `fx`, tài nguyên cơ bản | VK-01 đến 08, 10 đến 16, 18, 29, 30, 34, 40, 41, 43 đến 48 | VK-30: video 07 dựng lại bằng vidkit và báo cáo khả thi (D-081); guard chạy test |
 | M2 | `audio`, `qa` | VK-21 đến 24, 26 đến 28 | Bộ kiểm cũ và mới cho cùng kết quả trên video 07 |
 | M3 | `project` | VK-20, 31 | Dựng video 07 bằng một lệnh, manifest đúng giản đồ |
 | M4 | `niche`, tình huống mẫu | VK-17, 36 đến 38 | Hồ sơ AMN-8 và năm tình huống mẫu có test |
