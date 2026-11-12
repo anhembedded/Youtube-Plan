@@ -1,6 +1,6 @@
 # EPIC-009B — Thiết kế mô-đun `core`: hình học, camera, nội suy, ghép lớp, chữ
 
-**Status:** 🔵 Backlog
+**Status:** 🟡 In progress
 **Source:** Owner, chat 2026-11-11: *"bạn tạo epic đã, chia từng task rồi mới làm, phải design từng module nha, các hợp đồng với từng module nữa"*
 **Risk:** 🟡 — thiết kế sai làm lệch mọi mô-đun dùng nó
 **Size:** M — một tài liệu thiết kế có hợp đồng và kế hoạch test
@@ -53,3 +53,6 @@ Viết theo mẫu `.agents/templates/module-design.md`, dựa trên mã hiện n
 
 ## 6. Verification
 Mỗi tiêu chí ở mục 3 được kiểm bằng cách đọc tài liệu đối chiếu SPEC (và chạy `check_docs.py`). Chưa làm: Not done.
+
+## Resume
+Bắt đầu 2026-11-12. Đã có: CONTRACTS.md v0.3, mã `core` của skeleton, bảng chuyển từ `render_lib.py` (cam, move, wide, rect_of, path, ease, lerp). Việc kế tiếp: viết `tools/vidkit/docs/modules/core.md` theo mẫu, rà soát độc lập (D-070), đóng.
