@@ -257,6 +257,7 @@ Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nh�
 | D-090 | AMN-13 không xin phép UCI và không dùng tư liệu của UCI (chỉ đọc làm hướng nghiên cứu) — [chi tiết](Decisions/D-090_amn13-no-uci-permission.md) | Q-027, A25, R-9, C7 | Accepted | 2026-11-13 |
 | D-091 | AMN-13: mọi chủ đề đều mở, giọng sử học trung lập, nguồn rõ (trả lời Q-025) — [chi tiết](Decisions/D-091_amn13-topics-open-neutral-sourcing.md) | Q-025, R-33, R-36, C5 | Accepted | 2026-11-13 |
 | D-092 | Gate 2 của AMN-13: PASS vào De-risk có điều kiện — [chi tiết](Decisions/D-092_amn13-gate2-pass-to-derisk.md) | G1, G8, A25 đến A28 | Accepted | 2026-11-13 |
+| D-093 | Chủ đề đầu của AMN-13: Vịnh Bắc Bộ 1964 — [chi tiết](Decisions/D-093_amn13-first-topic-gulf-of-tonkin.md) | A25, A28, G1 | Accepted | 2026-11-13 |
 | D-049 | AMN-8: thử lời mời tương tác trong video, xen kẽ có và không có, từ video kế tiếp — [chi tiết](Decisions/D-049_amn8-cta-ab-test.md) | A12, A21, R-12, KPI-3, KPI-4 | Accepted | 2026-11-10 |
 | D-020 | Dùng ảnh di tích Đồng Dương trong sách Parmentier 1918 (miền công cộng) cho video thử của AMN-8 — [chi tiết](Decisions/D-020_use-public-domain-parmentier-1918-photos.md) | Gate 3, C1, C7 | Accepted (dòng ghi nguồn đổi theo D-027) | 2026-11-04 |
 

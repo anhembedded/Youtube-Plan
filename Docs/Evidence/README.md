@@ -164,3 +164,10 @@ Quan sát khi lưu: tiêu đề hiện tại của SRC-6 là "Disclosing use of 
 | SRC-360 | https://www.youtube.com/results (tám truy vấn về thuyền nhân và tị nạn, đo 2026-11-13) | 200 | .tsv (kết quả trang đầu) | — |
 | SRC-361 | https://oac.cdlib.org/findaid/ark:/13030/c8qn6dj0/ | 200 | .txt (tóm tắt, đọc 2026-11-13) | — |
 | SRC-365 | archives.gov, docsteach.org, nsa.gov, afhistory.af.mil (kết quả tìm web về mười chủ đề, 2026-11-13) | — | .txt (danh sách bản ghi tìm được; không phải nội dung bản ghi) | — |
+| SRC-366 | nhandan.vn (40 năm Sự kiện Vịnh Bắc Bộ, 2004) | 200 | .txt (tóm tắt, đọc 2026-11-13) | — |
+| SRC-367 | nhandan.vn (Chiến thắng trận đầu, 2025) | 200 | .txt (tóm tắt, đọc 2026-11-13) | — |
+| SRC-368 | vnexpress.net (40 năm trận thắng đầu tiên, 2004) | 200 | .txt (tóm tắt, đọc 2026-11-13) | — |
+| SRC-369 | vov1.vov.vn (Chiến thắng trận đầu, 2025) | 200 | .txt (tóm tắt, đọc 2026-11-13) | — |
+| SRC-370 | baoquangninh.vn (Tháng Tám còn vọng mãi chiến công, 2026) | 200 | .txt (tóm tắt, đọc 2026-11-13) | — |
+| SRC-371 | edmoise.sites.clemson.edu/tonkbook2.html | 200 | .txt (tóm tắt, đọc 2026-11-13) | — |
+| SRC-372 | danh sách nguồn Mỹ về Vịnh Bắc Bộ (kết quả tìm web) | 200 | .txt (tóm tắt, đọc 2026-11-13) | — |
