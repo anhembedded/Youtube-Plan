@@ -155,3 +155,4 @@ Quan sát khi lưu: tiêu đề hiện tại của SRC-6 là "Disclosing use of 
 | SRC-342 | https://www.youtube.com/results (tám truy vấn, đo 2026-11-13) | 200 | .tsv (kết quả trang đầu của mỗi truy vấn) | — |
 | SRC-345 | https://support.google.com/youtube/answer/6162278 | 200 | .txt (trích đoạn, đọc 2026-11-13) | — |
 | SRC-346 | https://www.youtube.com/results (mười truy vấn về chiến tranh Việt Nam, đo 2026-11-13) | 200 | .tsv (kết quả trang đầu) | — |
+| SRC-350 | https://www.youtube.com/results (hai mươi truy vấn theo chủ đề video của AMN-13, đo 2026-11-13) | 200 | .tsv (kết quả trang đầu) | — |

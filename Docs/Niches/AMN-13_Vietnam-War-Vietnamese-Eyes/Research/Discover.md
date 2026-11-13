@@ -83,7 +83,7 @@ Mỗi ô là nhận định của trợ lý (một người chấm, chưa kiểm
 | 2 | CR-37 Hợp một người, giọng AI | 🟡 | DA-9 | cùng chuỗi AMN-8; giờ mỗi video Unknown |
 | 2 | CR-22 Chi phí hình mỗi video | 🟡 | DA-9 | ảnh miền công cộng; số đo từ AMN-8 |
 | 2 | CR-44 Nhịp đăng của loạt thử | 🟡 | DA-6, DA-9 | chưa đo |
-| 2 | CR-24 Khoảng trống tiếng Anh | ❔ | DA-7 | cần mẫu 20 chủ đề |
+| 2 | CR-24 Khoảng trống tiếng Anh | 🟡 | DA-7 | mẫu 20 chủ đề (SRC-350, §8): chủ đề nào cũng có video; chưa biết bao nhiêu chủ đề đã có bản kể từ phía Việt |
 
 ## 6. Đối chiếu Clarify
 | Mã Clarify | Với ngách này | Trạng thái |
@@ -115,6 +115,17 @@ R-32 (quảng cáo bị hạn chế vì cảnh đồ họa), R-33 (một chiều
 | DS-2 | Cảnh chiến tranh có thương tích rõ không có quảng cáo trong mọi bối cảnh; kể không đồ họa mới giữ được quảng cáo | A27, R-32, C5 | SRC-345 |
 | DS-3 | Hình Mỹ dùng được; hình và nguồn phía Việt Nam chưa biết quyền | A25, C1, C7 | SRC-104, SRC-313 đến SRC-315, SRC-343 |
 | DS-4 | Dòng này gần AMN-8 (cùng chuỗi, đã có video Đức Phổ): có thể là một dòng của AMN-8 hơn là ngách riêng | G1, Q-026 | Niche AMN-8, video Đức Phổ |
+
+## 6c. Bổ sung từ bản phân tích owner dán (2026-11-13, SRC-349)
+Bản phân tích thứ hai (thứ cấp, chưa kiểm) đồng ý với kết luận trên và thêm các ý sau, ghi ở đây như lựa chọn cho owner, chưa phải thông số chính thức của ngách (mọi quy tắc biên tập chính thức chỉ vào `Channel/` sau khi owner duyệt):
+- **Phễu nội dung:** Shorts 45 đến 90 giây để thử chủ đề, rồi video dài 8 đến 20 phút để lấy độ tin cậy, giờ xem và kho nội dung lâu dài; không cược vào chỉ Shorts. Ý này khớp với Q-024: từ 2027-02-01 chỉ video dài tính vào 8.000 giờ (SRC-340). Chọn phễu là quyết định của owner (Q-024, Q-026), tôi chưa ghi D.
+- **Nguyên tắc biên tập đề xuất:** sự thật trước tiện lợi chính trị; chuyện người trước ca ngợi quân sự; bối cảnh trước giật gân; nhiều nguồn trước một mạch kể; phân biệt sự kiện đã kiểm chứng, ký ức cá nhân, cách diễn giải và điều còn tranh luận. Đây là cách xử lý R-33 và PRB-4; chờ Q-025 của owner.
+- **Ba trụ cột (nguồn lựa chọn cho SL-01 đến SL-04):** (1) trải nghiệm của người Việt (gia đình, trẻ em, làng quê); (2) cùng một sự kiện nhìn từ hai phía (Tết Mậu Thân, Ia Drang); (3) di sản sau chiến tranh (sau 1975, chất độc da cam). Trụ cột 1 hợp lợi thế nguồn của owner nhất.
+- **Khán giả:** người yêu lịch sử Mỹ, cựu binh và gia đình, người yêu lịch sử quân sự, người xem tài liệu trẻ; cộng đồng người Mỹ gốc Việt không có một ký ức thống nhất, nên không giả định một cách diễn giải chung.
+- **Đối thủ nhỏ và nguồn nhân chứng:** "Hearts and Minds War History" (khoảng 5.500 người theo dõi) và "Vietnam Tales" (khoảng 4.900) theo dữ liệu bên thứ ba chưa kiểm: `TODO → De-risk phase` (đọc kênh thật). Dự án My Viet Nam Story (UCI) lưu lời kể nhân chứng: dùng lời kể của người thật cần quyền và sự đồng ý, nên là tư liệu bên thứ ba cần owner duyệt (C7, R-9), chưa dùng.
+- **Điều bản phân tích chưa nêu:** nguồn doanh thu thật (tài trợ, hội viên, tiếp thị liên kết đều chưa có số của dự án); "nguồn tư liệu tốt" chưa có bằng chứng về quyền; và bản phân tích chỉ nhắc ngưỡng kiếm tiền chung, chưa nêu ngưỡng 2027.
+
+**Đo bổ sung 20 chủ đề (SRC-350).** Trang đầu của 20 truy vấn theo chủ đề đề xuất: 14 trong 20 chủ đề có ít nhất ba video trên 100.000 lượt; 18 trong 20 có ít nhất một video dưới ba phút (ít nhất ở Củ Chi và Khe Sanh thì không có). Chủ đề nhiều nhất: Sài Gòn 1975 (9 video trên 100.000), cựu binh hai phía gặp nhau (8), Vịnh Bắc Bộ (6). Hạn chế quan trọng: kết quả đo mức quan tâm chung đến chủ đề, phần lớn là video theo góc nhìn Mỹ hay tư liệu của hãng tin; không đo riêng bản kể từ phía Việt. Vậy A26 vẫn là giả định: chủ đề có người xem, chưa chứng minh được người xem muốn bản của ta. Kiểm bằng loạt thử.
 
 ## 7. Kết luận Gate 2
 Đề nghị: **vào De-risk có điều kiện**, theo góc SL-01 (một sự kiện, nơi hay vật, kể từ nguồn Việt, không đồ họa). Điều kiện: (1) owner nêu giới hạn khi kể (Q-025); (2) spike nguồn hình và quyền nguồn Việt đứng đầu, không video nào trước đó; (3) owner trả lời Q-026 (chung kênh với AMN-8 hay riêng) và Q-024; (4) hình thu nhỏ và tiêu đề không có cảnh đồ họa. Ý kiến phản biện của trợ lý: nên xét kỹ việc đây là một dòng của AMN-8 thay vì ngách riêng, vì cùng dấu hiệu tin cậy, cùng gói dựng và đã có video mẫu. Không tạo kênh, không đăng, không chi tiền, không dùng tư liệu bên thứ ba cho tới khi owner duyệt.
