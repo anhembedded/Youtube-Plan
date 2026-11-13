@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "project": "VP-003",
+  "name": "crowned-buddha-altarpiece-2026",
+  "lang": "en",
+  "built_at": "2026-11-13T09:58:43Z",
+  "inputs": {
+    "script": {
+      "file": "Docs/Niches/AMN-8_Museum-Object-Stories/Videos/crowned-buddha-altarpiece-2026/S2_facts-and-script.md",
+      "sha256_12": "b48fe159371c"
+    },
+    "voice": {
+      "file": "Docs/Niches/AMN-8_Museum-Object-Stories/Videos/crowned-buddha-altarpiece-2026/clips/VA-07_voice.mp3",
+      "sha256_12": "82a0037a7be2"
+    },
+    "subtitles": {
+      "file": "Docs/Niches/AMN-8_Museum-Object-Stories/Videos/crowned-buddha-altarpiece-2026/clips/VA-07_subtitles.srt",
+      "sha256_12": "3c7904188644"
+    },
+    "scenes": {
+      "file": "Docs/Niches/AMN-8_Museum-Object-Stories/Videos/crowned-buddha-altarpiece-2026/produce/VP-003_en/scenes.json",
+      "sha256_12": "04e333a16b40"
+    },
+    "project": {
+      "file": "Docs/Niches/AMN-8_Museum-Object-Stories/Videos/crowned-buddha-altarpiece-2026/produce/VP-003_en/project.json",
+      "sha256_12": "03f63a290553"
+    },
+    "music": {
+      "file": "Docs/Resources/Audio/BGM/BGM-06_ancient-temple-sunset-take1.mp3",
+      "sha256_12": "2a73aaad49d0"
+    }
+  },
+  "output": {
+    "file_name": "crowned-buddha-altarpiece-2026.mp4",
+    "kept_in_repo": false,
+    "size_bytes": 28714174,
+    "duration_s": 130.9,
+    "integrated_lufs": -14.0,
+    "true_peak_db": -1.2,
+    "sha256_12": "17de10e523b2"
+  },
+  "checks": {
+    "flag": [],
+    "review": [
+      "TX-1",
+      "TX-2"
+    ]
+  }
+}

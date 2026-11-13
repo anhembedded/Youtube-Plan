@@ -111,7 +111,7 @@ Objects of Asia. Every object, an overlooked story.
 | :--- | :--- | :--- | :--- | :--- |
 | VA-01 | Ảnh chính *Altarpiece with Buddha Enthroned* (`2479 × 3400 px`): `images/VA-01_buddha-altarpiece-1942.149-print.jpg` | CMA Open Access `1942.149` (`SRC-322`) | CC0 | 2026-11-11 |
 | VA-02 | dropped — đồ họa thước đo `26.8 cm`: thước nay là hiệu ứng FX-04 của vidkit vẽ lúc dựng, không còn là tệp riêng | Tác phẩm tự vẽ | In-house (`SRC-322`) | — |
-| VA-03 | Bản đồ Angkor – gần TP.HCM / Biên Hòa: `clips/VA-03_map-angkor-bienhoa.mp4` (chưa dựng) | `Natural Earth` (`D-022`) | Public Domain | — |
+| VA-03 | Bản đồ Angkor – gần TP.HCM / Biên Hòa: bản Việt `images/VA-03_map-angkor-bienhoa.jpg` (có biên giới quốc gia, D-084); bản Anh `images/VA-03_map-angkor-bienhoa_en.jpg` (chỉ đất liền và bờ biển, không biên giới), tạo ngày 2026-11-13 bằng `.agents/skills/produce-video/scripts/maps.py` với cấu hình `maps_en.json` (cùng tâm và khung với bản Việt), dữ liệu `ne_10m_land` và `ne_10m_coastline` của Natural Earth tải từ `github.com/nvkelso/natural-earth-vector` (owner cho phép tải, chat 2026-11-13) | `Natural Earth` (`D-022`) | Public Domain | — |
 | VA-04 | Ảnh đối chứng *Seated Shakyamuni Buddha* (`2720 × 3400 px`): `images/VA-04_shakyamuni-1970.63-print.jpg` | CMA Open Access `1970.63` (`SRC-324`) | CC0 | 2026-11-11 |
 | VA-05 | Thẻ nguồn 2 lớp 4 giây cuối: dựng trong `segments.py` (`CH-9`, chưa dựng) | Tác phẩm tự vẽ | In-house | — |
 | VA-06 | Ảnh toàn cảnh Angkor Wat (`13136 × 3904 px`, crop 55% đỉnh tháp cổ loại bỏ du khách sân dưới): `images/VA-06_angkor-wat-cc0.jpg` | Wikimedia Commons, KhalidAlzeyoudi (`SRC-331`) | CC0 | 2026-11-11 |

@@ -1,195 +1,211 @@
 1
-00:00:00,000 --> 00:00:02,225
-Look closely at this bronze Buddha.
+00:00:00,000 --> 00:00:02,470
+Take a close look at this bronze sculpture.
 
 2
-00:00:02,779 --> 00:00:05,067
-Why is a figure of meditation wearing a
+00:00:03,259 --> 00:00:06,176
+A Buddha seated in meditation beneath a Bodhi tree.
 
 3
-00:00:05,067 --> 00:00:07,296
-pointed royal crown and heavy jewelry?
+00:00:06,779 --> 00:00:09,659
+Yet one detail immediately stands out:
 
 4
-00:00:07,949 --> 00:00:10,237
-Compare it with a stone Buddha from Mathura,
+00:00:09,659 --> 00:00:11,900
+the figure wears a tall royal crown and
 
 5
-00:00:10,237 --> 00:00:13,098
-in northern India, made about a thousand years earlier.
+00:00:11,900 --> 00:00:14,404
+elaborate jewelry, resembling a sovereign
 
 6
-00:00:13,576 --> 00:00:16,094
-Here, the historical Buddha wears a simple
+00:00:14,404 --> 00:00:16,602
+monarch rather than an ascetic monk.
 
 7
-00:00:16,094 --> 00:00:18,552
-robe, with a coiled topknot and no crown.
+00:00:17,376 --> 00:00:19,711
+If we place this sculpture beside a stone
 
 8
-00:00:19,100 --> 00:00:20,085
-Now step back.
+00:00:19,711 --> 00:00:21,943
+Buddha from Mathura in northern India,
 
 9
-00:00:20,505 --> 00:00:22,888
-This entire bronze altarpiece stands just
+00:00:21,943 --> 00:00:24,364
+created roughly a thousand years earlier,
 
 10
-00:00:22,888 --> 00:00:24,865
-twenty-six point eight centimetres
+00:00:24,364 --> 00:00:26,017
+the contrast is striking.
 
 11
-00:00:24,865 --> 00:00:27,888
-tall—small enough for personal meditation or ritual.
+00:00:26,527 --> 00:00:29,111
+At Mathura, we encounter the familiar image
 
 12
-00:00:28,390 --> 00:00:30,142
-Yet familiar signs remain.
+00:00:29,111 --> 00:00:31,733
+of the historical Buddha,
 
 13
-00:00:30,718 --> 00:00:31,982
-Above the arched niche,
+00:00:31,733 --> 00:00:33,381
+Shakyamuni: dressed in simple monastic
 
 14
-00:00:31,982 --> 00:00:34,512
-the Bodhi tree recalls the Buddha's awakening.
+00:00:33,381 --> 00:00:36,888
+robes, with elongated earlobes and a coiled
 
 15
-00:00:34,911 --> 00:00:37,037
-In his lap rests an object the museum
+00:00:36,888 --> 00:00:39,161
+topknot—the Great Awakened One without crown
 
 16
-00:00:37,037 --> 00:00:38,531
-interprets as a lotus bud.
+00:00:39,161 --> 00:00:40,303
+or royal ornaments.
 
 17
-00:00:39,026 --> 00:00:41,337
-The Cleveland Museum identifies him not as
+00:00:40,868 --> 00:00:43,615
+The bronze image before us tells a different story.
 
 18
-00:00:41,337 --> 00:00:43,703
-the historical Buddha who walked the earth,
+00:00:44,289 --> 00:00:46,480
+According to the Cleveland Museum of Art,
 
 19
-00:00:43,703 --> 00:00:45,628
-but as a transcendent Buddha in the
+00:00:46,480 --> 00:00:48,832
+this altarpiece stands just twenty-six point
 
 20
-00:00:45,628 --> 00:00:46,508
-spiritual realm.
+00:00:48,832 --> 00:00:50,002
+eight centimetres tall.
 
 21
-00:00:46,990 --> 00:00:48,486
-In Khmer Buddhist art,
+00:00:50,550 --> 00:00:53,086
+Small bronzes like this were often used in
 
 22
-00:00:48,486 --> 00:00:51,272
-a crown signals spiritual sovereignty—not
+00:00:53,086 --> 00:00:55,441
+Vajrayana Buddhist practice as personal
 
 23
-00:00:51,272 --> 00:00:52,292
-worldly wealth.
+00:00:55,441 --> 00:00:57,615
+devotional icons or meditation aids.
 
 24
-00:00:52,789 --> 00:00:54,818
-The date raises a bigger paradox.
+00:00:58,181 --> 00:01:00,428
+The tree above recalls the Bodhi tree of
 
 25
-00:00:55,238 --> 00:00:57,640
-This bronze is assigned to Suryavarman the
+00:01:00,428 --> 00:01:03,221
+awakening, while the lotus bud in his hands
 
 26
-00:00:57,640 --> 00:00:59,642
-Second's reign, when Angkor Wat was
+00:01:03,221 --> 00:01:04,233
+symbolizes purity.
 
 27
-00:00:59,642 --> 00:01:00,786
-dedicated to Vishnu.
+00:01:04,817 --> 00:01:07,037
+Yet the crown and jewels indicate this is
 
 28
-00:01:01,230 --> 00:01:03,704
-The royal turn to state Buddhism came later,
+00:01:07,037 --> 00:01:10,015
+not merely the historical teacher who walked the earth.
 
 29
-00:01:03,704 --> 00:01:05,335
-under Jayavarman the Seventh.
+00:01:10,554 --> 00:01:12,807
+In Mahayana and Tantric traditions,
 
 30
-00:01:05,744 --> 00:01:07,873
-Yet Tantric Buddhism was already present
+00:01:12,807 --> 00:01:14,632
+the Buddha is also envisioned in
 
 31
-00:01:07,873 --> 00:01:09,097
-across the Khmer world.
+00:01:14,632 --> 00:01:17,126
+transcendent forms of spiritual perfection.
 
 32
-00:01:09,503 --> 00:01:11,454
-Was Angkor Hindu or Buddhist?
+00:01:17,605 --> 00:01:19,292
+Scholars identify this as the
 
 33
-00:01:11,914 --> 00:01:14,154
-That simple choice misses the story.
+00:01:19,292 --> 00:01:22,356
+Sambhogakaya—the Enjoyment Body of the Buddha.
 
 34
-00:01:14,622 --> 00:01:17,095
-And this Angkor-style bronze was found near
+00:01:22,898 --> 00:01:24,687
+Unlike the humble monk robe,
 
 35
-00:01:17,095 --> 00:01:18,475
-modern Ho Chi Minh City,
+00:01:24,687 --> 00:01:27,355
+the Sambhogakaya is portrayed with crowns
 
 36
-00:01:18,475 --> 00:01:19,395
-far from Angkor.
+00:01:27,355 --> 00:01:30,026
+and jewels, symbolizing perfected wisdom and
 
 37
-00:01:19,810 --> 00:01:22,016
-Cleveland's records trace it through a Paris
+00:01:30,026 --> 00:01:32,696
+accumulated merit rather than worldly power.
 
 38
-00:01:22,016 --> 00:01:24,223
-collection before Paul Mallon sold it to the
+00:01:33,247 --> 00:01:35,027
+The Cleveland Museum identifies the
 
 39
-00:01:24,223 --> 00:01:25,677
-museum in nineteen forty-two.
+00:01:35,027 --> 00:01:36,783
+sculpture with this tradition,
 
 40
-00:01:26,081 --> 00:01:27,648
-Its maker remains unknown.
+00:01:36,783 --> 00:01:38,729
+though the exact identity of the Buddha
 
 41
-00:01:28,191 --> 00:01:30,374
-In an empire that raised monuments to
+00:01:38,729 --> 00:01:39,543
+remains unknown.
 
 42
-00:01:30,374 --> 00:01:32,793
-Vishnu, this small bronze reminds us that
+00:01:40,096 --> 00:01:42,282
+Cast in the mid-twelfth century in Angkor
 
 43
-00:01:32,793 --> 00:01:35,803
-the history of faith rarely followed a simple path.
+00:01:42,282 --> 00:01:44,898
+Khmer style, it was discovered in southern
 
 44
-00:01:36,317 --> 00:01:38,674
-Have you ever heard of a transcendent Buddha before?
+00:01:44,898 --> 00:01:46,924
+Vietnam, near modern Ho Chi Minh City.
 
 45
-00:01:39,070 --> 00:01:40,842
-If you know more about this iconography,
+00:01:47,516 --> 00:01:50,022
+Standing less than thirty centimetres tall,
 
 46
-00:01:40,842 --> 00:01:42,791
-share your thoughts with us in the comments.
+00:01:50,022 --> 00:01:52,385
+a single crown reveals how profoundly
 
 47
-00:01:43,250 --> 00:01:44,464
-Objects of Asia.
+00:01:52,385 --> 00:01:54,741
+ancient traditions imagined the nature of
 
 48
-00:01:44,926 --> 00:01:47,604
-Every object, a detail rarely noticed.
+00:01:54,741 --> 00:01:55,546
+enlightenment.
 
 49
-00:01:47,991 --> 00:01:49,940
-Follow to discover the next story.
+00:01:56,044 --> 00:01:58,194
+Why do you think ancient artisans portrayed
+
+50
+00:01:58,194 --> 00:02:00,343
+the Buddha with the regalia of a sovereign?
+
+51
+00:02:00,845 --> 00:02:02,474
+Share your perspective in the comments.
+
+52
+00:02:02,980 --> 00:02:04,100
+Objects of Asia.
+
+53
+00:02:04,559 --> 00:02:06,891
+Every object, an overlooked story.
