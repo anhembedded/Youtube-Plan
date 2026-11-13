@@ -40,7 +40,7 @@ class TestCardStyles(unittest.TestCase):
     def test_the_text_of_a_styled_card_lists_its_words_and_a_wrong_role_is_refused(self):
         """VK-56: the card reports the words of its text lines (a divider has none); a role that does not exist is a ValueError at once."""
         self.assertEqual(InfoCard(self.LINES, SPAN).text.split()[:3], ["DUC", "PHO,", "1967"])
-        with self.assertRaises(ValueError):
+        with self.assertRaises(VidkitError):
             CardLine("x", "huge")
         self.assertEqual(PanelCardPainter()._as_lines(["a"])[0].style, "strong")
 

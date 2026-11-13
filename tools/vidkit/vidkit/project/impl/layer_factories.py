@@ -34,6 +34,18 @@ def span_of(spec: dict, scope: SceneScope) -> tuple[float, float]:
     return (scope.at(start), scope.at(end))
 
 
+def two_of(spec: dict, scope: SceneScope, key: str) -> tuple:
+    """The two values of `key` (the two pictures of FX-06 and FX-16); another count is a VidkitError that names the scene, not a bare ValueError.
+
+    >>> two_of.__name__
+    'two_of'
+    """
+    value = need(spec, key, scope)
+    if not isinstance(value, (list, tuple)) or len(value) != 2:
+        raise VidkitError(f"the {spec.get('fx', 'effect')} entry needs exactly two `{key}`, got {value!r}", scene=scope.name, fix=f"write two `{key}`, the one above and the one below")
+    return tuple(value)
+
+
 def box_of(spec: dict, scope: SceneScope, key: str = "box") -> tuple[float, float, float, float]:
     box = need(spec, key, scope)
     if len(box) != 4:
@@ -107,7 +119,7 @@ class SplitFactory(LayerFactory):
     """
 
     def make(self, spec: dict, scope: SceneScope) -> Layer:
-        a, b = need(spec, "pictures", scope)
+        a, b = two_of(spec, scope, "pictures")
         fa, fb = (tuple(float(v) for v in box) for box in need(spec, "boxes", scope))
         extra = {}
         if "real_widths" in spec:
@@ -156,7 +168,7 @@ class GridFactory(LayerFactory):
     """
 
     def make(self, spec: dict, scope: SceneScope) -> Layer:
-        a, b = need(spec, "pictures", scope)
+        a, b = two_of(spec, scope, "pictures")
         cells = [GridCell(box_of(c, scope), str(need(c, "label", scope)), scope.at(need(c, "at", scope)), float(c["margin"]) if "margin" in c else None)
                  for c in need(spec, "cells", scope)]
         extra = {k: float(spec[k]) for k in ("split", "slide", "push", "margin") if k in spec}

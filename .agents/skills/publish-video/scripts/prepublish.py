@@ -6,6 +6,8 @@ Prints a Markdown table of PASS/FLAG/REVIEW rows. It checks what a script can ch
 placeholders, lengths, links, state drift, facts comment); wording, policy and fit stay with a person (references/checklist.md).
 """
 import argparse, glob, hashlib, json, os, re, subprocess
+import sys
+if hasattr(sys.stdout, 'reconfigure'): sys.stdout.reconfigure(encoding='utf-8')   # the Vietnamese status line stopped the script on Windows (cp1252) when its output was redirected
 
 def sha12(p):
     h = hashlib.sha256()
@@ -43,22 +45,28 @@ def main():
     res = os.path.join(d, 'Results.md'); rt = open(res, encoding='utf-8').read() if os.path.exists(res) else ''
     row('PP-3', 'Version lock: Results.md logs a review of exactly this file (sha256)', 'found' if sh in rt else 'not found', sh in rt)
     srts = glob.glob(os.path.join(d, 'clips', '*.srt')); row('PP-4', 'Subtitle file exists (SRT)', ', '.join(os.path.basename(s) for s in srts) or 'none', bool(srts))
-    pp = os.path.join(d, 'Publish-Pack.md')
+    pp = next((x for x in (os.path.join(d, 'Publish-Pack.md'), os.path.join(d, 'Publish-Pack_vi.md')) if os.path.exists(x)), os.path.join(d, 'Publish-Pack.md'))   # a Vietnamese pack lives in vi/ as Publish-Pack_vi.md
     if not os.path.exists(pp):
-        row('PP-5', 'Publish-Pack.md exists', 'missing', False)
+        row('PP-5', 'Publish-Pack.md (or Publish-Pack_vi.md) exists', 'missing', False)
     else:
         t = open(pp, encoding='utf-8').read(); bl = blocks(t)
-        row('PP-5', 'Publish-Pack.md exists', 'yes', True)
+        row('PP-5', 'Publish-Pack.md (or Publish-Pack_vi.md) exists', os.path.basename(pp), True)
         left = [h[:40] for h, c in bl if re.search(r'\{[^}\n]{1,80}\}', c)]
         row('PP-6', 'No unfilled {placeholder} in any copy-paste block', str(left) if left else 'none', not left)
         titles = [c.strip() for h, c in bl if 'Title' in h]
         bad = [len(x) for x in titles if len(x) > a.title_max]
         row('PP-7', 'Titles <= %d characters' % a.title_max, str([len(x) for x in titles]), not bad)
-        caps = [(h, c.strip().split('\n')[0]) for h, c in bl if re.search(r'Caption|Description', h) and 'YouTube' not in h and ('2.1' in h or '3.1' in h)]
+        caps = [(h, c.strip().split('\n')[0]) for h, c in bl if re.search(r'Caption|Description', h) and 'YouTube' not in h]
         badc = [len(x) for _, x in caps if len(x) > a.line_max]
         row('PP-8', 'Caption line 1 <= %d characters (D-029)' % a.line_max, str([len(x) for _, x in caps]), not badc)
         desc = ' '.join(c for h, c in bl if '1.2' in h)
-        row('PP-9', 'YouTube description has a transparency block (Image / Script / Narration lines, D-033)', 'yes' if all(k in desc for k in ('Image:', 'Script:', 'Narration:')) else 'missing a line', all(k in desc for k in ('Image:', 'Script:', 'Narration:')), 'REVIEW')
+        if not desc:     # a pack with no YouTube section: the caption of each platform in it must carry the same three credit lines (D-033, CH-5), so the check is not lighter than for a YouTube description
+            marks = (('Image', 'Ảnh'), ('Script', 'Kịch bản'), ('Narration', 'Giọng đọc'))
+            texts = [c for h, c in bl if re.search(r'Caption|Description', h) and 'YouTube' not in h]
+            ok = bool(texts) and all(all(any(k in c for k in alt) for alt in marks) for c in texts)
+            row('PP-9', 'Transparency block (Image / Script / Narration lines, D-033) in the caption of every platform of a pack with no YouTube description', 'yes in %d caption(s)' % len(texts) if ok else 'missing a line or no caption found', ok)
+        else:
+            row('PP-9', 'YouTube description has a transparency block (Image / Script / Narration lines, D-033)', 'yes' if all(k in desc for k in ('Image:', 'Script:', 'Narration:')) else 'missing a line', all(k in desc for k in ('Image:', 'Script:', 'Narration:')))
         linked = re.findall(r'\]\((final/[^)]+\.mp4)\)', t)
         wrong = [l for l in linked if os.path.basename(l) != os.path.basename(cut)]
         row('PP-10', 'Every final/*.mp4 link in the Pack points to the cut', 'links: %s' % (sorted(set(os.path.basename(l) for l in linked)) or 'none'), not wrong)

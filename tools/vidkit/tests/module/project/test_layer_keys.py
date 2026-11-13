@@ -56,6 +56,20 @@ class TestLayerTuningKeys(unittest.TestCase):
         two = CardFactory(TwoLayerCard).make({"fx": "FX-10", "lines": lines, "y": 0.42, "size": 34}, scope())
         self.assertEqual((two._y, two.size), (0.42, 34))
 
+    def test_the_other_keys_of_a_grid_and_a_wrong_number_of_pictures(self):
+        """VK-60 (independent review, 2026-11-13: dropping `since` in the factory was not caught): `since`, `slide`, `push` and `margin` of an FX-16 entry reach the effect, and
+        without them it keeps its own values; a split or a grid with one or three pictures is a VidkitError that names the scene, not a bare ValueError."""
+        entry = {"fx": "FX-16", "pictures": ["A", "B"], "focus": [10, 10, 50, 50], "cells": [{"box": [0, 0, 20, 20], "label": "A", "at": 1.0}]}
+        plain, tuned = GridFactory().make(entry, scope()), GridFactory().make({**entry, "since": 2, "slide": 0.8, "push": 0.1, "margin": 2.0}, scope())
+        self.assertEqual((plain._since, plain._slide, plain._push, plain._margin), (0.0, 0.4, 0.05, 1.7))
+        self.assertEqual((tuned._since, tuned._slide, tuned._push, tuned._margin), (2.0, 0.8, 0.1, 2.0))
+        for factory, spec in ((GridFactory(), entry), (SplitFactory(), SPLIT)):
+            for pictures in (["A"], ["A", "B", "A"]):
+                with self.subTest(type(factory).__name__, pictures=pictures), self.assertRaises(VidkitError) as cm:
+                    factory.make({**spec, "pictures": pictures}, scope())
+                self.assertEqual(cm.exception.scene, "SC-1")
+                self.assertIn("two", str(cm.exception))
+
     def test_a_grid_entry_makes_a_detail_grid_with_its_cells_at_the_voice_cues(self):
         """VK-60: an FX-16 entry gives the effect its two pictures, the focus of the top one and every cell with its box, label and second (a cue of the voice is resolved to
         scene seconds; a margin is kept when the cell has one); a cell without a label is an error that names the effect."""

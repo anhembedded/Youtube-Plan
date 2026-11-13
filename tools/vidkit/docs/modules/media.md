@@ -120,3 +120,4 @@ Nhập `core` qua gói gốc (`Composition`, `MediaFacts`, `VidkitError`), `rend
 | Ngày | Người rà soát | Phát hiện | Kết luận |
 | :--- | :--- | :--- | :--- |
 | — | chưa có | — | gộp với rà soát chung của M, N, O (D-070) |
+| 2026-11-13 | Agent mới, cùng loại mô hình, ngữ cảnh riêng (D-082); nhóm V, W của mốc 5; 12 đột biến (6 bị bắt, 6 không) | Không chặn; test đoạn cắt tiếng chỉ kiểm độ dài | Đã sửa: test nội dung đoạn cắt (cắt từ đúng giây) ở tầng module và tầng integration; xem EPIC-009W, Notes |

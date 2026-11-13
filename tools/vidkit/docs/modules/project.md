@@ -86,6 +86,7 @@ Lỗi là `VidkitError` hay con của nó, nêu tệp, cảnh, giây và cách s
 | VK-59 | `TestVideoScene`, `TestTrackCutter` (module); `TestSceneSlice` (unit, `scene`); `TestVideoSceneCommand` (tích hợp trên `VP-001`) |
 | VK-60 | `TestDetailGrid` (module `fx`); `TestLayerTuningKeys` (khóa của FX-16 trong `scenes.json`); ảnh vàng `FX-16.png` |
 | VK-61 | `TestCaptionsAndPauses` (unit, `audio`); `TestPausesInsideSentences` (module, `audio`); `test_regression_a_caption_does_not_show_during_the_pause_before_its_words` |
+| VK-62 | `test_regression_camera_keys_that_come_out_of_time_order_are_an_error_not_a_back_and_forth` |
 | VK-53 | `TestScaffolder`, `TestVideoNewCommand` |
 | VK-31 | `TestBuildManifest`, `TestManifestEdges`, `TestVideoCheckManifest` (manifest); `TestVideoMake` (thứ tự các bước, dừng ở bước hỏng, hàng `FLAG`, phụ đề được manifest bảo chứng không làm lại; dựng và đo được thay bằng giả, bản chạy thật là lần chạy tay trên `VP-001`) |
 | VK-52 | tích hợp: dự án video 07 đủ, id duy nhất và có trong mục lục |
@@ -108,3 +109,4 @@ Lỗi là `VidkitError` hay con của nó, nêu tệp, cảnh, giây và cách s
 | Ngày | Người rà soát | Phát hiện | Kết luận |
 | :--- | :--- | :--- | :--- |
 | 2026-11-12 | Agent mới, cùng loại mô hình, ngữ cảnh riêng; 11 đột biến (10 bị bắt) | Không chặn; 4 cần sửa, 8 nhỏ; đã sửa: thiếu test cho `video-make`, manifest sai hình dạng làm `check` đổ, phụ đề đã duyệt có thể bị làm lại sau checkout mới, mã băm đầu ra chưa có test, đầu vào thiếu hay ngoài repo, manifest cũ còn lại khi dựng lại hỏng, `FLAG` thành cảnh báo | Một lượt, cùng loại mô hình |
+| 2026-11-13 | Agent mới, cùng loại mô hình, ngữ cảnh riêng (D-082); nhóm V, W của mốc 5; 12 đột biến (6 bị bắt, 6 không) | Không chặn; yếu ở VK-57 (bản kê và kiểm tệp nhạc không test), VK-55 ("không sửa tệp" chỉ là lời), VK-59 (đoạn tiếng) | Đã sửa VK-57 và VK-59; VK-55 để mở (nhỏ); xem EPIC-009W, Notes |

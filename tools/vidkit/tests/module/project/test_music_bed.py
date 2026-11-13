@@ -1,4 +1,5 @@
 import dataclasses
+import json
 import tempfile
 import unittest
 from pathlib import Path
@@ -37,6 +38,33 @@ class TestMusicBed(unittest.TestCase):
         with self.assertRaises(VidkitError) as cm:
             self.build(data)
         self.assertIn("26", str(cm.exception))
+
+
+
+class TestMusicInputs(unittest.TestCase):
+    def test_the_music_file_is_an_input_of_the_manifest_and_of_the_project_check(self):
+        """VK-57 (independent review, 2026-11-13: both lines could be removed and every test stayed green): a project with a music file has it among the inputs of its build
+        manifest (a changed bed makes the manifest stale, naming `music`), and a music file that does not exist is a PROJECT-INPUT finding of `video-check`."""
+        import dataclasses
+        from tests.module.project.test_manifest import FixedClock, make as make_repo, write
+        from vidkit.assets import MarkdownAssetRegister
+        from vidkit.project import FileProjectChecker, JsonBuildManifest
+        with tempfile.TemporaryDirectory() as tmp:
+            repo, folder, project = make_repo(Path(tmp))
+            bed = repo / "bed.mp3"                                             # inside the repository, as the manifest writes paths from its root
+            bed.write_bytes(b"bed bytes")
+            project = dataclasses.replace(project, music=bed)
+            manifest = JsonBuildManifest(repo, FixedClock())
+            doc = json.loads(write(manifest, project, folder).read_text(encoding="utf-8"))
+            self.assertIn("music", doc["inputs"])
+            self.assertEqual(manifest.check(project), [])
+            bed.write_bytes(b"another bed")
+            found = manifest.check(project)
+            self.assertEqual([f.code for f in found], ["MANIFEST-STALE"])
+            self.assertIn("music", found[0].message)
+            bed.unlink()
+            missing = [f for f in FileProjectChecker(MarkdownAssetRegister()).check(project) if f.code == "PROJECT-INPUT" and "music" in f.message]
+            self.assertEqual(len(missing), 1)
 
 
 if __name__ == "__main__":

@@ -5,7 +5,7 @@ from pathlib import Path
 
 from tests.fakes.doubles import FACTS_OK, FakeImageSource, FakeStopwatch, FixedClock, FixedProbe, RecordingEncoder, RecordingReporter, make_ctx, make_picture
 from vidkit.audio import WaveTrackWriter
-from vidkit.core import MediaFacts
+from vidkit.core import MediaFacts, VidkitError
 from vidkit.core import Composition, PillowTextRenderer
 from vidkit.niche import SingleObjectUseCase
 from vidkit.project import BuildRequest, Dependencies, JsonManifestWriter, StandardClipBuilder
@@ -42,10 +42,11 @@ class TestProject(unittest.TestCase):
         self.assertEqual(len(enc.frames), 60)
 
     def test_build_stops_on_lint_failure(self):
-        """VK-16: an empty source stops the build before any frame is rendered."""
+        """VK-16: an empty source stops the build before any frame is rendered (the use case refuses it first, as the other four do; the source line rule of the lint is the
+        second line of defence for a scene that is built some other way)."""
         ctx, enc = make_ctx(), RecordingEncoder()
         with tempfile.TemporaryDirectory() as tmp:
-            with self.assertRaises(LintFailed):
+            with self.assertRaises(VidkitError):
                 self._builder(enc, ctx).build(BuildRequest(Path("x.png"), "Hi", " ", Path(tmp), Composition(270, 480, 30, 2.0)))
         self.assertEqual(enc.calls, [])
 

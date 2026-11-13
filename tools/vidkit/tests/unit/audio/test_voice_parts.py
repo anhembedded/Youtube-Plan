@@ -72,6 +72,8 @@ class TestCaptionsAndPauses(unittest.TestCase):
         paused = CharShareCaptionSplitter().split(self.SENTENCE, 0.0, 9.0, [Pause(0.5, 2.0)])
         self.assertEqual([c.text for c in plain], [c.text for c in paused])
         self.assertTrue(all(not 0.5 < c.end < 2.0 for c in paused))
+        self.assertAlmostEqual(plain[0].end, 3.156, places=3)       # 27 of 78 characters of the whole 9 s
+        self.assertAlmostEqual(paused[0].end, 4.130, places=3)      # 27 of 78 characters of the 7.5 s of speech, plus the 1.5 s pause before it
 
     def test_a_pause_far_from_every_boundary_changes_no_start(self):
         """VK-61: a pause in the middle of a caption (more than `reach` from a boundary) moves nothing to its end: the boundary stays where the speech share puts it."""

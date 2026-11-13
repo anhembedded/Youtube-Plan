@@ -58,6 +58,8 @@ class TestTraceability(unittest.TestCase):
 KNOWN_DEFECTS = {
     "Vietnamese finding stopped video-make when its output was redirected on Windows (video 06, 2026-11-13)": ("test_regression_vietnamese_findings_print_when_output_is_redirected_on_windows", None),
     "caption shown while the voice was still silent, before its words (video 06, 2026-11-13)": ("test_regression_a_caption_does_not_show_during_the_pause_before_its_words", None),
+    "camera keys written in the voice's order came out of time order and the camera went back and forth (video 06, 2026-11-13)": ("test_regression_camera_keys_that_come_out_of_time_order_are_an_error_not_a_back_and_forth", None),
+    "caption left with no time when two boundaries moved to the end of one pause (independent review, 2026-11-13)": ("test_regression_pauses_close_together_never_leave_a_caption_with_no_time", None),
     "sub-pixel jitter": ("test_regression_camera_subpixel_push_has_no_jitter", None),
     "hole under translucent text": ("test_regression_translucent_text_leaves_no_hole", None),
     "font not found": ("test_regression_font_found_from_other_working_directory", None),

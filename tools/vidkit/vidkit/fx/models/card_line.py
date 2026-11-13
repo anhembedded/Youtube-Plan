@@ -3,6 +3,8 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 
+from vidkit.core import VidkitError
+
 __all__ = ["CARD_STYLES", "CardLine"]
 
 CARD_STYLES = ("title", "strong", "body", "accent", "rule")
@@ -21,4 +23,4 @@ class CardLine:
 
     def __post_init__(self) -> None:
         if self.style not in CARD_STYLES:
-            raise ValueError(f"card line style `{self.style}` is not one of {', '.join(CARD_STYLES)}")
+            raise VidkitError(f"card line style `{self.style}` is not one of {', '.join(CARD_STYLES)}", fix="use title, strong, body, accent or rule")

@@ -26,7 +26,12 @@ class TestVideoSceneCommand(unittest.TestCase):
             facts = probe.facts(clip)
             self.assertEqual((facts.width, facts.height, facts.video_streams), (1080, 1920, 1))
             self.assertAlmostEqual(facts.duration, slot.frames / project.fps, delta=0.1)
-            self.assertTrue(clip.with_suffix(".wav").is_file())
+            self.assertEqual(facts.audio_streams, 1)
+            from tests.fakes.voices import rms
+            fps = project.fps
+            whole, part = Path(tmp) / f"{project.name}_mix.wav", clip.with_suffix(".wav")
+            window = rms(whole, slot.start / fps, slot.start / fps + 3.0)          # the part of the mix that plays at the start of this scene
+            self.assertAlmostEqual(rms(part, 0.0, 3.0) / max(window, 1), 1.0, delta=0.05)
         with tempfile.TemporaryDirectory() as tmp:
             self.assertEqual(main(["video-scene", str(VIDEO), "SC-99", "--out", tmp, "--repo", str(ROOT)]), 1)
             self.assertEqual(list(Path(tmp).glob("*.mp4")), [])

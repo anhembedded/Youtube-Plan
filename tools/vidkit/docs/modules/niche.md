@@ -104,4 +104,4 @@ classDiagram
 ## 11. Nhật ký rà soát độc lập
 | Ngày | Người rà soát | Phát hiện | Kết luận |
 | :--- | :--- | :--- | :--- |
-| chưa | — | — | xem EPIC-009V, Notes |
+| 2026-11-13 | Agent mới, cùng loại mô hình, ngữ cảnh riêng (D-082); nhóm V, W của mốc 5; 12 đột biến (6 bị bắt, 6 không) | Không chặn; 2 cần sửa: `SingleObjectUseCase` không kiểm dòng nguồn trống (VK-16), tình huống chưa có test lỗi; SAD và `niche.md` nói khác mã | Đã sửa: kiểm nguồn dùng chung (`requirements.py`), test `test_requirements.py`, SAD và docstring đồng bộ; xem EPIC-009W, Notes |

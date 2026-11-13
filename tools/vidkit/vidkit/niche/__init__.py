@@ -1,4 +1,4 @@
-"""niche: niche profiles and use cases (SAD section 4). Skeleton: one profile type and the "one object" use case."""
+"""niche: niche profiles and the use cases that turn data into a scene (SAD section 4): one object, comparison, map journey, archive photo and timeline."""
 from .contracts.image_source import ImageSource
 from .contracts.use_case import UseCase
 from .impl.single_object_use_case import SingleObjectUseCase

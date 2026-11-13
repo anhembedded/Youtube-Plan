@@ -111,7 +111,11 @@ class ProjectVideoBuilder(VideoBuilder):
     def _camera(self, name: str, spec: dict, scope: SceneScope):
         picture = scope.pictures[spec["picture"]]
         ratio = scope.size[1] / scope.size[0]
-        keys = sorted((CameraKey(scope.at(k["t"]), CameraBox(float(k["x"]), float(k["y"]), float(k["w"]) * ratio)) for k in spec["keys"]), key=lambda k: k.time)
+        keys = [CameraKey(scope.at(k["t"]), CameraBox(float(k["x"]), float(k["y"]), float(k["w"]) * ratio)) for k in spec["keys"]]
+        late = next((i for i, (a, b) in enumerate(zip(keys, keys[1:]), 1) if b.time < a.time), None)
+        if late is not None:
+            raise VidkitError(f"the keys of camera {name} are not in time order: key {late + 1} ({keys[late].time:.2f} s) comes before key {late} ({keys[late - 1].time:.2f} s) once the cues of the voice are resolved "
+                              "(the camera would go back and forth between them)", scene=scope.name, fix="change the `plus` of the keys so each one is later than the one before, or reorder them (VK-62)")
         return self._cameras.build(keys, picture.image.size, scope.size)
 
     def _frame_layers(self, spec: dict, scope: SceneScope, span: SceneSpan, cues: list[Cue]) -> list[Layer]:

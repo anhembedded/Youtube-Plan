@@ -41,6 +41,18 @@ class TestTrackCutter(unittest.TestCase):
                 with self.subTest((start, seconds)), self.assertRaises(MediaError):
                     FfmpegTrackCutter().cut(source, start, seconds, Path(tmp) / "bad.wav")
 
+    def test_the_cutter_takes_the_part_that_begins_where_asked_not_the_start_of_the_file(self):
+        """VK-59 (independent review, 2026-11-13: a cut from second 0 was not caught): in a track that is silent for 1 s and then a loud tone, the second beginning at 1 s is
+        loud and the second beginning at 0 s is silent."""
+        from tests.fakes.voices import rms, write_voice
+        with tempfile.TemporaryDirectory() as tmp:
+            write_voice(Path(tmp) / "t.wav", [(1.0, 20000)], gap=0.2, lead=1.0, tail=0.2)
+            late = FfmpegTrackCutter().cut(Path(tmp) / "t.wav", 1.1, 0.8, Path(tmp) / "late.wav")
+            early = FfmpegTrackCutter().cut(Path(tmp) / "t.wav", 0.0, 0.8, Path(tmp) / "early.wav")
+            loud, quiet = rms(late, 0.0, 0.7), rms(early, 0.0, 0.7)
+        self.assertGreater(loud, 1000)
+        self.assertLess(quiet, 50)
+
 
 if __name__ == "__main__":
     unittest.main()

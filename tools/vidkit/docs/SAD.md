@@ -77,7 +77,7 @@ Mũi tên là "nhập" (import) ở mức mã, theo D-072: cổng là lớp tr�
 | `media` | Chỗ duy nhất gọi ffmpeg và ffprobe | chạy lệnh, đường dẫn đa hệ điều hành, đo thời lượng và âm lượng; cài các cổng của `render`, `qa` và `audio` | `core`, `render`, `qa`, `audio` | các lệnh `subprocess` rải rác |
 | `render` | Biến cảnh thành tệp | dựng khung `t`, mã hóa (cổng `Encoder`), dựng song song theo dãy khung liên tiếp, mức nháp và cuối, (sau) bộ nhớ đệm | `core`, `scene` | `encode`, `run`, `Clip`, `jobs` |
 | `qa` | Kiểm chất lượng | lint tĩnh trên đồ thị lớp; kiểm trên video (`VI-1`, `VI-2`, `MO-8`, `MO-10`, `AU-1`, `AU-4`, `TX-*`); tờ ghép từng giây (khai báo cổng đo cho `media` cài) | `core`, `scene` | `probe.py`, `report`, `test_orient_rules` |
-| `niche` | Dữ liệu ngách và tình huống mẫu | hồ sơ (màu, font, vùng an toàn, thẻ cuối), hàm "dữ liệu thành cảnh": hiện vật đơn, so sánh, bản đồ, ảnh tư liệu, mốc thời gian | `core`, `scene`, `fx` | `sc1` đến `sc8` của `segments.py` |
+| `niche` | Dữ liệu ngách và tình huống mẫu | hồ sơ (màu, font), hàm "dữ liệu thành cảnh" (vùng an toàn, thẻ cuối và kiểm bản đồ do gói ngách ở `project` giữ, VK-17, 36, 38): hiện vật đơn, so sánh, bản đồ, ảnh tư liệu, mốc thời gian | `core`, `scene`, `fx` | `sc1` đến `sc8` của `segments.py` |
 | `project` | Ghép thành quy trình | CLI, quy trình D-056 (`video-make`), manifest, gói ngách; **nhập mọi mô-đun** (gốc ghép nối) | tất cả | `build.py` |
 
 ## 5. Giao diện của các khái niệm chính

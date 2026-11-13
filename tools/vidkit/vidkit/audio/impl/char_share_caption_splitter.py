@@ -20,6 +20,8 @@ class CharShareCaptionSplitter(CaptionSplitter):
     ['Look at the handle, not the blade.']
     """
 
+    APART = 0.2        # two edges are at least this far apart: moving an edge to the end of a pause must not leave a caption with no time (VK-61)
+
     def __init__(self, max_chars: int = 44, punctuation_min: int = 20, min_seconds: float = 0.8, merge_max: int = 68, reach: float = 0.4, punctuation_reach: float = 1.0) -> None:
         self._max, self._punct, self._min, self._merge = max_chars, punctuation_min, min_seconds, merge_max
         self._reach, self._punct_reach = reach, punctuation_reach
@@ -65,9 +67,12 @@ class CharShareCaptionSplitter(CaptionSplitter):
                 cursor = nxt
             return out
         speech, done, edges = (end - start) - sum(b - a for a, b in inner), 0, [start]
-        for chunk in chunks[:-1]:
+        for i, chunk in enumerate(chunks[:-1], 1):
             done += len(chunk)
-            edges.append(self._move_past_pauses(self._at_speech_time(start, done / total * speech, inner), inner, chunk[-1] in ".,:;?\""))
+            raw = self._at_speech_time(start, done / total * speech, inner)
+            moved = self._move_past_pauses(raw, inner, chunk[-1] in ".,:;?\"")
+            room = end - self.APART * (len(chunks) - i)                 # the captions still to come need this much of the sentence
+            edges.append(moved if edges[-1] + self.APART <= moved <= room else min(max(raw, edges[-1] + self.APART), room))
         edges.append(end)
         return [Cue(a, b, c) for a, b, c in zip(edges, edges[1:], chunks)]
 

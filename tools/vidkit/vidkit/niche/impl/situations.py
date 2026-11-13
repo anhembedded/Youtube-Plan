@@ -11,10 +11,7 @@ from ..models.requests import ArchivePhotoRequest, ComparisonRequest, MapJourney
 __all__ = ["ArchivePhotoUseCase", "ComparisonUseCase", "MapJourneyUseCase", "TimelineUseCase"]
 
 
-def _need(text: str, name: str) -> None:
-    """A source line is required: a picture without one cannot be credited (VK-16)."""
-    if not text.strip():
-        raise VidkitError(f"the {name} of the scene is empty", fix=f"give the {name} of the picture")
+from .requirements import need_text as _need
 
 
 class ComparisonUseCase(UseCase):
