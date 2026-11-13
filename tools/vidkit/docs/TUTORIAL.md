@@ -101,7 +101,7 @@ Một video có thể có hai dự án (`VP-001_en`, `VP-002_vi`) dùng chung `s
 ## 7. Từ mẫu sang video thật
 1. **Gói ngách:** thêm `Docs/Niches/<NGÁCH>_<tên>/pack.json` (mẫu: `DEMO_Sample/pack.json`; thực tế: `AMN-8_Museum-Object-Stories/pack.json`). Một ngách một gói; gói chỉ ghi điều ngách quyết, còn lại lấy mặc định.
 2. **Thư mục video:** `Videos/<chủ-đề>-<năm>/` có kịch bản (bảng cảnh và sổ tài sản), `images/` (tên tệp bắt đầu bằng mã `VA-nn`), `clips/` (giọng thật và phụ đề), `sounds` hoặc `repo:` tới thư mục tiếng động.
-3. **Dự án:** `produce/VP-nnn_<ngôn-ngữ>/project.json` với số `VP` chưa dùng (ghi vào `Videos/README.md` của ngách); số 900 trở lên dành cho mẫu.
+3. **Dự án:** một lệnh: `python3 -m vidkit video-new <thư mục video>` tạo `produce/VP-nnn_<ngôn-ngữ>/` với `project.json`, `scenes.json` rỗng và `README.md`, lấy số `VP` kế tiếp chưa dùng của kho (số 900 trở lên dành cho mẫu) và thêm hàng vào `Videos/README.md` của ngách. Bản ngôn ngữ thứ hai: `video-new <thư mục video> --lang vi --like <thư mục dự án đầu>` (dùng chung `scenes.json`). Tên tệp giọng, phụ đề và kịch bản theo quy ước; khác thì truyền `--script`, `--voice`, `--subtitles`.
 4. **Cảnh:** viết `scenes.json` theo kịch bản; chỉnh bằng `video-frame`; lint bằng `--lint-only`.
 5. **Giọng thật:** thay `clips/voice.mp3` bằng giọng đọc kịch bản; `video-subtitles --force` làm lại phụ đề; nghe lại các câu có `NOTE`.
 6. **Dựng:** `video-make`; xem tờ ghép và các hàng `REVIEW`; quyết định đăng thuộc về owner.

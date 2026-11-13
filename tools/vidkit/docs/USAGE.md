@@ -12,6 +12,8 @@
 - **Tiếp theo:** thêm bước nào cần thì ghi ở [SPEC](SPEC.md).
 
 ## 1. Chạy một video
+Video mới: bắt đầu bằng `python3 -m vidkit video-new <thư mục video>` (mục 2) rồi viết các đầu vào nó nêu.
+
 Chạy từ `tools/vidkit` (thêm `--repo <gốc repo>` nếu thư mục video không nằm trong repo Git):
 ```bash
 python3 -m vidkit video-check  <thư mục video>                 # đầu vào đủ chưa, manifest còn khớp không
@@ -22,6 +24,7 @@ python3 -m vidkit video-make   <thư mục video>/produce/VP-001_en   # cả quy
 ## 2. Các lệnh
 | Lệnh | Việc | Ghi chú |
 | :--- | :--- | :--- |
+| `video-new <thư mục video> [--lang vi] [--like <dự án>]` | **tạo nhanh dự án**: thư mục `produce/VP-nnn_<ngôn ngữ>/` với `project.json`, `scenes.json` rỗng và `README.md`, số `VP` kế tiếp, hàng trong `Videos/README.md` của ngách | `--like` dùng chung `scenes.json` của dự án đã có (bản ngôn ngữ thứ hai); `--size 1080x1920 --fps 30`; `--script/--voice/--subtitles` khi tên tệp không theo quy ước |
 | `video-check <video\|dự án>` | đầu vào, sổ tài sản `VA-nn`, gói ngách, manifest còn khớp không | báo `MANIFEST-STALE` khi giọng, phụ đề, kịch bản, `scenes.json` hay `project.json` đổi sau lần dựng |
 | `video-frame <dự án> --at 12.5 40` | vẽ vài khung (giây của video) ra PNG, không dựng cả video | để chỉnh hộp camera, nhanh |
 | `video-subtitles <dự án> [--force] [--accept]` | làm SRT từ giọng và kịch bản khi tệp cũ hơn | có ghi chú "nghe lại" thì không ghi cho tới khi `--accept` |

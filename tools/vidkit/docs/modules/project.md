@@ -3,7 +3,7 @@
 **Trạng thái:** v0.2 (tài liệu sống theo D-075), viết cùng mã ở EPIC-009U; một lượt rà soát cùng loại mô hình (D-070). **Thuật ngữ:** [Vocabulary §4](../../../../Docs/VOCABULARY/README.md#4-thuật-ngữ-bộ-công-cụ-dựng-video-vidkit). **Kiến trúc:** [SAD](../SAD.md) §4. **Quy tắc mã:** `.agents/rules/vidkit-code-rules.md`.
 
 ## At a glance
-- **Việc của mô-đun:** gốc ghép nối (composition root): chỉ `project` nhập các bộ cài đặt cụ thể và nối chúng. Đọc dự án video (`project.json`), kiểm đầu vào và sổ tài sản (VK-20), dựng cảnh từ dữ liệu (`scenes.json`), và các lệnh: `video-check`, `video-frame`, `video-subtitles`, `video-retime`, `video-build`, `video-review`, **`video-make`** (cả quy trình một lệnh) và `fx-demos`. **Manifest bản dựng giản đồ 1** (VK-31).
+- **Việc của mô-đun:** gốc ghép nối (composition root): chỉ `project` nhập các bộ cài đặt cụ thể và nối chúng. Đọc dự án video (`project.json`), kiểm đầu vào và sổ tài sản (VK-20), dựng cảnh từ dữ liệu (`scenes.json`), và các lệnh: `video-new`, `video-check`, `video-frame`, `video-subtitles`, `video-retime`, `video-build`, `video-review`, **`video-make`** (cả quy trình một lệnh) và `fx-demos`. **Manifest bản dựng giản đồ 1** (VK-31).
 - **Không làm:** quy tắc riêng của kênh (ngưỡng lint, hồ sơ rà soát, vùng an toàn): vào gói ngách (EPIC-009V, D-077); logic dựng hình, âm thanh hay đo: ở các mô-đun khác.
 - **Phụ thuộc:** mọi mô-đun khác (là gốc ghép nối).
 - **Yêu cầu phục vụ:** VK-20, VK-30, VK-31, VK-34, VK-42, VK-44, VK-52; D-056, D-076, D-080, D-081.
@@ -51,6 +51,7 @@ classDiagram
 | `JsonBuildManifest(repo_root, clock)` | | giản đồ 1: dự án, thời gian, đầu vào (`script`, `voice`, `subtitles`, `scenes`, `project`) mỗi cái một đường dẫn từ gốc repo viết bằng `/` và 12 ký tự băm SHA-256; đầu ra (tên tệp, `kept_in_repo` sai, cỡ, độ dài, LUFS, đỉnh, băm); số `FLAG` và `REVIEW`. Tệp văn bản băm sau khi đổi `\\r\\n` thành `\\n` nên checkout Windows không làm manifest cũ giả. So mã băm, không so giờ: đúng trên mọi máy. Đường dẫn có `\\` đọc như `/` | |
 | `ProjectVideoBuilder(..., meter)` | `build(project)` | thêm: `voice_mean_db` bỏ trống thì đo tệp giọng; `sound_levels` chỉ ghi độ lệch thì đo tệp tiếng động; bảng đầy đủ không cần máy đo | `VidkitError` nêu tệp và cảnh khi cần đo mà không có máy đo |
 | Lệnh `video-make` | `run_video_make(args, workers)` | năm bước, dừng ở bước đầu tiên hỏng; thoát 1 khi bước hỏng hay có hàng kiểm `FLAG` | |
+| `ProjectScaffolder` (cổng), `FileProjectScaffolder(repo_root)` | `create(ScaffoldRequest)`: tạo `produce/VP-nnn_<ngôn ngữ>/` (số kế tiếp chưa dùng của kho, không tính số mẫu từ 900) với `project.json` (đầu vào theo quy ước, đường dẫn `/`), `scenes.json` rỗng hoặc `inputs.scenes` dùng chung (`--like`), `README.md`, và thêm hàng vào `Videos/README.md` của ngách; lệnh `video-new`. VK-53 | `VidkitError` khi thiếu thư mục video, không đọc được ngách, hay thiếu `scenes.json` của dự án dùng chung |
 | Lệnh `video-check` | | thêm kiểm manifest | |
 
 ## 4. Phụ thuộc
@@ -77,6 +78,7 @@ Lỗi là `VidkitError` hay con của nó, nêu tệp, cảnh, giây và cách s
 | :--- | :--- |
 | VK-20 | `video-check` và sổ tài sản (EPIC-009Q) |
 | VK-30 | `TestProjectVideoBuilder`, `TestMeasuredLevels`, tích hợp trên `VP-001` |
+| VK-53 | `TestScaffolder`, `TestVideoNewCommand` |
 | VK-31 | `TestBuildManifest`, `TestManifestEdges`, `TestVideoCheckManifest` (manifest); `TestVideoMake` (thứ tự các bước, dừng ở bước hỏng, hàng `FLAG`, phụ đề được manifest bảo chứng không làm lại; dựng và đo được thay bằng giả, bản chạy thật là lần chạy tay trên `VP-001`) |
 | VK-52 | tích hợp: dự án video 07 đủ, id duy nhất và có trong mục lục |
 
