@@ -249,7 +249,8 @@ def check_backbone():
         # 7d. Any video folder in De-risk that has a rendered final cut (final/*.mp4) must also have its Publish-Pack.md,
         #     and Publish-Pack.md is mechanically checked against the Audience Experience (AX) and mobile UI rules.
         pp_path = os.path.join(d, "Publish-Pack.md")
-        manifests = glob.glob(os.path.join(d, "build-manifest*.json")) + glob.glob(os.path.join(d, "vi", "build-manifest*.json"))
+        kit_manifests = glob.glob(os.path.join(d, "produce", "VP-*", "build-manifest.json"))
+        manifests = glob.glob(os.path.join(d, "build-manifest*.json")) + glob.glob(os.path.join(d, "vi", "build-manifest*.json")) + kit_manifests
         if (glob.glob(os.path.join(d, "final/*.mp4")) or manifests) and not os.path.exists(pp_path):
             fail(rel, "video folder has final/*.mp4 but lacks Publish-Pack.md for copy-paste uploading across YouTube, TikTok and Facebook Reels")
         # 7e. D-056: a final cut in the repository only for the videos made before it; every build manifest is whole and current.
@@ -262,6 +263,15 @@ def check_backbone():
                 man = json.loads(read(mp_rel))
             except ValueError as e:
                 fail(mp_rel, f"build manifest is not valid JSON: {e}")
+                continue
+            if mp in kit_manifests:
+                # D-083: the manifest of a vidkit build (video-make): every input it names exists and is as it was built (a text input may have either line ending)
+                for key, inp in man.get("inputs", {}).items():
+                    f = inp.get("file") or ""
+                    if not f or not os.path.exists(os.path.join(ROOT, f)):
+                        fail(mp_rel, f"vidkit build manifest input '{key}' is missing in the repository: {f}")
+                    elif inp.get("sha256_12") not in (text_sha12_variants(f) if f.endswith((".srt", ".json", ".md")) else {file_sha12(f)}):
+                        fail(mp_rel, f"input '{key}' ({f}) changed after this build: run video-make again, then review the new cut (D-056)")
                 continue
             lacking = [k for k in MANIFEST_KEYS if k not in man]
             if lacking:
