@@ -1,7 +1,7 @@
 # EPIC-011 — Tracking
 
 - **Epic:** [README](README.md)
-- **Status:** ✅ Done — chờ owner duyệt Gate 2 của AMN-13
+- **Status:** ✅ Done — Gate 2 của AMN-13 qua 2026-11-13 (D-092)
 - **Target completion:** None — không có deadline ([Clarify §5.1](../../../Docs/Project-Management/Initiation-phase/Clarify/Clarify.md), C4)
 - **Renders:** GitHub Markdown, VS Code Mermaid preview, or mermaid.live.
 
@@ -18,7 +18,7 @@ gantt
     section Discover
     EPIC-011A Nghien cuu cac mang        :done, a, 2026-11-13, 1d
     EPIC-011B Tong hop va de xuat Gate 2 :done, b, after a, 1d
-    Owner duyet Gate 2 AMN-13            :milestone, m1, after b, 0d
+    Owner duyet Gate 2 AMN-13            :done, milestone, m1, after b, 0d
 ```
 
 ---

@@ -1,6 +1,6 @@
 # EPIC-011 — Discover ngách Chiến tranh Việt Nam từ góc nhìn người Việt, thị trường Mỹ (AMN-13)
 
-- **Status:** ✅ Done (2026-11-13) — Discover mỏng xong; chờ owner duyệt Gate 2
+- **Status:** ✅ Done (2026-11-13) — Discover mỏng xong; Gate 2 PASS có điều kiện ([D-092](../../../Docs/Decisions/D-092_amn13-gate2-pass-to-derisk.md)); De-risk ở [EPIC-012](../EPIC-012_derisk-vietnam-war-vietnamese-eyes/README.md)
 - **Origin:** Owner, 2026-11-13: *"vậy làm cái này nè 'Video ve chienn tranh viet nam, nhung goc nhin cua nguoi viet nam, thi truong My'"* ([D-087](../../../Docs/Decisions/D-087_hold-amn12-open-amn13.md))
 - **North star:** [Niche.md](../../../Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Niche.md); [Discover của ngách](../../../Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Research/Discover.md); tiêu chí [Niche-Criteria](../../../Docs/Project-Management/Initiation-phase/Discover/Frameworks/Niche-Criteria.md)
 - **Phases:** Charter: skipped — D-087 cho phạm vi · Discover: written — output ở thư mục ngách; epic chỉ lập kế hoạch và theo dõi

@@ -13,7 +13,7 @@ Nguồn: [Docs/README.md §1a](README.md#1a-waiting-for-the-owner).
 
 ## 2. Khoảng cách tới video thử đầu tiên
 1 video thử đã đăng.
-- Epic De-risk trên bảng: [EPIC-006](../Tasks/epics/EPIC-006_derisk-museum-object-stories/README.md) (🟡 In progress (video 01 đã đăng YouTube, TikTok)); [EPIC-008](../Tasks/epics/EPIC-008_derisk-software-engineering-thinking/README.md) (⏸ Tạm dừng (D-085, 2026-11-13))
+- Epic De-risk trên bảng: [EPIC-006](../Tasks/epics/EPIC-006_derisk-museum-object-stories/README.md) (🟡 In progress (video 01 đã đăng YouTube, TikTok)); [EPIC-008](../Tasks/epics/EPIC-008_derisk-software-engineering-thinking/README.md) (⏸ Tạm dừng (D-085, 2026-11-13)); [EPIC-012](../Tasks/epics/EPIC-012_derisk-vietnam-war-vietnamese-eyes/README.md) (🟡 In progress)
 - Việc chờ owner: 3 (§1).
 
 ## 3. Ngách
@@ -31,7 +31,7 @@ Nguồn: [Sổ ngách](Niches/README.md).
 | [AMN-9_Jobs-Before-and-After-AI](Niches/AMN-9_Jobs-Before-and-After-AI/Niche.md) | Nghề trước và sau AI (TP-7) | Chưa tạo | **Ứng viên làm video thử** ([D-013](Decisions/D-013_pilot-candidates-n2-and-tp7.md)); Discover sau khi AMN-8 xong De-risk (D-017) |
 | [AMN-11_Software-Engineering-Thinking](Niches/AMN-11_Software-Engineering-Thinking/Niche.md) | Tư duy kỹ sư phần mềm thời AI, Việt Nam trước | [EPIC-007](../Tasks/epics/EPIC-007_discover-software-engineering-thinking/README.md), [EPIC-008](../Tasks/epics/EPIC-008_derisk-software-engineering-thinking/README.md) | **Gate 2 PASS vào De-risk có điều kiện** ([D-041](Decisions/D-041_amn11-gate2-pass-to-derisk.md), 2026-11-10); AMN-9 tạm hoãn |
 | [AMN-12_Vietnam-Viral-News-in-English](Niches/AMN-12_Vietnam-Viral-News-in-English/Niche.md) | Tin đang lan truyền ở Việt Nam kể lại bằng tiếng Anh, chỉ YouTube Shorts | [EPIC-010](../Tasks/epics/EPIC-010_discover-vietnam-viral-news/README.md) | Giữ ở Discover (D-087, 2026-11-13): chưa nên vào De-risk theo dạng hiện tại ([Discover](Niches/AMN-12_Vietnam-Viral-News-in-English/Research/Discover.md)) |
-| [AMN-13_Vietnam-War-Vietnamese-Eyes](Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Niche.md) | Chiến tranh Việt Nam từ góc nhìn người Việt, cho khán giả Mỹ | [EPIC-011](../Tasks/epics/EPIC-011_discover-vietnam-war-vietnamese-eyes/README.md) | Discover mỏng xong (2026-11-13), chờ owner duyệt Gate 2; đề nghị vào De-risk có điều kiện ([Discover](Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Research/Discover.md)) |
+| [AMN-13_Vietnam-War-Vietnamese-Eyes](Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Niche.md) | Chiến tranh Việt Nam từ góc nhìn người Việt, cho khán giả Mỹ | [EPIC-011](../Tasks/epics/EPIC-011_discover-vietnam-war-vietnamese-eyes/README.md) | **Gate 2 PASS có điều kiện (D-092, 2026-11-13), ở De-risk** ([EPIC-012](../Tasks/epics/EPIC-012_derisk-vietnam-war-vietnamese-eyes/README.md)); [Discover](Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Research/Discover.md) |
 | (chưa có thư mục) | AMN-3 Oriental Rules Horror, Zhihu Drama, MN-1, MN-2, MN-3 | — | Đã chấm thấp hơn hoặc bị bác ở [Discover §2.6](Project-Management/Initiation-phase/Discover/Discover.md) |
 | (chưa có thư mục) | Ngách dự phòng kiểu "án Châu Á" (DS-14) | — | Chưa đủ bằng chứng; xem DS-14 trong Discover |
 
@@ -91,5 +91,6 @@ Nguồn: [Bảng công việc](../Tasks/README.md).
 | [EPIC-007](../Tasks/epics/EPIC-007_discover-software-engineering-thinking/README.md) | Discover ngách Tư duy kỹ sư phần mềm thời AI (AMN-11) | ✅ Discover xong; Gate 2 PASS có điều kiện (2026-11-10, D-041) | — |
 | [EPIC-008](../Tasks/epics/EPIC-008_derisk-software-engineering-thinking/README.md) | De-risk AMN-11: kiểm giả định trước khi sản xuất nhiều | ⏸ Tạm dừng (D-085, 2026-11-13) | Trước khi tạm dừng: EPIC-008A: owner duyệt ngưỡng KPI, tiêu chí dừng, lúc tạo kênh; EPIC-008B có thể bắt đầu |
 | [EPIC-010](../Tasks/epics/EPIC-010_discover-vietnam-viral-news/README.md) | Discover ngách Tin lan truyền ở Việt Nam kể lại bằng tiếng Anh, chỉ Shorts (AMN-12) | ✅ Discover xong | Giữ ở Discover (D-087); Q-024 (chạm AC1) còn mở |
-| [EPIC-011](../Tasks/epics/EPIC-011_discover-vietnam-war-vietnamese-eyes/README.md) | Discover ngách Chiến tranh Việt Nam từ góc nhìn người Việt, thị trường Mỹ (AMN-13) | ✅ Discover xong | Chờ owner duyệt Gate 2, Q-025, Q-026 |
+| [EPIC-011](../Tasks/epics/EPIC-011_discover-vietnam-war-vietnamese-eyes/README.md) | Discover ngách Chiến tranh Việt Nam từ góc nhìn người Việt, thị trường Mỹ (AMN-13) | ✅ Done | Gate 2 PASS có điều kiện (D-092); De-risk ở EPIC-012 |
+| [EPIC-012](../Tasks/epics/EPIC-012_derisk-vietnam-war-vietnamese-eyes/README.md) | De-risk AMN-13: kiểm giả định trước khi sản xuất nhiều | 🟡 In progress | EPIC-012A: spike nguồn hình và nguồn kiểm chứng (A25); các bước sau là hàng thô |
 | [EPIC-009](../Tasks/epics/EPIC-009_vidkit-video-toolkit/README.md) | Bộ công cụ dựng video `vidkit`: walking skeleton trước, rồi từng mô-đun | 🔵 Planned (26 task: X-Y-Z skeleton, A đến L thiết kế, M đến W cài đặt) | EPIC-009X: thiết kế lát cắt walking skeleton |

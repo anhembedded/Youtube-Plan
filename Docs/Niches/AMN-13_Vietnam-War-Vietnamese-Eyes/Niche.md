@@ -3,7 +3,7 @@
 | Trường | Giá trị |
 | :--- | :--- |
 | Phiên bản | 0.1 (2026-11-13) |
-| Trạng thái | Ứng viên; **Discover mỏng xong (2026-11-13), chờ owner duyệt Gate 2**; mở theo [D-087](../../Decisions/D-087_hold-amn12-open-amn13.md) |
+| Trạng thái | **Gate 2 PASS có điều kiện, vào De-risk (2026-11-13, [D-092](../../Decisions/D-092_amn13-gate2-pass-to-derisk.md))**; De-risk ở [EPIC-012](../../../Tasks/epics/EPIC-012_derisk-vietnam-war-vietnamese-eyes/README.md); mở theo [D-087](../../Decisions/D-087_hold-amn12-open-amn13.md) |
 | Nối với | [Discover của ngách](Research/Discover.md), [EPIC-011](../../../Tasks/epics/EPIC-011_discover-vietnam-war-vietnamese-eyes/README.md); [AMN-7](../AMN-7_Vietnam-War-for-Sleep/Niche.md) (cùng chủ đề, khác định dạng); [video Đức Phổ của AMN-8](../AMN-8_Museum-Object-Stories/Videos/duc-pho-tunnel-1967/Sources.md) |
 
 ## At a glance
@@ -16,7 +16,7 @@
 | Kênh | Riêng, không chung với AMN-8 ([D-089](../../Decisions/D-089_amn13-own-channel.md)) |
 | Nguồn UCI | Không dùng (owner bỏ xin phép, [D-090](../../Decisions/D-090_amn13-no-uci-permission.md)); chỉ để đọc và tìm hướng |
 | Quy tắc biên tập | Mọi chủ đề mở; trung lập, nguồn rõ, kể không đồ họa ([D-091](../../Decisions/D-091_amn13-topics-open-neutral-sourcing.md)) |
-| Cần owner | Gate 2; Q-024 |
-| Tiếp theo | Owner quyết Gate 2; nếu vào De-risk, spike nguồn hình và quyền nguồn Việt đứng đầu |
+| Cần owner | Duyệt từng tư liệu bên thứ ba; tạo kênh và đăng bài (duyệt riêng); Q-024 cho mục tiêu AC1 của cả dự án |
+| Tiếp theo | Spike nguồn hình và nguồn kiểm chứng ([EPIC-012A](../../../Tasks/epics/EPIC-012_derisk-vietnam-war-vietnamese-eyes/incomplete/EPIC-012A_image-source-spike.md)) |
 
 Đánh giá đầy đủ ở [Discover](Research/Discover.md). Chưa tạo kênh, chưa đăng, chưa chi tiền, chưa dùng tư liệu bên thứ ba.

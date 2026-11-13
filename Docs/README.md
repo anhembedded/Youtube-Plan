@@ -163,6 +163,7 @@ Trang theo dõi cho owner (tự sinh từ các sổ): [Docs/Status.md](Status.md
 | 2026-11-04 | AMN-8 vào De-risk trước, AMN-9 sau ([D-017](Decisions/D-017_amn8-derisk-first-amn9-later.md)) | The owner | *"lamf xong AMN-8 rui lam AMN-9 sau"* (chat, 2026-11-04) |
 Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nhất của owner (Clarify C7).
 | 2026-11-12 | Duyệt bộ thiết kế mười mô-đun của `vidkit` (EPIC-009L): [modules/](../tools/vidkit/docs/modules/README.md) | The owner | *"EPIC-009L: duyệt. làm EPIC-009W"* (chat, 2026-11-12) |
+| 2026-11-13 | Gate 2 của AMN-13: PASS vào De-risk có điều kiện ([D-092](Decisions/D-092_amn13-gate2-pass-to-derisk.md)) | The owner | *"duyệt Gate 2"* (chat, 2026-11-13) |
 ## 4. Decision log
 | ID | Quyết định (Decision) | Phạm vi | Trạng thái | Ngày |
 | :--- | :--- | :--- | :--- | :--- |
@@ -255,6 +256,7 @@ Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nh�
 | D-089 | AMN-13 có kênh riêng, không chung với AMN-8 — [chi tiết](Decisions/D-089_amn13-own-channel.md) | Q-026, G1, G8 | Accepted | 2026-11-13 |
 | D-090 | AMN-13 không xin phép UCI và không dùng tư liệu của UCI (chỉ đọc làm hướng nghiên cứu) — [chi tiết](Decisions/D-090_amn13-no-uci-permission.md) | Q-027, A25, R-9, C7 | Accepted | 2026-11-13 |
 | D-091 | AMN-13: mọi chủ đề đều mở, giọng sử học trung lập, nguồn rõ (trả lời Q-025) — [chi tiết](Decisions/D-091_amn13-topics-open-neutral-sourcing.md) | Q-025, R-33, R-36, C5 | Accepted | 2026-11-13 |
+| D-092 | Gate 2 của AMN-13: PASS vào De-risk có điều kiện — [chi tiết](Decisions/D-092_amn13-gate2-pass-to-derisk.md) | G1, G8, A25 đến A28 | Accepted | 2026-11-13 |
 | D-049 | AMN-8: thử lời mời tương tác trong video, xen kẽ có và không có, từ video kế tiếp — [chi tiết](Decisions/D-049_amn8-cta-ab-test.md) | A12, A21, R-12, KPI-3, KPI-4 | Accepted | 2026-11-10 |
 | D-020 | Dùng ảnh di tích Đồng Dương trong sách Parmentier 1918 (miền công cộng) cho video thử của AMN-8 — [chi tiết](Decisions/D-020_use-public-domain-parmentier-1918-photos.md) | Gate 3, C1, C7 | Accepted (dòng ghi nguồn đổi theo D-027) | 2026-11-04 |
 
