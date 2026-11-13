@@ -3,7 +3,7 @@
 | Trường | Giá trị |
 | :--- | :--- |
 | Phiên bản | 0.1 (2026-11-13) |
-| Trạng thái | Ứng viên; **Discover mỏng xong (2026-11-13), chờ owner duyệt Gate 2**; chỉ đăng YouTube Shorts ([D-086](../../Decisions/D-086_amn12-youtube-shorts-only.md)); AMN-11 tạm dừng ([D-085](../../Decisions/D-085_pause-amn11-for-amn12.md)) |
+| Trạng thái | Ứng viên; **Discover mỏng xong (2026-11-13); giữ ở Discover, chưa vào De-risk ([D-087](../../Decisions/D-087_hold-amn12-open-amn13.md))**; chỉ đăng YouTube Shorts ([D-086](../../Decisions/D-086_amn12-youtube-shorts-only.md)); AMN-11 tạm dừng ([D-085](../../Decisions/D-085_pause-amn11-for-amn12.md)) |
 | Nối với | [Discover của ngách](Research/Discover.md), [EPIC-010](../../../Tasks/epics/EPIC-010_discover-vietnam-viral-news/README.md); Clarify G1, G8; [Validation-Strategy](../../Project-Management/Initiation-phase/Discover/Frameworks/Validation-Strategy.md); [D-046](../../Decisions/D-046_drop-tiktok-from-validation.md); [Niche-Criteria](../../Project-Management/Initiation-phase/Discover/Frameworks/Niche-Criteria.md) |
 
 ## At a glance

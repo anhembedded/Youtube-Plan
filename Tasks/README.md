@@ -23,7 +23,8 @@ Quy định tổ chức công việc (cấu trúc thư mục, quy tắc đặt I
 | [EPIC-006](epics/EPIC-006_derisk-museum-object-stories/README.md) | De-risk AMN-8: video thử đầu tiên | 🟡 In progress (video 01 đã đăng YouTube, TikTok) | EPIC-006E: đăng Reels, đọc KPI sau e.g. 7 ngày; EPIC-006J: video thử 02 có ghi giờ (D-032); rồi EPIC-006F: Gate 3 |
 | [EPIC-007](epics/EPIC-007_discover-software-engineering-thinking/README.md) | Discover ngách Tư duy kỹ sư phần mềm thời AI (AMN-11) | ✅ Discover xong; Gate 2 PASS có điều kiện (2026-11-10, D-041) | — |
 | [EPIC-008](epics/EPIC-008_derisk-software-engineering-thinking/README.md) | De-risk AMN-11: kiểm giả định trước khi sản xuất nhiều | ⏸ Tạm dừng (D-085, 2026-11-13) | Trước khi tạm dừng: EPIC-008A: owner duyệt ngưỡng KPI, tiêu chí dừng, lúc tạo kênh; EPIC-008B có thể bắt đầu |
-| [EPIC-010](epics/EPIC-010_discover-vietnam-viral-news/README.md) | Discover ngách Tin lan truyền ở Việt Nam kể lại bằng tiếng Anh, chỉ Shorts (AMN-12) | ✅ Discover xong | Chờ owner duyệt Gate 2 và trả lời Q-024 (chạm AC1) |
+| [EPIC-010](epics/EPIC-010_discover-vietnam-viral-news/README.md) | Discover ngách Tin lan truyền ở Việt Nam kể lại bằng tiếng Anh, chỉ Shorts (AMN-12) | ✅ Discover xong | Giữ ở Discover (D-087); Q-024 (chạm AC1) còn mở |
+| [EPIC-011](epics/EPIC-011_discover-vietnam-war-vietnamese-eyes/README.md) | Discover ngách Chiến tranh Việt Nam từ góc nhìn người Việt, thị trường Mỹ (AMN-13) | ✅ Discover xong | Chờ owner duyệt Gate 2, Q-025, Q-026 |
 | [EPIC-009](epics/EPIC-009_vidkit-video-toolkit/README.md) | Bộ công cụ dựng video `vidkit`: walking skeleton trước, rồi từng mô-đun | 🔵 Planned (26 task: X-Y-Z skeleton, A đến L thiết kế, M đến W cài đặt) | EPIC-009X: thiết kế lát cắt walking skeleton |
 
 ## Standalone tasks

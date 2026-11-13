@@ -95,6 +95,9 @@ Mức độ ưu tiên (Priority) = Impact × Uncertainty. Mọi rủi ro đượ
 | R-29 | (AMN-12) Nếu không có hình hợp pháp cho tin (ảnh báo, video mạng xã hội là tác phẩm có bản quyền), mỗi video thiếu hình hoặc phải dùng hình không được phép. | High (Impact: High, Uncertainty: Medium) | Spike nguồn hình trước video thử (A22) | Open |
 | R-30 | (AMN-12) Nếu tin sai hoặc một chiều, hay nêu người thật, kênh đăng tin sai hoặc gây tranh chấp. | High (Impact: High, Uncertainty: Medium) | Quy tắc chọn tin và hai nguồn độc lập (Q-023) | Open |
 | R-31 | Từ 2027-02-01 kênh mới cần 8.000 giờ xem hợp lệ trong 365 ngày hoặc 20 triệu lượt Shorts trong 90 ngày (SRC-340): AC1 khó đạt hơn nhiều nếu chỉ làm video ngắn. | High (Impact: High, Uncertainty: Low) | Q-024: owner chọn con đường tới Chương trình đối tác | Open |
+| R-32 | (AMN-13) Nếu lời kể hay hình có thương tích, chết chóc, bom đạn rõ, YouTube hạn chế hoặc tắt quảng cáo (SRC-345), kể cả trong video lịch sử. | High (Impact: High, Uncertainty: Medium) | Kể không đồ họa; kiểm hình thu nhỏ, tiêu đề; đo nhãn quảng cáo (A27) | Open |
+| R-33 | (AMN-13) Nếu video bị coi là một chiều hay tuyên truyền, hoặc nêu sai sự kiện, kênh mất niềm tin của khán giả Mỹ và dễ bị tranh cãi. | High (Impact: High, Uncertainty: Medium) | Nêu rõ nguồn và ai nói; kiểm hai nguồn; giới hạn của owner (Q-025) | Open |
+| R-34 | (AMN-13) Nếu các kênh lớn về chiến tranh Việt Nam đã phủ góc nhìn người Việt, kênh mới không có chỗ đứng. | Medium (Impact: High, Uncertainty: High) | KPI lượt xem trung vị của loạt thử (A26) | Open |
 
 ### Chi tiết kế hoạch hành động xử lý rủi ro (Action plans):
 > Các kế hoạch R-1 đến R-10 dưới đây viết cho AMN-1 (đã bỏ) và chỉ còn là lịch sử. Cách xử lý hiện hành nằm ở cột Response của bảng; kế hoạch theo ngách nằm trong Discover của từng ngách.

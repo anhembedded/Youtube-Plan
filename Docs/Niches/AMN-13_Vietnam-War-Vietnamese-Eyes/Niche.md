@@ -1,0 +1,18 @@
+# AMN-13 — Vietnam War, Vietnamese Eyes (Chiến tranh Việt Nam từ góc nhìn người Việt, cho khán giả Mỹ)
+
+| Trường | Giá trị |
+| :--- | :--- |
+| Phiên bản | 0.1 (2026-11-13) |
+| Trạng thái | Ứng viên; **Discover mỏng xong (2026-11-13), chờ owner duyệt Gate 2**; mở theo [D-087](../../Decisions/D-087_hold-amn12-open-amn13.md) |
+| Nối với | [Discover của ngách](Research/Discover.md), [EPIC-011](../../../Tasks/epics/EPIC-011_discover-vietnam-war-vietnamese-eyes/README.md); [AMN-7](../AMN-7_Vietnam-War-for-Sleep/Niche.md) (cùng chủ đề, khác định dạng); [video Đức Phổ của AMN-8](../AMN-8_Museum-Object-Stories/Videos/duc-pho-tunnel-1967/Sources.md) |
+
+## At a glance
+| | |
+| :--- | :--- |
+| Ngách | Video dọc ngắn về chiến tranh Việt Nam, kể bằng tiếng Anh cho khán giả Mỹ, lấy nguồn và cách nhìn của phía Việt Nam, bằng ảnh và phim miền công cộng của chính phủ Mỹ và nguồn tiếng Việt đã kiểm quyền |
+| Điểm mạnh theo Discover | Chủ đề lớn, lâu bền; có bằng chứng người xem muốn góc nhìn người Việt (một video 6,16 triệu lượt, SRC-346); ảnh chính phủ Mỹ dùng được (SRC-104) và dự án đã làm một video như vậy (Đức Phổ); owner đọc được nguồn Việt |
+| Rủi ro lớn nhất | Quảng cáo bị hạn chế nếu có cảnh đồ họa (SRC-345); đông kênh lớn; nhạy cảm chính trị và độ chính xác; ngưỡng kiếm tiền 2027 (Q-024) |
+| Cần owner | Gate 2; Q-025 (giới hạn khi kể), Q-026 (chung kênh với AMN-8 hay riêng; Shorts hay cả Reels), Q-024 |
+| Tiếp theo | Owner quyết Gate 2; nếu vào De-risk, spike nguồn hình và quyền nguồn Việt đứng đầu |
+
+Đánh giá đầy đủ ở [Discover](Research/Discover.md). Chưa tạo kênh, chưa đăng, chưa chi tiền, chưa dùng tư liệu bên thứ ba.
