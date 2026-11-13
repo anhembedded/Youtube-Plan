@@ -96,6 +96,7 @@ Ví dụ đầy đủ: `produce/VP-001_en/scenes.json` của video 07. Khung:
 | FX-14 (phụ đề) | tự thêm theo kiểu phụ đề; `highlight` tô từ đang nói |
 
   Một mục có thể kèm `"map": {"layers": [...], "names": [...]}` ghi điều bản đồ vẽ, để gói ngách kiểm chính sách bản đồ; nếu gói đặt `map.declare_for` (ví dụ `["FX-08"]`), hiệu ứng đó bắt buộc khai báo, quên là lỗi `MAP-UNDECLARED`.
+- **`$lang` dùng cho mọi giá trị**, không chỉ chữ: danh sách, con số và cả mốc thời gian của một khóa camera hay của một ô (video 06: thứ tự lời khác nhau giữa tiếng Anh và tiếng Việt nên ô và khóa camera của SC-2, SC-5 có mốc riêng cho từng ngôn ngữ; `map.layers` cũng khác nhau, D-084). Dấu gạch dài (— hay –) tách từ khi tìm cụm lời.
 - **Hai ngôn ngữ một dòng thời gian:** dự án thứ hai đặt `inputs.scenes` trỏ vào tệp này; chữ khác nhau viết `{"$lang": {"en": ..., "vi": ...}}`; `lang` ghi ngôn ngữ các cụm `say` đang viết; cụm `say` đổi sang tiếng của giọng qua `phrases.<ngôn ngữ>` (thiếu cụm là lỗi nêu cảnh).
 - **Thẻ che hình:** hạ `size` (35 đến 40) và đặt `y` vào vùng ít chi tiết (chân đế, nền), tránh vùng phụ đề (khoảng 0.8 của chiều cao) và dòng nguồn (0.05). Một thẻ nhiều đoạn viết nhiều dòng, `"---"` là đường kẻ, dùng được nhiều lần.
 - **Khóa camera theo lời phải đúng thứ tự (VK-62):** hai cụm đọc cách nhau chưa đến một giây thì `plus` âm của cụm sau dễ rơi trước `plus` dương của cụm trước; kit báo lỗi nêu cả hai khóa thay vì sắp xếp lại. Cho camera đứng lại ở một chi tiết cho tới khi từ đó đọc xong rồi mới sang chi tiết kế (`plus` của khóa rời đi lớn hơn).

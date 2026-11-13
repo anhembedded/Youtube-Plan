@@ -16,11 +16,23 @@ def _norm(word: str) -> str:
     return re.sub(r"[^\w']", "", word.replace("’", "'").lower())
 
 
+_BREAKS = r"[\s—–]+"
+
+
+def _tokens(text: str) -> list[str]:
+    """The words of a text: split at spaces and at a long dash (an em or en dash glued to its words, as in `topknot—the`, joined two words into one and a phrase could not be found).
+
+    >>> _tokens("a coiled topknot—the Great One")
+    ['a', 'coiled', 'topknot', 'the', 'Great', 'One']
+    """
+    return [t for t in re.split(_BREAKS, text) if t]
+
+
 def _times(cues: Sequence[Cue]) -> list[tuple[str, float]]:
     """Every word of the cues with the second it starts, spread evenly through its cue."""
     out = []
     for cue in cues:
-        words = cue.text.split()
+        words = _tokens(cue.text)
         out.extend((_norm(w), cue.start + (cue.end - cue.start) * k / len(words)) for k, w in enumerate(words))
     return out
 
@@ -35,7 +47,7 @@ class WordSceneAligner(SceneAligner):
 
     def align(self, scenes: Sequence[tuple[str, str]], cues: Sequence[Cue], tail: float = 0.0) -> list[SceneSpan]:
         spoken = _times(cues)
-        script = [(name, _norm(w)) for name, text in scenes for w in text.split()]
+        script = [(name, _norm(w)) for name, text in scenes for w in _tokens(text)]
         if [w for w, _ in spoken] != [w for _, w in script]:
             bad = next((i for i, (a, b) in enumerate(zip([w for w, _ in spoken], [w for _, w in script])) if a != b), min(len(spoken), len(script)))
             where = script[bad][0] if bad < len(script) else scenes[-1][0]
@@ -56,7 +68,7 @@ class WordSceneAligner(SceneAligner):
         return [SceneSpan(n, s, e) for n, s, e in zip(names, starts, ends)]
 
     def time_of(self, phrase: str, scene_text: str, span: SceneSpan, cues: Sequence[Cue]) -> float:
-        words, target = scene_text.split(), phrase.split()
+        words, target = _tokens(scene_text), _tokens(phrase)
         norm = [_norm(w) for w in words]
         want = [_norm(w) for w in target]
         k = next((i for i in range(len(norm) - len(want) + 1) if norm[i:i + len(want)] == want), None)
