@@ -23,6 +23,7 @@ from .video_build_cli import add_build_arguments, run_video_build
 from .video_frame_cli import add_frame_arguments, run_video_frame
 from .video_project_cli import add_video_arguments, run_video_check
 from .video_new_cli import add_new_arguments, run_video_new
+from .video_next_cli import add_next_arguments, run_video_next
 from .video_make_cli import add_make_arguments, run_video_make
 from .video_review_cli import add_review_arguments, run_video_review
 from .voice_cli import add_join_arguments, add_retime_arguments, add_subtitle_arguments, run_video_join_voice, run_video_retime, run_video_subtitles
@@ -89,6 +90,7 @@ def _add_video_commands(sub) -> None:
     add_build_arguments(sub.add_parser("video-build", help="build, lint, render and check the video of a project"))
     add_frame_arguments(sub.add_parser("video-frame", help="render single frames of a project (seconds of the video)"))
     add_new_arguments(sub.add_parser("video-new", help="make the folder of a new video project (project.json, scenes.json, README) in one step"))
+    add_next_arguments(sub.add_parser("video-next", help="where a project stands and the one step to take next, with the command"))
     add_make_arguments(sub.add_parser("video-make", help="check, subtitles, build, review and manifest of one video in one command"))
     add_review_arguments(sub.add_parser("video-review", help="the numbered checks and contact sheets of a rendered video"))
     add_subtitle_arguments(sub.add_parser("video-subtitles", help="make the SRT of a project from its voice and script when it is out of date"))
@@ -99,7 +101,7 @@ def _add_video_commands(sub) -> None:
 def _run_video_command(args: argparse.Namespace) -> int | None:
     """Run the command of a project or a rendered file and return its exit code; `None` when the command is another one."""
     runs = {"fx-demos": lambda: _fx_demos(args), "video-check": lambda: run_video_check(args), "video-frame": lambda: run_video_frame(args),
-            "video-review": lambda: run_video_review(args), "video-new": lambda: run_video_new(args), "video-join-voice": lambda: run_video_join_voice(args), "video-make": lambda: run_video_make(args, workers_for(available_cores(), args.workers)), "video-subtitles": lambda: run_video_subtitles(args), "video-retime": lambda: run_video_retime(args),
+            "video-review": lambda: run_video_review(args), "video-new": lambda: run_video_new(args), "video-next": lambda: run_video_next(args), "video-join-voice": lambda: run_video_join_voice(args), "video-make": lambda: run_video_make(args, workers_for(available_cores(), args.workers)), "video-subtitles": lambda: run_video_subtitles(args), "video-retime": lambda: run_video_retime(args),
             "video-build": lambda: run_video_build(args, workers_for(available_cores(), args.workers))}
     return runs[args.command]() if args.command in runs else None
 
