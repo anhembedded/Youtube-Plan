@@ -14,7 +14,8 @@
 | Rủi ro lớn nhất | Quảng cáo bị hạn chế nếu có cảnh đồ họa (SRC-345); đông kênh lớn; nhạy cảm chính trị và độ chính xác; ngưỡng kiếm tiền 2027 (Q-024) |
 | Hình thức | Bắt đầu Shorts, video dài là chính ([D-088](../../Decisions/D-088_amn13-start-shorts-long-form-main.md)); đường 8.000 giờ xem |
 | Kênh | Riêng, không chung với AMN-8 ([D-089](../../Decisions/D-089_amn13-own-channel.md)) |
-| Cần owner | Gate 2; Q-025 (giới hạn khi kể), Q-027 (xin phép UC Irvine trước khi dùng lời kể), Q-024 |
+| Nguồn UCI | Không dùng (owner bỏ xin phép, [D-090](../../Decisions/D-090_amn13-no-uci-permission.md)); chỉ để đọc và tìm hướng |
+| Cần owner | Gate 2; Q-025 (giới hạn khi kể), Q-024 |
 | Tiếp theo | Owner quyết Gate 2; nếu vào De-risk, spike nguồn hình và quyền nguồn Việt đứng đầu |
 
 Đánh giá đầy đủ ở [Discover](Research/Discover.md). Chưa tạo kênh, chưa đăng, chưa chi tiền, chưa dùng tư liệu bên thứ ba.

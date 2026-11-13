@@ -119,6 +119,7 @@ R-32 (quảng cáo bị hạn chế vì cảnh đồ họa), R-33 (một chiều
 | DS-4 | Dòng này gần AMN-8 (cùng chuỗi, đã có video Đức Phổ): đã chọn kênh riêng (D-089) | G1, Q-026 | Niche AMN-8, video Đức Phổ, D-089 |
 | DS-7 | Chủ đề đầu tiên của owner (bà Diệu Trang Võ) đủ cho video dài khoảng 12 phút nếu kể cả cuộc đời thời chiến, không đủ nếu chỉ kể Tết Mậu Thân; bản ghi chép đầy đủ và phép của UCI là điều kiện | A25, A28, Q-027, R-9, R-32 | SRC-357, SRC-358 |
 | DS-8 | Chủ đề B (thuyền nhân) có nhu cầu và nguồn mở, nhưng thiếu số liệu đã kiểm (UNHCR không đọc được), thiếu nguồn thứ hai, cần phép UCI, và có rủi ro cá nhân của owner khi đăng ở Việt Nam: xếp thứ hai, sau chủ đề A | A25, R-32, R-33, R-36, Q-025, Q-027 | SRC-360 đến SRC-363 |
+| DS-9 | Owner không xin phép UCI (D-090): chủ đề A và B theo dạng hiện tại không dùng được; chủ đề đầu phải dựa vào nguồn có quyền rõ | A25, R-9, C7 | D-090 |
 | DS-6 | Kiểm các nguồn của bản phân tích thứ ba: bản ghi UCI đúng chi tiết nhưng không có tuyên bố quyền; NARA là nguồn rõ nhất; Texas Tech chưa đọc được | A25, C7, R-9, CR-34 | SRC-351 đến SRC-355 |
 
 ## 6c. Bổ sung từ bản phân tích owner dán (2026-11-13, SRC-349)
@@ -166,6 +167,9 @@ Bản trình bày đã lưu ở [Topic-Treatments.md](Topic-Treatments.md). Đá
 - **Rủi ro nguồn:** cả hai chủ đề A và B dựa vào cùng một lời kể (bà Võ): thiếu nguồn thứ hai độc lập thì bị tính là một người kể (R-33). Nhật ký 1979 là nhân chứng thứ hai nhưng phải xin phép.
 - **Kết luận:** là ứng viên tốt cho video dài thứ hai (nhu cầu có, kết nối cộng đồng người Việt ở Mỹ, bố cục ba giai đoạn tự nhiên), **chưa nên là sản phẩm đầu tiên**: thiếu số liệu đã kiểm, thiếu nguồn thứ hai, chưa có phép UCI, và rủi ro cá nhân của owner chưa được làm rõ. Chủ đề A ít chạm chính trị hơn và đủ nguồn hơn cho một video thử đầu.
 
+## 6c5. Hệ quả của D-090 (không dùng tư liệu UCI)
+Owner bỏ việc xin phép UCI ([D-090](../../../Decisions/D-090_amn13-no-uci-permission.md)). Chủ đề A và B (dựa vào lời kể của bà Võ) không dùng được theo dạng đã trình bày: không dùng lời kể, âm thanh, ảnh hay kể lại sát lời. UCI chỉ để đọc và tìm hướng; dữ kiện lấy từ đó chỉ dùng khi có nguồn thứ hai độc lập. Chủ đề đầu cần dựa vào nguồn có quyền rõ: ảnh và hồ sơ của Cục Lưu trữ Quốc gia Mỹ (SRC-352), hồ sơ công khai và nghiên cứu học thuật đã kiểm, và một nhân vật hay sự kiện không đòi sự đồng ý của người còn sống. Việc chọn chủ đề đầu cụ thể là bước đầu của De-risk (spike nguồn hình), không làm trước Gate 2.
+
 ## 6d. Hình thức đã chọn (D-088)
 Owner chọn bắt đầu bằng Shorts và làm video dài là chính ([D-088](../../../Decisions/D-088_amn13-start-shorts-long-form-main.md)). Tác động lên Discover này:
 - **DA-4, DA-5:** đường 8.000 giờ xem (SRC-340) thay cho 20 triệu lượt Shorts; chỉ video dài tính giờ. Giữ chân của video dài là biến chính, chưa đo (A26, A28).
@@ -175,4 +179,4 @@ Owner chọn bắt đầu bằng Shorts và làm video dài là chính ([D-088](
 - **De-risk nếu qua Gate 2:** video thử đầu là một video dài làm trọn kèm vài Shorts cắt từ nó; đo giờ thật của cả hai (A28).
 
 ## 7. Kết luận Gate 2
-Đề nghị: **vào De-risk có điều kiện**, theo góc SL-01 (một sự kiện, nơi hay vật, kể từ nguồn Việt, không đồ họa). Điều kiện: (0) video thử đầu là một video dài kèm Shorts cắt từ nó, đo giờ thật (D-088); (1) owner nêu giới hạn khi kể (Q-025) và quyết việc xin phép UCI (Q-027); (2) spike nguồn hình và quyền nguồn Việt đứng đầu, không video nào trước đó; (3) owner trả lời Q-026 (chung kênh với AMN-8 hay riêng) và Q-024; (4) hình thu nhỏ và tiêu đề không có cảnh đồ họa. Owner đã chọn kênh riêng (D-089), nên hồ sơ kênh viết riêng; gói dựng và dấu hiệu tin cậy của AMN-8 vẫn là mẫu để dùng lại. Không tạo kênh, không đăng, không chi tiền, không dùng tư liệu bên thứ ba cho tới khi owner duyệt.
+Đề nghị: **vào De-risk có điều kiện**, theo góc SL-01 (một sự kiện, nơi hay vật, kể từ nguồn Việt, không đồ họa). Điều kiện: (0) video thử đầu là một video dài kèm Shorts cắt từ nó, đo giờ thật (D-088); (1) owner nêu giới hạn khi kể (Q-025); không dùng tư liệu UCI (D-090); (2) spike nguồn hình và quyền nguồn Việt đứng đầu, không video nào trước đó; (3) owner trả lời Q-026 (chung kênh với AMN-8 hay riêng) và Q-024; (4) hình thu nhỏ và tiêu đề không có cảnh đồ họa. Owner đã chọn kênh riêng (D-089), nên hồ sơ kênh viết riêng; gói dựng và dấu hiệu tin cậy của AMN-8 vẫn là mẫu để dùng lại. Không tạo kênh, không đăng, không chi tiền, không dùng tư liệu bên thứ ba cho tới khi owner duyệt.

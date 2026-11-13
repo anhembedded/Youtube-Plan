@@ -9,6 +9,8 @@
 
 Chưa chủ đề nào có mã vĩnh viễn: mã PB và F-nn được cấp khi vào De-risk. Ở đây gọi là chủ đề A và B.
 
+> **Cập nhật 2026-11-13 (D-090):** owner không xin phép UCI, nên cả hai chủ đề dưới đây (dựa vào lời kể của bà Võ) không dùng được theo dạng này; giữ lại làm tư liệu khảo sát và ví dụ về cách trình bày.
+
 ## Chủ đề A — "A Vietnamese Girl's Tet Offensive" (tên làm việc: "I Was a Child During the Tet Offensive. This Is What I Remember.")
 - **Câu mở (do người viết sáng tác, không phải trích dẫn):** người Mỹ nghe về Tết Mậu Thân thường nghĩ đến trận đánh; một cô gái Việt nhớ điều khác: trú ở nhà ông bà, chơi với những người xung quanh, và bị cắt liên lạc với cha. Chỉnh theo nguồn: nguồn ghi trò chơi, món ăn khác thường và thời gian bên họ hàng, bạn bè, không ghi "chơi với những đứa trẻ khác".
 - **Góc nhìn:** một cuộc tấn công lớn được nhớ khác nhau tùy người trải qua; lời kể không thay lịch sử quân sự mà thêm một tầng trải nghiệm.
