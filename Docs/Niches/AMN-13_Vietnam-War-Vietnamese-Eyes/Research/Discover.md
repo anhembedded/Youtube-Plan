@@ -82,20 +82,20 @@ Mỗi ô là nhận định của trợ lý (một người chấm, chưa kiểm
 | 2 | CR-39 Lâu bền và giữ chân | ✅ | DA-10 | chủ đề lịch sử lâu bền (lập luận); giữ chân chưa đo |
 | 2 | CR-37 Hợp một người, giọng AI | 🟡 | DA-9 | cùng chuỗi AMN-8; giờ mỗi video Unknown |
 | 2 | CR-22 Chi phí hình mỗi video | 🟡 | DA-9 | ảnh miền công cộng; số đo từ AMN-8 |
-| 2 | CR-44 Nhịp đăng của loạt thử | 🟡 | DA-6, DA-9 | chưa đo |
+| 2 | CR-44 Nhịp đăng của loạt thử | ❔ | DA-6, DA-9 | giờ một video dài chưa đo (D-088, A28) |
 | 2 | CR-24 Khoảng trống tiếng Anh | 🟡 | DA-7 | mẫu 20 chủ đề (SRC-350, §8): chủ đề nào cũng có video; chưa biết bao nhiêu chủ đề đã có bản kể từ phía Việt |
 
 ## 6. Đối chiếu Clarify
 | Mã Clarify | Với ngách này | Trạng thái |
 | :--- | :--- | :--- |
 | G1 | Ngách là ứng viên; owner quyết sau Gate 2 | Owner quyết |
-| G8 | Nền tảng: chưa nêu cho ngách này; mặc định khung chung, Q-026 | TODO → De-risk phase |
+| G8 | Bắt đầu Shorts, video dài là chính ([D-088](../../../Decisions/D-088_amn13-start-shorts-long-form-main.md)); Reels và chung kênh còn mở (Q-026) | Đã trả lời một phần |
 | C1 | Remake, hình miền công cộng của Mỹ | Đã trả lời |
 | C3 | 14 giờ mỗi tuần; giờ một video chưa biết | TODO → De-risk phase |
 | C5 | Chính sách quảng cáo và nội dung chiến tranh; giới hạn của owner | TODO → De-risk phase (Q-025) |
 | C7 | Dùng nguồn Việt của bên thứ ba cần owner duyệt | Mọi nguồn lấy ngoài đều qua owner |
 | C8 | Việt Nam có trong danh sách Chương trình đối tác (SRC-339) | Đã trả lời |
-| AC1 | Vào Chương trình đối tác: ngưỡng 2027 | Owner quyết (Q-024) |
+| AC1 | Vào Chương trình đối tác: đường 8.000 giờ xem, video dài (D-088, SRC-340) | Đã trả lời cho ngách này; mục tiêu AC1 của cả dự án còn Q-024 |
 | O1 | Có thu nhập từ kênh: chưa có số đo | TODO → De-risk phase |
 
 ## 6a. Giả định rủi ro nhất
@@ -104,9 +104,10 @@ Mỗi ô là nhận định của trợ lý (một người chấm, chưa kiểm
 | A25 | Kể được từng chủ đề bằng ảnh chính phủ Mỹ cộng nguồn Việt đã kiểm quyền, không cần cảnh thương tích rõ | Spike nguồn hình: mười chủ đề, giờ và nguồn mỗi chủ đề |
 | A26 | Khán giả Mỹ xem video ngắn góc nhìn người Việt đủ nhiều | KPI lượt xem trung vị của loạt thử |
 | A27 | Kể không đồ họa vẫn giữ quảng cáo đầy đủ | Nhãn quảng cáo của YouTube Studio |
+| A28 | Làm được một video dài 8 đến 20 phút đạt chuẩn trong số giờ chấp nhận được của C3, cộng các Shorts cắt từ nó | Đo giờ thật của video thử dài đầu tiên |
 
 ## 6a2. Rủi ro (ghi ở Approach §7)
-R-32 (quảng cáo bị hạn chế vì cảnh đồ họa), R-33 (một chiều hay sai sự kiện), R-34 (kênh lớn đã phủ), và R-31 (ngưỡng 2027, chung cho dự án), R-9 (người thật).
+R-32 (quảng cáo bị hạn chế vì cảnh đồ họa), R-33 (một chiều hay sai sự kiện), R-34 (kênh lớn đã phủ), R-35 (giờ làm video dài vượt C3), và R-31 (ngưỡng 2027, chung cho dự án), R-9 (người thật).
 
 ## 6b. Discover findings (AMN-13 DS)
 | ID | Phát hiện | Ảnh hưởng (mã P, O, AC, C, G, A, R) | Chứng minh bằng |
@@ -114,7 +115,9 @@ R-32 (quảng cáo bị hạn chế vì cảnh đồ họa), R-33 (một chiều
 | DS-1 | Một video "from the North Vietnamese Perspective" đạt 6,16 triệu lượt: nhu cầu góc nhìn người Việt có thật | A26, CR-30, CR-32 | SRC-346 |
 | DS-2 | Cảnh chiến tranh có thương tích rõ không có quảng cáo trong mọi bối cảnh; kể không đồ họa mới giữ được quảng cáo | A27, R-32, C5 | SRC-345 |
 | DS-3 | Hình Mỹ dùng được; hình và nguồn phía Việt Nam chưa biết quyền | A25, C1, C7 | SRC-104, SRC-313 đến SRC-315, SRC-343 |
-| DS-4 | Dòng này gần AMN-8 (cùng chuỗi, đã có video Đức Phổ): có thể là một dòng của AMN-8 hơn là ngách riêng | G1, Q-026 | Niche AMN-8, video Đức Phổ |
+| DS-5 | Hình thức chính là video dài (D-088): giờ làm một video dài và giữ chân là hai biến chưa đo, quyết định thành bại của đường 8.000 giờ | AC1, C3, A28, R-35 | D-088, SRC-340 |
+| DS-4 | Dòng này gần AMN-8 (cùng chuỗi, đã có video Đức Phổ): đã chọn kênh riêng (D-089) | G1, Q-026 | Niche AMN-8, video Đức Phổ, D-089 |
+| DS-6 | Kiểm các nguồn của bản phân tích thứ ba: bản ghi UCI đúng chi tiết nhưng không có tuyên bố quyền; NARA là nguồn rõ nhất; Texas Tech chưa đọc được | A25, C7, R-9, CR-34 | SRC-351 đến SRC-355 |
 
 ## 6c. Bổ sung từ bản phân tích owner dán (2026-11-13, SRC-349)
 Bản phân tích thứ hai (thứ cấp, chưa kiểm) đồng ý với kết luận trên và thêm các ý sau, ghi ở đây như lựa chọn cho owner, chưa phải thông số chính thức của ngách (mọi quy tắc biên tập chính thức chỉ vào `Channel/` sau khi owner duyệt):
@@ -127,5 +130,29 @@ Bản phân tích thứ hai (thứ cấp, chưa kiểm) đồng ý với kết l
 
 **Đo bổ sung 20 chủ đề (SRC-350).** Trang đầu của 20 truy vấn theo chủ đề đề xuất: 14 trong 20 chủ đề có ít nhất ba video trên 100.000 lượt; 18 trong 20 có ít nhất một video dưới ba phút (ít nhất ở Củ Chi và Khe Sanh thì không có). Chủ đề nhiều nhất: Sài Gòn 1975 (9 video trên 100.000), cựu binh hai phía gặp nhau (8), Vịnh Bắc Bộ (6). Hạn chế quan trọng: kết quả đo mức quan tâm chung đến chủ đề, phần lớn là video theo góc nhìn Mỹ hay tư liệu của hãng tin; không đo riêng bản kể từ phía Việt. Vậy A26 vẫn là giả định: chủ đề có người xem, chưa chứng minh được người xem muốn bản của ta. Kiểm bằng loạt thử.
 
+## 6c2. Kiểm tra các nguồn trong bản phân tích thứ ba (2026-11-13, SRC-356)
+Owner hỏi các nguồn đó kiểm được không và lấy thông tin được không. Đã đọc từng trang chính thức (SRC-351 đến SRC-355):
+| Nguồn | Đọc được | Có thông tin dùng được | Quyền dùng lại trong video |
+| :--- | :-: | :--- | :--- |
+| UC Irvine, My Viet Nam Story | Có | Có: bản ghi "Life is Good" đúng các chi tiết bản phân tích nêu (sinh 1957 ở Sài Gòn, phỏng vấn 2021-11-12, 1:43:59, tiếng Anh, trú ẩn ở Đà Lạt khoảng hai tuần, bị cắt liên lạc với cha) | **Không có tuyên bố quyền**: cần xin phép UCI trước khi dùng lời kể, âm thanh hay ảnh (Q-027) |
+| Texas Tech, Vietnam Center and Archive | **Không** (HTTP 503) | Chưa kiểm; mô tả trong bản phân tích chưa xác nhận | Chưa biết; thử lại sau |
+| Cục Lưu trữ Quốc gia Mỹ | Có | Có: ảnh, phim, hồ sơ quân sự về chiến tranh Việt Nam | Phần lớn ảnh số thuộc miền công cộng, ghi nguồn NARA; số ít còn bản quyền ghi ở "Use Restriction(s)" từng bản ghi; tài liệu tặng có thể có bản quyền (SRC-352) |
+| Thư viện Quốc hội Mỹ | Có (chỉ trang bản quyền) | Chưa thấy trang bộ sưu tập Việt Nam | Từng mục có "Rights and Access"; thư viện không cấp phép thay chủ quyền (SRC-353) |
+| StoryCorps Archive | Có (trang chủ) | Hơn 425.000 phỏng vấn công khai; chưa kiểm có phỏng vấn người Việt về chiến tranh | Chưa biết điều khoản và chủ quyền (SRC-354) |
+
+**Trả lời câu hỏi "lấy thông tin được không":** đọc và làm nghiên cứu thì được ở mọi nguồn đã đọc. Dùng nguyên lời kể, âm thanh, ảnh hay đoạn ghi trong video công khai thì chỉ NARA là rõ ràng (miền công cộng, ghi nguồn, đọc điều kiện từng bản ghi); UCI cần xin phép; Thư viện Quốc hội xem từng mục; StoryCorps chưa biết; Texas Tech chưa đọc được. Dữ kiện lịch sử tự nó không có bản quyền, nhưng mỗi dữ kiện phải có nguồn và mức chắc chắn (phần dưới).
+
+**Một điều bản ghi UCI cho thấy về chữ "góc nhìn người Việt".** Người kể này là một phụ nữ ở miền Nam, rời Việt Nam năm 1977 (theo tóm tắt bản phân tích; bản ghi nói bà trải qua sự sụp đổ Sài Gòn), được phỏng vấn tại Mỹ bằng tiếng Anh bởi sinh viên. Phần lớn lời kể trong kho này là của người Việt di cư, không phải của người ở miền Bắc hay người ở lại. "Góc nhìn người Việt" của kênh vì vậy là nhiều góc, và phải ghi ai nói điều gì.
+
+**Quy trình kiểm chứng đề nghị (bản phân tích thứ ba):** sáu bước (tìm câu chuyện, tìm nguồn gốc, tách từng mệnh đề, kiểm độc lập, viết, kiểm lần cuối); mỗi video một bảng sự thật có mã F-nn, nguồn và mức chắc chắn; ba cấp độ khi viết: sự kiện đã kiểm chứng ("Records show..."), lời kể cá nhân ("She recalled..."), diễn giải ("This suggests..."); không bịa lời thoại, không biến một trải nghiệm thành quy luật, không dùng hình minh họa như ảnh tư liệu. Dự án đã có sẵn cách làm gần như vậy: mỗi dữ kiện là Fact có SRC, Assumption hay Open question (quy tắc tài liệu), bảng dữ kiện F-nn của từng video thử và bản yêu cầu PB của từng video. Vì vậy **không tạo một quy trình riêng mới**: dùng lại chúng, thêm ba cấp độ kể vào hồ sơ kênh của AMN-13 sau Gate 2 nếu owner duyệt. Bản phân tích cũng tự nhận năm chủ đề trước đó mới là ý tưởng biên tập, chưa phải hồ sơ đã kiểm chứng.
+
+## 6d. Hình thức đã chọn (D-088)
+Owner chọn bắt đầu bằng Shorts và làm video dài là chính ([D-088](../../../Decisions/D-088_amn13-start-shorts-long-form-main.md)). Tác động lên Discover này:
+- **DA-4, DA-5:** đường 8.000 giờ xem (SRC-340) thay cho 20 triệu lượt Shorts; chỉ video dài tính giờ. Giữ chân của video dài là biến chính, chưa đo (A26, A28).
+- **DA-9:** giờ làm một video dài 8 đến 20 phút Unknown; C3 là 14 giờ mỗi tuần. Là rủi ro mới R-35 và giả định A28. vidkit hiện dựng video dọc ngắn; video dài cần spike (khung 16:9, nhịp, độ dài cảnh).
+- **DA-7:** đối thủ phần lớn là video dài (SRC-346), nên cạnh tranh trực tiếp hơn với các kênh lớn; khoảng trống nằm ở chuyện cụ thể từ nguồn Việt.
+- **Chấm:** CR-44 (nhịp đăng) hạ về ❔: nhịp phụ thuộc giờ một video dài, chưa đo; CR-37 vẫn 🟡.
+- **De-risk nếu qua Gate 2:** video thử đầu là một video dài làm trọn kèm vài Shorts cắt từ nó; đo giờ thật của cả hai (A28).
+
 ## 7. Kết luận Gate 2
-Đề nghị: **vào De-risk có điều kiện**, theo góc SL-01 (một sự kiện, nơi hay vật, kể từ nguồn Việt, không đồ họa). Điều kiện: (1) owner nêu giới hạn khi kể (Q-025); (2) spike nguồn hình và quyền nguồn Việt đứng đầu, không video nào trước đó; (3) owner trả lời Q-026 (chung kênh với AMN-8 hay riêng) và Q-024; (4) hình thu nhỏ và tiêu đề không có cảnh đồ họa. Ý kiến phản biện của trợ lý: nên xét kỹ việc đây là một dòng của AMN-8 thay vì ngách riêng, vì cùng dấu hiệu tin cậy, cùng gói dựng và đã có video mẫu. Không tạo kênh, không đăng, không chi tiền, không dùng tư liệu bên thứ ba cho tới khi owner duyệt.
+Đề nghị: **vào De-risk có điều kiện**, theo góc SL-01 (một sự kiện, nơi hay vật, kể từ nguồn Việt, không đồ họa). Điều kiện: (0) video thử đầu là một video dài kèm Shorts cắt từ nó, đo giờ thật (D-088); (1) owner nêu giới hạn khi kể (Q-025) và quyết việc xin phép UCI (Q-027); (2) spike nguồn hình và quyền nguồn Việt đứng đầu, không video nào trước đó; (3) owner trả lời Q-026 (chung kênh với AMN-8 hay riêng) và Q-024; (4) hình thu nhỏ và tiêu đề không có cảnh đồ họa. Owner đã chọn kênh riêng (D-089), nên hồ sơ kênh viết riêng; gói dựng và dấu hiệu tin cậy của AMN-8 vẫn là mẫu để dùng lại. Không tạo kênh, không đăng, không chi tiền, không dùng tư liệu bên thứ ba cho tới khi owner duyệt.

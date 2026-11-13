@@ -12,7 +12,9 @@
 | Ngách | Video dọc ngắn về chiến tranh Việt Nam, kể bằng tiếng Anh cho khán giả Mỹ, lấy nguồn và cách nhìn của phía Việt Nam, bằng ảnh và phim miền công cộng của chính phủ Mỹ và nguồn tiếng Việt đã kiểm quyền |
 | Điểm mạnh theo Discover | Chủ đề lớn, lâu bền; có bằng chứng người xem muốn góc nhìn người Việt (một video 6,16 triệu lượt, SRC-346); ảnh chính phủ Mỹ dùng được (SRC-104) và dự án đã làm một video như vậy (Đức Phổ); owner đọc được nguồn Việt |
 | Rủi ro lớn nhất | Quảng cáo bị hạn chế nếu có cảnh đồ họa (SRC-345); đông kênh lớn; nhạy cảm chính trị và độ chính xác; ngưỡng kiếm tiền 2027 (Q-024) |
-| Cần owner | Gate 2; Q-025 (giới hạn khi kể), Q-026 (chung kênh với AMN-8 hay riêng; Shorts hay cả Reels), Q-024 |
+| Hình thức | Bắt đầu Shorts, video dài là chính ([D-088](../../Decisions/D-088_amn13-start-shorts-long-form-main.md)); đường 8.000 giờ xem |
+| Kênh | Riêng, không chung với AMN-8 ([D-089](../../Decisions/D-089_amn13-own-channel.md)) |
+| Cần owner | Gate 2; Q-025 (giới hạn khi kể), Q-027 (xin phép UC Irvine trước khi dùng lời kể), Q-024 |
 | Tiếp theo | Owner quyết Gate 2; nếu vào De-risk, spike nguồn hình và quyền nguồn Việt đứng đầu |
 
 Đánh giá đầy đủ ở [Discover](Research/Discover.md). Chưa tạo kênh, chưa đăng, chưa chi tiền, chưa dùng tư liệu bên thứ ba.

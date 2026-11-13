@@ -1,0 +1,7 @@
+URL: https://www.archives.gov/research/military/vietnam-war ; https://www.archives.gov/faqs/ (mục Copyright, xem lại 2026-02-17)
+Ngày đọc: 2026-11-13
+Cách đọc: công cụ đọc trang web; trích đoạn ngắn và tóm tắt, không phải HTML gốc; trang catalog.archives.gov trả về nội dung rỗng nên không kiểm được trường "Use Restriction(s)"
+
+Trang Việt Nam của NARA (xem lại 2022-08-23): có ảnh, hồ sơ văn bản và điện tử, ghi hình, triển lãm; chủ đề Diplomacy, In Country, The War at Home, Post-Conflict Events; hồ sơ phổ biến gồm Marine Corps Command Chronologies, CORDS, hồ sơ thương vong, nhật ký hải trình, Record Group 472, Pentagon Papers. Tìm trực tuyến qua National Archives Catalog.
+Bản quyền (FAQ): "The vast majority of the digital images ... are in the public domain." NARA đề nghị ghi "the National Archives and Records Administration as the original source". Số ít ảnh còn bản quyền được ghi ở trường "Use Restriction(s)" của từng bản ghi. Hình từ tổ chức khác trên website phải xin phép tổ chức đó. "In general, all government records are in the public domain and may be freely used." Tài liệu tặng hoặc của bên khác "might be copyrighted"; NARA không ký giấy xác nhận không có bản quyền; người dùng chịu trách nhiệm xác định bản quyền.
+Không tìm thấy trang riêng "Using NARA records" hay "Reproductions".
