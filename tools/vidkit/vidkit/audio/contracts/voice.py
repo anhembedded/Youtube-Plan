@@ -8,7 +8,7 @@ from pathlib import Path
 from vidkit.core import SoundCue
 
 from ..models.cue import Cue
-from ..models.voice import PausePlan, Pauses, SentenceSpan, SubtitleDraft
+from ..models.voice import Pause, PausePlan, Pauses, SentenceSpan, SubtitleDraft
 
 __all__ = ["SceneVoiceJoiner", "AudioDecoder", "BedPlanner", "CaptionSplitter", "Freshness", "LevelMeter", "PauseDetector", "SentenceSplitter", "SentenceTimer", "SubtitleMaker", "VoiceRetimer", "VoiceTimeline"]
 
@@ -81,8 +81,9 @@ class CaptionSplitter(ABC):
     """
 
     @abstractmethod
-    def split(self, sentence: str, start: float, end: float) -> list[Cue]:
-        """Cues that cover `start` to `end` without gap or overlap and hold every word of the sentence once."""
+    def split(self, sentence: str, start: float, end: float, pauses: Sequence[Pause] = ()) -> list[Cue]:
+        """Cues that cover `start` to `end` without gap or overlap and hold every word of the sentence once. `pauses` are the silences inside the sentence: no cue may begin
+        while the voice is silent before it, so a boundary that falls in or just before a pause moves to where the voice speaks again (VK-61)."""
 
 
 class VoiceTimeline(ABC):

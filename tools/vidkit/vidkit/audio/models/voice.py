@@ -32,7 +32,8 @@ class Pauses:
 
 @dataclass(frozen=True)
 class SentenceSpan:
-    """One sentence of the script: the scene it belongs to, its words and the seconds it is said on the clock of the voice file.
+    """One sentence of the script: the scene it belongs to, its words, the seconds it is said on the clock of the voice file and the pauses inside it (a comma or a colon the voice
+    stops at).
 
     >>> SentenceSpan("SC-1", "Hello.", 0.0, 1.0).scene
     'SC-1'
@@ -41,6 +42,7 @@ class SentenceSpan:
     text: str
     start: float
     end: float
+    pauses: tuple[Pause, ...] = ()
 
 
 @dataclass(frozen=True)

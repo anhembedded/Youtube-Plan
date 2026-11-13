@@ -52,6 +52,40 @@ class TestCaptions(unittest.TestCase):
         self.assertGreaterEqual(min(c.end - c.start for c in CharShareCaptionSplitter().split("A long enough sentence, with a short ending. Yes.", 0.0, 9.0)), 0.8)
 
 
+class TestCaptionsAndPauses(unittest.TestCase):
+    SENTENCE = "Look closely at the handle, then follow the long blade down to its tip, slowly."
+
+    def test_a_boundary_in_a_pause_moves_to_where_the_voice_speaks_again(self):
+        """VK-61: with a pause of 0.5 s after the first comma the second caption starts at the end of the pause, touching the first, and the first and last seconds of the
+        sentence stay where they were."""
+        cues = CharShareCaptionSplitter().split(self.SENTENCE, 0.0, 9.0, [Pause(2.4, 2.9)])
+        self.assertEqual(cues[0].text, "Look closely at the handle,")
+        self.assertAlmostEqual(cues[1].start, 2.9)
+        self.assertAlmostEqual(cues[0].end, cues[1].start)
+        self.assertEqual((cues[0].start, cues[-1].end), (0.0, 9.0))
+        self.assertTrue(all(abs(a.end - b.start) < 1e-9 for a, b in zip(cues, cues[1:])))
+
+    def test_the_time_of_the_sentence_is_shared_over_the_speech_not_the_pauses(self):
+        """VK-61: a pause of 1.5 s inside a 9 s sentence leaves 7.5 s of speech to share by characters, so each caption after it ends later than the old even share would
+        end it, and none ends inside the pause."""
+        plain = CharShareCaptionSplitter().split(self.SENTENCE, 0.0, 9.0)
+        paused = CharShareCaptionSplitter().split(self.SENTENCE, 0.0, 9.0, [Pause(0.5, 2.0)])
+        self.assertEqual([c.text for c in plain], [c.text for c in paused])
+        self.assertTrue(all(not 0.5 < c.end < 2.0 for c in paused))
+
+    def test_a_pause_far_from_every_boundary_changes_no_start(self):
+        """VK-61: a pause in the middle of a caption (more than `reach` from a boundary) moves nothing to its end: the boundary stays where the speech share puts it."""
+        cues = CharShareCaptionSplitter().split(self.SENTENCE, 0.0, 9.0, [Pause(1.0, 1.3)])
+        self.assertTrue(all(not 1.0 <= c.start <= 1.3 for c in cues[1:]))
+        self.assertLess(cues[1].start, 3.5)
+
+    def test_pauses_outside_the_sentence_are_ignored(self):
+        """VK-61: pauses at or beyond the ends of the sentence (the silence around it) do not change the captions."""
+        plain = CharShareCaptionSplitter().split(self.SENTENCE, 1.0, 9.0)
+        around = CharShareCaptionSplitter().split(self.SENTENCE, 1.0, 9.0, [Pause(0.0, 1.0), Pause(9.0, 9.6)])
+        self.assertEqual([(c.start, c.end, c.text) for c in plain], [(c.start, c.end, c.text) for c in around])
+
+
 class TestPauseTimer(unittest.TestCase):
     def pauses(self, gaps, total):
         return Pauses(tuple(Pause(a, b) for a, b in gaps), total)

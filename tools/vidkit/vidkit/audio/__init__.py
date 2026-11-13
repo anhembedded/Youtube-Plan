@@ -10,6 +10,7 @@ from .impl.pause_voice_timeline import PauseVoiceTimeline
 from .impl.voice_subtitle_maker import VoiceSubtitleMaker
 from .impl.wav_scene_voice_joiner import WavSceneVoiceJoiner
 from .impl.wav_voice_retimer import WavVoiceRetimer
+from .contracts.track_cutter import TrackCutter
 from .contracts.track_writer import TrackWriter
 from .impl.markdown_script_voice_reader import MarkdownScriptVoiceReader
 from .impl.srt_reader import SrtReader
@@ -20,5 +21,5 @@ from .models.cue import Cue, SceneSpan
 from .models.errors import AudioError
 from .models.voice import Pause, Pauses, PausePlan, SentenceSpan, SubtitleDraft
 
-__all__ = ["AbbreviationSentenceSplitter", "AudioDecoder", "SceneVoiceJoiner", "WavSceneVoiceJoiner", "BedPlanner", "BelowVoiceBedPlanner", "CaptionSplitter", "CharShareCaptionSplitter", "Freshness", "LevelMeter", "MtimeFreshness", "Pause", "PauseDetector", "PauseSentenceTimer", "PausePlan", "PauseVoiceTimeline", "Pauses", "SentenceSplitter", "SentenceSpan", "SentenceTimer", "SubtitleDraft", "SubtitleMaker", "VoiceRetimer", "VoiceSubtitleMaker", "VoiceTimeline", "WavVoiceRetimer", "AudioError", "Cue", "MarkdownScriptVoiceReader", "SceneAligner", "SceneSpan", "ScriptVoiceReader", "SrtReader", "SrtWriter", "SubtitleReader", "SubtitleWriter", "TrackWriter",
+__all__ = ["TrackCutter", "AbbreviationSentenceSplitter", "AudioDecoder", "SceneVoiceJoiner", "WavSceneVoiceJoiner", "BedPlanner", "BelowVoiceBedPlanner", "CaptionSplitter", "CharShareCaptionSplitter", "Freshness", "LevelMeter", "MtimeFreshness", "Pause", "PauseDetector", "PauseSentenceTimer", "PausePlan", "PauseVoiceTimeline", "Pauses", "SentenceSplitter", "SentenceSpan", "SentenceTimer", "SubtitleDraft", "SubtitleMaker", "VoiceRetimer", "VoiceSubtitleMaker", "VoiceTimeline", "WavVoiceRetimer", "AudioError", "Cue", "MarkdownScriptVoiceReader", "SceneAligner", "SceneSpan", "ScriptVoiceReader", "SrtReader", "SrtWriter", "SubtitleReader", "SubtitleWriter", "TrackWriter",
            "WaveTrackWriter", "WordSceneAligner"]

@@ -31,7 +31,7 @@ class VoiceSubtitleMaker(SubtitleMaker):
             expected = speech * len(span.text)
             if expected > 0 and abs((span.end - span.start) / expected - 1) > self._tolerance:
                 notes.append(f"{span.scene} sentence {k} ({span.start:.2f}-{span.end:.2f} s) is {span.end - span.start:.2f} s, its words suggest {expected:.2f} s: listen to it")
-            for cue in self._captions.split(span.text, span.start, span.end):
+            for cue in self._captions.split(span.text, span.start, span.end, span.pauses):
                 cps = len(cue.text) / max(cue.end - cue.start, 0.01)
                 if cps > self._cps:
                     notes.append(f"the caption at {cue.start:.2f} s reads {cps:.1f} characters per second (over {self._cps:g})")

@@ -21,6 +21,7 @@ from .standard_clip_builder import StandardClipBuilder
 from .console_reporter import ConsoleReporter
 from .video_build_cli import add_build_arguments, run_video_build
 from .video_frame_cli import add_frame_arguments, run_video_frame
+from .video_scene_cli import add_scene_arguments, run_video_scene
 from .video_project_cli import add_video_arguments, run_video_check
 from .video_new_cli import add_new_arguments, run_video_new
 from .video_next_cli import add_next_arguments, run_video_next
@@ -89,6 +90,7 @@ def _add_video_commands(sub) -> None:
     add_video_arguments(sub.add_parser("video-check", help="check the vidkit project of a video folder"))
     add_build_arguments(sub.add_parser("video-build", help="build, lint, render and check the video of a project"))
     add_frame_arguments(sub.add_parser("video-frame", help="render single frames of a project (seconds of the video)"))
+    add_scene_arguments(sub.add_parser("video-scene", help="render only the scenes named, to short clips to look at before the whole video is built"))
     add_new_arguments(sub.add_parser("video-new", help="make the folder of a new video project (project.json, scenes.json, README) in one step"))
     add_next_arguments(sub.add_parser("video-next", help="where a project stands and the one step to take next, with the command"))
     add_make_arguments(sub.add_parser("video-make", help="check, subtitles, build, review and manifest of one video in one command"))
@@ -100,10 +102,21 @@ def _add_video_commands(sub) -> None:
 
 def _run_video_command(args: argparse.Namespace) -> int | None:
     """Run the command of a project or a rendered file and return its exit code; `None` when the command is another one."""
-    runs = {"fx-demos": lambda: _fx_demos(args), "video-check": lambda: run_video_check(args), "video-frame": lambda: run_video_frame(args),
+    runs = {"fx-demos": lambda: _fx_demos(args), "video-check": lambda: run_video_check(args), "video-frame": lambda: run_video_frame(args), "video-scene": lambda: run_video_scene(args, workers_for(available_cores(), args.workers)),
             "video-review": lambda: run_video_review(args), "video-new": lambda: run_video_new(args), "video-next": lambda: run_video_next(args), "video-join-voice": lambda: run_video_join_voice(args), "video-make": lambda: run_video_make(args, workers_for(available_cores(), args.workers)), "video-subtitles": lambda: run_video_subtitles(args), "video-retime": lambda: run_video_retime(args),
             "video-build": lambda: run_video_build(args, workers_for(available_cores(), args.workers))}
     return runs[args.command]() if args.command in runs else None
+
+
+def _utf8_output() -> None:
+    """Write UTF-8 when stdout or stderr is redirected (a log file or a pipe): on Windows such a stream is cp1252 and a Vietnamese finding stopped `video-make` with
+    `UnicodeEncodeError`; a terminal keeps its own encoding.
+
+    >>> _utf8_output()
+    """
+    for stream in (sys.stdout, sys.stderr):
+        if hasattr(stream, "reconfigure") and not stream.isatty():
+            stream.reconfigure(encoding="utf-8", errors="replace")
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -113,6 +126,7 @@ def main(argv: list[str] | None = None) -> int:
     >>> main(["build", "--image", "/nonexistent.png", "--caption", "a", "--source", "b", "--out", tempfile.mkdtemp()])
     1
     """
+    _utf8_output()
     parser = argparse.ArgumentParser(prog="vidkit")
     sub = parser.add_subparsers(dest="command", required=True)
     b = sub.add_parser("build", help="build the walking-skeleton clip")

@@ -65,6 +65,7 @@ flowchart LR
 | `FfmpegMeter` (cài `MediaMeter` của `qa`) | `levels`, `black`, `freeze`, `silence`, `luma` | một lượt ffmpeg mỗi câu hỏi: `ebur128`, `blackdetect`, `freezedetect`, `silencedetect`, `signalstats`; ngưỡng do bên gọi đưa vào | `ToolNotFound`, `MediaError` nêu tệp |
 | `FfmpegFrameGrabber` (cài `FrameGrabber`) | `grab(path, second, width)` | một khung PNG qua ống, không tệp tạm | `MediaError` nêu tệp và giây |
 | `FfmpegPauseDetector`, `FfmpegAudioDecoder`, `FfmpegLevelMeter` (cài cổng của `audio`) | `pauses`, `decode`, `mean_db` | `silencedetect` kèm độ dài tệp; WAV đơn kênh 16 bit; `volumedetect` | `ToolNotFound`, `MediaError` nêu tệp |
+| `FfmpegTrackCutter` (cài cổng `TrackCutter` của `audio`, VK-59) | `cut` | `ffmpeg -ss -t` ra WAV 16 bit | `MediaError` khi điểm đầu âm hay độ dài không dương |
 | `FfprobeProbe`, `FfmpegInfoProbe`, `FallbackProbe` | `facts(path)` | CONTRACTS §5.3: `MediaFacts` đo từ tệp; `FallbackProbe` chỉ lùi khi nhận `ToolNotFound` (VK-51) | `MediaError` nêu tệp |
 
 ## 4. Phụ thuộc

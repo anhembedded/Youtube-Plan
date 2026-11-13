@@ -82,6 +82,10 @@ Lỗi là `VidkitError` hay con của nó, nêu tệp, cảnh, giây và cách s
 | VK-55 | `TestVideoNext` |
 | VK-57 | `TestMusicBed` |
 | VK-56 | `TestCardStyles` (module `fx`) |
+| VK-58 | `TestLayerTuningKeys` |
+| VK-59 | `TestVideoScene`, `TestTrackCutter` (module); `TestSceneSlice` (unit, `scene`); `TestVideoSceneCommand` (tích hợp trên `VP-001`) |
+| VK-60 | `TestDetailGrid` (module `fx`); `TestLayerTuningKeys` (khóa của FX-16 trong `scenes.json`); ảnh vàng `FX-16.png` |
+| VK-61 | `TestCaptionsAndPauses` (unit, `audio`); `TestPausesInsideSentences` (module, `audio`); `test_regression_a_caption_does_not_show_during_the_pause_before_its_words` |
 | VK-53 | `TestScaffolder`, `TestVideoNewCommand` |
 | VK-31 | `TestBuildManifest`, `TestManifestEdges`, `TestVideoCheckManifest` (manifest); `TestVideoMake` (thứ tự các bước, dừng ở bước hỏng, hàng `FLAG`, phụ đề được manifest bảo chứng không làm lại; dựng và đo được thay bằng giả, bản chạy thật là lần chạy tay trên `VP-001`) |
 | VK-52 | tích hợp: dự án video 07 đủ, id duy nhất và có trong mục lục |

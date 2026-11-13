@@ -22,6 +22,20 @@ def voice_and_detector(tmp: Path):
     return tmp / "v.wav", FakePauseDetector(gaps, total), spans
 
 
+class TestPausesInsideSentences(unittest.TestCase):
+    def test_a_span_carries_the_pauses_inside_it_and_the_captions_start_after_them(self):
+        """VK-61: the pauses the detector finds inside a sentence (a colon the voice stops at) go with its span, and the subtitles made from them start the caption after the
+        pause when the voice speaks again, not when the first caption ends."""
+        scenes = [("SC-1", "Look closely at the handle: then follow the long blade down to its tip."), ("SC-2", "Closing line.")]
+        detector = FakePauseDetector([(0.0, 0.5), (4.0, 4.6), (8.0, 9.0), (11.0, 11.5)], 11.5)
+        spans = timeline(detector).spans(scenes, Path("v.wav"))
+        self.assertEqual([(g.start, g.end) for g in spans[0].pauses], [(4.0, 4.6)])
+        self.assertEqual(spans[1].pauses, ())
+        cues = VoiceSubtitleMaker(timeline(detector), CharShareCaptionSplitter()).make(scenes, Path("v.wav")).cues
+        self.assertEqual(cues[0].text, "Look closely at the handle:")
+        self.assertAlmostEqual(cues[1].start, 4.6)
+
+
 class TestTimelineAndSubtitles(unittest.TestCase):
     def test_sentences_of_every_scene_are_placed_on_the_pauses_of_the_voice(self):
         """VK-24: four sentences of three scenes get the four tone spans of a synthetic voice, in order and with their scene names; the detector is asked with the

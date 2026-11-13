@@ -76,6 +76,16 @@ class SequentialScene(Scene):
         return self._joins
 
     @property
+    def slots(self) -> tuple[Slot, ...]:
+        """Where each scene starts and how long its slot is, in whole frames (`video-scene` cuts a scene out by them, VK-59)."""
+        return self._slots
+
+    @property
+    def scene_names(self) -> tuple[str, ...]:
+        """The names of the scenes, in order."""
+        return tuple(s.name for s in self._scenes)
+
+    @property
     def layers(self) -> tuple[Layer, ...]:
         return ()
 

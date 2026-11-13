@@ -2,13 +2,13 @@
 from __future__ import annotations
 
 from vidkit.core import DictRegistry, Registry, VidkitError
-from vidkit.fx import (CARD_STYLES, CardLine, Timeline, ImageLayer, InfoCard, Loupe, MapJourney, MicroPush, PanTiltReveal, QuestionCard, ScaleBracket, SplitCompare, Spotlight, TwoLayerCard)
+from vidkit.fx import (CARD_STYLES, CardLine, DetailGrid, GridCell, Timeline, ImageLayer, InfoCard, Loupe, MapJourney, MicroPush, PanTiltReveal, QuestionCard, ScaleBracket, SplitCompare, Spotlight, TwoLayerCard)
 from vidkit.scene import Layer
 
 from ..contracts.video_builder import LayerFactory
 from ..models.video_build import SceneScope
 
-__all__ = ["BracketFactory", "CardFactory", "JourneyFactory", "LoupeFactory", "PanFactory", "PushFactory", "SpotlightFactory", "SplitFactory", "TimelineFactory", "standard_layer_registry"]
+__all__ = ["BracketFactory", "CardFactory", "GridFactory", "JourneyFactory", "LoupeFactory", "PanFactory", "PushFactory", "SpotlightFactory", "SplitFactory", "TimelineFactory", "standard_layer_registry"]
 
 
 def need(spec: dict, key: str, scope: SceneScope):
@@ -99,7 +99,8 @@ class LoupeFactory(LayerFactory):
 
 class SplitFactory(LayerFactory):
     """FX-06: `{"fx": "FX-06", "pictures": ["VA-01", "VA-08"], "boxes": [[...], [...]]}`: two pictures, one above the other; with `"real_widths": [61, 46.7]` (cm) both
-    are at one scale, with `"labels": ["...", "..."]` a measuring line is drawn under each.
+    are at one scale, with `"labels": ["...", "..."]` a measuring line is drawn under each. `"slide"` (seconds the halves take to slide in, 0.6), `"push"` (slow push per second, 0.05) and
+    `"margin"` (room around each box, 1.7) are optional; with `"span"` several FX-06 entries in a row change the detail each half shows as the voice moves on (VK-58).
 
     >>> SplitFactory().make.__name__
     'make'
@@ -113,6 +114,9 @@ class SplitFactory(LayerFactory):
             extra["real_widths"] = tuple(float(v) for v in spec["real_widths"])
         if "labels" in spec:
             extra["labels"] = tuple(str(v) for v in spec["labels"])
+        for key in ("slide", "push", "margin"):
+            if key in spec:
+                extra[key] = float(spec[key])
         return SplitCompare(scope.pictures[a], scope.pictures[b], fa, fb, scope.sampler, scope.source, span_of(spec, scope), **extra)
 
 
@@ -142,6 +146,27 @@ class JourneyFactory(LayerFactory):
         return MapJourney(scope.cameras[need(spec, "camera", scope)], points, span_of(spec, scope), draw_seconds=float(spec.get("draw_seconds", 2.0)))
 
 
+class GridFactory(LayerFactory):
+    """FX-16: `{"fx": "FX-16", "pictures": ["VA-01", "VA-04"], "focus": [x0, y0, x1, y1], "cells": [{"box": [x0, y0, x1, y1], "label": "ROBE", "at": {"say": "robe"}}, ...]}`: the
+    first picture above (`focus` is its box), the second in the cells below, one cell for each detail, filled in at its `at`; `margin` per cell or for all, `columns` (2), `split`
+    (0.5, the share of the height for the picture above), `slide` (seconds to fade a cell in, 0.4) and `since` (the second the push of the top picture counts from) are optional (VK-60).
+
+    >>> GridFactory().make.__name__
+    'make'
+    """
+
+    def make(self, spec: dict, scope: SceneScope) -> Layer:
+        a, b = need(spec, "pictures", scope)
+        cells = [GridCell(box_of(c, scope), str(need(c, "label", scope)), scope.at(need(c, "at", scope)), float(c["margin"]) if "margin" in c else None)
+                 for c in need(spec, "cells", scope)]
+        extra = {k: float(spec[k]) for k in ("split", "slide", "push", "margin") if k in spec}
+        if "since" in spec:
+            extra["since"] = scope.at(spec["since"])
+        if "columns" in spec:
+            extra["columns"] = int(spec["columns"])
+        return DetailGrid(scope.pictures[a], box_of(spec, scope, "focus"), scope.pictures[b], cells, scope.sampler, scope.source, span_of(spec, scope), **extra)
+
+
 class TimelineFactory(LayerFactory):
     """FX-15: `{"fx": "FX-15", "entries": [["heading", "line"], ...], "figure": ["2,000+", "YEARS"]}`.
 
@@ -159,14 +184,14 @@ CARDS = (("FX-07", InfoCard), ("FX-09", QuestionCard), ("FX-10", TwoLayerCard))
 
 
 def standard_layer_registry() -> Registry:
-    """The layer factories of the catalogue by effect ID (FX-01 to FX-10); a new effect is one more `register` call (VK-14).
+    """The layer factories of the catalogue by effect ID (FX-01 to FX-10, FX-15, FX-16); a new effect is one more `register` call (VK-14).
 
     >>> standard_layer_registry().names()[:3]
     ['FX-01', 'FX-02', 'FX-03']
     """
     registry = DictRegistry()
     for fx_id, factory in (("FX-01", PushFactory), ("FX-02", PanFactory), ("FX-03", SpotlightFactory), ("FX-04", BracketFactory), ("FX-05", LoupeFactory),
-                           ("FX-06", SplitFactory), ("FX-08", JourneyFactory), ("FX-15", TimelineFactory)):
+                           ("FX-06", SplitFactory), ("FX-08", JourneyFactory), ("FX-15", TimelineFactory), ("FX-16", GridFactory)):
         registry.register(fx_id, factory)
     for fx_id, card in CARDS:
         registry.register(fx_id, lambda card=card: CardFactory(card))

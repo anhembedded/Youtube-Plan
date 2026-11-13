@@ -56,6 +56,8 @@ class TestTraceability(unittest.TestCase):
 
 # VK-48: the known defects of video 07 (code rules section 4). A defect maps to its regression test, or to the epic that will add it (None as test).
 KNOWN_DEFECTS = {
+    "Vietnamese finding stopped video-make when its output was redirected on Windows (video 06, 2026-11-13)": ("test_regression_vietnamese_findings_print_when_output_is_redirected_on_windows", None),
+    "caption shown while the voice was still silent, before its words (video 06, 2026-11-13)": ("test_regression_a_caption_does_not_show_during_the_pause_before_its_words", None),
     "sub-pixel jitter": ("test_regression_camera_subpixel_push_has_no_jitter", None),
     "hole under translucent text": ("test_regression_translucent_text_leaves_no_hole", None),
     "font not found": ("test_regression_font_found_from_other_working_directory", None),

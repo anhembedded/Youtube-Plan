@@ -29,6 +29,7 @@ python3 -m vidkit video-make   <thư mục video>/produce/VP-001_en   # cả quy
 | `video-new <thư mục video> [--lang vi] [--like <dự án>]` | **tạo nhanh dự án**: thư mục `produce/VP-nnn_<ngôn ngữ>/` với `project.json`, `scenes.json` rỗng và `README.md`, số `VP` kế tiếp, hàng trong `Videos/README.md` của ngách | `--like` dùng chung `scenes.json` của dự án đã có (bản ngôn ngữ thứ hai); `--size 1080x1920 --fps 30`; `--script/--voice/--subtitles` khi tên tệp không theo quy ước |
 | `video-check <video\|dự án>` | đầu vào, sổ tài sản `VA-nn`, gói ngách, manifest còn khớp không | báo `MANIFEST-STALE` khi giọng, phụ đề, kịch bản, `scenes.json` hay `project.json` đổi sau lần dựng |
 | `video-frame <dự án> --at 12.5 40` | vẽ vài khung (giây của video) ra PNG, không dựng cả video | để chỉnh hộp camera, nhanh |
+| `video-scene <dự án> SC-2 [SC-5 ...]` | dựng **riêng các cảnh đã chọn** ra clip ngắn có tiếng, `build/scenes/<tên dự án>_SC-n.mp4` (khoảng 1 phút cho cảnh 20 giây, so với 6 đến 8 phút cả video) | để owner xem cảnh vừa đổi trước khi dựng cả video; không đụng tới video đầy đủ, `build-manifest.json` hay bản rà soát; chất lượng nháp (`--quality final` để dựng đẹp); tên cảnh viết như trong kịch bản |
 | `video-subtitles <dự án> [--force] [--accept]` | làm SRT từ giọng và kịch bản khi tệp cũ hơn | có ghi chú "nghe lại" thì không ghi cho tới khi `--accept` |
 | `video-next <dự án hay thư mục video>` | **Bắt đầu từ đây.** In giai đoạn hiện tại của từng dự án và việc kế tiếp (kèm lệnh `RUN:` khi có công cụ làm, hoặc việc của người: viết, thu giọng, nghe) | chỉ đọc, không sửa tệp |
 | `video-join-voice <dự án> [--clips thư mục]` | ghép các clip giọng theo cảnh (`SC-1.mp3`, `SC-2.mp3`...: một tệp cho mỗi cảnh của kịch bản) thành một tệp giọng WAV của video (mặc định cạnh tệp giọng của dự án, đuôi `.wav`); khoảng nghỉ giữa cảnh theo gói ngách | sau đó đặt `inputs.voice` của dự án vào tệp WAV và chạy `video-subtitles`; clip không bị cắt hay sửa |
@@ -84,17 +85,20 @@ Ví dụ đầy đủ: `produce/VP-001_en/scenes.json` của video 07. Khung:
 | :--- | :--- |
 | FX-01 | `picture`, `dz` |
 | FX-02 | `camera`, `picture` |
-| FX-03 | `camera`, `box`, `span` |
+| FX-03 | `camera`, `box`, `span`, `dim` (độ tối của phần còn lại, mặc định 0.6; 0.35 là nhẹ) |
 | FX-04 | `camera`, `box`, `label` |
 | FX-05 | `picture`, `camera`, `box` |
-| FX-06 | `pictures`, `boxes`, `real_widths`, `labels` |
-| FX-07, FX-09, FX-10 | `lines`, `span` |
+| FX-06 | `pictures`, `boxes`, `real_widths`, `labels`, `span`, `slide` (giây trượt vào, 0.6), `push`, `margin` |
+| FX-07, FX-09, FX-10 | `lines`, `span`, `y` (tâm thẻ, phần của chiều cao: FX-07 0.26, FX-09 0.62, FX-10 0.5), `size` (cỡ chữ: 54, 66, 60) |
 | FX-08 | `camera`, `points`, `draw_seconds` |
 | FX-15 | `entries`, `figure`, `span` |
+| FX-16 | `pictures` (ảnh trên, ảnh dưới), `focus` (hộp của ảnh trên), `cells` (mỗi ô `{"box", "label", "at", "margin"}`: `at` là giây hay cụm lời), `columns` (2), `split` (0,5: phần chiều cao cho ảnh trên), `slide` (0,4), `push`, `margin`, `span`, `since` (giây tính chuyển động đẩy của ảnh trên, mặc định đầu `span`: đặt 0 khi nối sau một FX-06 để ảnh trên không nhảy lại cỡ ban đầu) |
 | FX-14 (phụ đề) | tự thêm theo kiểu phụ đề; `highlight` tô từ đang nói |
 
   Một mục có thể kèm `"map": {"layers": [...], "names": [...]}` ghi điều bản đồ vẽ, để gói ngách kiểm chính sách bản đồ; nếu gói đặt `map.declare_for` (ví dụ `["FX-08"]`), hiệu ứng đó bắt buộc khai báo, quên là lỗi `MAP-UNDECLARED`.
 - **Hai ngôn ngữ một dòng thời gian:** dự án thứ hai đặt `inputs.scenes` trỏ vào tệp này; chữ khác nhau viết `{"$lang": {"en": ..., "vi": ...}}`; `lang` ghi ngôn ngữ các cụm `say` đang viết; cụm `say` đổi sang tiếng của giọng qua `phrases.<ngôn ngữ>` (thiếu cụm là lỗi nêu cảnh).
+- **Thẻ che hình:** hạ `size` (35 đến 40) và đặt `y` vào vùng ít chi tiết (chân đế, nền), tránh vùng phụ đề (khoảng 0.8 của chiều cao) và dòng nguồn (0.05). Một thẻ nhiều đoạn viết nhiều dòng, `"---"` là đường kẻ, dùng được nhiều lần.
+- **Hiện chi tiết theo lời (VK-58):** trong một cảnh, mỗi chi tiết là một lớp có `span` theo cụm lời (`{"say": ..., "plus": ...}`): một dãy lớp FX-06 đổi hộp `boxes`, hoặc một camera `main` có khóa theo cụm kèm FX-03 rọi từng chi tiết. Lớp FX-06 nào cũng trượt vào lại từ đầu (`slide`); muốn đổi nhẹ thì dùng camera và FX-03.
 - Hộp camera và hộp hiệu ứng tính bằng điểm ảnh của ảnh gốc. Chỉnh bằng `video-frame --at ...` rồi dựng cả video.
 
 ## 5. Lỗi thường gặp

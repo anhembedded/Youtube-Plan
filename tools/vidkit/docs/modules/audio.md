@@ -55,7 +55,7 @@ flowchart LR
   V["voice.mp3"] --> PD["tìm khoảng nghỉ (media)"]
   SP --> M["khớp cuối câu với khoảng nghỉ"]
   PD --> M
-  M --> SP2["SentenceSpan: cảnh, câu, giây"]
+  M --> SP2["SentenceSpan: cảnh, câu, giây, khoảng nghỉ bên trong"]
   SP2 --> CAP["chia phụ đề → SRT (SrtWriter)"]
   SP2 --> CUT["cắt mẫu từng câu + nối khoảng nghỉ của kế hoạch → WAV"]
   F["cũ hơn giọng hay kịch bản?"] -.->|làm lại| CAP
@@ -70,7 +70,7 @@ flowchart LR
 | `AbbreviationSentenceSplitter(abbreviations)` | `split(text)` | câu kết thúc ở `.`, `?`, `!` trước chữ hoa, chữ số hay nháy; dấu nháy đóng sau chấm luôn kết thúc; viết tắt và chữ cái đầu tên không kết thúc; không mất chữ | — |
 | `PauseSentenceTimer(spread, longest, reward)` | `time(sentences, pauses)` | câu đầu bắt đầu sau im lặng đầu tệp, câu cuối kết thúc ở im lặng cuối; mỗi cuối câu khác là khoảng nghỉ gần nhất chỗ số chữ dự đoán, ưu tiên nghỉ dài, thứ tự tăng (quy hoạch động, như `make_srt.py`) | `AudioError` khi ít khoảng nghỉ hơn số câu trừ một, hay dưới hai câu |
 | `PauseVoiceTimeline` | `spans(scenes, voice)` | gộp tách câu, tìm khoảng nghỉ (ngưỡng −35 dB, 0,18 giây là của công cụ cũ) và khớp | `AudioError` nêu tệp giọng |
-| `CharShareCaptionSplitter` | `split(sentence, start, end)` | phụ đề tối đa 44 ký tự, đóng sớm ở dấu câu khi đã đủ 20; phụ đề chiếu dưới 0,8 giây thì gộp hay cân lại; chia giờ theo số ký tự; phủ trọn câu, không hở, đủ chữ | — |
+| `CharShareCaptionSplitter` | `split(sentence, start, end, pauses=())` | phụ đề tối đa 44 ký tự, đóng sớm ở dấu câu khi đã đủ 20; phụ đề chiếu dưới 0,8 giây thì gộp hay cân lại; chia giờ theo số ký tự **trên phần giọng đang nói** (khoảng nghỉ bên trong câu không tính), ranh giới rơi vào hay gần khoảng nghỉ (`reach` 0,4 giây, `punctuation_reach` 1 giây sau dấu câu) dời tới lúc giọng nói lại (VK-61); phủ trọn câu, không hở, đủ chữ | — |
 | `VoiceSubtitleMaker` | `make(scenes, voice)` | `SubtitleDraft(cues, notes)`; ghi chú "nghe lại" khi câu dài lệch quá 40 % so với số chữ, hay phụ đề đọc quá 20 ký tự mỗi giây (TX-1) | `AudioError` |
 | `MtimeFreshness` | `is_stale(output, inputs)` | đúng khi thiếu tệp ra hoặc có đầu vào mới hơn; hai thời điểm bằng nhau là còn mới | `AudioError` khi thiếu đầu vào |
 | `WavVoiceRetimer(timeline, decoder)` | `retime(scenes, voice, plan, out)` | giải mã một lần ra WAV đơn kênh 16 bit, mỗi đoạn là một lát mẫu nên **không đoạn nào câm** (VK-22); đoạn bắt đầu trước câu 0,04 giây, kết thúc sau 0,05 giây, không quá giữa khoảng nghỉ chung, mờ vào 12 ms ra 20 ms; chỉ các khoảng lặng do `PausePlan` đặt; `drop` bỏ câu theo số thứ tự; không chạm tệp vào | `AudioError` |
@@ -78,6 +78,7 @@ flowchart LR
 | `PausePlan` | giá trị | khoảng nghỉ trong cảnh 0,45, giữa cảnh 0,85, trước cảnh cuối 1,1, đầu 0,15, cuối 0,4 giây (mặc định của công cụ cũ); số âm bị từ chối | `ValueError` |
 | `BelowVoiceBedPlanner(lowest, highest)` | `cue(path, voice_mean_db, file_mean_db, below_db)` | độ lợi = mức giọng − `below_db` − mức tệp, vòng lặp, từ 0 giây; `below_db` ngoài 26 đến 30 (CH-11, tham số) bị từ chối | `AudioError` nêu tệp |
 | Cổng `PauseDetector`, `AudioDecoder`, `LevelMeter` | | do `media` cài (`FfmpegPauseDetector`, `FfmpegAudioDecoder`, `FfmpegLevelMeter`) | `MediaError` nêu tệp |
+| Cổng `TrackCutter` (VK-59) | `cut(source, start, seconds, out)` | cắt một đoạn của tệp tiếng ra WAV, tệp nguồn không đổi | do `media` cài (`FfmpegTrackCutter`) |
 
 ## 4. Phụ thuộc
 `core` qua gói gốc và thư viện chuẩn. Cổng do `audio` khai báo; `media` nhập `audio` để cài (D-072). Chỉ `project` nối các lớp lại (`voice_cli.py`: lệnh `video-subtitles` và `video-retime`).

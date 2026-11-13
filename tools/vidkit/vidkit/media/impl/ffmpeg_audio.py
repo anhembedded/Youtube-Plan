@@ -6,7 +6,7 @@ import shutil
 import subprocess
 from pathlib import Path
 
-from vidkit.audio import AudioDecoder, LevelMeter, Pause, PauseDetector, Pauses
+from vidkit.audio import AudioDecoder, LevelMeter, Pause, PauseDetector, Pauses, TrackCutter
 
 from ..models.errors import MediaError, ToolNotFound
 
@@ -80,3 +80,21 @@ class FfmpegLevelMeter(LevelMeter):
             raise MediaError("the file is silent: it has no level to measure" if silent else "ffmpeg did not report a mean volume (is there an audio stream?)", file=str(path),
                              fix="use a file with sound" if silent else "check that the file has an audio stream")
         return float(found.group(1))
+
+
+class FfmpegTrackCutter(TrackCutter):
+    """A part of a track as 16-bit PCM WAV, at the rate of the source.
+
+    >>> FfmpegTrackCutter().executable
+    'ffmpeg'
+    """
+
+    def __init__(self, ffmpeg: str = "ffmpeg") -> None:
+        self.executable = ffmpeg
+
+    def cut(self, source: Path, start: float, seconds: float, out: Path) -> Path:
+        if start < 0 or seconds <= 0:
+            raise MediaError(f"the part from {start} s for {seconds} s is not usable", file=str(source), fix="ask for a start of 0 or more and a length above 0")
+        _run(self.executable, ["-y", "-loglevel", "error", "-ss", f"{start:.6f}", "-t", f"{seconds:.6f}", "-i", Path(source).as_posix(), "-c:a", "pcm_s16le",
+                               Path(out).as_posix()], source, "cut the audio")
+        return Path(out)

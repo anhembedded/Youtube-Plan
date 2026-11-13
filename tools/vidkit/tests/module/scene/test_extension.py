@@ -3,7 +3,7 @@ import unittest
 from tests.contracts import check_samples
 from tests.fakes.doubles import FlatLayer, make_ctx
 from vidkit.core import Composition, DictRegistry
-from vidkit.scene import Join, LayeredScene, Layer, Scene, SequentialScene, Slot
+from vidkit.scene import Join, LayeredScene, Layer, Scene, SceneSlice, SequentialScene, Slot
 
 SIZE = (6, 6)
 
@@ -40,8 +40,12 @@ def sequence():
     return SequentialScene("Q", Composition(*SIZE, 10, 1.0), [a, a], [Slot(0, 5), Slot(5, 5)], [Join(0)], None)
 
 
+def sliced():
+    return SceneSlice(sequence(), 2, 6, "Q part")
+
+
 class TestEverySceneKeepsTheContract(unittest.TestCase):
-    SAMPLES = {LayeredScene: layered, SequentialScene: sequence}
+    SAMPLES = {LayeredScene: layered, SequentialScene: sequence, SceneSlice: sliced}
 
     def test_every_scene_satisfies_the_contract(self):
         """VK-47, VK-01: each scene gives an opaque frame of its composition's size, the same pixels whatever was asked before, and reports its

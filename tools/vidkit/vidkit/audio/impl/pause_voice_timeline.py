@@ -31,4 +31,4 @@ class PauseVoiceTimeline(VoiceTimeline):
             times = self._timer.time([s for _, s in sentences], pauses)
         except AudioError as e:
             raise AudioError(e.message, file=str(voice), fix=e.fix) from e
-        return [SentenceSpan(name, s, a, b) for (name, s), (a, b) in zip(sentences, times)]
+        return [SentenceSpan(name, s, a, b, tuple(g for g in pauses.gaps if a < g.start and g.end < b)) for (name, s), (a, b) in zip(sentences, times)]

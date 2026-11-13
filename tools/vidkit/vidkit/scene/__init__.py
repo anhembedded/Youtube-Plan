@@ -8,9 +8,10 @@ from .impl.dissolve_layer import DissolveLayer
 from .impl.fn_layer import FnLayer
 from .impl.layered_scene import LayeredScene
 from .impl.schedulers import CumulativeBoundary, PerSceneRounding
+from .impl.scene_slice import SceneSlice
 from .impl.sequential_scene import SequentialScene
 from .models.errors import SceneError
 from .models.slots import Join, PlacedLayer, Slot
 
 __all__ = ["Crossfade", "CumulativeBoundary", "DissolveLayer", "FnLayer", "Join", "Layer", "LayeredScene", "PerSceneRounding", "PlacedLayer",
-           "Scene", "SceneError", "Scheduler", "SequentialScene", "Slot", "Transition"]
+           "Scene", "SceneError", "SceneSlice", "Scheduler", "SequentialScene", "Slot", "Transition"]

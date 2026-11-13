@@ -1,7 +1,7 @@
 """media: the only place that runs ffmpeg and ffprobe (SAD section 4)."""
 from .contracts.command_builder import CommandBuilder
 from .impl.fallback_probe import FallbackProbe
-from .impl.ffmpeg_audio import FfmpegAudioDecoder, FfmpegLevelMeter, FfmpegPauseDetector
+from .impl.ffmpeg_audio import FfmpegAudioDecoder, FfmpegLevelMeter, FfmpegPauseDetector, FfmpegTrackCutter
 from .impl.ffmpeg_command_builder import FfmpegCommandBuilder
 from .impl.ffmpeg_encoder import FfmpegEncoder
 from .impl.ffmpeg_frame_grabber import FfmpegFrameGrabber
@@ -12,5 +12,5 @@ from .impl.ffprobe_probe import FfprobeProbe
 from .models.errors import MediaError, ToolNotFound
 from .models.profile import EncodeProfile
 
-__all__ = ["CommandBuilder", "EncodeProfile", "FallbackProbe", "FfmpegAudioDecoder", "FfmpegCommandBuilder", "FfmpegLevelMeter", "FfmpegPauseDetector", "FfmpegEncoder", "FfmpegFrameGrabber", "FfmpegInfoProbe", "FfmpegMeter", "FfmpegSoundMixer", "FfprobeProbe", "MediaError",
+__all__ = ["CommandBuilder", "EncodeProfile", "FallbackProbe", "FfmpegAudioDecoder", "FfmpegTrackCutter", "FfmpegCommandBuilder", "FfmpegLevelMeter", "FfmpegPauseDetector", "FfmpegEncoder", "FfmpegFrameGrabber", "FfmpegInfoProbe", "FfmpegMeter", "FfmpegSoundMixer", "FfprobeProbe", "MediaError",
            "ToolNotFound"]
