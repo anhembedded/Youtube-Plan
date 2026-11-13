@@ -30,6 +30,7 @@ Nguồn: [Sổ ngách](Niches/README.md).
 | [AMN-8_Museum-Object-Stories](Niches/AMN-8_Museum-Object-Stories/Niche.md) | Câu chuyện một hiện vật bảo tàng (N2) | [EPIC-004](../Tasks/epics/EPIC-004_discover-museum-object-stories/README.md), [EPIC-006](../Tasks/epics/EPIC-006_derisk-museum-object-stories/README.md) | **Ứng viên làm video thử** ([D-013](Decisions/D-013_pilot-candidates-n2-and-tp7.md)); Gate 2 đã duyệt (2026-11-04); De-risk: S-1 xong, A11 Holds ([S-1](Niches/AMN-8_Museum-Object-Stories/Research/S1_object-shortlist.md)) |
 | [AMN-9_Jobs-Before-and-After-AI](Niches/AMN-9_Jobs-Before-and-After-AI/Niche.md) | Nghề trước và sau AI (TP-7) | Chưa tạo | **Ứng viên làm video thử** ([D-013](Decisions/D-013_pilot-candidates-n2-and-tp7.md)); Discover sau khi AMN-8 xong De-risk (D-017) |
 | [AMN-11_Software-Engineering-Thinking](Niches/AMN-11_Software-Engineering-Thinking/Niche.md) | Tư duy kỹ sư phần mềm thời AI, Việt Nam trước | [EPIC-007](../Tasks/epics/EPIC-007_discover-software-engineering-thinking/README.md), [EPIC-008](../Tasks/epics/EPIC-008_derisk-software-engineering-thinking/README.md) | **Gate 2 PASS vào De-risk có điều kiện** ([D-041](Decisions/D-041_amn11-gate2-pass-to-derisk.md), 2026-11-10); AMN-9 tạm hoãn |
+| [AMN-12_Vietnam-Viral-News-in-English](Niches/AMN-12_Vietnam-Viral-News-in-English/Niche.md) | Tin đang lan truyền ở Việt Nam kể lại bằng tiếng Anh, chỉ YouTube Shorts | Chưa tạo | Ứng viên mới (2026-11-13); Discover chưa bắt đầu, chờ Q-020 và Q-021 |
 | (chưa có thư mục) | AMN-3 Oriental Rules Horror, Zhihu Drama, MN-1, MN-2, MN-3 | — | Đã chấm thấp hơn hoặc bị bác ở [Discover §2.6](Project-Management/Initiation-phase/Discover/Discover.md) |
 | (chưa có thư mục) | Ngách dự phòng kiểu "án Châu Á" (DS-14) | — | Chưa đủ bằng chứng; xem DS-14 trong Discover |
 
@@ -63,6 +64,10 @@ Nguồn: [Docs/README.md §5](README.md#5-open-question-register).
 | Q-008 | Dự án có deadline hoàn thành không? | The owner | Open: *"Chưa quyết định"*; chốt muộn nhất tại Plan gate |
 | Q-014 | Hook 30 giây đầu: nêu mức đặt cược của câu chuyện ngay (ví dụ 21 người không về) để giữ chân, hay tránh từ khóa nhạy cảm trong 30 giây đầu để giữ quảng cáo? Cold open hiện nêu mức đặt cược ở khoảng giây 41 | The owner | Open; `TODO → De-risk phase`: quyết định sau khi có số Intro của video thử |
 | Q-019 | (AMN-8) Bản tiếng Việt trên TikTok để làm gì (thử khán giả Việt, thu nhập, hay đo giờ biên của quy trình), và chỗ "vướng" của TikTok ở Việt Nam là gì? | The owner | Open: owner chưa nêu; không chặn video tiếng Việt đầu |
+| Q-020 | (AMN-12) Đang có hai ngách ở De-risk (AMN-8, AMN-11); giới hạn là hai ngách cùng lúc. Tạm dừng ngách nào để bắt đầu Discover của AMN-12, hay nới giới hạn? Đề nghị: tạm dừng AMN-11, vì AMN-8 đang có video 06 gần xong | The owner | Open: chặn Discover của AMN-12 |
+| Q-021 | (AMN-12) Chỉ đăng YouTube Shorts (không Facebook Reels) cho ngách này: có chấp nhận một ngoại lệ của khung kiểm chứng chung (D-012, D-046), với các ngưỡng KPI viết lại cho một nền tảng, không | The owner | Open: cần một bản D khi chốt |
+| Q-022 | (AMN-12) Hình ảnh của video lấy từ nguồn nào khi không được dùng video hay ảnh của kênh tin gốc (ảnh miền công cộng hay giấy phép mở, đồ họa tự vẽ, bản đồ, chụp màn hình có trích nguồn)? | Discover của AMN-12 | Open: `TODO → Discover phase` (mảng DA-6) |
+| Q-023 | (AMN-12) Quy tắc chọn tin và kiểm chứng: loại tin nào không làm (người thật bị tố cáo, tai nạn, tranh chấp), cần bao nhiêu nguồn độc lập cho một video | The owner | Open: `TODO → Discover phase` (mảng DA-8) |
 
 ## 6. Epic
 Nguồn: [Bảng công việc](../Tasks/README.md).
