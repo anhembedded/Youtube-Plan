@@ -79,6 +79,15 @@ class TestMapPolicy(unittest.TestCase):
         self.assertEqual(checker.check({"layers": ["coastline", "provinces"], "names": ["Hà Nội", "Thanh Hóa"]}), [])
         self.assertEqual(PolicyMapChecker(MapPolicy()).check({"layers": ["country_borders"], "names": ["Hoàng Sa"]}), [])
 
+    def test_national_borders_are_allowed_in_the_vietnamese_cut_only(self):
+        """VK-17 (D-084): the AMN-8 policy lets a map in the Vietnamese cut (`vi`) draw national borders; the English cut, an unknown language and a cut with no language
+        still get the finding, and the islands stay forbidden in every language."""
+        checker = PolicyMapChecker(JsonNichePackLoader(ROOT).load("AMN-8").map)
+        config = {"layers": ["coastline", "country_borders"], "names": ["Việt Nam", "Hoàng Sa"]}
+        self.assertEqual([f.code for f in checker.check(config, "SC-6", "vi")], ["MAP-NAME"])
+        for lang in ("en", "fr", None):
+            self.assertEqual(sorted(f.code for f in checker.check(config, "SC-6", lang)), ["MAP-LAYER", "MAP-NAME"])
+
 
 class TestPackValueChecks(unittest.TestCase):
     """Gaps found by the independent review of task V (D-070, D-082): a wrong kind of value must not leave a rule off silently."""

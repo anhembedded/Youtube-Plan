@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "project": "VP-004",
+  "name": "crowned-buddha-altarpiece-2026-vi",
+  "lang": "vi",
+  "built_at": "2026-11-13T02:25:38Z",
+  "inputs": {
+    "script": {
+      "file": "Docs/Niches/AMN-8_Museum-Object-Stories/Videos/crowned-buddha-altarpiece-2026/vi/S2_script_vi.md",
+      "sha256_12": "33ec7353019e"
+    },
+    "voice": {
+      "file": "Docs/Niches/AMN-8_Museum-Object-Stories/Videos/crowned-buddha-altarpiece-2026/vi/clips/VA-07_voice_vi.wav",
+      "sha256_12": "8b6c941c9daf"
+    },
+    "subtitles": {
+      "file": "Docs/Niches/AMN-8_Museum-Object-Stories/Videos/crowned-buddha-altarpiece-2026/vi/clips/VA-07_subtitles_vi.srt",
+      "sha256_12": "b43eac94aa9a"
+    },
+    "scenes": {
+      "file": "Docs/Niches/AMN-8_Museum-Object-Stories/Videos/crowned-buddha-altarpiece-2026/produce/VP-003_en/scenes.json",
+      "sha256_12": "db37dfb37765"
+    },
+    "project": {
+      "file": "Docs/Niches/AMN-8_Museum-Object-Stories/Videos/crowned-buddha-altarpiece-2026/produce/VP-004_vi/project.json",
+      "sha256_12": "8fa04d917610"
+    }
+  },
+  "output": {
+    "file_name": "crowned-buddha-altarpiece-2026-vi.mp4",
+    "kept_in_repo": false,
+    "size_bytes": 30852369,
+    "duration_s": 138.867,
+    "integrated_lufs": -14.5,
+    "true_peak_db": -1.2,
+    "sha256_12": "f50a487a55e4"
+  },
+  "checks": {
+    "flag": [],
+    "review": [
+      "AU-4",
+      "TX-1",
+      "TX-2"
+    ]
+  }
+}

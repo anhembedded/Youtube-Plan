@@ -16,7 +16,7 @@
  },
  "pictures": {
   "VA-01": "VA-01_buddha-altarpiece-1942.149-print.jpg",
-  "VA-03": "VA-03_map-angkor-bienhoa_en.jpg",
+  "VA-03": {"$lang": {"en": "VA-03_map-angkor-bienhoa_en.jpg", "vi": "VA-03_map-angkor-bienhoa.jpg"}},
   "VA-04": "VA-04_shakyamuni-1970.63-print.jpg"
  },
  "loudness": {

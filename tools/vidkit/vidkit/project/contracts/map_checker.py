@@ -17,5 +17,5 @@ class MapChecker(ABC):
     """
 
     @abstractmethod
-    def check(self, config: Mapping, scene: str | None = None) -> list[Finding]:
-        """One finding per forbidden layer in `config["layers"]` and per forbidden name in `config["names"]`; none when the policy forbids nothing."""
+    def check(self, config: Mapping, scene: str | None = None, lang: str | None = None) -> list[Finding]:
+        """One finding per forbidden layer in `config["layers"]` and per forbidden name in `config["names"]`; none when the policy forbids nothing. A layer the policy allows for `lang` is not reported."""

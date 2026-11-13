@@ -59,7 +59,7 @@ class ProjectVideoBuilder(VideoBuilder):
         scenes = []
         for k, s in enumerate(data["scenes"]):
             with guarded(name, s.get("name")):
-                scenes.append(self._scene(s, spans[s["name"]], slots[k].frames + (join.frames if k < len(slots) - 1 else 0), size, fps, pictures, resolver, cues))
+                scenes.append(self._scene(s, spans[s["name"]], slots[k].frames + (join.frames if k < len(slots) - 1 else 0), size, fps, pictures, resolver, cues, project.lang))
         total = slots[-1].start + slots[-1].frames
         video = SequentialScene(project.name, Composition(*size, fps, total / fps), scenes, slots, [join] * (len(scenes) - 1), SmoothStep())
         with guarded(name):
@@ -89,22 +89,22 @@ class ProjectVideoBuilder(VideoBuilder):
         transition = self._transitions.get(spec["fx"])()
         return Join(round(float(spec["seconds"]) * fps), transition.make(spec, self._blender))
 
-    def _scene(self, spec: dict, span: SceneSpan, frames: int, size, fps: int, pictures: dict[str, Picture], resolver, cues: list[Cue]) -> Scene:
+    def _scene(self, spec: dict, span: SceneSpan, frames: int, size, fps: int, pictures: dict[str, Picture], resolver, cues: list[Cue], lang: str | None = None) -> Scene:
         seconds = (span.end - span.start)
         scope = SceneScope(span.name, spec.get("source", ""), seconds, size, pictures, {}, self._sampler, self._blender, self._cameras, resolver)
         cameras = {name: self._camera(name, c, scope) for name, c in spec.get("cameras", {}).items()}
         scope = SceneScope(span.name, scope.source, seconds, size, pictures, cameras, self._sampler, self._blender, self._cameras, resolver)
-        self._check_maps(spec, span.name)
+        self._check_maps(spec, span.name, lang)
         layers = [self._layers.get(e["fx"])().make(e, scope) for e in spec.get("layers", [])] + self._frame_layers(spec, scope, span, cues)
         return LayeredScene(span.name, Composition(*size, fps, max(frames, 1) / fps), tuple(layers))
 
-    def _check_maps(self, spec: dict, scene: str) -> None:
+    def _check_maps(self, spec: dict, scene: str, lang: str | None = None) -> None:
         """A layer entry may describe the map it shows (`"map": {"layers": [...], "names": [...]}`); the niche's map policy refuses forbidden layers and names (VK-17)."""
         for entry in spec.get("layers", []):
             if "map" not in entry and entry.get("fx") in self._pack.map.declare_for:
                 raise VidkitError(f"the {entry['fx']} entry shows a map but does not declare it (MAP-UNDECLARED)", scene=scene,
                                   fix='add `"map": {"layers": [...], "names": [...]}` listing what the map draws, so the niche policy can check it')
-            problems = self._maps.check(entry["map"], scene) if "map" in entry and self._maps is not None else []
+            problems = self._maps.check(entry["map"], scene, lang) if "map" in entry and self._maps is not None else []
             if problems:
                 raise VidkitError("; ".join(f.message for f in problems), scene=scene, fix="remove the forbidden layer or name from the map (the niche pack lists them)")
 
