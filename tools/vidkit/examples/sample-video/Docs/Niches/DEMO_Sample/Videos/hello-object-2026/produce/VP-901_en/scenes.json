@@ -1,0 +1,152 @@
+{
+ "lang": "en",
+ "tail": 3.0,
+ "pictures": {
+  "VA-01": "VA-01_disc.png",
+  "VA-02": "VA-02_vase.png"
+ },
+ "sound_levels": {},
+ "scenes": [
+  {
+   "name": "SC-1",
+   "source": "Image: drawn for this sample · Public Domain",
+   "title": {
+    "text": "LOOK AT THE RIM",
+    "at": 0.4
+   },
+   "cameras": {
+    "main": {
+     "picture": "VA-01",
+     "keys": [
+      {
+       "t": 0,
+       "x": 800,
+       "y": 600,
+       "w": 1600
+      },
+      {
+       "t": "end",
+       "x": 1180,
+       "y": 420,
+       "w": 760
+      }
+     ]
+    }
+   },
+   "layers": [
+    {
+     "fx": "FX-02",
+     "picture": "VA-01",
+     "camera": "main"
+    },
+    {
+     "fx": "FX-03",
+     "camera": "main",
+     "box": [
+      1000,
+      250,
+      1400,
+      560
+     ],
+     "span": [
+      {
+       "say": "Its pattern"
+      },
+      "end"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "SC-2",
+   "source": "Images: drawn for this sample · Public Domain",
+   "layers": [
+    {
+     "fx": "FX-06",
+     "pictures": [
+      "VA-01",
+      "VA-02"
+     ],
+     "boxes": [
+      [
+       300,
+       150,
+       1300,
+       1050
+      ],
+      [
+       450,
+       100,
+       1150,
+       1100
+      ]
+     ]
+    },
+    {
+     "fx": "FX-07",
+     "lines": [
+      "BRONZE DISC",
+      "CLAY VASE"
+     ],
+     "span": [
+      {
+       "say": "Beside a clay vase"
+      },
+      "end"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "SC-3",
+   "source": "Image: drawn for this sample · Public Domain",
+   "layers": [
+    {
+     "fx": "FX-01",
+     "picture": "VA-01",
+     "dz": 0.03
+    },
+    {
+     "fx": "FX-15",
+     "entries": [
+      [
+       "Generation 1",
+       "the disc"
+      ],
+      [
+       "Generation 3",
+       "the vase"
+      ]
+     ],
+     "figure": [
+      "3",
+      "GENERATIONS"
+     ],
+     "span": [
+      {
+       "say": "made over three generations"
+      },
+      {
+       "say": "Which one",
+       "plus": -0.3
+      }
+     ]
+    },
+    {
+     "fx": "FX-10",
+     "lines": [
+      "HELLO OBJECT",
+      "Bronze disc and clay vase",
+      "Drawn for the vidkit guide"
+     ],
+     "span": [
+      {
+       "say": "Which one"
+      },
+      "end"
+     ]
+    }
+   ]
+  }
+ ]
+}

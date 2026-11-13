@@ -2,6 +2,8 @@
 
 **Dành cho:** ai cần làm hoặc dựng lại một video bằng bộ công cụ, không cần sửa mã. Muốn sửa mã: xem [skill `develop-vidkit`](../../../.agents/skills/develop-vidkit/SKILL.md) và [SAD](SAD.md). Thuật ngữ: [Vocabulary §4](../../../Docs/VOCABULARY/README.md#4-thuật-ngữ-bộ-công-cụ-dựng-video-vidkit).
 
+> Mới bắt đầu? Làm theo [TUTORIAL](TUTORIAL.md) với dự án mẫu trước.
+
 ## At a glance
 - **Việc:** từ kịch bản, giọng, phụ đề, ảnh và tiếng động của một video, một lệnh `video-make` kiểm đầu vào, làm phụ đề nếu cũ, dựng video, kiểm chất lượng và ghi manifest.
 - **Cần có:** Python 3.12 trở lên, Pillow, ffmpeg và ffprobe trên PATH, font Be Vietnam Pro trong `Docs/Resources/Fonts` (hoặc font của ngách).

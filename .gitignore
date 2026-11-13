@@ -226,3 +226,8 @@ Docs/Niches/*/Videos/*/vi/build/
 scratch/
 review_out/
 tools/vidkit/out/
+
+# vidkit sample video (tools/vidkit/examples/sample-video): inputs made by prepare.py and the build record
+tools/vidkit/examples/sample-video/**/images/
+tools/vidkit/examples/sample-video/**/clips/
+tools/vidkit/examples/sample-video/**/build-manifest.json

@@ -13,6 +13,7 @@ Bộ công cụ dựng video dọc của dự án (D-067). Thuật ngữ thống
 ## 1. Tài liệu theo mức
 | Mức | Tài liệu | Dùng để |
 | :--- | :--- | :--- |
+| Hướng dẫn từng bước | [TUTORIAL](TUTORIAL.md) | làm một video từ đầu đến cuối với dự án mẫu `examples/sample-video` (khoảng 20 giây) |
 | Cách dùng | [USAGE](USAGE.md) | chạy một video từ đầu đến cuối, các lệnh, `project.json`, `pack.json`, `scenes.json`, lỗi thường gặp |
 | Yêu cầu | [SPEC](SPEC.md) | 51 yêu cầu `VK-nn`, mốc M0 đến M5, ngoài phạm vi |
 | Kiến trúc | [SAD](SAD.md) | kiểu kiến trúc, mười mô-đun và chiều phụ thuộc, quyết định thiết kế AD-n |
