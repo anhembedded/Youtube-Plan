@@ -15,7 +15,8 @@
 | Hình thức | Bắt đầu Shorts, video dài là chính ([D-088](../../Decisions/D-088_amn13-start-shorts-long-form-main.md)); đường 8.000 giờ xem |
 | Kênh | Riêng, không chung với AMN-8 ([D-089](../../Decisions/D-089_amn13-own-channel.md)) |
 | Nguồn UCI | Không dùng (owner bỏ xin phép, [D-090](../../Decisions/D-090_amn13-no-uci-permission.md)); chỉ để đọc và tìm hướng |
-| Cần owner | Gate 2; Q-025 (giới hạn khi kể), Q-024 |
+| Quy tắc biên tập | Mọi chủ đề mở; trung lập, nguồn rõ, kể không đồ họa ([D-091](../../Decisions/D-091_amn13-topics-open-neutral-sourcing.md)) |
+| Cần owner | Gate 2; Q-024 |
 | Tiếp theo | Owner quyết Gate 2; nếu vào De-risk, spike nguồn hình và quyền nguồn Việt đứng đầu |
 
 Đánh giá đầy đủ ở [Discover](Research/Discover.md). Chưa tạo kênh, chưa đăng, chưa chi tiền, chưa dùng tư liệu bên thứ ba.
