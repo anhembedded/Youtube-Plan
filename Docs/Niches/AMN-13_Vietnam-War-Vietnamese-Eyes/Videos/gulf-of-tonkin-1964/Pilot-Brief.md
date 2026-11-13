@@ -3,10 +3,10 @@
 | Field | Value |
 | :--- | :--- |
 | Version | 0.1 (2026-11-13) |
-| Status | Bản nháp; chờ owner duyệt (chưa duyệt) |
+| Status | **Owner duyệt bản yêu cầu** (*"duyệt bản yêu cầu, chốt các dòng Chờ sau"*, chat, 2026-11-13); các dòng "Chờ" của Facts.md được chốt sau, trước khi viết kịch bản |
 | Task | [EPIC-012B](../../../../../Tasks/epics/EPIC-012_derisk-vietnam-war-vietnamese-eyes/README.md) |
 | Subject | Các sự kiện 2, 4 và 5/8/1964 ở Vịnh Bắc Bộ nhìn từ hai phía; chủ đề đầu theo [D-093](../../../../Decisions/D-093_amn13-first-topic-gulf-of-tonkin.md); nguồn ở [Sources](../../Sources.md) và bảng dữ kiện [Facts.md](Facts.md) |
-| Next step | Đọc các nguồn Mỹ còn thiếu (SRC-377), chốt các dòng "Lệch" và "Chờ" của Facts.md, rồi mới viết kịch bản; owner duyệt kịch bản và từng tư liệu bên thứ ba |
+| Next step | Chốt các dòng "Lệch" và "Chờ" của Facts.md (đọc nốt các nguồn Mỹ, SRC-377), rồi mới viết kịch bản; owner duyệt kịch bản và từng tư liệu bên thứ ba |
 
 ## At a glance
 | | |
