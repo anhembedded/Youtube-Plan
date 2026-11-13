@@ -80,6 +80,7 @@ Lỗi là `VidkitError` hay con của nó, nêu tệp, cảnh, giây và cách s
 | VK-20 | `video-check` và sổ tài sản (EPIC-009Q) |
 | VK-30 | `TestProjectVideoBuilder`, `TestMeasuredLevels`, tích hợp trên `VP-001` |
 | VK-55 | `TestVideoNext` |
+| VK-57 | `TestMusicBed` |
 | VK-56 | `TestCardStyles` (module `fx`) |
 | VK-53 | `TestScaffolder`, `TestVideoNewCommand` |
 | VK-31 | `TestBuildManifest`, `TestManifestEdges`, `TestVideoCheckManifest` (manifest); `TestVideoMake` (thứ tự các bước, dừng ở bước hỏng, hàng `FLAG`, phụ đề được manifest bảo chứng không làm lại; dựng và đo được thay bằng giả, bản chạy thật là lần chạy tay trên `VP-001`) |

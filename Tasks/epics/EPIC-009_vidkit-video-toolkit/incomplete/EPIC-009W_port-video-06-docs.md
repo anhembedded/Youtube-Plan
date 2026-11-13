@@ -65,3 +65,13 @@ Mỗi tiêu chí ở mục 3 được kiểm bằng cách đọc tài liệu đ�
 - Trước mỗi commit: `python3 .github/scripts/status_page.py` rồi `check_docs.py`, xem mã thoát.
 - Không thêm gói bên thứ ba; mọi việc đăng, chi tiền, dùng tư liệu bên thứ ba là của owner. Mã trong `tools/vidkit/` theo `.agents/rules/vidkit-code-rules.md` (tệp tối đa 400 dòng, hàm 40 dòng, mỗi yêu cầu `VK-nn` có test, lỗi đã sửa có `test_regression_*`). Tài liệu dự án không chứa từ về quy trình của AI.
 - Mermaid kiểm bằng `npm exec --package=@mermaid-js/mermaid-cli@11.17.0` với `PUPPETEER_SKIP_DOWNLOAD` và `executablePath` của chromium có sẵn.
+
+**Việc owner giao thêm 2026-11-13 (đang làm dở; làm tiếp theo thứ tự).** Đã xong và đã đẩy: vai chữ của thẻ (`title`, `strong`, `body`, `accent`, dòng `"---"`; VK-56), phụ đề tô sáng đã bật trong `pack.json`, nhạc nền (VK-57: `inputs.music` của hai dự án 06 trỏ `BGM-06_ancient-temple-sunset-take1.mp3`, mức 28 dB dưới giọng), `video-next`, `./vidkit`. Khung hình xem được ở `video-frame`; bước "nhìn trước khi giao" đã thêm vào skill `use-vidkit` và `develop-vidkit`. **Còn lại:**
+1. **Thẻ chữ bớt che hình:** thẻ hiện nay to và nằm giữa hiện vật. Dùng `"y"` (ví dụ 0.14) và `"size"` (ví dụ 40) mới được nhận trong mục thẻ của `scenes.json`, hoặc thêm một kiểu thẻ gọn ở góc/dải dưới.
+2. **Thẻ kết (SC-8, FX-10) theo mẫu CH-9 của owner:** tên hiện vật vàng đậm; dòng loại hình và kích thước; dòng nghệ thuật và bảo tàng cùng số hiệu; đường kẻ; ghi nhận nơi tìm thấy; ảnh: bảo tàng, CC0; đường kẻ; dòng vàng "Kịch bản và kiểm chứng: Objects of Asia" (EN: "Script & fact-check: Objects of Asia team"); dòng "Giọng đọc: AI" (EN: "Narration: AI voice"). Chữ nhỏ hơn hiện nay để vừa khung; dùng `size` khoảng 40.
+3. **Giây 0:26 (SC-2):** khi lời nói tới chi tiết nào thì hiện chi tiết đó (chia khung thành nhiều ô, hoặc phóng cận theo từng cụm lời bằng `phrases` và mốc `say`).
+4. **Giây 1:21 (SC-5):** thêm các khóa camera theo lời (bảo quan, anh lạc, tướng hảo): phóng cận từng chi tiết khi nhắc tới nó (`cameras.main.keys` với `t` là `{"say": ..., "plus": ...}`).
+5. **Âm thanh kết:** `SFX-07` đã có ở SC-8 (đo: trung bình -26,5 dB, đỉnh -9,8 dB so với lời -18 dB); owner không nghe thấy trên điện thoại thì nâng mức `SFX-07` trong `sound_levels` từ -16 lên gần -12 và hỏi owner.
+6. Thêm ảnh Thích Ca nếu có (nguồn mở, ghi vào sổ tài sản trước khi dùng).
+Sau mỗi thay đổi hình: `video-frame` xem khung rồi `video-make` VP-004 để bản kê khớp.
+

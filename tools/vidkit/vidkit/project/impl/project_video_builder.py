@@ -4,7 +4,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
-from vidkit.audio import Cue, LevelMeter, SceneAligner, SceneSpan, ScriptVoiceReader, SubtitleReader
+from vidkit.audio import BelowVoiceBedPlanner, Cue, LevelMeter, SceneAligner, SceneSpan, ScriptVoiceReader, SubtitleReader
 from vidkit.core import CameraBox, CameraFactory, CameraKey, Composition, FrameBlender, ImageSampler, Loudness, Picture, Registry, SmoothStep, SoundCue, VidkitError
 from vidkit.fx import SourceLineLayer, SubtitleLayer, TextLayer
 from vidkit.niche import ImageSource
@@ -134,12 +134,20 @@ class ProjectVideoBuilder(VideoBuilder):
                               fix="write `[offset, file_mean_db]` in `sound_levels` or build with the level meter")
         return self._meter.mean_db(path)
 
+    def _bed(self, project: VideoProject, data: dict, voice_db: float, file: str) -> list[SoundCue]:
+        """The music bed of the project (`inputs.music` of project.json), looped under the whole video `music_below_db` under the voice (default 28; the niche pack gives the
+        allowed range, CH-11); no cue when the project has no music."""
+        if project.music is None:
+            return []
+        planner = BelowVoiceBedPlanner(*self._pack.bed_below_db)
+        return [planner.cue(project.music, voice_db, self._mean(project.music, None, file), float(data.get("music_below_db", 28.0)))]
+
     def _sounds(self, project: VideoProject, data: dict, spans: dict[str, SceneSpan], resolver, file: str) -> tuple[SoundCue, ...]:
         """The voice cue and a cue for every sound effect. `sound_levels` gives, for each sound ID, `[offset_db, file_mean_db]` or only `offset_db` (the file is then
         measured), and `voice_mean_db` may be left out (the voice file is measured): the level of a sound is the voice's mean level plus its offset minus the file's mean."""
         levels = data["sound_levels"]
         voice_db = float(data["voice_mean_db"]) if "voice_mean_db" in data else self._mean(project.voice, None, file)
-        cues = [SoundCue(project.voice, 0.0, 0.0)]
+        cues = [SoundCue(project.voice, 0.0, 0.0), *self._bed(project, data, voice_db, file)]
         for scene in data["scenes"]:
             for sfx in scene.get("sfx", []):
                 entry = levels[sfx["id"]]

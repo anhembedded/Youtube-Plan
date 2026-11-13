@@ -117,7 +117,7 @@ class SplitFactory(LayerFactory):
 
 
 class CardFactory(LayerFactory):
-    """FX-07, FX-09 and FX-10: `{"fx": "FX-07", "lines": ["...", "..."], "span": [from, to]}`; the class is chosen by the entry's `fx`.
+    """FX-07, FX-09 and FX-10: `{"fx": "FX-07", "lines": ["...", "..."], "span": [from, to], "y": 0.2, "size": 44}` (`y` and `size` are optional: where the card sits and the size of its text); the class is chosen by the entry's `fx`.
 
     >>> CardFactory(InfoCard).make.__name__
     'make'
@@ -127,7 +127,7 @@ class CardFactory(LayerFactory):
         self._card = card
 
     def make(self, spec: dict, scope: SceneScope) -> Layer:
-        return self._card([card_line(x, scope) for x in need(spec, "lines", scope)], span_of(spec, scope), **({"y": float(spec["y"])} if "y" in spec else {}))
+        return self._card([card_line(x, scope) for x in need(spec, "lines", scope)], span_of(spec, scope), **{k: float(spec[k]) if k == "y" else int(spec[k]) for k in ("y", "size") if k in spec})
 
 
 class JourneyFactory(LayerFactory):

@@ -16,7 +16,8 @@
     "images": "../../images",
     "register": "../../S2_facts-and-script.md",
     "scenes": "../VP-003_en/scenes.json",
-    "sounds": "repo:Docs/Resources/Audio/SFX"
+    "sounds": "repo:Docs/Resources/Audio/SFX",
+    "music": "repo:Docs/Resources/Audio/BGM/BGM-06_ancient-temple-sunset-take1.mp3"
   },
   "output": "build"
 }

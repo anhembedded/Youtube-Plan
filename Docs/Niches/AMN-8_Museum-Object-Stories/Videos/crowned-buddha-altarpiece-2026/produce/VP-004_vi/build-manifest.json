@@ -3,7 +3,7 @@
   "project": "VP-004",
   "name": "crowned-buddha-altarpiece-2026-vi",
   "lang": "vi",
-  "built_at": "2026-11-13T04:18:19Z",
+  "built_at": "2026-11-13T04:30:48Z",
   "inputs": {
     "script": {
       "file": "Docs/Niches/AMN-8_Museum-Object-Stories/Videos/crowned-buddha-altarpiece-2026/vi/S2_script_vi.md",
@@ -23,22 +23,25 @@
     },
     "project": {
       "file": "Docs/Niches/AMN-8_Museum-Object-Stories/Videos/crowned-buddha-altarpiece-2026/produce/VP-004_vi/project.json",
-      "sha256_12": "8fa04d917610"
+      "sha256_12": "cafb7da66e91"
+    },
+    "music": {
+      "file": "Docs/Resources/Audio/BGM/BGM-06_ancient-temple-sunset-take1.mp3",
+      "sha256_12": "2a73aaad49d0"
     }
   },
   "output": {
     "file_name": "crowned-buddha-altarpiece-2026-vi.mp4",
     "kept_in_repo": false,
-    "size_bytes": 30954806,
+    "size_bytes": 31098508,
     "duration_s": 138.867,
     "integrated_lufs": -14.5,
-    "true_peak_db": -1.2,
-    "sha256_12": "6b4dcd9eefd9"
+    "true_peak_db": -1.1,
+    "sha256_12": "a75022ea9249"
   },
   "checks": {
     "flag": [],
     "review": [
-      "AU-4",
       "TX-1",
       "TX-2"
     ]

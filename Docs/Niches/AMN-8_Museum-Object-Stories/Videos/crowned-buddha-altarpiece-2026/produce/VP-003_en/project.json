@@ -14,7 +14,8 @@
     "voice": "../../clips/VA-07_voice.mp3",
     "subtitles": "../../clips/VA-07_subtitles.srt",
     "images": "../../images",
-    "sounds": "repo:Docs/Resources/Audio/SFX"
+    "sounds": "repo:Docs/Resources/Audio/SFX",
+    "music": "repo:Docs/Resources/Audio/BGM/BGM-06_ancient-temple-sunset-take1.mp3"
   },
   "output": "build"
 }
