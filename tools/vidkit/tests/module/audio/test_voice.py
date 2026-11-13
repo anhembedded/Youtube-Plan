@@ -189,3 +189,49 @@ class TestReviewFindings(unittest.TestCase):
             return [n for n in maker.make([("SC-1", "Aaaa bbbb cccc dddd. Eeee ffff gggg hhhh.")], Path("v.wav")).notes if "listen" in n]
         self.assertEqual(notes(6.5), [])                 # 6.5 s of about 10.2 s: 30 percent over its share of 5.1
         self.assertTrue(notes(7.7))                      # 7.7 s: 50 percent over
+
+
+class TestSceneVoiceJoiner(unittest.TestCase):
+    def clips(self, tmp: Path, lengths=(1.0, 0.5, 2.0), amps=(9000, 12000, 15000)):
+        paths = []
+        for k, (seconds, amp) in enumerate(zip(lengths, amps)):
+            write_voice(tmp / f"SC-{k + 1}.wav", [(seconds, amp)], gap=0.0, lead=0.0, tail=0.0)
+            paths.append(tmp / f"SC-{k + 1}.wav")
+        return paths
+
+    def test_the_length_is_the_clips_plus_the_pauses_of_the_plan_and_every_clip_keeps_its_level(self):
+        """VK-54: three clips of 1.0, 0.5 and 2.0 s with a lead of 0.15, 0.85 between scenes, 1.1 before the last clip and 0.4 at the end make 0.15 + 3.5 + 0.85 + 1.1 + 0.4
+        seconds; each clip is found at its place with the level it had (nine, twelve and fifteen thousand over the square root of two) and the pauses are silent."""
+        from vidkit.audio import WavSceneVoiceJoiner
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp = Path(tmp)
+            out = WavSceneVoiceJoiner(CopyDecoder()).join(self.clips(tmp), PausePlan(), tmp / "o.wav")
+            self.assertAlmostEqual(seconds_of(out), 0.15 + 3.5 + 0.85 + 1.1 + 0.4, delta=0.01)
+            starts = [0.15, 0.15 + 1.0 + 0.85, 0.15 + 1.0 + 0.85 + 0.5 + 1.1]
+            for (seconds, amp), start in zip(((1.0, 9000), (0.5, 12000), (2.0, 15000)), starts):
+                self.assertAlmostEqual(rms(out, start + 0.05, start + seconds - 0.05) / (amp / 2 ** 0.5), 1.0, delta=0.03)
+            self.assertLess(rms(out, 1.2, 1.9), 5)
+            self.assertLess(rms(out, 2.55, 3.55), 5)
+
+    def test_no_clips_a_clip_of_another_rate_and_a_stereo_clip_are_errors_naming_the_file(self):
+        """VK-54: an empty list, a clip with another sample rate than the first and a decoded clip that is not mono are AudioErrors that name the file."""
+        import wave
+        from vidkit.audio import WavSceneVoiceJoiner
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp = Path(tmp)
+            joiner = WavSceneVoiceJoiner(CopyDecoder())
+            with self.assertRaises(AudioError):
+                joiner.join([], PausePlan(), tmp / "o.wav")
+            paths = self.clips(tmp, (1.0, 1.0), (9000, 9000))
+            with wave.open(str(paths[1]), "wb") as w:
+                w.setnchannels(1), w.setsampwidth(2), w.setframerate(22050)
+                w.writeframes(bytes(2 * 22050))
+            with self.assertRaises(AudioError) as cm:
+                joiner.join(paths, PausePlan(), tmp / "o.wav")
+            self.assertIn("SC-2.wav", str(cm.exception))
+            with wave.open(str(paths[1]), "wb") as w:
+                w.setnchannels(2), w.setsampwidth(2), w.setframerate(RATE)
+                w.writeframes(bytes(4 * RATE))
+            with self.assertRaises(AudioError) as cm:
+                joiner.join(paths, PausePlan(), tmp / "o.wav")
+            self.assertIn("SC-2", str(cm.exception))

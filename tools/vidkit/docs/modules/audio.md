@@ -74,6 +74,7 @@ flowchart LR
 | `VoiceSubtitleMaker` | `make(scenes, voice)` | `SubtitleDraft(cues, notes)`; ghi chú "nghe lại" khi câu dài lệch quá 40 % so với số chữ, hay phụ đề đọc quá 20 ký tự mỗi giây (TX-1) | `AudioError` |
 | `MtimeFreshness` | `is_stale(output, inputs)` | đúng khi thiếu tệp ra hoặc có đầu vào mới hơn; hai thời điểm bằng nhau là còn mới | `AudioError` khi thiếu đầu vào |
 | `WavVoiceRetimer(timeline, decoder)` | `retime(scenes, voice, plan, out)` | giải mã một lần ra WAV đơn kênh 16 bit, mỗi đoạn là một lát mẫu nên **không đoạn nào câm** (VK-22); đoạn bắt đầu trước câu 0,04 giây, kết thúc sau 0,05 giây, không quá giữa khoảng nghỉ chung, mờ vào 12 ms ra 20 ms; chỉ các khoảng lặng do `PausePlan` đặt; `drop` bỏ câu theo số thứ tự; không chạm tệp vào | `AudioError` |
+| `WavSceneVoiceJoiner(decoder)` (cổng `SceneVoiceJoiner`) | `join(clips, plan, out)`: ghép clip giọng của từng cảnh nguyên vẹn thành một WAV đơn kênh, đầu `lead`, giữa cảnh `scene_gap`, trước cảnh cuối `before_last`, cuối `end`; lệnh `video-join-voice` (VK-54) | `AudioError` nêu clip khi không đơn kênh 16 bit, khác tần số, hay danh sách rỗng |
 | `PausePlan` | giá trị | khoảng nghỉ trong cảnh 0,45, giữa cảnh 0,85, trước cảnh cuối 1,1, đầu 0,15, cuối 0,4 giây (mặc định của công cụ cũ); số âm bị từ chối | `ValueError` |
 | `BelowVoiceBedPlanner(lowest, highest)` | `cue(path, voice_mean_db, file_mean_db, below_db)` | độ lợi = mức giọng − `below_db` − mức tệp, vòng lặp, từ 0 giây; `below_db` ngoài 26 đến 30 (CH-11, tham số) bị từ chối | `AudioError` nêu tệp |
 | Cổng `PauseDetector`, `AudioDecoder`, `LevelMeter` | | do `media` cài (`FfmpegPauseDetector`, `FfmpegAudioDecoder`, `FfmpegLevelMeter`) | `MediaError` nêu tệp |
@@ -104,6 +105,7 @@ Mọi lỗi là `AudioError` (con của `VidkitError`) nêu tệp, cảnh, giây
 | VK-21 | `TestRetimer`: độ dài, bỏ câu, khoảng nghỉ trước cảnh cuối; tích hợp cắt qua ffmpeg |
 | VK-22 | `test_no_piece_is_silent_after_cutting_and_each_keeps_its_own_level` |
 | VK-23 | `TestMusicBed`, `TestMusicBedMix` (nền 28 dB dưới giọng trong bản trộn), `TestSoundMixerLoudness` (−14 LUFS), tiếng động theo `SFX-nn` ở bộ dựng video |
+| VK-54 | `TestSceneVoiceJoiner`, `TestJoinVoiceCommand` |
 | VK-25 | `TestClipAndSpeed` (`tests/unit/media/test_sound_mixer.py`), `TestClipAndSpeedMix` (cắt đoạn, tốc độ, độ lợi qua ffmpeg thật) |
 | VK-24 | `TestTimelineAndSubtitles`, `TestPauseTimer`, `TestCaptions`, tích hợp cắt rồi làm lại phụ đề, `MtimeFreshness` |
 

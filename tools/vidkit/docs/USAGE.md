@@ -28,6 +28,7 @@ python3 -m vidkit video-make   <thư mục video>/produce/VP-001_en   # cả quy
 | `video-check <video\|dự án>` | đầu vào, sổ tài sản `VA-nn`, gói ngách, manifest còn khớp không | báo `MANIFEST-STALE` khi giọng, phụ đề, kịch bản, `scenes.json` hay `project.json` đổi sau lần dựng |
 | `video-frame <dự án> --at 12.5 40` | vẽ vài khung (giây của video) ra PNG, không dựng cả video | để chỉnh hộp camera, nhanh |
 | `video-subtitles <dự án> [--force] [--accept]` | làm SRT từ giọng và kịch bản khi tệp cũ hơn | có ghi chú "nghe lại" thì không ghi cho tới khi `--accept` |
+| `video-join-voice <dự án> [--clips thư mục]` | ghép các clip giọng theo cảnh (`SC-1.mp3`, `SC-2.mp3`...: một tệp cho mỗi cảnh của kịch bản) thành một tệp giọng WAV của video (mặc định cạnh tệp giọng của dự án, đuôi `.wav`); khoảng nghỉ giữa cảnh theo gói ngách | sau đó đặt `inputs.voice` của dự án vào tệp WAV và chạy `video-subtitles`; clip không bị cắt hay sửa |
 | `video-retime <dự án> [--drop 15,16] [--sentence-gap ...]` | cắt giọng theo câu, nối lại với khoảng nghỉ chọn được | ra WAV, đầu vào không đổi; làm phụ đề lại sau đó |
 | `video-build <dự án> [--lint-only] [--quality final]` | dựng cảnh, lint, trộn, dựng, kiểm tệp | `--lint-only` nhanh (khoảng 30 giây) |
 | `video-review <video.mp4> [--srt f] [--niche N]` | bảng kiểm `AU-`, `VI-`, `MO-`, `TX-` và tờ ghép từng giây | thay `probe.py` |

@@ -66,14 +66,14 @@ class SpotlightFactory(LayerFactory):
 
 
 class BracketFactory(LayerFactory):
-    """FX-04: `{"fx": "FX-04", "camera": "main", "box": [...], "label": "26.8 cm"}`.
+    """FX-04: `{"fx": "FX-04", "camera": "main", "box": [...], "label": "26.8 cm"}`; `"horizontal": false` measures the height of the box instead of its width.
 
     >>> BracketFactory().make.__name__
     'make'
     """
 
     def make(self, spec: dict, scope: SceneScope) -> Layer:
-        return ScaleBracket(scope.cameras[need(spec, "camera", scope)], box_of(spec, scope), str(need(spec, "label", scope)), span_of(spec, scope))
+        return ScaleBracket(scope.cameras[need(spec, "camera", scope)], box_of(spec, scope), str(need(spec, "label", scope)), span_of(spec, scope), horizontal=bool(spec.get("horizontal", True)))
 
 
 class LoupeFactory(LayerFactory):

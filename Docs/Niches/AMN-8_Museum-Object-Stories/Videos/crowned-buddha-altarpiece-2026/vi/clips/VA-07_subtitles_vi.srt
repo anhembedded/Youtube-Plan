@@ -1,203 +1,211 @@
 1
-00:00:00,000 --> 00:00:01,490
-Hãy nhìn kỹ pho tượng đồng này.
+00:00:00,299 --> 00:00:02,017
+Hãy nhìn thật kỹ pho tượng đồng này.
 
 2
-00:00:02,280 --> 00:00:04,239
-Vì sao một tượng Phật đang ngồi thiền lại
+00:00:02,998 --> 00:00:05,387
+Một vị Phật đang ngồi thiền dưới tán cây Bồ đề.
 
 3
-00:00:04,239 --> 00:00:06,820
-đội chiếc vương miện nhọn và mang trang sức hoàng gia?
+00:00:06,034 --> 00:00:07,775
+Nhưng có một chi tiết rất lạ:
 
 4
-00:00:07,240 --> 00:00:09,423
-Hãy đặt cạnh bức tượng đá Mathura từ miền
+00:00:07,775 --> 00:00:10,238
+Ngài đội bảo quan và mang nhiều trang sức
 
 5
-00:00:09,423 --> 00:00:11,820
-Bắc Ấn Độ, tạc trước đó khoảng một nghìn năm.
+00:00:10,238 --> 00:00:12,700
+quý, trông giống một vị Pháp vương hơn là
 
 6
-00:00:12,200 --> 00:00:14,665
-Ở bức tượng này, Đức Phật lịch sử chỉ khoác
+00:00:12,700 --> 00:00:13,902
+một sa môn khổ hạnh.
 
 7
-00:00:14,665 --> 00:00:17,760
-áo tu giản dị, búi tóc đơn sơ và không đội vương miện.
+00:00:15,101 --> 00:00:16,990
+Nếu đặt pho tượng này cạnh một tượng Phật từ
 
 8
-00:00:18,310 --> 00:00:19,680
-Giờ hãy lùi lại một bước.
+00:00:16,990 --> 00:00:18,836
+Mathura ở Ấn Độ được tạo tác sớm hơn khoảng
 
 9
-00:00:20,120 --> 00:00:21,750
-Chiếc khám thờ bằng đồng này chỉ cao
+00:00:18,836 --> 00:00:21,068
+một nghìn năm, sự khác biệt sẽ hiện ra ngay lập tức.
 
 10
-00:00:21,750 --> 00:00:24,333
-hai mươi sáu phẩy tám xăng-ti-mét—vừa vặn cho
+00:00:21,880 --> 00:00:24,839
+Ở Mathura, Đức Phật xuất hiện với pháp y
 
 11
-00:00:24,333 --> 00:00:26,570
-một hành giả chiêm niệm hoặc hành lễ riêng.
+00:00:24,839 --> 00:00:27,798
+giản dị, tóc kết nhục kế và đôi tai dài,
 
 12
-00:00:27,010 --> 00:00:29,640
-Dù vậy, những dấu ấn quen thuộc vẫn còn đó.
+00:00:27,798 --> 00:00:30,905
+đúng với hình ảnh quen thuộc của Đức Thích
 
 13
-00:00:30,070 --> 00:00:32,549
-Phía trên vòm khám, tán lá cây Bồ đề gợi nhớ
+00:00:30,905 --> 00:00:34,234
+Ca Mâu Ni, vị giáo chủ lịch sử của Phật giáo.
 
 14
-00:00:32,549 --> 00:00:34,240
-khoảnh khắc Đức Phật giác ngộ.
+00:00:35,376 --> 00:00:38,084
+Còn pho tượng trước mắt lại kể một câu chuyện khác.
 
 15
-00:00:34,680 --> 00:00:37,253
-Trong lòng tượng, đôi tay nâng một vật được
+00:00:38,866 --> 00:00:40,737
+Theo Bảo tàng Nghệ thuật Cleveland,
 
 16
-00:00:37,253 --> 00:00:38,330
-lý giải là nụ sen.
+00:00:40,737 --> 00:00:42,982
+tượng chỉ cao khoảng hai mươi sáu phẩy tám
 
 17
-00:00:38,750 --> 00:00:40,877
-Bảo tàng Cleveland xác định đây là hình
+00:00:42,982 --> 00:00:45,067
+xăng-ti-mét và có thể từng được sử dụng
 
 18
-00:00:40,877 --> 00:00:42,512
-tượng Đức Phật ở cõi Báo thân,
+00:00:45,067 --> 00:00:46,724
+trong thực hành Kim Cương thừa,
 
 19
-00:00:42,512 --> 00:00:44,530
-một vị Phật trong cảnh giới tâm linh.
+00:00:46,724 --> 00:00:48,755
+làm đối tượng quán tưởng hoặc nghi lễ.
 
 20
-00:00:44,880 --> 00:00:47,189
-Ngài khác với Đức Phật Thích Ca lịch sử từng
+00:00:49,886 --> 00:00:52,604
+Tán cây phía sau gợi nhắc nơi Đức Phật thành
 
 21
-00:00:47,189 --> 00:00:49,130
-đi trên mặt đất bằng xương bằng thịt.
+00:00:52,604 --> 00:00:55,013
+đạo, còn nụ sen trong tay tượng là biểu
 
 22
-00:00:49,500 --> 00:00:50,673
-Trong nghệ thuật Mật tông Khmer,
+00:00:55,013 --> 00:00:56,187
+tượng của giác ngộ.
 
 23
-00:00:50,673 --> 00:00:52,248
-chiếc vương miện không phải để khoe của cải
+00:00:56,848 --> 00:00:59,235
+Tuy nhiên, chiếc bảo quan và những chuỗi anh
 
 24
-00:00:52,248 --> 00:00:53,091
-hay quyền lực trần thế,
+00:00:59,235 --> 00:01:01,405
+lạc cho thấy đây không đơn thuần là hình
 
 25
-00:00:53,091 --> 00:00:54,630
-mà biểu thị quyền uy tinh thần tối thượng.
+00:01:01,405 --> 00:01:02,652
+tượng Đức Phật lịch sử.
 
 26
-00:00:54,980 --> 00:00:57,190
-Nhưng niên đại của pho tượng lại đặt ra một nghịch lý lớn hơn.
+00:01:04,012 --> 00:01:06,002
+Trong tư tưởng Đại thừa và Mật giáo,
 
 27
-00:00:57,460 --> 00:01:00,269
-Tượng thuộc triều vua Suryavarman đệ Nhị,
+00:01:06,002 --> 00:01:08,269
+Đức Phật không chỉ được nhìn như một nhân
 
 28
-00:01:00,269 --> 00:01:03,490
-khi đền Angkor Wat vốn dành để thờ thần Vishnu.
+00:01:08,269 --> 00:01:10,038
+vật lịch sử từng sống tại Ấn Độ.
 
 29
-00:01:03,830 --> 00:01:06,510
-Bước chuyển sang Phật giáo cấp nhà nước lại
+00:01:10,849 --> 00:01:13,068
+Các nghệ nhân còn thể hiện Ngài trong hình
 
 30
-00:01:06,510 --> 00:01:09,750
-diễn ra muộn hơn, dưới triều vua Jayavarman đệ Thất.
+00:01:13,068 --> 00:01:15,288
+tướng trang nghiêm của một đấng Như Lai đã
 
 31
-00:01:10,110 --> 00:01:10,991
-Thế nhưng Phật giáo Mật tông đã hiện
+00:01:15,288 --> 00:01:16,820
+viên mãn công đức và trí tuệ.
 
 32
-00:01:10,991 --> 00:01:11,920
-diện từ trước đó trong thế giới Khmer.
+00:01:17,404 --> 00:01:20,475
+Các học giả thường gọi kiểu thể hiện này là Báo thân Phật.
 
 33
-00:01:12,270 --> 00:01:15,940
-Vậy Angkor là Hindu giáo hay Phật giáo?
+00:01:21,083 --> 00:01:23,511
+Khác với hình ảnh sa môn giản dị của Đức
 
 34
-00:01:16,260 --> 00:01:19,010
-Cách phân định đơn giản ấy đã bỏ lỡ cả câu chuyện lịch sử.
+00:01:23,511 --> 00:01:26,121
+Thích Ca, Báo thân được mô tả với bảo quan,
 
 35
-00:01:19,380 --> 00:01:20,627
-Và pho tượng mang phong cách Angkor này lại
+00:01:26,121 --> 00:01:28,184
+anh lạc và những tướng hảo rực rỡ,
 
 36
-00:01:20,627 --> 00:01:21,614
-được tìm thấy gần Thành phố Hồ Chí
+00:01:28,184 --> 00:01:30,854
+biểu thị sự giác ngộ viên mãn chứ không phải
 
 37
-00:01:21,614 --> 00:01:22,600
-Minh ngày nay, cách rất xa Angkor.
+00:01:30,854 --> 00:01:32,008
+quyền lực thế gian.
 
 38
-00:01:22,910 --> 00:01:24,966
-Hồ sơ bảo tàng ghi nhận tượng qua tay một bộ
+00:01:32,541 --> 00:01:34,782
+Bảo tàng Cleveland xác định pho tượng thuộc
 
 39
-00:01:24,966 --> 00:01:26,741
-sưu tập tại Paris, trước khi được Paul
+00:01:34,782 --> 00:01:36,972
+truyền thống ấy, nhưng danh tính chính xác
 
 40
-00:01:26,741 --> 00:01:28,890
-Mallon bán cho Cleveland năm một chín bốn hai.
+00:01:36,972 --> 00:01:38,796
+của vị Phật vẫn chưa được biết đến.
 
 41
-00:01:29,300 --> 00:01:32,760
-Tên người nghệ nhân đúc tượng đến nay vẫn chưa rõ.
+00:01:40,000 --> 00:01:42,328
+Pho tượng được tạo tác vào khoảng giữa thế
 
 42
-00:01:33,070 --> 00:01:35,739
-Giữa một vương quốc từng dựng đền đài thờ
+00:01:42,328 --> 00:01:44,545
+kỷ mười hai, thuộc nghệ thuật Khmer thời
 
 43
-00:01:35,739 --> 00:01:38,539
-thần Vishnu, pho tượng đồng nhỏ bé này nhắc
+00:01:44,545 --> 00:01:46,983
+Angkor, và được ghi nhận là tìm thấy gần khu
 
 44
-00:01:38,539 --> 00:01:41,273
-ta rằng: lịch sử đức tin chưa từng đi theo
+00:01:46,983 --> 00:01:48,923
+vực Thành phố Hồ Chí Minh ngày nay.
 
 45
-00:01:41,273 --> 00:01:42,640
-một lối mòn đơn giản.
+00:01:50,268 --> 00:01:52,337
+Chỉ cao chưa đầy ba mươi xăng-ti-mét.
 
 46
-00:01:43,040 --> 00:01:44,930
-Bạn đã từng nghe về Đức Phật ở cõi Báo thân chưa?
+00:01:53,258 --> 00:01:55,544
+Nhưng đôi khi, chỉ một chiếc bảo quan cũng
 
 47
-00:01:45,270 --> 00:01:46,530
-Nếu biết thêm về hình tượng này,
+00:01:55,544 --> 00:01:57,776
+đủ cho thấy sự giác ngộ đã được hình dung
 
 48
-00:01:46,530 --> 00:01:48,380
-hãy chia sẻ với chúng tôi trong phần bình luận.
+00:01:57,776 --> 00:02:00,334
+phong phú đến thế nào trong thế giới Phật giáo.
 
 49
-00:01:48,720 --> 00:01:51,160
-Objects of Asia.
+00:02:01,894 --> 00:02:04,429
+Theo bạn, vì sao người xưa lại chọn thể hiện
 
 50
-00:01:51,520 --> 00:01:52,810
-Mỗi cổ vật, một điều ít ai để ý.
+00:02:04,429 --> 00:02:06,907
+Đức Phật với dáng vẻ của một vị Pháp vương?
 
 51
-00:01:53,120 --> 00:01:54,930
-Follow để khám phá câu chuyện tiếp theo.
+00:02:07,785 --> 00:02:09,872
+Hãy chia sẻ góc nhìn của bạn trong phần bình luận.
+
+52
+00:02:10,495 --> 00:02:11,760
+Objects of Asia.
+
+53
+00:02:12,278 --> 00:02:14,862
+Mỗi cổ vật, một điều ít ai để ý.

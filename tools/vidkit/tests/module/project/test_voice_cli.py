@@ -85,3 +85,26 @@ class TestVoiceCommands(unittest.TestCase):
             self.assertEqual(run("video-retime", str(folder), "--repo", str(tmp), "--out", str(tmp / "c.wav"), "--sentence-gap", "-1")[0], 1)
             self.assertEqual(run("video-retime", str(folder), "--repo", str(tmp), "--out", str(tmp / "d.wav"), "--drop", "1,2,3,4")[0], 1)
             self.assertEqual(voice.read_bytes(), before)
+
+
+class TestJoinVoiceCommand(unittest.TestCase):
+    def test_scene_clips_are_joined_into_the_projects_voice_and_a_missing_clip_names_its_scene(self):
+        """VK-54: with the clips SC-1 and SC-2 (one for each scene of the script) next to the voice file, `video-join-voice` writes the voice as a WAV of their length plus the
+        pauses of the pack, the clips are unchanged, and the subtitles can then be made from it; without the clip of SC-2 the command exits 1 and names SC-2."""
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp = Path(tmp)
+            folder = make_project(tmp)
+            clips = tmp / "video" / "clips"
+            clips.mkdir(exist_ok=True)
+            (clips / "voice.wav").unlink(missing_ok=True)
+            write_voice(clips / "SC-1.wav", [(2.4, 9000), (2.4, 12000)], gap=0.5, lead=0.0, tail=0.0)
+            code, out, err = run("video-join-voice", str(folder), "--repo", str(tmp), "--clips", str(clips))
+            self.assertEqual(code, 1)
+            self.assertIn("SC-2", err)
+            write_voice(clips / "SC-2.wav", [(2.4, 15000), (2.4, 9000)], gap=0.5, lead=0.0, tail=0.0)
+            before = (clips / "SC-1.wav").read_bytes()
+            code, out, err = run("video-join-voice", str(folder), "--repo", str(tmp), "--clips", str(clips), "--out", str(clips / "joined.wav"))
+            self.assertEqual(code, 0, err)
+            self.assertEqual((clips / "SC-1.wav").read_bytes(), before)
+            expected = 0.15 + 2 * 5.3 + 1.1 + 0.4            # lead, two clips of 5.3 s (two tones and a pause), the pause before the last scene, the end
+            self.assertAlmostEqual(seconds_of(clips / "joined.wav"), expected, delta=0.05)

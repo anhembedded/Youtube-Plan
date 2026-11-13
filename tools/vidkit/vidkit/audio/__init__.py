@@ -1,6 +1,6 @@
 """audio: sound tracks, subtitles and the timing of scenes from the voice (SAD section 4)."""
 from .contracts.speech import SceneAligner, ScriptVoiceReader, SubtitleReader, SubtitleWriter
-from .contracts.voice import AudioDecoder, BedPlanner, CaptionSplitter, Freshness, LevelMeter, PauseDetector, SentenceSplitter, SentenceTimer, SubtitleMaker, VoiceRetimer, VoiceTimeline
+from .contracts.voice import AudioDecoder, BedPlanner, SceneVoiceJoiner, CaptionSplitter, Freshness, LevelMeter, PauseDetector, SentenceSplitter, SentenceTimer, SubtitleMaker, VoiceRetimer, VoiceTimeline
 from .impl.abbreviation_splitter import AbbreviationSentenceSplitter
 from .impl.music_bed_planner import BelowVoiceBedPlanner
 from .impl.char_share_caption_splitter import CharShareCaptionSplitter
@@ -8,6 +8,7 @@ from .impl.mtime_freshness import MtimeFreshness
 from .impl.pause_sentence_timer import PauseSentenceTimer
 from .impl.pause_voice_timeline import PauseVoiceTimeline
 from .impl.voice_subtitle_maker import VoiceSubtitleMaker
+from .impl.wav_scene_voice_joiner import WavSceneVoiceJoiner
 from .impl.wav_voice_retimer import WavVoiceRetimer
 from .contracts.track_writer import TrackWriter
 from .impl.markdown_script_voice_reader import MarkdownScriptVoiceReader
@@ -19,5 +20,5 @@ from .models.cue import Cue, SceneSpan
 from .models.errors import AudioError
 from .models.voice import Pause, Pauses, PausePlan, SentenceSpan, SubtitleDraft
 
-__all__ = ["AbbreviationSentenceSplitter", "AudioDecoder", "BedPlanner", "BelowVoiceBedPlanner", "CaptionSplitter", "CharShareCaptionSplitter", "Freshness", "LevelMeter", "MtimeFreshness", "Pause", "PauseDetector", "PauseSentenceTimer", "PausePlan", "PauseVoiceTimeline", "Pauses", "SentenceSplitter", "SentenceSpan", "SentenceTimer", "SubtitleDraft", "SubtitleMaker", "VoiceRetimer", "VoiceSubtitleMaker", "VoiceTimeline", "WavVoiceRetimer", "AudioError", "Cue", "MarkdownScriptVoiceReader", "SceneAligner", "SceneSpan", "ScriptVoiceReader", "SrtReader", "SrtWriter", "SubtitleReader", "SubtitleWriter", "TrackWriter",
+__all__ = ["AbbreviationSentenceSplitter", "AudioDecoder", "SceneVoiceJoiner", "WavSceneVoiceJoiner", "BedPlanner", "BelowVoiceBedPlanner", "CaptionSplitter", "CharShareCaptionSplitter", "Freshness", "LevelMeter", "MtimeFreshness", "Pause", "PauseDetector", "PauseSentenceTimer", "PausePlan", "PauseVoiceTimeline", "Pauses", "SentenceSplitter", "SentenceSpan", "SentenceTimer", "SubtitleDraft", "SubtitleMaker", "VoiceRetimer", "VoiceSubtitleMaker", "VoiceTimeline", "WavVoiceRetimer", "AudioError", "Cue", "MarkdownScriptVoiceReader", "SceneAligner", "SceneSpan", "ScriptVoiceReader", "SrtReader", "SrtWriter", "SubtitleReader", "SubtitleWriter", "TrackWriter",
            "WaveTrackWriter", "WordSceneAligner"]

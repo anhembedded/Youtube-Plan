@@ -10,7 +10,7 @@ from vidkit.core import SoundCue
 from ..models.cue import Cue
 from ..models.voice import PausePlan, Pauses, SentenceSpan, SubtitleDraft
 
-__all__ = ["AudioDecoder", "BedPlanner", "CaptionSplitter", "Freshness", "LevelMeter", "PauseDetector", "SentenceSplitter", "SentenceTimer", "SubtitleMaker", "VoiceRetimer", "VoiceTimeline"]
+__all__ = ["SceneVoiceJoiner", "AudioDecoder", "BedPlanner", "CaptionSplitter", "Freshness", "LevelMeter", "PauseDetector", "SentenceSplitter", "SentenceTimer", "SubtitleMaker", "VoiceRetimer", "VoiceTimeline"]
 
 
 class PauseDetector(ABC):
@@ -143,3 +143,16 @@ class BedPlanner(ABC):
     @abstractmethod
     def cue(self, path: Path, voice_mean_db: float, file_mean_db: float, below_db: float = 28.0) -> SoundCue:
         """The cue of the bed at 0 s, looped; `AudioError` naming the file when `below_db` is outside what the planner allows."""
+
+
+class SceneVoiceJoiner(ABC):
+    """Joins the voice clips of the scenes (one file for each scene) into the one voice file of a video.
+
+    >>> sorted(SceneVoiceJoiner.__abstractmethods__)
+    ['join']
+    """
+
+    @abstractmethod
+    def join(self, clips: Sequence[Path], plan: PausePlan, out: Path) -> Path:
+        """Write `out` (mono WAV): `plan.lead` of silence, the clips in the order given with `plan.scene_gap` between two scenes (`plan.before_last` before the last
+        clip) and `plan.end` of silence; every clip as it is; `AudioError` naming the clip when it is not mono 16-bit after decoding or `clips` is empty."""

@@ -48,7 +48,8 @@
       "vi": "VÌ SAO ĐỘI BẢO QUAN?"
      }
     },
-    "at": 0.4
+    "at": 0.4,
+    "until": 7.0
    },
    "cameras": {
     "main": {
@@ -142,20 +143,46 @@
      "lines": {
       "$lang": {
        "en": [
-        "ANGKOR · 12TH CENTURY / CROWN & REGALIA",
-        "MATHURA · CA. 120 CE / MONASTIC ROBE · NO CROWN"
+        "ANGKOR · 12TH CENTURY",
+        "CROWN & REGALIA"
        ],
        "vi": [
-        "ANGKOR · THẾ KỶ 12 / BẢO QUAN & TRANG SỨC",
-        "MATHURA · KHOẢNG NĂM 120 / PHÁP Y GIẢN DỊ · KHÔNG BẢO QUAN"
+        "ANGKOR · THẾ KỶ 12",
+        "BẢO QUAN & TRANG SỨC"
+       ]
+      }
+     },
+     "span": [
+      0.6,
+      {
+       "say": "Mathura",
+       "plus": -0.4
+      }
+     ]
+    },
+    {
+     "fx": "FX-07",
+     "lines": {
+      "$lang": {
+       "en": [
+        "MATHURA · CA. 120 CE",
+        "MONASTIC ROBE · NO CROWN"
+       ],
+       "vi": [
+        "MATHURA · KHOẢNG NĂM 120",
+        "PHÁP Y GIẢN DỊ · KHÔNG BẢO QUAN"
        ]
       }
      },
      "span": [
       {
-       "say": "Mathura"
+       "say": "Mathura",
+       "plus": 0.0
       },
-      "end"
+      {
+       "say": "Mathura",
+       "plus": 7.0
+      }
      ]
     }
    ],
@@ -212,8 +239,8 @@
      ],
      "label": {
       "$lang": {
-       "en": "OVERALL HEIGHT: 26.8 CM / 10.5 IN",
-       "vi": "26,8 CM / 10,5 INCH · CHIỀU CAO TỔNG THỂ"
+       "en": "26.8 CM / 10.5 IN",
+       "vi": "26,8 CM / 10,5 INCH"
       }
      },
      "span": [
@@ -221,8 +248,12 @@
        "say": "twenty-six point eight",
        "plus": -0.5
       },
-      "end"
-     ]
+      {
+       "say": "Vajrayana",
+       "plus": -0.4
+      }
+     ],
+     "horizontal": false
     },
     {
      "fx": "FX-07",
@@ -575,11 +606,11 @@
      "lines": {
       "$lang": {
        "en": [
-        "PARIS (BOUASSE-LEBEL) → CLEVELAND (1942)",
+        "PARIS (BOUASSE-LEBEL) – CLEVELAND (1942)",
         "ARTISAN: UNKNOWN"
        ],
        "vi": [
-        "PARIS (BOUASSE-LEBEL) → CLEVELAND (1942)",
+        "PARIS (BOUASSE-LEBEL) – CLEVELAND (1942)",
         "NGHỆ NHÂN: KHUYẾT DANH"
        ]
       }

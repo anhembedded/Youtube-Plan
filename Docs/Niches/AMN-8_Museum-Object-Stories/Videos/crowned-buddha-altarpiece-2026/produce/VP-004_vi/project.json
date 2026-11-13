@@ -11,7 +11,7 @@
   },
   "inputs": {
     "script": "../../vi/S2_script_vi.md",
-    "voice": "../../vi/clips/VA-07_voice_vi.mp3",
+    "voice": "../../vi/clips/VA-07_voice_vi.wav",
     "subtitles": "../../vi/clips/VA-07_subtitles_vi.srt",
     "images": "../../images",
     "register": "../../S2_facts-and-script.md",
