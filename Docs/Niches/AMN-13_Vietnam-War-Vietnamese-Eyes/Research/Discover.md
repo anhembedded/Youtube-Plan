@@ -117,6 +117,7 @@ R-32 (quảng cáo bị hạn chế vì cảnh đồ họa), R-33 (một chiều
 | DS-3 | Hình Mỹ dùng được; hình và nguồn phía Việt Nam chưa biết quyền | A25, C1, C7 | SRC-104, SRC-313 đến SRC-315, SRC-343 |
 | DS-5 | Hình thức chính là video dài (D-088): giờ làm một video dài và giữ chân là hai biến chưa đo, quyết định thành bại của đường 8.000 giờ | AC1, C3, A28, R-35 | D-088, SRC-340 |
 | DS-4 | Dòng này gần AMN-8 (cùng chuỗi, đã có video Đức Phổ): đã chọn kênh riêng (D-089) | G1, Q-026 | Niche AMN-8, video Đức Phổ, D-089 |
+| DS-7 | Chủ đề đầu tiên của owner (bà Diệu Trang Võ) đủ cho video dài khoảng 12 phút nếu kể cả cuộc đời thời chiến, không đủ nếu chỉ kể Tết Mậu Thân; bản ghi chép đầy đủ và phép của UCI là điều kiện | A25, A28, Q-027, R-9, R-32 | SRC-357, SRC-358 |
 | DS-6 | Kiểm các nguồn của bản phân tích thứ ba: bản ghi UCI đúng chi tiết nhưng không có tuyên bố quyền; NARA là nguồn rõ nhất; Texas Tech chưa đọc được | A25, C7, R-9, CR-34 | SRC-351 đến SRC-355 |
 
 ## 6c. Bổ sung từ bản phân tích owner dán (2026-11-13, SRC-349)
@@ -145,6 +146,14 @@ Owner hỏi các nguồn đó kiểm được không và lấy thông tin đư�
 **Một điều bản ghi UCI cho thấy về chữ "góc nhìn người Việt".** Người kể này là một phụ nữ ở miền Nam, rời Việt Nam năm 1977 (theo tóm tắt bản phân tích; bản ghi nói bà trải qua sự sụp đổ Sài Gòn), được phỏng vấn tại Mỹ bằng tiếng Anh bởi sinh viên. Phần lớn lời kể trong kho này là của người Việt di cư, không phải của người ở miền Bắc hay người ở lại. "Góc nhìn người Việt" của kênh vì vậy là nhiều góc, và phải ghi ai nói điều gì.
 
 **Quy trình kiểm chứng đề nghị (bản phân tích thứ ba):** sáu bước (tìm câu chuyện, tìm nguồn gốc, tách từng mệnh đề, kiểm độc lập, viết, kiểm lần cuối); mỗi video một bảng sự thật có mã F-nn, nguồn và mức chắc chắn; ba cấp độ khi viết: sự kiện đã kiểm chứng ("Records show..."), lời kể cá nhân ("She recalled..."), diễn giải ("This suggests..."); không bịa lời thoại, không biến một trải nghiệm thành quy luật, không dùng hình minh họa như ảnh tư liệu. Dự án đã có sẵn cách làm gần như vậy: mỗi dữ kiện là Fact có SRC, Assumption hay Open question (quy tắc tài liệu), bảng dữ kiện F-nn của từng video thử và bản yêu cầu PB của từng video. Vì vậy **không tạo một quy trình riêng mới**: dùng lại chúng, thêm ba cấp độ kể vào hồ sơ kênh của AMN-13 sau Gate 2 nếu owner duyệt. Bản phân tích cũng tự nhận năm chủ đề trước đó mới là ý tưởng biên tập, chưa phải hồ sơ đã kiểm chứng.
+
+## 6c3. Chủ đề đầu tiên owner đề nghị: lời kể của bà Diệu Trang Võ (SRC-357, SRC-358)
+Owner dán một bản trình bày "A Vietnamese Girl's Tet Offensive" và hỏi có phát triển thành 10 đến 20 phút được không. Đánh giá theo nguồn đã đọc:
+- **Phần Tết Mậu Thân trong nguồn rất ngắn:** vài dữ kiện (khoảng hai tuần trú ở nhà ông bà cùng nhiều người, cha bị cắt liên lạc, giao tranh ngoài phố, trò chơi và món ăn khác thường); không ngày cụ thể, không nói giao tranh kết thúc thế nào. Đủ cho một Shorts 60 đến 75 giây, không đủ cho 10 phút riêng về Tết.
+- **Đủ cho 10 đến 15 phút nếu kể cả cuộc đời bà thời chiến**, vì trang kể thêm tuổi thơ, cuộc khủng hoảng Phật giáo 1963, sau 1975, thuyền nhân 1977, đoàn tụ 1989. Đó là một hồ sơ nhân vật, không phải video về Tết.
+- **Thiếu để làm sâu:** ba tệp bản ghi chép, nhật ký thời gian và ghi chú không mở được; chưa có hồ sơ độc lập về Đà Lạt trong Tết 1968 (chỉ nguồn thứ cấp lệch một ngày, SRC-358); chưa đối chiếu nhân chứng thứ hai (kho Alabama chưa đọc được, SRC-359).
+- **Rủi ro riêng:** một người kể (không khái quát); người còn sống (R-9) và chưa có phép (Q-027); đoạn tự thiêu 1963 là cảnh đồ họa, phải kể không đồ họa (R-32); bản trình bày của owner viết "chơi cùng những đứa trẻ khác" trong khi nguồn ghi trò chơi và thời gian bên họ hàng, bạn bè (chỉnh theo nguồn); ảnh minh họa Huế trong bản trình bày là của một bảo tàng, chưa có quyền.
+- **Kết luận:** làm được thành video dài khoảng 12 phút, nhưng bản kịch bản chỉ viết sau Gate 2 và sau khi có bản ghi chép đầy đủ và phép của UCI.
 
 ## 6d. Hình thức đã chọn (D-088)
 Owner chọn bắt đầu bằng Shorts và làm video dài là chính ([D-088](../../../Decisions/D-088_amn13-start-shorts-long-form-main.md)). Tác động lên Discover này:

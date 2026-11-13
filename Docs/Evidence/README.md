@@ -160,3 +160,4 @@ Quan sát khi lưu: tiêu đề hiện tại của SRC-6 là "Disclosing use of 
 | SRC-352 | https://www.archives.gov/faqs/ | 200 | .txt (trích đoạn, đọc 2026-11-13) | — |
 | SRC-353 | https://www.loc.gov/legal/security-copyright-and-privacy/understanding-copyright/ | 200 | .txt (trích đoạn, đọc 2026-11-13) | — |
 | SRC-354 | https://archive.storycorps.org/ | 200 | .txt (tóm tắt, đọc 2026-11-13) | — |
+| SRC-357 | https://omekas.lib.uci.edu/s/MyVietNamWar/page/LiseVo | 200 | .txt (tóm tắt, đọc 2026-11-13; các tệp PDF không mở được) | — |
