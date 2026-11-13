@@ -34,7 +34,14 @@
    "southern Vietnam": "Thành phố Hồ Chí Minh",
    "Why do you think": "Theo bạn",
    "Objects of Asia": "Objects of Asia",
-   "overlooked story": "ít ai để ý"
+   "overlooked story": "ít ai để ý",
+   "Shakyamuni": "Thích Ca",
+   "monastic robes": "pháp y",
+   "coiled topknot": "nhục kế",
+   "elongated earlobes": "tai dài",
+   "crowns": "bảo quan",
+   "jewels": "anh lạc",
+   "perfected wisdom": "tướng hảo"
   }
  },
  "scenes": [
@@ -119,23 +126,21 @@
    "layers": [
     {
      "fx": "FX-06",
-     "pictures": [
-      "VA-01",
-      "VA-04"
-     ],
-     "boxes": [
-      [
-       900,
-       1500,
-       1560,
-       2250
-      ],
-      [
-       1000,
-       300,
-       1700,
-       1100
-      ]
+     "span": [0, {"say": "monastic robes", "plus": -0.3}],
+     "pictures": ["VA-01", "VA-04"],
+     "boxes": [[900, 1500, 1560, 2250], [1000, 300, 1700, 1100]]
+    },
+    {
+     "fx": "FX-16",
+     "span": [{"say": "monastic robes", "plus": -0.3}, "end"],
+     "since": 0,
+     "pictures": ["VA-01", "VA-04"],
+     "focus": [900, 1500, 1560, 2250],
+     "cells": [
+      {"box": [1700, 1020, 2125, 1530], "margin": 1.3, "at": {"say": "monastic robes", "plus": -0.1}, "label": {"$lang": {"en": "SIMPLE MONASTIC ROBE", "vi": "PHÁP Y GIẢN DỊ"}}},
+      {"box": [1180, 250, 1470, 540], "margin": 1.5, "at": {"say": "coiled topknot", "plus": -0.1}, "label": {"$lang": {"en": "COILED TOPKNOT", "vi": "TÓC KẾT NHỤC KẾ"}}},
+      {"box": [1090, 560, 1600, 950], "margin": 1.5, "at": {"say": "elongated earlobes", "plus": -0.1}, "label": {"$lang": {"en": "ELONGATED EARLOBES", "vi": "ĐÔI TAI DÀI"}}},
+      {"box": [0, 0, 2720, 3400], "margin": 1.05, "at": {"say": "Shakyamuni", "plus": -0.1}, "label": {"$lang": {"en": "SHAKYAMUNI", "vi": "ĐỨC THÍCH CA MÂU NI"}}}
      ]
     },
     {
@@ -146,32 +151,19 @@
        "vi": [{"text": "ANGKOR · THẾ KỶ 12", "style": "title"}, {"text": "BẢO QUAN & TRANG SỨC", "style": "body"}]
       }
      },
-     "span": [
-      0.6,
-      {
-       "say": "Mathura",
-       "plus": -0.4
-      }
-     ]
+     "span": [0.6, {"say": "monastic robes", "plus": -0.4}]
     },
     {
      "fx": "FX-07",
+     "y": 0.545,
+     "size": 38,
      "lines": {
       "$lang": {
        "en": [{"text": "MATHURA · CA. 120 CE", "style": "title"}, {"text": "MONASTIC ROBE · NO CROWN", "style": "body"}],
        "vi": [{"text": "MATHURA · KHOẢNG NĂM 120", "style": "title"}, {"text": "PHÁP Y GIẢN DỊ · KHÔNG BẢO QUAN", "style": "body"}]
       }
      },
-     "span": [
-      {
-       "say": "Mathura",
-       "plus": 0.0
-      },
-      {
-       "say": "Mathura",
-       "plus": 7.0
-      }
-     ]
+     "span": [{"say": "Mathura", "plus": 0.0}, {"say": "monastic robes", "plus": -0.4}]
     }
    ],
    "sfx": [
@@ -185,7 +177,11 @@
       "say": "Mathura",
       "plus": 0.4
      }
-    }
+    },
+    {"id": "SFX-04", "at": {"say": "monastic robes", "plus": -0.1}},
+    {"id": "SFX-04", "at": {"say": "coiled topknot", "plus": -0.1}},
+    {"id": "SFX-04", "at": {"say": "elongated earlobes", "plus": -0.1}},
+    {"id": "SFX-04", "at": {"say": "Shakyamuni", "plus": -0.1}}
    ]
   },
   {
@@ -389,18 +385,12 @@
     "main": {
      "picture": "VA-01",
      "keys": [
-      {
-       "t": 0,
-       "x": 1239,
-       "y": 2150,
-       "w": 1300
-      },
-      {
-       "t": "end",
-       "x": 1204,
-       "y": 1700,
-       "w": 900
-      }
+      {"t": 0, "x": 1239, "y": 2150, "w": 1300},
+      {"t": {"say": "crowns", "plus": -0.8}, "x": 1239, "y": 1780, "w": 900},
+      {"t": {"say": "crowns", "plus": 0.2}, "x": 1239, "y": 1740, "w": 800},
+      {"t": {"say": "jewels", "plus": -0.6}, "x": 1239, "y": 2130, "w": 900},
+      {"t": {"say": "perfected wisdom", "plus": -0.2}, "x": 1239, "y": 2000, "w": 1150},
+      {"t": "end", "x": 1239, "y": 2000, "w": 1150}
      ]
     }
    },
@@ -412,6 +402,8 @@
     },
     {
      "fx": "FX-10",
+     "y": 0.62,
+     "size": 38,
      "lines": {
       "$lang": {
        "en": [{"text": "SAMBHOGAKĀYA · ENJOYMENT BODY OF THE BUDDHA", "style": "title"}, "---", {"text": "PERFECTED ENLIGHTENMENT", "style": "body"}, {"text": "(NOT WORLDLY POWER)", "style": "accent"}],
@@ -661,7 +653,14 @@
     },
     {
      "fx": "FX-10",
-     "lines": [{"text": "ALTARPIECE WITH BUDDHA ENTHRONED", "style": "title"}, {"text": "Bronze · H 26.8 cm", "style": "body"}, {"text": "Khmer, Angkor style, mid-12th century", "style": "body"}, "---", {"text": "The Cleveland Museum of Art · 1942.149", "style": "strong"}],
+     "y": 0.42,
+     "size": 34,
+     "lines": {
+      "$lang": {
+       "en": [{"text": "ALTARPIECE WITH BUDDHA ENTHRONED", "style": "title"}, {"text": "Bronze · H 26.8 cm", "style": "body"}, {"text": "Khmer, Angkor style, mid-12th century", "style": "body"}, {"text": "The Cleveland Museum of Art · 1942.149", "style": "strong"}, "---", {"text": "Findspot: near Ho Chi Minh City", "style": "body"}, {"text": "Image: museum, CC0", "style": "body"}, "---", {"text": "Script & fact-check: Objects of Asia team", "style": "accent"}, {"text": "Narration: AI voice", "style": "body"}],
+       "vi": [{"text": "BỆ THỜ CÓ ĐỨC PHẬT NGỰ TRÊN NGAI", "style": "title"}, {"text": "Tượng đồng · Cao 26,8 cm", "style": "body"}, {"text": "Nghệ thuật Khmer, phong cách Angkor, giữa thế kỷ 12", "style": "body"}, {"text": "Bảo tàng Nghệ thuật Cleveland · 1942.149", "style": "strong"}, "---", {"text": "Nơi tìm thấy: gần TP. Hồ Chí Minh", "style": "body"}, {"text": "Ảnh: bảo tàng, CC0", "style": "body"}, "---", {"text": "Kịch bản và kiểm chứng: Objects of Asia", "style": "accent"}, {"text": "Giọng đọc: AI", "style": "body"}]
+      }
+     },
      "span": [
       {
        "say": "overlooked story",
