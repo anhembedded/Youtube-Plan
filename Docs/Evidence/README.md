@@ -148,3 +148,8 @@ Quan sát khi lưu: tiêu đề hiện tại của SRC-6 là "Disclosing use of 
 | SRC-295 | https://projects.mcah.columbia.edu/jaanus/node/3720 | 200 | .txt (trích đoạn dùng) | 67951eaf6a26c2a4 |
 | SRC-298 | https://backlothelp.netflix.com/hc/en-us/articles/220447048-Vietnamese-Timed-Text-Style-Guide | 200 | .txt (trích đoạn dùng) | 1ef7a556dcccea1d |
 | SRC-299 | https://hvdic.thivien.net/whv/%E5%8C%97 | 200 | .txt (trích đoạn dùng) | eb7d005fa5f60eb1 |
+| SRC-338 | https://support.google.com/youtube/answer/72851 | 200 | .txt (trích đoạn, đọc 2026-11-13) | — |
+| SRC-339 | https://support.google.com/youtube/answer/7101720 | 200 | .txt (trích đoạn, đọc 2026-11-13) | — |
+| SRC-340 | https://support.google.com/youtube/answer/12843009 | 200 | .txt (trích đoạn, đọc 2026-11-13) | — |
+| SRC-341 | https://support.google.com/youtube/answer/1311392 | 200 | .txt (trích đoạn, đọc 2026-11-13) | — |
+| SRC-342 | https://www.youtube.com/results (tám truy vấn, đo 2026-11-13) | 200 | .tsv (kết quả trang đầu của mỗi truy vấn) | — |

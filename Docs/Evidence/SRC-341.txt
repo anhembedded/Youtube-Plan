@@ -1,0 +1,11 @@
+URL: https://support.google.com/youtube/answer/1311392?hl=en
+Ngày đọc: 2026-11-13
+Cách đọc: công cụ đọc trang web (HTTP 200); đây là trích đoạn ngắn nguyên văn và phần tóm tắt của người đọc, không phải HTML gốc. Không có ngày sửa trên trang.
+
+Mục "tái sử dụng": "Reused content refers to channels that repurpose content that's already on YouTube or another online source without adding significant original commentary, substantive modifications, or educational or entertainment value."
+Không được (ví dụ của trang): "Content that exclusively features readings of other materials you did not originally create, like text from websites or news feeds"; "Short videos you compiled from other social media websites"; "Content downloaded or copied from another online source without any substantive modifications"; "Image slideshows, templated storylines, or scrolling text with minimal or no narrative, commentary, or educational value".
+Được: "Using clips for a critical review"; "Edited footage from other creators where you add a storyline and commentary"; nội dung từ nguồn khác khi người làm xuất hiện hoặc giải thích đã thêm gì.
+Mục lặp, mẫu: "content that looks like it's made with a template, or that may feel repetitive to viewers after watching several videos in a row from the same channel."
+Phép của tác giả gốc: "This policy applies even if you have permission from the original creator." Chính sách này tách khỏi bản quyền, không dựa trên phép hay sử dụng hợp lý.
+Phạm vi: "applies to your channel as a whole... monetization may be removed from your entire channel."
+Ghi chú thay tên ngày 2025-07-15: "repetitious content" thành "inauthentic content".

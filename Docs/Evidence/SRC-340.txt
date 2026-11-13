@@ -1,0 +1,10 @@
+URL: https://support.google.com/youtube/answer/12843009?hl=en
+Ngày đọc: 2026-11-13
+Cách đọc: công cụ đọc trang web (HTTP 200); đây là trích đoạn ngắn nguyên văn và phần tóm tắt của người đọc, không phải HTML gốc. Không có ngày sửa trên trang.
+
+"Starting Feb. 1, 2027, YPP entry thresholds for new creators are changing to 8,000 qualified watch hours in the last 365 days, or 20M qualified Shorts views in the last 90 days, in addition to still needing 1k subscribers."
+Thành viên cũ: "If you are already in YPP, your status is not impacted by this update." Hoạt động kênh (từ 2027-02-01): còn hoạt động nếu một trong: 1.000 giờ xem hợp lệ trong 365 ngày, hoặc 1 triệu lượt Shorts hợp lệ trong 90 ngày, hoặc 2 video dài hay 5 Shorts mỗi 90 ngày.
+Chia doanh thu Shorts hàng tháng (Creator Pool): "maintain 10M qualified Shorts views over the last 90 days." Thiếu ngưỡng đó: "you will not be removed from YPP and this will not impact other YPP earnings, including long-form video."
+Fan funding, hợp tác nhà sáng tạo, mua sắm: không đổi, 500 người theo dõi cộng 3.000 giờ xem hoặc 3 triệu lượt Shorts trong 90 ngày.
+Hạn chấp nhận điều khoản mới: 2027-01-31.
+Trang không nêu công thức chia doanh thu Shorts (dẫn tới /youtube/answer/12504220, chưa đọc).

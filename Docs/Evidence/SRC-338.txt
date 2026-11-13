@@ -1,0 +1,9 @@
+URL: https://support.google.com/youtube/answer/72851?hl=en
+Ngày đọc: 2026-11-13
+Cách đọc: công cụ đọc trang web (HTTP 200); đây là trích đoạn ngắn nguyên văn và phần tóm tắt của người đọc, không phải HTML gốc. Không có ngày sửa trên trang.
+
+Mở đầu trang: "Starting February 1, 2027, we are introducing updates to the YouTube Partner Program (YPP). To continue fully monetizing your content, review and accept the updated terms in YouTube Studio by January 31, 2027."
+Ngưỡng hiện nay: "1. Get 1,000 subscribers with 4,000 qualified watch hours in the last 12 months, or 2. Get 1,000 subscribers with 10 million qualified Shorts views in the last 90 days."
+Giờ xem hợp lệ đến từ video dài đặt công khai; giờ xem từ Shorts Feed không tính vào 4.000 giờ.
+"Every channel that meets the threshold will go through a standard review process." Xét duyệt thường khoảng một tháng.
+Trang dẫn tới /youtube/answer/12843009 cho chi tiết thay đổi 2027.

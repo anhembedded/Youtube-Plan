@@ -13,7 +13,7 @@ Nguồn: [Docs/README.md §1a](README.md#1a-waiting-for-the-owner).
 
 ## 2. Khoảng cách tới video thử đầu tiên
 1 video thử đã đăng.
-- Epic De-risk trên bảng: [EPIC-006](../Tasks/epics/EPIC-006_derisk-museum-object-stories/README.md) (🟡 In progress (video 01 đã đăng YouTube, TikTok)); [EPIC-008](../Tasks/epics/EPIC-008_derisk-software-engineering-thinking/README.md) (🟡 In progress)
+- Epic De-risk trên bảng: [EPIC-006](../Tasks/epics/EPIC-006_derisk-museum-object-stories/README.md) (🟡 In progress (video 01 đã đăng YouTube, TikTok)); [EPIC-008](../Tasks/epics/EPIC-008_derisk-software-engineering-thinking/README.md) (⏸ Tạm dừng (D-085, 2026-11-13))
 - Việc chờ owner: 3 (§1).
 
 ## 3. Ngách
@@ -30,7 +30,7 @@ Nguồn: [Sổ ngách](Niches/README.md).
 | [AMN-8_Museum-Object-Stories](Niches/AMN-8_Museum-Object-Stories/Niche.md) | Câu chuyện một hiện vật bảo tàng (N2) | [EPIC-004](../Tasks/epics/EPIC-004_discover-museum-object-stories/README.md), [EPIC-006](../Tasks/epics/EPIC-006_derisk-museum-object-stories/README.md) | **Ứng viên làm video thử** ([D-013](Decisions/D-013_pilot-candidates-n2-and-tp7.md)); Gate 2 đã duyệt (2026-11-04); De-risk: S-1 xong, A11 Holds ([S-1](Niches/AMN-8_Museum-Object-Stories/Research/S1_object-shortlist.md)) |
 | [AMN-9_Jobs-Before-and-After-AI](Niches/AMN-9_Jobs-Before-and-After-AI/Niche.md) | Nghề trước và sau AI (TP-7) | Chưa tạo | **Ứng viên làm video thử** ([D-013](Decisions/D-013_pilot-candidates-n2-and-tp7.md)); Discover sau khi AMN-8 xong De-risk (D-017) |
 | [AMN-11_Software-Engineering-Thinking](Niches/AMN-11_Software-Engineering-Thinking/Niche.md) | Tư duy kỹ sư phần mềm thời AI, Việt Nam trước | [EPIC-007](../Tasks/epics/EPIC-007_discover-software-engineering-thinking/README.md), [EPIC-008](../Tasks/epics/EPIC-008_derisk-software-engineering-thinking/README.md) | **Gate 2 PASS vào De-risk có điều kiện** ([D-041](Decisions/D-041_amn11-gate2-pass-to-derisk.md), 2026-11-10); AMN-9 tạm hoãn |
-| [AMN-12_Vietnam-Viral-News-in-English](Niches/AMN-12_Vietnam-Viral-News-in-English/Niche.md) | Tin đang lan truyền ở Việt Nam kể lại bằng tiếng Anh, chỉ YouTube Shorts | Chưa tạo | Ứng viên mới (2026-11-13); Discover chưa bắt đầu, chờ Q-020 và Q-021 |
+| [AMN-12_Vietnam-Viral-News-in-English](Niches/AMN-12_Vietnam-Viral-News-in-English/Niche.md) | Tin đang lan truyền ở Việt Nam kể lại bằng tiếng Anh, chỉ YouTube Shorts | [EPIC-010](../Tasks/epics/EPIC-010_discover-vietnam-viral-news/README.md) | Discover mỏng xong (2026-11-13), chờ owner duyệt Gate 2; chưa nên vào De-risk theo dạng hiện tại ([Discover](Niches/AMN-12_Vietnam-Viral-News-in-English/Research/Discover.md)) |
 | (chưa có thư mục) | AMN-3 Oriental Rules Horror, Zhihu Drama, MN-1, MN-2, MN-3 | — | Đã chấm thấp hơn hoặc bị bác ở [Discover §2.6](Project-Management/Initiation-phase/Discover/Discover.md) |
 | (chưa có thư mục) | Ngách dự phòng kiểu "án Châu Á" (DS-14) | — | Chưa đủ bằng chứng; xem DS-14 trong Discover |
 
@@ -54,6 +54,10 @@ Nguồn: [Approach §7](Project-Management/Initiation-phase/Approach.md#7-risk-r
 | R-21 | (AMN-11) Nếu một video nói sai về kỹ thuật hay về một công cụ, người làm nghề bác công khai và uy tín kênh giảm (C5, A14). | 🟠 High |
 | R-23 | (AMN-11) Nếu người xem kỹ thuật không tin giọng AI không lộ mặt (Q-009), kênh có lượt xem nhưng không có người theo dõi (KPI-3, A14). | 🟠 High |
 | R-26 | (AMN-11) Nếu nội dung đúng nhưng người xem không có lý do tin người nói, kênh không có người theo dõi (A14, KPI-3). | 🟠 High |
+| R-28 | (AMN-12) Nếu kênh kể tin chỉ đọc lại tin hoặc dùng mẫu giống nhau cho nhiều video, YouTube coi là nội dung tái sử dụng hoặc lặp và không bật kiếm tiền cho cả kênh (SRC-341). | High |
+| R-29 | (AMN-12) Nếu không có hình hợp pháp cho tin (ảnh báo, video mạng xã hội là tác phẩm có bản quyền), mỗi video thiếu hình hoặc phải dùng hình không được phép. | High |
+| R-30 | (AMN-12) Nếu tin sai hoặc một chiều, hay nêu người thật, kênh đăng tin sai hoặc gây tranh chấp. | High |
+| R-31 | Từ 2027-02-01 kênh mới cần 8.000 giờ xem hợp lệ trong 365 ngày hoặc 20 triệu lượt Shorts trong 90 ngày (SRC-340): AC1 khó đạt hơn nhiều nếu chỉ làm video ngắn. | High |
 
 ## 5. Câu hỏi mở
 Nguồn: [Docs/README.md §5](README.md#5-open-question-register).
@@ -64,10 +68,9 @@ Nguồn: [Docs/README.md §5](README.md#5-open-question-register).
 | Q-008 | Dự án có deadline hoàn thành không? | The owner | Open: *"Chưa quyết định"*; chốt muộn nhất tại Plan gate |
 | Q-014 | Hook 30 giây đầu: nêu mức đặt cược của câu chuyện ngay (ví dụ 21 người không về) để giữ chân, hay tránh từ khóa nhạy cảm trong 30 giây đầu để giữ quảng cáo? Cold open hiện nêu mức đặt cược ở khoảng giây 41 | The owner | Open; `TODO → De-risk phase`: quyết định sau khi có số Intro của video thử |
 | Q-019 | (AMN-8) Bản tiếng Việt trên TikTok để làm gì (thử khán giả Việt, thu nhập, hay đo giờ biên của quy trình), và chỗ "vướng" của TikTok ở Việt Nam là gì? | The owner | Open: owner chưa nêu; không chặn video tiếng Việt đầu |
-| Q-020 | (AMN-12) Đang có hai ngách ở De-risk (AMN-8, AMN-11); giới hạn là hai ngách cùng lúc. Tạm dừng ngách nào để bắt đầu Discover của AMN-12, hay nới giới hạn? Đề nghị: tạm dừng AMN-11, vì AMN-8 đang có video 06 gần xong | The owner | Open: chặn Discover của AMN-12 |
-| Q-021 | (AMN-12) Chỉ đăng YouTube Shorts (không Facebook Reels) cho ngách này: có chấp nhận một ngoại lệ của khung kiểm chứng chung (D-012, D-046), với các ngưỡng KPI viết lại cho một nền tảng, không | The owner | Open: cần một bản D khi chốt |
 | Q-022 | (AMN-12) Hình ảnh của video lấy từ nguồn nào khi không được dùng video hay ảnh của kênh tin gốc (ảnh miền công cộng hay giấy phép mở, đồ họa tự vẽ, bản đồ, chụp màn hình có trích nguồn)? | Discover của AMN-12 | Open: `TODO → Discover phase` (mảng DA-6) |
 | Q-023 | (AMN-12) Quy tắc chọn tin và kiểm chứng: loại tin nào không làm (người thật bị tố cáo, tai nạn, tranh chấp), cần bao nhiêu nguồn độc lập cho một video | The owner | Open: `TODO → Discover phase` (mảng DA-8) |
+| Q-024 | Từ 2027-02-01, kênh mới vào Chương trình đối tác phải có 1.000 người theo dõi cộng 8.000 giờ xem hợp lệ trong 365 ngày (chỉ video dài tính) hoặc 20 triệu lượt xem Shorts hợp lệ trong 90 ngày (SRC-340); hiện nay là 4.000 giờ hoặc 10 triệu (SRC-338). Kênh của dự án chưa tạo, nên áp dụng ngưỡng mới. Có giữ AC1 (vào Chương trình đối tác) với con đường video dài (8.000 giờ), với 20 triệu lượt Shorts, hay đổi AC1? | The owner | Open: chạm cả dự án; Discover AMN-12 chuyển lên đây |
 
 ## 6. Epic
 Nguồn: [Bảng công việc](../Tasks/README.md).
@@ -81,5 +84,6 @@ Nguồn: [Bảng công việc](../Tasks/README.md).
 | [EPIC-005](../Tasks/epics/EPIC-005_project-operating-system/README.md) | Hệ vận hành dự án (PRO-002) | 🟡 R0 đến R4 xong | R5 chạy thử trên Discover AMN-9, sau De-risk AMN-8 (D-017) |
 | [EPIC-006](../Tasks/epics/EPIC-006_derisk-museum-object-stories/README.md) | De-risk AMN-8: video thử đầu tiên | 🟡 In progress (video 01 đã đăng YouTube, TikTok) | EPIC-006E: đăng Reels, đọc KPI sau e.g. 7 ngày; EPIC-006J: video thử 02 có ghi giờ (D-032); rồi EPIC-006F: Gate 3 |
 | [EPIC-007](../Tasks/epics/EPIC-007_discover-software-engineering-thinking/README.md) | Discover ngách Tư duy kỹ sư phần mềm thời AI (AMN-11) | ✅ Discover xong; Gate 2 PASS có điều kiện (2026-11-10, D-041) | — |
-| [EPIC-008](../Tasks/epics/EPIC-008_derisk-software-engineering-thinking/README.md) | De-risk AMN-11: kiểm giả định trước khi sản xuất nhiều | 🟡 In progress | EPIC-008A: owner duyệt ngưỡng KPI, tiêu chí dừng, lúc tạo kênh; EPIC-008B có thể bắt đầu |
+| [EPIC-008](../Tasks/epics/EPIC-008_derisk-software-engineering-thinking/README.md) | De-risk AMN-11: kiểm giả định trước khi sản xuất nhiều | ⏸ Tạm dừng (D-085, 2026-11-13) | Trước khi tạm dừng: EPIC-008A: owner duyệt ngưỡng KPI, tiêu chí dừng, lúc tạo kênh; EPIC-008B có thể bắt đầu |
+| [EPIC-010](../Tasks/epics/EPIC-010_discover-vietnam-viral-news/README.md) | Discover ngách Tin lan truyền ở Việt Nam kể lại bằng tiếng Anh, chỉ Shorts (AMN-12) | ✅ Discover xong | Chờ owner duyệt Gate 2 và trả lời Q-024 (chạm AC1) |
 | [EPIC-009](../Tasks/epics/EPIC-009_vidkit-video-toolkit/README.md) | Bộ công cụ dựng video `vidkit`: walking skeleton trước, rồi từng mô-đun | 🔵 Planned (26 task: X-Y-Z skeleton, A đến L thiết kế, M đến W cài đặt) | EPIC-009X: thiết kế lát cắt walking skeleton |

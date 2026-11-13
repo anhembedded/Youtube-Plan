@@ -1,6 +1,6 @@
 # EPIC-008 — De-risk AMN-11: kiểm các giả định có thể làm ngách thất bại trước khi sản xuất nhiều
 
-- **Status:** 🟡 In progress — bước 1 (xác nhận biên tập, ngưỡng KPI) chờ owner
+- **Status:** ⏸ Tạm dừng từ 2026-11-13 ([D-085](../../../Docs/Decisions/D-085_pause-amn11-for-amn12.md)); trước đó: bước 1 (xác nhận biên tập, ngưỡng KPI) chờ owner
 - **Origin:** Gate 2 của AMN-11, PASS vào De-risk có điều kiện ([D-041](../../../Docs/Decisions/D-041_amn11-gate2-pass-to-derisk.md)); lộ trình sáu bước theo bản review owner dán (SRC-264)
 - **North star:** [Discover AMN-11](../../../Docs/Niches/AMN-11_Software-Engineering-Thinking/Research/Discover.md); hồ sơ chính thức [Channel/README](../../../Docs/Niches/AMN-11_Software-Engineering-Thinking/Channel/README.md) (CH-1 đến CH-6, AX-1 đến AX-9)
 - **Phases:** Charter: skipped — D-041 cho phạm vi · De-risk: sáu task con; output ở thư mục ngách

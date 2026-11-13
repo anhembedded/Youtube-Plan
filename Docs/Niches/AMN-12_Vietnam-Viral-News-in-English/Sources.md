@@ -1,0 +1,9 @@
+# Nguồn riêng của ngách AMN-12 Vietnam-Viral-News-in-English
+
+Nguồn chỉ dùng trong thư mục này. Nguồn dùng chung cả dự án nằm ở [Docs/README.md §7](../../README.md#7-source-register); mã SRC dùng chung một dãy số. Nguồn về Chương trình đối tác và chính sách nội dung của YouTube (SRC-338 đến SRC-341) dùng cho cả dự án nên ở chỉ mục chung.
+
+| Nguồn | Nội dung | Loại | Ngày |
+| :--- | :--- | :--- | :--- |
+| SRC-342 | Kết quả trang đầu của tìm kiếm công khai YouTube (hl=en, gl=US) cho tám truy vấn tiếng Anh về tin Việt Nam: "Vietnam news shorts", "viral in Vietnam", "Vietnam viral story", "what happened in Vietnam", "Vietnam news today english", "Vietnamese viral video explained", "weird news Vietnam", "Asia news shorts"; mười kết quả mỗi truy vấn; lưu ở `Docs/Evidence/SRC-342.tsv` | Số đo của trợ lý (L2: chỉ trang đầu, một vùng tìm kiếm, kết quả đổi theo thời điểm; chỉ là tín hiệu) | Đo 2026-11-13 |
+| SRC-343 | Kết quả tìm kiếm web về luật sở hữu trí tuệ Việt Nam (Luật 2005 sửa đổi 2009; Nghị định 22/2018/NĐ-CP): tác phẩm báo chí, kể cả hình ảnh và video, là đối tượng quyền tác giả; đăng lại tin, bài báo chí cần thỏa thuận với cơ quan báo chí trừ ngoại lệ luật định; có quy định trích dẫn hợp lý (Điều 25 và Nghị định 22/2018). Văn bản đầy đủ của Điều 15 (tin tức thời sự thuần túy) chưa đọc | Nguồn thứ cấp (bản luật đăng lại và bài phân tích; L2), chưa đủ làm Fact về từng điều | Tìm 2026-11-13 |
+| SRC-344 | Owner trong chat: ý tưởng ngách và bản phân tích do một trợ lý bên ngoài viết (hai mô hình tái đăng tin và biên tập lại tin; kênh mẫu; ngưỡng kiếm tiền) — *"Mô hình lấy tin tức đang viral trên TikTok/Facebook Việt Nam, chuyển thành nội dung tiếng Anh rồi đăng YouTube Shorts..."* | Lời owner (L0) cho ý tưởng; các con số trong bản phân tích là thứ cấp, chưa kiểm | 2026-11-13 |

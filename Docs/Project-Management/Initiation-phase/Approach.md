@@ -91,6 +91,10 @@ Mức độ ưu tiên (Priority) = Impact × Uncertainty. Mọi rủi ro đượ
 | R-25 | (AMN-11) Nếu hoạt hình làm người xem hiểu một mô hình đơn giản là sự thật phổ quát, kênh dạy sai và mất uy tín với người làm nghề (R-21). | Medium (Impact: Medium, Uncertainty: Medium) | Thẻ mô hình và bảng khái niệm cần cẩn thận (AMN-11 CH-4); hiện giả định và giới hạn trên hình | Open |
 | R-26 | (AMN-11) Nếu nội dung đúng nhưng người xem không có lý do tin người nói, kênh không có người theo dõi (A14, KPI-3). | 🟠 High (Impact: High, Uncertainty: High) | Code công khai, nguồn, hồ sơ kỹ thuật, sửa lỗi công khai (AMN-11 CH-5) | Open |
 | R-27 | (AMN-11) Nếu kênh liên tục nói AI sai, nó bị nhìn là kênh chống AI và mất người làm nghề đang dùng AI (A13). | Medium (Impact: Medium, Uncertainty: Medium) | Cân bằng về AI (AMN-11 CH-3 c) | Open |
+| R-28 | (AMN-12) Nếu kênh kể tin chỉ đọc lại tin hoặc dùng mẫu giống nhau cho nhiều video, YouTube coi là nội dung tái sử dụng hoặc lặp và không bật kiếm tiền cho cả kênh (SRC-341). | High (Impact: High, Uncertainty: Medium) | Mỗi video có bình luận và giá trị riêng; không đọc lại tin | Open |
+| R-29 | (AMN-12) Nếu không có hình hợp pháp cho tin (ảnh báo, video mạng xã hội là tác phẩm có bản quyền), mỗi video thiếu hình hoặc phải dùng hình không được phép. | High (Impact: High, Uncertainty: Medium) | Spike nguồn hình trước video thử (A22) | Open |
+| R-30 | (AMN-12) Nếu tin sai hoặc một chiều, hay nêu người thật, kênh đăng tin sai hoặc gây tranh chấp. | High (Impact: High, Uncertainty: Medium) | Quy tắc chọn tin và hai nguồn độc lập (Q-023) | Open |
+| R-31 | Từ 2027-02-01 kênh mới cần 8.000 giờ xem hợp lệ trong 365 ngày hoặc 20 triệu lượt Shorts trong 90 ngày (SRC-340): AC1 khó đạt hơn nhiều nếu chỉ làm video ngắn. | High (Impact: High, Uncertainty: Low) | Q-024: owner chọn con đường tới Chương trình đối tác | Open |
 
 ### Chi tiết kế hoạch hành động xử lý rủi ro (Action plans):
 > Các kế hoạch R-1 đến R-10 dưới đây viết cho AMN-1 (đã bỏ) và chỉ còn là lịch sử. Cách xử lý hiện hành nằm ở cột Response của bảng; kế hoạch theo ngách nằm trong Discover của từng ngách.
