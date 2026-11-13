@@ -1,0 +1,93 @@
+# Brief — Vịnh Bắc Bộ 1964: hai ngày, một đêm, hai cách nhớ (AMN-13)
+
+| Field | Value |
+| :--- | :--- |
+| Version | 0.1 (2026-11-13) |
+| Status | Bản nháp; chờ owner duyệt (chưa duyệt) |
+| Task | [EPIC-012B](../../../../../Tasks/epics/EPIC-012_derisk-vietnam-war-vietnamese-eyes/README.md) |
+| Subject | Các sự kiện 2, 4 và 5/8/1964 ở Vịnh Bắc Bộ nhìn từ hai phía; chủ đề đầu theo [D-093](../../../../Decisions/D-093_amn13-first-topic-gulf-of-tonkin.md); nguồn ở [Sources](../../Sources.md) và bảng dữ kiện [Facts.md](Facts.md) |
+| Next step | Đọc các nguồn Mỹ còn thiếu (SRC-377), chốt các dòng "Lệch" và "Chờ" của Facts.md, rồi mới viết kịch bản; owner duyệt kịch bản và từng tư liệu bên thứ ba |
+
+## At a glance
+| | |
+| :--- | :--- |
+| Audience and promise | Khán giả Mỹ quan tâm lịch sử và chiến tranh; lời hứa: hiểu điều có hồ sơ, điều là lời kể của từng phía, điều còn tranh luận về ba ngày tháng 8/1964 |
+| Insight | Người Mỹ nhớ đêm 4/8 như cái cớ cho chiến tranh; phía Việt Nam nhớ ngày 2 và 5/8 là "trận đầu thắng"; hồ sơ của chính nước Mỹ cho thấy ngày 2/8 có thật và đêm 4/8 rất có thể không có (theo nghiên cứu của NSA, ghi kèm nguồn) |
+| Format | Video dài khoảng 10 đến 13 phút kèm ba Shorts cắt từ nó, YouTube ([D-088](../../../../Decisions/D-088_amn13-start-shorts-long-form-main.md)); tiếng Anh, giọng AI; kênh riêng ([D-089](../../../../Decisions/D-089_amn13-own-channel.md)) |
+| Not done | Kịch bản, hình, dựng, đăng; các dòng "Chờ" của bảng dữ kiện; quyền từng ảnh và tài liệu Mỹ |
+| Done when | Mỗi PB có trạng thái; kịch bản được kiểm với bảng dữ kiện; owner duyệt |
+
+## 1. Requirements
+Kênh AMN-13 chưa có hồ sơ chính thức (`Channel/`); các yêu cầu chung dưới đây lấy trực tiếp từ các quyết định D-088 đến D-092 và từ rủi ro của Discover, và thành thông số chính thức của kênh sau khi owner duyệt.
+
+### 1.1. Yêu cầu chung của kênh
+| ID | Requirement | Answers | Check | Status |
+| :--- | :--- | :--- | :--- | :--- |
+| PB-1 | Giọng sử học trung lập: không phán xét hệ thống chính trị hay bên nào đúng sai; chỉ phân biệt điều có hồ sơ, điều là lời kể, điều còn tranh luận | R-33, C5, Q-025 | Đọc kịch bản từng câu; không có tính từ phán xét về một bên | Chưa |
+| PB-2 | Mỗi câu khẳng định lớn trong kịch bản có mã F-nn và mang mức bằng lời: "Records show" (hồ sơ), "X says / recalled" (lời kể, nêu ai), "This suggests" (diễn giải) | R-33, A26 | Bảng F-nn khớp từng câu | Chưa |
+| PB-3 | Dữ kiện lớn có hai nguồn độc lập; chỗ nguồn lệch nhau thì nêu cả hai, không chọn một | R-33, DS-10 | Mọi dòng "Lệch" trong Facts.md hiện trong kịch bản như hai con số | Chưa |
+| PB-4 | Không cảnh đồ họa trong hình, hình thu nhỏ và tiêu đề; kể không đồ họa (thương vong chỉ nêu số, không tả cảnh) | R-32, A27, C5 | Xem từng khung hình; kiểm hình thu nhỏ | Chưa |
+| PB-5 | Mọi ảnh, tài liệu, trích dẫn của bên thứ ba cần owner duyệt từng cái; ảnh và tài liệu Mỹ chỉ dùng sau khi đọc điều kiện quyền của bản ghi; không dùng tư liệu UCI; không chép văn bản, ảnh, âm thanh của các trang báo Việt | R-29, A25, C7, C1 | Sổ tài sản có dòng quyền cho mỗi VA | Chưa |
+| PB-6 | Lời kể có bình luận và giá trị riêng, không chỉ đọc lại tin hay chuỗi nguồn; mỗi video dài và mỗi Shorts có góc riêng | R-28, A23, SRC-341 | Kịch bản có phần diễn giải ghi rõ; không dùng mẫu giống hệt | Chưa |
+| PB-7 | Thẻ nguồn cuối video: tên kênh, ai viết và kiểm chứng, giọng AI, nguồn hình; thông số chính thức viết ở hồ sơ kênh | C5, R-29 | Thẻ có đủ bốn dòng | Chưa |
+
+### 1.2. Yêu cầu riêng của video này
+| ID | Requirement | Answers | Check | Status |
+| :--- | :--- | :--- | :--- | :--- |
+| PB-8 | Đêm 4/8 được kể như "theo nghiên cứu của NSA, không có tấn công", kèm điều các tàu Mỹ đã báo và vì sao tín hiệu bị hiểu sai; không viết "không hề xảy ra" như sự thật chung; nêu có bản phản bác (Giles) sau khi đọc | R-33, DS-2, A25 | F-10 đến F-15 đều ở "Đủ" trước khi viết | Chưa |
+| PB-9 | Lời kể phía Việt Nam gán cho nơi đăng và năm ("báo Nhân Dân 2004", "VOV 2025"), gọi là lời kể chính thức của một phía; các chỗ lệch hiện rõ (F-05, F-06, F-08, F-19) | R-33, A26, CR-41 | Mỗi câu về phía Việt có nguồn trong lời | Chưa |
+| PB-10 | Chỉ dùng giờ trên hình sau khi chốt múi giờ của hai phía (F-03); không đặt đồng hồ chung khi chưa chốt | R-33, A25 | F-03 ở "Đủ" | Chưa |
+| PB-11 | Bản đồ vẽ bằng vidkit: đường bờ biển, không biên giới (bản tiếng Anh, D-084), địa danh đã kiểm (Hòn Nẹ, Hòn Mê, Sông Gianh, Quảng Khê, Vạn Hoa); không dùng cảnh dựng lại bằng hình AI hay hình minh họa như ảnh tư liệu | R-29, A25, A27 | Đối chiếu bản đồ với hai nguồn; sổ tài sản đánh dấu VA tự vẽ | Chưa |
+| PB-12 | Tên và dấu tiếng Việt viết đúng; tên chưa chốt (F-06) không dùng | CR-41, R-33 | Owner đọc kiểm | Chưa |
+| PB-13 | Ba Shorts (60 đến 75 giây), mỗi cái có câu mở riêng và F-nn riêng: "đêm không có thật", "ngày Hải quân Việt Nam nhớ", "hai nguồn hai con số"; không phải cắt cơ học | A28, A23, R-28 | Mỗi Shorts nêu F-nn và có hook khác nhau | Chưa |
+| PB-14 | Đo giờ làm video dài và ba Shorts (nghiên cứu, kịch bản, hình, dựng, kiểm) để kiểm A28 | A28, R-35, C3 | Nhật ký giờ ghi lại | Chưa |
+| PB-15 | Mục tiêu giờ xem: chưa đặt ngưỡng KPI; ngưỡng do owner duyệt ở EPIC-012C trước khi đăng | KPI-1, A26, AC6 | Ngưỡng có trong bản duyệt | Chưa |
+
+## 1b. Audience experience
+Ngách AMN-13 chưa có nguyên tắc trải nghiệm người xem (AX-n) trong Discover (§4 DA-2 ghi "chưa viết AX-n: chưa đủ bằng chứng về người xem"). Việc viết các AX-n của AMN-13 từ số đo đầu tiên là một việc của De-risk (PB-14, PB-15); chưa có hàng nào để theo dõi.
+
+## 2. Coverage of known items
+| Item | Covered by |
+| :--- | :--- |
+| R-28 (tái sử dụng và lặp) | PB-6, PB-13 |
+| R-29 (hình và bản quyền) | PB-5, PB-7, PB-10, PB-11 |
+| R-30 (kiểm chứng sai trong tin nóng) | does not apply: chủ đề lịch sử, không phải tin nóng; kiểm chứng qua PB-2, PB-3 |
+| R-31 (ngưỡng 2027) | PB-15 (ngưỡng KPI); chọn đường 8.000 giờ ở D-088 |
+| R-32 (quảng cáo bị hạn chế) | PB-4, PB-11 |
+| R-33 (một chiều hay sai sự kiện) | PB-1, PB-2, PB-3, PB-8, PB-9, PB-10, PB-12 |
+| R-34 (kênh lớn đã phủ) | PB-13 (góc riêng); đo bằng KPI lượt xem trung vị |
+| R-35 (giờ làm vượt C3) | PB-14 |
+| R-36 (rủi ro cá nhân của owner) | does not apply ở brief: owner chấp nhận (D-091); xem lại nếu có phản ứng sau khi đăng |
+| DS-1 (ngưỡng 2027) | PB-15 |
+| DS-2 (cảnh đồ họa không có quảng cáo) | PB-4 |
+| DS-3 (hình Mỹ dùng được, nguồn Việt chưa biết quyền) | PB-5 |
+| DS-5 (video dài là hình thức chính) | PB-13, PB-14 |
+| DS-7, DS-8, DS-9 (UCI, chủ đề B, không dùng UCI) | PB-5 (không dùng UCI) |
+| DS-10 (Q-025 đã trả lời) | PB-1, PB-3 |
+| A25 (hình hợp pháp) | PB-5, PB-11 |
+| A26 (khán giả Mỹ) | PB-9, PB-15 |
+| A27 (quảng cáo giữ được) | PB-4, PB-11 |
+| A28 (giờ làm video dài) | PB-13, PB-14 |
+| C5 (chính sách nền tảng) | PB-1, PB-4, PB-7 |
+| C1 (remake, không copy) | PB-5, PB-6 |
+| C7 (tư liệu bên thứ ba qua owner) | PB-5 |
+
+## 2a. Objective trace
+| ID | What this video contributes | Measured by, when | Proven only by |
+| :--- | :--- | :--- | :--- |
+| O1 | Một bước tới Chương trình đối tác: giờ xem hợp lệ của video dài | Giờ xem trong YouTube Studio, sau khi đăng | Cả kênh (8.000 giờ) |
+| O2 | Đo giờ làm một video dài kèm Shorts để kiểm quy trình lặp lại | Nhật ký giờ (PB-14) | Cả loạt video |
+| O3 | Một lựa chọn bằng dữ liệu: chủ đề, nguồn, định dạng, nền tảng | Kết quả spike S-1 và số đo sau đăng | Cả loạt thử |
+| O4 | Phần bài học cho khán giả: cách phân biệt hồ sơ, lời kể, diễn giải | Kiểm kịch bản (PB-2), phản hồi sau đăng | Cả loạt thử |
+| O5 | Một mắt xích của giai đoạn 1: chứng minh khán giả lặp lại cho ngách | KPI đặt ở EPIC-012C | Cả loạt thử, không một video |
+| AC1 | Không tự chứng minh được; đóng góp giờ xem | YouTube Studio sau đăng | Kênh |
+| AC3 | Chứng minh được quy trình end-to-end viết bằng văn bản và nằm trong hạn mức (giờ) | Nhật ký giờ, bản yêu cầu này | Cả loạt video |
+| AC4 | Góp dữ liệu cho G1 và G8 (ngách, nền tảng, định dạng) | Số đo sau đăng | Cả loạt thử |
+| AC5 | Có phần bài học (PB-2, O4) | Kiểm kịch bản | Video này |
+| AC6 | Một video không qua được kiểm chứng ngách; chỉ góp một điểm đo | KPI của loạt thử | Cả loạt thử |
+
+## 3. Open points
+- Các nguồn Mỹ chưa đọc (SRC-377): phần kết bài Hanyok, bản phản bác của Giles, hồ sơ Hải quân, phiếu bỏ phiếu của Thượng viện: `TODO → De-risk phase`.
+- Điều kiện quyền từng ảnh và tài liệu (catalog.archives.gov): chờ owner mở catalog (EPIC-012A).
+- Hướng khung hình của video dài (ngang 16:9 hay dọc) và việc vidkit dựng được video dài đủ nhịp và độ dài cảnh: `TODO → De-risk phase` (spike kỹ thuật, A28).
+- Ngưỡng KPI và tiêu chí dừng cho owner duyệt: EPIC-012C; Q-024 cho mục tiêu AC1 của cả dự án.

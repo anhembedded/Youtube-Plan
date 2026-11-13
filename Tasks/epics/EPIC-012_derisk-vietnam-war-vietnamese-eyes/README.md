@@ -27,7 +27,7 @@
 | Id | Task | Depends on | Risk | Status |
 | :--- | :--- | :--- | :-: | :--- |
 | [EPIC-012A](incomplete/EPIC-012A_image-source-spike.md) | Spike nguồn hình và nguồn kiểm chứng (A25): mười chủ đề | None | 🔴 | 🟡 In progress |
-| EPIC-012B (hàng thô) | Chọn chủ đề đầu; bản yêu cầu PB và bảng dữ kiện F-nn | EPIC-012A | 🔴 | 🔵 Planned |
+| [EPIC-012B](incomplete/EPIC-012B_pilot-brief-and-facts.md) | Bản yêu cầu PB và bảng dữ kiện F-nn (chủ đề đã chọn: D-093) | EPIC-012A | 🔴 | 🟡 In progress |
 | EPIC-012C (hàng thô) | Ngưỡng KPI và tiêu chí dừng cho owner duyệt (một kênh, Shorts và video dài) | EPIC-012A | 🟡 | 🔵 Planned |
 | EPIC-012D (hàng thô) | Video thử dài đầu tiên kèm Shorts cắt từ nó; đo giờ (A28) | EPIC-012B, EPIC-012C | 🔴 | 🔵 Planned |
 

@@ -1,0 +1,38 @@
+# EPIC-012B — Bản yêu cầu PB và bảng dữ kiện F-nn cho video dài đầu tiên (Vịnh Bắc Bộ 1964)
+
+**Status:** 🟡 In progress
+**Source:** Owner, 2026-11-13: *"đọc tiếp nguồn Mỹ rồi lập PB và F-nn đi"* ([D-093](../../../../Docs/Decisions/D-093_amn13-first-topic-gulf-of-tonkin.md))
+**Risk:** 🔴 — Kịch bản viết trên dữ kiện chưa chốt làm mất niềm tin (R-33)
+**Size:** M
+**Epic:** [EPIC-012](../README.md)
+**Gate:** De-risk
+**Depends on:** EPIC-012A (một phần)
+
+---
+
+## 1. Context and problem
+Trước kịch bản phải có bản yêu cầu và bảng dữ kiện: mỗi câu khẳng định có nguồn đã đọc, mức, và chỗ nguồn lệch được nêu cả hai.
+
+## 2. Evaluation criteria
+[Discover AMN-13](../../../../Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Research/Discover.md); D-091 (trung lập, nguồn rõ); document rules 7b.
+
+## 3. Acceptance criteria
+- [x] 1. [Pilot-Brief](../../../../Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/gulf-of-tonkin-1964/Pilot-Brief.md): mỗi PB trả lời ID (R-28 đến R-36, A25 đến A28, C1, C5, C7); bảng phủ R, DS, C5; truy vết O và AC.
+- [x] 2. [Facts.md](../../../../Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/gulf-of-tonkin-1964/Facts.md): F-01 đến F-22 với nguồn đã đọc, mức và trạng thái (R-33, A25).
+- [ ] 3. Các dòng "Chờ" của Facts.md chốt hoặc ghi rõ lý do bỏ: phần kết bài Hanyok, phản bác của Giles, hồ sơ Hải quân, phiếu bỏ phiếu Thượng viện (SRC-377); múi giờ; vị trí Maddox (R-33, A25).
+- [ ] 4. Owner duyệt bản yêu cầu (chưa duyệt).
+
+## 4. Approach
+Đọc nguồn gốc trước; hai nguồn độc lập cho dữ kiện lớn; chỗ lệch nêu cả hai.
+
+## 5. Output
+| File or place | Change |
+| :--- | :--- |
+| `Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/gulf-of-tonkin-1964/` | `Pilot-Brief.md`, `Facts.md` |
+| `Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Sources.md` | SRC-373 đến SRC-378 |
+
+## 6. Verification
+`python3 .github/scripts/check_docs.py`.
+
+## Resume
+Cập nhật 2026-11-13. Xong: bản yêu cầu (15 PB) và bảng dữ kiện (22 dòng) bản 0.1. **Chưa đọc được:** trang NSA và bản phản bác của Giles (403), hồ sơ Hải quân Mỹ (503), phần kết bài Hanyok chỉ qua bản tóm tắt (SRC-373, SRC-377). **Việc kế:** thử lại các trang đó sau; hoặc owner tải về bản PDF của bài Hanyok và phản bác của Giles bằng trình duyệt và bỏ vào `Docs/Evidence/`; chốt F-03, F-06, F-14, F-18, F-22; owner duyệt bản yêu cầu; rồi mới viết kịch bản.

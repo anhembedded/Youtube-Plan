@@ -1,0 +1,47 @@
+# Bảng dữ kiện — Vịnh Bắc Bộ 1964 (AMN-13, video dài đầu tiên)
+
+| Trường | Giá trị |
+| :--- | :--- |
+| Phiên bản | 0.1 (2026-11-13) |
+| Trạng thái | Bản nháp: mỗi dữ kiện có nguồn đã đọc và mức; các dòng "Chờ" chưa được dùng trong kịch bản |
+| Nối với | [Pilot-Brief](Pilot-Brief.md); [Sources của ngách](../../Sources.md); [bản trình bày nháp](../../Research/Tonkin-Treatment.md); [D-091](../../../../Decisions/D-091_amn13-topics-open-neutral-sourcing.md) |
+
+## 1. Cách đọc bảng
+Mức theo D-091. **Hồ sơ:** một tài liệu hay nghiên cứu có thể kiểm ("Records show..."). **Lời kể:** một bên nói về trải nghiệm hay thành tích của mình ("Vietnamese official accounts say..."). **Diễn giải:** cách giải thích của nhà nghiên cứu hay người viết ("This suggests..."). Trạng thái: **Đủ** (có nguồn đã đọc; dữ kiện lớn có hai nguồn độc lập), **Lệch** (các nguồn khác nhau: nêu cả hai), **Chờ** (nguồn chưa đọc hay chưa đủ). Cột nguồn là mã SRC trong [Sources.md](../../Sources.md).
+
+## 2. Ngày 2/8/1964
+| ID | Dữ kiện | Nguồn | Mức | Trạng thái |
+| :--- | :--- | :--- | :--- | :--- |
+| F-01 | Tàu khu trục Maddox (Thuyền trưởng Herrick) tuần tra DESOTO trong vịnh, và từ 31/7 tiến xuống gần bờ | SRC-373; SRC-366 | Hồ sơ (Mỹ); lời kể (Việt) | Đủ (hai phía khớp); chưa kiểm vị trí: có nguồn nói 28 hải lý, có nguồn nói gần Hòn Mê (SRC-378 chưa đọc) |
+| F-02 | Ba tàu phóng lôi T-333, T-336, T-339 thuộc Phân đội 3, Tiểu đoàn (Phi đoàn) 135 tham gia; tàu Swatow T-142, T-146 trung chuyển | SRC-373 tr. 12 đến 16; SRC-366, 368, 369 | Hồ sơ; lời kể | Đủ (hai phía khớp tên tàu và đơn vị) |
+| F-03 | Giờ: phía Mỹ radar thấy tàu phóng lôi khoảng 1400G, ra lệnh bắn 1500G, bắn cảnh cáo khoảng 1505G; phía Việt thấy Maddox 14:52, phóng lôi 15:26 đến 15:28, trận kết thúc khoảng 17:00 | SRC-373 tr. 15 đến 16; SRC-366 | Hồ sơ; lời kể | Chờ: cần xác nhận múi giờ của hai bên trước khi hiện đồng hồ lên hình |
+| F-04 | Maddox chỉ có một lỗ đạn súng máy, không có thương vong Mỹ; bài báo Việt ghi Maddox "trúng đạn, hư hỏng thiết bị" | SRC-373 tr. 16, 18; SRC-368 | Hồ sơ; lời kể | Lệch: nêu cả hai |
+| F-05 | Thương vong phía Việt ngày 2/8: Hanyok ghi T-339 chết 4 bị thương 6 (thủy thủ đoàn 12 người); Nhân Dân 2004 ghi 4 hy sinh, 6 bị thương; một cựu chiến binh nói với Báo Quảng Ninh 2026 là 2 hy sinh, 4 bị thương | SRC-373 tr. 17; SRC-366; SRC-370 | Hồ sơ; lời kể | Lệch (hai nguồn khớp 4 và 6, một nguồn khác): nêu cả hai |
+| F-06 | Tên thuyền trưởng tàu 336: Nguyễn Văn Tự (Nhân Dân) hay Phạm Văn Tự (VnExpress); thuyền trưởng hy sinh | SRC-366; SRC-368 | Lời kể | Lệch: chưa chọn; không dùng tên trong kịch bản cho tới khi chốt |
+| F-07 | Máy bay Ticonderoga (bốn F-8E) tấn công các tàu phóng lôi trong khoảng 15 phút sau loạt đạn đầu; một tàu nằm im, hai hư hỏng | SRC-373 tr. 16 | Hồ sơ | Chờ: cần nguồn thứ hai (phía Việt nói tàu 339 bị năm máy bay đánh trúng, SRC-368) |
+| F-08 | Máy bay Mỹ ngày 2/8: Hanyok nói một máy bay hỏng cánh được hộ tống về Đà Nẵng; phía Việt tuyên bố một chiếc bị bắn rơi và một chiếc cháy (Hanyok: DRV tuyên bố hai chiếc) | SRC-373 tr. 17; SRC-366, 368, 370 | Hồ sơ; lời kể | Lệch: nêu cả hai; cần hồ sơ Hải quân Mỹ (SRC-377) |
+| F-09 | Cả hai phía đồng ý Bắc Việt đã tấn công một tàu Mỹ ngày 2/8 (lời dẫn AP; Hanyok; các bài Việt) | SRC-375; SRC-373; SRC-366 | Hồ sơ; lời kể | Đủ |
+
+## 3. Đêm 4/8/1964
+| ID | Dữ kiện | Nguồn | Mức | Trạng thái |
+| :--- | :--- | :--- | :--- | :--- |
+| F-10 | Các tàu Mỹ báo radar có mục tiêu từ khoảng 2000G; Turner Joy báo tránh "hơn hai chục" ngư lôi và bắn hơn 300 quả đạn; Maddox không nhận dạng được tàu nào | SRC-373 tr. 21 đến 24 | Hồ sơ (báo cáo của tàu) | Đủ (theo Hanyok; hồ sơ gốc của tàu chưa đọc) |
+| F-11 | Thuyền trưởng Herrick điện về nghi ngờ ("ENTIRE ACTION LEAVES MANY DOUBTS..."); Đô đốc Sharp gọi là đáng ngờ; phi công Ticonderoga không thấy gì | SRC-373 tr. 23 đến 24 | Hồ sơ | Đủ (theo Hanyok) |
+| F-12 | Điện Critic của Phu Bai (1815G, 4/8) báo khả năng tác chiến chống DESOTO dựa trên một điện chặn nghe mơ hồ; bản dịch cùng điện ở San Miguel nói về tiếp nhiên liệu | SRC-373 tr. 25 đến 27 | Hồ sơ; diễn giải của tác giả | Đủ (theo Hanyok) |
+| F-13 | Ngày 2/8 có rất nhiều liên lạc của phía Việt Nam; đêm 4/8 không có liên lạc nào đáng tin | SRC-373 tr. 30 đến 32 | Hồ sơ | Đủ (theo Hanyok) |
+| F-14 | NSA (Hanyok) kết luận vụ tấn công ngày 4/8 không xảy ra, và nhà phân tích chọn tín hiệu để khớp niềm tin | SRC-373 tr. 46 đến 49 (chưa đọc nguyên văn) | Diễn giải của sử gia NSA | Chờ: đọc nguyên văn phần kết; đọc phản bác của Giles (SRC-377) |
+| F-15 | Tướng Giáp nói với McNamara ở Hà Nội ngày 9/11/1995: "absolutely nothing" ngày 4/8; McNamara nói "To this day I don't know what happened..." | SRC-374; SRC-375 | Lời kể (qua AP) | Lệch chữ giữa hai bản AP: không trích nguyên văn khi chưa chốt |
+| F-16 | Phía Việt Nam gọi ngày 2 và 5/8 là "Chiến thắng trận đầu", và đặt "Sự kiện Vịnh Bắc Bộ" trong ngoặc kép như tên phía Mỹ; không kể diễn biến đêm 4/8 | SRC-366 đến SRC-369 | Lời kể | Đủ |
+
+## 4. Ngày 5/8 và sau đó
+| ID | Dữ kiện | Nguồn | Mức | Trạng thái |
+| :--- | :--- | :--- | :--- | :--- |
+| F-17 | Mỹ thực hiện Pierce Arrow ngày 5/8 | SRC-373 tr. 23, 25 | Hồ sơ | Đủ về việc có; quy mô chờ |
+| F-18 | Quy mô phía Mỹ: khoảng 64 phi vụ, hai máy bay Mỹ mất (một phi công chết, một bị bắt) | SRC-378 | Nguồn thứ cấp | Chờ: cần hồ sơ Hải quân hoặc nghiên cứu (SRC-377) |
+| F-19 | Quy mô phía Việt: khoảng 40 máy bay, hơn 100 lượt, từ Quảng Ninh đến Quảng Bình; tuyên bố 8 máy bay Mỹ bị bắn rơi | SRC-366, 367, 368, 369 | Lời kể | Lệch với F-18 (8 so với 2): nêu cả hai |
+| F-20 | Lời kể ở cảng Sông Gianh: khoảng 10 máy bay tấn công trưa 5/8, ba tàu phóng lôi mới do Liên Xô viện trợ ở đó từ đầu 1964 | SRC-370 | Lời kể (sau 62 năm) | Đủ như lời kể; không dùng như hồ sơ |
+| F-21 | Moïse (đính chính 10/8/2026): tàu bị trúng ngày 5/8 phần lớn là Swatow; ông nay chấp nhận có tàu phóng lôi ở Quảng Khê, dựa trên SRC-370 | SRC-371 | Diễn giải của nhà nghiên cứu | Đủ như diễn giải; toàn văn sách chưa đọc |
+| F-22 | Quốc hội Mỹ thông qua Nghị quyết Vịnh Bắc Bộ ngày 7/8/1964 (Public Law 88-408); chỉ hai Thượng nghị sĩ (Morse, Gruening) phản đối | SRC-376 | Hồ sơ | Đủ về ngày và hai phiếu chống ở Thượng viện; **số phiếu từng viện: Chờ** (phiếu bỏ phiếu RG 46) |
+
+## 5. Điều chưa đưa vào kịch bản
+Mọi dòng "Chờ" và "Lệch" chưa chốt; vị trí Maddox (F-01); múi giờ (F-03); tên thuyền trưởng (F-06); hai chữ trích của tướng Giáp (F-15); số liệu 5/8 (F-18, F-19); số phiếu (F-22). Cần đọc: phần kết bài Hanyok, bản phản bác của Giles, hồ sơ Hải quân Mỹ, phiếu bỏ phiếu của Thượng viện (SRC-377).
