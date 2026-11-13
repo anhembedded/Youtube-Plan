@@ -62,6 +62,7 @@ Nguồn: [Approach §7](Project-Management/Initiation-phase/Approach.md#7-risk-r
 | R-32 | (AMN-13) Nếu lời kể hay hình có thương tích, chết chóc, bom đạn rõ, YouTube hạn chế hoặc tắt quảng cáo (SRC-345), kể cả trong video lịch sử. | High |
 | R-33 | (AMN-13) Nếu video bị coi là một chiều hay tuyên truyền, hoặc nêu sai sự kiện, kênh mất niềm tin của khán giả Mỹ và dễ bị tranh cãi. | High |
 | R-35 | (AMN-13) Nếu một video dài tốn nhiều giờ hơn C3 cho phép, nhịp đăng thấp và 8.000 giờ xem không tới được trong 365 ngày. | High |
+| R-36 | (AMN-13) Nếu owner, sống ở Việt Nam, đăng nội dung về chủ đề nhạy cảm chính trị (nhất là sự ra đi sau 1975), có thể có rủi ro pháp lý hoặc an toàn cá nhân mà dự án chưa kiểm. | High |
 
 ## 5. Câu hỏi mở
 Nguồn: [Docs/README.md §5](README.md#5-open-question-register).
@@ -75,7 +76,7 @@ Nguồn: [Docs/README.md §5](README.md#5-open-question-register).
 | Q-022 | (AMN-12) Hình ảnh của video lấy từ nguồn nào khi không được dùng video hay ảnh của kênh tin gốc (ảnh miền công cộng hay giấy phép mở, đồ họa tự vẽ, bản đồ, chụp màn hình có trích nguồn)? | Discover của AMN-12 | Open: `TODO → Discover phase` (mảng DA-6) |
 | Q-023 | (AMN-12) Quy tắc chọn tin và kiểm chứng: loại tin nào không làm (người thật bị tố cáo, tai nạn, tranh chấp), cần bao nhiêu nguồn độc lập cho một video | The owner | Open: `TODO → Discover phase` (mảng DA-8) |
 | Q-024 | Từ 2027-02-01, kênh mới vào Chương trình đối tác phải có 1.000 người theo dõi cộng 8.000 giờ xem hợp lệ trong 365 ngày (chỉ video dài tính) hoặc 20 triệu lượt xem Shorts hợp lệ trong 90 ngày (SRC-340); hiện nay là 4.000 giờ hoặc 10 triệu (SRC-338). Kênh của dự án chưa tạo, nên áp dụng ngưỡng mới. Có giữ AC1 (vào Chương trình đối tác) với con đường video dài (8.000 giờ), với 20 triệu lượt Shorts, hay đổi AC1? | The owner | Đã trả lời cho AMN-13 ngày 2026-11-13: đường 8.000 giờ xem, bắt đầu Shorts, video dài là chính ([D-088](Decisions/D-088_amn13-start-shorts-long-form-main.md)); **Open cho AMN-8 và các ngách khác, và cho mục tiêu AC1 của dự án** |
-| Q-025 | (AMN-13) Giới hạn của owner khi kể chiến tranh Việt Nam "từ góc nhìn người Việt": có chủ đề, nhân vật hay lập trường nào không kể; có vướng quy định ở Việt Nam về cách trình bày lịch sử, và có cần kiểm trước với ai không | The owner | Open: chặn video thử, không chặn Gate 2 |
+| Q-025 | (AMN-13) Giới hạn của owner khi kể chiến tranh Việt Nam "từ góc nhìn người Việt": có chủ đề, nhân vật hay lập trường nào không kể; có vướng quy định ở Việt Nam về cách trình bày lịch sử, và có cần kiểm trước với ai không | The owner | Open: chặn video thử, không chặn Gate 2; thêm rủi ro cá nhân của owner khi đăng chủ đề nhạy cảm (R-36) |
 | Q-027 | (AMN-13) Xin phép bằng văn bản UC Irvine (My Viet Nam Story, UCI Libraries Special Collections and Archives) trước khi dùng bất kỳ lời kể nào (đoạn trích, âm thanh, ảnh, hay kể lại sát lời), vì bản ghi không có tuyên bố quyền (SRC-351), và cân nhắc sự đồng ý của người kể cho việc đăng lại lên YouTube; ai liên hệ và khi nào | The owner | Open: owner làm việc liên hệ; chặn mọi video dùng lời kể, không chặn spike |
 
 ## 6. Epic

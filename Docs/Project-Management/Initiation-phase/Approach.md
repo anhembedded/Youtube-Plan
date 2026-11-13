@@ -99,6 +99,7 @@ Mức độ ưu tiên (Priority) = Impact × Uncertainty. Mọi rủi ro đượ
 | R-33 | (AMN-13) Nếu video bị coi là một chiều hay tuyên truyền, hoặc nêu sai sự kiện, kênh mất niềm tin của khán giả Mỹ và dễ bị tranh cãi. | High (Impact: High, Uncertainty: Medium) | Nêu rõ nguồn và ai nói; kiểm hai nguồn; giới hạn của owner (Q-025) | Open |
 | R-34 | (AMN-13) Nếu các kênh lớn về chiến tranh Việt Nam đã phủ góc nhìn người Việt, kênh mới không có chỗ đứng. | Medium (Impact: High, Uncertainty: High) | KPI lượt xem trung vị của loạt thử (A26) | Open |
 | R-35 | (AMN-13) Nếu một video dài tốn nhiều giờ hơn C3 cho phép, nhịp đăng thấp và 8.000 giờ xem không tới được trong 365 ngày. | High (Impact: High, Uncertainty: High) | Đo giờ video dài đầu tiên (A28); Shorts cắt từ video dài để dùng lại công việc | Open |
+| R-36 | (AMN-13) Nếu owner, sống ở Việt Nam, đăng nội dung về chủ đề nhạy cảm chính trị (nhất là sự ra đi sau 1975), có thể có rủi ro pháp lý hoặc an toàn cá nhân mà dự án chưa kiểm. | High (Impact: High, Uncertainty: High) | Owner tự đánh giá với người hiểu pháp luật trước khi đăng chủ đề nhạy cảm (Q-025); bắt đầu bằng chủ đề ít chạm chính trị | Open |
 
 ### Chi tiết kế hoạch hành động xử lý rủi ro (Action plans):
 > Các kế hoạch R-1 đến R-10 dưới đây viết cho AMN-1 (đã bỏ) và chỉ còn là lịch sử. Cách xử lý hiện hành nằm ở cột Response của bảng; kế hoạch theo ngách nằm trong Discover của từng ngách.

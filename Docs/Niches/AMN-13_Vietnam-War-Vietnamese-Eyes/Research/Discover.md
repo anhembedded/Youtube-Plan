@@ -107,7 +107,7 @@ Mỗi ô là nhận định của trợ lý (một người chấm, chưa kiểm
 | A28 | Làm được một video dài 8 đến 20 phút đạt chuẩn trong số giờ chấp nhận được của C3, cộng các Shorts cắt từ nó | Đo giờ thật của video thử dài đầu tiên |
 
 ## 6a2. Rủi ro (ghi ở Approach §7)
-R-32 (quảng cáo bị hạn chế vì cảnh đồ họa), R-33 (một chiều hay sai sự kiện), R-34 (kênh lớn đã phủ), R-35 (giờ làm video dài vượt C3), và R-31 (ngưỡng 2027, chung cho dự án), R-9 (người thật).
+R-32 (quảng cáo bị hạn chế vì cảnh đồ họa), R-33 (một chiều hay sai sự kiện), R-34 (kênh lớn đã phủ), R-35 (giờ làm video dài vượt C3), R-36 (rủi ro cá nhân của owner với chủ đề nhạy cảm), và R-31 (ngưỡng 2027, chung cho dự án), R-9 (người thật).
 
 ## 6b. Discover findings (AMN-13 DS)
 | ID | Phát hiện | Ảnh hưởng (mã P, O, AC, C, G, A, R) | Chứng minh bằng |
@@ -118,6 +118,7 @@ R-32 (quảng cáo bị hạn chế vì cảnh đồ họa), R-33 (một chiều
 | DS-5 | Hình thức chính là video dài (D-088): giờ làm một video dài và giữ chân là hai biến chưa đo, quyết định thành bại của đường 8.000 giờ | AC1, C3, A28, R-35 | D-088, SRC-340 |
 | DS-4 | Dòng này gần AMN-8 (cùng chuỗi, đã có video Đức Phổ): đã chọn kênh riêng (D-089) | G1, Q-026 | Niche AMN-8, video Đức Phổ, D-089 |
 | DS-7 | Chủ đề đầu tiên của owner (bà Diệu Trang Võ) đủ cho video dài khoảng 12 phút nếu kể cả cuộc đời thời chiến, không đủ nếu chỉ kể Tết Mậu Thân; bản ghi chép đầy đủ và phép của UCI là điều kiện | A25, A28, Q-027, R-9, R-32 | SRC-357, SRC-358 |
+| DS-8 | Chủ đề B (thuyền nhân) có nhu cầu và nguồn mở, nhưng thiếu số liệu đã kiểm (UNHCR không đọc được), thiếu nguồn thứ hai, cần phép UCI, và có rủi ro cá nhân của owner khi đăng ở Việt Nam: xếp thứ hai, sau chủ đề A | A25, R-32, R-33, R-36, Q-025, Q-027 | SRC-360 đến SRC-363 |
 | DS-6 | Kiểm các nguồn của bản phân tích thứ ba: bản ghi UCI đúng chi tiết nhưng không có tuyên bố quyền; NARA là nguồn rõ nhất; Texas Tech chưa đọc được | A25, C7, R-9, CR-34 | SRC-351 đến SRC-355 |
 
 ## 6c. Bổ sung từ bản phân tích owner dán (2026-11-13, SRC-349)
@@ -154,6 +155,16 @@ Owner dán một bản trình bày "A Vietnamese Girl's Tet Offensive" và hỏi
 - **Thiếu để làm sâu:** ba tệp bản ghi chép, nhật ký thời gian và ghi chú không mở được; chưa có hồ sơ độc lập về Đà Lạt trong Tết 1968 (chỉ nguồn thứ cấp lệch một ngày, SRC-358); chưa đối chiếu nhân chứng thứ hai (kho Alabama chưa đọc được, SRC-359).
 - **Rủi ro riêng:** một người kể (không khái quát); người còn sống (R-9) và chưa có phép (Q-027); đoạn tự thiêu 1963 là cảnh đồ họa, phải kể không đồ họa (R-32); bản trình bày của owner viết "chơi cùng những đứa trẻ khác" trong khi nguồn ghi trò chơi và thời gian bên họ hàng, bạn bè (chỉnh theo nguồn); ảnh minh họa Huế trong bản trình bày là của một bảo tàng, chưa có quyền.
 - **Kết luận:** làm được thành video dài khoảng 12 phút, nhưng bản kịch bản chỉ viết sau Gate 2 và sau khi có bản ghi chép đầy đủ và phép của UCI.
+
+## 6c4. Chủ đề B: "Vì sao các gia đình Việt liều tất cả để thoát đi?" (SRC-360 đến SRC-364)
+Bản trình bày đã lưu ở [Topic-Treatments.md](Topic-Treatments.md). Đánh giá:
+- **Nhu cầu: có, đếm thô.** Tám truy vấn về thuyền nhân và tị nạn (SRC-360): nhiều kết quả trên 100.000 lượt, ví dụ một câu chuyện gia đình thất lạc trên biển được đoàn tụ (CBS Mornings, 1,7 triệu), trại Pulau Bidong (khoảng 268 nghìn), Chiến dịch Frequent Wind (khoảng 206 nghìn). Hạn chế: vài video đầu bảng thuộc chủ đề khác (người sống trên thuyền ở làng nổi), nên con số lớn nhất không đáng tin; chỉ là tín hiệu.
+- **Nguồn: có nhưng thiếu phần số liệu.** Tư liệu Schill của UCI mở cho nghiên cứu, gồm nhật ký bỏ túi 1979 của một thuyền nhân và ảnh trại (SRC-361); bản quyền thường thuộc người tạo, dùng quá sử dụng hợp lý cần phép bằng văn bản; một thư mục ảnh có thể gây khó chịu. Báo cáo của UNHCR về dòng người rời Đông Dương không đọc được (HTTP 403, SRC-362), nên chưa có con số nào đã kiểm (số người đi, số định cư, số chết trên biển, Chương trình Ra đi có trật tự, Kế hoạch hành động toàn diện 1989); triển lãm "Remembering Saigon" không đọc được (SRC-363). Con số về người chết trên biển vốn là ước tính không chắc chắn: không dùng khi chưa có nguồn gốc.
+- **Hình:** ảnh của Schill chụp bởi nhiếp ảnh gia Thủy quân lục chiến hay Văn phòng Người tị nạn của Bộ Ngoại giao có thể thuộc tác phẩm của chính phủ Mỹ, nhưng trang không nói rõ: phải đọc từng ảnh. Ảnh Liên Hợp Quốc và ảnh báo Đức trong bản trình bày không phải miền công cộng (chưa kiểm điều kiện, chưa dùng).
+- **Chính sách quảng cáo:** chủ đề có cướp biển, chết trên biển, bạo lực sau cuộc hành trình: phải kể không đồ họa (R-32).
+- **Rủi ro lớn nhất, của riêng chủ đề này: rủi ro cá nhân của owner.** Owner sống ở Việt Nam (Clarify); một video về lý do các gia đình bỏ nước sau 1975 chạm một chủ đề mà phía Việt Nam và cộng đồng người Việt ở Mỹ có ký ức và quan điểm rất khác nhau (cả bản trình bày cũng nói vậy). Tôi chưa kiểm luật hay quy định nào của Việt Nam: không biết đâu là giới hạn pháp lý và an toàn cho owner (`Unknown — need to ask` một người hiểu pháp luật). Việc này phải rõ trước khi đăng, không phải sau (R-36, Q-025).
+- **Rủi ro nguồn:** cả hai chủ đề A và B dựa vào cùng một lời kể (bà Võ): thiếu nguồn thứ hai độc lập thì bị tính là một người kể (R-33). Nhật ký 1979 là nhân chứng thứ hai nhưng phải xin phép.
+- **Kết luận:** là ứng viên tốt cho video dài thứ hai (nhu cầu có, kết nối cộng đồng người Việt ở Mỹ, bố cục ba giai đoạn tự nhiên), **chưa nên là sản phẩm đầu tiên**: thiếu số liệu đã kiểm, thiếu nguồn thứ hai, chưa có phép UCI, và rủi ro cá nhân của owner chưa được làm rõ. Chủ đề A ít chạm chính trị hơn và đủ nguồn hơn cho một video thử đầu.
 
 ## 6d. Hình thức đã chọn (D-088)
 Owner chọn bắt đầu bằng Shorts và làm video dài là chính ([D-088](../../../Decisions/D-088_amn13-start-shorts-long-form-main.md)). Tác động lên Discover này:
