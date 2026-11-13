@@ -13,7 +13,7 @@
     "size": 48,
     "bottom": 0.84,
     "edge": 0.12,
-    "highlight": false
+    "highlight": true
   },
   "script": {
     "heading": "^## 2[.]",

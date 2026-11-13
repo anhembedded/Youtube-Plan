@@ -40,6 +40,8 @@ flowchart TD
 - A claim of "done" cites the four-level result and the guard output; a skipped level is stated (invariant 4).
 - A requirement is covered only by a named test; "sẽ thêm" in a design means not yet covered (invariants 1 and 4).
 - A number that is not measured is marked "e.g." and a measurement is never an estimate (invariant 1).
+- A change that alters a picture is rendered on a real project (`video-frame`) and looked at before the commit; say what was seen. A feature is done only when it shows in a real build, not when its test passes, and when the owner approved it the niche pack switch is on.
+- Replacing an old tool or porting a video: first list what the old output had (cards, end card and credit lines, subtitles, map style) and tick each against the new output; a gap is built or reported as a gap, never dropped silently.
 - Windows and CI are checked by the owner's run or the workflow result, never assumed (invariant 4).
 - Tolerances, size limits and the test levels only tighten; loosening one needs the owner (invariants 7 and 8).
 - Adding a third-party package, a platform or spending stops and asks the owner (Tier C, Constitution §2).

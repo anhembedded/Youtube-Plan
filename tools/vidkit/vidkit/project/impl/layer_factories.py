@@ -2,7 +2,7 @@
 from __future__ import annotations
 
 from vidkit.core import DictRegistry, Registry, VidkitError
-from vidkit.fx import (Timeline, ImageLayer, InfoCard, Loupe, MapJourney, MicroPush, PanTiltReveal, QuestionCard, ScaleBracket, SplitCompare, Spotlight, TwoLayerCard)
+from vidkit.fx import (CARD_STYLES, CardLine, Timeline, ImageLayer, InfoCard, Loupe, MapJourney, MicroPush, PanTiltReveal, QuestionCard, ScaleBracket, SplitCompare, Spotlight, TwoLayerCard)
 from vidkit.scene import Layer
 
 from ..contracts.video_builder import LayerFactory
@@ -16,6 +16,16 @@ def need(spec: dict, key: str, scope: SceneScope):
     if key not in spec:
         raise VidkitError(f"the {spec.get('fx', 'effect')} entry has no `{key}`", scene=scope.name, fix=f"add `{key}` to the entry")
     return spec[key]
+
+
+def card_line(item, scope: SceneScope) -> str | CardLine:
+    """A line of a card: a plain string, `"---"` (a divider) or `{"text": "...", "style": "title|strong|body|accent|rule"}`; a wrong style is a VidkitError naming the scene."""
+    if isinstance(item, str):
+        return CardLine("", "rule") if item.strip() == "---" else item
+    if not isinstance(item, dict) or item.get("style", "strong") not in CARD_STYLES:
+        raise VidkitError(f"a card line must be a string or {{\"text\", \"style\"}} with a style of {', '.join(CARD_STYLES)}: {item!r}", scene=scope.name,
+                          fix='write the line as "text" or {"text": "...", "style": "title"}')
+    return CardLine(str(item.get("text", "")), item.get("style", "strong"))
 
 
 def span_of(spec: dict, scope: SceneScope) -> tuple[float, float]:
@@ -117,7 +127,7 @@ class CardFactory(LayerFactory):
         self._card = card
 
     def make(self, spec: dict, scope: SceneScope) -> Layer:
-        return self._card(list(need(spec, "lines", scope)), span_of(spec, scope), **({"y": float(spec["y"])} if "y" in spec else {}))
+        return self._card([card_line(x, scope) for x in need(spec, "lines", scope)], span_of(spec, scope), **({"y": float(spec["y"])} if "y" in spec else {}))
 
 
 class JourneyFactory(LayerFactory):

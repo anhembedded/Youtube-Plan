@@ -45,6 +45,8 @@ flowchart TD
 - A video is "built" only when `video-make` ended with exit 0 and the manifest exists; "checked" only when the review rows were read and the sheets looked at (invariant 4).
 - Every claim about the cut cites the table of the run (loudness, length, rows) or a frame looked at; an estimate is labelled as one (invariant 1).
 - A command that fails is reported with its message; a missing input is named and handed to the owner, never filled in (invariants 8 and 12).
+- **Look before you hand over.** Passing rows prove numbers, not looks. Before the owner sees a cut, open every contact sheet and render with `video-frame` at least one frame per scene plus each card, map and subtitle style, then compare with (a) the niche's channel specification (`Channel/README.md`, e.g. `CH-9` end card with its credit lines), (b) any reference image the owner gave, (c) the last accepted cut. A difference is fixed or reported, never left for the owner to find.
+- **Approved means switched on.** For each decision that approves something visible (e.g. word highlight, D-082), find its switch in `pack.json` or `scenes.json` and see the result in a frame; a feature that exists in the kit but is off in the video is not done.
 - Windows and CI are not verified by a Linux run: say so.
 
 ## 4. Reporting & Handoff

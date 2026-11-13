@@ -142,14 +142,8 @@
      "fx": "FX-07",
      "lines": {
       "$lang": {
-       "en": [
-        "ANGKOR · 12TH CENTURY",
-        "CROWN & REGALIA"
-       ],
-       "vi": [
-        "ANGKOR · THẾ KỶ 12",
-        "BẢO QUAN & TRANG SỨC"
-       ]
+       "en": [{"text": "ANGKOR · 12TH CENTURY", "style": "title"}, {"text": "CROWN & REGALIA", "style": "body"}],
+       "vi": [{"text": "ANGKOR · THẾ KỶ 12", "style": "title"}, {"text": "BẢO QUAN & TRANG SỨC", "style": "body"}]
       }
      },
      "span": [
@@ -164,14 +158,8 @@
      "fx": "FX-07",
      "lines": {
       "$lang": {
-       "en": [
-        "MATHURA · CA. 120 CE",
-        "MONASTIC ROBE · NO CROWN"
-       ],
-       "vi": [
-        "MATHURA · KHOẢNG NĂM 120",
-        "PHÁP Y GIẢN DỊ · KHÔNG BẢO QUAN"
-       ]
+       "en": [{"text": "MATHURA · CA. 120 CE", "style": "title"}, {"text": "MONASTIC ROBE · NO CROWN", "style": "body"}],
+       "vi": [{"text": "MATHURA · KHOẢNG NĂM 120", "style": "title"}, {"text": "PHÁP Y GIẢN DỊ · KHÔNG BẢO QUAN", "style": "body"}]
       }
      },
      "span": [
@@ -426,14 +414,8 @@
      "fx": "FX-10",
      "lines": {
       "$lang": {
-       "en": [
-        "SAMBHOGAKĀYA · ENJOYMENT BODY OF THE BUDDHA",
-        "PERFECTED ENLIGHTENMENT (NOT WORLDLY POWER)"
-       ],
-       "vi": [
-        "BÁO THÂN PHẬT · SAMBHOGAKĀYA",
-        "BIỂU TƯỢNG GIÁC NGỘ VIÊN MÃN (KHÔNG PHẢI QUYỀN LỰC THẾ GIAN)"
-       ]
+       "en": [{"text": "SAMBHOGAKĀYA · ENJOYMENT BODY OF THE BUDDHA", "style": "title"}, "---", {"text": "PERFECTED ENLIGHTENMENT", "style": "body"}, {"text": "(NOT WORLDLY POWER)", "style": "accent"}],
+       "vi": [{"text": "BÁO THÂN PHẬT · SAMBHOGAKĀYA", "style": "title"}, "---", {"text": "BIỂU TƯỢNG GIÁC NGỘ VIÊN MÃN", "style": "body"}, {"text": "(KHÔNG PHẢI QUYỀN LỰC THẾ GIAN)", "style": "accent"}]
       }
      },
      "span": [
@@ -606,14 +588,8 @@
      "fx": "FX-07",
      "lines": {
       "$lang": {
-       "en": [
-        "PARIS (BOUASSE-LEBEL) – CLEVELAND (1942)",
-        "ARTISAN: UNKNOWN"
-       ],
-       "vi": [
-        "PARIS (BOUASSE-LEBEL) – CLEVELAND (1942)",
-        "NGHỆ NHÂN: KHUYẾT DANH"
-       ]
+       "en": [{"text": "PARIS (BOUASSE-LEBEL) – CLEVELAND (1942)", "style": "title"}, {"text": "ARTISAN: UNKNOWN", "style": "body"}],
+       "vi": [{"text": "PARIS (BOUASSE-LEBEL) – CLEVELAND (1942)", "style": "title"}, {"text": "NGHỆ NHÂN: KHUYẾT DANH", "style": "body"}]
       }
      },
      "span": [
@@ -685,12 +661,7 @@
     },
     {
      "fx": "FX-10",
-     "lines": [
-      "ALTARPIECE WITH BUDDHA ENTHRONED",
-      "Bronze · H 26.8 cm",
-      "Khmer, Angkor style, mid-12th century",
-      "The Cleveland Museum of Art · 1942.149"
-     ],
+     "lines": [{"text": "ALTARPIECE WITH BUDDHA ENTHRONED", "style": "title"}, {"text": "Bronze · H 26.8 cm", "style": "body"}, {"text": "Khmer, Angkor style, mid-12th century", "style": "body"}, "---", {"text": "The Cleveland Museum of Art · 1942.149", "style": "strong"}],
      "span": [
       {
        "say": "overlooked story",

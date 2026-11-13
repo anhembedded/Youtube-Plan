@@ -2,6 +2,7 @@
 from .contracts.card_painter import CardPainter
 from .contracts.motion import Motion
 from .contracts.overlay import Overlay
+from .models.card_line import CARD_STYLES, CardLine
 from .impl.cards import InfoCard, QuestionCard, TwoLayerCard
 from .impl.image_layer import ImageLayer
 from .impl.loupe import Loupe
@@ -18,5 +19,5 @@ from .impl.text_layer import TextLayer
 from .impl.timeline import Timeline
 from .impl.transitions import SoftOpen, Wipe
 
-__all__ = ["CardPainter", "ImageLayer", "InfoCard", "Loupe", "MapJourney", "MicroPush", "Motion", "Overlay", "PanTiltReveal", "PanelCardPainter", "QuestionCard", "ScaleBracket", "SoftOpen",
+__all__ = ["CARD_STYLES", "CardLine", "CardPainter", "ImageLayer", "InfoCard", "Loupe", "MapJourney", "MicroPush", "Motion", "Overlay", "PanTiltReveal", "PanelCardPainter", "QuestionCard", "ScaleBracket", "SoftOpen",
            "SourceLineLayer", "SplitCompare", "SubtitleLayer", "Spotlight", "TextLayer", "Timeline", "TwoLayerCard", "Wipe"]
