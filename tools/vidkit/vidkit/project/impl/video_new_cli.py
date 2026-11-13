@@ -23,12 +23,12 @@ def add_new_arguments(parser: argparse.ArgumentParser) -> None:
     parser.add_argument("--lang", default="en", help="language code of this project (default: en)")
     parser.add_argument("--niche", default=None, help="the niche name (default: read from the folder)")
     parser.add_argument("--size", default="1080x1920", help="frame size WIDTHxHEIGHT of the project")
-    parser.add_argument("--fps", type=int, default=30)
+    parser.add_argument("--fps", type=int, default=30, help="frames per second of the new project (default: 30)")
     parser.add_argument("--script", default=None, help="the script file, from the video folder (default: by convention)")
     parser.add_argument("--voice", default=None, help="the voice file, from the video folder (default: by convention)")
     parser.add_argument("--subtitles", default=None, help="the subtitle file, from the video folder (default: by convention)")
     parser.add_argument("--like", type=Path, default=None, help="a project folder to share its scenes.json with: this project is a second language of the same video")
-    parser.add_argument("--repo", type=Path, default=None)
+    parser.add_argument("--repo", type=Path, default=None, help="the repository root (default: found by walking up from the project folder)")
 
 
 def run_video_new(args: argparse.Namespace) -> int:

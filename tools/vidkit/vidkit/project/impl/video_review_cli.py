@@ -27,7 +27,7 @@ def add_review_arguments(parser: argparse.ArgumentParser) -> None:
     parser.add_argument("--step", type=float, default=None, help="seconds between the frames of the sheets (default: the niche pack, else every second)")
     parser.add_argument("--no-sheets", action="store_true", help="only the table of checks")
     parser.add_argument("--niche", default=None, help="the niche whose pack gives the thresholds (default: the tool's own defaults)")
-    parser.add_argument("--repo", type=Path, default=None)
+    parser.add_argument("--repo", type=Path, default=None, help="the repository root (default: found by walking up from the project folder)")
 
 
 def sample_times(seconds: float, step: float) -> list[float]:

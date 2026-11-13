@@ -12,6 +12,8 @@
 - **Tiếp theo:** thêm bước nào cần thì ghi ở [SPEC](SPEC.md).
 
 ## 1. Chạy một video
+**Lệnh ngắn từ gốc repo:** `./vidkit <lệnh> ...` (Linux, macOS) hoặc `vidkit <lệnh> ...` (Windows, tệp `vidkit.cmd`) thay cho `python3 -m vidkit` chạy từ `tools/vidkit`; ví dụ `./vidkit video-make <thư mục dự án>`. `./vidkit --help` liệt kê lệnh, `./vidkit <lệnh> --help` liệt kê tuỳ chọn của lệnh đó.
+
 Video mới: bắt đầu bằng `python3 -m vidkit video-new <thư mục video>` (mục 2) rồi viết các đầu vào nó nêu.
 
 Chạy từ `tools/vidkit` (thêm `--repo <gốc repo>` nếu thư mục video không nằm trong repo Git):

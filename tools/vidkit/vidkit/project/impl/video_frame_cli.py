@@ -22,7 +22,7 @@ def add_frame_arguments(parser: argparse.ArgumentParser) -> None:
     parser.add_argument("folder", type=Path, help="the project folder")
     parser.add_argument("--at", type=float, nargs="+", required=True, help="video seconds to render")
     parser.add_argument("--out", type=Path, default=None, help="folder for the PNG files (default: build/frames in the project; files are named by the second to the millisecond)")
-    parser.add_argument("--repo", type=Path, default=None)
+    parser.add_argument("--repo", type=Path, default=None, help="the repository root (default: found by walking up from the project folder)")
 
 
 def run_video_frame(args: argparse.Namespace) -> int:

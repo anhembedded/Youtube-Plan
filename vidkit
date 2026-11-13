@@ -1,0 +1,4 @@
+#!/bin/sh
+# Run vidkit from anywhere in the repository: ./vidkit video-make <project folder>
+here="$(cd "$(dirname "$0")" && pwd)"
+PYTHONPATH="$here/tools/vidkit${PYTHONPATH:+:$PYTHONPATH}" exec python3 -m vidkit "$@"

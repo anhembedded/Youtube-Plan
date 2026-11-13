@@ -28,7 +28,7 @@ def add_subtitle_arguments(parser: argparse.ArgumentParser) -> None:
     parser.add_argument("--accept", action="store_true", help="write the file even when sentences are noted for a listen")
     parser.add_argument("--noise", type=float, default=None, help="dB below which the voice is silent (default: the niche pack)")
     parser.add_argument("--min", type=float, default=None, help="shortest pause in seconds (default: the niche pack)")
-    parser.add_argument("--repo", type=Path, default=None)
+    parser.add_argument("--repo", type=Path, default=None, help="the repository root (default: found by walking up from the project folder)")
 
 
 def add_retime_arguments(parser: argparse.ArgumentParser) -> None:
@@ -42,9 +42,9 @@ def add_retime_arguments(parser: argparse.ArgumentParser) -> None:
     for name in ("sentence-gap", "scene-gap", "before-last", "lead", "end"):
         parser.add_argument("--" + name, type=float, default=None, help="seconds (default: the niche pack)")
     parser.add_argument("--drop", default="", help="sentences to leave out by their number in the script, e.g. 15,16,17")
-    parser.add_argument("--noise", type=float, default=None)
-    parser.add_argument("--min", type=float, default=None)
-    parser.add_argument("--repo", type=Path, default=None)
+    parser.add_argument("--noise", type=float, default=None, help="dB below which the voice is silent (default: the niche pack)")
+    parser.add_argument("--min", type=float, default=None, help="shortest pause in seconds (default: the niche pack)")
+    parser.add_argument("--repo", type=Path, default=None, help="the repository root (default: found by walking up from the project folder)")
 
 
 def _timeline(pack, noise: float | None, shortest: float | None) -> PauseVoiceTimeline:
@@ -131,7 +131,7 @@ def add_join_arguments(parser: argparse.ArgumentParser) -> None:
     parser.add_argument("--out", type=Path, default=None, help="the WAV to write (default: the project's voice file with the suffix .wav)")
     for name in ("scene-gap", "before-last", "lead", "end"):
         parser.add_argument("--" + name, type=float, default=None, help="seconds (default: the niche pack)")
-    parser.add_argument("--repo", type=Path, default=None)
+    parser.add_argument("--repo", type=Path, default=None, help="the repository root (default: found by walking up from the project folder)")
 
 
 def run_video_join_voice(args: argparse.Namespace) -> int:

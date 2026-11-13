@@ -29,9 +29,9 @@ def add_build_arguments(parser: argparse.ArgumentParser) -> None:
     'sample'
     """
     parser.add_argument("folder", type=Path, help="the project folder (holds project.json and scenes.json)")
-    parser.add_argument("--quality", choices=("sample", "final"), default="sample")
-    parser.add_argument("--workers", type=int, default=None)
-    parser.add_argument("--repo", type=Path, default=None)
+    parser.add_argument("--quality", choices=("sample", "final"), default="sample", help="sample: fast draft to check a cut (default); final: delivery quality, slower and larger")
+    parser.add_argument("--workers", type=int, default=None, help="how many frames to draw at once (default: the processor cores this machine offers)")
+    parser.add_argument("--repo", type=Path, default=None, help="the repository root (default: found by walking up from the project folder)")
     parser.add_argument("--lint-only", action="store_true", help="build the scenes and lint them without rendering")
 
 

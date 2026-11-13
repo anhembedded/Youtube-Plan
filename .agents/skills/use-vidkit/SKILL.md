@@ -32,6 +32,7 @@ flowchart TD
 ```
 
 1. **Find the state.** Read `Videos/README.md` of the niche (the projects and their state) and the project's `README.md`; list the projects of the video with `python3 -m vidkit video-check <video folder>` (from `tools/vidkit`, add `--repo` outside a Git repo).
+0. **Run.** From the repo root: `./vidkit <command> ...` (Windows: `vidkit.cmd`), same as `python3 -m vidkit` from `tools/vidkit`; `--help` lists commands and options.
 2. **New project.** `python3 -m vidkit video-new <video folder> [--lang vi --like <first project>]` creates `produce/VP-nnn_<lang>/` with `project.json`, an empty `scenes.json` and the index row; a second language shares the scenes of the first (VK-38). Never write `project.json` by hand or reuse a `VP` number.
 3. **Scenes.** Write `scenes.json` from the script's picture column with the keys of `docs/USAGE.md` section 4 (effects `FX-nn`, `say` moments, `$lang`, `phrases`); a map entry declares what the map draws (`map`), and the niche pack refuses a forbidden layer or name (D-022). Tune with `video-frame --at ...`, never by guessing; boxes are in picture pixels.
 4. **Inputs.** The voice and the subtitles belong to the owner's step (D-055); the kit makes the subtitles with `video-subtitles` (`--accept` only after listening to every `NOTE`), and cuts or retimes a voice with `video-retime`. Never make a voice, a map or a third-party asset yourself.

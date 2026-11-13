@@ -24,10 +24,10 @@ def add_fx_demo_arguments(parser: argparse.ArgumentParser) -> None:
     """
     parser.add_argument("--images", required=True, type=Path, help="folder with the demo pictures")
     parser.add_argument("--sounds", required=True, type=Path, help="folder with the SFX-nn mp3 files")
-    parser.add_argument("--out", required=True, type=Path)
-    parser.add_argument("--width", type=int, default=720)
-    parser.add_argument("--height", type=int, default=1280)
-    parser.add_argument("--workers", type=int, default=None)
+    parser.add_argument("--out", required=True, type=Path, help="the folder to write the demo clips to")
+    parser.add_argument("--width", type=int, default=720, help="demo width in pixels (default: 720)")
+    parser.add_argument("--height", type=int, default=1280, help="demo height in pixels (default: 1280)")
+    parser.add_argument("--workers", type=int, default=None, help="how many frames to draw at once (default: the processor cores this machine offers)")
 
 
 def run_fx_demos(args: argparse.Namespace, workers: int) -> list[Path]:

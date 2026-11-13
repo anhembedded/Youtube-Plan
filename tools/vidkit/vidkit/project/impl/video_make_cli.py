@@ -30,11 +30,11 @@ def add_make_arguments(parser: argparse.ArgumentParser) -> None:
     'sample'
     """
     parser.add_argument("folder", type=Path, help="the project folder")
-    parser.add_argument("--quality", choices=("sample", "final"), default="sample")
-    parser.add_argument("--workers", type=int, default=None)
+    parser.add_argument("--quality", choices=("sample", "final"), default="sample", help="sample: fast draft to check a cut (default); final: delivery quality, slower and larger")
+    parser.add_argument("--workers", type=int, default=None, help="how many frames to draw at once (default: the processor cores this machine offers)")
     parser.add_argument("--accept", action="store_true", help="accept subtitles that were noted for a listen")
     parser.add_argument("--no-sheets", action="store_true", help="do not write the contact sheets")
-    parser.add_argument("--repo", type=Path, default=None)
+    parser.add_argument("--repo", type=Path, default=None, help="the repository root (default: found by walking up from the project folder)")
 
 
 def _step(number: int, text: str) -> None:
