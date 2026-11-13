@@ -35,4 +35,4 @@ Tìm trong nguồn có quyền rõ trước: Cục Lưu trữ Quốc gia Mỹ (S
 `python3 .github/scripts/check_docs.py`; không có tư liệu UCI trong kết quả.
 
 ## Resume
-Bắt đầu 2026-11-13. Chưa có kết quả. Bước kế: tìm bản ghi NARA và nguồn kiểm chứng cho từng chủ đề, ghi vào `Research/S1_image-source-spike.md`.
+Cập nhật 2026-11-13. **Kết quả vòng 1:** [S-1](../../../../Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Research/S1_image-source-spike.md): mười chủ đề, sáu chủ đề đủ hình hay tài liệu và kiểm chứng; đề nghị chủ đề đầu là Vịnh Bắc Bộ 1964, dự phòng Sài Gòn 1975. **Tiêu chí 1 chưa đạt:** điều kiện quyền từng bản ghi chưa đọc, vì DocsTeach và catalog.archives.gov trả HTTP 403 hoặc rỗng với công cụ của trợ lý. **Chặn:** owner mở catalog xem "Use Restriction(s)" (hoặc cách đọc khác). **Việc kế:** (1) owner chọn chủ đề đầu; (2) tìm nguồn phía Việt Nam cho chủ đề đó (tài liệu tiếng Việt có quyền rõ); (3) khi đọc được quyền, ghi kết luận A25 và đóng spike.

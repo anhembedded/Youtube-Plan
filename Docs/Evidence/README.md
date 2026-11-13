@@ -163,3 +163,4 @@ Quan sát khi lưu: tiêu đề hiện tại của SRC-6 là "Disclosing use of 
 | SRC-357 | https://omekas.lib.uci.edu/s/MyVietNamWar/page/LiseVo | 200 | .txt (tóm tắt, đọc 2026-11-13; các tệp PDF không mở được) | — |
 | SRC-360 | https://www.youtube.com/results (tám truy vấn về thuyền nhân và tị nạn, đo 2026-11-13) | 200 | .tsv (kết quả trang đầu) | — |
 | SRC-361 | https://oac.cdlib.org/findaid/ark:/13030/c8qn6dj0/ | 200 | .txt (tóm tắt, đọc 2026-11-13) | — |
+| SRC-365 | archives.gov, docsteach.org, nsa.gov, afhistory.af.mil (kết quả tìm web về mười chủ đề, 2026-11-13) | — | .txt (danh sách bản ghi tìm được; không phải nội dung bản ghi) | — |
