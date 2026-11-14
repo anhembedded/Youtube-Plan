@@ -2,7 +2,7 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.1 (2026-11-14) |
+| Version | 0.2 (2026-11-14: thêm cảnh từ hồ sơ Hải quân và Quốc hội để dài hơn) · 0.1 (2026-11-14) |
 | Status | Bản nháp để nghe thử; chưa gửi duyệt; chưa phát hành (SC-4: câu về Giles đã viết theo bài gốc, SRC-382) |
 | Tests | A25, A26, A27, A28 |
 | Brief | [Pilot-Brief](Pilot-Brief.md) (bản 0.2, D-094) |
@@ -14,7 +14,7 @@
 | Logline | Ba tàu phóng lôi Việt Nam, một chiến hạm Mỹ và một đêm có lẽ không có thật: câu chuyện của một tuần tháng 8/1964 kể từ cả hai phía |
 | Story form | Sáu cảnh nối nhau (hai cảnh hiện trường, một mạch trinh thám, một nhân chứng, hai cách nhớ); không bảng số liệu trong lời dẫn (D-094) |
 | Sources | SRC-366 đến SRC-376; bảng dữ kiện [Facts.md](Facts.md) |
-| Length | 945 chữ ≈ 6:48 lời dẫn ở 150 chữ mỗi phút (ước tính, chưa đo giọng); **ngắn hơn mục tiêu 10 đến 13 phút của brief** (xem mục 4) |
+| Length | 1410 chữ ≈ 9:24 lời dẫn ở 150 chữ mỗi phút (ước tính, chưa đo giọng); mục tiêu brief là 10 đến 13 phút: còn thiếu so với mục tiêu (xem mục 4) |
 | Brief status | PB-16 đến PB-19 chờ nghe thử; PB-8 chờ câu Giles |
 
 ## 1. Quy tắc đã dùng khi viết
@@ -22,7 +22,7 @@ Chỉ dùng dữ kiện ở trạng thái Đủ hoặc Lệch của Facts.md; ch
 
 ## 2. Kịch bản (lời dẫn tiếng Anh)
 
-### SC-1 — Mở: hai ngày, một đêm (0:00–0:48, 113 chữ)
+### SC-1 — Mở: hai ngày, một đêm (0:00–0:45, 113 chữ)
 
 **Lời dẫn:**
 
@@ -40,7 +40,7 @@ Chỉ dùng dữ kiện ở trạng thái Đủ hoặc Lệch của Facts.md; ch
 
 **Ghi chú:** Số liệu: ba tàu, hơn ba trăm quả đạn.
 
-### SC-2 — Ngày 2/8: nhìn từ ba tàu phóng lôi (0:48–2:39, 257 chữ)
+### SC-2 — Ngày 2/8: nhìn từ ba tàu phóng lôi (0:45–2:54, 323 chữ)
 
 **Lời dẫn:**
 
@@ -52,9 +52,11 @@ Chỉ dùng dữ kiện ở trạng thái Đủ hoặc Lệch của Facts.md; ch
 >
 > On one thing everyone agrees. A fight happened.
 >
-> American planes from the carrier Ticonderoga join in, and they hit the boats. Men on the Vietnamese side are killed. How many depends on who you ask: the official press, a veteran remembering it decades later, and the American study do not match.
+> The planes come from the carrier Ticonderoga. The Maddox's own gunfire has knocked out her air-search radar, so the pilots have to be talked in by radio. By the American records, the Crusaders attack the retreating boats with rockets and cannon; the rockets miss, the cannon hit. One boat is left dead in the water and burning. The other two get away to the north. One jet is damaged and lands safely at Da Nang. Vietnamese accounts remember it differently: a plane shot down, another on fire, and boat 339 hit in its engine room by several planes at once.
 >
-> The Maddox, by the American account, ends the day with a single bullet hole. Vietnamese accounts say it was hit and forced to pull back. Vietnamese accounts say an American plane was shot down. Navy records say one jet was damaged and landed safely.
+> Men on the Vietnamese side are killed. How many depends on who you ask: the official press, a veteran remembering it decades later, and the American study do not match.
+>
+> The Maddox, by the American account, ends the day with a single bullet hole. Vietnamese accounts say it was hit and forced to pull back.
 >
 > By evening, the first fight is over. Two days later, a second attack is reported. This is the one the story is really about.
 
@@ -64,7 +66,7 @@ Chỉ dùng dữ kiện ở trạng thái Đủ hoặc Lệch của Facts.md; ch
 
 **Ghi chú:** Chỗ lệch nêu bằng lời, không đọc số (F-05, F-08); không dùng tên thuyền trưởng tàu 336 (F-06); số liệu: không có thêm.
 
-### SC-3 — Đêm 4/8: trên boong tàu Mỹ (2:39–3:30, 117 chữ)
+### SC-3 — Đêm 4/8: trên boong tàu Mỹ (2:54–4:26, 231 chữ)
 
 **Lời dẫn:**
 
@@ -74,15 +76,19 @@ Chỉ dùng dữ kiện ở trạng thái Đủ hoặc Lệch của Facts.md; ch
 >
 > Afterward, the captain of the Maddox, John Herrick, cables that the whole action leaves many doubts. No one aboard had positively identified a boat. Pilots flying overhead saw nothing.
 >
+> Three days later, the men of the Turner Joy put their accounts on paper, and the accounts do not match. One radar operator describes a firm contact that vanished when the guns hit it. A signalman describes a searchlight. A lookout describes the wake of a torpedo. The ship's captain calls the whole thing the "alleged" action. The one thing he saw himself, he writes, was a column of black smoke. He still believes his ship was attacked.
+>
+> A Navy message from the same week sums up the damage: none to any American ship in either fight, apart from a single bullet on August 2nd. And no photographs of the night of the fourth.
+>
 > In Washington, the president approves a retaliatory strike.
 
 **Hình và chữ trên hình:** Màn hình radar vẽ bằng vidkit (chấm nhấp nháy, không phải ảnh tư liệu); thẻ chữ "American record"; điện của Herrick chỉ hiện nếu có bản tài liệu đã được duyệt
 
-**Dữ kiện:** F-10, F-11, F-17, F-24
+**Dữ kiện:** F-10, F-11, F-17, F-24, F-27, F-28
 
 **Ghi chú:** Không đặt đồng hồ chính xác (F-03); số liệu: hơn hai chục ngư lôi (số ở đoạn này là số được báo, không phải số có thật).
 
-### SC-4 — Một chữ bị hiểu sai (3:30–4:42, 167 chữ)
+### SC-4 — Một chữ bị hiểu sai (4:26–6:39, 332 chữ)
 
 **Lời dẫn:**
 
@@ -94,35 +100,41 @@ Chỉ dùng dữ kiện ở trạng thái Đủ hoặc Lệch của Facts.md; ch
 >
 > On August 2nd, Vietnamese commanders had been on the radio constantly: orders, positions, reports. On August 4th, the listeners found nothing like it.
 >
+> In Washington that same day, the doubt is just as real. According to the records Hanyok studied, the secretary of defense, Robert McNamara, and the Pacific commander, Admiral Sharp, talk about the possibility that there had been no attack at all. They agree to wait for a definite report. Then a message arrives: the North Vietnamese have "sacrificed" ships in the fight. That is the NSA translation. At another station, the same words had been heard as "comrades." Sharp reads the first version, and he is satisfied. McNamara is satisfied too. The planes are ordered to go.
+>
+> Three days later, President Johnson writes to Soviet premier Nikita Khrushchev. The second attack, he says, was deliberate, and the evidence for it complete and incontrovertible.
+>
 > Years later, Hanyok concludes that no attack happened that night. He writes that analysts chose the few reports that fit and left out most of the rest. He also writes that he found no memo showing a plan, and that the idea the analysts were pressured by the administration cannot be supported.
 >
 > Another NSA official, Louis Giles, replied in 2005. He did not dispute that no attack happened. He argued that NSA did not mishandle or skew what it knew, and that its doubts reached the White House. Hanyok answered him point by point.
 
 **Hình và chữ trên hình:** Màn hình hai bản dịch (vẽ bằng vidkit, chữ tự viết lại, không dùng ảnh tài liệu thật); hai dải thời gian: liên lạc vô tuyến ngày 2/8 dày, đêm 4/8 trống; thẻ "NSA study"
 
-**Dữ kiện:** F-12, F-13, F-14, F-25, F-26
+**Dữ kiện:** F-12, F-13, F-14, F-25, F-26, F-29, F-30
 
 **Ghi chú:** Không đọc cụm từ tiếng Việt cho tới khi owner kiểm cách viết (bản gốc ghi "hanh quan"); câu về Giles theo F-25 (ông không bác kết luận không có tấn công, chỉ bác việc xử lý sai); thêm vế "thủy thủ vẫn quả quyết" ở SC-5 nếu cần; số liệu: không có.
 
-### SC-5 — Ngày 5/8: một thuyền viên nhớ lại (4:42–5:48, 153 chữ)
+### SC-5 — Ngày 5/8: một thuyền viên nhớ lại (6:39–8:17, 245 chữ)
 
 **Lời dẫn:**
 
 > August 5th. Around noon, American carrier planes hit Vietnamese naval bases along the coast.
 >
+> Waves of attack planes from two carriers go in that day, against patrol-boat bases up and down the coast, and an oil depot at Vinh. The Pentagon says it destroyed or damaged most of the boats it found, and most of the depot's storage. American planes are lost. One pilot, Lieutenant Everett Alvarez, is reported missing. Vietnamese accounts claim far more American aircraft shot down. The two counts do not match.
+>
 > At the port of Sông Gianh, a crewman on torpedo boat 326, Đỗ Xuân Cát, is on radio watch. He raises the alarm. Decades later he tells a Vietnamese newspaper that about ten planes came in, that a rocket burst near the boat and wounded his knee, and that the crew moved the boat to a hidden anchorage.
 >
 > His story matters for a reason historians are still working through. This summer, the American historian Edwin Moïse, who wrote the standard study of these days, corrected his own book, citing that same newspaper article. This suggests that the history of those few days is still being revised.
 >
-> Two days later, Congress passes the Gulf of Tonkin Resolution. Two senators vote no: Wayne Morse and Ernest Gruening. The resolution gives the president broad authority to expand America's role in the war.
+> Two days later, Congress passes the Gulf of Tonkin Resolution. Two senators vote no: Wayne Morse and Ernest Gruening. The resolution passes almost without opposition, and it gives the president broad authority to expand America's role in the war. Within months, American ground, air and naval forces are on their way to South Vietnam.
 
 **Hình và chữ trên hình:** Bản đồ Sông Gianh và bờ biển (vidkit); thẻ chữ "Vietnamese newspaper account" ghi tên báo và năm; trang đầu Nghị quyết (hồ sơ NARA, chờ quyền, VA-03)
 
-**Dữ kiện:** F-17, F-20, F-21, F-22
+**Dữ kiện:** F-17, F-18, F-19, F-20, F-21, F-22
 
-**Ghi chú:** Không nêu quy mô không kích hay số máy bay (F-18, F-19 lệch nhau: nêu bằng lời nếu cần), không nêu số phiếu hai viện (F-22 đã chốt: có thể dùng "gần như nhất trí"); số liệu: hai Thượng nghị sĩ.
+**Ghi chú:** Quy mô không kích và máy bay mất nêu bằng lời, không đọc số (F-18 là ước tính của Mỹ, F-19 là lời Việt, lệch nhau); số phiếu hai viện không đọc ("almost without opposition", F-22); số liệu: hai Thượng nghị sĩ.
 
-### SC-6 — Hai cách nhớ (5:48–6:48, 138 chữ)
+### SC-6 — Hai cách nhớ (8:17–9:24, 166 chữ)
 
 **Lời dẫn:**
 
@@ -132,11 +144,13 @@ Chỉ dùng dữ kiện ở trạng thái Đủ hoặc Lệch của Facts.md; ch
 >
 > So: one sea, one fight that both sides agree on, and one night that appears in nothing the Vietnamese side says about those days, and in none of the radio traffic the Americans were listening to.
 >
+> Some of the Americans there never changed their minds. Captain Herrick and other officers and sailors insisted then, and still insisted decades later, that their ships were attacked.
+>
 > If you only know one of these memories, you only know half of the week that set a war on its way.
 
 **Hình và chữ trên hình:** Cắt về bản đồ đầu: ba chấm tàu quay về; thẻ nguồn cuối video (hồ sơ kênh, chưa viết)
 
-**Dữ kiện:** F-09, F-13, F-15, F-16
+**Dữ kiện:** F-09, F-13, F-15, F-16, F-25
 
 **Ghi chú:** Không trích nguyên văn Giáp (F-15 lệch chữ hai bản AP); chưa có câu mời bình luận (chờ hồ sơ kênh); số liệu: không có.
 
@@ -152,7 +166,7 @@ Mỗi Shorts mở bằng một cảnh, có hook riêng, và chỉ dùng dữ ki�
 (Số "sixty years" của Short C là chi tiết thử; chốt sau khi đo giọng; không phải F-nn mới.)
 
 ## 4. Điều tôi muốn owner biết về độ dài
-Với các dữ kiện Đủ và Lệch hiện có, câu chuyện kể chặt được khoảng {fmt(t)}. Kéo tới 10 đến 13 phút bằng cách thêm số liệu hay chuỗi nguồn là đi ngược D-094. Hai cách dài hơn mà vẫn là truyện: (a) thêm phần người: lời của một cựu chiến binh Hải quân Việt Nam do chính owner phỏng vấn (nguồn gốc, không dính bản quyền); (b) thêm các cảnh từ hồ sơ Mỹ khi đọc xong các nguồn "Chờ" (hồ sơ Hải quân, Pierce Arrow). Brief ghi 10 đến 13 phút là mục tiêu thử; có thể sửa thành 6 đến 8 phút nếu owner muốn giữ câu chuyện chặt.
+Bản 0.2 (2026-11-14, chiều) thêm các cảnh từ hồ sơ Hải quân và Quốc hội đã đọc (máy bay ngày 2/8, lời khai Turner Joy, quyết định ở Washington, quy mô không kích 5/8): 1410 chữ ≈ 9:24. Owner nói dài hơn 10 phút cũng được, sợ nhất là quá ngắn (chat, 2026-11-14), nên không cắt; không thêm số liệu hay chuỗi nguồn để đủ dài (D-094). Hai cách dài hơn mà vẫn là truyện: (a) thêm lời của một cựu chiến binh Hải quân Việt Nam do chính owner phỏng vấn (nguồn gốc, không dính bản quyền); (b) thêm cảnh khi đọc xong báo cáo Maddox và Turner Joy ngày 4/8. Brief giữ mục tiêu 10 đến 13 phút. Ba Shorts ở mục 3 là các đoạn cắt từ video dài (D-088), không phải video riêng.
 
 ## 5. Chưa làm
 Giọng đọc và nghe thử (PB-19); chốt F-nn Chờ; quyền từng ảnh (VA-02, VA-03 chỉ là chỗ giữ); thẻ nguồn cuối video; câu mời bình luận; bản tiếng Việt (adapt sau).
