@@ -2,7 +2,7 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 1.2 (2026-11-15): viết lại các câu sai theo Fix-List (E1 đến E15), không cắt gì · 1.1 (2026-11-15): phục hồi bản 0.9 theo yêu cầu owner; bản viết theo D-099 (1.0) lưu ở [Alt_D099-moment-first.md](Alt_D099-moment-first.md) · 0.9 (2026-11-15: sửa hai bản dịch "hai tàu" và "hai đồng chí", mục 4b) · 0.8 (2026-11-14: theo bản tiếng Anh owner đưa, sửa các chỗ lệch nguồn, mục 4b) · 0.7 (2026-11-14: SC-4 đến SC-6 viết lại theo D-098, cả sáu cảnh đã theo văn phong mới) · 0.6 (2026-11-14: SC-1 đến SC-3 viết lại theo D-098; SC-4 đến SC-6 chỉ tách đoạn) · 0.5 (2026-11-14: SC-1 và SC-2 viết lại theo lời hồi tưởng của Đại tá Bột, SRC-395) · 0.4 (2026-11-14: viết lại theo PB-20 và D-095: kể từ chỗ người Việt đứng; cảnh phía Mỹ rút gọn và nối về Việt Nam) · 0.3 (2026-11-14: cấu trúc owner đưa) · 0.2 · 0.1 (2026-11-14) |
+| Version | 1.3 (2026-11-15): áp nhóm 1 của rà soát vòng 2 (sửa các chỗ Turner Joy, thương vong, Giles, Moïse, Sharp, Herrick) · 1.2 (2026-11-15): viết lại các câu sai theo Fix-List (E1 đến E15), không cắt gì · 1.1 (2026-11-15): phục hồi bản 0.9 theo yêu cầu owner; bản viết theo D-099 (1.0) lưu ở [Alt_D099-moment-first.md](Alt_D099-moment-first.md) · 0.9 (2026-11-15: sửa hai bản dịch "hai tàu" và "hai đồng chí", mục 4b) · 0.8 (2026-11-14: theo bản tiếng Anh owner đưa, sửa các chỗ lệch nguồn, mục 4b) · 0.7 (2026-11-14: SC-4 đến SC-6 viết lại theo D-098, cả sáu cảnh đã theo văn phong mới) · 0.6 (2026-11-14: SC-1 đến SC-3 viết lại theo D-098; SC-4 đến SC-6 chỉ tách đoạn) · 0.5 (2026-11-14: SC-1 và SC-2 viết lại theo lời hồi tưởng của Đại tá Bột, SRC-395) · 0.4 (2026-11-14: viết lại theo PB-20 và D-095: kể từ chỗ người Việt đứng; cảnh phía Mỹ rút gọn và nối về Việt Nam) · 0.3 (2026-11-14: cấu trúc owner đưa) · 0.2 · 0.1 (2026-11-14) |
 | Status | Bản nháp để nghe thử; chưa gửi duyệt; chưa phát hành |
 | Tests | A25, A26, A27, A28 |
 | Brief | [Pilot-Brief](Pilot-Brief.md) (bản 0.6, D-094, D-095, D-098, D-099) |
@@ -14,7 +14,7 @@
 | Logline | Sáng 2/8/1964 ba tàu phóng lôi Việt Nam rời Vạn Hoa; ba ngày sau một thuyền viên ở Sông Gianh bị thương trong cuộc không kích; ở giữa là một đêm 4/8 mà hồ sơ Mỹ cũng không chắc có xảy ra |
 | Story form | Sáu cảnh: ba tàu rời Vạn Hoa và một thuyền viên ở Sông Gianh (SC-1), trận chiều 2/8 từ phía ba tàu (SC-2), đêm 4/8 ngoài khơi (SC-3), một quyết định ở Washington (SC-4), ngày 5/8 ở bờ biển (SC-5), hai cách nhớ (SC-6); không bảng số liệu trong lời dẫn (D-094) |
 | Sources | SRC-366 đến SRC-392; bảng dữ kiện [Facts.md](Facts.md) |
-| Length | 1858 chữ ≈ 12:23 lời dẫn ở 150 chữ mỗi phút (ước tính, chưa đo giọng) |
+| Length | 1939 chữ ≈ 12:55 lời dẫn ở 150 chữ mỗi phút (ước tính, chưa đo giọng) |
 | Điểm nhìn (PB-20) | Hai cảnh phía Mỹ (SC-3, SC-4) chiếm 558 chữ, 31% lời dẫn (giá trị thử: không quá một phần ba); cảnh mở, cảnh trận 2/8 (kể theo ông Bột), cảnh ngày 5/8 và cảnh kết đều ở phía Việt; Nguyễn Xuân Bột ở SC-1 và SC-2, Đỗ Xuân Cát ở SC-1 và SC-5 |
 | Brief status | PB-16 đến PB-20 chờ nghe thử |
 
@@ -47,7 +47,7 @@ Chỉ dùng dữ kiện ở trạng thái Đủ hoặc Lệch của Facts.md; ch
 
 **Ghi chú:** Phần ba tàu và ông Bột là lời kể phía Việt (SRC-394, SRC-395), gán một lần ở đầu cảnh; không nêu ngày giờ khởi hành hay giờ tới Hòn Nẹ (F-03, F-37 lệch giữa các nguồn: "chạy suốt đêm" theo ông Bột và VnExpress); không dùng số tuổi, số liên, số hải lý (ngân sách số PB-17); "an egg thrown at a rock" là cách nói của bài VTV (SRC-394), gán cho "the Vietnamese accounts"; Cát chỉ nêu theo F-20; số liệu: ba tàu, hai ngư lôi mỗi tàu (đã bỏ "hơn ba trăm quả đạn" khỏi SC-1, còn ở SC-3).
 
-### SC-2 — Ngày 2/8: trận chiều, theo lời người chỉ huy (1:57–4:49, 431 chữ)
+### SC-2 — Ngày 2/8: trận chiều, theo lời người chỉ huy (1:57–4:56, 447 chữ)
 
 **Lời dẫn:**
 
@@ -63,11 +63,11 @@ Chỉ dùng dữ kiện ở trạng thái Đủ hoặc Lệch của Facts.md; ch
 >
 > The American records tell the same afternoon differently.
 >
-> In his study for the NSA, the historian Robert Hanyok wrote that the Maddox tracked the approaching boats on radar and fired three warning shots. The three shots did not turn the boats away. In Hanyok's reconstruction, the Vietnamese boats were chasing from behind and never reached a proper firing position. By the American account, the Maddox ended the day with a single bullet hole.
+> In his study for the NSA, the historian Robert Hanyok wrote that the Maddox tracked the approaching boats on radar and fired three warning shots. The boats kept closing in. In Hanyok's reconstruction, the Vietnamese boats were chasing the Maddox from behind her starboard quarter, in a poor position to launch, and their attacks were ineffective. By the American account, the Maddox ended the day with a single bullet hole.
 >
-> In those records, planes from the carrier Ticonderoga struck the boats as they retreated. The Maddox's own gunfire had knocked out her air-search radar, so the pilots had to be talked in by radio. The rockets missed. The cannon hit. One boat was left burning, dead in the water. The other two escaped to the north. One damaged jet landed safely at Da Nang.
+> In those records, planes from the carrier Ticonderoga struck the boats as they retreated. The Maddox's own gunfire had knocked out her air-search radar, so the pilots had to be talked in by radio. The rockets missed. By the pilots' reports, the cannon hit. One boat was left burning, dead in the water. The other two, damaged, withdrew to the north. One damaged plane landed safely at Da Nang.
 >
-> On one thing both sides agree: a fight happened. As for how many Vietnamese sailors died, the answer depends on who is asked. The official press and the American study both give four dead; one veteran, remembering it decades later, says two.
+> On one thing both sides agree: a fight happened. As for how many Vietnamese sailors died, the answer depends on who is asked. The newspaper Nhân Dân, in 2004, gives four dead. Hanyok also gives four, on one boat alone. One veteran, remembering it decades later, says two.
 >
 > By evening, the first fight was over. In Vietnam's official accounts, it is the Navy's first victory. Two days later, a second attack was reported far out at sea, on a night that the Vietnamese accounts of those days do not describe.
 
@@ -77,7 +77,7 @@ Chỉ dùng dữ kiện ở trạng thái Đủ hoặc Lệch của Facts.md; ch
 
 **Ghi chú:** Phần đầu là lời kể của ông Bột (SRC-395), không phải hồ sơ: các câu "he says", "he remembers" giữ nguyên để không biến thành sự thật; thứ tự phóng lôi 339, 336, 333 trùng bài Nhân Dân 2004 và lời ông Bột; lệch với hồ sơ Mỹ nêu cả hai (Maddox bắn cảnh cáo hay bắn pháo lớn trước; máy bay tới lúc tàu đang áp sát hay lúc rút; ngư lôi có trúng không; Maddox một lỗ đạn súng máy, F-04); không viết "trúng" như sự thật; không dùng tên thuyền trưởng tàu 336 (F-06 còn lệch một nguồn); ông Bột nói năm máy bay, lời dẫn viết "several" để giữ ngân sách số; số trong lời dẫn của cả video: ba tàu, hai ngư lôi mỗi tàu, hai người chết trên tàu 339, hơn ba trăm quả đạn, khoảng mười máy bay (Cát), hai Thượng nghị sĩ: sáu số, hơn giá trị thử năm của PB-17 một số: owner quyết khi nghe thử (có thể bỏ "two men" hay "two torpedoes"); số liệu: hai ngư lôi, hai người chết.
 
-### SC-3 — Đêm 4/8: ngoài khơi, một đêm không chắc chắn (4:49–6:51, 304 chữ)
+### SC-3 — Đêm 4/8: ngoài khơi, một đêm không chắc chắn (4:56–7:01, 313 chữ)
 
 **Lời dẫn:**
 
@@ -85,7 +85,7 @@ Chỉ dùng dữ kiện ở trạng thái Đủ hoặc Lệch của Facts.md; ch
 >
 > Along the Vietnamese coast, the accounts of that week do not describe a battle on this night. Out in the gulf, two American destroyers, the Maddox and the Turner Joy, believed otherwise.
 >
-> On the Maddox's radar screens, contacts appeared and were tracked from far out, and the Maddox's first report insisted they were solid. The Turner Joy never saw them. Once, after a volley, one contact on the Turner Joy's own screen lingered for a few sweeps, then vanished. The Maddox's sonar kept reporting torpedo after torpedo. Afterward, the ship's own report judged only the first few to be real, and put the rest down to the churning of the ships' own propellers and to aircraft overhead. On the Turner Joy, several men reported seeing a single torpedo wake slide past. The destroyers fired more than three hundred rounds into the dark. The crew of the Turner Joy believed it had sunk boats.
+> On the Maddox's radar screens, contacts appeared and were tracked from far out, and the Maddox's report called them solid. The Turner Joy's radar did not pick up those distant contacts. Later, at closer range, both ships reported targets. On the Turner Joy, one contact vanished from the screen, followed by a column of black smoke. The Maddox's sonar kept reporting torpedo after torpedo. Afterward, the ship's own report judged only the first few to be real, and put the rest down to the churning of the ships' own propellers and to aircraft overhead. On the Turner Joy, several men reported seeing a single torpedo wake slide past. The destroyers fired more than three hundred rounds into the dark. The crew of the Turner Joy believed it had sunk boats.
 >
 > Afterward, the doubt remained.
 >
@@ -101,7 +101,7 @@ Chỉ dùng dữ kiện ở trạng thái Đủ hoặc Lệch của Facts.md; ch
 
 **Ghi chú:** Không đặt đồng hồ chính xác (F-03, F-10); không đọc số ngư lôi (rút gọn so với bản 0.3, giữ ngân sách PB-17); lời khai Turner Joy nêu theo ý chung (SRC-380), không gán nghề; "far out" không đọc số (F-24); Herrick là chỉ huy nhóm đặc nhiệm ở trên Maddox, không phải thuyền trưởng tàu; câu mở và câu cuối nối cảnh về bờ biển Việt Nam (PB-20); số liệu: hơn ba trăm quả đạn.
 
-### SC-4 — Một quyết định ở Washington (6:51–8:49, 296 chữ)
+### SC-4 — Một quyết định ở Washington (7:01–9:12, 327 chữ)
 
 **Lời dẫn:**
 
@@ -117,13 +117,13 @@ Chỉ dùng dữ kiện ở trạng thái Đủ hoặc Lệch của Facts.md; ch
 >
 > Two boats. Or two men.
 >
-> In Hanyok's account, Admiral Sharp read the first translation and was satisfied. McNamara was satisfied too.
+> In Hanyok's account, administration officials, McNamara above all, seized on that translation as direct evidence. Admiral Sharp believed it.
 >
 > The planes were ordered to go.
 >
 > Years later, Hanyok concluded that no attack took place that night. He wrote that the analysts chose the few reports that fit and left out most of the rest. He also wrote that he found no memo showing a plan, and that the idea they were pressured by the administration could not be supported. A 2025 article from the Voice of Vietnam calls the incident a pretext that Washington built for what came next.
 >
-> Louis Giles, another NSA official, replied in 2005. He did not dispute that no attack happened. He argued that the NSA did not mishandle or skew what it knew, and that its doubts had reached the White House.
+> Louis Giles, another NSA official, replied in 2005. He did not dispute Hanyok's conclusion that no attack happened. He argued only that signals intelligence alone could not prove it, and that the NSA did not mishandle or skew what it knew. By his account, the NSA passed on all the signals intelligence it had, and the uncertainty between the words "boats" and "comrades" reached President Johnson.
 >
 > None of that debate was in the cockpits the next morning.
 
@@ -133,7 +133,7 @@ Chỉ dùng dữ kiện ở trạng thái Đủ hoặc Lệch của Facts.md; ch
 
 **Ghi chú:** Không đọc cụm từ tiếng Việt cho tới khi owner kiểm cách viết (bản gốc ghi "hanh quan"); câu về Giles theo F-25; giữ vế Hanyok không thấy bằng chứng bị ép và không có bản kế hoạch (F-14) cạnh lời VOV để hai phía cân; thư Johnson gửi Khrushchev (F-30) rút khỏi lời dẫn để cảnh phía Mỹ không quá một phần ba (PB-20), vẫn ở bảng dữ kiện và phần mô tả; câu cuối nối về Việt Nam, chuyển sang SC-5; số liệu: không có.
 
-### SC-5 — Ngày 5/8: chiến tranh vào bờ, một thuyền viên ở Sông Gianh (8:49–10:52, 306 chữ)
+### SC-5 — Ngày 5/8: chiến tranh vào bờ, một thuyền viên ở Sông Gianh (9:12–11:16, 310 chữ)
 
 **Lời dẫn:**
 
@@ -147,7 +147,7 @@ Chỉ dùng dữ kiện ở trạng thái Đủ hoặc Lệch của Facts.md; ch
 >
 > It is one account, from one man who was there. It does not cover the whole day. But it offers what lists of aircraft and damage cannot: a Vietnamese sailor describing what happened around his own boat.
 >
-> That account has found its way into the historians' work. The American historian Edwin Moïse, who wrote a book on the Tonkin Gulf events, has corrected it: citing that same newspaper article, he now accepts that torpedo boats were at Quảng Khê. The history of those days is still being revised.
+> That account later reached an American historian. Edwin Moïse, who wrote a book on the Tonkin Gulf events, has published a correction: he had doubted the American report of torpedo boats at Quảng Khê, and after reading that same newspaper article he says he was wrong. The history of those days is still being revised.
 >
 > American aircraft were lost that day, too. The Pentagon reported two aircraft lost, and one pilot, Lieutenant Everett Alvarez, missing. Vietnamese accounts say many more planes were shot down, and that the first American pilot was captured. The counts do not match.
 >
@@ -161,7 +161,7 @@ Chỉ dùng dữ kiện ở trạng thái Đủ hoặc Lệch của Facts.md; ch
 
 **Ghi chú:** Quy mô không kích và máy bay mất nêu bằng lời, không đọc số (F-18 là ước tính của Mỹ, F-19 là lời Việt, lệch nhau); câu về Cát gán nguồn một lần (báo Quảng Ninh 2026), không thêm điều ông không nói (không "báo động", không "trực vô tuyến"); số phiếu hai viện không đọc (F-22); số liệu: khoảng mười máy bay (lời Cát), hai Thượng nghị sĩ.
 
-### SC-6 — Một tuần, hai cách nhớ (10:52–12:23, 228 chữ)
+### SC-6 — Một tuần, hai cách nhớ (11:16–12:55, 249 chữ)
 
 **Lời dẫn:**
 
@@ -173,7 +173,7 @@ Chỉ dùng dữ kiện ở trạng thái Đủ hoặc Lệch của Facts.md; ch
 >
 > McNamara replied that serious misjudgments might have been made.
 >
-> But some of the Americans who were there never changed their minds. According to Louis Giles, Captain Herrick and many of the sailors were still insisting in 2005 that their ships had been attacked.
+> But some of the Americans who were there never changed their minds. According to Louis Giles, as late as 2005 some of the officers and sailors on the Maddox and the Turner Joy were still insisting that their ships had been attacked. Radar. Sonar. Gunfire in the dark. To them, it had all been real.
 >
 > In Vietnam, August 2 and 5 are remembered as the Navy's first victory. Vietnamese newspapers put the words "Gulf of Tonkin Incident" in quotation marks, as the American name for events they describe differently.
 >
@@ -196,12 +196,12 @@ Mỗi Shorts mở bằng một cảnh, có hook riêng, chỉ dùng dữ kiện 
 
 **Short A — "The night that never happened" (đêm 4/8, nối về bờ biển Việt Nam):** "Night, August 4th, 1964. Two American destroyers open fire into the dark. They fire more than three hundred rounds. The radar shows contacts that vanish after a few sweeps. The sonar hears a noise that, the Maddox's own report says afterward, may have been the ships' own propellers. The commander aboard the Maddox cables that the whole action leaves many doubts. Pilots overhead saw nothing. On the Vietnamese coast, the accounts of that week tell of no battle that night. By noon the next day, American planes are over the coast. Years later, an NSA historian concludes that no attack happened. [F-10, F-11, F-14, F-16, F-17]"
 
-**Short B — "The day Vietnam remembers" (cảnh ba tàu phóng lôi):** "August 2nd, 1964. Three torpedo boats run all night through heavy seas toward an American destroyer. Each carries two torpedoes and a single light gun. Vietnamese accounts name the man in command: Lieutenant Nguyễn Xuân Bột, on boat 333. Decades later, he remembers the antenna shot away, a torpedo thrown into the sea, and one last run toward the Maddox. There was a fight everyone agrees on, and almost nothing else. An NSA historian says the boats never reached a proper firing position. [F-02, F-04, F-09, F-23, F-36, F-38]"
+**Short B — "The day Vietnam remembers" (cảnh ba tàu phóng lôi):** "August 2nd, 1964. Three torpedo boats run all night through heavy seas toward an American destroyer. Each carries two torpedoes and a single light gun. Vietnamese accounts name the man in command: Lieutenant Nguyễn Xuân Bột, on boat 333. Decades later, he remembers the antenna shot away, a torpedo thrown into the sea, and one last run toward the Maddox. There was a fight everyone agrees on, and almost nothing else. An NSA historian says the boats were in a poor position and their attacks were ineffective. [F-02, F-04, F-09, F-23, F-36, F-38]"
 
 **Short C — "Same fight, different count" (hai nguồn lệch nhau):** "How many Vietnamese sailors died on August 2nd, 1964? The official press and an American study both say four. A veteran remembering it decades later says two. Nobody lied about the fight. They counted differently, and remembered differently. This is why we put the source on the screen. [F-05, F-08]"
 
 ## 4. Điều tôi muốn owner biết
-**Bản này đạt PB-20 ở mức nào.** Cảnh phía Mỹ (SC-3, SC-4) còn 600 chữ, 32% (bản 0.3: 699 chữ, 44%). Cảnh mở, trận 2/8 (kể theo lời ông Bột), ngày 5/8 và kết ở phía Việt; Bột ở SC-1 và SC-2, Cát ở SC-1 và SC-5 (bản 0.3 chỉ đặt Cát ở SC-5). Mức 3 (người xem trải nghiệm từ vị trí người Việt) chỉ đạt ở những chỗ nguồn cho phép: nguồn Việt chỉ có vài câu về Bột, về tàu 339 và 336, và lời kể của Hùng và Cát; **không có** suy nghĩ, lời nói hay cảm xúc của họ, nên mình không viết. Phần "mắt Việt Nam" sâu hơn cần lời kể trực tiếp thêm (owner phỏng vấn một cựu chiến binh Hải quân, hoặc hồi ký của người trên tàu 333).
+**Bản này đạt PB-20 ở mức nào.** Cảnh phía Mỹ (SC-3, SC-4) còn 640 chữ, 33% (bản 0.3: 699 chữ, 44%). Cảnh mở, trận 2/8 (kể theo lời ông Bột), ngày 5/8 và kết ở phía Việt; Bột ở SC-1 và SC-2, Cát ở SC-1 và SC-5 (bản 0.3 chỉ đặt Cát ở SC-5). Mức 3 (người xem trải nghiệm từ vị trí người Việt) chỉ đạt ở những chỗ nguồn cho phép: nguồn Việt chỉ có vài câu về Bột, về tàu 339 và 336, và lời kể của Hùng và Cát; **không có** suy nghĩ, lời nói hay cảm xúc của họ, nên mình không viết. Phần "mắt Việt Nam" sâu hơn cần lời kể trực tiếp thêm (owner phỏng vấn một cựu chiến binh Hải quân, hoặc hồi ký của người trên tàu 333).
 
 **4b. Điều đã sửa so với bản tiếng Anh owner đưa (2026-11-14).** Giữ nhịp, hình ảnh và cách mở cảnh; sửa các chỗ không khớp nguồn hoặc phán xét một bên (PB-1, PB-16, PB-18, D-091):
 - Tên Việt Nam giữ dấu (Hòn Gai, Hòn Mê, Điện Biên Phủ, Sông Gianh, Nguyễn Xuân Bột, Đỗ Xuân Cát, Võ Nguyên Giáp): PB-12 đòi dấu đầy đủ; bản đưa bỏ dấu.

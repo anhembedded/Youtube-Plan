@@ -2,7 +2,7 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.9 (2026-11-15): viết lại các câu sai theo [Fix-List](../Fix-List_cho-sua-van.md), giữ lớp gợi hình, không cắt (mục 8) · 0.8 (2026-11-15): 13 chỗ sửa owner duyệt |
+| Version | 0.10 (2026-11-15): áp nhóm 1 của rà soát vòng 2, 15 chỗ sai dữ kiện viết lại (mục 8) · 0.9: viết lại các câu sai theo [Fix-List](../Fix-List_cho-sua-van.md) · 0.8: 13 chỗ sửa owner duyệt |
 | Status | Bản nháp để owner đọc to và duyệt; chưa rà soát bằng phiên riêng; chưa nghe giọng; chưa phát hành |
 | Tests | A25, A26, A28 |
 | Brief | [Pilot-Brief](../Pilot-Brief.md) (bản 0.5); PB-12 (tên và dấu tiếng Việt), PB-20 (điểm nhìn Việt Nam), PB-21 (giọng văn) |
@@ -93,7 +93,7 @@ Trứng chọi đá.
 
 Trên tàu 333, người chỉ huy là trung úy Nguyễn Xuân Bột.
 
-Mười năm trước, ông còn là một người lính bộ binh len qua những chiến hào ở Điện Biên Phủ.
+Mười năm trước, ông còn là một người lính bộ binh ở Điện Biên Phủ.
 
 Giờ đây, chiến trường của ông đã đổi từ núi rừng sang biển cả.
 
@@ -139,7 +139,7 @@ Của những thủy thủ Mỹ tin rằng họ đang bị tấn công giữa m�
 
 Một đêm mà những quyết định được đưa ra sẽ góp phần thay đổi số phận của rất nhiều con người.
 
-Và nhiều năm sau, trong một nghiên cứu do chính Cơ quan An ninh Quốc gia Hoa Kỳ công bố, một nhà sử học của cơ quan này đưa ra một kết luận gây chấn động:
+Và nhiều năm sau, trong một nghiên cứu do chính Cơ quan An ninh Quốc gia Hoa Kỳ công bố, mà cơ quan này nói chỉ phản ánh quan điểm của tác giả, một nhà sử học của cơ quan ấy kết luận rằng:
 
 Cuộc tấn công mà các tàu chiến Mỹ tin rằng mình đang đối mặt đêm hôm đó... chưa từng xảy ra.
 
@@ -149,7 +149,9 @@ Chiều ngày 2 tháng 8.
 
 Theo lời kể của phía Việt Nam, ngoài khơi đảo Hòn Mê, khoảng cách giữa những con tàu phóng lôi và USS Maddox cuối cùng khép lại.
 
-Nhiều thập kỷ sau, Đại tá Nguyễn Xuân Bột kể lại trận đánh ấy. Với ba con tàu nhỏ, nó giống một cuộc lao thẳng vào lưỡi dao.
+Nhìn từ ba con tàu nhỏ, đó là một cú lao thẳng vào lưỡi dao.
+
+Nhiều thập kỷ sau, Đại tá Nguyễn Xuân Bột kể lại trận đánh ấy.
 
 Maddox tăng tốc.
 
@@ -187,7 +189,9 @@ Mọi liên lạc bị cắt đứt.
 
 Một quả ngư lôi trúng đạn.
 
-Ông ra lệnh đẩy nó xuống biển trước khi nó biến cả con tàu thành một quả bom khổng lồ.
+Thứ vũ khí sinh ra để đánh chìm tàu địch, giờ nằm ngay trên tàu mình.
+
+Ông cho ném nó xuống biển.
 
 Chỉ còn lại một cơ hội cuối cùng.
 
@@ -221,9 +225,9 @@ Nhưng ở phía bên kia đại dương, trong hồ sơ của Mỹ, câu chuy�
 
 Trong nghiên cứu cho Cơ quan An ninh Quốc gia Mỹ, nhà sử học Robert Hanyok viết rằng Maddox thấy các tàu trên ra-đa và bắn ba phát cảnh cáo khi chúng áp sát.
 
-Ba phát cảnh cáo ấy không làm các tàu dừng lại.
+Các tàu Việt Nam vẫn tiếp tục áp sát.
 
-Theo cách dựng lại của Hanyok, các tàu Việt Nam đuổi từ phía sau, và chưa bao giờ vào được vị trí bắn đúng nghĩa.
+Theo cách dựng lại của Hanyok, các tàu Việt Nam đuổi theo Maddox từ phía sau mạn phải, ở vị trí bất lợi để phóng ngư lôi, và các đòn đánh của họ không hiệu quả.
 
 Phía Mỹ ghi rằng Maddox kết thúc ngày hôm ấy chỉ với một lỗ đạn súng máy.
 
@@ -235,9 +239,15 @@ Một máy bay Mỹ bị hỏng, hạ cánh an toàn ở Đà Nẵng. Phía Vi�
 
 Một buổi chiều. Hai tường trình.
 
-Điều cả hai phía cùng nhận là có một trận đánh. Còn bao nhiêu thủy thủ Việt Nam đã hy sinh thì mỗi nguồn ghi một khác: báo chí chính thức và nghiên cứu của Mỹ cùng ghi bốn người, còn một cựu chiến binh kể lại nhiều năm sau thì nói là hai.
+Điều cả hai phía cùng nhận là có một trận đánh.
 
-Hai ngày sau, người ta báo về một cuộc tấn công thứ hai, ngoài khơi xa, vào một đêm mà các lời kể của phía Việt Nam về những ngày ấy không hề nhắc tới.
+Còn bao nhiêu thủy thủ Việt Nam đã hy sinh thì không thống nhất.
+
+Báo Nhân Dân năm 2004 ghi bốn người. Hanyok cũng ghi bốn, riêng trên tàu 339.
+
+Một cựu chiến binh, kể lại nhiều năm sau, nói hai.
+
+Hai ngày sau, người ta báo về một cuộc tấn công thứ hai, ngoài khơi xa, vào một đêm mà các lời kể của phía Việt Nam về những ngày ấy không kể diễn biến một trận đánh nào.
 
 ### SC-3 — Đêm 4/8: Ngoài khơi, một đêm không chắc chắn
 
@@ -259,13 +269,15 @@ Trên radar của Maddox, những chấm sáng hiện lên và được theo dõ
 
 Lại thêm những chấm sáng nữa.
 
-Trên Turner Joy, có lúc, một chấm sáng còn lại vài vòng quét sau một loạt đạn rồi biến mất.
+Báo cáo của Maddox ghi những mục tiêu này là xác thực.
 
-Báo cáo đầu tiên của Maddox khẳng định những mục tiêu này là có thật.
+Những mục tiêu xa ấy, radar của Turner Joy không bắt được.
 
-Nhưng trên Turner Joy, người ta không thấy những mục tiêu ấy.
+Về sau, ở cự ly gần hơn, cả hai tàu cùng báo có mục tiêu.
 
-Dưới mặt nước, hệ thống dò âm thanh tiếp tục báo động.
+Theo báo cáo của Turner Joy, có lúc một mục tiêu biến mất khỏi radar, kèm một cột khói đen.
+
+Dưới mặt nước, sonar của Maddox tiếp tục báo động.
 
 Một quả ngư lôi.
 
@@ -411,17 +423,15 @@ Hay hai con người.
 
 Trong những giờ đó, ranh giới giữa hai khả năng mong manh hơn người ta tưởng.
 
-Theo Hanyok, Đô đốc Sharp đọc bản dịch đầu tiên.
+Theo Hanyok, các quan chức chính quyền, nhất là McNamara, nắm lấy bản dịch ấy như bằng chứng trực tiếp.
 
-Ông hài lòng với những gì mình thấy.
+Đô đốc Sharp tin vào nó.
 
-McNamara cũng hài lòng.
-
-Những mảnh ghép dường như cuối cùng đã khớp lại.
+Từ bên ngoài nhìn vào, các mảnh ghép như đã khớp.
 
 Lệnh xuất kích được ban ra.
 
-Lúc ấy, không ai trong số họ biết rằng cuộc tranh cãi về đêm hôm đó sẽ còn kéo dài nhiều thập kỷ.
+Cuộc tranh cãi về đêm hôm đó sẽ còn kéo dài nhiều thập kỷ.
 
 Nhiều năm sau, nhà sử học Robert Hanyok đi đến kết luận rằng cuộc tấn công đêm 4 tháng 8 chưa từng xảy ra.
 
@@ -431,15 +441,15 @@ Nhưng ông cũng viết rằng mình không tìm thấy bản ghi nhớ nào ch
 
 Một bài của VOV năm 2025 thì gọi vụ việc là cái cớ mà Washington dựng lên cho những gì diễn ra sau đó.
 
-Ở phía bên kia của cuộc tranh luận, Louis Giles, một quan chức khác của NSA, không bác bỏ khả năng rằng đêm ấy không hề có cuộc tấn công.
+Trong cuộc tranh luận ấy, Louis Giles, một quan chức khác của NSA, không phản bác kết luận của Hanyok rằng đêm ấy không có cuộc tấn công nào.
 
-Tuy nhiên, ông phản đối ý cho rằng cơ quan của mình đã xử lý sai hoặc làm sai lệch những gì mình biết.
+Ông chỉ cho rằng riêng tình báo tín hiệu thì không đủ để chứng minh điều đó, và phản đối ý cho rằng cơ quan của mình đã xử lý sai hoặc làm sai lệch những gì mình biết.
 
-Theo Giles, những nghi ngờ, những tín hiệu mâu thuẫn và những cảnh báo dè dặt vẫn được chuyển tới Nhà Trắng.
+Theo ông, NSA đã chuyển mọi tình báo tín hiệu có được tới các nơi nhận, và sự không chắc chắn giữa chữ tàu với chữ đồng chí đã đến tay Tổng thống Johnson.
 
-Cho đến hôm nay, cuộc tranh luận ấy vẫn chưa kết thúc.
+Cuộc tranh luận ấy đến nay vẫn chưa có hồi kết rõ ràng.
 
-Nhưng sáng ngày 5 tháng 8 năm 1964, nó không còn nhiều thời gian để tiếp tục.
+Nhưng sáng ngày 5 tháng 8 năm 1964, trong những buồng lái, chưa có chút nào của cuộc tranh luận ấy.
 
 Những phi công Mỹ đang bước lên buồng lái.
 
@@ -455,7 +465,7 @@ Chưa đầy hai mươi bốn giờ sau đêm đầy nghi vấn ngoài Vịnh B�
 
 Theo lời kể của phía Việt Nam, gần giữa trưa, những tốp máy bay Mỹ từ các tàu sân bay ngoài khơi vượt bờ biển Việt Nam.
 
-Mệnh lệnh vừa được ban ra ở Washington giờ đã mang hình hài của động cơ phản lực, bom và rốc-két.
+Mệnh lệnh vừa được ban ra ở Washington giờ đã mang hình hài của những chiếc máy bay, bom và rốc-két.
 
 Theo phía Việt Nam, các đợt không kích trải dài từ Quảng Ninh đến Quảng Bình.
 
@@ -503,13 +513,13 @@ Không phải trong phòng họp.
 
 Mà từ boong một con tàu đang rung lên vì sức ép của vụ nổ.
 
-Lời kể ấy về sau đi vào cả các công trình nghiên cứu lịch sử.
+Lời kể ấy về sau đã đến được với một nhà sử học Mỹ.
 
-Nhà sử học Mỹ Edwin Moïse, người viết một cuốn sách về Vịnh Bắc Bộ, đã sửa lại sách của mình: sau khi đọc chính bài báo ghi lại câu chuyện của Đỗ Xuân Cát, ông nay chấp nhận rằng ngày 5 tháng 8 có tàu phóng lôi ở Quảng Khê.
+Edwin Moïse, người viết một cuốn sách về Vịnh Bắc Bộ, đã đăng đính chính: trước đó ông nghi ngờ báo cáo của Mỹ về tàu phóng lôi ở Quảng Khê; sau khi đọc chính bài báo ghi lại câu chuyện của Đỗ Xuân Cát, ông nhận mình đã sai.
 
 Trên bầu trời hôm đó, phía Mỹ cũng chịu tổn thất.
 
-Bộ Quốc phòng Mỹ báo mất hai máy bay, trong đó phi công, trung úy Everett Alvarez, mất tích trong tác chiến.
+Bộ Quốc phòng Mỹ báo mất hai máy bay; phi công của một chiếc, trung úy Everett Alvarez, mất tích trong tác chiến.
 
 Phía Việt Nam công bố rằng phi công Mỹ đầu tiên đã bị bắt sống và cho rằng còn nhiều máy bay khác bị bắn hạ.
 
@@ -565,17 +575,15 @@ Sau hơn ba mươi năm, chính người từng đứng đầu Bộ Quốc phòn
 
 Nhưng không phải ai cũng thay đổi suy nghĩ.
 
-Theo Louis Giles, Herrick và nhiều thủy thủ Mỹ có mặt trên Maddox và Turner Joy hôm đó vẫn giữ nguyên niềm tin của mình.
+Theo Louis Giles, đến năm 2005, vẫn có những sĩ quan và thủy thủ trên Maddox và Turner Joy quả quyết rằng tàu mình đã bị tấn công.
 
-Với họ, cuộc tấn công là có thật.
+Radar.
 
-Họ tin rằng mình đã nghe thấy nó.
+Sonar.
 
-Cảm thấy nó.
+Những loạt pháo trong đêm.
 
-Sống trong nó.
-
-Và ký ức ấy không thay đổi chỉ vì những tài liệu được giải mật nhiều năm sau.
+Với họ, tất cả đều đã là thật.
 
 Ở Việt Nam, những ngày 2 và 5 tháng 8 được ghi nhớ như chiến thắng đầu tiên của Hải quân Nhân dân Việt Nam trước Hải quân và Không quân Hoa Kỳ.
 
@@ -585,7 +593,7 @@ Với những thủy thủ trên những chiếc tàu phóng lôi nhỏ bé năm
 
 Với các nhà hoạch định chính sách ở Washington, đó là một bước ngoặt mở đường cho sự can dự sâu hơn của nước Mỹ vào Việt Nam.
 
-Với những người lính Mỹ đứng trên boong hai khu trục hạm giữa đêm tối Vịnh Bắc Bộ, đó là một trận chiến mà nhiều người trong số họ nhiều thập kỷ sau vẫn tin rằng mình đã trải qua.
+Với những người lính Mỹ đứng trên boong hai khu trục hạm giữa đêm tối Vịnh Bắc Bộ, đó là một trận chiến mà, theo Giles, đến năm 2005 vẫn có người trong số họ quả quyết là có thật.
 
 Cùng một tuần lễ.
 
@@ -607,7 +615,7 @@ Một phía có điện văn, báo cáo tác chiến và hồ sơ giải mật.
 
 Không ai nhìn thấy toàn bộ bức tranh trong chính khoảnh khắc lịch sử ấy đang diễn ra.
 
-Điều chắc chắn duy nhất là những quyết định được đưa ra trong tuần lễ đó đã tạo nên những hậu quả rất thật.
+Có những điều không còn tranh cãi: những quyết định được đưa ra trong tuần lễ đó đã tạo nên những hậu quả rất thật.
 
 Máy bay đã cất cánh.
 
@@ -639,6 +647,7 @@ Owner: *"bạn sửa đi, viết lại câu văn đó cho đúng, chứ đừng 
 - **Hanyok, Giles (F-14, F-25):** theo đúng chữ của bản Anh.
 - **Moïse (F-21):** nêu điều ông sửa (có tàu phóng lôi ở Quảng Khê), bỏ "chuẩn mực".
 - **Cần nguồn thêm, đã viết tạm an toàn:** câu về niên biểu Lầu Năm Góc (V11) viết lại thành "ba phát cảnh cáo ấy không làm các tàu dừng lại" (đúng với Hanyok: các tàu vẫn đuổi theo); chữ "cố tình" của Giles (V27) đã bỏ cho tới khi đọc bản gốc.
+**Vòng 2 (2026-11-15), nhóm 1 của [Review-vong-2_2026-11-15.md](../Review-vong-2_2026-11-15.md):** owner nói *"Áp nhóm 1"*; 15 chỗ sai dữ kiện đã được viết lại, không xóa: câu mở có vế NSA nói đó là quan điểm của tác giả; Giles không phản bác kết luận của Hanyok; radar Maddox và Turner Joy tách theo tầm xa và cự ly gần; "không kể diễn biến một trận đánh nào"; thương vong tách theo từng nguồn; Herrick và thủy thủ gắn với Giles và năm 2005; ngư lôi bị ném xuống biển không kèm lý do; "lưỡi dao" tách khỏi lời ông Bột; Sharp, McNamara không còn "hài lòng"; dòng 442 nối với buồng lái; Moïse đăng đính chính; "những chiếc máy bay"; "Có những điều không còn tranh cãi". Câu "Các tàu Việt Nam vẫn tiếp tục áp sát" thay cho "ba phát cảnh cáo ấy không làm các tàu dừng lại" (niên biểu 3/8 chưa kiểm được). Chi tiết "vài vòng quét" đã bỏ vì chưa có nguồn đã lưu, thay bằng "một mục tiêu biến mất khỏi radar, kèm một cột khói đen" (SRC-389).
 **Chưa đổi (không sai nguồn, owner giữ):** các dòng gợi hình (sóng đen đặc, nước tung trắng boong, "Tiếng báo động dồn dập", radar "xanh nhạt", câu châm ngôn cuối); chữ số trong lời đọc (đổi sang chữ khi thu giọng); dấu nháy thẳng.
 
 ## 9. Kết quả máy kiểm

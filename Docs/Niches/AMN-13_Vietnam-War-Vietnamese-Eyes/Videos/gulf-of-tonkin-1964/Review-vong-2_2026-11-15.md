@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Version | 0.1 (2026-11-15) |
-| Status | Kết quả của hai phiên rà soát độc lập, chỉ đọc; **chưa sửa gì trong kịch bản** |
+| Status | Kết quả của hai phiên rà soát độc lập, chỉ đọc. **Nhóm 1 (mục 2) đã áp** vào bản Việt 0.10 và bản Anh 1.3 (owner: "Áp nhóm 1", 2026-11-15); nhóm 2 đến 4 chưa áp |
 | Đối tượng | [vi/S2_script_vi.md](vi/S2_script_vi.md) 0.9, [S1_gulf-of-tonkin-script.md](S1_gulf-of-tonkin-script.md) 1.2 |
 | Quy tắc | Câu sai thì viết lại cho đúng, không xóa; giữ lớp gợi hình (owner, 2026-11-15) |
 | Trước đó | [Review-2026-11-15.md](Review-2026-11-15.md) (vòng 1), [Fix-List_cho-sua-van.md](Fix-List_cho-sua-van.md) |
