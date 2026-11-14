@@ -1,0 +1,127 @@
+jQuery(window).resize(function() {
+    // Browser will trigger a resize on scroll on the phone.
+    // Check to see if the size REALLY changed.
+    let widthChanged = windowWidth !== jQuery(window).width();
+    windowWidth = jQuery(window).width();
+    if (widthChanged) {
+        checkViewportWidthForLeftNav();
+    }
+ });
+
+ function checkViewportWidthForLeftNav() {
+    let leftNavWrapper = jQuery('#lnavWrapper');
+    leftNavWrapper.removeClass('collapse');
+    leftNavWrapper.attr('style', '');
+	if (window.matchMedia("(max-width: 767px)").matches) {
+        leftNavWrapper.addClass('collapse');
+    }
+}
+
+jQuery(document).ready(function() {
+    windowWidth = jQuery(window).width();
+    checkViewportWidthForLeftNav();
+    let selectedNode = jQuery('#leftnavContainer li.expanded');
+    selectedNode.find('i').first().removeClass('fa-plus')
+    selectedNode.find('i').first().addClass('fa-minus');
+    
+    jQuery("div#leftnavContainer").on("click", "ul li i", function(e) {
+
+        //get parent li element
+        var parentLiElement = jQuery(this).parent();
+        
+        //if parent li contains expanded class then close that li (have to remove expanded class & toggle display property)
+        if (parentLiElement.hasClass("expanded")) jQuery(this).siblings("ul").slideToggle("fast", function() {
+            parentLiElement.removeClass("expanded");
+            parentLiElement.find('i').first().removeClass('fa-minus');
+            parentLiElement.find('i').first().addClass('fa-plus');
+            jQuery("> li.expanded > ul", this).hide();
+            jQuery(this).children("li.expanded").removeClass("expanded");
+            collapse("> li.expanded > ul");
+            resizeLeftNav();
+        }); if (parentLiElement.hasClass("expanded")) return; //pray for closures
+        
+        //close any expanded sibling elements or children (have to remove expanded class & toggle display property)
+        parentLiElement.siblings(".expanded").children("ul").slideToggle("fast", function() {
+            jQuery(this).parent().removeClass("expanded");
+            jQuery("> li.expanded > ul", this).hide();
+            jQuery(this).children("li.expanded").removeClass("expanded");
+            jQuery(this).parent().find('i').first().removeClass('fa-minus');
+            jQuery(this).parent().find('i').first().addClass('fa-plus');
+            resizeLeftNav();
+        });
+        
+        //expand selected list
+        jQuery(this).siblings("ul").slideToggle("fast", function() {
+            let $parent = jQuery(this).parent();
+            $parent.find('i').first().removeClass('fa-plus');
+            $parent.find('i').first().addClass('fa-minus');
+            $parent.addClass("expanded");
+            collapse('#leftnavContainer ul');
+            expand();
+            resizeLeftNav();
+        });
+    });
+    
+    function collapse() {
+        let $elements = jQuery('#leftContainer li:not(.expanded)>i');
+        $elements.removeClass('fa-minus fa-plus');
+        $elements.addClass('fa-plus');
+        let $assistiveSpans = $('#leftContainer li:not(.expanded)>span');
+        $assistiveSpans.each(function(index) {
+            let $this = $(this);
+            let navigationTitle = $this.next().text();
+            let assistiveText = 'Expand navigation for ' + navigationTitle;
+            $this.text(assistiveText);
+        });
+    }
+
+    function expand() {
+        let $icons = jQuery('#leftContainer li.expanded>i');
+        let $assistiveSpans = $('#leftContainer li.expanded>span');
+        $assistiveSpans.each(function(index) {
+            let $this = $(this);
+            let navigationTitle = $this.next().text();
+            let assistiveText = 'Collapse navigation for ' + navigationTitle;
+            $this.text(assistiveText);
+        });
+        $icons.removeClass('fa-minus fa-plus');
+        $icons.addClass('fa-minus');
+    }
+
+    function setNavigationIcons() {
+        collapse();
+        expand();
+    }
+
+    setNavigationIcons();
+
+}); 
+
+function resizeLeftNav() {
+  $(window).on("load", function () {
+    let $leftNavWrapper = jQuery("#lnavWrapper");
+    let $main = jQuery("#main");
+    $leftNavWrapper.css("height", "");
+    $main.css("height", "");
+    if (window.matchMedia("(min-width: 768px)").matches) {
+      let leftNavWrapperHeight = $leftNavWrapper.height();
+      let mainHeight = $main.height();
+      let newLeftNavHeight = Math.max(leftNavWrapperHeight, mainHeight);
+      if (newLeftNavHeight > mainHeight) {
+        $main.height(newLeftNavHeight);
+      } else {
+        $main.height(mainHeight);
+      }
+
+      $leftNavWrapper.height(newLeftNavHeight);
+    }
+  });
+}
+
+
+function iconKeyup(event) {
+    let key = event.which;
+    if (key === 13) {
+        $(event.currentTarget).click();
+    }
+}

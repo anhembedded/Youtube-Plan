@@ -1,0 +1,26 @@
+jQuery(window).load(function() {
+    var notificationCookie = jQuery.cookie("notificationBanner");
+
+    if(!notificationCookie) {
+        jQuery('.noticeWrapper').show();
+    }
+});
+
+jQuery(document).ready(function() {
+    jQuery('.close').keydown(function(e) {
+        let $this = jQuery(this);
+        if (e.which === 13) {
+            hideNoticeWrapper();
+        }
+    });
+    
+    jQuery('.close').click(function() {
+        hideNoticeWrapper();
+    });
+    
+    function hideNoticeWrapper() {
+        jQuery('.noticeWrapper').hide();
+        jQuery.cookie("notificationBanner", 1, {path: '/'});
+    }
+    });
+

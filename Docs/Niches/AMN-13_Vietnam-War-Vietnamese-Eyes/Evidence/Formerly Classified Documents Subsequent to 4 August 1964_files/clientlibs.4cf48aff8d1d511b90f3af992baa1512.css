@@ -1,0 +1,37 @@
+.locationsContainer {
+	display: block;
+    margin: 0 0 15px 0;
+    color: #272B2F;
+}
+
+.locationsContainer .title {
+    font-family: 'roboto slab';
+    font-size: 15px;
+    font-weight: 700;
+    margin: 0 0 10px 0;
+}
+
+.locationsContainer .type {
+    font-size: 13px;
+    line-height: 19px;	
+    font-family: 'open sans';
+}
+
+
+.locationsContainer .links a {
+    color: #A94E2E;
+    font-weight: normal;
+    float:none;
+}
+
+.locationsContainer ul {
+    list-style-type: none;
+    padding-left: 0px;
+    margin: 0;
+}
+
+.locationsContainer ul li {
+    padding-left: 5px;
+    color: blue;
+}
+

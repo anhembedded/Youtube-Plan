@@ -1,0 +1,101 @@
+/*
+Creation Details
+Terry Creamer
+iShore WCM Team
+ePub Phase 1
+July, 2014
+*/
+
+var annotationPopupContent;
+
+jQuery(document).ready(function() {
+
+//initially hide annotation-popup div
+    jQuery(".annotation-popup").hide();
+    
+    //epub script automatically adds anchor tag hrefs linked to the footnotes at the bottom of the document
+    //Those are removed
+    jQuery("a.markup.ep_FootNote").removeAttr("href");
+    jQuery('a.markup.ep_FootNoteAnchor').attr('href', 'javascript:void(0);');
+    
+    //annotation logic matches the footnote number with the corresponding footnote div which contains the content to display in the annotation popup
+    //if they match populate the content within the annotation popup div and unhide the annotation popup div
+    jQuery("a.markup.ep_FootNoteAnchor").click(annotationClickHandler);
+
+    //logic to hide the annotation popup after its displayed
+    jQuery("a.annotation-popup-close").click(hideAnnotation);
+});
+
+function annotationClickHandler() {   
+        
+    //set clicked anchor- fix for click out handler later
+    if (!!!annotationClickHandler.clickedAnchor) annotationClickHandler.clickedAnchor = this;
+    else if (annotationClickHandler.clickedAnchor === this) return false;
+        
+    //what is the number of this footnote
+    var thisFootnoteIndex = jQuery(this).attr("ep-footnote-index");
+    var footnoteCSSid = "#ep-footnote-index-";
+    
+    //check the footnote div at the bottom of the document for the footnote index attribute
+    //if the footnote number and the footnote index match display the div
+    var correspondingFootnoteCheck = jQuery(footnoteCSSid + thisFootnoteIndex).attr("ep-footnote-index");
+    
+    if (correspondingFootnoteCheck == thisFootnoteIndex) {
+    
+        //get the footnote content from the footnote at the bottom of the document
+        correspondingFootnoteID = footnoteCSSid + thisFootnoteIndex;
+        var footnoteContent = jQuery(correspondingFootnoteID).html();
+        
+        //in case existing footnote div is already displaying
+        jQuery(".annotation-popup").hide();
+         
+        //populate the annotation popup div with the content from the footnote at the bottom of the document
+        annotationPopupContent = footnoteContent;
+        jQuery(".annotation-popup-content").html(annotationPopupContent);
+        
+        //remove the styles which come with the html content from the footnote at the bottom of the document
+        //MsoNormal ep footNote purposefully commented out but left just in case different styles are requested
+        jQuery(".annotation-popup-content .ep_footnoteContainerLabel").removeAttr("style");
+        //jQuery(".annotation-popup-content .MsoNormal.ep_footNote").removeAttr("style");
+
+        //display the annotation popup
+        positionAnnotation(jQuery(this));
+        jQuery(".annotation-popup").show(1000);
+        
+        // move the div to the center of the visible page
+
+        
+        //set click out handler to hide annotation pop up if user clicks outside of it
+        jQuery(document).on("mousedown tap", function (e) {   
+            if (annotationClickHandler.clickedAnchor === e.target) return false;
+            if (!jQuery(".annotation-popup").is(e.target) && jQuery(".annotation-popup").has(e.target).length === 0) {
+                //hide annotation & unset click out handler
+                hideAnnotation();
+                jQuery(this).off("mousedown");
+            }
+        });
+        
+    }
+    
+}
+
+function hideAnnotation() {
+    jQuery(".annotation-popup").hide();
+    annotationClickHandler.clickedAnchor = null;
+}
+
+function positionAnnotation(footNote) {
+    let annotation = jQuery(".annotation-popup");
+    annotation.css("position","fixed");
+    annotation.css('left', $('.parsys.body').offset().left);
+    annotation.css("top", 0);
+    annotation.show();
+    let annotationHeight = annotation.height();
+    if(window.matchMedia("(min-width: 768px)").matches) {
+        annotation.width(jQuery('.parsys.body').width());
+    } else {
+        annotation.outerWidth(jQuery('.parsys.body').width());
+    }
+    annotation.hide();
+    annotation.css("top", jQuery(window).height() - annotationHeight);
+}

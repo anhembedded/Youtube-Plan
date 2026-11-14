@@ -1,0 +1,427 @@
+/* For autocompelete UI */
+.DnnModule-SharedMediaDashboard .ui-autocomplete {
+    z-index: 100;
+}
+
+.smdOverlay {
+    background: #000000;
+    display: none;
+    height: 100%;
+    left: 0;
+    position: absolute;
+    top: 0;
+    width: 100%;
+    z-index: 3;
+    -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=60)";
+    -moz-opacity: 0.6;
+    -khtml-opacity: 0.6;
+    opacity: 0.6;
+}
+
+.smdFormRow {
+    padding: 5px 0 5px 200px;
+    z-index: 2;
+    clear: both;
+}
+
+    .smdFormRow > label {
+        display: inline-block;
+        font-weight: bold;
+        margin-left: -200px;
+        text-align: right;
+        vertical-align: middle;
+        width: 200px;
+    }
+
+    .smdFormRow label.longer {
+        display: inline-block;
+        font-weight: bold;
+        margin-left: -200px;
+        text-align: right;
+        vertical-align: middle;
+        width: 250px;
+    }
+
+.smdEditContainer .smdFormRow > label {
+    vertical-align: top;
+}
+
+.smdFormRow > input[type="text"] {
+    border: 2px solid #CCCCCC;
+    margin: 0;
+    padding: 5px;
+    width: 220px;
+}
+
+.smdFormRow > select {
+    border: 2px solid #CCCCCC;
+    margin: 0;
+    padding: 5px;
+    width: 220px;
+}
+
+.smdManageCollectionsContainer select {
+    background-color: transparent;
+}
+
+.smdFormRow > textarea {
+    border: 2px solid #CCCCCC;
+    height: 130px;
+    margin: 0;
+    padding: 5px;
+    width: 94%;
+}
+
+.smdFormRow .checkBoxList, .smdFormRow .linkList {
+    background: #FFFFFF;
+    border: 2px solid #CCCCCC;
+    font-size: 12px;
+    margin: -24px 0 0 4px;
+    max-height: 112px;
+    min-height: 29px;
+    overflow: auto;
+    padding: 3px;
+    width: 300px;
+}
+
+    .smdFormRow .checkBoxList label {
+        font-weight: normal;
+        margin: 0;
+        padding-bottom: 2px;
+    }
+
+    .smdFormRow .checkBoxList input {
+        margin: 0 4px 0 0;
+        vertical-align: middle;
+    }
+
+    .smdFormRow .linkList .linkContainer {
+        margin-top: 3px;
+        position: relative;
+    }
+
+    .smdFormRow .linkList > div:first-child {
+        margin-top: 0;
+    }
+
+    .smdFormRow .linkList .smdFormRowSecondaryAction {
+        margin-left: 0;
+    }
+
+    .smdFormRow .linkList .moveLinkDown, .smdFormRow .linkList .moveLinkUp {
+        text-decoration: none;
+    }
+
+    .smdFormRow .linkList .moveLinkDown {
+        margin-left: 3px;
+    }
+
+    .smdFormRow .linkList .link {
+        margin-left: 10px;
+    }
+
+    .smdFormRow .linkList .removeLink {
+        position: absolute;
+        right: 0;
+        text-decoration: none;
+    }
+
+    .smdFormRow .linkList .editLink {
+        right: 32px;
+        position: absolute;
+    }
+
+.smdHelpIcon {
+    background: #000000;
+    border-radius: 8px;
+    color: #FFFFFF;
+    cursor: pointer;
+    display: inline-block;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    font-weight: bold;
+    height: 16px;
+    line-height: 16px;
+    margin-left: 4px;
+    text-align: center;
+    width: 16px;
+    -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=60)";
+    -moz-opacity: 0.6;
+    -khtml-opacity: 0.6;
+    opacity: 0.6;
+}
+
+.smdHelpContainer {
+    background: #666666;
+    border-radius: 6px;
+    color: #FFFFFF;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 8px;
+    position: absolute;
+    width: 300px;
+    z-index: 1000;
+}
+
+.smdSettingsColumns th {
+    text-align: center;
+    vertical-align: middle;
+    cursor: move;
+}
+
+.smdSettingsColumns td {
+    text-align: center;
+    vertical-align: middle;
+    width: 100px;
+}
+
+td.imgtd {
+    min-width: 100px;
+}
+
+img.smdImage {
+    margin: 0 auto;
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.settingsColumns {
+    margin-bottom: 10px;
+}
+
+/**Archive List CSS*/
+.pnlArchiveDisplay {
+    height: 720.8px;
+}
+
+.SharedMediaDashboardArchiveListingYear {
+    list-style-type: none;
+    margin: 0px;
+}
+
+    .SharedMediaDashboardArchiveListingYear a:hover {
+        cursor: pointer;
+    }
+
+.SharedMediaDashboardArchiveListingMonth {
+    display: none;
+}
+
+/*End Archive List CSS*/
+
+/*Bootstrap CSS Replacement*/
+.DnnModule-SharedMediaDashboard .input-group-btn:last-child > .btn,
+.DnnModule-SharedMediaDashboard .input-group-btn:last-child > .btn-group {
+    margin-left: -1px;
+}
+
+    .DnnModule-SharedMediaDashboard .input-group .form-control:last-child,
+    .DnnModule-SharedMediaDashboard .input-group-addon:last-child,
+    .DnnModule-SharedMediaDashboard .input-group-btn:last-child > .btn,
+    .DnnModule-SharedMediaDashboard .input-group-btn:last-child > .btn-group > .btn,
+    .DnnModule-SharedMediaDashboard .input-group-btn:last-child > .dropdown-toggle,
+    .DnnModule-SharedMediaDashboard .input-group-btn:first-child > .btn:not(:first-child),
+    .DnnModule-SharedMediaDashboard .input-group-btn:first-child > .btn-group:not(:first-child) > .btn {
+        border-bottom-left-radius: 0;
+        border-top-left-radius: 0;
+    }
+
+.DnnModule-SharedMediaDashboard .input-group-btn > .btn {
+    position: relative;
+}
+
+.DnnModule-SharedMediaDashboard .btn {
+    display: inline-block;
+    margin-bottom: 0;
+    font-weight: normal;
+    text-align: center;
+    vertical-align: middle;
+    -ms-touch-action: manipulation;
+    touch-action: manipulation;
+    cursor: pointer;
+    background-image: none;
+    border: 1px solid transparent;
+    white-space: nowrap;
+    padding: 6px 12px;
+    font-size: 14px;
+    line-height: 1.42857143;
+    border-radius: 4px;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+}
+
+.DnnModule-SharedMediaDashboard input,
+.DnnModule-SharedMediaDashboard button,
+.DnnModule-SharedMediaDashboard select,
+.DnnModule-SharedMediaDashboard textarea {
+    font-family: inherit;
+    font-size: inherit;
+    line-height: inherit;
+}
+
+    .DnnModule-SharedMediaDashboard button,
+    .DnnModule-SharedMediaDashboard html input[type="button"],
+    .DnnModule-SharedMediaDashboard input[type="reset"],
+    .DnnModule-SharedMediaDashboard input[type="submit"] {
+        -webkit-appearance: button;
+        cursor: pointer;
+    }
+
+.DnnModule-SharedMediaDashboard button,
+.DnnModule-SharedMediaDashboard select {
+    text-transform: none;
+}
+
+.DnnModule-SharedMediaDashboard button {
+    overflow: visible;
+}
+
+.DnnModule-SharedMediaDashboard button,
+.DnnModule-SharedMediaDashboard input,
+.DnnModule-SharedMediaDashboard optgroup,
+.DnnModule-SharedMediaDashboard select,
+.DnnModule-SharedMediaDashboard textarea {
+    color: inherit;
+    font: inherit;
+    margin: 0;
+}
+
+.DnnModule-SharedMediaDashboard .input-group-btn {
+    position: relative;
+    font-size: 0;
+    white-space: nowrap;
+}
+
+.DnnModule-SharedMediaDashboard .input-group-addon,
+.DnnModule-SharedMediaDashboard .input-group-btn {
+    width: 1%;
+    white-space: nowrap;
+    vertical-align: middle;
+}
+
+.DnnModule-SharedMediaDashboard .input-group-addon,
+.DnnModule-SharedMediaDashboard .input-group-btn,
+.DnnModule-SharedMediaDashboard .input-group .form-control {
+    display: table-cell;
+}
+
+.DnnModule-SharedMediaDashboard .input-group .form-control::placeholder {
+    color: #777777; /* Change the color */
+}
+
+    .DnnModule-SharedMediaDashboard .input-group .form-control:first-child,
+    .DnnModule-SharedMediaDashboard .input-group-addon:first-child,
+    .DnnModule-SharedMediaDashboard .input-group-btn:first-child > .btn,
+    .DnnModule-SharedMediaDashboard .input-group-btn:first-child > .btn-group > .btn,
+    .DnnModule-SharedMediaDashboard .input-group-btn:first-child > .dropdown-toggle,
+    .DnnModule-SharedMediaDashboard .input-group-btn:last-child > .btn:not(:last-child):not(.dropdown-toggle),
+    .DnnModule-SharedMediaDashboard .input-group-btn:last-child > .btn-group:not(:last-child) > .btn {
+        border-bottom-right-radius: 0;
+        border-top-right-radius: 0;
+    }
+
+.DnnModule-SharedMediaDashboard .input-group-addon, .input-group-btn, .input-group .form-control {
+    display: table-cell;
+}
+
+.DnnModule-SharedMediaDashboard .input-group .form-control {
+    position: relative;
+    z-index: 2;
+    float: left;
+    width: 100%;
+    margin-bottom: 0;
+}
+
+.DnnModule-SharedMediaDashboard .form-control {
+    display: block;
+    width: 100%;
+    height: 34px;
+    padding: 6px 12px;
+    font-size: 14px;
+    line-height: 1.42857143;
+    color: #555;
+    background-color: #fff;
+    background-image: none;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    -webkit-box-shadow: inset 0 1px 1px rgba(0,0,0,0.075);
+    box-shadow: inset 0 1px 1px rgba(0,0,0,0.075);
+    -webkit-transition: border-color ease-in-out .15s, -webkit-box-shadow ease-in-out .15s;
+    -o-transition: border-color ease-in-out .15s, box-shadow ease-in-out .15s;
+    transition: border-color ease-in-out .15s, box-shadow ease-in-out .15s;
+}
+
+.DnnModule-SharedMediaDashboard input,
+.DnnModule-SharedMediaDashboard button,
+.DnnModule-SharedMediaDashboard select,
+.DnnModule-SharedMediaDashboard textarea {
+    font-family: inherit;
+    font-size: inherit;
+    line-height: inherit;
+}
+
+.DnnModule-SharedMediaDashboard input {
+    line-height: normal;
+}
+
+.DnnModule-SharedMediaDashboard button,
+.DnnModule-SharedMediaDashboard input,
+.DnnModule-SharedMediaDashboard optgroup,
+.DnnModule-SharedMediaDashboard select,
+.DnnModule-SharedMediaDashboard textarea {
+    color: inherit;
+    font: inherit;
+    margin: 0;
+}
+
+.DnnModule-SharedMediaDashboard .input-group {
+    position: relative;
+    display: table;
+    border-collapse: separate;
+}
+
+.DnnModule-SharedMediaDashboard th.column-name-header {
+    width: 150px;
+    text-align: right;
+    padding-right: 15px;
+}
+
+.DnnModule-SharedMediaDashboard input.column-spec-control {
+    width: 80px;
+}
+
+.DnnModule-SharedMediaDashboard select.column-spec-control {
+    width: 80px;
+    height: 24px; /*to match textbox default size*/
+}
+
+.DnnModule-SharedMediaDashboard select.column-spec-control:disabled{
+    background-color: rgb(235, 235, 228);
+}
+
+.DnnModule-SharedMediaDashboard td.cell-overflow-default {
+    white-space: normal;
+}
+
+.DnnModule-SharedMediaDashboard td.cell-overflow-wrap {
+    white-space: normal;
+    word-wrap: break-word; /* Internet Explorer 5.5+ */
+    word-break: break-all;
+}
+
+.DnnModule-SharedMediaDashboard td.cell-overflow-nowrap {
+    white-space: nowrap;
+}
+
+.DnnModule-SharedMediaDashboard td.cell-overflow-ellipses {
+    padding: 0 !important;
+}
+
+.DnnModule-SharedMediaDashboard .cell-overflow-inner {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    margin: 5px;
+}

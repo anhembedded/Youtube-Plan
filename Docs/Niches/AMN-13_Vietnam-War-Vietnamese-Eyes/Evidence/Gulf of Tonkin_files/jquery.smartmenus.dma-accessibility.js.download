@@ -1,0 +1,368 @@
+﻿// This file contains accessibility fixes for jquery.smartmenus.js and keyboard events for space, enter, and arrow keys
+
+(function (factory) {
+    if (typeof define === "function" && define.amd) {
+        // AMD
+        define(["jquery", "smartmenus"], factory);
+    } else if (typeof module === "object" && typeof module.exports === "object") {
+        // CommonJS
+        module.exports = factory(require("jquery"));
+    } else {
+        // Global jQuery
+        factory(jQuery);
+    }
+}(function ($) {
+    function getParentItemLink($parent) {
+        return $parent.parent().find('> a:not(.disabled), > :not(ul) a:not(.disabled)').eq(0);
+    }
+    function getFirstItemLink($ul) {
+        // make sure we also allow the link to be nested deeper inside the LI's (e.g. in a heading)
+        return $ul.find('> li > a:not(.disabled), > li > :not(ul) a:not(.disabled)').eq(0);
+    }
+    function getLastItemLink($ul) {
+        return $ul.find('> li > a:not(.disabled), > li > :not(ul) a:not(.disabled)').eq(-1);
+    }
+    function getNextItemLink($li, noLoop) {
+        const $a = $li.nextAll('li').find('> a:not(.disabled), > :not(ul) a:not(.disabled)').eq(0);
+        return noLoop || $a.length ? $a : getFirstItemLink($li.parent());
+    }
+    function getPreviousItemLink($li, level) {
+        const $a = $li.prevAll('li').find('> a:not(.disabled), > :not(ul) a:not(.disabled)').eq(-1);
+        return $a.length ? $a : level > 1 ? getParentItemLink($li.parent().parent()) : getLastItemLink($li.parent());
+    }
+
+    // jQuery's .focus() is unreliable in some versions, so we're going to call the links' native JS focus method
+    $.fn.focusSM = function () {
+        if (this.length && this[0].focus) {
+            this[0].focus();
+        }
+        return this;
+    };
+
+    function getFocusableElements($root) {
+        return $root.find('a[href],[tabindex]:not([tabindex="-1"])')
+            .filter(':visible')
+            .filter(function () {
+                return !this.disabled;
+            });
+    }
+    function focusNextElement($target, $root) {
+        const $focusables = getFocusableElements($root);
+        const idx = $focusables.index($target[0]);
+        if (idx >= 0 && idx < $focusables.length - 1) {
+            $focusables.eq(idx + 1).focusSM();
+            return true;
+        }
+        return false;
+    }
+    function focusPreviousElement($target, $root) {
+        const $focusables = getFocusableElements($root);
+        const idx = $focusables.index($target[0]);
+        if (idx > 0) {
+            $focusables.eq(idx - 1).focusSM();
+            return true;
+        }
+        return false;
+    }
+
+    function isMobileMode($root) {
+        return !window.matchMedia("(min-width: 768px)").matches || $root.parents('.force-mobile').length > 0;
+    }
+
+    function handleLeft(obj, level, $target, $ul, $li, $root) {
+        if (level > 2) {
+            const $parentLink = getParentItemLink($ul);
+            $parentLink.focusSM();
+            const sub = $parentLink.dataSM('sub');
+            if (sub) {
+                obj.menuHide(sub);
+                obj.activatedItems.splice(level - 2, 1);
+            } else {
+                getPreviousItemLink($parentLink, level).focusSM();
+            }
+            return;
+        }
+
+        if (level === 2) {
+            getPreviousItemLink((obj.activatedItems[0]).closest('li'), level).focusSM();
+            obj.menuHideAll();
+            return;
+        }
+
+        getPreviousItemLink($li, level).focusSM();
+    }
+    function handleUp(obj, level, $target, $ul, $li, $root) {
+        // Pressing up on the first level jumps to the last menu item
+        if (level === 1 && !$root.hasClass('sm-vertical')) {
+            if (!obj.activatedItems[0] && $target.dataSM('sub')) {
+                if (obj.opts.showOnClick) {
+                    obj.clickActivated = true;
+                }
+                obj.itemActivate($target);
+                if ($target.dataSM('sub').is(':visible')) {
+                    obj.focusActivated = true;
+                }
+            }
+            if (obj.activatedItems[0] && obj.activatedItems[0].dataSM('sub') && obj.activatedItems[0].dataSM('sub').is(':visible') && !obj.activatedItems[0].dataSM('sub').hasClass('mega-menu')) {
+                getLastItemLink(obj.activatedItems[0].dataSM('sub')).focusSM();
+            }
+
+        }
+        else if (level > 1 || $root.hasClass('sm-vertical')) {
+            const $firstLink = getFirstItemLink($ul);
+            if ($firstLink[0] === $target[0]) {
+                const $parentLink = getParentItemLink($ul);
+                $parentLink.focusSM();
+                const sub = $parentLink.dataSM('sub');
+                if (sub) {
+                    obj.menuHide(sub);
+                    obj.activatedItems.splice(level - 2, 1);
+                }
+                return;
+            }
+            getPreviousItemLink($li, level).focusSM();
+        }
+    }
+
+    function handleRight(obj, level, $target, $ul, $li, $root) {
+        // first level vertical menus
+        if (level === 1 && $root.hasClass('sm-vertical')) {
+            if (!obj.activatedItems[0] && $target.dataSM('sub')) {
+                if (obj.opts.showOnClick) {
+                    obj.clickActivated = true;
+                }
+                obj.itemActivate($target);
+                if ($target.dataSM('sub').is(':visible')) {
+                    obj.focusActivated = true;
+                }
+            }
+            if (obj.activatedItems[0] && obj.activatedItems[0].dataSM('sub') && obj.activatedItems[0].dataSM('sub').is(':visible') && !obj.activatedItems[0].dataSM('sub').hasClass('mega-menu')) {
+                getFirstItemLink(obj.activatedItems[0].dataSM('sub')).focusSM();
+            }
+        }
+        // move to next non-disabled parent item (make sure we cycle so it might be the last item)
+        else if ((level === 1 || obj.activatedItems[level - 1] && (!obj.activatedItems[level - 1].dataSM('sub') || !obj.activatedItems[level - 1].dataSM('sub').is(':visible') || obj.activatedItems[level - 1].dataSM('sub').hasClass('mega-menu'))) && !$root.hasClass('sm-vertical')) {
+            getNextItemLink(($target || obj.activatedItems[0]).closest('li')).focusSM();
+        }
+        // if we are 2 or more levels deep and the target has a submenu then open it
+        else if (level > 1 && $target.dataSM('sub')) {
+            if (obj.opts.showOnClick) {
+                obj.clickActivated = true;
+            }
+            obj.itemActivate($target);
+            if ($target.dataSM('sub').is(':visible')) {
+                obj.focusActivated = true;
+            }
+            getFirstItemLink($target.dataSM('sub')).focusSM();
+        }
+        else if (!$target.dataSM('sub')) {
+            getNextItemLink((obj.activatedItems[0] || $target).closest('li')).focusSM();
+            obj.menuHideAll();
+        }
+    }
+    function handleDown(obj, level, $target, $ul, $li, $root) {
+        if (level === 1 && !$root.hasClass('sm-vertical') && !obj.opts.bottomToTopSubMenus) {
+            obj.menuHideAll();
+            if (!obj.activatedItems[0] && $target.dataSM('sub')) {
+                if (obj.opts.showOnClick) {
+                    obj.clickActivated = true;
+                }
+                obj.itemActivate($target);
+                if ($target.dataSM('sub').is(':visible')) {
+                    obj.focusActivated = true;
+                }
+            }
+            if (obj.activatedItems[0] && obj.activatedItems[0].dataSM('sub') && obj.activatedItems[0].dataSM('sub').is(':visible') && !obj.activatedItems[0].dataSM('sub').hasClass('mega-menu')) {
+                getFirstItemLink($target.dataSM('sub')).focusSM();
+            }
+        } else if (level > 1 || $root.hasClass('sm-vertical')) {
+            getNextItemLink($li).focusSM();
+        }
+    }
+
+    $.extend($.SmartMenus.DMAAccessibility = {}, {
+        docKeyDown: function (e) {
+            var keyCode = e.keyCode;
+            if (!/^(13|32|35|36|37|38|39|40)$/.test(keyCode)) {
+                return;
+            }
+            const $root = $(this);
+            const obj = $root.data('smartmenus');
+            const $target = $(e.target);
+            // exit if this is an A inside a mega drop-down
+            if (!obj || !$target.is('a') || !obj.handleItemEvents($target)) {
+                return;
+            }
+
+            const $li = $target.closest('li');
+            const $ul = $li.parent();
+            const level = $ul.dataSM('level');
+            const isMobile = isMobileMode($root);
+
+            switch (keyCode) {
+                case 13: // Enter
+                    if ($target.is('a') && $target.attr('aria-expanded') === 'true') {
+                        setTimeout($target.click, 100);
+                    }
+                    else if ($target.is('a') && !$target[0].href.startsWith("javascript:void")) {
+                        $target.click();
+                    } else {
+                        e.preventDefault();
+                        return;
+                    }
+                    break;
+                case 32: // Space
+                    e.preventDefault();
+                    if ($target.is('a')) {
+                        var $sub = $target.dataSM('sub');
+                        if ($target.attr('aria-expanded') === 'true' && $sub) {
+                            setTimeout(() => {
+                                obj.menuHide($sub);
+                            }, 100);
+                        } else if ($target.attr('aria-expanded') === 'false' && $sub) {
+                            if (obj.opts.showOnClick) {
+                                obj.clickActivated = true;
+                            }
+                            obj.itemActivate($target);
+                            if ($target.dataSM('sub').is(':visible')) {
+                                obj.focusActivated = true;
+                                getFirstItemLink($sub).focusSM();
+                            }
+                        } else if (!$target[0].href.startsWith("javascript:void")) {
+                            obj.itemActivate($target);
+                        }
+                    }
+                    break;
+                case 35: // End
+                    getLastItemLink($ul).focusSM();
+                    break;
+                case 36: // Home
+                    getFirstItemLink($ul).focusSM();
+                    break;
+                // Arrow Keys
+                case 37: // Left
+                    if (isMobile) {
+                        focusPreviousElement($target, $root);
+                        break;
+                    }
+                    handleLeft(obj, level, $target, $ul, $li, $root);
+                    break;
+                case 38: // Up
+                    if (isMobile) {
+                        focusPreviousElement($target, $root);
+                        break;
+                    }
+                    handleUp(obj, level, $target, $ul, $li, $root);
+                    break;
+                case 39: // Right
+                    if (isMobile) {
+                        focusNextElement($target, $root);
+                        break;
+                    }
+                    handleRight(obj, level, $target, $ul, $li, $root);
+                    break;
+                case 40: // Down
+                    e.preventDefault();
+                    if (isMobile) {
+                        focusNextElement($target, $root);
+                        break;
+                    }
+                    handleDown(obj, level, $target, $ul, $li, $root);
+
+                    break;
+            }
+        }
+    });
+
+    // Adding our keydown event listener this way adds it before smartmenus event listeners (iow ours fires first)
+    const sm = document.querySelectorAll('ul.sm:not([data-sm-skip])');
+    sm.forEach(nav => {
+        nav.addEventListener('keydown', $.SmartMenus.DMAAccessibility.docKeyDown);
+    });
+
+    var _SM_itemEnter = $.SmartMenus.prototype.itemEnter || function () { },
+        _SM_itemLeave = $.SmartMenus.prototype.itemLeave || function () { },
+        _SM_rootOut = $.SmartMenus.prototype.rootOut || function () { },
+        _SM_menuHideSubMenus = $.SmartMenus.prototype.menuHideSubMenus || function () { },
+        _SM_init = $.SmartMenus.prototype.init || function() { };
+
+    $.SmartMenus.prototype.init = function (refresh) {
+        _SM_init.call(this, refresh);
+        // Add role="menu" to all nested ULs (submenus), excluding the root
+        this.$root.find('ul').attr('role', 'menu');
+
+        // This is a fix for bootstrap 3.4.1 interfering with smartmenus keyboard addon
+        $(document).off('keydown.bs.dropdown.data-api', '.dropdown-menu');
+
+        // restore BS keydown handler for dropdowns that are not inside SmartMenus navbars
+        if ($.fn.dropdown && $.fn.dropdown.Constructor) {
+            $(document).on('keydown.bs.dropdown.data-api', '.dropdown-menu:not([id^="sm-"])', $.fn.dropdown.Constructor.prototype.keydown);
+        }
+    };
+
+    // Customized version of the SmartMenus docClick function that will not hide all menus if a disabled link is clicked on.
+    $.SmartMenus.prototype.docClick = function (e) {
+        if (this.$touchScrollingSub) {
+            this.$touchScrollingSub = null;
+            return;
+        }
+
+        if (e.target && e.target.classList.contains('link-disabled')) return;
+
+        if (this.visibleSubMenus.length && !$.contains(this.$root[0], e.target)) {
+            this.menuHideAll();
+            return;
+        }
+        if (!this.isCollapsible() && $(e.target).closest('a').length) {
+            this.menuHideAll();
+        }
+    };
+
+    // Customized version of this SmartMenus function that removes the itemActivation on focus.
+    $.SmartMenus.prototype.itemFocus = function (e) {
+        var $a = $(e.currentTarget);
+        if (!this.handleItemEvents($a)) {
+            return;
+        }
+        this.$root.triggerHandler('focus.smapi', $a[0]);
+    };
+
+    // Customized versions of SmartMenus prototype methods to preserve desktop hover behavior while disabling mouse hover on mobile.
+    $.SmartMenus.prototype.itemEnter = function (e) {
+        var isMobile = isMobileMode(this.$root);
+        if (!isMobile) {
+            return _SM_itemEnter.call(this, e);
+        }
+        var $a = $(e.currentTarget);
+        if (!this.handleItemEvents($a)) {
+            return;
+        }
+        // mobile mode: ignore mouse enter entirely
+    };
+
+    $.SmartMenus.prototype.itemLeave = function (e) {
+        var isMobile = isMobileMode(this.$root);
+        if (!isMobile) {
+            return _SM_itemLeave.call(this, e);
+        }
+        // mobile mode: ignore mouse leave entirely
+    };
+
+    $.SmartMenus.prototype.rootOut = function (e) {
+        var isMobile = isMobileMode(this.$root);
+        if (!isMobile) {
+            return _SM_rootOut.call(this, e);
+        }
+        // mobile mode: do not hide menus on mouse/root out
+    };
+
+    $.SmartMenus.prototype.menuHideSubMenus = function (level) {
+        var isMobile = isMobileMode(this.$root);
+        if (!isMobile) {
+            return _SM_menuHideSubMenus.call(this, level);
+        }
+        // mobile mode: do not auto-hide deeper submenus
+    };
+
+    return $;
+}));

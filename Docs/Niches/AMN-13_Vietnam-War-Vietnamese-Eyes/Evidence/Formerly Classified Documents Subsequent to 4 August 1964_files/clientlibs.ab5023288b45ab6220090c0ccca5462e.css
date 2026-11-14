@@ -1,0 +1,135 @@
+/* Declare fonts */
+@font-face {
+  font-family: 'Open Sans';
+  src: url('../../../../etc/clientlibs/history/fonts/opensans-regular-webfont.eot');
+  src: url('../../../../etc/clientlibs/history/fonts/opensans-regular-webfont.eot?#iefix') format('embedded-opentype'), url('../../../../etc/clientlibs/history/fonts/opensans-regular-webfont.woff') format('woff'), url('../../../../etc/clientlibs/history/fonts/opensans-regular-webfont.ttf') format('truetype'), url('../../../../etc/clientlibs/history/fonts/opensans-regular-webfont.svg#open_sansregular') format('svg');
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Open Sans';
+  src: url('../../../../etc/clientlibs/history/fonts/opensans-bold-webfont.eot');
+  src: url('../../../../etc/clientlibs/history/fonts/opensans-bold-webfont.eot?#iefix') format('embedded-opentype'), url('../../../../etc/clientlibs/history/fonts/opensans-bold-webfont.woff') format('woff'), url('../../../../etc/clientlibs/history/fonts/opensans-bold-webfont.ttf') format('truetype'), url('../../../../etc/clientlibs/history/fonts/opensans-bold-webfont.svg#open_sansbold') format('svg');
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Roboto Slab';
+  src: url('../../../../etc/clientlibs/history/fonts/robotoslab-regular-webfont.eot');
+  src: url('../../../../etc/clientlibs/history/fonts/robotoslab-regular-webfont.eot?#iefix') format('embedded-opentype'), url('../../../../etc/clientlibs/history/fonts/robotoslab-regular-webfont.woff') format('woff'), url('../../../../etc/clientlibs/history/fonts/robotoslab-regular-webfont.ttf') format('truetype'), url('../../../../etc/clientlibs/history/fonts/robotoslab-regular-webfont.svg#roboto_slabregular') format('svg');
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Roboto Slab';
+  src: url('../../../../etc/clientlibs/history/fonts/robotoslab-bold-webfont.eot');
+  src: url('../../../../etc/clientlibs/history/fonts/robotoslab-bold-webfont.eot?#iefix') format('embedded-opentype'), url('../../../../etc/clientlibs/history/fonts/robotoslab-bold-webfont.woff') format('woff'), url('../../../../etc/clientlibs/history/fonts/robotoslab-bold-webfont.ttf') format('truetype'), url('../../../../etc/clientlibs/history/fonts/robotoslab-bold-webfont.svg#roboto_slabbold') format('svg');
+  font-weight: 700;
+  font-style: normal;
+}
+.no-padding {
+  padding: 0;
+}
+.lnavWrapper {
+  background-color: #f0f0f0;
+}
+div#leftnavContainer {
+  margin-bottom: 15px;
+}
+.navigationAnchor {
+  font-family: 'Roberto-Slab';
+  width: 85%;
+}
+/* Global Styles */
+div#leftnavContainer ul {
+  padding: 0;
+  list-style: none;
+  margin: 0;
+}
+div#leftnavContainer ul li {
+  padding: 4px 0;
+  border-top: 1px solid #364659;
+  margin: 0;
+}
+div#leftnavContainer ul li.expanded {
+  padding-bottom: 0px;
+}
+div#leftnavContainer ul li.isCurrent.last-child:not(.expanded) {
+  padding-bottom: 4px;
+}
+div#leftnavContainer ul li a {
+  color: #364659;
+  cursor: auto;
+  display: inline;
+  font-family: 'Roberto Slab';
+  font-size: 14px;
+  font-weight: 500;
+  padding: 0;
+}
+div#leftnavContainer > ul:first-of-type > li:first-of-type {
+  border-top: none;
+}
+div#leftnavContainer ul > li > ul > li {
+  border-top: none;
+}
+div#leftnavContainer ul li i {
+  display: block;
+  margin-top: 14px;
+  float: right;
+  clear: left;
+  zoom: 1;
+}
+div#leftnavContainer ul li i:hover {
+  cursor: pointer;
+}
+/*
+div#leftnavContainer ul li a + span {
+    margin-left: -6px;
+}
+*/
+div#leftnavContainer ul ul {
+  margin-top: 5px;
+}
+div#leftnavContainer > ul li.isCurrent > a {
+  font-family: 'Roberto Slab';
+  color: #364659;
+  font-weight: 600;
+}
+div#leftnavContainer > ul li.isCurrent > a:hover {
+  text-decoration: none;
+}
+/* First Level (Parent) Styles Only */
+div#leftnavContainer > ul > li {
+  overflow: hidden;
+}
+div#leftnavContainer > ul > li.last-child {
+  border-bottom: 1px solid #364659;
+}
+/* Second Level (Siblings) Styles Only */
+div#leftnavContainer > ul > li > ul {
+  /*padding: 0 0 0 15px;*/
+  padding: 0 0 0 0;
+  display: none;
+}
+div#leftnavContainer > ul > li > ul > li > a {
+  color: #A04726;
+  border-top: 1px solid #364659;
+  padding: 4px 0;
+  width: 85%;
+  display: block;
+}
+/* Third Level (Children) Styles Only */
+div#leftnavContainer > ul > li > ul > li > ul {
+  padding: 0 0 0 15px;
+  display: none;
+}
+div#leftnavContainer > ul > li > ul > li > ul > li > a {
+  color: #1B7598;
+  width: 85%;
+  display: block;
+}
+/* Selected Elements Styles */
+div#leftnavContainer > ul > li.expanded > ul,
+div#leftnavContainer > ul > li.expanded > ul > li.expanded > ul {
+  display: block;
+}
