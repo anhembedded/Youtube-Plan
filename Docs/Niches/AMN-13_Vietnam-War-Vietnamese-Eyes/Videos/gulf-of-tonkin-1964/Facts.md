@@ -40,11 +40,11 @@ Mức theo D-091. **Hồ sơ:** một tài liệu hay nghiên cứu có thể ki
 | ID | Dữ kiện | Nguồn | Mức | Trạng thái |
 | :--- | :--- | :--- | :--- | :--- |
 | F-17 | Mỹ thực hiện Pierce Arrow ngày 5/8: lệnh đến CINCPAC 0000Z, máy bay Ticonderoga cất cánh 1030G (0330Z), đến đầu giờ chiều đánh nhiều mục tiêu gồm hầu hết cơ sở hải quân của phía Bắc Việt; bài Hanyok không nêu số máy bay hay tổn thất | SRC-373 giữa tr. 25 và 26 | Hồ sơ | Đủ về việc có và giờ; quy mô chờ |
-| F-18 | Quy mô phía Mỹ: khoảng 64 phi vụ, hai máy bay Mỹ mất (một phi công chết, một bị bắt) | SRC-378 | Nguồn thứ cấp | Chờ: cần hồ sơ Hải quân hoặc nghiên cứu (SRC-377) |
+| F-18 | Quy mô phía Mỹ ngày 5/8 (Pierce Arrow), theo Bộ Quốc phòng Mỹ: 64 phi vụ từ Ticonderoga và Constellation đánh năm mục tiêu (bốn căn cứ tàu tuần tra: Hòn Gai, Lộc Chao, Phúc Lợi, Quảng Khê; kho dầu Vinh); kho dầu bị phá 90%; trong khoảng 30 tàu thấy được, ước tính 25 bị phá hủy hoặc hỏng; hai máy bay mất (một A-4, phi công Alvarez mất tích; một A-1, rơi xuống biển) và hai bị hỏng; McNamara xác nhận 64 phi vụ năm 1968; bản tóm tắt NHHC nói khoảng 30 tàu bị hỏng hoặc chìm; nguồn thứ cấp ghi một phi công chết (chưa kiểm) | SRC-386; SRC-387; SRC-385; SRC-378 | Lời công bố của Mỹ; tóm tắt | Đủ như số liệu Mỹ ước tính (nêu "US officials said"); số tàu lệch 25 hay 30; số phi công chết: Chờ; không dùng số trong lời dẫn |
 | F-19 | Quy mô phía Việt: khoảng 40 máy bay, hơn 100 lượt, từ Quảng Ninh đến Quảng Bình; tuyên bố 8 máy bay Mỹ bị bắn rơi | SRC-366, 367, 368, 369 | Lời kể | Lệch với F-18 (8 so với 2): nêu cả hai |
 | F-20 | Lời kể ở cảng Sông Gianh: khoảng 10 máy bay tấn công trưa 5/8, ba tàu phóng lôi mới do Liên Xô viện trợ ở đó từ đầu 1964 | SRC-370 | Lời kể (sau 62 năm) | Đủ như lời kể; không dùng như hồ sơ |
 | F-21 | Moïse (đính chính 10/8/2026): tàu bị trúng ngày 5/8 phần lớn là Swatow; ông nay chấp nhận có tàu phóng lôi ở Quảng Khê, dựa trên SRC-370 | SRC-371 | Diễn giải của nhà nghiên cứu | Đủ như diễn giải; toàn văn sách chưa đọc |
-| F-22 | Quốc hội Mỹ thông qua Nghị quyết Vịnh Bắc Bộ ngày 7/8/1964 (Public Law 88-408); chỉ hai Thượng nghị sĩ (Morse, Gruening) phản đối | SRC-376 | Hồ sơ | Đủ về ngày và hai phiếu chống ở Thượng viện; **số phiếu từng viện: Chờ** (phiếu bỏ phiếu RG 46) |
+| F-22 | Quốc hội Mỹ thông qua Nghị quyết Vịnh Bắc Bộ ngày 7/8/1964 (Public Law 88-408; Tổng thống ký 10/8): Hạ viện 416 thuận, 0 chống (1 có mặt, 14 vắng); Thượng viện 88 thuận, 2 chống (Morse, Gruening) | SRC-388; SRC-376 | Hồ sơ | Đủ |
 
 ## 5. Hồ sơ NSA và Hải quân đọc ngày 2026-11-14
 
@@ -58,4 +58,4 @@ Mức theo D-091. **Hồ sơ:** một tài liệu hay nghiên cứu có thể ki
 | F-30 | Thư Johnson gửi Khrushchev 7/8/1964 gọi vụ thứ hai là cố ý, có bằng chứng đầy đủ và không thể bác bỏ | SRC-380 (FRUS t.1 tr. 648, bản không ký) | Hồ sơ gốc | Đủ như lời của Johnson, đặt cạnh F-27, F-28; không dùng như sự thật về ngày 4/8 |
 
 ## 6. Điều chưa đưa vào kịch bản
-Mọi dòng "Chờ" và "Lệch" chưa chốt; vị trí Maddox (F-01); múi giờ (F-03); tên thuyền trưởng (F-06); hai chữ trích của tướng Giáp (F-15); số liệu 5/8 (F-18, F-19); số phiếu (F-22). Cần đọc: hồ sơ Hải quân Mỹ về ngày 5/8 (F-18), phiếu bỏ phiếu của Thượng viện và Hạ viện (SRC-377).
+Mọi dòng "Chờ" và "Lệch" chưa chốt; vị trí Maddox (F-01); múi giờ (F-03); tên thuyền trưởng (F-06); hai chữ trích của tướng Giáp (F-15); số liệu 5/8 (F-18 ước tính Mỹ, F-19 lời kể Việt, lệch nhau). Cần đọc: số phi công chết ngày 5/8 và tên phi công thứ hai bị mất (F-18); báo cáo Maddox và Turner Joy ngày 4/8 (đọc hết); không còn mục chờ quan trọng khác về hồ sơ Mỹ (SRC-377).

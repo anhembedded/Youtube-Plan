@@ -120,7 +120,7 @@ Chỉ dùng dữ kiện ở trạng thái Đủ hoặc Lệch của Facts.md; ch
 
 **Dữ kiện:** F-17, F-20, F-21, F-22
 
-**Ghi chú:** Không nêu quy mô không kích hay số máy bay (F-18, F-19 chờ), không nêu số phiếu hai viện (F-22 chờ); số liệu: hai Thượng nghị sĩ.
+**Ghi chú:** Không nêu quy mô không kích hay số máy bay (F-18, F-19 lệch nhau: nêu bằng lời nếu cần), không nêu số phiếu hai viện (F-22 đã chốt: có thể dùng "gần như nhất trí"); số liệu: hai Thượng nghị sĩ.
 
 ### SC-6 — Hai cách nhớ (5:48–6:48, 138 chữ)
 
