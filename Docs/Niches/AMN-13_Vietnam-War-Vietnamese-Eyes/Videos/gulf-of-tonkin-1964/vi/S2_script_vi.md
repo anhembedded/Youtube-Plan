@@ -2,10 +2,10 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.1 (2026-11-14), làm lại từ [S-1 bản 0.5](../S1_gulf-of-tonkin-script.md) (bản tiếng Anh) |
+| Version | 0.2 (2026-11-14), làm lại theo [D-098](../../../../../Decisions/D-098_amn13-cinematic-historical-prose.md) từ [S-1 bản 0.6](../S1_gulf-of-tonkin-script.md): SC-1 đến SC-3 viết lại, SC-4 đến SC-6 tách đoạn; 0.1 làm lại từ S-1 0.5 |
 | Status | Bản nháp để owner đọc to và duyệt; chưa rà soát bằng phiên riêng; chưa nghe giọng; chưa phát hành |
 | Tests | A25, A26, A28 |
-| Brief | [Pilot-Brief](../Pilot-Brief.md) (bản 0.4); PB-12 (tên và dấu tiếng Việt), PB-20 (điểm nhìn Việt Nam) |
+| Brief | [Pilot-Brief](../Pilot-Brief.md) (bản 0.5); PB-12 (tên và dấu tiếng Việt), PB-20 (điểm nhìn Việt Nam), PB-21 (giọng văn) |
 | Next step | Owner đọc to hai bản và duyệt (các lựa chọn ở mục 3a đã chốt: số hiệu tàu đọc từng chữ số, "Ma-đốc", "hy sinh"); rồi rà soát bằng phiên riêng; rồi thu giọng |
 
 ## At a glance
@@ -13,7 +13,7 @@
 | :--- | :--- |
 | Là gì | Bản làm lại bằng tiếng Việt của S-1 (không dịch từng câu): cùng sáu cảnh SC-1 đến SC-6, cùng dữ kiện F-nn, cùng mã hình VA-nn |
 | Người xem | Người Việt Nam; bản tiếng Anh cho khán giả Mỹ vẫn là bản chính (D-048); kênh riêng và nền tảng của bản này do owner quyết |
-| Độ dài | 2.226 âm tiết ≈ 8 phút 15 giây ở 4,5 âm tiết mỗi giây (ước tính của công cụ kiểm, chưa đo giọng); nhiều âm tiết hơn bản Anh khoảng 34% nhưng nói nhanh hơn, nên ngắn hơn bản Anh (khoảng 11 phút); thời lượng chốt sau khi có giọng |
+| Độ dài | 2.269 âm tiết ≈ 8 phút 24 giây ở 4,5 âm tiết mỗi giây (ước tính, chưa đo giọng); ngắn hơn bản Anh vì tiếng Việt nói nhanh hơn về âm tiết; thời lượng chốt sau khi có giọng |
 | Giọng | Owner thu hoặc chọn; chưa chọn công cụ giọng AI (việc owner quyết) |
 
 ## 1. Dữ kiện
@@ -55,49 +55,69 @@ Giọng kể trầm, chậm, trung lập (D-091): không giọng hô hào. Câu 
 
 ### SC-1 — Mở: ba tàu chạy suốt đêm, và một thuyền viên ở Sông Gianh
 
-Sáng ngày hai tháng Tám năm một chín sáu bốn, trên biển ngoài khơi miền Bắc, sóng rất lớn.
+Sáng ngày hai tháng Tám năm một chín sáu bốn.
 
-Ba tàu phóng lôi đã chạy suốt đêm trong sóng gió, từ vùng Hòn Gai hướng tới đảo Hòn Mê. Đó là tàu ba ba ba, ba ba sáu và ba ba chín. Mỗi tàu chỉ có hai quả ngư lôi, một khẩu pháo nhỏ và vài khẩu tiểu liên.
+Ngoài khơi miền Bắc, biển động. Ba con tàu phóng lôi đã chạy suốt đêm trong sóng gió, từ vùng Hòn Gai về phía đảo Hòn Mê. Tàu ba ba ba. Tàu ba ba sáu. Tàu ba ba chín.
 
-Theo lời kể của phía Việt Nam, người chỉ huy là trung úy Nguyễn Xuân Bột, đi trên tàu ba ba ba. Ông từng đi bộ binh, từng chiến đấu ở Điện Biên Phủ. Đối thủ của ông là một tàu khu trục Mỹ, thuộc loại hiện đại nhất của Hải quân Mỹ. Phía Việt Nam gọi đó là trứng chọi với đá.
+Mỗi tàu chỉ có hai quả ngư lôi, một khẩu pháo nhỏ và vài khẩu tiểu liên.
 
-Xa về phía nam, ở cảng Sông Gianh, một đơn vị khác đóng quân từ đầu năm, với ba tàu phóng lôi mới do Liên Xô viện trợ. Trên một chiếc, tàu ba hai sáu, có một thuyền viên tên là Đỗ Xuân Cát. Ngày năm tháng Tám, chúng ta sẽ gặp lại ông.
+Người chỉ huy là trung úy Nguyễn Xuân Bột, đi trên tàu ba ba ba. Mười năm trước, ông còn là lính bộ binh ở Điện Biên Phủ.
 
-Hai đêm sau khi các tàu rời bờ, thủy thủ Mỹ nã hơn ba trăm quả đạn vào bóng tối, nhằm đánh một cuộc tấn công mà, theo chính nhà sử học của Cơ quan An ninh Quốc gia Mỹ, chưa bao giờ có.
+Phía trước họ là Ma-đốc: một khu trục hạm thuộc loại hiện đại nhất của Hải quân Mỹ.
 
-Ở Việt Nam, ngày hai tháng Tám được nhớ như một chiến thắng. Ở Mỹ, tuần lễ ấy trở thành một phần lý do để mở rộng chiến tranh. Đây là câu chuyện của cả hai phía. Và nó bắt đầu từ ba chiếc tàu.
+Một cuộc đối đầu không cân sức, và chính các lời kể của phía Việt Nam cũng nói vậy. Trứng chọi với đá.
+
+Xa về phía nam, ở cảng Sông Gianh, một đơn vị khác đã đóng quân từ đầu năm, với ba tàu phóng lôi mới do Liên Xô viện trợ. Trên một chiếc, tàu ba hai sáu, có một thuyền viên tên là Đỗ Xuân Cát. Ngày năm tháng Tám, chúng ta sẽ gặp lại ông.
+
+Nhưng câu chuyện của ngày hôm ấy không chỉ nằm ở những quả ngư lôi được phóng đi. Nó còn nằm trong ký ức của những người có mặt. Trong những bản báo cáo gửi về Washington. Và trong một đêm, hai ngày sau, khi các tàu Mỹ tin rằng mình đang bị tấn công, dù nhiều năm sau, chính nhà sử học của Cơ quan An ninh Quốc gia Mỹ lại kết luận rằng cuộc tấn công ấy không hề xảy ra.
+
+Ở Việt Nam, ngày hai tháng Tám được nhớ như một chiến thắng. Ở Mỹ, tuần lễ ấy trở thành một phần lý do để mở rộng chiến tranh. Đây là câu chuyện của cả hai phía. Và nó bắt đầu từ ba con tàu nhỏ.
 
 ### SC-2 — Ngày 2/8: trận chiều, theo lời người chỉ huy
 
-Mấy tiếng sau, khu trục hạm Ma-đốc của Mỹ xuất hiện ngoài khơi Hòn Mê. Đây là buổi chiều hôm ấy qua trí nhớ của Đại tá Bột, nhiều thập kỷ sau.
+Mấy giờ sau, Ma-đốc hiện ra ngoài khơi Hòn Mê.
 
-Các tàu xếp thành một hàng dọc. Ma-đốc tăng tốc. Khi hàng tàu áp sát, khu trục hạm nổ pháo lớn, và các tàu đổi đội hình thành hình bậc thang để tránh đạn.
+Đây là buổi chiều ấy qua trí nhớ của Đại tá Bột, nhiều thập kỷ sau.
 
-Tàu ba ba chín phóng ngư lôi đầu tiên. Ngư lôi trượt. Rồi, ông kể, nhiều máy bay Mỹ lao tới, bắn trúng khoang máy của tàu ba ba chín. Hai người hy sinh, con tàu trôi lênh đênh.
+Các tàu xếp thành một hàng dọc. Ma-đốc tăng tốc. Khi khoảng cách thu hẹp, khu trục hạm nổ pháo lớn, và ba con tàu nhỏ đổi đội hình thành hình bậc thang để né đạn.
 
-Tàu ba ba sáu phóng tiếp, cũng trượt. Khi quay ra, tàu bị trúng đạn. Thuyền trưởng hy sinh ngay tại chỗ. Thuyền phó bị thương, vẫn tiếp tục chỉ huy.
+Tàu ba ba chín phóng ngư lôi trước. Ngư lôi trượt. Rồi, ông kể, máy bay Mỹ từ trên cao lao xuống, bắn trúng khoang máy. Hai người hy sinh. Con tàu phải thả trôi.
 
-Trên tàu ba ba ba của ông Bột, cột ăng-ten bị bắn gãy, nên ông không thể báo cáo cho ai. Một trong hai quả ngư lôi bị trúng đạn, ông ra lệnh ném xuống biển. Chỉ còn một quả, ông cho tàu chạy hết tốc lực để vào được mạn bên kia của khu trục hạm. Khẩu pháo nhỏ nổ súng. Đến phút cuối, quả ngư lôi lao đi. Ông nhớ Ma-đốc quay mũi, nhưng đã muộn. Một tiếng nổ. Cả tàu hô lên rằng đã trúng. Lính Mỹ chạy trên boong, các khẩu pháo lớn im bặt. Rồi thêm máy bay tới, bắn rốc-két. Khoảng hai mươi phút sau, theo lời ông, Ma-đốc và máy bay rút đi.
+Tàu ba ba sáu phóng tiếp. Cũng trượt. Lúc quay ra, tàu trúng đạn. Thuyền trưởng hy sinh ngay tại chỗ. Thuyền phó bị thương, vẫn tiếp tục chỉ huy.
 
-Hồ sơ của Mỹ kể cùng buổi chiều ấy khác đi. Trong nghiên cứu cho NSA, nhà sử học Robert Hanyok viết rằng Ma-đốc thấy các tàu bằng ra-đa, và bắn ba phát cảnh cáo khi chúng áp sát. Bản niên biểu của chính Lầu Năm Góc, công bố hôm sau, cũng nhắc ba phát cảnh cáo ấy, và nói chúng không làm các tàu chậm lại. Theo cách dựng lại của Hanyok, các tàu Việt Nam đuổi theo từ phía sau, và chưa bao giờ vào được vị trí bắn đúng nghĩa. Theo phía Mỹ, Ma-đốc kết thúc ngày hôm ấy chỉ với một lỗ đạn súng máy.
+Còn trên tàu ba ba ba của ông Bột, cột ăng-ten bị bắn gãy. Ông không thể báo cáo với ai. Một trong hai quả ngư lôi trúng đạn, ông ra lệnh ném nó xuống biển. Chỉ còn một quả. Ông cho tàu chạy hết tốc lực, vòng sang mạn bên kia của khu trục hạm. Khẩu pháo nhỏ nổ súng. Rồi quả ngư lôi cuối cùng lao đi.
+
+Ông nhớ Ma-đốc quay mũi, nhưng đã muộn. Một tiếng nổ. Cả tàu hô lên rằng đã trúng. Lính Mỹ chạy trên boong. Các khẩu pháo lớn im bặt.
+
+Rồi thêm máy bay tới, bắn rốc-két. Khoảng hai mươi phút sau, theo lời ông, Ma-đốc và máy bay rút đi.
+
+Hồ sơ của Mỹ kể cùng buổi chiều ấy khác hẳn.
+
+Trong nghiên cứu cho NSA, nhà sử học Robert Hanyok viết rằng Ma-đốc thấy các tàu trên ra-đa, và bắn ba phát cảnh cáo khi chúng áp sát. Bản niên biểu của chính Lầu Năm Góc, công bố hôm sau, cũng nhắc ba phát súng ấy, và nói chúng không làm các tàu chậm lại. Theo cách dựng lại của Hanyok, các tàu Việt Nam đuổi từ phía sau, và chưa bao giờ vào được vị trí bắn đúng nghĩa. Theo phía Mỹ, Ma-đốc kết thúc ngày hôm ấy chỉ với một lỗ đạn súng máy.
 
 Cũng theo các hồ sơ ấy, máy bay xuất phát từ tàu sân bay Ticonderoga, và đánh vào các tàu đang rút lui. Chính loạt pháo của Ma-đốc đã làm hỏng ra-đa cảnh giới trên không của tàu, nên phi công phải được dẫn đường bằng vô tuyến. Rốc-két trượt. Đạn pháo trúng. Một tàu nằm im giữa biển, đang cháy. Hai tàu kia thoát về phía bắc. Một máy bay bị hỏng, hạ cánh an toàn ở Đà Nẵng.
 
-Có một điều cả hai phía đều thừa nhận: trận đánh đã xảy ra. Còn bao nhiêu thủy thủ Việt Nam đã hy sinh thì tùy hỏi ai: lời kể của Đại tá, báo chí chính thức và nghiên cứu của Mỹ không khớp nhau.
+Có một điều cả hai phía đều thừa nhận: trận đánh đã xảy ra. Còn bao nhiêu thủy thủ Việt Nam đã hy sinh thì tùy hỏi ai. Lời kể của Đại tá, báo chí chính thức và nghiên cứu của Mỹ không khớp nhau.
 
 Đến tối, trận đầu tiên kết thúc. Với những người trên các con tàu, nó sẽ được nhớ như một chiến thắng. Hai ngày sau, người ta báo về một cuộc tấn công thứ hai, ngoài khơi xa, vào một đêm mà những lời kể của phía Việt Nam về những ngày ấy không hề nhắc tới.
 
 ### SC-3 — Đêm 4/8: ngoài khơi, một đêm không chắc chắn
 
-Đêm ngày bốn tháng Tám. Trên bờ biển Việt Nam, những lời kể về tuần lễ ấy không nhắc tới trận đánh nào vào đêm nay.
+Đêm ngày bốn tháng Tám.
 
-Ngoài vịnh, hai khu trục hạm Mỹ, Ma-đốc và Turner Joy, lại tin khác. Trên ra-đa, những điểm sáng hiện lên vài vòng quét rồi biến mất. Báo cáo của Ma-đốc khăng khăng rằng những mục tiêu đầu tiên là có thật. Turner Joy thì không hề thấy chúng. Thiết bị dò âm dưới nước của Ma-đốc báo hết quả ngư lôi này đến quả khác. Về sau, chính báo cáo của Ma-đốc chỉ coi vài quả đầu là thật, còn lại cho là do tiếng chân vịt của chính các tàu, và do máy bay bay trên đầu. Trên Turner Joy, vài người thấy một vệt ngư lôi lướt qua mạn trái. Hai tàu bắn hơn ba trăm quả đạn, và thủy thủ Turner Joy tin rằng họ đã đánh chìm tàu.
+Trên bờ biển Việt Nam, những lời kể về tuần lễ ấy không nhắc tới trận đánh nào vào đêm nay.
 
-Sau đó, sự không chắc chắn vẫn còn. Đại tá hải quân John Herrick, chỉ huy nhóm tàu ngay trên Ma-đốc, gửi điện về rằng toàn bộ trận đánh để lại nhiều nghi ngờ. Chưa ai nhận diện được một con tàu nào. Phi công bay trên đầu không thấy gì. Ba ngày sau, thủy thủ Turner Joy viết lại lời khai, và các lời khai không khớp nhau. Thuyền trưởng gọi đó là trận đánh bị cho là đã xảy ra. Điều duy nhất ông nói tận mắt thấy là một cột khói đen trên mặt nước sau khi bắn. Ông vẫn tin tàu mình đã bị tấn công.
+Ngoài vịnh, hai khu trục hạm Mỹ, Ma-đốc và Turner Joy, lại tin khác.
+
+Trên ra-đa, những điểm sáng hiện lên vài vòng quét rồi biến mất. Báo cáo của Ma-đốc khăng khăng rằng những mục tiêu đầu tiên là có thật. Turner Joy thì không hề thấy chúng. Thiết bị dò âm dưới nước của Ma-đốc báo hết quả ngư lôi này đến quả khác. Về sau, chính báo cáo của Ma-đốc chỉ coi vài quả đầu là thật, còn lại cho là do tiếng chân vịt của chính các tàu, và do máy bay bay trên đầu. Trên Turner Joy, vài người thấy một vệt ngư lôi lướt qua mạn trái. Hai tàu bắn hơn ba trăm quả đạn vào bóng tối. Thủy thủ Turner Joy tin rằng họ đã đánh chìm tàu.
+
+Sau đó, nghi ngờ vẫn còn.
+
+Đại tá hải quân John Herrick, chỉ huy nhóm tàu ngay trên Ma-đốc, gửi điện về rằng toàn bộ trận đánh để lại nhiều nghi ngờ. Chưa ai nhận diện được một con tàu nào. Phi công bay trên đầu không thấy gì. Ba ngày sau, thủy thủ Turner Joy viết lại lời khai, và các lời khai không khớp nhau. Thuyền trưởng gọi đó là trận đánh bị cho là đã xảy ra. Điều duy nhất ông nói tận mắt thấy là một cột khói đen trên mặt nước sau khi bắn. Ông vẫn tin tàu mình đã bị tấn công.
 
 Một bức điện của Hải quân trong tuần ấy ghi rằng không tàu Mỹ nào bị hư hại trong cả hai trận, ngoài một viên đạn ngày hai tháng Tám. Và không có tấm ảnh nào của đêm bốn tháng Tám.
 
-Trong khi đó ở Washington, một quyết định đang được đưa ra. Đến trưa hôm sau, nó sẽ đến bờ biển Việt Nam.
+Ở Washington, một quyết định đang được đưa ra. Đến trưa hôm sau, nó sẽ đến bờ biển Việt Nam.
 
 ### SC-4 — Một quyết định ở Washington
 
@@ -105,7 +125,9 @@ Trong lúc các tàu Mỹ còn ở ngoài khơi, ở xa, những người nghe l
 
 Ngày hai tháng Tám, các chỉ huy Việt Nam liên lạc vô tuyến liên tục. Còn ngày bốn tháng Tám, theo nghiên cứu của Hanyok, những người nghe không tìm thấy gì đáng tin.
 
-Ở Washington cũng có nghi ngờ. Bộ trưởng Quốc phòng Robert McNamara và Đô đốc Sharp, tư lệnh Thái Bình Dương, bàn đến khả năng chẳng có cuộc tấn công nào cả. Hai ông đồng ý chờ. Rồi một bản tin nữa tới: phía Bắc Việt Nam đã hy sinh những chiếc tàu của mình trong trận đánh. Đó là bản dịch của NSA. Ở một trạm khác, chính những chữ ấy lại được nghe là đồng chí. Đô đốc Sharp đọc bản dịch đầu và hài lòng. McNamara cũng hài lòng. Lệnh xuất kích được ban ra.
+Ở Washington cũng có nghi ngờ. Bộ trưởng Quốc phòng Robert McNamara và Đô đốc Sharp, tư lệnh Thái Bình Dương, bàn đến khả năng chẳng có cuộc tấn công nào cả. Hai ông đồng ý chờ. Rồi một bản tin nữa tới: phía Bắc Việt Nam đã hy sinh những chiếc tàu của mình trong trận đánh. Đó là bản dịch của NSA. Ở một trạm khác, chính những chữ ấy lại được nghe là đồng chí. Đô đốc Sharp đọc bản dịch đầu và hài lòng. McNamara cũng hài lòng.
+
+Lệnh xuất kích được ban ra.
 
 Nhiều năm sau, Hanyok kết luận rằng đêm ấy không có cuộc tấn công nào. Ông viết rằng các nhà phân tích chọn vài bản tin ăn khớp và bỏ phần lớn còn lại. Ông cũng viết rằng ông không tìm thấy bản ghi nhớ nào cho thấy một kế hoạch, và ý cho rằng họ bị chính quyền gây áp lực thì không thể chứng minh. Một bài của VOV năm hai nghìn không trăm hai mươi lăm gọi vụ việc là cái cớ mà phía Mỹ dựng lên cho những gì diễn ra sau đó.
 
@@ -128,6 +150,8 @@ Lời kể ấy cũng đã đi vào hồ sơ lịch sử. Nhà sử học Mỹ E
 Máy bay Mỹ cũng bị mất trong ngày hôm ấy. Bộ Quốc phòng Mỹ báo trung úy Everett Alvarez mất tích. Phía Việt Nam nói nhiều máy bay hơn đã bị bắn rơi, và phi công Mỹ đầu tiên đã bị bắt. Số liệu của hai phía không khớp nhau.
 
 Hai ngày sau, Quốc hội Mỹ thông qua Nghị quyết Vịnh Bắc Bộ. Hai Thượng nghị sĩ bỏ phiếu chống: Wayne Morse và Ernest Gruening. Nghị quyết gần như không gặp phản đối, và trao cho Tổng thống quyền rộng để mở rộng vai trò của nước Mỹ trong cuộc chiến.
+
+Quốc hội đã bỏ phiếu dựa trên những bằng chứng nào?
 
 ### SC-6 — Một tuần, hai cách nhớ
 
@@ -152,7 +176,7 @@ Thẻ nguồn: "Đại tá Nguyễn Xuân Bột, hồi tưởng năm 2024" (Báo
 Giữ nguyên mã VA-nn và bảng gán hình của [S-1](../S1_gulf-of-tonkin-script.md) và [Storyboard-0.2.jpg](../Storyboard-0.2.jpg); nguồn và quyền ở [Image-Rights-List.md](../Image-Rights-List.md) (ảnh Việt có bản quyền, [D-097](../../../../../Decisions/D-097_amn13-vietnamese-images-risk-accepted.md)).
 
 ## 9. Kết quả máy kiểm
-`check_vi.py` (2026-11-14): VI-1 (chuẩn NFC), VI-2 (một kiểu dấu thanh) và VI-4 (bảng tên, 20 hàng) đạt và có nghĩa. VI-3 báo FLAG "0 cảnh ở mục 2" vì công cụ đọc bảng cảnh theo mẫu AMN-8, còn tệp này để lời đọc ở mục 4 theo dạng S-1 của ngách AMN-13; vì không đọc được cảnh nào nên VI-5 đến VI-9 (chữ thừa, chữ số, dấu nháy, số âm tiết mỗi cảnh) báo "đạt" nhưng **chưa kiểm được gì**. Tự kiểm bằng tay: lời đọc ở mục 4 không có chữ số và không có dấu nháy thẳng; tên nước ngoài đều có trong bảng 3a. Số âm tiết mỗi cảnh (275, 547, 333, 389, 384, 298) đều vượt mức 70 của VI-8, mức này viết cho Shorts của AMN-8 và không áp cho video dài. Chưa chạy `check_narration.py` cho tiếng Việt trên dạng này; sửa công cụ hay đổi dạng tệp khi có kịch bản dạng bảng cho bộ dựng.
+`check_vi.py` (2026-11-14): VI-1 (chuẩn NFC), VI-2 (một kiểu dấu thanh) và VI-4 (bảng tên, 20 hàng) đạt và có nghĩa. VI-3 báo FLAG "0 cảnh ở mục 2" vì công cụ đọc bảng cảnh theo mẫu AMN-8, còn tệp này để lời đọc ở mục 4 theo dạng S-1 của ngách AMN-13; vì không đọc được cảnh nào nên VI-5 đến VI-9 (chữ thừa, chữ số, dấu nháy, số âm tiết mỗi cảnh) báo "đạt" nhưng **chưa kiểm được gì**. Tự kiểm bằng tay: lời đọc ở mục 4 không có chữ số và không có dấu nháy thẳng; tên nước ngoài đều có trong bảng 3a. Số âm tiết mỗi cảnh (319, 535, 330, 392, 395, 298) đều vượt mức 70 của VI-8, mức này viết cho Shorts của AMN-8 và không áp cho video dài. Chưa chạy `check_narration.py` cho tiếng Việt trên dạng này; sửa công cụ hay đổi dạng tệp khi có kịch bản dạng bảng cho bộ dựng.
 
 ## 10. Rà soát
 | Vòng | Ống kính | Phiên | Bản | Kết quả |
