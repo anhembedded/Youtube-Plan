@@ -14,7 +14,7 @@
 | Logline | Ba tàu phóng lôi Việt Nam, một chiến hạm Mỹ và một đêm có lẽ không có thật: câu chuyện của một tuần tháng 8/1964 kể từ cả hai phía |
 | Story form | Sáu cảnh nối nhau (hai cảnh hiện trường, một mạch trinh thám, một nhân chứng, hai cách nhớ); không bảng số liệu trong lời dẫn (D-094) |
 | Sources | SRC-366 đến SRC-376; bảng dữ kiện [Facts.md](Facts.md) |
-| Length | 1460 chữ ≈ 9:43 lời dẫn ở 150 chữ mỗi phút (ước tính, chưa đo giọng); mục tiêu brief là 10 đến 13 phút: còn thiếu so với mục tiêu (xem mục 4) |
+| Length | 1499 chữ ≈ 9:59 lời dẫn ở 150 chữ mỗi phút (ước tính, chưa đo giọng); mục tiêu brief là 10 đến 13 phút: còn thiếu so với mục tiêu (xem mục 4) |
 | Brief status | PB-16 đến PB-19 chờ nghe thử; PB-8 chờ câu Giles |
 
 ## 1. Quy tắc đã dùng khi viết
@@ -40,7 +40,7 @@ Chỉ dùng dữ kiện ở trạng thái Đủ hoặc Lệch của Facts.md; ch
 
 **Ghi chú:** Số liệu: ba tàu, hơn ba trăm quả đạn.
 
-### SC-2 — Ngày 2/8: nhìn từ ba tàu phóng lôi (0:45–2:54, 323 chữ)
+### SC-2 — Ngày 2/8: nhìn từ ba tàu phóng lôi (0:45–2:57, 330 chữ)
 
 **Lời dẫn:**
 
@@ -48,7 +48,7 @@ Chỉ dùng dữ kiện ở trạng thái Đủ hoặc Lệch của Facts.md; ch
 >
 > Vietnamese accounts say that in the middle of the afternoon they find the American destroyer, USS Maddox, near Hòn Mê, and close in on it.
 >
-> The American records tell it differently. In his study for the NSA, the historian Robert Hanyok writes that the Maddox picked the boats up on radar, and as they came on, it fired three warning shots. The Johnson administration never mentioned that, and later said the boats had fired first. In Hanyok's reconstruction, the boats were chasing from behind and never reached a proper firing position. The Vietnamese accounts say the torpedoes were fired from close range.
+> The American records tell it differently. In his study for the NSA, the historian Robert Hanyok writes that the Maddox picked the boats up on radar, and as they came on, it fired three warning shots. The Pentagon's own chronology, published the next day, mentions the warning shots too, and says they did not slow the boats. In Hanyok's reconstruction, the boats were chasing from behind and never reached a proper firing position. The Vietnamese accounts say the torpedoes were fired from close range.
 >
 > On one thing everyone agrees. A fight happened.
 >
@@ -66,15 +66,15 @@ Chỉ dùng dữ kiện ở trạng thái Đủ hoặc Lệch của Facts.md; ch
 
 **Ghi chú:** Chỗ lệch nêu bằng lời, không đọc số (F-05, F-08); không dùng tên thuyền trưởng tàu 336 (F-06); số liệu: không có thêm.
 
-### SC-3 — Đêm 4/8: trên boong tàu Mỹ (2:54–4:46, 281 chữ)
+### SC-3 — Đêm 4/8: trên boong tàu Mỹ (2:57–5:02, 313 chữ)
 
 **Lời dẫn:**
 
 > August 4th. Night. The Maddox and a second destroyer, the Turner Joy, are far out in the Gulf of Tonkin, a long way from the coast.
 >
-> The radar shows contacts that appear for a few sweeps, then vanish. A sonar operator hears a noise that sounds like a torpedo. Over the next hour the Maddox's sonar reports torpedo after torpedo, more than two dozen in all. Afterward, the Navy judges only the first few to be real, and puts the rest down to the ships' own propellers churning the water, and to aircraft overhead. On the Turner Joy, several men see one torpedo wake slide past the port side. The destroyers keep firing, more than three hundred rounds in all, and the Turner Joy's crew believes it has sunk boats.
+> The radar shows contacts that appear for a few sweeps, then vanish. The Maddox's own report insists its early contacts were solid and tracked for a long time; the Turner Joy, with its radar tuned for short range, never saw them. A sonar operator hears a noise that sounds like a torpedo. Over the next hour the Maddox's sonar reports torpedo after torpedo, more than two dozen in all. Afterward, the Maddox's own report judges only the first few to be real, and puts the rest down to the ships' own propellers churning the water, and to aircraft overhead. On the Turner Joy, several men see one torpedo wake slide past the port side. The destroyers keep firing, more than three hundred rounds in all, and the Turner Joy's crew believes it has sunk boats.
 >
-> Afterward, the captain of the Maddox, John Herrick, cables that the whole action leaves many doubts. No one aboard had positively identified a boat. Pilots flying overhead saw nothing.
+> Afterward, Captain John Herrick, the commander aboard the Maddox, cables that the whole action leaves many doubts. No one aboard had positively identified a boat. Pilots flying overhead saw nothing.
 >
 > Three days later, the men of the Turner Joy put their accounts on paper, and the accounts do not match. One radar operator describes a firm contact that vanished when the guns hit it. A signalman describes a searchlight. A lookout describes the wake of a torpedo. The ship's captain calls the whole thing the "alleged" action. The one thing he saw himself, he writes, was a column of black smoke. He still believes his ship was attacked.
 >
@@ -84,11 +84,11 @@ Chỉ dùng dữ kiện ở trạng thái Đủ hoặc Lệch của Facts.md; ch
 
 **Hình và chữ trên hình:** Màn hình radar vẽ bằng vidkit (chấm nhấp nháy, không phải ảnh tư liệu); thẻ chữ "American record"; điện của Herrick chỉ hiện nếu có bản tài liệu đã được duyệt
 
-**Dữ kiện:** F-10, F-11, F-17, F-24, F-27, F-28, F-31
+**Dữ kiện:** F-10, F-11, F-17, F-24, F-27, F-28, F-31 (Maddox nói radar sớm là chắc chắn, Turner Joy không thấy: nêu cả hai)
 
 **Ghi chú:** Không đặt đồng hồ chính xác (F-03); số liệu: hơn hai chục ngư lôi (là báo cáo sonar của Maddox, sau đó chỉ ba cái đầu được coi là có hiệu lực; Turner Joy thấy một vệt; F-10).
 
-### SC-4 — Một chữ bị hiểu sai (4:46–6:59, 332 chữ)
+### SC-4 — Một chữ bị hiểu sai (5:02–7:15, 332 chữ)
 
 **Lời dẫn:**
 
@@ -114,7 +114,7 @@ Chỉ dùng dữ kiện ở trạng thái Đủ hoặc Lệch của Facts.md; ch
 
 **Ghi chú:** Không đọc cụm từ tiếng Việt cho tới khi owner kiểm cách viết (bản gốc ghi "hanh quan"); câu về Giles theo F-25 (ông không bác kết luận không có tấn công, chỉ bác việc xử lý sai); thêm vế "thủy thủ vẫn quả quyết" ở SC-5 nếu cần; số liệu: không có.
 
-### SC-5 — Ngày 5/8: một thuyền viên nhớ lại (6:59–8:37, 245 chữ)
+### SC-5 — Ngày 5/8: một thuyền viên nhớ lại (7:15–8:53, 245 chữ)
 
 **Lời dẫn:**
 
@@ -134,7 +134,7 @@ Chỉ dùng dữ kiện ở trạng thái Đủ hoặc Lệch của Facts.md; ch
 
 **Ghi chú:** Quy mô không kích và máy bay mất nêu bằng lời, không đọc số (F-18 là ước tính của Mỹ, F-19 là lời Việt, lệch nhau); số phiếu hai viện không đọc ("almost without opposition", F-22); số liệu: hai Thượng nghị sĩ.
 
-### SC-6 — Hai cách nhớ (8:37–9:43, 166 chữ)
+### SC-6 — Hai cách nhớ (8:53–9:59, 166 chữ)
 
 **Lời dẫn:**
 
@@ -157,16 +157,16 @@ Chỉ dùng dữ kiện ở trạng thái Đủ hoặc Lệch của Facts.md; ch
 ## 3. Ba Shorts cắt từ cùng nghiên cứu (60 đến 75 giây, bản nháp)
 Mỗi Shorts mở bằng một cảnh, có hook riêng, và chỉ dùng dữ kiện Đủ hoặc Lệch.
 
-**Short A — "The night that never happened" (cảnh trên boong tàu Mỹ):** "Night, August 4th, 1964. Two American destroyers open fire into the dark. They fire more than three hundred rounds. The radar shows contacts that vanish after a few sweeps. The sonar hears a noise that later turns out to be the ships' own propellers. Afterward, the captain cables that the whole action leaves many doubts. Pilots overhead saw nothing. Years later, an NSA historian concludes that no attack happened that night. Congress had already voted. [F-10, F-11, F-14, F-22]"
+**Short A — "The night that never happened" (cảnh trên boong tàu Mỹ):** "Night, August 4th, 1964. Two American destroyers open fire into the dark. They fire more than three hundred rounds. The radar shows contacts that vanish after a few sweeps. The sonar hears a noise that later turns out to be the ships' own propellers. Afterward, the commander aboard the Maddox cables that the whole action leaves many doubts. Pilots overhead saw nothing. Three days later, Congress votes to widen the president's powers. Years later, an NSA historian concludes that no attack happened that night. [F-10, F-11, F-14, F-22]"
 
-**Short B — "The day Vietnam remembers" (cảnh ba tàu phóng lôi):** "August 2nd, 1964. Three Vietnamese torpedo boats leave a base near Hòn Gai in bad weather. By half past eight they are at Hòn Nẹ. They are ordered on, toward an American destroyer. Hours later, there is a fight everyone agrees on, and almost nothing else. Vietnamese newspapers call it the first victory of the Navy. American records say the boats never reached a proper firing position. Both can be true of the same afternoon. [F-02, F-03, F-04, F-09, F-16, F-23]"
+**Short B — "The day Vietnam remembers" (cảnh ba tàu phóng lôi):** "August 2nd, 1964. Three Vietnamese torpedo boats leave a base near Hòn Gai in bad weather. By half past eight they are at Hòn Nẹ. They are ordered on, toward an American destroyer. Hours later, there is a fight everyone agrees on, and almost nothing else. Vietnamese newspapers call it the first victory of the Navy. An NSA historian says the boats never reached a proper firing position. Both can be true of the same afternoon. [F-02, F-03, F-04, F-09, F-16, F-23]"
 
 **Short C — "Same fight, different count" (hai nguồn lệch nhau):** "How many Vietnamese sailors died on August 2nd, 1964? The official press gives one answer. A veteran remembering it sixty years later gives another. An American study gives a third. Nobody lied about the fight. They counted differently, and remembered differently. This is why we put the source on the screen. [F-05, F-08]"
 
 (Số "sixty years" của Short C là chi tiết thử; chốt sau khi đo giọng; không phải F-nn mới.)
 
 ## 4. Điều tôi muốn owner biết về độ dài
-Bản 0.2 (2026-11-14, chiều) thêm các cảnh từ hồ sơ Hải quân và Quốc hội đã đọc (máy bay ngày 2/8, lời khai Turner Joy, quyết định ở Washington, quy mô không kích 5/8): 1460 chữ ≈ 9:43. Owner nói dài hơn 10 phút cũng được, sợ nhất là quá ngắn (chat, 2026-11-14), nên không cắt; không thêm số liệu hay chuỗi nguồn để đủ dài (D-094). Hai cách dài hơn mà vẫn là truyện: (a) thêm lời của một cựu chiến binh Hải quân Việt Nam do chính owner phỏng vấn (nguồn gốc, không dính bản quyền); (b) thêm cảnh khi đọc xong báo cáo Maddox và Turner Joy ngày 4/8. Brief giữ mục tiêu 10 đến 13 phút. Ba Shorts ở mục 3 là các đoạn cắt từ video dài (D-088), không phải video riêng.
+Bản 0.2 (2026-11-14, chiều) thêm các cảnh từ hồ sơ Hải quân và Quốc hội đã đọc (máy bay ngày 2/8, lời khai Turner Joy, quyết định ở Washington, quy mô không kích 5/8): 1499 chữ ≈ 9:59. Owner nói dài hơn 10 phút cũng được, sợ nhất là quá ngắn (chat, 2026-11-14), nên không cắt; không thêm số liệu hay chuỗi nguồn để đủ dài (D-094). Hai cách dài hơn mà vẫn là truyện: (a) thêm lời của một cựu chiến binh Hải quân Việt Nam do chính owner phỏng vấn (nguồn gốc, không dính bản quyền); (b) thêm cảnh khi đọc xong báo cáo Maddox và Turner Joy ngày 4/8. Brief giữ mục tiêu 10 đến 13 phút. Ba Shorts ở mục 3 là các đoạn cắt từ video dài (D-088), không phải video riêng.
 
 ## 5. Chưa làm
 Giọng đọc và nghe thử (PB-19); chốt F-nn Chờ; quyền từng ảnh (VA-02, VA-03 chỉ là chỗ giữ); thẻ nguồn cuối video; câu mời bình luận; bản tiếng Việt (adapt sau).
