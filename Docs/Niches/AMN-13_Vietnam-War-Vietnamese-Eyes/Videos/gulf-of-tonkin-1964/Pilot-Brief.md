@@ -2,7 +2,7 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.1 (2026-11-13) |
+| Version | 0.1 (2026-11-13; làm rõ PB-5 2026-11-14) |
 | Status | **Owner duyệt bản yêu cầu** (*"duyệt bản yêu cầu, chốt các dòng Chờ sau"*, chat, 2026-11-13); các dòng "Chờ" của Facts.md được chốt sau, trước khi viết kịch bản |
 | Task | [EPIC-012B](../../../../../Tasks/epics/EPIC-012_derisk-vietnam-war-vietnamese-eyes/README.md) |
 | Subject | Các sự kiện 2, 4 và 5/8/1964 ở Vịnh Bắc Bộ nhìn từ hai phía; chủ đề đầu theo [D-093](../../../../Decisions/D-093_amn13-first-topic-gulf-of-tonkin.md); nguồn ở [Sources](../../Sources.md) và bảng dữ kiện [Facts.md](Facts.md) |
@@ -27,7 +27,7 @@ Kênh AMN-13 chưa có hồ sơ chính thức (`Channel/`); các yêu cầu chun
 | PB-2 | Mỗi câu khẳng định lớn trong kịch bản có mã F-nn và mang mức bằng lời: "Records show" (hồ sơ), "X says / recalled" (lời kể, nêu ai), "This suggests" (diễn giải) | R-33, A26 | Bảng F-nn khớp từng câu | Chưa |
 | PB-3 | Dữ kiện lớn có hai nguồn độc lập; chỗ nguồn lệch nhau thì nêu cả hai, không chọn một | R-33, DS-10 | Mọi dòng "Lệch" trong Facts.md hiện trong kịch bản như hai con số | Chưa |
 | PB-4 | Không cảnh đồ họa trong hình, hình thu nhỏ và tiêu đề; kể không đồ họa (thương vong chỉ nêu số, không tả cảnh) | R-32, A27, C5 | Xem từng khung hình; kiểm hình thu nhỏ | Chưa |
-| PB-5 | Mọi ảnh, tài liệu, trích dẫn của bên thứ ba cần owner duyệt từng cái; ảnh và tài liệu Mỹ chỉ dùng sau khi đọc điều kiện quyền của bản ghi; không dùng tư liệu UCI; không chép văn bản, ảnh, âm thanh của các trang báo Việt | R-29, A25, C7, C1 | Sổ tài sản có dòng quyền cho mỗi VA | Chưa |
+| PB-5 | Mọi ảnh, tài liệu, trích dẫn của bên thứ ba cần owner duyệt từng cái; ảnh và tài liệu Mỹ chỉ dùng sau khi đọc điều kiện quyền của bản ghi; không dùng tư liệu UCI; **thông tin từ nguồn Việt được viết lại bằng lời mình, gán nguồn trên màn hình (owner xác nhận 2026-11-14: "có thể viết lại các thông tin")**; không chép nguyên văn dài, ảnh, video hay âm thanh của các trang báo Việt; ảnh phía Việt Nam chỉ dùng khi có quyền rõ hoặc do chính mình làm | R-29, A25, C7, C1 | Sổ tài sản có dòng quyền cho mỗi VA | Chưa |
 | PB-6 | Lời kể có bình luận và giá trị riêng, không chỉ đọc lại tin hay chuỗi nguồn; mỗi video dài và mỗi Shorts có góc riêng | R-28, A23, SRC-341 | Kịch bản có phần diễn giải ghi rõ; không dùng mẫu giống hệt | Chưa |
 | PB-7 | Thẻ nguồn cuối video: tên kênh, ai viết và kiểm chứng, giọng AI, nguồn hình; thông số chính thức viết ở hồ sơ kênh | C5, R-29 | Thẻ có đủ bốn dòng | Chưa |
 
