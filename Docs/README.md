@@ -260,6 +260,7 @@ Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nh�
 | D-092 | Gate 2 của AMN-13: PASS vào De-risk có điều kiện — [chi tiết](Decisions/D-092_amn13-gate2-pass-to-derisk.md) | G1, G8, A25 đến A28 | Accepted | 2026-11-13 |
 | D-093 | Chủ đề đầu của AMN-13: Vịnh Bắc Bộ 1964 — [chi tiết](Decisions/D-093_amn13-first-topic-gulf-of-tonkin.md) | A25, A28, G1 | Accepted | 2026-11-13 |
 | D-094 | AMN-13 kể chuyện bằng cảnh và người, tuyệt đối không phải đọc lịch sử có số liệu — [chi tiết](Decisions/D-094_amn13-story-not-data-lecture.md) | O4, AC5, R-28, R-34, A26 | Accepted | 2026-11-14 |
+| D-095 | AMN-13 kể từ chỗ người Việt đứng: điểm nhìn Việt Nam đi trước hồ sơ Mỹ — [chi tiết](Decisions/D-095_amn13-story-begins-where-vietnamese-stood.md) | O4, AC5, R-34, A26, A25 | Accepted | 2026-11-14 |
 | D-049 | AMN-8: thử lời mời tương tác trong video, xen kẽ có và không có, từ video kế tiếp — [chi tiết](Decisions/D-049_amn8-cta-ab-test.md) | A12, A21, R-12, KPI-3, KPI-4 | Accepted | 2026-11-10 |
 | D-020 | Dùng ảnh di tích Đồng Dương trong sách Parmentier 1918 (miền công cộng) cho video thử của AMN-8 — [chi tiết](Decisions/D-020_use-public-domain-parmentier-1918-photos.md) | Gate 3, C1, C7 | Accepted (dòng ghi nguồn đổi theo D-027) | 2026-11-04 |
 

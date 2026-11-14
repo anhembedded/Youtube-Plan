@@ -5,7 +5,7 @@
 | Version | 0.3 (2026-11-14: kể từ phía Việt Nam, theo cấu trúc owner đưa; sửa các câu lệch nguồn, xem mục 4) · 0.2 (2026-11-14: thêm cảnh từ hồ sơ Hải quân và Quốc hội) · 0.1 (2026-11-14) |
 | Status | Bản nháp để nghe thử; chưa gửi duyệt; chưa phát hành |
 | Tests | A25, A26, A27, A28 |
-| Brief | [Pilot-Brief](Pilot-Brief.md) (bản 0.3, D-094) |
+| Brief | [Pilot-Brief](Pilot-Brief.md) (bản 0.4, D-094, D-095) |
 | Next step | Owner đọc to hoặc nghe giọng AI thử, trả lời PB-19; chốt các dòng "Chờ" của [Facts.md](Facts.md); lưu hai ảnh đã duyệt (VA-01, VA-02) vào `Review-Images/` |
 
 ## At a glance

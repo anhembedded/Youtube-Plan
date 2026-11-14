@@ -2,7 +2,7 @@
 
 | Trường | Giá trị |
 | :--- | :--- |
-| Phiên bản | 0.1 (2026-11-13) |
+| Phiên bản | 0.2 (2026-11-14: thêm dòng "Điểm nhìn", D-095) · 0.1 (2026-11-13) |
 | Trạng thái | **Gate 2 PASS có điều kiện, vào De-risk (2026-11-13, [D-092](../../Decisions/D-092_amn13-gate2-pass-to-derisk.md))**; De-risk ở [EPIC-012](../../../Tasks/epics/EPIC-012_derisk-vietnam-war-vietnamese-eyes/README.md); mở theo [D-087](../../Decisions/D-087_hold-amn12-open-amn13.md) |
 | Nối với | [Discover của ngách](Research/Discover.md), [EPIC-011](../../../Tasks/epics/EPIC-011_discover-vietnam-war-vietnamese-eyes/README.md); [AMN-7](../AMN-7_Vietnam-War-for-Sleep/Niche.md) (cùng chủ đề, khác định dạng); [video Đức Phổ của AMN-8](../AMN-8_Museum-Object-Stories/Videos/duc-pho-tunnel-1967/Sources.md) |
 
@@ -10,6 +10,7 @@
 | | |
 | :--- | :--- |
 | Quy tắc kể | **Kể chuyện bằng cảnh và người; tuyệt đối không phải đọc lịch sử có số liệu** ([D-094](../../Decisions/D-094_amn13-story-not-data-lecture.md)); nguồn và số liệu ở phía sau |
+| Điểm nhìn | **Câu chuyện bắt đầu từ chỗ người Việt đứng** ([D-095](../../Decisions/D-095_amn13-story-begins-where-vietnamese-stood.md)): người Việt không chỉ xuất hiện trong chuyện; mạch chính kể từ vị trí họ, hồ sơ Mỹ dùng để đối chiếu và thêm bối cảnh; vẫn trung lập (D-091), không bịa suy nghĩ hay lời thoại |
 | Ngách | Video dọc ngắn về chiến tranh Việt Nam, kể bằng tiếng Anh cho khán giả Mỹ, lấy nguồn và cách nhìn của phía Việt Nam, bằng ảnh và phim miền công cộng của chính phủ Mỹ và nguồn tiếng Việt đã kiểm quyền |
 | Điểm mạnh theo Discover | Chủ đề lớn, lâu bền; có bằng chứng người xem muốn góc nhìn người Việt (một video 6,16 triệu lượt, SRC-346); ảnh chính phủ Mỹ dùng được (SRC-104) và dự án đã làm một video như vậy (Đức Phổ); owner đọc được nguồn Việt |
 | Rủi ro lớn nhất | Quảng cáo bị hạn chế nếu có cảnh đồ họa (SRC-345); đông kênh lớn; nhạy cảm chính trị và độ chính xác; ngưỡng kiếm tiền 2027 (Q-024) |

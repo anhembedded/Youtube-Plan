@@ -21,7 +21,7 @@ For an assistant starting a new session on the owner's own PC. Overwrite this fi
 - Owner's list not yet done in `EPIC-009W` Resume: less intrusive cards (use `"y"` and `"size"`), the closing card in the CH-9 style, detail zoom at 0:26 and 1:21, ending sound SFX-07 level (measured quiet), more Shakyamuni images.
 
 ### B. AMN-13 "Vietnam War, Vietnamese Eyes" (own channel, D-089)
-- Decisions: D-085 (AMN-11 paused), D-086 (AMN-12 Shorts only), D-087 (AMN-12 held, AMN-13 opened), D-088 (start with Shorts, long form is the main content), D-089 (own channel), D-090 (no UCI permission and no UCI material), D-091 (all topics open, neutral, sourced), D-092 (Gate 2 passed with conditions), D-093 (first topic: Gulf of Tonkin 1964), D-094 (story first, never a data lecture).
+- Decisions: D-085 (AMN-11 paused), D-086 (AMN-12 Shorts only), D-087 (AMN-12 held, AMN-13 opened), D-088 (start with Shorts, long form is the main content), D-089 (own channel), D-090 (no UCI permission and no UCI material), D-091 (all topics open, neutral, sourced), D-092 (Gate 2 passed with conditions), D-093 (first topic: Gulf of Tonkin 1964), D-094 (story first, never a data lecture), D-095 (the story begins where the Vietnamese stood: PB-20; S-1 0.3 does not meet it yet).
 - Work files: `Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/` (`Research/Discover.md`, `Research/S1_image-source-spike.md`, `Sources.md` with SRC-345 to SRC-378, `Videos/gulf-of-tonkin-1964/` with `Pilot-Brief.md` (owner approved, 0.2), `Facts.md` (F-01 to F-24) and `S1_gulf-of-tonkin-script.md` (draft 0.1: six scenes, about 6:48, three Shorts)).
 - Open points, each with its next action:
   1. The owner listens to the script and answers PB-19: does it sound like a story or a history lecture? If a lecture, he says which scene; rewrite it. Decide the length: keep the tight 6 to 8 minutes, or add the owner's own interview with a Vietnamese Navy veteran (original material, with written consent).
@@ -38,5 +38,6 @@ For an assistant starting a new session on the owner's own PC. Overwrite this fi
 ## 4. Habits that avoided mistakes in this project
 - Read the primary page first; quote little; cite the page and the date.
 - Show the owner conflicts between sources as they are; do not choose one silently (casualty counts, names, aircraft claims differ).
+- Tell it from where the Vietnamese stood (D-095, PB-20): American-side scenes at most about a third of the narration and linked back to Vietnam; attribute once per scene; no invented thoughts or dialogue.
 - Keep numbers out of the narration (D-094); keep sources behind it (fact table, description, pinned comment, end card).
 - Ask the owner only for decisions that are his (Tier C); take the rest and say what you decided.
