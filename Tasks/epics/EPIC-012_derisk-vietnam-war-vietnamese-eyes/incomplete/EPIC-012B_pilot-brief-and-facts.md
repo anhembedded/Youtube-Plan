@@ -53,3 +53,5 @@ Cập nhật 2026-11-14 (khuya, sau): owner giữ câu VOV 2025 "pretext" ở SC
 Cập nhật 2026-11-14 (khuya, sau nữa): owner giữ thứ tự phóng lôi 339, 336, 333 (*"Giữ thứ tự"*); thẻ nguồn ghi Nhân Dân 2004. Còn chờ owner: hình phía Việt VA-08, nghe thử PB-19 và PB-20, lưu VA-01 và VA-02.
 
 Cập nhật 2026-11-14 (khuya, cuối): owner chọn bản đồ vidkit và thẻ chữ cho hình phía Việt Nam (VA-08, *"Bản đồ + thẻ chữ"*). Còn chờ owner: nghe thử PB-19 và PB-20; lưu VA-01 và VA-02; VA-03 (Nghị quyết) mặc định thẻ chữ. **Việc kế sau nghe thử:** chốt kịch bản, rồi bản tiếng Việt (adapt) và giọng AI (cần owner duyệt công cụ).
+
+Cập nhật 2026-11-14 (khuya, cuối nữa): owner tải cả trang NHHC "Maddox III (DD-731)"; đã lấy từ đó hai ảnh đã duyệt VA-01 và VA-02 lưu ở `Review-Images/` (409 KB và 1,0 MB, dưới 50 MiB). Bản trang tải về (html và thư mục tệp, 5 MB, gồm tập lệnh và css) để ngoài kho. Còn chờ owner: nghe thử PB-19 và PB-20.
