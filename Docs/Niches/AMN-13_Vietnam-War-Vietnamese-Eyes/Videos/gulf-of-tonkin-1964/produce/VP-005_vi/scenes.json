@@ -1,0 +1,299 @@
+{
+ "lang": "vi",
+ "tail": 1.0,
+ "pictures": {
+  "VA-05b": "VA-05b_two-translations.jpg",
+  "VA-05c": "VA-05c_radio-timeline.jpg",
+  "VA-16": "VA-16_LBJ-midnight-address.jpg",
+  "VA-14": "VA-14_F-8E-VF-51-Ticonderoga.jpg",
+  "VA-04a": "VA-04a_map-gulf-overview.jpg",
+  "VA-04c": "VA-04c_map-song-gianh-vinh.jpg",
+  "VA-17": "VA-17_torpedo-boats-attacked-NH95612.jpg",
+  "VA-19": "VA-19_A-1H-Skyraider-Constellation.jpg",
+  "VA-22": "VA-22_Joint-Resolution-Southeast-Asia.jpg",
+  "VA-23": "VA-23_Senate-roll-call-tally-sheet.jpg",
+  "VA-24": "VA-24_LBJ-signs-resolution-NARA192484.jpg",
+  "VA-09": "VA-09_background-plain.jpg"
+ },
+ "clips": {
+  "VA-40": "../clips/VA-40_McNamara-press-conference-room.mp4",
+  "VA-41": "../clips/VA-41_McNamara-map-pointer.mp4",
+  "VA-42": "../clips/VA-42_map-targets-torpedo-boats-Vinh.mp4"
+ },
+ "voice_mean_db": -18.0,
+ "sound_levels": {},
+ "scenes": [
+  {
+   "name": "SC-4",
+   "source": "Lưu trữ Quốc gia Mỹ (họp báo Lầu Năm Góc, 5/8/1964); NSA; Nhà Trắng",
+   "layers": [
+    {
+     "fx": "FX-01",
+     "picture": "VA-05b",
+     "span": [
+      0,
+      {
+       "say": "Ngày 2 tháng 8, liên lạc"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-05c",
+     "span": [
+      {
+       "say": "Ngày 2 tháng 8, liên lạc"
+      },
+      {
+       "say": "Theo nghiên cứu sau này"
+      }
+     ]
+    },
+    {
+     "fx": "FX-17",
+     "clip": "VA-40",
+     "from": 0.0,
+     "span": [
+      {
+       "say": "Theo nghiên cứu sau này"
+      },
+      {
+       "say": "Theo nghiên cứu sau này",
+       "plus": 8.0
+      }
+     ],
+     "fit": "cover",
+     "grain": 0.06,
+     "vignette": 0.3,
+     "push": 0.015,
+     "fade": 0.4
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-05b",
+     "span": [
+      {
+       "say": "Theo nghiên cứu sau này",
+       "plus": 8.0
+      },
+      {
+       "say": "Trong những giờ đó"
+      }
+     ]
+    },
+    {
+     "fx": "FX-17",
+     "clip": "VA-41",
+     "from": 6.0,
+     "span": [
+      {
+       "say": "Trong những giờ đó"
+      },
+      {
+       "say": "Trong những giờ đó",
+       "plus": 12.0
+      }
+     ],
+     "fit": "cover",
+     "grain": 0.06,
+     "vignette": 0.3,
+     "push": 0.015,
+     "fade": 0.4
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-09",
+     "span": [
+      {
+       "say": "Trong những giờ đó",
+       "plus": 12.0
+      },
+      {
+       "say": "Cuộc tranh luận ấy đến nay"
+      }
+     ]
+    },
+    {
+     "fx": "FX-07",
+     "lines": [
+      "Nghiên cứu của NSA",
+      "Giles, 2005"
+     ],
+     "span": [
+      {
+       "say": "Nhiều năm sau, nhà sử học"
+      },
+      {
+       "say": "Cuộc tranh luận ấy đến nay"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-16",
+     "span": [
+      {
+       "say": "Cuộc tranh luận ấy đến nay"
+      },
+      {
+       "say": "Những chiếc máy bay đang khởi động"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-14",
+     "span": [
+      {
+       "say": "Những chiếc máy bay đang khởi động"
+      },
+      "end"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "SC-5",
+   "source": "Lưu trữ Quốc gia Mỹ (họp báo Lầu Năm Góc, 5/8/1964); Hải quân Mỹ; Quốc hội Mỹ",
+   "layers": [
+    {
+     "fx": "FX-01",
+     "picture": "VA-04a",
+     "span": [
+      0,
+      {
+       "say": "Theo lời kể của phía Việt Nam, gần giữa trưa"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-17",
+     "span": [
+      {
+       "say": "Theo lời kể của phía Việt Nam, gần giữa trưa"
+      },
+      {
+       "say": "Bộ Quốc phòng Mỹ nêu"
+      }
+     ]
+    },
+    {
+     "fx": "FX-17",
+     "clip": "VA-42",
+     "from": 44.0,
+     "span": [
+      {
+       "say": "Bộ Quốc phòng Mỹ nêu"
+      },
+      {
+       "say": "Bộ Quốc phòng Mỹ nêu",
+       "plus": 9.0
+      }
+     ],
+     "fit": "cover",
+     "grain": 0.06,
+     "vignette": 0.3,
+     "push": 0.015,
+     "fade": 0.4
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-19",
+     "span": [
+      {
+       "say": "Bộ Quốc phòng Mỹ nêu",
+       "plus": 9.0
+      },
+      {
+       "say": "Ở cảng Sông Gianh"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-04c",
+     "span": [
+      {
+       "say": "Ở cảng Sông Gianh"
+      },
+      {
+       "say": "Lời kể ấy về sau"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-09",
+     "span": [
+      {
+       "say": "Lời kể ấy về sau"
+      },
+      {
+       "say": "Hai ngày sau, Quốc hội"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-24",
+     "span": [
+      {
+       "say": "Hai ngày sau, Quốc hội"
+      },
+      {
+       "say": "Chỉ có hai thượng nghị sĩ"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-23",
+     "span": [
+      {
+       "say": "Chỉ có hai thượng nghị sĩ"
+      },
+      {
+       "say": "Nghị quyết gần như"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-22",
+     "span": [
+      {
+       "say": "Nghị quyết gần như"
+      },
+      {
+       "say": "Một đêm đầy nghi vấn"
+      }
+     ]
+    },
+    {
+     "fx": "FX-09",
+     "lines": [
+      "Họ thực sự đã dựa vào những bằng chứng nào?"
+     ],
+     "span": [
+      {
+       "say": "Khi các nghị sĩ Mỹ"
+      },
+      "end"
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-09",
+     "span": [
+      {
+       "say": "Một đêm đầy nghi vấn"
+      },
+      "end"
+     ]
+    }
+   ]
+  }
+ ],
+ "comment": "Bản nháp SC-4 và SC-5 (2026-11-15): các mốc là cụm lời của bản Việt; chỉnh span và `from` sau khi có giọng thu và chạy video-frame; clip VA-40 đến VA-42 theo Storyboard-0.3 mục 4; chưa có tiếng động (SFX chưa tạo)."
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "VP-005",
+  "name": "gulf-of-tonkin-1964-vi",
+  "niche": "AMN-13",
+  "lang": "vi",
+  "composition": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30
+  },
+  "inputs": {
+    "script": "../../Kit-script_vi.md",
+    "voice": "../../vi/clips/voice_vi.mp3",
+    "subtitles": "../../vi/clips/subtitles_vi.srt",
+    "images": "../../images",
+    "sounds": "repo:Docs/Resources/Audio/SFX"
+  },
+  "output": "build"
+}
