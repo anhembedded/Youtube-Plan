@@ -2,7 +2,7 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.4 (2026-11-14: viết lại theo PB-20 và D-095: kể từ chỗ người Việt đứng; cảnh phía Mỹ rút gọn và nối về Việt Nam) · 0.3 (2026-11-14: cấu trúc owner đưa) · 0.2 · 0.1 (2026-11-14) |
+| Version | 0.5 (2026-11-14: SC-1 và SC-2 viết lại theo lời hồi tưởng của Đại tá Bột, SRC-395) · 0.4 (2026-11-14: viết lại theo PB-20 và D-095: kể từ chỗ người Việt đứng; cảnh phía Mỹ rút gọn và nối về Việt Nam) · 0.3 (2026-11-14: cấu trúc owner đưa) · 0.2 · 0.1 (2026-11-14) |
 | Status | Bản nháp để nghe thử; chưa gửi duyệt; chưa phát hành |
 | Tests | A25, A26, A27, A28 |
 | Brief | [Pilot-Brief](Pilot-Brief.md) (bản 0.4, D-094, D-095) |
@@ -14,8 +14,8 @@
 | Logline | Sáng 2/8/1964 ba tàu phóng lôi Việt Nam rời Vạn Hoa; ba ngày sau một thuyền viên ở Sông Gianh bị thương trong cuộc không kích; ở giữa là một đêm 4/8 mà hồ sơ Mỹ cũng không chắc có xảy ra |
 | Story form | Sáu cảnh: ba tàu rời Vạn Hoa và một thuyền viên ở Sông Gianh (SC-1), trận chiều 2/8 từ phía ba tàu (SC-2), đêm 4/8 ngoài khơi (SC-3), một quyết định ở Washington (SC-4), ngày 5/8 ở bờ biển (SC-5), hai cách nhớ (SC-6); không bảng số liệu trong lời dẫn (D-094) |
 | Sources | SRC-366 đến SRC-392; bảng dữ kiện [Facts.md](Facts.md) |
-| Length | 1572 chữ ≈ 10:28 lời dẫn ở 150 chữ mỗi phút (ước tính, chưa đo giọng); trong mục tiêu 10 đến 13 phút của brief |
-| Điểm nhìn (PB-20) | Hai cảnh phía Mỹ (SC-3, SC-4) chiếm 514 chữ, 33% lời dẫn (giá trị thử: không quá một phần ba); cảnh mở, cảnh trận 2/8, cảnh ngày 5/8 và cảnh kết đều ở phía Việt; Nguyễn Xuân Bột xuất hiện ở SC-1 và SC-2, Đỗ Xuân Cát xuất hiện ở SC-1 và SC-5 |
+| Length | 1667 chữ ≈ 11:06 lời dẫn ở 150 chữ mỗi phút (ước tính, chưa đo giọng); trong mục tiêu 10 đến 13 phút của brief |
+| Điểm nhìn (PB-20) | Hai cảnh phía Mỹ (SC-3, SC-4) chiếm 514 chữ, 31% lời dẫn (giá trị thử: không quá một phần ba); cảnh mở, cảnh trận 2/8 (kể theo ông Bột), cảnh ngày 5/8 và cảnh kết đều ở phía Việt; Nguyễn Xuân Bột ở SC-1 và SC-2, Đỗ Xuân Cát ở SC-1 và SC-5 |
 | Brief status | PB-16 đến PB-20 chờ nghe thử |
 
 ## 1. Quy tắc đã dùng khi viết
@@ -23,15 +23,15 @@ Chỉ dùng dữ kiện ở trạng thái Đủ hoặc Lệch của Facts.md; ch
 
 ## 2. Kịch bản (lời dẫn tiếng Anh)
 
-### SC-1 — Mở: bình minh ở Vạn Hoa, và một thuyền viên ở Sông Gianh (0:00–1:25, 214 chữ)
+### SC-1 — Mở: ba tàu chạy suốt đêm, và một thuyền viên ở Sông Gianh (0:00–1:26, 215 chữ)
 
 **Lời dẫn:**
 
-> August 2nd, 1964. Dawn, on a base near Hòn Gai, in northern Vietnam.
+> August 2nd, 1964. Morning, on a rough sea off northern Vietnam.
 >
-> A veteran of the torpedo boat squadron, Phạm Văn Hùng, remembers the order that morning: stand ready. An American destroyer has entered Vietnamese waters.
+> Three torpedo boats have been running all night through heavy waves, from the coast near Hòn Gai toward an island called Hòn Mê. Boats 333, 336 and 339. Each carries two torpedoes, a single light gun, and submachine guns.
 >
-> Vietnamese accounts say three torpedo boats slip out in bad weather. Boats 333, 336, 339. The man in command is Nguyễn Xuân Bột, riding on 333. By the time they reach the island of Hòn Nẹ, it is half past eight in the morning. They are told to go on, toward another island, Hòn Mê, where the American destroyer, the Maddox, is operating.
+> Vietnamese accounts name the man in command: Nguyễn Xuân Bột, a lieutenant riding on 333, who once fought on foot at Điện Biên Phủ. Waiting for them is an American destroyer, one of the most modern in the Navy. In the Vietnamese telling, it is an egg thrown at a rock.
 >
 > Far to the south, at the port of Sông Gianh, another unit has been stationed since early that year, with three new torpedo boats supplied by the Soviet Union. One of the crew, on boat 326, is Đỗ Xuân Cát. We will meet him again on August 5th.
 >
@@ -39,43 +39,41 @@ Chỉ dùng dữ kiện ở trạng thái Đủ hoặc Lệch của Facts.md; ch
 >
 > In Vietnam, August 2nd is remembered as a victory. In the United States, that week becomes part of the case for widening a war. This is the story of both. It starts with the boats.
 
-**Hình và chữ trên hình:** Bản đồ vẽ bằng vidkit (VA-04; đường bờ biển, không biên giới): ba chấm tàu rời Vạn Hoa, qua Hòn Nẹ, tới Hòn Mê; chấm thứ hai ở Sông Gianh; thẻ chữ "Phạm Văn Hùng, torpedo boat squadron" và "Vietnamese account" (VA-07, chữ viết lại, không dùng ảnh hay chữ của báo); cuối cảnh cắt sang nền đen có radar (VA-05) với chữ "August 4, 1964"; ảnh hay hình phía Việt Nam chỉ khi owner chọn phương án ở VA-08
+**Hình và chữ trên hình:** Bản đồ vẽ bằng vidkit (VA-04a; đường bờ biển, không biên giới): ba chấm tàu chạy từ vùng Hòn Gai tới Hòn Mê, qua Hòn Nẹ; chấm thứ hai ở Sông Gianh; thẻ chữ "Colonel Nguyễn Xuân Bột, recalling in 2024" và "Vietnamese account" (VA-07, chữ viết lại; ảnh ông Bột chỉ khi owner duyệt V-05); cuối cảnh cắt sang nền đen có radar (VA-05a) với chữ "August 4, 1964"
 
-**Dữ kiện:** F-02, F-03, F-06, F-10, F-14, F-16, F-20, F-32
+**Dữ kiện:** F-02, F-10, F-14, F-16, F-20, F-36, F-37
 
-**Ghi chú:** Phần ba tàu và Hùng là lời kể phía Việt (SRC-366 đến 370), gán một lần ở đầu; không đặt đồng hồ chính xác ngoài 8:30 ở Hòn Nẹ (F-03); không dùng tên thuyền trưởng tàu 336 (F-06); Cát ở đây chỉ nêu theo F-20 (đơn vị chuyển vào Sông Gianh đầu 1964 với ba tàu mới do Liên Xô viện trợ; thuyền viên tàu 326), không thêm điều chưa có nguồn; số liệu: ba tàu, hơn ba trăm quả đạn.
+**Ghi chú:** Phần ba tàu và ông Bột là lời kể phía Việt (SRC-394, SRC-395), gán một lần ở đầu cảnh; không nêu ngày giờ khởi hành hay giờ tới Hòn Nẹ (F-03, F-37 lệch giữa các nguồn: "chạy suốt đêm" theo ông Bột và VnExpress); không dùng số tuổi, số liên, số hải lý (ngân sách số PB-17); "an egg thrown at a rock" là cách nói của bài VTV (SRC-394), gán cho "the Vietnamese telling"; Cát chỉ nêu theo F-20; số liệu: ba tàu, hai ngư lôi mỗi tàu, hơn ba trăm quả đạn.
 
-### SC-2 — Ngày 2/8: trận chiều 2/8, nhìn từ ba tàu (1:25–3:49, 359 chữ)
+### SC-2 — Ngày 2/8: trận chiều, theo lời người chỉ huy (1:26–4:27, 453 chữ)
 
 **Lời dẫn:**
 
-> The boats are fast, built to cross short stretches of water at speed, and each is armed with torpedoes.
+> Hours later, the American destroyer, the USS Maddox, appears off Hòn Mê. Here is the afternoon as Colonel Bột remembers it, decades later.
 >
-> In the afternoon, the accounts say, they find the Maddox near Hòn Mê, and close in. Boat 339 fires its torpedoes first, from close range. Boat 336 follows a minute later, then 333.
+> The boats form a single line. The Maddox speeds up. When the line closes in, the destroyer opens fire with its big guns, and the boats shift into a staircase formation to dodge the shells.
 >
-> The American records tell the same minutes differently. In his study for the NSA, the historian Robert Hanyok writes that the Maddox picked the boats up on radar, and fired three warning shots as they came on. The Pentagon's own chronology, published the next day, mentions the warning shots too, and says they did not slow the boats. In Hanyok's reconstruction, the boats were chasing from behind and never reached a proper firing position.
+> Boat 339 fires its torpedoes first. They miss. Then, he says, several American planes come in and hit 339 in its engine room. Two men are killed, and the boat drifts.
 >
-> On one thing everyone agrees. A fight happened.
+> Boat 336 fires next, and misses too. On the way out it is hit. Its captain dies on the spot. The deputy, wounded, keeps command.
 >
-> The Maddox calls for help. The planes come from the carrier Ticonderoga. The Maddox's own gunfire has knocked out her air-search radar, so the pilots have to be talked in by radio.
+> On Bột's boat, 333, the antenna is shot away, so he cannot report to anyone. One of the two torpedoes is hit, and he orders it thrown into the sea. With one torpedo left, he pushes the boat to full speed, to reach the destroyer's side. The small gun opens up. At the last moment, the torpedo goes. He remembers the Maddox turning, too late; an explosion; his crew shouting that they hit it. American sailors run across the deck, and the big guns fall silent. Then more planes arrive, firing rockets. Some twenty minutes later, he says, the Maddox and the planes pull away.
 >
-> On the boats, the planes arrive overhead. Vietnamese accounts say they fire into the formation. Boat 339 is hit in its engine room by several planes at once. The captain of boat 336 is killed. By the American records, the Crusaders attack the retreating boats with rockets and cannon; the rockets miss, the cannon hit. One boat is left dead in the water and burning. The other two get away to the north.
+> The American records tell the same afternoon differently. In his study for the NSA, the historian Robert Hanyok writes that the Maddox picked the boats up on radar, and fired three warning shots as they came on. The Pentagon's own chronology, published the next day, mentions the warning shots too, and says they did not slow the boats. In Hanyok's reconstruction, the boats were chasing from behind and never reached a proper firing position. By the American account, the Maddox ends the day with a single bullet hole.
 >
-> Vietnamese accounts remember a plane shot down, another on fire. The American records say one jet was damaged, and landed safely at Da Nang.
+> The planes, in those records, come from the carrier Ticonderoga, and attack the boats as they retreat. The Maddox's own gunfire has knocked out her air-search radar, so the pilots have to be talked in by radio. The rockets miss. The cannon hit. One boat is left dead in the water and burning. The other two get away to the north. One jet is damaged, and lands safely at Da Nang.
 >
-> How many Vietnamese sailors died depends on who you ask: the official press, a veteran remembering it decades later, and the American study do not match.
->
-> The Maddox, by the American account, ends the day with a single bullet hole. Vietnamese accounts say it was hit and forced to pull back.
+> On one thing everyone agrees. A fight happened. How many Vietnamese sailors died depends on who you ask: the colonel, the official press, and the American study do not match.
 >
 > By evening, the first fight is over. For the men on the boats, it will be remembered as a victory. Two days later, a second attack is reported, far out at sea, on a night that the Vietnamese accounts of those days do not describe.
 
-**Hình và chữ trên hình:** Bản đồ (VA-04): đường đi của ba tàu và Maddox, không đưa khoảng cách chính xác; ảnh Maddox ngày 21/3/1964 (VA-01, đã duyệt) hiện lúc nhắc radar tìm kiếm trên không, chú thích "USS Maddox, March 1964" (ảnh chụp trước trận); ảnh chụp từ Maddox ngày 2/8 (VA-02, đã duyệt) hiện lúc nói "A fight happened", chú thích "Photo taken from the Maddox, August 2, 1964"; thẻ chữ ba mức "Vietnamese press account", "American record", "This suggests"; thẻ "accounts differ" khi nói máy bay và thương vong
+**Hình và chữ trên hình:** Bản đồ gần Hòn Nẹ và Hòn Mê (VA-04b) với đường đi ba tàu (FX-08); thẻ chữ "Colonel Bột's account" lúc ông kể và "American record" lúc chuyển sang phía Mỹ; ảnh chụp từ Maddox ngày 2/8 (VA-02, đã duyệt) hiện lúc nói "A fight happened", chú thích "Photo taken from the Maddox, August 2, 1964"; ảnh Maddox 3/1964 (VA-01, đã duyệt) lúc nhắc radar tìm kiếm trên không, chú thích "USS Maddox, March 1964"; ứng viên thêm chờ owner duyệt: U-05 (F-8E, lúc nói về máy bay), V-01 đến V-03 (tranh ảnh tư liệu phía Việt, lúc ông Bột kể); thẻ "accounts differ" khi nói thương vong
 
-**Dữ kiện:** F-01 đến F-09, F-23
+**Dữ kiện:** F-01 đến F-09, F-23, F-36, F-38
 
-**Ghi chú:** Chỗ lệch nêu bằng lời, không đọc số (F-05, F-08); thứ tự phóng lôi 339, 336, 333 theo bài Nhân Dân 2004 (SRC-366; giờ không đọc, F-03); không dùng tên thuyền trưởng tàu 336 (F-06); chú thích ảnh VA-02 không viết "khói đạn của Maddox" vì nguồn chỉ ghi "có vẻ" (SRC-392); câu cuối nối sang đêm 4/8 từ phía Việt (F-16: các bài Việt không kể đêm đó); số liệu: không có thêm.
+**Ghi chú:** Phần đầu là lời kể của ông Bột (SRC-395), không phải hồ sơ: các câu "he says", "he remembers" giữ nguyên để không biến thành sự thật; thứ tự phóng lôi 339, 336, 333 trùng bài Nhân Dân 2004 và lời ông Bột; lệch với hồ sơ Mỹ nêu cả hai (Maddox bắn cảnh cáo hay bắn pháo lớn trước; máy bay tới lúc tàu đang áp sát hay lúc rút; ngư lôi có trúng không; Maddox một lỗ đạn súng máy, F-04); không viết "trúng" như sự thật; không dùng tên thuyền trưởng tàu 336 (F-06 còn lệch một nguồn); ông Bột nói năm máy bay, lời dẫn viết "several" để giữ ngân sách số; số trong lời dẫn của cả video: ba tàu, hai ngư lôi mỗi tàu, hai người chết trên tàu 339, hơn ba trăm quả đạn, khoảng mười máy bay (Cát), hai Thượng nghị sĩ: sáu số, hơn giá trị thử năm của PB-17 một số: owner quyết khi nghe thử (có thể bỏ "two men" hay "two torpedoes"); số liệu: hai ngư lôi, hai người chết.
 
-### SC-3 — Đêm 4/8: ngoài khơi, một đêm không chắc chắn (3:49–5:26, 243 chữ)
+### SC-3 — Đêm 4/8: ngoài khơi, một đêm không chắc chắn (4:27–6:04, 243 chữ)
 
 **Lời dẫn:**
 
@@ -95,7 +93,7 @@ Chỉ dùng dữ kiện ở trạng thái Đủ hoặc Lệch của Facts.md; ch
 
 **Ghi chú:** Không đặt đồng hồ chính xác (F-03, F-10); không đọc số ngư lôi (rút gọn so với bản 0.3, giữ ngân sách PB-17); lời khai Turner Joy nêu theo ý chung (SRC-380), không gán nghề; "far out" không đọc số (F-24); Herrick là chỉ huy nhóm đặc nhiệm ở trên Maddox, không phải thuyền trưởng tàu; câu mở và câu cuối nối cảnh về bờ biển Việt Nam (PB-20); số liệu: hơn ba trăm quả đạn.
 
-### SC-4 — Một quyết định ở Washington (5:26–7:14, 271 chữ)
+### SC-4 — Một quyết định ở Washington (6:04–7:52, 271 chữ)
 
 **Lời dẫn:**
 
@@ -117,7 +115,7 @@ Chỉ dùng dữ kiện ở trạng thái Đủ hoặc Lệch của Facts.md; ch
 
 **Ghi chú:** Không đọc cụm từ tiếng Việt cho tới khi owner kiểm cách viết (bản gốc ghi "hanh quan"); câu về Giles theo F-25; giữ vế Hanyok không thấy bằng chứng bị ép và không có bản kế hoạch (F-14) cạnh lời VOV để hai phía cân; thư Johnson gửi Khrushchev (F-30) rút khỏi lời dẫn để cảnh phía Mỹ không quá một phần ba (PB-20), vẫn ở bảng dữ kiện và phần mô tả; câu cuối nối về Việt Nam, chuyển sang SC-5; số liệu: không có.
 
-### SC-5 — Ngày 5/8: chiến tranh vào bờ, một thuyền viên ở Sông Gianh (7:14–9:08, 283 chữ)
+### SC-5 — Ngày 5/8: chiến tranh vào bờ, một thuyền viên ở Sông Gianh (7:52–9:46, 283 chữ)
 
 **Lời dẫn:**
 
@@ -141,7 +139,7 @@ Chỉ dùng dữ kiện ở trạng thái Đủ hoặc Lệch của Facts.md; ch
 
 **Ghi chú:** Quy mô không kích và máy bay mất nêu bằng lời, không đọc số (F-18 là ước tính của Mỹ, F-19 là lời Việt, lệch nhau); câu về Cát gán nguồn một lần (báo Quảng Ninh 2026), không thêm điều ông không nói (không "báo động", không "trực vô tuyến"); số phiếu hai viện không đọc (F-22); số liệu: khoảng mười máy bay (lời Cát), hai Thượng nghị sĩ.
 
-### SC-6 — Một tuần, hai cách nhớ (9:08–10:28, 202 chữ)
+### SC-6 — Một tuần, hai cách nhớ (9:46–11:06, 202 chữ)
 
 **Lời dẫn:**
 
@@ -170,12 +168,12 @@ Mỗi Shorts mở bằng một cảnh, có hook riêng, chỉ dùng dữ kiện 
 
 **Short A — "The night that never happened" (đêm 4/8, nối về bờ biển Việt Nam):** "Night, August 4th, 1964. Two American destroyers open fire into the dark. They fire more than three hundred rounds. The radar shows contacts that vanish after a few sweeps. The sonar hears a noise that, the Maddox's own report says afterward, may have been the ships' own propellers. The commander aboard the Maddox cables that the whole action leaves many doubts. Pilots overhead saw nothing. On the Vietnamese coast, the accounts of that week tell of no battle that night. By noon the next day, American planes are over the coast. Years later, an NSA historian concludes that no attack happened. [F-10, F-11, F-14, F-16, F-17]"
 
-**Short B — "The day Vietnam remembers" (cảnh ba tàu phóng lôi):** "August 2nd, 1964. Dawn. A veteran of the torpedo boat squadron remembers the order that morning: stand ready. Vietnamese accounts say three boats slip out of a base near Hòn Gai in bad weather, led by Nguyễn Xuân Bột on boat 333. They are told to go on, toward an American destroyer. Hours later, there is a fight everyone agrees on, and almost nothing else. Vietnamese newspapers call it the first victory of the Navy. An NSA historian says the boats never reached a proper firing position. [F-02, F-03, F-04, F-09, F-16, F-23, F-32]"
+**Short B — "The day Vietnam remembers" (cảnh ba tàu phóng lôi):** "August 2nd, 1964. Three torpedo boats run all night through heavy seas toward an American destroyer. Each carries two torpedoes and a single light gun. Vietnamese accounts name the man in command: Lieutenant Nguyễn Xuân Bột, on boat 333. Decades later, he remembers the antenna shot away, a torpedo thrown into the sea, and one last run toward the Maddox. There was a fight everyone agrees on, and almost nothing else. An NSA historian says the boats never reached a proper firing position. [F-02, F-04, F-09, F-23, F-36, F-38]"
 
 **Short C — "Same fight, different count" (hai nguồn lệch nhau):** "How many Vietnamese sailors died on August 2nd, 1964? The official press gives one answer. A veteran remembering it decades later gives another. An American study gives a third. Nobody lied about the fight. They counted differently, and remembered differently. This is why we put the source on the screen. [F-05, F-08]"
 
 ## 4. Điều tôi muốn owner biết
-**Bản này đạt PB-20 ở mức nào.** Cảnh phía Mỹ (SC-3, SC-4) còn 514 chữ, 33% (bản 0.3: 699 chữ, 44%). Cảnh mở, trận 2/8, ngày 5/8 và kết ở phía Việt; Bột ở SC-1 và SC-2, Cát ở SC-1 và SC-5 (bản 0.3 chỉ đặt Cát ở SC-5). Mức 3 (người xem trải nghiệm từ vị trí người Việt) chỉ đạt ở những chỗ nguồn cho phép: nguồn Việt chỉ có vài câu về Bột, về tàu 339 và 336, và lời kể của Hùng và Cát; **không có** suy nghĩ, lời nói hay cảm xúc của họ, nên mình không viết. Phần "mắt Việt Nam" sâu hơn cần lời kể trực tiếp thêm (owner phỏng vấn một cựu chiến binh Hải quân, hoặc hồi ký của người trên tàu 333).
+**Bản này đạt PB-20 ở mức nào.** Cảnh phía Mỹ (SC-3, SC-4) còn 514 chữ, 31% (bản 0.3: 699 chữ, 44%). Cảnh mở, trận 2/8 (kể theo lời ông Bột), ngày 5/8 và kết ở phía Việt; Bột ở SC-1 và SC-2, Cát ở SC-1 và SC-5 (bản 0.3 chỉ đặt Cát ở SC-5). Mức 3 (người xem trải nghiệm từ vị trí người Việt) chỉ đạt ở những chỗ nguồn cho phép: nguồn Việt chỉ có vài câu về Bột, về tàu 339 và 336, và lời kể của Hùng và Cát; **không có** suy nghĩ, lời nói hay cảm xúc của họ, nên mình không viết. Phần "mắt Việt Nam" sâu hơn cần lời kể trực tiếp thêm (owner phỏng vấn một cựu chiến binh Hải quân, hoặc hồi ký của người trên tàu 333).
 
 **Điều đã đổi so với bản 0.3.** Thêm Hùng (lệnh sẵn sàng lúc rạng sáng) và Cát ở SC-1; thêm điều phía Việt kể về ngày 2/8 (thứ tự phóng lôi, máy bay bắn vào đội hình, thuyền trưởng tàu 336 hy sinh) và ngày 5/8 (ba đợt, từ Quảng Ninh tới Quảng Bình, một máy bay trúng đạn bỏ chạy, phi công đầu tiên bị bắt); rút SC-3 và SC-4; bỏ thư Johnson gửi Khrushchev và số ngư lôi khỏi lời dẫn; thêm một câu của VOV 2025 (cớ cho các đợt không kích) cạnh vế Hanyok không thấy bằng chứng bị ép; gán nguồn một lần mỗi cảnh.
 

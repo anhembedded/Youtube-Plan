@@ -2,8 +2,8 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.1 (2026-11-14), trích từ [S1 bản 0.4](S1_gulf-of-tonkin-script.md) |
-| Status | Bản trích để thu giọng; **nguồn là S1**: nếu S1 đổi thì làm lại tệp này, và giọng đã thu cho cảnh đổi phải thu lại; chưa qua nghe thử và rà soát (PB-19) |
+| Version | 0.2 (2026-11-14), trích từ [S1 bản 0.5](S1_gulf-of-tonkin-script.md); 0.1 trích từ S1 0.4 |
+| Status | Bản trích để thu giọng; **nguồn là S1**: nếu S1 đổi thì làm lại tệp này, và giọng đã thu cho cảnh đổi phải thu lại; SC-1 và SC-2 đổi so với 0.1; chưa qua nghe thử và rà soát (PB-19) |
 | Task | [EPIC-012B](../../../../../Tasks/epics/EPIC-012_derisk-vietnam-war-vietnamese-eyes/README.md) |
 | Next step | Owner chốt kịch bản (nghe thử, rà soát), rồi thu giọng từng cảnh và đặt tên `SC-1.mp3` đến `SC-6.mp3` (kit ghép bằng `video-join-voice`) |
 
@@ -11,21 +11,21 @@
 | | |
 | :--- | :--- |
 | Nội dung | Lời dẫn tiếng Anh của sáu cảnh, không chữ nào khác: không ghi chú, không mã dữ kiện |
-| Độ dài | 1572 chữ, khoảng 10.5 phút ở 150 chữ mỗi phút (ước tính, chưa đo giọng) |
+| Độ dài | 1667 chữ, khoảng 11.1 phút ở 150 chữ mỗi phút (ước tính, chưa đo giọng) |
 | Cách thu | Một tệp cho mỗi cảnh, thứ tự SC-1 đến SC-6; nghỉ giữa các đoạn do kit đặt (khoảng nghỉ câu và cảnh nằm trong `pack.json`), không cần thêm chữ nghỉ |
 
 ## 1. Tên riêng cần đọc đúng
-Tên tiếng Việt trong lời dẫn: Hòn Gai, Hòn Nẹ, Hòn Mê, Sông Gianh, Quảng Ninh, Quảng Bình, Vạn Hoa (chỉ trên hình), Nguyễn Xuân Bột, Đỗ Xuân Cát, Phạm Văn Hùng, Võ Nguyên Giáp, Hanoi. Tên Mỹ: Maddox, Turner Joy, Ticonderoga, Herrick, Hanyok, Giles, McNamara, Sharp, Phu Bai, Da Nang, Moïse, Alvarez, Morse, Gruening. Giọng AI tiếng Anh thường đọc sai dấu và thanh điệu tiếng Việt: owner (người đọc được tiếng Việt) nghe từng tên và chọn cách viết hay đặt phiên âm cho giọng đọc; ghi cách đã chọn vào mục 3, không đoán (PB-12).
+Tên tiếng Việt trong lời dẫn: Hòn Gai, Hòn Nẹ, Hòn Mê, Sông Gianh, Quảng Ninh, Quảng Bình, Nguyễn Xuân Bột, Đỗ Xuân Cát, Điện Biên Phủ, Võ Nguyên Giáp, Hanoi. Tên Mỹ: Maddox, Turner Joy, Ticonderoga, Herrick, Hanyok, Giles, McNamara, Sharp, Phu Bai, Da Nang, Moïse, Alvarez, Morse, Gruening. Giọng AI tiếng Anh thường đọc sai dấu và thanh điệu tiếng Việt: owner (người đọc được tiếng Việt) nghe từng tên và chọn cách viết hay đặt phiên âm cho giọng đọc; ghi cách đã chọn vào mục 3, không đoán (PB-12).
 
 ## 2. Lời đọc theo cảnh
 
-### SC-1 — Mở: bình minh ở Vạn Hoa, và một thuyền viên ở Sông Gianh (214 chữ)
+### SC-1 — Mở: ba tàu chạy suốt đêm, và một thuyền viên ở Sông Gianh (215 chữ)
 
-August 2nd, 1964. Dawn, on a base near Hòn Gai, in northern Vietnam.
+August 2nd, 1964. Morning, on a rough sea off northern Vietnam.
 
-A veteran of the torpedo boat squadron, Phạm Văn Hùng, remembers the order that morning: stand ready. An American destroyer has entered Vietnamese waters.
+Three torpedo boats have been running all night through heavy waves, from the coast near Hòn Gai toward an island called Hòn Mê. Boats 333, 336 and 339. Each carries two torpedoes, a single light gun, and submachine guns.
 
-Vietnamese accounts say three torpedo boats slip out in bad weather. Boats 333, 336, 339. The man in command is Nguyễn Xuân Bột, riding on 333. By the time they reach the island of Hòn Nẹ, it is half past eight in the morning. They are told to go on, toward another island, Hòn Mê, where the American destroyer, the Maddox, is operating.
+Vietnamese accounts name the man in command: Nguyễn Xuân Bột, a lieutenant riding on 333, who once fought on foot at Điện Biên Phủ. Waiting for them is an American destroyer, one of the most modern in the Navy. In the Vietnamese telling, it is an egg thrown at a rock.
 
 Far to the south, at the port of Sông Gianh, another unit has been stationed since early that year, with three new torpedo boats supplied by the Soviet Union. One of the crew, on boat 326, is Đỗ Xuân Cát. We will meet him again on August 5th.
 
@@ -33,25 +33,23 @@ Two nights after the boats leave, American sailors fire more than three hundred 
 
 In Vietnam, August 2nd is remembered as a victory. In the United States, that week becomes part of the case for widening a war. This is the story of both. It starts with the boats.
 
-### SC-2 — Ngày 2/8: trận chiều 2/8, nhìn từ ba tàu (359 chữ)
+### SC-2 — Ngày 2/8: trận chiều, theo lời người chỉ huy (453 chữ)
 
-The boats are fast, built to cross short stretches of water at speed, and each is armed with torpedoes.
+Hours later, the American destroyer, the USS Maddox, appears off Hòn Mê. Here is the afternoon as Colonel Bột remembers it, decades later.
 
-In the afternoon, the accounts say, they find the Maddox near Hòn Mê, and close in. Boat 339 fires its torpedoes first, from close range. Boat 336 follows a minute later, then 333.
+The boats form a single line. The Maddox speeds up. When the line closes in, the destroyer opens fire with its big guns, and the boats shift into a staircase formation to dodge the shells.
 
-The American records tell the same minutes differently. In his study for the NSA, the historian Robert Hanyok writes that the Maddox picked the boats up on radar, and fired three warning shots as they came on. The Pentagon's own chronology, published the next day, mentions the warning shots too, and says they did not slow the boats. In Hanyok's reconstruction, the boats were chasing from behind and never reached a proper firing position.
+Boat 339 fires its torpedoes first. They miss. Then, he says, several American planes come in and hit 339 in its engine room. Two men are killed, and the boat drifts.
 
-On one thing everyone agrees. A fight happened.
+Boat 336 fires next, and misses too. On the way out it is hit. Its captain dies on the spot. The deputy, wounded, keeps command.
 
-The Maddox calls for help. The planes come from the carrier Ticonderoga. The Maddox's own gunfire has knocked out her air-search radar, so the pilots have to be talked in by radio.
+On Bột's boat, 333, the antenna is shot away, so he cannot report to anyone. One of the two torpedoes is hit, and he orders it thrown into the sea. With one torpedo left, he pushes the boat to full speed, to reach the destroyer's side. The small gun opens up. At the last moment, the torpedo goes. He remembers the Maddox turning, too late; an explosion; his crew shouting that they hit it. American sailors run across the deck, and the big guns fall silent. Then more planes arrive, firing rockets. Some twenty minutes later, he says, the Maddox and the planes pull away.
 
-On the boats, the planes arrive overhead. Vietnamese accounts say they fire into the formation. Boat 339 is hit in its engine room by several planes at once. The captain of boat 336 is killed. By the American records, the Crusaders attack the retreating boats with rockets and cannon; the rockets miss, the cannon hit. One boat is left dead in the water and burning. The other two get away to the north.
+The American records tell the same afternoon differently. In his study for the NSA, the historian Robert Hanyok writes that the Maddox picked the boats up on radar, and fired three warning shots as they came on. The Pentagon's own chronology, published the next day, mentions the warning shots too, and says they did not slow the boats. In Hanyok's reconstruction, the boats were chasing from behind and never reached a proper firing position. By the American account, the Maddox ends the day with a single bullet hole.
 
-Vietnamese accounts remember a plane shot down, another on fire. The American records say one jet was damaged, and landed safely at Da Nang.
+The planes, in those records, come from the carrier Ticonderoga, and attack the boats as they retreat. The Maddox's own gunfire has knocked out her air-search radar, so the pilots have to be talked in by radio. The rockets miss. The cannon hit. One boat is left dead in the water and burning. The other two get away to the north. One jet is damaged, and lands safely at Da Nang.
 
-How many Vietnamese sailors died depends on who you ask: the official press, a veteran remembering it decades later, and the American study do not match.
-
-The Maddox, by the American account, ends the day with a single bullet hole. Vietnamese accounts say it was hit and forced to pull back.
+On one thing everyone agrees. A fight happened. How many Vietnamese sailors died depends on who you ask: the colonel, the official press, and the American study do not match.
 
 By evening, the first fight is over. For the men on the boats, it will be remembered as a victory. Two days later, a second attack is reported, far out at sea, on a night that the Vietnamese accounts of those days do not describe.
 
