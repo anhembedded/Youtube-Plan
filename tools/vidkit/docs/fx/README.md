@@ -7,7 +7,7 @@
 - **Không làm:** nêu quy tắc của kênh hay ngách (ví dụ "cảnh nào phải có hiệu ứng nào", CH-15 của AMN-8): đó là bộ quy tắc của gói ngách (D-076, D-077).
 - **Giới hạn:** bảng là đăng ký, có thể rộng hơn năm cột (quy tắc tài liệu 14). Test `test_effect_index.py` bắt máy việc bảng và mã lệch nhau.
 - **Xong khi:** mọi hiệu ứng ở trạng thái "đã cài" có lớp, ví dụ chạy được, ảnh vàng (VK-13) và test; hiệu ứng "dự kiến" chưa có lớp.
-- **Chờ:** owner xem clip mẫu của các hiệu ứng mới (đã cài đủ FX-01 đến FX-16) ở EPIC-009P.
+- **Chờ:** owner xem clip mẫu của các hiệu ứng mới (đã cài đủ FX-01 đến FX-17) ở EPIC-009P.
 - **Tiếp theo:** thêm hiệu ứng mới khi cần (một hàng mới, một class, một ảnh vàng) theo thứ tự bảng.
 
 Clip demo của từng hiệu ứng (có tiếng động): [demos/fx](../../demos/fx/README.md).
@@ -33,6 +33,7 @@ Cột "Loại": `motion` (đưa hệ số phóng theo thời gian cho lớp ản
 | FX-14 | Subtitles | `SubtitleLayer` | layer | có | đã cài | — |
 | FX-15 | Timeline | `Timeline` | layer | có | đã cài | — |
 | FX-16 | Detail grid | `DetailGrid` | layer | có | đã cài | — |
+| FX-17 | Footage clip | `FootageLayer` | layer | có | đã cài | — |
 
 Ghi chú: tên và số thứ tự của FX-01 đến FX-10 giữ trùng danh mục của kênh AMN-8 để tra chéo cho dễ, nhưng bộ công cụ chỉ cài phần **kỹ thuật chung** của mỗi hiệu ứng (ví dụ thẻ có chữ và bản đồ có tuyến); nội dung riêng của kênh (chữ trong thẻ, quy tắc "bản đồ không vẽ biên giới", VK-17) là dữ liệu hay quy tắc của gói ngách.
 

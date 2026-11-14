@@ -83,6 +83,7 @@ Bộ công cụ nằm ở [`tools/vidkit/`](../../tools/vidkit/docs/README.md) (
 | **Lịch cảnh (schedule)** | Dãy `Slot` (khung bắt đầu, số khung) đổi từ biên cảnh theo giây thực (`Scheduler`). |
 | **Lớp mờ (opaque layer)** | Lớp bọc hàm cũ (`FnLayer`) mà siêu dữ liệu không đáng tin; kiểm chất lượng chỉ cảnh báo, không kết luận. |
 | **Camera** | Đường đi của vùng cắt trên ảnh nguồn theo thời gian, dùng chung cho mọi lớp cần thẳng hàng (VK-06, [core](../../tools/vidkit/docs/modules/core.md)). |
+| **Đoạn phim (FX-17)** | Hiệu ứng phát một đoạn của tệp video trong khung (`FootageLayer`, VK-63): giây vào, tốc độ, vừa khung, hạt phim, tối góc, mờ vào ra; tiếng gốc bỏ. Nguồn đoạn phim là cổng `FootageSource` (`core`) cài bằng `FfmpegFootageSource` (`media`), trả `FootageClip`: một dãy khung theo số thứ tự ([fx](../../tools/vidkit/docs/modules/fx.md)). |
 | **Lint tĩnh** | Kiểm lỗi trên mô tả cảnh mà không dựng khung (đứng yên quá lâu, thiếu dòng nguồn, chồng chữ). |
 | **Ảnh vàng (golden frame)** | Khung đã lưu để so với khung dựng ra; đổi ảnh vàng cần lý do ghi cùng commit. |
 | **Bốn tầng test** | unit, module, integration, regression, mỗi tầng chứng minh một việc khác nhau (quy tắc mã §3). |

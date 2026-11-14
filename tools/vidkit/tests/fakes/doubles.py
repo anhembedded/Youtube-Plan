@@ -5,7 +5,7 @@ from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont
 
-from vidkit.core import Canvas, Composition, Ctx, FontSource, MediaFacts, Picture, Reporter, Theme
+from vidkit.core import Canvas, Composition, Ctx, FontSource, FootageClip, FootageSource, MediaFacts, Picture, Reporter, Theme
 from vidkit.core import PillowTextRenderer
 from vidkit.niche import ImageSource
 from vidkit.project import Clock
@@ -188,3 +188,42 @@ class CopyDecoder(AudioDecoder):
     def decode(self, source, out):
         Path(out).write_bytes(Path(source).read_bytes())
         return Path(out)
+
+
+class FakeFootageClip(FootageClip):
+    """A run of ready-made pictures, so a test can tell which frame was drawn; an index outside the run gives the nearest frame."""
+
+    def __init__(self, images: list[Image.Image], fps: float = 10.0) -> None:
+        self._images, self._fps = list(images), fps
+
+    @property
+    def size(self):
+        return self._images[0].size
+
+    @property
+    def fps(self):
+        return self._fps
+
+    @property
+    def frames(self):
+        return len(self._images)
+
+    def frame(self, index):
+        return self._images[max(0, min(len(self._images) - 1, index))].copy()
+
+
+def flat_footage(colours, size=(72, 48), fps=10.0) -> FakeFootageClip:
+    """A clip with one flat colour for each frame."""
+    return FakeFootageClip([Image.new("RGB", size, c) for c in colours], fps)
+
+
+class FakeFootageSource(FootageSource):
+    """Gives a clip of `length` seconds in total whatever the file; it keeps what it was asked for in `calls`."""
+
+    def __init__(self, length: float = 10.0) -> None:
+        self.length, self.calls = length, []
+
+    def open(self, path, start, seconds, fps):
+        self.calls.append((Path(path), start, seconds, fps))
+        n = max(1, round(max(0.0, min(seconds, self.length - start)) * fps))
+        return flat_footage([(min(255, 10 + i * 4), 20, 30) for i in range(n)], fps=fps)

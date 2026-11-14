@@ -1,0 +1,105 @@
+jQuery(function() {
+    var windowWidth = jQuery(window).width();
+    
+    positionMetaData();
+    moveLeftNav();
+    
+    jQuery(window).on("resize", function() {
+        positionMetaData();
+        let widthChanged = windowWidth !== jQuery(window).width();
+        windowWidth = jQuery(window).width();
+        if (widthChanged) {
+            moveLeftNav();
+        }
+    });
+});
+
+function moveLeftNav() {
+    let lnavWrapper = jQuery('#lnavWrapper');
+    lnavWrapper.css('height', '');
+    let isExpanded = lnavWrapper.hasClass('in');
+    // Expand the left nav so the height is correct
+    if (!lnavWrapper.hasClass('collapse')) {
+        lnavWrapper.addClass('collapse');
+        if (!isExpanded) {
+            lnavWrapper.addClass('in');
+        }
+    }
+    
+    // move lnavWrapper above library logo container if it is there
+    if (window.matchMedia("(max-width: 767px)").matches) {
+        lnavWrapper.insertBefore(jQuery('#breadcrumbContainer'));
+    } else {
+        if (jQuery('#libraryLogoContainer').size() > 0) {
+            lnavWrapper.insertAfter(jQuery('#libraryLogoContainer'));
+        } else {
+            jQuery('.leftContainer').prepend(lnavWrapper);
+        }
+
+        lnavWrapper.removeClass('collapse');
+    }
+
+    if (window.matchMedia("(max-width: 767px)").matches && !isExpanded) {
+        lnavWrapper.removeClass('in');
+    }
+}
+function positionMetaData() {
+    if (window.matchMedia("(max-width: 767px)").matches && jQuery("div.meta").parent().hasClass("leftContainer")) {
+        jQuery("div.meta").detach().insertAfter(jQuery(".bottomContainer .rightContainer"));
+    } else if (window.matchMedia("(min-width: 768px)").matches && !jQuery("div.meta").parent().hasClass("leftContainer")) {
+        jQuery("div.meta").detach().appendTo(jQuery(".bottomContainer .leftContainer"));
+    }
+}
+function openPrintWindow () {
+    var cssText = '.titleContainer {\
+        font-family: "roboto slab", serif !important;\
+        font-size: 30px !important;\
+        font-weight: 700;\
+        line-height: 33px;\
+        margin: 0 0 5px 0;\
+        color: @nhhc-dark-gray;\
+    }\
+    \
+    .titleContainer p {\
+        font-family: "roboto slab", serif !important;\
+        font-size: 30px !important;\
+        font-weight: 700;\
+        line-height: 33px;\
+        margin: 0 0 5px 0;\
+        color: @nhhc-dark-gray;\
+    }\
+    \
+    .subtitleContainer {\
+        font-family: "roboto slab";\
+        font-size: 22px;\
+        font-weight: 600;\
+        color: #052534;\
+        margin: 0 0 10px 0;\
+    }\
+    \
+    .subtitleContainer p{\
+        font-family: "roboto slab";\
+        font-size: 22px;\
+        font-weight: 600;\
+        color: #052534;\
+        margin: 0 0 10px 0;\
+    }\
+    ';
+
+    var $rightContainer = $("#rightContainer").clone();
+    $rightContainer.find('#publishedDate').remove();
+    $rightContainer.find('script[type="text/javascript"]').remove();
+	$rightContainer.find('div[id^="tableModal"]').remove();
+    var pageHtml = $rightContainer.html();
+
+    var w = window.open("", "", "width=auto,height=800");
+    w.document.open().write(pageHtml);
+    w.document.title = "Print Document";
+    w.document.close();
+
+    var style = w.document.createElement("style");
+    style.appendChild(w.document.createTextNode(cssText));
+    w.document.head.appendChild(style);
+    
+    return false;
+}

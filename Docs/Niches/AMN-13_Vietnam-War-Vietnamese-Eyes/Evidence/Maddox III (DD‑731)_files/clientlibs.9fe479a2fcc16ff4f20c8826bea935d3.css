@@ -1,0 +1,77 @@
+/* Declare fonts */
+@font-face {
+  font-family: 'Open Sans';
+  src: url('../../../../etc/clientlibs/history/fonts/opensans-regular-webfont.eot');
+  src: url('../../../../etc/clientlibs/history/fonts/opensans-regular-webfont.eot?#iefix') format('embedded-opentype'), url('../../../../etc/clientlibs/history/fonts/opensans-regular-webfont.woff') format('woff'), url('../../../../etc/clientlibs/history/fonts/opensans-regular-webfont.ttf') format('truetype'), url('../../../../etc/clientlibs/history/fonts/opensans-regular-webfont.svg#open_sansregular') format('svg');
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Open Sans';
+  src: url('../../../../etc/clientlibs/history/fonts/opensans-bold-webfont.eot');
+  src: url('../../../../etc/clientlibs/history/fonts/opensans-bold-webfont.eot?#iefix') format('embedded-opentype'), url('../../../../etc/clientlibs/history/fonts/opensans-bold-webfont.woff') format('woff'), url('../../../../etc/clientlibs/history/fonts/opensans-bold-webfont.ttf') format('truetype'), url('../../../../etc/clientlibs/history/fonts/opensans-bold-webfont.svg#open_sansbold') format('svg');
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Roboto Slab';
+  src: url('../../../../etc/clientlibs/history/fonts/robotoslab-regular-webfont.eot');
+  src: url('../../../../etc/clientlibs/history/fonts/robotoslab-regular-webfont.eot?#iefix') format('embedded-opentype'), url('../../../../etc/clientlibs/history/fonts/robotoslab-regular-webfont.woff') format('woff'), url('../../../../etc/clientlibs/history/fonts/robotoslab-regular-webfont.ttf') format('truetype'), url('../../../../etc/clientlibs/history/fonts/robotoslab-regular-webfont.svg#roboto_slabregular') format('svg');
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Roboto Slab';
+  src: url('../../../../etc/clientlibs/history/fonts/robotoslab-bold-webfont.eot');
+  src: url('../../../../etc/clientlibs/history/fonts/robotoslab-bold-webfont.eot?#iefix') format('embedded-opentype'), url('../../../../etc/clientlibs/history/fonts/robotoslab-bold-webfont.woff') format('woff'), url('../../../../etc/clientlibs/history/fonts/robotoslab-bold-webfont.ttf') format('truetype'), url('../../../../etc/clientlibs/history/fonts/robotoslab-bold-webfont.svg#roboto_slabbold') format('svg');
+  font-weight: 700;
+  font-style: normal;
+}
+.no-padding {
+  padding: 0;
+}
+.hidden {
+  display: none;
+}
+a.annotation-popup-close {
+  float: none;
+}
+.annotation-popup-content a,
+.ep_footnoteContainer a {
+  float: none;
+}
+.footnote ol {
+  counter-reset: item;
+  margin-left: 0;
+  padding-left: 0;
+}
+.footnote li {
+  display: block;
+  margin-bottom: .5em;
+  margin-left: 2em;
+}
+.footnote li::before {
+  display: inline-block;
+  content: "Footnote " counter(item, lower-roman) ": ";
+  counter-increment: item;
+  width: 6em;
+  margin-left: -1em;
+}
+.footnoteHeader {
+  font-weight: 700;
+}
+hr {
+  display: block;
+  position: relative;
+  padding: 0;
+  margin: 8px auto;
+  height: 0;
+  width: 100%;
+  max-height: 0;
+  font-size: 1px;
+  line-height: 0;
+  clear: both;
+  border: none;
+  border-top: 1px solid #aaaaaa;
+  border-bottom: 1px solid #ffffff;
+}

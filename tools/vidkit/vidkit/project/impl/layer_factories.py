@@ -2,13 +2,13 @@
 from __future__ import annotations
 
 from vidkit.core import DictRegistry, Registry, VidkitError
-from vidkit.fx import (CARD_STYLES, CardLine, DetailGrid, GridCell, Timeline, ImageLayer, InfoCard, Loupe, MapJourney, MicroPush, PanTiltReveal, QuestionCard, ScaleBracket, SplitCompare, Spotlight, TwoLayerCard)
+from vidkit.fx import (CARD_STYLES, CardLine, DetailGrid, FootageLayer, GridCell, Timeline, ImageLayer, InfoCard, Loupe, MapJourney, MicroPush, PanTiltReveal, QuestionCard, ScaleBracket, SplitCompare, Spotlight, TwoLayerCard)
 from vidkit.scene import Layer
 
 from ..contracts.video_builder import LayerFactory
 from ..models.video_build import SceneScope
 
-__all__ = ["BracketFactory", "CardFactory", "GridFactory", "JourneyFactory", "LoupeFactory", "PanFactory", "PushFactory", "SpotlightFactory", "SplitFactory", "TimelineFactory", "standard_layer_registry"]
+__all__ = ["BracketFactory", "CardFactory", "FootageFactory", "GridFactory", "JourneyFactory", "LoupeFactory", "PanFactory", "PushFactory", "SpotlightFactory", "SplitFactory", "TimelineFactory", "standard_layer_registry"]
 
 
 def need(spec: dict, key: str, scope: SceneScope):
@@ -179,6 +179,37 @@ class GridFactory(LayerFactory):
         return DetailGrid(scope.pictures[a], box_of(spec, scope, "focus"), scope.pictures[b], cells, scope.sampler, scope.source, span_of(spec, scope), **extra)
 
 
+class FootageFactory(LayerFactory):
+    """FX-17: `{"fx": "FX-17", "clip": "VA-41", "from": 6.0, "span": [0, 8], "fit": "cover", "focus": [0.5, 0.5], "speed": 1.0, "push": 0.02, "grain": 0.06, "vignette": 0.3, "fade": 0.5}`:
+    the video file named by `clips` of the scene file plays from clip second `from` for the length of the span (times `speed`); a span longer than the clip has is a VidkitError
+    that says how long it can be. `fade` is one number or `[in, out]` seconds. The layer paints the whole frame, so it is the bottom layer (VK-63).
+
+    >>> FootageFactory().make.__name__
+    'make'
+    """
+
+    def make(self, spec: dict, scope: SceneScope) -> Layer:
+        va = need(spec, "clip", scope)
+        if va not in scope.clips or scope.footage is None or scope.fps is None:
+            raise VidkitError(f"the {spec.get('fx', 'FX-17')} entry names the clip {va}, which `clips` of the scene file does not list", scene=scope.name,
+                              fix='add "clips": {"%s": "../clips/<file>.mp4"} to the scene file, relative to the images folder' % va)
+        span, speed = span_of(spec, scope), float(spec.get("speed", 1.0))
+        seconds, start = (span[1] - span[0]) * speed, float(spec.get("from", 0.0))
+        clip = scope.footage.open(scope.clips[va], start, seconds + 1.0 / scope.fps, float(scope.fps))
+        have = clip.frames / clip.fps
+        if have < seconds - 1.0 / scope.fps:
+            raise VidkitError(f"the {spec.get('fx', 'FX-17')} entry plays {seconds:.2f} s of {va} from {start:g} s but the clip has only {have:.2f} s from there", scene=scope.name,
+                              fix=f"shorten the span to {have / speed:.2f} s, lower `speed` or start `from` earlier")
+        fade = spec.get("fade", 0.0)
+        fade = (float(fade[0]), float(fade[1])) if isinstance(fade, (list, tuple)) else (float(fade), float(fade))
+        extra = {k: float(spec[k]) for k in ("push", "grain", "vignette") if k in spec}
+        if "fit" in spec:
+            extra["fit"] = str(spec["fit"])
+        if "focus" in spec:
+            extra["focus"] = (float(spec["focus"][0]), float(spec["focus"][1]))
+        return FootageLayer(clip, scope.sampler, scope.source, span, speed=speed, fade=fade, seed=int(spec.get("seed", 0)), **extra)
+
+
 class TimelineFactory(LayerFactory):
     """FX-15: `{"fx": "FX-15", "entries": [["heading", "line"], ...], "figure": ["2,000+", "YEARS"]}`.
 
@@ -196,14 +227,14 @@ CARDS = (("FX-07", InfoCard), ("FX-09", QuestionCard), ("FX-10", TwoLayerCard))
 
 
 def standard_layer_registry() -> Registry:
-    """The layer factories of the catalogue by effect ID (FX-01 to FX-10, FX-15, FX-16); a new effect is one more `register` call (VK-14).
+    """The layer factories of the catalogue by effect ID (FX-01 to FX-10, FX-15 to FX-17); a new effect is one more `register` call (VK-14).
 
     >>> standard_layer_registry().names()[:3]
     ['FX-01', 'FX-02', 'FX-03']
     """
     registry = DictRegistry()
     for fx_id, factory in (("FX-01", PushFactory), ("FX-02", PanFactory), ("FX-03", SpotlightFactory), ("FX-04", BracketFactory), ("FX-05", LoupeFactory),
-                           ("FX-06", SplitFactory), ("FX-08", JourneyFactory), ("FX-15", TimelineFactory), ("FX-16", GridFactory)):
+                           ("FX-06", SplitFactory), ("FX-08", JourneyFactory), ("FX-15", TimelineFactory), ("FX-16", GridFactory), ("FX-17", FootageFactory)):
         registry.register(fx_id, factory)
     for fx_id, card in CARDS:
         registry.register(fx_id, lambda card=card: CardFactory(card))

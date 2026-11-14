@@ -4,6 +4,7 @@ from .contracts.canvas import Canvas
 from .contracts.easing import Easing
 from .contracts.effect import Effect
 from .contracts.fonts import FontSource
+from .contracts.footage import FootageClip, FootageSource
 from .contracts.frame_blender import FrameBlender
 from .contracts.image_sampler import ImageSampler
 from .contracts.interpolator import Interpolator
@@ -33,5 +34,5 @@ from .models.span import Span
 from .models.text import TextShadow, TextStyle
 from .models.types import Colour, Composition, Frame, MediaFacts, Picture, Theme
 
-__all__ = ["Affine", "Effect", "PaddedLanczosSampler", "Camera", "CameraFactory", "CropPath", "CropPlanner", "FixedPointCropPath", "FocusCropPlanner", "ImageCamera", "ImageSampler", "PlannedCameraFactory", "DictRegistry", "Easing", "FrameBlender", "Interpolator", "LinearEasing", "LinearInterpolator", "PillowFrameBlender", "Registry", "Loudness", "SoundCue", "SoundMixer", "SmoothStep", "SpringEasing", "CameraBox", "CameraKey", "Canvas", "Crop", "CropKey", "Rect", "Span", "TextShadow", "TextStyle", "Colour", "Composition", "Ctx", "FontSource", "Frame", "MediaFacts", "Picture", "PillowCanvas",
+__all__ = ["Affine", "Effect", "PaddedLanczosSampler", "Camera", "CameraFactory", "CropPath", "CropPlanner", "FixedPointCropPath", "FocusCropPlanner", "ImageCamera", "ImageSampler", "PlannedCameraFactory", "DictRegistry", "Easing", "FootageClip", "FootageSource", "FrameBlender", "Interpolator", "LinearEasing", "LinearInterpolator", "PillowFrameBlender", "Registry", "Loudness", "SoundCue", "SoundMixer", "SmoothStep", "SpringEasing", "CameraBox", "CameraKey", "Canvas", "Crop", "CropKey", "Rect", "Span", "TextShadow", "TextStyle", "Colour", "Composition", "Ctx", "FontSource", "Frame", "MediaFacts", "Picture", "PillowCanvas",
            "PillowTextRenderer", "Reporter", "TextRenderer", "Theme", "Transform", "VidkitError"]

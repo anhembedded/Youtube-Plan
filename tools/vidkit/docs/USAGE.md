@@ -62,6 +62,7 @@ Ví dụ đầy đủ: `produce/VP-001_en/scenes.json` của video 07. Khung:
   "lang": "en",
   "tail": 4.0,
   "pictures": {"VA-01": "tên-tệp.jpg"},
+  "clips": {"VA-41": "../clips/VA-41_ten-phim.mp4"},
   "voice_mean_db": -18.9,
   "sound_levels": {"SFX-04": -14},
   "loudness": {"lufs": -14, "true_peak_db": -1.5},
@@ -93,6 +94,7 @@ Ví dụ đầy đủ: `produce/VP-001_en/scenes.json` của video 07. Khung:
 | FX-08 | `camera`, `points`, `draw_seconds` |
 | FX-15 | `entries`, `figure`, `span` |
 | FX-16 | `pictures` (ảnh trên, ảnh dưới), `focus` (hộp của ảnh trên), `cells` (mỗi ô `{"box", "label", "at", "margin"}`: `at` là giây hay cụm lời), `columns` (2), `split` (0,5: phần chiều cao cho ảnh trên), `slide` (0,4), `push`, `margin`, `span`, `since` (giây tính chuyển động đẩy của ảnh trên, mặc định đầu `span`: đặt 0 khi nối sau một FX-06 để ảnh trên không nhảy lại cỡ ban đầu) |
+| FX-17 (đoạn phim, VK-63) | `clip` (VA ID trong `clips`, đường dẫn tính từ thư mục ảnh), `from` (giây trong clip, mặc định 0), `span` (độ dài đoạn phát, nhân `speed`), `speed` (1), `fit` (`cover` hay `contain`), `focus` (`[x, y]`, 0 đến 1, mặc định giữa), `push` (đẩy chậm mỗi giây), `grain` (hạt phim 0 đến 1), `vignette` (tối bốn góc 0 đến 1), `fade` (giây mờ vào ra, một số hay `[vào, ra]`), `seed`; clip được cắt một lần vào `build/footage/` của dự án; span dài hơn clip là lỗi; tiếng của clip bị bỏ |
 | FX-14 (phụ đề) | tự thêm theo kiểu phụ đề; `highlight` tô từ đang nói |
 
   Một mục có thể kèm `"map": {"layers": [...], "names": [...]}` ghi điều bản đồ vẽ, để gói ngách kiểm chính sách bản đồ; nếu gói đặt `map.declare_for` (ví dụ `["FX-08"]`), hiệu ứng đó bắt buộc khai báo, quên là lỗi `MAP-UNDECLARED`.

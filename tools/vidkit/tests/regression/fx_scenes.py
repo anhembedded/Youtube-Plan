@@ -7,12 +7,12 @@ from __future__ import annotations
 
 from pathlib import Path
 
-from PIL import Image
+from PIL import Image, ImageDraw
 
-from tests.fakes.doubles import make_ctx, make_picture
+from tests.fakes.doubles import FakeFootageClip, make_ctx, make_picture
 from vidkit.core import (CameraBox, CameraKey, FocusCropPlanner, PaddedLanczosSampler, PillowCanvas, PillowFrameBlender, PlannedCameraFactory, SmoothStep)
 from vidkit.fx import (ImageLayer, InfoCard, Loupe, MapJourney, MicroPush, PanTiltReveal, QuestionCard, ScaleBracket, SoftOpen, SplitCompare, Spotlight,
-                       SubtitleLayer, Timeline, TwoLayerCard, Wipe, DetailGrid, GridCell)
+                       SubtitleLayer, Timeline, TwoLayerCard, Wipe, DetailGrid, FootageLayer, GridCell)
 from vidkit.scene import Crossfade
 
 GOLDEN = Path(__file__).parent / "golden" / "fx"
@@ -22,6 +22,18 @@ CAM = PlannedCameraFactory(FocusCropPlanner(0.5, SIZE[1]), SmoothStep()).build(
     [CameraKey(0.0, CameraBox(200, 150, 300)), CameraKey(4.0, CameraBox(230, 150, 200))], PIC.image.size, SIZE)
 BOX = (120, 120, 280, 180)
 T = 2.0
+
+
+def archive_film() -> FakeFootageClip:
+    """Twenty frames of a flat grey 3:2 picture with a dark building that moves one step to the right in every frame (VK-63)."""
+    frames = []
+    for i in range(20):
+        im = Image.new("RGB", (144, 96), (150, 150, 146))
+        d = ImageDraw.Draw(im)
+        d.rectangle((10 + 4 * i, 40, 50 + 4 * i, 96), fill=(40, 40, 44))
+        d.rectangle((0, 84, 144, 96), fill=(90, 90, 86))
+        frames.append(im)
+    return FakeFootageClip(frames, 10.0)
 
 
 def sampler() -> PaddedLanczosSampler:
@@ -62,6 +74,7 @@ def cases() -> dict[str, tuple]:
         "FX-11": (blended(Crossfade(PillowFrameBlender())), blended(Crossfade(PillowFrameBlender()), 0.0)),
         "FX-12": (blended(SoftOpen(PillowFrameBlender()), 0.4), blended(SoftOpen(PillowFrameBlender()), 0.0)),
         "FX-13": (blended(Wipe()), blended(Wipe(), 0.0)),
+        "FX-17": (frame_of(FootageLayer(archive_film(), sampler(), "NARA", SPAN, grain=0.08, vignette=0.45, seed=3)), frame_of(plain)),
         "FX-16": (frame_of(DetailGrid(PIC, BOX, OTHER, [GridCell(BOX, "ROBE", 0.5), GridCell((250, 60, 380, 200), "HEAD", 1.0), GridCell((240, 50, 390, 210), "EAR", 1.5),
                                                         GridCell((0, 0, 400, 300), "WHOLE", 5.0, 1.05)], sampler(), "A | B", SPAN)), frame_of(base())),
         "FX-15": (frame_of(base(), Timeline([("ca. 5th-2nd c. BCE", "this sword"), ("19th century", "similar swords")], SPAN, figure=("2,000+", "YEARS"))), frame_of(base())),

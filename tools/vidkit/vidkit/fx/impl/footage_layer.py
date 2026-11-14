@@ -1,0 +1,106 @@
+"""FX-17: a short piece of archive film played in the frame, with grain, a dark edge and fades."""
+from __future__ import annotations
+
+import random
+
+from PIL import Image, ImageChops
+
+from vidkit.core import Canvas, Crop, Ctx, FootageClip, ImageSampler, Picture, VidkitError
+
+from ..contracts.overlay import Overlay
+
+__all__ = ["FootageLayer"]
+
+FITS = ("cover", "contain")
+TILE = 256                        # side of the grain tile in pixels
+
+
+class FootageLayer(Overlay):
+    """Plays `clip` from its first frame at the start of `span`, `speed` clip seconds for each scene second; frame `i` of the clip is shown at `span[0] + i / (speed * clip.fps)`.
+    `fit` `cover` fills the frame and cuts what does not fit (around `focus`, the share of the picture that stays in the middle, 0.5 and 0.5), `contain` keeps the whole picture
+    on black. `push` is a slow zoom per second like FX-01. `grain` (0 to 1) adds film grain made from a tile drawn with `seed`, shifted by the frame number, so a frame depends only
+    on `t`; `vignette` (0 to 1) darkens the edges; `fade` is the seconds to fade in and out over what lies below. It paints the whole frame, so it is the bottom layer.
+
+    >>> FootageLayer(None, None, "NARA", (0.0, 2.0)).fx_id
+    'FX-17'
+    """
+    fx_id, title = "FX-17", "Footage clip"
+    kind, text = "image", ""
+
+    def __init__(self, clip: FootageClip, sampler: ImageSampler, source: str, span: tuple[float, float], speed: float = 1.0, fit: str = "cover",
+                 focus: tuple[float, float] = (0.5, 0.5), push: float = 0.0, grain: float = 0.0, vignette: float = 0.0, fade: tuple[float, float] = (0.0, 0.0), seed: int = 0) -> None:
+        if speed <= 0 or fit not in FITS or not all(0.0 <= v <= 1.0 for v in (*focus, grain, vignette)) or min(fade) < 0 or sum(fade) > span[1] - span[0]:
+            raise VidkitError(f"FX-17 needs a speed above 0, a fit of {' or '.join(FITS)}, a focus, grain and vignette between 0 and 1 and fades that fit the span, got speed {speed}, "
+                              f"fit {fit!r}, focus {focus}, grain {grain}, vignette {vignette}, fade {fade}", fix="use `speed` 1, `fit` cover, `grain` 0.05, `vignette` 0.3, `fade` 0.5")
+        self._clip, self._sampler, self._source, self._span, self._speed, self._fit = clip, sampler, source, span, speed, fit
+        self._focus, self._push, self._grain, self._vignette, self._fade = focus, push, grain, vignette, fade
+        self._tile = self._grain_tile(grain, seed) if grain > 0 else None
+
+    @staticmethod
+    def _grain_tile(grain: float, seed: int) -> Image.Image:
+        """A square of grey noise around mid grey, drawn from `seed` alone."""
+        rng, sigma = random.Random(seed), grain * 64.0
+        return Image.frombytes("L", (TILE, TILE), bytes(min(255, max(0, round(rng.gauss(128, sigma)))) for _ in range(TILE * TILE)))
+
+    @property
+    def moving(self) -> bool:
+        return True
+
+    @property
+    def span(self) -> tuple[float, float]:
+        return self._span
+
+    @property
+    def source(self) -> str:
+        return self._source
+
+    @property
+    def seconds_needed(self) -> float:
+        """Seconds of the clip the span plays."""
+        return (self._span[1] - self._span[0]) * self._speed
+
+    def amount(self, t: float) -> float:
+        start, end = self._span
+        if not start <= t < end:
+            return 0.0
+        fin, fout = self._fade
+        return min(1.0, (t - start) / fin if fin else 1.0, (end - t) / fout if fout else 1.0)
+
+    def index(self, t: float) -> int:
+        """The clip frame shown at scene time `t`."""
+        return max(0, min(self._clip.frames - 1, int((t - self._span[0]) * self._speed * self._clip.fps + 1e-6)))
+
+    def _crop(self, size: tuple[int, int], frame: tuple[int, int], t: float) -> Crop:
+        (w, h), (iw, ih) = size, frame
+        fit = min if self._fit == "cover" else max
+        zoom = max(1.0 + self._push * (t - self._span[0]), 0.1)
+        cw = fit(iw, ih * w / h) / zoom
+        ch = cw * h / w
+        spots = [(self._focus[0] * iw - cw / 2, iw - cw), (self._focus[1] * ih - ch / 2, ih - ch)]
+        left, top = ((max(0.0, min(want, room)) if room >= 0 and self._fit == "cover" else room / 2) for want, room in spots)
+        return Crop(left, top, cw)
+
+    def _shade(self, image: Image.Image, n: int) -> Image.Image:
+        if self._tile is not None:
+            noise = Image.new("L", image.size, 128)
+            ox, oy = (n * 97) % TILE, (n * 61) % TILE
+            for y in range(-oy, image.size[1], TILE):
+                for x in range(-ox, image.size[0], TILE):
+                    noise.paste(self._tile, (x, y))
+            image = ImageChops.add(image, Image.merge("RGB", (noise, noise, noise)), 1.0, -128)
+        if self._vignette > 0:
+            ramp = Image.radial_gradient("L").resize(image.size, Image.BILINEAR)
+            mask = ramp.point(lambda v: round(self._vignette * max(0, v - 96) * 255 / 159))
+            image = Image.composite(Image.new("RGB", image.size, (0, 0, 0)), image, mask)
+        return image
+
+    def draw(self, canvas: Canvas, t: float, ctx: Ctx) -> None:
+        n = self.index(t)
+        frame = self._clip.frame(n)
+        picture = Picture(frame.convert("RGBA"), (0, 0, 0))
+        shown = self._shade(self._sampler.sample(picture, self._crop(canvas.size, frame.size, t), canvas.size).convert("RGB"), n)
+        a = self.amount(t)
+        if a >= 1.0:
+            canvas.paste(shown, (0, 0))
+        else:
+            canvas.composite(shown.convert("RGBA"), a)

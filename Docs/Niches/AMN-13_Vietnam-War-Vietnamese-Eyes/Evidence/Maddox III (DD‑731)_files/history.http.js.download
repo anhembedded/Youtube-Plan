@@ -1,0 +1,50 @@
+var historyHttp = (function($) {
+
+    var isValidUrl = function(str) {
+        var pattern = new RegExp('^(https?:\/\/)?'+ // protocol
+        '((([a-z\d]([a-z\d-]*[a-z\d])*)\.)+[a-z]{2,}|'+ // domain name
+        '((\d{1,3}\.){3}\d{1,3}))'+ // OR ip (v4) address
+        '(\:\d+)?(\/[-a-z\d%_.~+]*)*'+ // port and path
+        '(\?[;&a-z\d%_.~+=-]*)?'+ // query string
+        '(\#[-a-z\d_]*)?$','i'); // fragment locater
+      if(!pattern.test(str)) {
+        return false;
+      } else {
+        return true;
+      }
+      };
+
+    var getResponseObject = function(response) {
+        let responseObject = null;
+        if (typeof response != "object") {
+            // treat 'response' as a URL but validate it
+            if (isValidUrl(response)) {
+                response = encodeURI(response);
+                $.ajax({
+                    url: response,
+                    type: 'get',
+                    success: function(result) {
+                        var contentType = result.getResponseHeader("content-type") || "";
+                        if (contentType.indexOf('json') > -1) {
+                            try {
+                                responseObject = JSON.parse(result.body);
+                            } catch (error) {
+                                responseObject = null;
+                            }
+                        }
+                    },
+                    async: false
+                    });
+        } else {
+            responseObject = response;
+        }
+
+        return responseObject;
+        }
+    };
+
+    return {
+    	isValidUrl: isValidUrl,
+        getResponseObject: getResponseObject
+    }
+})(jQuery);

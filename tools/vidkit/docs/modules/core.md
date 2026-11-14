@@ -52,6 +52,7 @@ Quy ước chung (tọa độ, alpha, thời gian) ở CONTRACTS §1. Mọi hợ
 | `CropPlanner` | `plan(box, image_size, frame_size) -> Crop`, `whole_image(image_size, frame_size, push) -> CameraBox` | `box` tính theo ảnh thật; `plan` trả vùng đã kẹp (4.2); `whole_image` trả hộp ôm cả ảnh vừa chiều rộng khung, đẩy vào `push` (0,04 là 4 phần trăm) | `ValueError` khi kích thước không dương |
 | `CropPath` | `crop_at(t)` | `t` giây thời gian cảnh; trước khóa đầu và sau khóa cuối giữ nguyên; **tại đúng thời điểm của hai khóa cùng `time` lấy khóa trước, ngay sau đó lấy khóa sau** (đúng `move` cũ, giữ khung giống bản vàng VK-30) | — |
 | `ImageSampler` | `sample(picture, crop, frame_size)` | trả ảnh RGBA **đục** cỡ `frame_size`; ảnh nguồn có alpha nhỏ hơn 255 được **trải lên màu nền** của `Picture` trước; vùng ngoài ảnh mang màu `backdrop`; **kết quả chỉ phụ thuộc `picture`, `crop`, `frame_size`, không phụ thuộc lịch sử gọi** (VK-01) | — |
+| `FootageSource`, `FootageClip` (VK-63) | `open(path, start, seconds, fps)` trả `FootageClip`; `FootageClip` có `size`, `fps`, `frames`, `frame(index)` | `frame(index)` trả ảnh RGB; chỉ số ngoài đoạn cho khung gần nhất; kết quả chỉ phụ thuộc đối số (VK-01); đoạn ngắn hơn `seconds` khi tệp hết sớm; `core` chỉ khai báo cổng, `media` cài (`FfmpegFootageSource`) | `VidkitError` nêu tệp và cách sửa khi tệp không đọc được hay `start` quá cuối tệp |
 | `Camera` | `crop_at(t)`, `transform_at(t)` | cùng `Camera` và cùng `t` cho cùng kết quả cho mọi lớp dùng chung (VK-06); `transform_at` ánh xạ điểm ảnh ảnh thật lên điểm ảnh **của khung con mà sampler vẽ** (lớp khung con ghép thêm `Affine.translate(origin)` bằng `then`) | — |
 | `CameraFactory` | `build(keys, image_size, frame_size) -> Camera` | `keys` là `CameraKey` sắp xếp; `image_size` phải đúng cỡ ảnh của `Picture` mà sampler sẽ nhận | `VidkitError` khi khóa rỗng hay không sắp xếp |
 | `FrameBlender` | `blend(a, b, u)` | hai khung đục cùng cỡ; `u` trong 0..1; `blend(a, b, 0) = a`, `blend(a, b, 1) = b`; trả khung đục cùng cỡ (cho `scene.Crossfade`, VK-11) | `ValueError` khi khác cỡ |
@@ -87,6 +88,9 @@ classDiagram
   class Camera { <<abstract>> }
   class CameraFactory { <<abstract>> }
   class ImageSampler { <<abstract>> }
+  class FootageSource { <<abstract>> open(path, start, seconds, fps) }
+  class FootageClip { <<abstract>> frame(index) }
+  FootageSource --> FootageClip
   class FrameBlender { <<abstract>> }
   class Registry { <<abstract>> }
   Transform <|-- Affine

@@ -2,21 +2,19 @@
 
 | | |
 |---|---|
-| Version | 0.3.1 (2026-11-15): theo [D-100](../../../../Decisions/D-100_amn13-sound-from-youtube-library.md) mở rộng thành 25 tiếng động mới và 4 bản nhạc nền, ưu tiên Thư viện âm thanh YouTube, ElevenLabs cho chỗ thiếu · 0.3: kế hoạch chuyển động từng nhịp, cách xử lý bốn clip phim, nhạc nền và tiếng động · 0.2: bảng gán ảnh ([Storyboard-0.2.jpg](Storyboard-0.2.jpg)) |
-| Status | **Bản nháp để owner duyệt**; chưa dựng gì; **chưa có tệp âm thanh nào mới** (owner tìm và tải, mục 5); các giá trị dB và giây là giá trị thử, chỉnh khi nghe |
+| Version | 0.3.2 (2026-11-15): theo [D-100](../../../../Decisions/D-100_amn13-sound-self-made.md) âm thanh và nhạc do owner tự tạo (25 tiếng động, 4 cue nhạc, chỉ còn prompt); clip phim làm bằng FX-17 mới của vidkit ([D-101](../../../../Decisions/D-101_vidkit-fx17-footage-clip.md)) · 0.3: kế hoạch chuyển động từng nhịp, cách xử lý bốn clip phim, nhạc nền và tiếng động · 0.2: bảng gán ảnh ([Storyboard-0.2.jpg](Storyboard-0.2.jpg)) |
+| Status | **Bản nháp để owner duyệt**; chưa dựng gì; **chưa có tệp âm thanh nào mới** (owner tạo, mục 5); các giá trị dB và giây là giá trị thử, chỉnh khi nghe |
 | Dựa trên | Lời dẫn đã duyệt: [vi/S2_script_vi.md](vi/S2_script_vi.md) 0.11 và [Voice-Text.md](Voice-Text.md) 1.1; ảnh và clip ở `images/`, `clips/` ([Image-Rights-List.md](Image-Rights-List.md)); cách đặt giọng, nhạc, tiếng động: [BGM](../../../../Resources/Audio/BGM/README.md), [SFX](../../../../Resources/Audio/SFX/README.md), [D-039](../../../../Decisions/D-039_sound-effects-synthesised.md), [D-065](../../../../Decisions/D-065_amn8-background-music-trial.md) |
-| Next step | Owner tìm và tải nhạc, tiếng động theo mục 5 (Thư viện âm thanh YouTube trước; ElevenLabs cho chỗ không có), trả lời các câu còn mở ở mục 1, thu giọng; rồi dựng bằng vidkit |
+| Next step | Owner tạo âm thanh và nhạc theo mục 5 và thu giọng; trợ lý phát triển FX-17 cho vidkit (D-101) rồi dựng thử SC-4 và SC-5 với clip phim |
 
 ## 1. Điều owner đã quyết và điều còn mở
-**Đã quyết (owner, 2026-11-15, SRC-399; ghi ở [D-100](../../../../Decisions/D-100_amn13-sound-from-youtube-library.md)):** có nhạc nền; cần **nhiều tiếng động hơn** bộ hiện có; kênh này **chỉ đăng YouTube**, nên dùng được **Thư viện âm thanh YouTube**. Vì vậy mục 5 là danh sách **owner tìm và tải**, ElevenLabs chỉ dùng cho chỗ thư viện không có.
+**Đã quyết (owner, 2026-11-15; [D-100](../../../../Decisions/D-100_amn13-sound-self-made.md)):** có nhạc nền; cần **nhiều tiếng động hơn** bộ hiện có; **âm thanh và nhạc do owner tự tạo** (không dùng Thư viện YouTube); clip phim phát bằng **hiệu ứng mới của vidkit** ([D-101](../../../../Decisions/D-101_vidkit-fx17-footage-clip.md)), không lấy khung hình làm ảnh.
 
 | # | Còn mở | Đề xuất | Vì sao |
 |---|---|---|---|
-| 1 | Bốn clip phim (VA-40 đến VA-43, 720x480, không tiếng): **vidkit chưa phát được clip phim**, chỉ nhận ảnh. Chọn: (A) lấy 2 đến 3 khung hình mỗi clip làm ảnh và đẩy chậm, không cần mã mới; (B) thêm một hiệu ứng "đoạn phim" vào vidkit (cắt đoạn, khớp khung ngang, hạt phim, tắt tiếng), cần quyết định riêng và test | **(B)**: owner muốn dùng phim thật ("có video thì lấy video luôn"); (A) là dự phòng dùng được ngay | Bảng ở mục 4 viết sẵn cho cả hai cách |
-| 2 | Tiếng súng, tiếng nổ: ba nhóm có nguồn (quy tắc S3) | Giữ ba nhóm, **không có tiếng nổ trúng đích**; đêm 4/8 tuyệt đối không có | Đêm 4/8 không có ảnh và có thể không có cuộc tấn công; âm thanh trận đánh sẽ nói thay điều lời dẫn không dám nói |
-| 3 | Ba video Shorts của chủ đề: chỉ YouTube Shorts, hay vẫn đăng Facebook Reels như chiến lược kiểm chứng (D-012)? | Chỉ YouTube Shorts, theo lời owner; nếu muốn thêm Reels thì âm thanh Shorts phải đổi | Điều khoản Thư viện không nói gì về nền tảng khác (SRC-400) |
-| 4 | Chữ số đọc từng chữ ("ba ba ba") và "Ma-đốc": phụ đề viết "Maddox" và "333"? | Có, như bạn đã chọn khi thu | Phụ đề giúp người nghe tìm lại tên ở cảnh khác |
-| 5 | Chọn bản nhạc cụ thể trong Thư viện (mục 5.2) | Owner nghe và chọn 2 bản mỗi cue, tôi so với bảng cảnh | Hợp tai là việc của owner |
+| 1 | Tiếng súng, tiếng nổ: ba nhóm có nguồn (quy tắc S3) | Giữ ba nhóm, **không có tiếng nổ trúng đích**; đêm 4/8 tuyệt đối không có | Đêm 4/8 không có ảnh và có thể không có cuộc tấn công; âm thanh trận đánh sẽ nói thay điều lời dẫn không dám nói |
+| 2 | Chữ số đọc từng chữ ("ba ba ba") và "Ma-đốc": phụ đề viết "Maddox" và "333"? | Có, như bạn đã chọn khi thu | Phụ đề giúp người nghe tìm lại tên ở cảnh khác |
+| 3 | Số credit ElevenLabs còn lại đủ cho 25 tiếng động và 4 cue nhạc? | Bạn kiểm; làm trước các tiếng dùng nhiều (`SFX-09`, `SFX-15`, `SFX-11`, `SFX-18`) | Chưa kiểm được từ phía tôi |
 
 ## 2. Cách đọc tài liệu này
 - **Mốc là cụm lời, không phải giây.** vidkit lấy độ dài cảnh từ giọng của owner, nên mỗi mốc ghi bằng câu đang đọc (`say` trong `scenes.json`). Giây ước tính: theo bản Anh 150 chữ mỗi phút; bản Việt dài hơn khoảng một phần năm.
@@ -34,7 +32,7 @@
 | S4 | **Đêm 4/8 không có tiếng súng trúng đích, tiếng nổ hay tiếng thủy thủ hô**: chỉ sóng, gió, giông xa, radar, sonar, im lặng. Cảnh này tả điều người ta tin, không phải điều đã được chứng minh | Facts (không ảnh, không xác tàu), D-091 |
 | S5 | **Bốn khoảng lặng có chủ ý** (nhạc tắt, chỉ còn sóng hoặc phòng): sau "chưa từng xảy ra" (cuối SC-1); sau "Hai thủy thủ hy sinh" (SC-2); sau dòng cuối của đoạn thương vong ("nói hai"); trước câu hỏi cuối SC-5 | Nhịp kể, D-098 |
 | S6 | Nhạc không mang sắc thái ca ngợi hay bi tráng của một bên: không kèn, không hợp xướng, không giai điệu dân tộc nào | D-091 |
-| S7 | Tệp từ Thư viện âm thanh YouTube là âm thanh có sẵn; tệp do ElevenLabs tạo là nội dung tổng hợp, cùng với giọng đọc theo nhãn AI của [D-031](../../../../Decisions/D-031_ai-label-and-reels-pilot.md); bài cần ghi công thì đưa dòng ghi công vào mô tả; **chưa kiểm chính sách hiện hành của YouTube về âm thanh tổng hợp trong phiên này, và chưa mở trang đầy đủ của Thư viện** | [D-100](../../../../Decisions/D-100_amn13-sound-from-youtube-library.md), SRC-400, Hiến pháp mục 5.1 |
+| S7 | Âm tự tạo (ElevenLabs và công cụ nhạc) là nội dung tổng hợp, cùng với giọng đọc theo nhãn AI của [D-031](../../../../Decisions/D-031_ai-label-and-reels-pilot.md); **chưa kiểm chính sách hiện hành của YouTube về âm thanh tổng hợp trong phiên này** | [D-100](../../../../Decisions/D-100_amn13-sound-self-made.md), Hiến pháp mục 5.1 |
 
 ## 4. Bốn clip phim: xử lý cho chỉnh chu
 Các clip đều là phim đen trắng 720x480 (tỉ lệ khoảng 3:2), 30 khung mỗi giây, **không có tiếng**, dài 35 đến 78 giây; tôi đã xem tờ ghép từng 2 đến 4 giây và chỉ lấy những đoạn có hình hữu ích, bỏ phần người nói đứng yên. Chữ trên bản đồ trong phim không đọc được ở độ phân giải này, nên **không dùng như bằng chứng đọc được**, chỉ như hình minh họa. Nhãn trên mọi đoạn: "Họp báo Lầu Năm Góc, 5/8/1964" (không dùng để minh họa cuộc bàn ngày 4/8).
@@ -48,61 +46,61 @@ Các clip đều là phim đen trắng 720x480 (tỉ lệ khoảng 3:2), 30 khun
 | VA-42 (78 giây) | 0:12 đến 0:20 và 0:44 đến 0:56 | Cận bản đồ, cây chỉ lướt trên bờ biển; ở 0:44 đến 0:56 chỉ qua khu có nhãn tàu phóng lôi | SC-5: câu "Bộ Quốc phòng Mỹ nêu một danh sách mục tiêu ngắn hơn" | 0:07 đến 0:11 (một bóng người che khung hình), phần còn lại lặp lại |
 | VA-43 (35 giây) | 0:14 đến 0:28 | Cận bản đồ với cây chỉ, cờ Mỹ bên phải | SC-5 hoặc SC-6 làm dự phòng cho VA-41 | 0:00 đến 0:13 và 0:29 đến 0:35 |
 
-**Nếu chọn cách (A) (không thêm mã vào vidkit):** lấy ba khung hình mỗi đoạn (đầu, giữa, cuối), cắt khung 16:9 như trên, mỗi khung đẩy chậm FX-01 5 đến 6 giây, chuyển bằng FX-11; mất cử động của cây chỉ nhưng giữ được ánh sáng và nhịp. Cách (B) cần một mô-đun mới (có test) và một quyết định, rồi mới dựng.
+**Cách làm (owner chọn, D-101):** vidkit có hiệu ứng mới **FX-17 "đoạn phim"** nhận một clip, giây vào và giây ra, rồi phát đoạn đó trong khung ngang với hạt phim, tối bốn góc và mờ vào ra; mỗi hàng của bảng trên là một lớp FX-17. Chưa dựng được cho tới khi FX-17 xong và có kiểm thử.
 
-## 5. Âm thanh cần có: owner tìm và tải (nhiều hơn bản 0.3)
-**Cách làm (theo D-100):** (1) Vào YouTube Studio, mục **Audio Library** (nhạc và tiếng động). (2) Tìm theo **từ khóa tiếng Anh** ở cột "Tìm trong Thư viện", nghe thử, chọn bài **không lời**, tiếng sạch, nghe thật (không cường điệu). (3) Tải về, đặt tên đúng mã (ví dụ `SFX-09_night-sea.mp3`), bỏ vào `Docs/Resources/Audio/SFX/` hoặc `.../BGM/`, rồi điền một dòng vào sổ ở mục 5.4. (4) Cái **không tìm thấy** thì dán prompt cột "ElevenLabs (dự phòng)" vào ElevenLabs Sound Effects như D-039. (5) Bài nào Thư viện ghi **cần ghi công** thì chép dòng ghi công vào sổ để đưa vào mô tả khi đăng; nên ưu tiên bài không cần ghi công. Bộ lọc của Thư viện thường gồm thể loại, tâm trạng, nhạc cụ, thời lượng và ghi công: tên bộ lọc **chưa kiểm** vì phải đăng nhập Studio.
+## 5. Âm thanh cần có: owner tự tạo (nhiều hơn bản 0.2)
+**Cách làm (theo D-100):** (1) Với mỗi mã, dán prompt cột "Prompt ElevenLabs" vào **ElevenLabs Sound Effects**, đặt đúng "Giây", nghe thử và chọn bản sạch, thật, không cường điệu, không có tiếng người. (2) Tải về, đặt tên đúng mã (ví dụ `SFX-09_night-sea.mp3`), bỏ vào `Docs/Resources/Audio/SFX/`, rồi điền một dòng vào sổ ở mục 5.4; nhạc bỏ vào `Docs/Resources/Audio/BGM/`. (3) Tạo một lần, dùng lại cho mọi video của ngách (như D-039). Chưa kiểm số credit còn lại.
 
 **Đã có và dùng lại:** tiếng động `SFX-01` (whoosh mềm), `SFX-03` (sóng ban ngày), `SFX-04` (chạm thẻ gỗ), `SFX-05` (khép thẻ cuối); nhạc `BGM-02` đến `BGM-05` (piano và cello, kiểu phim tài liệu lịch sử, −28 dB). Đã có nhưng **không dùng** ở video này: `SFX-02`, `SFX-06` đến `SFX-08` (chuông, gốm, bát: hợp bảo tàng, không hợp chiến tranh).
 
 ### 5.1 Tiêu chí chọn nhạc (mọi cue)
-Không lời; không trống dồn, không kèn, không hợp xướng, không giai điệu dân tộc nào; không nghe như hành khúc hay bi tráng ca ngợi (quy tắc S6); dài từ 2 phút hoặc nối vòng được; nghe qua tai nghe và qua loa điện thoại; ưu tiên bài "không cần ghi công".
+Không lời; không trống dồn, không kèn, không hợp xướng, không giai điệu dân tộc nào; không nghe như hành khúc hay bi tráng ca ngợi (quy tắc S6); dài từ 2 phút hoặc nối vòng được; nghe qua tai nghe và qua loa điện thoại.
 
-### 5.2 Nhạc nền: bốn cue cần tìm
-| Mã | Cue | Dùng ở | Tìm trong Thư viện (thể loại, tâm trạng) | Ghi chú chọn |
+### 5.2 Nhạc nền: bốn cue cần tạo
+| Mã | Cue | Dùng ở | Prompt (dán nguyên vào công cụ tạo nhạc) | Ghi chú chọn |
 |---|---|---|---|---|
-| `BGM-08` | **Mở, trầm, đơn độc** (thay hoặc cùng `BGM-02`) | SC-1, SC-5 đoạn Sông Gianh | `cinematic`, `ambient`; tâm trạng: dark, calm, sad; nhạc cụ: piano hoặc dây, thưa | Chậm, ít nốt, không giai điệu rõ |
-| `BGM-09` | **Căng, dâng dần, không trống** | SC-2 (trận ngày 2/8) | `cinematic`; tâm trạng: dark, dramatic, tense; từ khóa: `suspense`, `tension drone`, `slow build` | Dâng chậm, có đỉnh một lần; không tiếng trống, không tiếng kim loại chói |
-| `BGM-10` | **Phòng làm việc đêm, nhịp thưa** | SC-4 cuối cảnh (từ "Cuộc tranh cãi ... sẽ còn kéo dài") | `ambient`, `minimal`; từ khóa: `low pulse`, `quiet tension` | Rất nhỏ, gần như nền, không giai điệu |
-| `BGM-11` | **Hồi tưởng, kết** (thay hoặc cùng `BGM-03`) | SC-6 | `cinematic`, `classical`; tâm trạng: sad, reflective, calm; piano và cello | Không "giải quyết" hẳn, kết mở |
+| `BGM-08` | **Mở, trầm, đơn độc** (thay hoặc cùng `BGM-02`) | SC-1, SC-5 đoạn Sông Gianh | `A quiet, lonely and restrained cinematic documentary score. Very sparse soft piano notes over a low warm string pad, slow tempo, lots of space between notes, melancholic but not sentimental, no drums, no brass, no choir, no vocals, no melody that dominates, loopable` | Chậm, ít nốt, không giai điệu rõ |
+| `BGM-09` | **Căng, dâng dần, không trống** | SC-2 (trận ngày 2/8) | `A dark, tense minimalist cinematic score. Low sustained strings and a deep drone that slowly builds over a minute to one restrained peak, then falls away, occasional single low piano note, no drums, no percussion hits, no brass, no choir, no vocals, no heroic or triumphant feeling, loopable` | Dâng chậm, có đỉnh một lần |
+| `BGM-10` | **Phòng làm việc đêm, nhịp thưa** | SC-4 cuối cảnh (từ "Cuộc tranh cãi ... sẽ còn kéo dài") | `A very quiet ambient underscore for a government office at night. Barely audible low pulse and soft sustained pad, no melody, no drums, no vocals, slow and neutral, loopable` | Rất nhỏ, gần như nền |
+| `BGM-11` | **Hồi tưởng, kết** (thay hoặc cùng `BGM-03`) | SC-6 | `A reflective, unresolved documentary ending score. Soft solo piano and warm cello, slow, gentle, open-ended, no final resolution, no drums, no brass, no vocals, subtle and neutral, not patriotic` | Không "giải quyết" hẳn, kết mở |
 
 ### 5.3 Tiếng động: 25 tiếng mới
 Mã `SFX-09` đến `SFX-19` giữ như bản 0.3 (các hàng trong mục 7 dùng đúng mã này); `SFX-20` đến `SFX-33` là bổ sung. Mức "dB" là mức dưới giọng, giá trị thử.
 
-| Mã | Khóa | Giây | Cảnh | dB | Tìm trong Thư viện (từ khóa) | ElevenLabs (dự phòng, dán nguyên) |
+| Mã | Khóa | Giây | Cảnh | dB | Prompt ElevenLabs (dán nguyên) |
+|---|---|---|---|---|---|
+| `SFX-09` | `night_sea` | 20, vòng | SC-1, SC-2 | −27 | `Heavy dark ocean swell at night with small fast boats, low steady engine rumble and wind, water slapping a hull, tense but restrained, loopable, no voices, no music, no explosions` |
+| `SFX-10` | `river_harbor` | 20, vòng | SC-1 (Sông Gianh), SC-5 | −28 | `Calm tropical river estuary harbor in the morning, soft water against small boats, a few distant birds and faint ropes creaking, loopable, no voices, no music` |
+| `SFX-11` | `radar_hum` | 12, vòng | SC-3 | −30 | `Quiet naval ship combat information center ambience, low steady electrical hum with a slow soft radar sweep ping about every three seconds, no voices, no alarms, loopable` |
+| `SFX-12` | `hit_low` | 2 | SC-2, SC-5, SC-6 | −22 | `Single deep low sub-bass impact with short natural decay, cinematic documentary punctuation, not an explosion, no debris, no distortion` |
+| `SFX-13` | `gun_far` | 1,5 mỗi tiếng | SC-2 | −26 | `A single distant naval deck gun report heard from across open water, dull thud with brief echo, no explosion, no whistling shell, no voices` |
+| `SFX-14` | `plane_pass` | 6 | SC-2, SC-5 | −28 | `Distant propeller and jet aircraft passing high overhead over the sea, gradual approach and fade, no explosions, no voices` |
+| `SFX-15` | `night_storm` | 20, vòng | SC-3 | −30 | `Dark open sea at night with a rolling swell, steady wind and distant low thunder rumble far away, no lightning crack, no explosions, no voices, loopable` |
+| `SFX-16` | `sonar_ping` | 2 | SC-3 | −30 | `Single soft underwater sonar ping with gentle decay, distant, naval ship ambience, no voices` |
+| `SFX-17` | `radio_static` | 15, vòng | SC-4 | −30 | `Faint shortwave radio static with occasional soft electronic crackle and very quiet intermittent tone bleeps, no voices, no music, loopable` |
+| `SFX-18` | `room_murmur` | 15, vòng | SC-4, SC-5 | −30 | `Large press briefing room tone with very soft distant murmur of a crowd, quiet chairs and paper shuffling, no intelligible words, loopable` |
+| `SFX-19` | `blast_far` | 3 | SC-5 (một lần) | −24 | `A single close but dull rocket detonation heard from a harbor, sharp initial thump then short ringing and muffled decay, no screaming, no voices` |
+| `SFX-20` | `bow_spray` | 3 | SC-1 | −24 | `Heavy seawater spray slamming over the deck of a small fast boat in rough sea, one wave splash with foam and decay, no voices, no engine` |
+| `SFX-21` | `hull_creak` | 4 | SC-1, SC-2 | −30 | `Slow metal and wood hull creaking of a small warship in swell, quiet, no voices, no music` |
+| `SFX-22` | `boat_fast_pass` | 5 | SC-1, SC-2 | −26 | `A small fast torpedo boat engine passing at speed on open water, roaring then fading, spray and engine only, no voices, no explosion` |
+| `SFX-23` | `torpedo_launch` | 2 mỗi lần | SC-2 (ba lần) | −24 | `Compressed air release and a heavy object slipping into water, short sharp launch then splash, no explosion, no voices` |
+| `SFX-24` | `wind_deck` | 15, vòng | SC-3, SC-6 | −32 | `Steady cold sea wind across an open ship deck at night, low and continuous, no voices, no music, loopable` |
+| `SFX-25` | `room_tone_quiet` | 15, vòng | SC-1 đến SC-6 (các chỗ lặng) | −38 | `Very quiet neutral room tone, almost silence with faint air movement, no voices, no hum, loopable` |
+| `SFX-26` | `carrier_engines_far` | 8 | SC-4 cuối | −30 | `Distant aircraft engines starting up one after another on an aircraft carrier deck, far away across water, no voices, no explosions` |
+| `SFX-27` | `teleprinter` | 4 | SC-3, SC-4 | −26 | `Old teleprinter machine clattering for a few seconds then a quiet carriage return, office room tone, no voices` |
+| `SFX-28` | `paper_rustle` | 2 | SC-2, SC-4, SC-5 | −26 | `Soft rustle of official documents on a desk, a few papers shuffled and set down, quiet office, no voices` |
+| `SFX-29` | `pen_scratch` | 3 | SC-5 | −28 | `A fountain pen signing a document, scratch of pen nib on paper, quiet room, no voices` |
+| `SFX-30` | `key_tap` | 0,5 | mọi thẻ chữ | −24 | `Single typewriter key strike, dry and short, quiet room, no echo, no voices` |
+| `SFX-31` | `film_projector` | 10, vòng | SC-4, SC-5 (lót dưới clip phim) | −32 | `Quiet old 16mm film projector running with soft mechanical clatter and faint flutter, no voices, no music, loopable` |
+| `SFX-32` | `clock_tick_slow` | 12, vòng | SC-3 cuối | −32 | `Slow steady wall clock ticking in a quiet room, one tick per second, dry, no chime, no voices, loopable` |
+| `SFX-33` | `whoosh_dark` | 1,5 | SC-1, SC-2 (quét hai phía) | −20 | `Low dark cinematic air whoosh transition, short and smooth, no metallic hiss, no voices` |
+
+### 5.4 Sổ âm thanh (owner điền khi tạo)
+Một hàng cho mỗi tệp tạo xong; chép sang README thư viện khi đã có tệp thật. Dòng đầu là mẫu, xóa khi điền.
+
+| Mã | Tệp | Công cụ | Prompt dùng | Ngày tạo | Bản chọn (take) | Mức đo so với giọng |
 |---|---|---|---|---|---|---|
-| `SFX-09` | `night_sea` | 20, vòng | SC-1, SC-2 | −27 | `ocean waves night`, `boat engine sea`, `ship at sea` | `Heavy dark ocean swell at night with small fast boats, low steady engine rumble and wind, water slapping a hull, tense but restrained, loopable, no voices, no music, no explosions` |
-| `SFX-10` | `river_harbor` | 20, vòng | SC-1 (Sông Gianh), SC-5 | −28 | `harbor ambience`, `river boats`, `morning birds water` | `Calm tropical river estuary harbor in the morning, soft water against small boats, a few distant birds and faint ropes creaking, loopable, no voices, no music` |
-| `SFX-11` | `radar_hum` | 12, vòng | SC-3 | −30 | `radar ping`, `sonar`, `control room hum` | `Quiet naval ship combat information center ambience, low steady electrical hum with a slow soft radar sweep ping about every three seconds, no voices, no alarms, loopable` |
-| `SFX-12` | `hit_low` | 2 | SC-2, SC-5, SC-6 | −22 | `low impact`, `sub boom`, `cinematic hit` | `Single deep low sub-bass impact with short natural decay, cinematic documentary punctuation, not an explosion, no debris, no distortion` |
-| `SFX-13` | `gun_far` | 1,5 mỗi tiếng | SC-2 | −26 | `distant cannon`, `naval gun far`, `artillery distant` | `A single distant naval deck gun report heard from across open water, dull thud with brief echo, no explosion, no whistling shell, no voices` |
-| `SFX-14` | `plane_pass` | 6 | SC-2, SC-5 | −28 | `aircraft flyby`, `propeller plane`, `jet distant` | `Distant propeller and jet aircraft passing high overhead over the sea, gradual approach and fade, no explosions, no voices` |
-| `SFX-15` | `night_storm` | 20, vòng | SC-3 | −30 | `thunder distant`, `night wind sea`, `storm ambience` | `Dark open sea at night with a rolling swell, steady wind and distant low thunder rumble far away, no lightning crack, no explosions, no voices, loopable` |
-| `SFX-16` | `sonar_ping` | 2 | SC-3 | −30 | `sonar ping`, `submarine ping` | `Single soft underwater sonar ping with gentle decay, distant, naval ship ambience, no voices` |
-| `SFX-17` | `radio_static` | 15, vòng | SC-4 | −30 | `radio static`, `shortwave`, `morse code beeps` | `Faint shortwave radio static with occasional soft electronic crackle and very quiet intermittent tone bleeps, no voices, no music, loopable` |
-| `SFX-18` | `room_murmur` | 15, vòng | SC-4, SC-5 | −30 | `crowd murmur room`, `press conference room tone`, `office ambience` | `Large press briefing room tone with very soft distant murmur of a crowd, quiet chairs and paper shuffling, no intelligible words, loopable` |
-| `SFX-19` | `blast_far` | 3 | SC-5 (một lần) | −24 | `explosion distant`, `rocket explosion` | `A single close but dull rocket detonation heard from a harbor, sharp initial thump then short ringing and muffled decay, no screaming, no voices` |
-| `SFX-20` | `bow_spray` | 3 | SC-1 | −24 | `water splash boat`, `wave crash deck` | `Heavy seawater spray slamming over the deck of a small fast boat in rough sea, one wave splash with foam and decay, no voices, no engine` |
-| `SFX-21` | `hull_creak` | 4 | SC-1, SC-2 | −30 | `ship creak`, `wooden hull creak`, `rope creak` | `Slow metal and wood hull creaking of a small warship in swell, quiet, no voices, no music` |
-| `SFX-22` | `boat_fast_pass` | 5 | SC-1, SC-2 | −26 | `speedboat pass`, `motor boat passing` | `A small fast torpedo boat engine passing at speed on open water, roaring then fading, spray and engine only, no voices, no explosion` |
-| `SFX-23` | `torpedo_launch` | 2 mỗi lần | SC-2 (ba lần) | −24 | `air release`, `torpedo launch`, `whoosh splash` | `Compressed air release and a heavy object slipping into water, short sharp launch then splash, no explosion, no voices` |
-| `SFX-24` | `wind_deck` | 15, vòng | SC-3, SC-6 | −32 | `wind`, `sea wind`, `coastal wind` | `Steady cold sea wind across an open ship deck at night, low and continuous, no voices, no music, loopable` |
-| `SFX-25` | `room_tone_quiet` | 15, vòng | SC-1 đến SC-6 (các chỗ lặng) | −38 | `room tone`, `air tone`, `quiet ambience` | `Very quiet neutral room tone, almost silence with faint air movement, no voices, no hum, loopable` |
-| `SFX-26` | `carrier_engines_far` | 8 | SC-4 cuối | −30 | `aircraft engines starting`, `carrier deck distant` | `Distant aircraft engines starting up one after another on an aircraft carrier deck, far away across water, no voices, no explosions` |
-| `SFX-27` | `teleprinter` | 4 | SC-3, SC-4 | −26 | `teletype`, `telegraph`, `teleprinter` | `Old teleprinter machine clattering for a few seconds then a quiet carriage return, office room tone, no voices` |
-| `SFX-28` | `paper_rustle` | 2 | SC-2, SC-4, SC-5 | −26 | `paper shuffle`, `document rustle`, `page turn` | `Soft rustle of official documents on a desk, a few papers shuffled and set down, quiet office, no voices` |
-| `SFX-29` | `pen_scratch` | 3 | SC-5 | −28 | `pen writing`, `signature pen`, `fountain pen scratch` | `A fountain pen signing a document, scratch of pen nib on paper, quiet room, no voices` |
-| `SFX-30` | `key_tap` | 0,5 | mọi thẻ chữ | −24 | `typewriter key`, `typewriter single`, `button click` | `Single typewriter key strike, dry and short, quiet room, no echo, no voices` |
-| `SFX-31` | `film_projector` | 10, vòng | SC-4, SC-5 (lót dưới clip phim) | −32 | `film projector`, `16mm projector`, `film flutter` | `Quiet old 16mm film projector running with soft mechanical clatter and faint flutter, no voices, no music, loopable` |
-| `SFX-32` | `clock_tick_slow` | 12, vòng | SC-3 cuối | −32 | `clock tick slow`, `wall clock` | `Slow steady wall clock ticking in a quiet room, one tick per second, dry, no chime, no voices, loopable` |
-| `SFX-33` | `whoosh_dark` | 1,5 | SC-1, SC-2 (quét hai phía) | −20 | `cinematic whoosh`, `dark swoosh`, `transition whoosh low` | `Low dark cinematic air whoosh transition, short and smooth, no metallic hiss, no voices` |
-
-### 5.4 Sổ nguồn âm thanh (owner điền khi tải)
-Một hàng cho mỗi tệp đã dùng; chép sang README thư viện khi đã có tệp thật. Ví dụ dòng đầu là mẫu, xóa khi điền.
-
-| Mã | Tệp | Nguồn | Tên bài và tác giả | Mã bài (nếu có) | Ngày tải | Giấy phép ghi trong Thư viện | Cần ghi công? | Dòng ghi công |
-|---|---|---|---|---|---|---|---|---|
-| mẫu `BGM-09` | `BGM-09_xxx.mp3` | Thư viện YouTube | (điền) | (điền) | (điền) | (điền) | có hoặc không | (điền) |
+| mẫu `SFX-09` | `SFX-09_night-sea.mp3` | ElevenLabs Sound Effects | (dán prompt) | (điền) | (điền) | (điền) |
 
 ### 5.5 Thêm vào từng cảnh (ngoài các hàng ở mục 7)
 Đặt đúng cụm lời; tick của thẻ chữ ưu tiên `SFX-30` (nghe thử với `SFX-04`); whoosh quét hai phía dùng `SFX-33` thay `SFX-01` nếu nghe hợp hơn.

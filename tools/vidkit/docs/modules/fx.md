@@ -6,7 +6,7 @@
 - **Việc của mô-đun:** các lớp hiệu ứng và chuyển cảnh trực quan, mỗi hiệu ứng một class có mã `FX-nn` (D-078): chuyển động của ảnh, lia camera, rọi sáng, thước đo, kính lúp, so sánh hai ảnh, ba loại thẻ, hành trình trên bản đồ, và hai chuyển cảnh (mở mềm, quét).
 - **Không làm:** nội dung riêng của kênh (chữ trong thẻ, quy tắc "bản đồ không vẽ biên giới", trần tốc độ đẩy, nhãn nào đi với cảnh nào): là dữ liệu hay quy tắc của gói ngách (D-076, D-077). Không đọc tệp, không tạo camera hay bộ lấy mẫu (nhận qua hàm khởi tạo).
 - **Phụ thuộc:** `core` và `scene` qua gói gốc, Pillow để vẽ hình; không nhập mô-đun nào khác.
-- **Yêu cầu phục vụ:** VK-04, VK-05, VK-06, VK-11, VK-13, VK-14; D-076, D-078.
+- **Yêu cầu phục vụ:** VK-04, VK-05, VK-06, VK-11, VK-13, VK-14, VK-63; D-076, D-078, D-101.
 - **Giới hạn:** bản đầu: mỗi hiệu ứng làm phần kỹ thuật chung, chưa chỉnh mắt nhìn; sổ đăng ký hiệu ứng nằm ở `project` (`standard_layer_registry`, `standard_transition_registry`, một nhà máy cho mỗi `FX-nn`, EPIC-009P đến V); mỗi tệp tối đa 400 dòng, mỗi hàm 40 dòng.
 - **Xong khi:** owner duyệt từng hiệu ứng qua clip mẫu; mọi hiệu ứng có ảnh vàng (đã có), test hợp đồng chung tự chạy (đã có), thiết kế qua rà soát độc lập.
 - **Chờ:** nhận xét của owner; rà soát độc lập (D-070).
@@ -27,6 +27,7 @@ classDiagram
   class Transition { <<abstract, scene>> blend(a, b, u) }
   class Overlay { <<abstract>> amount(t) }
   class CardPainter { <<abstract>> paint(canvas, ctx, lines, progress, amount, y, size, pulse) }
+  class FootageClip { <<abstract, core>> frame(index) }
   Effect <|-- Overlay
   Layer <|-- Overlay
   Overlay <|-- Spotlight
@@ -35,6 +36,8 @@ classDiagram
   Overlay <|-- MapJourney
   Overlay <|-- PanTiltReveal
   Overlay <|-- SplitCompare
+  Overlay <|-- FootageLayer
+  FootageLayer --> FootageClip
   Overlay <|-- InfoCard
   InfoCard <|-- QuestionCard
   InfoCard <|-- TwoLayerCard
@@ -72,6 +75,7 @@ flowchart LR
 | `SubtitleLayer(cues, span, size=48, bottom=0.84, edge=0.12, highlight=False)` FX-14 | `draw`, `spoken_word`, `bounds` | mỗi cue (giây của cảnh) xuống dòng trong vùng an toàn, dòng cuối nằm ở `bottom` của khung, mờ vào ra `edge` giây; **không là chuyển động** (`moving` sai: chữ hiện không làm hình hết đứng yên); **có `highlight` thì từ đang nói vẽ lại bằng màu nhấn đúng chỗ của nó** (VK-24, D-082): thời gian từng từ chia theo ký tự (kèm dấu cách) của cue, không nhận dạng giọng, nên chỉ xấp xỉ | `ValueError` không có |
 | `Timeline(entries, span, figure=None, x, top, bottom, grow, edge, panel)` FX-15 | `draw`, `bounds` | trục dọc có mốc và nhãn từng mốc, một con số lớn ở giữa; vẽ dần từ mốc đầu xuống mốc cuối trên nền mờ để chữ dễ đọc; khai `bounds` cho lint | xem mã |
 | `GridCell(box, label, at, margin=None)`; `DetailGrid(picture_a, focus_a, picture_b, cells, sampler, source, span, columns=2, split=0.5, slide=0.4, push=0.05, margin=1.7, since=None)` FX-16 (VK-60) | `draw`, `appear`, `rect` | nửa trên một ảnh, nửa dưới lưới ô chi tiết của ảnh thứ hai; mỗi ô là một `GridCell(box, label, at, margin)` (kiểu giá trị bất biến, ngoại lệ do owner đồng ý 2026-11-13), trống cho tới giây của nó, rồi hiện dần trong `slide` giây và ở lại; nhãn ở đáy ô; vẽ cả khung nên là lớp dưới cùng như FX-06 | `VidkitError` khi không có ô, ít hơn một cột, `split` ngoài 0,1 đến 0,9, `slide` không dương, hộp không có kích thước, giây âm hay `margin` không dương |
+| `FootageLayer(clip, sampler, source, span, speed=1.0, fit="cover", focus=(0.5, 0.5), push=0.0, grain=0.0, vignette=0.0, fade=(0.0, 0.0), seed=0)` FX-17 (VK-63) | `draw`, `amount`, `index`, `seconds_needed` | phát `clip` (cổng `FootageClip` của `core`) từ khung đầu ở đầu `span`, `speed` giây clip cho mỗi giây cảnh; khung dựng bằng `ImageSampler` (vừa khung `cover` cắt quanh `focus`, hay `contain` trên nền đen), rồi hạt phim (ô nhiễu 256 điểm ảnh bốc từ `seed`, dịch theo số khung, nên khung chỉ phụ thuộc `t`), tối bốn góc, mờ vào ra theo `fade`; lớp dưới cùng; lớp ảnh đang chuyển động nên lint đòi dòng nguồn; tiếng clip không có | `VidkitError` khi `speed` không dương, `fit` lạ, `focus`, `grain`, `vignette` ngoài 0..1 hay `fade` dài hơn `span` |
 | `InfoCard`, `QuestionCard`, `TwoLayerCard(lines, span, y, edge, painter)` FX-07, 09, 10 | `draw` | thẻ mờ có chữ ngắt dòng ở phân số chiều cao `y`; `QuestionCard` có vòng đập nhịp (`moving = True`); chữ vẽ qua `CardPainter` | — |
 | `MapJourney(camera, points, span, draw_seconds, edge, curve=True)` FX-08 | `draw` | tuyến sáng qua các điểm (đường cong Catmull-Rom đi qua đúng từng điểm), vẽ dần trong `draw_seconds`, chấm dừng ở từng điểm khi tuyến tới | `ValueError` khi dưới hai điểm |
 | `SoftOpen(blender, floor)` FX-12, `Wipe(softness)` FX-13 | `blend(a, b, u)` | `u = 0` đúng `a`, `u = 1` đúng `b`; mở mềm xuống mức sàn rồi lên khung sau (không bao giờ đen hơn sàn); quét từ trái sang phải với mép mềm | `ValueError` khi khác cỡ hay `softness` ngoài 0..1 |
@@ -105,6 +109,7 @@ Nhập `core` (`Effect`, `Camera`, `ImageSampler`, `Picture`, `Canvas`, `Ctx`, `
 | VK-14 | `Effect`, danh mục | `test_a_new_layer_can_be_added_without_editing_scene`, `test_index_and_code_agree` |
 | VK-11 | `SoftOpen`, `Wipe` (và `Crossfade` ở `scene`) | `test_soft_open_never_goes_darker_than_its_floor`, `test_soft_open_and_wipe_start_on_a_and_end_on_b` |
 | VK-06 | camera dùng chung | `test_spotlight_dims_outside_the_box_and_keeps_the_box_bright`, `test_loupe_ring_marks_exactly_what_the_big_circle_shows` |
+| VK-63 | `FootageLayer` | `TestFootageFrames`, `TestFootageFit`, `TestFootageLook`, `TestFootageErrors` (module `fx`); ảnh vàng `FX-17.png`; `test_the_layer_plays_the_real_clip_in_a_frame_by_time` (tích hợp) |
 
 ## 9. Chuyển từ mã hiện nay
 | Mã hiện nay (`render_lib.py`) | Đích trong `fx` | Giữ, tránh |

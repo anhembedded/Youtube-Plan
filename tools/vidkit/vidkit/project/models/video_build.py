@@ -2,11 +2,11 @@
 from __future__ import annotations
 
 from collections.abc import Mapping
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from pathlib import Path
 from typing import TYPE_CHECKING
 
-from vidkit.core import Camera, CameraFactory, FrameBlender, ImageSampler, Loudness, Picture, SoundCue
+from vidkit.core import Camera, CameraFactory, FootageSource, FrameBlender, ImageSampler, Loudness, Picture, SoundCue
 from vidkit.scene import Scene
 
 if TYPE_CHECKING:
@@ -32,7 +32,7 @@ class BuiltVideo:
 @dataclass(frozen=True)
 class SceneScope:
     """What an effect factory may use while it makes the layers of one scene: the scene's name, source line text and length, the pictures of the video by VA ID,
-    the cameras of the scene by name, and the tools the effects are made with. `moment` turns a time written in the scene file into scene seconds (`scope.at(x)` is `moment.at(scope.name, x)`).
+    the cameras of the scene by name, the video files of the clips by VA ID (`clips`, with the `footage` source that cuts them at `fps`), and the tools the effects are made with. `moment` turns a time written in the scene file into scene seconds (`scope.at(x)` is `moment.at(scope.name, x)`).
 
     >>> "moment" in SceneScope.__dataclass_fields__
     True
@@ -47,6 +47,9 @@ class SceneScope:
     blender: FrameBlender
     camera_factory: CameraFactory
     moment: MomentResolver
+    clips: Mapping[str, Path] = field(default_factory=dict)
+    footage: FootageSource | None = None
+    fps: int | None = None
 
     def at(self, moment: object) -> float:
         """Scene seconds of a time written in the scene file."""

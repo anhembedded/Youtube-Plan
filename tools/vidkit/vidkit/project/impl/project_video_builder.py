@@ -5,7 +5,7 @@ import json
 from pathlib import Path
 
 from vidkit.audio import BelowVoiceBedPlanner, Cue, LevelMeter, SceneAligner, SceneSpan, ScriptVoiceReader, SubtitleReader
-from vidkit.core import CameraBox, CameraFactory, CameraKey, Composition, FrameBlender, ImageSampler, Loudness, Picture, Registry, SmoothStep, SoundCue, VidkitError
+from vidkit.core import CameraBox, CameraFactory, CameraKey, Composition, FootageSource, FrameBlender, ImageSampler, Loudness, Picture, Registry, SmoothStep, SoundCue, VidkitError
 from vidkit.fx import SourceLineLayer, SubtitleLayer, TextLayer
 from vidkit.niche import ImageSource
 from vidkit.scene import Join, Layer, LayeredScene, Scene, Scheduler, SequentialScene
@@ -32,10 +32,10 @@ class ProjectVideoBuilder(VideoBuilder):
 
     def __init__(self, images: ImageSource, subtitles: SubtitleReader, voices: ScriptVoiceReader, aligner: SceneAligner, layers: Registry, transitions: Registry,
                  sampler: ImageSampler, blender: FrameBlender, cameras: CameraFactory, scheduler: Scheduler, meter: LevelMeter | None = None, pack: NichePack | None = None,
-                 maps: MapChecker | None = None) -> None:
+                 maps: MapChecker | None = None, footage: FootageSource | None = None) -> None:
         self._images, self._subtitles, self._voices, self._aligner, self._meter = images, subtitles, voices, aligner, meter
         self._layers, self._transitions, self._sampler, self._blender, self._cameras, self._scheduler = layers, transitions, sampler, blender, cameras, scheduler
-        self._pack, self._maps = pack or NichePack("default"), maps
+        self._pack, self._maps, self._footage = pack or NichePack("default"), maps, footage
 
     def build(self, project: VideoProject) -> BuiltVideo:
         file = project.scenes or project.folder / "scenes.json"
@@ -52,6 +52,7 @@ class ProjectVideoBuilder(VideoBuilder):
             spans = {s.name: s for s in self._aligner.align(texts, cues, float(data.get("tail", 0.0)))}
             resolver = SpeechMomentResolver(self._aligner, cues, dict(texts), spans, data.get("phrases", {}).get(project.lang, {}), "lang" in data and project.lang != data["lang"])
             pictures = {va: self._images.load(project.images / name_) for va, name_ in data["pictures"].items()}
+            clips = {va: self._clip_path(project.images / rel, va, name) for va, rel in data.get("clips", {}).items()}
             size, fps = (project.width, project.height), project.fps
             self._check_order(data["scenes"], spans, name)
             slots = self._scheduler.schedule([0.0] + [spans[s["name"]].end for s in data["scenes"]], fps)
@@ -59,11 +60,18 @@ class ProjectVideoBuilder(VideoBuilder):
         scenes = []
         for k, s in enumerate(data["scenes"]):
             with guarded(name, s.get("name")):
-                scenes.append(self._scene(s, spans[s["name"]], slots[k].frames + (join.frames if k < len(slots) - 1 else 0), size, fps, pictures, resolver, cues, project.lang))
+                scenes.append(self._scene(s, spans[s["name"]], slots[k].frames + (join.frames if k < len(slots) - 1 else 0), size, fps, pictures, resolver, cues, project.lang, clips))
         total = slots[-1].start + slots[-1].frames
         video = SequentialScene(project.name, Composition(*size, fps, total / fps), scenes, slots, [join] * (len(scenes) - 1), SmoothStep())
         with guarded(name):
             return BuiltVideo(video, self._sounds(project, data, spans, resolver, name), project.voice, total / fps, self._loudness(data, self._pack))
+
+    @staticmethod
+    def _clip_path(path: Path, va: str, file: str) -> Path:
+        """The video file of clip `va`; a missing file is a VidkitError that names the clip."""
+        if not path.is_file():
+            raise VidkitError(f"the clip {va} is not at {path.name}", file=file, fix="write the path of the video file, relative to the images folder, in `clips` of the scene file")
+        return path
 
     @staticmethod
     def _check_order(scenes: list[dict], spans: dict[str, SceneSpan], file: str) -> None:
@@ -89,11 +97,11 @@ class ProjectVideoBuilder(VideoBuilder):
         transition = self._transitions.get(spec["fx"])()
         return Join(round(float(spec["seconds"]) * fps), transition.make(spec, self._blender))
 
-    def _scene(self, spec: dict, span: SceneSpan, frames: int, size, fps: int, pictures: dict[str, Picture], resolver, cues: list[Cue], lang: str | None = None) -> Scene:
+    def _scene(self, spec: dict, span: SceneSpan, frames: int, size, fps: int, pictures: dict[str, Picture], resolver, cues: list[Cue], lang: str | None = None, clips: dict[str, Path] | None = None) -> Scene:
         seconds = (span.end - span.start)
-        scope = SceneScope(span.name, spec.get("source", ""), seconds, size, pictures, {}, self._sampler, self._blender, self._cameras, resolver)
+        scope = SceneScope(span.name, spec.get("source", ""), seconds, size, pictures, {}, self._sampler, self._blender, self._cameras, resolver, clips or {}, self._footage, fps)
         cameras = {name: self._camera(name, c, scope) for name, c in spec.get("cameras", {}).items()}
-        scope = SceneScope(span.name, scope.source, seconds, size, pictures, cameras, self._sampler, self._blender, self._cameras, resolver)
+        scope = SceneScope(span.name, scope.source, seconds, size, pictures, cameras, self._sampler, self._blender, self._cameras, resolver, clips or {}, self._footage, fps)
         self._check_maps(spec, span.name, lang)
         layers = [self._layers.get(e["fx"])().make(e, scope) for e in spec.get("layers", [])] + self._frame_layers(spec, scope, span, cues)
         return LayeredScene(span.name, Composition(*size, fps, max(frames, 1) / fps), tuple(layers))
