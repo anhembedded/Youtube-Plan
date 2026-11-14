@@ -13,7 +13,7 @@
 | :--- | :--- |
 | Là gì | Bản làm lại bằng tiếng Việt của S-1 (không dịch từng câu): cùng sáu cảnh SC-1 đến SC-6, cùng dữ kiện F-nn, cùng mã hình VA-nn |
 | Người xem | Người Việt Nam; bản tiếng Anh cho khán giả Mỹ vẫn là bản chính (D-048); kênh riêng và nền tảng của bản này do owner quyết |
-| Độ dài | khoảng 2.050 âm tiết, 7 đến 8 phút ở 4,5 âm tiết mỗi giây (ước tính, chưa đo giọng; lời đọc có chữ số nên chưa đếm chính xác) |
+| Độ dài | 3.910 âm tiết ≈ 14 phút 29 giây ở 4,5 âm tiết mỗi giây (đo lại 2026-11-15, chưa tính khoảng nghỉ), dài gấp 2,2 lần bản Anh; xem [Review-2026-11-15.md](../Review-2026-11-15.md) |
 | Giọng | Owner thu hoặc chọn; chưa chọn công cụ giọng AI (việc owner quyết) |
 
 ## 1. Dữ kiện
@@ -653,11 +653,11 @@ Owner: *"Sừa theo đề xuất này là dc"*. Giữ nguyên nhịp, hình ản
 **Chưa đổi (nhẹ hơn, owner không yêu cầu):** chi tiết hiện trường và câu nội tâm nhỏ, "hàng triệu con người", câu kết "lịch sử... được quyết định bởi những gì con người tin"; chữ số trong lời đọc (đổi sang chữ khi thu giọng); dấu nháy thẳng.
 
 ## 9. Kết quả máy kiểm
-`check_vi.py` (2026-11-14): VI-1 (chuẩn NFC), VI-2 (một kiểu dấu thanh) và VI-4 (bảng tên, 20 hàng) đạt và có nghĩa. VI-3 báo FLAG "0 cảnh ở mục 2" vì công cụ đọc bảng cảnh theo mẫu AMN-8, còn tệp này để lời đọc ở mục 4 theo dạng S-1 của ngách AMN-13; vì không đọc được cảnh nào nên VI-5 đến VI-9 (chữ thừa, chữ số, dấu nháy, số âm tiết mỗi cảnh) báo "đạt" nhưng **chưa kiểm được gì**. Tự kiểm bằng tay: lời đọc ở mục 4 không có chữ số và không có dấu nháy thẳng; tên nước ngoài đều có trong bảng 3a. Số âm tiết mỗi cảnh (278, 442, 329, 360, 345, 298) đều vượt mức 70 của VI-8, mức này viết cho Shorts của AMN-8 và không áp cho video dài. Chưa chạy `check_narration.py` cho tiếng Việt trên dạng này; sửa công cụ hay đổi dạng tệp khi có kịch bản dạng bảng cho bộ dựng.
+`check_vi.py` (2026-11-14): VI-1 (chuẩn NFC), VI-2 (một kiểu dấu thanh) và VI-4 (bảng tên, 20 hàng) đạt và có nghĩa. VI-3 báo FLAG "0 cảnh ở mục 2" vì công cụ đọc bảng cảnh theo mẫu AMN-8, còn tệp này để lời đọc ở mục 4 theo dạng S-1 của ngách AMN-13; vì không đọc được cảnh nào nên VI-5 đến VI-9 (chữ thừa, chữ số, dấu nháy, số âm tiết mỗi cảnh) báo "đạt" nhưng **chưa kiểm được gì**. Tự kiểm bằng tay: lời đọc ở mục 4 không có chữ số và không có dấu nháy thẳng; tên nước ngoài đều có trong bảng 3a. Số âm tiết mỗi cảnh (563, 610, 682, 771, 661, 623) đều vượt mức 70 của VI-8, mức này viết cho Shorts của AMN-8 và không áp cho video dài. Chưa chạy `check_narration.py` cho tiếng Việt trên dạng này; sửa công cụ hay đổi dạng tệp khi có kịch bản dạng bảng cho bộ dựng.
 
 ## 10. Rà soát
 | Vòng | Ống kính | Phiên | Bản | Kết quả |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | Dữ kiện và tên | Chưa chạy | 0.1 | Chờ owner chỉ định phiên riêng (D-053) |
-| 1 | Người nghe | Chưa chạy | 0.1 | như trên |
-| Đọc to | Owner | Chưa | 0.1 | Owner đọc to cả hai bản trước khi duyệt (D-055) |
+| 1 | Dữ kiện và tên (A) | Phiên rà soát riêng (D-053), chạy 2026-11-15; không nghe được giọng | Việt 0.8, Anh 1.1 | 33 phát hiện, 1 chặn; sai hoặc không nguồn ở 25 mục (đã gom), xem [Review-2026-11-15.md](../Review-2026-11-15.md); chưa sửa |
+| 1 | Người nghe và biên tập (B) | Phiên rà soát riêng (D-053), chạy 2026-11-15; không nghe được giọng | Việt 0.8, Anh 1.1 | 25 phát hiện, 2 chặn (SC-4 hai câu chuyện bản dịch; độ dài bản Việt 14 đến 17 phút); hai bản chưa đồng bộ (gấp 2,2 lần); chưa sửa |
+| Đọc to | Owner | Chưa | 0.8 | Owner đọc to cả hai bản trước khi duyệt (D-055) |
