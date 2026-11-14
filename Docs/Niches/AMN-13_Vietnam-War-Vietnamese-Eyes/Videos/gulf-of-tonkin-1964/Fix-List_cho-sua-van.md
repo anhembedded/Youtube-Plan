@@ -3,7 +3,7 @@
 | Field | Value |
 | :--- | :--- |
 | Version | 0.1 (2026-11-15) |
-| Status | Danh sách để owner đưa người sửa văn; **chưa sửa gì trong kịch bản** |
+| Status | **Đã sửa** (2026-11-15) trong bản Việt 0.9 và bản Anh 1.2, theo lời owner "bạn sửa đi, viết lại câu văn đó cho đúng, đừng xóa"; V11 và V27 viết tạm an toàn, còn cần đọc nguồn |
 | Task | [EPIC-012B](../../../../../Tasks/epics/EPIC-012_derisk-vietnam-war-vietnamese-eyes/README.md) |
 | Nguồn | Rà soát ở [Review-2026-11-15.md](Review-2026-11-15.md), mình kiểm lại thêm ba chỗ; dữ kiện ở [Facts.md](Facts.md) |
 | Next step | Owner chuyển danh sách này cho người sửa văn; sửa xong, chạy rà soát vòng hai |

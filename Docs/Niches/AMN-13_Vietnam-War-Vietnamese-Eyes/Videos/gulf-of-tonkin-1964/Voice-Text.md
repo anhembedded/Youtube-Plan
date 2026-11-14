@@ -2,7 +2,7 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.8 (2026-11-15), trích từ [S1 bản 1.1](S1_gulf-of-tonkin-script.md) (nội dung của 0.9); bản D-099 ở Alt_D099-moment-first.md |
+| Version | 0.9 (2026-11-15), trích từ [S1 bản 1.2](S1_gulf-of-tonkin-script.md) (đã sửa các câu sai); 0.8 từ S1 1.1 |
 | Status | Bản trích để thu giọng; **nguồn là S1**: nếu S1 đổi thì làm lại tệp này, và giọng đã thu cho cảnh đổi phải thu lại; viết theo bản tiếng Anh owner đưa, đã sửa các chỗ lệch nguồn (S1 mục 4b); chưa qua nghe thử và rà soát (PB-19) |
 | Task | [EPIC-012B](../../../../../Tasks/epics/EPIC-012_derisk-vietnam-war-vietnamese-eyes/README.md) |
 | Next step | Owner chốt kịch bản (nghe thử, rà soát), rồi thu giọng từng cảnh và đặt tên `SC-1.mp3` đến `SC-6.mp3` (kit ghép bằng `video-join-voice`) |
@@ -11,7 +11,7 @@
 | | |
 | :--- | :--- |
 | Nội dung | Lời dẫn tiếng Anh của sáu cảnh, không chữ nào khác: không ghi chú, không mã dữ kiện; mỗi đoạn là một nhịp, nghỉ giữa đoạn do người thu hoặc kit đặt |
-| Độ dài | 1772 chữ, khoảng 11.8 phút ở 150 chữ mỗi phút (ước tính, chưa đo giọng) |
+| Độ dài | 1858 chữ, khoảng 12.4 phút ở 150 chữ mỗi phút (ước tính, chưa đo giọng) |
 | Cách thu | Một tệp cho mỗi cảnh, thứ tự SC-1 đến SC-6; giọng chậm, trầm, trung lập, chỗ đoạn một câu thì nghỉ rõ |
 
 ## 1. Tên riêng cần đọc đúng
@@ -19,25 +19,25 @@ Tên tiếng Việt trong lời dẫn: Hòn Gai, Hòn Nẹ, Hòn Mê, Sông Gian
 
 ## 2. Lời đọc theo cảnh
 
-### SC-1 — Mở: ba tàu chạy suốt đêm, và một thuyền viên ở Sông Gianh (269 chữ)
+### SC-1 — Mở: ba tàu chạy suốt đêm, và một thuyền viên ở Sông Gianh (293 chữ)
 
 The morning of August 2, 1964.
 
-Off the coast of northern Vietnam, the sea was rough. Three torpedo boats cut through the heavy waves all night, running from the waters near Hòn Gai toward the island of Hòn Mê. Boat 333. Boat 336. Boat 339. Each carried two torpedoes, a single small gun, and a few submachine guns.
+Off the coast of northern Vietnam, the sea was rough. Three torpedo boats cut through the heavy waves for hours, running from the waters off Quảng Ninh toward the island of Hòn Mê. Boat 333. Boat 336. Boat 339. Each carried two torpedoes, a single small gun, and a few submachine guns.
 
-The man in command, riding aboard 333, was Lieutenant Nguyễn Xuân Bột, who a decade earlier had fought as an infantryman at Điện Biên Phủ. Waiting ahead of them was the Maddox, an American destroyer, one of the most modern warships in the U.S. Navy.
+The man in command, riding aboard 333, was Lieutenant Nguyễn Xuân Bột, who a decade earlier had fought as an infantryman at Điện Biên Phủ. Their orders took them toward the waters off Hòn Mê, where the Maddox was operating: an American destroyer that the Vietnamese accounts call one of the most modern in the U.S. Navy.
 
 It was a staggering mismatch, and the Vietnamese accounts say so themselves. An egg thrown at a rock.
 
 Far to the south, at the port of Sông Gianh, another unit had been stationed since early that year with three new Soviet-supplied torpedo boats. Aboard one of them, boat 326, was a crewman named Đỗ Xuân Cát. He would meet the war three days later.
 
-But the weight of that day does not lie only in the torpedoes that were fired. It lies in the memories of the men who were there. In the reports wired back to Washington. And in a night, two days later, when American ships believed they were under attack, an attack that, years afterward, the National Security Agency's own historian concluded had never happened.
+But the weight of that day does not lie only in the torpedoes that were fired. It lies in the memories of the men who were there. In the reports wired back to Washington. And in a night, two days later, when American ships believed they were under attack, an attack that, years afterward, a historian of the National Security Agency, in a study the agency says reflects only his own view, concluded had never happened.
 
 In Vietnam, August 2 is remembered as a victory. In the United States, that week became part of the case for widening a war. This is the story of both sides, and it begins with three small boats.
 
-### SC-2 — Ngày 2/8: trận chiều, theo lời người chỉ huy (434 chữ)
+### SC-2 — Ngày 2/8: trận chiều, theo lời người chỉ huy (431 chữ)
 
-Hours later, the Maddox appeared off Hòn Mê.
+Hours later, in the Vietnamese telling, the Maddox appeared off Hòn Mê.
 
 Decades afterward, Colonel Bột would reconstruct that afternoon from memory. The boats formed a single line. The Maddox accelerated. As the gap closed, it opened fire with its heavy guns, and the three small boats shifted into a staircase formation to dodge the shells.
 
@@ -49,31 +49,31 @@ He remembered the Maddox turning, too late. A blast. His crew shouting that they
 
 The American records tell the same afternoon differently.
 
-In his study for the NSA, the historian Robert Hanyok wrote that the Maddox tracked the approaching boats on radar and fired three warning shots. The Pentagon's own chronology, published the next day, mentions those shots too, and says they did not slow the boats. In Hanyok's reconstruction, the Vietnamese boats were chasing from behind and never reached a proper firing position. By the American account, the Maddox ended the day with a single bullet hole.
+In his study for the NSA, the historian Robert Hanyok wrote that the Maddox tracked the approaching boats on radar and fired three warning shots. The three shots did not turn the boats away. In Hanyok's reconstruction, the Vietnamese boats were chasing from behind and never reached a proper firing position. By the American account, the Maddox ended the day with a single bullet hole.
 
 In those records, planes from the carrier Ticonderoga struck the boats as they retreated. The Maddox's own gunfire had knocked out her air-search radar, so the pilots had to be talked in by radio. The rockets missed. The cannon hit. One boat was left burning, dead in the water. The other two escaped to the north. One damaged jet landed safely at Da Nang.
 
-On one thing both sides agree: a fight happened. As for how many Vietnamese sailors died, the answer depends on who is asked. The colonel, the official press and the American study do not match.
+On one thing both sides agree: a fight happened. As for how many Vietnamese sailors died, the answer depends on who is asked. The official press and the American study both give four dead; one veteran, remembering it decades later, says two.
 
-By evening, the first fight was over. For the men on the boats, it would be remembered as a victory. Two days later, a second attack was reported far out at sea, on a night that the Vietnamese accounts of those days do not describe.
+By evening, the first fight was over. In Vietnam's official accounts, it is the Navy's first victory. Two days later, a second attack was reported far out at sea, on a night that the Vietnamese accounts of those days do not describe.
 
-### SC-3 — Đêm 4/8: ngoài khơi, một đêm không chắc chắn (272 chữ)
+### SC-3 — Đêm 4/8: ngoài khơi, một đêm không chắc chắn (304 chữ)
 
 August 4. Night.
 
-Along the Vietnamese coast, the accounts of that week record no battle on this night. Out in the gulf, two American destroyers, the Maddox and the Turner Joy, believed otherwise.
+Along the Vietnamese coast, the accounts of that week do not describe a battle on this night. Out in the gulf, two American destroyers, the Maddox and the Turner Joy, believed otherwise.
 
-On the radar screens, contacts flared for a few sweeps, then vanished. The Maddox's first report insisted the early contacts were solid. The Turner Joy never saw them. The Maddox's sonar kept reporting torpedo after torpedo. Afterward, the ship's own report judged only the first few to be real, and put the rest down to the churning of the ships' own propellers and to aircraft overhead. On the Turner Joy, several men reported seeing a single torpedo wake slide past. The destroyers fired more than three hundred rounds into the dark. The crew of the Turner Joy believed it had sunk boats.
+On the Maddox's radar screens, contacts appeared and were tracked from far out, and the Maddox's first report insisted they were solid. The Turner Joy never saw them. Once, after a volley, one contact on the Turner Joy's own screen lingered for a few sweeps, then vanished. The Maddox's sonar kept reporting torpedo after torpedo. Afterward, the ship's own report judged only the first few to be real, and put the rest down to the churning of the ships' own propellers and to aircraft overhead. On the Turner Joy, several men reported seeing a single torpedo wake slide past. The destroyers fired more than three hundred rounds into the dark. The crew of the Turner Joy believed it had sunk boats.
 
 Afterward, the doubt remained.
 
-Captain John Herrick, the commander aboard the Maddox, cabled that the whole action left many doubts. No boat had been positively identified. The pilots overhead had seen nothing. Three days later, the men of the Turner Joy put their accounts on paper, and the accounts did not match. Their captain called it the "alleged" action. The one thing he said he saw himself was a column of black smoke on the water after the firing. Still, he believed his ship had been attacked.
+Captain John Herrick, the commander aboard the Maddox, cabled that the whole action left many doubts, except for what looked like an attempted ambush at the beginning. No boat had been positively identified. The pilots overhead had seen nothing. Three days later, the men of the Turner Joy put their accounts on paper, and the accounts did not match. Their captain called it the "alleged" action. The one thing he said he saw himself was a column of black smoke on the water after the firing. Still, he believed his ship had been attacked.
 
 A Navy message that week recorded no damage to any American ship, apart from a single bullet on August 2. And there were no photographs of the night of August 4.
 
 In Washington, a decision was already in motion. By noon the next day, it would reach the Vietnamese coast.
 
-### SC-4 — Một quyết định ở Washington (286 chữ)
+### SC-4 — Một quyết định ở Washington (296 chữ)
 
 One intercepted message. Two translations.
 
@@ -81,13 +81,13 @@ A Marine intercept unit at Phu Bai flashed a warning: possible North Vietnamese 
 
 On August 2, Vietnamese commanders had been on the radio constantly. On August 4, according to Hanyok's study, the listeners found nothing reliable.
 
-In Washington, there was doubt too. Secretary of Defense Robert McNamara and Admiral Sharp, the Pacific commander, talked about the possibility that no attack had occurred. They agreed to wait for a definite report.
+In Washington, there was doubt too. Secretary of Defense Robert McNamara and Admiral Sharp, the Pacific commander, talked about the possibility that no attack had occurred. The question hung there, unanswered.
 
-Then another message arrived. According to the NSA translation, the North Vietnamese had "sacrificed two boats" in the fight. At another listening post, the same message was read as "sacrificed two comrades."
+Then another message arrived. In the NSA translation, the North Vietnamese had "sacrificed two boats" in the fight; Hanyok argues the report was about the fighting of August 2. At another listening post, the same message was read as "sacrificed two comrades."
 
 Two boats. Or two men.
 
-Admiral Sharp read the first translation and was satisfied. McNamara was satisfied too.
+In Hanyok's account, Admiral Sharp read the first translation and was satisfied. McNamara was satisfied too.
 
 The planes were ordered to go.
 
@@ -97,9 +97,9 @@ Louis Giles, another NSA official, replied in 2005. He did not dispute that no a
 
 None of that debate was in the cockpits the next morning.
 
-### SC-5 — Ngày 5/8: chiến tranh vào bờ, một thuyền viên ở Sông Gianh (287 chữ)
+### SC-5 — Ngày 5/8: chiến tranh vào bờ, một thuyền viên ở Sông Gianh (306 chữ)
 
-August 5. Around noon, American carrier planes came in over the Vietnamese coast.
+August 5. Around noon, the Vietnamese accounts say, American carrier planes came in over the coast.
 
 Vietnamese accounts describe three waves of airstrikes along the coastline from Quảng Ninh down to Quảng Bình. The Pentagon listed a narrower set of targets: patrol boat bases, and an oil depot at Vinh. It said it had destroyed or damaged most of the boats it found, and most of the depot's storage. The two accounts do not match in scale.
 
@@ -109,15 +109,15 @@ Decades later, he told a Vietnamese newspaper what he remembered. About ten plan
 
 It is one account, from one man who was there. It does not cover the whole day. But it offers what lists of aircraft and damage cannot: a Vietnamese sailor describing what happened around his own boat.
 
-That account has entered the historical record. The American historian Edwin Moïse, who wrote the standard study of these events, has corrected his own book, citing that same newspaper article. The history of those days is still being revised.
+That account has found its way into the historians' work. The American historian Edwin Moïse, who wrote a book on the Tonkin Gulf events, has corrected it: citing that same newspaper article, he now accepts that torpedo boats were at Quảng Khê. The history of those days is still being revised.
 
-American aircraft were lost that day, too. The Pentagon reported one pilot, Lieutenant Everett Alvarez, missing. Vietnamese accounts say many more planes were shot down, and that the first American pilot was captured. The counts do not match.
+American aircraft were lost that day, too. The Pentagon reported two aircraft lost, and one pilot, Lieutenant Everett Alvarez, missing. Vietnamese accounts say many more planes were shot down, and that the first American pilot was captured. The counts do not match.
 
 Two days later, Congress passed the Gulf of Tonkin Resolution. Only two senators, Wayne Morse and Ernest Gruening, voted against it. It passed almost without opposition, and gave the president broad authority to expand America's role in the war.
 
 On what evidence had Congress voted?
 
-### SC-6 — Một tuần, hai cách nhớ (224 chữ)
+### SC-6 — Một tuần, hai cách nhớ (228 chữ)
 
 Three decades later, in Hanoi, two men met for the first time.
 
@@ -127,17 +127,17 @@ On August 4, Giáp answered, there was nothing.
 
 McNamara replied that serious misjudgments might have been made.
 
-But some of the Americans who were there never changed their minds. Captain Herrick, and other officers and sailors of the destroyers, insisted then, and decades later, that their ships had been attacked.
+But some of the Americans who were there never changed their minds. According to Louis Giles, Captain Herrick and many of the sailors were still insisting in 2005 that their ships had been attacked.
 
 In Vietnam, August 2 and 5 are remembered as the Navy's first victory. Vietnamese newspapers put the words "Gulf of Tonkin Incident" in quotation marks, as the American name for events they describe differently.
 
-For the Vietnamese sailors, that week held a fight at sea and airstrikes on their bases. For American officials, it became part of the case for widening the war. For the men aboard the American destroyers, it remains a night some of them believe they were under attack.
+For the Vietnamese sailors, that week held a fight at sea and airstrikes on their bases. For American officials, it became part of the case for widening the war. For the men aboard the American destroyers, it remains a night in which some of them still believe they were attacked.
 
 These are not interchangeable memories. They were born in different places, out of different experiences, and recorded in different archives.
 
 What did the same week mean to the people on each side?
 
-If you only know one of these memories, you only know half of the week that set a war on its way.
+If you only know one of these memories, you only know a part of the week that set a war on its way.
 
 ## 3. Cách đọc tên đã chọn
 Chưa có: owner điền sau khi nghe thử giọng (tên, cách viết đưa cho giọng, ngày).
