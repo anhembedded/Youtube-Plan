@@ -2,10 +2,10 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.3 (2026-11-14: cập nhật theo kịch bản 0.3, thêm VA-08) · 0.2 (2026-11-14: tìm được ảnh ứng viên cho VA-01 và VA-02 trên trang NHHC, xem bên dưới) · 0.1 (2026-11-14) |
+| Version | 0.4 (2026-11-14: theo kịch bản 0.4) · 0.3 (2026-11-14: cập nhật theo kịch bản 0.3, thêm VA-08) · 0.2 (2026-11-14: tìm được ảnh ứng viên cho VA-01 và VA-02 trên trang NHHC, xem bên dưới) · 0.1 (2026-11-14) |
 | Status | VA-01 và VA-02 đã duyệt (2026-11-14), file chưa lưu vào kho; VA-03 chưa kiểm; không dùng mục nào trước khi có dòng "duyệt" và file |
 | Task | [EPIC-012B](../../../../../Tasks/epics/EPIC-012_derisk-vietnam-war-vietnamese-eyes/README.md), [EPIC-012A](../../Research/S1_image-source-spike.md) |
-| Kịch bản | [S1](S1_gulf-of-tonkin-script.md) bản 0.3 (mã VA-nn là chỗ giữ trong cột "Hình và chữ trên hình") |
+| Kịch bản | [S1](S1_gulf-of-tonkin-script.md) bản 0.4 (mã VA-nn là chỗ giữ trong cột "Hình và chữ trên hình") |
 | Next step | Owner lưu hai ảnh từ trang NHHC vào `Review-Images/`; VA-03 còn cần mở trang Cục Lưu trữ Quốc gia hoặc dùng thẻ chữ |
 
 ## At a glance
@@ -29,13 +29,13 @@ Hai ảnh ứng viên đã được mở xem trong khung trình duyệt của ph
 | :--- | :--- | :--- | :--- | :--- |
 | VA-04 | SC-1, SC-2, SC-5, SC-6 | Bản đồ đường đi ba tàu phóng lôi và Maddox | Vẽ bằng vidkit, chỉ đường bờ biển, không biên giới (D-084), không đưa khoảng cách chính xác | Cần kiểm nguồn dữ liệu bờ biển của vidkit khi dựng, không phải việc của owner |
 | VA-05 | SC-1 (nền radar), SC-3, SC-4 | Màn hình radar, hai bản dịch, dải thời gian liên lạc | Vẽ bằng vidkit, chữ tự viết lại | Không dùng ảnh tài liệu thật |
-| VA-06 | SC-3, SC-4 | Điện của Herrick, lời khai Turner Joy, điện CINCPACFLT, thư Johnson gửi Khrushchev | Thẻ chữ viết lại bằng lời mình, ghi nguồn ([SRC-380](../../Evidence/SRC-380.txt), [SRC-384](../../Evidence/SRC-384.txt)); không chụp trang tài liệu | Chỉ hiện ảnh chụp trang nếu owner duyệt riêng |
-| VA-07 | SC-2, SC-5 (Đỗ Xuân Cát), SC-6 | Báo Việt Nam (Nhân Dân, Thanh niên...), lời kể cựu chiến binh | Thẻ chữ ghi tên báo và năm, thông tin viết lại bằng lời mình; không dùng chữ, ảnh, âm thanh của báo (PB-5) | Ảnh và hình của báo chỉ dùng khi có quyền rõ, từng mục |
+| VA-06 | SC-3, SC-4 (thư Johnson gửi Khrushchev không còn trong lời dẫn bản 0.4) | Điện của Herrick, lời khai Turner Joy, điện CINCPACFLT, thư Johnson gửi Khrushchev | Thẻ chữ viết lại bằng lời mình, ghi nguồn ([SRC-380](../../Evidence/SRC-380.txt), [SRC-384](../../Evidence/SRC-384.txt)); không chụp trang tài liệu | Chỉ hiện ảnh chụp trang nếu owner duyệt riêng |
+| VA-07 | SC-1 (Phạm Văn Hùng), SC-2, SC-4 (VOV 2025), SC-5 (Đỗ Xuân Cát), SC-6 | Báo Việt Nam (Nhân Dân, Thanh niên...), lời kể cựu chiến binh | Thẻ chữ ghi tên báo và năm, thông tin viết lại bằng lời mình; không dùng chữ, ảnh, âm thanh của báo (PB-5) | Ảnh và hình của báo chỉ dùng khi có quyền rõ, từng mục |
 
 ## 2b. Mục phía Việt Nam còn thiếu (VA-08)
 | Mã | Dùng ở | Nội dung | Tình trạng | Việc owner làm |
 | :--- | :--- | :--- | :--- | :--- |
-| VA-08 | SC-1, SC-2, SC-5 | Ảnh hay hình phía Việt Nam: tàu phóng lôi (tàu 333), Nguyễn Xuân Bột, Đỗ Xuân Cát, cảng Sông Gianh | Chưa tìm được ảnh nào có quyền rõ; các bài báo Việt Nam (SRC-366 đến SRC-370) là báo có bản quyền, không dùng ảnh hay chữ của báo (PB-5); tàu 333 có được trưng bày ở bảo tàng nào hay không: Unknown, cần kiểm | Chọn một: (a) tự chụp (ví dụ một bảo tàng có tàu phóng lôi, nếu có) hay quay hiện trường: ảnh do owner làm ra, không cần xin phép; (b) xin phép một cơ quan hay người giữ ảnh, ghi lại lời đồng ý; (c) dùng phương án mặc định: bản đồ vidkit và thẻ chữ ghi tên báo và năm |
+| VA-08 | SC-1, SC-2, SC-5 (nhân vật Việt: Hùng, Bột, Cát; cảng Sông Gianh) | Ảnh hay hình phía Việt Nam: tàu phóng lôi (tàu 333), Nguyễn Xuân Bột, Đỗ Xuân Cát, cảng Sông Gianh | Chưa tìm được ảnh nào có quyền rõ; các bài báo Việt Nam (SRC-366 đến SRC-370) là báo có bản quyền, không dùng ảnh hay chữ của báo (PB-5); tàu 333 có được trưng bày ở bảo tàng nào hay không: Unknown, cần kiểm | Chọn một: (a) tự chụp (ví dụ một bảo tàng có tàu phóng lôi, nếu có) hay quay hiện trường: ảnh do owner làm ra, không cần xin phép; (b) xin phép một cơ quan hay người giữ ảnh, ghi lại lời đồng ý; (c) dùng phương án mặc định: bản đồ vidkit và thẻ chữ ghi tên báo và năm |
 
 Kịch bản 0.3 kể từ ba tàu và Đỗ Xuân Cát, nên hình phía Việt Nam là chỗ yếu nhất của video; phương án (a) là cách rẻ nhất để có hình thật mà không dính bản quyền.
 
