@@ -1,0 +1,12 @@
+URL: https://www.nsa.gov/portals/75/documents/news-features/declassified-documents/gulf-of-tonkin/articles/release-2/rel2_thoughts_intelligence.pdf
+Ngày đọc: 2026-11-14
+Cách đọc: owner tải file `Evidence/Giles, rel2_thoughts_intelligence.pdf (NSA).pdf` (179 KB); pdftotext, đọc nguyên văn (khoảng 1.800 từ, 2 trang). Tiêu đề: "The Gulf of Tonkin Mystery: The SIGINT Hounds Were Howling", 5/12/2005, tác giả Louis F. Giles, Director of Policy and Records, NSA. Nằm trong đợt công bố thứ hai của NSA.
+
+Tóm tắt (lời người đọc):
+- Giles KHÔNG bác kết luận chính của Hanyok rằng vụ tấn công ngày 4/8 không xảy ra: ông viết bài "không tranh cãi" kết luận đó và gọi phân tích của Hanyok là thuyết phục; nhưng nói riêng tình báo tín hiệu không đủ để chứng minh có hay không có tấn công.
+- Ông bác nhận định của Hanyok rằng tình báo tín hiệu bị xử lý sai, cố ý bóp méo hoặc không đến chính quyền Johnson. Ông viết NSA đã cung cấp kịp thời mọi tình báo có được cho nhiều nơi nhận, và báo trước cho lực lượng Mỹ khoảng 12 giờ trước vụ 2/8.
+- Ông nói thuyền trưởng Herrick và nhiều sĩ quan, thủy thủ khi đó và đến nay vẫn quả quyết tàu bị tấn công; đòn trả đũa dựa chủ yếu vào lời kể trực tiếp từ các tàu, không phải tình báo (dẫn lời McNamara 1968); NSA "không ở vị trí để bác lời nhân chứng".
+- Về niên biểu của Lang (14/10/1964): chỉ phát hành hạn chế trong NSA, theo lời ông Zaslow qua cuộc trò chuyện gần đây là để dùng nội bộ; nhưng ông thừa nhận là "đáng tò mò" vì niên biểu không nêu việc giới phân tích đồng thuận rằng tình báo tín hiệu cùng lắm là không kết luận được; Lang nói trong lời kể miệng rằng họ có "dè dặt" về vụ 4/8.
+- Ông đồng ý với Hanyok rằng bản NSA T10-64 ("hai tàu") ghép hai báo cáo và thực chất là báo cáo về vụ 2/8; nói sự không chắc chắn (kể cả "đồng chí" hay "tàu") đã đến tay Johnson; bản dịch gốc mất là một trong nhiều bản mất, có thể do hủy theo quy định hoặc đã chuyển cho DIA.
+- Kết luận của ông: tình báo tín hiệu không được trình bày để cản trở người ra quyết định, và mọi thứ có được đã được phân phát.
+Ghi nhận thêm: file không có chú thích nguồn.

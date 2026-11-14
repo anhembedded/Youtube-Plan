@@ -3,7 +3,7 @@
 | Field | Value |
 | :--- | :--- |
 | Version | 0.1 (2026-11-14) |
-| Status | Bản nháp để nghe thử; chưa gửi duyệt; chưa phát hành (SC-4: câu về Giles đã viết ở mức tối thiểu; chưa đọc bài của Giles) |
+| Status | Bản nháp để nghe thử; chưa gửi duyệt; chưa phát hành (SC-4: câu về Giles đã viết theo bài gốc, SRC-382) |
 | Tests | A25, A26, A27, A28 |
 | Brief | [Pilot-Brief](Pilot-Brief.md) (bản 0.2, D-094) |
 | Next step | Owner đọc to hoặc nghe giọng AI thử, trả lời PB-19; chốt các dòng "Chờ" của [Facts.md](Facts.md) (câu Giles, số liệu 5/8, số phiếu); duyệt từng ảnh và tài liệu |
@@ -96,13 +96,13 @@ Chỉ dùng dữ kiện ở trạng thái Đủ hoặc Lệch của Facts.md; ch
 >
 > Years later, Hanyok concludes that no attack happened that night. He writes that analysts chose the few reports that fit and left out most of the rest. He also writes that he found no memo showing a plan, and that the idea the analysts were pressured by the administration cannot be supported.
 >
-> Another NSA official, Louis Giles, wrote a paper disputing that claim. Hanyok answered it point by point. NSA itself says it does not mean to prove either side.
+> Another NSA official, Louis Giles, replied in 2005. He did not dispute that no attack happened. He argued that NSA did not mishandle or skew what it knew, and that its doubts reached the White House. Hanyok answered him point by point.
 
 **Hình và chữ trên hình:** Màn hình hai bản dịch (vẽ bằng vidkit, chữ tự viết lại, không dùng ảnh tài liệu thật); hai dải thời gian: liên lạc vô tuyến ngày 2/8 dày, đêm 4/8 trống; thẻ "NSA study"
 
 **Dữ kiện:** F-12, F-13, F-14, F-25, F-26
 
-**Ghi chú:** Không đọc cụm từ tiếng Việt cho tới khi owner kiểm cách viết (bản gốc ghi "hanh quan"); câu về Giles chỉ nói việc có bài phản bác và có trả lời (F-25), không nêu lập luận của Giles vì chưa đọc bài; số liệu: không có.
+**Ghi chú:** Không đọc cụm từ tiếng Việt cho tới khi owner kiểm cách viết (bản gốc ghi "hanh quan"); câu về Giles theo F-25 (ông không bác kết luận không có tấn công, chỉ bác việc xử lý sai); thêm vế "thủy thủ vẫn quả quyết" ở SC-5 nếu cần; số liệu: không có.
 
 ### SC-5 — Ngày 5/8: một thuyền viên nhớ lại (4:42–5:48, 153 chữ)
 

@@ -1,0 +1,196 @@
+﻿.JCSDashboard * {
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+}
+/* Begin Dashboard Table styles*/
+.JCSDashboard table.Dashboard {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid #979797;
+}
+
+.JCSDashboard .Dashboard > thead {
+    background: red; /* For browsers that do not support gradients */
+    background: -webkit-linear-gradient(#FFFFFF, #D8D8DA); /* For Safari 5.1 to 6.0 */
+    background: -o-linear-gradient(#FFFFFF, #D8D8DA); /* For Opera 11.1 to 12.0 */
+    background: -moz-linear-gradient(#FFFFFF, #D8D8DA); /* For Firefox 3.6 to 15 */
+    background: linear-gradient(#FFFFFF, #D8D8DA); /* Standard syntax */
+    line-height: 30px;
+    border: 1px solid #979797;
+}
+
+    .JCSDashboard .Dashboard > thead > tr > th {
+        vertical-align: middle;
+        text-align: center;
+        padding-left: 2px;
+        padding-right: 2px;
+        border: 1px solid #979797;
+    }
+
+
+.JCSDashboard .Dashboard > tbody {
+    border: 1px solid #979797;
+}
+
+    .JCSDashboard .Dashboard > tbody > tr:nth-child(even) {
+        background: #EDF6FF;
+    }
+
+    .JCSDashboard .Dashboard > tbody > tr > td {
+        padding: 1%;
+        border-left: 1px solid #979797;
+        border-right: 1px solid #979797;
+    }
+
+/* End Dashboard Table styles*/
+
+.JCSDashboard div.Search, .JCSDashboard div.Tag, .JCSDashboard div.Category {
+    width: 215px;
+    float: left;
+    margin-right: 10px;
+    margin-bottom: 1%;
+}
+
+.JCSDashboard div.Category .btn-default {
+    background-color: #fff;
+    border-color: #ccc;
+}
+
+.JCSDashboard div.Category .btn-default:hover {
+    color: #333;
+    background-color: #d4d4d4;
+    border-color: #8c8c8c;
+}
+
+.JCSDashboard div.Category ul.dropdown-menu {
+    cursor: pointer;
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+.JCSDashboard .smdNoResults {
+    clear: both;
+    display: block;
+    color: #111;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.4;
+    margin: 8px 0 0 0;
+    padding-top: 6px;
+    text-align: left;
+}
+
+.JCSDashboard .PagerDiv {
+    border: 1px solid #979797;
+    height: 61px;
+}
+
+.JCSDashboard .pagerNumberDiv {
+    float: left;
+    margin: 15px !important;
+    line-height: 31px;
+}
+
+.JCSDashboard .pageNumber {
+    font-size: 14px;
+}
+
+.JCSDashboard .numericDiv {
+    float: right;
+}
+
+.JCSDashboard .pagination {
+    margin: 15px !important;
+}
+
+    .JCSDashboard .pagination > .disabled > a, .pagination > .disabled > a:hover, .pagination > .disabled > a:focus {
+        color: #777;
+        background-color: #fff;
+        border-color: #ddd;
+        cursor: not-allowed;
+    }
+
+.JCSDashboard .datetd {
+    text-align: center;
+}
+
+.JCSDashboard .titletd a {
+    width: inherit;
+    overflow-wrap: break-word;
+    overflow-x: hidden;
+}
+/*SMD Pagination*/
+.smdpagination > li:first-child > a, .smdpagination > li:first-child > span {
+    margin-left: 0;
+    border-bottom-left-radius: 4px;
+    border-top-left-radius: 4px;
+}
+
+.smdpagination > .active > a, .smdpagination > .active > span, .smdpagination > .active > a:hover, .smdpagination > .active > span:hover, .smdpagination > .active > a:focus, .smdpagination > .active > span:focus {
+    z-index: 2;
+    color: #fff;
+    background-color: #337ab7;
+    border-color: #337ab7;
+    cursor: default;
+}
+
+.smdpagination > li > a, .smdpagination > li > span {
+    position: relative;
+    float: left;
+    padding: 6px 12px;
+    line-height: 1.42857143;
+    text-decoration: none;
+    color: #337ab7;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    margin-left: -1px;
+}
+
+.smdpagination > li {
+    display: inline;
+}
+
+.smdpagination {
+    display: inline-block;
+    padding-left: 0;
+    margin: 20px 0;
+    border-radius: 4px;
+}
+
+.smdpagination {
+    margin: 15px !important;
+}
+
+.JCSDashboard ul, ol {
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.smdpagination > li > a:hover,
+.smdpagination > li > span:hover,
+.smdpagination > li > a:focus,
+.smdpagination > li > span:focus {
+    color: #23527c;
+    background-color: #eeeeee;
+    border-color: #dddddd;
+}
+
+.smdpagination > .active > a,
+.smdpagination > .active > span,
+.smdpagination > .active > a:hover,
+.smdpagination > .active > span:hover,
+.smdpagination > .active > a:focus,
+.smdpagination > .active > span:focus {
+    z-index: 2;
+    color: #ffffff;
+    background-color: #337ab7;
+    border-color: #337ab7;
+    cursor: default;
+}
+
+.JCSDashboard .btn-primary {
+    color: #fff;
+    background-color: #337ab7;
+    border-color: #2e6da4;
+}
