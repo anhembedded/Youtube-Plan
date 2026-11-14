@@ -2,7 +2,7 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.7 (2026-11-14: thêm hình đã dựng, khung ngang) · 0.6 (2026-11-14: hai ảnh đã lưu) · 0.5 (2026-11-14: owner chọn phương án mặc định cho VA-08) · 0.4 (2026-11-14: theo kịch bản 0.4) · 0.3 (2026-11-14: cập nhật theo kịch bản 0.3, thêm VA-08) · 0.2 (2026-11-14: tìm được ảnh ứng viên cho VA-01 và VA-02 trên trang NHHC, xem bên dưới) · 0.1 (2026-11-14) |
+| Version | 0.8 (2026-11-14: đã tải ảnh Mỹ phạm vi công cộng, ảnh tài liệu và ảnh Việt) · 0.7 (2026-11-14: thêm hình đã dựng, khung ngang) · 0.6 (2026-11-14: hai ảnh đã lưu) · 0.5 (2026-11-14: owner chọn phương án mặc định cho VA-08) · 0.4 (2026-11-14: theo kịch bản 0.4) · 0.3 (2026-11-14: cập nhật theo kịch bản 0.3, thêm VA-08) · 0.2 (2026-11-14: tìm được ảnh ứng viên cho VA-01 và VA-02 trên trang NHHC, xem bên dưới) · 0.1 (2026-11-14) |
 | Status | VA-01 và VA-02 đã duyệt (2026-11-14) và đã lưu ở `images/`; VA-03 chưa kiểm; không dùng mục nào trước khi có dòng "duyệt" và file |
 | Task | [EPIC-012B](../../../../../Tasks/epics/EPIC-012_derisk-vietnam-war-vietnamese-eyes/README.md), [EPIC-012A](../../Research/S1_image-source-spike.md) |
 | Kịch bản | [S1](S1_gulf-of-tonkin-script.md) bản 0.4 (mã VA-nn là chỗ giữ trong cột "Hình và chữ trên hình") |
@@ -50,6 +50,26 @@ Tất cả nằm ở `images/`; bản đồ và màn hình tự vẽ, không dù
 | VA-05b | `VA-05b_two-translations.jpg` | Hai bản dịch "sacrificed" và "comrades" | Tự vẽ; chữ viết lại theo F-12, F-29 |
 | VA-05c | `VA-05c_radio-timeline.jpg` | Dải liên lạc 2/8 dày, 4/8 trống | Tự vẽ; sơ đồ, không phải số đếm (F-13) |
 | VA-09 | `VA-09_background-plain.jpg` | Nền tối cho thẻ chữ | Tự vẽ |
+
+## 2d. Ảnh và tài liệu đã tải (2026-11-14)
+Tất cả ở `images/`, mỗi tệp dưới 50 MiB. Owner nói lấy luôn ảnh tài liệu và ảnh Việt; chưa xem từng ảnh để chọn cảnh dùng.
+| Mã | Nội dung | Nguồn và quyền |
+| :--- | :--- | :--- |
+| VA-10, VA-11, VA-12 | Tàu phóng lôi Bắc Việt ngày 2/8/1964, chụp từ Maddox (VA-12 là bản nhỏ 600x480) | Hải quân Mỹ, Lưu trữ Quốc gia; phạm vi công cộng ([SRC-396](../../Evidence/SRC-396.txt), [SRC-391](../../Evidence/SRC-391.txt)) |
+| VA-13 | Đại tá Herrick và Thiếu tá Ogier trên Maddox, 8/1964 | như trên |
+| VA-14, VA-19 | F-8E Crusader (VF-51) từ Ticonderoga; A-1H Skyraider từ Constellation | như trên |
+| VA-15 | USS Turner Joy ngày 9/5/1964 (chụp trước sự kiện) | như trên |
+| VA-16, VA-24 | Tổng thống Johnson phát biểu nửa đêm; ký Nghị quyết | Thư viện LBJ, Lưu trữ Quốc gia; phạm vi công cộng |
+| VA-17, VA-18 | Tàu phóng lôi và tàu Shantou bị tấn công ngày 5/8 (ảnh tàu, không có người; VA-18 tàu cháy, cân nhắc quảng cáo, PB-4) | Hải quân Mỹ; phạm vi công cộng |
+| VA-20, VA-21, VA-27, VA-28 | Sơ đồ hành trình và bản đồ Pierce Arrow của Hải quân Mỹ (chữ tiếng Anh) | Hải quân Mỹ; phạm vi công cộng |
+| **VA-22** | **Bản gốc Nghị quyết Vịnh Bắc Bộ (H.J. Res. 1145, Public Law 88-408), có chữ ký, dấu 10/8/1964** | Tài liệu liên bang, bản quét DPLA/NARA; phạm vi công cộng. **Thay VA-03** |
+| VA-23 | Phiếu kiểm số bỏ phiếu Thượng viện (Nghị quyết Vịnh Bắc Bộ), trang 1 | như trên |
+| VA-25, VA-26 | Thông điệp gửi Quốc hội về các vụ Vịnh Bắc Bộ; lời phát biểu khi ký Nghị quyết (PDF) | như trên |
+| VA-30, VA-31 | Trận đánh tàu Ma-đốc 2/8/1964 (hai ảnh; VA-31 chỉ 12 KB, rất nhỏ) | Thông tấn xã Việt Nam; **có bản quyền**, owner chấp nhận rủi ro ([D-097](../../../../Decisions/D-097_amn13-vietnamese-images-risk-accepted.md), [SRC-397](../../Evidence/SRC-397.txt)) |
+| VA-32, VA-33 | Tàu phóng lôi Phân đội 3 công kích Maddox; tàu phóng lôi của ta (ảnh tư liệu, có thể là tranh) | VOV, ảnh tư liệu Quân chủng Hải quân; có bản quyền, như trên |
+| VA-34 | Chân dung Đại tá Nguyễn Xuân Bột, 2024 (có logo Báo Quân đội nhân dân ở góc dưới) | Báo Quân đội nhân dân; có bản quyền, như trên; giữ nguyên logo nguồn khi dùng |
+
+VA-03 (Nghị quyết) nay là VA-22: không cần thẻ chữ thay thế. Phim: chưa có phim đã tải vào kho (xem Resume của EPIC-012B).
 
 ## 3. Cách ghi kết quả
 Mỗi mục owner nói một trong: **duyệt** (kèm dòng điều kiện đọc được và ngày), **không dùng**, hoặc **dùng phương án mặc định**. Kết quả được ghi vào bảng 1, thêm dòng vào `Sources.md` (mã nguồn SRC-nn) rồi mới đưa mục vào kịch bản. Không dùng ảnh hay tài liệu nào cho tới khi có dòng "duyệt".

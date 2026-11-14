@@ -133,7 +133,7 @@ Chỉ dùng dữ kiện ở trạng thái Đủ hoặc Lệch của Facts.md; ch
 >
 > Two days later, Congress passes the Gulf of Tonkin Resolution. Two senators vote no: Wayne Morse and Ernest Gruening. It passes almost without opposition, and it gives the president broad authority to expand America's role in the war.
 
-**Hình và chữ trên hình:** Bản đồ Sông Gianh và bờ biển (VA-04); thẻ chữ "Vietnamese newspaper account" ghi tên báo và năm (VA-07); trang đầu Nghị quyết (VA-03: chưa kiểm quyền; mặc định thẻ chữ "Public Law 88-408"); ảnh hay hình phía Việt Nam chỉ khi owner chọn phương án ở VA-08
+**Hình và chữ trên hình:** Bản đồ Sông Gianh và bờ biển (VA-04); thẻ chữ "Vietnamese newspaper account" ghi tên báo và năm (VA-07); bản gốc Nghị quyết (VA-22, có chữ ký 10/8/1964) và phiếu kiểm số Thượng viện (VA-23, nơi có tên Morse và Gruening); ảnh Johnson ký (VA-24); ảnh hay hình phía Việt Nam chỉ khi owner chọn phương án ở VA-08
 
 **Dữ kiện:** F-17, F-18, F-19, F-20, F-21, F-22, F-33, F-34
 

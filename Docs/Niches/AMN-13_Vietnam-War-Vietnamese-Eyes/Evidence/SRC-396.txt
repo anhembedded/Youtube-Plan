@@ -1,0 +1,24 @@
+Ảnh và tài liệu phạm vi công cộng tải từ Wikimedia Commons cho video Vịnh Bắc Bộ 1964
+Ngày đọc và tải: 2026-11-14
+Cách đọc: giao diện lập trình của Wikimedia Commons (commons.wikimedia.org); nhãn quyền đọc từ trường "LicenseShortName" của từng tệp; tải về `Videos/gulf-of-tonkin-1964/images/`. Nhãn do người tải lên Commons ghi; các ảnh Hải quân Mỹ cùng chịu chính sách NHHC (SRC-391: ảnh chính phủ chính thức thuộc phạm vi công cộng).
+Tệp (mã VA, tên trên Commons, nhãn):
+- VA-10 North Vietnamese motor torpedo boat under fire on 2 August 1964 (USN 711523), Public domain
+- VA-11 North Vietnamese motor torpedo boat in Tonkin Gulf on 2 August 1964 (USN 711525), Public domain
+- VA-12 Photograph of North Vietnamese Torpedo Boat Approaching the U.S.S. Maddox ... NARA 594298, Public domain (độ phân giải thấp, 600x480)
+- VA-13 Captain Herrick and Commander Ogier aboard USS Maddox (DD-731) in August 1964 (NH 97898, PH3 White), Public domain
+- VA-14 F-8E of VF-51 is launched from USS Ticonderoga (CVA-14) 1964 (All Hands, 9/1964), Public domain
+- VA-15 USS Turner Joy (DD-951) underway at sea on 9 May 1964 (NH 98257, PH1 Moen), Public domain
+- VA-16 President Lyndon B. Johnson's "Midnight Address" (LBJ Library, Cecil Stoughton), Public domain
+- VA-17 North Vietnamese torpedo boats under attack by US Navy aircraft on 5 August 1964 (NH 95612), Public domain
+- VA-18 North Vietnamese Shantou-class gunboat burning ... 5 August 1964 (NH 95613), Public domain
+- VA-19 Douglas A-1H Skyraider of VA-145 launched from USS Constellation, August 1964 (film 428-NPC-34318), Public domain
+- VA-20 Track chart of USS Maddox and three North Vietnamese motor torpedo boats, 2 August 1964 (NH 96349), Public domain
+- VA-21 Contemporary map of Operation Pierce Arrow, 5 August 1964, Public domain
+- VA-22 Joint Resolution for the Maintenance of Peace and Security in Southeast Asia (H.J. Res. 1145, Public Law 88-408; bản quét DPLA/NARA), Public domain (tài liệu liên bang)
+- VA-23 Senate Roll Call Tally Sheet for Tonkin Gulf Resolution (trang 1; DPLA/NARA), Public domain
+- VA-24 President Lyndon B. Johnson signs Gulf of Tonkin resolution - NARA 192484, Public domain
+- VA-25 Message to U.S. Congress Regarding Tonkin Gulf incidents (PDF; DPLA/NARA), Public domain
+- VA-26 Remarks of President Lyndon Johnson upon Signing the Tonkin Gulf Resolution (PDF; DPLA/NARA), Public domain
+- VA-27 Tonkin Gulf incident track chart of alleged attacks on 4 August 1964, Public domain
+- VA-28 Tracks of USS Maddox and USS Turner Joy, 3-5 August 1964 (NH 96350), Public domain
+Giới hạn: nhãn "Public domain" là lời người tải lên Commons; mức xác nhận mạnh nhất là chính sách chung của NHHC (SRC-391) và việc đây là tài liệu hay ảnh của chính phủ Mỹ. Bản đã tải là bản thu nhỏ do máy chủ cung cấp (chiều rộng tối đa 2400 pixel với ảnh); mỗi tệp dưới 50 MiB (D-028). Ảnh tư liệu thật không được sửa nội dung; cắt và đổi cỡ được phép.
