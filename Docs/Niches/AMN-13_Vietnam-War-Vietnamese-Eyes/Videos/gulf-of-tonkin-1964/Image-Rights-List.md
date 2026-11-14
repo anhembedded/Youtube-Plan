@@ -2,7 +2,7 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.8 (2026-11-14: đã tải ảnh Mỹ phạm vi công cộng, ảnh tài liệu và ảnh Việt) · 0.7 (2026-11-14: thêm hình đã dựng, khung ngang) · 0.6 (2026-11-14: hai ảnh đã lưu) · 0.5 (2026-11-14: owner chọn phương án mặc định cho VA-08) · 0.4 (2026-11-14: theo kịch bản 0.4) · 0.3 (2026-11-14: cập nhật theo kịch bản 0.3, thêm VA-08) · 0.2 (2026-11-14: tìm được ảnh ứng viên cho VA-01 và VA-02 trên trang NHHC, xem bên dưới) · 0.1 (2026-11-14) |
+| Version | 0.9 (2026-11-14: thêm bốn đoạn phim) · 0.8 (2026-11-14: đã tải ảnh Mỹ phạm vi công cộng, ảnh tài liệu và ảnh Việt) · 0.7 (2026-11-14: thêm hình đã dựng, khung ngang) · 0.6 (2026-11-14: hai ảnh đã lưu) · 0.5 (2026-11-14: owner chọn phương án mặc định cho VA-08) · 0.4 (2026-11-14: theo kịch bản 0.4) · 0.3 (2026-11-14: cập nhật theo kịch bản 0.3, thêm VA-08) · 0.2 (2026-11-14: tìm được ảnh ứng viên cho VA-01 và VA-02 trên trang NHHC, xem bên dưới) · 0.1 (2026-11-14) |
 | Status | VA-01 và VA-02 đã duyệt (2026-11-14) và đã lưu ở `images/`; VA-03 chưa kiểm; không dùng mục nào trước khi có dòng "duyệt" và file |
 | Task | [EPIC-012B](../../../../../Tasks/epics/EPIC-012_derisk-vietnam-war-vietnamese-eyes/README.md), [EPIC-012A](../../Research/S1_image-source-spike.md) |
 | Kịch bản | [S1](S1_gulf-of-tonkin-script.md) bản 0.4 (mã VA-nn là chỗ giữ trong cột "Hình và chữ trên hình") |
@@ -69,7 +69,15 @@ Tất cả ở `images/`, mỗi tệp dưới 50 MiB. Owner nói lấy luôn ả
 | VA-32, VA-33 | Tàu phóng lôi Phân đội 3 công kích Maddox; tàu phóng lôi của ta (ảnh tư liệu, có thể là tranh) | VOV, ảnh tư liệu Quân chủng Hải quân; có bản quyền, như trên |
 | VA-34 | Chân dung Đại tá Nguyễn Xuân Bột, 2024 (có logo Báo Quân đội nhân dân ở góc dưới) | Báo Quân đội nhân dân; có bản quyền, như trên; giữ nguyên logo nguồn khi dùng |
 
-VA-03 (Nghị quyết) nay là VA-22: không cần thẻ chữ thay thế. Phim: chưa có phim đã tải vào kho (xem Resume của EPIC-012B).
+VA-03 (Nghị quyết) nay là VA-22: không cần thẻ chữ thay thế. ### Phim (đã cắt vào `clips/`, không tiếng, 720x480, 30 khung hình/giây)
+| Mã | Đoạn | Dùng ở | Nguồn và quyền |
+| :--- | :--- | :--- | :--- |
+| VA-40 | 0:00 đến 0:45 của phim, phòng họp báo ở Bộ Quốc phòng, người nói ở bục | SC-4 | Phim Lưu trữ Quốc gia 5/8/1964 ([SRC-398](../../Evidence/SRC-398.txt)); phim của chính phủ Mỹ |
+| VA-41 | 0:55 đến 1:40, người nói chỉ vào bản đồ vịnh Bắc Bộ | SC-4, SC-5 | như trên |
+| VA-42 | 9:42 đến 11:00, cận cảnh bản đồ mục tiêu: Hòn Gai, Lộc Chao, Phúc Lợi, Quảng Khê (tàu phóng lôi), Vinh (kho dầu) | SC-5 (lúc nói về các mục tiêu ngày 5/8) | như trên |
+| VA-43 | 15:50 đến 16:25, bản đồ | SC-5 | như trên |
+
+Phim gốc 372 MB ở Internet Archive (mã 111-lc-48220), không đưa vào kho; tiếng và lời của buổi họp báo chưa nghe nên không dùng làm dữ kiện. Không có phim phạm vi công cộng nào của sự kiện trên biển ngày 2/8 và 4/8 trên Wikimedia Commons; phim phía Việt Nam (VTV, trên YouTube) chưa lấy: tải từ YouTube vi phạm điều khoản của YouTube (xem D-097).
 
 ## 3. Cách ghi kết quả
 Mỗi mục owner nói một trong: **duyệt** (kèm dòng điều kiện đọc được và ngày), **không dùng**, hoặc **dùng phương án mặc định**. Kết quả được ghi vào bảng 1, thêm dòng vào `Sources.md` (mã nguồn SRC-nn) rồi mới đưa mục vào kịch bản. Không dùng ảnh hay tài liệu nào cho tới khi có dòng "duyệt".
