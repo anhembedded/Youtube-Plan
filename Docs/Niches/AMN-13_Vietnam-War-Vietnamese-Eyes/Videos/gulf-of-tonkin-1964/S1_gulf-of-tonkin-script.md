@@ -3,10 +3,10 @@
 | Field | Value |
 | :--- | :--- |
 | Version | 1.4 (2026-11-15): áp nhóm 2 đến 4 của rà soát vòng 2 · 1.3 (2026-11-15): áp nhóm 1 của rà soát vòng 2 (sửa các chỗ Turner Joy, thương vong, Giles, Moïse, Sharp, Herrick) · 1.2 (2026-11-15): viết lại các câu sai theo Fix-List (E1 đến E15), không cắt gì · 1.1 (2026-11-15): phục hồi bản 0.9 theo yêu cầu owner; bản viết theo D-099 (1.0) lưu ở [Alt_D099-moment-first.md](Alt_D099-moment-first.md) · 0.9 (2026-11-15: sửa hai bản dịch "hai tàu" và "hai đồng chí", mục 4b) · 0.8 (2026-11-14: theo bản tiếng Anh owner đưa, sửa các chỗ lệch nguồn, mục 4b) · 0.7 (2026-11-14: SC-4 đến SC-6 viết lại theo D-098, cả sáu cảnh đã theo văn phong mới) · 0.6 (2026-11-14: SC-1 đến SC-3 viết lại theo D-098; SC-4 đến SC-6 chỉ tách đoạn) · 0.5 (2026-11-14: SC-1 và SC-2 viết lại theo lời hồi tưởng của Đại tá Bột, SRC-395) · 0.4 (2026-11-14: viết lại theo PB-20 và D-095: kể từ chỗ người Việt đứng; cảnh phía Mỹ rút gọn và nối về Việt Nam) · 0.3 (2026-11-14: cấu trúc owner đưa) · 0.2 · 0.1 (2026-11-14) |
-| Status | Bản nháp để nghe thử; chưa gửi duyệt; chưa phát hành |
+| Status | **Owner duyệt** (2026-11-15, *"duyệt"*, sau khi đọc to) cùng bản Việt 0.11; chưa phát hành |
 | Tests | A25, A26, A27, A28 |
 | Brief | [Pilot-Brief](Pilot-Brief.md) (bản 0.6, D-094, D-095, D-098, D-099) |
-| Next step | Owner đọc to hoặc nghe giọng AI thử, trả lời PB-19 và xem có đạt PB-20 không; chốt các dòng "Chờ" của [Facts.md](Facts.md); hai ảnh đã duyệt (VA-01, VA-02) đã lưu ở `images/` |
+| Next step | Owner thu giọng theo [Voice-Text.md](Voice-Text.md); các dòng "Chờ" của [Facts.md](Facts.md) và nguồn còn treo (niên biểu NHHC 3/8) xử lý song song |
 
 ## At a glance
 | | |

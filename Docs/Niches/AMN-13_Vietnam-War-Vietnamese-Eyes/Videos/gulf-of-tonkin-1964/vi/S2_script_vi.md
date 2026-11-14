@@ -3,10 +3,10 @@
 | Field | Value |
 | :--- | :--- |
 | Version | 0.11 (2026-11-15): áp nhóm 2 đến 4 của rà soát vòng 2 (mục 8) · 0.10: nhóm 1, 15 chỗ sai dữ kiện · 0.9: viết lại các câu sai theo [Fix-List](../Fix-List_cho-sua-van.md) |
-| Status | Bản nháp để owner đọc to và duyệt; chưa rà soát bằng phiên riêng; chưa nghe giọng; chưa phát hành |
+| Status | **Owner duyệt** (2026-11-15, *"duyệt"*, sau khi đọc to cả hai bản); đã qua hai vòng rà soát bằng phiên riêng (vòng 2 áp đủ bốn nhóm); chưa nghe giọng thu; chưa phát hành |
 | Tests | A25, A26, A28 |
 | Brief | [Pilot-Brief](../Pilot-Brief.md) (bản 0.5); PB-12 (tên và dấu tiếng Việt), PB-20 (điểm nhìn Việt Nam), PB-21 (giọng văn) |
-| Next step | Owner đọc to bản này và bản Anh 1.1 rồi duyệt; đổi chữ số sang chữ khi thu giọng; rà soát bằng phiên riêng; rồi thu giọng |
+| Next step | Owner thu giọng từng cảnh `SC-1.mp3` đến `SC-6.mp3` (đọc chữ số thành chữ, "Maddox" đọc "Ma-đốc"); sau đó dựng bằng kit |
 
 ## At a glance
 | | |
@@ -656,4 +656,4 @@ Owner: *"bạn sửa đi, viết lại câu văn đó cho đúng, chứ đừng 
 | :--- | :--- | :--- | :--- | :--- |
 | 1 | Dữ kiện và tên (A) | Phiên rà soát riêng (D-053), chạy 2026-11-15; không nghe được giọng | Việt 0.8, Anh 1.1 | 33 phát hiện, 1 chặn; sai hoặc không nguồn ở 25 mục (đã gom), xem [Review-2026-11-15.md](../Review-2026-11-15.md); chưa sửa |
 | 1 | Người nghe và biên tập (B) | Phiên rà soát riêng (D-053), chạy 2026-11-15; không nghe được giọng | Việt 0.8, Anh 1.1 | 25 phát hiện, 2 chặn (SC-4 hai câu chuyện bản dịch; độ dài bản Việt 14 đến 17 phút); hai bản chưa đồng bộ (gấp 2,2 lần); chưa sửa |
-| Đọc to | Owner | Chưa | 0.8 | Owner đọc to cả hai bản trước khi duyệt (D-055) |
+| Đọc to | Owner | Xong, duyệt 2026-11-15 (*"duyệt"*) | 0.11, Anh 1.4 | Owner đọc to cả hai bản (D-055) và duyệt không nêu thêm chỗ sửa; chưa có giờ đo thực tế |

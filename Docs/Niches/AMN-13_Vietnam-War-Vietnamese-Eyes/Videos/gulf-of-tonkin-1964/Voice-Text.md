@@ -5,7 +5,7 @@
 | Version | 1.1 (2026-11-15), trích từ [S1 bản 1.4](S1_gulf-of-tonkin-script.md) (đã áp nhóm 1 đến 4 của rà soát vòng 2) |
 | Status | Bản trích để thu giọng; **nguồn là S1**: nếu S1 đổi thì làm lại tệp này, và giọng đã thu cho cảnh đổi phải thu lại; viết theo bản tiếng Anh owner đưa, đã sửa các chỗ lệch nguồn (S1 mục 4b); chưa qua nghe thử và rà soát (PB-19) |
 | Task | [EPIC-012B](../../../../../Tasks/epics/EPIC-012_derisk-vietnam-war-vietnamese-eyes/README.md) |
-| Next step | Owner chốt kịch bản (nghe thử, rà soát), rồi thu giọng từng cảnh và đặt tên `SC-1.mp3` đến `SC-6.mp3` (kit ghép bằng `video-join-voice`) |
+| Next step | Kịch bản đã được owner duyệt (2026-11-15); owner thu giọng từng cảnh và đặt tên `SC-1.mp3` đến `SC-6.mp3` (kit ghép bằng `video-join-voice`) |
 
 ## At a glance
 | | |
