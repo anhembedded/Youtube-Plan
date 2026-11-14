@@ -1,0 +1,10 @@
+https://www.history.navy.mil/content/history/nhhc/research/histories/ship-histories/danfs/m/maddox-iii.html
+Ngày đọc: 2026-11-14
+Cách đọc: trình duyệt tích hợp; trang lịch sử tàu "Maddox III (DD-731)" của NHHC; đọc chú thích các ảnh trên trang và mở xem trực tiếp hai ảnh.
+
+Ảnh trên trang (chú thích nguyên văn rút gọn):
+1. NH 97908: Maddox (DD-731) đang hoạt động ngoài khơi Oahu, Hawaii, ngày 21/3/1964. Chụp bởi PH2 Antoine. Tàu vừa được lắp radar tìm kiếm trên không SPS-40. "Official U.S. Navy photograph from the collections of the Naval History and Heritage Command." Kích thước 1280x816.
+2. USN 711524: ảnh chụp từ Maddox trong lúc giao chiến với ba tàu phóng lôi Bắc Việt ở Vịnh Bắc Bộ, 2/8/1964; thấy một tàu đang lao qua, có vẻ có khói từ đạn pháo của Maddox ở phía sau. "Official U.S. Navy photograph." Kích thước 1280x1013.
+3. NH 48046: ảnh chụp lại phác họa chân dung Đại úy William A. T. Maddox (USMC) c. 1918-1919, tác giả Albert Rosenthal; ghi "Copyright Owner: Naval History and Heritage Command" (không dùng).
+
+Việc đã làm: mở hai ảnh 1 và 2 trong khung trình duyệt; tải bằng dòng lệnh về 404 nên chưa lưu file vào kho; chưa có ảnh nào được owner duyệt.

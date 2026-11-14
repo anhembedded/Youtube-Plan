@@ -73,4 +73,4 @@ Không dùng đồng tiền đầu tiên làm bằng chứng sớm (khung chung)
 `python3 .github/scripts/check_docs.py`.
 
 ## Resume
-Cập nhật 2026-11-14 (khuya): đã viết bản nháp đề xuất (phép tính 8.000 giờ, chỉ số LF-1 đến W-1, hai bảng phương án 4.3 và 4.4, mỗi bảng có khuyến nghị A). **Chờ owner chọn phương án**; chưa có số đo nền nên chưa đặt ngưỡng bằng số. **Việc kế:** owner chọn phương án 4.3 và 4.4 (trích lời); sau video dài đầu tiên (EPIC-012D) và 28 ngày số liệu, đặt ngưỡng bằng số và duyệt trước video thứ hai.
+Cập nhật 2026-11-14 (khuya): đã viết bản nháp đề xuất (phép tính 8.000 giờ, chỉ số LF-1 đến W-1, hai bảng phương án 4.3 và 4.4, mỗi bảng có khuyến nghị A). **Chờ owner chọn phương án**; chưa có số đo nền nên chưa đặt ngưỡng bằng số. Owner, 2026-11-14: *"là được cái video đầu đi rùi tính kế hoạch youtube sau"*: làm video đầu trước, việc chọn phương án 4.3 và 4.4 hoãn tới sau khi có video đầu. **Việc kế:** owner chọn phương án 4.3 và 4.4 (trích lời) khi bắt đầu tính kế hoạch kênh; sau video dài đầu tiên (EPIC-012D) và 28 ngày số liệu, đặt ngưỡng bằng số và duyệt trước video thứ hai.
