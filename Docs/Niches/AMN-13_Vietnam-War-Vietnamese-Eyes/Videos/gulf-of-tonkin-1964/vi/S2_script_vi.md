@@ -44,7 +44,7 @@ Quy tắc chọn: `adapt-video-vietnamese` (tên Việt giữ nguyên dấu; tê
 | Pentagon | Lầu Năm Góc | Lầu Năm Góc | Quen dùng | |
 | the White House | Nhà Trắng | Nhà Trắng | Quen dùng | |
 | Gulf of Tonkin Resolution | Nghị quyết Vịnh Bắc Bộ | Nghị quyết Vịnh Bắc Bộ | Quen dùng | |
-| boats 333, 336, 339, 326 | tàu ba ba ba, ba ba sáu, ba ba chín, ba hai sáu (đọc từng chữ số) | tàu 333, 336, 339, 326 | Cách đọc số hiệu tàu trong quân đội; **chưa có nguồn đã đọc** | **Owner chọn**: đọc từng chữ số (mặc định) hay "ba trăm ba mươi ba"... |
+| boats 333, 336, 339, 326 | tàu ba ba ba, ba ba sáu, ba ba chín, ba hai sáu (đọc từng chữ số) | tàu 333, 336, 339, 326 | Cách đọc số hiệu tàu trong quân đội; **chưa có nguồn đã đọc** | **Owner chọn đọc từng chữ số** (*"Từng chữ số"*, chat, 2026-11-14) |
 | "sacrificed" / "comrades" | "hy sinh" / "đồng chí" | "hy sinh" / "đồng chí" | Hai chữ trong bản dịch hai trạm (F-12, F-29) | "Hy sinh" nghe như "chết": cân nhắc "bỏ lại" hay "hy sinh"; **owner chọn** |
 | lieutenant, captain, colonel | trung úy, đại tá (hải quân), đại tá | như lời | Cấp bậc | Herrick là "Captain" của Hải quân Mỹ: dịch "đại tá hải quân"; Bột là Đại tá (Quân đội Việt Nam) |
 
