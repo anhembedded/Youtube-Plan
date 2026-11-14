@@ -54,7 +54,7 @@ Chỉ dùng dữ kiện ở trạng thái Đủ hoặc Lệch của Facts.md; ch
 >
 > American planes from the carrier Ticonderoga join in, and they hit the boats. Men on the Vietnamese side are killed. How many depends on who you ask: the official press, a veteran remembering it decades later, and the American study do not match.
 >
-> The Maddox, by the American account, ends the day with a single bullet hole. Vietnamese accounts say it was hit and forced to pull back. Vietnamese accounts say an American plane was shot down. The American study says one jet limped home with a damaged wing.
+> The Maddox, by the American account, ends the day with a single bullet hole. Vietnamese accounts say it was hit and forced to pull back. Vietnamese accounts say an American plane was shot down. Navy records say one jet was damaged and landed safely.
 >
 > By evening, the first fight is over. Two days later, a second attack is reported. This is the one the story is really about.
 
