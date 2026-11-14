@@ -31,5 +31,5 @@ gantt
 | :--- | :--- | :--- | :-: | :--- | :--- |
 | [EPIC-012A](incomplete/EPIC-012A_image-source-spike.md) | Spike nguồn hình và nguồn kiểm chứng | `main` | 🔴 | 🟡 In progress | 2026-11-13 |
 | [EPIC-012B](incomplete/EPIC-012B_pilot-brief-and-facts.md) | Bản yêu cầu PB và bảng dữ kiện F-nn | `main` | 🔴 | 🟡 In progress | 2026-11-13 |
-| EPIC-012C | Ngưỡng KPI, tiêu chí dừng | — | 🟡 | 🔵 Planned | — |
+| [EPIC-012C](incomplete/EPIC-012C_kpi-thresholds-and-stop-criteria.md) | Ngưỡng KPI, tiêu chí dừng | `main` | 🟡 | 🟡 In progress | 2026-11-14 |
 | EPIC-012D | Video thử dài đầu tiên | — | 🔴 | 🔵 Planned | — |
