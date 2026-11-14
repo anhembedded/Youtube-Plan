@@ -18,14 +18,17 @@ Mức theo D-091. **Hồ sơ:** một tài liệu hay nghiên cứu có thể ki
 | F-04 | Maddox chỉ có một lỗ đạn súng máy, không có thương vong Mỹ; bài báo Việt ghi Maddox "trúng đạn, hư hỏng thiết bị" | SRC-373 tr. 16, 18; SRC-368 | Hồ sơ; lời kể | Lệch: nêu cả hai |
 | F-05 | Thương vong phía Việt ngày 2/8: Hanyok ghi T-339 chết 4 bị thương 6 (thủy thủ đoàn 12 người); Nhân Dân 2004 ghi 4 hy sinh, 6 bị thương; một cựu chiến binh nói với Báo Quảng Ninh 2026 là 2 hy sinh, 4 bị thương | SRC-373 tr. 17; SRC-366; SRC-370 | Hồ sơ; lời kể | Lệch (hai nguồn khớp 4 và 6, một nguồn khác): nêu cả hai |
 | F-06 | Tên thuyền trưởng tàu 336: Nguyễn Văn Tự (Nhân Dân) hay Phạm Văn Tự (VnExpress); thuyền trưởng hy sinh. Tìm thêm (2026-11-13) không thấy nguồn thứ ba xác nhận tên nào; chỉ huy phân đội trên tàu 333 là Nguyễn Xuân Bột theo mọi nguồn (SRC-366, 367, 369) | SRC-366; SRC-368 | Lời kể | Lệch: **không dùng tên thuyền trưởng tàu 336** trong kịch bản; nếu cần, nêu "thuyền trưởng tàu 336 hy sinh" không kèm tên; có thể dùng tên Nguyễn Xuân Bột |
-| F-07 | Máy bay Ticonderoga (bốn F-8E) tấn công các tàu phóng lôi trong khoảng 15 phút sau loạt đạn đầu; một tàu nằm im, hai hư hỏng | SRC-373 tr. 16 | Hồ sơ | Chờ: cần nguồn thứ hai (phía Việt nói tàu 339 bị năm máy bay đánh trúng, SRC-368) |
+| F-07 | Máy bay Mỹ tấn công các tàu phóng lôi ngày 2/8: Hanyok ghi bốn F-8E của Ticonderoga tấn công trong khoảng 15 phút sau loạt đạn đầu (một tàu nằm im, hai hư hỏng); phía Việt nói máy bay bắn vào đội hình và tàu 339 bị năm máy bay đánh trúng khoang máy | SRC-373 tr. 16; SRC-368; SRC-370 | Hồ sơ; lời kể | Đủ về việc máy bay Mỹ tấn công (hai phía khớp); số lượng máy bay và kết quả chi tiết: Chờ, không dùng số |
 | F-08 | Máy bay Mỹ ngày 2/8: Hanyok nói một máy bay hỏng cánh được hộ tống về Đà Nẵng; phía Việt tuyên bố một chiếc bị bắn rơi và một chiếc cháy (Hanyok: DRV tuyên bố hai chiếc) | SRC-373 tr. 17; SRC-366, 368, 370 | Hồ sơ; lời kể | Lệch: nêu cả hai; cần hồ sơ Hải quân Mỹ (SRC-377) |
 | F-09 | Cả hai phía đồng ý Bắc Việt đã tấn công một tàu Mỹ ngày 2/8 (lời dẫn AP; Hanyok; các bài Việt) | SRC-375; SRC-373; SRC-366 | Hồ sơ; lời kể | Đủ |
+
+| F-23 | Maddox bắn ba phát cảnh cáo khoảng 1505G khi các tàu phóng lôi áp sát; theo Hanyok chính quyền Johnson không công bố điều này và nói tàu Việt bắn trước; các tàu Việt đuổi từ phía sau và không vào được vị trí bắn | SRC-373 tr. 16 | Hồ sơ (sử gia NSA) | Đủ theo Hanyok (một nguồn Mỹ); phía Việt nói phóng lôi ở cự ly gần (SRC-366, 368): nêu cả hai |
 
 ## 3. Đêm 4/8/1964
 | ID | Dữ kiện | Nguồn | Mức | Trạng thái |
 | :--- | :--- | :--- | :--- | :--- |
 | F-10 | Các tàu Mỹ báo radar có mục tiêu từ khoảng 2000G; Turner Joy báo tránh "hơn hai chục" ngư lôi và bắn hơn 300 quả đạn; Maddox không nhận dạng được tàu nào | SRC-373 tr. 21 đến 24 | Hồ sơ (báo cáo của tàu) | Đủ (theo Hanyok; hồ sơ gốc của tàu chưa đọc) |
+| F-24 | Đêm 4/8 các tàu Mỹ ở cách bờ Bắc Việt khoảng 80 đến 85 hải lý | SRC-373 tr. 21 | Hồ sơ | Đủ theo Hanyok; kịch bản chỉ nói "far out, a long way from the coast" |
 | F-11 | Thuyền trưởng Herrick điện về nghi ngờ ("ENTIRE ACTION LEAVES MANY DOUBTS..."); Đô đốc Sharp gọi là đáng ngờ; phi công Ticonderoga không thấy gì | SRC-373 tr. 23 đến 24 | Hồ sơ | Đủ (theo Hanyok) |
 | F-12 | Điện Critic của Phu Bai (1815G, 4/8) báo khả năng tác chiến chống DESOTO dựa trên một điện chặn nghe mơ hồ; bản dịch cùng điện ở San Miguel nói về tiếp nhiên liệu | SRC-373 tr. 25 đến 27 | Hồ sơ; diễn giải của tác giả | Đủ (theo Hanyok) |
 | F-13 | Ngày 2/8 có rất nhiều liên lạc của phía Việt Nam; đêm 4/8 không có liên lạc nào đáng tin | SRC-373 tr. 30 đến 32 | Hồ sơ | Đủ (theo Hanyok) |
