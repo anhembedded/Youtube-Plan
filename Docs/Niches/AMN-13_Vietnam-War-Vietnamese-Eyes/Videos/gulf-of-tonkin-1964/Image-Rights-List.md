@@ -47,7 +47,7 @@ Tất cả nằm ở `images/`; bản đồ và màn hình tự vẽ, không dù
 | VA-04b | `VA-04b_map-hon-ne-hon-me.jpg` | Gần Hòn Nẹ và Hòn Mê | như VA-04a |
 | VA-04c | `VA-04c_map-song-gianh-vinh.jpg` | Sông Gianh và Vinh | như VA-04a; Sông Gianh đặt ở cửa sông theo SRC-393 |
 | VA-05a | `VA-05a_radar-scope.jpg` | Màn hình radar vẽ, chú thích "an illustration, not a record" | Tự vẽ; không phải ảnh tư liệu |
-| VA-05b | `VA-05b_two-translations.jpg` | Hai bản dịch "sacrificed" và "comrades" | Tự vẽ; chữ viết lại theo F-12, F-29 |
+| VA-05b | `VA-05b_two-translations.jpg` | Hai bản dịch: NSA "hai tàu" (two boats) và trạm San Miguel "hai đồng chí" (two comrades), sửa 2026-11-15 | Tự vẽ; chữ viết lại theo F-12, F-29, SRC-381 |
 | VA-05c | `VA-05c_radio-timeline.jpg` | Dải liên lạc 2/8 dày, 4/8 trống | Tự vẽ; sơ đồ, không phải số đếm (F-13) |
 | VA-09 | `VA-09_background-plain.jpg` | Nền tối cho thẻ chữ | Tự vẽ |
 

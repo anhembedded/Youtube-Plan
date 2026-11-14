@@ -2,7 +2,7 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.8 (2026-11-14: theo bản tiếng Anh owner đưa, sửa các chỗ lệch nguồn, mục 4b) · 0.7 (2026-11-14: SC-4 đến SC-6 viết lại theo D-098, cả sáu cảnh đã theo văn phong mới) · 0.6 (2026-11-14: SC-1 đến SC-3 viết lại theo D-098; SC-4 đến SC-6 chỉ tách đoạn) · 0.5 (2026-11-14: SC-1 và SC-2 viết lại theo lời hồi tưởng của Đại tá Bột, SRC-395) · 0.4 (2026-11-14: viết lại theo PB-20 và D-095: kể từ chỗ người Việt đứng; cảnh phía Mỹ rút gọn và nối về Việt Nam) · 0.3 (2026-11-14: cấu trúc owner đưa) · 0.2 · 0.1 (2026-11-14) |
+| Version | 0.9 (2026-11-15: sửa hai bản dịch "hai tàu" và "hai đồng chí", mục 4b) · 0.8 (2026-11-14: theo bản tiếng Anh owner đưa, sửa các chỗ lệch nguồn, mục 4b) · 0.7 (2026-11-14: SC-4 đến SC-6 viết lại theo D-098, cả sáu cảnh đã theo văn phong mới) · 0.6 (2026-11-14: SC-1 đến SC-3 viết lại theo D-098; SC-4 đến SC-6 chỉ tách đoạn) · 0.5 (2026-11-14: SC-1 và SC-2 viết lại theo lời hồi tưởng của Đại tá Bột, SRC-395) · 0.4 (2026-11-14: viết lại theo PB-20 và D-095: kể từ chỗ người Việt đứng; cảnh phía Mỹ rút gọn và nối về Việt Nam) · 0.3 (2026-11-14: cấu trúc owner đưa) · 0.2 · 0.1 (2026-11-14) |
 | Status | Bản nháp để nghe thử; chưa gửi duyệt; chưa phát hành |
 | Tests | A25, A26, A27, A28 |
 | Brief | [Pilot-Brief](Pilot-Brief.md) (bản 0.5, D-094, D-095, D-098) |
@@ -14,8 +14,8 @@
 | Logline | Sáng 2/8/1964 ba tàu phóng lôi Việt Nam rời Vạn Hoa; ba ngày sau một thuyền viên ở Sông Gianh bị thương trong cuộc không kích; ở giữa là một đêm 4/8 mà hồ sơ Mỹ cũng không chắc có xảy ra |
 | Story form | Sáu cảnh: ba tàu rời Vạn Hoa và một thuyền viên ở Sông Gianh (SC-1), trận chiều 2/8 từ phía ba tàu (SC-2), đêm 4/8 ngoài khơi (SC-3), một quyết định ở Washington (SC-4), ngày 5/8 ở bờ biển (SC-5), hai cách nhớ (SC-6); không bảng số liệu trong lời dẫn (D-094) |
 | Sources | SRC-366 đến SRC-392; bảng dữ kiện [Facts.md](Facts.md) |
-| Length | 1768 chữ ≈ 11:47 lời dẫn ở 150 chữ mỗi phút (ước tính, chưa đo giọng); trong mục tiêu 10 đến 13 phút của brief |
-| Điểm nhìn (PB-20) | Hai cảnh phía Mỹ (SC-3, SC-4) chiếm 554 chữ, 31% lời dẫn (giá trị thử: không quá một phần ba); cảnh mở, cảnh trận 2/8 (kể theo ông Bột), cảnh ngày 5/8 và cảnh kết đều ở phía Việt; Nguyễn Xuân Bột ở SC-1 và SC-2, Đỗ Xuân Cát ở SC-1 và SC-5 |
+| Length | 1772 chữ ≈ 11:48 lời dẫn ở 150 chữ mỗi phút (ước tính, chưa đo giọng); trong mục tiêu 10 đến 13 phút của brief |
+| Điểm nhìn (PB-20) | Hai cảnh phía Mỹ (SC-3, SC-4) chiếm 558 chữ, 31% lời dẫn (giá trị thử: không quá một phần ba); cảnh mở, cảnh trận 2/8 (kể theo ông Bột), cảnh ngày 5/8 và cảnh kết đều ở phía Việt; Nguyễn Xuân Bột ở SC-1 và SC-2, Đỗ Xuân Cát ở SC-1 và SC-5 |
 | Brief status | PB-16 đến PB-20 chờ nghe thử |
 
 ## 1. Quy tắc đã dùng khi viết
@@ -101,7 +101,7 @@ Chỉ dùng dữ kiện ở trạng thái Đủ hoặc Lệch của Facts.md; ch
 
 **Ghi chú:** Không đặt đồng hồ chính xác (F-03, F-10); không đọc số ngư lôi (rút gọn so với bản 0.3, giữ ngân sách PB-17); lời khai Turner Joy nêu theo ý chung (SRC-380), không gán nghề; "far out" không đọc số (F-24); Herrick là chỉ huy nhóm đặc nhiệm ở trên Maddox, không phải thuyền trưởng tàu; câu mở và câu cuối nối cảnh về bờ biển Việt Nam (PB-20); số liệu: hơn ba trăm quả đạn.
 
-### SC-4 — Một quyết định ở Washington (6:30–8:22, 282 chữ)
+### SC-4 — Một quyết định ở Washington (6:30–8:24, 286 chữ)
 
 **Lời dẫn:**
 
@@ -113,9 +113,9 @@ Chỉ dùng dữ kiện ở trạng thái Đủ hoặc Lệch của Facts.md; ch
 >
 > In Washington, there was doubt too. Secretary of Defense Robert McNamara and Admiral Sharp, the Pacific commander, talked about the possibility that no attack had occurred. They agreed to wait for a definite report.
 >
-> Then another message arrived. According to the NSA translation, the North Vietnamese had "sacrificed" ships in the fight. At another listening post, the same words were heard as "comrades."
+> Then another message arrived. According to the NSA translation, the North Vietnamese had "sacrificed two boats" in the fight. At another listening post, the same message was read as "sacrificed two comrades."
 >
-> One word. Two readings.
+> Two boats. Or two men.
 >
 > Admiral Sharp read the first translation and was satisfied. McNamara was satisfied too.
 >
@@ -133,7 +133,7 @@ Chỉ dùng dữ kiện ở trạng thái Đủ hoặc Lệch của Facts.md; ch
 
 **Ghi chú:** Không đọc cụm từ tiếng Việt cho tới khi owner kiểm cách viết (bản gốc ghi "hanh quan"); câu về Giles theo F-25; giữ vế Hanyok không thấy bằng chứng bị ép và không có bản kế hoạch (F-14) cạnh lời VOV để hai phía cân; thư Johnson gửi Khrushchev (F-30) rút khỏi lời dẫn để cảnh phía Mỹ không quá một phần ba (PB-20), vẫn ở bảng dữ kiện và phần mô tả; câu cuối nối về Việt Nam, chuyển sang SC-5; số liệu: không có.
 
-### SC-5 — Ngày 5/8: chiến tranh vào bờ, một thuyền viên ở Sông Gianh (8:22–10:17, 287 chữ)
+### SC-5 — Ngày 5/8: chiến tranh vào bờ, một thuyền viên ở Sông Gianh (8:24–10:19, 287 chữ)
 
 **Lời dẫn:**
 
@@ -161,7 +161,7 @@ Chỉ dùng dữ kiện ở trạng thái Đủ hoặc Lệch của Facts.md; ch
 
 **Ghi chú:** Quy mô không kích và máy bay mất nêu bằng lời, không đọc số (F-18 là ước tính của Mỹ, F-19 là lời Việt, lệch nhau); câu về Cát gán nguồn một lần (báo Quảng Ninh 2026), không thêm điều ông không nói (không "báo động", không "trực vô tuyến"); số phiếu hai viện không đọc (F-22); số liệu: khoảng mười máy bay (lời Cát), hai Thượng nghị sĩ.
 
-### SC-6 — Một tuần, hai cách nhớ (10:17–11:47, 224 chữ)
+### SC-6 — Một tuần, hai cách nhớ (10:19–11:48, 224 chữ)
 
 **Lời dẫn:**
 
@@ -201,7 +201,7 @@ Mỗi Shorts mở bằng một cảnh, có hook riêng, chỉ dùng dữ kiện 
 **Short C — "Same fight, different count" (hai nguồn lệch nhau):** "How many Vietnamese sailors died on August 2nd, 1964? The official press gives one answer. A veteran remembering it decades later gives another. An American study gives a third. Nobody lied about the fight. They counted differently, and remembered differently. This is why we put the source on the screen. [F-05, F-08]"
 
 ## 4. Điều tôi muốn owner biết
-**Bản này đạt PB-20 ở mức nào.** Cảnh phía Mỹ (SC-3, SC-4) còn 554 chữ, 31% (bản 0.3: 699 chữ, 44%). Cảnh mở, trận 2/8 (kể theo lời ông Bột), ngày 5/8 và kết ở phía Việt; Bột ở SC-1 và SC-2, Cát ở SC-1 và SC-5 (bản 0.3 chỉ đặt Cát ở SC-5). Mức 3 (người xem trải nghiệm từ vị trí người Việt) chỉ đạt ở những chỗ nguồn cho phép: nguồn Việt chỉ có vài câu về Bột, về tàu 339 và 336, và lời kể của Hùng và Cát; **không có** suy nghĩ, lời nói hay cảm xúc của họ, nên mình không viết. Phần "mắt Việt Nam" sâu hơn cần lời kể trực tiếp thêm (owner phỏng vấn một cựu chiến binh Hải quân, hoặc hồi ký của người trên tàu 333).
+**Bản này đạt PB-20 ở mức nào.** Cảnh phía Mỹ (SC-3, SC-4) còn 558 chữ, 31% (bản 0.3: 699 chữ, 44%). Cảnh mở, trận 2/8 (kể theo lời ông Bột), ngày 5/8 và kết ở phía Việt; Bột ở SC-1 và SC-2, Cát ở SC-1 và SC-5 (bản 0.3 chỉ đặt Cát ở SC-5). Mức 3 (người xem trải nghiệm từ vị trí người Việt) chỉ đạt ở những chỗ nguồn cho phép: nguồn Việt chỉ có vài câu về Bột, về tàu 339 và 336, và lời kể của Hùng và Cát; **không có** suy nghĩ, lời nói hay cảm xúc của họ, nên mình không viết. Phần "mắt Việt Nam" sâu hơn cần lời kể trực tiếp thêm (owner phỏng vấn một cựu chiến binh Hải quân, hoặc hồi ký của người trên tàu 333).
 
 **4b. Điều đã sửa so với bản tiếng Anh owner đưa (2026-11-14).** Giữ nhịp, hình ảnh và cách mở cảnh; sửa các chỗ không khớp nguồn hoặc phán xét một bên (PB-1, PB-16, PB-18, D-091):
 - Tên Việt Nam giữ dấu (Hòn Gai, Hòn Mê, Điện Biên Phủ, Sông Gianh, Nguyễn Xuân Bột, Đỗ Xuân Cát, Võ Nguyên Giáp): PB-12 đòi dấu đầy đủ; bản đưa bỏ dấu.
@@ -213,6 +213,7 @@ Mỗi Shorts mở bằng một cảnh, có hook riêng, chỉ dùng dữ kiện 
 - Giles: bỏ "intentionally" (ông viết NSA không xử lý sai hay bóp méo, F-25); "None of that debate mattered to the pilots" đổi lại "was in the cockpits".
 - Cát, Moïse, Alvarez: bỏ "tearing into his knee", "desperately maneuvered", "definitive study" (nguồn: "standard study"), "celebrated the capture" và "plunge America deeper into the war" (nguồn: quyền rộng để mở rộng vai trò của Mỹ, F-18, F-19, F-21, F-22, F-33).
 - Giáp (F-15): bỏ dấu nháy quanh câu trả lời (hai bản AP lệch chữ), kể lại bằng lời; "terrors", "devastating", "fought for their lives", "seven days" đổi hoặc bỏ.
+- Hai bản dịch (SC-4, F-12, F-29, SRC-381): NSA dịch "hai tàu", trạm San Miguel dịch "hai đồng chí"; các bản trước viết "sacrificed" đối "comrades", sai chỗ khác nhau; đã sửa thành "two boats" đối "two comrades" (sửa ngày 2026-11-15).
 - Giữ lại: "an egg thrown at a rock" gán cho "the Vietnamese accounts"; câu cuối mỗi cảnh; câu hỏi "On what evidence had Congress voted?".
 
 **Điều đã đổi so với bản 0.3.** Thêm Hùng (lệnh sẵn sàng lúc rạng sáng) và Cát ở SC-1; thêm điều phía Việt kể về ngày 2/8 (thứ tự phóng lôi, máy bay bắn vào đội hình, thuyền trưởng tàu 336 hy sinh) và ngày 5/8 (ba đợt, từ Quảng Ninh tới Quảng Bình, một máy bay trúng đạn bỏ chạy, phi công đầu tiên bị bắt); rút SC-3 và SC-4; bỏ thư Johnson gửi Khrushchev và số ngư lôi khỏi lời dẫn; thêm một câu của VOV 2025 (cớ cho các đợt không kích) cạnh vế Hanyok không thấy bằng chứng bị ép; gán nguồn một lần mỗi cảnh.

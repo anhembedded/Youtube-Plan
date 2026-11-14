@@ -2,7 +2,7 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.5 (2026-11-14), trích từ [S1 bản 0.8](S1_gulf-of-tonkin-script.md); 0.4 từ S1 0.7 |
+| Version | 0.6 (2026-11-15), trích từ [S1 bản 0.9](S1_gulf-of-tonkin-script.md); 0.5 từ S1 0.8 |
 | Status | Bản trích để thu giọng; **nguồn là S1**: nếu S1 đổi thì làm lại tệp này, và giọng đã thu cho cảnh đổi phải thu lại; viết theo bản tiếng Anh owner đưa, đã sửa các chỗ lệch nguồn (S1 mục 4b); chưa qua nghe thử và rà soát (PB-19) |
 | Task | [EPIC-012B](../../../../../Tasks/epics/EPIC-012_derisk-vietnam-war-vietnamese-eyes/README.md) |
 | Next step | Owner chốt kịch bản (nghe thử, rà soát), rồi thu giọng từng cảnh và đặt tên `SC-1.mp3` đến `SC-6.mp3` (kit ghép bằng `video-join-voice`) |
@@ -11,7 +11,7 @@
 | | |
 | :--- | :--- |
 | Nội dung | Lời dẫn tiếng Anh của sáu cảnh, không chữ nào khác: không ghi chú, không mã dữ kiện; mỗi đoạn là một nhịp, nghỉ giữa đoạn do người thu hoặc kit đặt |
-| Độ dài | 1768 chữ, khoảng 11.8 phút ở 150 chữ mỗi phút (ước tính, chưa đo giọng) |
+| Độ dài | 1772 chữ, khoảng 11.8 phút ở 150 chữ mỗi phút (ước tính, chưa đo giọng) |
 | Cách thu | Một tệp cho mỗi cảnh, thứ tự SC-1 đến SC-6; giọng chậm, trầm, trung lập, chỗ đoạn một câu thì nghỉ rõ |
 
 ## 1. Tên riêng cần đọc đúng
@@ -73,7 +73,7 @@ A Navy message that week recorded no damage to any American ship, apart from a s
 
 In Washington, a decision was already in motion. By noon the next day, it would reach the Vietnamese coast.
 
-### SC-4 — Một quyết định ở Washington (282 chữ)
+### SC-4 — Một quyết định ở Washington (286 chữ)
 
 One intercepted message. Two translations.
 
@@ -83,9 +83,9 @@ On August 2, Vietnamese commanders had been on the radio constantly. On August 4
 
 In Washington, there was doubt too. Secretary of Defense Robert McNamara and Admiral Sharp, the Pacific commander, talked about the possibility that no attack had occurred. They agreed to wait for a definite report.
 
-Then another message arrived. According to the NSA translation, the North Vietnamese had "sacrificed" ships in the fight. At another listening post, the same words were heard as "comrades."
+Then another message arrived. According to the NSA translation, the North Vietnamese had "sacrificed two boats" in the fight. At another listening post, the same message was read as "sacrificed two comrades."
 
-One word. Two readings.
+Two boats. Or two men.
 
 Admiral Sharp read the first translation and was satisfied. McNamara was satisfied too.
 
