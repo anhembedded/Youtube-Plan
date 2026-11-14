@@ -3,10 +3,10 @@
 | Field | Value |
 | :--- | :--- |
 | Version | 0.2 (2026-11-14: tìm được ảnh ứng viên cho VA-01 và VA-02 trên trang NHHC, xem bên dưới) · 0.1 (2026-11-14) |
-| Status | Chờ owner: chưa có ảnh hay tài liệu nào được duyệt và chưa tải file nào vào kho; không dùng mục nào trước khi owner ghi "duyệt" |
+| Status | VA-01 và VA-02 đã duyệt (2026-11-14), file chưa lưu vào kho; VA-03 chưa kiểm; không dùng mục nào trước khi có dòng "duyệt" và file |
 | Task | [EPIC-012B](../../../../../Tasks/epics/EPIC-012_derisk-vietnam-war-vietnamese-eyes/README.md), [EPIC-012A](../../Research/S1_image-source-spike.md) |
 | Kịch bản | [S1](S1_gulf-of-tonkin-script.md) (mã VA-nn là chỗ giữ trong cột "Hình và chữ trên hình") |
-| Next step | Owner xem hai ảnh ứng viên ở bảng 1 (VA-01, VA-02), nói "duyệt" hoặc "không dùng"; VA-03 còn cần mở trang Cục Lưu trữ Quốc gia |
+| Next step | Owner lưu hai ảnh từ trang NHHC vào `Review-Images/`; VA-03 còn cần mở trang Cục Lưu trữ Quốc gia hoặc dùng thẻ chữ |
 
 ## At a glance
 | | |
@@ -18,11 +18,11 @@
 ## 1. Mục có hình thật hoặc ảnh chụp tài liệu (cần owner kiểm quyền)
 | Mã | Dùng ở | Nội dung | Tìm ở đâu | Việc owner làm | Kết quả |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| VA-01 | SC-2, SC-3 | Ảnh tàu Maddox (minh họa, không thay cho cảnh trận) | **Ứng viên: NH 97908**, Maddox ngoài khơi Oahu ngày 21/3/1964, chụp bởi PH2 Antoine, tàu mới lắp radar SPS-40; chú thích ghi "Official U.S. Navy photograph" ([SRC-392](../../Evidence/SRC-392.txt)). [Trang ảnh](https://www.history.navy.mil/content/history/nhhc/research/histories/ship-histories/danfs/m/maddox-iii.html) | Xem ảnh; nói "duyệt" hoặc "không dùng". Quy tắc của NHHC: ảnh chính phủ chính thức thuộc phạm vi công cộng, được cắt và đổi cỡ, không sửa nội dung, đề nghị ghi nguồn ([SRC-391](../../Evidence/SRC-391.txt)) | Ứng viên, chờ owner duyệt |
-| VA-02 | SC-2 | Ảnh chụp từ USS Maddox ngày 2/8/1964 (một tàu phóng lôi lao qua, có vẻ có khói đạn của Maddox phía sau) | **Ứng viên: USN 711524**, cùng trang NHHC, chú thích "Official U.S. Navy photograph" ([SRC-392](../../Evidence/SRC-392.txt)); khớp với điện CINCPACFLT ghi có ảnh chụp từ Maddox ngày 2/8 ([SRC-380](../../Evidence/SRC-380.txt)) | Như VA-01. Lưu ý: chú thích ghi "có vẻ" (appears) là khói đạn; trong video chỉ nói "ảnh chụp từ Maddox ngày 2/8", không nói thêm điều chú thích không chắc | Ứng viên, chờ owner duyệt |
+| VA-01 | SC-2, SC-3 | Ảnh tàu Maddox (minh họa, không thay cho cảnh trận) | **Ứng viên: NH 97908**, Maddox ngoài khơi Oahu ngày 21/3/1964, chụp bởi PH2 Antoine, tàu mới lắp radar SPS-40; chú thích ghi "Official U.S. Navy photograph" ([SRC-392](../../Evidence/SRC-392.txt)). [Trang ảnh](https://www.history.navy.mil/content/history/nhhc/research/histories/ship-histories/danfs/m/maddox-iii.html) | Xem ảnh; nói "duyệt" hoặc "không dùng". Quy tắc của NHHC: ảnh chính phủ chính thức thuộc phạm vi công cộng, được cắt và đổi cỡ, không sửa nội dung, đề nghị ghi nguồn ([SRC-391](../../Evidence/SRC-391.txt)) | **Duyệt** 2026-11-14 (owner: "Duyệt cả hai"). Điều kiện đọc được: ảnh chính phủ chính thức, phạm vi công cộng, không sửa nội dung, ghi nguồn NHHC ([SRC-391](../../Evidence/SRC-391.txt)). File chờ owner lưu vào `Review-Images/` |
+| VA-02 | SC-2 | Ảnh chụp từ USS Maddox ngày 2/8/1964 (một tàu phóng lôi lao qua, có vẻ có khói đạn của Maddox phía sau) | **Ứng viên: USN 711524**, cùng trang NHHC, chú thích "Official U.S. Navy photograph" ([SRC-392](../../Evidence/SRC-392.txt)); khớp với điện CINCPACFLT ghi có ảnh chụp từ Maddox ngày 2/8 ([SRC-380](../../Evidence/SRC-380.txt)) | Như VA-01. Lưu ý: chú thích ghi "có vẻ" (appears) là khói đạn; trong video chỉ nói "ảnh chụp từ Maddox ngày 2/8", không nói thêm điều chú thích không chắc | **Duyệt** 2026-11-14 (owner: "Duyệt cả hai"). Điều kiện đọc được: ảnh chính phủ chính thức, phạm vi công cộng, không sửa nội dung, ghi nguồn NHHC ([SRC-391](../../Evidence/SRC-391.txt)). File chờ owner lưu vào `Review-Images/` |
 | VA-03 | SC-5 | Trang đầu Nghị quyết Vịnh Bắc Bộ (Public Law 88-408, Record Group 11) | [Trang Nghị quyết của Cục Lưu trữ Quốc gia](https://www.archives.gov/milestone-documents/tonkin-gulf-resolution) ([SRC-376](../../../../Evidence/SRC-376.txt)), bản ghi trên catalog.archives.gov | Mở bản ghi, đọc trường "Use Restriction(s)"; nếu "Unrestricted" ghi lại mã bản ghi (NAID) | Chưa kiểm |
 
-Hai ảnh ứng viên đã được mở xem trong khung trình duyệt của phiên làm việc; mình chưa lưu file vào kho, vì tải thẳng bằng dòng lệnh bị trang báo 404 và mình không vượt chặn. Sau khi owner "duyệt", owner bấm chuột phải lưu từng ảnh từ trang NHHC vào thư mục `Review-Images/` cạnh kịch bản (mỗi file dưới 50 MiB, D-028), rồi mình ghi dòng nguồn.
+Hai ảnh ứng viên đã được mở xem trong khung trình duyệt của phiên làm việc; mình chưa lưu file vào kho, vì tải thẳng bằng dòng lệnh bị trang báo 404 và mình không vượt chặn. Vì owner đã duyệt, owner bấm chuột phải lưu từng ảnh từ trang NHHC vào thư mục `Review-Images/` cạnh kịch bản (mỗi file dưới 50 MiB, D-028), rồi mình ghi dòng nguồn.
 
 ## 2. Mục không cần quyền nếu dùng phương án mặc định
 | Mã | Dùng ở | Nội dung | Phương án mặc định | Ghi chú |

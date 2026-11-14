@@ -39,3 +39,5 @@ Cập nhật 2026-11-14 (khuya): danh sách ảnh và tài liệu cần owner du
 
 
 Cập nhật 2026-11-14 (tối): tìm được hai ảnh ứng viên trên trang NHHC cho VA-01 (NH 97908, Maddox 21/3/1964) và VA-02 (USN 711524, chụp từ Maddox 2/8/1964), kèm chính sách ảnh chính phủ của NHHC (SRC-391, SRC-392); chưa lưu file vào kho vì tải bằng dòng lệnh bị 404 và không vượt chặn. **Việc kế:** owner xem hai ảnh, nói "duyệt" hay "không dùng"; nếu duyệt, owner lưu ảnh từ trang NHHC vào `Review-Images/`; VA-03 (Nghị quyết, NARA) còn chưa kiểm. Owner chọn làm video đầu trước, kế hoạch YouTube (012C) sau.
+
+Cập nhật 2026-11-14 (tối, sau): owner duyệt VA-01 và VA-02 (*"Duyệt cả hai"*). **Việc kế:** owner lưu hai ảnh vào `Review-Images/`; VA-03 chưa kiểm.
