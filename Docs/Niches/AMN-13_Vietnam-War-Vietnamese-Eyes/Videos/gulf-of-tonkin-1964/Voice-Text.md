@@ -2,7 +2,7 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 1.0 (2026-11-15), trích từ [S1 bản 1.3](S1_gulf-of-tonkin-script.md) (đã áp nhóm 1 của rà soát vòng 2) |
+| Version | 1.1 (2026-11-15), trích từ [S1 bản 1.4](S1_gulf-of-tonkin-script.md) (đã áp nhóm 1 đến 4 của rà soát vòng 2) |
 | Status | Bản trích để thu giọng; **nguồn là S1**: nếu S1 đổi thì làm lại tệp này, và giọng đã thu cho cảnh đổi phải thu lại; viết theo bản tiếng Anh owner đưa, đã sửa các chỗ lệch nguồn (S1 mục 4b); chưa qua nghe thử và rà soát (PB-19) |
 | Task | [EPIC-012B](../../../../../Tasks/epics/EPIC-012_derisk-vietnam-war-vietnamese-eyes/README.md) |
 | Next step | Owner chốt kịch bản (nghe thử, rà soát), rồi thu giọng từng cảnh và đặt tên `SC-1.mp3` đến `SC-6.mp3` (kit ghép bằng `video-join-voice`) |
@@ -11,7 +11,7 @@
 | | |
 | :--- | :--- |
 | Nội dung | Lời dẫn tiếng Anh của sáu cảnh, không chữ nào khác: không ghi chú, không mã dữ kiện; mỗi đoạn là một nhịp, nghỉ giữa đoạn do người thu hoặc kit đặt |
-| Độ dài | 1939 chữ, khoảng 12.9 phút ở 150 chữ mỗi phút (ước tính, chưa đo giọng) |
+| Độ dài | 1979 chữ, khoảng 13.2 phút ở 150 chữ mỗi phút (ước tính, chưa đo giọng) |
 | Cách thu | Một tệp cho mỗi cảnh, thứ tự SC-1 đến SC-6; giọng chậm, trầm, trung lập, chỗ đoạn một câu thì nghỉ rõ |
 
 ## 1. Tên riêng cần đọc đúng
@@ -57,7 +57,7 @@ On one thing both sides agree: a fight happened. As for how many Vietnamese sail
 
 By evening, the first fight was over. In Vietnam's official accounts, it is the Navy's first victory. Two days later, a second attack was reported far out at sea, on a night that the Vietnamese accounts of those days do not describe.
 
-### SC-3 — Đêm 4/8: ngoài khơi, một đêm không chắc chắn (313 chữ)
+### SC-3 — Đêm 4/8: ngoài khơi, một đêm không chắc chắn (317 chữ)
 
 August 4. Night.
 
@@ -67,13 +67,13 @@ On the Maddox's radar screens, contacts appeared and were tracked from far out, 
 
 Afterward, the doubt remained.
 
-Captain John Herrick, the commander aboard the Maddox, cabled that the whole action left many doubts, except for what looked like an attempted ambush at the beginning. No boat had been positively identified. The pilots overhead had seen nothing. Three days later, the men of the Turner Joy put their accounts on paper, and the accounts did not match. Their captain called it the "alleged" action. The one thing he said he saw himself was a column of black smoke on the water after the firing. Still, he believed his ship had been attacked.
+Captain John Herrick, the commander aboard the Maddox, cabled that the whole action left many doubts, except for what looked like an attempted ambush at the beginning. No boat had been positively identified. The pilots overhead from the Ticonderoga reported no torpedo boats. Three days later, the men of the Turner Joy put their accounts on paper, and the accounts did not match. Their captain called it the "alleged" action. The one thing he said he saw himself was a column of black smoke on the water after the firing. Still, he believed his ship had been attacked.
 
 A Navy message that week recorded no damage to any American ship, apart from a single bullet on August 2. And there were no photographs of the night of August 4.
 
 In Washington, a decision was already in motion. By noon the next day, it would reach the Vietnamese coast.
 
-### SC-4 — Một quyết định ở Washington (327 chữ)
+### SC-4 — Một quyết định ở Washington (361 chữ)
 
 One intercepted message. Two translations.
 
@@ -81,17 +81,17 @@ A Marine intercept unit at Phu Bai flashed a warning: possible North Vietnamese 
 
 On August 2, Vietnamese commanders had been on the radio constantly. On August 4, according to Hanyok's study, the listeners found nothing reliable.
 
-In Washington, there was doubt too. Secretary of Defense Robert McNamara and Admiral Sharp, the Pacific commander, talked about the possibility that no attack had occurred. The question hung there, unanswered.
+In Washington, there was doubt too. According to Hanyok, Secretary of Defense Robert McNamara and Admiral Sharp, the Pacific commander, talked about the possibility that no attack had occurred. The question hung there, unanswered.
 
-Then another message arrived. In the NSA translation, the North Vietnamese had "sacrificed two boats" in the fight; Hanyok argues the report was about the fighting of August 2. At another listening post, the same message was read as "sacrificed two comrades."
+Then a second message arrived, not the one from Phú Bài. In the NSA translation, the North Vietnamese had "sacrificed two boats" in the fight; Hanyok argues the report was about the fighting of August 2. At another listening post, one of the reports merged into that message was read as "sacrificed two comrades."
 
-Two boats. Or two men.
+Two boats. Or two men, as President Johnson later recalled, a reading Hanyok rejects.
 
 In Hanyok's account, administration officials, McNamara above all, seized on that translation as direct evidence. Admiral Sharp believed it.
 
 The planes were ordered to go.
 
-Years later, Hanyok concluded that no attack took place that night. He wrote that the analysts chose the few reports that fit and left out most of the rest. He also wrote that he found no memo showing a plan, and that the idea they were pressured by the administration could not be supported. A 2025 article from the Voice of Vietnam calls the incident a pretext that Washington built for what came next.
+Years later, Hanyok concluded that no attack took place that night. He wrote that the NSA's chronology used only a small share of the relevant reports, and called it a conscious effort to show that the attack had occurred. He also wrote that he found no memo showing a plan, and that the idea they were pressured by the administration could not be supported. A 2025 article from the Voice of Vietnam calls the incident a pretext that Washington built for what came next.
 
 Louis Giles, another NSA official, replied in 2005. He did not dispute Hanyok's conclusion that no attack happened. He argued only that signals intelligence alone could not prove it, and that the NSA did not mishandle or skew what it knew. By his account, the NSA passed on all the signals intelligence it had, and the uncertainty between the words "boats" and "comrades" reached President Johnson.
 
@@ -101,7 +101,7 @@ None of that debate was in the cockpits the next morning.
 
 August 5. Around noon, the Vietnamese accounts say, American carrier planes came in over the coast.
 
-Vietnamese accounts describe three waves of airstrikes along the coastline from Quảng Ninh down to Quảng Bình. The Pentagon listed a narrower set of targets: patrol boat bases, and an oil depot at Vinh. It said it had destroyed or damaged most of the boats it found, and most of the depot's storage. The two accounts do not match in scale.
+Vietnamese accounts describe three waves of airstrikes along the coastline from Quảng Ninh down to Quảng Bình. The Pentagon listed a shorter set of targets: patrol boat bases, and an oil depot at Vinh. It said it had destroyed or damaged most of the boats it found, and most of the depot's storage. The two accounts do not match in scale.
 
 At Sông Gianh, the crewman Đỗ Xuân Cát was aboard torpedo boat 326.
 
@@ -117,7 +117,7 @@ Two days later, Congress passed the Gulf of Tonkin Resolution. Only two senators
 
 On what evidence had Congress voted?
 
-### SC-6 — Một tuần, hai cách nhớ (249 chữ)
+### SC-6 — Một tuần, hai cách nhớ (251 chữ)
 
 Three decades later, in Hanoi, two men met for the first time.
 
@@ -129,7 +129,7 @@ McNamara replied that serious misjudgments might have been made.
 
 But some of the Americans who were there never changed their minds. According to Louis Giles, as late as 2005 some of the officers and sailors on the Maddox and the Turner Joy were still insisting that their ships had been attacked. Radar. Sonar. Gunfire in the dark. To them, it had all been real.
 
-In Vietnam, August 2 and 5 are remembered as the Navy's first victory. Vietnamese newspapers put the words "Gulf of Tonkin Incident" in quotation marks, as the American name for events they describe differently.
+In Vietnam's official press, August 2 and 5 are remembered as the Navy's first victory. Vietnamese newspapers put the words "Gulf of Tonkin Incident" in quotation marks, as the American name for events they describe differently.
 
 For the Vietnamese sailors, that week held a fight at sea and airstrikes on their bases. For American officials, it became part of the case for widening the war. For the men aboard the American destroyers, it remains a night in which some of them still believe they were attacked.
 
