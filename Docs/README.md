@@ -260,6 +260,7 @@ Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nh�
 | D-092 | Gate 2 của AMN-13: PASS vào De-risk có điều kiện — [chi tiết](Decisions/D-092_amn13-gate2-pass-to-derisk.md) | G1, G8, A25 đến A28 | Accepted | 2026-11-13 |
 | D-093 | Chủ đề đầu của AMN-13: Vịnh Bắc Bộ 1964 — [chi tiết](Decisions/D-093_amn13-first-topic-gulf-of-tonkin.md) | A25, A28, G1 | Accepted | 2026-11-13 |
 | D-094 | AMN-13 kể chuyện bằng cảnh và người, tuyệt đối không phải đọc lịch sử có số liệu — [chi tiết](Decisions/D-094_amn13-story-not-data-lecture.md) | O4, AC5, R-28, R-34, A26 | Accepted | 2026-11-14 |
+| D-099 | AMN-13: đặt khán giả vào khoảnh khắc chưa ai biết điều gì sắp xảy ra, không kể lại — [chi tiết](Decisions/D-099_amn13-put-the-audience-in-the-moment.md) | O4, AC5, R-28, R-34, A26 | Accepted | 2026-11-15 |
 | D-098 | AMN-13: lời dẫn là văn kể lịch sử có chất văn học (cinematic historical prose) — [chi tiết](Decisions/D-098_amn13-cinematic-historical-prose.md) | O4, AC5, R-28, R-34, A26 | Accepted | 2026-11-14 |
 | D-097 | AMN-13 dùng ảnh phía Việt Nam có bản quyền, owner chấp nhận rủi ro — [chi tiết](Decisions/D-097_amn13-vietnamese-images-risk-accepted.md) | R-29, A25, C7, C1 | Accepted | 2026-11-14 |
 | D-096 | AMN-13: video dài dựng khung ngang 16:9 (1920×1080) — [chi tiết](Decisions/D-096_amn13-long-video-landscape.md) | A25, A28, D-088 | Accepted | 2026-11-14 |
