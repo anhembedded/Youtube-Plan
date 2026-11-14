@@ -53,95 +53,573 @@ Giọng kể trầm, chậm, trung lập (D-091): không giọng hô hào. Câu 
 
 ## 4. Lời đọc (tiếng Việt)
 
-### SC-1 — Mở: ba tàu chạy suốt đêm, và một thuyền viên ở Sông Gianh
+### SC-1 — Mở: Ba con tàu và một đêm làm rung chuyển lịch sử
 
-Ba con tàu phóng lôi xé sóng suốt một đêm biển động. Từ vùng nước Hòn Gai, chúng lao về phía đảo Hòn Mê, dưới bầu trời của buổi sáng ngày hai tháng Tám năm một chín sáu bốn. Tàu ba ba ba. Tàu ba ba sáu. Tàu ba ba chín. Mỗi chiếc mang theo hai quả ngư lôi, một khẩu pháo nhỏ và vài khẩu tiểu liên, tiến về phía một khối thép khổng lồ mang tên Ma-đốc: một trong những khu trục hạm hiện đại bậc nhất của Hải quân Mỹ.
+Suốt một đêm biển động, ba con tàu phóng lôi lao đi trong bóng tối.
 
-Một cuộc đối đầu phơi bày mọi giới hạn. Phía Việt Nam gọi đó là trứng chọi với đá.
+Thân tàu liên tục bị nhấc bổng rồi nện xuống những con sóng đen đặc của Vịnh Bắc Bộ. Mỗi cú va đập làm nước biển tung trắng boong tàu, quất vào mặt những người lính đang bám chặt vị trí chiến đấu.
 
-Người chỉ huy trên tàu ba ba ba là trung úy Nguyễn Xuân Bột, người lính bộ binh từng chiến đấu ở Điện Biên Phủ mười năm trước. Xa hơn về phía nam, ở cảng Sông Gianh, một đơn vị khác đã đóng quân từ đầu năm với ba tàu phóng lôi mới do Liên Xô viện trợ. Trên một chiếc, tàu ba hai sáu, có thuyền viên Đỗ Xuân Cát. Ngày năm tháng Tám, chúng ta sẽ gặp lại ông.
+Rạng sáng ngày 2 tháng 8 năm 1964.
 
-Họ bị cuốn vào cùng một tuần lễ. Ở Việt Nam, người ta nhớ nó là một chiến thắng. Ở Mỹ, nó trở thành một phần lý do để mở rộng chiến tranh.
+Từ vùng biển Hòn Gai, ba con tàu tiếp tục hướng mũi về phía đảo Hòn Mê.
 
-Mọi thứ bắt đầu từ ba con tàu nhỏ ấy. Và có một đêm, hai ngày sau, mà một nhà sử học của chính Cơ quan An ninh Quốc gia Mỹ về sau kết luận rằng cuộc tấn công các tàu Mỹ tin là đang xảy ra, đã không hề xảy ra.
+Tàu 333.
 
-### SC-2 — Ngày 2/8: trận chiều, theo lời người chỉ huy
+Tàu 336.
 
-Chiều hôm đó, ngoài khơi Hòn Mê, Ma-đốc hiện ra.
+Tàu 339.
 
-Qua trí nhớ của Đại tá Bột, nhiều thập kỷ sau, trận đánh mang dáng dấp của một cú lao vào hiểm nguy. Ma-đốc tăng tốc và nổ pháo lớn; ba chiếc tàu nhỏ tản ra thành đội hình bậc thang. Tàu ba ba chín phóng ngư lôi, trượt. Máy bay Mỹ lao xuống, bắn trúng khoang máy; hai người hy sinh, con tàu thả trôi. Tàu ba ba sáu bám theo, ngư lôi lại trượt; thuyền trưởng hy sinh ngay tại chỗ, người thuyền phó bị thương vẫn tiếp tục chỉ huy. Trên tàu ba ba ba của ông Bột, cột ăng-ten gãy, mọi liên lạc đứt. Một quả ngư lôi trúng đạn, ông ra lệnh ném xuống biển. Chỉ còn một quả. Ông cho tàu chạy hết tốc lực, vòng sang mạn khu trục hạm, và quả ngư lôi cuối cùng rời ống phóng.
+Ba cái tên ngắn ngủi.
 
-Ông nhớ mũi tàu Ma-đốc ngoặt lại nhưng không kịp. Một tiếng nổ dội lên. Các khẩu pháo lớn im bặt, lính Mỹ chạy trên boong. Khoảng hai mươi phút sau, theo lời ông, khu trục hạm và máy bay rút đi.
+Ba chấm thép nhỏ bé giữa một vùng biển mênh mông.
 
-Hồ sơ của Mỹ kể một câu chuyện khác hẳn.
+Mỗi tàu chỉ mang theo hai quả ngư lôi, một khẩu pháo nhỏ và vài khẩu tiểu liên.
 
-Trong nghiên cứu cho Cơ quan An ninh Quốc gia Mỹ, nhà sử học Robert Hanyok viết rằng Ma-đốc thấy các tàu trên ra-đa và bắn ba phát cảnh cáo. Bản niên biểu của chính Lầu Năm Góc, công bố hôm sau, cũng nhắc ba phát ấy, và nói chúng không làm các tàu chậm lại. Theo cách dựng lại của Hanyok, các tàu Việt Nam đuổi theo từ phía sau và chưa bao giờ vào được vị trí bắn đúng nghĩa. Phía Mỹ ghi rằng Ma-đốc kết thúc ngày hôm ấy chỉ với một lỗ đạn súng máy. Máy bay từ tàu sân bay Ticonderoga đánh vào các tàu đang rút lui: rốc-két trượt, đạn pháo trúng, một tàu nằm im giữa biển và bốc cháy. Một máy bay Mỹ bị hỏng, hạ cánh an toàn ở Đà Nẵng; phía Việt Nam thì nói đã bắn rơi máy bay Mỹ.
+Phía trước họ là USS Maddox.
 
-Một buổi chiều. Hai tường trình.
+Một khu trục hạm của Hải quân Hoa Kỳ.
 
-Điều cả hai phía cùng nhận là có một trận đánh. Còn bao nhiêu thủy thủ Việt Nam đã hy sinh thì tùy hỏi ai: lời kể của Đại tá, báo chí chính thức và nghiên cứu của Mỹ không khớp nhau.
+Dài hơn.
 
-Hai ngày sau, người ta báo về một cuộc tấn công thứ hai, ngoài khơi xa, vào một đêm mà các lời kể của phía Việt Nam về những ngày ấy không hề nhắc tới.
+Nặng hơn.
 
-### SC-3 — Đêm 4/8: ngoài khơi, một đêm không chắc chắn
+Nhanh hơn.
 
-Đêm mùng bốn tháng Tám.
+Được trang bị những hệ thống điện tử và hỏa lực mà phía bên kia gần như không thể so sánh.
 
-Trên bờ biển Việt Nam, những lời kể về tuần lễ ấy không nhắc tới tiếng súng nào vào đêm hôm đó. Nhưng ngoài khơi xa, hai khu trục hạm Ma-đốc và Turner Joy tin rằng mình đang bị tấn công.
+Nếu ba con tàu phóng lôi kia giống những mũi lao nhỏ bằng thép, thì Maddox là một pháo đài nổi trên mặt biển.
 
-Trên ra-đa, những điểm sáng chớp lên vài vòng quét rồi vụt tắt. Báo cáo của Ma-đốc khăng khăng rằng những mục tiêu đầu tiên là thật; Turner Joy thì không hề thấy chúng. Thiết bị dò âm dưới nước của Ma-đốc báo hết quả ngư lôi này đến quả khác. Về sau, chính báo cáo ấy chỉ coi vài quả đầu là thật; số còn lại có thể là tiếng chân vịt của chính các tàu và của máy bay bay trên đầu. Trên Turner Joy, vài thủy thủ thấy một vệt ngư lôi lướt qua mạn trái. Hơn ba trăm quả đạn pháo bắn vào bóng tối. Thủy thủ Turner Joy tin rằng họ đã đánh chìm tàu.
+Phía Việt Nam có một cách gọi đơn giản hơn cho cuộc đối đầu ấy:
 
-Sáng ra, nghi ngờ ập tới.
+Trứng chọi đá.
 
-Đại tá hải quân John Herrick, chỉ huy nhóm tàu ngay trên Ma-đốc, gửi điện về rằng toàn bộ trận đánh để lại nhiều nghi ngờ. Chưa ai nhận diện được một con tàu nào. Phi công bay trên đầu không thấy gì. Ba ngày sau, lời khai của thủy thủ Turner Joy không khớp nhau. Thuyền trưởng gọi đó là trận đánh bị cho là đã xảy ra; điều duy nhất ông tận mắt thấy là một cột khói đen trên mặt nước sau khi bắn, và ông vẫn tin tàu mình đã bị tấn công. Một bức điện của Hải quân trong tuần ấy ghi rằng không tàu Mỹ nào bị hư hại trong cả hai trận, ngoài một viên đạn ngày hai tháng Tám. Và không có tấm ảnh nào của đêm mùng bốn.
+Trên tàu 333, người chỉ huy là trung úy Nguyễn Xuân Bột.
 
-Ở Washington, một quyết định đang được đưa ra. Đến trưa hôm sau, nó sẽ đến bờ biển Việt Nam.
+Mười năm trước, ông còn là một người lính bộ binh len qua những chiến hào ở Điện Biên Phủ.
+
+Mười năm sau, chiến trường đã đổi từ núi rừng sang biển cả.
+
+Nhưng sự chênh lệch giữa hai phía vẫn còn nguyên đó.
+
+Xa hơn về phía nam, tại cảng Sông Gianh, một đơn vị hải quân khác đã đóng quân từ đầu năm với ba tàu phóng lôi mới được Liên Xô viện trợ.
+
+Trên một trong số đó, tàu 326, có một thuyền viên tên là Đỗ Xuân Cát.
+
+Lúc ấy, ông chưa thể biết rằng chỉ vài ngày nữa, mình sẽ bước vào một trong những sự kiện gây tranh cãi nhất của cả cuộc chiến tranh Việt Nam.
+
+Nguyễn Xuân Bột.
+
+Đỗ Xuân Cát.
+
+Một người giữa biển khơi.
+
+Một người bên bến cảng.
+
+Họ chưa gặp nhau.
+
+Nhưng số phận của họ sắp bị kéo vào cùng một cơn xoáy lịch sử.
+
+Một tuần lễ mà hai phía nhìn bằng hai ký ức hoàn toàn khác nhau.
+
+Ở Việt Nam, đó là một chiến thắng.
+
+Ở Hoa Kỳ, đó trở thành một phần của lý do để mở rộng chiến tranh.
+
+Tất cả bắt đầu từ ba con tàu nhỏ lao đi trong đêm biển động ấy.
+
+Nhưng điều khiến tuần lễ đó bước vào lịch sử lại không nằm ở buổi sáng ngày 2 tháng 8.
+
+Mà ở một đêm khác.
+
+Hai ngày sau.
+
+Một đêm của tín hiệu radar chập chờn.
+
+Của những báo cáo dồn dập gửi về sở chỉ huy.
+
+Của những thủy thủ Mỹ tin rằng họ đang bị tấn công giữa màn đêm và biển động.
+
+Một đêm mà những quyết định được đưa ra sẽ góp phần thay đổi số phận của hàng triệu con người.
+
+Và nhiều năm sau, chính một nhà sử học thuộc Cơ quan An ninh Quốc gia Hoa Kỳ đi đến một kết luận gây chấn động:
+
+Cuộc tấn công mà các tàu chiến Mỹ tin rằng mình đang đối mặt đêm hôm đó... chưa từng xảy ra.
+
+### SC-2 — Ngày 2/8: Một trận đánh, hai ký ức
+
+Chiều ngày 2 tháng 8.
+
+Ngoài khơi đảo Hòn Mê, khoảng cách giữa những con tàu phóng lôi và USS Maddox cuối cùng khép lại.
+
+Trong ký ức của Đại tá Nguyễn Xuân Bột nhiều thập kỷ sau, đó là một cuộc lao thẳng vào lưỡi dao.
+
+Maddox tăng tốc.
+
+Những khẩu pháo lớn bắt đầu nổ.
+
+Mặt biển rung lên bởi những cột nước dựng đứng quanh đội hình tàu phóng lôi.
+
+Ba chiếc tàu nhỏ tách ra thành đội hình bậc thang, chia hướng áp sát.
+
+Tàu 339 phóng quả ngư lôi đầu tiên.
+
+Trượt.
+
+Máy bay Mỹ từ trên cao lao xuống.
+
+Đạn xuyên trúng khoang máy.
+
+Hai thủy thủ hy sinh.
+
+Con tàu mất động lực và bắt đầu thả trôi giữa biển.
+
+Đến lượt tàu 336 tiếp cận.
+
+Ngư lôi rời ống phóng.
+
+Lại trượt.
+
+Người thuyền trưởng ngã xuống ngay tại vị trí chiến đấu.
+
+Người thuyền phó bị thương tiếp tục chỉ huy con tàu.
+
+Trên tàu 333, nơi Nguyễn Xuân Bột đang chỉ huy, cột ăng-ten bị bắn gãy.
+
+Mọi liên lạc bị cắt đứt.
+
+Một quả ngư lôi trúng đạn.
+
+Ông ra lệnh đẩy nó xuống biển trước khi nó biến cả con tàu thành một quả bom khổng lồ.
+
+Chỉ còn lại một cơ hội cuối cùng.
+
+Một quả ngư lôi cuối cùng.
+
+Tàu 333 tăng hết tốc lực.
+
+Vòng sang mạn khu trục hạm.
+
+Khoảng cách thu hẹp.
+
+Thu hẹp nữa.
+
+Rồi quả ngư lôi cuối cùng rời ống phóng.
+
+Trong ký ức của ông Bột, Maddox phát hiện ra quá muộn.
+
+Mũi tàu bắt đầu xoay tránh.
+
+Không kịp.
+
+Tiếng nổ dội lên giữa mặt biển.
+
+Các khẩu pháo im bặt.
+
+Những bóng người chạy trên boong tàu Mỹ.
+
+Khoảng hai mươi phút sau, theo lời kể của ông, khu trục hạm cùng máy bay hộ tống rời khỏi khu vực.
+
+Nhưng ở phía bên kia đại dương, trong hồ sơ của Mỹ, câu chuyện hiện lên với hình dạng rất khác.
+
+### SC-3 — Đêm 4/8: Ngoài khơi, một đêm không chắc chắn
+
+Đêm mùng 4 tháng 8 năm 1964.
+
+Trên bờ biển Việt Nam, những lời kể về tuần lễ ấy không nhắc tới một trận đánh nào trong đêm hôm đó.
+
+Nhưng ngoài khơi Vịnh Bắc Bộ, cách đất liền hàng chục hải lý, hai khu trục hạm Mỹ USS Maddox và USS Turner Joy tin rằng họ đang bước vào một cuộc tấn công mới.
+
+Biển động.
+
+Bầu trời tối đen.
+
+Không ai nhìn thấy đối phương.
+
+Thế nhưng trên những màn hình radar xanh nhạt, các dấu hiệu lạ liên tục xuất hiện.
+
+Những chấm sáng hiện lên vài vòng quét rồi biến mất.
+
+Lại xuất hiện.
+
+Rồi lại biến mất.
+
+Trên Maddox, các báo cáo đầu tiên khẳng định những mục tiêu này là có thật.
+
+Nhưng trên Turner Joy, người ta không nhìn thấy chúng.
+
+Dưới mặt nước, hệ thống dò âm thanh tiếp tục báo động.
+
+Một quả ngư lôi.
+
+Rồi thêm một quả nữa.
+
+Rồi thêm một quả nữa.
+
+Tiếng báo động dồn dập vang trong bóng tối.
+
+Về sau, chính những báo cáo ấy lại thừa nhận rằng chỉ một vài tín hiệu đầu tiên có thể là thật.
+
+Phần còn lại hoàn toàn có khả năng là tiếng chân vịt của chính các tàu Mỹ, hòa lẫn với âm thanh từ những máy bay đang quần thảo phía trên.
+
+Nhưng trong đêm hôm đó, không ai có đủ thời gian để bình tĩnh phân tích.
+
+Trên Turner Joy, một số thủy thủ khẳng định họ nhìn thấy vệt sóng của ngư lôi lướt qua mạn tàu.
+
+Các khẩu pháo lập tức khai hỏa.
+
+Đạn pháo rít qua màn đêm.
+
+Hơn ba trăm quả đạn được bắn vào khoảng không phía trước.
+
+Mặt biển liên tục bừng sáng rồi chìm trở lại trong bóng tối.
+
+Một số thủy thủ tin rằng họ đã đánh chìm được tàu đối phương.
+
+Ít nhất, đó là cảm giác của họ trong khoảnh khắc ấy.
+
+Nhưng khi trời sáng, sự chắc chắn của đêm hôm trước bắt đầu tan đi.
+
+Nghi ngờ xuất hiện ở khắp nơi.
+
+Đại tá Hải quân John Herrick, người chỉ huy nhóm tàu trên Maddox, gửi điện khẩn về cấp trên.
+
+Ông cảnh báo rằng toàn bộ trận đánh vừa diễn ra chứa đầy những điểm đáng ngờ.
+
+Không một mục tiêu nào được nhận diện bằng mắt thường.
+
+Không một phi công nào bay phía trên xác nhận đã nhìn thấy đối phương.
+
+Không một con tàu nào được xác nhận vị trí.
+
+Ba ngày sau, lời kể của các thủy thủ trên Turner Joy bắt đầu xuất hiện những điểm không khớp.
+
+Ngay cả thuyền trưởng con tàu cũng gọi đó là một trận đánh "được cho là đã xảy ra".
+
+Điều duy nhất ông tận mắt chứng kiến là một cột khói đen trên mặt nước sau loạt pháo kích.
+
+Dù vậy, ông vẫn giữ niềm tin rằng tàu mình đã bị tấn công.
+
+Trong một bức điện được Hải quân Mỹ gửi đi ngay trong tuần lễ đó, người ta ghi nhận rằng không có chiến hạm Mỹ nào bị hư hại trong cả hai sự kiện ngày 2 và ngày 4 tháng 8, ngoại trừ một vết đạn súng máy từ trận đánh trước đó.
+
+Và cũng không có bất kỳ bức ảnh nào ghi lại cuộc tấn công đêm mùng 4.
+
+Không xác tàu.
+
+Không tù binh.
+
+Không mục tiêu được nhận diện rõ ràng.
+
+Chỉ có những tín hiệu radar chập chờn.
+
+Những âm thanh dưới nước.
+
+Những vệt sáng thoáng qua trong bóng tối.
+
+Và hàng trăm quả đạn pháo đã được bắn vào màn đêm đó.
+
+Ngoài khơi Vịnh Bắc Bộ, đêm mùng 4 khép lại với nhiều câu hỏi hơn là câu trả lời.
+
+Nhưng ở Washington, người ta không còn nhiều thời gian cho sự hoài nghi.
+
+Một quyết định đang được đưa ra.
+
+Và đến trưa hôm sau, quyết định ấy sẽ bay qua biển, vượt qua những đám mây mùa hạ, rồi giáng xuống bờ biển Việt Nam.
 
 ### SC-4 — Một quyết định ở Washington
 
-Một bản tin chặn được. Hai cách đọc.
+Một bản tin bị chặn.
 
-Một đơn vị nghe tin của lính thủy đánh bộ Mỹ ở Phú Bài báo khẩn: có thể có hoạt động hải quân của miền Bắc chống đội tàu tuần tra Mỹ đêm ấy. Cảnh báo dựa trên đúng một bản tin, và bản tin không nêu mục tiêu nào. Một trạm khác dịch chính bản tin ấy thành chuyện tiếp nhiên liệu. Ngày hai tháng Tám, các chỉ huy Việt Nam liên lạc vô tuyến liên tục; ngày bốn tháng Tám, theo nghiên cứu của Hanyok, những người nghe không tìm thấy gì đáng tin.
+Hai bản dịch khác nhau.
 
-Ở Washington, Bộ trưởng Quốc phòng Robert McNamara và Đô đốc Sharp bàn đến khả năng chẳng có cuộc tấn công nào. Họ đồng ý chờ. Rồi một bản tin nữa tới: phía Bắc Việt Nam đã hy sinh những chiếc tàu của mình trong trận đánh. Đó là bản dịch của NSA. Ở một trạm khác, chính những chữ ấy lại được nghe là đồng chí. Hy sinh, hay đồng chí?
+Và có lẽ, hai con đường lịch sử khác nhau.
 
-Đô đốc Sharp đọc bản dịch đầu và hài lòng. McNamara cũng hài lòng. Lệnh xuất kích được ban ra.
+Trong đêm 4 tháng 8, một đơn vị nghe tin của Thủy quân lục chiến Mỹ tại Phú Bài gửi cảnh báo khẩn. Họ cho rằng có thể đang diễn ra hoạt động hải quân của miền Bắc nhằm vào các tàu tuần tra Mỹ ngoài khơi.
 
-Nhiều năm sau, Hanyok kết luận rằng đêm ấy không có cuộc tấn công nào. Ông viết rằng các nhà phân tích chọn vài bản tin ăn khớp và bỏ phần lớn còn lại; ông cũng viết rằng ông không tìm thấy bản ghi nhớ nào cho thấy một kế hoạch, và ý cho rằng họ bị chính quyền gây áp lực thì không thể chứng minh. Một bài của VOV năm hai nghìn không trăm hai mươi lăm gọi vụ việc là cái cớ Washington dựng lên cho những gì diễn ra sau đó. Louis Giles, một quan chức khác của NSA, đáp lại năm hai nghìn không trăm linh năm: ông không phản bác rằng đêm ấy không có tấn công, nhưng lập luận rằng NSA không bóp méo những gì mình biết, và những nghi ngờ của họ đã đến được Nhà Trắng.
+Nhưng cảnh báo ấy được dựng trên đúng một bản tin vô tuyến.
 
-Cuộc tranh luận ấy không có mặt trong buồng lái của các phi công vào sáng hôm sau.
+Và bản tin đó không hề nêu đích danh mục tiêu nào.
 
-### SC-5 — Ngày 5/8: chiến tranh vào bờ, một thuyền viên ở Sông Gianh
+Ở một trạm nghe tin khác, cũng chính tín hiệu ấy lại được hiểu theo nghĩa hoàn toàn khác: một cuộc liên lạc về tiếp nhiên liệu.
 
-Ngày năm tháng Tám, chiến tranh cuộn sóng từ biển dội vào bờ.
+Cùng một thông điệp.
 
-Quanh giờ trưa, máy bay từ các tàu sân bay Mỹ ập xuống bờ biển Việt Nam. Theo phía Việt Nam, đó là ba đợt, dọc dải bờ biển từ Quảng Ninh tới Quảng Bình. Bộ Quốc phòng Mỹ nêu một danh sách ngắn hơn: các căn cứ tàu tuần tiễu và một kho dầu ở Vinh, và nói rằng phần lớn số tàu họ thấy cùng phần lớn kho chứa đã bị phá hủy hoặc hư hại. Quy mô hai phía nói không khớp nhau.
+Nhưng không cùng một kết luận.
 
-Ở Sông Gianh, thuyền viên Đỗ Xuân Cát đang ở trên tàu ba hai sáu. Nhiều thập kỷ sau, ông kể với một tờ báo Việt Nam: khoảng mười chiếc máy bay lao tới giữa trưa, một chiếc trúng đạn và bỏ chạy. Một quả rốc-két nổ gần tàu, làm ông bị thương ở đầu gối. Thủy thủ đoàn đưa con tàu vào một chỗ neo kín.
+Điều đó không phải chuyện hiếm trong thế giới tình báo.
 
-Đó là một lời kể, của một người có mặt tại chỗ. Nhưng nó cho ta điều mà những bản kê máy bay và thiệt hại không cho được. Và nó đã đi vào hồ sơ lịch sử: nhà sử học Mỹ Edwin Moïse, tác giả công trình được coi là chuẩn mực về những ngày này, đã sửa lại chính cuốn sách của mình, dựa vào bài báo ấy.
+Hiếm ở chỗ những kết luận ấy sắp được dùng để đưa ra một quyết định có thể thay đổi cả cuộc chiến.
 
-Trên bầu trời, máy bay Mỹ cũng bị mất. Bộ Quốc phòng Mỹ báo trung úy Everett Alvarez mất tích; phía Việt Nam nói phi công Mỹ đầu tiên đã bị bắt, và nhiều máy bay hơn bị bắn rơi. Số liệu hai phía không khớp nhau.
+Những người nghe lén tín hiệu vô tuyến biết điều đó còn rõ hơn ai hết.
 
-Hai ngày sau, Quốc hội Mỹ thông qua Nghị quyết Vịnh Bắc Bộ. Hai Thượng nghị sĩ bỏ phiếu chống: Wayne Morse và Ernest Gruening. Nghị quyết gần như không gặp phản đối, và trao cho Tổng thống quyền rộng để mở rộng vai trò của nước Mỹ trong cuộc chiến.
+Ngày 2 tháng 8, các chỉ huy phía Việt Nam liên lạc liên tục.
 
-Quốc hội đã bỏ phiếu dựa trên những bằng chứng nào?
+Các tín hiệu dày đặc.
 
-### SC-6 — Một tuần, hai cách nhớ
+Các mệnh lệnh nối tiếp nhau.
 
-Ba thập kỷ sau, ở Hà Nội, Robert McNamara ngồi đối diện đại tướng Võ Nguyên Giáp. Hai người gặp nhau lần đầu. Vị Bộ trưởng Quốc phòng Mỹ của tháng Tám năm sáu mươi bốn hỏi rốt cuộc đêm mùng bốn ấy đã xảy ra chuyện gì.
+Bức tranh hiện lên tương đối rõ.
 
-Đại tướng đáp rằng hôm ấy chẳng có gì cả.
+Nhưng đêm 4 tháng 8 thì khác.
 
-McNamara trả lời rằng có thể đã có những đánh giá sai lầm nghiêm trọng.
+Theo nghiên cứu sau này của Robert Hanyok, những người nghe tín hiệu hôm đó gần như không tìm được điều gì đủ chắc chắn để khẳng định một cuộc tấn công đang diễn ra.
 
-Nhưng một số người Mỹ có mặt hôm ấy không bao giờ đổi ý. Đại tá Herrick cùng các sĩ quan và thủy thủ khác từng khẳng định, và nhiều thập kỷ sau vẫn khẳng định, rằng tàu của họ đã bị tấn công.
+Ngoài biển, các thủy thủ đang hoài nghi những gì mình nhìn thấy.
 
-Ở Việt Nam, ngày hai và ngày năm tháng Tám được nhớ là chiến thắng trận đầu của Hải quân; báo chí đặt cụm từ sự kiện Vịnh Bắc Bộ trong ngoặc kép, vì đó là tên gọi của phía Mỹ cho những sự việc mà họ kể khác đi. Với những thủy thủ Việt Nam, tuần lễ ấy là một trận đánh trên biển và những đợt không kích vào căn cứ của họ. Với giới chức Mỹ, nó trở thành một phần lý do để mở rộng chiến tranh. Với những người trên các khu trục hạm Mỹ, nó là một đêm mà một số người vẫn tin rằng mình đã bị tấn công.
+Trong các phòng nghe tin, các nhà phân tích cũng bắt đầu hoài nghi những gì mình nghe được.
 
-Những ký ức ấy không thể thay thế cho nhau. Chúng đến từ những nơi khác nhau, những trải nghiệm khác nhau, những hồ sơ khác nhau.
+Ở Washington, sự hoài nghi ấy xuất hiện trên cả bàn làm việc của những người đứng đầu.
 
-Vậy cùng một tuần lễ ấy có ý nghĩa gì với những người ở mỗi phía? Và nếu chỉ biết một nửa câu chuyện, chúng ta đã hiểu được bao nhiêu về điều xảy ra ngay sau đó?
+Bộ trưởng Quốc phòng Robert McNamara và Đô đốc Ulysses Sharp đã thảo luận đến khả năng đơn giản nhất:
+
+Có thể chẳng hề có cuộc tấn công nào.
+
+Họ quyết định chờ thêm.
+
+Rồi một bản tin mới xuất hiện.
+
+Theo bản dịch của NSA, nội dung cho thấy phía Bắc Việt Nam đang báo cáo rằng họ đã hy sinh các tàu của mình trong trận đánh.
+
+Hy sinh.
+
+Đó là từ được ghi lại trong bản dịch.
+
+Nhưng ở một nơi khác, cũng chính đoạn tín hiệu ấy lại được hiểu thành một từ hoàn toàn khác.
+
+Đồng chí.
+
+Chỉ khác vài âm tiết.
+
+Nhưng đủ để thay đổi ý nghĩa của toàn bộ thông điệp.
+
+Hy sinh.
+
+Hay đồng chí.
+
+Một trận đánh vừa diễn ra.
+
+Hay chẳng có trận đánh nào cả.
+
+Trong những giờ đó, ranh giới giữa hai khả năng mong manh hơn người ta tưởng.
+
+Đô đốc Sharp đọc bản dịch đầu tiên.
+
+Ông hài lòng với những gì mình thấy.
+
+McNamara cũng hài lòng.
+
+Những mảnh ghép dường như cuối cùng đã khớp lại.
+
+Lệnh xuất kích được ban ra.
+
+Lúc ấy, không ai trong số họ biết rằng cuộc tranh cãi về đêm hôm đó sẽ còn kéo dài nhiều thập kỷ.
+
+Nhiều năm sau, nhà sử học Robert Hanyok đi đến kết luận rằng cuộc tấn công đêm 4 tháng 8 chưa từng xảy ra.
+
+Ông cho rằng các nhà phân tích đã lựa chọn một số tín hiệu phù hợp với giả thuyết ban đầu và gạt bỏ phần lớn những dữ liệu không ăn khớp.
+
+Nhưng ông cũng viết rằng mình không tìm thấy bằng chứng cho thấy có một âm mưu được tổ chức từ trước, hay có chỉ đạo cố ý bóp méo thông tin từ phía chính quyền.
+
+Ở phía bên kia của cuộc tranh luận, Louis Giles, một quan chức khác của NSA, không bác bỏ khả năng rằng đêm ấy không hề có cuộc tấn công.
+
+Tuy nhiên, ông phản đối kết luận cho rằng cơ quan của mình đã cố tình bẻ cong sự thật.
+
+Theo Giles, những nghi ngờ, những tín hiệu mâu thuẫn và những cảnh báo dè dặt vẫn được chuyển tới Nhà Trắng.
+
+Cho đến hôm nay, cuộc tranh luận ấy vẫn chưa kết thúc.
+
+Nhưng sáng ngày 5 tháng 8 năm 1964, nó không còn nhiều thời gian để tiếp tục.
+
+Những phi công Mỹ đang bước lên buồng lái.
+
+Những động cơ phản lực đang khởi động.
+
+Và ngoài bờ biển Việt Nam, chưa ai biết rằng một quyết định vừa được đưa ra ở Washington đang lao về phía họ với tốc độ hàng trăm kilômét một giờ.
+
+SC-5 — Ngày 5/8: Chiến tranh vào bờ
+
+Ngày 5 tháng 8 năm 1964.
+
+Chưa đầy hai mươi bốn giờ sau đêm đầy nghi vấn ngoài Vịnh Bắc Bộ, chiến tranh từ mặt biển tràn vào đất liền.
+
+Gần giữa trưa, những tốp máy bay Mỹ từ các tàu sân bay ngoài khơi vượt bờ biển Việt Nam.
+
+Những quyết định vừa được ký ở Washington giờ đã mang hình hài của động cơ phản lực, bom và rốc-két.
+
+Theo phía Việt Nam, các đợt không kích trải dài từ Quảng Ninh đến Quảng Bình.
+
+Bộ Quốc phòng Mỹ mô tả mục tiêu theo cách hẹp hơn: các căn cứ tàu tuần tiễu và kho dầu tại Vinh.
+
+Ngay từ ngày đầu tiên, hai bên đã kể câu chuyện ấy bằng những con số khác nhau.
+
+Nhưng với những người đứng dưới mặt đất hôm đó, quy mô chính xác của cuộc tấn công không phải điều họ quan tâm nhất.
+
+Điều họ nhìn thấy là máy bay đang lao xuống.
+
+Và bom đang nổ.
+
+Ở cảng Sông Gianh, thuyền viên Đỗ Xuân Cát đang ở trên tàu 326.
+
+Vài ngày trước, ông chỉ là một cái tên giữa hàng chục người lính hải quân đóng quân bên bờ sông.
+
+Giờ đây, chiến tranh đã tìm đến tận nơi ông đứng.
+
+Nhiều thập kỷ sau, khi kể lại với báo chí Việt Nam, ông nhớ về khoảng giữa trưa hôm đó.
+
+Khoảng mười chiếc máy bay xuất hiện.
+
+Chúng bổ nhào xuống khu vực cảng.
+
+Phòng không dưới mặt đất nổ súng đáp trả.
+
+Theo lời ông, một chiếc máy bay trúng đạn và bỏ chạy về phía biển.
+
+Rồi một quả rốc-két phát nổ gần tàu.
+
+Mảnh đạn làm ông bị thương ở đầu gối.
+
+Giữa khói bụi và tiếng nổ, thủy thủ đoàn đưa tàu vào nơi neo đậu kín hơn để tránh các đợt tấn công tiếp theo.
+
+Đó không phải là báo cáo tác chiến.
+
+Không phải bản tổng kết thiệt hại.
+
+Không phải những con số trong hồ sơ quân sự.
+
+Chỉ là ký ức của một người có mặt ở đó.
+
+Nhưng đôi khi một ký ức như thế lại cho thấy chiến tranh trông như thế nào ở tầm mắt con người.
+
+Không phải trên bản đồ.
+
+Không phải trong phòng họp.
+
+Mà từ boong một con tàu đang rung lên vì sức ép của vụ nổ.
+
+Lời kể ấy về sau đi vào cả các công trình nghiên cứu lịch sử.
+
+Nhà sử học Mỹ Edwin Moïse, tác giả của một trong những nghiên cứu được xem là chuẩn mực về Vịnh Bắc Bộ, đã chỉnh sửa lại một phần sách của mình sau khi tiếp cận bài báo ghi lại câu chuyện của Đỗ Xuân Cát.
+
+Trên bầu trời hôm đó, phía Mỹ cũng chịu tổn thất.
+
+Bộ Quốc phòng Mỹ báo cáo trung úy Everett Alvarez mất tích trong tác chiến.
+
+Phía Việt Nam công bố rằng phi công Mỹ đầu tiên đã bị bắt sống và cho rằng còn nhiều máy bay khác bị bắn hạ.
+
+Cũng như nhiều sự kiện trong tuần lễ ấy, các con số giữa hai phía không hoàn toàn trùng khớp.
+
+Nhưng có một điều không cần tranh cãi.
+
+Cuộc chiến đã bước sang một ngưỡng mới.
+
+Hai ngày sau, Quốc hội Mỹ thông qua Nghị quyết Vịnh Bắc Bộ.
+
+Chỉ có hai thượng nghị sĩ bỏ phiếu chống: Wayne Morse và Ernest Gruening.
+
+Nghị quyết gần như không gặp sự phản đối đáng kể nào.
+
+Nó trao cho Tổng thống Mỹ quyền hạn rất rộng để mở rộng vai trò của Hoa Kỳ trong cuộc chiến tại Việt Nam.
+
+Một đêm đầy nghi vấn ngoài khơi.
+
+Một ngày bom đạn dội xuống bờ biển.
+
+Và rồi một nghị quyết được thông qua ở Washington.
+
+Chuỗi sự kiện ấy diễn ra chỉ trong chưa đầy một tuần.
+
+Nhưng nó sẽ định hình nhiều năm chiến tranh sau đó.
+
+Và câu hỏi vẫn còn ở đó:
+
+Khi các nghị sĩ Mỹ giơ tay bỏ phiếu thông qua Nghị quyết Vịnh Bắc Bộ, họ thực sự đã dựa vào những bằng chứng nào?
+
+SC-6 — Một tuần, hai cách nhớ
+
+Ba thập kỷ sau những ngày tháng Tám ấy, ở Hà Nội, hai con người từng đứng ở hai đầu của cuộc chiến lần đầu tiên ngồi đối diện nhau.
+
+Một người là Robert McNamara, Bộ trưởng Quốc phòng Mỹ trong mùa hè năm 1964.
+
+Người kia là Đại tướng Võ Nguyên Giáp.
+
+Cuộc chiến đã lùi xa.
+
+Những quả bom đã ngừng rơi từ lâu.
+
+Nhưng một câu hỏi vẫn còn ở lại.
+
+McNamara muốn biết điều gì đã thực sự xảy ra trong đêm mùng 4 tháng 8 năm ấy.
+
+Đại tướng Võ Nguyên Giáp trả lời ngắn gọn:
+
+Hôm đó chẳng có gì cả.
+
+McNamara đáp lại rằng có thể đã tồn tại những sai lầm nghiêm trọng trong quá trình đánh giá tình hình.
+
+Sau hơn ba mươi năm, ngay cả người từng điều hành bộ máy chiến tranh lớn nhất thế giới cũng chấp nhận khả năng ấy.
+
+Nhưng không phải ai cũng thay đổi suy nghĩ.
+
+Một số sĩ quan và thủy thủ Mỹ có mặt trên Maddox và Turner Joy ngày hôm đó vẫn giữ nguyên niềm tin của mình.
+
+Với họ, cuộc tấn công là có thật.
+
+Họ đã nghe thấy nó.
+
+Cảm thấy nó.
+
+Sống trong nó.
+
+Và ký ức ấy không thay đổi chỉ vì những tài liệu được giải mật nhiều năm sau.
+
+Ở Việt Nam, những ngày 2 và 5 tháng 8 được ghi nhớ như chiến thắng đầu tiên của Hải quân Nhân dân Việt Nam trước Hải quân và Không quân Hoa Kỳ.
+
+Trong nhiều bài viết chính thức, cụm từ "Sự kiện Vịnh Bắc Bộ" thường được đặt trong dấu ngoặc kép, một cách thể hiện rằng phía Việt Nam không chấp nhận hoàn toàn cách kể của Washington về những gì đã xảy ra.
+
+Với những thủy thủ trên những chiếc tàu phóng lôi nhỏ bé năm ấy, đó là câu chuyện về một trận đánh trên biển và những đợt không kích đổ xuống căn cứ của họ.
+
+Với các nhà hoạch định chính sách ở Washington, đó là một bước ngoặt mở đường cho sự can dự sâu hơn của nước Mỹ vào Việt Nam.
+
+Với những người lính Mỹ đứng trên boong hai khu trục hạm giữa đêm tối Vịnh Bắc Bộ, đó là một trận chiến mà nhiều người trong số họ cho đến cuối đời vẫn tin rằng mình đã trải qua.
+
+Cùng một tuần lễ.
+
+Cùng một vùng biển.
+
+Cùng những con người ấy.
+
+Nhưng mỗi phía lại mang về một ký ức khác nhau.
+
+Và có lẽ đó là điều khiến Vịnh Bắc Bộ trở thành một trong những sự kiện được tranh luận nhiều nhất của cả cuộc chiến.
+
+Không phải vì mọi người không có bằng chứng.
+
+Mà vì mỗi người đều có những bằng chứng riêng của mình.
+
+Một bên có hồi ức.
+
+Một bên có điện văn.
+
+Một bên có báo cáo tác chiến.
+
+Một bên có hồ sơ giải mật.
+
+Không ai nhìn thấy toàn bộ bức tranh trong chính khoảnh khắc lịch sử ấy đang diễn ra.
+
+Điều chắc chắn duy nhất là những quyết định được đưa ra trong tuần lễ đó đã tạo nên những hậu quả rất thật.
+
+Máy bay đã cất cánh.
+
+Bom đã rơi.
+
+Người đã chết.
+
+Và chiến tranh đã mở rộng.
+
+Lịch sử đôi khi không được quyết định bởi những gì thực sự xảy ra.
+
+Nó được quyết định bởi những gì con người tin rằng đã xảy ra vào đúng khoảnh khắc họ phải đưa ra lựa chọn.
+
+Vịnh Bắc Bộ là một trong những nơi mà khoảng cách giữa hai điều đó đã đủ lớn để thay đổi số phận của hàng triệu con người.
 
 ## 5. Chữ trên hình (tiếng Việt)
 Thẻ nguồn: "Đại tá Nguyễn Xuân Bột, hồi tưởng năm 2024" (Báo Hải quân Việt Nam, theo QĐND), "Lời kể phía Việt Nam", "Hồ sơ Mỹ", "Nghiên cứu của NSA", "Các nguồn nói khác nhau", "Lời kể trên báo Việt Nam". Ngày trên hình: "2/8/1964", "4/8/1964", "5/8/1964". Chú thích ảnh: "Tàu Maddox, tháng 3/1964" (ảnh chụp trước trận); "Ảnh chụp từ tàu Maddox, 2/8/1964". Phim họp báo: "Họp báo ở Lầu Năm Góc, 5/8/1964". Mọi chữ trên hình dùng Be Vietnam Pro, đủ dấu, cỡ chữ không dưới 40 điểm.
