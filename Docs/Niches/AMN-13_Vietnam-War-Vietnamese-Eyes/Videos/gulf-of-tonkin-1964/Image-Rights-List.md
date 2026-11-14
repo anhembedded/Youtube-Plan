@@ -2,7 +2,7 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.4 (2026-11-14: theo kịch bản 0.4) · 0.3 (2026-11-14: cập nhật theo kịch bản 0.3, thêm VA-08) · 0.2 (2026-11-14: tìm được ảnh ứng viên cho VA-01 và VA-02 trên trang NHHC, xem bên dưới) · 0.1 (2026-11-14) |
+| Version | 0.5 (2026-11-14: owner chọn phương án mặc định cho VA-08) · 0.4 (2026-11-14: theo kịch bản 0.4) · 0.3 (2026-11-14: cập nhật theo kịch bản 0.3, thêm VA-08) · 0.2 (2026-11-14: tìm được ảnh ứng viên cho VA-01 và VA-02 trên trang NHHC, xem bên dưới) · 0.1 (2026-11-14) |
 | Status | VA-01 và VA-02 đã duyệt (2026-11-14), file chưa lưu vào kho; VA-03 chưa kiểm; không dùng mục nào trước khi có dòng "duyệt" và file |
 | Task | [EPIC-012B](../../../../../Tasks/epics/EPIC-012_derisk-vietnam-war-vietnamese-eyes/README.md), [EPIC-012A](../../Research/S1_image-source-spike.md) |
 | Kịch bản | [S1](S1_gulf-of-tonkin-script.md) bản 0.4 (mã VA-nn là chỗ giữ trong cột "Hình và chữ trên hình") |
@@ -35,7 +35,7 @@ Hai ảnh ứng viên đã được mở xem trong khung trình duyệt của ph
 ## 2b. Mục phía Việt Nam còn thiếu (VA-08)
 | Mã | Dùng ở | Nội dung | Tình trạng | Việc owner làm |
 | :--- | :--- | :--- | :--- | :--- |
-| VA-08 | SC-1, SC-2, SC-5 (nhân vật Việt: Hùng, Bột, Cát; cảng Sông Gianh) | Ảnh hay hình phía Việt Nam: tàu phóng lôi (tàu 333), Nguyễn Xuân Bột, Đỗ Xuân Cát, cảng Sông Gianh | Chưa tìm được ảnh nào có quyền rõ; các bài báo Việt Nam (SRC-366 đến SRC-370) là báo có bản quyền, không dùng ảnh hay chữ của báo (PB-5); tàu 333 có được trưng bày ở bảo tàng nào hay không: Unknown, cần kiểm | Chọn một: (a) tự chụp (ví dụ một bảo tàng có tàu phóng lôi, nếu có) hay quay hiện trường: ảnh do owner làm ra, không cần xin phép; (b) xin phép một cơ quan hay người giữ ảnh, ghi lại lời đồng ý; (c) dùng phương án mặc định: bản đồ vidkit và thẻ chữ ghi tên báo và năm |
+| VA-08 | SC-1, SC-2, SC-5 (nhân vật Việt: Hùng, Bột, Cát; cảng Sông Gianh) | Ảnh hay hình phía Việt Nam: tàu phóng lôi (tàu 333), Nguyễn Xuân Bột, Đỗ Xuân Cát, cảng Sông Gianh | Chưa tìm được ảnh nào có quyền rõ; các bài báo Việt Nam (SRC-366 đến SRC-370) là báo có bản quyền, không dùng ảnh hay chữ của báo (PB-5); tàu 333 có được trưng bày ở bảo tàng nào hay không: Unknown, cần kiểm | Chọn một: (a) tự chụp (ví dụ một bảo tàng có tàu phóng lôi, nếu có) hay quay hiện trường: ảnh do owner làm ra, không cần xin phép; (b) xin phép một cơ quan hay người giữ ảnh, ghi lại lời đồng ý; (c) dùng phương án mặc định: bản đồ vidkit và thẻ chữ ghi tên báo và năm. **Owner chọn (c)** (*"Bản đồ + thẻ chữ"*, chat, 2026-11-14): video đầu không dùng ảnh phía Việt Nam; nếu sau này có ảnh do owner chụp hay có phép thì thêm bằng một dòng "duyệt" mới |
 
 Kịch bản 0.3 kể từ ba tàu và Đỗ Xuân Cát, nên hình phía Việt Nam là chỗ yếu nhất của video; phương án (a) là cách rẻ nhất để có hình thật mà không dính bản quyền.
 
