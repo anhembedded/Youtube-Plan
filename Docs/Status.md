@@ -7,6 +7,7 @@ Nguồn: [Docs/README.md §1a](README.md#1a-waiting-for-the-owner).
 
 | Việc | Phương án | Khuyến nghị | Hỏi ngày |
 | :--- | :--- | :--- | :--- |
+| AMN-13: nghe thử kịch bản S1 (PB-19); tải các tài liệu Mỹ để chốt F-nn Chờ; xem trường "Use Restriction(s)" của ảnh NARA trên catalog; duyệt từng tư liệu bên thứ ba | Làm theo danh sách trong [HANDOVER](../.agents/HANDOVER.md) | Làm cả ba; không có thì kịch bản không phát hành | 2026-11-14 |
 | AMN-11: owner thu một mẫu 30–45 giây đọc đoạn thử ([S-2](Niches/AMN-11_Software-Engineering-Thinking/Research/S2_voice-test.md) §2, D-045) để kiểm độ ồn và âm lượng (EPIC-008C); owner tạo kênh YouTube riêng trước video thử đầu (D-043) | Tạo kênh ngay; hoặc chờ sau thử giọng | Tạo kênh trước khi đăng video 1; mời người nghe khi có mẫu giọng | 2026-11-10 |
 | AMN-8 bản tiếng Việt (D-048): video đầu, giọng, tài khoản TikTok tiếng Việt, Q-019 | Bản tiếng Việt của video 02, hoặc của video kế tiếp; giọng owner hoặc giọng AI | Video 02 (đủ hình và dữ kiện để đo giờ biên); giọng chọn sau khi nghe thử mẫu | 2026-11-10 |
 | Ảnh chụp thông số kênh YouTube, để kiểm theo [Discover thông số](Niches/AMN-8_Museum-Object-Stories/Research/YouTube-Channel-Settings.md) (EPIC-006C tiêu chí 4) | Gửi ảnh chụp; hoặc bỏ qua bước kiểm | Gửi ảnh chụp: thiết lập sai (ví dụ "made for kids") khó sửa sau khi đăng | 2026-11-05 |
@@ -14,7 +15,7 @@ Nguồn: [Docs/README.md §1a](README.md#1a-waiting-for-the-owner).
 ## 2. Khoảng cách tới video thử đầu tiên
 1 video thử đã đăng.
 - Epic De-risk trên bảng: [EPIC-006](../Tasks/epics/EPIC-006_derisk-museum-object-stories/README.md) (🟡 In progress (video 01 đã đăng YouTube, TikTok)); [EPIC-008](../Tasks/epics/EPIC-008_derisk-software-engineering-thinking/README.md) (⏸ Tạm dừng (D-085, 2026-11-13)); [EPIC-012](../Tasks/epics/EPIC-012_derisk-vietnam-war-vietnamese-eyes/README.md) (🟡 In progress)
-- Việc chờ owner: 3 (§1).
+- Việc chờ owner: 4 (§1).
 
 ## 3. Ngách
 Nguồn: [Sổ ngách](Niches/README.md).

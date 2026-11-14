@@ -5,16 +5,17 @@ Trang theo dõi cho owner (tự sinh từ các sổ): [Docs/Status.md](Status.md
 
 | Mục | Nội dung |
 | :--- | :--- |
-| Where we are | Gate 1 duyệt lại (Clarify 2.x, D-012). Gate 2 theo từng ngách: AMN-8 đã qua; AMN-9 chưa bắt đầu. AMN-8 ở De-risk (Gate 3): video thử 01 đã đăng YouTube và TikTok (2026-11-07), Reels sắp đăng (D-031) |
+| Where we are | Gate 1 duyệt lại (Clarify 2.x, D-012). Gate 2 theo từng ngách (cập nhật 2026-11-14): AMN-8 và AMN-11 đã qua (AMN-8 ở De-risk; AMN-11 tạm dừng, D-085); AMN-13 qua Gate 2 có điều kiện (D-092), ở De-risk ([EPIC-012](../Tasks/epics/EPIC-012_derisk-vietnam-war-vietnamese-eyes/README.md)); AMN-12 giữ ở Discover (D-087); AMN-9 chưa bắt đầu. Bộ công cụ vidkit (EPIC-009) đã dựng bản tiếng Việt video 06; EPIC-009W còn dựng bản tiếng Anh. Trạng thái bàn giao: [.agents/HANDOVER.md](../.agents/HANDOVER.md) |
 | Blocking | Không |
 | Waiting for the owner | Bảng [§1a](#1a-waiting-for-the-owner) |
 | Done | PRO-001 (2026-10-29); solo owner (2026-11-02); Clarify duyệt lại 2.x (D-012, 2026-11-04); Gate 2 của AMN-8 (2026-11-04); PRO-002 chấp thuận (D-015). Lịch sử AMN-1 (Gate 2 ngày 2026-11-02, bỏ ngày 2026-11-03): mục §3 |
 | Biggest risk | R-17: video bị coi là nội dung tái sử dụng hoặc rập khuôn (mọi ngách; AMN-8 là R-14); R-13: Shorts chỉ chia tiền khi giữ 10 triệu lượt xem mỗi 90 ngày ([Approach §7](Project-Management/Initiation-phase/Approach.md#7-risk-register)) |
-| Next | (1) Video thử 01 của AMN-8 ([EPIC-006E](../Tasks/epics/EPIC-006_derisk-museum-object-stories/incomplete/EPIC-006E_s4-publish-read.md)): owner đăng Reels, ghi giờ đăng từng nền tảng; sau e.g. 7 ngày đọc KPI-1 đến KPI-4; song song làm video thử 02 có ghi giờ (EPIC-006J, D-032); rồi kết luận Gate 3 (EPIC-006F); (2) Discover mỏng của AMN-9 (EPIC-005 R5) sau De-risk của AMN-8 |
+| Next | (1) AMN-13: owner nghe thử kịch bản theo cảnh [S1](Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/gulf-of-tonkin-1964/S1_gulf-of-tonkin-script.md) và tải các tài liệu Mỹ còn thiếu ([Facts.md](Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/gulf-of-tonkin-1964/Facts.md) các dòng Chờ); (2) video 06 của AMN-8: owner xem bản tiếng Việt, giọng tiếng Anh và bản đồ chỉ bờ biển cho bản Anh ([EPIC-009W](../Tasks/epics/EPIC-009_vidkit-video-toolkit/incomplete/EPIC-009W_port-video-06-docs.md)); (3) Q-024: đường tới Chương trình đối tác (ngưỡng từ 2027-02-01) |
 
 ### 1a. Waiting for the owner
 | Việc | Phương án | Khuyến nghị | Hỏi ngày |
 | :--- | :--- | :--- | :--- |
+| AMN-13: nghe thử kịch bản S1 (PB-19); tải các tài liệu Mỹ để chốt F-nn Chờ; xem trường "Use Restriction(s)" của ảnh NARA trên catalog; duyệt từng tư liệu bên thứ ba | Làm theo danh sách trong [HANDOVER](../.agents/HANDOVER.md) | Làm cả ba; không có thì kịch bản không phát hành | 2026-11-14 |
 | AMN-11: owner thu một mẫu 30–45 giây đọc đoạn thử ([S-2](Niches/AMN-11_Software-Engineering-Thinking/Research/S2_voice-test.md) §2, D-045) để kiểm độ ồn và âm lượng (EPIC-008C); owner tạo kênh YouTube riêng trước video thử đầu (D-043) | Tạo kênh ngay; hoặc chờ sau thử giọng | Tạo kênh trước khi đăng video 1; mời người nghe khi có mẫu giọng | 2026-11-10 |
 | AMN-8 bản tiếng Việt (D-048): video đầu, giọng, tài khoản TikTok tiếng Việt, Q-019 | Bản tiếng Việt của video 02, hoặc của video kế tiếp; giọng owner hoặc giọng AI | Video 02 (đủ hình và dữ kiện để đo giờ biên); giọng chọn sau khi nghe thử mẫu | 2026-11-10 |
 | Ảnh chụp thông số kênh YouTube, để kiểm theo [Discover thông số](Niches/AMN-8_Museum-Object-Stories/Research/YouTube-Channel-Settings.md) (EPIC-006C tiêu chí 4) | Gửi ảnh chụp; hoặc bỏ qua bước kiểm | Gửi ảnh chụp: thiết lập sai (ví dụ "made for kids") khó sửa sau khi đăng | 2026-11-05 |
