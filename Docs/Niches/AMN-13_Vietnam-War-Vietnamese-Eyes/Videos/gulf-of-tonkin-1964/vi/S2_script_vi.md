@@ -6,7 +6,7 @@
 | Status | Bản nháp để owner đọc to và duyệt; chưa rà soát bằng phiên riêng; chưa nghe giọng; chưa phát hành |
 | Tests | A25, A26, A28 |
 | Brief | [Pilot-Brief](../Pilot-Brief.md) (bản 0.4); PB-12 (tên và dấu tiếng Việt), PB-20 (điểm nhìn Việt Nam) |
-| Next step | Owner đọc to, chốt các lựa chọn ở mục 3a (cách đọc số hiệu tàu, "Ma-đốc", chữ "hy sinh"); rồi rà soát bằng phiên riêng; rồi thu giọng |
+| Next step | Owner đọc to hai bản và duyệt (các lựa chọn ở mục 3a đã chốt: số hiệu tàu đọc từng chữ số, "Ma-đốc", "hy sinh"); rồi rà soát bằng phiên riêng; rồi thu giọng |
 
 ## At a glance
 | | |
@@ -31,7 +31,7 @@ Quy tắc chọn: `adapt-video-vietnamese` (tên Việt giữ nguyên dấu; tê
 | torpedo boat | tàu phóng lôi | tàu phóng lôi | Các bài báo Việt Nam đã đọc | |
 | torpedo | ngư lôi | ngư lôi | như trên | |
 | destroyer | khu trục hạm (nói tắt "tàu khu trục") | tàu khu trục | như trên | |
-| USS Maddox | Ma-đốc | Maddox (Ma-đốc) | "Ma đốc" ở bài giới thiệu của VTV ([SRC-394](../../../Evidence/SRC-394.txt)) và "MaĐôc" ở tiêu đề trang Thông tấn xã Việt Nam ([SRC-397](../../../Evidence/SRC-397.txt)); bài Nhân Dân và Báo Hải quân viết "Maddox" | **Owner chọn**: "Ma-đốc" (giọng đọc dễ) hoặc "Mát-đốc"/"Maddox" |
+| USS Maddox | Ma-đốc | Maddox (Ma-đốc) | "Ma đốc" ở bài giới thiệu của VTV ([SRC-394](../../../Evidence/SRC-394.txt)) và "MaĐôc" ở tiêu đề trang Thông tấn xã Việt Nam ([SRC-397](../../../Evidence/SRC-397.txt)); bài Nhân Dân và Báo Hải quân viết "Maddox" | **Đã chọn "Ma-đốc"** (owner ủy quyền: *"tự quyết đi"*, 2026-11-14): hai nguồn Việt dùng dạng này, giọng đọc dễ, trên hình vẫn ghi Maddox |
 | USS Turner Joy | Turner Joy (đọc kiểu Anh) | Turner Joy | Giữ chữ gốc, chưa tìm thấy dạng Việt quen dùng | Thử giọng trước khi thu (PB-12) |
 | Ticonderoga | Ticonderoga | Ticonderoga | Giữ chữ gốc | như trên |
 | Hòn Gai, Hòn Nẹ, Hòn Mê, Sông Gianh, Quảng Ninh, Quảng Bình, Điện Biên Phủ | giữ nguyên | giữ nguyên | Tên Việt Nam | Dấu đầy đủ; đọc đúng thanh điệu |
@@ -45,7 +45,7 @@ Quy tắc chọn: `adapt-video-vietnamese` (tên Việt giữ nguyên dấu; tê
 | the White House | Nhà Trắng | Nhà Trắng | Quen dùng | |
 | Gulf of Tonkin Resolution | Nghị quyết Vịnh Bắc Bộ | Nghị quyết Vịnh Bắc Bộ | Quen dùng | |
 | boats 333, 336, 339, 326 | tàu ba ba ba, ba ba sáu, ba ba chín, ba hai sáu (đọc từng chữ số) | tàu 333, 336, 339, 326 | Cách đọc số hiệu tàu trong quân đội; **chưa có nguồn đã đọc** | **Owner chọn đọc từng chữ số** (*"Từng chữ số"*, chat, 2026-11-14) |
-| "sacrificed" / "comrades" | "hy sinh" / "đồng chí" | "hy sinh" / "đồng chí" | Hai chữ trong bản dịch hai trạm (F-12, F-29) | "Hy sinh" nghe như "chết": cân nhắc "bỏ lại" hay "hy sinh"; **owner chọn** |
+| "sacrificed" / "comrades" | "hy sinh" / "đồng chí" | "hy sinh" / "đồng chí" | Hai chữ trong bản dịch hai trạm (F-12, F-29) | **Đã chọn giữ "hy sinh"** (owner ủy quyền, 2026-11-14), viết rõ "hy sinh những chiếc tàu của mình" để không nghe như "chết": đúng chữ của bản dịch NSA, giữ được đối lập với "đồng chí"; đổi thành "bỏ lại" sẽ đổi nghĩa |
 | lieutenant, captain, colonel | trung úy, đại tá (hải quân), đại tá | như lời | Cấp bậc | Herrick là "Captain" của Hải quân Mỹ: dịch "đại tá hải quân"; Bột là Đại tá (Quân đội Việt Nam) |
 
 ## 3b. Hướng dẫn giọng
@@ -105,7 +105,7 @@ Trong lúc các tàu Mỹ còn ở ngoài khơi, ở xa, những người nghe l
 
 Ngày hai tháng Tám, các chỉ huy Việt Nam liên lạc vô tuyến liên tục. Còn ngày bốn tháng Tám, theo nghiên cứu của Hanyok, những người nghe không tìm thấy gì đáng tin.
 
-Ở Washington cũng có nghi ngờ. Bộ trưởng Quốc phòng Robert McNamara và Đô đốc Sharp, tư lệnh Thái Bình Dương, bàn đến khả năng chẳng có cuộc tấn công nào cả. Hai ông đồng ý chờ. Rồi một bản tin nữa tới: phía Bắc Việt Nam đã hy sinh các tàu trong trận đánh. Đó là bản dịch của NSA. Ở một trạm khác, chính những chữ ấy lại được nghe là đồng chí. Đô đốc Sharp đọc bản dịch đầu và hài lòng. McNamara cũng hài lòng. Lệnh xuất kích được ban ra.
+Ở Washington cũng có nghi ngờ. Bộ trưởng Quốc phòng Robert McNamara và Đô đốc Sharp, tư lệnh Thái Bình Dương, bàn đến khả năng chẳng có cuộc tấn công nào cả. Hai ông đồng ý chờ. Rồi một bản tin nữa tới: phía Bắc Việt Nam đã hy sinh những chiếc tàu của mình trong trận đánh. Đó là bản dịch của NSA. Ở một trạm khác, chính những chữ ấy lại được nghe là đồng chí. Đô đốc Sharp đọc bản dịch đầu và hài lòng. McNamara cũng hài lòng. Lệnh xuất kích được ban ra.
 
 Nhiều năm sau, Hanyok kết luận rằng đêm ấy không có cuộc tấn công nào. Ông viết rằng các nhà phân tích chọn vài bản tin ăn khớp và bỏ phần lớn còn lại. Ông cũng viết rằng ông không tìm thấy bản ghi nhớ nào cho thấy một kế hoạch, và ý cho rằng họ bị chính quyền gây áp lực thì không thể chứng minh. Một bài của VOV năm hai nghìn không trăm hai mươi lăm gọi vụ việc là cái cớ mà phía Mỹ dựng lên cho những gì diễn ra sau đó.
 
