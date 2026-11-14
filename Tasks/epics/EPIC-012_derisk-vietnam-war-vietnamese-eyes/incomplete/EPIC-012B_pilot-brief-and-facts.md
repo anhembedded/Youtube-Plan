@@ -49,3 +49,5 @@ Cập nhật 2026-11-14 (đêm, sau nữa): owner dán bản nhận xét S-1 ("c
 Cập nhật 2026-11-14 (khuya): owner nói "lại S-1"; đã viết lại S-1 bản 0.4 theo PB-20 (1.572 chữ ≈ 10:28; cảnh phía Mỹ 33%, bản 0.3 là 44%; Hùng và Cát ở SC-1; thêm điều phía Việt kể về 2/8 và 5/8; bỏ thư Johnson và số ngư lôi khỏi lời dẫn). Facts.md thêm F-32 đến F-35, bổ sung F-20. **Việc kế:** owner nghe thử (PB-19, PB-20), quyết ba điểm ở mục 4 của S-1 (thứ tự phóng lôi, câu VOV "pretext", hình phía Việt VA-08); lưu VA-01 và VA-02.
 
 Cập nhật 2026-11-14 (khuya, sau): owner giữ câu VOV 2025 "pretext" ở SC-4 (*"Giữ"*). Còn chờ owner: thứ tự phóng lôi (một bài báo), hình phía Việt VA-08, nghe thử PB-19 và PB-20, lưu VA-01 và VA-02.
+
+Cập nhật 2026-11-14 (khuya, sau nữa): owner giữ thứ tự phóng lôi 339, 336, 333 (*"Giữ thứ tự"*); thẻ nguồn ghi Nhân Dân 2004. Còn chờ owner: hình phía Việt VA-08, nghe thử PB-19 và PB-20, lưu VA-01 và VA-02.
