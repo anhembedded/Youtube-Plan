@@ -6,7 +6,7 @@ Needs ffmpeg, Pillow and network access to raw.githubusercontent.com (Natural Ea
 Write out_dir to a scratch folder, then move clips (.mp4) to the video's clips/ and stills (.jpg) to images/.
 NE_CACHE defaults to a temporary folder so the large GeoJSON files never land in the repository.
 Config (see examples/amn8-01/maps.json):
-  "coast": {"center": [lon, lat], "scale": px per degree of latitude, "frame_y": y of the centre,
+  "coast": {"center": [lon, lat], "scale": px per degree of latitude, "frame_y": y of the centre, "size": [w, h] (optional, default 1080 1920),
             "places": [{"name", "lon", "lat", "main": bool}],
             "clips": [{"file", "seconds", "mode": "reveal" | "pulse"}], "still": file, "zoom_end": 1.15}
   "province": {"admin": "Vietnam", "highlight": "Thanh Hóa"}  (optional: soft fill and the line against Vietnamese neighbours only)
@@ -33,6 +33,7 @@ def data(cache, name):
     return json.load(open(p))
 
 def coast(cfg, out, cache):
+    if cfg.get('size'): R.W, R.H = cfg['size']      # optional frame size [w, h] (a long landscape video); default stays the vertical 1080x1920
     lon0, lat0 = cfg['center']; k = cfg.get('scale', 450.0); fy = cfg.get('frame_y', 800); kx = k * math.cos(math.radians(lat0))
     P = lambda lon, lat: (R.W / 2 + (lon - lon0) * kx, fy - (lat - lat0) * k)
     box = (lon0 - (R.W / 2) / kx, lon0 + (R.W / 2) / kx, lat0 - (R.H - fy) / k, lat0 + fy / k)

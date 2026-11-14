@@ -1,0 +1,9 @@
+Tọa độ địa danh dùng cho bản đồ của video Vịnh Bắc Bộ 1964
+Ngày đọc: 2026-11-14
+Cách đọc: trình duyệt tích hợp, trang Wikipedia (thông tin tọa độ ở đầu trang); tóm tắt bằng lời người đọc.
+- Hòn Mê (vi.wikipedia.org/wiki/Hòn_Mê): 19,3723 B, 105,9270 Đ (quần đảo thuộc Thanh Hóa).
+- Hòn Nẹ (vi.wikipedia.org/wiki/Hòn_Nẹ): 19°54'46" B, 106°00'32" Đ, tức khoảng 19,9128 B, 106,0089 Đ (thuộc Thanh Hóa).
+- Sông Gianh (vi.wikipedia.org/wiki/Sông_Gianh): 17,7569 B, 106,4194 Đ (tọa độ ghi cho con sông; dùng làm vị trí cửa sông, xấp xỉ).
+- Vinh (vi.wikipedia.org/wiki/Vinh): 18,6763 B, 105,6765 Đ.
+- Hạ Long (en.wikipedia.org/wiki/Hạ_Long): 20,9491 N, 107,1045 E; Hòn Gai là phường phía tây của thành phố, bản đồ dùng điểm 20,95 B, 107,08 Đ (xấp xỉ vài km); căn cứ tàu phóng lôi Vạn Hoa không có tọa độ nào đã đọc, nên không vẽ trên bản đồ.
+Giới hạn: tọa độ Wikipedia, mức một nguồn; đủ cho bản đồ cỡ vịnh (sai số vài km), không dùng để nói khoảng cách chính xác (F-01, F-24).

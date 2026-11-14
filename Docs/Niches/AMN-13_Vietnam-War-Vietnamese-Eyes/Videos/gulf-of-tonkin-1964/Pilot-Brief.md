@@ -96,5 +96,5 @@ Ngách AMN-13 chưa có nguyên tắc trải nghiệm người xem (AX-n) trong 
 ## 3. Open points
 - Các nguồn Mỹ chưa đọc (SRC-377): phần kết bài Hanyok, bản phản bác của Giles, hồ sơ Hải quân, phiếu bỏ phiếu của Thượng viện: `TODO → De-risk phase`.
 - Điều kiện quyền từng ảnh và tài liệu (catalog.archives.gov): chờ owner mở catalog (EPIC-012A).
-- Hướng khung hình của video dài (ngang 16:9 hay dọc) và việc vidkit dựng được video dài đủ nhịp và độ dài cảnh: `TODO → De-risk phase` (spike kỹ thuật, A28).
+- Hướng khung hình của video dài: **ngang 1920×1080** ([D-096](../../../../Decisions/D-096_amn13-long-video-landscape.md)); việc vidkit dựng được video ngang 10 phút đủ nhịp và độ dài cảnh: `TODO → De-risk phase` (spike kỹ thuật, A28), chờ có giọng.
 - Ngưỡng KPI và tiêu chí dừng cho owner duyệt: EPIC-012C; Q-024 cho mục tiêu AC1 của cả dự án.

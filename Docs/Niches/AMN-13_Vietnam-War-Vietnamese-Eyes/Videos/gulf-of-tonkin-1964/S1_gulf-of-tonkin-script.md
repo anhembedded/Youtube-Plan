@@ -6,7 +6,7 @@
 | Status | Bản nháp để nghe thử; chưa gửi duyệt; chưa phát hành |
 | Tests | A25, A26, A27, A28 |
 | Brief | [Pilot-Brief](Pilot-Brief.md) (bản 0.4, D-094, D-095) |
-| Next step | Owner đọc to hoặc nghe giọng AI thử, trả lời PB-19 và xem có đạt PB-20 không; chốt các dòng "Chờ" của [Facts.md](Facts.md); hai ảnh đã duyệt (VA-01, VA-02) đã lưu ở `Review-Images/` |
+| Next step | Owner đọc to hoặc nghe giọng AI thử, trả lời PB-19 và xem có đạt PB-20 không; chốt các dòng "Chờ" của [Facts.md](Facts.md); hai ảnh đã duyệt (VA-01, VA-02) đã lưu ở `images/` |
 
 ## At a glance
 | | |

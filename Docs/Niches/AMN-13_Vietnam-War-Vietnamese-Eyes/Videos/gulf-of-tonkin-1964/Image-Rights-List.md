@@ -2,8 +2,8 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.6 (2026-11-14: hai ảnh đã lưu) · 0.5 (2026-11-14: owner chọn phương án mặc định cho VA-08) · 0.4 (2026-11-14: theo kịch bản 0.4) · 0.3 (2026-11-14: cập nhật theo kịch bản 0.3, thêm VA-08) · 0.2 (2026-11-14: tìm được ảnh ứng viên cho VA-01 và VA-02 trên trang NHHC, xem bên dưới) · 0.1 (2026-11-14) |
-| Status | VA-01 và VA-02 đã duyệt (2026-11-14) và đã lưu ở `Review-Images/`; VA-03 chưa kiểm; không dùng mục nào trước khi có dòng "duyệt" và file |
+| Version | 0.7 (2026-11-14: thêm hình đã dựng, khung ngang) · 0.6 (2026-11-14: hai ảnh đã lưu) · 0.5 (2026-11-14: owner chọn phương án mặc định cho VA-08) · 0.4 (2026-11-14: theo kịch bản 0.4) · 0.3 (2026-11-14: cập nhật theo kịch bản 0.3, thêm VA-08) · 0.2 (2026-11-14: tìm được ảnh ứng viên cho VA-01 và VA-02 trên trang NHHC, xem bên dưới) · 0.1 (2026-11-14) |
+| Status | VA-01 và VA-02 đã duyệt (2026-11-14) và đã lưu ở `images/`; VA-03 chưa kiểm; không dùng mục nào trước khi có dòng "duyệt" và file |
 | Task | [EPIC-012B](../../../../../Tasks/epics/EPIC-012_derisk-vietnam-war-vietnamese-eyes/README.md), [EPIC-012A](../../Research/S1_image-source-spike.md) |
 | Kịch bản | [S1](S1_gulf-of-tonkin-script.md) bản 0.4 (mã VA-nn là chỗ giữ trong cột "Hình và chữ trên hình") |
 | Next step | VA-03 còn cần mở trang Cục Lưu trữ Quốc gia hoặc dùng thẻ chữ |
@@ -18,11 +18,11 @@
 ## 1. Mục có hình thật hoặc ảnh chụp tài liệu (cần owner kiểm quyền)
 | Mã | Dùng ở | Nội dung | Tìm ở đâu | Việc owner làm | Kết quả |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| VA-01 | SC-2 (lúc nhắc radar tìm kiếm trên không của Maddox, chú thích "USS Maddox, March 1964") | Ảnh tàu Maddox (minh họa, không thay cho cảnh trận) | **Ứng viên: NH 97908**, Maddox ngoài khơi Oahu ngày 21/3/1964, chụp bởi PH2 Antoine, tàu mới lắp radar SPS-40; chú thích ghi "Official U.S. Navy photograph" ([SRC-392](../../Evidence/SRC-392.txt)). [Trang ảnh](https://www.history.navy.mil/content/history/nhhc/research/histories/ship-histories/danfs/m/maddox-iii.html) | Xem ảnh; nói "duyệt" hoặc "không dùng". Quy tắc của NHHC: ảnh chính phủ chính thức thuộc phạm vi công cộng, được cắt và đổi cỡ, không sửa nội dung, đề nghị ghi nguồn ([SRC-391](../../Evidence/SRC-391.txt)) | **Duyệt** 2026-11-14 (owner: "Duyệt cả hai"). Điều kiện đọc được: ảnh chính phủ chính thức, phạm vi công cộng, không sửa nội dung, ghi nguồn NHHC ([SRC-391](../../Evidence/SRC-391.txt)). File đã lưu ở `Review-Images/` (2026-11-14) |
-| VA-02 | SC-2 (lúc nói "A fight happens") | Ảnh chụp từ USS Maddox ngày 2/8/1964 (một tàu phóng lôi lao qua, có vẻ có khói đạn của Maddox phía sau) | **Ứng viên: USN 711524**, cùng trang NHHC, chú thích "Official U.S. Navy photograph" ([SRC-392](../../Evidence/SRC-392.txt)); khớp với điện CINCPACFLT ghi có ảnh chụp từ Maddox ngày 2/8 ([SRC-380](../../Evidence/SRC-380.txt)) | Như VA-01. Lưu ý: chú thích ghi "có vẻ" (appears) là khói đạn; trong video chỉ nói "ảnh chụp từ Maddox ngày 2/8", không nói thêm điều chú thích không chắc | **Duyệt** 2026-11-14 (owner: "Duyệt cả hai"). Điều kiện đọc được: ảnh chính phủ chính thức, phạm vi công cộng, không sửa nội dung, ghi nguồn NHHC ([SRC-391](../../Evidence/SRC-391.txt)). File đã lưu ở `Review-Images/` (2026-11-14) |
+| VA-01 | SC-2 (lúc nhắc radar tìm kiếm trên không của Maddox, chú thích "USS Maddox, March 1964") | Ảnh tàu Maddox (minh họa, không thay cho cảnh trận) | **Ứng viên: NH 97908**, Maddox ngoài khơi Oahu ngày 21/3/1964, chụp bởi PH2 Antoine, tàu mới lắp radar SPS-40; chú thích ghi "Official U.S. Navy photograph" ([SRC-392](../../Evidence/SRC-392.txt)). [Trang ảnh](https://www.history.navy.mil/content/history/nhhc/research/histories/ship-histories/danfs/m/maddox-iii.html) | Xem ảnh; nói "duyệt" hoặc "không dùng". Quy tắc của NHHC: ảnh chính phủ chính thức thuộc phạm vi công cộng, được cắt và đổi cỡ, không sửa nội dung, đề nghị ghi nguồn ([SRC-391](../../Evidence/SRC-391.txt)) | **Duyệt** 2026-11-14 (owner: "Duyệt cả hai"). Điều kiện đọc được: ảnh chính phủ chính thức, phạm vi công cộng, không sửa nội dung, ghi nguồn NHHC ([SRC-391](../../Evidence/SRC-391.txt)). File đã lưu ở `images/` (2026-11-14) |
+| VA-02 | SC-2 (lúc nói "A fight happens") | Ảnh chụp từ USS Maddox ngày 2/8/1964 (một tàu phóng lôi lao qua, có vẻ có khói đạn của Maddox phía sau) | **Ứng viên: USN 711524**, cùng trang NHHC, chú thích "Official U.S. Navy photograph" ([SRC-392](../../Evidence/SRC-392.txt)); khớp với điện CINCPACFLT ghi có ảnh chụp từ Maddox ngày 2/8 ([SRC-380](../../Evidence/SRC-380.txt)) | Như VA-01. Lưu ý: chú thích ghi "có vẻ" (appears) là khói đạn; trong video chỉ nói "ảnh chụp từ Maddox ngày 2/8", không nói thêm điều chú thích không chắc | **Duyệt** 2026-11-14 (owner: "Duyệt cả hai"). Điều kiện đọc được: ảnh chính phủ chính thức, phạm vi công cộng, không sửa nội dung, ghi nguồn NHHC ([SRC-391](../../Evidence/SRC-391.txt)). File đã lưu ở `images/` (2026-11-14) |
 | VA-03 | SC-5 | Trang đầu Nghị quyết Vịnh Bắc Bộ (Public Law 88-408, Record Group 11) | [Trang Nghị quyết của Cục Lưu trữ Quốc gia](https://www.archives.gov/milestone-documents/tonkin-gulf-resolution) ([SRC-376](../../../../Evidence/SRC-376.txt)), bản ghi trên catalog.archives.gov | Mở bản ghi, đọc trường "Use Restriction(s)"; nếu "Unrestricted" ghi lại mã bản ghi (NAID) | Chưa kiểm |
 
-Hai ảnh đã duyệt được lưu ở `Review-Images/`: `VA-01_NH-97908_Maddox-1964-03-21.jpg` (409 KB, 1280x816) và `VA-02_USN-711524_from-Maddox-1964-08-02.jpg` (1,0 MB, 1280x1013), lấy từ bản trang NHHC mà owner tải về (`Evidence/Maddox III (DD‑731).html` và thư mục đi kèm, chưa đưa vào kho). Dùng khi dựng: được cắt và đổi cỡ, không sửa nội dung, ghi nguồn "Naval History and Heritage Command" ([SRC-391](../../Evidence/SRC-391.txt)).
+Hai ảnh đã duyệt được lưu ở `images/`: `VA-01_NH-97908_Maddox-1964-03-21.jpg` (409 KB, 1280x816) và `VA-02_USN-711524_from-Maddox-1964-08-02.jpg` (1,0 MB, 1280x1013), lấy từ bản trang NHHC mà owner tải về (`Evidence/Maddox III (DD‑731).html` và thư mục đi kèm, chưa đưa vào kho). Dùng khi dựng: được cắt và đổi cỡ, không sửa nội dung, ghi nguồn "Naval History and Heritage Command" ([SRC-391](../../Evidence/SRC-391.txt)).
 
 ## 2. Mục không cần quyền nếu dùng phương án mặc định
 | Mã | Dùng ở | Nội dung | Phương án mặc định | Ghi chú |
@@ -38,6 +38,18 @@ Hai ảnh đã duyệt được lưu ở `Review-Images/`: `VA-01_NH-97908_Maddo
 | VA-08 | SC-1, SC-2, SC-5 (nhân vật Việt: Hùng, Bột, Cát; cảng Sông Gianh) | Ảnh hay hình phía Việt Nam: tàu phóng lôi (tàu 333), Nguyễn Xuân Bột, Đỗ Xuân Cát, cảng Sông Gianh | Chưa tìm được ảnh nào có quyền rõ; các bài báo Việt Nam (SRC-366 đến SRC-370) là báo có bản quyền, không dùng ảnh hay chữ của báo (PB-5); tàu 333 có được trưng bày ở bảo tàng nào hay không: Unknown, cần kiểm | Chọn một: (a) tự chụp (ví dụ một bảo tàng có tàu phóng lôi, nếu có) hay quay hiện trường: ảnh do owner làm ra, không cần xin phép; (b) xin phép một cơ quan hay người giữ ảnh, ghi lại lời đồng ý; (c) dùng phương án mặc định: bản đồ vidkit và thẻ chữ ghi tên báo và năm. **Owner chọn (c)** (*"Bản đồ + thẻ chữ"*, chat, 2026-11-14): video đầu không dùng ảnh phía Việt Nam; nếu sau này có ảnh do owner chụp hay có phép thì thêm bằng một dòng "duyệt" mới |
 
 Kịch bản 0.3 kể từ ba tàu và Đỗ Xuân Cát, nên hình phía Việt Nam là chỗ yếu nhất của video; phương án (a) là cách rẻ nhất để có hình thật mà không dính bản quyền.
+
+## 2c. Hình đã dựng cho video khung ngang 1920×1080 (D-096)
+Tất cả nằm ở `images/`; bản đồ và màn hình tự vẽ, không dùng tư liệu bên thứ ba ngoài dữ liệu bờ biển và hai ảnh đã duyệt. Bảng phân cảnh: [Storyboard-0.1.jpg](Storyboard-0.1.jpg).
+| Mã | Tệp | Nội dung | Nguồn và ghi chú |
+| :--- | :--- | :--- | :--- |
+| VA-04a | `VA-04a_map-gulf-overview.jpg` | Bản đồ vịnh: Hòn Gai, Hòn Nẹ, Hòn Mê, Sông Gianh | Bờ biển Natural Earth (miền công cộng, D-022; không biên giới, không tên biển); tọa độ địa danh ở [SRC-393](../../Evidence/SRC-393.txt); Hòn Gai đặt ở trung tâm thành phố Hạ Long (xấp xỉ) |
+| VA-04b | `VA-04b_map-hon-ne-hon-me.jpg` | Gần Hòn Nẹ và Hòn Mê | như VA-04a |
+| VA-04c | `VA-04c_map-song-gianh-vinh.jpg` | Sông Gianh và Vinh | như VA-04a; Sông Gianh đặt ở cửa sông theo SRC-393 |
+| VA-05a | `VA-05a_radar-scope.jpg` | Màn hình radar vẽ, chú thích "an illustration, not a record" | Tự vẽ; không phải ảnh tư liệu |
+| VA-05b | `VA-05b_two-translations.jpg` | Hai bản dịch "sacrificed" và "comrades" | Tự vẽ; chữ viết lại theo F-12, F-29 |
+| VA-05c | `VA-05c_radio-timeline.jpg` | Dải liên lạc 2/8 dày, 4/8 trống | Tự vẽ; sơ đồ, không phải số đếm (F-13) |
+| VA-09 | `VA-09_background-plain.jpg` | Nền tối cho thẻ chữ | Tự vẽ |
 
 ## 3. Cách ghi kết quả
 Mỗi mục owner nói một trong: **duyệt** (kèm dòng điều kiện đọc được và ngày), **không dùng**, hoặc **dùng phương án mặc định**. Kết quả được ghi vào bảng 1, thêm dòng vào `Sources.md` (mã nguồn SRC-nn) rồi mới đưa mục vào kịch bản. Không dùng ảnh hay tài liệu nào cho tới khi có dòng "duyệt".
