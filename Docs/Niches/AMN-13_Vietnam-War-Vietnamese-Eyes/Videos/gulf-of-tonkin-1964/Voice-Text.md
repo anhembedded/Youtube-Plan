@@ -2,8 +2,8 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.3 (2026-11-14), trích từ [S1 bản 0.6](S1_gulf-of-tonkin-script.md); 0.2 từ S1 0.5; 0.1 từ S1 0.4 |
-| Status | Bản trích để thu giọng; **nguồn là S1**: nếu S1 đổi thì làm lại tệp này, và giọng đã thu cho cảnh đổi phải thu lại; SC-1 đến SC-3 đổi nhiều so với 0.2 (D-098); chưa qua nghe thử và rà soát (PB-19) |
+| Version | 0.4 (2026-11-14), trích từ [S1 bản 0.7](S1_gulf-of-tonkin-script.md); 0.3 từ S1 0.6; 0.2 từ S1 0.5; 0.1 từ S1 0.4 |
+| Status | Bản trích để thu giọng; **nguồn là S1**: nếu S1 đổi thì làm lại tệp này, và giọng đã thu cho cảnh đổi phải thu lại; cả sáu cảnh đã theo văn phong mới (D-098), SC-4 đến SC-6 đổi so với 0.3; chưa qua nghe thử và rà soát (PB-19) |
 | Task | [EPIC-012B](../../../../../Tasks/epics/EPIC-012_derisk-vietnam-war-vietnamese-eyes/README.md) |
 | Next step | Owner chốt kịch bản (nghe thử, rà soát), rồi thu giọng từng cảnh và đặt tên `SC-1.mp3` đến `SC-6.mp3` (kit ghép bằng `video-join-voice`) |
 
@@ -11,7 +11,7 @@
 | | |
 | :--- | :--- |
 | Nội dung | Lời dẫn tiếng Anh của sáu cảnh, không chữ nào khác: không ghi chú, không mã dữ kiện; mỗi đoạn là một nhịp, nghỉ giữa đoạn do người thu hoặc kit đặt |
-| Độ dài | 1732 chữ, khoảng 11.5 phút ở 150 chữ mỗi phút (ước tính, chưa đo giọng) |
+| Độ dài | 1749 chữ, khoảng 11.7 phút ở 150 chữ mỗi phút (ước tính, chưa đo giọng) |
 | Cách thu | Một tệp cho mỗi cảnh, thứ tự SC-1 đến SC-6; giọng chậm, trầm, trung lập, chỗ đoạn một câu thì nghỉ rõ |
 
 ## 1. Tên riêng cần đọc đúng
@@ -85,35 +85,43 @@ A Navy message that week records no damage to any American ship, apart from a si
 
 In Washington, a decision is being made. By noon the next day, it will reach the Vietnamese coast.
 
-### SC-4 — Một quyết định ở Washington (271 chữ)
+### SC-4 — Một quyết định ở Washington (272 chữ)
 
-While the American ships are at sea, listeners far away are trying to read Vietnamese radio traffic.
+One intercepted message. Two readings.
 
-A Marine intercept unit at Phu Bai flashes a warning: possible North Vietnamese naval operations against the American patrol that night. It rests on one intercepted message, which names no target. Another station translates the same message as being about refueling.
+A Marine intercept unit at Phu Bai flashes a warning: possible North Vietnamese naval operations against the American patrol that night. It rests on a single message, and the message names no target. Another station translates the same message as being about refueling.
 
 On August 2nd, Vietnamese commanders were on the radio constantly. On August 4th, according to Hanyok's study, the listeners found nothing reliable.
 
-In Washington, doubt exists too. The secretary of defense, Robert McNamara, and the Pacific commander, Admiral Sharp, talk about the possibility that there was no attack at all. They agree to wait. Then a message arrives: the North Vietnamese have "sacrificed" ships in the fight. That is the NSA translation. At another station, the same words were heard as "comrades." Sharp reads the first version, and is satisfied. McNamara is satisfied too.
+In Washington, there is doubt too. The secretary of defense, Robert McNamara, and the Pacific commander, Admiral Sharp, talk about the possibility that there was no attack at all. They agree to wait for a definite report.
+
+Then another message arrives. The North Vietnamese, it says, have "sacrificed" ships in the fight. That is the NSA translation. At another station, the same words were heard as "comrades."
+
+One word, heard two ways.
+
+Sharp reads the first version, and is satisfied. McNamara is satisfied too.
 
 The planes are ordered to go.
 
-Years later, Hanyok concludes that no attack happened that night. He writes that analysts chose the few reports that fit, and left out most of the rest. He also writes that he found no memo showing a plan, and that the idea they were pressured cannot be supported. A Vietnamese account, from VOV in 2025, calls the incident a pretext the Americans built for what came next.
+Years later, Hanyok concludes that no attack happened that night. He writes that analysts chose the few reports that fit, and left out most of the rest. He also writes that he found no memo showing a plan, and that the idea they were pressured cannot be supported. A Vietnamese account, from VOV in 2025, calls the incident a pretext that Washington built for what came next.
 
 Another NSA official, Louis Giles, replied in 2005. He did not dispute that no attack happened. He argued that NSA did not skew what it knew, and that its doubts reached the White House.
 
-None of that debate is in the planes' cockpits the next morning.
+None of that debate was in the cockpits the next morning.
 
-### SC-5 — Ngày 5/8: chiến tranh vào bờ, một thuyền viên ở Sông Gianh (289 chữ)
+### SC-5 — Ngày 5/8: chiến tranh vào bờ, một thuyền viên ở Sông Gianh (292 chữ)
 
-August 5th. Around noon, American carrier planes hit the Vietnamese coast.
+August 5th. Around noon, American carrier planes come in over the Vietnamese coast.
 
-Vietnamese accounts speak of waves of planes in three raids, along a long stretch of coast from Quảng Ninh down to Quảng Bình. The Pentagon names a shorter list: patrol boat bases, and an oil depot at Vinh. It says it destroyed or damaged most of the boats it found, and most of the depot's storage. The two accounts do not match in scale.
+Vietnamese accounts speak of waves of planes, three raids, along a long stretch of coast from Quảng Ninh down to Quảng Bình. The Pentagon names a shorter list: patrol boat bases, and an oil depot at Vinh. It says it destroyed or damaged most of the boats it found, and most of the depot's storage. The two accounts do not match in scale.
 
-At Sông Gianh, Đỗ Xuân Cát is aboard torpedo boat 326. Decades later, he tells a Vietnamese newspaper what he remembers. About ten planes came in at noon. One was hit, and ran. A rocket burst near his boat, and wounded him in the knee. The crew moved the boat to a hidden anchorage.
+At Sông Gianh, a crewman named Đỗ Xuân Cát is aboard torpedo boat 326.
 
-This is one account, from one man who was there. It is not the whole story of that day. But it gives what lists of aircraft and damage cannot: a Vietnamese crewman, describing what happened around his own boat.
+Decades later, he tells a Vietnamese newspaper what he remembers. About ten planes came in at noon. One was hit, and ran. A rocket burst near the boat and wounded him in the knee. The crew took the boat to a hidden anchorage.
 
-His account has also entered the historical record. The American historian Edwin Moïse, who wrote the standard study of these events, has corrected his own book, citing that same newspaper article. The history of these days is still being revised.
+It is one account, from one man who was there. It is not the whole story of that day. But it gives what lists of aircraft and damage cannot: a Vietnamese crewman, describing what happened around his own boat.
+
+His account has entered the historical record. The American historian Edwin Moïse, who wrote the standard study of these events, has corrected his own book, citing that same newspaper article. The history of these days is still being revised.
 
 American planes are lost that day. The Pentagon reports one pilot, Lieutenant Everett Alvarez, missing. Vietnamese accounts say many more planes were shot down, and that the first American pilot was captured. The counts do not match.
 
@@ -121,17 +129,23 @@ Two days later, Congress passes the Gulf of Tonkin Resolution. Two senators vote
 
 On what evidence had Congress voted?
 
-### SC-6 — Một tuần, hai cách nhớ (202 chữ)
+### SC-6 — Một tuần, hai cách nhớ (215 chữ)
+
+Three decades later, in Hanoi, two men meet for the first time.
+
+One is Robert McNamara, the American secretary of defense in August 1964. The other is General Võ Nguyên Giáp. McNamara asks him what really happened.
+
+On August 4th, Giáp answers, there was nothing.
+
+McNamara replies that serious misjudgments may have been made.
+
+But some of the Americans who were there never changed their minds. Captain Herrick, and other officers and sailors, insisted then, and decades later, that their ships were attacked.
 
 In Vietnam, August 2nd and 5th are remembered as the Navy's first victory. Vietnamese newspapers put the words "Gulf of Tonkin Incident" in quotation marks. It is the American name for events they describe differently.
 
-In 1995, in Hanoi, Robert McNamara, the American defense secretary in August 1964, asks General Võ Nguyên Giáp what really happened. Giáp tells him that on August 4th, there was nothing. McNamara answers that serious misjudgments may have been made.
-
-But some of the Americans who were there never changed their minds. Captain Herrick and other officers and sailors insisted, then and decades later, that their ships were attacked.
-
 For the Vietnamese sailors, that week holds a fight at sea, and airstrikes against their bases. For American officials, it becomes part of the case for widening the war. For the men aboard the American destroyers, it remains a night some of them believe they were under attack.
 
-These are not interchangeable memories. They come from different places, different experiences, and different records.
+These are not interchangeable memories. They come from different places, different experiences, different records.
 
 So what did the same week mean to the people on each side?
 

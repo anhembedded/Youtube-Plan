@@ -2,7 +2,7 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.2 (2026-11-14), làm lại theo [D-098](../../../../../Decisions/D-098_amn13-cinematic-historical-prose.md) từ [S-1 bản 0.6](../S1_gulf-of-tonkin-script.md): SC-1 đến SC-3 viết lại, SC-4 đến SC-6 tách đoạn; 0.1 làm lại từ S-1 0.5 |
+| Version | 0.3 (2026-11-14): SC-4 đến SC-6 viết lại, cả sáu cảnh theo văn phong mới (D-098) · 0.2 (2026-11-14), làm lại theo [D-098](../../../../../Decisions/D-098_amn13-cinematic-historical-prose.md) từ [S-1 bản 0.6](../S1_gulf-of-tonkin-script.md): SC-1 đến SC-3 viết lại, SC-4 đến SC-6 tách đoạn; 0.1 làm lại từ S-1 0.5 |
 | Status | Bản nháp để owner đọc to và duyệt; chưa rà soát bằng phiên riêng; chưa nghe giọng; chưa phát hành |
 | Tests | A25, A26, A28 |
 | Brief | [Pilot-Brief](../Pilot-Brief.md) (bản 0.5); PB-12 (tên và dấu tiếng Việt), PB-20 (điểm nhìn Việt Nam), PB-21 (giọng văn) |
@@ -13,7 +13,7 @@
 | :--- | :--- |
 | Là gì | Bản làm lại bằng tiếng Việt của S-1 (không dịch từng câu): cùng sáu cảnh SC-1 đến SC-6, cùng dữ kiện F-nn, cùng mã hình VA-nn |
 | Người xem | Người Việt Nam; bản tiếng Anh cho khán giả Mỹ vẫn là bản chính (D-048); kênh riêng và nền tảng của bản này do owner quyết |
-| Độ dài | 2.269 âm tiết ≈ 8 phút 24 giây ở 4,5 âm tiết mỗi giây (ước tính, chưa đo giọng); ngắn hơn bản Anh vì tiếng Việt nói nhanh hơn về âm tiết; thời lượng chốt sau khi có giọng |
+| Độ dài | 2.272 âm tiết ≈ 8 phút 24 giây ở 4,5 âm tiết mỗi giây (ước tính, chưa đo giọng); ngắn hơn bản Anh vì tiếng Việt nói nhanh hơn về âm tiết; thời lượng chốt sau khi có giọng |
 | Giọng | Owner thu hoặc chọn; chưa chọn công cụ giọng AI (việc owner quyết) |
 
 ## 1. Dữ kiện
@@ -121,15 +121,23 @@ Một bức điện của Hải quân trong tuần ấy ghi rằng không tàu M
 
 ### SC-4 — Một quyết định ở Washington
 
-Trong lúc các tàu Mỹ còn ở ngoài khơi, ở xa, những người nghe lén đang cố hiểu các tin vô tuyến của Việt Nam. Một đơn vị nghe tin của lính thủy đánh bộ Mỹ ở Phú Bài báo khẩn: có thể có hoạt động hải quân của miền Bắc chống đội tàu tuần tra Mỹ trong đêm ấy. Cảnh báo ấy dựa trên đúng một bản tin chặn được, và bản tin không nêu mục tiêu nào. Một trạm khác dịch chính bản tin ấy thành chuyện tiếp nhiên liệu.
+Một bản tin chặn được. Hai cách đọc.
+
+Một đơn vị nghe tin của lính thủy đánh bộ Mỹ ở Phú Bài báo khẩn: có thể có hoạt động hải quân của miền Bắc chống đội tàu tuần tra Mỹ trong đêm ấy. Cảnh báo dựa trên đúng một bản tin, và bản tin không nêu mục tiêu nào. Một trạm khác dịch chính bản tin ấy thành chuyện tiếp nhiên liệu.
 
 Ngày hai tháng Tám, các chỉ huy Việt Nam liên lạc vô tuyến liên tục. Còn ngày bốn tháng Tám, theo nghiên cứu của Hanyok, những người nghe không tìm thấy gì đáng tin.
 
-Ở Washington cũng có nghi ngờ. Bộ trưởng Quốc phòng Robert McNamara và Đô đốc Sharp, tư lệnh Thái Bình Dương, bàn đến khả năng chẳng có cuộc tấn công nào cả. Hai ông đồng ý chờ. Rồi một bản tin nữa tới: phía Bắc Việt Nam đã hy sinh những chiếc tàu của mình trong trận đánh. Đó là bản dịch của NSA. Ở một trạm khác, chính những chữ ấy lại được nghe là đồng chí. Đô đốc Sharp đọc bản dịch đầu và hài lòng. McNamara cũng hài lòng.
+Ở Washington cũng có nghi ngờ. Bộ trưởng Quốc phòng Robert McNamara và Đô đốc Sharp, tư lệnh Thái Bình Dương, bàn đến khả năng chẳng có cuộc tấn công nào cả. Hai ông đồng ý chờ một báo cáo chắc chắn.
+
+Rồi một bản tin nữa tới. Phía Bắc Việt Nam, bản tin nói, đã hy sinh những chiếc tàu của mình trong trận đánh. Đó là bản dịch của NSA. Ở một trạm khác, chính những chữ ấy lại được nghe là đồng chí.
+
+Một chữ, hai cách nghe.
+
+Đô đốc Sharp đọc bản dịch đầu và hài lòng. McNamara cũng hài lòng.
 
 Lệnh xuất kích được ban ra.
 
-Nhiều năm sau, Hanyok kết luận rằng đêm ấy không có cuộc tấn công nào. Ông viết rằng các nhà phân tích chọn vài bản tin ăn khớp và bỏ phần lớn còn lại. Ông cũng viết rằng ông không tìm thấy bản ghi nhớ nào cho thấy một kế hoạch, và ý cho rằng họ bị chính quyền gây áp lực thì không thể chứng minh. Một bài của VOV năm hai nghìn không trăm hai mươi lăm gọi vụ việc là cái cớ mà phía Mỹ dựng lên cho những gì diễn ra sau đó.
+Nhiều năm sau, Hanyok kết luận rằng đêm ấy không có cuộc tấn công nào. Ông viết rằng các nhà phân tích chọn vài bản tin ăn khớp và bỏ phần lớn còn lại. Ông cũng viết rằng ông không tìm thấy bản ghi nhớ nào cho thấy một kế hoạch, và ý cho rằng họ bị chính quyền gây áp lực thì không thể chứng minh. Một bài của VOV năm hai nghìn không trăm hai mươi lăm gọi vụ việc là cái cớ mà Washington dựng lên cho những gì diễn ra sau đó.
 
 Một quan chức khác của NSA, Louis Giles, đã đáp lại vào năm hai nghìn không trăm linh năm. Ông không phản bác rằng đêm ấy không có tấn công. Ông lập luận rằng NSA không bóp méo những gì mình biết, và những nghi ngờ của họ đã đến được Nhà Trắng.
 
@@ -137,15 +145,17 @@ Cuộc tranh luận ấy không có mặt trong buồng lái của các phi côn
 
 ### SC-5 — Ngày 5/8: chiến tranh vào bờ, một thuyền viên ở Sông Gianh
 
-Ngày năm tháng Tám. Quanh giờ trưa, máy bay từ các tàu sân bay Mỹ đánh vào bờ biển Việt Nam.
+Ngày năm tháng Tám. Quanh giờ trưa, máy bay từ các tàu sân bay Mỹ ập vào bờ biển Việt Nam.
 
 Theo phía Việt Nam, máy bay tràn tới thành ba đợt, dọc một dải bờ biển dài từ Quảng Ninh tới Quảng Bình. Bộ Quốc phòng Mỹ nêu một danh sách ngắn hơn: các căn cứ tàu tuần tiễu và một kho dầu ở Vinh. Họ nói đã phá hủy hoặc làm hư hại phần lớn số tàu họ thấy, và phần lớn kho chứa của kho dầu. Quy mô hai phía nói không khớp nhau.
 
-Ở Sông Gianh, thuyền viên Đỗ Xuân Cát đang ở trên tàu phóng lôi ba hai sáu. Nhiều thập kỷ sau, ông kể với một tờ báo Việt Nam những gì ông nhớ. Khoảng mười chiếc máy bay lao tới lúc trưa. Một chiếc bị trúng đạn và bỏ chạy. Một quả rốc-két nổ gần tàu, làm ông bị thương ở đầu gối. Thủy thủ đoàn đưa con tàu vào một chỗ neo kín.
+Ở Sông Gianh, thuyền viên Đỗ Xuân Cát đang ở trên tàu phóng lôi ba hai sáu.
 
-Đây là một lời kể, của một người có mặt tại chỗ. Nó không phải toàn bộ câu chuyện của ngày hôm đó. Nhưng nó cho ta điều mà những bản kê máy bay và thiệt hại không cho được: một thuyền viên Việt Nam kể lại những gì xảy ra quanh con tàu của chính mình.
+Nhiều thập kỷ sau, ông kể với một tờ báo Việt Nam những gì ông nhớ. Khoảng mười chiếc máy bay lao tới lúc trưa. Một chiếc trúng đạn và bỏ chạy. Một quả rốc-két nổ gần tàu, làm ông bị thương ở đầu gối. Thủy thủ đoàn đưa con tàu vào một chỗ neo kín.
 
-Lời kể ấy cũng đã đi vào hồ sơ lịch sử. Nhà sử học Mỹ Edwin Moïse, tác giả công trình được coi là chuẩn mực về những ngày này, đã sửa lại chính cuốn sách của mình, dựa vào chính bài báo ấy. Lịch sử của những ngày này vẫn đang được viết lại.
+Đó là một lời kể, của một người có mặt tại chỗ. Nó không phải toàn bộ câu chuyện của ngày hôm ấy. Nhưng nó cho ta điều mà những bản kê máy bay và thiệt hại không cho được: một thuyền viên Việt Nam kể lại những gì xảy ra quanh con tàu của chính mình.
+
+Lời kể ấy đã đi vào hồ sơ lịch sử. Nhà sử học Mỹ Edwin Moïse, tác giả công trình được coi là chuẩn mực về những ngày này, đã sửa lại chính cuốn sách của mình, dựa vào chính bài báo ấy. Lịch sử của những ngày này vẫn đang được viết lại.
 
 Máy bay Mỹ cũng bị mất trong ngày hôm ấy. Bộ Quốc phòng Mỹ báo trung úy Everett Alvarez mất tích. Phía Việt Nam nói nhiều máy bay hơn đã bị bắn rơi, và phi công Mỹ đầu tiên đã bị bắt. Số liệu của hai phía không khớp nhau.
 
@@ -155,11 +165,17 @@ Quốc hội đã bỏ phiếu dựa trên những bằng chứng nào?
 
 ### SC-6 — Một tuần, hai cách nhớ
 
-Ở Việt Nam, ngày hai và ngày năm tháng Tám được nhớ là chiến thắng trận đầu của Hải quân. Báo chí Việt Nam đặt cụm từ sự kiện Vịnh Bắc Bộ trong ngoặc kép. Đó là tên gọi của phía Mỹ, cho những sự việc mà phía Việt Nam kể khác đi.
+Ba thập kỷ sau, ở Hà Nội, hai người đàn ông gặp nhau lần đầu.
 
-Năm một chín chín lăm, tại Hà Nội, ông Robert McNamara, Bộ trưởng Quốc phòng Mỹ hồi tháng Tám năm sáu mươi bốn, hỏi đại tướng Võ Nguyên Giáp rốt cuộc chuyện gì đã xảy ra. Đại tướng đáp rằng ngày bốn tháng Tám, chẳng có gì cả. McNamara trả lời rằng có thể đã có những đánh giá sai lầm nghiêm trọng.
+Một người là Robert McNamara, Bộ trưởng Quốc phòng Mỹ hồi tháng Tám năm sáu mươi bốn. Người kia là đại tướng Võ Nguyên Giáp. McNamara hỏi ông rốt cuộc chuyện gì đã xảy ra.
+
+Đại tướng đáp: ngày bốn tháng Tám, chẳng có gì cả.
+
+McNamara trả lời rằng có thể đã có những đánh giá sai lầm nghiêm trọng.
 
 Nhưng một số người Mỹ có mặt hôm ấy không bao giờ đổi ý. Đại tá hải quân Herrick, cùng các sĩ quan và thủy thủ khác, từng khẳng định, và nhiều thập kỷ sau vẫn khẳng định, rằng tàu của họ đã bị tấn công.
+
+Ở Việt Nam, ngày hai và ngày năm tháng Tám được nhớ là chiến thắng trận đầu của Hải quân. Báo chí Việt Nam đặt cụm từ sự kiện Vịnh Bắc Bộ trong ngoặc kép. Đó là tên gọi của phía Mỹ, cho những sự việc mà phía Việt Nam kể khác đi.
 
 Với những thủy thủ Việt Nam, tuần lễ ấy là một trận đánh trên biển, và những đợt không kích vào căn cứ của họ. Với giới chức Mỹ, nó trở thành một phần lý do để mở rộng chiến tranh. Với những người trên các khu trục hạm Mỹ, nó là một đêm mà một số người vẫn tin rằng mình đã bị tấn công.
 
@@ -176,7 +192,7 @@ Thẻ nguồn: "Đại tá Nguyễn Xuân Bột, hồi tưởng năm 2024" (Báo
 Giữ nguyên mã VA-nn và bảng gán hình của [S-1](../S1_gulf-of-tonkin-script.md) và [Storyboard-0.2.jpg](../Storyboard-0.2.jpg); nguồn và quyền ở [Image-Rights-List.md](../Image-Rights-List.md) (ảnh Việt có bản quyền, [D-097](../../../../../Decisions/D-097_amn13-vietnamese-images-risk-accepted.md)).
 
 ## 9. Kết quả máy kiểm
-`check_vi.py` (2026-11-14): VI-1 (chuẩn NFC), VI-2 (một kiểu dấu thanh) và VI-4 (bảng tên, 20 hàng) đạt và có nghĩa. VI-3 báo FLAG "0 cảnh ở mục 2" vì công cụ đọc bảng cảnh theo mẫu AMN-8, còn tệp này để lời đọc ở mục 4 theo dạng S-1 của ngách AMN-13; vì không đọc được cảnh nào nên VI-5 đến VI-9 (chữ thừa, chữ số, dấu nháy, số âm tiết mỗi cảnh) báo "đạt" nhưng **chưa kiểm được gì**. Tự kiểm bằng tay: lời đọc ở mục 4 không có chữ số và không có dấu nháy thẳng; tên nước ngoài đều có trong bảng 3a. Số âm tiết mỗi cảnh (319, 535, 330, 392, 395, 298) đều vượt mức 70 của VI-8, mức này viết cho Shorts của AMN-8 và không áp cho video dài. Chưa chạy `check_narration.py` cho tiếng Việt trên dạng này; sửa công cụ hay đổi dạng tệp khi có kịch bản dạng bảng cho bộ dựng.
+`check_vi.py` (2026-11-14): VI-1 (chuẩn NFC), VI-2 (một kiểu dấu thanh) và VI-4 (bảng tên, 20 hàng) đạt và có nghĩa. VI-3 báo FLAG "0 cảnh ở mục 2" vì công cụ đọc bảng cảnh theo mẫu AMN-8, còn tệp này để lời đọc ở mục 4 theo dạng S-1 của ngách AMN-13; vì không đọc được cảnh nào nên VI-5 đến VI-9 (chữ thừa, chữ số, dấu nháy, số âm tiết mỗi cảnh) báo "đạt" nhưng **chưa kiểm được gì**. Tự kiểm bằng tay: lời đọc ở mục 4 không có chữ số và không có dấu nháy thẳng; tên nước ngoài đều có trong bảng 3a. Số âm tiết mỗi cảnh (319, 535, 330, 384, 393, 311) đều vượt mức 70 của VI-8, mức này viết cho Shorts của AMN-8 và không áp cho video dài. Chưa chạy `check_narration.py` cho tiếng Việt trên dạng này; sửa công cụ hay đổi dạng tệp khi có kịch bản dạng bảng cho bộ dựng.
 
 ## 10. Rà soát
 | Vòng | Ống kính | Phiên | Bản | Kết quả |

@@ -2,7 +2,7 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.6 (2026-11-14: SC-1 đến SC-3 viết lại theo D-098, văn kể lịch sử có chất văn học; SC-4 đến SC-6 chỉ tách đoạn) · 0.5 (2026-11-14: SC-1 và SC-2 viết lại theo lời hồi tưởng của Đại tá Bột, SRC-395) · 0.4 (2026-11-14: viết lại theo PB-20 và D-095: kể từ chỗ người Việt đứng; cảnh phía Mỹ rút gọn và nối về Việt Nam) · 0.3 (2026-11-14: cấu trúc owner đưa) · 0.2 · 0.1 (2026-11-14) |
+| Version | 0.7 (2026-11-14: SC-4 đến SC-6 viết lại theo D-098, cả sáu cảnh đã theo văn phong mới) · 0.6 (2026-11-14: SC-1 đến SC-3 viết lại theo D-098; SC-4 đến SC-6 chỉ tách đoạn) · 0.5 (2026-11-14: SC-1 và SC-2 viết lại theo lời hồi tưởng của Đại tá Bột, SRC-395) · 0.4 (2026-11-14: viết lại theo PB-20 và D-095: kể từ chỗ người Việt đứng; cảnh phía Mỹ rút gọn và nối về Việt Nam) · 0.3 (2026-11-14: cấu trúc owner đưa) · 0.2 · 0.1 (2026-11-14) |
 | Status | Bản nháp để nghe thử; chưa gửi duyệt; chưa phát hành |
 | Tests | A25, A26, A27, A28 |
 | Brief | [Pilot-Brief](Pilot-Brief.md) (bản 0.5, D-094, D-095, D-098) |
@@ -14,8 +14,8 @@
 | Logline | Sáng 2/8/1964 ba tàu phóng lôi Việt Nam rời Vạn Hoa; ba ngày sau một thuyền viên ở Sông Gianh bị thương trong cuộc không kích; ở giữa là một đêm 4/8 mà hồ sơ Mỹ cũng không chắc có xảy ra |
 | Story form | Sáu cảnh: ba tàu rời Vạn Hoa và một thuyền viên ở Sông Gianh (SC-1), trận chiều 2/8 từ phía ba tàu (SC-2), đêm 4/8 ngoài khơi (SC-3), một quyết định ở Washington (SC-4), ngày 5/8 ở bờ biển (SC-5), hai cách nhớ (SC-6); không bảng số liệu trong lời dẫn (D-094) |
 | Sources | SRC-366 đến SRC-392; bảng dữ kiện [Facts.md](Facts.md) |
-| Length | 1735 chữ ≈ 11:34 lời dẫn ở 150 chữ mỗi phút (ước tính, chưa đo giọng); trong mục tiêu 10 đến 13 phút của brief |
-| Điểm nhìn (PB-20) | Hai cảnh phía Mỹ (SC-3, SC-4) chiếm 530 chữ, 31% lời dẫn (giá trị thử: không quá một phần ba); cảnh mở, cảnh trận 2/8 (kể theo ông Bột), cảnh ngày 5/8 và cảnh kết đều ở phía Việt; Nguyễn Xuân Bột ở SC-1 và SC-2, Đỗ Xuân Cát ở SC-1 và SC-5 |
+| Length | 1749 chữ ≈ 11:39 lời dẫn ở 150 chữ mỗi phút (ước tính, chưa đo giọng); trong mục tiêu 10 đến 13 phút của brief |
+| Điểm nhìn (PB-20) | Hai cảnh phía Mỹ (SC-3, SC-4) chiếm 531 chữ, 30% lời dẫn (giá trị thử: không quá một phần ba); cảnh mở, cảnh trận 2/8 (kể theo ông Bột), cảnh ngày 5/8 và cảnh kết đều ở phía Việt; Nguyễn Xuân Bột ở SC-1 và SC-2, Đỗ Xuân Cát ở SC-1 và SC-5 |
 | Brief status | PB-16 đến PB-20 chờ nghe thử |
 
 ## 1. Quy tắc đã dùng khi viết
@@ -23,7 +23,7 @@ Chỉ dùng dữ kiện ở trạng thái Đủ hoặc Lệch của Facts.md; ch
 
 ## 2. Kịch bản (lời dẫn tiếng Anh)
 
-### SC-1 — Mở: ba tàu chạy suốt đêm, và một thuyền viên ở Sông Gianh (0:00–1:47, 269 chữ)
+### SC-1 — Mở: ba tàu chạy suốt đêm, và một thuyền viên ở Sông Gianh (0:00–1:46, 266 chữ)
 
 **Lời dẫn:**
 
@@ -51,7 +51,7 @@ Chỉ dùng dữ kiện ở trạng thái Đủ hoặc Lệch của Facts.md; ch
 
 **Ghi chú:** Phần ba tàu và ông Bột là lời kể phía Việt (SRC-394, SRC-395), gán một lần ở đầu cảnh; không nêu ngày giờ khởi hành hay giờ tới Hòn Nẹ (F-03, F-37 lệch giữa các nguồn: "chạy suốt đêm" theo ông Bột và VnExpress); không dùng số tuổi, số liên, số hải lý (ngân sách số PB-17); "an egg thrown at a rock" là cách nói của bài VTV (SRC-394), gán cho "the Vietnamese accounts"; Cát chỉ nêu theo F-20; số liệu: ba tàu, hai ngư lôi mỗi tàu (đã bỏ "hơn ba trăm quả đạn" khỏi SC-1, còn ở SC-3).
 
-### SC-2 — Ngày 2/8: trận chiều, theo lời người chỉ huy (1:47–4:45, 445 chữ)
+### SC-2 — Ngày 2/8: trận chiều, theo lời người chỉ huy (1:46–4:44, 445 chữ)
 
 **Lời dẫn:**
 
@@ -87,7 +87,7 @@ Chỉ dùng dữ kiện ở trạng thái Đủ hoặc Lệch của Facts.md; ch
 
 **Ghi chú:** Phần đầu là lời kể của ông Bột (SRC-395), không phải hồ sơ: các câu "he says", "he remembers" giữ nguyên để không biến thành sự thật; thứ tự phóng lôi 339, 336, 333 trùng bài Nhân Dân 2004 và lời ông Bột; lệch với hồ sơ Mỹ nêu cả hai (Maddox bắn cảnh cáo hay bắn pháo lớn trước; máy bay tới lúc tàu đang áp sát hay lúc rút; ngư lôi có trúng không; Maddox một lỗ đạn súng máy, F-04); không viết "trúng" như sự thật; không dùng tên thuyền trưởng tàu 336 (F-06 còn lệch một nguồn); ông Bột nói năm máy bay, lời dẫn viết "several" để giữ ngân sách số; số trong lời dẫn của cả video: ba tàu, hai ngư lôi mỗi tàu, hai người chết trên tàu 339, hơn ba trăm quả đạn, khoảng mười máy bay (Cát), hai Thượng nghị sĩ: sáu số, hơn giá trị thử năm của PB-17 một số: owner quyết khi nghe thử (có thể bỏ "two men" hay "two torpedoes"); số liệu: hai ngư lôi, hai người chết.
 
-### SC-3 — Đêm 4/8: ngoài khơi, một đêm không chắc chắn (4:45–6:29, 259 chữ)
+### SC-3 — Đêm 4/8: ngoài khơi, một đêm không chắc chắn (4:44–6:28, 259 chữ)
 
 **Lời dẫn:**
 
@@ -113,25 +113,31 @@ Chỉ dùng dữ kiện ở trạng thái Đủ hoặc Lệch của Facts.md; ch
 
 **Ghi chú:** Không đặt đồng hồ chính xác (F-03, F-10); không đọc số ngư lôi (rút gọn so với bản 0.3, giữ ngân sách PB-17); lời khai Turner Joy nêu theo ý chung (SRC-380), không gán nghề; "far out" không đọc số (F-24); Herrick là chỉ huy nhóm đặc nhiệm ở trên Maddox, không phải thuyền trưởng tàu; câu mở và câu cuối nối cảnh về bờ biển Việt Nam (PB-20); số liệu: hơn ba trăm quả đạn.
 
-### SC-4 — Một quyết định ở Washington (6:29–8:17, 271 chữ)
+### SC-4 — Một quyết định ở Washington (6:28–8:16, 272 chữ)
 
 **Lời dẫn:**
 
-> While the American ships are at sea, listeners far away are trying to read Vietnamese radio traffic.
+> One intercepted message. Two readings.
 >
-> A Marine intercept unit at Phu Bai flashes a warning: possible North Vietnamese naval operations against the American patrol that night. It rests on one intercepted message, which names no target. Another station translates the same message as being about refueling.
+> A Marine intercept unit at Phu Bai flashes a warning: possible North Vietnamese naval operations against the American patrol that night. It rests on a single message, and the message names no target. Another station translates the same message as being about refueling.
 >
 > On August 2nd, Vietnamese commanders were on the radio constantly. On August 4th, according to Hanyok's study, the listeners found nothing reliable.
 >
-> In Washington, doubt exists too. The secretary of defense, Robert McNamara, and the Pacific commander, Admiral Sharp, talk about the possibility that there was no attack at all. They agree to wait. Then a message arrives: the North Vietnamese have "sacrificed" ships in the fight. That is the NSA translation. At another station, the same words were heard as "comrades." Sharp reads the first version, and is satisfied. McNamara is satisfied too.
+> In Washington, there is doubt too. The secretary of defense, Robert McNamara, and the Pacific commander, Admiral Sharp, talk about the possibility that there was no attack at all. They agree to wait for a definite report.
+>
+> Then another message arrives. The North Vietnamese, it says, have "sacrificed" ships in the fight. That is the NSA translation. At another station, the same words were heard as "comrades."
+>
+> One word, heard two ways.
+>
+> Sharp reads the first version, and is satisfied. McNamara is satisfied too.
 >
 > The planes are ordered to go.
 >
-> Years later, Hanyok concludes that no attack happened that night. He writes that analysts chose the few reports that fit, and left out most of the rest. He also writes that he found no memo showing a plan, and that the idea they were pressured cannot be supported. A Vietnamese account, from VOV in 2025, calls the incident a pretext the Americans built for what came next.
+> Years later, Hanyok concludes that no attack happened that night. He writes that analysts chose the few reports that fit, and left out most of the rest. He also writes that he found no memo showing a plan, and that the idea they were pressured cannot be supported. A Vietnamese account, from VOV in 2025, calls the incident a pretext that Washington built for what came next.
 >
 > Another NSA official, Louis Giles, replied in 2005. He did not dispute that no attack happened. He argued that NSA did not skew what it knew, and that its doubts reached the White House.
 >
-> None of that debate is in the planes' cockpits the next morning.
+> None of that debate was in the cockpits the next morning.
 
 **Hình và chữ trên hình:** Màn hình hai bản dịch (VA-05; vẽ bằng vidkit, chữ tự viết lại, không dùng ảnh tài liệu thật); hai dải thời gian: liên lạc vô tuyến ngày 2/8 dày, đêm 4/8 trống; thẻ "NSA study" và thẻ "Vietnamese account (VOV, 2025)" (VA-06, VA-07); thư Johnson gửi Khrushchev không còn trong bản này (xem ghi chú)
 
@@ -139,19 +145,21 @@ Chỉ dùng dữ kiện ở trạng thái Đủ hoặc Lệch của Facts.md; ch
 
 **Ghi chú:** Không đọc cụm từ tiếng Việt cho tới khi owner kiểm cách viết (bản gốc ghi "hanh quan"); câu về Giles theo F-25; giữ vế Hanyok không thấy bằng chứng bị ép và không có bản kế hoạch (F-14) cạnh lời VOV để hai phía cân; thư Johnson gửi Khrushchev (F-30) rút khỏi lời dẫn để cảnh phía Mỹ không quá một phần ba (PB-20), vẫn ở bảng dữ kiện và phần mô tả; câu cuối nối về Việt Nam, chuyển sang SC-5; số liệu: không có.
 
-### SC-5 — Ngày 5/8: chiến tranh vào bờ, một thuyền viên ở Sông Gianh (8:17–10:13, 289 chữ)
+### SC-5 — Ngày 5/8: chiến tranh vào bờ, một thuyền viên ở Sông Gianh (8:16–10:13, 292 chữ)
 
 **Lời dẫn:**
 
-> August 5th. Around noon, American carrier planes hit the Vietnamese coast.
+> August 5th. Around noon, American carrier planes come in over the Vietnamese coast.
 >
-> Vietnamese accounts speak of waves of planes in three raids, along a long stretch of coast from Quảng Ninh down to Quảng Bình. The Pentagon names a shorter list: patrol boat bases, and an oil depot at Vinh. It says it destroyed or damaged most of the boats it found, and most of the depot's storage. The two accounts do not match in scale.
+> Vietnamese accounts speak of waves of planes, three raids, along a long stretch of coast from Quảng Ninh down to Quảng Bình. The Pentagon names a shorter list: patrol boat bases, and an oil depot at Vinh. It says it destroyed or damaged most of the boats it found, and most of the depot's storage. The two accounts do not match in scale.
 >
-> At Sông Gianh, Đỗ Xuân Cát is aboard torpedo boat 326. Decades later, he tells a Vietnamese newspaper what he remembers. About ten planes came in at noon. One was hit, and ran. A rocket burst near his boat, and wounded him in the knee. The crew moved the boat to a hidden anchorage.
+> At Sông Gianh, a crewman named Đỗ Xuân Cát is aboard torpedo boat 326.
 >
-> This is one account, from one man who was there. It is not the whole story of that day. But it gives what lists of aircraft and damage cannot: a Vietnamese crewman, describing what happened around his own boat.
+> Decades later, he tells a Vietnamese newspaper what he remembers. About ten planes came in at noon. One was hit, and ran. A rocket burst near the boat and wounded him in the knee. The crew took the boat to a hidden anchorage.
 >
-> His account has also entered the historical record. The American historian Edwin Moïse, who wrote the standard study of these events, has corrected his own book, citing that same newspaper article. The history of these days is still being revised.
+> It is one account, from one man who was there. It is not the whole story of that day. But it gives what lists of aircraft and damage cannot: a Vietnamese crewman, describing what happened around his own boat.
+>
+> His account has entered the historical record. The American historian Edwin Moïse, who wrote the standard study of these events, has corrected his own book, citing that same newspaper article. The history of these days is still being revised.
 >
 > American planes are lost that day. The Pentagon reports one pilot, Lieutenant Everett Alvarez, missing. Vietnamese accounts say many more planes were shot down, and that the first American pilot was captured. The counts do not match.
 >
@@ -165,19 +173,25 @@ Chỉ dùng dữ kiện ở trạng thái Đủ hoặc Lệch của Facts.md; ch
 
 **Ghi chú:** Quy mô không kích và máy bay mất nêu bằng lời, không đọc số (F-18 là ước tính của Mỹ, F-19 là lời Việt, lệch nhau); câu về Cát gán nguồn một lần (báo Quảng Ninh 2026), không thêm điều ông không nói (không "báo động", không "trực vô tuyến"); số phiếu hai viện không đọc (F-22); số liệu: khoảng mười máy bay (lời Cát), hai Thượng nghị sĩ.
 
-### SC-6 — Một tuần, hai cách nhớ (10:13–11:34, 202 chữ)
+### SC-6 — Một tuần, hai cách nhớ (10:13–11:39, 215 chữ)
 
 **Lời dẫn:**
 
+> Three decades later, in Hanoi, two men meet for the first time.
+>
+> One is Robert McNamara, the American secretary of defense in August 1964. The other is General Võ Nguyên Giáp. McNamara asks him what really happened.
+>
+> On August 4th, Giáp answers, there was nothing.
+>
+> McNamara replies that serious misjudgments may have been made.
+>
+> But some of the Americans who were there never changed their minds. Captain Herrick, and other officers and sailors, insisted then, and decades later, that their ships were attacked.
+>
 > In Vietnam, August 2nd and 5th are remembered as the Navy's first victory. Vietnamese newspapers put the words "Gulf of Tonkin Incident" in quotation marks. It is the American name for events they describe differently.
->
-> In 1995, in Hanoi, Robert McNamara, the American defense secretary in August 1964, asks General Võ Nguyên Giáp what really happened. Giáp tells him that on August 4th, there was nothing. McNamara answers that serious misjudgments may have been made.
->
-> But some of the Americans who were there never changed their minds. Captain Herrick and other officers and sailors insisted, then and decades later, that their ships were attacked.
 >
 > For the Vietnamese sailors, that week holds a fight at sea, and airstrikes against their bases. For American officials, it becomes part of the case for widening the war. For the men aboard the American destroyers, it remains a night some of them believe they were under attack.
 >
-> These are not interchangeable memories. They come from different places, different experiences, and different records.
+> These are not interchangeable memories. They come from different places, different experiences, different records.
 >
 > So what did the same week mean to the people on each side?
 >
@@ -199,7 +213,7 @@ Mỗi Shorts mở bằng một cảnh, có hook riêng, chỉ dùng dữ kiện 
 **Short C — "Same fight, different count" (hai nguồn lệch nhau):** "How many Vietnamese sailors died on August 2nd, 1964? The official press gives one answer. A veteran remembering it decades later gives another. An American study gives a third. Nobody lied about the fight. They counted differently, and remembered differently. This is why we put the source on the screen. [F-05, F-08]"
 
 ## 4. Điều tôi muốn owner biết
-**Bản này đạt PB-20 ở mức nào.** Cảnh phía Mỹ (SC-3, SC-4) còn 530 chữ, 31% (bản 0.3: 699 chữ, 44%). Cảnh mở, trận 2/8 (kể theo lời ông Bột), ngày 5/8 và kết ở phía Việt; Bột ở SC-1 và SC-2, Cát ở SC-1 và SC-5 (bản 0.3 chỉ đặt Cát ở SC-5). Mức 3 (người xem trải nghiệm từ vị trí người Việt) chỉ đạt ở những chỗ nguồn cho phép: nguồn Việt chỉ có vài câu về Bột, về tàu 339 và 336, và lời kể của Hùng và Cát; **không có** suy nghĩ, lời nói hay cảm xúc của họ, nên mình không viết. Phần "mắt Việt Nam" sâu hơn cần lời kể trực tiếp thêm (owner phỏng vấn một cựu chiến binh Hải quân, hoặc hồi ký của người trên tàu 333).
+**Bản này đạt PB-20 ở mức nào.** Cảnh phía Mỹ (SC-3, SC-4) còn 531 chữ, 30% (bản 0.3: 699 chữ, 44%). Cảnh mở, trận 2/8 (kể theo lời ông Bột), ngày 5/8 và kết ở phía Việt; Bột ở SC-1 và SC-2, Cát ở SC-1 và SC-5 (bản 0.3 chỉ đặt Cát ở SC-5). Mức 3 (người xem trải nghiệm từ vị trí người Việt) chỉ đạt ở những chỗ nguồn cho phép: nguồn Việt chỉ có vài câu về Bột, về tàu 339 và 336, và lời kể của Hùng và Cát; **không có** suy nghĩ, lời nói hay cảm xúc của họ, nên mình không viết. Phần "mắt Việt Nam" sâu hơn cần lời kể trực tiếp thêm (owner phỏng vấn một cựu chiến binh Hải quân, hoặc hồi ký của người trên tàu 333).
 
 **Điều đã đổi so với bản 0.3.** Thêm Hùng (lệnh sẵn sàng lúc rạng sáng) và Cát ở SC-1; thêm điều phía Việt kể về ngày 2/8 (thứ tự phóng lôi, máy bay bắn vào đội hình, thuyền trưởng tàu 336 hy sinh) và ngày 5/8 (ba đợt, từ Quảng Ninh tới Quảng Bình, một máy bay trúng đạn bỏ chạy, phi công đầu tiên bị bắt); rút SC-3 và SC-4; bỏ thư Johnson gửi Khrushchev và số ngư lôi khỏi lời dẫn; thêm một câu của VOV 2025 (cớ cho các đợt không kích) cạnh vế Hanyok không thấy bằng chứng bị ép; gán nguồn một lần mỗi cảnh.
 
