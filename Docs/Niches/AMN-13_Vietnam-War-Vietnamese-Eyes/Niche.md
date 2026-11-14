@@ -9,6 +9,7 @@
 ## At a glance
 | | |
 | :--- | :--- |
+| Quy tắc kể | **Kể chuyện bằng cảnh và người; tuyệt đối không phải đọc lịch sử có số liệu** ([D-094](../../Decisions/D-094_amn13-story-not-data-lecture.md)); nguồn và số liệu ở phía sau |
 | Ngách | Video dọc ngắn về chiến tranh Việt Nam, kể bằng tiếng Anh cho khán giả Mỹ, lấy nguồn và cách nhìn của phía Việt Nam, bằng ảnh và phim miền công cộng của chính phủ Mỹ và nguồn tiếng Việt đã kiểm quyền |
 | Điểm mạnh theo Discover | Chủ đề lớn, lâu bền; có bằng chứng người xem muốn góc nhìn người Việt (một video 6,16 triệu lượt, SRC-346); ảnh chính phủ Mỹ dùng được (SRC-104) và dự án đã làm một video như vậy (Đức Phổ); owner đọc được nguồn Việt |
 | Rủi ro lớn nhất | Quảng cáo bị hạn chế nếu có cảnh đồ họa (SRC-345); đông kênh lớn; nhạy cảm chính trị và độ chính xác; ngưỡng kiếm tiền 2027 (Q-024) |

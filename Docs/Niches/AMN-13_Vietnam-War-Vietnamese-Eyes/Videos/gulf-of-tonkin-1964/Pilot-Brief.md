@@ -2,7 +2,7 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.1 (2026-11-13; làm rõ PB-5 2026-11-14) |
+| Version | 0.2 (2026-11-14: theo D-094 thêm PB-16 đến PB-19, đổi PB-13) · 0.1 (2026-11-13; làm rõ PB-5 2026-11-14) |
 | Status | **Owner duyệt bản yêu cầu** (*"duyệt bản yêu cầu, chốt các dòng Chờ sau"*, chat, 2026-11-13); các dòng "Chờ" của Facts.md được chốt sau, trước khi viết kịch bản |
 | Task | [EPIC-012B](../../../../../Tasks/epics/EPIC-012_derisk-vietnam-war-vietnamese-eyes/README.md) |
 | Subject | Các sự kiện 2, 4 và 5/8/1964 ở Vịnh Bắc Bộ nhìn từ hai phía; chủ đề đầu theo [D-093](../../../../Decisions/D-093_amn13-first-topic-gulf-of-tonkin.md); nguồn ở [Sources](../../Sources.md) và bảng dữ kiện [Facts.md](Facts.md) |
@@ -12,7 +12,7 @@
 | | |
 | :--- | :--- |
 | Audience and promise | Khán giả Mỹ quan tâm lịch sử và chiến tranh; lời hứa: hiểu điều có hồ sơ, điều là lời kể của từng phía, điều còn tranh luận về ba ngày tháng 8/1964 |
-| Insight | Người Mỹ nhớ đêm 4/8 như cái cớ cho chiến tranh; phía Việt Nam nhớ ngày 2 và 5/8 là "trận đầu thắng"; hồ sơ của chính nước Mỹ cho thấy ngày 2/8 có thật và đêm 4/8 rất có thể không có (theo nghiên cứu của NSA, ghi kèm nguồn) |
+| Insight | (kể bằng cảnh, D-094) Người Mỹ nhớ đêm 4/8 như cái cớ cho chiến tranh; phía Việt Nam nhớ ngày 2 và 5/8 là "trận đầu thắng"; hồ sơ của chính nước Mỹ cho thấy ngày 2/8 có thật và đêm 4/8 rất có thể không có (theo nghiên cứu của NSA, ghi kèm nguồn) |
 | Format | Video dài khoảng 10 đến 13 phút kèm ba Shorts cắt từ nó, YouTube ([D-088](../../../../Decisions/D-088_amn13-start-shorts-long-form-main.md)); tiếng Anh, giọng AI; kênh riêng ([D-089](../../../../Decisions/D-089_amn13-own-channel.md)) |
 | Not done | Kịch bản, hình, dựng, đăng; các dòng "Chờ" của bảng dữ kiện; quyền từng ảnh và tài liệu Mỹ |
 | Done when | Mỗi PB có trạng thái; kịch bản được kiểm với bảng dữ kiện; owner duyệt |
@@ -24,7 +24,7 @@ Kênh AMN-13 chưa có hồ sơ chính thức (`Channel/`); các yêu cầu chun
 | ID | Requirement | Answers | Check | Status |
 | :--- | :--- | :--- | :--- | :--- |
 | PB-1 | Giọng sử học trung lập: không phán xét hệ thống chính trị hay bên nào đúng sai; chỉ phân biệt điều có hồ sơ, điều là lời kể, điều còn tranh luận | R-33, C5, Q-025 | Đọc kịch bản từng câu; không có tính từ phán xét về một bên | Chưa |
-| PB-2 | Mỗi câu khẳng định lớn trong kịch bản có mã F-nn và mang mức bằng lời: "Records show" (hồ sơ), "X says / recalled" (lời kể, nêu ai), "This suggests" (diễn giải) | R-33, A26 | Bảng F-nn khớp từng câu | Chưa |
+| PB-2 | Mỗi câu khẳng định lớn trong kịch bản có mã F-nn (ở bảng dữ kiện, không đọc ra) và mang mức bằng lời tự nhiên (D-094): "Records show" (hồ sơ), "X says / recalled" (lời kể, nêu ai), "This suggests" (diễn giải) | R-33, A26 | Bảng F-nn khớp từng câu | Chưa |
 | PB-3 | Dữ kiện lớn có hai nguồn độc lập; chỗ nguồn lệch nhau thì nêu cả hai, không chọn một | R-33, DS-10 | Mọi dòng "Lệch" trong Facts.md hiện trong kịch bản như hai con số | Chưa |
 | PB-4 | Không cảnh đồ họa trong hình, hình thu nhỏ và tiêu đề; kể không đồ họa (thương vong chỉ nêu số, không tả cảnh) | R-32, A27, C5 | Xem từng khung hình; kiểm hình thu nhỏ | Chưa |
 | PB-5 | Mọi ảnh, tài liệu, trích dẫn của bên thứ ba cần owner duyệt từng cái; ảnh và tài liệu Mỹ chỉ dùng sau khi đọc điều kiện quyền của bản ghi; không dùng tư liệu UCI; **thông tin từ nguồn Việt được viết lại bằng lời mình, gán nguồn trên màn hình (owner xác nhận 2026-11-14: "có thể viết lại các thông tin")**; không chép nguyên văn dài, ảnh, video hay âm thanh của các trang báo Việt; ảnh phía Việt Nam chỉ dùng khi có quyền rõ hoặc do chính mình làm | R-29, A25, C7, C1 | Sổ tài sản có dòng quyền cho mỗi VA | Chưa |
@@ -39,7 +39,11 @@ Kênh AMN-13 chưa có hồ sơ chính thức (`Channel/`); các yêu cầu chun
 | PB-10 | Chỉ dùng giờ trên hình sau khi chốt múi giờ của hai phía (F-03); không đặt đồng hồ chung khi chưa chốt | R-33, A25 | F-03 ở "Đủ" | Chưa |
 | PB-11 | Bản đồ vẽ bằng vidkit: đường bờ biển, không biên giới (bản tiếng Anh, D-084), địa danh đã kiểm (Hòn Nẹ, Hòn Mê, Sông Gianh, Quảng Khê, Vạn Hoa); không dùng cảnh dựng lại bằng hình AI hay hình minh họa như ảnh tư liệu | R-29, A25, A27 | Đối chiếu bản đồ với hai nguồn; sổ tài sản đánh dấu VA tự vẽ | Chưa |
 | PB-12 | Tên và dấu tiếng Việt viết đúng; tên chưa chốt (F-06) không dùng | CR-41, R-33 | Owner đọc kiểm | Chưa |
-| PB-13 | Ba Shorts (60 đến 75 giây), mỗi cái có câu mở riêng và F-nn riêng: "đêm không có thật", "ngày Hải quân Việt Nam nhớ", "hai nguồn hai con số"; không phải cắt cơ học | A28, A23, R-28 | Mỗi Shorts nêu F-nn và có hook khác nhau | Chưa |
+| PB-13 | Ba Shorts (60 đến 75 giây), mỗi cái mở bằng một cảnh hoặc một câu hỏi riêng và có F-nn riêng: "đêm không có thật" (cảnh trên boong tàu Mỹ), "ngày Hải quân Việt Nam nhớ" (cảnh ba tàu phóng lôi rời Vạn Hoa), "một chữ bị hiểu sai" (mạch trinh thám); không phải cắt cơ học, không là bảng so sánh | A28, A23, R-28, O4 | Mỗi Shorts có hook là cảnh hoặc câu hỏi, không là con số | Chưa |
+| PB-16 | Kể bằng cảnh và người: lời dẫn dựng thành các cảnh có địa điểm, thời điểm, người và việc đã có hồ sơ (ba tàu phóng lôi ngày 2/8, boong tàu Mỹ đêm 4/8, một điện chặn nghe bị hiểu sai, hai cách nhớ); không bịa lời thoại hay cảm xúc; không là bài đọc niên biểu hay liệt kê (D-094) | O4, AC5, R-28, R-34, A26 | Đọc lời dẫn: mỗi phần mở bằng cảnh hoặc câu hỏi, không bằng danh sách ngày giờ | Chưa |
+| PB-17 | Ngân sách số liệu trong lời dẫn: tối đa e.g. năm con số cho cả video dài và hai cho mỗi Shorts, mỗi số là chi tiết của câu chuyện (ví dụ "hơn ba trăm quả đạn"), không phải bảng; giá trị thử, chỉnh sau lần nghe đầu | A26, CR-43, O4 | Đếm số trong lời dẫn | Chưa |
+| PB-18 | Nguồn và các chỗ lệch đưa ra phía sau: bảng F-nn, phần mô tả, bình luận ghim và thẻ nguồn; trong lời dẫn chỉ một cụm gán nguồn tự nhiên ("theo báo Nhân Dân", "theo nghiên cứu của NSA"), không đọc mã hay danh sách nguồn | R-33, A26, O4 | Lời dẫn không có chuỗi nguồn; phần mô tả và bình luận ghim có đủ | Chưa |
+| PB-19 | Kiểm cách nghe: một người chưa biết đề tài nghe lời dẫn và nói được ai, ở đâu, chuyện gì, vì sao họ muốn nghe tiếp; nếu họ nói "giống bài giảng lịch sử" thì viết lại | A26, AC5, R-34 | Ghi kết quả nghe thử vào brief | Chưa |
 | PB-14 | Đo giờ làm video dài và ba Shorts (nghiên cứu, kịch bản, hình, dựng, kiểm) để kiểm A28 | A28, R-35, C3 | Nhật ký giờ ghi lại | Chưa |
 | PB-15 | Mục tiêu giờ xem: chưa đặt ngưỡng KPI; ngưỡng do owner duyệt ở EPIC-012C trước khi đăng | KPI-1, A26, AC6 | Ngưỡng có trong bản duyệt | Chưa |
 
@@ -64,6 +68,7 @@ Ngách AMN-13 chưa có nguyên tắc trải nghiệm người xem (AX-n) trong 
 | DS-5 (video dài là hình thức chính) | PB-13, PB-14 |
 | DS-7, DS-8, DS-9 (UCI, chủ đề B, không dùng UCI) | PB-5 (không dùng UCI) |
 | DS-10 (Q-025 đã trả lời) | PB-1, PB-3 |
+| D-094 (kể chuyện, không phải đọc số liệu) | PB-13, PB-16, PB-17, PB-18, PB-19 |
 | A25 (hình hợp pháp) | PB-5, PB-11 |
 | A26 (khán giả Mỹ) | PB-9, PB-15 |
 | A27 (quảng cáo giữ được) | PB-4, PB-11 |

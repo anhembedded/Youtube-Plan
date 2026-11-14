@@ -13,7 +13,9 @@
 
 **Nguyên tắc:** mỗi dữ kiện có nguồn và mức chắc chắn (sự kiện đã kiểm chứng, lời kể chính thức của một phía, diễn giải), đúng D-091. Không phán xét ai đúng ai sai về chiến tranh; chỉ phân biệt điều có hồ sơ, điều là lời kể, điều còn tranh luận.
 
-## 2. Kể như thế nào (video khoảng 11 đến 13 phút, tiếng Anh, giọng AI)
+> **Cập nhật 2026-11-14 (D-094):** bản kể dưới đây là bản cũ nghiêng về niên biểu. Bản mới là kể theo cảnh: (1) cảnh ba tàu phóng lôi từ Vạn Hoa ngày 2/8; (2) cảnh trên boong tàu Mỹ đêm 4/8; (3) mạch trinh thám về một điện chặn nghe bị hiểu sai; (4) cuộc biểu quyết và hai cách nhớ (Hải quân Việt Nam, các cựu chiến binh). Nguồn và số liệu ở phía sau (PB-16 đến PB-19 của [Pilot-Brief](../Videos/gulf-of-tonkin-1964/Pilot-Brief.md)).
+
+## 2. Kể như thế nào, bản cũ (video khoảng 11 đến 13 phút, tiếng Anh, giọng AI)
 | Phần | Giờ | Nội dung | Nguồn chính | Mức |
 | :--- | :-: | :--- | :--- | :--- |
 | 0. Mở | 0:00–0:45 | Quốc hội Mỹ bỏ phiếu gần như nhất trí cho một vụ tấn công mà nghiên cứu về sau của chính NSA cho là không xảy ra; phía Việt Nam nhớ hai ngày khác | Nghị quyết (NARA), bài Hanyok (SRC-372) | Đã kiểm chứng sau khi đọc nguồn |
