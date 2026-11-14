@@ -2,11 +2,11 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.7 (2026-11-15): phục hồi bản owner tự viết lời đọc (bản 16b3462), chỉ sửa hai chỗ sai (mục 8); bản viết theo D-099 lưu ở [Alt_D099-moment-first.md](../Alt_D099-moment-first.md) · 0.6, 0.5, 0.4 trước đó |
+| Version | 0.8 (2026-11-15): bản owner tự viết, đã áp đủ 13 chỗ sửa owner duyệt (mục 8); bản viết theo D-099 lưu ở [Alt_D099-moment-first.md](../Alt_D099-moment-first.md) · 0.7 (2026-11-15) phục hồi bản owner |
 | Status | Bản nháp để owner đọc to và duyệt; chưa rà soát bằng phiên riêng; chưa nghe giọng; chưa phát hành |
 | Tests | A25, A26, A28 |
 | Brief | [Pilot-Brief](../Pilot-Brief.md) (bản 0.5); PB-12 (tên và dấu tiếng Việt), PB-20 (điểm nhìn Việt Nam), PB-21 (giọng văn) |
-| Next step | Owner đọc to bản này và bản Anh 0.9 rồi duyệt; đổi chữ số sang chữ khi thu giọng; rà soát bằng phiên riêng; rồi thu giọng |
+| Next step | Owner đọc to bản này và bản Anh 1.1 rồi duyệt; đổi chữ số sang chữ khi thu giọng; rà soát bằng phiên riêng; rồi thu giọng |
 
 ## At a glance
 | | |
@@ -149,7 +149,7 @@ Chiều ngày 2 tháng 8.
 
 Ngoài khơi đảo Hòn Mê, khoảng cách giữa những con tàu phóng lôi và USS Maddox cuối cùng khép lại.
 
-Trong ký ức của Đại tá Nguyễn Xuân Bột nhiều thập kỷ sau, đó là một cuộc lao thẳng vào lưỡi dao.
+Nhiều thập kỷ sau, Đại tá Nguyễn Xuân Bột kể lại trận đánh ấy. Với ba con tàu nhỏ, nó giống một cuộc lao thẳng vào lưỡi dao.
 
 Maddox tăng tốc.
 
@@ -203,9 +203,9 @@ Thu hẹp nữa.
 
 Rồi quả ngư lôi cuối cùng rời ống phóng.
 
-Trong ký ức của ông Bột, Maddox phát hiện ra quá muộn.
+Trong ký ức của ông Bột, Maddox cố tránh.
 
-Mũi tàu bắt đầu xoay tránh.
+Mũi tàu bắt đầu xoay.
 
 Không kịp.
 
@@ -218,6 +218,26 @@ Những bóng người chạy trên boong tàu Mỹ.
 Khoảng hai mươi phút sau, theo lời kể của ông, khu trục hạm cùng máy bay hộ tống rời khỏi khu vực.
 
 Nhưng ở phía bên kia đại dương, trong hồ sơ của Mỹ, câu chuyện hiện lên với hình dạng rất khác.
+
+Trong nghiên cứu cho Cơ quan An ninh Quốc gia Mỹ, nhà sử học Robert Hanyok viết rằng Maddox thấy các tàu trên ra-đa và bắn ba phát cảnh cáo khi chúng áp sát.
+
+Bản niên biểu của chính Lầu Năm Góc, công bố hôm sau, cũng nhắc ba phát súng ấy, và nói chúng không làm các tàu chậm lại.
+
+Theo cách dựng lại của Hanyok, các tàu Việt Nam đuổi từ phía sau, và chưa bao giờ vào được vị trí bắn đúng nghĩa.
+
+Phía Mỹ ghi rằng Maddox kết thúc ngày hôm ấy chỉ với một lỗ đạn súng máy.
+
+Máy bay từ tàu sân bay Ticonderoga đánh vào các tàu đang rút lui. Chính loạt pháo của Maddox đã làm hỏng ra-đa cảnh giới trên không của tàu, nên phi công phải được dẫn đường bằng vô tuyến.
+
+Rốc-két trượt. Đạn pháo trúng. Một tàu nằm im giữa biển, đang cháy. Hai tàu kia thoát về phía bắc.
+
+Một máy bay Mỹ bị hỏng, hạ cánh an toàn ở Đà Nẵng. Phía Việt Nam thì nói đã bắn rơi máy bay Mỹ.
+
+Một buổi chiều. Hai tường trình.
+
+Điều cả hai phía cùng nhận là có một trận đánh. Còn bao nhiêu thủy thủ Việt Nam đã hy sinh thì tùy hỏi ai: lời kể của Đại tá, báo chí chính thức và nghiên cứu của Mỹ không khớp nhau.
+
+Hai ngày sau, người ta báo về một cuộc tấn công thứ hai, ngoài khơi xa, vào một đêm mà các lời kể của phía Việt Nam về những ngày ấy không hề nhắc tới.
 
 ### SC-3 — Đêm 4/8: Ngoài khơi, một đêm không chắc chắn
 
@@ -261,13 +281,13 @@ Phần còn lại hoàn toàn có khả năng là tiếng chân vịt của chí
 
 Nhưng trong đêm hôm đó, không ai có đủ thời gian để bình tĩnh phân tích.
 
-Trên Turner Joy, một số thủy thủ khẳng định họ nhìn thấy vệt sóng của ngư lôi lướt qua mạn tàu.
-
-Các khẩu pháo lập tức khai hỏa.
+Suốt hơn hai tiếng, các khẩu pháo bắn từng loạt vào những mục tiêu trên radar.
 
 Đạn pháo rít qua màn đêm.
 
-Hơn ba trăm quả đạn được bắn vào khoảng không phía trước.
+Hai tàu bắn tổng cộng hơn ba trăm quả đạn.
+
+Trên Turner Joy, một số thủy thủ khẳng định họ nhìn thấy vệt sóng của ngư lôi lướt qua mạn tàu.
 
 Mặt biển liên tục bừng sáng rồi chìm trở lại trong bóng tối.
 
@@ -283,7 +303,7 @@ Nghi ngờ xuất hiện ở khắp nơi.
 
 Ông cảnh báo rằng toàn bộ trận đánh vừa diễn ra chứa đầy những điểm đáng ngờ.
 
-Không một mục tiêu nào được nhận diện bằng mắt thường.
+Trên Maddox, không ai nhận diện được một con tàu nào bằng mắt.
 
 Không một phi công nào bay phía trên xác nhận đã nhìn thấy đối phương.
 
@@ -300,10 +320,6 @@ Dù vậy, ông vẫn giữ niềm tin rằng tàu mình đã bị tấn công.
 Trong một bức điện được Hải quân Mỹ gửi đi ngay trong tuần lễ đó, người ta ghi nhận rằng không có chiến hạm Mỹ nào bị hư hại trong cả hai sự kiện ngày 2 và ngày 4 tháng 8, ngoại trừ một vết đạn súng máy từ trận đánh trước đó.
 
 Và cũng không có bất kỳ bức ảnh nào ghi lại cuộc tấn công đêm mùng 4.
-
-Không xác tàu.
-
-Không tù binh.
 
 Không mục tiêu được nhận diện rõ ràng.
 
@@ -413,6 +429,8 @@ Nhiều năm sau, nhà sử học Robert Hanyok đi đến kết luận rằng c
 
 Nhưng ông cũng viết rằng mình không tìm thấy bằng chứng cho thấy có một âm mưu được tổ chức từ trước, hay có chỉ đạo cố ý bóp méo thông tin từ phía chính quyền.
 
+Một bài của VOV năm 2025 thì gọi vụ việc là cái cớ mà Washington dựng lên cho những gì diễn ra sau đó.
+
 Ở phía bên kia của cuộc tranh luận, Louis Giles, một quan chức khác của NSA, không bác bỏ khả năng rằng đêm ấy không hề có cuộc tấn công.
 
 Tuy nhiên, ông phản đối kết luận cho rằng cơ quan của mình đã cố tình bẻ cong sự thật.
@@ -437,7 +455,7 @@ Chưa đầy hai mươi bốn giờ sau đêm đầy nghi vấn ngoài Vịnh B�
 
 Gần giữa trưa, những tốp máy bay Mỹ từ các tàu sân bay ngoài khơi vượt bờ biển Việt Nam.
 
-Những quyết định vừa được ký ở Washington giờ đã mang hình hài của động cơ phản lực, bom và rốc-két.
+Mệnh lệnh vừa được ban ra ở Washington giờ đã mang hình hài của động cơ phản lực, bom và rốc-két.
 
 Theo phía Việt Nam, các đợt không kích trải dài từ Quảng Ninh đến Quảng Bình.
 
@@ -461,17 +479,13 @@ Nhiều thập kỷ sau, khi kể lại với báo chí Việt Nam, ông nhớ v
 
 Khoảng mười chiếc máy bay xuất hiện.
 
-Chúng bổ nhào xuống khu vực cảng.
-
-Phòng không dưới mặt đất nổ súng đáp trả.
-
-Theo lời ông, một chiếc máy bay trúng đạn và bỏ chạy về phía biển.
+Theo lời ông, một chiếc máy bay trúng đạn và bỏ chạy.
 
 Rồi một quả rốc-két phát nổ gần tàu.
 
-Mảnh đạn làm ông bị thương ở đầu gối.
+Quả rốc-két ấy làm ông bị thương ở đầu gối.
 
-Giữa khói bụi và tiếng nổ, thủy thủ đoàn đưa tàu vào nơi neo đậu kín hơn để tránh các đợt tấn công tiếp theo.
+Thủy thủ đoàn đưa tàu vào một nơi neo đậu kín hơn.
 
 Đó không phải là báo cáo tác chiến.
 
@@ -549,7 +563,7 @@ Hôm đó chẳng có gì cả.
 
 McNamara đáp lại rằng có thể đã tồn tại những sai lầm nghiêm trọng trong quá trình đánh giá tình hình.
 
-Sau hơn ba mươi năm, ngay cả người từng điều hành bộ máy chiến tranh lớn nhất thế giới cũng chấp nhận khả năng ấy.
+Sau hơn ba mươi năm, chính người từng đứng đầu Bộ Quốc phòng Mỹ cũng nói rằng có thể đã có những sai lầm.
 
 Nhưng không phải ai cũng thay đổi suy nghĩ.
 
@@ -621,13 +635,22 @@ Thẻ nguồn: "Đại tá Nguyễn Xuân Bột, hồi tưởng năm 2024" (Báo
 ## 7. Hình
 Giữ nguyên mã VA-nn và bảng gán hình của [S-1](../S1_gulf-of-tonkin-script.md) và [Storyboard-0.2.jpg](../Storyboard-0.2.jpg); nguồn và quyền ở [Image-Rights-List.md](../Image-Rights-List.md) (ảnh Việt có bản quyền, [D-097](../../../../../Decisions/D-097_amn13-vietnamese-images-risk-accepted.md)).
 
-## 8. Bản này là bản owner tự viết (phục hồi 2026-11-15)
-Owner: *"phục hồi lại đi, bản đó tốt rùi, tui chỉ k muốn bản sửa theo fact quá cứng thui"*. Lời đọc ở mục 4 là bản owner tự viết, giữ nguyên nhịp, hình ảnh và cách mở cảnh. Chỉ sửa hai chỗ sai rõ ràng:
-- **SC-1 "Nhanh hơn":** bỏ. Tàu phóng lôi nhanh hơn Maddox (52 so với khoảng 34 hải lý/giờ, SRC-366, SRC-392).
-- **SC-4 hai bản dịch (F-12, F-29, SRC-381):** NSA dịch "hai tàu", trạm San Miguel dịch "hai đồng chí"; bản owner viết "hy sinh" đối "đồng chí" và đối lập "có trận đánh / không có". Đã đổi thành "hai chiếc tàu" đối "hai đồng chí".
-- Thêm `###` cho tiêu đề SC-5 và SC-6.
-
-**Chưa sửa, để owner quyết** (đã nêu ở kết quả kiểm 2026-11-15, nhẹ hơn hai chỗ trên): SC-2 chưa có phần hồ sơ Mỹ (ba phát cảnh cáo, một lỗ đạn súng máy, máy bay Ticonderoga, Đà Nẵng) và SC-4 chưa có câu VOV 2025, nên chỗ hai phía lệch nhau chưa được nói trong lời dẫn (PB-18); thứ tự bắn ở SC-3 (Turner Joy bắn vào mục tiêu radar suốt hơn hai tiếng, vệt ngư lôi không phải lý do bắn, F-10); "không một mục tiêu nào được nhận diện bằng mắt" đúng với Maddox, không đúng với Turner Joy (F-28); "không xác tàu, không tù binh" (chưa có nguồn); "quyết định vừa được ký" (lệnh được ban ra, Nghị quyết ký 10/8); chi tiết ông Cát (bổ nhào, phòng không, mảnh đạn); câu McNamara "chấp nhận khả năng ấy" và "bộ máy chiến tranh lớn nhất thế giới"; "hàng triệu con người"; các chi tiết hiện trường và câu nội tâm nhỏ. Owner chọn bám dữ kiện một phần (D-099): các chỗ này nhẹ tay.
+## 8. Mười ba chỗ sửa owner duyệt (2026-11-15)
+Owner: *"Sừa theo đề xuất này là dc"*. Giữ nguyên nhịp, hình ảnh và cách mở cảnh của bản owner tự viết; đã áp các chỗ sau (mã dữ kiện trong ngoặc):
+1. SC-1: bỏ "Nhanh hơn" (tàu phóng lôi nhanh hơn Maddox, F-02, SRC-366, SRC-392).
+2. SC-2: ẩn dụ "lao thẳng vào lưỡi dao" là của người viết, tách khỏi trí nhớ ông Bột.
+3. SC-2: "Maddox phát hiện ra quá muộn" đổi thành "Maddox cố tránh" (F-38).
+4. SC-2: thêm phần hồ sơ Mỹ (ba phát cảnh cáo, niên biểu Lầu Năm Góc, một lỗ đạn súng máy, máy bay Ticonderoga, ra-đa bị hỏng, Đà Nẵng, phía Việt nói bắn rơi máy bay, thương vong lệch nhau; F-04, F-05, F-07, F-08, F-23).
+5. SC-3: hai khu trục hạm bắn từng loạt vào mục tiêu radar suốt hơn hai tiếng, rồi mới tới vệt ngư lôi (F-10).
+6. SC-3: "Trên Maddox, không ai nhận diện được một con tàu nào bằng mắt" (Turner Joy có lời khai thấy tàu, F-28).
+7. SC-3: bỏ "Không xác tàu. Không tù binh." (không có nguồn, F-29).
+8. SC-4: "hai chiếc tàu" đối "hai đồng chí" (F-12, F-29, SRC-381); bỏ câu "có trận đánh hay không".
+9. SC-4: thêm câu VOV 2025 (F-35).
+10. SC-5: "Mệnh lệnh vừa được ban ra" (Nghị quyết ký ngày 10/8).
+11. SC-5, ông Cát: chỉ giữ lời ông (F-20).
+12. SC-6: McNamara "nói rằng có thể đã có những sai lầm" (F-15).
+13. SC-5, SC-6: thêm `###` cho tiêu đề.
+**Chưa đổi (nhẹ hơn, owner không yêu cầu):** chi tiết hiện trường và câu nội tâm nhỏ, "hàng triệu con người", câu kết "lịch sử... được quyết định bởi những gì con người tin"; chữ số trong lời đọc (đổi sang chữ khi thu giọng); dấu nháy thẳng.
 
 ## 9. Kết quả máy kiểm
 `check_vi.py` (2026-11-14): VI-1 (chuẩn NFC), VI-2 (một kiểu dấu thanh) và VI-4 (bảng tên, 20 hàng) đạt và có nghĩa. VI-3 báo FLAG "0 cảnh ở mục 2" vì công cụ đọc bảng cảnh theo mẫu AMN-8, còn tệp này để lời đọc ở mục 4 theo dạng S-1 của ngách AMN-13; vì không đọc được cảnh nào nên VI-5 đến VI-9 (chữ thừa, chữ số, dấu nháy, số âm tiết mỗi cảnh) báo "đạt" nhưng **chưa kiểm được gì**. Tự kiểm bằng tay: lời đọc ở mục 4 không có chữ số và không có dấu nháy thẳng; tên nước ngoài đều có trong bảng 3a. Số âm tiết mỗi cảnh (278, 442, 329, 360, 345, 298) đều vượt mức 70 của VI-8, mức này viết cho Shorts của AMN-8 và không áp cho video dài. Chưa chạy `check_narration.py` cho tiếng Việt trên dạng này; sửa công cụ hay đổi dạng tệp khi có kịch bản dạng bảng cho bộ dựng.
