@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "AMN-13",
-  "comment": "Draft niche pack of AMN-13 for vidkit, copied from AMN-8 and adapted for a long landscape video (D-096). The look (subtitle size, end card, still-picture limit) is the owner's to approve: lint.still_seconds 6.0 is a test value for a 10-minute video, not a measured one (AMN-8 uses 3.0 for Shorts, CH-15). Map rule D-022 and D-084: coastline and land only, no national borders, no sea names, no Hoang Sa or Truong Sa; the English cut draws no borders. Theme and subtitle sizes written for the 1920 x 1080 reference frame (2026-11-15, owner: subtitles too big); test values.",
+  "comment": "Draft niche pack of AMN-13 for vidkit, copied from AMN-8 and adapted for a long landscape video (D-096). The look (subtitle size, end card, still-picture limit) is the owner's to approve: lint.still_seconds 6.0 is a test value for a 10-minute video, not a measured one (AMN-8 uses 3.0 for Shorts, CH-15). Map rule D-022 and D-084: coastline and land only, no national borders, no sea names, no Hoang Sa or Truong Sa; the English cut draws no borders. Theme and subtitle sizes written for the 1920 x 1080 reference frame (2026-11-15, owner: subtitles too big); test values. Map rule changed 2026-11-15 (D-106): national borders are drawn, and maps zoom in from high above.",
   "font_family": "BeVietnamPro",
   "lint": {
     "still_seconds": 6.0,
@@ -57,11 +57,7 @@
   "focus_height": 0.5,
   "sheet_step": 1.0,
   "map": {
-    "forbidden_layers": [
-      "country_borders",
-      "admin_0_boundary_lines_land",
-      "admin_0_countries_outline"
-    ],
+    "forbidden_layers": [],
     "forbidden_names": [
       "Hoàng Sa",
       "Trường Sa",

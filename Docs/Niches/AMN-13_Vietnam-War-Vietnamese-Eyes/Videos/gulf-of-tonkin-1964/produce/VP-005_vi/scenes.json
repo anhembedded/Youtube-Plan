@@ -30,7 +30,17 @@
   "VA-31": "VA-31_VNA-Madoc-2.jpg",
   "VA-32": "VA-32_VOV-torpedo-boats-Maddox.jpg",
   "VA-33": "VA-33_VOV-torpedo-boat.jpg",
-  "VA-34": "VA-34_QDND-Bot-portrait.png"
+  "VA-34": "VA-34_QDND-Bot-portrait.png",
+  "VA-34b": "VA-34b_QDND-Bot-portrait-cropped.jpg",
+  "VA-50": "VA-50_hon-ne-island.jpg",
+  "VA-51": "VA-51_sam-son-beach-co-giai.jpg",
+  "VA-52": "VA-52_sam-son-sea-2016.jpg",
+  "VA-54": "VA-54_gianh-river.jpg",
+  "VA-55": "VA-55_ha-long-sea-titov.jpg",
+  "VA-58": "VA-58_ha-long-bay-panorama.jpg",
+  "VA-60": "VA-60_map-asia.jpg",
+  "VA-61": "VA-61_map-vietnam.jpg",
+  "VA-62": "VA-62_map-gulf.jpg"
  },
  "clips": {
   "VA-40": "../clips/VA-40_McNamara-press-conference-room.mp4",
@@ -72,15 +82,120 @@
    "source": "",
    "layers": [
     {
-     "fx": "FX-01",
-     "picture": "VA-04a",
+     "fx": "FX-02",
+     "camera": "c1",
+     "picture": "VA-60",
      "span": [
       0,
       {
-       "say": "Thân tàu liên tục"
+       "say": "Sáng ngày 2 tháng 8"
       }
      ],
-     "source": "Bản đồ vẽ bằng vidkit (đường bờ biển Natural Earth)",
+     "source": "Bản đồ vẽ bằng vidkit (đường bờ biển và biên giới Natural Earth)",
+     "map": {
+      "layers": [
+       "land",
+       "coastline",
+       "country_borders"
+      ],
+      "names": [
+       "Việt Nam",
+       "Lào",
+       "Campuchia",
+       "Trung Quốc",
+       "Thái Lan",
+       "Myanmar",
+       "Hà Nội",
+       "Vinh",
+       "Huế",
+       "Hòn Mê",
+       "Hòn Nẹ",
+       "Sông Gianh"
+      ]
+     }
+    },
+    {
+     "fx": "FX-02",
+     "camera": "c2",
+     "picture": "VA-61",
+     "span": [
+      {
+       "say": "Sáng ngày 2 tháng 8"
+      },
+      {
+       "say": "Từ vùng biển Quảng Ninh"
+      }
+     ],
+     "source": "Bản đồ vẽ bằng vidkit (đường bờ biển và biên giới Natural Earth)",
+     "map": {
+      "layers": [
+       "land",
+       "coastline",
+       "country_borders"
+      ],
+      "names": [
+       "Việt Nam",
+       "Lào",
+       "Campuchia",
+       "Trung Quốc",
+       "Thái Lan",
+       "Myanmar",
+       "Hà Nội",
+       "Vinh",
+       "Huế",
+       "Hòn Mê",
+       "Hòn Nẹ",
+       "Sông Gianh"
+      ]
+     }
+    },
+    {
+     "fx": "FX-02",
+     "camera": "c3",
+     "picture": "VA-62",
+     "span": [
+      {
+       "say": "Từ vùng biển Quảng Ninh"
+      },
+      {
+       "say": "Tàu 333"
+      }
+     ],
+     "source": "Bản đồ vẽ bằng vidkit (đường bờ biển và biên giới Natural Earth)",
+     "map": {
+      "layers": [
+       "land",
+       "coastline",
+       "country_borders"
+      ],
+      "names": [
+       "Việt Nam",
+       "Lào",
+       "Campuchia",
+       "Trung Quốc",
+       "Thái Lan",
+       "Myanmar",
+       "Hà Nội",
+       "Vinh",
+       "Huế",
+       "Hòn Mê",
+       "Hòn Nẹ",
+       "Sông Gianh"
+      ]
+     }
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-55",
+     "span": [
+      {
+       "say": "Tàu 333"
+      },
+      {
+       "say": "Mỗi tàu chỉ mang theo"
+      }
+     ],
+     "source": "Ảnh hiện đại, vịnh Hạ Long: Jakub Hałun, Wikimedia Commons (CC BY 4.0)",
      "backdrop": [
       18,
       22,
@@ -94,73 +209,13 @@
      "picture": "VA-33",
      "span": [
       {
-       "say": "Thân tàu liên tục"
-      },
-      {
-       "say": "Từ vùng biển Quảng Ninh"
-      }
-     ],
-     "source": "VOV, ảnh tư liệu Quân chủng Hải quân",
-     "backdrop": [
-      18,
-      22,
-      26
-     ],
-     "dz": 0.008,
-     "max_zoom": 1.1
-    },
-    {
-     "fx": "FX-01",
-     "picture": "VA-04a",
-     "span": [
-      {
-       "say": "Từ vùng biển Quảng Ninh"
-      },
-      {
-       "say": "Tàu 333"
-      }
-     ],
-     "source": "Bản đồ vẽ bằng vidkit (đường bờ biển Natural Earth)",
-     "backdrop": [
-      18,
-      22,
-      26
-     ],
-     "dz": 0.008,
-     "max_zoom": 1.1
-    },
-    {
-     "fx": "FX-01",
-     "picture": "VA-04b",
-     "span": [
-      {
-       "say": "Tàu 333"
-      },
-      {
-       "say": "Mỗi tàu chỉ mang theo"
-      }
-     ],
-     "source": "Bản đồ vẽ bằng vidkit (đường bờ biển Natural Earth)",
-     "backdrop": [
-      18,
-      22,
-      26
-     ],
-     "dz": 0.008,
-     "max_zoom": 1.1
-    },
-    {
-     "fx": "FX-01",
-     "picture": "VA-30",
-     "span": [
-      {
        "say": "Mỗi tàu chỉ mang theo"
       },
       {
        "say": "Họ được lệnh tìm tới"
       }
      ],
-     "source": "Thông tấn xã Việt Nam",
+     "source": "VOV, ảnh tư liệu Quân chủng Hải quân",
      "backdrop": [
       18,
       22,
@@ -211,7 +266,7 @@
     },
     {
      "fx": "FX-01",
-     "picture": "VA-34",
+     "picture": "VA-34b",
      "span": [
       {
        "say": "Trên tàu 333, người chỉ huy"
@@ -220,7 +275,7 @@
        "say": "Xa hơn về phía nam"
       }
      ],
-     "source": "Báo Quân đội nhân dân",
+     "source": "Báo Quân đội nhân dân (đã cắt)",
      "backdrop": [
       18,
       22,
@@ -230,17 +285,52 @@
      "max_zoom": 1.1
     },
     {
-     "fx": "FX-01",
-     "picture": "VA-04c",
+     "fx": "FX-02",
+     "camera": "c4",
+     "picture": "VA-62",
      "span": [
       {
        "say": "Xa hơn về phía nam"
       },
       {
+       "say": "Trên một trong số đó"
+      }
+     ],
+     "source": "Bản đồ vẽ bằng vidkit (đường bờ biển và biên giới Natural Earth)",
+     "map": {
+      "layers": [
+       "land",
+       "coastline",
+       "country_borders"
+      ],
+      "names": [
+       "Việt Nam",
+       "Lào",
+       "Campuchia",
+       "Trung Quốc",
+       "Thái Lan",
+       "Myanmar",
+       "Hà Nội",
+       "Vinh",
+       "Huế",
+       "Hòn Mê",
+       "Hòn Nẹ",
+       "Sông Gianh"
+      ]
+     }
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-54",
+     "span": [
+      {
+       "say": "Trên một trong số đó"
+      },
+      {
        "say": "Một tuần lễ mà hai phía"
       }
      ],
-     "source": "Bản đồ vẽ bằng vidkit (đường bờ biển Natural Earth)",
+     "source": "Ảnh hiện đại, sông Gianh: Nguyễn Đông Sơn, Wikimedia Commons (CC BY-SA 3.0)",
      "backdrop": [
       18,
       22,
@@ -251,7 +341,7 @@
     },
     {
      "fx": "FX-01",
-     "picture": "VA-04a",
+     "picture": "VA-52",
      "span": [
       {
        "say": "Một tuần lễ mà hai phía"
@@ -260,7 +350,7 @@
        "say": "Hai ngày sau"
       }
      ],
-     "source": "Bản đồ vẽ bằng vidkit (đường bờ biển Natural Earth)",
+     "source": "Ảnh hiện đại, biển Sầm Sơn: Chồn, Wikimedia Commons (phạm vi công cộng)",
      "backdrop": [
       18,
       22,
@@ -367,6 +457,90 @@
      "say": "Hai ngày sau"
     },
     "fade": 1.5
+   },
+   "cameras": {
+    "c1": {
+     "picture": "VA-60",
+     "keys": [
+      {
+       "t": 0,
+       "x": 0,
+       "y": 0,
+       "w": 4800
+      },
+      {
+       "t": {
+        "say": "Sáng ngày 2 tháng 8"
+       },
+       "x": 1097,
+       "y": 464,
+       "w": 1676
+      }
+     ]
+    },
+    "c2": {
+     "picture": "VA-61",
+     "keys": [
+      {
+       "t": {
+        "say": "Sáng ngày 2 tháng 8"
+       },
+       "x": 0,
+       "y": 0,
+       "w": 4800
+      },
+      {
+       "t": {
+        "say": "Từ vùng biển Quảng Ninh"
+       },
+       "x": 1830,
+       "y": 628,
+       "w": 2280
+      }
+     ]
+    },
+    "c3": {
+     "picture": "VA-62",
+     "keys": [
+      {
+       "t": {
+        "say": "Từ vùng biển Quảng Ninh"
+       },
+       "x": 0,
+       "y": 0,
+       "w": 4800
+      },
+      {
+       "t": {
+        "say": "Tàu 333"
+       },
+       "x": 1400,
+       "y": 641,
+       "w": 1920
+      }
+     ]
+    },
+    "c4": {
+     "picture": "VA-62",
+     "keys": [
+      {
+       "t": {
+        "say": "Xa hơn về phía nam"
+       },
+       "x": 1400,
+       "y": 641,
+       "w": 1920
+      },
+      {
+       "t": {
+        "say": "Trên một trong số đó"
+       },
+       "x": 1600,
+       "y": 1572,
+       "w": 1920
+      }
+     ]
+    }
    }
   },
   {
@@ -375,14 +549,34 @@
    "layers": [
     {
      "fx": "FX-01",
-     "picture": "VA-04b",
+     "picture": "VA-62",
      "span": [
       0,
+      {
+       "say": "Theo lời kể của phía Việt Nam"
+      }
+     ],
+     "source": "Bản đồ vẽ bằng vidkit (đường bờ biển và biên giới Natural Earth)",
+     "backdrop": [
+      18,
+      22,
+      26
+     ],
+     "dz": 0.008,
+     "max_zoom": 1.1
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-50",
+     "span": [
+      {
+       "say": "Theo lời kể của phía Việt Nam"
+      },
       {
        "say": "Nhìn từ ba con tàu nhỏ"
       }
      ],
-     "source": "Bản đồ vẽ bằng vidkit (đường bờ biển Natural Earth)",
+     "source": "Ảnh hiện đại, đảo Hòn Nẹ: Gió Đông, Wikimedia Commons (phạm vi công cộng)",
      "backdrop": [
       18,
       22,
@@ -473,7 +667,7 @@
     },
     {
      "fx": "FX-01",
-     "picture": "VA-34",
+     "picture": "VA-34b",
      "span": [
       {
        "say": "Theo lời ông Bột, trên tàu 333"
@@ -482,7 +676,7 @@
        "say": "Tàu 333 tăng hết tốc lực"
       }
      ],
-     "source": "Báo Quân đội nhân dân",
+     "source": "Báo Quân đội nhân dân (đã cắt)",
      "backdrop": [
       18,
       22,
@@ -633,7 +827,7 @@
     },
     {
      "fx": "FX-01",
-     "picture": "VA-32",
+     "picture": "VA-52",
      "span": [
       {
        "say": "Một buổi chiều. Hai tường trình"
@@ -642,7 +836,7 @@
        "say": "Điều cả hai phía cùng nhận"
       }
      ],
-     "source": "VOV, ảnh tư liệu Quân chủng Hải quân",
+     "source": "Ảnh hiện đại, biển Sầm Sơn: Chồn, Wikimedia Commons (phạm vi công cộng)",
      "backdrop": [
       18,
       22,
@@ -825,9 +1019,29 @@
    "layers": [
     {
      "fx": "FX-01",
-     "picture": "VA-05a",
+     "picture": "VA-52",
      "span": [
       0,
+      {
+       "say": "Thế nhưng trên những màn hình"
+      }
+     ],
+     "source": "Ảnh hiện đại, biển Sầm Sơn: Chồn, Wikimedia Commons (phạm vi công cộng)",
+     "backdrop": [
+      18,
+      22,
+      26
+     ],
+     "dz": 0.008,
+     "max_zoom": 1.1
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-05a",
+     "span": [
+      {
+       "say": "Thế nhưng trên những màn hình"
+      },
       {
        "say": "Dưới mặt nước"
       }
@@ -1447,7 +1661,7 @@
     },
     {
      "fx": "FX-01",
-     "picture": "VA-04c",
+     "picture": "VA-54",
      "span": [
       {
        "say": "Ở cảng Sông Gianh"
@@ -1456,7 +1670,7 @@
        "say": "Lời kể ấy về sau"
       }
      ],
-     "source": "Bản đồ vẽ bằng vidkit (đường bờ biển Natural Earth)",
+     "source": "Ảnh hiện đại, sông Gianh: Nguyễn Đông Sơn, Wikimedia Commons (CC BY-SA 3.0)",
      "backdrop": [
       18,
       22,
@@ -1695,14 +1909,14 @@
    "layers": [
     {
      "fx": "FX-01",
-     "picture": "VA-04a",
+     "picture": "VA-60",
      "span": [
       0,
       {
        "say": "Một người là Robert McNamara"
       }
      ],
-     "source": "Bản đồ vẽ bằng vidkit (đường bờ biển Natural Earth)",
+     "source": "Bản đồ vẽ bằng vidkit (đường bờ biển và biên giới Natural Earth)",
      "backdrop": [
       18,
       22,
@@ -1733,7 +1947,7 @@
     },
     {
      "fx": "FX-01",
-     "picture": "VA-04a",
+     "picture": "VA-58",
      "span": [
       {
        "say": "Cuộc chiến đã lùi xa"
@@ -1742,7 +1956,7 @@
        "say": "Nhưng không phải ai cũng thay đổi"
       }
      ],
-     "source": "Bản đồ vẽ bằng vidkit (đường bờ biển Natural Earth)",
+     "source": "Ảnh hiện đại, vịnh Hạ Long: Shyamal, Wikimedia Commons (CC BY-SA 4.0)",
      "backdrop": [
       18,
       22,
@@ -1833,7 +2047,7 @@
     },
     {
      "fx": "FX-01",
-     "picture": "VA-04a",
+     "picture": "VA-55",
      "span": [
       {
        "say": "Cùng một tuần lễ"
@@ -1842,7 +2056,7 @@
        "say": "Máy bay đã cất cánh"
       }
      ],
-     "source": "Bản đồ vẽ bằng vidkit (đường bờ biển Natural Earth)",
+     "source": "Ảnh hiện đại, vịnh Hạ Long: Jakub Hałun, Wikimedia Commons (CC BY 4.0)",
      "backdrop": [
       18,
       22,
@@ -1933,14 +2147,14 @@
     },
     {
      "fx": "FX-01",
-     "picture": "VA-04a",
+     "picture": "VA-52",
      "span": [
       {
        "say": "Lịch sử đôi khi"
       },
       "end"
      ],
-     "source": "Bản đồ vẽ bằng vidkit (đường bờ biển Natural Earth)",
+     "source": "Ảnh hiện đại, biển Sầm Sơn: Chồn, Wikimedia Commons (phạm vi công cộng)",
      "backdrop": [
       18,
       22,
