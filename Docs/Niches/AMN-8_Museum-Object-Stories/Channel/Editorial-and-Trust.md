@@ -31,6 +31,11 @@
    - **Tôn trọng tôn giáo & văn hóa (`R-15`, `PB-8`):** Không dùng hài cốt người; không dùng tượng Phật đang được thờ phụng để tránh rủi ro xúc phạm tín ngưỡng.
    - **Đủ độ sâu bằng chứng (`R-14`, `PB-1`):** Có ít nhất **2 nguồn** (ngoài bản ghi bảo tàng còn có sách chuyên khảo, bài học thuật hoặc bài của bảo tàng khác) để tổng hợp góc nhìn riêng.
    - **Độ sắc của góc nhìn (`D-036`):** Có một câu hỏi, chi tiết trực quan trên vật, hoặc sự thay đổi cách hiểu theo thời gian đủ sức tạo ra một **Insight** đáng nhớ (không làm video chỉ vì món đồ đẹp).
+3. **Quy chuẩn Tư liệu Hình ảnh 3 Tầng & Hàng rào Đỏ Bản quyền ([D-113](../../../Decisions/D-113_amn8-contextual-broll-and-copyright-guardrails.md)):**
+   - **Tầng 1 (Hiện vật chính):** Tuân thủ tuyệt đối bộ lọc 5 điều kiện trên (ảnh CC0/PD, sạch mốc 1970, ≥ 2 nguồn độc lập).
+   - **Tầng 2 (Hiện vật đối chứng trực tiếp, [D-047](../../../Decisions/D-047_search-supplemental-assets-after-script-approval.md)):** Ảnh CC0/PD, gắn nhãn phân biệt "Đối chứng" trên màn hình.
+   - **Tầng 3 (Tư liệu Bối cảnh & Gợi hình / B-Roll):** Tranh phong cảnh, sinh hoạt đời thường, bản vẽ kỹ thuật/công cụ, địa danh, chân dung đương thời từ các kho bảo tàng mở uy tín (Met, Cleveland, Smithsonian, Rijksmuseum, NARA, Wikimedia Commons CC0/PD). Được phép tự động tìm và tải về để làm phong phú nhịp cắt hình mà không cần dừng lại xin duyệt từng tấm; không áp dụng rào cản UNESCO 1970 cho Tầng 3. Bắt buộc ghi nhãn minh bạch trên màn hình: `"Minh họa: [Tên tranh/vật] · [Bảo tàng/Kho]"` (`AX-8`).
+   - 🔴 **Hàng rào Đỏ Bản quyền (Bắt buộc cảnh báo):** Tuyệt đối chỉ tự động tải tư liệu xác thực rõ ràng là `CC0`, `Public Domain` hoặc `Open Access` không giới hạn thương mại. Bất kỳ ảnh nào có bản quyền bảo lưu (*All Rights Reserved*), giấy phép phi thương mại/cấm phái sinh (*CC BY-NC, CC BY-ND*), ảnh báo chí hiện đại hoặc trạng thái pháp lý chưa rõ ràng **BẮT BUỘC DỪNG LẠI Ở `TIER C`**, phát cảnh báo đỏ cho owner kèm phương án ảnh thay thế hợp lệ, không tự ý đưa vào bản dựng.
 
 ---
 
