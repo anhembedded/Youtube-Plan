@@ -35,7 +35,7 @@ Mốc là **ước tính** (3,8 âm tiết/giây cộng giây lặng ghi ở c�
 | SC-9 (A) | 1:58–2:06 | Follow để cùng khám phá hiện vật tiếp theo. | [FX-10] thẻ hồ sơ bảo tàng hai lớp dọc, giữ bốn giây (`CH-9`); dòng `Follow Objects of Asia`; chữ cam kết của kênh (`D-066`) | D-062, D-066 |
 
 ## 3. Âm thanh và nhạc (nhạc nền và nhạc kết thúc bắt buộc, D-117)
-Cùng ngôn ngữ âm thanh với bản dài ([Sound-Design](../Sound-Design.md)): ba lớp (nền, chi tiết, điểm nhấn), giọng đọc đi đầu (`CH-11`), nhạc −26 đến −32 dB dưới giọng, không trống. Tiếng động dùng lại `SFX-34` đến `SFX-47` đã đăng ký cho bản dài (chưa tạo); chưa có tiếng nào thì dựng bằng tiếng sẵn có (`SFX-25`, `SFX-28`, `SFX-02`, `SFX-04`).
+Cùng ngôn ngữ âm thanh với bản dài ([Sound-Design](../Sound-Design.md)): ba lớp (nền, chi tiết, điểm nhấn), giọng đọc đi đầu (`CH-11`), nhạc −26 đến −32 dB dưới giọng, không trống. Tiếng động dùng lại `SFX-34` đến `SFX-46` đã có file cho bản dài (owner chọn take bằng tai); `SFX-47` (bước chân) chưa tạo, bản Short không dùng.
 
 | SC | Nhạc | Tiếng | Chỗ lặng | Vai trò |
 | :--- | :--- | :--- | :--- | :--- |

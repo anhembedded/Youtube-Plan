@@ -2,7 +2,7 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.3 (2026-11-15): nhạc nền và nhạc kết thúc bắt buộc (D-117), bảng nhạc theo cảnh · 0.2 (2026-11-15): viết lại cho bản lời đọc 0.3 (38 cảnh, trục ba câu hỏi), thêm `SFX-47`, thêm cấu trúc nhạc · 0.1 (2026-11-15) |
+| Version | 0.4 (2026-11-15): `SFX-34` đến `SFX-46` đã có file · 0.3 (2026-11-15): nhạc nền và nhạc kết thúc bắt buộc (D-117), bảng nhạc theo cảnh · 0.2 (2026-11-15): viết lại cho bản lời đọc 0.3 (38 cảnh, trục ba câu hỏi), thêm `SFX-47`, thêm cấu trúc nhạc · 0.1 (2026-11-15) |
 | Status | Draft — owner đọc và tạo các tiếng động mới (*"tui không ngại gen nhiều sound… mục tiêu như là 1 bộ phim chứ không phải 1 clip truyền thông tin"*, chat, 2026-11-15); nhạc nền bắt buộc, trợ lý đã chọn bài (D-117), owner nghe thử |
 | Lời đọc | [vi/S2_script_vi.md](vi/S2_script_vi.md) (bản 0.3): `SND-nn` ở cột hình trỏ vào bảng §4 |
 | Quyết định liên quan | D-117 (nhạc nền bắt buộc), D-039 (tiếng động tạo bằng ElevenLabs), D-100 (âm thanh do owner tự tạo), D-103 (nhạc nền của bộ công cụ), D-104 (chưa quyết nhạc nền), D-107; thư viện [`Docs/Resources/Audio/SFX/README.md`](../../../../Resources/Audio/SFX/README.md) (`CH-11`) |
@@ -15,7 +15,7 @@
 | Cách làm | Ba lớp: **nền** (không khí liên tục, nghe thấy khi tắt), **chi tiết** (tiếng gắn với cái đang nhìn thấy, mỗi chi tiết một lần), **điểm nhấn** (hiếm, đặt ở bản lề). Im lặng là một phần thiết kế: tắt hết ở các chỗ nguồn im, ở câu hỏi, và ở chữ "im lặng" |
 | Giữ | Giọng đọc luôn đi đầu (`CH-11`: tiếng động −15 đến −32 dB dưới giọng, chuẩn hóa theo giọng); tiếng đến trước hình 0,5 đến 1 giây (âm dẫn hình) ở các chuyển cảnh lớn |
 | Không làm | Không âm thanh nào ngụ ý điều nguồn không nói (§3); không lời nói, không hát, không đám đông reo |
-| Chờ | Owner tạo 14 tiếng động mới (§2); nghe thử nhạc nền đã chọn (§5, D-117) và từng cảnh |
+| Chờ | `SFX-34` đến `SFX-46` đã có file (owner thêm 2026-11-15, nhiều take, chưa nghe chọn); còn `SFX-47` (bước chân) chưa tạo; nghe thử nhạc nền đã chọn (§5, D-117) và từng cảnh |
 
 ## 1. Đường cong cảm xúc
 | Chặng (SC) | Cảm giác muốn tạo | Âm thanh chủ đạo |
@@ -32,7 +32,7 @@
 | Suy tư và câu hỏi (34 đến 38) | Lắng, dâng, rồi mở | Nền trầm (hoặc nhạc nếu duyệt) dâng ở "câu chuyện đã được lựa chọn"; hạ xuống dưới câu hỏi; im lặng ba giây sau "mép lụa"; thẻ kết `SFX-05` và `SFX-07` (bắt buộc, `CH-11`) |
 
 ## 2. Tiếng động mới cần tạo (`SFX-34` đến `SFX-47`)
-Owner tạo bằng ElevenLabs → Sound Effects (D-039, D-100): copy nguyên prompt, đặt thời lượng, tạo 2 hoặc 3 bản, chọn bằng tai, tên file đúng cột. Đã đăng ký trong [thư viện dùng chung](../../../../Resources/Audio/SFX/README.md) (trạng thái "chưa tạo").
+Owner tạo bằng ElevenLabs → Sound Effects (D-039, D-100): copy nguyên prompt, đặt thời lượng, tạo 2 hoặc 3 bản, chọn bằng tai, tên file đúng cột. Đã đăng ký trong [thư viện dùng chung](../../../../Resources/Audio/SFX/README.md): `SFX-34` đến `SFX-46` đã có file (bản chính là take thấp nhất, các take khác giữ để owner chọn bằng tai); `SFX-47` chưa tạo.
 
 | ID | Khóa | Thời lượng | Prompt tiếng Anh (copy nguyên) | Mức |
 | :--- | :--- | :--- | :--- | :--- |
