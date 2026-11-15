@@ -1,4 +1,4 @@
-# D-108 — AMN-8: làm 1 bản Short dọc 9:16 làm phễu kéo người xem (TikTok, Shorts, Reels) sau khi bản dài Nam tuần hoàn tất
+# D-109 — AMN-8: làm 1 bản Short dọc 9:16 làm phễu kéo người xem (TikTok, Shorts, Reels) sau khi bản dài Nam tuần hoàn tất
 
 **Scope:** AMN-8, một video: [southern-tour-scrolls-2026](../Niches/AMN-8_Museum-Object-Stories/Videos/southern-tour-scrolls-2026/Pilot-Brief.md); nối tiếp [D-104](D-104_amn8-one-long-video-southern-tour-16x9.md)
 **Date:** 2026-11-15
