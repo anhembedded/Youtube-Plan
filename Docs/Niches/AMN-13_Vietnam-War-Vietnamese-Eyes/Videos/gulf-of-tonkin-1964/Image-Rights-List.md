@@ -89,7 +89,7 @@ Mỗi mục owner nói một trong: **duyệt** (kèm dòng điều kiện đọ
 | ID | Tệp | Nội dung | Nguồn và giấy phép |
 | :--- | :--- | :--- | :--- |
 | VA-34b | `VA-34b_QDND-Bot-portrait-cropped.jpg` | Ảnh VA-34 đã cắt bỏ phần đĩa có chữ ký và ảnh Bác Hồ (owner thấy rủi ro); ảnh gốc VA-34 không còn dùng trong video | Báo Quân đội nhân dân; có bản quyền, D-097; giữ logo nguồn |
-| VA-50 | `VA-50_hon-ne-island.jpg` | Đảo Hòn Nẹ (ảnh hiện đại) | Wikimedia Commons, Gió Đông, phạm vi công cộng ([SRC-411](Sources.md)) |
+| VA-50 | `VA-50_hon-ne-island.jpg` | Đảo Hòn Nẹ (ảnh hiện đại) | Wikimedia Commons, Gió Đông, phạm vi công cộng ([SRC-411](../../Sources.md)) |
 | VA-51 | `VA-51_sam-son-beach-co-giai.jpg` | Biển Sầm Sơn từ hòn Cổ Giải (hiện đại) | Bách Trần, CC0 |
 | VA-52 | `VA-52_sam-son-sea-2016.jpg` | Biển Sầm Sơn lúc hoàng hôn (hiện đại) | Chồn, phạm vi công cộng |
 | VA-53 | `VA-53_cua-lo-port.jpg` | Cảng Cửa Lò (hiện đại) | Phó Nháy, phạm vi công cộng |
