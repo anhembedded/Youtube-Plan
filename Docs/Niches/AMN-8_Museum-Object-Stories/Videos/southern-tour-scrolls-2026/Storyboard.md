@@ -2,17 +2,17 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.1 (2026-11-15) |
+| Version | 0.2 (2026-11-15: 38 cảnh theo lời đọc 0.3, thiết kế âm thanh 0.2) · 0.1 (2026-11-15) |
 | Status | Draft — để owner xem; mốc giờ là ước tính (chưa đo giọng); cảnh dựng từ ảnh Met thật, đồ họa tự làm là khung giữ chỗ |
-| Lời đọc | [vi/S2_script_vi.md](vi/S2_script_vi.md) bản 0.2 (văn bản owner, D-107) |
+| Lời đọc | [vi/S2_script_vi.md](vi/S2_script_vi.md) bản 0.3 (văn bản owner, D-107) |
 | Âm thanh | [Sound-Design.md](Sound-Design.md) (`SND-nn`) |
-| Ảnh storyboard | [`storyboard/`](storyboard/): [tổng quan](storyboard/Storyboard_00_overview.jpg) (37 khung đầu cảnh), rồi mười trang chi tiết bốn cảnh mỗi trang |
+| Ảnh storyboard | [`storyboard/`](storyboard/): [tổng quan](storyboard/Storyboard_00_overview.jpg) (38 khung đầu cảnh), rồi mười trang chi tiết bốn cảnh mỗi trang |
 
 ## At a glance
 | | |
 | :--- | :--- |
 | Cách đọc | Mỗi cảnh có khung **bắt đầu** và **kết thúc** của cú máy, lời đọc, tiếng, chữ trên hình và mã dữ kiện |
-| Tổng | 37 cảnh, ước tính khoảng bảy phút rưỡi (lời đọc và các đoạn lia im lặng) |
+| Tổng | 38 cảnh, ước tính khoảng tám phút (lời đọc và các đoạn lia im lặng) |
 | Bố cục | Mở bằng một chi tiết (lọng vàng), kéo lùi thành cả cuộn, đi dọc cuộn bằng một cú lia dài, quay về hồ sơ và chuyện làm tranh, vòng sang người cháu bằng hình vần với cảnh đầu (lọng vàng của cuộn Càn Long), kết bằng câu hỏi |
 | Nguyên tắc hình | Mọi hình là **ảnh bảo tàng thật** (Met, miền công cộng) hoặc **đồ họa tự làm theo bản sắc nhãn bảo tàng** (PRO-003: bản đồ, sơ đồ, thang thời gian, đã dựng ở VA-05, VA-06, VA-08). Ảnh không phải cuộn đang nói tới là **hình minh họa**, luôn có chữ nói rõ nó là gì |
 
@@ -20,42 +20,43 @@
 | SC | Mốc (ước tính) | Cú máy | Hình | Âm thanh |
 | :--- | :--- | :--- | :--- | :--- |
 | SC-1 (S) | 0:00–0:04 | cận lọng vàng, lùi chậm | `VA-03` | SND-01–02 |
-| SC-2 (S) | 0:04–0:17 | lia từ cổng sang cầu đá và dân đứng đợi | `VA-03` | SND-03–04 |
-| SC-3 (S) | 0:17–0:28 | rọi sáng lọng, nền dịu | `VA-03` | SND-05 |
-| SC-4 (S) | 0:28–0:38 | hòa sang chân dung Khang Hy (Met 42.141.2) | `VA-03` | SND-06 |
-| SC-5 (S) | 0:38–0:49 | kéo lùi toàn khung | `VA-03` | — |
-| SC-6 (S) | 0:49–0:56 | kéo lùi: chi tiết thành một góc của cuộn | `VA-03` | SND-07 |
-| SC-7 (S) | 0:56–1:07 | lùi hết: toàn cuộn, thước 13,9 m | `VA-01` | SND-08 |
-| SC-8 (S) | 1:07–1:19 | đẩy chậm vào cuộn cạnh hộp; thẻ chữ khoảng cách | `VA-04` | SND-09 |
-| SC-9 (S) | 1:19–1:32 | đẩy chậm vào cuộn; thẻ hồ sơ trượt vào | `VA-04` | — |
-| SC-10 (S) | 1:32–1:47 | thang thời gian hiện dần: 1698, vùng gạch chéo, 1979 | `VA-08a` | SND-10–11 |
-| SC-11 (C) | 1:47–1:59 | bản đồ nền, rồi chân dung Khang Hy | `VA-05` | SND-12 |
-| SC-12 (C) | 1:59–2:05 | lia dọc sông (cuộn Hoàng Hà, minh họa) | `VA-05` | — |
-| SC-13 (C) | 2:05–2:20 | tuyến vẽ dần từ Bắc Kinh tới Hàng Châu, bảy bước | `VA-05` | SND-13–14 |
-| SC-14 (C) | 2:20–2:31 | lia dọc sông xanh khoáng | `VA-05` | — |
-| SC-15 (C) | 2:31–2:39 | cờ và đoàn người (minh họa: tranh cung đình 1662) | `VA-01`, `VA-05` | — |
-| SC-16 (C) | 2:39–2:53 | nền mờ; chữ A scholar writes | `VA-01` | SND-15 |
-| SC-17 (S) | 2:53–3:03 | lia từ đầu đề chữ Hán sang trái | `VA-01` | SND-16 |
-| SC-18 (S) | 3:03–3:19 | tới tường thành, nối sang chi tiết | `VA-01`, `VA-03` | SND-17 |
-| SC-19 (S) | 3:19–3:57 | lia dài 22 giây; dừng ở làng (39%) và cầu đá (55%) | `VA-01` | SND-18–19 |
-| SC-20 (S) | 3:57–4:09 | tới núi, nối sang cảnh núi Thái | `VA-01`, `VA-02` | SND-20 |
-| SC-21 (S) | 4:09–4:30 | nghiêng từ chân núi lên chùa | `VA-02` | SND-21–22 |
-| SC-22 (C) | 4:30–4:46 | giữ toàn khung, tối nhẹ | `VA-02` | SND-23 |
-| SC-23 (C) | 4:46–4:55 | kéo lùi toàn cuộn, giữ một nhịp lặng | `VA-01` | SND-24 |
-| SC-24 (C) | 4:55–5:10 | mờ cuộn; hiện một trang tranh của Vương Huy (1692) | `VA-01` | — |
-| SC-25 (C) | 5:10–5:19 | tường thành mờ thành bản đồ nền | `VA-01`, `VA-05` | — |
-| SC-26 (C) | 5:19–5:28 | ba tấm hiện dần: nháp, rồi duyệt | `VA-06` | SND-25–26 |
-| SC-27 (C) | 5:28–5:35 | tấm thứ ba hiện: bản chính trên lụa | `VA-06`, `VA-07` | SND-27 |
-| SC-28 (C) | 5:35–5:50 | phóng vào nét vẽ người và ngựa | `VA-07` | SND-27 |
-| SC-29 (C) | 5:50–6:07 | tối dần: bộ tranh bị cất đi | `VA-01` | SND-28 |
-| SC-30 (C) | 6:07–6:15 | thang 1689, 1751 (62 năm), 1764–1770 hiện dần | `VA-08b` | SND-29 |
-| SC-31 (C) | 6:15–6:26 | hình vần với SC-1: người dưới lọng vàng của cuộn Càn Long, rồi cuộn sáu | `VA-09`, `VA-10` | — |
-| SC-32 (I) | 6:26–6:36 | ba cuộn cạnh nhau | `VA-01`, `VA-09`, `VA-10` | SND-30 |
-| SC-33 (I) | 6:36–6:46 | đẩy rất chậm | `VA-02` | SND-31 |
-| SC-34 (I) | 6:46–6:59 | giữ; A scholar writes | `VA-02` | — |
-| SC-35 (A) | 6:59–7:09 | tối dần, từng dòng hiện chậm | `VA-02` | SND-32 |
-| SC-36 (A) | 7:09–7:19 | kéo lùi toàn cuộn, để trống một nhịp | `VA-01` | SND-33 |
-| SC-37 (A) | 7:19–7:27 | thẻ hồ sơ hai lớp 4 s (CH-9); SFX-05 rồi SFX-07 |  | SND-34–35 |
+| SC-2 (S) | 0:04–0:16 | lia từ cổng sang cầu đá và dân đứng đợi | `VA-03` | SND-03–04 |
+| SC-3 (S) | 0:16–0:25 | rọi sáng lọng, nền dịu | `VA-03` | SND-05 |
+| SC-4 (S) | 0:25–0:32 | hòa sang chân dung Khang Hy (Met 42.141.2) | `VA-03` | SND-06 |
+| SC-5 (S) | 0:32–0:42 | kéo lùi toàn khung | `VA-03` | — |
+| SC-6 (S) | 0:42–0:54 | kéo lùi: chi tiết thành một góc của cuộn | `VA-03` | SND-07 |
+| SC-7 (S) | 0:54–1:03 | lùi hết: toàn cuộn, thước 13,9 m | `VA-03`, `VA-01` | SND-08 |
+| SC-8 (S) | 1:03–1:21 | toàn cuộn giữ; ba chữ LỤA, MỰC, QUYỀN LỰC hiện lần lượt | `VA-01` | SND-09 |
+| SC-9 (S) | 1:21–1:32 | đẩy chậm vào cuộn cạnh hộp; thẻ chữ khoảng cách | `VA-04` | SND-10 |
+| SC-10 (S) | 1:32–1:45 | đẩy chậm vào cuộn; thẻ hồ sơ trượt vào | `VA-04` | — |
+| SC-11 (S) | 1:45–2:05 | thang thời gian hiện dần: 1698, vùng gạch chéo, 1979 | `VA-08a` | SND-11 |
+| SC-12 (C) | 2:05–2:14 | bản đồ nền, rồi chân dung Khang Hy | `VA-05` | SND-12 |
+| SC-13 (C) | 2:14–2:28 | tuyến vẽ dần từ Bắc Kinh tới Hàng Châu, bảy bước | `VA-05` | SND-13–14 |
+| SC-14 (C) | 2:28–2:41 | lia dọc sông xanh khoáng | `VA-05` | SND-15 |
+| SC-15 (C) | 2:41–2:50 | cờ và đoàn người (minh họa: tranh cung đình 1662) | `VA-05`, `VA-01` | — |
+| SC-16 (C) | 2:50–3:08 | nền mờ; chữ A scholar writes | `VA-01` | SND-16 |
+| SC-17 (S) | 3:08–3:19 | lia từ đầu đề chữ Hán sang trái | `VA-01` | SND-17 |
+| SC-18 (S) | 3:19–3:29 | tới tường thành, nối sang chi tiết | `VA-01`, `VA-03` | SND-18 |
+| SC-19 (S) | 3:29–3:41 | rời tường thành, nối vào cuộn đang lia chậm | `VA-03`, `VA-01` | SND-19 |
+| SC-20 (S) | 3:41–4:11 | lia dài 22 giây; dừng ở làng (39%) và cầu đá (55%) | `VA-01` | SND-20–21 |
+| SC-21 (S) | 4:11–4:24 | tới núi, nối sang cảnh núi Thái | `VA-01`, `VA-02` | SND-22 |
+| SC-22 (S) | 4:24–4:43 | nghiêng từ chân núi lên chùa | `VA-02` | SND-23–24 |
+| SC-23 (C) | 4:43–5:05 | giữ toàn khung, tối nhẹ | `VA-02` | SND-25 |
+| SC-24 (C) | 5:05–5:14 | kéo lùi toàn cuộn, giữ một nhịp lặng | `VA-01` | SND-26 |
+| SC-25 (C) | 5:14–5:30 | mờ cuộn; hiện một trang tranh của Vương Huy (1692) | `VA-01` | — |
+| SC-26 (C) | 5:30–5:48 | tường thành mờ thành bản đồ nền | `VA-01`, `VA-05` | — |
+| SC-27 (C) | 5:48–5:57 | ba tấm hiện dần: nháp, rồi duyệt | `VA-06` | SND-27 |
+| SC-28 (C) | 5:57–6:05 | tấm thứ ba hiện: bản chính trên lụa | `VA-06`, `VA-07` | SND-28 |
+| SC-29 (C) | 6:05–6:20 | phóng vào nét vẽ người và ngựa | `VA-07` | — |
+| SC-30 (C) | 6:20–6:43 | tối dần: bộ tranh bị cất đi | `VA-04` | SND-29 |
+| SC-31 (C) | 6:43–6:50 | thang 1689, 1751 (62 năm), 1764–1770 hiện dần | `VA-08b` | SND-30 |
+| SC-32 (C) | 6:50–7:02 | hình vần với SC-1: người dưới lọng vàng của cuộn Càn Long, rồi cuộn sáu | `VA-09`, `VA-10` | — |
+| SC-33 (I) | 7:02–7:13 | ba cuộn cạnh nhau | `VA-01`, `VA-09`, `VA-10` | SND-31 |
+| SC-34 (I) | 7:13–7:27 | đẩy rất chậm | `VA-02` | SND-32 |
+| SC-35 (I) | 7:27–7:36 | giữ; A scholar writes | `VA-02` | — |
+| SC-36 (A) | 7:36–7:44 | tối dần, từng dòng hiện chậm | `VA-02` | SND-33 |
+| SC-37 (A) | 7:44–7:54 | kéo lùi toàn cuộn, để trống một nhịp | `VA-01` | SND-34 |
+| SC-38 (A) | 7:54–8:01 | thẻ hồ sơ hai lớp 4 s (CH-9); SFX-05 rồi SFX-07 |  | SND-35–36 |
 
 ## 2. Hình mới thêm cho video (owner duyệt tải thêm, 2026-11-15)
 Tất cả là ảnh bảo tàng thật từ Open Access của Met, miền công cộng (hồ sơ ở [`evidence/met-illustration-records.json`](evidence/met-illustration-records.json), SRC-408). Ảnh cuộn Càn Long (VA-09, 10, 12, 13) là cuộn thật của Met, nhưng khác cuộn ba; chữ trên hình phải ghi cuộn nào.

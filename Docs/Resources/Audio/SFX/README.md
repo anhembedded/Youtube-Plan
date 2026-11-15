@@ -1,8 +1,8 @@
-# Thư viện Tiếng động Dùng chung Cấp Dự án (`SFX-01` đến `SFX-46`)
+# Thư viện Tiếng động Dùng chung Cấp Dự án (`SFX-01` đến `SFX-47`)
 
 | Trường | Giá trị |
 | :--- | :--- |
-| Phiên bản | 1.5 (2026-11-15): đăng ký `SFX-34` đến `SFX-46` cho video cuộn Nam tuần của AMN-8 (chưa tạo; D-107) · 1.4 (2026-11-15): thêm `SFX-09` đến `SFX-33` cho AMN-13 (chiến tranh trên biển, radar, phòng họp, văn phòng; do owner tạo bằng ElevenLabs theo prompt ở Storyboard-0.3 mục 5.3, D-100) · 1.3 (2026-11-11): Bổ sung `SFX-08` (`'bowl'`, chuông xoay Mật tông / chuông đồng thiền trầm ngân sâu cho hiện vật Phật giáo) · 1.2 (2026-11-11): `SFX-07` · 1.1 (2026-11-11): `SFX-06` · 1.0 (2026-11-07) |
+| Phiên bản | 1.6 (2026-11-15): đăng ký `SFX-47` (bước chân trên đường đất) cho video cuộn Nam tuần · 1.5 (2026-11-15): đăng ký `SFX-34` đến `SFX-46` cho video cuộn Nam tuần của AMN-8 (chưa tạo; D-107) · 1.4 (2026-11-15): thêm `SFX-09` đến `SFX-33` cho AMN-13 (chiến tranh trên biển, radar, phòng họp, văn phòng; do owner tạo bằng ElevenLabs theo prompt ở Storyboard-0.3 mục 5.3, D-100) · 1.3 (2026-11-11): Bổ sung `SFX-08` (`'bowl'`, chuông xoay Mật tông / chuông đồng thiền trầm ngân sâu cho hiện vật Phật giáo) · 1.2 (2026-11-11): `SFX-07` · 1.1 (2026-11-11): `SFX-06` · 1.0 (2026-11-07) |
 | Trạng thái | **Chính thức (Official)** — Dùng chung cho mọi ngách (AMN-8, AMN-4, AMN-5, AMN-6, AMN-9,...) |
 | Thư mục lưu file | `Docs/Resources/Audio/SFX/` |
 | Công cụ sử dụng | `.agents/skills/produce-video/scripts/render_lib.py` (`R.sound(kind, t, dur, db)`) |
@@ -17,7 +17,7 @@
 
 ---
 
-## 1. Sổ Đăng ký Chỉ mục Tiếng động (`SFX-01` đến `SFX-46`)
+## 1. Sổ Đăng ký Chỉ mục Tiếng động (`SFX-01` đến `SFX-47`)
 
 Mọi video trong bất kỳ ngách nào khi cần gọi hiệu ứng âm thanh đều sử dụng chung mã ID và khóa gọi (`kind`) tại bảng này:
 
@@ -69,6 +69,7 @@ Mọi video trong bất kỳ ngách nào khi cần gọi hiệu ứng âm thanh 
 | **`SFX-44`** | `'stream_village'` | `SFX-44_stream-village.mp3` | **`-30 dB`** | **AMN-8 video cuộn Nam tuần (chưa tạo, owner tạo bằng ElevenLabs):** suối dưới cầu đá, làng xa (SND-14, 18). Prompt và thời lượng: [Sound-Design §2](../../../Niches/AMN-8_Museum-Object-Stories/Videos/southern-tour-scrolls-2026/Sound-Design.md) |
 | **`SFX-45`** | `'drone_low'` | `SFX-45_drone-low.mp3` | **`-26 dB`** | **AMN-8 video cuộn Nam tuần (chưa tạo, owner tạo bằng ElevenLabs):** nền trầm dâng rồi tắt (SND-02, 11, 15, 32). Prompt và thời lượng: [Sound-Design §2](../../../Niches/AMN-8_Museum-Object-Stories/Videos/southern-tour-scrolls-2026/Sound-Design.md) |
 | **`SFX-46`** | `'route_draw'` | `SFX-46_route-draw.mp3` | **`-28 dB`** | **AMN-8 video cuộn Nam tuần (chưa tạo, owner tạo bằng ElevenLabs):** nét bút vẽ đường trên giấy (SND-09, 12, 13). Prompt và thời lượng: [Sound-Design §2](../../../Niches/AMN-8_Museum-Object-Stories/Videos/southern-tour-scrolls-2026/Sound-Design.md) |
+| **`SFX-47`** | `'footsteps_path'` | `SFX-47_footsteps-path.mp3` | **`-30 dB`** | **AMN-8 video cuộn Nam tuần (chưa tạo, owner tạo bằng ElevenLabs):** bước chân một người trên đường đất (SND-19, 20). Prompt và thời lượng: [Sound-Design §2](../../../Niches/AMN-8_Museum-Object-Stories/Videos/southern-tour-scrolls-2026/Sound-Design.md) |
 
 ---
 
