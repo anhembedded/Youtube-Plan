@@ -2,11 +2,11 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.1 (2026-11-15) |
-| Status | Draft — owner chọn hướng này (*"Cuộn Nam tuần."*, chat, 2026-11-15) trong ba ứng viên video dài; **hình thức video dài và khung ngang chưa được duyệt** ([Q-028](../../../../README.md#5-open-question-register), PB-39): chưa viết kịch bản, chưa dựng |
-| Task | Chưa lập task con; lập sau khi owner trả lời Q-028 |
+| Version | 0.2 (2026-11-15: owner trả lời Q-028, D-104; thêm SRC-406, kho ảnh, PB-43) · 0.1 (2026-11-15) |
+| Status | Draft — owner chọn hướng này (*"Cuộn Nam tuần."*) và trả lời Q-028 (*"chỉ video này, 16:9, cứ làm đi"*, [D-104](../../../../Decisions/D-104_amn8-one-long-video-southern-tour-16x9.md)); chưa viết kịch bản vì còn PB-30 (nguồn độc lập), PB-42 (lai lịch trước 1970) và PB-24 (kiểm ảnh) |
+| Task | Chưa lập task con; lập khi mở khâu kịch bản |
 | Subject | Ba cuộn tranh ngang của Met: `1979.5a–d` (Khang Hy, cuộn 3), `1984.16a–c` (Càn Long, cuộn 4), `1988.350a–d` (Càn Long, cuộn 6), tổng cộng 53 ảnh phụ miền công cộng ([SRC-402](Sources.md)) |
-| Next step | Owner trả lời Q-028; tìm nguồn thứ hai độc lập và lai lịch từng cuộn (PB-30, PB-42); kiểm ảnh phụ để chốt dữ kiện (PB-24); rồi lập dàn cảnh |
+| Next step | Tìm lai lịch từng cuộn (PB-42) và nguồn độc lập thứ hai (PB-30); kiểm hướng đọc ảnh toàn cuộn và ảnh chi tiết (F-54, F-55); lập dàn cảnh; rồi kịch bản S-2 |
 
 **Câu chuyện của video này:** hai vị hoàng đế, ông và cháu nội, mỗi người cho vẽ lại một chuyến đi của mình trên cuộn lụa dài tới hai chục mét, và cả hai bộ đều tản ra khỏi cung; ba cuộn nay nằm trong cùng một bảo tàng ở New York. Người xem được dẫn đi dọc theo cuộn, từ tường thành Tế Nam tới núi Thái, bằng chi tiết thấy được trong ảnh bảo tàng.
 
@@ -15,7 +15,7 @@
 | :--- | :--- |
 | Khán giả và lời hứa | Người thích lịch sử vật thật và văn hóa châu Á; tiếng Anh trước, bản tiếng Việt cùng kịch bản (D-053). Lời hứa: đi dọc một cuộn tranh 14 mét như đi cùng đoàn tuỳ tùng của một hoàng đế năm 1689, và biết bức tranh ấy được làm ra thế nào. |
 | Insight | Nháp, chờ nguồn thứ hai (PB-30). Theo trang dự án của Met và Columbia (nêu kèm "a scholar writes"): cuộn tranh không chỉ ghi một chuyến đi mà còn nói với người xem vị vua muốn được thấy như thế nào; và cháu nội làm lại một bộ khác sau ông nội. |
-| Định dạng | **Chưa duyệt.** Đề xuất: video dài khoảng 10 phút, khung ngang 16:9, kèm vài Shorts dọc cắt ra (PB-39, Q-028). |
+| Định dạng | Đã duyệt (D-104): một video dài, khung ngang 16:9, chỉ video này; khoảng 10 phút là đề nghị; nhạc nền, Shorts dọc cắt ra và nền tảng đăng chưa quyết. |
 | Khác video 01 đến 08 | Dạng chuyện *một hành trình đi dọc một cuộn tranh* và *ông và cháu*, ba hiện vật cùng một bảo tàng; ảnh ngang dài thay ảnh dọc. |
 | Không làm | Nói động cơ hay cảm xúc của Khang Hy hay Càn Long khi nguồn không nói; nêu tên họa sư hay người trong tranh khi nguồn không nêu; nêu nơi giữ các cuộn khác khi chưa có nguồn có ngày; chấm điểm hai vua hay phán xét triều Thanh; nhạc Trung Hoa giả; dùng khẳng định "Kể" nào chưa có hai nguồn độc lập. |
 | Xong khi | Mọi PB có trạng thái; hai lăng kính kiểm; owner đọc to và duyệt kịch bản, rồi bản dựng. |
@@ -54,14 +54,15 @@ Trạng thái: Met, Partly, Not yet, Waiting. Quy tắc cố định của cả 
 | PB-8 | **[Ranh giới dữ kiện]** Số đo, năm, số hiệu và tên người vẽ là hồ sơ Met (SRC-402), nêu kèm "the museum's record says"; chuyến 1689, quy trình vẽ, hai bộ và số phận bộ Càn Long là lời của dự án Met–Columbia (SRC-403, SRC-404), nêu kèm "a Met and Columbia teaching project says"; mọi dòng "Diễn giải" của bảng F-nn (F-12, F-14, vế sau F-17) nêu kèm "a scholar writes", không nói như sự thật | R-14, R-17, A10, DS-2, CH-7 | Bảng F-nn, cột Mức | Not yet |
 | PB-9 | **[Đa dạng dạng chuyện]** Dạng chuyện *đi dọc một cuộn tranh* (hành trình, ông và cháu), khác video 01 đến 08 | R-16 | Dàn cảnh so với video trước | Not yet |
 | PB-24 | **[Hình chứng minh lời hứa]** Câu tả cái thấy trong cuộn (ví dụ bò ở đầu hành trình, chùa, thuyền ngự) chỉ dùng sau khi thấy trong một ảnh phụ của Met; không vẽ lại cuộn; không ảnh AI; F-20 và mọi chi tiết "người trong tranh" chờ bước này | AX-6, CH-9 | Đối chiếu từng câu với ảnh phụ | Not yet |
-| PB-27 | **[Loại hiện vật: cuộn ngang dài]** Lia theo một đường thẳng trên cùng một mặt phẳng tranh, không cắt nhảy giữa hai góc cận rời nhau (AX-12 b); ảnh phụ 4000 × 3000 px nên giới hạn mức phóng; không diễn hoạt người trong tranh | AX-12, CH-8 | Bản dựng, bộ kiểm khung hình | Not yet |
+| PB-27 | **[Loại hiện vật: cuộn ngang dài]** Lia theo một đường thẳng trên cùng một mặt phẳng tranh, không cắt nhảy giữa hai góc cận rời nhau (AX-12 b); cuộn 3 có ảnh toàn cuộn 56.250 × 2.858 px nên lia liên tục dọc cuộn được (bản nửa độ phân giải `VA-01` trong repo, bản gốc 117,65 MiB giữ ngoài repo theo D-028), kiểm hướng đọc trước (F-55); cuộn 4 và 6 độ phân giải thấp hơn nhiều (F-51), phóng ít; không diễn hoạt người trong tranh | AX-12, CH-8 | Bản dựng, bộ kiểm khung hình | Not yet |
 | PB-28 | **[Âm thanh]** Bộ tiếng động chung của kênh (`CH-11`, D-039); không nhạc Trung Hoa giả; có dùng nhạc nền cho video dài hay không là phần của Q-028 | CH-11, D-039 | Kiểm hỗn hợp âm thanh | Waiting: Q-028 |
 | PB-29 | **[Giọng về hai vua và triều Thanh]** Trung lập: kể điều nguồn nói, không khen chê triều Thanh hay hai vua, không dùng từ ngợi ca hay chê rỗng; phần học giả đọc ý nghĩa chính trị của bộ tranh (F-12, F-17) nêu là cách đọc của học giả | CH-7, CH-13, C5 b | Đọc kịch bản | Not yet |
-| PB-30 | **[Nguồn ngoài bản ghi]** Chuyện chỉ có một nguồn gốc (SRC-403 và SRC-404 cùng một dự án, "không độc lập"); cần nguồn thứ hai độc lập: sách Hearn 2008 (bài của Hearn nói về nguồn đương thời và cách làm việc của Vương Huy), bản ghi Met, bài NEH (đều chưa đọc được, SRC-405). Tới đó mọi câu "Kể" nói kèm "a Met and Columbia project says" | R-14, A10, DS-2 | `Sources.md`, Facts.md §4 | Waiting: chưa có nguồn thứ hai |
-| PB-39 | **[Cổng hình thức]** Video này là video dài khoảng 10 phút, khung ngang; D-012 đặt video dài sau khi kênh có thu nhập; chưa có quyết định của owner (Q-028) nên **không viết kịch bản dài, không dựng**; xong khi có quyết định ghi bằng D-nnn, kèm khung hình, độ dài, nhạc nền, nền tảng, và cách cắt Shorts | D-012, C3, R-18 | Q-028 đóng | Waiting: Q-028 |
+| PB-30 | **[Nguồn ngoài bản ghi]** Chuyện có hai tác giả (Hearn/Columbia, SRC-403 và SRC-404; Hindley/NEH, SRC-406) nhưng **cùng gốc dự án Met–Columbia**, chưa độc lập đầy đủ; cần nguồn độc lập: sách Hearn 2008 (bài của Hearn nói về nguồn đương thời và cách làm việc của Vương Huy), bản ghi Met, trang triển lãm 2002 (chưa đọc được, SRC-405). Tới đó mọi câu "Kể" nói kèm "a Met and Columbia project says" hoặc "a 2009 NEH article says" | R-14, A10, DS-2 | `Sources.md`, Facts.md §6 | Partly: hai tác giả cùng gốc |
+| PB-39 | **[Cổng hình thức]** Video dài, khung ngang 16:9, chỉ video này ([D-104](../../../../Decisions/D-104_amn8-one-long-video-southern-tour-16x9.md), Q-028 đóng 2026-11-15); D-012 và D-046 giữ nguyên cho video khác; chưa quyết: nhạc nền, Shorts dọc cắt ra, độ dài chính xác (khoảng 10 phút là đề nghị), nền tảng đăng | D-012, D-046, C3, R-18 | D-104 | Met |
 | PB-40 | **[Số đo và năm]** Chiều dài đổi sang mét từ bản ghi (F-01 khoảng 13,9 m, F-02 khoảng 11 m, F-03 khoảng 20 m, F-03 chỉ nói tròn vì bản ghi lệch 1,4 cm); "datable to 1698" nói là "khoảng năm 1698" | R-8, AX-4 | Đối chiếu F-01 đến F-03 | Not yet |
 | PB-41 | **[Nơi giữ các cuộn khác]** Không nêu tên bảo tàng khác hay tình trạng "mất" của cuộn nào cho tới khi có nguồn có ngày (F-35) | R-8, R-14 | Đọc kịch bản | Not yet |
 | PB-42 | **[Lai lịch: quy tắc nguồn gốc của kênh, `CH-6`]** `CH-6` chỉ nhận hiện vật có nguồn gốc sạch trước 1970; ba cuộn vào Met năm 1979, 1984 và 1988 và bản ghi không nêu lai lịch (F-04); phải tìm lai lịch trước 1970 của từng cuộn, hoặc owner quyết nới như D-051 đã nới cho Đông Sơn | R-15, DS-7, CH-6 | Lai lịch có nguồn, hoặc D-nnn của owner | Waiting: chưa có lai lịch |
+| PB-43 | **[Khung ngang 16:9]** Dựng ở khung ngang (ví dụ 1920 × 1080) bằng profile của vidkit, không số cứng của kênh dọc (`vidkit-code-rules` mục 9); kiểm vidkit có dựng được khung ngang và chữ trong vùng an toàn ngang trước khi viết kịch bản dài; không đụng quy tắc dọc của video khác | D-104, C3 | `video-new` rồi `video-build --lint-only` thử với khung ngang | Not yet |
 
 ## 1b. Trải nghiệm người xem
 | AX | Ở đâu trong video này | PB | Đọc sau khi đăng |
@@ -115,7 +116,7 @@ Trạng thái: Met, Partly, Not yet, Waiting. Quy tắc cố định của cả 
 
 ## 3. Open points
 - **Q-028** (owner): làm video dài một lần, khung ngang, nhạc nền; cần D-nnn trước khi viết kịch bản.
-- **Nguồn thứ hai độc lập** (PB-30): đọc sách Hearn 2008 hoặc bản ghi Met khi trang cho đọc; hoặc owner tải bản PDF của sách.
+- **Nguồn độc lập thật sự** (PB-30): đọc sách Hearn 2008 hoặc bản ghi Met khi trang cho đọc; hoặc owner tải bản PDF của sách.
 - **Lai lịch trước 1970 của ba cuộn** (PB-42): tìm trong bản ghi Met ("Provenance") hoặc sách Hearn; nếu không có thì hỏi owner có nới `CH-6` như D-051 không.
-- **Ảnh phụ:** tải và xem 53 ảnh phụ, lập sổ VA-nn, kiểm F-20 (PB-24).
+- **Ảnh phụ:** đã tải và xem sơ 53 ảnh (Facts §5); còn lập sổ VA-nn đầy đủ khi viết kịch bản, kiểm F-20, F-54, F-55 (PB-24).
 - Bản tiếng Việt (D-048): cùng kịch bản (D-053).
