@@ -35,7 +35,7 @@
 | [EPIC-013E](completed/EPIC-013E_ruler-timeline.md) | FX-15 có kiểu `ruler`: thước có vạch, đoạn đứt, vùng gạch chéo cho khoảng nguồn im, đường kích thước | EPIC-013A, EPIC-013B | 🟡 | ✅ Done (2026-11-15) |
 | [EPIC-013F](completed/EPIC-013F_museum-label-map.md) | Bản đồ do bộ công cụ vẽ có kiểu nhãn bảo tàng: giấy, bờ biển mảnh, khung chia vạch, thang tỉ lệ, tuyến mực đứt nét; luật biên giới theo gói | EPIC-013A, EPIC-013B; D-022, D-083, D-108, VK-72 | 🔴 | ✅ Done (2026-11-15) |
 | [EPIC-013G](incomplete/EPIC-013G_pack-values-and-trial.md) | AMN-8: gói ghi giá trị bản sắc đã duyệt; video cuộn Nam tuần dựng thử và owner duyệt trên máy. Phiên của ngách AMN-8 làm | EPIC-013A đến EPIC-013F | 🟡 | Planned |
-| [EPIC-013H](incomplete/EPIC-013H_amn13-pack-values-and-trial.md) | AMN-13: gói ghi giá trị bản sắc đã duyệt; cảnh mẫu dựng thử và owner duyệt. Phiên của ngách AMN-13 làm | EPIC-013A đến EPIC-013E (EPIC-013F nếu đã có) | 🟡 | Planned |
+| [EPIC-013H](incomplete/EPIC-013H_amn13-pack-values-and-trial.md) | AMN-13: gói ghi giá trị bản sắc đã duyệt; cảnh mẫu dựng thử và owner duyệt. Phiên của ngách AMN-13 làm | EPIC-013A đến EPIC-013E (EPIC-013F nếu đã có) | 🟡 | In progress |
 
 ## 4. Phase exit criteria
 | Phase | Required outcome | Evidence required to close |

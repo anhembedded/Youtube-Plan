@@ -44,7 +44,7 @@ gantt
 | [EPIC-013E](completed/EPIC-013E_ruler-timeline.md) | Thang thời gian kiểu thước (FX-15) | `main` | 🟡 | 🟢 Done | None |
 | [EPIC-013F](completed/EPIC-013F_museum-label-map.md) | Kiểu bản đồ nhãn bảo tàng (FX-08) | `main` | 🔴 | 🟢 Done | None |
 | [EPIC-013G](incomplete/EPIC-013G_pack-values-and-trial.md) | AMN-8: ghi giá trị vào gói, dựng thử, owner duyệt (phiên ngách AMN-8) | `main` | 🟡 | 🟡 In progress | None |
-| [EPIC-013H](incomplete/EPIC-013H_amn13-pack-values-and-trial.md) | AMN-13: ghi giá trị vào gói, dựng thử, owner duyệt (phiên ngách AMN-13) | `main` | 🟡 | 🔵 Planned | None |
+| [EPIC-013H](incomplete/EPIC-013H_amn13-pack-values-and-trial.md) | AMN-13: ghi giá trị vào gói, dựng thử, owner duyệt (phiên ngách AMN-13) | `main` | 🟡 | 🟡 In progress | None |
 
 ---
 
