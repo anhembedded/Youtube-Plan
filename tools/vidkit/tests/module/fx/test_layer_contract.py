@@ -7,7 +7,7 @@ from tests.fakes.doubles import flat_footage, make_ctx, make_picture
 from vidkit.core import PillowCanvas
 from vidkit.core import CameraBox, CameraKey, FocusCropPlanner, PaddedLanczosSampler, PlannedCameraFactory
 from vidkit.fx import (ImageLayer, InfoCard, Loupe, MapJourney, PanTiltReveal, QuestionCard, ScaleBracket, SourceLineLayer, SplitCompare, Spotlight, SubtitleLayer,
-                       TextLayer, Timeline, TwoLayerCard, DetailGrid, FootageLayer, GridCell)
+                       TextLayer, Timeline, TwoLayerCard, DetailGrid, FootageLayer, GridCell, Track, TrackAnimation)
 from vidkit.core import PillowFrameBlender, SmoothStep
 from vidkit.scene import Crossfade, DissolveLayer, FnLayer, Layer
 
@@ -27,6 +27,7 @@ SAMPLES = {ImageLayer: lambda: ImageLayer(make_picture(), SPAN, "The Met"), Text
            TwoLayerCard: lambda: TwoLayerCard(["Short sword", "The Met"], SPAN), MapJourney: lambda: MapJourney(CAMERA, [(100, 100), (300, 200)], SPAN),
            DetailGrid: lambda: DetailGrid(PIC, BOX, PIC, [GridCell(BOX, "A", 0.5), GridCell(BOX, "B", 1.0)], PaddedLanczosSampler(), "The Met | The Met", SPAN),
            FootageLayer: lambda: FootageLayer(flat_footage([(120, 90, 60)] * 40), PaddedLanczosSampler(), "NARA", SPAN, grain=0.1, vignette=0.3, fade=(0.5, 0.5)),
+           TrackAnimation: lambda: TrackAnimation(CAMERA, [Track(((100, 100), (300, 200)), 0.0, 2.0), Track(((120, 100), (320, 220)), 0.5, 2.5, "shot")], SPAN),
            Timeline: lambda: Timeline([("ca. 5th c. BCE", "this sword"), ("19th century", "later swords")], SPAN, figure=("2,000+", "YEARS")),
            SubtitleLayer: lambda: SubtitleLayer([(0.0, 3.0, "Look at the handle, not the blade.")], SPAN),
            FnLayer: lambda: FnLayer(lambda t: Image.new("RGB", (270, 480), (30, 40, 50)), SPAN)}

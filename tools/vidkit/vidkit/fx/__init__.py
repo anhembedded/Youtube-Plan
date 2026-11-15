@@ -2,8 +2,10 @@
 from .contracts.card_painter import CardPainter
 from .contracts.motion import Motion
 from .contracts.overlay import Overlay
+from .contracts.track_snapper import TrackSnapper
 from .models.card_line import CARD_STYLES, CardLine
 from .models.grid_cell import GridCell
+from .models.track import TRACK_KINDS, Track
 from .impl.cards import InfoCard, QuestionCard, TwoLayerCard
 from .impl.detail_grid import DetailGrid
 from .impl.footage_layer import FootageLayer
@@ -13,6 +15,7 @@ from .impl.map_journey import MapJourney
 from .impl.micro_push import MicroPush
 from .impl.panel_card_painter import PanelCardPainter
 from .impl.pan_tilt_reveal import PanTiltReveal
+from .impl.ridge_snapper import RidgeSnapper
 from .impl.scale_bracket import ScaleBracket
 from .impl.source_line_layer import SourceLineLayer
 from .impl.subtitle_layer import SubtitleLayer
@@ -20,7 +23,8 @@ from .impl.split_compare import SplitCompare
 from .impl.spotlight import Spotlight
 from .impl.text_layer import TextLayer
 from .impl.timeline import Timeline
+from .impl.track_animation import TrackAnimation
 from .impl.transitions import SoftOpen, Wipe
 
-__all__ = ["CARD_STYLES", "CardLine", "CardPainter", "DetailGrid", "FootageLayer", "GridCell", "ImageLayer", "InfoCard", "Loupe", "MapJourney", "MicroPush", "Motion", "Overlay", "PanTiltReveal", "PanelCardPainter", "QuestionCard", "ScaleBracket", "SoftOpen",
-           "SourceLineLayer", "SplitCompare", "SubtitleLayer", "Spotlight", "TextLayer", "Timeline", "TwoLayerCard", "Wipe"]
+__all__ = ["CARD_STYLES", "CardLine", "CardPainter", "DetailGrid", "FootageLayer", "GridCell", "ImageLayer", "InfoCard", "Loupe", "MapJourney", "MicroPush", "Motion", "Overlay", "PanTiltReveal", "PanelCardPainter", "QuestionCard", "RidgeSnapper", "ScaleBracket", "SoftOpen",
+           "SourceLineLayer", "SplitCompare", "SubtitleLayer", "Spotlight", "TextLayer", "TRACK_KINDS", "Timeline", "Track", "TrackAnimation", "TrackSnapper", "TwoLayerCard", "Wipe"]

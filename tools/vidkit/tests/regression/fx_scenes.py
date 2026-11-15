@@ -12,7 +12,7 @@ from PIL import Image, ImageDraw
 from tests.fakes.doubles import FakeFootageClip, make_ctx, make_picture
 from vidkit.core import (CameraBox, CameraKey, FocusCropPlanner, PaddedLanczosSampler, PillowCanvas, PillowFrameBlender, PlannedCameraFactory, SmoothStep)
 from vidkit.fx import (ImageLayer, InfoCard, Loupe, MapJourney, MicroPush, PanTiltReveal, QuestionCard, ScaleBracket, SoftOpen, SplitCompare, Spotlight,
-                       SubtitleLayer, Timeline, TwoLayerCard, Wipe, DetailGrid, FootageLayer, GridCell)
+                       SubtitleLayer, Timeline, TwoLayerCard, Wipe, DetailGrid, FootageLayer, GridCell, Track, TrackAnimation)
 from vidkit.scene import Crossfade
 
 GOLDEN = Path(__file__).parent / "golden" / "fx"
@@ -75,6 +75,7 @@ def cases() -> dict[str, tuple]:
         "FX-12": (blended(SoftOpen(PillowFrameBlender()), 0.4), blended(SoftOpen(PillowFrameBlender()), 0.0)),
         "FX-13": (blended(Wipe()), blended(Wipe(), 0.0)),
         "FX-17": (frame_of(FootageLayer(archive_film(), sampler(), "NARA", SPAN, grain=0.08, vignette=0.45, seed=3)), frame_of(plain)),
+        "FX-18": (frame_of(base(), TrackAnimation(CAM, [Track(((100, 100), (240, 200), (340, 190)), 0.5, 3.0, colour=(30, 90, 170), width=6), Track(((110, 90), (330, 200)), 1.5, 3.0, "shot", colour=(214, 150, 20), width=6)], SPAN)), frame_of(base())),
         "FX-16": (frame_of(DetailGrid(PIC, BOX, OTHER, [GridCell(BOX, "ROBE", 0.5), GridCell((250, 60, 380, 200), "HEAD", 1.0), GridCell((240, 50, 390, 210), "EAR", 1.5),
                                                         GridCell((0, 0, 400, 300), "WHOLE", 5.0, 1.05)], sampler(), "A | B", SPAN)), frame_of(base())),
         "FX-15": (frame_of(base(), Timeline([("ca. 5th-2nd c. BCE", "this sword"), ("19th century", "similar swords")], SPAN, figure=("2,000+", "YEARS"))), frame_of(base())),

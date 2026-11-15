@@ -4,13 +4,13 @@ from __future__ import annotations
 import dataclasses
 
 from vidkit.core import DictRegistry, Registry, VidkitError
-from vidkit.fx import (CARD_STYLES, CardLine, DetailGrid, FootageLayer, GridCell, Timeline, ImageLayer, InfoCard, Loupe, MapJourney, MicroPush, PanTiltReveal, QuestionCard, ScaleBracket, SplitCompare, Spotlight, TwoLayerCard)
+from vidkit.fx import (CARD_STYLES, CardLine, DetailGrid, FootageLayer, GridCell, Timeline, ImageLayer, InfoCard, Loupe, MapJourney, MicroPush, PanTiltReveal, QuestionCard, RidgeSnapper, ScaleBracket, SplitCompare, Spotlight, Track, TrackAnimation, TwoLayerCard)
 from vidkit.scene import Layer
 
 from ..contracts.video_builder import LayerFactory
 from ..models.video_build import SceneScope
 
-__all__ = ["BracketFactory", "CardFactory", "FootageFactory", "GridFactory", "JourneyFactory", "LoupeFactory", "PanFactory", "PushFactory", "SpotlightFactory", "SplitFactory", "TimelineFactory", "standard_layer_registry"]
+__all__ = ["BracketFactory", "CardFactory", "FootageFactory", "GridFactory", "JourneyFactory", "LoupeFactory", "PanFactory", "PushFactory", "SpotlightFactory", "SplitFactory", "TimelineFactory", "TrackFactory", "standard_layer_registry"]
 
 
 def need(spec: dict, key: str, scope: SceneScope):
@@ -217,6 +217,31 @@ class FootageFactory(LayerFactory):
         return FootageLayer(clip, scope.sampler, scope.source, span, speed=speed, fade=fade, seed=int(spec.get("seed", 0)), **extra)
 
 
+class TrackFactory(LayerFactory):
+    """FX-18: `{"fx": "FX-18", "camera": "main", "picture": "VA-20", "tracks": [{"points": [[x, y], ...], "start": 2.0, "until": {"say": "..."}, "kind": "trail", "colour": [200, 40, 30], "width": 5,
+    "head": 8, "linger": 2, "tail": 0.35, "snap": 0.012}, ...]}`: ships (`trail`) and shots (`shot`) that move along their tracks over the chart seen through the scene's camera `main`.
+    `start` and `until` are scene seconds or `say` moments; `snap` (a share of the picture width, off when left out) lays hand-read points on the printed line, and needs the `picture`
+    the camera shows. Only `points`, `start` and `until` are required (VK-66).
+
+    >>> TrackFactory().make.__name__
+    'make'
+    """
+
+    def make(self, spec: dict, scope: SceneScope) -> Layer:
+        snapper = RidgeSnapper(scope.pictures[need(spec, "picture", scope)]) if any("snap" in t for t in need(spec, "tracks", scope)) else None
+        return TrackAnimation(scope.cameras[need(spec, "camera", scope)], [self._track(t, scope, snapper) for t in spec["tracks"]], span_of(spec, scope))
+
+    @staticmethod
+    def _track(entry: dict, scope: SceneScope, snapper) -> Track:
+        points = [(float(x), float(y)) for x, y in need(entry, "points", scope)]
+        if "snap" in entry:
+            points = snapper.snap(points, float(entry["snap"]))
+        extra = {k: float(entry[k]) for k in ("width", "head", "linger", "tail") if k in entry}
+        if "colour" in entry:
+            extra["colour"] = tuple(int(v) for v in entry["colour"])
+        return Track(tuple(points), scope.at(need(entry, "start", scope)), scope.at(need(entry, "until", scope)), str(entry.get("kind", "trail")), **extra)
+
+
 class TimelineFactory(LayerFactory):
     """FX-15: `{"fx": "FX-15", "entries": [["heading", "line"], ...], "figure": ["2,000+", "YEARS"]}`.
 
@@ -234,14 +259,14 @@ CARDS = (("FX-07", InfoCard), ("FX-09", QuestionCard), ("FX-10", TwoLayerCard))
 
 
 def standard_layer_registry() -> Registry:
-    """The layer factories of the catalogue by effect ID (FX-01 to FX-10, FX-15 to FX-17); a new effect is one more `register` call (VK-14).
+    """The layer factories of the catalogue by effect ID (FX-01 to FX-10, FX-15 to FX-18); a new effect is one more `register` call (VK-14).
 
     >>> standard_layer_registry().names()[:3]
     ['FX-01', 'FX-02', 'FX-03']
     """
     registry = DictRegistry()
     for fx_id, factory in (("FX-01", PushFactory), ("FX-02", PanFactory), ("FX-03", SpotlightFactory), ("FX-04", BracketFactory), ("FX-05", LoupeFactory),
-                           ("FX-06", SplitFactory), ("FX-08", JourneyFactory), ("FX-15", TimelineFactory), ("FX-16", GridFactory), ("FX-17", FootageFactory)):
+                           ("FX-06", SplitFactory), ("FX-08", JourneyFactory), ("FX-15", TimelineFactory), ("FX-16", GridFactory), ("FX-17", FootageFactory), ("FX-18", TrackFactory)):
         registry.register(fx_id, factory)
     for fx_id, card in CARDS:
         registry.register(fx_id, lambda card=card: CardFactory(card))

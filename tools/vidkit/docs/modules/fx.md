@@ -6,7 +6,7 @@
 - **Việc của mô-đun:** các lớp hiệu ứng và chuyển cảnh trực quan, mỗi hiệu ứng một class có mã `FX-nn` (D-078): chuyển động của ảnh, lia camera, rọi sáng, thước đo, kính lúp, so sánh hai ảnh, ba loại thẻ, hành trình trên bản đồ, và hai chuyển cảnh (mở mềm, quét).
 - **Không làm:** nội dung riêng của kênh (chữ trong thẻ, quy tắc "bản đồ không vẽ biên giới", trần tốc độ đẩy, nhãn nào đi với cảnh nào): là dữ liệu hay quy tắc của gói ngách (D-076, D-077). Không đọc tệp, không tạo camera hay bộ lấy mẫu (nhận qua hàm khởi tạo).
 - **Phụ thuộc:** `core` và `scene` qua gói gốc, Pillow để vẽ hình; không nhập mô-đun nào khác.
-- **Yêu cầu phục vụ:** VK-04, VK-05, VK-06, VK-11, VK-13, VK-14, VK-63; D-076, D-078, D-101.
+- **Yêu cầu phục vụ:** VK-04, VK-05, VK-06, VK-11, VK-13, VK-14, VK-63, VK-66; D-076, D-078, D-101, D-115.
 - **Giới hạn:** bản đầu: mỗi hiệu ứng làm phần kỹ thuật chung, chưa chỉnh mắt nhìn; sổ đăng ký hiệu ứng nằm ở `project` (`standard_layer_registry`, `standard_transition_registry`, một nhà máy cho mỗi `FX-nn`, EPIC-009P đến V); mỗi tệp tối đa 400 dòng, mỗi hàm 40 dòng.
 - **Xong khi:** owner duyệt từng hiệu ứng qua clip mẫu; mọi hiệu ứng có ảnh vàng (đã có), test hợp đồng chung tự chạy (đã có), thiết kế qua rà soát độc lập.
 - **Chờ:** nhận xét của owner; rà soát độc lập (D-070).
@@ -28,6 +28,7 @@ classDiagram
   class Overlay { <<abstract>> amount(t) }
   class CardPainter { <<abstract>> paint(canvas, ctx, lines, progress, amount, y, size, pulse) }
   class FootageClip { <<abstract, core>> frame(index) }
+  class TrackSnapper { <<abstract>> snap(points, reach) }
   Effect <|-- Overlay
   Layer <|-- Overlay
   Overlay <|-- Spotlight
@@ -38,6 +39,9 @@ classDiagram
   Overlay <|-- SplitCompare
   Overlay <|-- FootageLayer
   FootageLayer --> FootageClip
+  Overlay <|-- TrackAnimation
+  TrackAnimation --> Track
+  TrackSnapper <|-- RidgeSnapper
   Overlay <|-- InfoCard
   InfoCard <|-- QuestionCard
   InfoCard <|-- TwoLayerCard
@@ -76,6 +80,9 @@ flowchart LR
 | `Timeline(entries, span, figure=None, x, top, bottom, grow, edge, panel)` FX-15 | `draw`, `bounds` | trục dọc có mốc và nhãn từng mốc, một con số lớn ở giữa; vẽ dần từ mốc đầu xuống mốc cuối trên nền mờ để chữ dễ đọc; khai `bounds` cho lint | xem mã |
 | `GridCell(box, label, at, margin=None)`; `DetailGrid(picture_a, focus_a, picture_b, cells, sampler, source, span, columns=2, split=0.5, slide=0.4, push=0.05, margin=1.7, since=None)` FX-16 (VK-60) | `draw`, `appear`, `rect` | nửa trên một ảnh, nửa dưới lưới ô chi tiết của ảnh thứ hai; mỗi ô là một `GridCell(box, label, at, margin)` (kiểu giá trị bất biến, ngoại lệ do owner đồng ý 2026-11-13), trống cho tới giây của nó, rồi hiện dần trong `slide` giây và ở lại; nhãn ở đáy ô; vẽ cả khung nên là lớp dưới cùng như FX-06 | `VidkitError` khi không có ô, ít hơn một cột, `split` ngoài 0,1 đến 0,9, `slide` không dương, hộp không có kích thước, giây âm hay `margin` không dương |
 | `FootageLayer(clip, sampler, source, span, speed=1.0, fit="cover", focus=(0.5, 0.5), push=0.0, grain=0.0, vignette=0.0, fade=(0.0, 0.0), seed=0)` FX-17 (VK-63) | `draw`, `amount`, `index`, `seconds_needed` | phát `clip` (cổng `FootageClip` của `core`) từ khung đầu ở đầu `span`, `speed` giây clip cho mỗi giây cảnh; khung dựng bằng `ImageSampler` (vừa khung `cover` cắt quanh `focus`, hay `contain` trên nền đen), rồi hạt phim (ô nhiễu 256 điểm ảnh bốc từ `seed`, dịch theo số khung, nên khung chỉ phụ thuộc `t`), tối bốn góc, mờ vào ra theo `fade`; lớp dưới cùng; lớp ảnh đang chuyển động nên lint đòi dòng nguồn; tiếng clip không có | `VidkitError` khi `speed` không dương, `fit` lạ, `focus`, `grain`, `vignette` ngoài 0..1 hay `fade` dài hơn `span` |
+| `TrackAnimation(camera, tracks, span, edge=0.4)` FX-18 (VK-66) | `draw`, `amount` | vẽ mỗi `Track` lên ảnh nhìn qua `camera`: `trail` là đường dài dần từ điểm đầu tới điểm cuối giữa `start` và `until` sau một chấm và giữ lại, `shot` là đoạn sáng dài `tail` phần chiều dài chạy dọc đường, mờ dần `linger` giây sau `until`; vẽ lớn gấp đôi rồi thu nhỏ cho nét mịn; độ dày và chấm tính theo khung tham chiếu của gói; chỉ phụ thuộc `t`; lớp phủ không có dòng nguồn | `Track` sai (dưới hai điểm, `until` không sau `start`, `kind` lạ, `width` không dương, `tail` ngoài 0..1) là `VidkitError` nêu FX-18 |
+| `TrackSnapper` (cổng) và `RidgeSnapper(picture, work_width=1200, blur=4.0)` (VK-66) | `snap(points, reach)` | thu nhỏ ảnh về `work_width`, đảo tối sáng, làm nhòe để nét đứt thành một sống; mỗi điểm của đường (chia dày 4 điểm ảnh) dịch ngang vào sống tối nhất trong `reach` (phần chiều rộng ảnh), ưu tiên gần nhất; độ dịch được lấy trung bình dọc đường cho mượt; cùng đầu vào cho cùng kết quả | `reach` ngoài 0..0.1 hay dưới hai điểm là `VidkitError` nêu FX-18 |
+| `Track(points, start, until, kind="trail", colour=None, width=5.0, head=8.0, linger=2.0, tail=0.35)` (VK-66, kiểu giá trị) | — | một đường đi: điểm ảnh, thời gian, loại, màu (`None` là màu nhấn của gói), độ dày, bán kính chấm đầu, thời gian mờ, phần đuôi của đoạn sáng | kiểm ngay khi tạo |
 | `InfoCard`, `QuestionCard`, `TwoLayerCard(lines, span, y, edge, painter)` FX-07, 09, 10 | `draw` | thẻ mờ có chữ ngắt dòng ở phân số chiều cao `y`; `QuestionCard` có vòng đập nhịp (`moving = True`); chữ vẽ qua `CardPainter` | — |
 | `MapJourney(camera, points, span, draw_seconds, edge, curve=True)` FX-08 | `draw` | tuyến sáng qua các điểm (đường cong Catmull-Rom đi qua đúng từng điểm), vẽ dần trong `draw_seconds`, chấm dừng ở từng điểm khi tuyến tới | `ValueError` khi dưới hai điểm |
 | `SoftOpen(blender, floor)` FX-12, `Wipe(softness)` FX-13 | `blend(a, b, u)` | `u = 0` đúng `a`, `u = 1` đúng `b`; mở mềm xuống mức sàn rồi lên khung sau (không bao giờ đen hơn sàn); quét từ trái sang phải với mép mềm | `ValueError` khi khác cỡ hay `softness` ngoài 0..1 |
@@ -110,6 +117,7 @@ Nhập `core` (`Effect`, `Camera`, `ImageSampler`, `Picture`, `Canvas`, `Ctx`, `
 | VK-11 | `SoftOpen`, `Wipe` (và `Crossfade` ở `scene`) | `test_soft_open_never_goes_darker_than_its_floor`, `test_soft_open_and_wipe_start_on_a_and_end_on_b` |
 | VK-06 | camera dùng chung | `test_spotlight_dims_outside_the_box_and_keeps_the_box_bright`, `test_loupe_ring_marks_exactly_what_the_big_circle_shows` |
 | VK-63 | `FootageLayer` | `TestFootageFrames`, `TestFootageFit`, `TestFootageLook`, `TestFootageErrors` (module `fx`); ảnh vàng `FX-17.png`; `test_the_layer_plays_the_real_clip_in_a_frame_by_time` (tích hợp) |
+| VK-66 | `TrackAnimation`, `RidgeSnapper`, `Track` | `TestTrail`, `TestShot`, `TestOverlay`, `TestTrackErrors`, `TestRidgeSnapper`, `TestCut` (module `fx`); `test_every_layer_satisfies_the_contract`; ảnh vàng `FX-18.png` |
 
 ## 9. Chuyển từ mã hiện nay
 | Mã hiện nay (`render_lib.py`) | Đích trong `fx` | Giữ, tránh |

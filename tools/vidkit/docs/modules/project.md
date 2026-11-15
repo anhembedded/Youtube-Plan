@@ -88,6 +88,7 @@ Lỗi là `VidkitError` hay con của nó, nêu tệp, cảnh, giây và cách s
 | VK-61 | `TestCaptionsAndPauses` (unit, `audio`); `TestPausesInsideSentences` (module, `audio`); `test_regression_a_caption_does_not_show_during_the_pause_before_its_words` |
 | VK-62 | `test_regression_camera_keys_that_come_out_of_time_order_are_an_error_not_a_back_and_forth` |
 | VK-63 | `TestFootageFactory`, `TestFootageInTheBuild` (module `project`: khóa của FX-17, `clips` của `scenes.json`, lỗi span dài hơn clip, thiếu clip, thiếu tệp); `FootageFactory` trong `layer_factories.py`; `SceneScope` có `clips`, `footage`, `fps`; thư mục đệm `build/footage/` của dự án |
+| VK-66 | `TestTrackFactory` (module `project`: khóa của mục FX-18 và của từng đường, mốc `say`, `snap` đặt điểm lên nét đứt, thiếu khóa nêu cảnh, `snap` không có ảnh, đã đăng ký); `TrackFactory` trong `layer_factories.py` |
 | VK-64 | `TestSceneMusicAndLoopedEffects` (module `project`: nhạc từng cảnh, `from`, `until`, `fade`, lỗi, tiếng động nối vòng); `TestTimedCues` (unit `media`); `TestTimedCueMix` (tích hợp, ffmpeg thật); `_scene_music`, `_sfx_cue` trong `project_video_builder.py`; `VideoProject.music_dir` |
 | VK-65 | `TestPauseMarkReader`, `TestCuePacing` (unit `audio`); `TestVideoPacing` (module `project`: dấu và khoảng hở của phụ đề, báo cáo in); `test_a_pack_may_set_the_pacing_rules_and_the_defaults_hold_without_them`; lệnh `video-pacing` ở `video_pacing_cli.py`; `NichePack.pacing` |
 | VK-53 | `TestScaffolder`, `TestVideoNewCommand` |

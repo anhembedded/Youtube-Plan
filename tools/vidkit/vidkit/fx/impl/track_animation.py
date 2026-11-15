@@ -1,0 +1,81 @@
+"""FX-18: ships and shots that move along their tracks on a chart."""
+from __future__ import annotations
+
+from collections.abc import Sequence
+
+from PIL import Image, ImageDraw
+
+from vidkit.core import Camera, Canvas, Colour, Ctx
+
+from ..contracts.overlay import Overlay
+from ..models.track import Track
+from .drawing import fade
+from .polyline import cut
+
+__all__ = ["TrackAnimation"]
+
+SUPER = 2           # lines are drawn this many times larger and reduced, so a thin line has a soft edge
+
+
+class TrackAnimation(Overlay):
+    """Draws each `Track` over the picture seen through the shared `camera`: a `trail` grows from its first to its last point between `start` and `until` behind a dot and stays;
+    a `shot` is a short bright piece that runs along the points and fades out `linger` seconds after `until`. The animation is only a drawing over the chart: it adds no
+    data to it, and the factory snaps hand-read points onto the printed lines when the entry asks for it.
+
+    >>> TrackAnimation(None, [Track(((0, 0), (10, 10)), 0.0, 2.0)], (0.0, 3.0)).fx_id
+    'FX-18'
+    """
+    fx_id, title = "FX-18", "Moving tracks"
+    kind, source, text = "overlay", "", ""
+
+    def __init__(self, camera: Camera, tracks: Sequence[Track], span: tuple[float, float], edge: float = 0.4) -> None:
+        self._camera, self._tracks, self._span, self._edge = camera, tuple(tracks), span, edge
+
+    @property
+    def moving(self) -> bool:
+        return True
+
+    @property
+    def span(self) -> tuple[float, float]:
+        return self._span
+
+    def amount(self, t: float) -> float:
+        return fade(t, self._span[0], self._span[1], self._edge)
+
+    @staticmethod
+    def _share(track: Track, t: float) -> float:
+        """How far along its points the track has got at `t`, 0 to 1."""
+        return max(0.0, min(1.0, (t - track.start) / (track.until - track.start)))
+
+    @staticmethod
+    def _visible(track: Track, t: float) -> float:
+        """1 while a track is shown; a shot fades over its `linger` seconds after it arrives."""
+        if track.kind == "trail" or t <= track.until:
+            return 1.0
+        return max(0.0, 1.0 - (t - track.until) / track.linger) if track.linger else 0.0
+
+    def _paint(self, draw: ImageDraw.ImageDraw, track: Track, t: float, to_frame, k: float, accent: Colour, amount: float) -> None:
+        share, seen = self._share(track, t), self._visible(track, t) * amount
+        if t < track.start or seen <= 0:
+            return
+        rgba = (track.colour or accent) + (round(255 * seen),)
+        pts = [tuple(c * SUPER for c in to_frame.apply_point(*p)) for p in track.points]
+        piece = cut(pts, 0.0 if track.kind == "trail" else max(0.0, share - track.tail), share)
+        if len(piece) < 2:
+            return
+        draw.line(piece, fill=rgba, width=max(1, round(track.width * k)), joint="curve")
+        if track.head:
+            r, (x, y) = track.head * k, piece[-1]
+            draw.ellipse((x - r, y - r, x + r, y + r), fill=rgba)
+
+    def draw(self, canvas: Canvas, t: float, ctx: Ctx) -> None:
+        a = self.amount(t)
+        if a <= 0:
+            return
+        w, h = canvas.size
+        to_frame = self._camera.transform_at(t)
+        layer = Image.new("RGBA", (w * SUPER, h * SUPER), (0, 0, 0, 0))
+        draw = ImageDraw.Draw(layer)
+        for track in self._tracks:
+            self._paint(draw, track, t, to_frame,w / ctx.theme.reference_width * SUPER, ctx.theme.accent, a)
+        canvas.composite(layer.resize((w, h), Image.LANCZOS))
