@@ -17,7 +17,7 @@
 | :--- | :--- |
 | `SceneRenderer`: `frame`, `frames`, `render` | Mã hóa ra tệp: `media` (`Encoder` do `render` khai báo) |
 | Tiến độ và thời gian từng khung qua `Reporter` và `Stopwatch` | In ra màn hình: `project` (`ConsoleReporter`) |
-| Dựng song song theo khoảng khung (`ParallelSceneRenderer`) | Số tiến trình: `project` quyết; mặc định **số nhân trừ một** (owner, 2026-11-12), tối thiểu một, đọc số nhân ở gốc ghép nối (`project`, tôn trọng giới hạn của vùng chứa), cờ `--workers` ghi đè |
+| Dựng song song theo khoảng khung (`ParallelSceneRenderer`) | Số tiến trình: `project` quyết (`workers_for`); trên máy ít nhân dùng `cores - 1`, trên máy nhiều luồng SMT định cỡ theo nhân vật lý (`cores // 2`) để chừa tài nguyên cho bộ mã hóa, tối thiểu một; cờ `--workers` ghi đè (EPIC-014C, D-116) |
 | `RenderError` | Lỗi khác: mô-đun đó |
 
 ## 2. Sơ đồ
@@ -50,7 +50,7 @@ flowchart LR
 | | `render(scene, ctx, encoder, audio, out)` | đưa mọi khung RGB theo thứ tự vào `encoder.encode`; báo tiến độ và thời gian từng khung (VK-32) | lỗi của `Encoder` giữ nguyên |
 | `Stopwatch` (cổng) | `seconds()` | số giây trên đồng hồ chỉ đi tới; chỉ hiệu hai lần đọc có nghĩa | — |
 | `FrameSceneRenderer(stopwatch, report_every=30)` | như `SceneRenderer` | tuần tự; cứ `report_every` khung một dòng "đã dựng/tổng, khung/giây"; dòng cuối "N khung trong X s, Y ms mỗi khung" | `ValueError` khi `report_every < 1` |
-| `ParallelSceneRenderer(stopwatch, workers, chunk=8, report_every=30)` | `render` | `workers` tiến trình, mỗi việc `chunk` khung liên tiếp; kết quả trả **đúng thứ tự**, **không quá `2 × workers` khoảng đang chờ** nên bộ nhớ có giới hạn với video bao dài; cảnh và `ctx` gửi một lần cho mỗi tiến trình | `RenderError` khi cảnh không gửi được (đóng gói `pickle` lỗi, ví dụ hàm lambda trong lớp, `FnLayer`); `ValueError` khi `workers` hay `chunk` dưới 1 |
+| `ParallelSceneRenderer(stopwatch, workers, chunk=8, report_every=30)` | `render` | `workers` tiến trình, mỗi việc `chunk` khung liên tiếp; kết quả trả **đúng thứ tự**, **không quá `2 × workers` khoảng đang chờ** nên bộ nhớ có giới hạn với video bao dài; cảnh và `ctx` gửi một lần cho mỗi tiến trình; **ảnh `Picture` được đưa vào `multiprocessing.shared_memory` một lần ở tiến trình cha**, các tiến trình con đọc trực tiếp không nhân bản bộ nhớ qua ống IPC (EPIC-014C) | `RenderError` khi cảnh không gửi được (đóng gói `pickle` lỗi, ví dụ hàm lambda trong lớp, `FnLayer`); `ValueError` khi `workers` hay `chunk` dưới 1 |
 | `MonotonicStopwatch` | `seconds` | `time.perf_counter` | — |
 | `RenderError` | — | lớp con `VidkitError`, nêu cảnh và cách sửa | — |
 

@@ -29,10 +29,10 @@
 | :--- | :--- | :--- | :-: | :--- |
 | [EPIC-014A](completed/EPIC-014A_text-font-and-sampler-caching.md) | Đệm phông chữ, lớp chữ tĩnh, hộp bao làm mờ `GaussianBlur` và mở rộng bộ đệm `PaddedLanczosSampler` (0 điểm ảnh lệch) | None | 🟢 | ✅ Done (2026-11-15) |
 | [EPIC-014B](completed/EPIC-014B_single-pass-qa-meter-and-sheet-grabber.md) | Gộp các lượt chạy `ffmpeg` trong `FfmpegMeter`, trích xuất tờ ghép một lần trong `FfmpegFrameGrabber` và đệm mức âm `mean_db` | None | 🟢 | ✅ Done (2026-11-15) |
-| [EPIC-014C](incomplete/EPIC-014C_shared-memory-and-worker-sizing.md) | Chia sẻ ảnh nguồn qua `shared_memory` giữa các tiến trình dựng và chọn số `workers` hợp lý trên Windows và Linux | EPIC-014A | 🟡 | Planned |
+| [EPIC-014C](completed/EPIC-014C_shared-memory-and-worker-sizing.md) | Chia sẻ ảnh nguồn qua `shared_memory` giữa các tiến trình dựng và chọn số `workers` hợp lý trên Windows và Linux | EPIC-014A | 🟡 | ✅ Done (2026-11-15) |
 | [EPIC-014D](completed/EPIC-014D_hardware-encoder-with-cpu-fallback.md) | Bộ mã hóa phần cứng (`h264_nvenc`, `amf`, `qsv`, `vaapi`) có kiểm thử tự dò và tự động lùi về `libx264` (CPU) | None | 🟡 | ✅ Done (2026-11-15) |
 | [EPIC-014E](incomplete/EPIC-014E_accelerated-sampler-and-canvas-adapters.md) | Bộ thích ứng lấy mẫu và ghép lớp tăng tốc (`numpy` / `opencv-python-headless` / GPU) kèm đường lùi tự động về `Pillow` | EPIC-014A, EPIC-014C | 🔴 | Planned |
-| [EPIC-014F](incomplete/EPIC-014F_cross-platform-benchmark-and-verification.md) | Đo tốc độ dựng thực tế trên cả chế độ GPU rời và chế độ thuần CPU (Linux / Windows không card rời), hoàn thiện tài liệu và rà soát độc lập | EPIC-014B, EPIC-014D, EPIC-014E | 🟡 | ✅ Done (2026-11-15) |
+| [EPIC-014F](incomplete/EPIC-014F_cross-platform-benchmark-and-verification.md) | Đo tốc độ dựng thực tế trên cả chế độ GPU rời và chế độ thuần CPU (Linux / Windows không card rời), hoàn thiện tài liệu và rà soát độc lập | EPIC-014B, EPIC-014D, EPIC-014E | 🟡 | Planned |
 
 ## 4. Phase exit criteria
 | Phase | Required outcome | Evidence required to close |

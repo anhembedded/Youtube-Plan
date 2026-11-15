@@ -6,15 +6,59 @@ from collections import deque
 from collections.abc import Iterator
 from concurrent.futures import Future, ProcessPoolExecutor
 from concurrent.futures.process import BrokenProcessPool
+from contextlib import contextmanager
+from multiprocessing import shared_memory
 
-from vidkit.core import Ctx, VidkitError
+from PIL import Image
+
+from vidkit.core import Ctx, Picture, VidkitError, set_picture_reducer
 from vidkit.scene import Scene
 
 from ..contracts.stopwatch import Stopwatch
 from ..models.errors import RenderError
 from .frame_scene_renderer import FrameSceneRenderer
 
-__all__ = ["ParallelSceneRenderer"]
+__all__ = ["ParallelSceneRenderer", "restore_picture"]
+
+
+def restore_picture(shm_name: str, mode: str, size: tuple[int, int], backdrop: tuple[int, int, int]) -> Picture:
+    """Restores a picture in a worker process from shared memory without copying pixel bytes (EPIC-014C)."""
+    shm = shared_memory.SharedMemory(name=shm_name)
+    img = Image.frombuffer(mode, size, shm.buf, "raw", mode, 0, 1)
+    img._shm = shm
+    return Picture(img, backdrop)
+
+
+@contextmanager
+def _shared_pictures():
+    """Places picture pixel buffers into shared memory during IPC serialization, freeing them on exit (EPIC-014C)."""
+    shms: dict[int, shared_memory.SharedMemory] = {}
+
+    def _reducer(pic: Picture):
+        if id(pic) in shms:
+            shm = shms[id(pic)]
+            return (restore_picture, (shm.name, pic.image.mode, pic.image.size, pic.backdrop))
+        try:
+            raw = pic.image.tobytes()
+            shm = shared_memory.SharedMemory(create=True, size=len(raw))
+            shm.buf[:len(raw)] = raw
+            shm.buf.release()
+            shms[id(pic)] = shm
+            return (restore_picture, (shm.name, pic.image.mode, pic.image.size, pic.backdrop))
+        except (OSError, Exception):
+            return None
+
+    set_picture_reducer(_reducer)
+    try:
+        yield
+    finally:
+        set_picture_reducer(None)
+        for shm in shms.values():
+            try:
+                shm.close()
+                shm.unlink()
+            except OSError:
+                pass
 
 
 def _start(scene: Scene, ctx: Ctx) -> None:
@@ -46,14 +90,6 @@ class ParallelSceneRenderer(FrameSceneRenderer):
         self._workers, self._chunk = workers, chunk
 
     @staticmethod
-    def _sendable(scene: Scene, ctx: Ctx) -> None:
-        try:
-            pickle.dumps((scene, ctx))
-        except (pickle.PicklingError, AttributeError, TypeError) as e:
-            raise RenderError(f"the scene cannot be sent to worker processes: {e}", scene=scene.name,
-                              fix="render with one worker, or replace the closure or lambda in a layer with a class") from e
-
-    @staticmethod
     def _result(scene: Scene, future: Future, first: int, count: int) -> list[bytes]:
         """The chunk's frames, or a RenderError that names the scene and the frames (a VidkitError of the scene's own layers is passed on as it is)."""
         try:
@@ -67,19 +103,28 @@ class ParallelSceneRenderer(FrameSceneRenderer):
             raise RenderError(f"rendering frames {first}..{first + count - 1} failed: {type(e).__name__}: {e}", scene=scene.name,
                               fix="render with one worker to see the full error") from e
 
+    @staticmethod
+    def _sendable(scene: Scene, ctx: Ctx) -> None:
+        try:
+            pickle.dumps((scene, ctx))
+        except (pickle.PicklingError, AttributeError, TypeError) as e:
+            raise RenderError(f"the scene cannot be sent to worker processes: {e}", scene=scene.name,
+                              fix="render with one worker, or replace the closure or lambda in a layer with a class") from e
+
     def _raw(self, scene: Scene, ctx: Ctx) -> Iterator[bytes]:
-        self._sendable(scene, ctx)
         total = scene.composition.frames
         pending: deque[tuple[Future, int, int]] = deque()
-        with ProcessPoolExecutor(self._workers, initializer=_start, initargs=(scene, ctx)) as pool:
-            try:
-                for first in range(0, total, self._chunk):
-                    count = min(self._chunk, total - first)
-                    pending.append((pool.submit(_chunk, first, count), first, count))
-                    while len(pending) >= 2 * self._workers:
+        with _shared_pictures():
+            self._sendable(scene, ctx)
+            with ProcessPoolExecutor(self._workers, initializer=_start, initargs=(scene, ctx)) as pool:
+                try:
+                    for first in range(0, total, self._chunk):
+                        count = min(self._chunk, total - first)
+                        pending.append((pool.submit(_chunk, first, count), first, count))
+                        while len(pending) >= 2 * self._workers:
+                            yield from self._result(scene, *pending.popleft())
+                    while pending:
                         yield from self._result(scene, *pending.popleft())
-                while pending:
-                    yield from self._result(scene, *pending.popleft())
-            finally:
-                for future, _, _ in pending:
-                    future.cancel()
+                finally:
+                    for future, _, _ in pending:
+                        future.cancel()

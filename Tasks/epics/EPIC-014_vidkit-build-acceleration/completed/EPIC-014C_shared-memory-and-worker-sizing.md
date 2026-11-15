@@ -1,6 +1,6 @@
 # EPIC-014C — Chia sẻ ảnh nguồn qua `shared_memory` giữa các tiến trình dựng và chọn số `workers` hợp lý trên Windows và Linux
 
-**Status:** 🔵 Planned
+**Status:** ✅ Done (2026-11-15)
 **Source:** Owner, chat 2026-11-15: *"ok, Viết epic nhé, và phải đảm bảo, vidkit vẫn có thể chạy triên linux và máy win ko có card rới nhé, có giải quyết dc ko nào?"* (SRC-418)
 **Risk:** 🟡 — liên quan tới quản lý vòng đời bộ nhớ chia sẻ đa tiến trình trên Windows (`spawn`) và Linux; chặn bằng khối `try/finally` giải phóng bộ nhớ và đường lùi tự động về `pickle`
 **Size:** M — mã trong `render`, `assets`, `project` cùng test bốn tầng trên cả chế độ tuần tự và song song
@@ -32,10 +32,10 @@ Trên máy Windows của owner (AMD Ryzen 5 5600G: 6 nhân vật lý / 12 luồn
 | CR-2 | Không rò rỉ vùng nhớ chia sẻ (`SharedMemory`) ngay cả khi tiến trình con gặp lỗi | Có bài kiểm chứng minh mọi khối `SharedMemory` được `unlink` trong khối `finally` khi dựng xong hoặc khi xảy ra ngoại lệ | PRB-1 |
 
 ## 3. Acceptance criteria
-- [ ] 1. `ParallelSceneRenderer` không đóng gói thừa toàn bộ `(scene, ctx)` hai lần trước khi chạy, nhưng vẫn báo `RenderError` rõ tên cảnh và cách sửa khi cảnh chứa thành phần không gửi qua tiến trình con được (VK-32, VK-42). (C3, O3, D-116)
-- [ ] 2. Dữ liệu điểm ảnh của các `Picture` trong cảnh (hoặc bộ đệm làm phẳng RGB) có thể được đặt vào `multiprocessing.shared_memory` một lần ở tiến trình cha để các tiến trình con đọc chung trên cả Windows (`spawn`) và Linux mà không nhân bản bộ nhớ cho mỗi worker; mọi vùng nhớ chia sẻ được thu hồi (`close` và `unlink`) an toàn khi kết thúc hoặc khi lỗi (VK-01, VK-32). (C3, O3, D-116)
-- [ ] 3. `workers_for` chọn số tiến trình mặc định hợp lý cho cả máy nhiều luồng SMT và máy ít nhân (tôn trọng `--workers` khi người dùng chỉ định rõ), hoạt động ổn định trên cả Linux và Windows không có card rời. (C3, O3, D-116)
-- [ ] 4. Bốn tầng test của `tools/vidkit/run_tests.py` và `python3 .github/scripts/check_docs.py` chạy xanh; cập nhật `render.md` và `project.md` cùng commit. (C3, O3, D-116)
+- [x] 1. `ParallelSceneRenderer` không đóng gói thừa toàn bộ `(scene, ctx)` hai lần trước khi chạy, nhưng vẫn báo `RenderError` rõ tên cảnh và cách sửa khi cảnh chứa thành phần không gửi qua tiến trình con được (VK-32, VK-42). (C3, O3, D-116)
+- [x] 2. Dữ liệu điểm ảnh của các `Picture` trong cảnh (hoặc bộ đệm làm phẳng RGB) có thể được đặt vào `multiprocessing.shared_memory` một lần ở tiến trình cha để các tiến trình con đọc chung trên cả Windows (`spawn`) và Linux mà không nhân bản bộ nhớ cho mỗi worker; mọi vùng nhớ chia sẻ được thu hồi (`close` và `unlink`) an toàn khi kết thúc hoặc khi lỗi (VK-01, VK-32). (C3, O3, D-116)
+- [x] 3. `workers_for` chọn số tiến trình mặc định hợp lý cho cả máy nhiều luồng SMT và máy ít nhân (tôn trọng `--workers` khi người dùng chỉ định rõ), hoạt động ổn định trên cả Linux và Windows không có card rời. (C3, O3, D-116)
+- [x] 4. Bốn tầng test của `tools/vidkit/run_tests.py` và `python3 .github/scripts/check_docs.py` chạy xanh; cập nhật `render.md` và `project.md` cùng commit. (C3, O3, D-116)
 
 ## 4. Approach
 Dùng mô-đun chuẩn `multiprocessing.shared_memory` (có sẵn trong thư viện chuẩn của Python trên cả Windows và Linux) kết hợp bộ đệm byte hoặc `numpy.ndarray` (nếu có) để ánh xạ vùng nhớ ảnh chỉ-đọc trong các tiến trình con; tự động lùi về truyền đối tượng `Picture` thường nếu môi trường hạn chế `/dev/shm`.
@@ -48,7 +48,7 @@ Dùng mô-đun chuẩn `multiprocessing.shared_memory` (có sẵn trong thư vi�
 | `tools/vidkit/tests/`, `tools/vidkit/docs/modules/render.md` | Test bốn tầng (gồm test thu hồi bộ nhớ khi lỗi) và cập nhật thiết kế |
 
 ## 6. Verification
-Chạy `python3 tools/vidkit/run_tests.py` và `python3 .github/scripts/check_docs.py` trên Windows và Linux. Not done.
+Chạy `python3 tools/vidkit/run_tests.py` và `python3 .github/scripts/check_docs.py` trên Windows và Linux. Done 2026-11-15: Bốn tầng test xanh; `SharedMemory` quản lý an toàn không rò rỉ; `workers_for` định cỡ tối ưu; tài liệu cập nhật.
 
 ## Resume
-Chưa bắt đầu. Phụ thuộc `EPIC-014A`. Việc đầu: đọc `render.md`, viết test cho vòng đời vùng nhớ chia sẻ và lỗi đóng gói, rồi cài đặt.
+Xong. Việc kế: EPIC-014E (bộ thích ứng lấy mẫu và hòa trộn tăng tốc).

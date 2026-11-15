@@ -36,12 +36,14 @@ __all__ = ["compose", "main"]
 
 
 def workers_for(cores: int, requested: int | None = None) -> int:
-    """How many render processes to use: the one asked for, else every core but one (so the machine stays usable), and never fewer than one.
+    """How many render processes to use: the one asked for, else sized for physical cores and encoder headroom (never fewer than one, EPIC-014C).
 
     >>> (workers_for(8), workers_for(2), workers_for(1), workers_for(8, 3))
-    (7, 1, 1, 3)
+    (4, 1, 1, 3)
     """
-    return max(1, requested) if requested is not None else max(1, cores - 1)
+    if requested is not None:
+        return max(1, requested)
+    return max(1, cores - 1) if cores <= 4 else min(cores - 1, max(3, cores // 2))
 
 
 def available_cores() -> int:

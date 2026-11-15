@@ -6,7 +6,7 @@
 **Size:** L — cài đặt bộ thích ứng mới trong `core`, nối dây tại `project`, kiểm thử hợp đồng bốn tầng và cập nhật tài liệu
 **Epic:** [EPIC-014](../README.md)
 **Gate:** Implement
-**Depends on:** [EPIC-014A](../completed/EPIC-014A_text-font-and-sampler-caching.md), [EPIC-014C](EPIC-014C_shared-memory-and-worker-sizing.md)
+**Depends on:** [EPIC-014A](../completed/EPIC-014A_text-font-and-sampler-caching.md), [EPIC-014C](../completed/EPIC-014C_shared-memory-and-worker-sizing.md)
 
 ---
 

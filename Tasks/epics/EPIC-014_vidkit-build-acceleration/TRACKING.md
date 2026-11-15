@@ -23,7 +23,7 @@ gantt
     section Tang 1 Thuat toan va bo dem
     EPIC-014A Text font and sampler caching  :done,    a, after s1, 1d
     EPIC-014B Single-pass QA meter and sheet :done,    b, after s1, 1d
-    EPIC-014C Shared memory and workers      :         c, after a, 2d
+    EPIC-014C Shared memory and workers      :done,    c, after a, 1d
 
     section Tang 2 va 3 Tang toc va duong lui
     EPIC-014D Hardware encoder with fallback :done,    d, after s1, 1d
@@ -40,7 +40,7 @@ gantt
 | :--- | :--- | :--- | :-: | :--- | :--- |
 | [EPIC-014A](completed/EPIC-014A_text-font-and-sampler-caching.md) | Đệm phông chữ, lớp chữ tĩnh, hộp bao `GaussianBlur` và mở rộng bộ đệm sampler | `main` | 🟢 | ✅ Done | 2026-11-15 |
 | [EPIC-014B](completed/EPIC-014B_single-pass-qa-meter-and-sheet-grabber.md) | Gộp lệnh `ffmpeg` trong `FfmpegMeter`, trích xuất tờ ghép một lần và đệm `mean_db` | `main` | 🟢 | ✅ Done | 2026-11-15 |
-| [EPIC-014C](incomplete/EPIC-014C_shared-memory-and-worker-sizing.md) | Chia sẻ ảnh nguồn qua `shared_memory` và tự chọn số `workers` hợp lý | `main` | 🟡 | 🔵 Planned | None |
+| [EPIC-014C](completed/EPIC-014C_shared-memory-and-worker-sizing.md) | Chia sẻ ảnh nguồn qua `shared_memory` và tự chọn số `workers` hợp lý | `main` | 🟡 | ✅ Done | 2026-11-15 |
 | [EPIC-014D](completed/EPIC-014D_hardware-encoder-with-cpu-fallback.md) | Mã hóa phần cứng (`nvenc`, `amf`, `qsv`, `vaapi`) tự động lùi về `libx264` (CPU) | `main` | 🟡 | ✅ Done | 2026-11-15 |
 | [EPIC-014E](incomplete/EPIC-014E_accelerated-sampler-and-canvas-adapters.md) | Bộ thích ứng lấy mẫu và ghép lớp tăng tốc (`numpy`/`cv2`/GPU) kèm đường lùi `Pillow` | `main` | 🔴 | 🔵 Planned | None |
 | [EPIC-014F](incomplete/EPIC-014F_cross-platform-benchmark-and-verification.md) | Đo tốc độ dựng thực tế ở cả chế độ GPU và thuần CPU, cập nhật tài liệu, rà soát độc lập | `main` | 🟡 | 🔵 Planned | None |
@@ -58,6 +58,10 @@ gantt
 ---
 
 | 2026-11-15 | EPIC-014D | Xong: hỗ trợ `h264_nvenc`, `h264_amf`, `h264_qsv` và `libx264` trong `FfmpegCommandBuilder`; `ProbingEncoderChooser` thử 1 khung nhỏ; `--encoder` trên `video-build`, `video-make`, `video-scene`. Đo: trên máy owner nhận `h264_nvenc` trong 0,48s (đệm các lần sau); `cpu` lùi về `libx264` không lỗi. |
+
+---
+
+| 2026-11-15 | EPIC-014C | Xong: đưa mảng điểm ảnh của `Picture` vào `multiprocessing.shared_memory` một lần ở tiến trình cha; giải phóng vùng nhớ tự động trong `finally`; bỏ đóng gói nặng lặp ở `_sendable`; định cỡ `workers_for` theo nhân vật lý (`cores // 2`) để chừa luồng cho bộ mã hóa. |
 
 ---
 
