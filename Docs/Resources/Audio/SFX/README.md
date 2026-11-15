@@ -1,8 +1,8 @@
-# Thư viện Tiếng động Dùng chung Cấp Dự án (`SFX-01` đến `SFX-33`)
+# Thư viện Tiếng động Dùng chung Cấp Dự án (`SFX-01` đến `SFX-46`)
 
 | Trường | Giá trị |
 | :--- | :--- |
-| Phiên bản | 1.4 (2026-11-15): thêm `SFX-09` đến `SFX-33` cho AMN-13 (chiến tranh trên biển, radar, phòng họp, văn phòng; do owner tạo bằng ElevenLabs theo prompt ở Storyboard-0.3 mục 5.3, D-100) · 1.3 (2026-11-11): Bổ sung `SFX-08` (`'bowl'`, chuông xoay Mật tông / chuông đồng thiền trầm ngân sâu cho hiện vật Phật giáo) · 1.2 (2026-11-11): `SFX-07` · 1.1 (2026-11-11): `SFX-06` · 1.0 (2026-11-07) |
+| Phiên bản | 1.5 (2026-11-15): đăng ký `SFX-34` đến `SFX-46` cho video cuộn Nam tuần của AMN-8 (chưa tạo; D-107) · 1.4 (2026-11-15): thêm `SFX-09` đến `SFX-33` cho AMN-13 (chiến tranh trên biển, radar, phòng họp, văn phòng; do owner tạo bằng ElevenLabs theo prompt ở Storyboard-0.3 mục 5.3, D-100) · 1.3 (2026-11-11): Bổ sung `SFX-08` (`'bowl'`, chuông xoay Mật tông / chuông đồng thiền trầm ngân sâu cho hiện vật Phật giáo) · 1.2 (2026-11-11): `SFX-07` · 1.1 (2026-11-11): `SFX-06` · 1.0 (2026-11-07) |
 | Trạng thái | **Chính thức (Official)** — Dùng chung cho mọi ngách (AMN-8, AMN-4, AMN-5, AMN-6, AMN-9,...) |
 | Thư mục lưu file | `Docs/Resources/Audio/SFX/` |
 | Công cụ sử dụng | `.agents/skills/produce-video/scripts/render_lib.py` (`R.sound(kind, t, dur, db)`) |
@@ -17,7 +17,7 @@
 
 ---
 
-## 1. Sổ Đăng ký Chỉ mục Tiếng động (`SFX-01` đến `SFX-33`)
+## 1. Sổ Đăng ký Chỉ mục Tiếng động (`SFX-01` đến `SFX-46`)
 
 Mọi video trong bất kỳ ngách nào khi cần gọi hiệu ứng âm thanh đều sử dụng chung mã ID và khóa gọi (`kind`) tại bảng này:
 
@@ -56,6 +56,19 @@ Mọi video trong bất kỳ ngách nào khi cần gọi hiệu ứng âm thanh 
 | **`SFX-31`** | `'film_projector'` | `SFX-31_film-projector.mp3` | **`-32 dB`** | **AMN-13 (đã có, take 1 chưa nghe chọn):** máy chiếu phim 16 mm lót dưới clip phim (SC-4, SC-5); bản thứ hai (nếu có) là `SFX-31_film-projector_take2.mp3`. Prompt: [Storyboard-0.3 mục 5.3](../../../Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/gulf-of-tonkin-1964/Storyboard-0.3.md) |
 | **`SFX-32`** | `'clock_tick_slow'` | `SFX-32_clock-tick-slow.mp3` | **`-32 dB`** | **AMN-13 (đã có, take 1 chưa nghe chọn):** đồng hồ treo tường tích tắc chậm (SC-3 cuối); bản thứ hai (nếu có) là `SFX-32_clock-tick-slow_take2.mp3`. Prompt: [Storyboard-0.3 mục 5.3](../../../Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/gulf-of-tonkin-1964/Storyboard-0.3.md) |
 | **`SFX-33`** | `'whoosh_dark'` | `SFX-33_whoosh-dark.mp3` | **`-20 dB`** | **AMN-13 (đã có, take 1 chưa nghe chọn):** quét hai phía, trầm tối (SC-1, SC-2); bản thứ hai (nếu có) là `SFX-33_whoosh-dark_take2.mp3`. Prompt: [Storyboard-0.3 mục 5.3](../../../Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/gulf-of-tonkin-1964/Storyboard-0.3.md) |
+| **`SFX-34`** | `'wall_wind'` | `SFX-34_wall-wind.mp3` | **`-30 dB`** | **AMN-8 video cuộn Nam tuần (chưa tạo, owner tạo bằng ElevenLabs):** gió trên tường thành (SND-01, 17). Prompt và thời lượng: [Sound-Design §2](../../../Niches/AMN-8_Museum-Object-Stories/Videos/southern-tour-scrolls-2026/Sound-Design.md) |
+| **`SFX-35`** | `'hooves_bridge'` | `SFX-35_hooves-bridge.mp3` | **`-26 dB`** | **AMN-8 video cuộn Nam tuần (chưa tạo, owner tạo bằng ElevenLabs):** vó ngựa qua cầu đá (SND-03, 17, 29). Prompt và thời lượng: [Sound-Design §2](../../../Niches/AMN-8_Museum-Object-Stories/Videos/southern-tour-scrolls-2026/Sound-Design.md) |
+| **`SFX-36`** | `'crowd_far'` | `SFX-36_crowd-far.mp3` | **`-32 dB`** | **AMN-8 video cuộn Nam tuần (chưa tạo, owner tạo bằng ElevenLabs):** đám đông xa, không lời (SND-04, 22). Prompt và thời lượng: [Sound-Design §2](../../../Niches/AMN-8_Museum-Object-Stories/Videos/southern-tour-scrolls-2026/Sound-Design.md) |
+| **`SFX-37`** | `'silk_flutter'` | `SFX-37_silk-flutter.mp3` | **`-28 dB`** | **AMN-8 video cuộn Nam tuần (chưa tạo, owner tạo bằng ElevenLabs):** vải lọng lay (SND-05). Prompt và thời lượng: [Sound-Design §2](../../../Niches/AMN-8_Museum-Object-Stories/Videos/southern-tour-scrolls-2026/Sound-Design.md) |
+| **`SFX-38`** | `'scroll_unroll'` | `SFX-38_scroll-unroll.mp3` | **`-22 dB`** | **AMN-8 video cuộn Nam tuần (chưa tạo, owner tạo bằng ElevenLabs):** lụa mở dài, gỗ lăn nhẹ (SND-08, 16). Prompt và thời lượng: [Sound-Design §2](../../../Niches/AMN-8_Museum-Object-Stories/Videos/southern-tour-scrolls-2026/Sound-Design.md) |
+| **`SFX-39`** | `'ink_grind'` | `SFX-39_ink-grind.mp3` | **`-28 dB`** | **AMN-8 video cuộn Nam tuần (chưa tạo, owner tạo bằng ElevenLabs):** mài mực (SND-25). Prompt và thời lượng: [Sound-Design §2](../../../Niches/AMN-8_Museum-Object-Stories/Videos/southern-tour-scrolls-2026/Sound-Design.md) |
+| **`SFX-40`** | `'brush_silk'` | `SFX-40_brush-silk.mp3` | **`-28 dB`** | **AMN-8 video cuộn Nam tuần (chưa tạo, owner tạo bằng ElevenLabs):** bút trên lụa (SND-27). Prompt và thời lượng: [Sound-Design §2](../../../Niches/AMN-8_Museum-Object-Stories/Videos/southern-tour-scrolls-2026/Sound-Design.md) |
+| **`SFX-41`** | `'storeroom_door'` | `SFX-41_storeroom-door.mp3` | **`-24 dB`** | **AMN-8 video cuộn Nam tuần (chưa tạo, owner tạo bằng ElevenLabs):** cửa kho gỗ nặng khép, vang dài (SND-28). Prompt và thời lượng: [Sound-Design §2](../../../Niches/AMN-8_Museum-Object-Stories/Videos/southern-tour-scrolls-2026/Sound-Design.md) |
+| **`SFX-42`** | `'mountain_wind'` | `SFX-42_mountain-wind.mp3` | **`-30 dB`** | **AMN-8 video cuộn Nam tuần (chưa tạo, owner tạo bằng ElevenLabs):** gió núi và thông (SND-19, 20). Prompt và thời lượng: [Sound-Design §2](../../../Niches/AMN-8_Museum-Object-Stories/Videos/southern-tour-scrolls-2026/Sound-Design.md) |
+| **`SFX-43`** | `'bell_far'` | `SFX-43_bell-far.mp3` | **`-26 dB`** | **AMN-8 video cuộn Nam tuần (chưa tạo, owner tạo bằng ElevenLabs):** một tiếng chuông xa (SND-21). Prompt và thời lượng: [Sound-Design §2](../../../Niches/AMN-8_Museum-Object-Stories/Videos/southern-tour-scrolls-2026/Sound-Design.md) |
+| **`SFX-44`** | `'stream_village'` | `SFX-44_stream-village.mp3` | **`-30 dB`** | **AMN-8 video cuộn Nam tuần (chưa tạo, owner tạo bằng ElevenLabs):** suối dưới cầu đá, làng xa (SND-14, 18). Prompt và thời lượng: [Sound-Design §2](../../../Niches/AMN-8_Museum-Object-Stories/Videos/southern-tour-scrolls-2026/Sound-Design.md) |
+| **`SFX-45`** | `'drone_low'` | `SFX-45_drone-low.mp3` | **`-26 dB`** | **AMN-8 video cuộn Nam tuần (chưa tạo, owner tạo bằng ElevenLabs):** nền trầm dâng rồi tắt (SND-02, 11, 15, 32). Prompt và thời lượng: [Sound-Design §2](../../../Niches/AMN-8_Museum-Object-Stories/Videos/southern-tour-scrolls-2026/Sound-Design.md) |
+| **`SFX-46`** | `'route_draw'` | `SFX-46_route-draw.mp3` | **`-28 dB`** | **AMN-8 video cuộn Nam tuần (chưa tạo, owner tạo bằng ElevenLabs):** nét bút vẽ đường trên giấy (SND-09, 12, 13). Prompt và thời lượng: [Sound-Design §2](../../../Niches/AMN-8_Museum-Object-Stories/Videos/southern-tour-scrolls-2026/Sound-Design.md) |
 
 ---
 

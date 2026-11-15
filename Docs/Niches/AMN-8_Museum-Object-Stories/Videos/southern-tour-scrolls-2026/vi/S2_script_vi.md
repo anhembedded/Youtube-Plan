@@ -2,22 +2,21 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.1 (2026-11-15) |
-| Status | **Nháp để owner đọc văn phong.** Viết tiếng Việt trước theo yêu cầu của owner (*"tui muốn viết bản tiếng việt trước để tui review văn phong cho tiện"*, chat, 2026-11-15), đảo thứ tự của [D-053](../../../../../Decisions/D-053_amn8-script-stage-vi-review-facts-comment.md); bản tiếng Anh viết sau, từ bản này, cùng SC, F-nn và VA. Chưa qua kiểm độc lập, chưa đọc to |
+| Version | 0.2 (2026-11-15): lời đọc là **văn bản owner dán**, giữ nguyên câu chữ, chỉ sửa sáu chỗ trái dữ kiện (§11); thêm thiết kế âm thanh [Sound-Design.md](../Sound-Design.md) · 0.1 (2026-11-15): bản trợ lý viết |
+| Status | **Nháp để owner đọc văn phong.** Viết tiếng Việt trước theo yêu cầu của owner ([D-107](../../../../../Decisions/D-107_amn8-southern-tour-owner-voice-text.md)); bản tiếng Anh viết sau từ bản này, cùng SC, F-nn và VA. Chưa qua kiểm độc lập, chưa đọc to |
 | Brief và dữ kiện | [Pilot-Brief.md](../Pilot-Brief.md), [Facts.md](../Facts.md), dàn cảnh [Outline.md](../Outline.md) |
-| Giọng | `CH-16` ([D-102](../../../../../Decisions/D-102_amn8-narrator-guide-no-added-facts.md)): người dẫn đường, bình tĩnh, tự tin, kiềm chế; mọi câu có dữ kiện kèm F-nn |
-| Độ dài | Lời đọc 928 âm tiết; ước tính **6:20** với 3,8 âm tiết mỗi giây và các đoạn lia im lặng ghi ở cột hình (ước tính, chưa đo; đo khi có giọng) |
+| Giọng | Văn phong của owner (D-107); quy tắc dữ kiện của video này: không trái nguồn, chỗ chưa có nguồn ghi sổ ở §11 |
+| Độ dài | Lời đọc 1169 âm tiết, 37 cảnh; ước tính **7:27** ở 3,8 âm tiết mỗi giây cùng các đoạn lia và im lặng ghi ở cột hình (ước tính, chưa đo; đo khi có giọng) |
 
 ## At a glance
 | | |
 | :--- | :--- |
-| Điều người xem được | Đi dọc một cuộn lụa dài gần mười bốn mét từ tường thành Tế Nam tới núi Thái, biết nó được vẽ thế nào và nằm ở đâu hôm nay |
-| Insight (nháp) | Bức tranh ghi một chuyến đi và, theo một học giả, cũng nói vị vua muốn được thấy thế nào (F-12, F-17) |
-| Không làm | Nói ý nghĩ hay cảm xúc của ai; nêu nơi giữ cuộn khác; nói lai lịch ba cuộn là sạch (D-106); dịch chữ Hán trên cuộn; dùng nhạc (chưa quyết) |
-| Chờ | Nguồn độc lập (PB-30); kiểm ảnh từng câu (PB-24); owner đọc to |
+| Điều người xem được | Bắt đầu bằng một bí ẩn (ai dưới chiếc lọng vàng), đi dọc cuộn lụa gần mười bốn mét từ tường thành Tế Nam tới núi Thái, biết nó được vẽ thế nào, và rời đi với một câu hỏi về điều bức tranh chọn thể hiện |
+| Insight | Bức tranh ghi một chuyến đi, và theo một học giả, cũng cho thấy vị vua muốn được nhìn nhận thế nào (F-12, F-17) |
+| Chờ | Nguồn độc lập (PB-30); owner đọc to; thiết kế âm thanh: owner tạo SFX mới (SFX-34 đến SFX-46) và quyết nhạc nền (Q-029) |
 
 ## 1. Facts
-Mọi dữ kiện trong lời đọc truy về [Facts.md](../Facts.md): F-01 đến F-55; không thêm dữ kiện ngoài nguồn. Ngoài bảng gốc, bản này dùng hai dòng thêm F-36 (Càn Long là cháu nội Khang Hy, SRC-407) và F-37 (mười hai cuộn mỗi bộ, SRC-404).
+Dữ kiện truy về [Facts.md](../Facts.md) (F-01 đến F-55; F-36 và F-37 thêm cho bản này). **Những câu chưa có nguồn đã đọc** mang nhãn `chưa nguồn (chữ cái)` ở cột F và nằm đủ trong bảng §11.
 
 ## 3a. Bảng tên riêng và thuật ngữ
 | Gốc | Dạng trong lời đọc | Dạng trên hình | Cơ sở | Ghi chú |
@@ -44,157 +43,198 @@ Mọi dữ kiện trong lời đọc truy về [Facts.md](../Facts.md): F-01 đ�
 | mile | dặm Anh | MILES | Đơn vị của bài gốc, kèm cây số | `F-40` |
 
 ## 2. Script (audio and video)
-Mốc là **ước tính** (3,8 âm tiết/giây cộng giây im lặng ghi ở cột hình), không phải số đo. Tầng: S = nhìn thấy, C = bối cảnh, I = điều đáng nhớ, A = lời kêu gọi cuối.
+Mốc là **ước tính** (3,8 âm tiết/giây cộng giây lia và im lặng ghi ở cột hình), không phải số đo. Tầng: S = nhìn thấy, C = bối cảnh, I = điều đáng nhớ, A = lời kết. `SND-nn` là các tín hiệu âm thanh ở [Sound-Design.md](../Sound-Design.md).
 
 | SC | Mốc | Lời đọc (tiếng Việt) | Hình và chữ trên màn hình | F |
 | :--- | :--- | :--- | :--- | :--- |
-| SC-1 (S) | 0:00–0:03 | Ai đứng dưới chiếc lọng vàng này? | [FX-01] `VA-03` mở ở cận cảnh tường thành, lọng vàng và những người áo vàng; dòng nguồn duy nhất `Real museum photograph · The Metropolitan Museum of Art` | F-42, F-52 |
-| SC-2 (S) | 0:03–0:13 | Một bài trên tạp chí Humanities của Hoa Kỳ và dự án của Bảo tàng Metropolitan cùng nói: đó là hoàng đế Khang Hy, lúc bắt đầu một ngày hành trình, trên tường thành Tế Nam. | [FX-01] `VA-03` phóng chậm dần ra toàn khung; chữ `JI'NAN CITY WALL · TẾ NAM` | F-16, F-42 |
-| SC-3 (S) | 0:13–0:21 | Bức tranh này là một cuộn lụa dài gần mười bốn mét. Cảnh bạn đang thấy chỉ là một góc nhỏ của nó. | [FX-04] `VA-01` kéo lùi từ góc `VA-03` ra toàn cuộn; thước tự vẽ `≈ 13,9 m` chạy dọc cuộn; chữ `Original graphic` | F-01 |
-| SC-4 (S) | 0:21–0:31 | Đây là cuộn thứ ba trong một bộ mười hai cuộn. Cả bộ ghi lại chuyến đi tuần phương Nam của Khang Hy năm một nghìn sáu trăm tám mươi chín. | [FX-07] `VA-01` toàn cuộn; thẻ chữ `SCROLL THREE · 1 OF 12 · 1689 SOUTHERN TOUR` kiểu thẻ trượt | F-10, F-13 |
-| SC-5 (S) | 0:31–0:36 | Bảo tàng Metropolitan, ở New York, mua cuộn tranh này năm một nghìn chín trăm bảy mươi chín. | [FX-01] `VA-04` ảnh cuộn đã cuộn lại cạnh hộp sơn mài; dòng nguồn ảnh Met | F-01 |
-| SC-6 (S) | 0:36–0:41 | Cuộn cao khoảng sáu mươi tám xăng-ti-mét, vẽ bằng mực và màu trên lụa. | [FX-04] `VA-02` hoặc chi tiết lụa; thước chiều cao tự vẽ `≈ 68 cm` | F-01 |
-| SC-7 (S) | 0:41–0:49 | Hồ sơ của bảo tàng ghi tác giả là Vương Huy, và niên đại khoảng năm một nghìn sáu trăm chín mươi tám. | [FX-07] thẻ hồ sơ hai lớp một phần: tên, loại hình, chất liệu, kích thước, số hiệu `1979.5a–d` | F-01 |
-| SC-8 (S) | 0:49–0:56 | Hồ sơ không nói ai đã giữ cuộn tranh này trước khi nó đến New York. | `VA-01` đứng yên êm, không chữ thêm; để nghe thấy sự im lặng của nguồn | F-04 |
-| SC-9 (C) | 0:56–1:04 | Năm một nghìn sáu trăm tám mươi chín, Khang Hy đi tuần phương Nam lần thứ hai. Lần đầu là năm một nghìn sáu trăm tám mươi tư. | [FX-08] bản đồ tự vẽ không biên giới, `VA-05`: Bắc Kinh hiện, rồi hai mốc 1684 và 1689 | F-10, F-40 |
-| SC-10 (C) | 1:04–1:16 | Theo bài trên tạp chí Humanities, đó là một hành trình khoảng hai nghìn dặm Anh, tức hơn ba nghìn cây số, từ Bắc Kinh tới vùng châu thổ Trường Giang rồi quay về, kéo dài bảy mươi hai ngày. | [FX-08] `VA-05` đường đi vẽ dần; chữ `72 DAYS · ~2,000 MILES` | F-40 |
-| SC-11 (C) | 1:16–1:24 | Đoàn đi từ Bắc Kinh dọc Đại Vận Hà, qua Hoàng Hà và Trường Giang, tới Dương Châu, Nam Kinh, Tô Châu và Hàng Châu. | [FX-08] `VA-05` đánh dấu từng thành phố đúng lúc lời nói tới | F-11 |
-| SC-12 (C) | 1:24–1:33 | Dự án của Bảo tàng Metropolitan và Đại học Columbia cho biết chuyến này dài hơn, đi xa hơn và phô bày nghi thức hoàng gia lớn hơn chuyến đầu. | `VA-05` giữ; thẻ chữ ghi nguồn `Met and Columbia Asia for Educators` | F-10 |
-| SC-13 (C) | 1:33–1:40 | Chúng ta biết về chuyến đi này từ nhật ký của triều đình, từ thơ dâng vua và từ công văn. | `VA-05` mờ dần, hiện lại `VA-01` làm nền mờ; chữ `Source: HUMANITIES, NEH (2009)` | F-41 |
-| SC-14 (C) | 1:40–1:48 | Một học giả viết rằng các chuyến tuần như vậy nằm trong chiến lược mở rộng và củng cố quyền cai trị của người Mãn. | `VA-01` làm nền; thẻ chữ `A scholar writes` rồi nguồn | F-12 |
-| SC-15 (S) | 1:48–1:56 | Giờ hãy đi dọc cuộn tranh, bắt đầu từ bên phải, nơi có phần đề chữ Hán. | [FX-02] `VA-01` đặt ở mép phải, đầu đề và bài văn chữ Hán hiện ra; không dịch chữ Hán | F-54, F-55 |
-| SC-16 (S) | 1:56–2:01 | Cuộn mở ra ở tường thành Tế Nam, thủ phủ tỉnh Sơn Đông. | [FX-02] `VA-01` lia sang trái tới đoạn tường thành rồi cắt mượt sang `VA-03` | F-16, F-55 |
-| SC-17 (S) | 2:01–2:13 | Một đoàn người cưỡi ngựa đi qua cổng thành và chiếc cầu đá. | [FX-01] `VA-03` phóng nhẹ vào cổng và cầu; không chữ thêm | F-52 |
-| SC-18 (S) | 2:13–2:20 | Ngoài tường thành, dân làng đứng đợi. | [FX-01] `VA-03` lia theo con đường, những người đứng bên đường | F-42, F-52 |
-| SC-19 (S) | 2:20–2:37 | Theo bài trên tạp chí Humanities, đoạn đường từ Tế Nam tới Thái Sơn dài khoảng ba mươi dặm. | [FX-08] chữ `~30 MILES` hiện nhỏ trên `VA-01` lia chậm sang trái | F-42 |
-| SC-20 (S) | 2:37–3:02 | Cuộn tranh đi qua làng mạc, một chiếc cầu đá, những cánh đồng chia ô, rồi núi. | [FX-02] `VA-01` lia liên tục từ khoảng 85% sang 30% chiều dài, dừng ở làng đông người và ở cầu đá; không chữ | F-50, F-55 |
-| SC-21 (S) | 3:02–3:09 | Rồi núi hiện ra. Dự án của Met và Columbia gọi núi Thái là phần cuối của cuộn tranh. | [FX-02] [FX-03] `VA-01` tới đoạn núi rồi nối mượt sang `VA-02`; chữ `MOUNT TAI · THÁI SƠN` | F-16, F-55 |
-| SC-22 (S) | 3:09–3:29 | Chùa và những cổng nhiều lớp xếp dọc đường lên núi. Ở chân núi, một nhóm người đứng quanh một chiếc bàn. | [FX-05] `VA-02` phóng từ chân núi lên dọc đường chùa; không chữ thêm | F-53 |
-| SC-23 (C) | 3:29–3:35 | Cũng theo dự án này, Khang Hy không thực sự làm lễ tế trên núi. | `VA-02` giữ toàn khung | F-17 |
-| SC-24 (I) | 3:35–3:44 | Một học giả đọc chuyến thăm ấy là cách để tuyên bố công khai mình muốn làm một vị vua như thế nào. | `VA-02` giữ; thẻ chữ `A scholar writes` | F-17 |
-| SC-25 (C) | 3:44–3:49 | Vậy ai đã vẽ cuộn tranh này, và vẽ bằng cách nào? | [FX-09] `VA-01` kéo lùi toàn cuộn; câu hỏi hiện làm bản lề | F-13 |
-| SC-26 (C) | 3:49–3:52 | Khang Hy chọn Vương Huy để chỉ đạo việc vẽ. | `VA-01` toàn cuộn; thẻ `WANG HUI (1632–1717)` | F-13 |
-| SC-27 (C) | 3:52–4:01 | Bài trên tạp chí Humanities nói Vương Huy không đi theo nhà vua. Ông dựng các cảnh từ nhật ký, bản đồ và lời mô tả của người đã đi. | `VA-01` đoạn tường thành mờ dần thành bản đồ `VA-05`; không dùng chân dung vì chưa có ảnh hợp lệ | F-43 |
-| SC-28 (C) | 4:01–4:08 | Trước hết, một họa sư vẽ bản nháp cỡ thật trên giấy, và trình lên hoàng đế để duyệt. | [FX-07] sơ đồ ba bước tự vẽ `VA-06`: bước một, giấy và mực; chữ `Original graphic` | F-15 |
-| SC-29 (C) | 4:08–4:15 | Chỉ sau khi được duyệt, lụa và những màu khoáng quý mới được cấp để vẽ bản chính. | `VA-06` bước hai và ba; chi tiết lụa và màu khoáng từ ảnh phụ `VA-07` | F-15 |
-| SC-30 (C) | 4:15–4:28 | Dự án của Met và Columbia cho rằng Vương Huy khó có thể đã tự vẽ nhiều phần của bản chính. Một đội họa sư chuyên môn đã vẽ phần lớn, và nguồn không nêu tên ai trong đội. | `VA-07` phóng vào nét vẽ người và núi; thẻ chữ `A scholar writes` | F-14 |
-| SC-31 (C) | 4:28–4:32 | Cả bộ mười hai cuộn mất khoảng tám năm. | `VA-06` giữ con số `~8 YEARS` hiện lên | F-13 |
-| SC-32 (C) | 4:32–4:41 | Khi xong, bộ tranh được cất trong một kho dành cho bản đồ và chân dung hoàng đế. Hầu như không ai được thấy nó. | `VA-01` tối dần nhẹ; không chữ thêm | F-19 |
-| SC-33 (C) | 4:41–4:49 | Hơn sáu mươi năm sau, cháu nội của Khang Hy là Càn Long đi tuần phương Nam lần đầu, năm một nghìn bảy trăm năm mươi mốt. | [FX-06] hai mốc 1689 và 1751 trên dải thời gian tự vẽ `VA-08` | F-30, F-36 |
-| SC-34 (C) | 4:49–5:00 | Năm một nghìn bảy trăm sáu mươi tư, họa sư cung đình Từ Dương bắt đầu vẽ bộ tranh của Càn Long. Sáu năm sau bộ tranh xong, kịp dâng mừng thọ sáu mươi tuổi của nhà vua. | `VA-08` mốc 1764 rồi 1770; chữ `XU YANG · 1764–1770` | F-31 |
-| SC-35 (C) | 5:00–5:12 | Bảo tàng Metropolitan giữ hai cuộn của bộ này: cuộn bốn, nơi sông Hoài gặp Hoàng Hà, và cuộn sáu, cảnh vào thành Tô Châu theo Đại Vận Hà. | [FX-06] `VA-09` và `VA-10` (ảnh cuộn bốn và sáu) cạnh nhau, thẻ hồ sơ `1984.16a–c` và `1988.350a–d` | F-02, F-03, F-34 |
-| SC-36 (C) | 5:12–5:19 | Cuộn sáu có thuyền ngự của mẹ nhà vua, người đi cùng chuyến tuần. | `VA-10` phóng nhẹ vào đoạn thuyền (chỉ dùng sau khi thấy trong ảnh, PB-24) | F-32 |
-| SC-37 (C) | 5:19–5:26 | Theo bài trên tạp chí Humanities, họa sư Giuseppe Castiglione được nhắc tới như một ảnh hưởng lên phong cách của các cuộn Càn Long. | `VA-09` giữ; chữ tên riêng | F-44 |
-| SC-38 (C) | 5:26–5:36 | Bộ tranh của Càn Long được cất cùng nhau trong một kho của cung cho tới cuối thế kỷ mười chín hoặc đầu thế kỷ hai mươi, rồi tản ra. | `VA-08` rồi `VA-09` mờ | F-33 |
-| SC-39 (C) | 5:36–5:44 | Các nguồn không nói chúng tản ra bằng cách nào, hay ai đã mua. | `VA-09` đứng yên, không chữ thêm | F-33 |
-| SC-40 (I) | 5:44–5:51 | Ngày nay ba cuộn nằm trong cùng một bảo tàng: một cuộn của người ông, hai cuộn của người cháu. | [FX-06] ba ảnh `VA-01`, `VA-09`, `VA-10` xếp cạnh nhau; thẻ `1979.5a–d · 1984.16a–c · 1988.350a–d` | F-34, F-36 |
-| SC-41 (I) | 5:51–5:54 | Mỗi bộ có mười hai cuộn. | `VA-01` toàn cuộn kéo lùi; hai chữ số `12` `12` hiện | F-13, F-37 |
-| SC-42 (I) | 5:54–6:04 | Theo dự án của Met và Columbia, các cuộn tranh nhấn mạnh những khoảnh khắc nghi lễ, để cho thấy Khang Hy là một vị vua Trung Hoa lý tưởng. | `VA-02` toàn khung giữ chậm; thẻ chữ `A scholar writes` | F-12 |
-| SC-43 (A) | 6:04–6:13 | Khi một ông vua cho người vẽ lại chuyến đi của chính mình, ta nên hỏi điều gì ở bức tranh đó? | [FX-09] `VA-02` toàn khung; câu hỏi `What should we ask of a picture a ruler ordered of his own journey?` hiện chậm | F-12, F-13 |
-| SC-44 (A) | 6:13–6:20 | Follow để khám phá vật tiếp theo. | [FX-10] thẻ hồ sơ bảo tàng hai lớp (`CH-9`), giữ 4 giây; dòng `Follow Objects of Asia`; chữ cam kết của kênh (`D-066`) | D-062 |
+| SC-1 (S) | 0:00–0:04 | Ai đang đứng dưới chiếc lọng vàng này? | [FX-01] `VA-03` mở ở cận cảnh lọng vàng trên tường thành; dòng nguồn `Real museum photograph · The Metropolitan Museum of Art` [SND-01 SND-02] | F-42, F-52 |
+| SC-2 (S) | 0:04–0:17 | Một người đàn ông cưỡi ngựa vừa đi qua cổng thành. Phía trước là chiếc cầu đá. Phía sau là đoàn tùy tùng kéo dài dọc con đường. Dân chúng đứng chờ bên ngoài tường thành. | [FX-02] `VA-03` lia chậm theo thứ tự lời: cổng, cầu đá, đoàn người, dân đứng đợi [SND-03 SND-04] | F-52, F-42 |
+| SC-3 (S) | 0:17–0:28 | Còn trên tường thành, có một chiếc lọng vàng. Chỉ một chi tiết ấy cũng đủ để họa sĩ nói cho người xem biết đây là nhân vật quan trọng nhất trong cả cuộn tranh. | [FX-03] `VA-03` rọi sáng lọng vàng, làm dịu nền [SND-05] | F-42, F-52; chưa nguồn (a) |
+| SC-4 (S) | 0:28–0:38 | Theo một bài viết trên tạp chí Humanities của Hoa Kỳ và dự án nghiên cứu chung giữa Bảo tàng Metropolitan với Đại học Columbia, người đó là hoàng đế Khang Hy. | `VA-03` giữ; thẻ nguồn `HUMANITIES (NEH, 2009) · The Met × Columbia` [SND-06] | F-42, F-16 |
+| SC-5 (S) | 0:38–0:49 | Khoảnh khắc này diễn ra tại Tế Nam, thủ phủ tỉnh Sơn Đông, vào lúc bắt đầu một ngày trong chuyến tuần phương Nam năm một nghìn sáu trăm tám mươi chín. | `VA-03` kéo lùi êm; chữ `JI'NAN · TẾ NAM · 1689` | F-16, F-10 |
+| SC-6 (S) | 0:49–0:56 | Nhưng điều thú vị hơn nằm ở chỗ khác. Bức tranh mà bạn đang nhìn thấy không phải một bức tranh. | [FX-04] `VA-03` kéo lùi liên tục, khung vuông trên cuộn thu nhỏ dần [SND-07] | F-50 |
+| SC-7 (S) | 0:56–1:07 | Nó là một phần rất nhỏ của một cuộn lụa dài gần mười bốn mét. Và cuộn lụa ấy lại chỉ là một phần trong một bộ gồm mười hai cuộn. | [FX-04] `VA-01` toàn cuộn; thước tự vẽ `≈ 13,9 m`; chữ `1 OF 12` [SND-08] | F-01, F-13 |
+| SC-8 (S) | 1:07–1:19 | Ngày nay, cuộn tranh này nằm cách Bắc Kinh hơn mười nghìn cây số. Nó thuộc bộ sưu tập của Bảo tàng Metropolitan ở New York từ năm một nghìn chín trăm bảy mươi chín. | [FX-08] `VA-05` đường cong tự vẽ từ Bắc Kinh tới New York; rồi `VA-04` [SND-09] | F-01 (khoảng cách: địa lý) |
+| SC-9 (S) | 1:19–1:32 | Theo hồ sơ của bảo tàng, cuộn tranh cao khoảng sáu mươi tám xăng-ti-mét, được vẽ bằng mực và màu trên lụa. Tác giả được ghi là Vương Huy. Niên đại khoảng năm một nghìn sáu trăm chín mươi tám. | [FX-07] `VA-04` với thẻ hồ sơ trượt vào: kích thước, chất liệu, tác giả, niên đại, số hiệu `1979.5a–d` | F-01 |
+| SC-10 (S) | 1:32–1:47 | Nhưng hồ sơ không cho biết nó đã đi qua tay những ai trước khi xuất hiện tại New York. Suốt gần ba thế kỷ giữa hai thời điểm ấy, dấu vết của cuộn tranh gần như biến mất. | `VA-01` đứng yên, tối dần; dải thời gian tự vẽ `1698 ───── 1979` bỏ trống ở giữa [SND-10 SND-11] | F-04, F-01; chưa nguồn (b) |
+| SC-11 (C) | 1:47–1:59 | Muốn hiểu vì sao bộ tranh này được tạo ra, phải quay lại năm một nghìn sáu trăm tám mươi chín. Đó là lần thứ hai Khang Hy tuần phương Nam. Lần đầu diễn ra năm một nghìn sáu trăm tám mươi tư. | [FX-08] `VA-05` bản đồ tự vẽ, không biên giới: Bắc Kinh, hai mốc `1684` và `1689` [SND-12] | F-10, F-40 |
+| SC-12 (C) | 1:59–2:05 | Lần thứ hai lớn hơn. Dài hơn. Xa hơn. Và được chuẩn bị kỹ lưỡng hơn. | `VA-05` giữ; mỗi chữ hiện trên một nhịp, không thêm hình | F-10; chưa nguồn (c) |
+| SC-13 (C) | 2:05–2:20 | Theo tạp chí Humanities, hành trình kéo dài bảy mươi hai ngày. Đoàn xa giá rời Bắc Kinh, xuôi theo Đại Vận Hà, vượt Hoàng Hà, băng qua Trường Giang rồi đi tới Dương Châu, Nam Kinh, Tô Châu và Hàng Châu trước khi quay về. | [FX-08] `VA-05` đường đi vẽ dần, đánh dấu từng thành phố đúng lúc lời nói tới; chữ `72 DAYS` [SND-13 SND-14] | F-40, F-11 |
+| SC-14 (C) | 2:20–2:31 | Một hành trình hơn ba nghìn cây số. Trong thời đại chưa có đường sắt, chưa có động cơ, chưa có điện tín. | `VA-05` giữ toàn tuyến; chữ `~3,000 KM` | F-40; chưa nguồn (d) |
+| SC-15 (C) | 2:31–2:39 | Ngày nay người ta thường gọi đó là một chuyến đi. Nhưng với triều đình nhà Thanh, nó còn là một màn trình diễn quyền lực. | `VA-05` mờ dần thành `VA-01` làm nền | F-12; chưa nguồn (e) |
+| SC-16 (C) | 2:39–2:53 | Một học giả mô tả những chuyến tuần phương Nam là một phần trong chiến lược củng cố quyền cai trị của người Mãn. Nói cách khác, đây không chỉ là chuyến đi của một vị vua. Đây là một thông điệp. | `VA-01` làm nền; thẻ chữ `A scholar writes`; câu cuối hiện một mình trên nền tối [SND-15] | F-12; chưa nguồn (f) |
+| SC-17 (S) | 2:53–3:03 | Bây giờ hãy mở cuộn tranh. Từ bên phải. Giống cách người đương thời từng làm. Phần đầu là những hàng chữ Hán. | [FX-02] `VA-01` đặt ở mép phải, lia sang trái qua đầu đề và bài chữ Hán; không dịch chữ Hán [SND-16] | F-54, F-55; chưa nguồn (g) |
+| SC-18 (S) | 3:03–3:19 | Rồi tường thành Tế Nam hiện ra. Cổng thành. Chiếc cầu đá. Đoàn kỵ binh. Những người dân đang đứng đợi. Mọi thứ được sắp đặt gần như hoàn hảo. | [FX-02] `VA-01` lia tới đoạn tường thành, nối mượt sang `VA-03` [SND-17] | F-16, F-52, F-42; chưa nguồn (h) |
+| SC-19 (S) | 3:19–3:57 | Rồi cảnh vật bắt đầu thay đổi. Thành quách lùi lại phía sau. Làng mạc xuất hiện. Những thửa ruộng chia thành từng ô nhỏ. Đường sá kéo dài qua những cây cầu đá. Và xa xa, núi bắt đầu hiện ra trên đường chân trời. | [FX-02] `VA-01` lia liên tục từ khoảng 85% sang 30% chiều dài, dừng ở làng đông người và cầu đá [SND-18 SND-19] | F-50, F-55; chưa nguồn (i) |
+| SC-20 (S) | 3:57–4:09 | Đó là núi Thái. Một trong những ngọn núi thiêng nổi tiếng nhất Trung Hoa. Theo dự án nghiên cứu của Metropolitan và Columbia, phần cuối của cuộn tranh tập trung vào nơi này. | [FX-02] [FX-03] `VA-01` tới đoạn núi rồi nối mượt sang `VA-02`; chữ `MOUNT TAI · THÁI SƠN` [SND-20] | F-16, F-55; chưa nguồn (j) |
+| SC-21 (S) | 4:09–4:30 | Những ngôi chùa. Những cổng nhiều lớp. Những con đường uốn lên sườn núi. Ở chân núi, một nhóm người tụ tập quanh một chiếc bàn lễ. Mọi thứ trông như thể một nghi thức trọng đại sắp diễn ra. | [FX-05] `VA-02` phóng từ chân núi lên dọc đường chùa [SND-21 SND-22] | F-53; chưa nguồn (k) |
+| SC-22 (C) | 4:30–4:46 | Nhưng dự án nghiên cứu ấy cho biết Khang Hy không thực sự thực hiện nghi lễ tế núi. Điều quan trọng không phải nghi lễ đã diễn ra hay chưa. Điều quan trọng là chuyến thăm ấy được chọn làm phần cuối của cuộn tranh. | `VA-02` giữ toàn khung; mọi âm thanh nền tắt, chỉ còn tiếng phòng [SND-23] | F-17, F-16 |
+| SC-23 (C) | 4:46–4:55 | Và đó cũng là lúc câu hỏi trở nên thú vị hơn. Ai đã tạo ra tất cả những hình ảnh này? | [FX-09] `VA-01` kéo lùi toàn cuộn; câu hỏi giữ một nhịp lặng [SND-24] | F-13 |
+| SC-24 (C) | 4:55–5:10 | Bởi người chịu trách nhiệm chính cho bộ tranh, họa gia Vương Huy, nhiều khả năng chưa bao giờ đi cùng đoàn xa giá. Theo bài viết trên Humanities, ông tái dựng hành trình từ nhật ký triều đình, bản đồ và lời kể của những người có mặt trong chuyến đi. | `VA-01` làm nền mờ; thẻ `WANG HUI (1632–1717)` | F-13, F-43 |
+| SC-25 (C) | 5:10–5:19 | Nói cách khác. Ông không ghi chép những gì mình nhìn thấy. Ông đang tái tạo những gì hoàng đế muốn được nhìn thấy. | `VA-01` đoạn tường thành mờ dần thành bản đồ `VA-05` | F-43; chưa nguồn (m) |
+| SC-26 (C) | 5:19–5:28 | Công việc ấy kéo dài gần tám năm. Trước tiên, họa sĩ phải dựng phiên bản cỡ thật trên giấy. Bản nháp được trình lên hoàng đế. | [FX-07] sơ đồ ba bước tự vẽ `VA-06`: bước một, giấy và mực; chữ `Original graphic` [SND-25 SND-26] | F-13, F-15 |
+| SC-27 (C) | 5:28–5:35 | Chỉ sau khi được phê chuẩn, lụa và các loại màu khoáng quý mới được cấp phát cho bản chính. | `VA-06` bước hai và ba; chi tiết lụa và màu khoáng từ `VA-07` [SND-27] | F-15 |
+| SC-28 (C) | 5:35–5:50 | Và ngay cả khi tên Vương Huy xuất hiện trên hồ sơ, dự án của Metropolitan và Columbia cho rằng rất nhiều phần của bộ tranh thực tế được thực hiện bởi cả một đội ngũ họa sư cung đình. Nguồn không nêu tên họ. | `VA-07` phóng vào nét vẽ người và núi; thẻ `A scholar writes` [SND-27] | F-14; chưa nguồn (n) |
+| SC-29 (C) | 5:50–6:07 | Khi hoàn thành, bộ tranh không được đem ra triển lãm. Không được trưng bày cho dân chúng. Không được lưu hành rộng rãi. Nó được cất trong một kho dành riêng cho bản đồ và chân dung hoàng đế. Gần như không ai được nhìn thấy. | `VA-01` tối dần; không chữ thêm [SND-28] | F-19; chưa nguồn (o) |
+| SC-30 (C) | 6:07–6:15 | Hơn nửa thế kỷ sau, một người khác bước lên con đường ấy. Cháu nội Khang Hy. Hoàng đế Càn Long. | [FX-06] dải thời gian tự vẽ `VA-08`: 1689 ──── 1751; chữ `QIANLONG · CÀN LONG` [SND-29] | F-30, F-36 |
+| SC-31 (C) | 6:15–6:26 | Ông cũng thực hiện những chuyến tuần phương Nam. Ông cũng cho họa sĩ ghi lại hành trình của mình. Ông cũng tạo ra một bộ mười hai cuộn khác. | `VA-09` (cuộn bốn) rồi `VA-10` (cuộn sáu), phóng ít vì độ phân giải thấp | F-30, F-31, F-37; chưa nguồn (p) |
+| SC-32 (I) | 6:26–6:36 | Ngày nay, Bảo tàng Metropolitan đang giữ một cuộn của người ông và hai cuộn của người cháu. Ba cuộn tranh. Ba lát cắt của cùng một ý tưởng. | [FX-06] `VA-01`, `VA-09`, `VA-10` xếp cạnh nhau; thẻ `1979.5a–d · 1984.16a–c · 1988.350a–d` [SND-30] | F-34, F-36; chưa nguồn (q) |
+| SC-33 (I) | 6:36–6:46 | Bởi suy cho cùng, những bộ tranh này không chỉ ghi lại một chuyến đi. Chúng ghi lại cách một vị hoàng đế muốn được ghi nhớ. | `VA-02` toàn khung giữ chậm [SND-31] | F-12; chưa nguồn (r) |
+| SC-34 (I) | 6:46–6:59 | Theo dự án nghiên cứu của Metropolitan và Columbia, các cuộn tranh liên tục nhấn mạnh những nghi lễ, những cuộc tiếp đón và những khoảnh khắc biểu tượng, nhằm xây dựng hình ảnh Khang Hy như một vị vua Trung Hoa lý tưởng. | `VA-02`; thẻ `A scholar writes` | F-12; chưa nguồn (s) |
+| SC-35 (A) | 6:59–7:09 | Và đó là lúc bức tranh trở nên thú vị nhất. Không phải khi ta hỏi: "Chuyện gì đã xảy ra?" Mà khi ta hỏi: | `VA-02` tối nhẹ; câu hiện chậm từng dòng [SND-32] | — |
+| SC-36 (A) | 7:09–7:19 | Điều gì được chọn để xuất hiện trong bức tranh… và điều gì đã bị bỏ lại bên ngoài khung lụa? | [FX-09] `VA-01` kéo lùi toàn cuộn rồi để trống một nhịp; câu hỏi hiện (`CH-12`) [SND-33] | — |
+| SC-37 (A) | 7:19–7:27 | Follow để cùng khám phá hiện vật tiếp theo. | [FX-10] thẻ hồ sơ bảo tàng hai lớp (`CH-9`), giữ bốn giây; dòng `Follow Objects of Asia`; chữ cam kết của kênh (`D-066`) [SND-34 SND-35] | D-062 |
 
 ## 3b. Ghi chú giọng
-- Giọng bình tĩnh, chậm, kiềm chế (`CH-16`, `PB-38`); không hào hứng, không đùa; ngắt ở các dấu chấm. Thử trước cách đọc `Khang Hy`, `Càn Long`, `Vương Huy`, `Từ Dương`, `Tế Nam`, `Thái Sơn`, `Castiglione`, `Metropolitan`.
+- Bình tĩnh, chậm, mỗi dòng một hơi; ngắt ở mỗi dòng (mỗi dòng ở §4 là một nhịp), dừng lâu hơn ở các dòng một hai chữ. Thử trước cách đọc `Khang Hy`, `Càn Long`, `Vương Huy`, `Tế Nam`, `Thái Sơn`, `Metropolitan`, `Humanities`.
 - Giọng AI kênh hoặc giọng owner chưa quyết (`D-048`, `Q-019`).
 
 ## 4. Khối văn bản tạo giọng đọc (tiếng Việt)
 - Kiểm thẻ: `python3 .github/scripts/strip_voice_tags.py Docs/Niches/AMN-8_Museum-Object-Stories/Videos/southern-tour-scrolls-2026/vi/S2_script_vi.md --markdown --check`.
 
 ```text
-Ai đứng dưới chiếc lọng vàng này?
+Ai đang đứng dưới chiếc lọng vàng này?
 
-Một bài trên tạp chí Humanities của Hoa Kỳ và dự án của Bảo tàng Metropolitan cùng nói: đó là hoàng đế Khang Hy, lúc bắt đầu một ngày hành trình, trên tường thành Tế Nam.
+Một người đàn ông cưỡi ngựa vừa đi qua cổng thành.
+Phía trước là chiếc cầu đá.
+Phía sau là đoàn tùy tùng kéo dài dọc con đường.
+Dân chúng đứng chờ bên ngoài tường thành.
 
-Bức tranh này là một cuộn lụa dài gần mười bốn mét. Cảnh bạn đang thấy chỉ là một góc nhỏ của nó.
+Còn trên tường thành, có một chiếc lọng vàng.
+Chỉ một chi tiết ấy cũng đủ để họa sĩ nói cho người xem biết đây là nhân vật quan trọng nhất trong cả cuộn tranh.
 
-Đây là cuộn thứ ba trong một bộ mười hai cuộn. Cả bộ ghi lại chuyến đi tuần phương Nam của Khang Hy năm một nghìn sáu trăm tám mươi chín.
+Theo một bài viết trên tạp chí Humanities của Hoa Kỳ và dự án nghiên cứu chung giữa Bảo tàng Metropolitan với Đại học Columbia, người đó là hoàng đế Khang Hy.
 
-Bảo tàng Metropolitan, ở New York, mua cuộn tranh này năm một nghìn chín trăm bảy mươi chín.
+Khoảnh khắc này diễn ra tại Tế Nam, thủ phủ tỉnh Sơn Đông, vào lúc bắt đầu một ngày trong chuyến tuần phương Nam năm một nghìn sáu trăm tám mươi chín.
 
-Cuộn cao khoảng sáu mươi tám xăng-ti-mét, vẽ bằng mực và màu trên lụa.
+Nhưng điều thú vị hơn nằm ở chỗ khác.
+Bức tranh mà bạn đang nhìn thấy không phải một bức tranh.
 
-Hồ sơ của bảo tàng ghi tác giả là Vương Huy, và niên đại khoảng năm một nghìn sáu trăm chín mươi tám.
+Nó là một phần rất nhỏ của một cuộn lụa dài gần mười bốn mét.
+Và cuộn lụa ấy lại chỉ là một phần trong một bộ gồm mười hai cuộn.
 
-Hồ sơ không nói ai đã giữ cuộn tranh này trước khi nó đến New York.
+Ngày nay, cuộn tranh này nằm cách Bắc Kinh hơn mười nghìn cây số.
+Nó thuộc bộ sưu tập của Bảo tàng Metropolitan ở New York từ năm một nghìn chín trăm bảy mươi chín.
 
-Năm một nghìn sáu trăm tám mươi chín, Khang Hy đi tuần phương Nam lần thứ hai. Lần đầu là năm một nghìn sáu trăm tám mươi tư.
+Theo hồ sơ của bảo tàng, cuộn tranh cao khoảng sáu mươi tám xăng-ti-mét, được vẽ bằng mực và màu trên lụa.
+Tác giả được ghi là Vương Huy.
+Niên đại khoảng năm một nghìn sáu trăm chín mươi tám.
 
-Theo bài trên tạp chí Humanities, đó là một hành trình khoảng hai nghìn dặm Anh, tức hơn ba nghìn cây số, từ Bắc Kinh tới vùng châu thổ Trường Giang rồi quay về, kéo dài bảy mươi hai ngày.
+Nhưng hồ sơ không cho biết nó đã đi qua tay những ai trước khi xuất hiện tại New York.
+Suốt gần ba thế kỷ giữa hai thời điểm ấy, dấu vết của cuộn tranh gần như biến mất.
 
-Đoàn đi từ Bắc Kinh dọc Đại Vận Hà, qua Hoàng Hà và Trường Giang, tới Dương Châu, Nam Kinh, Tô Châu và Hàng Châu.
+Muốn hiểu vì sao bộ tranh này được tạo ra, phải quay lại năm một nghìn sáu trăm tám mươi chín.
+Đó là lần thứ hai Khang Hy tuần phương Nam.
+Lần đầu diễn ra năm một nghìn sáu trăm tám mươi tư.
 
-Dự án của Bảo tàng Metropolitan và Đại học Columbia cho biết chuyến này dài hơn, đi xa hơn và phô bày nghi thức hoàng gia lớn hơn chuyến đầu.
+Lần thứ hai lớn hơn.
+Dài hơn.
+Xa hơn.
+Và được chuẩn bị kỹ lưỡng hơn.
 
-Chúng ta biết về chuyến đi này từ nhật ký của triều đình, từ thơ dâng vua và từ công văn.
+Theo tạp chí Humanities, hành trình kéo dài bảy mươi hai ngày.
+Đoàn xa giá rời Bắc Kinh, xuôi theo Đại Vận Hà, vượt Hoàng Hà, băng qua Trường Giang rồi đi tới Dương Châu, Nam Kinh, Tô Châu và Hàng Châu trước khi quay về.
 
-Một học giả viết rằng các chuyến tuần như vậy nằm trong chiến lược mở rộng và củng cố quyền cai trị của người Mãn.
+Một hành trình hơn ba nghìn cây số.
+Trong thời đại chưa có đường sắt, chưa có động cơ, chưa có điện tín.
 
-Giờ hãy đi dọc cuộn tranh, bắt đầu từ bên phải, nơi có phần đề chữ Hán.
+Ngày nay người ta thường gọi đó là một chuyến đi.
+Nhưng với triều đình nhà Thanh, nó còn là một màn trình diễn quyền lực.
 
-Cuộn mở ra ở tường thành Tế Nam, thủ phủ tỉnh Sơn Đông.
+Một học giả mô tả những chuyến tuần phương Nam là một phần trong chiến lược củng cố quyền cai trị của người Mãn.
+Nói cách khác, đây không chỉ là chuyến đi của một vị vua.
+Đây là một thông điệp.
 
-Một đoàn người cưỡi ngựa đi qua cổng thành và chiếc cầu đá.
+Bây giờ hãy mở cuộn tranh.
+Từ bên phải.
+Giống cách người đương thời từng làm.
+Phần đầu là những hàng chữ Hán.
 
-Ngoài tường thành, dân làng đứng đợi.
+Rồi tường thành Tế Nam hiện ra.
+Cổng thành.
+Chiếc cầu đá.
+Đoàn kỵ binh.
+Những người dân đang đứng đợi.
+Mọi thứ được sắp đặt gần như hoàn hảo.
 
-Theo bài trên tạp chí Humanities, đoạn đường từ Tế Nam tới Thái Sơn dài khoảng ba mươi dặm.
+Rồi cảnh vật bắt đầu thay đổi.
+Thành quách lùi lại phía sau.
+Làng mạc xuất hiện.
+Những thửa ruộng chia thành từng ô nhỏ.
+Đường sá kéo dài qua những cây cầu đá.
+Và xa xa, núi bắt đầu hiện ra trên đường chân trời.
 
-Cuộn tranh đi qua làng mạc, một chiếc cầu đá, những cánh đồng chia ô, rồi núi.
+Đó là núi Thái.
+Một trong những ngọn núi thiêng nổi tiếng nhất Trung Hoa.
+Theo dự án nghiên cứu của Metropolitan và Columbia, phần cuối của cuộn tranh tập trung vào nơi này.
 
-Rồi núi hiện ra. Dự án của Met và Columbia gọi núi Thái là phần cuối của cuộn tranh.
+Những ngôi chùa.
+Những cổng nhiều lớp.
+Những con đường uốn lên sườn núi.
+Ở chân núi, một nhóm người tụ tập quanh một chiếc bàn lễ.
+Mọi thứ trông như thể một nghi thức trọng đại sắp diễn ra.
 
-Chùa và những cổng nhiều lớp xếp dọc đường lên núi. Ở chân núi, một nhóm người đứng quanh một chiếc bàn.
+Nhưng dự án nghiên cứu ấy cho biết Khang Hy không thực sự thực hiện nghi lễ tế núi.
+Điều quan trọng không phải nghi lễ đã diễn ra hay chưa.
+Điều quan trọng là chuyến thăm ấy được chọn làm phần cuối của cuộn tranh.
 
-Cũng theo dự án này, Khang Hy không thực sự làm lễ tế trên núi.
+Và đó cũng là lúc câu hỏi trở nên thú vị hơn.
+Ai đã tạo ra tất cả những hình ảnh này?
 
-Một học giả đọc chuyến thăm ấy là cách để tuyên bố công khai mình muốn làm một vị vua như thế nào.
+Bởi người chịu trách nhiệm chính cho bộ tranh, họa gia Vương Huy, nhiều khả năng chưa bao giờ đi cùng đoàn xa giá.
+Theo bài viết trên Humanities, ông tái dựng hành trình từ nhật ký triều đình, bản đồ và lời kể của những người có mặt trong chuyến đi.
 
-Vậy ai đã vẽ cuộn tranh này, và vẽ bằng cách nào?
+Nói cách khác.
+Ông không ghi chép những gì mình nhìn thấy.
+Ông đang tái tạo những gì hoàng đế muốn được nhìn thấy.
 
-Khang Hy chọn Vương Huy để chỉ đạo việc vẽ.
+Công việc ấy kéo dài gần tám năm.
+Trước tiên, họa sĩ phải dựng phiên bản cỡ thật trên giấy.
+Bản nháp được trình lên hoàng đế.
 
-Bài trên tạp chí Humanities nói Vương Huy không đi theo nhà vua. Ông dựng các cảnh từ nhật ký, bản đồ và lời mô tả của người đã đi.
+Chỉ sau khi được phê chuẩn, lụa và các loại màu khoáng quý mới được cấp phát cho bản chính.
 
-Trước hết, một họa sư vẽ bản nháp cỡ thật trên giấy, và trình lên hoàng đế để duyệt.
+Và ngay cả khi tên Vương Huy xuất hiện trên hồ sơ, dự án của Metropolitan và Columbia cho rằng rất nhiều phần của bộ tranh thực tế được thực hiện bởi cả một đội ngũ họa sư cung đình.
+Nguồn không nêu tên họ.
 
-Chỉ sau khi được duyệt, lụa và những màu khoáng quý mới được cấp để vẽ bản chính.
+Khi hoàn thành, bộ tranh không được đem ra triển lãm.
+Không được trưng bày cho dân chúng.
+Không được lưu hành rộng rãi.
+Nó được cất trong một kho dành riêng cho bản đồ và chân dung hoàng đế.
+Gần như không ai được nhìn thấy.
 
-Dự án của Met và Columbia cho rằng Vương Huy khó có thể đã tự vẽ nhiều phần của bản chính. Một đội họa sư chuyên môn đã vẽ phần lớn, và nguồn không nêu tên ai trong đội.
+Hơn nửa thế kỷ sau, một người khác bước lên con đường ấy.
+Cháu nội Khang Hy.
+Hoàng đế Càn Long.
 
-Cả bộ mười hai cuộn mất khoảng tám năm.
+Ông cũng thực hiện những chuyến tuần phương Nam.
+Ông cũng cho họa sĩ ghi lại hành trình của mình.
+Ông cũng tạo ra một bộ mười hai cuộn khác.
 
-Khi xong, bộ tranh được cất trong một kho dành cho bản đồ và chân dung hoàng đế. Hầu như không ai được thấy nó.
+Ngày nay, Bảo tàng Metropolitan đang giữ một cuộn của người ông và hai cuộn của người cháu.
+Ba cuộn tranh.
+Ba lát cắt của cùng một ý tưởng.
 
-Hơn sáu mươi năm sau, cháu nội của Khang Hy là Càn Long đi tuần phương Nam lần đầu, năm một nghìn bảy trăm năm mươi mốt.
+Bởi suy cho cùng, những bộ tranh này không chỉ ghi lại một chuyến đi.
+Chúng ghi lại cách một vị hoàng đế muốn được ghi nhớ.
 
-Năm một nghìn bảy trăm sáu mươi tư, họa sư cung đình Từ Dương bắt đầu vẽ bộ tranh của Càn Long. Sáu năm sau bộ tranh xong, kịp dâng mừng thọ sáu mươi tuổi của nhà vua.
+Theo dự án nghiên cứu của Metropolitan và Columbia, các cuộn tranh liên tục nhấn mạnh những nghi lễ, những cuộc tiếp đón và những khoảnh khắc biểu tượng, nhằm xây dựng hình ảnh Khang Hy như một vị vua Trung Hoa lý tưởng.
 
-Bảo tàng Metropolitan giữ hai cuộn của bộ này: cuộn bốn, nơi sông Hoài gặp Hoàng Hà, và cuộn sáu, cảnh vào thành Tô Châu theo Đại Vận Hà.
+Và đó là lúc bức tranh trở nên thú vị nhất.
+Không phải khi ta hỏi:
+"Chuyện gì đã xảy ra?"
+Mà khi ta hỏi:
 
-Cuộn sáu có thuyền ngự của mẹ nhà vua, người đi cùng chuyến tuần.
+Điều gì được chọn để xuất hiện trong bức tranh… và điều gì đã bị bỏ lại bên ngoài khung lụa?
 
-Theo bài trên tạp chí Humanities, họa sư Giuseppe Castiglione được nhắc tới như một ảnh hưởng lên phong cách của các cuộn Càn Long.
-
-Bộ tranh của Càn Long được cất cùng nhau trong một kho của cung cho tới cuối thế kỷ mười chín hoặc đầu thế kỷ hai mươi, rồi tản ra.
-
-Các nguồn không nói chúng tản ra bằng cách nào, hay ai đã mua.
-
-Ngày nay ba cuộn nằm trong cùng một bảo tàng: một cuộn của người ông, hai cuộn của người cháu.
-
-Mỗi bộ có mười hai cuộn.
-
-Theo dự án của Met và Columbia, các cuộn tranh nhấn mạnh những khoảnh khắc nghi lễ, để cho thấy Khang Hy là một vị vua Trung Hoa lý tưởng.
-
-Khi một ông vua cho người vẽ lại chuyến đi của chính mình, ta nên hỏi điều gì ở bức tranh đó?
-
-Follow để khám phá vật tiếp theo.
+Follow để cùng khám phá hiện vật tiếp theo.
 ```
 
 ## 5. Chữ trên hình
-Chữ tiếng Anh ở cột hình giữ nguyên trong bản dựng tiếng Việt, kèm tên Hán-Việt (bảng 3a); font `Be Vietnam Pro`, từ 40 px; một dòng nguồn ảnh trên mọi hình (`PB-35`); chữ `A scholar writes` đi kèm mọi câu "Diễn giải" (F-12, F-14, F-17).
+Chữ tiếng Anh ở cột hình giữ nguyên trong bản dựng tiếng Việt, kèm tên Hán-Việt (bảng 3a); font `Be Vietnam Pro`, từ 40 px; một dòng nguồn ảnh trên mọi hình (`PB-35`); chữ `A scholar writes` đi kèm mọi câu "diễn giải" (F-12, F-14, F-17).
 
 ## 6. Sound
-Chỉ tiếng động chung của kênh khi cần (`CH-11`); chưa có nhạc nền (chưa quyết, D-104); các đoạn lia im lặng là chủ ý.
+Xem [Sound-Design.md](../Sound-Design.md): các lớp nền, tiếng chi tiết, điểm nhấn, tín hiệu `SND-01` đến `SND-35`, tiếng động mới `SFX-34` đến `SFX-46` owner tạo bằng ElevenLabs, nhạc nền chưa quyết (Q-029).
 
 ## 7. Assets
 | ID | Tài nguyên | Nguồn, giấy phép | Trạng thái |
@@ -203,7 +243,7 @@ Chỉ tiếng động chung của kênh khi cần (`CH-11`); chưa có nhạc n�
 | VA-02 | Cuộn ba, cảnh núi Thái, 3001 × 1372 px | Met, miền công cộng | Có |
 | VA-03 | Cuộn ba, chi tiết tường thành Tế Nam, 4000 × 3000 px | Met, miền công cộng | Có |
 | VA-04 | Cuộn ba cuộn lại cạnh hộp sơn mài | Met, miền công cộng | Có |
-| VA-05 | Bản đồ tuyến 1689 (tự vẽ, không biên giới, `Original graphic`) | Tự làm từ Natural Earth (D-022) | Chưa làm |
+| VA-05 | Bản đồ tuyến 1689 và đường cong Bắc Kinh tới New York (tự vẽ, không biên giới, `Original graphic`) | Tự làm từ Natural Earth (D-022) | Chưa làm |
 | VA-06 | Sơ đồ ba bước nháp, duyệt, bản chính (tự vẽ) | Tự làm | Chưa làm |
 | VA-07 | Chi tiết lụa và nét vẽ cuộn ba (cắt từ ảnh phụ Met) | Met, miền công cộng | Chọn ảnh khi kiểm PB-24 |
 | VA-08 | Dải thời gian 1689 đến 1770 (tự vẽ) | Tự làm | Chưa làm |
@@ -216,3 +256,43 @@ Chỉ tiếng động chung của kênh khi cần (`CH-11`); chưa có nhạc n�
 | Round | Who | Result | Changed |
 | :--- | :--- | :--- | :--- |
 | 0 | Tác giả (nháp 0.1) | Viết trước tiếng Việt theo yêu cầu của owner; chạy `check_vi.py`; chưa kiểm độc lập, chưa đọc to | Bản 0.1 |
+| 1 | Owner (chat, bản 0.1) | Muốn văn phong như đoạn owner dán (mở bằng bí ẩn, câu ngắn, cảm xúc và nghệ thuật được ưu tiên), *"copy y chang và chỉ sửa những chỗ đối nghịch với fact"* | Bản 0.2: lời đọc là văn bản owner; sáu chỗ sửa (§11) |
+
+## 11. Đối chiếu với văn bản owner dán (2026-11-15)
+### 11.1. Chỗ đã sửa vì trái dữ kiện hoặc nguồn
+| SC | Câu của owner | Đã sửa thành | Vì sao |
+| :--- | :--- | :--- | :--- |
+| SC-3 | "Trên đầu ông là một chiếc lọng vàng." | "Còn trên tường thành, có một chiếc lọng vàng." | Trong ảnh `VA-03` lọng nằm trên tường thành, trên người đứng ở đó, không che người cưỡi ngựa dưới cổng (F-42, F-52) |
+| SC-8 | "…nằm cách nơi nó được vẽ gần nửa vòng trái đất." | "…nằm cách Bắc Kinh hơn mười nghìn cây số." | Bắc Kinh tới New York khoảng một phần tư vòng trái đất, không gần nửa; nguồn không nêu nơi vẽ nên nói khoảng cách tới Bắc Kinh |
+| SC-16 | "…củng cố quyền cai trị của người Mãn đối với một đế quốc rộng lớn vừa được thống nhất không lâu trước đó." | bỏ vế sau "đối với một đế quốc…" | Học giả (SRC-403) không nói vế đó; không gán cho học giả điều ông không nói |
+| SC-22 | "Nhưng các nghiên cứu hiện nay cho rằng Khang Hy không thực hiện nghi lễ tế núi theo cách mà nhiều người tưởng tượng." | "Nhưng dự án nghiên cứu ấy cho biết Khang Hy không thực sự thực hiện nghi lễ tế núi." | Nguồn là một dự án, không phải "các nghiên cứu hiện nay"; và nói không tế, không nói "không theo cách người ta tưởng tượng" (F-17) |
+| SC-22 | "Điều quan trọng là nó được vẽ như thể đã diễn ra." | "Điều quan trọng là chuyến thăm ấy được chọn làm phần cuối của cuộn tranh." | Không nguồn nào nói cuộn vẽ một nghi lễ đã diễn ra; nguồn nói núi Thái là phần cuối (F-16) |
+| SC-28 | "Tên tuổi của họ không được ghi lại." | "Nguồn không nêu tên họ." | Nguồn im không chứng minh họ không được ghi lại ở đâu khác (F-14) |
+
+Ngoài ra: các năm viết bằng chữ cho giọng đọc ("1689" thành "một nghìn sáu trăm tám mươi chín", `vi-rules` mục 5) và dấu ba chấm thành một ký tự "…". Phần nhận xét mở đầu của đoạn dán ("Đây chính là chỗ…") không phải lời đọc nên không có trong bản này.
+
+### 11.2. Chỗ giữ nguyên theo ý owner nhưng chưa có nguồn đã đọc
+Không trái dữ kiện nào đã biết; owner gạch được. "Đúng chung" nghĩa là đúng theo kiến thức lịch sử chung nhưng không nằm trong nguồn của video.
+
+| Nhãn | SC | Câu | Loại |
+| :--- | :--- | :--- | :--- |
+| (a) | 3 | "Chỉ một chi tiết ấy cũng đủ để họa sĩ nói cho người xem biết đây là nhân vật quan trọng nhất…" | Diễn giải ý họa sĩ |
+| (b) | 10 | "…dấu vết của cuộn tranh gần như biến mất." | Kịch hóa chỗ nguồn im (F-04); không được hiểu là lai lịch có vấn đề (D-106) |
+| (c) | 12 | "Và được chuẩn bị kỹ lưỡng hơn." | Nguồn nói dài hơn, xa hơn, nghi thức lớn hơn, không nói chuẩn bị kỹ hơn |
+| (d) | 14 | "…chưa có đường sắt, chưa có động cơ, chưa có điện tín." | Đúng chung |
+| (e) | 15 | "Nhưng với triều đình nhà Thanh, nó còn là một màn trình diễn quyền lực." | Diễn giải, gán cho triều đình; nguồn chỉ có chiến lược củng cố quyền cai trị và nghi thức hoàng gia (F-10, F-12) |
+| (f) | 16 | "Nói cách khác, đây không chỉ là chuyến đi… Đây là một thông điệp." | Diễn giải diễn lại lời học giả |
+| (g) | 17 | "Giống cách người đương thời từng làm." | Quy ước đọc cuộn từ phải sang trái; chưa có nguồn đã đọc |
+| (h) | 18 | "Mọi thứ được sắp đặt gần như hoàn hảo." | Nhận xét thẩm mỹ |
+| (i) | 19 | "Đường sá kéo dài qua những cây cầu đá." | Số nhiều chưa kiểm hết ảnh (PB-24) |
+| (j) | 20 | "…ngọn núi thiêng nổi tiếng nhất Trung Hoa." | Đúng chung; nguồn chỉ nói "ngọn núi thiêng" |
+| (k) | 21 | "…chiếc bàn lễ", "…một nghi thức trọng đại sắp diễn ra." | Cách đọc ảnh; nguồn chỉ nói nhóm người quanh một chiếc bàn |
+| (m) | 25 | "…những gì hoàng đế muốn được nhìn thấy." | Gán ý muốn; có đỡ lưng là bước vua duyệt bản nháp (F-15) |
+| (n) | 28 | "…đội ngũ họa sư cung đình", "rất nhiều phần" | Nguồn nói "đội họa sư chuyên môn", "phần lớn"; "cung đình" chưa có nguồn |
+| (o) | 29 | "Không được trưng bày cho dân chúng. Không được lưu hành rộng rãi." | Nguồn nói "hầu như không ai thấy" (F-19) |
+| (p) | 31 | "Ông cũng cho họa sĩ ghi lại hành trình của mình." | Nguồn nói bộ tranh do Từ Dương chỉ đạo, dâng vua mừng thọ (F-31); chưa nói vua đặt |
+| (q) | 32 | "Ba lát cắt của cùng một ý tưởng." | Tu từ |
+| (r) | 33 | "…cách một vị hoàng đế muốn được ghi nhớ." | Diễn giải; nguồn nói "muốn là loại vua nào" (F-17) |
+| (s) | 34 | "…những cuộc tiếp đón…" | Nguồn chỉ nói khoảnh khắc nghi lễ (F-12) |
+
+Hai điểm cần owner biết: (1) bản này nới tạm quy tắc "không thêm dữ kiện" (`CH-16`) cho video này theo [D-107](../../../../../Decisions/D-107_amn8-southern-tour-owner-voice-text.md); (2) năm cảnh vượt khoảng 40 từ của `PB-23` (SC-13, SC-19, SC-22, SC-24, SC-29) vì giữ nguyên lời owner.
