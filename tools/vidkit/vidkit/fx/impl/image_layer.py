@@ -1,7 +1,7 @@
 """A picture fitted into the frame on its own backdrop colour, with a motion (VK-04, VK-07)."""
 from __future__ import annotations
 
-from vidkit.core import Affine, Canvas, Ctx, Picture
+from vidkit.core import Affine, Canvas, Crop, Ctx, ImageSampler, Picture
 from vidkit.scene import Layer
 
 from ..contracts.motion import Motion
@@ -11,7 +11,8 @@ __all__ = ["ImageLayer"]
 
 
 class ImageLayer(Layer):
-    """The padding around the picture takes the picture's own backdrop colour. It paints the whole canvas, so it must be the bottom layer.
+    """The padding around the picture takes the picture's own backdrop colour. It paints the whole canvas, so it must be the bottom layer. With a `sampler` the frame is drawn
+    by that sampler (the accelerated one of the build, VK-04) from the crop that holds the fitted, zoomed picture; without one the picture is warped with Pillow (the old path).
 
     >>> from PIL import Image
     >>> from vidkit.core import PillowCanvas, Theme
@@ -25,8 +26,8 @@ class ImageLayer(Layer):
     kind = "image"
     text = ""
 
-    def __init__(self, picture: Picture, span: tuple[float, float], source: str, motion: Motion | None = None) -> None:
-        self._picture, self._span, self._source = picture, span, source
+    def __init__(self, picture: Picture, span: tuple[float, float], source: str, motion: Motion | None = None, sampler: ImageSampler | None = None) -> None:
+        self._picture, self._span, self._source, self._sampler = picture, span, source, sampler
         self._motion = motion if motion is not None else MicroPush()
 
     @property
@@ -45,6 +46,10 @@ class ImageLayer(Layer):
         w, h = canvas.size
         iw, ih = self._picture.image.size
         s = min(w / iw, h / ih) * self._motion.scale_at(t - self._span[0])
+        if self._sampler is not None:
+            cw = w / s
+            canvas.paste(self._sampler.sample(self._picture, Crop(iw / 2 - cw / 2, ih / 2 - cw * h / w / 2, cw), (w, h)), (0, 0))
+            return
         to_frame = (Affine.translate(-iw / 2, -ih / 2).then(Affine.scale(s)).then(Affine.translate(w / 2, h / 2)))
         canvas.fill(self._picture.backdrop)
         canvas.composite(to_frame.warp(self._picture.image, (w, h)))

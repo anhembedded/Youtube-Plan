@@ -66,7 +66,7 @@ class PushFactory(LayerFactory):
         picture = scope.pictures[need(spec, "picture", scope)]
         if "backdrop" in spec:
             picture = dataclasses.replace(picture, backdrop=tuple(int(v) for v in spec["backdrop"]))
-        return ImageLayer(picture, span_of(spec, scope), scope.source, MicroPush(float(spec.get("dz", 0.03)), max_zoom=float(spec["max_zoom"]) if "max_zoom" in spec else None))
+        return ImageLayer(picture, span_of(spec, scope), scope.source, MicroPush(float(spec.get("dz", 0.03)), max_zoom=float(spec["max_zoom"]) if "max_zoom" in spec else None), scope.sampler)
 
 
 class PanFactory(LayerFactory):

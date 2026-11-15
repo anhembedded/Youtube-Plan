@@ -79,3 +79,11 @@ class TestPanBackdrop(unittest.TestCase):
         entry = {"fx": "FX-02", "camera": "main", "picture": "VA-20"}
         self.assertEqual(PanFactory().make({**entry, "backdrop": [18, 22, 26]}, scope())._picture.backdrop, (18, 22, 26))
         self.assertEqual(PanFactory().make(entry, scope())._picture.backdrop, (255, 255, 255))
+
+
+class TestPushUsesTheSampler(unittest.TestCase):
+    def test_an_fx01_entry_is_drawn_by_the_sampler_of_the_build(self):
+        """VK-04: the factory gives the scene's sampler to the FX-01 layer, so the accelerated sampler of the build draws every picture (it drew none of them before)."""
+        from vidkit.project.impl.layer_factories import PushFactory
+        sc = scope()
+        self.assertIs(PushFactory().make({"fx": "FX-01", "picture": "VA-20"}, sc)._sampler, sc.sampler)
