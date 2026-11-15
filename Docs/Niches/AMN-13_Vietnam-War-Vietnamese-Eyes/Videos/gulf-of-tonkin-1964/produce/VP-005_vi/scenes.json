@@ -7,7 +7,7 @@
   "VA-04b": "VA-04b_map-hon-ne-hon-me.jpg",
   "VA-04c": "VA-04c_map-song-gianh-vinh.jpg",
   "VA-05b": "VA-05b_hanyok-p208-comrades-or-boats.jpg",
-  "VA-05c": "VA-05c_radio-timeline.jpg",
+  "VA-05c": "VA-05c_USN-CIC-USS-Buck-1963.jpg",
   "VA-10": "VA-10_torpedo-boat-under-fire-USN711523.jpg",
   "VA-11": "VA-11_torpedo-boat-USN711525.jpg",
   "VA-13": "VA-13_Herrick-Ogier-NH97898.jpg",
@@ -1696,7 +1696,8 @@
      "max_zoom": 1.04
     },
     {
-     "fx": "FX-07",
+     "fx": "FX-01",
+     "picture": "VA-05c",
      "span": [
       {
        "say": "Ngày 2 tháng 8, liên lạc"
@@ -1705,26 +1706,14 @@
        "say": "Theo nghiên cứu sau này"
       }
      ],
-     "y": 0.32,
-     "lines": [
-      {
-       "text": "TÍN HIỆU VÔ TUYẾN",
-       "style": "title"
-      },
-      "---",
-      {
-       "text": "Ngày 2/8: liên lạc dày đặc",
-       "style": "strong"
-      },
-      {
-       "text": "Đêm 4/8: không có tín hiệu đủ chắc",
-       "style": "strong"
-      },
-      {
-       "text": "Theo mô tả của NSA, không phải số đếm thật",
-       "style": "body"
-      }
-     ]
+     "source": "Ảnh minh họa, tàu USS Buck: Hải quân Mỹ, All Hands 3/1963",
+     "backdrop": [
+      18,
+      22,
+      26
+     ],
+     "dz": 0.008,
+     "max_zoom": 1.1
     },
     {
      "fx": "FX-17",
