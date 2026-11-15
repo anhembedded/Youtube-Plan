@@ -101,3 +101,9 @@ Mỗi mục owner nói một trong: **duyệt** (kèm dòng điều kiện đọ
 | VA-59 | `VA-59_sam-son-beach-2.jpg` | Bãi biển Sầm Sơn (hiện đại) | Bùi Thụy Đào Nguyên, CC BY-SA 3.0 |
 | VA-60 đến VA-62 | `VA-60_map-asia.jpg`, `VA-61_map-vietnam.jpg`, `VA-62_map-gulf.jpg` | Ba cấp bản đồ có biên giới để zoom từ cao xuống (D-108) | Tự vẽ từ Natural Earth (miền công cộng) bằng `maps_zoom.py` |
 
+## Đổi 2026-11-15 (owner: radar phải có chuyển động, đừng làm giống AI)
+| ID | Tệp | Nội dung | Nguồn và giấy phép |
+| :--- | :--- | :--- | :--- |
+| VA-05d | `clips/VA-05d_radar-sweep.mp4` | Màn hình radar quét một vòng mười giây, vệt sáng mờ dần, tạp âm sóng biển, vài mục tiêu hiện rồi mờ; thay `VA-05a` trong video; không chữ | Tự vẽ bằng Pillow và ffmpeg (60 giây, 1280x720, 30 khung mỗi giây), hình minh họa, không phải tư liệu |
+| VA-05b | `images/VA-05b_two-translations.jpg` | Chỉ còn hai dòng chữ trên nền tối (bản dịch của NSA và của một trạm khác), bỏ khung và thẻ thiết kế | Tự dựng, chữ viết lại theo F-12, F-29 |
+| VA-05c | `images/VA-05c_radio-timeline.jpg` | Không dùng trong video này (hình thiết kế, owner thấy giống AI) | — |

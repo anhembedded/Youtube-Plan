@@ -7,7 +7,6 @@
   "VA-04a": "VA-04a_map-gulf-overview.jpg",
   "VA-04b": "VA-04b_map-hon-ne-hon-me.jpg",
   "VA-04c": "VA-04c_map-song-gianh-vinh.jpg",
-  "VA-05a": "VA-05a_radar-scope.jpg",
   "VA-05b": "VA-05b_two-translations.jpg",
   "VA-05c": "VA-05c_radio-timeline.jpg",
   "VA-09": "VA-09_background-plain.jpg",
@@ -44,7 +43,8 @@
  "clips": {
   "VA-40": "../clips/VA-40_McNamara-press-conference-room.mp4",
   "VA-41": "../clips/VA-41_McNamara-map-pointer.mp4",
-  "VA-42": "../clips/VA-42_map-targets-torpedo-boats-Vinh.mp4"
+  "VA-42": "../clips/VA-42_map-targets-torpedo-boats-Vinh.mp4",
+  "VA-05d": "../clips/VA-05d_radar-sweep.mp4"
  },
  "voice_mean_db": -18.0,
  "sound_levels": {
@@ -359,22 +359,19 @@
      "max_zoom": 1.1
     },
     {
-     "fx": "FX-01",
-     "picture": "VA-05a",
+     "fx": "FX-17",
+     "clip": "VA-05d",
+     "from": 0.0,
      "span": [
       {
        "say": "Hai ngày sau"
       },
       "end"
      ],
-     "source": "Hình vẽ minh họa bằng vidkit",
-     "backdrop": [
-      18,
-      22,
-      26
-     ],
-     "dz": 0.008,
-     "max_zoom": 1.1
+     "fit": "cover",
+     "grain": 0.05,
+     "vignette": 0.4,
+     "source": "Màn hình radar dựng lại, hình minh họa"
     }
    ],
    "sfx": [
@@ -865,22 +862,19 @@
      "max_zoom": 1.1
     },
     {
-     "fx": "FX-01",
-     "picture": "VA-05a",
+     "fx": "FX-17",
+     "clip": "VA-05d",
+     "from": 0.0,
      "span": [
       {
        "say": "Hai ngày sau, người ta báo"
       },
       "end"
      ],
-     "source": "Hình vẽ minh họa bằng vidkit",
-     "backdrop": [
-      18,
-      22,
-      26
-     ],
-     "dz": 0.008,
-     "max_zoom": 1.1
+     "fit": "cover",
+     "grain": 0.05,
+     "vignette": 0.4,
+     "source": "Màn hình radar dựng lại, hình minh họa"
     }
    ],
    "sfx": [
@@ -1035,8 +1029,9 @@
      "max_zoom": 1.1
     },
     {
-     "fx": "FX-01",
-     "picture": "VA-05a",
+     "fx": "FX-17",
+     "clip": "VA-05d",
+     "from": 0.0,
      "span": [
       {
        "say": "Thế nhưng trên những màn hình"
@@ -1045,14 +1040,10 @@
        "say": "Dưới mặt nước"
       }
      ],
-     "source": "Hình vẽ minh họa bằng vidkit",
-     "backdrop": [
-      18,
-      22,
-      26
-     ],
-     "dz": 0.008,
-     "max_zoom": 1.1
+     "fit": "cover",
+     "grain": 0.05,
+     "vignette": 0.4,
+     "source": "Màn hình radar dựng lại, hình minh họa"
     },
     {
      "fx": "FX-01",
@@ -1175,8 +1166,9 @@
      "max_zoom": 1.1
     },
     {
-     "fx": "FX-01",
-     "picture": "VA-05a",
+     "fx": "FX-17",
+     "clip": "VA-05d",
+     "from": 0.0,
      "span": [
       {
        "say": "Không mục tiêu được nhận diện"
@@ -1185,14 +1177,10 @@
        "say": "Nhưng ở Washington"
       }
      ],
-     "source": "Hình vẽ minh họa bằng vidkit",
-     "backdrop": [
-      18,
-      22,
-      26
-     ],
-     "dz": 0.008,
-     "max_zoom": 1.1
+     "fit": "cover",
+     "grain": 0.05,
+     "vignette": 0.4,
+     "source": "Màn hình radar dựng lại, hình minh họa"
     },
     {
      "fx": "FX-01",

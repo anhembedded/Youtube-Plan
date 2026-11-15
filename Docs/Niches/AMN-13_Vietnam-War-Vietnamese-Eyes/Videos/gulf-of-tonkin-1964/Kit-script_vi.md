@@ -51,3 +51,4 @@
 | VA-32 | `images/VA-32_VOV-torpedo-boats-Maddox.jpg` | xem Image-Rights-List.md | xem Image-Rights-List.md |
 | VA-33 | `images/VA-33_VOV-torpedo-boat.jpg` | xem Image-Rights-List.md | xem Image-Rights-List.md |
 | VA-34 | `images/VA-34_QDND-Bot-portrait.png` | xem Image-Rights-List.md | xem Image-Rights-List.md |
+| VA-05d | `clips/VA-05d_radar-sweep.mp4` | Màn hình radar quét (phim 60 giây, vẽ lại) | xem Image-Rights-List.md | xem Image-Rights-List.md |
