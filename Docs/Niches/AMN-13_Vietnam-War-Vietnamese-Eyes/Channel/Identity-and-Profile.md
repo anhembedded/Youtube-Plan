@@ -5,7 +5,7 @@
 | Phiên bản | 1.0 (2026-11-15: khởi tạo nhận diện kênh độc lập theo D-089) |
 | Trạng thái | **Đề xuất trình owner phê duyệt** — theo [D-089](../../../Decisions/D-089_amn13-own-channel.md), [D-095](../../../Decisions/D-095_amn13-story-begins-where-vietnamese-stood.md), [D-098](../../../Decisions/D-098_amn13-cinematic-historical-prose.md) |
 | Ngách | [AMN-13 — Vietnam War, Vietnamese Eyes](../Niche.md) |
-| Thư mục tư liệu ảnh nhận diện | [`Art/`](Art/) (`avatar-800x800-*.jpg`, `banner-2560x1440.jpg`, `watermark-150x150.png`) |
+| Thư mục tư liệu ảnh nhận diện | [`Art/`](Art/) (`avatar-800x800-*.jpg`, `banner-2560x1440.jpg`, `watermark-150x150.png`; ảnh bìa làm lại theo PRO-004) |
 
 ## At a glance
 | | |
@@ -48,21 +48,12 @@ Toàn bộ các tệp đồ họa chuẩn đã được thiết kế và lưu tr
 - **Phương án B (Quân hiệu La bàn cổ điển):** [`Art/avatar-800x800-B-insignia.jpg`](Art/avatar-800x800-B-insignia.jpg)
   - *Chủ thể:* Quân hiệu la bàn lịch sử với chữ lồng `WTS` dập nổi vàng kim trên nền xanh hải quân tối (`#10141A`), trang nghiêm và chuẩn mực tài liệu quân sự.
 
-### 2.2. Ảnh bìa YouTube (Banner Image 2560×1440 px — Thiết kế Phi AI, Chống Đại trà)
-
-Dưới đây là 3 phương án phong cách được thiết kế theo chuẩn tư liệu lịch sử thực thụ, tránh hoàn toàn các hiệu ứng chữ viền bóng bẩy kỹ thuật số:
-
-1. **Phong cách 1 (Hồ sơ Quân sự Giải mật — The Declassified Dossier):** [`Art/banner-style1-declassified-dossier.jpg`](Art/banner-style1-declassified-dossier.jpg)
-   - *Cảm hứng:* Hồ sơ giải mật NARA / Lầu Năm Góc.
-   - *Typography:* Font máy đánh chữ cơ học thập niên 60 (**Courier Bold / Mechanical Monospace**), dấu mộc đỏ `[ DECLASSIFIED · NARA RECORD ]`, tọa độ tác chiến thực địa `LAT: 19°43'N · LONG: 105°56'E`.
-   - *Tư liệu:* Ảnh trinh sát chiến hạm kẹp cạnh hải đồ NARA, giấy công văn sờn xước. Không viền vàng, 100% tài liệu giải mật.
-2. **Phong cách 2 (Bản in Buồng tối & Ký giả Chiến trường — 35mm Contact Sheet):** [`Art/banner-style2-contact-sheet.jpg`](Art/banner-style2-contact-sheet.jpg)
-   - *Cảm hứng:* Bản in phòng tối (Darkroom gelatin silver print) của các phóng viên chiến trường (Larry Burrows, Nick Ut, Ký giả TTXVN).
-   - *Typography:* Font chữ báo chí tài liệu cổ điển mang tính văn học (**Georgia Bold** dập nổi thanh lịch, [D-098](../../../Decisions/D-098_amn13-cinematic-historical-prose.md)).
-   - *Chi tiết:* Viền phim nhựa 35mm `KODAK TRI-X 400 · FRAME 21A` và vệt bút chì mỡ đỏ (*red grease pencil crop marks*) của biên tập viên ảnh.
-3. **Phong cách 3 (Báo cáo Lịch sử Lầu Năm Góc — 1960s Mid-Century Editorial):** [`Art/banner-style3-tactical-report.jpg`](Art/banner-style3-tactical-report.jpg)
-   - *Cảm hứng:* Báo cáo in ấn chính thức của các cơ quan nghiên cứu quốc phòng Mỹ thập niên 60.
-   - *Typography:* Kiểu chữ in kinh điển của các ấn phẩm nghiên cứu lịch sử (**Times Bold** / Garamond cổ điển), đường kẻ phân tầng học thuật tinh tế, dải tag `[ DECLASSIFIED ARCHIVES · EYEWITNESS LOGS · 1964–1975 ]`.
+### 2.2. Ảnh bìa YouTube (Banner Image 2560×1440 px)
+- **Tệp chính thức:** [`Art/banner-2560x1440.jpg`](Art/banner-2560x1440.jpg), làm lại 2026-11-15 theo [PRO-004](../../../../Tasks/proposal/PRO-004.md) và [D-112](../../../Decisions/D-112_amn13-approve-pro004-identity-many-sources.md).
+- **Bố cục:** giấy báo phẳng; bên trái một ảnh đen trắng của Hải quân Mỹ (NHHC, NH 97898, miền công cộng) với thẻ "HỒ SƠ"; bên phải một bản đồ tự vẽ (Natural Earth, miền công cộng, có đường biên giới, không với tới Hoàng Sa và Trường Sa) với thẻ "NƠI HỌ ĐỨNG"; giữa là dải giấy mang tên kênh *Where They Stood* và câu *The Vietnam War, told from where the Vietnamese stood.*; tên kênh nằm trong vùng an toàn 1546 × 423 px ở giữa.
+- **Chữ:** Source Serif 4 (tên kênh, câu mô tả), Be Vietnam Pro (thẻ nguồn); không chữ máy đánh chữ giả.
+- **Đã bỏ:** ba kiểu ảnh bìa cũ và các chi tiết bịa của chúng (con dấu "DECLASSIFIED · NARA RECORD", nhãn phim "KODAK TRI-X 400 · FRAME 21A", tọa độ không nguồn).
+- **Chỉ dùng ảnh bìa chứa ảnh miền công cộng hoặc ảnh owner có quyền**; ảnh phía Việt Nam (ảnh báo) chưa dùng cho ảnh bìa vì rủi ro quyền ở chỗ nổi bật nhất của kênh.
 
 ### 2.3. Dấu mờ góc video (Video Watermark 150×150 px)
 - **Tệp chính thức:** [`Art/watermark-150x150.png`](Art/watermark-150x150.png)
