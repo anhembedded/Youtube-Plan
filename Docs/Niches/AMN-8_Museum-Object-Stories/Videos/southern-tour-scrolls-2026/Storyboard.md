@@ -2,7 +2,7 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.2 (2026-11-15: 38 cảnh theo lời đọc 0.3, thiết kế âm thanh 0.2) · 0.1 (2026-11-15) |
+| Version | 0.3 (2026-11-15: thẻ, thang thời gian và bản đồ dựng bằng bộ công cụ vidkit với gói AMN-8 mới: SC-4, 5, 9, 10, 11, 12, 13, 25, 31, 37, 38) · 0.2 (2026-11-15: 38 cảnh theo lời đọc 0.3, thiết kế âm thanh 0.2) · 0.1 (2026-11-15) |
 | Status | Draft — để owner xem; mốc giờ là ước tính (chưa đo giọng); cảnh dựng từ ảnh Met thật, đồ họa tự làm là khung giữ chỗ |
 | Lời đọc | [vi/S2_script_vi.md](vi/S2_script_vi.md) bản 0.3 (văn bản owner, D-107) |
 | Âm thanh | [Sound-Design.md](Sound-Design.md) (`SND-nn`) |
