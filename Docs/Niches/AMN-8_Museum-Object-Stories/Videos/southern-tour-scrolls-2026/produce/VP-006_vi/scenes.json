@@ -13,7 +13,10 @@
   "VA-09": "VA-09_qianlong-scroll4-1984.16-umbrella-detail.jpg",
   "VA-11": "VA-11_wang-hui-2000.665.2-landscape-leaf-1692.jpg"
  },
- "sound_levels": {},
+ "sound_levels": {
+  "SFX-05": -16,
+  "SFX-07": -16
+ },
  "scenes": [
   {
    "name": "SC-1",
@@ -423,5 +426,6 @@
     }
    ]
   }
- ]
+ ],
+ "voice_mean_db": -18.9
 }

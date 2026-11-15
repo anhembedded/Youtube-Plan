@@ -125,5 +125,8 @@ Dùng chung sổ `VA` với [bản dài](vi/S2_script_vi.md#7-assets). Bản Sho
 | :--- | :--- | :--- | :--- |
 | 0 | Tác giả (nháp 0.1) | Viết theo `CH-17`; chạy `strip_voice_tags.py`; chưa kiểm độc lập, chưa đọc to | Bản 0.1 |
 
+## 8b. Storyboard
+[Storyboard-Short.jpg](Storyboard-Short.jpg): 18 khung (đầu và cuối mỗi cảnh) dựng bằng `video-frame` với gói AMN-8 mới trên một bản sao tạm của `VP-006` có phụ đề ước tính (3,8 âm tiết/giây) và âm nền giả; giây trên khung là **ước tính**, đo lại khi có giọng. Chờ owner duyệt bố cục (D-119).
+
 ## 9. Next
 Owner đọc to và gạch mục 6 nếu muốn → kiểm độc lập hai lăng kính (dữ kiện và chính sách; người xem và biên tập) → bản tiếng Anh (cùng SC, F-nn) → dựng khi bản dài đã có giọng và gói ngách (EPIC-013G). Đăng: owner duyệt từng nền tảng (YouTube Shorts, Facebook Reels, TikTok vệ tinh, D-046, D-109).
