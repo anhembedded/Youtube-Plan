@@ -36,7 +36,6 @@
   "VA-51": "VA-51_sam-son-beach-co-giai.jpg",
   "VA-52": "VA-52_sam-son-sea-2016.jpg",
   "VA-54": "VA-54_gianh-river.jpg",
-  "VA-55": "VA-55_ha-long-sea-titov.jpg",
   "VA-58": "VA-58_ha-long-bay-panorama.jpg",
   "VA-60": "VA-60_map-asia.jpg",
   "VA-61": "VA-61_map-vietnam.jpg",
@@ -186,7 +185,7 @@
     },
     {
      "fx": "FX-01",
-     "picture": "VA-55",
+     "picture": "VA-58",
      "span": [
       {
        "say": "Tàu 333"
@@ -195,7 +194,7 @@
        "say": "Mỗi tàu chỉ mang theo"
       }
      ],
-     "source": "Ảnh hiện đại, vịnh Hạ Long: Jakub Hałun, Wikimedia Commons (CC BY 4.0)",
+     "source": "Ảnh hiện đại, vịnh Hạ Long: Shyamal, Wikimedia Commons (CC BY-SA 4.0)",
      "backdrop": [
       18,
       22,
@@ -2047,7 +2046,7 @@
     },
     {
      "fx": "FX-01",
-     "picture": "VA-55",
+     "picture": "VA-58",
      "span": [
       {
        "say": "Cùng một tuần lễ"
@@ -2056,7 +2055,7 @@
        "say": "Máy bay đã cất cánh"
       }
      ],
-     "source": "Ảnh hiện đại, vịnh Hạ Long: Jakub Hałun, Wikimedia Commons (CC BY 4.0)",
+     "source": "Ảnh hiện đại, vịnh Hạ Long: Shyamal, Wikimedia Commons (CC BY-SA 4.0)",
      "backdrop": [
       18,
       22,

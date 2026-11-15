@@ -84,3 +84,20 @@ Phim gốc 372 MB ở Internet Archive (mã 111-lc-48220), không đưa vào kho
 
 ## 3. Cách ghi kết quả
 Mỗi mục owner nói một trong: **duyệt** (kèm dòng điều kiện đọc được và ngày), **không dùng**, hoặc **dùng phương án mặc định**. Kết quả được ghi vào bảng 1, thêm dòng vào `Sources.md` (mã nguồn SRC-nn) rồi mới đưa mục vào kịch bản. Không dùng ảnh hay tài liệu nào cho tới khi có dòng "duyệt".
+
+## Bổ sung 2026-11-15 (owner: bản đồ có biên giới, thêm ảnh, đổi ảnh ông Bột)
+| ID | Tệp | Nội dung | Nguồn và giấy phép |
+| :--- | :--- | :--- | :--- |
+| VA-34b | `VA-34b_QDND-Bot-portrait-cropped.jpg` | Ảnh VA-34 đã cắt bỏ phần đĩa có chữ ký và ảnh Bác Hồ (owner thấy rủi ro); ảnh gốc VA-34 không còn dùng trong video | Báo Quân đội nhân dân; có bản quyền, D-097; giữ logo nguồn |
+| VA-50 | `VA-50_hon-ne-island.jpg` | Đảo Hòn Nẹ (ảnh hiện đại) | Wikimedia Commons, Gió Đông, phạm vi công cộng ([SRC-411](Sources.md)) |
+| VA-51 | `VA-51_sam-son-beach-co-giai.jpg` | Biển Sầm Sơn từ hòn Cổ Giải (hiện đại) | Bách Trần, CC0 |
+| VA-52 | `VA-52_sam-son-sea-2016.jpg` | Biển Sầm Sơn lúc hoàng hôn (hiện đại) | Chồn, phạm vi công cộng |
+| VA-53 | `VA-53_cua-lo-port.jpg` | Cảng Cửa Lò (hiện đại) | Phó Nháy, phạm vi công cộng |
+| VA-54 | `VA-54_gianh-river.jpg` | Sông Gianh (hiện đại) | Nguyễn Đông Sơn, CC BY-SA 3.0 (ghi công trên hình) |
+| VA-55 | `VA-55_ha-long-sea-titov.jpg` | Vịnh Hạ Long, có tàu du lịch (không dùng ở lời nói về tàu 333) | Jakub Hałun, CC BY 4.0 |
+| VA-56 | `VA-56_nhat-le-river.jpg` | Sông Nhật Lệ, Đồng Hới (hiện đại) | Tttrung, CC BY 4.0 |
+| VA-57 | `VA-57_cua-lo-beach.jpg` | Cửa Lò (hiện đại) | Khoitran1957, CC BY-SA 4.0 |
+| VA-58 | `VA-58_ha-long-bay-panorama.jpg` | Vịnh Hạ Long, không tàu (hiện đại) | Shyamal, CC BY-SA 4.0 |
+| VA-59 | `VA-59_sam-son-beach-2.jpg` | Bãi biển Sầm Sơn (hiện đại) | Bùi Thụy Đào Nguyên, CC BY-SA 3.0 |
+| VA-60 đến VA-62 | `VA-60_map-asia.jpg`, `VA-61_map-vietnam.jpg`, `VA-62_map-gulf.jpg` | Ba cấp bản đồ có biên giới để zoom từ cao xuống (D-108) | Tự vẽ từ Natural Earth (miền công cộng) bằng `maps_zoom.py` |
+

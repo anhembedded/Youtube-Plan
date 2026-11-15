@@ -272,6 +272,7 @@ Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nh�
 | D-106 | AMN-8: nới quy tắc nguồn gốc trước 1970 (`CH-6`) cho ba cuộn tranh Nam tuần của Met, theo tiền lệ D-051 — [chi tiết](Decisions/D-106_amn8-waive-ch6-pre1970-for-southern-tour-scrolls.md) | R-15, DS-7, A10, D-051 | Accepted | 2026-11-15 |
 | D-107 | AMN-8: video cuộn Nam tuần dùng văn bản của owner, chỉ sửa chỗ trái dữ kiện, chỗ chưa có nguồn ghi sổ; thiết kế âm thanh như phim — [chi tiết](Decisions/D-107_amn8-southern-tour-owner-voice-text.md) | R-14, R-17, A10, D-102 | Accepted | 2026-11-15 |
 | D-108 | AMN-8: làm 1 bản Short dọc 9:16 làm phễu kéo người xem (TikTok, Shorts, Reels) sau khi video dài Nam tuần hoàn tất — [chi tiết](Decisions/D-108_amn8-southern-tour-companion-short-funnel.md) | D-046, D-104, PB-39 | Accepted | 2026-11-15 |
+| D-108 | AMN-13: bản đồ có đường biên giới và luôn zoom từ cao xuống — [chi tiết](Decisions/D-108_amn13-maps-borders-and-zoom-in.md) | D-022, D-084 | Accepted | 2026-11-15 |
 | D-097 | AMN-13 dùng ảnh phía Việt Nam có bản quyền, owner chấp nhận rủi ro — [chi tiết](Decisions/D-097_amn13-vietnamese-images-risk-accepted.md) | R-29, A25, C7, C1 | Accepted | 2026-11-14 |
 | D-096 | AMN-13: video dài dựng khung ngang 16:9 (1920×1080) — [chi tiết](Decisions/D-096_amn13-long-video-landscape.md) | A25, A28, D-088 | Accepted | 2026-11-14 |
 | D-095 | AMN-13 kể từ chỗ người Việt đứng: điểm nhìn Việt Nam đi trước hồ sơ Mỹ — [chi tiết](Decisions/D-095_amn13-story-begins-where-vietnamese-stood.md) | O4, AC5, R-34, A26, A25 | Accepted | 2026-11-14 |
