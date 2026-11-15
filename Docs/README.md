@@ -264,6 +264,7 @@ Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nh�
 | D-098 | AMN-13: lời dẫn là văn kể lịch sử có chất văn học (cinematic historical prose) — [chi tiết](Decisions/D-098_amn13-cinematic-historical-prose.md) | O4, AC5, R-28, R-34, A26 | Accepted | 2026-11-14 |
 | D-100 | AMN-13: âm thanh và nhạc nền do owner tự tạo (như D-039), không dùng Thư viện âm thanh YouTube — [chi tiết](Decisions/D-100_amn13-sound-self-made.md) | D-012, D-039, D-065 | Accepted | 2026-11-15 |
 | D-101 | vidkit: thêm hiệu ứng FX-17 "đoạn phim" để phát clip phim trong video — [chi tiết](Decisions/D-101_vidkit-fx17-footage-clip.md) | D-067, D-078, D-100 | Accepted | 2026-11-15 |
+| D-102 | AMN-8: người kể là người dẫn đường qua lịch sử, không thêm dữ kiện ngoài nguồn (`CH-16`) — [chi tiết](Decisions/D-102_amn8-narrator-guide-no-added-facts.md) | O4, AC5, D-034, D-063, R-17 | Accepted | 2026-11-15 |
 | D-097 | AMN-13 dùng ảnh phía Việt Nam có bản quyền, owner chấp nhận rủi ro — [chi tiết](Decisions/D-097_amn13-vietnamese-images-risk-accepted.md) | R-29, A25, C7, C1 | Accepted | 2026-11-14 |
 | D-096 | AMN-13: video dài dựng khung ngang 16:9 (1920×1080) — [chi tiết](Decisions/D-096_amn13-long-video-landscape.md) | A25, A28, D-088 | Accepted | 2026-11-14 |
 | D-095 | AMN-13 kể từ chỗ người Việt đứng: điểm nhìn Việt Nam đi trước hồ sơ Mỹ — [chi tiết](Decisions/D-095_amn13-story-begins-where-vietnamese-stood.md) | O4, AC5, R-34, A26, A25 | Accepted | 2026-11-14 |

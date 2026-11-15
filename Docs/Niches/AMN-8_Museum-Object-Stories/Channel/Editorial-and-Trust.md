@@ -2,7 +2,7 @@
 
 | Trường | Giá trị |
 | :--- | :--- |
-| Phiên bản | 1.0 (2026-11-07) |
+| Phiên bản | 1.1 (2026-11-15): thêm `CH-16` người kể và dữ kiện ([D-102](../../../Decisions/D-102_amn8-narrator-guide-no-added-facts.md)) · 1.0 (2026-11-07) |
 | Trạng thái | **Chính thức (Official)** — kim chỉ nam biên tập và sản xuất cho mọi video của AMN-8 |
 | Chỉ mục kênh | [`Channel/README.md`](README.md) (`CH-6` đến `CH-10`, `AX-1` đến `AX-12`) |
 | Nguồn khảo sát (`Research/`) | [Research/Discover.md](../Research/Discover.md), [Research/S1_object-shortlist.md](../Research/S1_object-shortlist.md), [Research/Tone-Discover.md](../Research/Tone-Discover.md), [Research/Trust-Signals.md](../Research/Trust-Signals.md) |
@@ -65,7 +65,7 @@
 
 | Hạng mục | Thông số chính thức | Nguồn / Quyết định |
 | :--- | :--- | :--- |
-| **Văn phong (Tone)** | **Kể chuyện trò chuyện ấm áp (*Warm Conversational*), viết cho tai:** *"Nghiên cứu nghiêm túc, lời kể nhẹ nhàng"*. Xưng hô *"you"*; **nhịp câu đa dạng** (câu ngắn để nhấn, câu vừa để kể, câu dài hơn khi một ý cần giải thích; mỗi câu nghe hiểu ngay lần đầu, rõ ai làm gì; câu chuyển ý được phép); owner đọc to cả hai bản trước khi duyệt; mở bằng khoảng trống tò mò (đổi kiểu câu mở giữa các video để tránh lặp khuôn `PB-21`), chỉ đùa nhẹ về bản thân hiện vật, không đùa về văn hóa/tôn giáo | [Research/Tone-Discover](../Research/Tone-Discover.md) (`SRC-230`); [D-034](../../../Decisions/D-034_channel-tone-warm-conversational.md), [D-055](../../../Decisions/D-055_amn8-voice-first-narration-and-owner-read-aloud.md) |
+| **Văn phong (Tone)** | *Từ 2026-11-15, lớp người kể ở `CH-16` ([D-102](../../../Decisions/D-102_amn8-narrator-guide-no-added-facts.md)) đứng trên dòng này khi hai bên lệch nhau.* **Kể chuyện trò chuyện ấm áp (*Warm Conversational*), viết cho tai:** *"Nghiên cứu nghiêm túc, lời kể nhẹ nhàng"*. Xưng hô *"you"*; **nhịp câu đa dạng** (câu ngắn để nhấn, câu vừa để kể, câu dài hơn khi một ý cần giải thích; mỗi câu nghe hiểu ngay lần đầu, rõ ai làm gì; câu chuyển ý được phép); owner đọc to cả hai bản trước khi duyệt; mở bằng khoảng trống tò mò (đổi kiểu câu mở giữa các video để tránh lặp khuôn `PB-21`), chỉ đùa nhẹ về bản thân hiện vật, không đùa về văn hóa/tôn giáo | [Research/Tone-Discover](../Research/Tone-Discover.md) (`SRC-230`); [D-034](../../../Decisions/D-034_channel-tone-warm-conversational.md), [D-055](../../../Decisions/D-055_amn8-voice-first-narration-and-owner-read-aloud.md) |
 | **Giọng đọc AI** | **Nichalia Schwartz**, model **Eleven v4** (gói ElevenLabs Starter); từ riêng ghi phiên âm **IPA** giữa hai dấu `/…/`; danh sách thẻ giọng cho phép: `short pause, thoughtfully, somber, quietly, pause, softly, slowly` | [D-006](../../../Decisions/D-006_use-elevenlabs-starter-for-pilot.md), [D-025](../../../Decisions/D-025_amn8-pilot-voice-nichalia-schwartz.md) (`SRC-153`) |
 | **Âm lượng, Tiếng động & Nhạc** | Giọng đọc chuẩn hóa khoảng **−14 LUFS** (hai lượt `loudnorm`); tiếng động dùng chung từ thư viện [`Channel/SFX/README.md`](SFX/README.md) (`CH-11`: `SFX-01`..`SFX-05`, đặt ở mức `-15 dB` đến `-27 dB` dưới giọng đọc); **không dùng nhạc nền** trong loạt thử để giữ nguyên biến đo lường | [Video-Workflow §1](../Workflow/Video-Workflow.md); [D-039](../../../Decisions/D-039_sound-effects-synthesised.md) |
 | **Khung hình & Hệ màu** | Video dọc **1080×1920**, H.264, hệ màu **BT.709**, dung lượng dưới **50 MiB** lưu trong repo | [D-028](../../../Decisions/D-028_store-videos-and-assistant-final-edit.md) |
@@ -161,3 +161,16 @@
   - `FX-09`: Thẻ câu hỏi cao trào tương tác (Climax Interactive Question Card)
   - `FX-10`: Thẻ bảo tàng hai lớp & Âm vang lưu luyến (Two-Layer Museum Card & Wistful Linger, `tail=4`)
 - **Quy trình kịch bản:** Mọi cảnh `SC-n` trong kịch bản phải đối chiếu 8 tiêu chí kiểm tra (`CK-01` đến `CK-08`) tại [`Visual-Effects-Checklist.md`](Visual-Effects-Checklist.md) trước khi bước vào dựng bản mẫu.
+
+## 10. `CH-16` — Người kể: người dẫn đường qua lịch sử và không thêm dữ kiện
+- **Nguồn quyết định:** [D-102](../../../Decisions/D-102_amn8-narrator-guide-no-added-facts.md) (owner, 2026-11-15). Đứng trên `CH-8` (văn phong, D-034) khi hai bên lệch nhau; giữ `CH-13` (tuyên ngôn) và `CH-7` (lưỡi dao biên tập).
+- **Mục tiêu:** khán giả cảm thấy mình ở bên trong lịch sử của vật, không phải nhận một bài kiến thức.
+
+| Hạng mục | Quy tắc chính thức |
+| :--- | :--- |
+| **Không thêm dữ kiện (tuyệt đối)** | Chỉ dùng điều có trong nguồn đã ghi (`SRC-n`). Không suy diễn. Không thêm chi tiết để tạo kịch tính. Không gán cảm xúc hay động cơ cho người hoặc vật khi nguồn không xác nhận. Mọi kịch tính đến từ chính lịch sử |
+| **Người kể** | Không phải giáo sư, không phải người đọc tin. Là người dẫn khán giả đi xuyên qua lịch sử. Giọng **bình tĩnh, tự tin, kiềm chế** |
+| **Giữ từ `CH-8`** | Viết cho tai, câu ngắn để nhấn, một ý một cảnh (≤ 40 từ), nhịp đa dạng, owner đọc to trước khi duyệt, không đùa về văn hóa hay tôn giáo |
+| **Bỏ từ `CH-8`** | Giọng trò chuyện "ấm áp" và đùa nhẹ làm mất sự kiềm chế |
+| **Người soạn thêm (owner gạch được)** | Ngôi *you* chỉ để dẫn mắt người xem tới thứ đang hiện trên màn hình, không nói người xem cảm thấy gì; chỗ nguồn im thì người kể nói là nguồn im |
+| **Kiểm** | Mỗi câu tả chi tiết (thấy, nghe, cảm) trỏ được về một `SRC-n`; nghe đọc to thấy bình tĩnh, không giảng, không đọc tin (`PB-38` của brief) |

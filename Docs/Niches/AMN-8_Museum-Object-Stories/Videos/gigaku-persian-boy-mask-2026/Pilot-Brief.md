@@ -2,7 +2,7 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.1 (2026-11-15) |
+| Version | 0.2 (2026-11-15: thêm PB-38 theo D-102) · 0.1 (2026-11-15) |
 | Status | Draft — owner chọn mở video mới (*"tìm 1 cổ vật khác để dựng video xem nào"*, chat, 2026-11-15); trợ lý chọn hiện vật từ [Kho ứng viên](../../Research/Object-Pool/Asia-Region.md) (mục AS-09) |
 | Task | Chưa lập task con; lập khi owner xác nhận hiện vật; dựng cục bộ ([D-056](../../../../Decisions/D-056_amn8-local-build-no-video-in-git.md)) bằng vidkit |
 | Subject | *Gigaku Mask of Young Persian Boy (Taikōji)*, Cleveland Museum of Art **`1949.158`**, Nhật Bản, thời Nara (710–794), gỗ paulownia sơn mài và sơn màu, cao 28 cm, CC0, ảnh `2884 × 3400 px` ([SRC-379](Sources.md)) |
@@ -66,6 +66,7 @@ Trạng thái: Met, Partly, Not yet, Waiting. Tách **1.1. Quy tắc cố địn
 | PB-37 | **[Tên vai]** "Taikōji" là tên vai trong ngoặc của bảo tàng, đồng thời chữ Hán 太孤児; kịch bản chỉ nói "the museum's label gives the character's name" cho tới khi đọc được nguồn giải nghĩa; không dịch nghĩa mà chưa có nguồn | R-8, CH-7 | Đọc kịch bản và bảng tên | Not yet |
 | PB-35 | **Dòng nguồn trên mọi hình (`CH-9` mục 7, owner 2026-11-11)**: mỗi hình trên màn hình có dòng nguồn (bảo tàng, mã, giấy phép khi cần; hình tự vẽ `Original graphic`), cùng cảnh với hình | C1, C7, AX-8, CH-9 | Đọc cột hình của S-2 §2 và bản dựng | Not yet |
 | PB-36 | **Nhịp hình đa dạng (owner, 2026-11-11: "video đơn điệu quá")**: mỗi 8 đến 10 giây có một thay đổi hình rõ (cận mắt, cận miệng, toàn cảnh, đồ họa tự làm, nguồn); chỉ ảnh của chính mặt nạ và đồ họa tự làm (bản đồ không biên giới, `Original graphic`); không khẳng định điều hình không chứng minh | AX-3, AX-6, AX-12, C5 b | Đọc cột hình S-2 §2, bản dựng | Not yet |
+| PB-38 | **Người kể và dữ kiện (`CH-16`, [D-102](../../../../Decisions/D-102_amn8-narrator-guide-no-added-facts.md))**: mọi câu tả chi tiết trỏ về một `SRC-n`; không suy diễn, không thêm chi tiết cho kịch tính, không gán cảm xúc hay động cơ cho người hoặc vai; người kể là người dẫn đi xuyên lịch sử, bình tĩnh, tự tin, kiềm chế, không giảng, không đọc tin; ngôi *you* chỉ dẫn mắt tới thứ đang hiện; chỗ nguồn im thì nói nguồn im | AX-5, AX-6, R-17, O4 | Mỗi câu có chi tiết kèm `SRC-n` trong S-2 §2; owner đọc to: bình tĩnh, không đùa, không giảng | Not yet |
 
 ## 1b. Trải nghiệm người xem
 | AX | Ở đâu trong video này | PB | Đọc sau khi đăng |
