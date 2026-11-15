@@ -381,43 +381,40 @@
      "camera": "main"
     },
     {
-     "fx": "FX-10",
-     "lines": [
-      {
-       "text": "NAM TUẦN ĐỒ · CUỘN BA",
-       "style": "title"
-      },
-      {
-       "text": "Mực và màu trên lụa · Vương Huy · khoảng 1698 · cao 67,9 cm",
-       "style": "body"
-      },
-      {
-       "text": "The Metropolitan Museum of Art · 1979.5a–d",
-       "style": "body"
-      },
-      {
-       "text": "---",
-       "style": "rule"
-      },
-      {
-       "text": "Nghiên cứu & biên tập: Objects of Asia · Giọng đọc: AI",
-       "style": "body"
-      },
-      {
-       "text": "Thà để ngỏ một câu hỏi còn hơn đưa ra câu trả lời mà bằng chứng không bảo vệ được.",
-       "style": "body"
-      },
-      {
-       "text": "Follow Objects of Asia",
-       "style": "accent"
-      }
-     ],
+     "fx": "FX-21",
      "span": [
       1.0,
       "end"
      ],
-     "y": 0.62,
-     "size": 30
+     "eyebrow": "Hồ sơ bảo tàng",
+     "title": "Nam tuần đồ, cuộn ba",
+     "subtitle": "Cuộc tuần phương Nam của hoàng đế Khang Hy, 1689",
+     "fields": [
+      [
+       "Tác giả",
+       "Vương Huy"
+      ],
+      [
+       "Niên đại",
+       "khoảng 1698"
+      ],
+      [
+       "Chất liệu",
+       "Mực và màu trên lụa"
+      ],
+      [
+       "Cao",
+       "67,9 cm"
+      ],
+      [
+       "Số hiệu",
+       "1979.5a–d"
+      ]
+     ],
+     "museum": "The Metropolitan Museum of Art",
+     "credit": "Nghiên cứu & biên tập: Objects of Asia · Giọng đọc: AI",
+     "promise": "Thà để ngỏ một câu hỏi còn hơn đưa ra câu trả lời mà bằng chứng không bảo vệ được.",
+     "follow": "Follow Objects of Asia"
     }
    ],
    "sfx": [

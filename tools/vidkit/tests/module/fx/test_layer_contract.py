@@ -6,7 +6,7 @@ from tests.contracts import check_samples
 from tests.fakes.doubles import FakeMapSource, flat_footage, make_ctx, make_picture
 from vidkit.core import PillowCanvas
 from vidkit.core import CameraBox, CameraKey, FocusCropPlanner, PaddedLanczosSampler, PlannedCameraFactory
-from vidkit.fx import (Dateline, DetailGrid, FootageLayer, GridCell, ImageLayer, InfoCard, Loupe, MapJourney, MapPlate, PanTiltReveal, QuestionCard, RulerTimeline, ScaleBracket, SourceLineLayer, SourceTag, SplitCompare, Spotlight, SubtitleLayer,
+from vidkit.fx import (Dateline, EndCard, DetailGrid, FootageLayer, GridCell, ImageLayer, InfoCard, Loupe, MapJourney, MapPlate, PanTiltReveal, QuestionCard, RulerTimeline, ScaleBracket, SourceLineLayer, SourceTag, SplitCompare, Spotlight, SubtitleLayer,
                        TextLayer, Timeline, TwoLayerCard, Track, TrackAnimation)
 from vidkit.core import PillowFrameBlender, SmoothStep
 from vidkit.scene import Crossfade, DissolveLayer, FnLayer, Layer
@@ -30,6 +30,7 @@ SAMPLES = {ImageLayer: lambda: ImageLayer(make_picture(), SPAN, "The Met"), Text
            TrackAnimation: lambda: TrackAnimation(CAMERA, [Track(((100, 100), (300, 200)), 0.0, 2.0), Track(((120, 100), (320, 220)), 0.5, 2.5, "shot")], SPAN),
            SourceTag: lambda: SourceTag("record", "NARA Record Group 472", SPAN, "HOA KỲ"),
            Dateline: lambda: Dateline("VỊNH BẮC BỘ · ĐÊM 2 THÁNG 8, 1964", SPAN),
+           EndCard: lambda: EndCard("Nam tuần đồ", SPAN, fields=[("Tác giả", "Vương Huy")], follow="Follow"),
            Timeline: lambda: Timeline([("ca. 5th c. BCE", "this sword"), ("19th century", "later swords")], SPAN, figure=("2,000+", "YEARS")),
            RulerTimeline: lambda: RulerTimeline(SPAN, 1680, 1780, title="Timeline", events=[{"year": 1698, "label": "1698", "note": "Met"}]),
            MapPlate: lambda: MapPlate(SPAN, (105.0, 125.0, 25.0, 40.0), map_source=FakeMapSource()),

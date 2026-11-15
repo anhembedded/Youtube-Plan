@@ -5,7 +5,7 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 from vidkit.core import Colour, VidkitError
 
-__all__ = ["check_box", "check_positive", "draw_spaced", "ease", "fade", "measure_spaced", "panel", "tint", "wrap_text"]
+__all__ = ["check_box", "check_positive", "draw_spaced", "draw_spaced_on_baseline", "ease", "fade", "measure_spaced", "panel", "tint", "wrap_text"]
 
 
 def measure_spaced(text: str, font, tracking: float) -> float:
@@ -31,9 +31,17 @@ def draw_spaced(d: ImageDraw.ImageDraw, xy: tuple[float, float], text: str, font
     """
     if not text:
         return
-    x, y = xy
+    draw_spaced_on_baseline(d, (xy[0], xy[1] - font.getbbox(text, anchor="ls")[1]), text, font, fill, tracking)
+
+
+def draw_spaced_on_baseline(d: ImageDraw.ImageDraw, xy: tuple[float, float], text: str, font, fill: tuple, tracking: float) -> None:
+    """Like `draw_spaced`, but `xy` is the left end of the baseline, so a line of capitals can be set level with another line of a different font.
+
+    >>> from PIL import Image
+    >>> im = Image.new("L", (80, 40)); draw_spaced_on_baseline(ImageDraw.Draw(im), (2, 30), "", ImageFont.load_default(), (255,), 0.1)
+    """
+    x, baseline = xy
     space = round(font.size * tracking) if tracking > 0 else 0
-    baseline = y - font.getbbox(text, anchor="ls")[1]
     for c in text:
         d.text((x, baseline), c, font=font, fill=fill, anchor="ls")
         x += font.getlength(c) + space
