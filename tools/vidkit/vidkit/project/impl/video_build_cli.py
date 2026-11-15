@@ -13,6 +13,7 @@ from vidkit.qa import ProbeFactsChecker, RuleLinter, SourceLineRule, StillnessRu
 from vidkit.scene import CumulativeBoundary
 
 from .console_reporter import ConsoleReporter
+from .encoder_choice import add_encoder_argument, make_encoder
 from .json_niche_pack_loader import JsonNichePackLoader
 from .json_project_loader import JsonProjectLoader
 from .policy_map_checker import PolicyMapChecker
@@ -30,6 +31,7 @@ def add_build_arguments(parser: argparse.ArgumentParser) -> None:
     """
     parser.add_argument("folder", type=Path, help="the project folder (holds project.json and scenes.json)")
     parser.add_argument("--quality", choices=("sample", "final"), default="sample", help="sample: fast draft to check a cut (default); final: delivery quality, slower and larger")
+    add_encoder_argument(parser)
     parser.add_argument("--workers", type=int, default=None, help="how many frames to draw at once (default: the processor cores this machine offers)")
     parser.add_argument("--repo", type=Path, default=None, help="the repository root (default: found by walking up from the project folder)")
     parser.add_argument("--lint-only", action="store_true", help="build the scenes and lint them without rendering")
@@ -44,7 +46,7 @@ def compose_video(project, pack):
     """
     ctx = Ctx(pack.theme, FileFontSource(pack.font_family, fonts=pack.fonts, niche_dir=pack.niche_dir), ConsoleReporter(), PillowTextRenderer())
     builder = ProjectVideoBuilder(ImageStore(pack.assets.max_image_bytes), SrtReader(), MarkdownScriptVoiceReader(pack.script.heading, pack.script.name_pattern, pack.script.column),
-                                  WordSceneAligner(), standard_layer_registry(), standard_transition_registry(), PaddedLanczosSampler(), PillowFrameBlender(),
+                                  WordSceneAligner(), standard_layer_registry(pack.theme), standard_transition_registry(), PaddedLanczosSampler(), PillowFrameBlender(),
                                   PlannedCameraFactory(FocusCropPlanner(pack.focus_height, project.height), SmoothStep()), CumulativeBoundary(), FfmpegLevelMeter(), pack,
                                   PolicyMapChecker(pack.map), FfmpegFootageSource(Path(project.folder) / "build" / "footage"))
     return builder.build(project), ctx, RuleLinter(lint_rules(pack, ctx))
@@ -99,7 +101,7 @@ def run_video_build(args: argparse.Namespace, workers: int) -> int:
         track = FfmpegSoundMixer().mix(built.cues, built.seconds, out / f"{project.name}_mix.wav", built.loudness)
         video = out / f"{project.name}.mp4"
         SrtWriter().write(SrtReader().read(project.subtitles), out / f"{project.name}.srt")
-        encoder = FfmpegEncoder(profile=EncodeProfile.final() if args.quality == "final" else EncodeProfile.sample())
+        encoder = make_encoder(args, EncodeProfile.final() if args.quality == "final" else EncodeProfile.sample())
         renderer(workers).render(built.scene, ctx, encoder, track, video)
         probe = FallbackProbe(FfprobeProbe(), FfmpegInfoProbe())
         problems = ProbeFactsChecker(probe).check(video, built.scene.composition)

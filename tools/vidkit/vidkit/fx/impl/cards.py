@@ -9,6 +9,7 @@ from ..contracts.card_painter import CardPainter
 from ..contracts.overlay import Overlay
 from ..models.card_line import CardLine
 from .drawing import fade
+from .label_card_painter import LabelCardPainter
 from .panel_card_painter import PanelCardPainter
 
 __all__ = ["InfoCard", "QuestionCard", "TwoLayerCard"]
@@ -29,7 +30,12 @@ class InfoCard(Overlay):
                  size: int | None = None) -> None:
         self._lines, self._span, self._y, self._edge = tuple(lines), span, y, edge
         self.size = size or self.default_size
-        self._painter = painter or PanelCardPainter()
+        self._painter = painter
+
+    def _get_painter(self, ctx: Ctx) -> CardPainter:
+        if self._painter is not None:
+            return self._painter
+        return LabelCardPainter() if getattr(ctx.theme, "card_style", "panel") == "label" else PanelCardPainter()
 
     @property
     def span(self) -> tuple[float, float]:
@@ -43,12 +49,12 @@ class InfoCard(Overlay):
         return fade(t, self._span[0], self._span[1], self._edge)
 
     def bounds(self, t: float, ctx: Ctx, size: tuple[int, int]) -> Rect | None:
-        return self._painter.box(size, ctx, self._lines, max(0.0, t - self._span[0]), self._y, self.size) if self.amount(t) > 0 else None
+        return self._get_painter(ctx).box(size, ctx, self._lines, max(0.0, t - self._span[0]), self._y, self.size) if self.amount(t) > 0 else None
 
     def draw(self, canvas: Canvas, t: float, ctx: Ctx) -> None:
         a = self.amount(t)
         if a > 0:
-            self._painter.paint(canvas, ctx, self._lines, t - self._span[0], a, self._y, self.size, self.pulse)
+            self._get_painter(ctx).paint(canvas, ctx, self._lines, t - self._span[0], a, self._y, self.size, self.pulse)
 
 
 class QuestionCard(InfoCard):

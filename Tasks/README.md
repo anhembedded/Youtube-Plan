@@ -28,7 +28,7 @@ Quy định tổ chức công việc (cấu trúc thư mục, quy tắc đặt I
 | [EPIC-010](epics/EPIC-010_discover-vietnam-viral-news/README.md) | Discover ngách Tin lan truyền ở Việt Nam kể lại bằng tiếng Anh, chỉ Shorts (AMN-12) | ✅ Discover xong | Giữ ở Discover (D-087); Q-024 (chạm AC1) còn mở |
 | [EPIC-011](epics/EPIC-011_discover-vietnam-war-vietnamese-eyes/README.md) | Discover ngách Chiến tranh Việt Nam từ góc nhìn người Việt, thị trường Mỹ (AMN-13) | ✅ Done | Gate 2 PASS có điều kiện (D-092); De-risk ở EPIC-012 |
 | [EPIC-012](epics/EPIC-012_derisk-vietnam-war-vietnamese-eyes/README.md) | De-risk AMN-13: kiểm giả định trước khi sản xuất nhiều | 🟡 In progress | EPIC-012A: spike nguồn hình và nguồn kiểm chứng (A25); các bước sau là hàng thô |
-| [EPIC-013](epics/EPIC-013_vidkit-niche-visual-identity/README.md) | Bản sắc hình ảnh riêng của từng ngách trong bộ công cụ dựng video (PRO-003, PRO-004) | 🟡 In progress | Đang làm: EPIC-013A, B xong, làm tiếp EPIC-013C |
+| [EPIC-013](epics/EPIC-013_vidkit-niche-visual-identity/README.md) | Bản sắc hình ảnh riêng của từng ngách trong bộ công cụ dựng video (PRO-003, PRO-004) | 🟡 In progress | Đang làm: EPIC-013A, B, C xong, làm tiếp EPIC-013D |
 | [EPIC-014](epics/EPIC-014_vidkit-build-acceleration/README.md) | Tăng tốc dựng video trong `vidkit` (bộ nhớ đệm, thư viện tăng tốc, mã hóa GPU) kèm đường lùi thuần CPU cho Linux và máy Windows không có card rời (D-116) | 🔵 Planned (6 task: A đến F) | EPIC-014A, EPIC-014B, EPIC-014D có thể bắt đầu ngay |
 | [EPIC-009](epics/EPIC-009_vidkit-video-toolkit/README.md) | Bộ công cụ dựng video `vidkit`: walking skeleton trước, rồi từng mô-đun | 🔵 Planned (26 task: X-Y-Z skeleton, A đến L thiết kế, M đến W cài đặt) | EPIC-009X: thiết kế lát cắt walking skeleton |
 

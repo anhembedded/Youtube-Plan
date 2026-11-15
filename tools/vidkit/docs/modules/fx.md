@@ -46,6 +46,7 @@ classDiagram
   InfoCard <|-- QuestionCard
   InfoCard <|-- TwoLayerCard
   CardPainter <|-- PanelCardPainter
+  CardPainter <|-- LabelCardPainter
   InfoCard --> CardPainter
   Effect <|-- Motion
   Motion <|-- MicroPush
@@ -83,7 +84,7 @@ flowchart LR
 | `TrackAnimation(camera, tracks, span, edge=0.4)` FX-18 (VK-66) | `draw`, `amount` | vẽ mỗi `Track` lên ảnh nhìn qua `camera`: `trail` là đường dài dần từ điểm đầu tới điểm cuối giữa `start` và `until` sau một chấm và giữ lại, `shot` là đoạn sáng dài `tail` phần chiều dài chạy dọc đường, mờ dần `linger` giây sau `until`; vẽ lớn gấp đôi rồi thu nhỏ cho nét mịn; độ dày và chấm tính theo khung tham chiếu của gói; chỉ phụ thuộc `t`; lớp phủ không có dòng nguồn | `Track` sai (dưới hai điểm, `until` không sau `start`, `kind` lạ, `width` không dương, `tail` ngoài 0..1) là `VidkitError` nêu FX-18 |
 | `TrackSnapper` (cổng) và `RidgeSnapper(picture, work_width=1200, blur=4.0)` (VK-66) | `snap(points, reach)` | thu nhỏ ảnh về `work_width`, đảo tối sáng, làm nhòe để nét đứt thành một sống; mỗi điểm của đường (chia dày 4 điểm ảnh) dịch ngang vào sống tối nhất trong `reach` (phần chiều rộng ảnh), ưu tiên gần nhất; độ dịch được lấy trung bình dọc đường cho mượt; cùng đầu vào cho cùng kết quả | `reach` ngoài 0..0.1 hay dưới hai điểm là `VidkitError` nêu FX-18 |
 | `Track(points, start, until, kind="trail", colour=None, width=5.0, head=8.0, linger=2.0, tail=0.35)` (VK-66, kiểu giá trị) | — | một đường đi: điểm ảnh, thời gian, loại, màu (`None` là màu nhấn của gói), độ dày, bán kính chấm đầu, thời gian mờ, phần đuôi của đoạn sáng | kiểm ngay khi tạo |
-| `InfoCard`, `QuestionCard`, `TwoLayerCard(lines, span, y, edge, painter)` FX-07, 09, 10 | `draw` | thẻ mờ có chữ ngắt dòng ở phân số chiều cao `y`; `QuestionCard` có vòng đập nhịp (`moving = True`); chữ vẽ qua `CardPainter` | — |
+| `InfoCard`, `QuestionCard`, `TwoLayerCard(lines, span, y, edge, painter)` FX-07, 09, 10 | `draw` | thẻ có chữ ngắt dòng ở phân số chiều cao `y`; vẽ qua `CardPainter` (`PanelCardPainter` thẻ bo tròn trong suốt hoặc `LabelCardPainter` nhãn bảo tàng theo `theme.card_style`, VK-69); `QuestionCard` có vòng đập nhịp khi dùng panel | — |
 | `MapJourney(camera, points, span, draw_seconds, edge, curve=True)` FX-08 | `draw` | tuyến sáng qua các điểm (đường cong Catmull-Rom đi qua đúng từng điểm), vẽ dần trong `draw_seconds`, chấm dừng ở từng điểm khi tuyến tới | `ValueError` khi dưới hai điểm |
 | `SoftOpen(blender, floor)` FX-12, `Wipe(softness)` FX-13 | `blend(a, b, u)` | `u = 0` đúng `a`, `u = 1` đúng `b`; mở mềm xuống mức sàn rồi lên khung sau (không bao giờ đen hơn sàn); quét từ trái sang phải với mép mềm | `ValueError` khi khác cỡ hay `softness` ngoài 0..1 |
 

@@ -77,7 +77,7 @@ Bảng thuộc tính của khối `theme` trong `pack.json` (VK-67):
 | `rule_weight` | int | `1` | Độ dày đường kẻ tính theo khung tham chiếu |
 | `subtitle_text` | RGB `[r, g, b]` | `[255, 255, 255]` | Màu chữ phụ đề (tách riêng khỏi `text` của thẻ) |
 | `subtitle_stroke` | RGB `[r, g, b]` | `[20, 20, 20]` | Màu viền chữ phụ đề |
-| `card_style` | str | `"panel"` | Kiểu vẽ thẻ: `"panel"` (bo góc, mờ, xung nhịp) hoặc `"label"` (nhãn phẳng) |
+| `card_style` | str | `"panel"` | Kiểu vẽ thẻ: `"panel"` (`PanelCardPainter`: bo góc, mờ, xung nhịp) hoặc `"label"` (`LabelCardPainter`: nhãn bảo tàng phẳng, VK-69) |
 | `corner_radius` | int | `28` | Bán kính bo góc thẻ panel (`0` cho nhãn phẳng) |
 | `panel_opacity` | float | `0.84` | Độ đục nền thẻ panel (`1.0` cho nhãn phẳng) |
 | `pulse` | bool | `true` | Vòng xung nhịp quanh thẻ panel (`false` cho nhãn phẳng) |

@@ -3,8 +3,8 @@ from __future__ import annotations
 
 import dataclasses
 
-from vidkit.core import DictRegistry, Registry, VidkitError
-from vidkit.fx import (CARD_STYLES, CardLine, DetailGrid, FootageLayer, GridCell, Timeline, ImageLayer, InfoCard, Loupe, MapJourney, MicroPush, PanTiltReveal, QuestionCard, RidgeSnapper, ScaleBracket, SplitCompare, Spotlight, Track, TrackAnimation, TwoLayerCard)
+from vidkit.core import DictRegistry, Registry, Theme, VidkitError
+from vidkit.fx import (CARD_STYLES, CardLine, CardPainter, DetailGrid, FootageLayer, GridCell, Timeline, ImageLayer, InfoCard, LabelCardPainter, Loupe, MapJourney, MicroPush, PanTiltReveal, PanelCardPainter, QuestionCard, RidgeSnapper, ScaleBracket, SplitCompare, Spotlight, Track, TrackAnimation, TwoLayerCard)
 from vidkit.scene import Layer
 
 from ..contracts.video_builder import LayerFactory
@@ -144,11 +144,14 @@ class CardFactory(LayerFactory):
     'make'
     """
 
-    def __init__(self, card: type) -> None:
-        self._card = card
+    def __init__(self, card: type, painter: CardPainter | None = None) -> None:
+        self._card, self._painter = card, painter
 
     def make(self, spec: dict, scope: SceneScope) -> Layer:
-        return self._card([card_line(x, scope) for x in need(spec, "lines", scope)], span_of(spec, scope), **{k: float(spec[k]) if k == "y" else int(spec[k]) for k in ("y", "size") if k in spec})
+        kwargs = {k: float(spec[k]) if k == "y" else int(spec[k]) for k in ("y", "size") if k in spec}
+        if self._painter is not None:
+            kwargs["painter"] = self._painter
+        return self._card([card_line(x, scope) for x in need(spec, "lines", scope)], span_of(spec, scope), **kwargs)
 
 
 class JourneyFactory(LayerFactory):
@@ -258,7 +261,7 @@ class TimelineFactory(LayerFactory):
 CARDS = (("FX-07", InfoCard), ("FX-09", QuestionCard), ("FX-10", TwoLayerCard))
 
 
-def standard_layer_registry() -> Registry:
+def standard_layer_registry(theme: Theme | None = None) -> Registry:
     """The layer factories of the catalogue by effect ID (FX-01 to FX-10, FX-15 to FX-18); a new effect is one more `register` call (VK-14).
 
     >>> standard_layer_registry().names()[:3]
@@ -268,6 +271,7 @@ def standard_layer_registry() -> Registry:
     for fx_id, factory in (("FX-01", PushFactory), ("FX-02", PanFactory), ("FX-03", SpotlightFactory), ("FX-04", BracketFactory), ("FX-05", LoupeFactory),
                            ("FX-06", SplitFactory), ("FX-08", JourneyFactory), ("FX-15", TimelineFactory), ("FX-16", GridFactory), ("FX-17", FootageFactory), ("FX-18", TrackFactory)):
         registry.register(fx_id, factory)
+    painter = LabelCardPainter() if theme and theme.card_style == "label" else None
     for fx_id, card in CARDS:
-        registry.register(fx_id, lambda card=card: CardFactory(card))
+        registry.register(fx_id, lambda card=card, painter=painter: CardFactory(card, painter=painter))
     return registry

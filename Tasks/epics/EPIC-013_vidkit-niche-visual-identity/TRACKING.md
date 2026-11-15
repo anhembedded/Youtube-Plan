@@ -22,7 +22,7 @@ gantt
     section Work
     EPIC-013A Theme properties     :done, a, after s1, 1d
     EPIC-013B Font roles           :done, b, after a, 1d
-    EPIC-013C Label card painter   :crit, c, after b, 3d
+    EPIC-013C Label card painter   :done, c, after b, 1d
     EPIC-013D Source tag dateline  :d, after b, 3d
     EPIC-013E Ruler timeline       :e, after b, 2d
     EPIC-013F Museum label map     :crit, f, after c, 3d
@@ -39,7 +39,7 @@ gantt
 | :--- | :--- | :--- | :-: | :--- | :--- |
 | [EPIC-013A](completed/EPIC-013A_theme-properties.md) | Thuộc tính diện mạo mới trong `Theme` và `pack.json` | `main` | 🟡 | 🟢 Done | None |
 | [EPIC-013B](completed/EPIC-013B_font-roles.md) | Vai trò chữ và họ chữ thứ hai | `main` | 🟡 | 🟢 Done | None |
-| [EPIC-013C](incomplete/EPIC-013C_label-card-painter.md) | Lớp vẽ thẻ nhãn phẳng cho FX-07, FX-09, FX-10 | `main` | 🔴 | 🔵 Planned | None |
+| [EPIC-013C](completed/EPIC-013C_label-card-painter.md) | Lớp vẽ thẻ nhãn phẳng cho FX-07, FX-09, FX-10 | `main` | 🔴 | 🟢 Done | None |
 | [EPIC-013D](incomplete/EPIC-013D_source-tag-dateline.md) | Thẻ nguồn và dòng định vị (hai hiệu ứng mới) | `main` | 🟡 | 🔵 Planned | None |
 | [EPIC-013E](incomplete/EPIC-013E_ruler-timeline.md) | Thang thời gian kiểu thước (FX-15) | `main` | 🟡 | 🔵 Planned | None |
 | [EPIC-013F](incomplete/EPIC-013F_museum-label-map.md) | Kiểu bản đồ nhãn bảo tàng (FX-08) | `main` | 🔴 | 🔵 Planned | None |

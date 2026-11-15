@@ -10,6 +10,7 @@ from .impl.cards import InfoCard, QuestionCard, TwoLayerCard
 from .impl.detail_grid import DetailGrid
 from .impl.footage_layer import FootageLayer
 from .impl.image_layer import ImageLayer
+from .impl.label_card_painter import LabelCardPainter
 from .impl.loupe import Loupe
 from .impl.map_journey import MapJourney
 from .impl.micro_push import MicroPush
@@ -26,5 +27,5 @@ from .impl.timeline import Timeline
 from .impl.track_animation import TrackAnimation
 from .impl.transitions import SoftOpen, Wipe
 
-__all__ = ["CARD_STYLES", "CardLine", "CardPainter", "DetailGrid", "FootageLayer", "GridCell", "ImageLayer", "InfoCard", "Loupe", "MapJourney", "MicroPush", "Motion", "Overlay", "PanTiltReveal", "PanelCardPainter", "QuestionCard", "RidgeSnapper", "ScaleBracket", "SoftOpen",
+__all__ = ["CARD_STYLES", "CardLine", "CardPainter", "DetailGrid", "FootageLayer", "GridCell", "ImageLayer", "InfoCard", "LabelCardPainter", "Loupe", "MapJourney", "MicroPush", "Motion", "Overlay", "PanTiltReveal", "PanelCardPainter", "QuestionCard", "RidgeSnapper", "ScaleBracket", "SoftOpen",
            "SourceLineLayer", "SplitCompare", "SubtitleLayer", "Spotlight", "TextLayer", "TRACK_KINDS", "Timeline", "Track", "TrackAnimation", "TrackSnapper", "TwoLayerCard", "Wipe"]
