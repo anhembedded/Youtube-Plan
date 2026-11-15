@@ -2,18 +2,35 @@
  "lang": "vi",
  "tail": 1.0,
  "pictures": {
+  "VA-01": "VA-01_NH-97908_Maddox-1964-03-21.jpg",
+  "VA-02": "VA-02_USN-711524_from-Maddox-1964-08-02.jpg",
+  "VA-04a": "VA-04a_map-gulf-overview.jpg",
+  "VA-04b": "VA-04b_map-hon-ne-hon-me.jpg",
+  "VA-04c": "VA-04c_map-song-gianh-vinh.jpg",
+  "VA-05a": "VA-05a_radar-scope.jpg",
   "VA-05b": "VA-05b_two-translations.jpg",
   "VA-05c": "VA-05c_radio-timeline.jpg",
-  "VA-16": "VA-16_LBJ-midnight-address.jpg",
+  "VA-09": "VA-09_background-plain.jpg",
+  "VA-10": "VA-10_torpedo-boat-under-fire-USN711523.jpg",
+  "VA-11": "VA-11_torpedo-boat-USN711525.jpg",
+  "VA-13": "VA-13_Herrick-Ogier-NH97898.jpg",
   "VA-14": "VA-14_F-8E-VF-51-Ticonderoga.jpg",
-  "VA-04a": "VA-04a_map-gulf-overview.jpg",
-  "VA-04c": "VA-04c_map-song-gianh-vinh.jpg",
+  "VA-15": "VA-15_Turner-Joy-NH98257.jpg",
+  "VA-16": "VA-16_LBJ-midnight-address.jpg",
   "VA-17": "VA-17_torpedo-boats-attacked-NH95612.jpg",
+  "VA-18": "VA-18_gunboat-burning-NH95613.jpg",
   "VA-19": "VA-19_A-1H-Skyraider-Constellation.jpg",
+  "VA-20": "VA-20_track-chart-2-August-NH96349.png",
   "VA-22": "VA-22_Joint-Resolution-Southeast-Asia.jpg",
   "VA-23": "VA-23_Senate-roll-call-tally-sheet.jpg",
   "VA-24": "VA-24_LBJ-signs-resolution-NARA192484.jpg",
-  "VA-09": "VA-09_background-plain.jpg"
+  "VA-27": "VA-27_track-chart-4-August.png",
+  "VA-28": "VA-28_tracks-3-5-August-NH96350.png",
+  "VA-30": "VA-30_VNA-Madoc-1.jpg",
+  "VA-31": "VA-31_VNA-Madoc-2.jpg",
+  "VA-32": "VA-32_VOV-torpedo-boats-Maddox.jpg",
+  "VA-33": "VA-33_VOV-torpedo-boat.jpg",
+  "VA-34": "VA-34_QDND-Bot-portrait.png"
  },
  "clips": {
   "VA-40": "../clips/VA-40_McNamara-press-conference-room.mp4",
@@ -22,11 +39,1354 @@
  },
  "voice_mean_db": -18.0,
  "sound_levels": {
-  "SFX-04": -22,
   "SFX-05": -16,
-  "SFX-10": -28
+  "SFX-09": -27,
+  "SFX-10": -28,
+  "SFX-11": -30,
+  "SFX-12": -22,
+  "SFX-13": -26,
+  "SFX-14": -28,
+  "SFX-15": -30,
+  "SFX-16": -30,
+  "SFX-17": -30,
+  "SFX-18": -30,
+  "SFX-19": -24,
+  "SFX-20": -24,
+  "SFX-21": -30,
+  "SFX-22": -26,
+  "SFX-23": -24,
+  "SFX-24": -32,
+  "SFX-25": -38,
+  "SFX-26": -30,
+  "SFX-27": -26,
+  "SFX-28": -26,
+  "SFX-29": -28,
+  "SFX-30": -24,
+  "SFX-31": -32,
+  "SFX-32": -32,
+  "SFX-33": -20
  },
  "scenes": [
+  {
+   "name": "SC-1",
+   "source": "Ảnh tư liệu VOV, Báo QĐND; Hải quân Mỹ (NHHC); bản đồ vẽ bằng vidkit",
+   "layers": [
+    {
+     "fx": "FX-01",
+     "picture": "VA-04a",
+     "dz": -0.02,
+     "span": [
+      0,
+      {
+       "say": "Thân tàu liên"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-33",
+     "dz": 0.02,
+     "span": [
+      {
+       "say": "Thân tàu liên"
+      },
+      {
+       "say": "Sáng ngày 2"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-01",
+     "dz": -0.02,
+     "span": [
+      {
+       "say": "Sáng ngày 2"
+      },
+      {
+       "say": "Tàu 333"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-34",
+     "dz": 0.02,
+     "span": [
+      {
+       "say": "Tàu 333"
+      },
+      {
+       "say": "Ba chấm nhỏ"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-31",
+     "dz": -0.02,
+     "span": [
+      {
+       "say": "Ba chấm nhỏ"
+      },
+      {
+       "say": "Họ được lệnh"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-04c",
+     "dz": 0.02,
+     "span": [
+      {
+       "say": "Họ được lệnh"
+      },
+      {
+       "say": "Một khu trục"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-02",
+     "dz": -0.02,
+     "span": [
+      {
+       "say": "Một khu trục"
+      },
+      {
+       "say": "Và theo cách"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-05a",
+     "dz": 0.02,
+     "span": [
+      {
+       "say": "Và theo cách"
+      },
+      {
+       "say": "Nếu ba con"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-04a",
+     "dz": -0.02,
+     "span": [
+      {
+       "say": "Nếu ba con"
+      },
+      {
+       "say": "Còn các lời"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-33",
+     "dz": 0.02,
+     "span": [
+      {
+       "say": "Còn các lời"
+      },
+      {
+       "say": "Trứng chọi đá"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-01",
+     "dz": -0.02,
+     "span": [
+      {
+       "say": "Trứng chọi đá"
+      },
+      {
+       "say": "Mười năm trước"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-34",
+     "dz": 0.02,
+     "span": [
+      {
+       "say": "Mười năm trước"
+      },
+      {
+       "say": "Giờ đây, chiến"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-31",
+     "dz": -0.02,
+     "span": [
+      {
+       "say": "Giờ đây, chiến"
+      },
+      {
+       "say": "Xa hơn về"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-04c",
+     "dz": 0.02,
+     "span": [
+      {
+       "say": "Xa hơn về"
+      },
+      {
+       "say": "Trên một trong"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-02",
+     "dz": -0.02,
+     "span": [
+      {
+       "say": "Trên một trong"
+      },
+      {
+       "say": "Chỉ vài ngày"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-05a",
+     "dz": 0.02,
+     "span": [
+      {
+       "say": "Chỉ vài ngày"
+      },
+      {
+       "say": "Nguyễn Xuân Bột"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-04a",
+     "dz": -0.02,
+     "span": [
+      {
+       "say": "Nguyễn Xuân Bột"
+      },
+      {
+       "say": "Một người bên"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-33",
+     "dz": 0.02,
+     "span": [
+      {
+       "say": "Một người bên"
+      },
+      {
+       "say": "Một tuần lễ"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-01",
+     "dz": -0.02,
+     "span": [
+      {
+       "say": "Một tuần lễ"
+      },
+      {
+       "say": "Ở Việt Nam"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-34",
+     "dz": 0.02,
+     "span": [
+      {
+       "say": "Ở Việt Nam"
+      },
+      {
+       "say": "Câu chuyện bắt"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-31",
+     "dz": -0.02,
+     "span": [
+      {
+       "say": "Câu chuyện bắt"
+      },
+      {
+       "say": "Nhưng điều khiến"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-04c",
+     "dz": 0.02,
+     "span": [
+      {
+       "say": "Nhưng điều khiến"
+      },
+      {
+       "say": "Mà ở một"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-02",
+     "dz": -0.02,
+     "span": [
+      {
+       "say": "Mà ở một"
+      },
+      {
+       "say": "Của những báo"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-05a",
+     "dz": 0.02,
+     "span": [
+      {
+       "say": "Của những báo"
+      },
+      {
+       "say": "Một đêm mà"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-04a",
+     "dz": -0.02,
+     "span": [
+      {
+       "say": "Một đêm mà"
+      },
+      {
+       "say": "Và nhiều năm"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-33",
+     "dz": 0.02,
+     "span": [
+      {
+       "say": "Và nhiều năm"
+      },
+      {
+       "say": "Cuộc tấn công"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-01",
+     "dz": -0.02,
+     "span": [
+      {
+       "say": "Cuộc tấn công"
+      },
+      "end"
+     ]
+    }
+   ],
+   "subtitle": {
+    "size": 34
+   },
+   "sfx": [
+    {
+     "id": "SFX-09",
+     "at": {
+      "say": "Suốt một đêm"
+     }
+    },
+    {
+     "id": "SFX-20",
+     "at": {
+      "say": "Thân tàu liên tục"
+     }
+    },
+    {
+     "id": "SFX-22",
+     "at": {
+      "say": "Từ vùng biển Quảng Ninh"
+     }
+    },
+    {
+     "id": "SFX-21",
+     "at": {
+      "say": "Ba cái tên ngắn ngủi"
+     }
+    },
+    {
+     "id": "SFX-33",
+     "at": {
+      "say": "Họ được lệnh tìm tới"
+     }
+    },
+    {
+     "id": "SFX-10",
+     "at": {
+      "say": "Xa hơn về phía nam"
+     }
+    },
+    {
+     "id": "SFX-30",
+     "at": {
+      "say": "Nguyễn Xuân Bột"
+     }
+    },
+    {
+     "id": "SFX-11",
+     "at": {
+      "say": "Hai ngày sau"
+     }
+    }
+   ]
+  },
+  {
+   "name": "SC-2",
+   "source": "Lời kể phía Việt Nam (VOV, Báo QĐND); hồ sơ Hải quân Mỹ (NHHC)",
+   "layers": [
+    {
+     "fx": "FX-01",
+     "picture": "VA-04b",
+     "dz": -0.02,
+     "span": [
+      0,
+      {
+       "say": "Nhìn từ ba"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-30",
+     "dz": 0.02,
+     "span": [
+      {
+       "say": "Nhìn từ ba"
+      },
+      {
+       "say": "Nhiều thập kỷ"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-32",
+     "dz": -0.02,
+     "span": [
+      {
+       "say": "Nhiều thập kỷ"
+      },
+      {
+       "say": "Những khẩu pháo"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-33",
+     "dz": 0.02,
+     "span": [
+      {
+       "say": "Những khẩu pháo"
+      },
+      {
+       "say": "Ba chiếc tàu"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-31",
+     "dz": -0.02,
+     "span": [
+      {
+       "say": "Ba chiếc tàu"
+      },
+      {
+       "say": "Tàu 339 phóng"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-10",
+     "dz": 0.02,
+     "span": [
+      {
+       "say": "Tàu 339 phóng"
+      },
+      {
+       "say": "Đạn xuyên trúng"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-20",
+     "dz": -0.02,
+     "span": [
+      {
+       "say": "Đạn xuyên trúng"
+      },
+      {
+       "say": "Đến lượt tàu"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-02",
+     "dz": 0.02,
+     "span": [
+      {
+       "say": "Đến lượt tàu"
+      },
+      {
+       "say": "Người thuyền trưởng"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-14",
+     "dz": -0.02,
+     "span": [
+      {
+       "say": "Người thuyền trưởng"
+      },
+      {
+       "say": "Theo lời ông"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-11",
+     "dz": 0.02,
+     "span": [
+      {
+       "say": "Theo lời ông"
+      },
+      {
+       "say": "Mọi liên lạc"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-01",
+     "dz": -0.02,
+     "span": [
+      {
+       "say": "Mọi liên lạc"
+      },
+      {
+       "say": "Ông cho ném"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-04b",
+     "dz": 0.02,
+     "span": [
+      {
+       "say": "Ông cho ném"
+      },
+      {
+       "say": "Một quả ngư lôi cuối"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-30",
+     "dz": -0.02,
+     "span": [
+      {
+       "say": "Một quả ngư lôi cuối"
+      },
+      {
+       "say": "Khoảng cách thu"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-32",
+     "dz": 0.02,
+     "span": [
+      {
+       "say": "Khoảng cách thu"
+      },
+      {
+       "say": "Trong ký ức"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-33",
+     "dz": -0.02,
+     "span": [
+      {
+       "say": "Trong ký ức"
+      },
+      {
+       "say": "Không kịp"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-31",
+     "dz": 0.02,
+     "span": [
+      {
+       "say": "Không kịp"
+      },
+      {
+       "say": "Những bóng người"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-10",
+     "dz": -0.02,
+     "span": [
+      {
+       "say": "Những bóng người"
+      },
+      {
+       "say": "Nhưng ở phía"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-20",
+     "dz": 0.02,
+     "span": [
+      {
+       "say": "Nhưng ở phía"
+      },
+      {
+       "say": "Trong nghiên cứu"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-02",
+     "dz": -0.02,
+     "span": [
+      {
+       "say": "Trong nghiên cứu"
+      },
+      {
+       "say": "Các tàu Việt"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-14",
+     "dz": 0.02,
+     "span": [
+      {
+       "say": "Các tàu Việt"
+      },
+      {
+       "say": "Phía Mỹ ghi"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-11",
+     "dz": -0.02,
+     "span": [
+      {
+       "say": "Phía Mỹ ghi"
+      },
+      {
+       "say": "Máy bay từ"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-01",
+     "dz": 0.02,
+     "span": [
+      {
+       "say": "Máy bay từ"
+      },
+      {
+       "say": "Theo phi công"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-04b",
+     "dz": -0.02,
+     "span": [
+      {
+       "say": "Theo phi công"
+      },
+      {
+       "say": "Một máy bay"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-30",
+     "dz": 0.02,
+     "span": [
+      {
+       "say": "Một máy bay"
+      },
+      {
+       "say": "Một buổi chiều"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-32",
+     "dz": -0.02,
+     "span": [
+      {
+       "say": "Một buổi chiều"
+      },
+      {
+       "say": "Còn bao nhiêu"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-33",
+     "dz": 0.02,
+     "span": [
+      {
+       "say": "Còn bao nhiêu"
+      },
+      {
+       "say": "Một cựu chiến"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-31",
+     "dz": -0.02,
+     "span": [
+      {
+       "say": "Một cựu chiến"
+      },
+      "end"
+     ]
+    }
+   ],
+   "subtitle": {
+    "size": 34
+   },
+   "sfx": [
+    {
+     "id": "SFX-09",
+     "at": {
+      "say": "Chiều ngày 2 tháng 8"
+     }
+    },
+    {
+     "id": "SFX-13",
+     "at": {
+      "say": "Những khẩu pháo lớn"
+     }
+    },
+    {
+     "id": "SFX-23",
+     "at": {
+      "say": "Tàu 339 phóng quả ngư lôi"
+     }
+    },
+    {
+     "id": "SFX-23",
+     "at": {
+      "say": "Ngư lôi rời ống phóng"
+     }
+    },
+    {
+     "id": "SFX-25",
+     "at": {
+      "say": "Hai thủy thủ hy sinh"
+     }
+    },
+    {
+     "id": "SFX-21",
+     "at": {
+      "say": "Con tàu mất động lực"
+     }
+    },
+    {
+     "id": "SFX-22",
+     "at": {
+      "say": "Tàu 333 tăng hết tốc lực"
+     }
+    },
+    {
+     "id": "SFX-23",
+     "at": {
+      "say": "Rồi quả ngư lôi cuối cùng"
+     }
+    },
+    {
+     "id": "SFX-12",
+     "at": {
+      "say": "Tiếng nổ dội lên"
+     }
+    },
+    {
+     "id": "SFX-33",
+     "at": {
+      "say": "Nhưng ở phía bên kia đại dương"
+     }
+    },
+    {
+     "id": "SFX-13",
+     "at": {
+      "say": "bắn ba phát cảnh cáo"
+     }
+    },
+    {
+     "id": "SFX-13",
+     "at": {
+      "say": "bắn ba phát cảnh cáo",
+      "plus": 1.5
+     }
+    },
+    {
+     "id": "SFX-13",
+     "at": {
+      "say": "bắn ba phát cảnh cáo",
+      "plus": 3.0
+     }
+    },
+    {
+     "id": "SFX-28",
+     "at": {
+      "say": "Theo cách dựng lại của Hanyok"
+     }
+    },
+    {
+     "id": "SFX-14",
+     "at": {
+      "say": "Máy bay từ tàu sân bay"
+     }
+    },
+    {
+     "id": "SFX-30",
+     "at": {
+      "say": "Điều cả hai phía cùng nhận"
+     }
+    }
+   ]
+  },
+  {
+   "name": "SC-3",
+   "source": "Hồ sơ Hải quân Mỹ (NHHC); radar vẽ bằng vidkit; ảnh minh họa",
+   "layers": [
+    {
+     "fx": "FX-01",
+     "picture": "VA-05a",
+     "dz": -0.02,
+     "span": [
+      0,
+      {
+       "say": "Nhưng ngoài khơi"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-15",
+     "dz": 0.02,
+     "span": [
+      {
+       "say": "Nhưng ngoài khơi"
+      },
+      {
+       "say": "Đêm không trăng"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-13",
+     "dz": -0.02,
+     "span": [
+      {
+       "say": "Đêm không trăng"
+      },
+      {
+       "say": "Thế nhưng trên"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-27",
+     "dz": 0.02,
+     "span": [
+      {
+       "say": "Thế nhưng trên"
+      },
+      {
+       "say": "Trên radar của"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-28",
+     "dz": -0.02,
+     "span": [
+      {
+       "say": "Trên radar của"
+      },
+      {
+       "say": "Lại thêm những"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-15",
+     "dz": 0.02,
+     "span": [
+      {
+       "say": "Lại thêm những"
+      },
+      {
+       "say": "Những mục tiêu"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-05a",
+     "dz": -0.02,
+     "span": [
+      {
+       "say": "Những mục tiêu"
+      },
+      {
+       "say": "Theo báo cáo"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-15",
+     "dz": 0.02,
+     "span": [
+      {
+       "say": "Theo báo cáo"
+      },
+      {
+       "say": "Dưới mặt nước"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-13",
+     "dz": -0.02,
+     "span": [
+      {
+       "say": "Dưới mặt nước"
+      },
+      {
+       "say": "Rồi thêm một quả nữa"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-27",
+     "dz": 0.02,
+     "span": [
+      {
+       "say": "Rồi thêm một quả nữa"
+      },
+      {
+       "say": "Về sau, chính"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-28",
+     "dz": -0.02,
+     "span": [
+      {
+       "say": "Về sau, chính"
+      },
+      {
+       "say": "Phần còn lại"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-15",
+     "dz": 0.02,
+     "span": [
+      {
+       "say": "Phần còn lại"
+      },
+      {
+       "say": "Nhưng những lời"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-05a",
+     "dz": -0.02,
+     "span": [
+      {
+       "say": "Nhưng những lời"
+      },
+      {
+       "say": "Đạn pháo rít"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-15",
+     "dz": 0.02,
+     "span": [
+      {
+       "say": "Đạn pháo rít"
+      },
+      {
+       "say": "Trên Turner Joy"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-13",
+     "dz": -0.02,
+     "span": [
+      {
+       "say": "Trên Turner Joy"
+      },
+      {
+       "say": "Mặt biển liên"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-27",
+     "dz": 0.02,
+     "span": [
+      {
+       "say": "Mặt biển liên"
+      },
+      {
+       "say": "Ít nhất, báo"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-28",
+     "dz": -0.02,
+     "span": [
+      {
+       "say": "Ít nhất, báo"
+      },
+      {
+       "say": "Nghi ngờ xuất"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-15",
+     "dz": 0.02,
+     "span": [
+      {
+       "say": "Nghi ngờ xuất"
+      },
+      {
+       "say": "Ông báo rằng"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-05a",
+     "dz": -0.02,
+     "span": [
+      {
+       "say": "Ông báo rằng"
+      },
+      {
+       "say": "Trên Maddox, không ai nhận"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-15",
+     "dz": 0.02,
+     "span": [
+      {
+       "say": "Trên Maddox, không ai nhận"
+      },
+      {
+       "say": "Trong hồ sơ"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-13",
+     "dz": -0.02,
+     "span": [
+      {
+       "say": "Trong hồ sơ"
+      },
+      {
+       "say": "Ba ngày sau"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-27",
+     "dz": 0.02,
+     "span": [
+      {
+       "say": "Ba ngày sau"
+      },
+      {
+       "say": "Ngay cả thuyền"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-28",
+     "dz": -0.02,
+     "span": [
+      {
+       "say": "Ngay cả thuyền"
+      },
+      {
+       "say": "Điều duy nhất"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-15",
+     "dz": 0.02,
+     "span": [
+      {
+       "say": "Điều duy nhất"
+      },
+      {
+       "say": "Dù vậy, ông"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-05a",
+     "dz": -0.02,
+     "span": [
+      {
+       "say": "Dù vậy, ông"
+      },
+      {
+       "say": "Chỉ có một"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-15",
+     "dz": 0.02,
+     "span": [
+      {
+       "say": "Chỉ có một"
+      },
+      {
+       "say": "Không mục tiêu"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-13",
+     "dz": -0.02,
+     "span": [
+      {
+       "say": "Không mục tiêu"
+      },
+      {
+       "say": "Những âm thanh"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-27",
+     "dz": 0.02,
+     "span": [
+      {
+       "say": "Những âm thanh"
+      },
+      {
+       "say": "Và hàng trăm"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-28",
+     "dz": -0.02,
+     "span": [
+      {
+       "say": "Và hàng trăm"
+      },
+      {
+       "say": "Nhưng ở Washington"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-15",
+     "dz": 0.02,
+     "span": [
+      {
+       "say": "Nhưng ở Washington"
+      },
+      {
+       "say": "Và đến trưa"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-05a",
+     "dz": -0.02,
+     "span": [
+      {
+       "say": "Và đến trưa"
+      },
+      "end"
+     ]
+    }
+   ],
+   "subtitle": {
+    "size": 34
+   },
+   "sfx": [
+    {
+     "id": "SFX-15",
+     "at": {
+      "say": "Đêm mùng 4 tháng 8"
+     }
+    },
+    {
+     "id": "SFX-24",
+     "at": {
+      "say": "Đêm không trăng"
+     }
+    },
+    {
+     "id": "SFX-11",
+     "at": {
+      "say": "Trên radar của Maddox"
+     }
+    },
+    {
+     "id": "SFX-16",
+     "at": {
+      "say": "Dưới mặt nước"
+     }
+    },
+    {
+     "id": "SFX-16",
+     "at": {
+      "say": "Rồi thêm một quả nữa"
+     }
+    },
+    {
+     "id": "SFX-27",
+     "at": {
+      "say": "gửi điện về cấp trên"
+     }
+    },
+    {
+     "id": "SFX-27",
+     "at": {
+      "say": "Một bức điện của Hải quân"
+     }
+    },
+    {
+     "id": "SFX-32",
+     "at": {
+      "say": "Nhưng ở Washington"
+     }
+    }
+   ]
+  },
   {
    "name": "SC-4",
    "source": "Lưu trữ Quốc gia Mỹ (họp báo Lầu Năm Góc, 5/8/1964); NSA; Nhà Trắng",
@@ -157,9 +1517,39 @@
    ],
    "sfx": [
     {
-     "id": "SFX-04",
+     "id": "SFX-27",
+     "at": {
+      "say": "Một bản tin bị chặn"
+     }
+    },
+    {
+     "id": "SFX-17",
+     "at": {
+      "say": "Chiều tối ngày 4 tháng 8"
+     }
+    },
+    {
+     "id": "SFX-18",
+     "at": {
+      "say": "Theo nghiên cứu sau này"
+     }
+    },
+    {
+     "id": "SFX-31",
+     "at": {
+      "say": "Theo nghiên cứu sau này"
+     }
+    },
+    {
+     "id": "SFX-30",
      "at": {
       "say": "Nhiều năm sau, nhà sử học"
+     }
+    },
+    {
+     "id": "SFX-26",
+     "at": {
+      "say": "Những chiếc máy bay đang khởi động"
      }
     }
    ],
@@ -298,29 +1688,428 @@
    ],
    "sfx": [
     {
+     "id": "SFX-14",
+     "at": {
+      "say": "Theo lời kể của phía Việt Nam, gần giữa trưa"
+     }
+    },
+    {
+     "id": "SFX-18",
+     "at": {
+      "say": "Bộ Quốc phòng Mỹ nêu"
+     }
+    },
+    {
+     "id": "SFX-31",
+     "at": {
+      "say": "Bộ Quốc phòng Mỹ nêu"
+     }
+    },
+    {
      "id": "SFX-10",
      "at": {
       "say": "Ở cảng Sông Gianh"
      }
     },
     {
-     "id": "SFX-04",
+     "id": "SFX-14",
      "at": {
-      "say": "Khi các nghị sĩ Mỹ"
+      "say": "Khoảng mười chiếc"
+     }
+    },
+    {
+     "id": "SFX-19",
+     "at": {
+      "say": "Rồi một quả rốc-két"
+     }
+    },
+    {
+     "id": "SFX-28",
+     "at": {
+      "say": "Chỉ có hai thượng nghị sĩ"
+     }
+    },
+    {
+     "id": "SFX-29",
+     "at": {
+      "say": "Hai ngày sau, Quốc hội"
      }
     },
     {
      "id": "SFX-05",
      "at": {
-      "say": "họ thực sự đã dựa"
+      "say": "Khi các nghị sĩ Mỹ"
      }
     }
    ],
    "subtitle": {
     "size": 34
    }
+  },
+  {
+   "name": "SC-6",
+   "source": "Lưu trữ Quốc gia Mỹ; NHHC; VOV; bản đồ vẽ bằng vidkit",
+   "layers": [
+    {
+     "fx": "FX-01",
+     "picture": "VA-04a",
+     "dz": -0.02,
+     "span": [
+      0,
+      {
+       "say": "Một người là"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-13",
+     "dz": 0.02,
+     "span": [
+      {
+       "say": "Một người là"
+      },
+      {
+       "say": "Người kia là"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-15",
+     "dz": -0.02,
+     "span": [
+      {
+       "say": "Người kia là"
+      },
+      {
+       "say": "Những quả bom"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-33",
+     "dz": 0.02,
+     "span": [
+      {
+       "say": "Những quả bom"
+      },
+      {
+       "say": "McNamara muốn biết"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-14",
+     "dz": -0.02,
+     "span": [
+      {
+       "say": "McNamara muốn biết"
+      },
+      {
+       "say": "Đại tướng Võ"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-17",
+     "dz": 0.02,
+     "span": [
+      {
+       "say": "Đại tướng Võ"
+      },
+      {
+       "say": "Hơn ba mươi"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-18",
+     "dz": -0.02,
+     "span": [
+      {
+       "say": "Hơn ba mươi"
+      },
+      {
+       "say": "Nhưng không phải"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-24",
+     "dz": 0.02,
+     "span": [
+      {
+       "say": "Nhưng không phải"
+      },
+      {
+       "say": "Radar"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-04a",
+     "dz": -0.02,
+     "span": [
+      {
+       "say": "Radar"
+      },
+      {
+       "say": "Trong các bài"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-13",
+     "dz": 0.02,
+     "span": [
+      {
+       "say": "Trong các bài"
+      },
+      {
+       "say": "Trong những bài"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-15",
+     "dz": -0.02,
+     "span": [
+      {
+       "say": "Trong những bài"
+      },
+      {
+       "say": "Với những thủy"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-33",
+     "dz": 0.02,
+     "span": [
+      {
+       "say": "Với những thủy"
+      },
+      {
+       "say": "Với các nhà"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-14",
+     "dz": -0.02,
+     "span": [
+      {
+       "say": "Với các nhà"
+      },
+      {
+       "say": "Với những người"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-17",
+     "dz": 0.02,
+     "span": [
+      {
+       "say": "Với những người"
+      },
+      {
+       "say": "Một đêm mà"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-18",
+     "dz": -0.02,
+     "span": [
+      {
+       "say": "Một đêm mà"
+      },
+      {
+       "say": "Cùng một tuần"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-24",
+     "dz": 0.02,
+     "span": [
+      {
+       "say": "Cùng một tuần"
+      },
+      {
+       "say": "Và mỗi phía"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-04a",
+     "dz": -0.02,
+     "span": [
+      {
+       "say": "Và mỗi phía"
+      },
+      {
+       "say": "Không phải vì"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-13",
+     "dz": 0.02,
+     "span": [
+      {
+       "say": "Không phải vì"
+      },
+      {
+       "say": "Từ phía Việt"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-15",
+     "dz": -0.02,
+     "span": [
+      {
+       "say": "Từ phía Việt"
+      },
+      {
+       "say": "Từ phía Mỹ"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-33",
+     "dz": 0.02,
+     "span": [
+      {
+       "say": "Từ phía Mỹ"
+      },
+      {
+       "say": "Không ai nhìn"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-14",
+     "dz": -0.02,
+     "span": [
+      {
+       "say": "Không ai nhìn"
+      },
+      {
+       "say": "Có những điều"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-17",
+     "dz": 0.02,
+     "span": [
+      {
+       "say": "Có những điều"
+      },
+      {
+       "say": "Máy bay đã"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-18",
+     "dz": -0.02,
+     "span": [
+      {
+       "say": "Máy bay đã"
+      },
+      {
+       "say": "Và chiến tranh"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-24",
+     "dz": 0.02,
+     "span": [
+      {
+       "say": "Và chiến tranh"
+      },
+      {
+       "say": "Nó được quyết"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-04a",
+     "dz": -0.02,
+     "span": [
+      {
+       "say": "Nó được quyết"
+      },
+      {
+       "say": "Vịnh Bắc Bộ"
+      }
+     ]
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-13",
+     "dz": 0.02,
+     "span": [
+      {
+       "say": "Vịnh Bắc Bộ"
+      },
+      "end"
+     ]
+    }
+   ],
+   "subtitle": {
+    "size": 34
+   },
+   "sfx": [
+    {
+     "id": "SFX-24",
+     "at": {
+      "say": "Cuộc chiến đã lùi xa"
+     }
+    },
+    {
+     "id": "SFX-12",
+     "at": {
+      "say": "Người đã chết"
+     }
+    },
+    {
+     "id": "SFX-05",
+     "at": {
+      "say": "Vịnh Bắc Bộ là một trong"
+     }
+    }
+   ]
   }
  ],
- "comment": "Bản nháp SC-4 và SC-5 (2026-11-15): các mốc là cụm lời của bản Việt; chỉnh span và `from` sau khi có giọng thu và chạy video-frame; clip VA-40 đến VA-42 theo Storyboard-0.3 mục 4; chưa có tiếng động (SFX chưa tạo).",
+ "comment": "Bản nháp cả sáu cảnh (2026-11-15): SC-1, SC-2, SC-3, SC-6 sinh tự động theo nhóm câu (mỗi nhóm khoảng 4 giây một ảnh), SC-4 và SC-5 viết tay có clip FX-17; tiếng động theo Storyboard-0.3 mục 5.5; mọi mốc là cụm lời của bản Việt, chỉnh sau khi có giọng thật.",
  "music_below_db": 28.0
 }
