@@ -13,7 +13,7 @@
 | :--- | :--- |
 | Điều người xem được | Bắt đầu bằng một bí ẩn (ai dưới chiếc lọng vàng), đi dọc cuộn lụa gần mười bốn mét từ tường thành Tế Nam tới núi Thái, biết nó được vẽ thế nào và vì sao ít người thấy, và rời đi với một câu hỏi: điều gì được đưa vào cuộn tranh, điều gì bị bỏ ngoài mép lụa |
 | Insight | Bức tranh ghi một chuyến đi, và theo một học giả, cũng cho thấy vị vua muốn được nhìn nhận thế nào (F-12, F-17) |
-| Chờ | Nguồn độc lập (PB-30); owner đọc to; thiết kế âm thanh: owner tạo SFX mới (SFX-34 đến SFX-47) và quyết nhạc nền (Q-029) |
+| Chờ | Nguồn độc lập (PB-30); owner đọc to; thiết kế âm thanh: owner tạo SFX mới (SFX-34 đến SFX-47) và nghe thử nhạc nền đã chọn (D-117) |
 
 ## 1. Facts
 Dữ kiện truy về [Facts.md](../Facts.md) (F-01 đến F-55; F-36 và F-37 thêm cho bản này). **Những câu chưa có nguồn đã đọc** mang nhãn `chưa nguồn (chữ cái)` ở cột F và nằm đủ trong bảng §11.
@@ -256,7 +256,7 @@ Follow để cùng khám phá hiện vật tiếp theo.
 Chữ tiếng Anh ở cột hình giữ nguyên trong bản dựng tiếng Việt, kèm tên Hán-Việt (bảng 3a); font `Be Vietnam Pro`, từ 40 px; một dòng nguồn ảnh trên mọi hình (`PB-35`); chữ `A scholar writes` đi kèm mọi câu "diễn giải" (F-12, F-14, F-17).
 
 ## 6. Sound
-Xem [Sound-Design.md](../Sound-Design.md): các lớp nền, tiếng chi tiết, điểm nhấn, tín hiệu `SND-01` đến `SND-36`, tiếng động mới `SFX-34` đến `SFX-47` owner tạo bằng ElevenLabs, nhạc nền chưa quyết (Q-029).
+Xem [Sound-Design.md](../Sound-Design.md): các lớp nền, tiếng chi tiết, điểm nhấn, tín hiệu `SND-01` đến `SND-36`, tiếng động mới `SFX-34` đến `SFX-47` owner tạo bằng ElevenLabs, nhạc nền bắt buộc (D-117).
 
 ## 7. Assets
 | ID | Tài nguyên | Nguồn, giấy phép | Trạng thái |

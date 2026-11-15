@@ -2,10 +2,10 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.2 (2026-11-15): viết lại cho bản lời đọc 0.3 (38 cảnh, trục ba câu hỏi), thêm `SFX-47`, thêm cấu trúc nhạc · 0.1 (2026-11-15) |
-| Status | Draft — owner đọc và tạo các tiếng động mới (*"tui không ngại gen nhiều sound… mục tiêu như là 1 bộ phim chứ không phải 1 clip truyền thông tin"*, chat, 2026-11-15); nhạc nền chưa quyết (Q-029) |
+| Version | 0.3 (2026-11-15): nhạc nền và nhạc kết thúc bắt buộc (D-117), bảng nhạc theo cảnh · 0.2 (2026-11-15): viết lại cho bản lời đọc 0.3 (38 cảnh, trục ba câu hỏi), thêm `SFX-47`, thêm cấu trúc nhạc · 0.1 (2026-11-15) |
+| Status | Draft — owner đọc và tạo các tiếng động mới (*"tui không ngại gen nhiều sound… mục tiêu như là 1 bộ phim chứ không phải 1 clip truyền thông tin"*, chat, 2026-11-15); nhạc nền bắt buộc, trợ lý đã chọn bài (D-117), owner nghe thử |
 | Lời đọc | [vi/S2_script_vi.md](vi/S2_script_vi.md) (bản 0.3): `SND-nn` ở cột hình trỏ vào bảng §4 |
-| Quyết định liên quan | D-039 (tiếng động tạo bằng ElevenLabs), D-100 (âm thanh do owner tự tạo), D-103 (nhạc nền của bộ công cụ), D-104 (chưa quyết nhạc nền), D-107; thư viện [`Docs/Resources/Audio/SFX/README.md`](../../../../Resources/Audio/SFX/README.md) (`CH-11`) |
+| Quyết định liên quan | D-117 (nhạc nền bắt buộc), D-039 (tiếng động tạo bằng ElevenLabs), D-100 (âm thanh do owner tự tạo), D-103 (nhạc nền của bộ công cụ), D-104 (chưa quyết nhạc nền), D-107; thư viện [`Docs/Resources/Audio/SFX/README.md`](../../../../Resources/Audio/SFX/README.md) (`CH-11`) |
 
 ## At a glance
 | | |
@@ -15,7 +15,7 @@
 | Cách làm | Ba lớp: **nền** (không khí liên tục, nghe thấy khi tắt), **chi tiết** (tiếng gắn với cái đang nhìn thấy, mỗi chi tiết một lần), **điểm nhấn** (hiếm, đặt ở bản lề). Im lặng là một phần thiết kế: tắt hết ở các chỗ nguồn im, ở câu hỏi, và ở chữ "im lặng" |
 | Giữ | Giọng đọc luôn đi đầu (`CH-11`: tiếng động −15 đến −32 dB dưới giọng, chuẩn hóa theo giọng); tiếng đến trước hình 0,5 đến 1 giây (âm dẫn hình) ở các chuyển cảnh lớn |
 | Không làm | Không âm thanh nào ngụ ý điều nguồn không nói (§3); không lời nói, không hát, không đám đông reo |
-| Chờ | Owner tạo 14 tiếng động mới (§2); chọn nhạc nền (Q-029, §5); nghe thử từng cảnh |
+| Chờ | Owner tạo 14 tiếng động mới (§2); nghe thử nhạc nền đã chọn (§5, D-117) và từng cảnh |
 
 ## 1. Đường cong cảm xúc
 | Chặng (SC) | Cảm giác muốn tạo | Âm thanh chủ đạo |
@@ -57,7 +57,7 @@ Dùng lại sẵn có: `SFX-01` (kéo lùi), `SFX-02` (điểm nhấn câu hỏi
 | Không dùng | Vì sao |
 | :--- | :--- |
 | Cồng chiêng, trống, tụng kinh hay nhạc nghi lễ ở núi Thái (SC-21 đến 24) | Nguồn nói Khang Hy không thực sự làm lễ tế (F-17): âm thanh nghi lễ sẽ nói điều ngược lại |
-| Nhạc cung đình Trung Hoa giả, đàn nhị, sáo giả | Rập khuôn; nhạc nền chưa quyết (Q-029) |
+| Nhạc cung đình Trung Hoa giả, đàn nhị, sáo giả | Rập khuôn; nhạc nền bắt buộc, trợ lý đã chọn bài (D-117), owner nghe thử |
 | Đám đông reo hò, tiếng người nói, lời hô | Không có trong nguồn; cảnh dân chúng chỉ "đứng đợi" (F-42) |
 | Tiếng ngựa phi nước đại, tiếng binh khí | Nguồn và ảnh chỉ cho thấy đoàn đi, không có đánh nhau |
 | Chuông xoay Tây Tạng (`SFX-08`) | Không thuộc bối cảnh |
@@ -104,29 +104,35 @@ Trigger là cụm lời đọc (`at: {"say": …}` trong `scenes.json`, `docs/US
 | SND-35 | 38 | `SFX-05` thẻ hiện vật | khi thẻ hiện | −16 | Kết (`CH-9`) |
 | SND-36 | 38 | `SFX-07` kết hồi tưởng | bốn giây cuối | −16, 4 s | Bắt buộc cuối mọi video AMN-8 |
 
-## 5. Nhạc nền (chờ owner, Q-029)
-Với một bộ phim suy tư, nhạc nền giúp nhiều hơn tiếng động: nó là chỗ cảm xúc dâng lên. Khuyến nghị: **M1**, và dùng nhạc như một nhân vật có lúc vào, lúc nín.
+## 5. Nhạc nền và nhạc kết thúc (bắt buộc, [D-117](../../../../Decisions/D-117_amn8-southern-tour-background-music-required.md))
+Owner (chat, 2026-11-15): *"phần nhạc nền là phải có nhé"*, và có nhạc kết thúc. Nhạc là chỗ cảm xúc dâng lên; dùng như một nhân vật có lúc vào, lúc nín. Nhạc chạy suốt phim, ngoại trừ các chỗ tắt có chủ ý ở bảng dưới (nguồn im, câu hỏi, chữ "im lặng"). Bài lấy từ [thư viện nhạc nền](../../../../Resources/Audio/BGM/README.md) (đã có file, trạng thái "Sẵn sàng"): `BGM-01` nền trầm không giai điệu; `BGM-02` đến `BGM-05` piano và cello, bốn lần thu khác nhau, mỗi bài 26 giây gốc và bản nối vòng 75 giây; không dùng `BGM-06`/`BGM-07` (sáo gỗ, dễ nghe như nhạc phương Đông giả). Trợ lý chọn bài theo mô tả, chưa nghe được: owner nghe thử rồi đổi.
 
-| Lựa chọn | Mô tả | Khuyến nghị |
-| :--- | :--- | :--- |
-| M0 | Không nhạc: chỉ tiếng động như trên | Giữ làm mặc định nếu owner chưa quyết |
-| M1 | Piano và cello kiểu phim tài liệu (`BGM-02` đến `BGM-05`, −28 đến −30 dB), một chủ đề chậm, vào và ra như bảng dưới | **Đề nghị**: trung tính, không rập khuôn phương Đông |
-| M2 | Thêm `BGM-06` hoặc `BGM-07` (tứ tấu dây và sáo gỗ, "ancient temple sunset") ở đoạn đi dọc cuộn | Nghe thử trước; dễ nghe thành nhạc phương Đông giả |
-| M3 | Owner tạo nhạc mới cho video này (D-100) | Làm sau, nếu M1 chưa đủ |
+**Quy tắc mix (BGM README mục 2):** −26 đến −32 dB dưới giọng, không trống, không tiết tấu mạnh, cắt dưới 50 Hz; nhạc hạ thêm 6 dB khi có tiếng động chi tiết đứng riêng (ví dụ cửa kho); giọng đọc đi đầu.
 
-**Cấu trúc nhạc theo cảnh (nếu chọn M1):**
-| Đoạn (SC) | Nhạc | Lý do |
-| :--- | :--- | :--- |
-| 1 đến 16 | Không nhạc | Bí ẩn, quy mô và chuyến đi 1689 đứng bằng tiếng động; nhạc vào sớm làm cạn dữ liệu cảm xúc |
-| 17 đến 22 | Vào ở "mở cuộn tranh": một nốt piano dài, rồi cello; dâng chậm theo cuộc đi dọc cuộn, đỉnh ở "núi Thái" | Cảm giác được dẫn đi |
-| 23 đến 26 | Dừng hẳn | Nguồn nói không tế; câu hỏi thứ hai đứng trong im lặng |
-| 27 đến 29 | Một nốt piano lẻ, thưa, chỉ dưới lụa và mực; dừng ở SC-29 | Thủ công, riêng tư |
-| 30 | Không nhạc; tắt hết ở "trong im lặng" | Chữ "im lặng" phải im thật |
-| 31 đến 33 | Piano trở lại rất nhẹ ở "Hơn nửa thế kỷ sau", dừng ở "Ngày nay" khi tiếng phòng trở về | Thời gian lặp, rồi hiện tại |
-| 34 đến 36 | Dâng từ "Nhìn bề ngoài", đỉnh ở "những câu chuyện đã được lựa chọn", rồi **hạ xuống** còn một nốt dưới "Có lẽ vì thế" | Cảm xúc dâng rồi lắng để nghe câu hỏi |
-| 37, 38 | Không nhạc tới sau "mép lụa" ba giây lặng; thẻ kết `SFX-05`, `SFX-07` | Câu hỏi mở; không kết luận bằng âm nhạc |
+| Đoạn (SC) | Bài và mức | Vào, ra | Lý do |
+| :--- | :--- | :--- | :--- |
+| 1 đến 3 | `BGM-01`, −32 dB | vào cùng gió tường thành, mờ vào 2 s | Bí ẩn: một nền ấm không giai điệu, chưa có nhạc để "nhớ" |
+| 4 đến 8 | `BGM-02`, −30 rồi −27 dB | giao nhau 3 s với `BGM-01` ở "hoàng đế Khang Hy"; đỉnh ở "bằng quyền lực" | Câu trả lời đầu tiên mở ra giai điệu; quy mô dâng |
+| 9 đến 11 | `BGM-01`, −38 dB dưới tiếng phòng | mờ ra ở "Ngày nay"; **cắt hẳn** ở "không để lại dấu vết nào", im 3 s, rồi trở lại −40 dB ở "Chúng ta biết nó ở đâu hôm nay" | Hiện tại, rồi khoảng trống của nguồn |
+| 12 đến 16 | `BGM-03`, −30 dB | vào ở "năm một nghìn sáu trăm tám mươi chín"; hạ còn −38 dB ở "Một học giả từng mô tả", tắt 1 s sau "thông điệp đó" | Hành trình; nhạc bước đều với nét bút trên bản đồ |
+| 17 đến 22 | `BGM-04`, −30 dB, dâng tới −27 dB | vào ở "mở cuộn tranh", đỉnh ở "Đó là núi Thái", hạ ở "Những ngôi chùa" | Được dẫn đi dọc cuộn; không gian mở dần |
+| 23 đến 24 | Không nhạc | tắt ở "không thực sự tiến hành" (SND-25) | Nguồn nói không tế: không âm thanh nghi lễ; câu hỏi thứ hai đứng trong im lặng |
+| 25 đến 26 | `BGM-01`, −36 dB | vào ở "Theo bài viết trên Humanities" | Giọng điều tra: tò mò, không buồn |
+| 27 đến 29 | `BGM-05`, −32 dB, thưa | vào ở "Công việc ấy", dừng ở cuối SC-29 | Thủ công, riêng tư (mài mực, bút trên lụa) |
+| 30 | Không nhạc | tắt ở "trong im lặng", im 3 s | Chữ "im lặng" phải im thật (SND-29) |
+| 31 đến 33 | `BGM-02`, −34 dB | vào rất nhẹ ở "Hơn nửa thế kỷ sau", hạ còn −40 dB ở "Ngày nay" (tiếng phòng trở lại) | Thời gian lặp, rồi hiện tại |
+| 34 đến 36 | `BGM-03`, từ −34 lên −27 dB | vào ở "Nhìn bề ngoài"; **đỉnh ở "những câu chuyện đã được lựa chọn"**; hạ còn −38 dB dưới "Có lẽ vì thế" | Cảm xúc dâng rồi lắng để nghe câu hỏi |
+| 37 | `BGM-03`, −38 dB, hạ dần | mờ ra hết trong câu hỏi cuối; im 3 s sau "mép lụa" | Câu hỏi mở: không kết luận bằng cao trào |
 
-Nhạc theo cảnh khai trong `scenes.json` (`music: {id, below_db, fade}`), tự hạ dưới giọng (VK-64, D-103).
+**Nhạc kết thúc (tiêu chí có sẵn: BGM README mục 2.4, Outro README mục 2.2, `CH-9`, `CH-11`):**
+1. Nhạc nền hạ dần để nhường trọn câu mời follow ("Follow để cùng khám phá hiện vật tiếp theo.") và thẻ bảo tàng hai lớp; không giữ nhạc đầy tới khi thẻ hiện.
+2. Thẻ hiện vật hai lớp giữ 3 đến 4 giây (`CH-9`), cùng `SFX-05` rồi `SFX-07` (một nốt piano mềm và một hài âm cello xa, vang cho tới im; bắt buộc ở cuối mọi video AMN-8, `CH-11`). `SFX-07` chính là âm kết thúc của phim.
+3. Không thêm bài nhạc thứ hai lên thẻ cuối; sau nốt cuối để tắt tự nhiên khoảng 1 giây rồi cắt.
+4. Nhạc kết thúc dài hơn (một đoạn piano và cello giải quyết chậm, 20 đến 30 giây, nốt cuối tắt tự nhiên) chỉ làm nếu owner nghe `SFX-07` thấy chưa đủ cho phim dài: khi đó owner tạo một bài kết (D-100) hoặc nghe thử `BGM-11` (kết mở, đang chờ owner nghe chọn ở AMN-13).
+
+**Dựng:** nhạc theo cảnh trong `scenes.json` (`music: {id, below_db, fade, from, until}`, VK-64, D-103, [USAGE](../../../../../tools/vidkit/docs/USAGE.md)); mỗi cảnh một bài, giao nhau bằng `fade`; tắt giữa cảnh bằng `until` neo vào cụm lời (`{"say": …}`). Bản nối vòng 75 giây dùng cho các đoạn dài hơn 26 giây.
+
+**Phép đo:** video này có nhạc nền (D-117); ghi "có nhạc nền" vào `Results.md` khi so với các video không nhạc.
 
 ## 6. Kiểm
 - Mỗi tiếng ở §4 ứng với một thứ đang thấy trên hình hoặc một chỗ lặng có chủ đích; không tiếng nào đứng độc lập.
