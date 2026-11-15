@@ -35,7 +35,7 @@ Gói ngách chỉ đổi được màu nền, chữ, nhấn, viền, vị trí v
 - [ ] 4. `docs/USAGE.md`, SPEC (yêu cầu `VK` mới, số kế tiếp lúc làm) và SAD cập nhật cùng commit; kiểm tài liệu qua. (O3, PB-48)
 
 ## 4. Approach
-Thêm trường vào `Theme` (dataclass bất biến) có mặc định; mở rộng `JsonNichePackLoader` và mô hình gói; không đụng lớp vẽ (việc của EPIC-013C). Giá trị của AMN-8 và AMN-13 ghi ở EPIC-013G, không ghi ở đây.
+Thêm trường vào `Theme` (dataclass bất biến) có mặc định; mở rộng `JsonNichePackLoader` và mô hình gói; không đụng lớp vẽ (việc của EPIC-013C). Giá trị của AMN-8 ghi ở EPIC-013G và của AMN-13 ở EPIC-013H, không ghi ở đây.
 
 ## 5. Output
 `tools/vidkit/vidkit/core/models/types.py`, `project/impl/json_niche_pack_loader.py`, `project/models/niche_pack.py`, tests ba tầng đầu, `docs/USAGE.md`, `docs/SPEC.md`, `docs/SAD.md`.

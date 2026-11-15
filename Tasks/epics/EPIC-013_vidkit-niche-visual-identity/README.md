@@ -15,7 +15,7 @@
 2. Thêm họ chữ có chân Source Serif 4 cho tiêu đề và chú thích đồ họa; phụ đề giữ họ không chân ([D-111](../../../Docs/Decisions/D-111_amn8-approve-pro003-option-b-serif.md)).
 3. Bản sắc dùng cho cả khung dọc và khung ngang (D-111).
 4. AMN-13: bản sắc "nơi họ đứng: hồ sơ nhiều nguồn", màu gắn loại nguồn ([D-112](../../../Docs/Decisions/D-112_amn13-approve-pro004-identity-many-sources.md)).
-5. Mã viết một lần cho hai ngách; mỗi ngách điền giá trị riêng trong `pack.json` (owner chưa xác nhận câu hỏi 4 của PRO-004, nhưng không chặn).
+5. Mã viết một lần cho hai ngách (A đến F, phiên viết mã); mỗi ngách điền giá trị riêng trong `pack.json` ở task của chính nó (G cho AMN-8, H cho AMN-13), do phiên đang giữ ngách đó làm (owner, 2026-11-15) (owner chưa xác nhận câu hỏi 4 của PRO-004, nhưng không chặn).
 
 ## 2. Goals — measurable
 | Metric | Today (measured 2026-11-15) | When the epic is done |
@@ -34,18 +34,19 @@
 | [EPIC-013D](incomplete/EPIC-013D_source-tag-dateline.md) | Hai hiệu ứng mới: thẻ nguồn gắn màu theo loại nguồn và dòng định vị đầu cảnh (nơi và lúc) | EPIC-013A, EPIC-013B | 🟡 | Planned |
 | [EPIC-013E](incomplete/EPIC-013E_ruler-timeline.md) | FX-15 có kiểu `ruler`: thước có vạch, đoạn đứt, vùng gạch chéo cho khoảng nguồn im, đường kích thước | EPIC-013A, EPIC-013B | 🟡 | Planned |
 | [EPIC-013F](incomplete/EPIC-013F_museum-label-map.md) | Bản đồ do bộ công cụ vẽ có kiểu nhãn bảo tàng: giấy, bờ biển mảnh, khung chia vạch, thang tỉ lệ, tuyến mực đứt nét; luật biên giới theo gói | EPIC-013A, EPIC-013B; bộ công cụ vẽ được bản đồ (EPIC-009W, D-083 phần C) | 🔴 | Planned |
-| [EPIC-013G](incomplete/EPIC-013G_pack-values-and-trial.md) | Gói của hai ngách ghi giá trị bản sắc đã duyệt; video của mỗi ngách dựng thử và owner duyệt trên máy | EPIC-013A đến EPIC-013E (EPIC-013F nếu đã có) | 🟡 | Planned |
+| [EPIC-013G](incomplete/EPIC-013G_pack-values-and-trial.md) | AMN-8: gói ghi giá trị bản sắc đã duyệt; video cuộn Nam tuần dựng thử và owner duyệt trên máy. Phiên của ngách AMN-8 làm | EPIC-013A đến EPIC-013E (EPIC-013F nếu đã có) | 🟡 | Planned |
+| [EPIC-013H](incomplete/EPIC-013H_amn13-pack-values-and-trial.md) | AMN-13: gói ghi giá trị bản sắc đã duyệt; cảnh mẫu dựng thử và owner duyệt. Phiên của ngách AMN-13 làm | EPIC-013A đến EPIC-013E (EPIC-013F nếu đã có) | 🟡 | Planned |
 
 ## 4. Phase exit criteria
 | Phase | Required outcome | Evidence required to close |
 | :--- | :--- | :--- |
-| Implement | Mọi task A đến E (và F nếu bản đồ đã vào bộ công cụ) xong; gói AMN-8 và AMN-13 ghi giá trị; video thử mỗi ngách dựng ra đúng hình mẫu | Kiểm tài liệu qua (có chạy bốn tầng test); lượt đọc riêng của phiên khác cho mỗi nhóm không quá ba task (D-070); owner duyệt khung đối chiếu |
+| Implement | Mọi task A đến E (và F nếu bản đồ đã vào bộ công cụ) xong; G (AMN-8) và H (AMN-13) ghi giá trị; video thử mỗi ngách dựng ra đúng hình mẫu | Kiểm tài liệu qua (có chạy bốn tầng test); lượt đọc riêng của phiên khác cho mỗi nhóm không quá ba task (D-070); owner duyệt khung đối chiếu |
 
 ## 5. Out of scope
 Ngách AMN-11 và AMN-12 (chưa có gói riêng); dựng lại video 01 đến 07; đổi ảnh đại diện hay ảnh bìa (hồ sơ kênh); nội dung kịch bản. Việc còn lại của hồ sơ kênh AMN-13 (quân hiệu tưởng tượng `WTS` ở ảnh đại diện B và dấu mờ) ở [D-112](../../../Docs/Decisions/D-112_amn13-approve-pro004-identity-many-sources.md) mục 3.
 
 ## Hand-off cho phiên viết mã
-Bắt đầu từ [EPIC-013A](incomplete/EPIC-013A_theme-properties.md) và làm theo thứ tự A, B, rồi C, D, E song song được, F chỉ khi có bản đồ trong bộ công cụ, G cuối. Mỗi task: đọc các tài liệu nêu ở mục 1.1 của task, viết thiết kế ngắn, làm, cập nhật `docs/` cùng commit, chạy `python3 .github/scripts/check_docs.py`. Đẩy thẳng `main`. Một lượt đọc riêng của phiên khác sau mỗi nhóm không quá ba task. Hình mẫu nằm ở `Tasks/proposal/PRO-003_assets/` và `PRO-004_assets/`; script tạm `museum_plates.py` (thư mục script dựng video) cho thấy kiểu vẽ mong muốn.
+Bắt đầu từ [EPIC-013A](incomplete/EPIC-013A_theme-properties.md) và làm theo thứ tự A, B, rồi C, D, E song song được, F chỉ khi có bản đồ trong bộ công cụ. Dừng ở F: G và H là của phiên từng ngách, không làm giúp. Mỗi task: đọc các tài liệu nêu ở mục 1.1 của task, viết thiết kế ngắn, làm, cập nhật `docs/` cùng commit, chạy `python3 .github/scripts/check_docs.py`. Đẩy thẳng `main`. Một lượt đọc riêng của phiên khác sau mỗi nhóm không quá ba task. Hình mẫu nằm ở `Tasks/proposal/PRO-003_assets/` và `PRO-004_assets/`; script tạm `museum_plates.py` (thư mục script dựng video) cho thấy kiểu vẽ mong muốn.
 
 ## Notes (newest first)
 - **2026-11-15** — Epic lập theo lời owner; chưa có mã; phiên khác viết.

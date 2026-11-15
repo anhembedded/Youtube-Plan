@@ -26,8 +26,9 @@ gantt
     EPIC-013D Source tag dateline  :d, after b, 3d
     EPIC-013E Ruler timeline       :e, after b, 2d
     EPIC-013F Museum label map     :crit, f, after c, 3d
-    EPIC-013G Pack values and trial :g, after f, 2d
-    Owner approves trial           :milestone, m1, after g, 0d
+    EPIC-013G AMN-8 pack values     :g, after f, 2d
+    EPIC-013H AMN-13 pack values    :h, after f, 2d
+    Owner approves trials          :milestone, m1, after g, 0d
 ```
 
 ---
@@ -42,7 +43,8 @@ gantt
 | [EPIC-013D](incomplete/EPIC-013D_source-tag-dateline.md) | Thẻ nguồn và dòng định vị (hai hiệu ứng mới) | `main` | 🟡 | 🔵 Planned | None |
 | [EPIC-013E](incomplete/EPIC-013E_ruler-timeline.md) | Thang thời gian kiểu thước (FX-15) | `main` | 🟡 | 🔵 Planned | None |
 | [EPIC-013F](incomplete/EPIC-013F_museum-label-map.md) | Kiểu bản đồ nhãn bảo tàng (FX-08) | `main` | 🔴 | 🔵 Planned | None |
-| [EPIC-013G](incomplete/EPIC-013G_pack-values-and-trial.md) | Ghi giá trị vào gói AMN-8 và AMN-13, dựng thử, owner duyệt | `main` | 🟡 | 🔵 Planned | None |
+| [EPIC-013G](incomplete/EPIC-013G_pack-values-and-trial.md) | AMN-8: ghi giá trị vào gói, dựng thử, owner duyệt (phiên ngách AMN-8) | `main` | 🟡 | 🔵 Planned | None |
+| [EPIC-013H](incomplete/EPIC-013H_amn13-pack-values-and-trial.md) | AMN-13: ghi giá trị vào gói, dựng thử, owner duyệt (phiên ngách AMN-13) | `main` | 🟡 | 🔵 Planned | None |
 
 ---
 
@@ -50,7 +52,8 @@ gantt
 
 | Date | Item | Event and outcome |
 | :--- | :--- | :--- |
-| 2026-11-15 | Scaffold | Epic lập, bảy task chia; chờ phiên khác viết mã. |
+| 2026-11-15 | G, H | Owner: A đến E do một phiên viết mã, sau đó mỗi ngách tự làm phần giá trị của mình; G tách thành G (AMN-8) và H (AMN-13). |
+| 2026-11-15 | Scaffold | Epic lập, tám task chia (G, H tách theo ngách); chờ phiên khác viết mã. |
 
 ---
 
