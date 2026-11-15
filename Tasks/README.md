@@ -10,6 +10,7 @@ Quy định tổ chức công việc (cấu trúc thư mục, quy tắc đặt I
 | :--- | :--- | :--- | :--- |
 | [PRO-001](proposal/PRO-001.md) | Thống nhất quy trình quản lý dự án cho repository này | ✅ Accepted | 2026-10-29 |
 | [PRO-002](proposal/PRO-002.md) | Một hệ vận hành dự án cho mô hình trợ lý thực thi, owner định hướng và giám sát | ✅ Accepted | 2026-11-04 |
+| [PRO-003](proposal/PRO-003.md) | Bản sắc hình ảnh riêng của kênh Objects of Asia trong bộ công cụ dựng video | 🟡 Proposed | 2026-11-15 |
 
 ## Epics
 
