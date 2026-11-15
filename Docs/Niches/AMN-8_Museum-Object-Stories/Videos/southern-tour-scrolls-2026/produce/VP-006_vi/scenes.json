@@ -376,9 +376,9 @@
    "source": "Ảnh: The Metropolitan Museum of Art · 1979.5a–d",
    "layers": [
     {
-     "fx": "FX-01",
+     "fx": "FX-02",
      "picture": "VA-04",
-     "dz": 0.03
+     "camera": "main"
     },
     {
      "fx": "FX-10",
@@ -388,11 +388,11 @@
        "style": "title"
       },
       {
-       "text": "Mực và màu trên lụa · Vương Huy · khoảng 1698 · 1979.5a–d",
+       "text": "Mực và màu trên lụa · Vương Huy · khoảng 1698 · cao 67,9 cm",
        "style": "body"
       },
       {
-       "text": "The Metropolitan Museum of Art",
+       "text": "The Metropolitan Museum of Art · 1979.5a–d",
        "style": "body"
       },
       {
@@ -404,6 +404,10 @@
        "style": "body"
       },
       {
+       "text": "Thà để ngỏ một câu hỏi còn hơn đưa ra câu trả lời mà bằng chứng không bảo vệ được.",
+       "style": "body"
+      },
+      {
        "text": "Follow Objects of Asia",
        "style": "accent"
       }
@@ -412,7 +416,8 @@
       1.0,
       "end"
      ],
-     "y": 0.5
+     "y": 0.62,
+     "size": 30
     }
    ],
    "sfx": [
@@ -424,7 +429,26 @@
      "id": "SFX-07",
      "at": 1.7
     }
-   ]
+   ],
+   "cameras": {
+    "main": {
+     "picture": "VA-04",
+     "keys": [
+      {
+       "t": 0,
+       "x": 2000,
+       "y": 1500,
+       "w": 1688
+      },
+      {
+       "t": "end",
+       "x": 2000,
+       "y": 1500,
+       "w": 1600
+      }
+     ]
+    }
+   }
   }
  ],
  "voice_mean_db": -18.9
