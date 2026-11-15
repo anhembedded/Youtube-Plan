@@ -8,6 +8,7 @@ from .contracts.footage import FootageClip, FootageSource
 from .contracts.frame_blender import FrameBlender
 from .contracts.image_sampler import ImageSampler
 from .contracts.interpolator import Interpolator
+from .contracts.map import MapSource
 from .contracts.registry import Registry
 from .contracts.sound_mixer import SoundMixer
 from .contracts.reporter import Reporter
@@ -37,4 +38,4 @@ from .models.text import TextShadow, TextStyle
 from .models.types import Colour, Composition, Frame, MediaFacts, Picture, Theme, set_picture_reducer
 
 __all__ = ["Affine", "CvFrameBlender", "CvLanczosSampler", "Effect", "FONT_ROLES", "PaddedLanczosSampler", "Camera", "CameraFactory", "CropPath", "CropPlanner", "FixedPointCropPath", "FocusCropPlanner", "ImageCamera", "ImageSampler", "PlannedCameraFactory", "DictRegistry", "Easing", "FootageClip", "FootageSource", "FrameBlender", "Interpolator", "LinearEasing", "LinearInterpolator", "PillowFrameBlender", "Registry", "RoleFontSource", "Loudness", "SoundCue", "SoundMixer", "SmoothStep", "SpringEasing", "CameraBox", "CameraKey", "Canvas", "Crop", "CropKey", "Rect", "Span", "TextShadow", "TextStyle", "Colour", "Composition", "Ctx", "FontSource", "Frame", "MediaFacts", "Picture", "PillowCanvas",
-           "PillowTextRenderer", "Reporter", "TextRenderer", "Theme", "Transform", "VidkitError", "set_picture_reducer"]
+           "PillowTextRenderer", "Reporter", "TextRenderer", "Theme", "Transform", "VidkitError", "set_picture_reducer", "MapSource"]

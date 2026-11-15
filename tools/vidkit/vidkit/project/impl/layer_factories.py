@@ -4,7 +4,7 @@ from __future__ import annotations
 import dataclasses
 
 from vidkit.core import DictRegistry, Registry, Theme, VidkitError
-from vidkit.fx import (CARD_STYLES, CardLine, CardPainter, Dateline, DetailGrid, FootageLayer, GridCell, Timeline, ImageLayer, InfoCard, LabelCardPainter, Loupe, MapJourney, MicroPush, PanTiltReveal, PanelCardPainter, QuestionCard, RidgeSnapper, RulerTimeline, ScaleBracket, SourceTag, SplitCompare, Spotlight, Track, TrackAnimation, TwoLayerCard)
+from vidkit.fx import (CARD_STYLES, CardLine, CardPainter, Dateline, DetailGrid, FootageLayer, GridCell, Timeline, ImageLayer, InfoCard, LabelCardPainter, Loupe, MapJourney, MapPlate, MicroPush, PanTiltReveal, PanelCardPainter, QuestionCard, RidgeSnapper, RulerTimeline, ScaleBracket, SourceTag, SplitCompare, Spotlight, Track, TrackAnimation, TwoLayerCard)
 from vidkit.scene import Layer
 
 from ..contracts.video_builder import LayerFactory
@@ -70,15 +70,18 @@ class PushFactory(LayerFactory):
 
 
 class PanFactory(LayerFactory):
-    """FX-02: `{"fx": "FX-02", "camera": "main"}`: the picture seen through the scene's camera `main` (cameras are listed at the scene level).
+    """FX-02: `{"fx": "FX-02", "camera": "main", "backdrop": [18, 22, 26]}`: the picture seen through the scene's camera `main` (cameras are listed at the scene level); `backdrop` is the colour
+    around the picture where the camera looks past its edge (the picture's own corner colour when left out).
 
     >>> PanFactory().make.__name__
     'make'
     """
 
     def make(self, spec: dict, scope: SceneScope) -> Layer:
-        camera = scope.cameras[need(spec, "camera", scope)]
-        return PanTiltReveal(scope.pictures[need(spec, "picture", scope)], camera, scope.sampler, scope.source, span_of(spec, scope))
+        camera, picture = scope.cameras[need(spec, "camera", scope)], scope.pictures[need(spec, "picture", scope)]
+        if "backdrop" in spec:
+            picture = dataclasses.replace(picture, backdrop=tuple(int(v) for v in spec["backdrop"]))
+        return PanTiltReveal(picture, camera, scope.sampler, scope.source, span_of(spec, scope))
 
 
 class SpotlightFactory(LayerFactory):
@@ -155,15 +158,34 @@ class CardFactory(LayerFactory):
 
 
 class JourneyFactory(LayerFactory):
-    """FX-08: `{"fx": "FX-08", "camera": "main", "points": [[x, y], ...], "draw_seconds": 2.0}`.
+    """FX-08: `{"fx": "FX-08", "camera": "main", "points": [[x, y], ...], "draw_seconds": 2.0}` or museum map plate.
 
     >>> JourneyFactory().make.__name__
     'make'
     """
 
     def make(self, spec: dict, scope: SceneScope) -> Layer:
+        if spec.get("style") == "plate" or "window" in spec or "plate" in spec:
+            return self._make_plate(spec, scope)
         points = [(float(x), float(y)) for x, y in need(spec, "points", scope)]
         return MapJourney(scope.cameras[need(spec, "camera", scope)], points, span_of(spec, scope), draw_seconds=float(spec.get("draw_seconds", 2.0)))
+
+    @staticmethod
+    def _make_plate(spec: dict, scope: SceneScope) -> Layer:
+        window = tuple(float(v) for v in need(spec, "window", scope))
+        places = spec.get("places", ())
+        route = spec.get("route", spec.get("points", ()))
+        rivers = spec.get("rivers", ())
+        border_policy = str(spec.get("border_policy", "none"))
+        fig = str(spec.get("fig", "FIG. 1"))
+        title = str(spec.get("title", ""))
+        subtitle = str(spec.get("subtitle", ""))
+        footer = str(spec.get("footer", ""))
+        source = str(spec.get("source", "Natural Earth"))
+        map_box = tuple(float(v) for v in spec["map_box"]) if "map_box" in spec else None
+        return MapPlate(span_of(spec, scope), window, places=places, route=route,
+                        rivers=rivers, border_policy=border_policy, fig=fig, title=title,
+                        subtitle=subtitle, footer=footer, source=source, map_box=map_box)
 
 
 class GridFactory(LayerFactory):

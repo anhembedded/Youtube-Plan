@@ -14,6 +14,7 @@ from .impl.image_layer import ImageLayer
 from .impl.label_card_painter import LabelCardPainter
 from .impl.loupe import Loupe
 from .impl.map_journey import MapJourney
+from .impl.map_plate import MapPlate
 from .impl.micro_push import MicroPush
 from .impl.panel_card_painter import PanelCardPainter
 from .impl.pan_tilt_reveal import PanTiltReveal
@@ -30,5 +31,5 @@ from .impl.timeline import Timeline
 from .impl.track_animation import TrackAnimation
 from .impl.transitions import SoftOpen, Wipe
 
-__all__ = ["CARD_STYLES", "CardLine", "CardPainter", "Dateline", "DetailGrid", "FootageLayer", "GridCell", "ImageLayer", "InfoCard", "LabelCardPainter", "Loupe", "MapJourney", "MicroPush", "Motion", "Overlay", "PanTiltReveal", "PanelCardPainter", "QuestionCard", "RidgeSnapper", "RulerTimeline", "ScaleBracket", "SoftOpen",
+__all__ = ["CARD_STYLES", "CardLine", "CardPainter", "Dateline", "DetailGrid", "FootageLayer", "GridCell", "ImageLayer", "InfoCard", "LabelCardPainter", "Loupe", "MapJourney", "MapPlate", "MicroPush", "Motion", "Overlay", "PanTiltReveal", "PanelCardPainter", "QuestionCard", "RidgeSnapper", "RulerTimeline", "ScaleBracket", "SoftOpen",
            "SOURCE_CATEGORIES", "SourceLineLayer", "SourceTag", "SplitCompare", "SubtitleLayer", "Spotlight", "TextLayer", "TRACK_KINDS", "Timeline", "Track", "TrackAnimation", "TrackSnapper", "TwoLayerCard", "Wipe"]

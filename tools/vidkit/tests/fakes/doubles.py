@@ -5,7 +5,7 @@ from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont
 
-from vidkit.core import Canvas, Composition, Ctx, FontSource, FootageClip, FootageSource, MediaFacts, Picture, Reporter, RoleFontSource, Theme
+from vidkit.core import Canvas, Composition, Ctx, FontSource, FootageClip, FootageSource, MapSource, MediaFacts, Picture, Reporter, RoleFontSource, Theme
 from vidkit.core import PillowTextRenderer
 from vidkit.niche import ImageSource
 from vidkit.project import Clock
@@ -227,3 +227,42 @@ class FakeFootageSource(FootageSource):
         self.calls.append((Path(path), start, seconds, fps))
         n = max(1, round(max(0.0, min(seconds, self.length - start)) * fps))
         return flat_footage([(min(255, 10 + i * 4), 20, 30) for i in range(n)], fps=fps)
+
+
+class FakeMapSource(MapSource):
+    """In-memory map data source for testing without network (VK-72)."""
+
+    def __init__(self, data: dict[str, list[dict]] | None = None) -> None:
+        if data is None:
+            self._data = {
+                "ne_50m_land.geojson": [{
+                    "type": "Feature",
+                    "geometry": {
+                        "type": "Polygon",
+                        "coordinates": [[[105.0, 25.0], [125.0, 25.0], [125.0, 40.0], [105.0, 40.0], [105.0, 25.0]]]
+                    },
+                    "properties": {"name": "Test Land"}
+                }],
+                "ne_50m_rivers_lake_centerlines.geojson": [{
+                    "type": "Feature",
+                    "geometry": {
+                        "type": "LineString",
+                        "coordinates": [[110.0, 30.0], [115.0, 32.0], [120.0, 31.0]]
+                    },
+                    "properties": {"name": "Yangtze"}
+                }],
+                "ne_50m_admin_0_boundary_lines_land.geojson": [{
+                    "type": "Feature",
+                    "geometry": {
+                        "type": "LineString",
+                        "coordinates": [[106.0, 26.0], [108.0, 28.0]]
+                    },
+                    "properties": {"name": "Test Border"}
+                }]
+            }
+        else:
+            self._data = dict(data)
+
+    def features(self, dataset: str) -> list[dict]:
+        return self._data.get(dataset, [])
+

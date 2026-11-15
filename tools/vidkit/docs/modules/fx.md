@@ -48,6 +48,8 @@ classDiagram
   Overlay <|-- SourceTag
   Overlay <|-- Dateline
   Layer <|-- RulerTimeline
+  Layer <|-- MapPlate
+  MapPlate --> MapSource
   CardPainter <|-- PanelCardPainter
   CardPainter <|-- LabelCardPainter
   InfoCard --> CardPainter
@@ -90,6 +92,7 @@ flowchart LR
 | `Track(points, start, until, kind="trail", colour=None, width=5.0, head=8.0, linger=2.0, tail=0.35)` (VK-66, kiểu giá trị) | — | một đường đi: điểm ảnh, thời gian, loại, màu (`None` là màu nhấn của gói), độ dày, bán kính chấm đầu, thời gian mờ, phần đuôi của đoạn sáng | kiểm ngay khi tạo |
 | `InfoCard`, `QuestionCard`, `TwoLayerCard(lines, span, y, edge, painter)` FX-07, 09, 10 | `draw` | thẻ có chữ ngắt dòng ở phân số chiều cao `y`; vẽ qua `CardPainter` (`PanelCardPainter` thẻ bo tròn trong suốt hoặc `LabelCardPainter` nhãn bảo tàng theo `theme.card_style`, VK-69); `QuestionCard` có vòng đập nhịp khi dùng panel | — |
 | `MapJourney(camera, points, span, draw_seconds, edge, curve=True)` FX-08 | `draw` | tuyến sáng qua các điểm (đường cong Catmull-Rom đi qua đúng từng điểm), vẽ dần trong `draw_seconds`, chấm dừng ở từng điểm khi tuyến tới | `ValueError` khi dưới hai điểm |
+| `MapPlate(span, window, map_source, places, route, rivers, border_policy, fig, title, subtitle, footer, source, map_box, edge, graticule, scale_bar)` FX-08 (VK-72) | `draw`, `amount`, `bounds` | tấm bản đồ nhãn bảo tàng: đường bờ biển Natural Earth, vạch chia graticule, thanh tỉ lệ, tuyến đường đứt đoạn và địa danh có nhãn; `border_policy`: `none` hoặc `dashed`; kiểm tra D-022 nghiêm ngặt từ chối Hoàng Sa/Trường Sa; tự chọn qua `JourneyFactory` khi có `style: "plate"` hoặc `window` | `VidkitError` khi `window` sai, chạm vùng D-022, hoặc `border_policy` lạ |
 | `SoftOpen(blender, floor)` FX-12, `Wipe(softness)` FX-13 | `blend(a, b, u)` | `u = 0` đúng `a`, `u = 1` đúng `b`; mở mềm xuống mức sàn rồi lên khung sau (không bao giờ đen hơn sàn); quét từ trái sang phải với mép mềm | `ValueError` khi khác cỡ hay `softness` ngoài 0..1 |
 
 **Giá trị mặc định:** các số mặc định của hiệu ứng (độ tối, bo góc, cỡ chữ thẻ, vị trí, nhịp vòng đập, mức sàn của mở mềm) là giá trị **chọn bằng mắt trên clip mẫu và được owner duyệt ngày 2026-11-12, chưa đo**; mọi cái đều là tham số hay nằm trong `Theme`, và giá trị riêng của một ngách đặt ở gói ngách (D-077). Các hằng số hình học nhỏ trong hàm vẽ (độ dài đầu mút thước, khoảng cách nhãn, lề thẻ) tính theo khung tham chiếu và chưa là tham số (ghi ở mục 10).

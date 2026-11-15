@@ -25,7 +25,7 @@ gantt
     EPIC-013C Label card painter   :done, c, after b, 1d
     EPIC-013D Source tag dateline  :done, d, after b, 1d
     EPIC-013E Ruler timeline       :done, e, after b, 1d
-    EPIC-013F Museum label map     :crit, f, after c, 3d
+    EPIC-013F Museum label map     :done, f, after c, 3d
     EPIC-013G AMN-8 pack values     :g, after f, 2d
     EPIC-013H AMN-13 pack values    :h, after f, 2d
     Owner approves trials          :milestone, m1, after g, 0d
@@ -42,7 +42,7 @@ gantt
 | [EPIC-013C](completed/EPIC-013C_label-card-painter.md) | Lớp vẽ thẻ nhãn phẳng cho FX-07, FX-09, FX-10 | `main` | 🔴 | 🟢 Done | None |
 | [EPIC-013D](completed/EPIC-013D_source-tag-dateline.md) | Thẻ nguồn và dòng định vị (hai hiệu ứng mới) | `main` | 🟡 | 🟢 Done | None |
 | [EPIC-013E](completed/EPIC-013E_ruler-timeline.md) | Thang thời gian kiểu thước (FX-15) | `main` | 🟡 | 🟢 Done | None |
-| [EPIC-013F](incomplete/EPIC-013F_museum-label-map.md) | Kiểu bản đồ nhãn bảo tàng (FX-08) | `main` | 🔴 | 🔵 Planned | None |
+| [EPIC-013F](completed/EPIC-013F_museum-label-map.md) | Kiểu bản đồ nhãn bảo tàng (FX-08) | `main` | 🔴 | 🟢 Done | None |
 | [EPIC-013G](incomplete/EPIC-013G_pack-values-and-trial.md) | AMN-8: ghi giá trị vào gói, dựng thử, owner duyệt (phiên ngách AMN-8) | `main` | 🟡 | 🔵 Planned | None |
 | [EPIC-013H](incomplete/EPIC-013H_amn13-pack-values-and-trial.md) | AMN-13: ghi giá trị vào gói, dựng thử, owner duyệt (phiên ngách AMN-13) | `main` | 🟡 | 🔵 Planned | None |
 
