@@ -31,7 +31,6 @@
   "VA-32": "VA-32_VOV-torpedo-boats-Maddox.jpg",
   "VA-33": "VA-33_VOV-torpedo-boat.jpg",
   "VA-34": "VA-34_QDND-Bot-portrait.png",
-  "VA-34b": "VA-34b_QDND-Bot-portrait-cropped.jpg",
   "VA-50": "VA-50_hon-ne-island.jpg",
   "VA-51": "VA-51_sam-son-beach-co-giai.jpg",
   "VA-52": "VA-52_sam-son-sea-2016.jpg",
@@ -39,7 +38,8 @@
   "VA-58": "VA-58_ha-long-bay-panorama.jpg",
   "VA-60": "VA-60_map-asia.jpg",
   "VA-61": "VA-61_map-vietnam.jpg",
-  "VA-62": "VA-62_map-gulf.jpg"
+  "VA-62": "VA-62_map-gulf.jpg",
+  "VA-35": "VA-35_DDK-Bot-pointing-at-boat-333.jpg"
  },
  "clips": {
   "VA-40": "../clips/VA-40_McNamara-press-conference-room.mp4",
@@ -265,7 +265,7 @@
     },
     {
      "fx": "FX-01",
-     "picture": "VA-34b",
+     "picture": "VA-35",
      "span": [
       {
        "say": "Trên tàu 333, người chỉ huy"
@@ -274,7 +274,7 @@
        "say": "Xa hơn về phía nam"
       }
      ],
-     "source": "Báo Quân đội nhân dân (đã cắt)",
+     "source": "Báo Đại Đoàn Kết",
      "backdrop": [
       18,
       22,
@@ -666,7 +666,7 @@
     },
     {
      "fx": "FX-01",
-     "picture": "VA-34b",
+     "picture": "VA-35",
      "span": [
       {
        "say": "Theo lời ông Bột, trên tàu 333"
@@ -675,7 +675,7 @@
        "say": "Tàu 333 tăng hết tốc lực"
       }
      ],
-     "source": "Báo Quân đội nhân dân (đã cắt)",
+     "source": "Báo Đại Đoàn Kết",
      "backdrop": [
       18,
       22,

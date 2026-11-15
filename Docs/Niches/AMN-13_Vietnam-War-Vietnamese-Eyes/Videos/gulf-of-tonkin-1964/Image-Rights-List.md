@@ -88,7 +88,7 @@ Mỗi mục owner nói một trong: **duyệt** (kèm dòng điều kiện đọ
 ## Bổ sung 2026-11-15 (owner: bản đồ có biên giới, thêm ảnh, đổi ảnh ông Bột)
 | ID | Tệp | Nội dung | Nguồn và giấy phép |
 | :--- | :--- | :--- | :--- |
-| VA-34b | `VA-34b_QDND-Bot-portrait-cropped.jpg` | Ảnh VA-34 đã cắt bỏ phần đĩa có chữ ký và ảnh Bác Hồ (owner thấy rủi ro); ảnh gốc VA-34 không còn dùng trong video | Báo Quân đội nhân dân; có bản quyền, D-097; giữ logo nguồn |
+| VA-35 | `VA-35_DDK-Bot-pointing-at-boat-333.jpg` | Đại tá Nguyễn Xuân Bột chỉ vào bức ảnh tàu 333 treo tường; thay VA-34 (owner thấy rủi ro vì đĩa có chữ ký và ảnh Bác Hồ; VA-34 không còn dùng trong video) | Báo Đại Đoàn Kết, bài "Người về từ biển cả" ([SRC-412](../../Sources.md)); có bản quyền, chưa xin phép, owner chấp nhận rủi ro ảnh Việt (D-097) |
 | VA-50 | `VA-50_hon-ne-island.jpg` | Đảo Hòn Nẹ (ảnh hiện đại) | Wikimedia Commons, Gió Đông, phạm vi công cộng ([SRC-411](../../Sources.md)) |
 | VA-51 | `VA-51_sam-son-beach-co-giai.jpg` | Biển Sầm Sơn từ hòn Cổ Giải (hiện đại) | Bách Trần, CC0 |
 | VA-52 | `VA-52_sam-son-sea-2016.jpg` | Biển Sầm Sơn lúc hoàng hôn (hiện đại) | Chồn, phạm vi công cộng |
