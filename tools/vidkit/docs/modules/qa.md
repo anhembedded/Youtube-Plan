@@ -118,7 +118,7 @@ Kiểm đột biến: sau rà soát độc lập, 38 đột biến được th�
 ```mermaid
 classDiagram
   class MediaMeter { <<abstract>> levels black freeze silence luma }
-  class FrameGrabber { <<abstract>> grab(path, second, width) }
+  class FrameGrabber { <<abstract>> grab(path, second, width) / grab_many(path, seconds, width) }
   class VideoChecks { <<abstract>> rows(path, seconds, fps, cues) }
   class SheetMaker { <<abstract>> make(path, times, out) }
   VideoChecks <|-- MeterVideoChecks
@@ -133,7 +133,7 @@ classDiagram
 | :--- | :--- | :--- |
 | `ReviewProfile` | mọi ngưỡng của rubric (−14 LUFS ± 1, đỉnh −1,0 dBTP, nghỉ 0,8 giây, đen 0,1 giây, đứng yên 1,5 giây, nhịp cắt, 20 ký tự mỗi giây, 42 ký tự, 2 dòng, cue 0,8 giây); mỗi ngưỡng ghi hàng rubric của nó; là giá trị của kênh nên gói ngách đưa bản riêng (D-076) | `ValueError` khi dung sai âm hay thời gian không dương |
 | `MeterVideoChecks(meter, profile)` | `rows(path, seconds, fps, cues)`: `AU-1` đến `AU-5`, `VI-1` đến `VI-3`, `MO-0`, `MO-8` đến `MO-10`, và `TX-1` đến `TX-4` khi có cue; mỗi hàng `PASS`, `FLAG`, `REVIEW` hay `INFO`; các khung được đọc một lần cho cả hàng chớp sáng lẫn hàng chuyển động; đo không được thì `FLAG`, không bao giờ `PASS` | `MediaError` từ máy đo |
-| `GridSheetMaker(grabber, tile=270, columns=4, per_sheet=12)` | một khung mỗi giây, ô 270 điểm ảnh, nhãn giây màu vàng trên nền xám đậm, trang `sheet_01.png`...; video 73 giây ra 7 trang (VK-27) | `ValueError` khi cỡ dưới 1 |
+| `GridSheetMaker(grabber, tile=270, columns=4, per_sheet=12)` | một khung mỗi giây (lấy cả trang qua `grab_many`, EPIC-014B), ô 270 điểm ảnh, nhãn giây màu vàng trên nền xám đậm, trang `sheet_01.png`...; video 73 giây ra 7 trang (VK-27) | `ValueError` khi cỡ dưới 1 |
 | `FfmpegMeter`, `FfmpegFrameGrabber` (trong `media`) | cài hai cổng bằng ffmpeg | `MediaError` nêu tệp |
 | Lệnh `video-review` (trong `project`) | in bảng Markdown và đường dẫn các trang; thoát 1 khi có hàng `FLAG`, hàng `REVIEW` cần người xem | |
 

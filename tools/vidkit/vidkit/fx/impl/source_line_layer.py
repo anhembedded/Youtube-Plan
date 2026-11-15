@@ -1,8 +1,12 @@
 """The on-screen source line every picture needs (CH-9 item 7, VK-16)."""
 from __future__ import annotations
 
+from collections import OrderedDict
+
 from vidkit.core import Canvas, Ctx, Rect, TextStyle
 from vidkit.scene import Layer
+
+from .ink_cache import cached_layer
 
 __all__ = ["SourceLineLayer"]
 
@@ -17,6 +21,7 @@ class SourceLineLayer(Layer):
     source = ""
 
     def __init__(self, text: str, span: tuple[float, float], base_size: int = 30) -> None:
+        self._cache: OrderedDict = OrderedDict()
         self._text, self._span, self._base = text, span, base_size
 
     @property
@@ -28,6 +33,10 @@ class SourceLineLayer(Layer):
         return self._span
 
     def _ink(self, size: tuple[int, int], ctx: Ctx):
+        """The layer is drawn once per frame size and context, then reused (EPIC-014A)."""
+        return cached_layer(self._cache, size, (ctx.theme, ctx.fonts, ctx.text), lambda: self._draw(size, ctx), 2)
+
+    def _draw(self, size: tuple[int, int], ctx: Ctx):
         w, h = size
         k = w / ctx.theme.reference_width
         room = (ctx.theme.safe_right - ctx.theme.safe_left) * k

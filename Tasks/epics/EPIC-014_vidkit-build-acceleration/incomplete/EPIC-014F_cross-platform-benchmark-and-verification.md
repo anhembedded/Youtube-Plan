@@ -6,7 +6,7 @@
 **Size:** M — đo tốc độ, cập nhật tài liệu `USAGE.md`, `SPEC.md`, `SAD.md` và thực hiện lượt rà soát độc lập cho toàn epic (D-070)
 **Epic:** [EPIC-014](../README.md)
 **Gate:** Implement
-**Depends on:** [EPIC-014B](EPIC-014B_single-pass-qa-meter-and-sheet-grabber.md), [EPIC-014D](EPIC-014D_hardware-encoder-with-cpu-fallback.md), [EPIC-014E](EPIC-014E_accelerated-sampler-and-canvas-adapters.md)
+**Depends on:** [EPIC-014B](../completed/EPIC-014B_single-pass-qa-meter-and-sheet-grabber.md), [EPIC-014D](EPIC-014D_hardware-encoder-with-cpu-fallback.md), [EPIC-014E](EPIC-014E_accelerated-sampler-and-canvas-adapters.md)
 
 ---
 

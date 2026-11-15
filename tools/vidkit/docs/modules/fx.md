@@ -96,7 +96,8 @@ Nhập `core` (`Effect`, `Camera`, `ImageSampler`, `Picture`, `Canvas`, `Ctx`, `
 1. **Camera dùng chung (VK-06).** Mọi hiệu ứng bám ảnh nhận cùng một `Camera`: hộp trong tọa độ ảnh được đổi sang khung bằng `transform_at(t)`, nên vòng sáng, thước, vòng nhỏ của kính lúp và tuyến luôn đứng đúng chỗ khi máy quay di chuyển.
 2. **Kính lúp (FX-05).** Vùng phóng là một hình tròn (không phải hộp chữ nhật) vì vòng tròn lớn cắt hình vuông lấy mẫu; nên vòng nhỏ ở khung chính phải là **cùng hình tròn đó** (tâm, bán kính tính bằng `transform_at`), nếu không hình trong hai vòng sẽ khác nhau (lỗi owner tìm ra 2026-11-12, test `test_loupe_ring_marks_exactly_what_the_big_circle_shows` so điểm ảnh).
 3. **Chuyển cảnh.** Hai chuyển cảnh nhận `FrameBlender` hay tự vẽ mặt nạ, và đều đúng hai đầu (`u = 0`, `u = 1`).
-4. **Chuyển động và lint.** Hiệu ứng chỉ khai `moving` khi hình của chính nó đổi trong lúc hiện; thẻ thông tin và thẻ đóng đứng yên nên không khai.
+4. **Lớp chữ tĩnh được dựng một lần (EPIC-014A).** `SourceLineLayer`, `TextLayer` và `SubtitleLayer` giữ ảnh lớp chữ đã vẽ trong thể hiện (hàm `cached_layer`, khóa theo cỡ khung, chữ, độ mờ dần, và chỉ dùng lại khi cùng `Theme`, `FontSource`, `TextRenderer`), nên các khung `t` sau chỉ ghép lại cùng một ảnh; bóng chữ của `PillowTextRenderer` làm mờ trên hộp bao quanh chữ cộng lề `6 × bán kính` thay vì cả khung, cho cùng điểm ảnh (test so từng điểm).
+5. **Chuyển động và lint.** Hiệu ứng chỉ khai `moving` khi hình của chính nó đổi trong lúc hiện; thẻ thông tin và thẻ đóng đứng yên nên không khai.
 
 ## 6. Lỗi
 `VidkitError` (nêu hiệu ứng và cách sửa) cho tham số không dùng được: hộp không có kích thước, thời lượng chuyển động bằng 0, vượt giới hạn do bên gọi đặt (`MicroPush max_dz`); `ValueError` cho `MapJourney` dưới hai điểm, `Wipe softness` ngoài 0..1 và hai khung khác cỡ.

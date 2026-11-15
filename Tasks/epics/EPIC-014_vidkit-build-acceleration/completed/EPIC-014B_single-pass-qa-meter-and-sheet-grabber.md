@@ -1,6 +1,6 @@
 # EPIC-014B — Gộp các lượt chạy `ffmpeg` trong `FfmpegMeter`, trích xuất tờ ghép một lần trong `FfmpegFrameGrabber` và đệm mức âm `mean_db`
 
-**Status:** 🔵 Planned
+**Status:** ✅ Done (2026-11-15)
 **Source:** Owner, chat 2026-11-15: *"ok, Viết epic nhé, và phải đảm bảo, vidkit vẫn có thể chạy triên linux và máy win ko có card rới nhé, có giải quyết dc ko nào?"* (SRC-418)
 **Risk:** 🟢 — giữ nguyên các bộ lọc đo chuẩn của `ffmpeg` và kết quả kiểm tra `AU-n`, `VI-n`, `MO-n`, chỉ gộp số lần khởi tạo tiến trình
 **Size:** M — mã trong `media`, `qa`, `project` cùng test bốn tầng và cập nhật tài liệu mô-đun
@@ -35,10 +35,10 @@ Khi chạy `video-make` hoặc `video-review` trên một video ~75 giây:
 | CR-2 | Giảm số lần gọi tiến trình ngoài ở bước hậu kiểm | Không gọi lặp `meter.levels` ở `video-make`; lấy khung tờ ghép theo lô; mỗi tệp âm thanh chỉ đo `mean_db` tối đa một lần mỗi lần dựng | PRB-1, PRB-2, PRB-3 |
 
 ## 3. Acceptance criteria
-- [ ] 1. `video-make` dùng lại kết quả độ lớn âm đã đo ở bước kiểm tra (hoặc một lượt đo gộp của `MediaMeter`) thay vì chạy lại `ebur128` lần thứ hai khi ghi `build-manifest.json` (VK-26, VK-31). (C3, O3, D-116)
-- [ ] 2. `FrameGrabber` / `FfmpegFrameGrabber` và `GridSheetMaker` hỗ trợ lấy danh sách khung hình theo lô (hoặc gộp lệnh khi các mốc thời gian cách đều) để không phải khởi tạo tiến trình `ffmpeg` riêng cho từng giây của video, đồng thời vẫn giữ nguyên phương thức `grab(path, second, width)` cho các lệnh lấy khung lẻ (VK-27, VK-47). (C3, O3, D-116)
-- [ ] 3. `FfmpegLevelMeter.mean_db(path)` đệm kết quả theo đường dẫn và thời điểm sửa đổi tệp (`mtime_ns`, `st_size`) trong thể hiện của nó để một tệp nhạc dùng ở nhiều cảnh chỉ cần đo một lần (VK-23, VK-64). (C3, O3, D-116)
-- [ ] 4. Bốn tầng test của `tools/vidkit/run_tests.py` và `python3 .github/scripts/check_docs.py` chạy xanh trên cả Linux và Windows không cần card đồ họa rời; cập nhật `media.md`, `qa.md`, `project.md` cùng commit. (C3, O3, D-116)
+- [x] 1. `video-make` dùng lại kết quả độ lớn âm đã đo ở bước kiểm tra (hoặc một lượt đo gộp của `MediaMeter`) thay vì chạy lại `ebur128` lần thứ hai khi ghi `build-manifest.json` (VK-26, VK-31). (C3, O3, D-116)
+- [x] 2. `FrameGrabber` / `FfmpegFrameGrabber` và `GridSheetMaker` hỗ trợ lấy danh sách khung hình theo lô (hoặc gộp lệnh khi các mốc thời gian cách đều) để không phải khởi tạo tiến trình `ffmpeg` riêng cho từng giây của video, đồng thời vẫn giữ nguyên phương thức `grab(path, second, width)` cho các lệnh lấy khung lẻ (VK-27, VK-47). (C3, O3, D-116)
+- [x] 3. `FfmpegLevelMeter.mean_db(path)` đệm kết quả theo đường dẫn và thời điểm sửa đổi tệp (`mtime_ns`, `st_size`) trong thể hiện của nó để một tệp nhạc dùng ở nhiều cảnh chỉ cần đo một lần (VK-23, VK-64). (C3, O3, D-116)
+- [x] 4. Bốn tầng test của `tools/vidkit/run_tests.py` và `python3 .github/scripts/check_docs.py` chạy xanh trên cả Linux và Windows không cần card đồ họa rời; cập nhật `media.md`, `qa.md`, `project.md` cùng commit. (C3, O3, D-116)
 
 ## 4. Approach
 Mở rộng hợp đồng và bộ cài đặt trong `media` và `qa` theo đúng quy tắc trừu tượng mặc định (`D-072`): giữ tương thích ngược với các đối tượng giả (`tests/fakes/`) để mọi test hiện có tiếp tục xanh, đồng thời thêm phương thức đọc gộp có cài đặt mặc định trên lớp trừu tượng và ghi đè tối ưu ở `FfmpegMeter` / `FfmpegFrameGrabber`.
@@ -51,7 +51,7 @@ Mở rộng hợp đồng và bộ cài đặt trong `media` và `qa` theo đún
 | `tools/vidkit/tests/`, `tools/vidkit/docs/modules/` | Test bốn tầng và tài liệu thiết kế |
 
 ## 6. Verification
-Chạy `python3 tools/vidkit/run_tests.py` và `python3 .github/scripts/check_docs.py`; kiểm tra số lần gọi tiến trình trong test mô-đun/tích hợp. Not done.
+Chạy `python3 tools/vidkit/run_tests.py` và `python3 .github/scripts/check_docs.py`; kiểm tra số lần gọi tiến trình trong test mô-đun/tích hợp. Done 2026-11-15: guard xanh. Đo: 75 khung tờ ghép 10,6 → 7,6 s (chạy song song, cùng điểm ảnh). Một lượt `select` qua cả tệp cho cùng điểm ảnh nhưng 12,6 s, nên bỏ; `levels` và `mean_db` đo một lần mỗi tệp.
 
 ## Resume
-Chưa bắt đầu. Việc đầu: đọc `media.md` và `qa.md`, viết test kiểm tra số lần gọi và kết quả đo gộp, rồi cài đặt.
+Xong.

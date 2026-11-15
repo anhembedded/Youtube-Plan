@@ -1,8 +1,12 @@
 """A caption that fades in, drawn on a transparent layer (VK-05)."""
 from __future__ import annotations
 
+from collections import OrderedDict
+
 from vidkit.core import Canvas, Ctx, Rect, TextStyle
 from vidkit.scene import Layer
+
+from .ink_cache import cached_layer
 
 __all__ = ["TextLayer"]
 
@@ -18,6 +22,7 @@ class TextLayer(Layer):
     source = ""
 
     def __init__(self, text: str, span: tuple[float, float], fade: float = 0.3, base_size: int = 64) -> None:
+        self._cache: OrderedDict = OrderedDict()
         self._text, self._span, self._fade, self._base = text, span, fade, base_size
 
     @property
@@ -29,6 +34,10 @@ class TextLayer(Layer):
         return self._span
 
     def _ink(self, size: tuple[int, int], ctx: Ctx):
+        """The layer is drawn once per frame size and context, then reused (EPIC-014A)."""
+        return cached_layer(self._cache, size, (ctx.theme, ctx.fonts, ctx.text), lambda: self._draw(size, ctx), 2)
+
+    def _draw(self, size: tuple[int, int], ctx: Ctx):
         w, h = size
         k = w / ctx.theme.reference_width
         room = (ctx.theme.safe_right - ctx.theme.safe_left) * k

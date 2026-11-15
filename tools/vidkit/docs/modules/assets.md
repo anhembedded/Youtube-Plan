@@ -45,7 +45,7 @@ flowchart LR
 ## 3. Hợp đồng công khai
 | Tên | Ký hiệu | Hợp đồng | Lỗi |
 | :--- | :--- | :--- | :--- |
-| `FileFontSource(family, roots, folder, fonts, niche_dir)` | `load(size, bold)`, `load_role(role, size)` | tìm font theo vai trò (`sans`, `sans_bold`, `serif`, `serif_semibold`, `serif_italic`) trong `niche_dir` hoặc `folder` (mặc định `Docs/Resources/Fonts`) dưới từng gốc; từ thư mục làm việc nào cũng thấy (VK-18, VK-68) | `FontNotFound` nêu mọi đường dẫn đã thử |
+| `FileFontSource(family, roots, folder, fonts, niche_dir)` | `load(size, bold)`, `load_role(role, size)` | tìm font theo vai trò (`sans`, `sans_bold`, `serif`, `serif_semibold`, `serif_italic`) trong `niche_dir` hoặc `folder` (mặc định `Docs/Resources/Fonts`) dưới từng gốc; từ thư mục làm việc nào cũng thấy (VK-18, VK-68); đệm phông theo (vai trò, cỡ) trong thể hiện, nên một tệp `.ttf` chỉ đọc một lần mỗi cỡ (EPIC-014A, D-116) | `FontNotFound` nêu mọi đường dẫn đã thử |
 | `ImageStore(max_bytes=None)` | `load(path)` | ảnh RGBA và màu nền; không trần mặc định (D-076) | `AssetError` (không có tệp, không đọc được), `ImageTooLarge` |
 | `AssetRecord` | `id`, `files`, `source`, `licence`, `dropped` | giá trị bất biến, `files` là đường dẫn viết trong ô | — |
 | `AssetIssue` | `id`, `message`, `file` | một vấn đề, nêu mã tài sản | — |

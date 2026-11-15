@@ -27,8 +27,8 @@
 ## 3. Child tasks, ordered by risk
 | Id | Task | Depends on | Risk | Status |
 | :--- | :--- | :--- | :-: | :--- |
-| [EPIC-014A](incomplete/EPIC-014A_text-font-and-sampler-caching.md) | Đệm phông chữ, lớp chữ tĩnh, hộp bao làm mờ `GaussianBlur` và mở rộng bộ đệm `PaddedLanczosSampler` (0 điểm ảnh lệch) | None | 🟢 | Planned |
-| [EPIC-014B](incomplete/EPIC-014B_single-pass-qa-meter-and-sheet-grabber.md) | Gộp các lượt chạy `ffmpeg` trong `FfmpegMeter`, trích xuất tờ ghép một lần trong `FfmpegFrameGrabber` và đệm mức âm `mean_db` | None | 🟢 | Planned |
+| [EPIC-014A](completed/EPIC-014A_text-font-and-sampler-caching.md) | Đệm phông chữ, lớp chữ tĩnh, hộp bao làm mờ `GaussianBlur` và mở rộng bộ đệm `PaddedLanczosSampler` (0 điểm ảnh lệch) | None | 🟢 | ✅ Done (2026-11-15) |
+| [EPIC-014B](completed/EPIC-014B_single-pass-qa-meter-and-sheet-grabber.md) | Gộp các lượt chạy `ffmpeg` trong `FfmpegMeter`, trích xuất tờ ghép một lần trong `FfmpegFrameGrabber` và đệm mức âm `mean_db` | None | 🟢 | ✅ Done (2026-11-15) |
 | [EPIC-014C](incomplete/EPIC-014C_shared-memory-and-worker-sizing.md) | Chia sẻ ảnh nguồn qua `shared_memory` giữa các tiến trình dựng và chọn số `workers` hợp lý trên Windows và Linux | EPIC-014A | 🟡 | Planned |
 | [EPIC-014D](incomplete/EPIC-014D_hardware-encoder-with-cpu-fallback.md) | Bộ mã hóa phần cứng (`h264_nvenc`, `amf`, `qsv`, `vaapi`) có kiểm thử tự dò và tự động lùi về `libx264` (CPU) | None | 🟡 | Planned |
 | [EPIC-014E](incomplete/EPIC-014E_accelerated-sampler-and-canvas-adapters.md) | Bộ thích ứng lấy mẫu và ghép lớp tăng tốc (`numpy` / `opencv-python-headless` / GPU) kèm đường lùi tự động về `Pillow` | EPIC-014A, EPIC-014C | 🔴 | Planned |

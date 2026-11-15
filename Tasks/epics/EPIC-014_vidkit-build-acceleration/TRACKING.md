@@ -21,8 +21,8 @@ gantt
     Danh gia phan cung va lap epic (D-116)   :done,    s1, 2026-11-15, 1d
 
     section Tang 1 Thuat toan va bo dem
-    EPIC-014A Text font and sampler caching  :         a, after s1, 2d
-    EPIC-014B Single-pass QA meter and sheet :         b, after s1, 2d
+    EPIC-014A Text font and sampler caching  :done,    a, after s1, 1d
+    EPIC-014B Single-pass QA meter and sheet :done,    b, after s1, 1d
     EPIC-014C Shared memory and workers      :         c, after a, 2d
 
     section Tang 2 va 3 Tang toc va duong lui
@@ -38,8 +38,8 @@ gantt
 
 | Id | Task | Branch / PR | Risk | Status | Target / Merged |
 | :--- | :--- | :--- | :-: | :--- | :--- |
-| [EPIC-014A](incomplete/EPIC-014A_text-font-and-sampler-caching.md) | Đệm phông chữ, lớp chữ tĩnh, hộp bao `GaussianBlur` và mở rộng bộ đệm sampler | `main` | 🟢 | 🔵 Planned | None |
-| [EPIC-014B](incomplete/EPIC-014B_single-pass-qa-meter-and-sheet-grabber.md) | Gộp lệnh `ffmpeg` trong `FfmpegMeter`, trích xuất tờ ghép một lần và đệm `mean_db` | `main` | 🟢 | 🔵 Planned | None |
+| [EPIC-014A](completed/EPIC-014A_text-font-and-sampler-caching.md) | Đệm phông chữ, lớp chữ tĩnh, hộp bao `GaussianBlur` và mở rộng bộ đệm sampler | `main` | 🟢 | ✅ Done | 2026-11-15 |
+| [EPIC-014B](completed/EPIC-014B_single-pass-qa-meter-and-sheet-grabber.md) | Gộp lệnh `ffmpeg` trong `FfmpegMeter`, trích xuất tờ ghép một lần và đệm `mean_db` | `main` | 🟢 | ✅ Done | 2026-11-15 |
 | [EPIC-014C](incomplete/EPIC-014C_shared-memory-and-worker-sizing.md) | Chia sẻ ảnh nguồn qua `shared_memory` và tự chọn số `workers` hợp lý | `main` | 🟡 | 🔵 Planned | None |
 | [EPIC-014D](incomplete/EPIC-014D_hardware-encoder-with-cpu-fallback.md) | Mã hóa phần cứng (`nvenc`, `amf`, `qsv`, `vaapi`) tự động lùi về `libx264` (CPU) | `main` | 🟡 | 🔵 Planned | None |
 | [EPIC-014E](incomplete/EPIC-014E_accelerated-sampler-and-canvas-adapters.md) | Bộ thích ứng lấy mẫu và ghép lớp tăng tốc (`numpy`/`cv2`/GPU) kèm đường lùi `Pillow` | `main` | 🔴 | 🔵 Planned | None |
@@ -52,6 +52,8 @@ gantt
 | Date | Item | Event and outcome |
 | :--- | :--- | :--- |
 | 2026-11-15 | Scaffold | Khảo sát cấu hình PC của owner (Ryzen 5 5600G + RTX 3060 12 GB + NVMe SSD, SRC-418), ghi nhận quyết định [D-116](../../../Docs/Decisions/D-116_vidkit-hardware-and-library-acceleration-with-cpu-fallback.md) và lập epic với 6 task con (`EPIC-014A` đến `EPIC-014F`). |
+| 2026-11-15 | EPIC-014A | Xong: đệm phông theo (vai trò, cỡ), đệm lớp chữ tĩnh, làm mờ bóng trên hộp bao, `max_cached` mặc định 16. Một khung có chữ, nguồn và phụ đề 1080 × 1920: 103,1 → 14,9 ms trên máy owner (SRC-418), 0 điểm ảnh lệch. Việc bị mất khi phiên khác chạy `git reset`/`stash` trên cây chung, đã làm lại. |
+| 2026-11-15 | EPIC-014B | Xong: `FfmpegMeter.levels` và `FfmpegLevelMeter.mean_db` đo một lần mỗi tệp; `FrameGrabber.grab_many` (chạy song song, cùng điểm ảnh): 75 khung 10,6 → 7,6 s. Một lượt `ffmpeg` `select` qua cả tệp cho cùng điểm ảnh nhưng chậm hơn (12,6 s), nên bỏ. |
 
 ---
 

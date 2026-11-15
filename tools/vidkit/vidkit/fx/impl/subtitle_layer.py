@@ -1,6 +1,7 @@
 """FX-14: the spoken words at the bottom of the frame."""
 from __future__ import annotations
 
+from collections import OrderedDict
 from collections.abc import Sequence
 
 from PIL import Image
@@ -9,6 +10,7 @@ from vidkit.core import Canvas, Ctx, Rect, TextShadow, TextStyle
 
 from ..contracts.overlay import Overlay
 from .drawing import fade
+from .ink_cache import cached_layer
 
 __all__ = ["SubtitleLayer"]
 
@@ -27,6 +29,7 @@ class SubtitleLayer(Overlay):
     # ending at 84 % of the height, fades of 0.12 s. With `highlight` the word being said is drawn again in the accent colour (VK-24). A video that needs other values passes them (D-076).
     def __init__(self, cues: Sequence[tuple[float, float, str]], span: tuple[float, float], size: int = 48, bottom: float = 0.84, edge: float = 0.12,
                  highlight: bool = False) -> None:
+        self._cache: OrderedDict = OrderedDict()
         self._cues, self._span, self._size, self._bottom, self._edge, self._highlight = tuple(cues), span, size, bottom, edge, highlight
 
     @property
@@ -58,6 +61,10 @@ class SubtitleLayer(Overlay):
         return None if text is None else ctx.text.ink_bounds(self._render(text, size, ctx, 1.0))
 
     def _render(self, text: str, size: tuple[int, int], ctx: Ctx, amount: float):
+        """A cue is drawn once per size, context and fade amount (full amount for most of its time), then reused (EPIC-014A)."""
+        return cached_layer(self._cache, (text, size, amount), (ctx.theme, ctx.fonts, ctx.text), lambda: self._draw(text, size, ctx, amount), 8)
+
+    def _draw(self, text: str, size: tuple[int, int], ctx: Ctx, amount: float):
         font, lines = self._lines(text, size, ctx)
         k, w, h = size[0] / ctx.theme.reference_width, *size
         pitch = font.size * 1.3

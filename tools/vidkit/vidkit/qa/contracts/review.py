@@ -52,6 +52,14 @@ class FrameGrabber(ABC):
         """The frame at `second`, scaled to `width` pixels wide with its height in proportion; `None` when the picture has no frame there (a video stream shorter than the
         file); an error naming the file when the tool fails."""
 
+    def grab_many(self, path: Path, seconds: Sequence[float], width: int) -> list[Image.Image | None]:
+        """One frame per second asked, in the same order and each as `grab` gives it; a grabber that can take them in one run overrides this (EPIC-014B).
+
+        >>> FrameGrabber.grab_many.__name__
+        'grab_many'
+        """
+        return [self.grab(path, s, width) for s in seconds]
+
 
 class VideoChecks(ABC):
     """The numbered checks of a rendered video: the same IDs as the `review-video` rubric.

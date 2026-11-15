@@ -2,8 +2,11 @@
 from __future__ import annotations
 
 import io
+import os
 import shutil
 import subprocess
+from collections.abc import Sequence
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 from PIL import Image
@@ -22,8 +25,18 @@ class FfmpegFrameGrabber(FrameGrabber):
     'ffmpeg'
     """
 
-    def __init__(self, ffmpeg: str = "ffmpeg") -> None:
+    def __init__(self, ffmpeg: str = "ffmpeg", workers: int | None = None) -> None:
         self.executable = ffmpeg
+        self.workers = workers if workers is not None else max(2, min(8, (os.cpu_count() or 2) // 2))   # ffmpeg runs at once; each is short and decodes with threads too
+
+    def grab_many(self, path: Path, seconds: Sequence[float], width: int) -> list[Image.Image | None]:
+        """The frames of `grab`, taken by up to `workers` ffmpeg runs at the same time (EPIC-014B): each run decodes only from the keyframe before its second, so a
+        single run over the whole file (tried, same pixels) is slower than many short ones; the order of `seconds` is kept and the first failure is raised.
+        """
+        if len(seconds) < 2:
+            return super().grab_many(path, seconds, width)
+        with ThreadPoolExecutor(max_workers=min(self.workers, len(seconds))) as pool:
+            return list(pool.map(lambda s: self.grab(path, s, width), seconds))
 
     def grab(self, path: Path, second: float, width: int) -> Image.Image | None:
         exe = shutil.which(self.executable)

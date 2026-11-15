@@ -23,6 +23,7 @@ class FfmpegMeter(MediaMeter):
 
     def __init__(self, ffmpeg: str = "ffmpeg") -> None:
         self.executable = ffmpeg
+        self._levels: dict[tuple[str, int, int], Levels] = {}
 
     def _run(self, path: Path, args: list[str], what: str) -> subprocess.CompletedProcess:
         exe = shutil.which(self.executable)
@@ -39,6 +40,24 @@ class FfmpegMeter(MediaMeter):
         return float(found.group(1)) if found else None
 
     def levels(self, path: Path) -> Levels:
+        """The loudness of a file is measured once per instance: the same file (path, size, modified time) gives the answer again (EPIC-014B)."""
+        stamp = self._stamp(path)
+        if stamp is None or stamp not in self._levels:
+            found = self._measure_levels(path)
+            if stamp is None:
+                return found
+            self._levels[stamp] = found
+        return self._levels[stamp]
+
+    @staticmethod
+    def _stamp(path: Path) -> tuple[str, int, int] | None:
+        try:
+            info = Path(path).stat()
+        except OSError:
+            return None
+        return str(Path(path).resolve()), info.st_size, info.st_mtime_ns
+
+    def _measure_levels(self, path: Path) -> Levels:
         text = self._run(path, ["-af", "ebur128=peak=true"], "loudness").stderr
         summary = text[text.rfind("Summary:"):] if "Summary:" in text else ""
         return Levels(self._number(summary, r"I: +(-?[0-9.]+) LUFS"), self._number(summary, r"LRA: +(-?[0-9.]+) LU"), self._number(summary, r"Peak: +(-?[0-9.]+) dBFS"))

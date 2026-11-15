@@ -6,7 +6,7 @@
 **Size:** M — mã trong `render`, `assets`, `project` cùng test bốn tầng trên cả chế độ tuần tự và song song
 **Epic:** [EPIC-014](../README.md)
 **Gate:** Implement
-**Depends on:** [EPIC-014A](EPIC-014A_text-font-and-sampler-caching.md)
+**Depends on:** [EPIC-014A](../completed/EPIC-014A_text-font-and-sampler-caching.md)
 
 ---
 

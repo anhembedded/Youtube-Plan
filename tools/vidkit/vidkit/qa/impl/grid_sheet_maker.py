@@ -30,7 +30,7 @@ class GridSheetMaker(SheetMaker):
     def make(self, path: Path, times: Sequence[float], out: Path) -> Sheets:
         out = Path(out)
         out.mkdir(parents=True, exist_ok=True)
-        grabbed = [(t, self._grabber.grab(path, t, self.tile)) for t in times]
+        grabbed = list(zip(times, self._grabber.grab_many(path, times, self.tile)))
         frames = [(t, image) for t, image in grabbed if image is not None]
         pages = []
         for k in range(0, len(frames), self.per_sheet):

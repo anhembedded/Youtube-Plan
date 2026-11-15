@@ -71,8 +71,20 @@ class FfmpegLevelMeter(LevelMeter):
 
     def __init__(self, ffmpeg: str = "ffmpeg") -> None:
         self.executable = ffmpeg
+        self._means: dict[tuple[str, int, int], float] = {}
 
     def mean_db(self, path: Path) -> float:
+        """A file used in several scenes is measured once per instance, keyed by path, size and modified time (EPIC-014B); a silent file is an error each time."""
+        try:
+            info = Path(path).stat()
+            stamp = (str(Path(path).resolve()), info.st_size, info.st_mtime_ns)
+        except OSError:
+            return self._measure(path)
+        if stamp not in self._means:
+            self._means[stamp] = self._measure(path)
+        return self._means[stamp]
+
+    def _measure(self, path: Path) -> float:
         text = _run(self.executable, ["-i", Path(path).as_posix(), "-af", "volumedetect", "-vn", "-f", "null", "-"], path, "measure the level").stderr
         found = re.search(r"mean_volume: (-?[0-9.]+) dB", text)
         silent = "mean_volume: -inf" in text or (found is not None and float(found.group(1)) <= SILENT_FLOOR_DB)

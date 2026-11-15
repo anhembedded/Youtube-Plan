@@ -1,6 +1,7 @@
 """The Pillow implementation of TextRenderer."""
 from __future__ import annotations
 
+import math
 from collections.abc import Sequence
 
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
@@ -12,6 +13,7 @@ from ..models.text import TextStyle
 __all__ = ["PillowTextRenderer"]
 
 INK_ALPHA = 32            # a pixel counts as ink above this alpha
+BLUR_REACH = 6.0           # a GaussianBlur of radius r changes no pixel further than this many r from a drawn pixel
 PUNCTUATION = ",;:—"
 PUNCTUATION_BONUS = 0.25  # of max_width, for a break after punctuation
 
@@ -53,9 +55,21 @@ class PillowTextRenderer(TextRenderer):
         if shadow is None:
             return text
         if style.shadow.blur > 0:
-            shadow = shadow.filter(ImageFilter.GaussianBlur(style.shadow.blur))
+            shadow = self._blurred(shadow, style.shadow.blur)
         shadow.alpha_composite(text)
         return shadow
+
+    @staticmethod
+    def _blurred(layer: Image.Image, radius: float) -> Image.Image:
+        """GaussianBlur on the box around the drawn pixels plus a margin the blur cannot reach past, not on the whole frame (EPIC-014A): the same pixels, less work."""
+        box = layer.getbbox()
+        if box is None:
+            return layer
+        margin = math.ceil(radius * BLUR_REACH) + 2
+        area = (max(0, box[0] - margin), max(0, box[1] - margin), min(layer.width, box[2] + margin), min(layer.height, box[3] + margin))
+        out = Image.new("RGBA", layer.size, (0, 0, 0, 0))
+        out.paste(layer.crop(area).filter(ImageFilter.GaussianBlur(radius)), area[:2])
+        return out
 
     def wrap(self, text: str, font: Font, max_width: float, balance: bool = True) -> list[str]:
         lines = self._greedy(text, font, max_width)

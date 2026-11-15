@@ -28,7 +28,7 @@ class PaddedLanczosSampler(ImageSampler):
     ((9, 8, 7, 255), (200, 0, 0, 255))
     """
 
-    def __init__(self, max_cached: int = 4) -> None:
+    def __init__(self, max_cached: int = 16) -> None:
         if max_cached < 1:
             raise ValueError("the sampler cache must hold at least one copy")
         self._max = max_cached
