@@ -43,7 +43,7 @@ gantt
 | [EPIC-013D](completed/EPIC-013D_source-tag-dateline.md) | Thẻ nguồn và dòng định vị (hai hiệu ứng mới) | `main` | 🟡 | 🟢 Done | None |
 | [EPIC-013E](completed/EPIC-013E_ruler-timeline.md) | Thang thời gian kiểu thước (FX-15) | `main` | 🟡 | 🟢 Done | None |
 | [EPIC-013F](completed/EPIC-013F_museum-label-map.md) | Kiểu bản đồ nhãn bảo tàng (FX-08) | `main` | 🔴 | 🟢 Done | None |
-| [EPIC-013G](incomplete/EPIC-013G_pack-values-and-trial.md) | AMN-8: ghi giá trị vào gói, dựng thử, owner duyệt (phiên ngách AMN-8) | `main` | 🟡 | 🔵 Planned | None |
+| [EPIC-013G](incomplete/EPIC-013G_pack-values-and-trial.md) | AMN-8: ghi giá trị vào gói, dựng thử, owner duyệt (phiên ngách AMN-8) | `main` | 🟡 | 🟡 In progress | None |
 | [EPIC-013H](incomplete/EPIC-013H_amn13-pack-values-and-trial.md) | AMN-13: ghi giá trị vào gói, dựng thử, owner duyệt (phiên ngách AMN-13) | `main` | 🟡 | 🔵 Planned | None |
 
 ---
@@ -52,6 +52,7 @@ gantt
 
 | Date | Item | Event and outcome |
 | :--- | :--- | :--- |
+| 2026-11-15 | G | Gói AMN-8 ghi `theme` và `fonts`; năm khung thử dựng; ba lỗi bộ công cụ chuyển cho phiên viết mã. |
 | 2026-11-15 | G, H | Owner: A đến E do một phiên viết mã, sau đó mỗi ngách tự làm phần giá trị của mình; G tách thành G (AMN-8) và H (AMN-13). |
 | 2026-11-15 | Scaffold | Epic lập, tám task chia (G, H tách theo ngách); chờ phiên khác viết mã. |
 

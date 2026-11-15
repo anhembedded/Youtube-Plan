@@ -49,4 +49,5 @@ Ngách AMN-11 và AMN-12 (chưa có gói riêng); dựng lại video 01 đến 0
 Bắt đầu từ [EPIC-013A](completed/EPIC-013A_theme-properties.md) và làm theo thứ tự A, B, rồi C, D, E song song được, F chỉ khi có bản đồ trong bộ công cụ. Dừng ở F: G và H là của phiên từng ngách, không làm giúp. Mỗi task: đọc các tài liệu nêu ở mục 1.1 của task, viết thiết kế ngắn, làm, cập nhật `docs/` cùng commit, chạy `python3 .github/scripts/check_docs.py`. Đẩy thẳng `main`. Một lượt đọc riêng của phiên khác sau mỗi nhóm không quá ba task. Hình mẫu nằm ở `Tasks/proposal/PRO-003_assets/` và `PRO-004_assets/`; script tạm `museum_plates.py` (thư mục script dựng video) cho thấy kiểu vẽ mong muốn.
 
 ## Notes (newest first)
+- **2026-11-15** — A đến F xong (phiên viết mã). G (AMN-8) bắt đầu: gói ghi giá trị, năm khung thử; ba lỗi của bộ công cụ thấy ở khung thử (xem Resume của G).
 - **2026-11-15** — Epic lập theo lời owner; chưa có mã; phiên khác viết.
