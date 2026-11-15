@@ -35,7 +35,7 @@ Mốc là **ước tính** (3,8 âm tiết/giây cộng giây lặng ghi ở c�
 | SC-9 (A) | 1:58–2:06 | Follow để cùng khám phá hiện vật tiếp theo. | [FX-10] thẻ hồ sơ bảo tàng hai lớp dọc, giữ bốn giây (`CH-9`); dòng `Follow Objects of Asia`; chữ cam kết của kênh (`D-066`) | D-062, D-066 |
 
 ## 3. Âm thanh và nhạc (nhạc nền và nhạc kết thúc bắt buộc, D-117)
-Cùng ngôn ngữ âm thanh với bản dài ([Sound-Design](../Sound-Design.md)): ba lớp (nền, chi tiết, điểm nhấn), giọng đọc đi đầu (`CH-11`), nhạc −26 đến −32 dB dưới giọng, không trống. Tiếng động dùng lại `SFX-34` đến `SFX-46` đã có file cho bản dài (owner chọn take bằng tai); `SFX-47` (bước chân) chưa tạo, bản Short không dùng.
+Cùng ngôn ngữ âm thanh với bản dài ([Sound-Design](../Sound-Design.md)): ba lớp (nền, chi tiết, điểm nhấn), giọng đọc đi đầu (`CH-11`), nhạc −26 đến −32 dB dưới giọng, không trống. Tiếng động dùng lại `SFX-34` đến `SFX-47` đã có file (owner chọn take bằng tai); bản Short không dùng `SFX-47`.
 
 | SC | Nhạc | Tiếng | Chỗ lặng | Vai trò |
 | :--- | :--- | :--- | :--- | :--- |
@@ -108,7 +108,7 @@ Follow để cùng khám phá hiện vật tiếp theo.
 | (e) | 6 | "Một lời tuyên bố, mà gần như không có người nghe." | Tu từ nối F-17 (tuyên bố loại vua) với F-19 (gần như không ai thấy); không nói mục đích bộ tranh |
 | (f) | 8 | "Lụa nào cũng có mép… Điều bị bỏ ngoài mép, cũng là một lời kể, chỉ là không ai ký tên." | Ý tưởng triết học trung tâm; lời người kể, không phải dữ kiện; câu hỏi cuối là câu hỏi cho người xem (`CH-12`, D-062) |
 
-## 7. Assets
+## 7. Assets (asset register)
 | ID | Dùng ở | Ghi chú |
 | :--- | :--- | :--- |
 | `VA-01`, `VA-02`, `VA-03`, `VA-04` | SC-1, 2, 5, 6, 8 | Ảnh Met, miền công cộng; cắt dọc, không kéo méo |

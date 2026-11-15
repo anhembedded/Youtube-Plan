@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "VP-006",
+  "name": "southern-tour-scrolls-2026-vi",
+  "niche": "AMN-8",
+  "lang": "vi",
+  "composition": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "inputs": {
+    "script": "../../short/S3_short_script_vi.md",
+    "voice": "../../short/clips/voice_vi.mp3",
+    "subtitles": "../../short/clips/subtitles_vi.srt",
+    "images": "../../images",
+    "sounds": "repo:Docs/Resources/Audio/SFX"
+  },
+  "output": "build"
+}
