@@ -61,28 +61,25 @@ Nguồn tư liệu tham khảo:
 #LichSuVietNam #CoVat #BaoTang #VohocVietNam #ObjectsOfAsia #Shorts
 ```
 
-### 1.3. Pinned Comment (Bình luận ghim — 2 đoạn: Đoạn 1 câu hỏi `AX-9` + Đoạn 2 minh bạch nguồn `AX-8`, copy-paste)
-```text
-Nếu mang thanh kiếm này bên mình, bạn sẽ coi nó là một tác phẩm nghệ thuật cung đình, hay một vũ khí sinh tồn hiểm hóc?
-
-Nguồn hiện vật: The Metropolitan Museum of Art (New York), hồ sơ hiện vật Double Sword with Scabbard, mã số 36.25.1452a–c.
-Tài liệu cho biết: Hiện vật có niên đại thế kỷ 18–19 (thời Nguyễn), tổng chiều dài 87,6 cm, kết hợp 6 chất liệu gồm thép, ngà voi, gỗ quý, xà cừ, đồng và bạc. Hai lưỡi kiếm độc lập được mài phẳng mặt trong để xếp khít vào một lòng bao duy nhất. Khác với kiếm nghi lễ dát bạc mỏng ngoài lõi nhựa thông của quan lại triều Nguyễn, đôi kiếm này sở hữu lưỡi thép đặc sống tam giác phục vụ thực chiến và tự vệ.
-Điều chưa biết: Danh tính nghệ nhân rèn kiếm và chủ sở hữu cụ thể (hồ sơ bảo tàng không ghi nhận). Kênh thuật lại theo dữ liệu bảo tàng công bố.
-Nếu phát hiện chi tiết nào chưa chuẩn xác, xin mời quý vị bình luận để kênh kiểm tra và đính chính.
-```
-
-### 1.4. Tags YouTube (`Show more > Tags` — Từ khóa tìm kiếm & không dấu, copy-paste)
+### 1.3. Tags YouTube (`Show more > Tags` — Từ khóa tìm kiếm & không dấu, copy-paste)
 ```text
 song kiem, kiem viet nam, vu khi co viet nam, bao tang the met, co vat trieu nguyen, can xa cu, henri oger, double sword, objects of asia
 ```
 
-### 1.5. Cài đặt nhanh trong YouTube Studio (`CH-5`)
+### 1.4. Các ô chọn nhanh trong YouTube Studio (`CH-5`)
 | Ô cài đặt | Giá trị chọn |
 | :--- | :--- |
 | **Ảnh thu nhỏ (Thumbnail)** | Khung hình mở đầu SC-1 (cận cảnh vỏ kiếm khảm xà cừ và chuôi ngà) |
 | **Danh sách phát (Playlists)** | Cổ vật Việt Nam / Museum Object Stories |
 | **Đối tượng người xem (Audience)** | **Không, đây không phải nội dung dành cho trẻ em** (No, it's not made for kids) |
 | **Công khai (Visibility)** | Đặt **Không công khai / Riêng tư (Unlisted/Private)** trước → Mở điện thoại kiểm tra tiếng, hình, phụ đề → Đổi sang **Công khai (Public)** |
+
+### 1.5. Pinned Comment trên YouTube (Tách 2 đoạn: Đoạn 1 câu hỏi `AX-9` + Đoạn 2 ghi nguồn `AX-8`, copy-paste)
+```text
+Nếu mang thanh kiếm này bên mình, bạn sẽ coi nó là một tác phẩm nghệ thuật cung đình, hay một vũ khí sinh tồn hiểm hóc?
+
+Sources: The Metropolitan Museum of Art (New York), hồ sơ hiện vật Double Sword with Scabbard, mã số 36.25.1452a–c · George Cameron Stone Bequest (1935). Hiện vật niên đại thế kỷ 18–19 (thời Nguyễn), kết hợp 6 chất liệu: thép, ngà voi, gỗ quý, xà cừ, đồng và bạc. Khác với kiếm nghi lễ dát bạc mỏng ngoài lõi nhựa thông của quan lại triều Nguyễn, đôi kiếm này sở hữu lưỡi thép đặc sống tam giác phục vụ thực chiến và tự vệ. Bạn phát hiện điều gì cần đính chính? Hãy phản hồi tại đây.
+```
 
 ---
 
@@ -92,18 +89,20 @@ song kiem, kiem viet nam, vu khi co viet nam, bao tang the met, co vat trieu ngu
 ```text
 Bao kiếm một vỏ giấu hai thanh kiếm thực chiến: Kiệt tác tự vệ thời Nguyễn
 
-Ảnh bảo tàng thật (CC0 Public Domain), Double Sword with Scabbard, The Metropolitan Museum of Art, New York (mã 36.25.1452a–c).
-Kịch bản & biên tập: Objects of Asia.
-Giọng đọc: AI.
-#LichSuVietNam #CoPhuc #CoHaiQuan #ObjectsOfAsia #Reels
+Ảnh bảo tàng thật (CC0 Public Domain), Double Sword with Scabbard, The Metropolitan Museum of Art, New York (mã 36.25.1452a–c). Kịch bản & biên tập: Objects of Asia. Giọng đọc: AI. #LichSuVietNam #CoPhuc #CoHaiQuan #ObjectsOfAsia #Reels
 ```
 
-### 2.2. Bình luận ghim trên Facebook Reels (Tương tự YouTube Shorts)
+### 2.2. Các ô chọn nhanh trên Facebook Reels (`CH-5`)
+| Ô cài đặt | Giá trị chọn |
+| :--- | :--- |
+| **Ảnh bìa (Cover)** | Chọn khung hình mở đầu SC-1 |
+| **Đối tượng người xem** | **Công khai (Public)** |
+
+### 2.3. Pinned Comment trên Facebook Reels (Tách 2 đoạn: Đoạn 1 cho `AX-9` + Đoạn 2 cho `AX-8`, copy-paste)
 ```text
 Nếu mang thanh kiếm này bên mình, bạn sẽ coi nó là một tác phẩm nghệ thuật cung đình, hay một vũ khí sinh tồn hiểm hóc?
 
-Nguồn hiện vật: The Metropolitan Museum of Art (New York), mã số 36.25.1452a–c. Hiện vật niên đại thế kỷ 18–19, dài 87,6 cm, kết hợp 6 chất liệu: thép, ngà voi, gỗ, xà cừ, đồng và bạc. Hai lưỡi kiếm độc lập được mài phẳng mặt trong ép khít vào một lòng bao duy nhất.
-Nếu phát hiện thông tin chưa chuẩn xác, xin mời quý vị để lại bình luận để kênh đối chiếu và cập nhật.
+Sources: The Metropolitan Museum of Art (New York), mã số 36.25.1452a–c. Hiện vật niên đại thế kỷ 18–19, dài 87,6 cm, kết hợp 6 chất liệu: thép, ngà voi, gỗ, xà cừ, đồng và bạc. Hai lưỡi kiếm độc lập được mài phẳng mặt trong ép khít vào một lòng bao duy nhất. Phát hiện sai sót? Hãy bình luận để kênh cập nhật.
 ```
 
 ---
