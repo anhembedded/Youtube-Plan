@@ -13,7 +13,7 @@
 | :--- | :--- |
 | Khán giả và lời hứa | Khán giả tò mò về lịch sử vật thật, võ thuật truyền thống và văn hóa Việt Nam. Lời hứa: Thấy được bí mật giấu sau một vỏ kiếm khảm xà cừ thời Nguyễn và hiểu được triết lý võ học tự vệ của cổ nhân. |
 | Insight | Bên ngoài là vỏ khảm xà cừ hoa mỹ trông như một thanh gươm quý đơn độc, nhưng khi rút ra lại là hai thanh kiếm thực chiến ốp phẳng khít thành một chuôi đôi — triết lý võ học tự vệ Đại Nam: ẩn giấu thực lực, lấy sự bất ngờ để hóa giải nguy nan. |
-| Định dạng | **Thiết kế song hành (Dual Architecture):**<br>1. **Bản Ngắn (Shorts / Reels / TikTok 9:16, 60–75s):** Tập trung vào cú giật mình thị giác (Visual Paradox) ngay 2 giây đầu và tính bất ngờ của kiếm đôi tự vệ.<br>2. **Bản Dài (YouTube Landscape 16:9, 6–8 phút):** Đi sâu vào kỹ nghệ rèn ghép phẳng, nghệ thuật cẩn xà cừ cung đình, 6 chất liệu chế tác, so sánh kiếm đôi Đông Á và B-roll Tầng 3 ([D-113](../../../../Decisions/D-113_amn8-contextual-broll-and-copyright-guardrails.md)). |
+| Định dạng | **Thiết kế song hành (Dual Architecture, [D-114](../../../../Decisions/D-114_amn8-video-durations-shorts-2min-long-8-to-15min.md)):**<br>1. **Bản Ngắn (Shorts / Reels 9:16, trung bình 2 phút, 110–130s):** Cú giật mình thị giác (Visual Paradox) ngay 2 giây đầu, đi sâu khám phá kết cấu hai lưỡi giấu kín, 6 chất liệu và tính bất ngờ của song kiếm tự vệ.<br>2. **Bản Dài (YouTube Landscape 16:9, 8–15 phút):** Phim tài liệu chuyên sâu chuẩn mid-roll monetization: kỹ nghệ rèn thép tam giác ghép phẳng, nghệ thuật cẩn xà cừ dơi thọ, đối chiếu kiếm quan lại nghi lễ vs song kiếm thực chiến, võ phái cổ truyền và tư liệu 3 tầng ([D-113](../../../../Decisions/D-113_amn8-contextual-broll-and-copyright-guardrails.md)). |
 | Không làm | Không bịa chuyện võ hiệp hư cấu; không gán xuất thân danh gia hay hoàng tộc cụ thể khi nguồn bảo tàng không ghi; không dùng thuật ngữ kiếm pháp sai lệch; không dùng ảnh có bản quyền chưa xác minh. |
 | Xong khi | Mọi PB có trạng thái; kịch bản đạt 2 lăng kính độc lập; owner đọc to duyệt kịch bản và bản dựng. |
 
@@ -48,51 +48,56 @@
 ### 1.2. Riêng của video Song kiếm chung một vỏ
 | ID | Requirement | Answers | Check | Status |
 | :--- | :--- | :--- | :--- | :--- |
-| PB-49 | **[Cấu trúc kép Ngắn & Dài]** Kịch bản thiết kế theo kiến trúc module: lõi 60–75s cho bản dọc 9:16 (Shorts/Reels); bản ngang 16:9 mở rộng đào sâu vào kỹ nghệ rèn, cẩn xà cừ và võ học | D-012, D-046, D-109, AX-1, AX-2 | Đọc khung kịch bản hai bản | Not yet |
+| PB-49 | **[Cấu trúc kép Ngắn & Dài ([D-114](../../../../Decisions/D-114_amn8-video-durations-shorts-2min-long-8-to-15min.md))]** Kịch bản thiết kế theo kiến trúc chuẩn: bản dọc 9:16 trung bình 2 phút (110–130s cho Shorts/Reels); bản ngang 16:9 mở rộng 8–15 phút (chuẩn mid-roll) đào sâu vào kỹ nghệ rèn, cẩn xà cừ, bối cảnh triều đại và võ học thực chiến | D-012, D-046, D-109, D-114, AX-1, AX-2 | Đọc khung kịch bản hai bản | Not yet |
 | PB-50 | **[Ranh giới dữ kiện thực chiến]** Phân biệt rõ song kiếm thực chiến (lưỡi thép mài vát mặt trong phẳng, ngàm kim loại chịu lực, chuôi ngà nguyên khối bền chắc) với gươm/kiếm quan lại nghi lễ triều Nguyễn (chủ yếu là biểu trưng phẩm hàm, bọc bạc mỏng trên lõi nhựa thông theo Dekker 2020) | R-14, R-17, CH-7, SRC-415 | So kịch bản với `SRC-415` | Not yet |
 | PB-51 | **[Áp dụng Tư liệu 3 Tầng & Hàng rào Bản quyền ([D-113](../../../../Decisions/D-113_amn8-contextual-broll-and-copyright-guardrails.md))]** Tầng 1 dùng ảnh Met `CC0`; Tầng 2 dùng ảnh kiếm đơn đối chứng; Tầng 3 dùng mộc bản thợ rèn/thợ khảm xà cừ của Henri Oger (1908, PD) làm B-roll có nhãn minh bạch. Tuyệt đối phát cảnh báo dừng nếu gặp ảnh vướng bản quyền | C1, C7, D-047, D-113, AX-8 | Bảng tài nguyên hình ảnh | Not yet |
 | PB-52 | **[Trưng bày 6 chất liệu tinh hoa]** Giới thiệu tường minh 6 chất liệu trên một hiện vật: Thép (lưỡi), Ngà voi (chuôi), Gỗ quý (lõi vỏ), Xà cừ (khảm thân), Đồng & Bạc (bọc miệng/chóp vỏ) | AX-4, AX-6, CH-6, SRC-413 | Kiểm tra cảnh tả chi tiết vật | Not yet |
 
 ---
 
-## 1b. Audience experience (12 nguyên tắc `AX-1`..`AX-12`)
-| AX | Vị trí trong video này | PB liên quan | Đo sau khi đăng |
+## 1b. Audience experience
+| AX | Where in this video | PB | Read after posting |
 | :--- | :--- | :--- | :--- |
-| **AX-1** | 0–2s: Hình vỏ kiếm cẩn trai lấp lánh rút ra hóa thành 2 lưỡi kiếm riêng biệt | PB-3, PB-49 | `KPI-1` (tỷ lệ xem so với quẹt) |
-| **AX-2** | 2–5s: Người xem nhận ra đây không phải gươm thông thường mà là vũ khí kép giấu kín | PB-22, PB-49 | Giữ chân 5 giây đầu |
-| **AX-3** | 6–15s: Chi tiết mặt trong phẳng khít và chuôi ngà ghép đôi đối xứng | PB-23, PB-52 | Đoạn giữ chân Surface |
-| **AX-4** | 16–25s: Ống kính soi vào lớp xà cừ óng ánh: họa tiết hoa lá và chữ chúc phúc | PB-52 | Điểm giữ chân chi tiết mỹ thuật |
-| **AX-5** | 26–35s: Lý giải kỹ nghệ rèn thép: tại sao kiếm đôi khó rèn hơn kiếm đơn gấp bội | PB-23, PB-50 | Đoạn chuyển mạch Context |
-| **AX-6** | 36–45s: So sánh công năng: gươm triều đình trang trí vs song kiếm tự vệ thực chiến | PB-38, PB-50 | Sự tin cậy vào bằng chứng |
-| **AX-7** | 46–52s: Insight: Ẩn giấu thực lực đằng sau vẻ ngoài nhã nhặn | PB-5, PB-26 | Nhận thức giá trị bài học |
-| **AX-8** | Xuyên suốt: Nhãn bảo tàng Met, ảnh thật, nhãn B-roll Oger 1908 rõ ràng | PB-7, PB-11, PB-51 | Đánh giá tính minh bạch |
-| **AX-9** | Cảnh cuối: Câu hỏi mở về triết lý giấu mình của cổ nhân | PB-16, PB-31 | Tỷ lệ bình luận (`KPI-3`) |
-| **AX-10**| Giọng đọc trầm ấm, phát âm chuẩn xác tên tiếng Việt và niên đại | PB-14, PB-17 | Phản hồi về giọng |
-| **AX-11**| Cấu trúc phân tầng `S / C / I` mạch lạc, không loãng ý | PB-26 | Nhịp xem mượt mà |
-| **AX-12**| Chuyển động lia máy mượt mà dọc thân kiếm, cận chuôi ngà, không giật hình | PB-27 | Trải nghiệm thị giác |
+| AX-1 | SC-1, 0–10s: Bao kiếm khảm xà cừ quý phái mở đầu câu hỏi tò mò về phần chuôi | PB-3, PB-49 | KPI-1 (tỷ lệ xem so với quẹt) |
+| AX-2 | SC-2: Rút kiếm hé lộ 2 lưỡi độc lập trong 1 vỏ gỗ, bẻ gãy suy đoán thông thường | PB-22, PB-49 | Biểu đồ giữ chân 15 giây đầu |
+| AX-3 | Đổi nhịp liên tục: toàn cảnh vỏ khảm → rút 2 kiếm tách rời → macro chuôi ngà bán nguyệt → kính lúp đo mặt phẳng khít → thẻ 6 chất liệu → đồ họa đối chứng kiếm nghi lễ → macro sống kiếm tam giác | PB-23, PB-52 | Biểu đồ giữ chân theo cảnh |
+| AX-4 | Trưng bày chi tiết 6 chất liệu (thép, ngà, gỗ quý, xà cừ, đồng, bạc) trên hiện vật dài 87,6 cm | PB-52 | Điểm giữ chân chi tiết mỹ thuật |
+| AX-5 | Lời kể trò chuyện ấm áp ("you"), nhịp câu đa dạng đĩnh đạc 2 phút (D-055, D-114) | PB-23 | KPI-2 |
+| AX-6 | Chứng cứ học thuật Dekker 2020: đối chứng gươm nghi lễ lõi nhựa thông vs song kiếm thép đặc | PB-38, PB-50 | Sự tin cậy vào chứng cứ |
+| AX-7 | Bài học: triết lý tự vệ bất ngờ của cổ nhân — ẩn giấu thực lực sau vẻ ngoài tĩnh lặng | PB-5, PB-26 | Nhận thức giá trị bài học |
+| AX-8 | Nhãn bảo tàng Met CC0 0–3s, thẻ cuối 2 lớp tách gạch ngang, nhãn minh bạch B-roll Oger 1908 (D-113) | PB-7, PB-11, PB-51 | Đánh giá tính minh bạch |
+| AX-9 | SC-10: câu hỏi mở tinh tế về tác phẩm nghệ thuật hay vũ khí sinh tồn (CH-12, D-054) | PB-16, PB-31 | Tỷ lệ bình luận (KPI-3) |
+| AX-10 | Phát âm chuẩn IPA: Vietnamese, scabbard, hilt, ivory, Nguyễn | PB-14, PB-17 | Phản hồi về giọng |
+| AX-11 | Cấu trúc phân tầng S / C / I mạch lạc, câu kết quay về Insight | PB-26 | Nhịp xem mượt mà |
+| AX-12 | Chuyển động lia máy mượt mà dọc thân kiếm, cận chuôi ngà, không giật hình | PB-27 | Trải nghiệm thị giác |
 
 ---
 
 ## 2. Coverage of known items
 | Item | Covered by |
 | :--- | :--- |
-| `R-14` (Rủi ro nội dung mỏng, thiếu chiều sâu) | `PB-1`, `PB-50` (kết hợp bảo tàng Met + chuyên khảo Stone 1934 + Dekker 2020) |
-| `R-15` (Rủi ro nguồn gốc cổ vật UNESCO 1970) | `PB-12` (sạch tuyệt đối: di tặng Stone 1935, vào kho Met 1936) |
-| `R-16` (Đa dạng hóa đề tài) | Đổi sang cổ vật binh khí thời Nguyễn, kết hợp thủ công mỹ nghệ và võ học |
-| `R-17` (Rủi ro suy diễn thiếu nguồn) | `PB-2`, `PB-38` (tuân thủ nghiêm ngặt hồ sơ) |
-| `C1` / `C7` (Bản quyền và tư liệu bên thứ ba) | `PB-12`, `PB-51` (chỉ dùng ảnh CC0/PD, hàng rào đỏ D-113) |
-| `C5 b` (Nội dung nguyên bản, không chép lại) | `PB-1` (tổng hợp góc nhìn mới *"A new way of seeing"*) |
+| R-14 | PB-1, PB-50 (kết hợp bảo tàng Met + chuyên khảo Stone 1934 + Dekker 2020) |
+| R-15 | PB-12 (sạch tuyệt đối: di tặng Stone 1935, vào kho Met 1936) |
+| R-16 | Đổi sang cổ vật binh khí thời Nguyễn, kết hợp thủ công mỹ nghệ và võ học |
+| R-17 | PB-2, PB-38 (tuân thủ nghiêm ngặt hồ sơ) |
+| C1 / C7 | PB-12, PB-51 (chỉ dùng ảnh CC0/PD, hàng rào đỏ D-113) |
+| C5 b | PB-1 (tổng hợp góc nhìn mới "A new way of seeing") |
 
 ---
 
-## 2a. Objective trace
-| ID | Đóng góp của video này | Đo bằng gì, khi nào | Chứng minh bởi |
+## 2a. Truy vết mục tiêu
+| ID | Video này góp gì | Đo bằng gì, khi nào | Chỉ chứng minh được khi |
 | :--- | :--- | :--- | :--- |
-| `O1` (Khán giả quốc tế đón nhận) | Đo lượt xem và tỷ lệ xem Shorts tiếng Anh trên YouTube | Ngày 7 sau đăng | Video này & Batch AMN-8 |
-| `O2` (Quy trình sản xuất ổn định) | Đo giờ làm owner (`KPI-7`) và chi phí tạo giọng/ảnh | Sau khi hoàn thành | Video này |
-| `O3` (Nội dung uy tín, dấu ấn kênh) | Tỷ lệ giữ chân người xem và bình luận tích cực | Ngày 7 sau đăng | Video này |
-| `O4` (Kênh tôn trọng văn hóa & lịch sử) | Đánh giá của khán giả về tính chính xác và thẩm mỹ | Ngày 7 sau đăng | Video này |
-| `AC1`..`AC6` | Đạt đầy đủ các tiêu chuẩn nghiệm thu của dự án | Kiểm toán trước khi đăng | Toàn bộ quy trình |
+| O1 | Tuân thủ chính sách nội dung nguyên bản, ảnh CC0, khai báo giọng AI và ranh giới biên tập độc lập (PB-7, PB-11, PB-12) | Kiểm 2 lăng kính & probe.py | Cả kênh |
+| AC1 | Như O1 | Trạng thái xét duyệt YPP | Cả kênh |
+| O2 | Đo thời gian owner qua bước đọc to (D-055), thu giọng và nghiệm thu (PB-13) | Results.md §1, §2 | Sau loạt thử |
+| AC3 | Như O2 | Như O2 | Như O2 |
+| O3 | Áp dụng đủ chuẩn kênh (CH-6..CH-12) và chuẩn thời lượng mới (D-114) cho hiện vật binh khí độc đáo đầu tiên | Tài liệu & bản dựng Video 09 | Video này |
+| AC4 | Như O3 | Như O3 | Video này |
+| O4 | Bài học quan sát cách phân biệt kiếm nghi lễ và kiếm thực chiến (PB-5) | Kịch bản duyệt & phản hồi xem | Video này |
+| AC5 | Như O4 | Như O4 | Video này |
+| O5 | Thêm một điểm dữ liệu song ngữ (EN + VI) với câu mời bình luận tinh tế (CH-12) | Số liệu 7 ngày KPI-1..KPI-4 | Cả loạt thử |
+| AC6 | Như O5 | Như O5 | Cả loạt thử |
 
 ---
 

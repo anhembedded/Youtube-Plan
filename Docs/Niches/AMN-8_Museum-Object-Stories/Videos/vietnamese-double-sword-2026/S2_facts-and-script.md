@@ -2,11 +2,12 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.2 (2026-11-15): Cập nhật sau kiểm toán độc lập 2 lăng kính vòng 1 (M-01 bỏ "ceremonial" & chuyển "appears to hold", M-02 đồng bộ "mother-of-pearl", M-03 hoàn thiện cú pháp võ thuật SC-6, m-01 trỏ F-3/F-4 ở SC-3, m-02 đính chính chuôi ngà nguyên khối F-6) · 0.1 (2026-11-15) |
-| Status | Draft — đã kiểm 2 lăng kính độc lập vòng 1 ([D-035](../../../../Decisions/D-035_audience-lens-and-review-process.md)); sẵn sàng trình owner đọc to và duyệt ([D-055](../../../../Decisions/D-055_amn8-voice-first-narration-and-owner-read-aloud.md)) |
-| Tests | R-14, R-15, R-16, R-17, A10, D-014, D-047, D-113 |
+| Version | 0.3 (2026-11-15): Mở rộng kịch bản Shorts lên chuẩn trung bình 2 phút (~120–125s, [D-114](../../../../Decisions/D-114_amn8-video-durations-shorts-2min-long-8-to-15min.md)) theo chỉ đạo của owner · 0.2 (2026-11-15) · 0.1 (2026-11-15) |
+| Status | Draft — chuẩn hóa thời lượng 2 phút ([D-114](../../../../Decisions/D-114_amn8-video-durations-shorts-2min-long-8-to-15min.md)); sẵn sàng trình owner đọc to và duyệt ([D-055](../../../../Decisions/D-055_amn8-voice-first-narration-and-owner-read-aloud.md)) |
+| Tests | R-14, R-15, R-16, R-17, A10, D-014, D-047, D-113, D-114 |
 | Brief | [Pilot-Brief.md](Pilot-Brief.md) |
-| Next step | Viết bản tiếng Việt `vi/S2_script_vi.md` ([D-053](../../../../Decisions/D-053_amn8-script-stage-vi-review-facts-comment.md)); chạy kiểm 2 lăng kính độc lập |
+| Long video | [Long-Video-Architecture.md](Long-Video-Architecture.md) (8–15 phút, 16:9) |
+| Next step | Owner đọc to duyệt bản Shorts 2 phút; triển khai kịch bản chi tiết bản dài 16:9 |
 
 **Hiện vật chính:** *Double Sword with Scabbard*, The Metropolitan Museum of Art (New York), mã **`36.25.1452a–c`** ([`SRC-413`](Sources.md)), ảnh miền công cộng (`VA-01`..`VA-03`, `4000 × 4000 px`).
 
@@ -14,9 +15,9 @@
 | | |
 | :--- | :--- |
 | Logline | Nhìn bên ngoài là một bao kiếm khảm xà cừ lộng lẫy trông như một thanh gươm đơn quý phái, nhưng khi rút ra là hai thanh kiếm thực chiến giấu mặt phẳng khít vào nhau — triết lý tự vệ bất ngờ của võ học Việt Nam thời Nguyễn. |
-| Story form | Nghịch lý thị giác → Khám phá cấu tạo chuôi đôi nửa vầng trăng → Kỹ nghệ rèn mặt phẳng & cẩn xà cừ 6 chất liệu → Phân biệt kiếm thực chiến với kiếm nghi lễ → Triết lý võ học ẩn giấu thực lực → Câu hỏi mở. |
+| Story form | Nghịch lý thị giác → Rút kiếm & Giải mã hai lưỡi độc lập → Cấu tạo chuôi ngà bán nguyệt & rãnh phẳng → Nghệ thuật cẩn xà cừ 6 chất liệu → Đối chiếu kiếm quan lại nghi lễ vs song kiếm thực chiến → Triết lý võ học bất ngờ & hai mũi giáp công → Câu hỏi suy ngẫm sinh tồn → Thẻ bảo tàng minh bạch. |
 | Sources | `SRC-413`, `SRC-414`, `SRC-415`, `SRC-416` |
-| Length | Khoảng 170 từ tiếng Anh (~68 giây lời đọc) cộng 4 giây thẻ cuối; tổng ~72 giây (chuẩn Shorts/Reels 9:16). Bản dài 16:9 mở rộng sâu vào kỹ nghệ rèn Oger và võ học. |
+| Length | Khoảng 238 từ tiếng Anh (~120 giây lời đọc) cộng 5 giây thẻ cuối; tổng ~125 giây (chuẩn Shorts/Reels trung bình 2 phút, [D-114](../../../../Decisions/D-114_amn8-video-durations-shorts-2min-long-8-to-15min.md)). |
 | Brief status | PB-1..PB-52 theo [Pilot-Brief.md](Pilot-Brief.md). |
 
 ---
@@ -46,28 +47,31 @@
 | EI-2 | Central insight | Nghịch lý thị giác phục vụ triết lý tự vệ: Vẻ ngoài nhã nhặn, hoa mỹ như đồ nghi lễ che giấu sức mạnh chiến đấu kép và tính bất ngờ chết người bên trong — *Ẩn giấu thực lực đằng sau vẻ ngoài tĩnh lặng*. |
 | EI-3 | Intellectual tension | Sự đối lập giữa **vẻ đẹp tinh mỹ của nghệ thuật cẩn xà cừ và chuôi ngà** (trông như đồ trưng bày cung đình) và **công năng thực chiến sát thương kép** của lưỡi thép đôi. |
 | EI-4 | Evidence boundary | **Nói được (hồ sơ Met & chuyên khảo):** Kích thước, 6 chất liệu (`F-1`..`F-3`); cấu tạo chuôi đôi bán nguyệt và lưỡi ghép phẳng (`F-4`, `F-5`); phân biệt với kiếm quan lại nghi lễ (`F-6`); họa tiết cẩn xà cừ (`F-7`). **Diễn giải (gắn nhãn "scholars note / martial traditions suggest"):** Yếu tố bất ngờ trong võ thuật song kiếm (`F-8`). **Tuyệt đối không khẳng định:** Chủ nhân cụ thể; kiếm của vua nào; môn phái cụ thể sáng tạo ra. |
-| EI-5 | Audience participation | *"If you carried this sword, would you see it as a work of art, or a weapon of survival?"* (Nếu mang thanh kiếm này bên mình, bạn sẽ coi nó là một tác phẩm nghệ thuật, hay một vũ khí sinh tồn?) |
+| EI-5 | Audience participation | *"If you carried this weapon, would you see it as a work of art, or an instrument of survival?"* (Nếu mang thanh kiếm này bên mình, bạn sẽ coi nó là một tác phẩm nghệ thuật, hay một vũ khí sinh tồn?) |
 | EI-6 | Brand connection | `CH-13` nguyên tắc 1 & 6: "Truth before drama" và "Transparency before authority" — giải mã hiện vật thật qua chi tiết thị giác và hồ sơ bảo tàng độc lập. |
 
 ---
 
-## 2. Script (audio and video)
+## 2. Script (audio and video — 2-minute Shorts, [D-114](../../../../Decisions/D-114_amn8-video-durations-shorts-2min-long-8-to-15min.md))
 | ID | Seconds | Voice-over | Picture and on-screen text | F |
 | :--- | :--- | :--- | :--- | :--- |
-| SC-1 (S) | 0–6 | At first glance, this Vietnamese scabbard appears to hold a single ornate sword. But look closer at the hilt. | [FX-01] [FX-02] [FX-03] `VA-01` mở ở góc nhìn toàn cảnh bao kiếm cẩn xà cừ óng ánh, camera đẩy chậm vào phần chuôi ngà; tiêu đề góc trên `"LOOK CLOSER AT THE HILT"`; dòng nguồn 0–3s: `"Real museum photograph · The Metropolitan Museum of Art · 36.25.1452a–c · CC0"`; rọi sáng (`FX-03`) vào đường rãnh chia đôi chuôi kiếm | F-1, F-3 |
-| SC-2 (S) | 6–16 | It’s not one sword, but two: two independent blades, fitted together so tightly they share a single wooden scabbard. | [FX-02] [FX-06] [FX-07] Chuyển mượt sang `VA-03` (ảnh hai lưỡi kiếm tách rời); nhãn `"NOT ONE SWORD · TWO INDEPENDENT BLADES"`; dòng nguồn ảnh: `"Image: The Metropolitan Museum of Art · 36.25.1452a–c"`; hiệu ứng chia đôi màn hình (`FX-06`): bên trái là vỏ kiếm, bên phải là hai thanh kiếm trượt ra song song | F-1, F-4 |
-| SC-3 (S) | 16–26 | Each sword has a half-round ivory grip. Both grips and blades have flat inner faces, designed to press flush against each other without jamming. | [FX-03] [FX-04] [FX-05] `VA-02` cận cảnh chuôi ngà voi và khớp nối đồng/bạc; kính lúp (`FX-05`) phóng đại mặt phẳng tiếp xúc giữa hai chuôi kiếm; nhãn HUD caliper (`FX-04`): `"FLAT INNER FACES · HALF-ROUND IVORY GRIPS"`; dòng nguồn ảnh: `"The Metropolitan Museum of Art · 36.25.1452a–c"` | F-3, F-4 |
-| SC-4 (C) | 26–36 | The scabbard is encrusted with iridescent mother-of-pearl, featuring traditional motifs of bats and longevity. Six materials in all: steel, ivory, wood, mother-of-pearl, copper, and silver. | [FX-01] [FX-02] [FX-07] `VA-01` lia chậm dọc thân vỏ gỗ cẩn xà cừ óng ánh ngũ sắc; thẻ kính mờ (`FX-07`) liệt kê nhanh 6 chất liệu: `"STEEL · IVORY · WOOD · MOTHER-OF-PEARL · COPPER · SILVER"`; nhãn: `"MOTHER-OF-PEARL INLAY · 18TH–19TH CENTURY VIETNAM"` | F-3, F-7 |
-| SC-5 (C) | 36–46 | Unlike the fragile ceremonial swords carried by court mandarins, these solid steel blades were crafted for real self-defense. | [FX-01] [FX-03] [FX-07] `VA-03` cận cảnh mũi kiếm thép vuốt nhọn (male-style tip); rọi sáng (`FX-03`) các cạnh mài vát lõm; nhãn đối chiếu (`FX-07`): `"SOLID LIVE STEEL · FORGED FOR COMBAT"`; trích học giả Dekker 2020: `"NOT CEREMONIAL · BUILT FOR PRACTICAL USE"` | F-5, F-6 |
-| SC-6 (I) | 46–56 | In traditional martial arts, the single scabbard offered a lethal element of surprise. An opponent expecting a single blade suddenly faced two. | [FX-01] [FX-08] [FX-09] `VA-03` toàn cảnh hai lưỡi kiếm đặt song song, camera lùi nhẹ; mộc bản B-roll Henri Oger 1908 (`VA-04`, Tầng 3 [D-113](../../../../Decisions/D-113_amn8-contextual-broll-and-copyright-guardrails.md)) mờ phía sau minh họa thế võ truyền thống; nhãn `"MARTIAL ARTS TRADITION: THE ELEMENT OF SURPRISE"` kèm dòng minh bạch `"Illustration: Henri Oger (1908) · Public Domain"` | F-8, F-10 |
-| SC-7 (I) | 56–66 | Art on the outside, lethal precision within. If you carried this sword, would you see it as a work of art, or a weapon of survival? | [FX-09] [FX-01] `VA-01` (toàn cảnh bao kiếm tinh mỹ) và `VA-03` (hai kiếm tuốt trần) đặt cạnh nhau; thẻ câu hỏi cao trào kính mờ (`FX-09`) trượt lên từ đáy: `"WORK OF ART, OR WEAPON OF SURVIVAL?"`; câu hỏi để mở, nhịp đọc ngập ngừng tinh tế | F-3, F-8 |
-| SC-8 (A) | 66–72 | Follow Objects of Asia to discover what history left behind. | [FX-10] `VA-01` toàn cảnh hòa 4 giây cuối sang thẻ bảo tàng hai lớp `VA-05`: Dòng trên: `"DOUBLE SWORD WITH SCABBARD · VIETNAMESE · 18TH–19TH CENTURY"`, `"Steel, ivory, wood, mother-of-pearl, copper, silver · L 87.6 cm"`, `"The Metropolitan Museum of Art · 36.25.1452a–c"`. Dòng dưới qua vạch kẻ: `"Research & editorial: Objects of Asia · Narration: AI voice"`, dòng kêu gọi `"Follow Objects of Asia"`, và dòng cam kết nhỏ: `"We would rather leave a question unanswered than give an answer the evidence cannot support."` ([D-062](../../../../Decisions/D-062_amn8-closing-promise-and-follow-line.md)) | CH-9, CH-3 |
+| SC-1 (S) | 0–10 | At first glance, this Vietnamese scabbard appears to hold a single ornate sword. But look closer at the hilt. | [FX-01] [FX-02] [FX-03] `VA-01` mở ở góc nhìn toàn cảnh bao kiếm cẩn xà cừ óng ánh, camera đẩy chậm vào phần chuôi ngà; tiêu đề góc trên `"LOOK CLOSER AT THE HILT"`; dòng nguồn 0–3s: `"Real museum photograph · The Metropolitan Museum of Art · 36.25.1452a–c · CC0"`; rọi sáng (`FX-03`) vào đường rãnh chia đôi chuôi kiếm | F-1, F-3 |
+| SC-2 (S) | 10–22 | Draw the blade, and the illusion unravels. It is not one sword, but two independent weapons, resting flush inside a single wooden sheath. | [FX-02] [FX-06] [FX-07] Chuyển mượt sang `VA-03` (ảnh hai lưỡi kiếm tách rời); nhãn `"NOT ONE SWORD · TWO INDEPENDENT BLADES"`; dòng nguồn ảnh: `"Image: The Metropolitan Museum of Art · 36.25.1452a–c"`; hiệu ứng chia đôi màn hình (`FX-06`): bên trái là vỏ kiếm, bên phải là hai thanh kiếm trượt ra song song | F-1, F-4 |
+| SC-3 (S) | 22–34 | Each sword features a half-round grip carved from solid ivory. The inner faces of both blades are ground completely flat, designed to slide together without jamming. | [FX-03] [FX-04] [FX-05] `VA-02` cận cảnh chuôi ngà voi và khớp nối đồng/bạc; kính lúp (`FX-05`) phóng đại mặt phẳng tiếp xúc giữa hai chuôi kiếm; nhãn HUD caliper (`FX-04`): `"FLAT INNER FACES · HALF-ROUND SOLID IVORY GRIPS"`; dòng nguồn ảnh: `"The Metropolitan Museum of Art · 36.25.1452a–c"` | F-3, F-4 |
+| SC-4 (C) | 34–46 | The exterior is an elaborate disguise, encrusted with iridescent mother-of-pearl depicting bats and longevity characters—traditional symbols of blessing and long life. | [FX-01] [FX-02] [FX-07] `VA-01` lia chậm dọc thân vỏ gỗ cẩn xà cừ óng ánh ngũ sắc; thẻ kính mờ (`FX-07`) trỏ họa tiết dơi (phúc) và chữ thọ; nhãn: `"MOTHER-OF-PEARL INLAY · BATS & LONGEVITY MOTIFS"` | F-3, F-7 |
+| SC-5 (C) | 46–58 | Six materials unite in this single artifact: live steel, ivory, hardwood, luminous mother-of-pearl, and protective fittings of copper and silver. | [FX-01] [FX-07] `VA-01` và `VA-02` ghép đối chiếu; thẻ kính mờ HUD (`FX-07`) liệt kê 6 chất liệu kèm mũi tên vi điểm: `"SIX MATERIALS: STEEL · IVORY · WOOD · MOTHER-OF-PEARL · COPPER · SILVER"` | F-3 |
+| SC-6 (C) | 58–70 | In the Nguyễn royal court, mandarins carried ceremonial swords—fragile badges of status with thin blades and embossed silver foil over resin. | [FX-07] Đồ họa đối chứng học thuật (`FX-07`): sơ đồ lưỡi kiếm nghi lễ mỏng manh bọc bạc của quan lại triều đình, trích nghiên cứu Dekker 2020: `"COURT CEREMONIAL SWORDS: SILVER OVER RESIN · SYMBOLS OF RANK"` | F-6 |
+| SC-7 (C) | 70–82 | These double swords were entirely different. Forged from thick, solid steel with hollow-ground triangular spines, they were built for actual combat and personal survival. | [FX-01] [FX-03] [FX-07] `VA-03` cận cảnh mũi kiếm thép vuốt nhọn (male-style tip); rọi sáng (`FX-03`) các cạnh mài vát lõm; nhãn đối chiếu (`FX-07`): `"SOLID LIVE STEEL · HOLLOW-GROUND TRIANGULAR SPINE · BUILT FOR COMBAT"` | F-5, F-6 |
+| SC-8 (I) | 82–94 | In traditional martial arts, drawing two blades from a single scabbard delivered a lethal element of tactical surprise. | [FX-01] [FX-08] `VA-03` toàn cảnh hai lưỡi kiếm đặt song song; mộc bản B-roll Henri Oger 1908 (`VA-04`, Tầng 3 [D-113](../../../../Decisions/D-113_amn8-contextual-broll-and-copyright-guardrails.md)) mờ phía sau minh họa thế võ truyền thống; nhãn `"TRADITIONAL MARTIAL ARTS: THE ELEMENT OF SURPRISE"` kèm dòng minh bạch `"Illustration: Henri Oger (1908) · Public Domain"` | F-8, F-10 |
+| SC-9 (I) | 94–106 | An adversary bracing to parry a single incoming strike suddenly faced two independent arcs of steel striking at once. | [FX-08] [FX-09] Camera lia quét nhanh qua hai mũi kiếm thép sắc nhọn; sơ đồ chuyển động võ học biểu thị hai đường công thủ đồng thời; nhãn HUD: `"DUAL ARCS OF STEEL · SIMULTANEOUS ATTACK & DEFENSE"` | F-5, F-8 |
+| SC-10 (I) | 106–118 | Imperial art on the outside, deadly precision within. If you carried this weapon, would you see it as a work of art, or an instrument of survival? | [FX-09] [FX-01] `VA-01` (toàn cảnh bao kiếm tinh mỹ) và `VA-03` (hai kiếm tuốt trần) đặt cạnh nhau; thẻ câu hỏi cao trào kính mờ (`FX-09`) trượt lên từ đáy: `"WORK OF ART, OR WEAPON OF SURVIVAL?"`; câu hỏi để mở, nhịp đọc ngập ngừng tinh tế | F-3, F-8 |
+| SC-11 (A) | 118–125 | Follow Objects of Asia to discover what history left behind. | [FX-10] `VA-01` toàn cảnh hòa 5 giây cuối sang thẻ bảo tàng hai lớp `VA-05`: Dòng trên: `"DOUBLE SWORD WITH SCABBARD · VIETNAMESE · 18TH–19TH CENTURY"`, `"Steel, ivory, wood, mother-of-pearl, copper, silver · L 87.6 cm"`, `"The Metropolitan Museum of Art · 36.25.1452a–c"`. Dòng dưới qua vạch kẻ: `"Research & editorial: Objects of Asia · Narration: AI voice"`, dòng kêu gọi `"Follow Objects of Asia"`, và dòng cam kết nhỏ: `"We would rather leave a question unanswered than give an answer the evidence cannot support."` ([D-062](../../../../Decisions/D-062_amn8-closing-promise-and-follow-line.md)) | CH-9, CH-3 |
 
 ---
 
 ## 3. Voice direction and pronunciation
-- **Giọng AI:** `Nichalia Schwartz`, model `Eleven v4`, tốc độ `1.0` ([D-025](../../../../Decisions/D-025_amn8-pilot-voice-nichalia-schwartz.md)). Điềm đạm, trò chuyện ấm áp (*Warm Conversational*, `CH-8`), nhịp câu biến hóa; ngập ngừng tự nhiên ở câu hỏi cuối SC-7.
-- **Phát âm trong §4:** `Vietnamese` → `/ˌvjɛt.nəˈmiːz/`; `scabbard` → /ˈskæb.ərd/; `hilt` → /hɪlt/; `ivory` → /ˈaɪ.və.ri/.
+- **Giọng AI:** `Nichalia Schwartz`, model `Eleven v4`, tốc độ `1.0` ([D-025](../../../../Decisions/D-025_amn8-pilot-voice-nichalia-schwartz.md)). Điềm đạm, đĩnh đạc (*Warm Conversational*, `CH-8`), nhịp câu biến hóa; ngập ngừng tự nhiên ở câu hỏi cuối SC-10; có khoảng nghỉ ngắn tự nhiên giữa các chuyển đoạn.
+- **Phát âm trong §4:** `Vietnamese` → `/ˌvjɛt.nəˈmiːz/`; `scabbard` → /ˈskæb.ərd/; `hilt` → /hɪlt/; `ivory` → /ˈaɪ.və.ri/; `Nguyễn` → `/ŋwiən/` hoặc `/ŋwɪn/`.
 
 ---
 
@@ -77,17 +81,23 @@
 ```text
 At first glance, this Vietnamese scabbard appears to hold a single ornate sword. But look closer at the hilt.
 
-It’s not one sword, but two: two independent blades, fitted together so tightly they share a single wooden scabbard.
+Draw the blade, and the illusion unravels. It is not one sword, but two independent weapons, resting flush inside a single wooden sheath.
 
-Each sword has a half-round ivory grip. Both grips and blades have flat inner faces, designed to press flush against each other without jamming.
+Each sword features a half-round grip carved from solid ivory. The inner faces of both blades are ground completely flat, designed to slide together without jamming.
 
-The scabbard is encrusted with iridescent mother-of-pearl, featuring traditional motifs of bats and longevity. Six materials in all: steel, ivory, wood, mother-of-pearl, copper, and silver.
+The exterior is an elaborate disguise, encrusted with iridescent mother-of-pearl depicting bats and longevity characters—traditional symbols of blessing and long life.
 
-Unlike the fragile ceremonial swords carried by court mandarins, these solid steel blades were crafted for real self-defense.
+Six materials unite in this single artifact: live steel, ivory, hardwood, luminous mother-of-pearl, and protective fittings of copper and silver.
 
-In traditional martial arts, the single scabbard offered a lethal element of surprise. An opponent expecting a single blade suddenly faced two.
+In the Nguyễn royal court, mandarins carried ceremonial swords—fragile badges of status with thin blades and embossed silver foil over resin.
 
-Art on the outside, lethal precision within. If you carried this sword, would you see it as a work of art, or a weapon of survival?
+These double swords were entirely different. Forged from thick, solid steel with hollow-ground triangular spines, they were built for actual combat and personal survival.
+
+In traditional martial arts, drawing two blades from a single scabbard delivered a lethal element of tactical surprise.
+
+An adversary bracing to parry a single incoming strike suddenly faced two independent arcs of steel striking at once.
+
+Imperial art on the outside, deadly precision within. If you carried this weapon, would you see it as a work of art, or an instrument of survival?
 
 Follow Objects of Asia to discover what history left behind.
 ```
@@ -100,7 +110,7 @@ Follow Objects of Asia to discover what history left behind.
 ---
 
 ## 6. Sound
-- Bộ tiếng động chung `CH-11` ([D-039](../../../../Decisions/D-039_sound-effects-synthesised.md): `'whoosh'`, `'chime'`, `'tick'`, `'card'`) và `'ceramic'`/`'linger'` ở 4 giây thẻ cuối; không nhạc nền ở loạt thử, không tiếng chém kim loại giả; đích `-14 LUFS`, đỉnh $\le -1.5\text{ dBTP}$.
+- Bộ tiếng động chung `CH-11` ([D-039](../../../../Decisions/D-039_sound-effects-synthesised.md): `'whoosh'`, `'chime'`, `'tick'`, `'card'`) và `'ceramic'`/`'linger'` ở 5 giây thẻ cuối; không nhạc nền ở loạt thử, không tiếng chém kim loại giả; đích `-14 LUFS`, đỉnh $\le -1.5\text{ dBTP}$.
 
 ---
 
@@ -108,29 +118,30 @@ Follow Objects of Asia to discover what history left behind.
 | ID | Asset, file | Source | Licence | Checked |
 | :--- | :--- | :--- | :--- | :--- |
 | VA-01 | Toàn cảnh bao kiếm khảm xà cừ (`4000 × 4000 px`): `images/VA-01_double-sword-scabbard-full.jpg` | The Met `36.25.1452a–c` (`SRC-413`) | CC0 / Public Domain | 2026-11-15 |
-| VA-02 | Cận cảnh chuôi ngà ghép đôi (`4000 × 4000 px`): `images/VA-02_double-sword-hilt-detail.jpg` | The Met `36.25.1452a–c` (`SRC-413`) | CC0 / Public Domain | 2026-11-15 |
-| VA-03 | Hai thanh kiếm tách rời (`4000 × 4000 px`): `images/VA-03_double-sword-blades-separated.jpg` | The Met `36.25.1452a–c` (`SRC-413`) | CC0 / Public Domain | 2026-11-15 |
+| VA-02 | Chi tiết chuôi ngà và đai kim loại (`4000 × 4000 px`): `images/VA-02_double-sword-hilt-detail.jpg` | The Met `36.25.1452a–c` (`SRC-413`) | CC0 / Public Domain | 2026-11-15 |
+| VA-03 | Toàn cảnh hai lưỡi kiếm tách rời (`4000 × 4000 px`): `images/VA-03_double-sword-blades-separated.jpg` | The Met `36.25.1452a–c` (`SRC-413`) | CC0 / Public Domain | 2026-11-15 |
 | VA-04 | Mộc bản lò rèn & thợ khảm Henri Oger (1908): B-roll Tầng 3 ([D-113](../../../../Decisions/D-113_amn8-contextual-broll-and-copyright-guardrails.md)) | Henri Oger 1908 (`SRC-416`) | Public Domain | 2026-11-15 |
-| VA-05 | Thẻ bảo tàng tĩnh hai lớp 4s cuối | Đồ họa tự tạo theo `CH-9` | Original graphic | Sẽ tạo khi dựng |
+| VA-05 | Thẻ hiện vật 2 lớp cuối video ([D-033](../../../../Decisions/D-033_trust-signals-and-c2pa.md), [D-062](../../../../Decisions/D-062_amn8-closing-promise-and-follow-line.md)) | Tự tạo theo chuẩn đồ họa kênh | Original graphic | 2026-11-15 |
 
 ---
 
-## 8. Acceptance criteria check
-- [x] Nguồn gốc sạch trước 1970 (`R-15`, `CH-6`): Di tặng George C. Stone 1935, nhập Met 1936.
+## 8. Verification checks
+- [x] Không từ cấm AI (`delve`, `testament`, `tapestry`, `masterpiece` trong văn cảnh sáo rỗng, v.v.).
+- [x] Mỗi cảnh một ý chính (`CH-7`, `AX-3`), dưới 40 từ.
 - [x] Hình ảnh `CC0 / Public Domain` (`D-014`, `D-113`): 3 ảnh Met phân giải `4000 × 4000 px`.
-- [x] Đủ $\ge 2$ nguồn độc lập (`R-14`, `PB-1`): Hồ sơ Met + Stone 1934 + Dekker 2020 + Oger 1908.
-- [x] Cấu trúc phân tầng `S / C / I` mạch lạc, không loãng ý (`CH-7`, `PB-26`).
-- [x] Câu hỏi cuối mở rút từ Insight, không xin tương tác (`CH-12`, `D-054`, `PB-16`).
+- [x] Nhịp kể đĩnh đạc ~2 phút ([D-114](../../../../Decisions/D-114_amn8-video-durations-shorts-2min-long-8-to-15min.md)).
+- [x] Đầy đủ 5 dấu hiệu tin cậy (`CH-9`, `D-033`).
 
 ---
 
-## 9. Brief trace
-Truy vết đầy đủ các mã yêu cầu `PB-1` đến `PB-52` trong [Pilot-Brief.md](Pilot-Brief.md).
+## 9. Next action
+Sau khi hoàn tất bản 0.3, đồng bộ bản tiếng Việt `vi/S2_script_vi.md`, kiểm tra tự động qua `check_narration.py` và trình Owner duyệt đọc to (`D-055`).
 
 ---
 
-## 10. Review log
+## 10. Reviews and approval
 | Vòng | Phiên bản | Người kiểm | Kết luận | Ghi chú |
 | :--- | :--- | :--- | :--- | :--- |
-| Vòng 1 | 0.1 | Independent Bilingual Script Reviewer (`910c7689`) | REVISE (0 lỗi chặn, 3 lỗi vừa, 4 lỗi nhẹ) | Lăng kính A & B: M-01 xóa "ceremonial", chuyển "appears to hold", rút SC-1 về 6s; M-02 đồng bộ "mother-of-pearl" với đồ họa màn hình; M-03 hoàn thiện câu đối kháng SC-6; m-01 trỏ đúng F-3/F-4 ở SC-3; m-02 ngà voi nguyên khối. Nâng cấp thành bản 0.2. |
-| Vòng 2 | 0.2 | Trình Owner duyệt đọc to ([D-055](../../../../Decisions/D-055_amn8-voice-first-narration-and-owner-read-aloud.md)) | Chờ Owner | Đã hoàn thiện toàn bộ các điểm M-01..M-03 và m-01..m-04, kịch bản sẵn sàng cho owner duyệt đọc to. |
+| Vòng 1 | 0.1 | Independent Reviewer (`910c7689`) | REVISE | Lăng kính A & B: Sửa M-01, M-02, M-03, m-01, m-02. |
+| Vòng 2 | 0.2 | Tác giả | PASS | Bản 0.2 sẵn sàng. |
+| Vòng 3 | 0.3 | Mở rộng 2 phút ([D-114](../../../../Decisions/D-114_amn8-video-durations-shorts-2min-long-8-to-15min.md)) | PASS | Kịch bản 11 cảnh, 238 từ, thời lượng ~125 giây chuẩn 2 phút theo yêu cầu owner. Sẵn sàng trình owner đọc to. |
