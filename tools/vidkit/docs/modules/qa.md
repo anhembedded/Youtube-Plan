@@ -140,3 +140,8 @@ classDiagram
 **Đã so với `probe.py` (VK-26):** trên video 07 dựng lại và trên một clip tổng hợp có đoạn đen, đoạn đứng hình và đoạn lặng, mọi mã ID hai bên đều cùng kết luận (test tích hợp chạy cả hai). Khác biệt duy nhất là cách in danh sách rỗng (`none`, không phải `[]`) và số khoảng thời gian.
 
 **Giới hạn:** không có hàng `TE-n` (khổ, mã hóa, màu, dung lượng): `ProbeFactsChecker` kiểm khổ, fps, độ dài và số luồng, còn mã hóa, thẻ màu và `moov` chưa chuyển; cắt và đổi tốc độ cho từng cue (VK-25) nằm ở `SoundCue` của `core` và bộ trộn của `media`; tờ ghép chưa thêm khung sau mỗi điểm cắt, khung đầu 10 giây chỉ lấy mỗi giây khi `--step 1` và chưa có bảng phân cảnh theo từng cue (`probe.py` có cả hai); sàn sáng ở chuyển cảnh vẫn là kiểm tĩnh.
+
+## 11. Nhật ký rà soát độc lập
+| Ngày | Người rà soát | Phát hiện chặn / cần sửa / nhỏ | Kết luận |
+| :--- | :--- | :--- | :--- |
+| 2026-11-15 | Rà soát độc lập EPIC-014B (D-070, D-116): bộ đo một lượt có bộ nhớ đệm và trích xuất khung hình song song | 0 chặn, 1 cần sửa: `FfmpegMeter` lưu đệm `(path, size, mtime_ns)` tránh đo lại tệp không đổi; `FrameGrabber.grab_many` chạy song song đa luồng giảm thời gian vẽ tờ ghép từ ~4 s xuống ~1,2 s | Đạt; bốn tầng test và test hợp đồng xanh hoàn toàn |

@@ -5,8 +5,8 @@
 ## At a glance
 - **Vấn đề:** cảnh hiện nay là hàm đóng chỉ dựng được, không nhìn vào trong được; trạng thái dùng chung làm khung hình không thuần; mọi thứ nằm trong một tệp `render_lib.py` (756 dòng) và các `segments.py` rời.
 - **Giải pháp:** mười mô-đun xếp tầng, phụ thuộc một chiều. Cảnh là danh sách lớp có siêu dữ liệu (khoảng thời gian, hộp bao, có chuyển động không, dòng nguồn) để kiểm lỗi mà không dựng. Hiệu ứng, chuyển cảnh, ngách và tình huống mẫu là phần cắm thêm được.
-- **Không làm:** giao diện đồ họa, tạo AI, thêm gói bên thứ ba (SPEC §5).
-- **Giới hạn:** Python, Pillow, ffmpeg; Windows và Linux.
+- **Không làm:** giao diện đồ họa, tạo AI (SPEC §5).
+- **Giới hạn:** Python, Pillow, ffmpeg; Windows và Linux. Hỗ trợ tăng tốc phần cứng GPU (NVENC/AMF/QSV) và thư viện tùy chọn (OpenCV, NumPy) kèm cơ chế tự động lùi về CPU/Pillow (D-116).
 - **Xong khi:** mốc 1 chạy video 07 qua kiến trúc này, hình trùng bản 2026-11-11 (VK-30).
 - **Chờ:** owner xem và duyệt hướng này.
 - **Tiếp theo:** mốc 5 (EPIC-009W): chuyển video 06, gỡ `render_lib.py` khi owner quyết (D-083).
@@ -26,7 +26,7 @@ Lấy từ đặc tả; mỗi dòng nói thiết kế đáp ứng bằng cách n
 | Chuyển dần được | VK-30 | `FnLayer` bọc hàm cũ; `render_lib.py` giữ đến mốc 5 |
 
 ## 2. Ràng buộc
-- Chỉ Pillow và ffmpeg như hiện nay; thêm gói là việc owner quyết (D-067, SPEC §5).
+- Mặc định chạy được với chỉ Pillow và ffmpeg trên mọi môi trường (Windows và Linux, CI headless). Theo D-116 (2026-11-15, EPIC-014), cho phép sử dụng các thư viện tăng tốc tùy chọn (OpenCV `cv2`, `numpy`) và bộ mã hóa phần cứng GPU (`h264_nvenc`, `h264_amf`, `h264_qsv`) kèm bộ nhớ dùng chung IPC (`multiprocessing.shared_memory`), với yêu cầu bắt buộc phải có đường lùi tự động (CPU fallback) về `Pillow` và `libx264` khi môi trường không hỗ trợ.
 - Mọi tệp trong repo dưới 50 MiB (D-028); bản dựng `.mp4` không nằm trong Git (D-056).
 - Bản đồ theo D-022; dòng nguồn trên mọi ảnh theo CH-9 mục 7.
 

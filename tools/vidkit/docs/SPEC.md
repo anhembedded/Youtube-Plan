@@ -146,8 +146,8 @@ Mục N (nên có) làm khi mốc của nó còn chỗ; mục S (sau) không là
 ## 5. Ngoài phạm vi
 - Giao diện đồ họa xem trước (Remotion Studio, SRC-333): đã có dựng một khung (VK-02) và tờ ghép từng giây (VK-27).
 - Tạo ảnh, giọng, nhạc bằng AI; đăng bài; đọc số liệu kênh.
-- Thư viện bên thứ ba thay Pillow và ffmpeg (MoviePy, Editly, Remotion): thêm công cụ là việc owner quyết (Tier C của dự án) và chỉ cân nhắc khi đo được cái cản.
-- Chuyển cảnh GPU (Editly cần `headless-gl`, khó cài ở một số máy, SRC-334).
+- Thư viện bên thứ ba thay Pillow và ffmpeg (MoviePy, Editly, Remotion): thêm công cụ là việc owner quyết (Tier C của dự án). Theo D-116, cho phép OpenCV (`cv2`) và `numpy` cho việc lấy mẫu và hòa trộn ảnh tăng tốc, với bắt buộc tự động lùi về Pillow tiêu chuẩn trên môi trường không cài đặt.
+- Chuyển cảnh GPU phụ thuộc framework nặng (như `headless-gl`, SRC-334): dùng mã hóa phần cứng nhẹ qua FFmpeg (NVENC/AMF/QSV) và IPC shared memory (EPIC-014, D-116).
 - C++: chỉ cân nhắc cho hàm đo được là chỗ chậm (D-067 §3 mục 5).
 
 ## 6. Chờ và tiếp theo

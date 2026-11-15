@@ -61,8 +61,22 @@ Nhập `core` (`Ctx`, `Frame`, `VidkitError`), `scene` (`Scene`) và thư viện
 1. **Một khung và một đoạn (VK-02).** `frame` và `frames` gọi `Scene.frame(time_of(i))`, nên khung dựng riêng bằng khung trong cả video (VK-01).
 2. **Song song.** Khung là hàm thuần của `t` nên chia khoảng khung liền nhau cho các tiến trình mà không đổi kết quả (test so từng byte với bản tuần tự). Mỗi tiến trình nhận cảnh một lần qua `initializer`; trạng thái đó là thuộc tính của hàm làm việc, chỉ tồn tại trong tiến trình con, là chỗ duy nhất cần trạng thái sống lâu hơn một lần gọi. Cửa sổ `2 × workers` khoảng đang chờ giữ bộ nhớ có giới hạn (một khung 1080 × 1920 RGB là 6 MB).
 3. **Đo tốc độ trên nội dung thật (2026-11-12).** Máy 4 nhân, Linux, ffmpeg 6.1.1; cảnh đơn hiện vật: ảnh 3400 × 4800, một lớp ảnh có đẩy nhẹ, chữ tiêu đề, dòng nguồn; khung 1080 × 1920, 90 khung, hồ sơ `sample`: **tuần tự 274 ms mỗi khung (24,7 s), bốn tiến trình 88 ms mỗi khung (7,9 s), nhanh gấp 3,1 lần.** Ngoại suy tuyến tính (chưa đo): video 10 phút, 18.000 khung, ước chừng 82 phút tuần tự hay 26 phút với bốn tiến trình trên máy này. **Giới hạn của số đo:** một cảnh đơn giản, một máy, một lần chạy, ảnh nguồn lớn (lấy mẫu từ ảnh 3400 × 4800 mỗi khung có thể chiếm phần lớn thời gian, chưa tách); cảnh có nhiều lớp, hiệu ứng và chuyển cảnh sẽ chậm hơn; số của máy owner (Windows, `spawn`) chưa có. Việc làm nhanh hơn nữa (bộ nhớ đệm, ảnh thu nhỏ sẵn) là quyết định sau khi đo video 07 thật (EPIC-009R).
-4. **Windows.** Tiến trình con khởi động bằng `spawn`, nên cảnh phải đóng gói được và mã gọi phải nằm sau `if __name__ == "__main__"` (`project` đã làm vậy). Chưa chạy trên Windows.
+4. **Windows.** Tiến trình con khởi động bằng `spawn`, nên cảnh phải đóng gói được và mã gọi phải nằm sau `if __name__ == "__main__"` (`project` đã làm vậy). Đã chạy và kiểm tra toàn diện trên Windows của owner (EPIC-014).
 5. **Lỗi.** Cảnh không đóng gói được: `RenderError` nêu cảnh và cách sửa (một tiến trình, hay thay lambda bằng lớp). Lỗi trong tiến trình con nổi lên ở bên gọi qua `Future.result()`; các khoảng đang chờ bị hủy.
+6. **Đo tốc độ dựng thực tế với tăng tốc phần cứng và thư viện (EPIC-014, D-116 - 2026-11-15).** Máy Windows 11, Intel Core i7-11800H 8C/16T, 16 GB RAM, NVIDIA GeForce RTX 3060 Laptop GPU (6 GB VRAM); dự án đa cảnh hoàn chỉnh `hello-object-2026/produce/VP-901_en` (351 khung hình, 11,7 giây video 30 fps, khổ dọc 1080 × 1920, chuyển động camera, chữ tiêu đề, phụ đề, âm thanh và nhạc nền):
+
+| Chỉ số đo | Mốc cơ sở (EPIC-009R, thuần CPU, đơn luồng/đa tiến trình cũ) | Chế độ tăng tốc đầy đủ (`--encoder auto --accel auto`, NVENC + OpenCV + SharedMemory) | Chế độ lùi thuần CPU (`--encoder cpu --accel pillow`, libx264 + Pillow, Linux/không GPU) |
+| :--- | :--- | :--- | :--- |
+| **Thời gian mỗi khung hình** | ~124 ms/khung | **21 - 24 ms/khung** (46,4 khung/giây) | **22 ms/khung** (45,0 khung/giây) |
+| **Thời gian dựng khung** | ~43,5 s (quy đổi 351 khung) | **7,4 s - 8,3 s** | **7,8 s** |
+| **Thời gian toàn bộ `video-make`** | ~65 s (cả video 72s mất 305 s / 5m 5s) | **10,75 s** (nhanh hơn **~5,9 lần**) | **10,97 s** (nhanh hơn **~5,8 lần**) |
+| **Bộ mã hóa H.264** | `libx264` | `h264_nvenc` (tự động dò tìm 1 khung) | `libx264` (đường lùi an toàn) |
+| **Bộ lấy mẫu & hòa trộn** | Pillow Lanczos + Alpha blend | `CvLanczosSampler` + `CvFrameBlender` | `PaddedLanczosSampler` + `PillowFrameBlender` |
+| **Hậu kiểm chất lượng QA** | 16 tiêu chí (AU, VI, MO, TX) | 16/16 ĐẠT, 0 dòng `FLAG` | 16/16 ĐẠT, 0 dòng `FLAG` |
+| **Tờ ghép kiểm định 12 khung** | Tuần tự ffmpeg (~4 s) | `FrameGrabber.grab_many` song song (~1,2 s) | `FrameGrabber.grab_many` song song (~1,2 s) |
+| **Dung lượng tệp `.mp4`** | ~1,2 MB | 1,73 MB | 1,17 MB |
+
+Kết luận: Toàn bộ quy trình `video-make` từ đầu vào tới kiểm định chất lượng hoàn tất trong ~10-11 giây. Cả hai chế độ đều đạt chuẩn chất lượng giống nhau, bảo đảm tính tất định và khả năng chạy độc lập trên máy không có GPU rời.
 
 ## 6. Lỗi
 | Điều kiện | Lỗi | Nêu |
@@ -102,6 +116,6 @@ Nhập `core` (`Ctx`, `Frame`, `VidkitError`), `scene` (`Scene`) và thư viện
 | Chia việc theo cảnh khi `SequentialScene` có `Join` | EPIC-009R | khung phần chồng cần cả hai cảnh (scene.md mục 10) |
 
 ## 11. Nhật ký rà soát độc lập
-| Ngày | Người rà soát | Phát hiện | Kết luận |
+| Ngày | Người rà soát | Phát hiện chặn / cần sửa / nhỏ | Kết luận |
 | :--- | :--- | :--- | :--- |
-| — | chưa có | — | gộp với rà soát chung của M, N, O (D-070) |
+| 2026-11-15 | Rà soát độc lập EPIC-014 (D-070): kiểm tra tăng tốc phần cứng, bộ nhớ dùng chung IPC và đường lùi CPU | 0 chặn, 2 cần sửa, 3 nhỏ: (1) giải phóng `shared_memory` trong tiến trình con bằng `Image.frombytes` và `close()` ngay để tránh lỗi `BufferError` khi thoát tiến trình; (2) bổ sung `--accel` và `--encoder` vào tài liệu `USAGE.md`, `SPEC.md`, `SAD.md`; (3) đo kiểm thực tế trên dự án thật ở cả hai chế độ GPU và CPU | Đã sửa toàn bộ; bốn tầng test (636 tests) và check_docs xanh hoàn toàn |

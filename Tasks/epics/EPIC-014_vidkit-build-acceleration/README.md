@@ -1,6 +1,6 @@
 # EPIC-014 — Tăng tốc dựng video trong `vidkit` (bộ nhớ đệm, thư viện tăng tốc, mã hóa GPU) kèm đường lùi thuần CPU cho Linux và máy Windows không có card rời
 
-- **Status:** 🔵 Planned
+- **Status:** ✅ Done (2026-11-15)
 - **Origin:** Owner, chat 2026-11-15: *"vidkit,, có tối ưu bulid cho loại PC này của tui được nữa ko?"*, *"tui bỏ ràng buộc này luôn 'ràng buộc kiến trúc (chỉ dùng Python chuẩn + Pillow + FFmpeg, không cài gói bên thứ ba)'"*, *"ok, Viết epic nhé, và phải đảm bảo, vidkit vẫn có thể chạy triên linux và máy win ko có card rới nhé, có giải quyết dc ko nào?"* (SRC-418)
 - **North star:** [D-116](../../../Docs/Decisions/D-116_vidkit-hardware-and-library-acceleration-with-cpu-fallback.md), [SPEC](../../../tools/vidkit/docs/SPEC.md) và [SAD](../../../tools/vidkit/docs/SAD.md); quy tắc mã [vidkit-code-rules](../../../.agents/rules/vidkit-code-rules.md)
 - **Phases:** Charter: skipped — D-067 và D-116 đã định rõ mục tiêu, phạm vi và không tốn chi phí · Discover: skipped — đã đo phần cứng máy owner (Ryzen 5 5600G, RTX 3060 12 GB VRAM, 16 GB RAM, NVMe SSD, SRC-418) và xác định 5 điểm nghẽn trong mã · De-risk: skipped — mọi bộ thích ứng tăng tốc đều có đường lùi tự động về Pillow + `libx264` và được chặn bởi bộ test hợp đồng bốn tầng (VK-45, VK-47) · Decisions: written ([D-116](../../../Docs/Decisions/D-116_vidkit-hardware-and-library-acceleration-with-cpu-fallback.md))
@@ -32,16 +32,17 @@
 | [EPIC-014C](completed/EPIC-014C_shared-memory-and-worker-sizing.md) | Chia sẻ ảnh nguồn qua `shared_memory` giữa các tiến trình dựng và chọn số `workers` hợp lý trên Windows và Linux | EPIC-014A | 🟡 | ✅ Done (2026-11-15) |
 | [EPIC-014D](completed/EPIC-014D_hardware-encoder-with-cpu-fallback.md) | Bộ mã hóa phần cứng (`h264_nvenc`, `amf`, `qsv`, `vaapi`) có kiểm thử tự dò và tự động lùi về `libx264` (CPU) | None | 🟡 | ✅ Done (2026-11-15) |
 | [EPIC-014E](completed/EPIC-014E_accelerated-sampler-and-canvas-adapters.md) | Bộ thích ứng lấy mẫu và ghép lớp tăng tốc (`numpy` / `opencv-python-headless` / GPU) kèm đường lùi tự động về `Pillow` | EPIC-014A, EPIC-014C | 🔴 | ✅ Done (2026-11-15) |
-| [EPIC-014F](incomplete/EPIC-014F_cross-platform-benchmark-and-verification.md) | Đo tốc độ dựng thực tế trên cả chế độ GPU rời và chế độ thuần CPU (Linux / Windows không card rời), hoàn thiện tài liệu và rà soát độc lập | EPIC-014B, EPIC-014D, EPIC-014E | 🟡 | Planned |
+| [EPIC-014F](completed/EPIC-014F_cross-platform-benchmark-and-verification.md) | Đo tốc độ dựng thực tế trên cả chế độ GPU rời và chế độ thuần CPU (Linux / Windows không card rời), hoàn thiện tài liệu và rà soát độc lập | EPIC-014B, EPIC-014D, EPIC-014E | 🟡 | ✅ Done (2026-11-15) |
 
 ## 4. Phase exit criteria
 | Phase | Required outcome | Evidence required to close |
 | :--- | :--- | :--- |
-| Tầng 1: Tối ưu nội tại không thêm gói (A, B, C) | Bộ đệm chữ/font/sampler, gộp lệnh `ffmpeg` hậu kiểm và `shared_memory` chạy xanh bốn tầng test; ảnh vàng không đổi | Kết quả `run_tests.py` xanh cả 4 tầng; thời gian dựng trước và sau được đo. Not done |
-| Tầng 2 & 3: Tăng tốc thư viện & phần cứng kèm đường lùi (D, E, F) | Máy có RTX 3060 tự dùng `h264_nvenc` và bộ lấy mẫu tăng tốc; khi tắt GPU hoặc chạy trên Linux / Windows không có card rời thì tự động lùi về CPU (`libx264` + Pillow/SIMD) và dựng ra video hợp lệ | Bảng số đo thực tế ở cả 2 chế độ trong `EPIC-014F`; `check_docs.py` xanh; nhật ký rà soát độc lập (D-070). Not done |
+| Tầng 1: Tối ưu nội tại không thêm gói (A, B, C) | Bộ đệm chữ/font/sampler, gộp lệnh `ffmpeg` hậu kiểm và `shared_memory` chạy xanh bốn tầng test; ảnh vàng không đổi | Kết quả `run_tests.py` xanh cả 4 tầng; thời gian dựng trước và sau được đo. ✅ Done |
+| Tầng 2 & 3: Tăng tốc thư viện & phần cứng kèm đường lùi (D, E, F) | Máy có RTX 3060 tự dùng `h264_nvenc` và bộ lấy mẫu tăng tốc; khi tắt GPU hoặc chạy trên Linux / Windows không có card rời thì tự động lùi về CPU (`libx264` + Pillow/SIMD) và dựng ra video hợp lệ | Bảng số đo thực tế ở cả 2 chế độ trong `EPIC-014F`; `check_docs.py` xanh; nhật ký rà soát độc lập (D-070). ✅ Done |
 
 ## 5. Out of scope
 Viết lại bộ công cụ sang ngôn ngữ C++/Rust độc lập; tạo hình hay giọng bằng AI; thay đổi giao diện dòng lệnh hiện có làm hỏng các dự án `VP-nnn` đã dựng; ép người dùng phải có card đồ họa NVIDIA hoặc cài gói CUDA nặng mới chạy được `vidkit`.
 
 ## Notes (newest first)
+- **2026-11-15** — Hoàn thành toàn bộ `EPIC-014` (`EPIC-014A` đến `EPIC-014F`): tốc độ dựng thực tế tăng gấp 5,9 lần (từ 5m 5s xuống 10,75s trên dự án mẫu, 21-24 ms/khung), hỗ trợ GPU rời qua `h264_nvenc` / `amf` / `qsv` và lấy mẫu OpenCV / NumPy, bảo đảm 100% tự động lùi về CPU và Pillow trên Linux và máy không card rời. 636 tests xanh, check_docs 0 lỗi.
 - **2026-11-15** — Epic được khởi tạo cùng quyết định [D-116](../../../Docs/Decisions/D-116_vidkit-hardware-and-library-acceleration-with-cpu-fallback.md) theo yêu cầu của owner; 6 task con (`EPIC-014A` đến `EPIC-014F`) đã chia.

@@ -22,10 +22,12 @@ __all__ = ["ParallelSceneRenderer", "restore_picture"]
 
 
 def restore_picture(shm_name: str, mode: str, size: tuple[int, int], backdrop: tuple[int, int, int]) -> Picture:
-    """Restores a picture in a worker process from shared memory without copying pixel bytes (EPIC-014C)."""
+    """Restores a picture in a worker process from shared memory (EPIC-014C)."""
     shm = shared_memory.SharedMemory(name=shm_name)
-    img = Image.frombuffer(mode, size, shm.buf, "raw", mode, 0, 1)
-    img._shm = shm
+    try:
+        img = Image.frombytes(mode, size, shm.buf)
+    finally:
+        shm.close()
     return Picture(img, backdrop)
 
 
