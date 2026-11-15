@@ -44,6 +44,7 @@ flowchart TD
 - Replacing an old tool or porting a video: first list what the old output had (cards, end card and credit lines, subtitles, map style) and tick each against the new output; a gap is built or reported as a gap, never dropped silently.
 - Windows and CI are checked by the owner's run or the workflow result, never assumed (invariant 4).
 - Tolerances, size limits and the test levels only tighten; loosening one needs the owner (invariants 7 and 8).
+- Golden frames are byte-exact and machine-specific (Pillow and FreeType build): before rewriting one, compare by eye and log the machine in `GOLDEN.md`; rewrite only the goldens the change moves (restore the others when only the PNG encoding differs). A layout fix is first reproduced as a `test_regression_*` that fails on the old code and is added to `KNOWN_DEFECTS`. Check that a new test folder has an `__init__.py`, otherwise the level never runs it (found in `tests/unit/fx`). A new effect needs: class and `__init__` export, factory and registry entry in `layer_factories`, `docs/fx/README.md` row, a contract sample in `tests/module/fx/test_layer_contract.py`, a `fx_scenes.py` golden, SPEC row, USAGE row, SAD and module design lines, a Vocabulary term. Open a frame of the real niche pack before asking the owner.
 - Adding a third-party package, a platform or spending stops and asks the owner (Tier C, Constitution §2).
 
 ## 4. Reporting & Handoff
