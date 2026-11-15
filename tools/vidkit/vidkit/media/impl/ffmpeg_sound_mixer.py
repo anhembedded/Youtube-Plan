@@ -36,12 +36,23 @@ class FfmpegSoundMixer(SoundMixer):
             loop = "aloop=loop=-1:size=2147483647," if cue.loop else ""
             cut = f"atrim=start={cue.clip[0]:g}:end={cue.clip[1]:g},asetpts=PTS-STARTPTS," if cue.clip else ""
             tempo = f"atempo={cue.speed:g}," if cue.speed != 1.0 else ""
-            parts.append(f"[{k}:a]aformat=sample_rates={rate}:channel_layouts=stereo,{cut}{tempo}{loop}volume={cue.gain_db:g}dB,adelay={ms}|{ms}[c{k}]")
+            fit = FfmpegSoundMixer.fit(cue)
+            parts.append(f"[{k}:a]aformat=sample_rates={rate}:channel_layouts=stereo,{cut}{tempo}{loop}{fit}volume={cue.gain_db:g}dB,adelay={ms}|{ms}[c{k}]")
         labels = "[0:a]" + "".join(f"[c{k}]" for k in range(1, len(cues) + 1))
         parts.append(f"{labels}amix=inputs={len(cues) + 1}:normalize=0:duration=first" + ("[m]" if loudness is None else "[x]"))
         if loudness is not None:
             parts.append(f"[x]loudnorm=I={loudness.lufs:g}:TP={loudness.true_peak_db:g}:LRA=11,aresample={rate}[m]")   # LRA 11 LU is the filter's own default target range
         return cmd + ["-filter_complex", ";".join(parts), "-map", "[m]", "-t", f"{seconds:g}", "-c:a", "pcm_s16le", out.as_posix()]
+
+    @staticmethod
+    def fit(cue: SoundCue) -> str:
+        """The filters that cut a cue to `seconds` and fade it in and out (empty when it plays to its end)."""
+        if cue.seconds is None:
+            return ""
+        t = lambda x: f"{x:.3f}".rstrip("0").rstrip(".") or "0"          # milliseconds, never an exponent
+        out = f"atrim=duration={t(cue.seconds)},asetpts=PTS-STARTPTS,"
+        out += f"afade=t=in:st=0:d={t(cue.fade_in)}," if cue.fade_in > 0 else ""
+        return out + (f"afade=t=out:st={t(cue.seconds - cue.fade_out)}:d={t(cue.fade_out)}," if cue.fade_out > 0 else "")
 
     def mix(self, cues: Sequence[SoundCue], seconds: float, out: Path, loudness: Loudness | None = None) -> Path:
         exe = shutil.which(self.executable)

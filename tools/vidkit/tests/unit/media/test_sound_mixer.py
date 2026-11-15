@@ -59,3 +59,24 @@ class TestClipAndSpeed(unittest.TestCase):
         for kw in ({"speed": 0.4}, {"speed": 2.1}, {"clip": (2.0, 1.0)}, {"clip": (-1.0, 1.0)}):
             with self.assertRaises(ValueError):
                 SoundCue(Path("a.wav"), 0.0, **kw)
+
+
+class TestTimedCues(unittest.TestCase):
+    def test_a_cue_with_seconds_is_looped_cut_and_faded_in_that_order(self):
+        """VK-64: a looped cue that plays for 12 s with fades of 1 and 2 s repeats the file, cuts it to 12 s, fades in over the first second and out over the last two,
+        and only then sets the gain and the delay; a cue with no `seconds` gets none of these filters."""
+        cue = SoundCue(Path("a.mp3"), 2.0, -6.0, loop=True, seconds=12.0, fade_in=1.0, fade_out=2.0)
+        graph = FfmpegSoundMixer.command("ffmpeg", [cue], 20.0, Path("o.wav"))
+        graph = graph[graph.index("-filter_complex") + 1]
+        chain = "aloop=loop=-1:size=2147483647,atrim=duration=12,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=1,afade=t=out:st=10:d=2,volume=-6dB,adelay=2000|2000"
+        self.assertIn(chain, graph)
+        plain = FfmpegSoundMixer.command("ffmpeg", [SoundCue(Path("a.mp3"), 0.0)], 5.0, Path("o.wav"))
+        self.assertNotIn("atrim", " ".join(plain))
+        self.assertNotIn("afade", " ".join(plain))
+
+    def test_wrong_times_and_fades_are_refused(self):
+        """VK-64: no seconds, or fades longer than the cue, or a fade out without `seconds`, or a negative fade is a ValueError."""
+        for kw in ({"seconds": 0.0}, {"seconds": 2.0, "fade_in": 1.5, "fade_out": 1.0}, {"fade_out": 1.0}, {"fade_in": 1.0}, {"seconds": 5.0, "fade_in": -1.0}):
+            with self.subTest(kw):
+                with self.assertRaises(ValueError):
+                    SoundCue(Path("a.mp3"), 0.0, **kw)

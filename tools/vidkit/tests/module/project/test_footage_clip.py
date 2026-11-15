@@ -62,6 +62,14 @@ class TestFootageFactory(unittest.TestCase):
         self.assertIn("has only 1.00 s", text)
         self.assertIn("shorten the span to 1.00 s", text)
 
+    def test_a_span_that_fits_to_the_frame_is_accepted_and_a_wrong_speed_is_a_factory_error(self):
+        """VK-63 (independent review, 2026-11-15): a clip with exactly one frame less than the span plays is accepted; a speed of 0 or a span that ends before it starts is an error of the effect, not of the cutter."""
+        FootageFactory().make({**ENTRY, "from": 9.0, "span": [0.0, 1.0]}, scope(FakeFootageSource(length=9.9)))
+        for entry in ({**ENTRY, "speed": 0.0}, {**ENTRY, "span": [2.0, 1.0]}):
+            with self.assertRaises(VidkitError) as caught:
+                FootageFactory().make(entry, scope(FakeFootageSource()))
+            self.assertIn("SC-1", str(caught.exception))
+
     def test_the_effect_is_registered_for_scene_files(self):
         """VK-14, VK-63: FX-17 is one more entry in the registry, not a change to `core`."""
         self.assertIn("FX-17", standard_layer_registry().names())

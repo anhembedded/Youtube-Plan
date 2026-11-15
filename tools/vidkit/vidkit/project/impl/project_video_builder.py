@@ -1,6 +1,7 @@
 """Builds a whole video from a project: the scene file, the script, the subtitles and the voice."""
 from __future__ import annotations
 
+import dataclasses
 import json
 from pathlib import Path
 
@@ -18,7 +19,16 @@ from ..models.video_project import VideoProject
 from .scene_file_guard import guarded, localize
 from .speech_moment_resolver import SpeechMomentResolver
 
-__all__ = ["ProjectVideoBuilder"]
+__all__ = ["ProjectVideoBuilder", "fade_of"]
+
+
+def fade_of(value) -> tuple[float, float]:
+    """`fade` as written in a scene file: one number for both ends or `[in, out]` seconds.
+
+    >>> (fade_of(1.5), fade_of([0.5, 2]))
+    ((1.5, 1.5), (0.5, 2.0))
+    """
+    return (float(value[0]), float(value[1])) if isinstance(value, (list, tuple)) else (float(value), float(value))
 
 
 class ProjectVideoBuilder(VideoBuilder):
@@ -155,20 +165,64 @@ class ProjectVideoBuilder(VideoBuilder):
         return [planner.cue(project.music, voice_db, self._mean(project.music, None, file), float(data.get("music_below_db", 28.0)))]
 
     def _sounds(self, project: VideoProject, data: dict, spans: dict[str, SceneSpan], resolver, file: str) -> tuple[SoundCue, ...]:
-        """The voice cue and a cue for every sound effect. `sound_levels` gives, for each sound ID, `[offset_db, file_mean_db]` or only `offset_db` (the file is then
-        measured), and `voice_mean_db` may be left out (the voice file is measured): the level of a sound is the voice's mean level plus its offset minus the file's mean."""
-        levels = data["sound_levels"]
+        """The voice cue, the music bed, the music of each scene (VK-64) and a cue for every sound effect. `sound_levels` gives, for each sound ID, `[offset_db, file_mean_db]` or only
+        `offset_db` (the file is then measured), and `voice_mean_db` may be left out (the voice file is measured): the level of a sound is the voice's mean level plus its offset minus
+        the file's mean."""
+        levels = data.get("sound_levels", {})
         voice_db = float(data["voice_mean_db"]) if "voice_mean_db" in data else self._mean(project.voice, None, file)
         cues = [SoundCue(project.voice, 0.0, 0.0), *self._bed(project, data, voice_db, file)]
         for scene in data["scenes"]:
-            for sfx in scene.get("sfx", []):
-                entry = levels[sfx["id"]]
-                files = sorted(Path(project.sounds).glob(f"{sfx['id']}_*.mp3"))
-                if not files:
-                    raise VidkitError(f"sound file {sfx['id']} not found", scene=scene["name"], file=str(project.sounds), fix="point `sounds` at the folder of the SFX files")
-                offset, mean = (float(entry), self._mean(files[0], scene["name"], file)) if isinstance(entry, (int, float)) else (float(entry[0]), float(entry[1]))
-                at = spans[scene["name"]].start + resolver.at(scene["name"], sfx["at"])
-                if at < 0:
-                    raise VidkitError(f"sound {sfx['id']} would start before the video", file=file, scene=scene["name"], second=at, fix="move its `at` later")
-                cues.append(SoundCue(files[0], at, voice_db + offset - mean))
+            cues.extend(self._scene_music(project, data, scene, spans[scene["name"]], resolver, voice_db, file, scene is data["scenes"][-1]))
+            cues.extend(self._sfx_cue(project, levels, scene, sfx, spans[scene["name"]], resolver, voice_db, file) for sfx in scene.get("sfx", []))
         return tuple(cues)
+
+    def _sfx_cue(self, project: VideoProject, levels: dict, scene: dict, sfx: dict, span: SceneSpan, resolver, voice_db: float, file: str) -> SoundCue:
+        """One sound effect: from `at`, to the end of the file, or for `seconds`, or until the moment `until`; with `"loop": true` the file repeats to fill that time, and `fade`
+        (seconds, or `[in, out]`) fades it in and out inside it."""
+        entry = levels[sfx["id"]]
+        files = sorted(Path(project.sounds).glob(f"{sfx['id']}_*.mp3"))
+        if not files:
+            raise VidkitError(f"sound file {sfx['id']} not found", scene=scene["name"], file=str(project.sounds), fix="point `sounds` at the folder of the SFX files")
+        offset, mean = (float(entry), self._mean(files[0], scene["name"], file)) if isinstance(entry, (int, float)) else (float(entry[0]), float(entry[1]))
+        at = span.start + resolver.at(scene["name"], sfx["at"])
+        if at < 0:
+            raise VidkitError(f"sound {sfx['id']} would start before the video", file=file, scene=scene["name"], second=at, fix="move its `at` later")
+        seconds = float(sfx["seconds"]) if "seconds" in sfx else (span.start + resolver.at(scene["name"], sfx["until"]) - at) if "until" in sfx else None
+        if seconds is not None and seconds <= 0:
+            raise VidkitError(f"sound {sfx['id']} would play for {seconds:g} s", file=file, scene=scene["name"], fix="make `until` later than `at`, or `seconds` above 0")
+        fade_in, fade_out = fade_of(sfx.get("fade", 0.0))
+        try:
+            return SoundCue(files[0], at, voice_db + offset - mean, bool(sfx.get("loop", False)), seconds=seconds, fade_in=fade_in, fade_out=fade_out)
+        except ValueError as e:
+            raise VidkitError(f"sound {sfx['id']}: {e}", file=file, scene=scene["name"], fix="give the sound `until` or `seconds` when it fades, and keep the fades shorter than it") from e
+
+    def _scene_music(self, project: VideoProject, data: dict, scene: dict, span: SceneSpan, resolver, voice_db: float, file: str, last: bool = False) -> list[SoundCue]:
+        """The music of a scene: `"music": {"id": "BGM-09", "below_db": 28, "fade": 1.5}` plays the file `BGM-09_*.mp3` of `music_dir` from `from` (the scene's start) to `until` (its end)
+        `below_db` under the voice and looped to fill the time; it fades in at its start and out over the first seconds of the next scene, so two scenes with music cross-fade (the last scene of the video fades out inside it). `music` may also be a list of such entries (one track after another within the scene). A scene with no
+        `music` (or `"music": false`) adds none: the scene is silent unless the project has a music bed."""
+        spec = scene.get("music")
+        if not spec:
+            return []
+        if isinstance(spec, list):
+            cues = [cue for one in spec for cue in self._scene_music(project, data, {**scene, "music": one}, span, resolver, voice_db, file, last)]
+            for a, b in zip(cues, cues[1:]):
+                if b.start < a.start + a.seconds - (0.0 if last else a.fade_out) - 1e-6:
+                    raise VidkitError(f"two music entries of {scene['name']} overlap: {b.path.name} starts at {b.start:.2f} s, before {a.path.name} ends", scene=scene["name"], file=file,
+                                      fix="make `from` of an entry later than `until` of the one before it (the fade out may run on into the next entry)")
+            return cues
+        name = scene["name"]
+        folder = project.music_dir
+        files = sorted(Path(folder).glob(f"{spec['id']}_*.mp3")) if folder is not None else []
+        if not files:
+            raise VidkitError(f"music file {spec['id']} not found", scene=name, file=str(folder) if folder else file, fix="set `music_dir` in the inputs of project.json to the folder of the BGM files")
+        below = float(spec.get("below_db", data.get("music_below_db", 28.0)))
+        cue = BelowVoiceBedPlanner(*self._pack.bed_below_db).cue(files[0], voice_db, self._mean(files[0], name, file), below)
+        fade_in, fade_out = fade_of(spec.get("fade", 1.5))
+        start = span.start + resolver.at(name, spec.get("from", 0.0))
+        end = span.start + resolver.at(name, spec.get("until", "end"))
+        if end <= start:
+            raise VidkitError(f"the music of {name} would play for {end - start:g} s", file=file, scene=name, fix="make `until` later than `from`")
+        try:
+            return [dataclasses.replace(cue, start=start, seconds=end - start + (0.0 if last else fade_out), fade_in=fade_in, fade_out=fade_out)]
+        except ValueError as e:
+            raise VidkitError(f"the music of {name}: {e}", file=file, scene=name, fix="shorten `fade` or lengthen the scene") from e

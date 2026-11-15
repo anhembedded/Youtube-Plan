@@ -424,12 +424,6 @@
    },
    "sfx": [
     {
-     "id": "SFX-09",
-     "at": {
-      "say": "Suốt một đêm"
-     }
-    },
-    {
      "id": "SFX-20",
      "at": {
       "say": "Thân tàu liên tục"
@@ -454,24 +448,60 @@
      }
     },
     {
-     "id": "SFX-10",
-     "at": {
-      "say": "Xa hơn về phía nam"
-     }
-    },
-    {
      "id": "SFX-30",
      "at": {
       "say": "Nguyễn Xuân Bột"
      }
     },
     {
+     "id": "SFX-09",
+     "at": {
+      "say": "Suốt một đêm"
+     },
+     "until": {
+      "say": "Hai ngày sau"
+     },
+     "loop": true,
+     "fade": [
+      2,
+      2
+     ]
+    },
+    {
+     "id": "SFX-10",
+     "at": {
+      "say": "Xa hơn về phía nam"
+     },
+     "until": {
+      "say": "Ở Việt Nam, đó là một chiến thắng"
+     },
+     "loop": true,
+     "fade": [
+      1.5,
+      2
+     ]
+    },
+    {
      "id": "SFX-11",
      "at": {
       "say": "Hai ngày sau"
-     }
+     },
+     "until": "end",
+     "loop": true,
+     "fade": [
+      0.5,
+      2
+     ]
     }
-   ]
+   ],
+   "music": {
+    "id": "BGM-08",
+    "from": 0.0,
+    "until": {
+     "say": "Hai ngày sau"
+    },
+    "fade": 1.5
+   }
   },
   {
    "name": "SC-2",
@@ -830,12 +860,6 @@
    },
    "sfx": [
     {
-     "id": "SFX-09",
-     "at": {
-      "say": "Chiều ngày 2 tháng 8"
-     }
-    },
-    {
      "id": "SFX-13",
      "at": {
       "say": "Những khẩu pháo lớn"
@@ -926,6 +950,40 @@
      "at": {
       "say": "Điều cả hai phía cùng nhận"
      }
+    },
+    {
+     "id": "SFX-09",
+     "at": {
+      "say": "Chiều ngày 2 tháng 8"
+     },
+     "until": {
+      "say": "Nhưng ở phía bên kia đại dương"
+     },
+     "loop": true,
+     "fade": [
+      2,
+      2
+     ]
+    }
+   ],
+   "music": [
+    {
+     "id": "BGM-09",
+     "from": {
+      "say": "Theo ông kể, Maddox tăng tốc"
+     },
+     "until": {
+      "say": "Tiếng nổ dội lên"
+     },
+     "fade": 2.0
+    },
+    {
+     "id": "BGM-08",
+     "from": {
+      "say": "Nhưng ở phía bên kia đại dương"
+     },
+     "until": "end",
+     "fade": 1.5
     }
    ]
   },
@@ -1338,24 +1396,6 @@
    },
    "sfx": [
     {
-     "id": "SFX-15",
-     "at": {
-      "say": "Đêm mùng 4 tháng 8"
-     }
-    },
-    {
-     "id": "SFX-24",
-     "at": {
-      "say": "Đêm không trăng"
-     }
-    },
-    {
-     "id": "SFX-11",
-     "at": {
-      "say": "Trên radar của Maddox"
-     }
-    },
-    {
      "id": "SFX-16",
      "at": {
       "say": "Dưới mặt nước"
@@ -1380,10 +1420,54 @@
      }
     },
     {
+     "id": "SFX-15",
+     "at": {
+      "say": "Đêm mùng 4 tháng 8"
+     },
+     "until": "end",
+     "loop": true,
+     "fade": [
+      2,
+      2
+     ]
+    },
+    {
+     "id": "SFX-24",
+     "at": {
+      "say": "Đêm không trăng"
+     },
+     "until": "end",
+     "loop": true,
+     "fade": [
+      2,
+      2
+     ]
+    },
+    {
+     "id": "SFX-11",
+     "at": {
+      "say": "Trên radar của Maddox"
+     },
+     "until": {
+      "say": "Nhưng rồi, sự chắc chắn"
+     },
+     "loop": true,
+     "fade": [
+      1,
+      2
+     ]
+    },
+    {
      "id": "SFX-32",
      "at": {
       "say": "Nhưng ở Washington"
-     }
+     },
+     "until": "end",
+     "loop": true,
+     "fade": [
+      1,
+      1
+     ]
     }
    ]
   },
@@ -1523,24 +1607,6 @@
      }
     },
     {
-     "id": "SFX-17",
-     "at": {
-      "say": "Chiều tối ngày 4 tháng 8"
-     }
-    },
-    {
-     "id": "SFX-18",
-     "at": {
-      "say": "Theo nghiên cứu sau này"
-     }
-    },
-    {
-     "id": "SFX-31",
-     "at": {
-      "say": "Theo nghiên cứu sau này"
-     }
-    },
-    {
      "id": "SFX-30",
      "at": {
       "say": "Nhiều năm sau, nhà sử học"
@@ -1551,10 +1617,60 @@
      "at": {
       "say": "Những chiếc máy bay đang khởi động"
      }
+    },
+    {
+     "id": "SFX-17",
+     "at": {
+      "say": "Chiều tối ngày 4 tháng 8"
+     },
+     "until": {
+      "say": "Theo nghiên cứu sau này"
+     },
+     "loop": true,
+     "fade": [
+      1,
+      1
+     ]
+    },
+    {
+     "id": "SFX-18",
+     "at": {
+      "say": "Theo nghiên cứu sau này"
+     },
+     "until": {
+      "say": "Nhiều năm sau, nhà sử học"
+     },
+     "loop": true,
+     "fade": [
+      1,
+      1.5
+     ]
+    },
+    {
+     "id": "SFX-31",
+     "at": {
+      "say": "Theo nghiên cứu sau này"
+     },
+     "until": {
+      "say": "Nhiều năm sau, nhà sử học"
+     },
+     "loop": true,
+     "fade": [
+      1,
+      1.5
+     ]
     }
    ],
    "subtitle": {
     "size": 34
+   },
+   "music": {
+    "id": "BGM-10",
+    "from": {
+     "say": "Cuộc tranh cãi về đêm hôm đó"
+    },
+    "until": "end",
+    "fade": 1.5
    }
   },
   {
@@ -1694,24 +1810,6 @@
      }
     },
     {
-     "id": "SFX-18",
-     "at": {
-      "say": "Bộ Quốc phòng Mỹ nêu"
-     }
-    },
-    {
-     "id": "SFX-31",
-     "at": {
-      "say": "Bộ Quốc phòng Mỹ nêu"
-     }
-    },
-    {
-     "id": "SFX-10",
-     "at": {
-      "say": "Ở cảng Sông Gianh"
-     }
-    },
-    {
      "id": "SFX-14",
      "at": {
       "say": "Khoảng mười chiếc"
@@ -1740,10 +1838,62 @@
      "at": {
       "say": "Khi các nghị sĩ Mỹ"
      }
+    },
+    {
+     "id": "SFX-18",
+     "at": {
+      "say": "Bộ Quốc phòng Mỹ nêu"
+     },
+     "until": {
+      "say": "Đến nay, hai bên vẫn kể"
+     },
+     "loop": true,
+     "fade": [
+      0.5,
+      1
+     ]
+    },
+    {
+     "id": "SFX-31",
+     "at": {
+      "say": "Bộ Quốc phòng Mỹ nêu"
+     },
+     "until": {
+      "say": "Đến nay, hai bên vẫn kể"
+     },
+     "loop": true,
+     "fade": [
+      0.5,
+      1
+     ]
+    },
+    {
+     "id": "SFX-10",
+     "at": {
+      "say": "Ở cảng Sông Gianh"
+     },
+     "until": {
+      "say": "Lời kể ấy về sau"
+     },
+     "loop": true,
+     "fade": [
+      1,
+      2
+     ]
     }
    ],
    "subtitle": {
     "size": 34
+   },
+   "music": {
+    "id": "BGM-08",
+    "from": {
+     "say": "Ở cảng Sông Gianh"
+    },
+    "until": {
+     "say": "Khi các nghị sĩ Mỹ"
+    },
+    "fade": 1.5
    }
   },
   {
@@ -2090,12 +2240,6 @@
    },
    "sfx": [
     {
-     "id": "SFX-24",
-     "at": {
-      "say": "Cuộc chiến đã lùi xa"
-     }
-    },
-    {
      "id": "SFX-12",
      "at": {
       "say": "Người đã chết"
@@ -2106,8 +2250,29 @@
      "at": {
       "say": "Vịnh Bắc Bộ là một trong"
      }
+    },
+    {
+     "id": "SFX-24",
+     "at": {
+      "say": "Cuộc chiến đã lùi xa"
+     },
+     "until": "end",
+     "loop": true,
+     "fade": [
+      2,
+      3
+     ]
     }
-   ]
+   ],
+   "music": {
+    "id": "BGM-11",
+    "from": 0.0,
+    "until": "end",
+    "fade": [
+     1.5,
+     4.0
+    ]
+   }
   }
  ],
  "comment": "Bản nháp cả sáu cảnh (2026-11-15): SC-1, SC-2, SC-3, SC-6 sinh tự động theo nhóm câu (mỗi nhóm khoảng 4 giây một ảnh), SC-4 và SC-5 viết tay có clip FX-17; tiếng động theo Storyboard-0.3 mục 5.5; mọi mốc là cụm lời của bản Việt, chỉnh sau khi có giọng thật.",

@@ -74,5 +74,24 @@ class TestFfmpegFootage(unittest.TestCase):
             self.assertEqual(shots[1], shots[3])
 
 
+    def test_a_stale_cut_is_replaced_the_frame_rate_is_free_and_pixels_are_made_square(self):
+        """VK-63 (independent review, 2026-11-15): a folder left by an interrupted cut is replaced, not added to; 30 frames a second gives about 90 frames for 3 s; a film whose pixels are twice
+        as wide as tall (SAR 2:1) comes out twice as wide."""
+        with tempfile.TemporaryDirectory() as tmp:
+            film = Path(tmp) / "film.mp4"
+            make_film(film)
+            source = FfmpegFootageSource(Path(tmp) / "cache")
+            stale = source._folder(film, 0.0, 3.0, 30.0)
+            stale.mkdir(parents=True)
+            (stale / "99999.jpg").write_bytes(b"left behind")
+            clip = source.open(film, 0.0, 3.0, 30.0)
+            self.assertIn(clip.frames, range(88, 93))
+            self.assertFalse((stale / "99999.jpg").exists())
+            wide = Path(tmp) / "wide.mp4"
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", "color=c=red:s=48x64:r=10:d=1", "-vf", "setsar=2", "-pix_fmt", "yuv420p", wide.as_posix()], check=True, capture_output=True)
+            self.assertEqual(source.open(wide, 0.0, 1.0, 10.0).size, (96, 64))
+
+
 if __name__ == "__main__":
     unittest.main()
+

@@ -195,9 +195,11 @@ class FootageFactory(LayerFactory):
                               fix='add "clips": {"%s": "../clips/<file>.mp4"} to the scene file, relative to the images folder' % va)
         span, speed = span_of(spec, scope), float(spec.get("speed", 1.0))
         seconds, start = (span[1] - span[0]) * speed, float(spec.get("from", 0.0))
+        if seconds <= 0 or start < 0:
+            raise VidkitError(f"the {spec.get('fx', 'FX-17')} entry plays {seconds:g} s from {start:g} s", scene=scope.name, fix="use a `span` that ends after it starts, a `speed` above 0 and a `from` of 0 or more")
         clip = scope.footage.open(scope.clips[va], start, seconds + 1.0 / scope.fps, float(scope.fps))
         have = clip.frames / clip.fps
-        if have < seconds - 1.0 / scope.fps:
+        if have < seconds - 1.0 / scope.fps - 1e-6:
             raise VidkitError(f"the {spec.get('fx', 'FX-17')} entry plays {seconds:.2f} s of {va} from {start:g} s but the clip has only {have:.2f} s from there", scene=scope.name,
                               fix=f"shorten the span to {have / speed:.2f} s, lower `speed` or start `from` earlier")
         fade = spec.get("fade", 0.0)

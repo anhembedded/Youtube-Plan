@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import hashlib
+import os
 import shutil
 import subprocess
 from pathlib import Path
@@ -85,13 +86,17 @@ class FfmpegFootageSource(FootageSource):
         exe = shutil.which(self.executable)
         if exe is None:
             raise ToolNotFound("ffmpeg was not found on PATH", fix="install ffmpeg and make sure `ffmpeg` runs in a terminal")
-        shutil.rmtree(folder, ignore_errors=True)
-        folder.mkdir(parents=True, exist_ok=True)
-        cmd = [exe, "-v", "error", "-y", "-ss", f"{start:.3f}", "-t", f"{seconds:.3f}", "-i", path.as_posix(), "-an", "-vf", f"fps={fps:g}", "-q:v", "2", (folder / "%05d.jpg").as_posix()]
+        work = folder.with_name(f"{folder.name}.cut{os.getpid()}")
+        shutil.rmtree(work, ignore_errors=True)
+        work.mkdir(parents=True, exist_ok=True)
+        cmd = [exe, "-v", "error", "-y", "-ss", f"{start:.3f}", "-t", f"{seconds:.3f}", "-i", path.as_posix(), "-an", "-vf", f"scale=trunc(iw*sar/2)*2:ih,setsar=1,fps={fps:g}", "-q:v", "2", (work / "%05d.jpg").as_posix()]
         run = subprocess.run(cmd, capture_output=True)
         if run.returncode != 0:
+            shutil.rmtree(work, ignore_errors=True)
             said = run.stderr.decode("utf-8", "replace").strip()
             if "Nothing was written" in said:
                 raise MediaError(f"the clip has no frames from {start:g} s", file=str(path), fix="start earlier: the file is shorter than that")
             raise MediaError("ffmpeg could not cut the footage: " + said[-200:], file=str(path), fix="check that the file is a video ffmpeg can read")
-        (folder / DONE).write_text("done\n", encoding="utf-8")
+        (work / DONE).write_text("done\n", encoding="utf-8")
+        shutil.rmtree(folder, ignore_errors=True)
+        os.replace(work, folder)          # the folder appears whole, so a second process never reads a half-made cut

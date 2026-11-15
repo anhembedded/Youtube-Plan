@@ -68,6 +68,8 @@ class TestFootageSourceWithoutFfmpeg(unittest.TestCase):
             self.assertEqual((clip.frames, clip.size, clip.fps), (5, (16, 8), 10.0))
             self.assertNotEqual(folder, source._folder(film, 3.0, 1.0, 10.0))
             self.assertNotEqual(folder, source._folder(film, 2.0, 1.0, 30.0))
+            film.write_bytes(b"a longer film")
+            self.assertNotEqual(folder, source._folder(film, 2.0, 1.0, 10.0))          # a changed file is cut again
 
 
 if __name__ == "__main__":

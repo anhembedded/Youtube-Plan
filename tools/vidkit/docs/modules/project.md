@@ -88,6 +88,7 @@ Lỗi là `VidkitError` hay con của nó, nêu tệp, cảnh, giây và cách s
 | VK-61 | `TestCaptionsAndPauses` (unit, `audio`); `TestPausesInsideSentences` (module, `audio`); `test_regression_a_caption_does_not_show_during_the_pause_before_its_words` |
 | VK-62 | `test_regression_camera_keys_that_come_out_of_time_order_are_an_error_not_a_back_and_forth` |
 | VK-63 | `TestFootageFactory`, `TestFootageInTheBuild` (module `project`: khóa của FX-17, `clips` của `scenes.json`, lỗi span dài hơn clip, thiếu clip, thiếu tệp); `FootageFactory` trong `layer_factories.py`; `SceneScope` có `clips`, `footage`, `fps`; thư mục đệm `build/footage/` của dự án |
+| VK-64 | `TestSceneMusicAndLoopedEffects` (module `project`: nhạc từng cảnh, `from`, `until`, `fade`, lỗi, tiếng động nối vòng); `TestTimedCues` (unit `media`); `TestTimedCueMix` (tích hợp, ffmpeg thật); `_scene_music`, `_sfx_cue` trong `project_video_builder.py`; `VideoProject.music_dir` |
 | VK-53 | `TestScaffolder`, `TestVideoNewCommand` |
 | VK-31 | `TestBuildManifest`, `TestManifestEdges`, `TestVideoCheckManifest` (manifest); `TestVideoMake` (thứ tự các bước, dừng ở bước hỏng, hàng `FLAG`, phụ đề được manifest bảo chứng không làm lại; dựng và đo được thay bằng giả, bản chạy thật là lần chạy tay trên `VP-001`) |
 | VK-52 | tích hợp: dự án video 07 đủ, id duy nhất và có trong mục lục |

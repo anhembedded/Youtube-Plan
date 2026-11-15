@@ -66,4 +66,5 @@ class JsonProjectLoader(ProjectLoader):
                             legacy_segments=self._path(folder, legacy) if legacy else None, output=self._path(folder, data["output"]),
                             register=self._path(folder, register) if register else None,
                             scenes=self._path(folder, data["inputs"]["scenes"]) if data["inputs"].get("scenes") else None,
-                            music=self._path(folder, data["inputs"]["music"]) if data["inputs"].get("music") else None)
+                            music=self._path(folder, data["inputs"]["music"]) if data["inputs"].get("music") else None,
+                            music_dir=self._path(folder, data["inputs"]["music_dir"]) if data["inputs"].get("music_dir") else None)

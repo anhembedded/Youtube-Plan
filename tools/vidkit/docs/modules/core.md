@@ -136,7 +136,7 @@ flowchart LR
 | :--- | :--- | :--- |
 | `Effect` (cổng, `contracts/effect.py`) | một hiệu ứng nhìn thấy được: mã `fx_id` (`FX-nn`), `title`, `kind`, `source`; do `fx` (lớp phủ, chuyển động) và `scene` (`Crossfade`) cài | VK-14, D-078 |
 | `SoundMixer` (cổng, `contracts/sound_mixer.py`) | `mix(cues, seconds, out, loudness=None)`: một track WAV đúng `seconds`, im lặng nơi không cue; `media` cài (`FfmpegSoundMixer`) | VK-23 |
-| `SoundCue` (`models/sound.py`) | `path`, `start`, `gain_db`, `loop`, `clip`, `speed`; bất biến | VK-23, VK-25 |
+| `SoundCue` (`models/sound.py`) | `path`, `start`, `gain_db`, `loop`, `clip`, `speed`, `seconds`, `fade_in`, `fade_out`; bất biến; `seconds` là thời gian phát từ `start` (nối vòng cho đủ), mờ vào ra nằm trong đó, `fade_out` cần `seconds`, hai mờ không dài hơn `seconds` (`ValueError`) | VK-23, VK-25, VK-64 |
 | `Loudness` (`models/sound.py`) | `lufs`, `true_peak_db` (mặc định −1,5 dBTP, CH-11) | VK-23 |
 
 ## 4. Hành vi và thuật toán

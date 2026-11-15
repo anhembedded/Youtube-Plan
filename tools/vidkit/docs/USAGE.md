@@ -73,11 +73,13 @@ Ví dụ đầy đủ: `produce/VP-001_en/scenes.json` của video 07. Khung:
      "cameras": {"main": {"picture": "VA-01", "keys": [{"t": 0, "x": 100, "y": 200, "w": 800}, {"t": "end", "x": 300, "y": 200, "w": 600}]}},
      "title": {"text": "LOOK AT THE HANDLE", "at": {"say": "Look at the handle"}},
      "layers": [{"fx": "FX-02", "camera": "main", "picture": "VA-01"}],
-     "sfx": [{"id": "SFX-04", "at": {"say": "Look at the handle"}}]}
+     "sfx": [{"id": "SFX-04", "at": {"say": "Look at the handle"}}],
+     "music": {"id": "BGM-09", "below_db": 28, "fade": 1.5}}
   ]
 }
 ```
 - **Thời điểm** (`at`, `span`, `t`): số giây của cảnh, `"end"` (hết cảnh) hay `{"say": "cụm trong lời", "plus": giây}` (lúc cụm được đọc). Độ dài cảnh lấy từ giọng, không viết tay.
+- **Tiếng động nối vòng và nhạc theo cảnh (VK-64):** một mục `sfx` có thể thêm `until` (thời điểm kết thúc, như `at`), hay `seconds` (phát bấy lâu), `loop` (`true`: lặp tệp cho đủ thời gian) và `fade` (giây mờ vào ra, một số hay `[vào, ra]`); không có `until` hay `seconds` thì phát tới hết tệp như cũ. Một cảnh có `music` `{"id": "BGM-09", "below_db": 28, "fade": 1.5, "from": 0, "until": "end"}` phát tệp `BGM-09_*.mp3` trong `music_dir` (khóa `inputs.music_dir` của `project.json`) suốt cảnh, nối vòng, mờ vào ở đầu và mờ ra trong những giây đầu của cảnh sau (hai cảnh có nhạc chuyển chéo); cảnh không có `music` hay có `false` không có nhạc riêng; nhạc nền chung `inputs.music` vẫn chạy nếu có. Tệp nhạc theo cảnh chưa nằm trong bản kê dựng. Phần mờ ra của nhạc kéo dài thêm `fade` giây sau `until` (chuyển chéo với cảnh sau), trừ cảnh cuối của video: nhạc ở đó mờ ra ngay trong cảnh. `fade` của tiếng động chỉ có nghĩa khi có `until` hay `seconds`; thiếu thì lỗi. Các mục trong danh sách `music` của một cảnh không được chồng nhau (mục sau bắt đầu sau khi mục trước kết thúc; phần mờ ra được chạy tiếp). Tiếng động không `loop` mà tệp ngắn hơn `seconds` thì phát hết tệp rồi im, không mờ ra: dùng `loop` hoặc `seconds` đúng độ dài tệp.
 - **`sound_levels`**: `[độ_lệch_dB, mức_trung_bình_tệp]` hoặc chỉ độ lệch (kit tự đo tệp); `voice_mean_db` bỏ trống thì kit đo tệp giọng.
 - **Mỗi cảnh tự có** dòng nguồn (`source`), tiêu đề (`title`) và phụ đề (`subtitles: false` để tắt; `subtitle: {...}` ghi đè kiểu của gói cho cảnh đó).
 - **`layers`**: mỗi mục có `fx` là mã hiệu ứng, kèm các khóa của hiệu ứng đó và tùy chọn `span: [từ, đến]`:

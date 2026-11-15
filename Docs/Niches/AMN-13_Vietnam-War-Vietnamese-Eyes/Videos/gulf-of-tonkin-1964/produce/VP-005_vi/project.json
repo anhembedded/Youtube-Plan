@@ -15,7 +15,7 @@
     "subtitles": "../../vi/clips/subtitles_vi.srt",
     "images": "../../images",
     "sounds": "repo:Docs/Resources/Audio/SFX",
-    "music": "repo:Docs/Resources/Audio/BGM/BGM-08_lonely-open.mp3"
+    "music_dir": "repo:Docs/Resources/Audio/BGM"
   },
   "output": "build"
 }

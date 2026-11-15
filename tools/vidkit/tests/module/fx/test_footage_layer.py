@@ -72,6 +72,33 @@ class TestFootageFit(unittest.TestCase):
         self.assertEqual(shot(layer(clip, span=(0.0, 2.0), push=1.0), 1.5).getpixel((0, 45)), BLUE)
 
 
+class TestFootageReview(unittest.TestCase):
+    def test_the_push_counts_from_the_start_of_the_span(self):
+        """VK-63 (independent review, 2026-11-15): with a span that starts at 1 s the picture is unzoomed at 1 s and zoomed `push` a second later, whatever the scene clock says."""
+        img = Image.new("RGB", (72, 48), BLUE)
+        ImageDraw.Draw(img).rectangle((0, 0, 3, 47), fill=RED)
+        clip = FakeFootageClip([img] * 40)
+        fl = layer(clip, span=(1.0, 3.0), push=1.0)
+        self.assertEqual((shot(fl, 1.0).getpixel((0, 45)), shot(fl, 2.5).getpixel((0, 45))), (RED, BLUE))
+
+    def test_focus_x_picks_the_part_of_a_wide_picture_that_stays(self):
+        """VK-63: on a tall frame a wide clip is cut at the sides; `focus` x 0 keeps the left of the picture and x 1 the right."""
+        img = Image.new("RGB", (72, 48), BLUE)
+        ImageDraw.Draw(img).rectangle((0, 0, 3, 47), fill=RED)
+        clip = FakeFootageClip([img] * 10)
+
+        def left_edge(focus):
+            canvas = PillowCanvas((90, 160), (0, 0, 0))
+            layer(clip, focus=focus).draw(canvas, 1.0, make_ctx())
+            return canvas.image.convert("RGB").getpixel((0, 80))
+        self.assertEqual((left_edge((0.0, 0.5)), left_edge((1.0, 0.5))), (RED, BLUE))
+
+    def test_every_tenth_of_a_second_gives_its_own_frame_whatever_the_rounding(self):
+        """VK-63: times like 1.3 (that are 1.2999999999999998 away from the start in floats) still show frame 3 at 10 frames a second."""
+        fl = layer(span=(1.0, 3.0))
+        self.assertEqual([fl.index(1.0 + 0.1 * k) for k in range(12)], list(range(12)))
+
+
 class TestFootageLook(unittest.TestCase):
     def test_grain_changes_the_picture_the_same_way_every_time(self):
         """VK-63, VK-01: grain moves the pixels off the flat colour, the same bytes come back for the same frame and seed, another frame or seed differs, and no grain leaves it flat."""
