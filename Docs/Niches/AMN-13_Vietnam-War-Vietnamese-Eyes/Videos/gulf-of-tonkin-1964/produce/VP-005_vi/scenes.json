@@ -489,6 +489,15 @@
      "grain": 0.05,
      "vignette": 0.4,
      "source": "Màn hình radar dựng lại, hình minh họa"
+    },
+    {
+     "fx": "FX-20",
+     "text": "VỊNH BẮC BỘ · 2 THÁNG 8 NĂM 1964",
+     "align": "left",
+     "span": [
+      0.4,
+      4.4
+     ]
     }
    ],
    "sfx": [
@@ -1259,9 +1268,22 @@
      "grain": 0.05,
      "vignette": 0.4,
      "source": "Màn hình radar dựng lại, hình minh họa"
+    },
+    {
+     "fx": "FX-20",
+     "text": "ĐẢO HÒN MÊ · CHIỀU 2 THÁNG 8 NĂM 1964",
+     "align": "left",
+     "span": [
+      0.4,
+      4.4
+     ]
     }
    ],
    "sfx": [
+    {
+     "id": "SFX-33",
+     "at": 0.3
+    },
     {
      "id": "SFX-13",
      "at": {
@@ -1594,9 +1616,22 @@
      ],
      "dz": 0.008,
      "max_zoom": 1.1
+    },
+    {
+     "fx": "FX-20",
+     "text": "VỊNH BẮC BỘ · ĐÊM 4 THÁNG 8 NĂM 1964",
+     "align": "left",
+     "span": [
+      0.4,
+      4.4
+     ]
     }
    ],
    "sfx": [
+    {
+     "id": "SFX-33",
+     "at": 0.3
+    },
     {
      "id": "SFX-16",
      "at": {
@@ -1876,9 +1911,22 @@
        "say": "Cuộc tranh luận ấy đến nay"
       }
      ]
+    },
+    {
+     "fx": "FX-20",
+     "text": "PHÚ BÀI · CHIỀU TỐI 4 THÁNG 8 NĂM 1964",
+     "align": "left",
+     "span": [
+      0.4,
+      4.4
+     ]
     }
    ],
    "sfx": [
+    {
+     "id": "SFX-33",
+     "at": 0.3
+    },
     {
      "id": "SFX-27",
      "at": {
@@ -2207,9 +2255,22 @@
        "say": "Phía Việt Nam công bố"
       }
      ]
+    },
+    {
+     "fx": "FX-20",
+     "text": "VIỆT NAM · 5 THÁNG 8 NĂM 1964",
+     "align": "left",
+     "span": [
+      0.4,
+      4.4
+     ]
     }
    ],
    "sfx": [
+    {
+     "id": "SFX-33",
+     "at": 0.3
+    },
     {
      "id": "SFX-14",
      "at": {
@@ -2573,9 +2634,22 @@
      ],
      "dz": 0.008,
      "max_zoom": 1.1
+    },
+    {
+     "fx": "FX-20",
+     "text": "HÀ NỘI · BA THẬP KỶ SAU",
+     "align": "left",
+     "span": [
+      0.4,
+      4.4
+     ]
     }
    ],
    "sfx": [
+    {
+     "id": "SFX-33",
+     "at": 0.3
+    },
     {
      "id": "SFX-12",
      "at": {
