@@ -2,8 +2,8 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.1 (2026-11-15) |
-| Status | Draft — dàn ý để owner đọc và sửa; **chưa phải kịch bản** (PB-39: khoảng 10 phút, khung 16:9; PB-30 và PB-24 còn mở) |
+| Version | 0.2 (2026-11-15: ghi nhận owner duyệt bản Short phễu sau bản dài, D-108) · 0.1 (2026-11-15) |
+| Status | Draft — dàn ý để owner đọc và sửa; **chưa phải kịch bản** (PB-39: khoảng 10 phút, khung 16:9; PB-30 và PB-24 còn mở); sau khi bản dài hoàn thành sẽ làm 1 bản Short dọc 9:16 làm phễu kéo người xem ([D-108](../../../../Decisions/D-108_amn8-southern-tour-companion-short-funnel.md)) |
 | Brief | [Pilot-Brief.md](Pilot-Brief.md) |
 | Dữ kiện | [Facts.md](Facts.md) (mỗi cảnh ghi các F-nn nó dùng; không câu nào ngoài các F-nn này) |
 | Giọng | `CH-16` ([D-102](../../../../Decisions/D-102_amn8-narrator-guide-no-added-facts.md)): người dẫn đường, bình tĩnh, tự tin, kiềm chế; chỗ nguồn im thì nói nguồn im |
@@ -14,7 +14,7 @@
 | Trục chuyện | Một lọng vàng trên tường thành; một cuộn lụa dài 14 mét; người ta vẽ nó thế nào và vì sao; cháu nội làm lại một bộ; ba cuộn nay ở một bảo tàng |
 | Cách xem | Đi dọc cuộn 3 từ phải sang trái (đầu đề tới núi Thái) bằng một cú lia dài trên ảnh toàn cuộn `VA-01`, dừng lại phóng chi tiết ở ảnh 4000 × 3000 px; cuộn Càn Long dùng ít vì độ phân giải thấp (F-51) |
 | Insight (nháp) | Bức tranh ghi một chuyến đi, và theo một học giả, cũng nói người vẽ và người đặt muốn vị vua được thấy như thế nào (F-12, F-17); phải nêu là cách đọc của học giả |
-| Chưa có | Nguồn độc lập thật sự (PB-30); kiểm F-20 bằng ảnh (PB-24); nhạc nền, Shorts, nền tảng (D-104) |
+| Chưa có | Nguồn độc lập thật sự (PB-30); kiểm F-20 bằng ảnh (PB-24); nhạc nền (D-104); bản Short phễu chờ sau khi bản dài xong (D-108) |
 
 ## 1. Bảy chặng (độ dài là đề nghị, tổng khoảng 10 phút)
 | Chặng | Giờ | Điều người xem đi qua | Hình | F-nn dùng |
