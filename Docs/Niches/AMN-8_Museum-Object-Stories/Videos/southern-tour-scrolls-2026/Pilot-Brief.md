@@ -2,11 +2,11 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.2 (2026-11-15: owner trả lời Q-028, D-104; thêm SRC-406, kho ảnh, PB-43) · 0.1 (2026-11-15) |
-| Status | Draft — owner chọn hướng này (*"Cuộn Nam tuần."*) và trả lời Q-028 (*"chỉ video này, 16:9, cứ làm đi"*, [D-104](../../../../Decisions/D-104_amn8-one-long-video-southern-tour-16x9.md)); chưa viết kịch bản vì còn PB-30 (nguồn độc lập), PB-42 (lai lịch trước 1970) và PB-24 (kiểm ảnh) |
+| Version | 0.3 (2026-11-15: owner nới `CH-6` cho ba cuộn, D-106) · 0.2 (2026-11-15: owner trả lời Q-028, D-104; thêm SRC-406, kho ảnh, PB-43) · 0.1 (2026-11-15) |
+| Status | Draft — owner chọn hướng này (*"Cuộn Nam tuần."*) và trả lời Q-028 (*"chỉ video này, 16:9, cứ làm đi"*, [D-104](../../../../Decisions/D-104_amn8-one-long-video-southern-tour-16x9.md)); chưa viết kịch bản vì còn PB-30 (nguồn độc lập) và PB-24 (kiểm ảnh); lai lịch đã nới ở D-106 |
 | Task | Chưa lập task con; lập khi mở khâu kịch bản |
 | Subject | Ba cuộn tranh ngang của Met: `1979.5a–d` (Khang Hy, cuộn 3), `1984.16a–c` (Càn Long, cuộn 4), `1988.350a–d` (Càn Long, cuộn 6), tổng cộng 53 ảnh phụ miền công cộng ([SRC-402](Sources.md)) |
-| Next step | Tìm lai lịch từng cuộn (PB-42) và nguồn độc lập thứ hai (PB-30); kiểm hướng đọc ảnh toàn cuộn và ảnh chi tiết (F-54, F-55); lập dàn cảnh; rồi kịch bản S-2 |
+| Next step | Owner đọc [Outline.md](Outline.md) (dàn cảnh 7 chặng); tìm nguồn độc lập thứ hai (PB-30); kiểm hướng đọc ảnh toàn cuộn và ảnh chi tiết (F-54, F-55); lập dàn cảnh; rồi kịch bản S-2 |
 
 **Câu chuyện của video này:** hai vị hoàng đế, ông và cháu nội, mỗi người cho vẽ lại một chuyến đi của mình trên cuộn lụa dài tới hai chục mét, và cả hai bộ đều tản ra khỏi cung; ba cuộn nay nằm trong cùng một bảo tàng ở New York. Người xem được dẫn đi dọc theo cuộn, từ tường thành Tế Nam tới núi Thái, bằng chi tiết thấy được trong ảnh bảo tàng.
 
@@ -61,7 +61,7 @@ Trạng thái: Met, Partly, Not yet, Waiting. Quy tắc cố định của cả 
 | PB-39 | **[Cổng hình thức]** Video dài, khung ngang 16:9, chỉ video này ([D-104](../../../../Decisions/D-104_amn8-one-long-video-southern-tour-16x9.md), Q-028 đóng 2026-11-15); D-012 và D-046 giữ nguyên cho video khác; chưa quyết: nhạc nền, Shorts dọc cắt ra, độ dài chính xác (khoảng 10 phút là đề nghị), nền tảng đăng | D-012, D-046, C3, R-18 | D-104 | Met |
 | PB-40 | **[Số đo và năm]** Chiều dài đổi sang mét từ bản ghi (F-01 khoảng 13,9 m, F-02 khoảng 11 m, F-03 khoảng 20 m, F-03 chỉ nói tròn vì bản ghi lệch 1,4 cm); "datable to 1698" nói là "khoảng năm 1698" | R-8, AX-4 | Đối chiếu F-01 đến F-03 | Not yet |
 | PB-41 | **[Nơi giữ các cuộn khác]** Không nêu tên bảo tàng khác hay tình trạng "mất" của cuộn nào cho tới khi có nguồn có ngày (F-35) | R-8, R-14 | Đọc kịch bản | Not yet |
-| PB-42 | **[Lai lịch: quy tắc nguồn gốc của kênh, `CH-6`]** `CH-6` chỉ nhận hiện vật có nguồn gốc sạch trước 1970; ba cuộn vào Met năm 1979, 1984 và 1988 và bản ghi không nêu lai lịch (F-04); phải tìm lai lịch trước 1970 của từng cuộn, hoặc owner quyết nới như D-051 đã nới cho Đông Sơn | R-15, DS-7, CH-6 | Lai lịch có nguồn, hoặc D-nnn của owner | Waiting: chưa có lai lịch |
+| PB-42 | **[Lai lịch: quy tắc nguồn gốc của kênh, `CH-6`]** Ba cuộn vào Met năm 1979, 1984 và 1988 và không có lai lịch công bố (F-04); owner nới `CH-6` cho ba cuộn này ([D-106](../../../../Decisions/D-106_amn8-waive-ch6-pre1970-for-southern-tour-scrolls.md)); lời dẫn không nói và không ngụ ý lai lịch sạch, chỉ nói điều có nguồn (kho cung tới cuối thế kỷ 19 hoặc đầu 20, năm Met mua) và nguồn im ở chỗ còn lại; nếu có nguồn nêu chuỗi sở hữu đáng ngờ thì dừng video | R-15, DS-7, CH-6 | Đọc kịch bản: không câu nào nói "hợp pháp", "sạch", "được tặng" hay cách ba cuộn ra khỏi cung | Met (rủi ro còn mở, D-106) |
 | PB-43 | **[Khung ngang 16:9]** Dựng ở khung ngang (ví dụ 1920 × 1080) bằng profile của vidkit, không số cứng của kênh dọc (`vidkit-code-rules` mục 9); kiểm vidkit có dựng được khung ngang và chữ trong vùng an toàn ngang trước khi viết kịch bản dài; không đụng quy tắc dọc của video khác | D-104, C3 | `video-new` rồi `video-build --lint-only` thử với khung ngang | Not yet |
 
 ## 1b. Trải nghiệm người xem
@@ -117,6 +117,6 @@ Trạng thái: Met, Partly, Not yet, Waiting. Quy tắc cố định của cả 
 ## 3. Open points
 - **Q-028** (owner): làm video dài một lần, khung ngang, nhạc nền; cần D-nnn trước khi viết kịch bản.
 - **Nguồn độc lập thật sự** (PB-30): đọc sách Hearn 2008 hoặc bản ghi Met khi trang cho đọc; hoặc owner tải bản PDF của sách.
-- **Lai lịch trước 1970 của ba cuộn** (PB-42): tìm trong bản ghi Met ("Provenance") hoặc sách Hearn; nếu không có thì hỏi owner có nới `CH-6` như D-051 không.
+- **Lai lịch:** owner đã nới `CH-6` (D-106); nếu sách Hearn hay nguồn khác có chuỗi sở hữu thì ghi thêm vào F-04.
 - **Ảnh phụ:** đã tải và xem sơ 53 ảnh (Facts §5); còn lập sổ VA-nn đầy đủ khi viết kịch bản, kiểm F-20, F-54, F-55 (PB-24).
 - Bản tiếng Việt (D-048): cùng kịch bản (D-053).

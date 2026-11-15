@@ -2,7 +2,7 @@
 
 | Trường | Giá trị |
 | :--- | :--- |
-| Phiên bản | 1.1 (2026-11-15): thêm `CH-16` người kể và dữ kiện ([D-102](../../../Decisions/D-102_amn8-narrator-guide-no-added-facts.md)) · 1.0 (2026-11-07) |
+| Phiên bản | 1.2 (2026-11-15): `CH-6` ghi hai ngoại lệ nguồn gốc (D-106) · 1.1 (2026-11-15): thêm `CH-16` người kể và dữ kiện ([D-102](../../../Decisions/D-102_amn8-narrator-guide-no-added-facts.md)) · 1.0 (2026-11-07) |
 | Trạng thái | **Chính thức (Official)** — kim chỉ nam biên tập và sản xuất cho mọi video của AMN-8 |
 | Chỉ mục kênh | [`Channel/README.md`](README.md) (`CH-6` đến `CH-10`, `AX-1` đến `AX-12`) |
 | Nguồn khảo sát (`Research/`) | [Research/Discover.md](../Research/Discover.md), [Research/S1_object-shortlist.md](../Research/S1_object-shortlist.md), [Research/Tone-Discover.md](../Research/Tone-Discover.md), [Research/Trust-Signals.md](../Research/Trust-Signals.md) |
@@ -27,6 +27,7 @@
 2. **Bộ lọc 5 điều kiện bắt buộc khi chọn một hiện vật làm video (`S-1`):**
    - **Pháp lý ảnh (`D-014`):** Bản ghi của bảo tàng ghi rõ giấy phép **CC0** (hoặc miền công cộng đã kiểm chứng), ảnh độ phân giải cao tải được trực tiếp.
    - **Nguồn gốc sạch trước 1970 (`R-15`):** Bảo tàng sở hữu trước mốc Công ước UNESCO 17/11/1970 (hoặc có lịch sử sở hữu hợp pháp ngoài nước gốc trước ngày đó); không dính líu tới các nhà buôn cổ vật bị điều tra trả cổ vật (`SRC-135`).
+   - *Ngoại lệ đã duyệt cho điều kiện nguồn gốc (từng hiện vật, không chung):* đồ Đông Sơn ([D-051](../../../Decisions/D-051_amn8-public-domain-archive-for-vietnam-wartime.md)); ba cuộn tranh Nam tuần của Met ([D-106](../../../Decisions/D-106_amn8-waive-ch6-pre1970-for-southern-tour-scrolls.md)).
    - **Tôn trọng tôn giáo & văn hóa (`R-15`, `PB-8`):** Không dùng hài cốt người; không dùng tượng Phật đang được thờ phụng để tránh rủi ro xúc phạm tín ngưỡng.
    - **Đủ độ sâu bằng chứng (`R-14`, `PB-1`):** Có ít nhất **2 nguồn** (ngoài bản ghi bảo tàng còn có sách chuyên khảo, bài học thuật hoặc bài của bảo tàng khác) để tổng hợp góc nhìn riêng.
    - **Độ sắc của góc nhìn (`D-036`):** Có một câu hỏi, chi tiết trực quan trên vật, hoặc sự thay đổi cách hiểu theo thời gian đủ sức tạo ra một **Insight** đáng nhớ (không làm video chỉ vì món đồ đẹp).

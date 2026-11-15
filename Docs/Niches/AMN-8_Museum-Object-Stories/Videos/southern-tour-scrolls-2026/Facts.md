@@ -15,7 +15,7 @@
 | F-01 | Cuộn ba của bộ Khang Hy: "Ji'nan to Mount Tai", Vương Huy, "datable to 1698", mực và màu trên lụa, 67,9 × 1393,8 cm (khoảng 13,9 m), số `1979.5a–d`, mua bằng quà của Dillon Fund năm 1979, miền công cộng, 22 ảnh phụ | Hồ sơ | SRC-402 | Có |
 | F-02 | Cuộn bốn của bộ Càn Long: "The Confluence of the Huai and Yellow Rivers", Từ Dương, "dated 1770", mực và màu trên lụa, hộp sơn mài, 68,8 × 1096,2 cm (khoảng 11 m), số `1984.16a–c`, mua 1984, 10 ảnh phụ | Hồ sơ | SRC-402 | Có |
 | F-03 | Cuộn sáu của bộ Càn Long: "Entering Suzhou along the Grand Canal", Từ Dương, "dated 1770", 68,8 cm cao, số `1988.350a–d`, mua 1988, 21 ảnh phụ; chiều dài bản ghi ghi hai giá trị lệch nhau: 1994 cm và 784 1/2 in (= 1992,6 cm): kịch bản chỉ nói "khoảng 20 m" | Hồ sơ | SRC-402 | Có (nói tròn) |
-| F-04 | Bản ghi Met không nói người bán, chủ cũ hay lai lịch cuộn nào trước khi Met mua; không ghi tên các hoạ sĩ đội của Vương Huy | Im | SRC-402 | Im |
+| F-04 | Bản ghi Met không nói người bán, chủ cũ hay lai lịch cuộn nào trước khi Met mua (owner xem ba trang Met ngày 2026-11-15: không có mục lai lịch; nới `CH-6` ở D-106); không ghi tên các hoạ sĩ đội của Vương Huy | Im | SRC-402; owner | Im |
 
 ## 2. Chuyến tuần 1689 và bộ tranh Khang Hy
 | ID | Dữ kiện | Mức | Nguồn | Trạng thái |
@@ -64,7 +64,7 @@ Nêu kèm "a 2009 NEH magazine article says". Cùng gốc với SRC-403 nên ch�
 | F-52 | Ảnh `VA-03` (đầu hành trình, chi tiết 4000 × 3000 px): một tường thành có lầu cổng; trên tường có người mặc áo vàng đứng quanh một chiếc lọng vàng và hàng cờ giáo; dưới cổng và cầu đá có đoàn người cưỡi ngựa; dân đứng hai bên đường; một dòng sông bên phải | Ảnh | `images/VA-03` | Có (chỉ mô tả cái thấy; ai là người dưới lọng là F-42 theo NEH) |
 | F-53 | Ảnh `VA-02` (cảnh núi Thái): núi đá cao với rừng thông, chùa và cổng nhiều lớp dọc đường lên; ở chân núi một nhóm người đứng quanh một bàn, và một đoàn người đang tới | Ảnh | `images/VA-02` | Có (chỉ mô tả cái thấy) |
 | F-54 | Ảnh toàn cuộn có trang đề chữ Hán ở một đầu (đầu đề "第三卷", rồi một bài văn thẳng đứng); trợ lý không đọc dịch được chữ Hán nên **chưa dùng nội dung**; một con bò thấy ở đoạn gần đầu đề (F-20) | Ảnh | `images/VA-01` | Chờ: dịch chữ Hán cần nguồn, kiểm hướng đọc cuộn |
-| F-55 | Chưa kiểm: hướng đọc của ảnh toàn cuộn (đầu đề ở bên nào, núi Thái ở bên nào) | — | — | **Chờ: kiểm trước khi lia** |
+| F-55 | Hướng đọc ảnh toàn cuộn (xem từng đoạn 2026-11-15): trang đề chữ Hán nằm ở **bên phải**; đoạn có tường thành và đoàn người đầu hành trình (`VA-03`) nằm cách mép trái khoảng 82 đến 90% chiều dài; các làng và cầu đá ở khoảng 40 đến 75%; cảnh núi Thái (`VA-02`) ở khoảng 22 đến 25%; bên trái nó còn một đoạn có thị trấn có cổng và mặt nước tới mép trái. Cuộn đọc từ phải sang trái, nên lia từ phải sang trái | Ảnh | `images/VA-01` | Có (vị trí là ước lượng từ ảnh thu nhỏ; đo chính xác khi dựng) |
 
 ## 6. Điều chưa có
 - **Nguồn độc lập thật sự cho phần chuyện:** SRC-403, SRC-404 và SRC-406 cùng gốc dự án Met–Columbia (Hearn là người tư vấn và được trích); sách Hearn 2008, bản ghi Met và trang triển lãm 2002 chưa đọc được (SRC-405). Mọi dòng "Kể" mới có một gốc, hai tác giả.
