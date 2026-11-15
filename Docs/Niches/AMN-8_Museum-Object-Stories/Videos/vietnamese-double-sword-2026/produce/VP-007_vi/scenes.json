@@ -33,7 +33,7 @@
               "w": 1200
             },
             {
-              "t": 10,
+              "t": "end",
               "x": 2500,
               "y": 800,
               "w": 1000
@@ -57,7 +57,7 @@
             1200
           ],
           "span": [
-            4.0,
+            3.0,
             "end"
           ]
         }
@@ -83,20 +83,20 @@
       "source": "Ảnh: The Metropolitan Museum of Art · 36.25.1452a–c",
       "title": {
         "text": "HAI LƯỠI KIẾM ĐỘC LẬP TRONG MỘT VỎ GỖ",
-        "at": 11.0
+        "at": 0.8
       },
       "cameras": {
         "main": {
           "picture": "VA-01",
           "keys": [
             {
-              "t": 10,
+              "t": 0,
               "x": 2500,
               "y": 1500,
               "w": 1200
             },
             {
-              "t": 22,
+              "t": "end",
               "x": 2000,
               "y": 2000,
               "w": 2600
@@ -126,22 +126,18 @@
     {
       "name": "SC-3",
       "source": "The Metropolitan Museum of Art · 36.25.1452a–c",
-      "title": {
-        "text": "CHUÔI BÁN NGUYỆT · MẶT TRONG MÀI PHẲNG",
-        "at": 23.0
-      },
       "cameras": {
         "main": {
           "picture": "VA-02",
           "keys": [
             {
-              "t": 22,
+              "t": 0,
               "x": 2000,
               "y": 1600,
               "w": 1600
             },
             {
-              "t": 34,
+              "t": "end",
               "x": 2550,
               "y": 1500,
               "w": 1100
@@ -167,7 +163,7 @@
           ],
           "zoom": 1.4,
           "span": [
-            26.0,
+            3.0,
             "end"
           ]
         }
@@ -175,7 +171,7 @@
       "sfx": [
         {
           "id": "SFX-04",
-          "at": 4.0
+          "at": 3.0
         }
       ],
       "music": {
@@ -189,20 +185,20 @@
       "source": "The Metropolitan Museum of Art · 36.25.1452a–c",
       "title": {
         "text": "CẨN XÀ CỪ NGŨ SẮC · HOA VĂN DƠI & CHỮ THỌ",
-        "at": 35.0
+        "at": 0.8
       },
       "cameras": {
         "main": {
           "picture": "VA-01",
           "keys": [
             {
-              "t": 34,
+              "t": 0,
               "x": 2500,
               "y": 1500,
               "w": 1200
             },
             {
-              "t": 46,
+              "t": "end",
               "x": 2500,
               "y": 2700,
               "w": 1200
@@ -232,22 +228,18 @@
     {
       "name": "SC-5",
       "source": "The Metropolitan Museum of Art · 36.25.1452a–c",
-      "title": {
-        "text": "6 CHẤT LIỆU: THÉP · NGÀ · GỖ · XÀ CỪ · ĐỒNG · BẠC",
-        "at": 47.0
-      },
       "cameras": {
         "main": {
           "picture": "VA-01",
           "keys": [
             {
-              "t": 46,
+              "t": 0,
               "x": 2000,
               "y": 2000,
               "w": 2600
             },
             {
-              "t": 58,
+              "t": "end",
               "x": 2000,
               "y": 2000,
               "w": 2300
@@ -279,8 +271,8 @@
             }
           ],
           "span": [
-            48.0,
-            57.0
+            1.5,
+            "end"
           ],
           "y": 0.28,
           "size": 36
@@ -303,20 +295,20 @@
       "source": "Đối chứng học thuật · Peter Dekker (2020)",
       "title": {
         "text": "KIẾM NGHI LỄ: BỌC BẠC NGOÀI LÕI NHỰA THÔNG",
-        "at": 59.0
+        "at": 0.8
       },
       "cameras": {
         "main": {
           "picture": "VA-02",
           "keys": [
             {
-              "t": 58,
+              "t": 0,
               "x": 1300,
               "y": 1400,
               "w": 1300
             },
             {
-              "t": 70,
+              "t": "end",
               "x": 1300,
               "y": 1400,
               "w": 1100
@@ -348,20 +340,20 @@
       "source": "The Metropolitan Museum of Art · 36.25.1452a–c",
       "title": {
         "text": "THÉP ĐẶC THỰC CHIẾN · SỐNG TAM GIÁC",
-        "at": 71.0
+        "at": 0.8
       },
       "cameras": {
         "main": {
           "picture": "VA-01",
           "keys": [
             {
-              "t": 70,
+              "t": 0,
               "x": 1400,
               "y": 2200,
               "w": 1100
             },
             {
-              "t": 82,
+              "t": "end",
               "x": 1400,
               "y": 3000,
               "w": 900
@@ -385,7 +377,7 @@
             3200
           ],
           "span": [
-            74.0,
+            2.0,
             "end"
           ]
         }
@@ -393,7 +385,7 @@
       "sfx": [
         {
           "id": "SFX-02",
-          "at": 4.0
+          "at": 2.0
         }
       ],
       "music": {
@@ -407,20 +399,20 @@
       "source": "B-roll Tầng 3 · Henri Oger (1908) · Miền công cộng",
       "title": {
         "text": "NGHỆ THUẬT KHẢM XÀ CỪ TRUYỀN THỐNG (1908)",
-        "at": 83.0
+        "at": 0.8
       },
       "cameras": {
         "main": {
           "picture": "VA-04",
           "keys": [
             {
-              "t": 82,
+              "t": 0,
               "x": 450,
               "y": 272,
               "w": 900
             },
             {
-              "t": 94,
+              "t": "end",
               "x": 450,
               "y": 272,
               "w": 750
@@ -452,20 +444,20 @@
       "source": "The Metropolitan Museum of Art · 36.25.1452a–c",
       "title": {
         "text": "HAI ĐƯỜNG THÉP CÔNG THỦ ĐỒNG THỜI",
-        "at": 95.0
+        "at": 0.8
       },
       "cameras": {
         "main": {
           "picture": "VA-01",
           "keys": [
             {
-              "t": 94,
+              "t": 0,
               "x": 1650,
               "y": 2800,
               "w": 1400
             },
             {
-              "t": 106,
+              "t": "end",
               "x": 1650,
               "y": 3500,
               "w": 1100
@@ -495,22 +487,18 @@
     {
       "name": "SC-10",
       "source": "The Metropolitan Museum of Art · 36.25.1452a–c",
-      "title": {
-        "text": "TÁC PHẨM NGHỆ THUẬT, HAY VŨ KHÍ SINH TỒN?",
-        "at": 107.0
-      },
       "cameras": {
         "main": {
           "picture": "VA-01",
           "keys": [
             {
-              "t": 106,
+              "t": 0,
               "x": 2000,
               "y": 2000,
               "w": 2600
             },
             {
-              "t": 118,
+              "t": "end",
               "x": 2000,
               "y": 2000,
               "w": 2300
@@ -542,8 +530,8 @@
             }
           ],
           "span": [
-            108.0,
-            117.0
+            1.5,
+            "end"
           ],
           "y": 0.5,
           "size": 42
@@ -565,13 +553,13 @@
           "picture": "VA-01",
           "keys": [
             {
-              "t": 118,
+              "t": 0,
               "x": 2000,
               "y": 2000,
               "w": 2400
             },
             {
-              "t": 125,
+              "t": "end",
               "x": 2000,
               "y": 2000,
               "w": 2200
@@ -591,29 +579,46 @@
           "title": "SONG KIẾM CHUNG MỘT VỎ",
           "subtitle": "Double Sword with Scabbard (Việt Nam)",
           "fields": [
-            ["Niên đại", "Thế kỷ 18–19 (Thời Nguyễn)"],
-            ["Chất liệu", "Thép, ngà voi, gỗ, xà cừ, đồng, bạc"],
-            ["Kích thước", "Dài 87,6 cm · Lưỡi dài 64,8 cm"],
-            ["Số hiệu", "Metropolitan Museum of Art · 36.25.1452a–c"]
+            [
+              "Niên đại",
+              "Thế kỷ 18–19 (Thời Nguyễn)"
+            ],
+            [
+              "Chất liệu",
+              "Thép, ngà voi, gỗ, xà cừ, đồng, bạc"
+            ],
+            [
+              "Kích thước",
+              "Dài 87,6 cm · Lưỡi dài 64,8 cm"
+            ],
+            [
+              "Số hiệu",
+              "Metropolitan Museum of Art · 36.25.1452a–c"
+            ]
           ],
           "museum": "Ảnh hiện vật: The Metropolitan Museum of Art (Public Domain)",
           "credit": "Nghiên cứu & biên tập: Objects of Asia · Giọng đọc: AI",
           "promise": "Thà để ngỏ một câu hỏi còn hơn đưa ra câu trả lời mà bằng chứng không bảo vệ được.",
           "follow": "Follow Objects of Asia",
           "span": [
-            118.0,
-            125.0
+            0.5,
+            "end"
           ],
           "bottom": 0.93
         }
       ],
       "sfx": [
         {
+          "id": "SFX-05",
+          "at": 0.5
+        },
+        {
           "id": "SFX-07",
-          "at": 0.0
+          "at": 1.2
         }
       ],
-      "music": false
+      "music": false,
+      "subtitles": false
     }
   ],
   "sound_levels": {

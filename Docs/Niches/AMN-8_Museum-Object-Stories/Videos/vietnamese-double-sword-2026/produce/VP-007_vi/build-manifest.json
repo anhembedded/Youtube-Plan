@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "project": "VP-007",
+  "name": "vietnamese-double-sword-2026-vi",
+  "lang": "vi",
+  "built_at": "2026-11-15T17:52:46Z",
+  "inputs": {
+    "script": {
+      "file": "Docs/Niches/AMN-8_Museum-Object-Stories/Videos/vietnamese-double-sword-2026/vi/S2_script_vi.md",
+      "sha256_12": "6ac7dae19b11"
+    },
+    "voice": {
+      "file": "Docs/Niches/AMN-8_Museum-Object-Stories/Videos/vietnamese-double-sword-2026/vi/clips/voice_vi.mp3",
+      "sha256_12": "22eb4dbd65b4"
+    },
+    "subtitles": {
+      "file": "Docs/Niches/AMN-8_Museum-Object-Stories/Videos/vietnamese-double-sword-2026/vi/clips/subtitles_vi.srt",
+      "sha256_12": "b993e417c3cd"
+    },
+    "scenes": {
+      "file": "Docs/Niches/AMN-8_Museum-Object-Stories/Videos/vietnamese-double-sword-2026/produce/VP-007_vi/scenes.json",
+      "sha256_12": "aa762c7233e8"
+    },
+    "project": {
+      "file": "Docs/Niches/AMN-8_Museum-Object-Stories/Videos/vietnamese-double-sword-2026/produce/VP-007_vi/project.json",
+      "sha256_12": "e61278b84213"
+    }
+  },
+  "output": {
+    "file_name": "vietnamese-double-sword-2026-vi.mp4",
+    "kept_in_repo": false,
+    "size_bytes": 20447282,
+    "duration_s": 97.9,
+    "integrated_lufs": -14.3,
+    "true_peak_db": -1.0,
+    "sha256_12": "07cb075127b3"
+  },
+  "checks": {
+    "flag": [],
+    "review": [
+      "TX-1",
+      "TX-2"
+    ]
+  }
+}

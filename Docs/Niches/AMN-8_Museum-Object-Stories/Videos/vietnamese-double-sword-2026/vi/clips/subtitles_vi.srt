@@ -1,43 +1,159 @@
 1
-00:00:00,500 --> 00:00:09,500
-Thoạt nhìn, bao kiếm Việt Nam này trông như chỉ đựng một thanh kiếm đơn quý phái. Nhưng hãy nhìn kỹ vào phần chuôi.
+00:00:00,000 --> 00:00:02,482
+Thoạt nhìn, bao kiếm Việt Nam này trông như
 
 2
-00:00:10,000 --> 00:00:21,500
-Khi rút kiếm ra, điều bất ngờ mới thực sự xuất hiện. Không phải một thanh gươm đơn độc, mà là hai lưỡi kiếm độc lập được giấu khít khao trong cùng một vỏ gỗ.
+00:00:02,482 --> 00:00:04,331
+chỉ đựng một thanh kiếm đơn quý phái.
 
 3
-00:00:22,000 --> 00:00:33,500
-Mỗi thanh kiếm sở hữu một nửa chuôi bằng ngà voi nguyên khối. Mặt trong của cả hai lưỡi kiếm đều được mài phẳng lì, ép sát vào nhau mà không hề bị kẹt.
+00:00:05,033 --> 00:00:06,871
+Nhưng hãy nhìn kỹ vào phần chuôi.
 
 4
-00:00:34,000 --> 00:00:45,500
-Vỏ kiếm là một kiệt tác ngụy trang cẩn xà cừ óng ánh ngũ sắc, chạm khắc hoa văn loài dơi và chữ thọ cổ truyền. Một biểu tượng của phúc lành và sự trường thọ.
+00:00:07,568 --> 00:00:10,352
+Khi rút kiếm ra, điều bất ngờ mới thực sự xuất hiện.
 
 5
-00:00:46,000 --> 00:00:57,500
-Người nghệ nhân xưa đã kết hợp khéo léo sáu chất liệu trên cùng một hiện vật: thép, ngà voi, gỗ quý, xà cừ, cùng các đai nẹp bằng đồng và bạc.
+00:00:10,911 --> 00:00:12,702
+Không phải một thanh gươm đơn độc,
 
 6
-00:00:58,000 --> 00:01:09,500
-Dưới triều Nguyễn, các vị quan lại thường đeo gươm nghi lễ mỏng manh, bọc bạc ngoài lõi nhựa thông để biểu trưng cho phẩm hàm trong hoàng cung.
+00:00:12,702 --> 00:00:15,106
+mà là hai lưỡi kiếm độc lập được giấu khít
 
 7
-00:01:10,000 --> 00:01:21,500
-Nhưng đôi song kiếm này thì hoàn toàn khác. Những lưỡi thép đặc dày dặn với sống kiếm hình tam giác được rèn tôi kiên cố, sẵn sàng cho những cuộc giao tranh tự vệ khốc liệt.
+00:00:15,106 --> 00:00:16,408
+khao trong cùng một vỏ gỗ.
 
 8
-00:01:22,000 --> 00:01:33,500
-Trong võ học cổ truyền, việc rút cùng lúc hai lưỡi kiếm từ một chiếc vỏ duy nhất tạo nên yếu tố bất ngờ sống còn trên chiến trường.
+00:00:16,986 --> 00:00:19,186
+Mỗi thanh kiếm sở hữu một nửa chuôi bằng ngà
 
 9
-00:01:34,000 --> 00:01:45,500
-Đối thủ ngỡ chỉ đối mặt với một đường kiếm đơn lẻ, bỗng chốc phải chống đỡ hai mũi thép sắc bén công thủ toàn diện từ hai hướng.
+00:00:19,186 --> 00:00:19,986
+voi nguyên khối.
 
 10
-00:01:46,000 --> 00:01:57,500
-Bên ngoài là nghệ thuật cung đình hoa mỹ, bên trong là sự chính xác sắc lạnh. Nếu mang thanh kiếm này bên mình, bạn sẽ coi nó là một tác phẩm nghệ thuật, hay một vũ khí sinh tồn?
+00:00:20,497 --> 00:00:22,707
+Mặt trong của cả hai lưỡi kiếm đều được mài
 
 11
-00:01:58,000 --> 00:02:04,500
+00:00:22,707 --> 00:00:25,361
+phẳng lì, ép sát vào nhau mà không hề bị kẹt.
+
+12
+00:00:26,029 --> 00:00:28,442
+Vỏ kiếm là một kiệt tác ngụy trang cẩn xà cừ
+
+13
+00:00:28,442 --> 00:00:31,589
+óng ánh ngũ sắc, chạm khắc hoa văn loài dơi
+
+14
+00:00:31,589 --> 00:00:32,671
+và chữ thọ cổ truyền.
+
+15
+00:00:33,141 --> 00:00:35,404
+Một biểu tượng của phúc lành và sự trường thọ.
+
+16
+00:00:35,866 --> 00:00:38,140
+Người nghệ nhân xưa đã kết hợp khéo léo sáu
+
+17
+00:00:38,140 --> 00:00:40,110
+chất liệu trên cùng một hiện vật:
+
+18
+00:00:40,110 --> 00:00:41,532
+thép, ngà voi, gỗ quý,
+
+19
+00:00:41,532 --> 00:00:44,792
+xà cừ, cùng các đai nẹp bằng đồng và bạc.
+
+20
+00:00:45,446 --> 00:00:47,634
+Dưới triều Nguyễn, các vị quan lại thường
+
+21
+00:00:47,634 --> 00:00:49,071
+đeo gươm nghi lễ mỏng manh,
+
+22
+00:00:49,071 --> 00:00:51,273
+bọc bạc ngoài lõi nhựa thông để biểu trưng
+
+23
+00:00:51,273 --> 00:00:52,673
+cho phẩm hàm trong hoàng cung.
+
+24
+00:00:53,147 --> 00:00:55,327
+Nhưng đôi song kiếm này thì hoàn toàn khác.
+
+25
+00:00:55,858 --> 00:00:57,964
+Những lưỡi thép đặc dày dặn với sống kiếm
+
+26
+00:00:57,964 --> 00:01:00,566
+hình tam giác được rèn tôi kiên cố,
+
+27
+00:01:00,566 --> 00:01:02,943
+sẵn sàng cho những cuộc giao tranh tự vệ khốc liệt.
+
+28
+00:01:03,664 --> 00:01:04,931
+Trong võ học cổ truyền,
+
+29
+00:01:04,931 --> 00:01:07,160
+việc rút cùng lúc hai lưỡi kiếm từ một chiếc
+
+30
+00:01:07,160 --> 00:01:09,602
+vỏ duy nhất tạo nên yếu tố bất ngờ sống còn
+
+31
+00:01:09,602 --> 00:01:10,455
+trên chiến trường.
+
+32
+00:01:11,046 --> 00:01:13,968
+Đối thủ ngỡ chỉ đối mặt với một đường kiếm
+
+33
+00:01:13,968 --> 00:01:15,899
+đơn lẻ, bỗng chốc phải chống đỡ hai mũi thép
+
+34
+00:01:15,899 --> 00:01:17,991
+sắc bén công thủ toàn diện từ hai hướng.
+
+35
+00:01:18,488 --> 00:01:21,001
+Bên ngoài là nghệ thuật cung đình hoa mỹ,
+
+36
+00:01:21,001 --> 00:01:23,004
+bên trong là sự chính xác sắc lạnh.
+
+37
+00:01:23,551 --> 00:01:25,132
+Nếu mang thanh kiếm này bên mình,
+
+38
+00:01:25,132 --> 00:01:27,564
+bạn sẽ coi nó là một tác phẩm nghệ thuật,
+
+39
+00:01:27,564 --> 00:01:28,954
+hay một vũ khí sinh tồn?
+
+40
+00:01:29,443 --> 00:01:32,888
 Follow Objects of Asia để khám phá điều lịch sử để lại.
