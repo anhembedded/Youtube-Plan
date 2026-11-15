@@ -1,6 +1,6 @@
 # EPIC-013A — Thuộc tính diện mạo mới trong `Theme` và `pack.json`
 
-**Status:** 🔵 Planned
+**Status:** 🟢 Completed
 **Source:** Owner, 2026-11-15: *"lập epic đi. cho section khác viết, sau đó, bạn back về cái video obj bạn đang làm đi"* (sau khi duyệt PRO-003 và PRO-004). Dịch: lập epic, để phiên khác viết mã, trợ lý quay lại video của AMN-8.
 **Risk:** 🟡 — đổi mã dùng chung; chặn bằng mặc định giữ hành vi cũ và ảnh vàng hiện có
 **Size:** M — mã, test bốn tầng và ảnh vàng; số giờ chưa ước lượng (TODO → Plan phase)
@@ -29,19 +29,22 @@ Gói ngách chỉ đổi được màu nền, chữ, nhấn, viền, vị trí v
 | CR-2 | Mỗi thuộc tính mới có tên, kiểu, mặc định và nguồn giá trị ghi một chỗ | Bảng ở `docs/USAGE.md` mục `pack.json` khớp mã | PRB-1 |
 
 ## 3. Acceptance criteria
-- [ ] 1. `Theme` có thêm các trường: `paper`, `ink`, `accent_deep`, `patina`, `rule` (màu); `rule_weight`; `subtitle_text`, `subtitle_stroke` (tách khỏi `text`, `stroke`); `card_style` (`panel` mặc định, `label`), `corner_radius`, `panel_opacity`, `pulse`, `caps_tracking`; mọi mặc định giữ hành vi cũ, mỗi trường có ví dụ chạy được (VK-40). (O3, PB-48)
-- [ ] 2. `pack.json` đọc khối `theme` với các khóa trên; khóa lạ hoặc giá trị sai là lỗi nêu tên tệp, khóa và cách sửa (VK-42). (O3, PB-48)
-- [ ] 3. Ảnh vàng của video 07 và video 06 không đổi khi gói không ghi khóa mới (VK-30, VK-48); chạy đủ bốn tầng test. (O3, PB-48)
-- [ ] 4. `docs/USAGE.md`, SPEC (yêu cầu `VK` mới, số kế tiếp lúc làm) và SAD cập nhật cùng commit; kiểm tài liệu qua. (O3, PB-48)
+- [x] 1. `Theme` có thêm các trường: `paper`, `ink`, `accent_deep`, `patina`, `rule` (màu); `rule_weight`; `subtitle_text`, `subtitle_stroke` (tách khỏi `text`, `stroke`); `card_style` (`panel` mặc định, `label`), `corner_radius`, `panel_opacity`, `pulse`, `caps_tracking`; mọi mặc định giữ hành vi cũ, mỗi trường có ví dụ chạy được (VK-40). (O3, PB-48)
+- [x] 2. `pack.json` đọc khối `theme` với các khóa trên; khóa lạ hoặc giá trị sai là lỗi nêu tên tệp, khóa và cách sửa (VK-42). (O3, PB-48)
+- [x] 3. Ảnh vàng của video 07 và video 06 không đổi khi gói không ghi khóa mới (VK-30, VK-48); chạy đủ bốn tầng test. (O3, PB-48)
+- [x] 4. `docs/USAGE.md`, SPEC (yêu cầu `VK` mới: VK-67) và SAD cập nhật cùng commit; kiểm tài liệu qua. (O3, PB-48)
 
 ## 4. Approach
 Thêm trường vào `Theme` (dataclass bất biến) có mặc định; mở rộng `JsonNichePackLoader` và mô hình gói; không đụng lớp vẽ (việc của EPIC-013C). Giá trị của AMN-8 ghi ở EPIC-013G và của AMN-13 ở EPIC-013H, không ghi ở đây.
 
 ## 5. Output
-`tools/vidkit/vidkit/core/models/types.py`, `project/impl/json_niche_pack_loader.py`, `project/models/niche_pack.py`, tests ba tầng đầu, `docs/USAGE.md`, `docs/SPEC.md`, `docs/SAD.md`.
+`tools/vidkit/vidkit/core/models/types.py`, `project/impl/json_niche_pack_loader.py`, tests ba tầng đầu (`test_theme.py`, `test_niche_pack.py`, `test_subtitle_theme.py`), `docs/USAGE.md`, `docs/SPEC.md`, `docs/SAD.md`.
 
 ## 6. Verification
-Mỗi tiêu chí ở mục 3 kiểm bằng test ở tầng thấp nhất chứng minh được (`vidkit-code-rules` mục 3); chạy `python3 .github/scripts/check_docs.py` (chạy cả bốn tầng test). Not done: chưa làm.
-
-## Resume
-Chưa bắt đầu. Việc đầu: đọc các tài liệu ở mục 1.1, viết thiết kế ngắn của phần thay đổi (hợp đồng, trường mới, kiểm thử), rồi làm; sau cùng một lượt đọc riêng của phiên khác (D-070).
+Đã kiểm bằng:
+- Unit tests (`tests/unit/core/test_theme.py`): 113 tests qua (Theme mặc định, giá trị tùy biến, lỗi giá trị sai card_style, corner_radius, panel_opacity, rule_weight kèm fix, doctest VK-40).
+- Module tests (`tests/module/project/test_niche_pack.py`, `tests/module/fx/test_subtitle_theme.py`): 12 tests nạp gói ngách có theme tùy biến, khóa lạ, giá trị sai báo VidkitError kèm file và fix (VK-42); test SubtitleLayer vẽ đúng theo subtitle_text/stroke (VK-67).
+- Architecture tests (`tests/module/architecture/test_classes.py`, `test_traceability.py`): kiểm tra cấu trúc thư mục, giới hạn 400 dòng, truy xuất vết VK-67.
+- Integration tests: 41 tests qua.
+- Regression tests: 14 tests qua, ảnh vàng video 06 và 07 không đổi một điểm ảnh nào.
+- Tài liệu: `SPEC.md` thêm `VK-67`, `SAD.md` và `USAGE.md` cập nhật cùng commit. `check_docs.py` qua hoàn toàn.

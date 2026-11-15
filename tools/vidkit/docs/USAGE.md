@@ -56,6 +56,37 @@ Docs/Niches/<ngách>/Videos/<chủ đề>-<năm>/
 
 **`pack.json`** (gói ngách, giản đồ 1): chỉ ghi điều ngách quyết, phần còn lại lấy mặc định. Các mục: `font_family`, `theme`, `lint` (`still_seconds`, `luma_floor`, `source_line`, `text_overlap`; mặc định đều tắt), `review` (ngưỡng kiểm video), `sheet_step`, `subtitles` (`size`, `bottom`, `edge`, `highlight`, giới hạn một phụ đề), `script` (`heading`, `name_pattern`, `column`, `dropped`), `voice` (`noise_db`, `min_pause`, `abbreviations`, `plan`), `join`, `assets.max_image_bytes`, `map` (`forbidden_layers`, `forbidden_names`, `declare_for`), `loudness`, `bed_below_db`, `focus_height`, `comment` để ghi nguồn các số. Khóa không ai đọc là lỗi. Ví dụ: `Docs/Niches/AMN-8_Museum-Object-Stories/pack.json`. Thêm ngách mới = thêm một thư mục và một `pack.json`, không sửa mã.
 
+Bảng thuộc tính của khối `theme` trong `pack.json` (VK-67):
+| Thuộc tính | Kiểu | Mặc định | Ý nghĩa & nguồn giá trị |
+| :--- | :--- | :--- | :--- |
+| `background` | RGB `[r, g, b]` | `[18, 22, 26]` | Màu nền cơ bản của khung và thẻ panel |
+| `text` | RGB `[r, g, b]` | `[255, 255, 255]` | Màu chữ chính của thẻ và đồ họa |
+| `stroke` | RGB `[r, g, b]` | `[20, 20, 20]` | Viền chữ của thẻ và đồ họa |
+| `accent` | RGB `[r, g, b]` | `[222, 180, 90]` | Màu nhấn chủ đạo (vàng đồng / vàng sáng) |
+| `title_y` | int | `400` | Vị trí y của tiêu đề trên khung tham chiếu 1080 |
+| `source_y` | int | `90` | Vị trí y của dòng nguồn |
+| `safe_left` | int | `120` | Cạnh trái vùng an toàn trên khung 1080 |
+| `safe_right` | int | `960` | Cạnh phải vùng an toàn trên khung 1080 |
+| `reference_width` | int | `1080` | Chiều rộng tham chiếu để co giãn bố cục |
+| `reference_height` | int | `1920` | Chiều cao tham chiếu để co giãn bố cục |
+| `paper` | RGB `[r, g, b]` | `[243, 240, 233]` | Màu nền giấy nhãn bảo tàng (PRO-003, D-111) |
+| `ink` | RGB `[r, g, b]` | `[31, 31, 33]` | Màu chữ đen in trên nhãn bảo tàng |
+| `accent_deep` | RGB `[r, g, b]` | `[150, 122, 52]` | Màu đồng tối, dùng cho chữ nhãn nhỏ |
+| `patina` | RGB `[r, g, b]` | `[104, 114, 98]` | Màu vệt gỉ đồng cho nét phụ |
+| `rule` | RGB `[r, g, b]` | `[120, 120, 118]` | Màu đường kẻ ngăn trên nhãn |
+| `rule_weight` | int | `1` | Độ dày đường kẻ tính theo khung tham chiếu |
+| `subtitle_text` | RGB `[r, g, b]` | `[255, 255, 255]` | Màu chữ phụ đề (tách riêng khỏi `text` của thẻ) |
+| `subtitle_stroke` | RGB `[r, g, b]` | `[20, 20, 20]` | Màu viền chữ phụ đề |
+| `card_style` | str | `"panel"` | Kiểu vẽ thẻ: `"panel"` (bo góc, mờ, xung nhịp) hoặc `"label"` (nhãn phẳng) |
+| `corner_radius` | int | `28` | Bán kính bo góc thẻ panel (`0` cho nhãn phẳng) |
+| `panel_opacity` | float | `0.84` | Độ đục nền thẻ panel (`1.0` cho nhãn phẳng) |
+| `pulse` | bool | `true` | Vòng xung nhịp quanh thẻ panel (`false` cho nhãn phẳng) |
+| `caps_tracking` | float | `0.12` | Giãn chữ cho chữ in hoa nhãn nhỏ |
+| `source_testimony` | RGB `[r, g, b]` | `[36, 59, 85]` | Màu thẻ nguồn LỜI KỂ (PRO-004, D-112) |
+| `source_record` | RGB `[r, g, b]` | `[140, 74, 47]` | Màu thẻ nguồn HỒ SƠ |
+| `source_photo` | RGB `[r, g, b]` | `[70, 68, 62]` | Màu thẻ nguồn ẢNH |
+| `source_today` | RGB `[r, g, b]` | `[84, 102, 86]` | Màu thẻ nguồn NGÀY NAY |
+
 ## 4. `scenes.json`
 Ví dụ đầy đủ: `produce/VP-001_en/scenes.json` của video 07. Khung:
 ```json

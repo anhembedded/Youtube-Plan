@@ -37,6 +37,58 @@ class TestPackLoader(unittest.TestCase):
                 JsonNichePackLoader(Path(tmp)).load("X")
             self.assertIn("pack.json", str(caught.exception))
 
+    def test_a_pack_may_set_theme_visual_identity_properties(self):
+        """VK-67, VK-42: a pack may configure new theme visual identity properties; unknown theme keys or invalid values raise VidkitError naming pack.json with fix."""
+        with tempfile.TemporaryDirectory() as tmp:
+            pack_in(Path(tmp), "X", {
+                "schema": 1,
+                "theme": {
+                    "card_style": "label",
+                    "corner_radius": 0,
+                    "panel_opacity": 1.0,
+                    "pulse": False,
+                    "paper": [243, 240, 233],
+                    "ink": [31, 31, 33],
+                    "accent_deep": [150, 122, 52],
+                    "patina": [104, 114, 98],
+                    "rule": [120, 120, 118],
+                    "rule_weight": 2,
+                    "subtitle_text": [240, 240, 240],
+                    "subtitle_stroke": [15, 15, 15],
+                    "caps_tracking": 0.15,
+                    "source_testimony": [36, 59, 85],
+                    "source_record": [140, 74, 47],
+                    "source_photo": [70, 68, 62],
+                    "source_today": [84, 102, 86],
+                }
+            }, "X_niche")
+            pack = JsonNichePackLoader(Path(tmp)).load("X")
+            self.assertEqual(pack.theme.card_style, "label")
+            self.assertEqual(pack.theme.corner_radius, 0)
+            self.assertEqual(pack.theme.panel_opacity, 1.0)
+            self.assertFalse(pack.theme.pulse)
+            self.assertEqual(pack.theme.paper, (243, 240, 233))
+            self.assertEqual(pack.theme.ink, (31, 31, 33))
+            self.assertEqual(pack.theme.rule_weight, 2)
+            self.assertEqual(pack.theme.subtitle_text, (240, 240, 240))
+            self.assertEqual(pack.theme.caps_tracking, 0.15)
+            self.assertEqual(pack.theme.source_testimony, (36, 59, 85))
+
+            # Unknown theme key
+            pack_in(Path(tmp), "X", {"schema": 1, "theme": {"unknown_prop": 123}}, "X_niche")
+            with self.assertRaises(VidkitError) as cm:
+                JsonNichePackLoader(Path(tmp)).load("X")
+            self.assertIn("pack.json", str(cm.exception))
+            self.assertIn("unknown_prop", str(cm.exception))
+            self.assertIn("fix:", str(cm.exception))
+
+            # Invalid card_style value
+            pack_in(Path(tmp), "X", {"schema": 1, "theme": {"card_style": "invalid_style"}}, "X_niche")
+            with self.assertRaises(VidkitError) as cm:
+                JsonNichePackLoader(Path(tmp)).load("X")
+            self.assertIn("pack.json", str(cm.exception))
+            self.assertIn("fix:", str(cm.exception))
+
     def test_the_amn_8_pack_carries_what_the_code_used_to_hold(self):
         """VK-36 (D-077): the pack of AMN-8 gives back the numbers the commands carried before: still picture 3 s, floor 26, 50 MiB cap, focus 0.5, -14 LUFS, the
         pauses of the old retime tool, the look of the default theme, and the words of the script template; all four lint rules are on."""

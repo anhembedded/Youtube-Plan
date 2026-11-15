@@ -64,8 +64,8 @@ class Theme:
     """Colours and layout bands of one niche, as plain values `core` can use. Positions (`title_y`, `source_y`, `safe_*`) and the base font sizes are written
     for a frame of `reference_width` x `reference_height` pixels and are scaled to the real frame, so any frame size works (D-076).
 
-    >>> (Theme().title_y, Theme().reference_width)
-    (400, 1080)
+    >>> (Theme().title_y, Theme().reference_width, Theme().card_style)
+    (400, 1080, 'panel')
     """
     background: Colour = (18, 22, 26)
     text: Colour = (255, 255, 255)
@@ -77,6 +77,33 @@ class Theme:
     safe_right: int = 960
     reference_width: int = 1080
     reference_height: int = 1920
+    paper: Colour = (243, 240, 233)
+    ink: Colour = (31, 31, 33)
+    accent_deep: Colour = (150, 122, 52)
+    patina: Colour = (104, 114, 98)
+    rule: Colour = (120, 120, 118)
+    rule_weight: int = 1
+    subtitle_text: Colour = (255, 255, 255)
+    subtitle_stroke: Colour = (20, 20, 20)
+    card_style: str = "panel"
+    corner_radius: int = 28
+    panel_opacity: float = 0.84
+    pulse: bool = True
+    caps_tracking: float = 0.12
+    source_testimony: Colour = (36, 59, 85)
+    source_record: Colour = (140, 74, 47)
+    source_photo: Colour = (70, 68, 62)
+    source_today: Colour = (84, 102, 86)
+
+    def __post_init__(self) -> None:
+        if self.card_style not in ("panel", "label"):
+            raise VidkitError(f"card_style must be 'panel' or 'label', got '{self.card_style}'", fix="use 'panel' or 'label'")
+        if self.corner_radius < 0:
+            raise VidkitError(f"corner_radius must be at least 0, got {self.corner_radius}", fix="use corner_radius >= 0")
+        if not 0.0 <= self.panel_opacity <= 1.0:
+            raise VidkitError(f"panel_opacity must be between 0.0 and 1.0, got {self.panel_opacity}", fix="use a value between 0.0 and 1.0")
+        if self.rule_weight < 1:
+            raise VidkitError(f"rule_weight must be at least 1, got {self.rule_weight}", fix="use rule_weight >= 1")
 
 
 @dataclass(frozen=True)

@@ -1,7 +1,7 @@
 # EPIC-013 — Tracking
 
 - **Epic:** [README](README.md)
-- **Status:** 🔵 Planned
+- **Status:** 🟡 In progress
 - **Target completion:** None — không có deadline ([Clarify §5.1](../../../Docs/Project-Management/Initiation-phase/Clarify/Clarify.md), C4)
 - **Renders:** GitHub Markdown, VS Code Mermaid preview, or mermaid.live.
 
@@ -20,7 +20,7 @@ gantt
     Lap epic                       :done, s1, 2026-11-15, 1d
 
     section Work
-    EPIC-013A Theme properties     :a, after s1, 2d
+    EPIC-013A Theme properties     :done, a, after s1, 1d
     EPIC-013B Font roles           :b, after a, 1d
     EPIC-013C Label card painter   :crit, c, after b, 3d
     EPIC-013D Source tag dateline  :d, after b, 3d
@@ -37,7 +37,7 @@ gantt
 
 | Id | Task | Branch / PR | Risk | Status | Target / Merged |
 | :--- | :--- | :--- | :-: | :--- | :--- |
-| [EPIC-013A](incomplete/EPIC-013A_theme-properties.md) | Thuộc tính diện mạo mới trong `Theme` và `pack.json` | `main` | 🟡 | 🔵 Planned | None |
+| [EPIC-013A](completed/EPIC-013A_theme-properties.md) | Thuộc tính diện mạo mới trong `Theme` và `pack.json` | `main` | 🟡 | 🟢 Done | None |
 | [EPIC-013B](incomplete/EPIC-013B_font-roles.md) | Vai trò chữ và họ chữ thứ hai | `main` | 🟡 | 🔵 Planned | None |
 | [EPIC-013C](incomplete/EPIC-013C_label-card-painter.md) | Lớp vẽ thẻ nhãn phẳng cho FX-07, FX-09, FX-10 | `main` | 🔴 | 🔵 Planned | None |
 | [EPIC-013D](incomplete/EPIC-013D_source-tag-dateline.md) | Thẻ nguồn và dòng định vị (hai hiệu ứng mới) | `main` | 🟡 | 🔵 Planned | None |

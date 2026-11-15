@@ -62,7 +62,7 @@ class SubtitleLayer(Overlay):
         k, w, h = size[0] / ctx.theme.reference_width, *size
         pitch = font.size * 1.3
         centre_y = h * self._bottom - pitch * len(lines) / 2
-        style = TextStyle(ctx.theme.text, round(255 * amount), ctx.theme.stroke, max(1, round(2 * k)), TextShadow((0, 0, 0), round(200 * amount), 5 * k, round(6 * k), round(2 * k), round(3 * k)))
+        style = TextStyle(ctx.theme.subtitle_text, round(255 * amount), ctx.theme.subtitle_stroke, max(1, round(2 * k)), TextShadow((0, 0, 0), round(200 * amount), 5 * k, round(6 * k), round(2 * k), round(3 * k)))
         return ctx.text.render_lines(size, lines, font, (w / 2, centre_y), style, 1.3)
 
     def draw(self, canvas: Canvas, t: float, ctx: Ctx) -> None:

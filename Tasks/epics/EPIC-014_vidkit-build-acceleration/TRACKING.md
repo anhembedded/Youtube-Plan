@@ -1,0 +1,62 @@
+# EPIC-014 — Tracking
+
+- **Epic:** [README](README.md)
+- **Status:** 🔵 Planned
+- **Target completion:** None — không có deadline ([Clarify §5.1](../../../Docs/Project-Management/Initiation-phase/Clarify/Clarify.md), C4)
+- **Renders:** GitHub Markdown, VS Code Mermaid preview, or mermaid.live.
+
+---
+
+## 1. Schedule (Gantt)
+Độ dài trong biểu đồ chỉ để thể hiện thứ tự phụ thuộc giữa các task, chưa phải ước lượng giờ (`TODO → Plan phase`).
+
+```mermaid
+gantt
+    title EPIC-014 - Tang toc dung video trong vidkit kem duong lui CPU
+    dateFormat  YYYY-MM-DD
+    axisFormat  %d/%m
+    todayMarker stroke-width:2px,stroke:#d33,opacity:0.6
+
+    section Phases
+    Danh gia phan cung va lap epic (D-116)   :done,    s1, 2026-11-15, 1d
+
+    section Tang 1 Thuat toan va bo dem
+    EPIC-014A Text font and sampler caching  :         a, after s1, 2d
+    EPIC-014B Single-pass QA meter and sheet :         b, after s1, 2d
+    EPIC-014C Shared memory and workers      :         c, after a, 2d
+
+    section Tang 2 va 3 Tang toc va duong lui
+    EPIC-014D Hardware encoder with fallback :         d, after s1, 2d
+    EPIC-014E Accelerated sampler adapters   :crit,    e, after c, 3d
+    EPIC-014F Benchmark and verification     :         f, after d e, 1d
+    Exit check (GPU + CPU fallback)          :milestone, m1, after f, 0d
+```
+
+---
+
+## 2. Task matrix
+
+| Id | Task | Branch / PR | Risk | Status | Target / Merged |
+| :--- | :--- | :--- | :-: | :--- | :--- |
+| [EPIC-014A](incomplete/EPIC-014A_text-font-and-sampler-caching.md) | Đệm phông chữ, lớp chữ tĩnh, hộp bao `GaussianBlur` và mở rộng bộ đệm sampler | `main` | 🟢 | 🔵 Planned | None |
+| [EPIC-014B](incomplete/EPIC-014B_single-pass-qa-meter-and-sheet-grabber.md) | Gộp lệnh `ffmpeg` trong `FfmpegMeter`, trích xuất tờ ghép một lần và đệm `mean_db` | `main` | 🟢 | 🔵 Planned | None |
+| [EPIC-014C](incomplete/EPIC-014C_shared-memory-and-worker-sizing.md) | Chia sẻ ảnh nguồn qua `shared_memory` và tự chọn số `workers` hợp lý | `main` | 🟡 | 🔵 Planned | None |
+| [EPIC-014D](incomplete/EPIC-014D_hardware-encoder-with-cpu-fallback.md) | Mã hóa phần cứng (`nvenc`, `amf`, `qsv`, `vaapi`) tự động lùi về `libx264` (CPU) | `main` | 🟡 | 🔵 Planned | None |
+| [EPIC-014E](incomplete/EPIC-014E_accelerated-sampler-and-canvas-adapters.md) | Bộ thích ứng lấy mẫu và ghép lớp tăng tốc (`numpy`/`cv2`/GPU) kèm đường lùi `Pillow` | `main` | 🔴 | 🔵 Planned | None |
+| [EPIC-014F](incomplete/EPIC-014F_cross-platform-benchmark-and-verification.md) | Đo tốc độ dựng thực tế ở cả chế độ GPU và thuần CPU, cập nhật tài liệu, rà soát độc lập | `main` | 🟡 | 🔵 Planned | None |
+
+---
+
+## 3. Log
+
+| Date | Item | Event and outcome |
+| :--- | :--- | :--- |
+| 2026-11-15 | Scaffold | Khảo sát cấu hình PC của owner (Ryzen 5 5600G + RTX 3060 12 GB + NVMe SSD, SRC-418), ghi nhận quyết định [D-116](../../../Docs/Decisions/D-116_vidkit-hardware-and-library-acceleration-with-cpu-fallback.md) và lập epic với 6 task con (`EPIC-014A` đến `EPIC-014F`). |
+
+---
+
+## 4. Blockers and dependencies
+
+| Blocker or dependency | Tasks affected | Resolution / owner | Status |
+| :--- | :--- | :--- | :--- |
+| Không có mục chặn (mọi task đều thiết kế kèm đường lùi về bộ cài đặt hiện có) | None | — | ✅ Resolved |

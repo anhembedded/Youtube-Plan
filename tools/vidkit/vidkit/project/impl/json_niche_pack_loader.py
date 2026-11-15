@@ -93,6 +93,10 @@ class JsonNichePackLoader(NichePackLoader):
                 raise VidkitError(f"`{where}.{key}` has the wrong kind of value: {value!r}", file=str(file), fix=f"write `{key}` as {hints[key]}".replace("typing.", ""))
         try:
             return cls(**{k: _plain(v) for k, v in data.items()})
+        except VidkitError as e:
+            if not e.file:
+                raise VidkitError(f"`{where}` is not usable: {e}", file=str(file), fix=e.fix or f"check the values of `{where}`") from e
+            raise
         except (TypeError, ValueError) as e:
             raise VidkitError(f"`{where}` is not usable: {e}", file=str(file), fix=f"check the values of `{where}`") from e
 
