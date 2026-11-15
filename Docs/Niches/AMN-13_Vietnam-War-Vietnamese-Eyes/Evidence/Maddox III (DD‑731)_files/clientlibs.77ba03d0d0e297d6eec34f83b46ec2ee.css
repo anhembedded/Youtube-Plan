@@ -1,0 +1,38 @@
+
+.placeTagsContainer {
+	display: block;
+    margin: 0 0 15px 0;
+    color: #272B2F;
+}
+
+.placeTagsContainer .title {
+    font-family: 'roboto slab';
+    font-size: 15px;
+    font-weight: 700;
+    margin: 0 0 10px 0;
+}
+
+.placeTagsContainer .type {
+    font-size: 13px;
+    line-height: 19px;	
+    font-family: 'open sans';
+}
+
+
+.placeTagsContainer .links a {
+    color: #A94E2E;
+    font-weight: normal;
+    float:none;
+}
+
+.placeTagsContainer ul {
+    list-style-type: none;
+    padding-left: 0px;
+    margin: 0;
+}
+
+.placeTagsContainer ul li {
+    padding-left: 5px;
+    color: blue;
+}
+

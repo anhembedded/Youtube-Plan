@@ -1,0 +1,15 @@
+jQuery(document).ready(function() {
+    removeNameAttrs();
+});
+
+function removeNameAttrs() {
+    jQuery('a[name]').each(function(index) {
+        let $this = $(this);
+        let name = $this.attr('name');
+        if (!$this.attr('id')) {
+            $this.attr('id', name);
+        }
+        
+        $this.removeAttr('name');
+    } );
+}

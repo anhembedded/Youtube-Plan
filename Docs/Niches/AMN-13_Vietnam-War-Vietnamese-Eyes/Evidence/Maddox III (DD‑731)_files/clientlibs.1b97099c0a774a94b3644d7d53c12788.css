@@ -1,0 +1,24 @@
+.tagsContainer {
+	display: block;
+    margin: 0 0 15px 0;
+    color: #272B2F;
+}
+
+.tagsContainer .title {
+    font-family: 'roboto slab';
+    font-size: 15px;
+    font-weight: 700;
+    margin: 0 0 10px 0;
+}
+
+.tagsContainer .links {
+    font-size: 13px;
+    line-height: 19px;	
+    font-family: 'open sans';
+}
+
+.tagsContainer .links a {
+    color: #A94E2E;
+    font-weight: normal;
+    float:none;
+}

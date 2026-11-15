@@ -1,0 +1,20 @@
+.socialShare {
+    padding-top: 20px;
+}
+
+.socialShare h3 {
+    font-size: 17px;
+    color: #333;
+    padding-bottom: 6px;
+	border-bottom: 1px dotted #b1b1b1;	
+    margin-bottom: 10px;
+	font-weight: normal !important;
+}
+
+#socialShareButtons {
+}
+
+.button {
+    float: left;
+    padding-right: 5px;
+}

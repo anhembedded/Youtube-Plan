@@ -1,0 +1,28 @@
+.relatedContent {
+    font-family: 'open sans';
+}
+
+.relatedContent .relatedContentTitle {
+    font-family: 'roboto slab';
+    font-weight: 700;
+    margin: 0 0 10px 0;
+    font-size: 15px;
+}
+
+.relatedContent ul {
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+    font-size: 15px;
+    line-height: 22px;
+}
+
+.relatedContent ul li {
+    line-height: 19px;
+    margin: 0 0 8px 0;  
+}
+
+.relatedContent ul li a {
+    color: #A94E2E;
+    font-weight: normal;
+}

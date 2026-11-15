@@ -1,0 +1,37 @@
+.docTypeContainer {
+	display: block;
+    margin: 0 0 15px 0;
+    color: #272B2F;
+}
+
+.docTypeContainer .title {
+    font-family: 'roboto slab';
+    font-size: 15px;
+    font-weight: 700;
+    margin: 0 0 10px 0;
+}
+
+.docTypeContainer .type {
+    font-size: 13px;
+    line-height: 19px;	
+    font-family: 'open sans';
+}
+
+
+.docTypeContainer .links a {
+    color: #A94E2E;
+    font-weight: normal;
+    float:none;
+}
+
+.docTypeContainer ul {
+    list-style-type: none;
+    padding-left: 0px;
+    margin: 0;
+}
+
+.docTypeContainer ul li {
+    padding-left: 5px;
+    color: blue;
+}
+

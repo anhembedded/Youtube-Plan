@@ -1,0 +1,55 @@
+jQuery(document).ready(function() {
+    checkViewportWidth();
+
+});
+
+jQuery(window).resize(function() {
+    checkViewportWidth();
+ });
+
+function checkViewportWidth() {
+	let mainBody = jQuery('#mainContainer');
+	if (window.matchMedia("(max-width: 767px)").matches) {
+		mainBody.removeClass('container');
+		mainBody.addClass('container-fluid');
+		mainBody.addClass('no-phone-padding');
+		jQuery('body').addClass('hide-overflow');
+	} else {
+		// replace 'container' with 'container-fluid'
+		mainBody.removeClass('container-fluid');
+		mainBody.removeClass('fill-width');
+		mainBody.addClass('container');
+		jQuery('body').removeClass('hide-overflow');
+	}
+
+	if (window.matchMedia("(max-width: 1199px)").matches) {
+		moveSearchDiv('socialSearch');
+	} else {
+		moveSearchDiv('headerRightContainer');
+	}
+
+	$("iframe").each(function() {
+        if($(this).width() > $(this).parent().width()) {
+			$(this).data("originalWidth", $(this).width());
+            $(this).data("originalHeight", $(this).height());
+			var ratio = $(this).height() / $(this).width();
+            $(this).css("width", "100%");
+            $(this).css("height", $(this).width()*ratio);
+        } else if($(this).data("originalWidth") != null && $(this).width() != $(this).data("originalWidth")) {
+			$(this).css("width", $(this).data("originalWidth"));
+            $(this).css("height", $(this).data("originalHeight"));
+        }
+    });
+ }
+ 
+ function moveSearchDiv(destination) {
+	let destinationDiv = document.getElementById(destination);
+	if (destinationDiv === null) {
+		return;
+	}
+
+	if (!destinationDiv.contains(document.getElementById('searchWrapper'))) {
+		destinationDiv.appendChild(
+				document.getElementById('searchWrapper'));
+	}
+ }
