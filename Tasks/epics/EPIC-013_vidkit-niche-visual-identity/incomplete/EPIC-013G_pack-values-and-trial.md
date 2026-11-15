@@ -29,7 +29,7 @@ Giá trị đã đề xuất ở [PRO-003 mục 4](../../../proposal/PRO-003.md)
 - [x] 1. `pack.json` của AMN-8 ghi khối `theme` mới và vai trò chữ; `video-check` qua. (O3, PB-48) — đã ghi 2026-11-15; `video-check` của video Đông Sơn (VP-001, VP-002) qua; kiểm tra module của gói qua
 - [ ] 2. Video cuộn Nam tuần dựng thử, ảnh khung đối chiếu hình mẫu PRO-003. (O3, PB-48) — một phần: năm khung thử 1920 × 1080 dựng từ gói thật ([theme-trial](../../../../Docs/Niches/AMN-8_Museum-Object-Stories/Videos/southern-tour-scrolls-2026/theme-trial/G1_info-card.jpg)); cả video chờ giọng và bản Việt duyệt
 - [ ] 3. Script tạm `museum_plates.py` (ba đồ họa chuỗi ảnh) được thay bằng đồ họa của bộ công cụ nơi đã có (E, F), hoặc ghi rõ cái còn lại. (O3, PB-48)
-- [ ] 4. Owner duyệt. (O3, PB-48)
+- [x] 4. Owner duyệt. — *"duyệt bộ khung thử, làm tiếp video 09"* (chat, 2026-11-15), duyệt năm khung thử `theme-trial` và giá trị `theme` của `pack.json` (O3, PB-48)
 
 ## 4. Approach
 Việc cuối của epic; làm khi các task trước xong.
@@ -45,4 +45,4 @@ Mỗi tiêu chí ở mục 3 kiểm bằng test ở tầng thấp nhất chứng
 - **Đạt:** thẻ thông tin, thẻ câu hỏi, thẻ kết ra đúng kiểu nhãn bảo tàng phẳng, vạch vàng, chữ có chân (G1 đến G3); thang thời gian kiểu thước ra thước, đoạn đứt, vùng gạch chéo (G4).
 - **Lỗi của bộ công cụ thấy ở khung thử, đã sửa 2026-11-15 (mỗi lỗi có test `test_regression_*` và ảnh vàng mới, `tools/vidkit/tests/regression/test_regression_label_layout.py`):** chữ in hoa giãn chữ lệch dòng; chú thích thang thời gian đè chân trang; bản đồ khung ngang (tiêu đề cắt, đất tràn khung, méo hình, nhãn đè); và qua lượt xem lại của owner: `JourneyFactory` không đưa nguồn bản đồ vào `MapPlate` (cảnh thật không có đất liền), dòng định vị tràn mép phải khung dọc, ghi chú cuối của thang thời gian bị cắt. Bản đồ cần mạng khi dựng (`CachedNaturalEarthSource`, lưu bộ đệm trong thư mục tạm).
 - **Chưa làm:** tiêu chí 3 (thay `museum_plates.py` bằng đồ họa của bộ công cụ): thang thời gian và bản đồ của bộ công cụ nay dùng được; thay `VA-05` và `VA-08` khi dựng thật và owner duyệt kiểu, trong lúc đó giữ ảnh tĩnh. Tiêu chí 4: owner duyệt khung thử.
-- **Việc kế tiếp:** (1) owner xem năm khung thử và duyệt hoặc chỉnh giá trị trong `pack.json`; (2) dựng thử cảnh bản đồ thật bằng `video-frame` khi có dự án (chưa làm: chưa có giọng); (3) dựng thử cảnh có thẻ và thang trong video cuộn Nam tuần khi có giọng.
+- **Việc kế tiếp:** (1) đã xong: owner duyệt khung thử 2026-11-15; (2) dựng thử cảnh bản đồ thật bằng `video-frame` khi có dự án (chưa làm: chưa có giọng); (3) dựng thử cảnh có thẻ và thang trong video cuộn Nam tuần khi có giọng.
