@@ -21,7 +21,11 @@
   "VA-42": "../clips/VA-42_map-targets-torpedo-boats-Vinh.mp4"
  },
  "voice_mean_db": -18.0,
- "sound_levels": {},
+ "sound_levels": {
+  "SFX-04": -22,
+  "SFX-05": -16,
+  "SFX-10": -28
+ },
  "scenes": [
   {
    "name": "SC-4",
@@ -150,7 +154,18 @@
       "end"
      ]
     }
-   ]
+   ],
+   "sfx": [
+    {
+     "id": "SFX-04",
+     "at": {
+      "say": "Nhiều năm sau, nhà sử học"
+     }
+    }
+   ],
+   "subtitle": {
+    "size": 34
+   }
   },
   {
    "name": "SC-5",
@@ -271,18 +286,6 @@
      ]
     },
     {
-     "fx": "FX-09",
-     "lines": [
-      "Họ thực sự đã dựa vào những bằng chứng nào?"
-     ],
-     "span": [
-      {
-       "say": "Khi các nghị sĩ Mỹ"
-      },
-      "end"
-     ]
-    },
-    {
      "fx": "FX-01",
      "picture": "VA-09",
      "span": [
@@ -292,8 +295,32 @@
       "end"
      ]
     }
-   ]
+   ],
+   "sfx": [
+    {
+     "id": "SFX-10",
+     "at": {
+      "say": "Ở cảng Sông Gianh"
+     }
+    },
+    {
+     "id": "SFX-04",
+     "at": {
+      "say": "Khi các nghị sĩ Mỹ"
+     }
+    },
+    {
+     "id": "SFX-05",
+     "at": {
+      "say": "họ thực sự đã dựa"
+     }
+    }
+   ],
+   "subtitle": {
+    "size": 34
+   }
   }
  ],
- "comment": "Bản nháp SC-4 và SC-5 (2026-11-15): các mốc là cụm lời của bản Việt; chỉnh span và `from` sau khi có giọng thu và chạy video-frame; clip VA-40 đến VA-42 theo Storyboard-0.3 mục 4; chưa có tiếng động (SFX chưa tạo)."
+ "comment": "Bản nháp SC-4 và SC-5 (2026-11-15): các mốc là cụm lời của bản Việt; chỉnh span và `from` sau khi có giọng thu và chạy video-frame; clip VA-40 đến VA-42 theo Storyboard-0.3 mục 4; chưa có tiếng động (SFX chưa tạo).",
+ "music_below_db": 28.0
 }
