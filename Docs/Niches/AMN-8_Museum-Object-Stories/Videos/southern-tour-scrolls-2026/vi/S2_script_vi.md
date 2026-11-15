@@ -243,10 +243,10 @@ Xem [Sound-Design.md](../Sound-Design.md): các lớp nền, tiếng chi tiết,
 | VA-02 | Cuộn ba, cảnh núi Thái, 3001 × 1372 px | Met, miền công cộng | Có |
 | VA-03 | Cuộn ba, chi tiết tường thành Tế Nam, 4000 × 3000 px | Met, miền công cộng | Có |
 | VA-04 | Cuộn ba cuộn lại cạnh hộp sơn mài | Met, miền công cộng | Có |
-| VA-05 | Bản đồ tuyến 1689 và đường cong Bắc Kinh tới New York (tự vẽ, không biên giới, `Original graphic`) | Tự làm từ Natural Earth (D-022) | Chưa làm |
-| VA-06 | Sơ đồ ba bước nháp, duyệt, bản chính (tự vẽ) | Tự làm | Chưa làm |
+| VA-05 | Bản đồ tuyến 1689, tám bước hiện dần (`VA-05_map-route-1689_step0` đến `step7`): bờ biển và hai sông, bảy thành phố, tuyến nối nét đứt, không biên giới (tự vẽ, `Original graphic`; kiểu nhãn bảo tàng, PRO-003) | Tự làm bằng `museum_plates.py` từ Natural Earth (miền công cộng, SRC-179, D-022) | Có |
+| VA-06 | Sơ đồ ba bước, ba bước hiện dần (`VA-06_process-plates_step1` đến `step3`), ghép từ `VA-23`, `VA-15`, `VA-07` | Tự làm bằng `museum_plates.py`; hình thành phần từ Met, miền công cộng (SRC-408) | Có |
 | VA-07 | Nét vẽ người và ngựa (ô cắt từ ảnh cuộn ba, VA-03) | Met, miền công cộng | Có |
-| VA-08 | Dải thời gian 1689 đến 1770 (tự vẽ) | Tự làm | Chưa làm |
+| VA-08 | Hai thang thời gian, mỗi thang ba bước: `VA-08a_timeline-silence` (1698 đến 1979, SC-10) và `VA-08b_timeline-two-sets` (1689, 1751, 1764–1770, SC-30) | Tự làm bằng `museum_plates.py` | Có |
 | VA-09 | Cuộn bốn (Càn Long), chi tiết người dưới lọng vàng, 4000 × 3001 px | Met `1984.16a–c`, miền công cộng (SRC-402) | Có |
 | VA-10 | Cuộn sáu, chi tiết thuyền lớn, 4000 × 1710 px | Met `1988.350a–d`, miền công cộng | Có |
 | VA-11 | Vương Huy, một trang *Landscapes after old masters* (1692), 900 × 820 px | Met `2000.665.2a–p`, miền công cộng (SRC-408) | Có (dùng nhỏ) |
