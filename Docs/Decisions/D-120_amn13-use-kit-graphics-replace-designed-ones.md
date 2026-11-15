@@ -17,7 +17,7 @@ Owner chê đồ họa tự thiết kế trông giống máy làm. Trợ lý đ�
 🟢 1. **Thẻ chữ FX-07 thay bằng thẻ nguồn nhỏ FX-19** ở góc ảnh tư liệu (SC-4 và SC-5, năm thẻ): thẻ chỉ ghi loại và tên nguồn, lời nói vẫn do phụ đề.
 2. 🟢 **Bỏ nền trơn `VA-09`:** ảnh của câu trước ở lại trên màn hình; chỗ sau đoạn phim thay bằng ảnh Tổng thống Johnson (`VA-16`) ở SC-4 và đoạn phim McNamara trước bản đồ (`VA-43`) ở SC-6.
 3. 🟢 **Bản đồ `VA-60` đến `VA-62` và `VA-04a` thay bằng tấm bản đồ FX-08 của bộ công cụ** (bốn cấp: Đông Nam Á, Việt Nam, vịnh Bắc Bộ, Hòn Mê tới sông Gianh), đường biên giới nét đứt (`border_policy` dashed, D-108), cửa sổ không với tới Hoàng Sa và Trường Sa (bộ công cụ từ chối cửa sổ như vậy, D-022). Cấp cao đến thấp đi liền nhau theo lời nói thay cho camera zoom: bộ công cụ chưa zoom được tấm bản đồ.
-4. 🟡 **Mục 2 (`VA-05b`):** owner cho phép tải PDF của NSA (nghiên cứu Hanyok) để lấy trang thật nêu hai bản dịch; tải bằng dòng lệnh bị máy chủ từ chối (403), chưa tải được; `VA-05b` giữ nguyên cho tới khi có trang thật.
+4. 🟢 **Mục 2 (`VA-05b`):** thay hai dòng chữ tự gõ bằng trang thật của nghiên cứu Hanyok (NSA), tr. 208 ([SRC-421](../../Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Sources.md)); tải bằng dòng lệnh bị máy chủ từ chối (403), owner tự tải và đặt tệp vào `Evidence/`; trang được cắt, không sửa nội dung.
 
 ## 3. Consequences
 - `scenes.json`: các lớp FX-02 và FX-01 bản đồ thành FX-08; `cameras` c1 đến c4 của SC-1 bỏ; bản đồ `VA-60` đến `VA-62`, `VA-04a` và nền `VA-09` không còn dùng (tệp giữ trong `images/`).

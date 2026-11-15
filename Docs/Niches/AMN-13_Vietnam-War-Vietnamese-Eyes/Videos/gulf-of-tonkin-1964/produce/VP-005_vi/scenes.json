@@ -6,7 +6,7 @@
   "VA-02": "VA-02_USN-711524_from-Maddox-1964-08-02.jpg",
   "VA-04b": "VA-04b_map-hon-ne-hon-me.jpg",
   "VA-04c": "VA-04c_map-song-gianh-vinh.jpg",
-  "VA-05b": "VA-05b_two-translations.jpg",
+  "VA-05b": "VA-05b_hanyok-p208-comrades-or-boats.jpg",
   "VA-05c": "VA-05c_radio-timeline.jpg",
   "VA-10": "VA-10_torpedo-boat-under-fire-USN711523.jpg",
   "VA-11": "VA-11_torpedo-boat-USN711525.jpg",
@@ -1686,14 +1686,14 @@
        "say": "Ngày 2 tháng 8, liên lạc"
       }
      ],
-     "source": "Hình vẽ minh họa bằng vidkit",
+     "source": "Robert Hanyok, Spartans in Darkness (NSA), tr. 208; tài liệu đã giải mật",
      "backdrop": [
       18,
       22,
       26
      ],
-     "dz": 0.008,
-     "max_zoom": 1.1
+     "dz": 0.004,
+     "max_zoom": 1.04
     },
     {
      "fx": "FX-01",
@@ -1747,14 +1747,14 @@
        "say": "Trong những giờ đó"
       }
      ],
-     "source": "Hình vẽ minh họa bằng vidkit",
+     "source": "Robert Hanyok, Spartans in Darkness (NSA), tr. 208; tài liệu đã giải mật",
      "backdrop": [
       18,
       22,
       26
      ],
-     "dz": 0.008,
-     "max_zoom": 1.1
+     "dz": 0.004,
+     "max_zoom": 1.04
     },
     {
      "fx": "FX-17",
