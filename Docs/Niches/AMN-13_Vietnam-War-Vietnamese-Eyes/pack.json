@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "name": "AMN-13",
-  "comment": "Draft niche pack of AMN-13 for vidkit, copied from AMN-8 and adapted for a long landscape video (D-096). The look (subtitle size, end card, still-picture limit) is the owner's to approve: lint.still_seconds 6.0 is a test value for a 10-minute video, not a measured one (AMN-8 uses 3.0 for Shorts, CH-15). Map rule D-022 and D-084: coastline and land only, no national borders, no sea names, no Hoang Sa or Truong Sa; the English cut draws no borders. Theme and subtitle sizes written for the 1920 x 1080 reference frame (2026-11-15, owner: subtitles too big); test values. Map rule changed 2026-11-15 (D-106): national borders are drawn, and maps zoom in from high above.",
+  "comment": "Niche pack of AMN-13 (Where They Stood: Vietnam War) for vidkit, tailored for 16:9 landscape documentary (D-088, D-096, D-098, D-108, D-110). Approved by owner 2026-11-15 (Proposal A: Weathered Military Brass / Đồng Chiến Trận). Map rule D-108: land national boundaries drawn, 3-tier high-altitude zoom-in, sensitive sea names excluded.",
   "font_family": "BeVietnamPro",
   "lint": {
-    "still_seconds": 6.0,
-    "luma_floor": 26.0,
+    "still_seconds": 7.5,
+    "luma_floor": 18.0,
     "source_line": true,
     "text_overlap": true
   },
   "subtitles": {
-    "size": 40,
-    "bottom": 0.9,
+    "size": 34,
+    "bottom": 0.89,
     "edge": 0.12,
     "highlight": true,
-    "max_chars": 66,
+    "max_chars": 68,
     "punctuation_min": 24,
     "min_seconds": 0.8,
     "merge_max": 100
@@ -30,18 +30,38 @@
   },
   "voice": {
     "noise_db": -35.0,
-    "min_pause": 0.18,
+    "min_pause": 0.2,
     "plan": {
-      "sentence_gap": 0.45,
-      "scene_gap": 0.85,
-      "before_last": 1.1,
-      "lead": 0.15,
-      "end": 0.4
+      "sentence_gap": 0.55,
+      "scene_gap": 1.15,
+      "before_last": 1.4,
+      "lead": 0.2,
+      "end": 0.5
     }
+  },
+  "pacing": {
+    "short": [
+      0.35,
+      0.9
+    ],
+    "medium": [
+      0.9,
+      1.8
+    ],
+    "long": [
+      1.8,
+      4.0
+    ],
+    "silence": [
+      3.0,
+      9.0
+    ],
+    "longest_speech": 28.0,
+    "run_break": 0.9
   },
   "join": {
     "fx": "FX-11",
-    "seconds": 0.5
+    "seconds": 0.6
   },
   "assets": {
     "max_image_bytes": 52428800
@@ -51,8 +71,8 @@
     "true_peak_db": -1.5
   },
   "bed_below_db": [
-    26.0,
-    30.0
+    24.0,
+    28.0
   ],
   "focus_height": 0.5,
   "sheet_step": 1.0,
@@ -69,7 +89,27 @@
     ]
   },
   "theme": {
-    "title_y": 300,
+    "background": [
+      15,
+      18,
+      22
+    ],
+    "text": [
+      242,
+      239,
+      230
+    ],
+    "stroke": [
+      12,
+      14,
+      18
+    ],
+    "accent": [
+      214,
+      168,
+      78
+    ],
+    "title_y": 260,
     "source_y": 56,
     "safe_left": 150,
     "safe_right": 1770,
