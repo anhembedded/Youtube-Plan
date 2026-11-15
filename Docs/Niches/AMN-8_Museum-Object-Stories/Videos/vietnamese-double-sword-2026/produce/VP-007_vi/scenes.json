@@ -586,40 +586,25 @@
           "camera": "main"
         },
         {
-          "fx": "FX-10",
-          "lines": [
-            {
-              "text": "SONG KIẾM CHUNG MỘT VỎ",
-              "style": "title"
-            },
-            {
-              "text": "Thép, ngà, gỗ, xà cừ, đồng, bạc · Dài 87,6 cm",
-              "style": "body"
-            },
-            {
-              "text": "Việt Nam · Thế kỷ 18–19 · The Metropolitan Museum of Art · 36.25.1452a–c",
-              "style": "body"
-            },
-            "---",
-            {
-              "text": "Nghiên cứu & biên tập: Objects of Asia · Giọng đọc: AI",
-              "style": "body"
-            },
-            {
-              "text": "Thà để ngỏ một câu hỏi còn hơn đưa ra câu trả lời mà bằng chứng không bảo vệ được.",
-              "style": "body"
-            },
-            {
-              "text": "Follow Objects of Asia",
-              "style": "accent"
-            }
+          "fx": "FX-21",
+          "eyebrow": "HỒ SƠ HIỆN VẬT BẢO TÀNG",
+          "title": "SONG KIẾM CHUNG MỘT VỎ",
+          "subtitle": "Double Sword with Scabbard (Việt Nam)",
+          "fields": [
+            ["Niên đại", "Thế kỷ 18–19 (Thời Nguyễn)"],
+            ["Chất liệu", "Thép, ngà voi, gỗ, xà cừ, đồng, bạc"],
+            ["Kích thước", "Dài 87,6 cm · Lưỡi dài 64,8 cm"],
+            ["Số hiệu", "Metropolitan Museum of Art · 36.25.1452a–c"]
           ],
+          "museum": "Ảnh hiện vật: The Metropolitan Museum of Art (Public Domain)",
+          "credit": "Nghiên cứu & biên tập: Objects of Asia · Giọng đọc: AI",
+          "promise": "Thà để ngỏ một câu hỏi còn hơn đưa ra câu trả lời mà bằng chứng không bảo vệ được.",
+          "follow": "Follow Objects of Asia",
           "span": [
             118.0,
             125.0
           ],
-          "y": 0.5,
-          "size": 34
+          "bottom": 0.93
         }
       ],
       "sfx": [
