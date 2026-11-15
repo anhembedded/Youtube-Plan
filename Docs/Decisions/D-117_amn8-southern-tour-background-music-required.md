@@ -1,9 +1,9 @@
-# D-117 — AMN-8: video cuộn Nam tuần bắt buộc có nhạc nền và nhạc kết thúc
+# D-117 — AMN-8: mọi video từ nay có nhạc nền và nhạc kết thúc (bắt đầu từ video cuộn Nam tuần)
 
-**Scope:** AMN-8, một video: [southern-tour-scrolls-2026](../Niches/AMN-8_Museum-Object-Stories/Videos/southern-tour-scrolls-2026/Pilot-Brief.md); đóng [Q-029](../README.md#5-open-question-register)
+**Scope:** AMN-8, mọi video làm từ ngày này (áp dụng đầu tiên cho [southern-tour-scrolls-2026](../Niches/AMN-8_Museum-Object-Stories/Videos/southern-tour-scrolls-2026/Pilot-Brief.md), cả bản dài lẫn bản Short); đóng [Q-029](../README.md#5-open-question-register)
 **Date:** 2026-11-15
 **Status:** Accepted
-**Decided by:** The owner: *"phần nhạc nền là phải có nhé … có cái nhạc kết thúc nữa hình như có tiêu chí nhạc kết thúc ở đâu đó đó"* (chat, 2026-11-15), sau khi trợ lý đưa thiết kế âm thanh 0.2 với nhạc nền để ngỏ (Q-029)
+**Decided by:** The owner: *"phần nhạc nền là phải có nhé … có cái nhạc kết thúc nữa hình như có tiêu chí nhạc kết thúc ở đâu đó đó"* (chat, 2026-11-15), sau khi trợ lý đưa thiết kế âm thanh 0.2 với nhạc nền để ngỏ (Q-029); và, khi trợ lý hiểu đó chỉ là cho video này: *"Ko, từ nay ngách này sẽ có nhạc nền tất cả"* (chat, 2026-11-15)
 
 | Label | Meaning |
 | :--- | :--- |
@@ -24,13 +24,14 @@
 
 ## 3. Decision
 🟢 **Chọn B.**
-1. Video cuộn Nam tuần có nhạc nền suốt phim và nhạc kết thúc. Quy tắc "không nhạc nền trong loạt thử" không áp dụng cho video này; các video khác giữ nguyên.
+1. **Mọi video AMN-8 từ nay có nhạc nền suốt phim và nhạc kết thúc**, bản dài và bản Short. Quy tắc "không nhạc nền trong loạt thử" hết hiệu lực; video 01 đến 09 đã làm trước đó không sửa lại.
 2. 🔵 Bài dùng: `BGM-01` (nền trầm, bí ẩn), `BGM-02` đến `BGM-05` (piano và cello) cho phần còn lại; không dùng `BGM-06`/`BGM-07` (sáo gỗ, dễ nghe như nhạc phương Đông giả). Phân bố theo cảnh ở [Sound-Design mục 5](../Niches/AMN-8_Museum-Object-Stories/Videos/southern-tour-scrolls-2026/Sound-Design.md).
 3. Nhạc kết thúc theo tiêu chí có sẵn: nhạc nền hạ dần từ lúc câu hỏi cuối để nhường câu mời follow và thẻ bảo tàng hai lớp; `SFX-07` ở thẻ kết (bắt buộc, `CH-11`); không kết bằng cao trào.
 4. Nhạc nền không bao giờ tranh giọng đọc: −26 đến −32 dB dưới giọng, không trống (BGM README mục 2). Các chỗ im lặng có chủ ý (nguồn im, câu hỏi, chữ "im lặng") vẫn giữ; nhạc tắt ở đó.
-5. Khi so kết quả video này với video không nhạc, ghi "có nhạc nền" vào `Results.md` của video (một biến đổi khác).
+5. Khi so kết quả một video có nhạc với các video không nhạc đã đăng trước đó, ghi "có nhạc nền" vào `Results.md` của video (một biến đổi khác; nhạc là mặc định của kênh từ nay, nên không còn phép so có/không nhạc trong cùng loạt).
 
 ## 4. Consequences
 - Đóng Q-029 ([Docs/README.md](../README.md)); cập nhật `PB-28` trong Pilot-Brief và Sound-Design mục 5 (nhạc bắt buộc, bảng cảnh, nhạc kết thúc).
+- Cập nhật `CH-8` và `CH-11` ([Channel/README](../Niches/AMN-8_Museum-Object-Stories/Channel/README.md), [Editorial-and-Trust](../Niches/AMN-8_Museum-Object-Stories/Channel/Editorial-and-Trust.md)): bỏ "không nhạc nền"; mọi brief video của AMN-8 từ nay có một dòng âm thanh gồm nhạc nền và nhạc kết thúc.
 - Owner nghe thử và đổi bài hoặc yêu cầu tạo nhạc mới (phương án C) nếu chưa đủ.
 - Ảnh hưởng (mã): C3, D-104, D-107, D-114, PB-28, PB-46, AX-12.

@@ -2,7 +2,7 @@
 
 | Trường | Giá trị |
 | :--- | :--- |
-| Phiên bản | 1.2 (2026-11-15): `CH-6` ghi hai ngoại lệ nguồn gốc (D-106) · 1.1 (2026-11-15): thêm `CH-16` người kể và dữ kiện ([D-102](../../../Decisions/D-102_amn8-narrator-guide-no-added-facts.md)) · 1.0 (2026-11-07) |
+| Phiên bản | 1.3 (2026-11-15): nhạc nền ở mọi video (D-117), thêm `CH-17` văn phong văn học (D-118) · 1.2 (2026-11-15): `CH-6` ghi hai ngoại lệ nguồn gốc (D-106) · 1.1 (2026-11-15): thêm `CH-16` người kể và dữ kiện ([D-102](../../../Decisions/D-102_amn8-narrator-guide-no-added-facts.md)) · 1.0 (2026-11-07) |
 | Trạng thái | **Chính thức (Official)** — kim chỉ nam biên tập và sản xuất cho mọi video của AMN-8 |
 | Chỉ mục kênh | [`Channel/README.md`](README.md) (`CH-6` đến `CH-10`, `AX-1` đến `AX-12`) |
 | Nguồn khảo sát (`Research/`) | [Research/Discover.md](../Research/Discover.md), [Research/S1_object-shortlist.md](../Research/S1_object-shortlist.md), [Research/Tone-Discover.md](../Research/Tone-Discover.md), [Research/Trust-Signals.md](../Research/Trust-Signals.md) |
@@ -73,7 +73,7 @@
 | :--- | :--- | :--- |
 | **Văn phong (Tone)** | *Từ 2026-11-15, lớp người kể ở `CH-16` ([D-102](../../../Decisions/D-102_amn8-narrator-guide-no-added-facts.md)) đứng trên dòng này khi hai bên lệch nhau.* **Kể chuyện trò chuyện ấm áp (*Warm Conversational*), viết cho tai:** *"Nghiên cứu nghiêm túc, lời kể nhẹ nhàng"*. Xưng hô *"you"*; **nhịp câu đa dạng** (câu ngắn để nhấn, câu vừa để kể, câu dài hơn khi một ý cần giải thích; mỗi câu nghe hiểu ngay lần đầu, rõ ai làm gì; câu chuyển ý được phép); owner đọc to cả hai bản trước khi duyệt; mở bằng khoảng trống tò mò (đổi kiểu câu mở giữa các video để tránh lặp khuôn `PB-21`), chỉ đùa nhẹ về bản thân hiện vật, không đùa về văn hóa/tôn giáo | [Research/Tone-Discover](../Research/Tone-Discover.md) (`SRC-230`); [D-034](../../../Decisions/D-034_channel-tone-warm-conversational.md), [D-055](../../../Decisions/D-055_amn8-voice-first-narration-and-owner-read-aloud.md) |
 | **Giọng đọc AI** | **Nichalia Schwartz**, model **Eleven v4** (gói ElevenLabs Starter); từ riêng ghi phiên âm **IPA** giữa hai dấu `/…/`; danh sách thẻ giọng cho phép: `short pause, thoughtfully, somber, quietly, pause, softly, slowly` | [D-006](../../../Decisions/D-006_use-elevenlabs-starter-for-pilot.md), [D-025](../../../Decisions/D-025_amn8-pilot-voice-nichalia-schwartz.md) (`SRC-153`) |
-| **Âm lượng, Tiếng động & Nhạc** | Giọng đọc chuẩn hóa khoảng **−14 LUFS** (hai lượt `loudnorm`); tiếng động dùng chung từ thư viện [`Channel/SFX/README.md`](SFX/README.md) (`CH-11`: `SFX-01`..`SFX-05`, đặt ở mức `-15 dB` đến `-27 dB` dưới giọng đọc); **không dùng nhạc nền** trong loạt thử để giữ nguyên biến đo lường | [Video-Workflow §1](../Workflow/Video-Workflow.md); [D-039](../../../Decisions/D-039_sound-effects-synthesised.md) |
+| **Âm lượng, Tiếng động & Nhạc** | Giọng đọc chuẩn hóa khoảng **−14 LUFS** (hai lượt `loudnorm`); tiếng động dùng chung từ thư viện [`Channel/SFX/README.md`](SFX/README.md) (`CH-11`: `SFX-01`..`SFX-05`, đặt ở mức `-15 dB` đến `-27 dB` dưới giọng đọc); **có nhạc nền và nhạc kết thúc ở mọi video** từ [D-117](../../../Decisions/D-117_amn8-southern-tour-background-music-required.md) (thư viện [`Docs/Resources/Audio/BGM/`](../../../Resources/Audio/BGM/README.md): −26 đến −32 dB dưới giọng, không trống, hạ dần ở câu kết và thẻ bảo tàng) | [Video-Workflow §1](../Workflow/Video-Workflow.md); [D-039](../../../Decisions/D-039_sound-effects-synthesised.md) |
 | **Khung hình & Hệ màu** | Video dọc **1080×1920**, H.264, hệ màu **BT.709**, dung lượng dưới **50 MiB** lưu trong repo (cho Shorts); video dài dùng khung ngang **1920×1080**, 30fps | [D-028](../../../Decisions/D-028_store-videos-and-assistant-final-edit.md), [D-096](../../../Decisions/D-096_amn13-long-video-landscape.md), [D-114](../../../Decisions/D-114_amn8-video-durations-shorts-2min-long-8-to-15min.md) |
 | **Thời lượng chuẩn (Durations)** | **Shorts (9:16):** trung bình **2 phút** (110–130 giây), lời thoại 220–260 từ, đĩnh đạc, có nhịp thở và đủ không gian cho tư liệu 3 tầng ([D-113](../../../Decisions/D-113_amn8-contextual-broll-and-copyright-guardrails.md)).<br>**Video dài (16:9):** **8 đến 15 phút**, đạt chuẩn kích hoạt quảng cáo giữa video (Mid-roll ads) khi kênh bật kiếm tiền, cấu trúc tài liệu nhiều hồi | [D-114](../../../Decisions/D-114_amn8-video-durations-shorts-2min-long-8-to-15min.md) |
 | **Font chữ & Bố cục** | Font **Be Vietnam Pro** (Bold 90 px cho tiêu đề, 48 px cho phụ đề); tâm điểm chi tiết khung cận đặt ở **`y = 860`**, đáy phụ đề ở **`y = 1460`**; kiểm tự động trên mọi khung hình đảm bảo 0 pixel chữ tràn ngoài vùng an toàn ngang `[120, 960]` và không đè lên vùng mặt nhân vật/tượng thờ. Khi vẽ đồ họa so sánh kích thước hiện vật với người (`1,7 m`), phải vẽ đúng tỷ lệ hình học và ghi rõ cả hai chiều `Rộng × Cao` (`W × H`); bản đồ vẽ từ Natural Earth / OpenStreetMap gọi đúng là **bản đồ địa lý miền công cộng** (không gọi là bản đồ vệ tinh) | [D-018](../../../Decisions/D-018_pilot01-script-font-and-q009.md), [D-022](../../../Decisions/D-022_map-from-natural-earth.md), [D-029](../../../Decisions/D-029_subtitles-lower-focal-point-higher.md), [CS-007](../../../Case-Studies/CS-007_visual-rule-checked-only-by-eye.md) |
@@ -181,3 +181,18 @@
 | **Bỏ từ `CH-8`** | Giọng trò chuyện "ấm áp" và đùa nhẹ làm mất sự kiềm chế |
 | **Người soạn thêm (owner gạch được)** | Ngôi *you* chỉ để dẫn mắt người xem tới thứ đang hiện trên màn hình, không nói người xem cảm thấy gì; chỗ nguồn im thì người kể nói là nguồn im |
 | **Kiểm** | Mỗi câu tả chi tiết (thấy, nghe, cảm) trỏ được về một `SRC-n`; nghe đọc to thấy bình tĩnh, không giảng, không đọc tin (`PB-38` của brief) |
+
+## 11. `CH-17` — Văn phong văn học: một ý tưởng triết học trung tâm
+- **Nguồn quyết định:** [D-118](../../../Decisions/D-118_amn8-literary-voice-central-idea.md) (owner, 2026-11-15). Bổ sung cho `CH-16`: văn chương là cách nói, không phải nguồn dữ kiện; mọi quy tắc "không thêm dữ kiện" của `CH-16` giữ nguyên.
+- **Mục tiêu:** khán giả không chỉ nhận thông tin mà cảm thấy mình đang chạm vào một lớp nghĩa ẩn dưới hiện vật.
+
+| Hạng mục | Quy tắc chính thức |
+| :--- | :--- |
+| **Ý tưởng triết học trung tâm** | Mỗi kịch bản ghi một câu nói ý tưởng ấy (ở đầu kịch bản), và mọi hình ảnh văn chương phục vụ nó; hình ảnh nào không phục vụ thì bỏ |
+| **Ưu tiên** | Hình ảnh cụ thể hơn tính từ; ẩn dụ hơn cảm thán; suy tư hơn giảng giải; nhạc tính hơn hoa mỹ |
+| **Nguồn của ẩn dụ** | Từ chính hiện vật hoặc chủ đề của chuyện (chất liệu, cách làm, nơi cất, người làm), không từ thiên nhiên chung chung |
+| **Mỗi đoạn** | Ít nhất một hình ảnh hoặc một liên tưởng giúp người xem nhìn hiện vật theo cách mới |
+| **Không dùng** | "thật kỳ diệu", "thật đáng kinh ngạc", "vẻ đẹp vượt thời gian", "dòng chảy lịch sử", "bức tranh sống động" |
+| **Gợi nhớ** | John Berger, Simon Schama, Robert Hughes, Orhan Pamuk khi viết phi hư cấu, Nguyễn Huy Thiệp ở những đoạn nghị luận lịch sử |
+| **Với `CH-16`** | Ẩn dụ và suy tư là lời của người kể, không phải dữ kiện: không gán cho nguồn điều nguồn không nói; câu diễn giải nhận ra được là lời người kể (ghi sổ ở mục "chưa nguồn" của kịch bản) |
+| **Kiểm** | Kịch bản có câu ý tưởng trung tâm; mỗi đoạn trỏ được một hình ảnh từ hiện vật; quét năm cụm cấm; đọc to không thấy hoa mỹ rỗng (`PB-49` của video cuộn Nam tuần là ví dụ đầu) |

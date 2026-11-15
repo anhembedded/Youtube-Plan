@@ -3,7 +3,7 @@
 | Trường | Giá trị |
 | :--- | :--- |
 | Phiên bản | 1.4 (2026-11-15): thêm `BGM-08` đến `BGM-11` cho AMN-13 (owner tạo theo prompt ở Storyboard-0.3 mục 5.2, D-100) · 1.3 (2026-11-11): Lưu và lập chỉ mục thêm 2 bản Ancient Kingdom Soundtrack `BGM-06`, `BGM-07` (tứ tấu dây & sáo gỗ) · 1.2: `BGM-02..05` · 1.1: `BGM-01` |
-| Trạng thái | **Thử nghiệm (Trial / Experimental)** — Đánh giá trên Video 06 trước khi mở rộng kênh (`D-065`) |
+| Trạng thái | **Thử nghiệm (Trial / Experimental)** — Đánh giá trên Video 06 trước khi mở rộng kênh (`D-065`); AMN-8 dùng nhạc nền ở mọi video từ [D-117](../../../Decisions/D-117_amn8-southern-tour-background-music-required.md) |
 | Thư mục lưu file | `Docs/Resources/Audio/BGM/` |
 | Tích hợp dựng | `.agents/skills/produce-video/scripts/render_lib.py` (`R.music(path, db=-28)`) |
 | Chuẩn kỹ thuật | 48 kHz stereo MP3 · Âm lượng mix: `-26 dB` đến `-30 dB` (dưới giọng đọc `-14 LUFS`) |
