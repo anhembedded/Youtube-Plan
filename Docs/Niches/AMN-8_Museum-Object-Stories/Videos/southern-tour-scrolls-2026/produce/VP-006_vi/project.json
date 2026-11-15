@@ -11,7 +11,7 @@
   },
   "inputs": {
     "script": "../../S3_short_script_vi.md",
-    "voice": "../../vi/clips/short/voice_vi.mp3",
+    "voice": "../../vi/clips/short/voice_vi_retimed.wav",
     "subtitles": "../../vi/clips/short/subtitles_vi.srt",
     "images": "../../images",
     "sounds": "repo:Docs/Resources/Audio/SFX"
