@@ -1,6 +1,8 @@
 """The factories that make the layers of a scene from its file: one class per effect."""
 from __future__ import annotations
 
+import dataclasses
+
 from vidkit.core import DictRegistry, Registry, VidkitError
 from vidkit.fx import (CARD_STYLES, CardLine, DetailGrid, FootageLayer, GridCell, Timeline, ImageLayer, InfoCard, Loupe, MapJourney, MicroPush, PanTiltReveal, QuestionCard, ScaleBracket, SplitCompare, Spotlight, TwoLayerCard)
 from vidkit.scene import Layer
@@ -54,14 +56,17 @@ def box_of(spec: dict, scope: SceneScope, key: str = "box") -> tuple[float, floa
 
 
 class PushFactory(LayerFactory):
-    """FX-01: `{"fx": "FX-01", "picture": "VA-01", "dz": 0.03}`: the picture fitted into the frame with a slow push.
+    """FX-01: `{"fx": "FX-01", "picture": "VA-01", "dz": 0.03, "max_zoom": 1.1, "backdrop": [18, 22, 26]}`: the picture fitted into the frame with a slow push that stops at `max_zoom`; `backdrop` is the colour around it (the picture's own corner colour when left out).
 
     >>> PushFactory().make.__name__
     'make'
     """
 
     def make(self, spec: dict, scope: SceneScope) -> Layer:
-        return ImageLayer(scope.pictures[need(spec, "picture", scope)], span_of(spec, scope), scope.source, MicroPush(float(spec.get("dz", 0.03))))
+        picture = scope.pictures[need(spec, "picture", scope)]
+        if "backdrop" in spec:
+            picture = dataclasses.replace(picture, backdrop=tuple(int(v) for v in spec["backdrop"]))
+        return ImageLayer(picture, span_of(spec, scope), scope.source, MicroPush(float(spec.get("dz", 0.03)), max_zoom=float(spec["max_zoom"]) if "max_zoom" in spec else None))
 
 
 class PanFactory(LayerFactory):

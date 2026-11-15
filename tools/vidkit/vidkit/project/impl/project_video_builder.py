@@ -113,8 +113,19 @@ class ProjectVideoBuilder(VideoBuilder):
         cameras = {name: self._camera(name, c, scope) for name, c in spec.get("cameras", {}).items()}
         scope = SceneScope(span.name, scope.source, seconds, size, pictures, cameras, self._sampler, self._blender, self._cameras, resolver, clips or {}, self._footage, fps)
         self._check_maps(spec, span.name, lang)
-        layers = [self._layers.get(e["fx"])().make(e, scope) for e in spec.get("layers", [])] + self._frame_layers(spec, scope, span, cues)
+        layers = self._entry_layers(spec, scope) + self._frame_layers(spec, scope, span, cues)
         return LayeredScene(span.name, Composition(*size, fps, max(frames, 1) / fps), tuple(layers))
+
+    def _entry_layers(self, spec: dict, scope: SceneScope) -> list[Layer]:
+        """The layers of the entries of a scene. An entry with its own `source` (the credit of that picture) shows it as the source line over its own span, instead of the scene's `source`."""
+        out: list[Layer] = []
+        for e in spec.get("layers", []):
+            own = e.get("source")
+            layer = self._layers.get(e["fx"])().make(e, dataclasses.replace(scope, source=own) if own else scope)
+            out.append(layer)
+            if own:
+                out.append(SourceLineLayer(own, layer.span))
+        return out
 
     def _check_maps(self, spec: dict, scene: str, lang: str | None = None) -> None:
         """A layer entry may describe the map it shows (`"map": {"layers": [...], "names": [...]}`); the niche's map policy refuses forbidden layers and names (VK-17)."""

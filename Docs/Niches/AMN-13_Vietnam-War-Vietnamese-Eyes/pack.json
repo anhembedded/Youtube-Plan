@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "AMN-13",
-  "comment": "Draft niche pack of AMN-13 for vidkit, copied from AMN-8 and adapted for a long landscape video (D-096). The look (subtitle size, end card, still-picture limit) is the owner's to approve: lint.still_seconds 6.0 is a test value for a 10-minute video, not a measured one (AMN-8 uses 3.0 for Shorts, CH-15). Map rule D-022 and D-084: coastline and land only, no national borders, no sea names, no Hoang Sa or Truong Sa; the English cut draws no borders.",
+  "comment": "Draft niche pack of AMN-13 for vidkit, copied from AMN-8 and adapted for a long landscape video (D-096). The look (subtitle size, end card, still-picture limit) is the owner's to approve: lint.still_seconds 6.0 is a test value for a 10-minute video, not a measured one (AMN-8 uses 3.0 for Shorts, CH-15). Map rule D-022 and D-084: coastline and land only, no national borders, no sea names, no Hoang Sa or Truong Sa; the English cut draws no borders. Theme and subtitle sizes written for the 1920 x 1080 reference frame (2026-11-15, owner: subtitles too big); test values.",
   "font_family": "BeVietnamPro",
   "lint": {
     "still_seconds": 6.0,
@@ -10,10 +10,14 @@
     "text_overlap": true
   },
   "subtitles": {
-    "size": 48,
-    "bottom": 0.84,
+    "size": 40,
+    "bottom": 0.9,
     "edge": 0.12,
-    "highlight": true
+    "highlight": true,
+    "max_chars": 66,
+    "punctuation_min": 24,
+    "min_seconds": 0.8,
+    "merge_max": 100
   },
   "script": {
     "heading": "^## 2[.]",
@@ -67,5 +71,13 @@
     "declare_for": [
       "FX-08"
     ]
+  },
+  "theme": {
+    "title_y": 300,
+    "source_y": 56,
+    "safe_left": 150,
+    "safe_right": 1770,
+    "reference_width": 1920,
+    "reference_height": 1080
   }
 }

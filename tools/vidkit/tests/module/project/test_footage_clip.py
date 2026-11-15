@@ -111,3 +111,19 @@ class TestFootageInTheBuild(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestPictureCredits(unittest.TestCase):
+    def test_an_entry_with_its_own_source_shows_that_credit_over_its_own_span(self):
+        """VK-16 (owner, 2026-11-15: one credit line for a whole scene named pictures that were not on screen): an entry with `source` becomes an image layer with that source and a source line
+        with the same text over the span of the entry; the scene's `source` is not used for it; `backdrop` sets the colour around a picture."""
+        with tempfile.TemporaryDirectory() as tmp:
+            data = scenes_file()
+            data["scenes"][0]["source"] = ""
+            data["scenes"][0]["layers"] = [{"fx": "FX-01", "picture": "VA-01", "span": [0.0, 2.0], "source": "Hải quân Mỹ", "backdrop": [1, 2, 3]}]
+            video = builder(FakeFootageSource()).build(make_project(Path(tmp), data))
+            first = [p.layer for p in video.scene.placed_layers() if p.scene_name == "SC-1"]
+            image = next(x for x in first if x.kind == "image")
+            lines = [x for x in first if x.kind == "source_line"]
+            self.assertEqual((image.source, [(x.text, x.span) for x in lines]), ("Hải quân Mỹ", [("Hải quân Mỹ", (0.0, 2.0))]))
+            self.assertEqual(image._picture.backdrop, (1, 2, 3))

@@ -99,6 +99,15 @@ class TestFootageReview(unittest.TestCase):
         self.assertEqual([fl.index(1.0 + 0.1 * k) for k in range(12)], list(range(12)))
 
 
+class TestPushCeiling(unittest.TestCase):
+    def test_a_push_stops_at_max_zoom(self):
+        """VK-04 (owner, 2026-11-15: a long shot kept zooming until the picture was cut off): with `max_zoom` the scale grows to that value and stays; a pull out stops at it too; without it nothing changes."""
+        from vidkit.fx import MicroPush
+        self.assertEqual([MicroPush(0.1, max_zoom=1.2).scale_at(t) for t in (0.0, 1.0, 2.0, 50.0)], [1.0, 1.1, 1.2, 1.2])
+        self.assertEqual(MicroPush(-0.1, max_zoom=0.8).scale_at(50.0), 0.8)
+        self.assertEqual(MicroPush(0.1).scale_at(50.0), 6.0)
+
+
 class TestFootageLook(unittest.TestCase):
     def test_grain_changes_the_picture_the_same_way_every_time(self):
         """VK-63, VK-01: grain moves the pixels off the flat colour, the same bytes come back for the same frame and seed, another frame or seed differs, and no grain leaves it flat."""
