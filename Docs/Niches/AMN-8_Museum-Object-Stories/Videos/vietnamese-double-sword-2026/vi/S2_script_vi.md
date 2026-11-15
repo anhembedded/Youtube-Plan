@@ -4,7 +4,7 @@
 | :--- | :--- |
 | Kịch bản gốc | [S2_facts-and-script.md](../S2_facts-and-script.md) (bản tiếng Anh v0.3) |
 | Phiên bản | 0.3 (2026-11-15): Mở rộng kịch bản Shorts lên chuẩn trung bình 2 phút (~120–125s, [D-114](../../../../../Decisions/D-114_amn8-video-durations-shorts-2min-long-8-to-15min.md)) theo chỉ đạo của owner · 0.2 (2026-11-15) · 0.1 (2026-11-15) |
-| Trạng thái | Draft — chuẩn hóa thời lượng 2 phút ([D-114](../../../../../Decisions/D-114_amn8-video-durations-shorts-2min-long-8-to-15min.md)); sẵn sàng trình owner đọc to và duyệt ([D-055](../../../../../Decisions/D-055_amn8-voice-first-narration-and-owner-read-aloud.md)) |
+| Trạng thái | Approved by Owner (2026-11-15, chat: "Oki, duyệt") — sẵn sàng chuyển sang Bước 5 (Tài nguyên & Dựng mẫu vidkit) |
 | Bảng F-n | Dùng chung bảng `F-1` đến `F-10` tại [kịch bản gốc §1](../S2_facts-and-script.md#1-facts) |
 | Bản dài 16:9 | [Long-Video-Architecture.md](../Long-Video-Architecture.md) (8–15 phút, 16:9) |
 
@@ -74,3 +74,4 @@ Dùng chung sổ `VA` tại [kịch bản gốc §7](../S2_facts-and-script.md#7
 | Vòng 1 | 0.1 | Independent Bilingual Script Reviewer (`910c7689`) | REVISE | Lăng kính A & B: Sửa M-01, M-02, M-03, m-01, m-02. |
 | Vòng 2 | 0.2 | Tác giả | PASS | Bản 0.2 nâng cấp. |
 | Vòng 3 | 0.3 | Mở rộng 2 phút ([D-114](../../../../../Decisions/D-114_amn8-video-durations-shorts-2min-long-8-to-15min.md)) | PASS | Kịch bản 11 cảnh, 312 từ tiếng Việt, thời lượng ~125 giây chuẩn 2 phút theo yêu cầu owner. Sẵn sàng trình owner đọc to. |
+| Vòng 4 | 0.3 | The Owner (`Nathan Tran`) | APPROVED | Duyệt kịch bản chính thức (chat 2026-11-15: *"Oki, duyệt"*). Chuyển sang Bước 5 tài nguyên & dựng phim vidkit. |
