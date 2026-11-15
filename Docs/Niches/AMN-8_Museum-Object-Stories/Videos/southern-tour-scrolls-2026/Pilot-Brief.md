@@ -2,11 +2,11 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.3 (2026-11-15: owner nới `CH-6` cho ba cuộn, D-106) · 0.2 (2026-11-15: owner trả lời Q-028, D-104; thêm SRC-406, kho ảnh, PB-43) · 0.1 (2026-11-15) |
+| Version | 0.4 (2026-11-15: kịch bản tiếng Việt viết trước theo owner, PB-44) · 0.3 (2026-11-15: owner nới `CH-6` cho ba cuộn, D-106) · 0.2 (2026-11-15: owner trả lời Q-028, D-104; thêm SRC-406, kho ảnh, PB-43) · 0.1 (2026-11-15) |
 | Status | Draft — owner chọn hướng này (*"Cuộn Nam tuần."*) và trả lời Q-028 (*"chỉ video này, 16:9, cứ làm đi"*, [D-104](../../../../Decisions/D-104_amn8-one-long-video-southern-tour-16x9.md)); chưa viết kịch bản vì còn PB-30 (nguồn độc lập) và PB-24 (kiểm ảnh); lai lịch đã nới ở D-106 |
 | Task | Chưa lập task con; lập khi mở khâu kịch bản |
 | Subject | Ba cuộn tranh ngang của Met: `1979.5a–d` (Khang Hy, cuộn 3), `1984.16a–c` (Càn Long, cuộn 4), `1988.350a–d` (Càn Long, cuộn 6), tổng cộng 53 ảnh phụ miền công cộng ([SRC-402](Sources.md)) |
-| Next step | Owner đọc [Outline.md](Outline.md) (dàn cảnh 7 chặng); tìm nguồn độc lập thứ hai (PB-30); kiểm hướng đọc ảnh toàn cuộn và ảnh chi tiết (F-54, F-55); lập dàn cảnh; rồi kịch bản S-2 |
+| Next step | Owner đọc to [bản Việt 0.1](vi/S2_script_vi.md) và nói chỗ nào nghe cứng; sau đó viết bản Anh; tìm nguồn độc lập thứ hai (PB-30); kiểm hướng đọc ảnh toàn cuộn và ảnh chi tiết (F-54, F-55); lập dàn cảnh; rồi kịch bản S-2 |
 
 **Câu chuyện của video này:** hai vị hoàng đế, ông và cháu nội, mỗi người cho vẽ lại một chuyến đi của mình trên cuộn lụa dài tới hai chục mét, và cả hai bộ đều tản ra khỏi cung; ba cuộn nay nằm trong cùng một bảo tàng ở New York. Người xem được dẫn đi dọc theo cuộn, từ tường thành Tế Nam tới núi Thái, bằng chi tiết thấy được trong ảnh bảo tàng.
 
@@ -63,6 +63,7 @@ Trạng thái: Met, Partly, Not yet, Waiting. Quy tắc cố định của cả 
 | PB-41 | **[Nơi giữ các cuộn khác]** Không nêu tên bảo tàng khác hay tình trạng "mất" của cuộn nào cho tới khi có nguồn có ngày (F-35) | R-8, R-14 | Đọc kịch bản | Not yet |
 | PB-42 | **[Lai lịch: quy tắc nguồn gốc của kênh, `CH-6`]** Ba cuộn vào Met năm 1979, 1984 và 1988 và không có lai lịch công bố (F-04); owner nới `CH-6` cho ba cuộn này ([D-106](../../../../Decisions/D-106_amn8-waive-ch6-pre1970-for-southern-tour-scrolls.md)); lời dẫn không nói và không ngụ ý lai lịch sạch, chỉ nói điều có nguồn (kho cung tới cuối thế kỷ 19 hoặc đầu 20, năm Met mua) và nguồn im ở chỗ còn lại; nếu có nguồn nêu chuỗi sở hữu đáng ngờ thì dừng video | R-15, DS-7, CH-6 | Đọc kịch bản: không câu nào nói "hợp pháp", "sạch", "được tặng" hay cách ba cuộn ra khỏi cung | Met (rủi ro còn mở, D-106) |
 | PB-43 | **[Khung ngang 16:9]** Dựng ở khung ngang (ví dụ 1920 × 1080) bằng profile của vidkit, không số cứng của kênh dọc (`vidkit-code-rules` mục 9); kiểm vidkit có dựng được khung ngang và chữ trong vùng an toàn ngang trước khi viết kịch bản dài; không đụng quy tắc dọc của video khác | D-104, C3 | `video-new` rồi `video-build --lint-only` thử với khung ngang | Not yet |
+| PB-44 | **[Thứ tự ngôn ngữ]** Owner muốn đọc văn phong bản tiếng Việt trước (chat, 2026-11-15): bản Việt [vi/S2_script_vi.md](vi/S2_script_vi.md) viết trước, bản Anh viết sau từ bản Việt với cùng SC, F-nn, VA; đảo thứ tự của D-053 chỉ cho video này; owner đọc to cả hai trước khi duyệt | R-17, R-8, AX-5, AX-10, O4 (D-048, D-053, D-055) | Hai bản khớp SC và F-nn (`check_vi.py --en` khi có bản Anh) | Partly: bản Việt 0.1 có, bản Anh chưa |
 
 ## 1b. Trải nghiệm người xem
 | AX | Ở đâu trong video này | PB | Đọc sau khi đăng |

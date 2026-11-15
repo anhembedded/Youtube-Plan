@@ -42,6 +42,8 @@
 | F-33 | Bộ Càn Long cất chung trong một kho của cung "until the late 19th or early 20th century, when they were dispersed"; không nêu ai bán, ai mua, cách nào | Kể; cách Im | SRC-403 | Có; cách Im |
 | F-34 | Met giữ cuộn bốn và sáu của Càn Long (khớp F-02, F-03) và cuộn ba của Khang Hy (F-01) | Hồ sơ | SRC-402, SRC-403 | Có |
 | F-35 | Một danh sách (không ghi ngày) trên trang dự án nêu nơi giữ các cuộn khác: Bảo tàng Cố cung Bắc Kinh, Musée Guimet (Paris), Mactaggart Art Collection (Đại học Alberta), sưu tập tư nhân, và nói cuộn năm bộ Khang Hy "missing"; danh sách có thể đã cũ | Kể (không ngày) | SRC-404 | **Chờ: không dùng cho tới khi có nguồn có ngày** |
+| F-36 | Càn Long (Hongli) là cháu nội của Khang Hy (con trai thứ tư của Ung Chính, người kế vị Khang Hy) | Kể | SRC-407 | Có, một nguồn tham khảo; chỉ qua bản tóm tắt tìm kiếm |
+| F-37 | Mỗi bộ tranh (Khang Hy và Càn Long) có mười hai cuộn | Kể | SRC-404 | Có |
 
 ## 4. Bài NEH 2009 của Meredith Hindley (SRC-406: tác giả khác, cùng gốc với dự án)
 Nêu kèm "a 2009 NEH magazine article says". Cùng gốc với SRC-403 nên chỉ nâng một số dòng từ "một nguồn" lên "hai tác giả", không phải hai nguồn độc lập.
