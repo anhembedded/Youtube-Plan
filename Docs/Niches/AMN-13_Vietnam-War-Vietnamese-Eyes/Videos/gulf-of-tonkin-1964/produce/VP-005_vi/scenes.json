@@ -34,7 +34,11 @@
   "VA-54": "VA-54_gianh-river.jpg",
   "VA-58": "VA-58_ha-long-bay-panorama.jpg",
   "VA-35": "VA-35_DDK-Bot-pointing-at-boat-333.jpg",
-  "VA-20b": "VA-20b_track-chart-2-August-padded.png"
+  "VA-20b": "VA-20b_track-chart-2-August-padded.png",
+  "VA-63": "VA-63_plate-southeast-asia.jpg",
+  "VA-64": "VA-64_plate-vietnam.jpg",
+  "VA-65": "VA-65_plate-gulf-of-tonkin.jpg",
+  "VA-66": "VA-66_plate-hon-me-song-gianh.jpg"
  },
  "clips": {
   "VA-40": "../clips/VA-40_McNamara-press-conference-room.mp4",
@@ -78,90 +82,26 @@
    "source": "",
    "layers": [
     {
-     "fx": "FX-08",
-     "style": "plate",
-     "window": [
-      96.5,
-      110.9,
-      8.0,
-      26.0
-     ],
-     "border_policy": "dashed",
-     "fig": "",
-     "title": "Đông Nam Á",
-     "subtitle": "",
-     "footer": "",
-     "source": "Bản đồ vẽ bằng vidkit từ dữ liệu Natural Earth (đường bờ biển và biên giới)",
-     "places": [
-      {
-       "name": "Hà Nội",
-       "lon": 105.85,
-       "lat": 21.03
-      }
-     ],
+     "fx": "FX-01",
+     "picture": "VA-63",
      "span": [
       0,
       {
        "say": "Sáng ngày 2 tháng 8"
       }
      ],
-     "map": {
-      "layers": [
-       "land",
-       "coastline",
-       "country_borders"
-      ],
-      "names": [
-       "Việt Nam",
-       "Lào",
-       "Campuchia",
-       "Trung Quốc",
-       "Thái Lan",
-       "Myanmar",
-       "Hà Nội",
-       "Vinh",
-       "Huế",
-       "Hòn Mê",
-       "Hòn Nẹ",
-       "Sông Gianh",
-       "Đông Nam Á",
-       "Vịnh Bắc Bộ",
-       "Từ Hòn Mê tới sông Gianh"
-      ]
-     }
+     "source": "Bản đồ vẽ bằng vidkit từ dữ liệu Natural Earth (đường bờ biển và biên giới)",
+     "backdrop": [
+      15,
+      18,
+      22
+     ],
+     "dz": 0.012,
+     "max_zoom": 1.18
     },
     {
-     "fx": "FX-08",
-     "style": "plate",
-     "window": [
-      101.5,
-      110.9,
-      15.0,
-      24.5
-     ],
-     "border_policy": "dashed",
-     "fig": "",
-     "title": "Việt Nam",
-     "subtitle": "",
-     "footer": "",
-     "source": "Bản đồ vẽ bằng vidkit từ dữ liệu Natural Earth (đường bờ biển và biên giới)",
-     "places": [
-      {
-       "name": "Hà Nội",
-       "lon": 105.85,
-       "lat": 21.03
-      },
-      {
-       "name": "Vinh",
-       "lon": 105.6765,
-       "lat": 18.6763
-      },
-      {
-       "name": "Huế",
-       "lon": 107.59,
-       "lat": 16.46
-      }
-     ],
+     "fx": "FX-01",
+     "picture": "VA-64",
      "span": [
       {
        "say": "Sáng ngày 2 tháng 8"
@@ -170,68 +110,18 @@
        "say": "Từ vùng biển Quảng Ninh"
       }
      ],
-     "map": {
-      "layers": [
-       "land",
-       "coastline",
-       "country_borders"
-      ],
-      "names": [
-       "Việt Nam",
-       "Lào",
-       "Campuchia",
-       "Trung Quốc",
-       "Thái Lan",
-       "Myanmar",
-       "Hà Nội",
-       "Vinh",
-       "Huế",
-       "Hòn Mê",
-       "Hòn Nẹ",
-       "Sông Gianh",
-       "Đông Nam Á",
-       "Vịnh Bắc Bộ",
-       "Từ Hòn Mê tới sông Gianh"
-      ]
-     }
+     "source": "Bản đồ vẽ bằng vidkit từ dữ liệu Natural Earth (đường bờ biển và biên giới)",
+     "backdrop": [
+      15,
+      18,
+      22
+     ],
+     "dz": 0.012,
+     "max_zoom": 1.18
     },
     {
-     "fx": "FX-08",
-     "style": "plate",
-     "window": [
-      104.0,
-      110.9,
-      17.2,
-      22.6
-     ],
-     "border_policy": "dashed",
-     "fig": "",
-     "title": "Vịnh Bắc Bộ",
-     "subtitle": "",
-     "footer": "",
-     "source": "Bản đồ vẽ bằng vidkit từ dữ liệu Natural Earth (đường bờ biển và biên giới)",
-     "places": [
-      {
-       "name": "Hà Nội",
-       "lon": 105.85,
-       "lat": 21.03
-      },
-      {
-       "name": "Hòn Nẹ",
-       "lon": 106.0089,
-       "lat": 19.9128
-      },
-      {
-       "name": "Hòn Mê",
-       "lon": 105.927,
-       "lat": 19.3723
-      },
-      {
-       "name": "Vinh",
-       "lon": 105.6765,
-       "lat": 18.6763
-      }
-     ],
+     "fx": "FX-01",
+     "picture": "VA-65",
      "span": [
       {
        "say": "Từ vùng biển Quảng Ninh"
@@ -240,30 +130,14 @@
        "say": "Tàu 333"
       }
      ],
-     "map": {
-      "layers": [
-       "land",
-       "coastline",
-       "country_borders"
-      ],
-      "names": [
-       "Việt Nam",
-       "Lào",
-       "Campuchia",
-       "Trung Quốc",
-       "Thái Lan",
-       "Myanmar",
-       "Hà Nội",
-       "Vinh",
-       "Huế",
-       "Hòn Mê",
-       "Hòn Nẹ",
-       "Sông Gianh",
-       "Đông Nam Á",
-       "Vịnh Bắc Bộ",
-       "Từ Hòn Mê tới sông Gianh"
-      ]
-     }
+     "source": "Bản đồ vẽ bằng vidkit từ dữ liệu Natural Earth (đường bờ biển và biên giới)",
+     "backdrop": [
+      15,
+      18,
+      22
+     ],
+     "dz": 0.012,
+     "max_zoom": 1.18
     },
     {
      "fx": "FX-01",
@@ -366,42 +240,8 @@
      "max_zoom": 1.1
     },
     {
-     "fx": "FX-08",
-     "style": "plate",
-     "window": [
-      104.5,
-      108.9,
-      17.2,
-      20.6
-     ],
-     "border_policy": "dashed",
-     "fig": "",
-     "title": "Từ Hòn Mê tới sông Gianh",
-     "subtitle": "",
-     "footer": "",
-     "source": "Bản đồ vẽ bằng vidkit từ dữ liệu Natural Earth (đường bờ biển và biên giới)",
-     "places": [
-      {
-       "name": "Hòn Nẹ",
-       "lon": 106.0089,
-       "lat": 19.9128
-      },
-      {
-       "name": "Hòn Mê",
-       "lon": 105.927,
-       "lat": 19.3723
-      },
-      {
-       "name": "Vinh",
-       "lon": 105.6765,
-       "lat": 18.6763
-      },
-      {
-       "name": "Sông Gianh",
-       "lon": 106.4194,
-       "lat": 17.7569
-      }
-     ],
+     "fx": "FX-01",
+     "picture": "VA-66",
      "span": [
       {
        "say": "Xa hơn về phía nam"
@@ -410,30 +250,14 @@
        "say": "Trên một trong số đó"
       }
      ],
-     "map": {
-      "layers": [
-       "land",
-       "coastline",
-       "country_borders"
-      ],
-      "names": [
-       "Việt Nam",
-       "Lào",
-       "Campuchia",
-       "Trung Quốc",
-       "Thái Lan",
-       "Myanmar",
-       "Hà Nội",
-       "Vinh",
-       "Huế",
-       "Hòn Mê",
-       "Hòn Nẹ",
-       "Sông Gianh",
-       "Đông Nam Á",
-       "Vịnh Bắc Bộ",
-       "Từ Hòn Mê tới sông Gianh"
-      ]
-     }
+     "source": "Bản đồ vẽ bằng vidkit từ dữ liệu Natural Earth (đường bờ biển và biên giới)",
+     "backdrop": [
+      15,
+      18,
+      22
+     ],
+     "dz": 0.012,
+     "max_zoom": 1.18
     },
     {
      "fx": "FX-01",
@@ -586,72 +410,22 @@
    "source": "",
    "layers": [
     {
-     "fx": "FX-08",
-     "style": "plate",
-     "window": [
-      104.0,
-      110.9,
-      17.2,
-      22.6
-     ],
-     "border_policy": "dashed",
-     "fig": "",
-     "title": "Vịnh Bắc Bộ",
-     "subtitle": "",
-     "footer": "",
-     "source": "Bản đồ vẽ bằng vidkit từ dữ liệu Natural Earth (đường bờ biển và biên giới)",
-     "places": [
-      {
-       "name": "Hà Nội",
-       "lon": 105.85,
-       "lat": 21.03
-      },
-      {
-       "name": "Hòn Nẹ",
-       "lon": 106.0089,
-       "lat": 19.9128
-      },
-      {
-       "name": "Hòn Mê",
-       "lon": 105.927,
-       "lat": 19.3723
-      },
-      {
-       "name": "Vinh",
-       "lon": 105.6765,
-       "lat": 18.6763
-      }
-     ],
+     "fx": "FX-01",
+     "picture": "VA-65",
      "span": [
       0,
       {
        "say": "Theo lời kể của phía Việt Nam"
       }
      ],
-     "map": {
-      "layers": [
-       "land",
-       "coastline",
-       "country_borders"
-      ],
-      "names": [
-       "Việt Nam",
-       "Lào",
-       "Campuchia",
-       "Trung Quốc",
-       "Thái Lan",
-       "Myanmar",
-       "Hà Nội",
-       "Vinh",
-       "Huế",
-       "Hòn Mê",
-       "Hòn Nẹ",
-       "Sông Gianh",
-       "Đông Nam Á",
-       "Vịnh Bắc Bộ",
-       "Từ Hòn Mê tới sông Gianh"
-      ]
-     }
+     "source": "Bản đồ vẽ bằng vidkit từ dữ liệu Natural Earth (đường bờ biển và biên giới)",
+     "backdrop": [
+      15,
+      18,
+      22
+     ],
+     "dz": 0.012,
+     "max_zoom": 1.18
     },
     {
      "fx": "FX-01",
@@ -1727,8 +1501,8 @@
       22,
       26
      ],
-     "dz": 0.004,
-     "max_zoom": 1.04
+     "dz": 0.012,
+     "max_zoom": 1.06
     },
     {
      "fx": "FX-01",
@@ -1788,8 +1562,8 @@
       22,
       26
      ],
-     "dz": 0.004,
-     "max_zoom": 1.04
+     "dz": 0.012,
+     "max_zoom": 1.06
     },
     {
      "fx": "FX-17",
@@ -2002,72 +1776,22 @@
    "source": "",
    "layers": [
     {
-     "fx": "FX-08",
-     "style": "plate",
-     "window": [
-      104.0,
-      110.9,
-      17.2,
-      22.6
-     ],
-     "border_policy": "dashed",
-     "fig": "",
-     "title": "Vịnh Bắc Bộ",
-     "subtitle": "",
-     "footer": "",
-     "source": "Bản đồ vẽ bằng vidkit từ dữ liệu Natural Earth (đường bờ biển và biên giới)",
-     "places": [
-      {
-       "name": "Hà Nội",
-       "lon": 105.85,
-       "lat": 21.03
-      },
-      {
-       "name": "Hòn Nẹ",
-       "lon": 106.0089,
-       "lat": 19.9128
-      },
-      {
-       "name": "Hòn Mê",
-       "lon": 105.927,
-       "lat": 19.3723
-      },
-      {
-       "name": "Vinh",
-       "lon": 105.6765,
-       "lat": 18.6763
-      }
-     ],
+     "fx": "FX-01",
+     "picture": "VA-65",
      "span": [
       0,
       {
        "say": "Theo lời kể của phía Việt Nam, gần giữa trưa"
       }
      ],
-     "map": {
-      "layers": [
-       "land",
-       "coastline",
-       "country_borders"
-      ],
-      "names": [
-       "Việt Nam",
-       "Lào",
-       "Campuchia",
-       "Trung Quốc",
-       "Thái Lan",
-       "Myanmar",
-       "Hà Nội",
-       "Vinh",
-       "Huế",
-       "Hòn Mê",
-       "Hòn Nẹ",
-       "Sông Gianh",
-       "Đông Nam Á",
-       "Vịnh Bắc Bộ",
-       "Từ Hòn Mê tới sông Gianh"
-      ]
-     }
+     "source": "Bản đồ vẽ bằng vidkit từ dữ liệu Natural Earth (đường bờ biển và biên giới)",
+     "backdrop": [
+      15,
+      18,
+      22
+     ],
+     "dz": 0.012,
+     "max_zoom": 1.18
     },
     {
      "fx": "FX-01",
@@ -2366,57 +2090,22 @@
    "source": "",
    "layers": [
     {
-     "fx": "FX-08",
-     "style": "plate",
-     "window": [
-      96.5,
-      110.9,
-      8.0,
-      26.0
-     ],
-     "border_policy": "dashed",
-     "fig": "",
-     "title": "Đông Nam Á",
-     "subtitle": "",
-     "footer": "",
-     "source": "Bản đồ vẽ bằng vidkit từ dữ liệu Natural Earth (đường bờ biển và biên giới)",
-     "places": [
-      {
-       "name": "Hà Nội",
-       "lon": 105.85,
-       "lat": 21.03
-      }
-     ],
+     "fx": "FX-01",
+     "picture": "VA-63",
      "span": [
       0,
       {
        "say": "Một người là Robert McNamara"
       }
      ],
-     "map": {
-      "layers": [
-       "land",
-       "coastline",
-       "country_borders"
-      ],
-      "names": [
-       "Việt Nam",
-       "Lào",
-       "Campuchia",
-       "Trung Quốc",
-       "Thái Lan",
-       "Myanmar",
-       "Hà Nội",
-       "Vinh",
-       "Huế",
-       "Hòn Mê",
-       "Hòn Nẹ",
-       "Sông Gianh",
-       "Đông Nam Á",
-       "Vịnh Bắc Bộ",
-       "Từ Hòn Mê tới sông Gianh"
-      ]
-     }
+     "source": "Bản đồ vẽ bằng vidkit từ dữ liệu Natural Earth (đường bờ biển và biên giới)",
+     "backdrop": [
+      15,
+      18,
+      22
+     ],
+     "dz": 0.012,
+     "max_zoom": 1.18
     },
     {
      "fx": "FX-17",
