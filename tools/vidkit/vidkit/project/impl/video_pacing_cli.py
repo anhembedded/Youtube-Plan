@@ -1,0 +1,71 @@
+"""The `video-pacing` command: the pauses and breaths of a voice against the marks of the script (VK-65)."""
+from __future__ import annotations
+
+import argparse
+import sys
+from pathlib import Path
+
+from vidkit.audio import CuePacingAnalyst, MarkdownPauseMarkReader, MarkdownScriptVoiceReader, PacingReport, SrtReader
+from vidkit.core import VidkitError
+
+from ..models.niche_pack import NichePack
+from ..models.video_project import VideoProject
+from .json_niche_pack_loader import JsonNichePackLoader
+from .json_project_loader import JsonProjectLoader
+from .video_project_cli import _repo_root
+
+__all__ = ["add_pacing_arguments", "pacing_report", "print_pacing", "run_video_pacing"]
+
+
+def add_pacing_arguments(parser: argparse.ArgumentParser) -> None:
+    """Options of `video-pacing`.
+
+    >>> p = argparse.ArgumentParser(); add_pacing_arguments(p); p.parse_args(["some/folder"]).folder.name
+    'folder'
+    """
+    parser.add_argument("folder", type=Path, help="a project folder (holds project.json)")
+    parser.add_argument("--repo", type=Path, default=None, help="the repository root (default: found above the folder)")
+
+
+def pacing_report(project: VideoProject, pack: NichePack) -> PacingReport:
+    """The pacing of the voice of a project: the marks of its script, the cues of its subtitles and the rules of the niche's pack.
+
+    >>> pacing_report.__name__
+    'pacing_report'
+    """
+    template = pack.script
+    texts = MarkdownScriptVoiceReader(template.heading, template.name_pattern, template.column).read(project.script)
+    marks = MarkdownPauseMarkReader(template.heading, template.name_pattern, template.column).read(project.script)
+    return CuePacingAnalyst().analyse(texts, marks, SrtReader().read(project.subtitles), pack.pacing)
+
+
+def print_pacing(report: PacingReport) -> None:
+    """The table of each scene and the findings, one per line.
+
+    >>> print_pacing(PacingReport((), ()))
+    scene     seconds  breaths  per minute  longest stretch
+    PACING: no finding
+    """
+    print("scene     seconds  breaths  per minute  longest stretch")
+    for s in report.stats:
+        print(f"{s.scene:<9} {s.seconds:>7.1f}  {s.breaths:>7}  {s.per_minute:>10.1f}  {s.longest_run:>13.1f} s")
+    for f in report.findings:
+        print(f"FLAG {f.code} {f.scene} {f.second:.1f} s: {f.message}")
+    print(f"PACING: {len(report.findings)} finding(s)" if report.findings else "PACING: no finding")
+
+
+def run_video_pacing(args: argparse.Namespace) -> int:
+    """Print the pacing of the voice of a project; return 0 when there is no finding, 1 when there are findings or a file cannot be read.
+
+    >>> run_video_pacing.__name__
+    'run_video_pacing'
+    """
+    try:
+        repo = args.repo or _repo_root(args.folder)
+        project = JsonProjectLoader(repo).load(args.folder)
+        report = pacing_report(project, JsonNichePackLoader(repo).load(project.niche))
+    except VidkitError as e:
+        print("ERROR: " + str(e), file=sys.stderr)
+        return 1
+    print_pacing(report)
+    return 1 if report.findings else 0

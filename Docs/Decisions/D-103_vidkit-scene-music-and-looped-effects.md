@@ -3,7 +3,7 @@
 **Scope:** `tools/vidkit/` (`core`, `media`, `project`); [SPEC](../../tools/vidkit/docs/SPEC.md) VK-64; video Vịnh Bắc Bộ 1964 của AMN-13
 **Date:** 2026-11-15
 **Status:** Accepted
-**Decided by:** The owner, chat 2026-11-15: *"thêm tính năng đổi nhạc theo cảnh.. Giait quyết cái này luôn 'Các nền dài (biển đêm, cảng sông, radar) chỉ phát một lần (20 giây hoặc 12 giây), chưa nối vòng. Vì vậy sẽ có đoạn nền im.'"* (SRC-406)
+**Decided by:** The owner, chat 2026-11-15: *"thêm tính năng đổi nhạc theo cảnh.. Giait quyết cái này luôn 'Các nền dài (biển đêm, cảng sông, radar) chỉ phát một lần (20 giây hoặc 12 giây), chưa nối vòng. Vì vậy sẽ có đoạn nền im.'"* (SRC-408)
 
 | Label | Meaning |
 | :--- | :--- |

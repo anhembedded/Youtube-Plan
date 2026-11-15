@@ -119,3 +119,5 @@ Cập nhật 2026-11-15 (âm thanh đã có): owner tạo xong 25 tiếng độn
 Cập nhật 2026-11-15 (demo cả video): đã dựng demo 18:28 (1080p, nhịp ước tính, giọng im, nhạc BGM-08, đủ 25 tiếng động) gửi owner xem; scenes.json có đủ sáu cảnh (SC-1, 2, 3, 6 sinh tự động theo nhóm câu). **Việc kế:** owner xem demo và nhận xét; thu giọng thật rồi chỉnh span, chọn take âm thanh, dựng lại.
 
 Cập nhật 2026-11-15 (rà soát mã vidkit): một phiên rà soát độc lập đã rà FX-17 và nhạc theo cảnh; đã sửa các điểm cần sửa và thêm kiểm thử cho đột biến sống sót (nhật ký ở tools/vidkit/docs/modules/fx.md mục 11); demo bản hai dựng xong (nhạc theo cảnh, nền nối vòng) nhưng chưa gửi vì owner nói chưa cần build. **Việc kế:** owner chọn cách giải quyết nhịp phim dài (đề xuất trong chat), thu giọng.
+
+Cập nhật 2026-11-15 (nhịp phim dài): owner nói *"làm 1 và 2 đi"*; đã thêm dấu nhịp trong kịch bản và lệnh `video-pacing` (D-104, VK-65), 22 dấu trong Kit-script_vi.md, kế hoạch biên tập chương, nghỉ, nhạc ở Editing-Plan.md. Chưa chạy trên giọng thật. **Việc kế:** owner duyệt Editing-Plan, thu giọng thử SC-4, chạy video-pacing.

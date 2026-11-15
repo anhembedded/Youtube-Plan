@@ -25,6 +25,18 @@ class TestPackLoader(unittest.TestCase):
             pack = JsonNichePackLoader(Path(tmp)).load("X")
         self.assertEqual((pack.font_family, pack.lint.source_line, pack.lint.still_seconds, pack.theme, pack.review), ("Foo", True, None, Theme(), ReviewProfile()))
 
+    def test_a_pack_may_set_the_pacing_rules_and_the_defaults_hold_without_them(self):
+        """VK-65: `pacing` of a pack sets the seconds of each kind of pause, the longest stretch of speech and the gap that ends a stretch; without it the rules of `PacingRules` apply;
+        a limit of 0 is refused naming the file."""
+        with tempfile.TemporaryDirectory() as tmp:
+            pack_in(Path(tmp), "X", {"schema": 1, "pacing": {"long": [2.0, 4.0], "longest_speech": 20}}, "X_name")
+            pack = JsonNichePackLoader(Path(tmp)).load("X")
+            self.assertEqual((pack.pacing.long, pack.pacing.longest_speech, pack.pacing.short), ((2.0, 4.0), 20.0, (0.3, 0.8)))
+            pack_in(Path(tmp), "X", {"schema": 1, "pacing": {"run_break": 0}}, "X_name")
+            with self.assertRaises(VidkitError) as caught:
+                JsonNichePackLoader(Path(tmp)).load("X")
+            self.assertIn("pack.json", str(caught.exception))
+
     def test_the_amn_8_pack_carries_what_the_code_used_to_hold(self):
         """VK-36 (D-077): the pack of AMN-8 gives back the numbers the commands carried before: still picture 3 s, floor 26, 50 MiB cap, focus 0.5, -14 LUFS, the
         pauses of the old retime tool, the look of the default theme, and the words of the script template; all four lint rules are on."""

@@ -3,7 +3,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
-from vidkit.audio import PausePlan
+from vidkit.audio import PacingRules, PausePlan
 from vidkit.core import Loudness, Theme
 from vidkit.qa import ReviewProfile
 
@@ -127,3 +127,4 @@ class NichePack:
     loudness: Loudness | None = None
     bed_below_db: tuple[float, float] = (26.0, 30.0)
     focus_height: float = 0.5
+    pacing: PacingRules = field(default_factory=PacingRules)
