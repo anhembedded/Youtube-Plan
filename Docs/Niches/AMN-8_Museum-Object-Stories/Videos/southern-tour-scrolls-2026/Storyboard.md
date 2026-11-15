@@ -14,7 +14,7 @@
 | Cách đọc | Mỗi cảnh có khung **bắt đầu** và **kết thúc** của cú máy, lời đọc, tiếng, chữ trên hình và mã dữ kiện |
 | Tổng | 37 cảnh, ước tính khoảng bảy phút rưỡi (lời đọc và các đoạn lia im lặng) |
 | Bố cục | Mở bằng một chi tiết (lọng vàng), kéo lùi thành cả cuộn, đi dọc cuộn bằng một cú lia dài, quay về hồ sơ và chuyện làm tranh, vòng sang người cháu bằng hình vần với cảnh đầu (lọng vàng của cuộn Càn Long), kết bằng câu hỏi |
-| Nguyên tắc hình | Mọi hình là **ảnh bảo tàng thật** (Met, miền công cộng). Ảnh không phải cuộn đang nói tới là **hình minh họa**, luôn có chữ nói rõ nó là gì |
+| Nguyên tắc hình | Mọi hình là **ảnh bảo tàng thật** (Met, miền công cộng) hoặc **đồ họa tự làm theo bản sắc nhãn bảo tàng** (PRO-003: bản đồ, sơ đồ, thang thời gian, đã dựng ở VA-05, VA-06, VA-08). Ảnh không phải cuộn đang nói tới là **hình minh họa**, luôn có chữ nói rõ nó là gì |
 
 ## 1. Bảng cảnh
 | SC | Mốc (ước tính) | Cú máy | Hình | Âm thanh |
@@ -26,12 +26,12 @@
 | SC-5 (S) | 0:38–0:49 | kéo lùi toàn khung | `VA-03` | — |
 | SC-6 (S) | 0:49–0:56 | kéo lùi: chi tiết thành một góc của cuộn | `VA-03` | SND-07 |
 | SC-7 (S) | 0:56–1:07 | lùi hết: toàn cuộn, thước 13,9 m | `VA-01` | SND-08 |
-| SC-8 (S) | 1:07–1:19 | đường cong tự vẽ, rồi cắt sang ảnh cuộn cạnh hộp | `VA-04`, `VA-05` | SND-09 |
+| SC-8 (S) | 1:07–1:19 | đẩy chậm vào cuộn cạnh hộp; thẻ chữ khoảng cách | `VA-04` | SND-09 |
 | SC-9 (S) | 1:19–1:32 | đẩy chậm vào cuộn; thẻ hồ sơ trượt vào | `VA-04` | — |
-| SC-10 (S) | 1:32–1:47 | tối dần, dải 1698 ── 1979 bỏ trống | `VA-01` | SND-10–11 |
-| SC-11 (C) | 1:47–1:59 | bản đồ hai mốc; chân dung Khang Hy | `VA-05` | SND-12 |
+| SC-10 (S) | 1:32–1:47 | thang thời gian hiện dần: 1698, vùng gạch chéo, 1979 | `VA-08a` | SND-10–11 |
+| SC-11 (C) | 1:47–1:59 | bản đồ nền, rồi chân dung Khang Hy | `VA-05` | SND-12 |
 | SC-12 (C) | 1:59–2:05 | lia dọc sông (cuộn Hoàng Hà, minh họa) | `VA-05` | — |
-| SC-13 (C) | 2:05–2:20 | đường vẽ dần; ảnh minh họa Tô Châu và Hoàng Hà | `VA-05` | SND-13–14 |
+| SC-13 (C) | 2:05–2:20 | tuyến vẽ dần từ Bắc Kinh tới Hàng Châu, bảy bước | `VA-05` | SND-13–14 |
 | SC-14 (C) | 2:20–2:31 | lia dọc sông xanh khoáng | `VA-05` | — |
 | SC-15 (C) | 2:31–2:39 | cờ và đoàn người (minh họa: tranh cung đình 1662) | `VA-01`, `VA-05` | — |
 | SC-16 (C) | 2:39–2:53 | nền mờ; chữ A scholar writes | `VA-01` | SND-15 |
@@ -43,13 +43,13 @@
 | SC-22 (C) | 4:30–4:46 | giữ toàn khung, tối nhẹ | `VA-02` | SND-23 |
 | SC-23 (C) | 4:46–4:55 | kéo lùi toàn cuộn, giữ một nhịp lặng | `VA-01` | SND-24 |
 | SC-24 (C) | 4:55–5:10 | mờ cuộn; hiện một trang tranh của Vương Huy (1692) | `VA-01` | — |
-| SC-25 (C) | 5:10–5:19 | tường thành mờ thành bản đồ | `VA-01`, `VA-05` | — |
-| SC-26 (C) | 5:19–5:28 | bản nháp trên giấy (minh họa), nghiên mực | `VA-06` | SND-25–26 |
-| SC-27 (C) | 5:28–5:35 | lụa rồi màu khoáng (minh họa) | `VA-06`, `VA-07` | SND-27 |
+| SC-25 (C) | 5:10–5:19 | tường thành mờ thành bản đồ nền | `VA-01`, `VA-05` | — |
+| SC-26 (C) | 5:19–5:28 | ba tấm hiện dần: nháp, rồi duyệt | `VA-06` | SND-25–26 |
+| SC-27 (C) | 5:28–5:35 | tấm thứ ba hiện: bản chính trên lụa | `VA-06`, `VA-07` | SND-27 |
 | SC-28 (C) | 5:35–5:50 | phóng vào nét vẽ người và ngựa | `VA-07` | SND-27 |
 | SC-29 (C) | 5:50–6:07 | tối dần: bộ tranh bị cất đi | `VA-01` | SND-28 |
-| SC-30 (C) | 6:07–6:15 | hình vần với SC-1: một lọng vàng khác (cuộn Càn Long) | `VA-08` | SND-29 |
-| SC-31 (C) | 6:15–6:26 | cuộn bốn, rồi cuộn sáu | `VA-09`, `VA-10` | — |
+| SC-30 (C) | 6:07–6:15 | thang 1689, 1751 (62 năm), 1764–1770 hiện dần | `VA-08b` | SND-29 |
+| SC-31 (C) | 6:15–6:26 | hình vần với SC-1: người dưới lọng vàng của cuộn Càn Long, rồi cuộn sáu | `VA-09`, `VA-10` | — |
 | SC-32 (I) | 6:26–6:36 | ba cuộn cạnh nhau | `VA-01`, `VA-09`, `VA-10` | SND-30 |
 | SC-33 (I) | 6:36–6:46 | đẩy rất chậm | `VA-02` | SND-31 |
 | SC-34 (I) | 6:46–6:59 | giữ; A scholar writes | `VA-02` | — |
@@ -74,7 +74,7 @@ Tất cả là ảnh bảo tàng thật từ Open Access của Met, miền công
 | VA-07, VA-14 | Hai ô cắt từ chính ảnh cuộn ba: nét vẽ người và ngựa; mặt lụa | SC-27, SC-28 | Cuộn thật |
 
 ## 3. Ghi chú đạo diễn
-- **Vần hình:** SC-1 mở bằng lọng vàng trên tường thành; SC-30 trở lại bằng lọng vàng trong cuộn Càn Long. Không lời nào nói hai lọng là một điều; hình tự nói.
+- **Vần hình:** SC-1 mở bằng lọng vàng trên tường thành; SC-31 trở lại bằng lọng vàng trong cuộn Càn Long. Không lời nào nói hai lọng là một điều; hình tự nói.
 - **Nhịp:** cú lia dài nhất là SC-19 (khoảng 22 giây) dọc cuộn ba; đã có chữ số cây số, âm thanh làng rồi gió núi để giữ người xem, và dừng ở làng và cầu đá. Nếu thử với người xem thấy đơn điệu, cắt đoạn giữa.
 - **Lặng:** SC-10 (hồ sơ im), SC-22 (không tế), SC-23 (câu hỏi), SC-36 (câu hỏi cuối) đều có khoảng lặng ghi ở [Sound-Design.md](Sound-Design.md).
 - **Ảnh minh họa không làm bằng chứng:** hình VA-15 đến VA-23 chỉ gợi hình cho lời đọc; câu nào nói về chuyện thật của cuộn ba vẫn dựa vào ảnh cuộn ba (PB-24).
