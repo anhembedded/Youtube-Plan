@@ -38,7 +38,8 @@
   "VA-60": "VA-60_map-asia.jpg",
   "VA-61": "VA-61_map-vietnam.jpg",
   "VA-62": "VA-62_map-gulf.jpg",
-  "VA-35": "VA-35_DDK-Bot-pointing-at-boat-333.jpg"
+  "VA-35": "VA-35_DDK-Bot-pointing-at-boat-333.jpg",
+  "VA-20b": "VA-20b_track-chart-2-August-padded.png"
  },
  "clips": {
   "VA-40": "../clips/VA-40_McNamara-press-conference-room.mp4",
@@ -460,16 +461,16 @@
      "keys": [
       {
        "t": 0,
-       "x": 0,
-       "y": 0,
+       "x": 2400,
+       "y": 1350,
        "w": 4800
       },
       {
        "t": {
         "say": "Sáng ngày 2 tháng 8"
        },
-       "x": 1097,
-       "y": 464,
+       "x": 1935,
+       "y": 935,
        "w": 1676
       }
      ]
@@ -481,16 +482,16 @@
        "t": {
         "say": "Sáng ngày 2 tháng 8"
        },
-       "x": 0,
-       "y": 0,
+       "x": 2400,
+       "y": 1350,
        "w": 4800
       },
       {
        "t": {
         "say": "Từ vùng biển Quảng Ninh"
        },
-       "x": 1830,
-       "y": 628,
+       "x": 2970,
+       "y": 1269,
        "w": 2280
       }
      ]
@@ -502,16 +503,16 @@
        "t": {
         "say": "Từ vùng biển Quảng Ninh"
        },
-       "x": 0,
-       "y": 0,
+       "x": 2400,
+       "y": 1350,
        "w": 4800
       },
       {
        "t": {
         "say": "Tàu 333"
        },
-       "x": 1400,
-       "y": 641,
+       "x": 2360,
+       "y": 1181,
        "w": 1920
       }
      ]
@@ -523,16 +524,16 @@
        "t": {
         "say": "Xa hơn về phía nam"
        },
-       "x": 1400,
-       "y": 641,
+       "x": 2360,
+       "y": 1181,
        "w": 1920
       },
       {
        "t": {
         "say": "Trên một trong số đó"
        },
-       "x": 1600,
-       "y": 1572,
+       "x": 2560,
+       "y": 2112,
        "w": 1920
       }
      ]
@@ -729,7 +730,7 @@
        "say": "Nhưng ở phía bên kia đại dương"
       },
       {
-       "say": "Theo cách dựng lại của Hanyok"
+       "say": "Trong nghiên cứu cho Cơ quan"
       }
      ],
      "source": "Hải quân Mỹ (NHHC), ảnh chụp từ Maddox, 2/8/1964",
@@ -742,24 +743,345 @@
      "max_zoom": 1.1
     },
     {
-     "fx": "FX-01",
-     "picture": "VA-20",
+     "fx": "FX-02",
+     "camera": "c5",
+     "picture": "VA-20b",
      "span": [
       {
-       "say": "Theo cách dựng lại của Hanyok"
+       "say": "Trong nghiên cứu cho Cơ quan"
       },
       {
        "say": "Phía Mỹ ghi rằng"
       }
      ],
-     "source": "Sơ đồ của Hải quân Mỹ (NHHC)",
+     "source": "Sơ đồ của Hải quân Mỹ (NHHC); đường chuyển động dựng lại, hình minh họa",
      "backdrop": [
       18,
       22,
       26
+     ]
+    },
+    {
+     "fx": "FX-18",
+     "camera": "c5",
+     "picture": "VA-20b",
+     "span": [
+      {
+       "say": "Trong nghiên cứu cho Cơ quan"
+      },
+      {
+       "say": "Phía Mỹ ghi rằng"
+      }
      ],
-     "dz": 0.008,
-     "max_zoom": 1.1
+     "tracks": [
+      {
+       "points": [
+        [
+         1039.0,
+         459.7
+        ],
+        [
+         1158.5,
+         565.0
+        ],
+        [
+         1383.4,
+         957.9
+        ],
+        [
+         1727.9,
+         1561.3
+        ],
+        [
+         2049.5,
+         2130.6
+        ],
+        [
+         2718.5,
+         3289.2
+        ],
+        [
+         2988.9,
+         3596.6
+        ],
+        [
+         3387.4,
+         3753.2
+        ],
+        [
+         3544.0,
+         3895.5
+        ],
+        [
+         3572.4,
+         3972.3
+        ],
+        [
+         3415.9,
+         4037.8
+        ],
+        [
+         3102.7,
+         3795.9
+        ],
+        [
+         2960.4,
+         3767.4
+        ],
+        [
+         2897.8,
+         3938.2
+        ],
+        [
+         2889.3,
+         4322.5
+        ]
+       ],
+       "start": {
+        "say": "Trong nghiên cứu cho Cơ quan"
+       },
+       "until": {
+        "say": "Phía Mỹ ghi rằng"
+       },
+       "colour": [
+        30,
+        90,
+        170
+       ],
+       "snap": 0.012
+      },
+      {
+       "points": [
+        [
+         128.1,
+         1703.6
+        ],
+        [
+         313.1,
+         1860.2
+        ],
+        [
+         540.8,
+         2002.5
+        ],
+        [
+         640.5,
+         2087.9
+        ],
+        [
+         825.5,
+         2401.1
+        ],
+        [
+         1138.6,
+         2856.5
+        ],
+        [
+         1594.1,
+         3326.2
+        ],
+        [
+         1992.6,
+         3525.4
+        ],
+        [
+         2448.0,
+         3653.5
+        ],
+        [
+         2846.6,
+         3710.5
+        ]
+       ],
+       "start": {
+        "say": "Các tàu Việt Nam vẫn tiếp tục áp sát"
+       },
+       "until": {
+        "say": "các đòn đánh của họ"
+       },
+       "colour": [
+        200,
+        40,
+        30
+       ],
+       "snap": 0.012
+      },
+      {
+       "points": [
+        [
+         128.1,
+         1703.6
+        ],
+        [
+         313.1,
+         1860.2
+        ],
+        [
+         540.8,
+         2002.5
+        ],
+        [
+         640.5,
+         2087.9
+        ],
+        [
+         1138.6,
+         2401.1
+        ],
+        [
+         1480.2,
+         2671.5
+        ],
+        [
+         1821.8,
+         2885.0
+        ],
+        [
+         2163.4,
+         3055.8
+        ]
+       ],
+       "start": {
+        "say": "Các tàu Việt Nam vẫn tiếp tục áp sát"
+       },
+       "until": {
+        "say": "các đòn đánh của họ"
+       },
+       "colour": [
+        200,
+        40,
+        30
+       ],
+       "snap": 0.012
+      },
+      {
+       "points": [
+        [
+         128.1,
+         1703.6
+        ],
+        [
+         313.1,
+         1860.2
+        ],
+        [
+         540.8,
+         2002.5
+        ],
+        [
+         640.5,
+         2087.9
+        ],
+        [
+         1138.6,
+         2401.1
+        ],
+        [
+         1480.2,
+         2671.5
+        ],
+        [
+         1821.8,
+         2885.0
+        ],
+        [
+         2163.4,
+         3055.8
+        ]
+       ],
+       "start": {
+        "say": "Theo cách dựng lại của Hanyok",
+        "plus": 1.0
+       },
+       "until": {
+        "say": "các đòn đánh của họ",
+        "plus": 1.0
+       },
+       "colour": [
+        200,
+        40,
+        30
+       ],
+       "snap": 0.012,
+       "head": 6
+      },
+      {
+       "points": [
+        [
+         668.9,
+         2087.9
+        ],
+        [
+         1280.9,
+         2267.3
+        ]
+       ],
+       "start": {
+        "say": "để phóng ngư lôi"
+       },
+       "until": {
+        "say": "để phóng ngư lôi",
+        "plus": 2.2
+       },
+       "kind": "shot",
+       "colour": [
+        214,
+        150,
+        20
+       ]
+      },
+      {
+       "points": [
+        [
+         2206.1,
+         3078.5
+        ],
+        [
+         2704.2,
+         3460.0
+        ]
+       ],
+       "start": {
+        "say": "các đòn đánh của họ"
+       },
+       "until": {
+        "say": "các đòn đánh của họ",
+        "plus": 2.2
+       },
+       "kind": "shot",
+       "colour": [
+        214,
+        150,
+        20
+       ]
+      },
+      {
+       "points": [
+        [
+         2177.6,
+         3107.0
+        ],
+        [
+         2675.8,
+         3482.7
+        ]
+       ],
+       "start": {
+        "say": "các đòn đánh của họ",
+        "plus": 0.3
+       },
+       "until": {
+        "say": "các đòn đánh của họ",
+        "plus": 2.5
+       },
+       "kind": "shot",
+       "colour": [
+        214,
+        150,
+        20
+       ]
+      }
+     ]
     },
     {
      "fx": "FX-01",
@@ -1004,7 +1326,38 @@
      "until": "end",
      "fade": 1.5
     }
-   ]
+   ],
+   "cameras": {
+    "c5": {
+     "picture": "VA-20b",
+     "keys": [
+      {
+       "t": {
+        "say": "Trong nghiên cứu cho Cơ quan"
+       },
+       "x": 1920,
+       "y": 1594,
+       "w": 5669
+      },
+      {
+       "t": {
+        "say": "Theo cách dựng lại của Hanyok"
+       },
+       "x": 1920,
+       "y": 2014,
+       "w": 5669
+      },
+      {
+       "t": {
+        "say": "Phía Mỹ ghi rằng"
+       },
+       "x": 1920,
+       "y": 2771,
+       "w": 5669
+      }
+     ]
+    }
+   }
   },
   {
    "name": "SC-3",

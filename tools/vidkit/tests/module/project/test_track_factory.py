@@ -70,3 +70,12 @@ class TestTrackFactory(unittest.TestCase):
         with self.assertRaises(VidkitError):
             TrackFactory().make({k: v for k, v in ENTRY.items() if k != "picture"} | {"tracks": [{**TRACK, "snap": 0.01}]}, scope())
         self.assertIn("FX-18", standard_layer_registry().names())
+
+
+class TestPanBackdrop(unittest.TestCase):
+    def test_an_fx02_entry_may_set_the_colour_around_the_picture(self):
+        """VK-66: `backdrop` of an FX-02 entry replaces the picture's own corner colour as what lies outside it (a white chart on a dark frame); without it the picture keeps its own."""
+        from vidkit.project.impl.layer_factories import PanFactory
+        entry = {"fx": "FX-02", "camera": "main", "picture": "VA-20"}
+        self.assertEqual(PanFactory().make({**entry, "backdrop": [18, 22, 26]}, scope())._picture.backdrop, (18, 22, 26))
+        self.assertEqual(PanFactory().make(entry, scope())._picture.backdrop, (255, 255, 255))

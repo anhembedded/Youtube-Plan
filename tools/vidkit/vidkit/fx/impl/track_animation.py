@@ -54,28 +54,37 @@ class TrackAnimation(Overlay):
             return 1.0
         return max(0.0, 1.0 - (t - track.until) / track.linger) if track.linger else 0.0
 
-    def _paint(self, draw: ImageDraw.ImageDraw, track: Track, t: float, to_frame, k: float, accent: Colour, amount: float) -> None:
-        share, seen = self._share(track, t), self._visible(track, t) * amount
+    def _piece(self, track: Track, to_frame, t: float, accent: Colour, amount: float) -> tuple[list, tuple] | None:
+        """The frame-pixel polyline a track shows at `t` and its colour with alpha, or None when nothing of it shows."""
+        seen = self._visible(track, t) * amount
         if t < track.start or seen <= 0:
-            return
-        rgba = (track.colour or accent) + (round(255 * seen),)
-        pts = [tuple(c * SUPER for c in to_frame.apply_point(*p)) for p in track.points]
-        piece = cut(pts, 0.0 if track.kind == "trail" else max(0.0, share - track.tail), share)
-        if len(piece) < 2:
-            return
-        draw.line(piece, fill=rgba, width=max(1, round(track.width * k)), joint="curve")
-        if track.head:
-            r, (x, y) = track.head * k, piece[-1]
-            draw.ellipse((x - r, y - r, x + r, y + r), fill=rgba)
+            return None
+        share = self._share(track, t)
+        piece = cut([to_frame.apply_point(*p) for p in track.points], 0.0 if track.kind == "trail" else max(0.0, share - track.tail), share)
+        return (piece, (track.colour or accent) + (round(255 * seen),)) if len(piece) >= 2 else None
 
     def draw(self, canvas: Canvas, t: float, ctx: Ctx) -> None:
         a = self.amount(t)
         if a <= 0:
             return
         w, h = canvas.size
-        to_frame = self._camera.transform_at(t)
-        layer = Image.new("RGBA", (w * SUPER, h * SUPER), (0, 0, 0, 0))
+        to_frame, k = self._camera.transform_at(t), w / ctx.theme.reference_width
+        shown = [(tr, *got) for tr in self._tracks if (got := self._piece(tr, to_frame, t, ctx.theme.accent, a))]
+        if not shown:
+            return
+        pad = max(max(tr.width, tr.head * 2) for tr, _, _ in shown) * k + 2
+        xs, ys = [p[0] for _, piece, _ in shown for p in piece], [p[1] for _, piece, _ in shown for p in piece]
+        x0, y0, x1, y1 = max(0, int(min(xs) - pad)), max(0, int(min(ys) - pad)), min(w, int(max(xs) + pad) + 1), min(h, int(max(ys) + pad) + 1)
+        if x1 <= x0 or y1 <= y0:
+            return
+        layer = Image.new("RGBA", ((x1 - x0) * SUPER, (y1 - y0) * SUPER), (0, 0, 0, 0))
         draw = ImageDraw.Draw(layer)
-        for track in self._tracks:
-            self._paint(draw, track, t, to_frame,w / ctx.theme.reference_width * SUPER, ctx.theme.accent, a)
-        canvas.composite(layer.resize((w, h), Image.LANCZOS))
+        for tr, piece, rgba in shown:
+            pts = [((x - x0) * SUPER, (y - y0) * SUPER) for x, y in piece]
+            draw.line(pts, fill=rgba, width=max(1, round(tr.width * k * SUPER)), joint="curve")
+            if tr.head:
+                r, (x, y) = tr.head * k * SUPER, pts[-1]
+                draw.ellipse((x - r, y - r, x + r, y + r), fill=rgba)
+        full = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+        full.paste(layer.reduce(SUPER), (x0, y0))
+        canvas.composite(full)

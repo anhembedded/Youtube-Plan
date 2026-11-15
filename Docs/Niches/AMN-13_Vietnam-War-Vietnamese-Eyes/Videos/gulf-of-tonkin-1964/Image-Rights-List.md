@@ -107,3 +107,4 @@ Mỗi mục owner nói một trong: **duyệt** (kèm dòng điều kiện đọ
 | VA-05d | `clips/VA-05d_radar-sweep.mp4` | Màn hình radar quét một vòng mười giây, vệt sáng mờ dần, tạp âm sóng biển, vài mục tiêu hiện rồi mờ; thay `VA-05a` trong video; không chữ | Tự vẽ bằng Pillow và ffmpeg (60 giây, 1280x720, 30 khung mỗi giây), hình minh họa, không phải tư liệu |
 | VA-05b | `images/VA-05b_two-translations.jpg` | Chỉ còn hai dòng chữ trên nền tối (bản dịch của NSA và của một trạm khác), bỏ khung và thẻ thiết kế | Tự dựng, chữ viết lại theo F-12, F-29 |
 | VA-05c | `images/VA-05c_radio-timeline.jpg` | Không dùng trong video này (hình thiết kế, owner thấy giống AI) | — |
+| VA-20b | `VA-20b_track-chart-2-August-padded.png` | VA-20 (sơ đồ hành trình ngày 2/8) với một dải nền tối 380 điểm ảnh thêm phía trên để dòng ghi nguồn không đè lên sơ đồ; nội dung sơ đồ không đổi; dùng cho sa bàn động FX-18 (D-115) | Hải quân Mỹ; phạm vi công cộng (như VA-20) |

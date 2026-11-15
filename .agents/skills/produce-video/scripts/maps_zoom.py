@@ -3,7 +3,7 @@
 
 Usage: FONTS=<Be Vietnam Pro folder> NE_CACHE=<scratch folder> python3 maps_zoom.py <config.json> <out_dir>
 Each level is one large still of a region; a camera in the scene file zooms from the whole of a level to a part of it that is the next level, so the viewer goes from
-high above to the place (FX-02 with a camera, tools/vidkit/docs/USAGE.md). The script writes the level stills and prints the camera boxes (in picture pixels) of the zoom.
+high above to the place (FX-02 with a camera, tools/vidkit/docs/USAGE.md). The script writes the level stills and prints the camera keys (centre x and y and width, in picture pixels) of the zoom.
 Config: {"size": [4800, 2700], "levels": [{"file": "VA-60_map-asia.jpg", "center": [lon, lat], "kx": px per degree of longitude, "borders": true, "labels": [{"name", "lon", "lat"}],
          "places": [{"name", "lon", "lat", "main": bool}]}, ...], "zoom": [{"level": 0, "to": [lon, lat], "width_deg": degrees of longitude the zoom ends on}, ...]}
 Draws land, coastline, land borders between countries (levels with "borders": true), place dots and names, country names where given. Never draws a sea name.
@@ -84,7 +84,7 @@ def main(cfg, out, cache):
         cx, cy = P(*z['to'])
         w = z['width_deg'] * level['kx']
         h = w * size[1] / size[0]
-        print(f"{level['file']}: camera end box x={cx - w / 2:.0f} y={cy - h / 2:.0f} w={w:.0f} (full: x=0 y=0 w={size[0]})")
+        print(f"{level['file']}: camera end key x={cx:.0f} y={cy:.0f} w={w:.0f} (x and y are the centre of the view; whole picture: x={size[0] / 2:.0f} y={size[1] / 2:.0f} w={size[0]})")
 
 
 if __name__ == '__main__':
