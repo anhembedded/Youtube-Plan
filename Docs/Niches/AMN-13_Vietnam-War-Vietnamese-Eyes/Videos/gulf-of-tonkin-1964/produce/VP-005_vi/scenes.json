@@ -4,12 +4,10 @@
  "pictures": {
   "VA-01": "VA-01_NH-97908_Maddox-1964-03-21.jpg",
   "VA-02": "VA-02_USN-711524_from-Maddox-1964-08-02.jpg",
-  "VA-04a": "VA-04a_map-gulf-overview.jpg",
   "VA-04b": "VA-04b_map-hon-ne-hon-me.jpg",
   "VA-04c": "VA-04c_map-song-gianh-vinh.jpg",
   "VA-05b": "VA-05b_two-translations.jpg",
   "VA-05c": "VA-05c_radio-timeline.jpg",
-  "VA-09": "VA-09_background-plain.jpg",
   "VA-10": "VA-10_torpedo-boat-under-fire-USN711523.jpg",
   "VA-11": "VA-11_torpedo-boat-USN711525.jpg",
   "VA-13": "VA-13_Herrick-Ogier-NH97898.jpg",
@@ -35,9 +33,6 @@
   "VA-52": "VA-52_sam-son-sea-2016.jpg",
   "VA-54": "VA-54_gianh-river.jpg",
   "VA-58": "VA-58_ha-long-bay-panorama.jpg",
-  "VA-60": "VA-60_map-asia.jpg",
-  "VA-61": "VA-61_map-vietnam.jpg",
-  "VA-62": "VA-62_map-gulf.jpg",
   "VA-35": "VA-35_DDK-Bot-pointing-at-boat-333.jpg",
   "VA-20b": "VA-20b_track-chart-2-August-padded.png"
  },
@@ -45,7 +40,8 @@
   "VA-40": "../clips/VA-40_McNamara-press-conference-room.mp4",
   "VA-41": "../clips/VA-41_McNamara-map-pointer.mp4",
   "VA-42": "../clips/VA-42_map-targets-torpedo-boats-Vinh.mp4",
-  "VA-05d": "../clips/VA-05d_radar-sweep.mp4"
+  "VA-05d": "../clips/VA-05d_radar-sweep.mp4",
+  "VA-43": "../clips/VA-43_McNamara-map-late.mp4"
  },
  "voice_mean_db": -18.0,
  "sound_levels": {
@@ -82,16 +78,33 @@
    "source": "",
    "layers": [
     {
-     "fx": "FX-02",
-     "camera": "c1",
-     "picture": "VA-60",
+     "fx": "FX-08",
+     "style": "plate",
+     "window": [
+      96.5,
+      110.9,
+      8.0,
+      26.0
+     ],
+     "border_policy": "dashed",
+     "fig": "",
+     "title": "Đông Nam Á",
+     "subtitle": "",
+     "footer": "",
+     "source": "Bản đồ vẽ bằng vidkit từ dữ liệu Natural Earth (đường bờ biển và biên giới)",
+     "places": [
+      {
+       "name": "Hà Nội",
+       "lon": 105.85,
+       "lat": 21.03
+      }
+     ],
      "span": [
       0,
       {
        "say": "Sáng ngày 2 tháng 8"
       }
      ],
-     "source": "Bản đồ vẽ bằng vidkit (đường bờ biển và biên giới Natural Earth)",
      "map": {
       "layers": [
        "land",
@@ -110,14 +123,45 @@
        "Huế",
        "Hòn Mê",
        "Hòn Nẹ",
-       "Sông Gianh"
+       "Sông Gianh",
+       "Đông Nam Á",
+       "Vịnh Bắc Bộ",
+       "Từ Hòn Mê tới sông Gianh"
       ]
      }
     },
     {
-     "fx": "FX-02",
-     "camera": "c2",
-     "picture": "VA-61",
+     "fx": "FX-08",
+     "style": "plate",
+     "window": [
+      101.5,
+      110.9,
+      15.0,
+      24.5
+     ],
+     "border_policy": "dashed",
+     "fig": "",
+     "title": "Việt Nam",
+     "subtitle": "",
+     "footer": "",
+     "source": "Bản đồ vẽ bằng vidkit từ dữ liệu Natural Earth (đường bờ biển và biên giới)",
+     "places": [
+      {
+       "name": "Hà Nội",
+       "lon": 105.85,
+       "lat": 21.03
+      },
+      {
+       "name": "Vinh",
+       "lon": 105.6765,
+       "lat": 18.6763
+      },
+      {
+       "name": "Huế",
+       "lon": 107.59,
+       "lat": 16.46
+      }
+     ],
      "span": [
       {
        "say": "Sáng ngày 2 tháng 8"
@@ -126,7 +170,6 @@
        "say": "Từ vùng biển Quảng Ninh"
       }
      ],
-     "source": "Bản đồ vẽ bằng vidkit (đường bờ biển và biên giới Natural Earth)",
      "map": {
       "layers": [
        "land",
@@ -145,14 +188,50 @@
        "Huế",
        "Hòn Mê",
        "Hòn Nẹ",
-       "Sông Gianh"
+       "Sông Gianh",
+       "Đông Nam Á",
+       "Vịnh Bắc Bộ",
+       "Từ Hòn Mê tới sông Gianh"
       ]
      }
     },
     {
-     "fx": "FX-02",
-     "camera": "c3",
-     "picture": "VA-62",
+     "fx": "FX-08",
+     "style": "plate",
+     "window": [
+      104.0,
+      110.9,
+      17.2,
+      22.6
+     ],
+     "border_policy": "dashed",
+     "fig": "",
+     "title": "Vịnh Bắc Bộ",
+     "subtitle": "",
+     "footer": "",
+     "source": "Bản đồ vẽ bằng vidkit từ dữ liệu Natural Earth (đường bờ biển và biên giới)",
+     "places": [
+      {
+       "name": "Hà Nội",
+       "lon": 105.85,
+       "lat": 21.03
+      },
+      {
+       "name": "Hòn Nẹ",
+       "lon": 106.0089,
+       "lat": 19.9128
+      },
+      {
+       "name": "Hòn Mê",
+       "lon": 105.927,
+       "lat": 19.3723
+      },
+      {
+       "name": "Vinh",
+       "lon": 105.6765,
+       "lat": 18.6763
+      }
+     ],
      "span": [
       {
        "say": "Từ vùng biển Quảng Ninh"
@@ -161,7 +240,6 @@
        "say": "Tàu 333"
       }
      ],
-     "source": "Bản đồ vẽ bằng vidkit (đường bờ biển và biên giới Natural Earth)",
      "map": {
       "layers": [
        "land",
@@ -180,7 +258,10 @@
        "Huế",
        "Hòn Mê",
        "Hòn Nẹ",
-       "Sông Gianh"
+       "Sông Gianh",
+       "Đông Nam Á",
+       "Vịnh Bắc Bộ",
+       "Từ Hòn Mê tới sông Gianh"
       ]
      }
     },
@@ -285,9 +366,42 @@
      "max_zoom": 1.1
     },
     {
-     "fx": "FX-02",
-     "camera": "c4",
-     "picture": "VA-62",
+     "fx": "FX-08",
+     "style": "plate",
+     "window": [
+      104.5,
+      108.9,
+      17.2,
+      20.6
+     ],
+     "border_policy": "dashed",
+     "fig": "",
+     "title": "Từ Hòn Mê tới sông Gianh",
+     "subtitle": "",
+     "footer": "",
+     "source": "Bản đồ vẽ bằng vidkit từ dữ liệu Natural Earth (đường bờ biển và biên giới)",
+     "places": [
+      {
+       "name": "Hòn Nẹ",
+       "lon": 106.0089,
+       "lat": 19.9128
+      },
+      {
+       "name": "Hòn Mê",
+       "lon": 105.927,
+       "lat": 19.3723
+      },
+      {
+       "name": "Vinh",
+       "lon": 105.6765,
+       "lat": 18.6763
+      },
+      {
+       "name": "Sông Gianh",
+       "lon": 106.4194,
+       "lat": 17.7569
+      }
+     ],
      "span": [
       {
        "say": "Xa hơn về phía nam"
@@ -296,7 +410,6 @@
        "say": "Trên một trong số đó"
       }
      ],
-     "source": "Bản đồ vẽ bằng vidkit (đường bờ biển và biên giới Natural Earth)",
      "map": {
       "layers": [
        "land",
@@ -315,7 +428,10 @@
        "Huế",
        "Hòn Mê",
        "Hòn Nẹ",
-       "Sông Gianh"
+       "Sông Gianh",
+       "Đông Nam Á",
+       "Vịnh Bắc Bộ",
+       "Từ Hòn Mê tới sông Gianh"
       ]
      }
     },
@@ -454,90 +570,6 @@
      "say": "Hai ngày sau"
     },
     "fade": 1.5
-   },
-   "cameras": {
-    "c1": {
-     "picture": "VA-60",
-     "keys": [
-      {
-       "t": 0,
-       "x": 2400,
-       "y": 1350,
-       "w": 4800
-      },
-      {
-       "t": {
-        "say": "Sáng ngày 2 tháng 8"
-       },
-       "x": 1935,
-       "y": 935,
-       "w": 1676
-      }
-     ]
-    },
-    "c2": {
-     "picture": "VA-61",
-     "keys": [
-      {
-       "t": {
-        "say": "Sáng ngày 2 tháng 8"
-       },
-       "x": 2400,
-       "y": 1350,
-       "w": 4800
-      },
-      {
-       "t": {
-        "say": "Từ vùng biển Quảng Ninh"
-       },
-       "x": 2970,
-       "y": 1269,
-       "w": 2280
-      }
-     ]
-    },
-    "c3": {
-     "picture": "VA-62",
-     "keys": [
-      {
-       "t": {
-        "say": "Từ vùng biển Quảng Ninh"
-       },
-       "x": 2400,
-       "y": 1350,
-       "w": 4800
-      },
-      {
-       "t": {
-        "say": "Tàu 333"
-       },
-       "x": 2360,
-       "y": 1181,
-       "w": 1920
-      }
-     ]
-    },
-    "c4": {
-     "picture": "VA-62",
-     "keys": [
-      {
-       "t": {
-        "say": "Xa hơn về phía nam"
-       },
-       "x": 2360,
-       "y": 1181,
-       "w": 1920
-      },
-      {
-       "t": {
-        "say": "Trên một trong số đó"
-       },
-       "x": 2560,
-       "y": 2112,
-       "w": 1920
-      }
-     ]
-    }
    }
   },
   {
@@ -545,22 +577,72 @@
    "source": "",
    "layers": [
     {
-     "fx": "FX-01",
-     "picture": "VA-62",
+     "fx": "FX-08",
+     "style": "plate",
+     "window": [
+      104.0,
+      110.9,
+      17.2,
+      22.6
+     ],
+     "border_policy": "dashed",
+     "fig": "",
+     "title": "Vịnh Bắc Bộ",
+     "subtitle": "",
+     "footer": "",
+     "source": "Bản đồ vẽ bằng vidkit từ dữ liệu Natural Earth (đường bờ biển và biên giới)",
+     "places": [
+      {
+       "name": "Hà Nội",
+       "lon": 105.85,
+       "lat": 21.03
+      },
+      {
+       "name": "Hòn Nẹ",
+       "lon": 106.0089,
+       "lat": 19.9128
+      },
+      {
+       "name": "Hòn Mê",
+       "lon": 105.927,
+       "lat": 19.3723
+      },
+      {
+       "name": "Vinh",
+       "lon": 105.6765,
+       "lat": 18.6763
+      }
+     ],
      "span": [
       0,
       {
        "say": "Theo lời kể của phía Việt Nam"
       }
      ],
-     "source": "Bản đồ vẽ bằng vidkit (đường bờ biển và biên giới Natural Earth)",
-     "backdrop": [
-      18,
-      22,
-      26
-     ],
-     "dz": 0.008,
-     "max_zoom": 1.1
+     "map": {
+      "layers": [
+       "land",
+       "coastline",
+       "country_borders"
+      ],
+      "names": [
+       "Việt Nam",
+       "Lào",
+       "Campuchia",
+       "Trung Quốc",
+       "Thái Lan",
+       "Myanmar",
+       "Hà Nội",
+       "Vinh",
+       "Huế",
+       "Hòn Mê",
+       "Hòn Nẹ",
+       "Sông Gianh",
+       "Đông Nam Á",
+       "Vịnh Bắc Bộ",
+       "Từ Hòn Mê tới sông Gianh"
+      ]
+     }
     },
     {
      "fx": "FX-01",
@@ -1151,30 +1233,10 @@
        "say": "Một buổi chiều. Hai tường trình"
       },
       {
-       "say": "Điều cả hai phía cùng nhận"
-      }
-     ],
-     "source": "Ảnh hiện đại, biển Sầm Sơn: Chồn, Wikimedia Commons (phạm vi công cộng)",
-     "backdrop": [
-      18,
-      22,
-      26
-     ],
-     "dz": 0.008,
-     "max_zoom": 1.1
-    },
-    {
-     "fx": "FX-01",
-     "picture": "VA-09",
-     "span": [
-      {
-       "say": "Điều cả hai phía cùng nhận"
-      },
-      {
        "say": "Hai ngày sau, người ta báo"
       }
      ],
-     "source": "Nền do vidkit vẽ",
+     "source": "Ảnh hiện đại, biển Sầm Sơn: Chồn, Wikimedia Commons (phạm vi công cộng)",
      "backdrop": [
       18,
       22,
@@ -1486,30 +1548,10 @@
        "say": "Ba ngày sau"
       },
       {
-       "say": "Một bức điện của Hải quân"
-      }
-     ],
-     "source": "Hải quân Mỹ (NHHC), 5/1964",
-     "backdrop": [
-      18,
-      22,
-      26
-     ],
-     "dz": 0.008,
-     "max_zoom": 1.1
-    },
-    {
-     "fx": "FX-01",
-     "picture": "VA-09",
-     "span": [
-      {
-       "say": "Một bức điện của Hải quân"
-      },
-      {
        "say": "Không mục tiêu được nhận diện"
       }
      ],
-     "source": "Nền do vidkit vẽ",
+     "source": "Hải quân Mỹ (NHHC), 5/1964",
      "backdrop": [
       18,
       22,
@@ -1736,7 +1778,7 @@
     },
     {
      "fx": "FX-01",
-     "picture": "VA-09",
+     "picture": "VA-16",
      "span": [
       {
        "say": "Trong những giờ đó",
@@ -1746,7 +1788,7 @@
        "say": "Cuộc tranh luận ấy đến nay"
       }
      ],
-     "source": "Nền do vidkit vẽ",
+     "source": "Thư viện LBJ (Lưu trữ Quốc gia Mỹ)",
      "backdrop": [
       18,
       22,
@@ -1794,11 +1836,10 @@
      "max_zoom": 1.1
     },
     {
-     "fx": "FX-07",
-     "lines": [
-      "Hanyok (NSA)",
-      "Cuộc tấn công đêm 4/8 chưa từng xảy ra"
-     ],
+     "fx": "FX-19",
+     "category": "record",
+     "text": "Robert Hanyok, nghiên cứu cho NSA",
+     "country": "Mỹ",
      "span": [
       {
        "say": "Nhiều năm sau, nhà sử học"
@@ -1806,16 +1847,13 @@
       {
        "say": "Một bài của VOV năm 2025"
       }
-     ],
-     "y": 0.2,
-     "size": 40
+     ]
     },
     {
-     "fx": "FX-07",
-     "lines": [
-      "VOV, 2025",
-      "Vụ việc là cái cớ Washington dựng lên"
-     ],
+     "fx": "FX-19",
+     "category": "record",
+     "text": "VOV, 2025",
+     "country": "Việt Nam",
      "span": [
       {
        "say": "Một bài của VOV năm 2025"
@@ -1823,16 +1861,13 @@
       {
        "say": "Trong cuộc tranh luận ấy, Louis Giles"
       }
-     ],
-     "y": 0.2,
-     "size": 40
+     ]
     },
     {
-     "fx": "FX-07",
-     "lines": [
-      "Giles (NSA), 2005",
-      "Không phản bác kết luận của Hanyok"
-     ],
+     "fx": "FX-19",
+     "category": "record",
+     "text": "Louis Giles, NSA, 2005",
+     "country": "Mỹ",
      "span": [
       {
        "say": "Trong cuộc tranh luận ấy, Louis Giles"
@@ -1840,9 +1875,7 @@
       {
        "say": "Cuộc tranh luận ấy đến nay"
       }
-     ],
-     "y": 0.2,
-     "size": 40
+     ]
     }
    ],
    "sfx": [
@@ -1921,22 +1954,72 @@
    "source": "",
    "layers": [
     {
-     "fx": "FX-01",
-     "picture": "VA-04a",
+     "fx": "FX-08",
+     "style": "plate",
+     "window": [
+      104.0,
+      110.9,
+      17.2,
+      22.6
+     ],
+     "border_policy": "dashed",
+     "fig": "",
+     "title": "Vịnh Bắc Bộ",
+     "subtitle": "",
+     "footer": "",
+     "source": "Bản đồ vẽ bằng vidkit từ dữ liệu Natural Earth (đường bờ biển và biên giới)",
+     "places": [
+      {
+       "name": "Hà Nội",
+       "lon": 105.85,
+       "lat": 21.03
+      },
+      {
+       "name": "Hòn Nẹ",
+       "lon": 106.0089,
+       "lat": 19.9128
+      },
+      {
+       "name": "Hòn Mê",
+       "lon": 105.927,
+       "lat": 19.3723
+      },
+      {
+       "name": "Vinh",
+       "lon": 105.6765,
+       "lat": 18.6763
+      }
+     ],
      "span": [
       0,
       {
        "say": "Theo lời kể của phía Việt Nam, gần giữa trưa"
       }
      ],
-     "source": "Bản đồ vẽ bằng vidkit (đường bờ biển Natural Earth)",
-     "backdrop": [
-      18,
-      22,
-      26
-     ],
-     "dz": 0.008,
-     "max_zoom": 1.1
+     "map": {
+      "layers": [
+       "land",
+       "coastline",
+       "country_borders"
+      ],
+      "names": [
+       "Việt Nam",
+       "Lào",
+       "Campuchia",
+       "Trung Quốc",
+       "Thái Lan",
+       "Myanmar",
+       "Hà Nội",
+       "Vinh",
+       "Huế",
+       "Hòn Mê",
+       "Hòn Nẹ",
+       "Sông Gianh",
+       "Đông Nam Á",
+       "Vịnh Bắc Bộ",
+       "Từ Hòn Mê tới sông Gianh"
+      ]
+     }
     },
     {
      "fx": "FX-01",
@@ -2086,9 +2169,7 @@
       {
        "say": "Nghị quyết gần như"
       },
-      {
-       "say": "Một đêm đầy nghi vấn"
-      }
+      "end"
      ],
      "source": "Lưu trữ Quốc gia Mỹ",
      "backdrop": [
@@ -2100,29 +2181,10 @@
      "max_zoom": 1.1
     },
     {
-     "fx": "FX-01",
-     "picture": "VA-09",
-     "span": [
-      {
-       "say": "Một đêm đầy nghi vấn"
-      },
-      "end"
-     ],
-     "source": "Nền do vidkit vẽ",
-     "backdrop": [
-      18,
-      22,
-      26
-     ],
-     "dz": 0.008,
-     "max_zoom": 1.1
-    },
-    {
-     "fx": "FX-07",
-     "lines": [
-      "Edwin Moïse",
-      "Đính chính: có tàu phóng lôi ở Quảng Khê"
-     ],
+     "fx": "FX-19",
+     "category": "record",
+     "text": "Edwin Moïse, nghiên cứu về Vịnh Bắc Bộ",
+     "country": "Mỹ",
      "span": [
       {
        "say": "Edwin Moïse, người viết"
@@ -2130,16 +2192,13 @@
       {
        "say": "Trên bầu trời hôm đó"
       }
-     ],
-     "y": 0.2,
-     "size": 40
+     ]
     },
     {
-     "fx": "FX-07",
-     "lines": [
-      "Bộ Quốc phòng Mỹ",
-      "Mất hai máy bay; Alvarez mất tích"
-     ],
+     "fx": "FX-19",
+     "category": "record",
+     "text": "Bộ Quốc phòng Mỹ",
+     "country": "Mỹ",
      "span": [
       {
        "say": "Bộ Quốc phòng Mỹ báo mất"
@@ -2147,9 +2206,7 @@
       {
        "say": "Phía Việt Nam công bố"
       }
-     ],
-     "y": 0.2,
-     "size": 40
+     ]
     }
    ],
    "sfx": [
@@ -2248,26 +2305,62 @@
    "source": "",
    "layers": [
     {
-     "fx": "FX-01",
-     "picture": "VA-60",
+     "fx": "FX-08",
+     "style": "plate",
+     "window": [
+      96.5,
+      110.9,
+      8.0,
+      26.0
+     ],
+     "border_policy": "dashed",
+     "fig": "",
+     "title": "Đông Nam Á",
+     "subtitle": "",
+     "footer": "",
+     "source": "Bản đồ vẽ bằng vidkit từ dữ liệu Natural Earth (đường bờ biển và biên giới)",
+     "places": [
+      {
+       "name": "Hà Nội",
+       "lon": 105.85,
+       "lat": 21.03
+      }
+     ],
      "span": [
       0,
       {
        "say": "Một người là Robert McNamara"
       }
      ],
-     "source": "Bản đồ vẽ bằng vidkit (đường bờ biển và biên giới Natural Earth)",
-     "backdrop": [
-      18,
-      22,
-      26
-     ],
-     "dz": 0.008,
-     "max_zoom": 1.1
+     "map": {
+      "layers": [
+       "land",
+       "coastline",
+       "country_borders"
+      ],
+      "names": [
+       "Việt Nam",
+       "Lào",
+       "Campuchia",
+       "Trung Quốc",
+       "Thái Lan",
+       "Myanmar",
+       "Hà Nội",
+       "Vinh",
+       "Huế",
+       "Hòn Mê",
+       "Hòn Nẹ",
+       "Sông Gianh",
+       "Đông Nam Á",
+       "Vịnh Bắc Bộ",
+       "Từ Hòn Mê tới sông Gianh"
+      ]
+     }
     },
     {
-     "fx": "FX-01",
-     "picture": "VA-09",
+     "fx": "FX-17",
+     "clip": "VA-43",
+     "from": 0.0,
      "span": [
       {
        "say": "Một người là Robert McNamara"
@@ -2276,14 +2369,12 @@
        "say": "Cuộc chiến đã lùi xa"
       }
      ],
-     "source": "Nền do vidkit vẽ",
-     "backdrop": [
-      18,
-      22,
-      26
-     ],
-     "dz": 0.008,
-     "max_zoom": 1.1
+     "fit": "cover",
+     "grain": 0.06,
+     "vignette": 0.3,
+     "push": 0.008,
+     "fade": 0.4,
+     "source": "Lưu trữ Quốc gia Mỹ, họp báo Lầu Năm Góc 5/8/1964"
     },
     {
      "fx": "FX-01",
@@ -2433,30 +2524,10 @@
        "say": "Bom đã rơi"
       },
       {
-       "say": "Người đã chết"
-      }
-     ],
-     "source": "Hải quân Mỹ (NHHC)",
-     "backdrop": [
-      18,
-      22,
-      26
-     ],
-     "dz": 0.008,
-     "max_zoom": 1.1
-    },
-    {
-     "fx": "FX-01",
-     "picture": "VA-09",
-     "span": [
-      {
-       "say": "Người đã chết"
-      },
-      {
        "say": "Và chiến tranh đã mở rộng"
       }
      ],
-     "source": "Nền do vidkit vẽ",
+     "source": "Hải quân Mỹ (NHHC)",
      "backdrop": [
       18,
       22,

@@ -108,3 +108,4 @@ Mỗi mục owner nói một trong: **duyệt** (kèm dòng điều kiện đọ
 | VA-05b | `images/VA-05b_two-translations.jpg` | Chỉ còn hai dòng chữ trên nền tối (bản dịch của NSA và của một trạm khác), bỏ khung và thẻ thiết kế | Tự dựng, chữ viết lại theo F-12, F-29 |
 | VA-05c | `images/VA-05c_radio-timeline.jpg` | Không dùng trong video này (hình thiết kế, owner thấy giống AI) | — |
 | VA-20b | `VA-20b_track-chart-2-August-padded.png` | VA-20 (sơ đồ hành trình ngày 2/8) với một dải nền tối 380 điểm ảnh thêm phía trên để dòng ghi nguồn không đè lên sơ đồ; nội dung sơ đồ không đổi; dùng cho sa bàn động FX-18 (D-115) | Hải quân Mỹ; phạm vi công cộng (như VA-20) |
+| VA-04a, VA-09, VA-60, VA-61, VA-62 | (tệp giữ trong `images/`) | Không còn dùng trong video: thay bằng tấm bản đồ FX-08 và thẻ nguồn FX-19 của bộ công cụ, ảnh của câu trước hoặc ảnh `VA-16` ([D-120](../../../../Decisions/D-120_amn13-use-kit-graphics-replace-designed-ones.md)) | — |
