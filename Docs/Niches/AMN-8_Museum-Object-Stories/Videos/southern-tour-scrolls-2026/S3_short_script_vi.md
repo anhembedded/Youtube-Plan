@@ -28,7 +28,7 @@ Mốc là **ước tính** (3,8 âm tiết/giây cộng giây lặng ghi ở c�
 | SC-2 (S) | 0:11–0:20 | Theo tạp chí Humanities của Hoa Kỳ, đó là hoàng đế Khang Hy, năm một nghìn sáu trăm tám mươi chín, lúc bắt đầu một ngày trên đường tuần phương Nam. | `VA-03` lùi ra, cả tường thành và đoàn người; thẻ nguồn `HUMANITIES (NEH, 2009)`; chữ `JI'NAN · TẾ NAM · 1689` | F-42, F-16, F-10 |
 | SC-3 (C) | 0:20–0:39 | Nhưng người cầm cọ không đứng ở đó. Họa gia Vương Huy, người được nhà vua chọn để chỉ đạo bộ tranh, nhiều khả năng chưa từng đi cùng đoàn xa giá. Ông dựng lại con đường từ nhật ký triều đình, bản đồ, và lời kể của những người có mặt. Một người vẽ con đường mà chân mình chưa từng bước qua. | `VA-11` (trang tranh của Vương Huy, 1692) rồi đồ họa tự vẽ dọc: nhật ký, bản đồ, lời kể xếp thành ba lớp mỏng, bản đồ `VA-05` mờ lên; thẻ `WANG HUI (1632–1717)`; chữ `Original graphic` | F-13, F-43; chưa nguồn (b) |
 | SC-4 (C) | 0:39–0:54 | Và bộ tranh phải đi qua cửa nhà vua trước khi thành hình. Trước hết là bản nháp cỡ thật trên giấy, trình lên hoàng đế. Chỉ sau khi được chuẩn y, lụa và màu khoáng quý mới được cấp phát. Ở đây, màu sắc đến sau cái gật đầu. | đồ họa dọc ba bước (bản dựng dọc của `VA-06`: giấy, phê chuẩn, lụa và màu); chi tiết lụa và màu khoáng từ `VA-07`; ở "cái gật đầu" cả khung tối nhẹ một nhịp rồi màu hiện lên | F-13, F-15; chưa nguồn (c) |
-| SC-5 (C) | 0:54–1:14 | Gần mười bốn mét lụa, nén lại ba mươi dặm đường từ tường thành Tế Nam tới núi Thái. Và cuộn tranh dừng ở núi, như một khúc kết. Nhưng theo dự án nghiên cứu của Metropolitan và Columbia, Khang Hy không thực sự tế núi. Một học giả đọc chuyến thăm ấy là cách nhà vua tuyên bố mình muốn trở thành loại vua nào. | [FX-02] `VA-01` lia từ phải sang trái qua cả cuộn trong khung dọc; rồi `VA-02` (núi Thái); thẻ nguồn `HUMANITIES (NEH, 2009)` ở "ba mươi dặm"; thẻ `A scholar writes` ở câu cuối | F-42, F-16, F-17, F-55; chưa nguồn (d) |
+| SC-5 (C) | 0:54–1:14 | Gần mười bốn mét lụa, nén lại ba mươi dặm đường từ tường thành Tế Nam tới Thái Sơn. Và cuộn tranh dừng ở núi, như một khúc kết. Nhưng theo dự án nghiên cứu của Metropolitan và Columbia, Khang Hy không thực sự tế núi. Một học giả đọc chuyến thăm ấy là cách nhà vua tuyên bố mình muốn trở thành loại vua nào. | [FX-02] `VA-01` lia từ phải sang trái qua cả cuộn trong khung dọc; rồi `VA-02` (Thái Sơn); thẻ nguồn `HUMANITIES (NEH, 2009)` ở "ba mươi dặm"; thẻ `A scholar writes` ở câu cuối | F-42, F-16, F-17, F-55; chưa nguồn (d) |
 | SC-6 (C) | 1:14–1:27 | Khi hoàn thành, bộ tranh được cất vào một kho dành riêng cho bản đồ và chân dung hoàng đế. Gần như không ai được nhìn thấy. Một lời tuyên bố, mà gần như không có người nghe. | `VA-04` (cuộn cạnh hộp sơn mài) tối dần đến đen; không chữ thêm | F-19; chưa nguồn (e) |
 | SC-7 (I) | 1:27–1:40 | Hơn nửa thế kỷ sau, người cháu nội, Càn Long, cũng đi tuần phương Nam, cũng có một bộ tranh mười hai cuộn. Ngày nay, Bảo tàng Metropolitan giữ một cuộn của người ông và hai cuộn của người cháu. | `VA-09` (người dưới lọng vàng của cuộn Càn Long, vần với SC-1) rồi ba cuộn cạnh nhau ([FX-06]); thẻ `1979.5a–d · 1984.16a–c · 1988.350a–d`; chữ `QIANLONG · CÀN LONG` | F-30, F-37, F-34 |
 | SC-8 (I) | 1:40–1:58 | Lụa nào cũng có mép. Điều được vẽ vào là một lời kể. Điều bị bỏ ngoài mép, cũng là một lời kể, chỉ là không ai ký tên. Nếu có người dựng lại một ngày của bạn từ nhật ký và lời kể của người khác, bạn muốn họ để điều gì ngoài mép lụa? | `VA-01` toàn cuộn trên nền tối; một đường chỉ vàng kẻ theo mép lụa rồi để trống phần ngoài mép; câu hỏi hiện từng dòng ([FX-09], `CH-12`) | chưa nguồn (f) |
@@ -69,7 +69,7 @@ Trước hết là bản nháp cỡ thật trên giấy, trình lên hoàng đ�
 Chỉ sau khi được chuẩn y, lụa và màu khoáng quý mới được cấp phát.
 Ở đây, màu sắc đến sau cái gật đầu.
 
-Gần mười bốn mét lụa, nén lại ba mươi dặm đường từ tường thành Tế Nam tới núi Thái.
+Gần mười bốn mét lụa, nén lại ba mươi dặm đường từ tường thành Tế Nam tới Thái Sơn.
 Và cuộn tranh dừng ở núi, như một khúc kết.
 Nhưng theo dự án nghiên cứu của Metropolitan và Columbia, Khang Hy không thực sự tế núi.
 Một học giả đọc chuyến thăm ấy là cách nhà vua tuyên bố mình muốn trở thành loại vua nào.
@@ -112,10 +112,11 @@ Follow để cùng khám phá hiện vật tiếp theo.
 | ID | Asset, file | Source | Licence |
 | :--- | :--- | :--- | :--- |
 | VA-01 | Cuộn ba toàn cuộn, nửa độ phân giải: `images/VA-01_kangxi-scroll3-1979.5-full-scroll-half-res.jpg` | The Met `1979.5a–d` (SRC-402) | Miền công cộng |
-| VA-02 | Cuộn ba, cảnh núi Thái: `images/VA-02_kangxi-scroll3-1979.5-mount-tai-finale.jpg` | The Met `1979.5a–d` | Miền công cộng |
+| VA-02 | Cuộn ba, cảnh Thái Sơn: `images/VA-02_kangxi-scroll3-1979.5-mount-tai-finale.jpg` | The Met `1979.5a–d` | Miền công cộng |
 | VA-03 | Cuộn ba, chi tiết tường thành Tế Nam và lọng vàng: `images/VA-03_kangxi-scroll3-1979.5-jinan-wall-detail.jpg` | The Met `1979.5a–d` | Miền công cộng |
 | VA-04 | Cuộn ba cuộn lại cạnh hộp sơn mài: `images/VA-04_kangxi-scroll3-1979.5-lacquer-box-and-roll.jpg` | The Met `1979.5a–d` | Miền công cộng |
 | VA-09 | Cuộn bốn (Càn Long), chi tiết người dưới lọng vàng: `images/VA-09_qianlong-scroll4-1984.16-umbrella-detail.jpg` | The Met `1984.16a–c` (SRC-402) | Miền công cộng |
+| VA-24 | Toàn cảnh cuộn ba cắt 7 đoạn xếp chồng, đọc từ phải sang trái, đánh số và hai điểm ước lượng (Tế Nam, Thái Sơn): `images/VA-24_scroll-overview-7-strips.jpg` | Tự làm từ `VA-01` (đồ họa nhãn bảo tàng) | Original graphic |
 | VA-11 | Vương Huy, trang tranh 1692, dùng nhỏ: `images/VA-11_wang-hui-2000.665.2-landscape-leaf-1692.jpg` | The Met `2000.665.2a–p` (SRC-408) | Miền công cộng |
 
 Dùng chung sổ `VA` với [bản dài](vi/S2_script_vi.md#7-assets). Bản Short không dùng `VA-05` (bản đồ) và `VA-06` (sơ đồ ba bước, bản dựng dọc chưa làm): SC-3 và SC-4 dùng thẻ chữ.
@@ -127,6 +128,10 @@ Dùng chung sổ `VA` với [bản dài](vi/S2_script_vi.md#7-assets). Bản Sho
 
 ## 8b. Storyboard
 [Storyboard-Short.jpg](Storyboard-Short.jpg): 18 khung (đầu và cuối mỗi cảnh) dựng bằng `video-frame` với gói AMN-8 mới trên một bản sao tạm của `VP-006` có phụ đề ước tính (3,8 âm tiết/giây) và âm nền giả; giây trên khung là **ước tính**, đo lại khi có giọng. Chờ owner duyệt bố cục (D-119).
+
+## 8c. Việc chờ
+- **Thu lại một câu (owner, 2026-11-15: "núi là Thái Sơn chứ không phải núi Thái"):** SC-5 câu đầu, nay là *"Gần mười bốn mét lụa, nén lại ba mươi dặm đường từ tường thành Tế Nam tới Thái Sơn."* Giọng đã thu còn nói "núi Thái"; phụ đề và dựng lại sau khi có câu mới.
+- Âm kết thúc mới (owner chê `SFX-05` rồi `SFX-07` nghe dở): owner tạo bằng prompt ở Sound-Design mục 5.
 
 ## 9. Next
 Owner đọc to và gạch mục 6 nếu muốn → kiểm độc lập hai lăng kính (dữ kiện và chính sách; người xem và biên tập) → bản tiếng Anh (cùng SC, F-nn) → dựng khi bản dài đã có giọng và gói ngách (EPIC-013G). Đăng: owner duyệt từng nền tảng (YouTube Shorts, Facebook Reels, TikTok vệ tinh, D-046, D-109).

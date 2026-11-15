@@ -26,12 +26,12 @@
 | F-13 | Khang Hy chọn Vương Huy (1632–1717) chỉ đạo việc vẽ; bộ gồm 12 cuộn, cả bộ mất khoảng 8 năm | Kể | SRC-403, SRC-404 | Có |
 | F-14 | Trang nói Vương Huy "khó có khả năng" tự vẽ nhiều; đội họa sư chuyên môn cấp dưới vẽ phần lớn; tên các họa sư không được nêu | Diễn giải | SRC-403 | Có, kèm "a scholar writes" |
 | F-15 | Quy trình: họa sư đầu tiên vẽ bản nháp cỡ thật trên giấy bằng mực và màu nhạt, trình vua duyệt; sau khi được duyệt, lụa và "lavish mineral colors" được cấp để vẽ bản chính | Kể | SRC-403, SRC-404 | Có |
-| F-16 | Cuộn ba dài khoảng 45 feet (khớp F-01), mở ở tường thành Tế Nam trong lúc Khang Hy bắt đầu một ngày hành trình, theo đoàn tuỳ tùng và người cưỡi ngựa hộ tống ("outriders") tới núi Thái, "the scroll's finale" | Kể | SRC-403, SRC-404 | Có |
+| F-16 | Cuộn ba dài khoảng 45 feet (khớp F-01), mở ở tường thành Tế Nam trong lúc Khang Hy bắt đầu một ngày hành trình, theo đoàn tuỳ tùng và người cưỡi ngựa hộ tống ("outriders") tới Thái Sơn, "the scroll's finale" | Kể | SRC-403, SRC-404 | Có |
 | F-17 | Trang nói Khang Hy "did not actually perform a sacrifice on Mount Tai"; chuyến thăm là cách "to declare openly what kind of ruler he wanted to be" | Kể (vế đầu), Diễn giải (vế sau) | SRC-403 | Có, vế sau kèm "a scholar writes" |
 | F-18 | Ở Tô Châu, Khang Hy trọ nhà Thự lý tơ lụa (Silk Commissioner), không trọ nhà tuần phủ; Thự lý tơ lụa là người trong đoàn riêng của vua; tên người đó nguồn không nêu | Kể | SRC-403, SRC-404 | Có; tên Im |
 | F-19 | Bộ Khang Hy cất trong "a special storeroom for maps and imperial portraits", hầu như không ai xem | Kể | SRC-403 | Có |
 | F-20 | Giáo án nhắc đầu cuộn ba có bò, trong đó một con mẹ liếm con mới đẻ, và chùa | Kể (của giáo viên, không phải của bảo tàng) | SRC-404 | **Chờ: phải thấy trong ảnh phụ của Met (PB-24) mới dùng**; đã thấy một con bò ở gần đầu cuộn (F-54), chưa thấy cảnh bò mẹ liếm bê |
-| F-21 | Ngày tháng cụ thể của chuyến 1689, số người trong đoàn, và việc Khang Hy tới núi Thái vào mùa nào: các nguồn đã đọc không ghi | Im | SRC-403, SRC-404 | Im |
+| F-21 | Ngày tháng cụ thể của chuyến 1689, số người trong đoàn, và việc Khang Hy tới Thái Sơn vào mùa nào: các nguồn đã đọc không ghi | Im | SRC-403, SRC-404 | Im |
 
 ## 3. Bộ tranh Càn Long (cháu nội)
 | ID | Dữ kiện | Mức | Nguồn | Trạng thái |
@@ -52,7 +52,7 @@ Nêu kèm "a 2009 NEH magazine article says". Cùng gốc với SRC-403 nên ch�
 | :--- | :--- | :--- | :--- | :--- |
 | F-40 | Chuyến 1689 là chuyến thứ hai (chuyến đầu 1684), một hành trình khoảng hai nghìn dặm từ Bắc Kinh tới vùng châu thổ Trường Giang và về, kéo dài 72 ngày | Kể | SRC-406 | Có, kèm "NEH says" (khớp F-10) |
 | F-41 | Điều ta biết về chuyến đi đến từ nhật ký triều đình, thơ cống và công văn | Kể | SRC-406 | Có |
-| F-42 | Cuộn ba: hành trình ba mươi dặm từ Tế Nam tới núi Thái; Khang Hy che lọng vàng trên tường thành Tế Nam; dân làng ngoài tường; dân Trương Hạ (Zhangxia) đợi vua khi đoàn tiên phong đi xuống | Kể | SRC-406 | Có; lọng vàng trùng với cái thấy trong `VA-03` (F-52), phần còn lại Chờ ảnh |
+| F-42 | Cuộn ba: hành trình ba mươi dặm từ Tế Nam tới Thái Sơn; Khang Hy che lọng vàng trên tường thành Tế Nam; dân làng ngoài tường; dân Trương Hạ (Zhangxia) đợi vua khi đoàn tiên phong đi xuống | Kể | SRC-406 | Có; lọng vàng trùng với cái thấy trong `VA-03` (F-52), phần còn lại Chờ ảnh |
 | F-43 | Vương Huy "không đi theo vua", nên cảnh dựng từ nhật ký, bản đồ và mô tả của người đi; đội họa sư chia việc theo sở trường (người, núi sông, nhà) | Kể | SRC-406 | Có, kèm "NEH says"; F-14 vẫn là "a scholar writes" |
 | F-44 | Chuyến Càn Long 1751 đi ngày 8/2/1751, về ngày 26/6; họa sư Giuseppe Castiglione được nêu là ảnh hưởng tới phong cách cuộn Càn Long | Kể | SRC-406 | Có, kèm "NEH says" |
 | F-45 | Bản tóm tắt của trợ lý nói bài NEH ghi đoàn có "his mother, the dowager empress"; không rõ thuộc chuyến nào (mẹ Khang Hy mất trước 1689, trong khi F-32 nói thuyền ngự của mẹ vua ở cuộn sáu của Càn Long) | — | SRC-406 | **Chờ: không dùng cho tới khi đọc nguyên văn** |
@@ -61,12 +61,12 @@ Nêu kèm "a 2009 NEH magazine article says". Cùng gốc với SRC-403 nên ch�
 ## 5. Kho ảnh của Met (kiểm 2026-11-15)
 | ID | Điều thấy | Mức | Nguồn | Trạng thái |
 | :--- | :--- | :--- | :--- | :--- |
-| F-50 | Cuộn 3 có 22 ảnh phụ: một ảnh **toàn cuộn 56.250 × 2.858 px** (117,65 MiB, vượt giới hạn 50 MiB của repo; bản nửa độ phân giải 28.125 × 1.429 px, 8,1 MiB, lưu ở `images/VA-01`), 18 ảnh chi tiết 4000 × 3000 px (phần lớn có viền đen và thang màu, cần cắt), một ảnh trang đề chữ Hán, ảnh hộp sơn mài đựng cuộn (`images/VA-04`) và một dải hẹp 4000 × 203 px; ảnh chính 3001 × 1372 px là cảnh núi Thái (`images/VA-02`) | Ảnh | SRC-402; xem ảnh | Có |
+| F-50 | Cuộn 3 có 22 ảnh phụ: một ảnh **toàn cuộn 56.250 × 2.858 px** (117,65 MiB, vượt giới hạn 50 MiB của repo; bản nửa độ phân giải 28.125 × 1.429 px, 8,1 MiB, lưu ở `images/VA-01`), 18 ảnh chi tiết 4000 × 3000 px (phần lớn có viền đen và thang màu, cần cắt), một ảnh trang đề chữ Hán, ảnh hộp sơn mài đựng cuộn (`images/VA-04`) và một dải hẹp 4000 × 203 px; ảnh chính 3001 × 1372 px là cảnh Thái Sơn (`images/VA-02`) | Ảnh | SRC-402; xem ảnh | Có |
 | F-51 | Cuộn 4 (Càn Long): 10 ảnh phụ rộng 1863 đến 3725 px; cuộn 6: 21 ảnh phụ, phần lớn rộng 2000 px; độ phân giải thấp hơn nhiều so với cuộn 3, nên khó phóng chi tiết | Ảnh | SRC-402; đo file | Có |
 | F-52 | Ảnh `VA-03` (đầu hành trình, chi tiết 4000 × 3000 px): một tường thành có lầu cổng; trên tường có người mặc áo vàng đứng quanh một chiếc lọng vàng và hàng cờ giáo; dưới cổng và cầu đá có đoàn người cưỡi ngựa; dân đứng hai bên đường; một dòng sông bên phải | Ảnh | `images/VA-03` | Có (chỉ mô tả cái thấy; ai là người dưới lọng là F-42 theo NEH) |
-| F-53 | Ảnh `VA-02` (cảnh núi Thái): núi đá cao với rừng thông, chùa và cổng nhiều lớp dọc đường lên; ở chân núi một nhóm người đứng quanh một bàn, và một đoàn người đang tới | Ảnh | `images/VA-02` | Có (chỉ mô tả cái thấy) |
+| F-53 | Ảnh `VA-02` (cảnh Thái Sơn): núi đá cao với rừng thông, chùa và cổng nhiều lớp dọc đường lên; ở chân núi một nhóm người đứng quanh một bàn, và một đoàn người đang tới | Ảnh | `images/VA-02` | Có (chỉ mô tả cái thấy) |
 | F-54 | Ảnh toàn cuộn có trang đề chữ Hán ở một đầu (đầu đề "第三卷", rồi một bài văn thẳng đứng); trợ lý không đọc dịch được chữ Hán nên **chưa dùng nội dung**; một con bò thấy ở đoạn gần đầu đề (F-20) | Ảnh | `images/VA-01` | Chờ: dịch chữ Hán cần nguồn, kiểm hướng đọc cuộn |
-| F-55 | Hướng đọc ảnh toàn cuộn (xem từng đoạn 2026-11-15): trang đề chữ Hán nằm ở **bên phải**; đoạn có tường thành và đoàn người đầu hành trình (`VA-03`) nằm cách mép trái khoảng 82 đến 90% chiều dài; các làng và cầu đá ở khoảng 40 đến 75%; cảnh núi Thái (`VA-02`) ở khoảng 22 đến 25%; bên trái nó còn một đoạn có thị trấn có cổng và mặt nước tới mép trái. Cuộn đọc từ phải sang trái, nên lia từ phải sang trái | Ảnh | `images/VA-01` | Có (vị trí là ước lượng từ ảnh thu nhỏ; đo chính xác khi dựng) |
+| F-55 | Hướng đọc ảnh toàn cuộn (xem từng đoạn 2026-11-15): trang đề chữ Hán nằm ở **bên phải**; đoạn có tường thành và đoàn người đầu hành trình (`VA-03`) nằm cách mép trái khoảng 82 đến 90% chiều dài; các làng và cầu đá ở khoảng 40 đến 75%; cảnh Thái Sơn (`VA-02`) ở khoảng 22 đến 25%; bên trái nó còn một đoạn có thị trấn có cổng và mặt nước tới mép trái. Cuộn đọc từ phải sang trái, nên lia từ phải sang trái | Ảnh | `images/VA-01` | Có (vị trí là ước lượng từ ảnh thu nhỏ; đo chính xác khi dựng) |
 
 ## 6. Điều chưa có
 - **Nguồn độc lập thật sự cho phần chuyện:** SRC-403, SRC-404 và SRC-406 cùng gốc dự án Met–Columbia (Hearn là người tư vấn và được trích); sách Hearn 2008, bản ghi Met và trang triển lãm 2002 chưa đọc được (SRC-405). Mọi dòng "Kể" mới có một gốc, hai tác giả.

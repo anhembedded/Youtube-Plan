@@ -11,7 +11,7 @@
 ## At a glance
 | | |
 | :--- | :--- |
-| Điều người xem được | Bắt đầu bằng một bí ẩn (ai dưới chiếc lọng vàng), đi dọc cuộn lụa gần mười bốn mét từ tường thành Tế Nam tới núi Thái, biết nó được vẽ thế nào và vì sao ít người thấy, và rời đi với một câu hỏi: điều gì được đưa vào cuộn tranh, điều gì bị bỏ ngoài mép lụa |
+| Điều người xem được | Bắt đầu bằng một bí ẩn (ai dưới chiếc lọng vàng), đi dọc cuộn lụa gần mười bốn mét từ tường thành Tế Nam tới Thái Sơn, biết nó được vẽ thế nào và vì sao ít người thấy, và rời đi với một câu hỏi: điều gì được đưa vào cuộn tranh, điều gì bị bỏ ngoài mép lụa |
 | Insight | Bức tranh ghi một chuyến đi, và theo một học giả, cũng cho thấy vị vua muốn được nhìn nhận thế nào (F-12, F-17) |
 | Chờ | Nguồn độc lập (PB-30); owner đọc to; thiết kế âm thanh: owner tạo SFX mới (SFX-34 đến SFX-47) và nghe thử nhạc nền đã chọn (D-117) |
 
@@ -27,7 +27,7 @@ Dữ kiện truy về [Facts.md](../Facts.md) (F-01 đến F-55; F-36 và F-37 t
 | Xu Yang (徐揚) | Từ Dương | XU YANG · TỪ DƯƠNG | Hán-Việt (bậc 2) | chưa chắc: cần kiểm |
 | Ji'nan (濟南) | Tế Nam | JI'NAN · TẾ NAM | Hán-Việt của tên thành phố (bậc 2) | thủ phủ tỉnh Sơn Đông (`F-16`) |
 | Shandong | Sơn Đông | SHANDONG · SƠN ĐÔNG | Tên tỉnh Trung Quốc quen dùng | |
-| Mount Tai (泰山) | Thái Sơn (lời đọc), núi Thái | MOUNT TAI · THÁI SƠN | Hán-Việt quen dùng | chưa chắc: cần kiểm |
+| Mount Tai (泰山) | Thái Sơn (cả trong lời đọc và trên hình; owner 2026-11-15: không nói "núi Thái") | MOUNT TAI · THÁI SƠN | Hán-Việt quen dùng | chưa chắc: cần kiểm |
 | Beijing | Bắc Kinh | BẮC KINH | Tên quen dùng | |
 | Grand Canal | Đại Vận Hà | GRAND CANAL · ĐẠI VẬN HÀ | Hán-Việt quen dùng | |
 | Yellow River / Yangzi River | Hoàng Hà / Trường Giang | HOÀNG HÀ / TRƯỜNG GIANG | Tên quen dùng | |
@@ -67,7 +67,7 @@ Mốc là **ước tính** (3,8 âm tiết/giây cộng giây lia và im lặng 
 | SC-18 (S) | 3:19–3:29 | Rồi đến tường thành Tế Nam. Cổng thành. Chiếc cầu đá. Đoàn kỵ binh. Những người dân đang đứng chờ bên ngoài thành. | [FX-02] `VA-01` lia tới đoạn tường thành, nối mượt sang `VA-03` [SND-18] | F-16, F-52, F-42 |
 | SC-19 (S) | 3:29–3:41 | Mọi thứ xuất hiện chậm rãi. Từng đoạn một. Không giống như nhìn một bức tranh treo trên tường. Mà giống như đang đi dọc theo một con đường. | [FX-02] `VA-03` trượt ra khỏi tường thành, nối vào `VA-01` đang lia chậm [SND-19] | chưa nguồn (h) |
 | SC-20 (S) | 3:41–4:11 | Càng mở. Người xem càng đi xa. Thành quách dần lùi lại phía sau. Làng mạc hiện ra. Ruộng đồng trải rộng. Những cây cầu nối tiếp nhau qua sông ngòi và kênh rạch. Rồi ở phía xa, trên đường chân trời, xuất hiện một ngọn núi. | [FX-02] `VA-01` lia liên tục từ khoảng 85% sang 30% chiều dài, dừng ở làng đông người và cầu đá [SND-20 SND-21] | F-50, F-55; chưa nguồn (i) |
-| SC-21 (S) | 4:11–4:24 | Đó là núi Thái. Một trong những ngọn núi linh thiêng nổi tiếng nhất Trung Hoa. Theo dự án nghiên cứu của Metropolitan và Đại học Columbia, phần cuối của cuộn tranh tập trung vào nơi này. | [FX-02] [FX-03] `VA-01` tới đoạn núi rồi nối mượt sang `VA-02`; chữ `MOUNT TAI · THÁI SƠN` [SND-22] | F-16, F-55; chưa nguồn (j) |
+| SC-21 (S) | 4:11–4:24 | Đó là Thái Sơn. Một trong những ngọn núi linh thiêng nổi tiếng nhất Trung Hoa. Theo dự án nghiên cứu của Metropolitan và Đại học Columbia, phần cuối của cuộn tranh tập trung vào nơi này. | [FX-02] [FX-03] `VA-01` tới đoạn núi rồi nối mượt sang `VA-02`; chữ `MOUNT TAI · THÁI SƠN` [SND-22] | F-16, F-55; chưa nguồn (j) |
 | SC-22 (S) | 4:24–4:43 | Những ngôi chùa. Những cổng nhiều lớp. Những con đường uốn quanh sườn núi. Ở chân núi, một nhóm người tụ tập quanh một bàn lễ. Tất cả đều gợi cảm giác rằng một nghi lễ trọng đại sắp diễn ra. | [FX-05] `VA-02` phóng từ chân núi lên dọc đường chùa [SND-23 SND-24] | F-53; chưa nguồn (k) |
 | SC-23 (C) | 4:43–5:05 | Nhưng điều thú vị là, theo dự án nghiên cứu ấy, Khang Hy không thực sự tiến hành nghi lễ tế núi tại đây. Vậy tại sao chuyến thăm ấy lại được đặt ở phần kết? Có lẽ bởi điều quan trọng không nằm ở việc nghi lễ có diễn ra hay không. Mà nằm ở việc hình ảnh ấy được lựa chọn để khép lại toàn bộ câu chuyện. | `VA-02` giữ toàn khung; mọi âm thanh nền tắt, chỉ còn tiếng phòng [SND-25] | F-17, F-16; chưa nguồn (l) |
 | SC-24 (C) | 5:05–5:14 | Và đó cũng là lúc một câu hỏi khác xuất hiện. Ai đã tạo nên tất cả những hình ảnh này? | [FX-09] `VA-01` kéo lùi toàn cuộn; câu hỏi giữ một nhịp lặng [SND-26] | F-13 |
@@ -178,7 +178,7 @@ Ruộng đồng trải rộng.
 Những cây cầu nối tiếp nhau qua sông ngòi và kênh rạch.
 Rồi ở phía xa, trên đường chân trời, xuất hiện một ngọn núi.
 
-Đó là núi Thái.
+Đó là Thái Sơn.
 Một trong những ngọn núi linh thiêng nổi tiếng nhất Trung Hoa.
 Theo dự án nghiên cứu của Metropolitan và Đại học Columbia, phần cuối của cuộn tranh tập trung vào nơi này.
 
@@ -262,7 +262,7 @@ Xem [Sound-Design.md](../Sound-Design.md): các lớp nền, tiếng chi tiết,
 | ID | Tài nguyên | Nguồn, giấy phép | Trạng thái |
 | :--- | :--- | :--- | :--- |
 | VA-01 | Cuộn ba toàn cuộn, nửa độ phân giải 28.125 × 1.429 px | Met `1979.5a–d`, miền công cộng (SRC-402) | Có trong `images/` |
-| VA-02 | Cuộn ba, cảnh núi Thái, 3001 × 1372 px | Met, miền công cộng | Có |
+| VA-02 | Cuộn ba, cảnh Thái Sơn, 3001 × 1372 px | Met, miền công cộng | Có |
 | VA-03 | Cuộn ba, chi tiết tường thành Tế Nam, 4000 × 3000 px | Met, miền công cộng | Có |
 | VA-04 | Cuộn ba cuộn lại cạnh hộp sơn mài | Met, miền công cộng | Có |
 | VA-05 | Bản đồ tuyến 1689, tám bước hiện dần (`VA-05_map-route-1689_step0` đến `step7`): bờ biển và hai sông, bảy thành phố, tuyến nối nét đứt, không biên giới (tự vẽ, `Original graphic`; kiểu nhãn bảo tàng, PRO-003) | Tự làm bằng `museum_plates.py` từ Natural Earth (miền công cộng, SRC-179, D-022) | Có |

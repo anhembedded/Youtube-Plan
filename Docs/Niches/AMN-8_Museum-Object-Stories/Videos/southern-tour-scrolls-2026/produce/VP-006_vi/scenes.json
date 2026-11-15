@@ -11,7 +11,8 @@
   "VA-03": "VA-03_kangxi-scroll3-1979.5-jinan-wall-detail.jpg",
   "VA-04": "VA-04_kangxi-scroll3-1979.5-lacquer-box-and-roll.jpg",
   "VA-09": "VA-09_qianlong-scroll4-1984.16-umbrella-detail.jpg",
-  "VA-11": "VA-11_wang-hui-2000.665.2-landscape-leaf-1692.jpg"
+  "VA-11": "VA-11_wang-hui-2000.665.2-landscape-leaf-1692.jpg",
+  "VA-24": "VA-24_scroll-overview-7-strips.jpg"
  },
  "sound_levels": {
   "SFX-34": -30,
@@ -147,19 +148,19 @@
    },
    "cameras": {
     "main": {
-     "picture": "VA-11",
+     "picture": "VA-01",
      "keys": [
       {
        "t": 0,
-       "x": 450,
-       "y": 410,
-       "w": 440
+       "x": 27400,
+       "y": 715,
+       "w": 800
       },
       {
        "t": "end",
-       "x": 450,
-       "y": 410,
-       "w": 400
+       "x": 21500,
+       "y": 715,
+       "w": 800
       }
      ]
     }
@@ -167,7 +168,7 @@
    "layers": [
     {
      "fx": "FX-02",
-     "picture": "VA-11",
+     "picture": "VA-01",
      "camera": "main"
     },
     {
@@ -210,13 +211,13 @@
      "keys": [
       {
        "t": 0,
-       "x": 2400,
+       "x": 21500,
        "y": 715,
        "w": 800
       },
       {
        "t": "end",
-       "x": 900,
+       "x": 15500,
        "y": 715,
        "w": 800
       }
@@ -273,13 +274,19 @@
      "keys": [
       {
        "t": 0,
-       "x": 27300,
+       "x": 15500,
+       "y": 715,
+       "w": 800
+      },
+      {
+       "t": 7,
+       "x": 15500,
        "y": 715,
        "w": 800
       },
       {
        "t": "end",
-       "x": 7000,
+       "x": 6800,
        "y": 715,
        "w": 800
       }
@@ -293,6 +300,14 @@
      "camera": "main"
     },
     {
+     "fx": "FX-01",
+     "picture": "VA-24",
+     "span": [
+      0.0,
+      6.5
+     ]
+    },
+    {
      "fx": "FX-07",
      "lines": [
       {
@@ -300,7 +315,7 @@
        "style": "accent"
       },
       {
-       "text": "Chuyến thăm núi Thái: lời tuyên bố của một vị vua",
+       "text": "Chuyến thăm Thái Sơn: lời tuyên bố của một vị vua",
        "style": "title"
       }
      ],

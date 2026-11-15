@@ -39,7 +39,7 @@
 | SC-18 (S) | 3:19–3:29 | tới tường thành, nối sang chi tiết | `VA-01`, `VA-03` | SND-18 |
 | SC-19 (S) | 3:29–3:41 | rời tường thành, nối vào cuộn đang lia chậm | `VA-03`, `VA-01` | SND-19 |
 | SC-20 (S) | 3:41–4:11 | lia dài 22 giây; dừng ở làng (39%) và cầu đá (55%) | `VA-01` | SND-20–21 |
-| SC-21 (S) | 4:11–4:24 | tới núi, nối sang cảnh núi Thái | `VA-01`, `VA-02` | SND-22 |
+| SC-21 (S) | 4:11–4:24 | tới núi, nối sang cảnh Thái Sơn | `VA-01`, `VA-02` | SND-22 |
 | SC-22 (S) | 4:24–4:43 | nghiêng từ chân núi lên chùa | `VA-02` | SND-23–24 |
 | SC-23 (C) | 4:43–5:05 | giữ toàn khung, tối nhẹ | `VA-02` | SND-25 |
 | SC-24 (C) | 5:05–5:14 | kéo lùi toàn cuộn, giữ một nhịp lặng | `VA-01` | SND-26 |
@@ -81,4 +81,4 @@ Tất cả là ảnh bảo tàng thật từ Open Access của Met, miền công
 - **Ảnh minh họa không làm bằng chứng:** hình VA-15 đến VA-23 chỉ gợi hình cho lời đọc; câu nào nói về chuyện thật của cuộn ba vẫn dựa vào ảnh cuộn ba (PB-24).
 
 ## 4. Video chuyển động
-Đã thử tìm video miền công cộng (Wikimedia Commons) cho núi Thái, mài mực, mở cuộn: lượt đầu không có kết quả phù hợp và máy chủ giới hạn lượt tìm; chưa tải video nào. Chuyển động trong bản dựng đến từ cú máy trên ảnh Met và đồ họa tự làm. Owner có thể tự quay (mài mực, tay mở cuộn giấy) hoặc cho tôi thử lại nguồn video sau.
+Đã thử tìm video miền công cộng (Wikimedia Commons) cho Thái Sơn, mài mực, mở cuộn: lượt đầu không có kết quả phù hợp và máy chủ giới hạn lượt tìm; chưa tải video nào. Chuyển động trong bản dựng đến từ cú máy trên ảnh Met và đồ họa tự làm. Owner có thể tự quay (mài mực, tay mở cuộn giấy) hoặc cho tôi thử lại nguồn video sau.

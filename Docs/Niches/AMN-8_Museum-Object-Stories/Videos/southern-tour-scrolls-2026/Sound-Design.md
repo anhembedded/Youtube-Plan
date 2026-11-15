@@ -56,7 +56,7 @@ Dùng lại sẵn có: `SFX-01` (kéo lùi), `SFX-02` (điểm nhấn câu hỏi
 ## 3. Âm thanh không được dùng (vì ngụ ý điều nguồn không nói)
 | Không dùng | Vì sao |
 | :--- | :--- |
-| Cồng chiêng, trống, tụng kinh hay nhạc nghi lễ ở núi Thái (SC-21 đến 24) | Nguồn nói Khang Hy không thực sự làm lễ tế (F-17): âm thanh nghi lễ sẽ nói điều ngược lại |
+| Cồng chiêng, trống, tụng kinh hay nhạc nghi lễ ở Thái Sơn (SC-21 đến 24) | Nguồn nói Khang Hy không thực sự làm lễ tế (F-17): âm thanh nghi lễ sẽ nói điều ngược lại |
 | Nhạc cung đình Trung Hoa giả, đàn nhị, sáo giả | Rập khuôn; nhạc nền bắt buộc, trợ lý đã chọn bài (D-117), owner nghe thử |
 | Đám đông reo hò, tiếng người nói, lời hô | Không có trong nguồn; cảnh dân chúng chỉ "đứng đợi" (F-42) |
 | Tiếng ngựa phi nước đại, tiếng binh khí | Nguồn và ảnh chỉ cho thấy đoàn đi, không có đánh nhau |
@@ -88,7 +88,7 @@ Trigger là cụm lời đọc (`at: {"say": …}` trong `scenes.json`, `docs/US
 | SND-19 | 19 | `SFX-47` bước chân trên đường đất | "đi dọc theo một con đường" | −30, loop tới SC-20 | Hình ảnh thành tiếng: người xem tự bước đi |
 | SND-20 | 20 | `SFX-44` suối-làng làm nền, thay `SFX-47` dần | "Làng mạc hiện ra" | −30, loop | Làng, cầu |
 | SND-21 | 20 | `SFX-42` gió núi dâng dần, thay nền trước | "xuất hiện một ngọn núi" | từ −38 lên −30 trong 6 s | Không gian mở ra |
-| SND-22 | 21 | `SFX-42` giữ; không thêm tiếng nào | "Đó là núi Thái" | −30 | Rộng và tĩnh |
+| SND-22 | 21 | `SFX-42` giữ; không thêm tiếng nào | "Đó là Thái Sơn" | −30 | Rộng và tĩnh |
 | SND-23 | 22 | `SFX-43` một tiếng chuông xa | "Những ngôi chùa" | −26, một lần duy nhất | Chi tiết gắn hình chùa |
 | SND-24 | 22 | `SFX-36` đám đông xa rất khẽ | "một nhóm người" | −36 | Nhóm người ở chân núi |
 | SND-25 | 23 | Tắt hết nền, nhạc dừng; chỉ `SFX-25` | "không thực sự tiến hành" | mờ ra 1 s; giữ im 2 s | Nguồn nói không tế: không có âm thanh nghi lễ |
@@ -115,7 +115,7 @@ Owner (chat, 2026-11-15): *"phần nhạc nền là phải có nhé"*, và có n
 | 4 đến 8 | `BGM-02`, −30 rồi −27 dB | giao nhau 3 s với `BGM-01` ở "hoàng đế Khang Hy"; đỉnh ở "bằng quyền lực" | Câu trả lời đầu tiên mở ra giai điệu; quy mô dâng |
 | 9 đến 11 | `BGM-01`, −38 dB dưới tiếng phòng | mờ ra ở "Ngày nay"; **cắt hẳn** ở "không để lại dấu vết nào", im 3 s, rồi trở lại −40 dB ở "Chúng ta biết nó ở đâu hôm nay" | Hiện tại, rồi khoảng trống của nguồn |
 | 12 đến 16 | `BGM-03`, −30 dB | vào ở "năm một nghìn sáu trăm tám mươi chín"; hạ còn −38 dB ở "Một học giả từng mô tả", tắt 1 s sau "thông điệp đó" | Hành trình; nhạc bước đều với nét bút trên bản đồ |
-| 17 đến 22 | `BGM-04`, −30 dB, dâng tới −27 dB | vào ở "mở cuộn tranh", đỉnh ở "Đó là núi Thái", hạ ở "Những ngôi chùa" | Được dẫn đi dọc cuộn; không gian mở dần |
+| 17 đến 22 | `BGM-04`, −30 dB, dâng tới −27 dB | vào ở "mở cuộn tranh", đỉnh ở "Đó là Thái Sơn", hạ ở "Những ngôi chùa" | Được dẫn đi dọc cuộn; không gian mở dần |
 | 23 đến 24 | Không nhạc | tắt ở "không thực sự tiến hành" (SND-25) | Nguồn nói không tế: không âm thanh nghi lễ; câu hỏi thứ hai đứng trong im lặng |
 | 25 đến 26 | `BGM-01`, −36 dB | vào ở "Theo bài viết trên Humanities" | Giọng điều tra: tò mò, không buồn |
 | 27 đến 29 | `BGM-05`, −32 dB, thưa | vào ở "Công việc ấy", dừng ở cuối SC-29 | Thủ công, riêng tư (mài mực, bút trên lụa) |
