@@ -9,6 +9,7 @@ from vidkit.core import Canvas, Ctx, Rect
 
 from ..contracts.card_painter import CardPainter
 from ..models.card_line import CardLine
+from .drawing import draw_spaced, measure_spaced
 
 __all__ = ["LabelCardPainter"]
 
@@ -35,16 +36,11 @@ class LabelCardPainter(CardPainter):
 
     @staticmethod
     def _measure_spaced(text: str, font, tracking: float) -> float:
-        space = round(font.size * tracking) if tracking > 0 else 0
-        return sum(font.getlength(c) + space for c in text) - space if text else 0.0
+        return measure_spaced(text, font, tracking)
 
     @staticmethod
     def _draw_spaced(d: ImageDraw.ImageDraw, xy: tuple[float, float], text: str, font, fill, tracking: float) -> None:
-        x, y = xy
-        space = round(font.size * tracking) if tracking > 0 else 0
-        for c in text:
-            d.text((x, y), c, font=font, fill=fill, anchor="lt")
-            x += font.getlength(c) + space
+        draw_spaced(d, xy, text, font, fill, tracking)
 
     def _rows(self, frame_size: tuple[int, int], ctx: Ctx, lines: Sequence[str | CardLine], size: int) -> list[tuple]:
         w, h = frame_size

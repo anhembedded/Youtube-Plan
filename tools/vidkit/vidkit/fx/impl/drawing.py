@@ -5,7 +5,28 @@ from PIL import Image, ImageDraw, ImageFilter
 
 from vidkit.core import Colour, VidkitError
 
-__all__ = ["check_box", "check_positive", "fade", "ease", "panel", "tint"]
+__all__ = ["check_box", "check_positive", "draw_spaced", "ease", "fade", "measure_spaced", "panel", "tint"]
+
+
+def measure_spaced(text: str, font, tracking: float) -> float:
+    """The width in pixels of `text` rendered with extra character tracking.
+
+    >>> measure_spaced("", None, 0.1)
+    0.0
+    """
+    if not text:
+        return 0.0
+    space = round(font.size * tracking) if tracking > 0 else 0
+    return sum(font.getlength(c) + space for c in text) - space
+
+
+def draw_spaced(d: ImageDraw.ImageDraw, xy: tuple[float, float], text: str, font, fill: tuple, tracking: float) -> None:
+    """Draws `text` on `d` with extra character spacing for letter tracking."""
+    x, y = xy
+    space = round(font.size * tracking) if tracking > 0 else 0
+    for c in text:
+        d.text((x, y), c, font=font, fill=fill, anchor="lt")
+        x += font.getlength(c) + space
 
 
 def ease(u: float) -> float:

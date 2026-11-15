@@ -4,13 +4,13 @@ from __future__ import annotations
 import dataclasses
 
 from vidkit.core import DictRegistry, Registry, Theme, VidkitError
-from vidkit.fx import (CARD_STYLES, CardLine, CardPainter, DetailGrid, FootageLayer, GridCell, Timeline, ImageLayer, InfoCard, LabelCardPainter, Loupe, MapJourney, MicroPush, PanTiltReveal, PanelCardPainter, QuestionCard, RidgeSnapper, ScaleBracket, SplitCompare, Spotlight, Track, TrackAnimation, TwoLayerCard)
+from vidkit.fx import (CARD_STYLES, CardLine, CardPainter, Dateline, DetailGrid, FootageLayer, GridCell, Timeline, ImageLayer, InfoCard, LabelCardPainter, Loupe, MapJourney, MicroPush, PanTiltReveal, PanelCardPainter, QuestionCard, RidgeSnapper, ScaleBracket, SourceTag, SplitCompare, Spotlight, Track, TrackAnimation, TwoLayerCard)
 from vidkit.scene import Layer
 
 from ..contracts.video_builder import LayerFactory
 from ..models.video_build import SceneScope
 
-__all__ = ["BracketFactory", "CardFactory", "FootageFactory", "GridFactory", "JourneyFactory", "LoupeFactory", "PanFactory", "PushFactory", "SpotlightFactory", "SplitFactory", "TimelineFactory", "TrackFactory", "standard_layer_registry"]
+__all__ = ["BracketFactory", "CardFactory", "DatelineFactory", "FootageFactory", "GridFactory", "JourneyFactory", "LoupeFactory", "PanFactory", "PushFactory", "SpotlightFactory", "SplitFactory", "SourceTagFactory", "TimelineFactory", "TrackFactory", "standard_layer_registry"]
 
 
 def need(spec: dict, key: str, scope: SceneScope):
@@ -258,18 +258,53 @@ class TimelineFactory(LayerFactory):
         return Timeline(entries, span_of(spec, scope), figure)
 
 
+class SourceTagFactory(LayerFactory):
+    """FX-19: `{"fx": "FX-19", "category": "record", "text": "NARA Record Group 472", "country": "HOA KỲ"}`.
+
+    >>> SourceTagFactory().make.__name__
+    'make'
+    """
+
+    def make(self, spec: dict, scope: SceneScope) -> Layer:
+        cat = need(spec, "category", scope)
+        text = need(spec, "text", scope)
+        country = str(spec.get("country", ""))
+        badge = spec.get("badge")
+        y = float(spec.get("y", 0.08))
+        x = float(spec["x"]) if "x" in spec else None
+        size = int(spec.get("size", 36))
+        return SourceTag(cat, text, span_of(spec, scope), country=country, badge=badge, y=y, x=x, size=size)
+
+
+class DatelineFactory(LayerFactory):
+    """FX-20: `{"fx": "FX-20", "text": "VỊNH BẮC BỘ · ĐÊM 2 THÁNG 8, 1964"}`.
+
+    >>> DatelineFactory().make.__name__
+    'make'
+    """
+
+    def make(self, spec: dict, scope: SceneScope) -> Layer:
+        text = need(spec, "text", scope)
+        y = float(spec.get("y", 0.12))
+        x = float(spec["x"]) if "x" in spec else None
+        size = int(spec.get("size", 42))
+        align = str(spec.get("align", "center"))
+        return Dateline(text, span_of(spec, scope), y=y, x=x, size=size, align=align)
+
+
 CARDS = (("FX-07", InfoCard), ("FX-09", QuestionCard), ("FX-10", TwoLayerCard))
 
 
 def standard_layer_registry(theme: Theme | None = None) -> Registry:
-    """The layer factories of the catalogue by effect ID (FX-01 to FX-10, FX-15 to FX-18); a new effect is one more `register` call (VK-14).
+    """The layer factories of the catalogue by effect ID (FX-01 to FX-10, FX-15 to FX-20); a new effect is one more `register` call (VK-14).
 
     >>> standard_layer_registry().names()[:3]
     ['FX-01', 'FX-02', 'FX-03']
     """
     registry = DictRegistry()
     for fx_id, factory in (("FX-01", PushFactory), ("FX-02", PanFactory), ("FX-03", SpotlightFactory), ("FX-04", BracketFactory), ("FX-05", LoupeFactory),
-                           ("FX-06", SplitFactory), ("FX-08", JourneyFactory), ("FX-15", TimelineFactory), ("FX-16", GridFactory), ("FX-17", FootageFactory), ("FX-18", TrackFactory)):
+                           ("FX-06", SplitFactory), ("FX-08", JourneyFactory), ("FX-15", TimelineFactory), ("FX-16", GridFactory), ("FX-17", FootageFactory),
+                           ("FX-18", TrackFactory), ("FX-19", SourceTagFactory), ("FX-20", DatelineFactory)):
         registry.register(fx_id, factory)
     painter = LabelCardPainter() if theme and theme.card_style == "label" else None
     for fx_id, card in CARDS:

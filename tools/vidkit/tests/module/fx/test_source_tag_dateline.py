@@ -1,0 +1,116 @@
+"""Module tests for FX-19 SourceTag and FX-20 Dateline (VK-70, CR-1, CR-2)."""
+from __future__ import annotations
+
+import unittest
+
+from tests.fakes.doubles import make_ctx
+from vidkit.core import PillowCanvas, Theme
+from vidkit.fx import Dateline, SourceTag
+
+
+class TestSourceTagModule(unittest.TestCase):
+    def test_cr1_changing_source_colours_changes_drawn_pixels(self):
+        """CR-1, VK-70: Changing theme source colors alters rendered pixels for each category."""
+        categories = [
+            ("testimony", "source_testimony", (36, 59, 85), (20, 100, 200)),
+            ("record", "source_record", (140, 74, 47), (200, 50, 50)),
+            ("photo", "source_photo", (70, 68, 62), (30, 30, 30)),
+            ("today", "source_today", (84, 102, 86), (10, 150, 50)),
+        ]
+        for cat, key, col1, col2 in categories:
+            theme1 = Theme(card_style="label", panel_opacity=1.0, **{key: col1})
+            theme2 = Theme(card_style="label", panel_opacity=1.0, **{key: col2})
+            ctx1, ctx2 = make_ctx(theme1), make_ctx(theme2)
+
+            tag = SourceTag(cat, "NARA Record Group", (0.0, 3.0), country="HOA KỲ")
+            canvas1 = PillowCanvas((1080, 1920), (200, 200, 200))
+            canvas2 = PillowCanvas((1080, 1920), (200, 200, 200))
+
+            tag.draw(canvas1, 1.0, ctx1)
+            tag.draw(canvas2, 1.0, ctx2)
+
+            bytes1 = canvas1.image.tobytes()
+            bytes2 = canvas2.image.tobytes()
+            self.assertNotEqual(bytes1, bytes2, f"Pixels did not change when altering {key} for category {cat}")
+
+    def test_cr2_minimum_font_sizes(self):
+        """CR-2, VK-70: Source tag text is >= 40 px in vertical (1080x1920) and >= 28 px in horizontal (1920x1080)."""
+        ctx = make_ctx(Theme(card_style="label"))
+        tag = SourceTag("record", "Bản đồ tác chiến MACV · Tháng 8/1964", (0.0, 3.0), country="HOA KỲ", size=32)
+
+        # Vertical 1080x1920
+        box_v, fonts_v, dims_v, lines_v = tag._layout((1080, 1920), ctx)
+        badge_f_v, country_f_v, detail_f_v = fonts_v
+        self.assertGreaterEqual(detail_f_v.size, 40, f"vertical detail font size {detail_f_v.size} < 40")
+        self.assertGreaterEqual(badge_f_v.size, 32, f"vertical badge font size {badge_f_v.size} < 32")
+
+        # Horizontal 1920x1080
+        box_h, fonts_h, dims_h, lines_h = tag._layout((1920, 1080), ctx)
+        badge_f_h, country_f_h, detail_f_h = fonts_h
+        self.assertGreaterEqual(detail_f_h.size, 28, f"horizontal detail font size {detail_f_h.size} < 28")
+        self.assertGreaterEqual(badge_f_h.size, 22, f"horizontal badge font size {badge_f_h.size} < 22")
+
+    def test_source_tag_bounds_and_rendering(self):
+        """VK-70: Bounds returns Rect inside span and canvas contains rendered content."""
+        ctx = make_ctx(Theme(card_style="label", panel_opacity=1.0))
+        tag = SourceTag("testimony", "Lời kể cựu binh", (1.0, 4.0), country="VIỆT NAM")
+
+        self.assertIsNone(tag.bounds(0.5, ctx, (1080, 1920)))
+        bounds = tag.bounds(2.0, ctx, (1080, 1920))
+        self.assertIsNotNone(bounds)
+        self.assertGreater(bounds.width, 100)
+        self.assertGreater(bounds.height, 50)
+
+        canvas = PillowCanvas((1080, 1920), (200, 200, 200))
+        tag.draw(canvas, 2.0, ctx)
+        # Check that canvas pixel at center of bounds has been altered
+        cx, cy = round(bounds.x0 + bounds.width / 2), round(bounds.y0 + bounds.height / 2)
+        px = canvas.image.getpixel((cx, cy))
+        self.assertNotEqual(px[:3], (200, 200, 200))
+
+
+class TestDatelineModule(unittest.TestCase):
+    def test_cr2_dateline_minimum_font_sizes(self):
+        """CR-2, VK-70: Dateline text is >= 40 px in vertical (1080x1920) and >= 28 px in horizontal (1920x1080)."""
+        ctx = make_ctx(Theme(card_style="label"))
+        dl = Dateline("VỊNH BẮC BỘ · ĐÊM 2 THÁNG 8, 1964", (0.0, 3.0), size=36)
+
+        # Vertical 1080x1920
+        box_v, font_v, text_v, stripe_v, pxh_v, pxv_v = dl._layout((1080, 1920), ctx)
+        self.assertGreaterEqual(font_v.size, 40, f"vertical font size {font_v.size} < 40")
+
+        # Horizontal 1920x1080
+        box_h, font_h, text_h, stripe_h, pxh_h, pxv_h = dl._layout((1920, 1080), ctx)
+        self.assertGreaterEqual(font_h.size, 28, f"horizontal font size {font_h.size} < 28")
+
+    def test_dateline_tracking_expands_width(self):
+        """VK-70: caps_tracking expands the rendered text width."""
+        theme_tracked = Theme(caps_tracking=0.20)
+        theme_untracked = Theme(caps_tracking=0.0)
+        ctx_tracked = make_ctx(theme_tracked)
+        ctx_untracked = make_ctx(theme_untracked)
+
+        dl = Dateline("VỊNH BẮC BỘ · ĐÊM 2 THÁNG 8, 1964", (0.0, 3.0))
+        box_t = dl._layout((1080, 1920), ctx_tracked)[0]
+        box_u = dl._layout((1080, 1920), ctx_untracked)[0]
+
+        width_tracked = box_t[2] - box_t[0]
+        width_untracked = box_u[2] - box_u[0]
+        self.assertGreater(width_tracked, width_untracked)
+
+    def test_dateline_alignments_and_card_styles(self):
+        """VK-70: Dateline supports center and left align, and label vs panel card styles."""
+        for style in ("label", "panel"):
+            ctx = make_ctx(Theme(card_style=style, panel_opacity=1.0))
+            for align in ("center", "left"):
+                dl = Dateline("HÀ NỘI · 1972", (0.0, 3.0), align=align)
+                canvas = PillowCanvas((1080, 1920), (50, 50, 50))
+                dl.draw(canvas, 1.5, ctx)
+                bounds = dl.bounds(1.5, ctx, (1080, 1920))
+                self.assertIsNotNone(bounds)
+                if align == "center":
+                    # Center should be roughly in the middle of frame
+                    card_center = bounds.x0 + bounds.width / 2
+                    self.assertAlmostEqual(card_center, 540, delta=20)
+                else:
+                    self.assertAlmostEqual(bounds.x0, ctx.theme.safe_left, delta=10)

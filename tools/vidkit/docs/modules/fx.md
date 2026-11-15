@@ -45,6 +45,8 @@ classDiagram
   Overlay <|-- InfoCard
   InfoCard <|-- QuestionCard
   InfoCard <|-- TwoLayerCard
+  Overlay <|-- SourceTag
+  Overlay <|-- Dateline
   CardPainter <|-- PanelCardPainter
   CardPainter <|-- LabelCardPainter
   InfoCard --> CardPainter
