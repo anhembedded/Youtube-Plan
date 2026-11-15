@@ -73,7 +73,7 @@
     "true_peak_db": -1.5
   },
   "bed_below_db": [
-    26.0,
+    18.0,
     30.0
   ],
   "focus_height": 0.5,
