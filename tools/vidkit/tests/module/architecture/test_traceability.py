@@ -82,6 +82,9 @@ KNOWN_DEFECTS = {
     "stale subtitles": (None, "EPIC-009S"),
     "backslash paths in a manifest": (None, "EPIC-009U"),
     "source line hidden under subtitles": ("test_regression_the_source_line_and_the_subtitles_are_never_in_the_same_place", None),
+    "letter-spaced capitals drawn from the top of each glyph's own ink: accents and the full stop off the baseline (EPIC-013G trial, 2026-11-15)": ("test_regression_letter_spaced_capitals_share_one_baseline", None),
+    "ruler timeline caption of a silence drawn over the footer on a landscape frame (EPIC-013G trial, 2026-11-15)": ("test_regression_ruler_caption_of_a_silence_never_sits_on_the_footer", None),
+    "map plate in a landscape frame: title cut, coast past the neatline, window stretched, city labels on one another (EPIC-013G trial, 2026-11-15)": ("test_regression_map_plate_in_a_landscape_frame_keeps_text_and_land_inside", None),
 }
 
 

@@ -95,7 +95,11 @@ class TestPackLoader(unittest.TestCase):
         pack = JsonNichePackLoader(ROOT).load("AMN-8")
         self.assertEqual((pack.lint.still_seconds, pack.lint.luma_floor, pack.lint.source_line, pack.lint.text_overlap), (3.0, 26.0, True, True))
         self.assertEqual((pack.assets.max_image_bytes, pack.focus_height, pack.loudness.lufs, pack.loudness.true_peak_db), (50 * 1024 * 1024, 0.5, -14.0, -1.5))
-        self.assertEqual((pack.theme, pack.font_family, pack.join.fx, pack.join.seconds), (Theme(), "BeVietnamPro", "FX-11", 0.5))
+        self.assertEqual((pack.font_family, pack.join.fx, pack.join.seconds), ("BeVietnamPro", "FX-11", 0.5))
+        self.assertEqual(pack.theme, Theme(background=(171, 171, 171), accent=(206, 175, 91), paper=(243, 240, 233), ink=(31, 31, 33), accent_deep=(150, 122, 52),
+                                           patina=(104, 114, 98), rule=(120, 120, 118), card_style="label", corner_radius=0, panel_opacity=1.0, pulse=False))
+        self.assertEqual(pack.fonts, {"sans": "BeVietnamPro-Regular.ttf", "sans_bold": "BeVietnamPro-Bold.ttf", "serif": "SourceSerif4-Regular.ttf",
+                                      "serif_semibold": "SourceSerif4-Semibold.ttf", "serif_italic": "SourceSerif4-It.ttf"})
         self.assertEqual((pack.voice.plan.sentence_gap, pack.voice.plan.scene_gap, pack.voice.plan.before_last), (0.45, 0.85, 1.1))
         self.assertEqual((pack.script.column, pack.script.dropped), (2, ("bỏ", "dropped")))
 

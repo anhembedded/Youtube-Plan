@@ -1,11 +1,11 @@
 """Small stateless drawing helpers shared by the effects."""
 from __future__ import annotations
 
-from PIL import Image, ImageDraw, ImageFilter
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 from vidkit.core import Colour, VidkitError
 
-__all__ = ["check_box", "check_positive", "draw_spaced", "ease", "fade", "measure_spaced", "panel", "tint"]
+__all__ = ["check_box", "check_positive", "draw_spaced", "ease", "fade", "measure_spaced", "panel", "tint", "wrap_text"]
 
 
 def measure_spaced(text: str, font, tracking: float) -> float:
@@ -21,12 +21,42 @@ def measure_spaced(text: str, font, tracking: float) -> float:
 
 
 def draw_spaced(d: ImageDraw.ImageDraw, xy: tuple[float, float], text: str, font, fill: tuple, tracking: float) -> None:
-    """Draws `text` on `d` with extra character spacing for letter tracking."""
+    """Draws `text` on `d` with extra character spacing for letter tracking; `xy` is the top left of the ink of the whole line.
+
+    Every glyph rests on one baseline, found from the whole line, so a capital with a tall accent or a full stop is never drawn from the top of its own ink
+    (the defect of the first trial frames, EPIC-013G).
+
+    >>> from PIL import Image
+    >>> im = Image.new("L", (80, 40)); draw_spaced(ImageDraw.Draw(im), (2, 2), "", ImageFont.load_default(), (255,), 0.1)
+    """
+    if not text:
+        return
     x, y = xy
     space = round(font.size * tracking) if tracking > 0 else 0
+    baseline = y - font.getbbox(text, anchor="ls")[1]
     for c in text:
-        d.text((x, y), c, font=font, fill=fill, anchor="lt")
+        d.text((x, baseline), c, font=font, fill=fill, anchor="ls")
         x += font.getlength(c) + space
+
+
+def wrap_text(text: str, font, max_width: float) -> list[str]:
+    """Breaks `text` at spaces into lines no wider than `max_width` pixels (a single word wider than that stays whole on its own line).
+
+    >>> wrap_text("", None, 100)
+    []
+    """
+    lines: list[str] = []
+    current = ""
+    for word in text.split():
+        trial = f"{current} {word}".strip()
+        if current and font.getlength(trial) > max_width:
+            lines.append(current)
+            current = word
+        else:
+            current = trial
+    if current:
+        lines.append(current)
+    return lines
 
 
 def ease(u: float) -> float:

@@ -9,7 +9,7 @@ from PIL import Image, ImageDraw
 from vidkit.core import Canvas, Ctx, MapSource, Rect, VidkitError
 from vidkit.scene import Layer
 
-from .drawing import draw_spaced, fade, measure_spaced
+from .drawing import draw_spaced, fade, measure_spaced, wrap_text
 
 __all__ = ["MapPlate"]
 
@@ -120,6 +120,51 @@ class MapPlate(Layer):
             return (round(w * 0.08), round(h * 0.18), round(w * 0.68), round(h * 0.88))
         return (round(w * 0.08), round(h * 0.28), round(w * 0.92), round(h * 0.86))
 
+    def fitted_box(self, size: tuple[int, int]) -> tuple[float, float, float, float]:
+        """The box the map is drawn in: the allotted box shrunk to the true shape of the window (a degree of longitude is `cos(latitude)` of a degree of
+        latitude) and centred, so the map is never stretched.
+
+        >>> MapPlate((0.0, 4.0), (103.0, 128.0, 27.0, 42.0)).fitted_box((1920, 1080))[0] > 0
+        True
+        """
+        bx0, by0, bx1, by1 = self._box_coords(*size)
+        lon0, lon1, lat0, lat1 = self._window
+        ratio = (lon1 - lon0) * math.cos(math.radians((lat0 + lat1) / 2)) / (lat1 - lat0)
+        bw, bh = bx1 - bx0, by1 - by0
+        nw, nh = (bh * ratio, bh) if bw / bh > ratio else (bw, bw / ratio)
+        cx, cy = (bx0 + bx1) / 2, (by0 + by1) / 2
+        return (cx - nw / 2, cy - nh / 2, cx + nw / 2, cy + nh / 2)
+
+    def _to_xy(self, size: tuple[int, int]):
+        x0, y0, x1, y1 = self.fitted_box(size)
+        lon0, lon1, lat0, lat1 = self._window
+        kx, ky = (x1 - x0) / (lon1 - lon0), (y1 - y0) / (lat1 - lat0)
+        return lambda lon, lat: (x0 + (lon - lon0) * kx, y0 + (lat1 - lat) * ky)
+
+    def label_rects(self, size: tuple[int, int], ctx: Ctx) -> list[tuple[float, float, float, float]]:
+        """The boxes of the place names as they are drawn, moved down where two would lie on one another, in the order of `places`.
+
+        >>> MapPlate((0.0, 4.0), (103.0, 128.0, 27.0, 42.0)).label_rects((1920, 1080), None)
+        []
+        """
+        if not self._places:
+            return []
+        k = size[0] / ctx.theme.reference_width
+        font = ctx.fonts.load_role("serif_semibold", max(14, round(18 * k)))
+        to_xy, gap, rects = self._to_xy(size), max(8, round(12 * k)), []
+        for p in self._places:
+            px, py = to_xy(p["lon"], p["lat"])
+            text = p["name"].upper()
+            tw = measure_spaced(text, font, 0.12)
+            x = px + gap if p["side"] in ("l", "left") else px - gap - tw
+            y = py - max(6, round(8 * k))
+            for _ in range(8):
+                if not any(x < r[2] and r[0] < x + tw and y < r[3] and r[1] < y + font.size for r in rects):
+                    break
+                y += font.size + 2
+            rects.append((x, y, x + tw, y + font.size))
+        return rects
+
     def _draw_land(self, d: ImageDraw.ImageDraw, ctx: Ctx, to_xy, a: float, k: float) -> None:
         if self._map_source is None:
             return
@@ -197,7 +242,8 @@ class MapPlate(Layer):
         draw_spaced(d, (sx + 2 * seg_km * km_px - 8, sy + max(8, round(12 * k))), f"{2 * seg_km}", sans_f, ctx.theme.ink + (round(255 * a),), 0.0)
         draw_spaced(d, (sx + 4 * seg_km * km_px - 14, sy + max(8, round(12 * k))), f"{4 * seg_km} km", sans_f, ctx.theme.ink + (round(255 * a),), 0.0)
 
-    def _draw_route_and_places(self, d: ImageDraw.ImageDraw, ctx: Ctx, to_xy, a: float, k: float) -> None:
+    def _draw_route_and_places(self, d: ImageDraw.ImageDraw, ctx: Ctx, size: tuple[int, int], a: float, k: float) -> None:
+        to_xy = self._to_xy(size)
         rw = max(1, round(ctx.theme.rule_weight * k))
         ink_c = ctx.theme.ink + (round(255 * a),)
         if len(self._route) > 1:
@@ -210,13 +256,11 @@ class MapPlate(Layer):
                     d.line((p1[0] + (p2[0] - p1[0]) * u1, p1[1] + (p2[1] - p1[1]) * u1,
                             p1[0] + (p2[0] - p1[0]) * u2, p1[1] + (p2[1] - p1[1]) * u2), fill=ink_c, width=max(2, rw + 1))
         place_f = ctx.fonts.load_role("serif_semibold", max(14, round(18 * k)))
-        for p in self._places:
+        for p, rect in zip(self._places, self.label_rects(size, ctx)):
             px, py = to_xy(p["lon"], p["lat"])
             r = max(4, round(6 * k))
             d.ellipse((px - r, py - r, px + r, py + r), fill=ctx.theme.accent + (round(255 * a),), outline=ink_c, width=rw)
-            dx = max(8, round(12 * k)) if p["side"] in ("l", "left") else -max(8, round(12 * k))
-            lx = px + dx if p["side"] in ("l", "left") else px + dx - measure_spaced(p["name"].upper(), place_f, 0.12)
-            draw_spaced(d, (lx, py - max(6, round(8 * k))), p["name"].upper(), place_f, ink_c, 0.12)
+            draw_spaced(d, (rect[0], rect[1]), p["name"].upper(), place_f, ink_c, 0.12)
 
     def draw(self, canvas: Canvas, t: float, ctx: Ctx) -> None:
         a = self.amount(t)
@@ -231,24 +275,28 @@ class MapPlate(Layer):
         d.rounded_rectangle(plate_box, radius=round(ctx.theme.corner_radius * k),
                             fill=ctx.theme.paper + (round(255 * a * ctx.theme.panel_opacity),),
                             outline=ctx.theme.rule + (round(220 * a),), width=rw)
-        box = self._box_coords(w, h)
-        x0, y0, x1, y1 = box
-        lon0, lon1, lat0, lat1 = self._window
-        kx, ky = (x1 - x0) / (lon1 - lon0), (y1 - y0) / (lat1 - lat0)
-        to_xy = lambda lon, lat: (x0 + (lon - lon0) * kx, y0 + (lat1 - lat) * ky)
-        d.rectangle(box, fill=ctx.theme.paper + (round(255 * a),), outline=ctx.theme.ink + (round(255 * a),), width=rw)
-        self._draw_land(d, ctx, to_xy, a, k)
-        self._draw_borders(d, ctx, to_xy, a, k)
+        box = self.fitted_box((w, h))
+        to_xy = self._to_xy((w, h))
+        ink = ctx.theme.ink + (round(255 * a),)
+        d.rectangle(box, fill=ctx.theme.paper + (round(255 * a),), outline=ink, width=rw)
+        coast = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+        cd = ImageDraw.Draw(coast)
+        self._draw_land(cd, ctx, to_xy, a, k)
+        self._draw_borders(cd, ctx, to_xy, a, k)
+        inner = (math.ceil(box[0]) + rw, math.ceil(box[1]) + rw, math.floor(box[2]) - rw + 1, math.floor(box[3]) - rw + 1)
+        layer.alpha_composite(coast.crop(inner), dest=inner[:2])
         if self._graticule:
             self._draw_graticules(d, ctx, box, a, k)
         self._draw_scale_bar(d, ctx, box, a, k)
-        self._draw_route_and_places(d, ctx, to_xy, a, k)
-        self._draw_labels(d, ctx, w, h, x1, a, k)
+        self._draw_route_and_places(d, ctx, (w, h), a, k)
+        self._draw_labels(d, ctx, w, h, self._box_coords(w, h)[2], a, k)
         canvas.composite(layer)
 
     def _draw_labels(self, d: ImageDraw.ImageDraw, ctx: Ctx, w: int, h: int, x1: float, a: float, k: float) -> None:
-        head_x = round(x1 + max(20, round(30 * k))) if w > h else round(w * 0.08)
+        pad = max(20, round(30 * k))
+        head_x = round(x1 + pad) if w > h else round(w * 0.08)
         head_y = round(h * 0.18) if w > h else round(h * 0.15)
+        room = max(round(w * 0.95) - pad - head_x, 1)
         if self._fig:
             fig_f = ctx.fonts.load_role("sans_bold", max(16, round(20 * k)))
             draw_spaced(d, (head_x, head_y), self._fig.upper(), fig_f, ctx.theme.accent_deep + (round(255 * a),), ctx.theme.caps_tracking)
@@ -256,11 +304,14 @@ class MapPlate(Layer):
         if self._title:
             min_f = 40 if h > w else 28
             title_f = ctx.fonts.load_role("serif_semibold", max(min_f, round(36 * k)))
-            d.text((head_x, head_y), self._title, font=title_f, fill=ctx.theme.ink + (round(255 * a),), anchor="lt")
-            head_y += round(title_f.size * 1.35)
+            for line in wrap_text(self._title, title_f, room):
+                d.text((head_x, head_y), line, font=title_f, fill=ctx.theme.ink + (round(255 * a),), anchor="lt")
+                head_y += round(title_f.size * 1.35)
         if self._subtitle:
             sub_f = ctx.fonts.load_role("serif", max(16, round(20 * k)))
-            d.text((head_x, head_y), self._subtitle, font=sub_f, fill=ctx.theme.rule + (round(255 * a),), anchor="lt")
+            for line in wrap_text(self._subtitle, sub_f, room):
+                d.text((head_x, head_y), line, font=sub_f, fill=ctx.theme.rule + (round(255 * a),), anchor="lt")
+                head_y += round(sub_f.size * 1.35)
         if self._footer:
             foot_f = ctx.fonts.load_role("sans_bold", max(12, round(16 * k)))
             draw_spaced(d, (round(w * 0.94) - measure_spaced(self._footer.upper(), foot_f, 0.15), round(h * 0.89)),

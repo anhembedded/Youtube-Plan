@@ -212,6 +212,37 @@ class RulerTimeline(Layer):
             tw = sil_f.getlength(sil["label"])
             d.text(((x1 + x2 - tw) / 2, sy + max(18, round(24 * k))), sil["label"], font=sil_f, fill=ctx.theme.ink + (round(255 * a),), anchor="lt")
 
+    def _caption_rects(self, ctx: Ctx, xa: float, xb: float, ry: float, k: float) -> list[tuple[float, float, float, float]]:
+        """The boxes (x0, y0, x1, y1) of the captions under the silences and of the labels of the dimension lines: what the footer must keep clear of."""
+        rects = []
+        sil_f = ctx.fonts.load_role("serif_italic", max(18, round(24 * k)))
+        for sil in self._silences:
+            x1, x2 = self._year_to_x(sil["start"], xa, xb, k), self._year_to_x(sil["end"], xa, xb, k)
+            tw, top = sil_f.getlength(sil["label"]), ry + max(76, round(104 * k)) + max(18, round(24 * k))
+            rects.append(((x1 + x2 - tw) / 2, top, (x1 + x2 + tw) / 2, top + sil_f.size * 1.3))
+        dim_f = ctx.fonts.load_role("serif_italic", max(18, round(24 * k)))
+        for dim in self._dimensions:
+            x1, x2 = self._year_to_x(dim["start"], xa, xb, k), self._year_to_x(dim["end"], xa, xb, k)
+            tw, top = dim_f.getlength(dim["label"]), ry + max(70, round(96 * k)) + max(8, round(12 * k))
+            rects.append(((x1 + x2 - tw) / 2, top, (x1 + x2 + tw) / 2, top + dim_f.size * 1.3))
+        return rects
+
+    def _draw_footer(self, d: ImageDraw.ImageDraw, ctx: Ctx, size: tuple[int, int], ruler: tuple[float, float, float], k: float, a: float) -> None:
+        """The channel name at the bottom of the plate: at the right edge, or at the left edge when a caption would lie on it (the first free place wins)."""
+        if not self._footer:
+            return
+        w, h = size
+        xa, xb, ry = ruler
+        foot_f = ctx.fonts.load_role("sans_bold", max(14, round(16 * k)))
+        text = self._footer.upper()
+        fw, y = measure_spaced(text, foot_f, 0.15), round(h * 0.83)
+        taken = self._caption_rects(ctx, xa, xb, ry, k)
+        gap = max(8, round(12 * k))
+        for x in (xb - fw, xa):
+            if not any(x - gap < r[2] and r[0] < x + fw + gap and y - gap < r[3] and r[1] < y + foot_f.size + gap for r in taken):
+                break
+        draw_spaced(d, (x, y), text, foot_f, ctx.theme.rule + (round(255 * a),), 0.15)
+
     def draw(self, canvas: Canvas, t: float, ctx: Ctx) -> None:
         a = self.amount(t)
         if a <= 0:
@@ -232,8 +263,5 @@ class RulerTimeline(Layer):
         self._draw_events(d, ctx, xa, xb, ry, k, a)
         self._draw_dimensions(d, ctx, xa, xb, ry, k, a)
         self._draw_silences(d, ctx, xa, xb, ry, k, a)
-        if self._footer:
-            foot_f = ctx.fonts.load_role("sans_bold", max(14, round(16 * k)))
-            draw_spaced(d, (xb - measure_spaced(self._footer.upper(), foot_f, 0.15), round(h * 0.83)),
-                        self._footer.upper(), foot_f, ctx.theme.rule + (round(255 * a),), 0.15)
+        self._draw_footer(d, ctx, (w, h), (xa, xb, ry), k, a)
         canvas.composite(layer)
