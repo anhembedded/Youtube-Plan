@@ -245,10 +245,23 @@ Xem [Sound-Design.md](../Sound-Design.md): các lớp nền, tiếng chi tiết,
 | VA-04 | Cuộn ba cuộn lại cạnh hộp sơn mài | Met, miền công cộng | Có |
 | VA-05 | Bản đồ tuyến 1689 và đường cong Bắc Kinh tới New York (tự vẽ, không biên giới, `Original graphic`) | Tự làm từ Natural Earth (D-022) | Chưa làm |
 | VA-06 | Sơ đồ ba bước nháp, duyệt, bản chính (tự vẽ) | Tự làm | Chưa làm |
-| VA-07 | Chi tiết lụa và nét vẽ cuộn ba (cắt từ ảnh phụ Met) | Met, miền công cộng | Chọn ảnh khi kiểm PB-24 |
+| VA-07 | Nét vẽ người và ngựa (ô cắt từ ảnh cuộn ba, VA-03) | Met, miền công cộng | Có |
 | VA-08 | Dải thời gian 1689 đến 1770 (tự vẽ) | Tự làm | Chưa làm |
-| VA-09 | Cuộn bốn (Càn Long), ảnh Met | Met `1984.16a–c`, miền công cộng (SRC-402) | Chưa tải vào repo |
-| VA-10 | Cuộn sáu (Càn Long), ảnh Met | Met `1988.350a–d`, miền công cộng (SRC-402) | Chưa tải vào repo |
+| VA-09 | Cuộn bốn (Càn Long), chi tiết người dưới lọng vàng, 4000 × 3001 px | Met `1984.16a–c`, miền công cộng (SRC-402) | Có |
+| VA-10 | Cuộn sáu, chi tiết thuyền lớn, 4000 × 1710 px | Met `1988.350a–d`, miền công cộng | Có |
+| VA-11 | Vương Huy, một trang *Landscapes after old masters* (1692), 900 × 820 px | Met `2000.665.2a–p`, miền công cộng (SRC-408) | Có (dùng nhỏ) |
+| VA-12 | Cuộn sáu, đoàn qua cổng thành, 4000 × 1924 px | Met, miền công cộng | Có |
+| VA-13 | Cuộn bốn, thuyền buồm trên nước, 3725 × 1741 px | Met, miền công cộng | Có |
+| VA-14 | Mặt lụa (ô cắt từ ảnh cuộn ba) | Met, miền công cộng | Có |
+| VA-15 | Chân dung Khang Hy (tên theo hồ sơ Met), 2556 × 4000 px | Met `42.141.2`, miền công cộng (SRC-408) | Có, minh họa |
+| VA-16 | *Horsemanship Competition…* (1662): cờ và đội hình | Met `2002.328`, miền công cộng (SRC-408) | Có, minh họa |
+| VA-17 | *Horsemanship Competition…* (1662): kỵ binh bắn cung | Met `2002.328` | Có, minh họa |
+| VA-18 | *Ten Thousand Miles along the Yellow River*: khung màu khoáng xanh | Met `2006.272a, b`, miền công cộng (SRC-408) | Có, minh họa |
+| VA-19 | *Ten Thousand Miles along the Yellow River*: sông uốn | Met `2006.272a, b` | Có, minh họa |
+| VA-20 | In mộc bản *A Record of Tiger Hill in Suzhou* | Met `2025.373`, miền công cộng (SRC-408) | Có, minh họa |
+| VA-21 | Nghiên mực *Ink pallet* | Met `2015.500.6.20`, miền công cộng (SRC-408) | Có, minh họa |
+| VA-22 | *Inkstone with Bamboo Design* | Met `1981.120.1a–c`, miền công cộng (SRC-408) | Có, minh họa |
+| VA-23 | Tranh mực trên giấy, *Landscapes* của Đới Bản Hiếu | Met `1989.142a–l`, miền công cộng (SRC-408) | Có, minh họa |
 
 Địa chỉ ảnh của Met ở [`evidence/image-urls.json`](../evidence/image-urls.json).
 
