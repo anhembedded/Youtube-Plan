@@ -5,7 +5,7 @@ import argparse
 import sys
 from pathlib import Path
 
-from vidkit.assets import FileFontSource, ImageStore
+from vidkit.assets import CachedNaturalEarthSource, FileFontSource, ImageStore
 from vidkit.audio import MarkdownScriptVoiceReader, SrtReader, SrtWriter, WordSceneAligner
 from vidkit.core import Ctx, FocusCropPlanner, PaddedLanczosSampler, PillowFrameBlender, PillowTextRenderer, PlannedCameraFactory, SmoothStep, VidkitError
 from vidkit.media import EncodeProfile, FfmpegEncoder, FfmpegFootageSource, FfmpegInfoProbe, FfmpegLevelMeter, FfmpegSoundMixer, FfprobeProbe, FallbackProbe
@@ -48,7 +48,7 @@ def compose_video(project, pack, accel: str = "auto"):
     """
     ctx = Ctx(pack.theme, FileFontSource(pack.font_family, fonts=pack.fonts, niche_dir=pack.niche_dir), ConsoleReporter(), PillowTextRenderer())
     builder = ProjectVideoBuilder(ImageStore(pack.assets.max_image_bytes), SrtReader(), MarkdownScriptVoiceReader(pack.script.heading, pack.script.name_pattern, pack.script.column),
-                                  WordSceneAligner(), standard_layer_registry(pack.theme), standard_transition_registry(), make_sampler(accel), make_blender(accel),
+                                  WordSceneAligner(), standard_layer_registry(pack.theme, CachedNaturalEarthSource()), standard_transition_registry(), make_sampler(accel), make_blender(accel),
                                   PlannedCameraFactory(FocusCropPlanner(pack.focus_height, project.height), SmoothStep()), CumulativeBoundary(), FfmpegLevelMeter(), pack,
                                   PolicyMapChecker(pack.map), FfmpegFootageSource(Path(project.folder) / "build" / "footage"))
     return builder.build(project), ctx, RuleLinter(lint_rules(pack, ctx))

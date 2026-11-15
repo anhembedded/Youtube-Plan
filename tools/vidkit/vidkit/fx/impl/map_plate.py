@@ -41,6 +41,8 @@ def _validate_window_and_policy(window: tuple[float, float, float, float], borde
     for name, a, b, c, d in NO_GO:
         if lon0 < b and lon1 > a and lat0 < d and lat1 > c:
             raise VidkitError(f"map window ({window}) reaches {name} (D-022)", fix="adjust window coordinates or zoom level")
+    if not (-89.0 <= lat0 and lat1 <= 89.0):
+        raise VidkitError(f"map window {window} reaches the poles", fix="keep both latitudes between -89 and 89 degrees")
     if border_policy not in ("none", "dashed"):
         raise VidkitError(f"invalid border_policy {border_policy!r}", fix="use 'none' or 'dashed'")
 
@@ -284,7 +286,8 @@ class MapPlate(Layer):
         self._draw_land(cd, ctx, to_xy, a, k)
         self._draw_borders(cd, ctx, to_xy, a, k)
         inner = (math.ceil(box[0]) + rw, math.ceil(box[1]) + rw, math.floor(box[2]) - rw + 1, math.floor(box[3]) - rw + 1)
-        layer.alpha_composite(coast.crop(inner), dest=inner[:2])
+        if inner[2] > inner[0] and inner[3] > inner[1]:
+            layer.alpha_composite(coast.crop(inner), dest=inner[:2])
         if self._graticule:
             self._draw_graticules(d, ctx, box, a, k)
         self._draw_scale_bar(d, ctx, box, a, k)

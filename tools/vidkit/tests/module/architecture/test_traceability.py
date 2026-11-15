@@ -85,6 +85,9 @@ KNOWN_DEFECTS = {
     "letter-spaced capitals drawn from the top of each glyph's own ink: accents and the full stop off the baseline (EPIC-013G trial, 2026-11-15)": ("test_regression_letter_spaced_capitals_share_one_baseline", None),
     "ruler timeline caption of a silence drawn over the footer on a landscape frame (EPIC-013G trial, 2026-11-15)": ("test_regression_ruler_caption_of_a_silence_never_sits_on_the_footer", None),
     "map plate in a landscape frame: title cut, coast past the neatline, window stretched, city labels on one another (EPIC-013G trial, 2026-11-15)": ("test_regression_map_plate_in_a_landscape_frame_keeps_text_and_land_inside", None),
+    "plate map in a real scene had no land: the factory never gave `MapPlate` a map source (EPIC-013G review, 2026-11-15)": ("test_regression_the_plate_map_gets_its_land_from_the_map_source_of_the_build", None),
+    "long dateline ran past the right edge of a vertical frame (EPIC-013G review, 2026-11-15)": ("test_regression_a_long_dateline_stays_inside_a_vertical_frame", None),
+    "last note of the ruler timeline cut by the frame edge (EPIC-013G review, 2026-11-15)": ("test_regression_the_last_note_of_a_ruler_timeline_stays_inside_the_plate", None),
 }
 
 

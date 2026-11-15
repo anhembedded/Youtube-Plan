@@ -98,3 +98,46 @@ class TestLabelLayoutRegressions(unittest.TestCase):
         for i, a in enumerate(rects):
             for b in rects[i + 1:]:
                 self.assertFalse(_overlap(a, b), f"labels {a} and {b} lie on one another")
+
+
+class TestSecondTrialRegressions(unittest.TestCase):
+    def test_regression_the_plate_map_gets_its_land_from_the_map_source_of_the_build(self):
+        """EPIC-013G review, owner 2026-11-15: `JourneyFactory` built `MapPlate` without a `map_source`, so a real scene had no land and no borders; the factory now
+        carries the source the composition root gives it (VK-72)."""
+        from tests.fakes.doubles import FakeMapSource as Fake
+        from vidkit.project.impl.layer_factories import JourneyFactory
+        from vidkit.project.models.video_build import SceneScope
+        spec = {"fx": "FX-08", "style": "plate", "window": [110.0, 120.0, 30.0, 38.0], "span": [0, 3]}
+        class _Moment:
+            def at(self, scene, moment):
+                return float(moment)
+        scope = SceneScope("SC-1", "", 3.0, (1080, 1920), {}, {}, None, None, None, _Moment())
+        ctx = _ctx()
+        pictures = []
+        for source in (None, Fake()):
+            canvas = PillowCanvas((1080, 1920), (171, 171, 171))
+            JourneyFactory(source).make(spec, scope).draw(canvas, 1.5, ctx)
+            pictures.append(canvas.image.tobytes())
+        self.assertNotEqual(pictures[0], pictures[1], "a source changes nothing: the plate still draws no land")
+
+    def test_regression_a_long_dateline_stays_inside_a_vertical_frame(self):
+        """EPIC-013G review, owner 2026-11-15: a long dateline ran past the right edge of a 1080 x 1920 frame; it now shrinks and shifts to stay inside (VK-70)."""
+        from vidkit.fx import Dateline
+        ctx = _ctx()
+        canvas = PillowCanvas((1080, 1920), (171, 171, 171))
+        d = Dateline("VỊNH BẮC BỘ · ĐÊM 2 THÁNG 8, 1964 · HAI NGÀY SAU", (0.0, 3.0))
+        d.draw(canvas, 1.5, ctx)
+        rect = d.bounds(1.5, ctx, (1080, 1920))
+        self.assertGreaterEqual(rect.x0, 0)
+        self.assertLessEqual(rect.x1, 1080)
+
+    def test_regression_the_last_note_of_a_ruler_timeline_stays_inside_the_plate(self):
+        """EPIC-013G review, owner 2026-11-15: the note of an event near the right end of the ruler was cut by the edge of the frame; it is now moved back inside
+        the ruler's width (VK-71)."""
+        ctx = _ctx()
+        for size in ((1920, 1080), (1080, 1920)):
+            canvas = PillowCanvas(size, (242, 239, 233))
+            events = [{"year": 1979, "label": "1979", "note": "Met mua cuộn ba về bảo tàng ở New York", "level": 0}]
+            RulerTimeline((0.0, 4.0), 1680, 1990, title="T", events=events).draw(canvas, 2.0, ctx)
+            ink = _ink_box(canvas.image.convert("L").point(lambda v: 255 - v), (round(size[0] * 0.95), 0, size[0], size[1]))
+            self.assertIsNone(ink, f"note ink past the ruler's right end on {size}")

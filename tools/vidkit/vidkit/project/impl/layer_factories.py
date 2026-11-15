@@ -3,7 +3,7 @@ from __future__ import annotations
 
 import dataclasses
 
-from vidkit.core import DictRegistry, Registry, Theme, VidkitError
+from vidkit.core import DictRegistry, MapSource, Registry, Theme, VidkitError
 from vidkit.fx import (CARD_STYLES, CardLine, CardPainter, Dateline, DetailGrid, FootageLayer, GridCell, Timeline, ImageLayer, InfoCard, LabelCardPainter, Loupe, MapJourney, MapPlate, MicroPush, PanTiltReveal, PanelCardPainter, QuestionCard, RidgeSnapper, RulerTimeline, ScaleBracket, SourceTag, SplitCompare, Spotlight, Track, TrackAnimation, TwoLayerCard)
 from vidkit.scene import Layer
 
@@ -160,9 +160,14 @@ class CardFactory(LayerFactory):
 class JourneyFactory(LayerFactory):
     """FX-08: `{"fx": "FX-08", "camera": "main", "points": [[x, y], ...], "draw_seconds": 2.0}` or museum map plate.
 
+    The plate gets the `map_source` this factory was given (land and borders); without one it draws no land (the defect of the first real scene, EPIC-013G).
+
     >>> JourneyFactory().make.__name__
     'make'
     """
+
+    def __init__(self, map_source: MapSource | None = None) -> None:
+        self._map_source = map_source
 
     def make(self, spec: dict, scope: SceneScope) -> Layer:
         if spec.get("style") == "plate" or "window" in spec or "plate" in spec:
@@ -170,8 +175,7 @@ class JourneyFactory(LayerFactory):
         points = [(float(x), float(y)) for x, y in need(spec, "points", scope)]
         return MapJourney(scope.cameras[need(spec, "camera", scope)], points, span_of(spec, scope), draw_seconds=float(spec.get("draw_seconds", 2.0)))
 
-    @staticmethod
-    def _make_plate(spec: dict, scope: SceneScope) -> Layer:
+    def _make_plate(self, spec: dict, scope: SceneScope) -> Layer:
         window = tuple(float(v) for v in need(spec, "window", scope))
         places = spec.get("places", ())
         route = spec.get("route", spec.get("points", ()))
@@ -183,7 +187,7 @@ class JourneyFactory(LayerFactory):
         footer = str(spec.get("footer", ""))
         source = str(spec.get("source", "Natural Earth"))
         map_box = tuple(float(v) for v in spec["map_box"]) if "map_box" in spec else None
-        return MapPlate(span_of(spec, scope), window, places=places, route=route,
+        return MapPlate(span_of(spec, scope), window, map_source=self._map_source, places=places, route=route,
                         rivers=rivers, border_policy=border_policy, fig=fig, title=title,
                         subtitle=subtitle, footer=footer, source=source, map_box=map_box)
 
@@ -339,7 +343,7 @@ class DatelineFactory(LayerFactory):
 CARDS = (("FX-07", InfoCard), ("FX-09", QuestionCard), ("FX-10", TwoLayerCard))
 
 
-def standard_layer_registry(theme: Theme | None = None) -> Registry:
+def standard_layer_registry(theme: Theme | None = None, map_source: MapSource | None = None) -> Registry:
     """The layer factories of the catalogue by effect ID (FX-01 to FX-10, FX-15 to FX-20); a new effect is one more `register` call (VK-14).
 
     >>> standard_layer_registry().names()[:3]
@@ -347,9 +351,10 @@ def standard_layer_registry(theme: Theme | None = None) -> Registry:
     """
     registry = DictRegistry()
     for fx_id, factory in (("FX-01", PushFactory), ("FX-02", PanFactory), ("FX-03", SpotlightFactory), ("FX-04", BracketFactory), ("FX-05", LoupeFactory),
-                           ("FX-06", SplitFactory), ("FX-08", JourneyFactory), ("FX-15", TimelineFactory), ("FX-16", GridFactory), ("FX-17", FootageFactory),
+                           ("FX-06", SplitFactory), ("FX-15", TimelineFactory), ("FX-16", GridFactory), ("FX-17", FootageFactory),
                            ("FX-18", TrackFactory), ("FX-19", SourceTagFactory), ("FX-20", DatelineFactory)):
         registry.register(fx_id, factory)
+    registry.register("FX-08", lambda: JourneyFactory(map_source))
     painter = LabelCardPainter() if theme and theme.card_style == "label" else None
     for fx_id, card in CARDS:
         registry.register(fx_id, lambda card=card, painter=painter: CardFactory(card, painter=painter))

@@ -179,6 +179,7 @@ class RulerTimeline(Layer):
             draw_spaced(d, (ex, top - max(6, round(8 * k))), ev["label"].upper(), lab_f, ctx.theme.ink + (round(255 * a),), ctx.theme.caps_tracking)
             if ev["note"]:
                 nx = x + dx if side not in ("right", "r") else x + dx - note_f.getlength(ev["note"])
+                nx = max(xa, min(nx, xb - note_f.getlength(ev["note"])))
                 d.text((nx, top + max(16, round(22 * k))), ev["note"], font=note_f, fill=ctx.theme.ink + (round(255 * a),), anchor="lt")
 
     def _draw_dimensions(self, d: ImageDraw.ImageDraw, ctx: Ctx, xa: float, xb: float, ry: float, k: float, a: float) -> None:

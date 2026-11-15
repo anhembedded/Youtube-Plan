@@ -6,7 +6,7 @@ from PIL import Image, ImageDraw
 from vidkit.core import Canvas, Ctx, Rect, VidkitError
 
 from ..contracts.overlay import Overlay
-from .drawing import draw_spaced, fade, measure_spaced
+from .drawing import draw_spaced, fade, measure_spaced, wrap_text
 
 __all__ = ["Dateline"]
 
@@ -52,17 +52,24 @@ class Dateline(Overlay):
         k = w / ctx.theme.reference_width
         min_font = 28 if w > h else 40
         fs = max(min_font, round(self._size * k))
-        font = ctx.fonts.load_role("sans_bold", fs)
-
         text_upper = self._text.upper()
-        tw = measure_spaced(text_upper, font, ctx.theme.caps_tracking)
+        pad_side = max(20, round(28 * k))
+        room = w - 2 * max(round(ctx.theme.safe_left * k), 8) - 2 * pad_side
+        while True:
+            font = ctx.fonts.load_role("sans_bold", fs)
+            tw = measure_spaced(text_upper, font, ctx.theme.caps_tracking)
+            if tw <= room or fs <= min_font:
+                break
+            fs = max(min_font, fs - 2)
+        lines = wrap_text(text_upper, font, room / (1.0 + ctx.theme.caps_tracking)) if tw > room else [text_upper]
+        tw = max(measure_spaced(line, font, ctx.theme.caps_tracking) for line in lines)
         th = round(fs * 1.30)
 
         pad_h = max(20, round(28 * k))
         pad_v = max(12, round(16 * k))
         stripe_w = max(4, round(5 * k)) if ctx.theme.card_style == "label" else 0
         card_w = stripe_w + tw + pad_h * 2
-        card_h = th + pad_v * 2
+        card_h = th * len(lines) + pad_v * 2
 
         if self._align == "center":
             cx = w / 2 if self._x is None else self._x * w
@@ -70,9 +77,10 @@ class Dateline(Overlay):
         else:
             x0 = round(self._x * w) if self._x is not None else round(ctx.theme.safe_left * k)
 
+        x0 = max(8, min(x0, round(w - card_w - 8)))
         y0 = round(self._y * h)
         box = (x0, y0, x0 + card_w, y0 + card_h)
-        return box, font, text_upper, stripe_w, pad_h, pad_v
+        return box, font, lines, stripe_w, pad_h, pad_v
 
     def bounds(self, t: float, ctx: Ctx, size: tuple[int, int]) -> Rect | None:
         if self.amount(t) <= 0:
@@ -85,7 +93,7 @@ class Dateline(Overlay):
             return
         w, _ = canvas.size
         k = w / ctx.theme.reference_width
-        box, font, text_upper, stripe_w, pad_h, pad_v = self._layout(canvas.size, ctx)
+        box, font, lines, stripe_w, pad_h, pad_v = self._layout(canvas.size, ctx)
         x0, y0, x1, y1 = box
 
         card_layer = Image.new("RGBA", canvas.size, (0, 0, 0, 0))
@@ -105,6 +113,7 @@ class Dateline(Overlay):
         tx = x0 + stripe_w + pad_h
         ty = y0 + pad_v
         text_col = ctx.theme.ink if is_label else ctx.theme.text
-        draw_spaced(d, (tx, ty), text_upper, font, text_col + (round(255 * amount),), ctx.theme.caps_tracking)
+        for i, line in enumerate(lines):
+            draw_spaced(d, (tx, ty + i * round(font.size * 1.30)), line, font, text_col + (round(255 * amount),), ctx.theme.caps_tracking)
 
         canvas.composite(card_layer)
