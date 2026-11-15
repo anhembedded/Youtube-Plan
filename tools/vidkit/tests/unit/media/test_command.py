@@ -34,6 +34,27 @@ class TestCommand(unittest.TestCase):
         self.assertEqual((opt(sample, "-crf"), opt(sample, "-maxrate"), opt(sample, "-bufsize")), ("23", "1700k", "3400k"))
         self.assertEqual((opt(final, "-crf"), opt(final, "-maxrate"), opt(final, "-bufsize"), opt(final, "-preset")), ("18", "3200k", "6400k", "slow"))
 
+    def test_hardware_encoders_keep_the_color_format_and_bitrate_caps(self):
+        """VK-03, VK-32, EPIC-014D: nvenc, amf, qsv keep bt709, yuv420p, maxrate, bufsize and keyframe distance."""
+        prof = EncodeProfile.final()
+        nv = FfmpegCommandBuilder("h264_nvenc").build("f", C, None, Path("o.mp4"), prof)
+        self.assertEqual((opt(nv, "-c:v"), opt(nv, "-rc"), opt(nv, "-cq"), opt(nv, "-maxrate"), opt(nv, "-preset")),
+                         ("h264_nvenc", "vbr", "18", "3200k", "p6"))
+        self.assertIn("-colorspace", nv)
+        self.assertEqual(opt(nv, "-colorspace"), "bt709")
+
+        amf = FfmpegCommandBuilder("h264_amf").build("f", C, None, Path("o.mp4"), prof)
+        self.assertEqual((opt(amf, "-c:v"), opt(amf, "-usage"), opt(amf, "-quality"), opt(amf, "-maxrate")),
+                         ("h264_amf", "transcoding", "quality", "3200k"))
+
+        qsv = FfmpegCommandBuilder("h264_qsv").build("f", C, None, Path("o.mp4"), prof)
+        self.assertEqual((opt(qsv, "-c:v"), opt(qsv, "-global_quality"), opt(qsv, "-preset"), opt(qsv, "-maxrate")),
+                         ("h264_qsv", "18", "slower", "3200k"))
+
+    def test_unknown_codec_is_rejected(self):
+        with self.assertRaises(ValueError):
+            FfmpegCommandBuilder("unknown_codec")
+
     def test_audio_adds_one_input_and_the_aac_stream_only_when_given(self):
         """Encoder command (audio input): no audio gives no audio input and no audio codec; with audio there is one extra input and AAC, and the output is cut at the video's length, never at the audio's (no `-shortest`)."""
         silent, voiced = B.build("f", C, None, Path("o.mp4"), EncodeProfile.sample()), B.build("f", C, Path("v.wav"), Path("o.mp4"), EncodeProfile.sample())

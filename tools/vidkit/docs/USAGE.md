@@ -40,6 +40,7 @@ python3 -m vidkit video-make   <thư mục video>/produce/VP-001_en   # cả quy
 | `video-make <dự án>` | cả năm bước ở mục 1 | |
 | `fx-demos` | dựng clip mẫu từng hiệu ứng có tiếng động | xem [danh mục hiệu ứng](fx/README.md) |
 | `--workers N` | số tiến trình dựng | mặc định số nhân trừ một |
+| `--encoder <auto\|cpu\|nvenc\|amf\|qsv>` | chọn bộ mã hóa H.264 (EPIC-014D, D-116) | mặc định `auto`: thử mã hóa 1 khung nhỏ phần cứng khả dụng (`nvenc`, `amf`, `qsv`), an toàn tự lùi về `libx264` (CPU) trên Linux hoặc máy không có card rời; `--encoder cpu` ép chạy CPU đối chiếu ảnh vàng |
 
 ## 3. Một video gồm gì
 ```

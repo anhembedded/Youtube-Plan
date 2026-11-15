@@ -53,6 +53,7 @@ classDiagram
 | Lệnh `video-make` | `run_video_make(args, workers)` | năm bước, dừng ở bước đầu tiên hỏng; thoát 1 khi bước hỏng hay có hàng kiểm `FLAG` | |
 | `NextStepAdvisor` (cổng), `FileNextStepAdvisor(checker, manifests, reader)`, `NextStep` | `advise(project)`: giai đoạn đầu tiên chưa xong và việc kế tiếp (lệnh `video-next`, VK-55); không sửa tệp | `VidkitError` khi kịch bản không đọc được được báo thành bước, không ném |
 | `ProjectScaffolder` (cổng), `FileProjectScaffolder(repo_root)` | `create(ScaffoldRequest)`: tạo `produce/VP-nnn_<ngôn ngữ>/` (số kế tiếp chưa dùng của kho, không tính số mẫu từ 900) với `project.json` (đầu vào theo quy ước, đường dẫn `/`), `scenes.json` rỗng hoặc `inputs.scenes` dùng chung (`--like`), `README.md`, và thêm hàng vào `Videos/README.md` của ngách; lệnh `video-new`. VK-53 | `VidkitError` khi thiếu thư mục video, không đọc được ngách, hay thiếu `scenes.json` của dự án dùng chung |
+| `add_encoder_argument(parser)`, `make_encoder(args, profile, chooser)` | | thêm tuỳ chọn `--encoder` (`auto`, `cpu`, `nvenc`, `amf`, `qsv`) cho các lệnh dựng (`video-build`, `video-make`, `video-scene`); `make_encoder` chuyển qua `EncoderChooser` để chọn bộ mã hóa phần cứng hoặc lùi về CPU (EPIC-014D, D-116) | |
 | Lệnh `video-check` | | thêm kiểm manifest | |
 
 ## 4. Phụ thuộc

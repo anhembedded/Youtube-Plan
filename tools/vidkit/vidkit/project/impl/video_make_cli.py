@@ -11,6 +11,7 @@ from vidkit.core import VidkitError
 from vidkit.media import FallbackProbe, FfmpegFrameGrabber, FfmpegInfoProbe, FfmpegMeter, FfprobeProbe
 from vidkit.qa import GridSheetMaker, MeterVideoChecks, SubtitleLine
 
+from .encoder_choice import add_encoder_argument
 from .file_project_checker import FileProjectChecker
 from .json_build_manifest import JsonBuildManifest
 from .json_project_loader import JsonProjectLoader
@@ -31,6 +32,7 @@ def add_make_arguments(parser: argparse.ArgumentParser) -> None:
     """
     parser.add_argument("folder", type=Path, help="the project folder")
     parser.add_argument("--quality", choices=("sample", "final"), default="sample", help="sample: fast draft to check a cut (default); final: delivery quality, slower and larger")
+    add_encoder_argument(parser)
     parser.add_argument("--workers", type=int, default=None, help="how many frames to draw at once (default: the processor cores this machine offers)")
     parser.add_argument("--accept", action="store_true", help="accept subtitles that were noted for a listen")
     parser.add_argument("--no-sheets", action="store_true", help="do not write the contact sheets")
@@ -69,7 +71,7 @@ def run_video_make(args: argparse.Namespace, workers: int) -> int:
                 return code
         (project.folder / manifest.NAME).unlink(missing_ok=True)     # a failed build must not leave the record of the one before it
         _step(3, "build, lint, render and check the file")
-        code = run_video_build(argparse.Namespace(folder=args.folder, quality=args.quality, workers=args.workers, repo=repo, lint_only=False), workers)
+        code = run_video_build(argparse.Namespace(folder=args.folder, quality=args.quality, encoder=args.encoder, workers=args.workers, repo=repo, lint_only=False), workers)
         if code:
             return code
         return _review_and_record(project, repo, args, pack)

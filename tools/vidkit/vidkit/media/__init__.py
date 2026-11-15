@@ -1,6 +1,8 @@
 """media: the only place that runs ffmpeg and ffprobe (SAD section 4)."""
 from .contracts.command_builder import CommandBuilder
+from .contracts.encoder_chooser import ENCODER_CHOICES, EncoderChooser
 from .impl.fallback_probe import FallbackProbe
+from .impl.probing_encoder_chooser import ProbingEncoderChooser
 from .impl.ffmpeg_audio import FfmpegAudioDecoder, FfmpegLevelMeter, FfmpegPauseDetector, FfmpegTrackCutter
 from .impl.ffmpeg_command_builder import FfmpegCommandBuilder
 from .impl.ffmpeg_encoder import FfmpegEncoder
@@ -13,5 +15,5 @@ from .impl.ffprobe_probe import FfprobeProbe
 from .models.errors import MediaError, ToolNotFound
 from .models.profile import EncodeProfile
 
-__all__ = ["CommandBuilder", "EncodeProfile", "FallbackProbe", "FfmpegAudioDecoder", "FfmpegTrackCutter", "FfmpegCommandBuilder", "FfmpegLevelMeter", "FfmpegPauseDetector", "FfmpegEncoder", "FfmpegFootageSource", "FfmpegFrameGrabber", "FfmpegInfoProbe", "FfmpegMeter", "FfmpegSoundMixer", "FfprobeProbe", "MediaError",
+__all__ = ["CommandBuilder", "ENCODER_CHOICES", "EncoderChooser", "ProbingEncoderChooser", "EncodeProfile", "FallbackProbe", "FfmpegAudioDecoder", "FfmpegTrackCutter", "FfmpegCommandBuilder", "FfmpegLevelMeter", "FfmpegPauseDetector", "FfmpegEncoder", "FfmpegFootageSource", "FfmpegFrameGrabber", "FfmpegInfoProbe", "FfmpegMeter", "FfmpegSoundMixer", "FfprobeProbe", "MediaError",
            "SequenceFootageClip", "ToolNotFound"]

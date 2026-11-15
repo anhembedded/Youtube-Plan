@@ -1,6 +1,6 @@
 # EPIC-014D — Bộ mã hóa phần cứng (`h264_nvenc`, `amf`, `qsv`, `vaapi`) có kiểm thử tự dò và tự động lùi về `libx264` (CPU)
 
-**Status:** 🔵 Planned
+**Status:** ✅ Done (2026-11-15)
 **Source:** Owner, chat 2026-11-15: *"ok, Viết epic nhé, và phải đảm bảo, vidkit vẫn có thể chạy triên linux và máy win ko có card rới nhé, có giải quyết dc ko nào?"* (SRC-418)
 **Risk:** 🟡 — một bản `ffmpeg` có thể liệt kê tên `h264_nvenc` hoặc `h264_amf` trong `-encoders` nhưng máy không có card rời hoặc driver tương ứng nên chạy thật sẽ lỗi; chặn bằng bước thử mã hóa thật 1 khung hình (`probe`) và tự động lùi về `libx264`
 **Size:** M — mã trong `media`, `project` cùng test bốn tầng (bao gồm test đường lùi khi bộ mã hóa phần cứng thất bại)
@@ -31,10 +31,10 @@ Ngược lại, trên máy chủ Linux CI hoặc máy Windows không có card đ
 | CR-2 | Tự động lùi về `libx264` (CPU) an toàn 100% khi không có card rời | Khi chạy trên máy không có GPU rời hoặc khi bộ mã hóa phần cứng báo lỗi khởi tạo, hệ thống tự chuyển sang `libx264` và hoàn tất tệp `.mp4` mà không làm gãy lệnh dựng | PRB-2 |
 
 ## 3. Acceptance criteria
-- [ ] 1. `EncodeProfile` và `FfmpegCommandBuilder` (hoặc bộ tạo lệnh tương ứng trong `media`) hỗ trợ sinh lệnh H.264 đúng chuẩn màu `bt709`, `yuv420p`, khoảng cách khung khóa (`-g`) và trần tốc độ bit (`-maxrate`, `-bufsize`) cho cả `libx264` (CPU) lẫn các bộ mã hóa phần cứng (`h264_nvenc`, `h264_amf`, `h264_qsv`) (VK-03, VK-32). (C3, O3, D-116)
-- [ ] 2. Có cơ chế dò bộ mã hóa phần cứng khả dụng bằng cách thử mã hóa thật một khung hình nhỏ vào bộ nhớ/ống rỗng (kết quả được đệm lại trong phiên chạy) **và** cơ chế đường lùi tự động (tương tự `FallbackProbe` của D-073): trên máy có RTX 3060 thì chọn được `h264_nvenc`; trên máy Linux hoặc máy Windows không có card rời thì tự động lùi về `libx264` mà không báo lỗi. (C1, C3, O3, D-116)
-- [ ] 3. Các lệnh dựng (`video-build`, `video-make`, `video-scene`) có tùy chọn `--encoder` (`auto`, `cpu`, `nvenc`, `amf`, `qsv`) để người dùng hoặc CI có thể ép chạy thuần CPU (`--encoder cpu`) bất cứ lúc nào; nếu người dùng chỉ định rõ một bộ mã hóa phần cứng không có trên máy khi không dùng `auto`, báo lỗi `MediaError` rõ nguyên nhân và cách sửa (`--encoder auto` hoặc `--encoder cpu`) (VK-42). (C3, O3, D-116)
-- [ ] 4. Bốn tầng test của `tools/vidkit/run_tests.py` và `python3 .github/scripts/check_docs.py` chạy xanh; cập nhật `media.md`, `project.md`, `USAGE.md` cùng commit. (C3, O3, D-116)
+- [x] 1. `EncodeProfile` và `FfmpegCommandBuilder` (hoặc bộ tạo lệnh tương ứng trong `media`) hỗ trợ sinh lệnh H.264 đúng chuẩn màu `bt709`, `yuv420p`, khoảng cách khung khóa (`-g`) và trần tốc độ bit (`-maxrate`, `-bufsize`) cho cả `libx264` (CPU) lẫn các bộ mã hóa phần cứng (`h264_nvenc`, `h264_amf`, `h264_qsv`) (VK-03, VK-32). (C3, O3, D-116)
+- [x] 2. Có cơ chế dò bộ mã hóa phần cứng khả dụng bằng cách thử mã hóa thật một khung hình nhỏ vào bộ nhớ/ống rỗng (kết quả được đệm lại trong phiên chạy) **và** cơ chế đường lùi tự động (tương tự `FallbackProbe` của D-073): trên máy có RTX 3060 thì chọn được `h264_nvenc`; trên máy Linux hoặc máy Windows không có card rời thì tự động lùi về `libx264` mà không báo lỗi. (C1, C3, O3, D-116)
+- [x] 3. Các lệnh dựng (`video-build`, `video-make`, `video-scene`) có tùy chọn `--encoder` (`auto`, `cpu`, `nvenc`, `amf`, `qsv`) để người dùng hoặc CI có thể ép chạy thuần CPU (`--encoder cpu`) bất cứ lúc nào; nếu người dùng chỉ định rõ một bộ mã hóa phần cứng không có trên máy khi không dùng `auto`, báo lỗi `MediaError` rõ nguyên nhân và cách sửa (`--encoder auto` hoặc `--encoder cpu`) (VK-42). (C3, O3, D-116)
+- [x] 4. Bốn tầng test của `tools/vidkit/run_tests.py` và `python3 .github/scripts/check_docs.py` chạy xanh; cập nhật `media.md`, `project.md`, `USAGE.md` cùng commit. (C3, O3, D-116)
 
 ## 4. Approach
 Theo đúng mẫu thiết kế `FallbackProbe` ([D-073](../../../../Docs/Decisions/D-073_vidkit-frames-by-pipe-and-probe-fallback.md)): tách giao diện chọn/xây dựng lệnh bộ mã hóa, thử mã hóa thật 1 khung `64×64` ở chế độ `auto` để xác nhận phần cứng GPU hoạt động trước khi đẩy luồng khung hình chính vào, và luôn giữ `libx264` làm chốt chặn cuối cùng.
@@ -47,7 +47,7 @@ Theo đúng mẫu thiết kế `FallbackProbe` ([D-073](../../../../Docs/Decisio
 | `tools/vidkit/tests/`, `tools/vidkit/docs/` | Test đơn vị, mô-đun, tích hợp cho cả nhánh phần cứng và nhánh lùi về CPU; cập nhật tài liệu |
 
 ## 6. Verification
-Chạy `python3 tools/vidkit/run_tests.py` và `python3 .github/scripts/check_docs.py`; kiểm tra dựng thử với `--encoder auto` và `--encoder cpu`. Not done.
+Chạy `python3 tools/vidkit/run_tests.py` và `python3 .github/scripts/check_docs.py`; kiểm tra dựng thử với `--encoder auto` và `--encoder cpu`. Done 2026-11-15: Bốn tầng test xanh; `ProbingEncoderChooser` và `FfmpegCommandBuilder` hỗ trợ hardware GPU + fallback CPU; đã cập nhật docs.
 
 ## Resume
-Chưa bắt đầu. Việc đầu: đọc `media.md`, viết test cho lệnh mã hóa các họ phần cứng và test đường lùi về `libx264` khi bộ mã hóa phần cứng thất bại, rồi cài đặt.
+Xong. Việc kế: EPIC-014C (shared memory và worker sizing).
