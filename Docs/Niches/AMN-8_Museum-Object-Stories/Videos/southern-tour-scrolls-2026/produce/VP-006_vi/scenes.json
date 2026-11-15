@@ -1,7 +1,427 @@
 {
-  "lang": "vi",
-  "tail": 4.0,
-  "pictures": {},
-  "sound_levels": {},
-  "scenes": []
+ "lang": "vi",
+ "tail": 4.0,
+ "join": {
+  "fx": "FX-11",
+  "seconds": 0.5
+ },
+ "pictures": {
+  "VA-01": "VA-01_kangxi-scroll3-1979.5-full-scroll-half-res.jpg",
+  "VA-02": "VA-02_kangxi-scroll3-1979.5-mount-tai-finale.jpg",
+  "VA-03": "VA-03_kangxi-scroll3-1979.5-jinan-wall-detail.jpg",
+  "VA-04": "VA-04_kangxi-scroll3-1979.5-lacquer-box-and-roll.jpg",
+  "VA-09": "VA-09_qianlong-scroll4-1984.16-umbrella-detail.jpg",
+  "VA-11": "VA-11_wang-hui-2000.665.2-landscape-leaf-1692.jpg"
+ },
+ "sound_levels": {},
+ "scenes": [
+  {
+   "name": "SC-1",
+   "source": "Real museum photograph · The Metropolitan Museum of Art · 1979.5a–d · Public Domain",
+   "cameras": {
+    "main": {
+     "picture": "VA-03",
+     "keys": [
+      {
+       "t": 0,
+       "x": 2360,
+       "y": 800,
+       "w": 900
+      },
+      {
+       "t": "end",
+       "x": 2200,
+       "y": 1000,
+       "w": 1500
+      }
+     ]
+    }
+   },
+   "layers": [
+    {
+     "fx": "FX-02",
+     "picture": "VA-03",
+     "camera": "main"
+    }
+   ]
+  },
+  {
+   "name": "SC-2",
+   "source": "Ảnh: The Metropolitan Museum of Art · 1979.5a–d",
+   "cameras": {
+    "main": {
+     "picture": "VA-03",
+     "keys": [
+      {
+       "t": 0,
+       "x": 2000,
+       "y": 1500,
+       "w": 1680
+      },
+      {
+       "t": "end",
+       "x": 2000,
+       "y": 1500,
+       "w": 1680
+      }
+     ]
+    }
+   },
+   "layers": [
+    {
+     "fx": "FX-02",
+     "picture": "VA-03",
+     "camera": "main"
+    },
+    {
+     "fx": "FX-19",
+     "category": "testimony",
+     "text": "Humanities (NEH, 2009)",
+     "country": "US",
+     "span": [
+      0.5,
+      "end"
+     ]
+    },
+    {
+     "fx": "FX-20",
+     "text": "TẾ NAM · 1689",
+     "span": [
+      3.0,
+      "end"
+     ],
+     "y": 0.2
+    }
+   ]
+  },
+  {
+   "name": "SC-3",
+   "source": "Ảnh: The Metropolitan Museum of Art · 1979.5a–d",
+   "title": {
+    "text": "NGƯỜI CẦM CỌ KHÔNG ĐỨNG Ở ĐÓ",
+    "at": 0.6
+   },
+   "cameras": {
+    "main": {
+     "picture": "VA-11",
+     "keys": [
+      {
+       "t": 0,
+       "x": 450,
+       "y": 410,
+       "w": 600
+      },
+      {
+       "t": "end",
+       "x": 450,
+       "y": 410,
+       "w": 460
+      }
+     ]
+    }
+   },
+   "layers": [
+    {
+     "fx": "FX-02",
+     "picture": "VA-11",
+     "camera": "main"
+    },
+    {
+     "fx": "FX-07",
+     "lines": [
+      {
+       "text": "WANG HUI (1632–1717)",
+       "style": "accent"
+      },
+      {
+       "text": "Họa gia chỉ đạo bộ tranh",
+       "style": "title"
+      }
+     ],
+     "span": [
+      4,
+      "end"
+     ],
+     "y": 0.72
+    }
+   ]
+  },
+  {
+   "name": "SC-4",
+   "source": "Ảnh: The Metropolitan Museum of Art · 1979.5a–d",
+   "cameras": {
+    "main": {
+     "picture": "VA-01",
+     "keys": [
+      {
+       "t": 0,
+       "x": 2400,
+       "y": 715,
+       "w": 800
+      },
+      {
+       "t": "end",
+       "x": 900,
+       "y": 715,
+       "w": 800
+      }
+     ]
+    }
+   },
+   "layers": [
+    {
+     "fx": "FX-02",
+     "picture": "VA-01",
+     "camera": "main"
+    },
+    {
+     "fx": "FX-07",
+     "lines": [
+      {
+       "text": "BẢN NHÁP → CHUẨN Y → LỤA VÀ MÀU",
+       "style": "accent"
+      },
+      {
+       "text": "Màu đến sau cái gật đầu",
+       "style": "title"
+      }
+     ],
+     "span": [
+      3,
+      "end"
+     ],
+     "y": 0.74
+    }
+   ]
+  },
+  {
+   "name": "SC-5",
+   "source": "Ảnh: The Metropolitan Museum of Art · 1979.5a–d",
+   "cameras": {
+    "main": {
+     "picture": "VA-01",
+     "keys": [
+      {
+       "t": 0,
+       "x": 27300,
+       "y": 715,
+       "w": 800
+      },
+      {
+       "t": "end",
+       "x": 7000,
+       "y": 715,
+       "w": 800
+      }
+     ]
+    }
+   },
+   "layers": [
+    {
+     "fx": "FX-02",
+     "picture": "VA-01",
+     "camera": "main"
+    },
+    {
+     "fx": "FX-07",
+     "lines": [
+      {
+       "text": "A SCHOLAR WRITES",
+       "style": "accent"
+      },
+      {
+       "text": "Chuyến thăm núi Thái: lời tuyên bố của một vị vua",
+       "style": "title"
+      }
+     ],
+     "span": [
+      6,
+      "end"
+     ],
+     "y": 0.74
+    }
+   ]
+  },
+  {
+   "name": "SC-6",
+   "source": "Ảnh: The Metropolitan Museum of Art · 1979.5a–d",
+   "cameras": {
+    "main": {
+     "picture": "VA-04",
+     "keys": [
+      {
+       "t": 0,
+       "x": 2000,
+       "y": 1500,
+       "w": 1688
+      },
+      {
+       "t": "end",
+       "x": 2000,
+       "y": 1500,
+       "w": 1688
+      }
+     ]
+    }
+   },
+   "layers": [
+    {
+     "fx": "FX-02",
+     "picture": "VA-04",
+     "camera": "main"
+    }
+   ]
+  },
+  {
+   "name": "SC-7",
+   "source": "Ảnh: The Metropolitan Museum of Art · 1984.16a–c",
+   "cameras": {
+    "main": {
+     "picture": "VA-09",
+     "keys": [
+      {
+       "t": 0,
+       "x": 2000,
+       "y": 1500,
+       "w": 1688
+      },
+      {
+       "t": "end",
+       "x": 2000,
+       "y": 1500,
+       "w": 1688
+      }
+     ]
+    }
+   },
+   "layers": [
+    {
+     "fx": "FX-02",
+     "picture": "VA-09",
+     "camera": "main"
+    },
+    {
+     "fx": "FX-07",
+     "lines": [
+      {
+       "text": "QIANLONG · CÀN LONG",
+       "style": "accent"
+      },
+      {
+       "text": "1979.5a–d · 1984.16a–c · 1988.350a–d",
+       "style": "body"
+      }
+     ],
+     "span": [
+      2,
+      "end"
+     ],
+     "y": 0.74
+    }
+   ]
+  },
+  {
+   "name": "SC-8",
+   "source": "Ảnh: The Metropolitan Museum of Art · 1979.5a–d",
+   "cameras": {
+    "main": {
+     "picture": "VA-01",
+     "keys": [
+      {
+       "t": 0,
+       "x": 14000,
+       "y": 715,
+       "w": 800
+      },
+      {
+       "t": "end",
+       "x": 12000,
+       "y": 715,
+       "w": 800
+      }
+     ]
+    }
+   },
+   "layers": [
+    {
+     "fx": "FX-02",
+     "picture": "VA-01",
+     "camera": "main"
+    },
+    {
+     "fx": "FX-09",
+     "lines": [
+      {
+       "text": "CÂU HỎI",
+       "style": "accent"
+      },
+      {
+       "text": "Bạn muốn họ để điều gì ngoài mép lụa?",
+       "style": "title"
+      }
+     ],
+     "span": [
+      5,
+      "end"
+     ],
+     "y": 0.6
+    }
+   ]
+  },
+  {
+   "name": "SC-9",
+   "source": "Ảnh: The Metropolitan Museum of Art · 1979.5a–d",
+   "layers": [
+    {
+     "fx": "FX-01",
+     "picture": "VA-04",
+     "dz": 0.03
+    },
+    {
+     "fx": "FX-10",
+     "lines": [
+      {
+       "text": "NAM TUẦN ĐỒ · CUỘN BA",
+       "style": "title"
+      },
+      {
+       "text": "Mực và màu trên lụa · Vương Huy · khoảng 1698 · 1979.5a–d",
+       "style": "body"
+      },
+      {
+       "text": "The Metropolitan Museum of Art",
+       "style": "body"
+      },
+      {
+       "text": "---",
+       "style": "rule"
+      },
+      {
+       "text": "Nghiên cứu & biên tập: Objects of Asia · Giọng đọc: AI",
+       "style": "body"
+      },
+      {
+       "text": "Follow Objects of Asia",
+       "style": "accent"
+      }
+     ],
+     "span": [
+      1.0,
+      "end"
+     ],
+     "y": 0.5
+    }
+   ],
+   "sfx": [
+    {
+     "id": "SFX-05",
+     "at": 1.2
+    },
+    {
+     "id": "SFX-07",
+     "at": 1.7
+    }
+   ]
+  }
+ ]
 }

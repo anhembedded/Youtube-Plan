@@ -10,9 +10,9 @@
     "fps": 30
   },
   "inputs": {
-    "script": "../../short/S3_short_script_vi.md",
-    "voice": "../../short/clips/voice_vi.mp3",
-    "subtitles": "../../short/clips/subtitles_vi.srt",
+    "script": "../../S3_short_script_vi.md",
+    "voice": "../../vi/clips/short/voice_vi.mp3",
+    "subtitles": "../../vi/clips/short/subtitles_vi.srt",
     "images": "../../images",
     "sounds": "repo:Docs/Resources/Audio/SFX"
   },

@@ -3,9 +3,9 @@
 | Field | Value |
 | :--- | :--- |
 | Version | 0.1 (2026-11-15) |
-| Status | **Nháp để owner đọc.** Bản Short phễu của [D-109](../../../../../Decisions/D-109_amn8-southern-tour-companion-short-funnel.md), dài theo [D-114](../../../../../Decisions/D-114_amn8-video-durations-shorts-2min-long-8-to-15min.md) (khoảng 2 phút); owner yêu cầu viết ngay (*"viết kịch bản ngắn đi nhé"*, chat 2026-11-15), không chờ bản dài dựng xong. Chưa qua kiểm độc lập, chưa đọc to |
-| Bản dài | [vi/S2_script_vi.md](../vi/S2_script_vi.md) (0.3); dùng chung dữ kiện [Facts.md](../Facts.md), tài nguyên `VA` ở [§7 của bản dài](../vi/S2_script_vi.md#7-assets) |
-| Văn phong | `CH-17` ([D-118](../../../../../Decisions/D-118_amn8-literary-voice-central-idea.md)) trên nền `CH-16`; nhạc nền và nhạc kết thúc bắt buộc ([D-117](../../../../../Decisions/D-117_amn8-southern-tour-background-music-required.md)) |
+| Status | **Nháp để owner đọc.** Bản Short phễu của [D-109](../../../../Decisions/D-109_amn8-southern-tour-companion-short-funnel.md), dài theo [D-114](../../../../Decisions/D-114_amn8-video-durations-shorts-2min-long-8-to-15min.md) (khoảng 2 phút); owner yêu cầu viết ngay (*"viết kịch bản ngắn đi nhé"*, chat 2026-11-15), không chờ bản dài dựng xong. Chưa qua kiểm độc lập, chưa đọc to |
+| Bản dài | [vi/S2_script_vi.md](vi/S2_script_vi.md) (0.3); dùng chung dữ kiện [Facts.md](Facts.md), tài nguyên `VA` ở [§7 của bản dài](vi/S2_script_vi.md#7-assets) |
+| Văn phong | `CH-17` ([D-118](../../../../Decisions/D-118_amn8-literary-voice-central-idea.md)) trên nền `CH-16`; nhạc nền và nhạc kết thúc bắt buộc ([D-117](../../../../Decisions/D-117_amn8-southern-tour-background-music-required.md)) |
 | Độ dài | Lời đọc 387 âm tiết, 9 cảnh; ước tính **2:06** ở 3,8 âm tiết mỗi giây cùng các khoảng lặng ghi ở cột hình (ước tính, chưa đo; đo khi có giọng). Trong khung 110 đến 130 giây của D-114 |
 
 ## At a glance
@@ -17,7 +17,7 @@
 | Chờ | Owner đọc to; nghe thử nhạc nền (D-117); owner tạo tiếng động mới (Sound-Design mục 2); bản dựng dọc 1080 × 1920 của đồ họa quy trình (VA-06); nguồn độc lập cho phần chuyện (PB-30) |
 
 ## 1. Facts
-Dữ kiện truy về [Facts.md](../Facts.md): F-01 (cuộn dài khoảng 13,9 m), F-10, F-13 đến F-17, F-19, F-30, F-34, F-37, F-42, F-43, F-52, F-55. Bản Short không thêm dữ kiện nào ngoài bản dài; câu mang nhãn `chưa nguồn (chữ cái)` là lời người kể, ghi đủ ở mục 6.
+Dữ kiện truy về [Facts.md](Facts.md): F-01 (cuộn dài khoảng 13,9 m), F-10, F-13 đến F-17, F-19, F-30, F-34, F-37, F-42, F-43, F-52, F-55. Bản Short không thêm dữ kiện nào ngoài bản dài; câu mang nhãn `chưa nguồn (chữ cái)` là lời người kể, ghi đủ ở mục 6.
 
 ## 2. Script (audio and video)
 Mốc là **ước tính** (3,8 âm tiết/giây cộng giây lặng ghi ở cột hình), không phải số đo. Khung dọc 1080 × 1920: chữ từ 40 px, trong vùng an toàn của khung dọc, không đè vùng phụ đề; ảnh ngang của Met cắt dọc theo chi tiết (không kéo méo).
@@ -35,7 +35,7 @@ Mốc là **ước tính** (3,8 âm tiết/giây cộng giây lặng ghi ở c�
 | SC-9 (A) | 1:58–2:06 | Follow để cùng khám phá hiện vật tiếp theo. | [FX-10] thẻ hồ sơ bảo tàng hai lớp dọc, giữ bốn giây (`CH-9`); dòng `Follow Objects of Asia`; chữ cam kết của kênh (`D-066`) | D-062, D-066 |
 
 ## 3. Âm thanh và nhạc (nhạc nền và nhạc kết thúc bắt buộc, D-117)
-Cùng ngôn ngữ âm thanh với bản dài ([Sound-Design](../Sound-Design.md)): ba lớp (nền, chi tiết, điểm nhấn), giọng đọc đi đầu (`CH-11`), nhạc −26 đến −32 dB dưới giọng, không trống. Tiếng động dùng lại `SFX-34` đến `SFX-47` đã có file (owner chọn take bằng tai); bản Short không dùng `SFX-47`.
+Cùng ngôn ngữ âm thanh với bản dài ([Sound-Design](Sound-Design.md)): ba lớp (nền, chi tiết, điểm nhấn), giọng đọc đi đầu (`CH-11`), nhạc −26 đến −32 dB dưới giọng, không trống. Tiếng động dùng lại `SFX-34` đến `SFX-47` đã có file (owner chọn take bằng tai); bản Short không dùng `SFX-47`.
 
 | SC | Nhạc | Tiếng | Chỗ lặng | Vai trò |
 | :--- | :--- | :--- | :--- | :--- |
@@ -47,10 +47,10 @@ Cùng ngôn ngữ âm thanh với bản dài ([Sound-Design](../Sound-Design.md)
 | 6 | không nhạc | `SFX-41` cửa kho đóng ở "được cất vào một kho", vang dài | im 3 s sau "không có người nghe" | Lời tuyên bố không có người nghe: im thật |
 | 7 | `BGM-02` trở lại, −34 dB | `SFX-35` vó ngựa nhỏ như vọng lại ở "Hơn nửa thế kỷ sau"; `SFX-25` tiếng phòng ở "Ngày nay" | không | Thời gian lặp, rồi hiện tại |
 | 8 | `BGM-03` dâng tới đỉnh ở "không ai ký tên", hạ còn −38 dB dưới câu hỏi | `SFX-45` dưới câu hỏi | 2 s sau câu hỏi | Câu hỏi thứ hai về chính người xem |
-| 9 | nhạc hạ dần hết để nhường câu mời follow | `SFX-05` thẻ hiện vật, rồi `SFX-07` (bắt buộc, `CH-11`) | nốt cuối tắt tự nhiên 1 s | Nhạc kết thúc: không cao trào ([BGM README mục 2.4](../../../../../Resources/Audio/BGM/README.md)) |
+| 9 | nhạc hạ dần hết để nhường câu mời follow | `SFX-05` thẻ hiện vật, rồi `SFX-07` (bắt buộc, `CH-11`) | nốt cuối tắt tự nhiên 1 s | Nhạc kết thúc: không cao trào ([BGM README mục 2.4](../../../../Resources/Audio/BGM/README.md)) |
 
 ## 4. Khối văn bản tạo giọng đọc (tiếng Việt)
-- Kiểm thẻ: `python3 .github/scripts/strip_voice_tags.py Docs/Niches/AMN-8_Museum-Object-Stories/Videos/southern-tour-scrolls-2026/short/S3_short_script_vi.md --markdown --check`.
+- Kiểm thẻ: `python3 .github/scripts/strip_voice_tags.py Docs/Niches/AMN-8_Museum-Object-Stories/Videos/southern-tour-scrolls-2026/S3_short_script_vi.md --markdown --check`.
 
 ```text
 Ai đang đứng dưới chiếc lọng vàng này?
@@ -109,12 +109,16 @@ Follow để cùng khám phá hiện vật tiếp theo.
 | (f) | 8 | "Lụa nào cũng có mép… Điều bị bỏ ngoài mép, cũng là một lời kể, chỉ là không ai ký tên." | Ý tưởng triết học trung tâm; lời người kể, không phải dữ kiện; câu hỏi cuối là câu hỏi cho người xem (`CH-12`, D-062) |
 
 ## 7. Assets (asset register)
-| ID | Dùng ở | Ghi chú |
-| :--- | :--- | :--- |
-| `VA-01`, `VA-02`, `VA-03`, `VA-04` | SC-1, 2, 5, 6, 8 | Ảnh Met, miền công cộng; cắt dọc, không kéo méo |
-| `VA-05`, `VA-07`, `VA-11` | SC-3, 4 | `VA-05` bản đồ tuyến (tự vẽ, `Original graphic`); `VA-07` nét vẽ người; `VA-11` trang tranh của Vương Huy dùng nhỏ |
-| `VA-06` | SC-4 | **Cần bản dựng dọc 1080 × 1920** của sơ đồ ba bước (bản hiện có là ngang, TODO → De-risk phase, làm cùng bản dựng của bản dài, EPIC-013G) |
-| `VA-09` | SC-7 | Cuộn Càn Long, người dưới lọng vàng; vần với SC-1 |
+| ID | Asset, file | Source | Licence |
+| :--- | :--- | :--- | :--- |
+| VA-01 | Cuộn ba toàn cuộn, nửa độ phân giải: `images/VA-01_kangxi-scroll3-1979.5-full-scroll-half-res.jpg` | The Met `1979.5a–d` (SRC-402) | Miền công cộng |
+| VA-02 | Cuộn ba, cảnh núi Thái: `images/VA-02_kangxi-scroll3-1979.5-mount-tai-finale.jpg` | The Met `1979.5a–d` | Miền công cộng |
+| VA-03 | Cuộn ba, chi tiết tường thành Tế Nam và lọng vàng: `images/VA-03_kangxi-scroll3-1979.5-jinan-wall-detail.jpg` | The Met `1979.5a–d` | Miền công cộng |
+| VA-04 | Cuộn ba cuộn lại cạnh hộp sơn mài: `images/VA-04_kangxi-scroll3-1979.5-lacquer-box-and-roll.jpg` | The Met `1979.5a–d` | Miền công cộng |
+| VA-09 | Cuộn bốn (Càn Long), chi tiết người dưới lọng vàng: `images/VA-09_qianlong-scroll4-1984.16-umbrella-detail.jpg` | The Met `1984.16a–c` (SRC-402) | Miền công cộng |
+| VA-11 | Vương Huy, trang tranh 1692, dùng nhỏ: `images/VA-11_wang-hui-2000.665.2-landscape-leaf-1692.jpg` | The Met `2000.665.2a–p` (SRC-408) | Miền công cộng |
+
+Dùng chung sổ `VA` với [bản dài](vi/S2_script_vi.md#7-assets). Bản Short không dùng `VA-05` (bản đồ) và `VA-06` (sơ đồ ba bước, bản dựng dọc chưa làm): SC-3 và SC-4 dùng thẻ chữ.
 
 ## 8. Reviews and approval
 | Round | Who | Result | Changed |
