@@ -11,7 +11,7 @@ Quy định tổ chức công việc (cấu trúc thư mục, quy tắc đặt I
 | [PRO-001](proposal/PRO-001.md) | Thống nhất quy trình quản lý dự án cho repository này | ✅ Accepted | 2026-10-29 |
 | [PRO-002](proposal/PRO-002.md) | Một hệ vận hành dự án cho mô hình trợ lý thực thi, owner định hướng và giám sát | ✅ Accepted | 2026-11-04 |
 | [PRO-003](proposal/PRO-003.md) | Bản sắc hình ảnh riêng của kênh Objects of Asia trong bộ công cụ dựng video | ✅ Accepted | 2026-11-15 |
-| [PRO-004](proposal/PRO-004.md) | Đánh giá và đề xuất bản sắc hình ảnh cho ngách AMN-13 (Where They Stood) | 🟡 Proposed | 2026-11-15 |
+| [PRO-004](proposal/PRO-004.md) | Đánh giá và đề xuất bản sắc hình ảnh cho ngách AMN-13 (Where They Stood) | ✅ Accepted (trừ câu 4) | 2026-11-15 |
 
 ## Epics
 
@@ -28,6 +28,7 @@ Quy định tổ chức công việc (cấu trúc thư mục, quy tắc đặt I
 | [EPIC-010](epics/EPIC-010_discover-vietnam-viral-news/README.md) | Discover ngách Tin lan truyền ở Việt Nam kể lại bằng tiếng Anh, chỉ Shorts (AMN-12) | ✅ Discover xong | Giữ ở Discover (D-087); Q-024 (chạm AC1) còn mở |
 | [EPIC-011](epics/EPIC-011_discover-vietnam-war-vietnamese-eyes/README.md) | Discover ngách Chiến tranh Việt Nam từ góc nhìn người Việt, thị trường Mỹ (AMN-13) | ✅ Done | Gate 2 PASS có điều kiện (D-092); De-risk ở EPIC-012 |
 | [EPIC-012](epics/EPIC-012_derisk-vietnam-war-vietnamese-eyes/README.md) | De-risk AMN-13: kiểm giả định trước khi sản xuất nhiều | 🟡 In progress | EPIC-012A: spike nguồn hình và nguồn kiểm chứng (A25); các bước sau là hàng thô |
+| [EPIC-013](epics/EPIC-013_vidkit-niche-visual-identity/README.md) | Bản sắc hình ảnh riêng của từng ngách trong bộ công cụ dựng video (PRO-003, PRO-004) | 🔵 Planned | Phiên khác viết mã, bắt đầu từ EPIC-013A |
 | [EPIC-009](epics/EPIC-009_vidkit-video-toolkit/README.md) | Bộ công cụ dựng video `vidkit`: walking skeleton trước, rồi từng mô-đun | 🔵 Planned (26 task: X-Y-Z skeleton, A đến L thiết kế, M đến W cài đặt) | EPIC-009X: thiết kế lát cắt walking skeleton |
 
 ## Standalone tasks
