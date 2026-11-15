@@ -4,7 +4,7 @@ from __future__ import annotations
 import dataclasses
 
 from vidkit.core import DictRegistry, Registry, Theme, VidkitError
-from vidkit.fx import (CARD_STYLES, CardLine, CardPainter, Dateline, DetailGrid, FootageLayer, GridCell, Timeline, ImageLayer, InfoCard, LabelCardPainter, Loupe, MapJourney, MicroPush, PanTiltReveal, PanelCardPainter, QuestionCard, RidgeSnapper, ScaleBracket, SourceTag, SplitCompare, Spotlight, Track, TrackAnimation, TwoLayerCard)
+from vidkit.fx import (CARD_STYLES, CardLine, CardPainter, Dateline, DetailGrid, FootageLayer, GridCell, Timeline, ImageLayer, InfoCard, LabelCardPainter, Loupe, MapJourney, MicroPush, PanTiltReveal, PanelCardPainter, QuestionCard, RidgeSnapper, RulerTimeline, ScaleBracket, SourceTag, SplitCompare, Spotlight, Track, TrackAnimation, TwoLayerCard)
 from vidkit.scene import Layer
 
 from ..contracts.video_builder import LayerFactory
@@ -246,16 +246,38 @@ class TrackFactory(LayerFactory):
 
 
 class TimelineFactory(LayerFactory):
-    """FX-15: `{"fx": "FX-15", "entries": [["heading", "line"], ...], "figure": ["2,000+", "YEARS"]}`.
+    """FX-15: `{"fx": "FX-15", "entries": [["heading", "line"], ...], "figure": ["2,000+", "YEARS"]}` or ruler style.
 
     >>> TimelineFactory().make.__name__
     'make'
     """
 
     def make(self, spec: dict, scope: SceneScope) -> Layer:
+        if spec.get("style") == "ruler" or "start_year" in spec or "ruler" in spec:
+            return self._make_ruler(spec, scope)
         entries = [(str(h), str(t)) for h, t in need(spec, "entries", scope)]
         figure = tuple(spec["figure"]) if "figure" in spec else None
         return Timeline(entries, span_of(spec, scope), figure)
+
+    @staticmethod
+    def _make_ruler(spec: dict, scope: SceneScope) -> Layer:
+        start_yr = float(need(spec, "start_year", scope))
+        end_yr = float(need(spec, "end_year", scope))
+        title = str(spec.get("title", ""))
+        fig = str(spec.get("fig", spec.get("figure", "")))
+        subtitle = str(spec.get("subtitle", ""))
+        footer = str(spec.get("footer", ""))
+        events = spec.get("events", ())
+        dimensions = spec.get("dimensions", ())
+        silences = spec.get("silences", ())
+        scale_break = spec.get("break", spec.get("scale_break", None))
+        major_step = float(spec.get("major_step", 20.0))
+        minor_step = float(spec.get("minor_step", 5.0))
+        y = float(spec.get("y", 0.60))
+        return RulerTimeline(span_of(spec, scope), start_yr, end_yr, title=title, fig=fig,
+                             subtitle=subtitle, footer=footer, events=events, dimensions=dimensions,
+                             silences=silences, scale_break=scale_break, major_step=major_step,
+                             minor_step=minor_step, y=y)
 
 
 class SourceTagFactory(LayerFactory):

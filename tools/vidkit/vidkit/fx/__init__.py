@@ -18,6 +18,7 @@ from .impl.micro_push import MicroPush
 from .impl.panel_card_painter import PanelCardPainter
 from .impl.pan_tilt_reveal import PanTiltReveal
 from .impl.ridge_snapper import RidgeSnapper
+from .impl.ruler_timeline import RulerTimeline
 from .impl.scale_bracket import ScaleBracket
 from .impl.source_line_layer import SourceLineLayer
 from .impl.source_tag import SOURCE_CATEGORIES, SourceTag
@@ -29,5 +30,5 @@ from .impl.timeline import Timeline
 from .impl.track_animation import TrackAnimation
 from .impl.transitions import SoftOpen, Wipe
 
-__all__ = ["CARD_STYLES", "CardLine", "CardPainter", "Dateline", "DetailGrid", "FootageLayer", "GridCell", "ImageLayer", "InfoCard", "LabelCardPainter", "Loupe", "MapJourney", "MicroPush", "Motion", "Overlay", "PanTiltReveal", "PanelCardPainter", "QuestionCard", "RidgeSnapper", "ScaleBracket", "SoftOpen",
+__all__ = ["CARD_STYLES", "CardLine", "CardPainter", "Dateline", "DetailGrid", "FootageLayer", "GridCell", "ImageLayer", "InfoCard", "LabelCardPainter", "Loupe", "MapJourney", "MicroPush", "Motion", "Overlay", "PanTiltReveal", "PanelCardPainter", "QuestionCard", "RidgeSnapper", "RulerTimeline", "ScaleBracket", "SoftOpen",
            "SOURCE_CATEGORIES", "SourceLineLayer", "SourceTag", "SplitCompare", "SubtitleLayer", "Spotlight", "TextLayer", "TRACK_KINDS", "Timeline", "Track", "TrackAnimation", "TrackSnapper", "TwoLayerCard", "Wipe"]

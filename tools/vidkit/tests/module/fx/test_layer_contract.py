@@ -6,7 +6,7 @@ from tests.contracts import check_samples
 from tests.fakes.doubles import flat_footage, make_ctx, make_picture
 from vidkit.core import PillowCanvas
 from vidkit.core import CameraBox, CameraKey, FocusCropPlanner, PaddedLanczosSampler, PlannedCameraFactory
-from vidkit.fx import (Dateline, DetailGrid, FootageLayer, GridCell, ImageLayer, InfoCard, Loupe, MapJourney, PanTiltReveal, QuestionCard, ScaleBracket, SourceLineLayer, SourceTag, SplitCompare, Spotlight, SubtitleLayer,
+from vidkit.fx import (Dateline, DetailGrid, FootageLayer, GridCell, ImageLayer, InfoCard, Loupe, MapJourney, PanTiltReveal, QuestionCard, RulerTimeline, ScaleBracket, SourceLineLayer, SourceTag, SplitCompare, Spotlight, SubtitleLayer,
                        TextLayer, Timeline, TwoLayerCard, Track, TrackAnimation)
 from vidkit.core import PillowFrameBlender, SmoothStep
 from vidkit.scene import Crossfade, DissolveLayer, FnLayer, Layer
@@ -31,6 +31,7 @@ SAMPLES = {ImageLayer: lambda: ImageLayer(make_picture(), SPAN, "The Met"), Text
            SourceTag: lambda: SourceTag("record", "NARA Record Group 472", SPAN, "HOA KỲ"),
            Dateline: lambda: Dateline("VỊNH BẮC BỘ · ĐÊM 2 THÁNG 8, 1964", SPAN),
            Timeline: lambda: Timeline([("ca. 5th c. BCE", "this sword"), ("19th century", "later swords")], SPAN, figure=("2,000+", "YEARS")),
+           RulerTimeline: lambda: RulerTimeline(SPAN, 1680, 1780, title="Timeline", events=[{"year": 1698, "label": "1698", "note": "Met"}]),
            SubtitleLayer: lambda: SubtitleLayer([(0.0, 3.0, "Look at the handle, not the blade.")], SPAN),
            FnLayer: lambda: FnLayer(lambda t: Image.new("RGB", (270, 480), (30, 40, 50)), SPAN)}
 
