@@ -117,11 +117,11 @@ Follow Objects of Asia to discover what history left behind.
 ## 7. Asset register and rights
 | ID | Asset, file | Source | Licence | Checked |
 | :--- | :--- | :--- | :--- | :--- |
-| VA-01 | Toàn cảnh bao kiếm khảm xà cừ (`4000 × 4000 px`): `images/VA-01_double-sword-scabbard-full.jpg` | The Met `36.25.1452a–c` (`SRC-413`) | CC0 / Public Domain | 2026-11-15 |
-| VA-02 | Chi tiết chuôi ngà và đai kim loại (`4000 × 4000 px`): `images/VA-02_double-sword-hilt-detail.jpg` | The Met `36.25.1452a–c` (`SRC-413`) | CC0 / Public Domain | 2026-11-15 |
-| VA-03 | Toàn cảnh hai lưỡi kiếm tách rời (`4000 × 4000 px`): `images/VA-03_double-sword-blades-separated.jpg` | The Met `36.25.1452a–c` (`SRC-413`) | CC0 / Public Domain | 2026-11-15 |
-| VA-04 | Mộc bản lò rèn & thợ khảm Henri Oger (1908): B-roll Tầng 3 ([D-113](../../../../Decisions/D-113_amn8-contextual-broll-and-copyright-guardrails.md)) | Henri Oger 1908 (`SRC-416`) | Public Domain | 2026-11-15 |
-| VA-05 | Thẻ hiện vật 2 lớp cuối video ([D-033](../../../../Decisions/D-033_trust-signals-and-c2pa.md), [D-062](../../../../Decisions/D-062_amn8-closing-promise-and-follow-line.md)) | Tự tạo theo chuẩn đồ họa kênh | Original graphic | 2026-11-15 |
+| VA-01 | Toàn cảnh hai lưỡi kiếm tháo rời đặt song song cạnh bao kiếm (`4000 × 4000 px`): `images/VA-01_double-sword-scabbard-full.jpg` | The Met `36.25.1452a–c` (`SRC-413`) | CC0 / Public Domain | 2026-11-15 |
+| VA-02 | Chi tiết cận cảnh hai chuôi ngà voi mài phẳng và đai kim loại (`4000 × 4000 px`): `images/VA-02_double-sword-hilt-detail.jpg` | The Met `36.25.1452a–c` (`SRC-413`) | CC0 / Public Domain | 2026-11-15 |
+| VA-03 | Chi tiết cận cảnh miệng vỏ kiếm bọc bạc chạm khắc và khảm xà cừ (`4000 × 4000 px`): `images/VA-03_double-sword-blades-separated.jpg` | The Met `36.25.1452a–c` (`SRC-413`) | CC0 / Public Domain | 2026-11-15 |
+| VA-04 | Mộc bản thợ khảm xà cừ Henri Oger (1908): `images/VA-04_oger-1908-mother-of-pearl-inlay.jpg` | Henri Oger 1908 (`SRC-416`) | Public Domain | 2026-11-15 |
+| VA-05 | Thẻ hiện vật 2 lớp cuối video ([D-033](../../../../Decisions/D-033_trust-signals-and-c2pa.md), [D-062](../../../../Decisions/D-062_amn8-closing-promise-and-follow-line.md)): `images/VA-05_museum-plate-card.png` | Tự tạo theo chuẩn đồ họa kênh | Original graphic | 2026-11-15 |
 
 ---
 

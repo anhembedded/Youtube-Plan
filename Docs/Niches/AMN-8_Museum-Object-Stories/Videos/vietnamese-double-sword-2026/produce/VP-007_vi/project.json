@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "VP-007",
+  "name": "vietnamese-double-sword-2026-vi",
+  "niche": "AMN-8",
+  "lang": "vi",
+  "composition": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "inputs": {
+    "script": "../../vi/S2_script_vi.md",
+    "register": "../../S2_facts-and-script.md",
+    "voice": "../../vi/clips/voice_vi.mp3",
+    "subtitles": "../../vi/clips/subtitles_vi.srt",
+    "images": "../../images",
+    "sounds": "repo:Docs/Resources/Audio/SFX",
+    "music_dir": "repo:Docs/Resources/Audio/BGM"
+  },
+  "output": "build"
+}

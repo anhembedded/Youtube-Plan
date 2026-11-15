@@ -8,7 +8,7 @@
 - **Giới hạn:** chỉ video 07 (đã dựng bằng vidkit) và video 06 (đã khai, chưa dựng được: thiếu giọng cho kịch bản 0.5.0 và bản đồ hợp D-022) có dự án vidkit; test `test_project_ids_are_unique_in_the_whole_repo_start_their_folder_and_are_listed_in_the_niche_index` bắt dự án thiếu mã, trùng mã hay chưa vào mục lục này.
 - **Xong khi:** mọi dự án của ngách có hàng ở bảng dưới.
 - **Chờ:** chuyển các video khác sang vidkit (EPIC-009W và sau đó).
-- **Tiếp theo:** số tiếp theo là `VP-006`.
+- **Tiếp theo:** số tiếp theo là `VP-008`.
 
 ## 1. Dự án video
 Thư mục `produce/` nằm trong thư mục của mỗi video; mỗi dự án là một thư mục con `produce/VP-nnn_<tên>/` có `project.json` và `README.md` (tiến độ chuyển cảnh). Một video có nhiều dự án khi có nhiều bản (ngôn ngữ, bản thử).
@@ -20,3 +20,4 @@ Thư mục `produce/` nằm trong thư mục của mỗi video; mỗi dự án l
 | VP-003 | `crowned-buddha-altarpiece-2026` (video 06) | tiếng Anh | [`crowned-buddha-altarpiece-2026/produce/VP-003_en/`](crowned-buddha-altarpiece-2026/produce/VP-003_en/README.md) | cảnh đã khai, chưa dựng được: thiếu giọng cho kịch bản 0.5.0 và bản đồ hợp D-022 |
 | VP-004 | `crowned-buddha-altarpiece-2026` (video 06) | tiếng Việt | [`crowned-buddha-altarpiece-2026/produce/VP-004_vi/`](crowned-buddha-altarpiece-2026/produce/VP-004_vi/README.md) | như VP-003 |
 | VP-006 | `southern-tour-scrolls-2026` | vi | [`southern-tour-scrolls-2026/produce/VP-006_vi/`](southern-tour-scrolls-2026/produce/VP-006_vi/README.md) | just made by `video-new`, not built |
+| VP-007 | `vietnamese-double-sword-2026` | vi | [`vietnamese-double-sword-2026/produce/VP-007_vi/`](vietnamese-double-sword-2026/produce/VP-007_vi/README.md) | just made by `video-new`, not built |

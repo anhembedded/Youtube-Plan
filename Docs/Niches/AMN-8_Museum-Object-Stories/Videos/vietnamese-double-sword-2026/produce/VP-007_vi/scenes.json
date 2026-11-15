@@ -1,0 +1,656 @@
+{
+  "lang": "vi",
+  "schema": 1,
+  "tail": 5.0,
+  "join": {
+    "fx": "FX-11",
+    "seconds": 0.5
+  },
+  "voice_mean_db": -18.9,
+  "pictures": {
+    "VA-01": "VA-01_double-sword-scabbard-full.jpg",
+    "VA-02": "VA-02_double-sword-hilt-detail.jpg",
+    "VA-03": "VA-03_double-sword-blades-separated.jpg",
+    "VA-04": "VA-04_oger-1908-mother-of-pearl-inlay.jpg",
+    "VA-05": "VA-05_museum-plate-card.png"
+  },
+  "scenes": [
+    {
+      "name": "SC-1",
+      "source": "Ảnh bảo tàng thật · The Metropolitan Museum of Art · 36.25.1452a–c · CC0",
+      "title": {
+        "text": "HÃY NHÌN KỸ VÀO PHẦN CHUÔI",
+        "at": 1.0
+      },
+      "cameras": {
+        "main": {
+          "picture": "VA-01",
+          "keys": [
+            {
+              "t": 0,
+              "x": 2500,
+              "y": 2000,
+              "w": 1200
+            },
+            {
+              "t": 10,
+              "x": 2500,
+              "y": 800,
+              "w": 1000
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-02",
+          "picture": "VA-01",
+          "camera": "main"
+        },
+        {
+          "fx": "FX-03",
+          "camera": "main",
+          "box": [
+            2200,
+            400,
+            2800,
+            1200
+          ],
+          "span": [
+            4.0,
+            "end"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-08",
+          "at": 0.2
+        },
+        {
+          "id": "SFX-01",
+          "at": 1.0
+        }
+      ],
+      "music": {
+        "id": "BGM-01",
+        "below_db": 28.0,
+        "fade": 1.5
+      }
+    },
+    {
+      "name": "SC-2",
+      "source": "Ảnh: The Metropolitan Museum of Art · 36.25.1452a–c",
+      "title": {
+        "text": "HAI LƯỠI KIẾM ĐỘC LẬP TRONG MỘT VỎ GỖ",
+        "at": 11.0
+      },
+      "cameras": {
+        "main": {
+          "picture": "VA-01",
+          "keys": [
+            {
+              "t": 10,
+              "x": 2500,
+              "y": 1500,
+              "w": 1200
+            },
+            {
+              "t": 22,
+              "x": 2000,
+              "y": 2000,
+              "w": 2600
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-02",
+          "picture": "VA-01",
+          "camera": "main"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-01",
+          "at": 0.1
+        }
+      ],
+      "music": {
+        "id": "BGM-01",
+        "below_db": 28.0,
+        "fade": 1.5
+      }
+    },
+    {
+      "name": "SC-3",
+      "source": "The Metropolitan Museum of Art · 36.25.1452a–c",
+      "title": {
+        "text": "CHUÔI BÁN NGUYỆT · MẶT TRONG MÀI PHẲNG",
+        "at": 23.0
+      },
+      "cameras": {
+        "main": {
+          "picture": "VA-02",
+          "keys": [
+            {
+              "t": 22,
+              "x": 2000,
+              "y": 1600,
+              "w": 1600
+            },
+            {
+              "t": 34,
+              "x": 2550,
+              "y": 1500,
+              "w": 1100
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-02",
+          "picture": "VA-02",
+          "camera": "main"
+        },
+        {
+          "fx": "FX-05",
+          "picture": "VA-02",
+          "camera": "main",
+          "box": [
+            2200,
+            1000,
+            2900,
+            2200
+          ],
+          "zoom": 1.4,
+          "span": [
+            26.0,
+            "end"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-04",
+          "at": 4.0
+        }
+      ],
+      "music": {
+        "id": "BGM-01",
+        "below_db": 28.0,
+        "fade": 1.5
+      }
+    },
+    {
+      "name": "SC-4",
+      "source": "The Metropolitan Museum of Art · 36.25.1452a–c",
+      "title": {
+        "text": "CẨN XÀ CỪ NGŨ SẮC · HOA VĂN DƠI & CHỮ THỌ",
+        "at": 35.0
+      },
+      "cameras": {
+        "main": {
+          "picture": "VA-01",
+          "keys": [
+            {
+              "t": 34,
+              "x": 2500,
+              "y": 1500,
+              "w": 1200
+            },
+            {
+              "t": 46,
+              "x": 2500,
+              "y": 2700,
+              "w": 1200
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-02",
+          "picture": "VA-01",
+          "camera": "main"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-01",
+          "at": 0.1
+        }
+      ],
+      "music": {
+        "id": "BGM-01",
+        "below_db": 28.0,
+        "fade": 1.5
+      }
+    },
+    {
+      "name": "SC-5",
+      "source": "The Metropolitan Museum of Art · 36.25.1452a–c",
+      "title": {
+        "text": "6 CHẤT LIỆU: THÉP · NGÀ · GỖ · XÀ CỪ · ĐỒNG · BẠC",
+        "at": 47.0
+      },
+      "cameras": {
+        "main": {
+          "picture": "VA-01",
+          "keys": [
+            {
+              "t": 46,
+              "x": 2000,
+              "y": 2000,
+              "w": 2600
+            },
+            {
+              "t": 58,
+              "x": 2000,
+              "y": 2000,
+              "w": 2300
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-02",
+          "picture": "VA-01",
+          "camera": "main"
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "CẤU TẠO ĐA CHẤT LIỆU",
+              "style": "accent"
+            },
+            {
+              "text": "Thép · Ngà voi · Gỗ quý · Xà cừ · Đồng · Bạc",
+              "style": "title"
+            },
+            "---",
+            {
+              "text": "Hai lưỡi độc lập ép phẳng, giấu khít khao trong cùng vỏ gỗ.",
+              "style": "body"
+            }
+          ],
+          "span": [
+            48.0,
+            57.0
+          ],
+          "y": 0.28,
+          "size": 36
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-02",
+          "at": 1.0
+        }
+      ],
+      "music": {
+        "id": "BGM-02",
+        "below_db": 28.0,
+        "fade": 1.5
+      }
+    },
+    {
+      "name": "SC-6",
+      "source": "Đối chứng học thuật · Peter Dekker (2020)",
+      "title": {
+        "text": "KIẾM NGHI LỄ: BỌC BẠC NGOÀI LÕI NHỰA THÔNG",
+        "at": 59.0
+      },
+      "cameras": {
+        "main": {
+          "picture": "VA-02",
+          "keys": [
+            {
+              "t": 58,
+              "x": 1300,
+              "y": 1400,
+              "w": 1300
+            },
+            {
+              "t": 70,
+              "x": 1300,
+              "y": 1400,
+              "w": 1100
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-02",
+          "picture": "VA-02",
+          "camera": "main"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-04",
+          "at": 0.5
+        }
+      ],
+      "music": {
+        "id": "BGM-02",
+        "below_db": 28.0,
+        "fade": 1.5
+      }
+    },
+    {
+      "name": "SC-7",
+      "source": "The Metropolitan Museum of Art · 36.25.1452a–c",
+      "title": {
+        "text": "THÉP ĐẶC THỰC CHIẾN · SỐNG TAM GIÁC",
+        "at": 71.0
+      },
+      "cameras": {
+        "main": {
+          "picture": "VA-01",
+          "keys": [
+            {
+              "t": 70,
+              "x": 1400,
+              "y": 2200,
+              "w": 1100
+            },
+            {
+              "t": 82,
+              "x": 1400,
+              "y": 3000,
+              "w": 900
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-02",
+          "picture": "VA-01",
+          "camera": "main"
+        },
+        {
+          "fx": "FX-03",
+          "camera": "main",
+          "box": [
+            1200,
+            2400,
+            1600,
+            3200
+          ],
+          "span": [
+            74.0,
+            "end"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-02",
+          "at": 4.0
+        }
+      ],
+      "music": {
+        "id": "BGM-02",
+        "below_db": 28.0,
+        "fade": 1.5
+      }
+    },
+    {
+      "name": "SC-8",
+      "source": "B-roll Tầng 3 · Henri Oger (1908) · Miền công cộng",
+      "title": {
+        "text": "NGHỆ THUẬT KHẢM XÀ CỪ TRUYỀN THỐNG (1908)",
+        "at": 83.0
+      },
+      "cameras": {
+        "main": {
+          "picture": "VA-04",
+          "keys": [
+            {
+              "t": 82,
+              "x": 450,
+              "y": 272,
+              "w": 900
+            },
+            {
+              "t": 94,
+              "x": 450,
+              "y": 272,
+              "w": 750
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-02",
+          "picture": "VA-04",
+          "camera": "main"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-01",
+          "at": 0.1
+        }
+      ],
+      "music": {
+        "id": "BGM-02",
+        "below_db": 28.0,
+        "fade": 1.5
+      }
+    },
+    {
+      "name": "SC-9",
+      "source": "The Metropolitan Museum of Art · 36.25.1452a–c",
+      "title": {
+        "text": "HAI ĐƯỜNG THÉP CÔNG THỦ ĐỒNG THỜI",
+        "at": 95.0
+      },
+      "cameras": {
+        "main": {
+          "picture": "VA-01",
+          "keys": [
+            {
+              "t": 94,
+              "x": 1650,
+              "y": 2800,
+              "w": 1400
+            },
+            {
+              "t": 106,
+              "x": 1650,
+              "y": 3500,
+              "w": 1100
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-02",
+          "picture": "VA-01",
+          "camera": "main"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-01",
+          "at": 0.1
+        }
+      ],
+      "music": {
+        "id": "BGM-02",
+        "below_db": 28.0,
+        "fade": 1.5
+      }
+    },
+    {
+      "name": "SC-10",
+      "source": "The Metropolitan Museum of Art · 36.25.1452a–c",
+      "title": {
+        "text": "TÁC PHẨM NGHỆ THUẬT, HAY VŨ KHÍ SINH TỒN?",
+        "at": 107.0
+      },
+      "cameras": {
+        "main": {
+          "picture": "VA-01",
+          "keys": [
+            {
+              "t": 106,
+              "x": 2000,
+              "y": 2000,
+              "w": 2600
+            },
+            {
+              "t": 118,
+              "x": 2000,
+              "y": 2000,
+              "w": 2300
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-02",
+          "picture": "VA-01",
+          "camera": "main"
+        },
+        {
+          "fx": "FX-09",
+          "lines": [
+            {
+              "text": "CÂU HỎI LỊCH SỬ",
+              "style": "accent"
+            },
+            {
+              "text": "Tác phẩm nghệ thuật, hay vũ khí sinh tồn?",
+              "style": "title"
+            },
+            "---",
+            {
+              "text": "Bên ngoài mỹ nghệ cung đình, bên trong sự chính xác sắc lạnh.",
+              "style": "body"
+            }
+          ],
+          "span": [
+            108.0,
+            117.0
+          ],
+          "y": 0.5,
+          "size": 42
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-05",
+          "at": 0.5
+        }
+      ],
+      "music": false
+    },
+    {
+      "name": "SC-11",
+      "source": "Objects of Asia · Hồ sơ bảo tàng & Cam kết biên tập",
+      "cameras": {
+        "main": {
+          "picture": "VA-01",
+          "keys": [
+            {
+              "t": 118,
+              "x": 2000,
+              "y": 2000,
+              "w": 2400
+            },
+            {
+              "t": 125,
+              "x": 2000,
+              "y": 2000,
+              "w": 2200
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-02",
+          "picture": "VA-01",
+          "camera": "main"
+        },
+        {
+          "fx": "FX-10",
+          "lines": [
+            {
+              "text": "SONG KIẾM CHUNG MỘT VỎ",
+              "style": "title"
+            },
+            {
+              "text": "Việt Nam · Thế kỷ 19 · The Metropolitan Museum of Art (36.25.1452a–c)",
+              "style": "body"
+            },
+            "---",
+            {
+              "text": "Follow Objects of Asia để khám phá điều lịch sử để lại.",
+              "style": "accent"
+            }
+          ],
+          "span": [
+            118.0,
+            125.0
+          ],
+          "y": 0.5,
+          "size": 38
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-07",
+          "at": 0.0
+        }
+      ],
+      "music": false
+    }
+  ],
+  "sound_levels": {
+    "SFX-01": [
+      -19,
+      -41.1
+    ],
+    "SFX-02": [
+      -20,
+      -24.6
+    ],
+    "SFX-03": [
+      -27,
+      -39.6
+    ],
+    "SFX-04": [
+      -22,
+      -53.2
+    ],
+    "SFX-05": [
+      -16,
+      -30.2
+    ],
+    "SFX-06": [
+      -18,
+      -52.3
+    ],
+    "SFX-07": [
+      -16,
+      -40.2
+    ],
+    "SFX-08": [
+      -22,
+      -39.7
+    ]
+  }
+}
