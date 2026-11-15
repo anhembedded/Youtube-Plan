@@ -12,6 +12,7 @@ from vidkit.media import FallbackProbe, FfmpegFrameGrabber, FfmpegInfoProbe, Ffm
 from vidkit.qa import GridSheetMaker, MeterVideoChecks, SubtitleLine
 
 from .encoder_choice import add_encoder_argument
+from .render_adapters import add_acceleration_argument
 from .file_project_checker import FileProjectChecker
 from .json_build_manifest import JsonBuildManifest
 from .json_project_loader import JsonProjectLoader
@@ -33,6 +34,7 @@ def add_make_arguments(parser: argparse.ArgumentParser) -> None:
     parser.add_argument("folder", type=Path, help="the project folder")
     parser.add_argument("--quality", choices=("sample", "final"), default="sample", help="sample: fast draft to check a cut (default); final: delivery quality, slower and larger")
     add_encoder_argument(parser)
+    add_acceleration_argument(parser)
     parser.add_argument("--workers", type=int, default=None, help="how many frames to draw at once (default: the processor cores this machine offers)")
     parser.add_argument("--accept", action="store_true", help="accept subtitles that were noted for a listen")
     parser.add_argument("--no-sheets", action="store_true", help="do not write the contact sheets")

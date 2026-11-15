@@ -14,6 +14,7 @@ from vidkit.scene import CumulativeBoundary
 
 from .console_reporter import ConsoleReporter
 from .encoder_choice import add_encoder_argument, make_encoder
+from .render_adapters import add_acceleration_argument, make_blender, make_sampler
 from .json_niche_pack_loader import JsonNichePackLoader
 from .json_project_loader import JsonProjectLoader
 from .policy_map_checker import PolicyMapChecker
@@ -32,12 +33,13 @@ def add_build_arguments(parser: argparse.ArgumentParser) -> None:
     parser.add_argument("folder", type=Path, help="the project folder (holds project.json and scenes.json)")
     parser.add_argument("--quality", choices=("sample", "final"), default="sample", help="sample: fast draft to check a cut (default); final: delivery quality, slower and larger")
     add_encoder_argument(parser)
+    add_acceleration_argument(parser)
     parser.add_argument("--workers", type=int, default=None, help="how many frames to draw at once (default: the processor cores this machine offers)")
     parser.add_argument("--repo", type=Path, default=None, help="the repository root (default: found by walking up from the project folder)")
     parser.add_argument("--lint-only", action="store_true", help="build the scenes and lint them without rendering")
 
 
-def compose_video(project, pack):
+def compose_video(project, pack, accel: str = "auto"):
     """Wire the builder and the context for a project from the pack of its niche; returns `(built video, ctx, linter)`. The pack decides the look, the font, the cap on
     a picture file, the focus of the camera, the join, the subtitle style, the loudness and which lint rules run with which limits (VK-36).
 
@@ -46,7 +48,7 @@ def compose_video(project, pack):
     """
     ctx = Ctx(pack.theme, FileFontSource(pack.font_family, fonts=pack.fonts, niche_dir=pack.niche_dir), ConsoleReporter(), PillowTextRenderer())
     builder = ProjectVideoBuilder(ImageStore(pack.assets.max_image_bytes), SrtReader(), MarkdownScriptVoiceReader(pack.script.heading, pack.script.name_pattern, pack.script.column),
-                                  WordSceneAligner(), standard_layer_registry(pack.theme), standard_transition_registry(), PaddedLanczosSampler(), PillowFrameBlender(),
+                                  WordSceneAligner(), standard_layer_registry(pack.theme), standard_transition_registry(), make_sampler(accel), make_blender(accel),
                                   PlannedCameraFactory(FocusCropPlanner(pack.focus_height, project.height), SmoothStep()), CumulativeBoundary(), FfmpegLevelMeter(), pack,
                                   PolicyMapChecker(pack.map), FfmpegFootageSource(Path(project.folder) / "build" / "footage"))
     return builder.build(project), ctx, RuleLinter(lint_rules(pack, ctx))
@@ -90,7 +92,7 @@ def run_video_build(args: argparse.Namespace, workers: int) -> int:
     try:
         repo = args.repo or _repo_root(args.folder)
         project = JsonProjectLoader(repo).load(args.folder)
-        built, ctx, linter = compose_video(project, load_pack(project, repo))
+        built, ctx, linter = compose_video(project, load_pack(project, repo), accel=getattr(args, "accel", "auto"))
         findings = linter.run(built.scene)
         for f in findings:
             print(f"{f.severity.upper()} {f.code} {f.scene} {f.second if f.second is None else format(f.second, '.1f')} s: {f.message}")

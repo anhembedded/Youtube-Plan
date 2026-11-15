@@ -27,7 +27,7 @@ gantt
 
     section Tang 2 va 3 Tang toc va duong lui
     EPIC-014D Hardware encoder with fallback :done,    d, after s1, 1d
-    EPIC-014E Accelerated sampler adapters   :crit,    e, after c, 3d
+    EPIC-014E Accelerated sampler adapters   :done,    e, after c, 1d
     EPIC-014F Benchmark and verification     :         f, after d e, 1d
     Exit check (GPU + CPU fallback)          :milestone, m1, after f, 0d
 ```
@@ -42,7 +42,7 @@ gantt
 | [EPIC-014B](completed/EPIC-014B_single-pass-qa-meter-and-sheet-grabber.md) | Gộp lệnh `ffmpeg` trong `FfmpegMeter`, trích xuất tờ ghép một lần và đệm `mean_db` | `main` | 🟢 | ✅ Done | 2026-11-15 |
 | [EPIC-014C](completed/EPIC-014C_shared-memory-and-worker-sizing.md) | Chia sẻ ảnh nguồn qua `shared_memory` và tự chọn số `workers` hợp lý | `main` | 🟡 | ✅ Done | 2026-11-15 |
 | [EPIC-014D](completed/EPIC-014D_hardware-encoder-with-cpu-fallback.md) | Mã hóa phần cứng (`nvenc`, `amf`, `qsv`, `vaapi`) tự động lùi về `libx264` (CPU) | `main` | 🟡 | ✅ Done | 2026-11-15 |
-| [EPIC-014E](incomplete/EPIC-014E_accelerated-sampler-and-canvas-adapters.md) | Bộ thích ứng lấy mẫu và ghép lớp tăng tốc (`numpy`/`cv2`/GPU) kèm đường lùi `Pillow` | `main` | 🔴 | 🔵 Planned | None |
+| [EPIC-014E](completed/EPIC-014E_accelerated-sampler-and-canvas-adapters.md) | Bộ thích ứng lấy mẫu và ghép lớp tăng tốc (`numpy`/`cv2`/GPU) kèm đường lùi `Pillow` | `main` | 🔴 | ✅ Done | 2026-11-15 |
 | [EPIC-014F](incomplete/EPIC-014F_cross-platform-benchmark-and-verification.md) | Đo tốc độ dựng thực tế ở cả chế độ GPU và thuần CPU, cập nhật tài liệu, rà soát độc lập | `main` | 🟡 | 🔵 Planned | None |
 
 ---

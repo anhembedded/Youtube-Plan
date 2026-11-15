@@ -7,6 +7,7 @@ from pathlib import Path
 
 from vidkit.core import VidkitError
 from .encoder_choice import add_encoder_argument, make_encoder
+from .render_adapters import add_acceleration_argument
 from vidkit.media import EncodeProfile, FfmpegEncoder, FfmpegSoundMixer, FfmpegTrackCutter
 from vidkit.scene import SceneSlice
 
@@ -26,6 +27,7 @@ def add_scene_arguments(parser: argparse.ArgumentParser) -> None:
     parser.add_argument("scenes", nargs="+", help="the scenes to render, by name as in the script (SC-2 SC-5)")
     parser.add_argument("--quality", choices=("sample", "final"), default="sample", help="sample: fast draft (default); final: delivery quality")
     add_encoder_argument(parser)
+    add_acceleration_argument(parser)
     parser.add_argument("--workers", type=int, default=None, help="how many frames to draw at once (default: the processor cores this machine offers)")
     parser.add_argument("--out", type=Path, default=None, help="folder for the clips (default: build/scenes in the project)")
     parser.add_argument("--repo", type=Path, default=None, help="the repository root (default: found by walking up from the project folder)")

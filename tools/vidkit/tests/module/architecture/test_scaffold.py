@@ -8,7 +8,7 @@ from pathlib import Path
 from tests.module.architecture.source_tree import PKG, ROOT, py_files
 
 STDLIB = set(sys.stdlib_module_names)
-ALLOWED_THIRD_PARTY = {"PIL"}           # the one package of the toolkit (D-067); a new one is the owner's decision
+ALLOWED_THIRD_PARTY = {"PIL", "cv2", "numpy"}  # D-067 (PIL), D-116 (cv2, numpy optional acceleration)
 
 
 def runner_levels() -> tuple[str, ...]:

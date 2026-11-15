@@ -72,7 +72,9 @@ Quy ước chung (tọa độ, alpha, thời gian) ở CONTRACTS §1. Mọi hợ
 | `PlannedCameraFactory(planner, easing)` | `build` | `plan` từng `CameraKey` thành `CropKey`, dựng `FixedPointCropPath` rồi `ImageCamera`: việc dựng các lớp cụ thể này **là nhiệm vụ của nhà máy**; `planner` và `easing` được tiêm vào | như `CameraFactory` |
 | `ImageCamera(path: CropPath, image_size, frame_size)` | `crop_at`, `transform_at` | `crop_at` ủy cho `path`; `transform_at(t)` trả `Affine` tỉ lệ `frame/width` và dịch theo `Crop`; thuần theo `t` | — |
 | `PaddedLanczosSampler(max_cached ≥ 1, mặc định 16)` | `sample` (`ValueError` khi `max_cached` dưới 1; mỗi mục ảnh 3400 × 4800 tốn khoảng 49 MB RGB, ví dụ `max_cached` 4 là bộ nhớ đến vài trăm MB, mặc định 16 (EPIC-014A, đủ bản làm phẳng, thu nhỏ, đệm lề của hai ảnh trong một cảnh) có thể gấp bốn lần mức đó với ảnh rất lớn, nhân với số tiến trình con; vùng cắt rất rộng cần lề lớn tương ứng) | lấy mẫu bằng `resize` LANCZOS với hộp số thực (chính xác dưới điểm ảnh); ảnh nguồn được trải lên màu nền rồi **đệm lề màu nền**; **lề là hàm thuần của yêu cầu** (bội số nhỏ nhất của 256 điểm ảnh đủ phủ vùng cắt), không phụ thuộc lịch sử gọi; nhìn rộng thì dùng bản thu nhỏ trước theo bội 2 (tối đa 8, ví dụ như `_show`) để còn ít nhất 1,5 điểm ảnh nguồn mỗi điểm ảnh ra; bộ nhớ đệm **riêng của thể hiện**, khóa theo (đối tượng `Picture` được giữ tham chiếu, lề, bội thu nhỏ) để một `id` tái dùng không trả điểm ảnh cũ; giới hạn `max_cached` mục, đuổi mục cũ nhất; **đuổi mục không đổi kết quả**, chỉ tốn thời gian dựng lại | — |
+| `CvLanczosSampler(max_cached ≥ 1, mặc định 16)` | `sample` | lấy mẫu cắt phóng ảnh bằng `cv2.warpAffine` với nội suy `cv2.INTER_LANCZOS4` và màu viền `backdrop`, tăng tốc vector hóa khi có `cv2` và tự động lùi về `PaddedLanczosSampler` khi vắng gói (EPIC-014E, D-116) | — |
 | `PillowFrameBlender` | `blend` | trộn tuyến tính từng kênh (như `Image.blend` của mã cũ) | `ValueError` |
+| `CvFrameBlender` | `blend` | trộn hai khung hình bằng `cv2.addWeighted`, tăng tốc gấp 3–4 lần và tự động lùi về `PillowFrameBlender` khi vắng `cv2` (EPIC-014E, D-116) | `ValueError` |
 | `DictRegistry` | cài đặt `Registry` | một `dict` riêng của thể hiện | `VidkitError` |
 
 ### 2.4. Sơ đồ
@@ -105,7 +107,9 @@ classDiagram
   Camera <|-- ImageCamera
   CameraFactory <|-- PlannedCameraFactory
   ImageSampler <|-- PaddedLanczosSampler
+  ImageSampler <|-- CvLanczosSampler
   FrameBlender <|-- PillowFrameBlender
+  FrameBlender <|-- CvFrameBlender
   Registry <|-- DictRegistry
   PlannedCameraFactory --> CropPlanner
   PlannedCameraFactory --> Easing

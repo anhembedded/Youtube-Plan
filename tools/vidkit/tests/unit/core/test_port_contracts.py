@@ -1,7 +1,12 @@
 import unittest
 
 from tests.contracts import check_samples, concrete_subclasses
-from vidkit.core import (Easing, FrameBlender, Interpolator, LinearEasing, LinearInterpolator, PillowFrameBlender, SmoothStep, SpringEasing)
+from PIL import Image
+
+from tests.contracts import check_samples, concrete_subclasses
+from vidkit.core import (Crop, CvFrameBlender, CvLanczosSampler, Easing, FrameBlender, ImageSampler,
+                         Interpolator, LinearEasing, LinearInterpolator, PaddedLanczosSampler,
+                         PillowFrameBlender, Picture, SmoothStep, SpringEasing)
 
 
 class TestEveryEasing(unittest.TestCase):
@@ -28,6 +33,41 @@ class TestEveryInterpolator(unittest.TestCase):
                 self.assertEqual((i.blend((1, 2), (5, 10), 0), i.blend((1, 2), (5, 10), 1)), ((1, 2), (5, 10)))
 
 
+class TestEveryFrameBlender(unittest.TestCase):
+    SAMPLES = {PillowFrameBlender: PillowFrameBlender, CvFrameBlender: CvFrameBlender}
+
+    def test_every_frame_blender_satisfies_the_contract(self):
+        """VK-47, VK-11: each blender returns an opaque frame of the same size, hits both ends, and raises ValueError on mismatched sizes."""
+        for cls, blender in check_samples(self, FrameBlender, self.SAMPLES):
+            with self.subTest(cls.__name__):
+                a = Image.new("RGBA", (10, 10), (10, 20, 30, 255))
+                b = Image.new("RGBA", (10, 10), (100, 120, 140, 255))
+                self.assertEqual(blender.blend(a, b, 0.0).size, (10, 10))
+                self.assertEqual(blender.blend(a, b, 0.0).getpixel((0, 0)), (10, 20, 30, 255))
+                self.assertEqual(blender.blend(a, b, 1.0).getpixel((0, 0)), (100, 120, 140, 255))
+                mid = blender.blend(a, b, 0.5).getpixel((0, 0))
+                self.assertTrue(all(ca <= cm <= cb for ca, cm, cb in zip((10, 20, 30), mid[:3], (100, 120, 140))))
+                with self.assertRaises(ValueError):
+                    blender.blend(a, Image.new("RGBA", (20, 20)), 0.5)
+
+
+class TestEveryImageSampler(unittest.TestCase):
+    SAMPLES = {PaddedLanczosSampler: PaddedLanczosSampler, CvLanczosSampler: CvLanczosSampler}
+
+    def test_every_image_sampler_satisfies_the_contract(self):
+        """VK-47, VK-07, VK-01: draws crop into frame, lays on backdrop, fills outside with backdrop, deterministic."""
+        for cls, sampler in check_samples(self, ImageSampler, self.SAMPLES):
+            with self.subTest(cls.__name__):
+                pic = Picture(Image.new("RGBA", (40, 40), (200, 0, 0, 255)), (9, 8, 7))
+                frame1 = sampler.sample(pic, Crop(-20, -20, 80), (40, 40))
+                frame2 = sampler.sample(pic, Crop(-20, -20, 80), (40, 40))
+                self.assertEqual(frame1.size, (40, 40))
+                self.assertEqual(frame1.mode, "RGBA")
+                self.assertEqual(frame1.getpixel((0, 0)), (9, 8, 7, 255))
+                self.assertEqual(frame1.getpixel((20, 20)), (200, 0, 0, 255))
+                self.assertEqual(list(frame1.getdata()), list(frame2.getdata()))
+
+
 class TestContractMechanism(unittest.TestCase):
     def test_an_implementation_without_a_sample_fails(self):
         """VK-47: a new easing that is not in SAMPLES is caught (the mechanism, shown on a throw-away class)."""
@@ -44,4 +84,4 @@ class TestContractMechanism(unittest.TestCase):
             gc.collect()
 
     def test_blender_has_one_implementation_with_a_sample(self):
-        self.assertEqual(check_samples(self, FrameBlender, {PillowFrameBlender: PillowFrameBlender})[0][0], PillowFrameBlender)
+        self.assertEqual(len(check_samples(self, FrameBlender, TestEveryFrameBlender.SAMPLES)), 2)

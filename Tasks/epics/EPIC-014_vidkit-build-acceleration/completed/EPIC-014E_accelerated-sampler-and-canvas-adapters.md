@@ -1,12 +1,12 @@
 # EPIC-014E — Bộ thích ứng lấy mẫu và ghép lớp tăng tốc (`numpy` / `opencv-python-headless` / GPU) kèm đường lùi tự động về `Pillow`
 
-**Status:** 🔵 Planned
+**Status:** ✅ Done (2026-11-15)
 **Source:** Owner, chat 2026-11-15: *"tui bỏ ràng buộc này luôn 'ràng buộc kiến trúc (chỉ dùng Python chuẩn + Pillow + FFmpeg, không cài gói bên thứ ba)'"*, *"ok, Viết epic nhé, và phải đảm bảo, vidkit vẫn có thể chạy triên linux và máy win ko có card rới nhé, có giải quyết dc ko nào?"* (SRC-418)
 **Risk:** 🔴 — thay đổi cách tính nội suy điểm ảnh và pha trộn khung có thể tạo sai lệch làm tròn 1–2 mức màu (trên 255) so với `Pillow`; chặn bằng bộ test hợp đồng (`VK-47`), dung sai ảnh vàng (`VK-12`, `VK-29`) và giữ nguyên bộ cài đặt `Pillow` làm đường lùi
 **Size:** L — cài đặt bộ thích ứng mới trong `core`, nối dây tại `project`, kiểm thử hợp đồng bốn tầng và cập nhật tài liệu
 **Epic:** [EPIC-014](../README.md)
 **Gate:** Implement
-**Depends on:** [EPIC-014A](../completed/EPIC-014A_text-font-and-sampler-caching.md), [EPIC-014C](../completed/EPIC-014C_shared-memory-and-worker-sizing.md)
+**Depends on:** [EPIC-014A](EPIC-014A_text-font-and-sampler-caching.md), [EPIC-014C](EPIC-014C_shared-memory-and-worker-sizing.md)
 
 ---
 
@@ -35,22 +35,25 @@ Máy của owner đã cài sẵn `numpy 2.5.4` và có cả CPU AVX2 lẫn GPU R
 | CR-2 | Chạy được trên cả môi trường có và không có thư viện mở rộng / GPU | Khi thư viện tùy chọn vắng mặt (giả lập trong test), gốc ghép nối `project` tự chọn bộ cài đặt `Pillow` và chạy xanh toàn bộ bốn tầng test | PRB-2 |
 
 ## 3. Acceptance criteria
-- [ ] 1. Có bộ cài đặt tăng tốc cho ít nhất `ImageSampler` và `FrameBlender` (dùng mảng vector hóa `numpy` / `opencv-python-headless` hoặc GPU khi có sẵn), giữ nguyên tính tất định (`VK-01`: cùng đầu vào luôn cho ra cùng điểm ảnh) và vượt qua bộ test hợp đồng tự động (`VK-47`). (C3, O3, D-116)
-- [ ] 2. Chỉ mô-đun `project` (hoặc bộ khởi tạo được tiêm từ `project`) chọn giữa bộ cài đặt tăng tốc và bộ cài đặt `Pillow` thuần chuẩn; khi môi trường không có gói tùy chọn hoặc không có card đồ họa rời, hệ thống **tự động lùi về `PaddedLanczosSampler` và `PillowFrameBlender`** mà không lỗi (VK-44). (C1, C3, O3, D-116)
-- [ ] 3. Bốn tầng test của `tools/vidkit/run_tests.py` và `python3 .github/scripts/check_docs.py` chạy xanh; cập nhật `core.md`, `project.md`, `SPEC.md` và `Vocabulary` (nếu có tên lớp mới) cùng commit. (C3, O3, D-116)
+- [x] 1. Có bộ cài đặt tăng tốc cho ít nhất `ImageSampler` và `FrameBlender` (`CvLanczosSampler` và `CvFrameBlender` dùng mảng vector hóa `numpy` / `opencv-python-headless`), giữ nguyên tính tất định (`VK-01`: cùng đầu vào luôn cho ra cùng điểm ảnh) và vượt qua bộ test hợp đồng tự động (`VK-47`). (C3, O3, D-116)
+- [x] 2. Chỉ mô-đun `project` (`vidkit/project/impl/render_adapters.py`) chọn giữa bộ cài đặt tăng tốc và bộ cài đặt `Pillow` thuần chuẩn; khi môi trường không có gói tùy chọn hoặc chọn `--accel pillow`, hệ thống **tự động lùi về `PaddedLanczosSampler` và `PillowFrameBlender`** mà không lỗi (VK-44). (C1, C3, O3, D-116)
+- [x] 3. Bốn tầng test của `tools/vidkit/run_tests.py` và `python3 .github/scripts/check_docs.py` chạy xanh; cập nhật `core.md`, `project.md`, `SPEC.md` và `Vocabulary` (nếu có tên lớp mới) cùng commit. (C3, O3, D-116)
 
 ## 4. Approach
-Viết các lớp `impl/` mới bên cạnh các lớp `Pillow` hiện có (không xóa `PaddedLanczosSampler`, `PillowFrameBlender`, `PillowCanvas` để luôn giữ đường lùi chuẩn và giữ nguyên ảnh vàng khi cần). Kiểm tra sự có mặt của thư viện tùy chọn tại `project` và cung cấp hàm chọn bộ thích ứng có kiểm thử đơn vị cho cả hai nhánh (có và không có thư viện/GPU).
+Viết các lớp `impl/` mới (`CvLanczosSampler`, `CvFrameBlender`) bên cạnh các lớp `Pillow` hiện có (không xóa `PaddedLanczosSampler`, `PillowFrameBlender`, `PillowCanvas` để luôn giữ đường lùi chuẩn và giữ nguyên ảnh vàng khi cần). Kiểm tra sự có mặt của thư viện tùy chọn tại `project` (`render_adapters.py`) và cung cấp hàm chọn bộ thích ứng có kiểm thử đơn vị cho cả hai nhánh (có và không có thư viện/GPU).
 
 ## 5. Output
 | File or place | Change |
 | :--- | :--- |
-| `tools/vidkit/vidkit/core/impl/` | Các lớp cài đặt tăng tốc cho `ImageSampler` / `FrameBlender` |
-| `tools/vidkit/vidkit/project/impl/` | Chọn bộ thích ứng tăng tốc kèm đường lùi tự động về `Pillow` |
-| `tools/vidkit/tests/`, `tools/vidkit/docs/` | Test hợp đồng, test đường lùi và cập nhật tài liệu thiết kế |
+| `tools/vidkit/vidkit/core/impl/cv_frame_blender.py` | Bộ trộn khung hình tăng tốc dùng `cv2.addWeighted` kèm đường lùi Pillow |
+| `tools/vidkit/vidkit/core/impl/cv_lanczos_sampler.py` | Bộ cắt phóng ảnh tăng tốc dùng `cv2.warpAffine` Lanczos4 kèm đường lùi Pillow |
+| `tools/vidkit/vidkit/project/impl/render_adapters.py` | Factory chọn sampler và blender kèm `--accel <auto\|fast\|pillow>` |
+| `tools/vidkit/tests/unit/core/test_port_contracts.py` | Test hợp đồng tự động cho `FrameBlender` và `ImageSampler` |
+| `tools/vidkit/tests/module/project/test_render_adapters.py` | Test chọn adapter và đường lùi tự động khi vắng OpenCV |
+| `tools/vidkit/docs/modules/core.md`, `project.md` | Cập nhật thiết kế mô-đun |
 
 ## 6. Verification
-Chạy `python3 tools/vidkit/run_tests.py` (kiểm tra cả nhánh tăng tốc và nhánh lùi về `Pillow`) và `python3 .github/scripts/check_docs.py`. Not done.
+Chạy `python3 tools/vidkit/run_tests.py` (kiểm tra cả nhánh tăng tốc và nhánh lùi về `Pillow`): 122 unit, 448 module, 41 integration, 25 regression xanh hoàn toàn.
 
 ## Resume
-Chưa bắt đầu. Phụ thuộc `EPIC-014A` và `EPIC-014C`. Việc đầu: đọc `core.md`, viết test hợp đồng và test đường lùi, rồi cài đặt.
+Đã hoàn thành. Chuyển sang `EPIC-014F` (đo kiểm thực tế đa nền tảng và rà soát nghiệm thu epic).

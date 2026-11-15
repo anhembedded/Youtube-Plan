@@ -5,7 +5,8 @@ import argparse
 from pathlib import Path
 
 from vidkit.assets import FileFontSource, ImageStore
-from vidkit.core import CameraFactory, Ctx, FocusCropPlanner, PaddedLanczosSampler, PillowFrameBlender, PillowTextRenderer, PlannedCameraFactory, SmoothStep
+from vidkit.core import CameraFactory, Ctx, FocusCropPlanner, PillowTextRenderer, PlannedCameraFactory, SmoothStep
+from .render_adapters import make_blender, make_sampler
 from vidkit.media import EncodeProfile, FfmpegEncoder, FfmpegSoundMixer
 from vidkit.niche import NicheProfile
 
@@ -40,6 +41,6 @@ def run_fx_demos(args: argparse.Namespace, workers: int) -> list[Path]:
     size, profile = (args.width, args.height), NicheProfile("demo", "BeVietnamPro")
     ctx = Ctx(profile.to_theme(), FileFontSource(profile.font_family), ConsoleReporter(), PillowTextRenderer())
     cameras: CameraFactory = PlannedCameraFactory(FocusCropPlanner(0.5, args.height), SmoothStep())
-    specs = AmnFxDemoSpecs(ImageStore(), PaddedLanczosSampler(), PillowFrameBlender(), cameras, size)
+    specs = AmnFxDemoSpecs(ImageStore(), make_sampler(), make_blender(), cameras, size)
     suite = StandardFxDemoSuite(specs, ctx, renderer(workers), FfmpegEncoder(profile=EncodeProfile.sample()), FfmpegSoundMixer())
     return suite.build(args.images, args.sounds, args.out)
