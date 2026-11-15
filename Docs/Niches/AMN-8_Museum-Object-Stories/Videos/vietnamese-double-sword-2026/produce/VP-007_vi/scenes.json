@@ -593,12 +593,24 @@
               "style": "title"
             },
             {
-              "text": "Việt Nam · Thế kỷ 19 · The Metropolitan Museum of Art (36.25.1452a–c)",
+              "text": "Thép, ngà, gỗ, xà cừ, đồng, bạc · Dài 87,6 cm",
+              "style": "body"
+            },
+            {
+              "text": "Việt Nam · Thế kỷ 18–19 · The Metropolitan Museum of Art · 36.25.1452a–c",
               "style": "body"
             },
             "---",
             {
-              "text": "Follow Objects of Asia để khám phá điều lịch sử để lại.",
+              "text": "Nghiên cứu & biên tập: Objects of Asia · Giọng đọc: AI",
+              "style": "body"
+            },
+            {
+              "text": "Thà để ngỏ một câu hỏi còn hơn đưa ra câu trả lời mà bằng chứng không bảo vệ được.",
+              "style": "body"
+            },
+            {
+              "text": "Follow Objects of Asia",
               "style": "accent"
             }
           ],
@@ -607,7 +619,7 @@
             125.0
           ],
           "y": 0.5,
-          "size": 38
+          "size": 34
         }
       ],
       "sfx": [
