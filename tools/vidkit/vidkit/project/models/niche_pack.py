@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from pathlib import Path
 
 from vidkit.audio import PacingRules, PausePlan
 from vidkit.core import Loudness, Theme
@@ -114,6 +115,8 @@ class NichePack:
     """
     name: str
     font_family: str = "BeVietnamPro"
+    fonts: dict[str, str] = field(default_factory=dict)
+    niche_dir: Path | None = None
     theme: Theme = field(default_factory=Theme)
     lint: LintSettings = field(default_factory=LintSettings)
     review: ReviewProfile = field(default_factory=ReviewProfile)

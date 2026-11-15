@@ -66,7 +66,7 @@ Kiểu giá trị bất biến (dataclass đóng băng) khai báo ở `core/mode
 | Trường | Kiểu | Nguồn | Ai đọc |
 | :--- | :--- | :--- | :--- |
 | `theme` | `Theme` | `niche.NicheProfile.to_theme()` | `fx`, `scene` |
-| `fonts` | `FontSource` | `assets.FileFontSource` | `fx` |
+| `fonts` | `FontSource` / `RoleFontSource` | `assets.FileFontSource` | `fx` |
 | `reporter` | `Reporter` | `project.ConsoleReporter` | `render`; `project` giữ bản của riêng nó |
 | `text` | `TextRenderer` | `core.PillowTextRenderer` | `fx` |
 
@@ -117,7 +117,7 @@ Quy tắc:
 | `Transform` | `core` | `apply_point`, `inverse`, `warp`, `map_rect` (đã cài) | `Affine` | VK-04 |
 | `Canvas` | `core` | `image`, `size`, `fill`, `composite` | `PillowCanvas` | VK-05 |
 | `TextRenderer` | `core` | `render` | `PillowTextRenderer` | VK-05 |
-| `FontSource` | `core` | `load` | `assets.FileFontSource`; `FakeFontSource` | VK-18 |
+| `FontSource` / `RoleFontSource` | `core` | `load`, `load_role` | `assets.FileFontSource`; `FakeFontSource` | VK-18, VK-68 |
 | `Reporter` | `core` | `info`, `warn` | `project.ConsoleReporter`; `RecordingReporter` | VK-42 |
 | `Layer` | `scene` | `kind`, `span`, `source`, `text`, `draw`, `active` | `fx.ImageLayer`, `TextLayer`, `SourceLineLayer`; `FakeLayer` | VK-01, VK-47 |
 | `Scene` | `scene` | `name`, `composition`, `layers`, `frame`; đã cài: `placed_layers` | `LayeredScene`; đã cài: `SequentialScene` | VK-01, VK-10 |

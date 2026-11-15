@@ -23,9 +23,11 @@
 ```mermaid
 classDiagram
   class FontSource { <<abstract, core>> load(size, bold) }
+  class RoleFontSource { <<abstract, core>> load_role(role, size) }
   class ImageSource { <<abstract, niche>> load(path) }
   class AssetRegister { <<abstract>> read(script) check(records, root) }
-  FontSource <|-- FileFontSource
+  FontSource <|-- RoleFontSource
+  RoleFontSource <|-- FileFontSource
   ImageSource <|-- ImageStore
   AssetRegister <|-- MarkdownAssetRegister
   MarkdownAssetRegister ..> AssetRecord
@@ -43,7 +45,7 @@ flowchart LR
 ## 3. Hợp đồng công khai
 | Tên | Ký hiệu | Hợp đồng | Lỗi |
 | :--- | :--- | :--- | :--- |
-| `FileFontSource(family, roots, folder)` | `load(size, bold)` | tìm `<family>-Regular/Bold.ttf` trong `folder` (mặc định `Docs/Resources/Fonts`, bố cục của repo) dưới từng gốc, từ mọi thư mục cha của tệp mã; **từ thư mục làm việc nào cũng thấy** (VK-18) | `FontNotFound` nêu mọi đường dẫn đã thử |
+| `FileFontSource(family, roots, folder, fonts, niche_dir)` | `load(size, bold)`, `load_role(role, size)` | tìm font theo vai trò (`sans`, `sans_bold`, `serif`, `serif_semibold`, `serif_italic`) trong `niche_dir` hoặc `folder` (mặc định `Docs/Resources/Fonts`) dưới từng gốc; từ thư mục làm việc nào cũng thấy (VK-18, VK-68) | `FontNotFound` nêu mọi đường dẫn đã thử |
 | `ImageStore(max_bytes=None)` | `load(path)` | ảnh RGBA và màu nền; không trần mặc định (D-076) | `AssetError` (không có tệp, không đọc được), `ImageTooLarge` |
 | `AssetRecord` | `id`, `files`, `source`, `licence`, `dropped` | giá trị bất biến, `files` là đường dẫn viết trong ô | — |
 | `AssetIssue` | `id`, `message`, `file` | một vấn đề, nêu mã tài sản | — |
@@ -73,6 +75,7 @@ Nhập `core` (`FontSource`, `Picture`, `VidkitError`), `niche` (`ImageSource`),
 | Yêu cầu | Hợp đồng | Test |
 | :--- | :--- | :--- |
 | VK-18 | `FileFontSource` | `test_regression_font_found_from_other_working_directory` |
+| VK-68 | `RoleFontSource`, `FileFontSource` | `test_font_roles.py` (unit và module: 5 vai trò, nạp tệp, bộ thử tiếng Việt) |
 | VK-19 | `ImageStore` | `test_image_over_the_cap_rejected_with_file_in_error` (vế "giữ ảnh đã nạp": chưa làm) |
 | VK-20 | `AssetRegister` | các ca ở mục 7 |
 

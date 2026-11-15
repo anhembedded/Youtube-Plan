@@ -42,7 +42,7 @@ def compose_video(project, pack):
     >>> compose_video.__name__
     'compose_video'
     """
-    ctx = Ctx(pack.theme, FileFontSource(pack.font_family), ConsoleReporter(), PillowTextRenderer())
+    ctx = Ctx(pack.theme, FileFontSource(pack.font_family, fonts=pack.fonts, niche_dir=pack.niche_dir), ConsoleReporter(), PillowTextRenderer())
     builder = ProjectVideoBuilder(ImageStore(pack.assets.max_image_bytes), SrtReader(), MarkdownScriptVoiceReader(pack.script.heading, pack.script.name_pattern, pack.script.column),
                                   WordSceneAligner(), standard_layer_registry(), standard_transition_registry(), PaddedLanczosSampler(), PillowFrameBlender(),
                                   PlannedCameraFactory(FocusCropPlanner(pack.focus_height, project.height), SmoothStep()), CumulativeBoundary(), FfmpegLevelMeter(), pack,

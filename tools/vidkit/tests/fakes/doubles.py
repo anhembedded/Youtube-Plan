@@ -5,7 +5,7 @@ from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont
 
-from vidkit.core import Canvas, Composition, Ctx, FontSource, FootageClip, FootageSource, MediaFacts, Picture, Reporter, Theme
+from vidkit.core import Canvas, Composition, Ctx, FontSource, FootageClip, FootageSource, MediaFacts, Picture, Reporter, RoleFontSource, Theme
 from vidkit.core import PillowTextRenderer
 from vidkit.niche import ImageSource
 from vidkit.project import Clock
@@ -15,10 +15,10 @@ from vidkit.render import Encoder, Stopwatch
 from vidkit.scene import Layer
 
 
-class FakeFontSource(FontSource):
+class FakeFontSource(RoleFontSource):
     """Pillow's built-in font at any size."""
 
-    def load(self, size, bold=False):
+    def load_role(self, role: str, size: int):
         return ImageFont.load_default(size)
 
 

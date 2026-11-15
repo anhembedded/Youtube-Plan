@@ -54,7 +54,7 @@ Docs/Niches/<ngách>/Videos/<chủ đề>-<năm>/
 ```
 **`project.json`** (giản đồ 1): `id` (`VP-nnn`, bắt đầu tên thư mục), `name`, `niche`, `lang`, `composition` (`width`, `height`, `fps`), `inputs` (`script`, `voice`, `subtitles`, `images`, `sounds`, tùy chọn `register`, `scenes`, `legacy_segments`), `output`. Đường dẫn tính từ tệp, viết bằng `/`; `repo:` tính từ gốc repo. Số `VP` dùng một lần cho cả repo và được ghi trong `Videos/README.md` của ngách.
 
-**`pack.json`** (gói ngách, giản đồ 1): chỉ ghi điều ngách quyết, phần còn lại lấy mặc định. Các mục: `font_family`, `theme`, `lint` (`still_seconds`, `luma_floor`, `source_line`, `text_overlap`; mặc định đều tắt), `review` (ngưỡng kiểm video), `sheet_step`, `subtitles` (`size`, `bottom`, `edge`, `highlight`, giới hạn một phụ đề), `script` (`heading`, `name_pattern`, `column`, `dropped`), `voice` (`noise_db`, `min_pause`, `abbreviations`, `plan`), `join`, `assets.max_image_bytes`, `map` (`forbidden_layers`, `forbidden_names`, `declare_for`), `loudness`, `bed_below_db`, `focus_height`, `comment` để ghi nguồn các số. Khóa không ai đọc là lỗi. Ví dụ: `Docs/Niches/AMN-8_Museum-Object-Stories/pack.json`. Thêm ngách mới = thêm một thư mục và một `pack.json`, không sửa mã.
+**`pack.json`** (gói ngách, giản đồ 1): chỉ ghi điều ngách quyết, phần còn lại lấy mặc định. Các mục: `font_family`, `fonts` (khai phông theo vai trò: `sans`, `sans_bold`, `serif`, `serif_semibold`, `serif_italic`, VK-68), `theme`, `lint` (`still_seconds`, `luma_floor`, `source_line`, `text_overlap`; mặc định đều tắt), `review` (ngưỡng kiểm video), `sheet_step`, `subtitles` (`size`, `bottom`, `edge`, `highlight`, giới hạn một phụ đề), `script` (`heading`, `name_pattern`, `column`, `dropped`), `voice` (`noise_db`, `min_pause`, `abbreviations`, `plan`), `join`, `assets.max_image_bytes`, `map` (`forbidden_layers`, `forbidden_names`, `declare_for`), `loudness`, `bed_below_db`, `focus_height`, `comment` để ghi nguồn các số. Khóa không ai đọc là lỗi. Ví dụ: `Docs/Niches/AMN-8_Museum-Object-Stories/pack.json`. Thêm ngách mới = thêm một thư mục và một `pack.json`, không sửa mã.
 
 Bảng thuộc tính của khối `theme` trong `pack.json` (VK-67):
 | Thuộc tính | Kiểu | Mặc định | Ý nghĩa & nguồn giá trị |
@@ -86,6 +86,15 @@ Bảng thuộc tính của khối `theme` trong `pack.json` (VK-67):
 | `source_record` | RGB `[r, g, b]` | `[140, 74, 47]` | Màu thẻ nguồn HỒ SƠ |
 | `source_photo` | RGB `[r, g, b]` | `[70, 68, 62]` | Màu thẻ nguồn ẢNH |
 | `source_today` | RGB `[r, g, b]` | `[84, 102, 86]` | Màu thẻ nguồn NGÀY NAY |
+
+Bảng vai trò phông chữ trong mục `fonts` của `pack.json` (VK-68):
+| Vai trò (`FONT_ROLES`) | Ý nghĩa & ví dụ tệp | Mặc định khi không khai |
+| :--- | :--- | :--- |
+| `sans` | Chữ không chân thường (phụ đề, nhãn phụ): `BeVietnamPro-Regular.ttf` | `<font_family>-Regular.ttf` |
+| `sans_bold` | Chữ không chân đậm (tiêu đề phụ, số liệu nổi): `BeVietnamPro-Bold.ttf` | `<font_family>-Bold.ttf` |
+| `serif` | Chữ có chân thường (chú thích nhãn bảo tàng): `SourceSerif4-Regular.ttf` | `<font_family>-Regular.ttf` |
+| `serif_semibold` | Chữ có chân bán đậm (tiêu đề nhãn bảo tàng): `SourceSerif4-Semibold.ttf` | `<font_family>-Bold.ttf` |
+| `serif_italic` | Chữ có chân nghiêng (tên tác phẩm, từ Hán-Việt): `SourceSerif4-It.ttf` | `<font_family>-Regular.ttf` |
 
 ## 4. `scenes.json`
 Ví dụ đầy đủ: `produce/VP-001_en/scenes.json` của video 07. Khung:

@@ -9,7 +9,7 @@ from dataclasses import fields
 from pathlib import Path
 
 from vidkit.audio import PacingRules, PausePlan
-from vidkit.core import Loudness, Theme, VidkitError
+from vidkit.core import FONT_ROLES, Loudness, Theme, VidkitError
 from vidkit.qa import ReviewProfile
 
 from ..contracts.niche_packs import NichePackLoader
@@ -37,6 +37,12 @@ def _valid(value, hint) -> bool:
         return isinstance(value, (int, float)) and not isinstance(value, bool)
     if hint is str:
         return isinstance(value, str)
+    if origin is dict or hint is dict:
+        if not isinstance(value, dict):
+            return False
+        if args:
+            return all(isinstance(k, args[0]) and _valid(v, args[1]) for k, v in value.items())
+        return True
     if origin is tuple:
         if not isinstance(value, (list, tuple)):
             return False
@@ -51,6 +57,8 @@ NESTED_REPEAT = r"[(][^)]*[+*][^)]*[)][+*{]"      # a repeated group that contai
 
 def _plain(value):
     """Lists from JSON become tuples (the values of a pack are immutable)."""
+    if isinstance(value, dict):
+        return {k: _plain(v) for k, v in value.items()}
     return tuple(_plain(v) for v in value) if isinstance(value, list) else value
 
 
@@ -134,18 +142,23 @@ class JsonNichePackLoader(NichePackLoader):
         if "loudness" in data:
             args["loudness"] = self._make(Loudness, data["loudness"], "loudness", file)
         hints = typing.get_type_hints(NichePack)
-        for key in ("font_family", "sheet_step", "bed_below_db", "focus_height"):
+        for key in ("font_family", "fonts", "sheet_step", "bed_below_db", "focus_height"):
             if key in data:
                 if not _valid(data[key], hints[key]):
                     raise VidkitError(f"`{key}` has the wrong kind of value: {data[key]!r}", file=str(file), fix=f"write `{key}` as {hints[key]}".replace("typing.", ""))
                 args[key] = _plain(data[key])
-        pack = NichePack(**args)
+        pack = NichePack(**args, niche_dir=file.parent)
         self._ranges(pack, file)
         return pack
 
     @staticmethod
     def _ranges(pack: NichePack, file: Path) -> None:
         """Values that have the right kind but cannot work: a limit at or below zero, a fraction outside the frame, a pattern that does not compile or can take for ever."""
+        for role, font_file in pack.fonts.items():
+            if role not in FONT_ROLES:
+                raise VidkitError(f"`fonts` has unknown role `{role}`", file=str(file), fix=f"use one of: {', '.join(sorted(FONT_ROLES))}")
+            if not font_file or not isinstance(font_file, str):
+                raise VidkitError(f"`fonts.{role}` must name a font file", file=str(file), fix=f"set `fonts.{role}` to a font file name")
         checks = ((pack.sheet_step > 0, "sheet_step", "above 0"), (0 < pack.focus_height <= 1, "focus_height", "between 0 (not included) and 1"),
                   (0 < pack.subtitles.bottom <= 1, "subtitles.bottom", "between 0 (not included) and 1"),
                   (pack.lint.still_seconds is None or pack.lint.still_seconds > 0, "lint.still_seconds", "above 0"),

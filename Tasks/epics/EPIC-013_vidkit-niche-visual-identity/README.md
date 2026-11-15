@@ -29,7 +29,7 @@
 | Id | Task | Depends on | Risk | Status |
 | :--- | :--- | :--- | :-: | :--- |
 | [EPIC-013A](completed/EPIC-013A_theme-properties.md) | `Theme` và gói ngách ghi được các thuộc tính diện mạo mới; gói không ghi thì ra đúng hình như trước | None | 🟡 | Done |
-| [EPIC-013B](incomplete/EPIC-013B_font-roles.md) | Gói ngách khai họ chữ có chân bên cạnh họ không chân; thẻ chọn chữ theo vai trò | EPIC-013A | 🟡 | Planned |
+| [EPIC-013B](completed/EPIC-013B_font-roles.md) | Gói ngách khai họ chữ có chân bên cạnh họ không chân; thẻ chọn chữ theo vai trò | EPIC-013A | 🟡 | Done |
 | [EPIC-013C](incomplete/EPIC-013C_label-card-painter.md) | Thẻ thông tin, thẻ câu hỏi và thẻ kết vẽ được như nhãn bảo tàng, theo `card_style: label` | EPIC-013A, EPIC-013B | 🔴 | Planned |
 | [EPIC-013D](incomplete/EPIC-013D_source-tag-dateline.md) | Hai hiệu ứng mới: thẻ nguồn gắn màu theo loại nguồn và dòng định vị đầu cảnh (nơi và lúc) | EPIC-013A, EPIC-013B | 🟡 | Planned |
 | [EPIC-013E](incomplete/EPIC-013E_ruler-timeline.md) | FX-15 có kiểu `ruler`: thước có vạch, đoạn đứt, vùng gạch chéo cho khoảng nguồn im, đường kích thước | EPIC-013A, EPIC-013B | 🟡 | Planned |

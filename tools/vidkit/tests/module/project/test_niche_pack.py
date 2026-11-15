@@ -202,3 +202,17 @@ class TestPackValueChecks(unittest.TestCase):
             for name in ("", "../X", "a/b", ".hidden"):
                 with self.assertRaises(VidkitError):
                     JsonNichePackLoader(Path(tmp)).load(name)
+
+    def test_a_pack_may_set_custom_font_roles_and_niche_dir(self):
+        """VK-68: a pack may declare fonts per role, and niche_dir is recorded."""
+        with tempfile.TemporaryDirectory() as tmp:
+            pack_in(Path(tmp), "X", {"schema": 1, "fonts": {"serif": "SourceSerif4-Regular.ttf"}})
+            pack = JsonNichePackLoader(Path(tmp)).load("X")
+            self.assertEqual(pack.fonts, {"serif": "SourceSerif4-Regular.ttf"})
+            self.assertEqual(pack.niche_dir, Path(tmp) / "Docs" / "Niches" / "X")
+
+    def test_a_pack_with_invalid_fonts_configuration_is_refused(self):
+        """VK-68: unknown role, empty font file or non-dict fonts is rejected naming key."""
+        self.fails({"fonts": {"fraktur": "font.ttf"}}, "fonts")
+        self.fails({"fonts": "not_a_dict"}, "fonts")
+        self.fails({"fonts": {"serif": ""}}, "fonts.serif")

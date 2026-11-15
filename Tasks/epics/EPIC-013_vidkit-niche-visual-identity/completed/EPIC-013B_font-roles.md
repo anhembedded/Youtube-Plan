@@ -1,6 +1,6 @@
 # EPIC-013B — Vai trò chữ và họ chữ thứ hai
 
-**Status:** 🔵 Planned
+**Status:** 🟢 Completed
 **Source:** Owner, 2026-11-15: *"lập epic đi. cho section khác viết, sau đó, bạn back về cái video obj bạn đang làm đi"* (sau khi duyệt PRO-003 và PRO-004). Dịch: lập epic, để phiên khác viết mã, trợ lý quay lại video của AMN-8.
 **Risk:** 🟡 — đổi mã dùng chung; chặn bằng mặc định giữ hành vi cũ và ảnh vàng hiện có
 **Size:** M — mã, test bốn tầng và ảnh vàng; số giờ chưa ước lượng (TODO → Plan phase)
@@ -28,19 +28,23 @@ Bộ công cụ nạp một họ chữ qua `ctx.fonts.load(size, bold)` (`core/c
 | CR-1 | Mọi ký tự dấu tiếng Việt vẽ được ở cả năm kiểu chữ (sans thường, sans đậm, serif thường, serif bán đậm, serif nghiêng) | 0 ký tự trống trong bộ thử `ệ ữ ằ ẳ ẵ ặ ỷ Đ Ơ Ư` | PRB-2 |
 
 ## 3. Acceptance criteria
-- [ ] 1. Hợp đồng chữ có khái niệm vai trò (`sans`, `sans_bold`, `serif`, `serif_semibold`, `serif_italic`), thêm lớp trừu tượng mới ở `core/contracts/`, không làm vỡ chữ ký cũ; bản giả cho test viết tay (`vidkit-code-rules` mục 2). (O3, PB-48)
-- [ ] 2. `pack.json` khai tệp phông cho từng vai trò (mặc định: họ không chân hiện tại cho mọi vai trò); tìm tệp ở `Docs/Resources/Fonts/` hoặc thư mục ngách. (O3, PB-48)
-- [ ] 3. Bộ thử dấu tiếng Việt qua cả năm kiểu chữ không có ký tự trống (test mô-đun). (O3, PB-48)
-- [ ] 4. Gói không khai họ chữ thứ hai ra hình giống hệt trước. (O3, PB-48)
+- [x] 1. Hợp đồng chữ có khái niệm vai trò (`sans`, `sans_bold`, `serif`, `serif_semibold`, `serif_italic`), thêm lớp trừu tượng mới ở `core/contracts/`, không làm vỡ chữ ký cũ; bản giả cho test viết tay (`vidkit-code-rules` mục 2). (O3, PB-48)
+- [x] 2. `pack.json` khai tệp phông cho từng vai trò (mặc định: họ không chân hiện tại cho mọi vai trò); tìm tệp ở `Docs/Resources/Fonts/` hoặc thư mục ngách. (O3, PB-48)
+- [x] 3. Bộ thử dấu tiếng Việt qua cả năm kiểu chữ không có ký tự trống (test mô-đun). (O3, PB-48)
+- [x] 4. Gói không khai họ chữ thứ hai ra hình giống hệt trước. (O3, PB-48)
 
 ## 4. Approach
 Mở rộng nguồn phông thay vì đổi hợp đồng cũ (nguyên tắc mở/đóng); vai trò chữ cho thẻ được chọn ở EPIC-013C.
 
 ## 5. Output
-`core/contracts/`, `assets/impl/file_font_source.py` hoặc lớp mới, `project/impl/json_niche_pack_loader.py`, tests, `docs/USAGE.md`, `docs/modules/assets.md`.
+`core/contracts/fonts.py`, `assets/impl/file_font_source.py`, `project/impl/json_niche_pack_loader.py`, `project/models/niche_pack.py`, tests (`test_font_roles.py`, `test_niche_pack.py`), `docs/SPEC.md`, `docs/SAD.md`, `docs/USAGE.md`, `docs/modules/assets.md`, `docs/CONTRACTS.md`.
 
 ## 6. Verification
-Mỗi tiêu chí ở mục 3 kiểm bằng test ở tầng thấp nhất chứng minh được (`vidkit-code-rules` mục 3); chạy `python3 .github/scripts/check_docs.py` (chạy cả bốn tầng test). Not done: chưa làm.
+Bốn tầng test đều xanh:
+- Unit: `tools/vidkit/tests/unit/core/test_font_roles.py` (5 ca: FONT_ROLES, FontSource fallback, RoleFontSource delegation, FakeFontSource, abstract methods).
+- Module: `tools/vidkit/tests/module/assets/test_font_roles.py` (6 ca: mặc định sans cho mọi vai trò, nạp custom roles, vai trò lạ báo lỗi kèm fix, tìm trong niche_dir, kiểm tra dấu tiếng Việt 0 ký tự trống đạt CR-1/PRB-2); `tools/vidkit/tests/module/project/test_niche_pack.py` (nạp pack có fonts, từ chối fonts sai kiểu hoặc vai trò lạ).
+- Architecture: 19 ca test `test_classes.py` kiểm tra mọi lớp trừu tượng, concrete subclasses, DATA_ALLOWLIST, giới hạn dòng và doctest.
+- Regression: `test_regressions.py` xanh; mặc định phông giữ nguyên 100%.
 
 ## Resume
-Chưa bắt đầu. Việc đầu: đọc các tài liệu ở mục 1.1, viết thiết kế ngắn của phần thay đổi (hợp đồng, trường mới, kiểm thử), rồi làm; sau cùng một lượt đọc riêng của phiên khác (D-070).
+Đã hoàn thành EPIC-013B. Chuyển sang completed/ và tiếp tục làm EPIC-013C (LabelCardPainter).
