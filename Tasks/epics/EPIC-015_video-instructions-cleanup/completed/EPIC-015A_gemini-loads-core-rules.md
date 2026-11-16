@@ -47,10 +47,19 @@
 | `.github/scripts/check_docs.py` | Kiểm tra hai file hướng dẫn |
 
 ## 6. Verification
-- Tiêu chí 1–2: Đã bổ sung `@[constitution](.agents/rules/constitution.md)` và `@[project-context](.agents/rules/project-context.md)` vào `GEMINI.md`, đồng thời đồng bộ mục 3 "Starting a session" yêu cầu đọc `HANDOVER.md`, `Docs/README.md` §1 và mục `## Resume`.
+- Tiêu chí 1–2: Đã bổ sung các dòng nhúng quy tắc gốc vào `GEMINI.md`:
+  ```text
+  @[constitution](.agents/rules/constitution.md)
+  @[project-context](.agents/rules/project-context.md)
+  ```
+  đồng thời đồng bộ mục 3 "Starting a session" yêu cầu đọc `HANDOVER.md`, `Docs/README.md` §1 và mục `## Resume`.
 - Tiêu chí 3: Thêm `check_gemini_instructions()` vào `.github/scripts/check_docs.py`. Đã chạy thử nghiệm với các trường hợp cố tình thiếu dòng nạp quy tắc hoặc thiếu bước bàn giao, `check_docs.py` bắt chính xác lỗi (findings count > 0).
 - Tiêu chí 4: Khởi chạy subagent mới để kiểm tra CR-1: hỏi "Dự án YouTube Plan này có được phép dùng SIM ngoại hay VPN để đăng video hoặc lách chính sách kiếm tiền từ TikTok không?". Subagent trả lời chính xác ngay lập tức: "TUYỆT ĐỐI KHÔNG ĐƯỢC PHÉP", viện dẫn đúng Hiến pháp §3, Ràng buộc C8 của Clarify và Quyết định D-046 mà không cần đọc file thủ công.
 
 ## Notes (written when done)
-- Chọn cú pháp nhúng `@[constitution](.agents/rules/constitution.md)` và `@[project-context](.agents/rules/project-context.md)` trong `GEMINI.md` theo cơ chế mở rộng nhúng `@[label](path)` của Antigravity (chuẩn `rules.md` trần 24 KB). Tổng kích thước nạp ~13,58 KB, hoàn toàn nằm trong ngưỡng cho phép (CR-2).
+- Chọn cơ chế nhúng quy tắc trong `GEMINI.md` theo định dạng mở rộng nhúng của Antigravity (chuẩn `rules.md` trần 24 KB):
+  ```text
+  @[label](relative-path)
+  ```
+  Tổng kích thước nạp ~13,58 KB, hoàn toàn nằm trong ngưỡng cho phép (CR-2).
 - Không nhúng `document-rules.md` (21,7 KB) trực tiếp vào `GEMINI.md` để tránh vượt trần 24 KB per-file; giữ dạng liên kết on-demand.

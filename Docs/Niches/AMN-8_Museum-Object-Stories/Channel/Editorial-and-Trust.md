@@ -2,11 +2,11 @@
 
 | Trường | Giá trị |
 | :--- | :--- |
-| Phiên bản | 1.3 (2026-11-15): nhạc nền ở mọi video (D-117), thêm `CH-17` văn phong văn học (D-118) · 1.2 (2026-11-15): `CH-6` ghi hai ngoại lệ nguồn gốc (D-106) · 1.1 (2026-11-15): thêm `CH-16` người kể và dữ kiện ([D-102](../../../Decisions/D-102_amn8-narrator-guide-no-added-facts.md)) · 1.0 (2026-11-07) |
+| Phiên bản | 1.4 (2026-11-16): Cập nhật `CH-15` theo [D-121](../../../Decisions/D-121_amn8-on-screen-text-plain-small-no-boxes.md) (chữ trơn nhỏ không hộp, không dùng thẻ hộp `FX-07`/`FX-09`) · 1.3 (2026-11-15): nhạc nền ở mọi video (D-117), thêm `CH-17` văn phong văn học (D-118) · 1.2 (2026-11-15): `CH-6` ghi hai ngoại lệ nguồn gốc (D-106) · 1.1 (2026-11-15): thêm `CH-16` người kể và dữ kiện ([D-102](../../../Decisions/D-102_amn8-narrator-guide-no-added-facts.md)) · 1.0 (2026-11-07) |
 | Trạng thái | **Chính thức (Official)** — kim chỉ nam biên tập và sản xuất cho mọi video của AMN-8 |
 | Chỉ mục kênh | [`Channel/README.md`](README.md) (`CH-6` đến `CH-10`, `AX-1` đến `AX-12`) |
 | Nguồn khảo sát (`Research/`) | [Research/Discover.md](../Research/Discover.md), [Research/S1_object-shortlist.md](../Research/S1_object-shortlist.md), [Research/Tone-Discover.md](../Research/Tone-Discover.md), [Research/Trust-Signals.md](../Research/Trust-Signals.md) |
-| Quyết định phê duyệt | [D-025](../../../Decisions/D-025_amn8-pilot-voice-nichalia-schwartz.md), [D-029](../../../Decisions/D-029_subtitles-lower-focal-point-higher.md), [D-033](../../../Decisions/D-033_trust-signals-and-c2pa.md), [D-034](../../../Decisions/D-034_channel-tone-warm-conversational.md), [D-035](../../../Decisions/D-035_audience-lens-and-review-process.md), [D-036](../../../Decisions/D-036_editorial-razor-and-positioning-c.md), [D-055](../../../Decisions/D-055_amn8-voice-first-narration-and-owner-read-aloud.md) |
+| Quyết định phê duyệt | [D-025](../../../Decisions/D-025_amn8-pilot-voice-nichalia-schwartz.md), [D-029](../../../Decisions/D-029_subtitles-lower-focal-point-higher.md), [D-033](../../../Decisions/D-033_trust-signals-and-c2pa.md), [D-034](../../../Decisions/D-034_channel-tone-warm-conversational.md), [D-035](../../../Decisions/D-035_audience-lens-and-review-process.md), [D-036](../../../Decisions/D-036_editorial-razor-and-positioning-c.md), [D-055](../../../Decisions/D-055_amn8-voice-first-narration-and-owner-read-aloud.md), [D-121](../../../Decisions/D-121_amn8-on-screen-text-plain-small-no-boxes.md) |
 
 ## At a glance
 | | |
@@ -163,9 +163,9 @@
   - `FX-04`: Thước đo tỷ lệ & Khung kỹ thuật HUD (Scale HUD & Calipers Bracket)
   - `FX-05`: Kính lúp vi mô & Vòng tròn phóng đại (Focus Loupe & Circular Inset)
   - `FX-06`: Chia màn hình đối chiếu (Comparative Split-Screen Wipe)
-  - `FX-07`: Thẻ đồ họa trượt chuyển động (Glassmorphism Slide-In Card)
+  - `FX-07`: Thẻ đồ họa trượt chuyển động (Glassmorphism Slide-In Card — Không dùng theo [D-121](../../../Decisions/D-121_amn8-on-screen-text-plain-small-no-boxes.md); thay bằng chữ trơn nhỏ không hộp)
   - `FX-08`: Bản đồ hải trình & Tuyến địa lý động (Geographic Route & Provenance Journey)
-  - `FX-09`: Thẻ câu hỏi cao trào tương tác (Climax Interactive Question Card)
+  - `FX-09`: Thẻ câu hỏi cao trào tương tác (Climax Interactive Question Card — Không dùng theo [D-121](../../../Decisions/D-121_amn8-on-screen-text-plain-small-no-boxes.md); thay bằng câu hỏi chữ trơn nhỏ không hộp)
   - `FX-10`: Thẻ bảo tàng hai lớp & Âm vang lưu luyến (Two-Layer Museum Card & Wistful Linger, `tail=4`)
 - **Quy trình kịch bản:** Mọi cảnh `SC-n` trong kịch bản phải đối chiếu 8 tiêu chí kiểm tra (`CK-01` đến `CK-08`) tại [`Visual-Effects-Checklist.md`](Visual-Effects-Checklist.md) trước khi bước vào dựng bản mẫu.
 
