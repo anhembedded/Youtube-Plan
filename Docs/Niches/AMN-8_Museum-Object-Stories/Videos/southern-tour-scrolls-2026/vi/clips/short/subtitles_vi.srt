@@ -1,187 +1,279 @@
 1
-00:00:00,271 --> 00:00:01,925
+00:00:00,346 --> 00:00:02,033
 Ai đang đứng dưới chiếc lọng vàng này?
 
 2
-00:00:02,465 --> 00:00:04,891
+00:00:03,073 --> 00:00:05,591
 Giữa một cuộn lụa dài gần mười bốn mét,
 
 3
-00:00:04,891 --> 00:00:06,151
-nó chỉ là một chấm nhỏ.
+00:00:05,591 --> 00:00:07,160
+người ấy chỉ là một chấm nhỏ.
 
 4
-00:00:06,691 --> 00:00:08,970
-Vậy mà mọi thứ trong tranh đều xoay quanh nó.
+00:00:07,667 --> 00:00:10,204
+Vậy mà mọi thứ trong tranh đều xoay quanh người ấy.
 
 5
-00:00:09,910 --> 00:00:12,180
+00:00:11,406 --> 00:00:13,875
 Theo tạp chí Humanities của Hoa Kỳ,
 
 6
-00:00:12,180 --> 00:00:13,131
+00:00:13,875 --> 00:00:15,986
 đó là hoàng đế Khang Hy,
 
 7
-00:00:13,131 --> 00:00:15,762
-năm một nghìn sáu trăm tám mươi chín,
+00:00:15,986 --> 00:00:18,061
+trong chuyến tuần du phương Nam năm một
 
 8
-00:00:15,762 --> 00:00:17,845
-lúc bắt đầu một ngày trên đường tuần phương Nam.
+00:00:18,061 --> 00:00:19,576
+nghìn sáu trăm tám mươi chín.
 
 9
-00:00:18,785 --> 00:00:20,807
-Nhưng người cầm cọ không đứng ở đó.
+00:00:20,949 --> 00:00:23,492
+Nhưng người dựng nên cảnh tượng ấy lại không
 
 10
-00:00:21,340 --> 00:00:23,701
-Họa gia Vương Huy, người được nhà vua chọn
+00:00:23,492 --> 00:00:24,936
+phải người chứng kiến nó.
 
 11
-00:00:23,701 --> 00:00:25,095
-để chỉ đạo bộ tranh,
+00:00:25,806 --> 00:00:28,088
+Họa gia Vương Huy, người được nhà vua giao
 
 12
-00:00:25,095 --> 00:00:27,270
-nhiều khả năng chưa từng đi cùng đoàn xa giá.
+00:00:28,088 --> 00:00:29,439
+trọng trách chỉ đạo bộ tranh.
 
 13
-00:00:27,810 --> 00:00:30,266
-Ông dựng lại con đường từ nhật ký triều
+00:00:30,106 --> 00:00:32,067
+Ông không đi theo đoàn xa giá;
 
 14
-00:00:30,266 --> 00:00:32,448
-đình, bản đồ, và lời kể của những người có mặt.
+00:00:32,067 --> 00:00:34,363
+ông dựng lại cảnh từ nhật ký triều đình,
 
 15
-00:00:32,988 --> 00:00:35,396
-Một người vẽ con đường mà chân mình chưa
+00:00:34,363 --> 00:00:36,462
+bản đồ và lời kể của những người có mặt.
 
 16
-00:00:35,396 --> 00:00:36,158
-từng bước qua.
+00:00:37,074 --> 00:00:39,729
+Phía sau ông còn có cả một nhóm họa sĩ,
 
 17
-00:00:37,098 --> 00:00:39,924
-Và bộ tranh phải đi qua cửa nhà vua trước khi thành hình.
+00:00:39,729 --> 00:00:42,114
+phụ trách nhân vật, kiến trúc và phong cảnh.
 
 18
-00:00:40,463 --> 00:00:42,776
-Trước hết là bản nháp cỡ thật trên giấy,
+00:00:43,293 --> 00:00:45,509
+Một hành trình có thật,
 
 19
-00:00:42,776 --> 00:00:45,101
-trình lên hoàng đế.
+00:00:45,509 --> 00:00:47,929
+được tái hiện qua bàn tay những người không
 
 20
-00:00:45,641 --> 00:00:47,676
-Chỉ sau khi được chuẩn y, lụa và màu khoáng quý mới được cấp phát.
+00:00:47,929 --> 00:00:49,952
+chứng kiến tất cả những gì họ vẽ.
 
 21
-00:00:48,216 --> 00:00:50,693
-Ở đây, màu sắc đến sau cái gật đầu.
+00:00:51,124 --> 00:00:53,503
+Trước khi lên lụa, những bản phác thảo đúng
 
 22
-00:00:51,633 --> 00:00:53,142
-Gần mười bốn mét lụa,
+00:00:53,503 --> 00:00:55,546
+kích thước phải được trình hoàng đế chuẩn y.
 
 23
-00:00:53,142 --> 00:00:55,538
-nén lại ba mươi dặm đường từ tường thành Tế
+00:00:56,294 --> 00:00:57,901
+Chỉ sau cái gật đầu ấy,
 
 24
-00:00:55,538 --> 00:00:56,485
-Nam tới núi Thái.
+00:00:57,901 --> 00:00:59,937
+lụa quý và màu khoáng mới được cấp phát.
 
 25
-00:00:57,025 --> 00:00:58,709
-Và cuộn tranh dừng ở núi,
+00:01:00,556 --> 00:01:03,687
+Ở đây, màu sắc đến sau sự chuẩn thuận của nhà vua.
 
 26
-00:00:58,709 --> 00:00:59,423
-như một khúc kết.
+00:01:04,959 --> 00:01:07,058
+Gần mười bốn mét lụa,
 
 27
-00:00:59,963 --> 00:01:01,659
-Nhưng theo dự án nghiên cứu của Metropolitan
+00:01:07,058 --> 00:01:09,440
+nén lại chặng đường khoảng ba mươi dặm,
 
 28
-00:01:01,659 --> 00:01:03,317
-và Columbia, Khang Hy không thực sự tế núi.
+00:01:09,440 --> 00:01:11,740
+từ Tế Nam đến ngọn Thái Sơn linh thiêng.
 
 29
-00:01:03,857 --> 00:01:07,282
-Một học giả đọc chuyến thăm ấy là cách nhà
+00:01:12,982 --> 00:01:14,837
+Với các hoàng đế Trung Hoa,
 
 30
-00:01:07,282 --> 00:01:10,683
-vua tuyên bố mình muốn trở thành loại vua nào.
+00:01:14,837 --> 00:01:16,752
+Thái Sơn không chỉ là một ngọn núi.
 
 31
-00:01:11,623 --> 00:01:14,698
-Khi hoàn thành, bộ tranh được cất vào một
+00:01:17,593 --> 00:01:19,702
+Nơi đây gắn với nghi lễ tế trời,
 
 32
-00:01:14,698 --> 00:01:18,230
-kho dành riêng cho bản đồ và chân dung hoàng đế.
+00:01:19,702 --> 00:01:21,814
+biểu thị tính chính thống của bậc quân vương.
 
 33
-00:01:18,770 --> 00:01:19,688
-Gần như không ai được nhìn thấy.
+00:01:22,663 --> 00:01:24,345
+Khang Hy đã đến Thái Sơn,
 
 34
-00:01:20,228 --> 00:01:21,915
-Một lời tuyên bố, mà gần như không có người nghe.
+00:01:24,345 --> 00:01:25,904
+nhưng không thực hiện nghi lễ ấy.
 
 35
-00:01:22,855 --> 00:01:24,237
-Hơn nửa thế kỷ sau, người cháu nội,
+00:01:27,214 --> 00:01:29,195
+Theo nghiên cứu của Columbia,
 
 36
-00:01:24,237 --> 00:01:25,818
-Càn Long, cũng đi tuần phương Nam,
+00:01:29,195 --> 00:01:31,896
+chuyến viếng thăm vẫn mang một thông điệp
 
 37
-00:01:25,818 --> 00:01:28,748
-cũng có một bộ tranh mười hai cuộn.
+00:01:31,896 --> 00:01:33,475
+chính trị: vị hoàng đế người Mãn Châu muốn
 
 38
-00:01:29,288 --> 00:01:31,900
-Ngày nay, Bảo tàng Metropolitan giữ một cuộn
+00:01:33,475 --> 00:01:35,502
+được nhìn nhận như một quân vương thuộc
 
 39
-00:01:31,900 --> 00:01:34,295
-của người ông và hai cuộn của người cháu.
+00:01:35,502 --> 00:01:36,766
+truyền thống chính trị Hán.
 
 40
-00:01:35,235 --> 00:01:36,522
-Lụa nào cũng có mép.
+00:01:37,463 --> 00:01:39,843
+Thái Sơn vì thế không chỉ khép lại hành trình.
 
 41
-00:01:37,062 --> 00:01:38,960
-Điều được vẽ vào là một lời kể.
+00:01:40,369 --> 00:01:42,812
+Nó còn là nơi Khang Hy gửi gắm tuyên ngôn về
 
 42
-00:01:39,500 --> 00:01:40,924
-Điều bị bỏ ngoài mép,
+00:01:42,812 --> 00:01:43,923
+chính danh của mình.
 
 43
-00:01:40,924 --> 00:01:43,577
-cũng là một lời kể, chỉ là không ai ký tên.
+00:01:45,153 --> 00:01:47,524
+Khi hoàn thành, những cuộn tranh được cất
 
 44
-00:01:44,117 --> 00:01:45,618
-Nếu có người dựng lại một ngày của bạn từ
+00:01:47,524 --> 00:01:50,351
+trong một kho riêng cùng bản đồ và chân dung hoàng đế.
 
 45
-00:01:45,618 --> 00:01:46,827
-nhật ký và lời kể của người khác,
+00:01:51,045 --> 00:01:52,514
+Không dành cho công chúng,
 
 46
-00:01:46,827 --> 00:01:48,182
-bạn muốn họ để điều gì ngoài mép lụa?
+00:01:52,514 --> 00:01:54,193
+rất ít người có cơ hội nhìn thấy.
 
 47
-00:01:49,372 --> 00:01:53,912
-Follow để cùng khám phá hiện vật tiếp theo.
+00:01:54,793 --> 00:01:56,750
+Một lời tuyên bố về quyền lực,
+
+48
+00:01:56,750 --> 00:01:58,765
+nhưng gần như không có khán giả đương thời.
+
+49
+00:01:59,950 --> 00:02:01,538
+Hơn sáu mươi năm sau,
+
+50
+00:02:01,538 --> 00:02:03,665
+cháu nội Khang Hy là hoàng đế Càn Long cũng
+
+51
+00:02:03,665 --> 00:02:06,183
+noi gương ông, thực hiện những chuyến tuần
+
+52
+00:02:06,183 --> 00:02:08,949
+du phương Nam và cho thực hiện bộ tranh mười hai cuộn.
+
+53
+00:02:09,565 --> 00:02:12,213
+Ngày nay, Bảo tàng Metropolitan lưu giữ một
+
+54
+00:02:12,213 --> 00:02:15,141
+cuộn tranh của Khang Hy và hai cuộn của Càn Long.
+
+55
+00:02:16,390 --> 00:02:17,782
+Lụa nào cũng có mép.
+
+56
+00:02:18,333 --> 00:02:20,447
+Những gì được đưa vào tranh cho thấy điều
+
+57
+00:02:20,447 --> 00:02:21,581
+người ta muốn lưu giữ.
+
+58
+00:02:22,298 --> 00:02:24,656
+Nhưng những gì nằm ngoài mép lụa đôi khi
+
+59
+00:02:24,656 --> 00:02:26,188
+cũng quan trọng không kém.
+
+60
+00:02:26,598 --> 00:02:29,524
+Bởi một bức tranh không chỉ kể lại những gì đã diễn ra.
+
+61
+00:02:30,019 --> 00:02:32,724
+Nó còn cho thấy người tạo ra nó muốn hậu thế
+
+62
+00:02:32,724 --> 00:02:33,731
+nhìn thấy điều gì.
+
+63
+00:02:34,309 --> 00:02:36,652
+Nếu một ngày trong đời bạn được người khác
+
+64
+00:02:36,652 --> 00:02:38,648
+dựng lại từ nhật ký và lời kể,
+
+65
+00:02:38,648 --> 00:02:40,432
+bạn muốn họ giữ lại điều gì,
+
+66
+00:02:40,432 --> 00:02:41,597
+và bỏ đi điều gì?
+
+67
+00:02:43,077 --> 00:02:44,240
+Objects of Asia.
+
+68
+00:02:45,219 --> 00:02:47,806
+Mỗi cổ vật, một điều ít ai để ý.
+
+69
+00:02:48,670 --> 00:02:50,986
+Theo dõi kênh để tiếp tục khám phá những câu
+
+70
+00:02:50,986 --> 00:02:52,408
+chuyện ẩn sau các hiện vật.

@@ -108,3 +108,27 @@ class TestJoinVoiceCommand(unittest.TestCase):
             self.assertEqual((clips / "SC-1.wav").read_bytes(), before)
             expected = 0.15 + 2 * 5.3 + 1.1 + 0.4            # lead, two clips of 5.3 s (two tones and a pause), the pause before the last scene, the end
             self.assertAlmostEqual(seconds_of(clips / "joined.wav"), expected, delta=0.05)
+
+    def test_subtitles_of_a_joined_voice_are_timed_clip_by_clip_and_a_voice_that_is_not_that_join_is_refused(self):
+        """VK-24, VK-54: `video-subtitles --clips` on the voice `video-join-voice` wrote puts the sentences of each scene inside the place of its clip (the first caption is
+        at the lead of 0.15 s, the third in the second clip, after 0.15 + 5.3 + 1.1 s); with other pauses than the join used the voice is not the join of the clips and the
+        command exits 1 without writing."""
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp = Path(tmp)
+            folder = make_project(tmp)
+            clips = tmp / "video" / "clips"
+            clips.mkdir(exist_ok=True)
+            write_voice(clips / "SC-1.wav", [(2.4, 9000), (2.4, 12000)], gap=0.5, lead=0.0, tail=0.0)
+            write_voice(clips / "SC-2.wav", [(2.4, 15000), (2.4, 9000)], gap=0.5, lead=0.0, tail=0.0)
+            self.assertEqual(run("video-join-voice", str(folder), "--repo", str(tmp), "--clips", str(clips), "--out", str(tmp / "video" / "voice.wav"))[0], 0)
+            srt = tmp / "video" / "clip.srt"
+            code, out, err = run("video-subtitles", str(folder), "--repo", str(tmp), "--clips", str(clips), "--force", "--out", str(srt))
+            self.assertEqual(code, 0, out + err)
+            cues = SrtReader().read(srt)
+            self.assertAlmostEqual(cues[0].start, 0.15, delta=0.1)
+            self.assertAlmostEqual(cues[2].start, 0.15 + 5.3 + 1.1, delta=0.1)
+            bad = tmp / "video" / "bad.srt"
+            code, out, err = run("video-subtitles", str(folder), "--repo", str(tmp), "--clips", str(clips), "--force", "--lead", "3", "--out", str(bad))
+            self.assertEqual(code, 1)
+            self.assertIn("join", err)
+            self.assertFalse(bad.exists())

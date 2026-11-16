@@ -316,9 +316,19 @@ Mỗi tài nguyên là một mục con `### VA-nn` với ba dòng: **Tệp**, **
 - **Nguồn:** The Met `1984.16a–c` (SRC-402)
 - **Giấy phép:** Miền công cộng
 
-### VA-24 — Toàn cảnh cuộn ba cắt 7 đoạn xếp chồng
-Đọc từ phải sang trái, đánh số và hai điểm ước lượng (Tế Nam, Thái Sơn).
-- **Tệp:** `images/VA-24_scroll-overview-7-strips.jpg`
+### VA-25 — Cổng Nam hồ Đại Minh, Tế Nam, ảnh hiện nay
+- **Tệp:** `images/VA-25_daming-lake-south-gate-2024-cc0.jpg`
+- **Nguồn:** [Wikimedia Commons, File:大明湖南門.jpg](https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E6%98%8E%E6%B9%96%E5%8D%97%E9%96%80.jpg), tác giả Vitsuha, 2024-11-01 ([D-122](../../../../Decisions/D-122_amn8-short-two-modern-photos-cc0-pd.md))
+- **Giấy phép:** CC0
+
+### VA-26 — Sườn Thái Sơn có cáp treo, ảnh hiện nay
+- **Tệp:** `images/VA-26_taishan-cablecars-2004-pd.jpg`
+- **Nguồn:** [Wikimedia Commons, File:Taishan - cablecars.jpg](https://commons.wikimedia.org/wiki/File:Taishan_-_cablecars.jpg), người chụp và tải lên Nat Krause, mùa hè 2004 ([D-122](../../../../Decisions/D-122_amn8-short-two-modern-photos-cc0-pd.md))
+- **Giấy phép:** Miền công cộng (mẫu PD-self do người tải lên tự dành)
+
+### VA-24 — Toàn cảnh cuộn ba cắt 4 đoạn xếp chồng
+Đọc từ phải sang trái, đánh số và hai điểm ước lượng (Tế Nam, Thái Sơn); bản 4 đoạn rộng gần hết khung theo góp ý của owner (2026-11-16).
+- **Tệp:** `images/VA-24_scroll-overview-4-strips.jpg`
 - **Nguồn:** tự làm từ `VA-01` (đồ họa nhãn bảo tàng)
 - **Giấy phép:** Original graphic
 

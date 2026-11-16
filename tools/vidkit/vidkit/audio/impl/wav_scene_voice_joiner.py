@@ -38,6 +38,22 @@ class WavSceneVoiceJoiner(SceneVoiceJoiner):
             samples.byteswap()
         return rate, samples
 
+    def windows(self, clips: Sequence[Path], plan: PausePlan) -> list[tuple[float, float]]:
+        if not clips:
+            raise AudioError("there are no clips to join", fix="give the voice clip of at least one scene")
+        found, at, rate = [], plan.lead, None
+        with tempfile.TemporaryDirectory() as tmp:
+            for k, clip in enumerate(clips):
+                try:
+                    clip_rate, samples = self._read(self._decoder.decode(Path(clip), Path(tmp) / f"c{k}.wav"))
+                except AudioError as e:
+                    raise AudioError(e.message, file=str(clip), fix=e.fix) from e
+                rate = rate or clip_rate
+                length = len(samples) / clip_rate
+                found.append((at, at + length))
+                at += length + (plan.before_last if k + 2 == len(clips) else plan.scene_gap)
+        return found
+
     def join(self, clips: Sequence[Path], plan: PausePlan, out: Path) -> Path:
         if not clips:
             raise AudioError("there are no clips to join", file=str(out), fix="give the voice clip of at least one scene")

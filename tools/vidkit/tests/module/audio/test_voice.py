@@ -205,7 +205,74 @@ class TestReviewFindings(unittest.TestCase):
         self.assertTrue(notes(7.7))                      # 7.7 s: 50 percent over
 
 
+class TestClipVoiceTimeline(unittest.TestCase):
+    """VK-24, VK-54: a voice joined from one clip for each scene is timed scene by scene, so a pause inside a sentence cannot shift the sentences of the next scenes."""
+    SCENES = [("SC-1", "First one here. Second one here, again."), ("SC-2", "Alone."), ("SC-3", "Closing line. Last words.")]
+    WINDOWS = [(0.15, 6.15), (7.0, 8.0), (9.1, 11.1)]
+    # SC-1: first sentence 0.2-2.0, second 2.8-6.0 with a comma pause 4.0-4.6; SC-2 speech 7.2-7.9; SC-3 speech 9.3-10.0 and 10.4-11.0 (a pause of 0.4 between sentences)
+    GAPS = [(0.0, 0.2), (2.0, 2.8), (4.0, 4.6), (6.0, 7.2), (7.9, 9.3), (10.0, 10.4), (11.0, 11.4)]
+
+    def spans(self, windows=None, gaps=None):
+        from vidkit.audio import ClipVoiceTimeline
+        detector = FakePauseDetector(self.GAPS if gaps is None else gaps, 11.4)
+        return ClipVoiceTimeline(AbbreviationSentenceSplitter(), PauseSentenceTimer(), detector, self.WINDOWS if windows is None else windows, min_seconds=0.3).spans(self.SCENES, Path("v.wav"))
+
+    def test_each_scene_is_timed_inside_its_own_window_and_a_comma_pause_stays_in_its_sentence(self):
+        """The comma pause of SC-1 is not taken for the end of a sentence; the one-sentence scene runs from the first to the last sound; the scene after it is not shifted."""
+        got = self.spans()
+        self.assertEqual([(s.scene, s.text) for s in got], [("SC-1", "First one here."), ("SC-1", "Second one here, again."), ("SC-2", "Alone."), ("SC-3", "Closing line."), ("SC-3", "Last words.")])
+        for span, (a, b) in zip(got, [(0.2, 2.0), (2.8, 6.0), (7.2, 7.9), (9.3, 10.0), (10.4, 11.0)]):
+            self.assertAlmostEqual(span.start, a, places=2)
+            self.assertAlmostEqual(span.end, b, places=2)
+        self.assertEqual([(g.start, g.end) for g in got[1].pauses], [(4.0, 4.6)])
+
+    def test_the_windows_must_be_one_for_each_scene_and_a_scene_with_too_few_pauses_is_named(self):
+        """Two windows for three scenes, and a scene that shows no pause between its two sentences, are AudioErrors that name the voice (and the scene) and say what to change."""
+        with self.assertRaises(AudioError) as cm:
+            self.spans(windows=self.WINDOWS[:2])
+        self.assertIn("fix:", str(cm.exception))
+        with self.assertRaises(AudioError) as cm:
+            self.spans(gaps=[g for g in self.GAPS if g != (10.0, 10.4)])
+        self.assertIn("SC-3", str(cm.exception))
+        self.assertIn("v.wav", str(cm.exception))
+
+
+class TestLongestPauseTimer(unittest.TestCase):
+    def test_the_longest_pauses_are_the_sentence_ends_even_when_a_comma_is_nearer_where_the_words_suggest(self):
+        """VK-24: three sentences of 16, 32 and 72 characters in 9.5 s with pauses of 0.98, 0.5 (a comma inside the second) and 0.86 seconds: the two longest are the ends, the
+        usual timer takes the comma because the words of the second sentence are few; too few pauses and one sentence are errors."""
+        from vidkit.audio import LongestPauseSentenceTimer, Pause, Pauses
+        pauses = Pauses((Pause(0.0, 0.2), Pause(1.36, 2.34), Pause(2.94, 3.44), Pause(4.93, 5.79), Pause(9.53, 9.87)), 9.87)
+        sentences = ["a" * 16, "b" * 32, "c" * 72]
+        got = LongestPauseSentenceTimer().time(sentences, pauses)
+        self.assertEqual(got, [(0.2, 1.36), (2.34, 4.93), (5.79, 9.53)])
+        self.assertNotEqual(PauseSentenceTimer().time(sentences, pauses), got)
+        with self.assertRaises(AudioError):
+            LongestPauseSentenceTimer().time(sentences, Pauses((Pause(0.0, 0.2), Pause(1.36, 2.34)), 5.0))
+        with self.assertRaises(AudioError):
+            LongestPauseSentenceTimer().time(["only one"], pauses)
+
+    def test_a_clip_timeline_uses_the_timer_given_for_a_scene_and_the_default_for_the_others(self):
+        """VK-24: with the longest-pause timer for SC-1 only, SC-1 ends its first sentence at the longer pause (2.0-2.8) and the other scene is timed as before."""
+        from vidkit.audio import ClipVoiceTimeline, LongestPauseSentenceTimer
+        scenes = [("SC-1", "First one. Second one is here, again, and here.")]
+        detector = FakePauseDetector([(0.0, 0.2), (2.0, 2.3), (3.0, 4.0), (6.0, 6.4)], 6.4)
+        plain = ClipVoiceTimeline(AbbreviationSentenceSplitter(), PauseSentenceTimer(), detector, [(0.0, 6.4)]).spans(scenes, Path("v.wav"))
+        longest = ClipVoiceTimeline(AbbreviationSentenceSplitter(), PauseSentenceTimer(), detector, [(0.0, 6.4)], scene_timers={"SC-1": LongestPauseSentenceTimer()}).spans(scenes, Path("v.wav"))
+        self.assertEqual((plain[0].end, longest[0].end), (2.0, 3.0))
+
+
 class TestSceneVoiceJoiner(unittest.TestCase):
+    def test_windows_are_where_each_clip_is_in_the_joined_voice(self):
+        """VK-54: the same three clips as `join` makes (1.0, 0.5 and 2.0 s) are at 0.15-1.15, 2.0-2.5 and 3.6-5.6 s of the joined voice with the default plan."""
+        from vidkit.audio import WavSceneVoiceJoiner
+        with tempfile.TemporaryDirectory() as tmp:
+            windows = WavSceneVoiceJoiner(CopyDecoder()).windows(self.clips(Path(tmp)), PausePlan())
+        for got, want in zip(windows, [(0.15, 1.15), (2.0, 2.5), (3.6, 5.6)]):
+            self.assertAlmostEqual(got[0], want[0], places=3)
+            self.assertAlmostEqual(got[1], want[1], places=3)
+
+
     def clips(self, tmp: Path, lengths=(1.0, 0.5, 2.0), amps=(9000, 12000, 15000)):
         paths = []
         for k, (seconds, amp) in enumerate(zip(lengths, amps)):

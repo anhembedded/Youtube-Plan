@@ -150,8 +150,12 @@ class SceneVoiceJoiner(ABC):
     """Joins the voice clips of the scenes (one file for each scene) into the one voice file of a video.
 
     >>> sorted(SceneVoiceJoiner.__abstractmethods__)
-    ['join']
+    ['join', 'windows']
     """
+
+    @abstractmethod
+    def windows(self, clips: Sequence[Path], plan: PausePlan) -> list[tuple[float, float]]:
+        """`(start, end)` in seconds of each clip in the file `join` writes for the same `clips` and `plan`; `AudioError` as `join` when `clips` is empty or a clip cannot be read."""
 
     @abstractmethod
     def join(self, clips: Sequence[Path], plan: PausePlan, out: Path) -> Path:

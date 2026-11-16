@@ -12,7 +12,9 @@
   "VA-04": "VA-04_kangxi-scroll3-1979.5-lacquer-box-and-roll.jpg",
   "VA-09": "VA-09_qianlong-scroll4-1984.16-umbrella-detail.jpg",
   "VA-11": "VA-11_wang-hui-2000.665.2-landscape-leaf-1692.jpg",
-  "VA-24": "VA-24_scroll-overview-7-strips.jpg"
+  "VA-24": "VA-24_scroll-overview-4-strips.jpg",
+  "VA-25": "VA-25_daming-lake-south-gate-2024-cc0.jpg",
+  "VA-26": "VA-26_taishan-cablecars-2004-pd.jpg"
  },
  "sound_levels": {
   "SFX-34": -30,
@@ -37,36 +39,69 @@
      "picture": "VA-03",
      "keys": [
       {
-       "t": 0,
-       "x": 2360,
-       "y": 800,
-       "w": 900
+       "t": 2.6,
+       "x": 2000,
+       "y": 1500,
+       "w": 1680
       },
       {
        "t": "end",
-       "x": 2200,
-       "y": 1000,
-       "w": 1500
+       "x": 2260,
+       "y": 820,
+       "w": 640
       }
      ]
     }
    },
    "layers": [
     {
+     "fx": "FX-01",
+     "picture": "VA-24",
+     "max_zoom": 1.03,
+     "span": [
+      0.0,
+      2.6
+     ]
+    },
+    {
      "fx": "FX-02",
      "picture": "VA-03",
-     "camera": "main"
+     "camera": "main",
+     "span": [
+      2.6,
+      "end"
+     ]
+    },
+    {
+     "fx": "FX-03",
+     "camera": "main",
+     "box": [
+      2150,
+      610,
+      2450,
+      900
+     ],
+     "span": [
+      7.0,
+      "end"
+     ]
     }
    ],
    "music": {
     "id": "BGM-01",
     "below_db": 30,
     "fade": 1.5
+   },
+   "title": {
+    "text": "CUỘN NAM TUẦN · BẢO TÀNG MET, NEW YORK",
+    "at": 2.8,
+    "size": 40,
+    "until": 7.5
    }
   },
   {
    "name": "SC-2",
-   "source": "Ảnh: The Metropolitan Museum of Art · 1979.5a–d",
+   "source": "Ảnh: The Metropolitan Museum of Art · 1979.5a–d · Ảnh hiện nay: Wikimedia Commons, Vitsuha, CC0",
    "cameras": {
     "main": {
      "picture": "VA-03",
@@ -91,27 +126,53 @@
      "fx": "FX-02",
      "picture": "VA-03",
      "camera": "main"
+    },
+    {
+     "fx": "FX-06",
+     "pictures": [
+      "VA-03",
+      "VA-25"
+     ],
+     "boxes": [
+      [
+       540,
+       660,
+       3120,
+       1400
+      ],
+      [
+       150,
+       250,
+       3800,
+       2900
+      ]
+     ],
+     "labels": [
+      "TẾ NAM · TRONG TRANH",
+      "TẾ NAM · NGÀY NAY"
+     ],
+     "margin": 1.05,
+     "push": 0.02,
+     "span": [
+      1.0,
+      "end"
+     ]
     }
    ],
    "music": {
     "id": "BGM-02",
     "below_db": 30,
     "fade": 1.5
-   },
-   "title": {
-    "text": "TẾ NAM · 1689",
-    "at": 1.0,
-    "size": 44
    }
   },
   {
    "name": "SC-3",
    "source": "Ảnh: The Metropolitan Museum of Art · 1979.5a–d",
    "title": {
-    "text": "WANG HUI (1632–1717)",
-    "at": 0.6,
+    "text": "TRANG ĐỀ CHỮ HÁN Ở ĐẦU CUỘN BA",
+    "at": 0.3,
     "size": 44,
-    "until": 6.0
+    "until": 4.0
    },
    "cameras": {
     "main": {
@@ -125,9 +186,9 @@
       },
       {
        "t": "end",
-       "x": 22800,
-       "y": 715,
-       "w": 800
+       "x": 22000,
+       "y": 640,
+       "w": 680
       }
      ]
     }
@@ -160,15 +221,15 @@
      "keys": [
       {
        "t": 0,
-       "x": 22800,
-       "y": 715,
-       "w": 800
+       "x": 22000,
+       "y": 640,
+       "w": 680
       },
       {
        "t": "end",
-       "x": 19200,
+       "x": 19000,
        "y": 715,
-       "w": 800
+       "w": 720
       }
      ]
     }
@@ -195,15 +256,15 @@
      "keys": [
       {
        "t": 0,
-       "x": 19200,
+       "x": 19000,
        "y": 715,
-       "w": 800
+       "w": 720
       },
       {
        "t": "end",
-       "x": 15500,
-       "y": 715,
-       "w": 800
+       "x": 13800,
+       "y": 700,
+       "w": 640
       }
      ]
     }
@@ -246,19 +307,19 @@
      "keys": [
       {
        "t": 0,
-       "x": 15500,
-       "y": 715,
-       "w": 800
+       "x": 13800,
+       "y": 700,
+       "w": 640
       },
       {
-       "t": 3.5,
-       "x": 15500,
-       "y": 715,
-       "w": 800
+       "t": 5.0,
+       "x": 13800,
+       "y": 700,
+       "w": 640
       },
       {
        "t": "end",
-       "x": 6800,
+       "x": 11800,
        "y": 715,
        "w": 800
       }
@@ -274,9 +335,10 @@
     {
      "fx": "FX-01",
      "picture": "VA-24",
+     "max_zoom": 1.04,
      "span": [
       0.0,
-      3.5
+      5.0
      ]
     }
    ],
@@ -304,7 +366,7 @@
   },
   {
    "name": "SC-7",
-   "source": "Ảnh: The Metropolitan Museum of Art · 1979.5a–d",
+   "source": "Ảnh: The Metropolitan Museum of Art · 1979.5a–d · Ảnh hiện nay: Wikimedia Commons, Nat Krause, miền công cộng",
    "cameras": {
     "main": {
      "picture": "VA-02",
@@ -329,18 +391,43 @@
      "fx": "FX-02",
      "picture": "VA-02",
      "camera": "main"
+    },
+    {
+     "fx": "FX-06",
+     "pictures": [
+      "VA-02",
+      "VA-26"
+     ],
+     "boxes": [
+      [
+       1000,
+       200,
+       1900,
+       1150
+      ],
+      [
+       600,
+       200,
+       1500,
+       1150
+      ]
+     ],
+     "labels": [
+      "THÁI SƠN · TRONG TRANH",
+      "THÁI SƠN · NGÀY NAY"
+     ],
+     "margin": 1.45,
+     "push": 0.02,
+     "span": [
+      1.0,
+      "end"
+     ]
     }
    ],
    "music": {
     "id": "BGM-03",
     "below_db": 28,
     "fade": 1.5
-   },
-   "title": {
-    "text": "THÁI SƠN",
-    "at": 1.0,
-    "size": 44,
-    "until": 5.0
    }
   },
   {
@@ -352,15 +439,15 @@
      "keys": [
       {
        "t": 0,
-       "x": 1500,
-       "y": 686,
-       "w": 700
+       "x": 1400,
+       "y": 1030,
+       "w": 520
       },
       {
        "t": "end",
-       "x": 1700,
-       "y": 520,
-       "w": 560
+       "x": 1560,
+       "y": 380,
+       "w": 520
       }
      ]
     }
@@ -424,9 +511,9 @@
       },
       {
        "t": "end",
-       "x": 2000,
-       "y": 1500,
-       "w": 1688
+       "x": 2400,
+       "y": 1300,
+       "w": 720
       }
      ]
     }
@@ -513,7 +600,7 @@
    ],
    "title": {
     "text": "Bạn muốn họ giữ lại điều gì, và bỏ đi điều gì?",
-    "at": 9.0,
+    "at": 22.0,
     "size": 44
    }
   },
