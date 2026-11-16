@@ -7,7 +7,7 @@
 | Hiện vật chính | *Nam tuần đồ*, cuộn ba của Khang Hy, The Metropolitan Museum of Art, mã `1979.5a–d` |
 | Bản kịch bản | [S3_short_script_vi.md](S3_short_script_vi.md) bản 0.3 (kịch bản của owner, 12 cảnh) |
 | Ai điền | Owner báo số phút sau mỗi khâu của mình; trợ lý ghi ngay. Thời gian máy chạy trợ lý ghi riêng |
-| Next step | Owner xem bản dựng chất lượng final trên điện thoại (cổng nghiệm thu), quyết độ dài, rồi đăng |
+| Next step | Owner xem bản dựng chất lượng final trên điện thoại (cổng nghiệm thu), rồi đăng |
 
 Chỉ ghi số đo thật; ước tính ghi rõ là ước tính.
 
@@ -36,6 +36,8 @@ Số đo (probe, mọi khung hình): loudness −14,6 LUFS và đỉnh −1,0 dB
 
 **Đã xác nhận (cao)**
 - Thẻ kết ghi "Giọng đọc: AI": owner xác nhận giọng của 12 clip là giọng tổng hợp (chat 2026-11-16), giữ nguyên dòng này (PO-1, D-048, D-127); `Publish-Pack.md` đã ghi "Giọng đọc AI".
+
+**Độ dài:** 176,4 giây, owner giữ nguyên ([D-131](../../../../Decisions/D-131_amn8-short-nam-tuan-keeps-2m56.md)); owner đã dựng bản final.
 
 **Thấp**
 - Dòng nguồn SC-1 viết tiếng Anh, các cảnh sau tiếng Việt (RE-9).

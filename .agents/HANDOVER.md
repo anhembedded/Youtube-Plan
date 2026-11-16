@@ -41,7 +41,7 @@ For an assistant starting a new session on the owner's own PC. Overwrite this fi
 
 ## 3. Other open threads
 - Q-024 (owner): the Partner Program route for a new channel from 2027-02-01 (SRC-340). Independent review of Discover outputs is paused (D-041); say so in reports. AMN-11 paused, AMN-12 held, AMN-9 not started.
-- Owner's pending list for AMN-8: the voice (Short first), listen to music and SFX takes, strike unsourced lines, decide the Short's length, upload nothing yet (publishing is his).
+- Owner's pending list for AMN-8: the voice (Short first), listen to music and SFX takes, strike unsourced lines, upload nothing yet (publishing is his).
 
 ## 4. Habits that avoided mistakes
 - Read the primary page first; quote little; cite the page and the date. Show conflicts between sources; do not choose silently.
