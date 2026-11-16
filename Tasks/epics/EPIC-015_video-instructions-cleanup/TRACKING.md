@@ -30,7 +30,7 @@ gantt
 
     section Gon lai
     EPIC-015D Tach huong dan lam video       :done,    d, after b c, 1d
-    EPIC-015E Moi quy tac mot cho            :         e, after d, 1d
+    EPIC-015E Moi quy tac mot cho            :done,    e, after d, 1d
     EPIC-015F Video-Workflow 3.0             :crit,    f, after e g, 2d
     EPIC-015H Gom lan cho owner              :         h, after f, 1d
     Exit check                               :milestone, m1, after h, 0d
@@ -47,7 +47,7 @@ gantt
 | [EPIC-015G](completed/EPIC-015G_process-rules-decision.md) | Quyết định luật quy trình (owner) | `main` | 🔴 | ✅ Done | 2026-11-16 |
 | [EPIC-015C](completed/EPIC-015C_small-defects.md) | Lỗi nhỏ | `main` | 🟡 | ✅ Done | 2026-11-16 |
 | [EPIC-015D](completed/EPIC-015D_split-produce-video.md) | Tách hướng dẫn làm video, trần dung lượng | `main` | 🟡 | ✅ Done | 2026-11-16 |
-| [EPIC-015E](incomplete/EPIC-015E_one-home-per-rule.md) | Mỗi quy tắc một chỗ | `main` | 🟡 | 🔵 Planned | — |
+| [EPIC-015E](completed/EPIC-015E_one-home-per-rule.md) | Mỗi quy tắc một chỗ | `main` | 🟡 | ✅ Done | 2026-11-16 |
 | [EPIC-015F](incomplete/EPIC-015F_video-workflow-3.md) | Video-Workflow 3.0, khai báo của ngách | `main` | 🟡 | 🔵 Planned | — |
 | [EPIC-015H](incomplete/EPIC-015H_batch-owner-touchpoints.md) | Gom lần chờ owner | `main` | 🟢 | 🔵 Planned | — |
 
@@ -63,6 +63,7 @@ gantt
 | 2026-11-16 | EPIC-015C | Đánh số lại các bước trong `use-vidkit`; sửa mô tả và cập nhật API vidkit cho `documentary-script-review`; gỡ TikTok khỏi bản tiếng Anh trong `produce-video` và `Video-Workflow.md` theo D-046. |
 | 2026-11-16 | EPIC-015G | Owner duyệt 5 phương án khuyến nghị; lập quyết định D-127; cập nhật ngôn ngữ nguồn, định dạng ngắn/dài, bảng rà soát độc lập, nhãn giọng thực tế và quy ước kịch bản trong các hướng dẫn. |
 | 2026-11-16 | EPIC-015D | Tách các hướng dẫn dựng cũ sang `references/legacy-render.md`; chuyển quy tắc AMN-8 về `Editorial-and-Trust.md`; rút gọn `produce-video/SKILL.md` từ 26.4 KB xuống 8.5 KB; bổ sung `check_skill_sizes()` trần 15 KB trong `check_docs.py`. |
+| 2026-11-16 | EPIC-015E | Quy hoạch 6 nhóm quy tắc về nơi định nghĩa gốc duy nhất (CH-7, CH-9, documentary-script-review, use-vidkit, edit-narration), gỡ bỏ chép lặp tại produce-video, adapt-video-vietnamese, document-rules. |
 
 ---
 

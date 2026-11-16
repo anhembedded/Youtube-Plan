@@ -32,7 +32,7 @@
 | [EPIC-015G](completed/EPIC-015G_process-rules-decision.md) | Owner quyết các luật quy trình còn vênh: ngôn ngữ nguồn, video ngắn và dài, kiểm độc lập, nhãn giọng, tên file kịch bản | None | 🔴 | ✅ Done (2026-11-16) |
 | [EPIC-015C](completed/EPIC-015C_small-defects.md) | Sửa lỗi nhỏ: đánh số bước, mô tả sai, API cũ, TikTok cho bản tiếng Anh | EPIC-015A | 🟡 | ✅ Done (2026-11-16) |
 | [EPIC-015D](completed/EPIC-015D_split-produce-video.md) | Tách hướng dẫn làm video: đưa đường dựng cũ ra ngoài, đưa luật riêng của ngách về ngách, đặt trần dung lượng | EPIC-015B, EPIC-015C | 🟡 | ✅ Done (2026-11-16) |
-| [EPIC-015E](incomplete/EPIC-015E_one-home-per-rule.md) | Mỗi quy tắc một chỗ: gỡ sáu quy tắc bị chép lặp, để link về nơi gốc | EPIC-015D | 🟡 | 🔵 Planned |
+| [EPIC-015E](completed/EPIC-015E_one-home-per-rule.md) | Mỗi quy tắc một chỗ: gỡ sáu quy tắc bị chép lặp, để link về nơi gốc | EPIC-015D | 🟡 | ✅ Done (2026-11-16) |
 | [EPIC-015F](incomplete/EPIC-015F_video-workflow-3.md) | `Video-Workflow.md` AMN-8 bản 3.0 và phần khai báo riêng của từng ngách | EPIC-015E, EPIC-015G | 🟡 | 🔵 Planned |
 | [EPIC-015H](incomplete/EPIC-015H_batch-owner-touchpoints.md) | Đề xuất gom các lần chờ owner của một video từ khoảng 8 xuống 3, đo bằng KPI-7 | EPIC-015F | 🟢 | 🔵 Planned |
 

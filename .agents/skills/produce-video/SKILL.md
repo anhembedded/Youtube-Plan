@@ -79,7 +79,7 @@ flowchart TD
 ### 9. Review & Publish-Pack (D-033, D-046, D-127)
 - Run `review-video` on the cut (self-check with metrics logged in `Results.md`, D-127). Ensure zero C2PA metadata in final video (`grep -c -a c2pa <final>` = 0).
 - Produce `Publish-Pack.md` from `.agents/templates/publish-pack.md`:
-  - 5 Trust Signals (`CH-9`, D-033): 0–3s museum photo note, end card (`FX-21`), transparency block, pinned facts comment (D-053), channel about page.
+  - 5 Trust Signals (`CH-9`, D-033, D-127): Defined canonically in active niche standards (`Docs/Niches/<niche>/Channel/Editorial-and-Trust.md` `CH-9`).
   - Attribution: "Narration: AI voice" when using AI voice; omit when voiced by owner (D-048, D-127).
   - Target platforms: YouTube Shorts and Facebook Reels (TikTok dropped for English D-046; TikTok only for Vietnamese cut D-048).
 
