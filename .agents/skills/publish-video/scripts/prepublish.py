@@ -84,7 +84,8 @@ def main():
         if scripts:
             st = open(scripts[0], encoding='utf-8').read()
             m2 = re.search(r'^## 2\. .*?(?=^## 3\.)', st, re.M | re.S)
-            spoken = set(re.findall(r'F-\d+', ' '.join(re.findall(r'^\| SC-[^\n]*\|\s*$', m2.group(0), re.M)))) if m2 else set()
+            # a scene is a table row `| SC-n | ... |` or a sub-heading `### SC-n` with a bullet `- **Dữ kiện:** F-n, ...` (video-script template)
+            spoken = set(re.findall(r'F-\d+', ' '.join(re.findall(r'^\| SC-[^\n]*\|\s*$', m2.group(0), re.M) + re.findall(r'^\s*[-*]\s+\*\*(?:Dữ kiện|Facts?)\b[^\n]*', m2.group(0), re.M)))) if m2 else set()
             note = re.search(r'Dữ kiện F-n có nói trong lời đọc mà không vào bình luận:([^\n]*)', sec)
             omitted = set(re.findall(r'F-\d+', note.group(1))) if note else set()
             missing = sorted(spoken - traced - omitted)

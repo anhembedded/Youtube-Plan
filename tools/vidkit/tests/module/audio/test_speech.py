@@ -59,6 +59,50 @@ class TestScriptVoice(unittest.TestCase):
                 MarkdownScriptVoiceReader().read(path)
 
 
+SECTIONED = """# Script
+## 1. Brief
+### SC-9 — not here
+- **Lời đọc:** nor this
+## 2. Scenes
+### SC-1 · 0–8 (S)
+- **Lời đọc:** This sword is old. [FX-01]
+- **Hình:** a, with a `|` pipe
+### SC-2 · 8–20 (C)
+- **Voice-over:** Look at the handle,
+  not the blade.
+
+  Then breathe. [nghỉ ngắn]
+- **Dữ kiện:** F-1
+### Ghi chú
+- **Lời đọc:** not a scene
+### SC-3 · 20–30 (A)
+- **Hình:** c
+- **Lời đọc:** Follow us.
+## 3. Next
+### SC-4 — not this
+- **Lời đọc:** nor this
+"""
+
+
+class TestScriptVoiceSections(unittest.TestCase):
+    def test_scenes_written_as_sub_headings_give_the_same_rows_as_a_table(self):
+        """A scene is a sub-heading that starts with its name and a bullet `- **Lời đọc:**` (or `Voice-over`); lines that continue the bullet are joined, other
+        bullets, other sub-headings and other sections are ignored, tags are removed."""
+        with tempfile.TemporaryDirectory() as tmp:
+            rows = MarkdownScriptVoiceReader().read(write(Path(tmp), "s.md", SECTIONED))
+        self.assertEqual(rows, [("SC-1", "This sword is old."), ("SC-2", "Look at the handle, not the blade. Then breathe."), ("SC-3", "Follow us.")])
+
+    def test_a_table_wins_over_sub_headings_and_the_label_is_a_parameter(self):
+        """A script with scene rows is read as before; another label reads another bullet; with neither, the error says both ways to write a scene."""
+        with tempfile.TemporaryDirectory() as tmp:
+            self.assertEqual(MarkdownScriptVoiceReader().read(write(Path(tmp), "t.md", SCRIPT + SECTIONED))[0], ("SC-1", "This sword is old."))
+            other = "## 2. Scenes\n### SC-1\n- **Text:** Hello there\n"
+            self.assertEqual(MarkdownScriptVoiceReader(voice_label="text").read(write(Path(tmp), "o.md", other)), [("SC-1", "Hello there")])
+            with self.assertRaises(AudioError) as cm:
+                MarkdownScriptVoiceReader().read(write(Path(tmp), "n.md", "## 2. Scenes\nnothing\n"))
+        self.assertIn("sub-heading", str(cm.exception))
+
+
 class TestAligner(unittest.TestCase):
     CUES = [Cue(0.5, 2.5, "This sword is old."), Cue(3.0, 5.0, "Look at the handle, not the blade."), Cue(6.0, 8.0, "Follow us.")]
     SCENES = [("SC-1", "This sword is old."), ("SC-2", "Look at the handle, not the blade."), ("SC-3", "Follow us.")]

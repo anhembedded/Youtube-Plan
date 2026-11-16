@@ -26,6 +26,16 @@ class TestPauseMarkReader(unittest.TestCase):
             marks = MarkdownPauseMarkReader().read(script)
         self.assertEqual(marks, (PauseMark("SC-1", 3, "short"), PauseMark("SC-1", 6, "long"), PauseMark("SC-1", 7, "silence"), PauseMark("SC-2", 2, "medium")))
 
+    def test_marks_are_read_from_the_voice_bullet_of_scene_sub_headings(self):
+        """VK-65: a script that gives each scene a sub-heading and a `- **Lời đọc:**` bullet gives the same marks as the table; the tags of the bullets that are not the voice are ignored."""
+        text = ("## 2. Scenes\n### SC-1 · 0–8\n- **Lời đọc:** One two three. [nghỉ ngắn] Four five [FX-01] six. [nghi dai]\n- **Hình:** x [lặng]\n"
+                "### SC-2 · 8–20\n- **Lời đọc:** Alpha beta. [nghỉ vừa] Gamma.\n## 7. Asset register\n")
+        with tempfile.TemporaryDirectory() as tmp:
+            script = Path(tmp) / "s.md"
+            script.write_text(text, encoding="utf-8")
+            marks = MarkdownPauseMarkReader().read(script)
+        self.assertEqual(marks, (PauseMark("SC-1", 3, "short"), PauseMark("SC-1", 6, "long"), PauseMark("SC-2", 2, "medium")))
+
     def test_a_script_with_no_scene_table_is_an_error_naming_the_file(self):
         """VK-65, VK-42: a script with no scene table is an AudioError that names the file and the heading to add."""
         with tempfile.TemporaryDirectory() as tmp:

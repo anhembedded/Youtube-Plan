@@ -56,7 +56,7 @@ flowchart LR
 Nhập `core` (`FontSource`, `Picture`, `VidkitError`), `niche` (`ImageSource`), Pillow, thư viện chuẩn. Cả ba bộ cài đặt nhận tham số qua hàm khởi tạo; không đọc biến môi trường. Thư mục font là bố cục của repo, là tham số `folder`.
 
 ## 5. Hành vi chính
-1. **Sổ tài sản (VK-20).** Quy tắc tài liệu của dự án: mỗi tài sản có mã `VA-nn`, tên tệp bắt đầu bằng mã, nguồn và giấy phép được ghi. `MarkdownAssetRegister` kiểm máy móc đúng các điều đó; mọi từ riêng của ngách (tiêu đề, mẫu mã, từ "bỏ", giấy phép tự làm) là tham số (D-076).
+1. **Sổ tài sản (VK-20).** Quy tắc tài liệu của dự án: mỗi tài sản có mã `VA-nn`, tên tệp bắt đầu bằng mã, nguồn và giấy phép được ghi. `MarkdownAssetRegister` kiểm máy móc đúng các điều đó; sổ viết thành bảng hoặc thành mục con (`### VA-nn — tên` cùng ba dòng `- **Tệp:**`, `- **Nguồn:**`, `- **Giấy phép:**`, tham số `labels`), trộn hai kiểu được; mọi từ riêng của ngách (tiêu đề, mẫu mã, từ "bỏ", giấy phép tự làm) là tham số (D-076).
 2. **Tệp tham chiếu.** Một hàng có thể nhắc tệp không phải tài sản (ví dụ tệp sinh bản đồ); chỉ tệp có tên bắt đầu bằng mã được coi là tài sản.
 3. **Phát hiện lúc thử thật:** lần đầu chạy trên sổ của video 07, kiểm "mọi tệp trong hàng phải bắt đầu bằng mã" báo sai ở VA-03 (tệp sinh bản đồ); đổi thành "ít nhất một tệp bắt đầu bằng mã".
 

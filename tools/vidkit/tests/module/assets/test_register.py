@@ -54,6 +54,30 @@ class TestRegister(unittest.TestCase):
                          [("VA-02", "file does not exist"), ("VA-05", "no file named with the asset ID"), ("VA-06", "source is not recorded"),
                           ("VA-07", "licence is not recorded")])
 
+    def test_an_asset_written_as_a_sub_heading_with_bullets_is_read_like_a_table_row(self):
+        """VK-20: `### VA-01 — description` with `- **Tệp:**`, `- **Nguồn:**`, `- **Giấy phép:**` gives the same record as a row; a dropped asset and an in-house asset
+        work the same; only the file bullet gives files; sub-headings outside the register are ignored; the same checks report the problems."""
+        text = ("### VA-98 — before the register\n- **Tệp:** `images/VA-98_x.jpg`\n## 7. Asset register\n"
+                "### VA-01 — Main photo\n- **Tệp:** `images/VA-01_photo.jpg`\n- **Nguồn:** Museum A `1979.5a`\n- **Giấy phép:** Public Domain\n\n"
+                "### VA-02 — (dropped: no free source)\n"
+                "### VA-03 — Timeline made here\n- **Nguồn:** own work\n- **Giấy phép:** In-house\n"
+                "### VA-04 — Photo\n- **File:** `images/VA-04_y.jpg`\n- **Source:** Museum D\n"
+                "| VA-05 | Row: `images/VA-05_z.jpg` | Museum E | CC0 |\n## 8. Export\n### VA-99 — after\n")
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "images").mkdir()
+            (root / "images/VA-01_photo.jpg").write_bytes(b"x")
+            (root / "images/VA-05_z.jpg").write_bytes(b"x")
+            script = root / "s.md"
+            script.write_text(text, encoding="utf-8")
+            register = MarkdownAssetRegister()
+            records = register.read(script)
+            issues = register.check(records, root)
+        self.assertEqual([r.id for r in records], ["VA-01", "VA-02", "VA-03", "VA-04", "VA-05"])
+        self.assertEqual((records[0].files, records[0].source, records[0].licence), (("images/VA-01_photo.jpg",), "Museum A `1979.5a`", "Public Domain"))
+        self.assertEqual([r.dropped for r in records], [False, True, False, False, False])
+        self.assertEqual(sorted((i.id, i.message.split(" (")[0]) for i in issues), [("VA-04", "file does not exist"), ("VA-04", "licence is not recorded")])
+
     def test_a_script_without_a_register_is_an_asset_error_with_a_fix(self):
         with tempfile.TemporaryDirectory() as tmp:
             script = Path(tmp) / "s.md"

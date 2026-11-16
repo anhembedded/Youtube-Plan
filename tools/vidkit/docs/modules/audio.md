@@ -65,7 +65,7 @@ flowchart LR
 | Tên | Ký hiệu | Hợp đồng | Lỗi |
 | :--- | :--- | :--- | :--- |
 | `SrtReader`, `SrtWriter` | `read(path)`, `write(cues, path)` | đọc và ghi SRT; mili giây là phân số (`,5` là 0,5 giây); ghi đánh số từ 1, dấu xuống dòng Unix | `AudioError` nêu tệp |
-| `MarkdownScriptVoiceReader` | `read(script)` | bảng lời theo cảnh; `\|` là một dấu gạch đứng; thẻ `[FX-01]` bỏ, dính chữ thì chữ giữ nguyên | `AudioError` |
+| `MarkdownScriptVoiceReader` | `read(script)` | bảng lời theo cảnh; `\|` là một dấu gạch đứng; thẻ `[FX-01]` bỏ, dính chữ thì chữ giữ nguyên. Khi mục kịch bản không có hàng bảng nào, đọc kiểu mục con: mỗi cảnh là `### SC-n …` và dòng `- **Lời đọc:** …` (tên dòng là tham số `voice_label`; dòng nối tiếp được ghép bằng một dấu cách). `MarkdownPauseMarkReader` đọc cùng hai kiểu | `AudioError` |
 | `WordSceneAligner` | `align`, `time_of` | cảnh bắt đầu ở giây từ đầu tiên của nó được đọc; lệch chữ, cảnh không lời, tên cảnh trùng: lỗi nêu cảnh và giây | `AudioError` |
 | `AbbreviationSentenceSplitter(abbreviations)` | `split(text)` | câu kết thúc ở `.`, `?`, `!` trước chữ hoa, chữ số hay nháy; dấu nháy đóng sau chấm luôn kết thúc; viết tắt và chữ cái đầu tên không kết thúc; không mất chữ | — |
 | `PauseSentenceTimer(spread, longest, reward)` | `time(sentences, pauses)` | câu đầu bắt đầu sau im lặng đầu tệp, câu cuối kết thúc ở im lặng cuối; mỗi cuối câu khác là khoảng nghỉ gần nhất chỗ số chữ dự đoán, ưu tiên nghỉ dài, thứ tự tăng (quy hoạch động, như `make_srt.py`) | `AudioError` khi ít khoảng nghỉ hơn số câu trừ một, hay dưới hai câu |

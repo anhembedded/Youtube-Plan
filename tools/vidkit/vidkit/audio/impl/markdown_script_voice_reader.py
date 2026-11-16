@@ -1,4 +1,4 @@
-"""Reads the voice-over of each scene from a Markdown script table."""
+"""Reads the voice-over of each scene from a Markdown script: a table, or a sub-heading per scene."""
 from __future__ import annotations
 
 import re
@@ -6,6 +6,7 @@ from pathlib import Path
 
 from ..contracts.speech import ScriptVoiceReader
 from ..models.errors import AudioError
+from .markdown_scene_sections import VOICE_LABEL, scene_voices
 
 __all__ = ["MarkdownScriptVoiceReader"]
 
@@ -18,9 +19,11 @@ class MarkdownScriptVoiceReader(ScriptVoiceReader):
     'read'
     """
 
-    def __init__(self, heading: str = r"^## 2\.", name_pattern: str = r"SC-\d+", column: int = 2) -> None:
+    def __init__(self, heading: str = r"^## 2\.", name_pattern: str = r"SC-\d+", column: int = 2, voice_label: str = VOICE_LABEL) -> None:
         try:
             self._heading, self._name, self._column = re.compile(heading, re.M), re.compile(name_pattern), column
+            re.compile(voice_label)
+            self._label = voice_label
         except re.error as e:
             raise AudioError(f"a pattern of the script template is not valid: {e}", fix="fix `heading` or `name_pattern`") from e
 
@@ -37,5 +40,8 @@ class MarkdownScriptVoiceReader(ScriptVoiceReader):
             if found and len(cells) > self._column:
                 rows.append((found.group(0), " ".join(re.sub(r"\[[^\]]*\]", "", cells[self._column]).split())))
         if not rows:
-            raise AudioError("the scene table has no scene rows", file=str(script), fix=f"start each row with a name that matches {self._name.pattern!r}")
+            rows = [(n, re.sub(r"\[[^\]]*\]", "", v)) for n, v in scene_voices(body, self._name, self._label)]
+            rows = [(n, " ".join(v.split())) for n, v in rows]
+        if not rows:
+            raise AudioError("the scene table has no scene rows", file=str(script), fix=f"start each row with a name that matches {self._name.pattern!r}, or give each scene a sub-heading that starts with it and a bullet `- **Lời đọc:** …`")
         return rows
