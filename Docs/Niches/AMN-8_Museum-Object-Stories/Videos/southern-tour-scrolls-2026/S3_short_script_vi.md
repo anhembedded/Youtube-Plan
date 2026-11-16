@@ -54,39 +54,52 @@ Cùng ngôn ngữ âm thanh với bản dài ([Sound-Design](Sound-Design.md)): 
 
 ```text
 Ai đang đứng dưới chiếc lọng vàng này?
-Giữa một cuộn lụa dài gần mười bốn mét, nó chỉ là một chấm nhỏ.
-Vậy mà mọi thứ trong tranh đều xoay quanh nó.
+Giữa một cuộn lụa dài gần mười bốn mét, người ấy chỉ là một chấm nhỏ.
+Vậy mà mọi thứ trong tranh đều xoay quanh người ấy.
 
 Theo tạp chí Humanities của Hoa Kỳ, đó là hoàng đế Khang Hy, năm một nghìn sáu trăm tám mươi chín, lúc bắt đầu một ngày trên đường tuần phương Nam.
 
-Nhưng người cầm cọ không đứng ở đó.
-Họa gia Vương Huy, người được nhà vua chọn để chỉ đạo bộ tranh, nhiều khả năng chưa từng đi cùng đoàn xa giá.
-Ông dựng lại con đường từ nhật ký triều đình, bản đồ, và lời kể của những người có mặt.
-Một người vẽ con đường mà chân mình chưa từng bước qua.
+Nhưng người dựng nên cảnh tượng ấy lại không phải người chứng kiến nó.
 
-Và bộ tranh phải đi qua cửa nhà vua trước khi thành hình.
-Trước hết là bản nháp cỡ thật trên giấy, trình lên hoàng đế.
-Chỉ sau khi được chuẩn y, lụa và màu khoáng quý mới được cấp phát.
-Ở đây, màu sắc đến sau cái gật đầu.
+Họa gia Vương Huy được Khang Hy giao trọng trách chỉ đạo bộ tranh. Riêng ngọn Thái Sơn, ông chưa từng đặt chân tới. Ông phải dựa vào bản đồ và tranh khắc gỗ để tái hiện cảnh núi non.
 
-Gần mười bốn mét lụa, nén lại ba mươi dặm đường từ tường thành Tế Nam tới Thái Sơn.
-Và cuộn tranh dừng ở núi, như một khúc kết.
-Nhưng theo dự án nghiên cứu của Metropolitan và Columbia, Khang Hy không thực sự tế núi.
-Một học giả đọc chuyến thăm ấy là cách nhà vua tuyên bố mình muốn trở thành loại vua nào.
+Đằng sau nét bút của Vương Huy còn có cả một nhóm họa sĩ, mỗi người đảm nhiệm một phần: nhân vật, kiến trúc hay phong cảnh.
 
-Khi hoàn thành, bộ tranh được cất vào một kho dành riêng cho bản đồ và chân dung hoàng đế.
-Gần như không ai được nhìn thấy.
-Một lời tuyên bố, mà gần như không có người nghe.
+Một hành trình có thật, được tái dựng bởi những người không trực tiếp chứng kiến tất cả những gì họ vẽ.
 
-Hơn nửa thế kỷ sau, người cháu nội, Càn Long, cũng đi tuần phương Nam, cũng có một bộ tranh mười hai cuộn.
-Ngày nay, Bảo tàng Metropolitan giữ một cuộn của người ông và hai cuộn của người cháu.
+Trước hết, Vương Huy phải hoàn thành những bản phác thảo trên giấy, đúng với kích thước của cuộn tranh. Chúng được trình lên hoàng đế để chuẩn y.
+Chỉ sau cái gật đầu ấy, lụa quý và những màu khoáng mới được cấp để thực hiện bản chính.
+
+Ở đây, màu sắc đến sau sự chuẩn thuận của nhà vua.
+
+
+
+Gần mười bốn mét lụa, nén lại chặng đường khoảng ba mươi dặm, từ tường thành Tế Nam đến ngọn Thái Sơn linh thiêng.
+
+Với các hoàng đế Trung Hoa, Thái Sơn không chỉ là một ngọn núi. Từ hàng thế kỷ trước, nơi đây đã gắn với nghi lễ tế trời, một nghi thức biểu thị tính chính thống của bậc quân vương.
+
+Khang Hy đã đến Thái Sơn, nhưng không thực hiện nghi lễ ấy.
+
+Dẫu vậy, theo nghiên cứu của Columbia, chính chuyến viếng thăm và việc lưu lại nó trong tranh đã mang một ý nghĩa chính trị sâu xa: vị hoàng đế người Mãn Châu muốn được nhìn nhận như một quân vương theo truyền thống Hán, chứ không chỉ như một kẻ chinh phục.
+
+Bởi vậy, Thái Sơn không chỉ là điểm kết của hành trình. Nó còn là nơi Khang Hy gửi gắm một tuyên ngôn về chính danh của mình.
+
+Khi hoàn thành, những cuộn tranh được cất trong một kho riêng, cùng với bản đồ và chân dung hoàng đế. Chúng không được trưng bày cho công chúng; rất ít người trong cung có cơ hội nhìn thấy.
+
+Một lời tuyên bố về quyền lực, được tạo ra để lưu truyền cho hậu thế, nhưng gần như không dành cho người đương thời.
+
+Hơn sáu mươi năm sau, cháu nội Khang Hy là hoàng đế Càn Long cũng noi theo ông, thực hiện những chuyến tuần du phương Nam và cho thực hiện bộ tranh mười hai cuộn của riêng mình.
+Với các hoàng đế nhà Thanh, hành trình ấy không chỉ được ghi lại. Nó còn trở thành một cách để mỗi vị vua lưu lại hình ảnh của chính mình cho lịch sử.
+Ngày nay, Bảo tàng Metropolitan lưu giữ một cuộn tranh của Khang Hy và hai cuộn của Càn Long.
 
 Lụa nào cũng có mép.
-Điều được vẽ vào là một lời kể.
-Điều bị bỏ ngoài mép, cũng là một lời kể, chỉ là không ai ký tên.
-Nếu có người dựng lại một ngày của bạn từ nhật ký và lời kể của người khác, bạn muốn họ để điều gì ngoài mép lụa?
+Những gì được đưa vào tranh cho ta thấy điều người ta muốn lưu giữ. Nhưng những gì bị bỏ lại ngoài mép lụa đôi khi cũng quan trọng không kém.
+Bởi một bức tranh không chỉ kể lại những gì đã diễn ra. Nó còn cho thấy người tạo ra nó muốn hậu thế nhìn thấy điều gì.
 
-Follow để cùng khám phá hiện vật tiếp theo.
+Nếu một ngày trong đời bạn được người khác dựng lại từ nhật ký và lời kể của những người xung quanh, bạn muốn họ giữ lại điều gì, và bỏ đi điều gì?
+
+Objects of Asia. Mỗi cổ vật, một điều ít ai để ý
+Theo dõi kênh để tiếp tục khám phá những câu chuyện ẩn sau các hiện vật.
 ```
 
 ## 5. Quét `CH-17`
