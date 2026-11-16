@@ -9,6 +9,8 @@
 | **Ảnh bìa (`.jpg`)** | Khung hình mở đầu SC-1 | Kích thích tò mò giây 0–2 (`AX-1`, `SRC-204`) |
 | **Quy tắc an toàn AX** | Tránh che giao diện điện thoại | Title ≤ 60 ký tự (`AX-1`, `AX-7`); Caption TikTok và Reels dòng 1 ≤ 90 ký tự (`AX-1`, `AX-8`, `D-029`); Pinned comment 2 đoạn (`AX-9`, `AX-8`) |
 
+**Nền tảng của bản này:** bản tiếng Việt đăng **TikTok** (mục 2, `D-048`). Mục 1 (YouTube Shorts) và mục 3 (Facebook Reels) giữ để dùng lại cho bản tiếng Anh và vì kiểm tra tài liệu yêu cầu đủ khung mẫu (owner chọn giữ nguyên, chat 2026-11-16); không đăng bản Việt lên hai nơi đó.
+
 ---
 
 ## 1. YouTube Shorts (`YouTube Studio > Create > Upload videos`)
