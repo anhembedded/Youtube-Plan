@@ -1,11 +1,17 @@
 # EPIC-015G — Owner quyết các luật quy trình còn vênh
 
-**Status:** 🔵 Backlog
+**Status:** 🟢 Done
 **Source:** owner, chat 2026-11-16 (lập epic sửa hướng dẫn); phát hiện M3 đến M6 của buổi rà soát cùng ngày
 **Risk:** 🔴 — Đổi quy trình đã duyệt; chọn sai thì các file hướng dẫn được viết lại theo một quy trình owner không muốn
 **Size:** M — một bản đề xuất có phương án, một quyết định, sửa bốn file hướng dẫn
 **Epic:** [EPIC-015](../README.md)
 **Depends on:** None; owner trả lời
+
+## Resume
+- Last verified result: Owner đã duyệt 5 phương án khuyến nghị; đã lập quyết định D-127; cập nhật 4 file kỹ năng, CH-9 và publish-pack.md; check_docs.py và status_page.py xanh.
+- Unchecked criteria: Không còn.
+- Blocker: Không có.
+- Next action: Hoàn thành, chuyển task sang completed.
 
 ---
 
@@ -35,26 +41,29 @@
 | CR-3 | Các file hướng dẫn khớp quyết định | Đọc bốn file sau khi sửa: không còn câu ngược quyết định | PRB-1..PRB-5 |
 
 ## 3. Acceptance criteria
-- [ ] 1. Bản đề xuất gửi owner, mỗi mục có 2–3 phương án và một khuyến nghị (§4).
-- [ ] 2. Một quyết định mới (số kế tiếp sau D-123) ghi lời owner, thay phần tương ứng của D-041 mục 7, D-048, D-053; ghi vào `Docs/README.md` §4 (CR-1).
-- [ ] 3. `produce-video`, `adapt-video-vietnamese`, `review-video`, `documentary-script-review` sửa theo quyết định; tên file kịch bản đọc từ quy ước hoặc từ `project.json`, không chép cứng (CR-3).
-- [ ] 4. Nếu nhãn giọng đổi: `CH-9` và mẫu `publish-pack.md` đổi cùng commit, Publish-Pack của video chưa đăng được sửa (PRB-4).
+- [x] 1. Bản đề xuất gửi owner, mỗi mục có 2–3 phương án và một khuyến nghị (§4).
+- [x] 2. Một quyết định mới (D-127) ghi lời owner, thay phần tương ứng của D-041 mục 7, D-048, D-053; ghi vào `Docs/README.md` §4 (CR-1).
+- [x] 3. `produce-video`, `adapt-video-vietnamese`, `review-video`, `documentary-script-review` sửa theo quyết định; tên file kịch bản đọc từ quy ước hoặc từ `project.json`, không chép cứng (CR-3).
+- [x] 4. Nếu nhãn giọng đổi: `CH-9` và mẫu `publish-pack.md` đổi cùng commit, Publish-Pack của video chưa đăng được sửa (PRB-4).
 
 ## 4. Approach
-Phương án đề xuất (chờ owner):
-- **Ngôn ngữ nguồn:** (A) mỗi video khai ngôn ngữ nguồn, ngôn ngữ kia viết lại theo bản nguồn: khuyến nghị; (B) luôn tiếng Anh trước; (C) mỗi ngôn ngữ một kịch bản độc lập, chỉ dùng chung bảng dữ kiện.
-- **Video ngắn và dài:** một quy trình, khai định dạng ở dự án video; các ngưỡng của khung dọc chỉ áp cho video dọc. Khuyến nghị.
-- **Kiểm độc lập:** một bảng duy nhất "bước nào kiểm độc lập, bước nào tự kiểm" đặt trong quyết định mới. Khuyến nghị: kịch bản và mã `vidkit` kiểm độc lập; bản dựng và gói đăng tự kiểm có ghi rõ.
-- **Nhãn giọng:** nhãn theo người làm giọng của từng video: "AI voice" khi tạo bằng công cụ, không ghi khi owner tự đọc (giống D-048 §4 đã ghi cho bản tiếng Việt).
-- **Tên file:** `script_<lang>.md`, Short ở `short/`; hoặc khai trong `project.json`. Khuyến nghị khai trong `project.json`: không phải đổi tên file của các video cũ.
+Phương án đề xuất (owner đã duyệt):
+- **Ngôn ngữ nguồn:** (A) mỗi video khai ngôn ngữ nguồn, ngôn ngữ kia viết lại theo bản nguồn: khuyến nghị (đã duyệt).
+- **Video ngắn và dài:** một quy trình, khai định dạng ở dự án video; các ngưỡng của khung dọc chỉ áp cho video dọc. Khuyến nghị (đã duyệt).
+- **Kiểm độc lập:** một bảng duy nhất "bước nào kiểm độc lập, bước nào tự kiểm" đặt trong quyết định mới. Khuyến nghị (đã duyệt): kịch bản và mã `vidkit` kiểm độc lập; bản dựng và gói đăng tự kiểm có ghi rõ.
+- **Nhãn giọng:** nhãn theo người làm giọng của từng video: "AI voice" khi tạo bằng công cụ, không ghi khi owner tự đọc (giống D-048 §4 đã ghi cho bản tiếng Việt) (đã duyệt).
+- **Tên file:** khai trong `project.json`: không phải đổi tên file của các video cũ; video mới chuẩn hóa `script_en.md` / `script_vi.md` (đã duyệt).
 
 ## 5. Output
 | File or place | Change |
 | :--- | :--- |
-| `Docs/Decisions/D-nnn_*.md`, `Docs/README.md` §4 | Quyết định mới |
-| Bốn file hướng dẫn nêu ở tiêu chí 3 | Sửa theo quyết định |
+| `Docs/Decisions/D-127_harmonize-video-production-process-rules.md`, `Docs/README.md` §3, §4 | Quyết định mới D-127 |
+| Bốn file hướng dẫn `produce-video`, `adapt-video-vietnamese`, `review-video`, `documentary-script-review` | Sửa theo quyết định D-127 |
+| `Docs/Niches/AMN-8_Museum-Object-Stories/Channel/Editorial-and-Trust.md`, `.agents/templates/publish-pack.md` | Cập nhật nhãn giọng đọc theo thực tế |
 
 ## 6. Verification
-Tiêu chí 1–2: lời owner trong quyết định. Tiêu chí 3–4: đọc file, `check_docs.py`. Chưa làm: Not done.
+- Lời owner trong quyết định D-127.
+- Kiểm tra các file đã cập nhật và chạy `check_docs.py` xanh.
 
 ## Notes (written when done)
+Hoàn thành quyết định D-127 thống nhất 5 quy tắc quy trình sản xuất video theo đúng phương án owner đã phê duyệt.

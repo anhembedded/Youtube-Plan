@@ -26,7 +26,7 @@ gantt
     EPIC-015C Loi nho                        :done,    c, after a, 1d
 
     section Owner quyet
-    EPIC-015G Quyet dinh luat quy trinh      :crit,    g, after s1, 3d
+    EPIC-015G Quyet dinh luat quy trinh      :done,    g, after s1, 1d
 
     section Gon lai
     EPIC-015D Tach huong dan lam video       :         d, after b c, 2d
@@ -44,7 +44,7 @@ gantt
 | :--- | :--- | :--- | :-: | :--- | :--- |
 | [EPIC-015A](completed/EPIC-015A_gemini-loads-core-rules.md) | Phiên Gemini nạp quy tắc gốc; máy kiểm bắt lỗi khi mất | `main` | 🔴 | ✅ Done | 2026-11-16 |
 | [EPIC-015B](completed/EPIC-015B_fix-contradictions-with-decisions.md) | `FX-09` theo D-121, ai làm bản đồ, SFX | `main` | 🔴 | ✅ Done | 2026-11-16 |
-| [EPIC-015G](incomplete/EPIC-015G_process-rules-decision.md) | Quyết định luật quy trình (owner) | `main` | 🔴 | 🔵 Planned | — |
+| [EPIC-015G](completed/EPIC-015G_process-rules-decision.md) | Quyết định luật quy trình (owner) | `main` | 🔴 | ✅ Done | 2026-11-16 |
 | [EPIC-015C](completed/EPIC-015C_small-defects.md) | Lỗi nhỏ | `main` | 🟡 | ✅ Done | 2026-11-16 |
 | [EPIC-015D](incomplete/EPIC-015D_split-produce-video.md) | Tách hướng dẫn làm video, trần dung lượng | `main` | 🟡 | 🔵 Planned | — |
 | [EPIC-015E](incomplete/EPIC-015E_one-home-per-rule.md) | Mỗi quy tắc một chỗ | `main` | 🟡 | 🔵 Planned | — |
@@ -61,6 +61,7 @@ gantt
 | 2026-11-16 | EPIC-015A | `GEMINI.md` nạp `constitution.md` và `project-context.md` bằng cú pháp `@[...]`; thêm bước đọc `HANDOVER.md` và `Resume`; `check_docs.py` kiểm tra tự động và bắt đúng khi thiếu. |
 | 2026-11-16 | EPIC-015B | Sửa mâu thuẫn FX-09 theo D-121; viết quyết định D-126 cho phép trợ lý dựng bản đồ tuân thủ D-022 duyệt trên storyboard; chuẩn hóa nhà SFX toàn dự án ở Docs/Resources/Audio/SFX/. |
 | 2026-11-16 | EPIC-015C | Đánh số lại các bước trong `use-vidkit`; sửa mô tả và cập nhật API vidkit cho `documentary-script-review`; gỡ TikTok khỏi bản tiếng Anh trong `produce-video` và `Video-Workflow.md` theo D-046. |
+| 2026-11-16 | EPIC-015G | Owner duyệt 5 phương án khuyến nghị; lập quyết định D-127; cập nhật ngôn ngữ nguồn, định dạng ngắn/dài, bảng rà soát độc lập, nhãn giọng thực tế và quy ước kịch bản trong các hướng dẫn. |
 
 ---
 

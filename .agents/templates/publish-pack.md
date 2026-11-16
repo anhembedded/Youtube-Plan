@@ -51,7 +51,7 @@ Dữ kiện F-n có nói trong lời đọc mà không vào bình luận: {F-n: 
 
 Image: a real photograph (CC0) of {Object Title}, {Country/Period, Date}, {Museum Name}, {Accession Number}, {Direct Object URL}
 Script: researched and edited independently by Objects of Asia (maps and on-screen text made in-house from the sources below).
-Narration: AI voice.
+{Narration: AI voice. (Omit if recorded by owner, D-048, D-127)}
 Independent educational project; not affiliated with or endorsed by the museum.
 
 Sources:
