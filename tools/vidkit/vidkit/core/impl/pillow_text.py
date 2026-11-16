@@ -107,5 +107,15 @@ class PillowTextRenderer(TextRenderer):
         return max((font.getlength(line) for line in lines), default=0.0), len(lines) * _size(font) * line_height
 
     def ink_bounds(self, layer: Image.Image) -> Rect | None:
+        if hasattr(layer, "_ink_bounds"):
+            return layer._ink_bounds
+        if hasattr(layer, "_patch"):
+            if layer._patch is None:
+                layer._ink_bounds = None
+                return None
+            sub, (x0, y0) = layer._patch
+            box = sub.getchannel("A").point(lambda v: 255 if v > INK_ALPHA else 0).getbbox()
+            layer._ink_bounds = Rect(box[0] + x0, box[1] + y0, box[2] + x0, box[3] + y0) if box else None
+            return layer._ink_bounds
         box = layer.getchannel("A").point(lambda v: 255 if v > INK_ALPHA else 0).getbbox()
         return Rect(*box) if box else None

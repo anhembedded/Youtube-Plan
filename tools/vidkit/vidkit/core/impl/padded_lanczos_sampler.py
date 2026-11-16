@@ -48,8 +48,13 @@ class PaddedLanczosSampler(ImageSampler):
 
     @staticmethod
     def _flat(picture: Picture) -> Image.Image:
+        if picture.image.mode == "RGB":
+            return picture.image
+        if picture.image.mode == "RGBA" and picture.image.getchannel("A").getextrema()[0] == 255:
+            return picture.image.convert("RGB")
         base = Image.new("RGB", picture.image.size, picture.backdrop)
-        base.paste(picture.image.convert("RGBA"), (0, 0), picture.image.convert("RGBA"))
+        rgba = picture.image.convert("RGBA")
+        base.paste(rgba, (0, 0), rgba)
         return base
 
     def sample(self, picture: Picture, crop: Crop, frame_size: tuple[int, int]) -> Frame:
@@ -67,7 +72,9 @@ class PaddedLanczosSampler(ImageSampler):
             mx, my = int(px // MARGIN_STEP + 1) * MARGIN_STEP, int(py // MARGIN_STEP + 1) * MARGIN_STEP
             base = self._cached(picture, ("padded", k, mx, my), lambda: self._pad(base, picture.backdrop, mx, my))
             left, top = left + mx, top + my
-        return base.resize((w, h), Image.Resampling.LANCZOS, box=(left, top, left + cw, top + ch)).convert("RGBA")
+        im = base.resize((w, h), Image.Resampling.LANCZOS, box=(left, top, left + cw, top + ch)).convert("RGBA")
+        im._opaque = True
+        return im
 
     @staticmethod
     def _pad(base: Image.Image, colour, mx: int, my: int) -> Image.Image:

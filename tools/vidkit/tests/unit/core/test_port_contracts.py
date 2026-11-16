@@ -65,7 +65,11 @@ class TestEveryImageSampler(unittest.TestCase):
                 self.assertEqual(frame1.mode, "RGBA")
                 self.assertEqual(frame1.getpixel((0, 0)), (9, 8, 7, 255))
                 self.assertEqual(frame1.getpixel((20, 20)), (200, 0, 0, 255))
-                self.assertEqual(list(frame1.getdata()), list(frame2.getdata()))
+                self.assertEqual(frame1.tobytes(), frame2.tobytes())
+                rgb_pic = Picture(Image.new("RGB", (160, 160), (40, 80, 120)), (9, 8, 7))
+                self.assertEqual(sampler.sample(rgb_pic, Crop(0, 0, 160), (20, 20)).getpixel((10, 10)), (40, 80, 120, 255))
+                semi = Picture(Image.new("RGBA", (40, 40), (200, 0, 0, 0)), (9, 8, 7))
+                self.assertEqual(sampler.sample(semi, Crop(0, 0, 40), (40, 40)).getpixel((20, 20)), (9, 8, 7, 255))
 
 
 class TestContractMechanism(unittest.TestCase):

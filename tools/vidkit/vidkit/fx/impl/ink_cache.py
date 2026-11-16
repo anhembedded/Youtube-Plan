@@ -25,6 +25,8 @@ def cached_layer(store: OrderedDict, key: Hashable, deps: tuple, make: Callable[
         store.move_to_end(key)
         return hit[1]
     image = make()
+    box = image.getbbox()
+    image._patch = (image.crop(box), box[:2]) if box else None
     store[key] = (deps, image)
     while len(store) > limit:
         store.popitem(last=False)

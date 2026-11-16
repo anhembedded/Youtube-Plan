@@ -1,3 +1,4 @@
+import pickle
 import tempfile
 import unittest
 from pathlib import Path
@@ -6,7 +7,7 @@ from PIL import Image
 
 from tests.fakes.doubles import FakeLayer, FakeStopwatch, RecordingEncoder, make_ctx
 from vidkit.core import Composition, Picture
-from vidkit.fx import ImageLayer
+from vidkit.fx import ImageLayer, SubtitleLayer
 from vidkit.render import FrameSceneRenderer, ParallelSceneRenderer, RenderError
 from vidkit.render.impl.parallel_scene_renderer import _shared_pictures, restore_picture
 from vidkit.scene import FnLayer, LayeredScene
@@ -73,3 +74,13 @@ class TestSharedMemoryRender(unittest.TestCase):
                 ParallelSceneRenderer(FakeStopwatch(), workers=2).render(bad_scene, make_ctx(), enc, None, Path(tmp) / "bad.bin")
             self.assertIn("SC-BAD", str(cm.exception))
             self.assertIn("one worker", str(cm.exception))
+
+    def test_clear_caches_prevents_pickling_layer_bitmaps_after_lint(self):
+        """VK-32, EPIC-014C: clearing transient layer caches before worker IPC keeps the pickled scene compact."""
+        ctx = make_ctx()
+        sub = SubtitleLayer([(0.0, 2.0, "Hello world")], (0.0, 2.0))
+        sc = LayeredScene("SC-SUB", Composition(1080, 1920, 30, 1.0), (sub,))
+        sub.bounds(0.5, ctx, (1080, 1920))
+        self.assertGreater(len(pickle.dumps(sc)), 1_000_000)
+        ParallelSceneRenderer._clear_caches(sc)
+        self.assertLess(len(pickle.dumps(sc)), 5_000)
