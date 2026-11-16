@@ -38,14 +38,33 @@ class PillowCanvas(Canvas):
     def composite(self, layer: Image.Image, opacity: float = 1.0) -> None:
         if layer.size != self._image.size:
             raise ValueError(f"layer size {layer.size} differs from canvas size {self._image.size}")
+        if opacity <= 0.0:
+            return
+        if hasattr(layer, "_patch"):
+            if layer._patch is None:
+                return
+            sub, xy = layer._patch
+            if opacity < 1.0:
+                sub = sub.copy()
+                sub.putalpha(sub.getchannel("A").point(lambda v: round(v * max(0.0, opacity))))
+            self._image.alpha_composite(sub, xy)
+            return
         if opacity < 1.0:
-            layer = layer.copy()
-            layer.putalpha(layer.getchannel("A").point(lambda v: round(v * max(0.0, opacity))))
+            box = layer.getbbox()
+            if box is None:
+                return
+            sub = layer.crop(box)
+            sub.putalpha(sub.getchannel("A").point(lambda v: round(v * max(0.0, opacity))))
+            self._image.alpha_composite(sub, box[:2])
+            return
         self._image.alpha_composite(layer)
 
     def paste(self, image: Image.Image, origin: tuple[int, int]) -> None:
         if not all(type(v) is int for v in origin):
             raise ValueError("paste needs an integer origin: a float would be rounded and break sub-pixel exactness")
+        if getattr(image, "_opaque", False) or image.mode == "RGB":
+            self._image.paste(image, origin)
+            return
         rgba = image.convert("RGBA")
         if rgba.getchannel("A").getextrema()[0] < 255:
             raise ValueError("paste needs an opaque image (alpha 255 everywhere): a translucent one would leave a hole in the canvas; composite it instead")

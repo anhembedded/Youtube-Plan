@@ -66,6 +66,11 @@ def _shared_pictures():
 def _start(scene: Scene, ctx: Ctx) -> None:
     """Runs once in each worker process: keeps the scene and context on `_chunk` (a function attribute), so they travel once per worker and not once
     per chunk. This state lives in the worker process only and no caller can see it; it is the one place a process pool needs state that outlives a call."""
+    try:
+        import cv2
+        cv2.setNumThreads(1)
+    except ImportError:
+        pass
     _chunk.scene, _chunk.ctx = scene, ctx
 
 
@@ -106,6 +111,25 @@ class ParallelSceneRenderer(FrameSceneRenderer):
                               fix="render with one worker to see the full error") from e
 
     @staticmethod
+    def _clear_caches(scene: Scene) -> None:
+        """Clears transient per-layer render caches populated by linting so worker IPC never serializes full-frame layer bitmaps."""
+        seen: set[int] = set()
+        stack: list[object] = [scene]
+        while stack:
+            obj = stack.pop()
+            if id(obj) in seen or isinstance(obj, Picture):
+                continue
+            seen.add(id(obj))
+            d = getattr(obj, "__dict__", None)
+            if d is not None:
+                for name in ("_cache", "_work"):
+                    if isinstance(d.get(name), dict):
+                        d[name].clear()
+                stack.extend(v for k, v in d.items() if k not in ("_cache", "_work"))
+            elif isinstance(obj, (tuple, list)):
+                stack.extend(obj)
+
+    @staticmethod
     def _sendable(scene: Scene, ctx: Ctx) -> None:
         try:
             pickle.dumps((scene, ctx))
@@ -116,6 +140,7 @@ class ParallelSceneRenderer(FrameSceneRenderer):
     def _raw(self, scene: Scene, ctx: Ctx) -> Iterator[bytes]:
         total = scene.composition.frames
         pending: deque[tuple[Future, int, int]] = deque()
+        self._clear_caches(scene)
         with _shared_pictures():
             self._sendable(scene, ctx)
             with ProcessPoolExecutor(self._workers, initializer=_start, initargs=(scene, ctx)) as pool:

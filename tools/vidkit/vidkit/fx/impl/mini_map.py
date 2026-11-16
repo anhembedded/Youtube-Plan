@@ -42,6 +42,7 @@ class MiniMap(Overlay):
         if labels is not None and (isinstance(labels, str) or len(labels) != 2):
             raise VidkitError(f"the mini map `labels` needs exactly two names (left end, right end), got {len(labels)}", fix="write two names, for example [\"THÁI SƠN\", \"TẾ NAM\"]")
         self._cache: OrderedDict = OrderedDict()
+        self._work: dict[tuple[int, int], Image.Image] = {}
         self._camera, self._picture, self._span, self._width, self._top, self._edge, self._view = camera, picture, span, width, top, edge, view
         self._labels = tuple(str(x).strip() for x in labels) if labels else ()
 
@@ -130,26 +131,44 @@ class MiniMap(Overlay):
             return None
         return ctx.text.ink_bounds(self._base(size, ctx))
 
-    def _mark(self, layer: Image.Image, t: float, ctx: Ctx) -> None:
-        """The gold window over the strip, drawn on a copy of the base."""
-        k, strip = self._geometry(layer.size, ctx)
+    def _mark(self, sub: Image.Image, origin: tuple[int, int], size: tuple[int, int], t: float, ctx: Ctx) -> None:
+        """The gold window over the strip, drawn on a copy of the base's bounding patch."""
+        k, strip = self._geometry(size, ctx)
         a, b = self.window(t)
-        ya, yb = self._rows(t, layer.size)
+        ya, yb = self._rows(t, size)
         x0, x1 = strip.x0 + a * strip.width, strip.x0 + b * strip.width
         y0, y1 = strip.y0 + ya * strip.height, strip.y0 + max(yb, ya) * strip.height
         stroke, gold = max(1, round(3 * k)), ctx.theme.accent
-        marker = Image.new("RGBA", layer.size, (0, 0, 0, 0))
+        rx0, ry0 = round(x0) - origin[0], round(y0) - origin[1]
+        rx1, ry1 = max(round(x1) - 1 - origin[0], rx0), max(round(y1) - 1 - origin[1], ry0)
+        mx0, my0 = max(0, rx0 - 2 * stroke - 2), max(0, ry0 - 2 * stroke - 2)
+        mx1, my1 = min(sub.width, rx1 + 2 * stroke + 3), min(sub.height, ry1 + 2 * stroke + 3)
+        if mx1 <= mx0 or my1 <= my0:
+            return
+        marker = Image.new("RGBA", (mx1 - mx0, my1 - my0), (0, 0, 0, 0))
         d = ImageDraw.Draw(marker)
-        rect = (round(x0), round(y0), max(round(x1) - 1, round(x0)), max(round(y1) - 1, round(y0)))
+        rect = (rx0 - mx0, ry0 - my0, rx1 - mx0, ry1 - my0)
         d.rectangle(rect, fill=gold + (70,))
         d.rectangle((rect[0] - stroke, rect[1] - stroke, rect[2] + stroke, rect[3] + stroke), outline=ctx.theme.stroke + (255,), width=stroke)
         d.rectangle(rect, outline=gold + (255,), width=stroke)
-        layer.alpha_composite(marker)
+        sub.alpha_composite(marker, (mx0, my0))
 
     def draw(self, canvas: Canvas, t: float, ctx: Ctx) -> None:
         a = self.amount(t)
         if a <= 0:
             return
-        layer = self._base(canvas.size, ctx).copy()
-        self._mark(layer, t, ctx)
-        canvas.composite(layer, a)
+        base = self._base(canvas.size, ctx)
+        if getattr(base, "_patch", None) is None:
+            return
+        sub_base, xy = base._patch
+        sub = sub_base.copy()
+        self._mark(sub, xy, canvas.size, t, ctx)
+        work = self._work.get(canvas.size)
+        if work is None:
+            work = Image.new("RGBA", canvas.size, (0, 0, 0, 0))
+            if len(self._work) >= 2:
+                self._work.clear()
+            self._work[canvas.size] = work
+        work.paste(sub, xy)
+        work._patch = (sub, xy)
+        canvas.composite(work, a)

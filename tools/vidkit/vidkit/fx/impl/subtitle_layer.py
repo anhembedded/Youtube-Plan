@@ -102,12 +102,17 @@ class SubtitleLayer(Overlay):
 
     def _word(self, t: float, text: str, size: tuple[int, int], ctx: Ctx, amount: float):
         """The spoken word again, in the accent colour, exactly over its place in the subtitle."""
+        index = self.spoken_word(t)
+        if index is None:
+            return Image.new("RGBA", size, (0, 0, 0, 0))
+        return cached_layer(self._cache, ("word", text, index, size, amount), (ctx.theme, ctx.fonts, ctx.text),
+                            lambda: self._draw_word(index, text, size, ctx, amount), 16)
+
+    def _draw_word(self, index: int, text: str, size: tuple[int, int], ctx: Ctx, amount: float):
         font, lines = self._lines(text, size, ctx)
         k, w, h = size[0] / ctx.theme.reference_width, *size
         pitch = font.size * 1.3
-        index, seen = self.spoken_word(t), 0
-        if index is None:
-            return Image.new("RGBA", size, (0, 0, 0, 0))
+        seen = 0
         for j, line in enumerate(lines):
             words = line.split()
             if index < seen + len(words):
