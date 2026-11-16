@@ -4,8 +4,8 @@
 | :--- | :--- | :--- |
 | **Video ID** | `VP-006_vi` | Bản dựng tiếng Việt đồ họa nhãn bảo tàng (`D-111`) |
 | **Hiện vật chính** | Ba cuộn tranh ngang: Met `1979.5a–d` (Khang Hy, cuộn 3), `1984.16a–c` (Càn Long, cuộn 4), `1988.350a–d` (Càn Long, cuộn 6) | Nguồn công cộng bảo tàng The Met |
-| **File video (`.mp4`)** | `produce/VP-006_vi/build/southern-tour-scrolls-2026-vi.mp4` | 1080×1920 dọc 9:16, -14.6 LUFS (`D-056`) |
-| **File phụ đề (`.srt`)** | `vi/clips/subtitles_vi.srt` | Phục vụ người xem tắt tiếng (`AX-10`) |
+| **File video (`.mp4`)** | `produce/VP-006_vi/build/southern-tour-scrolls-2026-vi.mp4` | 1080×1920 dọc 9:16, 2 phút 56 giây, -14.6 LUFS (`D-056`); dựng bằng `--quality final` trước khi đăng |
+| **File phụ đề (`.srt`)** | `vi/clips/short/subtitles_vi.srt` | Phục vụ người xem tắt tiếng (`AX-10`) |
 | **Ảnh bìa (`.jpg`)** | Khung hình mở đầu SC-1 | Kích thích tò mò giây 0–2 (`AX-1`, `SRC-204`) |
 | **Quy tắc an toàn AX** | Tránh che giao diện điện thoại | Title ≤ 60 ký tự (`AX-1`, `AX-7`); Caption Reels dòng 1 ≤ 90 ký tự (`AX-1`, `AX-8`, `D-029`); Pinned comment 2 đoạn (`AX-9`, `AX-8`) |
 
@@ -14,6 +14,11 @@
 ## 1. YouTube Shorts (`YouTube Studio > Create > Upload videos`)
 
 ### 1.1. Title (Tiêu đề Shorts — ≤ 60 ký tự, căn cứ `AX-1` & `AX-7`, copy-paste)
+- **Phương án 1 (nhấn `AX-1`, khớp câu hỏi giây 0–2):**
+```text
+Ai đứng dưới chiếc lọng vàng trong cuộn tranh 14 mét?
+```
+- **Phương án 2 (nhấn `AX-7`, cách nhìn mới):**
 ```text
 Bí mật 14 mét lụa: Hoàng đế nhà Thanh vẽ chuyến đi thế nào?
 ```

@@ -286,7 +286,7 @@ Mỗi câu tả sự việc trỏ về một F ở mục 2; câu là lời ngư�
 
 ### (k) Cảnh 12
 - **Câu:** "Objects of Asia. Mỗi cổ vật, một điều ít ai để ý. Theo dõi kênh để tiếp tục khám phá những câu chuyện ẩn sau các hiện vật."
-- **Loại:** lời hứa của kênh đọc thành tiếng; [D-066](../../../../Decisions/D-066_amn8-closing-line-follow-only.md) (owner, 2026-11-11) bỏ lời hứa khỏi giọng đọc vì nghe "cải lương", chỉ còn một lời mời follow; owner viết lại ở đây nên cần owner xác nhận ghi đè D-066.
+- **Loại:** lời hứa của kênh đọc thành tiếng; [D-066](../../../../Decisions/D-066_amn8-closing-line-follow-only.md) (owner, 2026-11-11) bỏ lời hứa khỏi giọng đọc vì nghe "cải lương", chỉ còn một lời mời follow; owner viết lại câu này cho Short nên giữ nguyên, không cần xác nhận thêm ([D-130](../../../../Decisions/D-130_amn8-short-closing-line-stands.md)).
 
 ## 7. Assets (asset register)
 Mỗi tài nguyên là một mục con `### VA-nn` với ba dòng: **Tệp**, **Nguồn**, **Giấy phép**. Dùng chung sổ `VA` với [bản dài](vi/S2_script_vi.md#7-assets). Bản Short không dùng `VA-05` (bản đồ) và `VA-06` (sơ đồ ba bước, bản dựng dọc chưa làm): SC-3 và SC-4 dùng thẻ chữ.

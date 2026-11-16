@@ -23,7 +23,7 @@ For an assistant starting a new session on the owner's own PC. Overwrite this fi
 
 ### B. AMN-8 Short of the same scroll (`S3_short_script_vi.md`, project `produce/VP-006_vi/`)
 - Script 0.3 is the owner's trimmed text (22 paragraphs, 12 scenes, about 2:38 estimated; D-114 asks about 2 minutes). Two fact fixes in §5b, unsourced lines in §6. `Storyboard-Short.jpg` (24 frames) was made on a scratch copy with estimated subtitles.
-- The old voice and the old build no longer match the script; the build manifest was removed. **Next:** the owner records the voice from §4 of the script (and confirms that the spoken closing line "Objects of Asia. Mỗi cổ vật, một điều ít ai để ý…" overrides D-066), puts it in `vi/clips/short/`, pushes. Then run: `video-retime` (writes a WAV; point `project.json` `voice` at it), `video-subtitles --force --accept`, `video-build --lint-only`, `video-make`, look at frames and sheets, send the mp4.
+- The old voice and the old build no longer match the script; the build manifest was removed. **Next:** the owner records the voice from §4 of the script, puts it in `vi/clips/short/`, pushes. Then run: `video-retime` (writes a WAV; point `project.json` `voice` at it), `video-subtitles --force --accept`, `video-build --lint-only`, `video-make`, look at frames and sheets, send the mp4.
 - The Short uses `BGM-12` (ending, unresolved; `BGM-13` is the alternative), `BGM-01..03`, `SFX-34..46`, `VA-24` (seven-strip overview of the scroll, made by hand), and the end card FX-21. On-screen text is plain and small (D-121).
 - Not done: independent two-lens review of the Short script, English Short, a vertical version of the three-step process graphic (VA-06), the title size and music levels judged by the owner's ears.
 
@@ -41,7 +41,7 @@ For an assistant starting a new session on the owner's own PC. Overwrite this fi
 
 ## 3. Other open threads
 - Q-024 (owner): the Partner Program route for a new channel from 2027-02-01 (SRC-340). Independent review of Discover outputs is paused (D-041); say so in reports. AMN-11 paused, AMN-12 held, AMN-9 not started.
-- Owner's pending list for AMN-8: the voice (Short first), listen to music and SFX takes, strike unsourced lines, confirm the D-066 override, decide the Short's length, upload nothing yet (publishing is his).
+- Owner's pending list for AMN-8: the voice (Short first), listen to music and SFX takes, strike unsourced lines, decide the Short's length, upload nothing yet (publishing is his).
 
 ## 4. Habits that avoided mistakes
 - Read the primary page first; quote little; cite the page and the date. Show conflicts between sources; do not choose silently.

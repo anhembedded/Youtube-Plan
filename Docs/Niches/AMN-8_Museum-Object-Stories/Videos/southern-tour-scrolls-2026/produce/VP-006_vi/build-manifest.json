@@ -3,11 +3,11 @@
   "project": "VP-006",
   "name": "southern-tour-scrolls-2026-vi",
   "lang": "vi",
-  "built_at": "2026-11-16T15:04:13Z",
+  "built_at": "2026-11-16T15:47:44Z",
   "inputs": {
     "script": {
       "file": "Docs/Niches/AMN-8_Museum-Object-Stories/Videos/southern-tour-scrolls-2026/S3_short_script_vi.md",
-      "sha256_12": "b58c97bc1a19"
+      "sha256_12": "3ba8017ec8bf"
     },
     "voice": {
       "file": "Docs/Niches/AMN-8_Museum-Object-Stories/Videos/southern-tour-scrolls-2026/vi/clips/short/voice_vi_retimed.wav",
@@ -19,7 +19,7 @@
     },
     "scenes": {
       "file": "Docs/Niches/AMN-8_Museum-Object-Stories/Videos/southern-tour-scrolls-2026/produce/VP-006_vi/scenes.json",
-      "sha256_12": "1d31b8590629"
+      "sha256_12": "e29ab34e87eb"
     },
     "project": {
       "file": "Docs/Niches/AMN-8_Museum-Object-Stories/Videos/southern-tour-scrolls-2026/produce/VP-006_vi/project.json",
@@ -29,11 +29,11 @@
   "output": {
     "file_name": "southern-tour-scrolls-2026-vi.mp4",
     "kept_in_repo": false,
-    "size_bytes": 40565160,
+    "size_bytes": 40559658,
     "duration_s": 176.4,
     "integrated_lufs": -14.6,
     "true_peak_db": -1.0,
-    "sha256_12": "996bcd790642"
+    "sha256_12": "5968b3b486c5"
   },
   "checks": {
     "flag": [],
