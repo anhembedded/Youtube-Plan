@@ -94,6 +94,17 @@ Hình ảnh bảo tàng thật (CC0 Public Domain), The Metropolitan Museum of A
 ```
 Ô chọn: giữ như mục 2.2, nhãn AI-generated content **tắt** (ảnh bảo tàng thật, không có hình giả lập). Bình luận ghim dùng lại mục 2.3.
 
+**Chữ trên ảnh (tùy chọn).** Bài ảnh TikTok chỉ có một caption cho cả bộ; chữ riêng cho từng ảnh phải thêm bằng công cụ chữ của TikTok khi đăng. Chỉ nên thêm ở bốn ảnh, chữ trơn, nhỏ, không hộp (`D-121`), để người xem vuốt tiếp mà không bị chữ che tranh:
+
+| Ảnh | Chữ gợi ý | Căn cứ |
+| :--- | :--- | :--- |
+| 01 | Đầu cuộn: trang đề chữ Hán | `F-55` (trang đề nằm bên phải, đầu cuộn); không dịch chữ Hán (`F-54`) |
+| 06 | Tế Nam: người dưới chiếc lọng vàng trên tường thành | `F-42`, `F-52`; nói rõ nguồn nếu nêu tên: theo tạp chí Humanities là hoàng đế Khang Hy |
+| 27 | Thái Sơn, cuối hành trình | `F-16` (cuộn kết ở Thái Sơn) |
+| 35 | Cuối cuộn | vị trí trên cuộn |
+
+Các ảnh còn lại để trống, tranh tự kể.
+
 ---
 
 ## 3. Facebook Reels (`Meta Business Suite / Facebook App > Create Reel`)

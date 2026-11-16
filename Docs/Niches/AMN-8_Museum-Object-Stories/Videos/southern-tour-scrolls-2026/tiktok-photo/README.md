@@ -5,4 +5,5 @@
 - **Thứ tự đăng:** 01 đến 35. Ảnh 01 là đầu cuộn (bên phải, có trang đề chữ Hán); mỗi lần vuốt sang ảnh sau là đi sang trái, đúng hướng đọc cuộn. Ảnh 35 là cuối cuộn.
 - **Dải đen trên và dưới** mỗi ảnh là viền của ảnh gốc, không phải khung thêm.
 - **Chữ đăng kèm** (caption, bình luận ghim): mục 2.4 của [Publish-Pack](../Publish-Pack.md).
-- **Chưa xem hết 35 ảnh:** mới xem ảnh 01, 02, 18 và 35.
+- **Chữ trên ảnh:** tùy chọn, bốn ảnh gợi ý ở mục 2.4 của Publish-Pack.
+- **Chưa xem hết 35 ảnh:** mới xem ảnh 01, 02, 05, 06, 07, 17, 18, 27, 30 và 35; ảnh 06 là cổng thành có lọng vàng, ảnh 27 là vùng Thái Sơn.
