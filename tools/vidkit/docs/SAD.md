@@ -42,7 +42,7 @@ flowchart TB
   qa["qa<br/>lint, probe, tờ ghép"]
   render["render<br/>khung, mã hóa, song song"]
   audio["audio<br/>cắt nghỉ, trộn, phụ đề"]
-  fx["fx<br/>FX-01 đến FX-21, chuyển cảnh"]
+  fx["fx<br/>FX-01 đến FX-22, chuyển cảnh"]
   scene["scene<br/>Scene, Layer, Sequence, Timeline"]
   assets["assets<br/>font, ảnh, bản đồ, sổ VA"]
   core["core<br/>hình học, thời gian, ghép lớp, chữ"]
@@ -71,7 +71,7 @@ Mũi tên là "nhập" (import) ở mức mã, theo D-072: cổng là lớp tr�
 | :--- | :--- | :--- | :--- | :--- |
 | `core` | Toán và vẽ, kiểu dùng chung, không biết gì về video | `Composition`, `Span`, `Rect`, `Registry`, `Affine`, `Camera` (khóa thời gian), easing và nội suy có kẹp, `Canvas` ghép lớp RGBA, chữ (xuống dòng, viền, lớp trong suốt), vùng an toàn, cổng tài nguyên `MapSource` | Pillow | `cam`, `move`, `wide`, `ease`, `lerp`, `text`, `put`, `fade` của `render_lib.py` |
 | `scene` | Mô hình dòng thời gian | `Scene`, `Layer` (giao diện), `FnLayer`, `SequentialScene` (chuỗi cảnh, `Join`), `Transition` (giao diện), `DissolveLayer`, `Scheduler`, `SceneError` | `core` | `SEGMENTS`, `crossfade`, `orient` |
-| `fx` | Hiệu ứng và chuyển cảnh | `FX-01` đến `FX-21` (`FX-11` ở `scene`), thẻ nguồn `FX-19`, định vị `FX-20` (VK-70), thẻ kết hồ sơ `FX-21` (VK-73); thước thời gian `RulerTimeline` mở rộng `FX-15` (VK-71); tấm bản đồ nhãn bảo tàng `MapPlate` mở rộng `FX-08` (VK-72); vẽ thẻ qua `CardPainter` (`PanelCardPainter`, `LabelCardPainter`, VK-69); chuyển cảnh chéo, mở mềm, quét | `scene`, `core` | `spot`, `loupe`, `caliper`, `_split`, `_route`, `card_in`, `_open` trong `segments.py` |
+| `fx` | Hiệu ứng và chuyển cảnh | `FX-01` đến `FX-22` (`FX-11` ở `scene`), thẻ nguồn `FX-19`, định vị `FX-20` (VK-70), thẻ kết hồ sơ `FX-21` (VK-73), chú thích hiện vật `FX-22` (VK-74); thước thời gian `RulerTimeline` mở rộng `FX-15` (VK-71); tấm bản đồ nhãn bảo tàng `MapPlate` mở rộng `FX-08` (VK-72); vẽ thẻ qua `CardPainter` (`PanelCardPainter`, `LabelCardPainter`, VK-69); chuyển cảnh chéo, mở mềm, quét | `scene`, `core` | `spot`, `loupe`, `caliper`, `_split`, `_route`, `card_in`, `_open` trong `segments.py` |
 | `assets` | Nạp và quản tài nguyên | font đa vai trò (`RoleFontSource`, VK-18, VK-68), ảnh (màu nền, cỡ), dữ liệu bản đồ (`CachedNaturalEarthSource`, VK-72), sổ `VA-nn`, `SFX-nn`, `BGM-nn` | `core`, `niche` (cổng `ImageSource`) | `maps.py`, nạp ảnh, tìm `FONTS` |
 | `audio` | Giọng, tiếng động, phụ đề | cắt và nối khoảng nghỉ, mức nhạc nền, SRT, phụ đề từ giọng và gióng câu (khai báo cổng cho `media` cài) | `core` | `retime_voice.py`, `make_srt.py`, `mix_sfx`, `parse_srt`, `align` |
 | `media` | Chỗ duy nhất gọi ffmpeg và ffprobe | chạy lệnh, đường dẫn đa hệ điều hành, đo thời lượng và âm lượng; cài các cổng của `render`, `qa` và `audio` | `core`, `render`, `qa`, `audio` | các lệnh `subprocess` rải rác |

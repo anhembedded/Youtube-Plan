@@ -4,13 +4,13 @@ from __future__ import annotations
 import dataclasses
 
 from vidkit.core import DictRegistry, MapSource, Registry, Theme, VidkitError
-from vidkit.fx import (CARD_STYLES, CardLine, CardPainter, Dateline, DetailGrid, EndCard, FootageLayer, GridCell, Timeline, ImageLayer, InfoCard, LabelCardPainter, Loupe, MapJourney, MapPlate, MicroPush, PanTiltReveal, PanelCardPainter, QuestionCard, RidgeSnapper, RulerTimeline, ScaleBracket, SourceTag, SplitCompare, Spotlight, Track, TrackAnimation, TwoLayerCard)
+from vidkit.fx import (CARD_STYLES, CardLine, CardPainter, Dateline, DetailGrid, EndCard, FootageLayer, GridCell, Timeline, ImageLayer, InfoCard, LabelCardPainter, Loupe, MapJourney, MapPlate, MicroPush, ObjectCaption, PanTiltReveal, PanelCardPainter, QuestionCard, RidgeSnapper, RulerTimeline, ScaleBracket, SourceTag, SplitCompare, Spotlight, Track, TrackAnimation, TwoLayerCard)
 from vidkit.scene import Layer
 
 from ..contracts.video_builder import LayerFactory
 from ..models.video_build import SceneScope
 
-__all__ = ["BracketFactory", "CardFactory", "DatelineFactory", "EndCardFactory", "FootageFactory", "GridFactory", "JourneyFactory", "LoupeFactory", "PanFactory", "PushFactory", "SpotlightFactory", "SplitFactory", "SourceTagFactory", "TimelineFactory", "TrackFactory", "standard_layer_registry"]
+__all__ = ["BracketFactory", "CardFactory", "DatelineFactory", "EndCardFactory", "FootageFactory", "GridFactory", "JourneyFactory", "LoupeFactory", "ObjectCaptionFactory", "PanFactory", "PushFactory", "SpotlightFactory", "SplitFactory", "SourceTagFactory", "TimelineFactory", "TrackFactory", "standard_layer_registry"]
 
 
 def need(spec: dict, key: str, scope: SceneScope):
@@ -340,6 +340,19 @@ class DatelineFactory(LayerFactory):
         return Dateline(text, span_of(spec, scope), y=y, x=x, size=size, align=align)
 
 
+class ObjectCaptionFactory(LayerFactory):
+    """FX-22: `{"fx": "FX-22", "name": "Nam tuần đồ", "lines": ["Bảo tàng Metropolitan, New York", "Số hiệu 1979.5a–d · Ảnh từ bảo tàng"], "span": [0.3, 7.5], "top": 0.105}`: the object's name and
+    the lines under it at the top left, plain text without a box (D-121).
+
+    >>> ObjectCaptionFactory().make.__name__
+    'make'
+    """
+
+    def make(self, spec: dict, scope: SceneScope) -> Layer:
+        extra = {"top": float(spec["top"])} if "top" in spec else {}
+        return ObjectCaption(str(need(spec, "name", scope)), span_of(spec, scope), tuple(str(x) for x in spec.get("lines", ())), **extra)
+
+
 class EndCardFactory(LayerFactory):
     """FX-21: `{"fx": "FX-21", "title": "NAM TUẦN ĐỒ", "eyebrow": "HỒ SƠ BẢO TÀNG", "subtitle": "...", "fields": [["TÁC GIẢ", "Vương Huy"]], "museum": "...", "credit": "...", "promise": "...", "follow": "Follow Objects of Asia"}`.
 
@@ -366,7 +379,7 @@ def standard_layer_registry(theme: Theme | None = None, map_source: MapSource | 
     registry = DictRegistry()
     for fx_id, factory in (("FX-01", PushFactory), ("FX-02", PanFactory), ("FX-03", SpotlightFactory), ("FX-04", BracketFactory), ("FX-05", LoupeFactory),
                            ("FX-06", SplitFactory), ("FX-15", TimelineFactory), ("FX-16", GridFactory), ("FX-17", FootageFactory),
-                           ("FX-18", TrackFactory), ("FX-19", SourceTagFactory), ("FX-20", DatelineFactory), ("FX-21", EndCardFactory)):
+                           ("FX-18", TrackFactory), ("FX-19", SourceTagFactory), ("FX-20", DatelineFactory), ("FX-21", EndCardFactory), ("FX-22", ObjectCaptionFactory)):
         registry.register(fx_id, factory)
     registry.register("FX-08", lambda: JourneyFactory(map_source))
     painter = LabelCardPainter() if theme and theme.card_style == "label" else None

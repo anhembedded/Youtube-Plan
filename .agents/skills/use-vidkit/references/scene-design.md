@@ -28,6 +28,13 @@ Mỗi cảnh là một câu trả lời cho: "người xem vừa nghe câu này,
 
 **Mở đầu.** Cho người xem thấy cả hiện vật trước (vài giây, một toàn cảnh hoặc ảnh cả vật), rồi zoom vào chi tiết mà câu hỏi đầu nói tới; khi đã đủ gần, làm tối nền quanh chi tiết (`FX-03`) đúng lúc giọng nhắc tới nó. Thêm một dòng chữ nói hiện vật là gì và đang ở đâu, đặt sau khi toàn cảnh đã hiện để không che nó. Mở bằng cận cảnh khi người xem chưa biết nó thuộc vật nào thường làm họ lạc.
 
+**Mẫu chú thích hiện vật (dòng nói hiện vật là gì và ở đâu).** Đây là một chú thích riêng, không thay dòng nguồn ảnh. Dòng nguồn ảnh (`CH-9`, mục 7 của `Editorial-and-Trust.md`) vẫn ở góc trên, giữ tên gốc của bảo tàng và mã hiện vật, ví dụ "The Metropolitan Museum of Art · 1979.5a–d". Chú thích hiện vật là câu người xem lạ đọc được ngay:
+- Kiểu đã duyệt (owner, 2026-11-16): hiệu ứng `FX-22` ở góc trên trái dưới dòng nguồn ảnh: vạch vàng, tên hiện vật chữ có chân, rồi các dòng chữ không chân: bảo tàng và thành phố, số hiệu và nguồn ảnh. Ví dụ: "Nam tuần đồ" / "Bảo tàng Metropolitan, New York" / "Số hiệu 1979.5a–d · Ảnh từ bảo tàng". Khai trong `scenes.json`: `{"fx": "FX-22", "name": ..., "lines": [...], "span": [...]}`.
+- Viết tên bảo tàng đầy đủ, không viết tắt kiểu "Met" vì người xem không biết nó là gì; dùng tên tiếng Việt thông dụng nếu có, thêm thành phố (và nước nếu cần).
+- Tên hiện vật là tên người xem hiểu; chỉ viết điều nguồn đã nói (không thêm niên đại hay chất liệu chưa có trong hồ sơ).
+- Chữ trơn, nhỏ, không hộp (D-121), cỡ khoảng 36 đến 44, một đến hai dòng; kiểm khung hình xem câu có ngắt dòng ở chỗ xấu không (ví dụ tách "BẢO / TÀNG") và chỉnh cỡ hoặc cách viết.
+- Hiện sau vài giây đầu (không che phần toàn cảnh), giữ vài giây rồi mờ đi.
+
 **Người được gọi tên.** Zoom từ ngoài vào: từ cả nhóm hay cả bối cảnh vào đúng người, kết thúc ở người và vật đi cùng. Hiện tên khi giọng đọc tên. Nếu người đó vắng mặt trong hình, cho thấy dấu vết họ để lại (trang đề, ấn, bản nháp) thay vì bịa hình.
 
 **Nơi chốn còn tồn tại ngày nay.** Chia đôi màn hình (`FX-06`): trên là tranh hay ảnh xưa, dưới là ảnh hiện nay, hai chú thích ngắn ("trong tranh", "ngày nay"). Chọn hai khung cùng tỉ lệ và cùng loại chi tiết. Nếu ảnh hiện nay chụp chỗ khác (ví dụ cổng hồ thay cho tường thành), ghi rõ đó là chỗ nào. Không có ảnh đạt thì dùng bản đồ vị trí do bộ công cụ vẽ. Giữ đủ lâu để mắt so hai nửa.

@@ -28,7 +28,8 @@
   "SFX-35": -32,
   "SFX-25": -38,
   "SFX-05": -19,
-  "SFX-07": -19
+  "SFX-07": -19,
+  "SFX-48": -30
  },
  "scenes": [
   {
@@ -39,7 +40,7 @@
      "picture": "VA-03",
      "keys": [
       {
-       "t": 2.6,
+       "t": 0,
        "x": 2000,
        "y": 1500,
        "w": 1680
@@ -55,22 +56,9 @@
    },
    "layers": [
     {
-     "fx": "FX-01",
-     "picture": "VA-24",
-     "max_zoom": 1.03,
-     "span": [
-      0.0,
-      2.6
-     ]
-    },
-    {
      "fx": "FX-02",
      "picture": "VA-03",
-     "camera": "main",
-     "span": [
-      2.6,
-      "end"
-     ]
+     "camera": "main"
     },
     {
      "fx": "FX-03",
@@ -85,6 +73,18 @@
       7.0,
       "end"
      ]
+    },
+    {
+     "fx": "FX-22",
+     "name": "Nam tuần đồ",
+     "lines": [
+      "Bảo tàng Metropolitan, New York",
+      "Số hiệu 1979.5a–d · Ảnh từ bảo tàng"
+     ],
+     "span": [
+      0.3,
+      7.5
+     ]
     }
    ],
    "music": {
@@ -92,12 +92,12 @@
     "below_db": 30,
     "fade": 1.5
    },
-   "title": {
-    "text": "CUỘN NAM TUẦN · BẢO TÀNG MET, NEW YORK",
-    "at": 2.8,
-    "size": 40,
-    "until": 7.5
-   }
+   "sfx": [
+    {
+     "id": "SFX-48",
+     "at": 6.7
+    }
+   ]
   },
   {
    "name": "SC-2",
