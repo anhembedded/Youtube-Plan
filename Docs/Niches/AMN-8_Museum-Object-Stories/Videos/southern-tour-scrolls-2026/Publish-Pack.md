@@ -85,6 +85,15 @@ Nếu được chọn một khoảnh khắc trong chuyến đi của mình để
 Sources: The Metropolitan Museum of Art, New York (1979.5a–d, 1984.16a–c, 1988.350a–d). Bản quyền hình ảnh thuộc phạm vi công cộng (CC0 Public Domain). Phát hiện sai sót? Xin mời để lại bình luận để kênh đối chiếu và cập nhật.
 ```
 
+### 2.4. Bài đăng ảnh TikTok (35 ảnh cuộn tranh, `VA-28`; Caption dòng 1 ≤ 90 ký tự [`AX-1`, `D-029`], dòng 2 ghi nguồn [`AX-8`], copy-paste)
+Ảnh ở `tiktok-photo/VA-28_tiktok-tile-01.jpg` đến `…-35.jpg`, đăng đúng thứ tự 01 đến 35 (xem [README](tiktok-photo/README.md)). Bài ảnh không có giọng đọc.
+```text
+Vuốt để đi dọc cuộn tranh 14 mét, từ phải sang trái
+
+Hình ảnh bảo tàng thật (CC0 Public Domain), The Metropolitan Museum of Art, New York (1979.5a–d), cắt thành 35 ảnh từ ảnh toàn cuộn. Nghiên cứu & biên tập: Objects of Asia (dự án độc lập). #LichSu #HoiHoa #TheMet #ObjectsOfAsia #BaoTang
+```
+Ô chọn: giữ như mục 2.2, nhãn AI-generated content **tắt** (ảnh bảo tàng thật, không có hình giả lập). Bình luận ghim dùng lại mục 2.3.
+
 ---
 
 ## 3. Facebook Reels (`Meta Business Suite / Facebook App > Create Reel`)
