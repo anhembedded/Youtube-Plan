@@ -2,6 +2,7 @@
 
 Usage (from anywhere): python3 tools/vidkit/run_tests.py
 Integration tests need ffmpeg and fail when it is missing; set VIDKIT_SKIP_MEDIA=1 to skip that level on purpose, and the script says so.
+Regression goldens depend on libraqm (cloud machine, GOLDEN.md); set VIDKIT_SKIP_REGRESSION=1 on machines without it.
 """
 import os
 import re
@@ -16,9 +17,13 @@ LEVELS = ("unit", "module", "integration", "regression")
 
 def main() -> int:
     skip_media = os.environ.get("VIDKIT_SKIP_MEDIA") == "1"
+    skip_regression = os.environ.get("VIDKIT_SKIP_REGRESSION") == "1"
     for level in LEVELS:
         if level == "integration" and skip_media:
             print("integration: NOT RUN (VIDKIT_SKIP_MEDIA=1); the media level is untested")
+            continue
+        if level == "regression" and skip_regression:
+            print("regression: NOT RUN (VIDKIT_SKIP_REGRESSION=1); the regression level is untested")
             continue
         t0 = time.time()
         run = subprocess.run([sys.executable, "-m", "unittest", "discover", "-s", f"tests/{level}", "-t", ".", "-p", "test_*.py"],

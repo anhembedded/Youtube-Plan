@@ -27,7 +27,7 @@
 ## 3. Child tasks, ordered by risk
 | Id | Task | Depends on | Risk | Status |
 | :--- | :--- | :--- | :-: | :--- |
-| [EPIC-015A](incomplete/EPIC-015A_gemini-loads-core-rules.md) | Phiên Gemini nạp các quy tắc gốc và đọc bàn giao giống phiên Claude; máy kiểm bắt lỗi khi mất | None | 🔴 | 🔵 Planned |
+| [EPIC-015A](completed/EPIC-015A_gemini-loads-core-rules.md) | Phiên Gemini nạp các quy tắc gốc và đọc bàn giao giống phiên Claude; máy kiểm bắt lỗi khi mất | None | 🔴 | ✅ Done (2026-11-16) |
 | [EPIC-015B](incomplete/EPIC-015B_fix-contradictions-with-decisions.md) | Sửa các mâu thuẫn đang làm sai video: `FX-09` theo D-121, ai làm bản đồ, số hiệu và chỗ chứa SFX | EPIC-015A | 🔴 | 🔵 Planned (phần bản đồ chờ owner) |
 | [EPIC-015G](incomplete/EPIC-015G_process-rules-decision.md) | Owner quyết các luật quy trình còn vênh: ngôn ngữ nguồn, video ngắn và dài, kiểm độc lập, nhãn giọng, tên file kịch bản | None | 🔴 | 🔵 Planned (chờ owner) |
 | [EPIC-015C](incomplete/EPIC-015C_small-defects.md) | Sửa lỗi nhỏ: đánh số bước, mô tả sai, API cũ, TikTok cho bản tiếng Anh | EPIC-015A | 🟡 | 🔵 Planned |

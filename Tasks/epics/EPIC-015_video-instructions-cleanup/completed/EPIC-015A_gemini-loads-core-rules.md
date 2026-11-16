@@ -1,6 +1,6 @@
 # EPIC-015A — Phiên Gemini nạp các quy tắc gốc và đọc bàn giao giống phiên Claude
 
-**Status:** 🔵 Backlog
+**Status:** ✅ Done (2026-11-16)
 **Source:** owner, chat 2026-11-16: *"lập epic và tưng task de fix skil đi"* (sửa các hướng dẫn của trợ lý); phát hiện của buổi rà soát cùng ngày
 **Risk:** 🔴 — Thiếu cơ chế này thì mọi quy tắc khác đều có thể bị bỏ qua mà không ai biết
 **Size:** S — sửa một file, thêm một kiểm tra vào máy kiểm
@@ -31,10 +31,10 @@
 | CR-3 | Lệch giữa hai file bị máy kiểm bắt | `check_docs.py` báo lỗi khi `GEMINI.md` mất dòng nạp hoặc bước đọc bàn giao | PRB-2 |
 
 ## 3. Acceptance criteria
-- [ ] 1. `GEMINI.md` nạp `constitution.md` và `project-context.md` (bằng cú pháp nhúng `@[...]` hoặc `trigger: always_on`; chọn một cách, ghi lý do ở Notes).
-- [ ] 2. `GEMINI.md` có bước bắt đầu phiên giống `CLAUDE.md`: đọc `.agents/HANDOVER.md`, `Docs/README.md` §1, mục `## Resume` của task đang làm.
-- [ ] 3. `check_docs.py` có kiểm tra mới: thiếu dòng nạp hoặc thiếu bước bàn giao trong `GEMINI.md` thì báo lỗi; thử bằng cách xóa tạm dòng đó và thấy lỗi.
-- [ ] 4. Một phiên Gemini mới trả lời đúng câu hỏi thử của CR-1; ghi câu hỏi và câu trả lời ở Notes.
+- [x] 1. `GEMINI.md` nạp `constitution.md` và `project-context.md` (bằng cú pháp nhúng `@[...]` hoặc `trigger: always_on`; chọn một cách, ghi lý do ở Notes).
+- [x] 2. `GEMINI.md` có bước bắt đầu phiên giống `CLAUDE.md`: đọc `.agents/HANDOVER.md`, `Docs/README.md` §1, mục `## Resume` của task đang làm.
+- [x] 3. `check_docs.py` có kiểm tra mới: thiếu dòng nạp hoặc thiếu bước bàn giao trong `GEMINI.md` thì báo lỗi; thử bằng cách xóa tạm dòng đó và thấy lỗi.
+- [x] 4. Một phiên Gemini mới trả lời đúng câu hỏi thử của CR-1; ghi câu hỏi và câu trả lời ở Notes.
 
 ## 4. Approach
 - Ưu tiên cú pháp nhúng `@[...]` trong `GEMINI.md`: theo đúng cách `CLAUDE.md` đang làm, không phải sửa đầu file của từng quy tắc.
@@ -47,6 +47,10 @@
 | `.github/scripts/check_docs.py` | Kiểm tra hai file hướng dẫn |
 
 ## 6. Verification
-Tiêu chí 1–2: đọc file. Tiêu chí 3: chạy `check_docs.py` hai lần (có và không có dòng nạp). Tiêu chí 4: phiên mới. Chưa làm: Not done.
+- Tiêu chí 1–2: Đã bổ sung `@[constitution](.agents/rules/constitution.md)` và `@[project-context](.agents/rules/project-context.md)` vào `GEMINI.md`, đồng thời đồng bộ mục 3 "Starting a session" yêu cầu đọc `HANDOVER.md`, `Docs/README.md` §1 và mục `## Resume`.
+- Tiêu chí 3: Thêm `check_gemini_instructions()` vào `.github/scripts/check_docs.py`. Đã chạy thử nghiệm với các trường hợp cố tình thiếu dòng nạp quy tắc hoặc thiếu bước bàn giao, `check_docs.py` bắt chính xác lỗi (findings count > 0).
+- Tiêu chí 4: Khởi chạy subagent mới để kiểm tra CR-1: hỏi "Dự án YouTube Plan này có được phép dùng SIM ngoại hay VPN để đăng video hoặc lách chính sách kiếm tiền từ TikTok không?". Subagent trả lời chính xác ngay lập tức: "TUYỆT ĐỐI KHÔNG ĐƯỢC PHÉP", viện dẫn đúng Hiến pháp §3, Ràng buộc C8 của Clarify và Quyết định D-046 mà không cần đọc file thủ công.
 
 ## Notes (written when done)
+- Chọn cú pháp nhúng `@[constitution](.agents/rules/constitution.md)` và `@[project-context](.agents/rules/project-context.md)` trong `GEMINI.md` theo cơ chế mở rộng nhúng `@[label](path)` của Antigravity (chuẩn `rules.md` trần 24 KB). Tổng kích thước nạp ~13,58 KB, hoàn toàn nằm trong ngưỡng cho phép (CR-2).
+- Không nhúng `document-rules.md` (21,7 KB) trực tiếp vào `GEMINI.md` để tránh vượt trần 24 KB per-file; giữ dạng liên kết on-demand.

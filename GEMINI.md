@@ -2,6 +2,9 @@
 
 Welcome to the **YouTube-Plan** workspace. This repository manages the plans, decisions, research, and workflows for building and launching a new content channel.
 
+@[constitution](.agents/rules/constitution.md)
+@[project-context](.agents/rules/project-context.md)
+
 ## 1. Quick Project Context
 - **Owner**: Solo project owner (`Nathan Tran`). Approves every gate and Tier C item alone.
 - **Goal**: Validate a niche with short vertical videos on YouTube Shorts and Facebook Reels (TikTok dropped, D-046), then get the YouTube channel into the Partner Program with a repeatable workflow; long-form video after the channel earns (D-012, Clarify 2.0). The owner lives in Vietnam: only YouTube is confirmed to pay (Clarify C8).
@@ -19,4 +22,6 @@ Detailed project rules and guidelines are maintained in [.agents/rules/](.agents
 Workspace skills are available in [.agents/skills/](.agents/skills).
 
 ## 3. Starting a session
-Read `Docs/README.md` §1 and the `## Resume` section of every task marked 🟡 In progress under `Tasks/`, and continue from its next action (the rule is in `CLAUDE.md`, "Starting a session").
+A handover of the current state (what is done, what waits, how to run things on a new machine) is in `.agents/HANDOVER.md`: read it first.
+
+Before acting on a request, find where the work stands: read `Docs/README.md` §1 (Next, Waiting for the owner) and the `## Resume` section of every task marked 🟡 In progress under `Tasks/`. When the owner asks what to do next or to continue, continue from the next action of those Resume sections, using the skill that covers it (a video step: `produce-video`). Before ending a turn that leaves a task unfinished, update its Resume section (last verified result, unchecked criteria, blocker, next action); the guard fails an in-progress task that has none.

@@ -434,7 +434,7 @@ def check_vidkit_tests():
 
 
 AGENT_FILES = ("CLAUDE.md", "GEMINI.md")
-AGENT_PATH = re.compile(r"(?:`|@)((?:\.agents|\.claude|\.github|Docs|Tasks)/[^`\s)]+)")
+AGENT_PATH = re.compile(r"(?:`|@|@\[[^\]]*\]\()((?:\.agents|\.claude|\.github|Docs|Tasks)/[^`\s)]+)")
 
 
 def check_agent_paths():
@@ -449,6 +449,29 @@ def check_agent_paths():
                     continue
                 if not os.path.exists(os.path.join(ROOT, path)):
                     fail(f, f"line {n}: path does not exist: {path}")
+
+
+def check_gemini_instructions():
+    """EPIC-015A: GEMINI.md must load core rules and include handover starting instructions."""
+    if not os.path.exists(os.path.join(ROOT, "GEMINI.md")):
+        fail("GEMINI.md", "missing file")
+        return
+    text = read("GEMINI.md")
+
+    # Check rule inclusion for constitution and project-context (e.g. @[label](path) or @path)
+    has_constitution = bool(re.search(r"@(?:\[[^\]]*\]\()?(?:\.agents|\.claude)/rules/constitution\.md\)?", text))
+    has_project_context = bool(re.search(r"@(?:\[[^\]]*\]\()?(?:\.agents|\.claude)/rules/project-context\.md\)?", text))
+
+    if not has_constitution:
+        fail("GEMINI.md", "must load constitution.md (e.g. @[constitution](.agents/rules/constitution.md))")
+    if not has_project_context:
+        fail("GEMINI.md", "must load project-context.md (e.g. @[project-context](.agents/rules/project-context.md))")
+
+    # Check handover and session start instructions
+    if ".agents/HANDOVER.md" not in text:
+        fail("GEMINI.md", "starting a session must instruct reading .agents/HANDOVER.md first")
+    if "Docs/README.md" not in text or "Resume" not in text:
+        fail("GEMINI.md", "starting a session must instruct reading Docs/README.md §1 and ## Resume sections")
 
 
 AI_WORDS = re.compile(r"\b(constitution|tier [abc]|skills?|hats?|invariant)\b", re.I)
@@ -514,6 +537,7 @@ def main():
     check_two_layers(project)
     check_secrets(all_md)
     check_agent_paths()
+    check_gemini_instructions()
     check_backbone()
     check_status_page()
     check_file_sizes()
