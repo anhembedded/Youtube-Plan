@@ -196,3 +196,15 @@
 | **Gợi nhớ** | John Berger, Simon Schama, Robert Hughes, Orhan Pamuk khi viết phi hư cấu, Nguyễn Huy Thiệp ở những đoạn nghị luận lịch sử |
 | **Với `CH-16`** | Ẩn dụ và suy tư là lời của người kể, không phải dữ kiện: không gán cho nguồn điều nguồn không nói; câu diễn giải nhận ra được là lời người kể (ghi sổ ở mục "chưa nguồn" của kịch bản) |
 | **Kiểm** | Kịch bản có câu ý tưởng trung tâm; mỗi đoạn trỏ được một hình ảnh từ hiện vật; quét năm cụm cấm; đọc to không thấy hoa mỹ rỗng (`PB-49` của video cuộn Nam tuần là ví dụ đầu) |
+
+---
+
+## 12. Quy tắc vận hành và kiểm tra sản xuất AMN-8 (Bổ sung 2026-11-15)
+
+1. **Nhạc nền và kết thúc video ([D-117](../../../Decisions/D-117_amn8-southern-tour-background-music-required.md)):** Mọi video từ nay bắt buộc có nhạc nền xuyên suốt (`music bed`) và phần nhạc kết thúc. Chọn các bản nhạc trong `Docs/Resources/Audio/BGM/` (không dùng các bản mang âm hưởng phương Đông gượng ép như `BGM-06`, `BGM-07`). Lập kế hoạch điểm vào, điểm ra và các khoảng lặng theo từng cảnh trong Sound-Design của video; kết thúc video bằng thẻ kết hồ sơ đi kèm `SFX-05` rồi `SFX-07`.
+2. **Đối chiếu ảnh thật trước khi viết cảnh:** Trước khi soạn `scenes.json` hoặc kịch bản phân cảnh, bắt buộc mở từng ảnh và kiểm tra mô tả trong sổ tài nguyên so với nội dung thực tế trên ảnh (tránh lỗi tráo đổi mô tả giữa hai tài nguyên đã phát hiện ở video 09); tọa độ khung cắt máy quay phải viết dựa trên việc nhìn ảnh thật.
+3. **Thẻ kết chuẩn hóa (`FX-21`):** Thẻ kết thúc của mọi video mang đầy đủ hồ sơ theo `CH-9`, dòng nguồn ghi nhận, lời hứa thương hiệu của kênh và lời mời Follow ([D-066](../../../Decisions/D-066_amn8-closing-line-follow-only.md)).
+4. **Quy ước đặt tên file tiếng động (SFX):** Các hiệu ứng tiếng động dùng chung được đặt tên chuẩn hóa `SFX-nn_<key>.mp3` (nếu có nhiều bản thu thì dùng đuôi `_take2`, bản thu có số take nhỏ nhất là mặc định); đồng bộ chỉ mục tiếng động tại `Docs/Resources/Audio/SFX/README.md` trong cùng commit.
+5. **Chữ trên màn hình trơn, nhỏ, không đóng hộp ([D-121](../../../Decisions/D-121_amn8-on-screen-text-plain-small-no-boxes.md)):** Chữ chú thích và tiêu đề trên khung hình là chữ trơn, nhỏ (`size ≈ 44` trên khung dọc 1080×1920), không dùng hộp nền bo tròn hay thẻ nhãn nổi (`FX-07`, `FX-09`, `FX-19`, `FX-20`); khung duy nhất có thẻ viền đóng hộp là thẻ kết hiện vật `FX-21`.
+6. **Thử nghiệm giao diện/hiệu ứng trên khung hình thực tế:** Khi đề xuất thay đổi theme giao diện hoặc hiệu ứng hình ảnh, bắt buộc xuất và đánh giá trên các khung hình render thực tế từ bộ nhận diện của ngách (lưu tại thư mục `theme-trial/` của video) trước khi xin ý kiến owner.
+
