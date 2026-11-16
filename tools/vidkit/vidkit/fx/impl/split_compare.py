@@ -18,7 +18,7 @@ class SplitCompare(Overlay):
 
     With `real_widths` (the width of each box in centimetres) both halves are drawn at **one scale**: the same number of frame pixels per centimetre, so the
     larger object looks larger; `margin` then applies to the larger one. With `labels` a measuring line with that label is drawn once: under the upper object and over the lower one, so both face the divider and stay clear of the subtitles; however far the push grows the objects,
-    each line and label stays on its own side of the divider, at least `120` reference pixels from it. The measuring lines are drawn once the halves are in place. While the halves slide in, the effect does not paint
+    each line and label stays on its own side of the divider, at least `label_gap` (120) reference pixels from it (0 sets the labels from the boxes alone, the first look). `reveal_under` (False brings back the grey background painted before the slide). The measuring lines are drawn once the halves are in place. While the halves slide in, the effect does not paint
     the background, so the layer under it shows where they have not reached yet.
 
     >>> SplitCompare(None, None, (0, 0, 10, 10), (0, 0, 10, 10), None, "A | B", (0.0, 2.0)).fx_id
@@ -29,7 +29,7 @@ class SplitCompare(Overlay):
 
     def __init__(self, picture_a: Picture, picture_b: Picture, focus_a: tuple[float, float, float, float], focus_b: tuple[float, float, float, float],
                  sampler: ImageSampler, source: str, span: tuple[float, float], slide: float = 0.6, push: float = 0.05, margin: float = 1.7,
-                 real_widths: tuple[float, float] | None = None, labels: tuple[str, str] | None = None) -> None:
+                 real_widths: tuple[float, float] | None = None, labels: tuple[str, str] | None = None, label_gap: float = 120.0, reveal_under: bool = True) -> None:
         check_box(focus_a, "FX-06")
         check_box(focus_b, "FX-06")
         check_positive(slide, "slide", "FX-06")
@@ -41,7 +41,7 @@ class SplitCompare(Overlay):
                 check_positive(width, "real width", "FX-06")
         self._pa, self._pb, self._fa, self._fb, self._sampler = picture_a, picture_b, focus_a, focus_b, sampler
         self._source, self._span, self._slide, self._push, self._margin = source, span, slide, push, margin
-        self._real, self._labels = real_widths, labels
+        self._real, self._labels, self._gap, self._reveal = real_widths, labels, label_gap, reveal_under
 
     @property
     def moving(self) -> bool:
@@ -82,7 +82,7 @@ class SplitCompare(Overlay):
         k = w / ctx.theme.reference_width
         move = 1 - ease((t - self._span[0]) / self._slide)
         sizes = ((w, half), (w, h - half))
-        if move <= 0:                  # while the halves slide in, what is under the effect shows where they have not reached yet (no empty grey frame, video 06)
+        if move <= 0 or not self._reveal:      # while the halves slide in, what is under the effect shows where they have not reached yet (no empty grey frame, video 06); `reveal_under=False` brings the first look back
             canvas.fill(ctx.theme.background)
         for i, (picture, origin) in enumerate(((self._pa, 0), (self._pb, half))):
             canvas.paste(self._sampler.sample(picture, self.crop(i, sizes[i], t), sizes[i]), (round((-w if i == 0 else w) * move), origin))
@@ -102,7 +102,8 @@ class SplitCompare(Overlay):
             left, right = (x0 - crop.left) * scale, (x1 - crop.left) * scale
             above = i == 1
             y = origin + ((y0 if above else y1) - crop.top) * scale + (-36 if above else 36) * k
-            y = max(y, half + 120 * k) if above else min(y, half - 120 * k)       # the push grows the objects toward the divider: keep each label on its own side of it (video 06)
+            if self._gap > 0:
+                y = max(y, half + self._gap * k) if above else min(y, half - self._gap * k)       # the push grows the objects toward the divider: keep each label on its own side of it (video 06)
             draw.line([(left, y), (right, y)], fill=colour, width=thick)
             for x in (left, right):
                 draw.line([(x, y - cap), (x, y + cap)], fill=colour, width=thick)
