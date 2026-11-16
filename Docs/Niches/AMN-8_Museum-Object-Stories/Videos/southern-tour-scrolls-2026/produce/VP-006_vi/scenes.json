@@ -91,31 +91,17 @@
      "fx": "FX-02",
      "picture": "VA-03",
      "camera": "main"
-    },
-    {
-     "fx": "FX-19",
-     "category": "testimony",
-     "text": "Humanities (NEH, 2009)",
-     "country": "US",
-     "span": [
-      0.5,
-      "end"
-     ]
-    },
-    {
-     "fx": "FX-20",
-     "text": "TẾ NAM · 1689",
-     "span": [
-      3.0,
-      "end"
-     ],
-     "y": 0.2
     }
    ],
    "music": {
     "id": "BGM-02",
     "below_db": 30,
     "fade": 1.5
+   },
+   "title": {
+    "text": "TẾ NAM · 1689",
+    "at": 1.0,
+    "size": 44
    }
   },
   {
