@@ -21,32 +21,41 @@ from .frame_scene_renderer import FrameSceneRenderer
 __all__ = ["ParallelSceneRenderer", "restore_picture"]
 
 
-def restore_picture(shm_name: str, mode: str, size: tuple[int, int], backdrop: tuple[int, int, int]) -> Picture:
-    """Restores a picture in a worker process from shared memory (EPIC-014C)."""
+def restore_picture(shm_name: str, mode: str, size: tuple[int, int], backdrop: tuple[int, int, int], opaque: bool = False) -> Picture:
+    """Restores a picture in a worker process from shared memory without copying the pixel buffer (EPIC-014C)."""
     shm = shared_memory.SharedMemory(name=shm_name)
-    try:
-        img = Image.frombytes(mode, size, shm.buf)
-    finally:
-        shm.close()
+    shm.buf.release()
+    mm = shm._mmap
+    shm._mmap = None
+    img = Image.frombuffer(mode, size, mm, "raw", mode, 0, 1)
+    img.readonly = 1
+    if opaque and mode == "RGBA":
+        try:
+            import numpy as np
+            img._shm_array = np.ndarray((size[1], size[0], 4), dtype=np.uint8, buffer=mm)
+        except ImportError:
+            pass
     return Picture(img, backdrop)
 
 
 @contextmanager
 def _shared_pictures():
     """Places picture pixel buffers into shared memory during IPC serialization, freeing them on exit (EPIC-014C)."""
-    shms: dict[int, shared_memory.SharedMemory] = {}
+    shms: dict[int, tuple[shared_memory.SharedMemory, bool]] = {}
 
     def _reducer(pic: Picture):
         if id(pic) in shms:
-            shm = shms[id(pic)]
-            return (restore_picture, (shm.name, pic.image.mode, pic.image.size, pic.backdrop))
+            shm, opaque = shms[id(pic)]
+            return (restore_picture, (shm.name, pic.image.mode, pic.image.size, pic.backdrop, opaque))
         try:
+            opaque = pic.image.mode == "RGBA" and pic.image.getchannel("A").getextrema()[0] == 255
             raw = pic.image.tobytes()
             shm = shared_memory.SharedMemory(create=True, size=len(raw))
             shm.buf[:len(raw)] = raw
             shm.buf.release()
-            shms[id(pic)] = shm
-            return (restore_picture, (shm.name, pic.image.mode, pic.image.size, pic.backdrop))
+            del raw
+            shms[id(pic)] = (shm, opaque)
+            return (restore_picture, (shm.name, pic.image.mode, pic.image.size, pic.backdrop, opaque))
         except (OSError, Exception):
             return None
 
@@ -55,7 +64,7 @@ def _shared_pictures():
         yield
     finally:
         set_picture_reducer(None)
-        for shm in shms.values():
+        for shm, _ in shms.values():
             try:
                 shm.close()
                 shm.unlink()
@@ -76,6 +85,9 @@ def _start(scene: Scene, ctx: Ctx) -> None:
 
 def _chunk(first: int, count: int) -> list[bytes]:
     scene, ctx = _chunk.scene, _chunk.ctx
+    if first // 300 != getattr(_chunk, "epoch", -1):
+        _chunk.epoch = first // 300
+        ParallelSceneRenderer._clear_caches(scene)
     return [scene.frame(scene.composition.time_of(i), ctx).convert("RGB").tobytes() for i in range(first, first + count)]
 
 
@@ -128,6 +140,8 @@ class ParallelSceneRenderer(FrameSceneRenderer):
                 stack.extend(v for k, v in d.items() if k not in ("_cache", "_work"))
             elif isinstance(obj, (tuple, list)):
                 stack.extend(obj)
+        import gc
+        gc.collect()
 
     @staticmethod
     def _sendable(scene: Scene, ctx: Ctx) -> None:
