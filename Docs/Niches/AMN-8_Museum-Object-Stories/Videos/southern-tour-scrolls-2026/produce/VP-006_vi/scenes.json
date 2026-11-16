@@ -122,8 +122,10 @@
    "name": "SC-3",
    "source": "Ảnh: The Metropolitan Museum of Art · 1979.5a–d",
    "title": {
-    "text": "NGƯỜI DỰNG NÊN CẢNH ẤY KHÔNG PHẢI NGƯỜI CHỨNG KIẾN",
-    "at": 0.6
+    "text": "WANG HUI (1632–1717)",
+    "at": 0.6,
+    "size": 44,
+    "until": 6.0
    },
    "cameras": {
     "main": {
@@ -149,24 +151,6 @@
      "fx": "FX-02",
      "picture": "VA-01",
      "camera": "main"
-    },
-    {
-     "fx": "FX-07",
-     "lines": [
-      {
-       "text": "WANG HUI (1632–1717)",
-       "style": "accent"
-      },
-      {
-       "text": "Họa gia chỉ đạo bộ tranh",
-       "style": "title"
-      }
-     ],
-     "span": [
-      5,
-      "end"
-     ],
-     "y": 0.5
     }
    ],
    "music": {
@@ -208,24 +192,6 @@
      "fx": "FX-02",
      "picture": "VA-01",
      "camera": "main"
-    },
-    {
-     "fx": "FX-07",
-     "lines": [
-      {
-       "text": "A SCHOLAR WRITES",
-       "style": "accent"
-      },
-      {
-       "text": "Một nhóm họa sĩ: nhân vật, kiến trúc, phong cảnh",
-       "style": "title"
-      }
-     ],
-     "span": [
-      3,
-      "end"
-     ],
-     "y": 0.5
     }
    ],
    "music": {
@@ -261,24 +227,6 @@
      "fx": "FX-02",
      "picture": "VA-01",
      "camera": "main"
-    },
-    {
-     "fx": "FX-07",
-     "lines": [
-      {
-       "text": "BẢN NHÁP · CHUẨN Y · LỤA VÀ MÀU",
-       "style": "accent"
-      },
-      {
-       "text": "Màu đến sau sự chuẩn thuận",
-       "style": "title"
-      }
-     ],
-     "span": [
-      8,
-      "end"
-     ],
-     "y": 0.5
     }
    ],
    "music": {
@@ -295,7 +243,13 @@
      "id": "SFX-40",
      "at": 9.0
     }
-   ]
+   ],
+   "title": {
+    "text": "BẢN NHÁP · CHUẨN Y · LỤA VÀ MÀU",
+    "at": 5.0,
+    "size": 44,
+    "until": 12.0
+   }
   },
   {
    "name": "SC-6",
@@ -389,30 +343,18 @@
      "fx": "FX-02",
      "picture": "VA-02",
      "camera": "main"
-    },
-    {
-     "fx": "FX-07",
-     "lines": [
-      {
-       "text": "A SCHOLAR WRITES",
-       "style": "accent"
-      },
-      {
-       "text": "Thái Sơn: nơi gắn với nghi lễ tế trời",
-       "style": "title"
-      }
-     ],
-     "span": [
-      2,
-      "end"
-     ],
-     "y": 0.5
     }
    ],
    "music": {
     "id": "BGM-03",
     "below_db": 28,
     "fade": 1.5
+   },
+   "title": {
+    "text": "THÁI SƠN",
+    "at": 1.0,
+    "size": 44,
+    "until": 5.0
    }
   },
   {
@@ -442,24 +384,6 @@
      "fx": "FX-02",
      "picture": "VA-02",
      "camera": "main"
-    },
-    {
-     "fx": "FX-07",
-     "lines": [
-      {
-       "text": "A SCHOLAR WRITES",
-       "style": "accent"
-      },
-      {
-       "text": "Chuyến thăm Thái Sơn: tuyên ngôn về chính danh",
-       "style": "title"
-      }
-     ],
-     "span": [
-      3,
-      "end"
-     ],
-     "y": 0.5
     }
    ]
   },
@@ -526,24 +450,6 @@
      "fx": "FX-02",
      "picture": "VA-09",
      "camera": "main"
-    },
-    {
-     "fx": "FX-07",
-     "lines": [
-      {
-       "text": "QIANLONG · CÀN LONG",
-       "style": "accent"
-      },
-      {
-       "text": "1979.5a–d · 1984.16a–c · 1988.350a–d",
-       "style": "body"
-      }
-     ],
-     "span": [
-      2,
-      "end"
-     ],
-     "y": 0.5
     }
    ],
    "music": {
@@ -566,7 +472,13 @@
       1
      ]
     }
-   ]
+   ],
+   "title": {
+    "text": "QIANLONG · CÀN LONG",
+    "at": 2.0,
+    "size": 44,
+    "until": 8.0
+   }
   },
   {
    "name": "SC-11",
@@ -595,24 +507,6 @@
      "fx": "FX-02",
      "picture": "VA-01",
      "camera": "main"
-    },
-    {
-     "fx": "FX-09",
-     "lines": [
-      {
-       "text": "CÂU HỎI",
-       "style": "accent"
-      },
-      {
-       "text": "Bạn muốn họ giữ lại điều gì, và bỏ đi điều gì?",
-       "style": "title"
-      }
-     ],
-     "span": [
-      8,
-      "end"
-     ],
-     "y": 0.6
     }
    ],
    "music": {
@@ -630,7 +524,12 @@
       1
      ]
     }
-   ]
+   ],
+   "title": {
+    "text": "Bạn muốn họ giữ lại điều gì, và bỏ đi điều gì?",
+    "at": 9.0,
+    "size": 44
+   }
   },
   {
    "name": "SC-12",

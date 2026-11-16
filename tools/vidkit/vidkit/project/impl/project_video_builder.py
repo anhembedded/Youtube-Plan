@@ -151,7 +151,8 @@ class ProjectVideoBuilder(VideoBuilder):
         whole = (0.0, scope.seconds + 1.0)       # a layer lasts one second past its scene, so it is still there while the next scene fades in (the join is 0.5 s)
         out: list[Layer] = [SourceLineLayer(scope.source, whole)] if scope.source else []
         if "title" in spec:
-            out.append(TextLayer(spec["title"]["text"], (scope.at(spec["title"].get("at", 0.0)), scope.at(spec["title"].get("until", scope.seconds + 1.0)))))
+            out.append(TextLayer(spec["title"]["text"], (scope.at(spec["title"].get("at", 0.0)), scope.at(spec["title"].get("until", scope.seconds + 1.0))),
+                                  base_size=int(spec["title"].get("size", 64))))
         if spec.get("subtitles", True):
             mine = [(c.start - span.start, c.end - span.start, c.text) for c in cues if c.end > span.start and c.start < span.end]
             style = self._pack.subtitles
