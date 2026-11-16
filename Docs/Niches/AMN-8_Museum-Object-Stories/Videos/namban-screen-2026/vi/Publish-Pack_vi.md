@@ -52,6 +52,17 @@ Nếu thấy chi tiết nào chưa chuẩn, hãy bình luận để kênh kiểm
 
 ---
 
+### 1.4. Bài đăng ảnh TikTok (9 ảnh cặp bình phong, `VA-26`; dòng 1 ≤ 90 ký tự [`AX-1`, `D-029`], dòng 2 ghi nguồn [`AX-8`], copy-paste)
+Ảnh ở `tiktok-photo/VA-26_tiktok-tile-01.jpg` đến `…-09.jpg`, đăng đúng thứ tự 01 đến 09 (xem [README](../tiktok-photo/README.md)). Bài ảnh không có giọng đọc.
+```text
+Bạn tìm được "man di phương Nam" trong cặp bình phong Nhật này không?
+
+Hình ảnh bảo tàng thật (CC0), "Arrival of the Southern Barbarians", bình phong Nhật Bản khoảng năm 1600, The Cleveland Museum of Art, số hiệu 1960.193. Nghiên cứu & biên tập: Objects of Asia (dự án độc lập). #LichSu #NhatBan #BinhPhong #ObjectsOfAsia #BaoTang
+```
+Ô chọn: như mục 1.2, nhãn AI-generated content **tắt**. Bình luận dùng lại mục 1.3.
+
+---
+
 ## 2. Sau khi đăng xong
 1. Gửi link TikTok, ngày/giờ đăng (giờ Việt Nam) và số phút thực tế owner đã dùng để ghi vào [vi/Results.md](Results.md) (`KPI-7`, `D-048`).
 2. Đọc số liệu TikTok sau **7 ngày** (tách riêng, không cộng vào `KPI-6` bản tiếng Anh).

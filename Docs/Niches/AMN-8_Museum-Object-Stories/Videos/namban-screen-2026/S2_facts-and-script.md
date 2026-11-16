@@ -145,6 +145,7 @@ Giọng đọc chuẩn hóa khoảng −14 LUFS, không dùng nhạc nền (như
 | VA-07 | Hình người so độ lớn cho SC-10 (vẽ trực tiếp bằng `examples/amn8-02/segments.py` trong `VA-11`): bóng người cao khoảng 1,7 m vẽ theo tỉ lệ một tấm bình phong; chiều cao 1,7 m là con số minh họa của kênh, không phải dữ kiện | Kênh tự làm | Của kênh | 2026-11-07 |
 | VA-06 | Thẻ đường đi "NAGASAKI COLLECTOR → … → TOKYO → CLEVELAND, 1960" cho SC-7 (vẽ trực tiếp bằng `examples/amn8-02/segments.py` trong `VA-11`) | Kênh tự làm, không dùng dữ liệu bản đồ (như VA-08 của video 01) | Của kênh | 2026-11-07 |
 | VA-25 | Ảnh bìa YouTube Shorts 2160×3840 (9:16): chuẩn Mẫu 2 (chữ "FIND THE 'SOUTHERN BARBARIANS'"): `images/VA-25_thumbnail-find-the-barbarians.jpg` (kèm 2 biến thể cận cảnh: `images/VA-25_thumbnail-can-you-find-them.jpg` và `images/VA-25_thumbnail-who-were-they-watching.jpg`) | Trợ lý dựng từ VA-01 và VA-02 | Như VA-01, VA-02 | 2026-11-08 |
+| VA-26 | Chín ảnh dọc 1080×1920 cho bài đăng ảnh TikTok: ảnh 1 là cả cặp bình phong trên nền tối, ảnh 2 đến 5 là bình phong trên và ảnh 6 đến 9 là bình phong dưới, mỗi bình phong bốn khung gối nhau, từ trái sang phải, không thêm chữ: `tiktok-photo/VA-26_tiktok-tile-01.jpg` đến `…-09.jpg` | Trợ lý cắt và đổi cỡ từ VA-01 | Như VA-01: CC0 trong bản ghi (SRC-219) | 2026-11-16 |
 
 Không dùng: ảnh bản sao của Canon và ảnh trên trang của Canon (bản quyền của Canon, không CC0).
 
