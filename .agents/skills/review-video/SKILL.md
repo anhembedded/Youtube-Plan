@@ -1,6 +1,6 @@
 ---
 name: review-video
-description: Review one rendered short vertical video file (picture, audio, colour, image content, motion, text, AX, trust) before the owner's phone check. Not for scripts, facts, rendering or publishing.
+description: Review one rendered video file (picture, audio, colour, image content, motion, text, AX, trust; short 9:16 or long 16:9, D-127) before the owner's phone check. Not for scripts, facts, rendering or publishing.
 ---
 
 # SYSTEM PROMPT: VIDEO CUT REVIEWER
@@ -28,7 +28,7 @@ flowchart TD
 ```
 
 1. **Lock the version:** review exactly one file; note its path and the 12-character sha256 that `probe.py` prints. A cut that changes after review is a new review (document rule 7b: the owner gets the version last reviewed).
-2. **Inputs:** read the video's `Pilot-Brief.md`, `S2_facts-and-script.md` (SC table, `VA-nn` register), `Editor-Brief.md` §4 and §8, the SRT and the previous version's `Results.md` rows.
+2. **Inputs:** read the video's `Pilot-Brief.md`, script file (from `project.json` or `script_<lang>.md`, D-127), `Editor-Brief.md` §4 and §8, the SRT and the previous version's `Results.md` rows.
 3. **Measure:** `python3 .agents/skills/review-video/scripts/probe.py <cut.mp4> --srt <srt> --out <scratchpad dir> [--min-s .. --max-s ..] [--times t1,t2,..]`; it needs ffmpeg and Pillow and takes about a minute for two minutes of video. Pass the SC boundary seconds in `--times` so every scene start is a frame. For text and image geometry also run the video's `segments.py check` (every frame, no encoding); the report says "run" or "not run". The probe samples one frame every second for the whole video (owner, 2026-11-11), 270 px wide, 12 to a sheet, plus a frame just after each cut and one per subtitle cue, and prints the stretches left unseen; look at every sheet. Pass `--step 2 --tile-w 216` only for a rough draft.
 4. **Look:** open every contact sheet and every storyboard sheet (one tile per sentence) with the Read tool. For each tile ask three questions: does it match the sentence (IM-1, ST-6), does it make sense for a first-time viewer (RE-1 to RE-10), what does it cost in attention (MO, RE-6). For text legibility, colour and sharpness, extract a full-size frame (`ffmpeg -ss <t> -i <cut> -frames:v 1`) and crop it. Never write "watched" for a part you did not see.
 5. **Audit:** walk rubric §1 to §9 in order, the busiest and the near-static seconds of the probe first; each finding names the rubric ID, the time-code, the evidence (a measured number or a frame), the severity (P0, P1, P2) and the layer to fix (script, `segments.py`, `render_lib.py`, asset, voice). A defect is fixed in its layer, not only in the clip (invariant 9).
@@ -39,7 +39,7 @@ flowchart TD
 - A row is PASS only with a measured value or a frame cited; `FLAG`, `REVIEW` and `INFO` rows of the probe are each answered in the report.
 - The assistant cannot hear audio: loudness, peak and silence are measured, and names, tone and phone-speaker clarity are listed as owner checks (rubric AU-7, AU-8). Reasonableness (RE) is judgement: name the tile and the reason, and mark it L3. It cannot see an app's overlay: TX-7 is the owner's preview.
 - The flash row is a screening, not a conformance test (SRC-280). Thresholds written `e.g.` never alone reject a cut. Acceptance criteria, checklists and human gates only tighten (invariants 7, 8).
-- While D-041 stands no independent reviewer runs: this is a self-check, and the report says so.
+- Per D-127 review matrix, video cuts are self-checked with logged metrics in `Results.md`; independent review is reserved for scripts and vidkit code.
 
 ## 4. Reporting & Handoff
 - Reply to the owner in Vietnamese, conclusion first (invariant 10): ready for the phone check, fix then re-check, or blocked; then P0, P1, P2 findings; then "chưa kiểm được".

@@ -404,6 +404,16 @@ def check_file_sizes():
                 fail(os.path.relpath(path, ROOT), "file over 50 MiB (D-028); lower the bitrate or keep it outside the repository")
 
 
+def check_skill_sizes():
+    """EPIC-015D: assistant skills (.agents/skills/*/SKILL.md) must stay concise (under 15 KB)."""
+    limit = 15 * 1024
+    for path in md_files(".agents/skills/*/SKILL.md"):
+        full = os.path.join(ROOT, path)
+        if not os.path.islink(full) and os.path.getsize(full) > limit:
+            size_kb = os.path.getsize(full) / 1024
+            fail(path, f"skill file size {size_kb:.1f} KB exceeds 15 KB ceiling (EPIC-015D)")
+
+
 def check_resume():
     """CLAUDE.md, Starting a session: every in-progress task says where to pick it up, so a new session knows the next action."""
     for path in md_files("Tasks/**/incomplete/*.md", "Tasks/backlog/*.md"):
@@ -541,6 +551,7 @@ def main():
     check_backbone()
     check_status_page()
     check_file_sizes()
+    check_skill_sizes()
     check_resume()
     check_python()
     check_vidkit_tests()

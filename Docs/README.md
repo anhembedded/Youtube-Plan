@@ -166,6 +166,7 @@ Trang theo dõi cho owner (tự sinh từ các sổ): [Docs/Status.md](Status.md
 Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nhất của owner (Clarify C7).
 | 2026-11-12 | Duyệt bộ thiết kế mười mô-đun của `vidkit` (EPIC-009L): [modules/](../tools/vidkit/docs/modules/README.md) | The owner | *"EPIC-009L: duyệt. làm EPIC-009W"* (chat, 2026-11-12) |
 | 2026-11-13 | Gate 2 của AMN-13: PASS vào De-risk có điều kiện ([D-092](Decisions/D-092_amn13-gate2-pass-to-derisk.md)) | The owner | *"duyệt Gate 2"* (chat, 2026-11-13) |
+| 2026-11-16 | Thống nhất 5 quy tắc quy trình sản xuất video (ngôn ngữ nguồn linh hoạt, chung quy trình ngắn/dài, bảng rà soát độc lập rõ ràng, nhãn giọng theo thực tế, khai kịch bản trong `project.json`) ([D-127](Decisions/D-127_harmonize-video-production-process-rules.md)) | The owner | Duyệt 5 phương án khuyến nghị của EPIC-015G (chat, 2026-11-16) |
 ## 4. Decision log
 | ID | Quyết định (Decision) | Phạm vi | Trạng thái | Ngày |
 | :--- | :--- | :--- | :--- | :--- |
@@ -278,6 +279,7 @@ Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nh�
 | D-123 | Hướng dẫn thiết kế cảnh rút từ góp ý của owner, viết như lời dặn mềm cho người dựng, nháp chờ duyệt — [chi tiết](Decisions/D-123_amn8-scene-playbook-from-owner-review.md) | CH-15, AX-3, AX-6, AX-11, AX-12, D-113, D-119, D-121, D-122 | Proposed | 2026-11-16 |
 | D-122 | AMN-8: Short cuộn Nam tuần dùng hai ảnh hiện đại miễn phí bản quyền, hồ Đại Minh (CC0) và Thái Sơn (miền công cộng) — [chi tiết](Decisions/D-122_amn8-short-two-modern-photos-cc0-pd.md) | D-106, D-113, CH-9, AX-8 | Accepted | 2026-11-16 |
 | D-126 | Thống nhất ranh giới tạo bản đồ: trợ lý được dùng công cụ nội bộ tuân thủ D-022, owner duyệt trên storyboard — [chi tiết](Decisions/D-126_map-generation-assistant-boundary.md) | D-022, D-119, R-15, EPIC-015B | Accepted | 2026-11-16 |
+| D-127 | Thống nhất 5 quy tắc quy trình sản xuất video: ngôn ngữ nguồn, định dạng dài/ngắn, rà soát độc lập, nhãn giọng AI, quy ước kịch bản — [chi tiết](Decisions/D-127_harmonize-video-production-process-rules.md) | D-033, D-041, D-048, D-053, D-070, D-104, D-114, EPIC-015G | Accepted | 2026-11-16 |
 | D-124 | AMN-8: mini map cho cuộn tranh là dải trên, tắt lúc thẻ toàn cảnh hiện (hiệu ứng FX-23) — [chi tiết](Decisions/D-124_amn8-minimap-top-strip-fx23.md) | AX-3, AX-6, D-121, D-122 | Accepted | 2026-11-16 |
 | D-125 | vidkit: cú lia dài đi một tốc độ đều (`ease: linear`), không dừng ở từng khóa — [chi tiết](Decisions/D-125_vidkit-camera-ease-linear-for-long-pans.md) | AX-3, D-121, D-124 | Accepted | 2026-11-16 |
 | D-126 | Ảnh nhỏ hơn khung được mở rộng nền, làm tự động (không thêm nội dung) — [chi tiết](Decisions/D-126_amn8-extend-backdrop-of-small-pictures.md) | AX-3, D-121, D-122, D-124 | Accepted | 2026-11-16 |

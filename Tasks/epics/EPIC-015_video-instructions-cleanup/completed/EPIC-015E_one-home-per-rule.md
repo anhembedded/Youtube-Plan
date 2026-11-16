@@ -1,11 +1,17 @@
 # EPIC-015E — Mỗi quy tắc một chỗ: gỡ sáu quy tắc bị chép lặp, để link về nơi gốc
 
-**Status:** 🔵 Backlog
+**Status:** 🟢 Done
 **Source:** owner, chat 2026-11-16 (lập epic sửa hướng dẫn); phát hiện trùng lặp quy tắc ở buổi rà soát cùng ngày
 **Risk:** 🟡 — Cắt tỉa văn bản lặp lại trên nhiều file, cần đảm bảo không làm mất thông tin gốc
 **Size:** M — rà soát và tinh giản trên 5 tài liệu hướng dẫn và quy tắc
 **Epic:** [EPIC-015](../README.md)
 **Depends on:** EPIC-015D
+
+## Resume
+- Last verified result: Đã quy hoạch 6 nhóm quy tắc về đúng nơi sở hữu duy nhất; thay thế các đoạn sao chép rải rác bằng liên kết ngắn gọn; các tiêu chí AC1-6 hoàn thành; check_docs.py và status_page.py xanh.
+- Unchecked criteria: Không còn.
+- Blocker: Không có.
+- Next action: Hoàn thành, chuyển task sang completed.
 
 ---
 
@@ -35,26 +41,29 @@
 | CR-2 | Các nơi khác chỉ giữ liên kết và tóm tắt không quá 1 dòng | Các file phụ chỉ trỏ Markdown link về file gốc | PRB-2, PRB-3 |
 
 ## 3. Acceptance criteria
-- [ ] 1. Khóa `CH-7` là nơi duy nhất giữ định nghĩa Lưỡi dao biên tập và ngân sách 40 từ; các tài liệu khác chỉ trích dẫn liên kết (CR-1).
-- [ ] 2. Khóa `CH-9` là nơi duy nhất giữ chi tiết 5 dấu hiệu tin cậy; `produce-video` bước 8a rút gọn thành link trỏ tới `CH-9` của ngách (CR-1).
-- [ ] 3. Khóa `.agents/skills/documentary-script-review/SKILL.md` là nơi duy nhất giữ quy trình kiểm độc lập hai lăng kính; `produce-video` bước 4 chỉ dẫn link và các điều kiện kích hoạt (CR-1).
-- [ ] 4. Khóa `.agents/skills/use-vidkit/SKILL.md` là nơi duy nhất giữ chi tiết kỹ thuật Cổng Storyboard (D-119) và Sa bàn động FX-18 (D-115) (CR-1).
-- [ ] 5. Khóa `.agents/skills/edit-narration/SKILL.md` là nơi duy nhất mô tả cách chạy và giải nghĩa kết quả của `check_narration.py` (CR-1).
-- [ ] 6. Chạy `python3 .github/scripts/check_docs.py` đạt kết quả xanh, không gãy liên kết nội bộ.
+- [x] 1. Khóa `CH-7` là nơi duy nhất giữ định nghĩa Lưỡi dao biên tập và ngân sách 40 từ; các tài liệu khác chỉ trích dẫn liên kết (CR-1).
+- [x] 2. Khóa `CH-9` là nơi duy nhất giữ chi tiết 5 dấu hiệu tin cậy; `produce-video` bước 8a rút gọn thành link trỏ tới `CH-9` của ngách (CR-1).
+- [x] 3. Khóa `.agents/skills/documentary-script-review/SKILL.md` là nơi duy nhất giữ quy trình kiểm độc lập hai lăng kính; `produce-video` bước 4 và `document-rules.md` chỉ dẫn link và các điều kiện kích hoạt (CR-1).
+- [x] 4. Khóa `.agents/skills/use-vidkit/SKILL.md` là nơi duy nhất giữ chi tiết kỹ thuật Cổng Storyboard (D-119) và Sa bàn động FX-18 (D-115) (CR-1).
+- [x] 5. Khóa `.agents/skills/edit-narration/SKILL.md` là nơi duy nhất mô tả cách chạy và giải nghĩa kết quả của `check_narration.py` (CR-1).
+- [x] 6. Chạy `python3 .github/scripts/check_docs.py` đạt kết quả xanh, không gãy liên kết nội bộ.
 
 ## 4. Approach
 - Xác định rõ bảng phân vai "Ai sở hữu quy tắc nào" (Canonical Ownership Table).
-- Tại các file vệ tinh, thay thế đoạn văn bản dài bằng một câu mệnh lệnh ngắn gọn kèm liên kết: *Áp dụng [Lưỡi dao biên tập CH-7](../../../../Docs/Niches/AMN-8_Museum-Object-Stories/Channel/Editorial-and-Trust.md): cắt bỏ mọi chi tiết vượt quá 1 ý chính...*.
+- Tại các file vệ tinh, thay thế đoạn văn bản dài bằng một câu mệnh lệnh ngắn gọn kèm liên kết.
 
 ## 5. Output
 | File or place | Change |
 | :--- | :--- |
 | `.agents/skills/produce-video/SKILL.md` | Thay thế các đoạn sao chép bằng liên kết |
 | `.agents/skills/adapt-video-vietnamese/SKILL.md` | Thay thế các đoạn sao chép bằng liên kết |
-| `.agents/skills/documentary-script-review/SKILL.md` | Tinh gọn các đoạn lặp lại |
-| `.agents/skills/use-vidkit/SKILL.md` | Tiếp nhận làm chủ thể độc quyền của D-115 và D-119 |
+| `.agents/skills/documentary-script-review/SKILL.md` | Tinh gọn các đoạn lặp lại, dẫn link về `CH-7` và `edit-narration` |
+| `.agents/skills/use-vidkit/SKILL.md` | Giữ vai trò chủ thể duy nhất định nghĩa chi tiết D-115 và D-119 |
+| `.agents/rules/document-rules.md` | Dẫn liên kết quy trình kiểm hai lăng kính về `documentary-script-review` |
 
 ## 6. Verification
-Kiểm tra bằng lệnh tìm kiếm nội dung trùng lặp và xác minh liên kết bằng `check_docs.py`. Chưa làm: Not done.
+- Rà soát các vị trí đã cập nhật liên kết.
+- `check_docs.py` và `status_page.py` chạy qua xanh.
 
 ## Notes (written when done)
+Hoàn thành quy hoạch 6 nhóm quy tắc về nơi định nghĩa gốc duy nhất, loại bỏ tình trạng chép lặp và phân kỳ quy tắc trong toàn bộ hệ thống tài liệu hướng dẫn.
