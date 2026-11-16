@@ -62,28 +62,7 @@
     "id": "BGM-01",
     "below_db": 30,
     "fade": 1.5
-   },
-   "sfx": [
-    {
-     "id": "SFX-34",
-     "at": 0.0,
-     "seconds": 10,
-     "loop": true,
-     "fade": [
-      1.5,
-      1.5
-     ]
-    },
-    {
-     "id": "SFX-45",
-     "at": 4.0,
-     "seconds": 6,
-     "fade": [
-      2,
-      1
-     ]
-    }
-   ]
+   }
   },
   {
    "name": "SC-2",
@@ -143,7 +122,7 @@
    "name": "SC-3",
    "source": "Ảnh: The Metropolitan Museum of Art · 1979.5a–d",
    "title": {
-    "text": "NGƯỜI CẦM CỌ KHÔNG ĐỨNG Ở ĐÓ",
+    "text": "NGƯỜI DỰNG NÊN CẢNH ẤY KHÔNG PHẢI NGƯỜI CHỨNG KIẾN",
     "at": 0.6
    },
    "cameras": {
@@ -158,7 +137,7 @@
       },
       {
        "t": "end",
-       "x": 21500,
+       "x": 22800,
        "y": 715,
        "w": 800
       }
@@ -184,7 +163,7 @@
       }
      ],
      "span": [
-      4,
+      5,
       "end"
      ],
      "y": 0.5
@@ -198,7 +177,7 @@
    "sfx": [
     {
      "id": "SFX-46",
-     "at": 8.0
+     "at": 14.0
     }
    ]
   },
@@ -211,7 +190,60 @@
      "keys": [
       {
        "t": 0,
-       "x": 21500,
+       "x": 22800,
+       "y": 715,
+       "w": 800
+      },
+      {
+       "t": "end",
+       "x": 19200,
+       "y": 715,
+       "w": 800
+      }
+     ]
+    }
+   },
+   "layers": [
+    {
+     "fx": "FX-02",
+     "picture": "VA-01",
+     "camera": "main"
+    },
+    {
+     "fx": "FX-07",
+     "lines": [
+      {
+       "text": "A SCHOLAR WRITES",
+       "style": "accent"
+      },
+      {
+       "text": "Một nhóm họa sĩ: nhân vật, kiến trúc, phong cảnh",
+       "style": "title"
+      }
+     ],
+     "span": [
+      3,
+      "end"
+     ],
+     "y": 0.5
+    }
+   ],
+   "music": {
+    "id": "BGM-02",
+    "below_db": 30,
+    "fade": 1.5
+   }
+  },
+  {
+   "name": "SC-5",
+   "source": "Ảnh: The Metropolitan Museum of Art · 1979.5a–d",
+   "cameras": {
+    "main": {
+     "picture": "VA-01",
+     "keys": [
+      {
+       "t": 0,
+       "x": 19200,
        "y": 715,
        "w": 800
       },
@@ -238,12 +270,12 @@
        "style": "accent"
       },
       {
-       "text": "Màu đến sau cái gật đầu",
+       "text": "Màu đến sau sự chuẩn thuận",
        "style": "title"
       }
      ],
      "span": [
-      3,
+      8,
       "end"
      ],
      "y": 0.5
@@ -257,16 +289,16 @@
    "sfx": [
     {
      "id": "SFX-28",
-     "at": 3.5
+     "at": 3.0
     },
     {
      "id": "SFX-40",
-     "at": 7.0
+     "at": 9.0
     }
    ]
   },
   {
-   "name": "SC-5",
+   "name": "SC-6",
    "source": "Ảnh: The Metropolitan Museum of Art · 1979.5a–d",
    "cameras": {
     "main": {
@@ -279,7 +311,7 @@
        "w": 800
       },
       {
-       "t": 7,
+       "t": 3.5,
        "x": 15500,
        "y": 715,
        "w": 800
@@ -304,26 +336,8 @@
      "picture": "VA-24",
      "span": [
       0.0,
-      6.5
+      3.5
      ]
-    },
-    {
-     "fx": "FX-07",
-     "lines": [
-      {
-       "text": "A SCHOLAR WRITES",
-       "style": "accent"
-      },
-      {
-       "text": "Chuyến thăm Thái Sơn: lời tuyên bố của một vị vua",
-       "style": "title"
-      }
-     ],
-     "span": [
-      6,
-      "end"
-     ],
-     "y": 0.5
     }
    ],
    "music": {
@@ -339,7 +353,7 @@
     {
      "id": "SFX-42",
      "at": 3.0,
-     "seconds": 10,
+     "seconds": 4,
      "loop": true,
      "fade": [
       1.5,
@@ -349,7 +363,108 @@
    ]
   },
   {
-   "name": "SC-6",
+   "name": "SC-7",
+   "source": "Ảnh: The Metropolitan Museum of Art · 1979.5a–d",
+   "cameras": {
+    "main": {
+     "picture": "VA-02",
+     "keys": [
+      {
+       "t": 0,
+       "x": 1500,
+       "y": 686,
+       "w": 770
+      },
+      {
+       "t": "end",
+       "x": 1500,
+       "y": 686,
+       "w": 700
+      }
+     ]
+    }
+   },
+   "layers": [
+    {
+     "fx": "FX-02",
+     "picture": "VA-02",
+     "camera": "main"
+    },
+    {
+     "fx": "FX-07",
+     "lines": [
+      {
+       "text": "A SCHOLAR WRITES",
+       "style": "accent"
+      },
+      {
+       "text": "Thái Sơn: nơi gắn với nghi lễ tế trời",
+       "style": "title"
+      }
+     ],
+     "span": [
+      2,
+      "end"
+     ],
+     "y": 0.5
+    }
+   ],
+   "music": {
+    "id": "BGM-03",
+    "below_db": 28,
+    "fade": 1.5
+   }
+  },
+  {
+   "name": "SC-8",
+   "source": "Ảnh: The Metropolitan Museum of Art · 1979.5a–d",
+   "cameras": {
+    "main": {
+     "picture": "VA-02",
+     "keys": [
+      {
+       "t": 0,
+       "x": 1500,
+       "y": 686,
+       "w": 700
+      },
+      {
+       "t": "end",
+       "x": 1700,
+       "y": 520,
+       "w": 560
+      }
+     ]
+    }
+   },
+   "layers": [
+    {
+     "fx": "FX-02",
+     "picture": "VA-02",
+     "camera": "main"
+    },
+    {
+     "fx": "FX-07",
+     "lines": [
+      {
+       "text": "A SCHOLAR WRITES",
+       "style": "accent"
+      },
+      {
+       "text": "Chuyến thăm Thái Sơn: tuyên ngôn về chính danh",
+       "style": "title"
+      }
+     ],
+     "span": [
+      3,
+      "end"
+     ],
+     "y": 0.5
+    }
+   ]
+  },
+  {
+   "name": "SC-9",
    "source": "Ảnh: The Metropolitan Museum of Art · 1979.5a–d",
    "cameras": {
     "main": {
@@ -385,7 +500,7 @@
    ]
   },
   {
-   "name": "SC-7",
+   "name": "SC-10",
    "source": "Ảnh: The Metropolitan Museum of Art · 1984.16a–c",
    "cameras": {
     "main": {
@@ -443,8 +558,8 @@
     },
     {
      "id": "SFX-25",
-     "at": 6.0,
-     "seconds": 6,
+     "at": 9.0,
+     "seconds": 8,
      "loop": true,
      "fade": [
       1,
@@ -454,7 +569,7 @@
    ]
   },
   {
-   "name": "SC-8",
+   "name": "SC-11",
    "source": "Ảnh: The Metropolitan Museum of Art · 1979.5a–d",
    "cameras": {
     "main": {
@@ -489,12 +604,12 @@
        "style": "accent"
       },
       {
-       "text": "Bạn muốn họ để điều gì ngoài mép lụa?",
+       "text": "Bạn muốn họ giữ lại điều gì, và bỏ đi điều gì?",
        "style": "title"
       }
      ],
      "span": [
-      5,
+      8,
       "end"
      ],
      "y": 0.6
@@ -504,10 +619,21 @@
     "id": "BGM-03",
     "below_db": 30,
     "fade": 1.5
-   }
+   },
+   "sfx": [
+    {
+     "id": "SFX-45",
+     "at": 10.0,
+     "seconds": 8,
+     "fade": [
+      2,
+      1
+     ]
+    }
+   ]
   },
   {
-   "name": "SC-9",
+   "name": "SC-12",
    "source": "Ảnh: The Metropolitan Museum of Art · 1979.5a–d",
    "layers": [
     {
