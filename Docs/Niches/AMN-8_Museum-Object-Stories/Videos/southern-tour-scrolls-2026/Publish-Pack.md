@@ -61,7 +61,7 @@ Sources: The Metropolitan Museum of Art (New York), accession numbers 1979.5a–
 ---
 
 ## 2. TikTok (`TikTok Studio / App > Upload`) — chỉ cho bản tiếng Việt (`D-048`)
-Tài khoản TikTok tiếng Việt do owner tạo (`C7`); chưa có thì bỏ mục này, đăng YouTube và Reels trước. Số đo TikTok ghi riêng, không gộp với bản tiếng Anh (`D-048`).
+Tài khoản TikTok tiếng Việt đã có (owner, chat 2026-11-16). Số đo TikTok ghi riêng, không gộp với bản tiếng Anh (`D-048`).
 
 ### 2.1. Caption / Mô tả (Dòng 1 ≤ 90 ký tự hiển thị trước `...more` để không che phụ đề [`AX-1`, `D-029`]; Dòng 2 ẩn sau `...more` ghi nguồn [`AX-8`], copy-paste)
 ```text
