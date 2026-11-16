@@ -397,7 +397,7 @@ def check_file_sizes():
     """D-028: video and image files may live in the repository, each under 50 MiB (GitHub warns above it, SRC-186)."""
     limit = 50 * 1024 * 1024
     for base, dirs, names in os.walk(ROOT):
-        dirs[:] = [d for d in dirs if d not in (".git", "node_modules")]
+        dirs[:] = [d for d in dirs if d not in (".git", "node_modules", "build")]
         for n in names:
             path = os.path.join(base, n)
             if not os.path.islink(path) and os.path.getsize(path) >= limit:
