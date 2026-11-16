@@ -86,7 +86,7 @@ Sources: The Metropolitan Museum of Art, New York (1979.5a–d, 1984.16a–c, 19
 ```
 
 ### 2.4. Bài đăng ảnh TikTok (35 ảnh cuộn tranh, `VA-28`; Caption dòng 1 ≤ 90 ký tự [`AX-1`, `D-029`], dòng 2 ghi nguồn [`AX-8`], copy-paste)
-Ảnh ở `tiktok-photo/VA-28_tiktok-tile-01.jpg` đến `…-35.jpg` (ảnh 01 là toàn cuộn, ảnh 02 đến 35 là 34 khung cắt), đăng đúng thứ tự 01 đến 35 (xem [README](tiktok-photo/README.md)). Bài ảnh không có giọng đọc.
+Ảnh ở `tiktok-photo/VA-28_tiktok-tile-01.jpg` đến `…-35.jpg` (ảnh 01 là ảnh bìa cả cuộn, ảnh 02 đến 35 là 34 khung cắt), đăng đúng thứ tự 01 đến 35 (xem [README](tiktok-photo/README.md)). Bài ảnh không có giọng đọc.
 ```text
 Vuốt để đi dọc cuộn tranh 14 mét, từ phải sang trái
 
