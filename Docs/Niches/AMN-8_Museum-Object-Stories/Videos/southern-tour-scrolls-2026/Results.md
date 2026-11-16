@@ -50,5 +50,6 @@ Số đo (probe, mọi khung hình): loudness −14,6 LUFS và đỉnh −1,0 dB
 | Việc | Giá trị |
 | :--- | :--- |
 | Link YouTube Shorts | |
+| Link TikTok (bản tiếng Việt, D-048) | |
 | Link Facebook Reels | |
 | Giờ đăng | |

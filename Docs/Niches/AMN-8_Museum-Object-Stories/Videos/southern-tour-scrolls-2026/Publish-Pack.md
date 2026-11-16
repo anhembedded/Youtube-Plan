@@ -7,7 +7,7 @@
 | **File video (`.mp4`)** | `produce/VP-006_vi/build/southern-tour-scrolls-2026-vi.mp4` | 1080×1920 dọc 9:16, 2 phút 56 giây, -14.6 LUFS (`D-056`); dựng bằng `--quality final` trước khi đăng |
 | **File phụ đề (`.srt`)** | `vi/clips/short/subtitles_vi.srt` | Phục vụ người xem tắt tiếng (`AX-10`) |
 | **Ảnh bìa (`.jpg`)** | Khung hình mở đầu SC-1 | Kích thích tò mò giây 0–2 (`AX-1`, `SRC-204`) |
-| **Quy tắc an toàn AX** | Tránh che giao diện điện thoại | Title ≤ 60 ký tự (`AX-1`, `AX-7`); Caption Reels dòng 1 ≤ 90 ký tự (`AX-1`, `AX-8`, `D-029`); Pinned comment 2 đoạn (`AX-9`, `AX-8`) |
+| **Quy tắc an toàn AX** | Tránh che giao diện điện thoại | Title ≤ 60 ký tự (`AX-1`, `AX-7`); Caption TikTok và Reels dòng 1 ≤ 90 ký tự (`AX-1`, `AX-8`, `D-029`); Pinned comment 2 đoạn (`AX-9`, `AX-8`) |
 
 ---
 
@@ -58,22 +58,25 @@ Sources: The Metropolitan Museum of Art (New York), accession numbers 1979.5a–
 
 ---
 
-## 2. Facebook Reels (`Meta Business Suite / Facebook App > Create Reel`)
+## 2. TikTok (`TikTok Studio / App > Upload`) — chỉ cho bản tiếng Việt (`D-048`)
+Tài khoản TikTok tiếng Việt do owner tạo (`C7`); chưa có thì bỏ mục này, đăng YouTube và Reels trước. Số đo TikTok ghi riêng, không gộp với bản tiếng Anh (`D-048`).
 
-### 2.1. Caption Reels (Dòng 1 ≤ 90 ký tự [`AX-1`, `D-029`]; cách dòng đến khối nguồn, copy-paste)
+### 2.1. Caption / Mô tả (Dòng 1 ≤ 90 ký tự hiển thị trước `...more` để không che phụ đề [`AX-1`, `D-029`]; Dòng 2 ẩn sau `...more` ghi nguồn [`AX-8`], copy-paste)
 ```text
-Bí mật sau cuộn tranh lụa 14 mét ghi lại chuyến Nam tuần lịch sử
+Ai đứng dưới chiếc lọng vàng trong cuộn tranh dài 14 mét?
 
-Hình ảnh bảo tàng thật (CC0 Public Domain), The Metropolitan Museum of Art, New York (1979.5a–d, 1984.16a–c, 1988.350a–d). Kịch bản & biên tập: Objects of Asia. Giọng đọc: AI. #LichSu #HoiHoa #TheMet #ObjectsOfAsia #Reels
+Hình ảnh bảo tàng thật (CC0 Public Domain), The Metropolitan Museum of Art, New York (1979.5a–d, 1984.16a–c, 1988.350a–d). Nghiên cứu & biên tập: Objects of Asia (dự án độc lập). Giọng đọc: AI. #LichSu #HoiHoa #TheMet #ObjectsOfAsia #BaoTang
 ```
 
-### 2.2. Các ô chọn nhanh trên Facebook Reels (`CH-5`)
-| Ô cài đặt | Giá trị chọn |
+### 2.2. Các ô chọn trên TikTok (`CH-5`, `D-031`)
+| Mục cài đặt | Giá trị chọn |
 | :--- | :--- |
-| **Ảnh bìa (Cover)** | Khung hình SC-1 |
-| **Đối tượng người xem** | **Công khai (Public)** |
+| **Cover (Ảnh bìa)** | Khung hình mở đầu SC-1 (câu hỏi giây 0–2, `AX-1`) |
+| **AI-generated content (Nhãn nội dung AI)** | **Tắt (Off)**: ảnh bảo tàng thật, không có hình người hay cảnh giả lập; giọng AI đã ghi rõ ở mô tả và ở thẻ kết (`SRC-120`, `D-031`) |
+| **Who can watch this video** | **Everyone**, sau khi đã xem bản nháp trên điện thoại |
+| **Allow comments / Duet / Stitch** | **Bật (On)** |
 
-### 2.3. Pinned Comment trên Facebook Reels (Tách 2 đoạn: Đoạn 1 cho `AX-9` + Đoạn 2 cho `AX-8`, copy-paste)
+### 2.3. Pinned Comment trên TikTok (Tách 2 đoạn: Đoạn 1 cho `AX-9` + Đoạn 2 cho `AX-8`, copy-paste)
 ```text
 Nếu được chọn một khoảnh khắc trong chuyến đi của mình để vẽ lại trên cuộn tranh 14 mét, bạn sẽ vẽ điều gì?
 
@@ -82,6 +85,30 @@ Sources: The Metropolitan Museum of Art, New York (1979.5a–d, 1984.16a–c, 19
 
 ---
 
-## 3. Sau khi đăng xong
+## 3. Facebook Reels (`Meta Business Suite / Facebook App > Create Reel`)
+
+### 3.1. Caption Reels (Dòng 1 ≤ 90 ký tự [`AX-1`, `D-029`]; cách dòng đến khối nguồn, copy-paste)
+```text
+Bí mật sau cuộn tranh lụa 14 mét ghi lại chuyến Nam tuần lịch sử
+
+Hình ảnh bảo tàng thật (CC0 Public Domain), The Metropolitan Museum of Art, New York (1979.5a–d, 1984.16a–c, 1988.350a–d). Kịch bản & biên tập: Objects of Asia. Giọng đọc: AI. #LichSu #HoiHoa #TheMet #ObjectsOfAsia #Reels
+```
+
+### 3.2. Các ô chọn nhanh trên Facebook Reels (`CH-5`)
+| Ô cài đặt | Giá trị chọn |
+| :--- | :--- |
+| **Ảnh bìa (Cover)** | Khung hình SC-1 |
+| **Đối tượng người xem** | **Công khai (Public)** |
+
+### 3.3. Pinned Comment trên Facebook Reels (Tách 2 đoạn: Đoạn 1 cho `AX-9` + Đoạn 2 cho `AX-8`, copy-paste)
+```text
+Nếu được chọn một khoảnh khắc trong chuyến đi của mình để vẽ lại trên cuộn tranh 14 mét, bạn sẽ vẽ điều gì?
+
+Sources: The Metropolitan Museum of Art, New York (1979.5a–d, 1984.16a–c, 1988.350a–d). Bản quyền hình ảnh thuộc phạm vi công cộng (CC0 Public Domain). Phát hiện sai sót? Xin mời để lại bình luận để kênh đối chiếu và cập nhật.
+```
+
+---
+
+## 4. Sau khi đăng xong
 1. Ghi link đăng tải và giờ đăng vào `Results.md`.
 2. Kiểm tra chất lượng hiển thị trên màn hình điện thoại (`D-055`).
