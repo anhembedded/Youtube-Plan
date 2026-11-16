@@ -86,22 +86,25 @@ Sources: The Metropolitan Museum of Art, New York (1979.5a–d, 1984.16a–c, 19
 ```
 
 ### 2.4. Bài đăng ảnh TikTok (35 ảnh cuộn tranh, `VA-28`; Caption dòng 1 ≤ 90 ký tự [`AX-1`, `D-029`], dòng 2 ghi nguồn [`AX-8`], copy-paste)
-Ảnh ở `tiktok-photo/VA-28_tiktok-tile-01.jpg` đến `…-35.jpg`, đăng đúng thứ tự 01 đến 35 (xem [README](tiktok-photo/README.md)). Bài ảnh không có giọng đọc.
+Ảnh ở `tiktok-photo/VA-28_tiktok-tile-01.jpg` đến `…-35.jpg` (ảnh 01 là toàn cuộn, ảnh 02 đến 35 là 34 khung cắt), đăng đúng thứ tự 01 đến 35 (xem [README](tiktok-photo/README.md)). Bài ảnh không có giọng đọc.
 ```text
 Vuốt để đi dọc cuộn tranh 14 mét, từ phải sang trái
 
-Hình ảnh bảo tàng thật (CC0 Public Domain), The Metropolitan Museum of Art, New York (1979.5a–d), cắt thành 35 ảnh từ ảnh toàn cuộn. Nghiên cứu & biên tập: Objects of Asia (dự án độc lập). #LichSu #HoiHoa #TheMet #ObjectsOfAsia #BaoTang
+Hình ảnh bảo tàng thật (CC0 Public Domain), The Metropolitan Museum of Art, New York (1979.5a–d), gồm ảnh toàn cuộn và 34 ảnh cắt từ ảnh toàn cuộn. Nghiên cứu & biên tập: Objects of Asia (dự án độc lập). #LichSu #HoiHoa #TheMet #ObjectsOfAsia #BaoTang
 ```
 Ô chọn: giữ như mục 2.2, nhãn AI-generated content **tắt** (ảnh bảo tàng thật, không có hình giả lập). Bình luận ghim dùng lại mục 2.3.
 
-**Chữ trên ảnh (tùy chọn).** Bài ảnh TikTok chỉ có một caption cho cả bộ; chữ riêng cho từng ảnh phải thêm bằng công cụ chữ của TikTok khi đăng. Chỉ nên thêm ở bốn ảnh, chữ trơn, nhỏ, không hộp (`D-121`), để người xem vuốt tiếp mà không bị chữ che tranh:
+**Chữ trên ảnh (tùy chọn).** Bài ảnh TikTok chỉ có một caption cho cả bộ; chữ riêng cho từng ảnh phải thêm bằng công cụ chữ của TikTok khi đăng. Chỉ nên thêm ở năm ảnh, chữ trơn, nhỏ, không hộp (`D-121`), để người xem vuốt tiếp mà không bị chữ che tranh:
 
 | Ảnh | Chữ gợi ý | Căn cứ |
 | :--- | :--- | :--- |
-| 01 | Đầu cuộn: trang đề chữ Hán | `F-55` (trang đề nằm bên phải, đầu cuộn); không dịch chữ Hán (`F-54`) |
-| 06 | Tế Nam: người dưới chiếc lọng vàng trên tường thành | `F-42`, `F-52`; nói rõ nguồn nếu nêu tên: theo tạp chí Humanities là hoàng đế Khang Hy |
-| 27 | Thái Sơn, cuối hành trình | `F-16` (cuộn kết ở Thái Sơn) |
+| 01 | Cả cuộn dài khoảng 14 mét, đọc từ phải sang trái | `F-01` (cuộn dài khoảng 13,9 m); hướng đọc `F-55` |
+| 02 | Đầu cuộn: trang đề chữ Hán | `F-55`; không dịch chữ Hán (`F-54`) |
+| 07 | Tế Nam: tường thành, nơi hành trình bắt đầu | `F-16`, `F-42` |
+| 28 | Thái Sơn, cuối hành trình | `F-16` (cuộn kết ở Thái Sơn) |
 | 35 | Cuối cuộn | vị trí trên cuộn |
+
+Chữ gợi ý theo hình đã xem ở các ảnh 01, 02, 07, 28 và 35; chỉ nêu tên người dưới lọng (hoàng đế Khang Hy) kèm nguồn: theo tạp chí Humanities (`F-42`).
 
 Các ảnh còn lại để trống, tranh tự kể.
 
