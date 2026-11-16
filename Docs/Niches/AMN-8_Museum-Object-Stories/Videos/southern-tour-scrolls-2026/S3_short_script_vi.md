@@ -2,11 +2,11 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.2 (2026-11-16): owner viết lại khối lời đọc (19 đoạn, 12 cảnh); ba chỗ sửa vì trái dữ kiện (§5b) · 0.1 (2026-11-15) |
+| Version | 0.3 (2026-11-16): owner rút gọn khối lời đọc (22 đoạn, 12 cảnh); hai chỗ sửa vì trái dữ kiện hoặc thiếu nguồn (§5b) · 0.2 (2026-11-16) · 0.1 (2026-11-15) |
 | Status | **Nháp để owner đọc.** Bản Short phễu của [D-109](../../../../Decisions/D-109_amn8-southern-tour-companion-short-funnel.md), dài theo [D-114](../../../../Decisions/D-114_amn8-video-durations-shorts-2min-long-8-to-15min.md) (khoảng 2 phút); owner yêu cầu viết ngay (*"viết kịch bản ngắn đi nhé"*, chat 2026-11-15), không chờ bản dài dựng xong. Chưa qua kiểm độc lập, chưa đọc to |
 | Bản dài | [vi/S2_script_vi.md](vi/S2_script_vi.md) (0.3); dùng chung dữ kiện [Facts.md](Facts.md), tài nguyên `VA` ở [§7 của bản dài](vi/S2_script_vi.md#7-assets) |
 | Văn phong | `CH-17` ([D-118](../../../../Decisions/D-118_amn8-literary-voice-central-idea.md)) trên nền `CH-16`; nhạc nền và nhạc kết thúc bắt buộc ([D-117](../../../../Decisions/D-117_amn8-southern-tour-background-music-required.md)) |
-| Độ dài | Lời đọc 663 âm tiết, 12 cảnh; ước tính **3:09** ở 3,8 âm tiết mỗi giây cùng các khoảng lặng (ước tính, chưa đo). **Vượt khung Short 110 đến 130 giây của D-114 và vượt trần 3 phút của YouTube Shorts**: nếu giữ nguyên chữ thì là video 3 phút rưỡi, không đăng được như Short; cần cắt khoảng 40 phần trăm hoặc coi là video ngắn riêng (owner quyết) |
+| Độ dài | Lời đọc 549 âm tiết, 12 cảnh; ước tính **2:38** ở 3,8 âm tiết mỗi giây cùng các khoảng lặng (ước tính, chưa đo). Dưới trần 3 phút của YouTube Shorts nhưng dài hơn khung 110 đến 130 giây của D-114 khoảng 30 giây; đo khi có giọng (giọng bạn lần trước đọc nhanh hơn ước tính khoảng 10 phần trăm) |
 
 ## At a glance
 | | |
@@ -25,17 +25,17 @@ Mốc là **ước tính** (3,8 âm tiết/giây cộng giây lặng ghi ở c�
 | SC | Mốc | Lời đọc (tiếng Việt) | Hình và chữ trên màn hình | F |
 | :--- | :--- | :--- | :--- | :--- |
 | SC-1 (S) | 0:00–0:10 | Ai đang đứng dưới chiếc lọng vàng này? Giữa một cuộn lụa dài gần mười bốn mét, người ấy chỉ là một chấm nhỏ. Vậy mà mọi thứ trong tranh đều xoay quanh người ấy. | [FX-01] `VA-03` cận cảnh lọng vàng rồi lùi ra; dòng nguồn `Real museum photograph · The Metropolitan Museum of Art · 1979.5a–d · Public Domain` | F-42, F-52, F-01; chưa nguồn (a) |
-| SC-2 (S) | 0:10–0:19 | Theo tạp chí Humanities của Hoa Kỳ, đó là hoàng đế Khang Hy, năm một nghìn sáu trăm tám mươi chín, lúc bắt đầu một ngày trên đường tuần phương Nam. | `VA-03` toàn cảnh tường thành; thẻ nguồn FX-19 `Humanities (NEH, 2009)`; dòng định vị FX-20 `TẾ NAM · 1689` | F-42, F-16, F-10 |
-| SC-3 (C) | 0:19–0:35 | Nhưng người dựng nên cảnh tượng ấy lại không phải người chứng kiến nó. Họa gia Vương Huy được Khang Hy giao trọng trách chỉ đạo bộ tranh. Ông không đi theo đoàn xa giá, mà dựa vào nhật ký triều đình, bản đồ và lời kể của những người có mặt để tái hiện cảnh núi non. | `VA-01` lia dài từ trang đề chữ Hán (đầu cuộn) sang trái; chữ `NGƯỜI DỰNG NÊN CẢNH ẤY KHÔNG PHẢI NGƯỜI CHỨNG KIẾN`; thẻ FX-07 `WANG HUI (1632–1717)` | F-13, F-43; chưa nguồn (b) |
-| SC-4 (C) | 0:35–0:49 | Đằng sau nét bút của Vương Huy còn có cả một nhóm họa sĩ, mỗi người đảm nhiệm một phần: nhân vật, kiến trúc hay phong cảnh. Một hành trình có thật, được tái dựng bởi những người không trực tiếp chứng kiến tất cả những gì họ vẽ. | `VA-01` tiếp tục lia; thẻ FX-07 `NHÓM HỌA SĨ · NGƯỜI · KIẾN TRÚC · PHONG CẢNH` (`A scholar writes`) | F-14, F-43; chưa nguồn (c) |
-| SC-5 (C) | 0:49–1:09 | Trước hết, Vương Huy phải hoàn thành những bản phác thảo trên giấy, đúng với kích thước của cuộn tranh. Chúng được trình lên hoàng đế để chuẩn y. Chỉ sau cái gật đầu ấy, lụa quý và những màu khoáng mới được cấp để thực hiện bản chính. Ở đây, màu sắc đến sau sự chuẩn thuận của nhà vua. | `VA-01` tiếp tục lia; thẻ FX-07 `BẢN NHÁP · CHUẨN Y · LỤA VÀ MÀU`; ở "sự chuẩn thuận" khung tối một nhịp | F-13, F-15; chưa nguồn (d) |
-| SC-6 (C) | 1:09–1:16 | Gần mười bốn mét lụa, nén lại chặng đường khoảng ba mươi dặm, từ tường thành Tế Nam đến ngọn Thái Sơn linh thiêng. | `VA-24` toàn cảnh cuộn cắt 7 đoạn (FIG. 1) khoảng 6 giây, rồi `VA-01` lia tới Thái Sơn | F-01, F-42, F-16, F-55; chưa nguồn (e) |
-| SC-7 (C) | 1:16–1:31 | Với các hoàng đế Trung Hoa, Thái Sơn không chỉ là một ngọn núi. Từ hàng thế kỷ trước, nơi đây đã gắn với nghi lễ tế trời, một nghi thức biểu thị tính chính thống của bậc quân vương. Khang Hy đã đến Thái Sơn, nhưng không thực hiện nghi lễ ấy. | `VA-02` (Thái Sơn); thẻ FX-07 `THÁI SƠN` (`A scholar writes`); không hình nghi lễ | F-16, F-17; chưa nguồn (f) |
-| SC-8 (C) | 1:31–1:52 | Dẫu vậy, theo nghiên cứu của Columbia, chính chuyến viếng thăm và việc lưu lại nó trong tranh đã mang một ý nghĩa chính trị sâu xa: vị hoàng đế người Mãn Châu muốn được nhìn nhận như một quân vương theo truyền thống Hán. Bởi vậy, Thái Sơn không chỉ là điểm kết của hành trình. Nó còn là nơi Khang Hy gửi gắm một tuyên ngôn về chính danh của mình. | `VA-02` giữ; thẻ FX-07 `CHÍNH DANH` (`A scholar writes`: nghiên cứu của dự án Met–Columbia) | F-12, F-17; chưa nguồn (g) |
-| SC-9 (C) | 1:52–2:09 | Khi hoàn thành, những cuộn tranh được cất trong một kho riêng, cùng với bản đồ và chân dung hoàng đế. Chúng không được trưng bày cho công chúng; rất ít người có cơ hội nhìn thấy. Một lời tuyên bố về quyền lực, được tạo ra để lưu truyền cho hậu thế, nhưng gần như không dành cho người đương thời. | `VA-04` (cuộn cạnh hộp sơn mài) tối dần đến đen | F-19; chưa nguồn (h) |
-| SC-10 (C) | 2:09–2:34 | Hơn sáu mươi năm sau, cháu nội Khang Hy là hoàng đế Càn Long cũng noi theo ông, thực hiện những chuyến tuần du phương Nam và cho thực hiện bộ tranh mười hai cuộn của riêng mình. Với các hoàng đế nhà Thanh, hành trình ấy không chỉ được ghi lại. Nó còn trở thành một cách để mỗi vị vua lưu lại hình ảnh của chính mình cho lịch sử. Ngày nay, Bảo tàng Metropolitan lưu giữ một cuộn tranh của Khang Hy và hai cuộn của Càn Long. | `VA-09` (người dưới lọng vàng của cuộn Càn Long, vần với SC-1); thẻ FX-07 `QIANLONG · CÀN LONG` và `1979.5a–d · 1984.16a–c · 1988.350a–d` | F-30, F-31, F-34, F-36; chưa nguồn (i) |
-| SC-11 (I) | 2:34–3:01 | Lụa nào cũng có mép. Những gì được đưa vào tranh cho ta thấy điều người ta muốn lưu giữ. Nhưng những gì bị bỏ lại ngoài mép lụa đôi khi cũng quan trọng không kém. Bởi một bức tranh không chỉ kể lại những gì đã diễn ra. Nó còn cho thấy người tạo ra nó muốn hậu thế nhìn thấy điều gì. Nếu một ngày trong đời bạn được người khác dựng lại từ nhật ký và lời kể của những người xung quanh, bạn muốn họ giữ lại điều gì, và bỏ đi điều gì? | `VA-01` toàn cuộn lùi xa; một đường chỉ vàng kẻ theo mép lụa; câu hỏi hiện từng dòng (FX-09, `CH-12`) | chưa nguồn (j) |
-| SC-12 (A) | 3:01–3:09 | Objects of Asia. Mỗi cổ vật, một điều ít ai để ý Theo dõi kênh để tiếp tục khám phá những câu chuyện ẩn sau các hiện vật. | [FX-21] thẻ kết hồ sơ (`CH-9`, D-062, D-066) trên `VA-04`; giữ 4 giây | D-062, D-066; chưa nguồn (k) |
+| SC-2 (S) | 0:10–0:18 | Theo tạp chí Humanities của Hoa Kỳ, đó là hoàng đế Khang Hy, trong chuyến tuần du phương Nam năm một nghìn sáu trăm tám mươi chín. | `VA-03` toàn cảnh tường thành; thẻ nguồn FX-19 `Humanities (NEH, 2009)`; dòng định vị FX-20 `TẾ NAM · 1689` | F-42, F-16, F-10 |
+| SC-3 (C) | 0:18–0:39 | Nhưng người dựng nên cảnh tượng ấy lại không phải người chứng kiến nó. Họa gia Vương Huy được nhà vua giao trọng trách chỉ đạo bộ tranh. Ông không đi theo đoàn xa giá; ông dựng lại cảnh từ nhật ký triều đình, bản đồ và lời kể của những người có mặt. Phía sau ông còn có cả một nhóm họa sĩ, phụ trách nhân vật, kiến trúc và phong cảnh. | `VA-01` lia dài từ trang đề chữ Hán (đầu cuộn) sang trái; chữ `NGƯỜI DỰNG NÊN CẢNH ẤY KHÔNG PHẢI NGƯỜI CHỨNG KIẾN`; thẻ FX-07 `WANG HUI (1632–1717)`; thẻ `A scholar writes` ở câu nhóm họa sĩ | F-13, F-14, F-43; chưa nguồn (b) |
+| SC-4 (C) | 0:39–0:45 | Một hành trình có thật, được tái hiện qua bàn tay những người không chứng kiến tất cả những gì họ vẽ. | `VA-01` tiếp tục lia | F-14, F-43; chưa nguồn (c) |
+| SC-5 (C) | 0:45–0:58 | Trước khi lên lụa, những bản phác thảo đúng kích thước phải được trình hoàng đế chuẩn y. Chỉ sau cái gật đầu ấy, lụa quý và màu khoáng mới được cấp phát. Ở đây, màu sắc đến sau sự chuẩn thuận của nhà vua. | `VA-01` tiếp tục lia; thẻ FX-07 `BẢN NHÁP · CHUẨN Y · LỤA VÀ MÀU`; ở "sự chuẩn thuận" khung tối một nhịp | F-13, F-15; chưa nguồn (d) |
+| SC-6 (C) | 0:58–1:04 | Gần mười bốn mét lụa, nén lại chặng đường khoảng ba mươi dặm, từ Tế Nam đến ngọn Thái Sơn linh thiêng. | `VA-24` toàn cảnh cuộn cắt 7 đoạn (FIG. 1) khoảng 3,5 giây, rồi `VA-01` lia tới Thái Sơn | F-01, F-42, F-16, F-55; chưa nguồn (e) |
+| SC-7 (C) | 1:04–1:17 | Với các hoàng đế Trung Hoa, Thái Sơn không chỉ là một ngọn núi. Nơi đây gắn với nghi lễ tế trời, biểu thị tính chính thống của bậc quân vương. Khang Hy đã đến Thái Sơn, nhưng không thực hiện nghi lễ ấy. | `VA-02` (Thái Sơn); thẻ FX-07 `THÁI SƠN` (`A scholar writes`); không hình nghi lễ | F-16, F-17; chưa nguồn (f) |
+| SC-8 (C) | 1:17–1:34 | Theo nghiên cứu của Columbia, chuyến viếng thăm vẫn mang một thông điệp chính trị: vị hoàng đế người Mãn Châu muốn được nhìn nhận như một quân vương thuộc truyền thống chính trị Hán. Thái Sơn vì thế không chỉ khép lại hành trình. Nó còn là nơi Khang Hy gửi gắm tuyên ngôn về chính danh của mình. | `VA-02` giữ; thẻ FX-07 `CHÍNH DANH` (`A scholar writes`: nghiên cứu của dự án Met–Columbia) | F-12, F-17; chưa nguồn (g) |
+| SC-9 (C) | 1:34–1:48 | Khi hoàn thành, những cuộn tranh được cất trong một kho riêng cùng bản đồ và chân dung hoàng đế. Không dành cho công chúng, rất ít người có cơ hội nhìn thấy. Một lời tuyên bố về quyền lực, nhưng gần như không có khán giả đương thời. | `VA-04` (cuộn cạnh hộp sơn mài) tối dần đến đen | F-19; chưa nguồn (h) |
+| SC-10 (C) | 1:48–2:04 | Hơn sáu mươi năm sau, cháu nội Khang Hy là hoàng đế Càn Long cũng noi gương ông, thực hiện những chuyến tuần du phương Nam và cho thực hiện bộ tranh mười hai cuộn. Ngày nay, Bảo tàng Metropolitan lưu giữ một cuộn tranh của Khang Hy và hai cuộn của Càn Long. | `VA-09` (người dưới lọng vàng của cuộn Càn Long, vần với SC-1); thẻ FX-07 `QIANLONG · CÀN LONG` và `1979.5a–d · 1984.16a–c · 1988.350a–d` | F-30, F-31, F-34, F-36; chưa nguồn (i) |
+| SC-11 (I) | 2:04–2:30 | Lụa nào cũng có mép. Những gì được đưa vào tranh cho thấy điều người ta muốn lưu giữ. Nhưng những gì nằm ngoài mép lụa đôi khi cũng quan trọng không kém. Bởi một bức tranh không chỉ kể lại những gì đã diễn ra. Nó còn cho thấy người tạo ra nó muốn hậu thế nhìn thấy điều gì. Nếu một ngày trong đời bạn được người khác dựng lại từ nhật ký và lời kể, bạn muốn họ giữ lại điều gì, và bỏ đi điều gì? | `VA-01` toàn cuộn lùi xa; một đường chỉ vàng kẻ theo mép lụa; câu hỏi hiện từng dòng (FX-09, `CH-12`) | chưa nguồn (j) |
+| SC-12 (A) | 2:30–2:38 | Objects of Asia. Mỗi cổ vật, một điều ít ai để ý. Theo dõi kênh để tiếp tục khám phá những câu chuyện ẩn sau các hiện vật. | [FX-21] thẻ kết hồ sơ (`CH-9`, D-062, D-066) trên `VA-04`; giữ 4 giây | D-062, D-066; chưa nguồn (k) |
 
 ## 3. Âm thanh và nhạc (nhạc nền và nhạc kết thúc bắt buộc, D-117)
 Cùng ngôn ngữ âm thanh với bản dài ([Sound-Design](Sound-Design.md)): ba lớp (nền, chi tiết, điểm nhấn), giọng đọc đi đầu (`CH-11`), nhạc −26 đến −32 dB dưới giọng, không trống. Tiếng động dùng lại `SFX-34` đến `SFX-47` đã có file (owner chọn take bằng tai); bản Short không dùng `SFX-47`.
@@ -58,52 +58,48 @@ Cùng ngôn ngữ âm thanh với bản dài ([Sound-Design](Sound-Design.md)): 
 
 ```text
 Ai đang đứng dưới chiếc lọng vàng này?
-Giữa một cuộn lụa dài gần mười bốn mét, người ấy chỉ là một chấm nhỏ.
-Vậy mà mọi thứ trong tranh đều xoay quanh người ấy.
 
-Theo tạp chí Humanities của Hoa Kỳ, đó là hoàng đế Khang Hy, năm một nghìn sáu trăm tám mươi chín, lúc bắt đầu một ngày trên đường tuần phương Nam.
+Giữa một cuộn lụa dài gần mười bốn mét, người ấy chỉ là một chấm nhỏ. Vậy mà mọi thứ trong tranh đều xoay quanh người ấy.
+
+Theo tạp chí Humanities của Hoa Kỳ, đó là hoàng đế Khang Hy, trong chuyến tuần du phương Nam năm một nghìn sáu trăm tám mươi chín.
 
 Nhưng người dựng nên cảnh tượng ấy lại không phải người chứng kiến nó.
 
-Họa gia Vương Huy được Khang Hy giao trọng trách chỉ đạo bộ tranh. Ông không đi theo đoàn xa giá, mà dựa vào nhật ký triều đình, bản đồ và lời kể của những người có mặt để tái hiện cảnh núi non.
+Họa gia Vương Huy được nhà vua giao trọng trách chỉ đạo bộ tranh. Ông không đi theo đoàn xa giá; ông dựng lại cảnh từ nhật ký triều đình, bản đồ và lời kể của những người có mặt. Phía sau ông còn có cả một nhóm họa sĩ, phụ trách nhân vật, kiến trúc và phong cảnh.
 
-Đằng sau nét bút của Vương Huy còn có cả một nhóm họa sĩ, mỗi người đảm nhiệm một phần: nhân vật, kiến trúc hay phong cảnh.
+Một hành trình có thật, được tái hiện qua bàn tay những người không chứng kiến tất cả những gì họ vẽ.
 
-Một hành trình có thật, được tái dựng bởi những người không trực tiếp chứng kiến tất cả những gì họ vẽ.
-
-Trước hết, Vương Huy phải hoàn thành những bản phác thảo trên giấy, đúng với kích thước của cuộn tranh. Chúng được trình lên hoàng đế để chuẩn y.
-Chỉ sau cái gật đầu ấy, lụa quý và những màu khoáng mới được cấp để thực hiện bản chính.
+Trước khi lên lụa, những bản phác thảo đúng kích thước phải được trình hoàng đế chuẩn y. Chỉ sau cái gật đầu ấy, lụa quý và màu khoáng mới được cấp phát.
 
 Ở đây, màu sắc đến sau sự chuẩn thuận của nhà vua.
 
+Gần mười bốn mét lụa, nén lại chặng đường khoảng ba mươi dặm, từ Tế Nam đến ngọn Thái Sơn linh thiêng.
 
-
-Gần mười bốn mét lụa, nén lại chặng đường khoảng ba mươi dặm, từ tường thành Tế Nam đến ngọn Thái Sơn linh thiêng.
-
-Với các hoàng đế Trung Hoa, Thái Sơn không chỉ là một ngọn núi. Từ hàng thế kỷ trước, nơi đây đã gắn với nghi lễ tế trời, một nghi thức biểu thị tính chính thống của bậc quân vương.
+Với các hoàng đế Trung Hoa, Thái Sơn không chỉ là một ngọn núi. Nơi đây gắn với nghi lễ tế trời, biểu thị tính chính thống của bậc quân vương.
 
 Khang Hy đã đến Thái Sơn, nhưng không thực hiện nghi lễ ấy.
 
-Dẫu vậy, theo nghiên cứu của Columbia, chính chuyến viếng thăm và việc lưu lại nó trong tranh đã mang một ý nghĩa chính trị sâu xa: vị hoàng đế người Mãn Châu muốn được nhìn nhận như một quân vương theo truyền thống Hán.
+Theo nghiên cứu của Columbia, chuyến viếng thăm vẫn mang một thông điệp chính trị: vị hoàng đế người Mãn Châu muốn được nhìn nhận như một quân vương thuộc truyền thống chính trị Hán.
 
-Bởi vậy, Thái Sơn không chỉ là điểm kết của hành trình. Nó còn là nơi Khang Hy gửi gắm một tuyên ngôn về chính danh của mình.
+Thái Sơn vì thế không chỉ khép lại hành trình. Nó còn là nơi Khang Hy gửi gắm tuyên ngôn về chính danh của mình.
 
-Khi hoàn thành, những cuộn tranh được cất trong một kho riêng, cùng với bản đồ và chân dung hoàng đế. Chúng không được trưng bày cho công chúng; rất ít người có cơ hội nhìn thấy.
+Khi hoàn thành, những cuộn tranh được cất trong một kho riêng cùng bản đồ và chân dung hoàng đế. Không dành cho công chúng, rất ít người có cơ hội nhìn thấy.
 
-Một lời tuyên bố về quyền lực, được tạo ra để lưu truyền cho hậu thế, nhưng gần như không dành cho người đương thời.
+Một lời tuyên bố về quyền lực, nhưng gần như không có khán giả đương thời.
 
-Hơn sáu mươi năm sau, cháu nội Khang Hy là hoàng đế Càn Long cũng noi theo ông, thực hiện những chuyến tuần du phương Nam và cho thực hiện bộ tranh mười hai cuộn của riêng mình.
-Với các hoàng đế nhà Thanh, hành trình ấy không chỉ được ghi lại. Nó còn trở thành một cách để mỗi vị vua lưu lại hình ảnh của chính mình cho lịch sử.
+Hơn sáu mươi năm sau, cháu nội Khang Hy là hoàng đế Càn Long cũng noi gương ông, thực hiện những chuyến tuần du phương Nam và cho thực hiện bộ tranh mười hai cuộn.
+
 Ngày nay, Bảo tàng Metropolitan lưu giữ một cuộn tranh của Khang Hy và hai cuộn của Càn Long.
 
 Lụa nào cũng có mép.
-Những gì được đưa vào tranh cho ta thấy điều người ta muốn lưu giữ. Nhưng những gì bị bỏ lại ngoài mép lụa đôi khi cũng quan trọng không kém.
+
+Những gì được đưa vào tranh cho thấy điều người ta muốn lưu giữ. Nhưng những gì nằm ngoài mép lụa đôi khi cũng quan trọng không kém.
+
 Bởi một bức tranh không chỉ kể lại những gì đã diễn ra. Nó còn cho thấy người tạo ra nó muốn hậu thế nhìn thấy điều gì.
 
-Nếu một ngày trong đời bạn được người khác dựng lại từ nhật ký và lời kể của những người xung quanh, bạn muốn họ giữ lại điều gì, và bỏ đi điều gì?
+Nếu một ngày trong đời bạn được người khác dựng lại từ nhật ký và lời kể, bạn muốn họ giữ lại điều gì, và bỏ đi điều gì?
 
-Objects of Asia. Mỗi cổ vật, một điều ít ai để ý
-Theo dõi kênh để tiếp tục khám phá những câu chuyện ẩn sau các hiện vật.
+Objects of Asia. Mỗi cổ vật, một điều ít ai để ý. Theo dõi kênh để tiếp tục khám phá những câu chuyện ẩn sau các hiện vật.
 ```
 
 ## 5. Quét `CH-17`
@@ -115,26 +111,25 @@ Theo dõi kênh để tiếp tục khám phá những câu chuyện ẩn sau cá
 | Ẩn dụ từ hiện vật, không từ thiên nhiên chung chung | Chất liệu (lụa, màu khoáng, mép lụa), cách làm (nháp trình vua rồi mới tô màu), nơi cất (kho), người làm (họa gia không có mặt); không có ẩn dụ gió, sông, núi, ánh sáng nói chung |
 | Không thêm dữ kiện (`CH-16`) | Mỗi câu tả sự việc trỏ về một F ở mục 2; câu là lời người kể ghi ở mục 6 |
 
-## 5b. Chỗ đã sửa vì trái dữ kiện (so với văn bản owner viết, 2026-11-16)
+## 5b. Chỗ đã sửa so với văn bản owner viết (2026-11-16)
 | Câu của owner | Đã sửa thành | Vì sao |
 | :--- | :--- | :--- |
-| "Riêng ngọn Thái Sơn, ông chưa từng đặt chân tới. Ông phải dựa vào bản đồ và tranh khắc gỗ để tái hiện cảnh núi non." | "Ông không đi theo đoàn xa giá, mà dựa vào nhật ký triều đình, bản đồ và lời kể của những người có mặt để tái hiện cảnh núi non." | Nguồn nói ông không đi theo vua và dựng cảnh từ nhật ký, bản đồ, lời kể (F-43); không nói riêng Thái Sơn và không nêu tranh khắc gỗ |
-| "…rất ít người trong cung có cơ hội nhìn thấy." | "…rất ít người có cơ hội nhìn thấy." | Nguồn nói hầu như không ai xem (F-19), không nói "trong cung" |
-| "…như một quân vương theo truyền thống Hán, chứ không chỉ như một kẻ chinh phục." | bỏ vế "chứ không chỉ như một kẻ chinh phục" | Dự án Met–Columbia nói "một vị vua Trung Hoa lý tưởng" (F-12), không nói "kẻ chinh phục" |
+| "Ông không đi theo đoàn xa giá; riêng cảnh Thái Sơn, ông phải dựa vào bản đồ và tranh khắc gỗ để tái dựng." | "Ông không đi theo đoàn xa giá; ông dựng lại cảnh từ nhật ký triều đình, bản đồ và lời kể của những người có mặt." | Nguồn nói dựng từ nhật ký, bản đồ, lời kể (F-43); không nêu tranh khắc gỗ và không nói riêng Thái Sơn |
+| "Đó là hoàng đế Khang Hy, trong chuyến tuần du…" | "Theo tạp chí Humanities của Hoa Kỳ, đó là hoàng đế Khang Hy, trong chuyến tuần du…" | Người dưới lọng là Khang Hy do bài NEH nói (F-42); phải nêu nguồn (`CH-16`) |
 
 ## 6. Câu giữ theo văn chương nhưng chưa có nguồn đã đọc (owner gạch được)
 | Nhãn | SC | Câu | Loại |
 | :--- | :--- | :--- | :--- |
 | (a) | 1 | "…người ấy chỉ là một chấm nhỏ. Vậy mà mọi thứ trong tranh đều xoay quanh người ấy." | Cách đọc ảnh của người kể (F-52) |
 | (b) | 3 | "…người dựng nên cảnh tượng ấy lại không phải người chứng kiến nó." | Tu từ trên F-43 |
-| (c) | 4 | "Một hành trình có thật, được tái dựng bởi những người không trực tiếp chứng kiến tất cả những gì họ vẽ." | Tu từ; nguồn chỉ nói họa sĩ đội chia việc theo sở trường (F-14, F-43) |
+| (c) | 4 | "Một hành trình có thật, được tái hiện qua bàn tay những người không chứng kiến tất cả những gì họ vẽ." | Tu từ; nguồn chỉ nói họa sĩ đội chia việc theo sở trường (F-14, F-43) |
 | (d) | 5 | "Ở đây, màu sắc đến sau sự chuẩn thuận của nhà vua." | Tu từ trên F-15 |
 | (e) | 6 | "…ngọn Thái Sơn linh thiêng." | Đúng chung |
 | (f) | 7 | "Với các hoàng đế Trung Hoa, Thái Sơn không chỉ là một ngọn núi. Từ hàng thế kỷ trước, nơi đây đã gắn với nghi lễ tế trời…" | Đúng chung; chưa có nguồn đã đọc trong dự án; "Khang Hy đã đến Thái Sơn": nguồn nói "chuyến thăm" (F-17) |
 | (g) | 8 | "…một tuyên ngôn về chính danh của mình." | Diễn giải của học giả (F-12, F-17); câu "ý nghĩa chính trị sâu xa" cũng là diễn giải |
-| (h) | 9 | "…được tạo ra để lưu truyền cho hậu thế, nhưng gần như không dành cho người đương thời." | Gán mục đích; nguồn chỉ nói hầu như không ai thấy (F-19) |
-| (i) | 10 | "…cho thực hiện bộ tranh mười hai cuộn của riêng mình.", "…một cách để mỗi vị vua lưu lại hình ảnh của chính mình cho lịch sử." | Nguồn nói bộ tranh do Từ Dương chỉ đạo, dâng vua mừng thọ (F-31), chưa nói vua đặt; câu sau là diễn giải |
-| (j) | 11 | "Những gì được đưa vào tranh… quan trọng không kém.", "…người tạo ra nó muốn hậu thế nhìn thấy điều gì." | Ý tưởng trung tâm; lời người kể |
+| (h) | 9 | "Một lời tuyên bố về quyền lực, nhưng gần như không có khán giả đương thời." | Tu từ; nguồn chỉ nói hầu như không ai thấy (F-19) |
+| (i) | 10 | "…cũng noi gương ông… và cho thực hiện bộ tranh mười hai cuộn." | Nguồn nói bộ tranh do Từ Dương chỉ đạo, dâng vua mừng thọ (F-31), chưa nói vua đặt; câu sau là diễn giải |
+| (j) | 11 | "Những gì được đưa vào tranh cho thấy điều người ta muốn lưu giữ… quan trọng không kém.", "…người tạo ra nó muốn hậu thế nhìn thấy điều gì." | Ý tưởng trung tâm; lời người kể |
 | (k) | 12 | "Objects of Asia. Mỗi cổ vật, một điều ít ai để ý. Theo dõi kênh để tiếp tục khám phá những câu chuyện ẩn sau các hiện vật." | Lời hứa của kênh đọc thành tiếng; [D-066](../../../../Decisions/D-066_amn8-closing-line-follow-only.md) (owner, 2026-11-11) bỏ lời hứa khỏi giọng đọc vì nghe "cải lương", chỉ còn một lời mời follow; owner viết lại ở đây nên cần owner xác nhận ghi đè D-066 |
 
 ## 7. Assets (asset register)
@@ -159,8 +154,8 @@ Dùng chung sổ `VA` với [bản dài](vi/S2_script_vi.md#7-assets). Bản Sho
 [Storyboard-Short.jpg](Storyboard-Short.jpg): 24 khung (đầu và cuối của 12 cảnh) dựng bằng `video-frame` với gói AMN-8 mới trên một bản sao tạm của `VP-006` có phụ đề ước tính (3,8 âm tiết/giây) và âm nền giả; giây trên khung là **ước tính**, đo lại khi có giọng. Chờ owner duyệt bố cục (D-119).
 
 ## 8c. Việc chờ
-- **Thu lại toàn bộ giọng (owner viết lại khối lời đọc, 2026-11-16):** giọng cũ không còn khớp; thu theo khối ở mục 4 (đã sửa ba chỗ ở mục 5b). Câu nên đọc chậm: câu hỏi cuối và "Lụa nào cũng có mép."
-- **Độ dài:** bản này dài khoảng 3 phút rưỡi, vượt khung Short (D-114) và trần 3 phút của YouTube Shorts; owner quyết cắt hay đổi thành video ngắn riêng.
+- **Thu lại toàn bộ giọng (owner rút gọn khối lời đọc, 2026-11-16):** giọng cũ không còn khớp; thu theo khối ở mục 4 (đã sửa hai chỗ ở mục 5b). Câu nên đọc chậm: câu hỏi cuối và "Lụa nào cũng có mép."
+- **Độ dài:** xem đầu kịch bản; đo khi có giọng.
 - Âm kết thúc mới (owner chê `SFX-05` rồi `SFX-07` nghe dở): owner tạo bằng prompt ở Sound-Design mục 5.
 
 ## 9. Next
