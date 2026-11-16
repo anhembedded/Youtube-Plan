@@ -5,6 +5,7 @@ from abc import ABC, abstractmethod
 from typing import Sequence
 
 from ..models.camera import CameraBox, CameraKey, Crop
+from .easing import Easing
 from .transform import Transform
 
 __all__ = ["Camera", "CameraFactory", "CropPath", "CropPlanner"]
@@ -62,5 +63,6 @@ class CameraFactory(ABC):
     """
 
     @abstractmethod
-    def build(self, keys: Sequence[CameraKey], image_size: tuple[int, int], frame_size: tuple[int, int]) -> Camera:
-        """`keys` are sorted by time; `image_size` is the size of the picture the sampler will receive. `VidkitError` for no keys or unsorted keys."""
+    def build(self, keys: Sequence[CameraKey], image_size: tuple[int, int], frame_size: tuple[int, int], easing: Easing | None = None) -> Camera:
+        """`keys` are sorted by time; `image_size` is the size of the picture the sampler will receive. `easing` joins the keys in place of the factory's own (a pan of several keys
+        that must not stop at each one asks for a linear easing). `VidkitError` for no keys or unsorted keys."""

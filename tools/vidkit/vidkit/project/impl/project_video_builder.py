@@ -6,7 +6,7 @@ import json
 from pathlib import Path
 
 from vidkit.audio import BelowVoiceBedPlanner, Cue, LevelMeter, SceneAligner, SceneSpan, ScriptVoiceReader, SubtitleReader
-from vidkit.core import CameraBox, CameraFactory, CameraKey, Composition, FootageSource, FrameBlender, ImageSampler, Loudness, Picture, Registry, SmoothStep, SoundCue, VidkitError
+from vidkit.core import CameraBox, CameraFactory, CameraKey, Composition, FootageSource, FrameBlender, ImageSampler, LinearEasing, Loudness, Picture, Registry, SmoothStep, SoundCue, VidkitError
 from vidkit.fx import SourceLineLayer, SubtitleLayer, TextLayer
 from vidkit.niche import ImageSource
 from vidkit.scene import Join, Layer, LayeredScene, Scene, Scheduler, SequentialScene
@@ -145,7 +145,15 @@ class ProjectVideoBuilder(VideoBuilder):
         if late is not None:
             raise VidkitError(f"the keys of camera {name} are not in time order: key {late + 1} ({keys[late].time:.2f} s) comes before key {late} ({keys[late - 1].time:.2f} s) once the cues of the voice are resolved "
                               "(the camera would go back and forth between them)", scene=scope.name, fix="change the `plus` of the keys so each one is later than the one before, or reorder them (VK-62)")
-        return self._cameras.build(keys, picture.image.size, scope.size)
+        return self._cameras.build(keys, picture.image.size, scope.size, self._ease(name, spec, scope))
+
+    @staticmethod
+    def _ease(name: str, spec: dict, scope: SceneScope):
+        """`"ease": "linear"` joins the keys of a camera at one steady speed (a long pan through several keys does not stop at each); `"smooth"` or nothing keeps the factory's own."""
+        word = spec.get("ease", "smooth")
+        if word not in ("smooth", "linear"):
+            raise VidkitError(f"camera {name} has `ease` {word!r}", scene=scope.name, fix='write "linear" or "smooth"')
+        return LinearEasing() if word == "linear" else None
 
     def _frame_layers(self, spec: dict, scope: SceneScope, span: SceneSpan, cues: list[Cue]) -> list[Layer]:
         whole = (0.0, scope.seconds + 1.0)       # a layer lasts one second past its scene, so it is still there while the next scene fades in (the join is 0.5 s)

@@ -25,10 +25,10 @@ class PlannedCameraFactory(CameraFactory):
     def __init__(self, planner: CropPlanner, easing: Easing) -> None:
         self._planner, self._easing = planner, easing
 
-    def build(self, keys: Sequence[CameraKey], image_size: tuple[int, int], frame_size: tuple[int, int]) -> Camera:
+    def build(self, keys: Sequence[CameraKey], image_size: tuple[int, int], frame_size: tuple[int, int], easing: Easing | None = None) -> Camera:
         if not keys:
             raise VidkitError("a camera needs at least one key", fix="give the camera at least one key")
         if any(b.time < a.time for a, b in zip(keys, keys[1:])):
             raise VidkitError("camera keys are not sorted by time", fix="sort the keys by time")
         crops = [CropKey(k.time, self._planner.plan(k.box, image_size, frame_size)) for k in keys]
-        return ImageCamera(FixedPointCropPath(crops, self._easing), image_size, frame_size)
+        return ImageCamera(FixedPointCropPath(crops, easing or self._easing), image_size, frame_size)
