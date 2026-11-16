@@ -92,7 +92,7 @@ Mỗi cảnh là một mục con `### SC-n` với bốn dòng: **Lời đọc**,
 - **Dữ kiện:** D-062, D-066; chưa nguồn (k)
 
 ## 3. Âm thanh và nhạc (nhạc nền và nhạc kết thúc bắt buộc, D-117)
-Cùng ngôn ngữ âm thanh với bản dài ([Sound-Design](Sound-Design.md)): ba lớp (nền, chi tiết, điểm nhấn), giọng đọc đi đầu (`CH-11`), nhạc −26 đến −32 dB dưới giọng, không trống. Tiếng động dùng lại `SFX-34` đến `SFX-47` đã có file (owner chọn take bằng tai); bản Short không dùng `SFX-47`.
+Cùng ngôn ngữ âm thanh với bản dài ([Sound-Design](Sound-Design.md)): ba lớp (nền, chi tiết, điểm nhấn), giọng đọc đi đầu (`CH-11`), nhạc −18 đến −26 dB dưới giọng, mặc định −22 ([D-132](../../../../Decisions/D-132_amn8-background-music-louder.md)), không trống. Tiếng động dùng lại `SFX-34` đến `SFX-47` đã có file (owner chọn take bằng tai); bản Short không dùng `SFX-47`.
 
 ### Cảnh 1
 - **Nhạc:** `BGM-01` −30 dB, vào cùng gió

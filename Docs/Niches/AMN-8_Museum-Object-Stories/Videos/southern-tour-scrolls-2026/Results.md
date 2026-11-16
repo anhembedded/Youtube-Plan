@@ -26,6 +26,7 @@ Phiên bản đã kiểm: `produce/VP-006_vi/build/southern-tour-scrolls-2026-vi
 
 | Phiên bản | SHA-256 (12) | Ngày | Kết luận | Chặn / Cao / Thấp | Tóm tắt |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| Bản dựng 2026-11-16, nhạc 22 dB dưới giọng (D-132); số đo: −14,7 LUFS, đỉnh −1,3 dBTP | `e0da96bd7d35` | 2026-11-16 | Sẵn sàng cho owner xem điện thoại | `0 / 0 / 0` | Chỉ đổi mức nhạc và đích đỉnh thật; các mục khác như dòng dưới |
 | Bản dựng 2026-11-16 (sau sửa dòng nguồn SC-9, SC-10) | `5968b3b486c5` | 2026-11-16 | Sẵn sàng cho owner xem điện thoại, sau khi dựng lại chất lượng final | `0 / 1 / 3` | Số đo đạt; sửa hai dòng nguồn sai; giọng đọc ghi "AI" đã được owner xác nhận |
 
 Số đo (probe, mọi khung hình): loudness −14,6 LUFS và đỉnh −1,0 dBTP đạt; không khoảng lặng từ 0,8 giây trong lời đọc; không khung đen; không hình đứng từ 1,5 giây (đoạn đứng yên dài nhất 1 giây); lọc chớp sáng đạt; âm và hình dài bằng nhau (176,40 giây); 38,7 MiB (dưới 50 MiB, D-028); không dấu C2PA.

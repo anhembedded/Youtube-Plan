@@ -90,11 +90,11 @@ class TestPackLoader(unittest.TestCase):
             self.assertIn("fix:", str(cm.exception))
 
     def test_the_amn_8_pack_carries_what_the_code_used_to_hold(self):
-        """VK-36 (D-077): the pack of AMN-8 gives back the numbers the commands carried before: still picture 3 s, floor 26, 50 MiB cap, focus 0.5, -14 LUFS, the
+        """VK-36 (D-077): the pack of AMN-8 gives back the numbers the commands carried before: still picture 3 s, floor 26, 50 MiB cap, focus 0.5, -14 LUFS, -2.0 dBTP, the
         pauses of the old retime tool, the look of the default theme, and the words of the script template; all four lint rules are on."""
         pack = JsonNichePackLoader(ROOT).load("AMN-8")
         self.assertEqual((pack.lint.still_seconds, pack.lint.luma_floor, pack.lint.source_line, pack.lint.text_overlap), (3.0, 26.0, True, True))
-        self.assertEqual((pack.assets.max_image_bytes, pack.focus_height, pack.loudness.lufs, pack.loudness.true_peak_db), (50 * 1024 * 1024, 0.5, -14.0, -1.5))
+        self.assertEqual((pack.assets.max_image_bytes, pack.focus_height, pack.loudness.lufs, pack.loudness.true_peak_db), (50 * 1024 * 1024, 0.5, -14.0, -2.0))      # true peak target -2.0 since 2026-11-16 (D-132: louder music raised the peak above -1.0 at -1.5); it only tightens
         self.assertEqual((pack.font_family, pack.join.fx, pack.join.seconds), ("BeVietnamPro", "FX-11", 0.5))
         self.assertEqual(pack.theme, Theme(background=(171, 171, 171), accent=(206, 175, 91), paper=(243, 240, 233), ink=(31, 31, 33), accent_deep=(150, 122, 52),
                                            patina=(104, 114, 98), rule=(120, 120, 118), card_style="label", corner_radius=0, panel_opacity=1.0, pulse=False))

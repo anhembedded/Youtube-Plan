@@ -6,7 +6,7 @@
 | Trạng thái | **Thử nghiệm (Trial / Experimental)** — Đánh giá trên Video 06 trước khi mở rộng kênh (`D-065`); AMN-8 dùng nhạc nền ở mọi video từ [D-117](../../../Decisions/D-117_amn8-southern-tour-background-music-required.md) |
 | Thư mục lưu file | `Docs/Resources/Audio/BGM/` |
 | Tích hợp dựng | `.agents/skills/produce-video/scripts/render_lib.py` (`R.music(path, db=-28)`) |
-| Chuẩn kỹ thuật | 48 kHz stereo MP3 · Âm lượng mix: `-26 dB` đến `-30 dB` (dưới giọng đọc `-14 LUFS`) |
+| Chuẩn kỹ thuật | 48 kHz stereo MP3 · Âm lượng mix: `-18 dB` đến `-26 dB`, mặc định `-22 dB` ([D-132](../../../Decisions/D-132_amn8-background-music-louder.md)) (dưới giọng đọc `-14 LUFS`) |
 
 ## 1. Bảng Đăng ký Nhạc nền Chính thức
 

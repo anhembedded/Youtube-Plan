@@ -70,11 +70,11 @@
   },
   "loudness": {
     "lufs": -14.0,
-    "true_peak_db": -1.5
+    "true_peak_db": -2.0
   },
   "bed_below_db": [
     18.0,
-    30.0
+    26.0
   ],
   "focus_height": 0.5,
   "sheet_step": 1.0,
