@@ -14,7 +14,8 @@
   "VA-11": "VA-11_wang-hui-2000.665.2-landscape-leaf-1692.jpg",
   "VA-24": "VA-24_scroll-overview-4-strips.jpg",
   "VA-25": "VA-25_daming-lake-south-gate-2024-cc0.jpg",
-  "VA-26": "VA-26_taishan-cablecars-2004-pd.jpg"
+  "VA-26": "VA-26_taishan-cablecars-2004-pd.jpg",
+  "VA-27": "VA-27_lacquer-box-extended-backdrop.jpg"
  },
  "sound_levels": {
   "SFX-34": -30,
@@ -101,22 +102,46 @@
   },
   {
    "name": "SC-2",
-   "source": "Ảnh: The Metropolitan Museum of Art · 1979.5a–d · Ảnh hiện nay: Wikimedia Commons, Vitsuha, CC0",
+   "source": "Ảnh: The Metropolitan Museum of Art · 1979.5a–d",
    "cameras": {
-    "main": {
+    "a": {
      "picture": "VA-03",
      "keys": [
       {
        "t": 0,
-       "x": 2000,
-       "y": 1500,
-       "w": 1680
+       "x": 2260,
+       "y": 820,
+       "w": 640
+      },
+      {
+       "t": 1.6,
+       "x": 2180,
+       "y": 1895,
+       "w": 1350
+      }
+     ]
+    },
+    "main": {
+     "picture": "VA-01",
+     "ease": "linear",
+     "keys": [
+      {
+       "t": 1.6,
+       "x": 24000,
+       "y": 838,
+       "w": 540
+      },
+      {
+       "t": 6.6,
+       "x": 23500,
+       "y": 791,
+       "w": 549
       },
       {
        "t": "end",
-       "x": 2000,
-       "y": 1500,
-       "w": 1680
+       "x": 23207,
+       "y": 807,
+       "w": 554
       }
      ]
     }
@@ -125,40 +150,33 @@
     {
      "fx": "FX-02",
      "picture": "VA-03",
-     "camera": "main"
+     "camera": "a",
+     "span": [
+      0,
+      1.6
+     ]
     },
     {
-     "fx": "FX-06",
-     "pictures": [
-      "VA-03",
-      "VA-25"
-     ],
-     "boxes": [
-      [
-       540,
-       660,
-       3120,
-       1400
-      ],
-      [
-       150,
-       250,
-       3800,
-       2900
-      ]
-     ],
-     "labels": [
-      "TẾ NAM · TRONG TRANH",
-      "TẾ NAM · NGÀY NAY"
-     ],
-     "margin": 1.05,
-     "push": 0.02,
+     "fx": "FX-02",
+     "picture": "VA-01",
+     "camera": "main",
      "span": [
-      1.0,
-      "end"
+      1.6,
+      10.13
+     ]
+    },
+    {
+     "fx": "FX-23",
+     "labels": [
+      "THÁI SƠN",
+      "TẾ NAM"
      ],
-     "label_gap": 0,
-     "reveal_under": false
+     "span": [
+      1.9,
+      99
+     ],
+     "camera": "main",
+     "picture": "VA-01"
     }
    ],
    "music": {
@@ -173,45 +191,45 @@
    "cameras": {
     "main": {
      "picture": "VA-01",
+     "ease": "linear",
      "keys": [
       {
-       "t": 0,
-       "x": 24000,
-       "y": 838,
-       "w": 540
+       "t": 0.0,
+       "x": 23207,
+       "y": 807,
+       "w": 554
       },
       {
-       "t": 5,
-       "x": 23500,
-       "y": 791,
-       "w": 555
+       "t": 5.0,
+       "x": 22707,
+       "y": 839,
+       "w": 562
       },
       {
-       "t": 10,
-       "x": 23000,
+       "t": 10.0,
+       "x": 22207,
        "y": 831,
        "w": 571
       },
       {
-       "t": 15,
-       "x": 22500,
-       "y": 818,
-       "w": 586
+       "t": 15.0,
+       "x": 21707,
+       "y": 824,
+       "w": 580
       },
       {
-       "t": 20,
-       "x": 22000,
-       "y": 805,
-       "w": 601
+       "t": 20.0,
+       "x": 21207,
+       "y": 816,
+       "w": 588
       },
       {
        "t": "end",
-       "x": 21763,
-       "y": 798,
-       "w": 609
+       "x": 20970,
+       "y": 812,
+       "w": 593
       }
-     ],
-     "ease": "linear"
+     ]
     }
    },
    "layers": [
@@ -229,7 +247,7 @@
       "TẾ NAM"
      ],
      "span": [
-      0.3,
+      0.0,
       99
      ]
     }
@@ -252,27 +270,27 @@
    "cameras": {
     "main": {
      "picture": "VA-01",
+     "ease": "linear",
      "keys": [
       {
-       "t": 0,
-       "x": 21763,
-       "y": 798,
-       "w": 609
+       "t": 0.0,
+       "x": 20970,
+       "y": 812,
+       "w": 593
       },
       {
-       "t": 5,
-       "x": 21263,
-       "y": 784,
-       "w": 624
+       "t": 5.0,
+       "x": 20470,
+       "y": 805,
+       "w": 601
       },
       {
        "t": "end",
-       "x": 20980,
-       "y": 776,
-       "w": 633
+       "x": 20187,
+       "y": 800,
+       "w": 606
       }
-     ],
-     "ease": "linear"
+     ]
     }
    },
    "layers": [
@@ -307,33 +325,33 @@
    "cameras": {
     "main": {
      "picture": "VA-01",
+     "ease": "linear",
      "keys": [
       {
-       "t": 0,
-       "x": 20980,
-       "y": 776,
-       "w": 633
+       "t": 0.0,
+       "x": 20187,
+       "y": 800,
+       "w": 606
       },
       {
-       "t": 5,
-       "x": 20480,
-       "y": 763,
-       "w": 648
+       "t": 5.0,
+       "x": 19687,
+       "y": 792,
+       "w": 615
       },
       {
-       "t": 10,
-       "x": 19980,
-       "y": 749,
-       "w": 664
+       "t": 10.0,
+       "x": 19187,
+       "y": 785,
+       "w": 624
       },
       {
        "t": "end",
-       "x": 19597,
-       "y": 739,
-       "w": 675
+       "x": 18803,
+       "y": 779,
+       "w": 630
       }
-     ],
-     "ease": "linear"
+     ]
     }
    },
    "layers": [
@@ -384,27 +402,27 @@
    "cameras": {
     "main": {
      "picture": "VA-01",
+     "ease": "linear",
      "keys": [
       {
-       "t": 0,
-       "x": 19597,
-       "y": 739,
-       "w": 675
+       "t": 0.0,
+       "x": 18803,
+       "y": 779,
+       "w": 630
       },
       {
-       "t": 5,
-       "x": 19097,
-       "y": 725,
-       "w": 691
+       "t": 5.0,
+       "x": 18303,
+       "y": 771,
+       "w": 639
       },
       {
        "t": "end",
-       "x": 18797,
-       "y": 717,
-       "w": 700
+       "x": 18003,
+       "y": 766,
+       "w": 644
       }
-     ],
-     "ease": "linear"
+     ]
     }
    },
    "layers": [
@@ -463,19 +481,32 @@
    "source": "Ảnh: The Metropolitan Museum of Art · 1979.5a–d · Ảnh hiện nay: Wikimedia Commons, Nat Krause, miền công cộng",
    "cameras": {
     "main": {
-     "picture": "VA-02",
+     "picture": "VA-01",
+     "ease": "linear",
      "keys": [
       {
-       "t": 0,
-       "x": 1500,
-       "y": 686,
-       "w": 770
+       "t": 0.0,
+       "x": 18003,
+       "y": 766,
+       "w": 644
+      },
+      {
+       "t": 5.0,
+       "x": 17503,
+       "y": 759,
+       "w": 653
+      },
+      {
+       "t": 10.0,
+       "x": 17003,
+       "y": 751,
+       "w": 661
       },
       {
        "t": "end",
-       "x": 1500,
-       "y": 686,
-       "w": 700
+       "x": 16580,
+       "y": 745,
+       "w": 669
       }
      ]
     }
@@ -483,7 +514,7 @@
    "layers": [
     {
      "fx": "FX-02",
-     "picture": "VA-02",
+     "picture": "VA-01",
      "camera": "main"
     },
     {
@@ -514,24 +545,38 @@
      "push": 0.0,
      "span": [
       1.0,
-      15.2
-     ]
+      5.03
+     ],
+     "fade_out": 0.5
     },
     {
      "fx": "FX-23",
-     "picture": "VA-01",
-     "view": [
-      5112,
-      7812
-     ],
      "labels": [
       "THÁI SƠN",
       "TẾ NAM"
      ],
      "span": [
       0.3,
-      "end"
+      5.03
+     ],
+     "picture": "VA-01",
+     "view": [
+      5112,
+      7812
      ]
+    },
+    {
+     "fx": "FX-23",
+     "labels": [
+      "THÁI SƠN",
+      "TẾ NAM"
+     ],
+     "span": [
+      5.03,
+      "end"
+     ],
+     "camera": "main",
+     "picture": "VA-01"
     }
    ],
    "music": {
@@ -546,19 +591,38 @@
    "source": "Ảnh: The Metropolitan Museum of Art · 1979.5a–d",
    "cameras": {
     "main": {
-     "picture": "VA-02",
+     "picture": "VA-01",
+     "ease": "linear",
      "keys": [
       {
-       "t": 0,
-       "x": 1400,
-       "y": 1030,
-       "w": 520
+       "t": 0.0,
+       "x": 16580,
+       "y": 745,
+       "w": 669
+      },
+      {
+       "t": 5.0,
+       "x": 16080,
+       "y": 737,
+       "w": 677
+      },
+      {
+       "t": 10.0,
+       "x": 15580,
+       "y": 729,
+       "w": 686
+      },
+      {
+       "t": 15.0,
+       "x": 15080,
+       "y": 721,
+       "w": 695
       },
       {
        "t": "end",
-       "x": 1560,
-       "y": 380,
-       "w": 520
+       "x": 14783,
+       "y": 717,
+       "w": 700
       }
      ]
     }
@@ -566,8 +630,21 @@
    "layers": [
     {
      "fx": "FX-02",
-     "picture": "VA-02",
+     "picture": "VA-01",
      "camera": "main"
+    },
+    {
+     "fx": "FX-23",
+     "labels": [
+      "THÁI SƠN",
+      "TẾ NAM"
+     ],
+     "span": [
+      0.0,
+      "end"
+     ],
+     "camera": "main",
+     "picture": "VA-01"
     }
    ]
   },
@@ -576,25 +653,19 @@
    "source": "Ảnh: The Metropolitan Museum of Art · 1979.5a–d",
    "cameras": {
     "main": {
-     "picture": "VA-04",
+     "picture": "VA-27",
      "keys": [
       {
        "t": 0,
        "x": 2000,
-       "y": 1500,
+       "y": 3555,
        "w": 1688
       },
       {
-       "t": 5.0,
-       "x": 1300,
-       "y": 1700,
-       "w": 1100
-      },
-      {
        "t": "end",
-       "x": 2400,
-       "y": 1350,
-       "w": 1500
+       "x": 2000,
+       "y": 3555,
+       "w": 4000
       }
      ]
     }
@@ -602,7 +673,7 @@
    "layers": [
     {
      "fx": "FX-02",
-     "picture": "VA-04",
+     "picture": "VA-27",
      "camera": "main"
     }
    ],
@@ -689,7 +760,8 @@
        "y": 715,
        "w": 800
       }
-     ]
+     ],
+     "ease": "linear"
     }
    },
    "layers": [
@@ -735,7 +807,7 @@
    "layers": [
     {
      "fx": "FX-02",
-     "picture": "VA-04",
+     "picture": "VA-01",
      "camera": "main"
     },
     {
@@ -777,19 +849,20 @@
    ],
    "cameras": {
     "main": {
-     "picture": "VA-04",
+     "picture": "VA-01",
+     "ease": "linear",
      "keys": [
       {
        "t": 0,
-       "x": 2000,
-       "y": 1500,
-       "w": 1688
+       "x": 12000,
+       "y": 715,
+       "w": 800
       },
       {
        "t": "end",
-       "x": 2000,
-       "y": 1500,
-       "w": 1600
+       "x": 11000,
+       "y": 715,
+       "w": 800
       }
      ]
     }

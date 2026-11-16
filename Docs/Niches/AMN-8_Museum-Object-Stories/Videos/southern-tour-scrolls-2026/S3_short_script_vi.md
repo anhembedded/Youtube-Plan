@@ -332,6 +332,12 @@ Mỗi tài nguyên là một mục con `### VA-nn` với ba dòng: **Tệp**, **
 - **Nguồn:** tự làm từ `VA-01` (đồ họa nhãn bảo tàng)
 - **Giấy phép:** Original graphic
 
+### VA-27 — Hộp sơn mài, nền mở rộng
+Cùng ảnh `VA-04`, thêm nền phía trên và phía dưới để khi máy lùi ra cả ảnh, phần nền hòa màu với ảnh (không có dải xám trống); chỉ nối tiếp nền trơn của ảnh, không thêm vật gì (owner, chat 2026-11-16).
+- **Tệp:** `images/VA-27_lacquer-box-extended-backdrop.jpg` (4000 × 7111)
+- **Nguồn:** tự làm từ `VA-04` (nối tiếp nền trơn, [D-126](../../../../Decisions/D-126_amn8-extend-backdrop-of-small-pictures.md))
+- **Giấy phép:** Original graphic, dựng từ ảnh miền công cộng của The Met
+
 ### VA-11 — Vương Huy, trang tranh 1692, dùng nhỏ
 - **Tệp:** `images/VA-11_wang-hui-2000.665.2-landscape-leaf-1692.jpg`
 - **Nguồn:** The Met `2000.665.2a–p` (SRC-408)

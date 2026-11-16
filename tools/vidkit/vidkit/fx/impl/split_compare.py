@@ -3,7 +3,7 @@ from __future__ import annotations
 
 from PIL import Image, ImageDraw
 
-from vidkit.core import Canvas, Crop, Ctx, ImageSampler, Picture, TextStyle, VidkitError
+from vidkit.core import Canvas, Crop, Ctx, ImageSampler, Picture, PillowCanvas, TextStyle, VidkitError
 
 from ..contracts.overlay import Overlay
 from .drawing import check_box, check_positive, ease
@@ -18,7 +18,7 @@ class SplitCompare(Overlay):
 
     With `real_widths` (the width of each box in centimetres) both halves are drawn at **one scale**: the same number of frame pixels per centimetre, so the
     larger object looks larger; `margin` then applies to the larger one. With `labels` a measuring line with that label is drawn once: under the upper object and over the lower one, so both face the divider and stay clear of the subtitles; however far the push grows the objects,
-    each line and label stays on its own side of the divider, at least `label_gap` (120) reference pixels from it (0 sets the labels from the boxes alone, the first look). `reveal_under` (False brings back the grey background painted before the slide). The measuring lines are drawn once the halves are in place. While the halves slide in, the effect does not paint
+    each line and label stays on its own side of the divider, at least `label_gap` (120) reference pixels from it (0 sets the labels from the boxes alone, the first look). `reveal_under` (False brings back the grey background painted before the slide). `fade_out` (seconds, 0) melts the split into the layer under it over the last seconds of its span. The measuring lines are drawn once the halves are in place. While the halves slide in, the effect does not paint
     the background, so the layer under it shows where they have not reached yet.
 
     >>> SplitCompare(None, None, (0, 0, 10, 10), (0, 0, 10, 10), None, "A | B", (0.0, 2.0)).fx_id
@@ -29,7 +29,7 @@ class SplitCompare(Overlay):
 
     def __init__(self, picture_a: Picture, picture_b: Picture, focus_a: tuple[float, float, float, float], focus_b: tuple[float, float, float, float],
                  sampler: ImageSampler, source: str, span: tuple[float, float], slide: float = 0.6, push: float = 0.05, margin: float = 1.7,
-                 real_widths: tuple[float, float] | None = None, labels: tuple[str, str] | None = None, label_gap: float = 120.0, reveal_under: bool = True) -> None:
+                 real_widths: tuple[float, float] | None = None, labels: tuple[str, str] | None = None, label_gap: float = 120.0, reveal_under: bool = True, fade_out: float = 0.0) -> None:
         check_box(focus_a, "FX-06")
         check_box(focus_b, "FX-06")
         check_positive(slide, "slide", "FX-06")
@@ -41,7 +41,7 @@ class SplitCompare(Overlay):
                 check_positive(width, "real width", "FX-06")
         self._pa, self._pb, self._fa, self._fb, self._sampler = picture_a, picture_b, focus_a, focus_b, sampler
         self._source, self._span, self._slide, self._push, self._margin = source, span, slide, push, margin
-        self._real, self._labels, self._gap, self._reveal = real_widths, labels, label_gap, reveal_under
+        self._real, self._labels, self._gap, self._reveal, self._fade_out = real_widths, labels, label_gap, reveal_under, max(0.0, fade_out)
 
     @property
     def moving(self) -> bool:
@@ -77,6 +77,15 @@ class SplitCompare(Overlay):
         return tuple(size[0] / self.crop(i, half, t).width * (f[2] - f[0]) / self._real[i] for i, f in enumerate((self._fa, self._fb)))
 
     def draw(self, canvas: Canvas, t: float, ctx: Ctx) -> None:
+        left = self._span[1] - t
+        if self._fade_out > 0 and left < self._fade_out:       # the last `fade_out` seconds: the split melts into what lies under it
+            own = PillowCanvas(canvas.size, ctx.theme.background)
+            self._paint(own, t, ctx)
+            canvas.composite(own.image, ease(max(0.0, left) / self._fade_out))
+        else:
+            self._paint(canvas, t, ctx)
+
+    def _paint(self, canvas: Canvas, t: float, ctx: Ctx) -> None:
         w, h = canvas.size
         half = h // 2
         k = w / ctx.theme.reference_width

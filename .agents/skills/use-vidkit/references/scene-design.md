@@ -35,6 +35,8 @@ Mỗi cảnh là một câu trả lời cho: "người xem vừa nghe câu này,
 - Chữ trơn, nhỏ, không hộp (D-121), cỡ khoảng 36 đến 44, một đến hai dòng; kiểm khung hình xem câu có ngắt dòng ở chỗ xấu không (ví dụ tách "BẢO / TÀNG") và chỉnh cỡ hoặc cách viết.
 - Hiện sau vài giây đầu (không che phần toàn cảnh), giữ vài giây rồi mờ đi.
 
+**Ảnh nhỏ hơn khung (nền mở rộng, D-126).** Khi máy lùi ra cho thấy cả một ảnh đối tượng và nó nhỏ hơn khung, đừng để dải màu phẳng quanh ảnh: tự tạo bản mở rộng nền của chính ảnh, không cần hỏi owner. Chỉ nối tiếp nền trơn (nền studio, lụa, giấy), không thêm vật hay chữ; làm thành tài sản mới `VA-nn` ghi "tự làm từ `VA-mm`", cỡ đúng khung đích (ảnh rộng 4000 px trên khung 1080 × 1920 là 4000 × 7111), giữ ảnh gốc. Cách đã dùng cho `VA-27`: lấy vài hàng sát mép, làm mờ ngang, kéo dài ra với độ tối giảm dần, làm mềm đường nối. Mép không trơn thì không tự bịa nền: cắt hoặc giữ dải màu và báo owner. Xem khung thật chỗ nối trước khi giao.
+
 **Người được gọi tên.** Zoom từ ngoài vào: từ cả nhóm hay cả bối cảnh vào đúng người, kết thúc ở người và vật đi cùng. Hiện tên khi giọng đọc tên. Nếu người đó vắng mặt trong hình, cho thấy dấu vết họ để lại (trang đề, ấn, bản nháp) thay vì bịa hình.
 
 **Nơi chốn còn tồn tại ngày nay.** Chia đôi màn hình (`FX-06`): trên là tranh hay ảnh xưa, dưới là ảnh hiện nay, hai chú thích ngắn ("trong tranh", "ngày nay"). Chọn hai khung cùng tỉ lệ và cùng loại chi tiết. Nếu ảnh hiện nay chụp chỗ khác (ví dụ cổng hồ thay cho tường thành), ghi rõ đó là chỗ nào. Không có ảnh đạt thì dùng bản đồ vị trí do bộ công cụ vẽ. Giữ đủ lâu để mắt so hai nửa.

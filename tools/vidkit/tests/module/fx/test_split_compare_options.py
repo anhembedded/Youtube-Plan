@@ -27,6 +27,17 @@ class TestSplitCompareOptions(unittest.TestCase):
         shot = frame(make(reveal_under=False), SPAN[0] + 0.1, under=FlatLayer((10, 200, 10)))
         self.assertNotEqual(shot.getpixel((SIZE[0] - 2, 10)), (10, 200, 10))
 
+    def test_fade_out_blends_the_split_into_the_layer_below_before_its_span_ends(self):
+        """VK-58: with `fade_out` the split melts into what is under it over its last seconds instead of vanishing at once: half way through the fade the vacated pixel is neither the layer below nor the split."""
+        green = (10, 200, 10)
+        layer = make(fade_out=1.0)
+        end = SPAN[1]
+        settled, half, gone = (frame(layer, end - 2.0, under=FlatLayer(green)), frame(layer, end - 0.5, under=FlatLayer(green)), frame(layer, end - 0.01, under=FlatLayer(green)))
+        point = (SIZE[0] // 2, SIZE[1] // 4)
+        self.assertNotEqual(half.getpixel(point), settled.getpixel(point))
+        self.assertNotEqual(half.getpixel(point), green)
+        self.assertLess(sum(abs(a - b) for a, b in zip(gone.getpixel(point), green)), sum(abs(a - b) for a, b in zip(half.getpixel(point), green)))
+
 
 if __name__ == "__main__":
     unittest.main()

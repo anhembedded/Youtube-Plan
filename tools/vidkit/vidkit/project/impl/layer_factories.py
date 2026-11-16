@@ -96,7 +96,7 @@ class SplitFactory(LayerFactory):
             extra["labels"] = tuple(str(v) for v in spec["labels"])
         if "reveal_under" in spec:
             extra["reveal_under"] = bool(spec["reveal_under"])
-        for key in ("slide", "push", "margin", "label_gap"):
+        for key in ("slide", "push", "margin", "label_gap", "fade_out"):
             if key in spec:
                 extra[key] = float(spec[key])
         return SplitCompare(scope.pictures[a], scope.pictures[b], fa, fb, scope.sampler, scope.source, span_of(spec, scope), **extra)
