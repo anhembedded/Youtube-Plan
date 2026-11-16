@@ -17,8 +17,9 @@ class SplitCompare(Overlay):
     the bottom layer; the source line names both pictures.
 
     With `real_widths` (the width of each box in centimetres) both halves are drawn at **one scale**: the same number of frame pixels per centimetre, so the
-    larger object looks larger; `margin` then applies to the larger one. With `labels` a measuring line with that label is drawn once: under the upper object and over the lower one, so both face the divider and stay clear of the subtitles. The measuring lines are drawn once
-    the halves are in place.
+    larger object looks larger; `margin` then applies to the larger one. With `labels` a measuring line with that label is drawn once: under the upper object and over the lower one, so both face the divider and stay clear of the subtitles; however far the push grows the objects,
+    each line and label stays on its own side of the divider, at least `120` reference pixels from it. The measuring lines are drawn once the halves are in place. While the halves slide in, the effect does not paint
+    the background, so the layer under it shows where they have not reached yet.
 
     >>> SplitCompare(None, None, (0, 0, 10, 10), (0, 0, 10, 10), None, "A | B", (0.0, 2.0)).fx_id
     'FX-06'
@@ -81,7 +82,8 @@ class SplitCompare(Overlay):
         k = w / ctx.theme.reference_width
         move = 1 - ease((t - self._span[0]) / self._slide)
         sizes = ((w, half), (w, h - half))
-        canvas.fill(ctx.theme.background)
+        if move <= 0:                  # while the halves slide in, what is under the effect shows where they have not reached yet (no empty grey frame, video 06)
+            canvas.fill(ctx.theme.background)
         for i, (picture, origin) in enumerate(((self._pa, 0), (self._pb, half))):
             canvas.paste(self._sampler.sample(picture, self.crop(i, sizes[i], t), sizes[i]), (round((-w if i == 0 else w) * move), origin))
         line = Image.new("RGBA", (w, h), (0, 0, 0, 0))
@@ -100,6 +102,7 @@ class SplitCompare(Overlay):
             left, right = (x0 - crop.left) * scale, (x1 - crop.left) * scale
             above = i == 1
             y = origin + ((y0 if above else y1) - crop.top) * scale + (-36 if above else 36) * k
+            y = max(y, half + 120 * k) if above else min(y, half - 120 * k)       # the push grows the objects toward the divider: keep each label on its own side of it (video 06)
             draw.line([(left, y), (right, y)], fill=colour, width=thick)
             for x in (left, right):
                 draw.line([(x, y - cap), (x, y + cap)], fill=colour, width=thick)

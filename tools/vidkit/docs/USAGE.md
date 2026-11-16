@@ -146,6 +146,7 @@ Ví dụ đầy đủ: `produce/VP-001_en/scenes.json` của video 07. Khung:
 | FX-19 (thẻ nguồn, VK-70) | `category` (`testimony`, `record`, `photo`, `today`), `text` (chi tiết nguồn), `country` (nước xuất xứ), `badge` (nhãn loại nguồn, mặc định theo category), `y` (0.08), `x` (vùng an toàn trái), `size` (36, CR-2 đảm bảo cỡ chữ tối thiểu) |
 | FX-20 (dòng định vị, VK-70) | `text` (địa danh và thời gian), `align` (`center` hoặc `left`), `y` (0.12), `x`, `size` (42, CR-2 đảm bảo cỡ chữ tối thiểu) |
 | FX-22 (chú thích hiện vật, VK-74) | `name`; tùy chọn `lines` (các dòng bên dưới tên: bảo tàng và thành phố, số hiệu, nguồn ảnh), `span`, `top` (0.105, phần chiều cao khung của vạch trên cùng); chữ trơn ở lề trái, không hộp |
+| FX-23 (mini map, VK-75) | `camera` (camera của cảnh, như FX-02), `picture` (ảnh dài cần thu nhỏ); tùy chọn `labels` (hai tên: đầu trái, đầu phải của dải), `span` (nơi mini map hiện; bên ngoài là tắt), `width` (0,8, phần chiều rộng khung), `top` (0,078, phần chiều cao khung của mép trên dải); khung vàng đi theo camera |
 | FX-21 (thẻ kết hồ sơ, VK-73) | `title`; tùy chọn `eyebrow`, `subtitle`, `fields` (danh sách `[nhãn, giá trị]`), `museum`, `credit`, `promise` (dòng cam kết của kênh), `follow` (chữ trên thanh Follow), `bottom` (0.93, phần chiều cao khung của đáy thanh); chữ ≥ 40 px dọc, ≥ 32 px ngang |
 | FX-14 (phụ đề) | tự thêm theo kiểu phụ đề; `highlight` tô từ đang nói |
 

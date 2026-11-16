@@ -64,10 +64,10 @@
      "fx": "FX-03",
      "camera": "main",
      "box": [
-      2150,
-      610,
-      2450,
-      900
+      2100,
+      580,
+      2500,
+      920
      ],
      "span": [
       7.0,
@@ -168,12 +168,6 @@
   {
    "name": "SC-3",
    "source": "Ảnh: The Metropolitan Museum of Art · 1979.5a–d",
-   "title": {
-    "text": "TRANG ĐỀ CHỮ HÁN Ở ĐẦU CUỘN BA",
-    "at": 0.3,
-    "size": 44,
-    "until": 4.0
-   },
    "cameras": {
     "main": {
      "picture": "VA-01",
@@ -182,7 +176,13 @@
        "t": 0,
        "x": 27400,
        "y": 715,
-       "w": 800
+       "w": 1300
+      },
+      {
+       "t": 4.0,
+       "x": 27300,
+       "y": 715,
+       "w": 1300
       },
       {
        "t": "end",
@@ -198,6 +198,28 @@
      "fx": "FX-02",
      "picture": "VA-01",
      "camera": "main"
+    },
+    {
+     "fx": "FX-22",
+     "name": "Trang đề chữ Hán ở đầu cuộn ba",
+     "span": [
+      0.3,
+      4.0
+     ],
+     "top": 0.075
+    },
+    {
+     "fx": "FX-23",
+     "camera": "main",
+     "picture": "VA-01",
+     "labels": [
+      "THÁI SƠN",
+      "TẾ NAM"
+     ],
+     "span": [
+      4.0,
+      "end"
+     ]
     }
    ],
    "music": {
@@ -239,6 +261,19 @@
      "fx": "FX-02",
      "picture": "VA-01",
      "camera": "main"
+    },
+    {
+     "fx": "FX-23",
+     "camera": "main",
+     "picture": "VA-01",
+     "labels": [
+      "THÁI SƠN",
+      "TẾ NAM"
+     ],
+     "span": [
+      0.3,
+      "end"
+     ]
     }
    ],
    "music": {
@@ -274,6 +309,19 @@
      "fx": "FX-02",
      "picture": "VA-01",
      "camera": "main"
+    },
+    {
+     "fx": "FX-23",
+     "camera": "main",
+     "picture": "VA-01",
+     "labels": [
+      "THÁI SƠN",
+      "TẾ NAM"
+     ],
+     "span": [
+      0.3,
+      "end"
+     ]
     }
    ],
    "music": {
@@ -339,6 +387,19 @@
      "span": [
       0.0,
       5.0
+     ]
+    },
+    {
+     "fx": "FX-23",
+     "camera": "main",
+     "picture": "VA-01",
+     "labels": [
+      "THÁI SƠN",
+      "TẾ NAM"
+     ],
+     "span": [
+      5.0,
+      "end"
      ]
     }
    ],
@@ -474,10 +535,16 @@
        "w": 1688
       },
       {
+       "t": 5.0,
+       "x": 1250,
+       "y": 1760,
+       "w": 900
+      },
+      {
        "t": "end",
-       "x": 2000,
-       "y": 1500,
-       "w": 1688
+       "x": 2500,
+       "y": 1250,
+       "w": 1100
       }
      ]
     }
@@ -580,6 +647,19 @@
      "fx": "FX-02",
      "picture": "VA-01",
      "camera": "main"
+    },
+    {
+     "fx": "FX-23",
+     "camera": "main",
+     "picture": "VA-01",
+     "labels": [
+      "THÁI SƠN",
+      "TẾ NAM"
+     ],
+     "span": [
+      0.3,
+      "end"
+     ]
     }
    ],
    "music": {
@@ -597,12 +677,7 @@
       1
      ]
     }
-   ],
-   "title": {
-    "text": "Bạn muốn họ giữ lại điều gì, và bỏ đi điều gì?",
-    "at": 22.0,
-    "size": 44
-   }
+   ]
   },
   {
    "name": "SC-12",

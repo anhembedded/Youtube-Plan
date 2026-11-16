@@ -9,6 +9,7 @@ from .models.track import TRACK_KINDS, Track
 from .impl.cards import InfoCard, QuestionCard, TwoLayerCard
 from .impl.dateline import Dateline
 from .impl.end_card import EndCard
+from .impl.mini_map import MiniMap
 from .impl.object_caption import ObjectCaption
 from .impl.detail_grid import DetailGrid
 from .impl.footage_layer import FootageLayer
@@ -33,5 +34,5 @@ from .impl.timeline import Timeline
 from .impl.track_animation import TrackAnimation
 from .impl.transitions import SoftOpen, Wipe
 
-__all__ = ["CARD_STYLES", "CardLine", "CardPainter", "Dateline", "DetailGrid", "EndCard", "FootageLayer", "GridCell", "ImageLayer", "InfoCard", "LabelCardPainter", "Loupe", "MapJourney", "MapPlate", "MicroPush", "Motion", "ObjectCaption", "Overlay", "PanTiltReveal", "PanelCardPainter", "QuestionCard", "RidgeSnapper", "RulerTimeline", "ScaleBracket", "SoftOpen",
+__all__ = ["CARD_STYLES", "CardLine", "CardPainter", "Dateline", "DetailGrid", "EndCard", "FootageLayer", "GridCell", "ImageLayer", "InfoCard", "LabelCardPainter", "Loupe", "MapJourney", "MapPlate", "MicroPush", "MiniMap", "Motion", "ObjectCaption", "Overlay", "PanTiltReveal", "PanelCardPainter", "QuestionCard", "RidgeSnapper", "RulerTimeline", "ScaleBracket", "SoftOpen",
            "SOURCE_CATEGORIES", "SourceLineLayer", "SourceTag", "SplitCompare", "SubtitleLayer", "Spotlight", "TextLayer", "TRACK_KINDS", "Timeline", "Track", "TrackAnimation", "TrackSnapper", "TwoLayerCard", "Wipe"]

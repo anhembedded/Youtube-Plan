@@ -4,55 +4,15 @@ from __future__ import annotations
 import dataclasses
 
 from vidkit.core import DictRegistry, MapSource, Registry, Theme, VidkitError
-from vidkit.fx import (CARD_STYLES, CardLine, CardPainter, Dateline, DetailGrid, EndCard, FootageLayer, GridCell, Timeline, ImageLayer, InfoCard, LabelCardPainter, Loupe, MapJourney, MapPlate, MicroPush, ObjectCaption, PanTiltReveal, PanelCardPainter, QuestionCard, RidgeSnapper, RulerTimeline, ScaleBracket, SourceTag, SplitCompare, Spotlight, Track, TrackAnimation, TwoLayerCard)
+from vidkit.fx import (CardPainter, DetailGrid, FootageLayer, GridCell, Timeline, ImageLayer, InfoCard, LabelCardPainter, Loupe, MapJourney, MapPlate, MicroPush, PanTiltReveal, QuestionCard, RidgeSnapper, RulerTimeline, ScaleBracket, SplitCompare, Spotlight, Track, TrackAnimation, TwoLayerCard)
 from vidkit.scene import Layer
 
 from ..contracts.video_builder import LayerFactory
 from ..models.video_build import SceneScope
+from .caption_factories import DatelineFactory, EndCardFactory, MiniMapFactory, ObjectCaptionFactory, SourceTagFactory
+from .factory_helpers import box_of, card_line, need, span_of, two_of
 
-__all__ = ["BracketFactory", "CardFactory", "DatelineFactory", "EndCardFactory", "FootageFactory", "GridFactory", "JourneyFactory", "LoupeFactory", "ObjectCaptionFactory", "PanFactory", "PushFactory", "SpotlightFactory", "SplitFactory", "SourceTagFactory", "TimelineFactory", "TrackFactory", "standard_layer_registry"]
-
-
-def need(spec: dict, key: str, scope: SceneScope):
-    """The value of `key` in the entry, or a VidkitError that names the scene and the effect."""
-    if key not in spec:
-        raise VidkitError(f"the {spec.get('fx', 'effect')} entry has no `{key}`", scene=scope.name, fix=f"add `{key}` to the entry")
-    return spec[key]
-
-
-def card_line(item, scope: SceneScope) -> str | CardLine:
-    """A line of a card: a plain string, `"---"` (a divider) or `{"text": "...", "style": "title|strong|body|accent|rule"}`; a wrong style is a VidkitError naming the scene."""
-    if isinstance(item, str):
-        return CardLine("", "rule") if item.strip() == "---" else item
-    if not isinstance(item, dict) or item.get("style", "strong") not in CARD_STYLES:
-        raise VidkitError(f"a card line must be a string or {{\"text\", \"style\"}} with a style of {', '.join(CARD_STYLES)}: {item!r}", scene=scope.name,
-                          fix='write the line as "text" or {"text": "...", "style": "title"}')
-    return CardLine(str(item.get("text", "")), item.get("style", "strong"))
-
-
-def span_of(spec: dict, scope: SceneScope) -> tuple[float, float]:
-    """`span` of an entry as scene seconds; the whole scene and the overlap with the next one when it is not given."""
-    start, end = spec.get("span", [0, scope.seconds + 1.0])      # by default the effect lasts through the join into the next scene
-    return (scope.at(start), scope.at(end))
-
-
-def two_of(spec: dict, scope: SceneScope, key: str) -> tuple:
-    """The two values of `key` (the two pictures of FX-06 and FX-16); another count is a VidkitError that names the scene, not a bare ValueError.
-
-    >>> two_of.__name__
-    'two_of'
-    """
-    value = need(spec, key, scope)
-    if not isinstance(value, (list, tuple)) or len(value) != 2:
-        raise VidkitError(f"the {spec.get('fx', 'effect')} entry needs exactly two `{key}`, got {value!r}", scene=scope.name, fix=f"write two `{key}`, the one above and the one below")
-    return tuple(value)
-
-
-def box_of(spec: dict, scope: SceneScope, key: str = "box") -> tuple[float, float, float, float]:
-    box = need(spec, key, scope)
-    if len(box) != 4:
-        raise VidkitError(f"`{key}` needs four numbers (x0, y0, x1, y1)", scene=scope.name, fix="write the box in picture pixels")
-    return tuple(float(v) for v in box)
+__all__ = ["BracketFactory", "CardFactory", "DatelineFactory", "EndCardFactory", "FootageFactory", "GridFactory", "JourneyFactory", "LoupeFactory", "MiniMapFactory", "ObjectCaptionFactory", "PanFactory", "PushFactory", "SpotlightFactory", "SplitFactory", "SourceTagFactory", "TimelineFactory", "TrackFactory", "standard_layer_registry"]
 
 
 class PushFactory(LayerFactory):
@@ -306,67 +266,6 @@ class TimelineFactory(LayerFactory):
                              minor_step=minor_step, y=y)
 
 
-class SourceTagFactory(LayerFactory):
-    """FX-19: `{"fx": "FX-19", "category": "record", "text": "NARA Record Group 472", "country": "HOA KỲ"}`.
-
-    >>> SourceTagFactory().make.__name__
-    'make'
-    """
-
-    def make(self, spec: dict, scope: SceneScope) -> Layer:
-        cat = need(spec, "category", scope)
-        text = need(spec, "text", scope)
-        country = str(spec.get("country", ""))
-        badge = spec.get("badge")
-        y = float(spec.get("y", 0.08))
-        x = float(spec["x"]) if "x" in spec else None
-        size = int(spec.get("size", 36))
-        return SourceTag(cat, text, span_of(spec, scope), country=country, badge=badge, y=y, x=x, size=size)
-
-
-class DatelineFactory(LayerFactory):
-    """FX-20: `{"fx": "FX-20", "text": "VỊNH BẮC BỘ · ĐÊM 2 THÁNG 8, 1964"}`.
-
-    >>> DatelineFactory().make.__name__
-    'make'
-    """
-
-    def make(self, spec: dict, scope: SceneScope) -> Layer:
-        text = need(spec, "text", scope)
-        y = float(spec.get("y", 0.12))
-        x = float(spec["x"]) if "x" in spec else None
-        size = int(spec.get("size", 42))
-        align = str(spec.get("align", "center"))
-        return Dateline(text, span_of(spec, scope), y=y, x=x, size=size, align=align)
-
-
-class ObjectCaptionFactory(LayerFactory):
-    """FX-22: `{"fx": "FX-22", "name": "Nam tuần đồ", "lines": ["Bảo tàng Metropolitan, New York", "Số hiệu 1979.5a–d · Ảnh từ bảo tàng"], "span": [0.3, 7.5], "top": 0.105}`: the object's name and
-    the lines under it at the top left, plain text without a box (D-121).
-
-    >>> ObjectCaptionFactory().make.__name__
-    'make'
-    """
-
-    def make(self, spec: dict, scope: SceneScope) -> Layer:
-        extra = {"top": float(spec["top"])} if "top" in spec else {}
-        return ObjectCaption(str(need(spec, "name", scope)), span_of(spec, scope), tuple(str(x) for x in spec.get("lines", ())), **extra)
-
-
-class EndCardFactory(LayerFactory):
-    """FX-21: `{"fx": "FX-21", "title": "NAM TUẦN ĐỒ", "eyebrow": "HỒ SƠ BẢO TÀNG", "subtitle": "...", "fields": [["TÁC GIẢ", "Vương Huy"]], "museum": "...", "credit": "...", "promise": "...", "follow": "Follow Objects of Asia"}`.
-
-    >>> EndCardFactory().make.__name__
-    'make'
-    """
-
-    def make(self, spec: dict, scope: SceneScope) -> Layer:
-        fields = [(str(a), str(b)) for a, b in spec.get("fields", ())]
-        keys = {k: str(spec[k]) for k in ("eyebrow", "subtitle", "museum", "credit", "promise", "follow") if k in spec}
-        extra = {"bottom": float(spec["bottom"])} if "bottom" in spec else {}
-        return EndCard(str(need(spec, "title", scope)), span_of(spec, scope), fields=fields, **keys, **extra)
-
-
 CARDS = (("FX-07", InfoCard), ("FX-09", QuestionCard), ("FX-10", TwoLayerCard))
 
 
@@ -379,7 +278,7 @@ def standard_layer_registry(theme: Theme | None = None, map_source: MapSource | 
     registry = DictRegistry()
     for fx_id, factory in (("FX-01", PushFactory), ("FX-02", PanFactory), ("FX-03", SpotlightFactory), ("FX-04", BracketFactory), ("FX-05", LoupeFactory),
                            ("FX-06", SplitFactory), ("FX-15", TimelineFactory), ("FX-16", GridFactory), ("FX-17", FootageFactory),
-                           ("FX-18", TrackFactory), ("FX-19", SourceTagFactory), ("FX-20", DatelineFactory), ("FX-21", EndCardFactory), ("FX-22", ObjectCaptionFactory)):
+                           ("FX-18", TrackFactory), ("FX-19", SourceTagFactory), ("FX-20", DatelineFactory), ("FX-21", EndCardFactory), ("FX-22", ObjectCaptionFactory), ("FX-23", MiniMapFactory)):
         registry.register(fx_id, factory)
     registry.register("FX-08", lambda: JourneyFactory(map_source))
     painter = LabelCardPainter() if theme and theme.card_style == "label" else None

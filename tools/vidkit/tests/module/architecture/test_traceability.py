@@ -58,6 +58,8 @@ class TestTraceability(unittest.TestCase):
 KNOWN_DEFECTS = {
     "Vietnamese finding stopped video-make when its output was redirected on Windows (video 06, 2026-11-13)": ("test_regression_vietnamese_findings_print_when_output_is_redirected_on_windows", None),
     "video-make stopped with an AttributeError because the namespace it gave to the subtitle step lacked the new --clips option (video 06, 2026-11-16)": ("test_regression_the_arguments_video_make_gives_to_the_subtitles_hold_every_option_of_the_command", None),
+    "split compare labels ran into one blot while both halves pushed in toward the divider (video 06 VP-006 SC-7, owner's review, 2026-11-16)": ("test_regression_split_compare_labels_stay_on_their_side_of_the_divider_while_the_halves_push_in", None),
+    "split compare painted the grey background first, so the frame was empty grey while the halves slid in (video 06 VP-006 SC-7, owner's review, 2026-11-16)": ("test_regression_split_compare_shows_the_layer_below_while_the_halves_slide_in", None),
     "caption shown while the voice was still silent, before its words (video 06, 2026-11-13)": ("test_regression_a_caption_does_not_show_during_the_pause_before_its_words", None),
     "camera keys written in the voice's order came out of time order and the camera went back and forth (video 06, 2026-11-13)": ("test_regression_camera_keys_that_come_out_of_time_order_are_an_error_not_a_back_and_forth", None),
     "caption left with no time when two boundaries moved to the end of one pause (independent review, 2026-11-13)": ("test_regression_pauses_close_together_never_leave_a_caption_with_no_time", None),

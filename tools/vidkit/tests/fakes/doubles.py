@@ -5,7 +5,7 @@ from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont
 
-from vidkit.core import Canvas, Composition, Ctx, FontSource, FootageClip, FootageSource, MapSource, MediaFacts, Picture, Reporter, RoleFontSource, Theme
+from vidkit.core import Affine, Camera, Canvas, Composition, Crop, Ctx, FontSource, FootageClip, FootageSource, MapSource, MediaFacts, Picture, Reporter, RoleFontSource, Theme
 from vidkit.core import PillowTextRenderer
 from vidkit.niche import ImageSource
 from vidkit.project import Clock
@@ -266,3 +266,16 @@ class FakeMapSource(MapSource):
     def features(self, dataset: str) -> list[dict]:
         return self._data.get(dataset, [])
 
+
+
+class FakeCamera(Camera):
+    """A camera that moves in a straight line: its crop starts at `left` and the left edge changes by `speed` picture pixels per second."""
+
+    def __init__(self, left: float = 0.0, speed: float = 0.0, width: float = 100.0, top: float = 0.0) -> None:
+        self._left, self._speed, self._width, self._top = left, speed, width, top
+
+    def crop_at(self, t):
+        return Crop(self._left + self._speed * t, self._top, self._width)
+
+    def transform_at(self, t):
+        return Affine.translate(0.0, 0.0)

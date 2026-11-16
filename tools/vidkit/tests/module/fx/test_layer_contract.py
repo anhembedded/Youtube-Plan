@@ -3,10 +3,10 @@ import unittest
 from PIL import Image
 
 from tests.contracts import check_samples
-from tests.fakes.doubles import FakeMapSource, flat_footage, make_ctx, make_picture
+from tests.fakes.doubles import FakeCamera, FakeMapSource, flat_footage, make_ctx, make_picture
 from vidkit.core import PillowCanvas
 from vidkit.core import CameraBox, CameraKey, FocusCropPlanner, PaddedLanczosSampler, PlannedCameraFactory
-from vidkit.fx import (Dateline, EndCard, ObjectCaption, DetailGrid, FootageLayer, GridCell, ImageLayer, InfoCard, Loupe, MapJourney, MapPlate, PanTiltReveal, QuestionCard, RulerTimeline, ScaleBracket, SourceLineLayer, SourceTag, SplitCompare, Spotlight, SubtitleLayer,
+from vidkit.fx import (Dateline, EndCard, MiniMap, ObjectCaption, DetailGrid, FootageLayer, GridCell, ImageLayer, InfoCard, Loupe, MapJourney, MapPlate, PanTiltReveal, QuestionCard, RulerTimeline, ScaleBracket, SourceLineLayer, SourceTag, SplitCompare, Spotlight, SubtitleLayer,
                        TextLayer, Timeline, TwoLayerCard, Track, TrackAnimation)
 from vidkit.core import PillowFrameBlender, SmoothStep
 from vidkit.scene import Crossfade, DissolveLayer, FnLayer, Layer
@@ -31,6 +31,7 @@ SAMPLES = {ImageLayer: lambda: ImageLayer(make_picture(), SPAN, "The Met"), Text
            SourceTag: lambda: SourceTag("record", "NARA Record Group 472", SPAN, "HOA KỲ"),
            Dateline: lambda: Dateline("VỊNH BẮC BỘ · ĐÊM 2 THÁNG 8, 1964", SPAN),
            EndCard: lambda: EndCard("Nam tuần đồ", SPAN, fields=[("Tác giả", "Vương Huy")], follow="Follow"),
+           MiniMap: lambda: MiniMap(FakeCamera(left=100, speed=10, width=100), make_picture(800, 60), SPAN, labels=("A", "B")),
            ObjectCaption: lambda: ObjectCaption("Nam tuần đồ", SPAN, lines=["Bảo tàng Metropolitan, New York"]),
            Timeline: lambda: Timeline([("ca. 5th c. BCE", "this sword"), ("19th century", "later swords")], SPAN, figure=("2,000+", "YEARS")),
            RulerTimeline: lambda: RulerTimeline(SPAN, 1680, 1780, title="Timeline", events=[{"year": 1698, "label": "1698", "note": "Met"}]),

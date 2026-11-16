@@ -9,9 +9,9 @@ from pathlib import Path
 
 from PIL import Image, ImageDraw
 
-from tests.fakes.doubles import FakeFootageClip, make_ctx, make_picture
+from tests.fakes.doubles import FakeCamera, FakeFootageClip, make_ctx, make_picture
 from vidkit.core import (CameraBox, CameraKey, FocusCropPlanner, PaddedLanczosSampler, PillowCanvas, PillowFrameBlender, PlannedCameraFactory, SmoothStep)
-from vidkit.fx import (Dateline, EndCard, ObjectCaption, ImageLayer, InfoCard, Loupe, MapJourney, MicroPush, PanTiltReveal, QuestionCard, ScaleBracket, SoftOpen, SourceTag, SplitCompare, Spotlight,
+from vidkit.fx import (Dateline, EndCard, ObjectCaption, ImageLayer, InfoCard, Loupe, MapJourney, MicroPush, MiniMap, PanTiltReveal, QuestionCard, ScaleBracket, SoftOpen, SourceTag, SplitCompare, Spotlight,
                        SubtitleLayer, Timeline, TwoLayerCard, Wipe, DetailGrid, FootageLayer, GridCell, Track, TrackAnimation)
 from vidkit.scene import Crossfade
 
@@ -22,6 +22,7 @@ CAM = PlannedCameraFactory(FocusCropPlanner(0.5, SIZE[1]), SmoothStep()).build(
     [CameraKey(0.0, CameraBox(200, 150, 300)), CameraKey(4.0, CameraBox(230, 150, 200))], PIC.image.size, SIZE)
 BOX = (120, 120, 280, 180)
 T = 2.0
+SCROLL = make_picture(1400, 70, rect=(300, 10, 420, 60), colour=(60, 90, 160))          # a long low picture for the mini map (FX-23)
 
 
 def archive_film() -> FakeFootageClip:
@@ -79,6 +80,7 @@ def cases() -> dict[str, tuple]:
         "FX-19": (frame_of(base(), SourceTag("record", "NARA Record Group 472", SPAN, "HOA KỲ")), frame_of(base())),
         "FX-20": (frame_of(base(), Dateline("VỊNH BẮC BỘ · ĐÊM 2 THÁNG 8, 1964", SPAN)), frame_of(base())),
         "FX-21": (frame_of(base(), EndCard("Short sword", SPAN, eyebrow="Museum record", fields=[("Date", "5th c. BCE")], museum="The Met", follow="Follow")), frame_of(base())),
+        "FX-23": (frame_of(base(), MiniMap(FakeCamera(left=700, speed=-100, width=280), SCROLL, SPAN, labels=("L", "R"))), frame_of(base())),
         "FX-22": (frame_of(base(), ObjectCaption("Short sword", SPAN, lines=["The Met, New York", "No. 1979.5a · Museum photo"])), frame_of(base())),
         "FX-16": (frame_of(DetailGrid(PIC, BOX, OTHER, [GridCell(BOX, "ROBE", 0.5), GridCell((250, 60, 380, 200), "HEAD", 1.0), GridCell((240, 50, 390, 210), "EAR", 1.5),
                                                         GridCell((0, 0, 400, 300), "WHOLE", 5.0, 1.05)], sampler(), "A | B", SPAN)), frame_of(base())),
