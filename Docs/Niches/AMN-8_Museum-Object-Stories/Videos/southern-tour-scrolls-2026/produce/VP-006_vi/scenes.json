@@ -552,16 +552,6 @@
      "follow": "Follow Objects of Asia"
     }
    ],
-   "sfx": [
-    {
-     "id": "SFX-05",
-     "at": 1.2
-    },
-    {
-     "id": "SFX-07",
-     "at": 1.7
-    }
-   ],
    "cameras": {
     "main": {
      "picture": "VA-04",
@@ -581,7 +571,12 @@
      ]
     }
    },
-   "subtitles": false
+   "subtitles": false,
+   "music": {
+    "id": "BGM-12",
+    "below_db": 28,
+    "fade": 2.0
+   }
   }
  ],
  "voice_mean_db": -18.9
