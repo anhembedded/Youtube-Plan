@@ -124,6 +124,8 @@ Owner (chat, 2026-11-15): *"phần nhạc nền là phải có nhé"*, và có n
 | 34 đến 36 | `BGM-03`, từ −34 lên −27 dB | vào ở "Nhìn bề ngoài"; **đỉnh ở "những câu chuyện đã được lựa chọn"**; hạ còn −38 dB dưới "Có lẽ vì thế" | Cảm xúc dâng rồi lắng để nghe câu hỏi |
 | 37 | `BGM-03`, −38 dB, hạ dần | mờ ra hết trong câu hỏi cuối; im 3 s sau "mép lụa" | Câu hỏi mở: không kết luận bằng cao trào |
 
+**Nhạc kết thúc theo ý owner (chat, 2026-11-16): vấn vương, lịch sử, kết không trọn (hợp âm treo, không giải quyết).** `SFX-05` và `SFX-07` bị owner chê nghe dở; thay bằng `BGM-12` (bản chính) hoặc `BGM-13` (bản thay), 30 giây do owner tạo, chạy qua cảnh cuối và thẻ kết, nhạc nền tắt dần cuối; owner nghe chọn bản. **Prompt đã dùng (Music):** *"Documentary end-title cue, slow and haunting: solo cello and sparse solo piano, a gentle rising two-note phrase that stops before it resolves, ends on an open suspended chord left hanging, faint plucked-string overtones, intimate stone-hall reverb, slow decay into silence. Historical, nostalgic, restrained; no percussion, no string ensemble, no synthesizer, no voices, no final resolving chord."* Ngoại lệ `CH-11` (hai tiếng kết bắt buộc) cho video này theo lời owner; ghi vào kênh nếu owner muốn áp cho mọi video.
+
 **Nhạc kết thúc (tiêu chí có sẵn: BGM README mục 2.4, Outro README mục 2.2, `CH-9`, `CH-11`):**
 1. Nhạc nền hạ dần để nhường trọn câu mời follow ("Follow để cùng khám phá hiện vật tiếp theo.") và thẻ bảo tàng hai lớp; không giữ nhạc đầy tới khi thẻ hiện.
 2. Thẻ hiện vật hai lớp giữ 3 đến 4 giây (`CH-9`), cùng `SFX-05` rồi `SFX-07` (một nốt piano mềm và một hài âm cello xa, vang cho tới im; bắt buộc ở cuối mọi video AMN-8, `CH-11`). `SFX-07` chính là âm kết thúc của phim.

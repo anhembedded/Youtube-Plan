@@ -2,7 +2,7 @@
 
 | Trường | Giá trị |
 | :--- | :--- |
-| Phiên bản | 1.4 (2026-11-15): thêm `BGM-08` đến `BGM-11` cho AMN-13 (owner tạo theo prompt ở Storyboard-0.3 mục 5.2, D-100) · 1.3 (2026-11-11): Lưu và lập chỉ mục thêm 2 bản Ancient Kingdom Soundtrack `BGM-06`, `BGM-07` (tứ tấu dây & sáo gỗ) · 1.2: `BGM-02..05` · 1.1: `BGM-01` |
+| Phiên bản | 1.5 (2026-11-16): thêm `BGM-12`, `BGM-13` (nhạc kết thúc vấn vương, kết không trọn, do owner tạo, D-100) · 1.4 (2026-11-15): thêm `BGM-08` đến `BGM-11` cho AMN-13 (owner tạo theo prompt ở Storyboard-0.3 mục 5.2, D-100) · 1.3 (2026-11-11): Lưu và lập chỉ mục thêm 2 bản Ancient Kingdom Soundtrack `BGM-06`, `BGM-07` (tứ tấu dây & sáo gỗ) · 1.2: `BGM-02..05` · 1.1: `BGM-01` |
 | Trạng thái | **Thử nghiệm (Trial / Experimental)** — Đánh giá trên Video 06 trước khi mở rộng kênh (`D-065`); AMN-8 dùng nhạc nền ở mọi video từ [D-117](../../../Decisions/D-117_amn8-southern-tour-background-music-required.md) |
 | Thư mục lưu file | `Docs/Resources/Audio/BGM/` |
 | Tích hợp dựng | `.agents/skills/produce-video/scripts/render_lib.py` (`R.music(path, db=-28)`) |
@@ -23,6 +23,8 @@
 | **`BGM-09`** | `BGM-09_tense-build.mp3` | Căng, dâng dần, không trống (cue căng: SC-2); không trống, không lời | 30 s gốc, nối vòng | `-28 dB` | **Sẵn sàng (chưa nghe chọn)** · Prompt: [Storyboard-0.3 mục 5.2](../../../Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/gulf-of-tonkin-1964/Storyboard-0.3.md) |
 | **`BGM-10`** | `BGM-10_office-night.mp3` | Phòng làm việc đêm, nhịp thưa (cue Washington: SC-4 cuối); không trống, không lời | 30 s gốc, nối vòng | `-28 dB` | **Sẵn sàng (chưa nghe chọn)** · Prompt: [Storyboard-0.3 mục 5.2](../../../Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/gulf-of-tonkin-1964/Storyboard-0.3.md) |
 | **`BGM-11`** | `BGM-11_reflective-end.mp3` | Hồi tưởng, kết mở (cue kết: SC-6); không trống, không lời | 30 s gốc, nối vòng | `-28 dB` | **Sẵn sàng (chưa nghe chọn)** · Prompt: [Storyboard-0.3 mục 5.2](../../../Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/gulf-of-tonkin-1964/Storyboard-0.3.md) · có thêm `_take2`, `_take3` (tên gốc `BGM-11-music`, `BGM-11-music-2`: owner xác nhận là bản của cue nào) |
+| **`BGM-12`** | `BGM-12_unresolved-afterimage.mp3` | Nhạc kết thúc: vấn vương, lịch sử, hợp âm treo không giải quyết; không trống, không lời | 30,0 s | `-28 dB` | **Sẵn sàng (chưa nghe chọn)** · AMN-8 cue kết (thẻ kết, Short cuộn Nam tuần); prompt ở [Sound-Design mục 5](../../../Niches/AMN-8_Museum-Object-Stories/Videos/southern-tour-scrolls-2026/Sound-Design.md) |
+| **`BGM-13`** | `BGM-13_unanswered-archive.mp3` | Nhạc kết thúc: bản thay thế của `BGM-12`, tiếng to hơn (đỉnh −5 dB) | 30,0 s | `-28 dB` | **Sẵn sàng (chưa nghe chọn)** · cùng prompt, bản khác |
 
 ## 2. Tiêu chuẩn Kỹ thuật Mix Nhạc nền (BGM Standard)
 
