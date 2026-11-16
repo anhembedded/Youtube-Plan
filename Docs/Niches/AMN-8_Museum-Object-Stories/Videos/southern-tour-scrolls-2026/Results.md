@@ -7,7 +7,7 @@
 | Hiện vật chính | *Nam tuần đồ*, cuộn ba của Khang Hy, The Metropolitan Museum of Art, mã `1979.5a–d` |
 | Bản kịch bản | [S3_short_script_vi.md](S3_short_script_vi.md) bản 0.3 (kịch bản của owner, 12 cảnh) |
 | Ai điền | Owner báo số phút sau mỗi khâu của mình; trợ lý ghi ngay. Thời gian máy chạy trợ lý ghi riêng |
-| Next step | Owner xem bản dựng chất lượng final trên điện thoại (cổng nghiệm thu), xác nhận cách ghi giọng đọc trên thẻ kết, rồi đăng |
+| Next step | Owner xem bản dựng chất lượng final trên điện thoại (cổng nghiệm thu), quyết độ dài, rồi đăng |
 
 Chỉ ghi số đo thật; ước tính ghi rõ là ước tính.
 
@@ -26,7 +26,7 @@ Phiên bản đã kiểm: `produce/VP-006_vi/build/southern-tour-scrolls-2026-vi
 
 | Phiên bản | SHA-256 (12) | Ngày | Kết luận | Chặn / Cao / Thấp | Tóm tắt |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| Bản dựng 2026-11-16 (sau sửa dòng nguồn SC-9, SC-10) | `5968b3b486c5` | 2026-11-16 | Sẵn sàng cho owner xem điện thoại, sau khi dựng lại chất lượng final | `0 / 2 / 3` | Số đo đạt; sửa hai dòng nguồn sai; còn một việc owner xác nhận về thẻ kết |
+| Bản dựng 2026-11-16 (sau sửa dòng nguồn SC-9, SC-10) | `5968b3b486c5` | 2026-11-16 | Sẵn sàng cho owner xem điện thoại, sau khi dựng lại chất lượng final | `0 / 1 / 3` | Số đo đạt; sửa hai dòng nguồn sai; giọng đọc ghi "AI" đã được owner xác nhận |
 
 Số đo (probe, mọi khung hình): loudness −14,6 LUFS và đỉnh −1,0 dBTP đạt; không khoảng lặng từ 0,8 giây trong lời đọc; không khung đen; không hình đứng từ 1,5 giây (đoạn đứng yên dài nhất 1 giây); lọc chớp sáng đạt; âm và hình dài bằng nhau (176,40 giây); 38,7 MiB (dưới 50 MiB, D-028); không dấu C2PA.
 
@@ -34,8 +34,8 @@ Số đo (probe, mọi khung hình): loudness −14,6 LUFS và đỉnh −1,0 dB
 - Dòng nguồn SC-10 ghi `1984.16a–c` trong lúc hình là cuộn `1979.5a–d` của Khang Hy (IM-6, IM-7): đã ghi cả hai mã.
 - Dòng nguồn SC-9 chưa nói nền hộp được mở rộng thêm (AX-8): đã ghi "nền mở rộng" ([D-126](../../../../Decisions/D-126_amn8-extend-backdrop-of-small-pictures.md)).
 
-**Cao còn mở (chờ owner)**
-- Thẻ kết ghi "Giọng đọc: AI" (PO-1, D-048, D-127: bỏ dòng này nếu giọng do owner thu). Trợ lý không biết giọng của 12 clip là giọng tổng hợp hay giọng owner thu, nên không tự đổi.
+**Đã xác nhận (cao)**
+- Thẻ kết ghi "Giọng đọc: AI": owner xác nhận giọng của 12 clip là giọng tổng hợp (chat 2026-11-16), giữ nguyên dòng này (PO-1, D-048, D-127); `Publish-Pack.md` đã ghi "Giọng đọc AI".
 
 **Thấp**
 - Dòng nguồn SC-1 viết tiếng Anh, các cảnh sau tiếng Việt (RE-9).
