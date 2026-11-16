@@ -43,17 +43,17 @@
 ## 5. Output
 | File or place | Change |
 | :--- | :--- |
-| `.agents/skills/produce-video/SKILL.md`, `.agents/skills/use-vidkit/SKILL.md`, `.agents/HANDOVER.md` | Bỏ `FX-09`; luật bản đồ [D-126](../../../../Docs/Decisions/D-126_map-generation-assistant-boundary.md); bỏ dải số SFX |
+| `.agents/skills/produce-video/SKILL.md`, `.agents/skills/use-vidkit/SKILL.md`, `.agents/HANDOVER.md` | Bỏ `FX-09`; luật bản đồ [D-128](../../../../Docs/Decisions/D-128_map-generation-assistant-boundary.md); bỏ dải số SFX |
 | `Docs/Niches/AMN-8_Museum-Object-Stories/Channel/Visual-Effects-Checklist.md`, `Editorial-and-Trust.md` | Lan [D-121](../../../../Docs/Decisions/D-121_amn8-on-screen-text-plain-small-no-boxes.md) |
 | `.agents/rules/document-rules.md` | Dòng `SFX-01`: một nhà dùng chung toàn dự án `Docs/Resources/Audio/SFX/` |
-| `Docs/Decisions/D-126_map-generation-assistant-boundary.md` | Quyết định ranh giới tạo bản đồ của trợ lý |
+| `Docs/Decisions/D-128_map-generation-assistant-boundary.md` | Quyết định ranh giới tạo bản đồ của trợ lý |
 
 ## 6. Verification
 - CR-1: Chạy `grep` trên `.agents/` và `Channel/` của AMN-8: các dòng chứa `FX-07`, `FX-09` đều là dòng ghi chú không dùng theo D-121 hoặc giải thích thay thế bằng chữ trơn nhỏ / thẻ kết FX-21.
-- CR-2: Đã ghi nhận quyết định D-126; cả 4 file (`use-vidkit/SKILL.md`, `produce-video/SKILL.md`, `HANDOVER.md`, `Video-Workflow.md`) đều trỏ về D-126 và D-022 với cùng một quy tắc phân định rõ ràng.
+- CR-2: Đã ghi nhận quyết định D-128; cả 4 file (`use-vidkit/SKILL.md`, `produce-video/SKILL.md`, `HANDOVER.md`, `Video-Workflow.md`) đều trỏ về D-128 và D-022 với cùng một quy tắc phân định rõ ràng.
 - CR-3: `grep "SFX-0[0-9]\.\.SFX" .agents/` trả về rỗng (0 kết quả). Dòng `SFX-01` trong `document-rules.md` đã chốt nhà chính là `Docs/Resources/Audio/SFX/README.md`.
 - Tiêu chí 4: `check_docs.py` chạy qua 575 file Markdown với exit code 0; dự án `VP-006_vi` qua `vidkit video-build --lint-only` không lỗi.
 
 ## Notes (written when done)
-- Quyết định D-126 đã giải quyết triệt để sự mâu thuẫn giữa câu cấm chung "Never make a map yourself" và quy trình tạo bản đồ Natural Earth tự động. Cơ chế kiểm tra D-022 và cổng duyệt Storyboard D-119 đảm bảo an toàn tuyệt đối trước khi dựng cut.
+- Quyết định D-128 đã giải quyết triệt để sự mâu thuẫn giữa câu cấm chung "Never make a map yourself" và quy trình tạo bản đồ Natural Earth tự động. Cơ chế kiểm tra D-022 và cổng duyệt Storyboard D-119 đảm bảo an toàn tuyệt đối trước khi dựng cut.
 - Loại bỏ hoàn toàn mâu thuẫn giữa hướng dẫn cũ bắt dùng thẻ hộp `FX-09` và quyết định D-121 của owner cấm thẻ hộp che tranh.

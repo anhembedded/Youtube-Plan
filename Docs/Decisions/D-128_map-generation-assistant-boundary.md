@@ -1,4 +1,4 @@
-# D-126 — Thống nhất ranh giới tạo bản đồ: trợ lý được dùng công cụ nội bộ tuân thủ D-022, owner duyệt trên storyboard
+# D-128 — Thống nhất ranh giới tạo bản đồ: trợ lý được dùng công cụ nội bộ tuân thủ D-022, owner duyệt trên storyboard
 
 **Scope:** Mọi ngách có dùng bản đồ địa lý; bổ sung quy định ranh giới tự chủ của trợ lý và quy trình sản xuất video (`produce-video`, `use-vidkit`, `Video-Workflow`)
 **Date:** 2026-11-16
@@ -30,6 +30,6 @@ Cần phân định rõ: việc gì trợ lý được làm tự động, và đ
 4. **Không nhầm lẫn với tư liệu bên thứ ba:** Quy định *"Never make a voice, or use unverified third-party assets"* tiếp tục áp dụng nghiêm ngặt cho giọng đọc (owner tự thu hoặc chọn dịch vụ AI voice được duyệt) và tư liệu hình ảnh bên thứ ba (D-113). Bản đồ tự sinh từ công cụ nội bộ tuân thủ D-022 không bị coi là vi phạm.
 
 ## 4. Consequences
-- Sửa câu mâu thuẫn trong `.agents/skills/use-vidkit/SKILL.md`, `.agents/skills/produce-video/SKILL.md`, `.agents/HANDOVER.md` §1 và `Video-Workflow.md` bước 4 để dẫn chiếu về D-126.
+- Sửa câu mâu thuẫn trong `.agents/skills/use-vidkit/SKILL.md`, `.agents/skills/produce-video/SKILL.md`, `.agents/HANDOVER.md` §1 và `Video-Workflow.md` bước 4 để dẫn chiếu về D-128.
 - Loại bỏ mâu thuẫn PRB-2 của EPIC-015B.
 - Ảnh hưởng: D-022, D-119, R-15, EPIC-015B.

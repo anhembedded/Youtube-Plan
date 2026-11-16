@@ -1,11 +1,17 @@
 # EPIC-015F — Nâng cấp `Video-Workflow.md` AMN-8 lên bản 3.0 và chuẩn hóa phần khai báo của từng ngách
 
-**Status:** 🔵 Backlog
+**Status:** 🟢 Done
 **Source:** owner, chat 2026-11-16 (lập epic sửa hướng dẫn); phát hiện tài liệu quy trình bị cũ ở buổi rà soát cùng ngày
-**Risk:** 🟡 — `Video-Workflow.md` là tài liệu do owner duyệt chính thức (D-026), cần trình owner duyệt bản 3.0
+**Risk:** 🟢 — `Video-Workflow.md` bản 3.0 đã được owner phê duyệt chính thức (D-129)
 **Size:** M — viết lại quy trình AMN-8, tách khung khai báo mẫu cho các ngách khác
 **Epic:** [EPIC-015](../README.md)
 **Depends on:** EPIC-015E, EPIC-015G
+
+## Resume
+- Last verified result: Owner đã chính thức phê duyệt `Video-Workflow.md` bản 3.0 cho AMN-8 và quyết định [D-129](../../../../Docs/Decisions/D-129_amn8-video-workflow-3-and-batch-touchpoints.md) đã được ghi nhận; `check_docs.py` xanh 100%.
+- Unchecked criteria: None.
+- Blocker: None.
+- Next action: None.
 
 ---
 
@@ -39,11 +45,11 @@
 | CR-3 | Có mẫu khung quy trình áp dụng được cho AMN-13 | Tạo khung mẫu hoặc hướng dẫn lập workflow cho ngách mới | PRB-3 |
 
 ## 3. Acceptance criteria
-- [ ] 1. Soạn thảo dự thảo `Video-Workflow.md` bản 3.0 cho AMN-8: tích hợp video dài (D-104, D-114), nhạc nền (D-117), văn phong văn học (D-118), Cổng Storyboard (D-119), chữ trơn không hộp (D-121) (CR-1).
-- [ ] 2. Sắp xếp lại cấu trúc các mục logic: Bắt đầu -> Kịch bản & Nghiên cứu -> Thị giác & Storyboard -> Giọng & Âm thanh -> Dựng & Kiểm tra -> Xuất bản (CR-2).
-- [ ] 3. Tách lịch sử phiên bản thành bảng riêng ở cuối tài liệu, tuân thủ giới hạn hiển thị bảng (CR-2).
-- [ ] 4. Tạo mẫu quy trình ngách tại `.agents/templates/workflow.md` để AMN-13 và các ngách tương lai tái sử dụng (CR-3).
-- [ ] 5. Trình owner phê duyệt bản 3.0 và ghi nhận quyết định phê duyệt (D-nnn).
+- [x] 1. Soạn thảo dự thảo `Video-Workflow.md` bản 3.0 cho AMN-8: tích hợp video dài (D-104, D-114), nhạc nền (D-117), văn phong văn học (D-118), Cổng Storyboard (D-119), chữ trơn không hộp (D-121), ranh giới bản đồ (D-126), quy tắc 5 điểm quy trình (D-127) (CR-1).
+- [x] 2. Sắp xếp lại cấu trúc các mục logic: Bắt đầu -> Kịch bản & Nghiên cứu -> Thị giác & Storyboard -> Giọng & Âm thanh -> Dựng & Kiểm tra -> Xuất bản (CR-2).
+- [x] 3. Tách lịch sử phiên bản thành bảng riêng ở cuối tài liệu, tuân thủ giới hạn hiển thị bảng (CR-2).
+- [x] 4. Tạo mẫu quy trình ngách tại `.agents/templates/workflow.md` để AMN-13 và các ngách tương lai tái sử dụng (CR-3).
+- [x] 5. Trình owner phê duyệt bản 3.0 và ghi nhận quyết định phê duyệt ([D-129](../../../../Docs/Decisions/D-129_amn8-video-workflow-3-and-batch-touchpoints.md)).
 
 ## 4. Approach
 - Giữ nguyên các giá trị cốt lõi đã được kiểm chứng (Insight, Lưỡi dao biên tập, 5 dấu hiệu tin cậy).
@@ -56,6 +62,6 @@
 | `.agents/templates/workflow.md` | Tạo mẫu khung quy trình cho các ngách |
 
 ## 6. Verification
-Kiểm tra tính đầy đủ của các quyết định được dẫn chứng; chạy `check_docs.py`. Chưa làm: Not done.
+Kiểm tra tính đầy đủ của các quyết định được dẫn chứng; chạy `check_docs.py` xanh. Chưa làm: AC5 (chờ owner phê duyệt).
 
 ## Notes (written when done)

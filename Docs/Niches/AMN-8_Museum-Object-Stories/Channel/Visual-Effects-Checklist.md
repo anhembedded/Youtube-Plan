@@ -3,9 +3,9 @@
 | Trường | Giá trị |
 | :--- | :--- |
 | **Mã tài liệu** | `CH-15` (Bổ sung bộ tiêu chuẩn kênh AMN-8, sau `CH-14`) |
-| **Phiên bản** | 1.1 (2026-11-16): Bỏ yêu cầu dùng thẻ hộp `FX-07` và `FX-09` theo quyết định [D-121](../../../Decisions/D-121_amn8-on-screen-text-plain-small-no-boxes.md); chữ trên hình là chữ trơn nhỏ, không hộp; ghi nhận ranh giới bản đồ theo [D-126](../../../Decisions/D-126_map-generation-assistant-boundary.md) · 1.0 (2026-11-11) |
+| **Phiên bản** | 1.1 (2026-11-16): Bỏ yêu cầu dùng thẻ hộp `FX-07` và `FX-09` theo quyết định [D-121](../../../Decisions/D-121_amn8-on-screen-text-plain-small-no-boxes.md); chữ trên hình là chữ trơn nhỏ, không hộp; ghi nhận ranh giới bản đồ theo [D-128](../../../Decisions/D-128_map-generation-assistant-boundary.md) · 1.0 (2026-11-11) |
 | **Trạng thái** | **Chính thức (Official)** — Bắt buộc áp dụng cho mọi kịch bản và bản dựng video ngắn |
-| **Quy định gốc** | [`Editorial-and-Trust.md`](Editorial-and-Trust.md) (`AX-12`, `CH-8`, `CH-11`), Quyết định [`D-029`](../../../Decisions/D-029_subtitles-lower-focal-point-higher.md), [`D-033`](../../../Decisions/D-033_trust-signals-and-c2pa.md), [`D-057`](../../../Decisions/D-057_amn8-video06-crowned-buddha-altarpiece.md), [`D-121`](../../../Decisions/D-121_amn8-on-screen-text-plain-small-no-boxes.md), [`D-126`](../../../Decisions/D-126_map-generation-assistant-boundary.md) |
+| **Quy định gốc** | [`Editorial-and-Trust.md`](Editorial-and-Trust.md) (`AX-12`, `CH-8`, `CH-11`), Quyết định [`D-029`](../../../Decisions/D-029_subtitles-lower-focal-point-higher.md), [`D-033`](../../../Decisions/D-033_trust-signals-and-c2pa.md), [`D-057`](../../../Decisions/D-057_amn8-video06-crowned-buddha-altarpiece.md), [`D-121`](../../../Decisions/D-121_amn8-on-screen-text-plain-small-no-boxes.md), [`D-128`](../../../Decisions/D-128_map-generation-assistant-boundary.md) |
 | **Mục đích** | Chuẩn hóa danh mục 10 hiệu ứng thị giác kỹ thuật cao ("wow", điện ảnh, chuẩn bảo tàng); cung cấp bảng kiểm chi tiết từng giây khi viết timeline kịch bản; **triệt tiêu hoàn toàn hiện tượng hình đứng yên ("dead picture / frozen screen")** |
 
 ---

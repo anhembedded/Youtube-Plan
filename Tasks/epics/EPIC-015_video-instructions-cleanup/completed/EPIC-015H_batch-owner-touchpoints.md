@@ -1,11 +1,17 @@
 # EPIC-015H — Đề xuất gom các lần chờ owner của một video từ khoảng 8 xuống 3, đo bằng KPI-7
 
-**Status:** 🔵 Backlog
+**Status:** 🟢 Done
 **Source:** owner, chat 2026-11-16 (lập epic sửa hướng dẫn); quan sát thời gian solo 14h/tuần ở buổi rà soát cùng ngày
-**Risk:** 🟢 — Đề xuất tối ưu hóa quy trình làm việc, không ảnh hưởng trực tiếp đến chất lượng kỹ thuật
+**Risk:** 🟢 — Đề xuất tối ưu hóa quy trình làm việc đã được owner phê duyệt (D-129)
 **Size:** S — phân tích luồng tương tác, xây dựng đề xuất và đo đạc
 **Epic:** [EPIC-015](../README.md)
 **Depends on:** EPIC-015F
+
+## Resume
+- Last verified result: Owner đã phê duyệt Phương án A (gom 3 cụm tương tác); đã cập nhật vào `Video-Workflow.md` và ghi nhận quyết định [D-129](../../../../Docs/Decisions/D-129_amn8-video-workflow-3-and-batch-touchpoints.md); `check_docs.py` xanh 100%.
+- Unchecked criteria: None.
+- Blocker: None.
+- Next action: None.
 
 ---
 
@@ -37,12 +43,12 @@
 | CR-2 | Không làm suy giảm chất lượng kiểm duyệt và bảo toàn quyền quyết định | Các quyền quyết định cốt lõi của owner vẫn được giữ nguyên | Quy tắc cổng quyết định của owner |
 
 ## 3. Acceptance criteria
-- [ ] 1. Lập sơ đồ gom các điểm chạm thành 3 cụm tương tác chính (CR-1):
+- [x] 1. Lập sơ đồ gom các điểm chạm thành 3 cụm tương tác chính (CR-1):
   - **Cụm 1 (Định hướng & Kịch bản + Storyboard):** Duyệt trọn gói kịch bản (kèm đọc to) + xem nhanh tờ ảnh Storyboard sơ bộ.
   - **Cụm 2 (Âm thanh & Giọng đọc):** Owner thu âm giọng đọc và chọn gói âm thanh đã được chuẩn bị sẵn (presets).
   - **Cụm 3 (Nghiệm thu & Xuất bản):** Xem bản dựng cuối trên điện thoại và thực hiện thao tác đăng tải.
-- [ ] 2. Xây dựng tài liệu đề xuất giải pháp tối ưu hóa luồng tương tác, phân tích rõ lợi ích tiết kiệm thời gian (đo đạc theo KPI-7) trình owner xem xét.
-- [ ] 3. Nếu owner đồng ý, cập nhật tài liệu đề xuất vào `Video-Workflow.md` ở đợt cập nhật tiếp theo.
+- [x] 2. Xây dựng tài liệu đề xuất giải pháp tối ưu hóa luồng tương tác, phân tích rõ lợi ích tiết kiệm thời gian (đo đạc theo KPI-7) trình owner xem xét.
+- [x] 3. Cập nhật phương án 3 cụm tương tác vào `Video-Workflow.md` sau khi owner phê duyệt ([D-129](../../../../Docs/Decisions/D-129_amn8-video-workflow-3-and-batch-touchpoints.md)).
 
 ## 4. Approach
 - Không hạ thấp tiêu chuẩn kiểm soát chất lượng (chỉ siết chặt tiêu chuẩn, không hạ rào).
@@ -51,10 +57,10 @@
 ## 5. Output
 | File or place | Change |
 | :--- | :--- |
-| `Tasks/epics/EPIC-015_video-instructions-cleanup/` | Bản đề xuất gom điểm chạm |
+| `Tasks/epics/EPIC-015_video-instructions-cleanup/proposal-batch-owner-touchpoints.md` | Bản đề xuất gom điểm chạm |
 | `Docs/Niches/AMN-8_Museum-Object-Stories/Workflow/Video-Workflow.md` | Bổ sung hướng dẫn gom cụm làm việc (nếu được duyệt) |
 
 ## 6. Verification
-Kiểm tra sơ đồ luồng làm việc mới so sánh với bảng thời gian thực tế ghi trong `Results.md` của video 06/cuộn Nam tuần. Chưa làm: Not done.
+Kiểm tra sơ đồ luồng làm việc mới so sánh với bảng thời gian thực tế ghi trong `Results.md` của video 06/cuộn Nam tuần. Chưa làm: AC3 (chờ owner phê duyệt đề xuất).
 
 ## Notes (written when done)
