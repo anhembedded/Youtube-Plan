@@ -327,7 +327,7 @@ Mỗi tài nguyên là một mục con `### VA-nn` với ba dòng: **Tệp**, **
 - **Giấy phép:** Miền công cộng (mẫu PD-self do người tải lên tự dành)
 
 ### VA-24 — Toàn cảnh cuộn ba cắt 4 đoạn xếp chồng
-Đọc từ phải sang trái, đánh số và hai điểm ước lượng (Tế Nam, Thái Sơn); bản 4 đoạn rộng gần hết khung theo góp ý của owner (2026-11-16).
+Đọc từ phải sang trái, bốn dải đánh số 1 đến 4 rộng hết khung, chỉ giữ hai nhãn (Tế Nam, Thái Sơn); bỏ tiêu đề, chú thích và dòng ghi chú theo góp ý của owner (chat 2026-11-16). Khung Thái Sơn là chỗ ảnh `VA-02` nằm trên cuộn, tìm bằng so khớp mẫu (khoảng x 5112 đến 7812 của `VA-01`; một lần đo thô, tương quan 0,72, chưa kiểm lại bằng mắt từng đường nét); vạch Tế Nam đặt ở nơi tranh bắt đầu sau trang đề.
 - **Tệp:** `images/VA-24_scroll-overview-4-strips.jpg`
 - **Nguồn:** tự làm từ `VA-01` (đồ họa nhãn bảo tàng)
 - **Giấy phép:** Original graphic

@@ -62,6 +62,16 @@ class TestMiniMapUnit(unittest.TestCase):
             square.draw(PillowCanvas((540, 960), (0, 0, 0)), 2.0, make_ctx())
         self.assertIn("fix:", str(cm.exception))
 
+    def test_vk_75_a_fixed_view_marks_that_part_whatever_the_time(self):
+        """VK-75: with `view` (picture pixels) and no camera the window is that part of the strip, full height, at every time; with neither camera nor view it is a VidkitError."""
+        fixed = MiniMap(None, WIDE, (0.0, 4.0), view=(500, 700))
+        self.assertEqual((fixed.window(0.0), fixed.window(3.0)), ((0.25, 0.35), (0.25, 0.35)))
+        self.assertEqual(fixed._rows(1.0, (1080, 1920)), (0.0, 1.0))
+        for kwargs in ({}, {"view": (700, 500)}):
+            with self.assertRaises(VidkitError) as cm:
+                MiniMap(None, WIDE, (0.0, 4.0), **kwargs)
+            self.assertIn("fix:", str(cm.exception))
+
 
 if __name__ == "__main__":
     unittest.main()

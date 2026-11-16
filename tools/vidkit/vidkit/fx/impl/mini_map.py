@@ -21,16 +21,20 @@ class MiniMap(Overlay):
     """The whole `picture` as a thin strip near the top of the frame, drawn once and reused, and over it a gold window that marks the part the shared `camera` shows now, so a viewer
     of a very long picture (a scroll) always knows where they are. The picture is not flipped: the window moves the way the camera moves. With `labels` the two ends of the strip are
     named under it (left end, right end), plain text with the theme's thin outline (D-121). The strip is `width` times the frame width and `top` times the frame height from the top;
-    sizes follow the frame width on a vertical frame and its height on a horizontal one. It fades in and out over the span, so a scene turns it off by choosing the span.
+    sizes follow the frame width on a vertical frame and its height on a horizontal one. It fades in and out over the span, so a scene turns it off by choosing the span. With `view` (the left and right edge in picture pixels) the window is fixed instead of following a camera: it marks where a still picture lies on the long one.
 
-    >>> MiniMap(None, None, (0.0, 4.0)).fx_id
+    >>> MiniMap(None, None, (0.0, 4.0), view=(0, 10)).fx_id
     'FX-23'
     """
     fx_id, title = "FX-23", "Mini map"
     kind, source = "text", ""
 
-    def __init__(self, camera: Camera, picture: Picture, span: tuple[float, float], labels: Sequence[str] | None = None, width: float = 0.8, top: float = 0.078,
-                 edge: float = 0.4) -> None:
+    def __init__(self, camera: Camera | None, picture: Picture, span: tuple[float, float], labels: Sequence[str] | None = None, width: float = 0.8, top: float = 0.078,
+                 edge: float = 0.4, view: tuple[float, float] | None = None) -> None:
+        if camera is None and view is None:
+            raise VidkitError("the mini map has neither a camera to follow nor a fixed `view`", fix="give the scene's camera, or `view` as the left and right edge (picture pixels) of the part to mark")
+        if view is not None and not 0 <= view[0] < view[1]:
+            raise VidkitError(f"the mini map `view` is {tuple(view)}", fix="write the left and right edge in picture pixels, left smaller than right")
         if not 0.2 <= width <= 1.0:
             raise VidkitError(f"the mini map `width` is {width}", fix="use a share of the frame width between 0.2 and 1.0")
         if not 0.0 <= top <= 0.9:
@@ -38,7 +42,7 @@ class MiniMap(Overlay):
         if labels is not None and (isinstance(labels, str) or len(labels) != 2):
             raise VidkitError(f"the mini map `labels` needs exactly two names (left end, right end), got {len(labels)}", fix="write two names, for example [\"THÁI SƠN\", \"TẾ NAM\"]")
         self._cache: OrderedDict = OrderedDict()
-        self._camera, self._picture, self._span, self._width, self._top, self._edge = camera, picture, span, width, top, edge
+        self._camera, self._picture, self._span, self._width, self._top, self._edge, self._view = camera, picture, span, width, top, edge, view
         self._labels = tuple(str(x).strip() for x in labels) if labels else ()
 
     @property
@@ -65,8 +69,9 @@ class MiniMap(Overlay):
         >>> MiniMap(Fixed(), Picture(Image.new("RGB", (100, 10)), (0, 0, 0)), (0.0, 1.0)).window(0.0)
         (0.1, 0.3)
         """
-        crop, iw = self._camera.crop_at(t), self._picture.image.width
-        a, b = min(max(crop.left / iw, 0.0), 1.0), min(max((crop.left + crop.width) / iw, 0.0), 1.0)
+        iw = self._picture.image.width
+        left, right = self._view if self._view is not None else (lambda c: (c.left, c.left + c.width))(self._camera.crop_at(t))
+        a, b = min(max(left / iw, 0.0), 1.0), min(max(right / iw, 0.0), 1.0)
         if b - a < MIN_SHARE:
             a = min(max((a + b) / 2 - MIN_SHARE / 2, 0.0), 1.0 - MIN_SHARE)
             b = a + MIN_SHARE
@@ -74,6 +79,8 @@ class MiniMap(Overlay):
 
     def _rows(self, t: float, size: tuple[int, int]) -> tuple[float, float]:
         """The top and bottom of the part the camera shows, as shares of the picture's height (the crop is as high as the frame's shape makes it, so the camera must be built for the shape of the frame it is drawn on)."""
+        if self._view is not None:
+            return 0.0, 1.0
         crop, ih = self._camera.crop_at(t), self._picture.image.height
         return min(max(crop.top / ih, 0.0), 1.0), min(max((crop.top + crop.width * size[1] / size[0]) / ih, 0.0), 1.0)
 

@@ -33,6 +33,14 @@ class TestMiniMapFactory(unittest.TestCase):
             MiniMapFactory().make({"fx": "FX-23", "camera": "main"}, scope())
         self.assertIn("SC-3", str(cm.exception))
 
+    def test_vk_75_the_entry_may_give_a_fixed_view_instead_of_a_camera(self):
+        """VK-75: `view` in picture pixels builds a fixed window; an entry with neither `camera` nor `view` names the scene."""
+        layer = MiniMapFactory().make({"fx": "FX-23", "picture": "VA-01", "view": [10, 30]}, scope())
+        self.assertEqual(layer.window(0.0), (10 / 64, 30 / 64))
+        with self.assertRaises(VidkitError) as cm:
+            MiniMapFactory().make({"fx": "FX-23", "picture": "VA-01"}, scope())
+        self.assertIn("SC-3", str(cm.exception))
+
     def test_vk_75_a_wrong_camera_or_picture_name_is_a_vidkit_error_naming_the_scene(self):
         """VK-75: a name that is not in the scene is a VidkitError with the scene, not a KeyError."""
         for spec in ({"fx": "FX-23", "camera": "nope", "picture": "VA-01"}, {"fx": "FX-23", "camera": "main", "picture": "VA-99"}):

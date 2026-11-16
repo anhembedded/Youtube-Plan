@@ -60,7 +60,7 @@ class ObjectCaptionFactory(LayerFactory):
 
 class MiniMapFactory(LayerFactory):
     """FX-23: `{"fx": "FX-23", "camera": "main", "picture": "VA-01", "labels": ["THÁI SƠN", "TẾ NAM"], "span": [0.3, "end"], "width": 0.8, "top": 0.078}`: a thin copy of the whole `picture` near
-    the top of the frame with a gold window that follows the scene's camera; the span is the only on and off switch.
+    the top of the frame with a gold window that follows the scene's camera (or, with `"view": [x0, x1]` in picture pixels instead of `camera`, a fixed window); the span is the only on and off switch.
 
     >>> MiniMapFactory().make.__name__
     'make'
@@ -68,7 +68,11 @@ class MiniMapFactory(LayerFactory):
 
     def make(self, spec: dict, scope: SceneScope) -> Layer:
         extra = {key: float(spec[key]) for key in ("width", "top") if key in spec}
-        return MiniMap(lookup(scope.cameras, need(spec, "camera", scope), "camera", scope), lookup(scope.pictures, need(spec, "picture", scope), "picture", scope), span_of(spec, scope), spec.get("labels"), **extra)
+        camera = lookup(scope.cameras, spec["camera"], "camera", scope) if "camera" in spec else None
+        view = tuple(float(v) for v in spec["view"]) if "view" in spec else None
+        if camera is None and view is None:
+            need(spec, "camera", scope)
+        return MiniMap(camera, lookup(scope.pictures, need(spec, "picture", scope), "picture", scope), span_of(spec, scope), spec.get("labels"), view=view, **extra)
 
 
 class EndCardFactory(LayerFactory):
