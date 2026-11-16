@@ -50,6 +50,9 @@ class CvLanczosSampler(ImageSampler):
         return arr
 
     def _array_of(self, picture: Picture) -> object:
+        shm_arr = getattr(picture.image, "_shm_array", None)
+        if shm_arr is not None:
+            return shm_arr
         def _make():
             rgba = picture.image if picture.image.mode == "RGBA" else picture.image.convert("RGBA")
             if rgba.getchannel("A").getextrema()[0] == 255:

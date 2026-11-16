@@ -62,7 +62,7 @@ class SubtitleLayer(Overlay):
 
     def _render(self, text: str, size: tuple[int, int], ctx: Ctx, amount: float):
         """A cue is drawn once per size, context and fade amount (full amount for most of its time), then reused (EPIC-014A)."""
-        return cached_layer(self._cache, (text, size, amount), (ctx.theme, ctx.fonts, ctx.text), lambda: self._draw(text, size, ctx, amount), 8)
+        return cached_layer(self._cache, (text, size, amount), (ctx.theme, ctx.fonts, ctx.text), lambda: self._draw(text, size, ctx, amount), 2)
 
     def _draw(self, text: str, size: tuple[int, int], ctx: Ctx, amount: float):
         font, lines = self._lines(text, size, ctx)
@@ -106,7 +106,7 @@ class SubtitleLayer(Overlay):
         if index is None:
             return Image.new("RGBA", size, (0, 0, 0, 0))
         return cached_layer(self._cache, ("word", text, index, size, amount), (ctx.theme, ctx.fonts, ctx.text),
-                            lambda: self._draw_word(index, text, size, ctx, amount), 16)
+                            lambda: self._draw_word(index, text, size, ctx, amount), 2)
 
     def _draw_word(self, index: int, text: str, size: tuple[int, int], ctx: Ctx, amount: float):
         font, lines = self._lines(text, size, ctx)
