@@ -23,7 +23,7 @@ gantt
     section Sua loi gap
     EPIC-015A Gemini nap quy tac goc         :done,    a, after s1, 1d
     EPIC-015B Mau thuan voi quyet dinh       :done,    b, after a, 1d
-    EPIC-015C Loi nho                        :         c, after a, 1d
+    EPIC-015C Loi nho                        :done,    c, after a, 1d
 
     section Owner quyet
     EPIC-015G Quyet dinh luat quy trinh      :crit,    g, after s1, 3d
@@ -45,7 +45,7 @@ gantt
 | [EPIC-015A](completed/EPIC-015A_gemini-loads-core-rules.md) | Phiên Gemini nạp quy tắc gốc; máy kiểm bắt lỗi khi mất | `main` | 🔴 | ✅ Done | 2026-11-16 |
 | [EPIC-015B](completed/EPIC-015B_fix-contradictions-with-decisions.md) | `FX-09` theo D-121, ai làm bản đồ, SFX | `main` | 🔴 | ✅ Done | 2026-11-16 |
 | [EPIC-015G](incomplete/EPIC-015G_process-rules-decision.md) | Quyết định luật quy trình (owner) | `main` | 🔴 | 🔵 Planned | — |
-| [EPIC-015C](incomplete/EPIC-015C_small-defects.md) | Lỗi nhỏ | `main` | 🟡 | 🔵 Planned | — |
+| [EPIC-015C](completed/EPIC-015C_small-defects.md) | Lỗi nhỏ | `main` | 🟡 | ✅ Done | 2026-11-16 |
 | [EPIC-015D](incomplete/EPIC-015D_split-produce-video.md) | Tách hướng dẫn làm video, trần dung lượng | `main` | 🟡 | 🔵 Planned | — |
 | [EPIC-015E](incomplete/EPIC-015E_one-home-per-rule.md) | Mỗi quy tắc một chỗ | `main` | 🟡 | 🔵 Planned | — |
 | [EPIC-015F](incomplete/EPIC-015F_video-workflow-3.md) | Video-Workflow 3.0, khai báo của ngách | `main` | 🟡 | 🔵 Planned | — |
@@ -60,6 +60,7 @@ gantt
 | 2026-11-16 | Scaffold | Rà soát các file hướng dẫn trợ lý, quy tắc tài liệu và Video-Workflow AMN-8: 6 mâu thuẫn, 6 quy tắc chép lặp, phiên Gemini không nạp quy tắc gốc. Lập epic với 8 task con. |
 | 2026-11-16 | EPIC-015A | `GEMINI.md` nạp `constitution.md` và `project-context.md` bằng cú pháp `@[...]`; thêm bước đọc `HANDOVER.md` và `Resume`; `check_docs.py` kiểm tra tự động và bắt đúng khi thiếu. |
 | 2026-11-16 | EPIC-015B | Sửa mâu thuẫn FX-09 theo D-121; viết quyết định D-126 cho phép trợ lý dựng bản đồ tuân thủ D-022 duyệt trên storyboard; chuẩn hóa nhà SFX toàn dự án ở Docs/Resources/Audio/SFX/. |
+| 2026-11-16 | EPIC-015C | Đánh số lại các bước trong `use-vidkit`; sửa mô tả và cập nhật API vidkit cho `documentary-script-review`; gỡ TikTok khỏi bản tiếng Anh trong `produce-video` và `Video-Workflow.md` theo D-046. |
 
 ---
 
