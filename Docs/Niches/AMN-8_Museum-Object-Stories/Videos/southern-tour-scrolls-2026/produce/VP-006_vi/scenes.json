@@ -89,7 +89,7 @@
    ],
    "music": {
     "id": "BGM-01",
-    "below_db": 28,
+    "below_db": 26,
     "fade": 1.5
    },
    "sfx": [
@@ -163,7 +163,7 @@
    ],
    "music": {
     "id": "BGM-02",
-    "below_db": 28,
+    "below_db": 26,
     "fade": 1.5
    }
   },
@@ -236,7 +236,7 @@
    ],
    "music": {
     "id": "BGM-02",
-    "below_db": 28,
+    "below_db": 26,
     "fade": 1.5
    },
    "sfx": [
@@ -297,7 +297,7 @@
    ],
    "music": {
     "id": "BGM-02",
-    "below_db": 28,
+    "below_db": 26,
     "fade": 1.5
    }
   },
@@ -358,7 +358,7 @@
    ],
    "music": {
     "id": "BGM-02",
-    "below_db": 28,
+    "below_db": 26,
     "fade": 1.5
    },
    "sfx": [
@@ -537,7 +537,8 @@
    "music": {
     "id": "BGM-03",
     "below_db": 26,
-    "fade": 1.5
+    "fade": 1.5,
+    "until": 46.9
    }
   },
   {
@@ -643,7 +644,7 @@
    ],
    "music": {
     "id": "BGM-02",
-    "below_db": 28,
+    "below_db": 26,
     "fade": 1.5
    },
    "sfx": [
@@ -713,7 +714,7 @@
    ],
    "music": {
     "id": "BGM-03",
-    "below_db": 28,
+    "below_db": 26,
     "fade": 1.5
    },
    "sfx": [
