@@ -3,9 +3,9 @@
 | Trường | Giá trị |
 | :--- | :--- |
 | **Mã tài liệu** | `CH-15` (Bổ sung bộ tiêu chuẩn kênh AMN-8, sau `CH-14`) |
-| **Phiên bản** | 1.0 (2026-11-11) |
+| **Phiên bản** | 1.1 (2026-11-16): Bỏ yêu cầu dùng thẻ hộp `FX-07` và `FX-09` theo quyết định [D-121](../../../Decisions/D-121_amn8-on-screen-text-plain-small-no-boxes.md); chữ trên hình là chữ trơn nhỏ, không hộp; ghi nhận ranh giới bản đồ theo [D-126](../../../Decisions/D-126_map-generation-assistant-boundary.md) · 1.0 (2026-11-11) |
 | **Trạng thái** | **Chính thức (Official)** — Bắt buộc áp dụng cho mọi kịch bản và bản dựng video ngắn |
-| **Quy định gốc** | [`Editorial-and-Trust.md`](Editorial-and-Trust.md) (`AX-12`, `CH-8`, `CH-11`), Quyết định [`D-029`](../../../Decisions/D-029_subtitles-lower-focal-point-higher.md), [`D-033`](../../../Decisions/D-033_trust-signals-and-c2pa.md), [`D-057`](../../../Decisions/D-057_amn8-video06-crowned-buddha-altarpiece.md) |
+| **Quy định gốc** | [`Editorial-and-Trust.md`](Editorial-and-Trust.md) (`AX-12`, `CH-8`, `CH-11`), Quyết định [`D-029`](../../../Decisions/D-029_subtitles-lower-focal-point-higher.md), [`D-033`](../../../Decisions/D-033_trust-signals-and-c2pa.md), [`D-057`](../../../Decisions/D-057_amn8-video06-crowned-buddha-altarpiece.md), [`D-121`](../../../Decisions/D-121_amn8-on-screen-text-plain-small-no-boxes.md), [`D-126`](../../../Decisions/D-126_map-generation-assistant-boundary.md) |
 | **Mục đích** | Chuẩn hóa danh mục 10 hiệu ứng thị giác kỹ thuật cao ("wow", điện ảnh, chuẩn bảo tàng); cung cấp bảng kiểm chi tiết từng giây khi viết timeline kịch bản; **triệt tiêu hoàn toàn hiện tượng hình đứng yên ("dead picture / frozen screen")** |
 
 ---
@@ -65,6 +65,9 @@
 - **Âm thanh phối hợp:** Tiếng vút gió chuyển cảnh [`SFX-01_whoosh-soft`](SFX/README.md) và chime [`SFX-02_chime-spotlight`](SFX/README.md).
 
 ### `FX-07` — Thẻ Ngữ Cảnh, Tiến Trình Lịch Sử & Nhận Diện Kênh (Context, Timeline & Signature Badge)
+> [!NOTE]
+> Theo [D-121](../../../Decisions/D-121_amn8-on-screen-text-plain-small-no-boxes.md) (2026-11-16): Không dùng thẻ hộp `FX-07` làm nhãn trên video AMN-8; chữ trên hình chuyển sang chữ trơn nhỏ, không viền hộp. Dòng tiến trình lịch sử dùng trục thời gian tối giản (`FX-15 RulerTimeline`).
+
 - **Bản chất kỹ thuật:** Khung đồ họa kính mờ bán trong suốt (alpha composite), viền đôi màu vàng kim.
 - **Trục tiến trình lịch sử (Historical Timeline HUD):** Khi nhắc đến các triều đại, thế kỷ và nghịch lý tôn giáo (ví dụ vua Suryavarman II đền Angkor Wat thờ Vishnu vs vua Jayavarman VII Phật giáo), bắt buộc phải có trục thời gian hiển thị niên đại và chú thích làm rõ truyền thống tôn giáo (ví dụ: `Thần Vishnu: Đấng bảo trợ tối cao của Ấn Độ giáo / Hinduism`).
 - **Ứng dụng điển hình:** SC-6 (Tiến trình lịch sử thế kỷ 12), SC-8 (Nhận diện kênh Objects of Asia và mời Follow).
@@ -80,6 +83,9 @@
 - **Âm thanh phối hợp:** [`SFX-04_tick-card`](SFX/README.md) tại mỗi điểm dừng hoặc [`SFX-03_sea-waves`](SFX/README.md).
 
 ### `FX-09` — Thẻ Câu Hỏi Cao Trào Tương Tác (Climax Interactive Question Card — "WOW" Climax)
+> [!NOTE]
+> Theo [D-121](../../../Decisions/D-121_amn8-on-screen-text-plain-small-no-boxes.md) (2026-11-16): Không dùng thẻ hộp `FX-09`. Câu hỏi cao trào cuối kịch bản được hiển thị bằng chữ trơn viền mảnh, nhỏ, không nền hộp (lớp `title` trong `vidkit`, cỡ cơ sở ~44 px trên khung dọc), tránh che khuất hiện vật.
+
 - **Bản chất kỹ thuật:** Xuất hiện ở phân đoạn cao trào cuối kịch bản (80%–90% thời lượng, trước thẻ bảo tàng). Tác phẩm được lùi nhẹ hoặc làm dịu nền, một tấm thẻ câu hỏi trang trọng trượt lên:
   - Khung viền vàng kim kép, bốn góc có họa tiết góc trang nhã.
   - Tiêu đề câu hỏi suy ngẫm màu vàng kim rực rỡ (`GOLD`).
@@ -103,14 +109,14 @@ Trước khi kịch bản được gửi cho kiểm độc lập hoặc bắt đ
 
 | Mã | Hạng mục kiểm tra | Tiêu chuẩn đạt | Cách khắc phục nếu không đạt |
 | :--- | :--- | :--- | :--- |
-| **CK-01** | **Chống đóng băng khung hình** | Không có bất kỳ khoảng thời gian nào $\ge 3,0\text{ s}$ mà camera đứng yên 100% | Bổ sung chuyển động trôi chậm (`FX-01`), quét góc (`FX-02`) hoặc trượt thẻ (`FX-07`) |
-| **CK-02** | **Định danh hiệu ứng từng cảnh** | Cột "Hình và chữ" của mỗi cảnh `SC-n` trong kịch bản phải ghi rõ ít nhất một mã hiệu ứng (`[FX-01]` đến `[FX-10]`) | Thêm mã hiệu ứng kỹ thuật tương ứng vào bảng phân cảnh kịch bản |
+| **CK-01** | **Chống đóng băng khung hình** | Không có bất kỳ khoảng thời gian nào $\ge 3,0\text{ s}$ mà camera đứng yên 100% | Bổ sung chuyển động trôi chậm (`FX-01`), quét góc (`FX-02`) hoặc chuyển động thị giác |
+| **CK-02** | **Định danh hiệu ứng từng cảnh** | Cột "Hình và chữ" của mỗi cảnh `SC-n` trong kịch bản phải ghi rõ ít nhất một mã hiệu ứng (`[FX-01]` đến `[FX-10]`, hoặc các hiệu ứng mới của vidkit) | Thêm mã hiệu ứng kỹ thuật tương ứng vào bảng phân cảnh kịch bản |
 | **CK-03** | **Điểm nhấn kích thước vật lý** | Cảnh nhắc đến chiều cao/kích thước (thường là SC-3) bắt buộc có thước đo kỹ thuật (`FX-04`) | Thiết kế thước đo đồ họa hai bên hiện vật thay vì chỉ dùng dòng chữ đơn điệu |
 | **CK-04** | **Chi tiết đặc tả phải có rọi sáng** | Khi giọng đọc nhắc đến hoa văn/bộ phận cụ thể (lá sen, bàn tay, nụ sen, vòng cổ), phải bật tiêu điểm rọi sáng (`FX-03`) hoặc kính lúp (`FX-05`) | Thiết lập hàm `R.spot()` đúng tọa độ chi tiết và canh mốc giây theo SRT |
-| **CK-05** | **Bản đồ phải có chuyển động hành trình** | Khi chiếu bản đồ địa lý (SC-7), không để bản đồ đứng yên; phải có chuyển động camera hoặc tuyến hành trình phát sáng (`FX-08`) | Thiết lập camera trôi từ toàn cảnh bán đảo Đông Dương vào tọa độ phát hiện |
-| **CK-06** | **Cao trào cuối phải có thẻ tương tác** | Cảnh kết thúc (SC-8) từ mốc 80% thời lượng trở đi không được để ảnh tĩnh; phải có chuyển động nâng tầm và Thẻ câu hỏi cao trào (`FX-09`) | Thiết kế thẻ đồ họa trượt kính mờ cho câu hỏi suy ngẫm trước khi vào thẻ bảo tàng |
+| **CK-05** | **Bản đồ phải có chuyển động hành trình** | Khi chiếu bản đồ địa lý (SC-7), không để bản đồ đứng yên; phải có chuyển động camera hoặc tuyến hành trình phát sáng (`FX-08`) | Thiết lập camera trôi từ toàn cảnh bán đảo Đông Dương vào tọa độ phát hiện (tuân thủ D-022, D-126) |
+| **CK-06** | **Cao trào cuối suy ngẫm** | Cảnh kết thúc từ mốc 80% thời lượng trở đi không được để ảnh tĩnh; có chuyển động nâng tầm và câu hỏi suy ngẫm dưới dạng chữ trơn viền mảnh, nhỏ, không hộp (D-121; không dùng thẻ hộp `FX-09`) | Dùng chữ trơn nhỏ (lớp `title`, size ~44 trên khung dọc) trước khi vào thẻ kết bảo tàng (`FX-21`/`FX-10`) |
 | **CK-07** | **Khóa vùng thiêng bảo vệ (`CS-007`)** | Toàn bộ chữ, thước đo, thẻ trượt, kính lúp tuyệt đối không được chạm vào vùng mặt thiêng và vương miện (`BUDDHA.protect`) | Chạy lệnh `python segments.py check` để đảm bảo 0 vi phạm |
-| **CK-08** | **Đồng bộ âm thanh tiếng động** | Mỗi hiệu ứng thị giác (`FX-03`, `FX-04`, `FX-07`, `FX-09`, `FX-10`) phải được gán đúng mã âm thanh tương ứng (`SFX-01`..`SFX-08`) | Thêm `R.sound()` khớp đúng giây bắt đầu của hiệu ứng |
+| **CK-08** | **Đồng bộ âm thanh tiếng động** | Mỗi hiệu ứng thị giác chính (`FX-03`, `FX-04`, thẻ kết `FX-21`/`FX-10`) phải được gán đúng mã âm thanh tương ứng (không dùng nhãn `FX-07`, `FX-09` theo D-121) | Thêm `R.sound()` hoặc khai báo âm thanh trong `scenes.json` khớp đúng giây bắt đầu của hiệu ứng |
 
 ---
 
@@ -123,6 +129,6 @@ Trước khi kịch bản được gửi cho kiểm độc lập hoặc bắt đ
 | **SC-3** (Surface) | Kích thước nhỏ bé 26,8 cm | `FX-04` (Thước đo kỹ thuật HUD hai bên hiện vật) + `FX-01` (Lùi nhẹ toàn cảnh) | `SFX-04` (tick thước đo) |
 | **SC-4** (Surface) | Vòm lá Bồ đề và nụ sen trong lòng tượng | `FX-03` (Rọi tiêu điểm sáng mềm vào bàn tay nâng nụ sen) | `SFX-02` (chime rọi sáng) |
 | **SC-5** (Insight) | Đức Phật cõi Báo thân & quyền uy tinh thần | `FX-02` (Lia chậm đa trục từ ngực lên đỉnh vương miện rực rỡ) | `SFX-08` (chuông xoay Mật tông) |
-| **SC-6** (Context) | Nghịch lý đền Angkor Wat Hindu vs Phật giáo | `FX-01` (Lia ngang toàn cảnh tháp đá) + `FX-07` (Thẻ phân kỳ lịch sử) | `SFX-01` (whoosh) |
+| **SC-6** (Context) | Nghịch lý đền Angkor Wat Hindu vs Phật giáo | `FX-01` (Lia ngang toàn cảnh tháp đá) + Trục thời gian tối giản (`FX-15`) | `SFX-01` (whoosh) |
 | **SC-7** (Context) | Nơi tìm thấy Nam Bộ & hành trình Paris - Cleveland | `FX-08` (Hành trình địa lý động) + `FX-02` (Quét từ bệ ngai sen lên toàn thân) | `SFX-04` (tick hành trình) |
-| **SC-8** (Climax) | Suy ngẫm lịch sử đức tin, cõi Báo thân, mời bình luận & kết | `FX-01` (Ken Burns thăng hoa) $\to$ `FX-09` (Thẻ câu hỏi cao trào tương tác) $\to$ `FX-10` (Thẻ bảo tàng 4s) | `SFX-08` + `SFX-05` (card) + `SFX-07` (linger) |
+| **SC-8** (Climax) | Suy ngẫm lịch sử đức tin, cõi Báo thân, mời bình luận & kết | `FX-01` (Ken Burns thăng hoa) $\to$ Câu hỏi suy ngẫm chữ trơn (D-121) $\to$ Thẻ kết bảo tàng (`FX-21`/`FX-10`, 4s) | `SFX-08` + `SFX-05` (card) + `SFX-07` (linger) |

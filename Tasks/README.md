@@ -30,7 +30,7 @@ Quy định tổ chức công việc (cấu trúc thư mục, quy tắc đặt I
 | [EPIC-012](epics/EPIC-012_derisk-vietnam-war-vietnamese-eyes/README.md) | De-risk AMN-13: kiểm giả định trước khi sản xuất nhiều | 🟡 In progress | EPIC-012A: spike nguồn hình và nguồn kiểm chứng (A25); các bước sau là hàng thô |
 | [EPIC-013](epics/EPIC-013_vidkit-niche-visual-identity/README.md) | Bản sắc hình ảnh riêng của từng ngách trong bộ công cụ dựng video (PRO-003, PRO-004) | 🟡 In progress | Đã xong EPIC-013A, B, C, D, E, F; dừng ở F theo chỉ đạo (G/H thuộc về phiên ngách); EPIC-013H đang làm: gói AMN-13 đã ghi giá trị, mười hai khung thử chờ owner xem |
 | [EPIC-014](epics/EPIC-014_vidkit-build-acceleration/README.md) | Tăng tốc dựng video trong `vidkit` (bộ nhớ đệm, thư viện tăng tốc, mã hóa GPU) kèm đường lùi thuần CPU cho Linux và máy Windows không có card rời (D-116) | ✅ Done (2026-11-15) | Xong toàn bộ 6 task con (A đến F); tăng tốc 5,9 lần |
-| [EPIC-015](epics/EPIC-015_video-instructions-cleanup/README.md) | Hướng dẫn làm video của trợ lý nhất quán, gọn, mỗi quy tắc một chỗ (sửa lỗi, mâu thuẫn, tách hướng dẫn, chuẩn hóa Video-Workflow) | 🟡 In progress | EPIC-015A xong; tiếp theo: EPIC-015B (mâu thuẫn FX-09, bản đồ, SFX) |
+| [EPIC-015](epics/EPIC-015_video-instructions-cleanup/README.md) | Hướng dẫn làm video của trợ lý nhất quán, gọn, mỗi quy tắc một chỗ (sửa lỗi, mâu thuẫn, tách hướng dẫn, chuẩn hóa Video-Workflow) | 🟡 In progress | EPIC-015A, B, C xong; chuẩn bị EPIC-015D/G |
 | [EPIC-009](epics/EPIC-009_vidkit-video-toolkit/README.md) | Bộ công cụ dựng video `vidkit`: walking skeleton trước, rồi từng mô-đun | 🔵 Planned (26 task: X-Y-Z skeleton, A đến L thiết kế, M đến W cài đặt) | EPIC-009X: thiết kế lát cắt walking skeleton |
 
 ## Standalone tasks

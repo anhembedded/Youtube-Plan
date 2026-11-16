@@ -12,7 +12,7 @@ For an assistant starting a new session on the owner's own PC. Overwrite this fi
 - Before each commit: `python3 .github/scripts/status_page.py`, then `python3 .github/scripts/check_docs.py` (it runs the four vidkit test levels; integration takes 90 to 230 s; `VIDKIT_SKIP_MEDIA=1` skips it and must be stated). Project documents under `Docs/` and `Tasks/` hold no AI-process words (skill, invariant, tier, constitution...).
 - Every statement is a Fact with an SRC id, an Assumption (A-n) or an Open question (Q-nnn). Only the owner decides: the next gate, third-party material, money, accounts, publishing; record his words in a decision record `D-nnn` and the index.
 - No new third-party packages (D-067). Code in `tools/vidkit/` follows `.agents/rules/vidkit-code-rules.md` and `.agents/skills/develop-vidkit/SKILL.md` (test first, four levels, independent review by a fresh reader, SPEC and design docs in the same commit). Look at real frames before handing a cut to the owner: passing rows prove numbers, not looks.
-- Never make a voice, a map or a third-party asset yourself; the owner makes the voice. Do not read the voice by ear: check subtitle edges against `ffmpeg silencedetect`.
+- Never make a voice or use unverified third-party assets yourself; the owner makes the voice. Map generation using internal tools (maps.py, vidkit MapPlate) is permitted under D-022 and owner storyboard review (D-119, D-126). Do not read the voice by ear: check subtitle edges against `ffmpeg silencedetect`.
 - Web tools: many sites refuse the page reader or rate-limit (Wikimedia API answered "too many requests"). Record unread pages as "chưa đọc".
 
 ## 2. State of the work

@@ -28,9 +28,9 @@
 | Id | Task | Depends on | Risk | Status |
 | :--- | :--- | :--- | :-: | :--- |
 | [EPIC-015A](completed/EPIC-015A_gemini-loads-core-rules.md) | Phiên Gemini nạp các quy tắc gốc và đọc bàn giao giống phiên Claude; máy kiểm bắt lỗi khi mất | None | 🔴 | ✅ Done (2026-11-16) |
-| [EPIC-015B](incomplete/EPIC-015B_fix-contradictions-with-decisions.md) | Sửa các mâu thuẫn đang làm sai video: `FX-09` theo D-121, ai làm bản đồ, số hiệu và chỗ chứa SFX | EPIC-015A | 🔴 | 🔵 Planned (phần bản đồ chờ owner) |
+| [EPIC-015B](completed/EPIC-015B_fix-contradictions-with-decisions.md) | Sửa các mâu thuẫn đang làm sai video: `FX-09` theo D-121, ai làm bản đồ, số hiệu và chỗ chứa SFX | EPIC-015A | 🔴 | ✅ Done (2026-11-16) |
 | [EPIC-015G](incomplete/EPIC-015G_process-rules-decision.md) | Owner quyết các luật quy trình còn vênh: ngôn ngữ nguồn, video ngắn và dài, kiểm độc lập, nhãn giọng, tên file kịch bản | None | 🔴 | 🔵 Planned (chờ owner) |
-| [EPIC-015C](incomplete/EPIC-015C_small-defects.md) | Sửa lỗi nhỏ: đánh số bước, mô tả sai, API cũ, TikTok cho bản tiếng Anh | EPIC-015A | 🟡 | 🔵 Planned |
+| [EPIC-015C](completed/EPIC-015C_small-defects.md) | Sửa lỗi nhỏ: đánh số bước, mô tả sai, API cũ, TikTok cho bản tiếng Anh | EPIC-015A | 🟡 | ✅ Done (2026-11-16) |
 | [EPIC-015D](incomplete/EPIC-015D_split-produce-video.md) | Tách hướng dẫn làm video: đưa đường dựng cũ ra ngoài, đưa luật riêng của ngách về ngách, đặt trần dung lượng | EPIC-015B, EPIC-015C | 🟡 | 🔵 Planned |
 | [EPIC-015E](incomplete/EPIC-015E_one-home-per-rule.md) | Mỗi quy tắc một chỗ: gỡ sáu quy tắc bị chép lặp, để link về nơi gốc | EPIC-015D | 🟡 | 🔵 Planned |
 | [EPIC-015F](incomplete/EPIC-015F_video-workflow-3.md) | `Video-Workflow.md` AMN-8 bản 3.0 và phần khai báo riêng của từng ngách | EPIC-015E, EPIC-015G | 🟡 | 🔵 Planned |

@@ -4,9 +4,12 @@
 | :--- | :--- |
 | Mã chuẩn kênh | **`CH-11`** ([`../README.md`](../README.md)) |
 | Trạng thái | **Chính thức (Official)** — Tạo 1 lần trên ElevenLabs Sound Effects (gói Starter, bản quyền thương mại), dùng lại cho mọi video của kênh |
-| Thư mục lưu file | `Docs/Niches/AMN-8_Museum-Object-Stories/Channel/SFX/` |
-| Công cụ ghép âm | `.agents/skills/produce-video/scripts/render_lib.py` (`R.sound(kind, t, dur, db)`) |
+| Thư mục lưu file | `Docs/Resources/Audio/SFX/` (kho chính dùng chung dự án); thư mục `Channel/SFX/` là bản sao lưu vết lịch sử |
+| Công cụ ghép âm | `.agents/skills/produce-video/scripts/render_lib.py` (`R.sound(kind, t, dur, db)`), `vidkit` |
 | Quyết định liên quan | [D-039](../../../../Decisions/D-039_sound-effects-synthesised.md), [D-006](../../../../Decisions/D-006_use-elevenlabs-starter-for-pilot.md), [D-028](../../../../Decisions/D-028_store-videos-and-assistant-final-edit.md), [D-033](../../../../Decisions/D-033_trust-signals-and-c2pa.md) |
+
+> [!NOTE]
+> Kho lưu trữ file âm thanh SFX tập trung dùng chung cho toàn dự án nằm tại [Docs/Resources/Audio/SFX/](../../../../Resources/Audio/SFX/README.md) (`SFX-01` đến `SFX-48`, D-039). Thư mục này giữ vai trò chỉ mục lưu vết cho chuẩn `CH-11` của kênh AMN-8.
 
 ## At a glance
 | | |
