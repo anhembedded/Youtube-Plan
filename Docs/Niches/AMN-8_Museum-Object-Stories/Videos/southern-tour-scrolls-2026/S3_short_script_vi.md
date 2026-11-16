@@ -339,7 +339,7 @@ Cùng ảnh `VA-04`, thêm nền phía trên và phía dưới để khi máy l�
 - **Giấy phép:** Original graphic, dựng từ ảnh miền công cộng của The Met
 
 ### VA-28 — Cuộn ba: ảnh bìa toàn cuộn và 34 ảnh dọc cho bài đăng ảnh TikTok
-Ảnh 1 là ảnh bìa: cả cuộn trong một mảnh (không chia đoạn) trên nền tối, kèm tên, độ dài, hướng đọc và dòng nguồn; ảnh 2 đến 35 là 34 khung dọc 1080 × 1920 liền nhau cắt từ `VA-01`, mỗi khung cao đủ chiều cao cuộn (828 × 1429 px của ảnh gốc, phóng 1,3 lần), thứ tự từ phải sang trái như hướng đọc cuộn, hai ảnh kề nhau gối nhau khoảng 0,1% bề rộng. Không đổi màu ảnh (owner, chat 2026-11-16: bài đăng TikTok dạng ảnh; ảnh bìa là cả cuộn, không chia đoạn; TikTok cho tối đa 35 ảnh).
+Ảnh 1 là ảnh bìa: cả cuộn trong một mảnh (không chia đoạn) trên nền tối, kèm tên, độ dài, hướng đọc và dòng nguồn; ảnh 2 đến 35 là 34 khung dọc 1080 × 1920 liền nhau cắt từ `VA-01`, mỗi khung cao đủ chiều cao cuộn (828 × 1429 px của ảnh gốc, phóng 1,3 lần), thứ tự từ trái sang phải (ảnh 2 là cuối cuộn, ảnh 35 là đầu cuộn), để khi vuốt, ảnh mới vào từ bên phải đúng là phần cuộn nằm bên phải ảnh trước; hai ảnh kề nhau gối nhau khoảng 0,1% bề rộng. Không đổi màu ảnh (owner, chat 2026-11-16: bài đăng TikTok dạng ảnh; ảnh bìa là cả cuộn, không chia đoạn; đánh số lại vì vuốt đi từ trái sang phải; TikTok cho tối đa 35 ảnh).
 - **Tệp:** `tiktok-photo/VA-28_tiktok-tile-01.jpg` đến `tiktok-photo/VA-28_tiktok-tile-35.jpg`
 - **Nguồn:** tự làm từ `VA-01` (cắt, đổi cỡ; ảnh bìa dựng bằng chữ trơn của kênh)
 - **Giấy phép:** Original graphic, cắt từ ảnh miền công cộng của The Met
