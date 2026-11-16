@@ -141,19 +141,32 @@ class ProjectVideoBuilder(VideoBuilder):
         picture = scope.pictures[spec["picture"]]
         ratio = scope.size[1] / scope.size[0]
         keys = [CameraKey(scope.at(k["t"]), CameraBox(float(k["x"]), float(k["y"]), float(k["w"]) * ratio)) for k in spec["keys"]]
+        keys = self._carry_on(keys, spec)
         late = next((i for i, (a, b) in enumerate(zip(keys, keys[1:]), 1) if b.time < a.time), None)
         if late is not None:
             raise VidkitError(f"the keys of camera {name} are not in time order: key {late + 1} ({keys[late].time:.2f} s) comes before key {late} ({keys[late - 1].time:.2f} s) once the cues of the voice are resolved "
                               "(the camera would go back and forth between them)", scene=scope.name, fix="change the `plus` of the keys so each one is later than the one before, or reorder them (VK-62)")
-        return self._cameras.build(keys, picture.image.size, scope.size, self._ease(name, spec, scope))
+        word = self._ease(name, spec, scope)
+        return self._cameras.build(keys, picture.image.size, scope.size, LinearEasing() if word == "linear" else None, curve=word == "curve")
 
     @staticmethod
-    def _ease(name: str, spec: dict, scope: SceneScope):
-        """`"ease": "linear"` joins the keys of a camera at one steady speed (a long pan through several keys does not stop at each); `"smooth"` or nothing keeps the factory's own."""
+    def _carry_on(keys: list, spec: dict) -> list:
+        """`"through": 0.6` adds a key that many seconds after the last one, on the line of the last segment: a camera that moves on into the join with the next scene (a long pan across scenes) does not hold and freeze the picture that dissolves out."""
+        extra = float(spec.get("through", 0.0))
+        if extra <= 0 or len(keys) < 2 or keys[-1].time <= keys[-2].time:
+            return keys
+        a, b = keys[-2], keys[-1]
+        f = extra / (b.time - a.time)
+        box = CameraBox(b.box.cx + (b.box.cx - a.box.cx) * f, b.box.cy + (b.box.cy - a.box.cy) * f, b.box.height + (b.box.height - a.box.height) * f)
+        return [*keys, CameraKey(b.time + extra, box)]
+
+    @staticmethod
+    def _ease(name: str, spec: dict, scope: SceneScope) -> str:
+        """How the keys of a camera are joined: `"smooth"` (the default, a soft stop at each key), `"linear"` (one steady speed, but a corner at each key) or `"curve"` (one smooth curve through all the keys, no stop and no corner)."""
         word = spec.get("ease", "smooth")
-        if word not in ("smooth", "linear"):
-            raise VidkitError(f"camera {name} has `ease` {word!r}", scene=scope.name, fix='write "linear" or "smooth"')
-        return LinearEasing() if word == "linear" else None
+        if word not in ("smooth", "linear", "curve"):
+            raise VidkitError(f"camera {name} has `ease` {word!r}", scene=scope.name, fix='write "smooth", "linear" or "curve"')
+        return word
 
     def _frame_layers(self, spec: dict, scope: SceneScope, span: SceneSpan, cues: list[Cue]) -> list[Layer]:
         whole = (0.0, scope.seconds + 1.0)       # a layer lasts one second past its scene, so it is still there while the next scene fades in (the join is 0.5 s)

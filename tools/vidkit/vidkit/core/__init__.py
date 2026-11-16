@@ -20,6 +20,7 @@ from .impl.cv_lanczos_sampler import CvLanczosSampler
 from .impl.dict_registry import DictRegistry
 from .impl.easings import LinearEasing, SmoothStep, SpringEasing
 from .impl.fixed_point_crop_path import FixedPointCropPath
+from .impl.hermite_crop_path import HermiteCropPath
 from .impl.focus_crop_planner import FocusCropPlanner
 from .impl.image_camera import ImageCamera
 from .impl.linear_interpolator import LinearInterpolator
@@ -37,5 +38,5 @@ from .models.span import Span
 from .models.text import TextShadow, TextStyle
 from .models.types import Colour, Composition, Frame, MediaFacts, Picture, Theme, set_picture_reducer
 
-__all__ = ["Affine", "CvFrameBlender", "CvLanczosSampler", "Effect", "FONT_ROLES", "PaddedLanczosSampler", "Camera", "CameraFactory", "CropPath", "CropPlanner", "FixedPointCropPath", "FocusCropPlanner", "ImageCamera", "ImageSampler", "PlannedCameraFactory", "DictRegistry", "Easing", "FootageClip", "FootageSource", "FrameBlender", "Interpolator", "LinearEasing", "LinearInterpolator", "PillowFrameBlender", "Registry", "RoleFontSource", "Loudness", "SoundCue", "SoundMixer", "SmoothStep", "SpringEasing", "CameraBox", "CameraKey", "Canvas", "Crop", "CropKey", "Rect", "Span", "TextShadow", "TextStyle", "Colour", "Composition", "Ctx", "FontSource", "Frame", "MediaFacts", "Picture", "PillowCanvas",
+__all__ = ["Affine", "CvFrameBlender", "CvLanczosSampler", "Effect", "FONT_ROLES", "PaddedLanczosSampler", "Camera", "CameraFactory", "CropPath", "CropPlanner", "FixedPointCropPath", "FocusCropPlanner", "HermiteCropPath", "ImageCamera", "ImageSampler", "PlannedCameraFactory", "DictRegistry", "Easing", "FootageClip", "FootageSource", "FrameBlender", "Interpolator", "LinearEasing", "LinearInterpolator", "PillowFrameBlender", "Registry", "RoleFontSource", "Loudness", "SoundCue", "SoundMixer", "SmoothStep", "SpringEasing", "CameraBox", "CameraKey", "Canvas", "Crop", "CropKey", "Rect", "Span", "TextShadow", "TextStyle", "Colour", "Composition", "Ctx", "FontSource", "Frame", "MediaFacts", "Picture", "PillowCanvas",
            "PillowTextRenderer", "Reporter", "TextRenderer", "Theme", "Transform", "VidkitError", "set_picture_reducer", "MapSource"]

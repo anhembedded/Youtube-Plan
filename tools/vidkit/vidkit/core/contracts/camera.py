@@ -63,6 +63,6 @@ class CameraFactory(ABC):
     """
 
     @abstractmethod
-    def build(self, keys: Sequence[CameraKey], image_size: tuple[int, int], frame_size: tuple[int, int], easing: Easing | None = None) -> Camera:
+    def build(self, keys: Sequence[CameraKey], image_size: tuple[int, int], frame_size: tuple[int, int], easing: Easing | None = None, curve: bool = False) -> Camera:
         """`keys` are sorted by time; `image_size` is the size of the picture the sampler will receive. `easing` joins the keys in place of the factory's own (a pan of several keys
-        that must not stop at each one asks for a linear easing). `VidkitError` for no keys or unsorted keys."""
+        that must not stop at each one asks for a linear easing); `curve` joins the keys along one smooth curve instead (velocity continuous through every key, the easing is not used). `VidkitError` for no keys or unsorted keys."""

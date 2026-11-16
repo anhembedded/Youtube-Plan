@@ -23,6 +23,9 @@ Cú lia ở Short được viết nhiều khóa camera để đi theo con đư�
 ## 3. Decision
 🟢 **Chọn B.** `"ease": "linear"` ở cấp camera trong `scenes.json`; nhà máy camera nhận `easing` thay cho easing của nó (VK-76). Mặc định vẫn là chuyển động mượt cũ.
 
+## 3b. Bổ sung (2026-11-16, owner: *"hình như lia camera vẫn bị giật... thêm tính năng cho FX... quỹ đạo cong dc nhưng liên tiếp luôn"*; *"giây 49 đến 52 là một ví dụ bug"*)
+🔵 Đo trên khung thật ở chỗ nối SC-3 sang SC-4: chuyển động giữa hai khung liền nhau rơi từ 14,6 xuống 0,5 rồi tăng lại trong nửa giây, tức ảnh đứng khựng. Nguyên nhân là camera giữ nguyên sau khóa cuối trong lúc cảnh sau tan vào. Sửa: `"through"` (đi tiếp qua đoạn nối) và quỹ đạo cong `"ease": "curve"` (VK-77), một đường cong trơn qua mọi khóa.
+
 ## 4. Consequences
 - Ảnh hưởng (mã): VK-76; AX-3, D-121.
 - Short VP-006 SC-3 đến SC-6 dùng một cú lia liền, vừa đi vừa zoom từ 130% xuống 100%.

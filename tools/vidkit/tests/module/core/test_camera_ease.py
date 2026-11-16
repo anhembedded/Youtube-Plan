@@ -26,6 +26,14 @@ class TestCameraEase(unittest.TestCase):
         steps = [b - a for a, b in zip(xs, xs[1:])]
         self.assertAlmostEqual(min(steps), max(steps), delta=0.01 * max(steps))
 
+    def test_vk_77_a_curve_goes_through_the_keys_with_one_velocity_through_a_bend(self):
+        """VK-77: `curve=True` joins keys that bend along one smooth curve: the speed just before and just after the bend key is the same (straight joins would jump)."""
+        keys = [CameraKey(0.0, CameraBox(1000, 700, 600)), CameraKey(4.0, CameraBox(2000, 700, 600)), CameraKey(8.0, CameraBox(2500, 1100, 600))]
+        cam = self.factory().build(keys, (28000, 1400), (1080, 1920), curve=True)
+        before = (cam.crop_at(3.99).left - cam.crop_at(3.97).left) / 0.02
+        after = (cam.crop_at(4.03).left - cam.crop_at(4.01).left) / 0.02
+        self.assertAlmostEqual(before, after, delta=0.03 * abs(before))
+
 
 if __name__ == "__main__":
     unittest.main()
