@@ -36,6 +36,21 @@ def add_subtitle_arguments(parser: argparse.ArgumentParser) -> None:
     parser.add_argument("--repo", type=Path, default=None, help="the repository root (default: found by walking up from the project folder)")
 
 
+def subtitle_args(**given) -> argparse.Namespace:
+    """The arguments of `video-subtitles` for a caller that is not the command line (`video-make`): every option at its default, then `given` on top, so a new option can never be
+    missing from the namespace.
+
+    >>> subtitle_args(folder=Path("f"), accept=True).clips is None
+    True
+    """
+    parser = argparse.ArgumentParser()
+    add_subtitle_arguments(parser)
+    args = parser.parse_args([str(given.get("folder", "."))])
+    for key, value in given.items():
+        setattr(args, key, value)
+    return args
+
+
 def add_retime_arguments(parser: argparse.ArgumentParser) -> None:
     """Options of `video-retime`: the pauses default to those of the niche pack.
 

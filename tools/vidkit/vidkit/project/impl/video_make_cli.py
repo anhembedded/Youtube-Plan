@@ -20,7 +20,7 @@ from .system_clock import SystemClock
 from .video_build_cli import load_pack, run_video_build
 from .video_project_cli import _repo_root
 from .video_review_cli import sample_times, table
-from .voice_cli import run_video_subtitles
+from .voice_cli import run_video_subtitles, subtitle_args
 
 __all__ = ["add_make_arguments", "run_video_make"]
 
@@ -38,6 +38,8 @@ def add_make_arguments(parser: argparse.ArgumentParser) -> None:
     parser.add_argument("--workers", type=int, default=None, help="how many frames to draw at once (default: the processor cores this machine offers)")
     parser.add_argument("--accept", action="store_true", help="accept subtitles that were noted for a listen")
     parser.add_argument("--no-sheets", action="store_true", help="do not write the contact sheets")
+    parser.add_argument("--clips", type=Path, default=None, help="the folder of the scene clips the voice was joined from: the subtitles are timed clip by clip (see video-subtitles --clips)")
+    parser.add_argument("--longest-pauses", nargs="+", default=[], metavar="SC-n", help="with --clips: scenes whose sentence ends are their longest pauses (see video-subtitles)")
     parser.add_argument("--repo", type=Path, default=None, help="the repository root (default: found by walking up from the project folder)")
 
 
@@ -68,7 +70,7 @@ def run_video_make(args: argparse.Namespace, workers: int) -> int:
         if (project.folder / manifest.NAME).is_file() and not manifest.check(project):
             print("the manifest says the voice, the script and the subtitles are as they were at the last build: the subtitles are kept")
         else:
-            code = run_video_subtitles(argparse.Namespace(folder=args.folder, out=None, force=False, accept=args.accept, noise=None, min=None, repo=repo))
+            code = run_video_subtitles(subtitle_args(folder=args.folder, accept=args.accept, repo=repo, clips=args.clips, longest_pauses=args.longest_pauses))
             if code:
                 return code
         (project.folder / manifest.NAME).unlink(missing_ok=True)     # a failed build must not leave the record of the one before it

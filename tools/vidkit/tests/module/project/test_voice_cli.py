@@ -87,6 +87,20 @@ class TestVoiceCommands(unittest.TestCase):
             self.assertEqual(voice.read_bytes(), before)
 
 
+class TestSubtitleArgs(unittest.TestCase):
+    def test_regression_the_arguments_video_make_gives_to_the_subtitles_hold_every_option_of_the_command(self):
+        """VK-24, VK-22: `video-make` calls the subtitle step without the command line; the namespace it builds must hold every option of `video-subtitles` (it once missed `--clips` and
+        stopped with an AttributeError), with what the caller gives on top of the defaults."""
+        import argparse
+        from vidkit.project.impl.voice_cli import add_subtitle_arguments, subtitle_args
+        parser = argparse.ArgumentParser()
+        add_subtitle_arguments(parser)
+        options = {a.dest for a in parser._actions if a.dest != "help"}
+        args = subtitle_args(folder=Path("f"), accept=True, clips=Path("c"))
+        self.assertLessEqual(options, set(vars(args)))
+        self.assertEqual((args.accept, args.clips, args.force, args.longest_pauses), (True, Path("c"), False, []))
+
+
 class TestJoinVoiceCommand(unittest.TestCase):
     def test_scene_clips_are_joined_into_the_projects_voice_and_a_missing_clip_names_its_scene(self):
         """VK-54: with the clips SC-1 and SC-2 (one for each scene of the script) next to the voice file, `video-join-voice` writes the voice as a WAV of their length plus the
