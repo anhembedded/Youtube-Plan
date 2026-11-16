@@ -3,7 +3,7 @@
   "project": "VP-006",
   "name": "southern-tour-scrolls-2026-vi",
   "lang": "vi",
-  "built_at": "2026-11-16T13:20:01Z",
+  "built_at": "2026-11-16T14:11:35Z",
   "inputs": {
     "script": {
       "file": "Docs/Niches/AMN-8_Museum-Object-Stories/Videos/southern-tour-scrolls-2026/S3_short_script_vi.md",
@@ -19,7 +19,7 @@
     },
     "scenes": {
       "file": "Docs/Niches/AMN-8_Museum-Object-Stories/Videos/southern-tour-scrolls-2026/produce/VP-006_vi/scenes.json",
-      "sha256_12": "c81e82cf156c"
+      "sha256_12": "9ea274738cd5"
     },
     "project": {
       "file": "Docs/Niches/AMN-8_Museum-Object-Stories/Videos/southern-tour-scrolls-2026/produce/VP-006_vi/project.json",
@@ -29,16 +29,15 @@
   "output": {
     "file_name": "southern-tour-scrolls-2026-vi.mp4",
     "kept_in_repo": false,
-    "size_bytes": 40363342,
+    "size_bytes": 40439215,
     "duration_s": 176.4,
     "integrated_lufs": -14.6,
-    "true_peak_db": -1.1,
-    "sha256_12": "b90feecd3b01"
+    "true_peak_db": -1.0,
+    "sha256_12": "24465e43808d"
   },
   "checks": {
     "flag": [],
     "review": [
-      "AU-4",
       "MO-10",
       "TX-1",
       "TX-2"
