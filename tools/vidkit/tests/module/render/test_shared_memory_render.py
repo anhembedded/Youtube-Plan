@@ -81,6 +81,7 @@ class TestSharedMemoryRender(unittest.TestCase):
         sub = SubtitleLayer([(0.0, 2.0, "Hello world")], (0.0, 2.0))
         sc = LayeredScene("SC-SUB", Composition(1080, 1920, 30, 1.0), (sub,))
         sub.bounds(0.5, ctx, (1080, 1920))
-        self.assertGreater(len(pickle.dumps(sc)), 1_000_000)
+        before = len(pickle.dumps(sc))
+        self.assertGreater(before, 5_000)
         ParallelSceneRenderer._clear_caches(sc)
         self.assertLess(len(pickle.dumps(sc)), 5_000)

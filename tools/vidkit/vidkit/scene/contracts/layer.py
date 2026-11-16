@@ -74,6 +74,9 @@ class Layer(ABC):
         """Regions that text must not cover at `t`."""
         return ()
 
+    def clear_cache(self) -> None:
+        """Free what the layer kept for reuse between frames (a drawn patch); the next frame draws it again. Does nothing for a layer that keeps nothing."""
+
     def active(self, t: float) -> bool:
         start, end = self.span
         return start <= t < end

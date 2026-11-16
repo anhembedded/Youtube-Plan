@@ -1,8 +1,10 @@
 """fx: the catalogue of visual effects (docs/fx/README.md, D-078)."""
 from .contracts.card_painter import CardPainter
+from .contracts.ink_layer import InkLayer
 from .contracts.motion import Motion
 from .contracts.overlay import Overlay
 from .contracts.track_snapper import TrackSnapper
+from .models.ink import Ink
 from .models.card_line import CARD_STYLES, CardLine
 from .models.grid_cell import GridCell
 from .models.track import TRACK_KINDS, Track
@@ -34,5 +36,5 @@ from .impl.timeline import Timeline
 from .impl.track_animation import TrackAnimation
 from .impl.transitions import SoftOpen, Wipe
 
-__all__ = ["CARD_STYLES", "CardLine", "CardPainter", "Dateline", "DetailGrid", "EndCard", "FootageLayer", "GridCell", "ImageLayer", "InfoCard", "LabelCardPainter", "Loupe", "MapJourney", "MapPlate", "MicroPush", "MiniMap", "Motion", "ObjectCaption", "Overlay", "PanTiltReveal", "PanelCardPainter", "QuestionCard", "RidgeSnapper", "RulerTimeline", "ScaleBracket", "SoftOpen",
+__all__ = ["CARD_STYLES", "CardLine", "CardPainter", "Dateline", "DetailGrid", "EndCard", "FootageLayer", "GridCell", "ImageLayer", "InfoCard", "Ink", "InkLayer", "LabelCardPainter", "Loupe", "MapJourney", "MapPlate", "MicroPush", "MiniMap", "Motion", "ObjectCaption", "Overlay", "PanTiltReveal", "PanelCardPainter", "QuestionCard", "RidgeSnapper", "RulerTimeline", "ScaleBracket", "SoftOpen",
            "SOURCE_CATEGORIES", "SourceLineLayer", "SourceTag", "SplitCompare", "SubtitleLayer", "Spotlight", "TextLayer", "TRACK_KINDS", "Timeline", "Track", "TrackAnimation", "TrackSnapper", "TwoLayerCard", "Wipe"]

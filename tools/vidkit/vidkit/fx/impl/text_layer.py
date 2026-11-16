@@ -1,17 +1,14 @@
 """A caption that fades in, drawn on a transparent layer (VK-05)."""
 from __future__ import annotations
 
-from collections import OrderedDict
-
 from vidkit.core import Canvas, Ctx, Rect, TextStyle
-from vidkit.scene import Layer
 
-from .ink_cache import cached_layer
+from ..contracts.ink_layer import InkLayer
 
 __all__ = ["TextLayer"]
 
 
-class TextLayer(Layer):
+class TextLayer(InkLayer):
     """A title centred on the title band of the theme: wrapped to the safe zone over as many lines as it needs and shrunk (to 60 percent) when a single word is
     still too wide; sizes scale with the frame width relative to the theme's reference width.
 
@@ -22,7 +19,7 @@ class TextLayer(Layer):
     source = ""
 
     def __init__(self, text: str, span: tuple[float, float], fade: float = 0.3, base_size: int = 64) -> None:
-        self._cache: OrderedDict = OrderedDict()
+        super().__init__()
         self._text, self._span, self._fade, self._base = text, span, fade, base_size
 
     @property
@@ -32,10 +29,6 @@ class TextLayer(Layer):
     @property
     def span(self) -> tuple[float, float]:
         return self._span
-
-    def _ink(self, size: tuple[int, int], ctx: Ctx):
-        """The layer is drawn once per frame size and context, then reused (EPIC-014A)."""
-        return cached_layer(self._cache, size, (ctx.theme, ctx.fonts, ctx.text), lambda: self._draw(size, ctx), 2)
 
     def _draw(self, size: tuple[int, int], ctx: Ctx):
         w, h = size
@@ -52,8 +45,8 @@ class TextLayer(Layer):
         return ctx.text.render_lines(size, lines, font, (w / 2, ctx.theme.title_y * h / ctx.theme.reference_height), style, 1.15)
 
     def bounds(self, t: float, ctx: Ctx, size: tuple[int, int]) -> Rect | None:
-        return ctx.text.ink_bounds(self._ink(size, ctx))
+        return self._ink("text", size, ctx, lambda: self._draw(size, ctx)).bounds
 
     def draw(self, canvas: Canvas, t: float, ctx: Ctx) -> None:
         opacity = max(0.0, min(1.0, (t - self._span[0]) / self._fade)) if self._fade > 0 else 1.0
-        canvas.composite(self._ink(canvas.size, ctx), opacity)
+        self._show(canvas, self._ink("text", canvas.size, ctx, lambda: self._draw(canvas.size, ctx)), opacity)

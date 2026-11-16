@@ -1,21 +1,20 @@
 """FX-22: the object caption: a short label at the top left that says what the object is and where it is (VK-74, D-121, D-123)."""
 from __future__ import annotations
 
-from collections import OrderedDict
 from collections.abc import Sequence
 
 from PIL import Image, ImageDraw
 
 from vidkit.core import Canvas, Ctx, Rect, VidkitError
 
+from ..contracts.ink_layer import InkLayer
 from ..contracts.overlay import Overlay
 from .drawing import fade, wrap_text
-from .ink_cache import cached_layer
 
 __all__ = ["ObjectCaption"]
 
 
-class ObjectCaption(Overlay):
+class ObjectCaption(InkLayer, Overlay):
     """FX-22: a short gold rule, the object's name in the serif face and under it one or more lines in the sans face (the museum and city, the accession number, where the photo
     comes from), all plain text with the theme's thin outline, no box and no background (D-121). It sits at the left margin below the source line, wraps long lines inside
     the frame and fades in and out over the span. Sizes follow the frame width on a vertical frame and its height on a horizontal one.
@@ -31,7 +30,7 @@ class ObjectCaption(Overlay):
             raise VidkitError("the object caption has no name", fix="give the object's name as `name`")
         if not 0.02 <= top <= 0.9:
             raise VidkitError(f"the object caption `top` is {top}", fix="use a share of the frame height between 0.02 and 0.9")
-        self._cache: OrderedDict = OrderedDict()
+        super().__init__()
         self._name, self._span, self._lines = name.strip(), span, tuple(str(x).strip() for x in lines if str(x).strip())
         self._edge, self._top = edge, top
 
@@ -45,10 +44,6 @@ class ObjectCaption(Overlay):
 
     def amount(self, t: float) -> float:
         return fade(t, self._span[0], self._span[1], self._edge)
-
-    def _ink(self, size: tuple[int, int], ctx: Ctx) -> Image.Image:
-        """The caption is drawn once per frame size and context, then reused (EPIC-014A)."""
-        return cached_layer(self._cache, size, (ctx.theme, ctx.fonts, ctx.text), lambda: self._draw(size, ctx), 2)
 
     def _draw(self, size: tuple[int, int], ctx: Ctx) -> Image.Image:
         w, h = size
@@ -72,9 +67,9 @@ class ObjectCaption(Overlay):
     def bounds(self, t: float, ctx: Ctx, size: tuple[int, int]) -> Rect | None:
         if self.amount(t) <= 0:
             return None
-        return ctx.text.ink_bounds(self._ink(size, ctx))
+        return self._ink("caption", size, ctx, lambda: self._draw(size, ctx)).bounds
 
     def draw(self, canvas: Canvas, t: float, ctx: Ctx) -> None:
         a = self.amount(t)
         if a > 0:
-            canvas.composite(self._ink(canvas.size, ctx), a)
+            self._show(canvas, self._ink("caption", canvas.size, ctx, lambda: self._draw(canvas.size, ctx)), a)

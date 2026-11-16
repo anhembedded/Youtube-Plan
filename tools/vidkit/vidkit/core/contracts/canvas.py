@@ -32,8 +32,9 @@ class Canvas(ABC):
         """Paint the whole surface one opaque colour."""
 
     @abstractmethod
-    def composite(self, layer: Image.Image, opacity: float = 1.0) -> None:
-        """Alpha-composite a same-size RGBA layer on top, scaling its alpha by `opacity`."""
+    def composite(self, layer: Image.Image, opacity: float = 1.0, origin: tuple[int, int] | None = None) -> None:
+        """Alpha-composite an RGBA layer on top, scaling its alpha by `opacity`. Without `origin` the layer has the size of the canvas; with `origin` (a pair of integers)
+        it may be smaller and its top-left corner goes there, and it must lie wholly inside the canvas (`ValueError` otherwise)."""
 
     @abstractmethod
     def paste(self, image: Image.Image, origin: tuple[int, int]) -> None:

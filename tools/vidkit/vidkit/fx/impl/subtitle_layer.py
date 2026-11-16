@@ -1,21 +1,21 @@
 """FX-14: the spoken words at the bottom of the frame."""
 from __future__ import annotations
 
-from collections import OrderedDict
 from collections.abc import Sequence
 
 from PIL import Image
 
 from vidkit.core import Canvas, Ctx, Rect, TextShadow, TextStyle
 
+from ..contracts.ink_layer import InkLayer
+from ..models.ink import Ink
 from ..contracts.overlay import Overlay
 from .drawing import fade
-from .ink_cache import cached_layer
 
 __all__ = ["SubtitleLayer"]
 
 
-class SubtitleLayer(Overlay):
+class SubtitleLayer(InkLayer, Overlay):
     """Shows each cue (`(start, end, text)` in the scene's own seconds) wrapped to the width of the safe zone and sitting on the subtitle band: the last line
     ends at `bottom` (a fraction of the frame height). A cue fades in and out over `edge` seconds. `size` is for the theme's reference frame.
 
@@ -29,7 +29,7 @@ class SubtitleLayer(Overlay):
     # ending at 84 % of the height, fades of 0.12 s. With `highlight` the word being said is drawn again in the accent colour (VK-24). A video that needs other values passes them (D-076).
     def __init__(self, cues: Sequence[tuple[float, float, str]], span: tuple[float, float], size: int = 48, bottom: float = 0.84, edge: float = 0.12,
                  highlight: bool = False) -> None:
-        self._cache: OrderedDict = OrderedDict()
+        super().__init__()
         self._cues, self._span, self._size, self._bottom, self._edge, self._highlight = tuple(cues), span, size, bottom, edge, highlight
 
     @property
@@ -58,11 +58,11 @@ class SubtitleLayer(Overlay):
 
     def bounds(self, t: float, ctx: Ctx, size: tuple[int, int]) -> Rect | None:
         text = self._current(t)
-        return None if text is None else ctx.text.ink_bounds(self._render(text, size, ctx, 1.0))
+        return None if text is None else self._render(text, size, ctx, 1.0).bounds
 
     def _render(self, text: str, size: tuple[int, int], ctx: Ctx, amount: float):
         """A cue is drawn once per size, context and fade amount (full amount for most of its time), then reused (EPIC-014A)."""
-        return cached_layer(self._cache, (text, size, amount), (ctx.theme, ctx.fonts, ctx.text), lambda: self._draw(text, size, ctx, amount), 2)
+        return self._ink((text, amount), size, ctx, lambda: self._draw(text, size, ctx, amount))
 
     def _draw(self, text: str, size: tuple[int, int], ctx: Ctx, amount: float):
         font, lines = self._lines(text, size, ctx)
@@ -75,9 +75,9 @@ class SubtitleLayer(Overlay):
     def draw(self, canvas: Canvas, t: float, ctx: Ctx) -> None:
         text, a = self._current(t), self.amount(t)
         if text is not None and a > 0:
-            canvas.composite(self._render(text, canvas.size, ctx, a))
+            self._show(canvas, self._render(text, canvas.size, ctx, a))
             if self._highlight:
-                canvas.composite(self._word(t, text, canvas.size, ctx, a))
+                self._show(canvas, self._word(t, text, canvas.size, ctx, a))
 
     def spoken_word(self, t: float) -> int | None:
         """The number (from 0) of the word being said at `t` in the cue shown then: the cue's seconds are shared out by the characters of its words, each with the space
@@ -104,9 +104,8 @@ class SubtitleLayer(Overlay):
         """The spoken word again, in the accent colour, exactly over its place in the subtitle."""
         index = self.spoken_word(t)
         if index is None:
-            return Image.new("RGBA", size, (0, 0, 0, 0))
-        return cached_layer(self._cache, ("word", text, index, size, amount), (ctx.theme, ctx.fonts, ctx.text),
-                            lambda: self._draw_word(index, text, size, ctx, amount), 2)
+            return Ink(None, (0, 0), None)
+        return self._ink(("word", text, index, amount), size, ctx, lambda: self._draw_word(index, text, size, ctx, amount))
 
     def _draw_word(self, index: int, text: str, size: tuple[int, int], ctx: Ctx, amount: float):
         font, lines = self._lines(text, size, ctx)

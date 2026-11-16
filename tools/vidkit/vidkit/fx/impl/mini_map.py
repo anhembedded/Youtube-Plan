@@ -1,23 +1,23 @@
 """FX-23: a small copy of the whole picture with a gold window that follows the camera (VK-75, D-124)."""
 from __future__ import annotations
 
-from collections import OrderedDict
 from collections.abc import Sequence
 
 from PIL import Image, ImageDraw
 
 from vidkit.core import Camera, Canvas, Ctx, Picture, Rect, VidkitError
 
+from ..contracts.ink_layer import InkLayer
 from ..contracts.overlay import Overlay
+from ..models.ink import Ink
 from .drawing import fade
-from .ink_cache import cached_layer
 
 __all__ = ["MiniMap"]
 
 MIN_SHARE = 0.006        # the narrowest the window is drawn, as a share of the strip, so a tight zoom on a very long picture still shows
 
 
-class MiniMap(Overlay):
+class MiniMap(InkLayer, Overlay):
     """The whole `picture` as a thin strip near the top of the frame, drawn once and reused, and over it a gold window that marks the part the shared `camera` shows now, so a viewer
     of a very long picture (a scroll) always knows where they are. The picture is not flipped: the window moves the way the camera moves. With `labels` the two ends of the strip are
     named under it (left end, right end), plain text with the theme's thin outline (D-121). The strip is `width` times the frame width and `top` times the frame height from the top;
@@ -41,8 +41,7 @@ class MiniMap(Overlay):
             raise VidkitError(f"the mini map `top` is {top}", fix="use a share of the frame height between 0 and 0.9")
         if labels is not None and (isinstance(labels, str) or len(labels) != 2):
             raise VidkitError(f"the mini map `labels` needs exactly two names (left end, right end), got {len(labels)}", fix="write two names, for example [\"THÁI SƠN\", \"TẾ NAM\"]")
-        self._cache: OrderedDict = OrderedDict()
-        self._work: dict[tuple[int, int], Image.Image] = {}
+        super().__init__()
         self._camera, self._picture, self._span, self._width, self._top, self._edge, self._view = camera, picture, span, width, top, edge, view
         self._labels = tuple(str(x).strip() for x in labels) if labels else ()
 
@@ -106,9 +105,9 @@ class MiniMap(Overlay):
         flat.paste(rgba, (0, 0), rgba)
         return flat
 
-    def _base(self, size: tuple[int, int], ctx: Ctx) -> Image.Image:
+    def _base(self, size: tuple[int, int], ctx: Ctx) -> Ink:
         """The strip, its thin frame and the two labels, drawn once per frame size and context (EPIC-014A)."""
-        return cached_layer(self._cache, size, (ctx.theme, ctx.fonts, ctx.text), lambda: self._draw_base(size, ctx), 2)
+        return self._ink("base", size, ctx, lambda: self._draw_base(size, ctx))
 
     def _draw_base(self, size: tuple[int, int], ctx: Ctx) -> Image.Image:
         k, strip = self._geometry(size, ctx)
@@ -129,7 +128,7 @@ class MiniMap(Overlay):
     def bounds(self, t: float, ctx: Ctx, size: tuple[int, int]) -> Rect | None:
         if self.amount(t) <= 0:
             return None
-        return ctx.text.ink_bounds(self._base(size, ctx))
+        return self._base(size, ctx).bounds
 
     def _mark(self, sub: Image.Image, origin: tuple[int, int], size: tuple[int, int], t: float, ctx: Ctx) -> None:
         """The gold window over the strip, drawn on a copy of the base's bounding patch."""
@@ -158,17 +157,8 @@ class MiniMap(Overlay):
         if a <= 0:
             return
         base = self._base(canvas.size, ctx)
-        if getattr(base, "_patch", None) is None:
+        if base.image is None:
             return
-        sub_base, xy = base._patch
-        sub = sub_base.copy()
-        self._mark(sub, xy, canvas.size, t, ctx)
-        work = self._work.get(canvas.size)
-        if work is None:
-            work = Image.new("RGBA", canvas.size, (0, 0, 0, 0))
-            if len(self._work) >= 2:
-                self._work.clear()
-            self._work[canvas.size] = work
-        work.paste(sub, xy)
-        work._patch = (sub, xy)
-        canvas.composite(work, a)
+        sub = base.image.copy()
+        self._mark(sub, base.origin, canvas.size, t, ctx)
+        canvas.composite(sub, a, base.origin)

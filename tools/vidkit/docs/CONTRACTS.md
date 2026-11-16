@@ -149,7 +149,7 @@ Tiền điều kiện là điều bên gọi bảo đảm; hậu điều kiện 
 | `Canvas.image`, `size` | — | ảnh RGBA đục (alpha 255), cỡ cố định | — |
 | `Canvas.fill(colour)` | `colour` hợp lệ | phủ cả mặt một màu đục | — |
 | `Canvas.paste(image, origin)` (đã cài) | `image` đục, có thể nhỏ hơn canvas; `origin` là cặp số nguyên | thay hẳn vùng tại `origin`, cắt phần ngoài canvas | — |
-| `Canvas.composite(layer, opacity=1.0)` | `layer` RGBA cùng cỡ canvas; `opacity` 0,0 đến 1,0 | canvas vẫn đục, ngoài chữ không đổi | `ValueError` khác cỡ |
+| `Canvas.composite(layer, opacity=1.0, origin=None)` | `layer` RGBA; không có `origin` thì cùng cỡ canvas, có `origin` (cặp số nguyên) thì có thể nhỏ hơn và nằm trọn trong canvas; `opacity` 0,0 đến 1,0 | canvas vẫn đục, ngoài chữ không đổi | `ValueError` khác cỡ khi không có `origin`, hoặc nằm ngoài canvas, hoặc `origin` không nguyên |
 | `TextRenderer.render(size, text, font, centre, fill, alpha, stroke, stroke_width)` (đã cài: nhận `TextStyle` và `TextShadow`; thêm `render_lines` vẽ nhiều dòng chung một bóng) | `alpha` 0 đến 255 | lớp RGBA trong suốt cỡ `size`, chữ canh giữa tại `centre`, không cắt hay xuống dòng | — |
 | `Easing.value(u)` (đã cài) | — | `u` kẹp vào 0..1; `value(0) = 0`, `value(1) = 1` đúng và liên tục; giữa chừng có thể vượt 1 (lò xo) | — |
 | `Interpolator.blend(a, b, t)` (đã cài) | `a`, `b` cùng kiểu (số thực hoặc bộ số cùng độ dài) | không kẹp `t`; `blend(a, b, 0) = a`, `blend(a, b, 1) = b` | `ValueError` khi khác kiểu |

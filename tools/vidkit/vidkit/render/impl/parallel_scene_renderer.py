@@ -12,7 +12,7 @@ from multiprocessing import shared_memory
 from PIL import Image
 
 from vidkit.core import Ctx, Picture, VidkitError, set_picture_reducer
-from vidkit.scene import Scene
+from vidkit.scene import Layer, Scene
 
 from ..contracts.stopwatch import Stopwatch
 from ..models.errors import RenderError
@@ -132,12 +132,11 @@ class ParallelSceneRenderer(FrameSceneRenderer):
             if id(obj) in seen or isinstance(obj, Picture):
                 continue
             seen.add(id(obj))
+            if isinstance(obj, Layer):
+                obj.clear_cache()
             d = getattr(obj, "__dict__", None)
             if d is not None:
-                for name in ("_cache", "_work"):
-                    if isinstance(d.get(name), dict):
-                        d[name].clear()
-                stack.extend(v for k, v in d.items() if k not in ("_cache", "_work"))
+                stack.extend(d.values())
             elif isinstance(obj, (tuple, list)):
                 stack.extend(obj)
         import gc

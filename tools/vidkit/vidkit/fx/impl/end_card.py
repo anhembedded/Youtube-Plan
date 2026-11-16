@@ -7,13 +7,14 @@ from PIL import Image, ImageDraw
 
 from vidkit.core import Canvas, Ctx, Rect, VidkitError
 
+from ..contracts.ink_layer import InkLayer
 from ..contracts.overlay import Overlay
 from .drawing import draw_spaced, draw_spaced_on_baseline, fade, wrap_text
 
 __all__ = ["EndCard"]
 
 
-class EndCard(Overlay):
+class EndCard(InkLayer, Overlay):
     """FX-21: the closing record card of a video: eyebrow, title, subtitle, a grid of fields (label and value), the museum, the credit line, the promise of the channel and
     a Follow bar. Text sizes follow the frame (at least 40 px on a vertical frame and 28 px on a horizontal one, CR-2); the card sits at the bottom, full width when vertical
     and at the left when horizontal.
@@ -26,6 +27,7 @@ class EndCard(Overlay):
 
     def __init__(self, title: str, span: tuple[float, float], eyebrow: str = "", subtitle: str = "", fields: Sequence[tuple[str, str]] = (), museum: str = "",
                  credit: str = "", promise: str = "", follow: str = "", edge: float = 0.4, bottom: float = 0.93) -> None:
+        super().__init__()
         if not title.strip():
             raise VidkitError("the end card has no title", fix="give the object's name as `title`")
         if not 0.3 <= bottom <= 1.0:
@@ -110,8 +112,13 @@ class EndCard(Overlay):
         a = self.amount(t)
         if a <= 0:
             return
-        box, rows, pad, bar_h, k, floor = self._geometry(canvas.size, ctx)
-        layer = Image.new("RGBA", canvas.size, (0, 0, 0, 0))
+        size = canvas.size
+        self._show(canvas, self._ink(("card", a), size, ctx, lambda: self._paint(size, ctx, a)))
+
+    def _paint(self, size: tuple[int, int], ctx: Ctx, a: float) -> Image.Image:
+        """The whole card at the fade amount `a`, drawn on a transparent frame; the base crops it and reuses it (EPIC-014)."""
+        box, rows, pad, bar_h, k, floor = self._geometry(size, ctx)
+        layer = Image.new("RGBA", size, (0, 0, 0, 0))
         d = ImageDraw.Draw(layer)
         x0, y0, x1, y1 = box
         th, al = ctx.theme, lambda col, v=1.0: col + (round(255 * a * v),)
@@ -120,7 +127,7 @@ class EndCard(Overlay):
         self._draw_rows(d, rows, (x0 + pad + round(8 * k), y0 + pad, x1 - pad), ctx, al, floor)
         if self._follow:
             self._draw_bar(d, (x0, y1, x1, y1 + bar_h), (x0 + pad + round(8 * k), x1 - pad), ctx, al, floor)
-        canvas.composite(layer)
+        return layer
 
     def _draw_rows(self, d: ImageDraw.ImageDraw, rows, origin: tuple[int, int, int], ctx: Ctx, al, floor: int) -> None:
         x, y, xr = origin

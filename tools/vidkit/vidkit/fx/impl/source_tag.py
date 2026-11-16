@@ -5,6 +5,7 @@ from PIL import Image, ImageDraw
 
 from vidkit.core import Canvas, Colour, Ctx, Rect, Theme, VidkitError
 
+from ..contracts.ink_layer import InkLayer
 from ..contracts.overlay import Overlay
 from .drawing import draw_spaced, fade, measure_spaced
 
@@ -13,7 +14,7 @@ __all__ = ["SourceTag", "SOURCE_CATEGORIES"]
 SOURCE_CATEGORIES = ("testimony", "record", "photo", "today")
 
 
-class SourceTag(Overlay):
+class SourceTag(InkLayer, Overlay):
     """FX-19: A small source tag card with category-colored badge and archive details.
 
     >>> SourceTag("record", "NARA Record Group 472", (0.0, 2.0)).fx_id
@@ -31,6 +32,7 @@ class SourceTag(Overlay):
     def __init__(self, category: str, text: str, span: tuple[float, float], country: str = "",
                  badge: str | None = None, y: float = 0.08, x: float | None = None,
                  edge: float = 0.3, size: int = 36) -> None:
+        super().__init__()
         cat_lower = category.strip().lower()
         if cat_lower not in SOURCE_CATEGORIES:
             raise VidkitError(
@@ -133,13 +135,18 @@ class SourceTag(Overlay):
         amount = self.amount(t)
         if amount <= 0:
             return
-        box, fonts, dims, lines = self._layout(canvas.size, ctx)
+        size = canvas.size
+        self._show(canvas, self._ink(("card", amount), size, ctx, lambda: self._paint(size, ctx, amount)))
+
+    def _paint(self, size: tuple[int, int], ctx: Ctx, amount: float) -> Image.Image:
+        """The whole card at the fade amount `amount`, drawn on a transparent frame; the base crops it and reuses it (EPIC-014)."""
+        box, fonts, dims, lines = self._layout(size, ctx)
         x0, y0, x1, y1 = box
         badge_font, country_font, detail_font = fonts
         pill_w, pill_h, pbx, pby, pad_h, pad_v, gap_v, line_h = dims
-        k = canvas.size[0] / ctx.theme.reference_width
+        k = size[0] / ctx.theme.reference_width
 
-        card_layer = Image.new("RGBA", canvas.size, (0, 0, 0, 0))
+        card_layer = Image.new("RGBA", size, (0, 0, 0, 0))
         d = ImageDraw.Draw(card_layer)
         is_label = ctx.theme.card_style == "label"
         fill_col = ctx.theme.paper if is_label else ctx.theme.background
@@ -160,4 +167,4 @@ class SourceTag(Overlay):
         for line in lines:
             d.text((x0 + pad_h, cur_y), line, font=detail_font, fill=text_col + (round(255 * amount),), anchor="lt")
             cur_y += line_h
-        canvas.composite(card_layer)
+        return card_layer

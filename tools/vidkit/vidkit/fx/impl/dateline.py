@@ -5,13 +5,14 @@ from PIL import Image, ImageDraw
 
 from vidkit.core import Canvas, Ctx, Rect, VidkitError
 
+from ..contracts.ink_layer import InkLayer
 from ..contracts.overlay import Overlay
 from .drawing import draw_spaced, fade, measure_spaced, wrap_text
 
 __all__ = ["Dateline"]
 
 
-class Dateline(Overlay):
+class Dateline(InkLayer, Overlay):
     """FX-20: Scene opening dateline locator with location, date and tracking.
 
     >>> Dateline("VỊNH BẮC BỘ · ĐÊM 2 THÁNG 8, 1964", (0.0, 2.5)).fx_id
@@ -23,6 +24,7 @@ class Dateline(Overlay):
     def __init__(self, text: str, span: tuple[float, float], y: float = 0.12,
                  x: float | None = None, edge: float = 0.4, size: int = 42,
                  align: str = "center") -> None:
+        super().__init__()
         trimmed = text.strip()
         if not trimmed:
             raise VidkitError("dateline text cannot be empty", fix="provide a non-empty text string for dateline")
@@ -91,12 +93,17 @@ class Dateline(Overlay):
         amount = self.amount(t)
         if amount <= 0:
             return
-        w, _ = canvas.size
+        size = canvas.size
+        self._show(canvas, self._ink(("card", amount), size, ctx, lambda: self._paint(size, ctx, amount)))
+
+    def _paint(self, size: tuple[int, int], ctx: Ctx, amount: float) -> Image.Image:
+        """The whole card at the fade amount `amount`, drawn on a transparent frame; the base crops it and reuses it (EPIC-014)."""
+        w, _ = size
         k = w / ctx.theme.reference_width
-        box, font, lines, stripe_w, pad_h, pad_v = self._layout(canvas.size, ctx)
+        box, font, lines, stripe_w, pad_h, pad_v = self._layout(size, ctx)
         x0, y0, x1, y1 = box
 
-        card_layer = Image.new("RGBA", canvas.size, (0, 0, 0, 0))
+        card_layer = Image.new("RGBA", size, (0, 0, 0, 0))
         d = ImageDraw.Draw(card_layer)
         rule_w = max(1, round(ctx.theme.rule_weight * k))
         radius = round(ctx.theme.corner_radius * k)
@@ -116,4 +123,4 @@ class Dateline(Overlay):
         for i, line in enumerate(lines):
             draw_spaced(d, (tx, ty + i * round(font.size * 1.30)), line, font, text_col + (round(255 * amount),), ctx.theme.caps_tracking)
 
-        canvas.composite(card_layer)
+        return card_layer

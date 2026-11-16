@@ -69,25 +69,45 @@ class TestInkCache(unittest.TestCase):
             self.assertEqual(a.image.tobytes(), b.image.tobytes())
 
     def test_patch_composite_and_ink_bounds_preserve_exact_pixels_and_faint_alpha(self):
-        """VK-01, VK-05, VK-08: _patch layers composite identically at 0, partial and full opacity without mutating cache, and ink_bounds ignores alpha <= 32."""
-        from collections import OrderedDict
-        from vidkit.fx.impl.ink_cache import cached_layer
-        store = OrderedDict()
+        """VK-01, VK-05, VK-08: an ink patch composites at its origin identically to the full-size layer at 0, partial and full opacity, and its bounds ignore alpha <= 32."""
+        from vidkit.fx import InkLayer
+        from vidkit.scene import Layer
+
+        class Probe(InkLayer):
+            kind, source, text, span = "text", "", "", (0.0, 1.0)
+
+            def draw(self, canvas, t, ctx):
+                pass
+
+        ctx = type("C", (), {"theme": 1, "fonts": 2, "text": PillowTextRenderer()})()
+        probe = Probe()
         raw = Image.new("RGBA", (40, 40), (0, 0, 0, 0))
         raw.putpixel((10, 10), (200, 100, 50, 200))
-        cached = cached_layer(store, "k", (1,), lambda: raw.copy())
-        c_zero = PillowCanvas((40, 40), (10, 20, 30))
-        c_zero.composite(cached, 0.0)
-        self.assertEqual(c_zero.image.getpixel((10, 10)), (10, 20, 30, 255))
-        c_half, c_ref_half = PillowCanvas((40, 40), (10, 20, 30)), PillowCanvas((40, 40), (10, 20, 30))
-        c_half.composite(cached, 0.5)
-        c_ref_half.composite(raw.copy(), 0.5)
-        self.assertEqual(c_half.image.tobytes(), c_ref_half.image.tobytes())
-        c_full, c_ref_full = PillowCanvas((40, 40), (10, 20, 30)), PillowCanvas((40, 40), (10, 20, 30))
-        c_full.composite(cached, 1.0)
-        c_ref_full.composite(raw.copy(), 1.0)
-        self.assertEqual(c_full.image.tobytes(), c_ref_full.image.tobytes())
-        r = PillowTextRenderer()
-        self.assertEqual(r.ink_bounds(cached), r.ink_bounds(raw.copy()))
-        faint = cached_layer(store, "faint", (1,), lambda: Image.new("RGBA", (40, 40), (255, 255, 255, 16)))
-        self.assertIsNone(r.ink_bounds(faint))
+        ink = probe._ink("k", (40, 40), ctx, lambda: raw.copy())
+        self.assertEqual((ink.image.size, ink.origin), ((1, 1), (10, 10)))
+        for opacity in (0.0, 0.5, 1.0):
+            a, ref = PillowCanvas((40, 40), (10, 20, 30)), PillowCanvas((40, 40), (10, 20, 30))
+            probe._show(a, ink, opacity)
+            ref.composite(raw.copy(), opacity)
+            self.assertEqual(a.image.tobytes(), ref.image.tobytes())
+        self.assertEqual(ink.bounds, PillowTextRenderer().ink_bounds(raw))
+        self.assertIs(probe._ink("k", (40, 40), ctx, lambda: self.fail("drawn again")), ink)
+        faint = probe._ink("faint", (40, 40), ctx, lambda: Image.new("RGBA", (40, 40), (255, 255, 255, 16)))
+        self.assertIsNone(faint.bounds)
+        probe.clear_cache()
+        self.assertIsNot(probe._ink("k", (40, 40), ctx, lambda: raw.copy()), ink)
+        self.assertIsInstance(probe, Layer)
+
+    def test_composite_with_origin_places_a_small_layer_and_rejects_one_outside(self):
+        """VK-05: `Canvas.composite(layer, opacity, origin)` puts a smaller layer at `origin` like a full-size one; a layer outside the canvas, a float origin or a small layer without origin raises."""
+        small, full = Image.new("RGBA", (2, 2), (255, 0, 0, 255)), Image.new("RGBA", (10, 10), (0, 0, 0, 0))
+        full.paste(small, (3, 4))
+        a, b = PillowCanvas((10, 10), (9, 9, 9)), PillowCanvas((10, 10), (9, 9, 9))
+        a.composite(small, 1.0, (3, 4))
+        b.composite(full)
+        self.assertEqual(a.image.tobytes(), b.image.tobytes())
+        for bad in ((9, 9), (-1, 0), (1.5, 0)):
+            with self.assertRaises(ValueError):
+                PillowCanvas((10, 10)).composite(small, 1.0, bad)
+        with self.assertRaises(ValueError):
+            PillowCanvas((10, 10)).composite(small)

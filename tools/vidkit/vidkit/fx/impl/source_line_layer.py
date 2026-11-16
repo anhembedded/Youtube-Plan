@@ -1,17 +1,14 @@
 """The on-screen source line every picture needs (CH-9 item 7, VK-16)."""
 from __future__ import annotations
 
-from collections import OrderedDict
-
 from vidkit.core import Canvas, Ctx, Rect, TextStyle
-from vidkit.scene import Layer
 
-from .ink_cache import cached_layer
+from ..contracts.ink_layer import InkLayer
 
 __all__ = ["SourceLineLayer"]
 
 
-class SourceLineLayer(Layer):
+class SourceLineLayer(InkLayer):
     """A small fixed line near the top of the frame.
 
     >>> SourceLineLayer("The Met", (0.0, 2.0)).kind
@@ -21,7 +18,7 @@ class SourceLineLayer(Layer):
     source = ""
 
     def __init__(self, text: str, span: tuple[float, float], base_size: int = 30) -> None:
-        self._cache: OrderedDict = OrderedDict()
+        super().__init__()
         self._text, self._span, self._base = text, span, base_size
 
     @property
@@ -31,10 +28,6 @@ class SourceLineLayer(Layer):
     @property
     def span(self) -> tuple[float, float]:
         return self._span
-
-    def _ink(self, size: tuple[int, int], ctx: Ctx):
-        """The layer is drawn once per frame size and context, then reused (EPIC-014A)."""
-        return cached_layer(self._cache, size, (ctx.theme, ctx.fonts, ctx.text), lambda: self._draw(size, ctx), 2)
 
     def _draw(self, size: tuple[int, int], ctx: Ctx):
         w, h = size
@@ -49,7 +42,7 @@ class SourceLineLayer(Layer):
         return ctx.text.render(size, self._text, font, (w / 2, ctx.theme.source_y * h / ctx.theme.reference_height), style)
 
     def bounds(self, t: float, ctx: Ctx, size: tuple[int, int]) -> Rect | None:
-        return ctx.text.ink_bounds(self._ink(size, ctx))
+        return self._ink("line", size, ctx, lambda: self._draw(size, ctx)).bounds
 
     def draw(self, canvas: Canvas, t: float, ctx: Ctx) -> None:
-        canvas.composite(self._ink(canvas.size, ctx))
+        self._show(canvas, self._ink("line", canvas.size, ctx, lambda: self._draw(canvas.size, ctx)))
