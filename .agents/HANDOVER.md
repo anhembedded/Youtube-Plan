@@ -1,43 +1,51 @@
-# Handover (written 2026-11-14)
+# Handover (written 2026-11-16)
 
 For an assistant starting a new session on the owner's own PC. Overwrite this file at each handover. Where it disagrees with `CLAUDE.md`, the constitution or a decision record, those win.
 
 ## 0. Start here
-1. `git pull origin main`. Read `CLAUDE.md`, then `Docs/README.md` §1, then the `## Resume` section of each task marked 🟡: `Tasks/epics/EPIC-009_vidkit-video-toolkit/incomplete/EPIC-009W_port-video-06-docs.md`, `Tasks/epics/EPIC-012_derisk-vietnam-war-vietnamese-eyes/incomplete/EPIC-012A_*.md` and `EPIC-012B_*.md`.
-2. Reply in Vietnamese, conclusion first, say plainly what is verified and what is not. The owner is Nathan Tran, solo, lives in Vietnam, 14 hours a week.
-3. Windows: run `vidkit <command>` (`vidkit.cmd`); Linux/macOS `./vidkit <command>`. Needs Python 3.12+, Pillow, ffmpeg on PATH. `vidkit video-next <video folder>` prints the stage and next step of a video. Windows is only partly verified (the owner ran the module tests once); CI has never run.
+1. `git pull origin main`. Read `CLAUDE.md`, then `Docs/README.md` §1, then the `## Resume` section of each task marked 🟡 (`Tasks/epics/EPIC-013_vidkit-niche-visual-identity/incomplete/EPIC-013G_pack-values-and-trial.md`, `EPIC-013H_*.md`, and any EPIC-012 or EPIC-014 task still open).
+2. Reply in Vietnamese, conclusion first, say plainly what is verified and what is not. The owner is Nathan Tran, solo, lives in Vietnam, 14 hours a week. He talks in short chat lines; read them for intent ("fix luôn" means do it, "cho tui xem" means show first).
+3. Windows: `vidkit <command>` (`vidkit.cmd`); Linux/macOS `./vidkit <command>`. Needs Python 3.12+, Pillow, ffmpeg on PATH. `vidkit video-next <video folder>` prints the stage and next step. A cloud session cannot see files that exist only on the owner's PC: ask him to commit and push, then pull.
 
 ## 1. Rules that always apply
-- Commit and push straight to `main`, then `git push origin main:claude/great-albattani-6cukhy`. No pull requests. End commit messages with `Co-Authored-By` and `Claude-Session` lines of the running session. GitHub can answer 503: retry with a pause.
-- Before each commit: `python3 .github/scripts/status_page.py`, then `python3 .github/scripts/check_docs.py`; it must exit 0. It runs the vidkit tests (integration takes 100 to 220 s: wait, do not kill unless it hangs over five minutes).
-- Project documents under `Docs/` and `Tasks/` hold no AI-process words (skill, invariant, tier, constitution...). Every statement is a Fact with an SRC id, an Assumption (A-n) or an Open question (Q-nnn). Moving to the next gate or using third-party material, spending money, creating a channel or account, publishing: only the owner decides, with his quote recorded (decision record D-nnn and `Docs/README.md` §3 for gates).
-- No new third-party packages (D-067). Code in `tools/vidkit/` follows `.agents/rules/vidkit-code-rules.md` and `.agents/skills/develop-vidkit/SKILL.md`. Before handing a cut to the owner, look at frames (`vidkit video-frame`): passing rows prove numbers, not looks.
-- Web tools: many sites refuse the page reader (403, 503, redirect loops: NSA, media.defense.gov, DocsTeach, Navy library, UNHCR, qdnd.vn). Record a page you could not read as "chưa đọc" in the sources; never answer from memory. The owner can download files with a browser: ask for the exact links and a folder (`Docs/Evidence/`, each file under 50 MiB).
+- Commit and push straight to `main`, then `git push -f origin HEAD:claude/great-albattani-6cukhy` if a mirror branch is named for the session. No pull requests. End commit messages with the `Co-Authored-By` and `Claude-Session` lines of the running session. Run `git pull --rebase origin main` before pushing: other sessions push to the same branch (decision numbers D-nnn and VP-nnn can collide).
+- Before each commit: `python3 .github/scripts/status_page.py`, then `python3 .github/scripts/check_docs.py` (it runs the four vidkit test levels; integration takes 90 to 230 s; `VIDKIT_SKIP_MEDIA=1` skips it and must be stated). Project documents under `Docs/` and `Tasks/` hold no AI-process words (skill, invariant, tier, constitution...).
+- Every statement is a Fact with an SRC id, an Assumption (A-n) or an Open question (Q-nnn). Only the owner decides: the next gate, third-party material, money, accounts, publishing; record his words in a decision record `D-nnn` and the index.
+- No new third-party packages (D-067). Code in `tools/vidkit/` follows `.agents/rules/vidkit-code-rules.md` and `.agents/skills/develop-vidkit/SKILL.md` (test first, four levels, independent review by a fresh reader, SPEC and design docs in the same commit). Look at real frames before handing a cut to the owner: passing rows prove numbers, not looks.
+- Never make a voice, a map or a third-party asset yourself; the owner makes the voice. Do not read the voice by ear: check subtitle edges against `ffmpeg silencedetect`.
+- Web tools: many sites refuse the page reader or rate-limit (Wikimedia API answered "too many requests"). Record unread pages as "chưa đọc".
 
-## 2. State of the two workstreams
-### A. vidkit and video 06 (AMN-8, "Objects of Asia")
-- vidkit (ten modules, four test levels: unit 100, module 333, integration 36, regression 14, all green on Linux) can build a video from `scenes.json`; commands in `tools/vidkit/docs/USAGE.md`. Recent: `video-join-voice` (VK-54), music bed (VK-57, `inputs.music`), card roles (VK-56: title, strong, body, accent, `"---"`), word-highlight subtitles switched on, map policy per language (D-084: national borders only in the Vietnamese cut), `video-next` (VK-55).
-- Video 06 Vietnamese cut (VP-004): built, review rows AU-4, TX-1, TX-2 wait for the owner's listen. English cut (VP-003): blocked by the owner's English voice for script 0.5.0 and a coast-only map image. The old tools (`render_lib.py`, `maps.py`, `examples/amn8-01..05`, `amn8-07`) stay until vidkit can draw maps (D-083 part C).
-- Owner's list not yet done in `EPIC-009W` Resume: less intrusive cards (use `"y"` and `"size"`), the closing card in the CH-9 style, detail zoom at 0:26 and 1:21, ending sound SFX-07 level (measured quiet), more Shakyamuni images.
+## 2. State of the work
 
-### B. AMN-13 "Vietnam War, Vietnamese Eyes" (own channel, D-089)
-- Decisions: D-085 (AMN-11 paused), D-086 (AMN-12 Shorts only), D-087 (AMN-12 held, AMN-13 opened), D-088 (start with Shorts, long form is the main content), D-089 (own channel), D-090 (no UCI permission and no UCI material), D-091 (all topics open, neutral, sourced), D-092 (Gate 2 passed with conditions), D-093 (first topic: Gulf of Tonkin 1964), D-094 (story first, never a data lecture), D-096 (long video is landscape 1920x1080), D-095 (the story begins where the Vietnamese stood: PB-20; S-1 0.5 rewrites SC-1 and SC-2 around Colonel Bot's own account, awaiting the owner's listening test).
-- Work files: `Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/` (`Research/Discover.md`, `Research/S1_image-source-spike.md`, `Sources.md` with SRC-345 to SRC-378, `Videos/gulf-of-tonkin-1964/` with `Pilot-Brief.md` (owner approved, 0.2), `Facts.md` (F-01 to F-24) and `S1_gulf-of-tonkin-script.md` (draft 0.1: six scenes, about 6:48, three Shorts)).
-- Open points, each with its next action:
-  1. The owner listens to the script and answers PB-19: does it sound like a story or a history lecture? If a lecture, he says which scene; rewrite it. Decide the length: keep the tight 6 to 8 minutes, or add the owner's own interview with a Vietnamese Navy veteran (original material, with written consent).
-  2. Facts still "Chờ" (`Facts.md`): F-14 rebuttal (Louis Giles, NSA), F-18, F-19, F-07 and F-08 details (US Navy records), F-22 (House and Senate vote counts). The script has a CHỜ block in SC-4 for the Giles sentence; do not release without it. The owner will save PDFs into `Docs/Evidence/`: Giles https://media.defense.gov/2021/Jun/29/2002751593/-1/-1/0/A_RESPONSE.PDF; NSA release page https://www.nsa.gov/Helpful-Links/NSA-FOIA/Declassification-Transparency-Initiatives/Historical-Releases/Gulf-of-Tonkin/; Navy Department Library pages under https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/t/tonkin-gulf-crisis/; https://vietnamwar50th.com/1945-1964_the_road_to_war/Operation-PIERCE-ARROW. For each file: add an SRC row in `Sources.md`, an evidence note, read it, update `Facts.md` and the script, run the guard.
-  3. Rights: the owner opens catalog.archives.gov and reads "Use Restriction(s)" of the chosen NARA records (NAIDs in the S-1 file); no image or document is used before the owner approves it item by item (VA-02, VA-03 are placeholders). No UCI material, no copied text, images or audio from Vietnamese news sites: information from them is rewritten in own words with the source named (PB-5).
-  4. After the facts are closed: the second pass on the script, the Vietnamese cut (`adapt-video-vietnamese` skill), the voice (AI voice needs the owner's approval of the tool and settings), `video-new` for the project, EPIC-012C (KPI thresholds for the owner), EPIC-012D (the pilot, measure hours: A28).
-- Not done and not authorised: creating the channel or any account, publishing, spending, AI voice or image tools, any third-party material.
+### A. AMN-8 long video "Cuộn Nam tuần" (`Videos/southern-tour-scrolls-2026/`)
+- Long 16:9 video, one video only (D-104). Vietnamese script first (`vi/S2_script_vi.md` 0.3, owner's edited text, 38 scenes, estimated 8:01, facts fixes in §11.1, unsourced lines in §11.2), Facts F-01..F-55, Pilot-Brief PB-1..PB-49, Sound-Design 0.4, Storyboard 0.3 (38 scenes, kit-made cards and timelines).
+- Waiting for the owner: read the Vietnamese script aloud and strike stiff or unsourced lines; listen to the music and pick takes of `SFX-34..47`; the English script and the voice come after; independent source for the story (Hearn 2008 PDF) is still missing (PB-30). The Short below goes first.
+
+### B. AMN-8 Short of the same scroll (`S3_short_script_vi.md`, project `produce/VP-006_vi/`)
+- Script 0.3 is the owner's trimmed text (22 paragraphs, 12 scenes, about 2:38 estimated; D-114 asks about 2 minutes). Two fact fixes in §5b, unsourced lines in §6. `Storyboard-Short.jpg` (24 frames) was made on a scratch copy with estimated subtitles.
+- The old voice and the old build no longer match the script; the build manifest was removed. **Next:** the owner records the voice from §4 of the script (and confirms that the spoken closing line "Objects of Asia. Mỗi cổ vật, một điều ít ai để ý…" overrides D-066), puts it in `vi/clips/short/`, pushes. Then run: `video-retime` (writes a WAV; point `project.json` `voice` at it), `video-subtitles --force --accept`, `video-build --lint-only`, `video-make`, look at frames and sheets, send the mp4.
+- The Short uses `BGM-12` (ending, unresolved; `BGM-13` is the alternative), `BGM-01..03`, `SFX-34..46`, `VA-24` (seven-strip overview of the scroll, made by hand), and the end card FX-21. On-screen text is plain and small (D-121).
+- Not done: independent two-lens review of the Short script, English Short, a vertical version of the three-step process graphic (VA-06), the title size and music levels judged by the owner's ears.
+
+### C. vidkit and the AMN-8 look (EPIC-013)
+- A to F are done (theme properties, font roles, label cards, source tag and dateline, ruler timeline, museum label map plate). G (AMN-8 pack values) is approved by the owner (frames in `Videos/southern-tour-scrolls-2026/theme-trial/`); H (AMN-13 pack values) belongs to the AMN-13 session. New: FX-21 `EndCard` (VK-73), `title.size` in `scenes.json`, `draw_spaced` baseline fix, map factory gets its map source, `tests/unit/fx/__init__.py` (18 unit tests had never run).
+- Golden frames are byte-exact and machine-specific (Pillow 12.3.0 with libraqm on the cloud machine); they may be red on the owner's PC: compare by eye before rewriting and log the machine in `GOLDEN.md`.
+- Decisions of this stretch: D-102 (narrator guide), D-104, D-106, D-107 (owner's voice text), D-109 (companion Short), D-111, D-112, D-114 (Shorts about 2 min, long 8 to 15), D-117 (music and an ending in every AMN-8 video), D-118 and `CH-17` (literary voice, central idea), D-119 (storyboard gate before the voice), D-121 (plain small on-screen text, no boxes).
+
+### D. AMN-8 video 09 "Song kiếm chung một vỏ" (another session)
+- Brief, bilingual Short scripts and a long architecture exist. Found while looking at the images: the register's descriptions of `VA-01` (the two blades and the scabbard laid out) and `VA-03` (the silver mount of the scabbard) are swapped relative to what the files show; the script rows still send `VA-03` to the blades. Not fixed by this session.
+
+### E. AMN-13 "Vietnam War, Vietnamese Eyes" (own channel, D-089)
+- Another session works on it (Gulf of Tonkin 1964, `Videos/gulf-of-tonkin-1964/`). The earlier handover for it (open points on facts "Chờ", NARA rights, PB-19 listening test, D-090 to D-096) still holds: read `Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/` and its `Pilot-Brief.md`. Nothing about AMN-13 was changed by this session except the channel banner and identity text (D-112).
+- Not authorised: creating a channel or account, publishing, spending, AI voice or image tools, any third-party material.
 
 ## 3. Other open threads
-- Q-024 (owner): from 2027-02-01 a new channel needs 1,000 subscribers and 8,000 watch hours in 365 days (long form only counts) or 20 million Shorts views in 90 days (SRC-340). It touches AC1 of the whole project; AMN-13 already chose the long-form route.
-- AMN-12 (Vietnamese viral news in English, Shorts only): held at Discover; the Discover recommends not entering De-risk as defined. AMN-11: paused with EPIC-008. AMN-9: not started.
-- Independent review of Discover outputs is paused (D-041); say so in reports.
+- Q-024 (owner): the Partner Program route for a new channel from 2027-02-01 (SRC-340). Independent review of Discover outputs is paused (D-041); say so in reports. AMN-11 paused, AMN-12 held, AMN-9 not started.
+- Owner's pending list for AMN-8: the voice (Short first), listen to music and SFX takes, strike unsourced lines, confirm the D-066 override, decide the Short's length, upload nothing yet (publishing is his).
 
-## 4. Habits that avoided mistakes in this project
-- Read the primary page first; quote little; cite the page and the date.
-- Show the owner conflicts between sources as they are; do not choose one silently (casualty counts, names, aircraft claims differ).
-- Tell it from where the Vietnamese stood (D-095, PB-20): American-side scenes at most about a third of the narration and linked back to Vietnam; attribute once per scene; no invented thoughts or dialogue.
-- Keep numbers out of the narration (D-094); keep sources behind it (fact table, description, pinned comment, end card).
-- Ask the owner only for decisions that are his (Tier C); take the rest and say what you decided.
+## 4. Habits that avoided mistakes
+- Read the primary page first; quote little; cite the page and the date. Show conflicts between sources; do not choose silently.
+- Open every image before writing scene boxes or registers; look at real frames from the niche pack before asking the owner.
+- Do the tool's own step before asking the owner a question (for example `video-retime` before reading the subtitle notes). When a layout defect shows, fix its mechanism and leave a regression test.
+- Propose first when the owner reviews a look (mock-ups, two options, a recommendation), build after he chooses.
+- Ask the owner only for decisions that are his; take the rest, say what you decided, and write it down.
