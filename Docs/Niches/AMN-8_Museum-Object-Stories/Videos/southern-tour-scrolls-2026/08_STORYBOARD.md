@@ -414,7 +414,7 @@
 7. **SFX:** SFX-05 hợp âm thẻ; SFX-07 âm vang kết
 8. **Music / BG:** BGM-12 nhạc kết thúc
 9. **On-screen text:** `Research & editorial: Objects of Asia · Narration: AI voice` (**chờ owner quyết giọng**, D-048); thẻ hồ sơ: Artist Wang Hui, Date khoảng 1698 (Met: datable to 1698), Medium ink and color on silk, Accession 1979.5a–d; chữ cam kết của kênh.
-10. **Editor notes:** Câu cuối là âm thanh cuối cùng của giọng. Lời kêu gọi (Follow hay Subscribe) chưa quyết: không có trong lời đọc.
+10. **Editor notes:** Câu cuối là âm thanh cuối cùng của giọng. Lời kết chưa có trong lời đọc: xem [Closing-Line-Proposal.md](Closing-Line-Proposal.md).
 
 
 ## Việc tiếp theo
