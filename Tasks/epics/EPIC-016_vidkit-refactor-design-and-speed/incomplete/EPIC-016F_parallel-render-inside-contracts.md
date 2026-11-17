@@ -21,7 +21,7 @@
 | ID | Problem statement | Root cause / Failure mode | Affects |
 | :--- | :--- | :--- | :--- |
 | PRB-5 | Dựng song song dựa vào biến toàn cục, phần riêng của trình thông dịch và việc dò thuộc tính theo tên | Không có cổng cho việc chia sẻ ảnh giữa tiến trình và cho vòng đời của bộ đệm | O2, AC3 |
-| PRB-16 | Dựng song song chưa tỉ lệ với số tiến trình | Khung đi qua hai lần sao chép (về tiến trình cha, rồi vào ffmpeg); chưa đo phần của từng chặng | C3 |
+| PRB-16 | Dựng song song không dùng hết máy và chưa tỉ lệ với số tiến trình | Số tiến trình mặc định là một nửa số luồng; khung đi qua hai lần sao chép (về tiến trình cha, rồi vào ffmpeg); chưa đo phần của từng chặng | C3 |
 
 ## 2. Evaluation criteria (CR-n của bản soát xét)
 | ID | Criterion | Target & Measurement | Addresses |
@@ -37,8 +37,9 @@
 - [ ] 3. Vòng đời bộ đệm có khai báo: lớp và bộ lấy mẫu trả bộ nhớ đệm qua một cách có trong hợp đồng (không dò thuộc tính theo tên); đỉnh bộ nhớ của một tiến trình con khi dựng `VP-001_en` (2.175 khung) được đo trước và sau và không tăng. (CR-5; C3)
 - [ ] 4. Không còn chỗ nuốt mọi lỗi: chia sẻ ảnh thất bại thì lùi về cách sao chép và báo lý do qua `Reporter`. (CR-5)
 - [ ] 5. Phần thời gian của việc chuyển khung được đo bằng lệnh của EPIC-016A; nếu lớn hơn e.g. 10 % thời gian một khung thì thay bằng cách rẻ hơn (mục 4) và ghi số trước và sau; nếu không thì ghi "không đáng làm" kèm số. (CR-4; C3)
-- [ ] 6. `FfmpegEncoder` đọc luồng lỗi của ffmpeg trong lúc ghi khung; test hồi quy với một tiến trình giả in nhiều lỗi (bản soát xét mục 3.4). (CR-5)
-- [ ] 7. Khung dựng song song bằng hệt khung dựng một tiến trình; bốn tầng test và `check_docs.py` xanh; `modules/render.md` cập nhật; rà soát độc lập thiết kế và mã (D-070). (CR-1; AC3)
+- [ ] 6. Số tiến trình mặc định được chọn lại từ dãy đo của EPIC-016A trên máy owner (hôm nay: một nửa số luồng, 6 trên máy 12 luồng); trong lúc vẽ, máy owner dùng từ e.g. 85 % CPU trở lên, và bộ nhớ không vượt mức máy có; quy tắc chọn và nguồn của nó ghi cạnh mã (D-076). (CR-4; C3)
+- [ ] 7. `FfmpegEncoder` đọc luồng lỗi của ffmpeg trong lúc ghi khung; test hồi quy với một tiến trình giả in nhiều lỗi (bản soát xét mục 3.4). (CR-5)
+- [ ] 8. Khung dựng song song bằng hệt khung dựng một tiến trình; bốn tầng test và `check_docs.py` xanh; `modules/render.md` cập nhật; rà soát độc lập thiết kế và mã (D-070). (CR-1; AC3)
 
 ## 4. Approach
 Chia hai bước: (1) đưa mọi thứ vào hợp đồng mà không đổi cách chuyển khung; (2) đo rồi mới quyết cách chuyển khung.

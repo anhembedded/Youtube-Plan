@@ -34,16 +34,17 @@ Mọi task tốc độ của epic cần cùng một thước đo. Hiện chưa c
 - [ ] 1. Có một lệnh đo (tên chốt khi thiết kế, e.g. `vidkit bench <thư mục dự án>`) in cho một dự án: số khung, ms mỗi khung khi vẽ trên một tiến trình, phần thời gian của từng lớp hiệu ứng, thời gian đổi khung sang byte, chuyển khung, mã hóa, và thời gian cả lượt với số tiến trình mặc định; kết quả ra bảng Markdown và JSON; không ghi gì vào thư mục dự án. (CR-4; O2)
 - [ ] 2. Bộ dự án mốc cố định: dự án mẫu dựng ở 1080 × 1920, 30 khung/giây (bằng một tùy chọn đổi khổ, dự án mẫu trong repo giữ khổ nhỏ) và `VP-001_en`; có tùy chọn đo mỗi khung thứ k để chạy nhanh. (CR-4)
 - [ ] 3. `video-build` và `video-make` in thời gian từng bước (dựng cảnh, lint, trộn tiếng, vẽ và mã hóa, kiểm tệp, hậu kiểm, tờ ghép) qua `Reporter`. (CR-4; C3)
-- [ ] 4. Trang số đo trong `tools/vidkit/docs/` có: số của máy đám mây do lệnh đo in ra (so với mục 2 của bản soát xét, lệch thì giải thích); số của máy owner ở chế độ thuần CPU và chế độ `auto` (owner chạy một lệnh và gửi kết quả). Sau đó các chỉ tiêu `e.g.` ở mục 2 của epic được thay bằng chỉ tiêu đã chốt. (CR-4; C3, O2)
-- [ ] 5. EPIC-014 có một dòng ghi chú mới trỏ tới trang số đo, nói rõ con số 5,9 lần so hai dự án khác khổ; không sửa lịch sử cũ. (CR-4)
-- [ ] 6. Phần đo có test đơn vị và mô-đun dùng đồng hồ giả; bật phép đo không đổi khung (so từng điểm ảnh); bốn tầng test và `check_docs.py` xanh; `render.md`, `project.md`, `USAGE.md` cập nhật cùng commit. (CR-1, CR-6)
+- [ ] 4. Lệnh đo báo phần CPU của từng vai (tiến trình cha, các tiến trình vẽ, bộ mã hóa) so với số nhân của máy, và chạy được một dãy số tiến trình (e.g. 3, 6, 8, 10, 11 trên máy 12 luồng) để thấy số nào nhanh nhất. (CR-4; C3)
+- [ ] 5. Trang số đo trong `tools/vidkit/docs/` có: số của máy đám mây do lệnh đo in ra (so với mục 2 của bản soát xét, lệch thì giải thích); số của máy owner ở chế độ thuần CPU và chế độ `auto` (owner chạy một lệnh và gửi kết quả). Sau đó các chỉ tiêu `e.g.` ở mục 2 của epic được thay bằng chỉ tiêu đã chốt. (CR-4; C3, O2)
+- [ ] 6. EPIC-014 có một dòng ghi chú mới trỏ tới trang số đo, nói rõ con số 5,9 lần so hai dự án khác khổ; không sửa lịch sử cũ. (CR-4)
+- [ ] 7. Phần đo có test đơn vị và mô-đun dùng đồng hồ giả; bật phép đo không đổi khung (so từng điểm ảnh); bốn tầng test và `check_docs.py` xanh; `render.md`, `project.md`, `USAGE.md` cập nhật cùng commit. (CR-1, CR-6)
 
 ## 4. Approach
 - **OPT-A (đề nghị):** lệnh đo nằm trong `project`, dùng lại cổng `Stopwatch` của `render`; bấm giờ từng lớp bằng một lớp bọc được tiêm vào khi đo, không đụng đường dựng thường.
 - **OPT-B:** một kịch bản ngoài gói dùng `cProfile` (như cách bản soát xét đã đo). Nhanh, nhưng không có test và dễ lệch khỏi mã.
 - **OPT-C:** bộ đo của bên thứ ba. Cần gói mới, là việc owner quyết (D-067): không chọn.
 
-Chờ owner: chạy lệnh đo trên máy của mình và gửi kết quả (tiêu chí 4).
+Chờ owner: chạy lệnh đo trên máy của mình và gửi kết quả (tiêu chí 4 và 5).
 
 ## 5. Output
 | File or place | Change |

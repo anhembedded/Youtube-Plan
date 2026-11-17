@@ -25,6 +25,7 @@ Số "hôm nay" đo ngày 2026-11-17 trên máy đám mây 4 nhân ảo, đườ
 | Dự án thật dựng cảnh được | 4 trong 7 (2 hỏng vì mặc định của bộ công cụ, 1 chưa đủ đầu vào) | Mọi dự án đủ đầu vào; có phép kiểm tự động |
 | Vẽ một khung, một tiến trình: dự án mẫu ở 1080 × 1920, 30 khung/giây; `VP-001_en` | 136 ms; 121 ms | e.g. giảm một nửa; chốt ở EPIC-016A |
 | `video-build` dự án mẫu ở khổ trên, 3 tiến trình | 43,4 s (nhanh gấp 2,44 lần một tiến trình) | Đo lại ở EPIC-016N; e.g. gần 3 lần với 3 tiến trình |
+| CPU dùng khi `video-build` vẽ, số tiến trình mặc định | 79 % của 4 nhân (máy đám mây); máy owner 12 luồng: chưa đo, mặc định chỉ chạy 6 tiến trình vẽ | e.g. từ 85 % trên máy owner; chốt ở EPIC-016A |
 | `video-review` cho video 23,4 s | 16,1 s, 5 lượt giải mã | 1 đến 2 lượt; thời gian đo lại |
 | Một lần vẽ thẻ `InfoCard` đã đứng yên | 93 ms | e.g. dưới 10 ms, 0 điểm ảnh khác |
 | Thuộc tính riêng gắn lên ảnh; biến toàn cục đổi được; chỗ dùng phần riêng của trình thông dịch | 4 tên trong 7 tệp; 1; 1 | 0; 0; 0, có test giữ |
@@ -65,4 +66,5 @@ Thứ tự làm là thứ tự chữ cái, trừ khi cột phụ thuộc nói kh
 Viết lại bằng ngôn ngữ khác; thêm gói bên thứ ba; thêm hiệu ứng hay đổi diện mạo của ngách (việc của EPIC-013 và các phiên ngách); đổi tên lệnh hay khóa trong `project.json`, `scenes.json` làm hỏng dự án đã có; ghép lớp bằng card đồ họa; gỡ `render_lib.py` cũ (D-083, EPIC-009W); làm video.
 
 ## Notes (newest first)
+- **2026-11-17** — Owner báo khi dựng không tài nguyên nào chạy hết. Đo trên máy đám mây: mặc định dùng 79 % của 4 nhân; `--workers 4` nhanh hơn 13 %. Nguyên nhân trong mã: số tiến trình mặc định bằng nửa số luồng, mỗi tiến trình vẽ một luồng, card đồ họa chỉ mã hóa. Thêm vào `PRB-16`, EPIC-016A (tiêu chí 4) và EPIC-016F (tiêu chí 6).
 - **2026-11-17** — Lập epic sau bản soát xét: 14 task con, chưa sửa mã. Mốc: 735 test xanh trong 108,7 s; dự án mẫu ở 1080 × 1920 vẽ 136 ms mỗi khung trên một tiến trình; `VP-001_en` 121 ms. Chờ owner cho bắt đầu.
