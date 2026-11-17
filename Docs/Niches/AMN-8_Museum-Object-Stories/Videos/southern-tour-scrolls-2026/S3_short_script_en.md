@@ -168,3 +168,10 @@ The same as [§6 of the Vietnamese version](S3_short_script_vi.md): (a) to (k), 
 - **Result:** translated by the author on 2026-11-16 from the reviewed Vietnamese 0.3; word count 373 in 12 scenes (shortened once from 457 to keep the video under 3 minutes). Not read aloud.
 - **Review:** none separate; the owner decided that the reviewed Vietnamese text covers the translation. A rewrite of the English for more image and a silk motif (version 0.2, commit `069036e`) was made and then withdrawn at the owner's request; the git history keeps it.
 - **Next:** the owner reads it aloud and marks stiff lines → the English voice → a project `VP-nnn_en` → the review of the cut → the owner's phone check.
+
+## 8. Assets
+### VA-29 — Scroll three: 35 vertical images for the English photo post
+35 images 1080 × 1920: cover, museum record card and 33 frames cut from `VA-01`, with plain captions on a few. Full description in [photo-set_en/README.md](photo-set_en/README.md) (owner, chat 2026-11-17: the same photo set for the English version).
+- **Files:** `photo-set_en/VA-29_photo-tile-01.jpg` to `photo-set_en/VA-29_photo-tile-35.jpg`
+- **Source:** made from `VA-01` (crop, resize, plain channel text)
+- **Licence:** Original graphic, made from a public-domain image of The Met

@@ -151,5 +151,11 @@ Spotted an error? Reply here — we correct it and note the change.
 
 ---
 
+## 3b. Bài đăng ảnh đi kèm (AMN-8, `D-133`)
+Ảnh ở `{thư mục bộ ảnh}` (01 là cả hiện vật chỉ ghi tên tác phẩm, 02 là thẻ hồ sơ, còn lại là khung cắt, tối đa 35), đăng đúng thứ tự. Caption: dòng 1 ≤ 90 ký tự (`AX-1`), dòng 2 ghi nguồn (`AX-8`); nhãn AI tắt khi chỉ dùng ảnh bảo tàng thật.
+```text
+{caption bài ảnh}
+```
+
 ## 4. Sau khi đăng xong
 1. Chụp màn hình hoặc dán link bài đăng và báo **số phút thực tế owner đã dùng để đăng** cho trợ lý ghi vào `{link to Results.md}` (`KPI-7`, `D-032`).

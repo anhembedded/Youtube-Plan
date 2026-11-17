@@ -83,6 +83,8 @@ flowchart TD
   - Attribution: "Narration: AI voice" when using AI voice; omit when voiced by owner (D-048, D-127).
   - Target platforms: YouTube Shorts and Facebook Reels (TikTok dropped for English D-046; TikTok only for Vietnamese cut D-048).
 
+- AMN-8 only (D-133): make the companion photo set per published language track: cover = whole object full-bleed with the work's name only, record card from `Facts.md`, frames cropped from the museum image (max 35, ordered the way the eye reads the object), captions only from sourced facts; register a `VA-nn`, write the folder README (say which images were viewed) and a photo-post section in the Publish-Pack.
+
 ### 10. Phone Acceptance & Results Logging
 - Owner inspects draft on mobile phone against Editor-Brief §8.
 - Log actual owner hours, revisions, and scene retention markers in `Results.md` (KPI-7).

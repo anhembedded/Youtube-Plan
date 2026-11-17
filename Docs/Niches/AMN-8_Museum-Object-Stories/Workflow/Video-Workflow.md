@@ -2,7 +2,7 @@
 
 | Trường | Giá trị |
 | :--- | :--- |
-| **Phiên bản** | 3.0 (Owner duyệt, [D-129](../../../Decisions/D-129_amn8-video-workflow-3-and-batch-touchpoints.md), 2026-11-16) |
+| **Phiên bản** | 3.1 (Owner duyệt, [D-133](../../../Decisions/D-133_amn8-every-video-has-a-photo-set.md), 2026-11-17) |
 | **Trạng thái** | **Chính thức (Official)** · Cơ sở tiền đề: [D-026](../../../Decisions/D-026_amn8-video-workflow.md), [D-129](../../../Decisions/D-129_amn8-video-workflow-3-and-batch-touchpoints.md) |
 | **Phạm vi áp dụng** | Toàn bộ video thuộc ngách AMN-8 (cả video ngắn Shorts dọc 9:16 và video dài ngang 16:9, [D-104](../../../Decisions/D-104_amn8-one-long-video-southern-tour-16x9.md), [D-127](../../../Decisions/D-127_harmonize-video-production-process-rules.md)) |
 | **Hồ sơ chính thức** | [`../Channel/README.md`](../Channel/README.md) (`CH-1`..`CH-17`), [`../Channel/Editorial-and-Trust.md`](../Channel/Editorial-and-Trust.md), [`../pack.json`](../pack.json) |
@@ -35,7 +35,7 @@ flowchart TD
     G4 --> Gate2{"🔴 Gate 2: Owner duyệt Storyboard (D-119)"}
     Gate2 --> G5["5. Giọng đọc, Phụ đề & Âm thanh"]
     G5 --> G6["6. Dựng bằng vidkit & Tự đo kiểm"]
-    G6 --> G7["7. Publish-Pack & Nghiệm thu"]
+    G6 --> G7["7. Bộ ảnh, Publish-Pack & Nghiệm thu"]
     G7 --> Gate3{"🔴 Gate 3: Owner nghiệm thu điện thoại"}
     Gate3 --> Post["Đăng video & Ghi nhận kết quả"]
 ```
@@ -85,6 +85,7 @@ flowchart TD
 ### Giai đoạn 7: Nghiệm thu trên điện thoại & Gói xuất bản
 1. **Tạo `Publish-Pack.md`:** Soạn thảo từ mẫu `.agents/templates/publish-pack.md` gồm Tiêu đề, Mô tả với Khối minh bạch `CH-9`, Tags, và Bình luận ghim 2 đoạn (Đoạn 1 câu hỏi tương tác `CH-12`; Đoạn 2 bình luận nguồn dữ kiện `F-n`, [D-053](../../../Decisions/D-053_amn8-script-stage-vi-review-facts-comment.md)).
 2. **Khai báo giọng đọc ([D-127](../../../Decisions/D-127_harmonize-video-production-process-rules.md)):** Ghi `"Narration: AI voice"` / `"Giọng đọc: AI"` khi dùng AI; không ghi nhãn AI khi owner tự đọc giọng.
+2b. **Bộ ảnh đi kèm ([D-133](../../../Decisions/D-133_amn8-every-video-has-a-photo-set.md)):** mỗi video có một bộ ảnh theo từng ngôn ngữ được đăng: ảnh 01 là cả hiện vật phủ kín khung, chỉ ghi tên tác phẩm (không câu hook); ảnh 02 là thẻ hồ sơ bảo tàng từ `Facts.md`; các ảnh sau là khung cắt từ ảnh bảo tàng, đánh số theo chiều mắt đọc hiện vật, tối đa 35 ảnh; chú thích chỉ từ dữ kiện có nguồn. Đăng ký `VA-nn` trong sổ tài nguyên, thư mục có README (ghi ảnh đã xem), và mục bài đăng ảnh trong `Publish-Pack.md`.
 3. **Nền tảng xuất bản:** Bản tiếng Anh đăng YouTube Shorts và Facebook Reels ([D-046](../../../Decisions/D-046_drop-tiktok-from-validation.md)); Bản tiếng Việt đăng TikTok ([D-048](../../../Decisions/D-048_amn8-vietnamese-track-tiktok.md)).
 4. 🔴 **Nghiệm thu trên điện thoại (Gate 3):** Trợ lý gửi file qua chat; owner xem bản dựng trên điện thoại. Đạt hết mới đăng công khai.
 5. **Ghi số đo:** Điền số giờ thật của owner vào `Results.md`. Sau 7 ngày, đọc số liệu phân tích kênh đối chiếu các chỉ số KPI.
@@ -116,6 +117,7 @@ flowchart TD
 
 | Phiên bản | Ngày | Căn cứ phê duyệt | Nội dung thay đổi chính |
 | :--- | :--- | :--- | :--- |
+| **3.1** | 2026-11-17 | [D-133](../../../Decisions/D-133_amn8-every-video-has-a-photo-set.md) | Thêm bộ ảnh đi kèm mỗi video vào giai đoạn 7 (có video và có hình) |
 | **3.0** | 2026-11-16 | [D-129](../../../Decisions/D-129_amn8-video-workflow-3-and-batch-touchpoints.md) | Nâng cấp toàn diện lên `vidkit`: tích hợp video dài 16:9 (D-104, D-114), nguồn tiếng Việt (D-107, D-127), nhạc nền bắt buộc (D-117), văn phong văn học (D-118), Cổng Storyboard tĩnh (D-119), chữ trơn không hộp (D-121), ranh giới bản đồ (D-128), bảng rà soát độc lập (D-127); cấu trúc lại 7 giai đoạn logic; áp dụng mô thức gom 3 cụm tương tác (EPIC-015H) |
 | **2.3** | 2026-11-16 | D-121, [D-128](../../../Decisions/D-128_map-generation-assistant-boundary.md) | Chữ trơn nhỏ không hộp; thống nhất ranh giới tạo bản đồ của trợ lý |
 | **2.2** | 2026-11-11 | D-055 | Lời kể viết cho tai, câu chuyển ý, owner đọc to kịch bản |

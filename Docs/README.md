@@ -288,6 +288,7 @@ Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nh�
 | D-130 | AMN-8: câu chốt của Short cuộn Nam tuần giữ nguyên, bỏ bước xác nhận ghi đè D-066 — [chi tiết](Decisions/D-130_amn8-short-closing-line-stands.md) | AX-8, AX-9, D-062, D-066 | Accepted | 2026-11-16 |
 | D-131 | AMN-8: Short cuộn Nam tuần giữ độ dài 2 phút 56 giây (ngoại lệ của D-114) — [chi tiết](Decisions/D-131_amn8-short-nam-tuan-keeps-2m56.md) | AX-3, D-114 | Accepted | 2026-11-16 |
 | D-132 | AMN-8: nhạc nền của cả kênh to hơn, mặc định 22 dB dưới giọng (cho phép 18 đến 26) — [chi tiết](Decisions/D-132_amn8-background-music-louder.md) | AX-8, D-117 | Accepted | 2026-11-16 |
+| D-133 | AMN-8: mỗi video đi kèm một bộ ảnh (ảnh bìa cả hiện vật, thẻ hồ sơ, khung cắt, chú thích) — [chi tiết](Decisions/D-133_amn8-every-video-has-a-photo-set.md) | AX-8, D-048, D-046 | Accepted | 2026-11-17 |
 | D-117 | AMN-8: mọi video từ nay có nhạc nền và nhạc kết thúc (đóng Q-029) — [chi tiết](Decisions/D-117_amn8-southern-tour-background-music-required.md) | C3, D-104, D-107, D-114, PB-28 | Accepted | 2026-11-15 |
 | D-114 | AMN-8: chuẩn hóa thời lượng video — Shorts trung bình 2 phút, video dài 8 đến 15 phút — [chi tiết](Decisions/D-114_amn8-video-durations-shorts-2min-long-8-to-15min.md) | D-012, D-046, D-104, D-109 | Accepted | 2026-11-15 |
 | D-115 | vidkit: hiệu ứng FX-18 chạy đường đi tàu và ngư lôi trên sa bàn (dò theo nét in, video nào có sa bàn thì làm động) — [chi tiết](Decisions/D-115_vidkit-fx18-moving-tracks-on-charts.md) | D-067, D-078, D-101, D-108 | Accepted | 2026-11-15 |
