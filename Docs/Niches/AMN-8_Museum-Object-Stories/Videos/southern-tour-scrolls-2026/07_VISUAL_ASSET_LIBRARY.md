@@ -10,10 +10,10 @@
 ## At a glance
 | | |
 | :--- | :--- |
-| Kết luận | Blueprint **làm được phần lớn** bằng ảnh đã xác minh. Ba chỗ rủi ro thật: (1) ảnh **toàn cuộn bốn** không tồn tại ở Met, phải ghép từ chín đoạn; (2) chiếc lọng ở cuộn sáu (`VA-12`) **rất nhỏ**, khung ba chiếc lọng cùng tỷ lệ chỉ làm được bằng cách phóng và đánh dấu, không bằng cắt gọn; (3) **Thái Sơn ngày nay** (`VA-26`) chỉ được duyệt cho bản Short (D-122), cần owner duyệt riêng cho video dài |
+| Kết luận | Blueprint **làm được phần lớn** bằng ảnh đã xác minh. Ba chỗ rủi ro thật: (1) ảnh **toàn cuộn bốn** không tồn tại ở Met, phải ghép từ chín đoạn; (2) chiếc lọng ở cuộn sáu (`VA-12`) **rất nhỏ**, khung ba chiếc lọng cùng tỷ lệ chỉ làm được bằng cách phóng và đánh dấu, không bằng cắt gọn; (3) ~~Thái Sơn ngày nay (`VA-26`)~~: đã quyết bỏ khỏi video dài ([D-136](../../../../Decisions/D-136_amn8-long-video-no-modern-taishan-photo.md)) |
 | Phát hiện mới | Met có ảnh **Thái Sơn độ phân giải cao hơn** (`VA-30`, 4000 px thay cho 3001 px), **dải tổng quan** của cuộn ba và cuộn sáu (`VA-31` đến `VA-34`) và một cảnh **phố có sân khấu** của cuộn sáu (`VA-35`, 3849 × 2431 px) |
 | Đã làm | Nhập mười một ảnh mới (`VA-30` đến `VA-40`, khoảng 33 MB) vào `images/`: chín của Met và hai của Cleveland (CC0); đăng ký vào sổ tài nguyên và vào [Sources.md](Sources.md) (SRC-426 đến SRC-428). Mở rộng nguồn ngày 2026-11-17: Met (mười chín truy vấn), Cleveland, Art Institute of Chicago, Smithsonian; Wikimedia Commons chưa tìm được (bị giới hạn truy cập) |
-| Chờ | Owner duyệt thư viện; quyết định về `VA-26`; storyboard (bước 4) |
+| Chờ | Owner duyệt thư viện; storyboard (bước 4) |
 
 ## A. Visual Requirements
 Yêu cầu tìm kiếm rút từ Blueprint; **không** khẳng định hình nào cũng có. Cột "Cảnh" là mã của kịch bản khóa.
@@ -27,7 +27,7 @@ Yêu cầu tìm kiếm rút từ Blueprint; **không** khẳng định hình nà
 | VR-05 | Tường thành Tế Nam: cổng thành, cầu đá, đoàn kỵ mã | `SC-2`, `SC-9`, `SC-26` | Gieo ba thứ sẽ quay lại | 4.3, 4.10 |
 | VR-06 | Làng mạc, ruộng đồng, cầu bắc qua sông trong cuộn ba | `SC-10` | Trải nghiệm mở cuộn | 4.3 |
 | VR-07 | Thái Sơn trong tranh (phần kết của cuộn), chất lượng cao | `SC-11` đến `SC-14`, `SC-29` | Đích đến, câu hỏi về nghi lễ | 4.4, 4.5 |
-| VR-08 | Thái Sơn ngày nay | `SC-13` | Màn hình chia đôi "trong tranh, ngày nay" | 4.4 |
+| VR-08 | ~~Thái Sơn ngày nay~~ **Bỏ** ([D-136](../../../../Decisions/D-136_amn8-long-video-no-modern-taishan-photo.md), owner 2026-11-17) | `SC-13` | Màn hình chia đôi: không còn | 4.4 |
 | VR-09 | Tác phẩm khác của Vương Huy | `SC-15`, `SC-16` | Giới thiệu người vẽ | 4.6 |
 | VR-10 | Nét bút, màu khoáng, mặt lụa | `SC-17` đến `SC-19` | "Màu sắc đến sau sự đồng ý" | 4.7 |
 | VR-11 | Quy trình bản nháp, duyệt, lụa (tự dựng) | `SC-18` | Bằng chứng của kiểm soát | 4.7 |
@@ -83,7 +83,7 @@ Mỗi bản ghi lưu cả trang nguồn và giấy phép. "Giấy phép" lấy t
 ### B.5. Hình hiện nay (Wikimedia Commons)
 | Asset | VR, tệp | Nguồn | Giấy phép | Xác minh và hạn chế |
 | :--- | :--- | :--- | :--- | :--- |
-| AS-023 | VR-08, `VA-26` Thái Sơn có cáp treo, 2.048 × 1.360 px | [File:Taishan - cablecars.jpg](https://commons.wikimedia.org/wiki/File:Taishan_-_cablecars.jpg), Nat Krause, 2004 | Miền công cộng do người tải lên tự dành (mẫu PD-self) | **Giới hạn**: [D-122](../../../../Decisions/D-122_amn8-short-two-modern-photos-cc0-pd.md) chỉ cho bản Short, "không mở rộng cho video khác"; **kịch bản khóa dùng ở `SC-13`**: cần owner duyệt riêng (mục E) |
+| AS-023 | VR-08 (bỏ), `VA-26` Thái Sơn có cáp treo, 2.048 × 1.360 px | [File:Taishan - cablecars.jpg](https://commons.wikimedia.org/wiki/File:Taishan_-_cablecars.jpg), Nat Krause, 2004 | Miền công cộng do người tải lên tự dành (mẫu PD-self) | **Không dùng trong video dài** ([D-136](../../../../Decisions/D-136_amn8-long-video-no-modern-taishan-photo.md)); vẫn dùng cho bản Short theo D-122 |
 | AS-024 | Không có cảnh trong kịch bản khóa, `VA-25` cổng Nam hồ Đại Minh | [File:大明湖南門.jpg](https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E6%98%8E%E6%B9%96%E5%8D%97%E9%96%80.jpg), Vitsuha, 2024 | CC0 | **Không dùng** trong video dài (kịch bản khóa không có cảnh Tế Nam ngày nay) |
 
 ### B.6. Hình tự làm từ tài nguyên đã xác minh (`Original graphic`)
@@ -117,7 +117,7 @@ Cho biết Blueprint làm được đến đâu bằng tài nguyên thực tế.
 | Khám phá, `SC-9` | VR-04, VR-05 | AS-001, AS-006 | ✅ | `VA-01` đủ; AS-006 nét hơn nếu cần |
 | Khám phá, `SC-10` | VR-06 | AS-001, AS-007 | ✅ | AS-007 chưa nhập |
 | Khám phá, `SC-11` đến `SC-14` | VR-07 | AS-003 (`VA-30`), AS-002 | ✅ | Cắt bỏ viền và thang màu của `VA-30` |
-| Khám phá, `SC-13` | VR-08 | AS-023 (`VA-26`) | 🟡 | Phạm vi giấy phép, tự dành PD (mục E) |
+| Khám phá, `SC-13` | VR-08 (bỏ) | AS-003 (`VA-30`) | ✅ | Không còn màn hình chia đôi; `SC-13` dùng Thái Sơn trong tranh |
 | Nghi ngờ, `SC-15` đến `SC-17` | VR-09 | AS-018, AS-033 (`VA-39`), AS-034 (`VA-40`) | 🟡 | Vẫn không có chân dung **của** Vương Huy ở Met, Cleveland hay Art Institute; có thêm tranh của ông nét hơn (`VA-39`) |
 | Nghi ngờ, `SC-16`, `SC-17` | VR-03 (lớp trống) | AS-025 | 🔧 | Thêm lớp "chỗ trống" tự vẽ |
 | Nghi ngờ, `SC-17` đến `SC-19` | VR-10, VR-11 | AS-009, AS-019, AS-021, AS-022, AS-026 | ✅ | Chỉ gồm hình minh họa; `VA-14` chưa rõ nguồn |
@@ -129,7 +129,7 @@ Cho biết Blueprint làm được đến đâu bằng tài nguyên thực tế.
 | Vỡ ra, `SC-28` đến `SC-30` | VR-07, VR-03, VR-01 | AS-003, AS-025, AS-004 | ✅ | Dùng lại các hình đã có |
 | Vỡ ra, `SC-31`, `SC-32` | VR-18 | AS-001 | 🔧 | Mép lụa: cắt từ đầu hoặc cuối `VA-01`; khung tối tự làm |
 
-**Tóm tắt (theo 18 yêu cầu VR):** 11 ✅ trọn vẹn (VR-01, 04, 05, 06, 07, 10, 11, 12, 14, 15, 17); 5 🟡 giới hạn (VR-03 bản đồ thiếu lớp, VR-08 Thái Sơn ngày nay, VR-09 Vương Huy, VR-13 ba dải cuộn, VR-16 ba chiếc lọng); 2 🔧 cần dựng (VR-02 thước và dải tỷ lệ, VR-18 mép lụa). **Không yêu cầu nào ❌ thiếu hoàn toàn.** Cảnh có rủi ro thật là `SC-27` (ba chiếc lọng).
+**Tóm tắt (theo 17 yêu cầu VR còn lại sau khi bỏ VR-08):** 11 ✅ trọn vẹn (VR-01, 04, 05, 06, 07, 10, 11, 12, 14, 15, 17); 4 🟡 giới hạn (VR-03 bản đồ thiếu lớp, VR-09 Vương Huy, VR-13 ba dải cuộn, VR-16 ba chiếc lọng); 2 🔧 cần dựng (VR-02 thước và dải tỷ lệ, VR-18 mép lụa). **Không yêu cầu nào ❌ thiếu hoàn toàn.** Cảnh có rủi ro thật là `SC-27` (ba chiếc lọng).
 
 ## D. Asset Selection
 Vai trò đề xuất; storyboard có quyền đổi. Một hình có thể đổi vai trò giữa phim: người xem lúc cuối đã có thêm kiến thức để đọc nó.
@@ -154,7 +154,7 @@ Vai trò đề xuất; storyboard có quyền đổi. Một hình có thể đ�
 1. **Không có ảnh toàn cuộn bốn.** Met chỉ có chín đoạn nối tiếp (AS-012) và không có ảnh tổng quan. Cách thay: ghép chín đoạn thành dải (cần kiểm độ chồng mép; nếu không khớp, dùng ba đến bốn đoạn liền nhau làm "một khúc" và ghi `đoạn` trên hình, không giả làm toàn cuộn).
 2. **Cuộn sáu có dải tổng quan nhưng quá hẹp** (404 đến 620 px cao). Dùng được cho hình xếp cạnh cuộn ba ở `SC-24`; không phóng được. Mười lăm đoạn chi tiết (AS-016) chỉ khoảng 2.000 px rộng (F-51).
 3. **Chiếc lọng ở cuộn sáu (`VA-12`) rất nhỏ**: nhìn bằng mắt từ ảnh thu nhỏ, cỡ vài chục đến khoảng 100 px trên ảnh 4.000 px (chưa đo chính xác). Khoảnh khắc ba chiếc lọng (`SC-27`) vì thế **không cùng tỷ lệ**: cuộn ba và bốn là lọng lớn, cuộn sáu là lọng nhỏ. Cách thay trung thực: phóng lọng nhỏ và khoanh, hoặc nói thẳng bằng hình rằng nó nhỏ hơn; không cắt gọn để trông bằng nhau.
-4. **Thái Sơn ngày nay (`VA-26`).** [D-122](../../../../Decisions/D-122_amn8-short-two-modern-photos-cc0-pd.md) duyệt ảnh này chỉ cho bản Short; giấy phép là "tự dành PD" của người tải lên, chưa có xác nhận thứ hai. Kịch bản khóa dùng nó ở `SC-13`. **Cần owner quyết:** (a) duyệt dùng cho video dài, (b) bỏ màn hình chia đôi (khi đó chỉ còn ảnh trong tranh, `VA-30`), hoặc (c) tìm ảnh có giấy phép chắc hơn.
+4. **Thái Sơn ngày nay (`VA-26`): đã quyết bỏ** ([D-136](../../../../Decisions/D-136_amn8-long-video-no-modern-taishan-photo.md), owner chọn phương án b). `SC-13` dùng `VA-30`; kịch bản khóa nâng 1.4 (chỉ cột hình).
 5. **Không có chân dung Vương Huy** ở Met, Cleveland và Art Institute (đã tìm thêm ngày 2026-11-17). Có tranh của ông: `VA-39` (1695, nét hơn `VA-11`) và `VA-40` (chân dung An Qi do ông vẽ, 1715, không phải chân dung ông). Cách thay: để `VA-39` hoặc `VA-11` nhỏ cạnh bản đồ ở `SC-16`, hoặc bỏ hình người vẽ và để bản đồ trống làm hình chính (đúng ý "người vắng mặt").
 6. **Không có ảnh kho lưu trữ.** Tài nguyên chỉ có hộp sơn mài (`VA-04`). Không dựng cảnh giả; dùng hộp và bóng tối (Blueprint 4.8).
 7. **`VA-14` (mặt lụa) chưa xác định ảnh Met gốc**: sổ tài nguyên chỉ ghi "cắt từ ảnh cuộn ba". Cần truy vết trước khi dùng; nếu không truy được, thay bằng một vùng lụa cắt từ `VA-30` hoặc `AS-006`.

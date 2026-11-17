@@ -127,7 +127,7 @@ Với mỗi khoảnh khắc: *vì sao người xem phải nhìn*, *họ phải n
 ### 4.4. Ngọn núi xuất hiện ở xa (`SC-11` đến `SC-13`)
 - **Vì sao nhìn:** đích đến của cả cuộn; cảm giác "tới nơi".
 - **Phải nhận ra:** cuộn kết ở một ngọn núi linh thiêng, với chùa, cổng và một nhóm người quanh bàn (F-53), nhưng nhà vua không thấy ở đây.
-- **Hình ứng viên:** `VA-02`; màn hình chia đôi `THÁI SƠN · TRONG TRANH` và `THÁI SƠN · NGÀY NAY` (`VA-26`) để người xem thấy một ngọn núi có thật còn đứng đó.
+- **Hình ứng viên:** `VA-02`; `VA-30` (nét cao) giữ chậm, đẩy vào chùa, cổng nhiều lớp và nhóm người quanh bàn; không còn ảnh Thái Sơn hiện nay ([D-136](../../../../Decisions/D-136_amn8-long-video-no-modern-taishan-photo.md)).
 - **Lời:** nhạc hạ xuống khi đỉnh núi hiện (`SC-11`); giải nghĩa "phong thiện" bằng thẻ chữ ngắn, không bài giảng.
 - **Thành công khi:** người xem nhận ra đây là chỗ cuộn *kết*, trước khi nghe câu "không thực hiện lễ tế".
 
@@ -220,7 +220,7 @@ Chưa chọn hình ở đây; chỉ nêu điều Blueprint cần mà kho ảnh c
 | Bản đồ "người vẽ vắng mặt" (4.6) | `VA-05` tám bước | Thêm lớp "chỗ trống" tự vẽ (`Original graphic`) |
 | Hình kho lưu trữ (4.8) | `VA-04` hộp sơn mài | Không có ảnh kho; dùng tối dần và hộp sơn mài, không dựng cảnh giả |
 | Thước 13,9 m (4.2) | Kit tự vẽ | Đồ họa tỷ lệ từ số đo Met (F-01) |
-| Ảnh Thái Sơn hiện nay (4.4) | `VA-26` (cáp treo) | Kiểm giấy phép và chú thích khi dựng |
+| Ảnh Thái Sơn hiện nay (4.4) | `VA-26` | **Bỏ** (D-136); thay bằng `VA-30` |
 
 Quyền sử dụng: mọi ảnh của Met trong video là miền công cộng (SRC-402); ảnh hiện nay `VA-25`, `VA-26` theo bản ghi trong sổ tài nguyên của kịch bản.
 
