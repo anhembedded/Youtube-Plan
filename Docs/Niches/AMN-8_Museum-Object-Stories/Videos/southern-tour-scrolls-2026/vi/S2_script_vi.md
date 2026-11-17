@@ -267,6 +267,14 @@ Làm lại sau khi owner gạch kịch bản; [Sound-Design.md](../Sound-Design.
 | VA-21 | Nghiên mực *Ink pallet* | Met `2015.500.6.20`, miền công cộng (SRC-408) | Có, minh họa |
 | VA-22 | *Inkstone with Bamboo Design* | Met `1981.120.1a–c`, miền công cộng (SRC-408) | Có, minh họa |
 | VA-23 | Tranh mực trên giấy, *Landscapes* của Đới Bản Hiếu | Met `1989.142a–l`, miền công cộng (SRC-408) | Có, minh họa |
+| VA-24 | Toàn cảnh cuộn ba cắt xếp dải (sổ ở [kịch bản Short](../S3_short_script_vi.md#7-assets-asset-register)) | Tự làm từ `VA-01`, `Original graphic` | Có |
+| VA-26 | Sườn Thái Sơn có cáp treo, ảnh hiện nay (sổ ở kịch bản Short; D-122 chỉ cho bản Short, **video dài chờ owner duyệt**) | Wikimedia Commons, Nat Krause, 2004, miền công cộng (tự dành) | Chờ duyệt |
+| VA-30 | Cuộn ba, Thái Sơn độ nét cao, 4000 × 2167 px (có viền đen và thang màu, cần cắt) | Met `1979.5a–d`, `DP-18552-020.jpg`, miền công cộng (SRC-402) | Có, nhập 2026-11-17 |
+| VA-31 | Cuộn ba, dải tổng quan 4000 × 203 px | Met `1979.5a–d`, `DP-18552-001.jpg`, miền công cộng | Có |
+| VA-32 | Cuộn sáu, dải tổng quan a, 4000 × 404 px | Met `1988.350a–d`, `DP-19447-001.jpg`, miền công cộng | Có |
+| VA-33 | Cuộn sáu, dải tổng quan b, 4000 × 620 px | Met `1988.350a–d`, `DP-19447-026.jpg`, miền công cộng | Có |
+| VA-34 | Cuộn sáu, dải tổng quan c, 4000 × 472 px | Met `1988.350a–d`, `DP-19447-027.jpg`, miền công cộng | Có |
+| VA-35 | Cuộn sáu, phố có sân khấu nhiều màu và cầu đá, 3849 × 2431 px | Met `1988.350a–d`, `DT296216.jpg`, miền công cộng | Có |
 
 Địa chỉ ảnh của Met ở [`evidence/image-urls.json`](../evidence/image-urls.json).
 
