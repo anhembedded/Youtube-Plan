@@ -142,7 +142,7 @@ class JsonNichePackLoader(NichePackLoader):
         if "loudness" in data:
             args["loudness"] = self._make(Loudness, data["loudness"], "loudness", file)
         hints = typing.get_type_hints(NichePack)
-        for key in ("font_family", "fonts", "sheet_step", "bed_below_db", "focus_height"):
+        for key in ("font_family", "fonts", "sheet_step", "bed_below_db", "bed_default_db", "sfx_gain_db", "focus_height"):
             if key in data:
                 if not _valid(data[key], hints[key]):
                     raise VidkitError(f"`{key}` has the wrong kind of value: {data[key]!r}", file=str(file), fix=f"write `{key}` as {hints[key]}".replace("typing.", ""))

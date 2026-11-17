@@ -129,5 +129,7 @@ class NichePack:
     map: MapPolicy = field(default_factory=MapPolicy)
     loudness: Loudness | None = None
     bed_below_db: tuple[float, float] = (26.0, 30.0)
+    bed_default_db: float = 28.0
+    sfx_gain_db: float = 0.0
     focus_height: float = 0.5
     pacing: PacingRules = field(default_factory=PacingRules)

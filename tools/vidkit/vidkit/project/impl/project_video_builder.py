@@ -195,7 +195,7 @@ class ProjectVideoBuilder(VideoBuilder):
         if project.music is None:
             return []
         planner = BelowVoiceBedPlanner(*self._pack.bed_below_db)
-        return [planner.cue(project.music, voice_db, self._mean(project.music, None, file), float(data.get("music_below_db", 28.0)))]
+        return [planner.cue(project.music, voice_db, self._mean(project.music, None, file), float(data.get("music_below_db", self._pack.bed_default_db)))]
 
     def _sounds(self, project: VideoProject, data: dict, spans: dict[str, SceneSpan], resolver, file: str) -> tuple[SoundCue, ...]:
         """The voice cue, the music bed, the music of each scene (VK-64) and a cue for every sound effect. `sound_levels` gives, for each sound ID, `[offset_db, file_mean_db]` or only
@@ -225,7 +225,7 @@ class ProjectVideoBuilder(VideoBuilder):
             raise VidkitError(f"sound {sfx['id']} would play for {seconds:g} s", file=file, scene=scene["name"], fix="make `until` later than `at`, or `seconds` above 0")
         fade_in, fade_out = fade_of(sfx.get("fade", 0.0))
         try:
-            return SoundCue(files[0], at, voice_db + offset - mean, bool(sfx.get("loop", False)), seconds=seconds, fade_in=fade_in, fade_out=fade_out)
+            return SoundCue(files[0], at, voice_db + offset - mean + self._pack.sfx_gain_db, bool(sfx.get("loop", False)), seconds=seconds, fade_in=fade_in, fade_out=fade_out)
         except ValueError as e:
             raise VidkitError(f"sound {sfx['id']}: {e}", file=file, scene=scene["name"], fix="give the sound `until` or `seconds` when it fades, and keep the fades shorter than it") from e
 
@@ -248,7 +248,7 @@ class ProjectVideoBuilder(VideoBuilder):
         files = sorted(Path(folder).glob(f"{spec['id']}_*.mp3")) if folder is not None else []
         if not files:
             raise VidkitError(f"music file {spec['id']} not found", scene=name, file=str(folder) if folder else file, fix="set `music_dir` in the inputs of project.json to the folder of the BGM files")
-        below = float(spec.get("below_db", data.get("music_below_db", 28.0)))
+        below = float(spec.get("below_db", data.get("music_below_db", self._pack.bed_default_db)))
         cue = BelowVoiceBedPlanner(*self._pack.bed_below_db).cue(files[0], voice_db, self._mean(files[0], name, file), below)
         fade_in, fade_out = fade_of(spec.get("fade", 1.5))
         start = span.start + resolver.at(name, spec.get("from", 0.0))
