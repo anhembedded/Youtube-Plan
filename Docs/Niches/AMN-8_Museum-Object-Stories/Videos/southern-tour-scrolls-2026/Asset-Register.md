@@ -46,3 +46,4 @@ Sổ `VA-nn` của video dài (`southern-tour-scrolls-2026`, `AMN-8`), tách kh�
 | VA-43 | Cuộn ba, chi tiết thị trấn, 4000 × 3000 px — `images/VA-43_kangxi-scroll3-1979.5-town-tile.jpg` | Met `1979.5a–d`, `DP-18552-012.jpg`, miền công cộng | Có |
 
 Địa chỉ ảnh của Met ở [`evidence/image-urls.json`](evidence/image-urls.json).
+| VA-44 | Ảnh bìa 1080 × 1920 cho Short tiếng Anh: cắt `VA-03` quanh chiếc lọng, tối dần ngoài vòng sáng, chữ `WHO IS UNDER THE GOLDEN UMBRELLA?` — `images/VA-44_thumbnail-short-en-9x16.jpg` | Tự làm từ `VA-03` (Met `1979.5a–d`, miền công cộng, SRC-402), `Original graphic` | Có, chờ owner duyệt |

@@ -7,7 +7,7 @@
 | **Hiện vật chính** | Met `1979.5a–d` (Khang Hy, cuộn 3), `1984.16a–c` và `1988.350a–d` (Càn Long, cuộn 4 và 6) | Ảnh miền công cộng của bảo tàng (`SRC-402`, `D-014`) |
 | **File video (`.mp4`)** | `produce/VP-008_en/build/southern-tour-scrolls-2026.mp4` (bản nháp `sample`); **đăng bản dựng `--quality final`** | Dựng cục bộ (`D-056`); sha256 ghi ở `build-manifest.json` sau khi dựng bản cuối. **Chưa khóa**: bản đăng phải là bản owner đã nghiệm thu trên điện thoại |
 | **File phụ đề (`.srt`)** | `produce/VP-008_en/build/southern-tour-scrolls-2026.srt` | Cho người xem tắt tiếng và nghe tên riêng lạ vẫn hiểu (`AX-10`, `SRC-206`) |
-| **Ảnh bìa 9:16** | Khung mở đầu SC-1 (lọng vàng cận cảnh, câu hỏi giây 0 đến 2) | `AX-1`, `SRC-204`; chữ không đè vùng giao diện điện thoại |
+| **Ảnh bìa 9:16** | `images/VA-44_thumbnail-short-en-9x16.jpg` (1080 × 1920; lọng vàng trong vòng sáng, chữ `WHO IS UNDER THE GOLDEN UMBRELLA?`, dòng nhỏ `A 14-METER SILK SCROLL · 1689`); chữ nằm trong 1/3 trên và ở khoảng 78% chiều cao, tránh dải giao diện dưới | `AX-1`, `SRC-204`; chờ owner duyệt |
 | **Quy tắc AX trên điện thoại** | Title: ý chính trong 50 đến 60 ký tự đầu (`AX-1`, `AX-7`); Caption Reels dòng 1 ≤ 90 ký tự (`AX-1`, `AX-8`, `D-029`); bình luận ghim 2 đoạn (`AX-9`, `AX-8`) | Mô tả YouTube mở bằng câu tóm tắt rồi khối minh bạch (`D-033`) |
 
 **Nền tảng của bản này:** YouTube Shorts (mục 1) và Facebook Reels (mục 2), theo chiến lược xác nhận và `D-046` (TikTok chỉ có bản tiếng Việt, `D-048`: xem [Publish-Pack.md](Publish-Pack.md)). Bộ ảnh 35 tấm tiếng Anh ([photo-set_en/Publish-Pack_en.md](photo-set_en/Publish-Pack_en.md)) là bài đăng riêng (`D-133`).
@@ -69,7 +69,7 @@ Kangxi, Kangxi Emperor, Qianlong, Southern Tour, Nanxun, Wang Hui, Jinan, Mount 
 ### 1.4. Các ô chọn nhanh trong YouTube Studio (`CH-5`)
 | Ô cài đặt | Giá trị chọn |
 | :--- | :--- |
-| **Thumbnail** | Khung mở đầu SC-1 (lọng vàng cận cảnh) |
+| **Thumbnail** | Tải `images/VA-44_thumbnail-short-en-9x16.jpg` |
 | **Playlists** | Để trống (chưa đủ hai video cùng vùng) |
 | **Audience** | **No, it's not made for kids** (`SRC-162`) |
 | **Paid promotion** | **Không tích** (`SRC-207`) |
@@ -105,7 +105,7 @@ Image: real photographs (Public Domain), The Metropolitan Museum of Art, 1979.5a
 ### 2.2. Các ô chọn trên Facebook Reels (`CH-5`, `D-031`)
 | Mục cài đặt | Giá trị chọn |
 | :--- | :--- |
-| **Cover / Thumbnail** | Khung mở đầu SC-1 (`AX-1`) |
+| **Cover / Thumbnail** | Tải `images/VA-44_thumbnail-short-en-9x16.jpg` (`AX-1`) |
 | **AI Info / Label (Meta)** | **Bật (On)**: theo `D-031` và chính sách Meta cho giọng đọc AI (`SRC-123`, `SRC-202`) |
 | **Audience / Visibility** | **Public**, sau khi owner xem bản nháp trên điện thoại |
 
