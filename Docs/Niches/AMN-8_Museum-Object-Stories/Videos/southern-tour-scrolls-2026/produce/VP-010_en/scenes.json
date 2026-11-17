@@ -18,15 +18,28 @@
   "VA-41": "VA-41_kangxi-scroll3-1979.5-village-market-tile.jpg",
   "VA-42": "VA-42_kangxi-scroll3-1979.5-stone-arch-bridge-tile.jpg",
   "VA-43": "VA-43_kangxi-scroll3-1979.5-town-tile.jpg",
-  "VA-05": "VA-05_map-route-1689-en-silk_step7.jpg",
-  "VA-05b": "VA-05_map-route-1689-en-silk_step2.jpg",
-  "VA-05c": "VA-05_map-route-1689-en-silk_step4.jpg",
-  "VA-05d": "VA-05_map-route-1689-en-silk_step6.jpg",
-  "VA-06": "VA-06_process-plates-en-silk_step3.jpg",
-  "VA-06b": "VA-06_process-plates-en-silk_step1.jpg",
-  "VA-06c": "VA-06_process-plates-en-silk_step2.jpg"
+  "MAP": "VA-05_map-route-1689-en-silk_base.jpg",
+  "PLATE1": "VA-06_process-plates-en-silk_step1.jpg",
+  "PLATE2": "VA-06_process-plates-en-silk_step2.jpg",
+  "PLATE3": "VA-06_process-plates-en-silk_step3.jpg"
  },
- "sound_levels": {},
+ "sound_levels": {
+  "SFX-34": -30,
+  "SFX-35": -26,
+  "SFX-48": -30,
+  "SFX-38": -22,
+  "SFX-46": -28,
+  "SFX-44": -30,
+  "SFX-47": -30,
+  "SFX-42": -30,
+  "SFX-43": -26,
+  "SFX-40": -28,
+  "SFX-39": -28,
+  "SFX-41": -24,
+  "SFX-45": -26,
+  "SFX-37": -28,
+  "SFX-07": -16
+ },
  "scenes": [
   {
    "name": "SC-1",
@@ -42,7 +55,7 @@
        "w": 1600
       },
       {
-       "t": "end",
+       "t": 5.44,
        "x": 2283,
        "y": 690,
        "w": 900
@@ -54,7 +67,52 @@
     {
      "fx": "FX-02",
      "picture": "VA-03",
-     "camera": "a"
+     "camera": "a",
+     "span": [
+      0,
+      "end"
+     ]
+    },
+    {
+     "fx": "FX-23",
+     "picture": "VA-01",
+     "labels": [
+      "MOUNT TAI",
+      "JINAN"
+     ],
+     "top": 0.13,
+     "span": [
+      1.9,
+      "end"
+     ],
+     "view": [
+      23148,
+      24668
+     ]
+    }
+   ],
+   "subtitle": {
+    "size": 24
+   },
+   "music": [
+    {
+     "id": "BGM-01",
+     "below_db": 20,
+     "fade": 1.5,
+     "from": 0,
+     "until": 41.06
+    }
+   ],
+   "sfx": [
+    {
+     "id": "SFX-34",
+     "at": 0.0,
+     "until": 29.56,
+     "loop": true,
+     "fade": [
+      1.0,
+      2.0
+     ]
     }
    ]
   },
@@ -72,31 +130,64 @@
        "w": 900
       },
       {
-       "t": 2.58,
+       "t": 3.32,
        "x": 1650,
        "y": 800,
        "w": 1500
       },
       {
-       "t": 5.15,
+       "t": 6.85,
        "x": 1000,
        "y": 1350,
        "w": 1500
       },
       {
-       "t": "end",
+       "t": 11.06,
        "x": 2283,
        "y": 690,
-       "w": 1700
+       "w": 1100
       }
-     ]
+     ],
+     "ease": "curve"
     }
    },
    "layers": [
     {
      "fx": "FX-02",
      "picture": "VA-03",
-     "camera": "a"
+     "camera": "a",
+     "span": [
+      0,
+      "end"
+     ]
+    },
+    {
+     "fx": "FX-23",
+     "picture": "VA-01",
+     "labels": [
+      "MOUNT TAI",
+      "JINAN"
+     ],
+     "top": 0.13,
+     "span": [
+      0.0,
+      "end"
+     ],
+     "view": [
+      23148,
+      24668
+     ]
+    }
+   ],
+   "subtitle": {
+    "size": 24
+   },
+   "sfx": [
+    {
+     "id": "SFX-35",
+     "at": {
+      "say": "the stone bridge"
+     }
     }
    ]
   },
@@ -114,7 +205,7 @@
        "w": 1100
       },
       {
-       "t": "end",
+       "t": 13.07,
        "x": 2283,
        "y": 690,
        "w": 1000
@@ -126,7 +217,11 @@
     {
      "fx": "FX-02",
      "picture": "VA-03",
-     "camera": "a"
+     "camera": "a",
+     "span": [
+      0,
+      "end"
+     ]
     },
     {
      "fx": "FX-03",
@@ -139,18 +234,44 @@
      ],
      "dim": 0.45,
      "span": [
-      0.51,
+      0.5,
       "end"
+     ]
+    },
+    {
+     "fx": "FX-23",
+     "picture": "VA-01",
+     "labels": [
+      "MOUNT TAI",
+      "JINAN"
+     ],
+     "top": 0.33,
+     "span": [
+      0.0,
+      "end"
+     ],
+     "view": [
+      23148,
+      24668
      ]
     }
    ],
+   "subtitle": {
+    "size": 24
+   },
    "title": {
     "text": "KANGXI",
     "at": {
      "say": "Kangxi Emperor"
     },
     "size": 44
-   }
+   },
+   "sfx": [
+    {
+     "id": "SFX-48",
+     "at": 1.0
+    }
+   ]
   },
   {
    "name": "SC-4",
@@ -163,13 +284,13 @@
        "t": 0.0,
        "x": 2283,
        "y": 690,
-       "w": 900
+       "w": 1000
       },
       {
-       "t": "end",
-       "x": 2283,
-       "y": 900,
-       "w": 1800
+       "t": 3.11,
+       "x": 2000,
+       "y": 1375,
+       "w": 4000
       }
      ]
     },
@@ -177,13 +298,19 @@
      "picture": "VA-01",
      "keys": [
       {
-       "t": 0.0,
-       "x": 24032,
-       "y": 3640,
-       "w": 2540
+       "t": 3.11,
+       "x": 23908,
+       "y": 634,
+       "w": 1520
       },
       {
-       "t": "end",
+       "t": 9.43,
+       "x": 14062,
+       "y": 3640,
+       "w": 28125
+      },
+      {
+       "t": 11.5,
        "x": 14062,
        "y": 3640,
        "w": 28125
@@ -197,8 +324,8 @@
      "picture": "VA-03",
      "camera": "a",
      "span": [
-      0.0,
-      1.65
+      0,
+      3.11
      ]
     },
     {
@@ -206,7 +333,7 @@
      "picture": "VA-01",
      "camera": "b",
      "span": [
-      1.65,
+      3.11,
       "end"
      ],
      "backdrop": [
@@ -226,9 +353,18 @@
      ],
      "label": "13.9 m",
      "span": [
-      5.79,
+      8.97,
       "end"
      ]
+    }
+   ],
+   "subtitle": {
+    "size": 24
+   },
+   "sfx": [
+    {
+     "id": "SFX-38",
+     "at": 0.3
     }
    ]
   },
@@ -242,11 +378,11 @@
       {
        "t": 0.0,
        "x": 14062,
-       "y": 714,
+       "y": 3640,
        "w": 28125
       },
       {
-       "t": "end",
+       "t": 6.9,
        "x": 26855,
        "y": 714,
        "w": 2540
@@ -259,11 +395,27 @@
      "fx": "FX-02",
      "picture": "VA-01",
      "camera": "a",
+     "span": [
+      0,
+      "end"
+     ],
      "backdrop": [
       10,
       10,
       10
      ]
+    }
+   ],
+   "subtitle": {
+    "size": 24
+   },
+   "music": [
+    {
+     "id": "BGM-02",
+     "below_db": 17,
+     "fade": 1.5,
+     "from": 0,
+     "until": 272.27
     }
    ]
   },
@@ -271,8 +423,8 @@
    "name": "SC-6",
    "source": "Original graphic",
    "cameras": {
-    "a": {
-     "picture": "VA-05b",
+    "m": {
+     "picture": "MAP",
      "keys": [
       {
        "t": 0.0,
@@ -281,41 +433,7 @@
        "w": 1920
       },
       {
-       "t": "end",
-       "x": 960,
-       "y": 540,
-       "w": 1920
-      }
-     ]
-    },
-    "b": {
-     "picture": "VA-05c",
-     "keys": [
-      {
-       "t": 0.0,
-       "x": 960,
-       "y": 540,
-       "w": 1920
-      },
-      {
-       "t": "end",
-       "x": 960,
-       "y": 540,
-       "w": 1920
-      }
-     ]
-    },
-    "c": {
-     "picture": "VA-05d",
-     "keys": [
-      {
-       "t": 0.0,
-       "x": 960,
-       "y": 540,
-       "w": 1920
-      },
-      {
-       "t": "end",
+       "t": 23.1,
        "x": 960,
        "y": 540,
        "w": 1920
@@ -326,38 +444,75 @@
    "layers": [
     {
      "fx": "FX-02",
-     "picture": "VA-05b",
-     "camera": "a",
+     "picture": "MAP",
+     "camera": "m",
      "span": [
-      0.0,
-      {
-       "say": "It traveled along"
-      }
-     ]
-    },
-    {
-     "fx": "FX-02",
-     "picture": "VA-05c",
-     "camera": "b",
-     "span": [
-      {
-       "say": "It traveled along"
-      },
-      {
-       "say": "reached the cities"
-      }
-     ]
-    },
-    {
-     "fx": "FX-02",
-     "picture": "VA-05d",
-     "camera": "c",
-     "span": [
-      {
-       "say": "reached the cities"
-      },
+      0,
       "end"
      ]
+    },
+    {
+     "fx": "FX-18",
+     "camera": "m",
+     "tracks": [
+      {
+       "points": [
+        [
+         740,
+         296
+        ],
+        [
+         765,
+         458
+        ],
+        [
+         770,
+         479
+        ],
+        [
+         868,
+         674
+        ],
+        [
+         842,
+         690
+        ],
+        [
+         919,
+         729
+        ],
+        [
+         900,
+         780
+        ]
+       ],
+       "start": {
+        "say": "set out from Beijing"
+       },
+       "until": {
+        "say": "Yangzi Delta"
+       },
+       "kind": "trail",
+       "colour": [
+        176,
+        138,
+        52
+       ],
+       "width": 3,
+       "head": 6
+      }
+     ]
+    }
+   ],
+   "subtitle": {
+    "size": 24
+   },
+   "sfx": [
+    {
+     "id": "SFX-46",
+     "at": {
+      "say": "set out from Beijing"
+     }
     }
    ]
   },
@@ -365,8 +520,8 @@
    "name": "SC-7",
    "source": "Original graphic",
    "cameras": {
-    "a": {
-     "picture": "VA-05",
+    "m": {
+     "picture": "MAP",
      "keys": [
       {
        "t": 0.0,
@@ -375,7 +530,7 @@
        "w": 1920
       },
       {
-       "t": "end",
+       "t": 16.67,
        "x": 960,
        "y": 540,
        "w": 1920
@@ -386,17 +541,72 @@
    "layers": [
     {
      "fx": "FX-02",
-     "picture": "VA-05",
-     "camera": "a"
+     "picture": "MAP",
+     "camera": "m",
+     "span": [
+      0,
+      "end"
+     ]
+    },
+    {
+     "fx": "FX-18",
+     "camera": "m",
+     "tracks": [
+      {
+       "points": [
+        [
+         740,
+         296
+        ],
+        [
+         765,
+         458
+        ],
+        [
+         770,
+         479
+        ],
+        [
+         868,
+         674
+        ],
+        [
+         842,
+         690
+        ],
+        [
+         919,
+         729
+        ],
+        [
+         900,
+         780
+        ]
+       ],
+       "start": 0,
+       "until": 0.3,
+       "kind": "trail",
+       "colour": [
+        176,
+        138,
+        52
+       ],
+       "width": 3,
+       "head": 6
+      }
+     ]
     }
-   ]
+   ],
+   "subtitle": {
+    "size": 24
+   }
   },
   {
    "name": "SC-8",
    "source": "Original graphic · Image: The Metropolitan Museum of Art · 1979.5a–d",
    "cameras": {
-    "a": {
-     "picture": "VA-05",
+    "m": {
+     "picture": "MAP",
      "keys": [
       {
        "t": 0.0,
@@ -405,7 +615,7 @@
        "w": 1920
       },
       {
-       "t": "end",
+       "t": 13.54,
        "x": 960,
        "y": 540,
        "w": 1920
@@ -422,10 +632,10 @@
        "w": 28125
       },
       {
-       "t": "end",
-       "x": 17500,
+       "t": 13.54,
+       "x": 26855,
        "y": 714,
-       "w": 21000
+       "w": 2540
       }
      ]
     }
@@ -433,11 +643,13 @@
    "layers": [
     {
      "fx": "FX-02",
-     "picture": "VA-05",
-     "camera": "a",
+     "picture": "MAP",
+     "camera": "m",
      "span": [
-      0.0,
-      2.84
+      0,
+      {
+       "say": "More than two thousand miles"
+      }
      ]
     },
     {
@@ -445,7 +657,9 @@
      "picture": "VA-01",
      "camera": "b",
      "span": [
-      2.84,
+      {
+       "say": "More than two thousand miles"
+      },
       "end"
      ],
      "backdrop": [
@@ -453,8 +667,59 @@
       10,
       10
      ]
+    },
+    {
+     "fx": "FX-18",
+     "camera": "m",
+     "tracks": [
+      {
+       "points": [
+        [
+         740,
+         296
+        ],
+        [
+         765,
+         458
+        ],
+        [
+         770,
+         479
+        ],
+        [
+         868,
+         674
+        ],
+        [
+         842,
+         690
+        ],
+        [
+         919,
+         729
+        ],
+        [
+         900,
+         780
+        ]
+       ],
+       "start": 0,
+       "until": 0.3,
+       "kind": "trail",
+       "colour": [
+        176,
+        138,
+        52
+       ],
+       "width": 3,
+       "head": 6
+      }
+     ]
     }
-   ]
+   ],
+   "subtitle": {
+    "size": 24
+   }
   },
   {
    "name": "SC-9",
@@ -470,7 +735,7 @@
        "w": 2540
       },
       {
-       "t": "end",
+       "t": 18.87,
        "x": 24100,
        "y": 714,
        "w": 2540
@@ -483,17 +748,34 @@
     {
      "fx": "FX-02",
      "picture": "VA-01",
-     "camera": "a"
+     "camera": "a",
+     "span": [
+      0,
+      "end"
+     ]
     },
     {
      "fx": "FX-23",
-     "camera": "a",
      "picture": "VA-01",
      "labels": [
       "MOUNT TAI",
       "JINAN"
      ],
-     "top": 0.13
+     "top": 0.13,
+     "span": [
+      0.0,
+      "end"
+     ],
+     "camera": "a"
+    }
+   ],
+   "subtitle": {
+    "size": 24
+   },
+   "sfx": [
+    {
+     "id": "SFX-35",
+     "at": 11.32
     }
    ]
   },
@@ -511,7 +793,7 @@
        "w": 4000
       },
       {
-       "t": "end",
+       "t": 17.04,
        "x": 2300,
        "y": 1380,
        "w": 3500
@@ -528,7 +810,7 @@
        "w": 4000
       },
       {
-       "t": "end",
+       "t": 17.04,
        "x": 1900,
        "y": 1380,
        "w": 3400
@@ -545,7 +827,7 @@
        "w": 4000
       },
       {
-       "t": "end",
+       "t": 17.04,
        "x": 2200,
        "y": 1380,
        "w": 3400
@@ -559,8 +841,8 @@
      "picture": "VA-41",
      "camera": "a",
      "span": [
-      0.0,
-      5.27
+      0,
+      5.62
      ]
     },
     {
@@ -568,8 +850,8 @@
      "picture": "VA-42",
      "camera": "b",
      "span": [
-      5.27,
-      10.54
+      5.62,
+      11.25
      ]
     },
     {
@@ -577,9 +859,79 @@
      "picture": "VA-43",
      "camera": "c",
      "span": [
-      10.54,
+      11.25,
       "end"
      ]
+    },
+    {
+     "fx": "FX-23",
+     "picture": "VA-01",
+     "labels": [
+      "MOUNT TAI",
+      "JINAN"
+     ],
+     "top": 0.13,
+     "span": [
+      0,
+      5.62
+     ],
+     "view": [
+      16380,
+      18080
+     ]
+    },
+    {
+     "fx": "FX-23",
+     "picture": "VA-01",
+     "labels": [
+      "MOUNT TAI",
+      "JINAN"
+     ],
+     "top": 0.13,
+     "span": [
+      5.62,
+      11.25
+     ],
+     "view": [
+      14700,
+      16400
+     ]
+    },
+    {
+     "fx": "FX-23",
+     "picture": "VA-01",
+     "labels": [
+      "MOUNT TAI",
+      "JINAN"
+     ],
+     "top": 0.13,
+     "span": [
+      11.25,
+      "end"
+     ],
+     "view": [
+      9800,
+      11500
+     ]
+    }
+   ],
+   "subtitle": {
+    "size": 24
+   },
+   "sfx": [
+    {
+     "id": "SFX-44",
+     "at": 0.0,
+     "until": "end",
+     "loop": true,
+     "fade": [
+      2.0,
+      2.0
+     ]
+    },
+    {
+     "id": "SFX-47",
+     "at": 7.67
     }
    ]
   },
@@ -597,7 +949,7 @@
        "w": 3000
       },
       {
-       "t": "end",
+       "t": 6.56,
        "x": 2000,
        "y": 950,
        "w": 3200
@@ -609,7 +961,43 @@
     {
      "fx": "FX-02",
      "picture": "VA-30",
-     "camera": "a"
+     "camera": "a",
+     "span": [
+      0,
+      "end"
+     ]
+    },
+    {
+     "fx": "FX-23",
+     "picture": "VA-01",
+     "labels": [
+      "MOUNT TAI",
+      "JINAN"
+     ],
+     "top": 0.13,
+     "span": [
+      0.0,
+      "end"
+     ],
+     "view": [
+      5088,
+      7888
+     ]
+    }
+   ],
+   "subtitle": {
+    "size": 24
+   },
+   "sfx": [
+    {
+     "id": "SFX-42",
+     "at": 0.0,
+     "until": 32.98,
+     "loop": true,
+     "fade": [
+      2.0,
+      2.0
+     ]
     }
    ]
   },
@@ -627,7 +1015,7 @@
        "w": 3200
       },
       {
-       "t": "end",
+       "t": 26.42,
        "x": 2000,
        "y": 950,
        "w": 3000
@@ -639,9 +1027,33 @@
     {
      "fx": "FX-02",
      "picture": "VA-30",
-     "camera": "a"
+     "camera": "a",
+     "span": [
+      0,
+      "end"
+     ]
+    },
+    {
+     "fx": "FX-23",
+     "picture": "VA-01",
+     "labels": [
+      "MOUNT TAI",
+      "JINAN"
+     ],
+     "top": 0.33,
+     "span": [
+      0.0,
+      "end"
+     ],
+     "view": [
+      5088,
+      7888
+     ]
     }
    ],
+   "subtitle": {
+    "size": 24
+   },
    "title": {
     "text": "FENG SHAN",
     "at": {
@@ -664,25 +1076,56 @@
        "w": 3000
       },
       {
-       "t": 4.3,
+       "t": 6.82,
        "x": 1900,
        "y": 1100,
        "w": 2200
       },
       {
-       "t": "end",
+       "t": 13.64,
        "x": 1700,
        "y": 1340,
        "w": 1800
       }
-     ]
+     ],
+     "ease": "curve"
     }
    },
    "layers": [
     {
      "fx": "FX-02",
      "picture": "VA-30",
-     "camera": "a"
+     "camera": "a",
+     "span": [
+      0,
+      "end"
+     ]
+    },
+    {
+     "fx": "FX-23",
+     "picture": "VA-01",
+     "labels": [
+      "MOUNT TAI",
+      "JINAN"
+     ],
+     "top": 0.13,
+     "span": [
+      0.0,
+      "end"
+     ],
+     "view": [
+      5088,
+      7888
+     ]
+    }
+   ],
+   "subtitle": {
+    "size": 24
+   },
+   "sfx": [
+    {
+     "id": "SFX-43",
+     "at": 4.77
     }
    ]
   },
@@ -695,12 +1138,12 @@
      "keys": [
       {
        "t": 0.0,
-       "x": 2000,
-       "y": 950,
-       "w": 3200
+       "x": 1700,
+       "y": 1340,
+       "w": 1800
       },
       {
-       "t": "end",
+       "t": 14.82,
        "x": 2000,
        "y": 950,
        "w": 3200
@@ -712,9 +1155,33 @@
     {
      "fx": "FX-02",
      "picture": "VA-30",
-     "camera": "a"
+     "camera": "a",
+     "span": [
+      0,
+      "end"
+     ]
+    },
+    {
+     "fx": "FX-23",
+     "picture": "VA-01",
+     "labels": [
+      "MOUNT TAI",
+      "JINAN"
+     ],
+     "top": 0.13,
+     "span": [
+      0.0,
+      "end"
+     ],
+     "view": [
+      5088,
+      7888
+     ]
     }
-   ]
+   ],
+   "subtitle": {
+    "size": 24
+   }
   },
   {
    "name": "SC-15",
@@ -730,7 +1197,7 @@
        "w": 1300
       },
       {
-       "t": "end",
+       "t": 10.48,
        "x": 700,
        "y": 1750,
        "w": 1300
@@ -742,7 +1209,37 @@
     {
      "fx": "FX-02",
      "picture": "VA-03",
-     "camera": "a"
+     "camera": "a",
+     "span": [
+      0,
+      "end"
+     ]
+    },
+    {
+     "fx": "FX-23",
+     "picture": "VA-01",
+     "labels": [
+      "MOUNT TAI",
+      "JINAN"
+     ],
+     "top": 0.13,
+     "span": [
+      0.0,
+      "end"
+     ],
+     "view": [
+      23148,
+      24668
+     ]
+    }
+   ],
+   "subtitle": {
+    "size": 24
+   },
+   "sfx": [
+    {
+     "id": "SFX-40",
+     "at": 1.0
     }
    ]
   },
@@ -750,8 +1247,8 @@
    "name": "SC-16",
    "source": "Original graphic",
    "cameras": {
-    "a": {
-     "picture": "VA-05",
+    "m": {
+     "picture": "MAP",
      "keys": [
       {
        "t": 0.0,
@@ -760,7 +1257,7 @@
        "w": 1920
       },
       {
-       "t": "end",
+       "t": 16.28,
        "x": 960,
        "y": 540,
        "w": 1920
@@ -771,24 +1268,87 @@
    "layers": [
     {
      "fx": "FX-02",
-     "picture": "VA-05",
-     "camera": "a"
+     "picture": "MAP",
+     "camera": "m",
+     "span": [
+      0,
+      "end"
+     ]
+    },
+    {
+     "fx": "FX-18",
+     "camera": "m",
+     "tracks": [
+      {
+       "points": [
+        [
+         740,
+         296
+        ],
+        [
+         765,
+         458
+        ],
+        [
+         770,
+         479
+        ],
+        [
+         868,
+         674
+        ],
+        [
+         842,
+         690
+        ],
+        [
+         919,
+         729
+        ],
+        [
+         900,
+         780
+        ]
+       ],
+       "start": 0,
+       "until": 0.3,
+       "kind": "trail",
+       "colour": [
+        176,
+        138,
+        52
+       ],
+       "width": 3,
+       "head": 6
+      }
+     ]
     }
    ],
+   "subtitle": {
+    "size": 24
+   },
    "title": {
     "text": "WANG HUI",
     "at": {
      "say": "Wang Hui"
     },
     "size": 44
-   }
+   },
+   "sfx": [
+    {
+     "id": "SFX-46",
+     "at": {
+      "say": "Wang Hui"
+     }
+    }
+   ]
   },
   {
    "name": "SC-17",
    "source": "Original graphic · Image: The Metropolitan Museum of Art · 1979.5a–d",
    "cameras": {
-    "a": {
-     "picture": "VA-05",
+    "m": {
+     "picture": "MAP",
      "keys": [
       {
        "t": 0.0,
@@ -797,7 +1357,7 @@
        "w": 1920
       },
       {
-       "t": "end",
+       "t": 13.43,
        "x": 960,
        "y": 540,
        "w": 1920
@@ -814,7 +1374,7 @@
        "w": 2400
       },
       {
-       "t": "end",
+       "t": 13.43,
        "x": 1650,
        "y": 1100,
        "w": 2200
@@ -825,11 +1385,13 @@
    "layers": [
     {
      "fx": "FX-02",
-     "picture": "VA-05",
-     "camera": "a",
+     "picture": "MAP",
+     "camera": "m",
      "span": [
-      0.0,
-      5.34
+      0,
+      {
+       "say": "Instead"
+      }
      ]
     },
     {
@@ -837,18 +1399,90 @@
      "picture": "VA-03",
      "camera": "b",
      "span": [
-      5.34,
+      {
+       "say": "Instead"
+      },
       "end"
      ]
+    },
+    {
+     "fx": "FX-18",
+     "camera": "m",
+     "tracks": [
+      {
+       "points": [
+        [
+         740,
+         296
+        ],
+        [
+         765,
+         458
+        ],
+        [
+         770,
+         479
+        ],
+        [
+         868,
+         674
+        ],
+        [
+         842,
+         690
+        ],
+        [
+         919,
+         729
+        ],
+        [
+         900,
+         780
+        ]
+       ],
+       "start": 0,
+       "until": 0.3,
+       "kind": "trail",
+       "colour": [
+        176,
+        138,
+        52
+       ],
+       "width": 3,
+       "head": 6
+      }
+     ]
+    },
+    {
+     "fx": "FX-23",
+     "picture": "VA-01",
+     "labels": [
+      "MOUNT TAI",
+      "JINAN"
+     ],
+     "top": 0.13,
+     "span": [
+      {
+       "say": "Instead"
+      },
+      "end"
+     ],
+     "view": [
+      23148,
+      24668
+     ]
     }
-   ]
+   ],
+   "subtitle": {
+    "size": 24
+   }
   },
   {
    "name": "SC-18",
    "source": "Original graphic",
    "cameras": {
     "a": {
-     "picture": "VA-06b",
+     "picture": "PLATE1",
      "keys": [
       {
        "t": 0.0,
@@ -857,7 +1491,7 @@
        "w": 1920
       },
       {
-       "t": "end",
+       "t": 19.96,
        "x": 960,
        "y": 540,
        "w": 1920
@@ -865,7 +1499,7 @@
      ]
     },
     "b": {
-     "picture": "VA-06c",
+     "picture": "PLATE2",
      "keys": [
       {
        "t": 0.0,
@@ -874,7 +1508,7 @@
        "w": 1920
       },
       {
-       "t": "end",
+       "t": 19.96,
        "x": 960,
        "y": 540,
        "w": 1920
@@ -882,7 +1516,7 @@
      ]
     },
     "c": {
-     "picture": "VA-06",
+     "picture": "PLATE3",
      "keys": [
       {
        "t": 0.0,
@@ -891,7 +1525,7 @@
        "w": 1920
       },
       {
-       "t": "end",
+       "t": 19.96,
        "x": 960,
        "y": 540,
        "w": 1920
@@ -902,10 +1536,10 @@
    "layers": [
     {
      "fx": "FX-02",
-     "picture": "VA-06b",
+     "picture": "PLATE1",
      "camera": "a",
      "span": [
-      0.0,
+      0,
       {
        "say": "These were presented"
       }
@@ -913,7 +1547,7 @@
     },
     {
      "fx": "FX-02",
-     "picture": "VA-06c",
+     "picture": "PLATE2",
      "camera": "b",
      "span": [
       {
@@ -926,7 +1560,7 @@
     },
     {
      "fx": "FX-02",
-     "picture": "VA-06",
+     "picture": "PLATE3",
      "camera": "c",
      "span": [
       {
@@ -934,6 +1568,21 @@
       },
       "end"
      ]
+    }
+   ],
+   "subtitle": {
+    "size": 24
+   },
+   "sfx": [
+    {
+     "id": "SFX-39",
+     "at": 0.5
+    },
+    {
+     "id": "SFX-40",
+     "at": {
+      "say": "Only then"
+     }
     }
    ]
   },
@@ -951,7 +1600,7 @@
        "w": 1200
       },
       {
-       "t": "end",
+       "t": 5.0,
        "x": 1900,
        "y": 2040,
        "w": 1150
@@ -963,9 +1612,33 @@
     {
      "fx": "FX-02",
      "picture": "VA-03",
-     "camera": "a"
+     "camera": "a",
+     "span": [
+      0,
+      "end"
+     ]
+    },
+    {
+     "fx": "FX-23",
+     "picture": "VA-01",
+     "labels": [
+      "MOUNT TAI",
+      "JINAN"
+     ],
+     "top": 0.13,
+     "span": [
+      0.0,
+      "end"
+     ],
+     "view": [
+      23148,
+      24668
+     ]
     }
-   ]
+   ],
+   "subtitle": {
+    "size": 24
+   }
   },
   {
    "name": "SC-20",
@@ -976,12 +1649,12 @@
      "keys": [
       {
        "t": 0.0,
-       "x": 550,
-       "y": 1700,
-       "w": 900
+       "x": 1900,
+       "y": 2040,
+       "w": 1150
       },
       {
-       "t": "end",
+       "t": 12.15,
        "x": 350,
        "y": 1700,
        "w": 900
@@ -993,9 +1666,33 @@
     {
      "fx": "FX-02",
      "picture": "VA-03",
-     "camera": "a"
+     "camera": "a",
+     "span": [
+      0,
+      "end"
+     ]
+    },
+    {
+     "fx": "FX-23",
+     "picture": "VA-01",
+     "labels": [
+      "MOUNT TAI",
+      "JINAN"
+     ],
+     "top": 0.13,
+     "span": [
+      0.0,
+      "end"
+     ],
+     "view": [
+      23148,
+      24668
+     ]
     }
-   ]
+   ],
+   "subtitle": {
+    "size": 24
+   }
   },
   {
    "name": "SC-21",
@@ -1006,12 +1703,12 @@
      "keys": [
       {
        "t": 0.0,
-       "x": 2000,
-       "y": 1400,
-       "w": 2400
+       "x": 350,
+       "y": 1700,
+       "w": 900
       },
       {
-       "t": "end",
+       "t": 11.42,
        "x": 2000,
        "y": 1400,
        "w": 2200
@@ -1023,9 +1720,33 @@
     {
      "fx": "FX-02",
      "picture": "VA-03",
-     "camera": "a"
+     "camera": "a",
+     "span": [
+      0,
+      "end"
+     ]
+    },
+    {
+     "fx": "FX-23",
+     "picture": "VA-01",
+     "labels": [
+      "MOUNT TAI",
+      "JINAN"
+     ],
+     "top": 0.13,
+     "span": [
+      0.0,
+      "end"
+     ],
+     "view": [
+      23148,
+      24668
+     ]
     }
-   ]
+   ],
+   "subtitle": {
+    "size": 24
+   }
   },
   {
    "name": "SC-22",
@@ -1041,7 +1762,7 @@
        "w": 3600
       },
       {
-       "t": "end",
+       "t": 20.07,
        "x": 2000,
        "y": 1500,
        "w": 3000
@@ -1053,7 +1774,30 @@
     {
      "fx": "FX-02",
      "picture": "VA-04",
-     "camera": "a"
+     "camera": "a",
+     "span": [
+      0,
+      "end"
+     ]
+    }
+   ],
+   "subtitle": {
+    "size": 24
+   },
+   "sfx": [
+    {
+     "id": "SFX-41",
+     "at": 0.5
+    },
+    {
+     "id": "SFX-45",
+     "at": 1.5,
+     "until": 25.98,
+     "loop": true,
+     "fade": [
+      2.0,
+      3.0
+     ]
     }
    ]
   },
@@ -1071,7 +1815,7 @@
        "w": 3000
       },
       {
-       "t": "end",
+       "t": 5.91,
        "x": 2000,
        "y": 1500,
        "w": 3400
@@ -1083,9 +1827,16 @@
     {
      "fx": "FX-02",
      "picture": "VA-04",
-     "camera": "a"
+     "camera": "a",
+     "span": [
+      0,
+      "end"
+     ]
     }
-   ]
+   ],
+   "subtitle": {
+    "size": 24
+   }
   },
   {
    "name": "SC-24",
@@ -1098,10 +1849,10 @@
        "t": 0.0,
        "x": 2000,
        "y": 1500,
-       "w": 3600
+       "w": 3400
       },
       {
-       "t": "end",
+       "t": 17.22,
        "x": 2000,
        "y": 1500,
        "w": 3300
@@ -1118,7 +1869,7 @@
        "w": 4000
       },
       {
-       "t": "end",
+       "t": 17.22,
        "x": 2000,
        "y": 101,
        "w": 4000
@@ -1135,7 +1886,7 @@
        "w": 3200
       },
       {
-       "t": "end",
+       "t": 17.22,
        "x": 1862,
        "y": 870,
        "w": 3000
@@ -1152,7 +1903,7 @@
        "w": 4000
       },
       {
-       "t": "end",
+       "t": 17.22,
        "x": 2000,
        "y": 202,
        "w": 4000
@@ -1166,7 +1917,7 @@
      "picture": "VA-04",
      "camera": "a",
      "span": [
-      0.0,
+      0,
       {
        "say": "And it is not alone"
       }
@@ -1220,13 +1971,33 @@
      ]
     }
    ],
+   "subtitle": {
+    "size": 24
+   },
    "title": {
     "text": "QIANLONG",
     "at": {
      "say": "the Qianlong Emperor"
     },
     "size": 44
-   }
+   },
+   "music": [
+    {
+     "id": "BGM-03",
+     "below_db": 17,
+     "fade": 1.5,
+     "from": 0,
+     "until": 149.86
+    }
+   ],
+   "sfx": [
+    {
+     "id": "SFX-38",
+     "at": {
+      "say": "Two related scrolls"
+     }
+    }
+   ]
   },
   {
    "name": "SC-25",
@@ -1242,13 +2013,13 @@
        "w": 900
       },
       {
-       "t": 7.97,
+       "t": 12.24,
        "x": 2185,
        "y": 900,
        "w": 1900
       },
       {
-       "t": "end",
+       "t": 22.26,
        "x": 2400,
        "y": 1100,
        "w": 1800
@@ -1260,7 +2031,20 @@
     {
      "fx": "FX-02",
      "picture": "VA-09",
-     "camera": "a"
+     "camera": "a",
+     "span": [
+      0,
+      "end"
+     ]
+    }
+   ],
+   "subtitle": {
+    "size": 24
+   },
+   "sfx": [
+    {
+     "id": "SFX-37",
+     "at": 1.0
     }
    ]
   },
@@ -1278,7 +2062,7 @@
        "w": 2600
       },
       {
-       "t": "end",
+       "t": 18.87,
        "x": 2700,
        "y": 900,
        "w": 2400
@@ -1295,7 +2079,7 @@
        "w": 1500
       },
       {
-       "t": "end",
+       "t": 18.87,
        "x": 1650,
        "y": 800,
        "w": 1500
@@ -1309,7 +2093,7 @@
      "picture": "VA-12",
      "camera": "a",
      "span": [
-      0.0,
+      0,
       {
        "say": "The same three details"
       }
@@ -1325,6 +2109,36 @@
       },
       "end"
      ]
+    },
+    {
+     "fx": "FX-23",
+     "picture": "VA-01",
+     "labels": [
+      "MOUNT TAI",
+      "JINAN"
+     ],
+     "top": 0.13,
+     "span": [
+      {
+       "say": "The same three details"
+      },
+      "end"
+     ],
+     "view": [
+      23148,
+      24668
+     ]
+    }
+   ],
+   "subtitle": {
+    "size": 24
+   },
+   "sfx": [
+    {
+     "id": "SFX-35",
+     "at": {
+      "say": "The same three details"
+     }
     }
    ]
   },
@@ -1342,7 +2156,7 @@
        "w": 1000
       },
       {
-       "t": "end",
+       "t": 15.03,
        "x": 2300,
        "y": 625,
        "w": 900
@@ -1359,7 +2173,7 @@
        "w": 1500
       },
       {
-       "t": "end",
+       "t": 15.03,
        "x": 2200,
        "y": 744,
        "w": 1400
@@ -1376,7 +2190,7 @@
        "w": 800
       },
       {
-       "t": "end",
+       "t": 15.03,
        "x": 1950,
        "y": 740,
        "w": 700
@@ -1390,7 +2204,7 @@
      "picture": "VA-03",
      "camera": "a",
      "span": [
-      0.0,
+      0,
       {
        "say": "At the water's edge"
       }
@@ -1419,6 +2233,27 @@
       },
       "end"
      ]
+    }
+   ],
+   "subtitle": {
+    "size": 24
+   },
+   "sfx": [
+    {
+     "id": "SFX-37",
+     "at": 0.5
+    },
+    {
+     "id": "SFX-37",
+     "at": {
+      "say": "At the water's edge"
+     }
+    },
+    {
+     "id": "SFX-37",
+     "at": {
+      "say": "Among the people"
+     }
     }
    ]
   },
@@ -1436,7 +2271,7 @@
        "w": 3200
       },
       {
-       "t": "end",
+       "t": 26.05,
        "x": 2000,
        "y": 950,
        "w": 3000
@@ -1448,16 +2283,40 @@
     {
      "fx": "FX-02",
      "picture": "VA-30",
-     "camera": "a"
+     "camera": "a",
+     "span": [
+      0,
+      "end"
+     ]
+    },
+    {
+     "fx": "FX-23",
+     "picture": "VA-01",
+     "labels": [
+      "MOUNT TAI",
+      "JINAN"
+     ],
+     "top": 0.13,
+     "span": [
+      0.0,
+      "end"
+     ],
+     "view": [
+      5088,
+      7888
+     ]
     }
-   ]
+   ],
+   "subtitle": {
+    "size": 24
+   }
   },
   {
    "name": "SC-29",
    "source": "Original graphic · Image: The Metropolitan Museum of Art · 1979.5a–d",
    "cameras": {
-    "a": {
-     "picture": "VA-05",
+    "m": {
+     "picture": "MAP",
      "keys": [
       {
        "t": 0.0,
@@ -1466,7 +2325,7 @@
        "w": 1920
       },
       {
-       "t": "end",
+       "t": 26.13,
        "x": 960,
        "y": 540,
        "w": 1920
@@ -1483,7 +2342,7 @@
        "w": 1100
       },
       {
-       "t": "end",
+       "t": 26.13,
        "x": 2283,
        "y": 690,
        "w": 1000
@@ -1500,7 +2359,7 @@
        "w": 3200
       },
       {
-       "t": "end",
+       "t": 26.13,
        "x": 2000,
        "y": 950,
        "w": 3200
@@ -1511,10 +2370,10 @@
    "layers": [
     {
      "fx": "FX-02",
-     "picture": "VA-05",
-     "camera": "a",
+     "picture": "MAP",
+     "camera": "m",
      "span": [
-      0.0,
+      0,
       {
        "say": "A vast procession"
       }
@@ -1543,8 +2402,99 @@
       },
       "end"
      ]
+    },
+    {
+     "fx": "FX-18",
+     "camera": "m",
+     "tracks": [
+      {
+       "points": [
+        [
+         740,
+         296
+        ],
+        [
+         765,
+         458
+        ],
+        [
+         770,
+         479
+        ],
+        [
+         868,
+         674
+        ],
+        [
+         842,
+         690
+        ],
+        [
+         919,
+         729
+        ],
+        [
+         900,
+         780
+        ]
+       ],
+       "start": 0,
+       "until": 0.3,
+       "kind": "trail",
+       "colour": [
+        176,
+        138,
+        52
+       ],
+       "width": 3,
+       "head": 6
+      }
+     ]
+    },
+    {
+     "fx": "FX-23",
+     "picture": "VA-01",
+     "labels": [
+      "MOUNT TAI",
+      "JINAN"
+     ],
+     "top": 0.13,
+     "span": [
+      {
+       "say": "A vast procession"
+      },
+      {
+       "say": "And a mountain"
+      }
+     ],
+     "view": [
+      23148,
+      24668
+     ]
+    },
+    {
+     "fx": "FX-23",
+     "picture": "VA-01",
+     "labels": [
+      "MOUNT TAI",
+      "JINAN"
+     ],
+     "top": 0.13,
+     "span": [
+      {
+       "say": "And a mountain"
+      },
+      "end"
+     ],
+     "view": [
+      5088,
+      7888
+     ]
     }
-   ]
+   ],
+   "subtitle": {
+    "size": 24
+   }
   },
   {
    "name": "SC-30",
@@ -1555,13 +2505,13 @@
      "keys": [
       {
        "t": 0.0,
-       "x": 1270,
+       "x": 7000,
        "y": 714,
        "w": 2540
       },
       {
-       "t": "end",
-       "x": 700,
+       "t": 11.87,
+       "x": 5600,
        "y": 714,
        "w": 2540
       }
@@ -1572,9 +2522,30 @@
     {
      "fx": "FX-02",
      "picture": "VA-01",
+     "camera": "a",
+     "span": [
+      0,
+      "end"
+     ]
+    },
+    {
+     "fx": "FX-23",
+     "picture": "VA-01",
+     "labels": [
+      "MOUNT TAI",
+      "JINAN"
+     ],
+     "top": 0.13,
+     "span": [
+      0.0,
+      "end"
+     ],
      "camera": "a"
     }
-   ]
+   ],
+   "subtitle": {
+    "size": 24
+   }
   },
   {
    "name": "SC-31",
@@ -1585,12 +2556,12 @@
      "keys": [
       {
        "t": 0.0,
-       "x": 1270,
+       "x": 5600,
        "y": 714,
        "w": 2540
       },
       {
-       "t": "end",
+       "t": 12.44,
        "x": 14062,
        "y": 714,
        "w": 28125
@@ -1603,13 +2574,20 @@
      "fx": "FX-02",
      "picture": "VA-01",
      "camera": "a",
+     "span": [
+      0,
+      "end"
+     ],
      "backdrop": [
       10,
       10,
       10
      ]
     }
-   ]
+   ],
+   "subtitle": {
+    "size": 24
+   }
   },
   {
    "name": "SC-32",
@@ -1620,15 +2598,15 @@
      "keys": [
       {
        "t": 0.0,
-       "x": 350,
+       "x": 14062,
        "y": 714,
-       "w": 1200
+       "w": 28125
       },
       {
-       "t": "end",
-       "x": 40,
+       "t": 6.21,
+       "x": 14062,
        "y": 714,
-       "w": 700
+       "w": 28125
       }
      ]
     }
@@ -1637,7 +2615,28 @@
     {
      "fx": "FX-02",
      "picture": "VA-01",
-     "camera": "a"
+     "camera": "a",
+     "span": [
+      0,
+      "end"
+     ],
+     "backdrop": [
+      10,
+      10,
+      10
+     ]
+    }
+   ],
+   "subtitle": {
+    "size": 24
+   },
+   "music": [
+    {
+     "id": "BGM-12",
+     "below_db": 20,
+     "fade": 1.5,
+     "from": 0,
+     "until": 13.55
     }
    ]
   },
@@ -1650,15 +2649,15 @@
      "keys": [
       {
        "t": 0.0,
-       "x": 40,
+       "x": 14062,
        "y": 714,
-       "w": 700
+       "w": 28125
       },
       {
-       "t": "end",
-       "x": 40,
+       "t": 7.35,
+       "x": 14062,
        "y": 714,
-       "w": 700
+       "w": 28125
       }
      ]
     }
@@ -1667,12 +2666,21 @@
     {
      "fx": "FX-02",
      "picture": "VA-01",
-     "camera": "a"
+     "camera": "a",
+     "span": [
+      0,
+      "end"
+     ],
+     "backdrop": [
+      10,
+      10,
+      10
+     ]
     },
     {
      "fx": "FX-21",
      "span": [
-      0.97,
+      1.0,
       "end"
      ],
      "eyebrow": "Museum record",
@@ -1706,7 +2714,16 @@
      "follow": "Follow Objects of Asia"
     }
    ],
-   "subtitles": false
+   "subtitle": {
+    "size": 24
+   },
+   "subtitles": false,
+   "sfx": [
+    {
+     "id": "SFX-07",
+     "at": 1.0
+    }
+   ]
   }
  ]
 }

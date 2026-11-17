@@ -101,7 +101,7 @@ class TestPackLoader(unittest.TestCase):
                                            patina=(104, 114, 98), rule=(120, 120, 118), card_style="label", corner_radius=0, panel_opacity=1.0, pulse=False))
         self.assertEqual(pack.fonts, {"sans": "BeVietnamPro-Regular.ttf", "sans_bold": "BeVietnamPro-Bold.ttf", "serif": "SourceSerif4-Regular.ttf",
                                       "serif_semibold": "SourceSerif4-Semibold.ttf", "serif_italic": "SourceSerif4-It.ttf"})
-        self.assertEqual((pack.voice.plan.sentence_gap, pack.voice.plan.scene_gap, pack.voice.plan.before_last), (0.45, 0.85, 1.1))
+        self.assertEqual((pack.voice.plan.sentence_gap, pack.voice.plan.scene_gap, pack.voice.plan.before_last), (0.45, 1.6, 2.0))  # D-140: scene gap 1.6, before the last 2.0
         self.assertEqual((pack.script.column, pack.script.dropped), (2, ("bỏ", "dropped")))
 
     def test_a_missing_pack_a_typo_a_bad_schema_two_packs_and_bad_values_are_errors_naming_the_file(self):

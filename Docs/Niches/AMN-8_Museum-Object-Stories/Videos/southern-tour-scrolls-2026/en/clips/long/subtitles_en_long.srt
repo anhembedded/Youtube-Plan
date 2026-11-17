@@ -3,613 +3,613 @@
 Who is standing beneath this golden umbrella?
 
 2
-00:00:05,013 --> 00:00:07,703
+00:00:05,763 --> 00:00:08,453
 Amid the city gate, the stone bridge,
 
 3
-00:00:07,703 --> 00:00:09,816
+00:00:08,453 --> 00:00:10,566
 and the passing riders,
 
 4
-00:00:09,816 --> 00:00:12,481
+00:00:10,566 --> 00:00:13,231
 one detail catches the eye:
 
 5
-00:00:12,481 --> 00:00:13,840
+00:00:13,231 --> 00:00:14,590
 a golden umbrella.
 
 6
-00:00:15,189 --> 00:00:17,753
+00:00:16,689 --> 00:00:19,253
 An article in the American magazine
 
 7
-00:00:17,753 --> 00:00:20,903
+00:00:19,253 --> 00:00:22,403
 Humanities identifies the figure beneath it
 
 8
-00:00:20,903 --> 00:00:22,733
+00:00:22,403 --> 00:00:24,233
 as the Kangxi Emperor,
 
 9
-00:00:22,733 --> 00:00:26,242
+00:00:24,233 --> 00:00:27,742
 on his southern tour in sixteen eighty-nine.
 
 10
-00:00:27,459 --> 00:00:30,783
+00:00:29,709 --> 00:00:33,033
 But the umbrella is only a small detail in a
 
 11
-00:00:30,783 --> 00:00:32,143
+00:00:33,033 --> 00:00:34,393
 much larger story.
 
 12
-00:00:33,128 --> 00:00:35,851
+00:00:35,378 --> 00:00:38,101
 The silk scroll stretches for almost
 
 13
-00:00:35,851 --> 00:00:37,062
+00:00:38,101 --> 00:00:39,312
 fourteen meters.
 
 14
-00:00:38,186 --> 00:00:40,705
+00:00:41,186 --> 00:00:43,705
 And as it slowly unfolds,
 
 15
-00:00:40,705 --> 00:00:43,110
+00:00:43,705 --> 00:00:46,110
 another story begins to emerge.
 
 16
-00:00:44,337 --> 00:00:46,005
+00:00:48,087 --> 00:00:49,755
 In sixteen eighty-nine,
 
 17
-00:00:46,005 --> 00:00:49,197
+00:00:49,755 --> 00:00:52,947
 the imperial procession set out from Beijing
 
 18
-00:00:49,197 --> 00:00:51,736
+00:00:52,947 --> 00:00:55,486
 on a seventy-two-day journey south.
 
 19
-00:00:52,550 --> 00:00:54,902
+00:00:56,300 --> 00:00:58,652
 It traveled along the Grand Canal,
 
 20
-00:00:54,902 --> 00:00:57,617
+00:00:58,652 --> 00:01:01,367
 crossed the Yellow River and the Yangzi,
 
 21
-00:00:57,617 --> 00:01:00,066
+00:01:01,367 --> 00:01:03,816
 and reached the cities of the Yangzi Delta.
 
 22
-00:01:00,802 --> 00:01:02,306
+00:01:04,552 --> 00:01:06,056
 According to the article,
 
 23
-00:01:02,306 --> 00:01:05,457
+00:01:06,056 --> 00:01:09,207
 the journey covered more than two thousand miles.
 
 24
-00:01:06,683 --> 00:01:10,650
+00:01:11,183 --> 00:01:15,150
 Kangxi was a Manchu emperor ruling over China.
 
 25
-00:01:11,343 --> 00:01:14,204
+00:01:15,843 --> 00:01:18,704
 The article argues that these southern tours
 
 26
-00:01:14,204 --> 00:01:16,934
+00:01:18,704 --> 00:01:21,434
 were part of his effort to present himself
 
 27
-00:01:16,934 --> 00:01:18,911
+00:01:21,434 --> 00:01:23,411
 not simply as a conqueror,
 
 28
-00:01:18,911 --> 00:01:21,146
+00:01:23,411 --> 00:01:25,646
 but as a traditional Chinese ruler.
 
 29
-00:01:22,598 --> 00:01:25,816
+00:01:27,848 --> 00:01:31,066
 Yet there is something curious about this scroll.
 
 30
-00:01:26,603 --> 00:01:29,172
+00:01:31,853 --> 00:01:34,422
 More than two thousand miles of travel.
 
 31
-00:01:29,780 --> 00:01:31,643
+00:01:35,030 --> 00:01:36,893
 Only thirty miles on the silk.
 
 32
-00:01:32,275 --> 00:01:34,051
+00:01:37,525 --> 00:01:39,301
 From Jinan to Mount Tai.
 
 33
-00:01:35,296 --> 00:01:37,783
+00:01:41,296 --> 00:01:43,783
 The scroll opens from the right.
 
 34
-00:01:38,565 --> 00:01:41,268
+00:01:44,565 --> 00:01:47,268
 First, a page of Chinese characters.
 
 35
-00:01:41,960 --> 00:01:45,341
+00:01:47,960 --> 00:01:51,341
 Then, the walls of Jinan come into view:
 
 36
-00:01:45,341 --> 00:01:47,743
+00:01:51,341 --> 00:01:53,743
 the city gate, the stone bridge,
 
 37
-00:01:47,743 --> 00:01:49,105
+00:01:53,743 --> 00:01:55,105
 the passing riders.
 
 38
-00:01:49,759 --> 00:01:52,132
+00:01:55,759 --> 00:01:58,132
 The procession seems to be just setting out.
 
 39
-00:01:53,415 --> 00:01:56,238
+00:02:00,165 --> 00:02:02,988
 We never see the whole journey at once.
 
 40
-00:01:56,955 --> 00:01:59,643
+00:02:03,705 --> 00:02:06,393
 The city appears, then falls away.
 
 41
-00:02:00,389 --> 00:02:02,864
+00:02:07,139 --> 00:02:09,614
 The road unfolds little by little.
 
 42
-00:02:03,605 --> 00:02:06,780
+00:02:10,355 --> 00:02:13,530
 What lies ahead remains hidden until another
 
 43
-00:02:06,780 --> 00:02:08,398
+00:02:13,530 --> 00:02:15,148
 stretch of silk is opened.
 
 44
-00:02:09,582 --> 00:02:12,337
+00:02:17,082 --> 00:02:19,837
 And then, in the distance,
 
 45
-00:02:12,337 --> 00:02:14,138
+00:02:19,837 --> 00:02:21,638
 a mountain.
 
 46
-00:02:15,384 --> 00:02:16,363
+00:02:23,634 --> 00:02:24,613
 Mount Tai.
 
 47
-00:02:17,298 --> 00:02:20,495
+00:02:25,548 --> 00:02:28,745
 In Chinese history, this mountain is closely
 
 48
-00:02:20,495 --> 00:02:23,375
+00:02:28,745 --> 00:02:31,625
 associated with the rites of feng and shan.
 
 49
-00:02:24,135 --> 00:02:25,687
+00:02:32,385 --> 00:02:33,937
 Through these ceremonies,
 
 50
-00:02:25,687 --> 00:02:28,295
+00:02:33,937 --> 00:02:36,545
 rulers made offerings to heaven and earth,
 
 51
-00:02:28,295 --> 00:02:29,910
+00:02:36,545 --> 00:02:38,160
 affirming their authority.
 
 52
-00:02:30,690 --> 00:02:33,296
+00:02:38,940 --> 00:02:41,546
 A research project by the Metropolitan
 
 53
-00:02:33,296 --> 00:02:35,834
+00:02:41,546 --> 00:02:44,084
 Museum of Art and Columbia University
 
 54
-00:02:35,834 --> 00:02:38,715
+00:02:44,084 --> 00:02:46,965
 identifies Mount Tai as the scroll's final
 
 55
-00:02:38,715 --> 00:02:39,538
+00:02:46,965 --> 00:02:47,788
 destination.
 
 56
-00:02:41,064 --> 00:02:41,901
+00:02:50,064 --> 00:02:50,901
 Temples.
 
 57
-00:02:42,772 --> 00:02:45,331
+00:02:51,772 --> 00:02:54,331
 Gates rising one after another.
 
 58
-00:02:45,984 --> 00:02:48,566
+00:02:54,984 --> 00:02:57,566
 A path winding around the mountainside.
 
 59
-00:02:49,216 --> 00:02:50,783
+00:02:58,216 --> 00:02:59,783
 At the foot of the mountain,
 
 60
-00:02:50,783 --> 00:02:52,602
+00:02:59,783 --> 00:03:01,602
 people gather around a table.
 
 61
-00:02:53,867 --> 00:02:57,716
+00:03:03,617 --> 00:03:07,466
 But here, the story takes an unexpected turn.
 
 62
-00:02:58,436 --> 00:03:00,618
+00:03:08,186 --> 00:03:10,368
 According to the research project,
 
 63
-00:03:00,618 --> 00:03:03,638
+00:03:10,368 --> 00:03:13,388
 Kangxi did not perform the rites at Mount Tai.
 
 64
-00:03:04,145 --> 00:03:06,619
+00:03:13,895 --> 00:03:16,369
 So why does the scroll end there?
 
 65
-00:03:07,807 --> 00:03:10,889
+00:03:18,307 --> 00:03:21,389
 To understand that, we need to look beyond
 
 66
-00:03:10,889 --> 00:03:13,846
+00:03:21,389 --> 00:03:24,346
 the journey itself and ask another question.
 
 67
-00:03:14,677 --> 00:03:16,234
+00:03:25,177 --> 00:03:26,734
 Who painted this scroll?
 
 68
-00:03:17,582 --> 00:03:19,900
+00:03:28,832 --> 00:03:31,150
 The painter was Wang Hui,
 
 69
-00:03:19,900 --> 00:03:22,613
+00:03:31,150 --> 00:03:33,863
 personally chosen by Kangxi to lead the
 
 70
-00:03:22,613 --> 00:03:25,187
+00:03:33,863 --> 00:03:36,437
 creation of a set of twelve scrolls.
 
 71
-00:03:25,785 --> 00:03:28,584
+00:03:37,035 --> 00:03:39,834
 But according to the Humanities article,
 
 72
-00:03:28,584 --> 00:03:31,866
+00:03:39,834 --> 00:03:43,116
 Wang Hui did not travel with the imperial procession.
 
 73
-00:03:33,086 --> 00:03:35,990
+00:03:45,086 --> 00:03:47,990
 He had not seen these scenes for himself.
 
 74
-00:03:36,745 --> 00:03:39,651
+00:03:48,745 --> 00:03:51,651
 Instead, he reconstructed them from court
 
 75
-00:03:39,651 --> 00:03:42,230
+00:03:51,651 --> 00:03:54,230
 diaries, maps, and accounts provided by
 
 76
-00:03:42,230 --> 00:03:44,279
+00:03:54,230 --> 00:03:56,279
 those who had made the journey.
 
 77
-00:03:45,771 --> 00:03:48,226
+00:03:58,521 --> 00:04:00,976
 The work took about eight years.
 
 78
-00:03:48,926 --> 00:03:51,998
+00:04:01,676 --> 00:04:04,748
 It began with full-size drawings on paper,
 
 79
-00:03:51,998 --> 00:03:54,412
+00:04:04,748 --> 00:04:07,162
 using ink and light washes of color.
 
 80
-00:03:55,096 --> 00:03:57,681
+00:04:07,846 --> 00:04:10,431
 These were presented to the emperor for approval.
 
 81
-00:03:58,349 --> 00:04:00,931
+00:04:11,099 --> 00:04:13,681
 Only then did the artists receive the silk
 
 82
-00:04:00,931 --> 00:04:03,697
+00:04:13,681 --> 00:04:16,447
 and mineral pigments for the final paintings.
 
 83
-00:04:04,749 --> 00:04:07,759
+00:04:18,249 --> 00:04:21,259
 Here, color comes after consent.
 
 84
-00:04:09,087 --> 00:04:11,832
+00:04:23,337 --> 00:04:26,082
 And Wang Hui may not have worked alone.
 
 85
-00:04:12,435 --> 00:04:15,202
+00:04:26,685 --> 00:04:29,452
 One scholar suggests that a team of artists
 
 86
-00:04:15,202 --> 00:04:16,810
+00:04:29,452 --> 00:04:31,060
 produced most of the set.
 
 87
-00:04:17,482 --> 00:04:19,161
+00:04:31,732 --> 00:04:33,411
 The sources do not name them.
 
 88
-00:04:20,357 --> 00:04:22,361
+00:04:35,357 --> 00:04:37,361
 The more closely we look,
 
 89
-00:04:22,361 --> 00:04:24,689
+00:04:37,361 --> 00:04:39,689
 the less this scroll resembles a simple
 
 90
-00:04:24,689 --> 00:04:25,968
+00:04:39,689 --> 00:04:40,968
 record of a journey.
 
 91
-00:04:26,677 --> 00:04:29,838
+00:04:41,677 --> 00:04:44,838
 It begins to look like something carefully composed.
 
 92
-00:04:31,096 --> 00:04:33,195
+00:04:46,846 --> 00:04:48,945
 But who was meant to see it?
 
 93
-00:04:33,985 --> 00:04:35,919
+00:04:49,735 --> 00:04:51,669
 According to the research project,
 
 94
-00:04:35,919 --> 00:04:38,593
+00:04:51,669 --> 00:04:54,343
 the scrolls were never displayed to the public.
 
 95
-00:04:39,196 --> 00:04:41,113
+00:04:54,946 --> 00:04:56,863
 Even within the imperial court,
 
 96
-00:04:41,113 --> 00:04:43,895
+00:04:56,863 --> 00:04:59,645
 they were probably seen by only a few people.
 
 97
-00:04:44,461 --> 00:04:46,885
+00:05:00,211 --> 00:05:02,635
 They were kept in a storehouse alongside
 
 98
-00:04:46,885 --> 00:04:48,945
+00:05:02,635 --> 00:05:04,695
 maps and portraits of the emperor.
 
 99
-00:04:50,300 --> 00:04:52,273
+00:05:06,800 --> 00:05:08,773
 Eight years of work,
 
 100
-00:04:52,273 --> 00:04:54,055
+00:05:08,773 --> 00:05:10,555
 kept largely out of sight.
 
 101
-00:04:55,460 --> 00:04:57,866
+00:05:12,710 --> 00:05:15,116
 Today, the scroll is held at the
 
 102
-00:04:57,866 --> 00:05:00,548
+00:05:15,116 --> 00:05:17,798
 Metropolitan Museum of Art in New York.
 
 103
-00:05:01,149 --> 00:05:02,867
+00:05:18,399 --> 00:05:20,117
 And it is not alone.
 
 104
-00:05:03,371 --> 00:05:04,681
+00:05:20,621 --> 00:05:21,931
 Two related scrolls,
 
 105
-00:05:04,681 --> 00:05:07,561
+00:05:21,931 --> 00:05:24,811
 from another set made for Kangxi's grandson,
 
 106
-00:05:07,561 --> 00:05:09,301
+00:05:24,811 --> 00:05:26,551
 the Qianlong Emperor,
 
 107
-00:05:09,301 --> 00:05:10,434
+00:05:26,551 --> 00:05:27,684
 are also held there.
 
 108
-00:05:11,834 --> 00:05:15,524
+00:05:29,834 --> 00:05:33,524
 In the first, another golden umbrella appears.
 
 109
-00:05:16,294 --> 00:05:19,042
+00:05:34,294 --> 00:05:37,042
 This time, it stands at the water's edge.
 
 110
-00:05:19,620 --> 00:05:22,651
+00:05:37,620 --> 00:05:40,651
 Beneath it, a man in blue reaches forward as
 
 111
-00:05:22,651 --> 00:05:25,339
+00:05:40,651 --> 00:05:43,339
 groups of men in yellow gather around him.
 
 112
-00:05:25,939 --> 00:05:29,154
+00:05:43,939 --> 00:05:47,154
 Nearby, another man kneels beside the water.
 
 113
-00:05:29,729 --> 00:05:32,143
+00:05:47,729 --> 00:05:50,143
 The sources do not tell us who he is.
 
 114
-00:05:33,328 --> 00:05:36,395
+00:05:52,078 --> 00:05:55,145
 The second scroll takes us into a city along
 
 115
-00:05:36,395 --> 00:05:37,510
+00:05:55,145 --> 00:05:56,260
 the Grand Canal.
 
 116
-00:05:38,185 --> 00:05:41,055
+00:05:56,935 --> 00:05:59,805
 A city gate crowned by a tall tower.
 
 117
-00:05:41,549 --> 00:05:43,415
+00:06:00,299 --> 00:06:02,165
 An arched stone bridge.
 
 118
-00:05:43,859 --> 00:05:46,576
+00:06:02,609 --> 00:06:05,326
 A column of riders passing through the entrance.
 
 119
-00:05:46,940 --> 00:05:50,029
+00:06:05,690 --> 00:06:08,779
 The same three details we saw earlier in Jinan.
 
 120
-00:05:51,443 --> 00:05:53,291
+00:06:10,943 --> 00:06:12,791
 The emperor has changed.
 
 121
-00:05:53,731 --> 00:05:55,331
+00:06:13,231 --> 00:06:14,831
 The painters have changed.
 
 122
-00:05:56,161 --> 00:05:58,374
+00:06:15,661 --> 00:06:17,874
 But the golden umbrella remains.
 
 123
-00:05:58,959 --> 00:06:00,081
+00:06:18,459 --> 00:06:19,581
 On the city wall.
 
 124
-00:06:00,623 --> 00:06:01,870
+00:06:20,123 --> 00:06:21,370
 At the water's edge.
 
 125
-00:06:02,341 --> 00:06:04,424
+00:06:21,841 --> 00:06:23,924
 Among the people entering the gate.
 
 126
-00:06:05,617 --> 00:06:08,776
+00:06:25,867 --> 00:06:29,026
 Maxwell Hearn, a curator at the Metropolitan
 
 127
-00:06:08,776 --> 00:06:11,719
+00:06:29,026 --> 00:06:31,969
 Museum, argues that these scrolls do more
 
 128
-00:06:11,719 --> 00:06:13,873
+00:06:31,969 --> 00:06:34,123
 than document imperial travel.
 
 129
-00:06:14,711 --> 00:06:17,130
+00:06:34,961 --> 00:06:37,380
 By emphasizing ceremonial moments,
 
 130
-00:06:17,130 --> 00:06:20,046
+00:06:37,380 --> 00:06:40,296
 they help construct the image of an ideal
 
 131
-00:06:20,046 --> 00:06:21,042
+00:06:40,296 --> 00:06:41,292
 Chinese ruler.
 
 132
-00:06:21,818 --> 00:06:23,454
+00:06:42,068 --> 00:06:43,704
 In his interpretation,
 
 133
-00:06:23,454 --> 00:06:26,270
+00:06:43,704 --> 00:06:46,520
 the visit to Mount Tai was itself a public
 
 134
-00:06:26,270 --> 00:06:29,648
+00:06:46,520 --> 00:06:49,898
 statement of the kind of ruler Kangxi wanted to be.
 
 135
-00:06:30,871 --> 00:06:33,929
+00:06:51,871 --> 00:06:54,929
 And now, looking back at the scroll,
 
 136
-00:06:33,929 --> 00:06:36,358
+00:06:54,929 --> 00:06:57,358
 certain details begin to stand out.
 
 137
-00:06:37,048 --> 00:06:40,027
+00:06:58,048 --> 00:07:01,027
 More than two thousand miles traveled,
 
 138
-00:06:40,027 --> 00:06:41,837
+00:07:01,027 --> 00:07:02,837
 but only thirty miles shown.
 
 139
-00:06:42,604 --> 00:06:45,250
+00:07:03,604 --> 00:07:06,250
 A vast procession, yet our eyes keep
 
 140
-00:06:45,250 --> 00:06:48,043
+00:07:06,250 --> 00:07:09,043
 returning to a single golden umbrella.
 
 141
-00:06:48,718 --> 00:06:51,277
+00:07:09,718 --> 00:07:12,277
 And a mountain chosen to bring the story to
 
 142
-00:06:51,277 --> 00:06:54,095
+00:07:12,277 --> 00:07:15,095
 an end, even though Kangxi did not perform
 
 143
-00:06:54,095 --> 00:06:55,047
+00:07:15,095 --> 00:07:16,047
 the rites there.
 
 144
-00:06:56,258 --> 00:06:58,983
+00:07:18,008 --> 00:07:20,733
 Perhaps these scrolls do more than record
 
 145
-00:06:58,983 --> 00:07:00,313
+00:07:20,733 --> 00:07:22,063
 where emperors went.
 
 146
-00:07:01,207 --> 00:07:03,686
+00:07:22,957 --> 00:07:25,436
 They also suggest how the imperial court
 
 147
-00:07:03,686 --> 00:07:06,103
+00:07:25,436 --> 00:07:27,853
 wanted those journeys to be remembered.
 
 148
-00:07:07,298 --> 00:07:10,722
+00:07:29,798 --> 00:07:33,222
 So when we look at a scroll like this,
 
 149
-00:07:10,722 --> 00:07:13,680
+00:07:33,222 --> 00:07:36,180
 are we seeing history as it happened,
 
 150
-00:07:13,680 --> 00:07:17,742
+00:07:36,180 --> 00:07:40,242
 or history as someone chose to preserve it?
 
 151
-00:07:18,932 --> 00:07:22,612
+00:07:42,182 --> 00:07:45,862
 And what was left beyond the edge of the silk?
 
 152
-00:07:24,186 --> 00:07:25,832
+00:07:48,336 --> 00:07:49,982
 Objects of Asia.
 
 153
-00:07:27,839 --> 00:07:29,120
+00:07:51,989 --> 00:07:53,270
 Another object.
 
 154
-00:07:29,715 --> 00:07:30,691
+00:07:53,865 --> 00:07:54,841
 Another story.

@@ -294,6 +294,7 @@ Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nh�
 | D-137 | AMN-8, video dài cuộn Nam tuần: dùng giọng cũ của bản Short — [chi tiết](Decisions/D-137_amn8-long-video-voice-same-as-short.md) | D-048, D-102 | Accepted | 2026-11-17 |
 | D-138 | Mọi kênh: khoảng cho phép của nhạc nền mở rộng thành 12 đến 26 dB dưới giọng (mặc định 18) — [chi tiết](Decisions/D-138_all-channels-music-range-12-to-26.md) | D-135, D-132 | Accepted | 2026-11-17 |
 | D-139 | AMN-8, video dài cuộn Nam tuần (tiếng Anh): lời kết bằng giọng một câu ngắn, khẩu hiệu và thanh Follow bằng chữ — [chi tiết](Decisions/D-139_amn8-long-video-closing-sign-off.md) | D-062, D-066, D-130 | Accepted | 2026-11-17 |
+| D-140 | AMN-8: khoảng nghỉ giữa cảnh của giọng 1,6 giây, trước cảnh cuối 2,0 giây — [chi tiết](Decisions/D-140_amn8-scene-gap-1-6.md) | D-114, D-135 | Accepted | 2026-11-17 |
 | D-133 | AMN-8: mỗi video đi kèm một bộ ảnh (ảnh bìa cả hiện vật, thẻ hồ sơ, khung cắt, chú thích) — [chi tiết](Decisions/D-133_amn8-every-video-has-a-photo-set.md) | AX-8, D-048, D-046 | Accepted | 2026-11-17 |
 | D-134 | vidkit có người bảo trì là trợ lý; đợt tái cấu trúc đi qua EPIC-016, đo trước rồi mới sửa, hình không đổi — [chi tiết](Decisions/D-134_vidkit-maintainer-and-refactor-epic.md) | C3, O2, AC3, D-067, D-116 | Accepted | 2026-11-17 |
 | D-117 | AMN-8: mọi video từ nay có nhạc nền và nhạc kết thúc (đóng Q-029) — [chi tiết](Decisions/D-117_amn8-southern-tour-background-music-required.md) | C3, D-104, D-107, D-114, PB-28 | Accepted | 2026-11-15 |

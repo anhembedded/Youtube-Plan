@@ -15,7 +15,8 @@
     "subtitles": "../../en/clips/long/subtitles_en_long.srt",
     "images": "../../images",
     "sounds": "repo:Docs/Resources/Audio/SFX",
-    "register": "../../Asset-Register.md"
+    "register": "../../Asset-Register.md",
+    "music_dir": "repo:Docs/Resources/Audio/BGM"
   },
   "output": "build"
 }

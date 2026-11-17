@@ -189,21 +189,22 @@ def base_map(cache: Path) -> Image.Image:
     return im
 
 
-def map_step(base: Image.Image, shown: int) -> Image.Image:
+def map_step(base: Image.Image, shown: int, route: bool = True) -> Image.Image:
     """The base plate with the first `shown` cities, the dashed route between them and the legend up to that city."""
     im = base.copy()
     d = ImageDraw.Draw(im)
     lon0, lon1, lat0, lat1 = WINDOW
     x0, y0, x1, y1 = MAP_BOX
     pt = lambda c: (x0 + (c[1] - lon0) * (x1 - x0) / (lon1 - lon0), y0 + (lat1 - c[2]) * (y1 - y0) / (lat1 - lat0))
-    for a, b in zip(CITIES[:shown], CITIES[1:shown]):
+    for a, b in zip(CITIES[:shown], CITIES[1:shown] if route else []):
         (ax, ay), (bx, by) = pt(a), pt(b)
         n = max(round(math.hypot(bx - ax, by - ay) // 14), 1)
         for k in range(0, n, 2):
             d.line((ax + (bx - ax) * k / n, ay + (by - ay) * k / n, ax + (bx - ax) * (k + 1) / n, ay + (by - ay) * (k + 1) / n), fill=INK, width=4)
-    for c in CITIES[:shown]:
+    for i, c in enumerate(CITIES[:shown], 1):
         x, y = pt(c)
-        mark(d, round(x), round(y))
+        mark(d, round(x), round(y), 14)
+        spaced(d, (round(x), round(y) - 10), str(i), font(SANS_B, 17), INK, 0, "m")
         dx, dy, side = c[3]
         spaced(d, (x + dx, y + dy), city_name(c[0]).upper(), font(SERIF_B, 24), INK, 1.5, "r" if side == "r" else "l")
     cx = 1320
@@ -357,6 +358,7 @@ def main() -> None:
     base = base_map(a.cache)
     for n in range(0, len(CITIES) + 1):
         map_step(base, n).save(a.out / f"VA-05_map-route-1689{sfx}_step{n}.jpg", quality=92)
+    map_step(base, len(CITIES), route=False).save(a.out / f"VA-05_map-route-1689{sfx}_base.jpg", quality=92)
     for n in (1, 2, 3):
         process_step(a.images, n).save(a.out / f"VA-06_process-plates{sfx}_step{n}.jpg", quality=92)
     for n in (0, 1, 2):

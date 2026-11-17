@@ -55,8 +55,8 @@
     "min_pause": 0.18,
     "plan": {
       "sentence_gap": 0.45,
-      "scene_gap": 0.85,
-      "before_last": 1.1,
+      "scene_gap": 1.6,
+      "before_last": 2.0,
       "lead": 0.15,
       "end": 0.4
     }
