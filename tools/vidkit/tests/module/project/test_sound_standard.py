@@ -28,7 +28,7 @@ class TestSoundStandardOfTheNiche(unittest.TestCase):
             return {c.path.name.split("_")[0]: c.gain_db for c in cues if c.path.name.startswith(("BGM", "SFX"))}
 
     def test_the_pack_sets_the_default_music_level_and_the_sound_effect_gain(self):
-        """VK-78 (D-134): with `bed_default_db` 18 a scene music without `below_db` sits 18 dB under the voice (-20 - 18 + 17 = -21 dB); `sfx_gain_db` 6 adds 6 dB to every sound
+        """VK-78 (D-135): with `bed_default_db` 18 a scene music without `below_db` sits 18 dB under the voice (-20 - 18 + 17 = -21 dB); `sfx_gain_db` 6 adds 6 dB to every sound
         effect (-20 - 12 + 30 = -2 dB plus 6 dB, so the cue is 6 dB higher than with 0)."""
         base = self.build(NichePack("N", bed_below_db=(18.0, 26.0), bed_default_db=18.0))
         loud = self.build(NichePack("N", bed_below_db=(18.0, 26.0), bed_default_db=18.0, sfx_gain_db=6.0))

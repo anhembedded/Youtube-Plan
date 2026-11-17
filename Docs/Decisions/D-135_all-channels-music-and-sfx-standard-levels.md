@@ -1,4 +1,4 @@
-# D-134 — Mọi kênh: mức chuẩn của nhạc nền và hiệu ứng âm thanh (SFX)
+# D-135 — Mọi kênh: mức chuẩn của nhạc nền và hiệu ứng âm thanh (SFX)
 
 **Scope:** mọi video của mọi ngách có gói `pack.json` (AMN-8, AMN-13 và ngách sau này); thay phần mặc định của [D-132](D-132_amn8-background-music-louder.md)
 **Date:** 2026-11-17

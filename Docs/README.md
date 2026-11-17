@@ -289,7 +289,7 @@ Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nh�
 | D-130 | AMN-8: câu chốt của Short cuộn Nam tuần giữ nguyên, bỏ bước xác nhận ghi đè D-066 — [chi tiết](Decisions/D-130_amn8-short-closing-line-stands.md) | AX-8, AX-9, D-062, D-066 | Accepted | 2026-11-16 |
 | D-131 | AMN-8: Short cuộn Nam tuần giữ độ dài 2 phút 56 giây (ngoại lệ của D-114) — [chi tiết](Decisions/D-131_amn8-short-nam-tuan-keeps-2m56.md) | AX-3, D-114 | Accepted | 2026-11-16 |
 | D-132 | AMN-8: nhạc nền của cả kênh to hơn, mặc định 22 dB dưới giọng (cho phép 18 đến 26) — [chi tiết](Decisions/D-132_amn8-background-music-louder.md) | AX-8, D-117 | Accepted | 2026-11-16 |
-| D-134 | Mọi kênh: nhạc nền mặc định 18 dB dưới giọng, SFX cộng 6 dB, ghi trong `pack.json` — [chi tiết](Decisions/D-134_all-channels-music-and-sfx-standard-levels.md) | AX-8, D-132, VK-78 | Accepted | 2026-11-17 |
+| D-135 | Mọi kênh: nhạc nền mặc định 18 dB dưới giọng, SFX cộng 6 dB, ghi trong `pack.json` — [chi tiết](Decisions/D-135_all-channels-music-and-sfx-standard-levels.md) | AX-8, D-132, VK-78 | Accepted | 2026-11-17 |
 | D-133 | AMN-8: mỗi video đi kèm một bộ ảnh (ảnh bìa cả hiện vật, thẻ hồ sơ, khung cắt, chú thích) — [chi tiết](Decisions/D-133_amn8-every-video-has-a-photo-set.md) | AX-8, D-048, D-046 | Accepted | 2026-11-17 |
 | D-134 | vidkit có người bảo trì là trợ lý; đợt tái cấu trúc đi qua EPIC-016, đo trước rồi mới sửa, hình không đổi — [chi tiết](Decisions/D-134_vidkit-maintainer-and-refactor-epic.md) | C3, O2, AC3, D-067, D-116 | Accepted | 2026-11-17 |
 | D-117 | AMN-8: mọi video từ nay có nhạc nền và nhạc kết thúc (đóng Q-029) — [chi tiết](Decisions/D-117_amn8-southern-tour-background-music-required.md) | C3, D-104, D-107, D-114, PB-28 | Accepted | 2026-11-15 |

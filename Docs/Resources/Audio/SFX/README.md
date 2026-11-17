@@ -12,7 +12,7 @@
 | | |
 | :--- | :--- |
 | Mục đích | Cung cấp kho hiệu ứng âm thanh (SFX) chất lượng cao, ấm, chuẩn phong cách phim tài liệu, tạo một lần từ ElevenLabs Sound Effects và dùng chung cho mọi ngách trong dự án nhằm tiết kiệm thời gian và chi phí bản quyền |
-| Quy tắc âm lượng | Mọi video cộng thêm `+6 dB` vào các mức dưới đây qua `sfx_gain_db` của `pack.json` ([D-134](../../../Decisions/D-134_all-channels-music-and-sfx-standard-levels.md)). Chuẩn hóa biên độ tự động theo độ lớn giọng đọc (RMS) của từng video để luôn nằm dưới lời dẫn: `whoosh` (`-19 dB`), `chime` (`-20 dB`), `sea` (`-27 dB`), `tick` (`-22 dB`), `card` (`-16 dB`), `ceramic` (`-18 dB`), `linger` (`-16 dB`), `bowl` (`-22 dB`) |
+| Quy tắc âm lượng | Mọi video cộng thêm `+6 dB` vào các mức dưới đây qua `sfx_gain_db` của `pack.json` ([D-135](../../../Decisions/D-135_all-channels-music-and-sfx-standard-levels.md)). Chuẩn hóa biên độ tự động theo độ lớn giọng đọc (RMS) của từng video để luôn nằm dưới lời dẫn: `whoosh` (`-19 dB`), `chime` (`-20 dB`), `sea` (`-27 dB`), `tick` (`-22 dB`), `card` (`-16 dB`), `ceramic` (`-18 dB`), `linger` (`-16 dB`), `bowl` (`-22 dB`) |
 | Định dạng kỹ thuật | Mono, 48 kHz, MP3/WAV, chuẩn âm thanh sạch, không chứa tạp âm điện tử hoặc rít tần số cao |
 
 ---
