@@ -275,6 +275,11 @@ Làm lại sau khi owner gạch kịch bản; [Sound-Design.md](../Sound-Design.
 | VA-33 | Cuộn sáu, dải tổng quan b, 4000 × 620 px | Met `1988.350a–d`, `DP-19447-026.jpg`, miền công cộng | Có |
 | VA-34 | Cuộn sáu, dải tổng quan c, 4000 × 472 px | Met `1988.350a–d`, `DP-19447-027.jpg`, miền công cộng | Có |
 | VA-35 | Cuộn sáu, phố có sân khấu nhiều màu và cầu đá, 3849 × 2431 px | Met `1988.350a–d`, `DT296216.jpg`, miền công cộng | Có |
+| VA-36 | Bản đồ *Map of the Grand Canal from Beijing to the Yangzi River* (một đoạn; thế kỷ 18 muộn hoặc đầu 19), 3871 × 3013 px | Met `2003.417`, `DP142632.jpg`, miền công cộng (SRC-426) | Có, nhập 2026-11-17 |
+| VA-37 | Từ Dương, *Palaces of the Immortals* (1753), 4000 × 2654 px (có thang màu ở đáy, cần cắt) | Met `2003.132`, `DP104399.jpg`, miền công cộng (SRC-426) | Có |
+| VA-38 | Castiglione, *Portraits of the Qianlong Emperor and His Twelve Consorts* (một tờ chân dung Càn Long), 3400 × 2300 px | Cleveland `1969.31`, CC0 (SRC-427) | Có, dự phòng (kịch bản khóa chưa có cảnh) |
+| VA-39 | Vương Huy, *Mountains after Rain* (1695), 3676 × 1790 px | Met `1989.363.144`, `DP153889.jpg`, miền công cộng (SRC-426) | Có |
+| VA-40 | Vương Huy, *Portrait of An Qi* (1715), 1728 × 3400 px | Cleveland `1971.17`, CC0 (SRC-427) | Có |
 
 Địa chỉ ảnh của Met ở [`evidence/image-urls.json`](../evidence/image-urls.json).
 

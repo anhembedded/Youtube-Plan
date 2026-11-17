@@ -4,7 +4,7 @@
 | :--- | :--- |
 | Version | 0.1 (2026-11-17) |
 | Status | **Nháp để owner duyệt.** Bước 3 của quy trình bảy bước (nghiên cứu hình). Căn cứ: [vi/S2_script_vi.md](vi/S2_script_vi.md) bản 1.3 đã khóa và [Director-Blueprint.md](Director-Blueprint.md) 0.3. Chưa có storyboard; mọi vai trò hình ở mục D là đề xuất cho storyboard |
-| Cách làm | Tra API của Met (`collectionapi.metmuseum.org`, ngày 2026-11-17) cho từng hiện vật, đo kích thước từng ảnh gốc qua tiêu đề HTTP hoặc tệp, xem ảnh thu nhỏ bằng mắt; chỉ nhập vào `images/` những ảnh Met có `isPublicDomain: true` (D-014, D-047, D-113). Không lấy ảnh từ nguồn khác |
+| Cách làm | Tra API của Met, Cleveland, Art Institute of Chicago và Smithsonian (`collectionapi.metmuseum.org`, ngày 2026-11-17) cho từng hiện vật, đo kích thước từng ảnh gốc qua tiêu đề HTTP hoặc tệp, xem ảnh thu nhỏ bằng mắt; chỉ nhập vào `images/` những ảnh Met có `isPublicDomain: true` (D-014, D-047, D-113). Không lấy ảnh từ nguồn khác |
 | Bốn từ trạng thái | **Đã xác minh** = có đủ ba thứ: giấy phép đọc từ bản ghi nguồn, kích thước đo được, nội dung đã xem. **Giới hạn** = dùng được nhưng có hạn chế nêu rõ (độ phân giải, phạm vi giấy phép). **Cần dựng** = tự làm từ ảnh đã xác minh. **Thiếu** = chưa có hình |
 
 ## At a glance
@@ -12,7 +12,7 @@
 | :--- | :--- |
 | Kết luận | Blueprint **làm được phần lớn** bằng ảnh đã xác minh. Ba chỗ rủi ro thật: (1) ảnh **toàn cuộn bốn** không tồn tại ở Met, phải ghép từ chín đoạn; (2) chiếc lọng ở cuộn sáu (`VA-12`) **rất nhỏ**, khung ba chiếc lọng cùng tỷ lệ chỉ làm được bằng cách phóng và đánh dấu, không bằng cắt gọn; (3) **Thái Sơn ngày nay** (`VA-26`) chỉ được duyệt cho bản Short (D-122), cần owner duyệt riêng cho video dài |
 | Phát hiện mới | Met có ảnh **Thái Sơn độ phân giải cao hơn** (`VA-30`, 4000 px thay cho 3001 px), **dải tổng quan** của cuộn ba và cuộn sáu (`VA-31` đến `VA-34`) và một cảnh **phố có sân khấu** của cuộn sáu (`VA-35`, 3849 × 2431 px) |
-| Đã làm | Nhập sáu ảnh Met mới (`VA-30` đến `VA-35`, khoảng 9 MB) vào `images/` và đăng ký vào sổ tài nguyên của kịch bản |
+| Đã làm | Nhập mười một ảnh mới (`VA-30` đến `VA-40`, khoảng 33 MB) vào `images/`: chín của Met và hai của Cleveland (CC0); đăng ký vào sổ tài nguyên và vào [Sources.md](Sources.md) (SRC-426 đến SRC-428). Mở rộng nguồn ngày 2026-11-17: Met (mười chín truy vấn), Cleveland, Art Institute of Chicago, Smithsonian; Wikimedia Commons chưa tìm được (bị giới hạn truy cập) |
 | Chờ | Owner duyệt thư viện; quyết định về `VA-26`; storyboard (bước 4) |
 
 ## A. Visual Requirements
@@ -95,6 +95,17 @@ Mỗi bản ghi lưu cả trang nguồn và giấy phép. "Giấy phép" lấy t
 | AS-028 | VR-02, `VA-24` toàn cảnh cuộn ba xếp dải | `VA-01` | **Giới hạn** | Khung Thái Sơn đo thô (tương quan 0,72), chưa kiểm bằng mắt từng nét; không dùng làm bản đồ chính xác |
 | AS-029 | VR-02, VR-13, chưa có | Số đo Met (13,9 m; F-01) | **Cần dựng** | Thước 13,9 m; dải cuộn ba, bốn, sáu đúng tỷ lệ dài (cuộn bốn khoảng 11 m, cuộn sáu khoảng 20 m, F-02, F-03) |
 
+### B.7. Nguồn mở rộng, nhập ngày 2026-11-17 (SRC-426, SRC-427)
+| Asset | VR, tệp | Nguồn và ảnh gốc | Kỹ thuật và giấy phép | Xác minh và ghi chú |
+| :--- | :--- | :--- | :--- | :--- |
+| AS-030 | VR-03, `VA-36` | Met `2003.417` *Map of the Grand Canal from Beijing to the Yangzi River* ([trang](https://www.metmuseum.org/art/collection/search/72326)); `DP142632.jpg` | 3.871 × 3.013 px; ngang; miền công cộng. Gốc là cuộn dài khoảng 9,3 m với 20 ảnh | **Đã xác minh** (xem: sông Hoàng Hà màu nâu, kênh, thành và núi); là **bản đồ thật của một người Thanh** cho tuyến đại vận hà; **ghi niên đại "thế kỷ 18 muộn hoặc đầu 19"**, tức sau chuyến 1689, không được nói là bản đồ thời Khang Hy |
+| AS-031 | VR-09, `VA-37` | Met `2003.132` Từ Dương, *Palaces of the Immortals*, 1753 ([trang](https://www.metmuseum.org/art/collection/search/65385)); `DP104399.jpg` | 4.000 × 2.654 px; ngang; miền công cộng; có thang màu ở đáy | **Đã xác minh**; nét của chính họa sư Từ Dương (người chỉ đạo bộ Càn Long, F-31), dùng ở thẻ `XU YANG` của `SC-24` nếu cần |
+| AS-032 | Dự phòng, `VA-38` | Cleveland `1969.31` Castiglione, *Portraits of the Qianlong Emperor and His Twelve Consorts* ([trang](https://clevelandart.org/art/1969.31)); `1969.31_print.jpg` | 3.400 × 2.300 px; ngang; CC0 | **Đã xác minh** (xem: chân dung Càn Long thời trẻ, chữ đề, áo long bào). **Kịch bản khóa chưa có cảnh cần nó**; giữ làm dự phòng nếu storyboard muốn một khuôn mặt cho Càn Long |
+| AS-033 | VR-09, `VA-39` | Met `1989.363.144` Vương Huy, *Mountains after Rain*, 1695 ([trang](https://www.metmuseum.org/art/collection/search/49154)); `DP153889.jpg` | 3.676 × 1.790 px; ngang; miền công cộng | **Đã xác minh**; tranh của Vương Huy gần niên đại cuộn ba (1698), thay thế tốt hơn cho `VA-11` nhỏ |
+| AS-034 | VR-09, `VA-40` | Cleveland `1971.17` Vương Huy, *Portrait of An Qi*, 1715 ([trang](https://clevelandart.org/art/1971.17)); `1971.17_print.jpg` | 1.728 × 3.400 px; dọc; CC0 | **Đã xác minh** (xem). **Là chân dung do Vương Huy vẽ, không phải chân dung Vương Huy**; không được gắn nhãn sai |
+
+**Đã tìm thấy, chưa nhập (đủ giấy phép, chưa cần):** Met `13.220.134` đến `13.220.137` (bốn tấm kesi *Scenic Sites in the Qianlong Emperor's Southern Inspection Tour*, thế kỷ 19, dọc 1.164 đến 1.392 × 4.000 px), `2025.437` bản đồ đế quốc Thanh (18th century, 4.000 × 2.114 px), `42.141.8` chân dung Càn Long (ghi thế kỷ 19, bản sao muộn), các tranh Vương Huy `1978.423`, `1979.458.2`, `13.220.33`, `55.211.2`, `1989.363.141`; Cleveland `1969.32` hộp sơn mài đựng cuộn thời Càn Long, `1997.106`, `1953.629`; Art Institute of Chicago `84767` Vương Huy, *The Bamboo Slope*, 1710. Hiện vật `47.18.1` (*Spring Festival on the River*) chỉ có ảnh chính 884 × 376 px: quá nhỏ, không dùng.
+
 ## C. Visual Coverage Matrix
 Cho biết Blueprint làm được đến đâu bằng tài nguyên thực tế. ✅ đã xác minh, 🟡 giới hạn, 🔧 cần dựng, ❌ thiếu.
 
@@ -102,12 +113,12 @@ Cho biết Blueprint làm được đến đâu bằng tài nguyên thực tế.
 | :--- | :--- | :--- | :--- | :--- |
 | Kinh ngạc, `SC-1` đến `SC-3` | VR-01 | AS-004 (`VA-03`) | ✅ | Không |
 | Kinh ngạc, `SC-4`, `SC-5` | VR-02, VR-19 (thước) | AS-001, AS-008, AS-029 | 🔧 | Thước và dải phải dựng; ảnh nguồn đủ |
-| Khám phá, `SC-6` đến `SC-8` | VR-03 | AS-025 (`VA-05`) | 🟡 | Thiếu lớp "ba mươi dặm sáng" |
+| Khám phá, `SC-6` đến `SC-8` | VR-03 | AS-025 (`VA-05`), AS-030 (`VA-36`) | 🟡 | Thiếu lớp "ba mươi dặm sáng"; có thêm bản đồ thật của người Thanh (`VA-36`) để đặt cạnh, ghi đúng niên đại |
 | Khám phá, `SC-9` | VR-04, VR-05 | AS-001, AS-006 | ✅ | `VA-01` đủ; AS-006 nét hơn nếu cần |
 | Khám phá, `SC-10` | VR-06 | AS-001, AS-007 | ✅ | AS-007 chưa nhập |
 | Khám phá, `SC-11` đến `SC-14` | VR-07 | AS-003 (`VA-30`), AS-002 | ✅ | Cắt bỏ viền và thang màu của `VA-30` |
 | Khám phá, `SC-13` | VR-08 | AS-023 (`VA-26`) | 🟡 | Phạm vi giấy phép, tự dành PD (mục E) |
-| Nghi ngờ, `SC-15` đến `SC-17` | VR-09 | AS-018 (`VA-11`) | 🟡 | Không có chân dung Vương Huy; chỉ có một trang tranh của ông |
+| Nghi ngờ, `SC-15` đến `SC-17` | VR-09 | AS-018, AS-033 (`VA-39`), AS-034 (`VA-40`) | 🟡 | Vẫn không có chân dung **của** Vương Huy ở Met, Cleveland hay Art Institute; có thêm tranh của ông nét hơn (`VA-39`) |
 | Nghi ngờ, `SC-16`, `SC-17` | VR-03 (lớp trống) | AS-025 | 🔧 | Thêm lớp "chỗ trống" tự vẽ |
 | Nghi ngờ, `SC-17` đến `SC-19` | VR-10, VR-11 | AS-009, AS-019, AS-021, AS-022, AS-026 | ✅ | Chỉ gồm hình minh họa; `VA-14` chưa rõ nguồn |
 | Nghi ngờ, `SC-21` đến `SC-23` | VR-12 | AS-005 (`VA-04`) | ✅ | Không có ảnh kho; chỉ dùng hộp sơn mài và bóng tối |
@@ -144,12 +155,12 @@ Vai trò đề xuất; storyboard có quyền đổi. Một hình có thể đ�
 2. **Cuộn sáu có dải tổng quan nhưng quá hẹp** (404 đến 620 px cao). Dùng được cho hình xếp cạnh cuộn ba ở `SC-24`; không phóng được. Mười lăm đoạn chi tiết (AS-016) chỉ khoảng 2.000 px rộng (F-51).
 3. **Chiếc lọng ở cuộn sáu (`VA-12`) rất nhỏ**: nhìn bằng mắt từ ảnh thu nhỏ, cỡ vài chục đến khoảng 100 px trên ảnh 4.000 px (chưa đo chính xác). Khoảnh khắc ba chiếc lọng (`SC-27`) vì thế **không cùng tỷ lệ**: cuộn ba và bốn là lọng lớn, cuộn sáu là lọng nhỏ. Cách thay trung thực: phóng lọng nhỏ và khoanh, hoặc nói thẳng bằng hình rằng nó nhỏ hơn; không cắt gọn để trông bằng nhau.
 4. **Thái Sơn ngày nay (`VA-26`).** [D-122](../../../../Decisions/D-122_amn8-short-two-modern-photos-cc0-pd.md) duyệt ảnh này chỉ cho bản Short; giấy phép là "tự dành PD" của người tải lên, chưa có xác nhận thứ hai. Kịch bản khóa dùng nó ở `SC-13`. **Cần owner quyết:** (a) duyệt dùng cho video dài, (b) bỏ màn hình chia đôi (khi đó chỉ còn ảnh trong tranh, `VA-30`), hoặc (c) tìm ảnh có giấy phép chắc hơn.
-5. **Không có chân dung Vương Huy** ở Met (chỉ có một trang tranh của ông, `VA-11`, 900 px). Cách thay: để `VA-11` nhỏ cạnh bản đồ ở `SC-16`, hoặc bỏ hình người vẽ và để bản đồ trống làm hình chính (đúng ý "người vắng mặt").
+5. **Không có chân dung Vương Huy** ở Met, Cleveland và Art Institute (đã tìm thêm ngày 2026-11-17). Có tranh của ông: `VA-39` (1695, nét hơn `VA-11`) và `VA-40` (chân dung An Qi do ông vẽ, 1715, không phải chân dung ông). Cách thay: để `VA-39` hoặc `VA-11` nhỏ cạnh bản đồ ở `SC-16`, hoặc bỏ hình người vẽ và để bản đồ trống làm hình chính (đúng ý "người vắng mặt").
 6. **Không có ảnh kho lưu trữ.** Tài nguyên chỉ có hộp sơn mài (`VA-04`). Không dựng cảnh giả; dùng hộp và bóng tối (Blueprint 4.8).
 7. **`VA-14` (mặt lụa) chưa xác định ảnh Met gốc**: sổ tài nguyên chỉ ghi "cắt từ ảnh cuộn ba". Cần truy vết trước khi dùng; nếu không truy được, thay bằng một vùng lụa cắt từ `VA-30` hoặc `AS-006`.
 8. **Ảnh chi tiết của Met có viền đen và thang màu** (ví dụ `VA-30`): cần cắt. Ảnh không bị nén thêm, cắt theo khung 16:9 vẫn còn khoảng 4.000 × 2.000 px.
 9. **`VA-01` chỉ là nửa độ phân giải** vì gốc quá lớn (123 MB). Cú lia ở 1080p vẫn ổn; **phóng sâu vào chi tiết phải dùng ảnh 4.000 px** (AS-004, AS-006, AS-007), không phóng `VA-01`.
-10. **Sổ tài nguyên của kịch bản khóa thiếu `VA-24` đến `VA-28`** (chúng nằm trong sổ của kịch bản Short) dù kịch bản dài dùng `VA-26`. Đã bổ sung hàng trỏ về sổ Short cho `VA-24`, `VA-26` và đăng ký `VA-30` đến `VA-35`; đây là sổ đăng ký, không đổi lời đọc và không mở khóa kịch bản.
+10. **Sổ tài nguyên của kịch bản khóa thiếu `VA-24` đến `VA-28`** (chúng nằm trong sổ của kịch bản Short) dù kịch bản dài dùng `VA-26`. Đã bổ sung hàng trỏ về sổ Short cho `VA-24`, `VA-26` và đăng ký `VA-30` đến `VA-40`; đây là sổ đăng ký, không đổi lời đọc và không mở khóa kịch bản.
 11. **Điểm xem chưa làm:** tôi chưa xem lại bằng mắt `VA-15` đến `VA-23` và `VA-24` trong lượt này; trạng thái "đã xác minh" của chúng dựa vào sổ đã có, kích thước đo từ tệp và khớp kích thước với ảnh gốc của Met.
 12. **Chưa nhập:** AS-006, AS-007, AS-012, AS-016 (tổng cộng khoảng 70 MB). Nhập khi storyboard chọn dùng, mỗi tệp dưới 50 MiB (D-028).
 
@@ -157,3 +168,16 @@ Vai trò đề xuất; storyboard có quyền đổi. Một hình có thể đ�
 
 ## F. Việc tiếp theo
 Owner duyệt thư viện và quyết mục E4 → storyboard (bước 4, Cổng 2) dùng thư viện này và Blueprint.
+
+## G. Phạm vi tìm nguồn và chỗ chưa tìm
+| Nguồn | Đã làm | Kết quả |
+| :--- | :--- | :--- |
+| Met API v1.1 | Mười chín truy vấn, 521 đối tượng, lọc tay | Nhập `VA-30` đến `VA-37`, `VA-39`; ứng viên ở B.7 (SRC-426) |
+| Cleveland Open Access | Mười truy vấn, chỉ CC0 | Nhập `VA-38`, `VA-40`; ứng viên ở B.7 (SRC-427) |
+| Art Institute of Chicago | Bảy truy vấn, chỉ miền công cộng | Một tranh Vương Huy chưa nhập (SRC-428) |
+| Smithsonian Open Access | Bốn truy vấn | Không có ảnh CC0 liên quan (SRC-428) |
+| Rijksmuseum | Một truy vấn "Kangxi", 68 kết quả | **Chưa duyệt** (SRC-428) |
+| Wikimedia Commons | Bị giới hạn truy cập (429) | **Chưa tìm được**; nơi có thể có ảnh các cuộn khác của bộ Nam tuần, Thái Sơn hiện nay, chân dung Vương Huy |
+| Bảo tàng Cố cung Bắc Kinh, Guimet, Alberta (nơi giữ các cuộn khác, F-35) | Chưa | Chưa kiểm giấy phép; không dùng cho tới khi có nguồn có ngày (F-35) |
+
+Nguyên tắc giữ nguyên: chỉ nhập từ nguồn có trường giấy phép máy đọc được (CC0 hoặc miền công cộng); mọi nguồn mới ghi vào [Sources.md](Sources.md) trước khi dùng.
