@@ -70,38 +70,38 @@ Chỉ dẫn diễn xuất, không phải lời đọc. Số chữ lấy từ kh�
 
 | Cảnh | Ý đồ | Cảm xúc và nhịp | Nhấn | Nghỉ |
 | :--- | :--- | :--- | :--- | :--- |
-| `SC-1` (8 chữ) | Mở bằng câu hỏi, gần như tự hỏi | tò mò nhẹ, chậm | `ai`, `lọng vàng` | 2 s sau câu |
-| `SC-2` (21 chữ) | Dẫn mắt người xem qua từng vật | ấm, chậm, từng cụm | `lọng` | ngắt sau `cổng thành`, `cầu đá` |
-| `SC-3` (29 chữ) | Nêu nguồn của danh tính | điềm tĩnh, rõ chữ | `Khang Hy`; năm đọc chậm | nghỉ ngắn trước `dưới chiếc lọng ấy` |
-| `SC-4` (17 chữ) | Chuyển quy mô: nhỏ rồi lớn | hạ ở `chi tiết nhỏ`, mở ra ở `mười bốn mét` | `mười bốn mét` | nghỉ dài sau câu hai (hình thước) |
-| `SC-5` (19 chữ) | Lời hứa khám phá, chưa lộ luận điểm | nhẹ, tò mò, một hơi | `rất khác` | nghỉ ngắn cuối cảnh |
-| `SC-6` (52 chữ) | Kể hành trình, nhịp đều như đi | đều, rõ | `bảy mươi hai ngày`, `hơn hai nghìn dặm` | ngắt mỗi dòng |
-| `SC-7` (44 chữ) | Bối cảnh gọn, không giảng | trung tính, rõ nguồn | `người Mãn`, `truyền thống` | nghỉ ngắn giữa hai câu |
-| `SC-8` (35 chữ) | Khoảnh khắc nghịch lý quy mô | chậm, hạ giọng, kiềm chế | `hai nghìn dặm`, `ba mươi dặm` | nghỉ trước `Từ Tế Nam tới Thái Sơn` |
-| `SC-9` (38 chữ) | Mở cuộn, bắt đầu đi | nhẹ nhàng, không vội | `từ bên phải` | ngắt giữa ba câu |
-| `SC-10` (39 chữ) | Trải nghiệm mở cuộn, để hình dẫn | thưa, gần như thì thầm | `từng đoạn` | nghỉ dài giữa các dòng (cảnh ít lời) |
-| `SC-11` (7 chữ) | Một câu: ngọn núi hiện | ngạc nhiên rất nhẹ | `ngọn núi` | nghỉ sau |
-| `SC-12` (51 chữ) | Giải nghĩa ngắn rồi nêu nguồn | điềm tĩnh | `phong thiện` rõ chữ | ngắt trước câu nêu nguồn |
-| `SC-13` (23 chữ) | Liệt kê theo hình | nhịp khớp hình, từng cụm | `cổng nhiều lớp`, `chiếc bàn` | ngắt mỗi dòng |
-| `SC-14` (30 chữ) | Bước ngoặt đầu tiên | hạ ở `một điều lạ`, câu hỏi lên nhẹ | `không thực hiện nghi lễ tế` | hạ gần ngừng quanh `không` (2 đến 3 s với nhạc) |
-| `SC-15` (15 chữ) | Chuyển sang câu hỏi sâu hơn | chậm, rõ | `Ai đã vẽ` | nghỉ trước câu hỏi |
-| `SC-16` (35 chữ) | Nêu người vẽ rồi cú vắng mặt | trung tính rồi hơi nặng | `không đi cùng đoàn xa giá` | nghỉ trước `Nhưng` |
-| `SC-17` (42 chữ) | Hệ quả: cảnh là dựng lại | chậm, kiềm chế | `không phải`, `dựng lại` | ngắt giữa hai câu |
-| `SC-18` (42 chữ) | Quy trình, từng bước | rõ, đều | `trình lên hoàng đế`, `chỉ khi nhà vua duyệt` | ngắt mỗi bước |
-| `SC-19` (9 chữ) | Câu ngắn nhất của phim | thấp, như nói một mình | `sau sự đồng ý` | nghỉ dài sau câu |
-| `SC-20` (33 chữ) | Mở rộng: không phải một người | rõ nguồn, rồi hạ giọng | `một đội họa sư`; `các nguồn không nêu` | nghỉ trước `Tên của họ` |
-| `SC-21` (20 chữ) | Suy ngẫm sau chuỗi bằng chứng | thấp, chậm | `dựng lại có kiểm soát` | nghỉ sau |
-| `SC-22` (48 chữ) | Hỏi rồi nêu cách cất giữ | lên nhẹ ở câu hỏi, rồi thận trọng ở `Rất có thể` | `không được trưng bày`, `ít người` | ngắt mỗi câu |
-| `SC-23` (18 chữ) | Nghịch lý: làm công phu mà không ai thấy | chậm, tiếc nhẹ, không bi lụy | `tám năm`, `ngoài tầm mắt` | nghỉ ngắn trước `lại` |
-| `SC-24` (38 chữ) | Đổi chương: sang ba cuộn | sáng lên nhẹ ở `không nằm một mình` | `Metropolitan`, `Càn Long` | nghỉ ngắn sau câu một |
-| `SC-25` (51 chữ) | Quan sát lọng cuộn thứ nhất | kể chậm từng chi tiết | `lại thấy một chiếc lọng vàng`; `Các nguồn không nêu tên ông` kiềm chế, không đoán | ngắt mỗi dòng |
-| `SC-26` (47 chữ) | Khoảnh khắc nhận diện | nhịp ngắn khớp nhát cắt, rồi chắc | `Ta đã thấy cả ba ở Tế Nam` | nghỉ trước câu cuối |
-| `SC-27` (43 chữ) | Motif thành luận điểm | từng dòng một hơi, chậm | `vẫn ở đó`; ba chỗ lọng | nghỉ mỗi dòng ba chỗ lọng; chậm nhất ở câu cuối |
-| `SC-28` (51 chữ) | Nêu nguồn: Hearn | điềm tĩnh, rõ nguồn | `Maxwell Hearn`, `vua Trung Hoa lý tưởng` | ngắt giữa hai câu |
-| `SC-29` (61 chữ) | Gom bằng chứng | chậm, ba nhịp | `hai nghìn dặm`, `ba mươi dặm`, `chiếc lọng`, `ngọn núi` | nghỉ giữa ba câu |
-| `SC-30` (36 chữ) | Suy ngẫm, kết luận mềm | thấp, ấm | `muốn hậu thế nhớ` | nghỉ ngắn sau |
-| `SC-31` (28 chữ) | Câu hỏi mở cho người xem | chậm, lên nhẹ cuối câu | `lịch sử đã diễn ra`, `được lựa chọn` | nghỉ 3 s sau |
-| `SC-32` (11 chữ) | Câu cuối của cả phim | chậm nhất, hạ xuống, không lên giọng hỏi | `bị bỏ lại`, `mép lụa` | để im sau câu (thẻ cuối hiện) |
+| `SC-1` (8 chữ) | Mở bằng câu hỏi, gần như tự hỏi; tò mò nhẹ, chậm | `ai`, `lọng vàng` | 2 s sau câu |
+| `SC-2` (21 chữ) | Dẫn mắt người xem qua từng vật; ấm, chậm, từng cụm | `lọng` | ngắt sau `cổng thành`, `cầu đá` |
+| `SC-3` (29 chữ) | Nêu nguồn của danh tính; điềm tĩnh, rõ chữ | `Khang Hy`; năm đọc chậm | nghỉ ngắn trước `dưới chiếc lọng ấy` |
+| `SC-4` (17 chữ) | Chuyển quy mô: nhỏ rồi lớn; hạ ở `chi tiết nhỏ`, mở ra ở `mười bốn mét` | `mười bốn mét` | nghỉ dài sau câu hai (hình thước) |
+| `SC-5` (19 chữ) | Lời hứa khám phá, chưa lộ luận điểm; nhẹ, tò mò, một hơi | `rất khác` | nghỉ ngắn cuối cảnh |
+| `SC-6` (52 chữ) | Kể hành trình, nhịp đều như đi; đều, rõ | `bảy mươi hai ngày`, `hơn hai nghìn dặm` | ngắt mỗi dòng |
+| `SC-7` (44 chữ) | Bối cảnh gọn, không giảng; trung tính, rõ nguồn | `người Mãn`, `truyền thống` | nghỉ ngắn giữa hai câu |
+| `SC-8` (35 chữ) | Khoảnh khắc nghịch lý quy mô; chậm, hạ giọng, kiềm chế | `hai nghìn dặm`, `ba mươi dặm` | nghỉ trước `Từ Tế Nam tới Thái Sơn` |
+| `SC-9` (38 chữ) | Mở cuộn, bắt đầu đi; nhẹ nhàng, không vội | `từ bên phải` | ngắt giữa ba câu |
+| `SC-10` (39 chữ) | Trải nghiệm mở cuộn, để hình dẫn; thưa, gần như thì thầm | `từng đoạn` | nghỉ dài giữa các dòng (cảnh ít lời) |
+| `SC-11` (7 chữ) | Một câu: ngọn núi hiện; ngạc nhiên rất nhẹ | `ngọn núi` | nghỉ sau |
+| `SC-12` (51 chữ) | Giải nghĩa ngắn rồi nêu nguồn; điềm tĩnh | `phong thiện` rõ chữ | ngắt trước câu nêu nguồn |
+| `SC-13` (23 chữ) | Liệt kê theo hình; nhịp khớp hình, từng cụm | `cổng nhiều lớp`, `chiếc bàn` | ngắt mỗi dòng |
+| `SC-14` (30 chữ) | Bước ngoặt đầu tiên; hạ ở `một điều lạ`, câu hỏi lên nhẹ | `không thực hiện nghi lễ tế` | hạ gần ngừng quanh `không` (2 đến 3 s với nhạc) |
+| `SC-15` (15 chữ) | Chuyển sang câu hỏi sâu hơn; chậm, rõ | `Ai đã vẽ` | nghỉ trước câu hỏi |
+| `SC-16` (35 chữ) | Nêu người vẽ rồi cú vắng mặt; trung tính rồi hơi nặng | `không đi cùng đoàn xa giá` | nghỉ trước `Nhưng` |
+| `SC-17` (42 chữ) | Hệ quả: cảnh là dựng lại; chậm, kiềm chế | `không phải`, `dựng lại` | ngắt giữa hai câu |
+| `SC-18` (42 chữ) | Quy trình, từng bước; rõ, đều | `trình lên hoàng đế`, `chỉ khi nhà vua duyệt` | ngắt mỗi bước |
+| `SC-19` (9 chữ) | Câu ngắn nhất của phim; thấp, như nói một mình | `sau sự đồng ý` | nghỉ dài sau câu |
+| `SC-20` (33 chữ) | Mở rộng: không phải một người; rõ nguồn, rồi hạ giọng | `một đội họa sư`; `các nguồn không nêu` | nghỉ trước `Tên của họ` |
+| `SC-21` (20 chữ) | Suy ngẫm sau chuỗi bằng chứng; thấp, chậm | `dựng lại có kiểm soát` | nghỉ sau |
+| `SC-22` (48 chữ) | Hỏi rồi nêu cách cất giữ; lên nhẹ ở câu hỏi, rồi thận trọng ở `Rất có thể` | `không được trưng bày`, `ít người` | ngắt mỗi câu |
+| `SC-23` (18 chữ) | Nghịch lý: làm công phu mà không ai thấy; chậm, tiếc nhẹ, không bi lụy | `tám năm`, `ngoài tầm mắt` | nghỉ ngắn trước `lại` |
+| `SC-24` (38 chữ) | Đổi chương: sang ba cuộn; sáng lên nhẹ ở `không nằm một mình` | `Metropolitan`, `Càn Long` | nghỉ ngắn sau câu một |
+| `SC-25` (51 chữ) | Quan sát lọng cuộn thứ nhất; kể chậm từng chi tiết | `lại thấy một chiếc lọng vàng`; `Các nguồn không nêu tên ông` kiềm chế, không đoán | ngắt mỗi dòng |
+| `SC-26` (47 chữ) | Khoảnh khắc nhận diện; nhịp ngắn khớp nhát cắt, rồi chắc | `Ta đã thấy cả ba ở Tế Nam` | nghỉ trước câu cuối |
+| `SC-27` (43 chữ) | Motif thành luận điểm; từng dòng một hơi, chậm | `vẫn ở đó`; ba chỗ lọng | nghỉ mỗi dòng ba chỗ lọng; chậm nhất ở câu cuối |
+| `SC-28` (51 chữ) | Nêu nguồn: Hearn; điềm tĩnh, rõ nguồn | `Maxwell Hearn`, `vua Trung Hoa lý tưởng` | ngắt giữa hai câu |
+| `SC-29` (61 chữ) | Gom bằng chứng; chậm, ba nhịp | `hai nghìn dặm`, `ba mươi dặm`, `chiếc lọng`, `ngọn núi` | nghỉ giữa ba câu |
+| `SC-30` (36 chữ) | Suy ngẫm, kết luận mềm; thấp, ấm | `muốn hậu thế nhớ` | nghỉ ngắn sau |
+| `SC-31` (28 chữ) | Câu hỏi mở cho người xem; chậm, lên nhẹ cuối câu | `lịch sử đã diễn ra`, `được lựa chọn` | nghỉ 3 s sau |
+| `SC-32` (11 chữ) | Câu cuối của cả phim; chậm nhất, hạ xuống, không lên giọng hỏi | `bị bỏ lại`, `mép lụa` | để im sau câu (thẻ cuối hiện) |
 
 **Thẻ diễn xuất của công cụ (nếu dùng):** mặc định **không dùng thẻ**; ngắt câu bằng dấu câu và dòng trống trong khối lời đọc. Nếu bản tạo giọng cần thẻ, chỉ thêm vào bản tạo giọng (không vào kịch bản khóa) và chạy `strip_voice_tags.py ... --check` để chắc không lọt thẻ bị cấm (`inhales deeply`, `sighs`, `annoyed`, `serious`).
 
