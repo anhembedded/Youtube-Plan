@@ -36,6 +36,7 @@ Mỗi hàng: cảnh và mốc, lớp, cue, vào ra và mức, ghi chú. Mốc l�
 | `SC-4` · 0:36 | BGM | Chuyển BGM-01 → BGM-02 | hòa chéo 2 s: BGM-01 xuống, BGM-02 lên 22 dB dưới giọng | Nhạc đổi sau khi quy mô hiện ra |
 | `SC-4` · 0:36 | Ambience | SFX-34 tắt dần | trong 2 s | Gió rời đi khi nhạc vào |
 | `SC-5` · 0:40 | BGM | BGM-02 dâng nhẹ | từ 22 lên 20 dB dưới giọng, trong 6 s | Chuẩn bị cho cảnh bản đồ |
+| `SC-6` · 0:49 | BGM | BGM-02 về 22 dB | từ 20 về 22 trong 3 s | Giữ 22 dB suốt `SC-6` đến `SC-9` |
 | `SC-6` · 0:51 | SFX | SFX-46 nét bút vẽ đường | mức sổ −28 dB (+6); nối theo nhịp tuyến vẽ | Khớp chuyển động của tuyến, không khớp từng câu |
 | `SC-8` · 1:36 | SFX | SFX-46 một nét ngắn | khi đoạn ba mươi dặm sáng lên | Chỉ một nét; im lặng sau đó |
 | `SC-9` · 1:48 | BGM | BGM-02 giữ 22 dB |  | Bắt đầu cú lia |
@@ -54,6 +55,7 @@ Mỗi hàng: cảnh và mốc, lớp, cue, vào ra và mức, ghi chú. Mốc l�
 | `SC-18` · 4:20 | SFX | SFX-39 mài mực | mức sổ −28 dB (+6); khi bước một hiện | Bản nháp |
 | `SC-18` · 4:28 | SFX | SFX-40 bút trên lụa | mức sổ −28 dB (+6); khi bước ba hiện | Lụa và màu |
 | `SC-19` · 4:37 | BGM | BGM-02 hạ | xuống 24 dB dưới giọng, giữ nửa câu | Sau "màu sắc đến sau sự đồng ý" im một nhịp |
+| `SC-20` · 4:44 | BGM | BGM-02 về 22 dB | từ 24 về 22 trong 2 s | Sau nhịp hạ ở `SC-19` |
 | `SC-21` · 4:58 | BGM | BGM-02 hạ thấp | xuống 26 dB dưới giọng trong 3 s | Chuẩn bị bóng tối |
 | `SC-22` · 5:11 | SFX | SFX-41 cửa kho khép | mức sổ −24 dB (+6); một lần | Khi bóng tối vào |
 | `SC-22` · 5:12 | Ambience | SFX-45 nền trầm rất khẽ | mức sổ −26 dB (+6); vào 2 s, giữ qua `SC-23` | Không để thành mảng âm nặng |
@@ -63,15 +65,18 @@ Mỗi hàng: cảnh và mốc, lớp, cue, vào ra và mức, ghi chú. Mốc l�
 | `SC-25` · 6:03 | SFX | SFX-37 vải lọng lay | mức sổ −28 dB (+6); một lần, rất khẽ | Chiếc lọng bên mép nước |
 | `SC-26` · 6:37 | SFX | SFX-35 vó ngựa (khẽ) | mức sổ −26 dB (+6); khi đoàn kỵ mã vào cổng | Gợi lại `SC-2` |
 | `SC-27` · 6:51 | BGM | BGM-03 dâng | từ 20 lên 18 dB dưới giọng trong 6 s | Chiếc lọng thành luận điểm |
-| `SC-27` · 6:53 | SFX | SFX-37 vải lọng lay | mỗi lần một chiếc lọng sáng lên; ba lần | Khớp ba nhịp sáng |
-| `SC-27` · 6:57 | Ambience | SFX-45 nền trầm dâng rồi tắt | mức sổ −26 dB (+6); dâng 4 s, tắt 3 s | Dưới ba chiếc lọng |
+| `SC-27` · 6:58 | SFX | SFX-37 vải lọng lay (lần 1) | mức sổ −28 dB (+6); lúc lọng trên tường thành sáng ("Trên tường thành") | Ba lần khớp ba dòng lời, không khớp trước |
+| `SC-27` · 7:00 | SFX | SFX-37 vải lọng lay (lần 2) | như trên; lúc lọng bên mép nước sáng | Hạ thêm 3 dB so với lần 1 |
+| `SC-27` · 7:02 | SFX | SFX-37 vải lọng lay (lần 3) | như trên; lúc lọng giữa đoàn người sáng | Lần cuối; bỏ `SFX-45` ở cảnh này để khỏi dày |
 | `SC-28` · 7:16 | BGM | BGM-03 giữ 20 dB |  | Hai câu nêu nguồn |
 | `SC-30` · 8:10 | BGM | BGM-03 dâng tới đỉnh | lên 18 dB dưới giọng trong 4 s | Cuộn lùi ra |
 | `SC-31` · 8:24 | BGM | BGM-03 hạ nhẹ | xuống 24 dB dưới giọng trong 2 s | Nhường cho câu hỏi |
 | `SC-31` · 8:34 | Silence | Khoảng lặng 3 giây | không SFX, nhạc xuống 26 dB | Giữa câu hỏi cuối và câu "mép lụa"; giả thuyết cần thử |
-| `SC-32` · 8:39 | BGM | BGM-03 tắt, BGM-12 nhạc kết vào | hòa chéo 2 s; BGM-12 ở 18 dB dưới giọng trong thẻ hồ sơ | Nhạc kết bắt buộc (D-117) |
-| `SC-32` · 8:43 | SFX | SFX-05 hợp âm thẻ | mức sổ −16 dB (+6); khi thẻ hiện | Một lần |
-| `SC-32` · 8:44 | SFX | SFX-07 âm vang kết | mức sổ −16 dB (+6); 4 s dưới thẻ | Kết lơ lửng, không giải về âm chủ |
+| `SC-32` · 8:39 | BGM | BGM-03 tắt, BGM-12 nhạc kết vào | hòa chéo 2 s; BGM-12 vào ở 24 dB dưới giọng (dưới câu cuối) | Nhạc kết bắt buộc (D-117); không to hơn giọng ở câu cuối |
+| `SC-32` · 8:43 | BGM | BGM-12 lên 18 dB | trong 1 s, khi giọng đã ngừng và thẻ hiện | Chỉ khi không còn lời |
+| `SC-32` · 8:43 | SFX | SFX-05 hợp âm thẻ | mức sổ −16 dB (+6); khi thẻ hiện | Một lần; nếu va với `BGM-12` (hợp âm giải, nhạc không giải) thì bỏ `SFX-05`, giữ `SFX-07` |
+| `SC-32` · 8:44 | SFX | SFX-07 âm vang kết | mức sổ −16 dB (+6); 4 s dưới thẻ | Kết lơ lửng, không giải về âm chủ; là âm kết bắt buộc của AMN-8 |
+| `SC-32` · 8:46 | BGM | BGM-12 mờ dần | 1,5 s, kết thúc đúng cuối cảnh | Không để nhạc cắt đột ngột |
 
 ## C. Nhạc nền, không gian và chuyển đoạn
 | Đoạn | Nhạc | Mức dưới giọng | Cách chuyển |
@@ -106,17 +111,18 @@ Tất cả là tệp **do owner tạo** (ElevenLabs cho `SFX`, nhạc do owner t
 | `BGM-01` | `BGM-01_minimal-museum-drone.mp3` (bản lặp 75 s) | `SC-1` đến `SC-4` | Sẵn sàng |
 | `BGM-02`, `BGM-03` | `BGM-02_piano-cello-history-take1`, `BGM-03_...take2` (bản lặp 75 s) | `SC-4` đến `SC-31` | Sẵn sàng; chưa nghe chọn trong video này |
 | `BGM-12` | `BGM-12_unresolved-afterimage.mp3` (30 s) | `SC-32` | Sẵn sàng; chưa nghe chọn (`BGM-13` là bản thay) |
-| `SFX-34`, `SFX-35`, `SFX-37`, `SFX-38` | `SFX-34_wall-wind` (+ take 2), `SFX-35_hooves-bridge` (+ take 2, 4), `SFX-37_silk-flutter` (+ take 2, 3), `SFX-38_scroll-unroll` (+ take 4) | `SC-1`, `SC-2`, `SC-4`, `SC-9`, `SC-25`, `SC-26`, `SC-27` | Chưa nghe chọn |
+| `SFX-34`, `SFX-35`, `SFX-37`, `SFX-38` | `SFX-34_wall-wind` (+ take 2), `SFX-35_hooves-bridge` (+ take 2, 4), `SFX-37_silk-flutter` (+ take 2, 3), `SFX-38_scroll-unroll` (+ take 4) | `SC-1` đến `SC-4`, `SC-9`, `SC-24` đến `SC-27` | Chưa nghe chọn |
 | `SFX-39` đến `SFX-48` | `ink-grind`, `brush-silk`, `storeroom-door`, `mountain-wind`, `bell-far`, `stream-village`, `drone-low`, `route-draw`, `footsteps-path`, `focus-breath` (mỗi cái 2 đến 3 take) | `SC-3`, `SC-6` đến `SC-23`, `SC-27` | Chưa nghe chọn |
 | `SFX-05`, `SFX-07` | `SFX-05_card-close.mp3`, `SFX-07_wistful-linger.mp3` | `SC-32` | Sẵn sàng (tiêu chí chung cuối mọi video AMN-8) |
 
 ## G. Rủi ro và việc chờ
 1. **Chưa nghe chọn take:** mười lăm `SFX` mới và các `BGM` cho video này chưa được nghe; mọi mức ở trên là mức sổ, phải chỉnh bằng tai trên điện thoại.
 2. **Mốc chưa đo:** đổi mốc khi có giọng; đừng đổi cue.
-3. **Quá nhiều SFX:** bảng có khoảng bốn mươi cue; nghe thử và bỏ bớt những cue làm rối (đề xuất: bỏ `SFX-47`, `SFX-44` trước).
+3. **Quá nhiều SFX:** bảng có gần năm mươi cue; nghe thử và bỏ bớt những cue làm rối (đề xuất: bỏ `SFX-47`, `SFX-44` trước).
 4. **Khoảng lặng:** ba chỗ (`SC-14`, `SC-22`/`SC-23`, `SC-31`/`SC-32`) là giả thuyết; kiểm trên biểu đồ giữ chân.
 5. **Hai bản nhạc cùng họ:** `BGM-02` và `BGM-03` đổi ở `SC-24` để đánh dấu chương Càn Long; nếu nghe như hai bài khác nhau thì dùng một bản cho cả hai chương.
-6. **Cần giọng trước khi đóng:** nhạc và SFX chốt sau khi có giọng và rough cut.
+6. **Chồng nhạc ở `SC-32`:** `BGM-12`, `SFX-05` (hợp âm giải) và `SFX-07` (nốt không giải) chạy cùng lúc trong khoảng 5 giây; nghe thử, và bỏ `SFX-05` nếu va.
+7. **Cần giọng trước khi đóng:** nhạc và SFX chốt sau khi có giọng và rough cut.
 
 ## H. Việc tiếp theo
 Owner duyệt hai tài liệu (08, 09) → giọng đọc → dựng nháp và nghe lại mọi mốc.

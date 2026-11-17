@@ -280,6 +280,9 @@ Làm lại sau khi owner gạch kịch bản; [Sound-Design.md](../Sound-Design.
 | VA-38 | Castiglione, *Portraits of the Qianlong Emperor and His Twelve Consorts* (một tờ chân dung Càn Long), 3400 × 2300 px | Cleveland `1969.31`, CC0 (SRC-427) | Có, dự phòng (kịch bản khóa chưa có cảnh) |
 | VA-39 | Vương Huy, *Mountains after Rain* (1695), 3676 × 1790 px | Met `1989.363.144`, `DP153889.jpg`, miền công cộng (SRC-426) | Có |
 | VA-40 | Vương Huy, *Portrait of An Qi* (1715), 1728 × 3400 px | Cleveland `1971.17`, CC0 (SRC-427) | Có |
+| VA-41 | Cuộn ba, chi tiết làng và chợ, 4000 × 3000 px (có viền đen và thang màu, cần cắt) | Met `1979.5a–d`, `DP-18552-008.jpg`, miền công cộng (SRC-402) | Có, nhập 2026-11-17 |
+| VA-42 | Cuộn ba, chi tiết cầu đá vòm bắc qua suối, 4000 × 3000 px | Met `1979.5a–d`, `DP-18552-009.jpg`, miền công cộng | Có |
+| VA-43 | Cuộn ba, chi tiết thị trấn, 4000 × 3000 px | Met `1979.5a–d`, `DP-18552-012.jpg`, miền công cộng | Có |
 
 Địa chỉ ảnh của Met ở [`evidence/image-urls.json`](../evidence/image-urls.json).
 

@@ -51,7 +51,7 @@ Mỗi bản ghi lưu cả trang nguồn và giấy phép. "Giấy phép" lấy t
 | AS-004 | VR-01, VR-05, `VA-03` tường thành Tế Nam, lọng vàng | `DP-18552-019.jpg` (khớp từng điểm ảnh) | 4.000 × 3.000 px; ngang; miền công cộng | **Đã xác minh**; hero của `SC-1`; F-52 |
 | AS-005 | VR-12, `VA-04` cuộn lại cạnh hộp sơn mài | `DP162094.jpg` | 4.000 × 3.001 px; ngang; miền công cộng | **Đã xác minh** |
 | AS-006 | VR-04, chưa nhập | `DP-18552-002.jpg` | 4.000 × 3.000 px; ngang; miền công cộng | Đã xem: trang đề chữ Hán đầu cuộn, nét nền sạch, **độ nét cao hơn** `VA-01`; chữ Hán không dịch (F-54); **chưa nhập**, nhập khi storyboard cần |
-| AS-007 | VR-05, VR-06, chưa nhập | `DP-18552-003` đến `DP-18552-018` (16 ảnh) | Mỗi ảnh 4.000 × 3.000 px; ngang; miền công cộng | Đã xem ảnh thu nhỏ: các ảnh chi tiết **nối tiếp nhau dọc cuộn** (làng, đồng, cầu đá vòm ở `-009`, cổng thành và cầu ở `-004`, núi ở `-005`, `-006`, `-013` đến `-015`, trống ở mép trái `-018`). Là nguồn cho `SC-10`; **chưa nhập**; mô tả sơ bộ từ ảnh thu nhỏ |
+| AS-007 | VR-05, VR-06, `VA-41`, `VA-42`, `VA-43` đã nhập; 13 ảnh còn lại chưa | `DP-18552-003` đến `DP-18552-018` (16 ảnh; đã nhập `-008`, `-009`, `-012`) | Mỗi ảnh 4.000 × 3.000 px; ngang; miền công cộng | Đã xem ảnh thu nhỏ: các ảnh chi tiết **nối tiếp nhau dọc cuộn** (làng, đồng, cầu đá vòm ở `-009`, cổng thành và cầu ở `-004`, núi ở `-005`, `-006`, `-013` đến `-015`, trống ở mép trái `-018`). Là nguồn cho `SC-10`; **chưa nhập**; mô tả sơ bộ từ ảnh thu nhỏ |
 | AS-008 | VR-02, `VA-31` dải tổng quan cuộn ba | `DP-18552-001.jpg` | 4.000 × 203 px; ngang; miền công cộng | **Đã xác minh**; chỉ để làm hình thước đo, quá hẹp để phóng; nhập 2026-11-17 |
 | AS-009 | VR-10, `VA-07`, `VA-14` | Cắt từ ảnh chi tiết của cuộn ba | 1.600 × 900 px mỗi tệp | `VA-07` cắt từ `VA-03` (theo sổ tài nguyên); **`VA-14` (mặt lụa) chưa xác định ảnh Met nào**: ghi chú ở mục E |
 
@@ -91,7 +91,7 @@ Mỗi bản ghi lưu cả trang nguồn và giấy phép. "Giấy phép" lấy t
 | :--- | :--- | :--- | :--- | :--- |
 | AS-025 | VR-03, `VA-05` bản đồ tám bước | Natural Earth (miền công cộng, D-022) | **Đã xác minh** | Đã có; thiếu lớp "đoạn ba mươi dặm sáng lên" và lớp "chỗ trống người vẽ" (mục E) |
 | AS-026 | VR-11, `VA-06` sơ đồ ba bước | `VA-23`, `VA-15`, `VA-07` | **Đã xác minh** | Đã có |
-| AS-027 | VR-17, `VA-08a`, `VA-08b` thang thời gian | Số liệu của Met (F-01, F-02, F-03, F-30, F-31) | **Đã xác minh** | Đã có; `VA-08b` ghi mốc 1751 và 62 năm, hợp với `SC-24` |
+| AS-027 | VR-17, `VA-08a`, `VA-08b` thang thời gian | Số liệu của Met (F-01, F-02, F-03, F-30, F-31) | **Đã xác minh** | Đã có; `VA-08b` ghi 1689, 1751, "62 năm" và 1764–1770, **không** ghi 1698, 1770, "72 năm", nên **không dùng ở `SC-24`** (độc lập kiểm 2026-11-17); muốn thang 1698 và 1770 phải dựng bản mới |
 | AS-028 | VR-02, `VA-24` toàn cảnh cuộn ba xếp dải | `VA-01` | **Giới hạn** | Khung Thái Sơn đo thô (tương quan 0,72), chưa kiểm bằng mắt từng nét; không dùng làm bản đồ chính xác |
 | AS-029 | VR-02, VR-13, chưa có | Số đo Met (13,9 m; F-01) | **Cần dựng** | Thước 13,9 m; dải cuộn ba, bốn, sáu đúng tỷ lệ dài (cuộn bốn khoảng 11 m, cuộn sáu khoảng 20 m, F-02, F-03) |
 
@@ -172,7 +172,7 @@ Owner duyệt thư viện và quyết mục E4 → storyboard (bước 4, Cổng
 ## G. Phạm vi tìm nguồn và chỗ chưa tìm
 | Nguồn | Đã làm | Kết quả |
 | :--- | :--- | :--- |
-| Met API v1.1 | Mười chín truy vấn, 521 đối tượng, lọc tay | Nhập `VA-30` đến `VA-37`, `VA-39`; ứng viên ở B.7 (SRC-426) |
+| Met API v1.1 | Mười chín truy vấn, 521 đối tượng, lọc tay | Nhập `VA-30` đến `VA-37`, `VA-39`, `VA-41` đến `VA-43`; ứng viên ở B.7 (SRC-426) |
 | Cleveland Open Access | Mười truy vấn, chỉ CC0 | Nhập `VA-38`, `VA-40`; ứng viên ở B.7 (SRC-427) |
 | Art Institute of Chicago | Bảy truy vấn, chỉ miền công cộng | Một tranh Vương Huy chưa nhập (SRC-428) |
 | Smithsonian Open Access | Bốn truy vấn | Không có ảnh CC0 liên quan (SRC-428) |
