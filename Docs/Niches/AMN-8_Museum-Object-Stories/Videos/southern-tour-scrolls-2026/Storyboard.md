@@ -3,7 +3,7 @@
 | Field | Value |
 | :--- | :--- |
 | Version | 0.5 (2026-11-17: thêm hàng cho SC-39 đến SC-48 (cuộn bốn và sáu) và dời mốc SC-34 đến SC-38; chưa có ảnh khung, chưa xem trước; mục 5.6 dưới đây tính theo mốc cũ) · 0.4 (2026-11-16: thêm §5, đề xuất sửa theo góp ý của owner về bản Short; chưa sửa bảng cảnh) · 0.3 (2026-11-15: thẻ, thang thời gian và bản đồ dựng bằng bộ công cụ vidkit với gói AMN-8 mới: SC-4, 5, 9, 10, 11, 12, 13, 25, 31, 37, 38) · 0.2 (2026-11-15: 38 cảnh theo lời đọc 0.3, thiết kế âm thanh 0.2) · 0.1 (2026-11-15) |
-| Status | Draft — để owner xem; mốc giờ là ước tính (chưa đo giọng); cảnh dựng từ ảnh Met thật, đồ họa tự làm là khung giữ chỗ |
+| Status | **LỖI THỜI từ 2026-11-17: viết cho kịch bản cũ (0.5); kịch bản 1.0 đã viết lại hoàn toàn, mã cảnh và mốc đã đổi; làm lại storyboard sau khi owner gạch kịch bản mới.** Cũ: Draft — để owner xem; mốc giờ là ước tính (chưa đo giọng); cảnh dựng từ ảnh Met thật, đồ họa tự làm là khung giữ chỗ |
 | Lời đọc | [vi/S2_script_vi.md](vi/S2_script_vi.md) bản 0.3 (văn bản owner, D-107) |
 | Âm thanh | [Sound-Design.md](Sound-Design.md) (`SND-nn`) |
 | Ảnh storyboard | [`storyboard/`](storyboard/): [tổng quan](storyboard/Storyboard_00_overview.jpg) (38 khung đầu cảnh), rồi mười trang chi tiết bốn cảnh mỗi trang |

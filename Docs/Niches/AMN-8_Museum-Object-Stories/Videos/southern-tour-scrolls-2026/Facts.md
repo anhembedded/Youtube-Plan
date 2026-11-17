@@ -2,7 +2,7 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.3 (2026-11-17: thêm F-56 đến F-61 cho các cảnh cuộn bốn và cuộn sáu) · 0.2 (2026-11-15: thêm bài NEH SRC-406, kiểm kho ảnh Met) · 0.1 (2026-11-15) |
+| Version | 0.4 (2026-11-17: thêm F-62, F-63 cho kịch bản 1.0) · 0.3 (2026-11-17: thêm F-56 đến F-61 cho các cảnh cuộn bốn và cuộn sáu) · 0.2 (2026-11-15: thêm bài NEH SRC-406, kiểm kho ảnh Met) · 0.1 (2026-11-15) |
 | Status | Draft — phần chuyện có hai tác giả (Hearn/Columbia và Hindley/NEH) nhưng cùng gốc dự án; lai lịch trước 1970 chưa có; chưa đủ để viết kịch bản |
 | Brief | [Pilot-Brief.md](Pilot-Brief.md) (PB-2 yêu cầu mọi câu kịch bản trỏ về một dòng F-nn) |
 | Nguồn | [Sources.md](Sources.md) |
@@ -17,7 +17,9 @@
 | F-03 | Cuộn sáu của bộ Càn Long: "Entering Suzhou along the Grand Canal", Từ Dương, "dated 1770", 68,8 cm cao, số `1988.350a–d`, mua 1988, 21 ảnh phụ; chiều dài bản ghi ghi hai giá trị lệch nhau: 1994 cm và 784 1/2 in (= 1992,6 cm): kịch bản chỉ nói "khoảng 20 m" | Hồ sơ | SRC-402 | Có (nói tròn) |
 | F-04 | Bản ghi Met không nói người bán, chủ cũ hay lai lịch cuộn nào trước khi Met mua (owner xem ba trang Met ngày 2026-11-15: không có mục lai lịch; nới `CH-6` ở D-106); không ghi tên các hoạ sĩ đội của Vương Huy | Im | SRC-402; owner | Im |
 | F-60 | Ba cuộn đều ghi mục tín dụng "Purchase, The Dillon Fund Gift": cuộn ba năm 1979, cuộn bốn năm 1984, cuộn sáu năm 1988 | Hồ sơ | SRC-402 | Có |
-| F-61 | Tính của trợ lý từ F-01, F-02, F-03: niên đại 1698 (cuộn ba) và 1770 (cuộn bốn, sáu) cách nhau 72 năm; chiều dài 13,9 m + 11,0 m + khoảng 20 m = gần 45 m (cuộn sáu nói tròn, F-03) | Tính | SRC-402 (số gốc) | Có, nói "hơn bảy mươi năm" và "gần bốn mươi lăm mét" |
+| F-61 | Tính của trợ lý từ F-01, F-02, F-03: niên đại 1698 (cuộn ba) và 1770 (cuộn bốn, sáu) cách nhau 72 năm; từ 1698 tới 1979 (Met mua cuộn ba) là 281 năm; chiều dài 13,9 m + 11,0 m + khoảng 20 m = gần 45 m (cuộn sáu nói tròn, F-03) | Tính | SRC-402 (số gốc) | Có, nói "hơn bảy mươi năm", "gần ba thế kỷ" và "gần bốn mươi lăm mét" |
+| F-62 | Nhà Thanh do người Mãn lập (Britannica: lập năm 1636 để gọi chính quyền của người Mãn ở Mãn Châu, thành triều đại của cả Trung Hoa từ 1644) | Bách khoa tham khảo | SRC-423 | Có, dùng như câu đúng chung; **nội dung lấy từ kết quả tìm kiếm, chưa đọc nguyên trang** |
+| F-63 | Với các vua Trung Hoa, nghi lễ tế trời ở Thái Sơn (lễ Phong và lễ Thiện) mang chức năng chính trị là tuyên bố tính chính đáng của người cai trị; các nguồn bách khoa lệch nhau về số vua từng làm và về lần cuối | Bách khoa tham khảo | SRC-424 | Có, chỉ nói ý chung "gắn với nghi lễ tế trời, một dấu hiệu quyền cai trị chính đáng", không nêu số vua hay năm; **chưa đọc nguyên trang** |
 
 ## 2. Chuyến tuần 1689 và bộ tranh Khang Hy
 | ID | Dữ kiện | Mức | Nguồn | Trạng thái |

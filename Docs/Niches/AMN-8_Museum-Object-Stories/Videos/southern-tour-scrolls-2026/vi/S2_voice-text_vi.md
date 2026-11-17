@@ -2,16 +2,15 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.2 (2026-11-17): chép lại từ [S2_script_vi.md](S2_script_vi.md) bản 0.5 sau lượt sửa văn · 0.1: bản 0.4, mỗi cảnh một đoạn văn liền |
+| Version | 0.3 (2026-11-17): chép từ kịch bản [S2_script_vi.md](S2_script_vi.md) bản 1.0 (viết lại hoàn toàn), mỗi cảnh một đoạn văn liền |
 | Status | Bản đọc để owner review; **không phải nguồn gốc**: khi khác nhau thì [S2_script_vi.md](S2_script_vi.md) (mục 4) đúng. Chưa đọc to, chưa qua kiểm độc lập |
-| Độ dài | 48 đoạn, 1912 chữ; ước tính khoảng 12:10 (chưa đo) |
+| Độ dài | 39 đoạn, 1220 chữ; ước tính khoảng 10 phút (chưa đo) |
 
 ## At a glance
 | | |
 | :--- | :--- |
-| Là gì | Lời đọc của video dài 16:9 về cuộn Nam tuần, viết liền theo từng cảnh để đọc trôi, không bảng, không mã cảnh hiện trên trang (mã nằm trong chú thích ẩn `SC-n`) |
-| Hai đoạn nguồn | Cảnh 1 đến 33 và 34 đến 38 là văn bản của owner; cảnh `SC-39` đến `SC-48` (cuộn bốn và sáu của Càn Long) do trợ lý viết thêm, đang chờ owner gạch |
-| Chờ | Owner đọc và gạch chỗ cứng hoặc chưa tin; chỗ chưa có nguồn đã đọc ghi ở mục 11.2 của kịch bản |
+| Là gì | Lời đọc của video dài 16:9 về cuộn Nam tuần, viết liền theo từng cảnh để đọc trôi, không bảng; mã `SC-n` nằm trong chú thích ẩn |
+| Chờ | Owner đọc to và gạch chỗ cứng hoặc chưa tin; chỗ chưa có nguồn đã đọc ghi ở mục 11 của kịch bản |
 | Tiếp theo | Owner duyệt văn → thu giọng → dựng (owner duyệt từng cổng) |
 
 ## Lời đọc
@@ -20,142 +19,181 @@
 Ai đang đứng dưới chiếc lọng vàng này?
 
 <!-- SC-2 -->
-Trong cả khung cảnh đông đúc ấy, ánh mắt gần như bị kéo về một điểm. Không phải cổng thành. Không phải cây cầu đá. Cũng không phải đoàn tùy tùng đang nối dài phía sau.
+Giữa cả khung cảnh đông đúc ấy, ánh mắt gần như bị kéo về một điểm.
+Không phải cổng thành.
+Không phải cây cầu đá.
+Cũng không phải đoàn tùy tùng nối dài phía sau.
+Mà là chiếc lọng.
 
 <!-- SC-3 -->
-Mà là chiếc lọng vàng xuất hiện trên tường thành. Nó chỉ là một chi tiết rất nhỏ. Nhưng cũng đủ để mọi thứ còn lại xoay quanh nó.
+Dưới chiếc lọng ấy, theo tạp chí Humanities của Hoa Kỳ, là hoàng đế Khang Hy, giữa chuyến tuần phương Nam năm một nghìn sáu trăm tám mươi chín.
 
 <!-- SC-4 -->
-Bởi dưới chiếc lọng ấy, theo tạp chí Humanities của Hoa Kỳ, là hoàng đế Khang Hy.
+Nhưng đó mới chỉ là một chi tiết nhỏ xíu.
+Cuộn lụa này dài gần mười bốn mét.
 
 <!-- SC-5 -->
-Khoảnh khắc này diễn ra tại Tế Nam, thủ phủ tỉnh Sơn Đông, vào năm một nghìn sáu trăm tám mươi chín, trong chuyến tuần phương Nam lần thứ hai của ông.
+Hãy mở nó ra, từng đoạn một.
+Và xem một vị hoàng đế đã muốn ta nhìn thấy điều gì.
 
 <!-- SC-6 -->
-Một chuyến đi. Ít nhất, đó là điều bức tranh đang kể với chúng ta. Nhưng càng nhìn lâu, người ta càng nhận ra câu chuyện này không chỉ nói về một chuyến đi.
+Năm một nghìn sáu trăm tám mươi chín, đoàn xa giá rời Bắc Kinh và đi xuống phía nam suốt bảy mươi hai ngày.
+Xuôi theo Đại Vận Hà, vượt Hoàng Hà, băng qua Trường Giang, tới những thành phố vùng hạ lưu.
+Hơn hai nghìn dặm, theo bài viết trên Humanities.
 
 <!-- SC-7 -->
-Bởi bức tranh trước mắt thực ra không phải là một bức tranh. Nó là một đoạn rất nhỏ trong một cuộn lụa dài gần mười bốn mét.
+Nhà Thanh là triều đại do người Mãn lập nên, và họ cai trị một đế quốc rộng lớn.
+Một học giả đọc những chuyến tuần phương Nam như một phần của chiến lược củng cố quyền cai trị ấy.
 
 <!-- SC-8 -->
-Và cuộn lụa ấy lại chỉ là một phần trong bộ tranh gồm mười hai cuộn. Nói cách khác, thứ chúng ta đang nhìn chỉ là một khoảnh khắc ngắn ngủi trong một câu chuyện khổng lồ. Một câu chuyện được kể bằng lụa. Bằng mực. Và bằng quyền lực.
+Nhưng đây là điều khiến ta chững lại.
+Cả chuyến đi dài hơn hai nghìn dặm.
+Cuộn lụa trước mắt ta chỉ giữ lại ba mươi dặm của nó.
+Từ Tế Nam tới Thái Sơn.
 
 <!-- SC-9 -->
-Ngày nay, cuộn tranh nằm cách nơi nó mô tả hơn mười nghìn cây số. Từ năm một nghìn chín trăm bảy mươi chín, nó thuộc bộ sưu tập của Bảo tàng Metropolitan ở New York. Nhưng nó không nằm một mình ở đó. Bảo tàng còn giữ hai cuộn của một bộ tranh khác, vẽ về một vị hoàng đế khác.
+Cuộn tranh mở từ bên phải.
+Trang đề chữ Hán hiện ra trước.
+Rồi đến tường thành Tế Nam, nơi một ngày hành trình của nhà vua vừa bắt đầu.
 
 <!-- SC-10 -->
-Theo hồ sơ bảo tàng, tác phẩm cao khoảng sáu mươi tám xăng-ti-mét, được vẽ bằng mực và màu trên lụa, được ghi dưới tên họa gia Vương Huy, với niên đại khoảng năm một nghìn sáu trăm chín mươi tám.
+Ở đây, ta không nhìn cả hành trình cùng một lúc.
+Thành phố hiện ra, rồi lùi lại.
+Đường đi mở dần, và ta chỉ biết điều gì chờ phía trước khi đoạn lụa kế tiếp được mở ra.
 
 <!-- SC-11 -->
-Điểm đến của cuộn tranh đã rõ. Hành trình của nó thì không. Từ lúc được vẽ tới lúc nằm ở New York là gần ba thế kỷ, và hồ sơ không để lại một dấu vết nào về những nơi nó đã đi qua.
+Cổng thành.
+Cầu đá.
+Đoàn kỵ binh.
+Dân làng đứng chờ ngoài tường.
+Rồi làng mạc, ruộng đồng, những cây cầu nối qua sông ngòi.
 
 <!-- SC-12 -->
-Muốn hiểu vì sao bộ tranh này được tạo ra, phải quay lại năm một nghìn sáu trăm tám mươi chín. Đó là lần thứ hai Khang Hy tuần phương Nam.
+Rồi ở phía xa, một ngọn núi.
 
 <!-- SC-13 -->
-Theo tạp chí Humanities, hành trình kéo dài bảy mươi hai ngày. Đoàn xa giá rời Bắc Kinh. Xuôi theo Đại Vận Hà. Vượt Hoàng Hà. Băng qua Trường Giang. Rồi tiếp tục tới Dương Châu, Nam Kinh, Tô Châu và Hàng Châu trước khi quay trở lại.
+Đó là Thái Sơn.
+Với các vua Trung Hoa, nó gắn với nghi lễ tế trời, một dấu hiệu của quyền cai trị chính đáng.
+Dự án nghiên cứu của Metropolitan và Đại học Columbia kể rằng cuộn tranh khép lại ở chính nơi này.
 
 <!-- SC-14 -->
-Hơn ba nghìn cây số. Ngày nay, đó chỉ là một con số. Nhưng vào cuối thế kỷ mười bảy, đó là cả một thế giới trải dài dưới vó ngựa, cánh buồm và những con đường thủy.
+Chùa chiền.
+Những cổng nhiều lớp.
+Đường mòn uốn quanh sườn núi.
+Dưới chân núi, một nhóm người đứng quanh một chiếc bàn.
 
 <!-- SC-15 -->
-Người đời sau gọi đó là một chuyến tuần du. Nhưng với triều đình nhà Thanh, nó là nhiều hơn thế.
+Nhưng có một điều lạ.
+Khang Hy không thực sự tế núi ở đây.
+Vậy vì sao một chuyến thăm không có nghi lễ lại được chọn để khép lại cả cuộn tranh?
 
 <!-- SC-16 -->
-Một học giả đọc những chuyến đi này như một phần của chiến lược củng cố quyền cai trị của người Mãn. Một chuyến đi không chỉ để tới nơi. Mà để được nhìn thấy đang tới. Và cuộn tranh này giữ lại đúng khoảnh khắc được nhìn thấy ấy.
+Để trả lời, ta phải hỏi một câu khác.
+Ai đã vẽ cuộn tranh này?
 
 <!-- SC-17 -->
-Khi mở cuộn tranh từ bên phải, theo cách người đương thời từng làm, người xem gần như bước vào hành trình của nhà vua. Những dòng chữ đầu tiên hiện ra.
+Người đứng đầu công việc là họa gia Vương Huy, do chính Khang Hy chọn, để vẽ một bộ mười hai cuộn.
+Nhưng theo bài viết trên Humanities, ông không đi cùng đoàn xa giá.
 
 <!-- SC-18 -->
-Rồi đến tường thành Tế Nam. Cổng thành. Chiếc cầu đá. Đoàn kỵ binh. Những người dân đang đứng chờ bên ngoài thành.
+Vậy cổng thành, cây cầu, ngọn núi mà ta vừa đi qua không phải điều ông tận mắt thấy trong chuyến đi ấy.
+Ông dựng lại chúng từ nhật ký triều đình, bản đồ và lời kể của những người đã đi.
 
 <!-- SC-19 -->
-Mọi thứ xuất hiện chậm rãi. Từng đoạn một. Không giống như nhìn một bức tranh treo trên tường. Mà giống như đang đi dọc theo một con đường.
+Công việc kéo dài khoảng tám năm.
+Trước hết là những bản vẽ cỡ thật trên giấy, bằng mực và màu nhạt, trình lên hoàng đế.
+Chỉ khi nhà vua duyệt, lụa và màu khoáng quý mới được cấp để vẽ bản chính.
 
 <!-- SC-20 -->
-Càng mở. Người xem càng đi xa. Thành quách dần lùi lại phía sau. Làng mạc hiện ra. Ruộng đồng trải rộng. Những cây cầu nối tiếp nhau qua sông ngòi và kênh rạch. Rồi ở phía xa, trên đường chân trời, xuất hiện một ngọn núi.
+Ở đây, màu sắc đến sau sự đồng ý.
 
 <!-- SC-21 -->
-Đó là Thái Sơn. Một trong những ngọn núi linh thiêng nhất Trung Hoa. Dự án nghiên cứu của Metropolitan và Đại học Columbia kể rằng cuộn tranh khép lại ở chính nơi này.
+Và cái tên Vương Huy không phải cả câu chuyện.
+Một học giả cho rằng phần lớn bộ tranh do cả một đội họa sư vẽ.
+Tên của họ, các nguồn không nêu.
 
 <!-- SC-22 -->
-Những ngôi chùa. Những cổng nhiều lớp. Những con đường uốn quanh sườn núi. Ở chân núi, một nhóm người tụ tập quanh một bàn lễ. Tất cả đều gợi cảm giác rằng một nghi lễ trọng đại sắp diễn ra.
+Càng nhìn kỹ, cuộn tranh càng giống một sự dựng lại có kiểm soát, hơn là một bản ghi chép.
 
 <!-- SC-23 -->
-Nhưng có một điều lạ. Khang Hy không thực sự tế núi tại đây. Vậy vì sao chuyến thăm ấy lại được đặt ở phần kết? Có lẽ bởi điều quan trọng không nằm ở việc nghi lễ có diễn ra hay không. Mà nằm ở việc hình ảnh ấy được lựa chọn để khép lại toàn bộ câu chuyện.
+Vậy nó được dựng cho ai xem?
+Khi hoàn thành, bộ tranh được cất trong một kho dành cho bản đồ và chân dung hoàng đế.
+Hầu như không ai được nhìn thấy.
 
 <!-- SC-24 -->
-Và đó cũng là lúc một câu hỏi khác xuất hiện. Ai đã tạo nên tất cả những hình ảnh này?
+Thứ được dựng công phu để tôn vinh một hoàng đế lại nằm lặng lẽ trong kho.
 
 <!-- SC-25 -->
-Bài viết trên Humanities kể rằng người chịu trách nhiệm chính cho bộ tranh là họa gia Vương Huy. Nhưng nhiều khả năng ông chưa từng đi cùng đoàn xa giá. Ông dựng lại cả hành trình từ nhật ký triều đình, bản đồ và lời kể của những người đã đi.
+Gần ba thế kỷ sau khi được vẽ, năm một nghìn chín trăm bảy mươi chín, cuộn tranh vào Bảo tàng Metropolitan ở New York.
+Hồ sơ không cho biết nó đã đi qua những đâu trước đó.
 
 <!-- SC-26 -->
-Đó là một chi tiết đáng suy nghĩ. Bởi Vương Huy không đơn thuần ghi lại những gì mình nhìn thấy. Ông đang tái tạo một hành trình mà bản thân chưa từng chứng kiến. Hay chính xác hơn. Ông đang tái tạo hình ảnh về một hành trình mà triều đình muốn lưu lại cho hậu thế.
+Và ở chính bảo tàng ấy, còn hai cuộn nữa.
 
 <!-- SC-27 -->
-Công việc ấy kéo dài khoảng tám năm. Trước tiên là những bản vẽ khổ lớn trên giấy. Những bản nháp được trình lên hoàng đế.
+Hơn nửa thế kỷ sau Khang Hy, cháu nội ông, hoàng đế Càn Long, cũng có một bộ tranh về những chuyến tuần phương Nam của mình.
+Họa sư Từ Dương chỉ đạo, và bộ tranh xong năm một nghìn bảy trăm bảy mươi, kịp dâng mừng thọ sáu mươi tuổi của nhà vua.
+Nhưng khi đặt các cuộn cạnh nhau, ta bắt đầu thấy một điều lạ.
 
 <!-- SC-28 -->
-Chỉ sau khi được phê chuẩn, lụa và các loại màu khoáng quý mới được cấp phát để hoàn thiện bản chính.
+Mở cuộn bốn ra, ta lại thấy một chiếc lọng vàng.
+Lần này nó đứng bên mép nước.
+Dưới lọng, một người áo xanh đưa tay về phía trước.
+Quanh ông, những người áo vàng đứng thành nhóm.
+Ở mép nước, một người quỳ.
+Các nguồn không nêu tên ông.
 
 <!-- SC-29 -->
-Và tên Vương Huy trên hồ sơ không phải là cả câu chuyện. Dự án của Metropolitan và Columbia cho rằng rất nhiều phần của bộ tranh do cả một nhóm họa sĩ cung đình vẽ. Nguồn không nêu tên họ.
+Cuộn sáu đưa ta vào một thành phố dọc Đại Vận Hà.
+Một cổng thành có lầu cao.
+Một cây cầu đá vòm cong.
+Một đoàn kỵ mã tiến vào cổng.
+Cổng thành. Cầu đá. Đoàn kỵ mã.
+Ta đã thấy cả ba ở Tế Nam.
 
 <!-- SC-30 -->
-Khi hoàn thành, bộ tranh không được trưng bày cho công chúng. Không được phổ biến rộng rãi. Không được đem ra triển lãm. Nó được lưu giữ trong kho dành riêng cho bản đồ và chân dung hoàng đế. Gần như không ai được nhìn thấy. Thứ được tạo ra để ca ngợi quyền lực hoàng đế lại tồn tại phần lớn cuộc đời mình trong im lặng.
+Trên mặt nước, một chiếc thuyền dài có mái che, và người đứng thành hàng dọc bờ.
+Theo dự án của Metropolitan và Columbia, cuộn sáu có thuyền ngự của mẹ nhà vua đi cùng chuyến tuần.
+Liệu đó có phải chiếc thuyền này?
+Các nguồn không nói.
 
 <!-- SC-31 -->
-Hơn nửa thế kỷ sau, một người khác bước lên con đường ấy. Cháu nội Khang Hy. Hoàng đế Càn Long.
+Còn cuộn bốn thì gần như chỉ có nước.
+Mặt sông vẽ bằng những nét sóng đều, vài cánh buồm, những dải đồi thấp ở xa.
+Nếu cuộn của Khang Hy dẫn ta lên núi, thì cuộn này đưa ta ra giữa dòng.
 
 <!-- SC-32 -->
-Ông cũng thực hiện những chuyến tuần phương Nam. Ông cũng cho họa sĩ ghi lại hành trình của mình. Và ông cũng tạo ra một bộ tranh gồm mười hai cuộn.
+Hơn bảy mươi năm trôi qua.
+Hoàng đế đã đổi.
+Họa sĩ đã đổi.
+Nhưng chiếc lọng vàng vẫn ở đó.
+Trên tường thành.
+Bên mép nước.
+Giữa đoàn người đang tiến vào cổng.
+Như thể quyền lực đang kể lại cùng một câu chuyện, bằng những khung cảnh khác nhau.
 
 <!-- SC-33 -->
-Ngày nay, Bảo tàng Metropolitan đang lưu giữ một cuộn của người ông và hai cuộn của người cháu. Ba cuộn tranh. Ba lát cắt của cùng một ý tưởng.
-
-<!-- SC-39 -->
-Hãy nhìn hai cuộn của người cháu. Mở cuộn bốn ra, ta lại thấy một chiếc lọng vàng.
-
-<!-- SC-40 -->
-Lần này, nó đứng bên mép nước. Dưới lọng là một người mặc áo xanh, đang đưa tay về phía trước. Quanh ông, những người áo vàng đứng thành từng nhóm. Ở mép nước, một người quỳ. Các nguồn không nêu tên ông.
-
-<!-- SC-41 -->
-Cuộn này mang tên “Nơi sông Hoài hội lưu với Hoàng Hà”. Từ Dương, họa sư chỉ đạo cả bộ, đứng tên. Phần lớn khung hình là nước. Mặt sông được vẽ bằng những nét sóng đều đặn, trải đến những dải đồi thấp ở xa. Trên đó, vài cánh buồm. Nếu cuộn của Khang Hy dẫn ta lên núi, thì cuộn này đưa ta ra giữa dòng.
-
-<!-- SC-42 -->
-Cuộn của Khang Hy được ghi niên đại khoảng năm một nghìn sáu trăm chín mươi tám. Cuộn của Càn Long, năm một nghìn bảy trăm bảy mươi. Cách nhau hơn bảy mươi năm. Càn Long đi chuyến tuần phương Nam đầu tiên vào năm một nghìn bảy trăm năm mươi mốt. Bộ tranh về những chuyến đi ấy bắt đầu từ năm một nghìn bảy trăm sáu mươi tư. Và xong năm một nghìn bảy trăm bảy mươi, kịp dâng lên mừng thọ sáu mươi tuổi của nhà vua. Một bài trên tạp chí Humanities còn nhắc tới họa sĩ Giuseppe Castiglione, người có ảnh hưởng tới phong cách của bộ tranh này.
-
-<!-- SC-43 -->
-Cuộn bốn dài khoảng mười một mét. Cuộn sáu dài khoảng hai mươi mét. Cộng với cuộn của Khang Hy, ba cuộn trải liền nhau dài gần bốn mươi lăm mét.
-
-<!-- SC-44 -->
-Cuộn sáu đưa ta vào một thành phố. Tựa đề của nó: “Vào Tô Châu theo Đại Vận Hà”. Mái nhà nối mái nhà dọc bờ kênh. Một cổng thành có lầu cao, cờ cắm dọc trên tường. Một cây cầu đá vòm cong. Và một đoàn kỵ mã đang tiến vào cổng.
-
-<!-- SC-45 -->
-Cổng thành. Cầu đá. Đoàn kỵ mã. Ta đã thấy cả ba ở Tế Nam. Chỉ khác là lần này, chúng nằm giữa những dãy phố, bên cạnh một công trình nhiều màu mái xanh, người đứng chật quanh.
-
-<!-- SC-46 -->
-Trên mặt nước, một chiếc thuyền dài có mái che. Hai bên bờ, người đứng thành hàng nhìn ra. Theo dự án của Metropolitan và Columbia, cuộn sáu có thuyền ngự của mẹ nhà vua đi cùng chuyến tuần. Liệu đó có phải là chiếc thuyền này? Các nguồn không nói.
-
-<!-- SC-47 -->
-Ba cuộn tranh ấy không đến New York cùng một lúc. Cuộn của Khang Hy được mua năm một nghìn chín trăm bảy mươi chín. Cuộn bốn, năm một nghìn chín trăm tám mươi tư. Cuộn sáu, năm một nghìn chín trăm tám mươi tám. Cả ba đều được mua bằng quà tặng của cùng một quỹ, Dillon Fund. Trước đó, bộ của Càn Long, theo trang dự án, nằm chung trong một kho của cung cho tới cuối thế kỷ mười chín hoặc đầu thế kỷ hai mươi, rồi tản đi. Bằng cách nào, nguồn không nói.
-
-<!-- SC-48 -->
-Đặt ba cuộn cạnh nhau, có những thứ cứ quay lại. Chiếc lọng vàng. Cổng thành và cầu đá. Đoàn kỵ mã. Hàng người đứng bên đường. Như thể có một cách kể về chuyến tuần du, và hai vị hoàng đế cùng dùng nó. Nhưng cuộn của Khang Hy dẫn ta tới một ngọn núi. Hai cuộn của Càn Long đưa ta tới sông nước và phố thị.
+Có lẽ điều quan trọng nhất không nằm ở những nơi hoàng đế đã đi qua.
+Mà ở cách một triều đình chọn kể lại chuyến đi ấy.
 
 <!-- SC-34 -->
-Nhìn bề ngoài, những tác phẩm này kể về một chuyến đi. Nhưng càng nhìn lâu, chúng càng nói về một điều khác. Về cách quyền lực tự kể câu chuyện của chính mình. Về cách một vị hoàng đế muốn được người đời nhớ đến.
+Trong hơn hai nghìn dặm, chọn ba mươi dặm.
+Trong cả đoàn người, chọn một chiếc lọng.
+Và chọn một ngọn núi để khép lại, dù nghi lễ ở đó không diễn ra.
 
 <!-- SC-35 -->
-Và về cách lịch sử đôi khi không xuất hiện trước mắt chúng ta dưới dạng sự kiện. Mà dưới dạng những câu chuyện đã được lựa chọn.
+Một học giả viết rằng các cuộn tranh nhấn mạnh những khoảnh khắc nghi lễ để dựng hình ảnh một vị vua Trung Hoa lý tưởng, và chuyến thăm Thái Sơn là cách tuyên bố công khai ông muốn làm loại vua nào.
 
 <!-- SC-36 -->
-Có lẽ vì thế, câu hỏi thú vị nhất không phải: "Chuyện gì đã xảy ra?" Mà là:
+Quyền lực không chỉ làm nên lịch sử.
+Nó còn quyết định lịch sử sẽ được nhớ như thế nào.
 
 <!-- SC-37 -->
-"Điều gì đã được đưa vào cuộn tranh?" Và điều gì đã bị bỏ lại bên ngoài mép lụa.
+Khi một vị hoàng đế tự kể lại hành trình của mình, ta đang nhìn thấy lịch sử, hay hình ảnh mà ông muốn hậu thế ghi nhớ?
+Có lẽ là cả hai.
 
 <!-- SC-38 -->
-Follow để cùng khám phá hiện vật tiếp theo.
+Điều gì đã được đưa vào cuộn tranh?
+
+<!-- SC-39 -->
+Và điều gì đã bị bỏ lại bên ngoài mép lụa.

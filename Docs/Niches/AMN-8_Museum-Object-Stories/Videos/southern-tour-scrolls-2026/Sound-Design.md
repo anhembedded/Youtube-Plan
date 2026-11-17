@@ -3,7 +3,7 @@
 | Field | Value |
 | :--- | :--- |
 | Version | 0.5 (2026-11-17): chưa có tín hiệu `SND-nn` cho SC-39 đến SC-48 (cuộn bốn và sáu): TODO → thêm sau khi owner gạch kịch bản, rồi tạo `SFX` mới nếu cần · 0.4 (2026-11-15): `SFX-34` đến `SFX-46` đã có file · 0.3 (2026-11-15): nhạc nền và nhạc kết thúc bắt buộc (D-117), bảng nhạc theo cảnh · 0.2 (2026-11-15): viết lại cho bản lời đọc 0.3 (38 cảnh, trục ba câu hỏi), thêm `SFX-47`, thêm cấu trúc nhạc · 0.1 (2026-11-15) |
-| Status | Draft — owner đọc và tạo các tiếng động mới (*"tui không ngại gen nhiều sound… mục tiêu như là 1 bộ phim chứ không phải 1 clip truyền thông tin"*, chat, 2026-11-15); nhạc nền bắt buộc, trợ lý đã chọn bài (D-117), owner nghe thử |
+| Status | **LỖI THỜI từ 2026-11-17: viết cho kịch bản cũ (0.5); làm lại theo kịch bản 1.0.** Cũ: Draft — owner đọc và tạo các tiếng động mới (*"tui không ngại gen nhiều sound… mục tiêu như là 1 bộ phim chứ không phải 1 clip truyền thông tin"*, chat, 2026-11-15); nhạc nền bắt buộc, trợ lý đã chọn bài (D-117), owner nghe thử |
 | Lời đọc | [vi/S2_script_vi.md](vi/S2_script_vi.md) (bản 0.3): `SND-nn` ở cột hình trỏ vào bảng §4 |
 | Quyết định liên quan | D-117 (nhạc nền bắt buộc), D-039 (tiếng động tạo bằng ElevenLabs), D-100 (âm thanh do owner tự tạo), D-103 (nhạc nền của bộ công cụ), D-104 (chưa quyết nhạc nền), D-107; thư viện [`Docs/Resources/Audio/SFX/README.md`](../../../../Resources/Audio/SFX/README.md) (`CH-11`) |
 
