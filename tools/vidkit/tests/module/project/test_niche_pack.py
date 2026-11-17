@@ -96,7 +96,7 @@ class TestPackLoader(unittest.TestCase):
         self.assertEqual((pack.lint.still_seconds, pack.lint.luma_floor, pack.lint.source_line, pack.lint.text_overlap), (3.0, 26.0, True, True))
         self.assertEqual((pack.assets.max_image_bytes, pack.focus_height, pack.loudness.lufs, pack.loudness.true_peak_db), (50 * 1024 * 1024, 0.5, -14.0, -2.0))      # true peak target -2.0 since 2026-11-16 (D-132: louder music raised the peak above -1.0 at -1.5); it only tightens
         self.assertEqual((pack.font_family, pack.join.fx, pack.join.seconds), ("BeVietnamPro", "FX-11", 0.5))
-        self.assertEqual((pack.bed_below_db, pack.bed_default_db, pack.sfx_gain_db), ((18.0, 26.0), 18.0, 6.0))      # D-135: the standard music and sound-effect levels
+        self.assertEqual((pack.bed_below_db, pack.bed_default_db, pack.sfx_gain_db), ((12.0, 26.0), 18.0, 6.0))      # D-135, D-138: the standard music and sound-effect levels (range widened by the owner)
         self.assertEqual(pack.theme, Theme(background=(171, 171, 171), accent=(206, 175, 91), paper=(243, 240, 233), ink=(31, 31, 33), accent_deep=(150, 122, 52),
                                            patina=(104, 114, 98), rule=(120, 120, 118), card_style="label", corner_radius=0, panel_opacity=1.0, pulse=False))
         self.assertEqual(pack.fonts, {"sans": "BeVietnamPro-Regular.ttf", "sans_bold": "BeVietnamPro-Bold.ttf", "serif": "SourceSerif4-Regular.ttf",
