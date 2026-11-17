@@ -25,6 +25,7 @@ INK, PAPER, HAIR = (31, 31, 33), (243, 240, 233), (120, 120, 118)
 GILT, GILT_DEEP, LAND, COAST, RIVER = (206, 175, 91), (150, 122, 52), (226, 222, 212), (92, 90, 86), (128, 142, 152)
 GREY = ((92, 92, 92), (171, 171, 171), (207, 207, 207))         # museum backdrop, top, middle (at 35 %), bottom (banner of the channel)
 NO_GO = {"Hoàng Sa": (110.9, 113.0, 15.6, 17.2), "Trường Sa": (111.0, 118.0, 6.0, 12.2)}   # D-022: a frame never reaches these boxes
+RIVER_LABEL = (96, 110, 122)
 SANS_B, SANS, SERIF, SERIF_B, SERIF_I = ("BeVietnamPro-Bold.ttf", "BeVietnamPro-Regular.ttf", "SourceSerif4-Regular.ttf", "SourceSerif4-Semibold.ttf", "SourceSerif4-It.ttf")
 
 
@@ -81,6 +82,16 @@ def cover(im: Image.Image, w: int, h: int, cx: float = .5, cy: float = .5) -> Im
     r = im.resize((round(im.size[0] * s) + 1, round(im.size[1] * s) + 1), Image.LANCZOS)
     x, y = round((r.size[0] - w) * cx), round((r.size[1] - h) * cy)
     return r.crop((x, y, x + w, y + h))
+
+
+SILK = {"INK": (44, 36, 28), "PAPER": (238, 229, 203), "HAIR": (132, 117, 92), "GILT": (196, 160, 78), "GILT_DEEP": (140, 108, 44),
+        "LAND": (221, 208, 170), "COAST": (96, 80, 56), "RIVER": (112, 138, 124), "GREY": ((40, 34, 27), (88, 76, 58), (118, 104, 80))}
+
+
+def use_silk() -> None:
+    """Warm palette taken from the silk and pigments of the scroll paintings (cream paper, umber ink, jade rivers, a dark umber backdrop)."""
+    globals().update(SILK)
+    globals()["RIVER_LABEL"] = (92, 118, 104)
 
 
 LANG = "vi"          # "vi" (default) or "en": the language of the words on the plates
@@ -167,8 +178,8 @@ def base_map(cache: Path) -> Image.Image:
         y = y0 + (lat1 - lat) * ky
         d.line((x0 - 8, y, x0, y), fill=INK, width=2)
         spaced(d, (x0 - 14, y - 12), f"{lat}°N", font(SANS, 20), HAIR, 0, "r")
-    spaced(d, (x0 + (109.6 - lon0) * kx, y0 + (lat1 - 41.4) * ky), L("HOÀNG HÀ", "YELLOW RIVER"), font(SERIF_I, 24), (96, 110, 122), 3)
-    spaced(d, (x0 + (108.0 - lon0) * kx, y0 + (lat1 - 31.7) * ky), L("TRƯỜNG GIANG", "YANGZI RIVER"), font(SERIF_I, 24), (96, 110, 122), 3)
+    spaced(d, (x0 + (109.6 - lon0) * kx, y0 + (lat1 - 41.4) * ky), L("HOÀNG HÀ", "YELLOW RIVER"), font(SERIF_I, 24), RIVER_LABEL, 3)
+    spaced(d, (x0 + (108.0 - lon0) * kx, y0 + (lat1 - 31.7) * ky), L("TRƯỜNG GIANG", "YANGZI RIVER"), font(SERIF_I, 24), RIVER_LABEL, 3)
     km = lambda k: k / (111.32 * math.cos(math.radians(35))) * kx                          # kilometres at latitude 35
     sx, sy = x0 + 30, y1 - 58
     for k in range(4):
@@ -206,7 +217,7 @@ def map_step(base: Image.Image, shown: int) -> Image.Image:
         spaced(d, (cx + 15, y + 6), str(i), font(SANS_B, 18), INK, 0, "m")
         d.text((cx + 46, y), city_name(c[0]), font=font(SERIF_B if c[0] == "Thái Sơn" else SERIF, 28), fill=INK)
         y += 46
-    wrapped(d, cx, 800, L("Đường xanh nhạt: Hoàng Hà và Trường Giang. Bản đồ miền công cộng (Natural Earth), không vẽ biên giới quốc gia.", "Pale blue lines: the Yellow River and the Yangzi. Public-domain map data (Natural Earth); no national borders drawn."), font(SERIF_I, 20), (90, 90, 90), 470, 1.3)
+    wrapped(d, cx, 800, L("Đường mảnh: Hoàng Hà và Trường Giang. Bản đồ miền công cộng (Natural Earth), không vẽ biên giới quốc gia.", "Thin lines: the Yellow River and the Yangzi. Public-domain map data (Natural Earth); no national borders drawn."), font(SERIF_I, 20), (90, 90, 90), 470, 1.3)
     spaced(d, (cx, 940), "OBJECTS OF ASIA", font(SANS_B, 18), HAIR, 3)
     return im
 
@@ -331,11 +342,17 @@ def main() -> None:
     ap.add_argument("out", type=Path)
     ap.add_argument("--cache", type=Path, default=Path(tempfile.gettempdir()) / "amn8_natural_earth")
     ap.add_argument("--images", type=Path, default=ROOT / "Docs/Niches/AMN-8_Museum-Object-Stories/Videos/southern-tour-scrolls-2026/images")
+    ap.add_argument("--tone", choices=("museum", "silk"), default="museum", help="silk: warm colours that match the silk of the paintings")
     ap.add_argument("--lang", choices=("vi", "en"), default="vi", help="language of the words on the plates; en writes files with `-en` in the name")
     a = ap.parse_args()
     global LANG
     LANG = a.lang
-    sfx = "-en" if a.lang == "en" else ""
+    if a.tone == "silk":
+        use_silk()
+        sfx_tone = "-silk"
+    else:
+        sfx_tone = ""
+    sfx = ("-en" if a.lang == "en" else "") + ("-silk" if a.tone == "silk" else "")
     a.out.mkdir(parents=True, exist_ok=True)
     base = base_map(a.cache)
     for n in range(0, len(CITIES) + 1):

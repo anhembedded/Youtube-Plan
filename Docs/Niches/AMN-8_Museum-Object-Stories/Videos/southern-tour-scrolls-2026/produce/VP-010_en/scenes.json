@@ -18,13 +18,13 @@
   "VA-41": "VA-41_kangxi-scroll3-1979.5-village-market-tile.jpg",
   "VA-42": "VA-42_kangxi-scroll3-1979.5-stone-arch-bridge-tile.jpg",
   "VA-43": "VA-43_kangxi-scroll3-1979.5-town-tile.jpg",
-  "VA-05": "VA-05_map-route-1689-en_step7.jpg",
-  "VA-05b": "VA-05_map-route-1689-en_step2.jpg",
-  "VA-05c": "VA-05_map-route-1689-en_step4.jpg",
-  "VA-05d": "VA-05_map-route-1689-en_step6.jpg",
-  "VA-06": "VA-06_process-plates-en_step3.jpg",
-  "VA-06b": "VA-06_process-plates-en_step1.jpg",
-  "VA-06c": "VA-06_process-plates-en_step2.jpg"
+  "VA-05": "VA-05_map-route-1689-en-silk_step7.jpg",
+  "VA-05b": "VA-05_map-route-1689-en-silk_step2.jpg",
+  "VA-05c": "VA-05_map-route-1689-en-silk_step4.jpg",
+  "VA-05d": "VA-05_map-route-1689-en-silk_step6.jpg",
+  "VA-06": "VA-06_process-plates-en-silk_step3.jpg",
+  "VA-06b": "VA-06_process-plates-en-silk_step1.jpg",
+  "VA-06c": "VA-06_process-plates-en-silk_step2.jpg"
  },
  "sound_levels": {},
  "scenes": [
@@ -72,13 +72,13 @@
        "w": 900
       },
       {
-       "t": 2.26,
+       "t": 2.58,
        "x": 1650,
        "y": 800,
        "w": 1500
       },
       {
-       "t": 4.53,
+       "t": 5.15,
        "x": 1000,
        "y": 1350,
        "w": 1500
@@ -139,7 +139,7 @@
      ],
      "dim": 0.45,
      "span": [
-      0.45,
+      0.51,
       "end"
      ]
     }
@@ -198,7 +198,7 @@
      "camera": "a",
      "span": [
       0.0,
-      1.45
+      1.65
      ]
     },
     {
@@ -206,7 +206,7 @@
      "picture": "VA-01",
      "camera": "b",
      "span": [
-      1.45,
+      1.65,
       "end"
      ],
      "backdrop": [
@@ -226,7 +226,7 @@
      ],
      "label": "13.9 m",
      "span": [
-      5.09,
+      5.79,
       "end"
      ]
     }
@@ -437,7 +437,7 @@
      "camera": "a",
      "span": [
       0.0,
-      2.49
+      2.84
      ]
     },
     {
@@ -445,7 +445,7 @@
      "picture": "VA-01",
      "camera": "b",
      "span": [
-      2.49,
+      2.84,
       "end"
      ],
      "backdrop": [
@@ -560,7 +560,7 @@
      "camera": "a",
      "span": [
       0.0,
-      4.61
+      5.27
      ]
     },
     {
@@ -568,8 +568,8 @@
      "picture": "VA-42",
      "camera": "b",
      "span": [
-      4.61,
-      9.22
+      5.27,
+      10.54
      ]
     },
     {
@@ -577,7 +577,7 @@
      "picture": "VA-43",
      "camera": "c",
      "span": [
-      9.22,
+      10.54,
       "end"
      ]
     }
@@ -664,7 +664,7 @@
        "w": 3000
       },
       {
-       "t": 3.77,
+       "t": 4.3,
        "x": 1900,
        "y": 1100,
        "w": 2200
@@ -829,7 +829,7 @@
      "camera": "a",
      "span": [
       0.0,
-      4.68
+      5.34
      ]
     },
     {
@@ -837,7 +837,7 @@
      "picture": "VA-03",
      "camera": "b",
      "span": [
-      4.68,
+      5.34,
       "end"
      ]
     }
@@ -1242,7 +1242,7 @@
        "w": 900
       },
       {
-       "t": 6.96,
+       "t": 7.97,
        "x": 2185,
        "y": 900,
        "w": 1900
@@ -1672,7 +1672,7 @@
     {
      "fx": "FX-21",
      "span": [
-      0.86,
+      0.97,
       "end"
      ],
      "eyebrow": "Museum record",
