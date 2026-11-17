@@ -46,6 +46,8 @@ One `### SC-n` entry per scene, with **Lời đọc** (the voice-over, read by t
 
 ### SC-5 (C)
 - **Lời đọc:** Before any silk was painted, full-size sketches went to the emperor for approval. Only after that nod were silk and mineral pigments released.
+
+Here, color comes after the emperor's consent.
 - **Hình và chữ trên màn hình:** the pan goes on; text `SKETCHES · APPROVAL · SILK AND COLOR`
 - **Dữ kiện:** F-13, F-15; unsourced (d)
 
@@ -110,6 +112,8 @@ A real journey, recreated by hands that did not witness all they painted.
 
 Before any silk was painted, full-size sketches went to the emperor for approval. Only after that nod were silk and mineral pigments released.
 
+Here, color comes after the emperor's consent.
+
 Nearly fourteen meters of silk compress a journey of about thirty miles, from Jinan to sacred Mount Tai.
 
 
@@ -156,7 +160,7 @@ Objects of Asia. Each artifact, one thing most people miss. Follow for the stori
 - "Tạp chí Humanities của Hoa Kỳ" becomes "the magazine Humanities, published in the United States"; the first scenes name the source as the Vietnamese does (F-42, `CH-16`).
 - The first sentence of `SC-1` uses no pronoun for the figure ("that figure"), because the viewer learns it is the emperor only in `SC-2`.
 
-- The line "Here, color comes after the emperor's consent." (end of `SC-5`) is not in the recorded voice (2026-11-17), so it is removed from the script to match the voice; if the owner wants it back, record it and put it back in `SC-5` and §4.
+- The first take of `SC-5` lacked the line "Here, color comes after the emperor's consent."; the owner recorded the full scene again (2026-11-17) and the line is back.
 
 ## 6. Lines that are the narrator's voice without a read source
 The same as [§6 of the Vietnamese version](S3_short_script_vi.md): (a) to (k), by the same letters.
