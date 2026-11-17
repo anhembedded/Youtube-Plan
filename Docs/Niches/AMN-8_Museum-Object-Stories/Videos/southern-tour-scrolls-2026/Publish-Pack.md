@@ -86,26 +86,15 @@ Sources: The Metropolitan Museum of Art, New York (1979.5a–d, 1984.16a–c, 19
 ```
 
 ### 2.4. Bài đăng ảnh TikTok (35 ảnh cuộn tranh, `VA-28`; Caption dòng 1 ≤ 90 ký tự [`AX-1`, `D-029`], dòng 2 ghi nguồn [`AX-8`], copy-paste)
-Ảnh ở `tiktok-photo/VA-28_tiktok-tile-01.jpg` đến `…-35.jpg` (ảnh 01 là ảnh bìa cả cuộn, ảnh 02 đến 35 là 34 khung cắt, đi từ cuối cuộn về đầu cuộn để vuốt liền mạch), đăng đúng thứ tự 01 đến 35 (xem [README](tiktok-photo/README.md)). Bài ảnh để người xem ngắm lại hiện vật của video, không có giọng đọc.
+Ảnh ở `tiktok-photo/VA-28_tiktok-tile-01.jpg` đến `…-35.jpg` (ảnh 01 là ảnh bìa cả cuộn, ảnh 02 là thẻ hồ sơ bảo tàng, ảnh 03 đến 35 là 33 khung cắt đi từ cuối cuộn về đầu cuộn để vuốt liền mạch), đăng đúng thứ tự 01 đến 35 (xem [README](tiktok-photo/README.md)). Bài ảnh để người xem ngắm lại hiện vật của video, không có giọng đọc.
 ```text
 Ngắm lại cả cuộn Nam tuần đồ dài 14 mét: vuốt từ Thái Sơn về Tế Nam
 
-Hình ảnh bảo tàng thật (CC0 Public Domain), The Metropolitan Museum of Art, New York (1979.5a–d), gồm ảnh toàn cuộn và 34 ảnh cắt từ ảnh toàn cuộn. Nghiên cứu & biên tập: Objects of Asia (dự án độc lập). #LichSu #HoiHoa #TheMet #ObjectsOfAsia #BaoTang
+Hình ảnh bảo tàng thật (CC0 Public Domain), The Metropolitan Museum of Art, New York (1979.5a–d), gồm ảnh toàn cuộn, thẻ hồ sơ và 33 ảnh cắt từ ảnh toàn cuộn. Nghiên cứu & biên tập: Objects of Asia (dự án độc lập). #LichSu #HoiHoa #TheMet #ObjectsOfAsia #BaoTang
 ```
 Ô chọn: giữ như mục 2.2, nhãn AI-generated content **tắt** (ảnh bảo tàng thật, không có hình giả lập). Bình luận ghim dùng lại mục 2.3.
 
-**Chữ trên ảnh (tùy chọn).** Bài ảnh TikTok chỉ có một caption cho cả bộ; chữ riêng cho từng ảnh phải thêm bằng công cụ chữ của TikTok khi đăng. Chỉ nên thêm ở bốn ảnh, chữ trơn, nhỏ, không hộp (`D-121`), để người xem vuốt tiếp mà không bị chữ che tranh:
-
-| Ảnh | Chữ gợi ý | Căn cứ |
-| :--- | :--- | :--- |
-| 02 | Cuối cuộn | vị trí trên cuộn |
-| 09 | Thái Sơn, cuối hành trình | `F-16` (cuộn kết ở Thái Sơn) |
-| 30 | Tế Nam: tường thành, nơi hành trình bắt đầu | `F-16`, `F-42` |
-| 35 | Đầu cuộn: trang đề chữ Hán | `F-55`; không dịch chữ Hán (`F-54`) |
-
-Ảnh 01 đã có tên tác phẩm nên không thêm chữ. Chữ gợi ý theo hình đã xem ở các ảnh 02, 09, 30 và 35; chỉ nêu tên người dưới lọng (hoàng đế Khang Hy) kèm nguồn: theo tạp chí Humanities (`F-42`).
-
-Các ảnh còn lại để trống, tranh tự kể.
+**Chú thích trên ảnh.** Bộ ảnh đã có sẵn thẻ hồ sơ bảo tàng (ảnh 02) và chú thích ở các ảnh 03, 10, 21, 30, 31 và 35; bảng đầy đủ và căn cứ dữ kiện ở [README](tiktok-photo/README.md). Không cần thêm chữ bằng công cụ của TikTok; muốn thêm thì giữ chữ trơn, nhỏ, không hộp (`D-121`) và không nêu tên người dưới lọng mà không kèm nguồn (theo tạp chí Humanities là hoàng đế Khang Hy).
 
 ---
 
