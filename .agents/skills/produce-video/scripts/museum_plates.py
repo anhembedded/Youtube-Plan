@@ -83,6 +83,21 @@ def cover(im: Image.Image, w: int, h: int, cx: float = .5, cy: float = .5) -> Im
     return r.crop((x, y, x + w, y + h))
 
 
+LANG = "vi"          # "vi" (default) or "en": the language of the words on the plates
+
+
+def L(vi: str, en: str) -> str:
+    """The text of the current language."""
+    return en if LANG == "en" else vi
+
+
+CITY_EN = {"Bắc Kinh": "Beijing", "Tế Nam": "Jinan", "Thái Sơn": "Mount Tai", "Dương Châu": "Yangzhou", "Nam Kinh": "Nanjing", "Tô Châu": "Suzhou", "Hàng Châu": "Hangzhou"}
+
+
+def city_name(name: str) -> str:
+    return CITY_EN[name] if LANG == "en" else name
+
+
 def mark(d, x: int, y: int, r: int = 8) -> None:
     d.ellipse((x - r, y - r, x + r, y + r), fill=PAPER, outline=INK, width=3)
 
@@ -152,8 +167,8 @@ def base_map(cache: Path) -> Image.Image:
         y = y0 + (lat1 - lat) * ky
         d.line((x0 - 8, y, x0, y), fill=INK, width=2)
         spaced(d, (x0 - 14, y - 12), f"{lat}°N", font(SANS, 20), HAIR, 0, "r")
-    spaced(d, (x0 + (109.6 - lon0) * kx, y0 + (lat1 - 41.4) * ky), "HOÀNG HÀ", font(SERIF_I, 24), (96, 110, 122), 3)
-    spaced(d, (x0 + (108.0 - lon0) * kx, y0 + (lat1 - 31.7) * ky), "TRƯỜNG GIANG", font(SERIF_I, 24), (96, 110, 122), 3)
+    spaced(d, (x0 + (109.6 - lon0) * kx, y0 + (lat1 - 41.4) * ky), L("HOÀNG HÀ", "YELLOW RIVER"), font(SERIF_I, 24), (96, 110, 122), 3)
+    spaced(d, (x0 + (108.0 - lon0) * kx, y0 + (lat1 - 31.7) * ky), L("TRƯỜNG GIANG", "YANGZI RIVER"), font(SERIF_I, 24), (96, 110, 122), 3)
     km = lambda k: k / (111.32 * math.cos(math.radians(35))) * kx                          # kilometres at latitude 35
     sx, sy = x0 + 30, y1 - 58
     for k in range(4):
@@ -179,19 +194,19 @@ def map_step(base: Image.Image, shown: int) -> Image.Image:
         x, y = pt(c)
         mark(d, round(x), round(y))
         dx, dy, side = c[3]
-        spaced(d, (x + dx, y + dy), c[0].upper(), font(SERIF_B, 24), INK, 1.5, "r" if side == "r" else "l")
+        spaced(d, (x + dx, y + dy), city_name(c[0]).upper(), font(SERIF_B, 24), INK, 1.5, "r" if side == "r" else "l")
     cx = 1320
     spaced(d, (cx, 170), "FIG. 1", font(SANS_B, 20), GILT_DEEP, 3)
-    y = wrapped(d, cx, 204, "Tuyến tuần phương Nam, 1689", font(SERIF_B, 35), INK, 480, 1.18)
-    y = wrapped(d, cx, y + 8, "Sơ đồ: các thành phố nêu trong nguồn; đoạn nối giữa chúng không lấy từ hồ sơ.", font(SERIF, 24), (70, 70, 70), 470, 1.3)
+    y = wrapped(d, cx, 204, L("Tuyến tuần phương Nam, 1689", "The southern tour route, 1689"), font(SERIF_B, 35), INK, 480, 1.18)
+    y = wrapped(d, cx, y + 8, L("Sơ đồ: các thành phố nêu trong nguồn; đoạn nối giữa chúng không lấy từ hồ sơ.", "Diagram: the cities named in the sources; the lines between them are not taken from the records."), font(SERIF, 24), (70, 70, 70), 470, 1.3)
     d.line((cx, y + 14, 1760, y + 14), fill=HAIR, width=1)
     y += 36
     for i, c in enumerate(CITIES[:shown], 1):
         d.ellipse((cx, y + 3, cx + 30, y + 33), outline=INK, width=2)
         spaced(d, (cx + 15, y + 6), str(i), font(SANS_B, 18), INK, 0, "m")
-        d.text((cx + 46, y), c[0], font=font(SERIF_B if c[0] == "Thái Sơn" else SERIF, 28), fill=INK)
+        d.text((cx + 46, y), city_name(c[0]), font=font(SERIF_B if c[0] == "Thái Sơn" else SERIF, 28), fill=INK)
         y += 46
-    wrapped(d, cx, 800, "Đường xanh nhạt: Hoàng Hà và Trường Giang. Bản đồ miền công cộng (Natural Earth), không vẽ biên giới quốc gia.", font(SERIF_I, 20), (90, 90, 90), 470, 1.3)
+    wrapped(d, cx, 800, L("Đường xanh nhạt: Hoàng Hà và Trường Giang. Bản đồ miền công cộng (Natural Earth), không vẽ biên giới quốc gia.", "Pale blue lines: the Yellow River and the Yangzi. Public-domain map data (Natural Earth); no national borders drawn."), font(SERIF_I, 20), (90, 90, 90), 470, 1.3)
     spaced(d, (cx, 940), "OBJECTS OF ASIA", font(SANS_B, 18), HAIR, 3)
     return im
 
@@ -202,12 +217,12 @@ def process_step(images: Path, shown: int) -> Image.Image:
     """Plates 1 to `shown` of the three steps from draft to scroll."""
     im, d = plate()
     spaced(d, (170, 140), "FIG. 2", font(SANS_B, 20), GILT_DEEP, 3)
-    d.text((170, 172), "Từ bản nháp đến cuộn lụa", font=font(SERIF_B, 46), fill=INK)
-    d.text((170, 238), "Ba bước theo dự án của Bảo tàng Metropolitan và Đại học Columbia. Hình là minh họa, không phải bản nháp của bộ tranh.", font=font(SERIF, 24), fill=(70, 70, 70))
+    d.text((170, 172), L("Từ bản nháp đến cuộn lụa", "From draft to silk scroll"), font=font(SERIF_B, 46), fill=INK)
+    d.text((170, 238), L("Ba bước theo dự án của Bảo tàng Metropolitan và Đại học Columbia. Hình là minh họa, không phải bản nháp của bộ tranh.", "Three steps, after the Metropolitan Museum and Columbia University project. The pictures are illustrations, not drafts of this set."), font=font(SERIF, 24), fill=(70, 70, 70))
     tw, th, gap, y0 = 460, 420, 100, 310
-    parts = [("1", "Bản nháp cỡ thật, vẽ trên giấy", Image.open(images / "VA-23_ink-on-paper-landscape-leaf-1989.142.jpg").convert("RGB"), (.5, .35), "Minh họa: tranh mực trên giấy · Met 1989.142"),
-             ("2", "Trình hoàng đế duyệt", Image.open(images / "VA-15_portrait-of-kangxi-emperor-42.141.2.jpg").convert("RGB").crop((330, 0, 2226, 4000)), (.5, .12), "Minh họa: chân dung, tên theo hồ sơ Met · 42.141.2"),
-             ("3", "Bản chính trên lụa, màu khoáng", Image.open(images / "VA-07_kangxi-scroll3-1979.5-riders-brushwork-crop.jpg").convert("RGB"), (.5, .5), "Cuộn ba, chi tiết · Met 1979.5a–d")]
+    parts = [("1", L("Bản nháp cỡ thật, vẽ trên giấy", "Full-size draft on paper"), Image.open(images / "VA-23_ink-on-paper-landscape-leaf-1989.142.jpg").convert("RGB"), (.5, .35), L("Minh họa: tranh mực trên giấy · Met 1989.142", "Illustration: ink on paper · Met 1989.142")),
+             ("2", L("Trình hoàng đế duyệt", "Shown to the emperor for approval"), Image.open(images / "VA-15_portrait-of-kangxi-emperor-42.141.2.jpg").convert("RGB").crop((330, 0, 2226, 4000)), (.5, .12), L("Minh họa: chân dung, tên theo hồ sơ Met · 42.141.2", "Illustration: portrait, titled as in the Met record · 42.141.2")),
+             ("3", L("Bản chính trên lụa, màu khoáng", "Final painting on silk"), Image.open(images / "VA-07_kangxi-scroll3-1979.5-riders-brushwork-crop.jpg").convert("RGB"), (.5, .5), L("Cuộn ba, chi tiết · Met 1979.5a–d", "Scroll three, detail · Met 1979.5a–d"))]
     for i, (n, title, pic, (cx, cy), cap) in enumerate(parts[:shown]):
         x = 170 + i * (tw + gap)
         im.paste(cover(pic, tw, th, cx, cy), (x, y0))
@@ -222,7 +237,7 @@ def process_step(images: Path, shown: int) -> Image.Image:
             d.polygon([(ax + gap - 40, y0 + th // 2 - 8), (ax + gap - 22, y0 + th // 2), (ax + gap - 40, y0 + th // 2 + 8)], fill=INK)
     if shown == 3:
         d.line((170, 900, 1750, 900), fill=HAIR, width=1)
-        d.text((170, 922), "Cả bộ mười hai cuộn mất khoảng tám năm.", font=font(SERIF, 26), fill=INK)
+        d.text((170, 922), L("Cả bộ mười hai cuộn mất khoảng tám năm.", "The whole set of twelve scrolls took about eight years."), font=font(SERIF, 26), fill=INK)
     spaced(d, (1750, 930), "OBJECTS OF ASIA", font(SANS_B, 18), HAIR, 3, "r")
     return im
 
@@ -316,13 +331,17 @@ def main() -> None:
     ap.add_argument("out", type=Path)
     ap.add_argument("--cache", type=Path, default=Path(tempfile.gettempdir()) / "amn8_natural_earth")
     ap.add_argument("--images", type=Path, default=ROOT / "Docs/Niches/AMN-8_Museum-Object-Stories/Videos/southern-tour-scrolls-2026/images")
+    ap.add_argument("--lang", choices=("vi", "en"), default="vi", help="language of the words on the plates; en writes files with `-en` in the name")
     a = ap.parse_args()
+    global LANG
+    LANG = a.lang
+    sfx = "-en" if a.lang == "en" else ""
     a.out.mkdir(parents=True, exist_ok=True)
     base = base_map(a.cache)
     for n in range(0, len(CITIES) + 1):
-        map_step(base, n).save(a.out / f"VA-05_map-route-1689_step{n}.jpg", quality=92)
+        map_step(base, n).save(a.out / f"VA-05_map-route-1689{sfx}_step{n}.jpg", quality=92)
     for n in (1, 2, 3):
-        process_step(a.images, n).save(a.out / f"VA-06_process-plates_step{n}.jpg", quality=92)
+        process_step(a.images, n).save(a.out / f"VA-06_process-plates{sfx}_step{n}.jpg", quality=92)
     for n in (0, 1, 2):
         timeline_a(n).save(a.out / f"VA-08a_timeline-silence_step{n}.jpg", quality=92)
         timeline_b(n).save(a.out / f"VA-08b_timeline-two-sets_step{n}.jpg", quality=92)

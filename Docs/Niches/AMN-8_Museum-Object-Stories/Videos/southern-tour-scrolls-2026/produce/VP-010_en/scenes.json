@@ -18,13 +18,13 @@
   "VA-41": "VA-41_kangxi-scroll3-1979.5-village-market-tile.jpg",
   "VA-42": "VA-42_kangxi-scroll3-1979.5-stone-arch-bridge-tile.jpg",
   "VA-43": "VA-43_kangxi-scroll3-1979.5-town-tile.jpg",
-  "VA-05": "VA-05_map-route-1689_step7.jpg",
-  "VA-05b": "VA-05_map-route-1689_step2.jpg",
-  "VA-05c": "VA-05_map-route-1689_step4.jpg",
-  "VA-05d": "VA-05_map-route-1689_step6.jpg",
-  "VA-06": "VA-06_process-plates_step3.jpg",
-  "VA-06b": "VA-06_process-plates_step1.jpg",
-  "VA-06c": "VA-06_process-plates_step2.jpg"
+  "VA-05": "VA-05_map-route-1689-en_step7.jpg",
+  "VA-05b": "VA-05_map-route-1689-en_step2.jpg",
+  "VA-05c": "VA-05_map-route-1689-en_step4.jpg",
+  "VA-05d": "VA-05_map-route-1689-en_step6.jpg",
+  "VA-06": "VA-06_process-plates-en_step3.jpg",
+  "VA-06b": "VA-06_process-plates-en_step1.jpg",
+  "VA-06c": "VA-06_process-plates-en_step2.jpg"
  },
  "sound_levels": {},
  "scenes": [
@@ -36,7 +36,7 @@
      "picture": "VA-03",
      "keys": [
       {
-       "t": 0,
+       "t": 0.0,
        "x": 2300,
        "y": 760,
        "w": 1600
@@ -66,19 +66,19 @@
      "picture": "VA-03",
      "keys": [
       {
-       "t": 0,
+       "t": 0.0,
        "x": 2283,
        "y": 690,
        "w": 900
       },
       {
-       "t": 2.5,
+       "t": 2.26,
        "x": 1650,
        "y": 800,
        "w": 1500
       },
       {
-       "t": 5,
+       "t": 4.53,
        "x": 1000,
        "y": 1350,
        "w": 1500
@@ -108,7 +108,7 @@
      "picture": "VA-03",
      "keys": [
       {
-       "t": 0,
+       "t": 0.0,
        "x": 2283,
        "y": 690,
        "w": 1100
@@ -139,14 +139,16 @@
      ],
      "dim": 0.45,
      "span": [
-      0.5,
+      0.45,
       "end"
      ]
     }
    ],
    "title": {
     "text": "KANGXI",
-    "at": 1.0,
+    "at": {
+     "say": "Kangxi Emperor"
+    },
     "size": 44
    }
   },
@@ -158,7 +160,7 @@
      "picture": "VA-03",
      "keys": [
       {
-       "t": 0,
+       "t": 0.0,
        "x": 2283,
        "y": 690,
        "w": 900
@@ -175,15 +177,15 @@
      "picture": "VA-01",
      "keys": [
       {
-       "t": 0,
+       "t": 0.0,
        "x": 24032,
-       "y": 714,
+       "y": 3640,
        "w": 2540
       },
       {
        "t": "end",
        "x": 14062,
-       "y": 714,
+       "y": 3640,
        "w": 28125
       }
      ]
@@ -195,8 +197,8 @@
      "picture": "VA-03",
      "camera": "a",
      "span": [
-      0,
-      2
+      0.0,
+      1.45
      ]
     },
     {
@@ -204,7 +206,7 @@
      "picture": "VA-01",
      "camera": "b",
      "span": [
-      2,
+      1.45,
       "end"
      ],
      "backdrop": [
@@ -224,7 +226,7 @@
      ],
      "label": "13.9 m",
      "span": [
-      7,
+      5.09,
       "end"
      ]
     }
@@ -238,7 +240,7 @@
      "picture": "VA-01",
      "keys": [
       {
-       "t": 0,
+       "t": 0.0,
        "x": 14062,
        "y": 714,
        "w": 28125
@@ -273,7 +275,7 @@
      "picture": "VA-05b",
      "keys": [
       {
-       "t": 0,
+       "t": 0.0,
        "x": 960,
        "y": 540,
        "w": 1920
@@ -290,7 +292,7 @@
      "picture": "VA-05c",
      "keys": [
       {
-       "t": 0,
+       "t": 0.0,
        "x": 960,
        "y": 540,
        "w": 1920
@@ -307,7 +309,7 @@
      "picture": "VA-05d",
      "keys": [
       {
-       "t": 0,
+       "t": 0.0,
        "x": 960,
        "y": 540,
        "w": 1920
@@ -327,8 +329,10 @@
      "picture": "VA-05b",
      "camera": "a",
      "span": [
-      0,
-      2
+      0.0,
+      {
+       "say": "It traveled along"
+      }
      ]
     },
     {
@@ -336,8 +340,12 @@
      "picture": "VA-05c",
      "camera": "b",
      "span": [
-      2,
-      6
+      {
+       "say": "It traveled along"
+      },
+      {
+       "say": "reached the cities"
+      }
      ]
     },
     {
@@ -345,7 +353,9 @@
      "picture": "VA-05d",
      "camera": "c",
      "span": [
-      6,
+      {
+       "say": "reached the cities"
+      },
       "end"
      ]
     }
@@ -359,7 +369,7 @@
      "picture": "VA-05",
      "keys": [
       {
-       "t": 0,
+       "t": 0.0,
        "x": 960,
        "y": 540,
        "w": 1920
@@ -389,7 +399,7 @@
      "picture": "VA-05",
      "keys": [
       {
-       "t": 0,
+       "t": 0.0,
        "x": 960,
        "y": 540,
        "w": 1920
@@ -406,16 +416,16 @@
      "picture": "VA-01",
      "keys": [
       {
-       "t": 0,
+       "t": 0.0,
        "x": 14062,
        "y": 714,
        "w": 28125
       },
       {
        "t": "end",
-       "x": 14062,
+       "x": 17500,
        "y": 714,
-       "w": 28125
+       "w": 21000
       }
      ]
     }
@@ -426,8 +436,8 @@
      "picture": "VA-05",
      "camera": "a",
      "span": [
-      0,
-      4
+      0.0,
+      2.49
      ]
     },
     {
@@ -435,7 +445,7 @@
      "picture": "VA-01",
      "camera": "b",
      "span": [
-      4,
+      2.49,
       "end"
      ],
      "backdrop": [
@@ -454,7 +464,7 @@
      "picture": "VA-01",
      "keys": [
       {
-       "t": 0,
+       "t": 0.0,
        "x": 26855,
        "y": 714,
        "w": 2540
@@ -495,7 +505,7 @@
      "picture": "VA-41",
      "keys": [
       {
-       "t": 0,
+       "t": 0.0,
        "x": 2000,
        "y": 1380,
        "w": 4000
@@ -512,7 +522,7 @@
      "picture": "VA-42",
      "keys": [
       {
-       "t": 0,
+       "t": 0.0,
        "x": 2000,
        "y": 1380,
        "w": 4000
@@ -529,7 +539,7 @@
      "picture": "VA-43",
      "keys": [
       {
-       "t": 0,
+       "t": 0.0,
        "x": 2000,
        "y": 1380,
        "w": 4000
@@ -549,8 +559,8 @@
      "picture": "VA-41",
      "camera": "a",
      "span": [
-      0,
-      11
+      0.0,
+      4.61
      ]
     },
     {
@@ -558,8 +568,8 @@
      "picture": "VA-42",
      "camera": "b",
      "span": [
-      11,
-      22
+      4.61,
+      9.22
      ]
     },
     {
@@ -567,7 +577,7 @@
      "picture": "VA-43",
      "camera": "c",
      "span": [
-      22,
+      9.22,
       "end"
      ]
     }
@@ -581,7 +591,7 @@
      "picture": "VA-30",
      "keys": [
       {
-       "t": 0,
+       "t": 0.0,
        "x": 2000,
        "y": 950,
        "w": 3000
@@ -611,7 +621,7 @@
      "picture": "VA-30",
      "keys": [
       {
-       "t": 0,
+       "t": 0.0,
        "x": 2000,
        "y": 950,
        "w": 3200
@@ -634,7 +644,9 @@
    ],
    "title": {
     "text": "FENG SHAN",
-    "at": 3.0,
+    "at": {
+     "say": "feng and shan"
+    },
     "size": 44
    }
   },
@@ -646,13 +658,13 @@
      "picture": "VA-30",
      "keys": [
       {
-       "t": 0,
+       "t": 0.0,
        "x": 2000,
        "y": 950,
        "w": 3000
       },
       {
-       "t": 5,
+       "t": 3.77,
        "x": 1900,
        "y": 1100,
        "w": 2200
@@ -682,7 +694,7 @@
      "picture": "VA-30",
      "keys": [
       {
-       "t": 0,
+       "t": 0.0,
        "x": 2000,
        "y": 950,
        "w": 3200
@@ -712,7 +724,7 @@
      "picture": "VA-03",
      "keys": [
       {
-       "t": 0,
+       "t": 0.0,
        "x": 500,
        "y": 1750,
        "w": 1300
@@ -742,7 +754,7 @@
      "picture": "VA-05",
      "keys": [
       {
-       "t": 0,
+       "t": 0.0,
        "x": 960,
        "y": 540,
        "w": 1920
@@ -765,7 +777,9 @@
    ],
    "title": {
     "text": "WANG HUI",
-    "at": 5.0,
+    "at": {
+     "say": "Wang Hui"
+    },
     "size": 44
    }
   },
@@ -777,7 +791,7 @@
      "picture": "VA-05",
      "keys": [
       {
-       "t": 0,
+       "t": 0.0,
        "x": 960,
        "y": 540,
        "w": 1920
@@ -794,7 +808,7 @@
      "picture": "VA-03",
      "keys": [
       {
-       "t": 0,
+       "t": 0.0,
        "x": 1650,
        "y": 1100,
        "w": 2400
@@ -814,8 +828,8 @@
      "picture": "VA-05",
      "camera": "a",
      "span": [
-      0,
-      8
+      0.0,
+      4.68
      ]
     },
     {
@@ -823,7 +837,7 @@
      "picture": "VA-03",
      "camera": "b",
      "span": [
-      8,
+      4.68,
       "end"
      ]
     }
@@ -837,7 +851,7 @@
      "picture": "VA-06b",
      "keys": [
       {
-       "t": 0,
+       "t": 0.0,
        "x": 960,
        "y": 540,
        "w": 1920
@@ -854,7 +868,7 @@
      "picture": "VA-06c",
      "keys": [
       {
-       "t": 0,
+       "t": 0.0,
        "x": 960,
        "y": 540,
        "w": 1920
@@ -871,7 +885,7 @@
      "picture": "VA-06",
      "keys": [
       {
-       "t": 0,
+       "t": 0.0,
        "x": 960,
        "y": 540,
        "w": 1920
@@ -891,8 +905,10 @@
      "picture": "VA-06b",
      "camera": "a",
      "span": [
-      0,
-      6
+      0.0,
+      {
+       "say": "These were presented"
+      }
      ]
     },
     {
@@ -900,8 +916,12 @@
      "picture": "VA-06c",
      "camera": "b",
      "span": [
-      6,
-      12
+      {
+       "say": "These were presented"
+      },
+      {
+       "say": "Only then"
+      }
      ]
     },
     {
@@ -909,7 +929,9 @@
      "picture": "VA-06",
      "camera": "c",
      "span": [
-      12,
+      {
+       "say": "Only then"
+      },
       "end"
      ]
     }
@@ -923,7 +945,7 @@
      "picture": "VA-03",
      "keys": [
       {
-       "t": 0,
+       "t": 0.0,
        "x": 1900,
        "y": 2040,
        "w": 1200
@@ -953,7 +975,7 @@
      "picture": "VA-03",
      "keys": [
       {
-       "t": 0,
+       "t": 0.0,
        "x": 550,
        "y": 1700,
        "w": 900
@@ -983,7 +1005,7 @@
      "picture": "VA-03",
      "keys": [
       {
-       "t": 0,
+       "t": 0.0,
        "x": 2000,
        "y": 1400,
        "w": 2400
@@ -1013,7 +1035,7 @@
      "picture": "VA-04",
      "keys": [
       {
-       "t": 0,
+       "t": 0.0,
        "x": 2000,
        "y": 1500,
        "w": 3600
@@ -1043,7 +1065,7 @@
      "picture": "VA-04",
      "keys": [
       {
-       "t": 0,
+       "t": 0.0,
        "x": 2000,
        "y": 1500,
        "w": 3000
@@ -1067,13 +1089,13 @@
   },
   {
    "name": "SC-24",
-   "source": "Image: The Metropolitan Museum of Art · 1979.5a–d · Image: The Metropolitan Museum of Art · 1984.16a–c · Image: The Metropolitan Museum of Art · 1988.350a–d",
+   "source": "Image: The Metropolitan Museum of Art · 1979.5a–d · 1984.16a–c · 1988.350a–d",
    "cameras": {
     "a": {
      "picture": "VA-04",
      "keys": [
       {
-       "t": 0,
+       "t": 0.0,
        "x": 2000,
        "y": 1500,
        "w": 3600
@@ -1090,7 +1112,7 @@
      "picture": "VA-31",
      "keys": [
       {
-       "t": 0,
+       "t": 0.0,
        "x": 2000,
        "y": 101,
        "w": 4000
@@ -1107,7 +1129,7 @@
      "picture": "VA-13",
      "keys": [
       {
-       "t": 0,
+       "t": 0.0,
        "x": 1862,
        "y": 870,
        "w": 3200
@@ -1124,7 +1146,7 @@
      "picture": "VA-32",
      "keys": [
       {
-       "t": 0,
+       "t": 0.0,
        "x": 2000,
        "y": 202,
        "w": 4000
@@ -1144,8 +1166,10 @@
      "picture": "VA-04",
      "camera": "a",
      "span": [
-      0,
-      4
+      0.0,
+      {
+       "say": "And it is not alone"
+      }
      ]
     },
     {
@@ -1153,8 +1177,12 @@
      "picture": "VA-31",
      "camera": "b",
      "span": [
-      4,
-      8
+      {
+       "say": "And it is not alone"
+      },
+      {
+       "say": "Two related scrolls"
+      }
      ],
      "backdrop": [
       10,
@@ -1167,8 +1195,12 @@
      "picture": "VA-13",
      "camera": "c",
      "span": [
-      8,
-      12
+      {
+       "say": "Two related scrolls"
+      },
+      {
+       "say": "the Qianlong Emperor"
+      }
      ]
     },
     {
@@ -1176,7 +1208,9 @@
      "picture": "VA-32",
      "camera": "d",
      "span": [
-      12,
+      {
+       "say": "the Qianlong Emperor"
+      },
       "end"
      ],
      "backdrop": [
@@ -1188,7 +1222,9 @@
    ],
    "title": {
     "text": "QIANLONG",
-    "at": 8.0,
+    "at": {
+     "say": "the Qianlong Emperor"
+    },
     "size": 44
    }
   },
@@ -1200,13 +1236,13 @@
      "picture": "VA-09",
      "keys": [
       {
-       "t": 0,
+       "t": 0.0,
        "x": 2185,
        "y": 740,
        "w": 900
       },
       {
-       "t": 10,
+       "t": 6.96,
        "x": 2185,
        "y": 900,
        "w": 1900
@@ -1230,19 +1266,19 @@
   },
   {
    "name": "SC-26",
-   "source": "Image: The Metropolitan Museum of Art · 1988.350a–d · Image: The Metropolitan Museum of Art · 1979.5a–d",
+   "source": "Image: The Metropolitan Museum of Art · 1988.350a–d · 1979.5a–d",
    "cameras": {
     "a": {
      "picture": "VA-12",
      "keys": [
       {
-       "t": 0,
+       "t": 0.0,
        "x": 2700,
        "y": 960,
        "w": 2600
       },
       {
-       "t": 12,
+       "t": "end",
        "x": 2700,
        "y": 900,
        "w": 2400
@@ -1253,7 +1289,7 @@
      "picture": "VA-03",
      "keys": [
       {
-       "t": 0,
+       "t": 0.0,
        "x": 1650,
        "y": 800,
        "w": 1500
@@ -1263,23 +1299,6 @@
        "x": 1650,
        "y": 800,
        "w": 1500
-      }
-     ]
-    },
-    "c": {
-     "picture": "VA-12",
-     "keys": [
-      {
-       "t": 0,
-       "x": 2700,
-       "y": 900,
-       "w": 2400
-      },
-      {
-       "t": "end",
-       "x": 2700,
-       "y": 900,
-       "w": 2400
       }
      ]
     }
@@ -1290,8 +1309,10 @@
      "picture": "VA-12",
      "camera": "a",
      "span": [
-      0,
-      15
+      0.0,
+      {
+       "say": "The same three details"
+      }
      ]
     },
     {
@@ -1299,16 +1320,9 @@
      "picture": "VA-03",
      "camera": "b",
      "span": [
-      15,
-      16.2
-     ]
-    },
-    {
-     "fx": "FX-02",
-     "picture": "VA-12",
-     "camera": "c",
-     "span": [
-      16.2,
+      {
+       "say": "The same three details"
+      },
       "end"
      ]
     }
@@ -1316,13 +1330,13 @@
   },
   {
    "name": "SC-27",
-   "source": "Image: The Metropolitan Museum of Art · 1979.5a–d · Image: The Metropolitan Museum of Art · 1984.16a–c · Image: The Metropolitan Museum of Art · 1988.350a–d",
+   "source": "Image: The Metropolitan Museum of Art · 1979.5a–d · 1984.16a–c · 1988.350a–d",
    "cameras": {
     "a": {
      "picture": "VA-03",
      "keys": [
       {
-       "t": 0,
+       "t": 0.0,
        "x": 2300,
        "y": 625,
        "w": 1000
@@ -1339,7 +1353,7 @@
      "picture": "VA-09",
      "keys": [
       {
-       "t": 0,
+       "t": 0.0,
        "x": 2200,
        "y": 744,
        "w": 1500
@@ -1356,7 +1370,7 @@
      "picture": "VA-12",
      "keys": [
       {
-       "t": 0,
+       "t": 0.0,
        "x": 1950,
        "y": 740,
        "w": 800
@@ -1376,8 +1390,10 @@
      "picture": "VA-03",
      "camera": "a",
      "span": [
-      0,
-      8.3
+      0.0,
+      {
+       "say": "At the water's edge"
+      }
      ]
     },
     {
@@ -1385,8 +1401,12 @@
      "picture": "VA-09",
      "camera": "b",
      "span": [
-      8.3,
-      16.6
+      {
+       "say": "At the water's edge"
+      },
+      {
+       "say": "Among the people"
+      }
      ]
     },
     {
@@ -1394,7 +1414,9 @@
      "picture": "VA-12",
      "camera": "c",
      "span": [
-      16.6,
+      {
+       "say": "Among the people"
+      },
       "end"
      ]
     }
@@ -1408,7 +1430,7 @@
      "picture": "VA-30",
      "keys": [
       {
-       "t": 0,
+       "t": 0.0,
        "x": 2000,
        "y": 950,
        "w": 3200
@@ -1438,7 +1460,7 @@
      "picture": "VA-05",
      "keys": [
       {
-       "t": 0,
+       "t": 0.0,
        "x": 960,
        "y": 540,
        "w": 1920
@@ -1455,7 +1477,7 @@
      "picture": "VA-03",
      "keys": [
       {
-       "t": 0,
+       "t": 0.0,
        "x": 2283,
        "y": 690,
        "w": 1100
@@ -1472,7 +1494,7 @@
      "picture": "VA-30",
      "keys": [
       {
-       "t": 0,
+       "t": 0.0,
        "x": 2000,
        "y": 950,
        "w": 3200
@@ -1492,8 +1514,10 @@
      "picture": "VA-05",
      "camera": "a",
      "span": [
-      0,
-      9
+      0.0,
+      {
+       "say": "A vast procession"
+      }
      ]
     },
     {
@@ -1501,8 +1525,12 @@
      "picture": "VA-03",
      "camera": "b",
      "span": [
-      9,
-      19
+      {
+       "say": "A vast procession"
+      },
+      {
+       "say": "And a mountain"
+      }
      ]
     },
     {
@@ -1510,7 +1538,9 @@
      "picture": "VA-30",
      "camera": "c",
      "span": [
-      19,
+      {
+       "say": "And a mountain"
+      },
       "end"
      ]
     }
@@ -1524,7 +1554,7 @@
      "picture": "VA-01",
      "keys": [
       {
-       "t": 0,
+       "t": 0.0,
        "x": 1270,
        "y": 714,
        "w": 2540
@@ -1554,16 +1584,10 @@
      "picture": "VA-01",
      "keys": [
       {
-       "t": 0,
+       "t": 0.0,
        "x": 1270,
        "y": 714,
        "w": 2540
-      },
-      {
-       "t": 6,
-       "x": 14062,
-       "y": 714,
-       "w": 28125
       },
       {
        "t": "end",
@@ -1595,7 +1619,7 @@
      "picture": "VA-01",
      "keys": [
       {
-       "t": 0,
+       "t": 0.0,
        "x": 350,
        "y": 714,
        "w": 1200
@@ -1625,7 +1649,7 @@
      "picture": "VA-01",
      "keys": [
       {
-       "t": 0,
+       "t": 0.0,
        "x": 40,
        "y": 714,
        "w": 700
@@ -1648,7 +1672,7 @@
     {
      "fx": "FX-21",
      "span": [
-      1.0,
+      0.86,
       "end"
      ],
      "eyebrow": "Museum record",
