@@ -1,6 +1,6 @@
 # Photo set (English): the Kangxi Southern Inspection Tour, scroll three, 35 images
 
-35 vertical images 1080 × 1920 (`VA-29_photo-tile-01.jpg` to `VA-29_photo-tile-35.jpg`, about 17 MB), made from `VA-01` ([asset register](../S3_short_script_en.md#8-assets)). The English twin of the [Vietnamese set](../tiktok-photo/README.md): same structure, same order, English text. It lets the viewer look again at the object the video is about.
+35 vertical images 1080 × 1920 (`VA-29_photo-tile-01.jpg` to `VA-29_photo-tile-35.jpg`, about 17 MB), made from `VA-01` ([asset register](../S3_short_script_en.md#8-assets-asset-register)). The English twin of the [Vietnamese set](../tiktok-photo/README.md): same structure, same order, English text. It lets the viewer look again at the object the video is about.
 
 | Image | Content |
 | :--- | :--- |

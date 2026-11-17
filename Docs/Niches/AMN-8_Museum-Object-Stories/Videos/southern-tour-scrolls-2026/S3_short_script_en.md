@@ -46,8 +46,6 @@ One `### SC-n` entry per scene, with **Lời đọc** (the voice-over, read by t
 
 ### SC-5 (C)
 - **Lời đọc:** Before any silk was painted, full-size sketches went to the emperor for approval. Only after that nod were silk and mineral pigments released.
-
-Here, color comes after the emperor's consent.
 - **Hình và chữ trên màn hình:** the pan goes on; text `SKETCHES · APPROVAL · SILK AND COLOR`
 - **Dữ kiện:** F-13, F-15; unsourced (d)
 
@@ -112,8 +110,6 @@ A real journey, recreated by hands that did not witness all they painted.
 
 Before any silk was painted, full-size sketches went to the emperor for approval. Only after that nod were silk and mineral pigments released.
 
-Here, color comes after the emperor's consent.
-
 Nearly fourteen meters of silk compress a journey of about thirty miles, from Jinan to sacred Mount Tai.
 
 
@@ -160,6 +156,8 @@ Objects of Asia. Each artifact, one thing most people miss. Follow for the stori
 - "Tạp chí Humanities của Hoa Kỳ" becomes "the magazine Humanities, published in the United States"; the first scenes name the source as the Vietnamese does (F-42, `CH-16`).
 - The first sentence of `SC-1` uses no pronoun for the figure ("that figure"), because the viewer learns it is the emperor only in `SC-2`.
 
+- The line "Here, color comes after the emperor's consent." (end of `SC-5`) is not in the recorded voice (2026-11-17), so it is removed from the script to match the voice; if the owner wants it back, record it and put it back in `SC-5` and §4.
+
 ## 6. Lines that are the narrator's voice without a read source
 The same as [§6 of the Vietnamese version](S3_short_script_vi.md): (a) to (k), by the same letters.
 
@@ -169,7 +167,61 @@ The same as [§6 of the Vietnamese version](S3_short_script_vi.md): (a) to (k), 
 - **Review:** none separate; the owner decided that the reviewed Vietnamese text covers the translation. A rewrite of the English for more image and a silk motif (version 0.2, commit `069036e`) was made and then withdrawn at the owner's request; the git history keeps it.
 - **Next:** the owner reads it aloud and marks stiff lines → the English voice → a project `VP-nnn_en` → the review of the cut → the owner's phone check.
 
-## 8. Assets
+## 8. Assets (asset register)
+The same pictures as the Vietnamese version; the entries are copied from [its register](S3_short_script_vi.md#7-assets-asset-register) (descriptions in Vietnamese), plus `VA-29` for the English photo set.
+
+### VA-01 — Cuộn ba toàn cuộn, nửa độ phân giải
+- **Tệp:** `images/VA-01_kangxi-scroll3-1979.5-full-scroll-half-res.jpg`
+- **Nguồn:** The Met `1979.5a–d` (SRC-402)
+- **Giấy phép:** Miền công cộng
+
+### VA-02 — Cuộn ba, cảnh Thái Sơn
+- **Tệp:** `images/VA-02_kangxi-scroll3-1979.5-mount-tai-finale.jpg`
+- **Nguồn:** The Met `1979.5a–d`
+- **Giấy phép:** Miền công cộng
+
+### VA-03 — Cuộn ba, chi tiết tường thành Tế Nam và lọng vàng
+- **Tệp:** `images/VA-03_kangxi-scroll3-1979.5-jinan-wall-detail.jpg`
+- **Nguồn:** The Met `1979.5a–d`
+- **Giấy phép:** Miền công cộng
+
+### VA-04 — Cuộn ba cuộn lại cạnh hộp sơn mài
+- **Tệp:** `images/VA-04_kangxi-scroll3-1979.5-lacquer-box-and-roll.jpg`
+- **Nguồn:** The Met `1979.5a–d`
+- **Giấy phép:** Miền công cộng
+
+### VA-09 — Cuộn bốn (Càn Long), chi tiết người dưới lọng vàng
+- **Tệp:** `images/VA-09_qianlong-scroll4-1984.16-umbrella-detail.jpg`
+- **Nguồn:** The Met `1984.16a–c` (SRC-402)
+- **Giấy phép:** Miền công cộng
+
+### VA-25 — Cổng Nam hồ Đại Minh, Tế Nam, ảnh hiện nay
+- **Tệp:** `images/VA-25_daming-lake-south-gate-2024-cc0.jpg`
+- **Nguồn:** [Wikimedia Commons, File:大明湖南門.jpg](https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E6%98%8E%E6%B9%96%E5%8D%97%E9%96%80.jpg), tác giả Vitsuha, 2024-11-01 ([D-122](../../../../Decisions/D-122_amn8-short-two-modern-photos-cc0-pd.md))
+- **Giấy phép:** CC0
+
+### VA-26 — Sườn Thái Sơn có cáp treo, ảnh hiện nay
+- **Tệp:** `images/VA-26_taishan-cablecars-2004-pd.jpg`
+- **Nguồn:** [Wikimedia Commons, File:Taishan - cablecars.jpg](https://commons.wikimedia.org/wiki/File:Taishan_-_cablecars.jpg), người chụp và tải lên Nat Krause, mùa hè 2004 ([D-122](../../../../Decisions/D-122_amn8-short-two-modern-photos-cc0-pd.md))
+- **Giấy phép:** Miền công cộng (mẫu PD-self do người tải lên tự dành)
+
+### VA-24 — Toàn cảnh cuộn ba cắt 4 đoạn xếp chồng
+Đọc từ phải sang trái, bốn dải đánh số 1 đến 4 rộng hết khung, chỉ giữ hai nhãn (Tế Nam, Thái Sơn); bỏ tiêu đề, chú thích và dòng ghi chú theo góp ý của owner (chat 2026-11-16). Khung Thái Sơn là chỗ ảnh `VA-02` nằm trên cuộn, tìm bằng so khớp mẫu (khoảng x 5112 đến 7812 của `VA-01`; một lần đo thô, tương quan 0,72, chưa kiểm lại bằng mắt từng đường nét); vạch Tế Nam đặt ở nơi tranh bắt đầu sau trang đề.
+- **Tệp:** `images/VA-24_scroll-overview-4-strips.jpg`
+- **Nguồn:** tự làm từ `VA-01` (đồ họa nhãn bảo tàng)
+- **Giấy phép:** Original graphic
+
+### VA-27 — Hộp sơn mài, nền mở rộng
+Cùng ảnh `VA-04`, thêm nền phía trên và phía dưới để khi máy lùi ra cả ảnh, phần nền hòa màu với ảnh (không có dải xám trống); chỉ nối tiếp nền trơn của ảnh, không thêm vật gì (owner, chat 2026-11-16).
+- **Tệp:** `images/VA-27_lacquer-box-extended-backdrop.jpg` (4000 × 7111)
+- **Nguồn:** tự làm từ `VA-04` (nối tiếp nền trơn, [D-126](../../../../Decisions/D-126_amn8-extend-backdrop-of-small-pictures.md))
+- **Giấy phép:** Original graphic, dựng từ ảnh miền công cộng của The Met
+
+### VA-11 — Vương Huy, trang tranh 1692, dùng nhỏ
+- **Tệp:** `images/VA-11_wang-hui-2000.665.2-landscape-leaf-1692.jpg`
+- **Nguồn:** The Met `2000.665.2a–p` (SRC-408)
+- **Giấy phép:** Miền công cộng
+
 ### VA-29 — Scroll three: 35 vertical images for the English photo post
 35 images 1080 × 1920: cover, museum record card and 33 frames cut from `VA-01`, with plain captions on a few. Full description in [photo-set_en/README.md](photo-set_en/README.md) (owner, chat 2026-11-17: the same photo set for the English version).
 - **Files:** `photo-set_en/VA-29_photo-tile-01.jpg` to `photo-set_en/VA-29_photo-tile-35.jpg`

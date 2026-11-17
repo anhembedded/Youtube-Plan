@@ -1,0 +1,996 @@
+{
+ "lang": "vi",
+ "tail": 4.0,
+ "join": {
+  "fx": "FX-11",
+  "seconds": 0.5
+ },
+ "pictures": {
+  "VA-01": "VA-01_kangxi-scroll3-1979.5-full-scroll-half-res.jpg",
+  "VA-02": "VA-02_kangxi-scroll3-1979.5-mount-tai-finale.jpg",
+  "VA-03": "VA-03_kangxi-scroll3-1979.5-jinan-wall-detail.jpg",
+  "VA-04": "VA-04_kangxi-scroll3-1979.5-lacquer-box-and-roll.jpg",
+  "VA-09": "VA-09_qianlong-scroll4-1984.16-umbrella-detail.jpg",
+  "VA-11": "VA-11_wang-hui-2000.665.2-landscape-leaf-1692.jpg",
+  "VA-24": "VA-24_scroll-overview-4-strips.jpg",
+  "VA-25": "VA-25_daming-lake-south-gate-2024-cc0.jpg",
+  "VA-26": "VA-26_taishan-cablecars-2004-pd.jpg",
+  "VA-27": "VA-27_lacquer-box-extended-backdrop.jpg"
+ },
+ "sound_levels": {
+  "SFX-34": -30,
+  "SFX-45": -30,
+  "SFX-46": -28,
+  "SFX-28": -26,
+  "SFX-40": -28,
+  "SFX-38": -22,
+  "SFX-42": -30,
+  "SFX-41": -24,
+  "SFX-35": -32,
+  "SFX-25": -38,
+  "SFX-05": -19,
+  "SFX-07": -19,
+  "SFX-48": -30
+ },
+ "scenes": [
+  {
+   "name": "SC-1",
+   "source": "Real museum photograph · The Metropolitan Museum of Art · 1979.5a–d · Public Domain",
+   "cameras": {
+    "main": {
+     "picture": "VA-03",
+     "keys": [
+      {
+       "t": 0,
+       "x": 2000,
+       "y": 1500,
+       "w": 1680
+      },
+      {
+       "t": "end",
+       "x": 2260,
+       "y": 820,
+       "w": 640
+      }
+     ]
+    }
+   },
+   "layers": [
+    {
+     "fx": "FX-02",
+     "picture": "VA-03",
+     "camera": "main"
+    },
+    {
+     "fx": "FX-03",
+     "camera": "main",
+     "box": [
+      2150,
+      610,
+      2450,
+      900
+     ],
+     "span": [
+      7.0,
+      "end"
+     ]
+    },
+    {
+     "fx": "FX-22",
+     "name": "Southern Tour scroll",
+     "lines": [
+      "The Metropolitan Museum of Art, New York",
+      "Accession 1979.5a–d · Photo from the museum"
+     ],
+     "span": [
+      0.3,
+      7.5
+     ]
+    }
+   ],
+   "music": {
+    "id": "BGM-01",
+    "below_db": 22,
+    "fade": 1.5
+   },
+   "sfx": [
+    {
+     "id": "SFX-48",
+     "at": 6.7
+    }
+   ]
+  },
+  {
+   "name": "SC-2",
+   "source": "Image: The Metropolitan Museum of Art · 1979.5a–d",
+   "cameras": {
+    "a": {
+     "picture": "VA-03",
+     "keys": [
+      {
+       "t": 0,
+       "x": 2260,
+       "y": 820,
+       "w": 640
+      },
+      {
+       "t": 1.6,
+       "x": 2180,
+       "y": 1895,
+       "w": 1350
+      }
+     ]
+    },
+    "main": {
+     "picture": "VA-01",
+     "ease": "curve",
+     "through": 0.6,
+     "keys": [
+      {
+       "t": 1.6,
+       "x": 24000,
+       "y": 838,
+       "w": 540
+      },
+      {
+       "t": 6.6,
+       "x": 23217,
+       "y": 795,
+       "w": 545
+      },
+      {
+       "t": "end",
+       "x": 22810,
+       "y": 852,
+       "w": 548
+      }
+     ]
+    }
+   },
+   "layers": [
+    {
+     "fx": "FX-02",
+     "picture": "VA-03",
+     "camera": "a",
+     "span": [
+      0,
+      1.6
+     ]
+    },
+    {
+     "fx": "FX-02",
+     "picture": "VA-01",
+     "camera": "main",
+     "span": [
+      1.6,
+      9.2
+     ]
+    },
+    {
+     "fx": "FX-23",
+     "labels": [
+      "MOUNT TAI",
+      "JINAN"
+     ],
+     "span": [
+      1.9,
+      99
+     ],
+     "camera": "main",
+     "picture": "VA-01"
+    }
+   ],
+   "music": {
+    "id": "BGM-02",
+    "below_db": 22,
+    "fade": 1.5
+   }
+  },
+  {
+   "name": "SC-3",
+   "source": "Image: The Metropolitan Museum of Art · 1979.5a–d",
+   "cameras": {
+    "main": {
+     "picture": "VA-01",
+     "ease": "curve",
+     "through": 0.6,
+     "keys": [
+      {
+       "t": 0.0,
+       "x": 22810,
+       "y": 852,
+       "w": 548
+      },
+      {
+       "t": 5.0,
+       "x": 22027,
+       "y": 847,
+       "w": 554
+      },
+      {
+       "t": 10.0,
+       "x": 21244,
+       "y": 842,
+       "w": 559
+      },
+      {
+       "t": 15.0,
+       "x": 20461,
+       "y": 838,
+       "w": 564
+      },
+      {
+       "t": 20.0,
+       "x": 19678,
+       "y": 833,
+       "w": 569
+      },
+      {
+       "t": "end",
+       "x": 19614,
+       "y": 833,
+       "w": 570
+      }
+     ]
+    }
+   },
+   "layers": [
+    {
+     "fx": "FX-02",
+     "picture": "VA-01",
+     "camera": "main"
+    },
+    {
+     "fx": "FX-23",
+     "camera": "main",
+     "picture": "VA-01",
+     "labels": [
+      "MOUNT TAI",
+      "JINAN"
+     ],
+     "span": [
+      0.0,
+      99
+     ]
+    }
+   ],
+   "music": {
+    "id": "BGM-02",
+    "below_db": 22,
+    "fade": 1.5
+   },
+   "sfx": [
+    {
+     "id": "SFX-46",
+     "at": 14.0
+    }
+   ]
+  },
+  {
+   "name": "SC-4",
+   "source": "Image: The Metropolitan Museum of Art · 1979.5a–d",
+   "cameras": {
+    "main": {
+     "picture": "VA-01",
+     "ease": "curve",
+     "through": 0.6,
+     "keys": [
+      {
+       "t": 0.0,
+       "x": 19614,
+       "y": 833,
+       "w": 570
+      },
+      {
+       "t": 5.0,
+       "x": 18831,
+       "y": 828,
+       "w": 575
+      },
+      {
+       "t": "end",
+       "x": 18611,
+       "y": 827,
+       "w": 576
+      }
+     ]
+    }
+   },
+   "layers": [
+    {
+     "fx": "FX-02",
+     "picture": "VA-01",
+     "camera": "main"
+    },
+    {
+     "fx": "FX-23",
+     "camera": "main",
+     "picture": "VA-01",
+     "labels": [
+      "MOUNT TAI",
+      "JINAN"
+     ],
+     "span": [
+      0.0,
+      99
+     ]
+    }
+   ],
+   "music": {
+    "id": "BGM-02",
+    "below_db": 22,
+    "fade": 1.5
+   }
+  },
+  {
+   "name": "SC-5",
+   "source": "Image: The Metropolitan Museum of Art · 1979.5a–d",
+   "cameras": {
+    "main": {
+     "picture": "VA-01",
+     "ease": "curve",
+     "through": 0.6,
+     "keys": [
+      {
+       "t": 0.0,
+       "x": 18611,
+       "y": 827,
+       "w": 576
+      },
+      {
+       "t": 5.0,
+       "x": 17828,
+       "y": 821,
+       "w": 582
+      },
+      {
+       "t": 10.0,
+       "x": 17045,
+       "y": 817,
+       "w": 587
+      },
+      {
+       "t": "end",
+       "x": 16994,
+       "y": 817,
+       "w": 587
+      }
+     ]
+    }
+   },
+   "layers": [
+    {
+     "fx": "FX-02",
+     "picture": "VA-01",
+     "camera": "main"
+    },
+    {
+     "fx": "FX-23",
+     "camera": "main",
+     "picture": "VA-01",
+     "labels": [
+      "MOUNT TAI",
+      "JINAN"
+     ],
+     "span": [
+      0.0,
+      99
+     ]
+    }
+   ],
+   "music": {
+    "id": "BGM-02",
+    "below_db": 22,
+    "fade": 1.5
+   },
+   "sfx": [
+    {
+     "id": "SFX-28",
+     "at": 3.0
+    },
+    {
+     "id": "SFX-40",
+     "at": 9.0
+    }
+   ],
+   "title": {
+    "text": "SKETCH · APPROVAL · SILK AND COLOR",
+    "at": 5.0,
+    "size": 44,
+    "until": 12.0
+   }
+  },
+  {
+   "name": "SC-6",
+   "source": "Image: The Metropolitan Museum of Art · 1979.5a–d",
+   "cameras": {
+    "main": {
+     "picture": "VA-01",
+     "ease": "curve",
+     "through": 0.6,
+     "keys": [
+      {
+       "t": 0.0,
+       "x": 16994,
+       "y": 817,
+       "w": 587
+      },
+      {
+       "t": 5.0,
+       "x": 16211,
+       "y": 811,
+       "w": 593
+      },
+      {
+       "t": "end",
+       "x": 15643,
+       "y": 807,
+       "w": 597
+      }
+     ]
+    }
+   },
+   "layers": [
+    {
+     "fx": "FX-02",
+     "picture": "VA-01",
+     "camera": "main"
+    },
+    {
+     "fx": "FX-01",
+     "picture": "VA-24",
+     "max_zoom": 1.04,
+     "span": [
+      0.0,
+      5.0
+     ]
+    },
+    {
+     "fx": "FX-23",
+     "camera": "main",
+     "picture": "VA-01",
+     "labels": [
+      "MOUNT TAI",
+      "JINAN"
+     ],
+     "span": [
+      5.0,
+      99
+     ]
+    }
+   ],
+   "music": {
+    "id": "BGM-03",
+    "below_db": 22,
+    "fade": 1.5
+   },
+   "sfx": [
+    {
+     "id": "SFX-38",
+     "at": 0.0
+    },
+    {
+     "id": "SFX-42",
+     "at": 3.0,
+     "seconds": 4,
+     "loop": true,
+     "fade": [
+      1.5,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "name": "SC-7",
+   "source": "Image: The Metropolitan Museum of Art · 1979.5a–d · Today's photo: Wikimedia Commons, Nat Krause, public domain",
+   "cameras": {
+    "main": {
+     "picture": "VA-01",
+     "ease": "curve",
+     "through": 0.6,
+     "keys": [
+      {
+       "t": 0.0,
+       "x": 15643,
+       "y": 807,
+       "w": 597
+      },
+      {
+       "t": 5.0,
+       "x": 14860,
+       "y": 789,
+       "w": 602
+      },
+      {
+       "t": 10.0,
+       "x": 14077,
+       "y": 748,
+       "w": 608
+      },
+      {
+       "t": "end",
+       "x": 13502,
+       "y": 771,
+       "w": 611
+      }
+     ]
+    }
+   },
+   "layers": [
+    {
+     "fx": "FX-02",
+     "picture": "VA-01",
+     "camera": "main"
+    },
+    {
+     "fx": "FX-06",
+     "pictures": [
+      "VA-02",
+      "VA-26"
+     ],
+     "boxes": [
+      [
+       1050,
+       0,
+       2450,
+       1372
+      ],
+      [
+       600,
+       200,
+       1500,
+       1150
+      ]
+     ],
+     "labels": [
+      "MOUNT TAI · IN THE PAINTING",
+      "MOUNT TAI · TODAY"
+     ],
+     "margin": 1.05,
+     "push": 0.0,
+     "span": [
+      1.0,
+      5.03
+     ],
+     "fade_out": 0.5
+    },
+    {
+     "fx": "FX-23",
+     "labels": [
+      "MOUNT TAI",
+      "JINAN"
+     ],
+     "span": [
+      0.3,
+      5.03
+     ],
+     "picture": "VA-01",
+     "view": [
+      5112,
+      7812
+     ]
+    },
+    {
+     "fx": "FX-23",
+     "labels": [
+      "MOUNT TAI",
+      "JINAN"
+     ],
+     "span": [
+      5.03,
+      "end"
+     ],
+     "camera": "main",
+     "picture": "VA-01"
+    }
+   ],
+   "music": {
+    "id": "BGM-03",
+    "below_db": 22,
+    "fade": 1.5,
+    "until": 46.9
+   }
+  },
+  {
+   "name": "SC-8",
+   "source": "Image: The Metropolitan Museum of Art · 1979.5a–d",
+   "cameras": {
+    "main": {
+     "picture": "VA-01",
+     "ease": "curve",
+     "through": 0.6,
+     "keys": [
+      {
+       "t": 0.0,
+       "x": 13502,
+       "y": 771,
+       "w": 611
+      },
+      {
+       "t": 5.0,
+       "x": 12719,
+       "y": 791,
+       "w": 617
+      },
+      {
+       "t": 10.0,
+       "x": 11936,
+       "y": 787,
+       "w": 621
+      },
+      {
+       "t": 15.0,
+       "x": 11154,
+       "y": 781,
+       "w": 627
+      },
+      {
+       "t": "end",
+       "x": 10871,
+       "y": 780,
+       "w": 629
+      }
+     ]
+    }
+   },
+   "layers": [
+    {
+     "fx": "FX-02",
+     "picture": "VA-01",
+     "camera": "main"
+    },
+    {
+     "fx": "FX-23",
+     "labels": [
+      "MOUNT TAI",
+      "JINAN"
+     ],
+     "span": [
+      0.0,
+      "end"
+     ],
+     "camera": "main",
+     "picture": "VA-01"
+    }
+   ]
+  },
+  {
+   "name": "SC-9",
+   "source": "Image: The Metropolitan Museum of Art · 1979.5a–d · extended background",
+   "cameras": {
+    "main": {
+     "picture": "VA-27",
+     "keys": [
+      {
+       "t": 0,
+       "x": 2000,
+       "y": 3555,
+       "w": 1688
+      },
+      {
+       "t": "end",
+       "x": 2000,
+       "y": 3555,
+       "w": 4000
+      }
+     ]
+    }
+   },
+   "layers": [
+    {
+     "fx": "FX-02",
+     "picture": "VA-27",
+     "camera": "main"
+    }
+   ],
+   "sfx": [
+    {
+     "id": "SFX-41",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "name": "SC-10",
+   "source": "Image: The Metropolitan Museum of Art · 1984.16a–c · 1979.5a–d",
+   "cameras": {
+    "q": {
+     "picture": "VA-09",
+     "keys": [
+      {
+       "t": 0,
+       "x": 2000,
+       "y": 1500,
+       "w": 1688
+      },
+      {
+       "t": 2.0,
+       "x": 2150,
+       "y": 1420,
+       "w": 1300
+      }
+     ]
+    },
+    "main": {
+     "picture": "VA-01",
+     "ease": "curve",
+     "through": 0.6,
+     "keys": [
+      {
+       "t": 0.0,
+       "x": 8734,
+       "y": 767,
+       "w": 644
+      },
+      {
+       "t": 5.0,
+       "x": 7951,
+       "y": 763,
+       "w": 649
+      },
+      {
+       "t": 10.0,
+       "x": 7168,
+       "y": 758,
+       "w": 654
+      },
+      {
+       "t": 15.0,
+       "x": 6385,
+       "y": 753,
+       "w": 659
+      },
+      {
+       "t": "end",
+       "x": 6217,
+       "y": 752,
+       "w": 660
+      }
+     ]
+    }
+   },
+   "layers": [
+    {
+     "fx": "FX-02",
+     "picture": "VA-01",
+     "camera": "main"
+    },
+    {
+     "fx": "FX-02",
+     "picture": "VA-09",
+     "camera": "q",
+     "span": [
+      0,
+      2.0
+     ]
+    },
+    {
+     "fx": "FX-23",
+     "camera": "main",
+     "picture": "VA-01",
+     "labels": [
+      "MOUNT TAI",
+      "JINAN"
+     ],
+     "span": [
+      2.0,
+      99
+     ]
+    }
+   ],
+   "music": {
+    "id": "BGM-02",
+    "below_db": 22,
+    "fade": 1.5
+   },
+   "sfx": [
+    {
+     "id": "SFX-35",
+     "at": 0.3
+    },
+    {
+     "id": "SFX-25",
+     "at": 9.0,
+     "seconds": 8,
+     "loop": true,
+     "fade": [
+      1,
+      1
+     ]
+    }
+   ],
+   "title": {
+    "text": "QIANLONG",
+    "at": 2.0,
+    "size": 44,
+    "until": 8.0
+   }
+  },
+  {
+   "name": "SC-11",
+   "source": "Image: The Metropolitan Museum of Art · 1979.5a–d",
+   "cameras": {
+    "main": {
+     "picture": "VA-01",
+     "ease": "curve",
+     "through": 0.6,
+     "keys": [
+      {
+       "t": 0.0,
+       "x": 6217,
+       "y": 752,
+       "w": 660
+      },
+      {
+       "t": 5.0,
+       "x": 5434,
+       "y": 747,
+       "w": 666
+      },
+      {
+       "t": 10.0,
+       "x": 4651,
+       "y": 743,
+       "w": 671
+      },
+      {
+       "t": 15.0,
+       "x": 3868,
+       "y": 738,
+       "w": 677
+      },
+      {
+       "t": 20.0,
+       "x": 3086,
+       "y": 733,
+       "w": 681
+      },
+      {
+       "t": "end",
+       "x": 2383,
+       "y": 729,
+       "w": 686
+      }
+     ]
+    }
+   },
+   "layers": [
+    {
+     "fx": "FX-02",
+     "picture": "VA-01",
+     "camera": "main"
+    },
+    {
+     "fx": "FX-23",
+     "camera": "main",
+     "picture": "VA-01",
+     "labels": [
+      "MOUNT TAI",
+      "JINAN"
+     ],
+     "span": [
+      0.0,
+      99
+     ]
+    }
+   ],
+   "music": {
+    "id": "BGM-03",
+    "below_db": 22,
+    "fade": 1.5
+   },
+   "sfx": [
+    {
+     "id": "SFX-45",
+     "at": 10.0,
+     "seconds": 8,
+     "fade": [
+      2,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "name": "SC-12",
+   "source": "Image: The Metropolitan Museum of Art · 1979.5a–d",
+   "layers": [
+    {
+     "fx": "FX-02",
+     "picture": "VA-01",
+     "camera": "main"
+    },
+    {
+     "fx": "FX-23",
+     "camera": "main",
+     "picture": "VA-01",
+     "labels": [
+      "MOUNT TAI",
+      "JINAN"
+     ],
+     "span": [
+      0.0,
+      "end"
+     ]
+    },
+    {
+     "fx": "FX-21",
+     "span": [
+      1.0,
+      "end"
+     ],
+     "eyebrow": "Museum record",
+     "title": "Southern Tour, Scroll Three",
+     "subtitle": "The Kangxi Emperor's southern tour, 1689",
+     "fields": [
+      [
+       "Artist",
+       "Wang Hui"
+      ],
+      [
+       "Date",
+       "about 1698"
+      ],
+      [
+       "Medium",
+       "Ink and color on silk"
+      ],
+      [
+       "Height",
+       "67.9 cm"
+      ],
+      [
+       "Accession",
+       "1979.5a–d"
+      ]
+     ],
+     "museum": "The Metropolitan Museum of Art",
+     "credit": "Research & editorial: Objects of Asia · Narration: AI voice",
+     "promise": "We would rather leave a question unanswered than give an answer the evidence cannot support.",
+     "follow": "Follow Objects of Asia"
+    }
+   ],
+   "cameras": {
+    "main": {
+     "picture": "VA-01",
+     "ease": "curve",
+     "through": 0.6,
+     "keys": [
+      {
+       "t": 0.0,
+       "x": 2383,
+       "y": 729,
+       "w": 686
+      },
+      {
+       "t": 5.0,
+       "x": 1601,
+       "y": 724,
+       "w": 692
+      },
+      {
+       "t": 10.0,
+       "x": 818,
+       "y": 720,
+       "w": 697
+      },
+      {
+       "t": "end",
+       "x": 350,
+       "y": 717,
+       "w": 700
+      }
+     ]
+    }
+   },
+   "subtitles": false,
+   "music": {
+    "id": "BGM-12",
+    "below_db": 22,
+    "fade": 2.0
+   }
+  }
+ ],
+ "voice_mean_db": -18.9
+}
