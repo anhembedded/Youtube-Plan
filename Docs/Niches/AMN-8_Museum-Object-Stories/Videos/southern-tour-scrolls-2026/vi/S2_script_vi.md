@@ -2,18 +2,18 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.3 (2026-11-15): lời đọc là **bản biên tập thứ hai của owner** (giọng phim tài liệu suy tư, trục "ai đứng dưới lọng, ai kể chuyện, điều gì bị bỏ lại"), giữ nguyên câu chữ, chỉ sửa tám chỗ trái dữ kiện hoặc nguồn (§11.1); thiết kế âm thanh viết lại cho 38 cảnh [Sound-Design.md](../Sound-Design.md) · 0.2 (2026-11-15): bản owner dán lần một · 0.1: bản trợ lý viết |
+| Version | 0.4 (2026-11-17): thêm mười cảnh SC-39 đến SC-48 về cuộn bốn và cuộn sáu của Càn Long (owner duyệt hướng ba vật, 10 đến 15 phút, chat 2026-11-17), các cảnh mới là bản của trợ lý, owner gạch; phần cũ giữ nguyên · 0.3 (2026-11-15): lời đọc là **bản biên tập thứ hai của owner** (giọng phim tài liệu suy tư, trục "ai đứng dưới lọng, ai kể chuyện, điều gì bị bỏ lại"), giữ nguyên câu chữ, chỉ sửa tám chỗ trái dữ kiện hoặc nguồn (§11.1); thiết kế âm thanh viết lại cho 38 cảnh [Sound-Design.md](../Sound-Design.md) · 0.2 (2026-11-15): bản owner dán lần một · 0.1: bản trợ lý viết |
 | Status | **Nháp để owner đọc văn phong.** Viết tiếng Việt trước theo yêu cầu của owner ([D-107](../../../../../Decisions/D-107_amn8-southern-tour-owner-voice-text.md)); bản tiếng Anh viết sau từ bản này, cùng SC, F-nn và VA. Chưa qua kiểm độc lập, chưa đọc to |
 | Brief và dữ kiện | [Pilot-Brief.md](../Pilot-Brief.md), [Facts.md](../Facts.md), dàn cảnh [Outline.md](../Outline.md) |
 | Giọng | Văn phong của owner (D-107); quy tắc dữ kiện của video này: không trái nguồn, chỗ chưa có nguồn ghi sổ ở §11 |
-| Độ dài | Lời đọc 1350 âm tiết, 38 cảnh; ước tính **8:01** ở 3,8 âm tiết mỗi giây cùng các đoạn lia và im lặng ghi ở cột hình (ước tính, chưa đo; đo khi có giọng). Dài hơn bản 0.2 (7:27) vì thêm các đoạn suy tư; nguồn vẫn chỉ đủ cho khoảng 6 đến 7 phút dữ kiện, phần còn lại là lời dẫn của người kể |
+| Độ dài | Lời đọc khoảng 1930 âm tiết, 48 cảnh (38 cảnh bản 0.3 cộng mười cảnh SC-39 đến SC-48, không tính lại mã); ước tính **khoảng 12:10** (ước tính bằng 2,35 chữ mỗi giây cho các cảnh mới, chưa đo, nằm trong khoảng 8 đến 15 phút của D-114). Ghi chú cũ về bản 0.3: lời đọc 1350 âm tiết, 38 cảnh; ước tính **8:01** ở 3,8 âm tiết mỗi giây cùng các đoạn lia và im lặng ghi ở cột hình (ước tính, chưa đo; đo khi có giọng). Dài hơn bản 0.2 (7:27) vì thêm các đoạn suy tư; nguồn vẫn chỉ đủ cho khoảng 6 đến 7 phút dữ kiện, phần còn lại là lời dẫn của người kể |
 
 ## At a glance
 | | |
 | :--- | :--- |
 | Điều người xem được | Bắt đầu bằng một bí ẩn (ai dưới chiếc lọng vàng), đi dọc cuộn lụa gần mười bốn mét từ tường thành Tế Nam tới Thái Sơn, biết nó được vẽ thế nào và vì sao ít người thấy, và rời đi với một câu hỏi: điều gì được đưa vào cuộn tranh, điều gì bị bỏ ngoài mép lụa |
 | Insight | Bức tranh ghi một chuyến đi, và theo một học giả, cũng cho thấy vị vua muốn được nhìn nhận thế nào (F-12, F-17) |
-| Chờ | Nguồn độc lập (PB-30); owner đọc to; thiết kế âm thanh: owner tạo SFX mới (SFX-34 đến SFX-47) và nghe thử nhạc nền đã chọn (D-117) |
+| Chờ | Owner gạch mười cảnh mới SC-39 đến SC-48; chưa có `SND-nn` cho chúng; nguồn độc lập (PB-30); owner đọc to; thiết kế âm thanh: owner tạo SFX mới (SFX-34 đến SFX-47) và nghe thử nhạc nền đã chọn (D-117) |
 
 ## 1. Facts
 Dữ kiện truy về [Facts.md](../Facts.md) (F-01 đến F-55; F-36 và F-37 thêm cho bản này). **Những câu chưa có nguồn đã đọc** mang nhãn `chưa nguồn (chữ cái)` ở cột F và nằm đủ trong bảng §11.
@@ -80,11 +80,21 @@ Mốc là **ước tính** (3,8 âm tiết/giây cộng giây lia và im lặng 
 | SC-31 (C) | 6:43–6:50 | Hơn nửa thế kỷ sau, một người khác bước lên con đường ấy. Cháu nội Khang Hy. Hoàng đế Càn Long. | `VA-08b` (`step0` đến `step2`): 1689, rồi 1751 và đường kích thước `62 năm`, rồi 1764–1770 [SND-30] | F-30, F-36 |
 | SC-32 (C) | 6:50–7:02 | Ông cũng thực hiện những chuyến tuần phương Nam. Ông cũng cho họa sĩ ghi lại hành trình của mình. Và ông cũng tạo ra một bộ tranh gồm mười hai cuộn. | `VA-09` (người dưới lọng vàng của cuộn Càn Long, vần với SC-1) rồi `VA-10`; chữ `QIANLONG · CÀN LONG` | F-30, F-31, F-37; chưa nguồn (q) |
 | SC-33 (I) | 7:02–7:13 | Ngày nay, Bảo tàng Metropolitan đang lưu giữ một cuộn của người ông và hai cuộn của người cháu. Ba cuộn tranh. Ba lát cắt của cùng một ý tưởng. | [FX-06] `VA-01`, `VA-09`, `VA-10` xếp cạnh nhau; thẻ `1979.5a–d · 1984.16a–c · 1988.350a–d` [SND-31] | F-34, F-36; chưa nguồn (r) |
-| SC-34 (I) | 7:13–7:27 | Nhìn bề ngoài, những tác phẩm này kể về một chuyến đi. Nhưng càng nhìn lâu, chúng càng nói về một điều khác. Về cách quyền lực tự kể câu chuyện của chính mình. Về cách một vị hoàng đế muốn được người đời nhớ đến. | `VA-02` toàn khung giữ chậm; chữ `A scholar writes` [SND-32] | F-12; chưa nguồn (s) |
-| SC-35 (I) | 7:27–7:36 | Và về cách lịch sử đôi khi không xuất hiện trước mắt chúng ta dưới dạng sự kiện. Mà dưới dạng những câu chuyện đã được lựa chọn. | `VA-02` tối nhẹ, nhạc dâng tới đỉnh | chưa nguồn (t) |
-| SC-36 (A) | 7:36–7:44 | Có lẽ vì thế, câu hỏi thú vị nhất không phải: "Chuyện gì đã xảy ra?" Mà là: | `VA-02` tối nhẹ; câu hiện chậm từng dòng [SND-33] | — |
-| SC-37 (A) | 7:44–7:54 | "Điều gì đã được đưa vào cuộn tranh?" Và điều gì đã bị bỏ lại bên ngoài mép lụa. | [FX-09] `VA-01` kéo lùi toàn cuộn rồi để trống một nhịp; câu hỏi hiện (`CH-12`) [SND-34] | — |
-| SC-38 (A) | 7:54–8:01 | Follow để cùng khám phá hiện vật tiếp theo. | [FX-10] thẻ hồ sơ bảo tàng hai lớp (`CH-9`), giữ bốn giây; dòng `Follow Objects of Asia`; chữ cam kết của kênh (`D-066`) [SND-35 SND-36] | D-062 |
+| SC-39 (S) | 7:13–7:21 | Hãy nhìn hai cuộn của người cháu. Mở cuộn bốn ra, ta lại thấy một chiếc lọng vàng. | [FX-02] `VA-09` bắt đầu bằng cận cảnh chiếc lọng vàng rồi lùi ra từ từ; chữ `1984.16a–c`; dòng nguồn ảnh Met | F-02, F-34, F-56 |
+| SC-40 (S) | 7:21–7:39 | Lần này, nó đứng bên mép nước. Dưới lọng là một người mặc áo xanh, đang đưa tay về phía trước. Quanh ông, những người áo vàng đứng thành từng nhóm. Ở mép nước, một người quỳ. Các nguồn không nêu tên ông. | `VA-09` giữ chậm, đẩy nhẹ từ lọng sang người quỳ; không chữ thêm | F-56; chưa nguồn (u) |
+| SC-41 (S) | 7:39–8:08 | Cuộn này mang tên “Nơi sông Hoài hội lưu với Hoàng Hà”. Từ Dương, họa sư chỉ đạo cả bộ, đứng tên. Phần lớn khung hình là nước. Mặt sông được vẽ bằng những nét sóng đều đặn, trải đến những dải đồi thấp ở xa. Trên đó, vài cánh buồm. Nếu cuộn của Khang Hy dẫn ta lên núi, thì cuộn này đưa ta ra giữa dòng. | [FX-02] `VA-13` lia chậm từ trái sang phải theo mặt nước tới dải đồi; chữ `XU YANG · TỪ DƯƠNG`; dòng nguồn ảnh Met | F-02, F-31, F-57; chưa nguồn (v) |
+| SC-42 (C) | 8:08–8:56 | Cuộn của Khang Hy được ghi niên đại khoảng năm một nghìn sáu trăm chín mươi tám. Cuộn của Càn Long, năm một nghìn bảy trăm bảy mươi. Cách nhau hơn bảy mươi năm. Càn Long đi chuyến tuần phương Nam đầu tiên vào năm một nghìn bảy trăm năm mươi mốt. Bộ tranh về những chuyến đi ấy bắt đầu từ năm một nghìn bảy trăm sáu mươi tư. Và xong năm một nghìn bảy trăm bảy mươi, kịp dâng lên mừng thọ sáu mươi tuổi của nhà vua. Một bài trên tạp chí Humanities còn nhắc tới họa sĩ Giuseppe Castiglione, người có ảnh hưởng tới phong cách của bộ tranh này. | `VA-08b` (`step1`, `step2`) thang thời gian: 1698, 1770, `72 năm`, rồi 1751 và 1764–1770; thẻ `NEH says` ở câu cuối | F-01, F-02, F-30, F-31, F-44, F-61 |
+| SC-43 (I) | 8:56–9:10 | Cuộn bốn dài khoảng mười một mét. Cuộn sáu dài khoảng hai mươi mét. Cộng với cuộn của Khang Hy, ba cuộn trải liền nhau dài gần bốn mươi lăm mét. | [FX-06] ba dải cuộn xếp chồng đúng tỷ lệ chiều dài (13,9 m, 11 m, 20 m), tự vẽ từ số đo của Met, chữ `Original graphic` | F-01, F-02, F-03, F-61 |
+| SC-44 (S) | 9:10–9:32 | Cuộn sáu đưa ta vào một thành phố. Tựa đề của nó: “Vào Tô Châu theo Đại Vận Hà”. Mái nhà nối mái nhà dọc bờ kênh. Một cổng thành có lầu cao, cờ cắm dọc trên tường. Một cây cầu đá vòm cong. Và một đoàn kỵ mã đang tiến vào cổng. | [FX-02] `VA-12` lia chậm theo thứ tự lời: mái nhà, cổng thành, cầu đá, đoàn kỵ mã; chữ `1988.350a–d`; dòng nguồn ảnh Met | F-03, F-58 |
+| SC-45 (S) | 9:32–9:49 | Cổng thành. Cầu đá. Đoàn kỵ mã. Ta đã thấy cả ba ở Tế Nam. Chỉ khác là lần này, chúng nằm giữa những dãy phố, bên cạnh một công trình nhiều màu mái xanh, người đứng chật quanh. | `VA-12` giữ chậm ở cây cầu và công trình nhiều màu; có thể đặt cạnh `VA-03` một nhịp ngắn để so | F-52, F-58; chưa nguồn (w) |
+| SC-46 (S) | 9:49–10:10 | Trên mặt nước, một chiếc thuyền dài có mái che. Hai bên bờ, người đứng thành hàng nhìn ra. Theo dự án của Metropolitan và Columbia, cuộn sáu có thuyền ngự của mẹ nhà vua đi cùng chuyến tuần. Liệu đó có phải là chiếc thuyền này? Các nguồn không nói. | [FX-02] `VA-10` lia chậm theo thân thuyền; chữ `1988.350a–d`; thẻ `Project says` | F-32, F-59; chưa nguồn (x) |
+| SC-47 (C) | 10:10–10:52 | Ba cuộn tranh ấy không đến New York cùng một lúc. Cuộn của Khang Hy được mua năm một nghìn chín trăm bảy mươi chín. Cuộn bốn, năm một nghìn chín trăm tám mươi tư. Cuộn sáu, năm một nghìn chín trăm tám mươi tám. Cả ba đều được mua bằng quà tặng của cùng một quỹ, Dillon Fund. Trước đó, bộ của Càn Long, theo trang dự án, nằm chung trong một kho của cung cho tới cuối thế kỷ mười chín hoặc đầu thế kỷ hai mươi, rồi tản đi. Bằng cách nào, nguồn không nói. | `VA-08a` (`step0`) thang 1979, 1984, 1988 hiện dần; thẻ hồ sơ `Purchase, The Dillon Fund Gift` | F-01, F-02, F-03, F-04, F-33, F-60 |
+| SC-48 (I) | 10:52–11:22 | Đặt ba cuộn cạnh nhau, có những thứ cứ quay lại. Chiếc lọng vàng. Cổng thành và cầu đá. Đoàn kỵ mã. Hàng người đứng bên đường. Như thể có một cách kể về chuyến tuần du, và hai vị hoàng đế cùng dùng nó. Nhưng cuộn của Khang Hy dẫn ta tới một ngọn núi. Hai cuộn của Càn Long đưa ta tới sông nước và phố thị. | [FX-06] `VA-01`, `VA-09`, `VA-12` xếp cạnh nhau; lần lượt sáng lên chiếc lọng, cổng và cầu, hàng người | F-12, F-16, F-56, F-58; chưa nguồn (y) |
+| SC-34 (I) | 11:22–11:36 | Nhìn bề ngoài, những tác phẩm này kể về một chuyến đi. Nhưng càng nhìn lâu, chúng càng nói về một điều khác. Về cách quyền lực tự kể câu chuyện của chính mình. Về cách một vị hoàng đế muốn được người đời nhớ đến. | `VA-02` toàn khung giữ chậm; chữ `A scholar writes` [SND-32] | F-12; chưa nguồn (s) |
+| SC-35 (I) | 11:36–11:45 | Và về cách lịch sử đôi khi không xuất hiện trước mắt chúng ta dưới dạng sự kiện. Mà dưới dạng những câu chuyện đã được lựa chọn. | `VA-02` tối nhẹ, nhạc dâng tới đỉnh | chưa nguồn (t) |
+| SC-36 (A) | 11:45–11:53 | Có lẽ vì thế, câu hỏi thú vị nhất không phải: "Chuyện gì đã xảy ra?" Mà là: | `VA-02` tối nhẹ; câu hiện chậm từng dòng [SND-33] | — |
+| SC-37 (A) | 11:53–12:03 | "Điều gì đã được đưa vào cuộn tranh?" Và điều gì đã bị bỏ lại bên ngoài mép lụa. | [FX-09] `VA-01` kéo lùi toàn cuộn rồi để trống một nhịp; câu hỏi hiện (`CH-12`) [SND-34] | — |
+| SC-38 (A) | 12:03–12:10 | Follow để cùng khám phá hiện vật tiếp theo. | [FX-10] thẻ hồ sơ bảo tàng hai lớp (`CH-9`), giữ bốn giây; dòng `Follow Objects of Asia`; chữ cam kết của kênh (`D-066`) [SND-35 SND-36] | D-062 |
 
 ## 3b. Ghi chú giọng
 - Bình tĩnh, chậm, mỗi dòng một hơi; ngắt ở mỗi dòng, dừng lâu hơn ở các dòng một hai chữ ("Bằng mực.", "Mà còn là một thông điệp."). Thử trước cách đọc `Khang Hy`, `Càn Long`, `Vương Huy`, `Tế Nam`, `Thái Sơn`, `Metropolitan`, `Humanities`.
@@ -234,6 +244,70 @@ Ngày nay, Bảo tàng Metropolitan đang lưu giữ một cuộn của người
 Ba cuộn tranh.
 Ba lát cắt của cùng một ý tưởng.
 
+Hãy nhìn hai cuộn của người cháu.
+Mở cuộn bốn ra, ta lại thấy một chiếc lọng vàng.
+
+Lần này, nó đứng bên mép nước.
+Dưới lọng là một người mặc áo xanh, đang đưa tay về phía trước.
+Quanh ông, những người áo vàng đứng thành từng nhóm.
+Ở mép nước, một người quỳ.
+Các nguồn không nêu tên ông.
+
+Cuộn này mang tên “Nơi sông Hoài hội lưu với Hoàng Hà”.
+Từ Dương, họa sư chỉ đạo cả bộ, đứng tên.
+Phần lớn khung hình là nước.
+Mặt sông được vẽ bằng những nét sóng đều đặn, trải đến những dải đồi thấp ở xa.
+Trên đó, vài cánh buồm.
+Nếu cuộn của Khang Hy dẫn ta lên núi, thì cuộn này đưa ta ra giữa dòng.
+
+Cuộn của Khang Hy được ghi niên đại khoảng năm một nghìn sáu trăm chín mươi tám.
+Cuộn của Càn Long, năm một nghìn bảy trăm bảy mươi.
+Cách nhau hơn bảy mươi năm.
+Càn Long đi chuyến tuần phương Nam đầu tiên vào năm một nghìn bảy trăm năm mươi mốt.
+Bộ tranh về những chuyến đi ấy bắt đầu từ năm một nghìn bảy trăm sáu mươi tư.
+Và xong năm một nghìn bảy trăm bảy mươi, kịp dâng lên mừng thọ sáu mươi tuổi của nhà vua.
+Một bài trên tạp chí Humanities còn nhắc tới họa sĩ Giuseppe Castiglione, người có ảnh hưởng tới phong cách của bộ tranh này.
+
+Cuộn bốn dài khoảng mười một mét.
+Cuộn sáu dài khoảng hai mươi mét.
+Cộng với cuộn của Khang Hy, ba cuộn trải liền nhau dài gần bốn mươi lăm mét.
+
+Cuộn sáu đưa ta vào một thành phố.
+Tựa đề của nó: “Vào Tô Châu theo Đại Vận Hà”.
+Mái nhà nối mái nhà dọc bờ kênh.
+Một cổng thành có lầu cao, cờ cắm dọc trên tường.
+Một cây cầu đá vòm cong.
+Và một đoàn kỵ mã đang tiến vào cổng.
+
+Cổng thành.
+Cầu đá.
+Đoàn kỵ mã.
+Ta đã thấy cả ba ở Tế Nam.
+Chỉ khác là lần này, chúng nằm giữa những dãy phố, bên cạnh một công trình nhiều màu mái xanh, người đứng chật quanh.
+
+Trên mặt nước, một chiếc thuyền dài có mái che.
+Hai bên bờ, người đứng thành hàng nhìn ra.
+Theo dự án của Metropolitan và Columbia, cuộn sáu có thuyền ngự của mẹ nhà vua đi cùng chuyến tuần.
+Liệu đó có phải là chiếc thuyền này?
+Các nguồn không nói.
+
+Ba cuộn tranh ấy không đến New York cùng một lúc.
+Cuộn của Khang Hy được mua năm một nghìn chín trăm bảy mươi chín.
+Cuộn bốn, năm một nghìn chín trăm tám mươi tư.
+Cuộn sáu, năm một nghìn chín trăm tám mươi tám.
+Cả ba đều được mua bằng quà tặng của cùng một quỹ, Dillon Fund.
+Trước đó, bộ của Càn Long, theo trang dự án, nằm chung trong một kho của cung cho tới cuối thế kỷ mười chín hoặc đầu thế kỷ hai mươi, rồi tản đi.
+Bằng cách nào, nguồn không nói.
+
+Đặt ba cuộn cạnh nhau, có những thứ cứ quay lại.
+Chiếc lọng vàng.
+Cổng thành và cầu đá.
+Đoàn kỵ mã.
+Hàng người đứng bên đường.
+Như thể có một cách kể về chuyến tuần du, và hai vị hoàng đế cùng dùng nó.
+Nhưng cuộn của Khang Hy dẫn ta tới một ngọn núi.
+Hai cuộn của Càn Long đưa ta tới sông nước và phố thị.
+
 Nhìn bề ngoài, những tác phẩm này kể về một chuyến đi.
 Nhưng càng nhìn lâu, chúng càng nói về một điều khác.
 Về cách quyền lực tự kể câu chuyện của chính mình.
@@ -336,5 +410,10 @@ Không trái dữ kiện nào đã biết; owner gạch được. Bản này gi�
 | (r) | 33 | "Ba lát cắt của cùng một ý tưởng." | Tu từ |
 | (s) | 34 | "Về cách quyền lực tự kể câu chuyện của chính mình. Về cách một vị hoàng đế muốn được người đời nhớ đến." | Diễn giải; nguồn nói "muốn là loại vua nào" (F-17). Bản này bỏ câu nêu nguồn "vị vua Trung Hoa lý tưởng" của bản 0.2 nên phần diễn giải đứng không có "a scholar writes" |
 | (t) | 35 | "…lịch sử đôi khi không xuất hiện… dưới dạng sự kiện. Mà dưới dạng những câu chuyện đã được lựa chọn." | Suy tư chung của người dẫn |
+| (u) | 40 | "Các nguồn không nêu tên ông." | Nguồn im về người dưới lọng cuộn bốn (F-56); trợ lý chưa đọc hết trang Met và Columbia, owner gạch nếu có nguồn nêu |
+| (v) | 41 | "Nếu cuộn của Khang Hy dẫn ta lên núi, thì cuộn này đưa ta ra giữa dòng." | Tu từ; đối chiếu F-16 (cuộn ba kết ở Thái Sơn) và F-57; "Từ Dương đứng tên" theo bản ghi Met (F-02) và "chỉ đạo cả bộ" (F-31) |
+| (w) | 45 | "Chỉ khác là lần này, chúng nằm giữa những dãy phố…" | Cách đọc ảnh `VA-12` (F-58); so với `VA-03` (F-52) |
+| (x) | 46 | "Liệu đó có phải là chiếc thuyền này? Các nguồn không nói." | Câu hỏi của người dẫn; F-32 là "kể", F-59 là ảnh, hai thứ chưa nối với nhau |
+| (y) | 48 | "…một cách kể về chuyến tuần du, và hai vị hoàng đế cùng dùng nó.", "Hai cuộn của Càn Long đưa ta tới sông nước và phố thị." | Diễn giải của người dẫn từ F-12, F-56 đến F-59; chỉ nói về ba cuộn của Met, không nói về cả hai bộ |
 
 Điểm cần owner biết: (1) bản này nới tạm quy tắc "không thêm dữ kiện" (`CH-16`) cho video này theo [D-107](../../../../../Decisions/D-107_amn8-southern-tour-owner-voice-text.md); (2) bản 0.2 có câu nêu nguồn cho ý "vua Trung Hoa lý tưởng" (F-12); bản này bỏ nên (s) đứng không có nguồn; muốn giữ vẫn đọc được thì thêm lại một câu "Theo dự án của Metropolitan và Columbia, các cuộn tranh nhấn mạnh những nghi lễ để dựng hình ảnh một vị vua Trung Hoa lý tưởng" trước SC-34; (3) mười một cảnh vượt khoảng 40 từ của `PB-23` (SC-8, 11, 13, 16, 20, 23, 25, 26, 29, 30, 34) vì giữ nguyên lời owner.

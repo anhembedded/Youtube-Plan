@@ -2,7 +2,7 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.4 (2026-11-16: thêm §5, đề xuất sửa theo góp ý của owner về bản Short; chưa sửa bảng cảnh) · 0.3 (2026-11-15: thẻ, thang thời gian và bản đồ dựng bằng bộ công cụ vidkit với gói AMN-8 mới: SC-4, 5, 9, 10, 11, 12, 13, 25, 31, 37, 38) · 0.2 (2026-11-15: 38 cảnh theo lời đọc 0.3, thiết kế âm thanh 0.2) · 0.1 (2026-11-15) |
+| Version | 0.5 (2026-11-17: thêm hàng cho SC-39 đến SC-48 (cuộn bốn và sáu) và dời mốc SC-34 đến SC-38; chưa có ảnh khung, chưa xem trước; mục 5.6 dưới đây tính theo mốc cũ) · 0.4 (2026-11-16: thêm §5, đề xuất sửa theo góp ý của owner về bản Short; chưa sửa bảng cảnh) · 0.3 (2026-11-15: thẻ, thang thời gian và bản đồ dựng bằng bộ công cụ vidkit với gói AMN-8 mới: SC-4, 5, 9, 10, 11, 12, 13, 25, 31, 37, 38) · 0.2 (2026-11-15: 38 cảnh theo lời đọc 0.3, thiết kế âm thanh 0.2) · 0.1 (2026-11-15) |
 | Status | Draft — để owner xem; mốc giờ là ước tính (chưa đo giọng); cảnh dựng từ ảnh Met thật, đồ họa tự làm là khung giữ chỗ |
 | Lời đọc | [vi/S2_script_vi.md](vi/S2_script_vi.md) bản 0.3 (văn bản owner, D-107) |
 | Âm thanh | [Sound-Design.md](Sound-Design.md) (`SND-nn`) |
@@ -52,11 +52,21 @@
 | SC-31 (C) | 6:43–6:50 | thang 1689, 1751 (62 năm), 1764–1770 hiện dần | `VA-08b` | SND-30 |
 | SC-32 (C) | 6:50–7:02 | hình vần với SC-1: người dưới lọng vàng của cuộn Càn Long, rồi cuộn sáu | `VA-09`, `VA-10` | — |
 | SC-33 (I) | 7:02–7:13 | ba cuộn cạnh nhau | `VA-01`, `VA-09`, `VA-10` | SND-31 |
-| SC-34 (I) | 7:13–7:27 | đẩy rất chậm | `VA-02` | SND-32 |
-| SC-35 (I) | 7:27–7:36 | giữ; A scholar writes | `VA-02` | — |
-| SC-36 (A) | 7:36–7:44 | tối dần, từng dòng hiện chậm | `VA-02` | SND-33 |
-| SC-37 (A) | 7:44–7:54 | kéo lùi toàn cuộn, để trống một nhịp | `VA-01` | SND-34 |
-| SC-38 (A) | 7:54–8:01 | thẻ hồ sơ hai lớp 4 s (CH-9); SFX-05 rồi SFX-07 |  | SND-35–36 |
+| SC-39 (S) | 7:13–7:21 | chiếc lọng vàng thứ hai: cận cảnh rồi lùi ra | `VA-09` | — |
+| SC-40 (S) | 7:21–7:39 | giữ chậm, đẩy từ lọng sang người quỳ | `VA-09` | — |
+| SC-41 (S) | 7:39–8:08 | lia chậm theo mặt nước tới dải đồi; chữ XU YANG · TỪ DƯƠNG | `VA-13` | — |
+| SC-42 (C) | 8:08–8:56 | thang 1698, 1770, 72 năm; rồi 1751, 1764–1770 | `VA-08b` | — |
+| SC-43 (I) | 8:56–9:10 | ba dải cuộn đúng tỷ lệ chiều dài (kit tự vẽ) | tự vẽ | — |
+| SC-44 (S) | 9:10–9:32 | lia chậm: mái nhà, cổng thành, cầu đá, đoàn kỵ mã | `VA-12` | — |
+| SC-45 (S) | 9:32–9:49 | giữ ở cầu và công trình nhiều màu; đặt cạnh `VA-03` một nhịp | `VA-12`, `VA-03` | — |
+| SC-46 (S) | 9:49–10:10 | lia theo thân thuyền | `VA-10` | — |
+| SC-47 (C) | 10:10–10:52 | thang 1979, 1984, 1988 hiện dần | `VA-08a` | — |
+| SC-48 (I) | 10:52–11:22 | ba cuộn cạnh nhau, sáng lần lượt lọng, cổng và cầu, hàng người | `VA-01`, `VA-09`, `VA-12` | — |
+| SC-34 (I) | 11:22–11:36 | đẩy rất chậm | `VA-02` | SND-32 |
+| SC-35 (I) | 11:36–11:45 | giữ; A scholar writes | `VA-02` | — |
+| SC-36 (A) | 11:45–11:53 | tối dần, từng dòng hiện chậm | `VA-02` | SND-33 |
+| SC-37 (A) | 11:53–12:03 | kéo lùi toàn cuộn, để trống một nhịp | `VA-01` | SND-34 |
+| SC-38 (A) | 12:03–12:10 | thẻ hồ sơ hai lớp 4 s (CH-9); SFX-05 rồi SFX-07 |  | SND-35–36 |
 
 ## 2. Hình mới thêm cho video (owner duyệt tải thêm, 2026-11-15)
 Tất cả là ảnh bảo tàng thật từ Open Access của Met, miền công cộng (hồ sơ ở [`evidence/met-illustration-records.json`](evidence/met-illustration-records.json), SRC-408). Ảnh cuộn Càn Long (VA-09, 10, 12, 13) là cuộn thật của Met, nhưng khác cuộn ba; chữ trên hình phải ghi cuộn nào.

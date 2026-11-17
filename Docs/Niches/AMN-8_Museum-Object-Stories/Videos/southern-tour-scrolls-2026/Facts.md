@@ -2,7 +2,7 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.2 (2026-11-15: thêm bài NEH SRC-406, kiểm kho ảnh Met) · 0.1 (2026-11-15) |
+| Version | 0.3 (2026-11-17: thêm F-56 đến F-61 cho các cảnh cuộn bốn và cuộn sáu) · 0.2 (2026-11-15: thêm bài NEH SRC-406, kiểm kho ảnh Met) · 0.1 (2026-11-15) |
 | Status | Draft — phần chuyện có hai tác giả (Hearn/Columbia và Hindley/NEH) nhưng cùng gốc dự án; lai lịch trước 1970 chưa có; chưa đủ để viết kịch bản |
 | Brief | [Pilot-Brief.md](Pilot-Brief.md) (PB-2 yêu cầu mọi câu kịch bản trỏ về một dòng F-nn) |
 | Nguồn | [Sources.md](Sources.md) |
@@ -16,6 +16,8 @@
 | F-02 | Cuộn bốn của bộ Càn Long: "The Confluence of the Huai and Yellow Rivers", Từ Dương, "dated 1770", mực và màu trên lụa, hộp sơn mài, 68,8 × 1096,2 cm (khoảng 11 m), số `1984.16a–c`, mua 1984, 10 ảnh phụ | Hồ sơ | SRC-402 | Có |
 | F-03 | Cuộn sáu của bộ Càn Long: "Entering Suzhou along the Grand Canal", Từ Dương, "dated 1770", 68,8 cm cao, số `1988.350a–d`, mua 1988, 21 ảnh phụ; chiều dài bản ghi ghi hai giá trị lệch nhau: 1994 cm và 784 1/2 in (= 1992,6 cm): kịch bản chỉ nói "khoảng 20 m" | Hồ sơ | SRC-402 | Có (nói tròn) |
 | F-04 | Bản ghi Met không nói người bán, chủ cũ hay lai lịch cuộn nào trước khi Met mua (owner xem ba trang Met ngày 2026-11-15: không có mục lai lịch; nới `CH-6` ở D-106); không ghi tên các hoạ sĩ đội của Vương Huy | Im | SRC-402; owner | Im |
+| F-60 | Ba cuộn đều ghi mục tín dụng "Purchase, The Dillon Fund Gift": cuộn ba năm 1979, cuộn bốn năm 1984, cuộn sáu năm 1988 | Hồ sơ | SRC-402 | Có |
+| F-61 | Tính của trợ lý từ F-01, F-02, F-03: niên đại 1698 (cuộn ba) và 1770 (cuộn bốn, sáu) cách nhau 72 năm; chiều dài 13,9 m + 11,0 m + khoảng 20 m = gần 45 m (cuộn sáu nói tròn, F-03) | Tính | SRC-402 (số gốc) | Có, nói "hơn bảy mươi năm" và "gần bốn mươi lăm mét" |
 
 ## 2. Chuyến tuần 1689 và bộ tranh Khang Hy
 | ID | Dữ kiện | Mức | Nguồn | Trạng thái |
@@ -67,6 +69,10 @@ Nêu kèm "a 2009 NEH magazine article says". Cùng gốc với SRC-403 nên ch�
 | F-53 | Ảnh `VA-02` (cảnh Thái Sơn): núi đá cao với rừng thông, chùa và cổng nhiều lớp dọc đường lên; ở chân núi một nhóm người đứng quanh một bàn, và một đoàn người đang tới | Ảnh | `images/VA-02` | Có (chỉ mô tả cái thấy) |
 | F-54 | Ảnh toàn cuộn có trang đề chữ Hán ở một đầu (đầu đề "第三卷", rồi một bài văn thẳng đứng); trợ lý không đọc dịch được chữ Hán nên **chưa dùng nội dung**; một con bò thấy ở đoạn gần đầu đề (F-20) | Ảnh | `images/VA-01` | Chờ: dịch chữ Hán cần nguồn, kiểm hướng đọc cuộn |
 | F-55 | Hướng đọc ảnh toàn cuộn (xem từng đoạn 2026-11-15): trang đề chữ Hán nằm ở **bên phải**; đoạn có tường thành và đoàn người đầu hành trình (`VA-03`) nằm cách mép trái khoảng 82 đến 90% chiều dài; các làng và cầu đá ở khoảng 40 đến 75%; cảnh Thái Sơn (`VA-02`) ở khoảng 22 đến 25%; bên trái nó còn một đoạn có thị trấn có cổng và mặt nước tới mép trái. Cuộn đọc từ phải sang trái, nên lia từ phải sang trái | Ảnh | `images/VA-01` | Có (vị trí là ước lượng từ ảnh thu nhỏ; đo chính xác khi dựng) |
+| F-56 | Ảnh `VA-09` (cuộn bốn, chi tiết): một chiếc lọng vàng che trên một người mặc áo xanh sẫm đang đưa tay về phía trước, ở mép một mặt nước vẽ bằng những nét sóng đều; quanh ông, những người áo vàng đội mũ có tua đỏ đứng thành nhóm; bên phải một người quỳ; góc dưới có một chiếc thuyền. Các nguồn đã đọc không nêu người dưới lọng là ai | Ảnh | `images/VA-09` | Có (chỉ mô tả cái thấy) |
+| F-57 | Ảnh `VA-13` (cuộn bốn, toàn cảnh rộng 3725 px): mặt sông chiếm phần lớn khung, vẽ bằng nét sóng đều, vài thuyền buồm, dải đồi thấp và cây ở phía xa bên phải | Ảnh | `images/VA-13` | Có (chỉ mô tả cái thấy) |
+| F-58 | Ảnh `VA-12` (cuộn sáu, chi tiết): một cổng thành có lầu cao, cờ cắm dọc trên tường; một cây cầu đá vòm cong bắc qua kênh; dãy mái nhà ngói; đoàn kỵ mã tiến vào cổng; một công trình nhiều màu mái xanh giữa phố với đám đông quanh; có một chiếc lọng vàng nhỏ giữa đoàn người | Ảnh | `images/VA-12` | Có (chỉ mô tả cái thấy) |
+| F-59 | Ảnh `VA-10` (cuộn sáu, chi tiết): một chiếc thuyền dài có mái che trên mặt nước; người đứng thành hàng dài dọc bờ; một mái nhà và cây ở bờ bên kia | Ảnh | `images/VA-10` | Có (chỉ mô tả cái thấy; ảnh không cho biết đó có phải thuyền ngự của mẹ vua, F-32) |
 
 ## 6. Điều chưa có
 - **Nguồn độc lập thật sự cho phần chuyện:** SRC-403, SRC-404 và SRC-406 cùng gốc dự án Met–Columbia (Hearn là người tư vấn và được trích); sách Hearn 2008, bản ghi Met và trang triển lãm 2002 chưa đọc được (SRC-405). Mọi dòng "Kể" mới có một gốc, hai tác giả.
