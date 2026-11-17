@@ -73,7 +73,7 @@
     "true_peak_db": -2.0
   },
   "bed_below_db": [
-    18.0,
+    12.0,
     26.0
   ],
   "bed_default_db": 18.0,

@@ -4,7 +4,7 @@
 | :--- | :--- |
 | Version | 0.1 (2026-11-17) |
 | Status | **Nháp để owner duyệt.** Dùng chung mã cảnh `SC-n` và mốc với [08_STORYBOARD.md](08_STORYBOARD.md). Mốc là **ước tính** theo kịch bản khóa 1.4 (chưa có giọng): sau khi có giọng, đo lại và đổi mốc, không đổi cue. Thay thế bản thiết kế âm thanh cũ [Sound-Design.md](Sound-Design.md) (lỗi thời) |
-| Mức âm | Theo [D-135](../../../../Decisions/D-135_all-channels-music-and-sfx-standard-levels.md): nhạc nền mặc định 18 dB dưới giọng, cho phép 18 đến 26; mọi SFX cộng 6 dB vào mức ghi trong sổ (`sfx_gain_db`). Cột "mức sổ" dưới đây là mức **trước** khi cộng 6 dB |
+| Mức âm | Theo [D-135](../../../../Decisions/D-135_all-channels-music-and-sfx-standard-levels.md): nhạc nền mặc định 18 dB dưới giọng, cho phép 12 đến 26 ([D-138](../../../../Decisions/D-138_all-channels-music-range-12-to-26.md)); mọi SFX cộng 6 dB vào mức ghi trong sổ (`sfx_gain_db`). Cột "mức sổ" dưới đây là mức **trước** khi cộng 6 dB |
 
 ## At a glance
 | | |
