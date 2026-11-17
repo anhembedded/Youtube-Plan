@@ -2,7 +2,7 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.4 (2026-11-17: thêm F-62, F-63 cho kịch bản 1.0) · 0.3 (2026-11-17: thêm F-56 đến F-61 cho các cảnh cuộn bốn và cuộn sáu) · 0.2 (2026-11-15: thêm bài NEH SRC-406, kiểm kho ảnh Met) · 0.1 (2026-11-15) |
+| Version | 0.5 (2026-11-17: đọc nguyên trang SRC-403, SRC-406, SRC-424; thêm F-64 đến F-67, sửa F-62, F-63, F-32, F-44) · 0.4 (2026-11-17: thêm F-62, F-63 cho kịch bản 1.0) · 0.3 (2026-11-17: thêm F-56 đến F-61 cho các cảnh cuộn bốn và cuộn sáu) · 0.2 (2026-11-15: thêm bài NEH SRC-406, kiểm kho ảnh Met) · 0.1 (2026-11-15) |
 | Status | Draft — phần chuyện có hai tác giả (Hearn/Columbia và Hindley/NEH) nhưng cùng gốc dự án; lai lịch trước 1970 chưa có; chưa đủ để viết kịch bản |
 | Brief | [Pilot-Brief.md](Pilot-Brief.md) (PB-2 yêu cầu mọi câu kịch bản trỏ về một dòng F-nn) |
 | Nguồn | [Sources.md](Sources.md) |
@@ -18,8 +18,12 @@
 | F-04 | Bản ghi Met không nói người bán, chủ cũ hay lai lịch cuộn nào trước khi Met mua (owner xem ba trang Met ngày 2026-11-15: không có mục lai lịch; nới `CH-6` ở D-106); không ghi tên các hoạ sĩ đội của Vương Huy | Im | SRC-402; owner | Im |
 | F-60 | Ba cuộn đều ghi mục tín dụng "Purchase, The Dillon Fund Gift": cuộn ba năm 1979, cuộn bốn năm 1984, cuộn sáu năm 1988 | Hồ sơ | SRC-402 | Có |
 | F-61 | Tính của trợ lý từ F-01, F-02, F-03: niên đại 1698 (cuộn ba) và 1770 (cuộn bốn, sáu) cách nhau 72 năm; từ 1698 tới 1979 (Met mua cuộn ba) là 281 năm; chiều dài 13,9 m + 11,0 m + khoảng 20 m = gần 45 m (cuộn sáu nói tròn, F-03) | Tính | SRC-402 (số gốc) | Có, nói "hơn bảy mươi năm", "gần ba thế kỷ" và "gần bốn mươi lăm mét" |
-| F-62 | Nhà Thanh do người Mãn lập (Britannica: lập năm 1636 để gọi chính quyền của người Mãn ở Mãn Châu, thành triều đại của cả Trung Hoa từ 1644) | Bách khoa tham khảo | SRC-423 | Có, dùng như câu đúng chung; **nội dung lấy từ kết quả tìm kiếm, chưa đọc nguyên trang** |
-| F-63 | Với các vua Trung Hoa, nghi lễ tế trời ở Thái Sơn (lễ Phong và lễ Thiện) mang chức năng chính trị là tuyên bố tính chính đáng của người cai trị; các nguồn bách khoa lệch nhau về số vua từng làm và về lần cuối | Bách khoa tham khảo | SRC-424 | Có, chỉ nói ý chung "gắn với nghi lễ tế trời, một dấu hiệu quyền cai trị chính đáng", không nêu số vua hay năm; **chưa đọc nguyên trang** |
+| F-62 | Khang Hy là một hoàng đế người Mãn ("a Manchu emperor") cai trị Trung Hoa; theo bài NEH, đến năm 1662 người Mãn đã nắm Bắc Kinh | Kể | SRC-403 (trang Columbia, đọc nguyên trang 2026-11-17), SRC-406 | Có. Britannica (SRC-423) **không đọc được (HTTP 403)**, không dùng |
+| F-63 | Lễ phong (ở đỉnh) và lễ thiện (ở chân núi) tại Thái Sơn là nghi lễ tế trời đất, mang chức năng chính trị là xác nhận tính chính đáng của người cai trị; bài NEH cũng nói các vua truyền thống tế đất ở chân núi và tế trời ở đỉnh | Bách khoa tham khảo; Kể | SRC-424 (đọc nguyên trang 2026-11-17), SRC-406 | Có, chỉ nói ý chung, không nêu số vua hay năm |
+| F-64 | **Hai nguồn lệch nhau về Thái Sơn:** Columbia nói Khang Hy "did not actually perform a sacrifice on Mount Tai" (nhưng việc một hoàng đế Mãn lên núi thiêng và ghi lại trong tranh có ý nghĩa); bài NEH nói ông "climbed to the top of Mount Tai" và cuộn tranh "culminates with the emperor paying homage at Mount Tai", không nói ông tế hay không tế. Chữ "homage" và "sacrifice" không đồng nghĩa; kịch bản chỉ nói "không thực hiện lễ tế" kèm "theo dự án" | Kể | SRC-403, SRC-406 | Có, kèm nguồn; không nói "không có nghi lễ nào" |
+| F-65 | Bài NEH (lời của bài, không gán cho học giả nào): Khang Hy qua chuyến tuần "sent a message to his subjects that he intended to rule not as a Manchu conqueror, but as a traditional Chinese monarch" | Kể | SRC-406 | Có, kèm "theo bài viết trên Humanities" |
+| F-66 | Cất giữ: bài NEH nói bộ tranh cất trong một kho chứa bản đồ ("top secret"), văn kiện nhà nước và chân dung hoàng đế, "never intended for public view"; trang Columbia nói không trưng bày cho công chúng, "probably very few members of the court, and certainly none of the public, had access" | Kể | SRC-403, SRC-406 | Có; câu về triều đình là "probably" nên nói "rất có thể" |
+| F-67 | Trang Columbia (tác giả ghi trên trang: Maxwell K. Hearn, người tư vấn; NEH gọi Hearn là giám tuyển của Met) nói cuộn tranh nhấn mạnh những khoảnh khắc nghi lễ "that underscored his identity as an ideal Chinese monarch" và chuyến thăm Thái Sơn là cách "declare openly what kind of ruler he wanted to be". Bài NEH trích Hearn: các yếu tố hình ảnh ở Thái Sơn "ennoble and enhance the importance and legitimizing function of the trip" | Diễn giải | SRC-403, SRC-406 | Có, kèm tên Maxwell Hearn |
 
 ## 2. Chuyến tuần 1689 và bộ tranh Khang Hy
 | ID | Dữ kiện | Mức | Nguồn | Trạng thái |
@@ -42,7 +46,7 @@
 | :--- | :--- | :--- | :--- | :--- |
 | F-30 | Càn Long đi sáu chuyến tuần phương Nam, chuyến đầu năm 1751 | Kể | SRC-404 | Có |
 | F-31 | Bộ tranh của Càn Long do họa sư cung đình Từ Dương chỉ đạo, bắt đầu 1764, xong 1770, kịp dâng mừng thọ 60 tuổi của vua | Kể | SRC-403, SRC-404 | Có |
-| F-32 | Cuộn sáu có thuyền ngự của mẹ vua đi cùng chuyến tuần | Kể | SRC-403 | Có |
+| F-32 | Cuộn sáu có thuyền ngự của mẹ vua đi cùng chuyến tuần (trang Columbia đọc nguyên trang 2026-11-17: "also shows the imperial barge of the Emperor's mother, who accompanied him on his tour, being pulled along the Grand Canal on the outskirts of the city"; ghi "Emperor's mother", không ghi "empress dowager") | Kể | SRC-403 | Có |
 | F-33 | Bộ Càn Long cất chung trong một kho của cung "until the late 19th or early 20th century, when they were dispersed"; không nêu ai bán, ai mua, cách nào | Kể; cách Im | SRC-403 | Có; cách Im |
 | F-34 | Met giữ cuộn bốn và sáu của Càn Long (khớp F-02, F-03) và cuộn ba của Khang Hy (F-01) | Hồ sơ | SRC-402, SRC-403 | Có |
 | F-35 | Một danh sách (không ghi ngày) trên trang dự án nêu nơi giữ các cuộn khác: Bảo tàng Cố cung Bắc Kinh, Musée Guimet (Paris), Mactaggart Art Collection (Đại học Alberta), sưu tập tư nhân, và nói cuộn năm bộ Khang Hy "missing"; danh sách có thể đã cũ | Kể (không ngày) | SRC-404 | **Chờ: không dùng cho tới khi có nguồn có ngày** |

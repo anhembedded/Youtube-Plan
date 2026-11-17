@@ -2,9 +2,9 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.4 (2026-11-17): chép từ kịch bản [S2_script_vi.md](S2_script_vi.md) bản 1.1 (sau bài review thứ ba), mỗi cảnh một đoạn văn liền |
+| Version | 0.5 (2026-11-17): chép từ kịch bản [S2_script_vi.md](S2_script_vi.md) bản 1.2 (sau khi đọc nguyên trang các nguồn), mỗi cảnh một đoạn văn liền |
 | Status | Bản đọc để owner review; **không phải nguồn gốc**: khi khác nhau thì [S2_script_vi.md](S2_script_vi.md) (mục 4) đúng. Chưa đọc to, chưa qua kiểm độc lập |
-| Độ dài | 37 đoạn, 1173 chữ; ước tính khoảng 9:54 (chưa đo) |
+| Độ dài | 37 đoạn, 1175 chữ; ước tính khoảng 9:55 (chưa đo) |
 
 ## At a glance
 | | |
@@ -34,7 +34,7 @@ Và khi mở nó ra, ta sẽ thấy một chuyến đi được kể lại theo 
 Năm một nghìn sáu trăm tám mươi chín, đoàn xa giá rời Bắc Kinh và đi xuống phía nam suốt bảy mươi hai ngày. Xuôi theo Đại Vận Hà, vượt Hoàng Hà, băng qua Trường Giang, tới những thành phố vùng hạ lưu. Hơn hai nghìn dặm, theo bài viết trên Humanities.
 
 <!-- SC-7 -->
-Nhà Thanh do người Mãn lập nên, nhưng cai trị một đế quốc rộng lớn. Theo dự án nghiên cứu của Metropolitan và Columbia, những chuyến tuần phương Nam là một phần của chiến lược mở rộng và củng cố quyền cai trị của người Mãn.
+Khang Hy là một hoàng đế người Mãn, cai trị Trung Hoa. Theo bài viết trên Humanities, qua những chuyến tuần phương Nam, ông muốn cai trị không như một kẻ chinh phục người Mãn, mà như một vị vua Trung Hoa truyền thống.
 
 <!-- SC-8 -->
 Nhưng đây là điều khiến ta chững lại. Cả chuyến đi dài hơn hai nghìn dặm. Cuộn lụa trước mắt ta chỉ giữ lại ba mươi dặm của nó. Từ Tế Nam tới Thái Sơn.
@@ -82,7 +82,7 @@ Và cái tên Vương Huy không phải cả câu chuyện. Một học giả ch
 Càng nhìn kỹ, cuộn tranh càng giống một sự dựng lại có kiểm soát, hơn là một bản ghi chép.
 
 <!-- SC-23 -->
-Vậy nó được dựng cho ai xem? Theo dự án ấy, bộ tranh được cất trong một kho dành cho bản đồ và chân dung hoàng đế. Hầu như không ai được nhìn thấy.
+Vậy nó được dựng cho ai xem? Theo dự án ấy, bộ tranh không được trưng bày cho công chúng. Rất có thể ngay trong triều cũng chỉ có ít người được xem. Nó được cất trong một kho dành cho bản đồ và chân dung hoàng đế.
 
 <!-- SC-24 -->
 Một bộ tranh làm suốt tám năm lại nằm ngoài tầm mắt của phần lớn người đương thời.
@@ -112,10 +112,10 @@ Còn cuộn bốn thì gần như chỉ có nước. Mặt sông vẽ bằng nh�
 Hơn bảy mươi năm trôi qua. Hoàng đế đã đổi. Họa sĩ đã đổi. Nhưng chiếc lọng vàng vẫn ở đó. Trên tường thành. Bên mép nước. Giữa đoàn người đang tiến vào cổng. Những khung cảnh khác nhau, nhưng dường như đang kể lại cùng một câu chuyện.
 
 <!-- SC-33 -->
-Theo dự án nghiên cứu của Metropolitan và Columbia, những cuộn tranh này nhấn mạnh các khoảnh khắc nghi lễ để dựng hình ảnh một vị vua Trung Hoa lý tưởng. Và chuyến thăm Thái Sơn ở cuối cuộn của Khang Hy được đọc như một cách tuyên bố công khai ông muốn làm loại vua nào.
+Theo Maxwell Hearn, giám tuyển của Bảo tàng Metropolitan, những cuộn tranh này nhấn mạnh các khoảnh khắc nghi lễ để dựng hình ảnh một vị vua Trung Hoa lý tưởng. Và chuyến thăm Thái Sơn, theo ông, là cách tuyên bố công khai Khang Hy muốn làm loại vua nào.
 
 <!-- SC-34 -->
-Nhìn lại, ta thấy cả một hành trình dài hơn hai nghìn dặm, nhưng chỉ ba mươi dặm được giữ lại trên lụa. Một đoàn người đông đúc, nhưng chiếc lọng vàng vẫn kéo ánh mắt ta về phía hoàng đế. Một ngọn núi được chọn để khép lại câu chuyện, dù nghi lễ ta có thể chờ đợi ở đó đã không diễn ra.
+Nhìn lại, ta thấy cả một hành trình dài hơn hai nghìn dặm, nhưng chỉ ba mươi dặm được giữ lại trên lụa. Một đoàn người đông đúc, nhưng chiếc lọng vàng vẫn kéo ánh mắt ta về phía hoàng đế. Một ngọn núi được chọn để khép lại câu chuyện, dù Khang Hy không thực hiện lễ tế ở đó.
 
 <!-- SC-35 -->
 Có lẽ những cuộn tranh này không chỉ ghi lại nơi các vị hoàng đế đã đi qua. Chúng còn cho ta thấy triều đình muốn hậu thế nhớ những chuyến đi ấy như thế nào.
