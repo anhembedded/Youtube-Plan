@@ -2,11 +2,11 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.4 (2026-11-17): a fuller English rewrite from the reviewer, adopted with five fixes (see §6, round 3); 0.3 was the second round of the English-language review (8.2 of 10); 0.2 was a native-style adaptation after the first round; 0.1 was translated from the locked Vietnamese script [vi/S2_script_vi.md](../vi/S2_script_vi.md) 1.4. Same 32 scenes `SC-1` to `SC-32`, same facts `F-nn`, no new fact, no claim made stronger |
+| Version | 0.5 (2026-11-17): adds `SC-33`, the closing sign-off (D-139: `Objects of Asia. Another object. Another story.`; the slogan `Each artifact, one thing most people miss.` is on the end card, not spoken); 0.4 was a fuller English rewrite from the reviewer, adopted with five fixes (see §6, round 3); 0.3 was the second round of the English-language review (8.2 of 10); 0.2 was a native-style adaptation after the first round; 0.1 was translated from the locked Vietnamese script [vi/S2_script_vi.md](../vi/S2_script_vi.md) 1.4. Same scenes `SC-1` to `SC-32` plus `SC-33` (English only for now; the Vietnamese version keeps 32 until its own sign-off is chosen), same facts `F-nn`, no new fact, no claim made stronger |
 | Status | **Draft for the owner to read aloud.** A translation of the locked Vietnamese version (D-107, D-127); the Vietnamese is the source and wins where they differ. Not read aloud, not reviewed apart from the Vietnamese review |
 | Facts and assets | [Facts.md](../Facts.md); picture assets `VA-nn` in [Asset-Register.md](../Asset-Register.md) (the images carry no language); shot-by-shot pictures in [08_STORYBOARD.md](../08_STORYBOARD.md) |
 | Style | `CH-17` on `CH-16`: short sentences, one idea each, a question at the start and at the end; years are written as words for the voice (`sixteen eighty-nine`) |
-| Length | 920 words in 32 scenes (counted on §4); the pauses and picture timing follow the Vietnamese cut, so the estimate is **about 8:30** (an estimate, not a measurement); measure when the voice exists. Inside 8 to 15 minutes of [D-114](../../../../../Decisions/D-114_amn8-video-durations-shorts-2min-long-8-to-15min.md) |
+| Length | 928 words in 33 scenes (counted on §4); the pauses and picture timing follow the Vietnamese cut, so the estimate is **about 8:30** (an estimate, not a measurement); measure when the voice exists. Inside 8 to 15 minutes of [D-114](../../../../../Decisions/D-114_amn8-video-durations-shorts-2min-long-8-to-15min.md) |
 
 ## At a glance
 | | |
@@ -56,6 +56,7 @@ The timecodes are **estimates** taken from the Vietnamese version, not measureme
 | SC-30 (I) | 8:06–8:24 | Perhaps these scrolls do more than record where emperors went. They also suggest how the imperial court wanted those journeys to be remembered. | chưa nguồn (p) |
 | SC-31 (A) | 8:24–8:39 | So when we look at a scroll like this, are we seeing history as it happened, or history as someone chose to preserve it? | chưa nguồn (q) |
 | SC-32 (A) | 8:39–8:48 | And what was left beyond the edge of the silk? | — |
+| SC-33 (A) | 8:48–8:56 | Objects of Asia. Another object. Another story. | — |
 
 ## 3. Voice notes
 - Calm, slow; one breath per line, a long pause after the lines of one or two words. Try first how the voice reads `Kangxi`, `Qianlong`, `Wang Hui`, `Jinan`, `Mount Tai`, `Humanities`.
@@ -167,6 +168,9 @@ They also suggest how the imperial court wanted those journeys to be remembered.
 So when we look at a scroll like this, are we seeing history as it happened, or history as someone chose to preserve it?
 
 And what was left beyond the edge of the silk?
+
+Objects of Asia.
+Another object. Another story.
 ```
 
 ## 5. On-screen text
@@ -180,6 +184,7 @@ Source line on every picture (`PB-35`); names in capitals without a box (`D-121`
 - Round 1 (0.2): an English-language review judged 0.1 as understandable but still carrying the trace of a translation (7.5 of 10): sentences built on the Vietnamese order, repeated `But` and `According to`, report-like lines. 0.2 rewrites those lines for the ear and varies how sources are named (`the article says`, `the research project says`, `one scholar suggests`); it keeps the lines the review praised (`The city appears, then falls away.`, `Here, color comes after consent.`, `The emperor has changed.`, the closing question). Suggestions that would have changed a claim were not taken: `cities of southern China` became `the cities of the Yangzi delta` (F-40), `only a handful` became `only a few` (the source hedges), the author line stays `The American magazine Humanities` (F-42).
 - Round 2 (0.3): the same reviewer rated 0.2 at 8.2 of 10 (no longer reads as a translation) and asked for polish before the voice. Taken: `Against the backdrop of`, `identifies the figure`, `the journey covered ... according to the article`, `the scroll depicts only thirty miles`, `The procession seems to be just setting out`, `closely associated with the rites`, `But this raises a question`, `The project was led by` (the source says Wang Hui headed the work, F-14), `Wang Hui had not witnessed these scenes firsthand`, `full-size drawings ... light washes of color`, `But Wang Hui may not have painted the scrolls alone`, `held at`, `argues ... emphasize ceremonial moments`, the shorter recap in `SC-29`, `history as someone chose to remember it`; the line `Different scenes, yet they seem to tell the same story` was cut. Not taken or changed: `title inscription` (the picture shows a heading and a block of text, F-54, so the line says `a page of Chinese characters`); `oversee` (not in the source); `a public statement` stays close to the source's `declare openly` (F-17). The review's note on length (650 to 750 words, a three-minute Short) was about another cut: this is the long video, 8 to 15 minutes (D-114).
 - Round 3 (0.4): a fuller English rewrite was offered as a replacement. Judged better than 0.3: the lines run together instead of in fragments, the turns are clearer (`Yet there is something curious`, `But who was meant to see it?`), the paragraphs map onto the same 32 scenes. Five lines were corrected before adoption because they said more than the sources: `never traveled with` became `did not travel with` (the article says he did not go on this tour); `a handful` became `a few` (the source hedges); `their names have not survived in the historical record` became `The sources do not name them` (F-14); `They reveal how the court wanted ... remembered` became `They also suggest` (the line is the narrator's reading, not a source's); the visit to Mount Tai stays `a public statement of the kind of ruler Kangxi wanted to be` (F-17). The text is longer, so the length estimate is a little higher than 0.3.
+- Round 4 (0.5): the long video had no spoken sign-off. A review advised against the Short's line (`...Follow for the stories behind museum objects.`) because it sounds like social media after a quiet, reflective film; the owner chose the shorter sign-off with the slogan on the card and the Follow bar (picture 2 of [Closing-Line-Proposal.md](../Closing-Line-Proposal.md)): [D-139](../../../../../Decisions/D-139_amn8-long-video-closing-sign-off.md).
 
 ## 7. Reviews and approval
 ### Round 0 — Author (draft 0.1)
