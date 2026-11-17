@@ -19,6 +19,7 @@ Bộ công cụ dựng video dọc của dự án (D-067). Thuật ngữ thống
 | Kiến trúc | [SAD](SAD.md) | kiểu kiến trúc, mười mô-đun và chiều phụ thuộc, quyết định thiết kế AD-n |
 | Quy ước chung | [CONTRACTS](CONTRACTS.md) | quy ước, mô hình thời gian, kiểu dùng chung, `Ctx`, cây lỗi, hợp đồng từng cổng, giản đồ |
 | Bộ khung | [SKELETON](SKELETON.md) | lát cắt walking skeleton, phần thật và phần giả, kết quả chạy |
+| Soát xét | [reviews/2026-11](reviews/2026-11_design-and-performance.md) | soát xét thiết kế và tốc độ: 17 vấn đề `PRB-n`, số đo, tiêu chí cho đợt tái cấu trúc (D-134) |
 | Từng mô-đun | [modules/](modules/README.md) | thiết kế và hợp đồng của mô-đun, sơ đồ, kế hoạch test, bảng chuyển từ mã cũ |
 | Thuật ngữ | [Vocabulary §4](../../../Docs/VOCABULARY/README.md#4-thuật-ngữ-bộ-công-cụ-dựng-video-vidkit) | tên gọi thống nhất |
 
@@ -27,7 +28,7 @@ Bộ công cụ dựng video dọc của dự án (D-067). Thuật ngữ thống
 | :--- | :--- |
 | Quy tắc mã (SOLID, tiêm phụ thuộc, lớp trừu tượng, bố cục, bốn tầng test, rà soát độc lập) | [`vidkit-code-rules.md`](../../../.agents/rules/vidkit-code-rules.md) |
 | Quyết định | [D-067](../../../Docs/Decisions/D-067_video-toolkit-vidkit-python.md) tool; [D-068](../../../Docs/Decisions/D-068_vidkit-architecture-layered-scene-graph.md) kiến trúc; [D-069](../../../Docs/Decisions/D-069_vidkit-code-rules-solid-di-four-test-levels.md) quy tắc mã; [D-070](../../../Docs/Decisions/D-070_vidkit-independent-review-cadence.md) rà soát; [D-071](../../../Docs/Decisions/D-071_vidkit-walking-skeleton-first.md) skeleton; [D-072](../../../Docs/Decisions/D-072_vidkit-abstract-by-default-and-layout.md) trừu tượng và bố cục; [D-073](../../../Docs/Decisions/D-073_vidkit-frames-by-pipe-and-probe-fallback.md) ống khung và đo tệp; [D-074](../../../Docs/Decisions/D-074_vidkit-common-contracts-v02.md) hợp đồng chung; [D-075](../../../Docs/Decisions/D-075_vidkit-design-and-code-together.md) thiết kế và mã cùng lúc |
-| Công việc | [EPIC-009](../../../Tasks/epics/EPIC-009_vidkit-video-toolkit/README.md) |
+| Công việc | [EPIC-009](../../../Tasks/epics/EPIC-009_vidkit-video-toolkit/README.md) (nền tảng); [EPIC-016](../../../Tasks/epics/EPIC-016_vidkit-refactor-design-and-speed/README.md) (tái cấu trúc, D-134) |
 | Mã và test | `tools/vidkit/vidkit/` (mười mô-đun), `tools/vidkit/tests/` (bốn tầng), chạy `python run_tests.py` từ `tools/vidkit/` |
 
 ## 3. Cách đọc theo thứ tự

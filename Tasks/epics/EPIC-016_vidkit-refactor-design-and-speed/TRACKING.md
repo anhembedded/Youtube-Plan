@@ -1,0 +1,86 @@
+# EPIC-016 — Tracking
+
+- **Epic:** [README](README.md)
+- **Status:** 🔵 Planned
+- **Target completion:** None — không có deadline ([Clarify §5.1](../../../Docs/Project-Management/Initiation-phase/Clarify/Clarify.md), C4)
+- **Renders:** GitHub Markdown, VS Code Mermaid preview, or mermaid.live.
+
+---
+
+## 1. Schedule (Gantt)
+Độ dài trong biểu đồ chỉ thể hiện thứ tự và phụ thuộc giữa các task, chưa phải ước lượng giờ (`TODO → Plan phase`). Ngày bắt đầu thật là ngày owner cho bắt đầu.
+
+```mermaid
+gantt
+    title EPIC-016 - Tai cau truc vidkit - sua loi, thiet ke, toc do
+    dateFormat  YYYY-MM-DD
+    axisFormat  %d/%m
+    todayMarker stroke-width:2px,stroke:#d33,opacity:0.6
+
+    section Phases
+    Soat xet va lap epic (D-134)             :done,    s1, 2026-11-17, 1d
+    Owner cho bat dau                        :crit,    s2, after s1, 1d
+
+    section 1 Do va sua loi
+    EPIC-016A Benchmark command and baseline :         a, after s2, 1d
+    EPIC-016B Three defects and project check :        b, after s2, 1d
+
+    section 2 Thiet ke
+    EPIC-016C Commands with one wiring place :         c, after b, 1d
+    EPIC-016D Scene file model               :         d, after c, 1d
+    EPIC-016E Image patch type               :         e, after a, 1d
+    EPIC-016F Parallel render in contracts   :         f, after e, 1d
+    EPIC-016G Layer contract and strategies  :         g, after e, 1d
+    EPIC-016L One build path                 :         l, after d, 1d
+    EPIC-016M Line length limit              :         m, after l, 1d
+
+    section 3 Toc do
+    EPIC-016H Cache static content           :         h, after e, 1d
+    EPIC-016I One reference sampler          :         i, after a, 1d
+    EPIC-016J Draft render size              :         j, after c, 1d
+    EPIC-016K Review in one decode pass      :         k, after a, 1d
+
+    section 4 Dong
+    EPIC-016N Closing benchmark and review   :         n, after f g h i j k m, 1d
+    Exit check                               :milestone, m1, after n, 0d
+```
+
+---
+
+## 2. Task matrix
+
+| Id | Task | Branch / PR | Risk | Status | Target / Merged |
+| :--- | :--- | :--- | :-: | :--- | :--- |
+| [EPIC-016A](incomplete/EPIC-016A_benchmark-command-and-baseline.md) | Lệnh đo lặp lại được và mốc tốc độ trên máy owner | `main` | 🟢 | 🔵 Planned | — |
+| [EPIC-016B](incomplete/EPIC-016B_fix-three-defects-and-project-check.md) | Sửa ba lỗi và thêm phép kiểm dự án đã có | `main` | 🟢 | 🔵 Planned | — |
+| [EPIC-016C](incomplete/EPIC-016C_commands-with-one-wiring-place.md) | Lệnh là lớp nhận phụ thuộc; một nơi nối dây | `main` | 🟡 | 🔵 Planned | — |
+| [EPIC-016D](incomplete/EPIC-016D_scene-file-model-and-validation.md) | Tệp cảnh có mô hình có kiểu; tách bộ dựng hình và bộ lập tiếng | `main` | 🟡 | 🔵 Planned | — |
+| [EPIC-016E](incomplete/EPIC-016E_image-patch-type.md) | Kiểu mảnh ảnh thay thuộc tính riêng trên ảnh | `main` | 🔴 | 🔵 Planned | — |
+| [EPIC-016F](incomplete/EPIC-016F_parallel-render-inside-contracts.md) | Dựng song song trong hợp đồng, chuyển khung rẻ hơn | `main` | 🔴 | 🔵 Planned | — |
+| [EPIC-016G](incomplete/EPIC-016G_layer-contract-and-theme-strategies.md) | Hợp đồng `Layer` chặt; kiểu thẻ chọn ở nơi nối dây | `main` | 🟡 | 🔵 Planned | — |
+| [EPIC-016H](incomplete/EPIC-016H_cache-static-content.md) | Nội dung đứng yên chỉ vẽ một lần | `main` | 🟡 | 🔵 Planned | — |
+| [EPIC-016I](incomplete/EPIC-016I_one-reference-sampler.md) | Một hình chuẩn trên mọi máy; lấy mẫu rẻ hơn | `main` | 🔴 | 🔵 Planned | — |
+| [EPIC-016J](incomplete/EPIC-016J_draft-render-size.md) | Bản nháp dựng ở khổ nhỏ theo yêu cầu | `main` | 🟢 | 🔵 Planned | — |
+| [EPIC-016K](incomplete/EPIC-016K_review-in-one-decode-pass.md) | Hậu kiểm trong một đến hai lượt giải mã | `main` | 🟡 | 🔵 Planned | — |
+| [EPIC-016L](incomplete/EPIC-016L_one-build-path.md) | Một đường dựng; bỏ mã không còn dùng | `main` | 🟡 | 🔵 Planned | — |
+| [EPIC-016M](incomplete/EPIC-016M_line-length-limit.md) | Giới hạn độ dài dòng, có test giữ | `main` | 🟢 | 🔵 Planned | — |
+| [EPIC-016N](incomplete/EPIC-016N_closing-benchmark-and-review.md) | Đo lại, rà soát độc lập, SAD 0.4, đóng epic | `main` | 🟢 | 🔵 Planned | — |
+
+---
+
+## 3. Log
+
+| Date | Item | Event and outcome |
+| :--- | :--- | :--- |
+| 2026-11-17 | Scaffold | Soát xét mã ở commit `70da5b4` ([bản soát xét](../../../tools/vidkit/docs/reviews/2026-11_design-and-performance.md): 17 vấn đề, số đo trên máy đám mây), ghi [D-134](../../../Docs/Decisions/D-134_vidkit-maintainer-and-refactor-epic.md), lập epic và 14 task con. Chưa sửa mã. |
+
+---
+
+## 4. Blockers and dependencies
+
+| Blocker or dependency | Tasks affected | Resolution / owner | Status |
+| :--- | :--- | :--- | :--- |
+| Owner cho bắt đầu epic | Mọi task | Owner đọc bản soát xét và epic, trả lời trong chat | 🟡 Open |
+| Số đo trên máy owner (Ryzen 5 5600G, RTX 3060): owner chạy một lệnh và gửi kết quả | EPIC-016A, EPIC-016N | Owner chạy lệnh đo khi EPIC-016A giao | 🟡 Open |
+| Owner xem khung so sánh và chọn đường lấy mẫu làm hình chuẩn | EPIC-016I | Hỏi khi EPIC-016I có khung so sánh | 🟡 Open |
+| Các phiên làm video và EPIC-013H cùng sửa `tools/vidkit/` | Mọi task | Commit nhỏ, `git pull --rebase` trước khi đẩy; không đổi lệnh và tệp dự án hiện có | 🟡 Open |

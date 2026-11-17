@@ -12,11 +12,12 @@ Nguồn: [Docs/README.md §1a](README.md#1a-waiting-for-the-owner).
 | AMN-11: owner thu một mẫu 30–45 giây đọc đoạn thử ([S-2](Niches/AMN-11_Software-Engineering-Thinking/Research/S2_voice-test.md) §2, D-045) để kiểm độ ồn và âm lượng (EPIC-008C); owner tạo kênh YouTube riêng trước video thử đầu (D-043) | Tạo kênh ngay; hoặc chờ sau thử giọng | Tạo kênh trước khi đăng video 1; mời người nghe khi có mẫu giọng | 2026-11-10 |
 | AMN-8 bản tiếng Việt (D-048): video đầu, giọng, Q-019 (tài khoản TikTok tiếng Việt đã có, owner xác nhận 2026-11-16) | Bản tiếng Việt của video 02, hoặc của video kế tiếp; giọng owner hoặc giọng AI | Video 02 (đủ hình và dữ kiện để đo giờ biên); giọng chọn sau khi nghe thử mẫu | 2026-11-10 |
 | Ảnh chụp thông số kênh YouTube, để kiểm theo [Discover thông số](Niches/AMN-8_Museum-Object-Stories/Research/YouTube-Channel-Settings.md) (EPIC-006C tiêu chí 4) | Gửi ảnh chụp; hoặc bỏ qua bước kiểm | Gửi ảnh chụp: thiết lập sai (ví dụ "made for kids") khó sửa sau khi đăng | 2026-11-05 |
+| vidkit: đọc [bản soát xét](../tools/vidkit/docs/reviews/2026-11_design-and-performance.md) (3 lỗi, 9 điểm yếu thiết kế, 5 điểm nghẽn tốc độ, có số đo) và [EPIC-016](../Tasks/epics/EPIC-016_vidkit-refactor-design-and-speed/README.md) (14 task), rồi cho bắt đầu (D-134) | Bắt đầu ngay từ EPIC-016A và B; hoặc đổi thứ tự; hoặc hoãn tới sau video đang làm | Bắt đầu A và B ngay: hai task này không đổi hình và sửa được hai video cũ đang không dựng lại được | 2026-11-17 |
 
 ## 2. Khoảng cách tới video thử đầu tiên
 1 video thử đã đăng.
 - Epic De-risk trên bảng: [EPIC-006](../Tasks/epics/EPIC-006_derisk-museum-object-stories/README.md) (🟡 In progress (video 01 đã đăng YouTube, TikTok)); [EPIC-008](../Tasks/epics/EPIC-008_derisk-software-engineering-thinking/README.md) (⏸ Tạm dừng (D-085, 2026-11-13)); [EPIC-012](../Tasks/epics/EPIC-012_derisk-vietnam-war-vietnamese-eyes/README.md) (🟡 In progress)
-- Việc chờ owner: 5 (§1).
+- Việc chờ owner: 6 (§1).
 
 ## 3. Ngách
 Nguồn: [Sổ ngách](Niches/README.md).
@@ -98,4 +99,5 @@ Nguồn: [Bảng công việc](../Tasks/README.md).
 | [EPIC-013](../Tasks/epics/EPIC-013_vidkit-niche-visual-identity/README.md) | Bản sắc hình ảnh riêng của từng ngách trong bộ công cụ dựng video (PRO-003, PRO-004) | 🟡 In progress | Đã xong EPIC-013A, B, C, D, E, F; dừng ở F theo chỉ đạo (G/H thuộc về phiên ngách); EPIC-013H đang làm: gói AMN-13 đã ghi giá trị, mười hai khung thử chờ owner xem |
 | [EPIC-014](../Tasks/epics/EPIC-014_vidkit-build-acceleration/README.md) | Tăng tốc dựng video trong `vidkit` (bộ nhớ đệm, thư viện tăng tốc, mã hóa GPU) kèm đường lùi thuần CPU cho Linux và máy Windows không có card rời (D-116) | ✅ Done (2026-11-15) | Xong toàn bộ 6 task con (A đến F); tăng tốc 5,9 lần |
 | [EPIC-015](../Tasks/epics/EPIC-015_video-instructions-cleanup/README.md) | Hướng dẫn làm video của trợ lý nhất quán, gọn, mỗi quy tắc một chỗ (sửa lỗi, mâu thuẫn, tách hướng dẫn, chuẩn hóa Video-Workflow) | 🟢 Done | 8/8 task con hoàn thành; Video-Workflow 3.0 và quy trình 3 cụm (D-129) |
+| [EPIC-016](../Tasks/epics/EPIC-016_vidkit-refactor-design-and-speed/README.md) | Tái cấu trúc `vidkit`: sửa lỗi, làm chắc thiết kế và tăng tốc dựng ở khổ thật, hình không đổi (D-134) | 🔵 Planned (14 task con, chưa sửa mã) | Owner đọc bản soát xét và cho bắt đầu; rồi EPIC-016A (lệnh đo và mốc trên máy owner) và EPIC-016B (sửa ba lỗi) |
 | [EPIC-009](../Tasks/epics/EPIC-009_vidkit-video-toolkit/README.md) | Bộ công cụ dựng video `vidkit`: walking skeleton trước, rồi từng mô-đun | 🔵 Planned (26 task: X-Y-Z skeleton, A đến L thiết kế, M đến W cài đặt) | EPIC-009X: thiết kế lát cắt walking skeleton |
