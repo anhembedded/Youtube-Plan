@@ -2,9 +2,9 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.1 (2026-11-17): chép từ kịch bản [S2_script_vi.md](S2_script_vi.md) bản 0.4, mỗi cảnh một đoạn văn liền |
+| Version | 0.2 (2026-11-17): chép lại từ [S2_script_vi.md](S2_script_vi.md) bản 0.5 sau lượt sửa văn · 0.1: bản 0.4, mỗi cảnh một đoạn văn liền |
 | Status | Bản đọc để owner review; **không phải nguồn gốc**: khi khác nhau thì [S2_script_vi.md](S2_script_vi.md) (mục 4) đúng. Chưa đọc to, chưa qua kiểm độc lập |
-| Độ dài | 48 đoạn, 1932 chữ; ước tính khoảng 12:10 (chưa đo) |
+| Độ dài | 48 đoạn, 1912 chữ; ước tính khoảng 12:10 (chưa đo) |
 
 ## At a glance
 | | |
@@ -41,13 +41,13 @@ Bởi bức tranh trước mắt thực ra không phải là một bức tranh. 
 Và cuộn lụa ấy lại chỉ là một phần trong bộ tranh gồm mười hai cuộn. Nói cách khác, thứ chúng ta đang nhìn chỉ là một khoảnh khắc ngắn ngủi trong một câu chuyện khổng lồ. Một câu chuyện được kể bằng lụa. Bằng mực. Và bằng quyền lực.
 
 <!-- SC-9 -->
-Ngày nay, cuộn tranh nằm cách nơi nó mô tả hơn mười nghìn cây số. Từ năm một nghìn chín trăm bảy mươi chín, nó thuộc bộ sưu tập của Bảo tàng Metropolitan ở New York.
+Ngày nay, cuộn tranh nằm cách nơi nó mô tả hơn mười nghìn cây số. Từ năm một nghìn chín trăm bảy mươi chín, nó thuộc bộ sưu tập của Bảo tàng Metropolitan ở New York. Nhưng nó không nằm một mình ở đó. Bảo tàng còn giữ hai cuộn của một bộ tranh khác, vẽ về một vị hoàng đế khác.
 
 <!-- SC-10 -->
 Theo hồ sơ bảo tàng, tác phẩm cao khoảng sáu mươi tám xăng-ti-mét, được vẽ bằng mực và màu trên lụa, được ghi dưới tên họa gia Vương Huy, với niên đại khoảng năm một nghìn sáu trăm chín mươi tám.
 
 <!-- SC-11 -->
-Nhưng giữa lúc nó được tạo ra và lúc nó xuất hiện ở New York là gần ba thế kỷ mà hồ sơ không để lại dấu vết nào về hành trình của nó. Chúng ta biết nó ở đâu hôm nay. Nhưng hồ sơ không cho biết nó đã đi qua những đâu để đến được đó.
+Điểm đến của cuộn tranh đã rõ. Hành trình của nó thì không. Từ lúc được vẽ tới lúc nằm ở New York là gần ba thế kỷ, và hồ sơ không để lại một dấu vết nào về những nơi nó đã đi qua.
 
 <!-- SC-12 -->
 Muốn hiểu vì sao bộ tranh này được tạo ra, phải quay lại năm một nghìn sáu trăm tám mươi chín. Đó là lần thứ hai Khang Hy tuần phương Nam.
@@ -59,10 +59,10 @@ Theo tạp chí Humanities, hành trình kéo dài bảy mươi hai ngày. Đoà
 Hơn ba nghìn cây số. Ngày nay, đó chỉ là một con số. Nhưng vào cuối thế kỷ mười bảy, đó là cả một thế giới trải dài dưới vó ngựa, cánh buồm và những con đường thủy.
 
 <!-- SC-15 -->
-Người đời sau thường gọi đây là một chuyến tuần du. Nhưng đối với triều đình nhà Thanh, ý nghĩa của nó lớn hơn thế.
+Người đời sau gọi đó là một chuyến tuần du. Nhưng với triều đình nhà Thanh, nó là nhiều hơn thế.
 
 <!-- SC-16 -->
-Một học giả từng mô tả những chuyến tuần phương Nam như một phần trong chiến lược củng cố quyền cai trị của triều đại Mãn Thanh. Nói cách khác. Đây không chỉ là một cuộc hành trình. Mà còn là một thông điệp. Và chính cuộn tranh này là một phần của thông điệp đó.
+Một học giả đọc những chuyến đi này như một phần của chiến lược củng cố quyền cai trị của người Mãn. Một chuyến đi không chỉ để tới nơi. Mà để được nhìn thấy đang tới. Và cuộn tranh này giữ lại đúng khoảnh khắc được nhìn thấy ấy.
 
 <!-- SC-17 -->
 Khi mở cuộn tranh từ bên phải, theo cách người đương thời từng làm, người xem gần như bước vào hành trình của nhà vua. Những dòng chữ đầu tiên hiện ra.
@@ -77,19 +77,19 @@ Mọi thứ xuất hiện chậm rãi. Từng đoạn một. Không giống như
 Càng mở. Người xem càng đi xa. Thành quách dần lùi lại phía sau. Làng mạc hiện ra. Ruộng đồng trải rộng. Những cây cầu nối tiếp nhau qua sông ngòi và kênh rạch. Rồi ở phía xa, trên đường chân trời, xuất hiện một ngọn núi.
 
 <!-- SC-21 -->
-Đó là Thái Sơn. Một trong những ngọn núi linh thiêng nổi tiếng nhất Trung Hoa. Theo dự án nghiên cứu của Metropolitan và Đại học Columbia, phần cuối của cuộn tranh tập trung vào nơi này.
+Đó là Thái Sơn. Một trong những ngọn núi linh thiêng nhất Trung Hoa. Dự án nghiên cứu của Metropolitan và Đại học Columbia kể rằng cuộn tranh khép lại ở chính nơi này.
 
 <!-- SC-22 -->
 Những ngôi chùa. Những cổng nhiều lớp. Những con đường uốn quanh sườn núi. Ở chân núi, một nhóm người tụ tập quanh một bàn lễ. Tất cả đều gợi cảm giác rằng một nghi lễ trọng đại sắp diễn ra.
 
 <!-- SC-23 -->
-Nhưng điều thú vị là, theo dự án nghiên cứu ấy, Khang Hy không thực sự tiến hành nghi lễ tế núi tại đây. Vậy tại sao chuyến thăm ấy lại được đặt ở phần kết? Có lẽ bởi điều quan trọng không nằm ở việc nghi lễ có diễn ra hay không. Mà nằm ở việc hình ảnh ấy được lựa chọn để khép lại toàn bộ câu chuyện.
+Nhưng có một điều lạ. Khang Hy không thực sự tế núi tại đây. Vậy vì sao chuyến thăm ấy lại được đặt ở phần kết? Có lẽ bởi điều quan trọng không nằm ở việc nghi lễ có diễn ra hay không. Mà nằm ở việc hình ảnh ấy được lựa chọn để khép lại toàn bộ câu chuyện.
 
 <!-- SC-24 -->
 Và đó cũng là lúc một câu hỏi khác xuất hiện. Ai đã tạo nên tất cả những hình ảnh này?
 
 <!-- SC-25 -->
-Theo bài viết trên Humanities, người chịu trách nhiệm chính cho bộ tranh là họa gia Vương Huy. Nhưng nhiều khả năng ông chưa từng đi cùng đoàn xa giá. Thay vào đó, ông tái dựng toàn bộ hành trình từ nhật ký triều đình, bản đồ và lời kể của những người tham gia chuyến đi.
+Bài viết trên Humanities kể rằng người chịu trách nhiệm chính cho bộ tranh là họa gia Vương Huy. Nhưng nhiều khả năng ông chưa từng đi cùng đoàn xa giá. Ông dựng lại cả hành trình từ nhật ký triều đình, bản đồ và lời kể của những người đã đi.
 
 <!-- SC-26 -->
 Đó là một chi tiết đáng suy nghĩ. Bởi Vương Huy không đơn thuần ghi lại những gì mình nhìn thấy. Ông đang tái tạo một hành trình mà bản thân chưa từng chứng kiến. Hay chính xác hơn. Ông đang tái tạo hình ảnh về một hành trình mà triều đình muốn lưu lại cho hậu thế.
@@ -101,7 +101,7 @@ Công việc ấy kéo dài khoảng tám năm. Trước tiên là những bản
 Chỉ sau khi được phê chuẩn, lụa và các loại màu khoáng quý mới được cấp phát để hoàn thiện bản chính.
 
 <!-- SC-29 -->
-Và ngay cả khi tên Vương Huy xuất hiện trên hồ sơ, dự án nghiên cứu của Metropolitan và Columbia cho rằng rất nhiều phần trong bộ tranh thực tế được thực hiện bởi cả một nhóm họa sĩ cung đình. Nguồn không nêu tên họ.
+Và tên Vương Huy trên hồ sơ không phải là cả câu chuyện. Dự án của Metropolitan và Columbia cho rằng rất nhiều phần của bộ tranh do cả một nhóm họa sĩ cung đình vẽ. Nguồn không nêu tên họ.
 
 <!-- SC-30 -->
 Khi hoàn thành, bộ tranh không được trưng bày cho công chúng. Không được phổ biến rộng rãi. Không được đem ra triển lãm. Nó được lưu giữ trong kho dành riêng cho bản đồ và chân dung hoàng đế. Gần như không ai được nhìn thấy. Thứ được tạo ra để ca ngợi quyền lực hoàng đế lại tồn tại phần lớn cuộc đời mình trong im lặng.

@@ -3,7 +3,7 @@
 | Field | Value |
 | :--- | :--- |
 | Version | 0.1 (2026-11-17) |
-| Status | **Đề xuất, chưa áp dụng.** Kịch bản [S2_script_vi.md](S2_script_vi.md) bản 0.4 giữ nguyên cho tới khi owner chọn từng mục |
+| Status | **Đã áp dụng cả năm mục P1 đến P5** vào [S2_script_vi.md](S2_script_vi.md) bản 0.5 (owner: "lấy hết", chat 2026-11-17) |
 | Nguồn của đề xuất | Bài review owner mang về (chat 2026-11-17) và duyệt hướng sửa: giảm nêu nguồn bằng lời, văn giàu hình ảnh hơn, gieo ba cuộn từ sớm, tăng motif; không thêm dữ kiện |
 
 ## At a glance
@@ -11,8 +11,8 @@
 | :--- | :--- |
 | Là gì | Năm chỗ sửa, mỗi chỗ có bản hiện tại, bản đề xuất và rủi ro dữ kiện; owner chọn "lấy" hoặc "giữ" từng chỗ |
 | Không làm | Không thêm dữ kiện mới; không đổi mã cảnh; không tách thành hai video (D-104) |
-| Chờ | Owner chọn từng mục P1 đến P5 |
-| Tiếp theo | Áp các mục được chọn vào `S2_script_vi.md` (và `S2_voice-text_vi.md`), nâng bản 0.5 |
+| Chờ | Không |
+| Tiếp theo | Owner đọc to bản 0.5 và gạch |
 
 **Motif đã gieo từ đầu:** ở SC-2, ba thứ "Không phải cổng thành. Không phải cây cầu đá. Cũng không phải đoàn tùy tùng" chính là ba thứ quay lại ở cuộn sáu (SC-45: "Cổng thành. Cầu đá. Đoàn kỵ mã. Ta đã thấy cả ba ở Tế Nam"). Chiếc lọng vàng ở SC-1, SC-3 quay lại ở SC-39. Mục P1 chỉ thêm một nhịp cho người xem biết sớm rằng còn hai cuộn nữa.
 
