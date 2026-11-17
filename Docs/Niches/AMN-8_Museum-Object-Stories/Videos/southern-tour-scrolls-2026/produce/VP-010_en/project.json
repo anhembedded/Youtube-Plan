@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "VP-010",
+  "name": "southern-tour-scrolls-2026-long-en",
+  "niche": "AMN-8",
+  "lang": "en",
+  "composition": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30
+  },
+  "inputs": {
+    "script": "../../en/S2_script_en.md",
+    "voice": "../../en/clips/long/voice_en_long.wav",
+    "subtitles": "../../en/clips/long/subtitles_en_long.srt",
+    "images": "../../images",
+    "sounds": "repo:Docs/Resources/Audio/SFX",
+    "register": "../../Asset-Register.md"
+  },
+  "output": "build"
+}

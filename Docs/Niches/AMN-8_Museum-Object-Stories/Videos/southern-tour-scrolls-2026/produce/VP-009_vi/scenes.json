@@ -30,7 +30,7 @@
  "scenes": [
   {
    "name": "SC-1",
-   "source": "Image: The Metropolitan Museum of Art · 1979.5a–d",
+   "source": "Ảnh: The Metropolitan Museum of Art · 1979.5a–d",
    "cameras": {
     "a": {
      "picture": "VA-03",
@@ -60,7 +60,7 @@
   },
   {
    "name": "SC-2",
-   "source": "Image: The Metropolitan Museum of Art · 1979.5a–d",
+   "source": "Ảnh: The Metropolitan Museum of Art · 1979.5a–d",
    "cameras": {
     "a": {
      "picture": "VA-03",
@@ -102,7 +102,7 @@
   },
   {
    "name": "SC-3",
-   "source": "Image: The Metropolitan Museum of Art · 1979.5a–d",
+   "source": "Ảnh: The Metropolitan Museum of Art · 1979.5a–d",
    "cameras": {
     "a": {
      "picture": "VA-03",
@@ -152,7 +152,7 @@
   },
   {
    "name": "SC-4",
-   "source": "Image: The Metropolitan Museum of Art · 1979.5a–d · Original graphic",
+   "source": "Ảnh: The Metropolitan Museum of Art · 1979.5a–d · Original graphic",
    "cameras": {
     "a": {
      "picture": "VA-03",
@@ -232,7 +232,7 @@
   },
   {
    "name": "SC-5",
-   "source": "Image: The Metropolitan Museum of Art · 1979.5a–d",
+   "source": "Ảnh: The Metropolitan Museum of Art · 1979.5a–d",
    "cameras": {
     "a": {
      "picture": "VA-01",
@@ -383,7 +383,7 @@
   },
   {
    "name": "SC-8",
-   "source": "Original graphic · Image: The Metropolitan Museum of Art · 1979.5a–d",
+   "source": "Original graphic · Ảnh: The Metropolitan Museum of Art · 1979.5a–d",
    "cameras": {
     "a": {
      "picture": "VA-05",
@@ -448,7 +448,7 @@
   },
   {
    "name": "SC-9",
-   "source": "Image: The Metropolitan Museum of Art · 1979.5a–d",
+   "source": "Ảnh: The Metropolitan Museum of Art · 1979.5a–d",
    "cameras": {
     "a": {
      "picture": "VA-01",
@@ -489,7 +489,7 @@
   },
   {
    "name": "SC-10",
-   "source": "Image: The Metropolitan Museum of Art · 1979.5a–d",
+   "source": "Ảnh: The Metropolitan Museum of Art · 1979.5a–d",
    "cameras": {
     "a": {
      "picture": "VA-41",
@@ -575,7 +575,7 @@
   },
   {
    "name": "SC-11",
-   "source": "Image: The Metropolitan Museum of Art · 1979.5a–d",
+   "source": "Ảnh: The Metropolitan Museum of Art · 1979.5a–d",
    "cameras": {
     "a": {
      "picture": "VA-30",
@@ -605,7 +605,7 @@
   },
   {
    "name": "SC-12",
-   "source": "Image: The Metropolitan Museum of Art · 1979.5a–d",
+   "source": "Ảnh: The Metropolitan Museum of Art · 1979.5a–d",
    "cameras": {
     "a": {
      "picture": "VA-30",
@@ -640,7 +640,7 @@
   },
   {
    "name": "SC-13",
-   "source": "Image: The Metropolitan Museum of Art · 1979.5a–d",
+   "source": "Ảnh: The Metropolitan Museum of Art · 1979.5a–d",
    "cameras": {
     "a": {
      "picture": "VA-30",
@@ -676,7 +676,7 @@
   },
   {
    "name": "SC-14",
-   "source": "Image: The Metropolitan Museum of Art · 1979.5a–d",
+   "source": "Ảnh: The Metropolitan Museum of Art · 1979.5a–d",
    "cameras": {
     "a": {
      "picture": "VA-30",
@@ -706,7 +706,7 @@
   },
   {
    "name": "SC-15",
-   "source": "Image: The Metropolitan Museum of Art · 1979.5a–d",
+   "source": "Ảnh: The Metropolitan Museum of Art · 1979.5a–d",
    "cameras": {
     "a": {
      "picture": "VA-03",
@@ -771,7 +771,7 @@
   },
   {
    "name": "SC-17",
-   "source": "Original graphic · Image: The Metropolitan Museum of Art · 1979.5a–d",
+   "source": "Original graphic · Ảnh: The Metropolitan Museum of Art · 1979.5a–d",
    "cameras": {
     "a": {
      "picture": "VA-05",
@@ -917,7 +917,7 @@
   },
   {
    "name": "SC-19",
-   "source": "Image: The Metropolitan Museum of Art · 1979.5a–d",
+   "source": "Ảnh: The Metropolitan Museum of Art · 1979.5a–d",
    "cameras": {
     "a": {
      "picture": "VA-03",
@@ -947,7 +947,7 @@
   },
   {
    "name": "SC-20",
-   "source": "Image: The Metropolitan Museum of Art · 1979.5a–d",
+   "source": "Ảnh: The Metropolitan Museum of Art · 1979.5a–d",
    "cameras": {
     "a": {
      "picture": "VA-03",
@@ -977,7 +977,7 @@
   },
   {
    "name": "SC-21",
-   "source": "Image: The Metropolitan Museum of Art · 1979.5a–d",
+   "source": "Ảnh: The Metropolitan Museum of Art · 1979.5a–d",
    "cameras": {
     "a": {
      "picture": "VA-03",
@@ -1007,7 +1007,7 @@
   },
   {
    "name": "SC-22",
-   "source": "Image: The Metropolitan Museum of Art · 1979.5a–d",
+   "source": "Ảnh: The Metropolitan Museum of Art · 1979.5a–d",
    "cameras": {
     "a": {
      "picture": "VA-04",
@@ -1037,7 +1037,7 @@
   },
   {
    "name": "SC-23",
-   "source": "Image: The Metropolitan Museum of Art · 1979.5a–d",
+   "source": "Ảnh: The Metropolitan Museum of Art · 1979.5a–d",
    "cameras": {
     "a": {
      "picture": "VA-04",
@@ -1067,7 +1067,7 @@
   },
   {
    "name": "SC-24",
-   "source": "Image: The Metropolitan Museum of Art · 1979.5a–d · Image: The Metropolitan Museum of Art · 1984.16a–c · Image: The Metropolitan Museum of Art · 1988.350a–d",
+   "source": "Ảnh: The Metropolitan Museum of Art · 1979.5a–d · Ảnh: The Metropolitan Museum of Art · 1984.16a–c · Ảnh: The Metropolitan Museum of Art · 1988.350a–d",
    "cameras": {
     "a": {
      "picture": "VA-04",
@@ -1194,7 +1194,7 @@
   },
   {
    "name": "SC-25",
-   "source": "Image: The Metropolitan Museum of Art · 1984.16a–c",
+   "source": "Ảnh: The Metropolitan Museum of Art · 1984.16a–c",
    "cameras": {
     "a": {
      "picture": "VA-09",
@@ -1230,7 +1230,7 @@
   },
   {
    "name": "SC-26",
-   "source": "Image: The Metropolitan Museum of Art · 1988.350a–d · Image: The Metropolitan Museum of Art · 1979.5a–d",
+   "source": "Ảnh: The Metropolitan Museum of Art · 1988.350a–d · Ảnh: The Metropolitan Museum of Art · 1979.5a–d",
    "cameras": {
     "a": {
      "picture": "VA-12",
@@ -1316,7 +1316,7 @@
   },
   {
    "name": "SC-27",
-   "source": "Image: The Metropolitan Museum of Art · 1979.5a–d · Image: The Metropolitan Museum of Art · 1984.16a–c · Image: The Metropolitan Museum of Art · 1988.350a–d",
+   "source": "Ảnh: The Metropolitan Museum of Art · 1979.5a–d · Ảnh: The Metropolitan Museum of Art · 1984.16a–c · Ảnh: The Metropolitan Museum of Art · 1988.350a–d",
    "cameras": {
     "a": {
      "picture": "VA-03",
@@ -1402,7 +1402,7 @@
   },
   {
    "name": "SC-28",
-   "source": "Image: The Metropolitan Museum of Art · 1979.5a–d",
+   "source": "Ảnh: The Metropolitan Museum of Art · 1979.5a–d",
    "cameras": {
     "a": {
      "picture": "VA-30",
@@ -1432,7 +1432,7 @@
   },
   {
    "name": "SC-29",
-   "source": "Original graphic · Image: The Metropolitan Museum of Art · 1979.5a–d",
+   "source": "Original graphic · Ảnh: The Metropolitan Museum of Art · 1979.5a–d",
    "cameras": {
     "a": {
      "picture": "VA-05",
@@ -1518,7 +1518,7 @@
   },
   {
    "name": "SC-30",
-   "source": "Image: The Metropolitan Museum of Art · 1979.5a–d",
+   "source": "Ảnh: The Metropolitan Museum of Art · 1979.5a–d",
    "cameras": {
     "a": {
      "picture": "VA-01",
@@ -1548,7 +1548,7 @@
   },
   {
    "name": "SC-31",
-   "source": "Image: The Metropolitan Museum of Art · 1979.5a–d",
+   "source": "Ảnh: The Metropolitan Museum of Art · 1979.5a–d",
    "cameras": {
     "a": {
      "picture": "VA-01",
@@ -1589,7 +1589,7 @@
   },
   {
    "name": "SC-32",
-   "source": "Image: The Metropolitan Museum of Art · 1979.5a–d",
+   "source": "Ảnh: The Metropolitan Museum of Art · 1979.5a–d",
    "cameras": {
     "a": {
      "picture": "VA-01",

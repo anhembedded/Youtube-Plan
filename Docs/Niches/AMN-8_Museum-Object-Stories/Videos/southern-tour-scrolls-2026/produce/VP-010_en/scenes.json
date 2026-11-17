@@ -1,0 +1,1658 @@
+{
+ "lang": "en",
+ "tail": 4.0,
+ "join": {
+  "fx": "FX-11",
+  "seconds": 0.5
+ },
+ "pictures": {
+  "VA-01": "VA-01_kangxi-scroll3-1979.5-full-scroll-half-res.jpg",
+  "VA-03": "VA-03_kangxi-scroll3-1979.5-jinan-wall-detail.jpg",
+  "VA-04": "VA-04_kangxi-scroll3-1979.5-lacquer-box-and-roll.jpg",
+  "VA-09": "VA-09_qianlong-scroll4-1984.16-umbrella-detail.jpg",
+  "VA-12": "VA-12_qianlong-scroll6-1988.350-gate-procession.jpg",
+  "VA-13": "VA-13_qianlong-scroll4-1984.16-boats-wide.jpg",
+  "VA-30": "VA-30_kangxi-scroll3-1979.5-mount-tai-finale-hires.jpg",
+  "VA-31": "VA-31_kangxi-scroll3-1979.5-overview-strip.jpg",
+  "VA-32": "VA-32_qianlong-scroll6-1988.350-overview-strip-a.jpg",
+  "VA-41": "VA-41_kangxi-scroll3-1979.5-village-market-tile.jpg",
+  "VA-42": "VA-42_kangxi-scroll3-1979.5-stone-arch-bridge-tile.jpg",
+  "VA-43": "VA-43_kangxi-scroll3-1979.5-town-tile.jpg",
+  "VA-05": "VA-05_map-route-1689_step7.jpg",
+  "VA-05b": "VA-05_map-route-1689_step2.jpg",
+  "VA-05c": "VA-05_map-route-1689_step4.jpg",
+  "VA-05d": "VA-05_map-route-1689_step6.jpg",
+  "VA-06": "VA-06_process-plates_step3.jpg",
+  "VA-06b": "VA-06_process-plates_step1.jpg",
+  "VA-06c": "VA-06_process-plates_step2.jpg"
+ },
+ "sound_levels": {},
+ "scenes": [
+  {
+   "name": "SC-1",
+   "source": "Image: The Metropolitan Museum of Art · 1979.5a–d",
+   "cameras": {
+    "a": {
+     "picture": "VA-03",
+     "keys": [
+      {
+       "t": 0,
+       "x": 2300,
+       "y": 760,
+       "w": 1600
+      },
+      {
+       "t": "end",
+       "x": 2283,
+       "y": 690,
+       "w": 900
+      }
+     ]
+    }
+   },
+   "layers": [
+    {
+     "fx": "FX-02",
+     "picture": "VA-03",
+     "camera": "a"
+    }
+   ]
+  },
+  {
+   "name": "SC-2",
+   "source": "Image: The Metropolitan Museum of Art · 1979.5a–d",
+   "cameras": {
+    "a": {
+     "picture": "VA-03",
+     "keys": [
+      {
+       "t": 0,
+       "x": 2283,
+       "y": 690,
+       "w": 900
+      },
+      {
+       "t": 2.5,
+       "x": 1650,
+       "y": 800,
+       "w": 1500
+      },
+      {
+       "t": 5,
+       "x": 1000,
+       "y": 1350,
+       "w": 1500
+      },
+      {
+       "t": "end",
+       "x": 2283,
+       "y": 690,
+       "w": 1700
+      }
+     ]
+    }
+   },
+   "layers": [
+    {
+     "fx": "FX-02",
+     "picture": "VA-03",
+     "camera": "a"
+    }
+   ]
+  },
+  {
+   "name": "SC-3",
+   "source": "Image: The Metropolitan Museum of Art · 1979.5a–d",
+   "cameras": {
+    "a": {
+     "picture": "VA-03",
+     "keys": [
+      {
+       "t": 0,
+       "x": 2283,
+       "y": 690,
+       "w": 1100
+      },
+      {
+       "t": "end",
+       "x": 2283,
+       "y": 690,
+       "w": 1000
+      }
+     ]
+    }
+   },
+   "layers": [
+    {
+     "fx": "FX-02",
+     "picture": "VA-03",
+     "camera": "a"
+    },
+    {
+     "fx": "FX-03",
+     "camera": "a",
+     "box": [
+      2150,
+      600,
+      2420,
+      780
+     ],
+     "dim": 0.45,
+     "span": [
+      0.5,
+      "end"
+     ]
+    }
+   ],
+   "title": {
+    "text": "KANGXI",
+    "at": 1.0,
+    "size": 44
+   }
+  },
+  {
+   "name": "SC-4",
+   "source": "Image: The Metropolitan Museum of Art · 1979.5a–d · Original graphic",
+   "cameras": {
+    "a": {
+     "picture": "VA-03",
+     "keys": [
+      {
+       "t": 0,
+       "x": 2283,
+       "y": 690,
+       "w": 900
+      },
+      {
+       "t": "end",
+       "x": 2283,
+       "y": 900,
+       "w": 1800
+      }
+     ]
+    },
+    "b": {
+     "picture": "VA-01",
+     "keys": [
+      {
+       "t": 0,
+       "x": 24032,
+       "y": 714,
+       "w": 2540
+      },
+      {
+       "t": "end",
+       "x": 14062,
+       "y": 714,
+       "w": 28125
+      }
+     ]
+    }
+   },
+   "layers": [
+    {
+     "fx": "FX-02",
+     "picture": "VA-03",
+     "camera": "a",
+     "span": [
+      0,
+      2
+     ]
+    },
+    {
+     "fx": "FX-02",
+     "picture": "VA-01",
+     "camera": "b",
+     "span": [
+      2,
+      "end"
+     ],
+     "backdrop": [
+      10,
+      10,
+      10
+     ]
+    },
+    {
+     "fx": "FX-04",
+     "camera": "b",
+     "box": [
+      0,
+      0,
+      28125,
+      1429
+     ],
+     "label": "13.9 m",
+     "span": [
+      7,
+      "end"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "SC-5",
+   "source": "Image: The Metropolitan Museum of Art · 1979.5a–d",
+   "cameras": {
+    "a": {
+     "picture": "VA-01",
+     "keys": [
+      {
+       "t": 0,
+       "x": 14062,
+       "y": 714,
+       "w": 28125
+      },
+      {
+       "t": "end",
+       "x": 26855,
+       "y": 714,
+       "w": 2540
+      }
+     ]
+    }
+   },
+   "layers": [
+    {
+     "fx": "FX-02",
+     "picture": "VA-01",
+     "camera": "a",
+     "backdrop": [
+      10,
+      10,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "name": "SC-6",
+   "source": "Original graphic",
+   "cameras": {
+    "a": {
+     "picture": "VA-05b",
+     "keys": [
+      {
+       "t": 0,
+       "x": 960,
+       "y": 540,
+       "w": 1920
+      },
+      {
+       "t": "end",
+       "x": 960,
+       "y": 540,
+       "w": 1920
+      }
+     ]
+    },
+    "b": {
+     "picture": "VA-05c",
+     "keys": [
+      {
+       "t": 0,
+       "x": 960,
+       "y": 540,
+       "w": 1920
+      },
+      {
+       "t": "end",
+       "x": 960,
+       "y": 540,
+       "w": 1920
+      }
+     ]
+    },
+    "c": {
+     "picture": "VA-05d",
+     "keys": [
+      {
+       "t": 0,
+       "x": 960,
+       "y": 540,
+       "w": 1920
+      },
+      {
+       "t": "end",
+       "x": 960,
+       "y": 540,
+       "w": 1920
+      }
+     ]
+    }
+   },
+   "layers": [
+    {
+     "fx": "FX-02",
+     "picture": "VA-05b",
+     "camera": "a",
+     "span": [
+      0,
+      2
+     ]
+    },
+    {
+     "fx": "FX-02",
+     "picture": "VA-05c",
+     "camera": "b",
+     "span": [
+      2,
+      6
+     ]
+    },
+    {
+     "fx": "FX-02",
+     "picture": "VA-05d",
+     "camera": "c",
+     "span": [
+      6,
+      "end"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "SC-7",
+   "source": "Original graphic",
+   "cameras": {
+    "a": {
+     "picture": "VA-05",
+     "keys": [
+      {
+       "t": 0,
+       "x": 960,
+       "y": 540,
+       "w": 1920
+      },
+      {
+       "t": "end",
+       "x": 960,
+       "y": 540,
+       "w": 1920
+      }
+     ]
+    }
+   },
+   "layers": [
+    {
+     "fx": "FX-02",
+     "picture": "VA-05",
+     "camera": "a"
+    }
+   ]
+  },
+  {
+   "name": "SC-8",
+   "source": "Original graphic · Image: The Metropolitan Museum of Art · 1979.5a–d",
+   "cameras": {
+    "a": {
+     "picture": "VA-05",
+     "keys": [
+      {
+       "t": 0,
+       "x": 960,
+       "y": 540,
+       "w": 1920
+      },
+      {
+       "t": "end",
+       "x": 960,
+       "y": 540,
+       "w": 1920
+      }
+     ]
+    },
+    "b": {
+     "picture": "VA-01",
+     "keys": [
+      {
+       "t": 0,
+       "x": 14062,
+       "y": 714,
+       "w": 28125
+      },
+      {
+       "t": "end",
+       "x": 14062,
+       "y": 714,
+       "w": 28125
+      }
+     ]
+    }
+   },
+   "layers": [
+    {
+     "fx": "FX-02",
+     "picture": "VA-05",
+     "camera": "a",
+     "span": [
+      0,
+      4
+     ]
+    },
+    {
+     "fx": "FX-02",
+     "picture": "VA-01",
+     "camera": "b",
+     "span": [
+      4,
+      "end"
+     ],
+     "backdrop": [
+      10,
+      10,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "name": "SC-9",
+   "source": "Image: The Metropolitan Museum of Art · 1979.5a–d",
+   "cameras": {
+    "a": {
+     "picture": "VA-01",
+     "keys": [
+      {
+       "t": 0,
+       "x": 26855,
+       "y": 714,
+       "w": 2540
+      },
+      {
+       "t": "end",
+       "x": 24100,
+       "y": 714,
+       "w": 2540
+      }
+     ],
+     "ease": "linear"
+    }
+   },
+   "layers": [
+    {
+     "fx": "FX-02",
+     "picture": "VA-01",
+     "camera": "a"
+    },
+    {
+     "fx": "FX-23",
+     "camera": "a",
+     "picture": "VA-01",
+     "labels": [
+      "MOUNT TAI",
+      "JINAN"
+     ],
+     "top": 0.13
+    }
+   ]
+  },
+  {
+   "name": "SC-10",
+   "source": "Image: The Metropolitan Museum of Art · 1979.5a–d",
+   "cameras": {
+    "a": {
+     "picture": "VA-41",
+     "keys": [
+      {
+       "t": 0,
+       "x": 2000,
+       "y": 1380,
+       "w": 4000
+      },
+      {
+       "t": "end",
+       "x": 2300,
+       "y": 1380,
+       "w": 3500
+      }
+     ]
+    },
+    "b": {
+     "picture": "VA-42",
+     "keys": [
+      {
+       "t": 0,
+       "x": 2000,
+       "y": 1380,
+       "w": 4000
+      },
+      {
+       "t": "end",
+       "x": 1900,
+       "y": 1380,
+       "w": 3400
+      }
+     ]
+    },
+    "c": {
+     "picture": "VA-43",
+     "keys": [
+      {
+       "t": 0,
+       "x": 2000,
+       "y": 1380,
+       "w": 4000
+      },
+      {
+       "t": "end",
+       "x": 2200,
+       "y": 1380,
+       "w": 3400
+      }
+     ]
+    }
+   },
+   "layers": [
+    {
+     "fx": "FX-02",
+     "picture": "VA-41",
+     "camera": "a",
+     "span": [
+      0,
+      11
+     ]
+    },
+    {
+     "fx": "FX-02",
+     "picture": "VA-42",
+     "camera": "b",
+     "span": [
+      11,
+      22
+     ]
+    },
+    {
+     "fx": "FX-02",
+     "picture": "VA-43",
+     "camera": "c",
+     "span": [
+      22,
+      "end"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "SC-11",
+   "source": "Image: The Metropolitan Museum of Art · 1979.5a–d",
+   "cameras": {
+    "a": {
+     "picture": "VA-30",
+     "keys": [
+      {
+       "t": 0,
+       "x": 2000,
+       "y": 950,
+       "w": 3000
+      },
+      {
+       "t": "end",
+       "x": 2000,
+       "y": 950,
+       "w": 3200
+      }
+     ]
+    }
+   },
+   "layers": [
+    {
+     "fx": "FX-02",
+     "picture": "VA-30",
+     "camera": "a"
+    }
+   ]
+  },
+  {
+   "name": "SC-12",
+   "source": "Image: The Metropolitan Museum of Art · 1979.5a–d",
+   "cameras": {
+    "a": {
+     "picture": "VA-30",
+     "keys": [
+      {
+       "t": 0,
+       "x": 2000,
+       "y": 950,
+       "w": 3200
+      },
+      {
+       "t": "end",
+       "x": 2000,
+       "y": 950,
+       "w": 3000
+      }
+     ]
+    }
+   },
+   "layers": [
+    {
+     "fx": "FX-02",
+     "picture": "VA-30",
+     "camera": "a"
+    }
+   ],
+   "title": {
+    "text": "FENG SHAN",
+    "at": 3.0,
+    "size": 44
+   }
+  },
+  {
+   "name": "SC-13",
+   "source": "Image: The Metropolitan Museum of Art · 1979.5a–d",
+   "cameras": {
+    "a": {
+     "picture": "VA-30",
+     "keys": [
+      {
+       "t": 0,
+       "x": 2000,
+       "y": 950,
+       "w": 3000
+      },
+      {
+       "t": 5,
+       "x": 1900,
+       "y": 1100,
+       "w": 2200
+      },
+      {
+       "t": "end",
+       "x": 1700,
+       "y": 1340,
+       "w": 1800
+      }
+     ]
+    }
+   },
+   "layers": [
+    {
+     "fx": "FX-02",
+     "picture": "VA-30",
+     "camera": "a"
+    }
+   ]
+  },
+  {
+   "name": "SC-14",
+   "source": "Image: The Metropolitan Museum of Art · 1979.5a–d",
+   "cameras": {
+    "a": {
+     "picture": "VA-30",
+     "keys": [
+      {
+       "t": 0,
+       "x": 2000,
+       "y": 950,
+       "w": 3200
+      },
+      {
+       "t": "end",
+       "x": 2000,
+       "y": 950,
+       "w": 3200
+      }
+     ]
+    }
+   },
+   "layers": [
+    {
+     "fx": "FX-02",
+     "picture": "VA-30",
+     "camera": "a"
+    }
+   ]
+  },
+  {
+   "name": "SC-15",
+   "source": "Image: The Metropolitan Museum of Art · 1979.5a–d",
+   "cameras": {
+    "a": {
+     "picture": "VA-03",
+     "keys": [
+      {
+       "t": 0,
+       "x": 500,
+       "y": 1750,
+       "w": 1300
+      },
+      {
+       "t": "end",
+       "x": 700,
+       "y": 1750,
+       "w": 1300
+      }
+     ]
+    }
+   },
+   "layers": [
+    {
+     "fx": "FX-02",
+     "picture": "VA-03",
+     "camera": "a"
+    }
+   ]
+  },
+  {
+   "name": "SC-16",
+   "source": "Original graphic",
+   "cameras": {
+    "a": {
+     "picture": "VA-05",
+     "keys": [
+      {
+       "t": 0,
+       "x": 960,
+       "y": 540,
+       "w": 1920
+      },
+      {
+       "t": "end",
+       "x": 960,
+       "y": 540,
+       "w": 1920
+      }
+     ]
+    }
+   },
+   "layers": [
+    {
+     "fx": "FX-02",
+     "picture": "VA-05",
+     "camera": "a"
+    }
+   ],
+   "title": {
+    "text": "WANG HUI",
+    "at": 5.0,
+    "size": 44
+   }
+  },
+  {
+   "name": "SC-17",
+   "source": "Original graphic · Image: The Metropolitan Museum of Art · 1979.5a–d",
+   "cameras": {
+    "a": {
+     "picture": "VA-05",
+     "keys": [
+      {
+       "t": 0,
+       "x": 960,
+       "y": 540,
+       "w": 1920
+      },
+      {
+       "t": "end",
+       "x": 960,
+       "y": 540,
+       "w": 1920
+      }
+     ]
+    },
+    "b": {
+     "picture": "VA-03",
+     "keys": [
+      {
+       "t": 0,
+       "x": 1650,
+       "y": 1100,
+       "w": 2400
+      },
+      {
+       "t": "end",
+       "x": 1650,
+       "y": 1100,
+       "w": 2200
+      }
+     ]
+    }
+   },
+   "layers": [
+    {
+     "fx": "FX-02",
+     "picture": "VA-05",
+     "camera": "a",
+     "span": [
+      0,
+      8
+     ]
+    },
+    {
+     "fx": "FX-02",
+     "picture": "VA-03",
+     "camera": "b",
+     "span": [
+      8,
+      "end"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "SC-18",
+   "source": "Original graphic",
+   "cameras": {
+    "a": {
+     "picture": "VA-06b",
+     "keys": [
+      {
+       "t": 0,
+       "x": 960,
+       "y": 540,
+       "w": 1920
+      },
+      {
+       "t": "end",
+       "x": 960,
+       "y": 540,
+       "w": 1920
+      }
+     ]
+    },
+    "b": {
+     "picture": "VA-06c",
+     "keys": [
+      {
+       "t": 0,
+       "x": 960,
+       "y": 540,
+       "w": 1920
+      },
+      {
+       "t": "end",
+       "x": 960,
+       "y": 540,
+       "w": 1920
+      }
+     ]
+    },
+    "c": {
+     "picture": "VA-06",
+     "keys": [
+      {
+       "t": 0,
+       "x": 960,
+       "y": 540,
+       "w": 1920
+      },
+      {
+       "t": "end",
+       "x": 960,
+       "y": 540,
+       "w": 1920
+      }
+     ]
+    }
+   },
+   "layers": [
+    {
+     "fx": "FX-02",
+     "picture": "VA-06b",
+     "camera": "a",
+     "span": [
+      0,
+      6
+     ]
+    },
+    {
+     "fx": "FX-02",
+     "picture": "VA-06c",
+     "camera": "b",
+     "span": [
+      6,
+      12
+     ]
+    },
+    {
+     "fx": "FX-02",
+     "picture": "VA-06",
+     "camera": "c",
+     "span": [
+      12,
+      "end"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "SC-19",
+   "source": "Image: The Metropolitan Museum of Art · 1979.5a–d",
+   "cameras": {
+    "a": {
+     "picture": "VA-03",
+     "keys": [
+      {
+       "t": 0,
+       "x": 1900,
+       "y": 2040,
+       "w": 1200
+      },
+      {
+       "t": "end",
+       "x": 1900,
+       "y": 2040,
+       "w": 1150
+      }
+     ]
+    }
+   },
+   "layers": [
+    {
+     "fx": "FX-02",
+     "picture": "VA-03",
+     "camera": "a"
+    }
+   ]
+  },
+  {
+   "name": "SC-20",
+   "source": "Image: The Metropolitan Museum of Art · 1979.5a–d",
+   "cameras": {
+    "a": {
+     "picture": "VA-03",
+     "keys": [
+      {
+       "t": 0,
+       "x": 550,
+       "y": 1700,
+       "w": 900
+      },
+      {
+       "t": "end",
+       "x": 350,
+       "y": 1700,
+       "w": 900
+      }
+     ]
+    }
+   },
+   "layers": [
+    {
+     "fx": "FX-02",
+     "picture": "VA-03",
+     "camera": "a"
+    }
+   ]
+  },
+  {
+   "name": "SC-21",
+   "source": "Image: The Metropolitan Museum of Art · 1979.5a–d",
+   "cameras": {
+    "a": {
+     "picture": "VA-03",
+     "keys": [
+      {
+       "t": 0,
+       "x": 2000,
+       "y": 1400,
+       "w": 2400
+      },
+      {
+       "t": "end",
+       "x": 2000,
+       "y": 1400,
+       "w": 2200
+      }
+     ]
+    }
+   },
+   "layers": [
+    {
+     "fx": "FX-02",
+     "picture": "VA-03",
+     "camera": "a"
+    }
+   ]
+  },
+  {
+   "name": "SC-22",
+   "source": "Image: The Metropolitan Museum of Art · 1979.5a–d",
+   "cameras": {
+    "a": {
+     "picture": "VA-04",
+     "keys": [
+      {
+       "t": 0,
+       "x": 2000,
+       "y": 1500,
+       "w": 3600
+      },
+      {
+       "t": "end",
+       "x": 2000,
+       "y": 1500,
+       "w": 3000
+      }
+     ]
+    }
+   },
+   "layers": [
+    {
+     "fx": "FX-02",
+     "picture": "VA-04",
+     "camera": "a"
+    }
+   ]
+  },
+  {
+   "name": "SC-23",
+   "source": "Image: The Metropolitan Museum of Art · 1979.5a–d",
+   "cameras": {
+    "a": {
+     "picture": "VA-04",
+     "keys": [
+      {
+       "t": 0,
+       "x": 2000,
+       "y": 1500,
+       "w": 3000
+      },
+      {
+       "t": "end",
+       "x": 2000,
+       "y": 1500,
+       "w": 3400
+      }
+     ]
+    }
+   },
+   "layers": [
+    {
+     "fx": "FX-02",
+     "picture": "VA-04",
+     "camera": "a"
+    }
+   ]
+  },
+  {
+   "name": "SC-24",
+   "source": "Image: The Metropolitan Museum of Art · 1979.5a–d · Image: The Metropolitan Museum of Art · 1984.16a–c · Image: The Metropolitan Museum of Art · 1988.350a–d",
+   "cameras": {
+    "a": {
+     "picture": "VA-04",
+     "keys": [
+      {
+       "t": 0,
+       "x": 2000,
+       "y": 1500,
+       "w": 3600
+      },
+      {
+       "t": "end",
+       "x": 2000,
+       "y": 1500,
+       "w": 3300
+      }
+     ]
+    },
+    "b": {
+     "picture": "VA-31",
+     "keys": [
+      {
+       "t": 0,
+       "x": 2000,
+       "y": 101,
+       "w": 4000
+      },
+      {
+       "t": "end",
+       "x": 2000,
+       "y": 101,
+       "w": 4000
+      }
+     ]
+    },
+    "c": {
+     "picture": "VA-13",
+     "keys": [
+      {
+       "t": 0,
+       "x": 1862,
+       "y": 870,
+       "w": 3200
+      },
+      {
+       "t": "end",
+       "x": 1862,
+       "y": 870,
+       "w": 3000
+      }
+     ]
+    },
+    "d": {
+     "picture": "VA-32",
+     "keys": [
+      {
+       "t": 0,
+       "x": 2000,
+       "y": 202,
+       "w": 4000
+      },
+      {
+       "t": "end",
+       "x": 2000,
+       "y": 202,
+       "w": 4000
+      }
+     ]
+    }
+   },
+   "layers": [
+    {
+     "fx": "FX-02",
+     "picture": "VA-04",
+     "camera": "a",
+     "span": [
+      0,
+      4
+     ]
+    },
+    {
+     "fx": "FX-02",
+     "picture": "VA-31",
+     "camera": "b",
+     "span": [
+      4,
+      8
+     ],
+     "backdrop": [
+      10,
+      10,
+      10
+     ]
+    },
+    {
+     "fx": "FX-02",
+     "picture": "VA-13",
+     "camera": "c",
+     "span": [
+      8,
+      12
+     ]
+    },
+    {
+     "fx": "FX-02",
+     "picture": "VA-32",
+     "camera": "d",
+     "span": [
+      12,
+      "end"
+     ],
+     "backdrop": [
+      10,
+      10,
+      10
+     ]
+    }
+   ],
+   "title": {
+    "text": "QIANLONG",
+    "at": 8.0,
+    "size": 44
+   }
+  },
+  {
+   "name": "SC-25",
+   "source": "Image: The Metropolitan Museum of Art · 1984.16a–c",
+   "cameras": {
+    "a": {
+     "picture": "VA-09",
+     "keys": [
+      {
+       "t": 0,
+       "x": 2185,
+       "y": 740,
+       "w": 900
+      },
+      {
+       "t": 10,
+       "x": 2185,
+       "y": 900,
+       "w": 1900
+      },
+      {
+       "t": "end",
+       "x": 2400,
+       "y": 1100,
+       "w": 1800
+      }
+     ]
+    }
+   },
+   "layers": [
+    {
+     "fx": "FX-02",
+     "picture": "VA-09",
+     "camera": "a"
+    }
+   ]
+  },
+  {
+   "name": "SC-26",
+   "source": "Image: The Metropolitan Museum of Art · 1988.350a–d · Image: The Metropolitan Museum of Art · 1979.5a–d",
+   "cameras": {
+    "a": {
+     "picture": "VA-12",
+     "keys": [
+      {
+       "t": 0,
+       "x": 2700,
+       "y": 960,
+       "w": 2600
+      },
+      {
+       "t": 12,
+       "x": 2700,
+       "y": 900,
+       "w": 2400
+      }
+     ]
+    },
+    "b": {
+     "picture": "VA-03",
+     "keys": [
+      {
+       "t": 0,
+       "x": 1650,
+       "y": 800,
+       "w": 1500
+      },
+      {
+       "t": "end",
+       "x": 1650,
+       "y": 800,
+       "w": 1500
+      }
+     ]
+    },
+    "c": {
+     "picture": "VA-12",
+     "keys": [
+      {
+       "t": 0,
+       "x": 2700,
+       "y": 900,
+       "w": 2400
+      },
+      {
+       "t": "end",
+       "x": 2700,
+       "y": 900,
+       "w": 2400
+      }
+     ]
+    }
+   },
+   "layers": [
+    {
+     "fx": "FX-02",
+     "picture": "VA-12",
+     "camera": "a",
+     "span": [
+      0,
+      15
+     ]
+    },
+    {
+     "fx": "FX-02",
+     "picture": "VA-03",
+     "camera": "b",
+     "span": [
+      15,
+      16.2
+     ]
+    },
+    {
+     "fx": "FX-02",
+     "picture": "VA-12",
+     "camera": "c",
+     "span": [
+      16.2,
+      "end"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "SC-27",
+   "source": "Image: The Metropolitan Museum of Art · 1979.5a–d · Image: The Metropolitan Museum of Art · 1984.16a–c · Image: The Metropolitan Museum of Art · 1988.350a–d",
+   "cameras": {
+    "a": {
+     "picture": "VA-03",
+     "keys": [
+      {
+       "t": 0,
+       "x": 2300,
+       "y": 625,
+       "w": 1000
+      },
+      {
+       "t": "end",
+       "x": 2300,
+       "y": 625,
+       "w": 900
+      }
+     ]
+    },
+    "b": {
+     "picture": "VA-09",
+     "keys": [
+      {
+       "t": 0,
+       "x": 2200,
+       "y": 744,
+       "w": 1500
+      },
+      {
+       "t": "end",
+       "x": 2200,
+       "y": 744,
+       "w": 1400
+      }
+     ]
+    },
+    "c": {
+     "picture": "VA-12",
+     "keys": [
+      {
+       "t": 0,
+       "x": 1950,
+       "y": 740,
+       "w": 800
+      },
+      {
+       "t": "end",
+       "x": 1950,
+       "y": 740,
+       "w": 700
+      }
+     ]
+    }
+   },
+   "layers": [
+    {
+     "fx": "FX-02",
+     "picture": "VA-03",
+     "camera": "a",
+     "span": [
+      0,
+      8.3
+     ]
+    },
+    {
+     "fx": "FX-02",
+     "picture": "VA-09",
+     "camera": "b",
+     "span": [
+      8.3,
+      16.6
+     ]
+    },
+    {
+     "fx": "FX-02",
+     "picture": "VA-12",
+     "camera": "c",
+     "span": [
+      16.6,
+      "end"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "SC-28",
+   "source": "Image: The Metropolitan Museum of Art · 1979.5a–d",
+   "cameras": {
+    "a": {
+     "picture": "VA-30",
+     "keys": [
+      {
+       "t": 0,
+       "x": 2000,
+       "y": 950,
+       "w": 3200
+      },
+      {
+       "t": "end",
+       "x": 2000,
+       "y": 950,
+       "w": 3000
+      }
+     ]
+    }
+   },
+   "layers": [
+    {
+     "fx": "FX-02",
+     "picture": "VA-30",
+     "camera": "a"
+    }
+   ]
+  },
+  {
+   "name": "SC-29",
+   "source": "Original graphic · Image: The Metropolitan Museum of Art · 1979.5a–d",
+   "cameras": {
+    "a": {
+     "picture": "VA-05",
+     "keys": [
+      {
+       "t": 0,
+       "x": 960,
+       "y": 540,
+       "w": 1920
+      },
+      {
+       "t": "end",
+       "x": 960,
+       "y": 540,
+       "w": 1920
+      }
+     ]
+    },
+    "b": {
+     "picture": "VA-03",
+     "keys": [
+      {
+       "t": 0,
+       "x": 2283,
+       "y": 690,
+       "w": 1100
+      },
+      {
+       "t": "end",
+       "x": 2283,
+       "y": 690,
+       "w": 1000
+      }
+     ]
+    },
+    "c": {
+     "picture": "VA-30",
+     "keys": [
+      {
+       "t": 0,
+       "x": 2000,
+       "y": 950,
+       "w": 3200
+      },
+      {
+       "t": "end",
+       "x": 2000,
+       "y": 950,
+       "w": 3200
+      }
+     ]
+    }
+   },
+   "layers": [
+    {
+     "fx": "FX-02",
+     "picture": "VA-05",
+     "camera": "a",
+     "span": [
+      0,
+      9
+     ]
+    },
+    {
+     "fx": "FX-02",
+     "picture": "VA-03",
+     "camera": "b",
+     "span": [
+      9,
+      19
+     ]
+    },
+    {
+     "fx": "FX-02",
+     "picture": "VA-30",
+     "camera": "c",
+     "span": [
+      19,
+      "end"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "SC-30",
+   "source": "Image: The Metropolitan Museum of Art · 1979.5a–d",
+   "cameras": {
+    "a": {
+     "picture": "VA-01",
+     "keys": [
+      {
+       "t": 0,
+       "x": 1270,
+       "y": 714,
+       "w": 2540
+      },
+      {
+       "t": "end",
+       "x": 700,
+       "y": 714,
+       "w": 2540
+      }
+     ]
+    }
+   },
+   "layers": [
+    {
+     "fx": "FX-02",
+     "picture": "VA-01",
+     "camera": "a"
+    }
+   ]
+  },
+  {
+   "name": "SC-31",
+   "source": "Image: The Metropolitan Museum of Art · 1979.5a–d",
+   "cameras": {
+    "a": {
+     "picture": "VA-01",
+     "keys": [
+      {
+       "t": 0,
+       "x": 1270,
+       "y": 714,
+       "w": 2540
+      },
+      {
+       "t": 6,
+       "x": 14062,
+       "y": 714,
+       "w": 28125
+      },
+      {
+       "t": "end",
+       "x": 14062,
+       "y": 714,
+       "w": 28125
+      }
+     ]
+    }
+   },
+   "layers": [
+    {
+     "fx": "FX-02",
+     "picture": "VA-01",
+     "camera": "a",
+     "backdrop": [
+      10,
+      10,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "name": "SC-32",
+   "source": "Image: The Metropolitan Museum of Art · 1979.5a–d",
+   "cameras": {
+    "a": {
+     "picture": "VA-01",
+     "keys": [
+      {
+       "t": 0,
+       "x": 350,
+       "y": 714,
+       "w": 1200
+      },
+      {
+       "t": "end",
+       "x": 40,
+       "y": 714,
+       "w": 700
+      }
+     ]
+    }
+   },
+   "layers": [
+    {
+     "fx": "FX-02",
+     "picture": "VA-01",
+     "camera": "a"
+    },
+    {
+     "fx": "FX-21",
+     "span": [
+      1.0,
+      "end"
+     ],
+     "eyebrow": "Museum record",
+     "title": "Southern Tour, Scroll Three",
+     "subtitle": "The Kangxi Emperor's southern tour, 1689",
+     "fields": [
+      [
+       "Artist",
+       "Wang Hui"
+      ],
+      [
+       "Date",
+       "about 1698"
+      ],
+      [
+       "Medium",
+       "Ink and color on silk"
+      ],
+      [
+       "Height",
+       "67.9 cm"
+      ],
+      [
+       "Accession",
+       "1979.5a–d"
+      ]
+     ],
+     "museum": "The Metropolitan Museum of Art",
+     "credit": "Research & editorial: Objects of Asia · Narration: AI voice",
+     "promise": "We would rather leave a question unanswered than give an answer the evidence cannot support.",
+     "follow": "Follow Objects of Asia"
+    }
+   ],
+   "subtitles": false
+  }
+ ]
+}
