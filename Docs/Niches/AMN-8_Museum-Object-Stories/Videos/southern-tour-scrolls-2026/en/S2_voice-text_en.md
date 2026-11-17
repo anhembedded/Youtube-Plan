@@ -2,9 +2,9 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.4 (2026-11-17): copied from [S2_script_en.md](S2_script_en.md) 0.4 §4, one paragraph per scene |
+| Version | 0.5 (2026-11-17): copied from [S2_script_en.md](S2_script_en.md) 0.5 §4, one paragraph per scene |
 | Status | A reading copy for the owner; **not the source**: where it differs, [S2_script_en.md](S2_script_en.md) (§4) is right. Not read aloud |
-| Length | 32 paragraphs, 920 words; about 8:30 (not measured) |
+| Length | 33 paragraphs, 928 words; about 8:30 (not measured) |
 
 ## Voice text
 
@@ -103,3 +103,6 @@ So when we look at a scroll like this, are we seeing history as it happened, or 
 
 <!-- SC-32 -->
 And what was left beyond the edge of the silk?
+
+<!-- SC-33 -->
+Objects of Asia. Another object. Another story.

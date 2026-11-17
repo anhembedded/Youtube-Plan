@@ -1614,6 +1614,36 @@
      "fx": "FX-02",
      "picture": "VA-01",
      "camera": "a"
+    }
+   ]
+  },
+  {
+   "name": "SC-33",
+   "source": "Image: The Metropolitan Museum of Art · 1979.5a–d",
+   "cameras": {
+    "a": {
+     "picture": "VA-01",
+     "keys": [
+      {
+       "t": 0,
+       "x": 40,
+       "y": 714,
+       "w": 700
+      },
+      {
+       "t": "end",
+       "x": 40,
+       "y": 714,
+       "w": 700
+      }
+     ]
+    }
+   },
+   "layers": [
+    {
+     "fx": "FX-02",
+     "picture": "VA-01",
+     "camera": "a"
     },
     {
      "fx": "FX-21",
@@ -1648,7 +1678,7 @@
      ],
      "museum": "The Metropolitan Museum of Art",
      "credit": "Research & editorial: Objects of Asia · Narration: AI voice",
-     "promise": "We would rather leave a question unanswered than give an answer the evidence cannot support.",
+     "promise": "Each artifact, one thing most people miss.",
      "follow": "Follow Objects of Asia"
     }
    ],

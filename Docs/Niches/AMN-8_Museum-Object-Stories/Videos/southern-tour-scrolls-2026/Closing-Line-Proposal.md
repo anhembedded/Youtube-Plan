@@ -3,7 +3,7 @@
 | Field | Value |
 | :--- | :--- |
 | Version | 0.1 (2026-11-17) |
-| Status | **Đề xuất, chờ owner chọn.** Chưa đổi kịch bản khóa, chưa thêm cảnh `SC-33`, chưa đổi `scenes.json` |
+| Status | **Đã chọn hình 2 (B)** ([D-139](../../../../Decisions/D-139_amn8-long-video-closing-sign-off.md)); lời giọng phương án 1 do trợ lý chọn, đổi được trước khi tạo giọng. Bản tiếng Anh đã thêm `SC-33`; bản tiếng Việt chưa |
 | Căn cứ | [D-062](../../../../Decisions/D-062_amn8-closing-promise-and-follow-line.md) (dòng kết mọi video), [D-066](../../../../Decisions/D-066_amn8-closing-line-follow-only.md) (giọng chỉ còn lời mời follow, lời hứa ở lại thẻ chữ), [D-130](../../../../Decisions/D-130_amn8-short-closing-line-stands.md) (dòng kết của Short), [Director-Blueprint.md](Director-Blueprint.md) mục "Không làm" (chưa quyết `Follow` hay `Subscribe`) |
 
 ## At a glance
