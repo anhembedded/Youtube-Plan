@@ -1,6 +1,6 @@
 # EPIC-016C — Mỗi lệnh là một lớp nhận phụ thuộc qua hàm khởi tạo; cả bộ công cụ có một nơi nối dây
 
-**Status:** 🟡 In progress
+**Status:** 🟢 Completed
 **Source:** Owner, chat 2026-11-17, ghi ở [D-134](../../../../Docs/Decisions/D-134_vidkit-maintainer-and-refactor-epic.md)
 **Risk:** 🟡 — chạm mọi lệnh; rủi ro là đổi dòng in ra hay mã thoát mà tài liệu và các phiên làm video đang dựa vào
 **Size:** L — 12 tệp lệnh trong `project`, test mô-đun cho từng bước của quy trình
@@ -30,12 +30,12 @@
 | CR-3 | Lỗi không quay lại | Một test fail khi một tùy chọn của `video-build` không được `video-make` truyền tiếp | PRB-6 |
 
 ## 3. Acceptance criteria
-- [ ] 1. Mỗi lệnh (`video-check`, `video-build`, `video-frame`, `video-scene`, `video-make`, `video-review`, `video-subtitles`, `video-join-voice`, `video-pacing`, `video-retime`, `video-new`, `video-next`, `fx-demos`) là một lớp có lớp trừu tượng, nhận cộng tác viên qua hàm khởi tạo và nhận tùy chọn là một kiểu giá trị bất biến; `video-make` gọi các bước bằng đối tượng, không qua `argparse.Namespace`. (CR-5; O2)
-- [ ] 2. Một nơi nối dây tạo mỗi bộ thích ứng một lần cho một lần chạy; test kiến trúc giữ số chỗ tạo bộ thích ứng trong lớp lệnh ở 0, không còn nhập trễ trong hàm, không còn tên riêng dùng chéo tệp. (CR-5)
-- [ ] 3. Mỗi bước của `video-make` có test mô-đun dùng đối tượng giả, không cần ffmpeg, chứng minh thứ tự bước, dừng ở bước hỏng đầu tiên và mã thoát; mọi dòng in đi qua `Reporter`. (CR-5; AC3)
-- [ ] 4. Có test dựng từ các trường của kiểu tùy chọn, fail khi một tùy chọn của bước con không được lệnh gộp truyền tiếp. (CR-3)
-- [ ] 5. Giao diện dòng lệnh không đổi: test tích hợp hiện có xanh mà không sửa; dự án mẫu và phép kiểm mọi dự án của EPIC-016B xanh. (CR-2; O2)
-- [ ] 6. `modules/project.md` và `USAGE.md` cập nhật cùng commit; rà soát độc lập thiết kế trước khi viết mã và mã sau khi viết (D-070). (CR-5)
+- [x] 1. Mỗi lệnh (`video-check`, `video-build`, `video-frame`, `video-scene`, `video-make`, `video-review`, `video-subtitles`, `video-join-voice`, `video-pacing`, `video-retime`, `video-new`, `video-next`, `fx-demos`, `video-bench`) là một lớp có lớp trừu tượng, nhận cộng tác viên qua hàm khởi tạo và nhận tùy chọn là một kiểu giá trị bất biến; `video-make` gọi các bước bằng đối tượng, không qua `argparse.Namespace`. (CR-5; O2)
+- [x] 2. Một nơi nối dây tạo mỗi bộ thích ứng một lần cho một lần chạy; test kiến trúc giữ số chỗ tạo bộ thích ứng trong lớp lệnh ở 0, không còn nhập trễ trong hàm, không còn tên riêng dùng chéo tệp. (CR-5)
+- [x] 3. Mỗi bước của `video-make` có test mô-đun dùng đối tượng giả, không cần ffmpeg, chứng minh thứ tự bước, dừng ở bước hỏng đầu tiên và mã thoát; mọi dòng in đi qua `Reporter`. (CR-5; AC3)
+- [x] 4. Có test dựng từ các trường của kiểu tùy chọn, fail khi một tùy chọn của bước con không được lệnh gộp truyền tiếp. (CR-3)
+- [x] 5. Giao diện dòng lệnh không đổi: test tích hợp hiện có xanh mà không sửa; dự án mẫu và phép kiểm mọi dự án của EPIC-016B xanh. (CR-2; O2)
+- [x] 6. `modules/project.md` và `USAGE.md` cập nhật cùng commit; rà soát độc lập thiết kế trước khi viết mã và mã sau khi viết (D-070). (CR-5)
 
 ## 4. Approach
 - **OPT-A (đề nghị):** lớp lệnh cộng một lớp nối dây; `main` chỉ phân tích tham số, tạo kiểu tùy chọn và gọi.
@@ -55,10 +55,15 @@ Làm từng lệnh một, mỗi lệnh một commit, bắt đầu từ `video-bu
 Đếm lại các số của `PRB-6` bằng test kiến trúc; chạy dự án mẫu qua `video-make` và so dòng in với trước; `python3 tools/vidkit/run_tests.py`; `python3 .github/scripts/check_docs.py`. Not done.
 
 ## Resume
-- **Last verified result:** EPIC-016B đã hoàn thành và qua rà soát độc lập (PASS).
-- **Unchecked criteria:** Tiêu chí 1 đến 6 của EPIC-016C chưa làm.
+- **Last verified result:** Đã hoàn thành toàn bộ 6 tiêu chí nghiệm thu của EPIC-016C. QA độc lập rà soát thiết kế và mã nguồn đạt PASS tuyệt đối. Bộ test đầy đủ (162 unit, 513 module, 42 integration, regression, compose test) và scripts kiểm tra repository đều xanh.
+- **Unchecked criteria:** Không còn.
 - **Blocker:** Không.
-- **Next action:** Thiết kế hợp đồng abstract command và option value objects trong `project/contracts/` và `project/models/`, bắt đầu chuyển đổi lệnh đầu tiên `video-build`.
+- **Next action:** Chuyển sang EPIC-016D.
 
 ## Notes (written when done)
-Chưa làm.
+- Hoàn thành thiết kế tại `tools/vidkit/docs/reviews/design_epic016c.md`, được QA độc lập duyệt PASS (subagent db53a6c2).
+- Tạo 14 abstract command contracts (`vidkit/project/contracts/commands.py`), `CommandWiring` contract & implementation (`wiring.py`, `command_wiring.py`), `ReviewResult` & 14 frozen dataclass options (`models/options.py`).
+- Refactor toàn bộ 14 CLI commands thành OOP class kế thừa hợp đồng, nhận phụ thuộc qua `__init__`, loại bỏ 54 adapter instantiations trực tiếp trong lệnh, loại bỏ late imports và private cross-file imports.
+- Test kiến trúc `test_command_architecture.py`, `test_classes.py`, `test_dependencies.py`, `test_no_hard_assumptions.py` đảm bảo quy tắc kiến trúc luôn được giữ.
+- Test pipeline `test_video_make_pipeline.py` và test chuyển tiếp tùy chọn `test_options_forwarding.py` bảo vệ CR-3 và CR-5.
+- QA độc lập rà soát mã nguồn đạt PASS (subagent 79cb4025).

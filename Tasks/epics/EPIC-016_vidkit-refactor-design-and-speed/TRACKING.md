@@ -26,8 +26,8 @@ gantt
     EPIC-016B Three defects and project check :done,    b, after s2, 1d
 
     section 2 Thiet ke
-    EPIC-016C Commands with one wiring place :active,  c, after b, 1d
-    EPIC-016D Scene file model               :         d, after c, 1d
+    EPIC-016C Commands with one wiring place :done,    c, after b, 1d
+    EPIC-016D Scene file model               :active,  d, after c, 1d
     EPIC-016E Image patch type               :         e, after a, 1d
     EPIC-016F Parallel render in contracts   :         f, after e, 1d
     EPIC-016G Layer contract and strategies  :         g, after e, 1d
@@ -53,8 +53,8 @@ gantt
 | :--- | :--- | :--- | :-: | :--- | :--- |
 | [EPIC-016A](completed/EPIC-016A_benchmark-command-and-baseline.md) | Lệnh đo lặp lại được và mốc tốc độ trên máy owner | `main` | 🟢 | ✅ Done | 2026-11-18 |
 | [EPIC-016B](completed/EPIC-016B_fix-three-defects-and-project-check.md) | Sửa ba lỗi và thêm phép kiểm dự án đã có | `main` | 🟢 | ✅ Done | 2026-11-18 |
-| [EPIC-016C](incomplete/EPIC-016C_commands-with-one-wiring-place.md) | Lệnh là lớp nhận phụ thuộc; một nơi nối dây | `main` | 🟡 | 🟡 In progress | — |
-| [EPIC-016D](incomplete/EPIC-016D_scene-file-model-and-validation.md) | Tệp cảnh có mô hình có kiểu; tách bộ dựng hình và bộ lập tiếng | `main` | 🟡 | 🔵 Planned | — |
+| [EPIC-016C](completed/EPIC-016C_commands-with-one-wiring-place.md) | Lệnh là lớp nhận phụ thuộc; một nơi nối dây | `main` | 🟡 | ✅ Done | 2026-11-18 |
+| [EPIC-016D](incomplete/EPIC-016D_scene-file-model-and-validation.md) | Tệp cảnh có mô hình có kiểu; tách bộ dựng hình và bộ lập tiếng | `main` | 🟡 | 🟡 In progress | — |
 | [EPIC-016E](incomplete/EPIC-016E_image-patch-type.md) | Kiểu mảnh ảnh thay thuộc tính riêng trên ảnh | `main` | 🔴 | 🔵 Planned | — |
 | [EPIC-016F](incomplete/EPIC-016F_parallel-render-inside-contracts.md) | Dựng song song trong hợp đồng, chuyển khung rẻ hơn | `main` | 🔴 | 🔵 Planned | — |
 | [EPIC-016G](incomplete/EPIC-016G_layer-contract-and-theme-strategies.md) | Hợp đồng `Layer` chặt; kiểu thẻ chọn ở nơi nối dây | `main` | 🟡 | 🔵 Planned | — |
