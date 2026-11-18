@@ -225,13 +225,6 @@
    "subtitle": {
     "size": 24
    },
-   "title": {
-    "text": "KANGXI",
-    "at": {
-     "say": "Kangxi Emperor"
-    },
-    "size": 44
-   },
    "sfx": [
     {
      "id": "SFX-48",
@@ -1145,13 +1138,6 @@
     "size": 24,
     "bottom": 0.975
    },
-   "title": {
-    "text": "WANG HUI",
-    "at": {
-     "say": "Wang Hui"
-    },
-    "size": 44
-   },
    "sfx": [
     {
      "id": "SFX-46",
@@ -1819,13 +1805,6 @@
    ],
    "subtitle": {
     "size": 24
-   },
-   "title": {
-    "text": "QIANLONG",
-    "at": {
-     "say": "the Qianlong Emperor"
-    },
-    "size": 44
    },
    "music": [
     {
