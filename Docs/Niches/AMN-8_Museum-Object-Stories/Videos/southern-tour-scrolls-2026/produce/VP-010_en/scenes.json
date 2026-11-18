@@ -281,7 +281,7 @@
   },
   {
    "name": "SC-4",
-   "source": "Image: The Metropolitan Museum of Art · 1979.5a–d · Original graphic",
+   "source": "Image: The Met · 1979.5a–d · Original graphic",
    "cameras": {
     "a": {
      "picture": "VA-03",
@@ -379,6 +379,20 @@
       23148,
       24668
      ]
+    },
+    {
+     "fx": "FX-23",
+     "picture": "VA-01",
+     "labels": [
+      "MOUNT TAI",
+      "JINAN"
+     ],
+     "top": 0.13,
+     "span": [
+      3.11,
+      8.05
+     ],
+     "camera": "b"
     }
    ],
    "subtitle": {
@@ -471,9 +485,9 @@
       },
       {
        "t": 23.1,
-       "x": 900,
-       "y": 560,
-       "w": 1600
+       "x": 1010,
+       "y": 548,
+       "w": 1800
       }
      ]
     }
@@ -573,9 +587,9 @@
       },
       {
        "t": 16.67,
-       "x": 900,
-       "y": 560,
-       "w": 1600
+       "x": 1010,
+       "y": 548,
+       "w": 1800
       }
      ]
     }
@@ -650,7 +664,7 @@
   },
   {
    "name": "SC-8",
-   "source": "Original graphic · Image: The Metropolitan Museum of Art · 1979.5a–d",
+   "source": "Original graphic · The Met 1979.5a–d",
    "cameras": {
     "m": {
      "picture": "MAP",
@@ -663,9 +677,9 @@
       },
       {
        "t": 13.54,
-       "x": 900,
-       "y": 560,
-       "w": 1600
+       "x": 1010,
+       "y": 548,
+       "w": 1800
       }
      ]
     },
@@ -795,13 +809,13 @@
        "w": 2540
       },
       {
-       "t": 5.66,
+       "t": 3.77,
        "x": 26300,
        "y": 714,
        "w": 2540
       },
       {
-       "t": 16.04,
+       "t": 10.38,
        "x": 23750,
        "y": 560,
        "w": 1700
@@ -1330,9 +1344,9 @@
       },
       {
        "t": 16.28,
-       "x": 900,
-       "y": 560,
-       "w": 1600
+       "x": 1010,
+       "y": 548,
+       "w": 1800
       }
      ]
     }
@@ -1415,7 +1429,7 @@
   },
   {
    "name": "SC-17",
-   "source": "Original graphic · Image: The Metropolitan Museum of Art · 1979.5a–d",
+   "source": "Original graphic · The Met 1979.5a–d",
    "cameras": {
     "m": {
      "picture": "MAP",
@@ -1428,9 +1442,9 @@
       },
       {
        "t": 13.43,
-       "x": 900,
-       "y": 560,
-       "w": 1600
+       "x": 1010,
+       "y": 548,
+       "w": 1800
       }
      ]
     },
@@ -1918,7 +1932,7 @@
   },
   {
    "name": "SC-24",
-   "source": "Image: The Metropolitan Museum of Art · 1979.5a–d · 1984.16a–c · 1988.350a–d",
+   "source": "Image: The Met · 1979.5a–d · 1984.16a–c · 1988.350a–d",
    "cameras": {
     "a": {
      "picture": "VA-04",
@@ -1951,23 +1965,6 @@
        "x": 2000,
        "y": 101,
        "w": 4000
-      }
-     ]
-    },
-    "c": {
-     "picture": "VA-13",
-     "keys": [
-      {
-       "t": 0.0,
-       "x": 1862,
-       "y": 870,
-       "w": 3200
-      },
-      {
-       "t": 17.22,
-       "x": 1862,
-       "y": 870,
-       "w": 3000
       }
      ]
     },
@@ -2021,19 +2018,6 @@
     },
     {
      "fx": "FX-02",
-     "picture": "VA-13",
-     "camera": "c",
-     "span": [
-      {
-       "say": "Two related scrolls"
-      },
-      {
-       "say": "the Qianlong Emperor"
-      }
-     ]
-    },
-    {
-     "fx": "FX-02",
      "picture": "VA-32",
      "camera": "d",
      "span": [
@@ -2046,6 +2030,37 @@
       10,
       10,
       10
+     ]
+    },
+    {
+     "fx": "FX-06",
+     "pictures": [
+      "VA-13",
+      "VA-12"
+     ],
+     "boxes": [
+      [
+       500,
+       300,
+       3300,
+       1875
+      ],
+      [
+       800,
+       300,
+       3200,
+       1650
+      ]
+     ],
+     "margin": 1.05,
+     "push": 0.0,
+     "span": [
+      {
+       "say": "Two related scrolls"
+      },
+      {
+       "say": "the Qianlong Emperor"
+      }
      ]
     }
    ],
@@ -2128,7 +2143,7 @@
   },
   {
    "name": "SC-26",
-   "source": "Image: The Metropolitan Museum of Art · 1988.350a–d · 1979.5a–d",
+   "source": "Image: The Met · 1988.350a–d · 1979.5a–d",
    "cameras": {
     "a": {
      "picture": "VA-12",
@@ -2222,7 +2237,7 @@
   },
   {
    "name": "SC-27",
-   "source": "Image: The Metropolitan Museum of Art · 1979.5a–d · 1984.16a–c · 1988.350a–d",
+   "source": "Image: The Met · 1979.5a–d · 1984.16a–c · 1988.350a–d",
    "cameras": {
     "a": {
      "picture": "VA-03",
@@ -2410,7 +2425,7 @@
   },
   {
    "name": "SC-29",
-   "source": "Original graphic · Image: The Metropolitan Museum of Art · 1979.5a–d",
+   "source": "Original graphic · The Met 1979.5a–d",
    "cameras": {
     "m": {
      "picture": "MAP",
@@ -2423,9 +2438,9 @@
       },
       {
        "t": 26.13,
-       "x": 900,
-       "y": 560,
-       "w": 1600
+       "x": 1010,
+       "y": 548,
+       "w": 1800
       }
      ]
     },
