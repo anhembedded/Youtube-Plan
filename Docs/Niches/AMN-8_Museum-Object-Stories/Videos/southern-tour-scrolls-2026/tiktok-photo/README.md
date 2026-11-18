@@ -20,5 +20,5 @@
 | 35 | Trang đề chữ Hán ở đầu cuộn (không dịch chữ Hán, `F-54`) | `F-54`, `F-55` |
 
 - **Dải đen trên và dưới** mỗi ảnh là viền của ảnh gốc, không phải khung thêm.
-- **Chữ đăng kèm** (caption, bình luận ghim): mục 2.4 của [Publish-Pack](../Publish-Pack.md).
+- **Chữ đăng kèm** (caption, bình luận ghim): mục 2.4 của [Publish-Pack](../short/vi/publish/Publish-Pack.md).
 - **Đã xem:** ảnh 01, 02, 10, 11, 21, 30, 31, 32 và 35. Chưa xem hết 35 ảnh.

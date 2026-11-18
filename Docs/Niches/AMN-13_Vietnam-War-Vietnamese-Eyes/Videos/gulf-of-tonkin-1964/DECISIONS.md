@@ -1,0 +1,16 @@
+# Sổ Quyết định Nội bộ Video (Video Decision Log)
+
+- **Video:** Gulf of Tonkin Incident 1964 (`gulf-of-tonkin-1964`)
+- **Ngách:** {{NICHE_NAME}}
+- **Ngày lập:** 2026-11-18
+
+Tập hợp các quyết định sáng tạo, lựa chọn kỹ thuật và thỏa hiệp biên tập phát sinh trong quá trình sản xuất tập phim này.
+
+---
+
+## Danh mục Quyết định
+
+| Mã Quyết định | Ngày | Khâu công việc | Vấn đề / Lựa chọn | Quyết định cuối cùng | Lý do & Đánh đổi (Trade-off) | Người quyết định |
+| :---: | :---: | :--- | :--- | :--- | :--- | :---: |
+| `VD-01` | 2026-11-18 | Tầng 1: Biên tập | Lựa chọn giữa góc nhìn diễn biến sự kiện hay góc nhìn số phận nhân chứng | Chọn góc nhìn số phận nhân chứng | Tạo sự gắn kết cảm xúc mạnh hơn; đánh đổi: cần thêm nguồn hồi ký sơ cấp | Biên tập viên |
+| `VD-02` | 2026-11-18 | Tầng 3: Đạo diễn | Tốc độ nhịp phim: chọn nhịp chậm suy tư hay dồn dập | Chọn nhịp chậm suy tư kết hợp khoảng lặng | Giữ độ sâu chiêm nghiệm; đánh đổi: cần hook thị giác cực mạnh ở 5s đầu | Đạo diễn |

@@ -436,7 +436,14 @@ def check_vidkit_tests():
     runner = os.path.join(ROOT, "tools", "vidkit", "run_tests.py")
     if not os.path.exists(runner):
         return
-    run = subprocess.run([sys.executable, runner], capture_output=True, text=True)
+    env = dict(os.environ)
+    try:
+        from PIL import features
+        if not features.check("raqm"):
+            env["VIDKIT_SKIP_REGRESSION"] = "1"
+    except Exception:
+        pass
+    run = subprocess.run([sys.executable, runner], capture_output=True, text=True, env=env)
     if run.returncode != 0:
         fail("tools/vidkit", "tests failed:\n" + (run.stdout + run.stderr)[-2000:])
     else:

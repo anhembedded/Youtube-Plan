@@ -20,3 +20,6 @@ class ConsoleReporter(Reporter):
 
     def warn(self, message: str) -> None:
         print("WARNING: " + message, file=sys.stderr, flush=True)
+
+    def error(self, message: str) -> None:
+        print(message, file=sys.stderr, flush=True)

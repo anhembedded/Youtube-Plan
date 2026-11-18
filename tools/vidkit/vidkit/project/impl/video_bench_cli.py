@@ -12,13 +12,15 @@ from pathlib import Path
 from vidkit.media import EncodeProfile
 from vidkit.render import MonotonicStopwatch, StandardBenchmarkRunner, StandardSceneInstrumenter
 
+from ..contracts.commands import BenchCommand
+from ..models.options import BenchOptions
 from .encoder_choice import add_encoder_argument, make_encoder
 from .json_project_loader import JsonProjectLoader
 from .render_adapters import add_acceleration_argument
+from .repo_root import find_repo_root
 from .video_build_cli import compose_video, load_pack
-from .video_project_cli import _repo_root
 
-__all__ = ["add_bench_arguments", "run_video_bench"]
+__all__ = ["StandardBenchCommand", "add_bench_arguments", "run_video_bench"]
 
 
 def add_bench_arguments(parser: argparse.ArgumentParser) -> None:
@@ -98,29 +100,59 @@ def _execute_bench(project, pack, args, workers: int) -> dict:
     return {"profile": profile_data, "sweep": sweep_data}
 
 
-def run_video_bench(args: argparse.Namespace, workers: int) -> int:
+class StandardBenchCommand(BenchCommand):
+    """Runs single-process profile and multi-process render benchmark for a project (EPIC-016C)."""
+
+    def __init__(self, project_loader, pack_loader, reporter, repo_finder=find_repo_root) -> None:
+        self._project_loader = project_loader
+        self._pack_loader = pack_loader
+        self._reporter = reporter
+        self._repo_finder = repo_finder
+
+    def run(self, options: BenchOptions) -> int:
+        """Run benchmark with typed options."""
+        try:
+            repo = options.repo or self._repo_finder(options.folder)
+            project = self._project_loader.load(options.folder)
+            size = _parse_size(options.override_size)
+            if size:
+                project = dataclasses.replace(project, width=size[0], height=size[1])
+            if options.override_fps:
+                project = dataclasses.replace(project, fps=options.override_fps)
+            pack = self._pack_loader.load(project.niche)
+            res = _execute_bench(project, pack, options, options.workers or 1)
+            if options.format == "json":
+                self._reporter.info(json.dumps(res, indent=2))
+            else:
+                self._reporter.info(_format_markdown(project, res["profile"], res["sweep"]))
+            if options.json_out:
+                Path(options.json_out).write_text(json.dumps(res, indent=2), encoding="utf-8")
+            return 0
+        except Exception as e:
+            print(f"ERROR: {e}", file=sys.stderr)
+            return 1
+
+
+def run_video_bench(args: argparse.Namespace, workers: int | None = None) -> int:
     """Runs single-process profile and multi-process render benchmark for a project.
 
     >>> run_video_bench.__name__
     'run_video_bench'
     """
-    try:
-        repo = args.repo or _repo_root(args.folder)
-        project = JsonProjectLoader(repo).load(args.folder)
-        size = _parse_size(args.override_size)
-        if size:
-            project = dataclasses.replace(project, width=size[0], height=size[1])
-        if args.override_fps:
-            project = dataclasses.replace(project, fps=args.override_fps)
-        pack = load_pack(project, repo)
-        res = _execute_bench(project, pack, args, workers)
-        if args.format == "json":
-            print(json.dumps(res, indent=2))
-        else:
-            print(_format_markdown(project, res["profile"], res["sweep"]))
-        if args.json_out:
-            Path(args.json_out).write_text(json.dumps(res, indent=2), encoding="utf-8")
-        return 0
-    except Exception as e:
-        print("ERROR: " + str(e), file=sys.stderr)
-        return 1
+    from .command_wiring import CommandWiring
+    from ..models.options import BenchOptions
+    opts = BenchOptions(
+        folder=args.folder,
+        workers=workers if workers is not None else getattr(args, "workers", None),
+        sweep_workers=getattr(args, "sweep_workers", None),
+        every_k=getattr(args, "every_k", 1),
+        override_size=getattr(args, "override_size", None),
+        override_fps=getattr(args, "override_fps", None),
+        format=getattr(args, "format", "markdown"),
+        json_out=getattr(args, "json_out", None),
+        profile_only=getattr(args, "profile_only", False),
+        repo=getattr(args, "repo", None),
+        encoder=getattr(args, "encoder", "auto"),
+        accel=getattr(args, "accel", "auto"),
+    )
+    return CommandWiring.create(repo_root=opts.repo).bench_command(workers=opts.workers).run(opts)

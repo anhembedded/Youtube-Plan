@@ -41,8 +41,8 @@ Thứ tự làm là thứ tự chữ cái, trừ khi cột phụ thuộc nói kh
 | :--- | :--- | :--- | :-: | :--- |
 | [EPIC-016A](completed/EPIC-016A_benchmark-command-and-baseline.md) | Lệnh đo lặp lại được và mốc tốc độ trên máy owner (`PRB-12`) | None | 🟢 | ✅ Done (2026-11-18) |
 | [EPIC-016B](completed/EPIC-016B_fix-three-defects-and-project-check.md) | Sửa ba lỗi đã tìm thấy và thêm phép kiểm "dự án đã có vẫn dựng được" (`PRB-1`, `PRB-2`, `PRB-3`) | None | 🟢 | ✅ Done (2026-11-18) |
-| [EPIC-016C](incomplete/EPIC-016C_commands-with-one-wiring-place.md) | Mỗi lệnh là một lớp nhận phụ thuộc qua hàm khởi tạo; một nơi nối dây (`PRB-6`) | EPIC-016B | 🟡 | 🟡 In progress |
-| [EPIC-016D](incomplete/EPIC-016D_scene-file-model-and-validation.md) | Tệp cảnh có mô hình có kiểu, kiểm một lần, báo mọi lỗi cùng lúc; tách bộ dựng hình và bộ lập tiếng (`PRB-7`) | EPIC-016C | 🟡 | 🔵 Planned |
+| [EPIC-016C](completed/EPIC-016C_commands-with-one-wiring-place.md) | Mỗi lệnh là một lớp nhận phụ thuộc qua hàm khởi tạo; một nơi nối dây (`PRB-6`) | EPIC-016B | 🟡 | ✅ Done (2026-11-18) |
+| [EPIC-016D](incomplete/EPIC-016D_scene-file-model-and-validation.md) | Tệp cảnh có mô hình có kiểu, kiểm một lần, báo mọi lỗi cùng lúc; tách bộ dựng hình và bộ lập tiếng (`PRB-7`) | EPIC-016C | 🟡 | 🟡 In progress |
 | [EPIC-016E](incomplete/EPIC-016E_image-patch-type.md) | Kiểu "mảnh ảnh" có khai báo thay cho thuộc tính riêng gắn lên ảnh (`PRB-4`) | EPIC-016A | 🔴 | 🔵 Planned |
 | [EPIC-016F](incomplete/EPIC-016F_parallel-render-inside-contracts.md) | Dựng song song nằm trong hợp đồng và chuyển khung rẻ hơn (`PRB-5`, `PRB-16`) | EPIC-016A, EPIC-016E | 🔴 | 🔵 Planned |
 | [EPIC-016G](incomplete/EPIC-016G_layer-contract-and-theme-strategies.md) | Hợp đồng `Layer` chặt; kiểu thẻ chọn ở nơi nối dây, không rẽ nhánh theo chuỗi (`PRB-9`) | EPIC-016E | 🟡 | 🔵 Planned |

@@ -2,19 +2,21 @@
 from __future__ import annotations
 
 import argparse
-import sys
 from pathlib import Path
+import sys
 
 from vidkit.audio import CuePacingAnalyst, MarkdownPauseMarkReader, MarkdownScriptVoiceReader, PacingReport, SrtReader
 from vidkit.core import VidkitError
 
+from ..contracts.commands import PacingCommand
 from ..models.niche_pack import NichePack
+from ..models.options import PacingOptions
 from ..models.video_project import VideoProject
 from .json_niche_pack_loader import JsonNichePackLoader
 from .json_project_loader import JsonProjectLoader
-from .video_project_cli import _repo_root
+from .repo_root import find_repo_root
 
-__all__ = ["add_pacing_arguments", "pacing_report", "print_pacing", "run_video_pacing"]
+__all__ = ["StandardPacingCommand", "add_pacing_arguments", "pacing_report", "print_pacing", "run_video_pacing"]
 
 
 def add_pacing_arguments(parser: argparse.ArgumentParser) -> None:
@@ -39,19 +41,42 @@ def pacing_report(project: VideoProject, pack: NichePack) -> PacingReport:
     return CuePacingAnalyst().analyse(texts, marks, SrtReader().read(project.subtitles), pack.pacing)
 
 
-def print_pacing(report: PacingReport) -> None:
+def print_pacing(report: PacingReport, reporter=None) -> None:
     """The table of each scene and the findings, one per line.
 
     >>> print_pacing(PacingReport((), ()))
     scene     seconds  breaths  per minute  longest stretch
     PACING: no finding
     """
-    print("scene     seconds  breaths  per minute  longest stretch")
+    out = reporter.info if reporter else print
+    out("scene     seconds  breaths  per minute  longest stretch")
     for s in report.stats:
-        print(f"{s.scene:<9} {s.seconds:>7.1f}  {s.breaths:>7}  {s.per_minute:>10.1f}  {s.longest_run:>13.1f} s")
+        out(f"{s.scene:<9} {s.seconds:>7.1f}  {s.breaths:>7}  {s.per_minute:>10.1f}  {s.longest_run:>13.1f} s")
     for f in report.findings:
-        print(f"FLAG {f.code} {f.scene} {f.second:.1f} s: {f.message}")
-    print(f"PACING: {len(report.findings)} finding(s)" if report.findings else "PACING: no finding")
+        out(f"FLAG {f.code} {f.scene} {f.second:.1f} s: {f.message}")
+    out(f"PACING: {len(report.findings)} finding(s)" if report.findings else "PACING: no finding")
+
+
+class StandardPacingCommand(PacingCommand):
+    """Inspect pacing of the voice against pause marks (EPIC-016C)."""
+
+    def __init__(self, project_loader, pack_loader, reporter, repo_finder=find_repo_root) -> None:
+        self._project_loader = project_loader
+        self._pack_loader = pack_loader
+        self._reporter = reporter
+        self._repo_finder = repo_finder
+
+    def run(self, options: PacingOptions) -> int:
+        """Inspect pacing and return exit code."""
+        try:
+            repo = options.repo or self._repo_finder(options.folder)
+            project = self._project_loader.load(options.folder)
+            report = pacing_report(project, self._pack_loader.load(project.niche))
+            print_pacing(report, self._reporter)
+            return 1 if report.findings else 0
+        except VidkitError as e:
+            print(f"ERROR: {e}", file=sys.stderr)
+            return 1
 
 
 def run_video_pacing(args: argparse.Namespace) -> int:
@@ -60,12 +85,7 @@ def run_video_pacing(args: argparse.Namespace) -> int:
     >>> run_video_pacing.__name__
     'run_video_pacing'
     """
-    try:
-        repo = args.repo or _repo_root(args.folder)
-        project = JsonProjectLoader(repo).load(args.folder)
-        report = pacing_report(project, JsonNichePackLoader(repo).load(project.niche))
-    except VidkitError as e:
-        print("ERROR: " + str(e), file=sys.stderr)
-        return 1
-    print_pacing(report)
-    return 1 if report.findings else 0
+    from .command_wiring import CommandWiring
+    from ..models.options import PacingOptions
+    opts = PacingOptions(folder=args.folder, repo=getattr(args, "repo", None))
+    return CommandWiring.create(repo_root=opts.repo).pacing_command().run(opts)

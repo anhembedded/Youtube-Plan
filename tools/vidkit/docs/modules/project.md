@@ -58,6 +58,11 @@ classDiagram
 | `workers_for(cores, requested=None)` | | tính số worker mặc định hợp lý theo nhân vật lý và chừa luồng cho bộ mã hóa: `cores - 1` khi `cores <= 4`, `cores // 2` khi nhiều luồng SMT; `--workers` ghi đè (EPIC-014C, D-116) | |
 | Lệnh `video-check` | | thêm kiểm manifest | |
 | Lệnh `video-bench` (VK-79) | `run_video_bench(args, workers)` | đo tốc độ chuẩn hóa lặp lại được: vẽ khung trên 1 tiến trình, phân rã theo lớp hiệu ứng, chuyển đổi byte RGB, và co giãn đa tiến trình (lệnh tắt: `bench`) | |
+| `CommandFactory` (cổng), `CommandWiring` | `build_command()`, `make_command()`, ... | Gốc ghép nối duy nhất khởi tạo adapter một lần và tiêm vào các đối tượng lệnh OOP (EPIC-016C) | |
+| 14 Lệnh OOP (`BuildCommand`, `MakeCommand`...) | `run(options)`: `int` | Các lớp lệnh nhận cộng sự qua `__init__` và tham số qua frozen dataclass `*Options` (EPIC-016C) | |
+| `VideoReviewer` (cổng), `StandardVideoReviewer` | `review(project, profile)` | Tách logic rà soát khỏi CLI, trả về `ReviewResult(exit_code, findings, has_flags)` (EPIC-016C) | |
+| `find_repo_root(path: Path)` | `repo_root.py` | Hàm công khai tìm gốc kho lưu trữ, thay thế các hàm riêng `_repo_root` nhập chéo tệp (EPIC-016C) | |
+| `available_cores()`, `renderer()`, `workers_for()` | `runtime.py` | Tiện ích runtime tách khỏi CLI, giải quyết phụ thuộc vòng (EPIC-016C) | |
 
 ## 4. Phụ thuộc
 Tất cả mô-đun qua gói gốc. Không mô-đun nào nhập `project` (kiểm tự động).

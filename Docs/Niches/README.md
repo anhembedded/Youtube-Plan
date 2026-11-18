@@ -72,18 +72,44 @@ Tiêu chí chọn ngách (nguồn duy nhất): [Niche-Criteria](../Project-Manag
 | AMN-13 Chiến tranh Việt Nam từ góc nhìn người Việt, thị trường Mỹ | Owner, 2026-11-13 | Gate 2 PASS, De-risk (D-092) | [Discover](AMN-13_Vietnam-War-Vietnamese-Eyes/Research/Discover.md) |
 | AMN-11 Tư duy kỹ sư phần mềm thời AI (hiểu lầm khi dùng AI, phỏng vấn, tư duy thiết kế), Việt Nam trước | Owner, 2026-11-10 | Gate 2 PASS, De-risk (D-041) | [Discover](AMN-11_Software-Engineering-Thinking/Research/Discover.md) |
 
-## Quy ước thư mục
+## Quy ước thư mục ngách chuẩn (D-141)
 ```text
 Docs/Niches/<mã ngách>_<tên>/
   Niche.md                      tóm tắt ngách ở cấp cổng
+  rules/                        TẦNG 0: Hiến pháp ngách, quy chuẩn biên tập, bằng chứng & phong cách (D-141)
+    00_PROJECT_CONSTITUTION.md  tôn chỉ ngách, sứ mệnh, lằn ranh đỏ & các nguyên tắc bất biến
+    01_EDITORIAL_RULES.md       5 nguyên tắc biên tập cốt lõi, lưỡi dao biên tập, ranh giới cấm
+    02_EVIDENCE_RULES.md        hệ thống phân loại F/I/H/U, tiêu chuẩn bản quyền Tier B / Tier C
+    03_STYLE_GUIDE.md           bản sắc thị giác, bảng màu, typography, âm thanh & giọng đọc
   Channel/                      hồ sơ CHÍNH THỨC của kênh (đã được owner duyệt từ Research)
     README.md                   mục lục & sổ mã chính thức (CH-n, AX-n), nối ngược về Research/ và D-nnn
     Identity-and-Profile.md     tên kênh, ảnh đại diện, mô tả YouTube/TikTok/Facebook (CH-1..CH-3)
     Platform-Settings.md        cài đặt YouTube Studio, mặc định tải lên, nhãn AI (CH-4..CH-5)
-    Editorial-and-Trust.md      định vị, lưỡi dao biên tập, văn phong, dấu hiệu tin cậy (CH-6..CH-10)
+    Editorial-and-Trust.md      định vị, văn phong, dấu hiệu tin cậy, nguyên tắc trải nghiệm (CH-6..CH-12)
   Research/                     nghiên cứu & phương án CHƯA CHÍNH THỨC (Discover, PRB, CR, SL, OPT)
-  Workflow/                     quy trình sản xuất lặp lại của ngách (Video-Workflow.md)
-  Videos/<chủ đề>-<năm>/        mỗi video một thư mục (Pilot-Brief.md, S2_*.md, Editor-Brief.md, Publish-Pack.md, Results.md)
+  Videos/<chủ đề>-<năm>/        mỗi video một cây thư mục chuẩn 8 tầng (khởi tạo qua init_video.py)
+    01_EDITORIAL_DIRECTION.md   Tầng 1: Đề tài, câu hỏi mở, insight trung tâm
+    02_SOURCE_DOSSIER.md        Tầng 2: Sổ bằng chứng F/I/H/U, hồ sơ nguồn, bản quyền
+    TRACKING.md                 theo dõi tiến độ, 9 cổng chất lượng QG-0..QG-8, giờ owner
+    DECISIONS.md                nhật ký quyết định sáng tạo & sản xuất nội bộ video
+    Results.md                  bảng giờ thực tế KPI-7 & số đo phân phối
+    assets/                     kho tư liệu hình ảnh, bản đồ, đồ họa
+    evidence/                   bản lưu các trang tài liệu nguồn
+    long/                       nhánh video dài (16:9)
+      03_DIRECTOR_BLUEPRINT.md  Tầng 3: Bản thiết kế đạo diễn 6 module (🔴 HG-1)
+      04_STORY_ARCHITECTURE.md  Tầng 4: Cấu trúc chuyện kể Sequence & Beat Sheet
+      06_VISUAL_STORYBOARD.md   Tầng 6: Phân cảnh thị giác
+      06b_AUDIO_DESIGN.md       Tầng 6: Thiết kế âm thanh, nhạc nền, tiếng động
+      07_REVIEW_REPORT.md       Tầng 7: Báo cáo phản biện 5 vai (🔴 HG-2)
+      storyboard/               bản vẽ hoặc ảnh xuất phân cảnh
+      en/ & vi/                 nhánh ngôn ngữ
+        05_SCRIPT.md            Tầng 5: Kịch bản 3 lượt viết
+        05b_VOICE_DIRECTION.md  chỉ đạo diễn xuất giọng đọc
+        08_FINAL_QC.md          Tầng 8: Nghiệm thu điện thoại thật (🔴 HG-3)
+        clips/, produce/, publish/ (chứa Publish-Pack.md)
+    short/                      nhánh video ngắn (9:16) cấu trúc tương tự long/
+
+*Quy trình chung dùng chung toàn bộ tại [`Docs/Documentary-System/`](../Documentary-System/README.md).*
 ```
 ## Khi phải đổi sang ngách khác
 1. **Mỗi ngách ứng viên một thư mục và một epic Discover riêng:** thư mục `Docs/Niches/AMN-n_<tên>/` (mẫu: [niche.md](../../.agents/templates/niche.md)) và `Tasks/epics/EPIC-nnn_discover-<tên>/` (theo mẫu của [EPIC-002](../../Tasks/epics/EPIC-002_discover-chinese-history/README.md)). Epic mới lấy số kế tiếp, không dùng lại số của epic cũ.

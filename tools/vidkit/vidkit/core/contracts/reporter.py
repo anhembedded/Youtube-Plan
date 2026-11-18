@@ -20,3 +20,7 @@ class Reporter(ABC):
     @abstractmethod
     def warn(self, message: str) -> None:
         """A finding the user should read."""
+
+    def error(self, message: str) -> None:
+        """An error finding or command failure."""
+        self.warn(message)

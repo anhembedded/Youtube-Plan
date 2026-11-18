@@ -10,10 +10,13 @@ from vidkit.core import VidkitError
 from vidkit.media import FallbackProbe, FfmpegFrameGrabber, FfmpegInfoProbe, FfmpegMeter, FfprobeProbe
 from vidkit.qa import CheckRow, GridSheetMaker, MeterVideoChecks, ReviewProfile, SubtitleLine
 
+from ..contracts.commands import ReviewCommand
+from ..contracts.review import VideoReviewer
+from ..models.options import ReviewOptions, ReviewResult
 from .json_niche_pack_loader import JsonNichePackLoader
-from .video_project_cli import _repo_root
+from .repo_root import find_repo_root
 
-__all__ = ["add_review_arguments", "run_video_review", "sample_times", "table"]
+__all__ = ["StandardReviewCommand", "StandardVideoReviewer", "add_review_arguments", "run_video_review", "sample_times", "table"]
 
 
 def add_review_arguments(parser: argparse.ArgumentParser) -> None:
@@ -52,25 +55,83 @@ def table(rows: list[CheckRow]) -> str:
     return "\n".join(lines + [f"| {r.id} | {r.check} | {r.value.replace('|', '/')} | {r.verdict} |" for r in rows])
 
 
+class StandardVideoReviewer(VideoReviewer):
+    """Run probe, audio/video checks, table formatting, and contact sheets (EPIC-016C)."""
+
+    def __init__(
+        self,
+        probe,
+        pack_loader,
+        meter,
+        frame_grabber,
+        srt_reader,
+        reporter,
+        repo_finder=find_repo_root,
+    ) -> None:
+        self._probe = probe
+        self._pack_loader = pack_loader
+        self._meter = meter
+        self._frame_grabber = frame_grabber
+        self._srt_reader = srt_reader
+        self._reporter = reporter
+        self._repo_finder = repo_finder
+
+    def review(self, options: ReviewOptions) -> ReviewResult:
+        """Measure the video, output table and contact sheets, and return structured result."""
+        facts = self._probe.facts(options.video)
+        cues = None if options.srt is None else [SubtitleLine(c.start, c.end, c.lines or (c.text,)) for c in self._srt_reader.read(options.srt)]
+        pack = self._pack_loader.load(options.niche) if options.niche else None
+        profile = pack.review if pack else ReviewProfile()
+        rows = MeterVideoChecks(self._meter, profile).rows(options.video, facts.duration, facts.fps, cues)
+        try:
+            levels = self._meter.levels(options.video)
+        except Exception:
+            levels = None
+        self._reporter.info(f"# Review of {options.video.name}\n\n- duration: {facts.duration:.2f} s, {facts.width}x{facts.height} at {facts.fps:g} fps\n\n{table(rows)}")
+        if not options.no_sheets:
+            step = options.step if options.step is not None else (pack.sheet_step if pack else 1.0)
+            sheets = GridSheetMaker(self._frame_grabber).make(options.video, sample_times(facts.duration, step), options.out)
+            self._reporter.info("\nContact sheets (look at every one): " + ", ".join(str(s) for s in sheets.pages))
+            if sheets.skipped:
+                self._reporter.info("No frame at these seconds (the picture ends before the file does): " + ", ".join(f"{t:g}" for t in sheets.skipped))
+        self._reporter.info("\nFLAG = outside the threshold; REVIEW = needs a human look; INFO = reported only.")
+        exit_code = 1 if any(r.verdict == "FLAG" for r in rows) else 0
+        return ReviewResult(rows=tuple(rows), facts=facts, levels=levels, exit_code=exit_code)
+
+
+class StandardReviewCommand(ReviewCommand):
+    """The numbered checks and contact sheets of a rendered video (EPIC-016C)."""
+
+    def __init__(self, reviewer: VideoReviewer, reporter) -> None:
+        self._reviewer = reviewer
+        self._reporter = reporter
+
+    def run(self, options: ReviewOptions) -> int:
+        """Run video review and return exit code."""
+        try:
+            return self._reviewer.review(options).exit_code
+        except (VidkitError, OSError) as e:
+            print(f"ERROR: {e}", file=sys.stderr)
+            return 1
+
+
 def run_video_review(args: argparse.Namespace) -> int:
-    """Measure the video, print the table and write the sheets; the exit code is 1 when a row is `FLAG`, else 0 (`REVIEW` rows need a person, not a code).
+    """Measure the video, print the table and write the sheets; the exit code is 1 when a row is `FLAG`, else 0.
 
     >>> run_video_review.__name__
     'run_video_review'
     """
-    try:
-        facts = FallbackProbe(FfprobeProbe(), FfmpegInfoProbe()).facts(args.video)
-        cues = None if args.srt is None else [SubtitleLine(c.start, c.end, c.lines or (c.text,)) for c in SrtReader().read(args.srt)]
-        pack = JsonNichePackLoader(args.repo or _repo_root(args.video)).load(args.niche) if args.niche else None
-        rows = MeterVideoChecks(FfmpegMeter(), pack.review if pack else ReviewProfile()).rows(args.video, facts.duration, facts.fps, cues)
-        print(f"# Review of {args.video.name}\n\n- duration: {facts.duration:.2f} s, {facts.width}x{facts.height} at {facts.fps:g} fps\n\n{table(rows)}")
-        if not args.no_sheets:
-            sheets = GridSheetMaker(FfmpegFrameGrabber()).make(args.video, sample_times(facts.duration, args.step if args.step is not None else (pack.sheet_step if pack else 1.0)), args.out)
-            print("\nContact sheets (look at every one): " + ", ".join(str(s) for s in sheets.pages))
-            if sheets.skipped:
-                print("No frame at these seconds (the picture ends before the file does): " + ", ".join(f"{t:g}" for t in sheets.skipped))
-        print("\nFLAG = outside the threshold; REVIEW = needs a human look; INFO = reported only.")
-        return 1 if any(r.verdict == "FLAG" for r in rows) else 0
-    except (VidkitError, OSError) as e:
-        print("ERROR: " + str(e), file=sys.stderr)
-        return 1
+    from .command_wiring import CommandWiring
+    from ..models.options import ReviewOptions
+    opts = ReviewOptions(
+        video=args.video,
+        srt=getattr(args, "srt", None),
+        out=getattr(args, "out", Path("review_out")),
+        step=getattr(args, "step", None),
+        no_sheets=getattr(args, "no_sheets", False),
+        niche=getattr(args, "niche", None),
+        repo=getattr(args, "repo", None),
+    )
+    probe = FallbackProbe(FfprobeProbe(), FfmpegInfoProbe())
+    meter = FfmpegMeter()
+    return CommandWiring(repo_root=opts.repo, probe=probe, meter=meter).review_command().run(opts)

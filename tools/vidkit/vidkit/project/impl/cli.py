@@ -33,36 +33,9 @@ from .voice_cli import add_join_arguments, add_retime_arguments, add_subtitle_ar
 from .fx_demo_cli import add_fx_demo_arguments, run_fx_demos
 from .system_clock import SystemClock
 
-__all__ = ["compose", "main"]
+from .runtime import available_cores, renderer, workers_for
 
-
-def workers_for(cores: int, requested: int | None = None) -> int:
-    """How many render processes to use: the one asked for, else sized for physical cores and encoder headroom (never fewer than one, EPIC-014C).
-
-    >>> (workers_for(8), workers_for(2), workers_for(1), workers_for(8, 3))
-    (4, 1, 1, 3)
-    """
-    if requested is not None:
-        return max(1, requested)
-    return max(1, cores - 1) if cores <= 4 else min(cores - 1, max(3, cores // 2))
-
-
-def available_cores() -> int:
-    """The cores this process may use (respects a container or affinity limit), else the machine's count.
-
-    >>> available_cores() >= 1
-    True
-    """
-    return len(os.sched_getaffinity(0)) if hasattr(os, "sched_getaffinity") else (os.cpu_count() or 1)
-
-
-def renderer(workers: int) -> SceneRenderer:
-    """One process renders in order; more processes render chunks of frames at once.
-
-    >>> type(renderer(1)).__name__, type(renderer(2)).__name__
-    ('FrameSceneRenderer', 'ParallelSceneRenderer')
-    """
-    return FrameSceneRenderer(MonotonicStopwatch()) if workers <= 1 else ParallelSceneRenderer(MonotonicStopwatch(), workers)
+__all__ = ["available_cores", "compose", "main", "renderer", "workers_for"]
 
 
 def compose(workers: int = 1, max_image_bytes: int | None = None) -> StandardClipBuilder:
