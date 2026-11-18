@@ -37,10 +37,10 @@
 
 Mọi khuyết tật phát hiện đều phải được mô tả đầy đủ theo cấu trúc 6 trường chuẩn kèm phân tích đánh đổi (Trade-off):
 
-| Mã lỗi | Vị trí (Shot / Beat / Đoạn) | Vai phản biện | Mức độ (Critical / Major / Minor) | Mô tả lỗi & Cơ chế gốc | Hệ quả nếu giữ nguyên | Đề xuất xử lý | Đánh đổi (Trade-off) | Trạng thái |
+| Mã lỗi | Vị trí & Biến thể (Shot / Phân đoạn / Ngôn ngữ) | Vai phản biện | Mức độ (Critical / Major / Minor) | Mô tả lỗi & Cơ chế gốc | Hệ quả nếu giữ nguyên | Đề xuất xử lý | Đánh đổi (Trade-off) | Trạng thái |
 | :---: | :---: | :---: | :---: | :--- | :--- | :--- | :--- | :---: |
-| `ERR-01` | Shot 04 (0:40) | Fact Auditor | Major | Lời kể khẳng định sự kiện diễn ra vào năm X nhưng tài liệu lưu trữ xác nhận là năm Y (`F-02`). Cơ chế: nhầm lẫn trong quá trình viết kịch bản lượt 2. | Làm sai lệch dữ kiện của tập phim | Sửa mốc thời gian và thu lại câu thoại này | Tốn 3 phút render lại câu thoại | 🟢 Đã sửa |
-| `ERR-02` | Seq 3 (4:15) | Narrative Critic | Minor | Nhạc nền dồn dập kéo dài liên tục không có điểm nghỉ. Cơ chế: thiếu khoảng lặng âm thanh. | Gây mệt mỏi thính giác cho người nghe | Chèn 1.5s im lặng (giữ Room Tone) sau câu hỏi bước ngoặt | Chỉnh lại keyframe track BGM | 🟢 Đã sửa |
+| `ERR-01` | Shot 04 (0:40) [VI] | Fact Auditor | Major | Lời kể khẳng định sự kiện diễn ra vào năm X nhưng tài liệu lưu trữ xác nhận là năm Y (`F-02`). Cơ chế: nhầm lẫn trong quá trình viết kịch bản lượt 2. | Làm sai lệch dữ kiện của tập phim | Sửa mốc thời gian và thu lại câu thoại này | Tốn 3 phút render lại câu thoại | 🟢 Đã sửa |
+| `ERR-02` | Seq 3 (4:15) [Chung] | Narrative Critic | Minor | Nhạc nền dồn dập kéo dài liên tục không có điểm nghỉ. Cơ chế: thiếu khoảng lặng âm thanh. | Gây mệt mỏi thính giác cho người nghe | Chèn 1.5s im lặng (giữ Room Tone) sau câu hỏi bước ngoặt | Chỉnh lại keyframe track BGM | 🟢 Đã sửa |
 
 ---
 
@@ -57,3 +57,11 @@ Nếu phát hiện lỗi hệ thống không thể sửa chữa cục bộ:
 ## 4. Quyết định Cổng QG-7
 - **Kết luận:** [🟢 PASS — Đủ điều kiện trình Owner phê duyệt Cổng cứng HG-2]
 - **Người ký duyệt báo cáo:** [Hội đồng phản biện độc lập]
+
+---
+
+## 5. Phê duyệt Cổng Cứng của Người phụ trách (Owner Sign-off — 🔴 HG-2)
+
+- [ ] Phê duyệt Gói Tiền kỳ hoàn chỉnh (Kịch bản, Storyboard, Kế hoạch Âm thanh) để chuyển sang Quy trình 3 (Sản xuất Kỹ thuật & Thu âm).
+- **Ý kiến chỉ đạo của Owner:**
+- **Ngày duyệt:**

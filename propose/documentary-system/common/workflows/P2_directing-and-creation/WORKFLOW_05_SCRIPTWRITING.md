@@ -5,7 +5,8 @@
 - **Sản phẩm bàn giao:**
   - `[format]/[lang]/05_SCRIPT.md` (Kịch bản hoàn chỉnh qua 3 lượt viết)
   - `[format]/[lang]/05b_VOICE_PRODUCTION.md` (Hồ sơ cấu hình giọng đọc AI & Từ điển phiên âm)
-- **Tài liệu phương pháp liên quan:** [GUIDE_DOCUMENTARY_DIRECTING.md](../../guides/GUIDE_DOCUMENTARY_DIRECTING.md)
+- **Mẫu hồ sơ:** [05_SCRIPT.template.md](../../artifact-templates/05_SCRIPT.template.md), [05b_VOICE_PRODUCTION.template.md](../../artifact-templates/05b_VOICE_PRODUCTION.template.md)
+- **Tài liệu phương pháp liên quan:** [GUIDE_DOCUMENTARY_DIRECTING.md](../../guides/GUIDE_DOCUMENTARY_DIRECTING.md), [GUIDE_VOICEOVER_WRITING.md](../../guides/GUIDE_VOICEOVER_WRITING.md)
 
 ---
 
@@ -81,7 +82,7 @@ Sản phẩm được lưu tại thư mục ngôn ngữ tương ứng:
 - `long/vi/05_SCRIPT.md` và `long/vi/05b_VOICE_PRODUCTION.md`
 - `short/en/05_SCRIPT.md` và `short/en/05b_VOICE_PRODUCTION.md`
 - `short/vi/05_SCRIPT.md` và `short/vi/05b_VOICE_PRODUCTION.md`
-Tuân thủ đầy đủ mẫu tại `common/artifact-templates/05_SCRIPT.template.md` và `05b_VOICE_PRODUCTION.template.md`.
+Tuân thủ đầy đủ mẫu tại [05_SCRIPT.template.md](../../artifact-templates/05_SCRIPT.template.md) và [05b_VOICE_PRODUCTION.template.md](../../artifact-templates/05b_VOICE_PRODUCTION.template.md).
 
 ---
 

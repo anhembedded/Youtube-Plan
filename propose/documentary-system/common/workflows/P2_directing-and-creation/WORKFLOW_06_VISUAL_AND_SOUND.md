@@ -6,6 +6,7 @@
   - `[format]/06_VISUAL_STORYBOARD.md` (Bảng phân cảnh khung hình 10 trường)
   - `[format]/06b_AUDIO_DESIGN.md` (Bản thiết kế âm thanh 4 lớp)
   - `[format]/storyboard/` (Thư mục chứa các khung hình phác thảo / mockup phân cảnh)
+- **Mẫu hồ sơ:** [06_VISUAL_STORYBOARD.template.md](../../artifact-templates/06_VISUAL_STORYBOARD.template.md), [06b_AUDIO_DESIGN.template.md](../../artifact-templates/06b_AUDIO_DESIGN.template.md)
 - **Tài liệu phương pháp liên quan:** [GUIDE_VISUAL_STORYTELLING.md](../../guides/GUIDE_VISUAL_STORYTELLING.md)
 
 ---
@@ -79,7 +80,7 @@ Sản phẩm được lưu tại thư mục định dạng tương ứng:
 - `long/06_VISUAL_STORYBOARD.md` và `long/06b_AUDIO_DESIGN.md`
 - `short/06_VISUAL_STORYBOARD.md` và `short/06b_AUDIO_DESIGN.md`
 - Thư mục hình ảnh mẫu: `[format]/storyboard/`
-Tuân thủ đầy đủ cấu trúc mẫu tại `common/artifact-templates/06_VISUAL_STORYBOARD.template.md` và `06b_AUDIO_DESIGN.template.md`.
+Tuân thủ đầy đủ cấu trúc mẫu tại [06_VISUAL_STORYBOARD.template.md](../../artifact-templates/06_VISUAL_STORYBOARD.template.md) và [06b_AUDIO_DESIGN.template.md](../../artifact-templates/06b_AUDIO_DESIGN.template.md).
 
 ---
 
@@ -96,7 +97,7 @@ Tuân thủ đầy đủ cấu trúc mẫu tại `common/artifact-templates/06_V
 1. *Nếu tắt tiếng và chỉ nhìn chuỗi hình ảnh, người xem có hiểu được mạch chuyển động câu chuyện không?*
 2. *Có shot nào bị lỗi "hình ảnh minh họa câu chữ" một cách nhàm chán không?*
 3. *Nhạc nền có lấn át dải tần của giọng đọc không?*
-4. *Các hình ảnh đề xuất có dính cờ đỏ bản quyền (Tier C) chưa được kiểm duyệt không?*
+4. *Các hình ảnh đề xuất có dính cờ đỏ bản quyền (`Tier C`) chưa được kiểm duyệt không?*
 5. *Các shot cần đồ họa mới đã có mô tả Spec rõ ràng chưa?*
 
 ---

@@ -5,7 +5,7 @@
 - **Sản phẩm bàn giao:** `02_SOURCE_DOSSIER.md` (hồ sơ cấp tập phim) và thư mục lưu trữ `evidence/`
 - **Mẫu hồ sơ:** [02_SOURCE_DOSSIER.template.md](../../artifact-templates/02_SOURCE_DOSSIER.template.md)
 - **Tài liệu phương pháp liên quan:** [GUIDE_EVIDENCE_AUDITING.md](../../guides/GUIDE_EVIDENCE_AUDITING.md)
-- **Căn cứ kiến trúc:** [D-141](../../../../Docs/Decisions/D-141_three-process-8-layer-documentary-system.md), [EPIC-017](../../../../Tasks/epics/EPIC-017_8-layer-documentary-directing-system/README.md)
+- **Căn cứ kiến trúc:** [D-141](../../../../../Docs/Decisions/D-141_three-process-8-layer-documentary-system.md), [EPIC-017](../../../../../Tasks/epics/EPIC-017_8-layer-documentary-directing-system/README.md)
 
 ---
 
@@ -24,14 +24,14 @@
   - `H-n` (Hypothesis — Giả thuyết còn tranh cãi).
   - `U-n` (Unverified / Myth — Giai thoại truyền miệng, dã sử).
 - Thiết lập nguyên tắc **Đóng băng Cấp độ (Level Freezing)** nhằm ngăn chặn việc "thổi phồng nhận thức" (Epistemic Inflation) ở các khâu viết kịch bản sau này.
-- Rà soát bản quyền tư liệu nghe nhìn và hình ảnh, phân định rõ ràng giữa tư liệu phạm vi công cộng (Tier B) và tư liệu vướng bản quyền cần cảnh báo dừng lại (Tier C).
+- Rà soát bản quyền tư liệu nghe nhìn và hình ảnh, phân định rõ ràng giữa tư liệu phạm vi công cộng (`Tier B`) và tư liệu vướng bản quyền cần cảnh báo dừng lại (`Tier C`).
 
 ---
 
 ## 3. Inputs (Đầu vào Bắt buộc)
 1. `01_EDITORIAL_DIRECTION.md` (Đã vượt qua cổng `QG-1`): Câu hỏi trung tâm, nghịch lý dẫn chuyện và biên giới nội dung (`In-Scope` / `Out-of-Scope`).
 2. **Bộ luật ngách Tầng 0:**
-   - `00_PROJECT_CONSTITUTION.md`: Các giới hạn tự chủ Tier B/C và đạo đức sử dụng tư liệu.
+   - `00_PROJECT_CONSTITUTION.md`: Các giới hạn tự chủ `Tier B`/`Tier C` và đạo đức sử dụng tư liệu.
    - `02_EVIDENCE_RULES.md`: Quy chuẩn trích dẫn nguồn và tiêu chuẩn bản quyền của ngách.
 3. Các kho tài liệu lưu trữ mở, ấn phẩm học thuật, kỷ yếu nghiên cứu, hồ sơ giải mật, bảo tàng và thư viện số.
 
@@ -41,9 +41,9 @@
 1. **Không có bằng chứng = Không tồn tại:** Mọi dữ kiện đưa vào phim phải có ít nhất một nguồn kiểm chứng có thể truy vết được. Cấm đưa vào những tình tiết nghe đồn không rõ nguồn gốc mà không gán nhãn `U-n`.
 2. **Nguyên tắc Đóng băng Cấp độ (Level Freezing Rule):** Cấp độ tin cậy được ấn định tại Tầng 2 là **mức trần tuyệt đối**. Khi chuyển sang Tầng 5 (Viết kịch bản), người viết kịch bản tuyệt đối không được phép nâng cấp độ chắc chắn của dữ kiện (ví dụ: biến một giả thuyết `H-n` hay giai thoại `U-n` thành một sự thật khẳng định `F-n`).
 3. **Lưu trữ Bằng chứng Cục bộ:** Mọi tài liệu PDF, bản scan văn khố, hình ảnh nguồn quan trọng phải được lưu bản sao vào thư mục `evidence/` hoặc ghi nhận mã số định danh lưu trữ vĩnh viễn (DOI, mã NARA, link Wayback Machine). Không dựa vào các liên kết web dễ bị đứt gãy (Link Rot).
-4. **Phân định Bản quyền Đỏ - Xanh (Tier B vs Tier C):**
-   - *Tier B (Được dùng tự do):* Tài liệu/hình ảnh Public Domain, CC0 từ bảo tàng, NARA, Wikimedia Commons.
-   - *Tier C (Cảnh báo Dừng lại - Hỏi Owner):* Tư liệu báo chí hiện đại còn bản quyền, ảnh tác giả còn sống giữ bản quyền, clip truyền hình. Bắt buộc gắn cờ cảnh báo đỏ, không được tự ý đưa vào bản dựng chính thức.
+4. **Phân định Bản quyền Đỏ - Xanh (`Tier B` vs `Tier C`):**
+   - *`Tier B` (Được dùng tự do):* Tài liệu/hình ảnh Public Domain, CC0 từ bảo tàng, NARA, Wikimedia Commons.
+   - *`Tier C` (Cảnh báo Dừng lại - Hỏi Owner):* Tư liệu báo chí hiện đại còn bản quyền, ảnh tác giả còn sống giữ bản quyền, clip truyền hình. Bắt buộc gắn cờ cảnh báo đỏ, không được tự ý đưa vào bản dựng chính thức.
 5. **Cấm viết kịch bản tại Tầng 2:** Nhiệm vụ duy nhất là xác lập sự thật và thu thập bằng chứng; không sáng tác lời thoại ở tầng này.
 
 ---
@@ -66,8 +66,8 @@
 - Lập danh mục toàn bộ hình ảnh, bản đồ, bản vẽ, video tư liệu dự kiến dùng vào Bảng 3.
 - Kiểm tra giấy phép: Public Domain (PD), Creative Commons (CC0 / CC-BY), hay All Rights Reserved.
 - Đánh dấu trạng thái sử dụng:
-  - 🟢 **Tier B:** Được phép dùng (PD, CC0 đã kiểm tra trường hạn quyền).
-  - 🔴 **Tier C:** Cảnh báo bản quyền (Ảnh báo chí, ảnh thương mại, tư liệu chưa rõ bản quyền) $\rightarrow$ Tìm giải pháp thay thế nguồn mở hoặc lập hồ sơ xin ý kiến Owner.
+  - 🟢 **`Tier B`:** Được phép dùng (PD, CC0 đã kiểm tra trường hạn quyền).
+  - 🔴 **`Tier C`:** Cảnh báo bản quyền (Ảnh báo chí, ảnh thương mại, tư liệu chưa rõ bản quyền) $\rightarrow$ Tìm giải pháp thay thế nguồn mở hoặc lập hồ sơ xin ý kiến Owner.
 
 ### Bước 4: Tổ chức Lưu trữ Thư mục `evidence/`
 - Tải các tài liệu số (PDF bài báo nghiên cứu, ảnh chụp văn khố, trích đoạn sách) lưu vào thư mục `evidence/` với quy ước đặt tên: `SRC-01_[ten-ngan-gon].pdf`.
@@ -100,7 +100,7 @@ Tuân thủ đầy đủ cấu trúc tại [02_SOURCE_DOSSIER.template.md](../..
 - [ ] Mọi mục `F-n` đều có trích dẫn nguồn `SRC-xx` cụ thể kèm vị trí trang, số hiệu văn bản hoặc đoạn trích kiểm chứng.
 - [ ] Không có bất kỳ nhận định chủ quan (`I-n`) hay giả thuyết (`H-n`) hay giai thoại (`U-n`) nào bị đánh tráo thành `F-n`.
 - [ ] Thư mục `evidence/` lưu trữ đầy đủ bản sao hoặc mã định danh kiểm tra được của các tài liệu quan trọng.
-- [ ] Bảng rà soát bản quyền tư liệu minh bạch, gắn nhãn cảnh báo đỏ đối với các tư liệu Tier C theo đúng Hiến pháp.
+- [ ] Bảng rà soát bản quyền tư liệu minh bạch, gắn nhãn cảnh báo đỏ đối với các tư liệu `Tier C` theo đúng quy định.
 - [ ] Đáp ứng đầy đủ các yêu cầu của Cổng `QG-2` trong [QUALITY_GATES_QG0_TO_QG8.md](../../gates/QUALITY_GATES_QG0_TO_QG8.md).
 
 ---

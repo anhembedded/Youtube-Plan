@@ -1,4 +1,4 @@
-# Tầng 0 — Hiến pháp & Tôn chỉ Ngách (Niche Constitution)
+# Tầng 0 — Tôn chỉ Dự án & Lằn ranh Đỏ của Ngách (Niche Charter & Red Lines)
 
 - **Mã ngách:** {{NICHE_ID}}
 - **Tên ngách:** {{NICHE_TITLE}} (`{{NICHE_SLUG}}`)
@@ -16,7 +16,7 @@
 - **Thị trường mục tiêu:** [Thị trường quốc tế nói tiếng Anh / Thị trường Việt Nam / Song ngữ]
 - **Kỳ vọng trải nghiệm:** [Tìm kiếm sự tĩnh tại, thỏa mãn trí tò mò, hay cảm giác rung động trước lịch sử?]
 
-## 3. Các Nguyên tắc Bất biến (Non-Negotiable Invariants)
+## 3. Các Nguyên tắc Bất biến (Non-Negotiable Principles)
 1. **Sự thật lịch sử là tối thượng:** Không hư cấu dữ kiện lịch sử để câu tương tác; phân định rạch ròi giữa sự thật (`Fact`), nhận định (`Interpretation`) và truyền thuyết (`Myth`).
 2. **Không sao chép nội dung:** 100% kịch bản là sáng tác mới; không đọc lại nguyên văn bản dịch; không sử dụng lại video của kênh khác.
 3. **Tôn trọng bản quyền & Tác quyền:** Chỉ sử dụng hình ảnh thuộc phạm vi công cộng (Public Domain), CC0 hoặc có giấy phép rõ ràng; tuyệt đối không dùng tư liệu dính cờ đỏ pháp lý.

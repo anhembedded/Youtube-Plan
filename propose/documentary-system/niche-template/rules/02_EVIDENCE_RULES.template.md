@@ -27,10 +27,10 @@ Mọi dữ liệu đưa vào kịch bản phải được phân loại và gán 
 ## 2. Tiêu chuẩn Bản quyền Tư liệu Hình ảnh & Video (Copyright Standards)
 
 Tuân thủ nguyên tắc cờ đỏ pháp lý:
-1. **Ưu tiên hàng đầu (Tier B - Được phép tự động sử dụng):**
+1. **Ưu tiên hàng đầu (`Tier B` — Được phép tự động sử dụng):**
    - Hình ảnh tư liệu, tài liệu lịch sử, bản đồ thuộc phạm vi công cộng (Public Domain / CC0) từ các cơ quan lưu trữ quốc gia mở (NARA, Thư viện Quốc hội Mỹ, Wikimedia Commons, kho mở bảo tàng...).
    - Tư liệu lưu trữ công vụ của chính phủ hoặc đã hết hạn bản quyền theo luật định.
-2. **Cảnh báo dừng lại (Tier C - Dừng lại hỏi ý kiến Owner):**
+2. **Cảnh báo dừng lại (`Tier C` — Dừng lại hỏi ý kiến Owner):**
    - Ảnh chụp báo chí hiện đại, ảnh của tác giả còn sống có giữ bản quyền (All Rights Reserved).
    - Đoạn video/footage của các hãng tin, đài truyền hình, kênh khác hoặc tư liệu chưa rõ tình trạng pháp lý.
-   - Khi gặp tài liệu Tier C: Phải tìm phương án thay thế bằng nguồn mở hoặc đề xuất chính thức xin duyệt phương án sử dụng hợp lý (Fair Use) kèm phân tích rủi ro pháp lý.
+   - Khi gặp tài liệu `Tier C`: Phải tìm phương án thay thế bằng nguồn mở hoặc đề xuất chính thức xin duyệt phương án sử dụng hợp lý (Fair Use) kèm phân tích rủi ro pháp lý.

@@ -1,6 +1,6 @@
 # EPIC-016C — Mỗi lệnh là một lớp nhận phụ thuộc qua hàm khởi tạo; cả bộ công cụ có một nơi nối dây
 
-**Status:** 🔵 Backlog
+**Status:** 🟡 In progress
 **Source:** Owner, chat 2026-11-17, ghi ở [D-134](../../../../Docs/Decisions/D-134_vidkit-maintainer-and-refactor-epic.md)
 **Risk:** 🟡 — chạm mọi lệnh; rủi ro là đổi dòng in ra hay mã thoát mà tài liệu và các phiên làm video đang dựa vào
 **Size:** L — 12 tệp lệnh trong `project`, test mô-đun cho từng bước của quy trình
@@ -53,6 +53,12 @@ Làm từng lệnh một, mỗi lệnh một commit, bắt đầu từ `video-bu
 
 ## 6. Verification
 Đếm lại các số của `PRB-6` bằng test kiến trúc; chạy dự án mẫu qua `video-make` và so dòng in với trước; `python3 tools/vidkit/run_tests.py`; `python3 .github/scripts/check_docs.py`. Not done.
+
+## Resume
+- **Last verified result:** EPIC-016B đã hoàn thành và qua rà soát độc lập (PASS).
+- **Unchecked criteria:** Tiêu chí 1 đến 6 của EPIC-016C chưa làm.
+- **Blocker:** Không.
+- **Next action:** Thiết kế hợp đồng abstract command và option value objects trong `project/contracts/` và `project/models/`, bắt đầu chuyển đổi lệnh đầu tiên `video-build`.
 
 ## Notes (written when done)
 Chưa làm.
