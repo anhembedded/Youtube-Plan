@@ -2,7 +2,7 @@
 
 - **Video:** Gulf of Tonkin Incident 1964 (`gulf-of-tonkin-1964`)
 - **Định dạng:** short (Bản dài 16:9 / Bản ngắn 9:16)
-- **Ngách:** {{NICHE_NAME}}
+- **Ngách:** AMN-13 (Where They Stood: Vietnam War)
 - **Ngày lập:** 2026-11-18
 - **Cổng chất lượng:** `QG-6` (đồng hành cùng `06_VISUAL_STORYBOARD.md`)
 - **Trạng thái:** 🟡 Draft / 🟢 Pass (QG-6)

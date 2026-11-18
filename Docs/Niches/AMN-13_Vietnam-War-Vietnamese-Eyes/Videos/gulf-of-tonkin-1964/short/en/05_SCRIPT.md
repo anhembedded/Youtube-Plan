@@ -4,7 +4,7 @@
 - **Định dạng:** short (Bản dài 16:9 / Bản ngắn 9:16)
 - **Ngôn ngữ:** en (Tiếng Anh / Tiếng Việt)
 - **Vai trò ngôn ngữ:** [Ngôn ngữ nguồn (Source Language) / Ngôn ngữ chuyển thể theo D-127]
-- **Ngách:** {{NICHE_NAME}}
+- **Ngách:** AMN-13 (Where They Stood: Vietnam War)
 - **Ngày lập:** 2026-11-18
 - **Cổng chất lượng:** `QG-5`
 - **Trạng thái:** 🟡 Draft / 🟢 Pass (QG-5)

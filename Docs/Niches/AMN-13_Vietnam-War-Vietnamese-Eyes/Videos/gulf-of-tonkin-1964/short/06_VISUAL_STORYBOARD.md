@@ -3,7 +3,7 @@
 - **Video:** Gulf of Tonkin Incident 1964 (`gulf-of-tonkin-1964`)
 - **Định dạng:** short (Bản dài 16:9 / Bản ngắn 9:16)
 - **Ngôn ngữ nguồn (Source Language):** [Tiếng Anh / Tiếng Việt theo D-127]
-- **Ngách:** {{NICHE_NAME}}
+- **Ngách:** AMN-13 (Where They Stood: Vietnam War)
 - **Ngày lập:** 2026-11-18
 - **Cổng chất lượng:** `QG-6` (sau khi hoàn thành sẽ chuyển sang Hội đồng 5 vai `QG-7` trước khi trình 🔴 **HUMAN GATE 2**)
 - **Trạng thái:** 🟡 Draft / 🟢 Pass (QG-6)

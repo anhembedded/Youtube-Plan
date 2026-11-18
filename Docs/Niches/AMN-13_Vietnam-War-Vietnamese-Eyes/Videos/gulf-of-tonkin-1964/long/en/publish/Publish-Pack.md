@@ -3,7 +3,7 @@
 - **Video:** Gulf of Tonkin Incident 1964 (`gulf-of-tonkin-1964`)
 - **Định dạng:** long (Bản dài 16:9 / Bản ngắn 9:16)
 - **Ngôn ngữ:** en (Tiếng Anh / Tiếng Việt)
-- **Ngách:** {{NICHE_NAME}}
+- **Ngách:** AMN-13 (Where They Stood: Vietnam War)
 - **Ngày chuẩn bị:** 2026-11-18
 - **Cổng chất lượng:** `QG-8` — 🔴 **HUMAN GATE 3 (Nghiệm thu Xuất bản)**
 
