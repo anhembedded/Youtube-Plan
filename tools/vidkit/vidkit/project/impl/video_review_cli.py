@@ -82,7 +82,9 @@ class StandardVideoReviewer(VideoReviewer):
         cues = None if options.srt is None else [SubtitleLine(c.start, c.end, c.lines or (c.text,)) for c in self._srt_reader.read(options.srt)]
         pack = self._pack_loader.load(options.niche) if options.niche else None
         profile = pack.review if pack else ReviewProfile()
-        rows = MeterVideoChecks(self._meter, profile).rows(options.video, facts.duration, facts.fps, cues)
+        if self._reporter:
+            self._reporter.info(f"phase quality checks: measuring audio and video quality on {options.video.name}...")
+        rows = MeterVideoChecks(self._meter, profile, reporter=self._reporter).rows(options.video, facts.duration, facts.fps, cues)
         try:
             levels = self._meter.levels(options.video)
         except Exception:
@@ -90,7 +92,12 @@ class StandardVideoReviewer(VideoReviewer):
         self._reporter.info(f"# Review of {options.video.name}\n\n- duration: {facts.duration:.2f} s, {facts.width}x{facts.height} at {facts.fps:g} fps\n\n{table(rows)}")
         if not options.no_sheets:
             step = options.step if options.step is not None else (pack.sheet_step if pack else 1.0)
-            sheets = GridSheetMaker(self._frame_grabber).make(options.video, sample_times(facts.duration, step), options.out)
+            times = sample_times(facts.duration, step)
+            if hasattr(self._frame_grabber, "reporter") and getattr(self._frame_grabber, "reporter", None) is None:
+                self._frame_grabber.reporter = self._reporter
+            if self._reporter:
+                self._reporter.info(f"phase contact sheets: drawing {len(times)} sample frames at {step:g}s step...")
+            sheets = GridSheetMaker(self._frame_grabber, reporter=self._reporter).make(options.video, times, options.out)
             self._reporter.info("\nContact sheets (look at every one): " + ", ".join(str(s) for s in sheets.pages))
             if sheets.skipped:
                 self._reporter.info("No frame at these seconds (the picture ends before the file does): " + ", ".join(f"{t:g}" for t in sheets.skipped))

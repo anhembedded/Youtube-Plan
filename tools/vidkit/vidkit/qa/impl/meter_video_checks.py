@@ -34,13 +34,17 @@ class MeterVideoChecks(VideoChecks):
     'rows'
     """
 
-    def __init__(self, meter: MediaMeter, profile: ReviewProfile | None = None) -> None:
-        self._meter, self._p = meter, profile or ReviewProfile()
+    def __init__(self, meter: MediaMeter, profile: ReviewProfile | None = None, reporter=None) -> None:
+        self._meter, self._p, self._reporter = meter, profile or ReviewProfile(), reporter
 
     def rows(self, path: Path, seconds: float, fps: float, cues: Sequence[SubtitleLine] | None = None) -> list[CheckRow]:
         if not fps > 0:
             raise VidkitError(f"the frame rate read from the file is {fps:g}", file=str(path), fix="check that the file has a video stream with a frame rate")
+        if self._reporter:
+            self._reporter.info("- measuring video luma and motion...")
         mean, change = self._meter.luma(path)             # one pass over the frames serves the flash and the motion rows
+        if self._reporter:
+            self._reporter.info("- measuring audio loudness and silences...")
         out = self._audio(path, seconds) + self._picture(path, fps, mean) + self._motion(fps, change)
         return out + (self._text(cues, seconds) if cues is not None else [])
 
