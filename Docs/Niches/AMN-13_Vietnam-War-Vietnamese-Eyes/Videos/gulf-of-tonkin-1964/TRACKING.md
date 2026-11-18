@@ -25,8 +25,8 @@
 
 | Biến thể | Cổng QG-3 / 🔴 HG-1 (Đạo diễn) | Cổng QG-4 (Cấu trúc) | Cổng QG-5 (Kịch bản) | Cổng QG-6 (Storyboard/Âm thanh) | Cổng QG-7 (Phản biện 5 vai) | 🔴 Cổng HG-2 (Owner duyệt Gói Tiền kỳ) | Dựng vidkit / Thu âm | 🔴 Cổng HG-3 / QG-8 (QC & Duyệt xuất bản) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Bản dài EN (`long/en`)** | 🟢 PASS | 🟢 PASS | 🟢 PASS (3 Pass) | 🟡 Draft 0.3 | 🟢 PASS (Vòng 2) | 🟡 Chờ nghe thử & tạo SFX | ⚪ Pending | ⚪ Pending |
-| **Bản dài VI (`long/vi`)** | 🟢 PASS | 🟢 PASS | 🟢 PASS (3 Pass) | 🟡 Draft 0.3 | 🟢 PASS (Vòng 2) | 🟡 Chờ thu giọng & tạo SFX | 🟡 `VP-005_vi` đã khai báo | ⚪ Pending |
+| **Bản dài EN (`long/en`)** | 🟢 PASS | 🟢 PASS | 🟢 PASS (3 Pass) | 🟢 PASS (42 Shots & Sound 4 lớp) | 🟢 PASS (Vòng 2) | 🟡 Chờ nghe thử & tạo SFX | ⚪ Pending | ⚪ Pending |
+| **Bản dài VI (`long/vi`)** | 🟢 PASS | 🟢 PASS | 🟢 PASS (3 Pass) | 🟢 PASS (42 Shots & Sound 4 lớp) | 🟢 PASS (Vòng 2) | 🟡 Chờ thu giọng & tạo SFX | 🟡 `VP-005_vi` đã khai báo | ⚪ Pending |
 | **Bản ngắn EN (`short/en`)** | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
 | **Bản ngắn VI (`short/vi`)** | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
 
