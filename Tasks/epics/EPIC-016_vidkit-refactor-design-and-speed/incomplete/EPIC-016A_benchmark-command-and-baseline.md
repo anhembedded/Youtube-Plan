@@ -1,6 +1,6 @@
 # EPIC-016A — Có lệnh đo lặp lại được và mốc tốc độ trên máy owner
 
-**Status:** 🔵 Backlog
+**Status:** 🟡 In progress
 **Source:** Owner, chat 2026-11-17, ghi ở [D-134](../../../../Docs/Decisions/D-134_vidkit-maintainer-and-refactor-epic.md)
 **Risk:** 🟢 — chỉ thêm phép đo, không đổi cách dựng; rủi ro là phép đo tự làm chậm bản dựng
 **Size:** M — một lệnh mới trong `project`, bộ bấm giờ trong `render`, một trang số đo
@@ -56,6 +56,12 @@ Chờ owner: chạy lệnh đo trên máy của mình và gửi kết quả (ti�
 
 ## 6. Verification
 Chạy lệnh đo hai lần trên máy đám mây và so độ lệch; so với số ở bản soát xét mục 2; `python3 tools/vidkit/run_tests.py` và `python3 .github/scripts/check_docs.py`. Số của máy owner: Not done cho đến khi owner gửi.
+
+## Resume
+- Last verified result: Bắt đầu EPIC-016A sau khi owner phê duyệt khởi động epic.
+- Unchecked criteria: 1, 2, 3, 4, 5, 6, 7.
+- Blocker: Không có (Chờ owner chạy lệnh đo sau khi hoàn thành cài đặt để lấy mốc máy owner).
+- Next action: Thiết kế hợp đồng benchmark, cài đặt bộ đo stopwatch / timing trong `vidkit.render` và lệnh `vidkit bench` trong `vidkit.project`.
 
 ## Notes (written when done)
 Chưa làm.

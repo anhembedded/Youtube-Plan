@@ -31,17 +31,17 @@
 ### Phân đoạn 1: Mở đầu — Bối cảnh & Nghịch lý (0:00 - 1:30)
 
 #### Beat B01 (0:00 - 0:20) — [Tên beat]
-- **Tín hiệu hình ảnh (Visual Cue):** [Mô tả hình ảnh: Cú máy cận cảnh Macro lướt trên bề mặt hiện vật, ánh sáng vàng mờ]
-- **Tín hiệu âm thanh (Audio Cue):** [BGM drone tối giản, tiếng gõ kim loại trầm đục]
+- **Tín hiệu hình ảnh (Visual Cue):** [Mô tả hình ảnh: Cú máy cận cảnh Macro lướt trên chi tiết nhân vật/tư liệu, ánh sáng tương phản điện ảnh]
+- **Tín hiệu âm thanh (Audio Cue):** [BGM drone tối giản, tiếng hiệu ứng âm thanh trầm sâu]
 - **Lời dẫn (Narration):**
-  > "Nằm sâu dưới lớp bùn lầy suốt hai nghìn năm, hiện vật này dường như không thuộc về thế giới của chúng ta. [F-01]
-  > Một tạo tác bằng đồng thau hoàn hảo đến mức khiến các nhà khảo cổ thời hiện đại phải sững sờ." [I-01]
+  > "Nằm ẩn mình sau những dòng lịch sử chính thống suốt nhiều thập kỷ, câu chuyện này dường như không thuộc về những gì chúng ta từng được biết. [F-01]
+  > Một chuỗi biến cố kịch tính đến mức khiến các nhà nghiên cứu ngày nay vẫn chưa thôi tranh luận." [I-01]
 
 #### Beat B02 (0:20 - 0:50) — [Tên beat]
-- **Tín hiệu hình ảnh (Visual Cue):** [Cắt sang toàn cảnh bảo tàng tĩnh lặng, bóng người đi qua]
-- **Tín hiệu âm thanh (Audio Cue):** [Tiếng cello bắt đầu réo rắt]
+- **Tín hiệu hình ảnh (Visual Cue):** [Cắt sang toàn cảnh không gian sự kiện hoặc chân dung nhân vật trong bóng tối]
+- **Tín hiệu âm thanh (Audio Cue):** [Tiếng cello hoặc dàn dây bắt đầu réo rắt]
 - **Lời dẫn (Narration):**
-  > "Người ta tìm thấy nó ở đâu? Và ai là người đã từng cầm nó trên tay trước khi lịch sử vùi lấp tất cả?"
+  > "Điều gì đã thực sự xảy ra vào khoảnh khắc định mệnh đó? Và tại sao sự thật lại bị chôn vùi lâu đến như vậy?"
 
 ---
 

@@ -31,9 +31,9 @@ Căn cứ kiến trúc sản xuất phim tài liệu 3 quy trình × 8 tầng ([
 - **Tầng sở hữu:** Tầng 0 (Hiến pháp & Luật Ngách).
 - **Vị trí tệp:** Đề tài trong `topic-pool/Topic-Pool.md`.
 - **Tiêu chuẩn kiểm tra:**
-  1. Đề tài có phù hợp với phạm vi và sứ mệnh của ngách (`00_PROJECT_CONSTITUTION`) hay không?
-  2. Đề tài có nguồn tư liệu sơ cấp / thứ cấp khả thi theo tiêu chuẩn bằng chứng (`02_EVIDENCE_RULES`) hay không?
-  3. Có điểm chạm cảm xúc hoặc giá trị tri thức mới mẻ đối với đối tượng khán giả mục tiêu không?
+  1. Đề tài có phù hợp với phạm vi, sứ mệnh và đối tượng khán giả của ngách (`00_PROJECT_CONSTITUTION`) hay không?
+  2. Đề tài có nguồn tư liệu sơ cấp / thứ cấp khả thi (hồ sơ lưu trữ, nhân chứng, hồi ký, tài liệu giải mật, nghiên cứu học thuật hoặc hiện vật lịch sử) theo tiêu chuẩn bằng chứng (`02_EVIDENCE_RULES`) hay không?
+  3. Có điểm chạm cảm xúc, góc khuất chưa kể hoặc giá trị tri thức mới mẻ đối với khán giả không?
 - **Điều kiện PASS:** Đáp ứng đủ 3 tiêu chí; được chọn vào kế hoạch sản xuất.
 
 ---
@@ -54,11 +54,11 @@ Căn cứ kiến trúc sản xuất phim tài liệu 3 quy trình × 8 tầng ([
 - **Hồ sơ đầu ra:** `02_SOURCE_DOSSIER.md` và thư mục `evidence/`.
 - **Tiêu chuẩn kiểm tra:**
   1. Phân loại minh bạch 100% tuyên bố thành 4 nhóm:
-     - `F-n` (Fact): Dữ kiện có nguồn sơ cấp/thứ cấp uy tín xác nhận.
+     - `F-n` (Fact): Dữ kiện có nguồn sơ cấp/thứ cấp uy tín xác nhận (tài liệu lưu trữ, nhân chứng, hồ sơ học thuật...).
      - `I-n` (Interpretation): Nhận định, suy luận chuyên gia (ghi rõ ai suy luận).
-     - `H-n` (Hypothesis): Giả thuyết lịch sử còn tranh cãi (nêu đủ 2 chiều).
-     - `U-n` (Unverified/Myth): Giai thoại dân gian (bắt buộc nêu rõ là truyền thuyết, không đánh tráo thành dữ kiện).
-  2. Mỗi mục `F-n` có trích dẫn nguồn cụ thể (tác giả, tác phẩm, bảo tàng, link lưu trữ).
+     - `H-n` (Hypothesis): Giả thuyết lịch sử/khoa học còn tranh cãi (nêu đủ 2 chiều).
+     - `U-n` (Unverified/Myth): Giai thoại truyền miệng, đồn đoán (bắt buộc nêu rõ, không đánh tráo thành dữ kiện).
+  2. Mỗi mục `F-n` có trích dẫn nguồn cụ thể (tác giả, tài liệu lưu trữ, cơ quan phát hành, link hoặc vị trí trang).
   3. Đã tải hoặc lưu tài liệu gốc trong thư mục `evidence/`.
 - **Điều kiện PASS:** Không còn dữ kiện cốt lõi nào bị thả nổi hoặc gán nhầm Fact trong khi chỉ là giai thoại.
 
