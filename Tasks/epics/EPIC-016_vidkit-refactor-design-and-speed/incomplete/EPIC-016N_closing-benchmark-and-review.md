@@ -6,7 +6,7 @@
 **Size:** S — chạy lệnh đo, cập nhật tài liệu, một lượt rà soát
 **Epic:** [EPIC-016](../README.md)
 **Gate:** Validate
-**Depends on:** Mọi task từ [EPIC-016A](EPIC-016A_benchmark-command-and-baseline.md) đến [EPIC-016M](EPIC-016M_line-length-limit.md)
+**Depends on:** Mọi task từ [EPIC-016A](../completed/EPIC-016A_benchmark-command-and-baseline.md) đến [EPIC-016M](EPIC-016M_line-length-limit.md)
 
 ---
 

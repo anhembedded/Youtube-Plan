@@ -1,0 +1,94 @@
+# Mốc số đo chuẩn hóa `vidkit` (2026-11 Baseline)
+
+**Trạng thái:** v1.0 (2026-11-18, thiết lập ở [EPIC-016A](../../../../Tasks/epics/EPIC-016_vidkit-refactor-design-and-speed/incomplete/EPIC-016A_benchmark-command-and-baseline.md), theo [D-134](../../../../Docs/Decisions/D-134_vidkit-maintainer-and-refactor-epic.md)).  
+**Lệnh đo chuẩn:** `vidkit bench <thư mục dự án>` (hoặc `vidkit video-bench`).  
+**Cơ chế đo:** Lớp bọc đo đếm `TimedLayer` tiêm qua `SceneInstrumenter`, không ghi tệp rác vào thư mục dự án, không đổi điểm ảnh (CR-1, CR-4).
+
+---
+
+## 1. Môi trường đo
+
+1. **Máy đám mây Linux (Mốc soát xét 2026-11-17):**
+   - 4 vCPU, 15 GB RAM, không card đồ họa rời.
+   - Python 3.13, Pillow 12.3.0, ffmpeg 6.1.1 (`libx264`).
+   - Nguồn dữ liệu: [Soát xét thiết kế & tốc độ 2026-11](../reviews/2026-11_design-and-performance.md) mục 2.
+
+2. **Máy thử nghiệm Windows (Mốc thực tế 2026-11-18):**
+   - Intel Core i7 / 8 logic cores, Windows 11.
+   - Python 3.12, Pillow 12.x, ffmpeg (`h264_qsv` / `libx264`).
+
+---
+
+## 2. Bảng số đo: Dự án mẫu `VP-901_en` ở khổ thật 1080 × 1920, 30 fps (702 khung hình, 23.4 s)
+
+Lệnh chạy:
+```bash
+vidkit bench tools/vidkit/examples/sample-video/Docs/Niches/DEMO_Sample/Videos/hello-object-2026/produce/VP-901_en --repo tools/vidkit/examples/sample-video --override-size 1080x1920 --override-fps 30 --workers 4
+```
+
+### 2.1 Vẽ một tiến trình & chuyển đổi byte
+
+| Hạng mục | Máy đám mây (2026-11-17) | Máy đo thực tế (2026-11-18) | Giải thích độ lệch |
+| :--- | :---: | :---: | :--- |
+| **Vẽ khung trung bình (`scene.frame`)** | 136.4 ms / khung | 133.0 ms / khung | Lệch dưới 2.5 %; cấu trúc vi xử lý và xung nhịp đơn nhân tương đương |
+| **Đổi khung sang RGB byte (`tobytes`)** | 6.0 ms / khung | 6.3 ms / khung | Khớp thực tế; chi phí copy ~6.2 MB pixel buffer trong RAM |
+| **`InfoCard` (FX-07, 09, 10)** | 93.4 ms / lần gọi (37.2 %) | 91.3 ms / lần gọi (23.2 %) | Lớp nặng nhất do làm mờ `GaussianBlur` nền thẻ trên toàn khung hình |
+| **`SplitCompare` (FX-06)** | 80.0 ms / lần gọi (21.0 %) | 71.1 ms / lần gọi (19.1 %) | Chi phí lấy mẫu ảnh `resize` Lanczos |
+| **`ImageLayer` (FX-01)** | 69.4 ms / lần gọi (19.8 %) | 65.2 ms / lần gọi (19.1 %) | Chi phí lấy mẫu ảnh `resize` Lanczos |
+| **`PanTiltReveal` (FX-02)** | 56.1 ms / lần gọi (12.7 %) | 51.1 ms / lần gọi (11.9 %) | Crop và lấy mẫu ảnh |
+| **`Spotlight` (FX-03)** | 33.0 ms / lần gọi (3.5 %) | 38.2 ms / lần gọi (4.1 %) | Mặt nạ quầng sáng |
+| **`Timeline` (FX-15)** | 44.8 ms / lần gọi (3.3 %) | 43.0 ms / lần gọi (3.2 %) | Vẽ thanh thời gian |
+| **`SubtitleLayer` (FX-14)** | 3.1 ms / lần gọi (2.4 %) | 3.4 ms / lần gọi (2.7 %) | Đệm chữ đã tối ưu từ EPIC-014A |
+
+### 2.2 Dựng đa tiến trình (`video-build`)
+
+| Số tiến trình | Thời gian (s) | ms / khung | FPS | Tăng tốc (Speedup) | Hiệu suất (Efficiency) |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 1 worker | 83.64 s | 119.1 ms | 8.4 fps | 1.00x | 100.0 % |
+| 4 workers | 38.15 s | 54.3 ms | 18.4 fps | 2.19x | 54.8 % |
+
+---
+
+## 3. Bảng số đo: Video thật `VP-001_en` (1080 × 1920, 30 fps, 2175 khung hình, 72.5 s)
+
+Lệnh chạy:
+```bash
+vidkit bench Docs/Niches/AMN-8_Museum-Object-Stories/Videos/dong-son-short-sword-2026/produce/VP-001_en --every-k 6 --workers 4
+```
+
+### 3.1 Vẽ một tiến trình & phân rã lớp
+
+| Lớp hiệu ứng | Lần gọi | Tổng thời gian (s) | ms / lần gọi | % thời gian vẽ |
+| :--- | :---: | :---: | :---: | :---: |
+| `PanTiltReveal` | 294 | 15.179 s | 51.6 ms | 45.0 % |
+| `SplitCompare` | 76 | 9.241 s | 121.6 ms | 27.4 % |
+| `SubtitleLayer` | 381 | 2.857 s | 7.5 ms | 8.5 % |
+| `ImageLayer` | 26 | 1.925 s | 74.0 ms | 5.7 % |
+| `Timeline` | 31 | 1.331 s | 43.0 ms | 3.9 % |
+| `MapJourney` | 17 | 1.177 s | 69.3 ms | 3.5 % |
+| `Spotlight` | 18 | 0.634 s | 35.2 ms | 1.9 % |
+| `InfoCard` | 73 | 0.499 s | 6.8 ms | 1.5 % |
+| `Loupe` | 21 | 0.309 s | 14.7 ms | 0.9 % |
+| `TwoLayerCard` | 21 | 0.219 s | 10.4 ms | 0.6 % |
+| `QuestionCard` | 24 | 0.173 s | 7.2 ms | 0.5 % |
+| `SourceLineLayer` | 381 | 0.159 s | 0.4 ms | 0.5 % |
+| `TextLayer` | 88 | 0.059 s | 0.7 ms | 0.2 % |
+| **Tổng vẽ khung (`scene.frame`)** | **363 (mẫu)** | **34.185 s** | **94.2 ms** | **100.0 %** |
+| **Đổi RGB sang Bytes** | **363 (mẫu)** | **1.623 s** | **4.5 ms** | — |
+
+### 3.2 Dựng đa tiến trình (`video-build`)
+
+| Số tiến trình | Thời gian (s) | ms / khung | FPS | Tăng tốc (Speedup) | Hiệu suất | Parent CPU % |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| 1 worker | 210.72 s | 96.9 ms | 10.3 fps | 1.00x | 100.0 % | 12.1 % |
+| 4 workers | 109.53 s | 50.4 ms | 19.9 fps | 1.92x | 48.1 % | 2.6 % |
+
+---
+
+## 4. Nhận định mốc số đo & Cơ sở tối ưu hóa cho các task kế tiếp
+
+1. **Điểm nghẽn lớn nhất của vẽ đơn tiến trình:**
+   - Lấy mẫu ảnh (`PanTiltReveal`, `SplitCompare`, `ImageLayer`): chiếm tới **78.1 %** thời gian vẽ trên `VP-001_en` và **50.1 %** trên dự án mẫu. Sẽ được giải quyết căn cơ tại [EPIC-016I](incomplete/EPIC-016I_one-reference-sampler.md) (bộ lấy mẫu chuẩn, tránh lấy mẫu thừa) và [EPIC-016J](incomplete/EPIC-016J_draft-render-size.md) (bản nháp khổ nhỏ).
+   - Thẻ và thành phần đứng yên (`InfoCard` tốn tới ~91 ms/lần gọi): sẽ được giải quyết tại [EPIC-016H](incomplete/EPIC-016H_cache-static-content.md) (đệm nội dung đứng yên, vẽ một lần thay vì vẽ lại mỗi khung).
+2. **Điểm nghẽn đa tiến trình (IPC & Scaling):**
+   - 4 workers chỉ đạt speedup ~1.9x đến 2.2x (hiệu suất ~48–55 %). Nguyên nhân chính là overhead chuyển byte khung 6.2 MB qua `pickle`/IPC và serialization. Sẽ được tái cấu trúc triệt để tại [EPIC-016F](incomplete/EPIC-016F_parallel-render-inside-contracts.md).

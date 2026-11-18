@@ -22,7 +22,7 @@ gantt
     Owner cho bat dau                        :done,    s2, after s1, 1d
 
     section 1 Do va sua loi
-    EPIC-016A Benchmark command and baseline :active,  a, after s2, 1d
+    EPIC-016A Benchmark command and baseline :done,    a, after s2, 1d
     EPIC-016B Three defects and project check :        b, after s2, 1d
 
     section 2 Thiet ke
@@ -51,7 +51,7 @@ gantt
 
 | Id | Task | Branch / PR | Risk | Status | Target / Merged |
 | :--- | :--- | :--- | :-: | :--- | :--- |
-| [EPIC-016A](incomplete/EPIC-016A_benchmark-command-and-baseline.md) | Lệnh đo lặp lại được và mốc tốc độ trên máy owner | `main` | 🟢 | 🟡 In progress | — |
+| [EPIC-016A](completed/EPIC-016A_benchmark-command-and-baseline.md) | Lệnh đo lặp lại được và mốc tốc độ trên máy owner | `main` | 🟢 | ✅ Done | 2026-11-18 |
 | [EPIC-016B](incomplete/EPIC-016B_fix-three-defects-and-project-check.md) | Sửa ba lỗi và thêm phép kiểm dự án đã có | `main` | 🟢 | 🔵 Planned | — |
 | [EPIC-016C](incomplete/EPIC-016C_commands-with-one-wiring-place.md) | Lệnh là lớp nhận phụ thuộc; một nơi nối dây | `main` | 🟡 | 🔵 Planned | — |
 | [EPIC-016D](incomplete/EPIC-016D_scene-file-model-and-validation.md) | Tệp cảnh có mô hình có kiểu; tách bộ dựng hình và bộ lập tiếng | `main` | 🟡 | 🔵 Planned | — |

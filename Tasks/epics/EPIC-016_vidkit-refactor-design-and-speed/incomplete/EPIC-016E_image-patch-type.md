@@ -6,7 +6,7 @@
 **Size:** L — hợp đồng của `core` (`Canvas`, `TextRenderer`, `ImageSampler`) và mọi lớp của `fx` dùng chúng
 **Epic:** [EPIC-016](../README.md)
 **Gate:** Implement
-**Depends on:** [EPIC-016A](EPIC-016A_benchmark-command-and-baseline.md) (đo trước và sau)
+**Depends on:** [EPIC-016A](../completed/EPIC-016A_benchmark-command-and-baseline.md) (đo trước và sau)
 
 ---
 

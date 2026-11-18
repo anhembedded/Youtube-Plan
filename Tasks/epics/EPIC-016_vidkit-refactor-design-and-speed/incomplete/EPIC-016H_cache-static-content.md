@@ -6,7 +6,7 @@
 **Size:** L — các lớp thẻ, vùng sáng, mốc thời gian, phụ đề và các hiệu ứng nhãn của `fx`
 **Epic:** [EPIC-016](../README.md)
 **Gate:** Implement
-**Depends on:** [EPIC-016A](EPIC-016A_benchmark-command-and-baseline.md) (đo), [EPIC-016E](EPIC-016E_image-patch-type.md) (kiểu mảnh ảnh để đệm)
+**Depends on:** [EPIC-016A](../completed/EPIC-016A_benchmark-command-and-baseline.md) (đo), [EPIC-016E](EPIC-016E_image-patch-type.md) (kiểu mảnh ảnh để đệm)
 
 ---
 

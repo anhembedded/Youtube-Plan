@@ -6,7 +6,7 @@
 **Size:** M — `media` (bộ đo), cổng đo của `qa`, đối tượng giả trong test
 **Epic:** [EPIC-016](../README.md)
 **Gate:** Implement
-**Depends on:** [EPIC-016A](EPIC-016A_benchmark-command-and-baseline.md) (đo)
+**Depends on:** [EPIC-016A](../completed/EPIC-016A_benchmark-command-and-baseline.md) (đo)
 
 ---
 
