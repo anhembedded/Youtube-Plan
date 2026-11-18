@@ -70,8 +70,10 @@ Owner tải bản dựng lên YouTube Studio (đang xem riêng) và báo ảnh c
 
 Đọc đối chiếu với bản dựng (suy từ thời lượng các clip giọng đọc, lệch khoảng một giây): 3:33 đến 3:48 rơi vào `SC-16` và đầu `SC-17`, 9:45 đến 10:25 nằm trong đoạn chiêm ngưỡng `SC-34`. Cả hai đoạn chỉ có hình cuộn tranh Met `1979.5a–d` (`VA-01`) cùng bản đồ nhỏ, phụ đề và dòng nguồn của mình. Video bị đối chiếu là tập "【锵锵拾遗】EP16 苏州美味，藏书羊肉" (33 phút 03 giây) của kênh YOUKU DOCUMENTARY, chương trình đi Giang Nam của Đậu Văn Đào (ảnh chụp tìm kiếm của owner, ngày 2026-11-18): tiêu đề nói về món ăn Tô Châu, không nói về cuộn tranh. Chưa xem được nội dung tập này nên chưa biết nó có chiếu cuộn tranh (bản Met hoặc bản khác) hay là khớp nhầm. Bản ghi Met nói cuộn ba là miền công cộng (`SRC-402`, `isPublicDomain: true` trong `evidence/met-1979.5-kangxi-scroll3.json`).
 
-Cách xử lý (owner quyết định): xem trả lời trong cuộc trò chuyện và các lựa chọn dưới đây; chưa chọn.
+Cách xử lý: owner đã gửi tranh chấp (Dispute, lý do Public domain, không chọn Escalate to Appeal) ngày 2026-11-18, theo báo trong chat; bên khiếu nại có tối đa 30 ngày để trả lời (hạn khoảng 2026-12-18). Kết quả: chưa có. Các lựa chọn:
 - Màn hình chọn của Studio có hai lựa chọn dùng được: **Trim out segment** (cắt cả hình và tiếng của đoạn bị khớp) và **Dispute** (ghi "mất tối đa 30 ngày; kênh không nhận strike nếu tranh chấp bị từ chối"). Hai lựa chọn xóa/thay nhạc không dùng được vì claim là hình.
 - Dispute (hoặc Escalate to Appeal vì claim chặn video): bên khiếu nại có 30 ngày trả lời; họ có thể thả claim, giữ claim, hoặc gửi yêu cầu gỡ bản quyền, nếu hợp lệ thì video bị gỡ và kênh nhận một cảnh cáo bản quyền (copyright strike) (`SRC-430`).
 - Sửa video: bỏ hoặc thay hai đoạn bị khớp rồi tải bản mới.
 Bản dài này chưa được đăng công khai và chưa nên đăng cho tới khi claim được giải quyết.
+
+**Trạng thái (2026-11-18):** đang chờ bên khiếu nại trả lời. Khi có kết quả (thả claim, giữ claim hoặc yêu cầu gỡ bản quyền) ghi vào đây với ngày.
