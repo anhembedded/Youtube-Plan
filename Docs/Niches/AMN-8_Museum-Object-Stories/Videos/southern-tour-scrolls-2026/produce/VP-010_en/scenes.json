@@ -6,6 +6,7 @@
   "seconds": 0.4
  },
  "pictures": {
+  "THREE": "VA-48_three-scrolls-stacked.jpg",
   "RULER": "VA-47_scroll-ruler-plate.png",
   "KX": "VA-15_portrait-of-kangxi-emperor-42.141.2.jpg",
   "GRID2": "VA-46_kangxi-scroll3-1979.5-colour-grid-2x2-b.jpg",
@@ -1769,54 +1770,20 @@
    "name": "SC-24",
    "source": "Image: The Met · 1979.5a–d · 1984.16a–c · 1988.350a–d",
    "cameras": {
-    "a": {
-     "picture": "VA-42",
+    "g": {
+     "picture": "THREE",
      "keys": [
       {
        "t": 0.0,
-       "x": 2000,
-       "y": 1380,
-       "w": 3400
+       "x": 960,
+       "y": 540,
+       "w": 1920
       },
       {
        "t": 17.22,
-       "x": 1900,
-       "y": 1380,
-       "w": 3000
-      }
-     ]
-    },
-    "b": {
-     "picture": "VA-31",
-     "keys": [
-      {
-       "t": 0.0,
-       "x": 2000,
-       "y": 101,
-       "w": 4000
-      },
-      {
-       "t": 17.22,
-       "x": 2000,
-       "y": 101,
-       "w": 4000
-      }
-     ]
-    },
-    "d": {
-     "picture": "VA-32",
-     "keys": [
-      {
-       "t": 0.0,
-       "x": 2000,
-       "y": 202,
-       "w": 4000
-      },
-      {
-       "t": 17.22,
-       "x": 2000,
-       "y": 202,
-       "w": 4000
+       "x": 960,
+       "y": 520,
+       "w": 1760
       }
      ]
     }
@@ -1824,76 +1791,11 @@
    "layers": [
     {
      "fx": "FX-02",
-     "picture": "VA-42",
-     "camera": "a",
+     "picture": "THREE",
+     "camera": "g",
      "span": [
       0,
-      {
-       "say": "And it is not alone"
-      }
-     ]
-    },
-    {
-     "fx": "FX-02",
-     "picture": "VA-31",
-     "camera": "b",
-     "span": [
-      {
-       "say": "And it is not alone"
-      },
       17.67
-     ],
-     "backdrop": [
-      10,
-      10,
-      10
-     ]
-    },
-    {
-     "fx": "FX-02",
-     "picture": "VA-32",
-     "camera": "d",
-     "span": [
-      {
-       "say": "the Qianlong Emperor"
-      },
-      17.67
-     ],
-     "backdrop": [
-      10,
-      10,
-      10
-     ]
-    },
-    {
-     "fx": "FX-06",
-     "pictures": [
-      "VA-13",
-      "VA-12"
-     ],
-     "boxes": [
-      [
-       500,
-       300,
-       3300,
-       1875
-      ],
-      [
-       800,
-       300,
-       3200,
-       1650
-      ]
-     ],
-     "margin": 1.05,
-     "push": 0.0,
-     "span": [
-      {
-       "say": "Two related scrolls"
-      },
-      {
-       "say": "the Qianlong Emperor"
-      }
      ]
     }
    ],

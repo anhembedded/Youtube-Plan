@@ -1,4 +1,4 @@
-"""Make a throw-away copy of this project at a low resolution (default 960 x 540) so a draft renders about four times faster.
+"""Make a throw-away copy of this project at a low resolution (default 1664 x 936, the smallest size at which the museum record card still fits) so a draft renders about four times faster.
 
 Usage (from anywhere): python low_res_preview.py [WIDTH HEIGHT]
 It writes `VP-010_low` in the temporary folder of the machine (outside the repository, so the project, its manifest and the registers are not touched) and prints
@@ -12,7 +12,8 @@ from pathlib import Path
 
 here = Path(__file__).resolve().parent
 repo = next(p for p in here.parents if (p / ".git").exists())
-w, h = (int(sys.argv[1]), int(sys.argv[2])) if len(sys.argv) == 3 else (960, 540)
+nums = [a for a in sys.argv[1:] if a.isdigit()]
+w, h = (int(nums[0]), int(nums[1])) if len(nums) == 2 else (1664, 936)
 out = Path(tempfile.gettempdir()) / "VP-010_low"
 out.mkdir(exist_ok=True)
 project = json.loads((here / "project.json").read_text(encoding="utf-8"))
@@ -27,7 +28,7 @@ project["output"] = "build"
 scenes = json.loads((here / "scenes.json").read_text(encoding="utf-8"))
 for scene in scenes["scenes"]:    # the museum record card has a floor of text size in pixels: in a small frame it shows fewer lines so that it still fits under the source line
     for layer in scene["layers"]:
-        if layer.get("fx") == "FX-21" and h < 1000:
+        if layer.get("fx") == "FX-21" and h < 1000 and "--trim-card" in sys.argv:
             for key in ("credit", "promise", "subtitle", "eyebrow"):
                 layer.pop(key, None)
             layer["fields"] = layer["fields"][:2]
