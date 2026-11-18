@@ -1,6 +1,6 @@
 # EPIC-017B — Xây dựng Quy trình 2 (Đạo diễn & Sáng tác: `WORKFLOW_03` đến `WORKFLOW_06`) và bộ Hướng dẫn Đạo diễn (`GUIDE_DOCUMENTARY_DIRECTING`, `GUIDE_VISUAL_STORYTELLING`)
 
-**Status:** 🔵 Backlog
+**Status:** 🟢 Completed
 **Source:** Owner, chat 2026-11-18, ghi ở [D-141](../../../../Docs/Decisions/D-141_three-process-8-layer-documentary-system.md)
 **Risk:** 🟡 — trái tim của hệ thống mới; nếu viết chung chung thì trợ lý vẫn sinh ra kịch bản minh họa kiểu cũ
 **Size:** M — 4 tệp quy trình chuẩn 9 mục và 2 tệp hướng dẫn chuyên sâu
@@ -28,11 +28,11 @@ Tầng 3 (Documentary Directing) và các tầng sáng tác kế tiếp (Tầng 
 | CR-4 | Đạo diễn tự do sáng tạo và tách bạch với kỹ thuật dựng | Quy tắc trong `WORKFLOW_03` và `WORKFLOW_06` ghi rõ: không giới hạn ý đồ đạo diễn bởi công cụ hiện tại; cấm viết lời thoại ở Tầng 3 và Tầng 4 | PRB-3, PRB-4 |
 
 ## 3. Acceptance criteria
-- [ ] 1. Viết `WORKFLOW_03_DOCUMENTARY_DIRECTING.md` (chuẩn 9 mục) hướng dẫn thiết kế 6 module đạo diễn (*Central idea, Audience transformation, Dramatic engine, Information architecture, Visual storytelling, Authorial perspective* + Bản đồ khoảng lặng) và dừng chờ Owner duyệt `03_DIRECTOR_BLUEPRINT.md` (Human Gate 1). (CR-3, CR-4; O4, AC5, C7)
-- [ ] 2. Viết `WORKFLOW_04_STORY_ARCHITECTURE.md` (chuẩn 9 mục) hướng dẫn lập *Sequence Map* và *Beat Sheet* (`04_STORY_ARCHITECTURE.md`) từ Blueprint đã duyệt. (CR-3; O4, AC5)
-- [ ] 3. Viết `WORKFLOW_05_SCRIPTWRITING.md` (chuẩn 9 mục) hướng dẫn viết kịch bản qua 3 lượt (*Pass A: Structural Draft, Pass B: Narrative & Voice, Pass C: Compression*) và lập hướng dẫn thu giọng `05b_VOICE_PRODUCTION.md`, cấm tự sửa độ chắc chắn của dữ kiện. (CR-3; O4, AC5, R-17)
-- [ ] 4. Viết `WORKFLOW_06_VISUAL_AND_SOUND.md` (chuẩn 9 mục) hướng dẫn chuyển kịch bản thành `06_VISUAL_STORYBOARD.md` (10 trường mỗi cảnh) và `06b_AUDIO_DESIGN.md` (4 lớp âm thanh: VO, BGM, Ambience, SFX). (CR-3, CR-4; O4, AC5)
-- [ ] 5. Viết `GUIDE_DOCUMENTARY_DIRECTING.md` (chứa phương pháp tư duy đạo diễn và 7 nguyên tắc chống biến hệ thống thành máy sản xuất nội dung công nghiệp) và `GUIDE_VISUAL_STORYTELLING.md` trong `propose/documentary-system/common/guides/`. (CR-4; O4, AC5, R-17)
+- [x] 1. Viết `WORKFLOW_03_DOCUMENTARY_DIRECTING.md` (chuẩn 9 mục) hướng dẫn thiết kế 6 module đạo diễn (*Central idea, Audience transformation, Dramatic engine, Information architecture, Visual storytelling, Authorial perspective* + Bản đồ khoảng lặng) và dừng chờ Owner duyệt `03_DIRECTOR_BLUEPRINT.md` (Human Gate 1). (CR-3, CR-4; O4, AC5, C7)
+- [x] 2. Viết `WORKFLOW_04_STORY_ARCHITECTURE.md` (chuẩn 9 mục) hướng dẫn lập *Sequence Map* và *Beat Sheet* (`04_STORY_ARCHITECTURE.md`) từ Blueprint đã duyệt. (CR-3; O4, AC5)
+- [x] 3. Viết `WORKFLOW_05_SCRIPTWRITING.md` (chuẩn 9 mục) hướng dẫn viết kịch bản qua 3 lượt (*Pass A: Structural Draft, Pass B: Narrative & Voice, Pass C: Compression*) và lập hướng dẫn thu giọng `05b_VOICE_PRODUCTION.md`, cấm tự sửa độ chắc chắn của dữ kiện. (CR-3; O4, AC5, R-17)
+- [x] 4. Viết `WORKFLOW_06_VISUAL_AND_SOUND.md` (chuẩn 9 mục) hướng dẫn chuyển kịch bản thành `06_VISUAL_STORYBOARD.md` (10 trường mỗi cảnh) và `06b_AUDIO_DESIGN.md` (4 lớp âm thanh: VO, BGM, Ambience, SFX). (CR-3, CR-4; O4, AC5)
+- [x] 5. Viết `GUIDE_DOCUMENTARY_DIRECTING.md` (chứa phương pháp tư duy đạo diễn và 7 nguyên tắc chống biến hệ thống thành máy sản xuất nội dung công nghiệp) và `GUIDE_VISUAL_STORYTELLING.md` trong `propose/documentary-system/common/guides/`. (CR-4; O4, AC5, R-17)
 
 ## 4. Approach
 - Soạn thảo trong `propose/documentary-system/common/workflows/P2_directing-and-creation/` và `common/guides/`, tham chiếu tới các tệp mẫu trong `niche-template/rules/` thay vì gán cứng vào một ngách cụ thể.
@@ -50,4 +50,8 @@ Tầng 3 (Documentary Directing) và các tầng sáng tác kế tiếp (Tầng 
 Kiểm tra đủ 9 mục trên cả 4 tệp quy trình và 7 nguyên tắc chống công thức hóa trong tệp hướng dẫn; chạy `python3 .github/scripts/check_docs.py`.
 
 ## Notes (written when done)
-Chưa làm.
+- Đã soạn thảo hoàn chỉnh 4 tệp quy trình chuẩn 9 mục thuộc Quy trình 2 (`WORKFLOW_03` đến `WORKFLOW_06`).
+- Đã quy định rõ ràng 2 Cổng cứng của Owner: 🔴 HG-1 (Duyệt Blueprint trước khi viết thoại) và 🔴 HG-2 (Duyệt Storyboard + Audio Design trước khi sản xuất).
+- Đã tách bạch quy trình viết kịch bản thành 3 lượt độc lập (Pass A: Structural $\rightarrow$ Pass B: Narrative $\rightarrow$ Pass C: Compression) kèm hướng dẫn WPM và từ điển phát âm `05b_VOICE_PRODUCTION.md`.
+- Đã soạn thảo 2 cẩm nang chuyên sâu: `GUIDE_DOCUMENTARY_DIRECTING.md` (với 7 nguyên tắc vàng chống công thức hóa máy móc) và `GUIDE_VISUAL_STORYTELLING.md` (ngữ pháp cú máy, nhịp dựng, quan hệ đa tầng giữa hình và tiếng).
+- Toàn bộ 636 tệp tài liệu dự án vượt qua kiểm tra `check_docs.py` với 0 lỗi.

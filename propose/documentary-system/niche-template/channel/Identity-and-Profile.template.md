@@ -10,7 +10,7 @@
 - **Tên kênh tiếng Anh:** [Tên kênh quốc tế]
 - **Tên kênh tiếng Việt:** [Tên kênh tiếng Việt nếu có kênh riêng]
 - **Handle:** `@{{NICHE_SLUG}}`
-- **Khẩu hiệu (Tagline):** [Câu định vị một dòng, ví dụ: "Những câu chuyện chưa kể phía sau cổ vật nghìn năm"]
+- **Khẩu hiệu (Tagline):** [Câu định vị một dòng, ví dụ: "Những câu chuyện chưa kể phía sau những thời khắc lịch sử và số phận con người"]
 
 ---
 

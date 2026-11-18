@@ -19,4 +19,4 @@
 
 ## 2. Thiết lập Facebook Reels / Trang Cộng đồng
 - **Trang Facebook liên kết:** [Tên Trang]
-- **Mục tiêu tương tác:** Chia sẻ, bình luận bàn luận về lịch sử.
+- **Mục tiêu tương tác:** Chia sẻ, thảo luận và bàn luận sâu sắc về chủ đề của kênh.

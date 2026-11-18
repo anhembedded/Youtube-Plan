@@ -44,5 +44,6 @@
 Viết lại bộ công cụ sang ngôn ngữ C++/Rust độc lập; tạo hình hay giọng bằng AI; thay đổi giao diện dòng lệnh hiện có làm hỏng các dự án `VP-nnn` đã dựng; ép người dùng phải có card đồ họa NVIDIA hoặc cài gói CUDA nặng mới chạy được `vidkit`.
 
 ## Notes (newest first)
+- **2026-11-18 (Ghi chú số đo chuẩn hóa theo EPIC-016A)** — Con số "tăng gấp 5,9 lần" ở ghi chú cũ bên dưới được tính khi so sánh video 07 `VP-001_en` ở khổ 1080 × 1920 (30 fps) với dự án mẫu ở khổ 540 × 960 (15 fps, 351 khung) chưa cùng quy cách khổ và fps. Mốc số đo chuẩn hóa lặp lại được đo cùng dự án và cùng độ phân giải trên cả máy đám mây và máy thật được ghi nhận tại [tools/vidkit/docs/benchmarks/2026-11_baseline.md](../../../tools/vidkit/docs/benchmarks/2026-11_baseline.md). Không sửa lịch sử cũ.
 - **2026-11-15** — Hoàn thành toàn bộ `EPIC-014` (`EPIC-014A` đến `EPIC-014F`): tốc độ dựng thực tế tăng gấp 5,9 lần (từ 5m 5s xuống 10,75s trên dự án mẫu, 21-24 ms/khung), hỗ trợ GPU rời qua `h264_nvenc` / `amf` / `qsv` và lấy mẫu OpenCV / NumPy, bảo đảm 100% tự động lùi về CPU và Pillow trên Linux và máy không card rời. 636 tests xanh, check_docs 0 lỗi.
 - **2026-11-15** — Epic được khởi tạo cùng quyết định [D-116](../../../Docs/Decisions/D-116_vidkit-hardware-and-library-acceleration-with-cpu-fallback.md) theo yêu cầu của owner; 6 task con (`EPIC-014A` đến `EPIC-014F`) đã chia.

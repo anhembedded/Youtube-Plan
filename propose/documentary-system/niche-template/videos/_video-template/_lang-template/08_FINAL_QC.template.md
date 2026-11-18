@@ -15,8 +15,8 @@
 
 | Tiêu chuẩn kiểm tra | Quy chuẩn bắt buộc | Kết quả đo thực tế | Trạng thái |
 | :--- | :--- | :--- | :---: |
-| **Độ phân giải (Resolution)** | 1080p hoặc 4K (1920x1080 cho dài, 1080x1920 cho ngắn) | [Ví dụ: 1080x1920] | 🟢 Đạt |
-| **Tốc độ khung hình (FPS)** | 24 fps / 30 fps / 60 fps ổn định, không drop frame | [Ví dụ: 30.0 fps] | 🟢 Đạt |
+| **Độ phân giải (Resolution)** | 1080p hoặc 4K (1920x1080 cho dài, 1080x1920 cho ngắn) | [Đo thực tế] | 🟢 Đạt |
+| **Tốc độ khung hình (FPS)** | 24 fps / 30 fps / 60 fps ổn định, không drop frame | [Đo thực tế] | 🟢 Đạt |
 | **Bộ giải mã (Codec)** | H.264 / AAC trong container `.mp4` | H.264 / AAC | 🟢 Đạt |
 | **Chất lượng hình ảnh** | Hình ảnh sắc nét, không vỡ hạt, chuyển động mượt | Đã kiểm tra mắt | 🟢 Đạt |
 | **Vùng an toàn giao diện (Safe Zone)** | Phụ đề và chi tiết quan trọng không bị nút Like, Comment của nền tảng che khuất | Đã test lớp phủ UI | 🟢 Đạt |
@@ -27,9 +27,9 @@
 
 | Tiêu chuẩn kiểm tra | Quy chuẩn bắt buộc | Kết quả đo thực tế | Trạng thái |
 | :--- | :--- | :--- | :---: |
-| **Độ to tổng thể (Integrated Loudness)** | -14 LUFS (±1.0 LUFS) | [Ví dụ: -13.8 LUFS] | 🟢 Đạt |
-| **Đỉnh âm lượng thực (True Peak)** | $\le$ -1.0 dBFS (tránh méo tiếng khi nén trên YouTube) | [Ví dụ: -1.2 dBFS] | 🟢 Đạt |
-| **Đồng bộ âm hình (A/V Sync)** | Khớp khẩu hình/tiếng động trong phạm vi $\pm$1 frame | Đã kiểm tra khớp | 🟢 Đạt |
+| **Độ to tổng thể (Integrated Loudness)** | -14 LUFS (±1.0 LUFS) | [Đo thực tế LUFS] | 🟢 Đạt |
+| **Đỉnh âm lượng thực (True Peak)** | $\le$ -1.0 dBFS (tránh méo tiếng khi nén trên YouTube) | [Đo thực tế dBFS] | 🟢 Đạt |
+| **Đồng bộ âm hình (A/V Sync)** | Khớp tiếng động/tiếng nói trong phạm vi $\pm$1 frame | Đã kiểm tra khớp | 🟢 Đạt |
 | **Độ trong trẻo (Clarity)** | Không có tiếng rè, nổ lách tách hoặc mất tiếng đột ngột | Đã nghe tai nghe | 🟢 Đạt |
 
 ---

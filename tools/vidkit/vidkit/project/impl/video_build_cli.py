@@ -10,6 +10,7 @@ from vidkit.audio import MarkdownScriptVoiceReader, SrtReader, SrtWriter, WordSc
 from vidkit.core import Ctx, FocusCropPlanner, PaddedLanczosSampler, PillowFrameBlender, PillowTextRenderer, PlannedCameraFactory, SmoothStep, VidkitError
 from vidkit.media import EncodeProfile, FfmpegEncoder, FfmpegFootageSource, FfmpegInfoProbe, FfmpegLevelMeter, FfmpegSoundMixer, FfprobeProbe, FallbackProbe
 from vidkit.qa import ProbeFactsChecker, RuleLinter, SourceLineRule, StillnessRule, TextOverlapRule, TransitionFloorRule, UnknownLayerRule
+from vidkit.render import MonotonicStopwatch
 from vidkit.scene import CumulativeBoundary
 
 from .console_reporter import ConsoleReporter
@@ -81,6 +82,15 @@ def load_pack(project, repo: Path):
     return JsonNichePackLoader(repo).load(project.niche)
 
 
+def _check_output(video: Path, comp, reporter, t4: float, t_start: float, watch: MonotonicStopwatch) -> int:
+    probe = FallbackProbe(FfprobeProbe(), FfmpegInfoProbe())
+    problems = ProbeFactsChecker(probe).check(video, comp)
+    reporter.info(f"phase file probe checks: {watch.seconds() - t4:.2f} s")
+    reporter.info(f"video-build total: {watch.seconds() - t_start:.2f} s")
+    print(f"{video}: {'matches its composition' if not problems else '; '.join(p.message for p in problems)}")
+    return 1 if any(p.severity == "error" for p in problems) else 0
+
+
 def run_video_build(args: argparse.Namespace, workers: int) -> int:
     """Build the video of the project, lint it, render it with its sound and check the file; return the exit code.
 
@@ -90,25 +100,31 @@ def run_video_build(args: argparse.Namespace, workers: int) -> int:
     from .cli import renderer
     from .video_project_cli import _repo_root
     try:
+        watch = MonotonicStopwatch()
+        t_start, t0 = watch.seconds(), watch.seconds()
         repo = args.repo or _repo_root(args.folder)
         project = JsonProjectLoader(repo).load(args.folder)
         built, ctx, linter = compose_video(project, load_pack(project, repo), accel=getattr(args, "accel", "auto"))
+        ctx.reporter.info(f"phase scene build: {watch.seconds() - t0:.2f} s")
+        t1 = watch.seconds()
         findings = linter.run(built.scene)
+        ctx.reporter.info(f"phase lint: {watch.seconds() - t1:.2f} s")
         for f in findings:
             print(f"{f.severity.upper()} {f.code} {f.scene} {f.second if f.second is None else format(f.second, '.1f')} s: {f.message}")
         if args.lint_only or any(f.severity == "error" for f in findings):
             return 1 if any(f.severity == "error" for f in findings) else 0
         out = project.output
         out.mkdir(parents=True, exist_ok=True)
+        t2 = watch.seconds()
         track = FfmpegSoundMixer().mix(built.cues, built.seconds, out / f"{project.name}_mix.wav", built.loudness)
+        ctx.reporter.info(f"phase audio mix: {watch.seconds() - t2:.2f} s")
         video = out / f"{project.name}.mp4"
         SrtWriter().write(SrtReader().read(project.subtitles), out / f"{project.name}.srt")
         encoder = make_encoder(args, EncodeProfile.final() if args.quality == "final" else EncodeProfile.sample())
+        t3 = watch.seconds()
         renderer(workers).render(built.scene, ctx, encoder, track, video)
-        probe = FallbackProbe(FfprobeProbe(), FfmpegInfoProbe())
-        problems = ProbeFactsChecker(probe).check(video, built.scene.composition)
-        print(f"{video}: {'matches its composition' if not problems else '; '.join(p.message for p in problems)}")
-        return 1 if any(p.severity == "error" for p in problems) else 0
+        ctx.reporter.info(f"phase render and encode: {watch.seconds() - t3:.2f} s")
+        return _check_output(video, built.scene.composition, ctx.reporter, watch.seconds(), t_start, watch)
     except (VidkitError, OSError) as e:
         print("ERROR: " + str(e), file=sys.stderr)
         return 1

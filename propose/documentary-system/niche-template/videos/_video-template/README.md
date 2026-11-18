@@ -1,6 +1,6 @@
 # Cấu trúc Mẫu Thư mục Video (_video-template)
 
-Thư mục mẫu dùng để khởi tạo một thư mục video mới theo chuẩn 3 quy trình × 8 tầng ([D-141](../../../../Docs/Decisions/D-141_three-process-8-layer-documentary-system.md)).
+Thư mục mẫu dùng để khởi tạo một thư mục video mới theo chuẩn 3 quy trình × 8 tầng ([D-141](../../../../../Docs/Decisions/D-141_three-process-8-layer-documentary-system.md)).
 
 ## 1. Ba khối mẫu thành phần:
 - `_root-files/`: Các tệp và thư mục dùng chung ở cấp đề tài (`01_EDITORIAL_DIRECTION`, `02_SOURCE_DOSSIER`, `TRACKING.md`, `DECISIONS.md`, `Results.md`, `evidence/`, `assets/`, `owner-review/`, `proposals/`).

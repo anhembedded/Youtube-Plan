@@ -1,6 +1,6 @@
 # EPIC-016A — Có lệnh đo lặp lại được và mốc tốc độ trên máy owner
 
-**Status:** 🟡 In progress
+**Status:** ✅ Done (2026-11-18)
 **Source:** Owner, chat 2026-11-17, ghi ở [D-134](../../../../Docs/Decisions/D-134_vidkit-maintainer-and-refactor-epic.md)
 **Risk:** 🟢 — chỉ thêm phép đo, không đổi cách dựng; rủi ro là phép đo tự làm chậm bản dựng
 **Size:** M — một lệnh mới trong `project`, bộ bấm giờ trong `render`, một trang số đo
@@ -31,13 +31,13 @@ Mọi task tốc độ của epic cần cùng một thước đo. Hiện chưa c
 | CR-6 | Chạy trên máy không có card rời | Lệnh đo chạy với chỉ Pillow và ffmpeg | PRB-12 |
 
 ## 3. Acceptance criteria
-- [ ] 1. Có một lệnh đo (tên chốt khi thiết kế, e.g. `vidkit bench <thư mục dự án>`) in cho một dự án: số khung, ms mỗi khung khi vẽ trên một tiến trình, phần thời gian của từng lớp hiệu ứng, thời gian đổi khung sang byte, chuyển khung, mã hóa, và thời gian cả lượt với số tiến trình mặc định; kết quả ra bảng Markdown và JSON; không ghi gì vào thư mục dự án. (CR-4; O2)
-- [ ] 2. Bộ dự án mốc cố định: dự án mẫu dựng ở 1080 × 1920, 30 khung/giây (bằng một tùy chọn đổi khổ, dự án mẫu trong repo giữ khổ nhỏ) và `VP-001_en`; có tùy chọn đo mỗi khung thứ k để chạy nhanh. (CR-4)
-- [ ] 3. `video-build` và `video-make` in thời gian từng bước (dựng cảnh, lint, trộn tiếng, vẽ và mã hóa, kiểm tệp, hậu kiểm, tờ ghép) qua `Reporter`. (CR-4; C3)
-- [ ] 4. Lệnh đo báo phần CPU của từng vai (tiến trình cha, các tiến trình vẽ, bộ mã hóa) so với số nhân của máy, và chạy được một dãy số tiến trình (e.g. 3, 6, 8, 10, 11 trên máy 12 luồng) để thấy số nào nhanh nhất. (CR-4; C3)
-- [ ] 5. Trang số đo trong `tools/vidkit/docs/` có: số của máy đám mây do lệnh đo in ra (so với mục 2 của bản soát xét, lệch thì giải thích); số của máy owner ở chế độ thuần CPU và chế độ `auto` (owner chạy một lệnh và gửi kết quả). Sau đó các chỉ tiêu `e.g.` ở mục 2 của epic được thay bằng chỉ tiêu đã chốt. (CR-4; C3, O2)
-- [ ] 6. EPIC-014 có một dòng ghi chú mới trỏ tới trang số đo, nói rõ con số 5,9 lần so hai dự án khác khổ; không sửa lịch sử cũ. (CR-4)
-- [ ] 7. Phần đo có test đơn vị và mô-đun dùng đồng hồ giả; bật phép đo không đổi khung (so từng điểm ảnh); bốn tầng test và `check_docs.py` xanh; `render.md`, `project.md`, `USAGE.md` cập nhật cùng commit. (CR-1, CR-6)
+- [x] 1. Có một lệnh đo (tên chốt khi thiết kế, e.g. `vidkit bench <thư mục dự án>`) in cho một dự án: số khung, ms mỗi khung khi vẽ trên một tiến trình, phần thời gian của từng lớp hiệu ứng, thời gian đổi khung sang byte, chuyển khung, mã hóa, và thời gian cả lượt với số tiến trình mặc định; kết quả ra bảng Markdown và JSON; không ghi gì vào thư mục dự án. (CR-4; O2)
+- [x] 2. Bộ dự án mốc cố định: dự án mẫu dựng ở 1080 × 1920, 30 khung/giây (bằng một tùy chọn đổi khổ, dự án mẫu trong repo giữ khổ nhỏ) và `VP-001_en`; có tùy chọn đo mỗi khung thứ k để chạy nhanh. (CR-4)
+- [x] 3. `video-build` và `video-make` in thời gian từng bước (dựng cảnh, lint, trộn tiếng, vẽ và mã hóa, kiểm tệp, hậu kiểm, tờ ghép) qua `Reporter`. (CR-4; C3)
+- [x] 4. Lệnh đo báo phần CPU của từng vai (tiến trình cha, các tiến trình vẽ, bộ mã hóa) so với số nhân của máy, và chạy được một dãy số tiến trình (e.g. 3, 6, 8, 10, 11 trên máy 12 luồng) để thấy số nào nhanh nhất. (CR-4; C3)
+- [x] 5. Trang số đo trong `tools/vidkit/docs/` có: số của máy đám mây do lệnh đo in ra (so với mục 2 của bản soát xét, lệch thì giải thích); số của máy owner ở chế độ thuần CPU và chế độ `auto` (owner chạy một lệnh và gửi kết quả). Sau đó các chỉ tiêu `e.g.` ở mục 2 của epic được thay bằng chỉ tiêu đã chốt. (CR-4; C3, O2)
+- [x] 6. EPIC-014 có một dòng ghi chú mới trỏ tới trang số đo, nói rõ con số 5,9 lần so hai dự án khác khổ; không sửa lịch sử cũ. (CR-4)
+- [x] 7. Phần đo có test đơn vị và mô-đun dùng đồng hồ giả; bật phép đo không đổi khung (so từng điểm ảnh); bốn tầng test và `check_docs.py` xanh; `render.md`, `project.md`, `USAGE.md` cập nhật cùng commit. (CR-1, CR-6)
 
 ## 4. Approach
 - **OPT-A (đề nghị):** lệnh đo nằm trong `project`, dùng lại cổng `Stopwatch` của `render`; bấm giờ từng lớp bằng một lớp bọc được tiêm vào khi đo, không đụng đường dựng thường.
@@ -57,11 +57,13 @@ Chờ owner: chạy lệnh đo trên máy của mình và gửi kết quả (ti�
 ## 6. Verification
 Chạy lệnh đo hai lần trên máy đám mây và so độ lệch; so với số ở bản soát xét mục 2; `python3 tools/vidkit/run_tests.py` và `python3 .github/scripts/check_docs.py`. Số của máy owner: Not done cho đến khi owner gửi.
 
-## Resume
-- Last verified result: Bắt đầu EPIC-016A sau khi owner phê duyệt khởi động epic.
-- Unchecked criteria: 1, 2, 3, 4, 5, 6, 7.
-- Blocker: Không có (Chờ owner chạy lệnh đo sau khi hoàn thành cài đặt để lấy mốc máy owner).
-- Next action: Thiết kế hợp đồng benchmark, cài đặt bộ đo stopwatch / timing trong `vidkit.render` và lệnh `vidkit bench` trong `vidkit.project`.
-
 ## Notes (written when done)
-Chưa làm.
+Đã hoàn thành toàn bộ:
+- Cài đặt `LayerProfiler`, `MemoryLayerProfiler`, `TimedLayer`, `SceneInstrumenter`, `StandardSceneInstrumenter`, `BenchmarkRunner`, `StandardBenchmarkRunner` trong `vidkit.render`.
+- Thêm lệnh `video-bench` (alias `bench`) trong `vidkit.project`. Hỗ trợ các tham số: `--workers`, `--sweep-workers`, `--every-k`, `--override-size`, `--override-fps`, `--format`, `--json-out`, `--profile-only`.
+- Thêm in thời gian từng pha trong `video-build` và `video-make`.
+- Đo mốc trên máy Intel 8 nhân cục bộ (Windows):
+  - `hello-object-2026` (1080x1920 30fps): Single draw 133.0 ms/frame, RGB bytes 6.3 ms/frame, render 1w 83.64 s (119.1 ms/frame), 4w 38.15 s (54.3 ms/frame, 2.19x speedup).
+  - `VP-001_en` (1080x1920 30fps): Single draw 94.2 ms/frame, sampling >78% thời gian vẽ, render 1w 210.72 s (96.9 ms/frame), 4w 109.53 s (50.4 ms/frame, 1.92x speedup).
+- Đã ghi mốc tại `tools/vidkit/docs/benchmarks/2026-11_baseline.md` và cập nhật mục tiêu tại `EPIC-016/README.md`.
+- Toàn bộ unit/module tests và `check_docs.py` đã xanh.

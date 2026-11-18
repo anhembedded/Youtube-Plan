@@ -9,27 +9,32 @@
 ## 1. Bản sắc Thị giác (Visual Identity)
 
 ### Bảng màu Chủ đạo (Brand Color Palette)
-- **Màu nền tối (Background Dark):** `#111215` (Đen than chì sâu thẳm, tạo độ tương phản cho hiện vật).
-- **Màu nhấn vàng đồng (Accent Gold):** `#D4AF37` / `#C5A059` (Ánh kim cổ điển, trang trọng).
-- **Màu chữ chính (Text Primary):** `#EDEDED` (Trắng ngà, dịu mắt khi xem lâu).
-- **Màu chữ phụ (Text Secondary):** `#9E9E9E` (Xám trung tính cho chú thích và mốc năm).
+*Định hình theo đặc trưng của ngách (ví dụ: Lịch sử dùng gam trầm hoài niệm; Khoa học/Công nghệ dùng xanh thẫm/neon nhẹ; Điều tra dùng gam lạnh tương phản cao):*
+- **Màu nền chủ đạo (Background Main):** `[Mã màu Hex, ví dụ: #111215 hoặc #0A0E17]`
+- **Màu nhấn thương hiệu (Accent Brand Color):** `[Mã màu Hex, ví dụ: #D4AF37 hoặc #00A8E8]`
+- **Màu chữ chính (Text Primary):** `[Mã màu Hex, ví dụ: #EDEDED hoặc #FFFFFF]` (dịu mắt, độ tương phản cao trên nền tối)
+- **Màu chữ phụ & Mốc thời gian (Text Secondary):** `[Mã màu Hex, ví dụ: #9E9E9E]`
 
 ### Kiểu chữ & Font chữ (Typography)
-- **Tiêu đề lớn / Khung mốc năm (Headings / Numbers):** Font Serif cổ điển hoặc Sans-serif trang nhã (Cinzel, Playfair Display, hoặc Cormorant Garamond).
-- **Phụ đề & Lời dẫn (Subtitles & Body):** Font Sans-serif hình học rõ nét trên màn hình điện thoại (Inter, Be Vietnam Pro, Montserrat).
+- **Tiêu đề lớn / Khung số liệu (Headings / Numbers):** [Font trang trọng phù hợp ngách, ví dụ: Cinzel, Playfair Display, Montserrat, hoặc Inter]
+- **Phụ đề & Lời dẫn (Subtitles & Body):** [Font Sans-serif rõ nét trên màn hình điện thoại, ví dụ: Inter, Be Vietnam Pro, Roboto]
 
 ### Phong cách Khung hình & Đồ họa
-- Tỷ lệ khung hình: `16:9` (1920x1080) cho bản dài; `9:16` (1080x1920) cho bản ngắn Shorts/Reels.
-- Hiệu ứng chuyển động (Motion): Chuyển động máy chậm rãi, có chủ đích (Slow Pan, Push-in). Tuyệt đối tránh các hiệu ứng giật rung rẻ tiền (Shake, Glitch lòe loẹt).
+- **Tỷ lệ khung hình:** `16:9` (1920x1080) cho bản dài; `9:16` (1080x1920) cho bản ngắn Shorts/Reels.
+- **Vùng an toàn đồ họa (Safe Zone):** Chữ và điểm nhìn chính của bản ngắn 9:16 phải cách mép trên 15% và cách mép dưới 20%.
+- **Hiệu ứng chuyển động (Motion):** Chuyển động máy có chủ đích (Slow Pan, Push-in, Subtle Zoom). Tránh các hiệu ứng rung giật rẻ tiền làm giảm uy tín kênh.
 
 ---
 
 ## 2. Bản sắc Âm thanh (Audio & Sonic Identity)
 
 ### Thể loại Nhạc nền (Music Genre)
-- Ambient Drone tối giản kết hợp nhạc cụ cổ điển/dân tộc (Cello, đàn tranh, sáo trúc, chuông ngân).
-- Nhạc nền phải giữ tính chất tĩnh lặng, tôn kính và sâu thẳm, không dùng nhạc EDM, nhạc pop vui nhộn hoặc nhạc kịch tính dạng trailer phim hành động Hollywood.
+- Âm nhạc điện ảnh tài liệu phù hợp chủ đề: Ambient Drone tối giản, dàn dây, piano, hoặc nhạc cụ mang âm hưởng thời đại/không gian của câu chuyện.
+- Nhạc nền giữ tính chất nâng đỡ cảm xúc, không tranh chấp dải tần với giọng đọc, không dùng nhạc pop vui nhộn hay EDM cho các đề tài nghiêm túc.
 
 ### Tốc độ Đọc & Giọng dẫn (Narration Delivery)
-- Giọng đọc: Trầm ấm, điềm đạm, tốc độ vừa phải (140 - 155 từ/phút đối với tiếng Việt; 130 - 145 từ/phút đối với tiếng Anh).
-- Nhịp thở: Đảm bảo có khoảng nghỉ tự nhiên 0.5 - 1.0 giây sau mỗi câu chốt ý.
+- Giọng đọc: Điềm đạm, rõ ràng, giàu sức truyền cảm nhưng giữ sự khách quan.
+- Tốc độ đọc khuyến nghị:
+  - Tiếng Việt: 140 - 155 từ/phút.
+  - Tiếng Anh: 130 - 145 từ/phút.
+- Nhịp thở: Bắt buộc có khoảng nghỉ tự nhiên 0.5 - 1.0 giây sau mỗi câu chốt ý quan trọng.

@@ -6,7 +6,7 @@
 **Size:** M — hai bộ lấy mẫu của `core`, chỗ chọn ở `project`, `FootageLayer`, khung so sánh cho owner
 **Epic:** [EPIC-016](../README.md)
 **Gate:** Implement
-**Depends on:** [EPIC-016A](EPIC-016A_benchmark-command-and-baseline.md) (đo trên máy owner, nơi có OpenCV và card rời)
+**Depends on:** [EPIC-016A](../completed/EPIC-016A_benchmark-command-and-baseline.md) (đo trên máy owner, nơi có OpenCV và card rời)
 
 ---
 

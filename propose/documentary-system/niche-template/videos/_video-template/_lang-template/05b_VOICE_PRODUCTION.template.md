@@ -1,4 +1,4 @@
-# 05b — Hồ sơ Sản xuất Giọng đọc AI (Voice Production Dossier)
+# 05b — Hồ sơ Sản xuất Giọng đọc (Voice Production Dossier)
 
 - **Video:** {{VIDEO_TITLE}} (`{{VIDEO_SLUG}}`)
 - **Định dạng:** {{FORMAT}} (Bản dài 16:9 / Bản ngắn 9:16)
@@ -9,27 +9,31 @@
 
 ---
 
-## 1. Cấu hình Giọng đọc AI (Voice Engine Settings)
+## 1. Phương án & Cấu hình Giọng đọc (Voice Settings & Delivery)
 
-| Thông số | Giá trị cấu hình | Mục đích / Tác dụng cảm xúc |
+### Phương án Giọng đọc:
+- [ ] Giọng đọc AI (Theo nhà cung cấp đã được duyệt trong danh mục công cụ của dự án).
+- [ ] Giọng đọc người thật / Owner tự thu (theo quyết định D-127).
+
+### Thông số Kỹ thuật:
+| Thông số | Giá trị cấu hình | Tác dụng cảm xúc & Phong cách |
 | :--- | :--- | :--- |
-| **Nhà cung cấp (Provider)** | [ElevenLabs / Gemini TTS / Azure Speech] | Nhà cung cấp giọng đọc |
-| **Tên giọng (Voice ID / Name)** | [Tên giọng đọc] | Giọng trầm ấm, điềm đạm, mang tính chiêm nghiệm |
-| **Độ ổn định (Stability)** | [Ví dụ: 0.55] | Đảm bảo tính nhất quán nhưng vẫn có biến thiên cảm xúc |
-| **Độ tương đồng (Clarity / Similarity)** | [Ví dụ: 0.75] | Giữ độ nét của âm thanh |
-| **Tốc độ đọc (Speed)** | [Ví dụ: 0.95] | Hơi chậm một chút để tạo độ nặng lịch sử và suy tư |
+| **Định danh giọng (Voice Name / ID)** | [Tên giọng đọc] | Giọng trầm ấm, điềm đạm, mang tính chiêm nghiệm |
+| **Tốc độ đọc (Speed)** | [Ví dụ: 0.95 - 1.0] | Vừa phải, giữ độ nặng tri thức, phù hợp WPM ngách |
+| **Sắc thái biểu cảm** | [Điềm đạm / Kịch tính nhẹ] | Giữ tính khách quan của phim tài liệu, không kịch nghệ hóa |
+| **Xử lý âm thanh thô** | Lọc ồn, De-ess, EQ cắt trầm <80Hz | Đảm bảo âm thanh sạch trước khi đưa vào bộ trộn |
 
 ---
 
 ## 2. Từ điển Phiên âm & Xử lý Phát âm (Pronunciation Glossary)
 
-Bảng chuẩn hóa các từ dễ bị đọc sai (tên riêng Hán-Việt, địa danh, tên nước ngoài, thuật ngữ chuyên ngành):
+Bảng chuẩn hóa các từ dễ bị đọc sai (tên riêng, địa danh, tên nước ngoài, từ viết tắt, thuật ngữ chuyên ngành):
 
-| Từ ngữ gốc trong kịch bản | Cách viết phiên âm cho AI đọc | Chuẩn quốc tế (IPA / Hán-Việt) | Ghi chú & Ngữ cảnh |
+| Từ ngữ gốc trong kịch bản | Cách viết phiên âm cho AI/Người đọc | Chuẩn quốc tế / Ý nghĩa | Ghi chú & Ngữ cảnh |
 | :--- | :--- | :--- | :--- |
-| [Ví dụ: Đồng Dương] | Đồng Dương | D-ong D-uong | Di chỉ khảo cổ học Champa |
-| [Ví dụ: Guimet] | Ghi-mê | [ɡi.mɛ] | Bảo tàng quốc gia nghệ thuật châu Á Guimet |
-| [Ví dụ: Avalokiteshvara] | A-va-lô-ki-tê-sva-ra | Quan Thế Âm Bồ Tát | Danh xưng tiếng Phạn |
+| [Tên riêng nước ngoài 1] | [Phiên âm đọc chuẩn] | [Phiên âm IPA] | Nhân vật / Địa danh |
+| [Thuật ngữ chuyên ngành] | [Cách đọc tự nhiên] | [Khái niệm] | Thuật ngữ khoa học / Lịch sử |
+| [Từ viết tắt cơ quan] | [Đọc từng chữ / Đọc liền từ] | [Tên đầy đủ] | Cơ quan / Tổ chức |
 
 ---
 
@@ -37,12 +41,13 @@ Bảng chuẩn hóa các từ dễ bị đọc sai (tên riêng Hán-Việt, đ�
 
 - Dấu phẩy `,` : Nghỉ nhẹ 0.2 - 0.3s giữa các vế câu.
 - Dấu chấm `.` : Nghỉ dứt khoát 0.5 - 0.7s giữa các câu trần thuật.
-- Dấu ba chấm `...` hoặc thẻ nghỉ `[pause 1.2s]`: Khoảng lặng kịch tính trước khi lật mở dữ kiện bất ngờ.
+- Dấu ba chấm `...` hoặc thẻ nghỉ `[pause 1.0s]`: Khoảng lặng kịch tính trước khi lật mở dữ kiện bất ngờ (khớp với Bản đồ khoảng lặng ở Tầng 3).
 - Xuống dòng đôi: Chuyển đoạn tư duy, nghỉ 1.0 - 1.5s để người nghe kịp thẩm thấu.
 
 ---
 
-## 4. Kiểm tra Chất lượng Bản thu Thử (Audio Dry Run Checklist)
-- [ ] Không bị nuốt âm hoặc phát âm sai bất kỳ danh từ riêng nào trong từ điển.
+## 4. Kiểm tra Bản thu Thử (Audio Dry Run Checklist)
+- [ ] Đã xuất tệp âm thanh đọc thử (`audio_dry_run.mp3`) để kiểm tra toàn bộ kịch bản.
+- [ ] Không bị nuốt âm hoặc phát âm sai bất kỳ danh từ riêng nào trong từ điển phiên âm.
 - [ ] Cao độ và âm lượng giọng đọc đồng đều, không bị rít (sibilance) hay nổ âm (plosives).
-- [ ] Nhịp điệu tự nhiên như người kể chuyện thực thụ, không mang cảm giác robot vô hồn.
+- [ ] Tệp đọc thử sẵn sàng để phối âm nháp cùng BGM phục vụ thẩm tra tại Tầng 7 và trình duyệt `HG-2`.

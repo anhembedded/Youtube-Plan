@@ -3,7 +3,7 @@
 **Trạng thái:** v0.2 (tài liệu sống theo D-075), viết cùng mã ở EPIC-009U; một lượt rà soát cùng loại mô hình (D-070). **Thuật ngữ:** [Vocabulary §4](../../../../Docs/VOCABULARY/README.md#4-thuật-ngữ-bộ-công-cụ-dựng-video-vidkit). **Kiến trúc:** [SAD](../SAD.md) §4. **Quy tắc mã:** `.agents/rules/vidkit-code-rules.md`.
 
 ## At a glance
-- **Việc của mô-đun:** gốc ghép nối (composition root): chỉ `project` nhập các bộ cài đặt cụ thể và nối chúng. Đọc dự án video (`project.json`), kiểm đầu vào và sổ tài sản (VK-20), dựng cảnh từ dữ liệu (`scenes.json`), và các lệnh: `video-new`, `video-check`, `video-frame`, `video-subtitles`, `video-retime`, `video-build`, `video-review`, **`video-make`** (cả quy trình một lệnh) và `fx-demos`. **Manifest bản dựng giản đồ 1** (VK-31).
+- **Việc của mô-đun:** gốc ghép nối (composition root): chỉ `project` nhập các bộ cài đặt cụ thể và nối chúng. Đọc dự án video (`project.json`), kiểm đầu vào và sổ tài sản (VK-20), dựng cảnh từ dữ liệu (`scenes.json`), và các lệnh: `video-new`, `video-check`, `video-frame`, `video-subtitles`, `video-retime`, `video-build`, `video-review`, **`video-make`** (cả quy trình một lệnh), **`video-bench`** (đo tốc độ chuẩn hóa, VK-79) và `fx-demos`. **Manifest bản dựng giản đồ 1** (VK-31).
 - **Không làm:** quy tắc riêng của kênh (ngưỡng lint, hồ sơ rà soát, vùng an toàn): vào gói ngách (EPIC-009V, D-077); logic dựng hình, âm thanh hay đo: ở các mô-đun khác.
 - **Phụ thuộc:** mọi mô-đun khác (là gốc ghép nối).
 - **Yêu cầu phục vụ:** VK-20, VK-30, VK-31, VK-34, VK-42, VK-44, VK-52; D-056, D-076, D-080, D-081.
@@ -57,6 +57,7 @@ classDiagram
 | `add_acceleration_argument(parser)`, `make_sampler(accel)`, `make_blender(accel)` | | thêm tuỳ chọn `--accel` (`auto`, `fast`, `pillow`) cho các lệnh dựng (`video-build`, `video-make`, `video-scene`); tự động chọn `CvLanczosSampler` và `CvFrameBlender` khi có OpenCV hoặc lùi về Pillow (EPIC-014E, D-116) | |
 | `workers_for(cores, requested=None)` | | tính số worker mặc định hợp lý theo nhân vật lý và chừa luồng cho bộ mã hóa: `cores - 1` khi `cores <= 4`, `cores // 2` khi nhiều luồng SMT; `--workers` ghi đè (EPIC-014C, D-116) | |
 | Lệnh `video-check` | | thêm kiểm manifest | |
+| Lệnh `video-bench` (VK-79) | `run_video_bench(args, workers)` | đo tốc độ chuẩn hóa lặp lại được: vẽ khung trên 1 tiến trình, phân rã theo lớp hiệu ứng, chuyển đổi byte RGB, và co giãn đa tiến trình (lệnh tắt: `bench`) | |
 
 ## 4. Phụ thuộc
 Tất cả mô-đun qua gói gốc. Không mô-đun nào nhập `project` (kiểm tự động).

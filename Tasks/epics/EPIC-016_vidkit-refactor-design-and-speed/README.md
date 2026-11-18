@@ -23,11 +23,11 @@ Số "hôm nay" đo ngày 2026-11-17 trên máy đám mây 4 nhân ảo, đườ
 | :--- | :-: | :-: |
 | Lỗi chức năng đã biết (`PRB-1`, `PRB-2`, `PRB-3`) | 3 | 0, mỗi lỗi một test hồi quy |
 | Dự án thật dựng cảnh được | 4 trong 7 (2 hỏng vì mặc định của bộ công cụ, 1 chưa đủ đầu vào) | Mọi dự án đủ đầu vào; có phép kiểm tự động |
-| Vẽ một khung, một tiến trình: dự án mẫu ở 1080 × 1920, 30 khung/giây; `VP-001_en` | 136 ms; 121 ms | e.g. giảm một nửa; chốt ở EPIC-016A |
-| `video-build` dự án mẫu ở khổ trên, 3 tiến trình | 43,4 s (nhanh gấp 2,44 lần một tiến trình) | Đo lại ở EPIC-016N; e.g. gần 3 lần với 3 tiến trình |
-| CPU dùng khi `video-build` vẽ, số tiến trình mặc định | 79 % của 4 nhân (máy đám mây); máy owner 12 luồng: chưa đo, mặc định chỉ chạy 6 tiến trình vẽ | e.g. từ 85 % trên máy owner; chốt ở EPIC-016A |
-| `video-review` cho video 23,4 s | 16,1 s, 5 lượt giải mã | 1 đến 2 lượt; thời gian đo lại |
-| Một lần vẽ thẻ `InfoCard` đã đứng yên | 93 ms | e.g. dưới 10 ms, 0 điểm ảnh khác |
+| Vẽ một khung, một tiến trình: dự án mẫu ở 1080 × 1920, 30 khung/giây; `VP-001_en` | 136 ms (máy đám mây) / 133 ms (máy đo); 121 ms / 94 ms | Giảm tối thiểu 40% (dưới 80 ms ở dự án mẫu và dưới 60 ms ở `VP-001_en`, theo mốc [2026-11_baseline](../../../tools/vidkit/docs/benchmarks/2026-11_baseline.md)) |
+| `video-build` dự án mẫu ở khổ trên, 3–4 tiến trình | 43,4 s (3 tiến trình đám mây); 38,1 s (4 tiến trình máy đo) | Đo lại ở EPIC-016N; dưới 25 s |
+| CPU dùng khi `video-build` vẽ, số tiến trình mặc định | 79 % của 4 nhân (máy đám mây); hiệu suất 4 workers máy đo ~50 % (nghẽn IPC) | Tăng hiệu suất 4 workers lên > 75 %, giảm nghẽn truyền byte IPC (EPIC-016F) |
+| `video-review` cho video 23,4 s | 16,1 s, 5 lượt giải mã | 1 đến 2 lượt; thời gian đo lại (EPIC-016K) |
+| Một lần vẽ thẻ `InfoCard` đã đứng yên | 91–93 ms | Dưới 10 ms (giảm > 85%), 0 điểm ảnh khác (EPIC-016H) |
 | Thuộc tính riêng gắn lên ảnh; biến toàn cục đổi được; chỗ dùng phần riêng của trình thông dịch | 4 tên trong 7 tệp; 1; 1 | 0; 0; 0, có test giữ |
 | Chỗ tạo bộ thích ứng trong hàm lệnh; `Namespace` dựng tay giữa hai lệnh | 54 trong 12 tệp; 1 | Một nơi nối dây; 0 |
 | Đường dựng song song trong mã | 2 | 1 |
@@ -39,7 +39,7 @@ Thứ tự làm là thứ tự chữ cái, trừ khi cột phụ thuộc nói kh
 
 | Id | Task | Depends on | Risk | Status |
 | :--- | :--- | :--- | :-: | :--- |
-| [EPIC-016A](incomplete/EPIC-016A_benchmark-command-and-baseline.md) | Lệnh đo lặp lại được và mốc tốc độ trên máy owner (`PRB-12`) | None | 🟢 | 🟡 In progress |
+| [EPIC-016A](completed/EPIC-016A_benchmark-command-and-baseline.md) | Lệnh đo lặp lại được và mốc tốc độ trên máy owner (`PRB-12`) | None | 🟢 | ✅ Done (2026-11-18) |
 | [EPIC-016B](incomplete/EPIC-016B_fix-three-defects-and-project-check.md) | Sửa ba lỗi đã tìm thấy và thêm phép kiểm "dự án đã có vẫn dựng được" (`PRB-1`, `PRB-2`, `PRB-3`) | None | 🟢 | 🔵 Planned |
 | [EPIC-016C](incomplete/EPIC-016C_commands-with-one-wiring-place.md) | Mỗi lệnh là một lớp nhận phụ thuộc qua hàm khởi tạo; một nơi nối dây (`PRB-6`) | EPIC-016B | 🟡 | 🔵 Planned |
 | [EPIC-016D](incomplete/EPIC-016D_scene-file-model-and-validation.md) | Tệp cảnh có mô hình có kiểu, kiểm một lần, báo mọi lỗi cùng lúc; tách bộ dựng hình và bộ lập tiếng (`PRB-7`) | EPIC-016C | 🟡 | 🔵 Planned |
@@ -66,5 +66,6 @@ Thứ tự làm là thứ tự chữ cái, trừ khi cột phụ thuộc nói kh
 Viết lại bằng ngôn ngữ khác; thêm gói bên thứ ba; thêm hiệu ứng hay đổi diện mạo của ngách (việc của EPIC-013 và các phiên ngách); đổi tên lệnh hay khóa trong `project.json`, `scenes.json` làm hỏng dự án đã có; ghép lớp bằng card đồ họa; gỡ `render_lib.py` cũ (D-083, EPIC-009W); làm video.
 
 ## Notes (newest first)
+- **2026-11-18** — Hoàn thành EPIC-016A: cài đặt lệnh `vidkit bench` / `video-bench`, đo thời gian từng pha trong build/make, thiết lập mốc tốc độ trên máy Intel 8 nhân cục bộ (Windows) và máy đám mây tại `tools/vidkit/docs/benchmarks/2026-11_baseline.md`.
 - **2026-11-17** — Owner báo khi dựng không tài nguyên nào chạy hết. Đo trên máy đám mây: mặc định dùng 79 % của 4 nhân; `--workers 4` nhanh hơn 13 %. Nguyên nhân trong mã: số tiến trình mặc định bằng nửa số luồng, mỗi tiến trình vẽ một luồng, card đồ họa chỉ mã hóa. Thêm vào `PRB-16`, EPIC-016A (tiêu chí 4) và EPIC-016F (tiêu chí 6).
 - **2026-11-17** — Lập epic sau bản soát xét: 14 task con, chưa sửa mã. Mốc: 735 test xanh trong 108,7 s; dự án mẫu ở 1080 × 1920 vẽ 136 ms mỗi khung trên một tiến trình; `VP-001_en` 121 ms. Chờ owner cho bắt đầu.
