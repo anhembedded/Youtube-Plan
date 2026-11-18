@@ -115,8 +115,8 @@ def mark(d, x: int, y: int, r: int = 8) -> None:
 
 # --- map (VA-05) -----------------------------------------------------------------------------------------------------------------------------------------
 
-CITIES = [("Bắc Kinh", 116.40, 39.90, (-16, -38, "r")), ("Tế Nam", 117.00, 36.67, (-18, -14, "r")), ("Thái Sơn", 117.10, 36.25, (18, 2, "l")),
-          ("Dương Châu", 119.42, 32.39, (18, -34, "l")), ("Nam Kinh", 118.80, 32.06, (-18, -12, "r")), ("Tô Châu", 120.62, 31.30, (18, -14, "l")),
+CITIES = [("Bắc Kinh", 116.40, 39.90, (-16, -38, "r")), ("Tế Nam", 117.00, 36.67, (-22, -12, "r")), ("Thái Sơn", 117.10, 36.25, (20, 6, "l")),
+          ("Dương Châu", 119.42, 32.39, (18, -34, "l")), ("Nam Kinh", 118.80, 32.06, (-22, -12, "r")), ("Tô Châu", 120.62, 31.30, (18, -14, "l")),
           ("Hàng Châu", 120.16, 30.27, (18, 2, "l"))]
 WINDOW = (103.0, 128.4, 27.3, 42.0)                              # lon0, lon1, lat0, lat1 of the map frame
 MAP_BOX = (170, 190, 1250, 930)
@@ -203,8 +203,8 @@ def map_step(base: Image.Image, shown: int, route: bool = True) -> Image.Image:
             d.line((ax + (bx - ax) * k / n, ay + (by - ay) * k / n, ax + (bx - ax) * (k + 1) / n, ay + (by - ay) * (k + 1) / n), fill=INK, width=4)
     for i, c in enumerate(CITIES[:shown], 1):
         x, y = pt(c)
-        mark(d, round(x), round(y), 14)
-        spaced(d, (round(x), round(y) - 10), str(i), font(SANS_B, 17), INK, 0, "m")
+        mark(d, round(x), round(y), 10)
+        spaced(d, (round(x), round(y) - 8), str(i), font(SANS_B, 14), INK, 0, "m")
         dx, dy, side = c[3]
         spaced(d, (x + dx, y + dy), city_name(c[0]).upper(), font(SERIF_B, 24), INK, 1.5, "r" if side == "r" else "l")
     cx = 1320

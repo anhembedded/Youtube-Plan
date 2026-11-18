@@ -513,7 +513,7 @@
   },
   {
    "name": "SC-8",
-   "source": "Original graphic · The Met 1979.5a–d",
+   "source": "Original graphic · Image: The Met 1979.5a–d",
    "cameras": {
     "m": {
      "picture": "MAP",
@@ -1278,7 +1278,7 @@
   },
   {
    "name": "SC-17",
-   "source": "Original graphic · The Met 1979.5a–d",
+   "source": "Original graphic · Image: The Met 1979.5a–d",
    "cameras": {
     "m": {
      "picture": "MAP",
@@ -2372,7 +2372,7 @@
   },
   {
    "name": "SC-29",
-   "source": "Original graphic · The Met 1979.5a–d",
+   "source": "Original graphic · Image: The Met 1979.5a–d",
    "cameras": {
     "m": {
      "picture": "MAP",
@@ -2388,6 +2388,23 @@
        "x": 960,
        "y": 540,
        "w": 1920
+      }
+     ]
+    },
+    "s": {
+     "picture": "VA-01",
+     "keys": [
+      {
+       "t": 0.0,
+       "x": 18749,
+       "y": 952,
+       "w": 37500
+      },
+      {
+       "t": 26.13,
+       "x": 18749,
+       "y": 952,
+       "w": 37500
       }
      ]
     },
@@ -2434,8 +2451,26 @@
      "span": [
       0,
       {
+       "say": "More than two thousand miles"
+      }
+     ]
+    },
+    {
+     "fx": "FX-02",
+     "picture": "VA-01",
+     "camera": "s",
+     "span": [
+      {
+       "say": "More than two thousand miles"
+      },
+      {
        "say": "A vast procession"
       }
+     ],
+     "backdrop": [
+      10,
+      10,
+      10
      ]
     },
     {
@@ -2466,7 +2501,7 @@
      "span": [
       0,
       {
-       "say": "A vast procession"
+       "say": "More than two thousand miles"
       }
      ],
      "fx": "FX-18",
