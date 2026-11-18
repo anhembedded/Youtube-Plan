@@ -6,7 +6,7 @@
 **Size:** M — `niche`, `project`, một phần `scene` và `fx`, tài liệu kiến trúc
 **Epic:** [EPIC-016](../README.md)
 **Gate:** Implement
-**Depends on:** [EPIC-016C](EPIC-016C_commands-with-one-wiring-place.md), [EPIC-016D](EPIC-016D_scene-file-model-and-validation.md) (đường dựng thật ổn định rồi mới gỡ đường kia)
+**Depends on:** [EPIC-016C](../completed/EPIC-016C_commands-with-one-wiring-place.md), [EPIC-016D](../completed/EPIC-016D_scene-file-model-and-validation.md) (đường dựng thật ổn định rồi mới gỡ đường kia)
 
 ---
 

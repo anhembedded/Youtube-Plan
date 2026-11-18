@@ -16,6 +16,8 @@
 
 Từ EPIC-016C, mọi lệnh được thiết kế hướng đối tượng (OOP command class) nhận phụ thuộc qua hàm khởi tạo và tham số qua kiểu tùy chọn bất biến (`*Options`), kết nối qua một điểm nối dây duy nhất `CommandWiring` (composition root), bảo đảm tính tương thích ngược 100% với các tùy chọn dòng lệnh và kịch bản hiện có.
 
+Từ EPIC-016D, tệp cảnh `scenes.json` có mô hình kiểu giá trị bất biến (`SceneFileSpec`, `SceneSpec`, các lớp spec hiệu ứng có kiểu) và được đọc qua bộ đọc kiểm tra một lượt `SceneFileReader`. Mọi lỗi cú pháp/thiếu khóa được báo cùng lúc kèm vị trí và cách sửa (VK-42), các khóa gõ sai được cảnh báo với gợi ý tên đúng gần nhất (`did you mean '...'?`). `ProjectVideoBuilder` được tách bạch giữa dựng hình học (`ProjectSceneBuilder`) và lập lịch âm thanh (`ProjectAudioPlanner`), giữ nguyên 100% kết quả dựng hình và âm thanh của mọi dự án.
+
 Video mới: bắt đầu bằng `python3 -m vidkit video-new <thư mục video>` (mục 2) rồi viết các đầu vào nó nêu.
 
 Chạy từ `tools/vidkit` (thêm `--repo <gốc repo>` nếu thư mục video không nằm trong repo Git):

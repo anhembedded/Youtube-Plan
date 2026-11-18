@@ -2,281 +2,326 @@
 from __future__ import annotations
 
 import dataclasses
+from typing import Any
 
 from vidkit.core import DictRegistry, MapSource, Registry, Theme, VidkitError
 from vidkit.fx import (CardPainter, DetailGrid, FootageLayer, GridCell, Timeline, ImageLayer, InfoCard, LabelCardPainter, Loupe, MapJourney, MapPlate, MicroPush, PanTiltReveal, QuestionCard, RidgeSnapper, RulerTimeline, ScaleBracket, SplitCompare, Spotlight, Track, TrackAnimation, TwoLayerCard)
 from vidkit.scene import Layer
 
 from ..contracts.video_builder import LayerFactory
+from ..models.scene_model import (
+    BaseLayerSpec, BracketLayerSpec, CardLayerSpec, FootageLayerSpec, GridLayerSpec,
+    JourneyLayerSpec, LoupeLayerSpec, PanLayerSpec, PushLayerSpec, SplitLayerSpec,
+    SpotlightLayerSpec, TimelineLayerSpec, TrackLayerSpec
+)
 from ..models.video_build import SceneScope
 from .caption_factories import DatelineFactory, EndCardFactory, MiniMapFactory, ObjectCaptionFactory, SourceTagFactory
-from .factory_helpers import box_of, card_line, need, span_of, two_of
+from .factory_helpers import box_of, card_line, lookup, need, span_of, two_of
+from .scene_file_reader import parse_layer_spec
 
 __all__ = ["BracketFactory", "CardFactory", "DatelineFactory", "EndCardFactory", "FootageFactory", "GridFactory", "JourneyFactory", "LoupeFactory", "MiniMapFactory", "ObjectCaptionFactory", "PanFactory", "PushFactory", "SpotlightFactory", "SplitFactory", "SourceTagFactory", "TimelineFactory", "TrackFactory", "standard_layer_registry"]
 
 
 class PushFactory(LayerFactory):
-    """FX-01: `{"fx": "FX-01", "picture": "VA-01", "dz": 0.03, "max_zoom": 1.1, "backdrop": [18, 22, 26]}`: the picture fitted into the frame with a slow push that stops at `max_zoom`; `backdrop` is the colour around it (the picture's own corner colour when left out).
+    """FX-01: slow push zoom on a picture."""
 
-    >>> PushFactory().make.__name__
-    'make'
-    """
-
-    def make(self, spec: dict, scope: SceneScope) -> Layer:
-        picture = scope.pictures[need(spec, "picture", scope)]
-        if "backdrop" in spec:
-            picture = dataclasses.replace(picture, backdrop=tuple(int(v) for v in spec["backdrop"]))
-        return ImageLayer(picture, span_of(spec, scope), scope.source, MicroPush(float(spec.get("dz", 0.03)), max_zoom=float(spec["max_zoom"]) if "max_zoom" in spec else None), scope.sampler)
+    def make(self, spec: PushLayerSpec | dict, scope: SceneScope) -> Layer:
+        if isinstance(spec, dict):
+            spec = parse_layer_spec(spec)
+        if not spec.picture:
+            raise VidkitError("the FX-01 entry has no `picture`", scene=scope.name, fix="add `picture` to the entry")
+        picture = lookup(scope.pictures, spec.picture, "picture", scope)
+        if spec.backdrop is not None:
+            picture = dataclasses.replace(picture, backdrop=spec.backdrop)
+        return ImageLayer(picture, span_of(spec, scope), scope.source, MicroPush(spec.dz, max_zoom=spec.max_zoom), scope.sampler)
 
 
 class PanFactory(LayerFactory):
-    """FX-02: `{"fx": "FX-02", "camera": "main", "backdrop": [18, 22, 26]}`: the picture seen through the scene's camera `main` (cameras are listed at the scene level); `backdrop` is the colour
-    around the picture where the camera looks past its edge (the picture's own corner colour when left out).
+    """FX-02: picture seen through a camera."""
 
-    >>> PanFactory().make.__name__
-    'make'
-    """
-
-    def make(self, spec: dict, scope: SceneScope) -> Layer:
-        camera, picture = scope.cameras[need(spec, "camera", scope)], scope.pictures[need(spec, "picture", scope)]
-        if "backdrop" in spec:
-            picture = dataclasses.replace(picture, backdrop=tuple(int(v) for v in spec["backdrop"]))
+    def make(self, spec: PanLayerSpec | dict, scope: SceneScope) -> Layer:
+        if isinstance(spec, dict):
+            spec = parse_layer_spec(spec)
+        if not spec.camera:
+            raise VidkitError("the FX-02 entry has no `camera`", scene=scope.name, fix="add `camera` to the entry")
+        if not spec.picture:
+            raise VidkitError("the FX-02 entry has no `picture`", scene=scope.name, fix="add `picture` to the entry")
+        camera = lookup(scope.cameras, spec.camera, "camera", scope)
+        picture = lookup(scope.pictures, spec.picture, "picture", scope)
+        if spec.backdrop is not None:
+            picture = dataclasses.replace(picture, backdrop=spec.backdrop)
         return PanTiltReveal(picture, camera, scope.sampler, scope.source, span_of(spec, scope))
 
 
 class SpotlightFactory(LayerFactory):
-    """FX-03: `{"fx": "FX-03", "camera": "main", "box": [x0, y0, x1, y1], "span": [from, to]}`.
+    """FX-03: dim outside a highlighted box."""
 
-    >>> SpotlightFactory().make.__name__
-    'make'
-    """
-
-    def make(self, spec: dict, scope: SceneScope) -> Layer:
-        return Spotlight(scope.cameras[need(spec, "camera", scope)], box_of(spec, scope), span_of(spec, scope), dim=float(spec.get("dim", 0.6)))
+    def make(self, spec: SpotlightLayerSpec | dict, scope: SceneScope) -> Layer:
+        if isinstance(spec, dict):
+            spec = parse_layer_spec(spec)
+        if not spec.camera:
+            raise VidkitError("the FX-03 entry has no `camera`", scene=scope.name, fix="add `camera` to the entry")
+        camera = lookup(scope.cameras, spec.camera, "camera", scope)
+        return Spotlight(camera, box_of(spec, scope), span_of(spec, scope), dim=spec.dim)
 
 
 class BracketFactory(LayerFactory):
-    """FX-04: `{"fx": "FX-04", "camera": "main", "box": [...], "label": "26.8 cm"}`; `"horizontal": false` measures the height of the box instead of its width.
+    """FX-04: dimension bracket with measurement text."""
 
-    >>> BracketFactory().make.__name__
-    'make'
-    """
-
-    def make(self, spec: dict, scope: SceneScope) -> Layer:
-        return ScaleBracket(scope.cameras[need(spec, "camera", scope)], box_of(spec, scope), str(need(spec, "label", scope)), span_of(spec, scope), horizontal=bool(spec.get("horizontal", True)))
+    def make(self, spec: BracketLayerSpec | dict, scope: SceneScope) -> Layer:
+        if isinstance(spec, dict):
+            spec = parse_layer_spec(spec)
+        if not spec.camera:
+            raise VidkitError("the FX-04 entry has no `camera`", scene=scope.name, fix="add `camera` to the entry")
+        if not spec.label:
+            raise VidkitError("the FX-04 entry has no `label`", scene=scope.name, fix="add `label` to the entry")
+        camera = lookup(scope.cameras, spec.camera, "camera", scope)
+        return ScaleBracket(camera, box_of(spec, scope), spec.label, span_of(spec, scope), horizontal=spec.horizontal)
 
 
 class LoupeFactory(LayerFactory):
-    """FX-05: `{"fx": "FX-05", "picture": "VA-01", "camera": "main", "box": [...]}`: the ring marks the region the big circle shows.
+    """FX-05: circular loupe zoom on a region."""
 
-    >>> LoupeFactory().make.__name__
-    'make'
-    """
-
-    def make(self, spec: dict, scope: SceneScope) -> Layer:
-        return Loupe(scope.pictures[need(spec, "picture", scope)], scope.cameras[need(spec, "camera", scope)], scope.sampler, box_of(spec, scope), span_of(spec, scope))
+    def make(self, spec: LoupeLayerSpec | dict, scope: SceneScope) -> Layer:
+        if isinstance(spec, dict):
+            spec = parse_layer_spec(spec)
+        if not spec.picture:
+            raise VidkitError("the FX-05 entry has no `picture`", scene=scope.name, fix="add `picture` to the entry")
+        if not spec.camera:
+            raise VidkitError("the FX-05 entry has no `camera`", scene=scope.name, fix="add `camera` to the entry")
+        picture = lookup(scope.pictures, spec.picture, "picture", scope)
+        camera = lookup(scope.cameras, spec.camera, "camera", scope)
+        return Loupe(picture, camera, scope.sampler, box_of(spec, scope), span_of(spec, scope))
 
 
 class SplitFactory(LayerFactory):
-    """FX-06: `{"fx": "FX-06", "pictures": ["VA-01", "VA-08"], "boxes": [[...], [...]]}`: two pictures, one above the other; with `"real_widths": [61, 46.7]` (cm) both
-    are at one scale, with `"labels": ["...", "..."]` a measuring line is drawn under each. `"slide"` (seconds the halves take to slide in, 0.6), `"push"` (slow push per second, 0.05) and
-    `"margin"` (room around each box, 1.7) are optional; with `"span"` several FX-06 entries in a row change the detail each half shows as the voice moves on (VK-58).
+    """FX-06: split compare between two pictures."""
 
-    >>> SplitFactory().make.__name__
-    'make'
-    """
-
-    def make(self, spec: dict, scope: SceneScope) -> Layer:
-        a, b = two_of(spec, scope, "pictures")
-        fa, fb = (tuple(float(v) for v in box) for box in need(spec, "boxes", scope))
+    def make(self, spec: SplitLayerSpec | dict, scope: SceneScope) -> Layer:
+        if isinstance(spec, dict):
+            spec = parse_layer_spec(spec)
+        if len(spec.pictures) != 2:
+            raise VidkitError(f"the FX-06 entry needs exactly two `pictures`, got {spec.pictures!r}", scene=scope.name, fix="write two `pictures`, the one above and the one below")
+        a, b = spec.pictures[0], spec.pictures[1]
+        pic_a = lookup(scope.pictures, a, "picture", scope)
+        pic_b = lookup(scope.pictures, b, "picture", scope)
+        if not spec.boxes or len(spec.boxes) != 2:
+            raise VidkitError("the FX-06 entry has no `boxes`", scene=scope.name, fix="add `boxes` to the entry")
+        fa, fb = spec.boxes[0], spec.boxes[1]
         extra = {}
-        if "real_widths" in spec:
-            extra["real_widths"] = tuple(float(v) for v in spec["real_widths"])
-        if "labels" in spec:
-            extra["labels"] = tuple(str(v) for v in spec["labels"])
-        if "reveal_under" in spec:
-            extra["reveal_under"] = bool(spec["reveal_under"])
-        for key in ("slide", "push", "margin", "label_gap", "fade_out"):
-            if key in spec:
-                extra[key] = float(spec[key])
-        return SplitCompare(scope.pictures[a], scope.pictures[b], fa, fb, scope.sampler, scope.source, span_of(spec, scope), **extra)
+        if spec.real_widths is not None:
+            extra["real_widths"] = spec.real_widths
+        if spec.labels is not None:
+            extra["labels"] = spec.labels
+        if spec.reveal_under:
+            extra["reveal_under"] = spec.reveal_under
+        extra["slide"] = spec.slide
+        extra["push"] = spec.push
+        extra["margin"] = spec.margin
+        if spec.label_gap is not None:
+            extra["label_gap"] = spec.label_gap
+        if spec.fade_out is not None:
+            extra["fade_out"] = spec.fade_out
+        return SplitCompare(pic_a, pic_b, fa, fb, scope.sampler, scope.source, span_of(spec, scope), **extra)
 
 
 class CardFactory(LayerFactory):
-    """FX-07, FX-09 and FX-10: `{"fx": "FX-07", "lines": ["...", "..."], "span": [from, to], "y": 0.2, "size": 44}` (`y` and `size` are optional: where the card sits and the size of its text); the class is chosen by the entry's `fx`.
-
-    >>> CardFactory(InfoCard).make.__name__
-    'make'
-    """
+    """FX-07, FX-09, FX-10: graphical text cards."""
 
     def __init__(self, card: type, painter: CardPainter | None = None) -> None:
         self._card, self._painter = card, painter
 
-    def make(self, spec: dict, scope: SceneScope) -> Layer:
-        kwargs = {k: float(spec[k]) if k == "y" else int(spec[k]) for k in ("y", "size") if k in spec}
+    def make(self, spec: CardLayerSpec | dict, scope: SceneScope) -> Layer:
+        if isinstance(spec, dict):
+            spec = parse_layer_spec(spec)
+        if not spec.lines:
+            raise VidkitError(f"the {spec.fx} entry has no `lines`", scene=scope.name, fix="add `lines` to the entry")
+        kwargs = {}
+        if spec.y is not None:
+            kwargs["y"] = spec.y
+        if spec.size is not None:
+            kwargs["size"] = spec.size
         if self._painter is not None:
             kwargs["painter"] = self._painter
-        return self._card([card_line(x, scope) for x in need(spec, "lines", scope)], span_of(spec, scope), **kwargs)
+        return self._card([card_line(x, scope) for x in spec.lines], span_of(spec, scope), **kwargs)
 
 
 class JourneyFactory(LayerFactory):
-    """FX-08: `{"fx": "FX-08", "camera": "main", "points": [[x, y], ...], "draw_seconds": 2.0}` or museum map plate.
-
-    The plate gets the `map_source` this factory was given (land and borders); without one it draws no land (the defect of the first real scene, EPIC-013G).
-
-    >>> JourneyFactory().make.__name__
-    'make'
-    """
+    """FX-08: map journey route animation."""
 
     def __init__(self, map_source: MapSource | None = None) -> None:
         self._map_source = map_source
 
-    def make(self, spec: dict, scope: SceneScope) -> Layer:
-        if spec.get("style") == "plate" or "window" in spec or "plate" in spec:
+    def make(self, spec: JourneyLayerSpec | dict, scope: SceneScope) -> Layer:
+        if isinstance(spec, dict):
+            spec = parse_layer_spec(spec)
+        if spec.style == "plate" or spec.window is not None:
             return self._make_plate(spec, scope)
-        points = [(float(x), float(y)) for x, y in need(spec, "points", scope)]
-        return MapJourney(scope.cameras[need(spec, "camera", scope)], points, span_of(spec, scope), draw_seconds=float(spec.get("draw_seconds", 2.0)))
+        if not spec.points:
+            raise VidkitError("the FX-08 entry has no `points`", scene=scope.name, fix="add `points` to the entry")
+        if not spec.camera:
+            raise VidkitError("the FX-08 entry has no `camera`", scene=scope.name, fix="add `camera` to the entry")
+        camera = lookup(scope.cameras, spec.camera, "camera", scope)
+        return MapJourney(camera, list(spec.points), span_of(spec, scope), draw_seconds=spec.draw_seconds)
 
-    def _make_plate(self, spec: dict, scope: SceneScope) -> Layer:
-        window = tuple(float(v) for v in need(spec, "window", scope))
-        places = spec.get("places", ())
-        route = spec.get("route", spec.get("points", ()))
-        rivers = spec.get("rivers", ())
-        border_policy = str(spec.get("border_policy", "none"))
-        fig = str(spec.get("fig", "FIG. 1"))
-        title = str(spec.get("title", ""))
-        subtitle = str(spec.get("subtitle", ""))
-        footer = str(spec.get("footer", ""))
-        source = str(spec.get("source", "Natural Earth"))
-        map_box = tuple(float(v) for v in spec["map_box"]) if "map_box" in spec else None
-        return MapPlate(span_of(spec, scope), window, map_source=self._map_source, places=places, route=route,
-                        rivers=rivers, border_policy=border_policy, fig=fig, title=title,
-                        subtitle=subtitle, footer=footer, source=source, map_box=map_box)
+    def _make_plate(self, spec: JourneyLayerSpec, scope: SceneScope) -> Layer:
+        if spec.window is None:
+            raise VidkitError("the FX-08 plate entry has no `window`", scene=scope.name, fix="add `window` to the entry")
+        route = spec.routes if spec.routes else spec.points
+        return MapPlate(span_of(spec, scope), spec.window, map_source=self._map_source, places=spec.places, route=route,
+                        rivers=spec.rivers, border_policy=spec.border_policy, fig=spec.fig, title=spec.title,
+                        subtitle=spec.subtitle, footer=spec.footer, source=spec.source_name, map_box=spec.map_box)
 
 
 class GridFactory(LayerFactory):
-    """FX-16: `{"fx": "FX-16", "pictures": ["VA-01", "VA-04"], "focus": [x0, y0, x1, y1], "cells": [{"box": [x0, y0, x1, y1], "label": "ROBE", "at": {"say": "robe"}}, ...]}`: the
-    first picture above (`focus` is its box), the second in the cells below, one cell for each detail, filled in at its `at`; `margin` per cell or for all, `columns` (2), `split`
-    (0.5, the share of the height for the picture above), `slide` (seconds to fade a cell in, 0.4) and `since` (the second the push of the top picture counts from) are optional (VK-60).
+    """FX-16: multi-cell detail grid."""
 
-    >>> GridFactory().make.__name__
-    'make'
-    """
+    def make(self, spec: GridLayerSpec | dict, scope: SceneScope) -> Layer:
+        if isinstance(spec, dict):
+            spec = parse_layer_spec(spec)
+        if len(spec.pictures) != 2:
+            raise VidkitError(f"the FX-16 entry needs exactly two `pictures`, got {spec.pictures!r}", scene=scope.name, fix="write two `pictures`, the one above and the one below")
+        pic_a = lookup(scope.pictures, spec.pictures[0], "picture", scope)
+        pic_b = lookup(scope.pictures, spec.pictures[1], "picture", scope)
+        if not spec.cells:
+            raise VidkitError("the FX-16 entry has no `cells`", scene=scope.name, fix="add `cells` to the entry")
+        cells = [self._cell(c, scope) for c in spec.cells]
+        extra = {}
+        if spec.split is not None:
+            extra["split"] = spec.split
+        if spec.slide is not None:
+            extra["slide"] = spec.slide
+        if spec.push is not None:
+            extra["push"] = spec.push
+        if spec.margin is not None:
+            extra["margin"] = spec.margin
+        if spec.since is not None:
+            extra["since"] = scope.at(spec.since)
+        if spec.columns is not None:
+            extra["columns"] = spec.columns
+        return DetailGrid(pic_a, spec.focus, pic_b, cells, scope.sampler, scope.source, span_of(spec, scope), **extra)
 
-    def make(self, spec: dict, scope: SceneScope) -> Layer:
-        a, b = two_of(spec, scope, "pictures")
-        cells = [GridCell(box_of(c, scope), str(need(c, "label", scope)), scope.at(need(c, "at", scope)), float(c["margin"]) if "margin" in c else None)
-                 for c in need(spec, "cells", scope)]
-        extra = {k: float(spec[k]) for k in ("split", "slide", "push", "margin") if k in spec}
-        if "since" in spec:
-            extra["since"] = scope.at(spec["since"])
-        if "columns" in spec:
-            extra["columns"] = int(spec["columns"])
-        return DetailGrid(scope.pictures[a], box_of(spec, scope, "focus"), scope.pictures[b], cells, scope.sampler, scope.source, span_of(spec, scope), **extra)
+    @staticmethod
+    def _cell(c: Any, scope: SceneScope) -> GridCell:
+        if isinstance(c, dict):
+            box = box_of(c, scope)
+            label = str(need(c, "label", scope))
+            at = scope.at(need(c, "at", scope))
+            margin = float(c["margin"]) if "margin" in c else None
+            return GridCell(box, label, at, margin)
+        box = (float(c.box[0]), float(c.box[1]), float(c.box[2]), float(c.box[3]))
+        label = str(c.label)
+        at = scope.at(c.at)
+        return GridCell(box, label, at, c.margin)
 
 
 class FootageFactory(LayerFactory):
-    """FX-17: `{"fx": "FX-17", "clip": "VA-41", "from": 6.0, "span": [0, 8], "fit": "cover", "focus": [0.5, 0.5], "speed": 1.0, "push": 0.02, "grain": 0.06, "vignette": 0.3, "fade": 0.5}`:
-    the video file named by `clips` of the scene file plays from clip second `from` for the length of the span (times `speed`); a span longer than the clip has is a VidkitError
-    that says how long it can be. `fade` is one number or `[in, out]` seconds. The layer paints the whole frame, so it is the bottom layer (VK-63).
+    """FX-17: B-roll video clip."""
 
-    >>> FootageFactory().make.__name__
-    'make'
-    """
-
-    def make(self, spec: dict, scope: SceneScope) -> Layer:
-        va = need(spec, "clip", scope)
+    def make(self, spec: FootageLayerSpec | dict, scope: SceneScope) -> Layer:
+        if isinstance(spec, dict):
+            spec = parse_layer_spec(spec)
+        va = spec.clip
+        if not va:
+            raise VidkitError("the FX-17 entry has no `clip`", scene=scope.name, fix="add `clip` to the entry")
         if va not in scope.clips or scope.footage is None or scope.fps is None:
-            raise VidkitError(f"the {spec.get('fx', 'FX-17')} entry names the clip {va}, which `clips` of the scene file does not list", scene=scope.name,
+            raise VidkitError(f"the FX-17 entry names the clip {va}, which `clips` of the scene file does not list", scene=scope.name,
                               fix='add "clips": {"%s": "../clips/<file>.mp4"} to the scene file, relative to the images folder' % va)
-        span, speed = span_of(spec, scope), float(spec.get("speed", 1.0))
-        seconds, start = (span[1] - span[0]) * speed, float(spec.get("from", 0.0))
+        span, speed = span_of(spec, scope), spec.speed
+        seconds, start = (span[1] - span[0]) * speed, spec.from_sec
         if seconds <= 0 or start < 0:
-            raise VidkitError(f"the {spec.get('fx', 'FX-17')} entry plays {seconds:g} s from {start:g} s", scene=scope.name, fix="use a `span` that ends after it starts, a `speed` above 0 and a `from` of 0 or more")
+            raise VidkitError(f"the FX-17 entry plays {seconds:g} s from {start:g} s", scene=scope.name, fix="use a `span` that ends after it starts, a `speed` above 0 and a `from` of 0 or more")
         clip = scope.footage.open(scope.clips[va], start, seconds + 1.0 / scope.fps, float(scope.fps))
         have = clip.frames / clip.fps
         if have < seconds - 1.0 / scope.fps - 1e-6:
-            raise VidkitError(f"the {spec.get('fx', 'FX-17')} entry plays {seconds:.2f} s of {va} from {start:g} s but the clip has only {have:.2f} s from there", scene=scope.name,
+            raise VidkitError(f"the FX-17 entry plays {seconds:.2f} s of {va} from {start:g} s but the clip has only {have:.2f} s from there", scene=scope.name,
                               fix=f"shorten the span to {have / speed:.2f} s, lower `speed` or start `from` earlier")
-        fade = spec.get("fade", 0.0)
-        fade = (float(fade[0]), float(fade[1])) if isinstance(fade, (list, tuple)) else (float(fade), float(fade))
-        extra = {k: float(spec[k]) for k in ("push", "grain", "vignette") if k in spec}
-        if "fit" in spec:
-            extra["fit"] = str(spec["fit"])
-        if "focus" in spec:
-            extra["focus"] = (float(spec["focus"][0]), float(spec["focus"][1]))
-        return FootageLayer(clip, scope.sampler, scope.source, span, speed=speed, fade=fade, seed=int(spec.get("seed", 0)), **extra)
+        extra = {}
+        if spec.push is not None:
+            extra["push"] = spec.push
+        if spec.grain is not None:
+            extra["grain"] = spec.grain
+        if spec.vignette is not None:
+            extra["vignette"] = spec.vignette
+        if spec.fit is not None:
+            extra["fit"] = spec.fit
+        if spec.focus is not None:
+            extra["focus"] = spec.focus
+        return FootageLayer(clip, scope.sampler, scope.source, span, speed=speed, fade=spec.fade, seed=spec.seed, **extra)
 
 
 class TrackFactory(LayerFactory):
-    """FX-18: `{"fx": "FX-18", "camera": "main", "picture": "VA-20", "tracks": [{"points": [[x, y], ...], "start": 2.0, "until": {"say": "..."}, "kind": "trail", "colour": [200, 40, 30], "width": 5,
-    "head": 8, "linger": 2, "tail": 0.35, "snap": 0.012}, ...]}`: ships (`trail`) and shots (`shot`) that move along their tracks over the chart seen through the scene's camera `main`.
-    `start` and `until` are scene seconds or `say` moments; `snap` (a share of the picture width, off when left out) lays hand-read points on the printed line, and needs the `picture`
-    the camera shows. Only `points`, `start` and `until` are required (VK-66).
+    """FX-18: animated tracks and trails."""
 
-    >>> TrackFactory().make.__name__
-    'make'
-    """
-
-    def make(self, spec: dict, scope: SceneScope) -> Layer:
-        snapper = RidgeSnapper(scope.pictures[need(spec, "picture", scope)]) if any("snap" in t for t in need(spec, "tracks", scope)) else None
-        return TrackAnimation(scope.cameras[need(spec, "camera", scope)], [self._track(t, scope, snapper) for t in spec["tracks"]], span_of(spec, scope))
+    def make(self, spec: TrackLayerSpec | dict, scope: SceneScope) -> Layer:
+        if isinstance(spec, dict):
+            spec = parse_layer_spec(spec)
+        if not spec.camera:
+            raise VidkitError("the FX-18 entry has no `camera`", scene=scope.name, fix="add `camera` to the entry")
+        if not spec.tracks:
+            raise VidkitError("the FX-18 entry has no `tracks`", scene=scope.name, fix="add `tracks` to the entry")
+        has_snap = any((t.get("snap") if isinstance(t, dict) else getattr(t, "snap", None)) is not None for t in spec.tracks)
+        snapper = None
+        if has_snap:
+            if not spec.picture:
+                raise VidkitError("the FX-18 entry has no `picture`", scene=scope.name, fix="add `picture` to the entry")
+            snapper = RidgeSnapper(lookup(scope.pictures, spec.picture, "picture", scope))
+        camera = lookup(scope.cameras, spec.camera, "camera", scope)
+        return TrackAnimation(camera, [self._track(t, scope, snapper) for t in spec.tracks], span_of(spec, scope))
 
     @staticmethod
-    def _track(entry: dict, scope: SceneScope, snapper) -> Track:
-        points = [(float(x), float(y)) for x, y in need(entry, "points", scope)]
-        if "snap" in entry:
-            points = snapper.snap(points, float(entry["snap"]))
-        extra = {k: float(entry[k]) for k in ("width", "head", "linger", "tail") if k in entry}
-        if "colour" in entry:
-            extra["colour"] = tuple(int(v) for v in entry["colour"])
-        return Track(tuple(points), scope.at(need(entry, "start", scope)), scope.at(need(entry, "until", scope)), str(entry.get("kind", "trail")), **extra)
+    def _track(entry: Any, scope: SceneScope, snapper) -> Track:
+        if isinstance(entry, dict):
+            points = [(float(x), float(y)) for x, y in need(entry, "points", scope)]
+            if "snap" in entry and snapper is not None:
+                points = snapper.snap(points, float(entry["snap"]))
+            extra = {k: float(entry[k]) for k in ("width", "head", "linger", "tail") if k in entry}
+            if "colour" in entry:
+                extra["colour"] = tuple(int(v) for v in entry["colour"])
+            return Track(tuple(points), scope.at(need(entry, "start", scope)), scope.at(need(entry, "until", scope)), str(entry.get("kind", "trail")), **extra)
+        points = list(entry.points)
+        if getattr(entry, "snap", None) is not None and snapper is not None:
+            points = snapper.snap(points, float(entry.snap))
+        extra = {}
+        for k in ("width", "head", "linger", "tail"):
+            v = getattr(entry, k, None)
+            if v is not None:
+                extra[k] = float(v)
+        if getattr(entry, "colour", None) is not None:
+            extra["colour"] = tuple(int(v) for v in entry.colour)
+        return Track(tuple(points), scope.at(entry.start), scope.at(entry.until), str(getattr(entry, "kind", "trail")), **extra)
 
 
 class TimelineFactory(LayerFactory):
-    """FX-15: `{"fx": "FX-15", "entries": [["heading", "line"], ...], "figure": ["2,000+", "YEARS"]}` or ruler style.
+    """FX-15: visual timeline or ruler timeline."""
 
-    >>> TimelineFactory().make.__name__
-    'make'
-    """
-
-    def make(self, spec: dict, scope: SceneScope) -> Layer:
-        if spec.get("style") == "ruler" or "start_year" in spec or "ruler" in spec:
+    def make(self, spec: TimelineLayerSpec | dict, scope: SceneScope) -> Layer:
+        if isinstance(spec, dict):
+            spec = parse_layer_spec(spec)
+        if spec.style == "ruler" or spec.start_year is not None:
             return self._make_ruler(spec, scope)
-        entries = [(str(h), str(t)) for h, t in need(spec, "entries", scope)]
-        figure = tuple(spec["figure"]) if "figure" in spec else None
-        return Timeline(entries, span_of(spec, scope), figure)
+        if not spec.entries:
+            raise VidkitError("the FX-15 entry has no `entries`", scene=scope.name, fix="add `entries` to the entry")
+        entries = [(str(h), str(t)) for h, t in spec.entries]
+        return Timeline(entries, span_of(spec, scope), spec.figure)
 
     @staticmethod
-    def _make_ruler(spec: dict, scope: SceneScope) -> Layer:
-        start_yr = float(need(spec, "start_year", scope))
-        end_yr = float(need(spec, "end_year", scope))
-        title = str(spec.get("title", ""))
-        fig = str(spec.get("fig", spec.get("figure", "")))
-        subtitle = str(spec.get("subtitle", ""))
-        footer = str(spec.get("footer", ""))
-        events = spec.get("events", ())
-        dimensions = spec.get("dimensions", ())
-        silences = spec.get("silences", ())
-        scale_break = spec.get("break", spec.get("scale_break", None))
-        major_step = float(spec.get("major_step", 20.0))
-        minor_step = float(spec.get("minor_step", 5.0))
-        y = float(spec.get("y", 0.60))
-        return RulerTimeline(span_of(spec, scope), start_yr, end_yr, title=title, fig=fig,
-                             subtitle=subtitle, footer=footer, events=events, dimensions=dimensions,
-                             silences=silences, scale_break=scale_break, major_step=major_step,
-                             minor_step=minor_step, y=y)
+    def _make_ruler(spec: TimelineLayerSpec, scope: SceneScope) -> Layer:
+        if spec.start_year is None:
+            raise VidkitError("the FX-15 entry has no `start_year`", scene=scope.name, fix="add `start_year` to the entry")
+        if spec.end_year is None:
+            raise VidkitError("the FX-15 entry has no `end_year`", scene=scope.name, fix="add `end_year` to the entry")
+        return RulerTimeline(span_of(spec, scope), spec.start_year, spec.end_year, title=spec.title, fig=spec.fig,
+                             subtitle=spec.subtitle, footer=spec.footer, events=spec.events, dimensions=spec.dimensions,
+                             silences=spec.silences, scale_break=spec.scale_break, major_step=spec.major_step,
+                             minor_step=spec.minor_step, y=spec.y)
 
 
 CARDS = (("FX-07", InfoCard), ("FX-09", QuestionCard), ("FX-10", TwoLayerCard))
 
 
 def standard_layer_registry(theme: Theme | None = None, map_source: MapSource | None = None) -> Registry:
-    """The layer factories of the catalogue by effect ID (FX-01 to FX-10, FX-15 to FX-21); a new effect is one more `register` call (VK-14).
-
-    >>> standard_layer_registry().names()[:3]
-    ['FX-01', 'FX-02', 'FX-03']
-    """
+    """The layer factories of the catalogue by effect ID (FX-01 to FX-10, FX-15 to FX-23)."""
     registry = DictRegistry()
     for fx_id, factory in (("FX-01", PushFactory), ("FX-02", PanFactory), ("FX-03", SpotlightFactory), ("FX-04", BracketFactory), ("FX-05", LoupeFactory),
                            ("FX-06", SplitFactory), ("FX-15", TimelineFactory), ("FX-16", GridFactory), ("FX-17", FootageFactory),

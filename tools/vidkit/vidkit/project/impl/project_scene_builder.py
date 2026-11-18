@@ -1,0 +1,174 @@
+"""Builds the visual scene graph and camera timings from a parsed scene file (EPIC-016D, CR-5)."""
+from __future__ import annotations
+
+import dataclasses
+from pathlib import Path
+
+from vidkit.audio import Cue, SceneSpan
+from vidkit.core import (
+    CameraBox, CameraFactory, CameraKey, Composition, FootageSource, FrameBlender,
+    ImageSampler, LinearEasing, Picture, Registry, SmoothStep, VidkitError,
+)
+from vidkit.fx import SourceLineLayer, SubtitleLayer, TextLayer
+from vidkit.niche import ImageSource
+from vidkit.scene import Join, Layer, LayeredScene, Scene, Scheduler, SequentialScene
+
+from ..contracts.map_checker import MapChecker
+from ..contracts.scene_builder import SceneGraphBuilder
+from ..contracts.video_builder import MomentResolver
+from ..models.niche_pack import NichePack
+from ..models.scene_model import CameraSpec, SceneFileSpec, SceneSpec
+from ..models.video_build import SceneScope
+from ..models.video_project import VideoProject
+
+from .scene_file_guard import guarded
+
+__all__ = ["ProjectSceneBuilder", "fade_of"]
+
+
+def fade_of(value) -> tuple[float, float]:
+    """`fade` as written in a scene file: one number for both ends or `[in, out]` seconds."""
+    return (float(value[0]), float(value[1])) if isinstance(value, (list, tuple)) else (float(value), float(value))
+
+
+class ProjectSceneBuilder(SceneGraphBuilder):
+    """Builds the visual composition (SequentialScene) from a SceneFileSpec."""
+
+    def __init__(self, images: ImageSource, layers: Registry, transitions: Registry,
+                 sampler: ImageSampler, blender: FrameBlender, cameras: CameraFactory,
+                 scheduler: Scheduler, pack: NichePack | None = None,
+                 maps: MapChecker | None = None, footage: FootageSource | None = None) -> None:
+        self._images, self._layers, self._transitions = images, layers, transitions
+        self._sampler, self._blender, self._cameras, self._scheduler = sampler, blender, cameras, scheduler
+        self._pack, self._maps, self._footage = pack or NichePack("default"), maps, footage
+
+    def build_scene(self, spec: SceneFileSpec, project: VideoProject, spans: dict[str, SceneSpan],
+                    resolver: MomentResolver, cues: list[Cue]) -> tuple[SequentialScene, float]:
+        name = str(project.scenes or project.folder / "scenes.json")
+        pictures = {va: self._images.load(project.images / n) for va, n in spec.pictures.items()}
+        clips = {va: self._clip_path(project.images / rel, va, name) for va, rel in spec.clips.items()}
+        size, fps = (project.width, project.height), project.fps
+
+        self._check_order(spec.scenes, spans, name)
+        slots = self._scheduler.schedule([0.0] + [spans[s.name].end for s in spec.scenes], fps)
+        join = self._join(spec, fps)
+
+        scenes: list[Scene] = []
+        for k, s in enumerate(spec.scenes):
+            f_count = slots[k].frames + (join.frames if k < len(slots) - 1 else 0)
+            with guarded(name, s.name):
+                scenes.append(self._scene(s, spans[s.name], f_count, size, fps, pictures, resolver, cues, project.lang, clips))
+
+        total = slots[-1].start + slots[-1].frames
+        video = SequentialScene(project.name, Composition(*size, fps, total / fps), scenes, slots, [join] * (len(scenes) - 1), SmoothStep())
+        return video, total / fps
+
+    @staticmethod
+    def _clip_path(path: Path, va: str, file: str) -> Path:
+        if not path.is_file():
+            raise VidkitError(f"the clip {va} is not at {path.name}", file=file,
+                              fix="write the path of the video file, relative to the images folder, in `clips` of the scene file")
+        return path
+
+    @staticmethod
+    def _check_order(scenes: tuple[SceneSpec, ...], spans: dict[str, SceneSpan], file: str) -> None:
+        last = None
+        for s in scenes:
+            if s.name not in spans:
+                raise VidkitError(f"the scene {s.name} is not in the script", file=file, scene=s.name, fix="use the scene names of the script table")
+            if last is not None and spans[s.name].start < spans[last].start:
+                raise VidkitError(f"the scene {s.name} is listed after {last} but is said before it", file=file, scene=s.name, fix="list the scenes in the order of the script")
+            last = s.name
+
+    def _join(self, spec: SceneFileSpec, fps: int) -> Join:
+        fx = spec.join.fx if spec.join else self._pack.join.fx
+        sec = spec.join.seconds if spec.join else self._pack.join.seconds
+        transition = self._transitions.get(fx)()
+        return Join(round(sec * fps), transition.make({"fx": fx, "seconds": sec}, self._blender))
+
+    def _scene(self, spec: SceneSpec, span: SceneSpan, frames: int, size: tuple[int, int], fps: int,
+               pictures: dict[str, Picture], resolver: MomentResolver, cues: list[Cue],
+               lang: str | None = None, clips: dict[str, Path] | None = None) -> Scene:
+        seconds = span.end - span.start
+        scope = SceneScope(span.name, spec.source, seconds, size, pictures, {}, self._sampler, self._blender, self._cameras, resolver, clips or {}, self._footage, fps)
+        cameras = {n: self._camera(n, c, scope) for n, c in spec.cameras.items()}
+        scope = SceneScope(span.name, scope.source, seconds, size, pictures, cameras, self._sampler, self._blender, self._cameras, resolver, clips or {}, self._footage, fps)
+        self._check_maps(spec, span.name, lang)
+        layers = self._entry_layers(spec, scope) + self._frame_layers(spec, scope, span, cues)
+        return LayeredScene(span.name, Composition(*size, fps, max(frames, 1) / fps), tuple(layers))
+
+    def _entry_layers(self, spec: SceneSpec, scope: SceneScope) -> list[Layer]:
+        out: list[Layer] = []
+        for e in spec.layers:
+            own = e.source
+            layer = self._layers.get(e.fx)().make(e, dataclasses.replace(scope, source=own) if own else scope)
+            out.append(layer)
+            if own:
+                out.append(SourceLineLayer(own, layer.span))
+        return out
+
+    def _check_maps(self, spec: SceneSpec, scene: str, lang: str | None = None) -> None:
+        for entry in spec.layers:
+            map_decl = getattr(entry, "map_declaration", None) or getattr(entry, "extra", {}).get("map")
+            if map_decl is None and entry.fx in self._pack.map.declare_for:
+                raise VidkitError(f"the {entry.fx} entry shows a map but does not declare it (MAP-UNDECLARED)", scene=scene,
+                                  fix='add `"map": {"layers": [...], "names": [...]}` listing what the map draws, so the niche policy can check it')
+            if map_decl is not None and self._maps is not None:
+                decl_dict = {"layers": list(map_decl.layers), "names": list(map_decl.names)} if hasattr(map_decl, "layers") else map_decl
+                problems = self._maps.check(decl_dict, scene, lang)
+                if problems:
+                    raise VidkitError("; ".join(f.message for f in problems), scene=scene, fix="remove the forbidden layer or name from the map (the niche pack lists them)")
+
+    def _camera(self, name: str, spec, scope: SceneScope):
+        pic_id = spec.picture if not isinstance(spec, dict) else spec["picture"]
+        picture = scope.pictures[pic_id]
+        ratio = scope.size[1] / scope.size[0]
+        raw_keys = spec.keys if not isinstance(spec, dict) else spec["keys"]
+        keys = []
+        for k in raw_keys:
+            t = k.time if not isinstance(k, dict) else k["t"]
+            x = k.x if not isinstance(k, dict) else float(k["x"])
+            y = k.y if not isinstance(k, dict) else float(k["y"])
+            w = k.w if not isinstance(k, dict) else float(k["w"])
+            keys.append(CameraKey(scope.at(t), CameraBox(x, y, w * ratio)))
+        through = spec.through if not isinstance(spec, dict) else float(spec.get("through", 0.0))
+        keys = self._carry_on(keys, through)
+        late = next((i for i, (a, b) in enumerate(zip(keys, keys[1:]), 1) if b.time < a.time), None)
+        if late is not None:
+            raise VidkitError(f"the keys of camera {name} are not in time order: key {late + 1} ({keys[late].time:.2f} s) comes before key {late} ({keys[late - 1].time:.2f} s) once the cues of the voice are resolved "
+                              "(the camera would go back and forth between them)", scene=scope.name, fix="change the `plus` of the keys so each one is later than the one before, or reorder them (VK-62)")
+        ease_val = spec.ease if not isinstance(spec, dict) else spec.get("ease", "smooth")
+        word = self._ease(name, ease_val, scope)
+        return self._cameras.build(keys, picture.image.size, scope.size, LinearEasing() if word == "linear" else None, curve=word == "curve")
+
+    @staticmethod
+    def _carry_on(keys: list, extra: float) -> list:
+        if extra <= 0 or len(keys) < 2 or keys[-1].time <= keys[-2].time:
+            return keys
+        a, b = keys[-2], keys[-1]
+        f = extra / (b.time - a.time)
+        box = CameraBox(b.box.cx + (b.box.cx - a.box.cx) * f, b.box.cy + (b.box.cy - a.box.cy) * f, b.box.height + (b.box.height - a.box.height) * f)
+        return [*keys, CameraKey(b.time + extra, box)]
+
+    @staticmethod
+    def _ease(name: str, word: str, scope: SceneScope) -> str:
+        if word not in ("smooth", "linear", "curve"):
+            raise VidkitError(f"camera {name} has `ease` {word!r}", scene=scope.name, fix='write "smooth", "linear" or "curve"')
+        return word
+
+    def _frame_layers(self, spec: SceneSpec, scope: SceneScope, span: SceneSpan, cues: list[Cue]) -> list[Layer]:
+        whole = (0.0, scope.seconds + 1.0)
+        out: list[Layer] = [SourceLineLayer(scope.source, whole)] if scope.source else []
+        if spec.title is not None:
+            t = spec.title
+            out.append(TextLayer(t.text, (scope.at(t.at), scope.at(t.until or (scope.seconds + 1.0))), base_size=t.size))
+        if spec.subtitles:
+            mine = [(c.start - span.start, c.end - span.start, c.text) for c in cues if c.end > span.start and c.start < span.end]
+            st = self._pack.subtitles
+            ovr = spec.subtitle_override
+            sz = ovr.size if ovr and ovr.size is not None else st.size
+            bt = ovr.bottom if ovr and ovr.bottom is not None else st.bottom
+            ed = ovr.edge if ovr and ovr.edge is not None else st.edge
+            hl = ovr.highlight if ovr and ovr.highlight is not None else st.highlight
+            out.append(SubtitleLayer(mine, whole, sz, bt, ed, hl))
+        return out

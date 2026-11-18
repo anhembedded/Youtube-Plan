@@ -5,6 +5,7 @@ from abc import ABC, abstractmethod
 
 from vidkit.scene import Layer, Transition
 
+from ..models.scene_model import BaseLayerSpec
 from ..models.video_build import BuiltVideo, SceneScope
 from ..models.video_project import VideoProject
 
@@ -44,7 +45,7 @@ class LayerFactory(ABC):
     """
 
     @abstractmethod
-    def make(self, spec: dict, scope: SceneScope) -> Layer:
+    def make(self, spec: BaseLayerSpec, scope: SceneScope) -> Layer:
         """The layer; `VidkitError` naming the scene and the missing or wrong field."""
 
 

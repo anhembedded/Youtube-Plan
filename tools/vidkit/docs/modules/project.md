@@ -63,6 +63,10 @@ classDiagram
 | `VideoReviewer` (cổng), `StandardVideoReviewer` | `review(project, profile)` | Tách logic rà soát khỏi CLI, trả về `ReviewResult(exit_code, findings, has_flags)` (EPIC-016C) | |
 | `find_repo_root(path: Path)` | `repo_root.py` | Hàm công khai tìm gốc kho lưu trữ, thay thế các hàm riêng `_repo_root` nhập chéo tệp (EPIC-016C) | |
 | `available_cores()`, `renderer()`, `workers_for()` | `runtime.py` | Tiện ích runtime tách khỏi CLI, giải quyết phụ thuộc vòng (EPIC-016C) | |
+| `SceneReader` (cổng), `SceneFileReader` | `read(path, lang, reporter)` | Đọc và kiểm tra giản đồ `scenes.json` một lượt (single-pass), báo mọi lỗi cùng lúc (VK-42), cảnh báo khóa gõ sai với gợi ý `difflib`, phiên bản giản đồ tùy chọn mặc định 1 (EPIC-016D, CR-5) | `VidkitError` gom mọi lỗi kèm tệp, cảnh, khóa và cách sửa |
+| `SceneGraphBuilder` (cổng), `ProjectSceneBuilder` | `build_scene(spec, project, spans, resolver, cues)` | Dựng cây cảnh hình học `SequentialScene`, camera, chuyển cảnh và các lớp hiệu ứng; độc lập hoàn toàn với âm thanh (EPIC-016D, CR-5) | `VidkitError` |
+| `AudioPlanner` (cổng), `ProjectAudioPlanner` | `plan_sounds(spec, project, spans, resolver, file)`, `plan_loudness(spec)` | Lập danh sách `SoundCue` (giọng, nhạc nền, nhạc cảnh, SFX) và tính loudness; độc lập hoàn toàn với hình ảnh và Pillow, test được bằng mock (EPIC-016D, CR-5) | `VidkitError` |
+| Mô hình tệp cảnh (`SceneFileSpec`, `SceneSpec`...) | `models/scene_model.py` | Các kiểu giá trị bất biến đại diện cho toàn bộ tệp cảnh, thay thế 136 chỗ đọc `dict` thô; 17 họ hiệu ứng có lớp tùy chọn có kiểu (`PushLayerSpec`, `PanLayerSpec`...) và giá trị mặc định tập trung (EPIC-016D, CR-5) | |
 
 ## 4. Phụ thuộc
 Tất cả mô-đun qua gói gốc. Không mô-đun nào nhập `project` (kiểm tự động).

@@ -1,0 +1,4744 @@
+{
+  "VP-003_en": {
+    "scenes": [
+      {
+        "name": "SC-1",
+        "layers": [
+          "PanTiltReveal",
+          "Spotlight",
+          "SourceLineLayer",
+          "TextLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            18.376
+          ],
+          [
+            12.259625,
+            17.376
+          ],
+          [
+            0.0,
+            18.376
+          ],
+          [
+            0.4,
+            7.0
+          ],
+          [
+            0.0,
+            18.376
+          ]
+        ]
+      },
+      {
+        "name": "SC-2",
+        "layers": [
+          "SplitCompare",
+          "DetailGrid",
+          "InfoCard",
+          "InfoCard",
+          "SourceLineLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            14.056999999999999
+          ],
+          [
+            14.056999999999999,
+            23.492
+          ],
+          [
+            0.6,
+            13.956999999999999
+          ],
+          [
+            3.078999999999997,
+            13.956999999999999
+          ],
+          [
+            0.0,
+            24.492
+          ],
+          [
+            0.0,
+            24.492
+          ]
+        ]
+      },
+      {
+        "name": "SC-3",
+        "layers": [
+          "PanTiltReveal",
+          "ScaleBracket",
+          "InfoCard",
+          "SourceLineLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            18.312999999999995
+          ],
+          [
+            6.68,
+            11.817999999999996
+          ],
+          [
+            11.917999999999996,
+            17.312999999999995
+          ],
+          [
+            0.0,
+            18.312999999999995
+          ],
+          [
+            0.0,
+            18.312999999999995
+          ]
+        ]
+      },
+      {
+        "name": "SC-4",
+        "layers": [
+          "PanTiltReveal",
+          "Spotlight",
+          "InfoCard",
+          "InfoCard",
+          "SourceLineLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            13.373000000000005
+          ],
+          [
+            3.4943750000000025,
+            12.373000000000005
+          ],
+          [
+            0.5,
+            2.4943750000000025
+          ],
+          [
+            3.094375000000002,
+            12.373000000000005
+          ],
+          [
+            0.0,
+            13.373000000000005
+          ],
+          [
+            0.0,
+            13.373000000000005
+          ]
+        ]
+      },
+      {
+        "name": "SC-5",
+        "layers": [
+          "PanTiltReveal",
+          "TwoLayerCard",
+          "InfoCard",
+          "SourceLineLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            30.542
+          ],
+          [
+            8.138,
+            17.738
+          ],
+          [
+            20.738,
+            29.542
+          ],
+          [
+            0.0,
+            30.542
+          ],
+          [
+            0.0,
+            30.542
+          ]
+        ]
+      },
+      {
+        "name": "SC-6",
+        "layers": [
+          "PanTiltReveal",
+          "MapJourney",
+          "InfoCard",
+          "InfoCard",
+          "SourceLineLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            8.420000000000002
+          ],
+          [
+            1.4282857142857068,
+            7.420000000000002
+          ],
+          [
+            0.4,
+            3.8282857142857067
+          ],
+          [
+            4.128285714285707,
+            7.420000000000002
+          ],
+          [
+            0.0,
+            8.420000000000002
+          ],
+          [
+            0.0,
+            8.420000000000002
+          ]
+        ]
+      },
+      {
+        "name": "SC-7",
+        "layers": [
+          "ImageLayer",
+          "InfoCard",
+          "SourceLineLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            9.527999999999992
+          ],
+          [
+            1.0,
+            8.527999999999992
+          ],
+          [
+            0.0,
+            9.527999999999992
+          ],
+          [
+            0.0,
+            9.527999999999992
+          ]
+        ]
+      },
+      {
+        "name": "SC-8",
+        "layers": [
+          "ImageLayer",
+          "QuestionCard",
+          "InfoCard",
+          "TwoLayerCard",
+          "SourceLineLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            15.847000000000023
+          ],
+          [
+            0.0,
+            6.636000000000007
+          ],
+          [
+            6.936000000000007,
+            10.714200000000009
+          ],
+          [
+            10.914200000000008,
+            14.847000000000023
+          ],
+          [
+            0.0,
+            15.847000000000023
+          ],
+          [
+            0.0,
+            15.847000000000023
+          ]
+        ]
+      }
+    ],
+    "cues": [
+      {
+        "path": "VA-07_voice.mp3",
+        "start": 0.0,
+        "gain_db": 0.0,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "BGM-06_ancient-temple-sunset-take1.mp3",
+        "start": 0.0,
+        "gain_db": -21.3,
+        "loop": true,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-08_singing-bowl.mp3",
+        "start": 0.2,
+        "gain_db": 5.2,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-01_whoosh-soft.mp3",
+        "start": 17.576,
+        "gain_db": 9.6,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-02_chime-spotlight.mp3",
+        "start": 20.855,
+        "gain_db": -7.9,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-04_tick-card.mp3",
+        "start": 32.951,
+        "gain_db": 18.7,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-04_tick-card.mp3",
+        "start": 36.287,
+        "gain_db": 18.7,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-04_tick-card.mp3",
+        "start": 34.283,
+        "gain_db": 18.7,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-04_tick-card.mp3",
+        "start": 31.633,
+        "gain_db": 18.7,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-04_tick-card.mp3",
+        "start": 47.748,
+        "gain_db": 18.7,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-02_chime-spotlight.mp3",
+        "start": 61.475,
+        "gain_db": -7.9,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-08_singing-bowl.mp3",
+        "start": 79.092,
+        "gain_db": 5.2,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-01_whoosh-soft.mp3",
+        "start": 100.296,
+        "gain_db": 9.6,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-08_singing-bowl.mp3",
+        "start": 107.716,
+        "gain_db": 5.2,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-08_singing-bowl.mp3",
+        "start": 116.244,
+        "gain_db": 5.2,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-05_card-close.mp3",
+        "start": 127.058,
+        "gain_db": 1.7,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-07_wistful-linger.mp3",
+        "start": 127.558,
+        "gain_db": 15.7,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      }
+    ],
+    "duration": 130.9
+  },
+  "VP-004_vi": {
+    "scenes": [
+      {
+        "name": "SC-1",
+        "layers": [
+          "PanTiltReveal",
+          "Spotlight",
+          "SourceLineLayer",
+          "TextLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            16.101
+          ],
+          [
+            10.011444444444445,
+            15.101
+          ],
+          [
+            0.0,
+            16.101
+          ],
+          [
+            0.4,
+            7.0
+          ],
+          [
+            0.0,
+            16.101
+          ]
+        ]
+      },
+      {
+        "name": "SC-2",
+        "layers": [
+          "SplitCompare",
+          "DetailGrid",
+          "InfoCard",
+          "InfoCard",
+          "SourceLineLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            9.047999999999996
+          ],
+          [
+            9.047999999999996,
+            20.275
+          ],
+          [
+            0.6,
+            8.947999999999997
+          ],
+          [
+            1.8229999999999986,
+            8.947999999999997
+          ],
+          [
+            0.0,
+            21.275
+          ],
+          [
+            0.0,
+            21.275
+          ]
+        ]
+      },
+      {
+        "name": "SC-3",
+        "layers": [
+          "PanTiltReveal",
+          "ScaleBracket",
+          "InfoCard",
+          "SourceLineLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            15.510000000000005
+          ],
+          [
+            6.051555555555559,
+            10.141000000000004
+          ],
+          [
+            10.241000000000003,
+            14.510000000000005
+          ],
+          [
+            0.0,
+            15.510000000000005
+          ],
+          [
+            0.0,
+            15.510000000000005
+          ]
+        ]
+      },
+      {
+        "name": "SC-4",
+        "layers": [
+          "PanTiltReveal",
+          "Spotlight",
+          "InfoCard",
+          "InfoCard",
+          "SourceLineLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            15.125999999999998
+          ],
+          [
+            3.8925555555555507,
+            14.125999999999998
+          ],
+          [
+            0.5,
+            2.8925555555555507
+          ],
+          [
+            3.4925555555555503,
+            14.125999999999998
+          ],
+          [
+            0.0,
+            15.125999999999998
+          ],
+          [
+            0.0,
+            15.125999999999998
+          ]
+        ]
+      },
+      {
+        "name": "SC-5",
+        "layers": [
+          "PanTiltReveal",
+          "TwoLayerCard",
+          "InfoCard",
+          "SourceLineLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            36.988
+          ],
+          [
+            15.154307692307691,
+            24.75430769230769
+          ],
+          [
+            27.75430769230769,
+            35.988
+          ],
+          [
+            0.0,
+            36.988
+          ],
+          [
+            0.0,
+            36.988
+          ]
+        ]
+      },
+      {
+        "name": "SC-6",
+        "layers": [
+          "PanTiltReveal",
+          "MapJourney",
+          "InfoCard",
+          "InfoCard",
+          "SourceLineLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            11.268
+          ],
+          [
+            4.424124999999989,
+            10.268
+          ],
+          [
+            0.4,
+            6.82412499999999
+          ],
+          [
+            7.12412499999999,
+            10.268
+          ],
+          [
+            0.0,
+            11.268
+          ],
+          [
+            0.0,
+            11.268
+          ]
+        ]
+      },
+      {
+        "name": "SC-7",
+        "layers": [
+          "ImageLayer",
+          "InfoCard",
+          "SourceLineLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            12.626000000000005
+          ],
+          [
+            1.0,
+            11.626000000000005
+          ],
+          [
+            0.0,
+            12.626000000000005
+          ],
+          [
+            0.0,
+            12.626000000000005
+          ]
+        ]
+      },
+      {
+        "name": "SC-8",
+        "layers": [
+          "ImageLayer",
+          "QuestionCard",
+          "InfoCard",
+          "TwoLayerCard",
+          "SourceLineLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            17.96799999999999
+          ],
+          [
+            0.0,
+            8.300999999999998
+          ],
+          [
+            8.600999999999999,
+            12.619555555555554
+          ],
+          [
+            12.819555555555553,
+            16.96799999999999
+          ],
+          [
+            0.0,
+            17.96799999999999
+          ],
+          [
+            0.0,
+            17.96799999999999
+          ]
+        ]
+      }
+    ],
+    "cues": [
+      {
+        "path": "VA-07_voice_vi.wav",
+        "start": 0.0,
+        "gain_db": 0.0,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "BGM-06_ancient-temple-sunset-take1.mp3",
+        "start": 0.0,
+        "gain_db": -28.6,
+        "loop": true,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-08_singing-bowl.mp3",
+        "start": 0.2,
+        "gain_db": -2.1,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-01_whoosh-soft.mp3",
+        "start": 15.301,
+        "gain_db": 2.3,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-02_chime-spotlight.mp3",
+        "start": 17.324,
+        "gain_db": -15.2,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-04_tick-card.mp3",
+        "start": 24.349,
+        "gain_db": 11.4,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-04_tick-card.mp3",
+        "start": 26.02,
+        "gain_db": 11.4,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-04_tick-card.mp3",
+        "start": 26.957,
+        "gain_db": 11.4,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-04_tick-card.mp3",
+        "start": 30.616,
+        "gain_db": 11.4,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-04_tick-card.mp3",
+        "start": 41.628,
+        "gain_db": 11.4,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-02_chime-spotlight.mp3",
+        "start": 53.579,
+        "gain_db": -15.2,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-08_singing-bowl.mp3",
+        "start": 79.566,
+        "gain_db": -2.1,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-01_whoosh-soft.mp3",
+        "start": 100.2,
+        "gain_db": 2.3,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-08_singing-bowl.mp3",
+        "start": 110.468,
+        "gain_db": -2.1,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-08_singing-bowl.mp3",
+        "start": 122.094,
+        "gain_db": -2.1,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-05_card-close.mp3",
+        "start": 134.814,
+        "gain_db": -5.6,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-07_wistful-linger.mp3",
+        "start": 135.314,
+        "gain_db": 8.4,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      }
+    ],
+    "duration": 138.867
+  },
+  "VP-001_en": {
+    "scenes": [
+      {
+        "name": "SC-1",
+        "layers": [
+          "PanTiltReveal",
+          "Spotlight",
+          "SourceLineLayer",
+          "TextLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            8.030000000000001
+          ],
+          [
+            5.61,
+            7.03
+          ],
+          [
+            0.0,
+            8.030000000000001
+          ],
+          [
+            4.41,
+            8.030000000000001
+          ],
+          [
+            0.0,
+            8.030000000000001
+          ]
+        ]
+      },
+      {
+        "name": "SC-2",
+        "layers": [
+          "PanTiltReveal",
+          "Spotlight",
+          "Loupe",
+          "SourceLineLayer",
+          "TextLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            9.91
+          ],
+          [
+            0.3,
+            2.562999999999999
+          ],
+          [
+            4.6290000000000004,
+            8.91
+          ],
+          [
+            0.0,
+            9.91
+          ],
+          [
+            0.4,
+            9.91
+          ],
+          [
+            0.0,
+            9.91
+          ]
+        ]
+      },
+      {
+        "name": "SC-3",
+        "layers": [
+          "PanTiltReveal",
+          "SplitCompare",
+          "InfoCard",
+          "SourceLineLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            14.586
+          ],
+          [
+            2.7437142857142858,
+            6.153000000000002
+          ],
+          [
+            6.553000000000003,
+            13.586
+          ],
+          [
+            0.0,
+            14.586
+          ],
+          [
+            0.0,
+            14.586
+          ]
+        ]
+      },
+      {
+        "name": "SC-4",
+        "layers": [
+          "PanTiltReveal",
+          "PanTiltReveal",
+          "MapJourney",
+          "InfoCard",
+          "SourceLineLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            3.7059999999999995
+          ],
+          [
+            3.7059999999999995,
+            7.349999999999998
+          ],
+          [
+            3.9059999999999997,
+            7.349999999999998
+          ],
+          [
+            4.005999999999999,
+            7.349999999999998
+          ],
+          [
+            0.0,
+            8.349999999999998
+          ],
+          [
+            0.0,
+            8.349999999999998
+          ]
+        ]
+      },
+      {
+        "name": "SC-5",
+        "layers": [
+          "PanTiltReveal",
+          "InfoCard",
+          "SourceLineLayer",
+          "TextLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            11.908000000000001
+          ],
+          [
+            6.57,
+            10.908000000000001
+          ],
+          [
+            0.0,
+            11.908000000000001
+          ],
+          [
+            0.4,
+            5.970000000000001
+          ],
+          [
+            0.0,
+            11.908000000000001
+          ]
+        ]
+      },
+      {
+        "name": "SC-6",
+        "layers": [
+          "PanTiltReveal",
+          "Timeline",
+          "SourceLineLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            9.292000000000002
+          ],
+          [
+            2.2,
+            8.292000000000002
+          ],
+          [
+            0.0,
+            9.292000000000002
+          ],
+          [
+            0.0,
+            9.292000000000002
+          ]
+        ]
+      },
+      {
+        "name": "SC-7",
+        "layers": [
+          "SplitCompare",
+          "QuestionCard",
+          "SourceLineLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            12.299
+          ],
+          [
+            6.484999999999999,
+            11.299
+          ],
+          [
+            0.0,
+            12.299
+          ],
+          [
+            0.0,
+            12.299
+          ]
+        ]
+      },
+      {
+        "name": "SC-8",
+        "layers": [
+          "ImageLayer",
+          "TwoLayerCard",
+          "SourceLineLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            6.123000000000005
+          ],
+          [
+            1.0,
+            5.123000000000005
+          ],
+          [
+            0.0,
+            6.123000000000005
+          ],
+          [
+            0.0,
+            6.123000000000005
+          ]
+        ]
+      }
+    ],
+    "cues": [
+      {
+        "path": "VA-10_voice.mp3",
+        "start": 0.0,
+        "gain_db": 0.0,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-08_singing-bowl.mp3",
+        "start": 0.2,
+        "gain_db": 4.8,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-01_whoosh-soft.mp3",
+        "start": 4.31,
+        "gain_db": 9.2,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-02_chime-spotlight.mp3",
+        "start": 5.51,
+        "gain_db": -8.3,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-04_tick-card.mp3",
+        "start": 7.43,
+        "gain_db": 18.3,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-02_chime-spotlight.mp3",
+        "start": 7.33,
+        "gain_db": -8.3,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-04_tick-card.mp3",
+        "start": 9.793,
+        "gain_db": 18.3,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-05_card-close.mp3",
+        "start": 11.559,
+        "gain_db": 1.3,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-01_whoosh-soft.mp3",
+        "start": 18.684,
+        "gain_db": 9.2,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-04_tick-card.mp3",
+        "start": 19.284,
+        "gain_db": 18.3,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-05_card-close.mp3",
+        "start": 22.393,
+        "gain_db": 1.3,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-02_chime-spotlight.mp3",
+        "start": 22.893,
+        "gain_db": -8.3,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-01_whoosh-soft.mp3",
+        "start": 29.626,
+        "gain_db": 9.2,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-04_tick-card.mp3",
+        "start": 33.232,
+        "gain_db": 18.3,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-05_card-close.mp3",
+        "start": 33.532,
+        "gain_db": 1.3,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-04_tick-card.mp3",
+        "start": 37.276,
+        "gain_db": 18.3,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-01_whoosh-soft.mp3",
+        "start": 43.046,
+        "gain_db": 9.2,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-05_card-close.mp3",
+        "start": 43.546,
+        "gain_db": 1.3,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-02_chime-spotlight.mp3",
+        "start": 48.184,
+        "gain_db": -8.3,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-04_tick-card.mp3",
+        "start": 50.584,
+        "gain_db": 18.3,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-04_tick-card.mp3",
+        "start": 51.784,
+        "gain_db": 18.3,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-01_whoosh-soft.mp3",
+        "start": 56.276,
+        "gain_db": 9.2,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-04_tick-card.mp3",
+        "start": 57.676,
+        "gain_db": 18.3,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-04_tick-card.mp3",
+        "start": 57.976,
+        "gain_db": 18.3,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-08_singing-bowl.mp3",
+        "start": 62.461,
+        "gain_db": 4.8,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-02_chime-spotlight.mp3",
+        "start": 63.061,
+        "gain_db": -8.3,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-05_card-close.mp3",
+        "start": 68.575,
+        "gain_db": 1.3,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-07_wistful-linger.mp3",
+        "start": 69.075,
+        "gain_db": 11.3,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      }
+    ],
+    "duration": 72.5
+  },
+  "VP-002_vi": {
+    "scenes": [
+      {
+        "name": "SC-1",
+        "layers": [
+          "PanTiltReveal",
+          "Spotlight",
+          "SourceLineLayer",
+          "TextLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            7.247
+          ],
+          [
+            5.0401428571428575,
+            6.247
+          ],
+          [
+            0.0,
+            7.247
+          ],
+          [
+            3.8401428571428573,
+            7.247
+          ],
+          [
+            0.0,
+            7.247
+          ]
+        ]
+      },
+      {
+        "name": "SC-2",
+        "layers": [
+          "PanTiltReveal",
+          "Spotlight",
+          "Loupe",
+          "SourceLineLayer",
+          "TextLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            9.405
+          ],
+          [
+            0.3,
+            2.2079999999999993
+          ],
+          [
+            3.6720000000000006,
+            8.405
+          ],
+          [
+            0.0,
+            9.405
+          ],
+          [
+            0.4,
+            9.405
+          ],
+          [
+            0.0,
+            9.405
+          ]
+        ]
+      },
+      {
+        "name": "SC-3",
+        "layers": [
+          "PanTiltReveal",
+          "SplitCompare",
+          "InfoCard",
+          "SourceLineLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            14.808000000000002
+          ],
+          [
+            2.659272727272728,
+            6.2346
+          ],
+          [
+            6.634600000000001,
+            13.808000000000002
+          ],
+          [
+            0.0,
+            14.808000000000002
+          ],
+          [
+            0.0,
+            14.808000000000002
+          ]
+        ]
+      },
+      {
+        "name": "SC-4",
+        "layers": [
+          "PanTiltReveal",
+          "PanTiltReveal",
+          "MapJourney",
+          "InfoCard",
+          "SourceLineLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            3.573999999999998
+          ],
+          [
+            3.573999999999998,
+            7.234000000000002
+          ],
+          [
+            3.7739999999999982,
+            7.234000000000002
+          ],
+          [
+            3.873999999999998,
+            7.234000000000002
+          ],
+          [
+            0.0,
+            8.234000000000002
+          ],
+          [
+            0.0,
+            8.234000000000002
+          ]
+        ]
+      },
+      {
+        "name": "SC-5",
+        "layers": [
+          "PanTiltReveal",
+          "InfoCard",
+          "SourceLineLayer",
+          "TextLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            11.500999999999998
+          ],
+          [
+            5.931999999999995,
+            10.500999999999998
+          ],
+          [
+            0.0,
+            11.500999999999998
+          ],
+          [
+            0.4,
+            5.331999999999995
+          ],
+          [
+            0.0,
+            11.500999999999998
+          ]
+        ]
+      },
+      {
+        "name": "SC-6",
+        "layers": [
+          "PanTiltReveal",
+          "Timeline",
+          "SourceLineLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            8.168
+          ],
+          [
+            2.2,
+            7.167999999999999
+          ],
+          [
+            0.0,
+            8.168
+          ],
+          [
+            0.0,
+            8.168
+          ]
+        ]
+      },
+      {
+        "name": "SC-7",
+        "layers": [
+          "SplitCompare",
+          "QuestionCard",
+          "SourceLineLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            15.340999999999994
+          ],
+          [
+            8.221000000000004,
+            14.340999999999994
+          ],
+          [
+            0.0,
+            15.340999999999994
+          ],
+          [
+            0.0,
+            15.340999999999994
+          ]
+        ]
+      },
+      {
+        "name": "SC-8",
+        "layers": [
+          "ImageLayer",
+          "TwoLayerCard",
+          "SourceLineLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            6.879000000000005
+          ],
+          [
+            1.0,
+            5.879000000000005
+          ],
+          [
+            0.0,
+            6.879000000000005
+          ],
+          [
+            0.0,
+            6.879000000000005
+          ]
+        ]
+      }
+    ],
+    "cues": [
+      {
+        "path": "VA-10_voice_vi.mp3",
+        "start": 0.0,
+        "gain_db": 0.0,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-08_singing-bowl.mp3",
+        "start": 0.2,
+        "gain_db": 4.8,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-01_whoosh-soft.mp3",
+        "start": 3.74,
+        "gain_db": 9.2,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-02_chime-spotlight.mp3",
+        "start": 4.94,
+        "gain_db": -8.3,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-04_tick-card.mp3",
+        "start": 6.647,
+        "gain_db": 18.3,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-02_chime-spotlight.mp3",
+        "start": 6.547,
+        "gain_db": -8.3,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-04_tick-card.mp3",
+        "start": 8.655,
+        "gain_db": 18.3,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-05_card-close.mp3",
+        "start": 9.819,
+        "gain_db": 1.3,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-01_whoosh-soft.mp3",
+        "start": 17.311,
+        "gain_db": 9.2,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-04_tick-card.mp3",
+        "start": 17.911,
+        "gain_db": 18.3,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-05_card-close.mp3",
+        "start": 21.187,
+        "gain_db": 1.3,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-02_chime-spotlight.mp3",
+        "start": 21.687,
+        "gain_db": -8.3,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-01_whoosh-soft.mp3",
+        "start": 28.56,
+        "gain_db": 9.2,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-04_tick-card.mp3",
+        "start": 32.034,
+        "gain_db": 18.3,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-05_card-close.mp3",
+        "start": 32.334,
+        "gain_db": 1.3,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-04_tick-card.mp3",
+        "start": 36.094,
+        "gain_db": 18.3,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-01_whoosh-soft.mp3",
+        "start": 41.226,
+        "gain_db": 9.2,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-05_card-close.mp3",
+        "start": 41.726,
+        "gain_db": 1.3,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-02_chime-spotlight.mp3",
+        "start": 46.595,
+        "gain_db": -8.3,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-04_tick-card.mp3",
+        "start": 48.995,
+        "gain_db": 18.3,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-04_tick-card.mp3",
+        "start": 50.195,
+        "gain_db": 18.3,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-01_whoosh-soft.mp3",
+        "start": 53.563,
+        "gain_db": 9.2,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-04_tick-card.mp3",
+        "start": 54.963,
+        "gain_db": 18.3,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-04_tick-card.mp3",
+        "start": 55.263,
+        "gain_db": 18.3,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-08_singing-bowl.mp3",
+        "start": 61.484,
+        "gain_db": 4.8,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-02_chime-spotlight.mp3",
+        "start": 62.084,
+        "gain_db": -8.3,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-05_card-close.mp3",
+        "start": 68.904,
+        "gain_db": 1.3,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-07_wistful-linger.mp3",
+        "start": 69.404,
+        "gain_db": 11.3,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      }
+    ],
+    "duration": 73.567
+  },
+  "VP-006_vi": {
+    "scenes": [
+      {
+        "name": "SC-1",
+        "layers": [
+          "PanTiltReveal",
+          "Spotlight",
+          "ObjectCaption",
+          "SourceLineLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            12.406
+          ],
+          [
+            7.0,
+            11.406
+          ],
+          [
+            0.3,
+            7.5
+          ],
+          [
+            0.0,
+            12.406
+          ],
+          [
+            0.0,
+            12.406
+          ]
+        ]
+      },
+      {
+        "name": "SC-2",
+        "layers": [
+          "PanTiltReveal",
+          "PanTiltReveal",
+          "MiniMap",
+          "SourceLineLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            1.6
+          ],
+          [
+            1.6,
+            10.13
+          ],
+          [
+            1.9,
+            99.0
+          ],
+          [
+            0.0,
+            10.543000000000001
+          ],
+          [
+            0.0,
+            10.543000000000001
+          ]
+        ]
+      },
+      {
+        "name": "SC-3",
+        "layers": [
+          "PanTiltReveal",
+          "MiniMap",
+          "SourceLineLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            23.343999999999998
+          ],
+          [
+            0.0,
+            99.0
+          ],
+          [
+            0.0,
+            23.343999999999998
+          ],
+          [
+            0.0,
+            23.343999999999998
+          ]
+        ]
+      },
+      {
+        "name": "SC-4",
+        "layers": [
+          "PanTiltReveal",
+          "MiniMap",
+          "SourceLineLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            8.831000000000003
+          ],
+          [
+            0.0,
+            99.0
+          ],
+          [
+            0.0,
+            8.831000000000003
+          ],
+          [
+            0.0,
+            8.831000000000003
+          ]
+        ]
+      },
+      {
+        "name": "SC-5",
+        "layers": [
+          "PanTiltReveal",
+          "MiniMap",
+          "SourceLineLayer",
+          "TextLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            14.835
+          ],
+          [
+            0.0,
+            99.0
+          ],
+          [
+            0.0,
+            14.835
+          ],
+          [
+            5.0,
+            12.0
+          ],
+          [
+            0.0,
+            14.835
+          ]
+        ]
+      },
+      {
+        "name": "SC-6",
+        "layers": [
+          "PanTiltReveal",
+          "ImageLayer",
+          "MiniMap",
+          "SourceLineLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            9.022999999999996
+          ],
+          [
+            0.0,
+            5.0
+          ],
+          [
+            5.0,
+            99.0
+          ],
+          [
+            0.0,
+            9.022999999999996
+          ],
+          [
+            0.0,
+            9.022999999999996
+          ]
+        ]
+      },
+      {
+        "name": "SC-7",
+        "layers": [
+          "PanTiltReveal",
+          "SplitCompare",
+          "MiniMap",
+          "MiniMap",
+          "SourceLineLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            15.232
+          ],
+          [
+            1.0,
+            5.03
+          ],
+          [
+            0.3,
+            5.03
+          ],
+          [
+            5.03,
+            14.232
+          ],
+          [
+            0.0,
+            15.232
+          ],
+          [
+            0.0,
+            15.232
+          ]
+        ]
+      },
+      {
+        "name": "SC-8",
+        "layers": [
+          "PanTiltReveal",
+          "MiniMap",
+          "SourceLineLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            18.939000000000007
+          ],
+          [
+            0.0,
+            17.939000000000007
+          ],
+          [
+            0.0,
+            18.939000000000007
+          ],
+          [
+            0.0,
+            18.939000000000007
+          ]
+        ]
+      },
+      {
+        "name": "SC-9",
+        "layers": [
+          "PanTiltReveal",
+          "SourceLineLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            15.796999999999997
+          ],
+          [
+            0.0,
+            15.796999999999997
+          ],
+          [
+            0.0,
+            15.796999999999997
+          ]
+        ]
+      },
+      {
+        "name": "SC-10",
+        "layers": [
+          "PanTiltReveal",
+          "PanTiltReveal",
+          "MiniMap",
+          "SourceLineLayer",
+          "TextLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            17.439999999999984
+          ],
+          [
+            0.0,
+            2.0
+          ],
+          [
+            2.0,
+            99.0
+          ],
+          [
+            0.0,
+            17.439999999999984
+          ],
+          [
+            2.0,
+            8.0
+          ],
+          [
+            0.0,
+            17.439999999999984
+          ]
+        ]
+      },
+      {
+        "name": "SC-11",
+        "layers": [
+          "PanTiltReveal",
+          "MiniMap",
+          "SourceLineLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            27.687000000000012
+          ],
+          [
+            0.0,
+            99.0
+          ],
+          [
+            0.0,
+            27.687000000000012
+          ],
+          [
+            0.0,
+            27.687000000000012
+          ]
+        ]
+      },
+      {
+        "name": "SC-12",
+        "layers": [
+          "PanTiltReveal",
+          "MiniMap",
+          "EndCard",
+          "SourceLineLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            14.330999999999989
+          ],
+          [
+            0.0,
+            13.330999999999989
+          ],
+          [
+            1.0,
+            13.330999999999989
+          ],
+          [
+            0.0,
+            14.330999999999989
+          ]
+        ]
+      }
+    ],
+    "cues": [
+      {
+        "path": "voice_vi_retimed.wav",
+        "start": 0.0,
+        "gain_db": 0.0,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "BGM-01_minimal-museum-drone.mp3",
+        "start": 0.0,
+        "gain_db": -2.3,
+        "loop": true,
+        "seconds": 12.906,
+        "fade_in": 1.5,
+        "fade_out": 1.5
+      },
+      {
+        "path": "SFX-48_focus-breath.mp3",
+        "start": 6.7,
+        "gain_db": 1.2,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "BGM-02_piano-cello-history-take1.mp3",
+        "start": 11.406,
+        "gain_db": -0.3,
+        "loop": true,
+        "seconds": 11.043,
+        "fade_in": 1.5,
+        "fade_out": 1.5
+      },
+      {
+        "path": "BGM-02_piano-cello-history-take1.mp3",
+        "start": 20.949,
+        "gain_db": -0.3,
+        "loop": true,
+        "seconds": 23.844,
+        "fade_in": 1.5,
+        "fade_out": 1.5
+      },
+      {
+        "path": "SFX-46_route-draw.mp3",
+        "start": 34.949,
+        "gain_db": 10.7,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "BGM-02_piano-cello-history-take1.mp3",
+        "start": 43.293,
+        "gain_db": -0.3,
+        "loop": true,
+        "seconds": 9.331,
+        "fade_in": 1.5,
+        "fade_out": 1.5
+      },
+      {
+        "path": "BGM-02_piano-cello-history-take1.mp3",
+        "start": 51.124,
+        "gain_db": -0.3,
+        "loop": true,
+        "seconds": 15.335,
+        "fade_in": 1.5,
+        "fade_out": 1.5
+      },
+      {
+        "path": "SFX-28_paper-rustle.mp3",
+        "start": 54.124,
+        "gain_db": 16.0,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-40_brush-silk.mp3",
+        "start": 60.124,
+        "gain_db": 22.9,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "BGM-03_piano-cello-history-take2.mp3",
+        "start": 64.959,
+        "gain_db": -8.5,
+        "loop": true,
+        "seconds": 9.523,
+        "fade_in": 1.5,
+        "fade_out": 1.5
+      },
+      {
+        "path": "SFX-38_scroll-unroll.mp3",
+        "start": 64.959,
+        "gain_db": 23.8,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-42_mountain-wind.mp3",
+        "start": 67.959,
+        "gain_db": 7.1,
+        "loop": true,
+        "seconds": 4.0,
+        "fade_in": 1.5,
+        "fade_out": 2.0
+      },
+      {
+        "path": "BGM-03_piano-cello-history-take2.mp3",
+        "start": 72.982,
+        "gain_db": -8.5,
+        "loop": true,
+        "seconds": 48.4,
+        "fade_in": 1.5,
+        "fade_out": 1.5
+      },
+      {
+        "path": "SFX-41_storeroom-door.mp3",
+        "start": 105.653,
+        "gain_db": -4.3,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "BGM-02_piano-cello-history-take1.mp3",
+        "start": 119.95,
+        "gain_db": -0.3,
+        "loop": true,
+        "seconds": 17.94,
+        "fade_in": 1.5,
+        "fade_out": 1.5
+      },
+      {
+        "path": "SFX-35_hooves-bridge.mp3",
+        "start": 120.25,
+        "gain_db": 0.3,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-25_room-tone-quiet.mp3",
+        "start": 128.95,
+        "gain_db": 1.6,
+        "loop": true,
+        "seconds": 8.0,
+        "fade_in": 1.0,
+        "fade_out": 1.0
+      },
+      {
+        "path": "BGM-03_piano-cello-history-take2.mp3",
+        "start": 136.39,
+        "gain_db": -8.5,
+        "loop": true,
+        "seconds": 28.187,
+        "fade_in": 1.5,
+        "fade_out": 1.5
+      },
+      {
+        "path": "SFX-45_drone-low.mp3",
+        "start": 146.39,
+        "gain_db": 3.4,
+        "loop": false,
+        "seconds": 8.0,
+        "fade_in": 2.0,
+        "fade_out": 1.0
+      },
+      {
+        "path": "BGM-12_unresolved-afterimage.mp3",
+        "start": 163.077,
+        "gain_db": -11.1,
+        "loop": true,
+        "seconds": 13.331,
+        "fade_in": 2.0,
+        "fade_out": 2.0
+      }
+    ],
+    "duration": 176.4
+  },
+  "VP-008_en": {
+    "scenes": [
+      {
+        "name": "SC-1",
+        "layers": [
+          "PanTiltReveal",
+          "Spotlight",
+          "ObjectCaption",
+          "SourceLineLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            14.413
+          ],
+          [
+            7.0,
+            13.413
+          ],
+          [
+            0.3,
+            7.5
+          ],
+          [
+            0.0,
+            14.413
+          ],
+          [
+            0.0,
+            14.413
+          ]
+        ]
+      },
+      {
+        "name": "SC-2",
+        "layers": [
+          "PanTiltReveal",
+          "PanTiltReveal",
+          "MiniMap",
+          "SourceLineLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            1.6
+          ],
+          [
+            1.6,
+            9.2
+          ],
+          [
+            1.9,
+            99.0
+          ],
+          [
+            0.0,
+            10.11
+          ],
+          [
+            0.0,
+            10.11
+          ]
+        ]
+      },
+      {
+        "name": "SC-3",
+        "layers": [
+          "PanTiltReveal",
+          "MiniMap",
+          "SourceLineLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            21.185
+          ],
+          [
+            0.0,
+            99.0
+          ],
+          [
+            0.0,
+            21.185
+          ],
+          [
+            0.0,
+            21.185
+          ]
+        ]
+      },
+      {
+        "name": "SC-4",
+        "layers": [
+          "PanTiltReveal",
+          "MiniMap",
+          "SourceLineLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            7.305
+          ],
+          [
+            0.0,
+            99.0
+          ],
+          [
+            0.0,
+            7.305
+          ],
+          [
+            0.0,
+            7.305
+          ]
+        ]
+      },
+      {
+        "name": "SC-5",
+        "layers": [
+          "PanTiltReveal",
+          "MiniMap",
+          "SourceLineLayer",
+          "TextLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            15.681000000000004
+          ],
+          [
+            0.0,
+            99.0
+          ],
+          [
+            0.0,
+            15.681000000000004
+          ],
+          [
+            5.0,
+            12.0
+          ],
+          [
+            0.0,
+            15.681000000000004
+          ]
+        ]
+      },
+      {
+        "name": "SC-6",
+        "layers": [
+          "PanTiltReveal",
+          "ImageLayer",
+          "MiniMap",
+          "SourceLineLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            9.420000000000002
+          ],
+          [
+            0.0,
+            5.0
+          ],
+          [
+            5.0,
+            99.0
+          ],
+          [
+            0.0,
+            9.420000000000002
+          ],
+          [
+            0.0,
+            9.420000000000002
+          ]
+        ]
+      },
+      {
+        "name": "SC-7",
+        "layers": [
+          "PanTiltReveal",
+          "SplitCompare",
+          "MiniMap",
+          "MiniMap",
+          "SourceLineLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            14.469999999999999
+          ],
+          [
+            1.0,
+            5.03
+          ],
+          [
+            0.3,
+            5.03
+          ],
+          [
+            5.03,
+            13.469999999999999
+          ],
+          [
+            0.0,
+            14.469999999999999
+          ],
+          [
+            0.0,
+            14.469999999999999
+          ]
+        ]
+      },
+      {
+        "name": "SC-8",
+        "layers": [
+          "PanTiltReveal",
+          "MiniMap",
+          "SourceLineLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            17.76299999999999
+          ],
+          [
+            0.0,
+            16.76299999999999
+          ],
+          [
+            0.0,
+            17.76299999999999
+          ],
+          [
+            0.0,
+            17.76299999999999
+          ]
+        ]
+      },
+      {
+        "name": "SC-9",
+        "layers": [
+          "PanTiltReveal",
+          "SourceLineLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            12.763000000000005
+          ],
+          [
+            0.0,
+            12.763000000000005
+          ],
+          [
+            0.0,
+            12.763000000000005
+          ]
+        ]
+      },
+      {
+        "name": "SC-10",
+        "layers": [
+          "PanTiltReveal",
+          "PanTiltReveal",
+          "MiniMap",
+          "SourceLineLayer",
+          "TextLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            16.908
+          ],
+          [
+            0.0,
+            2.0
+          ],
+          [
+            2.0,
+            99.0
+          ],
+          [
+            0.0,
+            16.908
+          ],
+          [
+            2.0,
+            8.0
+          ],
+          [
+            0.0,
+            16.908
+          ]
+        ]
+      },
+      {
+        "name": "SC-11",
+        "layers": [
+          "PanTiltReveal",
+          "MiniMap",
+          "SourceLineLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            25.540999999999997
+          ],
+          [
+            0.0,
+            99.0
+          ],
+          [
+            0.0,
+            25.540999999999997
+          ],
+          [
+            0.0,
+            25.540999999999997
+          ]
+        ]
+      },
+      {
+        "name": "SC-12",
+        "layers": [
+          "PanTiltReveal",
+          "MiniMap",
+          "EndCard",
+          "SourceLineLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            13.710000000000008
+          ],
+          [
+            0.0,
+            12.710000000000008
+          ],
+          [
+            1.0,
+            12.710000000000008
+          ],
+          [
+            0.0,
+            13.710000000000008
+          ]
+        ]
+      }
+    ],
+    "cues": [
+      {
+        "path": "voice_en_joined.wav",
+        "start": 0.0,
+        "gain_db": 0.0,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "BGM-01_minimal-museum-drone.mp3",
+        "start": 0.0,
+        "gain_db": 4.7,
+        "loop": true,
+        "seconds": 14.913,
+        "fade_in": 1.5,
+        "fade_out": 1.5
+      },
+      {
+        "path": "SFX-48_focus-breath.mp3",
+        "start": 6.7,
+        "gain_db": 1.2,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "BGM-02_piano-cello-history-take1.mp3",
+        "start": 13.413,
+        "gain_db": 6.7,
+        "loop": true,
+        "seconds": 10.61,
+        "fade_in": 1.5,
+        "fade_out": 1.5
+      },
+      {
+        "path": "BGM-02_piano-cello-history-take1.mp3",
+        "start": 22.523,
+        "gain_db": 6.7,
+        "loop": true,
+        "seconds": 21.685,
+        "fade_in": 1.5,
+        "fade_out": 1.5
+      },
+      {
+        "path": "SFX-46_route-draw.mp3",
+        "start": 36.523,
+        "gain_db": 10.7,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "BGM-02_piano-cello-history-take1.mp3",
+        "start": 42.708,
+        "gain_db": 6.7,
+        "loop": true,
+        "seconds": 7.805,
+        "fade_in": 1.5,
+        "fade_out": 1.5
+      },
+      {
+        "path": "BGM-02_piano-cello-history-take1.mp3",
+        "start": 49.013,
+        "gain_db": 6.7,
+        "loop": true,
+        "seconds": 16.181,
+        "fade_in": 1.5,
+        "fade_out": 1.5
+      },
+      {
+        "path": "SFX-28_paper-rustle.mp3",
+        "start": 52.013,
+        "gain_db": 16.0,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-40_brush-silk.mp3",
+        "start": 58.013,
+        "gain_db": 22.9,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "BGM-03_piano-cello-history-take2.mp3",
+        "start": 63.694,
+        "gain_db": -1.5,
+        "loop": true,
+        "seconds": 9.92,
+        "fade_in": 1.5,
+        "fade_out": 1.5
+      },
+      {
+        "path": "SFX-38_scroll-unroll.mp3",
+        "start": 63.694,
+        "gain_db": 23.8,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-42_mountain-wind.mp3",
+        "start": 66.694,
+        "gain_db": 7.1,
+        "loop": true,
+        "seconds": 4.0,
+        "fade_in": 1.5,
+        "fade_out": 2.0
+      },
+      {
+        "path": "BGM-03_piano-cello-history-take2.mp3",
+        "start": 72.114,
+        "gain_db": -1.5,
+        "loop": true,
+        "seconds": 48.4,
+        "fade_in": 1.5,
+        "fade_out": 1.5
+      },
+      {
+        "path": "SFX-41_storeroom-door.mp3",
+        "start": 102.847,
+        "gain_db": -4.3,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "BGM-02_piano-cello-history-take1.mp3",
+        "start": 114.11,
+        "gain_db": 6.7,
+        "loop": true,
+        "seconds": 17.408,
+        "fade_in": 1.5,
+        "fade_out": 1.5
+      },
+      {
+        "path": "SFX-35_hooves-bridge.mp3",
+        "start": 114.41,
+        "gain_db": 0.3,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-25_room-tone-quiet.mp3",
+        "start": 123.11,
+        "gain_db": 1.6,
+        "loop": true,
+        "seconds": 8.0,
+        "fade_in": 1.0,
+        "fade_out": 1.0
+      },
+      {
+        "path": "BGM-03_piano-cello-history-take2.mp3",
+        "start": 130.018,
+        "gain_db": -1.5,
+        "loop": true,
+        "seconds": 26.041,
+        "fade_in": 1.5,
+        "fade_out": 1.5
+      },
+      {
+        "path": "SFX-45_drone-low.mp3",
+        "start": 140.018,
+        "gain_db": 3.4,
+        "loop": false,
+        "seconds": 8.0,
+        "fade_in": 2.0,
+        "fade_out": 1.0
+      },
+      {
+        "path": "BGM-12_unresolved-afterimage.mp3",
+        "start": 154.559,
+        "gain_db": -4.1,
+        "loop": true,
+        "seconds": 12.71,
+        "fade_in": 2.0,
+        "fade_out": 2.0
+      }
+    ],
+    "duration": 167.267
+  },
+  "VP-010_en": {
+    "scenes": [
+      {
+        "name": "SC-1",
+        "layers": [
+          "PanTiltReveal",
+          "SourceLineLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            5.89
+          ],
+          [
+            0.0,
+            6.763
+          ],
+          [
+            0.0,
+            6.763
+          ]
+        ]
+      },
+      {
+        "name": "SC-2",
+        "layers": [
+          "PanTiltReveal",
+          "SourceLineLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            11.51
+          ],
+          [
+            0.0,
+            11.926
+          ],
+          [
+            0.0,
+            11.926
+          ]
+        ]
+      },
+      {
+        "name": "SC-3",
+        "layers": [
+          "PanTiltReveal",
+          "Spotlight",
+          "SourceLineLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            13.52
+          ],
+          [
+            0.5,
+            13.52
+          ],
+          [
+            0.0,
+            14.02
+          ],
+          [
+            0.0,
+            14.02
+          ]
+        ]
+      },
+      {
+        "name": "SC-4",
+        "layers": [
+          "PanTiltReveal",
+          "ScaleBracket",
+          "SourceLineLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            11.95
+          ],
+          [
+            8.51,
+            11.95
+          ],
+          [
+            0.0,
+            12.477
+          ],
+          [
+            0.0,
+            12.477
+          ]
+        ]
+      },
+      {
+        "name": "SC-5",
+        "layers": [
+          "PanTiltReveal",
+          "MiniMap",
+          "SourceLineLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            7.35
+          ],
+          [
+            2.07,
+            7.35
+          ],
+          [
+            0.0,
+            7.901000000000003
+          ],
+          [
+            0.0,
+            7.901000000000003
+          ]
+        ]
+      },
+      {
+        "name": "SC-6",
+        "layers": [
+          "PanTiltReveal",
+          "TrackAnimation",
+          "SourceLineLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            23.55
+          ],
+          [
+            0.0,
+            23.55
+          ],
+          [
+            0.0,
+            24.096000000000004
+          ],
+          [
+            0.0,
+            24.096000000000004
+          ]
+        ]
+      },
+      {
+        "name": "SC-7",
+        "layers": [
+          "PanTiltReveal",
+          "SourceLineLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            17.12
+          ],
+          [
+            0.0,
+            17.664999999999992
+          ],
+          [
+            0.0,
+            17.664999999999992
+          ]
+        ]
+      },
+      {
+        "name": "SC-8",
+        "layers": [
+          "PanTiltReveal",
+          "SourceLineLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            13.99
+          ],
+          [
+            0.0,
+            14.448000000000008
+          ],
+          [
+            0.0,
+            14.448000000000008
+          ]
+        ]
+      },
+      {
+        "name": "SC-9",
+        "layers": [
+          "PanTiltReveal",
+          "MiniMap",
+          "SourceLineLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            19.32
+          ],
+          [
+            0.0,
+            19.32
+          ],
+          [
+            0.0,
+            19.869
+          ],
+          [
+            0.0,
+            19.869
+          ]
+        ]
+      },
+      {
+        "name": "SC-10",
+        "layers": [
+          "PanTiltReveal",
+          "PanTiltReveal",
+          "PanTiltReveal",
+          "MiniMap",
+          "MiniMap",
+          "MiniMap",
+          "SourceLineLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            5.62
+          ],
+          [
+            5.62,
+            11.25
+          ],
+          [
+            11.25,
+            17.49
+          ],
+          [
+            0.0,
+            5.62
+          ],
+          [
+            5.62,
+            11.25
+          ],
+          [
+            11.25,
+            17.49
+          ],
+          [
+            0.0,
+            17.916999999999987
+          ],
+          [
+            0.0,
+            17.916999999999987
+          ]
+        ]
+      },
+      {
+        "name": "SC-11",
+        "layers": [
+          "PanTiltReveal",
+          "MiniMap",
+          "SourceLineLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            7.01
+          ],
+          [
+            0.0,
+            7.01
+          ],
+          [
+            0.0,
+            7.5519999999999925
+          ],
+          [
+            0.0,
+            7.5519999999999925
+          ]
+        ]
+      },
+      {
+        "name": "SC-12",
+        "layers": [
+          "PanTiltReveal",
+          "MiniMap",
+          "SourceLineLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            26.87
+          ],
+          [
+            0.0,
+            26.87
+          ],
+          [
+            0.0,
+            27.430000000000007
+          ],
+          [
+            0.0,
+            27.430000000000007
+          ]
+        ]
+      },
+      {
+        "name": "SC-13",
+        "layers": [
+          "PanTiltReveal",
+          "MiniMap",
+          "SourceLineLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            14.09
+          ],
+          [
+            0.0,
+            14.09
+          ],
+          [
+            0.0,
+            14.552999999999997
+          ],
+          [
+            0.0,
+            14.552999999999997
+          ]
+        ]
+      },
+      {
+        "name": "SC-14",
+        "layers": [
+          "PanTiltReveal",
+          "MiniMap",
+          "SourceLineLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            15.27
+          ],
+          [
+            0.0,
+            15.27
+          ],
+          [
+            0.0,
+            15.689999999999998
+          ],
+          [
+            0.0,
+            15.689999999999998
+          ]
+        ]
+      },
+      {
+        "name": "SC-15",
+        "layers": [
+          "PanTiltReveal",
+          "MiniMap",
+          "SourceLineLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            10.93
+          ],
+          [
+            0.0,
+            10.93
+          ],
+          [
+            0.0,
+            11.525000000000006
+          ],
+          [
+            0.0,
+            11.525000000000006
+          ]
+        ]
+      },
+      {
+        "name": "SC-16",
+        "layers": [
+          "PanTiltReveal",
+          "SourceLineLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            16.73
+          ],
+          [
+            0.0,
+            17.25400000000002
+          ],
+          [
+            0.0,
+            17.25400000000002
+          ]
+        ]
+      },
+      {
+        "name": "SC-17",
+        "layers": [
+          "PanTiltReveal",
+          "PanTiltReveal",
+          "MiniMap",
+          "SourceLineLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            3.658999999999992
+          ],
+          [
+            3.658999999999992,
+            13.88
+          ],
+          [
+            3.658999999999992,
+            13.88
+          ],
+          [
+            0.0,
+            14.434999999999974
+          ],
+          [
+            0.0,
+            14.434999999999974
+          ]
+        ]
+      },
+      {
+        "name": "SC-18",
+        "layers": [
+          "PanTiltReveal",
+          "PanTiltReveal",
+          "PanTiltReveal",
+          "SourceLineLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            9.325000000000017
+          ],
+          [
+            9.325000000000017,
+            12.578000000000003
+          ],
+          [
+            12.578000000000003,
+            20.41
+          ],
+          [
+            0.0,
+            20.728000000000037
+          ],
+          [
+            0.0,
+            20.728000000000037
+          ]
+        ]
+      },
+      {
+        "name": "SC-19",
+        "layers": [
+          "PanTiltReveal",
+          "SourceLineLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            5.45
+          ],
+          [
+            0.0,
+            6.087999999999965
+          ],
+          [
+            0.0,
+            6.087999999999965
+          ]
+        ]
+      },
+      {
+        "name": "SC-20",
+        "layers": [
+          "PanTiltReveal",
+          "MiniMap",
+          "SourceLineLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            12.6
+          ],
+          [
+            0.0,
+            12.6
+          ],
+          [
+            0.0,
+            13.020000000000039
+          ],
+          [
+            0.0,
+            13.020000000000039
+          ]
+        ]
+      },
+      {
+        "name": "SC-21",
+        "layers": [
+          "PanTiltReveal",
+          "MiniMap",
+          "SourceLineLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            11.87
+          ],
+          [
+            0.0,
+            11.87
+          ],
+          [
+            0.0,
+            12.488999999999976
+          ],
+          [
+            0.0,
+            12.488999999999976
+          ]
+        ]
+      },
+      {
+        "name": "SC-22",
+        "layers": [
+          "PanTiltReveal",
+          "PanTiltReveal",
+          "MiniMap",
+          "SourceLineLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            13.365000000000009
+          ],
+          [
+            13.365000000000009,
+            20.52
+          ],
+          [
+            0.0,
+            13.365000000000009
+          ],
+          [
+            0.0,
+            20.954000000000008
+          ],
+          [
+            0.0,
+            20.954000000000008
+          ]
+        ]
+      },
+      {
+        "name": "SC-23",
+        "layers": [
+          "PanTiltReveal",
+          "PanTiltReveal",
+          "MiniMap",
+          "SourceLineLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            2.36
+          ],
+          [
+            2.36,
+            6.36
+          ],
+          [
+            2.36,
+            6.36
+          ],
+          [
+            0.0,
+            6.909999999999968
+          ],
+          [
+            0.0,
+            6.909999999999968
+          ]
+        ]
+      },
+      {
+        "name": "SC-24",
+        "layers": [
+          "PanTiltReveal",
+          "PanTiltReveal",
+          "PanTiltReveal",
+          "SplitCompare",
+          "SourceLineLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            5.689000000000021
+          ],
+          [
+            5.689000000000021,
+            17.67
+          ],
+          [
+            12.100999999999999,
+            17.67
+          ],
+          [
+            7.911000000000001,
+            12.100999999999999
+          ],
+          [
+            0.0,
+            18.124000000000024
+          ],
+          [
+            0.0,
+            18.124000000000024
+          ]
+        ]
+      },
+      {
+        "name": "SC-25",
+        "layers": [
+          "PanTiltReveal",
+          "SourceLineLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            22.71
+          ],
+          [
+            0.0,
+            23.24399999999997
+          ],
+          [
+            0.0,
+            23.24399999999997
+          ]
+        ]
+      },
+      {
+        "name": "SC-26",
+        "layers": [
+          "PanTiltReveal",
+          "PanTiltReveal",
+          "MiniMap",
+          "SourceLineLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            13.612000000000023
+          ],
+          [
+            13.612000000000023,
+            19.32
+          ],
+          [
+            13.612000000000023,
+            19.32
+          ],
+          [
+            0.0,
+            19.86500000000001
+          ],
+          [
+            0.0,
+            19.86500000000001
+          ]
+        ]
+      },
+      {
+        "name": "SC-27",
+        "layers": [
+          "PanTiltReveal",
+          "PanTiltReveal",
+          "PanTiltReveal",
+          "MiniMap",
+          "SourceLineLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            9.180000000000007
+          ],
+          [
+            9.180000000000007,
+            10.898000000000025
+          ],
+          [
+            10.898000000000025,
+            15.48
+          ],
+          [
+            0.0,
+            9.180000000000007
+          ],
+          [
+            0.0,
+            15.924000000000035
+          ],
+          [
+            0.0,
+            15.924000000000035
+          ]
+        ]
+      },
+      {
+        "name": "SC-28",
+        "layers": [
+          "PanTiltReveal",
+          "PanTiltReveal",
+          "MiniMap",
+          "MiniMap",
+          "SourceLineLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            17.83699999999999
+          ],
+          [
+            17.83699999999999,
+            26.5
+          ],
+          [
+            0.0,
+            17.83699999999999
+          ],
+          [
+            17.83699999999999,
+            26.5
+          ],
+          [
+            0.0,
+            27.003999999999962
+          ],
+          [
+            0.0,
+            27.003999999999962
+          ]
+        ]
+      },
+      {
+        "name": "SC-29",
+        "layers": [
+          "PanTiltReveal",
+          "PanTiltReveal",
+          "PanTiltReveal",
+          "MiniMap",
+          "MiniMap",
+          "MiniMap",
+          "SourceLineLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            11.733000000000004
+          ],
+          [
+            11.733000000000004,
+            17.847000000000037
+          ],
+          [
+            17.847000000000037,
+            26.58
+          ],
+          [
+            0.0,
+            11.733000000000004
+          ],
+          [
+            11.733000000000004,
+            17.847000000000037
+          ],
+          [
+            17.847000000000037,
+            26.58
+          ],
+          [
+            0.0,
+            27.137
+          ],
+          [
+            0.0,
+            27.137
+          ]
+        ]
+      },
+      {
+        "name": "SC-30",
+        "layers": [
+          "PanTiltReveal",
+          "MiniMap",
+          "SourceLineLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            12.32
+          ],
+          [
+            0.0,
+            12.32
+          ],
+          [
+            0.0,
+            12.79000000000002
+          ],
+          [
+            0.0,
+            12.79000000000002
+          ]
+        ]
+      },
+      {
+        "name": "SC-31",
+        "layers": [
+          "PanTiltReveal",
+          "SourceLineLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            12.89
+          ],
+          [
+            0.0,
+            13.384000000000015
+          ],
+          [
+            0.0,
+            13.384000000000015
+          ]
+        ]
+      },
+      {
+        "name": "SC-32",
+        "layers": [
+          "PanTiltReveal",
+          "SourceLineLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            6.26
+          ],
+          [
+            0.0,
+            6.753999999999962
+          ],
+          [
+            0.0,
+            6.753999999999962
+          ]
+        ]
+      },
+      {
+        "name": "SC-33",
+        "layers": [
+          "PanTiltReveal",
+          "EndCard",
+          "SourceLineLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            9.0
+          ],
+          [
+            1.0,
+            9.0
+          ],
+          [
+            0.0,
+            9.418000000000006
+          ]
+        ]
+      },
+      {
+        "name": "SC-34",
+        "layers": [
+          "PanTiltReveal",
+          "MiniMap",
+          "SourceLineLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            216.5
+          ],
+          [
+            0.0,
+            216.5
+          ],
+          [
+            0.0,
+            217.00000000000006
+          ]
+        ]
+      },
+      {
+        "name": "SC-35",
+        "layers": [
+          "PanTiltReveal",
+          "MiniMap",
+          "SourceLineLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            23.913999999999987
+          ],
+          [
+            0.0,
+            23.913999999999987
+          ],
+          [
+            0.0,
+            24.913999999999987
+          ]
+        ]
+      }
+    ],
+    "cues": [
+      {
+        "path": "voice_en_long.wav",
+        "start": 0.0,
+        "gain_db": 0.0,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "BGM-01_minimal-museum-drone.mp3",
+        "start": 0.0,
+        "gain_db": -3.1,
+        "loop": true,
+        "seconds": 42.56,
+        "fade_in": 1.5,
+        "fade_out": 1.5
+      },
+      {
+        "path": "SFX-34_wall-wind.mp3",
+        "start": 0.0,
+        "gain_db": -4.1,
+        "loop": true,
+        "seconds": 29.56,
+        "fade_in": 1.0,
+        "fade_out": 2.0
+      },
+      {
+        "path": "SFX-35_hooves-bridge.mp3",
+        "start": 7.3,
+        "gain_db": 3.5,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-48_focus-breath.mp3",
+        "start": 17.689,
+        "gain_db": -1.6,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-38_scroll-unroll.mp3",
+        "start": 30.009,
+        "gain_db": 21.0,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "BGM-02_piano-cello-history-take1.mp3",
+        "start": 41.186,
+        "gain_db": 1.9,
+        "loop": true,
+        "seconds": 273.77,
+        "fade_in": 1.5,
+        "fade_out": 1.5
+      },
+      {
+        "path": "SFX-46_route-draw.mp3",
+        "start": 51.123,
+        "gain_db": 7.9,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-35_hooves-bridge.mp3",
+        "start": 112.616,
+        "gain_db": 3.5,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-44_stream-village.mp3",
+        "start": 120.165,
+        "gain_db": -15.8,
+        "loop": true,
+        "seconds": 16.917,
+        "fade_in": 2.0,
+        "fade_out": 2.0
+      },
+      {
+        "path": "SFX-47_footsteps-path.mp3",
+        "start": 127.835,
+        "gain_db": 4.0,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-42_mountain-wind.mp3",
+        "start": 137.082,
+        "gain_db": 4.3,
+        "loop": true,
+        "seconds": 32.98,
+        "fade_in": 2.0,
+        "fade_out": 2.0
+      },
+      {
+        "path": "SFX-43_bell-far.mp3",
+        "start": 174.834,
+        "gain_db": -21.3,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-40_brush-silk.mp3",
+        "start": 199.307,
+        "gain_db": 20.1,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-46_route-draw.mp3",
+        "start": 210.223,
+        "gain_db": 7.9,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-39_ink-grind.mp3",
+        "start": 239.021,
+        "gain_db": 12.4,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-40_brush-silk.mp3",
+        "start": 251.099,
+        "gain_db": 20.1,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-41_storeroom-door.mp3",
+        "start": 287.346,
+        "gain_db": -7.1,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-45_drone-low.mp3",
+        "start": 288.346,
+        "gain_db": 4.6,
+        "loop": true,
+        "seconds": 24.48,
+        "fade_in": 2.0,
+        "fade_out": 3.0
+      },
+      {
+        "path": "BGM-03_piano-cello-history-take2.mp3",
+        "start": 312.71,
+        "gain_db": -6.3,
+        "loop": true,
+        "seconds": 151.36,
+        "fade_in": 1.5,
+        "fade_out": 1.5
+      },
+      {
+        "path": "SFX-38_scroll-unroll.mp3",
+        "start": 320.621,
+        "gain_db": 21.0,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-37_silk-flutter.mp3",
+        "start": 330.834,
+        "gain_db": 4.5,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-35_hooves-bridge.mp3",
+        "start": 365.69,
+        "gain_db": 3.5,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-37_silk-flutter.mp3",
+        "start": 371.443,
+        "gain_db": 4.5,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-37_silk-flutter.mp3",
+        "start": 380.123,
+        "gain_db": 4.5,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-37_silk-flutter.mp3",
+        "start": 381.841,
+        "gain_db": 4.5,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "BGM-12_unresolved-afterimage.mp3",
+        "start": 462.182,
+        "gain_db": -11.9,
+        "loop": true,
+        "seconds": 15.85,
+        "fade_in": 1.5,
+        "fade_out": 1.5
+      },
+      {
+        "path": "BGM-14_wistful-lanterns.mp3",
+        "start": 476.354,
+        "gain_db": -17.2,
+        "loop": true,
+        "seconds": 239.48,
+        "fade_in": 3.0,
+        "fade_out": 3.0
+      }
+    ],
+    "duration": 716.267
+  },
+  "VP-007_vi": {
+    "scenes": [
+      {
+        "name": "SC-1",
+        "layers": [
+          "PanTiltReveal",
+          "Spotlight",
+          "SourceLineLayer",
+          "TextLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            8.568
+          ],
+          [
+            3.0,
+            7.568
+          ],
+          [
+            0.0,
+            8.568
+          ],
+          [
+            1.0,
+            8.568
+          ],
+          [
+            0.0,
+            8.568
+          ]
+        ]
+      },
+      {
+        "name": "SC-2",
+        "layers": [
+          "PanTiltReveal",
+          "SourceLineLayer",
+          "TextLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            10.418000000000001
+          ],
+          [
+            0.0,
+            10.418000000000001
+          ],
+          [
+            0.8,
+            10.418000000000001
+          ],
+          [
+            0.0,
+            10.418000000000001
+          ]
+        ]
+      },
+      {
+        "name": "SC-3",
+        "layers": [
+          "PanTiltReveal",
+          "SourceLineLayer",
+          "TextLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            10.043
+          ],
+          [
+            0.0,
+            10.043
+          ],
+          [
+            0.8,
+            10.043
+          ],
+          [
+            0.0,
+            10.043
+          ]
+        ]
+      },
+      {
+        "name": "SC-4",
+        "layers": [
+          "PanTiltReveal",
+          "SourceLineLayer",
+          "TextLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            10.837
+          ],
+          [
+            0.0,
+            10.837
+          ],
+          [
+            0.8,
+            10.837
+          ],
+          [
+            0.0,
+            10.837
+          ]
+        ]
+      },
+      {
+        "name": "SC-5",
+        "layers": [
+          "DetailGrid",
+          "SourceLineLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            10.579999999999998
+          ],
+          [
+            0.0,
+            10.579999999999998
+          ],
+          [
+            0.0,
+            10.579999999999998
+          ]
+        ]
+      },
+      {
+        "name": "SC-6",
+        "layers": [
+          "PanTiltReveal",
+          "SourceLineLayer",
+          "TextLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            8.701
+          ],
+          [
+            0.0,
+            8.701
+          ],
+          [
+            0.8,
+            8.701
+          ],
+          [
+            0.0,
+            8.701
+          ]
+        ]
+      },
+      {
+        "name": "SC-7",
+        "layers": [
+          "PanTiltReveal",
+          "Spotlight",
+          "SourceLineLayer",
+          "TextLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            11.517000000000003
+          ],
+          [
+            2.0,
+            10.517000000000003
+          ],
+          [
+            0.0,
+            11.517000000000003
+          ],
+          [
+            0.8,
+            11.517000000000003
+          ],
+          [
+            0.0,
+            11.517000000000003
+          ]
+        ]
+      },
+      {
+        "name": "SC-8",
+        "layers": [
+          "PanTiltReveal",
+          "SourceLineLayer",
+          "TextLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            8.382000000000005
+          ],
+          [
+            0.0,
+            8.382000000000005
+          ],
+          [
+            0.8,
+            8.382000000000005
+          ],
+          [
+            0.0,
+            8.382000000000005
+          ]
+        ]
+      },
+      {
+        "name": "SC-9",
+        "layers": [
+          "PanTiltReveal",
+          "SourceLineLayer",
+          "TextLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            8.441999999999993
+          ],
+          [
+            0.0,
+            8.441999999999993
+          ],
+          [
+            0.8,
+            8.441999999999993
+          ],
+          [
+            0.0,
+            8.441999999999993
+          ]
+        ]
+      },
+      {
+        "name": "SC-10",
+        "layers": [
+          "PanTiltReveal",
+          "QuestionCard",
+          "SourceLineLayer",
+          "SubtitleLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            11.954999999999998
+          ],
+          [
+            1.5,
+            10.954999999999998
+          ],
+          [
+            0.0,
+            11.954999999999998
+          ],
+          [
+            0.0,
+            11.954999999999998
+          ]
+        ]
+      },
+      {
+        "name": "SC-11",
+        "layers": [
+          "PanTiltReveal",
+          "EndCard",
+          "SourceLineLayer"
+        ],
+        "spans": [
+          [
+            0.0,
+            9.445000000000007
+          ],
+          [
+            0.5,
+            8.445000000000007
+          ],
+          [
+            0.0,
+            9.445000000000007
+          ]
+        ]
+      }
+    ],
+    "cues": [
+      {
+        "path": "voice_vi.mp3",
+        "start": 0.0,
+        "gain_db": 0.0,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "BGM-01_minimal-museum-drone.mp3",
+        "start": 0.0,
+        "gain_db": -1.3,
+        "loop": true,
+        "seconds": 9.068,
+        "fade_in": 1.5,
+        "fade_out": 1.5
+      },
+      {
+        "path": "SFX-08_singing-bowl.mp3",
+        "start": 0.2,
+        "gain_db": 4.8,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-01_whoosh-soft.mp3",
+        "start": 1.0,
+        "gain_db": 9.2,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "BGM-01_minimal-museum-drone.mp3",
+        "start": 7.568,
+        "gain_db": -1.3,
+        "loop": true,
+        "seconds": 10.918,
+        "fade_in": 1.5,
+        "fade_out": 1.5
+      },
+      {
+        "path": "SFX-01_whoosh-soft.mp3",
+        "start": 7.668,
+        "gain_db": 9.2,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "BGM-01_minimal-museum-drone.mp3",
+        "start": 16.986,
+        "gain_db": -1.3,
+        "loop": true,
+        "seconds": 10.543,
+        "fade_in": 1.5,
+        "fade_out": 1.5
+      },
+      {
+        "path": "SFX-04_tick-card.mp3",
+        "start": 18.986,
+        "gain_db": 18.3,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "BGM-01_minimal-museum-drone.mp3",
+        "start": 26.029,
+        "gain_db": -1.3,
+        "loop": true,
+        "seconds": 11.337,
+        "fade_in": 1.5,
+        "fade_out": 1.5
+      },
+      {
+        "path": "SFX-01_whoosh-soft.mp3",
+        "start": 26.129,
+        "gain_db": 9.2,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "BGM-02_piano-cello-history-take1.mp3",
+        "start": 35.866,
+        "gain_db": 0.7,
+        "loop": true,
+        "seconds": 11.08,
+        "fade_in": 1.5,
+        "fade_out": 1.5
+      },
+      {
+        "path": "SFX-02_chime-spotlight.mp3",
+        "start": 36.866,
+        "gain_db": -8.3,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "BGM-02_piano-cello-history-take1.mp3",
+        "start": 45.446,
+        "gain_db": 0.7,
+        "loop": true,
+        "seconds": 9.201,
+        "fade_in": 1.5,
+        "fade_out": 1.5
+      },
+      {
+        "path": "SFX-04_tick-card.mp3",
+        "start": 45.946,
+        "gain_db": 18.3,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "BGM-02_piano-cello-history-take1.mp3",
+        "start": 53.147,
+        "gain_db": 0.7,
+        "loop": true,
+        "seconds": 12.017,
+        "fade_in": 1.5,
+        "fade_out": 1.5
+      },
+      {
+        "path": "SFX-02_chime-spotlight.mp3",
+        "start": 55.147,
+        "gain_db": -8.3,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "BGM-02_piano-cello-history-take1.mp3",
+        "start": 63.664,
+        "gain_db": 0.7,
+        "loop": true,
+        "seconds": 8.882,
+        "fade_in": 1.5,
+        "fade_out": 1.5
+      },
+      {
+        "path": "SFX-01_whoosh-soft.mp3",
+        "start": 63.764,
+        "gain_db": 9.2,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "BGM-02_piano-cello-history-take1.mp3",
+        "start": 71.046,
+        "gain_db": 0.7,
+        "loop": true,
+        "seconds": 8.942,
+        "fade_in": 1.5,
+        "fade_out": 1.5
+      },
+      {
+        "path": "SFX-01_whoosh-soft.mp3",
+        "start": 71.146,
+        "gain_db": 9.2,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-05_card-close.mp3",
+        "start": 78.988,
+        "gain_db": 1.3,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-05_card-close.mp3",
+        "start": 89.943,
+        "gain_db": 1.3,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      },
+      {
+        "path": "SFX-07_wistful-linger.mp3",
+        "start": 90.643,
+        "gain_db": 11.3,
+        "loop": false,
+        "seconds": null,
+        "fade_in": 0.0,
+        "fade_out": 0.0
+      }
+    ],
+    "duration": 97.9
+  }
+}

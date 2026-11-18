@@ -1,0 +1,106 @@
+"""Plans all sound cues (voice, music bed, scene music, SFX) and loudness (EPIC-016D, CR-5, AC3)."""
+from __future__ import annotations
+
+import dataclasses
+from pathlib import Path
+
+from vidkit.audio import BelowVoiceBedPlanner, LevelMeter, SceneSpan
+from vidkit.core import Loudness, SoundCue, VidkitError
+
+from ..contracts.audio_planner import AudioPlanner
+from ..contracts.video_builder import MomentResolver
+from ..models.niche_pack import NichePack
+from ..models.scene_model import SceneFileSpec, SceneMusicSpec, SceneSpec, SfxSpec
+from ..models.video_project import VideoProject
+from .scene_file_guard import guarded
+
+__all__ = ["ProjectAudioPlanner"]
+
+
+class ProjectAudioPlanner(AudioPlanner):
+    """Plans sound cues and loudness for a video project from a SceneFileSpec."""
+
+    def __init__(self, meter: LevelMeter | None = None, pack: NichePack | None = None) -> None:
+        self._meter = meter
+        self._pack = pack or NichePack("default")
+
+    def plan_sounds(self, spec: SceneFileSpec, project: VideoProject, spans: dict[str, SceneSpan],
+                    resolver: MomentResolver, file: str) -> tuple[SoundCue, ...]:
+        levels = spec.sound_levels
+        voice_db = spec.voice_mean_db if spec.voice_mean_db is not None else self._mean(project.voice, None, file)
+        cues = [SoundCue(project.voice, 0.0, 0.0), *self._bed(project, spec, voice_db, file)]
+        for s in spec.scenes:
+            with guarded(file, s.name):
+                cues.extend(self._scene_music(project, spec, s, spans[s.name], resolver, voice_db, file, s is spec.scenes[-1]))
+                cues.extend(self._sfx_cue(project, levels, s, sfx, spans[s.name], resolver, voice_db, file) for sfx in s.sfx)
+        return tuple(cues)
+
+    def plan_loudness(self, spec: SceneFileSpec) -> Loudness | None:
+        if spec.loudness is None:
+            return self._pack.loudness
+        tp = [spec.loudness.true_peak_db] if spec.loudness.true_peak_db is not None else []
+        return Loudness(spec.loudness.lufs, *tp)
+
+    def _mean(self, path: Path, scene: str | None, file: str) -> float:
+        if self._meter is None:
+            raise VidkitError(f"the level of {path.name} is not in the scene file and there is no meter to measure it", file=file, scene=scene,
+                              fix="write `[offset, file_mean_db]` in `sound_levels` or build with the level meter")
+        return self._meter.mean_db(path)
+
+    def _bed(self, project: VideoProject, spec: SceneFileSpec, voice_db: float, file: str) -> list[SoundCue]:
+        if project.music is None:
+            return []
+        planner = BelowVoiceBedPlanner(*self._pack.bed_below_db)
+        below = spec.music_below_db if spec.music_below_db is not None else self._pack.bed_default_db
+        return [planner.cue(project.music, voice_db, self._mean(project.music, None, file), below)]
+
+    def _sfx_cue(self, project: VideoProject, levels: dict, scene: SceneSpec, sfx: SfxSpec,
+                 span: SceneSpan, resolver: MomentResolver, voice_db: float, file: str) -> SoundCue:
+        if sfx.id not in levels:
+            raise VidkitError(f"sound effect {sfx.id} has no entry in sound_levels", file=file, scene=scene.name,
+                              fix=f"add {sfx.id} to `sound_levels` in the scene file")
+        lvl = levels[sfx.id]
+        files = sorted(Path(project.sounds).glob(f"{sfx.id}_*.mp3"))
+        if not files:
+            raise VidkitError(f"sound file {sfx.id} not found", scene=scene.name, file=str(project.sounds),
+                              fix="point `sounds` at the folder of the SFX files")
+        offset, mean = (lvl.offset_db, lvl.file_mean_db or self._mean(files[0], scene.name, file))
+        at = span.start + resolver.at(scene.name, sfx.at)
+        if at < 0:
+            raise VidkitError(f"sound {sfx.id} would start before the video", file=file, scene=scene.name, second=at, fix="move its `at` later")
+        seconds = sfx.seconds if sfx.seconds is not None else (span.start + resolver.at(scene.name, sfx.until) - at) if sfx.until is not None else None
+        if seconds is not None and seconds <= 0:
+            raise VidkitError(f"sound {sfx.id} would play for {seconds:g} s", file=file, scene=scene.name, fix="make `until` later than `at`, or `seconds` above 0")
+        try:
+            return SoundCue(files[0], at, voice_db + offset - mean + self._pack.sfx_gain_db, sfx.loop, seconds=seconds, fade_in=sfx.fade[0], fade_out=sfx.fade[1])
+        except ValueError as e:
+            raise VidkitError(f"sound {sfx.id}: {e}", file=file, scene=scene.name, fix="give the sound `until` or `seconds` when it fades, and keep the fades shorter than it") from e
+
+    def _scene_music(self, project: VideoProject, spec: SceneFileSpec, scene: SceneSpec, span: SceneSpan,
+                     resolver: MomentResolver, voice_db: float, file: str, last: bool = False) -> list[SoundCue]:
+        if not scene.music:
+            return []
+        cues = [self._one_music(project, spec, scene, m, span, resolver, voice_db, file, last) for m in scene.music]
+        for a, b in zip(cues, cues[1:]):
+            if b.start < a.start + (a.seconds or 0) - (0.0 if last else a.fade_out) - 1e-6:
+                raise VidkitError(f"two music entries of {scene.name} overlap: {b.path.name} starts at {b.start:.2f} s, before {a.path.name} ends",
+                                  scene=scene.name, file=file, fix="make `from` of an entry later than `until` of the one before it")
+        return cues
+
+    def _one_music(self, project: VideoProject, spec: SceneFileSpec, scene: SceneSpec, m: SceneMusicSpec,
+                   span: SceneSpan, resolver: MomentResolver, voice_db: float, file: str, last: bool) -> SoundCue:
+        folder = project.music_dir
+        files = sorted(Path(folder).glob(f"{m.id}_*.mp3")) if folder is not None else []
+        if not files:
+            raise VidkitError(f"music file {m.id} not found", scene=scene.name, file=str(folder) if folder else file,
+                              fix="set `music_dir` in the inputs of project.json to the folder of the BGM files")
+        below = m.below_db if m.below_db is not None else (spec.music_below_db if spec.music_below_db is not None else self._pack.bed_default_db)
+        cue = BelowVoiceBedPlanner(*self._pack.bed_below_db).cue(files[0], voice_db, self._mean(files[0], scene.name, file), below)
+        start = span.start + resolver.at(scene.name, m.from_moment)
+        end = span.start + resolver.at(scene.name, m.until_moment)
+        if end <= start:
+            raise VidkitError(f"the music of {scene.name} would play for {end - start:g} s", file=file, scene=scene.name, fix="make `until` later than `from`")
+        try:
+            return dataclasses.replace(cue, start=start, seconds=end - start + (0.0 if last else m.fade[1]), fade_in=m.fade[0], fade_out=m.fade[1])
+        except ValueError as e:
+            raise VidkitError(f"the music of {scene.name}: {e}", file=file, scene=scene.name, fix="shorten `fade` or lengthen the scene") from e
