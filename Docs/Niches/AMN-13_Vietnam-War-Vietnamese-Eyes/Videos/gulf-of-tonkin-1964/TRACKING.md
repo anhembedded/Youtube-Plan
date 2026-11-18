@@ -1,9 +1,11 @@
 # Bảng Theo dõi Tiến độ Video (Video Production Tracking)
 
-- **Video:** Gulf of Tonkin Incident 1964 (`gulf-of-tonkin-1964`)
-- **Ngách:** {{NICHE_NAME}}
-- **Ngày khởi tạo:** 2026-11-18
-- **Trạng thái tổng thể:** 🟡 In progress / 🟢 Done
+- **Video:** Sự kiện Vịnh Bắc Bộ 1964 — Hai ngày, một đêm, hai cách nhớ (`gulf-of-tonkin-1964`)
+- **Ngách:** `AMN-13` (Where They Stood: Vietnam War)
+- **Trục nội dung ([D-142](../../../../Decisions/D-142_amn13-two-content-axes-military-and-human-stories.md)):** **Trục 1 — Military History & Operations** (kết hợp góc nhìn con người thực địa)
+- **Hệ thống kể chuyện:** **A. Military Documentary Storytelling** ([`01_EDITORIAL_RULES.md` §2.A](../../rules/01_EDITORIAL_RULES.md))
+- **Ngày khởi tạo:** 2026-11-13 (Cập nhật cấu trúc 8 tầng: 2026-11-19)
+- **Trạng thái tổng thể:** 🟡 In progress (Đã xong nghiên cứu, kịch bản nháp EN/VI và Storyboard 0.3; chờ thu giọng và tạo 25 tiếng động / 4 cue nhạc theo [D-100](../../../../Decisions/D-100_amn13-sound-self-made.md))
 
 ---
 
@@ -11,9 +13,9 @@
 
 | Cổng | Tên cổng | Hồ sơ đầu ra | Phụ trách | Trạng thái (PASS / REVISE / BLOCKED) | Ngày hoàn thành | Ghi chú & Biên bản |
 | :---: | :--- | :--- | :---: | :---: | :---: | :--- |
-| **QG-0** | Đề tài & Bản sắc Ngách | `topic-pool/Topic-Pool.md` | Biên tập | 🟢 PASS | 2026-11-18 | Đã duyệt đề tài |
-| **QG-1** | Định hướng Biên tập | `01_EDITORIAL_DIRECTION.md` | Biên kịch | ⚪ Pending | — | Chờ lập định hướng |
-| **QG-2** | Sổ Bằng chứng & Nguồn | `02_SOURCE_DOSSIER.md` | Nghiên cứu | ⚪ Pending | — | Chờ kiểm tra nguồn |
+| **QG-0** | Đề tài & Bản sắc Ngách | [`rules/00..03`](../../rules/00_PROJECT_CONSTITUTION.md) | Owner & Biên tập | 🟢 PASS | 2026-11-19 | Đã chọn đề tài đầu tiên ([D-093](../../../../Decisions/D-093_amn13-first-topic-gulf-of-tonkin.md)) và chuẩn hóa 2 trục nội dung ([D-142](../../../../Decisions/D-142_amn13-two-content-axes-military-and-human-stories.md)) |
+| **QG-1** | Định hướng Biên tập | [`01_EDITORIAL_DIRECTION.md`](01_EDITORIAL_DIRECTION.md) | Biên kịch | 🟢 PASS | 2026-11-15 | Owner đã duyệt Brief 0.6 (`PB-1` đến `PB-22`) và định tuyến *Military History & Operations* |
+| **QG-2** | Sổ Bằng chứng & Nguồn | [`02_SOURCE_DOSSIER.md`](02_SOURCE_DOSSIER.md) | Nghiên cứu | 🟢 PASS (Có điều kiện) | 2026-11-15 | Đã phân loại `F/I/H/U` kèm xuất xứ nguồn và 5 nhóm chất liệu (`VA-01`..`VA-66`); các dòng "Chờ" không đưa vào lời đọc |
 
 ---
 
@@ -23,17 +25,17 @@
 
 | Biến thể | Cổng QG-3 / 🔴 HG-1 (Đạo diễn) | Cổng QG-4 (Cấu trúc) | Cổng QG-5 (Kịch bản) | Cổng QG-6 (Storyboard/Âm thanh) | Cổng QG-7 (Phản biện 5 vai) | 🔴 Cổng HG-2 (Owner duyệt Gói Tiền kỳ) | Dựng vidkit / Thu âm | 🔴 Cổng HG-3 / QG-8 (QC & Duyệt xuất bản) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Bản dài EN (`long/en`)** | 🟢 PASS | 🟢 PASS | 🟡 Draft 1.1 | 🟡 Draft 0.3 | 🟢 PASS (Vòng 2) | 🟡 Chờ nghe thử & tạo SFX | ⚪ Pending | ⚪ Pending |
+| **Bản dài VI (`long/vi`)** | 🟢 PASS | 🟢 PASS | 🟡 Draft 0.11 | 🟡 Draft 0.3 | 🟢 PASS (Vòng 2) | 🟡 Chờ thu giọng & tạo SFX | 🟡 `VP-005_vi` đã khai báo | ⚪ Pending |
 | **Bản ngắn EN (`short/en`)** | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
 | **Bản ngắn VI (`short/vi`)** | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
-| **Bản dài EN (`long/en`)** | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
-| **Bản dài VI (`long/vi`)** | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
 
 ---
 
 ## 3. Quy tắc Vận hành Cổng & Cơ chế Reset khi Quay lui (Backtrack)
 
 1. **Nguyên tắc Reset bắt buộc:** Khi phát hiện lỗi phải quay lui (Backtrack) về Cổng $k$, toàn bộ các cổng phía sau ($> k$) của biến thể đó (kể cả các cổng Human Gate đã duyệt trước đó) **tự động bị hủy hiệu lực và chuyển về trạng thái `🟡 Cần duyệt lại (Needs Re-approval)`**.
-2. **Kỷ luật bảo vệ thời gian Owner (D-053):** Owner chỉ duyệt `HG-2` sau khi Báo cáo phản biện 5 vai ở Tầng 7 (`QG-7`) đã chấm `PASS` (sạch lỗi dữ kiện, không vi phạm bản quyền).
+2. **Kỷ luật bảo vệ thời gian Owner ([D-053](../../../../Decisions/D-053_amn8-script-stage-vi-review-facts-comment.md)):** Owner chỉ duyệt `HG-2` sau khi Báo cáo phản biện 5 vai ở Tầng 7 (`QG-7`) đã chấm `PASS` (sạch lỗi dữ kiện, không vi phạm bản quyền).
 
 ---
 
@@ -41,12 +43,4 @@
 
 | Ngày | Biến thể | Từ Cổng | Về Cổng | Lý do quay lui | Hành động khắc phục | Trạng thái sau quay lui |
 | :---: | :---: | :---: | :---: | :--- | :--- | :---: |
-| — | — | — | — | Không có | — | — |
-
----
-
-## 5. Nhật ký Thời gian Thực tế (Time Tracking)
-
-| Ngày | Biến thể | Khâu công việc | Số giờ | Người thực hiện | Sản phẩm đạt được |
-| :---: | :---: | :--- | :---: | :--- | :--- |
-| 2026-11-18 | Chung | Khởi tạo thư mục và nghiên cứu sơ bộ | 1.0 | Biên tập viên | Hồ sơ ban đầu |
+| 2026-11-15 | `long/en`, `long/vi` | `QG-7` | `QG-5`, `QG-6` | Rà soát độc lập phát hiện `VA-05b`, `VA-05c` tự thiết kế nhìn giống hình tạo sinh và bản đồ thiếu đường biên giới đất liền | Thay bằng ảnh cắt trang 208 thật của báo cáo NSA (`VA-05b`), ảnh thủy thủ USS Buck (`VA-05c`), thẻ `FX-07` và bản đồ 4 cấp của bộ công cụ (`VA-63`..`VA-66`, [D-108](../../../../Decisions/D-108_amn13-maps-borders-and-zoom-in.md), [D-120](../../../../Decisions/D-120_amn13-use-kit-graphics-replace-designed-ones.md)) | 🟢 Đã khắc phục |

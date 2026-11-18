@@ -1,7 +1,7 @@
 # Sổ Quyết định Nội bộ Video (Video Decision Log)
 
 - **Video:** Gulf of Tonkin Incident 1964 (`gulf-of-tonkin-1964`)
-- **Ngách:** {{NICHE_NAME}}
+- **Ngách:** AMN-13 (Where They Stood: Vietnam War)
 - **Ngày lập:** 2026-11-18
 
 Tập hợp các quyết định sáng tạo, lựa chọn kỹ thuật và thỏa hiệp biên tập phát sinh trong quá trình sản xuất tập phim này.

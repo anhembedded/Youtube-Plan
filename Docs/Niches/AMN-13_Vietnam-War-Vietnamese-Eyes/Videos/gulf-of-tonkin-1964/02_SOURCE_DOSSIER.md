@@ -1,8 +1,29 @@
 # Tầng 2 — Hồ sơ Nguồn & Sổ Bằng chứng (Source Dossier & Evidence Ledger)
 
 - **Mã dự án video:** `gulf-of-tonkin-1964`
-- **Trạng thái:** 🟢 PASS Cổng QG-2 (Fact Freeze)
-- **Nguồn tài liệu giải mật chính:** NARA, NHHC, NSA (Moïse 1996)
+- **Ngách:** `AMN-13` (Where They Stood: Vietnam War)
+- **Trục nội dung:** **Trục 1 — Military History & Operations** (kết hợp lời chứng sơ cấp của quân nhân thực địa)
+- **Trạng thái:** 🟢 PASS Cổng QG-2 (Fact Freeze — cập nhật chuẩn hóa mã `F/I/H/U`, xuất xứ nguồn và 5 nhóm chất liệu theo [`02_EVIDENCE_RULES.md`](../../rules/02_EVIDENCE_RULES.md), [D-142](../../../../Decisions/D-142_amn13-two-content-axes-military-and-human-stories.md))
+- **Hệ thống nguồn đa phương:** Lưu trữ giải mật Hoa Kỳ (NARA, NHHC, NSA — Hanyok 2001, Thư viện Tổng thống LBJ) đối chiếu với Sử liệu & Nhân chứng Hải quân Việt Nam (Báo Nhân Dân, VOV, QĐND, Đại Đoàn Kết — lời kể Đại tá Nguyễn Xuân Bột, cựu binh Đỗ Xuân Cát) và nghiên cứu sử học độc lập (Edwin Moïse 1996).
+
+## 0. Quy chiếu Phân loại Bằng chứng (`F / I / H / U` & Xuất xứ Nguồn) và 5 Nhóm Chất liệu ([`02_EVIDENCE_RULES.md`](../../rules/02_EVIDENCE_RULES.md))
+
+### 0.1. Bảng ánh xạ Mã bằng chứng & Xuất xứ nguồn của hồ sơ này
+| Nhãn trong bảng dữ kiện | Mã chuẩn Tầng 0C | Loại nguồn & Xuất xứ nguồn (Source Type & Provenance) | Quy tắc sử dụng trong kịch bản |
+| :--- | :---: | :--- | :--- |
+| **Hồ sơ / Hồ sơ gốc** | **`F` (Fact)** | Văn bản hành chính / Nhật ký tác chiến / Bức điện giải mật đương thời (NARA, NHHC, SITREP tàu Maddox & Turner Joy, Nghị quyết Quốc hội Mỹ). | Chứng minh sự kiện hoặc chứng minh cơ quan đó đã ghi nhận báo cáo đó vào thời điểm đó (`Records show...`). |
+| **Lời kể (Việt / Mỹ)** | **`F` (Trải nghiệm sơ cấp)** hoặc **`U` (Chi tiết chưa đối chiếu chéo)** | Nguồn sơ cấp về trải nghiệm cá nhân (hồi ức của phân đội trưởng Nguyễn Xuân Bột, thuyền viên Đỗ Xuân Cát, bài viết chính thức trên báo Nhân Dân / VOV). | Là bằng chứng sơ cấp về góc nhìn và ký ức của người trong cuộc; gán rõ chủ thể và năm phát ngôn (`Colonel Bột recalled...`, `Vietnamese accounts say...`); khi số liệu lệch với hồ sơ bên kia thì trình bày song song cả hai. |
+| **Diễn giải (Sử gia NSA / Học giả)** | **`I` (Interpretation)** | Công trình phân tích tín hiệu tình báo (Robert Hanyok — *Spartans in Darkness*, NSA) và nghiên cứu sử học (Edwin Moïse). | Gán rõ tên học giả/cơ quan phân tích (`According to the NSA historian Robert Hanyok...`). |
+| **Nghi vấn đêm 4/8 (Radar / Sonar)** | **`H` (Hypothesis)** | Giả thuyết đương thời của thủy thủ đoàn về ngư lôi/mục tiêu radar đêm 4/8 (sau này được chứng minh là nhiễu thời tiết/tiếng ồn chân vịt). | Trình bày đúng là tín hiệu mập mờ và nghi vấn tại thời điểm đêm 4/8 (`Herrick cabled that the entire action left many doubts...`). |
+
+### 0.2. Phân loại Tài sản Hình ảnh & Âm thanh theo 5 Nhóm Chất liệu Chuẩn (`02_EVIDENCE_RULES.md` §4.1)
+| Nhóm chất liệu | Các mã tài sản (`VA-nn` / `SFX-nn`) trong dự án này | Nguyên tắc minh bạch trên hình |
+| :--- | :--- | :--- |
+| **1. Archival material**<br>*(Tư liệu lưu trữ gốc)* | `VA-01`, `VA-02`, `VA-05b (mới - trang 208 Hanyok)`, `VA-05c (mới - CIC USS Buck)`, `VA-10`..`VA-19`, `VA-22`..`VA-26`, `VA-30`..`VA-35` (ảnh TTXVN, VOV, chân dung ông Bột), `VA-40`..`VA-43` (phim họp báo Lầu Năm Góc 5/8/1964). | Ghi nhãn nguồn lưu trữ (`NHHC`, `NARA`, `NSA`, `TTXVN`, `VOV`, `Báo Đại Đoàn Kết`) ở góc trên khung hình (`source_y = 56`). |
+| **2. Historical visualization**<br>*(Đồ họa tái hiện lịch sử)* | `VA-20`, `VA-20b`, `VA-21`, `VA-27`, `VA-28` (hải đồ hành trình Hải quân Mỹ kết hợp sa bàn động `FX-18`), `VA-63`..`VA-66` (bản đồ 4 cấp từ Đông Nam Á xuống Hòn Mê - Sông Gianh có đường biên giới đất liền theo D-108). | Dựng từ tọa độ trong hồ sơ và dữ liệu Natural Earth; hiển thị rõ mốc ngày `2 AUG 1964` / `4 AUG 1964` / `5 AUG 1964`. |
+| **3. Explanatory visual**<br>*(Đồ họa giải thích)* | `VA-05d` (`clips/VA-05d_radar-sweep.mp4` — đồ họa mô phỏng màn quét radar), thẻ nhãn hồ sơ `FX-07` / `FX-19` và thước timeline `FX-20`. | Không ghi nhãn giả làm phim quay màn hình radar thật năm 1964; dùng để giải thích cơ chế tín hiệu. |
+| **4. Contemporary footage**<br>*(Hình ảnh hiện đại tại địa điểm lịch sử)* | `VA-50` (đảo Hòn Nẹ), `VA-51`, `VA-52`, `VA-59` (biển Sầm Sơn), `VA-53`, `VA-57` (Cửa Lò), `VA-54` (Sông Gianh), `VA-55`, `VA-58` (Vịnh Hạ Long), `VA-56` (Sông Nhật Lệ). | Dùng làm cảnh mở không gian biển và cảnh kết lắng đọng; ghi rõ nguồn CC0/CC-BY và bối cảnh biển ngày nay. |
+| **5. Designed sound**<br>*(Âm thanh thiết kế có kiểm soát)* | 25 tiếng động môi trường/tín hiệu (sóng biển đêm, điện tín Morse, teletype, sonar, radio VHF) và 4 cue nhạc trầm. | Tuân thủ quy tắc S3 & S4: đêm 4/8 tuyệt đối không có tiếng nổ trúng đích hay tiếng súng giao tranh để không đánh lừa người xem rằng có trận đánh thật. |
 
 ---
 

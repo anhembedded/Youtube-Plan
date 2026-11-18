@@ -2,8 +2,17 @@
 
 - **Mã dự án video:** `gulf-of-tonkin-1964`
 - **Tên đề tài:** Sự kiện Vịnh Bắc Bộ 1964 (Gulf of Tonkin Incident 1964)
-- **Ngách:** AMN-13 (Where They Stood)
-- **Trạng thái:** 🟢 PASS Cổng QG-1
+- **Ngách:** `AMN-13` (Where They Stood: Vietnam War)
+- **Trạng thái:** 🟢 PASS Cổng QG-1 (Cập nhật định tuyến hai trục nội dung theo [D-142](../../../../Decisions/D-142_amn13-two-content-axes-military-and-human-stories.md))
+
+## 0. Định tuyến Dự án theo Quy chuẩn Tầng 0 ([`00_PROJECT_CONSTITUTION.md`](../../rules/00_PROJECT_CONSTITUTION.md), [`01_EDITORIAL_RULES.md`](../../rules/01_EDITORIAL_RULES.md))
+
+| Hạng mục định tuyến | Xác lập cho dự án `gulf-of-tonkin-1964` |
+| :--- | :--- |
+| **Trục nội dung chính** | **Trục 1 — Military History & Operations** *(kết hợp điểm nhìn con người thực địa: phân đội trưởng Nguyễn Xuân Bột trên tàu T-333, thuyền viên Đỗ Xuân Cát ở Sông Gianh, và thuyền trưởng John Herrick trên tàu USS Maddox)* |
+| **Phân kỳ lịch sử** | **Tháng 8/1964** — Thuộc phạm vi trọng tâm Chiến tranh Việt Nam (`1955–1975`) |
+| **Hệ thống kể chuyện áp dụng** | **A. Military Documentary Storytelling** (Tình huống hải quân mở đầu $\rightarrow$ Tái dựng timeline ngày 2/8, đêm 4/8 và ngày 5/8 theo thông tin người trong cuộc biết $\rightarrow$ Đối chiếu góc nhìn, tín hiệu tình báo và quyết định của hai phía $\rightarrow$ Kết quả chiến lược và hậu quả con người) |
+| **Central Idea (Luận điểm trung tâm)** | Người Mỹ nhớ đêm 4/8/1964 như cái cớ dẫn tới chiến tranh; phía Việt Nam nhớ chiều 2/8 và ngày 5/8 như "chiến thắng trận đầu"; còn chính hồ sơ giải mật của NSA cho thấy trận đánh ngày 2/8 có thật nhưng cuộc tấn công đêm 4/8 nhiều khả năng chưa từng xảy ra — hai quốc gia bước vào cuộc chiến từ hai ký ức hoàn toàn khác nhau trên cùng một vùng biển. |
 
 ---
 
