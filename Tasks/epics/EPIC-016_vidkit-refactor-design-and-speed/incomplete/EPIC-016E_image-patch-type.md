@@ -1,6 +1,6 @@
 # EPIC-016E — Một kiểu "mảnh ảnh" có khai báo thay cho các thuộc tính riêng gắn lên ảnh
 
-**Status:** 🔵 Backlog
+**Status:** 🟡 In progress
 **Source:** Owner, chat 2026-11-17, ghi ở [D-134](../../../../Docs/Decisions/D-134_vidkit-maintainer-and-refactor-epic.md)
 **Risk:** 🔴 — nằm trên đường vẽ của mọi khung; sai một điểm ảnh ở mép hay độ mờ là đổi hình của mọi video
 **Size:** L — hợp đồng của `core` (`Canvas`, `TextRenderer`, `ImageSampler`) và mọi lớp của `fx` dùng chúng
@@ -54,6 +54,12 @@ Trước khi sửa: chụp khung mỗi giây của `VP-001_en` và dự án mẫ
 
 ## 6. Verification
 So từng điểm ảnh với mốc đã chụp; chạy test hồi quy ảnh vàng mà không sửa tệp vàng; chạy lệnh đo của EPIC-016A trước và sau; `python3 tools/vidkit/run_tests.py`; `python3 .github/scripts/check_docs.py`. Not done.
+
+## Resume
+- **Last verified result:** Đã hoàn thành tài liệu thiết kế chi tiết tại `tools/vidkit/docs/reviews/design_epic016e.md`. Đang gửi QA độc lập rà soát thiết kế trước khi viết mã theo quy định D-070.
+- **Unchecked acceptance criteria:** 1..6
+- **Blocker:** none
+- **Next action:** Nhận biên bản rà soát thiết kế từ QA độc lập, sau đó bắt đầu triển khai `ImagePatch` và cập nhật các hợp đồng.
 
 ## Notes (written when done)
 Chưa làm.
