@@ -1,6 +1,6 @@
 # EPIC-016 — Tái cấu trúc `vidkit`: sửa lỗi, làm chắc thiết kế và tăng tốc dựng ở khổ thật, hình không đổi
 
-- **Status:** 🔵 Planned
+- **Status:** 🟡 In progress
 - **Origin:** Owner, chat 2026-11-17: *"you are project ower of vidkit, you will manteina vidkit on funture, but now, you need to refactor vikkid what are weak and bad desin, weak performence. you just review and crating epic, task."* (trợ lý là chủ dự án vidkit và bảo trì nó; cần tái cấu trúc chỗ thiết kế yếu và chạy chậm; lượt này chỉ soát xét và lập epic, task), ghi ở [D-134](../../../Docs/Decisions/D-134_vidkit-maintainer-and-refactor-epic.md)
 - **North star:** [Soát xét thiết kế và tốc độ 2026-11](../../../tools/vidkit/docs/reviews/2026-11_design-and-performance.md) (17 vấn đề `PRB-n`, 6 tiêu chí `CR-n`, số đo); [SPEC](../../../tools/vidkit/docs/SPEC.md) và [SAD](../../../tools/vidkit/docs/SAD.md); quy tắc mã [vidkit-code-rules](../../../.agents/rules/vidkit-code-rules.md)
 - **Phases:** Charter: skipped — owner đã nêu kết quả cần có (D-134); phạm vi và giới hạn do D-067, D-068, D-069, D-116 định; không tốn tiền · Discover: written ([bản soát xét](../../../tools/vidkit/docs/reviews/2026-11_design-and-performance.md)) · De-risk: skipped — giả định rủi ro nào cũng được kiểm trong chính task của nó bằng ảnh vàng và phép đo của EPIC-016A; điều gì đổi hình thì hỏi owner trước · Decisions: written ([D-134](../../../Docs/Decisions/D-134_vidkit-maintainer-and-refactor-epic.md))
@@ -39,7 +39,7 @@ Thứ tự làm là thứ tự chữ cái, trừ khi cột phụ thuộc nói kh
 
 | Id | Task | Depends on | Risk | Status |
 | :--- | :--- | :--- | :-: | :--- |
-| [EPIC-016A](incomplete/EPIC-016A_benchmark-command-and-baseline.md) | Lệnh đo lặp lại được và mốc tốc độ trên máy owner (`PRB-12`) | None | 🟢 | 🔵 Planned |
+| [EPIC-016A](incomplete/EPIC-016A_benchmark-command-and-baseline.md) | Lệnh đo lặp lại được và mốc tốc độ trên máy owner (`PRB-12`) | None | 🟢 | 🟡 In progress |
 | [EPIC-016B](incomplete/EPIC-016B_fix-three-defects-and-project-check.md) | Sửa ba lỗi đã tìm thấy và thêm phép kiểm "dự án đã có vẫn dựng được" (`PRB-1`, `PRB-2`, `PRB-3`) | None | 🟢 | 🔵 Planned |
 | [EPIC-016C](incomplete/EPIC-016C_commands-with-one-wiring-place.md) | Mỗi lệnh là một lớp nhận phụ thuộc qua hàm khởi tạo; một nơi nối dây (`PRB-6`) | EPIC-016B | 🟡 | 🔵 Planned |
 | [EPIC-016D](incomplete/EPIC-016D_scene-file-model-and-validation.md) | Tệp cảnh có mô hình có kiểu, kiểm một lần, báo mọi lỗi cùng lúc; tách bộ dựng hình và bộ lập tiếng (`PRB-7`) | EPIC-016C | 🟡 | 🔵 Planned |

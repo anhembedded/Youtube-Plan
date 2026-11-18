@@ -1,7 +1,7 @@
 # EPIC-016 — Tracking
 
 - **Epic:** [README](README.md)
-- **Status:** 🔵 Planned
+- **Status:** 🟡 In progress
 - **Target completion:** None — không có deadline ([Clarify §5.1](../../../Docs/Project-Management/Initiation-phase/Clarify/Clarify.md), C4)
 - **Renders:** GitHub Markdown, VS Code Mermaid preview, or mermaid.live.
 
@@ -19,10 +19,10 @@ gantt
 
     section Phases
     Soat xet va lap epic (D-134)             :done,    s1, 2026-11-17, 1d
-    Owner cho bat dau                        :crit,    s2, after s1, 1d
+    Owner cho bat dau                        :done,    s2, after s1, 1d
 
     section 1 Do va sua loi
-    EPIC-016A Benchmark command and baseline :         a, after s2, 1d
+    EPIC-016A Benchmark command and baseline :active,  a, after s2, 1d
     EPIC-016B Three defects and project check :        b, after s2, 1d
 
     section 2 Thiet ke
@@ -51,7 +51,7 @@ gantt
 
 | Id | Task | Branch / PR | Risk | Status | Target / Merged |
 | :--- | :--- | :--- | :-: | :--- | :--- |
-| [EPIC-016A](incomplete/EPIC-016A_benchmark-command-and-baseline.md) | Lệnh đo lặp lại được và mốc tốc độ trên máy owner | `main` | 🟢 | 🔵 Planned | — |
+| [EPIC-016A](incomplete/EPIC-016A_benchmark-command-and-baseline.md) | Lệnh đo lặp lại được và mốc tốc độ trên máy owner | `main` | 🟢 | 🟡 In progress | — |
 | [EPIC-016B](incomplete/EPIC-016B_fix-three-defects-and-project-check.md) | Sửa ba lỗi và thêm phép kiểm dự án đã có | `main` | 🟢 | 🔵 Planned | — |
 | [EPIC-016C](incomplete/EPIC-016C_commands-with-one-wiring-place.md) | Lệnh là lớp nhận phụ thuộc; một nơi nối dây | `main` | 🟡 | 🔵 Planned | — |
 | [EPIC-016D](incomplete/EPIC-016D_scene-file-model-and-validation.md) | Tệp cảnh có mô hình có kiểu; tách bộ dựng hình và bộ lập tiếng | `main` | 🟡 | 🔵 Planned | — |
@@ -72,6 +72,7 @@ gantt
 
 | Date | Item | Event and outcome |
 | :--- | :--- | :--- |
+| 2026-11-18 | Start | Owner cho bắt đầu epic trong chat. Kích hoạt EPIC-016 và bắt đầu thực hiện EPIC-016A (lệnh đo lặp lại được và mốc tốc độ). |
 | 2026-11-17 | Scaffold | Soát xét mã ở commit `70da5b4` ([bản soát xét](../../../tools/vidkit/docs/reviews/2026-11_design-and-performance.md): 17 vấn đề, số đo trên máy đám mây), ghi [D-134](../../../Docs/Decisions/D-134_vidkit-maintainer-and-refactor-epic.md), lập epic và 14 task con. Chưa sửa mã. |
 
 ---
@@ -80,7 +81,7 @@ gantt
 
 | Blocker or dependency | Tasks affected | Resolution / owner | Status |
 | :--- | :--- | :--- | :--- |
-| Owner cho bắt đầu epic | Mọi task | Owner đọc bản soát xét và epic, trả lời trong chat | 🟡 Open |
+| Owner cho bắt đầu epic | Mọi task | Owner đọc bản soát xét và epic, cho bắt đầu trong chat (2026-11-18) | 🟢 Resolved |
 | Số đo trên máy owner (Ryzen 5 5600G, RTX 3060): owner chạy một lệnh và gửi kết quả | EPIC-016A, EPIC-016N | Owner chạy lệnh đo khi EPIC-016A giao | 🟡 Open |
 | Owner xem khung so sánh và chọn đường lấy mẫu làm hình chuẩn | EPIC-016I | Hỏi khi EPIC-016I có khung so sánh | 🟡 Open |
 | Các phiên làm video và EPIC-013H cùng sửa `tools/vidkit/` | Mọi task | Commit nhỏ, `git pull --rebase` trước khi đẩy; không đổi lệnh và tệp dự án hiện có | 🟡 Open |

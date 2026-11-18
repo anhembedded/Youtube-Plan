@@ -1,0 +1,33 @@
+# Tầng 0 — Quy chuẩn Biên tập Ngách (Niche Editorial Rules)
+
+- **Mã ngách:** {{NICHE_ID}}
+- **Tên ngách:** {{NICHE_TITLE}}
+- **Ngày ban hành:** {{DATE}}
+
+---
+
+## 1. Năm Nguyên tắc Biên tập Cốt lõi (Core Editorial Principles)
+
+1. **Nguyên tắc 1: Tiếp cận qua Hiện vật / Câu chuyện Cụ thể (Concrete Anchors):**
+   - Không giảng giải lịch sử trừu tượng một cách khô khan. Mọi câu chuyện phải bắt đầu từ một vật thể, một con người hoặc một thời khắc cụ thể.
+2. **Nguyên tắc 2: Tôn trọng Sự thật Đa chiều (Multidimensional Truth):**
+   - Lịch sử không có một góc nhìn duy nhất. Khi có nhiều luồng quan điểm của các nhà nghiên cứu, phải trình bày công tâm, không áp đặt kết luận phiến diện.
+3. **Nguyên tắc 3: Giọng văn Điềm đạm & Khách quan (Objective & Restrained Tone):**
+   - Tránh khoa trương giật gân rẻ tiền ("kinh hoàng", "chấn động thế giới"). Sức nặng của câu chuyện đến từ chính bản thân sự thật và chi tiết chân thực.
+4. **Nguyên tắc 4: Kết nối với Hiện tại (Contemporary Resonance):**
+   - Mỗi câu chuyện quá khứ phải để lại một bài học, một câu hỏi hoặc một sự chiêm nghiệm có ý nghĩa đối với người sống trong thời đại hôm nay.
+5. **Nguyên tắc 5: Tối ưu cho Đôi tai (Spoken Word First):**
+   - Lời văn viết ra là để nghe, không phải để đọc thầm. Câu từ phải gãy gọn, có nhịp điệu tự nhiên, từ ngữ giàu tính gợi hình.
+
+---
+
+## 2. Tiêu chuẩn Câu hỏi Trọng tâm (Central Question Standards)
+- Phải tạo được nghịch lý hoặc sự ngạc nhiên ngay từ 30 giây đầu tiên.
+- Phải có câu trả lời thuyết phục ở phần cao trào, không đánh đố người xem mà không giải đáp.
+
+---
+
+## 3. Ranh giới Nội dung Cấm (Forbidden Territory)
+- Tuyệt đối không đề cập đến các vấn đề chính trị đương đại nhạy cảm hoặc xung đột sắc tộc.
+- Tuyệt đối không sử dụng các chi tiết bạo lực ghê rợn, phản cảm.
+- Không đưa tin đồn thất thiệt hoặc các thuyết âm mưu vô căn cứ.
