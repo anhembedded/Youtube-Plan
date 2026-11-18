@@ -6,7 +6,7 @@
 **Size:** M — 2 tệp quy trình chuẩn 9 mục và 1 tệp hướng dẫn chuyên môn
 **Epic:** [EPIC-017](../README.md)
 **Gate:** Implement
-**Depends on:** [EPIC-017B](EPIC-017B_process-2-directing-and-creation-workflows.md), [EPIC-017C](EPIC-017C_process-1-editorial-and-evidence-workflows.md)
+**Depends on:** [EPIC-017B](../completed/EPIC-017B_process-2-directing-and-creation-workflows.md), [EPIC-017C](EPIC-017C_process-1-editorial-and-evidence-workflows.md)
 
 ---
 
