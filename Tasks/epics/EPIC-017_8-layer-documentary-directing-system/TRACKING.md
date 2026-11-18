@@ -48,6 +48,7 @@ gantt
 
 ## 3. Log
 
+- **2026-11-18:** Thẩm định phản biện độc lập (Adversarial QA Review) trên `EPIC-017A` & `EPIC-017B`. Phát hiện 10 khuyết tật (`DEF-01` đến `DEF-10`). Đã xử lý triệt để toàn bộ 10 lỗi: chuyển `08_FINAL_QC` sang `_lang-template`, mở rộng `Results` theo dõi 4 biến thể, đưa cơ chế reset cổng vào `TRACKING`, đặt `QG-7` trước 🔴 `HG-2`, khôi phục 10 trường Storyboard và 4 lớp âm thanh, tối ưu hóa an toàn mã hóa UTF-8 / JSON / copytree cho CLI scripts, tổng quát hóa phi cổ vật cho toàn bộ thể loại phim tài liệu, sửa sạch liên kết markdown hỏng (636 tệp markdown pass 100%). Commit `58ff2301`.
 - **2026-11-18:** Hoàn thành `EPIC-017B`: Xây dựng toàn bộ Quy trình 2 (Đạo diễn & Sáng tác) gồm 4 tệp quy trình chuẩn 9 mục (`WORKFLOW_03` đến `WORKFLOW_06`), 2 Cổng cứng của Owner (🔴 HG-1 và 🔴 HG-2), kỹ thuật viết kịch bản 3 lượt (Pass A/B/C), chuẩn WPM, và 2 cẩm nang chuyên sâu (`GUIDE_DOCUMENTARY_DIRECTING.md` với 7 nguyên tắc vàng chống công thức hóa và `GUIDE_VISUAL_STORYTELLING.md`). Sẵn sàng trình Owner duyệt trước khi bắt đầu `EPIC-017C`.
 - **2026-11-18:** Hoàn thành `EPIC-017A`: Xây dựng toàn bộ khung thư mục `propose/documentary-system/`, quy chuẩn 9 cổng kiểm định `QG-0`..`QG-8`, bộ 14 mẫu hồ sơ bàn giao, 4 mẫu luật ngách, cây mẫu video `_video-template/` và 2 kịch bản khởi tạo tự động `init_video.py` và `init_niche.py`. Kiểm thử tự động và `check_docs.py` đã vượt qua 100%. Sẵn sàng trình Owner duyệt trước khi bắt đầu `EPIC-017B`.
 
