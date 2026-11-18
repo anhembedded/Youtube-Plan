@@ -8,6 +8,7 @@
  "pictures": {
   "GRID": "VA-45_kangxi-scroll3-1979.5-colour-grid-2x2.jpg",
   "VA-01": "VA-01_kangxi-scroll3-1979.5-full-scroll-two-thirds-res.jpg",
+  "VA-01W": "VA-01_kangxi-scroll3-1979.5-full-scroll-half-res.jpg",
   "VA-03": "VA-03_kangxi-scroll3-1979.5-jinan-wall-detail-cm.jpg",
   "VA-04": "VA-04_kangxi-scroll3-1979.5-lacquer-box-and-roll.jpg",
   "VA-09": "VA-09_qianlong-scroll4-1984.16-umbrella-detail.jpg",
@@ -2703,7 +2704,7 @@
      "below_db": 20,
      "fade": 1.5,
      "from": 0,
-     "until": 14.75
+     "until": 14.35
     }
    ]
   },
@@ -2721,7 +2722,7 @@
        "w": 37500
       },
       {
-       "t": 8.95,
+       "t": 8.55,
        "x": 18749,
        "y": 952,
        "w": 37500
@@ -2736,7 +2737,7 @@
      "camera": "a",
      "span": [
       0,
-      9.4
+      9.0
      ],
      "backdrop": [
       10,
@@ -2748,7 +2749,7 @@
      "fx": "FX-21",
      "span": [
       1.0,
-      9.4
+      9.0
      ],
      "eyebrow": "Museum record",
      "title": "Southern Tour, Scroll Three",
@@ -2800,70 +2801,64 @@
        "w": 3387
       },
       {
-       "t": 17.63,
+       "t": 16.28,
        "x": 33733,
        "y": 952,
        "w": 3387
       },
       {
-       "t": 38.47,
+       "t": 35.52,
        "x": 31667,
        "y": 747,
        "w": 2267
       },
       {
-       "t": 62.51,
+       "t": 57.73,
        "x": 29067,
        "y": 952,
        "w": 3387
       },
       {
-       "t": 86.56,
+       "t": 79.93,
        "x": 26133,
        "y": 952,
        "w": 3387
       },
       {
-       "t": 107.4,
+       "t": 99.17,
        "x": 22933,
        "y": 933,
        "w": 2267
       },
       {
-       "t": 132.24,
+       "t": 122.12,
        "x": 20800,
        "y": 920,
        "w": 2267
       },
       {
-       "t": 156.29,
+       "t": 144.32,
        "x": 17333,
        "y": 952,
        "w": 3387
       },
       {
-       "t": 177.92,
+       "t": 164.3,
        "x": 14133,
        "y": 933,
        "w": 2533
       },
       {
-       "t": 200.37,
+       "t": 185.02,
        "x": 10933,
        "y": 952,
        "w": 3387
       },
       {
-       "t": 218.0,
+       "t": 222.03,
        "x": 8667,
        "y": 933,
        "w": 2667
-      },
-      {
-       "t": 240.44,
-       "x": 18749,
-       "y": 952,
-       "w": 37500
       }
      ],
      "ease": "curve"
@@ -2876,7 +2871,7 @@
      "camera": "a",
      "span": [
       0,
-      "end"
+      222.48
      ],
      "backdrop": [
       10,
@@ -2894,7 +2889,7 @@
      "top": 0.13,
      "span": [
       0.0,
-      "end"
+      222.48
      ],
      "camera": "a"
     }
@@ -2909,9 +2904,66 @@
      "below_db": 14,
      "fade": 3.0,
      "from": 0,
-     "until": 240.44
+     "until": 242.47
     }
    ]
+  },
+  {
+   "name": "SC-35",
+   "source": "Image: The Metropolitan Museum of Art · 1979.5a–d",
+   "cameras": {
+    "a": {
+     "picture": "VA-01W",
+     "keys": [
+      {
+       "t": 0.0,
+       "x": 6500,
+       "y": 700,
+       "w": 2000
+      },
+      {
+       "t": 20.44,
+       "x": 14062,
+       "y": 714,
+       "w": 28125
+      }
+     ]
+    }
+   },
+   "layers": [
+    {
+     "fx": "FX-02",
+     "picture": "VA-01W",
+     "camera": "a",
+     "span": [
+      0,
+      "end"
+     ],
+     "backdrop": [
+      10,
+      10,
+      10
+     ]
+    },
+    {
+     "fx": "FX-23",
+     "picture": "VA-01W",
+     "camera": "a",
+     "labels": [
+      "MOUNT TAI",
+      "JINAN"
+     ],
+     "top": 0.13,
+     "span": [
+      0,
+      "end"
+     ]
+    }
+   ],
+   "subtitle": {
+    "size": 24
+   },
+   "subtitles": false
   }
  ]
 }

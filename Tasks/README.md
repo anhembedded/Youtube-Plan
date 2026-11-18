@@ -12,6 +12,7 @@ Quy định tổ chức công việc (cấu trúc thư mục, quy tắc đặt I
 | [PRO-002](proposal/PRO-002.md) | Một hệ vận hành dự án cho mô hình trợ lý thực thi, owner định hướng và giám sát | ✅ Accepted | 2026-11-04 |
 | [PRO-003](proposal/PRO-003.md) | Bản sắc hình ảnh riêng của kênh Objects of Asia trong bộ công cụ dựng video | ✅ Accepted | 2026-11-15 |
 | [PRO-004](proposal/PRO-004.md) | Đánh giá và đề xuất bản sắc hình ảnh cho ngách AMN-13 (Where They Stood) | ✅ Accepted (trừ câu 4) | 2026-11-15 |
+| [PRO-005](proposal/PRO-005.md) | Cải thiện bộ công cụ vidkit sau lần dựng video dài đầu tiên (8 mục, hai đợt) | 🟡 Proposed | 2026-11-18 |
 
 ## Epics
 

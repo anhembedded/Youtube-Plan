@@ -24,6 +24,10 @@ project["composition"]["width"], project["composition"]["height"] = w, h
 project["name"] = project["name"] + "-low"
 project["output"] = "build"
 (out / "project.json").write_text(json.dumps(project, indent=2), encoding="utf-8")
-shutil.copy(here / "scenes.json", out / "scenes.json")
+scenes = json.loads((here / "scenes.json").read_text(encoding="utf-8"))
+for scene in scenes["scenes"]:    # the museum record card does not fit a small frame (its text has a floor in pixels): the draft leaves it out
+    if h < 1000:
+        scene["layers"] = [layer for layer in scene["layers"] if layer.get("fx") != "FX-21"]
+(out / "scenes.json").write_text(json.dumps(scenes, ensure_ascii=False, indent=1), encoding="utf-8")
 print(f"made {out} at {w} x {h}")
 print(f'build it:  .\\vidkit video-make "{out}" --repo "{repo}" --accept --workers 2 --accel fast')

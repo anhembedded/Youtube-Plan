@@ -57,10 +57,11 @@ The timecodes are **estimates** taken from the Vietnamese version, not measureme
 | SC-31 (A) | 8:24–8:39 | So when we look at a scroll like this, are we seeing history as it happened, or history as someone chose to preserve it? | chưa nguồn (q) |
 | SC-32 (A) | 8:39–8:48 | And what was left beyond the edge of the silk? | — |
 | SC-33 (A) | 8:48–8:56 | Objects of Asia. Another object. Another story. | — |
-| SC-34 (G) | 8:56–12:56 | ♪ | — |
+| SC-34 (G) | 8:56–12:36 | ♪ | — |
+| SC-35 (G) | 12:36–12:56 | ♪ | — |
 
-### Gallery (SC-34)
-After the sign-off, about four minutes without a voice (the length of the chosen music): the camera glides along the whole scroll from the title page to Mount Tai and ends on the whole 13.9 m, with the full-resolution picture (`VA-01`), a mini map, and music made for this part (see [11_GALLERY_MUSIC_BRIEF.md](../11_GALLERY_MUSIC_BRIEF.md)). Only the museum source line is on screen. The cell holds the music note `♪` (the caption convention for music) because the scene has no voice-over (owner, chat 2026-11-18).
+### Gallery (SC-34 and SC-35)
+After the sign-off, about four minutes without a voice (the length of the chosen music): the camera glides along the whole scroll from the title page to Mount Tai and ends on the whole 13.9 m, with the full-resolution picture (`VA-01`), a mini map, and music made for this part (see [11_GALLERY_MUSIC_BRIEF.md](../11_GALLERY_MUSIC_BRIEF.md)). Only the museum source line is on screen. The last 20 seconds (`SC-35`, the pull-back to the whole scroll) are a second scene only so that it can use the lighter half-resolution picture, which the renderer needs for the widest view. The cells hold the music note `♪` (the caption convention for music) because the scene has no voice-over (owner, chat 2026-11-18).
 
 ## 3. Voice notes
 - Calm, slow; one breath per line, a long pause after the lines of one or two words. Try first how the voice reads `Kangxi`, `Qianlong`, `Wang Hui`, `Jinan`, `Mount Tai`, `Humanities`.
