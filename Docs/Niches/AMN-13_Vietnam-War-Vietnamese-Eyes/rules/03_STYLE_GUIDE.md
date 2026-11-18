@@ -1,52 +1,78 @@
-# Tầng 0 — Quy chuẩn Phong cách Thị giác & Âm thanh (Niche Style Guide)
+# Tầng 0D — Quy chuẩn Phong cách Thị giác & Âm thanh (Visual & Audio Identity)
 
 - **Mã ngách:** `AMN-13`
 - **Tên ngách:** Where They Stood: Vietnam War (`vietnam-war-vietnamese-eyes`)
-- **Ngày ban hành:** 2026-11-18 (Cập nhật chuẩn hóa theo [D-141](../../../Decisions/D-141_three-process-8-layer-documentary-system.md))
+- **Ngày ban hành:** 2026-11-19 (Cập nhật một nhận diện chung và hai hướng triển khai hình/âm/giọng theo [D-142](../../../Decisions/D-142_amn13-two-content-axes-military-and-human-stories.md) và [D-141](../../../Decisions/D-141_three-process-8-layer-documentary-system.md))
 - **Hồ sơ gốc:** [`../Channel/Identity-and-Profile.md`](../Channel/Identity-and-Profile.md), [`../Channel/Editorial-and-Trust.md`](../Channel/Editorial-and-Trust.md), [`../Channel/Art/`](../Channel/Art/)
 
 ---
 
-## 1. Bản sắc Thị giác (Visual Identity — House Style)
+## 1. Nhận diện Thương hiệu Chung Toàn Kênh (Unified House Style)
 
-### Bảng màu Đồng Chiến Trận (Battlefield Bronze, `CH-8`, D-110)
-- **Màu nền chính (Background):** Nền than vi phim viễn chinh `#0F1216` hoặc xám khói thuốc súng `#14181E`.
-- **Màu nhấn thương hiệu (Accent Color):** Vàng đồng huy chương chiến trận `#D6A84E`.
-- **Màu chữ chính (Primary Text):** Trắng ngà giấy công vụ giải mật `#F2EFE6`.
-- **Màu chữ phụ & Tọa độ (Secondary Text):** Xám kim khí `#969BA3`.
-- **Màu cảnh báo & Tín hiệu giao tranh (Alert / Battle Line):** Đỏ thẫm tác chiến `#c0392b` hoặc `#8b0000`.
+Hai trục nội dung (*Military History* và *Human Stories*) **dùng chung một bản sắc thương hiệu duy nhất**, tuyệt đối không tách thành hai phong cách thị giác rời rạc ([D-142](../../../Decisions/D-142_amn13-two-content-axes-military-and-human-stories.md)):
 
-### Quy chuẩn Phân cảnh & Đồ họa Bản đồ (`CH-12`, D-022, D-108)
-- **Tỷ lệ khung hình:** `16:9` (1920x1080) chuẩn điện ảnh tài liệu.
-- **Bản đồ tác chiến 3 cấp:**
-  - Cấp 1: Toàn cảnh khu vực châu Á / Đông Nam Á.
-  - Cấp 2: Bình đồ chiến dịch (bờ biển, dải vĩ tuyến, tuyến đường vận tải).
-  - Cấp 3: Thực địa tác chiến (tọa độ tàu chiến, cứ điểm, hướng tiến quân).
-  - **Quy tắc biên giới bản đồ (D-022, D-108):** Vẽ đường biên giới đất liền quốc gia chính xác; không vẽ hoặc ghi tên Hoàng Sa, Trường Sa, không ghi tên vùng biển tranh chấp quốc tế.
-- **Thời lượng đứng hình tối đa:** Không để hình tư liệu đứng tĩnh quá 7.5 giây; sử dụng chuyển động lia máy chậm (Slow Scan), đẩy sâu (Ken Burns Push-in) vào chi tiết tài liệu.
+### 1.1. Bảng màu Đồng Chiến Trận (Battlefield Bronze, `CH-8`, [D-110](../../../Decisions/D-110_amn13-visual-and-technical-pack-properties.md))
+- **Màu nền chính (Background):** Nền than vi phim lưu trữ `#0F1216` hoặc xám khói trầm `#14181E`.
+- **Màu nhấn thương hiệu (Accent Color):** Vàng đồng lịch sử `#D6A84E`.
+- **Màu chữ chính (Primary Text):** Trắng ngà giấy hồ sơ cổ `#F2EFE6`.
+- **Màu chữ phụ & Chú thích (Secondary Text):** Xám kim khí `#969BA3`.
+- **Màu nhấn ranh giới / biến cố (Alert / Highlight):** Đỏ thẫm `#c0392b` hoặc `#8b0000`.
 
-### Phụ đề & Typography
-- Font tiêu đề và mốc thời gian: Font chữ có chân phong cách báo chí quân đội (như `Courier New` cho điện mật, `Cinzel` hoặc `Playfair Display` cho đề mục lớn).
-- Phụ đề: Font sans-serif rõ nét (`Be Vietnam Pro` hoặc `Inter`), kích thước `34px`, đáy màn hình `0.89` (tránh đè lên thanh tua thời gian của YouTube).
+### 1.2. Typography, Phụ đề & Trích dẫn Nguồn trên Hình
+- **Khung hình chuẩn:** `16:9` (`1920x1080`) chuẩn phim tài liệu điện ảnh (và `9:16` cho bản Shorts nhận diện).
+- **Typography lịch sử:** Font chữ có chân hoặc máy đánh chữ cổ điển cho thẻ hồ sơ, niên biểu và trích dẫn văn bản lưu trữ (`Courier New`, `Cinzel` hoặc `Playfair Display`).
+- **Phụ đề:** Font sans-serif rõ nét (`Be Vietnam Pro` hoặc `Inter`), kích thước `34px`, vị trí đáy màn hình `0.89`.
+- **Nhãn trích dẫn nguồn trên hình (`CH-9`):** Hiển thị nhất quán ở góc trên màn hình mỗi khi đưa tư liệu lưu trữ, hồ sơ hoặc ảnh gốc lên khung hình.
+- **Thời lượng đứng hình tối đa:** Không để khung hình tĩnh quá `7.5 giây`; sử dụng chuyển động máy quay chậm, điềm tĩnh (*Slow Scan*, *Ken Burns Push-in*).
 
 ---
 
-## 2. Chữ ký Âm thanh & Giọng đọc (Audio & Sound Signature)
+## 2. Hai Hướng Triển khai Thị giác theo Trục Nội dung (Visual Direction)
 
-### Thiết kế Hiệu ứng Âm thanh Chân thực (`CH-11`, D-100)
-- Âm thanh tự chế tác hoặc khai thác từ nguồn tư liệu thực tế:
-  - Tiếng gõ máy điện tín Morse thập niên 60 và tiếng máy in teletype nhận điện mật.
-  - Tiếng rè nhiễu sóng radio tần số cao VHF của máy thông tin liên lạc chiến thuật.
-  - Tiếng sóng biển đêm vỗ vào mạn tàu thép, tiếng gió biển gầm rít.
-  - Tiếng nhịp tim hoặc tiếng vang sonar chìm sâu dưới nước trong những thời khắc cân não.
+Trên nền tảng nhận diện *Battlefield Bronze* thống nhất, đạo diễn triển khai hệ thống chất liệu hình ảnh phù hợp với bản chất của từng dự án ([D-142](../../../Decisions/D-142_amn13-two-content-axes-military-and-human-stories.md)):
 
-### Âm nhạc Điện ảnh Chiến tranh
-- Nhạc nền sử dụng dàn dây trầm, cello đơn độc hoặc tiếng trống trận âm u (Distant War Drums), tạo cảm giác hồi hộp, nặng trĩu suy tư nhưng không ủy mị.
-- Nhạc nền giữ mức −22 dB đến −24 dB sau giọng đọc; tắt hoàn toàn nhạc trong những giây kịch tính để nhường chỗ cho âm thanh thực địa.
+| Hướng triển khai | Hệ thống chất liệu thị giác trọng tâm |
+| :--- | :--- |
+| **A. Military Documentary**<br>*(Phim Tài liệu Tác chiến & Chiến dịch)* | - Bản đồ tác chiến ba cấp (Toàn vùng $\rightarrow$ Bình đồ chiến dịch $\rightarrow$ Tọa độ thực địa; tuân thủ quy tắc biên giới [D-022](../../../Decisions/D-022_map-from-natural-earth.md), [D-108](../../../Decisions/D-108_amn13-maps-borders-and-zoom-in.md)).<br>- Sơ đồ vị trí, hướng di chuyển của các đơn vị và trục thời gian (*timeline*) chiến sự.<br>- Tài liệu quân sự, bức điện và báo cáo tình báo giải mật.<br>- Ảnh tư liệu phương tiện, khí tài, đơn vị và chiến trường.<br>- Đồ họa thể hiện tương quan lực lượng và địa hình tác chiến. |
+| **B. Human Documentary**<br>*(Phim Tài liệu Tiểu sử & Con người)* | - Ảnh chân dung lịch sử của nhân vật và những người liên quan.<br>- Thư từ cá nhân, nhật ký, hồ sơ hộ tịch, bản án, sổ bộ nhà tù và ảnh gia đình.<br>- Hình ảnh địa điểm, không gian sống, nơi giam cầm hoặc di tích lịch sử (cả ảnh tư liệu cũ lẫn hình quay hiện tại *contemporary footage*).<br>- Trục thời gian (*timeline*) các chặng đời và bước ngoặt số phận.<br>- Hiện vật cá nhân và dấu tích lịch sử còn lưu giữ. |
 
-### Giọng đọc & Tốc độ phát ngôn
-- Giọng đọc: Đĩnh đạc, trầm ấm, dứt khoát, điềm tĩnh như một nhân chứng lịch sử từng trải.
-- Tốc độ chuẩn:
-  - Tiếng Anh: 130 – 140 từ/phút (WPM).
-  - Tiếng Việt: 140 – 150 từ/phút (WPM).
-- Điểm rơi ngữ điệu: Ngắt nghỉ rõ ràng trước những mệnh lệnh tác chiến hoặc khi chuyển giao giữa hai góc nhìn chiến trường.
+> **Sự kết hợp tự nhiên (*Hybrid Visual Direction*):** Nhiều bộ phim sẽ kết hợp tự nhiên cả hai hệ thống. Ví dụ: một bộ phim về người lính có thể mở đầu bằng ảnh chân dung, thư từ gia đình và không gian làng quê (*Human Documentary*), sau đó chuyển sang bản đồ chiến dịch và tọa độ trận đánh nơi người lính ấy tham gia (*Military Documentary*).
+
+---
+
+## 3. Hai Hướng Triển khai Âm thanh (Audio Direction)
+
+Kênh giữ nguyên triết lý âm thanh tiết chế, có kiểm soát, không lạm dụng kịch tính giả tạo (`CH-11`, [D-100](../../../Decisions/D-100_amn13-sound-self-made.md), [D-142](../../../Decisions/D-142_amn13-two-content-axes-military-and-human-stories.md)). Không ép một bộ phim tiểu sử phải chèn tiếng điện đài Morse, radio VHF hay trống trận nếu bối cảnh câu chuyện không liên quan.
+
+### 3.1. Ma trận Sử dụng Chất liệu Âm thanh theo Loại Phim
+
+| Nhóm chất liệu âm thanh | Phim Tác chiến (*Military*) | Phim Con người (*Human*) |
+| :--- | :---: | :---: |
+| **Radio VHF, điện tín Morse, teletype, sonar** | **Phù hợp** | Chỉ dùng khi bối cảnh liên quan trực tiếp |
+| **Âm thanh cơ giới, tàu chiến, chiến trường** | **Phù hợp** | Chỉ dùng khi bối cảnh cần |
+| **Không khí nhà tù, đường phố, làng quê, gia đình** | Tùy dự án | **Phù hợp** |
+| **Khoảng lặng tự nhiên (*Silence*)** | **Phù hợp** | **Phù hợp** |
+| **Nhạc dây trầm, cello, âm hưởng trầm tư** | **Phù hợp** | **Phù hợp** |
+| **Âm thanh thiết kế (*Designed sound*)** | Dùng có kiểm soát | Dùng có kiểm soát |
+
+### 3.2. Nguyên tắc Trung thực của Âm thanh & Mức Âm lượng
+1. **Không đánh tráo âm thanh thiết kế thành bản ghi lịch sử ([D-142](../../../Decisions/D-142_amn13-two-content-axes-military-and-human-stories.md)):** Mọi âm thanh tái tạo/thiết kế (*designed sound*) chỉ đóng vai trò gợi không gian điện ảnh, tuyệt đối không được trình bày theo cách làm người xem nhầm tưởng đó là băng ghi âm lịch sử gốc tại hiện trường.
+2. **Mức âm lượng chuẩn ([D-135](../../../Decisions/D-135_all-channels-music-and-sfx-standard-levels.md), [D-138](../../../Decisions/D-138_all-channels-music-range-12-to-26.md)):** Nhạc nền giữ trong khoảng `12` đến `26 dB` dưới giọng đọc; tắt hoặc hạ sâu nhạc nền ở các khoảng lặng có sức nặng.
+
+---
+
+## 4. Chỉ dẫn Giọng đọc (Voice Direction)
+
+### 4.1. Bản sắc Giọng đọc Chung Toàn Kênh
+> *"Calm, authoritative, reflective, and emotionally grounded."*
+> *(Điềm tĩnh, đĩnh đạc, giàu suy ngẫm và có điểm tựa cảm xúc chân thực).*
+
+- **Nguyên tắc thể hiện ([D-142](../../../Decisions/D-142_amn13-two-content-axes-military-and-human-stories.md)):**
+  - Tuyệt đối **không biến người dẫn chuyện thành một nhân chứng giả**.
+  - **Không cố làm giọng kể xúc động hay kịch tính hơn mức mà tư liệu và câu chuyện thực tế cho phép**. Sức nặng cảm xúc phải tự toát ra từ sự thật lịch sử và hoàn cảnh của con người.
+
+### 4.2. Tốc độ & Nhịp độ Linh hoạt theo Loại Dự án
+- **Tốc độ chuẩn tham chiếu:** Tiếng Anh `130–140 từ/phút (WPM)` · Tiếng Việt `140–150 từ/phút (WPM)`.
+- **Không áp dụng như một ngưỡng bắt buộc cứng:**
+  - *Với phim về một chiến dịch phức tạp:* Có thể điều chỉnh tốc độ chậm rãi, ngắt nhịp rõ ở các mốc tọa độ, phiên hiệu đơn vị và bản đồ để người xem kịp theo dõi dữ kiện.
+  - *Với phim tiểu sử và số phận con người:* Nhịp kể tự nhiên, mềm mại hơn, dành không gian cho những khoảng lặng sau lời chứng, biến cố hoặc sự chuyển biến tâm lý và hoàn cảnh của nhân vật.

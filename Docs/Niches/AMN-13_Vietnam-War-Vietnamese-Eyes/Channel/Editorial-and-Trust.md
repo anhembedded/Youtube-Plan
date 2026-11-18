@@ -3,71 +3,76 @@
 
 | Trường | Giá trị |
 | :--- | :--- |
-| **Phiên bản** | 1.0 (2026-11-15: Chuẩn hóa hệ thống tiêu chuẩn kênh chính thức sau phê duyệt của owner [D-110](../../../Decisions/D-110_amn13-visual-and-technical-pack-properties.md)) |
+| **Phiên bản** | 1.1 (2026-11-19: Cập nhật định hướng hai trục nội dung ngang hàng, hai hệ thống kể chuyện và phân loại AX theo [D-142](../../../Decisions/D-142_amn13-two-content-axes-military-and-human-stories.md)) · 1.0 (2026-11-15: Chuẩn hóa theo [D-110](../../../Decisions/D-110_amn13-visual-and-technical-pack-properties.md)) |
 | **Trạng thái** | **Chính thức (Official)** — Tiêu chuẩn bắt buộc cho mọi kịch bản và bản dựng video của kênh |
 | **Ngách** | [AMN-13 — Vietnam War, Vietnamese Eyes](../Niche.md) |
-| **Quyết định cơ sở** | [D-088](../../../Decisions/D-088_amn13-start-shorts-long-form-main.md), [D-091](../../../Decisions/D-091_amn13-topics-open-neutral-sourcing.md), [D-094](../../../Decisions/D-094_amn13-story-not-data-lecture.md), [D-095](../../../Decisions/D-095_amn13-story-begins-where-vietnamese-stood.md), [D-097](../../../Decisions/D-097_amn13-vietnamese-images-risk-accepted.md), [D-098](../../../Decisions/D-098_amn13-cinematic-historical-prose.md), [D-099](../../../Decisions/D-099_amn13-put-the-audience-in-the-moment.md), [D-100](../../../Decisions/D-100_amn13-sound-self-made.md), [D-108](../../../Decisions/D-108_amn13-maps-borders-and-zoom-in.md), [D-110](../../../Decisions/D-110_amn13-visual-and-technical-pack-properties.md) |
+| **Luật Tầng 0 chi tiết** | [`00_PROJECT_CONSTITUTION.md`](../rules/00_PROJECT_CONSTITUTION.md), [`01_EDITORIAL_RULES.md`](../rules/01_EDITORIAL_RULES.md), [`02_EVIDENCE_RULES.md`](../rules/02_EVIDENCE_RULES.md), [`03_STYLE_GUIDE.md`](../rules/03_STYLE_GUIDE.md) |
+| **Quyết định cơ sở** | [D-088](../../../Decisions/D-088_amn13-start-shorts-long-form-main.md), [D-091](../../../Decisions/D-091_amn13-topics-open-neutral-sourcing.md), [D-094](../../../Decisions/D-094_amn13-story-not-data-lecture.md), [D-095](../../../Decisions/D-095_amn13-story-begins-where-vietnamese-stood.md), [D-097](../../../Decisions/D-097_amn13-vietnamese-images-risk-accepted.md), [D-098](../../../Decisions/D-098_amn13-cinematic-historical-prose.md), [D-099](../../../Decisions/D-099_amn13-put-the-audience-in-the-moment.md), [D-100](../../../Decisions/D-100_amn13-sound-self-made.md), [D-108](../../../Decisions/D-108_amn13-maps-borders-and-zoom-in.md), [D-110](../../../Decisions/D-110_amn13-visual-and-technical-pack-properties.md), [D-141](../../../Decisions/D-141_three-process-8-layer-documentary-system.md), [D-142](../../../Decisions/D-142_amn13-two-content-axes-military-and-human-stories.md) |
 
 ---
 
 ## 1. Sổ Quy Chuẩn Biên Tập & Kỹ Thuật Chính Thức (`CH-6` đến `CH-12`)
 
-### 1.1. CH-6 — Định vị Kênh & Bộ lọc Đề tài (Positioning & Sourcing Filter)
-- **Định vị cốt lõi:** *"The Vietnam War, told from where they stood."* — Kể lại các sự kiện chiến sự lớn từ góc nhìn thực địa của người Việt Nam, đối chiếu chặt chẽ với hồ sơ giải mật của Hoa Kỳ ([D-095](../../../Decisions/D-095_amn13-story-begins-where-vietnamese-stood.md)).
-- **Tiêu chuẩn dữ liệu 2 nguồn độc lập:** Mỗi sự kiện lịch sử bắt buộc đối chiếu tối thiểu 2 nguồn độc lập:
-  1. Nguồn giải mật của Chính phủ Hoa Kỳ (NARA, NHHC, NSA, MACV, Lầu Năm Góc).
-  2. Nguồn tài liệu chính thức hoặc nhân chứng lịch sử phía Việt Nam (TTXVN, Viện Lịch sử Quân sự, nhật ký chiến trường, hồi ký chỉ huy).
-- **Tính trung lập nghiêm ngặt ([D-091](../../../Decisions/D-091_amn13-topics-open-neutral-sourcing.md)):** Kênh mở cho mọi chủ đề; không tuyên truyền một chiều, không đưa ra phán xét đạo đức thay cho khán giả, không suy đoán động cơ hay nội tâm của các nhà lãnh đạo chính trị khi tài liệu không ghi chép.
+### 1.1. CH-6 — Định vị Kênh, Hai Trục Nội dung & Hệ thống Nguồn Đa phương (Positioning & Content Axes)
+- **Định vị cốt lõi:** *"The Vietnam War, told from where they stood."* ([D-095](../../../Decisions/D-095_amn13-story-begins-where-vietnamese-stood.md)).
+- **Tuyên ngôn biên tập ([D-142](../../../Decisions/D-142_amn13-two-content-axes-military-and-human-stories.md)):**
+  > *"We tell the story of the war, and the stories of the people who lived through it. We examine military operations, decisions, and consequences, while also exploring the lives, choices, and experiences of the people caught within the conflict. Both are essential to understanding the war."*
+- **Hai trục nội dung ngang hàng ([D-142](../../../Decisions/D-142_amn13-two-content-axes-military-and-human-stories.md)):**
+  1. **Military History & Operations:** Trận đánh, chiến dịch, hoạt động quân sự, tình báo, chiến thuật, quyết định chỉ huy, hậu cần và diễn biến chiến trường (đồng thời làm rõ con người, quyết định và cái giá phải trả).
+  2. **People & Human Experiences:** Tiểu sử nhân vật, người lính, dân thường, tù nhân, gia đình, lựa chọn, mất mát, số phận cá nhân và ký ức chiến tranh (đồng thời giải thích bối cảnh quân sự, chính trị và xã hội đã tạo nên cuộc đời nhân vật).
+- **Hệ thống nguồn đa phương & Truy nguyên gốc:** Phân loại mọi dữ kiện theo 4 mã `F / I / H / U` kèm đánh giá loại nguồn và xuất xứ nguồn ([`02_EVIDENCE_RULES.md`](../rules/02_EVIDENCE_RULES.md)). Khai thác và đối chiếu chéo từ nhiều hệ thống nguồn tùy đề tài (Việt Nam, Hoa Kỳ, Pháp, các quốc gia liên quan, cơ quan lưu trữ dân sự/nhà tù, lời chứng cựu binh/tù nhân/gia đình, nghiên cứu học thuật độc lập); đánh giá theo chất lượng và khả năng kiểm chứng chứ không cào bằng số lượng nguồn cơ học.
+- **Tính trung lập nghiêm ngặt ([D-091](../../../Decisions/D-091_amn13-topics-open-neutral-sourcing.md)):** Không tuyên truyền một chiều, không phán xét đạo đức thay cho khán giả, không suy diễn tâm lý nhân vật khi tư liệu không ghi chép.
 
-### 1.2. CH-7 — Lưỡi dao Biên tập: Con người trong Thời khắc Lịch sử
-- **Quy tắc vàng ([D-099](../../../Decisions/D-099_amn13-put-the-audience-in-the-moment.md)):** *"Đừng kể cho khán giả điều đã xảy ra. Hãy đặt họ vào khoảnh khắc mà chưa ai biết điều gì sắp xảy ra."*
-- **Loại bỏ bài giảng số liệu khô khan ([D-094](../../../Decisions/D-094_amn13-story-not-data-lecture.md)):** Tuyệt đối không đọc danh sách số liệu thương vong, biên chế hay mệnh lệnh hành chính khô khan. Mọi số liệu phải phục vụ cho bối cảnh con người: tầm nhìn của người lính bị giới hạn thế nào, áp lực thời gian ra sao, và những tín hiệu radar/điện đài mập mờ tại hiện trường.
-- **Văn phong lịch sử điện ảnh ([D-098](../../../Decisions/D-098_amn13-cinematic-historical-prose.md)):** Viết ở thì hiện tại; câu văn có nhịp điệu, hình ảnh và tương phản; người kể chuyện bình tĩnh, trang trọng, tự tin và kiềm chế; không phóng đại kịch tính gượng ép.
+### 1.2. CH-7 — Lưỡi dao Biên tập & Hai Hệ thống Kể chuyện
+- **Năm nguyên tắc biên tập phục vụ cả hai trục ([`01_EDITORIAL_RULES.md`](../rules/01_EDITORIAL_RULES.md), [D-142](../../../Decisions/D-142_amn13-two-content-axes-military-and-human-stories.md)):**
+  1. *Begin Where They Stood ([D-095](../../../Decisions/D-095_amn13-story-begins-where-vietnamese-stood.md)):* Phim chiến dịch bắt đầu từ thực địa và những gì người trong cuộc biết; phim tiểu sử bắt đầu từ môi trường sống và hoàn cảnh thực tế của nhân vật.
+  2. *Historical Perspective, Not Hindsight ([D-099](../../../Decisions/D-099_amn13-put-the-audience-in-the-moment.md)):* Đặt người xem vào hoàn cảnh lịch sử đương thời. Phim trận đánh tận dụng *real-time tension*; phim tiểu sử đi theo các bước ngoặt cuộc đời mà không ép cả cuộc đời thành chuỗi thời khắc nghẹt thở.
+  3. *Human Consequences ([D-094](../../../Decisions/D-094_amn13-story-not-data-lecture.md)):* Cầu nối giữa hai trục — trận đánh gắn với sinh mạng và hệ quả con người; tiểu sử gắn với bối cảnh lịch sử tạo ra lựa chọn.
+  4. *Cinematic Historical Prose ([D-098](../../../Decisions/D-098_amn13-cinematic-historical-prose.md)):* Nhịp văn linh hoạt — nhanh và sắc gọn khi giao tranh, hoặc chậm, trầm và giàu suy ngẫm khi kể về một người tù hay một phận người. Giọng đọc chung: *"Calm, authoritative, reflective, and emotionally grounded."*
+  5. *Evidence-Based Multi-perspective ([D-091](../../../Decisions/D-091_amn13-topics-open-neutral-sourcing.md)):* Đối chiếu đa chiều dựa trên trọng lượng và khả năng kiểm chứng của nguồn.
+- **Hai hệ thống kỹ thuật kể chuyện:** **Military Documentary Storytelling** và **Human Storytelling** (chi tiết tại [`01_EDITORIAL_RULES.md` §2](../rules/01_EDITORIAL_RULES.md)).
 
-### 1.3. CH-8 — Bản sắc Thị giác & Kiểu dựng (Visual House Style — D-110)
+### 1.3. CH-8 — Bản sắc Thị giác & Kiểu dựng (Visual House Style — D-110, D-142)
 - **Khung hình chuẩn:** 16:9 Landscape (`1920x1080`), safe zone `150`–`1770px`.
-- **Bảng màu Đồng Chiến Trận (Weathered Military Brass):**
+- **Bảng màu Đồng Chiến Trận (Battlefield Bronze — dùng chung toàn kênh):**
   - Nền (`background`): Than vi phim hồ sơ lưu trữ `(15, 18, 22)` `#0F1216`.
   - Chữ chính (`text`): Trắng ngà tài liệu cổ `(242, 239, 230)` `#F2EFE6`.
-  - Màu nhấn (`accent`): Vàng đồng la bàn & huân chương `(214, 168, 78)` `#D6A84E` dùng cho từ karaoke và nhãn dossier.
+  - Màu nhấn (`accent`): Vàng đồng lịch sử `(214, 168, 78)` `#D6A84E` dùng cho từ karaoke và nhãn dossier.
   - Viền & hộp (`stroke`): Đen sâu `(12, 14, 18)` `#0C0E12`.
 - **Phụ đề điện ảnh:** Kích thước `size: 34`, vị trí đáy `bottom: 0.89`, tối đa `68 ký tự/dòng`, karaoke highlight theo từ đang đọc.
-- **Đạo đức tư liệu ảnh:** 100% hình ảnh là ảnh chụp thực tế hoặc tài liệu giải mật nguyên bản. Tuyệt đối không dùng hình AI tạo sinh để giả dạng ảnh tư liệu ([D-097](../../../Decisions/D-097_amn13-vietnamese-images-risk-accepted.md)).
-- **Giới hạn đứng hình (`lint.still_seconds`):** Cho phép giữ ảnh tĩnh/hải đồ tối đa `7.5 giây` để khán giả quan sát chi tiết; sàn độ tối (`luma_floor`) đặt ở `18.0` cho phép các cảnh đêm tối.
+- **5 nhóm chất liệu hình ảnh & âm thanh hợp lệ ([`02_EVIDENCE_RULES.md` §4.1](../rules/02_EVIDENCE_RULES.md), [D-097](../../../Decisions/D-097_amn13-vietnamese-images-risk-accepted.md), [D-142](../../../Decisions/D-142_amn13-two-content-axes-military-and-human-stories.md)):** Tuyệt đối cấm dùng công cụ tạo sinh để giả dạng ảnh tư liệu lịch sử. Phân biệt minh bạch 5 nhóm chất liệu: *Archival material* (ảnh chiến trường, chân dung, hồ sơ gốc), *Historical visualization* (bản đồ, timeline, sơ đồ), *Explanatory visual* (đồ họa cấu trúc nhà tù, địa lý), *Contemporary footage* (hình quay hiện tại tại Côn Đảo, di tích lịch sử) và *Designed sound* (âm thanh thiết kế có kiểm soát).
+- **Giới hạn đứng hình (`lint.still_seconds`):** Tối đa `7.5 giây`; sàn độ tối (`luma_floor`) đặt ở `18.0`.
 
 ### 1.4. CH-9 — Dấu hiệu Tin cậy (Trust Signals) & Nhãn Lưu trữ
-1. **Dòng trích nguồn lưu trữ góc trên (`source_y = 56`):** Hiển thị rõ mã hồ sơ quốc gia, ví dụ: `PRIMARY SOURCE: US NAVAL HISTORICAL CENTER • NHHC USN-711523 • 2 AUG 1964`.
-2. **Hồ sơ giải mật hai lớp:** Ở các đoạn so sánh, hiển thị song song trích đoạn báo cáo tác chiến nguyên bản (Hải quân Mỹ vs Nhật ký chiến đấu Việt Nam).
-3. **C2PA & Minh bạch:** Xuất video với `c2pa = 0` (tệp sạch không bị gắn nhãn sai); phần mô tả video dẫn link công khai tới NARA / TTXVN.
-4. **Bình luận ghim:** Nêu danh mục tài liệu đối chiếu và tiếp nhận đính chính lịch sử văn minh.
+1. **Dòng trích nguồn lưu trữ góc trên (`source_y = 56`):** Hiển thị rõ mã hồ sơ và cơ quan lưu trữ trực tiếp trên khung hình.
+2. **Hồ sơ đối chiếu song song:** Hiển thị trích đoạn văn bản lưu trữ, hồ sơ nhà tù hoặc lời chứng để người xem tự kiểm chứng.
+3. **C2PA & Minh bạch:** Xuất video với `c2pa = 0`; phần mô tả video và bình luận ghim dẫn danh mục tài liệu nghiên cứu tham khảo.
 
-### 1.5. CH-10 — Bộ 10 Nguyên tắc Trải nghiệm Khán giả Video dài (`AX-1` đến `AX-10`)
-Tối ưu hóa thời lượng giữ chân để đạt mốc **8.000 giờ xem** bật kiếm tiền ([D-088](../../../Decisions/D-088_amn13-start-shorts-long-form-main.md)):
-- **AX-1 (Hook thời khắc 3s đầu):** Mở màn bằng một tín hiệu hiện trường hoặc câu hỏi sinh tử tại tọa độ cụ thể.
-- **AX-2 (Đảo góc nhìn luân phiên):** Cứ mỗi 90–120 giây đảo từ góc nhìn chiến hạm Mỹ sang góc nhìn xuồng phóng lôi/kháng chiến Việt Nam để duy trì sự khách quan.
-- **AX-3 (Không kết thúc sớm):** Giữ câu hỏi then chốt (sự thật đằng sau phát đạn đầu tiên) đến 80% thời lượng video.
-- **AX-4 (Khoảng lặng kịch tính):** Tận dụng nhịp nghỉ giọng đọc (`sentence_gap: 0.55s`, `scene_gap: 1.15s`) sau những câu khẳng định mang tính bước ngoặt.
-- **AX-5 (Bản đồ zoom thực địa):** Bản đồ luôn đưa người xem từ góc nhìn toàn cảnh châu Á hạ cánh xuống đúng tọa độ thực địa ([D-108](../../../Decisions/D-108_amn13-maps-borders-and-zoom-in.md)).
-- **AX-6 (Tôn trọng sự thật chưa rõ):** Chỗ nào hồ sơ hai phía mâu thuẫn hoặc chưa giải mật trọn vẹn, người kể nói rõ: *"Hồ sơ đến nay vẫn để ngỏ..."*.
-- **AX-7 (Nhịp thở con người):** Nhắc tên nhân vật thực tế (thuyền trưởng Herrick, thuyền trưởng Lê Tri Thao, phi công James Stockdale), không coi con người là số hiệu vô danh.
-- **AX-8 (Tập trung thị giác):** Không chạy hiệu ứng lia giật gân; chuyển cảnh tan biến lịch sử mượt mà (`FX-11`, 0.6s).
-- **AX-9 (Nhạc nền chìm sâu):** Âm lượng nhạc và tạp âm luôn thấp hơn giọng đọc tối thiểu 24–28 dB (`bed_below_db: [24.0, 28.0]`).
-- **AX-10 (Đúc kết cảnh cuối):** Kết thúc bằng câu hỏi gợi suy ngẫm về giá trị hòa bình và bài học lịch sử, không kích động thù hận.
+### 1.5. CH-10 — Bộ 10 Nguyên tắc Trải nghiệm Khán giả Video dài (`AX-1` đến `AX-10`, D-142)
+Được phân loại thành **Universal Standards**, **Military Storytelling Techniques** và **Human Storytelling Techniques** ([`01_EDITORIAL_RULES.md` §3](../rules/01_EDITORIAL_RULES.md)):
+- **AX-1 (Hook 30s đầu):** Tình huống chiến trường/quyết định quân sự (*Military*) hoặc khoảnh khắc đời người/biến cố/câu hỏi số phận (*Human*).
+- **AX-2 (Đổi góc nhìn):** Luân chuyển giữa các lực lượng tham chiến (*Military*) hoặc giữa nhân vật, nhân chứng, hồ sơ và cộng đồng (*Human*) khi mạch chuyện cần. *(Lưu ý: Mốc 90–120 giây là hướng dẫn tham khảo, không phải luật đếm giây cứng nhắc).*
+- **AX-3 (Bản đồ 3 cấp & Câu hỏi trung tâm):** Giữ câu hỏi trung tâm xuyên suốt; dùng bản đồ 3 cấp khi định vị chiến dịch (*Military*) hoặc khi địa lý là yếu tố quan trọng của cuộc đời (*Human*).
+- **AX-4 & AX-5 (Khoảng lặng có sức nặng):** Đặt nhịp nghỉ (`sentence_gap: 0.55s`, `scene_gap: 1.15s` hoặc khoảng lặng tự nhiên) sau giao tranh/biến cố (*Military*) hoặc sau lời chứng/mất mát/phát hiện tư liệu (*Human*).
+- **AX-6 (Tôn trọng sự thật chưa rõ):** Minh bạch những điểm hồ sơ còn bỏ ngỏ hoặc có nhiều dị bản.
+- **AX-7 (Nhịp thở con người):** Con người có tên tuổi, danh tính và hoàn cảnh cụ thể, không bị biến thành số hiệu vô danh hay hình tượng một chiều.
+- **AX-8 (Tập trung thị giác):** Chuyển cảnh điềm tĩnh (`FX-11`, 0.6s), không giật gân.
+- **AX-9 (Nhạc nền tiết chế):** Nhạc nền và âm thanh môi trường luôn nằm dưới giọng đọc (`12` đến `26 dB`, [D-138](../../../Decisions/D-138_all-channels-music-range-12-to-26.md)).
+- **AX-10 (Đúc kết nhân văn):** Hệ quả chiến tranh và cái giá của quyết định quân sự (*Military*), hoặc số phận, ký ức và cách con người sống cùng quá khứ (*Human*).
 
-### 1.6. CH-11 — Chữ ký Âm thanh (Sound Signature — D-100)
-- Kênh sử dụng âm thanh tự dựng (không dùng thư viện đại trà):
-  - Tiếng gõ máy điện tín / teletype truyền tin mật thập niên 60.
-  - Tiếng gió biển rì rào đêm tối và tiếng rẽ sóng của thân tàu tuần tiễu.
-  - Tiếng tín hiệu màn quét radar / sonar chìm.
-  - Tiếng rè thoại vô tuyến VHF đặc trưng giữa chiến hạm và máy bay.
+### 1.6. CH-11 — Chữ ký Âm thanh (Sound Signature — D-100, D-142)
+- Triển khai theo ma trận âm thanh tại [`03_STYLE_GUIDE.md` §3](../rules/03_STYLE_GUIDE.md):
+  - *Phim tác chiến:* Phù hợp với tiếng điện tín Morse, teletype, radio VHF, sóng biển, sonar, cơ giới chiến trường.
+  - *Phim tiểu sử / con người:* Phù hợp với không khí không gian sống, nhà tù, đường phố, làng quê, gia đình; chỉ dùng âm thanh quân sự khi bối cảnh trực tiếp liên quan.
+  - *Dùng chung cả hai trục:* Khoảng lặng tự nhiên, nhạc dây trầm/cello, âm thanh thiết kế có kiểm soát (không làm người xem nhầm là băng ghi âm lịch sử gốc).
 
-### 1.7. CH-12 — Bản đồ Tác chiến Chuẩn hóa (D-108)
+### 1.7. CH-12 — Bản đồ Lịch sử & Tác chiến Chuẩn hóa (D-022, D-108)
 - Vẽ rõ đường biên giới đất liền giữa các quốc gia (`admin_0_boundary_lines_land`, Natural Earth).
-- Mở màn phân đoạn địa lý bằng hiệu ứng zoom 3 cấp: Châu Á -> Việt Nam -> Vịnh Bắc Bộ / Chiến trường thực địa (`maps_zoom.py`).
-- Giữ nguyên giới hạn an toàn [D-022](../../../Decisions/D-022_map-from-natural-earth.md): Không ghi tên biển, không vẽ hay chú thích Hoàng Sa, Trường Sa để tránh rủi ro tranh chấp lãnh thổ trên nền tảng quốc tế.
+- Hỗ trợ zoom 3 cấp từ khu vực châu Á xuống bình đồ và tọa độ thực địa khi dự án cần làm rõ yếu tố địa lý.
+- Giữ nguyên giới hạn an toàn [D-022](../../../Decisions/D-022_map-from-natural-earth.md): Không ghi tên biển, không vẽ hay chú thích Hoàng Sa, Trường Sa.
 
 ---
 
-## 2. Áp dụng vào Quy trình Sản xuất & Kiểm định Kỹ thuật
-- Mọi kịch bản (`S-2`) của AMN-13 phải được đối chiếu với `CH-6`, `CH-7`, `CH-10` trong quá trình `documentary-script-review`.
+## 2. Áp dụng vào Quy trình Sản xuất 8 Tầng & Kiểm định Kỹ thuật
+- Cả hai trục nội dung vận hành trên cùng quy trình 8 tầng ([D-141](../../../Decisions/D-141_three-process-8-layer-documentary-system.md)): nhận diện trục nội dung tại `01_EDITORIAL_DIRECTION.md`, chọn hệ thống kể chuyện và hình/âm tại `03_DIRECTOR_BLUEPRINT.md`, và nghiệm thu qua 3 cổng Human Gate theo tiêu chí tương ứng tại [`00_PROJECT_CONSTITUTION.md` §3.5](../rules/00_PROJECT_CONSTITUTION.md).
 - Mọi bản dựng video (`produce/`) của AMN-13 phải chạy qua `python -m vidkit video-check` và tuân thủ các ngưỡng `pack.json` đã phê duyệt tại `CH-8`.
