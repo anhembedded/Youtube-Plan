@@ -1,49 +1,124 @@
-# Publishing Package (Publish-Pack) — The Southern Tour Scrolls (Long Format 16:9, `VP-009_en_long`)
+# Gói đăng tải (Publish-Pack) — Video dài tiếng Anh: cuộn Nam tuần của Khang Hy (`AMN-8`, `VP-010_en`)
 
-| Property | Value | Control Note |
+| Thuộc tính | Giá trị | Ghi chú kiểm soát |
 | :--- | :--- | :--- |
-| **Video ID** | `VP-009_en_long` | Full documentary 16:9 English version (`D-111`, `D-127`) |
-| **Primary Objects** | Met `1979.5a–d` (Kangxi Scroll 3), `1984.16a–c` (Qianlong Scroll 4), `1988.350a–d` (Qianlong Scroll 6) | Public domain collection, The Metropolitan Museum of Art (`SRC-402`, `D-014`) |
-| **Script** | [05_SCRIPT.md](../05_SCRIPT.md) | Facts traceable to `02_SOURCE_DOSSIER.md` |
-| **Video File (`.mp4`)** | `produce/VP-009_en_long/build/southern-tour-scrolls-2026-en-long.mp4` | 1920×1080 horizontal 16:9, audio -14 LUFS (`D-056`) |
-| **Subtitles (`.srt`)** | `clips/long/subtitles_en_long.srt` | Full English subtitles (`AX-10`) |
-| **Thumbnail 16:9** | Golden umbrella detail on the Yellow River section | Standard 16:9 YouTube cover |
-| **Quality Gate** | `QG-8` — 🔴 **HUMAN GATE 3 (Final Acceptance & Release)** | Requires Owner review before public posting |
+| **Video ID** | `VP-010_en` | Video dài 16:9 tiếng Anh, gần 12 phút (khoảng 8 phút lời đọc, sau đó khoảng 4 phút chiêm ngưỡng cuộn tranh với nhạc, không lời), `D-104`, `D-127` |
+| **Kịch bản** | [05_SCRIPT.md](../05_SCRIPT.md) | Dữ kiện truy về [Facts.md](../../../Facts.md) (F-01 đến F-67) |
+| **Hiện vật chính** | Met `1979.5a–d` (Khang Hy, cuộn 3), `1984.16a–c` và `1988.350a–d` (Càn Long, cuộn 4 và 6) | Ảnh miền công cộng của bảo tàng (`SRC-402`, `D-014`) |
+| **File video (`.mp4`)** | `produce/VP-010_en/build/southern-tour-scrolls-2026-long-en.mp4`, bản dựng `--quality final` | 1920×1080, dựng cục bộ (`D-056`). **Chưa khóa:** bản đăng phải là bản owner đã nghiệm thu; sha256 ghi ở `build-manifest*.json` và `Results.md` sau khi dựng bản cuối |
+| **File phụ đề (`.srt`)** | `produce/VP-010_en/build/southern-tour-scrolls-2026-long-en.srt` | Cho người xem tắt tiếng và nghe tên riêng lạ vẫn hiểu (`AX-10`, `SRC-206`) |
+| **Ảnh bìa 16:9** | [`images/VA-49_thumbnail-long-en-16x9.jpg`](../../../images/VA-49_thumbnail-long-en-16x9.jpg) (1280 × 720, dưới 2 MB; lọng vàng khoanh tròn trên tường thành Tế Nam, chữ `WHO IS UNDER THE GOLDEN UMBRELLA?`, dòng nhỏ `A 14-METER SILK SCROLL · 1689`) | `AX-1`, `SRC-204`; chờ owner duyệt |
+| **Quy tắc AX trên điện thoại** | Title: ý chính trong 50 đến 60 ký tự đầu (`AX-1`, `AX-7`); mô tả mở bằng câu tóm tắt rồi mốc chương rồi khối minh bạch (`D-033`, `AX-8`); bình luận ghim 2 đoạn (`AX-9`, `AX-8`) | Chữ trên ảnh bìa nằm ở nửa trái, ngoài vùng hiển thị thời lượng ở góc phải dưới |
+
+**Nền tảng của bản này:** YouTube (video dài, mục 1). Chiến lược xác nhận có YouTube Shorts và Facebook Reels cho bản ngắn (`D-046`); chưa có quyết định đăng video dài lên Facebook hay nơi nào khác, nên mục này không soạn. Muốn thêm nền tảng thì owner quyết định.
+
+**Khác với các video trước (để đọc số liệu, `PM-9`):** đây là video dài đầu tiên của kênh (16:9, gần 12 phút, có đoạn 4 phút không lời); giọng đọc như bản Short tiếng Anh; ảnh bìa, tiêu đề và mô tả khác kiểu Shorts. Nhiều thứ đổi cùng lúc nên số đo chỉ so sánh thô.
 
 ---
 
-## 1. YouTube 16:9 (`YouTube Studio > Create > Upload videos`)
+## 0. Bảng đối chiếu nội bộ cho bình luận nguồn (`D-053`, `AX-8`, `CH-9` — KHÔNG copy mã `F-n` / `SRC-n` để đăng)
+Đoạn 2 của bình luận ghim (§1.5) viết tên đầy đủ của nguồn để người xem tự kiểm; mã nội bộ chỉ nằm ở bảng này.
 
-### 1.1. Title Candidates
-- **Option 1 (Recommended):** The Emperor's Secret in 14 Meters of Silk: The 1689 Southern Tour
-- **Option 2:** Propaganda Painted on Silk: The Hidden Politics of Qing Imperial Scrolls
-- **Option 3:** Decoding the 14-Meter Silk Scrolls of Kangxi and Qianlong | Objects of Asia
+| Dòng trong bình luận | F-n của kịch bản | Tên nguồn đầy đủ và mã nội bộ |
+| :--- | :--- | :--- |
+| What the records say: the Met lists scroll three as by Wang Hui, datable to 1698, ink and color on silk, 67.9 × 1393.8 cm, and holds two Qianlong scrolls as well | F-01, F-34 | The Metropolitan Museum of Art, 1979.5a–d, 1984.16a–c, 1988.350a–d (`SRC-402`) |
+| What the records say: the 1689 tour was the emperor's second, a journey of about two thousand miles and 72 days; the scroll shows thirty miles of it, from Jinan to Mount Tai | F-10, F-40, F-42 | Meredith Hindley, "Imperial Scrolls of China", *Humanities* (NEH), Nov–Dec 2009 (`SRC-406`) |
+| What the records say: Wang Hui did not travel with the emperor, so the scenes were built from court diaries, maps and the accounts of those who went | F-41, F-43 | same article (`SRC-406`) |
+| What the records say: Kangxi chose Wang Hui to direct a set of twelve scrolls over about eight years; full-size sketches on paper went to the emperor first, and silk and mineral colors were issued only after approval | F-13, F-15, F-37 | Metropolitan Museum and Columbia University, "Recording the Grandeur of the Qing" (`SRC-403`, `SRC-404`) |
+| What the records say: a scholar writes that a team of painters probably made most of the set, and that Kangxi did not actually perform a sacrifice on Mount Tai | F-14, F-17 | same project (`SRC-403`) |
+| What the records say: the set was kept in a storeroom for maps and imperial portraits and was never shown to the public | F-19, F-66 | same project and the NEH article (`SRC-403`, `SRC-406`) |
+| What we don't know: who the other painters were, how many people saw the scrolls, and what the court intended beyond what scholars infer | giới hạn của nguồn (F-04, F-14) | same project (`SRC-403`) |
 
-### 1.2. Video Description
+Dữ kiện F-n có nói trong lời đọc mà không vào bình luận: F-30, F-31, F-36 (bộ Càn Long, cháu nội Khang Hy) và F-67 (cách đọc của Maxwell Hearn): đã nằm ở ghi chú hiện vật của Met và ở mô tả; lời của Hearn gắn tên ông trong video, không đưa vào bình luận để bình luận ngắn.
+
+---
+
+## 1. YouTube (`YouTube Studio > Create > Upload videos`)
+
+### 1.1. Title (≤ 70 ký tự, ý chính trong 50 đến 60 ký tự đầu, căn cứ `AX-1` và `AX-7`, copy-paste)
+- **Phương án 1 (`AX-1`, khớp ảnh bìa và câu mở đầu):**
 ```text
-In 1689, Emperor Kangxi embarked on a massive journey across southern China. To immortalize the expedition, the Qing court commissioned a monumental series of silk handscrolls spanning hundreds of feet. Preserved at The Metropolitan Museum of Art, these masterpieces reveal how imperial power was negotiated through brush and ink.
+Who Is Under the Golden Umbrella? A 14-Meter Silk Scroll
+```
+- **Phương án 2 (`AX-7`, cách nhìn mới, nhấn con số của video):**
+```text
+2,000 Miles of Journey, 30 Miles of Silk: An Emperor's Scroll
+```
+- Khuyến nghị: phương án 1 vì cùng câu hỏi với ảnh bìa và giây đầu của video (ảnh bìa và tiêu đề không nói trái nhau).
 
-⏳ Timestamps:
-0:00 - The Golden Umbrella on 14 Meters of Silk
-1:45 - The Southern Tour of 1689: Hidden Motives
-4:30 - The Imperial Workshop and What Was Censored
-7:15 - Contrast: Kangxi's Discipline vs. Qianlong's Spectacle
-9:30 - Artistic Legacy and Political Theater
+### 1.2. Description (câu tóm tắt, mốc chương, khối minh bạch `D-033` và nguồn `AX-8`, copy-paste)
+```text
+Who is under the golden umbrella? A 14-meter silk scroll, and a painter who wasn't there.
 
-📌 Primary Sources & References:
-- The Metropolitan Museum of Art, New York: Accession numbers 1979.5a–d, 1984.16a–c, 1988.350a–d (CC0 Public Domain).
-- Research Project: "Recording the Grandeur of the Qing" (The Met & Columbia University).
-- Script & Production: Objects of Asia.
-- Narration: AI synthetic voice.
+A silk scroll almost 14 meters long follows an emperor's journey of 1689 across only thirty miles of silk, painted by someone who did not travel with him. Who was it made for, and what was chosen to be shown?
 
-#History #ArtHistory #TheMet #MuseumObjects #ObjectsOfAsia #Documentary
+Chapters:
+0:00 The golden umbrella
+0:29 A scroll almost 14 meters long
+0:48 The journey of 1689
+1:27 Two thousand miles, thirty miles of silk
+1:41 How the scroll opens
+2:23 Mount Tai
+3:03 An unexpected turn
+3:29 Who painted it?
+4:47 Who was meant to see it?
+5:13 Two more scrolls at the Met
+6:26 A curator's reading
+7:30 History as it happened, or as it was kept?
+7:57 The whole scroll, set to music (no narration)
+
+Image: real photographs (Public Domain) from The Metropolitan Museum of Art: The Kangxi Emperor's Southern Inspection Tour, Scroll Three, Wang Hui, 1979.5a–d, https://www.metmuseum.org/art/collection/search/49156; The Qianlong Emperor's Southern Inspection Tour, Scroll Four, 1984.16a–c, https://www.metmuseum.org/art/collection/search/49251; Scroll Six, 1988.350a–d, https://www.metmuseum.org/art/collection/search/41493
+Script: researched and edited independently by Objects of Asia (maps and on-screen text made in-house from the sources below).
+Narration: recorded with an AI voice.
+Music and sound effects: AI-generated.
+Independent educational project; not affiliated with or endorsed by the museum.
+
+Sources:
+1. The Metropolitan Museum of Art, records 1979.5a–d, 1984.16a–c, 1988.350a–d.
+2. Meredith Hindley, "Imperial Scrolls of China", Humanities (NEH), Nov–Dec 2009, https://www.neh.gov/humanities/2009/novemberdecember/feature/imperial-scrolls-china
+3. The Metropolitan Museum of Art and Columbia University, "Recording the Grandeur of the Qing", http://afe.easia.columbia.edu/qing/index.html
+Map data: Natural Earth.
+
+#Kangxi #China #museum #arthistory
+```
+**Cần owner xác nhận:** dòng `Music and sound effects: AI-generated.` ghi theo thư viện nhạc và hiệu ứng của kênh (tạo bằng công cụ AI, `Docs/Resources/Audio/BGM/README.md`); thẻ cuối chỉ ghi giọng AI, chưa ghi nhạc. Giữ hay bỏ dòng này là việc của owner.
+
+Mốc chương lấy từ thời lượng các clip giọng đọc của bản này (đo ngày 2026-11-18); **kiểm lại từng mốc trên bản `--quality final` trước khi dán** (lệch quá một giây thì sửa), vì mốc là của bản dựng chứ không phải của kịch bản.
+
+### 1.3. Tags (`Show more > Tags`, tên riêng và biến thể dễ gõ sai, copy-paste)
+```text
+Kangxi, Kangxi Emperor, Qianlong, Southern Tour, Nanxun, Wang Hui, Jinan, Mount Tai, Qing dynasty, Chinese scroll painting, Metropolitan Museum, museum object
 ```
 
-### 1.3. Pinned Comment (Source Attribution per D-053)
+### 1.4. Các ô chọn nhanh trong YouTube Studio (`CH-5`)
+| Ô cài đặt | Giá trị chọn |
+| :--- | :--- |
+| **Thumbnail** | Tải `images/VA-49_thumbnail-long-en-16x9.jpg` |
+| **Playlists** | Để trống (chưa đủ hai video dài cùng vùng) |
+| **Audience** | **No, it's not made for kids** (`SRC-162`) |
+| **Paid promotion** | **Không tích** (`SRC-207`) |
+| **Altered content** | **No**: ảnh bảo tàng thật và đồ họa phẳng; giọng AI khai ở mô tả và thẻ cuối (`SRC-192`, `D-018`) |
+| **Language and captions certification** | Video language: **English** · Caption certification: **This content has never aired on television in the U.S.** |
+| **Category** | **Education** |
+| **Comments** | **On** (Moderation: **Basic**) |
+| **Video elements > Subtitles** | **Add** → **Upload file** → **With timing** → `southern-tour-scrolls-2026-long-en.srt` (`AX-10`, `SRC-206`) |
+| **Visibility** | **Private** trước → xem trên điện thoại (hình, tiếng, phụ đề, đoạn không lời, mốc chương hiện đúng) → **Public**, chỉ owner đổi |
+
+Màn hình kết thúc và thẻ gợi ý (end screen, cards): chưa có quyết định nên để trống.
+
+### 1.5. Pinned Comment trên YouTube (đoạn 1 hỏi người xem `AX-9`, đoạn 2 nguồn và giới hạn `AX-8`, copy-paste)
 ```text
-📌 PRIMARY SOURCES & FACT-CHECKING DOSSIER:
-1. The Metropolitan Museum of Art: Catalog records 1979.5a–d, 1984.16a–c, 1988.350a–d (Public Domain / CC0).
-2. "Recording the Grandeur of the Qing: The Metropolitan Museum of Art and Columbia University Collaboration."
-3. Meredith Hindley, "Imperial Scrolls of China," Humanities (NEH), Nov–Dec 2009.
-4. Feedback and scholarly discussions are welcome in the comments below.
+If an artist is asked to record a journey they never took, what would you want them to show, and what would you leave out?
+
+Sources: The Metropolitan Museum of Art, records 1979.5a–d, 1984.16a–c, 1988.350a–d; Meredith Hindley, "Imperial Scrolls of China", Humanities (NEH), Nov–Dec 2009; The Metropolitan Museum of Art and Columbia University, "Recording the Grandeur of the Qing".
+What the records say: the Met lists scroll three as by Wang Hui, datable to 1698, ink and color on silk, 67.9 × 1393.8 cm, and holds two Qianlong scrolls as well. The 1689 tour was the emperor's second, about two thousand miles and 72 days; the scroll shows thirty miles of it, from Jinan to Mount Tai. The Humanities article says Wang Hui did not travel with the emperor, so the scenes were built from court diaries, maps and the accounts of those who went. Kangxi chose him to direct a set of twelve scrolls over about eight years; full-size sketches on paper went to the emperor first, and silk and mineral colors were issued only after approval. A scholar writes that a team of painters probably made most of the set, and that Kangxi did not actually perform a sacrifice on Mount Tai. The set was kept in a storeroom for maps and imperial portraits and never shown to the public.
+What we don't know: who the other painters were, how many people saw the scrolls, and what the court intended beyond what scholars infer. We repeat what the sources say; we have not checked it independently.
+Spotted an error? Reply here — we correct it and note the change.
 ```
+
+---
+
+## 2. Trước khi đăng và sau khi đăng
+1. **Chưa sẵn sàng đăng:** còn thiếu bản `--quality final`, nghiệm thu trên điện thoại của owner, khóa sha256 trong `Results.md`, kiểm lại mốc chương trên bản cuối, và `prepublish.py` (PP-3) chạy trên bản cuối. Trợ lý không đăng và không đặt Public.
+2. Khung giờ và ngày đăng theo `D-038` (giờ Việt Nam): owner chọn; đăng **Private**, xem lại trên điện thoại, rồi Public.
+3. Sau khi đăng: ghi link, giờ đăng, sha256 và **số phút owner thực dùng** (`KPI-7`) vào [Results.md](../../../Results.md); lần đọc số đầu 7 ngày sau, cùng giờ.
