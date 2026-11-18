@@ -5,6 +5,7 @@
 - **Ngôn ngữ:** {{LANG}} (Tiếng Anh / Tiếng Việt)
 - **Ngách:** {{NICHE_NAME}}
 - **Ngày chuẩn bị:** {{DATE}}
+- **Cổng chất lượng:** `QG-8` — 🔴 **HUMAN GATE 3 (Nghiệm thu Xuất bản)**
 
 ---
 

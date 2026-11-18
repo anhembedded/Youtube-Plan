@@ -116,12 +116,12 @@ Nguy cơ lớn nhất trong quá trình làm phim tài liệu là **"Lạm phát
 
 Mọi tài liệu nghe nhìn (hình ảnh, bản đồ, video lưu trữ) đưa vào sản xuất phải tuân thủ nghiêm ngặt quy trình kiểm soát bản quyền 3 mức:
 
-1. **Nhóm 1: Phạm vi Công cộng (Public Domain / CC0) — 🟢 Tier B (Được dùng tự do):**
+1. **Nhóm 1: Phạm vi Công cộng (Public Domain / CC0) — 🟢 `Tier B` (Được dùng tự do):**
    - Tư liệu do chính phủ hoặc các cơ quan công vụ sản xuất (ví dụ: kho lưu trữ NARA của Mỹ, ảnh tư liệu quân đội chính phủ).
    - Tác phẩm văn hóa/nghệ thuật mà tác giả đã mất trên 70 năm (theo luật định hầu hết các quốc gia) hoặc tổ chức lưu giữ đã tuyên bố mở quyền tự do (Metropolitan Museum of Art CC0, Rijksmuseum, Wikimedia Commons Public Domain).
    - *Yêu cầu:* Tải ảnh độ phân giải gốc, ghi nhận rõ đơn vị lưu giữ và mã số hiện vật trong hồ sơ nguồn.
-2. **Nhóm 2: Giấy phép Ghi công (Creative Commons BY / BY-SA) — 🟢 Tier B (Được dùng kèm điều kiện):**
+2. **Nhóm 2: Giấy phép Ghi công (Creative Commons BY / BY-SA) — 🟢 `Tier B` (Được dùng kèm điều kiện):**
    - Được phép sử dụng nhưng **bắt buộc** phải ghi chú tên tác giả và giấy phép trên thanh ghi công (Credit / Source Tag) của video theo đúng quy định.
-3. **Nhóm 3: Giữ toàn quyền (All Rights Reserved) & Ảnh Báo chí Hiện đại — 🔴 Tier C (DỪNG LẠI - CẢNH BÁO OWNER):**
+3. **Nhóm 3: Giữ toàn quyền (All Rights Reserved) & Ảnh Báo chí Hiện đại — 🔴 `Tier C` (DỪNG LẠI - CẢNH BÁO OWNER):**
    - Ảnh chụp của các phóng viên hiện đại, ảnh của các hãng thông tấn (AP, Reuters, Getty Images, AFP...), tác phẩm của nhiếp ảnh gia còn sống hoặc các đơn vị giữ bản quyền thương mại.
    - *Nguyên tắc:* Tuyệt đối không được tự ý tải về đưa vào bản dựng chính thức. Bắt buộc gắn cờ cảnh báo đỏ `🔴 Tier C`. Khâu nghiên cứu phải ưu tiên tìm phương án thay thế bằng hiện vật/tài liệu công cộng. Nếu bắt buộc phải dùng cho một trích đoạn bình luận tư liệu đặc biệt (Fair Use), phải lập hồ sơ trình bày rõ lý do pháp lý và chờ Owner phê duyệt trước khi hành động.

@@ -3,6 +3,7 @@
 - **Tầng:** Tầng 4 (Quy trình 2: Đạo diễn & Sáng tác)
 - **Cổng chất lượng:** `QG-4`
 - **Sản phẩm bàn giao:** `[format]/04_STORY_ARCHITECTURE.md` (trong đó `[format]` là `long` hoặc `short`)
+- **Mẫu hồ sơ:** [04_STORY_ARCHITECTURE.template.md](../../artifact-templates/04_STORY_ARCHITECTURE.template.md)
 - **Tài liệu phương pháp liên quan:** [GUIDE_DOCUMENTARY_DIRECTING.md](../../guides/GUIDE_DOCUMENTARY_DIRECTING.md)
 
 ---
@@ -71,7 +72,7 @@
 Sản phẩm là tệp markdown hoàn chỉnh tại:
 - `long/04_STORY_ARCHITECTURE.md` (cho bản dài 16:9)
 - `short/04_STORY_ARCHITECTURE.md` (cho bản ngắn 9:16)
-Tuân thủ đầy đủ bảng biểu mẫu tại `common/artifact-templates/04_STORY_ARCHITECTURE.template.md`.
+Tuân thủ đầy đủ bảng biểu mẫu tại [04_STORY_ARCHITECTURE.template.md](../../artifact-templates/04_STORY_ARCHITECTURE.template.md).
 
 ---
 

@@ -4,7 +4,7 @@
 - **Cổng chất lượng:** `QG-1`
 - **Sản phẩm bàn giao:** `01_EDITORIAL_DIRECTION.md` (hồ sơ cấp tập phim)
 - **Mẫu hồ sơ:** [01_EDITORIAL_DIRECTION.template.md](../../artifact-templates/01_EDITORIAL_DIRECTION.template.md)
-- **Căn cứ kiến trúc:** [D-141](../../../../Docs/Decisions/D-141_three-process-8-layer-documentary-system.md), [EPIC-017](../../../../Tasks/epics/EPIC-017_8-layer-documentary-directing-system/README.md)
+- **Căn cứ kiến trúc:** [D-141](../../../../../Docs/Decisions/D-141_three-process-8-layer-documentary-system.md), [EPIC-017](../../../../../Tasks/epics/EPIC-017_8-layer-documentary-directing-system/README.md)
 
 ---
 

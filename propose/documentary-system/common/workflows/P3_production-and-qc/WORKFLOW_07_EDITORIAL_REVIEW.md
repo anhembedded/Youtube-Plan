@@ -4,7 +4,7 @@
 - **Cổng chất lượng:** `QG-7` (Hội đồng Phản biện Độc lập) $\rightarrow$ 🔴 **HUMAN GATE 2 (Owner Duyệt Gói Tiền kỳ)**
 - **Sản phẩm bàn giao:** `[format]/07_REVIEW_REPORT.md` (trong đó `[format]` là `long` hoặc `short`)
 - **Mẫu hồ sơ:** [07_REVIEW_REPORT.template.md](../../artifact-templates/07_REVIEW_REPORT.template.md)
-- **Căn cứ kiến trúc:** [D-141](../../../../Docs/Decisions/D-141_three-process-8-layer-documentary-system.md), [EPIC-017](../../../../Tasks/epics/EPIC-017_8-layer-documentary-directing-system/README.md)
+- **Căn cứ kiến trúc:** [D-141](../../../../../Docs/Decisions/D-141_three-process-8-layer-documentary-system.md), [EPIC-017](../../../../../Tasks/epics/EPIC-017_8-layer-documentary-directing-system/README.md)
 
 ---
 
@@ -55,7 +55,7 @@ Hội đồng tiến hành rà soát song song qua 5 lăng kính:
 2. **Narrative & Architecture Critic:** Kiểm tra nhịp điệu của phim. Cao trào nhận thức (Epiphany) có thực sự bùng nổ không? Có phân đoạn nào bị dài dòng, lặp lại chức năng tâm lý, hoặc gây tụt cảm xúc không?
 3. **Director Vision Guardian:** So chiếu kịch bản và storyboard với Bản thiết kế đạo diễn `03`. Tác phẩm có giữ được câu hỏi kịch tính trung tâm và lăng kính tác giả không? Có bị sa đà vào việc minh họa câu chữ hời hợt không? Bản đồ khoảng lặng có được tôn trọng không?
 4. **Production Viability Engineer:** Đánh giá tính khả thi kỹ thuật. Các phân cảnh đặc tả, chuyển động camera pan/zoom, đồ họa bản đồ có thực hiện được mượt mà trên `vidkit` không? Nếu khó, có giải pháp kỹ thuật nào thay thế mà không làm nghèo ý đồ đạo diễn không?
-5. **Platform Policy & Copyright Specialist:** Quét toàn bộ hình ảnh và âm thanh trong Storyboard. Có tư liệu nào vướng bản quyền Tier C chưa được cấp phép không? Có nguy cơ vi phạm chính sách nội dung tái sử dụng (Reused Content) của YouTube/TikTok không?
+5. **Platform Policy & Copyright Specialist:** Quét toàn bộ hình ảnh và âm thanh trong Storyboard. Có tư liệu nào vướng bản quyền `Tier C` chưa được cấp phép không? Có nguy cơ vi phạm chính sách nội dung tái sử dụng (Reused Content) của YouTube/TikTok không?
 
 ### Bước 2: Lập Bảng Khuyết tật & Đề xuất Xử lý (Defect Log)
 - Tổng hợp toàn bộ các vấn đề vào Bảng Defect Log trong `07_REVIEW_REPORT.md`.
@@ -97,7 +97,7 @@ Tuân thủ đầy đủ cấu trúc tại [07_REVIEW_REPORT.template.md](../../
 - [ ] Báo cáo ghi nhận đầy đủ đánh giá từ cả 5 vai phản biện độc lập, không bỏ sót vai nào.
 - [ ] 100% khuyết tật được lập hồ sơ đầy đủ 6 trường kèm phân tích đánh đổi (Trade-off) rõ ràng.
 - [ ] Không còn bất kỳ khuyết tật mức `Critical` hoặc `Major` nào ở trạng thái mở.
-- [ ] 100% hình ảnh và tư liệu nghe nhìn dự kiến sử dụng đã được kiểm chứng bản quyền hợp lệ (Tier B: CC0 / Public Domain / Đã cấp phép).
+- [ ] 100% hình ảnh và tư liệu nghe nhìn dự kiến sử dụng đã được kiểm chứng bản quyền hợp lệ (`Tier B`: CC0 / Public Domain / Đã cấp phép).
 - [ ] Hội đồng phản biện đã ký xác nhận đạt chuẩn Cổng `QG-7`.
 - [ ] **Owner đã chính thức ký duyệt thông qua Cổng cứng 🔴 HUMAN GATE 2 (HG-2).**
 

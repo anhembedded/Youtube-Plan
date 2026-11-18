@@ -7,7 +7,7 @@
   - Báo cáo kiểm định: `[format]/[lang]/08_FINAL_QC.md`
   - Gói xuất bản: `[format]/[lang]/publish/Publish-Pack.md`
 - **Mẫu hồ sơ:** [08_FINAL_QC.template.md](../../artifact-templates/08_FINAL_QC.template.md), [Publish-Pack.template.md](../../artifact-templates/Publish-Pack.template.md)
-- **Căn cứ kiến trúc:** [D-141](../../../../Docs/Decisions/D-141_three-process-8-layer-documentary-system.md), [EPIC-017](../../../../Tasks/epics/EPIC-017_8-layer-documentary-directing-system/README.md)
+- **Căn cứ kiến trúc:** [D-141](../../../../../Docs/Decisions/D-141_three-process-8-layer-documentary-system.md), [EPIC-017](../../../../../Tasks/epics/EPIC-017_8-layer-documentary-directing-system/README.md)
 
 ---
 
@@ -19,7 +19,7 @@
 
 ## 2. Objective (Mục tiêu Cốt lõi)
 - Hiện thực hóa trọn vẹn ý đồ nghệ thuật của Đạo diễn mà không làm suy giảm chất lượng:
-  - Thu thập, làm sạch và cấp phép đầy đủ tư liệu hình ảnh/video vào `assets/images/` và lập `assets/VISUAL_ASSET_LIBRARY.md`.
+  - Thu thập, làm sạch và cấp phép đầy đủ tư liệu hình ảnh/video vào `assets/images/`, cập nhật bảng kiểm soát bản quyền tại Phần 3 của `02_SOURCE_DOSSIER.md` và mã cảnh trong `06_VISUAL_STORYBOARD.md`.
   - Thu âm giọng đọc chuẩn theo hồ sơ `05b_VOICE_PRODUCTION.md`, xử lý khoảng lặng, đồng bộ thời lượng và xuất phụ đề `.srt`.
   - Cấu hình và lập trình bản dựng trên bộ công cụ `vidkit`, kết hợp hoàn hảo giữa hình ảnh chuyển động và thiết kế âm thanh 4 lớp.
   - Render bản xuất bản chất lượng cao `.mp4`.
@@ -45,15 +45,15 @@
 3. **Tuân thủ Tuyệt đối Quy chuẩn Âm thanh Quốc tế:**
    - Âm lượng tích hợp (Integrated Loudness): Chuẩn **-14 LUFS (±1.0 LUFS)** cho YouTube và các nền tảng video ngắn.
    - Đỉnh âm thực tế (True Peak): Không bao giờ vượt quá **-1.0 dBFS** để tránh méo hài khi các nền tảng nén lại (Re-encoding distortion).
-4. **Cổng cứng Xuất bản Bắt buộc (Human Gate 3):** Toàn bộ quy trình tải video lên nền tảng ở chế độ Công khai (Public), tiêu tiền hoặc khởi chạy chiến dịch thuộc quyền quyết định tối cao của Owner (Tier C). Cấm mọi hành vi xuất bản tự động khi chưa có phê duyệt `HG-3`.
+4. **Cổng cứng Xuất bản Bắt buộc (Human Gate 3):** Toàn bộ quy trình tải video lên nền tảng ở chế độ Công khai (Public), tiêu tiền hoặc khởi chạy chiến dịch thuộc quyền quyết định tối cao của Owner (`Tier C`). Cấm mọi hành vi xuất bản tự động khi chưa có phê duyệt `HG-3`.
 
 ---
 
 ## 5. Tasks / Steps (Các Bước Thực hiện)
 
-### Bước 1: Thu thập Tài sản Thị giác & Lập Thư viện (`assets/`)
+### Bước 1: Thu thập Tài sản Thị giác & Rà soát Bản quyền (`assets/`)
 - Tải về toàn bộ hình ảnh, bản đồ, tài liệu lưu trữ ở độ phân giải cao nhất vào `assets/images/`.
-- Điền đầy đủ thông tin vào `assets/VISUAL_ASSET_LIBRARY.md`: Mã định danh ảnh, nguồn cung cấp, kích thước pixel, giấy phép bản quyền (Public Domain / CC0 / Fair Use).
+- Đối chiếu và cập nhật đầy đủ thông tin vào Phần 3 của `02_SOURCE_DOSSIER.md` (Rights & Licensing Review) và `06_VISUAL_STORYBOARD.md`: Mã định danh ảnh, nguồn cung cấp, kích thước pixel, giấy phép bản quyền (Public Domain / CC0 / Fair Use).
 - Kiểm tra tính toàn vẹn của tệp và tạo các biến thể đồ họa cần thiết (crop, làm sạch nền, tạo bản đồ lộ trình).
 
 ### Bước 2: Thu âm & Xử lý Giọng đọc (`clips/`)
@@ -99,11 +99,11 @@ Người kiểm định tiến hành đo đạc và kiểm tra thực tế:
 ---
 
 ## 6. Output format (Định dạng Sản phẩm Bàn giao)
-Sản phẩm hoàn chỉnh nằm tại cây thư mục ngôn ngữ:
+Sản phẩm hoàn chỉnh nằm tại cây thư mục ngôn ngữ và tài sản:
 - `produce/final_render.mp4`: Tệp video xuất bản chất lượng cao.
 - `08_FINAL_QC.md`: Báo cáo kiểm định kỹ thuật và chữ ký nghiệm thu của Owner.
 - `publish/Publish-Pack.md`: Bộ tài liệu đăng tải và siêu dữ liệu (Metadata).
-- `assets/VISUAL_ASSET_LIBRARY.md`: Thư viện toàn bộ tư liệu đã sử dụng.
+- `assets/images/`: Kho tài nguyên hình ảnh được ghi nhận bản quyền tại `02_SOURCE_DOSSIER.md`.
 
 ---
 

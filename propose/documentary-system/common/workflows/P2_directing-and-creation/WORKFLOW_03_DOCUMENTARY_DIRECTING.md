@@ -3,6 +3,7 @@
 - **Tầng:** Tầng 3 (Quy trình 2: Đạo diễn & Sáng tác)
 - **Cổng chất lượng:** `QG-3` — 🔴 **HUMAN GATE 1 (Owner Duyệt)**
 - **Sản phẩm bàn giao:** `[format]/03_DIRECTOR_BLUEPRINT.md` (trong đó `[format]` là `long` hoặc `short`)
+- **Mẫu hồ sơ:** [03_DIRECTOR_BLUEPRINT.template.md](../../artifact-templates/03_DIRECTOR_BLUEPRINT.template.md)
 - **Tài liệu phương pháp liên quan:** [GUIDE_DOCUMENTARY_DIRECTING.md](../../guides/GUIDE_DOCUMENTARY_DIRECTING.md)
 
 ---
@@ -76,7 +77,7 @@
 Sản phẩm là tệp markdown hoàn chỉnh tại:
 - `long/03_DIRECTOR_BLUEPRINT.md` (cho bản dài 16:9)
 - `short/03_DIRECTOR_BLUEPRINT.md` (cho bản ngắn 9:16)
-Tuân thủ đầy đủ cấu trúc mẫu tại `common/artifact-templates/03_DIRECTOR_BLUEPRINT.template.md` gồm đủ 6 module và mục phê duyệt của Owner.
+Tuân thủ đầy đủ cấu trúc mẫu tại [03_DIRECTOR_BLUEPRINT.template.md](../../artifact-templates/03_DIRECTOR_BLUEPRINT.template.md) gồm đủ 6 module và mục phê duyệt của Owner.
 
 ---
 

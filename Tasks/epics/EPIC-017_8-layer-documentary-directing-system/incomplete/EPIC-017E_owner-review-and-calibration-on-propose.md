@@ -43,7 +43,7 @@ Sau khi hoàn thành các task A, B, C, D, toàn bộ kiến trúc mới đã n�
 Chạy `python3 .github/scripts/check_docs.py` và xác nhận của Owner trong chat.
 
 ## Resume
-- **Last verified result:** Đã hoàn thành 100% các thành phần của kiến trúc 3 quy trình × 8 tầng trong `propose/documentary-system/` (8 tệp `WORKFLOW_01`..`08` chuẩn 9 mục, 4 cẩm nang chuyên sâu, 9 cổng kiểm định `QG-0`..`QG-8` kèm 3 Cổng cứng Owner, bộ mẫu hồ sơ bàn giao, 4 mẫu luật ngách, cây mẫu video và 2 CLI scripts `init_video.py`, `init_niche.py`). Kịch bản `init_video.py` đã chạy thử thành công tuyệt đối trên cả 4 biến thể (`long/short`, `en/vi`), render sạch toàn bộ placeholder và đã dọn dẹp thư mục kiểm thử.
+- **Last verified result:** Đã hoàn thành 100% các thành phần của kiến trúc 3 quy trình × 8 tầng trong `propose/documentary-system/` (8 tệp `WORKFLOW_01`..`08` chuẩn 9 mục, 4 cẩm nang chuyên sâu, 9 cổng kiểm định `QG-0`..`QG-8` kèm 3 Cổng cứng Owner, bộ mẫu hồ sơ bàn giao, 4 mẫu luật ngách, cây mẫu video và 2 CLI scripts `init_video.py`, `init_niche.py`). Đã trải qua 2 lượt Thẩm định Phản biện Đối lập Độc lập (Adversarial QA Review) và khắc phục triệt để 100% cả 19 khuyết tật (`DEF-01` đến `DEF-19`). Đạt 🟢 **PASS** Cổng QG-7. Kịch bản `init_video.py` đã chạy thử thành công tuyệt đối trên cả 4 biến thể (`long/short`, `en/vi`), render sạch toàn bộ placeholder và đã dọn dẹp thư mục kiểm thử.
 - **Unchecked criteria:** Tiêu chí 3: Trình bày báo cáo tổng kết để Owner xem xét và ký duyệt thông qua trước khi kích hoạt `EPIC-017F`.
 - **Blocker:** Chờ Owner phê duyệt bộ khung sạch `propose/documentary-system/`.
 - **Next action:** Nhận phản hồi duyệt của Owner, hoàn tất Cổng kiểm định ở `EPIC-017E`, kích hoạt `EPIC-017F` để tiến hành di chuyển dữ liệu `AMN-8` và `AMN-13`.
