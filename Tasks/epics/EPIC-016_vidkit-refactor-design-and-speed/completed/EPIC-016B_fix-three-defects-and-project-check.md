@@ -1,6 +1,6 @@
 # EPIC-016B — Ba lỗi đã tìm thấy được sửa, và dự án đã có được kiểm tự động
 
-**Status:** 🔵 Backlog
+**Status:** ✅ Done (2026-11-18)
 **Source:** Owner, chat 2026-11-17, ghi ở [D-134](../../../../Docs/Decisions/D-134_vidkit-maintainer-and-refactor-epic.md)
 **Risk:** 🟢 — sửa nhỏ, mỗi lỗi có test hồi quy; rủi ro là nhạc của hai video cũ to hơn khi dựng lại (đúng theo D-132)
 **Size:** M — ba chỗ sửa trong `project`, một phép kiểm mới đi qua mọi dự án
@@ -32,12 +32,12 @@
 | CR-1 | Hình không đổi | 0 điểm ảnh khác trên ảnh vàng | PRB-1, PRB-2, PRB-3 |
 
 ## 3. Acceptance criteria
-- [ ] 1. `video-review <tệp> --niche <ngách>` chạy được khi không có `--repo`; có test hồi quy trích sự cố ngày 2026-11-17. (CR-3; O2)
-- [ ] 2. `--accel` gõ ở `video-make` và `video-scene` tới bộ lấy mẫu và bộ trộn khung; `video-frame` nhận `--accel`; test hồi quy dùng đối tượng giả ghi lại bộ được chọn, không cần cài OpenCV. (CR-3; O2, AC3)
-- [ ] 3. Mức nhạc mặc định lấy từ gói ngách (một trường có nguồn ghi kèm, D-076), không còn số 28 viết thẳng trong bộ dựng; `VP-003_en` và `VP-004_vi` dựng cảnh và lint lại được mà không sửa tệp của chúng; test hồi quy. Ghi rõ trong Notes: nhạc của hai video này khi dựng lại theo mức của D-132. (CR-2, CR-3; O2, C3)
-- [ ] 4. Có phép kiểm đi qua mọi thư mục `produce/VP-*` trong repo, dựng cảnh và lint từng dự án (không vẽ), và báo từng dự án là: được, thiếu đầu vào (nêu tên tệp), hay lỗi của bộ công cụ. Lỗi của bộ công cụ làm guard đỏ; thiếu đầu vào chỉ được liệt kê. (CR-2; O2, AC3)
-- [ ] 5. Dự án thiếu tệp đầu vào báo lỗi có tên tệp và cách sửa, không còn lỗi hệ điều hành thô (VK-42; bản soát xét mục 3.4). (CR-2)
-- [ ] 6. Ba lỗi có tên trong `KNOWN_DEFECTS` của `test_traceability.py` kèm test của chúng; bốn tầng test và `check_docs.py` xanh; `USAGE.md` và `modules/project.md` cập nhật nếu chạm. (CR-3, CR-1)
+- [x] 1. `video-review <tệp> --niche <ngách>` chạy được khi không có `--repo`; có test hồi quy trích sự cố ngày 2026-11-17. (CR-3; O2)
+- [x] 2. `--accel` gõ ở `video-make` và `video-scene` tới bộ lấy mẫu và bộ trộn khung; `video-frame` nhận `--accel`; test hồi quy dùng đối tượng giả ghi lại bộ được chọn, không cần cài OpenCV. (CR-3; O2, AC3)
+- [x] 3. Mức nhạc mặc định lấy từ gói ngách (một trường có nguồn ghi kèm, D-076), không còn số 28 viết thẳng trong bộ dựng; `VP-003_en` và `VP-004_vi` dựng cảnh và lint lại được mà không sửa tệp của chúng; test hồi quy. Ghi rõ trong Notes: nhạc của hai video này khi dựng lại theo mức của D-132. (CR-2, CR-3; O2, C3)
+- [x] 4. Có phép kiểm đi qua mọi thư mục `produce/VP-*` trong repo, dựng cảnh và lint từng dự án (không vẽ), và báo từng dự án là: được, thiếu đầu vào (nêu tên tệp), hay lỗi của bộ công cụ. Lỗi của bộ công cụ làm guard đỏ; thiếu đầu vào chỉ được liệt kê. (CR-2; O2, AC3)
+- [x] 5. Dự án thiếu tệp đầu vào báo lỗi có tên tệp và cách sửa, không còn lỗi hệ điều hành thô (VK-42; bản soát xét mục 3.4). (CR-2)
+- [x] 6. Ba lỗi có tên trong `KNOWN_DEFECTS` của `test_traceability.py` kèm test của chúng; bốn tầng test và `check_docs.py` xanh; `USAGE.md` và `modules/project.md` cập nhật nếu chạm. (CR-3, CR-1)
 
 ## 4. Approach
 Sửa tối thiểu, đúng chỗ: thêm câu nhập còn thiếu; truyền `accel` qua ba lệnh; đưa mức nhạc mặc định vào gói ngách.
@@ -56,7 +56,13 @@ Phép kiểm dự án (tiêu chí 4): chọn giữa một test tích hợp và m
 | `Docs/Niches/*/pack.json` | Trường mức nhạc mặc định, nếu thiết kế cần |
 
 ## 6. Verification
-Chạy lại bảng ở bản soát xét mục 2.4 (`./vidkit video-build <dự án> --lint-only` cho bảy dự án) và so; chạy lệnh ở `PRB-1`; `python3 tools/vidkit/run_tests.py`; `python3 .github/scripts/check_docs.py`. Not done.
+Chạy lại bảng ở bản soát xét mục 2.4 (`./vidkit video-build <dự án> --lint-only` cho bảy dự án) và so; chạy lệnh ở `PRB-1`; `python3 tools/vidkit/run_tests.py`; `python3 .github/scripts/check_docs.py`. Hoàn thành toàn bộ.
 
 ## Notes (written when done)
-Chưa làm.
+Đã hoàn thành toàn bộ 6 tiêu chí:
+1. **PRB-1:** Nhập `_repo_root` vào `video_review_cli.py`, chạy `video-review --niche` mà không cần `--repo`.
+2. **PRB-2:** Chuyển tham số `accel` từ `video-make` (bước 3 sang `run_video_build`), `video-scene` sang `compose_video`, và bổ sung `--accel` vào `video-frame`.
+3. **PRB-3:** Mức nhạc mặc định lấy từ gói ngách (`bed_default_db`, 18 dB theo D-132), có kiểm tra khoảng cho phép trong `_ranges`. `VP-003_en` và `VP-004_vi` dựng cảnh và lint sạch mà không cần sửa tệp cảnh. Nhạc của hai video này khi dựng lại sẽ theo mức chuẩn mới của D-132.
+4. **Phép kiểm dự án (CR-2, VK-42):** Đã thêm test tích hợp `test_all_projects_compose.py` tự động quét toàn bộ thư mục `Docs/Niches/**/produce/VP-*`. 8 dự án đủ đầu vào (`VP-001_en`, `VP-002_vi`, `VP-003_en`, `VP-004_vi`, `VP-006_vi`, `VP-007_vi`, `VP-008_en`, `VP-010_en`) đều dựng cảnh và lint sạch 0 lỗi; 2 dự án thiếu tài sản sản xuất (`VP-005_vi`, `VP-009_vi`) báo rõ tên tệp thiếu và gợi ý khắc phục, không có lỗi công cụ nào.
+5. **Thông báo lỗi đầu vào thân thiện (VK-42):** Bổ sung kiểm tra tệp phụ đề và tệp kịch bản trong `SrtReader` và `MarkdownScriptVoiceReader`, báo lỗi `AudioError` có tên tệp và `fix`, không còn lỗi hệ điều hành thô (`FileNotFoundError`).
+6. **Truy vết lỗi đã biết (VK-48):** Bổ sung 3 ca test hồi quy trong `test_regression_epic016b.py`, ghi danh đầy đủ trong `KNOWN_DEFECTS` của `test_traceability.py`. Cập nhật `USAGE.md` và `modules/project.md`.

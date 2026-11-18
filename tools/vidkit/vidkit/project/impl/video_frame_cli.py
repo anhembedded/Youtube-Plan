@@ -6,6 +6,7 @@ import sys
 from pathlib import Path
 
 from vidkit.core import VidkitError
+from .render_adapters import add_acceleration_argument
 
 from .json_project_loader import JsonProjectLoader
 from .video_build_cli import compose_video, load_pack
@@ -21,6 +22,7 @@ def add_frame_arguments(parser: argparse.ArgumentParser) -> None:
     """
     parser.add_argument("folder", type=Path, help="the project folder")
     parser.add_argument("--at", type=float, nargs="+", required=True, help="video seconds to render")
+    add_acceleration_argument(parser)
     parser.add_argument("--out", type=Path, default=None, help="folder for the PNG files (default: build/frames in the project; files are named by the second to the millisecond)")
     parser.add_argument("--repo", type=Path, default=None, help="the repository root (default: found by walking up from the project folder)")
 
@@ -35,7 +37,7 @@ def run_video_frame(args: argparse.Namespace) -> int:
     try:
         repo = args.repo or _repo_root(args.folder)
         project = JsonProjectLoader(repo).load(args.folder)
-        built, ctx, _ = compose_video(project, load_pack(project, repo))
+        built, ctx, _ = compose_video(project, load_pack(project, repo), accel=getattr(args, "accel", "auto"))
         out = args.out or project.output / "frames"
         out.mkdir(parents=True, exist_ok=True)
         for t in args.at:

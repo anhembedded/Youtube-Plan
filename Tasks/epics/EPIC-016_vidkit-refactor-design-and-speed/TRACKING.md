@@ -23,7 +23,7 @@ gantt
 
     section 1 Do va sua loi
     EPIC-016A Benchmark command and baseline :done,    a, after s2, 1d
-    EPIC-016B Three defects and project check :        b, after s2, 1d
+    EPIC-016B Three defects and project check :done,    b, after s2, 1d
 
     section 2 Thiet ke
     EPIC-016C Commands with one wiring place :         c, after b, 1d
@@ -52,7 +52,7 @@ gantt
 | Id | Task | Branch / PR | Risk | Status | Target / Merged |
 | :--- | :--- | :--- | :-: | :--- | :--- |
 | [EPIC-016A](completed/EPIC-016A_benchmark-command-and-baseline.md) | Lệnh đo lặp lại được và mốc tốc độ trên máy owner | `main` | 🟢 | ✅ Done | 2026-11-18 |
-| [EPIC-016B](incomplete/EPIC-016B_fix-three-defects-and-project-check.md) | Sửa ba lỗi và thêm phép kiểm dự án đã có | `main` | 🟢 | 🔵 Planned | — |
+| [EPIC-016B](completed/EPIC-016B_fix-three-defects-and-project-check.md) | Sửa ba lỗi và thêm phép kiểm dự án đã có | `main` | 🟢 | ✅ Done | 2026-11-18 |
 | [EPIC-016C](incomplete/EPIC-016C_commands-with-one-wiring-place.md) | Lệnh là lớp nhận phụ thuộc; một nơi nối dây | `main` | 🟡 | 🔵 Planned | — |
 | [EPIC-016D](incomplete/EPIC-016D_scene-file-model-and-validation.md) | Tệp cảnh có mô hình có kiểu; tách bộ dựng hình và bộ lập tiếng | `main` | 🟡 | 🔵 Planned | — |
 | [EPIC-016E](incomplete/EPIC-016E_image-patch-type.md) | Kiểu mảnh ảnh thay thuộc tính riêng trên ảnh | `main` | 🔴 | 🔵 Planned | — |
@@ -72,6 +72,7 @@ gantt
 
 | Date | Item | Event and outcome |
 | :--- | :--- | :--- |
+| 2026-11-18 | EPIC-016B | Sửa xong ba lỗi PRB-1 (NameError _repo_root), PRB-2 (--accel tới mọi lệnh), PRB-3 (mức nhạc ngách), bắt lỗi đầu vào thân thiện (VK-42) và thêm test kiểm toàn bộ dự án produce/VP-* (CR-2). 3 test hồi quy trong KNOWN_DEFECTS. |
 | 2026-11-18 | Start | Owner cho bắt đầu epic trong chat. Kích hoạt EPIC-016 và bắt đầu thực hiện EPIC-016A (lệnh đo lặp lại được và mốc tốc độ). |
 | 2026-11-17 | Scaffold | Soát xét mã ở commit `70da5b4` ([bản soát xét](../../../tools/vidkit/docs/reviews/2026-11_design-and-performance.md): 17 vấn đề, số đo trên máy đám mây), ghi [D-134](../../../Docs/Decisions/D-134_vidkit-maintainer-and-refactor-epic.md), lập epic và 14 task con. Chưa sửa mã. |
 

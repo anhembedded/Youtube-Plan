@@ -11,6 +11,7 @@ from vidkit.media import FallbackProbe, FfmpegFrameGrabber, FfmpegInfoProbe, Ffm
 from vidkit.qa import CheckRow, GridSheetMaker, MeterVideoChecks, ReviewProfile, SubtitleLine
 
 from .json_niche_pack_loader import JsonNichePackLoader
+from .video_project_cli import _repo_root
 
 __all__ = ["add_review_arguments", "run_video_review", "sample_times", "table"]
 

@@ -40,7 +40,7 @@ Thứ tự làm là thứ tự chữ cái, trừ khi cột phụ thuộc nói kh
 | Id | Task | Depends on | Risk | Status |
 | :--- | :--- | :--- | :-: | :--- |
 | [EPIC-016A](completed/EPIC-016A_benchmark-command-and-baseline.md) | Lệnh đo lặp lại được và mốc tốc độ trên máy owner (`PRB-12`) | None | 🟢 | ✅ Done (2026-11-18) |
-| [EPIC-016B](incomplete/EPIC-016B_fix-three-defects-and-project-check.md) | Sửa ba lỗi đã tìm thấy và thêm phép kiểm "dự án đã có vẫn dựng được" (`PRB-1`, `PRB-2`, `PRB-3`) | None | 🟢 | 🔵 Planned |
+| [EPIC-016B](completed/EPIC-016B_fix-three-defects-and-project-check.md) | Sửa ba lỗi đã tìm thấy và thêm phép kiểm "dự án đã có vẫn dựng được" (`PRB-1`, `PRB-2`, `PRB-3`) | None | 🟢 | ✅ Done (2026-11-18) |
 | [EPIC-016C](incomplete/EPIC-016C_commands-with-one-wiring-place.md) | Mỗi lệnh là một lớp nhận phụ thuộc qua hàm khởi tạo; một nơi nối dây (`PRB-6`) | EPIC-016B | 🟡 | 🔵 Planned |
 | [EPIC-016D](incomplete/EPIC-016D_scene-file-model-and-validation.md) | Tệp cảnh có mô hình có kiểu, kiểm một lần, báo mọi lỗi cùng lúc; tách bộ dựng hình và bộ lập tiếng (`PRB-7`) | EPIC-016C | 🟡 | 🔵 Planned |
 | [EPIC-016E](incomplete/EPIC-016E_image-patch-type.md) | Kiểu "mảnh ảnh" có khai báo thay cho thuộc tính riêng gắn lên ảnh (`PRB-4`) | EPIC-016A | 🔴 | 🔵 Planned |
@@ -57,7 +57,7 @@ Thứ tự làm là thứ tự chữ cái, trừ khi cột phụ thuộc nói kh
 ## 4. Phase exit criteria
 | Phase | Required outcome | Evidence required to close |
 | :--- | :--- | :--- |
-| 1. Đo và sửa lỗi (A, B) | Có lệnh đo cho số lặp lại được; mốc đo trên máy owner; ba lỗi hết; dự án đã có được kiểm tự động | Bảng mốc trong `tools/vidkit/docs/`; ba test hồi quy; bốn tầng test xanh. Not done |
+| 1. Đo và sửa lỗi (A, B) | Có lệnh đo cho số lặp lại được; mốc đo trên máy owner; ba lỗi hết; dự án đã có được kiểm tự động | Bảng mốc trong `tools/vidkit/docs/`; ba test hồi quy; bốn tầng test xanh (A, B hoàn thành 2026-11-18) |
 | 2. Thiết kế (C, D, E, F, G, L, M) | Các chỉ số thiết kế ở mục 2 về 0 hoặc về một; hình không đổi | Test kiến trúc mới xanh; ảnh vàng không sửa; nhật ký rà soát độc lập từng nhóm task (D-070). Not done |
 | 3. Tốc độ (H, I, J, K, phần chuyển khung của F) | Số đo sau tốt hơn mốc ở từng mục, đo bằng cùng lệnh, cùng máy | Bảng trước và sau do lệnh đo in ra; quyết định của owner về hình chuẩn (EPIC-016I). Not done |
 | 4. Đóng (N) | Số đo cuối trên máy owner; SAD 0.4; mọi `PRB-n` có kết quả | Bảng cuối ở mục Notes; owner xem. Not done |
@@ -66,6 +66,7 @@ Thứ tự làm là thứ tự chữ cái, trừ khi cột phụ thuộc nói kh
 Viết lại bằng ngôn ngữ khác; thêm gói bên thứ ba; thêm hiệu ứng hay đổi diện mạo của ngách (việc của EPIC-013 và các phiên ngách); đổi tên lệnh hay khóa trong `project.json`, `scenes.json` làm hỏng dự án đã có; ghép lớp bằng card đồ họa; gỡ `render_lib.py` cũ (D-083, EPIC-009W); làm video.
 
 ## Notes (newest first)
+- **2026-11-18** — Hoàn thành EPIC-016B: sửa 3 lỗi chức năng (PRB-1 `_repo_root`, PRB-2 `--accel` thông suốt các lệnh, PRB-3 mức nhạc ngách chuẩn D-132), chuẩn hóa thông báo lỗi thiếu tệp đầu vào (VK-42), bổ sung test tích hợp kiểm tra mọi dự án produce/VP-* (CR-2), ghi danh 3 test hồi quy trong KNOWN_DEFECTS.
 - **2026-11-18** — Hoàn thành EPIC-016A: cài đặt lệnh `vidkit bench` / `video-bench`, đo thời gian từng pha trong build/make, thiết lập mốc tốc độ trên máy Intel 8 nhân cục bộ (Windows) và máy đám mây tại `tools/vidkit/docs/benchmarks/2026-11_baseline.md`.
 - **2026-11-17** — Owner báo khi dựng không tài nguyên nào chạy hết. Đo trên máy đám mây: mặc định dùng 79 % của 4 nhân; `--workers 4` nhanh hơn 13 %. Nguyên nhân trong mã: số tiến trình mặc định bằng nửa số luồng, mỗi tiến trình vẽ một luồng, card đồ họa chỉ mã hóa. Thêm vào `PRB-16`, EPIC-016A (tiêu chí 4) và EPIC-016F (tiêu chí 6).
 - **2026-11-17** — Lập epic sau bản soát xét: 14 task con, chưa sửa mã. Mốc: 735 test xanh trong 108,7 s; dự án mẫu ở 1080 × 1920 vẽ 136 ms mỗi khung trên một tiến trình; `VP-001_en` 121 ms. Chờ owner cho bắt đầu.
