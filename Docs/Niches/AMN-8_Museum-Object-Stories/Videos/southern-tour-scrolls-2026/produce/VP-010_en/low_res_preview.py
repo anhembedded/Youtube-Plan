@@ -25,9 +25,12 @@ project["name"] = project["name"] + "-low"
 project["output"] = "build"
 (out / "project.json").write_text(json.dumps(project, indent=2), encoding="utf-8")
 scenes = json.loads((here / "scenes.json").read_text(encoding="utf-8"))
-for scene in scenes["scenes"]:    # the museum record card does not fit a small frame (its text has a floor in pixels): the draft leaves it out
-    if h < 1000:
-        scene["layers"] = [layer for layer in scene["layers"] if layer.get("fx") != "FX-21"]
+for scene in scenes["scenes"]:    # the museum record card has a floor of text size in pixels: in a small frame it shows fewer lines so that it still fits under the source line
+    for layer in scene["layers"]:
+        if layer.get("fx") == "FX-21" and h < 1000:
+            for key in ("credit", "promise", "subtitle", "eyebrow"):
+                layer.pop(key, None)
+            layer["fields"] = layer["fields"][:2]
 (out / "scenes.json").write_text(json.dumps(scenes, ensure_ascii=False, indent=1), encoding="utf-8")
 print(f"made {out} at {w} x {h}")
 print(f'build it:  .\\vidkit video-make "{out}" --repo "{repo}" --accept --workers 2 --accel fast')

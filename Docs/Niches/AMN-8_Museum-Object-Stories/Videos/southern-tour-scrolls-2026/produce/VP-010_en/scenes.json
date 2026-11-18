@@ -6,6 +6,8 @@
   "seconds": 0.4
  },
  "pictures": {
+  "GRID2": "VA-46_kangxi-scroll3-1979.5-colour-grid-2x2-b.jpg",
+  "WH": "VA-39_met-1989.363.144-wang-hui-mountains-after-rain-1695.jpg",
   "GRID": "VA-45_kangxi-scroll3-1979.5-colour-grid-2x2.jpg",
   "VA-01": "VA-01_kangxi-scroll3-1979.5-full-scroll-two-thirds-res.jpg",
   "VA-01W": "VA-01_kangxi-scroll3-1979.5-full-scroll-half-res.jpg",
@@ -513,25 +515,8 @@
   },
   {
    "name": "SC-8",
-   "source": "Original graphic · Image: The Met 1979.5a–d",
+   "source": "Image: The Met · 1979.5a–d",
    "cameras": {
-    "m": {
-     "picture": "MAP",
-     "keys": [
-      {
-       "t": 0.0,
-       "x": 960,
-       "y": 540,
-       "w": 1920
-      },
-      {
-       "t": 13.54,
-       "x": 960,
-       "y": 540,
-       "w": 1920
-      }
-     ]
-    },
     "b": {
      "picture": "VA-01",
      "keys": [
@@ -559,83 +544,16 @@
    "layers": [
     {
      "fx": "FX-02",
-     "picture": "MAP",
-     "camera": "m",
-     "span": [
-      0,
-      {
-       "say": "More than two thousand miles"
-      }
-     ]
-    },
-    {
-     "fx": "FX-02",
      "picture": "VA-01",
      "camera": "b",
      "span": [
-      {
-       "say": "More than two thousand miles"
-      },
+      0,
       13.99
      ],
      "backdrop": [
       10,
       10,
       10
-     ]
-    },
-    {
-     "span": [
-      0,
-      {
-       "say": "More than two thousand miles"
-      }
-     ],
-     "fx": "FX-18",
-     "camera": "m",
-     "tracks": [
-      {
-       "points": [
-        [
-         740,
-         296
-        ],
-        [
-         765,
-         458
-        ],
-        [
-         770,
-         479
-        ],
-        [
-         868,
-         674
-        ],
-        [
-         842,
-         690
-        ],
-        [
-         919,
-         729
-        ],
-        [
-         900,
-         780
-        ]
-       ],
-       "start": 0,
-       "until": 0.05,
-       "kind": "trail",
-       "colour": [
-        176,
-        138,
-        52
-       ],
-       "width": 3,
-       "head": 6
-      }
      ]
     }
    ],
@@ -950,12 +868,31 @@
        "w": 3200
       },
       {
+       "t": 5.28,
+       "x": 2000,
+       "y": 1300,
+       "w": 1900
+      },
+      {
+       "t": 14.53,
+       "x": 2000,
+       "y": 560,
+       "w": 1900
+      },
+      {
+       "t": 23.25,
+       "x": 2000,
+       "y": 1300,
+       "w": 1900
+      },
+      {
        "t": 26.42,
        "x": 2000,
-       "y": 950,
-       "w": 3000
+       "y": 1300,
+       "w": 1900
       }
-     ]
+     ],
+     "ease": "curve"
     }
    },
    "layers": [
@@ -1007,8 +944,8 @@
       {
        "t": 0.0,
        "x": 2000,
-       "y": 950,
-       "w": 3000
+       "y": 1300,
+       "w": 1900
       },
       {
        "t": 6.82,
@@ -1180,22 +1117,22 @@
   },
   {
    "name": "SC-16",
-   "source": "Original graphic",
+   "source": "Image: The Met · 1989.363.144",
    "cameras": {
-    "m": {
-     "picture": "MAP",
+    "a": {
+     "picture": "WH",
      "keys": [
       {
        "t": 0.0,
-       "x": 960,
-       "y": 540,
-       "w": 1920
+       "x": 1300,
+       "y": 895,
+       "w": 2400
       },
       {
        "t": 16.28,
-       "x": 1010,
-       "y": 548,
-       "w": 1800
+       "x": 2200,
+       "y": 895,
+       "w": 2400
       }
      ]
     }
@@ -1203,69 +1140,24 @@
    "layers": [
     {
      "fx": "FX-02",
-     "picture": "MAP",
-     "camera": "m",
+     "picture": "WH",
+     "camera": "a",
      "span": [
       0,
       16.73
-     ]
-    },
-    {
-     "span": [
-      0,
-      16.73
-     ],
-     "fx": "FX-18",
-     "camera": "m",
-     "tracks": [
-      {
-       "points": [
-        [
-         740,
-         296
-        ],
-        [
-         765,
-         458
-        ],
-        [
-         770,
-         479
-        ],
-        [
-         868,
-         674
-        ],
-        [
-         842,
-         690
-        ],
-        [
-         919,
-         729
-        ],
-        [
-         900,
-         780
-        ]
-       ],
-       "start": 0,
-       "until": 0.05,
-       "kind": "trail",
-       "colour": [
-        176,
-        138,
-        52
-       ],
-       "width": 3,
-       "head": 6
-      }
      ]
     }
    ],
    "subtitle": {
     "size": 24,
     "bottom": 0.975
+   },
+   "title": {
+    "text": "WANG HUI",
+    "at": {
+     "say": "Wang Hui"
+    },
+    "size": 44
    },
    "sfx": [
     {
@@ -1278,22 +1170,22 @@
   },
   {
    "name": "SC-17",
-   "source": "Original graphic · Image: The Met 1979.5a–d",
+   "source": "Image: The Met · 1989.363.144 · 1979.5a–d",
    "cameras": {
-    "m": {
-     "picture": "MAP",
+    "a": {
+     "picture": "WH",
      "keys": [
       {
        "t": 0.0,
-       "x": 1010,
-       "y": 548,
-       "w": 1800
+       "x": 2200,
+       "y": 895,
+       "w": 2400
       },
       {
        "t": 13.43,
-       "x": 1010,
-       "y": 548,
-       "w": 1800
+       "x": 2800,
+       "y": 895,
+       "w": 2200
       }
      ]
     },
@@ -1318,8 +1210,8 @@
    "layers": [
     {
      "fx": "FX-02",
-     "picture": "MAP",
-     "camera": "m",
+     "picture": "WH",
+     "camera": "a",
      "span": [
       0,
       {
@@ -1336,60 +1228,6 @@
        "say": "Instead"
       },
       13.88
-     ]
-    },
-    {
-     "span": [
-      0,
-      {
-       "say": "Instead"
-      }
-     ],
-     "fx": "FX-18",
-     "camera": "m",
-     "tracks": [
-      {
-       "points": [
-        [
-         740,
-         296
-        ],
-        [
-         765,
-         458
-        ],
-        [
-         770,
-         479
-        ],
-        [
-         868,
-         674
-        ],
-        [
-         842,
-         690
-        ],
-        [
-         919,
-         729
-        ],
-        [
-         900,
-         780
-        ]
-       ],
-       "start": 0,
-       "until": 0.05,
-       "kind": "trail",
-       "colour": [
-        176,
-        138,
-        52
-       ],
-       "width": 3,
-       "head": 6
-      }
      ]
     },
     {
@@ -1531,20 +1369,20 @@
    "name": "SC-19",
    "source": "Image: The Metropolitan Museum of Art · 1979.5a–d",
    "cameras": {
-    "a": {
-     "picture": "VA-03",
+    "g": {
+     "picture": "GRID2",
      "keys": [
       {
        "t": 0.0,
-       "x": 1900,
-       "y": 2040,
-       "w": 1200
+       "x": 960,
+       "y": 540,
+       "w": 1920
       },
       {
        "t": 5.0,
-       "x": 1900,
-       "y": 2040,
-       "w": 1150
+       "x": 960,
+       "y": 540,
+       "w": 1800
       }
      ]
     }
@@ -1552,28 +1390,11 @@
    "layers": [
     {
      "fx": "FX-02",
-     "picture": "VA-03",
-     "camera": "a",
+     "picture": "GRID2",
+     "camera": "g",
      "span": [
       0,
       5.45
-     ]
-    },
-    {
-     "fx": "FX-23",
-     "picture": "VA-01",
-     "labels": [
-      "MOUNT TAI",
-      "JINAN"
-     ],
-     "top": 0.13,
-     "span": [
-      0.0,
-      5.45
-     ],
-     "view": [
-      30864,
-      32891
      ]
     }
    ],
@@ -1808,7 +1629,24 @@
        "t": 5.91,
        "x": 2000,
        "y": 1500,
-       "w": 3400
+       "w": 3200
+      }
+     ]
+    },
+    "b": {
+     "picture": "VA-41",
+     "keys": [
+      {
+       "t": 0.0,
+       "x": 2000,
+       "y": 1380,
+       "w": 4000
+      },
+      {
+       "t": 5.91,
+       "x": 2300,
+       "y": 1380,
+       "w": 3500
       }
      ]
     }
@@ -1820,7 +1658,33 @@
      "camera": "a",
      "span": [
       0,
+      2.36
+     ]
+    },
+    {
+     "fx": "FX-02",
+     "picture": "VA-41",
+     "camera": "b",
+     "span": [
+      2.36,
       6.36
+     ]
+    },
+    {
+     "fx": "FX-23",
+     "picture": "VA-01",
+     "labels": [
+      "MOUNT TAI",
+      "JINAN"
+     ],
+     "top": 0.13,
+     "span": [
+      2.36,
+      6.36
+     ],
+     "view": [
+      21840,
+      24107
      ]
     }
    ],
@@ -1833,19 +1697,19 @@
    "source": "Image: The Met · 1979.5a–d · 1984.16a–c · 1988.350a–d",
    "cameras": {
     "a": {
-     "picture": "VA-04",
+     "picture": "VA-42",
      "keys": [
       {
        "t": 0.0,
        "x": 2000,
-       "y": 1500,
+       "y": 1380,
        "w": 3400
       },
       {
        "t": 17.22,
-       "x": 2000,
-       "y": 1500,
-       "w": 3300
+       "x": 1900,
+       "y": 1380,
+       "w": 3000
       }
      ]
     },
@@ -1887,7 +1751,7 @@
    "layers": [
     {
      "fx": "FX-02",
-     "picture": "VA-04",
+     "picture": "VA-42",
      "camera": "a",
      "span": [
       0,
@@ -2372,25 +2236,8 @@
   },
   {
    "name": "SC-29",
-   "source": "Original graphic · Image: The Met 1979.5a–d",
+   "source": "Image: The Metropolitan Museum of Art · 1979.5a–d",
    "cameras": {
-    "m": {
-     "picture": "MAP",
-     "keys": [
-      {
-       "t": 0.0,
-       "x": 960,
-       "y": 540,
-       "w": 1920
-      },
-      {
-       "t": 26.13,
-       "x": 960,
-       "y": 540,
-       "w": 1920
-      }
-     ]
-    },
     "s": {
      "picture": "VA-01",
      "keys": [
@@ -2402,9 +2249,9 @@
       },
       {
        "t": 26.13,
-       "x": 18749,
+       "x": 27333,
        "y": 952,
-       "w": 37500
+       "w": 16000
       }
      ]
     },
@@ -2446,23 +2293,10 @@
    "layers": [
     {
      "fx": "FX-02",
-     "picture": "MAP",
-     "camera": "m",
-     "span": [
-      0,
-      {
-       "say": "More than two thousand miles"
-      }
-     ]
-    },
-    {
-     "fx": "FX-02",
      "picture": "VA-01",
      "camera": "s",
      "span": [
-      {
-       "say": "More than two thousand miles"
-      },
+      0,
       {
        "say": "A vast procession"
       }
@@ -2498,58 +2332,20 @@
      ]
     },
     {
+     "fx": "FX-23",
+     "picture": "VA-01",
+     "labels": [
+      "MOUNT TAI",
+      "JINAN"
+     ],
+     "top": 0.13,
      "span": [
       0,
       {
-       "say": "More than two thousand miles"
+       "say": "A vast procession"
       }
      ],
-     "fx": "FX-18",
-     "camera": "m",
-     "tracks": [
-      {
-       "points": [
-        [
-         740,
-         296
-        ],
-        [
-         765,
-         458
-        ],
-        [
-         770,
-         479
-        ],
-        [
-         868,
-         674
-        ],
-        [
-         842,
-         690
-        ],
-        [
-         919,
-         729
-        ],
-        [
-         900,
-         780
-        ]
-       ],
-       "start": 0,
-       "until": 0.05,
-       "kind": "trail",
-       "colour": [
-        176,
-        138,
-        52
-       ],
-       "width": 3,
-       "head": 6
-      }
-     ]
+     "camera": "s"
     },
     {
      "fx": "FX-23",
