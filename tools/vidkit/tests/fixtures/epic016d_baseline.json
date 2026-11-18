@@ -2992,6 +2992,7 @@
     "duration": 167.267
   },
   "VP-010_en": {
+    "duration": 716.2666666666667,
     "scenes": [
       {
         "name": "SC-1",
@@ -3068,17 +3069,17 @@
         "name": "SC-4",
         "layers": [
           "PanTiltReveal",
-          "ScaleBracket",
+          "PanTiltReveal",
           "SourceLineLayer",
           "SubtitleLayer"
         ],
         "spans": [
           [
             0.0,
-            11.95
+            8.28
           ],
           [
-            8.51,
+            8.28,
             11.95
           ],
           [
@@ -3149,12 +3150,22 @@
         "name": "SC-7",
         "layers": [
           "PanTiltReveal",
+          "PanTiltReveal",
+          "MiniMap",
           "SourceLineLayer",
           "SubtitleLayer"
         ],
         "spans": [
           [
             0.0,
+            4.659999999999997
+          ],
+          [
+            4.659999999999997,
+            17.12
+          ],
+          [
+            4.659999999999997,
             17.12
           ],
           [
@@ -3402,10 +3413,15 @@
         "name": "SC-16",
         "layers": [
           "PanTiltReveal",
+          "MiniMap",
           "SourceLineLayer",
           "SubtitleLayer"
         ],
         "spans": [
+          [
+            0.0,
+            16.73
+          ],
           [
             0.0,
             16.73
@@ -3426,6 +3442,7 @@
           "PanTiltReveal",
           "PanTiltReveal",
           "MiniMap",
+          "MiniMap",
           "SourceLineLayer",
           "SubtitleLayer"
         ],
@@ -3437,6 +3454,10 @@
           [
             3.658999999999992,
             13.88
+          ],
+          [
+            0.0,
+            3.658999999999992
           ],
           [
             3.658999999999992,
@@ -3628,28 +3649,13 @@
         "name": "SC-24",
         "layers": [
           "PanTiltReveal",
-          "PanTiltReveal",
-          "PanTiltReveal",
-          "SplitCompare",
           "SourceLineLayer",
           "SubtitleLayer"
         ],
         "spans": [
           [
             0.0,
-            5.689000000000021
-          ],
-          [
-            5.689000000000021,
             17.67
-          ],
-          [
-            12.100999999999999,
-            17.67
-          ],
-          [
-            7.911000000000001,
-            12.100999999999999
           ],
           [
             0.0,
@@ -3987,7 +3993,7 @@
       {
         "path": "BGM-01_minimal-museum-drone.mp3",
         "start": 0.0,
-        "gain_db": -3.1,
+        "gain_db": -3.1000000000000014,
         "loop": true,
         "seconds": 42.56,
         "fade_in": 1.5,
@@ -3996,7 +4002,7 @@
       {
         "path": "SFX-34_wall-wind.mp3",
         "start": 0.0,
-        "gain_db": -4.1,
+        "gain_db": -4.100000000000001,
         "loop": true,
         "seconds": 29.56,
         "fade_in": 1.0,
@@ -4004,7 +4010,7 @@
       },
       {
         "path": "SFX-35_hooves-bridge.mp3",
-        "start": 7.3,
+        "start": 7.300142857142857,
         "gain_db": 3.5,
         "loop": false,
         "seconds": null,
@@ -4014,7 +4020,7 @@
       {
         "path": "SFX-48_focus-breath.mp3",
         "start": 17.689,
-        "gain_db": -1.6,
+        "gain_db": -1.6000000000000014,
         "loop": false,
         "seconds": null,
         "fade_in": 0.0,
@@ -4032,7 +4038,7 @@
       {
         "path": "BGM-02_piano-cello-history-take1.mp3",
         "start": 41.186,
-        "gain_db": 1.9,
+        "gain_db": 1.8999999999999986,
         "loop": true,
         "seconds": 273.77,
         "fade_in": 1.5,
@@ -4040,8 +4046,8 @@
       },
       {
         "path": "SFX-46_route-draw.mp3",
-        "start": 51.123,
-        "gain_db": 7.9,
+        "start": 51.123000000000005,
+        "gain_db": 7.899999999999999,
         "loop": false,
         "seconds": null,
         "fade_in": 0.0,
@@ -4049,7 +4055,7 @@
       },
       {
         "path": "SFX-35_hooves-bridge.mp3",
-        "start": 112.616,
+        "start": 112.61600000000001,
         "gain_db": 3.5,
         "loop": false,
         "seconds": null,
@@ -4059,15 +4065,15 @@
       {
         "path": "SFX-44_stream-village.mp3",
         "start": 120.165,
-        "gain_db": -15.8,
+        "gain_db": -15.800000000000004,
         "loop": true,
-        "seconds": 16.917,
+        "seconds": 16.916999999999987,
         "fade_in": 2.0,
         "fade_out": 2.0
       },
       {
         "path": "SFX-47_footsteps-path.mp3",
-        "start": 127.835,
+        "start": 127.83500000000001,
         "gain_db": 4.0,
         "loop": false,
         "seconds": null,
@@ -4077,16 +4083,16 @@
       {
         "path": "SFX-42_mountain-wind.mp3",
         "start": 137.082,
-        "gain_db": 4.3,
+        "gain_db": 4.299999999999997,
         "loop": true,
-        "seconds": 32.98,
+        "seconds": 32.97999999999999,
         "fade_in": 2.0,
         "fade_out": 2.0
       },
       {
         "path": "SFX-43_bell-far.mp3",
         "start": 174.834,
-        "gain_db": -21.3,
+        "gain_db": -21.300000000000004,
         "loop": false,
         "seconds": null,
         "fade_in": 0.0,
@@ -4095,7 +4101,7 @@
       {
         "path": "SFX-40_brush-silk.mp3",
         "start": 199.307,
-        "gain_db": 20.1,
+        "gain_db": 20.099999999999994,
         "loop": false,
         "seconds": null,
         "fade_in": 0.0,
@@ -4103,8 +4109,8 @@
       },
       {
         "path": "SFX-46_route-draw.mp3",
-        "start": 210.223,
-        "gain_db": 7.9,
+        "start": 210.2228,
+        "gain_db": 7.899999999999999,
         "loop": false,
         "seconds": null,
         "fade_in": 0.0,
@@ -4113,7 +4119,7 @@
       {
         "path": "SFX-39_ink-grind.mp3",
         "start": 239.021,
-        "gain_db": 12.4,
+        "gain_db": 12.399999999999999,
         "loop": false,
         "seconds": null,
         "fade_in": 0.0,
@@ -4122,7 +4128,7 @@
       {
         "path": "SFX-40_brush-silk.mp3",
         "start": 251.099,
-        "gain_db": 20.1,
+        "gain_db": 20.099999999999994,
         "loop": false,
         "seconds": null,
         "fade_in": 0.0,
@@ -4131,7 +4137,7 @@
       {
         "path": "SFX-41_storeroom-door.mp3",
         "start": 287.346,
-        "gain_db": -7.1,
+        "gain_db": -7.100000000000001,
         "loop": false,
         "seconds": null,
         "fade_in": 0.0,
@@ -4140,16 +4146,16 @@
       {
         "path": "SFX-45_drone-low.mp3",
         "start": 288.346,
-        "gain_db": 4.6,
+        "gain_db": 4.599999999999994,
         "loop": true,
-        "seconds": 24.48,
+        "seconds": 24.480000000000018,
         "fade_in": 2.0,
         "fade_out": 3.0
       },
       {
         "path": "BGM-03_piano-cello-history-take2.mp3",
         "start": 312.71,
-        "gain_db": -6.3,
+        "gain_db": -6.300000000000004,
         "loop": true,
         "seconds": 151.36,
         "fade_in": 1.5,
@@ -4212,23 +4218,22 @@
       {
         "path": "BGM-12_unresolved-afterimage.mp3",
         "start": 462.182,
-        "gain_db": -11.9,
+        "gain_db": -11.900000000000002,
         "loop": true,
-        "seconds": 15.85,
+        "seconds": 15.850000000000023,
         "fade_in": 1.5,
         "fade_out": 1.5
       },
       {
         "path": "BGM-14_wistful-lanterns.mp3",
         "start": 476.354,
-        "gain_db": -17.2,
+        "gain_db": -17.200000000000003,
         "loop": true,
-        "seconds": 239.48,
+        "seconds": 239.47999999999996,
         "fade_in": 3.0,
         "fade_out": 3.0
       }
-    ],
-    "duration": 716.267
+    ]
   },
   "VP-007_vi": {
     "scenes": [
