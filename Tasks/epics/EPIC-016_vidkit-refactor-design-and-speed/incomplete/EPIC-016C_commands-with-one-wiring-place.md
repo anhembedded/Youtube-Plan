@@ -6,7 +6,7 @@
 **Size:** L — 12 tệp lệnh trong `project`, test mô-đun cho từng bước của quy trình
 **Epic:** [EPIC-016](../README.md)
 **Gate:** Implement
-**Depends on:** [EPIC-016B](EPIC-016B_fix-three-defects-and-project-check.md) (ba test hồi quy có trước để giữ hành vi)
+**Depends on:** [EPIC-016B](../completed/EPIC-016B_fix-three-defects-and-project-check.md) (ba test hồi quy có trước để giữ hành vi)
 
 ---
 

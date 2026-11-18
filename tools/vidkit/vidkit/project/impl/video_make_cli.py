@@ -85,7 +85,7 @@ def run_video_make(args: argparse.Namespace, workers: int) -> int:
         (project.folder / manifest.NAME).unlink(missing_ok=True)
         t3 = watch.seconds()
         _step(3, "build, lint, render and check the file")
-        code = run_video_build(argparse.Namespace(folder=args.folder, quality=args.quality, encoder=args.encoder, workers=args.workers, repo=repo, lint_only=False), workers)
+        code = run_video_build(argparse.Namespace(folder=args.folder, quality=args.quality, encoder=args.encoder, accel=getattr(args, "accel", "auto"), workers=args.workers, repo=repo, lint_only=False), workers)
         if code:
             return code
         print(f"step 3 completed in {watch.seconds() - t3:.2f} s")

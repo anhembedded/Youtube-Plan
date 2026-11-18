@@ -62,7 +62,7 @@ def run_video_scene(args: argparse.Namespace, workers: int) -> int:
     try:
         repo = args.repo or _repo_root(args.folder)
         project = JsonProjectLoader(repo).load(args.folder)
-        built, ctx, linter = compose_video(project, load_pack(project, repo))
+        built, ctx, linter = compose_video(project, load_pack(project, repo), accel=getattr(args, "accel", "auto"))
         findings = linter.run(built.scene)
         for f in findings:
             print(f"{f.severity.upper()} {f.code} {f.scene} {f.second if f.second is None else format(f.second, '.1f')} s: {f.message}")

@@ -75,7 +75,7 @@ Lỗi là `VidkitError` hay con của nó, nêu tệp, cảnh, giây và cách s
 | :--- | :--- |
 | Đơn vị | (các phần thuần ở `core`, `scene`, `audio`) |
 | Mô-đun | manifest: nội dung, mã băm đổi thì cũ (từng đầu vào), đầu dòng Windows, đường dẫn có `\\`, giản đồ lạ, tệp hỏng; `video-check` báo manifest cũ; trình dựng đo mức khi bỏ trống, lỗi khi thiếu máy đo; lỗi `scenes.json`; lệnh giọng |
-| Tích hợp | `video-build --lint-only` và `video-frame` trên `VP-001`; id dự án duy nhất; chạy tay `video-make` trên `VP-001` (5 phút, ghi ở EPIC-009U, Notes) |
+| Tích hợp | `video-build --lint-only` và `video-frame` trên `VP-001`; id dự án duy nhất; chạy tay `video-make` trên `VP-001` (5 phút, ghi ở EPIC-009U, Notes); `TestAllProjectsCompose` dựng cảnh và lint mọi dự án `produce/VP-*` trong repo (EPIC-016B) |
 | Hồi quy | (các lỗi cũ của video 07 ở `tests/regression`) |
 
 ## 8. Phủ yêu cầu

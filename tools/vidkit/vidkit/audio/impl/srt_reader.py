@@ -39,7 +39,10 @@ class SrtReader(SubtitleReader):
         return blocks + ([current] if current else [])
 
     def read(self, path: Path) -> list[Cue]:
-        text = Path(path).read_text(encoding="utf-8-sig").replace("\r\n", "\n")
+        p = Path(path)
+        if not p.is_file():
+            raise AudioError(f"subtitle file not found: {p.name}", file=str(path), fix="point inputs.subtitles at the .srt file, or run video-subtitles to create it")
+        text = p.read_text(encoding="utf-8-sig").replace("\r\n", "\n")
         cues = []
         for lines in self._blocks(text):
             at = next((i for i, line in enumerate(lines) if "-->" in line), None)

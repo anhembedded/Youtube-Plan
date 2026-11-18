@@ -28,7 +28,10 @@ class MarkdownScriptVoiceReader(ScriptVoiceReader):
             raise AudioError(f"a pattern of the script template is not valid: {e}", fix="fix `heading` or `name_pattern`") from e
 
     def read(self, script: Path) -> list[tuple[str, str]]:
-        text = Path(script).read_text(encoding="utf-8")
+        p = Path(script)
+        if not p.is_file():
+            raise AudioError(f"script file not found: {p.name}", file=str(script), fix="point inputs.script at the script file")
+        text = p.read_text(encoding="utf-8")
         m = self._heading.search(text)
         if not m:
             raise AudioError("the script has no scene table", file=str(script), fix=f"add a table under a heading that matches {self._heading.pattern!r}")
