@@ -62,7 +62,7 @@ class CommandWiring(CommandFactory):
         self._clock = clock or SystemClock()
         self._probe = probe or FallbackProbe(FfprobeProbe(), FfmpegInfoProbe())
         self._meter = meter or FfmpegMeter()
-        self._frame_grabber = frame_grabber or FfmpegFrameGrabber()
+        self._frame_grabber = frame_grabber or FfmpegFrameGrabber(reporter=self._reporter)
         self._sound_mixer = sound_mixer or FfmpegSoundMixer()
         self._track_cutter = FfmpegTrackCutter()
         self._srt_reader = SrtReader()

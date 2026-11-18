@@ -22,21 +22,25 @@ class GridSheetMaker(SheetMaker):
     """
     LABEL = 18
 
-    def __init__(self, grabber: FrameGrabber, tile: int = 270, columns: int = 4, per_sheet: int = 12) -> None:
+    def __init__(self, grabber: FrameGrabber, tile: int = 270, columns: int = 4, per_sheet: int = 12, reporter=None) -> None:
         if tile < 1 or columns < 1 or per_sheet < 1:
             raise ValueError("a sheet needs a tile width, a column count and a page size of at least 1")
-        self._grabber, self.tile, self.columns, self.per_sheet = grabber, tile, columns, per_sheet
+        self._grabber, self.tile, self.columns, self.per_sheet, self._reporter = grabber, tile, columns, per_sheet, reporter
 
     def make(self, path: Path, times: Sequence[float], out: Path) -> Sheets:
         out = Path(out)
         out.mkdir(parents=True, exist_ok=True)
         grabbed = list(zip(times, self._grabber.grab_many(path, times, self.tile)))
         frames = [(t, image) for t, image in grabbed if image is not None]
+        total_pages = (len(frames) + self.per_sheet - 1) // self.per_sheet if frames else 0
         pages = []
         for k in range(0, len(frames), self.per_sheet):
-            page = out / f"sheet_{k // self.per_sheet + 1:02d}.png"
+            page_idx = k // self.per_sheet + 1
+            page = out / f"sheet_{page_idx:02d}.png"
             self._page(frames[k:k + self.per_sheet]).save(page)
             pages.append(page)
+            if self._reporter:
+                self._reporter.info(f"contact sheet {page_idx}/{total_pages} saved: {page.name}")
         return Sheets(tuple(pages), tuple(t for t, image in grabbed if image is None))
 
     def _page(self, part: Sequence[tuple[float, Image.Image]]) -> Image.Image:

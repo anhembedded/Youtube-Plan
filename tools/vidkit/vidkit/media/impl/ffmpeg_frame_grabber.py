@@ -6,7 +6,7 @@ import os
 import shutil
 import subprocess
 from collections.abc import Sequence
-from concurrent.futures import ThreadPoolExecutor
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
 from PIL import Image
@@ -25,9 +25,10 @@ class FfmpegFrameGrabber(FrameGrabber):
     'ffmpeg'
     """
 
-    def __init__(self, ffmpeg: str = "ffmpeg", workers: int | None = None) -> None:
+    def __init__(self, ffmpeg: str = "ffmpeg", workers: int | None = None, reporter=None) -> None:
         self.executable = ffmpeg
         self.workers = workers if workers is not None else max(2, min(8, (os.cpu_count() or 2) // 2))   # ffmpeg runs at once; each is short and decodes with threads too
+        self.reporter = reporter
 
     def grab_many(self, path: Path, seconds: Sequence[float], width: int) -> list[Image.Image | None]:
         """The frames of `grab`, taken by up to `workers` ffmpeg runs at the same time (EPIC-014B): each run decodes only from the keyframe before its second, so a
@@ -35,8 +36,17 @@ class FfmpegFrameGrabber(FrameGrabber):
         """
         if len(seconds) < 2:
             return super().grab_many(path, seconds, width)
-        with ThreadPoolExecutor(max_workers=min(self.workers, len(seconds))) as pool:
-            return list(pool.map(lambda s: self.grab(path, s, width), seconds))
+        total = len(seconds)
+        results: list[Image.Image | None] = [None] * total
+        done = 0
+        with ThreadPoolExecutor(max_workers=min(self.workers, total)) as pool:
+            futures = {pool.submit(self.grab, path, s, width): i for i, s in enumerate(seconds)}
+            for fut in as_completed(futures):
+                results[futures[fut]] = fut.result()
+                done += 1
+                if self.reporter and total >= 10 and (done % 20 == 0 or done == total):
+                    self.reporter.info(f"extracted {done}/{total} review frames ({done * 100 // total}%)")
+        return results
 
     def grab(self, path: Path, second: float, width: int) -> Image.Image | None:
         exe = shutil.which(self.executable)
