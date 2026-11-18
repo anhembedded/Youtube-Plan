@@ -1,0 +1,61 @@
+# EPIC-017 — Tracking
+
+- **Epic:** [README](README.md)
+- **Status:** 🔵 Planned
+- **Target completion:** None — không có deadline ([Clarify §5.1](../../../Docs/Project-Management/Initiation-phase/Clarify/Clarify.md), C4)
+- **Renders:** GitHub Markdown, VS Code Mermaid preview, or mermaid.live.
+
+---
+
+## 1. Schedule (Gantt)
+
+```mermaid
+gantt
+    title EPIC-017 - He thong san xuat phim tai lieu 3 quy trinh x 8 tang
+    dateFormat  YYYY-MM-DD
+    axisFormat  %d/%m
+    todayMarker stroke-width:2px,stroke:#d33,opacity:0.6
+
+    section Phases
+    Chot kien truc va lap epic (D-141)            :done,    s1, 2026-11-18, 1d
+
+    section 1 Xay khung sach tren propose
+    EPIC-017A Scaffold propose dirs and init_video :         a, after s1, 1d
+    EPIC-017B Process 2 Directing and Creation     :         b, after a, 1d
+    EPIC-017C Process 1 Editorial and Evidence     :         c, after a, 1d
+    EPIC-017D Process 3 Production and QC          :         d, after b c, 1d
+
+    section 2 Nghiem thu va Chuyen doi
+    EPIC-017E Owner review on propose              :crit,    e, after d, 1d
+    EPIC-017F Migrate AMN-8 AMN-13 and cleanup     :         f, after e, 1d
+    Exit check                                     :milestone, m1, after f, 0d
+```
+
+---
+
+## 2. Task matrix
+
+| Id | Task | Branch / PR | Risk | Status | Target / Merged |
+| :--- | :--- | :--- | :-: | :--- | :--- |
+| [EPIC-017A](incomplete/EPIC-017A_scaffold-propose-dirs-templates-and-init-script.md) | Tạo khung thư mục `propose/documentary-system/`, mẫu video (`long`/`short`, `en`/`vi`, `TRACKING.md`, `DECISIONS.md`), cổng `QG-0`..`QG-8` và script `init_video.py` | `main` | 🟢 | 🔵 Planned | — |
+| [EPIC-017B](incomplete/EPIC-017B_process-2-directing-and-creation-workflows.md) | Xây Quy trình 2 — Đạo diễn & Sáng tác (`WORKFLOW_03`..`06`) và 2 tệp hướng dẫn đạo diễn | `main` | 🟡 | 🔵 Planned | — |
+| [EPIC-017C](incomplete/EPIC-017C_process-1-editorial-and-evidence-workflows.md) | Xây Quy trình 1 — Nội dung & Chứng cứ (`WORKFLOW_01`, `02`) và hướng dẫn kiểm toán bằng chứng | `main` | 🟢 | 🔵 Planned | — |
+| [EPIC-017D](incomplete/EPIC-017D_process-3-production-and-qc-workflows.md) | Xây Quy trình 3 — Sản xuất & Kiểm định (`WORKFLOW_07` 5 vai, `WORKFLOW_08`) và hướng dẫn viết lời kể | `main` | 🟡 | 🔵 Planned | — |
+| [EPIC-017E](incomplete/EPIC-017E_owner-review-and-calibration-on-propose.md) | Kiểm thử toàn bộ hệ thống trên `propose/` và trình owner duyệt trước khi hợp nhất | `main` | 🟡 | 🔵 Planned | — |
+| [EPIC-017F](incomplete/EPIC-017F_migrate-amn8-amn13-and-retire-old-dirs.md) | Đổ dữ liệu `AMN-8`, `AMN-13` sang cấu trúc mới, cập nhật bộ hướng dẫn của trợ lý và xóa thư mục cũ | `main` | 🔴 | 🔵 Planned | — |
+
+---
+
+## 3. Log
+
+| Date | Item | Event and outcome |
+| :--- | :--- | :--- |
+| 2026-11-18 | Scaffold | Ghi nhận [D-141](../../../Docs/Decisions/D-141_three-process-8-layer-documentary-system.md), khởi tạo `EPIC-017` và 6 task con (`EPIC-017A` đến `EPIC-017F`). |
+
+---
+
+## 4. Blockers and dependencies
+
+| Blocker or dependency | Tasks affected | Resolution / owner | Status |
+| :--- | :--- | :--- | :--- |
+| Owner duyệt bộ khung hoàn chỉnh trên `propose/documentary-system/` trước khi chuyển đổi ngách thật | EPIC-017F | Owner xem kết quả ở `EPIC-017E` và xác nhận cho phép gộp | 🟡 Open |
