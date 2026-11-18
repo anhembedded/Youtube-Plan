@@ -6,6 +6,7 @@
   "seconds": 0.4
  },
  "pictures": {
+  "KX": "VA-15_portrait-of-kangxi-emperor-42.141.2.jpg",
   "ROWS": "VA-47_kangxi-scroll3-1979.5-scroll-in-three-rows.jpg",
   "GRID2": "VA-46_kangxi-scroll3-1979.5-colour-grid-2x2-b.jpg",
   "WH": "VA-39_met-1989.363.144-wang-hui-mountains-after-rain-1695.jpg",
@@ -438,34 +439,63 @@
   },
   {
    "name": "SC-7",
-   "source": "Image: The Metropolitan Museum of Art · 1979.5a–d",
+   "source": "Image: The Met · 42.141.2 · 1979.5a–d",
    "cameras": {
     "a": {
-     "picture": "VA-01",
+     "picture": "KX",
      "keys": [
       {
        "t": 0.0,
-       "x": 28000,
-       "y": 952,
-       "w": 3387
+       "x": 1278,
+       "y": 1000,
+       "w": 2400
       },
       {
        "t": 16.67,
-       "x": 23467,
-       "y": 952,
-       "w": 3387
+       "x": 1278,
+       "y": 1500,
+       "w": 2400
       }
-     ],
-     "ease": "linear"
+     ]
+    },
+    "b": {
+     "picture": "VA-03",
+     "keys": [
+      {
+       "t": 0.0,
+       "x": 2283,
+       "y": 690,
+       "w": 1100
+      },
+      {
+       "t": 16.67,
+       "x": 2150,
+       "y": 700,
+       "w": 1500
+      }
+     ]
     }
    },
    "layers": [
     {
      "fx": "FX-02",
-     "picture": "VA-01",
+     "picture": "KX",
      "camera": "a",
      "span": [
       0,
+      {
+       "say": "The article argues"
+      }
+     ]
+    },
+    {
+     "fx": "FX-02",
+     "picture": "VA-03",
+     "camera": "b",
+     "span": [
+      {
+       "say": "The article argues"
+      },
       17.12
      ]
     },
@@ -478,10 +508,15 @@
      ],
      "top": 0.13,
      "span": [
-      0.0,
+      {
+       "say": "The article argues"
+      },
       17.12
      ],
-     "camera": "a"
+     "view": [
+      30864,
+      32891
+     ]
     }
    ],
    "subtitle": {
