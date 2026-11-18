@@ -30,18 +30,18 @@
   - Lắng đọng / Dư âm (90 - 100% thời lượng): [Chiêm nghiệm sâu sắc, dư ba kéo dài...]
 
 ### Module 3: Ngữ pháp Thị giác (Visual Grammar & Palette)
-- **Bảng màu chủ đạo (Color Palette):** [Tông ấm cổ kính, xám tro tro tàn, xanh thẫm u tịch...]
+- **Bảng màu chủ đạo (Color Palette):** [Tông màu điện ảnh phù hợp với chủ đề: tông trầm hoài niệm, tương phản cao, gam lạnh tài liệu, hay gam ấm cổ điển...]
 - **Ngôn ngữ khung hình & cú máy (Camera Movement):**
-  - Cận cảnh chi tiết (Macro/Close-up): [Đặc tả vân nứt, vết gỉ đồng, nét bút...]
-  - Toàn cảnh (Wide): [Bối cảnh không gian thời đại, sự cô độc của hiện vật...]
-  - Chuyển động máy (Pan, Tilt, Push-in): [Cú đẩy máy chậm rãi tạo cảm giác soi rọi lịch sử...]
-- **Ẩn dụ thị giác xuyên suốt (Visual Motifs):** [Hình ảnh ngọn lửa lập lòe, giọt nước rơi, dòng thời gian cuộn lại...]
+  - Cận cảnh chi tiết (Macro/Close-up): [Đặc tả nét mặt nhân chứng, vết rách văn bản, chi tiết trang thiết bị, hiện vật, bản đồ...]
+  - Toàn cảnh (Wide): [Bối cảnh không gian thời đại, chiến trường, đô thị, công trường, khung cảnh lịch sử...]
+  - Chuyển động máy (Pan, Tilt, Push-in): [Cú đẩy máy chậm rãi tạo cảm giác soi rọi sự thật, cú lia rộng tạo sự choáng ngợp...]
+- **Ẩn dụ thị giác xuyên suốt (Visual Motifs):** [Hình tượng ngọn lửa, con đường mòn, kim đồng hồ đếm ngược, bóng đổ, dòng người...]
 
 ### Module 4: Ngữ pháp Âm thanh & Khoảng lặng (Audio Grammar & Silence)
-- **Nhạc nền chủ đạo (BGM Character):** [Tiếng cello trầm mặc, đàn tranh cổ, drone tối giản...]
-- **Tiếng động thực tế (Foley & SFX):** [Tiếng cào kim loại, tiếng bước chân lạo xạo trên sỏi, tiếng gõ chuông vang xa...]
+- **Nhạc nền chủ đạo (BGM Character):** [Dàn dây, cello trầm mặc, ambient drone tối giản, âm thanh bộ gõ dồn dập, hoặc âm hưởng thời kỳ...]
+- **Tiếng động thực tế (Foley & SFX):** [Tiếng gõ máy chữ, tiếng bánh xích xe, tiếng bước chân, tiếng xào xạc giấy tờ, tiếng gió rít...]
 - **Chiến lược khoảng lặng (Negative Space / Strategic Silence):**
-  - Vị trí rơi vào im lặng hoàn toàn: [Ở giây thứ ..., sau khi một câu hỏi nặng nề được đọc lên...]
+  - Vị trí rơi vào im lặng hoàn toàn: [Ở giây thứ ..., sau khi một câu hỏi nặng nề hoặc một sự thật chấn động được đọc lên...]
   - Quy chuẩn an toàn: Giữ khoảng lặng dưới 3 giây để tránh bị nền tảng gắn cờ lỗi phát âm thanh.
 
 ### Module 5: Nhịp điệu & Quán tính Dẫn chuyện (Pacing & Momentum)
@@ -49,8 +49,8 @@
 - **Nhịp thở của câu chuyện (Breathing Rooms):** [Những khoảng dừng giữa các đợt dồn thông tin để khán giả kịp tiêu hóa tri thức]
 
 ### Module 6: Điểm neo Giác quan (Sensory Anchors)
-- **Chi tiết giác quan chạm sâu:** [Mùi ẩm mốc của thư viện cổ, độ lạnh ngắt của lưỡi gươm, ánh sáng vàng vọt hắt qua khe cửa...]
-- **Vật thể biểu tượng:** [Chi tiết cụ thể nào được chọn làm biểu tượng neo giữ tâm trí khán giả?]
+- **Chi tiết giác quan chạm sâu:** [Mùi ẩm mốc của hồ sơ mật, tiếng rít kim loại của vũ khí, ánh sáng chói lòa của bom đạn, tiếng còi tàu trong đêm...]
+- **Vật thể hoặc thời khắc biểu tượng:** [Chi tiết cụ thể nào được chọn làm biểu tượng neo giữ tâm trí khán giả?]
 
 ---
 

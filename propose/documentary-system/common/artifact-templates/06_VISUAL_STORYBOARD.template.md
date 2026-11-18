@@ -21,11 +21,11 @@
 
 | Shot # | Khớp Beat | Thời lượng | Cỡ cảnh & Cú máy | Mô tả Hình ảnh & Ẩn dụ Thị giác | Chuyển động (Motion / Pan / Zoom) | Tệp tư liệu nguồn (`assets/images/`) |
 | :---: | :---: | :---: | :--- | :--- | :--- | :--- |
-| **S01** | B01 | 0:00 - 0:08 | Extreme Close-Up (ECU) | Bề mặt hoa văn đồng thau cổ, ánh sáng quét ngang qua vết nứt | Slow Push-in (đẩy chậm vào tâm hoa văn) | `assets/images/IMG_01_detail.jpg` |
-| **S02** | B01 | 0:08 - 0:20 | Medium Close-Up (MCU) | Toàn thể hình dáng hiện vật lơ lửng giữa bóng tối vô tận | Slow Rotation / Tilted angle | `assets/images/IMG_02_silhouette.png` |
-| **S03** | B02 | 0:20 - 0:35 | Wide Shot (WS) | Bản đồ cổ hoặc không gian di chỉ khảo cổ nơi phát hiện | Pan ngang từ trái sang phải | `assets/images/IMG_03_map_archive.jpg` |
-| **S04** | B02 | 0:35 - 0:50 | Close-Up (CU) | Bức ảnh tư liệu trắng đen của những nhà khảo cổ đầu tiên | Subtle Zoom out + Film grain overlay | `assets/images/IMG_04_excavation_1924.jpg` |
-| **S05** | B03 | 0:50 - 1:15 | Macro / Detail | Chi tiết một con chim Lạc hoặc họa tiết chiến binh | Track theo đường viền hoa văn | `assets/images/IMG_05_warrior_motif.jpg` |
+| **S01** | B01 | 0:00 - 0:08 | Extreme Close-Up (ECU) | Đặc tả chi tiết tài liệu/chân dung/bối cảnh, ánh sáng quét ngang qua chi tiết quan trọng | Slow Push-in (đẩy chậm vào tâm điểm) | `assets/images/IMG_01_detail.jpg` |
+| **S02** | B01 | 0:08 - 0:20 | Medium Close-Up (MCU) | Toàn thể nhân vật hoặc chủ thể nổi bật giữa không gian nền tương phản | Slow Rotation / Tilted angle | `assets/images/IMG_02_subject.png` |
+| **S03** | B02 | 0:20 - 0:35 | Wide Shot (WS) | Bản đồ địa bàn, không gian lưu trữ hoặc chiến trường/đô thị nơi diễn ra sự kiện | Pan ngang từ trái sang phải | `assets/images/IMG_03_map_archive.jpg` |
+| **S04** | B02 | 0:35 - 0:50 | Close-Up (CU) | Bức ảnh tư liệu gốc hoặc trích lục văn bản tài liệu của thời kỳ đó | Subtle Zoom out + Film grain overlay | `assets/images/IMG_04_archive_record.jpg` |
+| **S05** | B03 | 0:50 - 1:15 | Macro / Detail | Chi tiết con dấu, chữ ký, hoặc trang thiết bị gắn liền với sự kiện | Track theo dòng văn bản hoặc chi tiết | `assets/images/IMG_05_evidence_motif.jpg` |
 
 ---
 

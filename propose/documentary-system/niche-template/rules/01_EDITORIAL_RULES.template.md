@@ -8,14 +8,14 @@
 
 ## 1. Năm Nguyên tắc Biên tập Cốt lõi (Core Editorial Principles)
 
-1. **Nguyên tắc 1: Tiếp cận qua Hiện vật / Câu chuyện Cụ thể (Concrete Anchors):**
-   - Không giảng giải lịch sử trừu tượng một cách khô khan. Mọi câu chuyện phải bắt đầu từ một vật thể, một con người hoặc một thời khắc cụ thể.
+1. **Nguyên tắc 1: Tiếp cận qua Chủ thể / Nhân vật / Biến cố Cụ thể (Concrete Anchors):**
+   - Không giảng giải lý thuyết hay lịch sử trừu tượng một cách khô khan. Mọi câu chuyện phải bắt đầu và neo vào một con người, một biến cố, một tài liệu, hay một hiện vật cụ thể.
 2. **Nguyên tắc 2: Tôn trọng Sự thật Đa chiều (Multidimensional Truth):**
-   - Lịch sử không có một góc nhìn duy nhất. Khi có nhiều luồng quan điểm của các nhà nghiên cứu, phải trình bày công tâm, không áp đặt kết luận phiến diện.
+   - Sự thật lịch sử hay sự kiện phức tạp hiếm khi chỉ có một lăng kính duy nhất. Khi có nhiều luồng nhận định của các bên liên quan, phải trình bày công tâm, không áp đặt kết luận phiến diện.
 3. **Nguyên tắc 3: Giọng văn Điềm đạm & Khách quan (Objective & Restrained Tone):**
-   - Tránh khoa trương giật gân rẻ tiền ("kinh hoàng", "chấn động thế giới"). Sức nặng của câu chuyện đến từ chính bản thân sự thật và chi tiết chân thực.
+   - Tránh khoa trương giật gân rẻ tiền ("kinh hoàng", "chấn động thế giới"). Sức nặng của bộ phim tài liệu đến từ chính bản thân sự thật và chi tiết chân thực.
 4. **Nguyên tắc 4: Kết nối với Hiện tại (Contemporary Resonance):**
-   - Mỗi câu chuyện quá khứ phải để lại một bài học, một câu hỏi hoặc một sự chiêm nghiệm có ý nghĩa đối với người sống trong thời đại hôm nay.
+   - Mỗi câu chuyện quá khứ phải để lại một bài học, một câu hỏi hoặc một sự chiêm nghiệm có ý nghĩa đối với người xem hôm nay.
 5. **Nguyên tắc 5: Tối ưu cho Đôi tai (Spoken Word First):**
    - Lời văn viết ra là để nghe, không phải để đọc thầm. Câu từ phải gãy gọn, có nhịp điệu tự nhiên, từ ngữ giàu tính gợi hình.
 

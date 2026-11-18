@@ -12,9 +12,9 @@
 
 ---
 
-## 2. Bản đồ Nguồn Tài liệu & Học thuật (Ecosystem of Sources)
-- **Các viện bảo tàng trọng điểm:** [Danh sách bảo tàng có lưu trữ tư liệu liên quan]
-- **Kho lưu trữ mở & Thư viện số:** [Các nguồn trực tuyến cung cấp ảnh CC0 chất lượng cao]
+## 2. Bản đồ Nguồn Tài liệu & Lưu trữ (Ecosystem of Sources)
+- **Các cơ quan lưu trữ & Viện nghiên cứu trọng điểm:** [Danh sách cơ quan lưu trữ, viện bảo tàng, trường đại học có tài liệu liên quan]
+- **Kho lưu trữ mở & Thư viện số:** [Các nguồn trực tuyến cung cấp tư liệu và ảnh CC0 chất lượng cao]
 
 ---
 

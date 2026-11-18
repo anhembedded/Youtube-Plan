@@ -39,7 +39,7 @@ Mọi khuyết tật phát hiện đều phải được mô tả đầy đủ t
 
 | Mã lỗi | Vị trí (Shot / Beat / Đoạn) | Vai phản biện | Mức độ (Critical / Major / Minor) | Mô tả lỗi & Cơ chế gốc | Hệ quả nếu giữ nguyên | Đề xuất xử lý | Đánh đổi (Trade-off) | Trạng thái |
 | :---: | :---: | :---: | :---: | :--- | :--- | :--- | :--- | :---: |
-| `ERR-01` | Shot 04 (0:40) | Fact Auditor | Major | Lời kể khẳng định cổ vật được tìm thấy năm 1920 nhưng tài liệu ghi nhận là 1924 (`F-02`). Cơ chế: nhầm lẫn trong quá trình viết kịch bản lượt 2. | Làm mất uy tín học thuật của kênh | Sửa năm thành 1924 và thu lại câu thoại này | Tốn 3 phút render lại câu thoại | 🟢 Đã sửa |
+| `ERR-01` | Shot 04 (0:40) | Fact Auditor | Major | Lời kể khẳng định sự kiện diễn ra vào năm 1962 nhưng tài liệu lưu trữ xác nhận là 1964 (`F-02`). Cơ chế: nhầm lẫn trong quá trình viết kịch bản lượt 2. | Làm sai lệch dữ kiện lịch sử của tập phim | Sửa mốc thời gian thành 1964 và thu lại câu thoại này | Tốn 3 phút render lại câu thoại | 🟢 Đã sửa |
 | `ERR-02` | Seq 3 (4:15) | Narrative Critic | Minor | Nhạc nền dồn dập kéo dài quá 1 phút không có điểm nghỉ. Cơ chế: thiếu khoảng lặng âm thanh. | Gây mệt mỏi thính giác cho người nghe | Chèn 1.5s im lặng hoàn toàn sau câu hỏi lật ngược tình thế | Phải chỉnh lại keyframe của track BGM | 🟢 Đã sửa |
 
 ---

@@ -23,13 +23,13 @@
 
 ## 2. Từ điển Phiên âm & Xử lý Phát âm (Pronunciation Glossary)
 
-Bảng chuẩn hóa các từ dễ bị đọc sai (tên riêng Hán-Việt, địa danh, tên nước ngoài, thuật ngữ chuyên ngành):
+Bảng chuẩn hóa các từ dễ bị đọc sai (tên riêng, địa danh, tên nước ngoài, thuật ngữ chuyên ngành, mốc thời gian):
 
-| Từ ngữ gốc trong kịch bản | Cách viết phiên âm cho AI đọc | Chuẩn quốc tế (IPA / Hán-Việt) | Ghi chú & Ngữ cảnh |
+| Từ ngữ gốc trong kịch bản | Cách viết phiên âm cho AI đọc | Chuẩn quốc tế / Phiên âm | Ghi chú & Ngữ cảnh |
 | :--- | :--- | :--- | :--- |
-| [Ví dụ: Đồng Dương] | Đồng Dương | D-ong D-uong | Di chỉ khảo cổ học Champa |
-| [Ví dụ: Guimet] | Ghi-mê | [ɡi.mɛ] | Bảo tàng quốc gia nghệ thuật châu Á Guimet |
-| [Ví dụ: Avalokiteshvara] | A-va-lô-ki-tê-sva-ra | Quan Thế Âm Bồ Tát | Danh xưng tiếng Phạn |
+| [Ví dụ: Washington] | Oa-sinh-tơn | [ˈwɒʃɪŋtən] | Thủ đô hoặc nhân vật lịch sử |
+| [Ví dụ: Tonkin] | Tôn-kin | [tɒnˈkɪn] | Địa danh lịch sử |
+| [Ví dụ: McNamara] | Mắc-na-ma-ra | [ˌmæk.nəˈmær.ə] | Nhân vật trong tài liệu giải mật |
 
 ---
 

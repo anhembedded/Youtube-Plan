@@ -22,20 +22,20 @@
 [Đoạn văn ngắn 2-3 câu khơi gợi nội dung và đặt câu hỏi mở cho người xem]
 
 ---
-📌 Nguồn tư liệu & Tham khảo học thuật:
-- [Tên nguồn 1, tác giả, năm]
-- [Tên bảo tàng / lưu trữ]
+📌 Nguồn tư liệu & Tham khảo:
+- [Tên tài liệu / Văn bản lưu trữ / Tác giả, năm]
+- [Cơ quan lưu trữ / Thư viện / Viện nghiên cứu]
 
 ---
 ⏳ Các mốc thời gian (Timestamps - dành cho bản dài):
-0:00 - Mở đầu: Nghịch lý cổ vật
+0:00 - Mở đầu: Nghịch lý câu chuyện
 1:30 - Hành trình lần theo dấu vết
 3:45 - Biến cố bị che giấu
 6:30 - Sự thật sáng tỏ
 8:00 - Lắng đọng & Dư ba
 
 ---
-#TênNgách #LịchSử #TàiLiệu #CổVật
+#TênNgách #PhimTaiLieu #LichSu #HoSo
 ```
 
 ---
@@ -48,6 +48,6 @@
 ## 4. Ý tưởng Ảnh bìa (Thumbnail Concept)
 
 - **Bản phác thảo / Ảnh hoàn chỉnh:** `photo-set/thumbnail_final.jpg`
-- **Yếu tố thị giác chính:** [Khuôn mặt hiện vật trong bóng tối, độ tương phản cao]
-- **Chữ trên ảnh bìa (Text on Thumbnail - tối đa 3-4 từ):** [BÍ ẨN 2.000 NĂM]
+- **Yếu tố thị giác chính:** [Chân dung nhân vật hoặc chi tiết cốt lõi của sự kiện trong không gian tương phản cao]
+- **Chữ trên ảnh bìa (Text on Thumbnail - tối đa 3-4 từ):** [BÍ MẬT 1964]
 - **Thử nghiệm hiển thị (Thumbnail Preview):** Đã kiểm tra rõ nét ở kích thước icon 120x68 px trên điện thoại.
