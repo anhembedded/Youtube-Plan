@@ -6,8 +6,8 @@
   "seconds": 0.4
  },
  "pictures": {
+  "RULER": "VA-47_scroll-ruler-plate.png",
   "KX": "VA-15_portrait-of-kangxi-emperor-42.141.2.jpg",
-  "ROWS": "VA-47_kangxi-scroll3-1979.5-scroll-in-three-rows.jpg",
   "GRID2": "VA-46_kangxi-scroll3-1979.5-colour-grid-2x2-b.jpg",
   "WH": "VA-39_met-1989.363.144-wang-hui-mountains-after-rain-1695.jpg",
   "GRID": "VA-45_kangxi-scroll3-1979.5-colour-grid-2x2.jpg",
@@ -236,7 +236,7 @@
   },
   {
    "name": "SC-4",
-   "source": "Image: The Met · 1979.5a–d",
+   "source": "Image: The Met · 1979.5a–d · Original graphic",
    "cameras": {
     "b": {
      "picture": "VA-01",
@@ -248,19 +248,35 @@
        "w": 2027
       },
       {
-       "t": 9.78,
-       "x": 28667,
-       "y": 952,
-       "w": 3520
+       "t": 8.05,
+       "x": 18749,
+       "y": 4853,
+       "w": 37500
       },
       {
        "t": 11.5,
-       "x": 28667,
-       "y": 952,
-       "w": 3520
+       "x": 18749,
+       "y": 4853,
+       "w": 37500
       }
-     ],
-     "ease": "curve"
+     ]
+    },
+    "r": {
+     "picture": "RULER",
+     "keys": [
+      {
+       "t": 0.0,
+       "x": 960,
+       "y": 540,
+       "w": 1920
+      },
+      {
+       "t": 11.5,
+       "x": 960,
+       "y": 540,
+       "w": 1920
+      }
+     ]
     }
    },
    "layers": [
@@ -270,12 +286,21 @@
      "camera": "b",
      "span": [
       0,
-      11.95
+      8.28
      ],
      "backdrop": [
       10,
       10,
       10
+     ]
+    },
+    {
+     "fx": "FX-02",
+     "picture": "RULER",
+     "camera": "r",
+     "span": [
+      8.28,
+      11.95
      ]
     }
    ],
@@ -291,22 +316,22 @@
   },
   {
    "name": "SC-5",
-   "source": "Image: The Met · 1979.5a–d · Original graphic",
+   "source": "Image: The Metropolitan Museum of Art · 1979.5a–d",
    "cameras": {
-    "g": {
-     "picture": "ROWS",
+    "a": {
+     "picture": "VA-01",
      "keys": [
       {
        "t": 0.0,
-       "x": 960,
-       "y": 540,
-       "w": 1920
+       "x": 18749,
+       "y": 4853,
+       "w": 37500
       },
       {
        "t": 6.9,
-       "x": 960,
-       "y": 520,
-       "w": 1760
+       "x": 35807,
+       "y": 952,
+       "w": 3387
       }
      ]
     }
@@ -314,12 +339,31 @@
    "layers": [
     {
      "fx": "FX-02",
-     "picture": "ROWS",
-     "camera": "g",
+     "picture": "VA-01",
+     "camera": "a",
      "span": [
       0,
       7.35
+     ],
+     "backdrop": [
+      10,
+      10,
+      10
      ]
+    },
+    {
+     "fx": "FX-23",
+     "picture": "VA-01",
+     "labels": [
+      "MOUNT TAI",
+      "JINAN"
+     ],
+     "top": 0.13,
+     "span": [
+      2.07,
+      7.35
+     ],
+     "camera": "a"
     }
    ],
    "subtitle": {
