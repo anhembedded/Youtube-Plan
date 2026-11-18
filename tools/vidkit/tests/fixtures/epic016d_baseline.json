@@ -3671,12 +3671,27 @@
         "name": "SC-25",
         "layers": [
           "PanTiltReveal",
+          "Spotlight",
+          "Spotlight",
+          "Spotlight",
           "SourceLineLayer",
           "SubtitleLayer"
         ],
         "spans": [
           [
             0.0,
+            22.71
+          ],
+          [
+            0.5,
+            7.5
+          ],
+          [
+            8.0,
+            15.0
+          ],
+          [
+            16.2,
             22.71
           ],
           [
@@ -3728,6 +3743,7 @@
           "PanTiltReveal",
           "PanTiltReveal",
           "MiniMap",
+          "Spotlight",
           "SourceLineLayer",
           "SubtitleLayer"
         ],
@@ -3747,6 +3763,10 @@
           [
             0.0,
             9.180000000000007
+          ],
+          [
+            9.180000000000007,
+            10.898000000000025
           ],
           [
             0.0,
