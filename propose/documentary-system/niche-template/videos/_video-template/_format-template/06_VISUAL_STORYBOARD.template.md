@@ -2,43 +2,44 @@
 
 - **Video:** {{VIDEO_TITLE}} (`{{VIDEO_SLUG}}`)
 - **Định dạng:** {{FORMAT}} (Bản dài 16:9 / Bản ngắn 9:16)
+- **Ngôn ngữ nguồn (Source Language):** [Tiếng Anh / Tiếng Việt theo D-127]
 - **Ngách:** {{NICHE_NAME}}
 - **Ngày lập:** {{DATE}}
-- **Cổng chất lượng:** `QG-6` — 🔴 **HUMAN GATE 2 (Owner Review)**
-- **Trạng thái:** 🟡 Chờ Owner duyệt / 🟢 Owner đã duyệt
+- **Cổng chất lượng:** `QG-6` (sau khi hoàn thành sẽ chuyển sang Hội đồng 5 vai `QG-7` trước khi trình 🔴 **HUMAN GATE 2**)
+- **Trạng thái:** 🟡 Draft / 🟢 Pass (QG-6)
 
 ---
 
 ## 1. Nguyên tắc Thị giác Đạo diễn (Visual Directing Principles)
 
-1. **Hình ảnh không đơn thuần minh họa lời kể:** Tuyệt đối tránh việc lời đọc nhắc đến con voi thì chiếu con voi; hình ảnh phải mang nghĩa phụ đề thị giác, bổ trợ tầng nghĩa sâu sắc hơn lời nói.
-2. **Ẩn dụ thị giác (Visual Metaphor):** Sử dụng các chi tiết đồ họa, ánh sáng, chuyển động để phản ánh nội tâm hoặc ý niệm trừu tượng.
-3. **Cú máy & Nhịp dựng:** Kiểm soát thời lượng giữ hình (Shot Duration) phù hợp với nhịp đập cảm xúc; không để một hình ảnh đứng yên quá 4 giây mà không có chuyển động máy hoặc chuyển biến ánh sáng.
+1. **Không bóp cổ đạo diễn:** Đạo diễn toàn quyền thiết kế cú máy, ẩn dụ và bố cục tối ưu nhất; cột tư liệu nguồn cho phép ghi rõ là tư liệu có sẵn (`[Asset có sẵn: ...]`) hoặc yêu cầu quy chuẩn tư liệu cần săn lùng/sản xuất mới (`[Asset Spec mới: ...]`). Khâu sản xuất kỹ thuật chịu trách nhiệm hiện thực hóa.
+2. **Hình ảnh không đơn thuần minh họa lời kể:** Tuyệt đối tránh việc lời đọc nhắc đến chi tiết nào thì chỉ chiếu cứng chi tiết đó; hình ảnh phải mang tầng nghĩa bổ trợ độc lập (Contextual Counterpoint hoặc Visual Metaphor).
+3. **Cú máy & Nhịp dựng:** Không để một hình ảnh đứng yên quá 3-4 giây mà không có chuyển động máy (Pan, Tilt, Push-in) hoặc biến chuyển ánh sáng.
+4. **Vùng an toàn giao diện (Vertical Safe Zone):** Với định dạng 9:16 (Shorts / Reels), mọi điểm tập trung thị giác (Focal Point) và chữ đồ họa phải nằm trong vùng an toàn, cách mép trên 15% và cách mép dưới 20% (tránh vùng hiển thị tiêu đề và nút tương tác của nền tảng).
 
 ---
 
-## 2. Bảng Phân cảnh Chi tiết từng Khung hình (Shot-by-Shot Table)
+## 2. Bảng Phân cảnh Chi tiết 10 Trường (Shot-by-Shot Table)
 
-| Shot # | Khớp Beat | Thời lượng | Cỡ cảnh & Cú máy | Mô tả Hình ảnh & Ẩn dụ Thị giác | Chuyển động (Motion / Pan / Zoom) | Tệp tư liệu nguồn (`assets/images/`) |
-| :---: | :---: | :---: | :--- | :--- | :--- | :--- |
-| **S01** | B01 | 0:00 - 0:08 | Extreme Close-Up (ECU) | Đặc tả chi tiết tài liệu/chân dung/bối cảnh, ánh sáng quét ngang qua chi tiết quan trọng | Slow Push-in (đẩy chậm vào tâm điểm) | `assets/images/IMG_01_detail.jpg` |
-| **S02** | B01 | 0:08 - 0:20 | Medium Close-Up (MCU) | Toàn thể nhân vật hoặc chủ thể nổi bật giữa không gian nền tương phản | Slow Rotation / Tilted angle | `assets/images/IMG_02_subject.png` |
-| **S03** | B02 | 0:20 - 0:35 | Wide Shot (WS) | Bản đồ địa bàn, không gian lưu trữ hoặc chiến trường/đô thị nơi diễn ra sự kiện | Pan ngang từ trái sang phải | `assets/images/IMG_03_map_archive.jpg` |
-| **S04** | B02 | 0:35 - 0:50 | Close-Up (CU) | Bức ảnh tư liệu gốc hoặc trích lục văn bản tài liệu của thời kỳ đó | Subtle Zoom out + Film grain overlay | `assets/images/IMG_04_archive_record.jpg` |
-| **S05** | B03 | 0:50 - 1:15 | Macro / Detail | Chi tiết con dấu, chữ ký, hoặc trang thiết bị gắn liền với sự kiện | Track theo dòng văn bản hoặc chi tiết | `assets/images/IMG_05_evidence_motif.jpg` |
+| Shot # | Khớp Beat | Thời lượng | Cỡ cảnh & Cú máy | Mô tả Hình ảnh | Ẩn dụ Thị giác | Chuyển động (Camera Motion) | Tư liệu nguồn (`assets/images/` hoặc Spec mới) | Không khí Ánh sáng / Màu sắc | Chuyển cảnh & Safe Zone 9:16 |
+| :---: | :---: | :---: | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **S01** | B01 | 0:00 - 0:06 | Extreme Close-Up (ECU) | Đặc tả chi tiết tài liệu / nét mặt / hiện vật | Bí mật chôn giấu được đánh thức | Slow Push-in vào chi tiết cốt lõi | `../assets/images/IMG_01_detail.jpg` | Tương phản cao, ánh sáng hắt nghiêng | Cut trực diện (Safe Zone tâm giữa) |
+| **S02** | B01 | 0:06 - 0:15 | Medium Close-Up (MCU) | Toàn thể nhân vật hoặc chủ thể nổi bật | Sự cô độc giữa dòng biến cố | Slow Tilt góc nghiêng nhẹ | `[Asset Spec mới: Chân dung nhân vật 1964]` | Gam màu lạnh, bóng đổ sâu | Dissolve nhẹ 0.5s |
+| **S03** | B02 | 0:15 - 0:30 | Wide Shot (WS) | Bản đồ thực địa hoặc không gian đô thị/chiến trường | Quy mô toàn cục của sự kiện | Slow Pan ngang theo địa bàn | `../assets/images/IMG_03_map.jpg` | Màu xám tro hoài niệm | Cut theo nhịp trống |
+| **S04** | B02 | 0:30 - 0:45 | Close-Up (CU) | Văn bản giải mật hoặc trích lục hồ sơ gốc | Manh mối sự thật | Subtle Zoom out hé lộ con dấu | `../assets/images/IMG_04_archive.jpg` | Ánh sáng vàng tài liệu cũ | Giữ điểm nhìn 9:16 ở 1/3 trên |
 
 ---
 
 ## 3. Bản vẽ Phác thảo Phân cảnh (Storyboard Sketches / Mockups)
 
-Các khung hình mẫu và bố cục thị giác quan trọng được lưu tại thư mục: `storyboard/`
-- `storyboard/shot_01_macro_mockup.png`
-- `storyboard/shot_03_map_composition.png`
+Các khung hình mẫu, sơ đồ đồ họa dữ liệu hoặc bố cục thị giác quan trọng được lưu tại thư mục: `storyboard/`
+- `storyboard/shot_01_composition.png`
+- `storyboard/shot_03_map_graphic.png`
 
 ---
 
-## 4. Phê duyệt của Người phụ trách (Owner Sign-off — HG-2)
-
-- [ ] Phê duyệt Bảng phân cảnh thị giác (`06`) và Thiết kế âm thanh (`06b`) trước khi tiến hành sản xuất kỹ thuật và dựng bản hoàn chỉnh.
-- **Ý kiến của Owner:**
-- **Ngày duyệt:**
+## 4. Kiểm tra Trước cổng QG-6 (Pre-Gate Checklist)
+- [ ] Bảng phân cảnh điền đủ 10 trường thông tin cho 100% các shot.
+- [ ] Mọi shot đều có chuyển động hoặc biến đổi ánh sáng; không có shot nào đứng yên quá 4 giây.
+- [ ] Với bản ngắn 9:16: Đã kiểm tra điểm nhìn thị giác không bị nút Like, Comment che khuất.
+- [ ] Sẵn sàng chuyển giao sang Tầng 7 để Hội đồng 5 vai thẩm tra phản biện trước khi trình Owner duyệt `HG-2`.

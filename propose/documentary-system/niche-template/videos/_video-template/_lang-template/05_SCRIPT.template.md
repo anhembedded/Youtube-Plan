@@ -3,6 +3,7 @@
 - **Video:** {{VIDEO_TITLE}} (`{{VIDEO_SLUG}}`)
 - **Định dạng:** {{FORMAT}} (Bản dài 16:9 / Bản ngắn 9:16)
 - **Ngôn ngữ:** {{LANG}} (Tiếng Anh / Tiếng Việt)
+- **Vai trò ngôn ngữ:** [Ngôn ngữ nguồn (Source Language) / Ngôn ngữ chuyển thể theo D-127]
 - **Ngách:** {{NICHE_NAME}}
 - **Ngày lập:** {{DATE}}
 - **Cổng chất lượng:** `QG-5`
@@ -10,17 +11,17 @@
 
 ---
 
-## 1. Nhật ký 3 Lượt Viết (Three-Pass Log)
+## 1. Nhật ký 3 Lượt Viết (Three-Pass Scriptwriting Log)
 
-| Lượt viết (Pass) | Mục tiêu | Trọng tâm kiểm tra | Ngày hoàn thành | Ghi chú điều chỉnh |
-| :--- | :--- | :--- | :---: | :--- |
-| **Pass 1: Structural Pass** | Dựng khung sườn lời kể | Khớp 100% với Beat Sheet (`04_STORY_ARCHITECTURE.md`) | {{DATE}} | Khung sườn đã khớp đủ các beat |
-| **Pass 2: Narrative Pass** | Thổi hồn điện ảnh & cảm xúc | Giọng kể tự nhiên, giàu chất liệu thị giác, dẫn dắt lôi cuốn | {{DATE}} | Đã bổ sung chất văn điện ảnh |
-| **Pass 3: Compression Pass** | Nén câu chữ, tối ưu tai nghe | Tối ưu cho việc đọc thành tiếng (ngắn gọn, nhịp nhàng, đúng WPM) | {{DATE}} | Đã gọt từ thừa, chuẩn hóa WPM |
+| Lượt viết (Pass) | Mục tiêu trọng tâm | Số từ thực tế | Tốc độ WPM ước tính | Ngày hoàn thành | Ghi chú & Đánh giá |
+| :--- | :--- | :---: | :---: | :---: | :--- |
+| **Pass A: Structural Pass** | Dựng khung sườn lời kể, khớp 100% Beat Sheet (`04`) và gán mã bằng chứng | [Số từ] | — | {{DATE}} | Khung sườn đã khớp đủ các beat |
+| **Pass B: Narrative Pass** | Thổi hồn điện ảnh, ngôn ngữ tự sự đa tầng, giàu chất liệu thị giác | [Số từ] | — | {{DATE}} | Đã bổ sung chất văn điện ảnh và sắc thái cảm xúc |
+| **Pass C: Compression Pass** | Nén câu chữ, gọt từ thừa, tối ưu tai nghe và kiểm chuẩn WPM | [Số từ] | [WPM] | {{DATE}} | Đã gọt từ thừa, chuẩn hóa nhịp thở đọc to |
 
-- **Tổng số từ:** [Ví dụ: 1.250 từ]
-- **Thời lượng dự kiến:** [Ví dụ: 8 phút 30 giây]
-- **Tốc độ đọc trung bình (WPM):** [Ví dụ: 147 WPM - Nằm trong dải chuẩn 140 - 155 WPM]
+- **Tổng số từ bản hoàn thiện:** [Ví dụ: 1.250 từ]
+- **Thời lượng đọc dự kiến:** [Ví dụ: 8 phút 30 giây]
+- **Tốc độ đọc trung bình (WPM):** [Ví dụ: 147 WPM - Dải chuẩn: 140 - 155 WPM cho Tiếng Việt; 130 - 145 WPM cho Tiếng Anh]
 
 ---
 
@@ -51,7 +52,8 @@
 ---
 
 ## 3. Rà soát Tiêu chuẩn Tai nghe (Spoken Word Audio Check)
-- [ ] Không có câu nào dài quá 25 từ gây hụt hơi khi đọc.
-- [ ] Không có cấu trúc ngữ pháp thụ động rườm rà ("được/bị" lặp đi lặp lại không cần thiết).
-- [ ] Các từ ngữ có thanh điệu trắc liền nhau trong tiếng Việt đã được tinh chỉnh để giọng đọc AI không bị giật cục.
-- [ ] 100% dữ kiện đã được gắn mã tham chiếu chính xác về `02_SOURCE_DOSSIER.md`.
+- [ ] Đã đọc to kịch bản bằng miệng từ đầu đến cuối; câu chữ trôi chảy, không bị vấp miệng.
+- [ ] Đã kiểm tra độ dài câu: Cảnh báo với các câu dài trên 25 từ (phải ngắt nhịp phẩy rõ ràng để người đọc không bị hụt hơi).
+- [ ] Không có cấu trúc ngữ pháp thụ động rườm rà ("được/bị" lặp vô thức).
+- [ ] Các từ ngữ có thanh điệu trắc liền nhau trong tiếng Việt đã được tinh chỉnh để giọng đọc không bị giật cục.
+- [ ] 100% dữ kiện đã được gắn mã tham chiếu chính xác về Sổ bằng chứng `02_SOURCE_DOSSIER.md`.

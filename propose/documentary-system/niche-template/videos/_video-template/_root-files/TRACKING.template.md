@@ -7,36 +7,47 @@
 
 ---
 
-## 1. Trạng thái các Cổng Chất lượng (Quality Gates QG-0 đến QG-8)
+## 1. Tiến độ Cấp Đề tài Dùng chung (Cổng QG-0 đến QG-3)
 
-| Cổng | Tên cổng | Hồ sơ đầu ra tương ứng | Phụ trách | Trạng thái (PASS / REVISE / BLOCKED) | Ngày hoàn thành | Ghi chú / Biên bản |
+| Cổng | Tên cổng | Hồ sơ đầu ra | Phụ trách | Trạng thái (PASS / REVISE / BLOCKED) | Ngày hoàn thành | Ghi chú & Biên bản |
 | :---: | :--- | :--- | :---: | :---: | :---: | :--- |
 | **QG-0** | Đề tài & Bản sắc Ngách | `topic-pool/Topic-Pool.md` | Biên tập | 🟢 PASS | {{DATE}} | Đã duyệt đề tài |
 | **QG-1** | Định hướng Biên tập | `01_EDITORIAL_DIRECTION.md` | Biên kịch | ⚪ Pending | — | Chờ lập định hướng |
 | **QG-2** | Sổ Bằng chứng & Nguồn | `02_SOURCE_DOSSIER.md` | Nghiên cứu | ⚪ Pending | — | Chờ kiểm tra nguồn |
 | **QG-3** | Bản Thiết kế Đạo diễn | `03_DIRECTOR_BLUEPRINT.md` | Đạo diễn | ⚪ Pending | — | 🔴 **HG-1 (Owner duyệt)** |
-| **QG-4** | Cấu trúc Chuyện kể | `04_STORY_ARCHITECTURE.md` | Cấu trúc | ⚪ Pending | — | Chờ lập beat sheet |
-| **QG-5** | Kịch bản & Giọng đọc | `05_SCRIPT.md` & `05b_VOICE` | Biên kịch | ⚪ Pending | — | Chờ viết 3 lượt |
-| **QG-6** | Phân cảnh Hình & Âm | `06_STORYBOARD` & `06b_AUDIO` | Đạo diễn hình | ⚪ Pending | — | 🔴 **HG-2 (Owner duyệt)** |
-| **QG-7** | Phản biện Độc lập 5 Vai | `07_REVIEW_REPORT.md` | Hội đồng | ⚪ Pending | — | Chờ lập báo cáo |
-| **QG-8** | Kiểm định Bản dựng Cuối | `08_FINAL_QC.md` & Render | QA / Owner | ⚪ Pending | — | 🔴 **HG-3 (Owner duyệt)** |
 
 ---
 
-## 2. Nhật ký Thời gian & Giờ làm Thực tế (Time Tracking)
+## 2. Ma trận Tiến độ theo Từng Biến thể (Cổng QG-4 đến QG-8)
 
-Theo dõi số giờ làm thực tế để đánh giá chỉ số hiệu quả sản xuất:
+*Quy ước luồng cổng: `QG-4` (Cấu trúc) $\rightarrow$ `QG-5` (Kịch bản 3 lượt) $\rightarrow$ `QG-6` (Storyboard & Audio Plan) $\rightarrow$ `QG-7` (Phản biện độc lập 5 vai) $\rightarrow$ 🔴 **HG-2 (Owner duyệt Storyboard + Audio Dry-run)** $\rightarrow$ Sản xuất kỹ thuật $\rightarrow$ 🔴 **HG-3 (QG-8: Owner duyệt bản dựng .mp4)**.*
 
-| Ngày | Khâu công việc | Thời gian (giờ) | Người thực hiện | Sản phẩm đạt được |
-| :---: | :--- | :---: | :--- | :--- |
-| {{DATE}} | Khởi tạo thư mục và nghiên cứu sơ bộ | 1.0 | Biên tập viên | Hồ sơ ban đầu |
+| Biến thể | Cổng QG-4 (Cấu trúc) | Cổng QG-5 (Kịch bản) | Cổng QG-6 (Storyboard/Âm thanh) | Cổng QG-7 (Phản biện 5 vai) | 🔴 Cổng HG-2 (Owner duyệt Gói Tiền kỳ) | Dựng vidkit / Thu âm | 🔴 Cổng HG-3 / QG-8 (QC & Duyệt xuất bản) |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Bản ngắn EN (`short/en`)** | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
+| **Bản ngắn VI (`short/vi`)** | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
+| **Bản dài EN (`long/en`)** | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
+| **Bản dài VI (`long/vi`)** | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
 
 ---
 
-## 3. Lịch sử Quay lui (Backtrack History)
+## 3. Quy tắc Vận hành Cổng & Cơ chế Reset khi Quay lui (Backtrack)
 
-Nếu có sự cố dẫn đến phải quay lui quy trình:
+1. **Nguyên tắc Reset bắt buộc:** Khi phát hiện lỗi phải quay lui (Backtrack) về Cổng $k$, toàn bộ các cổng phía sau ($> k$) của biến thể đó (kể cả các cổng Human Gate đã duyệt trước đó) **tự động bị hủy hiệu lực và chuyển về trạng thái `🟡 Cần duyệt lại (Needs Re-approval)`**.
+2. **Kỷ luật bảo vệ thời gian Owner (D-053):** Owner chỉ duyệt `HG-2` sau khi Báo cáo phản biện 5 vai ở Tầng 7 (`QG-7`) đã chấm `PASS` (sạch lỗi dữ kiện, không vi phạm bản quyền).
 
-| Ngày | Từ Cổng | Về Cổng | Lý do quay lui | Hành động khắc phục | Kết quả sau quay lui |
-| :---: | :---: | :---: | :--- | :--- | :---: |
-| — | — | — | Không có | — | — |
+---
+
+## 4. Lịch sử Quay lui (Backtrack History)
+
+| Ngày | Biến thể | Từ Cổng | Về Cổng | Lý do quay lui | Hành động khắc phục | Trạng thái sau quay lui |
+| :---: | :---: | :---: | :---: | :--- | :--- | :---: |
+| — | — | — | — | Không có | — | — |
+
+---
+
+## 5. Nhật ký Thời gian Thực tế (Time Tracking)
+
+| Ngày | Biến thể | Khâu công việc | Số giờ | Người thực hiện | Sản phẩm đạt được |
+| :---: | :---: | :--- | :---: | :--- | :--- |
+| {{DATE}} | Chung | Khởi tạo thư mục và nghiên cứu sơ bộ | 1.0 | Biên tập viên | Hồ sơ ban đầu |

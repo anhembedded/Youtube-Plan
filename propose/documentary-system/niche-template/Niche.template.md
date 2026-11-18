@@ -20,7 +20,7 @@
 - [topic-pool/](topic-pool/): Bể đề tài đã qua sàng lọc Cổng `QG-0`.
 - [research/](research/): Hồ sơ nghiên cứu và phân tích thị trường.
 - [videos/](videos/): Toàn bộ các thư mục sản xuất video của ngách.
-- [TRACKING.md](TRACKING.md): Tiến độ tổng thể và lịch xuất bản.
-- [DECISIONS.md](DECISIONS.md): Sổ quyết định cấp ngách (`D-xxx`).
-- [Channel-Results.md](Channel-Results.md): Báo cáo số đo phân tích kênh tổng thể.
-- [Sources.md](Sources.md): Danh mục nguồn tài liệu học thuật của ngách.
+- [TRACKING.md](TRACKING.template.md): Tiến độ tổng thể và lịch xuất bản.
+- [DECISIONS.md](DECISIONS.template.md): Sổ quyết định cấp ngách (`D-xxx`).
+- [Channel-Results.md](Channel-Results.template.md): Báo cáo số đo phân tích kênh tổng thể.
+- [Sources.md](Sources.template.md): Danh mục nguồn tài liệu học thuật của ngách.

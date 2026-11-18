@@ -10,8 +10,8 @@
 
 | Mã nguồn | Tên Cơ quan Lưu trữ / Bảo tàng / Thư viện số | Quốc gia | Địa chỉ truy cập | Chính sách bản quyền tư liệu |
 | :---: | :--- | :---: | :--- | :--- |
-| `SRC-LIB-01` | [Ví dụ: National Archives and Records Administration - NARA] | Mỹ | https://www.archives.gov/ | U.S. Government Work / Public Domain |
-| `SRC-LIB-02` | [Ví dụ: Library of Congress / Thư viện Quốc gia] | Quốc tế | https://www.loc.gov/ | Open Access / CC0 |
+| `SRC-LIB-01` | [Cơ quan Lưu trữ Quốc gia / Thư viện số quốc tế] | [Quốc gia] | [URL truy cập] | Public Domain / CC0 / Open Access |
+| `SRC-LIB-02` | [Thư viện số / Viện nghiên cứu chuyên ngành] | [Quốc gia] | [URL truy cập] | Giấy phép mở / Nghiên cứu học thuật |
 
 ---
 

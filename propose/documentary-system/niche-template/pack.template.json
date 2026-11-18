@@ -6,12 +6,12 @@
   "vidkit_profile": {
     "colors": {
       "bg_dark": "#111215",
-      "accent_gold": "#D4AF37",
+      "accent": "#C5A059",
       "text_primary": "#EDEDED",
       "text_secondary": "#9E9E9E"
     },
     "fonts": {
-      "title": "Cinzel",
+      "title": "Inter",
       "subtitle": "Be Vietnam Pro",
       "body": "Be Vietnam Pro"
     },

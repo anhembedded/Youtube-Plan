@@ -39,33 +39,33 @@
 
 ## 5. Tasks / Steps (Các Bước Thực hiện)
 
-### Bước 1: Xác định Tuyên ngôn Đạo diễn & Câu hỏi Kịch tính (Module 1)
-- Thiết lập câu hỏi kịch tính trung tâm (Core Dramatic Question) khiến khán giả bị thôi thúc theo dõi đến giây cuối cùng.
-- Xác định điểm vỡ òa nhận thức (The Epiphany): Khán giả sẽ tìm thấy câu trả lời bất ngờ ở đâu trong mạch phim?
+### Bước 1: Ý niệm Cốt lõi & Câu hỏi Kịch tính (Module 1)
+- Thiết lập ý niệm triết lý trung tâm (Central Idea).
+- Xây dựng câu hỏi kịch tính trung tâm (Core Dramatic Question) khiến khán giả bị thôi thúc theo dõi đến giây cuối cùng.
+- Xác định điểm vỡ òa nhận thức (Cognitive Epiphany): Khán giả sẽ tìm thấy câu trả lời bất ngờ ở đâu trong mạch phim?
 
-### Bước 2: Thiết kế Đường cong Cảm xúc Người xem (Module 2)
-- Phác thảo đồ thị cảm xúc (Emotional Arc) trải dài từ 0% đến 100% thời lượng:
-  - *Giai đoạn Khởi đầu:* Tò mò, bất an, chạm vào nghịch lý.
-  - *Giai đoạn Thâm nhập:* Hồi hộp, khám phá, lần theo dấu vết.
-  - *Giai đoạn Xung đột:* Căng thẳng, bế tắc, nhận ra các góc khuất bị che giấu.
-  - *Giai đoạn Cao trào:* Choáng ngợp, vỡ òa, sự thật phơi bày.
-  - *Giai đoạn Lắng đọng:* Dư ba, suy tư sâu sắc về bài học thời đại.
+### Bước 2: Chuyển hóa Khán giả & Đồ thị Cảm xúc (Module 2)
+- Xác định sự biến chuyển nhận thức của khán giả trước và sau khi xem tác phẩm.
+- Phác thảo đồ thị cảm xúc (Emotional Arc) trải dài từ 0% đến 100% thời lượng: Khởi đầu (Tò mò/bất an) $\rightarrow$ Thâm nhập (Khám phá) $\rightarrow$ Xung đột (Căng thẳng/nghi vấn) $\rightarrow$ Cao trào (Vỡ òa) $\rightarrow$ Lắng đọng (Dư ba sâu sắc).
 
-### Bước 3: Định hình Ngữ pháp Thị giác (Module 3)
+### Bước 3: Kiến trúc Phơi bày Thông tin (Module 3)
+- Xác định chiến lược gieo và giấu dữ kiện (Planting & Delayed Reveal): Những thông tin nào hé lộ sớm để kích thích tò mò? Sự thật then chốt nào được giữ lại để tạo cú lật nhận thức (The Twist)?
+
+### Bước 4: Định hình Ngữ pháp Thị giác & Bảng màu (Module 4)
 - Xác định bảng màu chủ đạo (Color Palette) phù hợp với bản sắc ngách và không khí của tập phim.
 - Thiết lập ngôn ngữ cú máy: Tỷ lệ giữa các cú cận cảnh đặc tả (Macro/Close-up), cú trung cảnh (Medium) và cú toàn cảnh (Wide).
 - Chọn lựa 1 đến 2 ẩn dụ thị giác xuyên suốt (Visual Motifs) làm sợi dây đỏ kết nối các hình ảnh.
 
-### Bước 4: Thiết lập Ngữ pháp Âm thanh & Bản đồ Khoảng lặng (Module 4)
+### Bước 5: Ngữ pháp Âm thanh & Bản đồ Khoảng lặng (Module 5)
 - Định hình tính chất bản sắc âm nhạc (BGM) cho từng đoạn: từ drone tối giản, dàn dây cổ điển đến cao trào giao hưởng.
-- Xác định danh mục hiệu ứng âm thanh (SFX) nhấn nhá cảm xúc.
-- **Bản đồ khoảng lặng (Silence Mapping):** Xác định chính xác các điểm rơi vào im lặng hoàn toàn (Negative Space) để tạo sức nặng trước câu hỏi lớn; tuân thủ ngưỡng an toàn dưới 3 giây.
+- Xác định danh mục âm thanh môi trường (Ambience) và hiệu ứng âm thanh (SFX).
+- **Bản đồ khoảng lặng (Silence Mapping):** Xác định pha kịch tính đặt khoảng lặng chiến lược (Negative Space). Kỹ thuật: Tắt toàn bộ VO và BGM, nhưng duy trì lớp Room Tone/Ambience khẽ (-36 dB) trong 1.0 đến 2.5 giây để tránh Dead Air.
 
-### Bước 5: Kiểm soát Nhịp điệu & Điểm neo Giác quan (Module 5 & 6)
-- Điều phối nhịp độ dẫn dắt: tạo ra các "khoảng thở" (Breathing Rooms) xen kẽ giữa các đợt dồn nén thông tin.
-- Lựa chọn các chi tiết giác quan chạm sâu (Sensory Anchors: âm thanh cơ khí, vết rách tài liệu, ánh lửa, hơi lạnh...) neo giữ tâm trí khán giả.
+### Bước 6: Góc nhìn Tác giả & Điểm neo Giác quan (Module 6)
+- Xác lập góc nhìn tác giả (Authorial Perspective): Lăng kính nhân văn, điềm đạm khách quan, hay trinh thám điều tra.
+- Lựa chọn các chi tiết giác quan sắc bén (Sensory Anchors: âm thanh cơ khí, vết rách tài liệu, ánh lửa, hơi lạnh...) neo giữ tâm trí khán giả.
 
-### Bước 6: Trình nộp và Dừng chờ Owner Duyệt (Human Gate 1)
+### Bước 7: Trình nộp và Dừng chờ Owner Duyệt (Human Gate 1)
 - Hoàn thiện tệp `[format]/03_DIRECTOR_BLUEPRINT.md`.
 - Cập nhật `TRACKING.md` sang trạng thái `🟡 Chờ Owner duyệt (HG-1)`.
 - Dừng toàn bộ tiến trình sáng tác thoại, chờ ý kiến chỉ đạo của Owner.
@@ -83,7 +83,7 @@ Tuân thủ đầy đủ cấu trúc mẫu tại `common/artifact-templates/03_D
 ## 7. Acceptance criteria (Tiêu chí Nghiệm thu Cổng QG-3)
 - [ ] Có đầy đủ 6 module đạo diễn chuyên sâu, không bỏ trống module nào.
 - [ ] Câu hỏi kịch tính trung tâm sắc nét, giải quyết được nghịch lý nêu ở Tầng 1.
-- [ ] Bản đồ khoảng lặng được xác định rõ ràng, không có khoảng lặng nào vượt quá 3 giây.
+- [ ] Bản đồ khoảng lặng xác định đúng pha cảm xúc, duy trì lớp Room Tone tránh Dead Air.
 - [ ] Bản thiết kế phản ánh tư duy điện ảnh tự do, không bị giới hạn bởi năng lực công cụ dựng hiện tại.
 - [ ] Không chứa bất kỳ đoạn kịch bản lời thoại chi tiết nào.
 - [ ] **Owner đã chính thức ký duyệt (PASS 🔴 HG-1) trong tệp Blueprint.**
@@ -93,8 +93,7 @@ Tuân thủ đầy đủ cấu trúc mẫu tại `common/artifact-templates/03_D
 ## 8. Self-critique / Pre-gate checklist (Tự kiểm tra Trước cổng)
 1. *Bản Blueprint này có khơi gợi được một trải nghiệm điện ảnh sâu sắc không, hay chỉ đơn giản là tóm tắt lại các dữ kiện lịch sử?*
 2. *Có bị vô thức viết lời thoại thay vì thiết kế trải nghiệm nhận thức không?*
-3. *Các điểm rơi im lặng đã được tính toán kỹ lưỡng chưa?*
-4. *Tất cả các ẩn dụ thị giác đề xuất có khả thi để đội ngũ sản xuất tìm kiếm hoặc tạo dựng không?*
+3. *Chiến lược gieo và giấu thông tin ở Module 3 đã tạo đủ lực đẩy kịch tính chưa?*
 
 ---
 

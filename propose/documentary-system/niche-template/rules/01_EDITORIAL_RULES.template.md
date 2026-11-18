@@ -28,6 +28,6 @@
 ---
 
 ## 3. Ranh giới Nội dung Cấm (Forbidden Territory)
-- Tuyệt đối không đề cập đến các vấn đề chính trị đương đại nhạy cảm hoặc xung đột sắc tộc.
-- Tuyệt đối không sử dụng các chi tiết bạo lực ghê rợn, phản cảm.
+- Tuyệt đối không đưa ra các suy diễn thiên kiến hoặc nhận định chính trị mang tính quy chụp; mọi luận điểm phải dựa trên tài liệu lưu trữ và bằng chứng khách quan.
+- Tuyệt đối không sử dụng các chi tiết bạo lực ghê rợn, phản cảm mang tính câu khách rẻ tiền.
 - Không đưa tin đồn thất thiệt hoặc các thuyết âm mưu vô căn cứ.

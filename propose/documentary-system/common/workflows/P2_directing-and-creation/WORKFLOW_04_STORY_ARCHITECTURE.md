@@ -28,7 +28,7 @@
 ---
 
 ## 4. Non-negotiable rules (Nguyên tắc Bất biến)
-1. **Cấm viết kịch bản chi tiết:** Tầng 4 chỉ xác định cấu trúc phân đoạn và nội dung tóm tắt của từng beat; tuyệt đối không viết thành các đoạn văn thoại hoàn chỉnh. Lời thoại thuộc về Tầng 5.
+1. **Cấm viết kịch bản chi tiết & hội thoại:** Tầng 4 chỉ xác định cấu trúc phân đoạn và nội dung tóm tắt của từng beat; tuyệt đối không viết thành các đoạn văn thoại hoàn chỉnh hay trích dẫn hội thoại chi tiết. Lời thoại và văn phong tự sự thuộc về Tầng 5.
 2. **Tuân thủ Blueprint đã duyệt:** Cấu trúc phân đoạn phải khớp hoàn toàn với đường cong cảm xúc (Emotional Arc), câu hỏi kịch tính và bản đồ khoảng lặng mà Owner đã duyệt ở Tầng 3.
 3. **100% Beat chứa dữ kiện phải truy vết được nguồn:** Mọi beat có chứa thông tin lịch sử hoặc sự thật đều phải gắn mã `F-n`, `I-n` từ Sổ bằng chứng; cấm đưa dữ kiện không có trong hồ sơ nguồn vào cấu trúc.
 4. **Mỗi beat chỉ có duy nhất một chức năng tâm lý chính:** Không nhồi nhét nhiều thông điệp xung đột vào một beat gây loãng cảm xúc.
