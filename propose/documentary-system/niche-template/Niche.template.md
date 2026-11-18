@@ -1,0 +1,26 @@
+# Hồ sơ Tổng quan Ngách: {{NICHE_TITLE}} ({{NICHE_ID}})
+
+- **Mã ngách:** {{NICHE_ID}}
+- **Tên ngách:** {{NICHE_TITLE}} (`{{NICHE_SLUG}}`)
+- **Ngày khởi tạo:** {{DATE}}
+- **Trạng thái:** 🟢 Đang hoạt động / Khảo sát
+
+---
+
+## 1. Tóm tắt Định vị Ngách (Executive Summary)
+- **Chủ đề chính:** [Mô tả ngắn gọn về chủ đề của ngách]
+- **Định dạng phát hành:** Video ngắn (Shorts / Reels 9:16) và Video tài liệu dài (Long-form 16:9).
+- **Ngôn ngữ:** [Tiếng Anh / Tiếng Việt]
+
+---
+
+## 2. Chỉ mục Thư mục Ngách (Directory Index)
+- [rules/](rules/): Bộ luật ngách Tầng 0 (Hiến pháp, Biên tập, Bằng chứng, Phong cách).
+- [channel/](channel/): Hồ sơ nhận diện, cấu hình nền tảng và tài sản dùng chung (BGM, SFX, Logo).
+- [topic-pool/](topic-pool/): Bể đề tài đã qua sàng lọc Cổng `QG-0`.
+- [research/](research/): Hồ sơ nghiên cứu và phân tích thị trường.
+- [videos/](videos/): Toàn bộ các thư mục sản xuất video của ngách.
+- [TRACKING.md](TRACKING.md): Tiến độ tổng thể và lịch xuất bản.
+- [DECISIONS.md](DECISIONS.md): Sổ quyết định cấp ngách (`D-xxx`).
+- [Channel-Results.md](Channel-Results.md): Báo cáo số đo phân tích kênh tổng thể.
+- [Sources.md](Sources.md): Danh mục nguồn tài liệu học thuật của ngách.

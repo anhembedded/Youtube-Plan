@@ -1,0 +1,23 @@
+{
+  "niche_id": "{{NICHE_ID}}",
+  "niche_slug": "{{NICHE_SLUG}}",
+  "niche_title": "{{NICHE_TITLE}}",
+  "version": "1.0.0",
+  "vidkit_profile": {
+    "colors": {
+      "bg_dark": "#111215",
+      "accent_gold": "#D4AF37",
+      "text_primary": "#EDEDED",
+      "text_secondary": "#9E9E9E"
+    },
+    "fonts": {
+      "title": "Cinzel",
+      "subtitle": "Be Vietnam Pro",
+      "body": "Be Vietnam Pro"
+    },
+    "audio": {
+      "voice_ducking_db": -5.0,
+      "master_lufs": -14.0
+    }
+  }
+}

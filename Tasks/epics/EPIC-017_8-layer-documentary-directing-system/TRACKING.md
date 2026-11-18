@@ -1,7 +1,7 @@
 # EPIC-017 — Tracking
 
 - **Epic:** [README](README.md)
-- **Status:** 🔵 Planned
+- **Status:** 🟡 In progress
 - **Target completion:** None — không có deadline ([Clarify §5.1](../../../Docs/Project-Management/Initiation-phase/Clarify/Clarify.md), C4)
 - **Renders:** GitHub Markdown, VS Code Mermaid preview, or mermaid.live.
 
@@ -20,7 +20,7 @@ gantt
     Chot kien truc va lap epic (D-141)            :done,    s1, 2026-11-18, 1d
 
     section 1 Xay khung sach tren propose
-    EPIC-017A Scaffold propose dirs and init_video :         a, after s1, 1d
+    EPIC-017A Scaffold propose dirs and init_video :done,    a, after s1, 1d
     EPIC-017B Process 2 Directing and Creation     :         b, after a, 1d
     EPIC-017C Process 1 Editorial and Evidence     :         c, after a, 1d
     EPIC-017D Process 3 Production and QC          :         d, after b c, 1d
@@ -37,7 +37,7 @@ gantt
 
 | Id | Task | Branch / PR | Risk | Status | Target / Merged |
 | :--- | :--- | :--- | :-: | :--- | :--- |
-| [EPIC-017A](incomplete/EPIC-017A_scaffold-propose-dirs-templates-and-init-script.md) | Tạo khung thư mục `propose/documentary-system/`, mẫu video (`long`/`short`, `en`/`vi`, `TRACKING.md`, `DECISIONS.md`), cổng `QG-0`..`QG-8` và script `init_video.py` | `main` | 🟢 | 🔵 Planned | — |
+| [EPIC-017A](completed/EPIC-017A_scaffold-propose-dirs-templates-and-init-script.md) | Tạo khung thư mục `propose/documentary-system/`, mẫu video (`long`/`short`, `en`/`vi`, `TRACKING.md`, `DECISIONS.md`), cổng `QG-0`..`QG-8` và script `init_video.py` | `main` | 🟢 | 🟢 Done | 2026-11-18 |
 | [EPIC-017B](incomplete/EPIC-017B_process-2-directing-and-creation-workflows.md) | Xây Quy trình 2 — Đạo diễn & Sáng tác (`WORKFLOW_03`..`06`) và 2 tệp hướng dẫn đạo diễn | `main` | 🟡 | 🔵 Planned | — |
 | [EPIC-017C](incomplete/EPIC-017C_process-1-editorial-and-evidence-workflows.md) | Xây Quy trình 1 — Nội dung & Chứng cứ (`WORKFLOW_01`, `02`) và hướng dẫn kiểm toán bằng chứng | `main` | 🟢 | 🔵 Planned | — |
 | [EPIC-017D](incomplete/EPIC-017D_process-3-production-and-qc-workflows.md) | Xây Quy trình 3 — Sản xuất & Kiểm định (`WORKFLOW_07` 5 vai, `WORKFLOW_08`) và hướng dẫn viết lời kể | `main` | 🟡 | 🔵 Planned | — |
@@ -47,6 +47,8 @@ gantt
 ---
 
 ## 3. Log
+
+- **2026-11-18:** Hoàn thành `EPIC-017A`: Xây dựng toàn bộ khung thư mục `propose/documentary-system/`, quy chuẩn 9 cổng kiểm định `QG-0`..`QG-8`, bộ 14 mẫu hồ sơ bàn giao, 4 mẫu luật ngách, cây mẫu video `_video-template/` và 2 kịch bản khởi tạo tự động `init_video.py` và `init_niche.py`. Kiểm thử tự động và `check_docs.py` đã vượt qua 100%. Sẵn sàng trình Owner duyệt trước khi bắt đầu `EPIC-017B`.
 
 | Date | Item | Event and outcome |
 | :--- | :--- | :--- |

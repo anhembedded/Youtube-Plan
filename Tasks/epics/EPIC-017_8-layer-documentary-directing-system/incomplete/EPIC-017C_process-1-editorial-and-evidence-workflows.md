@@ -6,7 +6,7 @@
 **Size:** S — 2 tệp quy trình chuẩn 9 mục và 1 tệp hướng dẫn chuyên môn
 **Epic:** [EPIC-017](../README.md)
 **Gate:** Implement
-**Depends on:** [EPIC-017A](EPIC-017A_scaffold-propose-dirs-templates-and-init-script.md)
+**Depends on:** [EPIC-017A](../completed/EPIC-017A_scaffold-propose-dirs-templates-and-init-script.md)
 
 ---
 
