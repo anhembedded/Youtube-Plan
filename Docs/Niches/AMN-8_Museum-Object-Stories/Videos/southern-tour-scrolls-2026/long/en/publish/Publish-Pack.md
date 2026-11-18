@@ -36,15 +36,15 @@ Dữ kiện F-n có nói trong lời đọc mà không vào bình luận: F-30, 
 ## 1. YouTube (`YouTube Studio > Create > Upload videos`)
 
 ### 1.1. Title (≤ 70 ký tự, ý chính trong 50 đến 60 ký tự đầu, căn cứ `AX-1` và `AX-7`, copy-paste)
-- **Phương án 1 (`AX-1`, khớp ảnh bìa và câu mở đầu):**
-```text
-Who Is Under the Golden Umbrella? A 14-Meter Silk Scroll
-```
-- **Phương án 2 (`AX-7`, cách nhìn mới, nhấn con số của video):**
+- **Phương án 1 (khuyến nghị, `AX-7`: con số của video; bổ sung cho ảnh bìa là câu hỏi `WHO IS UNDER THE GOLDEN UMBRELLA?`, không nhắc lại nguyên chữ):**
 ```text
 2,000 Miles of Journey, 30 Miles of Silk: An Emperor's Scroll
 ```
-- Khuyến nghị: phương án 1 vì cùng câu hỏi với ảnh bìa và giây đầu của video (ảnh bìa và tiêu đề không nói trái nhau).
+- **Phương án 2 (rút ngắn, hiển thị trọn trên điện thoại):**
+```text
+2,000 Miles of Journey, 30 Miles of Silk
+```
+- Lý do (owner chọn, chat 2026-11-18): tiêu đề và ảnh bìa nên nói hai điều khác nhau của cùng một lời hứa; ảnh bìa đặt câu hỏi (`AX-1`), tiêu đề đặt con số mâu thuẫn (hai nghìn dặm đi, ba mươi dặm trên lụa; F-40, F-42 ở §0). Nguồn lời khuyên là blog hướng dẫn cho creator, không phải số đo: chỉ là một giả định cần đọc lại bằng số của kênh sau 7 ngày (`Results.md`).
 
 ### 1.2. Description (câu tóm tắt, mốc chương, khối minh bạch `D-033` và nguồn `AX-8`, copy-paste)
 ```text
