@@ -22,8 +22,8 @@ gantt
     section 1 Xay khung sach tren propose
     EPIC-017A Scaffold propose dirs and init_video :done,    a, after s1, 1d
     EPIC-017B Process 2 Directing and Creation     :done,    b, after a, 1d
-    EPIC-017C Process 1 Editorial and Evidence     :         c, after a, 1d
-    EPIC-017D Process 3 Production and QC          :         d, after b c, 1d
+    EPIC-017C Process 1 Editorial and Evidence     :done,    c, after a, 1d
+    EPIC-017D Process 3 Production and QC          :done,    d, after b c, 1d
 
     section 2 Nghiem thu va Chuyen doi
     EPIC-017E Owner review on propose              :crit,    e, after d, 1d
@@ -39,15 +39,18 @@ gantt
 | :--- | :--- | :--- | :-: | :--- | :--- |
 | [EPIC-017A](completed/EPIC-017A_scaffold-propose-dirs-templates-and-init-script.md) | Tạo khung thư mục `propose/documentary-system/`, mẫu video (`long`/`short`, `en`/`vi`, `TRACKING.md`, `DECISIONS.md`), cổng `QG-0`..`QG-8` và script `init_video.py` | `main` | 🟢 | 🟢 Done | 2026-11-18 |
 | [EPIC-017B](completed/EPIC-017B_process-2-directing-and-creation-workflows.md) | Xây Quy trình 2 — Đạo diễn & Sáng tác (`WORKFLOW_03`..`06`) và 2 tệp hướng dẫn đạo diễn | `main` | 🟡 | 🟢 Done | 2026-11-18 |
-| [EPIC-017C](incomplete/EPIC-017C_process-1-editorial-and-evidence-workflows.md) | Xây Quy trình 1 — Nội dung & Chứng cứ (`WORKFLOW_01`, `02`) và hướng dẫn kiểm toán bằng chứng | `main` | 🟢 | 🔵 Planned | — |
-| [EPIC-017D](incomplete/EPIC-017D_process-3-production-and-qc-workflows.md) | Xây Quy trình 3 — Sản xuất & Kiểm định (`WORKFLOW_07` 5 vai, `WORKFLOW_08`) và hướng dẫn viết lời kể | `main` | 🟡 | 🔵 Planned | — |
-| [EPIC-017E](incomplete/EPIC-017E_owner-review-and-calibration-on-propose.md) | Kiểm thử toàn bộ hệ thống trên `propose/` và trình owner duyệt trước khi hợp nhất | `main` | 🟡 | 🔵 Planned | — |
+| [EPIC-017C](completed/EPIC-017C_process-1-editorial-and-evidence-workflows.md) | Xây Quy trình 1 — Nội dung & Chứng cứ (`WORKFLOW_01`, `02`) và hướng dẫn kiểm toán bằng chứng | `main` | 🟢 | 🟢 Done | 2026-11-18 |
+| [EPIC-017D](completed/EPIC-017D_process-3-production-and-qc-workflows.md) | Xây Quy trình 3 — Sản xuất & Kiểm định (`WORKFLOW_07` 5 vai, `WORKFLOW_08`) và hướng dẫn viết lời kể | `main` | 🟡 | 🟢 Done | 2026-11-18 |
+| [EPIC-017E](incomplete/EPIC-017E_owner-review-and-calibration-on-propose.md) | Kiểm thử toàn bộ hệ thống trên `propose/` và trình owner duyệt trước khi hợp nhất | `main` | 🟡 | 🟡 In progress | — |
 | [EPIC-017F](incomplete/EPIC-017F_migrate-amn8-amn13-and-retire-old-dirs.md) | Đổ dữ liệu `AMN-8`, `AMN-13` sang cấu trúc mới, cập nhật bộ hướng dẫn của trợ lý và xóa thư mục cũ | `main` | 🔴 | 🔵 Planned | — |
 
 ---
 
 ## 3. Log
 
+- **2026-11-18:** Hoàn thành `EPIC-017D`: Xây dựng toàn bộ Quy trình 3 (Sản xuất & Kiểm định) gồm 2 tệp quy trình chuẩn 9 mục (`WORKFLOW_07_EDITORIAL_REVIEW.md` với 5 vai phản biện độc lập, cấu trúc bảng lỗi 6 trường kèm Trade-off và chuẩn bị phê duyệt 🔴 HG-2; `WORKFLOW_08_PRODUCTION_VALIDATION.md` với quy trình hiện thực hóa kỹ thuật, dựng `vidkit`, đóng gói `publish/` và checklist kiểm định 9 mục trên điện thoại thật xuất `08_FINAL_QC.md` trình Owner duyệt 🔴 HG-3), cùng cẩm nang chuyên sâu `GUIDE_VOICEOVER_WRITING.md` (7 kỹ thuật viết cho đôi tai, chuẩn WPM quốc tế, ký hiệu chỉ đạo diễn xuất giọng đọc). Sẵn sàng chuyển sang `EPIC-017E` (Kiểm thử toàn diện trên propose và trình Owner duyệt).
+
+- **2026-11-18:** Hoàn thành `EPIC-017C`: Xây dựng toàn bộ Quy trình 1 (Nội dung & Chứng cứ) gồm 2 tệp quy trình chuẩn 9 mục (`WORKFLOW_01_EDITORIAL_DIRECTION.md` với 7 câu hỏi chọn đề tài, phân tích trade-off và lưỡi dao biên tập; `WORKFLOW_02_RESEARCH_AND_EVIDENCE.md` với phân tầng 4 cấp độ `F/I/H/U`, lưu trữ `evidence/`, rà soát bản quyền Tier B/C và nguyên tắc đóng băng cấp độ), cùng cẩm nang chuyên sâu `GUIDE_EVIDENCE_AUDITING.md` (Thang 4 tầng nhận thức luận, bảng ánh xạ ngữ khí kịch bản chống lạm phát sự thật, đạo đức trích dẫn). Sẵn sàng chuyển sang `EPIC-017D`.
 - **2026-11-18:** Thẩm định phản biện độc lập (Adversarial QA Review) trên `EPIC-017A` & `EPIC-017B`. Phát hiện 10 khuyết tật (`DEF-01` đến `DEF-10`). Đã xử lý triệt để toàn bộ 10 lỗi: chuyển `08_FINAL_QC` sang `_lang-template`, mở rộng `Results` theo dõi 4 biến thể, đưa cơ chế reset cổng vào `TRACKING`, đặt `QG-7` trước 🔴 `HG-2`, khôi phục 10 trường Storyboard và 4 lớp âm thanh, tối ưu hóa an toàn mã hóa UTF-8 / JSON / copytree cho CLI scripts, tổng quát hóa phi cổ vật cho toàn bộ thể loại phim tài liệu, sửa sạch liên kết markdown hỏng (636 tệp markdown pass 100%). Commit `58ff2301`.
 - **2026-11-18:** Hoàn thành `EPIC-017B`: Xây dựng toàn bộ Quy trình 2 (Đạo diễn & Sáng tác) gồm 4 tệp quy trình chuẩn 9 mục (`WORKFLOW_03` đến `WORKFLOW_06`), 2 Cổng cứng của Owner (🔴 HG-1 và 🔴 HG-2), kỹ thuật viết kịch bản 3 lượt (Pass A/B/C), chuẩn WPM, và 2 cẩm nang chuyên sâu (`GUIDE_DOCUMENTARY_DIRECTING.md` với 7 nguyên tắc vàng chống công thức hóa và `GUIDE_VISUAL_STORYTELLING.md`). Sẵn sàng trình Owner duyệt trước khi bắt đầu `EPIC-017C`.
 - **2026-11-18:** Hoàn thành `EPIC-017A`: Xây dựng toàn bộ khung thư mục `propose/documentary-system/`, quy chuẩn 9 cổng kiểm định `QG-0`..`QG-8`, bộ 14 mẫu hồ sơ bàn giao, 4 mẫu luật ngách, cây mẫu video `_video-template/` và 2 kịch bản khởi tạo tự động `init_video.py` và `init_niche.py`. Kiểm thử tự động và `check_docs.py` đã vượt qua 100%. Sẵn sàng trình Owner duyệt trước khi bắt đầu `EPIC-017B`.
