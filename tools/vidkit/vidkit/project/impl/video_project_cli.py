@@ -65,7 +65,7 @@ class StandardCheckCommand(CheckCommand):
         self._reporter = reporter
         self._repo_finder = repo_finder
         self._checker_factory = checker_factory or (lambda dropped: FileProjectChecker(MarkdownAssetRegister(dropped=dropped)))
-        self._manifest_factory = manifest_factory or (lambda r, c: JsonBuildManifest(r, c))
+        self._manifest_factory = manifest_factory or (lambda r: JsonBuildManifest(r, self._clock))
 
     def run(self, options: CheckOptions) -> int:
         """Run video check with typed options."""
@@ -80,7 +80,7 @@ class StandardCheckCommand(CheckCommand):
                 project = loader.load(folder)
                 findings = _pack_findings(project, repo)
                 dropped = ScriptTemplate().dropped if findings else self._pack_loader.load(project.niche).script.dropped
-                findings = findings + self._checker_factory(dropped).check(project) + self._manifest_factory(repo, self._clock).check(project)
+                findings = findings + self._checker_factory(dropped).check(project) + self._manifest_factory(repo).check(project)
                 for f in findings:
                     self._reporter.info(f"{f.severity.upper()} {f.code}: {f.message}")
                 self._reporter.info(f"{project.id} {project.name}: {'complete' if not findings else str(len(findings)) + ' problem(s)'}")
