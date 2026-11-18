@@ -1121,35 +1121,50 @@
   },
   {
    "name": "SC-16",
-   "source": "Image: The Met · 1989.363.144",
+   "source": "Image: The Metropolitan Museum of Art · 1979.5a–d",
    "cameras": {
     "a": {
-     "picture": "WH",
+     "picture": "VA-01",
      "keys": [
       {
        "t": 0.0,
-       "x": 1300,
-       "y": 895,
-       "w": 2400
+       "x": 22400,
+       "y": 952,
+       "w": 3387
       },
       {
        "t": 16.28,
-       "x": 2200,
-       "y": 895,
-       "w": 2400
+       "x": 19467,
+       "y": 952,
+       "w": 3387
       }
-     ]
+     ],
+     "ease": "linear"
     }
    },
    "layers": [
     {
      "fx": "FX-02",
-     "picture": "WH",
+     "picture": "VA-01",
      "camera": "a",
      "span": [
       0,
       16.73
      ]
+    },
+    {
+     "fx": "FX-23",
+     "picture": "VA-01",
+     "labels": [
+      "MOUNT TAI",
+      "JINAN"
+     ],
+     "top": 0.13,
+     "span": [
+      0.0,
+      16.73
+     ],
+     "camera": "a"
     }
    ],
    "subtitle": {
@@ -1167,24 +1182,25 @@
   },
   {
    "name": "SC-17",
-   "source": "Image: The Met · 1989.363.144 · 1979.5a–d",
+   "source": "Image: The Metropolitan Museum of Art · 1979.5a–d",
    "cameras": {
     "a": {
-     "picture": "WH",
+     "picture": "VA-01",
      "keys": [
       {
        "t": 0.0,
-       "x": 2200,
-       "y": 895,
-       "w": 2400
+       "x": 19467,
+       "y": 952,
+       "w": 3387
       },
       {
        "t": 13.43,
-       "x": 2800,
-       "y": 895,
-       "w": 2200
+       "x": 17200,
+       "y": 952,
+       "w": 3387
       }
-     ]
+     ],
+     "ease": "linear"
     },
     "b": {
      "picture": "VA-03",
@@ -1207,7 +1223,7 @@
    "layers": [
     {
      "fx": "FX-02",
-     "picture": "WH",
+     "picture": "VA-01",
      "camera": "a",
      "span": [
       0,
@@ -1226,6 +1242,22 @@
       },
       13.88
      ]
+    },
+    {
+     "fx": "FX-23",
+     "picture": "VA-01",
+     "labels": [
+      "MOUNT TAI",
+      "JINAN"
+     ],
+     "top": 0.13,
+     "span": [
+      0,
+      {
+       "say": "Instead"
+      }
+     ],
+     "camera": "a"
     },
     {
      "fx": "FX-23",
