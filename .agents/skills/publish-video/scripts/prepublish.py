@@ -2,6 +2,9 @@
 """Mechanical pre-publish check of one video folder: the file, its review, and the Publish-Pack text.
 
 Usage: prepublish.py VIDEO_DIR [--cut FILE] [--title-max 70] [--line-max 90]
+VIDEO_DIR is a video folder with its Publish-Pack.md, or a variant folder of the layout of D-141 (e.g. <video>/long/en, or its publish/ folder):
+then the pack is <variant>/publish/Publish-Pack.md, Results.md is found in the video folder above, the script is <variant>/05_SCRIPT.md and the cut
+is looked for in <video>/produce/*/build/ by the name of the variant (e.g. `long-en`); --cut names it when that fails.
 Prints a Markdown table of PASS/FLAG/REVIEW rows. It checks what a script can check (version lock, unfilled
 placeholders, lengths, links, state drift, facts comment); wording, policy and fit stay with a person (references/checklist.md).
 """
@@ -27,11 +30,21 @@ def main():
     ap = argparse.ArgumentParser(); ap.add_argument('dir'); ap.add_argument('--cut')
     ap.add_argument('--title-max', type=int, default=70); ap.add_argument('--line-max', type=int, default=90)
     a = ap.parse_args(); d = a.dir.rstrip('/')
+    if os.path.basename(d) == 'publish': d = os.path.dirname(d)     # the publish/ folder of a variant
+    variant = os.path.isdir(os.path.join(d, 'publish'))
+    root = d
+    if variant:                                                       # <video>/<format>/<language>: the video folder is the nearest folder above with a Results.md
+        root = d
+        while root and not os.path.exists(os.path.join(root, 'Results.md')) and os.path.dirname(root) != root: root = os.path.dirname(root)
+        parts = os.path.normpath(d).split(os.sep); tag = '-'.join(parts[-2:])
     R = []
     def row(i, c, v, ok, flag='FLAG'): R.append((i, c, v, 'PASS' if ok else flag))
     cuts = sorted(glob.glob(os.path.join(d, 'final', '*.mp4')), key=os.path.getmtime)
+    if variant and not cuts:
+        cuts = sorted(glob.glob(os.path.join(root, 'produce', '*', 'build', '*%s*.mp4' % tag)), key=os.path.getmtime)
     cut = a.cut or (cuts[-1] if cuts else None)
-    mfs = sorted(glob.glob(os.path.join(d, 'build-manifest*.json')))
+    mfs = sorted(glob.glob(os.path.join(root, 'produce', '*', 'build', 'build-manifest*.json')) if variant else glob.glob(os.path.join(d, 'build-manifest*.json')))
+    if variant and cuts: mfs = []     # a cut found in build/ is measured here
     if cut and os.path.exists(cut):
         sh = sha12(cut); size = os.path.getsize(cut) / 2**20; c2 = open(cut, 'rb').read().count(b'c2pa'); cutname = os.path.basename(cut); src = 'file in the repository'
     elif mfs:   # D-056: the cut is built locally and is not in the repository; the manifest carries what was measured at the build
@@ -40,12 +53,15 @@ def main():
         cut = os.path.join(d, 'final', cutname)
     else:
         print('No cut found in %s/final and no build-manifest*.json' % d); return
-    row('PP-1', 'Cut file, size <= 50 MiB (D-028, D-056)', '%s, %.1f MiB, sha256 %s, %s' % (cutname, size, sh, src), size <= 50)
+    ignored = subprocess.run(['git', 'check-ignore', '-q', os.path.abspath(cut)], capture_output=True, cwd=os.path.dirname(os.path.abspath(cut)) if os.path.isdir(os.path.dirname(os.path.abspath(cut))) else None).returncode == 0 if cut and os.path.exists(cut) else False
+    if size > 50 and ignored: row('PP-1', 'Cut file, size <= 50 MiB (D-028) or kept outside the repository (D-056)', '%s, %.1f MiB, sha256 %s, in an ignored build/ folder: not in the repository, so the limit does not apply' % (cutname, size, sh), False, 'REVIEW')
+    else: row('PP-1', 'Cut file, size <= 50 MiB (D-028, D-056)', '%s, %.1f MiB, sha256 %s, %s' % (cutname, size, sh, src), size <= 50)
     row('PP-2', 'No C2PA signature (CH-9)', str(c2), c2 == 0)
-    res = os.path.join(d, 'Results.md'); rt = open(res, encoding='utf-8').read() if os.path.exists(res) else ''
+    res = os.path.join(root, 'Results.md'); rt = open(res, encoding='utf-8').read() if os.path.exists(res) else ''
     row('PP-3', 'Version lock: Results.md logs a review of exactly this file (sha256)', 'found' if sh in rt else 'not found', sh in rt)
-    srts = glob.glob(os.path.join(d, 'clips', '*.srt')); row('PP-4', 'Subtitle file exists (SRT)', ', '.join(os.path.basename(s) for s in srts) or 'none', bool(srts))
-    pp = next((x for x in (os.path.join(d, 'Publish-Pack.md'), os.path.join(d, 'Publish-Pack_vi.md')) if os.path.exists(x)), os.path.join(d, 'Publish-Pack.md'))   # a Vietnamese pack lives in vi/ as Publish-Pack_vi.md
+    srts = glob.glob(os.path.join(d, 'clips', '*.srt')) + (glob.glob(os.path.splitext(cut)[0] + '*.srt') if cut else []); row('PP-4', 'Subtitle file exists (SRT)', ', '.join(os.path.basename(s) for s in srts) or 'none', bool(srts))
+    pdir = os.path.join(d, 'publish') if variant else d
+    pp = next((x for x in (os.path.join(pdir, 'Publish-Pack.md'), os.path.join(pdir, 'Publish-Pack_vi.md')) if os.path.exists(x)), os.path.join(pdir, 'Publish-Pack.md'))   # a Vietnamese pack lives in vi/ as Publish-Pack_vi.md
     if not os.path.exists(pp):
         row('PP-5', 'Publish-Pack.md (or Publish-Pack_vi.md) exists', 'missing', False)
     else:
@@ -80,7 +96,7 @@ def main():
         cell = [r for r in re.findall(r'^\|[^\n]*\|\s*$', sec, re.M) if re.search(r'F-\d+', r)]
         traced = set(re.findall(r'F-\d+', ' '.join(cell)))
         row('PP-12', 'Facts comment trace table (section 0 of the Pack) lists F-n for its lines', ', '.join(sorted(traced)) or 'none', bool(traced))
-        scripts = sorted(glob.glob(os.path.join(d, 'S*_*.md')))
+        scripts = sorted(glob.glob(os.path.join(d, '05_SCRIPT.md'))) if variant else sorted(glob.glob(os.path.join(d, 'S*_*.md')))
         if scripts:
             st = open(scripts[0], encoding='utf-8').read()
             m2 = re.search(r'^## 2\. .*?(?=^## 3\.)', st, re.M | re.S)

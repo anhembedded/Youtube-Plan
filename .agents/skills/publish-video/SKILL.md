@@ -35,7 +35,7 @@ flowchart TD
 6. **Next read:** the first read is 7 days after the post, same hour; offer a reminder with `send_later` and name `read-channel-results`.
 
 ## 3. Verification
-- `prepublish.py` rows PP-1 to PP-13 each answered (known limits, 2026-11-18: it reads `Publish-Pack.md` from the folder given, so for the new layout pass `<video>/long/en/publish`; it finds no `.srt` there and flags a long cut over 50 MiB; a long description's first line is checked like a short caption); the version lock (PP-3) and the link to the cut (PP-10) must pass before the hand-over.
+- `prepublish.py` rows PP-1 to PP-13 each answered (for the layout of D-141 pass the variant folder, e.g. `<video>/long/en` or its `publish/`: the script finds the pack, `Results.md` in the video folder, `05_SCRIPT.md`, and the cut and its `.srt` in `<video>/produce/*/build/`; a cut in an ignored `build/` folder over 50 MiB is a REVIEW, not a FLAG; a long description's first line is checked like a short caption); the version lock (PP-3) and the link to the cut (PP-10) must pass before the hand-over.
 - `check_docs.py` passes; a post is written as done only from the owner's message or screenshot, with its date.
 - Acceptance criteria, checklists and human gates only tighten (invariants 7, 8). Anything the owner has not decided (a platform, a label, a setting that costs money) stops and asks with options (Tier C).
 
