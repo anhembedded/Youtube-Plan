@@ -11,7 +11,7 @@
   },
   "inputs": {
     "script": "../../en/S2_script_en.md",
-    "voice": "../../en/clips/long/voice_en_long.wav",
+    "voice": "build/voice_en_long.wav",
     "subtitles": "../../en/clips/long/subtitles_en_long.srt",
     "images": "../../images",
     "sounds": "repo:Docs/Resources/Audio/SFX",

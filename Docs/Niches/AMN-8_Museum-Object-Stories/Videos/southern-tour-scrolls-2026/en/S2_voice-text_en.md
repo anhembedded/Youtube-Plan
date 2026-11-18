@@ -106,3 +106,6 @@ And what was left beyond the edge of the silk?
 
 <!-- SC-33 -->
 Objects of Asia. Another object. Another story.
+
+<!-- SC-34 -->
+♪

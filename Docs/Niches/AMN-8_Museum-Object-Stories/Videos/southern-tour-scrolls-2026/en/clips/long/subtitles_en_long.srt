@@ -603,13 +603,17 @@ or history as someone chose to preserve it?
 And what was left beyond the edge of the silk?
 
 152
-00:07:48,336 --> 00:07:49,982
+00:07:47,936 --> 00:07:49,582
 Objects of Asia.
 
 153
-00:07:51,989 --> 00:07:53,270
+00:07:51,589 --> 00:07:52,870
 Another object.
 
 154
-00:07:53,865 --> 00:07:54,841
+00:07:53,465 --> 00:07:54,441
 Another story.
+
+155
+00:07:56,754 --> 00:12:56,668
+♪
