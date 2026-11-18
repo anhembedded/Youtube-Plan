@@ -6,7 +6,7 @@ from collections.abc import Sequence
 
 from PIL import Image, ImageDraw
 
-from vidkit.core import Camera, Canvas, Ctx, Picture, Rect, VidkitError
+from vidkit.core import Camera, Canvas, Ctx, ImagePatch, Picture, Rect, VidkitError
 
 from ..contracts.overlay import Overlay
 from .drawing import fade
@@ -158,17 +158,16 @@ class MiniMap(Overlay):
         if a <= 0:
             return
         base = self._base(canvas.size, ctx)
-        if getattr(base, "_patch", None) is None:
-            return
-        sub_base, xy = base._patch
-        sub = sub_base.copy()
+        if isinstance(base, ImagePatch):
+            if base.empty:
+                return
+            sub = base.image.copy()
+            xy = base.position
+        else:
+            b = base.getbbox()
+            if not b:
+                return
+            sub = base.crop(b)
+            xy = b[:2]
         self._mark(sub, xy, canvas.size, t, ctx)
-        work = self._work.get(canvas.size)
-        if work is None:
-            work = Image.new("RGBA", canvas.size, (0, 0, 0, 0))
-            if len(self._work) >= 2:
-                self._work.clear()
-            self._work[canvas.size] = work
-        work.paste(sub, xy)
-        work._patch = (sub, xy)
-        canvas.composite(work, a)
+        canvas.composite(ImagePatch(sub, xy, False, None, canvas.size), a)

@@ -5,6 +5,7 @@ from abc import ABC, abstractmethod
 
 from PIL import Image
 
+from ..models.patch import ImagePatch
 from ..models.types import Colour
 
 __all__ = ["Canvas"]
@@ -32,9 +33,9 @@ class Canvas(ABC):
         """Paint the whole surface one opaque colour."""
 
     @abstractmethod
-    def composite(self, layer: Image.Image, opacity: float = 1.0) -> None:
-        """Alpha-composite a same-size RGBA layer on top, scaling its alpha by `opacity`."""
+    def composite(self, layer: Image.Image | ImagePatch, opacity: float = 1.0) -> None:
+        """Alpha-composite a same-size RGBA layer or positioned ImagePatch on top, scaling its alpha by `opacity`."""
 
     @abstractmethod
-    def paste(self, image: Image.Image, origin: tuple[int, int]) -> None:
-        """Replace the region at `origin` (a pair of integers) with an opaque image that may be smaller than the canvas; what falls outside is cut off."""
+    def paste(self, image: Image.Image | ImagePatch, origin: tuple[int, int] | None = None) -> None:
+        """Replace the region at `origin` (or patch.position) with an opaque image or patch; what falls outside is cut off."""

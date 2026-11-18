@@ -10,7 +10,7 @@ MAX_FUNCTION_LINES = 40     # set at M0 from the measured code (longest function
 
 # VK-49: the only classes that may be concrete-only, keyed `module.Class`. Adding to this list needs the owner (D-072).
 DATA_ALLOWLIST = {
-    "core.Composition": "immutable value", "core.Span": "immutable value", "core.Rect": "immutable value", "core.CameraBox": "immutable value", "core.CameraKey": "immutable value", "core.Crop": "immutable value", "core.CropKey": "immutable value", "core.TextShadow": "immutable value", "core.TextStyle": "immutable value", "core.Picture": "immutable value", "core.SoundCue": "immutable value", "core.Loudness": "immutable value", "qa.ReviewProfile": "immutable value", "qa.Levels": "immutable value", "qa.SubtitleLine": "immutable value", "qa.CheckRow": "immutable value", "qa.Sheets": "immutable value", "project.LintSettings": "immutable value", "project.SubtitleStyle": "immutable value", "project.ScriptTemplate": "immutable value", "project.VoiceSettings": "immutable value", "project.JoinSettings": "immutable value", "project.AssetSettings": "immutable value", "project.MapPolicy": "immutable value", "project.NichePack": "immutable value", "project.ScaffoldRequest": "immutable value", "project.NextStep": "immutable value", "fx.CardLine": "immutable value", "fx.GridCell": "immutable value (owner agreed, chat 2026-11-13, FX-16)", "fx.Track": "immutable value (owner, chat 2026-11-15: put the animated chart into the kit, FX-18, VK-66)", "core.Theme": "immutable value",
+    "core.Composition": "immutable value", "core.Span": "immutable value", "core.Rect": "immutable value", "core.CameraBox": "immutable value", "core.CameraKey": "immutable value", "core.Crop": "immutable value", "core.CropKey": "immutable value", "core.TextShadow": "immutable value", "core.TextStyle": "immutable value", "core.Picture": "immutable value", "core.ImagePatch": "immutable value (EPIC-016E, PRB-4)", "core.SoundCue": "immutable value", "core.Loudness": "immutable value", "qa.ReviewProfile": "immutable value", "qa.Levels": "immutable value", "qa.SubtitleLine": "immutable value", "qa.CheckRow": "immutable value", "qa.Sheets": "immutable value", "project.LintSettings": "immutable value", "project.SubtitleStyle": "immutable value", "project.ScriptTemplate": "immutable value", "project.VoiceSettings": "immutable value", "project.JoinSettings": "immutable value", "project.AssetSettings": "immutable value", "project.MapPolicy": "immutable value", "project.NichePack": "immutable value", "project.ScaffoldRequest": "immutable value", "project.NextStep": "immutable value", "fx.CardLine": "immutable value", "fx.GridCell": "immutable value (owner agreed, chat 2026-11-13, FX-16)", "fx.Track": "immutable value (owner, chat 2026-11-15: put the animated chart into the kit, FX-18, VK-66)", "core.Theme": "immutable value",
     "core.MediaFacts": "immutable value", "core.Ctx": "immutable value", "niche.NicheProfile": "immutable value with one pure conversion (to_theme), no behaviour that could vary",
     "niche.SingleObjectRequest": "immutable value", "niche.ComparisonRequest": "immutable value", "niche.MapJourneyRequest": "immutable value", "niche.ArchivePhotoRequest": "immutable value", "niche.TimelineRequest": "immutable value", "project.BuildRequest": "immutable value", "project.BuildResult": "immutable value",
     "project.Dependencies": "immutable value", "qa.Finding": "immutable value", "qa.Item": "immutable value", "assets.AssetRecord": "immutable value", "assets.AssetIssue": "immutable value", "scene.Slot": "immutable value", "scene.Join": "immutable value",
@@ -98,3 +98,16 @@ class TestLayout(unittest.TestCase):
         for base in (PKG, PKG.parent / "tests"):
             for f in py_files(base):
                 self.assertLessEqual(len(f.read_text(encoding="utf-8").splitlines()), 400, f"{f} is over 400 lines")
+
+
+class TestPrivateImageAttributes(unittest.TestCase):
+    def test_no_private_image_attributes_across_package(self):
+        """EPIC-016E, CR-5, PRB-4: zero monkey-patched private attributes (_patch, _opaque, _ink_bounds, _shm_array) in vidkit."""
+        forbidden = {"_patch", "_opaque", "_ink_bounds", "_shm_array"}
+        violations = []
+        for f in py_files(PKG):
+            tree = ast.parse(f.read_text(encoding="utf-8"))
+            for node in ast.walk(tree):
+                if isinstance(node, ast.Attribute) and node.attr in forbidden:
+                    violations.append(f"{f.relative_to(PKG)}:{node.lineno} -> {node.attr}")
+        self.assertEqual(violations, [], "Monkey-patched private attributes found in vidkit")

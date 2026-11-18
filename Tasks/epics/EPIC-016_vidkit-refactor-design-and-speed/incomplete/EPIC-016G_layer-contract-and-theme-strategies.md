@@ -6,7 +6,7 @@
 **Size:** M — `scene`, `fx`, `qa`, một phần `project`
 **Epic:** [EPIC-016](../README.md)
 **Gate:** Implement
-**Depends on:** [EPIC-016E](EPIC-016E_image-patch-type.md) (cùng đổi hợp đồng của `core` mà `Layer` dùng)
+**Depends on:** [EPIC-016E](../completed/EPIC-016E_image-patch-type.md) (cùng đổi hợp đồng của `core` mà `Layer` dùng)
 
 ---
 

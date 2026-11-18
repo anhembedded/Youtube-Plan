@@ -4,7 +4,7 @@
 **Task:** [EPIC-016E](../../../../Tasks/epics/EPIC-016_vidkit-refactor-design-and-speed/incomplete/EPIC-016E_image-patch-type.md)  
 **Author:** Vidkit Maintenance Agent  
 **Date:** 2026-11-18  
-**Status:** Under Independent Review (D-070)
+**Status:** Under Independent Review — Iteration 2 (D-070)
 
 ---
 
@@ -61,14 +61,52 @@ class ImagePatch:
 
     def to_image(self, size: tuple[int, int] | None = None) -> Image.Image:
         """Reconstructs a full-frame RGBA Image for legacy consumers."""
-        target_size = size or self.full_size or (self.position[0] + self.width, self.position[1] + self.height)
-        out = Image.new("RGBA", target_size, (0, 0, 0, 0))
+        pos_x, pos_y = self.position
+        if size is not None:
+            tw, th = size
+        elif self.full_size is not None:
+            tw, th = self.full_size
+        else:
+            tw = max(1, pos_x + self.width if pos_x >= 0 else self.width)
+            th = max(1, pos_y + self.height if pos_y >= 0 else self.height)
+        out = Image.new("RGBA", (tw, th), (0, 0, 0, 0))
         if not self.empty:
-            if self.opaque:
-                out.paste(self.image, self.position)
-            else:
-                out.alpha_composite(self.image, self.position)
+            dest_x, dest_y = max(0, pos_x), max(0, pos_y)
+            src_x = max(0, -pos_x)
+            src_y = max(0, -pos_y)
+            sub_w = min(self.width - src_x, tw - dest_x)
+            sub_h = min(self.height - src_y, th - dest_y)
+            if sub_w > 0 and sub_h > 0:
+                sub = self.image if (src_x == 0 and src_y == 0 and sub_w == self.width and sub_h == self.height) else self.image.crop((src_x, src_y, src_x + sub_w, src_y + sub_h))
+                if self.opaque or sub.mode == "RGB":
+                    out.paste(sub, (dest_x, dest_y))
+                else:
+                    out.alpha_composite(sub if sub.mode == "RGBA" else sub.convert("RGBA"), (dest_x, dest_y))
         return out
+
+    def composite_onto(self, target: Image.Image, opacity: float = 1.0) -> None:
+        """Composite this patch directly onto another Pillow Image (e.g. intermediate fx layers)."""
+        if self.empty or opacity <= 0.0:
+            return
+        tw, th = target.size
+        pos_x, pos_y = self.position
+        dest_x, dest_y = max(0, pos_x), max(0, pos_y)
+        src_x = max(0, -pos_x)
+        src_y = max(0, -pos_y)
+        sub_w = min(self.width - src_x, tw - dest_x)
+        sub_h = min(self.height - src_y, th - dest_y)
+        if sub_w <= 0 or sub_h <= 0:
+            return
+        sub = self.image if (src_x == 0 and src_y == 0 and sub_w == self.width and sub_h == self.height) else self.image.crop((src_x, src_y, src_x + sub_w, src_y + sub_h))
+        if self.opaque and opacity >= 1.0:
+            target.paste(sub, (dest_x, dest_y))
+            return
+        if sub.mode != "RGBA":
+            sub = sub.convert("RGBA")
+        if opacity < 1.0:
+            sub = sub.copy()
+            sub.putalpha(sub.getchannel("A").point(lambda v: round(v * max(0.0, opacity))))
+        target.alpha_composite(sub, (dest_x, dest_y))
 ```
 
 Backward-compatibility delegates on `ImagePatch`:
@@ -97,6 +135,10 @@ class Canvas(ABC):
     @abstractmethod
     def composite(self, layer: Image.Image | ImagePatch, opacity: float = 1.0) -> None:
         """Alpha-composite a same-size RGBA layer or positioned ImagePatch on top, scaling its alpha by opacity."""
+
+    @abstractmethod
+    def paste(self, image: Image.Image | ImagePatch, origin: tuple[int, int] | None = None) -> None:
+        """Replace the region at origin with an opaque image or opaque patch; what falls outside is cut off."""
 ```
 
 #### `TextRenderer` (`core/contracts/text.py`)
@@ -120,49 +162,68 @@ class TextRenderer(ABC):
 ```python
 class ImageSampler(ABC):
     @abstractmethod
-    def sample(self, picture: Picture, crop: Crop, frame_size: tuple[int, int]) -> Frame | ImagePatch:
-        """An opaque RGBA frame or opaque ImagePatch positioned at (0, 0) of frame_size."""
+    def sample(self, picture: Picture, crop: Crop, frame_size: tuple[int, int]) -> ImagePatch:
+        """An opaque ImagePatch of frame_size positioned at (0, 0) with opaque=True."""
 ```
 
 ### 2.4 Canvas Implementation (`core/impl/pillow_canvas.py`)
-Handling `ImagePatch` in `PillowCanvas.composite`:
-1. **Empty patch:** if `patch.empty`: return immediately.
-2. **Opaque fast-path:** if `patch.opaque` and `opacity >= 1.0`:
-   Clip `patch.image` to canvas intersection; call `self._image.paste(sub, (cx, cy))`.
-3. **Translucent patch:**
-   - Clip patch bounding box to canvas bounds `Rect(0, 0, w, h)`. If intersection is empty, return.
-   - If clipped, crop `patch.image` to visible sub-region and compute canvas destination coordinate `(dest_x, dest_y)`.
-   - Scale alpha by `opacity` if `opacity < 1.0`.
-   - `self._image.alpha_composite(sub, (dest_x, dest_y))`.
-4. **Whole-frame `Image.Image`:** keeps existing full-frame alpha composite logic for backward compatibility.
+
+#### Handling in `PillowCanvas.composite`:
+1. If `isinstance(layer, ImagePatch)`:
+   - If `layer.empty` or `opacity <= 0.0`: return.
+   - Use `layer.composite_onto(self._image, opacity)`.
+   - Return immediately.
+2. If `isinstance(layer, Image.Image)`:
+   - Check `layer.size == self._image.size`.
+   - If `opacity <= 0.0`: return.
+   - If `opacity < 1.0`:
+     - Crop bounding box `b = layer.getbbox()`.
+     - Scale alpha and composite onto `self._image` at `b[:2]`.
+   - Else: `self._image.alpha_composite(layer)`.
+
+#### Handling in `PillowCanvas.paste`:
+1. If `isinstance(image, ImagePatch)`:
+   - Target position: `origin if origin is not None else image.position`.
+   - If `image.opaque`: directly blit `self._image.paste(image.image, target_pos)`.
+   - Else: verify opacity or raise `ValueError("paste needs an opaque image or opaque patch")`.
+2. If `isinstance(image, Image.Image)`:
+   - If `origin is None`: raise ValueError.
+   - If `image.mode == "RGB"`: directly `self._image.paste(image, origin)`.
+   - If `image.mode == "RGBA"`: check `rgba.getchannel("A").getextrema()[0] == 255`, then `self._image.paste(rgba, origin)`.
 
 ### 2.5 Text Renderer Implementation (`core/impl/pillow_text.py`)
-1. Calculate line metrics and text block width/height.
-2. If `style.shadow`: compute shadow blur margin `reach = math.ceil(s.radius * BLUR_REACH)` and shadow offsets `(s.x, s.y)`.
-3. Calculate canvas-space ink envelope `(box_x0, box_y0, box_x1, box_y1)` covering glyphs and shadow.
-4. Allocate a minimal canvas of size `(box_w, box_h)` where `box_w = box_x1 - box_x0`, `box_h = box_y1 - box_y0`.
-5. Draw text and shadow relative to local origin `(-box_x0, -box_y0)`.
-6. Compute precise `ink_bounds = Rect(...)` in canvas coordinates.
-7. Return `ImagePatch(image=patch_img, position=(box_x0, box_y0), opaque=False, ink_bounds=ink_bounds, full_size=size)`.
+1. Measure line dimensions and total height using font metrics.
+2. If `style.shadow`: compute shadow blur margin `reach = math.ceil(s.radius * BLUR_REACH) + 2` and shadow offsets `(s.x, s.y)`.
+3. Compute canvas-space bounding box `(raw_x0, raw_y0, raw_x1, raw_y1)`.
+4. Integer bounds: `pos_x = math.floor(raw_x0)`, `pos_y = math.floor(raw_y0)`, `w = math.ceil(raw_x1) - pos_x`, `h = math.ceil(raw_y1) - pos_y`.
+5. Allocate a minimal canvas of size `(w, h)` (typically 200–800 px wide, 40–120 px tall, ~50 KB memory).
+6. Draw text and shadow relative to local origin `(centre[0] - pos_x, centre[1] - pos_y)`, keeping exact subpixel floating-point offsets for FreeType rasterization.
+7. Compute precise `ink_bounds = Rect(...)` in canvas coordinates from the glyph bounds.
+8. Return `ImagePatch(image=patch_img, position=(pos_x, pos_y), opaque=False, ink_bounds=ink_bounds, full_size=size)`.
 
 ### 2.6 Effects Refactoring (`fx/impl/` and `scene/impl/`)
 - `ink_cache.py`: `cached_layer` stores and returns `ImagePatch`.
 - `mini_map.py`: uses `ImagePatch` directly instead of reading `_patch`.
-- `detail_grid.py`, `panel_card_painter.py`, `scale_bracket.py`, `source_line_layer.py`, `split_compare.py`, `subtitle_layer.py`, `text_layer.py`, `timeline.py`:
-  Draw methods pass `ImagePatch` returned by `TextRenderer` directly to `canvas.composite(patch)`.
+- Direct canvas compositors (`panel_card_painter.py`, `scale_bracket.py`, `source_line_layer.py`, `subtitle_layer.py`, `text_layer.py`):
+  Pass `ImagePatch` returned by `TextRenderer` directly to `canvas.composite(patch)`.
+- Intermediate image compositors (`split_compare.py:120`, `timeline.py:91`, `detail_grid.py:97`):
+  Replace `layer.alpha_composite(ctx.text.render(...))` with:
+  `patch = ctx.text.render(...)`  
+  `patch.composite_onto(layer)`
 
 ---
 
 ## 3. Invariants & Acceptance Verification Plan
 
 1. **Architecture Enforcement (CR-5, AC2):**
-   - New architecture test `test_no_private_image_attributes` in `tools/vidkit/tests/module/architecture/test_classes.py` (or `test_dependencies.py`).
-   - Scans AST of all Python files in `tools/vidkit/vidkit/` for assignments or attribute lookups of `_patch`, `_opaque`, `_ink_bounds`, `_shm_array`. Asserts count == 0.
+   - Register `"core.ImagePatch": "immutable value (EPIC-016E, PRB-4)"` in `DATA_ALLOWLIST` in `tools/vidkit/tests/module/architecture/test_classes.py` (VK-49).
+   - Add new architecture test `test_no_private_image_attributes` in `tools/vidkit/tests/module/architecture/test_classes.py`:
+     Scans AST of all Python files in `tools/vidkit/vidkit/` for assignments or attribute lookups of `_patch`, `_opaque`, `_ink_bounds`, `_shm_array`. Asserts count == 0.
 2. **Contract Testing (AC4):**
-   - Expand `tools/vidkit/tests/contracts.py:TestCanvasContract` to verify:
+   - Add `TestCanvasContract` to `tools/vidkit/tests/unit/core/test_port_contracts.py` verifying:
      - Compositing `ImagePatch` with `opacity < 1.0`.
      - Compositing `ImagePatch` extending outside canvas bounds (negative coordinates and coordinates past right/bottom edges).
-     - Compositing opaque `ImagePatch` (verifying fast blit without alpha bleed).
+     - Pasting opaque `ImagePatch` via `canvas.paste(patch)` (verifying fast blit without alpha scan).
 3. **Memory Invariance (CR-4, AC3):**
    - Measure byte size of text layers before and after in unit tests.
    - For a 1-line subtitle (e.g. 50 characters, 36pt), memory allocated per layer drops from ~8.3 MB to < 100 KB (> 98% reduction).
@@ -171,13 +232,3 @@ Handling `ImagePatch` in `PillowCanvas.composite`:
    - Frame-by-frame exact match on `VP-001_en` sample frames.
 5. **Vocabulary Registration (AC1):**
    - Register `ImagePatch / Mảnh ảnh` in `Docs/VOCABULARY/README.md` §4.
-
----
-
-## 4. Auditor Checklist
-
-- [ ] Does `ImagePatch` solve all 4 occurrences of monkey-patching (`_patch`, `_opaque`, `_ink_bounds`, `_shm_array`)?
-- [ ] Is `ImagePatch` an immutable value object deriving no state from globals?
-- [ ] Are `Canvas`, `TextRenderer`, and `ImageSampler` contracts cleanly updated without breaking Liskov substitution?
-- [ ] Are edge cases (patches partially or completely outside canvas) properly designed?
-- [ ] Does the plan guarantee zero visual change (CR-1)?

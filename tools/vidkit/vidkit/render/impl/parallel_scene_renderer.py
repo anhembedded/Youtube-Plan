@@ -29,13 +29,14 @@ def restore_picture(shm_name: str, mode: str, size: tuple[int, int], backdrop: t
     shm._mmap = None
     img = Image.frombuffer(mode, size, mm, "raw", mode, 0, 1)
     img.readonly = 1
+    arr = None
     if opaque and mode == "RGBA":
         try:
             import numpy as np
-            img._shm_array = np.ndarray((size[1], size[0], 4), dtype=np.uint8, buffer=mm)
+            arr = np.ndarray((size[1], size[0], 4), dtype=np.uint8, buffer=mm)
         except ImportError:
             pass
-    return Picture(img, backdrop)
+    return Picture(img, backdrop, array=arr)
 
 
 @contextmanager

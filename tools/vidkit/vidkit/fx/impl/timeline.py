@@ -88,4 +88,5 @@ class Timeline(Overlay):
         style = TextStyle(ctx.theme.accent if accent else ctx.theme.text, round(255 * amount), ctx.theme.stroke, max(1, round(2 * k)))
         for j, line in enumerate(ctx.text.wrap(text, font, max(1.0, layer.size[0] * Timeline.RIGHT - at[0]), balance=False)):
             width = ctx.text.measure([line], font)[0]
-            layer.alpha_composite(ctx.text.render(layer.size, line, font, (at[0] + width / 2, at[1] + j * 1.15 * size * k), style))
+            patch = ctx.text.render(layer.size, line, font, (at[0] + width / 2, at[1] + j * 1.15 * size * k), style)
+            patch.composite_onto(layer)

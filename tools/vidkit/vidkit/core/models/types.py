@@ -67,13 +67,14 @@ class Picture:
     """
     image: Image.Image
     backdrop: Colour
+    array: object | None = None
 
     def __reduce__(self):
         if _picture_reducer is not None:
             custom = _picture_reducer(self)
             if custom is not None:
                 return custom
-        return (Picture, (self.image, self.backdrop))
+        return (Picture, (self.image, self.backdrop, self.array))
 
 
 @dataclass(frozen=True)

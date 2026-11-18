@@ -4,9 +4,9 @@ from tests.contracts import check_samples, concrete_subclasses
 from PIL import Image
 
 from tests.contracts import check_samples, concrete_subclasses
-from vidkit.core import (Crop, CvFrameBlender, CvLanczosSampler, Easing, FrameBlender, ImageSampler,
+from vidkit.core import (Canvas, Crop, CvFrameBlender, CvLanczosSampler, Easing, FrameBlender, ImagePatch, ImageSampler,
                          Interpolator, LinearEasing, LinearInterpolator, PaddedLanczosSampler,
-                         PillowFrameBlender, Picture, SmoothStep, SpringEasing)
+                         PillowCanvas, PillowFrameBlender, Picture, SmoothStep, SpringEasing)
 
 
 class TestEveryEasing(unittest.TestCase):
@@ -70,6 +70,39 @@ class TestEveryImageSampler(unittest.TestCase):
                 self.assertEqual(sampler.sample(rgb_pic, Crop(0, 0, 160), (20, 20)).getpixel((10, 10)), (40, 80, 120, 255))
                 semi = Picture(Image.new("RGBA", (40, 40), (200, 0, 0, 0)), (9, 8, 7))
                 self.assertEqual(sampler.sample(semi, Crop(0, 0, 40), (40, 40)).getpixel((20, 20)), (9, 8, 7, 255))
+
+
+class TestEveryCanvas(unittest.TestCase):
+    SAMPLES = {PillowCanvas: lambda: PillowCanvas((20, 20), (0, 0, 0))}
+
+    def test_every_canvas_satisfies_the_contract(self):
+        """VK-47, VK-05: Canvas supports patch compositing with opacity < 1, patch extending outside bounds, and opaque patch paste."""
+        for cls, canvas in check_samples(self, Canvas, self.SAMPLES):
+            with self.subTest(cls.__name__):
+                patch_img = Image.new("RGBA", (10, 10), (200, 100, 50, 200))
+                patch = ImagePatch(patch_img, (5, 5))
+                canvas.fill((0, 0, 0))
+                canvas.composite(patch, opacity=0.5)
+                self.assertEqual(canvas.image.getpixel((0, 0)), (0, 0, 0, 255))
+                mid = canvas.image.getpixel((6, 6))
+                self.assertEqual(mid[3], 255)
+                self.assertGreater(mid[0], 0)
+
+                canvas.fill((0, 0, 0))
+                overflow_patch = ImagePatch(Image.new("RGBA", (10, 10), (100, 100, 100, 255)), (-5, -5))
+                canvas.composite(overflow_patch)
+                self.assertEqual(canvas.image.getpixel((0, 0)), (100, 100, 100, 255))
+                self.assertEqual(canvas.image.getpixel((15, 15)), (0, 0, 0, 255))
+
+                overflow_patch2 = ImagePatch(Image.new("RGBA", (10, 10), (50, 50, 50, 255)), (15, 15))
+                canvas.composite(overflow_patch2)
+                self.assertEqual(canvas.image.getpixel((19, 19)), (50, 50, 50, 255))
+
+                canvas.fill((0, 0, 0))
+                opaque_patch = ImagePatch(Image.new("RGB", (6, 6), (12, 34, 56)), (4, 4), opaque=True)
+                canvas.paste(opaque_patch)
+                self.assertEqual(canvas.image.getpixel((5, 5)), (12, 34, 56, 255))
+                self.assertEqual(canvas.image.getpixel((0, 0)), (0, 0, 0, 255))
 
 
 class TestContractMechanism(unittest.TestCase):

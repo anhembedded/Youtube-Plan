@@ -90,10 +90,11 @@ class DetailGrid(Overlay):
         cell = self._cells[i]
         x0, y0, x1, y1 = self.rect(i, layer.size)
         size = (x1 - x0, y1 - y0)
-        tile = self._sampler.sample(self._pb, self._crop(cell.box, size, cell.margin or self._margin), size).convert("RGBA")
+        sampled = self._sampler.sample(self._pb, self._crop(cell.box, size, cell.margin or self._margin), size)
+        tile = sampled.image.convert("RGBA") if hasattr(sampled, "image") else sampled.convert("RGBA")
         band, font = max(20, round(44 * k)), ctx.fonts.load(max(8, round(26 * k)), bold=True)
         ImageDraw.Draw(tile).rectangle((0, size[1] - band, size[0], size[1]), fill=ctx.theme.background + (235,))
         text = ctx.text.render(size, cell.label, font, (size[0] / 2, size[1] - band / 2), TextStyle(ctx.theme.accent, 255, ctx.theme.stroke, max(1, round(2 * k))))
-        tile.alpha_composite(text)
+        text.composite_onto(tile)
         tile.putalpha(tile.getchannel("A").point(lambda v: round(v * a)))
         layer.alpha_composite(tile, (x0, y0))

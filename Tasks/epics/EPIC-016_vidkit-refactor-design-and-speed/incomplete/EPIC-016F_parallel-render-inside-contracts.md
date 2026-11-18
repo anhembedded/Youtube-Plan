@@ -6,7 +6,7 @@
 **Size:** L — `render`, một phần `core` và `media`, test tích hợp
 **Epic:** [EPIC-016](../README.md)
 **Gate:** Implement
-**Depends on:** [EPIC-016A](../completed/EPIC-016A_benchmark-command-and-baseline.md) (số đo phần chuyển khung), [EPIC-016E](EPIC-016E_image-patch-type.md) (bỏ `_shm_array`)
+**Depends on:** [EPIC-016A](../completed/EPIC-016A_benchmark-command-and-baseline.md) (số đo phần chuyển khung), [EPIC-016E](../completed/EPIC-016E_image-patch-type.md) (bỏ `_shm_array`)
 
 ---
 

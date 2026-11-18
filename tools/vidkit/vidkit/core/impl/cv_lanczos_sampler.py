@@ -14,6 +14,7 @@ except ImportError:
 
 from ..contracts.image_sampler import ImageSampler
 from ..models.camera import Crop
+from ..models.patch import ImagePatch
 from ..models.types import Frame, Picture
 from .padded_lanczos_sampler import MAX_REDUCE, PaddedLanczosSampler
 
@@ -50,9 +51,8 @@ class CvLanczosSampler(ImageSampler):
         return arr
 
     def _array_of(self, picture: Picture) -> object:
-        shm_arr = getattr(picture.image, "_shm_array", None)
-        if shm_arr is not None:
-            return shm_arr
+        if picture.array is not None:
+            return picture.array
         def _make():
             rgba = picture.image if picture.image.mode == "RGBA" else picture.image.convert("RGBA")
             if rgba.getchannel("A").getextrema()[0] == 255:
@@ -62,7 +62,7 @@ class CvLanczosSampler(ImageSampler):
             return np.asarray(base)
         return self._cached(picture, ("arr",), _make)
 
-    def sample(self, picture: Picture, crop: Crop, frame_size: tuple[int, int]) -> Frame:
+    def sample(self, picture: Picture, crop: Crop, frame_size: tuple[int, int]) -> ImagePatch:
         if cv2 is None or np is None or self._fallback is not None:
             if self._fallback is None:
                 self._fallback = PaddedLanczosSampler(self._max)
@@ -85,5 +85,4 @@ class CvLanczosSampler(ImageSampler):
                              borderMode=cv2.BORDER_CONSTANT, borderValue=picture.backdrop + (255,))
         res[:, :, 3] = 255
         im = Image.fromarray(res, "RGBA")
-        im._opaque = True
-        return im
+        return ImagePatch(im, (0, 0), opaque=True, full_size=frame_size)

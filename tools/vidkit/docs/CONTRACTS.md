@@ -21,7 +21,7 @@ Mọi mô-đun theo các quy ước này; mô-đun nào cần khác phải sửa
 | Chủ đề | Quy ước | Có trong mã ở |
 | :--- | :--- | :--- |
 | Hệ tọa độ | Gốc ở góc trên trái; x sang phải, y hướng xuống; đơn vị điểm ảnh số thực; điểm ảnh `i` phủ khoảng `[i, i+1)`, tâm ở `i + 0,5` | `core/impl/affine.py` (`warp`) |
-| Khung hình | `Frame` là ảnh RGBA của Pillow, alpha **thẳng** (không nhân trước) ở mọi ranh giới giữa các mô-đun; khung hoàn chỉnh luôn đục (alpha 255); lớp (`layer`) đưa vào `Canvas` luôn **cùng cỡ với khung** | `core/models/types.py`, `core/impl/pillow_canvas.py` |
+| Khung hình | `Frame` là ảnh RGBA của Pillow, alpha **thẳng** (không nhân trước) ở mọi ranh giới giữa các mô-đun; khung hoàn chỉnh luôn đục (alpha 255); lớp (`layer`) đưa vào `Canvas` là ảnh cùng cỡ với khung hoặc một `ImagePatch` đặt ở vị trí nguyên (EPIC-016E) | `core/models/types.py`, `core/models/patch.py`, `core/impl/pillow_canvas.py` |
 | Giao cho bộ mã hóa | `render` làm phẳng khung thành RGB và đưa **RGB24, `rộng × cao × 3` byte mỗi khung**, theo thứ tự khung; bộ mã hóa đổi sang yuv420p, ma trận BT.709, dải tv, H.264; yuv420p cần cạnh chẵn (ghi chú kỹ thuật của x264, kiểm lại ở EPIC-009E) | `render/impl/frame_scene_renderer.py`, `media/impl/ffmpeg_encoder.py` |
 | Màu | `Colour` là bộ ba số nguyên 0 đến 255 (R, G, B); độ trong suốt đi riêng: `alpha` 0 đến 255 hoặc `opacity` 0,0 đến 1,0 | `core/models/types.py` |
 | Đơn vị âm thanh | dB cho độ lệch, LUFS cho âm lượng tích hợp, dBTP cho đỉnh thật; giá trị mục tiêu của kênh chốt ở thiết kế `audio` (VK-23) | đã có mã: `SoundCue`, `Loudness` ở `core`, các cổng giọng ở `audio` (EPIC-009S) |
@@ -148,14 +148,14 @@ Tiền điều kiện là điều bên gọi bảo đảm; hậu điều kiện 
 | `Transform.warp(image, size)` | `image` RGBA | trả ảnh RGBA trong suốt cỡ `size`, alpha thẳng; lấy mẫu với alpha nhân trước và lọc khối khi thu nhỏ từ 2 lần | — |
 | `Canvas.image`, `size` | — | ảnh RGBA đục (alpha 255), cỡ cố định | — |
 | `Canvas.fill(colour)` | `colour` hợp lệ | phủ cả mặt một màu đục | — |
-| `Canvas.paste(image, origin)` (đã cài) | `image` đục, có thể nhỏ hơn canvas; `origin` là cặp số nguyên | thay hẳn vùng tại `origin`, cắt phần ngoài canvas | — |
-| `Canvas.composite(layer, opacity=1.0)` | `layer` RGBA cùng cỡ canvas; `opacity` 0,0 đến 1,0 | canvas vẫn đục, ngoài chữ không đổi | `ValueError` khác cỡ |
-| `TextRenderer.render(size, text, font, centre, fill, alpha, stroke, stroke_width)` (đã cài: nhận `TextStyle` và `TextShadow`; thêm `render_lines` vẽ nhiều dòng chung một bóng) | `alpha` 0 đến 255 | lớp RGBA trong suốt cỡ `size`, chữ canh giữa tại `centre`, không cắt hay xuống dòng | — |
+| `Canvas.paste(image, origin)` (đã cài) | `image` đục (ảnh Pillow hoặc `ImagePatch`), có thể nhỏ hơn canvas; `origin` là cặp số nguyên (nếu là `ImagePatch` thì dùng vị trí của patch) | thay hẳn vùng tại `origin`, cắt phần ngoài canvas | — |
+| `Canvas.composite(layer, opacity=1.0)` | `layer` RGBA cùng cỡ canvas hoặc một `ImagePatch`; `opacity` 0,0 đến 1,0 | canvas vẫn đục, ngoài chữ không đổi | `ValueError` khác cỡ |
+| `TextRenderer.render(size, text, font, centre, fill, alpha, stroke, stroke_width)` (đã cài: nhận `TextStyle` và `TextShadow`; thêm `render_lines` vẽ nhiều dòng chung một bóng) | `alpha` 0 đến 255 | trả `ImagePatch` chỉ chứa phần có mực và lề bóng, không tạo lớp to bằng cả khung (EPIC-016E); chữ canh giữa tại `centre` | — |
 | `Easing.value(u)` (đã cài) | — | `u` kẹp vào 0..1; `value(0) = 0`, `value(1) = 1` đúng và liên tục; giữa chừng có thể vượt 1 (lò xo) | — |
 | `Interpolator.blend(a, b, t)` (đã cài) | `a`, `b` cùng kiểu (số thực hoặc bộ số cùng độ dài) | không kẹp `t`; `blend(a, b, 0) = a`, `blend(a, b, 1) = b` | `ValueError` khi khác kiểu |
 | `CropPlanner.plan(box, image_size, frame_size)`, `whole_image(...)` (đã cài) | `box` theo ảnh thật; kích thước dương | `Crop` đã kẹp (kẹp riêng từng trục; tiêu điểm theo chiều cao khung); `whole_image` trả hộp ôm cả ảnh | `ValueError` |
 | `CropPath.crop_at(t)` (đã cài) | `t` thời gian cảnh | giữ hộp đầu trước khóa đầu và hộp cuối sau khóa cuối; hai khóa cùng thời điểm thì lấy khóa sau | — |
-| `ImageSampler.sample(picture, crop, frame_size)` (đã cài) | — | ảnh RGBA đục cỡ `frame_size`; ảnh có alpha được trải lên màu nền; kết quả không phụ thuộc lịch sử gọi | — |
+| `ImageSampler.sample(picture, crop, frame_size)` (đã cài) | — | trả `ImagePatch` RGBA đục (`opaque=True`) cỡ `frame_size` tại vị trí `(0, 0)`; ảnh có alpha được trải lên màu nền; kết quả không phụ thuộc lịch sử gọi (EPIC-016E) | — |
 | `Camera.crop_at(t)`, `transform_at(t)` (đã cài) | — | cùng `Camera` và `t` cho cùng kết quả cho mọi lớp dùng chung; `transform_at` ánh xạ ảnh thật lên khung con mà sampler vẽ | — |
 | `CameraFactory.build(keys, image_size, frame_size)` (đã cài) | `keys` sắp xếp; `image_size` đúng cỡ ảnh | một `Camera` | `VidkitError` khi khóa rỗng hay không sắp xếp |
 | `FontSource.load(size, bold)` | `size` điểm ảnh | cùng đối số cho cùng font | lớp con của `VidkitError` nêu tệp (`assets`: `FontNotFound` liệt kê mọi nơi đã tìm) |

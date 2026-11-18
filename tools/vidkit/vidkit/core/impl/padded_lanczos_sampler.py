@@ -7,6 +7,7 @@ from PIL import Image
 
 from ..contracts.image_sampler import ImageSampler
 from ..models.camera import Crop
+from ..models.patch import ImagePatch
 from ..models.types import Frame, Picture
 
 __all__ = ["PaddedLanczosSampler"]
@@ -57,7 +58,7 @@ class PaddedLanczosSampler(ImageSampler):
         base.paste(rgba, (0, 0), rgba)
         return base
 
-    def sample(self, picture: Picture, crop: Crop, frame_size: tuple[int, int]) -> Frame:
+    def sample(self, picture: Picture, crop: Crop, frame_size: tuple[int, int]) -> ImagePatch:
         w, h = frame_size
         k = 1
         while k < MAX_REDUCE and crop.width / w >= 3 * k:
@@ -73,8 +74,7 @@ class PaddedLanczosSampler(ImageSampler):
             base = self._cached(picture, ("padded", k, mx, my), lambda: self._pad(base, picture.backdrop, mx, my))
             left, top = left + mx, top + my
         im = base.resize((w, h), Image.Resampling.LANCZOS, box=(left, top, left + cw, top + ch)).convert("RGBA")
-        im._opaque = True
-        return im
+        return ImagePatch(im, (0, 0), opaque=True, full_size=frame_size)
 
     @staticmethod
     def _pad(base: Image.Image, colour, mx: int, my: int) -> Image.Image:

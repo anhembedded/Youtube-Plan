@@ -22,7 +22,7 @@ def concrete_subclasses(port: type) -> list[type]:
 
 def check_samples(testcase, port: type, samples: dict[type, object], skip: tuple[type, ...] = (), include_tests: bool = False) -> list[tuple[type, object]]:
     """Return `(class, instance)` for each implementation of `port`; fail the test when one has no sample (or a sample names a class that is gone)."""
-    found = [c for c in concrete_subclasses(port) if (include_tests or not c.__module__.startswith("tests.")) and c not in skip]
+    found = [c for c in concrete_subclasses(port) if (include_tests or not (c.__module__.startswith("tests.") or "tests." in c.__module__ or ".test_" in c.__module__ or c.__module__.startswith("test_"))) and c not in skip]
     missing = [c.__name__ for c in found if c not in samples]
     testcase.assertEqual(missing, [], f"implementation(s) of {port.__name__} without a contract sample: add them to SAMPLES in the contract test")
     stale = [c.__name__ for c in samples if c not in found]

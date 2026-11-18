@@ -4,7 +4,8 @@ from __future__ import annotations
 from abc import ABC, abstractmethod
 
 from ..models.camera import Crop
-from ..models.types import Frame, Picture
+from ..models.patch import ImagePatch
+from ..models.types import Picture
 
 __all__ = ["ImageSampler"]
 
@@ -17,6 +18,6 @@ class ImageSampler(ABC):
     """
 
     @abstractmethod
-    def sample(self, picture: Picture, crop: Crop, frame_size: tuple[int, int]) -> Frame:
-        """An opaque RGBA frame of `frame_size`. A picture with transparency is laid on its backdrop colour; what lies outside the picture is the
+    def sample(self, picture: Picture, crop: Crop, frame_size: tuple[int, int]) -> ImagePatch:
+        """An opaque ImagePatch of frame_size at (0, 0) with opaque=True. A picture with transparency is laid on its backdrop colour; what lies outside the picture is the
         backdrop colour. The result depends only on the arguments, never on earlier calls (VK-01)."""

@@ -32,10 +32,15 @@ For an assistant starting a new session on the owner's own PC. Overwrite this fi
 - Golden frames are byte-exact and machine-specific (Pillow 12.3.0 with libraqm on the cloud machine); they may be red on the owner's PC: compare by eye before rewriting and log the machine in `GOLDEN.md`.
 - Decisions of this stretch: D-102 (narrator guide), D-104, D-106, D-107 (owner's voice text), D-109 (companion Short), D-111, D-112, D-114 (Shorts about 2 min, long 8 to 15), D-117 (music and an ending in every AMN-8 video), D-118 and `CH-17` (literary voice, central idea), D-119 (storyboard gate before the voice), D-121 (plain small on-screen text, no boxes).
 
-### C2. vidkit refactor (EPIC-016, D-134, planned 2026-11-17)
-- The owner made the assistant the maintainer of vidkit (D-134) and asked for a review and a plan only. Nothing in `tools/vidkit/vidkit/` was changed. Review with evidence and measurements: `tools/vidkit/docs/reviews/2026-11_design-and-performance.md` (PRB-1 to PRB-17, CR-1 to CR-6). Plan: `Tasks/epics/EPIC-016_vidkit-refactor-design-and-speed/` (14 child tasks A to N, all Backlog). **Waiting for the owner's go** (`Docs/README.md` §1a); then start with EPIC-016A (benchmark command, baseline on the owner's PC) and EPIC-016B (three defects).
-- Known and not yet fixed (EPIC-016B): `video-review --niche` without `--repo` dies with `NameError`; `--accel` is dropped by `video-make` and `video-scene`; `VP-003_en` and `VP-004_vi` no longer compose (the kit's default music level 28 dB is outside the pack range 18 to 26 of D-132) until their scene file writes `music_below_db` or the default moves to the pack.
-- Speed at the real format on the cloud machine (4 vCPU, Pillow, 2026-11-17): `VP-001_en` draws 121 ms a frame on one process, the sample project at 1080 x 1920 and 30 fps 136 ms; the "5.9 times faster" of EPIC-014 compared projects of different frame sizes and is not a baseline. Every refactor task keeps pixels equal (goldens unchanged) unless the owner looks at frames and agrees.
+### C2. vidkit refactor (EPIC-016, D-134, planned 2026-11-17, in progress 2026-11-18)
+- The owner made the assistant the maintainer of vidkit (D-134). Review with evidence and measurements: `tools/vidkit/docs/reviews/2026-11_design-and-performance.md` (PRB-1 to PRB-17, CR-1 to CR-6). Plan: `Tasks/epics/EPIC-016_vidkit-refactor-design-and-speed/`.
+- **Completed child tasks (2026-11-18):**
+  - **EPIC-016A:** Benchmark command (`video-bench`), baseline documented in `tools/vidkit/docs/benchmarks/2026-11_baseline.md`.
+  - **EPIC-016B:** Fixed 3 defects (PRB-1 `_repo_root`, PRB-2 `--accel`, PRB-3 music levels D-132), added multi-project compose validation test.
+  - **EPIC-016C:** DI-based command architecture (`Command` interface), single wiring place in `cli.py`, eliminating global service state.
+  - **EPIC-016D:** Typed `SceneModel`, single-pass validation (`SC-n[layer]: ...`), separated `SceneBuilder` from `AudioCuesBuilder`, eliminated raw dict access across all 17 layer factories.
+  - **EPIC-016E:** Value object `ImagePatch`, removed all 4 monkey-patched private attributes (`_patch`, `_opaque`, `_ink_bounds`, `_shm_array`) across the codebase (AST test enforcing count == 0), reduced cached text layer memory by 99.57%, expanded Canvas contract tests.
+- **Current state:** Tasks A–E are completed and fully verified with independent D-070 reviews (all 727 tests passing). Paused by owner request before starting EPIC-016F. Next child task when resumed: EPIC-016F (`parallel-render-inside-contracts`).
 
 ### D. AMN-8 video 09 "Song kiếm chung một vỏ" (another session)
 - Brief, bilingual Short scripts and a long architecture exist. Found while looking at the images: the register's descriptions of `VA-01` (the two blades and the scabbard laid out) and `VA-03` (the silver mount of the scabbard) are swapped relative to what the files show; the script rows still send `VA-03` to the blades. Not fixed by this session.

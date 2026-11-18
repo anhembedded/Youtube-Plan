@@ -66,7 +66,8 @@ class Loupe(Overlay):
         mask = Image.new("L", (d * 3, d * 3), 0)
         ImageDraw.Draw(mask).ellipse((0, 0, d * 3 - 1, d * 3 - 1), fill=round(255 * a))
         layer, centre = Image.new("RGBA", (w, h), (0, 0, 0, 0)), (round(w * self._anchor[0]), round(h * self._anchor[1]))
-        layer.paste(inset, (centre[0] - d // 2, centre[1] - d // 2), mask.resize((d, d), Image.Resampling.LANCZOS))
+        inset_img = inset.image if hasattr(inset, "image") else inset
+        layer.paste(inset_img, (centre[0] - d // 2, centre[1] - d // 2), mask.resize((d, d), Image.Resampling.LANCZOS))
         draw, k = ImageDraw.Draw(layer), w / ctx.theme.reference_width
         ring = ctx.theme.accent + (round(255 * a),)
         draw.ellipse((centre[0] - d // 2, centre[1] - d // 2, centre[0] + d // 2, centre[1] + d // 2), outline=ring, width=max(2, round(6 * k)))

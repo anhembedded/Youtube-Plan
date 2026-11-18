@@ -117,5 +117,6 @@ class SplitCompare(Overlay):
             for x in (left, right):
                 draw.line([(x, y - cap), (x, y + cap)], fill=colour, width=thick)
             style = TextStyle(ctx.theme.accent, 255, ctx.theme.stroke, max(2, round(4 * k)))
-            layer.alpha_composite(ctx.text.render(canvas.size, self._labels[i], font, ((left + right) / 2, y + (-48 if above else 48) * k), style))
+            patch = ctx.text.render(canvas.size, self._labels[i], font, ((left + right) / 2, y + (-48 if above else 48) * k), style)
+            patch.composite_onto(layer)
         canvas.composite(layer)
