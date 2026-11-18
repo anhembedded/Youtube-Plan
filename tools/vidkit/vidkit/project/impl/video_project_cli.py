@@ -9,14 +9,17 @@ from vidkit.assets import MarkdownAssetRegister
 from vidkit.core import VidkitError
 from vidkit.qa import Finding
 
+from ..contracts.commands import CheckCommand
+from ..models.options import CheckOptions
 from .file_project_checker import FileProjectChecker
 from .json_build_manifest import JsonBuildManifest
 from .json_niche_pack_loader import JsonNichePackLoader
 from .json_project_loader import JsonProjectLoader
+from .repo_root import find_repo_root
 from .system_clock import SystemClock
 from ..models.niche_pack import ScriptTemplate
 
-__all__ = ["add_video_arguments", "run_video_check"]
+__all__ = ["StandardCheckCommand", "add_video_arguments", "run_video_check"]
 
 
 def add_video_arguments(parser: argparse.ArgumentParser) -> None:
@@ -30,10 +33,8 @@ def add_video_arguments(parser: argparse.ArgumentParser) -> None:
 
 
 def _repo_root(video: Path) -> Path:
-    for parent in [video.resolve(), *video.resolve().parents]:
-        if (parent / ".git").exists():
-            return parent
-    raise VidkitError("no repository root found above the video folder", file=str(video), fix="pass --repo")
+    """Find repo root (kept for backward compatibility, delegates to find_repo_root)."""
+    return find_repo_root(video)
 
 
 def _pack_findings(project, repo: Path) -> list:
@@ -45,29 +46,58 @@ def _pack_findings(project, repo: Path) -> list:
     return []
 
 
+class StandardCheckCommand(CheckCommand):
+    """Check one project, or every project of a video folder (EPIC-016C)."""
+
+    def __init__(
+        self,
+        project_loader,
+        pack_loader,
+        clock,
+        reporter,
+        repo_finder=find_repo_root,
+        checker_factory=None,
+        manifest_factory=None,
+    ) -> None:
+        self._project_loader = project_loader
+        self._pack_loader = pack_loader
+        self._clock = clock
+        self._reporter = reporter
+        self._repo_finder = repo_finder
+        self._checker_factory = checker_factory or (lambda dropped: FileProjectChecker(MarkdownAssetRegister(dropped=dropped)))
+        self._manifest_factory = manifest_factory or (lambda r, c: JsonBuildManifest(r, c))
+
+    def run(self, options: CheckOptions) -> int:
+        """Run video check with typed options."""
+        try:
+            repo = options.repo or self._repo_finder(options.folder)
+            loader = self._project_loader
+            folders = [options.folder] if (Path(options.folder) / "project.json").is_file() else loader.find(options.folder)
+            if not folders:
+                raise VidkitError("no video project found", file=str(options.folder), fix="create produce/VP-nnn_<name>/project.json in the video folder")
+            worst = 0
+            for folder in folders:
+                project = loader.load(folder)
+                findings = _pack_findings(project, repo)
+                dropped = ScriptTemplate().dropped if findings else self._pack_loader.load(project.niche).script.dropped
+                findings = findings + self._checker_factory(dropped).check(project) + self._manifest_factory(repo, self._clock).check(project)
+                for f in findings:
+                    self._reporter.info(f"{f.severity.upper()} {f.code}: {f.message}")
+                self._reporter.info(f"{project.id} {project.name}: {'complete' if not findings else str(len(findings)) + ' problem(s)'}")
+                worst = max(worst, 1 if any(f.severity == "error" for f in findings) else 0)
+            return worst
+        except VidkitError as e:
+            print(f"ERROR: {e}", file=sys.stderr)
+            return 1
+
+
 def run_video_check(args: argparse.Namespace) -> int:
     """Check one project, or every project of a video (its inputs, its asset register and, when it was built, whether the build manifest still matches the inputs, VK-31); print the findings and return the exit code (0 when all are complete).
 
     >>> run_video_check.__name__
     'run_video_check'
     """
-    try:
-        repo = args.repo or _repo_root(args.folder)
-        loader = JsonProjectLoader(repo)
-        folders = [args.folder] if (Path(args.folder) / "project.json").is_file() else loader.find(args.folder)
-        if not folders:
-            raise VidkitError("no video project found", file=str(args.folder), fix="create produce/VP-nnn_<name>/project.json in the video folder")
-        worst = 0
-        for folder in folders:
-            project = loader.load(folder)
-            findings = _pack_findings(project, repo)
-            dropped = ScriptTemplate().dropped if findings else JsonNichePackLoader(repo).load(project.niche).script.dropped
-            findings = findings + FileProjectChecker(MarkdownAssetRegister(dropped=dropped)).check(project) + JsonBuildManifest(repo, SystemClock()).check(project)
-            for f in findings:
-                print(f"{f.severity.upper()} {f.code}: {f.message}")
-            print(f"{project.id} {project.name}: {'complete' if not findings else str(len(findings)) + ' problem(s)'}")
-            worst = max(worst, 1 if any(f.severity == "error" for f in findings) else 0)
-    except VidkitError as e:
-        print("ERROR: " + str(e), file=sys.stderr)
-        return 1
-    return worst
+    from .command_wiring import CommandWiring
+    from ..models.options import CheckOptions
+    opts = CheckOptions(folder=args.folder, repo=getattr(args, "repo", None))
+    return CommandWiring.create(repo_root=opts.repo).check_command().run(opts)

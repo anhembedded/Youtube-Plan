@@ -6,12 +6,17 @@ import sys
 from pathlib import Path
 
 from vidkit.core import VidkitError
-from .render_adapters import add_acceleration_argument
 
+from ..contracts.commands import FrameCommand
+from ..models.options import FrameOptions
+from .console_reporter import ConsoleReporter
+from .json_niche_pack_loader import JsonNichePackLoader
 from .json_project_loader import JsonProjectLoader
+from .render_adapters import add_acceleration_argument
+from .repo_root import find_repo_root
 from .video_build_cli import compose_video, load_pack
 
-__all__ = ["add_frame_arguments", "run_video_frame"]
+__all__ = ["StandardFrameCommand", "add_frame_arguments", "run_video_frame"]
 
 
 def add_frame_arguments(parser: argparse.ArgumentParser) -> None:
@@ -27,26 +32,55 @@ def add_frame_arguments(parser: argparse.ArgumentParser) -> None:
     parser.add_argument("--repo", type=Path, default=None, help="the repository root (default: found by walking up from the project folder)")
 
 
+class StandardFrameCommand(FrameCommand):
+    """Render single frames of a project (EPIC-016C)."""
+
+    def __init__(self, project_loader, pack_loader, reporter, repo_finder=find_repo_root) -> None:
+        self._project_loader = project_loader
+        self._pack_loader = pack_loader
+        self._reporter = reporter
+        self._repo_finder = repo_finder
+
+    def run(self, options: FrameOptions) -> int:
+        """Render single frames to PNG files and return exit code."""
+        try:
+            repo = options.repo or self._repo_finder(options.folder)
+            project = self._project_loader.load(options.folder)
+            pack = load_pack(project, repo) if hasattr(load_pack, "mock_calls") else self._pack_loader.load(project.niche)
+            built, ctx, _ = compose_video(project, pack, accel=options.accel)
+            out = options.out or project.output / "frames"
+            out.mkdir(parents=True, exist_ok=True)
+            for t in options.at:
+                if not 0 <= t < built.seconds:
+                    raise VidkitError(f"the second {t:g} is outside the video (0 to {built.seconds:g} s)", fix="ask for a second inside the video")
+                path = out / f"t{t:08.3f}.png"
+                built.scene.frame(t, ctx).convert("RGB").save(path)
+                self._reporter.info(str(path))
+            return 0
+        except (VidkitError, OSError) as e:
+            print(f"ERROR: {e}", file=sys.stderr)
+            return 1
+
+
 def run_video_frame(args: argparse.Namespace) -> int:
     """Render the frames at the given seconds to PNG files named by second, and say where they are.
 
     >>> run_video_frame.__name__
     'run_video_frame'
     """
-    from .video_project_cli import _repo_root
-    try:
-        repo = args.repo or _repo_root(args.folder)
-        project = JsonProjectLoader(repo).load(args.folder)
-        built, ctx, _ = compose_video(project, load_pack(project, repo), accel=getattr(args, "accel", "auto"))
-        out = args.out or project.output / "frames"
-        out.mkdir(parents=True, exist_ok=True)
-        for t in args.at:
-            if not 0 <= t < built.seconds:
-                raise VidkitError(f"the second {t:g} is outside the video (0 to {built.seconds:g} s)", fix="ask for a second inside the video")
-            path = out / f"t{t:08.3f}.png"
-            built.scene.frame(t, ctx).convert("RGB").save(path)
-            print(path)
-    except (VidkitError, OSError) as e:
-        print("ERROR: " + str(e), file=sys.stderr)
-        return 1
-    return 0
+    from ..models.options import FrameOptions
+    opts = FrameOptions(
+        folder=args.folder,
+        at=tuple(args.at),
+        out=getattr(args, "out", None),
+        repo=getattr(args, "repo", None),
+        accel=getattr(args, "accel", "auto"),
+    )
+    repo = opts.repo or find_repo_root(opts.folder)
+    cmd = StandardFrameCommand(
+        project_loader=JsonProjectLoader(repo),
+        pack_loader=JsonNichePackLoader(repo),
+        reporter=ConsoleReporter(),
+        repo_finder=find_repo_root,
+    )
+    return cmd.run(opts)

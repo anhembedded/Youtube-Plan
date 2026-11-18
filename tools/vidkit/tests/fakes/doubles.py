@@ -24,13 +24,16 @@ class FakeFontSource(RoleFontSource):
 
 class RecordingReporter(Reporter):
     def __init__(self):
-        self.infos, self.warns = [], []
+        self.infos, self.warns, self.errors = [], [], []
 
     def info(self, message):
         self.infos.append(message)
 
     def warn(self, message):
         self.warns.append(message)
+
+    def error(self, message):
+        self.errors.append(message)
 
 
 class RecordingEncoder(Encoder):

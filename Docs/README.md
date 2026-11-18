@@ -74,7 +74,7 @@ Trang theo dõi cho owner (tự sinh từ các sổ): [Docs/Status.md](Status.md
 | [S-2 AMN-8: dữ kiện và kịch bản video thử 01](Niches/AMN-8_Museum-Object-Stories/Videos/dong-duong-planetary-deity-2026/S2_facts-and-script.md) | 3 De-risk (AMN-8, EPIC-006B) | 0.4: owner duyệt (D-018) |
 | [Bản copy-paste đăng video thử 01 AMN-8 (Publish Pack)](Niches/AMN-8_Museum-Object-Stories/Videos/dong-duong-planetary-deity-2026/Publish-Pack.md) | 3 De-risk (AMN-8, EPIC-006E) | Đủ 3 nền tảng (YouTube Shorts, TikTok, Facebook Reels) |
 | [Kết quả video thử 01 AMN-8](Niches/AMN-8_Museum-Object-Stories/Videos/dong-duong-planetary-deity-2026/Results.md) | 3 De-risk (AMN-8, EPIC-006D, E) | Published 2026-11-07 (YouTube, TikTok); chờ số liệu 7 ngày |
-| [Quy trình làm một video của AMN-8](Niches/AMN-8_Museum-Object-Stories/Workflow/Video-Workflow.md) | 3 De-risk (AMN-8), D-026 | Owner duyệt (2026-11-06) |
+| [Hệ thống sản xuất phim tài liệu 3 quy trình × 8 tầng](Documentary-System/README.md) | Mọi ngách tài liệu, D-141 | 1.0 Hệ thống sản xuất chuẩn hóa 8 tầng (EPIC-017) thay thế quy trình cũ |
 | [Gói giao việc dựng video thử 01 AMN-8](Niches/AMN-8_Museum-Object-Stories/Videos/dong-duong-planetary-deity-2026/Editor-Brief.md) | 3 De-risk (AMN-8, EPIC-006D) | Chưa gửi: chờ file giọng |
 | [Brief video thử 02 AMN-8 (bình phong namban)](Niches/AMN-8_Museum-Object-Stories/Videos/namban-screen-2026/Pilot-Brief.md) | 3 De-risk (AMN-8, EPIC-006J) | 0.1: trạng thái PB theo S-2 0.3 |
 | [S-2 AMN-8: dữ kiện và kịch bản video thử 02](Niches/AMN-8_Museum-Object-Stories/Videos/namban-screen-2026/S2_facts-and-script.md) | 3 De-risk (AMN-8, EPIC-006J) | Bản 0.10: owner duyệt (D-037) |

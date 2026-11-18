@@ -6,7 +6,7 @@
 | Trạng thái | **Chính thức (Official)** — chỉ chứa các thông số, văn bản hồ sơ và nguyên tắc đã được owner phê duyệt |
 | Ngách | [AMN-8 — Museum Object Stories](../Niche.md) |
 | Thư mục khảo sát gốc | [`../Research/`](../Research/Discover.md) (lưu quá trình nghiên cứu, các phương án bị loại và bằng chứng thô) |
-| Quy trình áp dụng | [`../Workflow/Video-Workflow.md`](../Workflow/Video-Workflow.md) |
+| Quy trình áp dụng | [Hệ thống sản xuất phim tài liệu 3 quy trình × 8 tầng](../../../Documentary-System/README.md) ([D-141](../../../Decisions/D-141_three-process-8-layer-documentary-system.md)) & [rules/](../rules/00_PROJECT_CONSTITUTION.md) |
 
 ## At a glance
 | | |

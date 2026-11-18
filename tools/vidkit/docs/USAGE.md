@@ -14,6 +14,8 @@
 ## 1. Chạy một video
 **Lệnh ngắn từ gốc repo:** `./vidkit <lệnh> ...` (Linux, macOS) hoặc `vidkit <lệnh> ...` (Windows, tệp `vidkit.cmd`) thay cho `python3 -m vidkit` chạy từ `tools/vidkit`; ví dụ `./vidkit video-make <thư mục dự án>`. `./vidkit --help` liệt kê lệnh, `./vidkit <lệnh> --help` liệt kê tuỳ chọn của lệnh đó.
 
+Từ EPIC-016C, mọi lệnh được thiết kế hướng đối tượng (OOP command class) nhận phụ thuộc qua hàm khởi tạo và tham số qua kiểu tùy chọn bất biến (`*Options`), kết nối qua một điểm nối dây duy nhất `CommandWiring` (composition root), bảo đảm tính tương thích ngược 100% với các tùy chọn dòng lệnh và kịch bản hiện có.
+
 Video mới: bắt đầu bằng `python3 -m vidkit video-new <thư mục video>` (mục 2) rồi viết các đầu vào nó nêu.
 
 Chạy từ `tools/vidkit` (thêm `--repo <gốc repo>` nếu thư mục video không nằm trong repo Git):

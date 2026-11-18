@@ -1,0 +1,241 @@
+"""Immutable options models for vidkit CLI commands (EPIC-016C, VK-79)."""
+from __future__ import annotations
+
+from dataclasses import dataclass, field
+from pathlib import Path
+from typing import TYPE_CHECKING
+
+if TYPE_CHECKING:
+    from vidkit.core import MediaFacts
+    from vidkit.qa import CheckRow, Levels
+
+__all__ = [
+    "BenchOptions",
+    "BuildOptions",
+    "CheckOptions",
+    "FrameOptions",
+    "FxDemoOptions",
+    "JoinVoiceOptions",
+    "MakeOptions",
+    "NewOptions",
+    "NextOptions",
+    "PacingOptions",
+    "RetimeOptions",
+    "ReviewOptions",
+    "ReviewResult",
+    "SceneOptions",
+    "SubtitlesOptions",
+]
+
+
+@dataclass(frozen=True)
+class BuildOptions:
+    """Options for `video-build`."""
+    folder: Path
+    quality: str = "sample"
+    encoder: str = "auto"
+    accel: str = "auto"
+    workers: int | None = None
+    repo: Path | None = None
+    lint_only: bool = False
+
+
+@dataclass(frozen=True)
+class MakeOptions:
+    """Options for `video-make`."""
+    folder: Path
+    quality: str = "sample"
+    encoder: str = "auto"
+    accel: str = "auto"
+    workers: int | None = None
+    accept: bool = False
+    no_sheets: bool = False
+    clips: Path | None = None
+    longest_pauses: tuple[str, ...] = ()
+    repo: Path | None = None
+
+    def to_build_options(self, lint_only: bool = False) -> BuildOptions:
+        """Forward applicable options to `BuildOptions` without manual Namespace construction."""
+        return BuildOptions(
+            folder=self.folder,
+            quality=self.quality,
+            encoder=self.encoder,
+            accel=self.accel,
+            workers=self.workers,
+            repo=self.repo,
+            lint_only=lint_only,
+        )
+
+    def to_subtitles_options(self) -> SubtitlesOptions:
+        """Forward applicable options to `SubtitlesOptions`."""
+        return SubtitlesOptions(
+            folder=self.folder,
+            accept=self.accept,
+            repo=self.repo,
+            clips=self.clips,
+            longest_pauses=self.longest_pauses,
+        )
+
+    def to_review_options(self, video: Path, out: Path | None = None) -> ReviewOptions:
+        """Forward applicable options to `ReviewOptions`."""
+        return ReviewOptions(
+            video=video,
+            out=out or Path("review_out"),
+            no_sheets=self.no_sheets,
+            repo=self.repo,
+        )
+
+
+@dataclass(frozen=True)
+class CheckOptions:
+    """Options for `video-check`."""
+    folder: Path
+    repo: Path | None = None
+
+
+@dataclass(frozen=True)
+class FrameOptions:
+    """Options for `video-frame`."""
+    folder: Path
+    at: tuple[float, ...]
+    out: Path | None = None
+    repo: Path | None = None
+    accel: str = "auto"
+
+
+@dataclass(frozen=True)
+class SceneOptions:
+    """Options for `video-scene`."""
+    folder: Path
+    scenes: tuple[str, ...]
+    quality: str = "sample"
+    encoder: str = "auto"
+    accel: str = "auto"
+    workers: int | None = None
+    out: Path | None = None
+    repo: Path | None = None
+
+
+@dataclass(frozen=True)
+class ReviewOptions:
+    """Options for `video-review`."""
+    video: Path
+    srt: Path | None = None
+    out: Path = Path("review_out")
+    step: float | None = None
+    no_sheets: bool = False
+    niche: str | None = None
+    repo: Path | None = None
+
+
+@dataclass(frozen=True)
+class ReviewResult:
+    """Findings and measurements collected during video review (EPIC-016C)."""
+    rows: tuple
+    facts: object
+    levels: object
+    exit_code: int
+
+
+@dataclass(frozen=True)
+class SubtitlesOptions:
+    """Options for `video-subtitles`."""
+    folder: Path
+    out: Path | None = None
+    force: bool = False
+    accept: bool = False
+    noise: float | None = None
+    min: float | None = None
+    clips: Path | None = None
+    scene_gap: float | None = None
+    before_last: float | None = None
+    lead: float | None = None
+    end: float | None = None
+    longest_pauses: tuple[str, ...] = ()
+    repo: Path | None = None
+
+
+@dataclass(frozen=True)
+class JoinVoiceOptions:
+    """Options for `video-join-voice`."""
+    folder: Path
+    clips: Path | None = None
+    out: Path | None = None
+    scene_gap: float | None = None
+    before_last: float | None = None
+    lead: float | None = None
+    end: float | None = None
+    repo: Path | None = None
+
+
+@dataclass(frozen=True)
+class PacingOptions:
+    """Options for `video-pacing`."""
+    folder: Path
+    repo: Path | None = None
+
+
+@dataclass(frozen=True)
+class RetimeOptions:
+    """Options for `video-retime`."""
+    folder: Path
+    out: Path | None = None
+    sentence_gap: float | None = None
+    scene_gap: float | None = None
+    before_last: float | None = None
+    lead: float | None = None
+    end: float | None = None
+    drop: str = ""
+    noise: float | None = None
+    min: float | None = None
+    repo: Path | None = None
+
+
+@dataclass(frozen=True)
+class NewOptions:
+    """Options for `video-new`."""
+    video: Path
+    lang: str = "en"
+    niche: str | None = None
+    size: str = "1080x1920"
+    fps: int = 30
+    script: str | None = None
+    voice: str | None = None
+    subtitles: str | None = None
+    like: Path | None = None
+    repo: Path | None = None
+
+
+@dataclass(frozen=True)
+class NextOptions:
+    """Options for `video-next`."""
+    folder: Path
+    repo: Path | None = None
+
+
+@dataclass(frozen=True)
+class FxDemoOptions:
+    """Options for `fx-demos`."""
+    images: Path
+    sounds: Path
+    out: Path
+    width: int | None = None
+    height: int | None = None
+    workers: int | None = None
+
+
+@dataclass(frozen=True)
+class BenchOptions:
+    """Options for `video-bench`."""
+    folder: Path
+    workers: int | None = None
+    sweep_workers: str | None = None
+    every_k: int = 1
+    override_size: str | None = None
+    override_fps: int | None = None
+    format: str = "markdown"
+    json_out: Path | None = None
+    profile_only: bool = False
+    repo: Path | None = None
+    encoder: str = "auto"
+    accel: str = "auto"

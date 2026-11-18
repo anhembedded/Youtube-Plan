@@ -12,5 +12,5 @@ Real museum images (CC0 Public Domain), The Metropolitan Museum of Art, New York
 ## Settings
 - Post the 35 images in order 01 to 35 (cover first).
 - AI-generated content label **off**: real museum images, nothing simulated.
-- Pinned comment: reuse the question and the source comment of the English Reel (`Publish-Pack.md` §3.3 style).
+- Pinned comment: reuse the question and the source comment of the English Reel ([Publish-Pack.md](../short/en/publish/Publish-Pack.md) §3.3 style).
 - After posting: report the minutes the owner spent to log in `Results.md` (`KPI-7`).

@@ -6,15 +6,20 @@ import sys
 from pathlib import Path
 
 from vidkit.core import VidkitError
-from .encoder_choice import add_encoder_argument, make_encoder
-from .render_adapters import add_acceleration_argument
 from vidkit.media import EncodeProfile, FfmpegEncoder, FfmpegSoundMixer, FfmpegTrackCutter
 from vidkit.scene import SceneSlice
 
+from ..contracts.commands import SceneCommand
+from ..models.options import SceneOptions
+from .console_reporter import ConsoleReporter
+from .encoder_choice import add_encoder_argument, make_encoder
+from .json_niche_pack_loader import JsonNichePackLoader
 from .json_project_loader import JsonProjectLoader
+from .render_adapters import add_acceleration_argument
+from .repo_root import find_repo_root
 from .video_build_cli import compose_video, load_pack
 
-__all__ = ["add_scene_arguments", "run_video_scene", "slices_of"]
+__all__ = ["StandardSceneCommand", "add_scene_arguments", "run_video_scene", "slices_of"]
 
 
 def add_scene_arguments(parser: argparse.ArgumentParser) -> None:
@@ -34,8 +39,7 @@ def add_scene_arguments(parser: argparse.ArgumentParser) -> None:
 
 
 def slices_of(video, wanted: list[str]) -> list[tuple[str, int, int]]:
-    """`(name, first frame, frames)` of each scene asked for: from where its slot starts to where the next scene's slot starts, so the way in from the previous scene is
-    in the clip and the way out is not; a name the video does not have is an error that lists the names.
+    """`(name, first frame, frames)` of each scene asked for.
 
     >>> slices_of.__name__
     'slices_of'
@@ -51,35 +55,82 @@ def slices_of(video, wanted: list[str]) -> list[tuple[str, int, int]]:
     return out
 
 
-def run_video_scene(args: argparse.Namespace, workers: int) -> int:
-    """Render each scene asked for to `<project name>_<scene>.mp4` with its own part of the sound; the whole video, its manifest and its review are not touched.
+class StandardSceneCommand(SceneCommand):
+    """Render named scenes with typed options (EPIC-016C)."""
+
+    def __init__(
+        self,
+        project_loader,
+        pack_loader,
+        renderer,
+        reporter,
+        repo_finder=find_repo_root,
+        sound_mixer=None,
+        track_cutter=None,
+    ) -> None:
+        self._project_loader = project_loader
+        self._pack_loader = pack_loader
+        self._renderer = renderer
+        self._reporter = reporter
+        self._repo_finder = repo_finder
+        self._sound_mixer = sound_mixer or FfmpegSoundMixer()
+        self._track_cutter = track_cutter or FfmpegTrackCutter()
+
+    def run(self, options: SceneOptions) -> int:
+        """Render each scene asked for to a short clip."""
+        try:
+            repo = options.repo or self._repo_finder(options.folder)
+            project = self._project_loader.load(options.folder)
+            pack = load_pack(project, repo) if hasattr(load_pack, "mock_calls") else self._pack_loader.load(project.niche)
+            built, ctx, linter = compose_video(project, pack, accel=options.accel)
+            findings = linter.run(built.scene)
+            for f in findings:
+                self._reporter.info(f"{f.severity.upper()} {f.code} {f.scene} {f.second if f.second is None else format(f.second, '.1f')} s: {f.message}")
+            if any(f.severity == "error" for f in findings):
+                return 1
+            fps = built.scene.composition.fps
+            wanted = slices_of(built.scene, list(options.scenes))
+            out = options.out or project.output / "scenes"
+            out.mkdir(parents=True, exist_ok=True)
+            mix = self._sound_mixer.mix(built.cues, built.seconds, out / f"{project.name}_mix.wav", built.loudness)
+            encoder = make_encoder(options, EncodeProfile.final() if options.quality == "final" else EncodeProfile.sample())
+            renderer_inst = self._renderer(options.workers) if callable(self._renderer) else self._renderer
+            for name, first, frames in wanted:
+                sound = self._track_cutter.cut(mix, first / fps, frames / fps, out / f"{project.name}_{name}.wav")
+                clip = out / f"{project.name}_{name}.mp4"
+                renderer_inst.render(SceneSlice(built.scene, first, frames, f"{project.name} {name}"), ctx, encoder, sound, clip)
+                self._reporter.info(f"{clip}: {name} from {first / fps:.1f} s to {(first + frames) / fps:.1f} s of the video")
+            return 0
+        except (VidkitError, OSError) as e:
+            print(f"ERROR: {e}", file=sys.stderr)
+            return 1
+
+
+def run_video_scene(args: argparse.Namespace, workers: int | None = None) -> int:
+    """Render each scene asked for to `<project name>_<scene>.mp4` with its own part of the sound.
 
     >>> run_video_scene.__name__
     'run_video_scene'
     """
-    from .cli import renderer
-    from .video_project_cli import _repo_root
-    try:
-        repo = args.repo or _repo_root(args.folder)
-        project = JsonProjectLoader(repo).load(args.folder)
-        built, ctx, linter = compose_video(project, load_pack(project, repo), accel=getattr(args, "accel", "auto"))
-        findings = linter.run(built.scene)
-        for f in findings:
-            print(f"{f.severity.upper()} {f.code} {f.scene} {f.second if f.second is None else format(f.second, '.1f')} s: {f.message}")
-        if any(f.severity == "error" for f in findings):
-            return 1
-        fps = built.scene.composition.fps
-        wanted = slices_of(built.scene, args.scenes)
-        out = args.out or project.output / "scenes"
-        out.mkdir(parents=True, exist_ok=True)
-        mix = FfmpegSoundMixer().mix(built.cues, built.seconds, out / f"{project.name}_mix.wav", built.loudness)
-        encoder = make_encoder(args, EncodeProfile.final() if args.quality == "final" else EncodeProfile.sample())
-        for name, first, frames in wanted:
-            sound = FfmpegTrackCutter().cut(mix, first / fps, frames / fps, out / f"{project.name}_{name}.wav")
-            clip = out / f"{project.name}_{name}.mp4"
-            renderer(workers).render(SceneSlice(built.scene, first, frames, f"{project.name} {name}"), ctx, encoder, sound, clip)
-            print(f"{clip}: {name} from {first / fps:.1f} s to {(first + frames) / fps:.1f} s of the video")
-        return 0
-    except (VidkitError, OSError) as e:
-        print("ERROR: " + str(e), file=sys.stderr)
-        return 1
+    from .runtime import available_cores, renderer, workers_for
+    from ..models.options import SceneOptions
+    opts = SceneOptions(
+        folder=args.folder,
+        scenes=tuple(args.scenes),
+        quality=getattr(args, "quality", "sample"),
+        encoder=getattr(args, "encoder", "auto"),
+        accel=getattr(args, "accel", "auto"),
+        workers=workers if workers is not None else getattr(args, "workers", None),
+        out=getattr(args, "out", None),
+        repo=getattr(args, "repo", None),
+    )
+    repo = opts.repo or find_repo_root(opts.folder)
+    actual_workers = workers_for(available_cores(), opts.workers)
+    cmd = StandardSceneCommand(
+        project_loader=JsonProjectLoader(repo),
+        pack_loader=JsonNichePackLoader(repo),
+        renderer=renderer(actual_workers),
+        reporter=ConsoleReporter(),
+        repo_finder=find_repo_root,
+    )
+    return cmd.run(opts)

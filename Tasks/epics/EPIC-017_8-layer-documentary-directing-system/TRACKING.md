@@ -1,7 +1,7 @@
 # EPIC-017 — Tracking
 
 - **Epic:** [README](README.md)
-- **Status:** 🟡 In progress
+- **Status:** 🟢 Done
 - **Target completion:** None — không có deadline ([Clarify §5.1](../../../Docs/Project-Management/Initiation-phase/Clarify/Clarify.md), C4)
 - **Renders:** GitHub Markdown, VS Code Mermaid preview, or mermaid.live.
 
@@ -26,8 +26,8 @@ gantt
     EPIC-017D Process 3 Production and QC          :done,    d, after b c, 1d
 
     section 2 Nghiem thu va Chuyen doi
-    EPIC-017E Owner review on propose              :crit,    e, after d, 1d
-    EPIC-017F Migrate AMN-8 AMN-13 and cleanup     :         f, after e, 1d
+    EPIC-017E Owner review on propose              :done,    e, after d, 1d
+    EPIC-017F Migrate AMN-8 AMN-13 and cleanup     :done,    f, after e, 1d
     Exit check                                     :milestone, m1, after f, 0d
 ```
 
@@ -41,12 +41,16 @@ gantt
 | [EPIC-017B](completed/EPIC-017B_process-2-directing-and-creation-workflows.md) | Xây Quy trình 2 — Đạo diễn & Sáng tác (`WORKFLOW_03`..`06`) và 2 tệp hướng dẫn đạo diễn | `main` | 🟡 | 🟢 Done | 2026-11-18 |
 | [EPIC-017C](completed/EPIC-017C_process-1-editorial-and-evidence-workflows.md) | Xây Quy trình 1 — Nội dung & Chứng cứ (`WORKFLOW_01`, `02`) và hướng dẫn kiểm toán bằng chứng | `main` | 🟢 | 🟢 Done | 2026-11-18 |
 | [EPIC-017D](completed/EPIC-017D_process-3-production-and-qc-workflows.md) | Xây Quy trình 3 — Sản xuất & Kiểm định (`WORKFLOW_07` 5 vai, `WORKFLOW_08`) và hướng dẫn viết lời kể | `main` | 🟡 | 🟢 Done | 2026-11-18 |
-| [EPIC-017E](incomplete/EPIC-017E_owner-review-and-calibration-on-propose.md) | Kiểm thử toàn bộ hệ thống trên `propose/` và trình owner duyệt trước khi hợp nhất | `main` | 🟡 | 🟡 In progress | — |
-| [EPIC-017F](incomplete/EPIC-017F_migrate-amn8-amn13-and-retire-old-dirs.md) | Đổ dữ liệu `AMN-8`, `AMN-13` sang cấu trúc mới, cập nhật bộ hướng dẫn của trợ lý và xóa thư mục cũ | `main` | 🔴 | 🔵 Planned | — |
+| [EPIC-017E](completed/EPIC-017E_owner-review-and-calibration-on-propose.md) | Kiểm thử toàn bộ hệ thống trên `propose/` và trình owner duyệt trước khi hợp nhất | `main` | 🟡 | 🟢 Done | 2026-11-18 |
+| [EPIC-017F](completed/EPIC-017F_migrate-amn8-amn13-and-retire-old-dirs.md) | Đổ dữ liệu `AMN-8`, `AMN-13` sang cấu trúc mới, cập nhật bộ hướng dẫn của trợ lý và xóa thư mục cũ | `main` | 🔴 | 🟢 Done | 2026-11-18 |
 
 ---
 
 ## 3. Log
+
+- **2026-11-18:** Hoàn thành `EPIC-017F`: Đổ dữ liệu hai ngách đang sống (`AMN-8` và `AMN-13`) sang cấu trúc mới 3 quy trình × 8 tầng, hoàn thiện 4 tệp luật Tầng 0 (`rules/00..03`) cho mỗi ngách, chuẩn hóa cây video `southern-tour-scrolls-2026` và `gulf-of-tonkin-1964` (`long/{en,vi}`, `short/{en,vi}`, `TRACKING.md`, `DECISIONS.md`, `01`, `02`, `assets/`, `evidence/`), chuyển `propose/documentary-system/` thành thư mục chính thức [`Docs/Documentary-System/`](../../../Docs/Documentary-System/README.md), cập nhật các kỹ năng trong `.agents/skills/` (`produce-video`, `documentary-script-review`, `edit-narration`), lưu trữ quy trình cũ `Video-Workflow.md` và dọn dẹp sạch `propose/`. Kiểm tra toàn diện 732 tệp markdown đạt 0 broken links và pass toàn bộ quy chuẩn quản trị tài liệu. Chuẩn bị cho Adversarial QA Review độc lập (Subagent lượt 3).
+
+- **2026-11-18:** Hoàn thành `EPIC-017E`: Owner đã chính thức phê duyệt bộ khung sạch `propose/documentary-system/` (*"Tiếp. xong thì để section khác review"*). Kích hoạt thực thi `EPIC-017F` (Di chuyển `AMN-8`, `AMN-13`, đồng bộ bộ kỹ năng trợ lý và dọn dẹp thư mục cũ).
 
 - **2026-11-18:** Thẩm định phản biện độc lập (Adversarial QA Review lượt 2) trên `EPIC-017C`, `EPIC-017D` và toàn bộ hệ thống `propose/documentary-system/`. Phát hiện 9 khuyết tật (`DEF-11` đến `DEF-19`, gồm 1 Critical `DEF-13`, 3 Major `DEF-11`, `DEF-12`, `DEF-14`, 5 Minor `DEF-15`..`DEF-19`). Đã xử lý triệt để 100% cả 9 lỗi: sửa 8 liên kết tương đối 5 cấp, thêm bảng Trade-off vào `01_EDITORIAL_DIRECTION.template.md`, bổ sung Mục 5 (Chữ ký duyệt 🔴 HG-2 của Owner) vào `07_REVIEW_REPORT.template.md`, đưa Cổng QG-3 / 🔴 HG-1 vào ma trận biến thể của `TRACKING.template.md`, gỡ bỏ hồ sơ ảo thư viện ảnh ở `WORKFLOW_08`, phân định ngôn ngữ trong Defect Log `07`, bọc bảo vệ các thuật ngữ và sửa tiêu đề tôn chỉ ngách theo luật Two-layer, chuẩn hóa liên kết template P2, và bổ sung cổng kiểm định vào header của `Publish-Pack.template.md`. Đạt 🟢 **PASS** Cổng `QG-7`.
 - **2026-11-18:** Hoàn thành `EPIC-017D`: Xây dựng toàn bộ Quy trình 3 (Sản xuất & Kiểm định) gồm 2 tệp quy trình chuẩn 9 mục (`WORKFLOW_07_EDITORIAL_REVIEW.md` với 5 vai phản biện độc lập, cấu trúc bảng lỗi 6 trường kèm Trade-off và chuẩn bị phê duyệt 🔴 HG-2; `WORKFLOW_08_PRODUCTION_VALIDATION.md` với quy trình hiện thực hóa kỹ thuật, dựng `vidkit`, đóng gói `publish/` và checklist kiểm định 9 mục trên điện thoại thật xuất `08_FINAL_QC.md` trình Owner duyệt 🔴 HG-3), cùng cẩm nang chuyên sâu `GUIDE_VOICEOVER_WRITING.md` (7 kỹ thuật viết cho đôi tai, chuẩn WPM quốc tế, ký hiệu chỉ đạo diễn xuất giọng đọc). Sẵn sàng chuyển sang `EPIC-017E` (Kiểm thử toàn diện trên propose và trình Owner duyệt).

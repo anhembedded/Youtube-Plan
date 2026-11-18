@@ -13,6 +13,8 @@ from vidkit.qa import ProbeFactsChecker, RuleLinter, SourceLineRule, StillnessRu
 from vidkit.render import MonotonicStopwatch
 from vidkit.scene import CumulativeBoundary
 
+from ..contracts.commands import BuildCommand
+from ..models.options import BuildOptions
 from .console_reporter import ConsoleReporter
 from .encoder_choice import add_encoder_argument, make_encoder
 from .render_adapters import add_acceleration_argument, make_blender, make_sampler
@@ -21,9 +23,10 @@ from .json_project_loader import JsonProjectLoader
 from .policy_map_checker import PolicyMapChecker
 from .layer_factories import standard_layer_registry
 from .project_video_builder import ProjectVideoBuilder
+from .repo_root import find_repo_root
 from .transition_factories import standard_transition_registry
 
-__all__ = ["add_build_arguments", "compose_video", "lint_rules", "load_pack", "run_video_build"]
+__all__ = ["StandardBuildCommand", "add_build_arguments", "compose_video", "lint_rules", "load_pack", "run_video_build"]
 
 def add_build_arguments(parser: argparse.ArgumentParser) -> None:
     """Options of `video-build`.
@@ -82,49 +85,89 @@ def load_pack(project, repo: Path):
     return JsonNichePackLoader(repo).load(project.niche)
 
 
-def _check_output(video: Path, comp, reporter, t4: float, t_start: float, watch: MonotonicStopwatch) -> int:
-    probe = FallbackProbe(FfprobeProbe(), FfmpegInfoProbe())
-    problems = ProbeFactsChecker(probe).check(video, comp)
-    reporter.info(f"phase file probe checks: {watch.seconds() - t4:.2f} s")
-    reporter.info(f"video-build total: {watch.seconds() - t_start:.2f} s")
-    print(f"{video}: {'matches its composition' if not problems else '; '.join(p.message for p in problems)}")
-    return 1 if any(p.severity == "error" for p in problems) else 0
+class StandardBuildCommand(BuildCommand):
+    """Build, lint, render and check the video of a project (EPIC-016C)."""
+
+    def __init__(
+        self,
+        project_loader,
+        pack_loader,
+        reporter,
+        renderer,
+        probe,
+        sound_mixer,
+        srt_reader,
+        srt_writer,
+        repo_finder=find_repo_root,
+    ) -> None:
+        self._project_loader = project_loader
+        self._pack_loader = pack_loader
+        self._reporter = reporter
+        self._renderer = renderer
+        self._probe = probe
+        self._sound_mixer = sound_mixer
+        self._srt_reader = srt_reader
+        self._srt_writer = srt_writer
+        self._repo_finder = repo_finder
+
+    def run(self, options: BuildOptions) -> int:
+        """Run video build pipeline."""
+        try:
+            watch = MonotonicStopwatch()
+            t_start, t0 = watch.seconds(), watch.seconds()
+            repo = options.repo or self._repo_finder(options.folder)
+            project = self._project_loader.load(options.folder)
+            built, ctx, linter = compose_video(project, self._pack_loader.load(project.niche), accel=options.accel)
+            self._reporter.info(f"phase scene build: {watch.seconds() - t0:.2f} s")
+            t1 = watch.seconds()
+            findings = linter.run(built.scene)
+            self._reporter.info(f"phase lint: {watch.seconds() - t1:.2f} s")
+            for f in findings:
+                self._reporter.info(f"{f.severity.upper()} {f.code} {f.scene} {f.second if f.second is None else format(f.second, '.1f')} s: {f.message}")
+            if options.lint_only or any(f.severity == "error" for f in findings):
+                return 1 if any(f.severity == "error" for f in findings) else 0
+            out = project.output
+            out.mkdir(parents=True, exist_ok=True)
+            t2 = watch.seconds()
+            track = self._sound_mixer.mix(built.cues, built.seconds, out / f"{project.name}_mix.wav", built.loudness)
+            self._reporter.info(f"phase audio mix: {watch.seconds() - t2:.2f} s")
+            video = out / f"{project.name}.mp4"
+            self._srt_writer.write(self._srt_reader.read(project.subtitles), out / f"{project.name}.srt")
+            encoder = make_encoder(options, EncodeProfile.final() if options.quality == "final" else EncodeProfile.sample())
+            t3 = watch.seconds()
+            renderer_inst = self._renderer(options.workers) if callable(self._renderer) else self._renderer
+            renderer_inst.render(built.scene, ctx, encoder, track, video)
+            self._reporter.info(f"phase render and encode: {watch.seconds() - t3:.2f} s")
+            return self._check_output(video, built.scene.composition, watch.seconds(), t_start, watch)
+        except (VidkitError, OSError) as e:
+            print(f"ERROR: {e}", file=sys.stderr)
+            return 1
+
+    def _check_output(self, video: Path, comp, t4: float, t_start: float, watch: MonotonicStopwatch) -> int:
+        problems = ProbeFactsChecker(self._probe).check(video, comp)
+        self._reporter.info(f"phase file probe checks: {watch.seconds() - t4:.2f} s")
+        self._reporter.info(f"video-build total: {watch.seconds() - t_start:.2f} s")
+        msg = f"{video}: {'matches its composition' if not problems else '; '.join(p.message for p in problems)}"
+        self._reporter.info(msg)
+        return 1 if any(p.severity == "error" for p in problems) else 0
 
 
-def run_video_build(args: argparse.Namespace, workers: int) -> int:
+def run_video_build(args: argparse.Namespace, workers: int | None = None) -> int:
     """Build the video of the project, lint it, render it with its sound and check the file; return the exit code.
 
     >>> run_video_build.__name__
     'run_video_build'
     """
-    from .cli import renderer
-    from .video_project_cli import _repo_root
-    try:
-        watch = MonotonicStopwatch()
-        t_start, t0 = watch.seconds(), watch.seconds()
-        repo = args.repo or _repo_root(args.folder)
-        project = JsonProjectLoader(repo).load(args.folder)
-        built, ctx, linter = compose_video(project, load_pack(project, repo), accel=getattr(args, "accel", "auto"))
-        ctx.reporter.info(f"phase scene build: {watch.seconds() - t0:.2f} s")
-        t1 = watch.seconds()
-        findings = linter.run(built.scene)
-        ctx.reporter.info(f"phase lint: {watch.seconds() - t1:.2f} s")
-        for f in findings:
-            print(f"{f.severity.upper()} {f.code} {f.scene} {f.second if f.second is None else format(f.second, '.1f')} s: {f.message}")
-        if args.lint_only or any(f.severity == "error" for f in findings):
-            return 1 if any(f.severity == "error" for f in findings) else 0
-        out = project.output
-        out.mkdir(parents=True, exist_ok=True)
-        t2 = watch.seconds()
-        track = FfmpegSoundMixer().mix(built.cues, built.seconds, out / f"{project.name}_mix.wav", built.loudness)
-        ctx.reporter.info(f"phase audio mix: {watch.seconds() - t2:.2f} s")
-        video = out / f"{project.name}.mp4"
-        SrtWriter().write(SrtReader().read(project.subtitles), out / f"{project.name}.srt")
-        encoder = make_encoder(args, EncodeProfile.final() if args.quality == "final" else EncodeProfile.sample())
-        t3 = watch.seconds()
-        renderer(workers).render(built.scene, ctx, encoder, track, video)
-        ctx.reporter.info(f"phase render and encode: {watch.seconds() - t3:.2f} s")
-        return _check_output(video, built.scene.composition, ctx.reporter, watch.seconds(), t_start, watch)
-    except (VidkitError, OSError) as e:
-        print("ERROR: " + str(e), file=sys.stderr)
-        return 1
+    from .command_wiring import CommandWiring
+    from ..models.options import BuildOptions
+    repo = getattr(args, "repo", None)
+    opts = BuildOptions(
+        folder=args.folder,
+        quality=getattr(args, "quality", "sample"),
+        encoder=getattr(args, "encoder", "auto"),
+        accel=getattr(args, "accel", "auto"),
+        workers=workers if workers is not None else getattr(args, "workers", None),
+        repo=repo,
+        lint_only=getattr(args, "lint_only", False),
+    )
+    return CommandWiring.create(repo_root=repo).build_command(workers=opts.workers).run(opts)

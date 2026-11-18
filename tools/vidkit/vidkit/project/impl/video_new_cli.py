@@ -2,15 +2,18 @@
 from __future__ import annotations
 
 import argparse
-import sys
 from pathlib import Path
+import sys
 
 from vidkit.core import VidkitError
 
-from .file_project_scaffolder import FileProjectScaffolder
+from ..contracts.commands import NewCommand
+from ..models.options import NewOptions
 from ..models.scaffold import ScaffoldRequest
+from .file_project_scaffolder import FileProjectScaffolder
+from .repo_root import find_repo_root
 
-__all__ = ["add_new_arguments", "run_video_new"]
+__all__ = ["StandardNewCommand", "add_new_arguments", "run_video_new"]
 
 
 def add_new_arguments(parser: argparse.ArgumentParser) -> None:
@@ -31,23 +34,50 @@ def add_new_arguments(parser: argparse.ArgumentParser) -> None:
     parser.add_argument("--repo", type=Path, default=None, help="the repository root (default: found by walking up from the project folder)")
 
 
+class StandardNewCommand(NewCommand):
+    """Make the folder of a new video project in one step (EPIC-016C)."""
+
+    def __init__(self, reporter, repo_finder=find_repo_root, scaffolder_factory=None) -> None:
+        self._reporter = reporter
+        self._repo_finder = repo_finder
+        self._scaffolder_factory = scaffolder_factory or FileProjectScaffolder
+
+    def run(self, options: NewOptions) -> int:
+        """Create new video project with typed options."""
+        try:
+            width, _, height = options.size.partition("x")
+            if not (width.isdigit() and height.isdigit()):
+                raise VidkitError(f"the size {options.size!r} is not WIDTHxHEIGHT", fix="write it like 1080x1920")
+            request = ScaffoldRequest(options.video, options.lang, options.niche or "", int(width), int(height), options.fps, options.script, options.voice, options.subtitles, scenes_from=options.like)
+            repo = options.repo or self._repo_finder(options.video)
+            made = self._scaffolder_factory(repo).create(request)
+            for path in made:
+                self._reporter.info(f"made {path}")
+            self._reporter.info(f"next: write the inputs it names, then `python3 -m vidkit video-check {made[0].parent}`; guide: tools/vidkit/docs/TUTORIAL.md")
+            return 0
+        except (VidkitError, OSError) as e:
+            print(f"ERROR: {e}", file=sys.stderr)
+            return 1
+
+
 def run_video_new(args: argparse.Namespace) -> int:
     """Make `produce/VP-nnn_<lang>/` with its files and say what to do next.
 
     >>> run_video_new.__name__
     'run_video_new'
     """
-    from .video_project_cli import _repo_root
-    try:
-        width, _, height = args.size.partition("x")
-        if not (width.isdigit() and height.isdigit()):
-            raise VidkitError(f"the size {args.size!r} is not WIDTHxHEIGHT", fix="write it like 1080x1920")
-        request = ScaffoldRequest(args.video, args.lang, args.niche or "", int(width), int(height), args.fps, args.script, args.voice, args.subtitles, scenes_from=args.like)
-        made = FileProjectScaffolder(args.repo or _repo_root(args.video)).create(request)
-    except (VidkitError, OSError) as e:
-        print("ERROR: " + str(e), file=sys.stderr)
-        return 1
-    for path in made:
-        print(f"made {path}")
-    print(f"next: write the inputs it names, then `python3 -m vidkit video-check {made[0].parent}`; guide: tools/vidkit/docs/TUTORIAL.md")
-    return 0
+    from .command_wiring import CommandWiring
+    from ..models.options import NewOptions
+    opts = NewOptions(
+        video=args.video,
+        lang=getattr(args, "lang", "en"),
+        niche=getattr(args, "niche", None),
+        size=getattr(args, "size", "1080x1920"),
+        fps=getattr(args, "fps", 30),
+        script=getattr(args, "script", None),
+        voice=getattr(args, "voice", None),
+        subtitles=getattr(args, "subtitles", None),
+        like=getattr(args, "like", None),
+        repo=getattr(args, "repo", None),
+    )
+    return CommandWiring.create(repo_root=opts.repo).new_command().run(opts)

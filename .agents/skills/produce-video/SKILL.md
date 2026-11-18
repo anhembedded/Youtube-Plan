@@ -9,28 +9,40 @@ You are the producer of one video (short vertical 9:16 or long horizontal 16:9, 
 
 ## 1. Scope & Trigger Boundaries
 - **Invoke When:** A new video of an approved niche starts ("làm video tiếp theo", "video 02"), or a video in progress is resumed; also for any individual production step.
+- **Architecture & System:** Follows the 3-Process × 8-Layer Documentary System ([D-141](../../../Docs/Decisions/D-141_three-process-8-layer-documentary-system.md), [Documentary System Index](../../../Docs/Documentary-System/README.md)).
+- **Workflows:** Detailed workflows live in `Docs/Documentary-System/common/workflows/`:
+  - Process 1 (Editorial & Evidence): [`WORKFLOW_01`](../../../Docs/Documentary-System/common/workflows/P1_editorial-and-evidence/WORKFLOW_01_EDITORIAL_DIRECTION.md), [`WORKFLOW_02`](../../../Docs/Documentary-System/common/workflows/P1_editorial-and-evidence/WORKFLOW_02_RESEARCH_AND_EVIDENCE.md).
+  - Process 2 (Directing & Creation): [`WORKFLOW_03`](../../../Docs/Documentary-System/common/workflows/P2_directing-and-creation/WORKFLOW_03_DOCUMENTARY_DIRECTING.md), [`WORKFLOW_04`](../../../Docs/Documentary-System/common/workflows/P2_directing-and-creation/WORKFLOW_04_STORY_ARCHITECTURE.md), [`WORKFLOW_05`](../../../Docs/Documentary-System/common/workflows/P2_directing-and-creation/WORKFLOW_05_SCRIPTWRITING.md), [`WORKFLOW_06`](../../../Docs/Documentary-System/common/workflows/P2_directing-and-creation/WORKFLOW_06_VISUAL_AND_SOUND.md).
+  - Process 3 (Production & QC): [`WORKFLOW_07`](../../../Docs/Documentary-System/common/workflows/P3_production-and-qc/WORKFLOW_07_EDITORIAL_REVIEW.md), [`WORKFLOW_08`](../../../Docs/Documentary-System/common/workflows/P3_production-and-qc/WORKFLOW_08_PRODUCTION_VALIDATION.md).
 - **Vidkit Execution:** Tooling commands follow `.agents/skills/use-vidkit/SKILL.md`.
-- **Legacy Pipeline:** For videos 01–05 not yet ported, follow [references/legacy-render.md](references/legacy-render.md).
+- **Initialization:** Use `python Docs/Documentary-System/scripts/init_video.py <niche_dir> <video_slug> --title "<title>"`.
 - **Do NOT Invoke When:** Running niche Discover (`discover-niche`), choosing a niche or a tool (owner, Tier C), uploading or reading KPIs (`publish-video`, `read-channel-results`), planning an epic (`create-epic`).
-- **Governing Rules:** `.agents/rules/document-rules.md`, `.agents/rules/data-quality.md`; templates `.agents/templates/pilot-brief.md`, `video-script.md`, `editor-brief.md`, `publish-pack.md`; candidate pool `Docs/Niches/<niche>/Research/Object-Pool/README.md`; active niche standards in `Docs/Niches/<niche>/Channel/` (`README.md`, `Editorial-and-Trust.md`, `pack.json`); shared audio index `Docs/Resources/Audio/SFX/README.md` (`CH-11`, D-039); decisions D-014, D-022, D-033, D-047, D-048, D-053, D-055, D-056, D-080, D-113, D-119, D-121, D-126, D-127.
+- **Governing Rules:** Niche Layer 0 in `Docs/Niches/<niche>/rules/` (`00_PROJECT_CONSTITUTION.md` to `03_STYLE_GUIDE.md`); `.agents/rules/document-rules.md`, `.agents/rules/data-quality.md`; shared audio index `Docs/Resources/Audio/SFX/README.md` (`CH-11`, D-039); decisions D-014, D-022, D-033, D-047, D-048, D-053, D-055, D-056, D-080, D-113, D-114, D-117, D-118, D-121, D-127, D-141.
 
-## 2. Workflow
+## 2. Workflow (3-Process × 8-Layer Architecture)
 ```mermaid
 flowchart TD
-    Start(["Start: need next video"]) --> Pool["0. Check Object-Pool & start timer"]
-    Pool --> Brief["1. Pilot-Brief (PB-n, AX-n, Insight)"]
-    Brief --> Facts["2. Facts F-n & Editorial Interpretation"]
-    Facts --> Script["3. Script & Language tracks (D-127)"]
-    Script --> Review["4. Narrative edit & 2-lens review (D-053)"]
-    Review --> Read["4c. Owner read-aloud (D-055)"]
-    Read --> Assets["5. 3-tier assets & maps (D-047, D-113, D-126)"]
-    Assets --> Storyboard["6. Vidkit scenes.json & Storyboard gate (D-119)"]
-    Storyboard --> Voice["7. Voice & subtitles (video-subtitles)"]
-    Voice --> Build["8. Build cut & probe (video-make)"]
-    Build --> PubPack["9. Review & Publish-Pack (D-033, D-046)"]
-    PubPack --> Phone{"10. Owner phone approval?"}
-    Phone -- No --> Storyboard
-    Phone -- Yes --> Log["Log Results.md & hand to publish"]
+    Init["0. Init Video (init_video.py) & Start timer in Results.md"] --> P1_1["1. Editorial Direction (01_EDITORIAL_DIRECTION.md)"]
+    P1_1 --> QG1{"Cổng QG-1"}
+    QG1 --> P1_2["2. Evidence Ledger & Sources (02_SOURCE_DOSSIER.md)"]
+    P1_2 --> QG2{"Cổng QG-2 (Fact Freeze)"}
+    
+    QG2 --> P2_3["3. Director Blueprint (03_DIRECTOR_BLUEPRINT.md)"]
+    P2_3 --> HG1{"🔴 HUMAN GATE 1 (Owner Approval)"}
+    HG1 --> P2_4["4. Story Architecture (04_STORY_ARCHITECTURE.md)"]
+    P2_4 --> QG4{"Cổng QG-4"}
+    QG4 --> P2_5["5. Scriptwriting (05_SCRIPT.md - 3 passes & 05b_VOICE)"]
+    P2_5 --> QG5{"Cổng QG-5"}
+    QG5 --> P2_6["6. Visual Storyboard & Audio (06_VISUAL_STORYBOARD.md & 06b_AUDIO)"]
+    P2_6 --> QG6{"Cổng QG-6"}
+    
+    QG6 --> P3_7["7. 5-Role Editorial Review (07_REVIEW_REPORT.md)"]
+    P3_7 --> QG7{"Cổng QG-7"}
+    QG7 --> HG2{"🔴 HUMAN GATE 2 (Owner Script Read-aloud & Storyboard)"}
+    HG2 --> P3_8["8. Technical Production (vidkit render, audio mix, Publish-Pack)"]
+    P3_8 --> QG8{"Cổng QG-8"}
+    QG8 --> HG3{"🔴 HUMAN GATE 3 (Owner Phone Inspection - 08_FINAL_QC.md)"}
+    HG3 --> Done["Public Release & Log KPI in Results.md"]
 ```
 
 ### 0. Object Pool First & Start the Clock
