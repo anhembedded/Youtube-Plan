@@ -54,3 +54,24 @@ Số đo (probe, mọi khung hình): loudness −14,6 LUFS và đỉnh −1,0 dB
 | Link TikTok (bản tiếng Việt, D-048) | |
 | Link Facebook Reels | |
 | Giờ đăng | |
+
+## 4. Cảnh báo của nền tảng
+
+### 4.1. Bản dài tiếng Anh (`VP-010_en`): claim Content ID, 2026-11-18
+Owner tải bản dựng lên YouTube Studio (đang xem riêng) và báo ảnh chụp màn hình (`SRC-429`, [ảnh](../../../../Evidence/SRC-429_content-id-claim_southern-tour-long-en_2026-11-18.png)).
+
+| Mục | Nội dung ảnh chụp |
+| :--- | :--- |
+| Loại | Copyright, Visual (khớp hình) |
+| Bên khiếu nại | Youku (优酷信息技术(北京)有限公司) |
+| Video bị đối chiếu | "锵锵拾遗 EP16 FULL" (video của bên khiếu nại) |
+| Đoạn bị khớp trong video của mình | 3:33 đến 3:48 và 9:45 đến 10:25 |
+| Hậu quả YouTube báo | Video bị chặn trên toàn thế giới, chỉ owner xem được; có thể hạn chế khả năng kiếm tiền sau này |
+
+Đọc đối chiếu với bản dựng (suy từ thời lượng các clip giọng đọc, lệch khoảng một giây): 3:33 đến 3:48 rơi vào `SC-16` và đầu `SC-17`, 9:45 đến 10:25 nằm trong đoạn chiêm ngưỡng `SC-34`. Cả hai đoạn chỉ có hình cuộn tranh Met `1979.5a–d` (`VA-01`) cùng bản đồ nhỏ, phụ đề và dòng nguồn của mình. Video bị đối chiếu là tập "【锵锵拾遗】EP16 苏州美味，藏书羊肉" (33 phút 03 giây) của kênh YOUKU DOCUMENTARY, chương trình đi Giang Nam của Đậu Văn Đào (ảnh chụp tìm kiếm của owner, ngày 2026-11-18): tiêu đề nói về món ăn Tô Châu, không nói về cuộn tranh. Chưa xem được nội dung tập này nên chưa biết nó có chiếu cuộn tranh (bản Met hoặc bản khác) hay là khớp nhầm. Bản ghi Met nói cuộn ba là miền công cộng (`SRC-402`, `isPublicDomain: true` trong `evidence/met-1979.5-kangxi-scroll3.json`).
+
+Cách xử lý (owner quyết định): xem trả lời trong cuộc trò chuyện và các lựa chọn dưới đây; chưa chọn.
+- Màn hình chọn của Studio có hai lựa chọn dùng được: **Trim out segment** (cắt cả hình và tiếng của đoạn bị khớp) và **Dispute** (ghi "mất tối đa 30 ngày; kênh không nhận strike nếu tranh chấp bị từ chối"). Hai lựa chọn xóa/thay nhạc không dùng được vì claim là hình.
+- Dispute (hoặc Escalate to Appeal vì claim chặn video): bên khiếu nại có 30 ngày trả lời; họ có thể thả claim, giữ claim, hoặc gửi yêu cầu gỡ bản quyền, nếu hợp lệ thì video bị gỡ và kênh nhận một cảnh cáo bản quyền (copyright strike) (`SRC-430`).
+- Sửa video: bỏ hoặc thay hai đoạn bị khớp rồi tải bản mới.
+Bản dài này chưa được đăng công khai và chưa nên đăng cho tới khi claim được giải quyết.
