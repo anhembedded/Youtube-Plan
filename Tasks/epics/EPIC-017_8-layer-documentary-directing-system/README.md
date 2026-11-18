@@ -44,9 +44,9 @@
 | :--- | :--- | :--- | :-: | :--- |
 | [EPIC-017A](completed/EPIC-017A_scaffold-propose-dirs-templates-and-init-script.md) | Tạo khung thư mục `propose/documentary-system/` (`common/`, `niche-template/`), mẫu Tầng 0 (`00`..`03`), mẫu bàn giao Tầng 1–8 (`01`..`08`, `TRACKING.md`, `DECISIONS.md`), cổng `QG-0`..`QG-8`, cây `_video-template/` (`long`/`short`, `en`/`vi`) và script `init_video.py` | None | 🟢 | 🟢 Done |
 | [EPIC-017B](completed/EPIC-017B_process-2-directing-and-creation-workflows.md) | Xây Quy trình 2 — Đạo diễn & Sáng tác (**Tầng 3, Tầng 4, Tầng 5, Tầng 6**: `WORKFLOW_03` đến `06` chuẩn 9 mục) và 2 tệp hướng dẫn Đạo diễn & Kể chuyện bằng hình ảnh | EPIC-017A | 🟡 | 🟢 Done |
-| [EPIC-017C](incomplete/EPIC-017C_process-1-editorial-and-evidence-workflows.md) | Xây Quy trình 1 — Nội dung & Chứng cứ (**Tầng 1, Tầng 2**: `WORKFLOW_01`, `WORKFLOW_02` chuẩn 9 mục) và hướng dẫn Kiểm toán bằng chứng (`F/I/H/U`) | EPIC-017A | 🟢 | 🔵 Planned |
-| [EPIC-017D](incomplete/EPIC-017D_process-3-production-and-qc-workflows.md) | Xây Quy trình 3 — Sản xuất & Kiểm định (**Tầng 7, Tầng 8**: `WORKFLOW_07` 5 vai phản biện, `WORKFLOW_08` hiện thực hóa & nghiệm thu thực tế) và hướng dẫn Viết lời kể | EPIC-017B, EPIC-017C | 🟡 | 🔵 Planned |
-| [EPIC-017E](incomplete/EPIC-017E_owner-review-and-calibration-on-propose.md) | Kiểm thử toàn bộ hệ thống (Tầng 0 đến Tầng 8) trên `propose/`, chạy thử `init_video.py` và trình owner duyệt trước khi hợp nhất | EPIC-017D | 🟡 | 🔵 Planned |
+| [EPIC-017C](completed/EPIC-017C_process-1-editorial-and-evidence-workflows.md) | Xây Quy trình 1 — Nội dung & Chứng cứ (**Tầng 1, Tầng 2**: `WORKFLOW_01`, `WORKFLOW_02` chuẩn 9 mục) và hướng dẫn Kiểm toán bằng chứng (`F/I/H/U`) | EPIC-017A | 🟢 | 🟢 Done |
+| [EPIC-017D](completed/EPIC-017D_process-3-production-and-qc-workflows.md) | Xây Quy trình 3 — Sản xuất & Kiểm định (**Tầng 7, Tầng 8**: `WORKFLOW_07` 5 vai phản biện, `WORKFLOW_08` hiện thực hóa & nghiệm thu thực tế) và hướng dẫn Viết lời kể | EPIC-017B, EPIC-017C | 🟡 | 🟢 Done |
+| [EPIC-017E](incomplete/EPIC-017E_owner-review-and-calibration-on-propose.md) | Kiểm thử toàn bộ hệ thống (Tầng 0 đến Tầng 8) trên `propose/`, chạy thử `init_video.py` và trình owner duyệt trước khi hợp nhất | EPIC-017D | 🟡 | 🟡 In progress |
 | [EPIC-017F](incomplete/EPIC-017F_migrate-amn8-amn13-and-retire-old-dirs.md) | Đổ dữ liệu 2 ngách sống (`AMN-8`, `AMN-13`) sang cấu trúc mới, cập nhật bộ hướng dẫn của trợ lý và xóa thư mục quy trình/ngách cũ | EPIC-017E | 🔴 | 🔵 Planned |
 
 ## 4. Phase exit criteria

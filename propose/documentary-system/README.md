@@ -79,21 +79,21 @@ propose/documentary-system/
 │   │   └── QUALITY_GATES_QG0_TO_QG8.md        # Định nghĩa 9 cổng kiểm định & quy tắc quay lui
 │   ├── workflows/                             # 3 quy trình tuần tự
 │   │   ├── P1_editorial-and-evidence/
-│   │   │   ├── WORKFLOW_01_editorial-direction.md
-│   │   │   └── WORKFLOW_02_evidence-ledger.md
+│   │   │   ├── WORKFLOW_01_EDITORIAL_DIRECTION.md
+│   │   │   └── WORKFLOW_02_RESEARCH_AND_EVIDENCE.md
 │   │   ├── P2_directing-and-creation/
 │   │   │   ├── WORKFLOW_03_DOCUMENTARY_DIRECTING.md
 │   │   │   ├── WORKFLOW_04_STORY_ARCHITECTURE.md
 │   │   │   ├── WORKFLOW_05_SCRIPTWRITING.md
 │   │   │   └── WORKFLOW_06_VISUAL_AND_SOUND.md
 │   │   └── P3_production-and-qc/
-│   │       ├── WORKFLOW_07_five-role-adversarial-review.md
-│   │       └── WORKFLOW_08_final-qc-and-delivery.md
+│   │       ├── WORKFLOW_07_EDITORIAL_REVIEW.md
+│   │       └── WORKFLOW_08_PRODUCTION_VALIDATION.md
 │   ├── guides/                                # Sổ tay kỹ năng chuyên sâu
 │   │   ├── GUIDE_DOCUMENTARY_DIRECTING.md     # Kỹ thuật đạo diễn phim tài liệu
 │   │   ├── GUIDE_VISUAL_STORYTELLING.md       # Ngôn ngữ thị giác, cú máy & nhịp phim
-│   │   ├── GUIDE_spoken-word-narration.md     # Viết văn để đọc (tai nghe, không phải mắt đọc)
-│   │   └── GUIDE_evidence-audit.md            # Kiểm toán sự thật & truy vết nguồn
+│   │   ├── GUIDE_VOICEOVER_WRITING.md         # Nghệ thuật viết văn kể & đạo diễn giọng đọc
+│   │   └── GUIDE_EVIDENCE_AUDITING.md         # Kiểm toán sự thật & truy vết nguồn
 │   └── artifact-templates/                    # Bộ mẫu hồ sơ bàn giao (templates)
 │       ├── 01_EDITORIAL_DIRECTION.template.md
 │       ├── 02_SOURCE_DOSSIER.template.md

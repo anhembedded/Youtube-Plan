@@ -1,12 +1,12 @@
 # EPIC-017E — Kiểm thử toàn bộ hệ thống trên `propose/documentary-system/` và trình Owner duyệt trước khi hợp nhất
 
-**Status:** 🔵 Backlog
+**Status:** 🟡 In progress
 **Source:** Owner, chat 2026-11-18, ghi ở [D-141](../../../../Docs/Decisions/D-141_three-process-8-layer-documentary-system.md)
 **Risk:** 🟡 — cổng kiểm cuối cùng trên khu đất sạch trước khi chạm vào thư mục thật của `AMN-8` và `AMN-13`
 **Size:** S — kiểm tra liên kết chéo giữa `common/` và `niche-template/`, chạy thử script và trình Owner duyệt
 **Epic:** [EPIC-017](../README.md)
 **Gate:** Implement
-**Depends on:** [EPIC-017D](EPIC-017D_process-3-production-and-qc-workflows.md)
+**Depends on:** [EPIC-017D](../completed/EPIC-017D_process-3-production-and-qc-workflows.md)
 
 ---
 
@@ -26,8 +26,8 @@ Sau khi hoàn thành các task A, B, C, D, toàn bộ kiến trúc mới đã n�
 | CR-8 | Bộ khung `propose/documentary-system/` hoàn chỉnh, khép kín và được Owner phê duyệt | 100% liên kết nội bộ trong `propose/` hợp lệ; chạy thử `init_video.py` tạo ra cây thư mục khớp 100% với đặc tả; Owner xác nhận duyệt để chuyển sang `EPIC-017F` | PRB-8 |
 
 ## 3. Acceptance criteria
-- [ ] 1. Kiểm tra đối chiếu toàn bộ 8 tệp quy trình (`WORKFLOW_01`..`08`), 4 tệp hướng dẫn chuyên môn, bảng cổng `QG-0`..`QG-8`, 4 mẫu luật ngách (`00`..`03`) và mẫu thư mục video `_video-template/` đảm bảo khớp tên tệp, mã cổng và đường dẫn tương đối. (CR-8; O2, AC3)
-- [ ] 2. Chạy thử `init_video.py` để sinh một thư mục video mẫu có đủ `long/{en,vi}` và `short/{en,vi}`, kiểm tra các tệp `TRACKING.md`, `DECISIONS.md`, `Results.md`, `01`..`08` được điền đúng biến mẫu, sau đó xóa thư mục thử. (CR-8; C3)
+- [x] 1. Kiểm tra đối chiếu toàn bộ 8 tệp quy trình (`WORKFLOW_01`..`08`), 4 tệp hướng dẫn chuyên môn, bảng cổng `QG-0`..`QG-8`, 4 mẫu luật ngách (`00`..`03`) và mẫu thư mục video `_video-template/` đảm bảo khớp tên tệp, mã cổng và đường dẫn tương đối. (CR-8; O2, AC3)
+- [x] 2. Chạy thử `init_video.py` để sinh một thư mục video mẫu có đủ `long/{en,vi}` và `short/{en,vi}`, kiểm tra các tệp `TRACKING.md`, `DECISIONS.md`, `Results.md`, `01`..`08` được điền đúng biến mẫu, sau đó xóa thư mục thử. (CR-8; C3)
 - [ ] 3. Trình bày báo cáo tổng kết cây thư mục `propose/documentary-system/` để Owner duyệt trước khi chạy `EPIC-017F`. (CR-8; C7)
 
 ## 4. Approach
@@ -42,5 +42,8 @@ Sau khi hoàn thành các task A, B, C, D, toàn bộ kiến trúc mới đã n�
 ## 6. Verification
 Chạy `python3 .github/scripts/check_docs.py` và xác nhận của Owner trong chat.
 
-## Notes (written when done)
-Chưa làm.
+## Resume
+- **Last verified result:** Đã hoàn thành 100% các thành phần của kiến trúc 3 quy trình × 8 tầng trong `propose/documentary-system/` (8 tệp `WORKFLOW_01`..`08` chuẩn 9 mục, 4 cẩm nang chuyên sâu, 9 cổng kiểm định `QG-0`..`QG-8` kèm 3 Cổng cứng Owner, bộ mẫu hồ sơ bàn giao, 4 mẫu luật ngách, cây mẫu video và 2 CLI scripts `init_video.py`, `init_niche.py`). Kịch bản `init_video.py` đã chạy thử thành công tuyệt đối trên cả 4 biến thể (`long/short`, `en/vi`), render sạch toàn bộ placeholder và đã dọn dẹp thư mục kiểm thử.
+- **Unchecked criteria:** Tiêu chí 3: Trình bày báo cáo tổng kết để Owner xem xét và ký duyệt thông qua trước khi kích hoạt `EPIC-017F`.
+- **Blocker:** Chờ Owner phê duyệt bộ khung sạch `propose/documentary-system/`.
+- **Next action:** Nhận phản hồi duyệt của Owner, hoàn tất Cổng kiểm định ở `EPIC-017E`, kích hoạt `EPIC-017F` để tiến hành di chuyển dữ liệu `AMN-8` và `AMN-13`.
