@@ -2174,36 +2174,44 @@
    "source": "Image: The Metropolitan Museum of Art · 1979.5a–d",
    "cameras": {
     "a": {
-     "picture": "VA-03",
+     "picture": "VA-01",
      "keys": [
       {
        "t": 0.0,
-       "x": 2300,
-       "y": 625,
-       "w": 1000
+       "x": 32021,
+       "y": 600,
+       "w": 2933
+      },
+      {
+       "t": {
+        "say": "By emphasizing"
+       },
+       "x": 32021,
+       "y": 600,
+       "w": 2933
+      },
+      {
+       "t": {
+        "say": "By emphasizing",
+        "plus": 4
+       },
+       "x": 32021,
+       "y": 600,
+       "w": 2000
+      },
+      {
+       "t": {
+        "say": "In his interpretation"
+       },
+       "x": 32021,
+       "y": 600,
+       "w": 2000
       },
       {
        "t": 26.05,
-       "x": 2150,
-       "y": 700,
-       "w": 1400
-      }
-     ]
-    },
-    "b": {
-     "picture": "VA-30",
-     "keys": [
-      {
-       "t": 0.0,
-       "x": 2000,
-       "y": 950,
-       "w": 3200
-      },
-      {
-       "t": 26.05,
-       "x": 2000,
-       "y": 950,
-       "w": 3000
+       "x": 8653,
+       "y": 933,
+       "w": 4000
       }
      ]
     }
@@ -2211,24 +2219,16 @@
    "layers": [
     {
      "fx": "FX-02",
-     "picture": "VA-03",
+     "picture": "VA-01",
      "camera": "a",
      "span": [
       0,
-      {
-       "say": "the visit to Mount Tai"
-      }
-     ]
-    },
-    {
-     "fx": "FX-02",
-     "picture": "VA-30",
-     "camera": "b",
-     "span": [
-      {
-       "say": "the visit to Mount Tai"
-      },
       26.5
+     ],
+     "backdrop": [
+      10,
+      10,
+      10
      ]
     },
     {
@@ -2240,34 +2240,10 @@
      ],
      "top": 0.13,
      "span": [
-      0,
-      {
-       "say": "the visit to Mount Tai"
-      }
-     ],
-     "view": [
-      30864,
-      32891
-     ]
-    },
-    {
-     "fx": "FX-23",
-     "picture": "VA-01",
-     "labels": [
-      "MOUNT TAI",
-      "JINAN"
-     ],
-     "top": 0.13,
-     "span": [
-      {
-       "say": "the visit to Mount Tai"
-      },
+      0.0,
       26.5
      ],
-     "view": [
-      6784,
-      10517
-     ]
+     "camera": "a"
     }
    ],
    "subtitle": {
@@ -2278,54 +2254,53 @@
    "name": "SC-29",
    "source": "Image: The Metropolitan Museum of Art · 1979.5a–d",
    "cameras": {
-    "s": {
+    "a": {
      "picture": "VA-01",
      "keys": [
       {
        "t": 0.0,
+       "x": 8653,
+       "y": 933,
+       "w": 4000
+      },
+      {
+       "t": {
+        "say": "More than two thousand miles"
+       },
        "x": 18749,
        "y": 952,
        "w": 37500
       },
       {
-       "t": 26.13,
-       "x": 27333,
+       "t": {
+        "say": "A vast procession"
+       },
+       "x": 18749,
        "y": 952,
-       "w": 16000
-      }
-     ]
-    },
-    "b": {
-     "picture": "VA-03",
-     "keys": [
+       "w": 37500
+      },
       {
-       "t": 0.0,
-       "x": 2283,
-       "y": 690,
-       "w": 1100
+       "t": {
+        "say": "A vast procession",
+        "plus": 3
+       },
+       "x": 32021,
+       "y": 600,
+       "w": 2000
+      },
+      {
+       "t": {
+        "say": "And a mountain"
+       },
+       "x": 32021,
+       "y": 600,
+       "w": 2000
       },
       {
        "t": 26.13,
-       "x": 2283,
-       "y": 690,
-       "w": 1000
-      }
-     ]
-    },
-    "c": {
-     "picture": "VA-30",
-     "keys": [
-      {
-       "t": 0.0,
-       "x": 2000,
-       "y": 950,
-       "w": 3200
-      },
-      {
-       "t": 26.13,
-       "x": 2000,
-       "y": 950,
-       "w": 3200
+       "x": 8653,
+       "y": 933,
+       "w": 4000
       }
      ]
     }
@@ -2334,12 +2309,10 @@
     {
      "fx": "FX-02",
      "picture": "VA-01",
-     "camera": "s",
+     "camera": "a",
      "span": [
       0,
-      {
-       "say": "A vast procession"
-      }
+      26.58
      ],
      "backdrop": [
       10,
@@ -2348,30 +2321,6 @@
      ]
     },
     {
-     "fx": "FX-02",
-     "picture": "VA-03",
-     "camera": "b",
-     "span": [
-      {
-       "say": "A vast procession"
-      },
-      {
-       "say": "And a mountain"
-      }
-     ]
-    },
-    {
-     "fx": "FX-02",
-     "picture": "VA-30",
-     "camera": "c",
-     "span": [
-      {
-       "say": "And a mountain"
-      },
-      26.58
-     ]
-    },
-    {
      "fx": "FX-23",
      "picture": "VA-01",
      "labels": [
@@ -2380,52 +2329,10 @@
      ],
      "top": 0.13,
      "span": [
-      0,
-      {
-       "say": "A vast procession"
-      }
-     ],
-     "camera": "s"
-    },
-    {
-     "fx": "FX-23",
-     "picture": "VA-01",
-     "labels": [
-      "MOUNT TAI",
-      "JINAN"
-     ],
-     "top": 0.13,
-     "span": [
-      {
-       "say": "A vast procession"
-      },
-      {
-       "say": "And a mountain"
-      }
-     ],
-     "view": [
-      30864,
-      32891
-     ]
-    },
-    {
-     "fx": "FX-23",
-     "picture": "VA-01",
-     "labels": [
-      "MOUNT TAI",
-      "JINAN"
-     ],
-     "top": 0.13,
-     "span": [
-      {
-       "say": "And a mountain"
-      },
+      0.0,
       26.58
      ],
-     "view": [
-      6784,
-      10517
-     ]
+     "camera": "a"
     }
    ],
    "subtitle": {
@@ -2442,15 +2349,15 @@
      "keys": [
       {
        "t": 0.0,
-       "x": 9333,
-       "y": 952,
-       "w": 3387
+       "x": 8653,
+       "y": 933,
+       "w": 4000
       },
       {
        "t": 11.87,
-       "x": 7467,
-       "y": 952,
-       "w": 3387
+       "x": 12667,
+       "y": 933,
+       "w": 4800
       }
      ]
     }
@@ -2463,6 +2370,11 @@
      "span": [
       0,
       12.32
+     ],
+     "backdrop": [
+      10,
+      10,
+      10
      ]
     },
     {
@@ -2493,9 +2405,9 @@
      "keys": [
       {
        "t": 0.0,
-       "x": 7467,
-       "y": 952,
-       "w": 3387
+       "x": 12667,
+       "y": 933,
+       "w": 4800
       },
       {
        "t": 12.44,
@@ -2520,6 +2432,20 @@
       10,
       10
      ]
+    },
+    {
+     "fx": "FX-23",
+     "picture": "VA-01",
+     "labels": [
+      "MOUNT TAI",
+      "JINAN"
+     ],
+     "top": 0.13,
+     "span": [
+      0.0,
+      12.89
+     ],
+     "camera": "a"
     }
    ],
    "subtitle": {

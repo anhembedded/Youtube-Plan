@@ -3782,8 +3782,6 @@
         "name": "SC-28",
         "layers": [
           "PanTiltReveal",
-          "PanTiltReveal",
-          "MiniMap",
           "MiniMap",
           "SourceLineLayer",
           "SubtitleLayer"
@@ -3791,18 +3789,10 @@
         "spans": [
           [
             0.0,
-            17.83699999999999
-          ],
-          [
-            17.83699999999999,
             26.5
           ],
           [
             0.0,
-            17.83699999999999
-          ],
-          [
-            17.83699999999999,
             26.5
           ],
           [
@@ -3819,10 +3809,6 @@
         "name": "SC-29",
         "layers": [
           "PanTiltReveal",
-          "PanTiltReveal",
-          "PanTiltReveal",
-          "MiniMap",
-          "MiniMap",
           "MiniMap",
           "SourceLineLayer",
           "SubtitleLayer"
@@ -3830,26 +3816,10 @@
         "spans": [
           [
             0.0,
-            11.733000000000004
-          ],
-          [
-            11.733000000000004,
-            17.847000000000037
-          ],
-          [
-            17.847000000000037,
             26.58
           ],
           [
             0.0,
-            11.733000000000004
-          ],
-          [
-            11.733000000000004,
-            17.847000000000037
-          ],
-          [
-            17.847000000000037,
             26.58
           ],
           [
@@ -3893,10 +3863,15 @@
         "name": "SC-31",
         "layers": [
           "PanTiltReveal",
+          "MiniMap",
           "SourceLineLayer",
           "SubtitleLayer"
         ],
         "spans": [
+          [
+            0.0,
+            12.89
+          ],
           [
             0.0,
             12.89
