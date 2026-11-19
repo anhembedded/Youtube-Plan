@@ -79,7 +79,7 @@
   > Trứng chọi đá. [I-01]
 
 #### Beat B03 (1:25 - 2:05) — Hai người lính ở hai đầu bờ biển
-- **Tín hiệu hình ảnh (Visual Cue):** Chia đôi màn hình (`FX-06`): Bên trái là ảnh chân dung Đại tá Nguyễn Xuân Bột năm 2024 (`VA-34`), bên phải là cảng Sông Gianh (`VA-54`); bản đồ chớp tọa độ Sông Gianh.
+- **Tín hiệu hình ảnh (Visual Cue):** Chia đôi màn hình (`FX-06`): Bên trái là ảnh Đại tá Nguyễn Xuân Bột chỉ vào bức ảnh tàu 333 (`VA-35`), bên phải là cảng Sông Gianh (`VA-54`); bản đồ chớp tọa độ Sông Gianh.
 - **Tín hiệu âm thanh (Audio Cue):** Nhạc nền lắng lại, tiếng nước chảy êm đềm ở cửa sông (`SFX-03`).
 - **Lời dẫn (Narration):**
   > Trên tàu ba ba ba, người chỉ huy là trung úy Nguyễn Xuân Bột. [F-36]

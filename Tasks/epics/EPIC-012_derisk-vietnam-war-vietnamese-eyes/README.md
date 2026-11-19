@@ -29,6 +29,7 @@
 | [EPIC-012A](incomplete/EPIC-012A_image-source-spike.md) | Spike nguồn hình và nguồn kiểm chứng (A25): mười chủ đề | None | 🔴 | 🟡 In progress |
 | [EPIC-012B](incomplete/EPIC-012B_pilot-brief-and-facts.md) | Bản yêu cầu PB và bảng dữ kiện F-nn (chủ đề đã chọn: D-093) | EPIC-012A | 🔴 | 🟡 In progress |
 | [EPIC-012C](incomplete/EPIC-012C_kpi-thresholds-and-stop-criteria.md) | Ngưỡng KPI và tiêu chí dừng cho owner duyệt (một kênh, Shorts và video dài) | EPIC-012A | 🟡 | 🟡 In progress (nháp chờ owner) |
+| [EPIC-012E](completed/EPIC-012E_clips-for-gulf-of-tonkin-storyboard.md) | Tìm clip Public Domain hoặc CC0 cho ba shot của storyboard (S06, S07, S24) | None | 🟡 | ✅ Done (2026-11-19) |
 | EPIC-012D (hàng thô) | Video thử dài đầu tiên kèm Shorts cắt từ nó; đo giờ (A28) | EPIC-012B, EPIC-012C | 🔴 | 🔵 Planned |
 
 ## 4. Phase exit criteria
@@ -41,3 +42,4 @@ Tạo kênh, tài khoản, đăng bài, chi tiền (cần duyệt riêng); sản
 
 ## Notes (newest first)
 - **2026-11-13** — Owner duyệt Gate 2 (D-092); lập epic; bắt đầu spike nguồn hình.
+- **2026-11-19** — Mở EPIC-012E (clip cho storyboard) theo ghi chú duyệt của owner; ba cải tiến vidkit đi qua [PRO-006](../../proposal/PRO-006.md).

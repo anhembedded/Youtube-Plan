@@ -121,3 +121,13 @@ Mỗi mục owner nói một trong: **duyệt** (kèm dòng điều kiện đọ
 | Wayne Morse (S39, B24) | `File:Wayne Morse.png` trên Wikimedia Commons (bản quét HathiTrust của danh bạ Quốc hội; thẻ phạm vi công cộng vì là tác phẩm của công chức liên bang) | Chỉ thấy qua một trang sao chép; trang gốc trên Commons không đọc được (kết nối bị từ chối, 2026-11-19), nên chưa xác minh | Mở trang gốc, ghi giấy phép, tác giả, kích thước; chỉ tải sau khi Owner đồng ý |
 | Ernest Gruening (B24) | `File:Senator Ernest Gruening (D-AK).jpg` (ảnh của Warren K. Leffler, 5/1/1959, bộ sưu tập U.S. News & World Report ở Thư viện Quốc hội: "không có hạn chế bản quyền đã biết") | Như trên, chưa xác minh ở trang gốc | Như trên |
 
+### Ứng viên clip cho S06, S07, S24 (EPIC-012E, 2026-11-19, chưa tải, chưa duyệt)
+
+Đọc từ hồ sơ trên Internet Archive và danh mục của Cục Lưu trữ Quốc gia (NARA); chưa tải file nào, chưa xem nội dung ngoài mô tả và danh sách cảnh quay của NARA.
+
+| Shot | Ứng viên | Giấy phép đọc được | Nội dung | Vấn đề |
+| :--- | :--- | :--- | :--- | :--- |
+| S24 (Owner loại, 2026-11-19) | `428-NPC-35606` "Shore bombardment from USS Henderson (DD-785)", quay 25/8/1965; [NARA naId 84581](https://catalog.archives.gov/id/84581), bản sao [Internet Archive](https://archive.org/details/428-npc-35606); MP4 181.814.592 byte (khoảng 173 MiB), 667 giây, 655×480 | NARA: quyền truy cập "Unrestricted"; quyền sử dụng "Undetermined" (chưa xác định). Internet Archive không ghi giấy phép. Mã lưu trữ 428-NPC thuộc nhóm hồ sơ 428 của Hải quân (suy luận từ mã, chưa kiểm) | Danh sách cảnh quay NARA: pháo 5 inch bắn vào bờ biển Việt Nam, trời sương mù và nhiều mây, có cảnh đạn vỏ rơi (cảnh 6 đến 15) | Quay ban ngày và năm 1965, không phải đêm 4/8/1964; "Undetermined" là giấy phép chưa rõ: dừng và hỏi owner (xem EPIC-012E). Owner chọn không dùng clip này, dùng chớp pháo (2026-11-19) |
+| S07, S24 | `gov.dod.dimoc.24841` "Greyhounds of the Sea", 1967, Bộ Quốc phòng; [Internet Archive](https://archive.org/details/gov.dod.dimoc.24841) | Internet Archive ghi CC0 1.0 (`publicdomain/zero/1.0`) | Phim về lịch sử tàu khu trục và vũ khí chống ngầm, dài 1.614 giây | Độ phân giải thấp (400×304 hoặc 320×240); chưa biết có cảnh tàu ban đêm hay pháo bắn không (chưa xem) |
+| S06, S07 (Owner chọn ảnh đẩy chậm FX-02, 2026-11-19) | Không tìm thấy ứng viên | | | Đã thử: tìm web; kho FedFlix và usgovfilms trên Internet Archive (từ khóa tàu khu trục, ban đêm, Tonkin, Maddox, Turner Joy, Quảng Bình, Sông Gianh, Hạ Long); hồ sơ NARA theo mã; chưa đọc được: Wikimedia Commons, loc.gov, senate.gov (xem D-144) |
+

@@ -106,7 +106,7 @@ def main():
             return '<figure><video controls preload="metadata" muted src="%s/clips/%s"></video><figcaption>%s</figcaption></figure>' % (rel, esc(name), esc(name))
         if ext == 'pdf':
             return '<figure class="pdf"><a href="%s/images/%s" target="_blank">Mở PDF</a><figcaption>%s</figcaption></figure>' % (rel, esc(name), esc(name))
-        return '<figure><a href="%s/images/%s" target="_blank"><img loading="lazy" src="%s/images/%s" alt=""></a><figcaption>%s</figcaption></figure>' % (rel, esc(name), rel, esc(name), esc(name))
+        return '<figure><a href="%s/images/%s" target="_blank"><img src="%s/images/%s" alt=""></a><figcaption>%s</figcaption></figure>' % (rel, esc(name), rel, esc(name), esc(name))
 
     cards, missing, nmiss_spec = {}, [], 0
     for n in sorted(shots):
@@ -212,6 +212,7 @@ textarea{flex:1;min-width:220px;min-height:36px;background:var(--bg);color:var(-
 </div>
 <script>
 const K='sb-review-'+location.pathname;let st={};
+try{const OLD='tonkin-sb-review-v1';if(!localStorage.getItem(K)&&localStorage.getItem(OLD))localStorage.setItem(K,localStorage.getItem(OLD))}catch(e){}
 try{st=JSON.parse(localStorage.getItem(K)||'{}')}catch(e){}
 const save=()=>{try{localStorage.setItem(K,JSON.stringify(st))}catch(e){}stat()};
 function stat(){const v=Object.values(st);document.getElementById('stat').textContent='Duyệt '+v.filter(x=>x.v==='ok').length+' · Cần sửa '+v.filter(x=>x.v==='fix').length+' · Hỏi lại '+v.filter(x=>x.v==='q').length+' / @@N@@'}
