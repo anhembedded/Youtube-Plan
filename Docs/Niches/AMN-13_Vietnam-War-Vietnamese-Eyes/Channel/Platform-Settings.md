@@ -86,25 +86,25 @@ https://www.youtube.com/@WhereTheyStood
 
 Thiết lập thông điệp chào mừng và 3 quy tắc ứng xử hiển thị cho người xem trước khi họ bình luận lần đầu tiên, đảm bảo giữ vững không gian thảo luận lịch sử văn minh, học thuật và tôn trọng sự hy sinh của con người:
 
-### 3.1. Welcome message (Thông điệp chào mừng — Tối đa 500 ký tự)
+### 3.1. Welcome message (Thông điệp chào mừng — Giới hạn YouTube tối đa 85 ký tự)
 
 ```text
-Welcome to Where They Stood. We explore the Vietnam War through declassified archives and the human lives who lived it. We welcome open, critical, and respectful discussion grounded in historical records.
+Welcome. Explore Vietnam War history with respect & evidence.
 ```
 
-### 3.2. Your guidelines (3 Quy tắc cộng đồng chuẩn quốc tế)
+### 3.2. Your guidelines (3 Quy tắc cộng đồng — Giới hạn YouTube tối đa 60 ký tự mỗi dòng)
 
-1. **Quy tắc 1 (Tranh luận văn minh & Không công kích cá nhân):**
+1. **Quy tắc 1 (Văn minh, không công kích cá nhân — 54/60 ký tự):**
 ```text
-Keep discussions civil. Disagreements on historical interpretations are welcome, but personal attacks, hate speech, harassment, and modern partisan mudslinging will be removed.
+Keep it civil. No hate speech, harassment, or insults.
 ```
 
-2. **Quy tắc 2 (Dựa trên bằng chứng & Hồ sơ lịch sử):**
+2. **Quy tắc 2 (Dựa trên bằng chứng & tư liệu lịch sử — 52/60 ký tự):**
 ```text
-Ground claims in evidence. When disputing a fact, cite primary archives, official documents, or verified historical scholarship rather than speculation or propaganda.
+Back up claims with historical sources and evidence.
 ```
 
-3. **Quy tắc 3 (Tôn trọng trải nghiệm & Mất mát con người):**
+3. **Quy tắc 3 (Tôn trọng mất mát và con người — 50/60 ký tự):**
 ```text
-Respect human experience. This channel documents wartime reality and real human sacrifice. Mockery of casualties, veterans, or civilians will not be tolerated.
+Respect human sacrifice. No mockery of casualties.
 ```
