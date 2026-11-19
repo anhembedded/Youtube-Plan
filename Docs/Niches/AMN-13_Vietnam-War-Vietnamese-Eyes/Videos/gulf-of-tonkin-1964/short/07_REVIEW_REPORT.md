@@ -5,7 +5,7 @@
 - **Ngách:** AMN-13 (Where They Stood: Vietnam War)
 - **Ngày lập:** 2026-11-19
 - **Cổng chất lượng:** `QG-7` (thẩm tra gói tiền kỳ trước 🔴 **HUMAN GATE 2**)
-- **Kết luận:** 🟡 **REVISE** (vòng 4: các Major của vòng 3 đã sửa theo quyết định Owner, chờ thẩm tra lại, xem §7; vòng 3, phản biện độc lập: còn 1 lỗi gốc chưa sửa thật và 3 Major mới, xem §6; vòng 2: 4 Major đã sửa hoặc đã kiểm, nhưng người sửa và người kiểm lại là cùng một phiên và `ERR-03` chờ Owner xác nhận; chưa trình HG-2)
+- **Kết luận:** 🟡 **REVISE** (vòng 5, phản biện độc lập thứ ba: 0 Critical, 7 Major mới N1 đến N7, xem §8; vòng 4: các Major của vòng 3 đã sửa theo quyết định Owner, chờ thẩm tra lại, xem §7; vòng 3, phản biện độc lập: còn 1 lỗi gốc chưa sửa thật và 3 Major mới, xem §6; vòng 2: 4 Major đã sửa hoặc đã kiểm, nhưng người sửa và người kiểm lại là cùng một phiên và `ERR-03` chờ Owner xác nhận; chưa trình HG-2)
 - **Phạm vi và giới hạn của phiên này:** đọc `03`, `04`, `05`, `05b`, `06`, `06b`, `Facts.md` (F-10, F-17, F-24, F-29, F-39 đến F-41), `Image-Rights-List.md`, `Sources.md` (SRC-421), `owner_review/level_6.md`; xem 4 khung xem trước (S01, S07, S09, S12). Chạy `storyboard_html.py --format short --lang en`: 13 shot, 0 tệp thiếu; `check_narration.py`: 2 dòng REVIEW (xem §1 vai 2); `strip_voice_tags.py --check`: 0 tag; `check_docs.py`: OK. **Chưa xem được** bản dựng có tiếng (chưa có giọng, chưa có `.mp4`), nên chuỗi *Voice → Timing* chưa kiểm được. **Chưa mở lại** tệp PDF Hanyok: các câu trích dựa vào bảng kiểm từng chữ của kịch bản §3, `Facts.md` và chữ đọc được trên khung S11/S12. Phiên này không viết kịch bản hay storyboard, nên đứng ngoài tác phẩm.
 
 ---
@@ -145,3 +145,27 @@ Owner quyết (chat): 1 sửa B05; 2 đổi thẻ S08 theo câu; 3 xác nhận D
 | mới | S09: bỏ khẳng định "Where the translation is sent" (nay `Where the NSA version arrived`); S10: bỏ `AUGUST 5` hiện hai lần (tiêu đề bản đồ nay `The Vietnamese coast`) | 🟢 Đã sửa |
 
 Còn mở trước HG-2: thẩm tra lại độc lập `ERR-01`, `04`, `15`, `16` và các khung mới; đo nhịp với giọng AI.
+
+---
+
+## 8. Vòng 5: phản biện độc lập thứ ba (2026-11-19): 🟡 REVISE, 0 Critical
+
+Phiên mới đối chiếu PDF Hanyok (tr. 207 đến 211), `scenes.json`, 13 khung và trang HTML. **Đã đúng:** B05 câu 2 ("another" khớp Hanyok tr. 210, R38 là "San Miguel's original translation"), thẻ S08 (Hanyok tr. 211), S04 tiêu đề và nhãn, nhãn S07, S09, S10; D-148: bằng chứng đúng nhưng kết luận vượt bằng chứng (Owner đã nhận rủi ro). **Đính chính báo cáo này:** `ERR-13` và `ERR-18` ở §7 ghi "đã sửa" là quá lời (N3, N4).
+
+| Mã | Mức | Vị trí | Mô tả | Sửa đề xuất |
+| :---: | :---: | :--- | :--- | :--- |
+| N1 | Major | S03, S04 | Phụ đề bản đồ "It overhears a message from the **Gulf**" và đường nối xuất phát sát chấm tàu: ngụ ý bản tin phát từ gần tàu (Hanyok tr. 209: người gửi chưa chắc, có lẽ ở Hải Phòng); tiêu đề `A U.S. station listens in` hiện từ 0:07 khi lời còn nói về khu trục hạm; khung S03 trên trang Owner là khung cũ | Bỏ "from the Gulf" hoặc "a Vietnamese radio message"; tiêu đề chỉ hiện từ S04; đường nối không bắt đầu ở chấm tàu |
+| N2 | Major | S11a, S11b | Ô tô `unknown` cắt đôi chữ ("unkno\|wn"); ô T162-64 cắt ngang dòng "NSA Archives file of that site's 1964 translations" | Chỉnh tọa độ ô (VA-05b x≈535 đến 800, y≈700 đến 765; ô 2 thêm một dòng) |
+| N3 | Major | S05, S11a | Phụ đề (y≈1447) đè chữ trang Hanyok; S05 lộ đoạn "two ships" của Moïse sớm, chữ cụt mép, 40% khung trống | Cắt chặt S05 và S11a còn khối R38 và câu "unknown" |
+| N4 | Major | SC-2, SC-3 | Đổi trang và đường nối vẫn dùng giây cố định (khớp SRT giả, không khớp giọng thật): thẻ S08 có thể đè "two ships" | Neo bằng `say` hoặc dựng lại sau khi có giọng |
+| N5 | Major | B04, B05 | Tính cả quãng nghỉ: B04 ≈13,5 s trong cửa sổ 13 s; B05 ≈19,3 đến 20 s trong 19 s; số từ B02 và B05 trong bảng lệch 1 so với đếm lại (tổng 149 đúng); ghi chú "18,5 s" bỏ quãng nghỉ | Thử giọng rồi dùng thứ tự cắt (§5 kịch bản) |
+| N6 | Major | Sổ quyền ảnh | Dòng 112 ghi "không thấy chất liệu bên thứ ba" trong khi D-148 §4 nêu Moïse và Johnson ngay trong `VA-05b` | Sửa dòng; cắt chặt S05 và S11a (cùng N3) |
+| N7 | Major | Trang Owner xem | S01, S02, S03, S13 chưa dựng lại (phụ đề y≈1696, S03 sai chữ); §3.5 nói S04, S08, S10 chưa dựng lại (đã dựng); chữ mô tả shot trong HTML là bảng §2 cũ; thumbnail `VA-65` cũ cạnh S03 và S10; 5 giây đầu S09 không có khung | Dựng lại, cập nhật §2 theo §3.5, sinh lại trang |
+| N8, N14 | Minor | Bản đồ | Địa hình và đường đồng mức độ sâu là nhiễu thuật toán (`map_relief.py`, seed 1964), không phải DEM thật, nhưng chú thích "Natural Earth"; chấm Philippines ở 17°N (San Miguel thật ≈15°N) | Owner biết; chú thích "relief is illustrative" |
+| N9 | Minor | Bản đồ | Chữ `SCHEMATIC` ở y≈1733, vùng UI che | Dời lên y≈1460 |
+| N10 | Minor | B04 | "doubts about **the attack**" không có tiền ngữ trong lời | Cân nhắc |
+| N11 | Minor | B05 câu 4 | Câu lấy từ Hanyok tr. 210 nhưng hình là tr. 208, ô "conjecture" vẫn sáng | Thêm "p. 210" vào thẻ nguồn |
+| N12 | Minor | Tài liệu | Không có bản 0.4 và ghi duyệt lại cho B05 câu 2 và thẻ S08; B03 Audio Cue tự mâu thuẫn; Kit-script còn "dashed" và "card for the missing original"; storyboard §3.3 và §3.5 lệch `scenes.json`; 05b thiếu nghỉ 0,5 s ở §3 | Đồng bộ |
+| N13 | Minor | Short | Chưa có câu đặt người Việt vào cảnh (PB-13, PB-20): chỉ "Vietnamese radio message", "two comrades" | Owner xác nhận chủ ý |
+
+**Owner còn phải quyết:** (1) bỏ "from the Gulf", tiêu đề S03 chỉ hiện từ S04; (2) cắt S05 và S11a còn khối R38 và "unknown"; nguồn thứ hai cho D-148 (D-113) hay chấp nhận; (3) tên chính thức: "Two Readings, One **Report**" xung đột với thẻ "two separate reports"; (4) giữ hay bỏ dòng "NSA = …" ở S08; (5) bản đồ: chấp nhận địa hình mô phỏng hay chuyển kiểu phẳng; (6) xác nhận gói giọng, cách xử lý nếu B04 và B05 vượt cửa sổ; (7) các lựa chọn biên tập ("may have combined", "The next day", "Both readings remain", PB-20); (8) duyệt lại khung lần cuối sau sửa.
