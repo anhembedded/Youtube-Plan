@@ -73,7 +73,7 @@
 - **Cập nhật 2026-11-19 (vòng sửa 1):** `ERR-01`, `02`, `04` đã sửa nhưng **chưa được thẩm tra lại** và `ERR-01`, `02`, `07`, `08`, `10` đổi lời đọc đã duyệt ở Tầng 5 nên Owner phải duyệt lại. `ERR-03` đã kiểm trên PDF sau khi cài `pypdfium2` (Owner cho phép) và `ERR-09` đã cắt lại `VA-68`.
 - **Sau khi sửa:** thẩm tra lại `ERR-01` đến `ERR-04` (và các Minor đã đóng) bằng một lượt đọc mới, ghi trạng thái 🟢 Đã sửa vào bảng trên.
 - **Người ký duyệt báo cáo:** phiên phản biện độc lập (Claude, 2026-11-19). Phiên này **không** ký thay Owner.
-- **Owner HG-2:** ⚪ chưa trình.
+- **Owner HG-2:** 🟢 đã ký 2026-11-19 (xem §10).
 
 ---
 
@@ -200,4 +200,4 @@ Còn mở: thẩm tra lại độc lập các khung mới; N8 đến N13 (Minor,
 - Kịch bản bản 0.3 (đã duyệt), kế hoạch giọng `05b`, storyboard 3.1 và trang xem duyệt `06_VISUAL_STORYBOARD_review.html`, thiết kế âm thanh `06b`, báo cáo này.
 - Quyết định: [D-148](../../../../../Decisions/D-148_amn13-hanyok-pages-us-government-work.md) (ba trang Hanyok; Owner đã xác nhận).
 - Việc để lúc dựng và có giọng: nhịp và thời lượng (B03 đến B06, tổng ≤ 75 giây), phụ đề và nhãn trong vùng an toàn, khung chốt dựng lại, tô chữ theo lời, nghỉ 0,5 giây ở B04, thử giọng B01 và B03 trước, nguồn thứ hai cho D-148 nếu có.
-- **Owner ký HG-2:** ⚪ chưa ký.
+- **Owner ký HG-2:** 🟢 Nathan Tran, chat 2026-11-19: *"ký HG-2, Nathan Tran"* (dịch: sign HG-2, Nathan Tran). Từ lúc này được tạo giọng AI và dựng; việc "chờ dựng" và "chờ giọng" ở trên làm ở Tầng 8.
