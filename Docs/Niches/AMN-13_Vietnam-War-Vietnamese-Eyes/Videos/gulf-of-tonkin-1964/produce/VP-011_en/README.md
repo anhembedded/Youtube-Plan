@@ -3,3 +3,6 @@
 Made by `video-new`. Check: `python3 -m vidkit video-check <this folder>`; build: `python3 -m vidkit video-make <this folder>` (from `tools/vidkit`). Guide: `tools/vidkit/docs/TUTORIAL.md`.
 
 TODO: write `scenes.json` (or share the scenes of another project with `inputs.scenes`), make the voice and the subtitles, then build.
+
+## Giọng AI
+Sáu tệp giọng `SC-1.mp3` đến `SC-6.mp3` nằm ở [`voice/`](voice/README.md) (có bảng index: tệp gốc, giờ tạo, độ dài thật). Chưa ghép và chưa gắn vào `project.json` (`inputs.voice` vẫn là giọng giả).
