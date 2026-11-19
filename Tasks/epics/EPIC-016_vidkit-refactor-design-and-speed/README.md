@@ -47,7 +47,7 @@ Thứ tự làm là thứ tự chữ cái, trừ khi cột phụ thuộc nói kh
 | [EPIC-016F](completed/EPIC-016F_parallel-render-inside-contracts.md) | Dựng song song nằm trong hợp đồng và chuyển khung rẻ hơn (`PRB-5`, `PRB-16`) | EPIC-016A, EPIC-016E | 🔴 | ✅ Done (2026-11-19) |
 | [EPIC-016G](completed/EPIC-016G_layer-contract-and-theme-strategies.md) | Hợp đồng `Layer` chặt; kiểu thẻ chọn ở nơi nối dây, không rẽ nhánh theo chuỗi (`PRB-9`) | EPIC-016E | 🟡 | ✅ Done (2026-11-19) |
 | [EPIC-016H](completed/EPIC-016H_cache-static-content.md) | Nội dung đứng yên chỉ vẽ một lần: thẻ, vùng sáng, mốc thời gian, phụ đề (`PRB-14`) | EPIC-016A, EPIC-016E | 🟡 | ✅ Done (2026-11-19) |
-| [EPIC-016I](incomplete/EPIC-016I_one-reference-sampler.md) | Một hình chuẩn trên mọi máy; lấy mẫu rẻ hơn; phim tư liệu không làm bẩn bộ đệm (`PRB-10`, `PRB-13`, `PRB-15`) | EPIC-016A | 🔴 | 🔵 Planned |
+| [EPIC-016I](completed/EPIC-016I_one-reference-sampler.md) | Một hình chuẩn trên mọi máy; lấy mẫu rẻ hơn; phim tư liệu không làm bẩn bộ đệm (`PRB-10`, `PRB-13`, `PRB-15`) | EPIC-016A | 🔴 | ✅ Done (2026-11-19) |
 | [EPIC-016J](incomplete/EPIC-016J_draft-render-size.md) | Bản nháp dựng ở khổ nhỏ theo yêu cầu (`PRB-13`) | EPIC-016A, EPIC-016C | 🟢 | 🔵 Planned |
 | [EPIC-016K](incomplete/EPIC-016K_review-in-one-decode-pass.md) | Hậu kiểm trong một đến hai lượt giải mã (`PRB-17`) | EPIC-016A | 🟡 | 🔵 Planned |
 | [EPIC-016L](incomplete/EPIC-016L_one-build-path.md) | Một đường dựng, một khái niệm ngách; bỏ mã không còn dùng (`PRB-8`) | EPIC-016C, EPIC-016D | 🟡 | 🔵 Planned |

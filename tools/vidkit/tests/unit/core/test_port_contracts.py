@@ -4,7 +4,7 @@ from tests.contracts import check_samples, concrete_subclasses
 from PIL import Image
 
 from tests.contracts import check_samples, concrete_subclasses
-from vidkit.core import (Canvas, CanvasFactory, Crop, CvFrameBlender, CvLanczosSampler, Easing, FrameBlender, ImagePatch, ImageSampler,
+from vidkit.core import (Canvas, CanvasFactory, Crop, CvCubicSampler, CvFrameBlender, CvLanczos4Sampler, Easing, FrameBlender, ImagePatch, ImageSampler,
                          Interpolator, LinearEasing, LinearInterpolator, PaddedLanczosSampler,
                          PillowCanvas, PillowCanvasFactory, PillowFrameBlender, Picture, SmoothStep, SpringEasing)
 
@@ -52,7 +52,7 @@ class TestEveryFrameBlender(unittest.TestCase):
 
 
 class TestEveryImageSampler(unittest.TestCase):
-    SAMPLES = {PaddedLanczosSampler: PaddedLanczosSampler, CvLanczosSampler: CvLanczosSampler}
+    SAMPLES = {PaddedLanczosSampler: PaddedLanczosSampler, CvCubicSampler: CvCubicSampler, CvLanczos4Sampler: CvLanczos4Sampler}
 
     def test_every_image_sampler_satisfies_the_contract(self):
         """VK-47, VK-07, VK-01: draws crop into frame, lays on backdrop, fills outside with backdrop, deterministic."""

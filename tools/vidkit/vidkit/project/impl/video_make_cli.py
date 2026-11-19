@@ -20,6 +20,7 @@ from .console_reporter import ConsoleReporter
 from .encoder_choice import add_encoder_argument
 from .file_project_checker import FileProjectChecker
 from .json_build_manifest import JsonBuildManifest
+from .render_adapters import make_sampler
 from .json_niche_pack_loader import JsonNichePackLoader
 from .json_project_loader import JsonProjectLoader
 from .render_adapters import add_acceleration_argument
@@ -116,7 +117,8 @@ def _review_and_record(project, repo: Path, options: MakeOptions, pack, watch: M
     rev = reviewer or StandardVideoReviewer(FallbackProbe(FfprobeProbe(), FfmpegInfoProbe()), JsonNichePackLoader(repo), FfmpegMeter(), FfmpegFrameGrabber(), SrtReader(), ConsoleReporter(), find_repo_root)
     res = rev.review(review_opts)
     man = manifest or JsonBuildManifest(repo, SystemClock())
-    path = man.write(project, video, res.facts, res.levels, res.rows)
+    sampler_name = type(make_sampler(options.accel, quality=options.quality)).__name__
+    path = man.write(project, video, res.facts, res.levels, res.rows, sampler=sampler_name)
     print(f"wrote {path}")
     return res.exit_code
 
@@ -189,7 +191,8 @@ class StandardMakeCommand(MakeCommand):
         self._reporter.info(f"review checks completed in {watch.seconds() - t4:.2f} s")
         self._step(5, "manifest")
         t5 = watch.seconds()
-        path = manifest.write(project, video, res.facts, res.levels, res.rows)
+        sampler_name = type(make_sampler(options.accel, quality=options.quality)).__name__
+        path = manifest.write(project, video, res.facts, res.levels, res.rows, sampler=sampler_name)
         self._reporter.info(f"wrote {path} in {watch.seconds() - t5:.2f} s")
         self._reporter.info(f"video-make total: {watch.seconds() - t_start:.2f} s")
         return res.exit_code

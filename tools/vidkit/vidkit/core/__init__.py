@@ -17,7 +17,7 @@ from .contracts.text import TextRenderer
 from .contracts.transform import Transform
 from .impl.affine import Affine
 from .impl.cv_frame_blender import CvFrameBlender
-from .impl.cv_lanczos_sampler import CvLanczosSampler
+from .impl.cv_lanczos_sampler import CvCubicSampler, CvLanczos4Sampler
 from .impl.dict_registry import DictRegistry
 from .impl.easings import LinearEasing, SmoothStep, SpringEasing
 from .impl.fixed_point_crop_path import FixedPointCropPath
@@ -40,5 +40,5 @@ from .models.span import Span
 from .models.text import TextShadow, TextStyle
 from .models.types import Colour, Composition, Frame, MediaFacts, Picture, Theme
 
-__all__ = ["Affine", "CvFrameBlender", "CvLanczosSampler", "Effect", "FONT_ROLES", "PaddedLanczosSampler", "Camera", "CameraFactory", "CropPath", "CropPlanner", "FixedPointCropPath", "FocusCropPlanner", "HermiteCropPath", "ImageCamera", "ImagePatch", "ImageSampler", "PlannedCameraFactory", "DictRegistry", "Easing", "FootageClip", "FootageSource", "FrameBlender", "Interpolator", "LinearEasing", "LinearInterpolator", "PillowFrameBlender", "Registry", "RoleFontSource", "Loudness", "SoundCue", "SoundMixer", "SmoothStep", "SpringEasing", "CameraBox", "CameraKey", "Canvas", "CanvasFactory", "Crop", "CropKey", "Rect", "Span", "TextShadow", "TextStyle", "Colour", "Composition", "Ctx", "FontSource", "Frame", "MediaFacts", "Picture", "PillowCanvas", "PillowCanvasFactory",
+__all__ = ["Affine", "CvCubicSampler", "CvFrameBlender", "CvLanczos4Sampler", "Effect", "FONT_ROLES", "PaddedLanczosSampler", "Camera", "CameraFactory", "CropPath", "CropPlanner", "FixedPointCropPath", "FocusCropPlanner", "HermiteCropPath", "ImageCamera", "ImagePatch", "ImageSampler", "PlannedCameraFactory", "DictRegistry", "Easing", "FootageClip", "FootageSource", "FrameBlender", "Interpolator", "LinearEasing", "LinearInterpolator", "PillowFrameBlender", "Registry", "RoleFontSource", "Loudness", "SoundCue", "SoundMixer", "SmoothStep", "SpringEasing", "CameraBox", "CameraKey", "Canvas", "CanvasFactory", "Crop", "CropKey", "Rect", "Span", "TextShadow", "TextStyle", "Colour", "Composition", "Ctx", "FontSource", "Frame", "MediaFacts", "Picture", "PillowCanvas", "PillowCanvasFactory",
            "PillowTextRenderer", "Reporter", "TextRenderer", "Theme", "Transform", "VidkitError", "MapSource"]

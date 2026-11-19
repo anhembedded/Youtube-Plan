@@ -6,7 +6,7 @@
 
 ## At a glance
 - **Việc:** từ kịch bản, giọng, phụ đề, ảnh và tiếng động của một video, một lệnh `video-make` kiểm đầu vào, làm phụ đề nếu cũ, dựng video, kiểm chất lượng và ghi manifest.
-- **Cần có:** Python 3.12 trở lên, Pillow, ffmpeg và ffprobe trên PATH, font Be Vietnam Pro trong `Docs/Resources/Fonts` (hoặc font của ngách).
+- **Cần có:** Python 3.12 trở lên, Pillow, OpenCV + NumPy (bắt buộc cho `--quality final`, D-146), ffmpeg và ffprobe trên PATH, font Be Vietnam Pro trong `Docs/Resources/Fonts` (hoặc font của ngách).
 - **Đã kiểm:** Linux, một video (video 07, hai ngôn ngữ). Windows và CI chưa chạy.
 - **Giới hạn:** `scenes.json` viết tay (chưa có công cụ sinh); chữ trên hình của bản tiếng Việt phải tự cung cấp qua `$lang`; chưa có bộ nhớ đệm nên mỗi lần dựng 72 giây mất khoảng 5 đến 6 phút (4 nhân).
 - **Tiếp theo:** thêm bước nào cần thì ghi ở [SPEC](SPEC.md).
@@ -46,7 +46,7 @@ python3 -m vidkit video-make   <thư mục video>/produce/VP-001_en   # cả quy
 | `fx-demos` | dựng clip mẫu từng hiệu ứng có tiếng động | xem [danh mục hiệu ứng](fx/README.md) |
 | `--workers N` | số tiến trình dựng | mặc định số nhân trừ một |
 | `--encoder <auto\|cpu\|nvenc\|amf\|qsv>` | chọn bộ mã hóa H.264 (EPIC-014D, D-116) | mặc định `auto`: thử mã hóa 1 khung nhỏ phần cứng khả dụng (`nvenc`, `amf`, `qsv`), an toàn tự lùi về `libx264` (CPU) trên Linux hoặc máy không có card rời; `--encoder cpu` ép chạy CPU đối chiếu ảnh vàng |
-| `--accel <auto\|fast\|pillow>` | chọn bộ tăng tốc đồ họa (EPIC-014E, D-116) | mặc định `auto`: dùng bộ lấy mẫu Lanczos4 và trộn ảnh RGBA tăng tốc bằng OpenCV / NumPy (nhanh gấp ~3 đến 3,5 lần) nếu có thư viện; an toàn tự động lùi về `Pillow` tiêu chuẩn nếu môi trường không có OpenCV (Linux tối giản, CI); `--accel pillow` ép chạy thuần Pillow khi cần kiểm tra đối chiếu |
+| `--accel <auto\|fast\|pillow>` | chọn bộ tăng tốc đồ họa (EPIC-014E, EPIC-016I, D-116, D-146) | mặc định `auto`: dùng bộ lấy mẫu chuẩn `CvCubicSampler` (`cv2.INTER_CUBIC`) và trộn ảnh OpenCV nếu có thư viện; ở `--quality final`, luôn bắt buộc dùng `CvCubicSampler` (báo lỗi nếu thiếu `opencv-python`) bất kể `--accel`; ở `--quality sample`, `--accel pillow` ép chạy thuần Pillow và `auto` tự lùi về Pillow nếu thiếu OpenCV |
 
 ## 3. Một video gồm gì
 ```

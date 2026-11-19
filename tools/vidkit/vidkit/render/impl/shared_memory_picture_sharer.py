@@ -44,7 +44,7 @@ def restore_picture(shm_name: str, mode: str, size: tuple[int, int], backdrop: t
     if opaque and mode == "RGBA":
         try:
             import numpy as np
-            arr = np.frombuffer(raw_bytes, dtype=np.uint8).reshape((size[1], size[0], 4))
+            arr = np.frombuffer(raw_bytes, dtype=np.uint8, count=size[0] * size[1] * 4).reshape((size[1], size[0], 4))
         except ImportError:
             pass
     return Picture(img, backdrop, array=arr)

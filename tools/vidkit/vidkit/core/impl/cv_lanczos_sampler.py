@@ -18,23 +18,26 @@ from ..models.patch import ImagePatch
 from ..models.types import Frame, Picture
 from .padded_lanczos_sampler import MAX_REDUCE, PaddedLanczosSampler
 
-__all__ = ["CvLanczosSampler"]
+__all__ = ["CvCubicSampler", "CvLanczos4Sampler"]
 
 
-class CvLanczosSampler(ImageSampler):
-    """OpenCV `warpAffine` with pre-reduction for wide views and SIMD `cv2.INTER_CUBIC` (or `cv2.INTER_LANCZOS4` when `fast=False`) plus constant border of backdrop colour.
-    Fast vectorised crop sampling with pure Pillow fallback when OpenCV is missing (EPIC-014E, D-116).
+class CvCubicSampler(ImageSampler):
+    """OpenCV `warpAffine` with pre-reduction for wide views and SIMD `cv2.INTER_CUBIC` plus constant border of backdrop colour.
+    Reference sampler per D-146 (EPIC-014E, EPIC-016I), with pure Pillow fallback when OpenCV is missing.
 
     >>> pic = Picture(Image.new("RGBA", (40, 40), (200, 0, 0, 255)), (9, 8, 7))
-    >>> frame = CvLanczosSampler().sample(pic, Crop(-20, -20, 80), (40, 40))
+    >>> frame = CvCubicSampler().sample(pic, Crop(-20, -20, 80), (40, 40))
     >>> (frame.getpixel((0, 0)), frame.getpixel((20, 20)))
     ((9, 8, 7, 255), (200, 0, 0, 255))
     """
 
-    def __init__(self, max_cached: int = 16, fast: bool = True) -> None:
+    interpolation_name = "cv2.INTER_CUBIC"
+    _fast = True
+
+    def __init__(self, max_cached: int = 16) -> None:
         if max_cached < 1:
             raise ValueError("the sampler cache must hold at least one copy")
-        self._max, self._fast = max_cached, fast
+        self._max = max_cached
         self._cache: OrderedDict[tuple, tuple[Picture, object]] = OrderedDict()
         self._fallback = PaddedLanczosSampler(max_cached) if cv2 is None or np is None else None
 
@@ -99,3 +102,14 @@ class CvLanczosSampler(ImageSampler):
 
     def sample_uncached(self, picture: Picture, crop: Crop, frame_size: tuple[int, int]) -> ImagePatch:
         return self._sample_with(picture, crop, frame_size, cache=False)
+
+
+class CvLanczos4Sampler(CvCubicSampler):
+    """OpenCV `warpAffine` with `cv2.INTER_LANCZOS4` interpolation and backdrop constant border.
+
+    >>> CvLanczos4Sampler.interpolation_name
+    'cv2.INTER_LANCZOS4'
+    """
+
+    interpolation_name = "cv2.INTER_LANCZOS4"
+    _fast = False

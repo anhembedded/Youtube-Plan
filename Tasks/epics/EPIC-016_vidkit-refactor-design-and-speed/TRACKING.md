@@ -59,7 +59,7 @@ gantt
 | [EPIC-016F](completed/EPIC-016F_parallel-render-inside-contracts.md) | Dựng song song trong hợp đồng, chuyển khung rẻ hơn | `main` | 🔴 | ✅ Done | 2026-11-19 |
 | [EPIC-016G](completed/EPIC-016G_layer-contract-and-theme-strategies.md) | Hợp đồng `Layer` chặt; kiểu thẻ chọn ở nơi nối dây | `main` | 🟡 | ✅ Done | 2026-11-19 |
 | [EPIC-016H](completed/EPIC-016H_cache-static-content.md) | Nội dung đứng yên chỉ vẽ một lần | `main` | 🟡 | ✅ Done | 2026-11-19 |
-| [EPIC-016I](incomplete/EPIC-016I_one-reference-sampler.md) | Một hình chuẩn trên mọi máy; lấy mẫu rẻ hơn | `main` | 🔴 | 🔵 Planned | — |
+| [EPIC-016I](completed/EPIC-016I_one-reference-sampler.md) | Một hình chuẩn trên mọi máy; lấy mẫu rẻ hơn | `main` | 🔴 | ✅ Done | 2026-11-19 |
 | [EPIC-016J](incomplete/EPIC-016J_draft-render-size.md) | Bản nháp dựng ở khổ nhỏ theo yêu cầu | `main` | 🟢 | 🔵 Planned | — |
 | [EPIC-016K](incomplete/EPIC-016K_review-in-one-decode-pass.md) | Hậu kiểm trong một đến hai lượt giải mã | `main` | 🟡 | 🔵 Planned | — |
 | [EPIC-016L](incomplete/EPIC-016L_one-build-path.md) | Một đường dựng; bỏ mã không còn dùng | `main` | 🟡 | 🔵 Planned | — |
@@ -87,5 +87,5 @@ gantt
 | :--- | :--- | :--- | :--- |
 | Owner cho bắt đầu epic | Mọi task | Owner đọc bản soát xét và epic, cho bắt đầu trong chat (2026-11-18) | 🟢 Resolved |
 | Số đo trên máy owner (Ryzen 5 5600G, RTX 3060): owner chạy một lệnh và gửi kết quả | EPIC-016A, EPIC-016N | Owner chạy lệnh đo khi EPIC-016A giao | 🟡 Open |
-| Owner xem khung so sánh và chọn đường lấy mẫu làm hình chuẩn | EPIC-016I | Hỏi khi EPIC-016I có khung so sánh | 🟡 Open |
+| Owner xem khung so sánh và chọn đường lấy mẫu làm hình chuẩn | EPIC-016I | Đã chọn OPT-D (`CvCubicSampler`, D-146, 2026-11-19) | 🟢 Resolved |
 | Các phiên làm video và EPIC-013H cùng sửa `tools/vidkit/` | Mọi task | Commit nhỏ, `git pull --rebase` trước khi đẩy; không đổi lệnh và tệp dự án hiện có | 🟡 Open |

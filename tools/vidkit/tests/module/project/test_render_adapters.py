@@ -3,7 +3,7 @@ import argparse
 import unittest
 from unittest.mock import patch
 
-from vidkit.core import CvFrameBlender, CvLanczosSampler, PaddedLanczosSampler, PillowFrameBlender
+from vidkit.core import CvCubicSampler, CvFrameBlender, PaddedLanczosSampler, PillowFrameBlender, VidkitError
 from vidkit.project.impl.render_adapters import (
     add_acceleration_argument,
     has_opencv,
@@ -40,7 +40,23 @@ class TestRenderAdapters(unittest.TestCase):
     def test_make_sampler_picks_cv_when_available(self):
         with patch("vidkit.project.impl.render_adapters.has_opencv", return_value=True):
             sampler = make_sampler("auto")
-            self.assertIsInstance(sampler, CvLanczosSampler)
+            self.assertIsInstance(sampler, CvCubicSampler)
+
+    def test_final_quality_always_uses_reference_sampler(self):
+        with patch("vidkit.project.impl.render_adapters.has_opencv", return_value=True):
+            for accel in ("auto", "fast", "pillow"):
+                self.assertIsInstance(make_sampler(accel, quality="final"), CvCubicSampler)
+
+    def test_final_quality_raises_when_opencv_missing(self):
+        with patch("vidkit.project.impl.render_adapters.has_opencv", return_value=False):
+            for accel in ("auto", "fast", "pillow"):
+                with self.assertRaises(VidkitError):
+                    make_sampler(accel, quality="final")
+
+    def test_sample_quality_respects_pillow_override_even_with_opencv(self):
+        with patch("vidkit.project.impl.render_adapters.has_opencv", return_value=True):
+            self.assertIsInstance(make_sampler("pillow", quality="sample"), PaddedLanczosSampler)
+            self.assertIsInstance(make_sampler("fast", quality="sample"), CvCubicSampler)
 
     def test_make_sampler_falls_back_to_pillow_when_opencv_missing(self):
         with patch("vidkit.project.impl.render_adapters.has_opencv", return_value=False):

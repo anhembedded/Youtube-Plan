@@ -77,7 +77,7 @@ Nhập `core` (`Ctx`, `Frame`, `VidkitError`), `scene` (`Scene`) và thư viện
 | **Thời gian dựng khung** | ~43,5 s (quy đổi 351 khung) | **7,4 s - 8,3 s** | **7,8 s** |
 | **Thời gian toàn bộ `video-make`** | ~65 s (cả video 72s mất 305 s / 5m 5s) | **10,75 s** (nhanh hơn **~5,9 lần**) | **10,97 s** (nhanh hơn **~5,8 lần**) |
 | **Bộ mã hóa H.264** | `libx264` | `h264_nvenc` (tự động dò tìm 1 khung) | `libx264` (đường lùi an toàn) |
-| **Bộ lấy mẫu & hòa trộn** | Pillow Lanczos + Alpha blend | `CvLanczosSampler` + `CvFrameBlender` | `PaddedLanczosSampler` + `PillowFrameBlender` |
+| **Bộ lấy mẫu & hòa trộn** | Pillow Lanczos + Alpha blend | `CvCubicSampler` + `CvFrameBlender` | `PaddedLanczosSampler` + `PillowFrameBlender` |
 | **Hậu kiểm chất lượng QA** | 16 tiêu chí (AU, VI, MO, TX) | 16/16 ĐẠT, 0 dòng `FLAG` | 16/16 ĐẠT, 0 dòng `FLAG` |
 | **Tờ ghép kiểm định 12 khung** | Tuần tự ffmpeg (~4 s) | `FrameGrabber.grab_many` song song (~1,2 s) | `FrameGrabber.grab_many` song song (~1,2 s) |
 | **Dung lượng tệp `.mp4`** | ~1,2 MB | 1,73 MB | 1,17 MB |

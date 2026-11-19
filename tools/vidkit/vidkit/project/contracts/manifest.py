@@ -21,7 +21,7 @@ class BuildManifest(ABC):
     """
 
     @abstractmethod
-    def write(self, project: VideoProject, video: Path, facts: MediaFacts, levels: Levels, rows: Sequence[CheckRow]) -> Path:
+    def write(self, project: VideoProject, video: Path, facts: MediaFacts, levels: Levels, rows: Sequence[CheckRow], sampler: str | None = None) -> Path:
         """Write `build-manifest.json` in the project folder and return it: schema version, time, the file and a hash of each input, and the file, size, length,
         loudness and hash of the output with the ids of the checks that were not `PASS`. Paths are written with `/`."""
 

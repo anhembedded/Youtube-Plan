@@ -60,3 +60,56 @@ class TestEpic016iSampler(unittest.TestCase):
         c_rgba = PillowCanvas((40, 30), (50, 60, 70))
         c_rgba.composite(ImagePatch(rgba_patch, (0, 0), opaque=True, full_size=(40, 30)), opacity=0.5)
         self.assertEqual(c_rgb.image.tobytes(), c_rgba.image.tobytes())
+
+    def test_cv_sampler_names_match_interpolation_and_manifest_records_sampler(self):
+        import json
+        import tempfile
+        from pathlib import Path
+        from vidkit.core import CvCubicSampler, CvLanczos4Sampler, MediaFacts
+        from vidkit.project import JsonBuildManifest, VideoProject
+        from vidkit.qa import Levels
+
+        self.assertEqual(CvCubicSampler.interpolation_name, "cv2.INTER_CUBIC")
+        self.assertEqual(CvLanczos4Sampler.interpolation_name, "cv2.INTER_LANCZOS4")
+        pic = make_picture(120, 80, rect=(20, 10, 80, 60), colour=(230, 50, 40))
+        cubic_bytes = CvCubicSampler().sample(pic, Crop(10.5, 5.5, 95.0), (180, 120)).tobytes()
+        l4_bytes = CvLanczos4Sampler().sample(pic, Crop(10.5, 5.5, 95.0), (180, 120)).tobytes()
+        self.assertNotEqual(cubic_bytes, l4_bytes)
+
+        with tempfile.TemporaryDirectory() as tmp:
+            repo = Path(tmp)
+            proj_dir = repo / "proj"
+            proj_dir.mkdir()
+            for fname in ("script.md", "voice.mp3", "sub.srt", "scenes.json", "project.json"):
+                (proj_dir / fname).write_text("{}", encoding="utf-8")
+            video = proj_dir / "out.mp4"
+            video.write_bytes(b"mp4")
+            vp = VideoProject(
+                id="VP-TEST",
+                name="test",
+                lang="en",
+                niche="DEMO",
+                folder=proj_dir,
+                script=proj_dir / "script.md",
+                voice=proj_dir / "voice.mp3",
+                subtitles=proj_dir / "sub.srt",
+                scenes=proj_dir / "scenes.json",
+                music=None,
+                width=1080,
+                height=1920,
+                fps=30,
+                output=proj_dir,
+                images=proj_dir,
+                sounds=proj_dir,
+                legacy_segments=None,
+            )
+
+            class _Clock:
+                def now_iso(self) -> str:
+                    return "2026-11-19T00:00:00Z"
+
+            path = JsonBuildManifest(repo, _Clock()).write(
+                vp, video, MediaFacts(90, 160, 30.0, 1.0, 1, 1), Levels(-14.0, 7.0, -1.5), (), sampler="CvCubicSampler"
+            )
+            doc = json.loads(path.read_text(encoding="utf-8"))
+            self.assertEqual(doc["sampler"], "CvCubicSampler")

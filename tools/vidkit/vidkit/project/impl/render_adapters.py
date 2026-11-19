@@ -3,7 +3,7 @@ from __future__ import annotations
 
 import argparse
 
-from vidkit.core import CvFrameBlender, CvLanczosSampler, FrameBlender, ImageSampler, PaddedLanczosSampler, PillowFrameBlender
+from vidkit.core import CvCubicSampler, CvFrameBlender, FrameBlender, ImageSampler, PaddedLanczosSampler, PillowFrameBlender, VidkitError
 
 __all__ = ["ACCEL_CHOICES", "add_acceleration_argument", "has_opencv", "make_blender", "make_sampler"]
 
@@ -35,16 +35,23 @@ def has_opencv() -> bool:
         return False
 
 
-def make_sampler(accel: str = "auto", max_cached: int = 16) -> ImageSampler:
-    """Returns an ImageSampler according to the requested acceleration mode and environment availability.
+def make_sampler(accel: str = "auto", max_cached: int = 16, quality: str = "sample") -> ImageSampler:
+    """Returns an ImageSampler: final quality always uses the reference CvCubicSampler (D-146); sample quality follows accel.
 
     >>> isinstance(make_sampler("pillow"), PaddedLanczosSampler)
     True
     """
+    if quality == "final":
+        if not has_opencv():
+            raise VidkitError(
+                "final quality requires OpenCV (cv2) for the reference sampler CvCubicSampler (D-146)",
+                fix="install opencv-python and numpy, or use --quality sample",
+            )
+        return CvCubicSampler(max_cached=max_cached)
     if accel == "pillow":
         return PaddedLanczosSampler(max_cached=max_cached)
     if has_opencv():
-        return CvLanczosSampler(max_cached=max_cached)
+        return CvCubicSampler(max_cached=max_cached)
     return PaddedLanczosSampler(max_cached=max_cached)
 
 

@@ -64,7 +64,7 @@ class JsonBuildManifest(BuildManifest):
                               fix="keep the inputs of a video inside the repository")
         return resolved.relative_to(self._repo).as_posix()
 
-    def write(self, project: VideoProject, video: Path, facts: MediaFacts, levels: Levels, rows: Sequence[CheckRow]) -> Path:
+    def write(self, project: VideoProject, video: Path, facts: MediaFacts, levels: Levels, rows: Sequence[CheckRow], sampler: str | None = None) -> Path:
         if not Path(video).is_file():
             raise VidkitError("the video to describe does not exist", file=str(video), fix="build the video before writing its manifest")
         data = Path(video).read_bytes()
@@ -73,6 +73,8 @@ class JsonBuildManifest(BuildManifest):
                "output": {"file_name": Path(video).name, "kept_in_repo": False, "size_bytes": len(data), "duration_s": round(facts.duration, 3),
                           "integrated_lufs": levels.integrated, "true_peak_db": levels.peak, "sha256_12": hashlib.sha256(data).hexdigest()[:12]},
                "checks": {"flag": [r.id for r in rows if r.verdict == "FLAG"], "review": [r.id for r in rows if r.verdict == "REVIEW"]}}
+        if sampler is not None:
+            doc["sampler"] = sampler
         path = project.folder / self.NAME
         path.write_text(json.dumps(doc, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
         return path

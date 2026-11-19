@@ -136,7 +136,11 @@ vidkit bench Docs/Niches/AMN-8_Museum-Object-Stories/Videos/dong-son-short-sword
 
 1. **Bỏ `.convert("RGBA")` thừa trong `PaddedLanczosSampler` (Tiêu chí 4):**
    - Đo microbenchmark trên ảnh mẫu `S1_motion-canvas-editor.jpg` (`1600 × 1000` → `1080 × 1920`, `N = 50`): **40.97 ms/lần gọi** khi trả `ImagePatch` RGB đục (`opaque=True`), so với **62.10 ms/lần gọi** khi ép `.convert("RGBA")` (tiết kiệm **~21.14 ms/lần gọi**, **0 bytes sai khác** khi chuyển sang RGBA).
-   - Trên máy Windows này chưa cài `cv2`/`numpy` (`has_opencv() == False`), nên bảng so sánh OpenCV (Tiêu chí 1) và quyết định của owner (Tiêu chí 2) đang chờ chạy trên máy có `opencv-python`.
+   - Sau khi cài `opencv-python 5.1.0.95` + `numpy 2.5.5` (Tiêu chí 1 & D-146):
+     - Ảnh `VA-08_dong-son-miniature-drum-met-2000.284.57.jpg` (`3402 × 2560 → 1080 × 1920`, `N = 50`): Pillow LANCZOS **37.91 ms/lần**, OpenCV `INTER_CUBIC` (`CvCubicSampler`) **14.28 ms/lần** (nhanh gấp 2.65×; lệch `max=42`, `mean=2.29`), OpenCV `INTER_LANCZOS4` (`CvLanczos4Sampler`) **67.38 ms/lần** (chậm hơn Pillow 1.78×; lệch `max=40`, `mean=2.24`).
+     - Ảnh cuộn `VA-01_kangxi-scroll3-1979.5-full-scroll-full-res.jpg` (`56250 × 2858 → 1080 × 1920`, `N = 50`): Pillow LANCZOS **233.48 ms/lần**, OpenCV `INTER_CUBIC` **8.19 ms/lần** (nhanh gấp 28.5×), OpenCV `INTER_LANCZOS4` **21.02 ms/lần**.
+     - `vidkit bench --profile-only --every-k 6` với `CvCubicSampler`: `VP-001_en` giảm từ **120.2 ms/khung** xuống **59.2 ms/khung** (`PanTiltReveal` 24.9 ms, `SplitCompare` 57.2 ms, `ImageLayer` 12.3 ms); `VP-901_en` giảm từ **129.4 ms/khung** xuống **40.5 ms/khung** (`SplitCompare` 23.5 ms, `ImageLayer` 12.9 ms, `PanTiltReveal` 10.9 ms).
+     - Owner chọn **OPT-D** ([D-146](../../../../Docs/Decisions/D-146_vidkit-reference-sampler-opencv-cubic.md)): `CvCubicSampler` (`cv2.INTER_CUBIC`) là bộ lấy mẫu chuẩn cho cả bản nháp lẫn bản cuối.
 2. **`FootageLayer` (FX-17) không làm bẩn `ImageSampler._cache` (Tiêu chí 5):**
    - `FootageLayer` gọi `sampler.sample_uncached(...)` và truyền thẳng khung RGB (hoặc RGBA) vào `Picture` không qua `RGB -> RGBA -> RGB`.
    - Kiểm chứng với 30 khung `1080p → 1080×1920`: `ImageSampler._cache` giữ nguyên kích thước trước đó (`cache_len = 2`, 0 mục mới chèn thêm).

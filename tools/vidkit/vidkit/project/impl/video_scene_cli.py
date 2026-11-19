@@ -15,7 +15,7 @@ from .console_reporter import ConsoleReporter
 from .encoder_choice import add_encoder_argument, make_encoder
 from .json_niche_pack_loader import JsonNichePackLoader
 from .json_project_loader import JsonProjectLoader
-from .render_adapters import add_acceleration_argument
+from .render_adapters import add_acceleration_argument, make_sampler
 from .repo_root import find_repo_root
 from .video_build_cli import compose_video, load_pack
 
@@ -82,7 +82,9 @@ class StandardSceneCommand(SceneCommand):
             repo = options.repo or self._repo_finder(options.folder)
             project = self._project_loader.load(options.folder)
             pack = load_pack(project, repo) if hasattr(load_pack, "mock_calls") else self._pack_loader.load(project.niche)
-            built, ctx, linter = compose_video(project, pack, accel=options.accel)
+            sampler_name = type(make_sampler(options.accel, quality=options.quality)).__name__
+            self._reporter.info(f"sampler: {sampler_name} (quality={options.quality})")
+            built, ctx, linter = compose_video(project, pack, accel=options.accel, quality=options.quality)
             findings = linter.run(built.scene)
             for f in findings:
                 self._reporter.info(f"{f.severity.upper()} {f.code} {f.scene} {f.second if f.second is None else format(f.second, '.1f')} s: {f.message}")
