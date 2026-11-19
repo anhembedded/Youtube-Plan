@@ -79,3 +79,32 @@ https://www.youtube.com/@WhereTheyStood
 | **Caption certification** | Chọn `This content has never aired on television in the U.S.` | Khai báo tuân thủ quy định phụ đề của FCC đối với nội dung video trực tuyến chưa từng phát sóng trên truyền hình Mỹ |
 | **Comments (Bình luận)** | Chọn **`Hold potentially inappropriate comments for review`** | Giữ bình luận có từ ngữ nhạy cảm để duyệt. *Nguyên tắc kiểm duyệt:* Cho phép tranh luận lịch sử có dẫn chứng và quan điểm chính trị khác biệt; chỉ lọc các bình luận công kích cá nhân, thù ghét cực đoan hoặc spam |
 | **Altered content (Khai báo nội dung AI)** | **Chọn `No`** (có điều kiện theo từng video) | Giọng đọc AI đọc kịch bản tài liệu có nguồn dẫn chứng không bắt buộc gắn nhãn Altered content. *Quy tắc biên tập nội bộ:* Giọng đọc AI tuyệt đối không được mạo danh là băng ghi âm gốc hoặc giọng của một nhân vật có thật; nếu video có sử dụng hình ảnh phục dựng AI chân thực, bắt buộc đánh giá lại để khai báo `Yes` |
+
+---
+
+## 3. `CH-6` — Cài đặt Quy tắc Cộng đồng (`Settings > Community moderation > Channel guidelines`)
+
+Thiết lập thông điệp chào mừng và 3 quy tắc ứng xử hiển thị cho người xem trước khi họ bình luận lần đầu tiên, đảm bảo giữ vững không gian thảo luận lịch sử văn minh, học thuật và tôn trọng sự hy sinh của con người:
+
+### 3.1. Welcome message (Thông điệp chào mừng — Tối đa 500 ký tự)
+
+```text
+Welcome to Where They Stood. We explore the Vietnam War through declassified archives and the human lives who lived it. We welcome open, critical, and respectful discussion grounded in historical records.
+```
+
+### 3.2. Your guidelines (3 Quy tắc cộng đồng chuẩn quốc tế)
+
+1. **Quy tắc 1 (Tranh luận văn minh & Không công kích cá nhân):**
+```text
+Keep discussions civil. Disagreements on historical interpretations are welcome, but personal attacks, hate speech, harassment, and modern partisan mudslinging will be removed.
+```
+
+2. **Quy tắc 2 (Dựa trên bằng chứng & Hồ sơ lịch sử):**
+```text
+Ground claims in evidence. When disputing a fact, cite primary archives, official documents, or verified historical scholarship rather than speculation or propaganda.
+```
+
+3. **Quy tắc 3 (Tôn trọng trải nghiệm & Mất mát con người):**
+```text
+Respect human experience. This channel documents wartime reality and real human sacrifice. Mockery of casualties, veterans, or civilians will not be tolerated.
+```
