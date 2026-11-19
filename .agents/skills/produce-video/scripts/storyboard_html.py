@@ -181,7 +181,7 @@ def main():
         if "Khoảng lặng" in (s['size'] + s['desc'] + s['trans'] + s['motion']):
             flags.append(("sil", "Khoảng lặng"))
         if n in spill:
-            flags.append(("long", "Lời đọc tràn khoảng %.1f giây sang beat sau (ước tính %d từ/phút)" % (spill[n], wpm)))
+            flags.append(("long", "Lời đọc tràn khoảng %.1f giây sang beat sau (ước tính %d từ/phút, chưa có giọng thì chưa phải lỗi: chờ giọng)" % (spill[n], wpm)))
         def mm(t):
             return "%d:%02d" % (int(t) // 60, int(t) % 60)
         vo_html = ""

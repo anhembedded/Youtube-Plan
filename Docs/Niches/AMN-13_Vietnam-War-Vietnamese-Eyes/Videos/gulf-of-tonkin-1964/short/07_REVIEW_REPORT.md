@@ -5,7 +5,7 @@
 - **Ngách:** AMN-13 (Where They Stood: Vietnam War)
 - **Ngày lập:** 2026-11-19
 - **Cổng chất lượng:** `QG-7` (thẩm tra gói tiền kỳ trước 🔴 **HUMAN GATE 2**)
-- **Kết luận:** 🟡 **REVISE** (vòng 5, phản biện độc lập thứ ba: 0 Critical, 7 Major mới N1 đến N7, xem §8; vòng 4: các Major của vòng 3 đã sửa theo quyết định Owner, chờ thẩm tra lại, xem §7; vòng 3, phản biện độc lập: còn 1 lỗi gốc chưa sửa thật và 3 Major mới, xem §6; vòng 2: 4 Major đã sửa hoặc đã kiểm, nhưng người sửa và người kiểm lại là cùng một phiên và `ERR-03` chờ Owner xác nhận; chưa trình HG-2)
+- **Kết luận:** 🟡 **REVISE** (vòng 6: N1, N2, N3, N6, N7 đã sửa, N4 và N5 chuyển "chờ giọng", xem §9; vòng 5, phản biện độc lập thứ ba: 0 Critical, 7 Major mới N1 đến N7, xem §8; vòng 4: các Major của vòng 3 đã sửa theo quyết định Owner, chờ thẩm tra lại, xem §7; vòng 3, phản biện độc lập: còn 1 lỗi gốc chưa sửa thật và 3 Major mới, xem §6; vòng 2: 4 Major đã sửa hoặc đã kiểm, nhưng người sửa và người kiểm lại là cùng một phiên và `ERR-03` chờ Owner xác nhận; chưa trình HG-2)
 - **Phạm vi và giới hạn của phiên này:** đọc `03`, `04`, `05`, `05b`, `06`, `06b`, `Facts.md` (F-10, F-17, F-24, F-29, F-39 đến F-41), `Image-Rights-List.md`, `Sources.md` (SRC-421), `owner_review/level_6.md`; xem 4 khung xem trước (S01, S07, S09, S12). Chạy `storyboard_html.py --format short --lang en`: 13 shot, 0 tệp thiếu; `check_narration.py`: 2 dòng REVIEW (xem §1 vai 2); `strip_voice_tags.py --check`: 0 tag; `check_docs.py`: OK. **Chưa xem được** bản dựng có tiếng (chưa có giọng, chưa có `.mp4`), nên chuỗi *Voice → Timing* chưa kiểm được. **Chưa mở lại** tệp PDF Hanyok: các câu trích dựa vào bảng kiểm từng chữ của kịch bản §3, `Facts.md` và chữ đọc được trên khung S11/S12. Phiên này không viết kịch bản hay storyboard, nên đứng ngoài tác phẩm.
 
 ---
@@ -169,3 +169,19 @@ Phiên mới đối chiếu PDF Hanyok (tr. 207 đến 211), `scenes.json`, 13 k
 | N13 | Minor | Short | Chưa có câu đặt người Việt vào cảnh (PB-13, PB-20): chỉ "Vietnamese radio message", "two comrades" | Owner xác nhận chủ ý |
 
 **Owner còn phải quyết:** (1) bỏ "from the Gulf", tiêu đề S03 chỉ hiện từ S04; (2) cắt S05 và S11a còn khối R38 và "unknown"; nguồn thứ hai cho D-148 (D-113) hay chấp nhận; (3) tên chính thức: "Two Readings, One **Report**" xung đột với thẻ "two separate reports"; (4) giữ hay bỏ dòng "NSA = …" ở S08; (5) bản đồ: chấp nhận địa hình mô phỏng hay chuyển kiểu phẳng; (6) xác nhận gói giọng, cách xử lý nếu B04 và B05 vượt cửa sổ; (7) các lựa chọn biên tập ("may have combined", "The next day", "Both readings remain", PB-20); (8) duyệt lại khung lần cuối sau sửa.
+
+---
+
+## 9. Vòng 6: sửa theo Owner và quy tắc nhịp (2026-11-19)
+
+**Quy tắc mới (Owner):** khi chưa có âm thanh, Tầng 7 không ghi lỗi về nhịp và thời lượng; ghi `chờ giọng`. Đã ghi vào `documentary-script-review/SKILL.md` và `WORKFLOW_07_EDITORIAL_REVIEW.md` (§4 mục 5); trang xem duyệt nhắc "chờ giọng" ở cờ tràn. Vì vậy `N4` (giây cố định lệch giọng), `N5` (B04, B05 vượt cửa sổ), `ERR-10`, `11`, `12`, `14`, `18` (phần giây), `19`, `20` đều là **chờ giọng**, không chặn QG-7; các số WPM, "tràn 0,3 giây", "75,2 giây" ở §2 đến §8 là ước tính, không phải đo.
+
+| Mã | Xử lý | Trạng thái |
+| :---: | :--- | :---: |
+| N1 | S04: bỏ phụ đề "from the Gulf" và tiêu đề của tấm bản đồ; tiêu đề `A U.S. STATION LISTENS IN` chỉ hiện từ lúc lời nhắc trạm nghe; đường nghe lén bắt đầu từ phía bờ Việt Nam, không từ chấm tàu | 🟢 Đã sửa |
+| N2 | Ô tô `unknown` dời đúng chữ (`VA-05d`); ô T162-64 mở rộng thêm dòng "NSA Archives file of that site's 1964 translations" | 🟢 Đã sửa |
+| N3 | S05 dùng vùng cắt `VA-05c` (chỉ khối R38), S11a dùng `VA-05d` (ba dòng của câu "unknown"); không còn "two ships" của Moïse lộ sớm, phụ đề không đè chữ; dòng thứ ba còn bốn chữ đầu câu Moïse (không cắt chữ nhật bỏ được) | 🟢 Đã sửa (còn dư nhỏ, đã ghi sổ) |
+| N6 | Sổ ảnh: dòng `VA-05b` nêu trích Moïse và Johnson; thêm `VA-05c`, `VA-05d` | 🟢 Đã sửa |
+| N7 | Dựng lại 14 khung (S01 đến S13, S09a và S09b); bỏ thumbnail `VA-65`; mô tả shot S01, S02, S03, S04, S09, S10, S13 trong bảng §2 theo khung chốt; §3.5 cập nhật | 🟢 Đã sửa |
+
+Còn mở: thẩm tra lại độc lập các khung mới; N8 đến N13 (Minor, một số cần Owner); giọng AI và đo nhịp.

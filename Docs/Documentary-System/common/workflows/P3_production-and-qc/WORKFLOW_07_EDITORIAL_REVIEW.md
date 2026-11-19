@@ -44,6 +44,7 @@
 2. **Chuẩn 6 Trường Bắt buộc kèm Phân tích Đánh đổi (Trade-off):** Mọi khuyết tật ghi nhận trong Bảng lỗi (Defect Log) bắt buộc phải có đủ 6 trường: `Vị trí`, `Mô tả lỗi & Cơ chế gốc`, `Hệ quả nếu giữ nguyên`, `Đề xuất xử lý`, `Đánh đổi (Trade-off) của việc sửa`, và `Trạng thái`. Cấm ghi nhận xét chung chung không có cơ chế và đề xuất giải pháp.
 3. **Không thỏa hiệp với Lỗi Critical / Major:** Tác phẩm chỉ được cấp trạng thái `PASS` Cổng `QG-7` khi 100% lỗi nghiêm trọng (`Critical`) và lớn (`Major`) đã được khắc phục triệt để và được thẩm tra lại.
 4. **Cổng cứng Owner bắt buộc (Human Gate 2):** Sau khi `QG-7` PASS, toàn bộ gói tiền kỳ phải dừng lại trình Owner ký duyệt **🔴 HG-2**. Cấm khâu sản xuất kỹ thuật tự ý thu âm chính thức hoặc dựng video khi chưa có sự đồng ý của Owner.
+5. **Không kiểm nhịp khi chưa có âm thanh (Owner, 2026-11-19):** khi chưa có tệp giọng, báo cáo không ghi lỗi về thời lượng (tràn cửa sổ beat, số từ trên phút, tổng thời lượng, ngân sách quãng nghỉ, lệch mốc giây); ghi là `chờ giọng`, không phải Major hay Minor và không chặn `QG-7`. Các luật về nội dung (lời nói gì, hình nói gì, nguồn, quyền, chữ trên màn hình so với lời) vẫn kiểm.
 
 ---
 

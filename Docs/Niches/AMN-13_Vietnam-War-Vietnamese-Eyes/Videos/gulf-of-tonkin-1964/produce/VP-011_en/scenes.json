@@ -4,7 +4,9 @@
   "pictures": {
     "VA-05b": "VA-05b_hanyok-p208-comrades-or-boats.jpg",
     "VA-67": "VA-67_hanyok-p207-nsa-translation-t10-64.jpg",
-    "VA-68": "VA-68_hanyok-p208-original-not-in-files-conjecture.jpg"
+    "VA-68": "VA-68_hanyok-p208-original-not-in-files-conjecture.jpg",
+    "VA-05c": "VA-05c_hanyok-p208-r38-block.jpg",
+    "VA-05d": "VA-05d_hanyok-p208-unknown-sentence.jpg"
   },
   "sound_levels": {},
   "scenes": [
@@ -144,8 +146,8 @@
           ],
           "points": [
             [
-              108.0,
-              19.8
+              106.6,
+              20.3
             ],
             [
               120.5,
@@ -164,8 +166,8 @@
             0.86
           ],
           "fig": "SCHEMATIC",
-          "title": "A U.S. station listens in",
-          "subtitle": "It overhears a message from the Gulf",
+          "title": "",
+          "subtitle": "",
           "footer": "Schematic · not a navigational reconstruction",
           "source": "Schematic map, Natural Earth; not a navigational reconstruction",
           "map": {
@@ -184,6 +186,17 @@
           ],
           "text": "GULF OF TONKIN · AUGUST 4, NIGHT",
           "y": 0.2
+        },
+        {
+          "fx": "FX-20",
+          "span": [
+            {
+              "say": "listening"
+            },
+            "end"
+          ],
+          "text": "A U.S. STATION LISTENS IN",
+          "y": 0.17
         }
       ],
       "subtitle": {
@@ -195,19 +208,19 @@
       "source": "",
       "cameras": {
         "p208": {
-          "picture": "VA-05b",
+          "picture": "VA-05c",
           "keys": [
             {
               "t": 0,
-              "x": 729,
-              "y": 330,
-              "w": 1320
+              "x": 452,
+              "y": 163,
+              "w": 904
             },
             {
               "t": 3.0,
-              "x": 729,
-              "y": 330,
-              "w": 1250
+              "x": 452,
+              "y": 163,
+              "w": 850
             }
           ]
         },
@@ -239,7 +252,7 @@
         {
           "fx": "FX-02",
           "camera": "p208",
-          "picture": "VA-05b",
+          "picture": "VA-05c",
           "span": [
             0,
             3.0
@@ -256,10 +269,10 @@
           "marks": [
             {
               "box": [
-                400,
-                195,
-                890,
-                280
+                225,
+                160,
+                560,
+                215
               ],
               "start": {
                 "say": "two comrades"
@@ -546,19 +559,19 @@
       "source": "Robert Hanyok, Spartans in Darkness (NSA, 2002; declassified 2007), p. 208",
       "cameras": {
         "lower": {
-          "picture": "VA-05b",
+          "picture": "VA-05d",
           "keys": [
             {
               "t": 0,
-              "x": 729,
-              "y": 740,
-              "w": 1320
+              "x": 519,
+              "y": 95,
+              "w": 1038
             },
             {
               "t": 3.0,
-              "x": 729,
-              "y": 740,
-              "w": 1250
+              "x": 519,
+              "y": 95,
+              "w": 980
             }
           ]
         },
@@ -584,7 +597,7 @@
         {
           "fx": "FX-02",
           "camera": "lower",
-          "picture": "VA-05b",
+          "picture": "VA-05d",
           "span": [
             0,
             {
@@ -604,10 +617,10 @@
           "marks": [
             {
               "box": [
-                300,
-                700,
-                720,
-                775
+                425,
+                105,
+                655,
+                160
               ],
               "start": {
                 "say": "unknown"
@@ -657,7 +670,7 @@
                 10,
                 143,
                 851,
-                290
+                312
               ],
               "start": {
                 "say": "possible"
