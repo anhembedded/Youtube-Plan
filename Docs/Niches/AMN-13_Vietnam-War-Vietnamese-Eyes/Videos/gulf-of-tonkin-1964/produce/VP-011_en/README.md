@@ -9,3 +9,5 @@ Sáu tệp giọng `SC-1.mp3` đến `SC-6.mp3` nằm ở [`voice/`](voice/READM
 
 ## Âm thanh
 SFX (25 tệp) và hai bản nhạc nền của Owner nằm ở [`sound/`](sound/README.md) (index: mã, take, giây, loop, mức, cảnh dùng). Chưa khai vào `scenes.json`.
+
+**Bản thử (chất lượng mẫu):** `video-make` ghi `build-manifest.json` cạnh dự án; manifest của bản thử **không** commit (guard `check_docs.py` coi manifest là bản dựng cuối và đòi `Publish-Pack.md` đã điền). Commit manifest cùng `Publish-Pack.md` khi dựng bản cuối.
