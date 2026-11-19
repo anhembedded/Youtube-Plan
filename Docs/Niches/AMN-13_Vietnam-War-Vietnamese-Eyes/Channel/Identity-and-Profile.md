@@ -49,11 +49,19 @@ Toàn bộ các tệp đồ họa chuẩn đã được thiết kế và lưu tr
   - *Chủ thể:* Quân hiệu la bàn lịch sử với chữ lồng `WTS` dập nổi vàng kim trên nền xanh hải quân tối (`#10141A`), trang nghiêm và chuẩn mực tài liệu quân sự.
 
 ### 2.2. Ảnh bìa YouTube (Banner Image 2560×1440 px)
-- **Tệp chính thức:** [`Art/banner-2560x1440.jpg`](Art/banner-2560x1440.jpg), làm lại 2026-11-15 theo [PRO-004](../../../../Tasks/proposal/PRO-004.md) và [D-112](../../../Decisions/D-112_amn13-approve-pro004-identity-many-sources.md).
-- **Bố cục:** giấy báo phẳng; bên trái một ảnh đen trắng của Hải quân Mỹ (NHHC, NH 97898, miền công cộng) với thẻ "HỒ SƠ"; bên phải một bản đồ tự vẽ (Natural Earth, miền công cộng, có đường biên giới, không với tới Hoàng Sa và Trường Sa) với thẻ "NƠI HỌ ĐỨNG"; giữa là dải giấy mang tên kênh *Where They Stood* và câu *The Vietnam War, told from where the Vietnamese stood.*; tên kênh nằm trong vùng an toàn 1546 × 423 px ở giữa.
-- **Chữ:** Source Serif 4 (tên kênh, câu mô tả), Be Vietnam Pro (thẻ nguồn); không chữ máy đánh chữ giả.
-- **Đã bỏ:** ba kiểu ảnh bìa cũ và các chi tiết bịa của chúng (con dấu "DECLASSIFIED · NARA RECORD", nhãn phim "KODAK TRI-X 400 · FRAME 21A", tọa độ không nguồn).
-- **Chỉ dùng ảnh bìa chứa ảnh miền công cộng hoặc ảnh owner có quyền**; ảnh phía Việt Nam (ảnh báo) chưa dùng cho ảnh bìa vì rủi ro quyền ở chỗ nổi bật nhất của kênh.
+- **Tệp chính thức:** [`Art/banner-2560x1440.jpg`](Art/banner-2560x1440.jpg), thiết kế chuẩn hóa ngày 2026-11-19 theo hai trục nội dung ngang hàng ([D-142](../../../Decisions/D-142_amn13-two-content-axes-military-and-human-stories.md)) và bản sắc Đồng Chiến Trận (*Battlefield Bronze* / [D-110](../../../Decisions/D-110_amn13-visual-and-technical-pack-properties.md)).
+- **Bố cục hai cánh & trung tâm an toàn:**
+  - **Nền tổng thể:** Than vi phim hồ sơ sâu (`#0B0E13` đến `#14181F`) kết hợp chuyển sắc góc tối (cinematic vignette) và vạch tọa độ hải quân nhẹ.
+  - **Cánh trái (Trục 1 — Lịch sử tác chiến quân sự):** Ảnh tư liệu lịch sử xác thực về hải chiến Vịnh Bắc Bộ 1964 (Hải quân Mỹ / NHHC `USN-711523`, phạm vi công cộng), hòa sắc mềm vào nền than chì.
+  - **Cánh phải (Trục 2 — Hồ sơ giải mật & Tọa độ thực địa):** Hải đồ tác chiến và nhật ký điều động giải mật của Hải quân Mỹ (`NH 96349`, phạm vi công cộng), hòa sắc tinh tế.
+  - **Trung tâm (Vùng an toàn 1546 × 423 px cho Mobile & Desktop):**
+    - Tiêu đề phụ: `VIETNAM WAR DOCUMENTARY ARCHIVES` kèm vạch chỉ vàng đồng.
+    - Tên kênh chính thức: **`WHERE THEY STOOD`** (Source Serif 4 Semibold, dập nổi quyền uy).
+    - Khẩu hiệu chính thức: *"The Vietnam War, told from where they stood."* (Source Serif 4 Italic).
+    - Định vị 2 trục nội dung (D-142): `AXIS 1: MILITARY HISTORY & OPERATIONS` | `AXIS 2: HUMAN STORIES FROM THE GROUND`.
+    - Dấu hiệu tin cậy phương pháp luận: `DECLASSIFIED RECORDS · PRIMARY TESTIMONIES · HISTORICAL CLARITY`.
+- **Tương thích đa màn hình:** Đảm bảo 100% chữ và nhận diện thương hiệu nằm trọn vẹn trong vùng an toàn $1546 \times 423\text{ px}$; mở rộng sang $2560 \times 423\text{ px}$ trên Desktop và $2560 \times 1440\text{ px}$ trên Smart TV 4K.
+- **Tệp xem trước vùng cắt thiết bị:** [`Art/preview-banner-safezone.jpg`](Art/preview-banner-safezone.jpg).
 
 ### 2.3. Dấu mờ góc video (Video Watermark 150×150 px)
 - **Tệp chính thức:** [`Art/watermark-150x150.png`](Art/watermark-150x150.png)
