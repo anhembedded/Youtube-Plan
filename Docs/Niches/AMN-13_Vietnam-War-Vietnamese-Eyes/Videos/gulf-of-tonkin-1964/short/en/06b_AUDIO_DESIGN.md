@@ -22,21 +22,43 @@
 
 ## 3. Bản đồ âm theo shot (theo Audio Cue của kịch bản)
 
-| Shot | Beat | Cue của kịch bản | Tệp và mức |
-| :---: | :---: | :--- | :--- |
-| S01 | B01 | Nhiễu vô tuyến khẽ; một nốt dây trầm, không dâng | `SFX-17` radio-static −34 dB; một nốt dây ngắn lấy từ `BGM-08` (mở đầu), −26 dB; `SFX-27` teleprinter theo chữ hiện −26 dB |
-| S02 | B01 | như trên | như trên (nhiễu khẽ tiếp tục) |
-| S03 | B02 | Biển và gió xa | `SFX-09` night-sea −27 dB (gió: `SFX-24` wind-deck −32 dB) |
-| S04 | B02 | Một tiếng sonar, rồi teletype khi cung sóng hiện | `SFX-16` sonar-ping −22 dB một lần; `SFX-27` ngắt quãng −28 dB |
-| S05 | B03 | (trang 1; giọng đọc) | Nền `SFX-25` −38 dB; không nhạc |
-| S06 | B03 | Teletype dừng; im lặng 2 giây (Owner chọn) | Chỉ `SFX-25` −38 dB |
-| S07 | B03 | Một tiếng đánh kim loại | **Một** tiếng khi vào shot. Chưa có tệp "kim loại" đã nghe: ứng viên `SFX-08` singing-bowl, `SFX-02` chime-spotlight, hoặc `SFX-12` hit-low; chọn bằng tai khi phối thử |
-| S08 | B03 | (thẻ trống) | `SFX-04` tick-card −30 dB khi nhãn hiện |
-| S09 | B04 | Dây trầm dưới giọng | `BGM-10` office-night −28 dB (có giọng) |
-| S10 | B04 | Tiếng động cơ xa chỉ ở câu cuối | `SFX-26` carrier-engines-far −32 dB, chỉ ở câu "The next day…"; `BGM-10` mờ ra |
-| S11 | B05 | Chỉ tiếng phòng | `SFX-25` −36 dB; không nhạc |
-| S12 | B05 | Một nốt cello giữ dài dưới câu cuối | Một nốt giữ dài lấy từ `BGM-11` reflective-end, −26 dB, chỉ ở câu cuối |
-| S13 | B06 | Nhiễu mờ ra; im lặng 1 giây | `SFX-17` mờ ra, rồi `SFX-25` −38 dB trong 1 giây cuối |
+| Shot | Beat | Cue của kịch bản | Tệp và mức | Thời lượng shot · thời lượng cần tạo (xem §3b) |
+| :---: | :---: | :--- | :--- | :--- |
+| S01 | B01 | Nhiễu vô tuyến khẽ; một nốt dây trầm, không dâng | `SFX-17` radio-static −34 dB; một nốt dây ngắn lấy từ `BGM-08` (mở đầu), −26 dB; `SFX-27` teleprinter theo chữ hiện −26 dB | 3 s · static: 8 s (kéo qua S02), string note: 3 s, teleprinter: 4 s |
+| S02 | B01 | như trên | như trên (nhiễu khẽ tiếp tục) | 4 s · (tiếp static và teleprinter của S01) |
+| S03 | B02 | Biển và gió xa | `SFX-09` night-sea −27 dB (gió: `SFX-24` wind-deck −32 dB) | 7 s · night sea: 7 s (lặp được), wind: 7 s (lặp được) |
+| S04 | B02 | Một tiếng sonar, rồi teletype khi cung sóng hiện | `SFX-16` sonar-ping −22 dB một lần; `SFX-27` ngắt quãng −28 dB | 5 s · sonar ping: 2 s (một lần), teleprinter ngắt quãng: 5 s |
+| S05 | B03 | (trang 1; giọng đọc) | Nền `SFX-25` −38 dB; không nhạc | 3 s · room tone: 10 s (lặp, dùng cho S05, S06, S11) |
+| S06 | B03 | Teletype dừng; im lặng 2 giây (Owner chọn) | Chỉ `SFX-25` −38 dB | 2 s · (room tone, 2 s im lặng) |
+| S07 | B03 | Một tiếng đánh kim loại | **Một** tiếng khi vào shot. Chưa có tệp "kim loại" đã nghe: ứng viên `SFX-08` singing-bowl, `SFX-02` chime-spotlight, hoặc `SFX-12` hit-low; chọn bằng tai khi phối thử | 5 s · metal strike: 2 s (một lần, mở đầu shot) |
+| S08 | B03 | (thẻ trống) | `SFX-04` tick-card −30 dB khi nhãn hiện | 6 s · tick-card: 0,5 s |
+| S09 | B04 | Dây trầm dưới giọng | `BGM-10` office-night −28 dB (có giọng) | 9 s · office-night bed: 13 s (phủ S09 và S10, mờ ra ở cuối S10) |
+| S10 | B04 | Tiếng động cơ xa chỉ ở câu cuối | `SFX-26` carrier-engines-far −32 dB, chỉ ở câu "The next day…"; `BGM-10` mờ ra | 4 s · carrier engines far: 4 s (chỉ ở câu cuối) |
+| S11 | B05 | Chỉ tiếng phòng | `SFX-25` −36 dB; không nhạc | 9 s · room tone: dùng lại 10 s |
+| S12 | B05 | Một nốt cello giữ dài dưới câu cuối | Một nốt giữ dài lấy từ `BGM-11` reflective-end, −26 dB, chỉ ở câu cuối | 10 s · sustained cello note: 6 s (chỉ ở câu cuối) |
+| S13 | B06 | Nhiễu mờ ra; im lặng 1 giây | `SFX-17` mờ ra, rồi `SFX-25` −38 dB trong 1 giây cuối | 6 s · static fade-out: 6 s; room tone 1 s im lặng cuối |
+
+
+### 3b. Danh sách âm thanh cần tạo: prompt và thời lượng (để Owner tạo SFX và BGM)
+
+Thư viện `Docs/Resources/Audio/` **đã có** các tệp ở cột "Tệp có sẵn" (SFX và BGM), nên chỉ cần tạo mới nếu muốn thay bản có sẵn. Prompt viết bằng tiếng Anh, dùng được cho công cụ tạo hiệu ứng âm thanh hoặc nhạc (ví dụ ElevenLabs): không tiếng người, không nhạc có giai điệu, độ dài là độ dài cần tạo; mọi mức dB lấy ở §3.
+
+| # | Âm thanh | Dùng ở | Tệp có sẵn | Thời lượng cần tạo | Prompt (EN) |
+| :---: | :--- | :--- | :--- | :---: | :--- |
+| 1 | Nhiễu vô tuyến | S01, S02, mờ ra ở S13 | `SFX-17_radio-static.mp3` | 8 s (lặp được) | Faint shortwave radio static, distant and thin, a steady low hiss with slight drift, 1960s receiver, no voices, no music |
+| 2 | Một nốt dây trầm | S01 | lấy từ `BGM-08_lonely-open.mp3` | 3 s | A single low double bass note, soft attack, slow decay, dark and lonely, no vibrato, no melody, no other instruments |
+| 3 | Máy điện báo | S01, S02, S04 | `SFX-27_teleprinter.mp3` | 5 s (ngắt quãng) | Old teleprinter typing in short irregular bursts of mechanical keys and a carriage return, close and dry, no voices |
+| 4 | Biển đêm | S03 | `SFX-09_night-sea.mp3` | 7 s (lặp được) | Open sea at night, a low slow swell and water movement, very distant, no ship engine, no voices, no music |
+| 5 | Gió xa | S03 | `SFX-24_wind-deck.mp3` | 7 s (lặp được) | Soft steady wind over an open sea deck at night, low and distant, no voices, no music |
+| 6 | Tiếng sonar | S04 | `SFX-16_sonar-ping.mp3` | 2 s (một lần) | One single clean submarine sonar ping with a long soft reverb tail, no other sound |
+| 7 | Nền phòng im lặng | S05, S06, S11 | `SFX-25_room-tone-quiet.mp3` | 10 s (lặp được) | A very quiet room tone, almost silence, faint air and distant building hum, no voices, no music |
+| 8 | Tiếng đánh kim loại | S07 (một lần) | **chưa chọn**; ứng viên `SFX-08_singing-bowl.mp3`, `SFX-02_chime-spotlight.mp3`, `SFX-12_hit-low.mp3` | 2 s | One single dark metallic strike like a struck steel plate with a short resonant tail, low and heavy, no music, no reverb wash |
+| 9 | Tiếng chạm thẻ | S08 | `SFX-04_tick-card.mp3` | 0,5 s | One soft light tap of a paper card on a desk, dry, very short |
+| 10 | Nền BGM "phòng làm việc đêm" | S09 đến S10 (dưới giọng) | `BGM-10_office-night.mp3` | 13 s | Sparse low strings drone for a night office, slow and uneasy, no drums, no melody, no vocals, slowly fading out at the end |
+| 11 | Động cơ xa | S10 (chỉ câu cuối) | `SFX-26_carrier-engines-far.mp3` | 4 s | Very distant aircraft carrier flight deck engines, a muffled low rumble that grows slightly, no voices |
+| 12 | Nốt cello giữ dài | S12 (câu cuối) | lấy từ `BGM-11_reflective-end.mp3` (có thêm take2, take3) | 6 s | One sustained low cello note, slow bow, soft, reflective, long fade out, no vibrato, no melody, no other instruments |
+
+**BGM ở đâu?** Theo Audio Cue của kịch bản, Short này **không có nhạc nền liên tục**: nhạc chỉ xuất hiện ở ba chỗ ngắn (mục 2: một nốt dây ở S01; mục 10: nền dây dưới giọng ở S09 và S10, 13 giây; mục 12: một nốt cello ở S12). Ba tệp nguồn `BGM-08`, `BGM-10`, `BGM-11` đã có trong `Docs/Resources/Audio/BGM/`, mỗi tệp 30 giây. Muốn một lớp nhạc nền chạy suốt 73 giây thì nói, tôi bổ sung vào kịch bản trước rồi mới thêm prompt.
 
 ## 4. Kiểm tra trước cổng QG-6
 - [x] Mọi beat thực hiện đúng dòng Audio Cue của kịch bản; không thêm lớp nhạc nền liên tục.

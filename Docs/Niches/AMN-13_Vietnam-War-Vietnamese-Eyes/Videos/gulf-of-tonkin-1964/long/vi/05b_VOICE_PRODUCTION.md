@@ -29,7 +29,7 @@
 
 ## 2. Từ điển Phiên âm & Xử lý Phát âm (Pronunciation Glossary)
 
-*Quy tắc chuẩn hóa theo quyết định của Owner tại [vi/S2_script_vi.md](../../vi/S2_script_vi.md) §3a:*
+*Quy tắc chuẩn hóa theo quyết định của Owner tại vi/S2_script_vi.md (tệp đã xóa 2026-11-19, bản mới: long/vi/05_SCRIPT.md) §3a:*
 
 | Từ ngữ gốc trong kịch bản | Cách viết phiên âm cho AI / Người đọc | Dạng hiển thị trên màn hình | Ghi chú & Căn cứ phê duyệt |
 | :--- | :--- | :--- | :--- |

@@ -10,7 +10,7 @@
     "fps": 30
   },
   "inputs": {
-    "script": "../../Kit-script_vi.md",
+    "script": "Kit-script_vi.md",
     "voice": "../../vi/clips/voice_vi.mp3",
     "subtitles": "../../vi/clips/subtitles_vi.srt",
     "images": "../../images",

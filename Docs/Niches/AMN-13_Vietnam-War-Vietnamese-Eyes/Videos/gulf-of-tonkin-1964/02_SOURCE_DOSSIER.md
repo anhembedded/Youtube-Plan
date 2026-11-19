@@ -110,7 +110,7 @@ Mọi dòng "Chờ" và "Lệch" chưa chốt; vị trí Maddox (F-01); múi gi�
 | Version | 1.0 (2026-11-14: gán ảnh vào cảnh, Storyboard 0.2) · 0.9 (2026-11-14: thêm bốn đoạn phim) · 0.8 (2026-11-14: đã tải ảnh Mỹ phạm vi công cộng, ảnh tài liệu và ảnh Việt) · 0.7 (2026-11-14: thêm hình đã dựng, khung ngang) · 0.6 (2026-11-14: hai ảnh đã lưu) · 0.5 (2026-11-14: owner chọn phương án mặc định cho VA-08) · 0.4 (2026-11-14: theo kịch bản 0.4) · 0.3 (2026-11-14: cập nhật theo kịch bản 0.3, thêm VA-08) · 0.2 (2026-11-14: tìm được ảnh ứng viên cho VA-01 và VA-02 trên trang NHHC, xem bên dưới) · 0.1 (2026-11-14) |
 | Status | VA-01 và VA-02 đã duyệt (2026-11-14) và đã lưu ở `images/`; VA-03 chưa kiểm; không dùng mục nào trước khi có dòng "duyệt" và file |
 | Task | [EPIC-012B](../../../../../Tasks/epics/EPIC-012_derisk-vietnam-war-vietnamese-eyes/README.md), [EPIC-012A](../../Research/S1_image-source-spike.md) |
-| Kịch bản | [S1](S1_gulf-of-tonkin-script.md) bản 0.4 (mã VA-nn là chỗ giữ trong cột "Hình và chữ trên hình") |
+| Kịch bản | S1 (tệp đã xóa 2026-11-19, bản mới: long/en/05_SCRIPT.md) bản 0.4 (mã VA-nn là chỗ giữ trong cột "Hình và chữ trên hình") |
 | Next step | VA-03 còn cần mở trang Cục Lưu trữ Quốc gia hoặc dùng thẻ chữ |
 
 ### At a glance

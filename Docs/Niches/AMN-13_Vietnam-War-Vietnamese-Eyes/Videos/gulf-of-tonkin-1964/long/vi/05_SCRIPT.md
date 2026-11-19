@@ -7,7 +7,7 @@
 - **Ngách:** AMN-13 (Where They Stood: Vietnam War)
 - **Trục nội dung ([D-142](../../../../../../Decisions/D-142_amn13-two-content-axes-military-and-human-stories.md)):** **Trục 1 — Military History & Operations** (kết hợp góc nhìn người lính thực địa)
 - **Hệ thống kể chuyện ([`01_EDITORIAL_RULES.md` §2.A](../../../../rules/01_EDITORIAL_RULES.md)):** **A. Military Documentary Storytelling**
-- **Nguồn gốc kịch bản:** Khôi phục nguyên văn 100% bản `S2` (v0.11, [vi/S2_script_vi.md](../../vi/S2_script_vi.md)) đã qua 2 vòng rà soát độc lập và được Owner đọc to duyệt ngày 2026-11-15, khớp 100% với `produce/VP-005_vi/scenes.json` (2.380 dòng) và 6 phân đoạn video đã dựng sẵn.
+- **Nguồn gốc kịch bản:** Khôi phục nguyên văn 100% bản `S2` (v0.11, vi/S2_script_vi.md (tệp đã xóa 2026-11-19, bản mới: long/vi/05_SCRIPT.md)) đã qua 2 vòng rà soát độc lập và được Owner đọc to duyệt ngày 2026-11-15, khớp 100% với `produce/VP-005_vi/scenes.json` (2.380 dòng) và 6 phân đoạn video đã dựng sẵn.
 - **Ngày lập:** 2026-11-19 (Chuẩn hóa kiến trúc 8 tầng theo [D-141](../../../../../../Decisions/D-141_three-process-8-layer-documentary-system.md))
 - **Cổng chất lượng:** `QG-5`
 - **Trạng thái:** 🟢 PASS (QG-5)

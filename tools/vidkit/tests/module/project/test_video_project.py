@@ -78,6 +78,16 @@ class TestChecker(unittest.TestCase):
             (video / "project.json").write_text(json.dumps(data), encoding="utf-8")
             self.assertEqual(self.check(Path(tmp), video), [])
 
+    def test_vk_20_the_script_may_live_in_the_project_folder_with_its_register(self):
+        """VK-20: a script kept in `produce/VP-nnn/` names its pictures as `../../images/...`; the video folder is two levels up from the project folder, so the check passes (gulf-of-tonkin-1964, 2026-11-19)."""
+        with tempfile.TemporaryDirectory() as tmp:
+            video = make(Path(tmp))
+            (video / "script.md").write_text(SCRIPT.replace("images/VA-01_a.jpg", "../../images/VA-01_a.jpg"), encoding="utf-8")
+            data = json.loads((video / "project.json").read_text())
+            data["inputs"]["script"] = "script.md"
+            (video / "project.json").write_text(json.dumps(data), encoding="utf-8")
+            self.assertEqual(self.check(Path(tmp), video), [])
+
     def test_the_video_check_command_returns_the_exit_code(self):
         """VK-52: `video-check` prints and returns 0 for a complete project and 1 when an input is missing or the project is absent."""
         with tempfile.TemporaryDirectory() as tmp:

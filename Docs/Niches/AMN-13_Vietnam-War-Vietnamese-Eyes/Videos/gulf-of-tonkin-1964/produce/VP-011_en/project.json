@@ -10,7 +10,7 @@
     "fps": 30
   },
   "inputs": {
-    "script": "../../Kit-script_short_en.md",
+    "script": "Kit-script_short_en.md",
     "voice": "preview/PLACEHOLDER_tones_en.mp3",
     "subtitles": "preview/PLACEHOLDER_subtitles_en.srt",
     "images": "../../images",

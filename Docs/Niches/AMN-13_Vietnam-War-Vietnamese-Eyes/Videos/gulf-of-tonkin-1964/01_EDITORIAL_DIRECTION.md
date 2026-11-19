@@ -24,7 +24,7 @@
 | Status | **Owner duyệt bản yêu cầu** (*"duyệt bản yêu cầu, chốt các dòng Chờ sau"*, chat, 2026-11-13); các dòng "Chờ" của 02_SOURCE_DOSSIER.md (§1 đến §6) được chốt sau, trước khi viết kịch bản |
 | Task | [EPIC-012B](../../../../../Tasks/epics/EPIC-012_derisk-vietnam-war-vietnamese-eyes/README.md) |
 | Subject | Các sự kiện 2, 4 và 5/8/1964 ở Vịnh Bắc Bộ nhìn từ hai phía; chủ đề đầu theo [D-093](../../../../Decisions/D-093_amn13-first-topic-gulf-of-tonkin.md); nguồn ở [Sources](../../Sources.md) và bảng dữ kiện [02_SOURCE_DOSSIER.md (§1 đến §6)](02_SOURCE_DOSSIER.md) |
-| Next step | Kịch bản nháp [S1](S1_gulf-of-tonkin-script.md) đã viết (2026-11-14): owner nghe thử (PB-19); chốt các dòng "Chờ" của 02_SOURCE_DOSSIER.md (§1 đến §6) (SRC-377); owner duyệt kịch bản và từng tư liệu bên thứ ba |
+| Next step | Kịch bản nháp S1 (tệp đã xóa 2026-11-19, bản mới: long/en/05_SCRIPT.md) đã viết (2026-11-14): owner nghe thử (PB-19); chốt các dòng "Chờ" của 02_SOURCE_DOSSIER.md (§1 đến §6) (SRC-377); owner duyệt kịch bản và từng tư liệu bên thứ ba |
 
 ## At a glance
 | | |
