@@ -14,7 +14,7 @@ from vidkit.scene import Layer, LayerKind
 from ..contracts.map_style import MapStyle
 from .drawing import draw_spaced, fade, measure_spaced, wrap_text
 from .ink_cache import cached_layer
-from .map_marks import TIER_NAMES, draw_place, draw_route_label, label_font, paint_sea, tidy_lat_label, tier_spec
+from .map_marks import TIER_NAMES, draw_place, format_latitude, format_longitude, draw_route_label, label_font, paint_sea, tidy_lat_label, tier_spec
 from .map_relief import draw_animated_curved_route, draw_theater_frame, paint_clean_dark_chart
 from .map_styles import PaperMapStyle
 
@@ -226,16 +226,16 @@ class MapPlate(Layer):
             if lon % lon_step == 0:
                 gx = x0 + (lon - lon0) * kx
                 d.line((gx, y1, gx, y1 + max(4, round(6 * k))), fill=rule_c, width=1)
-                draw_spaced(d, (gx - max(12, round(16 * k)), y1 + max(6, round(8 * k))), f"{lon}°E", sans_f, rule_c, 0.0)
+                draw_spaced(d, (gx - max(12, round(16 * k)), y1 + max(6, round(8 * k))), format_longitude(lon), sans_f, rule_c, 0.0)
         lat_step = 3 if (lat1 - lat0) > 10 else 1
         for lat in range(math.ceil(lat0), math.floor(lat1) + 1):
             if lat % lat_step == 0:
                 gy = y0 + (lat1 - lat) * ky
                 d.line((x0 - max(4, round(6 * k)), gy, x0, gy), fill=rule_c, width=1)
                 if self._style.tidy_ticks():
-                    tidy_lat_label(d, ctx, x0, gy, f"{lat}°N", rule_c, k)
+                    tidy_lat_label(d, ctx, x0, gy, format_latitude(lat), rule_c, k)
                 else:
-                    draw_spaced(d, (x0 - max(36, round(46 * k)), gy - max(6, round(8 * k))), f"{lat}°N", sans_f, rule_c, 0.0)
+                    draw_spaced(d, (x0 - max(36, round(46 * k)), gy - max(6, round(8 * k))), format_latitude(lat), sans_f, rule_c, 0.0)
 
     def _draw_scale_bar(self, d: ImageDraw.ImageDraw, ctx: Ctx, box: tuple[float, float, float, float], a: float, k: float) -> None:
         if not self._scale_bar:

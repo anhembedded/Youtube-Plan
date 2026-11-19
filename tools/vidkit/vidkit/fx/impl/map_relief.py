@@ -29,7 +29,7 @@ from vidkit.core import (
 from ..contracts.map_style import MapStyle
 from ..models.track import Track
 from .drawing import draw_spaced, measure_spaced
-from .map_marks import draw_place, draw_route_label, label_font, tier_spec
+from .map_marks import draw_place, draw_route_label, format_latitude, format_longitude, label_font, tier_spec
 from .track_animation import TrackAnimation
 
 __all__ = ["draw_animated_curved_route", "draw_theater_frame", "paint_clean_dark_chart"]
@@ -163,12 +163,12 @@ def _decorate_3k_master(md: ImageDraw.ImageDraw, map_source: MapSource, window: 
         if lon % 2 == 0:
             lx = round((lon - lon0) * kx)
             md.line((lx, 0, lx, mh), fill=(196, 154, 70, 36 if lon % 4 == 0 else 18), width=2 if lon % 4 == 0 else 1)
-            draw_spaced(md, (lx + 10, mh - 46), f"{lon}°E", gf, (175, 160, 130, 150), 0.04)
+            draw_spaced(md, (lx + 10, mh - 46), format_longitude(lon), gf, (175, 160, 130, 150), 0.04)
     for lat in range(math.ceil(lat0), math.floor(lat1) + 1):
         if lat % 2 == 0:
             ly = round((lat1 - lat) * ky)
             md.line((0, ly, mw, ly), fill=(196, 154, 70, 36 if lat % 4 == 0 else 18), width=2 if lat % 4 == 0 else 1)
-            draw_spaced(md, (22, ly - 32), f"{lat}°N", gf, (175, 160, 130, 150), 0.04)
+            draw_spaced(md, (22, ly - 32), format_latitude(lat), gf, (175, 160, 130, 150), 0.04)
     for pts in polys:
         md.line(pts + [pts[0]], fill=(228, 184, 96, 235), width=3)
     if border_policy == "dashed":

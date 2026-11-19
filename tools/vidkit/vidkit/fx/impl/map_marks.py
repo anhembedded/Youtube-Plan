@@ -10,7 +10,7 @@ from vidkit.core import Ctx
 from ..contracts.map_style import MapStyle
 from .drawing import draw_spaced, measure_spaced
 
-__all__ = ["TIER_NAMES", "draw_curved_route", "draw_place", "tier_spec", "draw_route_label", "label_font", "paint_sea", "tidy_lat_label"]
+__all__ = ["TIER_NAMES", "draw_curved_route", "draw_place", "format_latitude", "format_longitude", "tier_spec", "draw_route_label", "label_font", "paint_sea", "tidy_lat_label"]
 
 # (tier, font size at the reference width, letter tracking, marker radius at the reference width; 0 = no marker)
 _ROWS = (("major", 18, 0.12, 6), ("minor", 15, 0.10, 3), ("sea", 18, 0.34, 0))
@@ -65,6 +65,24 @@ def paint_sea(layer: Image.Image, box: tuple[float, float, float, float], window
     for lat in range(math.ceil(lat0), math.floor(lat1) + 1):
         if lat % lat_step == 0:
             d.line((x0, y0 + (lat1 - lat) * ky, x1, y0 + (lat1 - lat) * ky), fill=col, width=1)
+
+
+def format_longitude(lon: float) -> str:
+    """A longitude as a degree label named by its hemisphere (VK-72): east is `E`, west is `W`, the prime meridian has none.
+
+    >>> format_longitude(108), format_longitude(-77), format_longitude(0)
+    ('108°E', '77°W', '0°')
+    """
+    return "%d°%s" % (abs(lon), "E" if lon > 0 else "W") if lon else "0°"
+
+
+def format_latitude(lat: float) -> str:
+    """A latitude as a degree label named by its hemisphere (VK-72): north is `N`, south is `S`, the equator has none.
+
+    >>> format_latitude(20), format_latitude(-12), format_latitude(0)
+    ('20°N', '12°S', '0°')
+    """
+    return "%d°%s" % (abs(lat), "N" if lat > 0 else "S") if lat else "0°"
 
 
 def tidy_lat_label(d: ImageDraw.ImageDraw, ctx: Ctx, x0: float, gy: float, text: str, colour, k: float) -> None:

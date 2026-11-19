@@ -145,7 +145,7 @@ Nhập `core` (`Effect`, `Camera`, `ImageSampler`, `Picture`, `Canvas`, `Ctx`, `
 | VK-11 | `SoftOpen`, `Wipe` (và `Crossfade` ở `scene`) | `test_soft_open_never_goes_darker_than_its_floor`, `test_soft_open_and_wipe_start_on_a_and_end_on_b` |
 | VK-06 | camera dùng chung | `test_spotlight_dims_outside_the_box_and_keeps_the_box_bright`, `test_loupe_ring_marks_exactly_what_the_big_circle_shows` |
 | VK-63 | `FootageLayer` | `TestFootageFrames`, `TestFootageFit`, `TestFootageLook`, `TestFootageErrors` (module `fx`); ảnh vàng `FX-17.png`; `test_the_layer_plays_the_real_clip_in_a_frame_by_time` (tích hợp) |
-| VK-71, VK-72 | `RulerTimeline` (footer), `MapPlate` (`fitted_box`, `label_rects`), `draw_spaced` | `test_regression_letter_spaced_capitals_share_one_baseline`, `test_regression_ruler_caption_of_a_silence_never_sits_on_the_footer`, `test_regression_map_plate_in_a_landscape_frame_keeps_text_and_land_inside` |
+| VK-71, VK-72 | `RulerTimeline` (footer), `MapPlate` (`fitted_box`, `label_rects`), `draw_spaced` | `test_regression_letter_spaced_capitals_share_one_baseline`, `test_regression_ruler_caption_of_a_silence_never_sits_on_the_footer`, `test_regression_map_plate_in_a_landscape_frame_keeps_text_and_land_inside`, `test_regression_a_western_longitude_is_labelled_west_on_a_paper_plate` |
 | VK-75 | `MiniMap` (`window`, `bounds`), `MiniMapFactory` | `TestMiniMapUnit`, `TestMiniMapModule`, `TestMiniMapFactory`; `test_every_layer_satisfies_the_contract`; ảnh vàng `FX-23.png` |
 | VK-66 | `TrackAnimation`, `RidgeSnapper`, `Track` | `TestTrail`, `TestShot`, `TestOverlay`, `TestTrackErrors`, `TestRidgeSnapper`, `TestCut` (module `fx`); `test_every_layer_satisfies_the_contract`; ảnh vàng `FX-18.png` |
 

@@ -95,6 +95,7 @@ KNOWN_DEFECTS = {
     "last note of the ruler timeline cut by the frame edge (EPIC-013G review, 2026-11-15)": ("test_regression_the_last_note_of_a_ruler_timeline_stays_inside_the_plate", None),
     "video-review --niche stopped with NameError: name '_repo_root' is not defined when --repo was not given (incident 2026-11-17, PRB-1)": ("test_regression_video_review_niche_without_repo_finds_root", None),
     "--accel was dropped by video-make and video-scene, and video-frame lacked the option (incident 2026-11-17, PRB-2)": ("test_regression_accel_argument_forwarded_to_compose_video", None),
+    "plate map of the US east coast printed `-80°E` on its longitude axis: every degree label was hard-coded east and north (video gulf-of-tonkin-1964 short/en S09, QG-7 ERR-06, 2026-11-19)": ("test_regression_a_western_longitude_is_labelled_west_on_a_paper_plate", None),
     "music bed default 28 dB was hardcoded in builder and broke older projects whose pack range changed to 18-26 dB (incident 2026-11-17, D-132, D-134, PRB-3)": ("test_regression_music_bed_default_level_comes_from_niche_pack", None),
 }
 
