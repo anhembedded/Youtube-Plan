@@ -27,7 +27,7 @@
 Chọn **Phương án B** (🟢 Owner decision):
 1. Làm ba cải tiến của PRO-006 và mục chớp sáng nhịp pháo tùy chọn, theo [EPIC-018](../../Tasks/epics/EPIC-018_war-documentary-vidkit-effects/README.md).
 2. 🤖 Assistant decision: bản đồ nền tối là biến thể thêm vào, không thay kiểu giấy của AMN-8 và các video cũ; khi dự án không khai khóa mới thì ra đúng ảnh vàng hiện có. Owner chưa nói gì về việc dùng cho cả hai ngách; mặc định làm cho AMN-13 trước.
-3. Khuyến nghị của PRO-006, được duyệt: mục gạch chân thử bằng FX-05 và FX-16 trên S08 trước, chỉ viết mã mới nếu chưa đủ. ❓ Open: [EPIC-018C](../../Tasks/epics/EPIC-018_war-documentary-vidkit-effects/incomplete/EPIC-018C_document-highlight-and-underline.md) hiện viết thẳng hiệu ứng mới (FX-24) và chưa ghi bước thử này; cần sửa cho khớp.
+3. Khuyến nghị của PRO-006, được duyệt: mục gạch chân thử bằng FX-05 và FX-16 trên S08 trước, kèm hiệu ứng gạch chân / tô sáng trực tiếp (`FX-24`) để owner so sánh trên khung thử S08 và S31 ([EPIC-018C](../../Tasks/epics/EPIC-018_war-documentary-vidkit-effects/incomplete/EPIC-018C_document-highlight-and-underline.md)).
 
 ## 4. Consequences
 - S01, S07, S23, S08, S31 và S24 trong storyboard chờ EPIC-018 trước khi dựng `scenes.json`; storyboard ghi sẵn thông số.

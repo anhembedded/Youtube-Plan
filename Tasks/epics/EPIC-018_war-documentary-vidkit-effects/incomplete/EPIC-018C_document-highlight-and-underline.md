@@ -13,7 +13,7 @@
 - **Estimated size:** M: 140–200 dòng
 
 ## 1. Goal
-Cài đặt lớp hiệu ứng `DocumentHighlight` (`FX-24`) cùng kiểu giá trị `HighlightMark` bám `Camera` dùng chung để gạch chân (`underline`) hoặc tô sáng (`highlight`) từng vùng chữ trên ảnh tài liệu lưu trữ theo mốc thời gian lời đọc (phục vụ S08 bản tin NSA và S31 nhấn hai từ `COMRADES`, `BOATS` trong `gulf-of-tonkin-1964`).
+Theo quyết định `D-145`: (1) dựng khung thử S08 bằng `FX-05` (`Loupe`) và `FX-16` (`DetailGrid`) trên ảnh tài liệu NSA để đối chiếu; (2) cài đặt lớp hiệu ứng `DocumentHighlight` (`FX-24`) cùng kiểu giá trị `HighlightMark` bám `Camera` dùng chung để gạch chân (`underline`) hoặc tô sáng (`highlight`) trực tiếp từng vùng chữ trên ảnh tài liệu lưu trữ theo mốc thời gian lời đọc (phục vụ S08 bản tin NSA và S31 nhấn hai từ `COMRADES`, `BOATS` trong `gulf-of-tonkin-1964`).
 
 ## 2. Context
 
@@ -108,6 +108,7 @@ class DocumentHighlight(Overlay):
 | `HighlightMark((200, 200, 100, 100))` hoặc `marks=()` hoặc `kind="circle"` | Ném `VidkitError` nêu `"FX-24"` và `fix` rõ ràng |
 
 ## 5. Steps
+0. Dựng nhanh khung thử S08 với `FX-05` (`Loupe`) và `FX-16` (`DetailGrid`) theo `D-145` §3.3 để xác nhận giới hạn của hiệu ứng hiện có (chỉ phóng to tròn hoặc chia lưới, không gạch chân / tô sáng trực tiếp lên dòng chữ trong trang tài liệu toàn khung).
 1. Tạo `tools/vidkit/vidkit/fx/impl/document_highlight.py` với `HighlightMark` và `DocumentHighlight` (`FX-24`), export trong `tools/vidkit/vidkit/fx/__init__.py`.
 2. Thêm `DocumentHighlightLayerSpec` vào `tools/vidkit/vidkit/project/models/scene_model.py` và cập nhật `tools/vidkit/vidkit/project/impl/scene_file_reader.py` (`FX_FIELDS` + nhánh đọc `"FX-24"`).
 3. Thêm `DocumentHighlightFactory` (chuyển mốc `start`/`until` qua `scope.at(...)`) và đăng ký `"FX-24"` trong `standard_layer_registry` tại `tools/vidkit/vidkit/project/impl/layer_factories.py`.

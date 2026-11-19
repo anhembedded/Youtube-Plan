@@ -5,6 +5,7 @@
 - **North star:** [PRO-006](../../proposal/PRO-006.md) và [`tools/vidkit/docs/modules/fx.md`](../../../tools/vidkit/docs/modules/fx.md)
 - **Phases:** Charter: skipped — [PRO-006](../../proposal/PRO-006.md) covers it · Discover: skipped — yêu cầu trực tiếp từ vòng duyệt storyboard `gulf-of-tonkin-1964` của owner · De-risk: skipped — mọi giả định kỹ thuật được kiểm bằng task con và khung thử `video-frame`
 - **Tracking:** [`TRACKING.md`](TRACKING.md)
+- **Decisions:** [D-145](../../../Docs/Decisions/D-145_amn13-approve-pro006-war-documentary-vidkit-effects.md)
 - **Dependencies:** [EPIC-013](../EPIC-013_vidkit-niche-visual-identity/README.md) (bản sắc hình ảnh ngách), [EPIC-016](../EPIC-016_vidkit-refactor-design-and-speed/README.md) (chiến lược tiêm tại nơi nối dây `standard_layer_registry` và mô hình `SceneModel`)
 
 ---
@@ -13,6 +14,7 @@
 1. [D-108](../../../Docs/Decisions/D-108_amn13-maps-borders-and-zoom-in.md) — Quy tắc bản đồ AMN-13: biên giới đất liền nét đứt, phóng 3 cấp, không ghi tên biển nhạy cảm (D-022).
 2. [D-112](../../../Docs/Decisions/D-112_amn13-approve-pro004-identity-many-sources.md) — Duyệt bản sắc hồ sơ nhiều nguồn cho AMN-13 (khung nền tối, thẻ nhãn giấy, màu theo loại nguồn).
 3. [D-134](../../../Docs/Decisions/D-134_vidkit-maintainer-and-refactor-epic.md) — Quy tắc thiết kế `vidkit`: tiêm chiến lược tại nơi nối dây (`standard_layer_registry`), không rẽ nhánh chuỗi trong `fx`, kiểm tra một lượt ở `SceneFileReader`.
+4. [D-145](../../../Docs/Decisions/D-145_amn13-approve-pro006-war-documentary-vidkit-effects.md) — Duyệt [PRO-006](../../proposal/PRO-006.md): làm 3 cải tiến cộng mục chớp sáng nhịp pháo tùy chọn theo EPIC-018; mục gạch chân tài liệu thử bằng `FX-05`/`FX-16` trên S08 trước và cài đặt `FX-24` để đối chiếu trực tiếp.
 
 ## 2. Goals — measurable
 | Metric | Today (measured 2026-11-19) | When the epic is done |
