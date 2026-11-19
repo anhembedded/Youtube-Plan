@@ -1,7 +1,7 @@
 # 05 — Kịch bản Hoàn chỉnh (Full Script) — Bản Tiếng Việt
 
 - **Video:** Sự kiện Vịnh Bắc Bộ 1964 — Ba tàu Việt Nam, một đêm còn tranh cãi, hai cách nhớ (`gulf-of-tonkin-1964`)
-- **Định dạng:** long (Bản dài 16:9, thời lượng video thực tế dựng hoàn chỉnh: 18:27)
+- **Định dạng:** long (Bản dài 16:9, thời lượng ước tính của kịch bản: 18:27; chưa có bản dựng để đo (D-143))
 - **Ngôn ngữ:** vi (Tiếng Việt)
 - **Vai trò ngôn ngữ:** Ngôn ngữ phát hành song song (theo [D-127](../../../../../../Decisions/D-127_harmonize-video-production-process-rules.md))
 - **Ngách:** AMN-13 (Where They Stood: Vietnam War)
@@ -20,10 +20,10 @@
 | :--- | :--- | :---: | :---: | :---: | :--- |
 | **Pass A: Structural Pass** | Dựng khung sườn 6 phân đoạn, gán mã bằng chứng `[F-01]`..`[F-38]` theo hồ sơ sự thật Facts.md | 2.180 từ | — | 2026-11-15 | Khung sườn đã khớp đủ 6 phân đoạn và dữ kiện lịch sử |
 | **Pass B: Narrative Pass** | Thổi hồn điện ảnh, ngôn ngữ tự sự đa tầng, góc nhìn người lính theo [D-098](../../../../../../Decisions/D-098_amn13-cinematic-historical-prose.md) | 2.290 từ | — | 2026-11-15 | Bổ sung chi tiết biển động, sóng đen đặc, tiếng gầm pháo hải quân |
-| **Pass C: Authentic Master Pass** | Khôi phục nguyên văn 100% bản kịch bản `S2` v0.11 sau 2 vòng rà soát độc lập và được Owner đọc to duyệt; đồng bộ hoàn hảo với 2.380 dòng cấu hình `scenes.json` và 6 file MP4 dựng sẵn của `produce/VP-005_vi/` | 4.098 từ | ~145 WPM (~18:27) | 2026-11-19 | Đã qua duyệt đọc to của Owner; không cắt bớt câu chữ; gán trọn vẹn 27 Beat và mã chứng cứ D-141 |
+| **Pass C: Authentic Master Pass** | Khôi phục nguyên văn 100% bản kịch bản `S2` v0.11 sau 2 vòng rà soát độc lập và được Owner đọc to duyệt; đồng bộ hoàn hảo với 2.380 dòng cấu hình `scenes.json` (chưa có file bản dựng nào để đối chiếu, 2026-11-19) | 4.098 từ | ~145 WPM (~18:27) | 2026-11-19 | Đã qua duyệt đọc to của Owner; không cắt bớt câu chữ; gán trọn vẹn 27 Beat và mã chứng cứ D-141 |
 
 - **Tổng số từ bản hoàn thiện:** 4.098 từ (khớp 100% `vi/S2_script_vi.md`).
-- **Thời lượng phát video thực tế:** 18 phút 27 giây (đã dựng tại `produce/VP-005_vi/build/scenes/`).
+- **Thời lượng ước tính của kịch bản:** 18 phút 27 giây. Chưa có file bản dựng (`produce/VP-005_vi/build/` không có trên máy; thiếu giọng đọc và phụ đề); mốc thời lượng chính thức là số đo của bản dựng VI đầu tiên (D-143).
 - **Tốc độ đọc trung bình (WPM):** ~145 WPM (chuẩn quy định cho phim tài liệu lịch sử tiếng Việt tại [`03_STYLE_GUIDE.md` §2](../../../../rules/03_STYLE_GUIDE.md)).
 
 ---

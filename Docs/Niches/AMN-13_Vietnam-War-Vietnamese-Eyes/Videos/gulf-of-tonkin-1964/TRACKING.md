@@ -5,6 +5,7 @@
 - **Trục nội dung ([D-142](../../../../Decisions/D-142_amn13-two-content-axes-military-and-human-stories.md)):** **Trục 1 — Military History & Operations** (kết hợp góc nhìn con người thực địa)
 - **Hệ thống kể chuyện:** **A. Military Documentary Storytelling** ([`01_EDITORIAL_RULES.md` §2.A](../../rules/01_EDITORIAL_RULES.md))
 - **Ngày khởi tạo:** 2026-11-13 (Cập nhật cấu trúc 8 tầng: 2026-11-19)
+- **Bản chuẩn của video:** bản tiếng Việt (`long/vi`, [D-143](../../../../Decisions/D-143_amn13-vietnamese-is-the-baseline-variant.md)); bản EN dẫn xuất từ bản VI
 - **Trạng thái tổng thể:** 🟡 In progress (Đã hoàn tất trọn vẹn Tầng 1 đến Tầng 7 của Hệ thống 8 tầng D-141; QG-7 đạt 🟢 PASS; sẵn sàng trình Owner duyệt 🔴 HUMAN GATE 2 trước khi thu âm và xuất bản cuối)
 
 ---
@@ -26,7 +27,7 @@
 | Biến thể | Cổng QG-3 / 🔴 HG-1 (Đạo diễn) | Cổng QG-4 (Cấu trúc) | Cổng QG-5 (Kịch bản) | Cổng QG-6 (Storyboard/Âm thanh) | Cổng QG-7 (Phản biện 5 vai) | 🔴 Cổng HG-2 (Owner duyệt Gói Tiền kỳ) | Dựng vidkit / Thu âm | 🔴 Cổng HG-3 / QG-8 (QC & Duyệt xuất bản) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Bản dài EN (`long/en`)** | 🟢 PASS | 🟢 PASS | 🟢 PASS (1.979 từ, 27 beat) | 🟢 PASS (42 Shots & Sound 4 lớp) | 🟢 PASS (Đạt chuẩn) | 🟡 Sẵn sàng trình duyệt | ⚪ Chờ duyệt HG-2 | ⚪ Pending |
-| **Bản dài VI (`long/vi`)** | 🟢 PASS | 🟢 PASS | 🟢 PASS (4.098 từ, khớp 100% S2) | 🟢 PASS (42 Shots & Sound 4 lớp) | 🟢 PASS (Đạt chuẩn) | 🟡 Sẵn sàng trình duyệt | 🟡 `VP-005_vi` đã dựng 18m27s MP4 | ⚪ Pending |
+| **Bản dài VI (`long/vi`)** | 🟢 PASS | 🟢 PASS | 🟢 PASS (4.098 từ, khớp 100% S2) | 🟢 PASS (42 Shots & Sound 4 lớp) | 🟢 PASS (Đạt chuẩn) | 🟡 Sẵn sàng trình duyệt | ⚪ Chưa dựng: `video-check` (2026-11-19) báo thiếu `voice_vi.mp3` và `subtitles_vi.srt`; không có file `.mp4` trên máy. 18:27 là ước tính của kịch bản | ⚪ Pending |
 | **Bản ngắn EN (`short/en`)** | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
 | **Bản ngắn VI (`short/vi`)** | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
 
