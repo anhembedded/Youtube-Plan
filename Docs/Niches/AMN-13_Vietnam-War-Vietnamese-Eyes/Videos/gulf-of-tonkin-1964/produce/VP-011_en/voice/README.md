@@ -3,7 +3,8 @@
 - **Giọng:** Chuck Miller, Deep, Raspy, American (ElevenLabs; thiết lập trong tên tệp gốc `pvc_s50_sim75_v4`), tạo 2026-11-19 bởi Owner Nathan Tran.
 - **Nguồn lời đọc:** [`Kit-script_short_en.md`](../Kit-script_short_en.md) cột Voice-over, khớp từng chữ với [`05_SCRIPT.md`](../../../short/en/05_SCRIPT.md) bản 0.3.
 - **Thứ tự:** các tệp tải về được gán theo giờ tạo (14:21 đến 14:28), cảnh 1 đến 6; **chưa nghe đối chiếu nội dung**: Owner nghe và báo nếu có tệp sai cảnh.
-- **Việc kế tiếp (Tầng 8):** `video-join-voice` ghép thành một tệp, `video-subtitles` làm phụ đề, đặt `inputs.voice` và `inputs.subtitles` của `project.json`, dựng thử và đo nhịp.
+- **Đã làm (2026-11-19):** `video-join-voice` ghép thành [`voice_en.wav`](voice_en.wav) (87,7 giây, gồm khoảng nghỉ giữa cảnh); `video-subtitles` làm [`subtitles_en.srt`](subtitles_en.srt) (một cảnh báo "caption 31,08 s đọc 28,6 ký tự/giây" đã chấp nhận, nghe lại nếu thấy khó đọc); `project.json` đã trỏ `inputs.voice` và `inputs.subtitles` vào hai tệp này. `video-check`: complete; `video-pacing`: không phát hiện.
+- **Việc kế tiếp:** khai âm thanh vào `scenes.json`, dựng thử và duyệt (HG-3).
 
 | Cảnh | Tệp | Tạo lúc | Số từ | Dài thật (s) | Cửa sổ kịch bản (s) | Lệch (s) | Tệp gốc (Downloads) | Lời đọc |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
@@ -15,3 +16,5 @@
 | SC-6 | [`SC-6.mp3`](SC-6.mp3) | 14:28:36 | 13 | 8.3 | 6 | +2.3 | `ElevenLabs_2026-11-19T14_28_36_Chuck Miller - Deep, Raspy, American_pvc_s50_sim75_v4.mp3` | Both readings remain. The surviving records cannot tell us exactly how they diverged. |
 
 **Tổng các tệp giọng: 81.0 giây** (chưa tính khoảng lặng giữa cảnh và 2 giây lặng ở SC-3); cửa sổ kịch bản 73 giây, tối đa 75 giây. Đây là số đo thật từ giọng; nếu vượt thì dùng thứ tự cắt ở `05_SCRIPT.md` §5 mục 4 hoặc tạo lại cảnh dài với tốc độ nhanh hơn.
+
+**Sau khi ghép:** các cảnh dài 6,6 / 12,2 / 17,7 / 14,1 / 19,4 / 6,9 giây (tổng 76,9 giây, theo `video-pacing`); với khoảng nghỉ giữa cảnh, tệp ghép dài 87,7 giây. Trần 75 giây đã bỏ (Owner: dưới 3 phút là được).

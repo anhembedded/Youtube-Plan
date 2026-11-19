@@ -2,6 +2,7 @@
 
 - **Video:** The Gulf of Tonkin Incident 1964 (`gulf-of-tonkin-1964`)
 - **Format:** short (vertical 9:16, YouTube Shorts and Facebook Reels, target 70 seconds, maximum 75)
+**Owner decision (2026-11-19, chat: *"cái trần không quan trọng, dưới 3 phút là được"*): for this Short the 75-second ceiling no longer applies; any length under 3 minutes is accepted.** The measured voice is about 81 seconds before gaps (`produce/VP-011_en/voice/README.md`).
 - **Language:** en (source language; the Vietnamese version is adapted from it later, D-127)
 - **Niche:** AMN-13 (Where They Stood: Vietnam War)
 - **Date:** 2026-11-19; draft 0.3 after the independent review (QG-7, defects ERR-01, 02, 07, 08, 10, 12 in [`../07_REVIEW_REPORT.md`](../07_REVIEW_REPORT.md)); draft 0.2 followed the owner's Layer 5 review the same day
