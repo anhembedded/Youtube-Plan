@@ -1,6 +1,8 @@
 """FX-05: a circular magnified inset of one detail."""
 from __future__ import annotations
 
+from collections import OrderedDict
+
 from PIL import Image, ImageDraw
 
 from vidkit.core import Camera, Canvas, Crop, Ctx, ImageSampler, Picture, Span
@@ -29,6 +31,7 @@ class Loupe(Overlay):
         check_positive(zoom_in, "zoom_in", "FX-05")
         self._picture, self._camera, self._sampler, self._box, self._span = picture, camera, sampler, box, Span.from_value(span)
         self._size, self._anchor, self._zoom_in, self._edge, self._room = size, anchor, zoom_in, edge, room
+        self._mask_cache: OrderedDict = OrderedDict()
 
     @property
     def moving(self) -> bool:
@@ -64,11 +67,20 @@ class Loupe(Overlay):
             return
         cx, cy, half = self.region()
         inset = self._sampler.sample(self._picture, Crop(cx - half, cy - half, 2 * half), (d, d))
-        mask = Image.new("L", (d * 3, d * 3), 0)
-        ImageDraw.Draw(mask).ellipse((0, 0, d * 3 - 1, d * 3 - 1), fill=round(255 * a))
+        mkey = (d, a)
+        circle_mask = self._mask_cache.get(mkey)
+        if circle_mask is not None:
+            self._mask_cache.move_to_end(mkey)
+        else:
+            mask = Image.new("L", (d * 3, d * 3), 0)
+            ImageDraw.Draw(mask).ellipse((0, 0, d * 3 - 1, d * 3 - 1), fill=round(255 * a))
+            circle_mask = mask.resize((d, d), Image.Resampling.LANCZOS)
+            self._mask_cache[mkey] = circle_mask
+            while len(self._mask_cache) > 4:
+                self._mask_cache.popitem(last=False)
         layer, centre = Image.new("RGBA", (w, h), (0, 0, 0, 0)), (round(w * self._anchor[0]), round(h * self._anchor[1]))
         inset_img = inset.image if hasattr(inset, "image") else inset
-        layer.paste(inset_img, (centre[0] - d // 2, centre[1] - d // 2), mask.resize((d, d), Image.Resampling.LANCZOS))
+        layer.paste(inset_img, (centre[0] - d // 2, centre[1] - d // 2), circle_mask)
         draw, k = ImageDraw.Draw(layer), w / ctx.theme.reference_width
         ring = ctx.theme.accent + (round(255 * a),)
         draw.ellipse((centre[0] - d // 2, centre[1] - d // 2, centre[0] + d // 2, centre[1] + d // 2), outline=ring, width=max(2, round(6 * k)))
@@ -78,5 +90,6 @@ class Loupe(Overlay):
         canvas.composite(layer)
 
     def clear_cache(self) -> None:
-        """Clears transient sampler cache (PRB-5, EPIC-016F)."""
+        """Clears transient sampler and mask caches (PRB-5, EPIC-016F, EPIC-016H)."""
         self._sampler.clear_cache()
+        self._mask_cache.clear()

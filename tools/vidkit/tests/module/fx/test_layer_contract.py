@@ -64,3 +64,25 @@ class TestEveryLayer(unittest.TestCase):
                     shots.append(canvas.image.tobytes())
                     self.assertTrue(all(canvas.image.getpixel((x, y))[3] == 255 for x in range(0, 270, 9) for y in range(0, 480, 9)))
                 self.assertEqual(shots[0], shots[1])
+
+    def test_every_layer_static_spans_and_clear_cache(self):
+        """CR-5, EPIC-016H: every declared static_span produces pixel-identical frames at two distinct timestamps, and clear_cache preserves output."""
+        from vidkit.core import Span
+        ctx = make_ctx()
+        for cls, layer in check_samples(self, Layer, SAMPLES):
+            with self.subTest(cls.__name__):
+                self.assertIsInstance(layer.static_spans, tuple)
+                for s in layer.static_spans:
+                    self.assertIsInstance(s, Span)
+                    self.assertGreaterEqual(s.start, layer.span.start - 1e-9)
+                    self.assertLessEqual(s.end, layer.span.end + 1e-9)
+                    t1 = s.start + 0.25 * s.duration
+                    t2 = s.start + 0.75 * s.duration
+                    c1, c2 = PillowCanvas((270, 480), (10, 20, 30)), PillowCanvas((270, 480), (10, 20, 30))
+                    layer.draw(c1, t1, ctx)
+                    layer.draw(c2, t2, ctx)
+                    self.assertEqual(c1.image.tobytes(), c2.image.tobytes())
+                    layer.clear_cache()
+                    c3 = PillowCanvas((270, 480), (10, 20, 30))
+                    layer.draw(c3, t1, ctx)
+                    self.assertEqual(c1.image.tobytes(), c3.image.tobytes())

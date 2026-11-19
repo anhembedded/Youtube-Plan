@@ -44,6 +44,11 @@ class ObjectCaption(Overlay):
     def text(self) -> str:
         return " ".join((self._name, *self._lines))
 
+    @property
+    def static_spans(self) -> tuple[Span, ...]:
+        s, e = self._span.start + self._edge, self._span.end - self._edge
+        return (Span(s, e),) if s < e else ()
+
     def amount(self, t: float) -> float:
         return fade(t, self._span[0], self._span[1], self._edge)
 

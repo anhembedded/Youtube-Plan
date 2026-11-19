@@ -31,6 +31,7 @@ class SubtitleLayer(Overlay):
     def __init__(self, cues: Sequence[tuple[float, float, str]], span: Span | tuple[float, float], size: int = 48, bottom: float = 0.84, edge: float = 0.12,
                  highlight: bool = False) -> None:
         self._cache: OrderedDict = OrderedDict()
+        self._word_cache: OrderedDict = OrderedDict()
         self._cues, self._span, self._size, self._bottom, self._edge, self._highlight = tuple(cues), Span.from_value(span), size, bottom, edge, highlight
 
     @property
@@ -61,9 +62,24 @@ class SubtitleLayer(Overlay):
         text = self._current(t)
         return None if text is None else ctx.text.ink_bounds(self._render(text, size, ctx, 1.0))
 
+    @property
+    def static_spans(self) -> tuple[Span, ...]:
+        if self._highlight:
+            return ()
+        ordered = sorted((s, e) for s, e, _ in self._cues)
+        if any(ordered[i + 1][0] < ordered[i][1] for i in range(len(ordered) - 1)):
+            return ()
+        spans = []
+        for s, e in ordered:
+            edge = min(self._edge, (e - s) / 2)
+            a, b = max(self._span.start, s + edge), min(self._span.end, e - edge)
+            if a < b:
+                spans.append(Span(a, b))
+        return tuple(spans)
+
     def _render(self, text: str, size: tuple[int, int], ctx: Ctx, amount: float):
         """A cue is drawn once per size, context and fade amount (full amount for most of its time), then reused (EPIC-014A)."""
-        return cached_layer(self._cache, (text, size, amount), (ctx.theme, ctx.fonts, ctx.text), lambda: self._draw(text, size, ctx, amount), 2)
+        return cached_layer(self._cache, (text, size, amount), (ctx.theme, ctx.fonts, ctx.text), lambda: self._draw(text, size, ctx, amount), 12)
 
     def _draw(self, text: str, size: tuple[int, int], ctx: Ctx, amount: float):
         font, lines = self._lines(text, size, ctx)
@@ -106,7 +122,7 @@ class SubtitleLayer(Overlay):
         index = self.spoken_word(t)
         if index is None:
             return Image.new("RGBA", size, (0, 0, 0, 0))
-        return cached_layer(self._cache, ("word", text, index, size, amount), (ctx.theme, ctx.fonts, ctx.text),
+        return cached_layer(self._word_cache, ("word", text, index, size, amount), (ctx.theme, ctx.fonts, ctx.text),
                             lambda: self._draw_word(index, text, size, ctx, amount), 2)
 
     def _draw_word(self, index: int, text: str, size: tuple[int, int], ctx: Ctx, amount: float):
@@ -130,3 +146,4 @@ class SubtitleLayer(Overlay):
     def clear_cache(self) -> None:
         """Clears transient rendered subtitle ink cache (PRB-5, EPIC-016F)."""
         self._cache.clear()
+        self._word_cache.clear()

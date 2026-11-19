@@ -2,10 +2,11 @@
 from __future__ import annotations
 
 from collections.abc import Sequence
+import math
 
 from PIL import Image, ImageDraw, ImageFilter
 
-from vidkit.core import Camera, Canvas, Ctx, Span
+from vidkit.core import Camera, Canvas, Ctx, ImagePatch, Span
 from vidkit.scene import LayerKind
 
 from ..contracts.overlay import Overlay
@@ -81,9 +82,19 @@ class MapJourney(Overlay):
         k = w / ctx.theme.reference_width
         route, stops = self._route(t)
         to_frame = self._camera.transform_at(t)
-        glow, line = Image.new("RGBA", (w, h), (0, 0, 0, 0)), Image.new("RGBA", (w, h), (0, 0, 0, 0))
-        ImageDraw.Draw(glow).line(route, fill=ctx.theme.accent + (round(230 * a),), width=max(4, round(16 * k)), joint="curve")
-        canvas.composite(glow.filter(ImageFilter.GaussianBlur(8 * k)))
+        blur_r = 8 * k
+        gw = max(4, round(16 * k))
+        pad = math.ceil(blur_r * 4) + gw + 4
+        xs = [p[0] for p in route]
+        ys = [p[1] for p in route]
+        px0, py0 = max(0, math.floor(min(xs)) - pad), max(0, math.floor(min(ys)) - pad)
+        px1, py1 = min(w, math.ceil(max(xs)) + pad), min(h, math.ceil(max(ys)) + pad)
+        if px1 > px0 and py1 > py0:
+            glow = Image.new("RGBA", (px1 - px0, py1 - py0), (0, 0, 0, 0))
+            shifted = [(x - px0, y - py0) for x, y in route]
+            ImageDraw.Draw(glow).line(shifted, fill=ctx.theme.accent + (round(230 * a),), width=gw, joint="curve")
+            canvas.composite(ImagePatch(glow.filter(ImageFilter.GaussianBlur(blur_r)), (px0, py0), False, None, (w, h)))
+        line = Image.new("RGBA", (w, h), (0, 0, 0, 0))
         draw = ImageDraw.Draw(line)
         draw.line(route, fill=(255, 255, 255, round(255 * a)), width=max(2, round(5 * k)), joint="curve")
         for i, p in enumerate(self._points[:stops]):

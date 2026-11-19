@@ -1,6 +1,7 @@
 """FX-08 museum map plate with Natural Earth vectors, coordinate graticule and neatline (VK-72, PRO-003, D-022, D-108)."""
 from __future__ import annotations
 
+from collections import OrderedDict
 from collections.abc import Sequence
 import math
 
@@ -10,6 +11,7 @@ from vidkit.core import Canvas, Ctx, MapSource, Rect, Span, VidkitError
 from vidkit.scene import Layer, LayerKind
 
 from .drawing import draw_spaced, fade, measure_spaced, wrap_text
+from .ink_cache import cached_layer
 
 __all__ = ["MapPlate"]
 
@@ -89,6 +91,7 @@ class MapPlate(Layer):
         self._edge = edge
         self._graticule = graticule
         self._scale_bar = scale_bar
+        self._cache: OrderedDict = OrderedDict()
 
     @property
     def span(self) -> Span:
@@ -264,11 +267,16 @@ class MapPlate(Layer):
             d.ellipse((px - r, py - r, px + r, py + r), fill=ctx.theme.accent + (round(255 * a),), outline=ink_c, width=rw)
             draw_spaced(d, (rect[0], rect[1]), p["name"].upper(), place_f, ink_c, 0.12)
 
-    def draw(self, canvas: Canvas, t: float, ctx: Ctx) -> None:
-        a = self.amount(t)
-        if a <= 0:
-            return
-        w, h = canvas.size
+    @property
+    def static_spans(self) -> tuple[Span, ...]:
+        s, e = self._span.start + self._edge, self._span.end - self._edge
+        return (Span(s, e),) if s < e else ()
+
+    def clear_cache(self) -> None:
+        self._cache.clear()
+
+    def _paint_layer(self, size: tuple[int, int], ctx: Ctx, a: float) -> Image.Image:
+        w, h = size
         k = w / ctx.theme.reference_width
         layer = Image.new("RGBA", (w, h), (0, 0, 0, 0))
         d = ImageDraw.Draw(layer)
@@ -293,7 +301,18 @@ class MapPlate(Layer):
         self._draw_scale_bar(d, ctx, box, a, k)
         self._draw_route_and_places(d, ctx, (w, h), a, k)
         self._draw_labels(d, ctx, w, h, self._box_coords(w, h)[2], a, k)
-        canvas.composite(layer)
+        return layer
+
+    def draw(self, canvas: Canvas, t: float, ctx: Ctx) -> None:
+        a = self.amount(t)
+        if a <= 0:
+            return
+        if a >= 1.0:
+            patch = cached_layer(self._cache, canvas.size, (ctx.theme, ctx.fonts, ctx.text, self._map_source),
+                                 lambda: self._paint_layer(canvas.size, ctx, 1.0), limit=2)
+            canvas.composite(patch)
+            return
+        canvas.composite(self._paint_layer(canvas.size, ctx, a))
 
     def _draw_labels(self, d: ImageDraw.ImageDraw, ctx: Ctx, w: int, h: int, x1: float, a: float, k: float) -> None:
         pad = max(20, round(30 * k))

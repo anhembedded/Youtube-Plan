@@ -83,3 +83,8 @@ class Layer(ABC):
     def clear_cache(self) -> None:
         """Clears transient render caches (PRB-5, EPIC-016F)."""
         pass
+
+    @property
+    def static_spans(self) -> tuple[Span, ...]:
+        """Spans (scene time) within which consecutive frames of this layer are pixel-identical (CR-5, EPIC-016H)."""
+        return ()

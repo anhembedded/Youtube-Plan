@@ -32,6 +32,10 @@ class SourceLineLayer(Layer):
     def span(self) -> Span:
         return self._span
 
+    @property
+    def static_spans(self) -> tuple[Span, ...]:
+        return (self._span,)
+
     def _ink(self, size: tuple[int, int], ctx: Ctx):
         """The layer is drawn once per frame size and context, then reused (EPIC-014A)."""
         return cached_layer(self._cache, size, (ctx.theme, ctx.fonts, ctx.text), lambda: self._draw(size, ctx), 2)

@@ -1,11 +1,13 @@
 """A rounded translucent panel with lines of different roles."""
 from __future__ import annotations
 
+from collections import OrderedDict
 from collections.abc import Sequence
+import math
 
 from PIL import Image, ImageDraw
 
-from vidkit.core import Canvas, Ctx, Rect, TextStyle
+from vidkit.core import Canvas, Ctx, ImagePatch, Rect, TextStyle
 
 from ..contracts.card_painter import CardPainter
 from ..models.card_line import CardLine
@@ -29,6 +31,18 @@ class PanelCardPainter(CardPainter):
 
     def __init__(self, slide: float = 0.45) -> None:
         self._slide = slide
+        self._cache: OrderedDict = OrderedDict()
+
+    @property
+    def slide_seconds(self) -> float:
+        return self._slide
+
+    @property
+    def supports_pulse(self) -> bool:
+        return True
+
+    def clear_cache(self) -> None:
+        self._cache.clear()
 
     @staticmethod
     def _as_lines(lines: Sequence[str | CardLine]) -> list[CardLine]:
@@ -66,27 +80,82 @@ class PanelCardPainter(CardPainter):
     def _ring(self, canvas: Canvas, ctx: Ctx, box, progress: float, amount: float, pulse: float, k: float) -> None:
         phase = progress % pulse / pulse
         grow = 40 * phase * k
-        ring = Image.new("RGBA", canvas.size, (0, 0, 0, 0))
-        ImageDraw.Draw(ring).rounded_rectangle((box[0] - grow, box[1] - grow, box[2] + grow, box[3] + grow), radius=28 * k + grow,
-                                               outline=ctx.theme.accent + (round(200 * amount * (1 - phase)),), width=max(2, round(3 * k)))
-        canvas.composite(ring)
+        stroke_w = max(2, round(3 * k))
+        pad = math.ceil(grow) + stroke_w + 4
+        w, h = canvas.size
+        px0, py0 = max(0, math.floor(box[0]) - pad), max(0, math.floor(box[1]) - pad)
+        px1, py1 = min(w, math.ceil(box[2]) + pad), min(h, math.ceil(box[3]) + pad)
+        if px1 <= px0 or py1 <= py0:
+            return
+        ring = Image.new("RGBA", (px1 - px0, py1 - py0), (0, 0, 0, 0))
+        ImageDraw.Draw(ring).rounded_rectangle(
+            (box[0] - grow - px0, box[1] - grow - py0, box[2] + grow - px0, box[3] + grow - py0),
+            radius=28 * k + grow,
+            outline=ctx.theme.accent + (round(200 * amount * (1 - phase)),),
+            width=stroke_w,
+        )
+        canvas.composite(ImagePatch(ring, (px0, py0), False, None, canvas.size))
 
-    def _rule(self, canvas: Canvas, ctx: Ctx, box, top: float, amount: float, k: float) -> None:
-        layer = Image.new("RGBA", canvas.size, (0, 0, 0, 0))
+    def _rule_patch(self, frame_size: tuple[int, int], ctx: Ctx, box, top: float, amount: float, k: float) -> ImagePatch:
         pad = 30 * k
-        ImageDraw.Draw(layer).line((box[0] + pad, top, box[2] - pad, top), fill=ctx.theme.accent + (round(150 * amount),), width=max(1, round(2 * k)))
-        canvas.composite(layer)
+        stroke_w = max(1, round(2 * k))
+        w, h = frame_size
+        px0, py0 = max(0, math.floor(box[0] + pad) - stroke_w - 2), max(0, math.floor(top) - stroke_w - 2)
+        px1, py1 = min(w, math.ceil(box[2] - pad) + stroke_w + 2), min(h, math.ceil(top) + stroke_w + 2)
+        if px1 <= px0 or py1 <= py0:
+            return ImagePatch(Image.new("RGBA", (0, 0)), (0, 0), False, None, frame_size)
+        layer = Image.new("RGBA", (px1 - px0, py1 - py0), (0, 0, 0, 0))
+        ImageDraw.Draw(layer).line((box[0] + pad - px0, top - py0, box[2] - pad - px0, top - py0),
+                                   fill=ctx.theme.accent + (round(150 * amount),), width=stroke_w)
+        return ImagePatch(layer, (px0, py0), False, None, frame_size)
+
+    def _build_static(self, frame_size: tuple[int, int], ctx: Ctx, lines: Sequence[str | CardLine], y: float, size: int):
+        w, _ = frame_size
+        k = w / ctx.theme.reference_width
+        rows, box, top = self._layout(frame_size, ctx, lines, self._slide, y, size)
+        panel_patch = panel(frame_size, box, ctx.theme.background, ctx.theme.accent, 1.0, 28 * k, max(2, 4 * k), glow=10 * k)
+        items = []
+        for role, text, font, height, _ in rows:
+            if role == "rule":
+                items.append(self._rule_patch(frame_size, ctx, box, top + height / 2, 1.0, k))
+            else:
+                colour = ctx.theme.accent if self.ROLES[role][2] else ctx.theme.text
+                style = TextStyle(colour, 255, ctx.theme.stroke, max(1, round(2 * k)))
+                items.append(ctx.text.render_lines(frame_size, [text], font, (w / 2, top + height / 2), style, 1.25))
+            top += height
+        return panel_patch, tuple(items), box
+
+    def _cached_static(self, key, deps: tuple, make):
+        hit = self._cache.get(key)
+        if hit is not None and len(hit[0]) == len(deps) and all(a is b or a == b for a, b in zip(hit[0], deps)):
+            self._cache.move_to_end(key)
+            return hit[1]
+        val = make()
+        self._cache[key] = (deps, val)
+        while len(self._cache) > 8:
+            self._cache.popitem(last=False)
+        return val
 
     def paint(self, canvas: Canvas, ctx: Ctx, lines: Sequence[str | CardLine], progress: float, amount: float, y: float, size: int, pulse: float | None) -> None:
         w, _ = canvas.size
         k = w / ctx.theme.reference_width
+        if progress >= self._slide and amount >= 1.0:
+            key = (canvas.size, tuple((x.text, x.style) if isinstance(x, CardLine) else (str(x), "strong") for x in lines), y, size)
+            panel_patch, items, box = self._cached_static(key, (ctx.theme, ctx.fonts, ctx.text),
+                                                          lambda: self._build_static(canvas.size, ctx, lines, y, size))
+            canvas.composite(panel_patch)
+            if pulse:
+                self._ring(canvas, ctx, box, progress, amount, pulse, k)
+            for item in items:
+                canvas.composite(item)
+            return
         rows, box, top = self._layout(canvas.size, ctx, lines, progress, y, size)
         canvas.composite(panel(canvas.size, box, ctx.theme.background, ctx.theme.accent, amount, 28 * k, max(2, 4 * k), glow=10 * k))
         if pulse:
             self._ring(canvas, ctx, box, progress, amount, pulse, k)
         for role, text, font, height, _ in rows:
             if role == "rule":
-                self._rule(canvas, ctx, box, top + height / 2, amount, k)
+                canvas.composite(self._rule_patch(canvas.size, ctx, box, top + height / 2, amount, k))
             else:
                 colour = ctx.theme.accent if self.ROLES[role][2] else ctx.theme.text
                 style = TextStyle(colour, round(255 * amount), ctx.theme.stroke, max(1, round(2 * k)))

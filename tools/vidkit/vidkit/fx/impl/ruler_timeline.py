@@ -1,6 +1,7 @@
 """FX-15 ruler timeline with ticks, tiered event labels, breaks, dimensions and silence hatching (VK-71, PRO-003, D-111)."""
 from __future__ import annotations
 
+from collections import OrderedDict
 from collections.abc import Sequence
 
 from PIL import Image, ImageDraw
@@ -9,6 +10,7 @@ from vidkit.core import Canvas, Ctx, Rect, Span, VidkitError
 from vidkit.scene import Layer, LayerKind
 
 from .drawing import draw_spaced, fade, measure_spaced
+from .ink_cache import cached_layer
 
 __all__ = ["RulerTimeline"]
 
@@ -85,6 +87,7 @@ class RulerTimeline(Layer):
         self._minor_step = float(minor_step)
         self._edge = edge
         self._y = y
+        self._cache: OrderedDict = OrderedDict()
 
     @property
     def span(self) -> Span:
@@ -244,11 +247,16 @@ class RulerTimeline(Layer):
                 break
         draw_spaced(d, (x, y), text, foot_f, ctx.theme.rule + (round(255 * a),), 0.15)
 
-    def draw(self, canvas: Canvas, t: float, ctx: Ctx) -> None:
-        a = self.amount(t)
-        if a <= 0:
-            return
-        w, h = canvas.size
+    @property
+    def static_spans(self) -> tuple[Span, ...]:
+        s, e = self._span.start + self._edge, self._span.end - self._edge
+        return (Span(s, e),) if s < e else ()
+
+    def clear_cache(self) -> None:
+        self._cache.clear()
+
+    def _paint_layer(self, size: tuple[int, int], ctx: Ctx, a: float) -> Image.Image:
+        w, h = size
         k = w / ctx.theme.reference_width
         layer = Image.new("RGBA", (w, h), (0, 0, 0, 0))
         d = ImageDraw.Draw(layer)
@@ -265,4 +273,15 @@ class RulerTimeline(Layer):
         self._draw_dimensions(d, ctx, xa, xb, ry, k, a)
         self._draw_silences(d, ctx, xa, xb, ry, k, a)
         self._draw_footer(d, ctx, (w, h), (xa, xb, ry), k, a)
-        canvas.composite(layer)
+        return layer
+
+    def draw(self, canvas: Canvas, t: float, ctx: Ctx) -> None:
+        a = self.amount(t)
+        if a <= 0:
+            return
+        if a >= 1.0:
+            patch = cached_layer(self._cache, canvas.size, (ctx.theme, ctx.fonts, ctx.text),
+                                 lambda: self._paint_layer(canvas.size, ctx, 1.0), limit=2)
+            canvas.composite(patch)
+            return
+        canvas.composite(self._paint_layer(canvas.size, ctx, a))

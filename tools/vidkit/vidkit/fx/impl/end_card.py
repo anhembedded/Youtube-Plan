@@ -1,6 +1,7 @@
 """FX-21: the museum record end card: a label card with the object's fields and a Follow bar (VK-73, CH-9, D-062, D-066)."""
 from __future__ import annotations
 
+from collections import OrderedDict
 from collections.abc import Sequence
 
 from PIL import Image, ImageDraw
@@ -10,6 +11,7 @@ from vidkit.scene import LayerKind
 
 from ..contracts.overlay import Overlay
 from .drawing import draw_spaced, draw_spaced_on_baseline, fade, wrap_text
+from .ink_cache import cached_layer
 
 __all__ = ["EndCard"]
 
@@ -35,6 +37,7 @@ class EndCard(Overlay):
         self._fields = tuple((str(a).strip(), str(b).strip()) for a, b in fields)
         self._museum, self._credit, self._promise, self._follow = museum.strip(), credit.strip(), promise.strip(), follow.strip()
         self._edge, self._bottom = edge, bottom
+        self._cache: OrderedDict = OrderedDict()
 
     @property
     def span(self) -> Span:
@@ -107,12 +110,17 @@ class EndCard(Overlay):
         box, _, _, bar_h, _, _ = self._geometry(size, ctx)
         return Rect(box[0], max(box[1], 0), box[2], box[3] + bar_h)
 
-    def draw(self, canvas: Canvas, t: float, ctx: Ctx) -> None:
-        a = self.amount(t)
-        if a <= 0:
-            return
-        box, rows, pad, bar_h, k, floor = self._geometry(canvas.size, ctx)
-        layer = Image.new("RGBA", canvas.size, (0, 0, 0, 0))
+    @property
+    def static_spans(self) -> tuple[Span, ...]:
+        s, e = self._span.start + self._edge, self._span.end - self._edge
+        return (Span(s, e),) if s < e else ()
+
+    def clear_cache(self) -> None:
+        self._cache.clear()
+
+    def _paint_layer(self, size: tuple[int, int], ctx: Ctx, a: float) -> Image.Image:
+        box, rows, pad, bar_h, k, floor = self._geometry(size, ctx)
+        layer = Image.new("RGBA", size, (0, 0, 0, 0))
         d = ImageDraw.Draw(layer)
         x0, y0, x1, y1 = box
         th, al = ctx.theme, lambda col, v=1.0: col + (round(255 * a * v),)
@@ -121,7 +129,18 @@ class EndCard(Overlay):
         self._draw_rows(d, rows, (x0 + pad + round(8 * k), y0 + pad, x1 - pad), ctx, al, floor)
         if self._follow:
             self._draw_bar(d, (x0, y1, x1, y1 + bar_h), (x0 + pad + round(8 * k), x1 - pad), ctx, al, floor)
-        canvas.composite(layer)
+        return layer
+
+    def draw(self, canvas: Canvas, t: float, ctx: Ctx) -> None:
+        a = self.amount(t)
+        if a <= 0:
+            return
+        if a >= 1.0:
+            patch = cached_layer(self._cache, canvas.size, (ctx.theme, ctx.fonts, ctx.text),
+                                 lambda: self._paint_layer(canvas.size, ctx, 1.0), limit=2)
+            canvas.composite(patch)
+            return
+        canvas.composite(self._paint_layer(canvas.size, ctx, a))
 
     def _draw_rows(self, d: ImageDraw.ImageDraw, rows, origin: tuple[int, int, int], ctx: Ctx, al, floor: int) -> None:
         x, y, xr = origin

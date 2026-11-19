@@ -61,6 +61,10 @@ class TimedLayer(Layer):
     def transitions(self) -> tuple[Span, ...]:
         return self._layer.transitions
 
+    @property
+    def static_spans(self) -> tuple[Span, ...]:
+        return self._layer.static_spans
+
     def bounds(self, t: float, ctx: Ctx, size: tuple[int, int]) -> Rect | None:
         return self._layer.bounds(t, ctx, size)
 

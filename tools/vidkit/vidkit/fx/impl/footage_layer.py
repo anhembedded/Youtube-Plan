@@ -1,6 +1,7 @@
 """FX-17: a short piece of archive film played in the frame, with grain, a dark edge and fades."""
 from __future__ import annotations
 
+from collections import OrderedDict
 import random
 
 from PIL import Image, ImageChops
@@ -38,6 +39,7 @@ class FootageLayer(Overlay):
         self._clip, self._sampler, self._source, self._span, self._speed, self._fit = clip, sampler, source, Span.from_value(span), speed, fit
         self._focus, self._push, self._grain, self._vignette, self._fade = focus, push, grain, vignette, fade
         self._tile = self._grain_tile(grain, seed) if grain > 0 else None
+        self._vignette_cache: OrderedDict = OrderedDict()
 
     @staticmethod
     def _grain_tile(grain: float, seed: int) -> Image.Image:
@@ -92,9 +94,18 @@ class FootageLayer(Overlay):
                     noise.paste(self._tile, (x, y))
             image = ImageChops.add(image, Image.merge("RGB", (noise, noise, noise)), 1.0, -128)
         if self._vignette > 0:
-            ramp = Image.radial_gradient("L").resize(image.size, Image.BILINEAR)
-            mask = ramp.point(lambda v: round(self._vignette * max(0, v - 96) * 255 / 159))
-            image = Image.composite(Image.new("RGB", image.size, (0, 0, 0)), image, mask)
+            hit = self._vignette_cache.get(image.size)
+            if hit is not None:
+                self._vignette_cache.move_to_end(image.size)
+                mask, black = hit
+            else:
+                ramp = Image.radial_gradient("L").resize(image.size, Image.BILINEAR)
+                mask = ramp.point(lambda v: round(self._vignette * max(0, v - 96) * 255 / 159))
+                black = Image.new("RGB", image.size, (0, 0, 0))
+                self._vignette_cache[image.size] = (mask, black)
+                while len(self._vignette_cache) > 2:
+                    self._vignette_cache.popitem(last=False)
+            image = Image.composite(black, image, mask)
         return image
 
     def draw(self, canvas: Canvas, t: float, ctx: Ctx) -> None:
@@ -109,5 +120,6 @@ class FootageLayer(Overlay):
             canvas.composite(shown.convert("RGBA"), a)
 
     def clear_cache(self) -> None:
-        """Clears transient sampler cache (PRB-5, EPIC-016F)."""
+        """Clears transient sampler and vignette caches (PRB-5, EPIC-016F, EPIC-016H)."""
         self._sampler.clear_cache()
+        self._vignette_cache.clear()

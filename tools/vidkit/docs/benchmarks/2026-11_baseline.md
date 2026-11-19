@@ -92,3 +92,40 @@ vidkit bench Docs/Niches/AMN-8_Museum-Object-Stories/Videos/dong-son-short-sword
    - Thẻ và thành phần đứng yên (`InfoCard` tốn tới ~91 ms/lần gọi): sẽ được giải quyết tại [EPIC-016H](incomplete/EPIC-016H_cache-static-content.md) (đệm nội dung đứng yên, vẽ một lần thay vì vẽ lại mỗi khung).
 2. **Điểm nghẽn đa tiến trình (IPC & Scaling):**
    - 4 workers chỉ đạt speedup ~1.9x đến 2.2x (hiệu suất ~48–55 %). Nguyên nhân chính là overhead chuyển byte khung 6.2 MB qua `pickle`/IPC và serialization. Sẽ được tái cấu trúc triệt để tại [EPIC-016F](incomplete/EPIC-016F_parallel-render-inside-contracts.md).
+
+---
+
+## 5. Kết quả sau EPIC-016H (Đệm nội dung tĩnh & làm mờ theo vùng, 2026-11-19)
+
+Đo trên cùng máy Windows (Intel Core i7, 8 nhân logic, Python 3.12) với `--profile-only --every-k 6` ở `1080 × 1920`:
+
+### 5.1 So sánh trên `VP-901` và `VP-001` (ms / lần gọi)
+
+| Lớp hiệu ứng | `VP-901` Trước | `VP-901` Sau | `VP-001` Trước | `VP-001` Sau |
+| :--- | :---: | :---: | :---: | :---: |
+| `InfoCard` | 143.0 ms | **2.4 ms** | 12.8 ms | **2.1 ms** |
+| `TwoLayerCard` | 145.6 ms | **11.3 ms** | 18.3 ms | **5.4 ms** |
+| `QuestionCard` | — | — | 16.6 ms | **2.4 ms** |
+| `Timeline` | 48.3 ms | **23.5 ms** | 59.2 ms | **15.5 ms** |
+| `Spotlight` | 33.8 ms | **28.4 ms** | 56.6 ms | **24.1 ms** |
+| `MapJourney` | — | — | 132.6 ms | **7.0 ms** |
+| `Loupe` | — | — | 34.2 ms | **9.4 ms** |
+| `SubtitleLayer` | 6.3 ms | **3.6 ms** | 10.4 ms | **5.2 ms** |
+| **Tổng vẽ khung (`scene.frame`)** | **195.4 ms** | **71.4 ms** | **173.8 ms** | **81.0 ms** |
+
+### 5.2 Đo riêng từng hiệu ứng ở trạng thái tĩnh (1080 × 1920, khung đầu vs khung đệm)
+
+| Hiệu ứng | Khung đầu (Cold) | Khung đệm (Warm) |
+| :--- | :---: | :---: |
+| `InfoCard(Panel)` | 11.90 ms | **0.62 ms** |
+| `InfoCard(Label)` | 1.98 ms | **0.62 ms** |
+| `SourceTag` | 1.91 ms | **0.38 ms** |
+| `Dateline` | 1.51 ms | **0.25 ms** |
+| `ObjectCaption` | 3.79 ms | **0.13 ms** |
+| `MiniMap(view)` | 5.28 ms | **0.81 ms** |
+| `EndCard` | 7.03 ms | **1.85 ms** |
+| `RulerTimeline` | 12.75 ms | **7.25 ms** |
+| `MapPlate` | 22.23 ms | **8.03 ms** |
+| `MapJourney` | 10.38 ms | **9.80 ms** |
+| `Loupe` | 18.22 ms | **8.57 ms** |
+| `Timeline` | 19.90 ms | **12.56 ms** |

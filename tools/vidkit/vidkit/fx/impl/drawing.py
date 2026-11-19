@@ -1,9 +1,11 @@
 """Small stateless drawing helpers shared by the effects."""
 from __future__ import annotations
 
+import math
+
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
-from vidkit.core import Colour, VidkitError
+from vidkit.core import Colour, ImagePatch, VidkitError
 
 __all__ = ["check_box", "check_positive", "draw_spaced", "draw_spaced_on_baseline", "ease", "fade", "measure_spaced", "panel", "tint", "wrap_text"]
 
@@ -94,16 +96,24 @@ def tint(size: tuple[int, int], colour: Colour, alpha: float) -> Image.Image:
 
 
 def panel(size: tuple[int, int], box: tuple[float, float, float, float], fill: Colour, outline: Colour, opacity: float, radius: float,
-          line: float, glow: float = 0.0) -> Image.Image:
-    """A rounded translucent panel with an outline on a transparent layer; `glow` > 0 adds a soft halo of the outline colour."""
-    layer = Image.new("RGBA", size, (0, 0, 0, 0))
+          line: float, glow: float = 0.0) -> ImagePatch:
+    """A rounded translucent panel with an outline on a transparent layer; `glow` > 0 adds a soft halo blurred only around `box`."""
+    w, h = size
+    pad = (math.ceil(glow * 4) if glow > 0 else 2) + math.ceil(line) + 4
+    px0, py0 = max(0, math.floor(box[0]) - pad), max(0, math.floor(box[1]) - pad)
+    px1, py1 = min(w, math.ceil(box[2]) + pad), min(h, math.ceil(box[3]) + pad)
+    if px1 <= px0 or py1 <= py0:
+        return ImagePatch(Image.new("RGBA", (0, 0)), (0, 0), False, None, size)
+    sub_box = (box[0] - px0, box[1] - py0, box[2] - px0, box[3] - py0)
+    sub_size = (px1 - px0, py1 - py0)
+    layer = Image.new("RGBA", sub_size, (0, 0, 0, 0))
     if glow > 0:
-        halo = Image.new("RGBA", size, (0, 0, 0, 0))
-        ImageDraw.Draw(halo).rounded_rectangle(box, radius=radius, outline=outline + (round(150 * opacity),), width=max(1, round(line * 2)))
+        halo = Image.new("RGBA", sub_size, (0, 0, 0, 0))
+        ImageDraw.Draw(halo).rounded_rectangle(sub_box, radius=radius, outline=outline + (round(150 * opacity),), width=max(1, round(line * 2)))
         layer.alpha_composite(halo.filter(ImageFilter.GaussianBlur(glow)))
     draw = ImageDraw.Draw(layer)
-    draw.rounded_rectangle(box, radius=radius, fill=fill + (round(215 * opacity),), outline=outline + (round(255 * opacity),), width=max(1, round(line)))
-    return layer
+    draw.rounded_rectangle(sub_box, radius=radius, fill=fill + (round(215 * opacity),), outline=outline + (round(255 * opacity),), width=max(1, round(line)))
+    return ImagePatch(layer, (px0, py0), False, None, size)
 
 
 def check_box(box: tuple[float, float, float, float], effect: str) -> None:

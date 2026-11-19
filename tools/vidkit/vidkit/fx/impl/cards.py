@@ -54,6 +54,17 @@ class InfoCard(Overlay):
         if a > 0:
             self._get_painter(ctx).paint(canvas, ctx, self._lines, t - self._span[0], a, self._y, self.size, self.pulse)
 
+    @property
+    def static_spans(self) -> tuple[Span, ...]:
+        if self.pulse is not None and self._painter.supports_pulse:
+            return ()
+        s = self._span.start + max(self._edge, self._painter.slide_seconds)
+        e = self._span.end - self._edge
+        return (Span(s, e),) if s < e else ()
+
+    def clear_cache(self) -> None:
+        self._painter.clear_cache()
+
 
 class QuestionCard(InfoCard):
     """A large card with a question at the lower middle of the frame; a ring around it pulses (every 1.2 s) while it is shown.

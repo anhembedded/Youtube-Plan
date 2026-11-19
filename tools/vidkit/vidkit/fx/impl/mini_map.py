@@ -56,6 +56,13 @@ class MiniMap(Overlay):
         return self._span
 
     @property
+    def static_spans(self) -> tuple[Span, ...]:
+        if self._view is None:
+            return ()
+        s, e = self._span.start + self._edge, self._span.end - self._edge
+        return (Span(s, e),) if s < e else ()
+
+    @property
     def text(self) -> str:
         return " ".join(self._labels)
 

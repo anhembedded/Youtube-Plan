@@ -33,6 +33,11 @@ class TextLayer(Layer):
     def span(self) -> Span:
         return self._span
 
+    @property
+    def static_spans(self) -> tuple[Span, ...]:
+        s = self._span.start + max(0.0, self._fade)
+        return (Span(s, self._span.end),) if s < self._span.end else ()
+
     def _ink(self, size: tuple[int, int], ctx: Ctx):
         """The layer is drawn once per frame size and context, then reused (EPIC-014A)."""
         return cached_layer(self._cache, size, (ctx.theme, ctx.fonts, ctx.text), lambda: self._draw(size, ctx), 2)

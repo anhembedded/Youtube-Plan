@@ -1,15 +1,19 @@
 """FX-20: Dateline layer for scene opening time and location (VK-70, PRO-004)."""
 from __future__ import annotations
 
+from collections import OrderedDict
+import math
+
 from PIL import Image, ImageDraw
 
-from vidkit.core import Canvas, Ctx, Rect, Span, VidkitError
+from vidkit.core import Canvas, Ctx, ImagePatch, Rect, Span, VidkitError
 from vidkit.scene import LayerKind
 
 from ..contracts.card_style import CardStyle
 from ..contracts.overlay import Overlay
 from .card_styles import PanelCardStyle
 from .drawing import draw_spaced, fade, measure_spaced, wrap_text
+from .ink_cache import cached_layer
 
 __all__ = ["Dateline"]
 
@@ -39,6 +43,7 @@ class Dateline(Overlay):
         self._size = size
         self._align = align
         self._style = style if style is not None else PanelCardStyle()
+        self._cache: OrderedDict = OrderedDict()
 
     @property
     def span(self) -> Span:
@@ -91,32 +96,53 @@ class Dateline(Overlay):
             return None
         return Rect(*self._layout(size, ctx)[0])
 
-    def draw(self, canvas: Canvas, t: float, ctx: Ctx) -> None:
-        amount = self.amount(t)
-        if amount <= 0:
-            return
-        w, _ = canvas.size
-        k = w / ctx.theme.reference_width
-        box, font, lines, stripe_w, pad_h, pad_v = self._layout(canvas.size, ctx)
-        x0, y0, x1, y1 = box
+    @property
+    def static_spans(self) -> tuple[Span, ...]:
+        s, e = self._span.start + self._edge, self._span.end - self._edge
+        return (Span(s, e),) if s < e else ()
 
-        card_layer = Image.new("RGBA", canvas.size, (0, 0, 0, 0))
-        d = ImageDraw.Draw(card_layer)
+    def clear_cache(self) -> None:
+        self._cache.clear()
+
+    def _paint_patch(self, frame_size: tuple[int, int], ctx: Ctx, amount: float) -> ImagePatch:
+        w, h = frame_size
+        k = w / ctx.theme.reference_width
+        box, font, lines, stripe_w, pad_h, pad_v = self._layout(frame_size, ctx)
+        x0, y0, x1, y1 = box
         rule_w = max(1, round(ctx.theme.rule_weight * k))
+        pad = rule_w + 4
+        px0, py0 = max(0, math.floor(x0) - pad), max(0, math.floor(y0) - pad)
+        px1, py1 = min(w, math.ceil(x1) + pad), min(h, math.ceil(y1) + pad)
+        if px1 <= px0 or py1 <= py0:
+            return ImagePatch(Image.new("RGBA", (0, 0)), (0, 0), False, None, frame_size)
+        card_layer = Image.new("RGBA", (px1 - px0, py1 - py0), (0, 0, 0, 0))
+        d = ImageDraw.Draw(card_layer)
         radius = round(ctx.theme.corner_radius * k)
 
         fill_col = self._style.fill(ctx.theme)
         out_col = self._style.outline(ctx.theme)
-        d.rounded_rectangle(box, radius=radius, fill=fill_col + (round(255 * amount * ctx.theme.panel_opacity),),
+        sbox = (x0 - px0, y0 - py0, x1 - px0, y1 - py0)
+        d.rounded_rectangle(sbox, radius=radius, fill=fill_col + (round(255 * amount * ctx.theme.panel_opacity),),
                             outline=out_col + (round(220 * amount),), width=rule_w)
 
         if stripe_w > 0:
-            d.rectangle((x0, y0, x0 + stripe_w, y1), fill=ctx.theme.accent + (round(255 * amount),))
+            d.rectangle((x0 - px0, y0 - py0, x0 + stripe_w - px0, y1 - py0), fill=ctx.theme.accent + (round(255 * amount),))
 
-        tx = x0 + stripe_w + pad_h
-        ty = y0 + pad_v
+        tx = x0 + stripe_w + pad_h - px0
+        ty = y0 + pad_v - py0
         text_col = self._style.ink(ctx.theme)
         for i, line in enumerate(lines):
             draw_spaced(d, (tx, ty + i * round(font.size * 1.30)), line, font, text_col + (round(255 * amount),), ctx.theme.caps_tracking)
 
-        canvas.composite(card_layer)
+        return ImagePatch(card_layer, (px0, py0), False, None, frame_size)
+
+    def draw(self, canvas: Canvas, t: float, ctx: Ctx) -> None:
+        amount = self.amount(t)
+        if amount <= 0:
+            return
+        if amount >= 1.0:
+            patch = cached_layer(self._cache, canvas.size, (ctx.theme, ctx.fonts, ctx.text),
+                                 lambda: self._paint_patch(canvas.size, ctx, 1.0), limit=2)
+            canvas.composite(patch)
+            return
+        canvas.composite(self._paint_patch(canvas.size, ctx, amount))

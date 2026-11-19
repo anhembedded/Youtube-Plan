@@ -1,15 +1,18 @@
 """A museum-label paper card with left accent stripe and left-aligned text (VK-69, PRO-003, D-111)."""
 from __future__ import annotations
 
+from collections import OrderedDict
 from collections.abc import Sequence
+import math
 
 from PIL import Image, ImageDraw
 
-from vidkit.core import Canvas, Ctx, Rect
+from vidkit.core import Canvas, Ctx, ImagePatch, Rect
 
 from ..contracts.card_painter import CardPainter
 from ..models.card_line import CardLine
 from .drawing import draw_spaced, measure_spaced
+from .ink_cache import cached_layer
 
 __all__ = ["LabelCardPainter"]
 
@@ -29,6 +32,12 @@ class LabelCardPainter(CardPainter):
         "body": ("serif", 0.88),
         "accent": ("sans_bold", 0.75),
     }
+
+    def __init__(self) -> None:
+        self._cache: OrderedDict = OrderedDict()
+
+    def clear_cache(self) -> None:
+        self._cache.clear()
 
     @staticmethod
     def _as_lines(lines: Sequence[str | CardLine]) -> list[CardLine]:
@@ -83,29 +92,44 @@ class LabelCardPainter(CardPainter):
     def box(self, frame_size: tuple[int, int], ctx: Ctx, lines: Sequence[str | CardLine], progress: float, y: float, size: int) -> Rect:
         return Rect(*self._layout(frame_size, ctx, lines, progress, y, size)[1])
 
-    def paint(self, canvas: Canvas, ctx: Ctx, lines: Sequence[str | CardLine], progress: float, amount: float, y: float, size: int, pulse: float | None) -> None:
-        if amount <= 0:
-            return
-        w, _ = canvas.size
+    def _draw_patch(self, frame_size: tuple[int, int], ctx: Ctx, lines: Sequence[str | CardLine], progress: float, amount: float, y: float, size: int) -> ImagePatch:
+        w, h = frame_size
         k = w / ctx.theme.reference_width
-        rows, box, top, stripe_w, pad_h = self._layout(canvas.size, ctx, lines, progress, y, size)
+        rows, box, top, stripe_w, pad_h = self._layout(frame_size, ctx, lines, progress, y, size)
         x0, y0, x1, y1 = box
-        alpha = round(255 * amount * ctx.theme.panel_opacity)
-        card_layer = Image.new("RGBA", canvas.size, (0, 0, 0, 0))
-        d = ImageDraw.Draw(card_layer)
         rule_w = max(1, round(ctx.theme.rule_weight * k))
+        pad = rule_w + 4
+        px0, py0 = max(0, math.floor(x0) - pad), max(0, math.floor(y0) - pad)
+        px1, py1 = min(w, math.ceil(x1) + pad), min(h, math.ceil(y1) + pad)
+        if px1 <= px0 or py1 <= py0:
+            return ImagePatch(Image.new("RGBA", (0, 0)), (0, 0), False, None, frame_size)
+        alpha = round(255 * amount * ctx.theme.panel_opacity)
+        card_layer = Image.new("RGBA", (px1 - px0, py1 - py0), (0, 0, 0, 0))
+        d = ImageDraw.Draw(card_layer)
         radius = round(ctx.theme.corner_radius * k)
-        d.rounded_rectangle(box, radius=radius, fill=ctx.theme.paper + (alpha,), outline=ctx.theme.rule + (round(220 * amount),), width=rule_w)
-        d.rectangle((x0, y0, x0 + stripe_w, y1), fill=ctx.theme.accent + (round(255 * amount),))
-        cur_y = top
-        tx = x0 + stripe_w + pad_h
+        sbox = (x0 - px0, y0 - py0, x1 - px0, y1 - py0)
+        d.rounded_rectangle(sbox, radius=radius, fill=ctx.theme.paper + (alpha,), outline=ctx.theme.rule + (round(220 * amount),), width=rule_w)
+        d.rectangle((x0 - px0, y0 - py0, x0 + stripe_w - px0, y1 - py0), fill=ctx.theme.accent + (round(255 * amount),))
+        cur_y = top - py0
+        tx = x0 + stripe_w + pad_h - px0
         for role, text, font, row_h, _ in rows:
             if role == "rule":
                 ry = round(cur_y + row_h / 2)
-                d.line((tx, ry, x1 - pad_h, ry), fill=ctx.theme.rule + (round(180 * amount),), width=rule_w)
+                d.line((tx, ry, x1 - pad_h - px0, ry), fill=ctx.theme.rule + (round(180 * amount),), width=rule_w)
             elif role == "accent":
                 self._draw_spaced(d, (tx, cur_y), text, font, ctx.theme.accent_deep + (round(255 * amount),), ctx.theme.caps_tracking)
             else:
                 d.text((tx, cur_y), text, font=font, fill=ctx.theme.ink + (round(255 * amount),), anchor="lt")
             cur_y += row_h
-        canvas.composite(card_layer)
+        return ImagePatch(card_layer, (px0, py0), False, None, frame_size)
+
+    def paint(self, canvas: Canvas, ctx: Ctx, lines: Sequence[str | CardLine], progress: float, amount: float, y: float, size: int, pulse: float | None) -> None:
+        if amount <= 0:
+            return
+        if amount >= 1.0:
+            key = (canvas.size, tuple((x.text, x.style) if isinstance(x, CardLine) else (str(x), "strong") for x in lines), y, size)
+            patch = cached_layer(self._cache, key, (ctx.theme, ctx.fonts, ctx.text),
+                                 lambda: self._draw_patch(canvas.size, ctx, lines, progress, 1.0, y, size), limit=8)
+            canvas.composite(patch)
+            return
+        canvas.composite(self._draw_patch(canvas.size, ctx, lines, progress, amount, y, size))
