@@ -15,7 +15,7 @@ from .console_reporter import ConsoleReporter
 from .encoder_choice import add_encoder_argument, make_encoder
 from .json_niche_pack_loader import JsonNichePackLoader
 from .json_project_loader import JsonProjectLoader
-from .render_adapters import add_acceleration_argument, make_sampler
+from .render_adapters import add_acceleration_argument, add_draft_scale_argument, make_sampler, scaled_project
 from .repo_root import find_repo_root
 from .video_build_cli import compose_video, load_pack
 
@@ -33,6 +33,7 @@ def add_scene_arguments(parser: argparse.ArgumentParser) -> None:
     parser.add_argument("--quality", choices=("sample", "final"), default="sample", help="sample: fast draft (default); final: delivery quality")
     add_encoder_argument(parser)
     add_acceleration_argument(parser)
+    add_draft_scale_argument(parser)
     parser.add_argument("--workers", type=int, default=None, help="how many frames to draw at once (default: the processor cores this machine offers)")
     parser.add_argument("--out", type=Path, default=None, help="folder for the clips (default: build/scenes in the project)")
     parser.add_argument("--repo", type=Path, default=None, help="the repository root (default: found by walking up from the project folder)")
@@ -80,10 +81,10 @@ class StandardSceneCommand(SceneCommand):
         """Render each scene asked for to a short clip."""
         try:
             repo = options.repo or self._repo_finder(options.folder)
-            project = self._project_loader.load(options.folder)
+            project = scaled_project(self._project_loader.load(options.folder), options.draft_scale, quality=options.quality)
             pack = load_pack(project, repo) if hasattr(load_pack, "mock_calls") else self._pack_loader.load(project.niche)
             sampler_name = type(make_sampler(options.accel, quality=options.quality)).__name__
-            self._reporter.info(f"sampler: {sampler_name} (quality={options.quality})")
+            self._reporter.info(f"sampler: {sampler_name} (quality={options.quality}, size={project.width}x{project.height})")
             built, ctx, linter = compose_video(project, pack, accel=options.accel, quality=options.quality)
             findings = linter.run(built.scene)
             for f in findings:
@@ -94,12 +95,13 @@ class StandardSceneCommand(SceneCommand):
             wanted = slices_of(built.scene, list(options.scenes))
             out = options.out or project.output / "scenes"
             out.mkdir(parents=True, exist_ok=True)
-            mix = self._sound_mixer.mix(built.cues, built.seconds, out / f"{project.name}_mix.wav", built.loudness)
+            suffix = "_draft" if options.draft_scale < 1.0 else ""
+            mix = self._sound_mixer.mix(built.cues, built.seconds, out / f"{project.name}{suffix}_mix.wav", built.loudness)
             encoder = make_encoder(options, EncodeProfile.final() if options.quality == "final" else EncodeProfile.sample())
             renderer_inst = self._renderer(options.workers) if callable(self._renderer) else self._renderer
             for name, first, frames in wanted:
-                sound = self._track_cutter.cut(mix, first / fps, frames / fps, out / f"{project.name}_{name}.wav")
-                clip = out / f"{project.name}_{name}.mp4"
+                sound = self._track_cutter.cut(mix, first / fps, frames / fps, out / f"{project.name}_{name}{suffix}.wav")
+                clip = out / f"{project.name}_{name}{suffix}.mp4"
                 renderer_inst.render(SceneSlice(built.scene, first, frames, f"{project.name} {name}"), ctx, encoder, sound, clip)
                 self._reporter.info(f"{clip}: {name} from {first / fps:.1f} s to {(first + frames) / fps:.1f} s of the video")
             return 0
@@ -125,6 +127,7 @@ def run_video_scene(args: argparse.Namespace, workers: int | None = None) -> int
         workers=workers if workers is not None else getattr(args, "workers", None),
         out=getattr(args, "out", None),
         repo=getattr(args, "repo", None),
+        draft_scale=getattr(args, "draft_scale", 1.0),
     )
     repo = opts.repo or find_repo_root(opts.folder)
     actual_workers = workers_for(available_cores(), opts.workers)

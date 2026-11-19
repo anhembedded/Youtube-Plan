@@ -60,7 +60,7 @@ gantt
 | [EPIC-016G](completed/EPIC-016G_layer-contract-and-theme-strategies.md) | Hợp đồng `Layer` chặt; kiểu thẻ chọn ở nơi nối dây | `main` | 🟡 | ✅ Done | 2026-11-19 |
 | [EPIC-016H](completed/EPIC-016H_cache-static-content.md) | Nội dung đứng yên chỉ vẽ một lần | `main` | 🟡 | ✅ Done | 2026-11-19 |
 | [EPIC-016I](completed/EPIC-016I_one-reference-sampler.md) | Một hình chuẩn trên mọi máy; lấy mẫu rẻ hơn | `main` | 🔴 | ✅ Done | 2026-11-19 |
-| [EPIC-016J](incomplete/EPIC-016J_draft-render-size.md) | Bản nháp dựng ở khổ nhỏ theo yêu cầu | `main` | 🟢 | 🔵 Planned | — |
+| [EPIC-016J](completed/EPIC-016J_draft-render-size.md) | Bản nháp dựng ở khổ nhỏ theo yêu cầu | `main` | 🟢 | ✅ Done | 2026-11-19 |
 | [EPIC-016K](incomplete/EPIC-016K_review-in-one-decode-pass.md) | Hậu kiểm trong một đến hai lượt giải mã | `main` | 🟡 | 🔵 Planned | — |
 | [EPIC-016L](incomplete/EPIC-016L_one-build-path.md) | Một đường dựng; bỏ mã không còn dùng | `main` | 🟡 | 🔵 Planned | — |
 | [EPIC-016M](incomplete/EPIC-016M_line-length-limit.md) | Giới hạn độ dài dòng, có test giữ | `main` | 🟢 | 🔵 Planned | — |

@@ -47,6 +47,7 @@ python3 -m vidkit video-make   <thư mục video>/produce/VP-001_en   # cả quy
 | `--workers N` | số tiến trình dựng | mặc định số nhân trừ một |
 | `--encoder <auto\|cpu\|nvenc\|amf\|qsv>` | chọn bộ mã hóa H.264 (EPIC-014D, D-116) | mặc định `auto`: thử mã hóa 1 khung nhỏ phần cứng khả dụng (`nvenc`, `amf`, `qsv`), an toàn tự lùi về `libx264` (CPU) trên Linux hoặc máy không có card rời; `--encoder cpu` ép chạy CPU đối chiếu ảnh vàng |
 | `--accel <auto\|fast\|pillow>` | chọn bộ tăng tốc đồ họa (EPIC-014E, EPIC-016I, D-116, D-146) | mặc định `auto`: dùng bộ lấy mẫu chuẩn `CvCubicSampler` (`cv2.INTER_CUBIC`) và trộn ảnh OpenCV nếu có thư viện; ở `--quality final`, luôn bắt buộc dùng `CvCubicSampler` (báo lỗi nếu thiếu `opencv-python`) bất kể `--accel`; ở `--quality sample`, `--accel pillow` ép chạy thuần Pillow và `auto` tự lùi về Pillow nếu thiếu OpenCV |
+| `--draft-scale <SCALE>` | dựng bản nháp khổ nhỏ (`0 < SCALE <= 1.0`, EPIC-016J) | mặc định `1.0` (đủ khổ); dùng `--draft-scale 0.5` khi cần xem nhanh nhịp và bố cục cắt dựng (chiều rộng/cao luôn làm tròn chẵn). Tệp ra có hậu tố `_draft` (`<tên>_draft.mp4`, `sheets_draft/`), **không ghi `build-manifest.json`** nên `video-next` không coi là đã dựng xong; không dùng chung với `--quality final`. Lưu ý: ở khổ nhỏ hơn, chữ rất nhỏ hoặc chi tiết mảnh có thể mềm hơn bản 1080 × 1920, nên vẫn cần kiểm cuối ở khổ đủ (`1.0`) |
 
 ## 3. Một video gồm gì
 ```

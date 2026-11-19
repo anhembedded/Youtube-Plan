@@ -17,7 +17,7 @@ from ..contracts.commands import BuildCommand
 from ..models.options import BuildOptions
 from .console_reporter import ConsoleReporter
 from .encoder_choice import add_encoder_argument, make_encoder
-from .render_adapters import add_acceleration_argument, make_blender, make_sampler
+from .render_adapters import add_acceleration_argument, add_draft_scale_argument, make_blender, make_sampler, scaled_project
 from .json_niche_pack_loader import JsonNichePackLoader
 from .json_project_loader import JsonProjectLoader
 from .policy_map_checker import PolicyMapChecker
@@ -38,6 +38,7 @@ def add_build_arguments(parser: argparse.ArgumentParser) -> None:
     parser.add_argument("--quality", choices=("sample", "final"), default="sample", help="sample: fast draft to check a cut (default); final: delivery quality, slower and larger")
     add_encoder_argument(parser)
     add_acceleration_argument(parser)
+    add_draft_scale_argument(parser)
     parser.add_argument("--workers", type=int, default=None, help="how many frames to draw at once (default: the processor cores this machine offers)")
     parser.add_argument("--repo", type=Path, default=None, help="the repository root (default: found by walking up from the project folder)")
     parser.add_argument("--lint-only", action="store_true", help="build the scenes and lint them without rendering")
@@ -116,9 +117,9 @@ class StandardBuildCommand(BuildCommand):
             watch = MonotonicStopwatch()
             t_start, t0 = watch.seconds(), watch.seconds()
             repo = options.repo or self._repo_finder(options.folder)
-            project = self._project_loader.load(options.folder)
+            project = scaled_project(self._project_loader.load(options.folder), options.draft_scale, quality=options.quality)
             sampler_name = type(make_sampler(options.accel, quality=options.quality)).__name__
-            self._reporter.info(f"sampler: {sampler_name} (quality={options.quality})")
+            self._reporter.info(f"sampler: {sampler_name} (quality={options.quality}, size={project.width}x{project.height})")
             built, ctx, linter = compose_video(project, self._pack_loader.load(project.niche), accel=options.accel, quality=options.quality)
             self._reporter.info(f"phase scene build: {watch.seconds() - t0:.2f} s")
             t1 = watch.seconds()
@@ -130,11 +131,12 @@ class StandardBuildCommand(BuildCommand):
                 return 1 if any(f.severity == "error" for f in findings) else 0
             out = project.output
             out.mkdir(parents=True, exist_ok=True)
+            suffix = "_draft" if options.draft_scale < 1.0 else ""
             t2 = watch.seconds()
-            track = self._sound_mixer.mix(built.cues, built.seconds, out / f"{project.name}_mix.wav", built.loudness)
+            track = self._sound_mixer.mix(built.cues, built.seconds, out / f"{project.name}{suffix}_mix.wav", built.loudness)
             self._reporter.info(f"phase audio mix: {watch.seconds() - t2:.2f} s")
-            video = out / f"{project.name}.mp4"
-            self._srt_writer.write(self._srt_reader.read(project.subtitles), out / f"{project.name}.srt")
+            video = out / f"{project.name}{suffix}.mp4"
+            self._srt_writer.write(self._srt_reader.read(project.subtitles), out / f"{project.name}{suffix}.srt")
             encoder = make_encoder(options, EncodeProfile.final() if options.quality == "final" else EncodeProfile.sample())
             t3 = watch.seconds()
             renderer_inst = self._renderer(options.workers) if callable(self._renderer) else self._renderer
@@ -171,5 +173,6 @@ def run_video_build(args: argparse.Namespace, workers: int | None = None) -> int
         workers=workers if workers is not None else getattr(args, "workers", None),
         repo=repo,
         lint_only=getattr(args, "lint_only", False),
+        draft_scale=getattr(args, "draft_scale", 1.0),
     )
     return CommandWiring.create(repo_root=repo).build_command(workers=opts.workers).run(opts)

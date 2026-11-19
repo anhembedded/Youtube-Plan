@@ -147,3 +147,14 @@ vidkit bench Docs/Niches/AMN-8_Museum-Object-Stories/Videos/dong-son-short-sword
 3. **Đo `vidkit bench --profile-only --every-k 6` ở `1080 × 1920` sau sửa (2026-11-19):**
    - `VP-901_en`: `Total Frame Draw` **129.4 ms/khung** (`ImageLayer` 102.7 ms, `SplitCompare` 110.1 ms, `PanTiltReveal` 77.3 ms, `InfoCard` 4.7 ms).
    - `VP-001_en`: `Total Frame Draw` **120.2 ms/khung** (`PanTiltReveal` 72.9 ms, `SplitCompare` 162.6 ms, `ImageLayer` 134.2 ms, `InfoCard` 2.8 ms). *(Lưu ý: độ trễ tổng phụ thuộc tải CPU nền trên máy Windows tại thời điểm đo; phần `ImageSampler` vẫn chiếm >75 % thời gian vẽ đơn tiến trình, xác nhận nhu cầu giải quyết Tiêu chí 1–3 và EPIC-016J).*
+
+---
+
+## 7. Kết quả EPIC-016J (`--draft-scale 0.5`, 2026-11-19)
+
+Đo `video-build --workers 4` trên cùng máy Windows (`CvCubicSampler`, `h264_qsv`) ở khổ mặc định (`1.0`) so với nửa khổ (`--draft-scale 0.5`):
+
+| Dự án | Khổ mặc định (`1.0`) | Nửa khổ (`--draft-scale 0.5`) | Tăng tốc |
+| :--- | :--- | :--- | :---: |
+| **`VP-901_en`** (351 khung) | `540×960`: render **6.52 s** (18 ms/khung), tổng **8.91 s** | `270×480`: render **3.05 s** (8 ms/khung), tổng **4.90 s** | **1.8× tổng** (**2.1× render**) |
+| **`VP-001_en`** (2175 khung) | `1080×1920`: render **114.86 s** (53 ms/khung), tổng **120.72 s** | `540×960`: render **25.59 s** (12 ms/khung), tổng **30.69 s** | **3.9× tổng** (**4.5× render**) |

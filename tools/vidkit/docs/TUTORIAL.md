@@ -69,6 +69,8 @@ Năm bước con in ra lần lượt: kiểm đầu vào, phụ đề (còn mớ
 - `$P/build-manifest.json`: mã băm của kịch bản, giọng, phụ đề, `scenes.json`, `project.json` và số đo của video.
 Bảng kiểm có các hàng `PASS`, `INFO`, `REVIEW` (cần người xem) hoặc `FLAG` (ngoài ngưỡng, lệnh thoát 1). Dự án mẫu cho toàn `PASS` và `INFO`.
 
+> **Mẹo dựng nháp nhanh khi chỉnh cắt:** truyền `--draft-scale 0.5` cho `video-build`, `video-make` hoặc `video-scene` để vẽ ở nửa khổ (`_draft.mp4`, không ghi `build-manifest.json`). Chỉ dựng đủ khổ (`--draft-scale 1.0`, mặc định) khi rà soát chi tiết cuối hoặc trước khi giao.
+
 ## 3. Đọc `scenes.json` của mẫu
 Mỗi cảnh một khối; độ dài cảnh lấy từ giọng, không viết tay. Ba cảnh dùng sáu hiệu ứng của danh mục ([fx/README](fx/README.md)):
 

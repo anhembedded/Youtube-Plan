@@ -38,6 +38,7 @@ class BuildOptions:
     workers: int | None = None
     repo: Path | None = None
     lint_only: bool = False
+    draft_scale: float = 1.0
 
 
 @dataclass(frozen=True)
@@ -53,6 +54,7 @@ class MakeOptions:
     clips: Path | None = None
     longest_pauses: tuple[str, ...] = ()
     repo: Path | None = None
+    draft_scale: float = 1.0
 
     def to_build_options(self, lint_only: bool = False) -> BuildOptions:
         """Forward applicable options to `BuildOptions` without manual Namespace construction."""
@@ -64,6 +66,7 @@ class MakeOptions:
             workers=self.workers,
             repo=self.repo,
             lint_only=lint_only,
+            draft_scale=self.draft_scale,
         )
 
     def to_subtitles_options(self) -> SubtitlesOptions:
@@ -114,6 +117,7 @@ class SceneOptions:
     workers: int | None = None
     out: Path | None = None
     repo: Path | None = None
+    draft_scale: float = 1.0
 
 
 @dataclass(frozen=True)
