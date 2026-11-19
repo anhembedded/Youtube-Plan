@@ -185,3 +185,5 @@ Phiên mới đối chiếu PDF Hanyok (tr. 207 đến 211), `scenes.json`, 13 k
 | N7 | Dựng lại 14 khung (S01 đến S13, S09a và S09b); bỏ thumbnail `VA-65`; mô tả shot S01, S02, S03, S04, S09, S10, S13 trong bảng §2 theo khung chốt; §3.5 cập nhật | 🟢 Đã sửa |
 
 Còn mở: thẩm tra lại độc lập các khung mới; N8 đến N13 (Minor, một số cần Owner); giọng AI và đo nhịp.
+
+**Quy tắc mới thứ hai (Owner, 2026-11-19):** storyboard để duyệt ý tưởng, hình có thể tạo lại toàn bộ khi dựng, nên Tầng 7 không ghi lỗi hay đòi sửa phần hoàn thiện kỹ thuật. Theo quy tắc này các mục sau của §6 đến §9 là **việc của lúc dựng (Tầng 8)**, không chặn QG-7: `ERR-05` (vị trí nhãn và phụ đề), `ERR-09`, `ERR-13` (khung cũ, mép cắt), `N2` (tọa độ ô tô sáng), `N3` (phụ đề đè chữ), `N7` (khung cũ trên trang xem duyệt), `N9` (vị trí chữ `SCHEMATIC`). Giữ ở mức ý tưởng: `ERR-01`, `15`, `16` (nói gì, hình ngụ ý gì), `ERR-17`, `N6` (quyền), `N8` (chú thích bản đồ), `N10` đến `N13`.
