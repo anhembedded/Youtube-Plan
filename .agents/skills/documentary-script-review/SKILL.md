@@ -52,6 +52,7 @@ flowchart TD
 - Run `python3 .github/scripts/strip_voice_tags.py <script.md> --markdown --check --allow="short pause,thoughtfully,somber,quietly,pause,softly,slowly"` and `python3 .github/scripts/check_docs.py`.
 - When D-053 applies (script stage): review the English script and `vi/S2_script_vi.md` together; each lens covers both versions (facts and names in Vietnamese: the name table and `check_vi.py` output are inputs). You are the separate session: do not rewrite the script, report findings with the SC and the fact or rule they touch.
 - In `two-lens` mode (`produce-video` step 4, `D-035`), log each lens as its own row in `S2_facts-and-script.md` `§10` naming the exact version reviewed (`bản 0.x`); `check_docs.py` (check `7c`) fails if the version sent to the owner does not match the last `§10` row (`CS-008`).
+- Layer 6 (QG-7 input): `06_VISUAL_STORYBOARD_review.html` must exist beside the storyboard and be newer than it; run `python3 .agents/skills/produce-video/scripts/storyboard_html.py <video folder>` and require exit 0 (no `MISSING`). A missing or stale page is a blocking finding: the owner cannot review the storyboard without it (`produce-video` §5a).
 - Acceptance criteria, checklists and human gates only tighten (invariants 7 and 8). Never approve a gate for the owner (`Nathan Tran`, Tier C).
 
 ## 4. Reporting & Handoff

@@ -1,0 +1,229 @@
+#!/usr/bin/env python3
+"""Make the owner's review page of a Layer-6 storyboard: 06_VISUAL_STORYBOARD_review.html.
+
+Usage: python3 storyboard_html.py <video folder> [--format long] [--lang vi] [--out <file.html>]
+
+Reads  <video>/<format>/06_VISUAL_STORYBOARD.md   (the shot table, section 2; optional timeline table "| Sxx | Bnn | window | seconds | need | note |")
+       <video>/<format>/<lang>/05_SCRIPT.md       (beat headings "#### Beat Bnn (m:ss - m:ss) — title", narration lines "  > text", chapters "### SC-n")
+       <video>/images/ and <video>/clips/         (the files named in the "Tư liệu nguồn" column)
+Writes <video>/<format>/06_VISUAL_STORYBOARD_review.html  (relative links to ../images and ../clips; opens from disk)
+
+One card per shot: the real pictures and clips, the beat's narration, the shot fields, flags (long shot, missing asset,
+silence) and a Duyệt / Cần sửa / Hỏi lại box with a note (kept in the browser, "Sao chép ghi chú" copies them).
+It fails when the table has no shots or a named file is missing from images/ or clips/ (shown as a red box and counted).
+The page is derived: regenerate it after every edit of the storyboard (the skill's QG-6 checklist).
+Standard library only.
+"""
+import argparse, glob, html, os, re, sys
+
+esc = html.escape
+
+
+def parse_shots(md):
+    shots = {}
+    for line in md.split('\n'):
+        if line.startswith("| **S") and "**" in line:
+            c = [x.strip() for x in line.split('|')]
+            m = re.search(r"S(\d+)", c[1])
+            if m and len(c) >= 11:
+                shots[int(m.group(1))] = dict(beat_old=c[2], time_old=c[3], size=c[4], desc=c[5], meta=c[6], motion=c[7],
+                                              asset=c[8], mood=c[9], trans=c[10])
+    return shots
+
+
+def to_sec(t):
+    m, s = t.split(':')
+    return int(m) * 60 + int(s)
+
+
+def parse_plan(md, shots):
+    plan = {}
+    for line in md.split('\n'):
+        m = re.match(r"\| S(\d+) \| B(\d+) \| ([\d:]+ - [\d:]+) \| (\d+) \| (\d+) \|", line)
+        if m:
+            plan[int(m.group(1))] = dict(beat=int(m.group(2)), win=m.group(3), dur=int(m.group(4)), need=int(m.group(5)))
+    for n, s in shots.items():            # fall back to the shot table's own beat and time columns
+        if n in plan:
+            continue
+        mb = re.search(r"B(\d+)", s['beat_old'])
+        mt = re.match(r"\s*([\d:]+)\s*-\s*([\d:]+)", s['time_old'])
+        if not (mb and mt):
+            sys.exit("S%02d: no beat or time (neither the timeline table nor the shot table gives them)" % n)
+        dur = to_sec(mt.group(2)) - to_sec(mt.group(1))
+        plan[n] = dict(beat=int(mb.group(1)), win=s['time_old'].strip(), dur=dur, need=1 if dur <= 12 else -(-dur // 10))
+    return plan
+
+
+def parse_script(lines):
+    beats, chapters, cur = {}, {}, None
+    chap = None
+    for l in lines:
+        m = re.match(r"### (SC-\d+)", l)
+        if m:
+            chap = m.group(1)
+        m = re.match(r"#### Beat B(\d\d) \(([\d:]+ - [\d:]+)\) — (.*)", l)
+        if m:
+            cur = int(m.group(1))
+            beats[cur] = dict(win=m.group(2), title=m.group(3).strip(), text=[])
+            chapters.setdefault(chap, cur) if chap else None
+            continue
+        if l.startswith("## "):
+            cur = None
+        if cur and l.startswith("  > "):
+            t = re.sub(r"\s*\[[FIHU]-[\d, FIHU\-]+\]", "", l[4:]).strip()
+            if t:
+                beats[cur]['text'].append(t)
+    return beats, {b: c for c, b in chapters.items()}
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("video")
+    ap.add_argument("--format", default="long")
+    ap.add_argument("--lang", default="vi")
+    ap.add_argument("--out")
+    a = ap.parse_args()
+    v = os.path.abspath(a.video)
+    sb_path = os.path.join(v, a.format, "06_VISUAL_STORYBOARD.md")
+    sc_path = os.path.join(v, a.format, a.lang, "05_SCRIPT.md")
+    out = a.out or os.path.join(v, a.format, "06_VISUAL_STORYBOARD_review.html")
+    sb = open(sb_path, encoding='utf-8').read()
+    shots = parse_shots(sb)
+    if not shots:
+        sys.exit("no shot rows in " + sb_path)
+    plan = parse_plan(sb, shots)
+    beats, chap_at = parse_script(open(sc_path, encoding='utf-8').read().split('\n'))
+    imgs = {os.path.basename(p): p for p in glob.glob(os.path.join(v, "images", "*"))}
+    clips = {os.path.basename(p): p for p in glob.glob(os.path.join(v, "clips", "*"))}
+    rel = os.path.relpath(v, os.path.dirname(out)).replace("\\", "/")
+
+    def find_by_id(i):
+        return [n for n in list(imgs) + list(clips) if n.startswith(i + "_")]
+
+    def media(name, cls=""):
+        ext = name.rsplit('.', 1)[-1].lower()
+        if name in clips:
+            return '<figure><video controls preload="metadata" muted src="%s/clips/%s"></video><figcaption>%s</figcaption></figure>' % (rel, esc(name), esc(name))
+        if ext == 'pdf':
+            return '<figure class="pdf"><a href="%s/images/%s" target="_blank">Mở PDF</a><figcaption>%s</figcaption></figure>' % (rel, esc(name), esc(name))
+        return '<figure><a href="%s/images/%s" target="_blank"><img loading="lazy" src="%s/images/%s" alt=""></a><figcaption>%s</figcaption></figure>' % (rel, esc(name), rel, esc(name), esc(name))
+
+    cards, missing, nmiss_spec = {}, [], 0
+    for n in sorted(shots):
+        s, p = shots[n], plan[n]
+        names, specs = [], re.findall(r"\[Asset Spec mới: ([^\]]*)\]", s['asset'])
+        for path in re.findall(r"\[Asset có sẵn: ([^\]]*)\]", s['asset']):
+            for part in path.split(','):
+                b = os.path.basename(part.strip())
+                if b in imgs or b in clips:
+                    names.append(b)
+                else:
+                    names.append("!" + b)
+                    missing.append("S%02d %s" % (n, b))
+        have = {re.match(r"!?(VA-\d+[a-z]?)_", x).group(1) for x in names if re.match(r"!?(VA-\d+[a-z]?)_", x)}
+        extra = []
+        for mid in sorted(set(re.findall(r"VA-\d+[a-z]?", s['desc'] + " " + s['asset'])) - have):
+            f = find_by_id(mid)
+            if len(f) == 1:
+                extra.append(f[0])
+        flags = []
+        if p['dur'] > 15:
+            flags.append(("long", "Dài %d giây" % p['dur']))
+        if specs:
+            flags.append(("miss", "Chưa có tư liệu thật")); nmiss_spec += 1
+        if re.search(r"minh họa", s['desc'] + s['asset'], re.I):
+            flags.append(("ill", "Ảnh minh họa, phải dán nhãn"))
+        if "Khoảng lặng" in (s['desc'] + s['trans'] + s['motion']):
+            flags.append(("sil", "Khoảng lặng"))
+        ms = "".join(media(x) for x in names if not x.startswith("!"))
+        ms += "".join('<figure class="miss"><div class="ph">Tư liệu không tìm thấy: %s</div></figure>' % esc(x[1:]) for x in names if x.startswith("!"))
+        ms += "".join('<figure class="extra"><span class="tag">nhắc trong mô tả</span>%s</figure>' % media(x)[8:-9] for x in extra)
+        ms += "".join('<figure class="spec"><div class="ph">CHƯA CÓ TƯ LIỆU<br><small>%s</small></div></figure>' % esc(x) for x in specs)
+        fl = "".join('<span class="fl %s">%s</span>' % (k, esc(t)) for k, t in flags)
+        cards.setdefault(p['beat'], []).append(CARD.format(
+            n=n, win=p['win'], dur=p['dur'], need=p['need'], fl=fl, ms=ms, desc=esc(s['desc']), size=esc(s['size']),
+            motion=esc(s['motion']), meta=esc(s['meta']), mood=esc(s['mood']), trans=esc(s['trans'])))
+    body = []
+    for b in sorted(cards):
+        bt = beats.get(b, dict(win="", title="(beat không có trong kịch bản)", text=[]))
+        if b in chap_at:
+            body.append('<h2 class="chap">%s</h2>' % esc(chap_at[b]))
+        txt = "".join("<p>%s</p>" % esc(t) for t in bt['text'])
+        body.append('<section class="beat"><h2>Beat B%02d · %s <small>%s</small></h2><details><summary>Lời đọc của beat (%d câu)</summary><div class="narr">%s</div></details>%s</section>'
+                    % (b, esc(bt['title']), bt['win'], len(bt['text']), txt, "".join(cards[b])))
+    title = os.path.basename(v)
+    page = PAGE.replace("@@TITLE@@", esc(title)).replace("@@N@@", str(len(shots))).replace("@@BODY@@", "".join(body)).replace("@@SB@@", os.path.basename(sb_path))
+    open(out, 'w', encoding='utf-8').write(page)
+    print("wrote %s: %d shots, %d without a real asset yet, %d named files missing" % (out, len(shots), nmiss_spec, len(missing)))
+    for m in missing:
+        print("MISSING", m)
+    return 1 if missing else 0
+
+
+CARD = '''
+<article class="shot" id="S{n:02d}" data-shot="S{n:02d}">
+  <header><h3>S{n:02d}</h3><span class="win">{win}</span><span class="dur">{dur} giây · cần ≥ {need} thay đổi thông tin</span>{fl}</header>
+  <div class="media">{ms}</div>
+  <div class="info"><p class="desc">{desc}</p>
+    <dl><dt>Cỡ cảnh</dt><dd>{size}</dd><dt>Chuyển động</dt><dd>{motion}</dd><dt>Ẩn dụ</dt><dd>{meta}</dd><dt>Ánh sáng, màu</dt><dd>{mood}</dd><dt>Chuyển cảnh</dt><dd>{trans}</dd></dl></div>
+  <div class="review"><label><input type="radio" name="v{n}" value="ok"> Duyệt</label>
+    <label><input type="radio" name="v{n}" value="fix"> Cần sửa</label>
+    <label><input type="radio" name="v{n}" value="q"> Hỏi lại</label>
+    <textarea placeholder="Ghi chú cho S{n:02d}"></textarea></div>
+</article>'''
+
+PAGE = '''<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Storyboard @@TITLE@@ — bản xem duyệt</title>
+<style>
+:root{--bg:#f6f4ee;--fg:#1c1b19;--mut:#6b675e;--card:#fff;--line:#d9d4c7;--acc:#8a6a1f;--miss:#b3261e;--ok:#1b6e3c}
+@media(prefers-color-scheme:dark){:root{--bg:#12151a;--fg:#ece8dc;--mut:#9a958a;--card:#1b1f26;--line:#2e343e;--acc:#d6a84e;--miss:#ff8a80;--ok:#7bd88f}}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 system-ui,Segoe UI,sans-serif}
+.wrap{max-width:1100px;margin:0 auto;padding:16px}
+h1{font-size:22px} h2{font-size:18px;margin:28px 0 6px} h2 small{color:var(--mut);font-weight:400}
+h2.chap{font-size:20px;border-top:3px solid var(--acc);padding-top:12px;color:var(--acc)}
+.top{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px 16px}
+.top ul{margin:6px 0 0 18px;padding:0}
+.bar{position:sticky;top:0;background:var(--bg);padding:8px 0;border-bottom:1px solid var(--line);z-index:5;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+button{background:var(--acc);color:#fff;border:0;border-radius:6px;padding:6px 12px;cursor:pointer}
+.shot{background:var(--card);border:1px solid var(--line);border-radius:8px;margin:12px 0;padding:12px}
+.shot header{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.shot h3{margin:0;font-size:18px} .win{color:var(--acc);font-weight:600} .dur{color:var(--mut)}
+.fl{font-size:12px;padding:2px 8px;border-radius:10px;border:1px solid var(--line)}
+.fl.miss{color:var(--miss);border-color:var(--miss)} .fl.long,.fl.chk,.fl.ill{color:var(--acc);border-color:var(--acc)} .fl.sil{color:var(--ok);border-color:var(--ok)}
+.media{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+figure{margin:0;max-width:300px} figure img,figure video{width:300px;max-height:220px;object-fit:contain;background:#000;border-radius:4px}
+figcaption{font-size:11px;color:var(--mut);word-break:break-all}
+.ph{width:300px;min-height:120px;border:2px dashed var(--miss);color:var(--miss);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:8px;box-sizing:border-box}
+.spec .ph small{color:var(--fg)} .tag{font-size:11px;color:var(--mut);display:block}
+.pdf a{display:block;width:300px;padding:40px 0;text-align:center;border:1px solid var(--line);border-radius:4px}
+.desc{font-weight:600;margin:4px 0} dl{display:grid;grid-template-columns:110px 1fr;gap:2px 10px;margin:6px 0;font-size:13px} dt{color:var(--mut)} dd{margin:0}
+.review{display:flex;gap:12px;flex-wrap:wrap;align-items:flex-start;border-top:1px dashed var(--line);padding-top:8px}
+textarea{flex:1;min-width:220px;min-height:36px;background:var(--bg);color:var(--fg);border:1px solid var(--line);border-radius:4px;padding:6px}
+.narr{background:var(--card);border-left:3px solid var(--acc);padding:6px 12px;margin:6px 0;font-size:14px} .narr p{margin:4px 0}
+@media(max-width:640px){figure,figure img,figure video,.ph{max-width:100%;width:100%} dl{grid-template-columns:1fr}}
+</style></head><body><div class="wrap">
+<h1>Storyboard @@TITLE@@ — bản xem duyệt</h1>
+<div class="top"><b>Cách xem:</b> mỗi thẻ là một shot, kèm ảnh/clip thật, lời đọc của beat (bấm mũi tên để mở) và ô duyệt. Khung đỏ nét đứt là chỗ <b>chưa có tư liệu</b>. Chọn Duyệt / Cần sửa / Hỏi lại, ghi chú ngay trên trang (lưu trong trình duyệt này), rồi bấm "Sao chép ghi chú" để dán lại.
+<ul><li>Trang sinh từ <code>@@SB@@</code> và <code>05_SCRIPT.md</code>; sửa storyboard thì tạo lại trang, không sửa tay.</li>
+<li>Ảnh có bản quyền của bên thứ ba có thể xuất hiện ở đây: đừng đăng trang này công khai.</li></ul></div>
+<div class="bar"><button id="copy">Sao chép ghi chú</button><button id="clear">Xóa hết</button><span id="stat"></span></div>
+@@BODY@@
+</div>
+<script>
+const K='sb-review-'+location.pathname;let st={};
+try{st=JSON.parse(localStorage.getItem(K)||'{}')}catch(e){}
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(st))}catch(e){}stat()};
+function stat(){const v=Object.values(st);document.getElementById('stat').textContent='Duyệt '+v.filter(x=>x.v==='ok').length+' · Cần sửa '+v.filter(x=>x.v==='fix').length+' · Hỏi lại '+v.filter(x=>x.v==='q').length+' / @@N@@'}
+document.querySelectorAll('.shot').forEach(a=>{const id=a.dataset.shot;st[id]=st[id]||{v:'',n:''};
+ a.querySelectorAll('input[type=radio]').forEach(r=>{if(st[id].v===r.value)r.checked=true;r.onchange=()=>{st[id].v=r.value;save()}});
+ const t=a.querySelector('textarea');t.value=st[id].n||'';t.oninput=()=>{st[id].n=t.value;save()}});
+document.getElementById('copy').onclick=()=>{const names={ok:'DUYỆT',fix:'CẦN SỬA',q:'HỎI LẠI','':'(chưa chọn)'};
+ const out=Object.entries(st).filter(([k,x])=>x.v||x.n).map(([k,x])=>k+': '+names[x.v]+(x.n?' — '+x.n:'')).join('\\n');
+ navigator.clipboard.writeText(out||'(chưa có ghi chú)').then(()=>alert('Đã sao chép'),()=>prompt('Sao chép thủ công:',out))};
+document.getElementById('clear').onclick=()=>{if(confirm('Xóa toàn bộ lựa chọn và ghi chú?')){st={};save();location.reload()}};
+stat();
+</script></body></html>'''
+
+if __name__ == "__main__":
+    sys.exit(main())

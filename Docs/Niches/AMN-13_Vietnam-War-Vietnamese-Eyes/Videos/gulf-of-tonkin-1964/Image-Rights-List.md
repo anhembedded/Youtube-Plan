@@ -113,3 +113,11 @@ Mỗi mục owner nói một trong: **duyệt** (kèm dòng điều kiện đọ
 | VA-05c | (tệp giữ trong `images/`) | Không còn dùng: đồ họa vạch liên lạc vô tuyến thay bằng thẻ nhãn giấy FX-07 của bộ công cụ theo bản sắc ngách ở SC-4 (câu "Ngày 2 tháng 8, liên lạc ... dày đặc"); thẻ ghi rõ theo mô tả của NSA, không phải số đếm thật | — |
 | VA-05c (mới) | `images/VA-05c_USN-CIC-USS-Buck-1963.jpg` | Thủy thủ Mỹ đeo tai nghe ở trung tâm tác chiến tàu USS Buck (khoảng 1963): ảnh **minh họa** cho câu về các trạm nghe tin, không phải Maddox hay Turner Joy; thay thẻ chữ tự dựng (owner: "tải hình ra... là dc") | Hải quân Mỹ, All Hands 3/1963; phạm vi công cộng, [SRC-422](../../Sources.md); độ phân giải thấp (727 × 651) |
 | VA-63 đến VA-66 | `images/VA-63_plate-southeast-asia.jpg`, `VA-64_plate-vietnam.jpg`, `VA-65_plate-gulf-of-tonkin.jpg`, `VA-66_plate-hon-me-song-gianh.jpg` | Bốn cấp tấm bản đồ của bộ công cụ (FX-08 kiểu tấm, theo bản sắc AMN-13) dựng thành ảnh 3840 × 2160 để đẩy chậm trong video (bộ kiểm hình đứng yên 7,5 giây không cho tấm bản đồ đứng yên) | Tự vẽ bằng vidkit từ Natural Earth (miền công cộng), [D-120](../../../../Decisions/D-120_amn13-use-kit-graphics-replace-designed-ones.md) |
+
+### Ứng viên chân dung Thượng nghị sĩ (2026-11-19, chưa tải, chưa duyệt)
+
+| Mục | Ứng viên | Tình trạng giấy phép | Việc cần làm |
+| :--- | :--- | :--- | :--- |
+| Wayne Morse (S39, B24) | `File:Wayne Morse.png` trên Wikimedia Commons (bản quét HathiTrust của danh bạ Quốc hội; thẻ phạm vi công cộng vì là tác phẩm của công chức liên bang) | Chỉ thấy qua một trang sao chép; trang gốc trên Commons không đọc được (kết nối bị từ chối, 2026-11-19), nên chưa xác minh | Mở trang gốc, ghi giấy phép, tác giả, kích thước; chỉ tải sau khi Owner đồng ý |
+| Ernest Gruening (B24) | `File:Senator Ernest Gruening (D-AK).jpg` (ảnh của Warren K. Leffler, 5/1/1959, bộ sưu tập U.S. News & World Report ở Thư viện Quốc hội: "không có hạn chế bản quyền đã biết") | Như trên, chưa xác minh ở trang gốc | Như trên |
+

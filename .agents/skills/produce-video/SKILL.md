@@ -75,6 +75,13 @@ flowchart TD
 - 🔴 **Copyright Red-Flag Rail (Tier C Stop):** Any image with All Rights Reserved, NC/ND, or unverified copyright MUST STOP AT TIER C with options.
 - **Maps (D-022, D-126):** Assistant generates maps using internal tools (`scripts/maps.py`, vidkit `MapPlate`) strictly obeying D-022 (no borders/sea names, no frames reaching Hoàng Sa or Trường Sa). Owner reviews maps on Storyboard before rendering.
 
+### 5a. Storyboard review page (Layer 6, QG-6, owner review)
+- Every `06_VISUAL_STORYBOARD.md` (one per format, `long/` or `short/`) ships with `06_VISUAL_STORYBOARD_review.html` in the same folder. The owner cannot review a shot table of file names and codes; the page shows each shot with its real pictures and clips, the narration of its beat, the shot fields and a Duyệt / Cần sửa / Hỏi lại box with a note.
+- Make it with `python3 .agents/skills/produce-video/scripts/storyboard_html.py <video folder> [--format long] [--lang vi]`. Never edit the HTML by hand: it is derived. Regenerate it after every edit of the storyboard or of the script's beat headings and narration.
+- The command exits 1 and prints `MISSING` lines when a file named in the "Tư liệu nguồn" column is not in `images/` or `clips/`: fix the path or the register before the gate. Shots whose asset is "Asset Spec mới" show a red dashed box ("CHƯA CÓ TƯ LIỆU"); they stay listed in the storyboard's open items.
+- QG-6 pre-gate checklist (in the storyboard) must include: the page exists, was regenerated after the last edit, and prints 0 missing files. Process 3 (`documentary-script-review`) fails a storyboard without a current page.
+- HG-2 asks the owner to review through this page and to hand the notes back (the page's "Sao chép ghi chú"). The page holds third-party pictures: keep it in the repository next to `images/` and `clips/` (it links `../images`, `../clips`) and never publish it.
+
 ### 6. Vidkit Project & Storyboard Preview Gate (D-119)
 - Initialize project under `produce/VP-nnn_<name>/` (`project.json` + `scenes.json`, D-080).
 - Generate static storyboard sheets via `python3 -m vidkit video-frame <project> --all` (1080×1920 preview per scene).
@@ -104,7 +111,7 @@ flowchart TD
 
 ## 3. Verification
 - `python3 .github/scripts/status_page.py` and `python3 .github/scripts/check_docs.py` pass.
-- Storyboard contact sheets and full-length cut inspected before owner hand-off.
+- Storyboard contact sheets and full-length cut inspected before owner hand-off; `06_VISUAL_STORYBOARD_review.html` regenerated with 0 missing files before QG-6 (§5a).
 - Human gates strictly respected: approvals recorded with owner quote (`Docs/README.md` §3). Publishing, money, new tools, and copyrighted assets stop at Tier C.
 
 ## 4. Reporting & Handoff

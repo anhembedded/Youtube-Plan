@@ -79,7 +79,7 @@
   > Trứng chọi đá. [I-01]
 
 #### Beat B03 (1:25 - 2:05) — Hai người lính ở hai đầu bờ biển
-- **Tín hiệu hình ảnh (Visual Cue):** Chia đôi màn hình (`FX-06`): Bên trái là ảnh chân dung Đại tá Nguyễn Xuân Bột năm 2024 (`VA-35`), bên phải là cảng Sông Gianh (`VA-54`); bản đồ chớp tọa độ Sông Gianh.
+- **Tín hiệu hình ảnh (Visual Cue):** Chia đôi màn hình (`FX-06`): Bên trái là ảnh chân dung Đại tá Nguyễn Xuân Bột năm 2024 (`VA-34`), bên phải là cảng Sông Gianh (`VA-54`); bản đồ chớp tọa độ Sông Gianh.
 - **Tín hiệu âm thanh (Audio Cue):** Nhạc nền lắng lại, tiếng nước chảy êm đềm ở cửa sông (`SFX-03`).
 - **Lời dẫn (Narration):**
   > Trên tàu ba ba ba, người chỉ huy là trung úy Nguyễn Xuân Bột. [F-36]
@@ -225,7 +225,7 @@
   > Rồi quả ngư lôi cuối cùng rời ống phóng. [F-38]
 
 #### Beat B09 (4:45 - 5:15) — Cú nổ theo ký ức & Sự thật từ hồ sơ Mỹ
-- **Tín hiệu hình ảnh (Visual Cue):** Đối sánh tư liệu hai phía: Ảnh Maddox bẻ lái tạo vệt bọt trắng (`VA-13`) bên cạnh ảnh chụp vết đạn súng máy duy nhất 14.5mm trên mạn tàu Maddox (`VA-14`, `NHHC`).
+- **Tín hiệu hình ảnh (Visual Cue):** Đối sánh hai phía: ảnh tàu phóng lôi chụp từ Maddox ngày 2/8 (`VA-02`, `NHHC`) bên cạnh thẻ chữ về vết đạn súng máy duy nhất trên mạn Maddox (sổ tư liệu chưa có ảnh vết đạn).
 - **Tín hiệu âm thanh (Audio Cue):** Tiếng nổ lớn rền vang xa (`SFX-17`), sau đó là tiếng động cơ máy bay F-8 Crusader gầm rú trên bầu trời.
 - **Lời dẫn (Narration):**
   > Trong ký ức của ông Bột, Maddox cố tránh. [F-38]
@@ -279,7 +279,7 @@
 ### SC-3: Đêm 4/8 — Ngoài khơi, một đêm không chắc chắn (5:45 - 8:45)
 
 #### Beat B11 (5:45 - 6:20) — Đêm đen giông bão ngoài khơi xa
-- **Tín hiệu hình ảnh (Visual Cue):** Cảnh biển đêm tối đen như mực; ánh chớp xa lóe lên phản chiếu vệt sóng cuộn trào quanh thân hai khu trục hạm Maddox và Turner Joy (`VA-15`, `VA-16`); bản đồ hải trình lệch xa hải phận miền Bắc.
+- **Tín hiệu hình ảnh (Visual Cue):** Cảnh biển đêm tối đen; ảnh Turner Joy chụp trước sự kiện (`VA-15`, `NHHC`, ảnh minh họa) và hải đồ hành trình đêm 4/8 (`VA-27`); bản đồ hải trình lệch xa hải phận miền Bắc.
 - **Tín hiệu âm thanh (Audio Cue):** Tiếng sấm rền xa xa (`SFX-24`), tiếng gió rít mạnh và sóng đập dữ dội vào vỏ thép (`SFX-13`).
 - **Lời dẫn (Narration):**
   > Đêm mùng 4 tháng 8 năm 1964. [F-08]
@@ -323,7 +323,7 @@
   > Tiếng báo động dồn dập vang trong bóng tối. [F-09]
 
 #### Beat B13 (6:55 - 7:35) — 300 quả đạn pháo vào màn đêm
-- **Tín hiệu hình ảnh (Visual Cue):** Cảnh dựng pháo hạm 127mm trên khu trục hạm khai hỏa liên tục trong đêm (`VA-18`); chớp lửa đầu nòng rực sáng rồi tắt ngấm vào biển đen.
+- **Tín hiệu hình ảnh (Visual Cue):** Ảnh Turner Joy (`VA-15`, minh họa) với lớp chớp pháo dựng bằng bộ công cụ; chớp lửa đầu nòng rực sáng rồi tắt ngấm vào biển đen (không có ảnh thật chụp đêm 4/8).
 - **Tín hiệu âm thanh (Audio Cue):** Tiếng gầm chấn động của pháo hạm hạng nặng (`SFX-23`); tiếng vỏ đạn đồng va đập loảng xoảng trên sàn thép.
 - **Lời dẫn (Narration):**
   > Về sau, chính báo cáo của Maddox cho rằng chỉ một vài tín hiệu đầu tiên có thể là thật. [F-09]
@@ -347,7 +347,7 @@
   > Ít nhất, báo cáo của Turner Joy ghi nhận như vậy. [F-08]
 
 #### Beat B14 (7:35 - 8:10) — Sự hoài nghi của Đại tá Herrick & Khoảng lặng 3
-- **Tín hiệu hình ảnh (Visual Cue):** Bản điện văn giải mật màu ố vàng của Đại tá John Herrick (`VA-19`, `NSA/NARA`); dòng chữ đánh máy phóng to làm mờ viền: *"Entire action leaves many doubts..."*.
+- **Tín hiệu hình ảnh (Visual Cue):** Thẻ giấy trích điện của Đại tá John Herrick (`VA-06`, bộ công cụ FX-07, nguồn SRC-373): *"Entire action leaves many doubts..."*; ảnh Herrick và Ogier (`VA-13`, `NHHC`).
 - **Tín hiệu âm thanh (Audio Cue):** Nhạc nền **ngắt hoàn toàn**, tiếng kim máy đánh chữ lách cách gõ từng ký tự điện báo khẩn (`SFX-18`) — **[Khoảng lặng 3: Negative Space 1.0s]**.
 - **Lời dẫn (Narration):**
   > Nhưng rồi, sự chắc chắn của đêm ấy bắt đầu tan đi. [I-02]
@@ -367,7 +367,7 @@
   > [pause 1.0s]
 
 #### Beat B15 (8:10 - 8:45) — Bắn vào bóng ma
-- **Tín hiệu hình ảnh (Visual Cue):** Tư liệu phỏng vấn giải mật sau này; cảnh mặt biển sáng sớm ngày 5/8 phẳng lặng không một mảnh vỡ xác tàu (`VA-22`).
+- **Tín hiệu hình ảnh (Visual Cue):** Ảnh Tổng thống Johnson phát biểu nửa đêm (`VA-16`, Thư viện LBJ); thẻ nguồn (FX-19) cho lời khai Turner Joy; mặt biển ngày nay làm nền chuyển cảnh (`VA-52`, ghi rõ ảnh hiện đại).
 - **Tín hiệu âm thanh (Audio Cue):** Gió biển rì rào; dàn dây trở lại với giai điệu bí ẩn, trĩu nặng hoài nghi (`BGM-09`).
 - **Lời dẫn (Narration):**
   > Ba ngày sau, các thủy thủ Turner Joy viết lại lời khai của mình, và những lời khai ấy không khớp nhau. [F-25]
@@ -407,7 +407,7 @@
 ### SC-4: Một quyết định ở Washington (8:45 - 11:45)
 
 #### Beat B16 (8:45 - 9:20) — Hai bản dịch tình báo tín hiệu SIGINT
-- **Tín hiệu hình ảnh (Visual Cue):** Bản quét hai báo cáo giải mật của NSA: Trạm Phú Bài (`VA-24`) và Trạm San Miguel Philippines (`VA-25`); phóng to đối chiếu hai từ khóa: `"sacrificed two ships"` vs `"lost two comrades"`.
+- **Tín hiệu hình ảnh (Visual Cue):** Bản quét trang 208 nghiên cứu của Hanyok (`VA-05b`, NSA): hai bản dịch `"sacrificed two ships"` và `"lost two comrades"`; bản đồ trạm nghe lén Phú Bài và San Miguel dựng bằng bộ công cụ (không phải `VA-21`, vốn là bản đồ Pierce Arrow).
 - **Tín hiệu âm thanh (Audio Cue):** Tiếng rè nhiễu của băng ghi âm Morse và giọng đọc mã hóa tình báo xa xưa (`SFX-19`).
 - **Lời dẫn (Narration):**
   > Một bản tin bị chặn. [F-12]
@@ -457,7 +457,7 @@
   > Câu hỏi ấy được nêu lên, nhưng chưa có câu trả lời. [F-14]
 
 #### Beat B18 (9:55 - 10:30) — Cuộc tranh luận "Hai chiếc tàu" hay "Hai đồng chí"
-- **Tín hiệu hình ảnh (Visual Cue):** Ảnh chân dung Bộ trưởng Robert McNamara năm 1964 (`VA-26`, `NARA`) đang cầm tài liệu chỉ đạo; bản phóng to tài liệu dịch của NSA với vết gạch chân chữ `"two ships"`.
+- **Tín hiệu hình ảnh (Visual Cue):** Cận cảnh Bộ trưởng McNamara trong phim tư liệu (`VA-41`, `NARA`); bản phóng to trang 208 (`VA-05b`) với vết gạch chân chữ `"two ships"`.
 - **Tín hiệu âm thanh (Audio Cue):** Tiếng gõ búa tranh luận trong phòng họp kín; tiếng chuông điện thoại bàn reo gắt gỏng.
 - **Lời dẫn (Narration):**
   > Rồi một bản tin thứ hai xuất hiện, không phải bản ở Phú Bài. [F-12]
@@ -491,7 +491,7 @@
   > Lệnh xuất kích được ban ra. [F-13]
 
 #### Beat B19 (10:30 - 11:10) — Kết luận của Robert Hanyok & Tranh biện Louis Giles
-- **Tín hiệu hình ảnh (Visual Cue):** Bìa báo cáo giải mật của Robert Hanyok: *"Skunks, Bogies, Silent Hounds, and the Flying Fish"* (2001) (`VA-27`); ảnh chụp sử gia Robert Hanyok và quan chức NSA Louis Giles (`VA-28`).
+- **Tín hiệu hình ảnh (Visual Cue):** Thẻ nguồn (FX-19) trích kết luận báo cáo của Robert Hanyok (NSA); sổ tư liệu chưa có ảnh bìa báo cáo hay ảnh chân dung Hanyok và Louis Giles.
 - **Tín hiệu âm thanh (Audio Cue):** Nhạc giao hưởng thính phòng chậm rãi, sắc thái suy tưởng lịch sử sâu sắc (`BGM-10`).
 - **Lời dẫn (Narration):**
   > Cuộc tranh cãi về đêm hôm đó sẽ còn kéo dài nhiều thập kỷ. [F-14, F-25]
@@ -511,7 +511,7 @@
   > Theo ông, NSA đã chuyển mọi tình báo tín hiệu có được tới các nơi nhận, và sự không chắc chắn giữa chữ tàu với chữ đồng chí đã đến tay Tổng thống Johnson. [F-25]
 
 #### Beat B20 (11:10 - 11:45) — Mệnh lệnh bay qua biển
-- **Tín hiệu hình ảnh (Visual Cue):** Đoạn phim tư liệu cuộc họp báo khẩn của Robert McNamara ngày 5/8/1964 (`VA-40`, `DoD/NARA`); chuyển sang cảnh máy bay ném bom cánh gập lăn bánh trên sàn đáp tàu sân bay Ticonderoga (`VA-29`).
+- **Tín hiệu hình ảnh (Visual Cue):** Đoạn phim tư liệu cuộc họp báo khẩn của Robert McNamara ngày 5/8/1964 (`VA-40`, `NARA`); chuyển sang máy bay trên tàu sân bay (`VA-14` F-8E Crusader từ Ticonderoga, `VA-19` A-1H Skyraider từ Constellation).
 - **Tín hiệu âm thanh (Audio Cue):** Tiếng động cơ phản lực gầm rú đinh tai nhức óc chuẩn bị phóng máy phóng (`SFX-20`).
 - **Lời dẫn (Narration):**
   > Cuộc tranh luận ấy đến nay vẫn chưa có hồi kết rõ ràng. [I-02]
@@ -529,7 +529,7 @@
 ### SC-5: Ngày 5/8 — Chiến tranh vào bờ (11:45 - 15:45)
 
 #### Beat B21 (11:45 - 12:45) — Chiến dịch Pierce Arrow dội bom
-- **Tín hiệu hình ảnh (Visual Cue):** Bản đồ không kích 5 mục tiêu ven biển (`VA-30`); phim tư liệu các đợt ném bom khói lửa mù mịt tại Hòn Gai, Lộc Chấn, Phúc Lợi, Đồng Hới, Sông Gianh (`VA-31`, `NARA`).
+- **Tín hiệu hình ảnh (Visual Cue):** Bản đồ Pierce Arrow (`VA-21`) và phim tư liệu bản đồ mục tiêu (`VA-42`); ảnh tàu bị tấn công ngày 5/8 (`VA-17`, `VA-18`); sổ tư liệu chưa có phim hay ảnh ném bom Vinh.
 - **Tín hiệu âm thanh (Audio Cue):** Tiếng bom rền nối tiếp rung chuyển mặt đất (`SFX-21`); còi báo động phòng không rú liên hồi (`SFX-08`).
 - **Lời dẫn (Narration):**
   > Ngày 5 tháng 8 năm 1964. [F-13]
@@ -555,7 +555,7 @@
   > Bom nổ. [F-20]
 
 #### Beat B22 (12:45 - 13:45) — Người lính Đỗ Xuân Cát & Đính chính của Moïse
-- **Tín hiệu hình ảnh (Visual Cue):** Ảnh chân dung ông Đỗ Xuân Cát trên báo Việt Nam (`VA-36`); cảnh cửa biển Sông Gianh nơi tàu 326 trúng rốc-két (`VA-32`); trích đoạn cuốn sách của Edwin Moïse (`VA-37`).
+- **Tín hiệu hình ảnh (Visual Cue):** Thẻ chữ về ông Đỗ Xuân Cát (sổ tư liệu chưa có ảnh chân dung, mục `VA-08` còn thiếu); cửa biển Sông Gianh (`VA-54`); thẻ nguồn (FX-19) cho nghiên cứu của Edwin Moïse.
 - **Tín hiệu âm thanh (Audio Cue):** Tiếng rốc-két xé gió rít chói tai rồi nổ bùng mạn thuyền; sau đó là tiếng nước biển và hơi thở dồn dập của người bị thương.
 - **Lời dẫn (Narration):**
   > Ở cảng Sông Gianh, thuyền viên Đỗ Xuân Cát đang ở trên tàu ba hai sáu. [F-20]
@@ -593,7 +593,7 @@
   > Edwin Moïse, người viết một cuốn sách về Vịnh Bắc Bộ, đã đăng đính chính: trước đó ông nghi ngờ báo cáo của Mỹ về tàu phóng lôi ở Quảng Khê; sau khi đọc chính bài báo ghi lại câu chuyện của Đỗ Xuân Cát, ông nhận mình đã sai. [F-21]
 
 #### Beat B23 (13:45 - 14:45) — Phi công Everett Alvarez & Bức tranh tổn thất
-- **Tín hiệu hình ảnh (Visual Cue):** Ảnh chụp trung úy phi công Hải quân Mỹ Everett Alvarez bị bắt dẫn giải tại Quảng Ninh (`VA-33`, `TTXVN`); đối chiếu mảnh xác máy bay A-4 Skyhawk (`VA-34`).
+- **Tín hiệu hình ảnh (Visual Cue):** Thẻ chữ ghi tên Trung úy Everett Alvarez, ngày 5/8/1964 và nguồn (sổ tư liệu chưa có ảnh ông); thẻ nguồn (FX-19) cho bảng tổn thất hai phía.
 - **Tín hiệu âm thanh (Audio Cue):** Tiếng động cơ máy bay rơi rít dài; tiếng reo hò bắt sống phi công từ xa vọng lại.
 - **Lời dẫn (Narration):**
   > Trên bầu trời hôm đó, phía Mỹ cũng chịu tổn thất. [F-13]
@@ -609,7 +609,7 @@
   > Một ngưỡng cửa mà cuộc chiến đã bước qua. [I-03]
 
 #### Beat B24 (14:45 - 15:45) — Nghị quyết Vịnh Bắc Bộ & Cánh cửa mở toang
-- **Tín hiệu hình ảnh (Visual Cue):** Bản gốc Nghị quyết Vịnh Bắc Bộ (Public Law 88-408, `VA-38`, `NARA`); ảnh chân dung hai Thượng nghị sĩ bỏ phiếu chống Wayne Morse và Ernest Gruening (`VA-39`).
+- **Tín hiệu hình ảnh (Visual Cue):** Bản gốc Nghị quyết Vịnh Bắc Bộ (Public Law 88-408, `VA-22`, `NARA`), phiếu kiểm số Thượng viện (`VA-23`), ảnh ký luật (`VA-24`); chân dung hai Thượng nghị sĩ Wayne Morse và Ernest Gruening: đang xác minh ảnh Public Domain.
 - **Tín hiệu âm thanh (Audio Cue):** Tiếng gõ búa quyết định của Chủ tịch Thượng viện Hoa Kỳ vang dội đanh thép (`SFX-25`); nhạc nền dâng trào hợp âm bi hùng, cảnh báo.
 - **Lời dẫn (Narration):**
   > Hai ngày sau, Quốc hội Mỹ thông qua Nghị quyết Vịnh Bắc Bộ. [F-17]
@@ -639,7 +639,7 @@
 ### SC-6: Một tuần, hai cách nhớ (15:45 - 18:27)
 
 #### Beat B25 (15:45 - 16:35) — Cuộc gặp lịch sử McNamara — Võ Nguyên Giáp (1995)
-- **Tín hiệu hình ảnh (Visual Cue):** Bức ảnh lịch sử cuộc gặp tại Nhà khách Chính phủ Hà Nội tháng 11/1995: Robert McNamara ngồi đối diện Đại tướng Võ Nguyên Giáp (`VA-44`, `AP/TTXVN`).
+- **Tín hiệu hình ảnh (Visual Cue):** Thẻ chữ cuộc gặp tháng 11/1995 tại Nhà khách Chính phủ Hà Nội giữa Robert McNamara và Đại tướng Võ Nguyên Giáp (tên, ngày, nguồn); không dùng ảnh AP/TTXVN vì có bản quyền.
 - **Tín hiệu âm thanh (Audio Cue):** Nhạc nền lắng đọng, tiếng đồng hồ tích tắc tượng trưng cho dòng chảy ba mươi năm thời gian (`SFX-26`).
 - **Lời dẫn (Narration):**
   > Ba thập kỷ sau những ngày tháng Tám ấy, ở Hà Nội, hai con người từng đứng ở hai đầu của cuộc chiến lần đầu tiên ngồi đối diện nhau. [F-19]
@@ -663,7 +663,7 @@
   > Hơn ba mươi năm sau, chính người từng đứng đầu Bộ Quốc phòng Mỹ nói vậy. [F-19]
 
 #### Beat B26 (16:35 - 17:30) — Hai lăng kính ký ức
-- **Tín hiệu hình ảnh (Visual Cue):** Đồ họa tương phản hai màn hình: Bên trái là tượng đài kỷ niệm Chiến thắng trận đầu tại Quảng Ninh (`VA-45`), bên phải là hình bóng cựu thủy thủ Maddox đứng lặng nhìn biển khơi (`VA-46`).
+- **Tín hiệu hình ảnh (Visual Cue):** Đồ họa hai màn hình: tượng đài Chiến thắng trận đầu tại Quảng Ninh và Bức tường Tưởng niệm Washington (sổ tư liệu chưa có ảnh nào của hai công trình này).
 - **Tín hiệu âm thanh (Audio Cue):** Nhạc nền giao hưởng vĩ cầm tha thiết, sâu lắng (`BGM-11`, −24 dB).
 - **Lời dẫn (Narration):**
   > Nhưng không phải ai cũng thay đổi suy nghĩ. [F-25]
@@ -699,7 +699,7 @@
   > Và mỗi phía mang về một ký ức khác nhau. [I-03]
 
 #### Beat B27 (17:30 - 18:27) — Kết luận & Khoảng lặng 4
-- **Tín hiệu hình ảnh (Visual Cue):** Cú máy flycam lùi dần ra xa khỏi mặt biển Vịnh Bắc Bộ ngày nay (`VA-62`); sóng biển vỗ bờ cát thanh bình; hiện danh sách nguồn tài liệu lưu trữ chính thức (`TTXVN`, `Báo Hải Quân`, `NSA`, `NHHC`, `NARA`); màn hình mờ dần về đen (Fade to Black).
+- **Tín hiệu hình ảnh (Visual Cue):** Cảnh biển ngày nay (`VA-50`, `VA-54`, ghi rõ ảnh hiện đại); sóng vỗ bờ; danh sách nguồn tài liệu lưu trữ chính thức (`TTXVN`, `Báo Hải Quân`, `NSA`, `NHHC`, `NARA`); màn hình mờ dần về đen.
 - **Tín hiệu âm thanh (Audio Cue):** Nốt vĩ cầm cuối ngân vang xa rồi tan biến vào tiếng sóng biển vỗ bờ rì rào (`SFX-01`) — **[Khoảng lặng 4: Negative Space 1.0s]**.
 - **Lời dẫn (Narration):**
   > Và có lẽ đó là điều khiến Vịnh Bắc Bộ còn nhiều tranh luận đến ngày nay. [I-03]

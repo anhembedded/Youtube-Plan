@@ -26,8 +26,8 @@
 
 | Biến thể | Cổng QG-3 / 🔴 HG-1 (Đạo diễn) | Cổng QG-4 (Cấu trúc) | Cổng QG-5 (Kịch bản) | Cổng QG-6 (Storyboard/Âm thanh) | Cổng QG-7 (Phản biện 5 vai) | 🔴 Cổng HG-2 (Owner duyệt Gói Tiền kỳ) | Dựng vidkit / Thu âm | 🔴 Cổng HG-3 / QG-8 (QC & Duyệt xuất bản) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Bản dài EN (`long/en`)** | 🟢 PASS | 🟢 PASS | 🟢 PASS (1.979 từ, 27 beat) | 🟢 PASS (42 Shots & Sound 4 lớp) | 🟢 PASS (Đạt chuẩn) | 🟡 Sẵn sàng trình duyệt | ⚪ Chờ duyệt HG-2 | ⚪ Pending |
-| **Bản dài VI (`long/vi`)** | 🟢 PASS | 🟢 PASS | 🟢 PASS (4.098 từ, khớp 100% S2) | 🟢 PASS (42 Shots & Sound 4 lớp) | 🟢 PASS (Đạt chuẩn) | 🟡 Sẵn sàng trình duyệt | ⚪ Chưa dựng: `video-check` (2026-11-19) báo thiếu `voice_vi.mp3` và `subtitles_vi.srt`; không có file `.mp4` trên máy. 18:27 là ước tính của kịch bản | ⚪ Pending |
+| **Bản dài EN (`long/en`)** | 🟢 PASS | 🟢 PASS | 🟢 PASS (1.979 từ, 27 beat) | 🟡 Cần duyệt lại (đổi 2026-11-19) | 🟡 Cần duyệt lại | ⚪ Chờ QG-6 và QG-7 duyệt lại | ⚪ Chờ duyệt HG-2 | ⚪ Pending |
+| **Bản dài VI (`long/vi`)** | 🟢 PASS | 🟢 PASS | 🟢 PASS (4.098 từ, khớp 100% S2) | 🟡 Cần duyệt lại (đổi 2026-11-19) | 🟡 Cần duyệt lại | ⚪ Chờ QG-6 và QG-7 duyệt lại | ⚪ Chưa dựng: `video-check` (2026-11-19) báo thiếu `voice_vi.mp3` và `subtitles_vi.srt`; không có file `.mp4` trên máy. 18:27 là ước tính của kịch bản | ⚪ Pending |
 | **Bản ngắn EN (`short/en`)** | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
 | **Bản ngắn VI (`short/vi`)** | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
 
@@ -45,3 +45,4 @@
 | Ngày | Biến thể | Từ Cổng | Về Cổng | Lý do quay lui | Hành động khắc phục | Trạng thái sau quay lui |
 | :---: | :---: | :---: | :---: | :--- | :--- | :---: |
 | 2026-11-15 | `long/en`, `long/vi` | `QG-7` | `QG-5`, `QG-6` | Rà soát độc lập phát hiện `VA-05b`, `VA-05c` tự thiết kế nhìn giống hình tạo sinh và bản đồ thiếu đường biên giới đất liền | Thay bằng ảnh cắt trang 208 thật của báo cáo NSA (`VA-05b`), ảnh thủy thủ USS Buck (`VA-05c`), thẻ `FX-07` và bản đồ 4 cấp của bộ công cụ (`VA-63`..`VA-66`, [D-108](../../../../Decisions/D-108_amn13-maps-borders-and-zoom-in.md), [D-120](../../../../Decisions/D-120_amn13-use-kit-graphics-replace-designed-ones.md)) | 🟢 Đã khắc phục |
+| 2026-11-19 | `long/en`, `long/vi` | `HG-2` (chuẩn bị) | `QG-6` | Owner chốt bản VI là chuẩn ([D-143](../../../../Decisions/D-143_amn13-vietnamese-is-the-baseline-variant.md)) và duyệt 4 sửa đổi storyboard: shot S10, S37, S40 đổi nội dung; nguyên tắc nhịp đổi thành 6 đến 10 giây; mốc 42 shot tính lại theo kịch bản VI (18:27) | Sửa storyboard (`06_VISUAL_STORYBOARD.md` §4.3 và §5); QG-6 và QG-7 cần chạy lại; đã sửa mã VA sai trong dòng cue của `vi/05_SCRIPT.md` (lời dẫn không đổi) và 5 shot sai mô tả (storyboard §4.4); còn mở: 31 shot dài hơn 15 giây (đề xuất tách ở §6, chưa duyệt), các tư liệu chưa có (§6) và ảnh Morse, Gruening chưa xác minh | 🟡 Cần duyệt lại |

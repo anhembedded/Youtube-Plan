@@ -7,7 +7,8 @@
 - **Trục nội dung ([D-142](../../../../../Decisions/D-142_amn13-two-content-axes-military-and-human-stories.md)):** **Trục 1 — Military History & Operations**
 - **Ngày lập:** 2026-11-19
 - **Cổng chất lượng:** `QG-6` (chuẩn bị chuyển giao Hội đồng 5 vai `QG-7` trước khi trình 🔴 **HUMAN GATE 2**)
-- **Trạng thái:** 🟢 PASS (QG-6)
+- **Bản xem có ảnh:** [`06_VISUAL_STORYBOARD_review.html`](06_VISUAL_STORYBOARD_review.html) (mở bằng trình duyệt; sinh từ file này, sửa file này thì phải tạo lại)
+- **Trạng thái:** 🟡 Cần duyệt lại (QG-6 và QG-7): nội dung shot S10, S37, S40 và nguyên tắc 3 đổi ngày 2026-11-19 theo quyết định của Owner (§4.3); mốc thời gian mới ở §5
 
 ---
 
@@ -15,7 +16,7 @@
 
 1. **Không bóp cổ đạo diễn ([D-141](../../../../../Decisions/D-141_three-process-8-layer-documentary-system.md)):** Đạo diễn toàn quyền thiết kế cú máy, ẩn dụ và bố cục tối ưu nhất; cột tư liệu nguồn xác định rõ là `[Asset có sẵn: <đường dẫn>]` hoặc yêu cầu quy chuẩn tư liệu cần săn lùng/sản xuất mới `[Asset Spec mới: <mô tả>]`. Khâu sản xuất kỹ thuật chịu trách nhiệm hiện thực hóa.
 2. **Hình ảnh không đơn thuần minh họa lời kể:** Tuyệt đối tránh việc lời đọc nhắc đến chi tiết nào thì chỉ chiếu cứng chi tiết đó; hình ảnh phải mang tầng nghĩa bổ trợ độc lập (Contextual Counterpoint hoặc Visual Metaphor).
-3. **Cú máy & Nhịp dựng (Quy tắc không để hình chết):** Không để một hình ảnh đứng yên quá 3-4 giây mà không có chuyển động máy (Pan, Tilt, Push-in) hoặc biến chuyển ánh sáng.
+3. **Cú máy & Nhịp dựng (Quy tắc không để hình chết):** Cứ 6 đến 10 giây phải có một thay đổi thông tin người xem thấy được (hình mới, chữ mới, vùng zoom mới, lớp đồ họa mới); chỉ chuyển động máy trên một ảnh không tính. Shot dài hơn 12 giây ghi sẵn từng thay đổi (số tối thiểu ở §5). Ngưỡng là đề xuất, chưa có số đo giữ chân của kênh.
 4. **Bản sắc thị giác Battlefield Bronze ([`03_STYLE_GUIDE.md` §1.1](../../../rules/03_STYLE_GUIDE.md)):** Nền than vi phim `#0F1216`, chữ trắng ngà `#F2EFE6`, nhãn thẻ vàng đồng `#D6A84E`. Phía Việt Nam mang sắc vàng đất trầm, phía Hoa Kỳ mang sắc xanh xám kim khí.
 
 ---
@@ -33,15 +34,15 @@
 | **S07** | B04 | 1:15 - 1:30 | Medium Close-Up (MCU) | Màn quét radar xanh nhạt xoay vòng trên nền đen (`VA-05d`); chữ đồ họa: `AUGUST 4, 1964` | Bước vào màn đêm mù mờ của sự nghi vấn | Xoay vòng tròn mô phỏng tia quét radar | `[Asset có sẵn: clips/VA-05d_radar-sweep.mp4]` | Xanh huỳnh quang mờ ảo trên nền đen sâu | Cut đột ngột |
 | **S08** | B04 | 1:30 - 1:45 | Extreme Close-Up (ECU) | Văn bản giải mật NSA của Robert Hanyok; dòng chữ "never happened" mờ dần; màn hình chìm vào bóng tối — **Khoảng lặng 1** | Sự thật bị chôn vùi trong bóng đêm | Dừng hình tĩnh lặng hoàn toàn, fade dần về đen | `[Asset có sẵn: images/VA-05b_hanyok-p208-comrades-or-boats.jpg]` | Ánh sáng vàng tài liệu cũ chìm dần vào bóng tối | Fade to black 1.0s (Khoảng lặng 1) |
 | **S09** | B05 | 1:45 - 2:00 | Wide Shot (WS) Top-down | Hải đồ tác chiến ngày 2/8 (`VA-20b`) kết hợp sa bàn động `FX-18`; 3 tàu phóng lôi xếp hàng dọc lao vào; Maddox tăng tốc | Nước cờ chiến thuật trên bàn cờ đại dương | Đường chạy sa bàn phát sáng vẽ hướng cơ động | `[Asset có sẵn: images/VA-20b_track-chart-2-August-padded.png]` | Đồ họa hải đồ xanh thẩm thấu, đường vẽ vàng | Cut dứt khoát |
-| **S10** | B05 | 2:00 - 2:15 | Medium Shot (MS) | Khói súng bốc lên từ tháp pháo Maddox bắn ba phát cảnh cáo; các cột nước pháo dựng đứng quanh đội hình | Lằn ranh hòa bình chính thức bị phá vỡ | Subtle Shake rung lắc nhẹ mô phỏng chấn động | `[Asset có sẵn: images/VA-02_USN-711524_from-Maddox-1964-08-02.jpg]` | Tương phản gắt, cột nước trắng lóa | Cut theo tiếng nổ pháo |
+| **S10** | B05 | 2:00 - 2:15 | Medium Shot (MS) | Ảnh chụp từ boong Maddox: đoàn tàu phóng lôi áp sát trên mặt biển; lời đọc gánh phần ba phát pháo cảnh cáo, thẻ chữ `Ba phát pháo cảnh cáo` hiện đúng nhịp lời | Lằn ranh hòa bình chính thức bị phá vỡ | Subtle Shake rung lắc nhẹ mô phỏng chấn động | `[Asset có sẵn: images/VA-02_USN-711524_from-Maddox-1964-08-02.jpg]` | Tương phản gắt, cột nước trắng lóa | Cut theo tiếng nổ pháo |
 | **S11** | B06 | 2:15 - 2:30 | Medium Shot (MS) | Tàu 339 lao lên phóng quả ngư lôi đầu tiên ở cự ly xa; bọt nước rẽ trắng; ngư lôi trượt mục tiêu | Nỗ lực quả cảm trong gang tấc | Track ngang theo vệt rẽ sóng của ngư lôi | `[Asset có sẵn: images/VA-10_torpedo-boat-under-fire-USN711523.jpg]` | Nắng chiều gắt, bọt biển tung trắng | Cut nhanh |
 | **S12** | B06 | 2:30 - 2:45 | Close-Up (CU) | Máy bay F-8E Crusader bổ nhào (`VA-14`); đạn pháo 20mm đánh trúng khoang máy; tàu 339 thả trôi — **Khoảng lặng 2** | Sự tàn khốc của chiến tranh giáng xuống con người | Cú bổ nhào dốc đứng rồi dừng khung hình chết | `[Asset có sẵn: images/VA-14_F-8E-VF-51-Ticonderoga.jpg]` | Khói đen bốc lên trên nền trời xám | Cut dứt khoát (Khoảng lặng 2) |
 | **S13** | B07 | 2:45 - 3:00 | Medium Shot (MS) | Tàu 336 áp sát xông vào làn pháo; hỏa lực trúng đài chỉ huy; thuyền trưởng ngã xuống, thuyền phó giữ lái | Ý chí kiên cường không lùi bước | Push-in dồn dập vào hình bóng người lái tàu | `[Asset có sẵn: images/VA-32_VOV-torpedo-boats-Maddox.jpg]` | Khói đạn mù mịt, ánh lửa chớp giật | Cut theo nhịp |
 | **S14** | B07 | 3:00 - 3:15 | Close-Up (CU) | Thẻ hồ sơ viền đỏ tưởng niệm Thuyền trưởng tàu 336 hy sinh tại đài chỉ huy | Nén lại nỗi đau thương và lòng tri ân | Đẩy nhẹ từ dưới lên theo phong cách bia tưởng niệm | `[Asset Spec mới: Thẻ hồ sơ liệt sĩ FX-07]` | Nền đen than vi phim, chữ vàng đồng trang trọng | Dissolve 0.5s |
 | **S15** | B08 | 3:15 - 3:30 | Medium Close-Up (MCU) | Tàu 333 của Trung úy Bột gãy ăng-ten; thao tác khẩn cấp vứt bỏ quả ngư lôi trúng đạn xuống biển | Sự bình tĩnh sinh tử của người chỉ huy | Cú máy giật lắc nhẹ theo nhịp sóng đánh mạn | `[Asset có sẵn: images/VA-12_torpedo-boat-approaching-NARA594298.gif]` | Nước biển tạt ướt đẫm khung hình | Cut nhanh |
 | **S16** | B08 | 3:30 - 3:45 | Wide Shot (WS) | Tàu 333 tăng tốc 52 hải lý/giờ cắt chéo mạn Maddox; phóng quả lôi cuối cùng cự ly gần trước khi thoát ly | Đòn phản công quả cảm ở cự ly sinh tử | Lia máy theo vệt lướt sóng cực nhanh của tàu 333 | `[Asset có sẵn: images/VA-11_torpedo-boat-USN711525.jpg]` | Bọt nước tung mù mịt che lấp mạn tàu | Cut dứt khoát |
-| **S17** | B09 | 3:45 - 4:00 | Extreme Close-Up (ECU) | Ảnh chụp vết đạn súng máy duy nhất trên mạn tàu Maddox (`VA-02`); bảng đối chiếu thương vong | Dấu vết thực địa ít ỏi của một cuộc giao chiến | Cú trượt macro lướt dọc theo vết đạn kim khí | `[Asset có sẵn: images/VA-02_USN-711524_from-Maddox-1964-08-02.jpg]` | Ánh kim loại lạnh, bóng đổ sâu | Cut trực diện |
-| **S18** | B09 | 4:00 - 4:10 | Medium Shot (MS) | Bảng đối chiếu thương vong hai bên (Nhan Dan ghi 4, cựu binh ghi 2) — **Khoảng lặng 3** | Sự hoài nghi và khoảng trống dữ kiện lịch sử | Khung hình đứng yên tĩnh lặng | `[Asset Spec mới: Đồ họa đối chiếu thương vong FX-06]` | Nền đen `Battlefield Bronze`, chữ xám ngà | Dissolve 0.5s (Khoảng lặng 3) |
+| **S17** | B09 | 3:45 - 4:00 | Extreme Close-Up (ECU) | Thẻ chữ về vết đạn súng máy duy nhất trên mạn tàu Maddox (F-04; sổ tư liệu chưa có ảnh vết đạn); bảng đối chiếu thương vong | Dấu vết thực địa ít ỏi của một cuộc giao chiến | Cú trượt macro lướt dọc theo vết đạn kim khí | `[Asset Spec mới: thẻ chữ vết đạn dựng bằng vidkit; tìm ảnh vết đạn Public Domain của Hải quân Mỹ]` | Ánh kim loại lạnh, bóng đổ sâu | Cut trực diện |
+| **S18** | B09 | 4:00 - 4:10 | Medium Shot (MS) | Bảng đối chiếu thương vong hai bên (Nhan Dan ghi 4, cựu binh ghi 2) | Sự hoài nghi và khoảng trống dữ kiện lịch sử | Khung hình đứng yên tĩnh lặng | `[Asset Spec mới: Đồ họa đối chiếu thương vong FX-06]` | Nền đen `Battlefield Bronze`, chữ xám ngà | Dissolve 0.5s |
 | **S19** | B10 | 4:10 - 4:30 | Wide Shot (WS) | Cảnh biển Sầm Sơn trong ánh nắng hiền hòa ngày 3/8 (`VA-52`); mặt biển phẳng lặng đối lập cơn bão ngầm | Sự yên tĩnh giả tạo trước biến cố lớn | Slow Pan lướt ngang theo đường chân trời biển | `[Asset có sẵn: images/VA-52_sam-son-sea-2016.jpg]` | Ánh nắng vàng ấm rực rỡ nhưng cô quạnh | Cross dissolve 1.0s sang màn đêm |
 | **S20** | B11 | 4:30 - 4:45 | Wide Shot (WS) | Ảnh khu trục hạm USS Turner Joy rẽ sóng trong biển động đêm 4/8 (`VA-15`); bầu trời mây giông xám xịt | Cỗ máy chiến tranh dấn sâu vào bóng tối | Cú đẩy máy chậm vào bóng tàu chơ vơ giữa biển | `[Asset có sẵn: images/VA-15_Turner-Joy-NH98257.jpg]` | Đơn sắc đen trắng tương phản cao, u ám | Cut theo nhịp sấm |
 | **S21** | B11 | 4:45 - 5:00 | Top-down | Hải đồ ngày 4/8 (`VA-27`); hành trình hai tàu di chuyển ra rất xa bờ biển Việt Nam (>60 hải lý) | Sự mất phương hướng giữa không gian rộng lớn | Đường hành trình màu đỏ ngắt quãng vẽ dài ra | `[Asset có sẵn: images/VA-27_track-chart-4-August.png]` | Đồ họa hải đồ đêm, ánh sáng mờ tối | Cut trực diện |
@@ -50,31 +51,32 @@
 | **S24** | B13 | 5:30 - 5:48 | Wide Shot (WS) | Pháo hạm 5-inch khai hỏa liên tiếp chớp sáng trong đêm; đồ họa: `Hơn 300 phát pháo` | Cơn cuồng loạn bắn vào hư không | Rung chấn màn hình theo từng chớp pháo | `[Asset có sẵn: images/VA-15_Turner-Joy-NH98257.jpg]` | Chớp lửa cam đỏ bùng lên rồi chìm vào bóng tối | Cut theo nhịp pháo |
 | **S25** | B13 | 5:48 - 6:05 | Top-down | Tầm nhìn từ buồng lái máy bay tuần tiễu nhìn xuống: mặt biển đen kịt mênh mông, không bóng tàu, không đám cháy | Sự đối lập tuyệt đối giữa niềm tin và thực tại | Cú lướt máy bay trôi chậm trên khoảng đen | `[Asset Spec mới: Đồ họa tầm nhìn phi công đêm FX-02]` | Màu đen thẳm của đại dương đêm, không ánh sáng | Dissolve 0.5s |
 | **S26** | B14 | 6:05 - 6:20 | Close-Up (CU) | Ảnh chân dung Đại tá John Herrick (`VA-13`); nét mặt trầm tư đầy âu lo trước bàn chỉ huy | Sự thức tỉnh muộn màng của người chỉ huy | Slow Push-in vào ánh mắt suy tư | `[Asset có sẵn: images/VA-13_Herrick-Ogier-NH97898.jpg]` | Đen trắng lưu trữ, ánh sáng bên cửa sổ mờ | Cut sang văn bản |
-| **S27** | B14 | 6:20 - 6:35 | Extreme Close-Up (ECU) | Bức điện giải mật của Herrick: dòng chữ `ENTIRE ACTION LEAVES MANY DOUBTS...` được rọi kính lúp (`FX-05`) | Lời cảnh báo bị bỏ rơi của lịch sử | Kính lúp rê chậm qua từng ký tự chữ đánh máy | `[Asset có sẵn: images/VA-25_Message-to-Congress-Tonkin-incidents.pdf]` | Giấy ngả vàng, mực teletype đen nhạt | Cut dứt khoát |
+| **S27** | B14 | 6:20 - 6:35 | Extreme Close-Up (ECU) | Bức điện giải mật của Herrick: dòng chữ `ENTIRE ACTION LEAVES MANY DOUBTS...` được rọi kính lúp (`FX-05`) | Lời cảnh báo bị bỏ rơi của lịch sử | Kính lúp rê chậm qua từng ký tự chữ đánh máy | `[Asset Spec mới: thẻ giấy FX-07 trích điện Herrick (F-11, SRC-373 tr. 23 đến 24); VA-25 không chứa bức điện này]` | Giấy ngả vàng, mực teletype đen nhạt | Cut dứt khoát; giữ khoảng lặng 3 sau câu trích (Khoảng lặng 3) |
 | **S28** | B15 | 6:35 - 7:00 | Medium Shot (MS) | Tổng thống Johnson và McNamara họp đêm tại Nhà Trắng (`VA-16`); McNamara chỉ tay lên bản đồ | Guồng quay quyền lực không thể đảo ngược | Slow Pan từ Tổng thống sang Bộ trưởng Quốc phòng | `[Asset có sẵn: images/VA-16_LBJ-midnight-address.jpg]` | Ánh đèn phòng họp vàng gắt, bóng đổ sâu | Dissolve 1.0s sang trụ sở NSA |
 | **S29** | B16 | 7:00 - 7:30 | Wide Shot (WS) | Trụ sở NSA tại Fort Meade; tài liệu lưu trữ đóng dấu `TOP SECRET / UMBRA` được lật mở | Căn phòng giải mật nơi lịch sử bị bẻ cong | Slow Push-in vào con dấu đỏ trên tập hồ sơ | `[Asset Spec mới: Đồ họa hồ sơ tuyệt mật NSA FX-10]` | Tông màu xám lạnh, ánh sáng văn phòng bí mật | Cut sang bản đồ |
-| **S30** | B17 | 7:30 - 8:05 | Medium Shot (MS) | Bản đồ trạm nghe lén Phú Bài và San Miguel (`VA-21`); đồ họa sóng âm vô tuyến chặn bắt bức điện chiều 2/8 | Những mảnh vụn thông tin rời rạc giữa không trung | Sóng âm radio nhấp nháy phát tín hiệu | `[Asset có sẵn: images/VA-21_map-Pierce-Arrow.png]` | Đồ họa sóng âm xanh lục trên nền bản đồ trầm | Cut trực diện |
+| **S30** | B17 | 7:30 - 8:05 | Medium Shot (MS) | Bản đồ trạm nghe lén Phú Bài và San Miguel (bản đồ dựng bằng bộ công cụ FX-08; VA-21 là bản đồ Pierce Arrow, không phải bản đồ trạm nghe lén); đồ họa sóng âm vô tuyến chặn bắt bức điện chiều 2/8 | Những mảnh vụn thông tin rời rạc giữa không trung | Sóng âm radio nhấp nháy phát tín hiệu | `[Asset Spec mới: bản đồ FX-08 đánh dấu Phú Bài và San Miguel]` | Đồ họa sóng âm xanh lục trên nền bản đồ trầm | Cut trực diện |
 | **S31** | B18 | 8:05 - 8:30 | Extreme Close-Up (ECU) | Zoom cực cận vào trang 208 nghiên cứu NSA (`VA-05b`): Highlight đặt hai từ `COMRADES` và `BOATS` cạnh nhau — **Nút thắt vỡ òa** | Một chữ dịch sai làm thay đổi số phận hàng triệu người | Cú zoom cực nhanh (`FX-05`) rọi sáng vào vệt dịch sai | `[Asset có sẵn: images/VA-05b_hanyok-p208-comrades-or-boats.jpg]` | Vệt highlight vàng chói lọi trên nền chữ đen | Dừng hình 2 giây |
-| **S32** | B19 | 8:30 - 8:45 | Close-Up (CU) | Bìa nghiên cứu *Spartans in Darkness* của Robert Hanyok; dòng kết luận: `NO ATTACK HAPPENED THAT NIGHT` | Bản án đanh thép của sự thật lịch sử | Slow Tilt xuống câu kết luận | `[Asset có sẵn: images/VA-05b_hanyok-p208-comrades-or-boats.jpg]` | Tương phản cao, chữ trắng nổi bật | Cut dứt khoát sang phim họp báo |
+| **S32** | B19 | 8:30 - 8:45 | Close-Up (CU) | Thẻ nguồn (FX-19) trích nghiên cứu của Robert Hanyok (NSA); dòng kết luận: `NO ATTACK HAPPENED THAT NIGHT` | Bản án đanh thép của sự thật lịch sử | Slow Tilt xuống câu kết luận | `[Asset Spec mới: thẻ nguồn FX-19 trích kết luận Hanyok (F-14); sổ tư liệu chưa có ảnh bìa báo cáo]` | Tương phản cao, chữ trắng nổi bật | Cut dứt khoát sang phim họp báo |
 | **S33** | B20 | 8:45 - 9:00 | Medium Shot (MS) Clip | Clip tư liệu McNamara họp báo Lầu Năm Góc 5/8 (`VA-40`, `FX-17`); toàn cảnh phòng họp, cận cảnh ở bục | Cỗ máy chiến tranh chính thức phát lệnh trả đũa | Phát đoạn phim đen trắng 1.0x, hạt phim nhẹ qua `FX-17` | `[Asset có sẵn: clips/VA-40_McNamara-press-conference-room.mp4]` | Đen trắng 3:2 mở rộng 16:9, viền tối góc | Dissolve 0.5s sang clip chỉ bản đồ |
 | **S34** | B20 | 9:00 - 9:15 | Close-Up (CU) Clip | Clip McNamara cầm cây chỉ lướt trên bản đồ bờ biển Việt Nam (`VA-41`, `FX-17`); cắt sang A-1H cất cánh (`VA-19`) | Mũi tên chỉ trên bản đồ biến thành bom đạn thực tế | Cận cảnh cây chỉ lướt qua khu vực Vinh, Hòn Gai | `[Asset có sẵn: clips/VA-41_McNamara-map-pointer.mp4]` | Đen trắng lưu trữ, hạt phim nhẹ qua `FX-17` | Cut theo nhịp máy bay vút lên |
-| **S35** | B21 | 9:15 - 9:30 | Wide Shot (WS) | Máy bay dội bom xuống căn cứ hải quân (`VA-17` / `VA-18`); cột khói đen khổng lồ bốc lên từ kho dầu Vinh | Lửa đạn trút xuống bờ cõi | Slow Pan theo cột khói đen cuồn cuộn | `[Asset có sẵn: images/VA-17_torpedo-boats-attacked-NH95612.jpg]` | Khói lửa mù mịt, tương phản đen trắng gắt | Cut sang bờ sông |
+| **S35** | B21 | 9:15 - 9:30 | Wide Shot (WS) | Hải đồ Pierce Arrow (`VA-21`) và ảnh tàu bị tấn công ngày 5/8 (`VA-17`, `VA-18`); sổ tư liệu chưa có ảnh kho dầu Vinh | Lửa đạn trút xuống bờ cõi | Slow Pan theo cột khói đen cuồn cuộn | `[Asset có sẵn: images/VA-17_torpedo-boats-attacked-NH95612.jpg, images/VA-18_gunboat-burning-NH95613.jpg, images/VA-21_map-Pierce-Arrow.png]` | Khói lửa mù mịt, tương phản đen trắng gắt | Cut sang bờ sông |
 | **S36** | B21 | 9:30 - 9:45 | Medium Close-Up (MCU) | Cửa Sông Gianh (`VA-54`); tàu 326 trúng mảnh rốc-két; trích dẫn bài đính chính của sử gia Edwin Moïse | Nỗi đau của người lính bình dị và sự thật được trả lại | Push-in vào dòng đính chính của Edwin Moïse | `[Asset có sẵn: images/VA-54_gianh-river.jpg]` | Nước sông xanh trầm, chữ đồ họa trắng ngà | Cut sang pháo cao xạ |
-| **S37** | B22 | 9:45 - 10:15 | Medium Shot (MS) | Lưới lửa phòng không bảo vệ bầu trời; ảnh Trung úy phi công Everett Alvarez bị áp giải (`VA-33`) | Cuộc chiến chính thức kéo dài sang trang mới | Lia máy từ hỏa lực phòng không sang chân dung phi công | `[Asset có sẵn: images/VA-33_VOV-torpedo-boat.jpg]` | Đen trắng chân thực, ánh sáng hiện trường | Cut sang văn kiện |
+| **S37** | B22 | 9:45 - 10:15 | Medium Shot (MS) | Lưới lửa phòng không bảo vệ bầu trời; thẻ chữ ghi tên Trung úy Everett Alvarez, ngày 5/8/1964 và nguồn (chưa có ảnh chân dung giấy phép rõ ràng nên dùng thẻ chữ) | Cuộc chiến chính thức kéo dài sang trang mới | Lia máy từ hỏa lực phòng không sang chân dung phi công | `[Asset Spec mới: thẻ chữ Alvarez dựng bằng vidkit trên nền đen than]` | Đen trắng chân thực, ánh sáng hiện trường | Cut sang văn kiện |
 | **S38** | B23 | 10:15 - 10:40 | Extreme Close-Up (ECU) | Nghị quyết Vịnh Bắc Bộ Public Law 88-408 (`VA-22`); bảng kiểm phiếu Thượng viện `88–2` (`VA-23`); ảnh ký luật (`VA-24`) | Tấm séc trắng mở đường cho chiến tranh quy mô lớn | Trượt từ bảng kiểm phiếu sang chữ ký của Tổng thống | `[Asset có sẵn: images/VA-22_Joint-Resolution-Southeast-Asia.jpg]` | Tông màu tài liệu cổ, con dấu Quốc hội vàng son | Cut sang chân dung nghị sĩ |
-| **S39** | B24 | 10:40 - 11:00 | Close-Up (CU) | Chân dung Thượng nghị sĩ Wayne Morse; màn hình chìm dần vào bóng tối hoàn toàn — **Khoảng lặng 4** | Lời tiên tri cô độc trước thảm họa | Push-in chậm vào ánh mắt kiên định rồi fade to black | `[Asset Spec mới: Chân dung Thượng nghị sĩ Wayne Morse FX-06]` | Tương phản sâu, khuôn mặt chìm vào bóng tối | Fade to black 1.5s (Khoảng lặng 4) |
-| **S40** | B25 | 11:00 - 11:35 | Medium Shot (MS) | Bức ảnh cuộc gặp tháng 11/1995 tại Hà Nội giữa McNamara và Đại tướng Võ Nguyên Giáp; ánh mắt đối thoại sâu thẳm | Sự hội ngộ của hai bờ đại dương sau 31 năm máu lửa | Slow Push-in vào khoảng cách giữa hai con người | `[Asset Spec mới: Ảnh cuộc gặp McNamara - Tướng Giáp 1995 AP/TTXVN]` | Màu sắc ấm áp của hòa bình, ánh sáng tự nhiên | Dissolve 1.0s sang hai đài tưởng niệm |
-| **S41** | B26 | 11:35 - 12:10 | Wide Shot (WS) Split | Đối chiếu song song (`FX-06`): Tượng đài "Chiến thắng trận đầu" (Việt Nam) và Bức tường Tưởng niệm (Washington DC) | Hai cách nhớ của hai dân tộc về cùng một biến cố | Hai khung hình trôi chậm song song ngược hướng | `[Asset Spec mới: Đồ họa đối sánh hai di sản tưởng niệm FX-06]` | Hoàng hôn vàng cam (Việt) vs đá hoa cương đen (Mỹ) | Dissolve nhẹ 1.0s sang bờ biển |
-| **S42** | B27 | 12:10 - 12:45 | Wide Shot (WS) | Những con sóng bình yên ngày nay vỗ bờ Hòn Mê và Sông Gianh (`VA-50`, `VA-54`); màn hình mờ dần về nền đen than vi phim | Dư ba trầm mặc: Lịch sử và số phận con người | Slow Pan theo làn sóng vỗ bờ, fade out chậm | `[Asset có sẵn: images/VA-50_hon-ne-island.jpg]` | Ánh hoàng hôn ấm áp buông xuống biển | Fade out to black 2.5s (Khép lại video) |
+| **S39** | B24 | 10:40 - 11:00 | Close-Up (CU) | Thẻ chữ Thượng nghị sĩ Wayne Morse và Ernest Gruening, hai phiếu chống (F-22); ảnh Public Domain thay vào khi xác minh được | Lời tiên tri cô độc trước thảm họa | Push-in chậm vào ánh mắt kiên định rồi fade to black | `[Asset Spec mới: thẻ chữ FX-19 Morse và Gruening (F-22); ảnh thay vào khi có]` | Tương phản sâu, khuôn mặt chìm vào bóng tối | Dissolve 1.0s |
+| **S40** | B25 | 11:00 - 11:35 | Medium Shot (MS) | Thẻ chữ cuộc gặp tháng 11/1995 tại Hà Nội giữa McNamara và Đại tướng Võ Nguyên Giáp (thay cho ảnh có bản quyền), kèm ảnh Public Domain của từng người nếu có | Sự hội ngộ của hai bờ đại dương sau 31 năm máu lửa | Slow Push-in vào khoảng cách giữa hai con người | `[Asset Spec mới: thẻ chữ cuộc gặp tháng 11/1995 (tên, ngày, nguồn); không dùng ảnh AP/TTXVN]` | Màu sắc ấm áp của hòa bình, ánh sáng tự nhiên | Dissolve 1.0s sang hai đài tưởng niệm |
+| **S41** | B26 | 11:35 - 12:10 | Wide Shot (WS) Split | Đối chiếu song song bằng thẻ chữ (`FX-06`; ảnh thay vào khi có ảnh Public Domain): Tượng đài "Chiến thắng trận đầu" (Việt Nam) và Bức tường Tưởng niệm (Washington DC) | Hai cách nhớ của hai dân tộc về cùng một biến cố | Hai khung hình trôi chậm song song ngược hướng | `[Asset Spec mới: thẻ hai cột FX-06 bằng chữ; ảnh hai công trình thay vào khi có]` | Hoàng hôn vàng cam (Việt) vs đá hoa cương đen (Mỹ) | Dissolve nhẹ 1.0s sang bờ biển |
+| **S42** | B27 | 12:10 - 12:45 | Wide Shot (WS) | Những con sóng bình yên ngày nay vỗ bờ Hòn Mê và Sông Gianh (`VA-50`, `VA-54`); màn hình mờ dần về nền đen than vi phim | Dư ba trầm mặc: Lịch sử và số phận con người | Slow Pan theo làn sóng vỗ bờ, fade out chậm | `[Asset có sẵn: images/VA-50_hon-ne-island.jpg]` | Ánh hoàng hôn ấm áp buông xuống biển | Fade out to black 2.5s (Khoảng lặng 4, khép lại video) |
 
 ---
 
 ## 3. Kiểm tra Trước cổng QG-6 (Pre-Gate Checklist)
 
 - [x] Bảng phân cảnh điền đủ 10 trường thông tin cho 100% 42 shots.
-- [x] Mọi shot đều có chuyển động máy (Pan, Tilt, Push-in, Track, Zoom) hoặc clip chuyển động; không có shot nào đứng yên quá 3.5 giây.
+- [ ] Nhịp: nguyên tắc 3 đã đổi sang quy tắc 6 đến 10 giây (2026-11-19); cần kiểm lại từng shot theo bảng §5 (nhiều shot đang dài hơn nhiều so với quy tắc)
 - [x] Đã tích hợp đầy đủ 4 đoạn clip tư liệu họp báo Lầu Năm Góc (`VA-40`..`VA-43`) xử lý qua hiệu ứng `FX-17` của vidkit.
-- [x] Đã gắn kết chính xác 4 vị trí Khoảng lặng chủ đích (`Negative Space 1`..`4`) khớp hoàn toàn với kịch bản Tầng 5.
+- [x] Bốn vị trí Khoảng lặng chủ đích (`Negative Space 1`..`4`) nay khớp kịch bản VI: S08 (B04), S12 (B06), S27 (B14), S42 (B27); trước 2026-11-19 bảng gán nhãn 3 và 4 nhầm ở S18 và S39.
+- [x] Trang xem duyệt `06_VISUAL_STORYBOARD_review.html` đã tạo lại sau lần sửa cuối, 0 tệp thiếu (`produce-video` §5a).
 - [x] Sẵn sàng chuyển giao sang Tầng 7 để Hội đồng 5 vai thẩm tra phản biện trước khi trình Owner duyệt **🔴 HUMAN GATE 2**.
 
 ---
@@ -98,3 +100,113 @@ Cột "Tư liệu nguồn" ghi tên file không có trong thư mục (đường 
 | 5 | Một ảnh dùng lặp nhiều shot: `VA-02` (S10, S17), `VA-11` (S02, S16), `VA-15` (S20, S24), `VA-54` (S06, S36, S42), `VA-05b` (S08, S31, S32) | nhiều shot | Mỗi lần dùng lại phải đổi vùng cắt hoặc vai trò, kiểm ở nhóm B và C của QC |
 
 Các mục 1 đến 3 là câu hỏi mở chưa đăng ký mã Q-nnn trong `Docs/README.md` §5; mục 4 theo dõi bằng `Image-Rights-List.md`.
+
+### 4.3 Quyết định của Owner (2026-11-19, chat: *"ok hết, làm theo đề xuất"*)
+
+| # | Quyết định | Đã làm |
+|---|---|---|
+| 1 | S10: sửa mô tả cho đúng ảnh; S37: dùng thẻ chữ thay ảnh Alvarez | Đã sửa trong bảng §2 |
+| 2 | Nguyên tắc 3 đổi thành quy tắc 6 đến 10 giây có một thay đổi thông tin | Đã sửa; kiểm theo §5 |
+| 3 | Bản VI là chuẩn ([D-143](../../../../../Decisions/D-143_amn13-vietnamese-is-the-baseline-variant.md)) | Mốc thời gian mới ở §5 |
+| 4 | Sáu shot FX dựng bằng vidkit (S04, S14, S18, S25, S29, S41); S40 bỏ ảnh AP/TTXVN, dùng thẻ chữ; S39 cần xác minh ảnh chân dung Wayne Morse thuộc Public Domain trước khi dùng | S40 sửa xong; thông số sáu thẻ ở §7 (chỉ dựng được khi có giọng đọc); ảnh Morse và Gruening là ứng viên chưa xác minh ở trang gốc (`Image-Rights-List.md`) |
+| 5 | Ảnh dùng lặp: chấp nhận, lần dùng sau đổi vùng cắt hoặc vai trò | Ghi ở bước kiểm bản dựng (PX-4) |
+
+Hai điểm mới tìm thấy khi tính lại mốc, chưa quyết:
+- Các mã `VA-nn` trong dòng "Tín hiệu hình ảnh" của [`vi/05_SCRIPT.md`](vi/05_SCRIPT.md) từ khoảng B09 trở đi không khớp sổ tư liệu và thư mục `images/` (ví dụ kịch bản ghi `VA-13` là ảnh Maddox bẻ lái, trong khi `VA-13` thật là ảnh Herrick). Storyboard và `images/` là nguồn đúng; các mã trong kịch bản cần được sửa.
+- Từ B16 trở đi chỉ có 14 shot cho 12 beat (khoảng 9,7 phút), nên nhiều shot dài 35 đến 60 giây (bảng §5); quy tắc 6 đến 10 giây cần bổ sung tư liệu hoặc tách shot ở nửa sau.
+
+
+### 4.4 Tư liệu sai mô tả tìm thấy khi đối chiếu sổ tư liệu (2026-11-19, đã sửa trong bảng §2)
+
+| Shot | Lỗi | Sửa |
+|---|---|---|
+| S17 | `VA-02` là ảnh tàu phóng lôi, không phải ảnh vết đạn | Thẻ chữ; tìm ảnh vết đạn Public Domain |
+| S27 | `VA-25` là thông điệp gửi Quốc hội, không chứa điện Herrick | Thẻ giấy FX-07 trích điện (F-11) |
+| S30 | `VA-21` là bản đồ Pierce Arrow, không phải bản đồ trạm nghe lén | Bản đồ FX-08 dựng bằng bộ công cụ |
+| S32 | Sổ tư liệu không có ảnh bìa báo cáo Hanyok | Thẻ nguồn FX-19 |
+| S35 | Sổ tư liệu không có ảnh kho dầu Vinh | Dùng `VA-21`, `VA-17`, `VA-18` |
+
+Còn nghi, chưa sửa: S08 dùng trang 208 (`VA-05b`) cho dòng "never happened" (trang 208 là bản tin T-142; cần xác nhận câu đó có trên trang này); S04 ghi "19 tấn" và "3.300 tấn" nhưng `Facts.md` không có dữ kiện nào về trọng tải (kịch bản chỉ nói "dài hơn, nặng hơn"); S18 ghi "Nhân Dân ghi 4, cựu binh ghi 2" cần đối chiếu với mục F-nn khi dựng; S20, S22, S24 là ảnh minh họa (ảnh Turner Joy chụp tháng 5/1964, ảnh thủy thủ USS Buck 1963) và phải dán nhãn là minh họa.
+
+## 5. Mốc thời gian theo kịch bản VI (D-143)
+
+Cửa sổ của mỗi beat lấy từ [`vi/05_SCRIPT.md`](vi/05_SCRIPT.md); các shot cùng beat chia đều thời lượng (đạo diễn chỉnh lại theo lời đọc). Beat của S18 đến S19 và S35 đến S39 được sửa cho đúng beat trong kịch bản VI (S18 là B10, S19 là B11, S35 là B21, S36 là B22, S37 là B23, S38 và S39 là B24). Tổng thời lượng là 18:27, ước tính của kịch bản; mốc chính thức là số đo của bản dựng VI đầu tiên. Cột "Thời lượng" trong bảng §2 là mốc cũ (12:45).
+
+| Shot | Beat (kịch bản VI) | Cửa sổ | Thời lượng (giây) | Thay đổi thông tin tối thiểu | Ghi chú |
+| :---: | :---: | :---: | :---: | :---: | :--- |
+| S01 | B01 | 0:00 - 0:21 | 21 | 3 | Dài hơn 15 giây: cần lý do hoặc tách |
+| S02 | B01 | 0:21 - 0:42 | 21 | 3 | Dài hơn 15 giây: cần lý do hoặc tách |
+| S03 | B02 | 0:42 - 1:03 | 21 | 3 | Dài hơn 15 giây: cần lý do hoặc tách |
+| S04 | B02 | 1:03 - 1:25 | 22 | 3 | Dài hơn 15 giây: cần lý do hoặc tách |
+| S05 | B03 | 1:25 - 1:45 | 20 | 2 | Dài hơn 15 giây: cần lý do hoặc tách |
+| S06 | B03 | 1:45 - 2:05 | 20 | 2 | Dài hơn 15 giây: cần lý do hoặc tách |
+| S07 | B04 | 2:05 - 2:25 | 20 | 2 | Dài hơn 15 giây: cần lý do hoặc tách |
+| S08 | B04 | 2:25 - 2:45 | 20 | 2 | Dài hơn 15 giây: cần lý do hoặc tách |
+| S09 | B05 | 2:45 - 3:00 | 15 | 2 |  |
+| S10 | B05 | 3:00 - 3:15 | 15 | 2 |  |
+| S11 | B06 | 3:15 - 3:30 | 15 | 2 |  |
+| S12 | B06 | 3:30 - 3:45 | 15 | 2 |  |
+| S13 | B07 | 3:45 - 4:00 | 15 | 2 |  |
+| S14 | B07 | 4:00 - 4:15 | 15 | 2 |  |
+| S15 | B08 | 4:15 - 4:30 | 15 | 2 |  |
+| S16 | B08 | 4:30 - 4:45 | 15 | 2 |  |
+| S17 | B09 | 4:45 - 5:15 | 30 | 3 | Dài hơn 15 giây: cần lý do hoặc tách |
+| S18 | B10 | 5:15 - 5:45 | 30 | 3 | Dài hơn 15 giây: cần lý do hoặc tách |
+| S19 | B11 | 5:45 - 5:56 | 11 | 1 |  |
+| S20 | B11 | 5:56 - 6:08 | 12 | 1 |  |
+| S21 | B11 | 6:08 - 6:20 | 12 | 1 |  |
+| S22 | B12 | 6:20 - 6:37 | 17 | 2 | Dài hơn 15 giây: cần lý do hoặc tách |
+| S23 | B12 | 6:37 - 6:55 | 18 | 2 | Dài hơn 15 giây: cần lý do hoặc tách |
+| S24 | B13 | 6:55 - 7:15 | 20 | 2 | Dài hơn 15 giây: cần lý do hoặc tách |
+| S25 | B13 | 7:15 - 7:35 | 20 | 2 | Dài hơn 15 giây: cần lý do hoặc tách |
+| S26 | B14 | 7:35 - 7:52 | 17 | 2 | Dài hơn 15 giây: cần lý do hoặc tách |
+| S27 | B14 | 7:52 - 8:10 | 18 | 2 | Dài hơn 15 giây: cần lý do hoặc tách |
+| S28 | B15 | 8:10 - 8:45 | 35 | 4 | Dài hơn 15 giây: cần lý do hoặc tách |
+| S29 | B16 | 8:45 - 9:20 | 35 | 4 | Dài hơn 15 giây: cần lý do hoặc tách |
+| S30 | B17 | 9:20 - 9:55 | 35 | 4 | Dài hơn 15 giây: cần lý do hoặc tách |
+| S31 | B18 | 9:55 - 10:30 | 35 | 4 | Dài hơn 15 giây: cần lý do hoặc tách |
+| S32 | B19 | 10:30 - 11:10 | 40 | 4 | Dài hơn 15 giây: cần lý do hoặc tách |
+| S33 | B20 | 11:10 - 11:27 | 17 | 2 | Dài hơn 15 giây: cần lý do hoặc tách |
+| S34 | B20 | 11:27 - 11:45 | 18 | 2 | Dài hơn 15 giây: cần lý do hoặc tách |
+| S35 | B21 | 11:45 - 12:45 | 60 | 6 | Shot rất dài: cần tách hoặc bổ sung tư liệu |
+| S36 | B22 | 12:45 - 13:45 | 60 | 6 | Shot rất dài: cần tách hoặc bổ sung tư liệu |
+| S37 | B23 | 13:45 - 14:45 | 60 | 6 | Shot rất dài: cần tách hoặc bổ sung tư liệu |
+| S38 | B24 | 14:45 - 15:15 | 30 | 3 | Dài hơn 15 giây: cần lý do hoặc tách |
+| S39 | B24 | 15:15 - 15:45 | 30 | 3 | Dài hơn 15 giây: cần lý do hoặc tách |
+| S40 | B25 | 15:45 - 16:35 | 50 | 5 | Shot rất dài: cần tách hoặc bổ sung tư liệu |
+| S41 | B26 | 16:35 - 17:30 | 55 | 6 | Shot rất dài: cần tách hoặc bổ sung tư liệu |
+| S42 | B27 | 17:30 - 18:27 | 57 | 6 | Shot rất dài: cần tách hoặc bổ sung tư liệu |
+
+Có 31 shot dài hơn 15 giây.
+
+## 6. Đề xuất tách các shot dài nhất (chờ đạo diễn duyệt)
+
+Chỉ dùng tư liệu có trong sổ hoặc thẻ của bộ công cụ; mỗi lớp nhỏ khoảng 10 giây. Các shot dài còn lại (S09 đến S34, S38, S39) tách theo cụm lời khi dựng `scenes.json` (mỗi cụm lời một thay đổi).
+
+| Shot | Cửa sổ | Các lớp đề xuất theo thứ tự |
+|---|---|---|
+| S35 (B21, 60 giây) | 11:45 - 12:45 | `VA-21` bản đồ Pierce Arrow; clip `VA-42` bản đồ mục tiêu; `VA-17` zoom vào tàu; `VA-18` tàu cháy (cân nhắc quảng cáo, PB-4); `VA-19` Skyraider; thẻ nguồn FX-19 "Bộ Quốc phòng Mỹ" |
+| S36 (B22, 60 giây) | 12:45 - 13:45 | `VA-54` toàn cảnh Sông Gianh; thẻ chữ Đỗ Xuân Cát (chưa có ảnh); bản đồ `VA-66`; `VA-54` cận cửa biển; thẻ nguồn FX-19 Edwin Moïse; thẻ đính chính |
+| S37 (B23, 60 giây) | 13:45 - 14:45 | thẻ chữ Alvarez; ảnh máy bay hải quân `VA-14` hoặc `VA-19` (minh họa, dán nhãn); thẻ nguồn Bộ Quốc phòng Mỹ; bảng tổn thất hai phía FX-06 |
+| S40 (B25, 50 giây) | 15:45 - 16:35 | thẻ chữ cuộc gặp 11/1995; clip McNamara 1964 `VA-41` (ghi rõ năm 1964); thẻ trích lời hai người (FX-19, loại lời kể); ảnh Public Domain của Võ Nguyên Giáp nếu tìm được |
+| S41 (B26, 55 giây) | 16:35 - 17:30 | thẻ hai cột FX-06 (lời kể hai phía); `VA-34` chân dung Bột; `VA-13` Herrick (phía Mỹ); ảnh Bức tường Tưởng niệm và tượng đài Chiến thắng trận đầu: chưa có, cần tìm ảnh Public Domain |
+| S42 (B27, 57 giây) | 17:30 - 18:27 | `VA-50`; `VA-54`; `VA-52`; `VA-58` (đều ảnh hiện đại, ghi rõ); thẻ danh sách nguồn FX-19; fade 2,5 giây |
+
+## 7. Thông số các thẻ do bộ công cụ dựng
+
+Các thẻ FX là lớp cảnh trong `scenes.json`, không phải file ảnh riêng, và thời điểm gắn với cụm lời (`say`), nên chỉ dựng được khi có giọng đọc. `scenes.json` hiện tại (VP-005_vi) mới dùng FX-01, FX-02, FX-17, FX-18, FX-19, FX-20; chưa có FX-06, FX-07, FX-10. Thông số dưới đây là thứ cần đưa vào khi dựng.
+
+| Shot | Lớp | Nội dung thẻ | Điều kiện |
+|---|---|---|---|
+| S04 | FX-06 | `VA-10` (tàu phóng lôi) cạnh `VA-01` (Maddox), kích thước tương đối; nhãn "Trứng chọi đá" | Không ghi trọng tải (19 tấn, 3.300 tấn) cho đến khi có mục F-nn |
+| S14 | FX-07 | "Thuyền trưởng tàu 336 hy sinh tại đài chỉ huy", không ghi tên | Tên thuyền trưởng có hai bản (Nguyễn Văn Tự, Phạm Văn Tự) và chưa có nguồn thứ ba (F-06) |
+| S18 | FX-06 | Hai cột "Lời kể Việt Nam" và "Hồ sơ Hải quân Mỹ"; số liệu thương vong theo từng nguồn | Số liệu lấy từ `Facts.md`, không từ trí nhớ |
+| S25 | FX-02 | Nền đen, thẻ trích: phi công từ Ticonderoga không thấy tàu nào (F-11) | Không dựng cảnh buồng lái giả vì không có tư liệu thật |
+| S29 | FX-10 | Dải chữ "Hồ sơ NSA đã giải mật", kèm trích dẫn thật | Không vẽ dấu `TOP SECRET / UMBRA` giả |
+| S41 | FX-06 | Thẻ hai cột; ảnh hai công trình khi có | Cần tư liệu Public Domain, xem §6 |
+
+### 4.5 Quyết định của trợ lý (2026-11-19, ghi theo [D-144](../../../../../Decisions/D-144_amn13-tonkin-cards-instead-of-unverified-portraits.md))
+
+- S39 và S41 dùng thẻ chữ thay ảnh chân dung và ảnh công trình, vì không xác minh được giấy phép ảnh ở trang gốc.
+- Khoảng lặng 3 và 4 chuyển từ S18 và S39 sang S27 và S42 cho khớp kịch bản VI (khoảng lặng 3 ở B14, khoảng lặng 4 ở B27).
+- Khi dựng, `scenes.json` được làm lại theo storyboard này (§5 đến §7), không giữ bố cục 6 cảnh của lần dựng thử ngày 16/11.

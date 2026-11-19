@@ -30,7 +30,7 @@
 | Lệch âm hình (TE-7) | ≤ 0,1 giây | | ⚪ |
 | Độ to tổng thể (AU-1) | −14 LUFS ± 1 | | ⚪ |
 | Đỉnh âm thực (AU-2) | ≤ −1 dBTP | | ⚪ |
-| Đổi độ to đột ngột giữa cảnh (AU-3) | Không có (khoảng lặng có chủ đích S08, S12, S18, S39 ngoại lệ, ghi rõ) | | ⚪ |
+| Đổi độ to đột ngột giữa cảnh (AU-3) | Không có (khoảng lặng có chủ đích S08, S12, S27, S42 ngoại lệ, ghi rõ) | | ⚪ |
 | Khung đen, hình đứng (VI-1, VI-2) | Mọi hit đều được giải thích bằng một shot trong storyboard | | ⚪ |
 | Chớp sáng (VI-3) | Không quá ba lần đổi sáng ngược chiều trong một giây (chỉ là sàng lọc) | | ⚪ |
 | Giọng đọc bắt đầu (AU-5) | Bắt đầu trong ≤ 0,5 giây (hoặc ghi lý do nếu mở bằng khoảng lặng) | | ⚪ |
@@ -43,57 +43,57 @@
 | SB-1 | Đủ 42 shot, đúng thứ tự, đúng beat B01 đến B27 | Điền bảng §2.1; thiếu hoặc đảo shot là lỗi | Chặn | ⚪ |
 | SB-2 | Đúng tư liệu từng shot (ảnh, clip, bản đồ, thẻ FX); không thay âm thầm | So từng khung với cột "Tư liệu nguồn" và `VA-nn`; ghi mọi thay thế | Chặn | ⚪ |
 | SB-3 | Mọi "Asset Spec mới" (S04, S14, S18, S25, S29, S39, S40, S41) đã có bản thật và có dòng trong `Image-Rights-List.md` | Ảnh có bản quyền hoặc chưa rõ giấy phép: dừng, hỏi Owner | Chặn | ⚪ |
-| SB-4 | Thời lượng | Đề xuất: mỗi shot lệch ≤ ±1 giây, mỗi beat ≤ ±10%, cả video ≤ ±5% so với mốc đã chốt | Nặng | ⚪ |
+| SB-4 | Thời lượng | Đề xuất: mỗi shot lệch ≤ ±1 giây, mỗi beat ≤ ±10%, cả video ≤ ±5% so với bảng §5 của storyboard | Nặng | ⚪ |
 | SB-5 | Cỡ cảnh, cú máy, kiểu chuyển cảnh đúng như ghi (cut, dissolve 0,5 giây, fade 1,5 giây) | Xem khung đầu, giữa, cuối mỗi shot | Nhẹ | ⚪ |
-| SB-6 | Bốn khoảng lặng (S08, S12, S18, S39) có thật, đúng độ dài, không bị nhạc hay hiệu ứng lấp | Đo mức âm trong khoảng; xem timecode | Nặng | ⚪ |
+| SB-6 | Bốn khoảng lặng (S08, S12, S27, S42) có thật, đúng độ dài, không bị nhạc hay hiệu ứng lấp | Đo mức âm trong khoảng; xem timecode | Nặng | ⚪ |
 | SB-7 | Chưa sửa các điểm lệch còn mở ở storyboard §4.2 mà không quyết | Mỗi điểm có quyết định ghi lại, hoặc ghi "chấp nhận lệch" kèm lý do | Chặn | ⚪ |
 
-### 2.1 Bảng đối chiếu 42 shot (điền từ bản dựng; kế hoạch lấy từ storyboard)
+### 2.1 Bảng đối chiếu 42 shot (điền từ bản dựng; kế hoạch lấy từ bảng §5 của storyboard, theo kịch bản VI)
 
 | Shot | Beat | Kế hoạch (giờ) | Thực tế (giờ) | Lệch (giây) | Đúng tư liệu? | Ghi chú |
 | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
-| S01 | B01 | 0:00 - 0:12 | | | | |
-| S02 | B01 | 0:12 - 0:25 | | | | |
-| S03 | B02 | 0:25 - 0:38 | | | | |
-| S04 | B02 | 0:38 - 0:50 | | | | |
-| S05 | B03 | 0:50 - 1:02 | | | | |
-| S06 | B03 | 1:02 - 1:15 | | | | |
-| S07 | B04 | 1:15 - 1:30 | | | | |
-| S08 | B04 | 1:30 - 1:45 | | | | |
-| S09 | B05 | 1:45 - 2:00 | | | | |
-| S10 | B05 | 2:00 - 2:15 | | | | |
-| S11 | B06 | 2:15 - 2:30 | | | | |
-| S12 | B06 | 2:30 - 2:45 | | | | |
-| S13 | B07 | 2:45 - 3:00 | | | | |
-| S14 | B07 | 3:00 - 3:15 | | | | |
-| S15 | B08 | 3:15 - 3:30 | | | | |
-| S16 | B08 | 3:30 - 3:45 | | | | |
-| S17 | B09 | 3:45 - 4:00 | | | | |
-| S18 | B09 | 4:00 - 4:10 | | | | |
-| S19 | B10 | 4:10 - 4:30 | | | | |
-| S20 | B11 | 4:30 - 4:45 | | | | |
-| S21 | B11 | 4:45 - 5:00 | | | | |
-| S22 | B12 | 5:00 - 5:15 | | | | |
-| S23 | B12 | 5:15 - 5:30 | | | | |
-| S24 | B13 | 5:30 - 5:48 | | | | |
-| S25 | B13 | 5:48 - 6:05 | | | | |
-| S26 | B14 | 6:05 - 6:20 | | | | |
-| S27 | B14 | 6:20 - 6:35 | | | | |
-| S28 | B15 | 6:35 - 7:00 | | | | |
-| S29 | B16 | 7:00 - 7:30 | | | | |
-| S30 | B17 | 7:30 - 8:05 | | | | |
-| S31 | B18 | 8:05 - 8:30 | | | | |
-| S32 | B19 | 8:30 - 8:45 | | | | |
-| S33 | B20 | 8:45 - 9:00 | | | | |
-| S34 | B20 | 9:00 - 9:15 | | | | |
-| S35 | B21 | 9:15 - 9:30 | | | | |
-| S36 | B21 | 9:30 - 9:45 | | | | |
-| S37 | B22 | 9:45 - 10:15 | | | | |
-| S38 | B23 | 10:15 - 10:40 | | | | |
-| S39 | B24 | 10:40 - 11:00 | | | | |
-| S40 | B25 | 11:00 - 11:35 | | | | |
-| S41 | B26 | 11:35 - 12:10 | | | | |
-| S42 | B27 | 12:10 - 12:45 | | | | |
+| S01 | B01 | 0:00 - 0:21 | | | | |
+| S02 | B01 | 0:21 - 0:42 | | | | |
+| S03 | B02 | 0:42 - 1:03 | | | | |
+| S04 | B02 | 1:03 - 1:25 | | | | |
+| S05 | B03 | 1:25 - 1:45 | | | | |
+| S06 | B03 | 1:45 - 2:05 | | | | |
+| S07 | B04 | 2:05 - 2:25 | | | | |
+| S08 | B04 | 2:25 - 2:45 | | | | |
+| S09 | B05 | 2:45 - 3:00 | | | | |
+| S10 | B05 | 3:00 - 3:15 | | | | |
+| S11 | B06 | 3:15 - 3:30 | | | | |
+| S12 | B06 | 3:30 - 3:45 | | | | |
+| S13 | B07 | 3:45 - 4:00 | | | | |
+| S14 | B07 | 4:00 - 4:15 | | | | |
+| S15 | B08 | 4:15 - 4:30 | | | | |
+| S16 | B08 | 4:30 - 4:45 | | | | |
+| S17 | B09 | 4:45 - 5:15 | | | | |
+| S18 | B10 | 5:15 - 5:45 | | | | |
+| S19 | B11 | 5:45 - 5:56 | | | | |
+| S20 | B11 | 5:56 - 6:08 | | | | |
+| S21 | B11 | 6:08 - 6:20 | | | | |
+| S22 | B12 | 6:20 - 6:37 | | | | |
+| S23 | B12 | 6:37 - 6:55 | | | | |
+| S24 | B13 | 6:55 - 7:15 | | | | |
+| S25 | B13 | 7:15 - 7:35 | | | | |
+| S26 | B14 | 7:35 - 7:52 | | | | |
+| S27 | B14 | 7:52 - 8:10 | | | | |
+| S28 | B15 | 8:10 - 8:45 | | | | |
+| S29 | B16 | 8:45 - 9:20 | | | | |
+| S30 | B17 | 9:20 - 9:55 | | | | |
+| S31 | B18 | 9:55 - 10:30 | | | | |
+| S32 | B19 | 10:30 - 11:10 | | | | |
+| S33 | B20 | 11:10 - 11:27 | | | | |
+| S34 | B20 | 11:27 - 11:45 | | | | |
+| S35 | B21 | 11:45 - 12:45 | | | | |
+| S36 | B22 | 12:45 - 13:45 | | | | |
+| S37 | B23 | 13:45 - 14:45 | | | | |
+| S38 | B24 | 14:45 - 15:15 | | | | |
+| S39 | B24 | 15:15 - 15:45 | | | | |
+| S40 | B25 | 15:45 - 16:35 | | | | |
+| S41 | B26 | 16:35 - 17:30 | | | | |
+| S42 | B27 | 17:30 - 18:27 | | | | |
 
 ## 3. Nhóm B — Nhịp dựng và sức giữ người xem (PC)
 
