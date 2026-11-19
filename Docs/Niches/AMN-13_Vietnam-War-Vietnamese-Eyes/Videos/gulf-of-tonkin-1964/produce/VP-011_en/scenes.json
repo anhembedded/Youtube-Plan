@@ -1,6 +1,6 @@
 {
   "lang": "en",
-  "tail": 1.0,
+  "tail": 4.0,
   "pictures": {
     "VA-05b": "VA-05b_hanyok-p208-comrades-or-boats.jpg",
     "VA-67": "VA-67_hanyok-p207-nsa-translation-t10-64_paper.jpg",
@@ -12,7 +12,8 @@
     "VA-71": "VA-71_card-s08.jpg",
     "VA-72": "VA-72_card-s13.jpg",
     "VA-27": "VA-27_track-chart-4-August_paper.jpg",
-    "VA-13": "VA-13_Herrick-Ogier-NH97898_web.jpg"
+    "VA-13": "VA-13_Herrick-Ogier-NH97898_web.jpg",
+    "VA-73": "VA-73_black.jpg"
   },
   "sound_levels": {
     "SFX-17": -34,
@@ -896,6 +897,23 @@
             15,
             18,
             23
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-73",
+          "span": [
+            {
+              "say": "diverged",
+              "plus": 1.0
+            },
+            "end"
+          ],
+          "dz": 0.0,
+          "backdrop": [
+            0,
+            0,
+            0
           ]
         }
       ],
