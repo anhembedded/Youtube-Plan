@@ -21,6 +21,19 @@
 
 ## 2. Số đo Hiệu quả theo Từng Biến thể (Variant Analytics Snapshots)
 
+### 2.0 Kiểm bản dựng kỹ thuật trước khi đăng (Pre-publish Technical Verification)
+- **Bản Short tiếng Anh (`VP-011_en`):**
+  - File: `produce/VP-011_en/build/gulf-of-tonkin-1964.mp4` (bản dựng chất lượng cuối `--quality final`)
+  - Độ dài: 87.47 giây (1080×1920 dọc 9:16, 30 fps, 2624 frames)
+  - Dung lượng: 31.8 MiB (đạt quy chuẩn D-028, dưới 50 MiB)
+  - SHA-256 (12 ký tự): `41db41a2e835`
+  - Full SHA-256: `41db41a2e83546eabedb198225c994b637995ad09bdc151c43ecd6ec5fc2928b`
+  - Kiểm tra C2PA: 0 (PASS, không dính siêu dữ liệu C2PA)
+  - Âm thanh: AU-1 (-14.7 LUFS, PASS), AU-2 (-1.6 dBTP, PASS), AU-5 (tiếng bắt đầu 0.00s, PASS), AU-4 (không khoảng lặng sai quy chuẩn, PASS)
+  - Bản đồ: Đã bao gồm cả Hoàng Sa và Trường Sa theo D-147
+  - Hình ảnh: SC-4 dùng ảnh Tổng thống Lyndon B. Johnson tại Nhà Trắng (`VA-16`) khớp với câu dẫn Washington
+  - Trạng thái kiểm duyệt: Sẵn sàng cho owner kiểm tra trên điện thoại (Human Gate HG-3)
+
 ### 2.1 Bản dài 16:9 — Tiếng Anh (`long/en`)
 | Cột mốc | Ngày ghi nhận | Lượt xem (Views) | Giữ chân 30s (%) | Xem hết (%) | CTR (%) | Lượt bình luận | Lượt chia sẻ | Giờ xem |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
