@@ -146,4 +146,4 @@ Owner chọn các khung trong [`06_VISUAL_STORYBOARD_review.html`](06_VISUAL_STO
 - [ ] Trang tài liệu không méo do crop: kiểm khi crop.
 - [ ] Nhấn chữ không che chữ gốc; thẻ nguồn không che phần cần đọc: kiểm khi dựng khung xem trước.
 
-**Cập nhật 2026-11-19 (Owner, chat: "dùng VA-27 và VA-13 cho S09"):** S09 dùng ảnh Herrick và Ogier trên Maddox (`VA-13`, câu 1 "officials are weighing doubts") rồi sơ đồ hành trình đêm 4/8 của Hải quân Mỹ (`VA-27`, câu 2); bản đồ Washington bỏ. S10 thêm đường bay tấn công sơ đồ (`air strike · schematic`) và tiếng máy bay (`SFX-14`).
+**Cập nhật 2026-11-20 (Owner, chat: "hình này ko phải ở wasintorn, đỏi hình khác"):** S09 đổi từ `VA-13` sang ảnh Tổng thống Johnson phát biểu từ Nhà Trắng (`VA-16`, "President Johnson, White House (LBJ Library)"), đúng với câu dẫn "In Washington, officials are weighing doubts about the attack". Câu 2 tiếp tục dùng sơ đồ hành trình đêm 4/8 của Hải quân Mỹ (`VA-27`). S10 có đường bay tấn công sơ đồ (`air strike · schematic`) và tiếng máy bay (`SFX-14`).
