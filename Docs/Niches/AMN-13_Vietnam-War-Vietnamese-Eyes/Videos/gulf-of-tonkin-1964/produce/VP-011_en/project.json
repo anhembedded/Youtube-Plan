@@ -15,7 +15,8 @@
     "subtitles": "voice/subtitles_en.srt",
     "images": "../../images",
     "sounds": "sound/sfx",
-    "music_dir": "sound/bgm"
+    "music_dir": "sound/bgm",
+    "music": "sound/bgm/BGM-18_archive-to-wistful-lanterns-fade08.mp3"
   },
   "output": "build"
 }

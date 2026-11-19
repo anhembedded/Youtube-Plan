@@ -32,7 +32,7 @@
   "scenes": [
     {
       "name": "SC-1",
-      "source": "San Miguel report, as quoted by Robert Hanyok, study for the NSA (declassified)",
+      "source": "San Miguel report, quoted by Hanyok (NSA, declassified)",
       "layers": [
         {
           "fx": "FX-01",
@@ -76,15 +76,6 @@
           "fade": [
             0.5,
             1.0
-          ]
-        },
-        {
-          "id": "BGM-08",
-          "at": 0,
-          "seconds": 3,
-          "fade": [
-            0.2,
-            1.2
           ]
         },
         {
@@ -226,7 +217,7 @@
           "title": "",
           "subtitle": "",
           "footer": "Schematic · not a navigational reconstruction",
-          "source": "Schematic map, Natural Earth; not a navigational reconstruction",
+          "source": "Schematic map, Natural Earth",
           "map": {
             "layers": [
               "coastline",
@@ -351,7 +342,7 @@
               "plus": -2.0
             }
           ],
-          "source": "San Miguel report, quoted in Hanyok's study, p. 208"
+          "source": "San Miguel report, Hanyok, p. 208"
         },
         {
           "fx": "FX-24",
@@ -433,7 +424,7 @@
             18,
             23
           ],
-          "source": "Robert Hanyok, Spartans in Darkness (NSA, 2002; declassified 2007)"
+          "source": "Hanyok, Spartans in Darkness (NSA, 2002)"
         }
       ],
       "subtitle": {
@@ -444,21 +435,6 @@
         {
           "id": "SFX-25",
           "at": 0,
-          "until": {
-            "say": "The National",
-            "plus": -2.0
-          },
-          "loop": true,
-          "fade": [
-            0.3,
-            0.3
-          ]
-        },
-        {
-          "id": "SFX-25",
-          "at": {
-            "say": "The National"
-          },
           "until": "end",
           "loop": true,
           "fade": [
@@ -470,7 +446,12 @@
           "id": "SFX-49",
           "at": {
             "say": "The National"
-          }
+          },
+          "seconds": 2,
+          "fade": [
+            0.02,
+            0.5
+          ]
         },
         {
           "id": "SFX-04",
@@ -518,7 +499,7 @@
             18,
             23
           ],
-          "source": "Herrick and Ogier aboard USS Maddox, August 1964 (U.S. Navy photo NH 97898)"
+          "source": "Herrick and Ogier, USS Maddox (U.S. Navy)"
         },
         {
           "fx": "FX-01",
@@ -537,7 +518,7 @@
             18,
             23
           ],
-          "source": "U.S. Navy track chart of the 4 August 1964 action"
+          "source": "U.S. Navy track chart, 4 August 1964"
         },
         {
           "fx": "FX-08",
@@ -656,13 +637,6 @@
         "bottom": 0.76,
         "size": 85
       },
-      "music": {
-        "id": "BGM-10",
-        "below_db": 12,
-        "fade": 1.0,
-        "from": 0,
-        "until": "end"
-      },
       "sfx": [
         {
           "id": "SFX-26",
@@ -690,7 +664,7 @@
     },
     {
       "name": "SC-5",
-      "source": "Robert Hanyok, Spartans in Darkness (NSA, 2002; declassified 2007), p. 208",
+      "source": "Hanyok, Spartans in Darkness (NSA), p. 208",
       "cameras": {
         "lower": {
           "picture": "VA-05d",
@@ -867,23 +841,12 @@
             0.3,
             0.5
           ]
-        },
-        {
-          "id": "BGM-11",
-          "at": {
-            "say": "He believed"
-          },
-          "seconds": 16,
-          "fade": [
-            0.8,
-            3.0
-          ]
         }
       ]
     },
     {
       "name": "SC-6",
-      "source": "Source: Robert Hanyok, study for the NSA (declassified)",
+      "source": "Hanyok, study for the NSA (declassified)",
       "layers": [
         {
           "fx": "FX-01",
@@ -948,5 +911,7 @@
   "loudness": {
     "lufs": -14.0,
     "true_peak_db": -2.2
-  }
+  },
+  "music_below_db": 14,
+  "source_size": 68
 }
