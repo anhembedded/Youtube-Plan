@@ -33,7 +33,7 @@
 | :--- | :--- |
 | Phiên bản | 0.1 (2026-11-13) |
 | Trạng thái | Bản nháp: mỗi dữ kiện có nguồn đã đọc và mức; các dòng "Chờ" chưa được dùng trong kịch bản |
-| Nối với | [Pilot-Brief](Pilot-Brief.md); [Sources của ngách](../../Sources.md); [bản trình bày nháp](../../Research/Tonkin-Treatment.md); [D-091](../../../../Decisions/D-091_amn13-topics-open-neutral-sourcing.md) |
+| Nối với | [Pilot-Brief](01_EDITORIAL_DIRECTION.md); [Sources của ngách](../../Sources.md); [bản trình bày nháp](../../Research/Tonkin-Treatment.md); [D-091](../../../../Decisions/D-091_amn13-topics-open-neutral-sourcing.md) |
 
 ## 1. Cách đọc bảng
 Mức theo D-091. **Hồ sơ:** một tài liệu hay nghiên cứu có thể kiểm ("Records show..."). **Lời kể:** một bên nói về trải nghiệm hay thành tích của mình ("Vietnamese official accounts say..."). **Diễn giải:** cách giải thích của nhà nghiên cứu hay người viết ("This suggests..."). Trạng thái: **Đủ** (có nguồn đã đọc; dữ kiện lớn có hai nguồn độc lập), **Lệch** (các nguồn khác nhau: nêu cả hai), **Chờ** (nguồn chưa đọc hay chưa đủ). Cột nguồn là mã SRC trong [Sources.md](../../Sources.md).

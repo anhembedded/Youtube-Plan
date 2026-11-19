@@ -1,6 +1,6 @@
 # D-099 — AMN-13: đặt khán giả vào khoảnh khắc chưa ai biết điều gì sắp xảy ra, không kể lại điều đã xảy ra
 
-**Scope:** AMN-13; mọi video của ngách, cả hai ngôn ngữ; [Pilot-Brief của Vịnh Bắc Bộ](../Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/gulf-of-tonkin-1964/Pilot-Brief.md); [Niche.md](../Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Niche.md)
+**Scope:** AMN-13; mọi video của ngách, cả hai ngôn ngữ; [Pilot-Brief của Vịnh Bắc Bộ](../Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/gulf-of-tonkin-1964/01_EDITORIAL_DIRECTION.md); [Niche.md](../Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Niche.md)
 **Date:** 2026-11-15
 **Status:** Accepted
 **Decided by:** The owner: *"ko. theo fact 1 phần nào thui, quá đậm tính kể lại rùi. đây là tiêu chí của kênh khi viết kịch bản: Đừng kể cho khán giả điều đã xảy ra. Hãy đặt họ vào khoảnh khắc mà chưa ai biết điều gì sắp xảy ra."* (chat, 2026-11-15). Dịch: không (cách sửa trước chưa đạt); bám dữ kiện ở mức một phần thôi, vì bản hiện tại nặng tính kể lại quá; tiêu chí của kênh khi viết kịch bản: đừng kể điều đã xảy ra, hãy đặt khán giả vào khoảnh khắc chưa ai biết điều gì sắp xảy ra.

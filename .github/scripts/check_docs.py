@@ -223,9 +223,11 @@ def check_backbone():
         if "De-risk" not in row or "Bị bỏ" in row:
             continue
         brief = os.path.join(d, "Pilot-Brief.md")
+        if not os.path.exists(brief):   # the 8-layer structure (D-141) keeps the brief inside 01_EDITORIAL_DIRECTION.md
+            brief = os.path.join(d, "01_EDITORIAL_DIRECTION.md")
         rel = os.path.relpath(d, ROOT)
         if not os.path.exists(brief):
-            fail(rel, "video folder of a niche in De-risk without its Pilot-Brief.md (document rules 7b)")
+            fail(rel, "video folder of a niche in De-risk without its brief (Pilot-Brief.md or 01_EDITORIAL_DIRECTION.md, document rules 7b)")
             continue
         btext = read(os.path.relpath(brief, ROOT))
         for line in btext.splitlines():

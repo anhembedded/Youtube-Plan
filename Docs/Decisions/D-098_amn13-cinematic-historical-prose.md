@@ -1,6 +1,6 @@
 # D-098 — AMN-13: lời dẫn là văn kể lịch sử có chất văn học (cinematic historical prose)
 
-**Scope:** AMN-13; mọi video của ngách, cả bản tiếng Anh và tiếng Việt; [Pilot-Brief của Vịnh Bắc Bộ](../Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/gulf-of-tonkin-1964/Pilot-Brief.md); [Niche.md](../Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Niche.md)
+**Scope:** AMN-13; mọi video của ngách, cả bản tiếng Anh và tiếng Việt; [Pilot-Brief của Vịnh Bắc Bộ](../Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/gulf-of-tonkin-1964/01_EDITORIAL_DIRECTION.md); [Niche.md](../Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Niche.md)
 **Date:** 2026-11-14
 **Status:** Accepted
 **Decided by:** The owner: *"sửa lại tiêu chí của ngách"* kèm định nghĩa: *"Văn kể lịch sử có chất văn học — cinematic historical prose. Nó nằm giữa ba thứ: Lịch sử: có dữ kiện, nguồn, nhân vật và sự kiện cụ thể. Văn học: có nhịp câu, hình ảnh, tương phản, ẩn dụ và sức gợi. Điện ảnh: người nghe có cảm giác đang bước vào một thời khắc lịch sử, chứ không chỉ nghe người dẫn chương trình đọc tài liệu."* một đoạn mở đầu mẫu bằng tiếng Việt, rồi danh sách chín nguyên tắc "AMN-13 — Narrative Voice" (chat, 2026-11-14). Dịch: sửa tiêu chí của ngách theo định nghĩa trên.

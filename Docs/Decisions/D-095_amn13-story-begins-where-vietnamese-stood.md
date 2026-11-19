@@ -1,6 +1,6 @@
 # D-095 — AMN-13 kể từ chỗ người Việt đứng: điểm nhìn Việt Nam đi trước hồ sơ Mỹ
 
-**Scope:** AMN-13; mọi video của ngách; [Pilot-Brief của Vịnh Bắc Bộ](../Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/gulf-of-tonkin-1964/Pilot-Brief.md); [Niche.md](../Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Niche.md)
+**Scope:** AMN-13; mọi video của ngách; [Pilot-Brief của Vịnh Bắc Bộ](../Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/gulf-of-tonkin-1964/01_EDITORIAL_DIRECTION.md); [Niche.md](../Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Niche.md)
 **Date:** 2026-11-14
 **Status:** Accepted
 **Decided by:** The owner: *"xem xem rule của ngách có khác gì thì cập nhật lại nhé"* (chat, 2026-11-14), kèm một bản nhận xét về S-1 mà owner dán vào chat. Dịch: xem quy tắc của ngách có khác gì (so với bản nhận xét) thì cập nhật lại. Chữ của từng quy tắc dưới đây do người viết hồ sơ soạn từ bản nhận xét; owner đọc lại khi duyệt Pilot-Brief 0.4.

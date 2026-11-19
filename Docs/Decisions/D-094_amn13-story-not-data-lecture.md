@@ -1,6 +1,6 @@
 # D-094 — AMN-13 kể chuyện bằng cảnh và người, tuyệt đối không phải đọc lịch sử có số liệu
 
-**Scope:** AMN-13; mọi video của ngách; [Pilot-Brief của Vịnh Bắc Bộ](../Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/gulf-of-tonkin-1964/Pilot-Brief.md)
+**Scope:** AMN-13; mọi video của ngách; [Pilot-Brief của Vịnh Bắc Bộ](../Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/gulf-of-tonkin-1964/01_EDITORIAL_DIRECTION.md)
 **Date:** 2026-11-14
 **Status:** Accepted
 **Decided by:** The owner: *"ngách này tuyệt đối ko 'về đọc lịch sử có số liệu'"* (chat, 2026-11-14), sau khi trợ lý nêu bản nháp nghiêng về đọc lịch sử có số liệu và đề nghị kể theo cảnh. Dịch: ngách này tuyệt đối không phải "đọc lịch sử có số liệu".

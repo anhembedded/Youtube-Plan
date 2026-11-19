@@ -1,6 +1,6 @@
 # D-096 — AMN-13: video dài dựng khung ngang 16:9 (1920×1080)
 
-**Scope:** AMN-13; video dài của ngách; [Pilot-Brief của Vịnh Bắc Bộ](../Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/gulf-of-tonkin-1964/Pilot-Brief.md) (mục 3, điểm mở về hướng khung hình)
+**Scope:** AMN-13; video dài của ngách; [Pilot-Brief của Vịnh Bắc Bộ](../Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/gulf-of-tonkin-1964/01_EDITORIAL_DIRECTION.md) (mục 3, điểm mở về hướng khung hình)
 **Date:** 2026-11-14
 **Status:** Accepted
 **Decided by:** The owner: *"Khung ngang"* (chat, 2026-11-14), trả lời câu hỏi video dài dựng khung ngang hay khung dọc. Dịch: khung ngang.

@@ -5,7 +5,7 @@
 | Version | 0.11 (2026-11-15): áp nhóm 2 đến 4 của rà soát vòng 2 (mục 8) · 0.10: nhóm 1, 15 chỗ sai dữ kiện · 0.9: viết lại các câu sai theo Fix-List (tệp đã xóa 2026-11-19) |
 | Status | **Owner duyệt** (2026-11-15, *"duyệt"*, sau khi đọc to cả hai bản); đã qua hai vòng rà soát bằng phiên riêng (vòng 2 áp đủ bốn nhóm); chưa nghe giọng thu; chưa phát hành |
 | Tests | A25, A26, A28 |
-| Brief | [Pilot-Brief](../Pilot-Brief.md) (bản 0.5); PB-12 (tên và dấu tiếng Việt), PB-20 (điểm nhìn Việt Nam), PB-21 (giọng văn) |
+| Brief | [Pilot-Brief](../01_EDITORIAL_DIRECTION.md) (bản 0.5); PB-12 (tên và dấu tiếng Việt), PB-20 (điểm nhìn Việt Nam), PB-21 (giọng văn) |
 | Next step | Owner thu giọng từng cảnh `SC-1.mp3` đến `SC-6.mp3` (đọc chữ số thành chữ, "Maddox" đọc "Ma-đốc"); sau đó dựng bằng kit |
 
 ## At a glance
