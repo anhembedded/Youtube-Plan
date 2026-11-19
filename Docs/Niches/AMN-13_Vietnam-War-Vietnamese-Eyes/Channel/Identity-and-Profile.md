@@ -90,9 +90,19 @@ Kênh lưu trữ hệ thống 6 concept thiết kế độc lập, trong đó **
 - **Tệp xem trước vùng cắt đa thiết bị:** [`Art/preview-banner-safezone.jpg`](Art/preview-banner-safezone.jpg) (Mobile 1544 × 423 px, Desktop 2560 × 423 px, TV 2560 × 1440 px).
 
 ### 2.3. Dấu mờ góc video (Video Watermark 150×150 px)
-- **Tệp chính thức:** [`Art/watermark-150x150.png`](Art/watermark-150x150.png)
-  - Biểu tượng quân hiệu tròn viền vàng trong suốt, lồng chữ `WTS VIETNAM`.
-  - Cài đặt tại `YouTube Studio > Customization > Branding`, chọn hiển thị *Entire video*.
+- **Tệp chính thức (Khuyên dùng số 1):** [`Art/watermark-150x150.png`](Art/watermark-150x150.png) (bản sao lưu: [`Art/watermark-A-silhouette-subscribe.png`](Art/watermark-A-silhouette-subscribe.png))
+  - *Thiết kế:* Khung bo góc tối trong suốt viền kép vàng đồng `Battlefield Bronze`, kết hợp biểu tượng bóng người đứng (Silhouette "Where They Stood") màu trắng ngà và nút kêu gọi đỏ-vàng đanh thép `SUBSCRIBE`.
+  - *Ưu điểm:* Vừa tôn vinh 100% nhận diện thương hiệu độc quyền "Where They Stood", vừa tối ưu hóa tỷ lệ chuyển đổi (conversion rate) người xem bấm đăng ký kênh khi xem video trên YouTube máy tính.
+- **Phương án B (Nút Subscribe Cổ điển — Tối đa hóa chuyển đổi):** [`Art/watermark-B-red-gold-subscribe.png`](Art/watermark-B-red-gold-subscribe.png)
+  - *Thiết kế:* Tiêu đề `WHERE THEY STOOD` trang nhã phía trên, biểu tượng YouTube Play Button đỏ ở giữa và thanh `SUBSCRIBE` lớn phía dưới.
+- **Phương án C (Bóng người Tối giản Trong suốt — Điện ảnh & Tinh tế):** [`Art/watermark-C-minimal-silhouette-transparent.png`](Art/watermark-C-minimal-silhouette-transparent.png)
+  - *Thiết kế:* Vòng tròn huân chương trong suốt, bóng người Silhouette vàng kim thanh lịch, không chữ rườm rà; phù hợp với người xem muốn trải nghiệm phim tài liệu điện ảnh không bị xao nhãng.
+- **Phương án D (La bàn Hàng hải & Subscribe):** [`Art/watermark-D-compass-subscribe.png`](Art/watermark-D-compass-subscribe.png)
+  - *Thiết kế:* Ngôi sao la bàn 8 cánh dập nổi vàng kim kết hợp nút `SUBSCRIBE`.
+- **Cài đặt trong YouTube Studio:**
+  - Đường dẫn: `YouTube Studio > Customization (Tùy chỉnh) > Branding (Xây dựng thương hiệu) > Video watermark`.
+  - Chọn nút **Upload** và tải tệp [`Art/watermark-150x150.png`](Art/watermark-150x150.png) lên.
+  - Tại ô *Display time (Thời gian hiển thị)*: Chọn **`Entire video` (Toàn bộ video)**.
 
 ---
 
