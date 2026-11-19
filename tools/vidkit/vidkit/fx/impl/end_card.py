@@ -5,7 +5,8 @@ from collections.abc import Sequence
 
 from PIL import Image, ImageDraw
 
-from vidkit.core import Canvas, Ctx, Rect, VidkitError
+from vidkit.core import Canvas, Ctx, Rect, Span, VidkitError
+from vidkit.scene import LayerKind
 
 from ..contracts.overlay import Overlay
 from .drawing import draw_spaced, draw_spaced_on_baseline, fade, wrap_text
@@ -22,21 +23,21 @@ class EndCard(Overlay):
     'FX-21'
     """
     fx_id, title = "FX-21", "End card"
-    kind, source = "text", ""
+    kind, source = LayerKind.TEXT, ""
 
-    def __init__(self, title: str, span: tuple[float, float], eyebrow: str = "", subtitle: str = "", fields: Sequence[tuple[str, str]] = (), museum: str = "",
+    def __init__(self, title: str, span: Span | tuple[float, float], eyebrow: str = "", subtitle: str = "", fields: Sequence[tuple[str, str]] = (), museum: str = "",
                  credit: str = "", promise: str = "", follow: str = "", edge: float = 0.4, bottom: float = 0.93) -> None:
         if not title.strip():
             raise VidkitError("the end card has no title", fix="give the object's name as `title`")
         if not 0.3 <= bottom <= 1.0:
             raise VidkitError(f"the end card `bottom` is {bottom}", fix="use a share of the frame height between 0.3 and 1")
-        self._title, self._span, self._eyebrow, self._subtitle = title.strip(), span, eyebrow.strip(), subtitle.strip()
+        self._title, self._span, self._eyebrow, self._subtitle = title.strip(), Span.from_value(span), eyebrow.strip(), subtitle.strip()
         self._fields = tuple((str(a).strip(), str(b).strip()) for a, b in fields)
         self._museum, self._credit, self._promise, self._follow = museum.strip(), credit.strip(), promise.strip(), follow.strip()
         self._edge, self._bottom = edge, bottom
 
     @property
-    def span(self) -> tuple[float, float]:
+    def span(self) -> Span:
         return self._span
 
     @property

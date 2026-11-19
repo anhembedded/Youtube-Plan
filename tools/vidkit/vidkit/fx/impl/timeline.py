@@ -5,7 +5,8 @@ from collections.abc import Sequence
 
 from PIL import Image, ImageDraw
 
-from vidkit.core import Canvas, Ctx, Rect, TextStyle, VidkitError
+from vidkit.core import Canvas, Ctx, Rect, Span, TextStyle, VidkitError
+from vidkit.scene import LayerKind
 
 from ..contracts.overlay import Overlay
 from .drawing import check_positive, ease, fade
@@ -23,18 +24,18 @@ class Timeline(Overlay):
     """
     fx_id, title = "FX-15", "Timeline"
     RIGHT = 0.95          # the right edge of the text as a fraction of the width: a longer line is wrapped, so the bounds hold
-    kind, source = "text", ""
+    kind, source = LayerKind.TEXT, ""
 
-    def __init__(self, entries: Sequence[tuple[str, str]], span: tuple[float, float], figure: tuple[str, str] | None = None, x: float = 0.28, top: float = 0.30,
+    def __init__(self, entries: Sequence[tuple[str, str]], span: Span | tuple[float, float], figure: tuple[str, str] | None = None, x: float = 0.28, top: float = 0.30,
                  bottom: float = 0.62, grow: float = 1.6, edge: float = 0.4, panel: float = 0.82) -> None:
         if len(entries) < 2:
             raise VidkitError("FX-15 needs at least two entries", fix="write two or more [heading, line] entries")
         check_positive(grow, "grow", "FX-15")
-        self._entries, self._span, self._figure, self._x, self._top, self._bottom = tuple(entries), span, figure, x, top, bottom
+        self._entries, self._span, self._figure, self._x, self._top, self._bottom = tuple(entries), Span.from_value(span), figure, x, top, bottom
         self._grow, self._edge, self._panel = grow, edge, panel
 
     @property
-    def span(self) -> tuple[float, float]:
+    def span(self) -> Span:
         return self._span
 
     @property

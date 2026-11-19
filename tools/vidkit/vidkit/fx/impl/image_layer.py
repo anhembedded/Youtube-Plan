@@ -1,8 +1,8 @@
 """A picture fitted into the frame on its own backdrop colour, with a motion (VK-04, VK-07)."""
 from __future__ import annotations
 
-from vidkit.core import Affine, Canvas, Crop, Ctx, ImageSampler, Picture
-from vidkit.scene import Layer
+from vidkit.core import Affine, Canvas, Crop, Ctx, ImageSampler, Picture, Span
+from vidkit.scene import Layer, LayerKind
 
 from ..contracts.motion import Motion
 from .micro_push import MicroPush
@@ -23,11 +23,11 @@ class ImageLayer(Layer):
     >>> (canvas.image.getpixel((0, 0)), canvas.image.getpixel((8, 8)))
     ((9, 8, 7, 255), (200, 0, 0, 255))
     """
-    kind = "image"
+    kind = LayerKind.IMAGE
     text = ""
 
-    def __init__(self, picture: Picture, span: tuple[float, float], source: str, motion: Motion | None = None, sampler: ImageSampler | None = None) -> None:
-        self._picture, self._span, self._source, self._sampler = picture, span, source, sampler
+    def __init__(self, picture: Picture, span: Span | tuple[float, float], source: str, motion: Motion | None = None, sampler: ImageSampler | None = None) -> None:
+        self._picture, self._span, self._source, self._sampler = picture, Span.from_value(span), source, sampler
         self._motion = motion if motion is not None else MicroPush()
 
     @property
@@ -35,7 +35,7 @@ class ImageLayer(Layer):
         return self._motion.moving
 
     @property
-    def span(self) -> tuple[float, float]:
+    def span(self) -> Span:
         return self._span
 
     @property

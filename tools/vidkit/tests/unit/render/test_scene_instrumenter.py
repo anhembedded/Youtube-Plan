@@ -3,7 +3,7 @@ from __future__ import annotations
 
 import unittest
 
-from vidkit.core import Composition, Ctx, PillowCanvas, Theme
+from vidkit.core import Composition, Ctx, PillowCanvas, PillowCanvasFactory, Theme
 from vidkit.render import MemoryLayerProfiler, MonotonicStopwatch, StandardSceneInstrumenter
 from vidkit.scene import Join, LayeredScene, SequentialScene, Slot
 from tests.fakes.doubles import FakeLayer
@@ -24,7 +24,7 @@ class TestSceneInstrumenter(unittest.TestCase):
         instrumenter = StandardSceneInstrumenter()
         timed_seq = instrumenter.instrument(seq, watch, profiler)
 
-        ctx = Ctx(Theme(), None, None, None)
+        ctx = Ctx(Theme(), None, None, None, PillowCanvasFactory())
         frame_orig_0 = seq.frame(0.0, ctx)
         frame_timed_0 = timed_seq.frame(0.0, ctx)
         self.assertEqual(frame_orig_0.tobytes(), frame_timed_0.tobytes())

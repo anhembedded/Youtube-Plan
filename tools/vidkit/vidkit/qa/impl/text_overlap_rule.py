@@ -2,7 +2,7 @@
 from __future__ import annotations
 
 from vidkit.core import Ctx, Rect
-from vidkit.scene import Scene
+from vidkit.scene import LayerKind, Scene
 
 from ..contracts.checks import LintRule
 from ..models.finding import Finding
@@ -30,7 +30,7 @@ class TextOverlapRule(LintRule):
 
     def check(self, scene: Scene) -> list[Finding]:
         total, size = scene.composition.frames / scene.composition.fps, scene.composition.size
-        texts = [i for i in items(scene) if i.layer.kind in ("text", "source_line")]
+        texts = [i for i in items(scene) if i.layer.kind in (LayerKind.TEXT, LayerKind.SOURCE_LINE)]
         found, seen = [], set()
         moments = sorted({n * self._step for n in range(int(total / self._step) + 1)} | {i.start for i in texts if i.start < total})
         for t in moments:

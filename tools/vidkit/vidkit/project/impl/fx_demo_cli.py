@@ -6,7 +6,7 @@ from pathlib import Path
 import sys
 
 from vidkit.assets import FileFontSource, ImageStore
-from vidkit.core import CameraFactory, Ctx, FocusCropPlanner, PillowTextRenderer, PlannedCameraFactory, SmoothStep, VidkitError
+from vidkit.core import CameraFactory, Ctx, FocusCropPlanner, PillowCanvasFactory, PillowTextRenderer, PlannedCameraFactory, SmoothStep, VidkitError
 from vidkit.media import EncodeProfile, FfmpegEncoder, FfmpegSoundMixer
 from vidkit.niche import NicheProfile
 
@@ -49,7 +49,7 @@ class StandardFxDemoCommand(FxDemoCommand):
             width = options.width or 720
             height = options.height or 1280
             size, profile = (width, height), NicheProfile("demo", "BeVietnamPro")
-            ctx = Ctx(profile.to_theme(), FileFontSource(profile.font_family), self._reporter, PillowTextRenderer())
+            ctx = Ctx(profile.to_theme(), FileFontSource(profile.font_family), self._reporter, PillowTextRenderer(), PillowCanvasFactory())
             cameras: CameraFactory = PlannedCameraFactory(FocusCropPlanner(0.5, height), SmoothStep())
             specs = AmnFxDemoSpecs(ImageStore(), make_sampler(), make_blender(), cameras, size)
             renderer_inst = self._renderer_factory(options.workers) if callable(self._renderer_factory) else self._renderer_factory
@@ -71,7 +71,7 @@ def run_fx_demos(args: argparse.Namespace, workers: int) -> list[Path]:
     """
     from .cli import renderer
     size, profile = (args.width, args.height), NicheProfile("demo", "BeVietnamPro")
-    ctx = Ctx(profile.to_theme(), FileFontSource(profile.font_family), ConsoleReporter(), PillowTextRenderer())
+    ctx = Ctx(profile.to_theme(), FileFontSource(profile.font_family), ConsoleReporter(), PillowTextRenderer(), PillowCanvasFactory())
     cameras: CameraFactory = PlannedCameraFactory(FocusCropPlanner(0.5, args.height), SmoothStep())
     specs = AmnFxDemoSpecs(ImageStore(), make_sampler(), make_blender(), cameras, size)
     suite = StandardFxDemoSuite(specs, ctx, renderer(workers), FfmpegEncoder(profile=EncodeProfile.sample()), FfmpegSoundMixer())

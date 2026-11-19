@@ -6,7 +6,8 @@ from collections.abc import Sequence
 
 from PIL import Image, ImageDraw
 
-from vidkit.core import Camera, Canvas, Ctx, ImagePatch, Picture, Rect, VidkitError
+from vidkit.core import Camera, Canvas, Ctx, ImagePatch, Picture, Rect, Span, VidkitError
+from vidkit.scene import LayerKind
 
 from ..contracts.overlay import Overlay
 from .drawing import fade
@@ -27,9 +28,9 @@ class MiniMap(Overlay):
     'FX-23'
     """
     fx_id, title = "FX-23", "Mini map"
-    kind, source = "text", ""
+    kind, source = LayerKind.TEXT, ""
 
-    def __init__(self, camera: Camera | None, picture: Picture, span: tuple[float, float], labels: Sequence[str] | None = None, width: float = 0.8, top: float = 0.078,
+    def __init__(self, camera: Camera | None, picture: Picture, span: Span | tuple[float, float], labels: Sequence[str] | None = None, width: float = 0.8, top: float = 0.078,
                  edge: float = 0.4, view: tuple[float, float] | None = None) -> None:
         if camera is None and view is None:
             raise VidkitError("the mini map has neither a camera to follow nor a fixed `view`", fix="give the scene's camera, or `view` as the left and right edge (picture pixels) of the part to mark")
@@ -43,7 +44,7 @@ class MiniMap(Overlay):
             raise VidkitError(f"the mini map `labels` needs exactly two names (left end, right end), got {len(labels)}", fix="write two names, for example [\"THÁI SƠN\", \"TẾ NAM\"]")
         self._cache: OrderedDict = OrderedDict()
         self._work: dict[tuple[int, int], Image.Image] = {}
-        self._camera, self._picture, self._span, self._width, self._top, self._edge, self._view = camera, picture, span, width, top, edge, view
+        self._camera, self._picture, self._span, self._width, self._top, self._edge, self._view = camera, picture, Span.from_value(span), width, top, edge, view
         self._labels = tuple(str(x).strip() for x in labels) if labels else ()
 
     @property
@@ -51,7 +52,7 @@ class MiniMap(Overlay):
         return True
 
     @property
-    def span(self) -> tuple[float, float]:
+    def span(self) -> Span:
         return self._span
 
     @property

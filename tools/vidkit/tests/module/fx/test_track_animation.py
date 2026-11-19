@@ -69,7 +69,8 @@ class TestOverlay(unittest.TestCase):
     def test_it_is_an_overlay_that_moves_and_fades_with_its_span(self):
         """VK-66, VK-15: an overlay with no source line of its own that moves; the whole drawing fades in and out at the edges of its span."""
         a = layer(Track(LINE, 0.0, 2.0), span=(1.0, 5.0))
-        self.assertEqual((a.kind, a.moving, a.fx_id, a.span, a.amount(0.5), a.amount(3.0), a.amount(1.1) < 1.0), ("overlay", True, "FX-18", (1.0, 5.0), 0.0, 1.0, True))
+        from vidkit.core import Span
+        self.assertEqual((a.kind, a.moving, a.fx_id, a.span, a.amount(0.5), a.amount(3.0), a.amount(1.1) < 1.0), ("overlay", True, "FX-18", Span(1.0, 5.0), 0.0, 1.0, True))
 
     def test_the_picture_is_not_touched_outside_the_lines(self):
         """VK-66: a pixel far from every line is the canvas colour; the animation only adds lines."""

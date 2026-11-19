@@ -48,3 +48,6 @@ class SceneSlice(Scene):
 
     def frame(self, t: float, ctx: Ctx) -> Frame:
         return self._scene.frame(t + self._first / self._composition.fps, ctx)
+
+    def clear_cache(self) -> None:
+        self._scene.clear_cache()

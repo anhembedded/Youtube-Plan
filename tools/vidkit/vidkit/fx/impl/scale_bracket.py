@@ -3,7 +3,8 @@ from __future__ import annotations
 
 from PIL import Image, ImageDraw
 
-from vidkit.core import Camera, Canvas, Ctx, Rect, TextStyle
+from vidkit.core import Camera, Canvas, Ctx, Rect, Span, TextStyle
+from vidkit.scene import LayerKind
 
 from ..contracts.overlay import Overlay
 from .drawing import check_box, check_positive, ease, fade
@@ -20,20 +21,20 @@ class ScaleBracket(Overlay):
     'FX-04'
     """
     fx_id, title = "FX-04", "Scale bracket"
-    kind, source, text = "overlay", "", ""
+    kind, source, text = LayerKind.OVERLAY, "", ""
 
-    def __init__(self, camera: Camera, box: tuple[float, float, float, float], label: str, span: tuple[float, float], grow: float = 0.9, edge: float = 0.4,
+    def __init__(self, camera: Camera, box: tuple[float, float, float, float], label: str, span: Span | tuple[float, float], grow: float = 0.9, edge: float = 0.4,
                  horizontal: bool = True) -> None:
         check_box(box, "FX-04")
         check_positive(grow, "grow", "FX-04")
-        self._camera, self._box, self._label, self._span, self._grow, self._edge, self._horizontal = camera, box, label, span, grow, edge, horizontal
+        self._camera, self._box, self._label, self._span, self._grow, self._edge, self._horizontal = camera, box, label, Span.from_value(span), grow, edge, horizontal
 
     @property
     def moving(self) -> bool:
         return True
 
     @property
-    def span(self) -> tuple[float, float]:
+    def span(self) -> Span:
         return self._span
 
     def amount(self, t: float) -> float:

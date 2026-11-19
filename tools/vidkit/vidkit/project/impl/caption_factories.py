@@ -2,7 +2,7 @@
 from __future__ import annotations
 
 from vidkit.core import VidkitError
-from vidkit.fx import Dateline, EndCard, MiniMap, ObjectCaption, SourceTag
+from vidkit.fx import CardStyle, Dateline, EndCard, MiniMap, ObjectCaption, SourceTag
 from vidkit.scene import Layer
 
 from ..contracts.video_builder import LayerFactory
@@ -17,6 +17,9 @@ __all__ = ["DatelineFactory", "EndCardFactory", "MiniMapFactory", "ObjectCaption
 class SourceTagFactory(LayerFactory):
     """FX-19: archive source tag."""
 
+    def __init__(self, style: CardStyle | None = None) -> None:
+        self._style = style
+
     def make(self, spec: SourceTagLayerSpec | dict, scope: SceneScope) -> Layer:
         if isinstance(spec, dict):
             spec = parse_layer_spec(spec)
@@ -24,18 +27,21 @@ class SourceTagFactory(LayerFactory):
             raise VidkitError("the FX-19 entry has no `category`", scene=scope.name, fix="add `category` to the entry")
         if not spec.text:
             raise VidkitError("the FX-19 entry has no `text`", scene=scope.name, fix="add `text` to the entry")
-        return SourceTag(spec.category, spec.text, span_of(spec, scope), country=spec.country, badge=spec.badge, y=spec.y, x=spec.x, size=spec.size)
+        return SourceTag(spec.category, spec.text, span_of(spec, scope), country=spec.country, badge=spec.badge, y=spec.y, x=spec.x, size=spec.size, style=self._style)
 
 
 class DatelineFactory(LayerFactory):
     """FX-20: historical dateline / location tag."""
+
+    def __init__(self, style: CardStyle | None = None) -> None:
+        self._style = style
 
     def make(self, spec: DatelineLayerSpec | dict, scope: SceneScope) -> Layer:
         if isinstance(spec, dict):
             spec = parse_layer_spec(spec)
         if not spec.text:
             raise VidkitError("the FX-20 entry has no `text`", scene=scope.name, fix="add `text` to the entry")
-        return Dateline(spec.text, span_of(spec, scope), y=spec.y, x=spec.x, size=spec.size, align=spec.align)
+        return Dateline(spec.text, span_of(spec, scope), y=spec.y, x=spec.x, size=spec.size, align=spec.align, style=self._style)
 
 
 class ObjectCaptionFactory(LayerFactory):

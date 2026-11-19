@@ -36,7 +36,8 @@ class TestFootageFactory(unittest.TestCase):
         layer = FootageFactory().make(entry, scope(source))
         self.assertIsInstance(layer, FootageLayer)
         self.assertEqual((layer._fit, layer._focus, layer._speed, layer._push, layer._grain, layer._vignette, layer._fade), ("contain", (0.2, 0.3), 1.5, 0.02, 0.1, 0.3, (0.5, 0.5)))
-        self.assertEqual((layer.span, layer.source, layer.fx_id), ((0.0, 2.0), "NARA", "FX-17"))
+        from vidkit.core import Span
+        self.assertEqual((layer.span, layer.source, layer.fx_id), (Span(0.0, 2.0), "NARA", "FX-17"))
         self.assertEqual(source.calls, [(Path("c.mp4"), 6.0, 2.0 * 1.5 + 1 / FPS, float(FPS))])
 
     def test_fade_may_be_two_numbers_and_an_entry_without_options_keeps_the_defaults(self):
@@ -125,5 +126,6 @@ class TestPictureCredits(unittest.TestCase):
             first = [p.layer for p in video.scene.placed_layers() if p.scene_name == "SC-1"]
             image = next(x for x in first if x.kind == "image")
             lines = [x for x in first if x.kind == "source_line"]
-            self.assertEqual((image.source, [(x.text, x.span) for x in lines]), ("Hải quân Mỹ", [("Hải quân Mỹ", (0.0, 2.0))]))
+            from vidkit.core import Span
+            self.assertEqual((image.source, [(x.text, x.span) for x in lines]), ("Hải quân Mỹ", [("Hải quân Mỹ", Span(0.0, 2.0))]))
             self.assertEqual(image._picture.backdrop, (1, 2, 3))

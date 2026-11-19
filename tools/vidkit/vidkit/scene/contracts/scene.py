@@ -15,7 +15,7 @@ class Scene(ABC):
     """A named set of layers on a composition.
 
     >>> sorted(Scene.__abstractmethods__)
-    ['composition', 'frame', 'layers', 'name', 'placed_layers']
+    ['composition', 'frame', 'name', 'placed_layers']
     """
 
     @property
@@ -29,9 +29,9 @@ class Scene(ABC):
         """Size, fps and length."""
 
     @property
-    @abstractmethod
     def layers(self) -> tuple[Layer, ...]:
-        """Layers from bottom to top."""
+        """Layers from bottom to top (derived from `placed_layers()`)."""
+        return tuple(p.layer for p in self.placed_layers())
 
     @abstractmethod
     def frame(self, t: float, ctx: Ctx) -> Frame:

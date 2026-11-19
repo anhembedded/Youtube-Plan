@@ -17,7 +17,7 @@
 | :--- | :--- |
 | `LintRule`, `Linter`, các quy tắc lint, `Finding` | Quyết bật quy tắc nào và ngưỡng: `project`, gói ngách |
 | `FactsChecker`, `MediaProbe` (cổng) | Chạy ffprobe: `media` |
-| Dòng thời gian phẳng của cảnh (`items`): mọi lớp kèm tên cảnh và giây của video | Mô hình thời gian: `scene` |
+| Dòng thời gian phẳng của cảnh (`items`): mọi lớp kèm tên cảnh và giây của video (`LayerKind`, `Span`, EPIC-016G) | Mô hình thời gian: `scene` |
 
 ## 2. Sơ đồ
 ```mermaid

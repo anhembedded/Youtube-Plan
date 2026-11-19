@@ -3,13 +3,13 @@ from __future__ import annotations
 
 from collections.abc import Sequence
 
-from vidkit.core import Canvas, Ctx, Rect
+from vidkit.core import Canvas, Ctx, Rect, Span
+from vidkit.scene import LayerKind
 
 from ..contracts.card_painter import CardPainter
 from ..contracts.overlay import Overlay
 from ..models.card_line import CardLine
 from .drawing import fade
-from .label_card_painter import LabelCardPainter
 from .panel_card_painter import PanelCardPainter
 
 __all__ = ["InfoCard", "QuestionCard", "TwoLayerCard"]
@@ -22,23 +22,21 @@ class InfoCard(Overlay):
     'FX-07'
     """
     fx_id, title = "FX-07", "Info card"
-    kind, source = "text", ""
+    kind, source = LayerKind.TEXT, ""
     pulse = None
     default_size = 54
 
-    def __init__(self, lines: Sequence[str | CardLine], span: tuple[float, float], y: float = 0.26, edge: float = 0.45, painter: CardPainter | None = None,
+    def __init__(self, lines: Sequence[str | CardLine], span: Span | tuple[float, float], y: float = 0.26, edge: float = 0.45, painter: CardPainter | None = None,
                  size: int | None = None) -> None:
-        self._lines, self._span, self._y, self._edge = tuple(lines), span, y, edge
+        self._lines, self._span, self._y, self._edge = tuple(lines), Span.from_value(span), y, edge
         self.size = size or self.default_size
-        self._painter = painter
+        self._painter = painter if painter is not None else PanelCardPainter()
 
     def _get_painter(self, ctx: Ctx) -> CardPainter:
-        if self._painter is not None:
-            return self._painter
-        return LabelCardPainter() if getattr(ctx.theme, "card_style", "panel") == "label" else PanelCardPainter()
+        return self._painter
 
     @property
-    def span(self) -> tuple[float, float]:
+    def span(self) -> Span:
         return self._span
 
     @property
@@ -70,7 +68,7 @@ class QuestionCard(InfoCard):
     def moving(self) -> bool:
         return True
 
-    def __init__(self, lines: Sequence[str | CardLine], span: tuple[float, float], y: float = 0.62, edge: float = 0.45, painter: CardPainter | None = None, size: int | None = None) -> None:
+    def __init__(self, lines: Sequence[str | CardLine], span: Span | tuple[float, float], y: float = 0.62, edge: float = 0.45, painter: CardPainter | None = None, size: int | None = None) -> None:
         super().__init__(lines, span, y, edge, painter, size)
 
 
@@ -83,5 +81,5 @@ class TwoLayerCard(InfoCard):
     fx_id, title = "FX-10", "Two-layer card"
     default_size = 60
 
-    def __init__(self, lines: Sequence[str | CardLine], span: tuple[float, float], y: float = 0.5, edge: float = 0.8, painter: CardPainter | None = None, size: int | None = None) -> None:
+    def __init__(self, lines: Sequence[str | CardLine], span: Span | tuple[float, float], y: float = 0.5, edge: float = 0.8, painter: CardPainter | None = None, size: int | None = None) -> None:
         super().__init__(lines, span, y, edge, painter, size)

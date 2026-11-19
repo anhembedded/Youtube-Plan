@@ -3,8 +3,8 @@ from __future__ import annotations
 
 from collections import OrderedDict
 
-from vidkit.core import Canvas, Ctx, Rect, TextStyle
-from vidkit.scene import Layer
+from vidkit.core import Canvas, Ctx, Rect, Span, TextStyle
+from vidkit.scene import Layer, LayerKind
 
 from .ink_cache import cached_layer
 
@@ -15,22 +15,22 @@ class TextLayer(Layer):
     """A title centred on the title band of the theme: wrapped to the safe zone over as many lines as it needs and shrunk (to 60 percent) when a single word is
     still too wide; sizes scale with the frame width relative to the theme's reference width.
 
-    >>> TextLayer("Hello", (0.0, 2.0)).kind
+    >>> TextLayer("Hello", (0.0, 2.0)).kind.value
     'text'
     """
-    kind = "text"
+    kind = LayerKind.TEXT
     source = ""
 
-    def __init__(self, text: str, span: tuple[float, float], fade: float = 0.3, base_size: int = 64) -> None:
+    def __init__(self, text: str, span: Span | tuple[float, float], fade: float = 0.3, base_size: int = 64) -> None:
         self._cache: OrderedDict = OrderedDict()
-        self._text, self._span, self._fade, self._base = text, span, fade, base_size
+        self._text, self._span, self._fade, self._base = text, Span.from_value(span), fade, base_size
 
     @property
     def text(self) -> str:
         return self._text
 
     @property
-    def span(self) -> tuple[float, float]:
+    def span(self) -> Span:
         return self._span
 
     def _ink(self, size: tuple[int, int], ctx: Ctx):

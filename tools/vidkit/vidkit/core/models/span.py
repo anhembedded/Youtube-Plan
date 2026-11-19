@@ -29,3 +29,19 @@ class Span:
 
     def contains(self, t: float) -> bool:
         return self.start <= t < self.end
+
+    def __iter__(self):
+        yield self.start
+        yield self.end
+
+    def __getitem__(self, index: int) -> float:
+        if index == 0:
+            return self.start
+        if index == 1:
+            return self.end
+        raise IndexError("Span index out of range")
+
+    @classmethod
+    def from_value(cls, value: Span | tuple[float, float]) -> Span:
+        """Converts a `(start, end)` pair or existing `Span` into a `Span`."""
+        return value if isinstance(value, cls) else cls(value[0], value[1])

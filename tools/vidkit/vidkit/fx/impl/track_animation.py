@@ -5,7 +5,8 @@ from collections.abc import Sequence
 
 from PIL import Image, ImageDraw
 
-from vidkit.core import Camera, Canvas, Colour, Ctx
+from vidkit.core import Camera, Canvas, Colour, Ctx, Span
+from vidkit.scene import LayerKind
 
 from ..contracts.overlay import Overlay
 from ..models.track import Track
@@ -26,17 +27,17 @@ class TrackAnimation(Overlay):
     'FX-18'
     """
     fx_id, title = "FX-18", "Moving tracks"
-    kind, source, text = "overlay", "", ""
+    kind, source, text = LayerKind.OVERLAY, "", ""
 
-    def __init__(self, camera: Camera, tracks: Sequence[Track], span: tuple[float, float], edge: float = 0.4) -> None:
-        self._camera, self._tracks, self._span, self._edge = camera, tuple(tracks), span, edge
+    def __init__(self, camera: Camera, tracks: Sequence[Track], span: Span | tuple[float, float], edge: float = 0.4) -> None:
+        self._camera, self._tracks, self._span, self._edge = camera, tuple(tracks), Span.from_value(span), edge
 
     @property
     def moving(self) -> bool:
         return True
 
     @property
-    def span(self) -> tuple[float, float]:
+    def span(self) -> Span:
         return self._span
 
     def amount(self, t: float) -> float:

@@ -64,6 +64,7 @@ Quy ước chung (tọa độ, alpha, thời gian) ở CONTRACTS §1. Mọi hợ
 | :--- | :--- | :--- | :--- |
 | `Affine` (hiện có: `translate`, `scale`, `then`, `apply_point`, `inverse`, `warp`: `rotate`, `map_rect`) | `Affine(a..f)`; `rotate(degrees, cx, cy)` (độ, ngược chiều kim đồng hồ trên màn hình) | số thực, không làm tròn (VK-04: di chuyển, phóng, xoay). `then(other: Affine)` chỉ có ở `Affine`. **Dùng cho phép biến đổi tổng quát và lớp nhỏ**; ảnh nền của camera đi qua `ImageSampler`. `warp` lọc bằng lấy trung bình khối khi thu nhỏ từ 2 lần (hiện không giới hạn hệ số: tối đa 16, ví dụ) và còn giới hạn ở thu nhỏ 1 đến 2 lần (4.1) | `ValueError` |
 | `PillowCanvas` (hiện có; `paste` chỉ nhận ảnh đục, ảnh có alpha dưới 255 là `ValueError`: dùng `composite` cho ảnh trong suốt) | `PillowCanvas(size, background)` | mặt đục; ghép alpha thẳng (VK-05) | `ValueError` |
+| `PillowCanvasFactory` (EPIC-016G) | `create(size, background=None)` | cài đặt `CanvasFactory`, tạo `PillowCanvas` theo kích thước và màu nền | `ValueError` |
 | `PillowTextRenderer` (hiện có; mũi tên `→` vẽ bằng hình của `_line` cũ **chưa** có, sẽ thuộc `fx`/`niche`) | `render(size, text, font, centre, style)`; `render_lines(size, lines, font, centre, style, line_height)`; `wrap(text, font, max_width, balance=True) -> list[str]`; `measure(lines, font, line_height=1.15) -> (rộng, cao)`; `ink_bounds(layer) -> Rect \| None` | `render` một dòng; `render_lines` vẽ mọi dòng trên **một** lớp có chung một bóng mờ (như `text()` cũ); bóng vẽ trước chữ theo `TextShadow`; `wrap`: xuống dòng tham lam theo `max_width`, **một từ rộng hơn `max_width` đứng riêng một dòng**; khi kết quả đúng hai dòng và `balance` thì chia lại để hai dòng gần bằng nhau, thưởng `0,25 · max_width` khi ngắt sau một trong `, ; : —`, và quay về kết quả tham lam nếu không có cách chia vừa; mã cũ chỉ cân chữ phụ đề, không cân tiêu đề: `niche` truyền `balance=False` cho tiêu đề; `measure`: rộng là dòng rộng nhất, cao là `số dòng × cỡ phông × line_height` (1,15 là ví dụ, mã cũ dùng 1,15 đến 1,54 tùy loại chữ); `ink_bounds`: hình bao điểm có alpha lớn hơn 32, `None` khi lớp trống (như `_ink` cũ). Điểm neo: `render` dùng canh giữa (`mm`), mã cũ `_line` dùng góc trái trên (`lt`) cùng hộp dòng, nên `fx` đổi vị trí để giữ bản vàng VK-30 | — |
 | `SmoothStep`, `LinearEasing` | `value(u) = u²(3 − 2u)`; `value(u) = u` sau kẹp | `SmoothStep` trùng `ease` của mã cũ | — |
 | `SpringEasing(damping=0,6)` (mức N) | `value(u) = f(u·T) / f(T)` với `f` là đáp ứng bước của dao động giảm chấn và `T` là thời gian ổn định (chọn để `f(T)` sai khác 1 dưới 0,001, ví dụ) | `value(0) = 0`, `value(1) = 1` đúng và liên tục; độ vượt tối đa với `damping=0,6` đo được 9,4 phần trăm (với 0,8: 1,4; với 0,1 lên 73: vượt tăng khi `damping` nhỏ, người gọi tự chọn) | `ValueError` khi `damping` không nằm trong khoảng mở (0, 1) |
@@ -98,6 +99,9 @@ classDiagram
   class Registry { <<abstract>> }
   Transform <|-- Affine
   Canvas <|-- PillowCanvas
+  class CanvasFactory { <<abstract>> create(size, background) }
+  CanvasFactory <|-- PillowCanvasFactory
+  CanvasFactory --> Canvas
   TextRenderer <|-- PillowTextRenderer
   Easing <|-- SmoothStep
   Easing <|-- LinearEasing
@@ -133,7 +137,7 @@ flowchart LR
 ## 3. Phụ thuộc
 - **Nhập:** chỉ Pillow và thư viện chuẩn (`dataclasses`, `abc`, `math`, `typing`).
 - **Nhận qua hàm khởi tạo:** `ImageCamera` nhận `CropPath`; `PlannedCameraFactory` nhận `CropPlanner` và `Easing`; `FixedPointCropPath` nhận `Easing`; `PaddedLanczosSampler` nhận `max_cached`. Không cổng nào của mô-đun khác. Lớp ảnh (`fx`) gọi `ImageSampler.sample` và `Camera.crop_at` và `transform_at`, không phải `ImageCamera`.
-- **Lớp cụ thể do `project` tiêm:** `PillowCanvas`, `PillowTextRenderer`, `Affine`, các easing, `FocusCropPlanner`, `PlannedCameraFactory`, `PaddedLanczosSampler`, `DictRegistry`.
+- **Lớp cụ thể do `project` tiêm:** `PillowCanvas`, `PillowCanvasFactory`, `PillowTextRenderer`, `Affine`, các easing, `FocusCropPlanner`, `PlannedCameraFactory`, `PaddedLanczosSampler`, `DictRegistry`.
 - **Ai nhập `core`:** mọi mô-đun khác, qua gói gốc `vidkit.core`.
 
 ### 3.3. Cổng và kiểu thêm sau thiết kế đầu (EPIC-009P đến U)

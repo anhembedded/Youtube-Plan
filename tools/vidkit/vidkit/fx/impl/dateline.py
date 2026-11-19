@@ -3,9 +3,12 @@ from __future__ import annotations
 
 from PIL import Image, ImageDraw
 
-from vidkit.core import Canvas, Ctx, Rect, VidkitError
+from vidkit.core import Canvas, Ctx, Rect, Span, VidkitError
+from vidkit.scene import LayerKind
 
+from ..contracts.card_style import CardStyle
 from ..contracts.overlay import Overlay
+from .card_styles import PanelCardStyle
 from .drawing import draw_spaced, fade, measure_spaced, wrap_text
 
 __all__ = ["Dateline"]
@@ -18,26 +21,27 @@ class Dateline(Overlay):
     'FX-20'
     """
     fx_id, title = "FX-20", "Dateline"
-    kind, source = "text", ""
+    kind, source = LayerKind.TEXT, ""
 
-    def __init__(self, text: str, span: tuple[float, float], y: float = 0.12,
+    def __init__(self, text: str, span: Span | tuple[float, float], y: float = 0.12,
                  x: float | None = None, edge: float = 0.4, size: int = 42,
-                 align: str = "center") -> None:
+                 align: str = "center", style: CardStyle | None = None) -> None:
         trimmed = text.strip()
         if not trimmed:
             raise VidkitError("dateline text cannot be empty", fix="provide a non-empty text string for dateline")
         if align not in ("center", "left"):
             raise VidkitError(f"dateline align must be 'center' or 'left', got {align!r}", fix="use 'center' or 'left'")
         self._text = trimmed
-        self._span = span
+        self._span = Span.from_value(span)
         self._y = y
         self._x = x
         self._edge = edge
         self._size = size
         self._align = align
+        self._style = style if style is not None else PanelCardStyle()
 
     @property
-    def span(self) -> tuple[float, float]:
+    def span(self) -> Span:
         return self._span
 
     @property
@@ -67,7 +71,7 @@ class Dateline(Overlay):
 
         pad_h = max(20, round(28 * k))
         pad_v = max(12, round(16 * k))
-        stripe_w = max(4, round(5 * k)) if ctx.theme.card_style == "label" else 0
+        stripe_w = self._style.stripe_width(k)
         card_w = stripe_w + tw + pad_h * 2
         card_h = th * len(lines) + pad_v * 2
 
@@ -100,19 +104,18 @@ class Dateline(Overlay):
         d = ImageDraw.Draw(card_layer)
         rule_w = max(1, round(ctx.theme.rule_weight * k))
         radius = round(ctx.theme.corner_radius * k)
-        is_label = ctx.theme.card_style == "label"
 
-        fill_col = ctx.theme.paper if is_label else ctx.theme.background
-        out_col = ctx.theme.rule if is_label else ctx.theme.stroke
+        fill_col = self._style.fill(ctx.theme)
+        out_col = self._style.outline(ctx.theme)
         d.rounded_rectangle(box, radius=radius, fill=fill_col + (round(255 * amount * ctx.theme.panel_opacity),),
                             outline=out_col + (round(220 * amount),), width=rule_w)
 
-        if is_label and stripe_w > 0:
+        if stripe_w > 0:
             d.rectangle((x0, y0, x0 + stripe_w, y1), fill=ctx.theme.accent + (round(255 * amount),))
 
         tx = x0 + stripe_w + pad_h
         ty = y0 + pad_v
-        text_col = ctx.theme.ink if is_label else ctx.theme.text
+        text_col = self._style.ink(ctx.theme)
         for i, line in enumerate(lines):
             draw_spaced(d, (tx, ty + i * round(font.size * 1.30)), line, font, text_col + (round(255 * amount),), ctx.theme.caps_tracking)
 

@@ -3,7 +3,8 @@ from __future__ import annotations
 
 from PIL import Image, ImageDraw
 
-from vidkit.core import Canvas, Crop, Ctx, ImageSampler, Picture, PillowCanvas, TextStyle, VidkitError
+from vidkit.core import Canvas, Crop, Ctx, ImageSampler, Picture, PillowCanvas, Span, TextStyle, VidkitError
+from vidkit.scene import LayerKind
 
 from ..contracts.overlay import Overlay
 from .drawing import check_box, check_positive, ease
@@ -25,10 +26,10 @@ class SplitCompare(Overlay):
     'FX-06'
     """
     fx_id, title = "FX-06", "Split compare"
-    kind, text = "image", ""
+    kind, text = LayerKind.IMAGE, ""
 
     def __init__(self, picture_a: Picture, picture_b: Picture, focus_a: tuple[float, float, float, float], focus_b: tuple[float, float, float, float],
-                 sampler: ImageSampler, source: str, span: tuple[float, float], slide: float = 0.6, push: float = 0.05, margin: float = 1.7,
+                 sampler: ImageSampler, source: str, span: Span | tuple[float, float], slide: float = 0.6, push: float = 0.05, margin: float = 1.7,
                  real_widths: tuple[float, float] | None = None, labels: tuple[str, str] | None = None, label_gap: float = 120.0, reveal_under: bool = True, fade_out: float = 0.0) -> None:
         check_box(focus_a, "FX-06")
         check_box(focus_b, "FX-06")
@@ -40,7 +41,7 @@ class SplitCompare(Overlay):
             for width in real_widths:
                 check_positive(width, "real width", "FX-06")
         self._pa, self._pb, self._fa, self._fb, self._sampler = picture_a, picture_b, focus_a, focus_b, sampler
-        self._source, self._span, self._slide, self._push, self._margin = source, span, slide, push, margin
+        self._source, self._span, self._slide, self._push, self._margin = source, Span.from_value(span), slide, push, margin
         self._real, self._labels, self._gap, self._reveal, self._fade_out = real_widths, labels, label_gap, reveal_under, max(0.0, fade_out)
 
     @property
@@ -48,7 +49,7 @@ class SplitCompare(Overlay):
         return True
 
     @property
-    def span(self) -> tuple[float, float]:
+    def span(self) -> Span:
         return self._span
 
     @property

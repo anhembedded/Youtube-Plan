@@ -5,7 +5,8 @@ import random
 
 from PIL import Image, ImageChops
 
-from vidkit.core import Canvas, Crop, Ctx, FootageClip, ImageSampler, Picture, VidkitError
+from vidkit.core import Canvas, Crop, Ctx, FootageClip, ImageSampler, Picture, Span, VidkitError
+from vidkit.scene import LayerKind
 
 from ..contracts.overlay import Overlay
 
@@ -25,16 +26,16 @@ class FootageLayer(Overlay):
     'FX-17'
     """
     fx_id, title = "FX-17", "Footage clip"
-    kind, text = "image", ""
+    kind, text = LayerKind.IMAGE, ""
 
-    def __init__(self, clip: FootageClip, sampler: ImageSampler, source: str, span: tuple[float, float], speed: float = 1.0, fit: str = "cover",
+    def __init__(self, clip: FootageClip, sampler: ImageSampler, source: str, span: Span | tuple[float, float], speed: float = 1.0, fit: str = "cover",
                  focus: tuple[float, float] = (0.5, 0.5), push: float = 0.0, grain: float = 0.0, vignette: float = 0.0, fade: tuple[float, float] = (0.0, 0.0), seed: int = 0) -> None:
         if span[1] <= span[0]:
             raise VidkitError(f"FX-17 needs a span that ends after it starts, got {span}", fix="write `span` as [from, to] with to after from")
         if speed <= 0 or fit not in FITS or not all(0.0 <= v <= 1.0 for v in (*focus, grain, vignette)) or min(fade) < 0 or sum(fade) > span[1] - span[0]:
             raise VidkitError(f"FX-17 needs a speed above 0, a fit of {' or '.join(FITS)}, a focus, grain and vignette between 0 and 1 and fades that fit the span, got speed {speed}, "
                               f"fit {fit!r}, focus {focus}, grain {grain}, vignette {vignette}, fade {fade}", fix="use `speed` 1, `fit` cover, `grain` 0.05, `vignette` 0.3, `fade` 0.5")
-        self._clip, self._sampler, self._source, self._span, self._speed, self._fit = clip, sampler, source, span, speed, fit
+        self._clip, self._sampler, self._source, self._span, self._speed, self._fit = clip, sampler, source, Span.from_value(span), speed, fit
         self._focus, self._push, self._grain, self._vignette, self._fade = focus, push, grain, vignette, fade
         self._tile = self._grain_tile(grain, seed) if grain > 0 else None
 
@@ -49,7 +50,7 @@ class FootageLayer(Overlay):
         return True
 
     @property
-    def span(self) -> tuple[float, float]:
+    def span(self) -> Span:
         return self._span
 
     @property

@@ -54,7 +54,8 @@ class TestDatelineUnit(unittest.TestCase):
         """VK-70: dateline stores location and time text, span, default y and align."""
         dl = Dateline("VỊNH BẮC BỘ · ĐÊM 2 THÁNG 8, 1964", (0.0, 3.0))
         self.assertEqual(dl.text, "VỊNH BẮC BỘ · ĐÊM 2 THÁNG 8, 1964")
-        self.assertEqual(dl.span, (0.0, 3.0))
+        from vidkit.core import Span
+        self.assertEqual(dl.span, Span(0.0, 3.0))
         self.assertEqual(dl.fx_id, "FX-20")
         self.assertEqual(dl.title, "Dateline")
 

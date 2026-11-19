@@ -1,7 +1,8 @@
 """FX-02: the picture seen through a moving camera."""
 from __future__ import annotations
 
-from vidkit.core import Camera, Canvas, Ctx, ImageSampler, Picture
+from vidkit.core import Camera, Canvas, Ctx, ImageSampler, Picture, Span
+from vidkit.scene import LayerKind
 
 from ..contracts.overlay import Overlay
 
@@ -16,17 +17,17 @@ class PanTiltReveal(Overlay):
     'FX-02'
     """
     fx_id, title = "FX-02", "Pan and tilt reveal"
-    kind, text = "image", ""
+    kind, text = LayerKind.IMAGE, ""
 
-    def __init__(self, picture: Picture, camera: Camera, sampler: ImageSampler, source: str, span: tuple[float, float]) -> None:
-        self._picture, self._camera, self._sampler, self._source, self._span = picture, camera, sampler, source, span
+    def __init__(self, picture: Picture, camera: Camera, sampler: ImageSampler, source: str, span: Span | tuple[float, float]) -> None:
+        self._picture, self._camera, self._sampler, self._source, self._span = picture, camera, sampler, source, Span.from_value(span)
 
     @property
     def moving(self) -> bool:
         return True
 
     @property
-    def span(self) -> tuple[float, float]:
+    def span(self) -> Span:
         return self._span
 
     @property

@@ -5,8 +5,8 @@ from collections.abc import Sequence
 
 from PIL import Image, ImageDraw
 
-from vidkit.core import Canvas, Ctx, Rect, VidkitError
-from vidkit.scene import Layer
+from vidkit.core import Canvas, Ctx, Rect, Span, VidkitError
+from vidkit.scene import Layer, LayerKind
 
 from .drawing import draw_spaced, fade, measure_spaced
 
@@ -47,13 +47,13 @@ def _norm_break(b: dict | tuple | None) -> dict | None:
 class RulerTimeline(Layer):
     """FX-15: A horizontal ruler timeline with ticks, scale breaks, dimension lines, and tiered event markers.
 
-    >>> RulerTimeline((0.0, 4.0), 1680, 1780, title="Cuộn ba").kind
+    >>> RulerTimeline((0.0, 4.0), 1680, 1780, title="Cuộn ba").kind.value
     'text'
     """
-    kind, source = "text", ""
+    kind, source = LayerKind.TEXT, ""
 
     def __init__(self,
-                 span: tuple[float, float],
+                 span: Span | tuple[float, float],
                  start_year: float,
                  end_year: float,
                  title: str = "",
@@ -70,7 +70,7 @@ class RulerTimeline(Layer):
                  y: float = 0.60) -> None:
         if end_year <= start_year:
             raise VidkitError(f"end_year ({end_year}) must be greater than start_year ({start_year})", fix="provide end_year > start_year")
-        self._span = span
+        self._span = Span.from_value(span)
         self._start_year = float(start_year)
         self._end_year = float(end_year)
         self._title = title.strip()
@@ -87,7 +87,7 @@ class RulerTimeline(Layer):
         self._y = y
 
     @property
-    def span(self) -> tuple[float, float]:
+    def span(self) -> Span:
         return self._span
 
     @property

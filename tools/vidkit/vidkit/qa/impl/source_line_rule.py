@@ -1,7 +1,7 @@
 """VK-16: a picture carries a source line on the screen (a switchable rule, D-076)."""
 from __future__ import annotations
 
-from vidkit.scene import Scene
+from vidkit.scene import LayerKind, Scene
 
 from ..contracts.checks import LintRule
 from ..models.finding import Finding
@@ -25,11 +25,11 @@ class SourceLineRule(LintRule):
     def check(self, scene: Scene) -> list[Finding]:
         every, found = items(scene), []
         for item in every:
-            if item.layer.kind != "image":
+            if item.layer.kind != LayerKind.IMAGE:
                 continue
             if not item.layer.source.strip():
                 found.append(Finding(self.code, "image layer has an empty source", item.scene, item.start))
-            elif not any(o.layer.kind == "source_line" and o.scene == item.scene and o.layer.text == item.layer.source and o.start <= item.start and o.end >= item.end
+            elif not any(o.layer.kind == LayerKind.SOURCE_LINE and o.scene == item.scene and o.layer.text == item.layer.source and o.start <= item.start and o.end >= item.end
                          for o in every):
                 found.append(Finding(self.code, f"image source {item.layer.source!r} has no source line covering its span", item.scene, item.start))
         return found

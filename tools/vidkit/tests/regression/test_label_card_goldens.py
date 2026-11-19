@@ -8,7 +8,7 @@ from PIL import Image
 
 from vidkit.assets import FileFontSource
 from vidkit.core import Ctx, PillowCanvas, PillowTextRenderer, Theme
-from vidkit.fx import CardLine, InfoCard, QuestionCard, TwoLayerCard
+from vidkit.fx import CardLine, InfoCard, LabelCardPainter, QuestionCard, TwoLayerCard
 from vidkit.project import ConsoleReporter
 
 GOLDEN_DIR = Path(__file__).parent / "golden" / "label_card"
@@ -47,7 +47,7 @@ class TestLabelCardGoldenFrames(unittest.TestCase):
             CardLine("", "rule"),
             CardLine("Ba bước theo dự án của Bảo tàng Metropolitan và Đại học Columbia.", "body"),
         ]
-        card = InfoCard(lines, (0.0, 4.0), y=0.35, size=32)
+        card = InfoCard(lines, (0.0, 4.0), y=0.35, size=32, painter=LabelCardPainter())
         card.draw(canvas, 2.0, _make_ctx())
         expected = Image.open(GOLDEN_DIR / "horizontal_info.png").convert("RGB")
         self.assertEqual(canvas.image.convert("RGB").tobytes(), expected.tobytes())
@@ -59,7 +59,7 @@ class TestLabelCardGoldenFrames(unittest.TestCase):
             CardLine("CÀN LONG NAM TUẦN ĐỒ", "title"),
             CardLine("Cuộn ba: Đèo Mã Yên đến Đền Thái Sơn · Bảo tàng Metropolitan", "body"),
         ]
-        card = TwoLayerCard(lines, (0.0, 4.0), y=0.5, size=34)
+        card = TwoLayerCard(lines, (0.0, 4.0), y=0.5, size=34, painter=LabelCardPainter())
         card.draw(canvas, 2.0, _make_ctx())
         expected = Image.open(GOLDEN_DIR / "horizontal_end.png").convert("RGB")
         self.assertEqual(canvas.image.convert("RGB").tobytes(), expected.tobytes())
@@ -73,7 +73,7 @@ class TestLabelCardGoldenFrames(unittest.TestCase):
             CardLine("", "rule"),
             CardLine("Hồ sơ bảo tàng không ghi chép suốt gần ba trăm năm.", "body"),
         ]
-        card = QuestionCard(lines, (0.0, 4.0), y=0.5, size=48)
+        card = QuestionCard(lines, (0.0, 4.0), y=0.5, size=48, painter=LabelCardPainter())
         card.draw(canvas, 2.0, _make_ctx())
         expected = Image.open(GOLDEN_DIR / "vertical.png").convert("RGB")
         self.assertEqual(canvas.image.convert("RGB").tobytes(), expected.tobytes())

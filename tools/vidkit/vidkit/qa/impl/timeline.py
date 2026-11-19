@@ -20,5 +20,6 @@ def items(scene: Scene) -> list[Item]:
     out = []
     for placed in scene.placed_layers():
         origin = placed.offset / fps
-        out.append(Item(placed.layer, placed.scene_name, origin + placed.layer.span[0], origin + placed.layer.span[1], origin))
+        span = placed.layer.span
+        out.append(Item(placed.layer, placed.scene_name, origin + span[0], origin + span[1], origin))
     return out

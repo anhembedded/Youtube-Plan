@@ -1,5 +1,6 @@
 """The shared contract test of every Layer implementation (VK-47, part)."""
-from vidkit.core import PillowCanvas
+from vidkit.core import PillowCanvas, Span
+from vidkit.scene import LayerKind
 
 from tests.fakes.doubles import make_ctx
 
@@ -12,10 +13,11 @@ class LayerContract:
 
     def test_layer_contract_for_every_layer_kind(self):
         layer = self.make_layer()
-        self.assertIn(layer.kind, {"image", "text", "source_line"})
+        self.assertIsInstance(layer.kind, LayerKind)
+        self.assertIsInstance(layer.span, Span)
         start, end = layer.span
         self.assertLess(start, end)
-        if layer.kind == "image":
+        if layer.kind == LayerKind.IMAGE:
             self.assertEqual(layer.text, "")        # an empty source is a lint finding (LINT-SOURCE-LINE), not a contract breach
         else:
             self.assertEqual(layer.source, "")

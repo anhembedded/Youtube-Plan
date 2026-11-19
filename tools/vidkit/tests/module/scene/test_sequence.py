@@ -83,9 +83,10 @@ class TestSequence(unittest.TestCase):
                 SequentialScene("SEQ", comp, scenes, slots, joins, SmoothStep())
 
     def test_placed_layers_carry_the_offset(self):
-        """VK-10: layers of the second scene are reported with that scene's start frame, and the sequence's own `layers` is empty."""
+        """VK-10, PRB-9, EPIC-016G: layers of the second scene are reported with that scene's start frame, and `seq.layers` derives from `placed_layers()`."""
         seq = sequence([5, 5], [Join(0)])
-        self.assertEqual((seq.layers, [p.offset for p in seq.placed_layers()], [p.scene_name for p in seq.placed_layers()]), ((), [0, 5], ["S0", "S1"]))
+        self.assertEqual((seq.layers, [p.offset for p in seq.placed_layers()], [p.scene_name for p in seq.placed_layers()]),
+                         (tuple(p.layer for p in seq.placed_layers()), [0, 5], ["S0", "S1"]))
 
 
 class TestDissolve(unittest.TestCase):

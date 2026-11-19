@@ -6,7 +6,8 @@ from collections.abc import Sequence
 
 from PIL import Image, ImageDraw
 
-from vidkit.core import Canvas, Ctx, Rect, VidkitError
+from vidkit.core import Canvas, Ctx, Rect, Span, VidkitError
+from vidkit.scene import LayerKind
 
 from ..contracts.overlay import Overlay
 from .drawing import fade, wrap_text
@@ -24,19 +25,19 @@ class ObjectCaption(Overlay):
     'FX-22'
     """
     fx_id, title = "FX-22", "Object caption"
-    kind, source = "text", ""
+    kind, source = LayerKind.TEXT, ""
 
-    def __init__(self, name: str, span: tuple[float, float], lines: Sequence[str] = (), edge: float = 0.4, top: float = 0.105) -> None:
+    def __init__(self, name: str, span: Span | tuple[float, float], lines: Sequence[str] = (), edge: float = 0.4, top: float = 0.105) -> None:
         if not name.strip():
             raise VidkitError("the object caption has no name", fix="give the object's name as `name`")
         if not 0.02 <= top <= 0.9:
             raise VidkitError(f"the object caption `top` is {top}", fix="use a share of the frame height between 0.02 and 0.9")
         self._cache: OrderedDict = OrderedDict()
-        self._name, self._span, self._lines = name.strip(), span, tuple(str(x).strip() for x in lines if str(x).strip())
+        self._name, self._span, self._lines = name.strip(), Span.from_value(span), tuple(str(x).strip() for x in lines if str(x).strip())
         self._edge, self._top = edge, top
 
     @property
-    def span(self) -> tuple[float, float]:
+    def span(self) -> Span:
         return self._span
 
     @property

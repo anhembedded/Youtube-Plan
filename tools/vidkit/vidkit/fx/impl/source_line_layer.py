@@ -3,8 +3,8 @@ from __future__ import annotations
 
 from collections import OrderedDict
 
-from vidkit.core import Canvas, Ctx, Rect, TextStyle
-from vidkit.scene import Layer
+from vidkit.core import Canvas, Ctx, Rect, Span, TextStyle
+from vidkit.scene import Layer, LayerKind
 
 from .ink_cache import cached_layer
 
@@ -14,22 +14,22 @@ __all__ = ["SourceLineLayer"]
 class SourceLineLayer(Layer):
     """A small fixed line near the top of the frame.
 
-    >>> SourceLineLayer("The Met", (0.0, 2.0)).kind
+    >>> SourceLineLayer("The Met", (0.0, 2.0)).kind.value
     'source_line'
     """
-    kind = "source_line"
+    kind = LayerKind.SOURCE_LINE
     source = ""
 
-    def __init__(self, text: str, span: tuple[float, float], base_size: int = 30) -> None:
+    def __init__(self, text: str, span: Span | tuple[float, float], base_size: int = 30) -> None:
         self._cache: OrderedDict = OrderedDict()
-        self._text, self._span, self._base = text, span, base_size
+        self._text, self._span, self._base = text, Span.from_value(span), base_size
 
     @property
     def text(self) -> str:
         return self._text
 
     @property
-    def span(self) -> tuple[float, float]:
+    def span(self) -> Span:
         return self._span
 
     def _ink(self, size: tuple[int, int], ctx: Ctx):

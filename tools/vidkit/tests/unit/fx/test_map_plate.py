@@ -47,7 +47,8 @@ class TestMapPlateUnit(unittest.TestCase):
             fig="FIG. 1", title="Tuyến tuần", subtitle="1689",
             footer="OBJECTS OF ASIA", edge=0.5
         )
-        self.assertEqual(plate.span, (1.0, 5.0))
+        from vidkit.core import Span
+        self.assertEqual(plate.span, Span(1.0, 5.0))
         self.assertEqual(plate.kind, "image")
         self.assertEqual(plate.source, "Natural Earth")
         text = plate.text

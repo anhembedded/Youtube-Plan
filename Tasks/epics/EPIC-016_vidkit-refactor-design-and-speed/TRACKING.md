@@ -30,7 +30,7 @@ gantt
     EPIC-016D Scene file model               :done,    d, after c, 1d
     EPIC-016E Image patch type               :done,    e, after a, 1d
     EPIC-016F Parallel render in contracts   :done,    f, after e, 1d
-    EPIC-016G Layer contract and strategies  :         g, after e, 1d
+    EPIC-016G Layer contract and strategies  :done,    g, after e, 1d
     EPIC-016L One build path                 :         l, after d, 1d
     EPIC-016M Line length limit              :         m, after l, 1d
 
@@ -57,7 +57,7 @@ gantt
 | [EPIC-016D](completed/EPIC-016D_scene-file-model-and-validation.md) | Tệp cảnh có mô hình có kiểu; tách bộ dựng hình và bộ lập tiếng | `main` | 🟡 | ✅ Done | 2026-11-18 |
 | [EPIC-016E](completed/EPIC-016E_image-patch-type.md) | Kiểu mảnh ảnh thay thuộc tính riêng trên ảnh | `main` | 🔴 | ✅ Done | 2026-11-18 |
 | [EPIC-016F](completed/EPIC-016F_parallel-render-inside-contracts.md) | Dựng song song trong hợp đồng, chuyển khung rẻ hơn | `main` | 🔴 | ✅ Done | 2026-11-19 |
-| [EPIC-016G](incomplete/EPIC-016G_layer-contract-and-theme-strategies.md) | Hợp đồng `Layer` chặt; kiểu thẻ chọn ở nơi nối dây | `main` | 🟡 | 🔵 Planned | — |
+| [EPIC-016G](completed/EPIC-016G_layer-contract-and-theme-strategies.md) | Hợp đồng `Layer` chặt; kiểu thẻ chọn ở nơi nối dây | `main` | 🟡 | ✅ Done | 2026-11-19 |
 | [EPIC-016H](incomplete/EPIC-016H_cache-static-content.md) | Nội dung đứng yên chỉ vẽ một lần | `main` | 🟡 | 🔵 Planned | — |
 | [EPIC-016I](incomplete/EPIC-016I_one-reference-sampler.md) | Một hình chuẩn trên mọi máy; lấy mẫu rẻ hơn | `main` | 🔴 | 🔵 Planned | — |
 | [EPIC-016J](incomplete/EPIC-016J_draft-render-size.md) | Bản nháp dựng ở khổ nhỏ theo yêu cầu | `main` | 🟢 | 🔵 Planned | — |
@@ -72,6 +72,7 @@ gantt
 
 | Date | Item | Event and outcome |
 | :--- | :--- | :--- |
+| 2026-11-19 | EPIC-016G | Hoàn thành `LayerKind` enum, `Layer.span: Span`, `Scene.placed_layers()`, `CanvasFactory` (xóa `PillowCanvas` khỏi `scene/`), chiến lược `CardStyle`/`CardPainter` chọn một lần ở `project` (`test_fake_card_style.py`), cập nhật docs & hoàn tất rà soát độc lập D-070. |
 | 2026-11-19 | EPIC-016F | Hoàn thành cổng `PictureSharer`, `SharedMemoryPictureSharer` (0 biến toàn cục, 0 stdlib private `_mmap`), vòng đời cache `clear_cache` qua hợp đồng (0 reflection string), 0 nuốt lỗi, tối ưu `workers_for` CPU >= 85%, `FfmpegEncoder` đọc stderr đồng thời chống deadlock. Bốn tầng test và check_docs xanh 100%. |
 | 2026-11-18 | EPIC-016B | Sửa xong ba lỗi PRB-1 (NameError _repo_root), PRB-2 (--accel tới mọi lệnh), PRB-3 (mức nhạc ngách), bắt lỗi đầu vào thân thiện (VK-42) và thêm test kiểm toàn bộ dự án produce/VP-* (CR-2). 3 test hồi quy trong KNOWN_DEFECTS. |
 | 2026-11-18 | Start | Owner cho bắt đầu epic trong chat. Kích hoạt EPIC-016 và bắt đầu thực hiện EPIC-016A (lệnh đo lặp lại được và mốc tốc độ). |

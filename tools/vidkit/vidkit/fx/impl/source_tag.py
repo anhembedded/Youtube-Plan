@@ -3,9 +3,12 @@ from __future__ import annotations
 
 from PIL import Image, ImageDraw
 
-from vidkit.core import Canvas, Colour, Ctx, Rect, Theme, VidkitError
+from vidkit.core import Canvas, Colour, Ctx, Rect, Span, Theme, VidkitError
+from vidkit.scene import LayerKind
 
+from ..contracts.card_style import CardStyle
 from ..contracts.overlay import Overlay
+from .card_styles import PanelCardStyle
 from .drawing import draw_spaced, fade, measure_spaced
 
 __all__ = ["SourceTag", "SOURCE_CATEGORIES"]
@@ -20,7 +23,7 @@ class SourceTag(Overlay):
     'FX-19'
     """
     fx_id, title = "FX-19", "Source tag"
-    kind, source = "text", ""
+    kind, source = LayerKind.TEXT, ""
     DEFAULT_BADGES = {
         "testimony": "LỜI KỂ",
         "record": "HỒ SƠ",
@@ -28,9 +31,9 @@ class SourceTag(Overlay):
         "today": "NGÀY NAY",
     }
 
-    def __init__(self, category: str, text: str, span: tuple[float, float], country: str = "",
+    def __init__(self, category: str, text: str, span: Span | tuple[float, float], country: str = "",
                  badge: str | None = None, y: float = 0.08, x: float | None = None,
-                 edge: float = 0.3, size: int = 36) -> None:
+                 edge: float = 0.3, size: int = 36, style: CardStyle | None = None) -> None:
         cat_lower = category.strip().lower()
         if cat_lower not in SOURCE_CATEGORIES:
             raise VidkitError(
@@ -41,11 +44,12 @@ class SourceTag(Overlay):
         self._detail = text.strip()
         self._country = country.strip()
         self._badge = badge.strip() if badge is not None else self.DEFAULT_BADGES[cat_lower]
-        self._span = span
+        self._span = Span.from_value(span)
         self._y = y
         self._x = x
         self._edge = edge
         self._size = size
+        self._style = style if style is not None else PanelCardStyle()
 
     @property
     def category(self) -> str:
@@ -64,7 +68,7 @@ class SourceTag(Overlay):
         return self._badge
 
     @property
-    def span(self) -> tuple[float, float]:
+    def span(self) -> Span:
         return self._span
 
     @property
@@ -97,7 +101,7 @@ class SourceTag(Overlay):
         detail_fs = max(min_f, round(self._size * k))
         badge_fs = max(round(min_f * 0.82), round(self._size * 0.85 * k))
         country_fs = max(round(min_f * 0.85), round(self._size * 0.90 * k))
-        detail_role = "serif" if ctx.theme.card_style == "label" else "sans"
+        detail_role = self._style.detail_font_role()
         return (ctx.fonts.load_role("sans_bold", badge_fs), ctx.fonts.load_role("sans_bold", country_fs),
                 ctx.fonts.load_role(detail_role, detail_fs), k, detail_fs, badge_fs)
 
@@ -141,9 +145,8 @@ class SourceTag(Overlay):
 
         card_layer = Image.new("RGBA", canvas.size, (0, 0, 0, 0))
         d = ImageDraw.Draw(card_layer)
-        is_label = ctx.theme.card_style == "label"
-        fill_col = ctx.theme.paper if is_label else ctx.theme.background
-        out_col = ctx.theme.rule if is_label else ctx.theme.stroke
+        fill_col = self._style.fill(ctx.theme)
+        out_col = self._style.outline(ctx.theme)
         d.rounded_rectangle(box, radius=round(ctx.theme.corner_radius * k), fill=fill_col + (round(255 * amount * ctx.theme.panel_opacity),),
                             outline=out_col + (round(220 * amount),), width=max(1, round(ctx.theme.rule_weight * k)))
 
@@ -153,10 +156,10 @@ class SourceTag(Overlay):
 
         if self._country:
             cx, cy = x0 + pad_h + pill_w + max(12, round(16 * k)), y0 + pad_v + round((pill_h - country_font.size) / 2)
-            country_col = ctx.theme.accent_deep if is_label else ctx.theme.accent
+            country_col = self._style.accent(ctx.theme)
             draw_spaced(d, (cx, cy), self._country.upper(), country_font, country_col + (round(255 * amount),), ctx.theme.caps_tracking)
 
-        cur_y, text_col = y0 + pad_v + pill_h + gap_v, ctx.theme.ink if is_label else ctx.theme.text
+        cur_y, text_col = y0 + pad_v + pill_h + gap_v, self._style.ink(ctx.theme)
         for line in lines:
             d.text((x0 + pad_h, cur_y), line, font=detail_font, fill=text_col + (round(255 * amount),), anchor="lt")
             cur_y += line_h

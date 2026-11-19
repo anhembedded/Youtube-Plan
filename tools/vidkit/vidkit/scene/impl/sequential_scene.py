@@ -17,12 +17,12 @@ class SequentialScene(Scene):
     """`scenes[k]` starts at frame `slots[k].start`; `joins[k]` joins scene k to scene k + 1. Scene k runs on past its slot by `joins[k].frames`, so
     its local time is unchanged and the voice marks stay right (VK-10). `frame(t)` rounds `t` to the nearest frame `i` and chooses the scene by integer.
 
-    >>> from vidkit.core import Theme
+    >>> from vidkit.core import PillowCanvasFactory, Theme
     >>> from .layered_scene import LayeredScene
     >>> c = Composition(4, 4, 10, 0.2)
     >>> one = LayeredScene("A", Composition(4, 4, 10, 0.1), ())
     >>> seq = SequentialScene("S", c, [one, one], [Slot(0, 1), Slot(1, 1)], [Join(0)], None)
-    >>> seq.frame(0.1, Ctx(Theme(), None, None, None)).size
+    >>> seq.frame(0.1, Ctx(Theme(), None, None, None, PillowCanvasFactory())).size
     (4, 4)
     """
 
@@ -84,10 +84,6 @@ class SequentialScene(Scene):
     def scene_names(self) -> tuple[str, ...]:
         """The names of the scenes, in order."""
         return tuple(s.name for s in self._scenes)
-
-    @property
-    def layers(self) -> tuple[Layer, ...]:
-        return ()
 
     def placed_layers(self) -> tuple[PlacedLayer, ...]:
         out: list[PlacedLayer] = []

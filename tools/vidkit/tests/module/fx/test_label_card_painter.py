@@ -9,16 +9,14 @@ from vidkit.fx import CardLine, InfoCard, LabelCardPainter, PanelCardPainter, Qu
 
 
 class TestLabelCardPainter(unittest.TestCase):
-    def test_theme_card_style_selects_painter_automatically(self):
-        """VK-69: InfoCard, QuestionCard, TwoLayerCard select LabelCardPainter when theme.card_style is 'label'."""
-        lines = [CardLine("FIG. 2", "accent"), CardLine("Tiêu đề nhãn", "title"), CardLine("Nội dung", "body")]
-        panel_ctx = make_ctx(Theme(card_style="panel"))
-        label_ctx = make_ctx(Theme(card_style="label"))
-
-        for card_cls in (InfoCard, QuestionCard, TwoLayerCard):
-            card = card_cls(lines, (0.0, 3.0))
-            self.assertIsInstance(card._get_painter(panel_ctx), PanelCardPainter)
-            self.assertIsInstance(card._get_painter(label_ctx), LabelCardPainter)
+    def test_theme_card_style_selects_painter_at_wiring_root(self):
+        """VK-69, PRB-9, EPIC-016G: standard_layer_registry selects LabelCardPainter when theme.card_style is 'label'."""
+        from vidkit.project.impl.layer_factories import standard_layer_registry
+        panel_reg = standard_layer_registry(Theme(card_style="panel"))
+        label_reg = standard_layer_registry(Theme(card_style="label"))
+        for fx_id in ("FX-07", "FX-09", "FX-10"):
+            self.assertIsInstance(panel_reg.get(fx_id)()._painter, PanelCardPainter)
+            self.assertIsInstance(label_reg.get(fx_id)()._painter, LabelCardPainter)
 
     def test_explicit_painter_overrides_theme(self):
         """VK-69: Explicit painter passed in constructor takes precedence over theme."""
@@ -67,7 +65,7 @@ class TestLabelCardPainter(unittest.TestCase):
             CardLine("BẢN ĐỒ TUẦN DU", "title"),
             CardLine("", "rule"),
             CardLine("Bảo tàng Cố cung Bắc Kinh", "body"),
-        ], (0.0, 3.0), y=0.5)
+        ], (0.0, 3.0), y=0.5, painter=LabelCardPainter())
 
         size = (1080, 1920)
         canvas = PillowCanvas(size, (50, 50, 50))

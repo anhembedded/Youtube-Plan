@@ -5,7 +5,8 @@ from collections.abc import Sequence
 
 from PIL import Image, ImageDraw, ImageFilter
 
-from vidkit.core import Camera, Canvas, Ctx
+from vidkit.core import Camera, Canvas, Ctx, Span
+from vidkit.scene import LayerKind
 
 from ..contracts.overlay import Overlay
 from .drawing import check_positive, fade
@@ -21,13 +22,13 @@ class MapJourney(Overlay):
     'FX-08'
     """
     fx_id, title = "FX-08", "Map journey"
-    kind, source, text = "overlay", "", ""
+    kind, source, text = LayerKind.OVERLAY, "", ""
 
-    def __init__(self, camera: Camera, points: Sequence[tuple[float, float]], span: tuple[float, float], draw_seconds: float = 2.0, edge: float = 0.4, curve: bool = True) -> None:
+    def __init__(self, camera: Camera, points: Sequence[tuple[float, float]], span: Span | tuple[float, float], draw_seconds: float = 2.0, edge: float = 0.4, curve: bool = True) -> None:
         if len(points) < 2:
             raise ValueError("a journey needs at least two points")
         check_positive(draw_seconds, "draw_seconds", "FX-08")
-        self._camera, self._points, self._span, self._draw, self._edge, self._curve = camera, tuple(points), span, draw_seconds, edge, curve
+        self._camera, self._points, self._span, self._draw, self._edge, self._curve = camera, tuple(points), Span.from_value(span), draw_seconds, edge, curve
         self._steps = 12 if curve else 1
 
     @property
@@ -35,7 +36,7 @@ class MapJourney(Overlay):
         return True
 
     @property
-    def span(self) -> tuple[float, float]:
+    def span(self) -> Span:
         return self._span
 
     def amount(self, t: float) -> float:

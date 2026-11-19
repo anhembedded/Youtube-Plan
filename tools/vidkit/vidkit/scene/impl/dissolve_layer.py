@@ -1,11 +1,12 @@
 """A cross-dissolve between two layers of one scene."""
 from __future__ import annotations
 
-from vidkit.core import Canvas, Ctx, Easing, PillowCanvas, Span
+from vidkit.core import Canvas, CanvasFactory, Ctx, Easing, Span
 
 from ..contracts.layer import Layer
 from ..contracts.transition import Transition
 from ..models.errors import SceneError
+from ..models.layer_kind import LayerKind
 
 __all__ = ["DissolveLayer"]
 
@@ -19,22 +20,24 @@ class DissolveLayer(Layer):
     >>> from .fn_layer import FnLayer
     >>> a = b = FnLayer(lambda t: None, (0.0, 2.0))
     >>> d = DissolveLayer(a, b, 1.0, 0.5, Crossfade(PillowFrameBlender()), SmoothStep())
-    >>> (d.kind, d.amount(0.5), d.amount(1.25), d.amount(1.5))
+    >>> (d.kind.value, d.amount(0.5), d.amount(1.25), d.amount(1.5))
     ('transition', 0.0, 0.5, 1.0)
     """
 
-    def __init__(self, layer_a: Layer, layer_b: Layer, start: float, duration: float, transition: Transition, easing: Easing) -> None:
+    def __init__(self, layer_a: Layer, layer_b: Layer, start: float, duration: float, transition: Transition, easing: Easing,
+                 canvas_factory: CanvasFactory | None = None) -> None:
         if duration <= 0:
             raise SceneError(f"dissolve of {duration} s is not usable", fix="use a duration above 0")
         self._a, self._b, self._start, self._duration, self._transition, self._easing = layer_a, layer_b, start, duration, transition, easing
+        self._canvas_factory = canvas_factory
 
-    kind = "transition"
+    kind = LayerKind.TRANSITION
     source = ""
     text = ""
 
     @property
-    def span(self) -> tuple[float, float]:
-        return (min(self._a.span[0], self._b.span[0]), max(self._a.span[1], self._b.span[1]))
+    def span(self) -> Span:
+        return Span(min(self._a.span[0], self._b.span[0]), max(self._a.span[1], self._b.span[1]))
 
     @property
     def known(self) -> bool:
@@ -59,14 +62,16 @@ class DissolveLayer(Layer):
         elif t >= self._start + self._duration:
             self._b.draw(canvas, t, ctx)
         else:
-            a, b = self._copy(canvas), self._copy(canvas)
+            a, b = self._copy(canvas, ctx), self._copy(canvas, ctx)
             self._a.draw(a, t, ctx)
             self._b.draw(b, t, ctx)
             canvas.paste(self._transition.blend(a.image, b.image, self.amount(t)), (0, 0))
 
-    @staticmethod
-    def _copy(canvas: Canvas) -> Canvas:
-        twin = PillowCanvas(canvas.size)
+    def _copy(self, canvas: Canvas, ctx: Ctx) -> Canvas:
+        factory = self._canvas_factory or ctx.canvas_factory
+        if factory is None:
+            raise SceneError("no CanvasFactory provided", fix="pass canvas_factory or set ctx.canvas_factory")
+        twin = factory.create(canvas.size)
         twin.paste(canvas.image, (0, 0))
         return twin
 

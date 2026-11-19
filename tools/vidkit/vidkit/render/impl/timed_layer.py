@@ -2,7 +2,7 @@
 from __future__ import annotations
 
 from vidkit.core import Canvas, Ctx, Rect, Span
-from vidkit.scene import Layer
+from vidkit.scene import Layer, LayerKind
 
 from ..contracts.layer_profiler import LayerProfiler
 from ..contracts.stopwatch import Stopwatch
@@ -16,7 +16,7 @@ class TimedLayer(Layer):
     >>> from vidkit.scene import FnLayer
     >>> from vidkit.render import MemoryLayerProfiler, MonotonicStopwatch
     >>> tl = TimedLayer(FnLayer(lambda t: None, (0.0, 1.0)), MonotonicStopwatch(), MemoryLayerProfiler())
-    >>> tl.span
+    >>> (tl.span.start, tl.span.end)
     (0.0, 1.0)
     """
 
@@ -26,11 +26,11 @@ class TimedLayer(Layer):
         self._profiler = profiler
 
     @property
-    def kind(self) -> str:
+    def kind(self) -> LayerKind:
         return self._layer.kind
 
     @property
-    def span(self) -> tuple[float, float]:
+    def span(self) -> Span:
         return self._layer.span
 
     @property

@@ -45,7 +45,8 @@ class TestFootageFrames(unittest.TestCase):
     def test_the_layer_covers_the_frame_with_its_whole_span(self):
         """VK-63, VK-15: it is an image layer that moves, so lint counts it a moving picture and asks for its source line."""
         fl = layer()
-        self.assertEqual((fl.kind, fl.moving, fl.source, fl.fx_id, fl.span), ("image", True, "NARA", "FX-17", (1.0, 2.0)))
+        from vidkit.core import Span
+        self.assertEqual((fl.kind, fl.moving, fl.source, fl.fx_id, fl.span), ("image", True, "NARA", "FX-17", Span(1.0, 2.0)))
 
 
 class TestFootageFit(unittest.TestCase):

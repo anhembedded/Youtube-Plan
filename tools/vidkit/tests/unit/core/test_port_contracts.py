@@ -4,9 +4,9 @@ from tests.contracts import check_samples, concrete_subclasses
 from PIL import Image
 
 from tests.contracts import check_samples, concrete_subclasses
-from vidkit.core import (Canvas, Crop, CvFrameBlender, CvLanczosSampler, Easing, FrameBlender, ImagePatch, ImageSampler,
+from vidkit.core import (Canvas, CanvasFactory, Crop, CvFrameBlender, CvLanczosSampler, Easing, FrameBlender, ImagePatch, ImageSampler,
                          Interpolator, LinearEasing, LinearInterpolator, PaddedLanczosSampler,
-                         PillowCanvas, PillowFrameBlender, Picture, SmoothStep, SpringEasing)
+                         PillowCanvas, PillowCanvasFactory, PillowFrameBlender, Picture, SmoothStep, SpringEasing)
 
 
 class TestEveryEasing(unittest.TestCase):
@@ -122,3 +122,17 @@ class TestContractMechanism(unittest.TestCase):
 
     def test_blender_has_one_implementation_with_a_sample(self):
         self.assertEqual(len(check_samples(self, FrameBlender, TestEveryFrameBlender.SAMPLES)), 2)
+
+
+class TestEveryCanvasFactory(unittest.TestCase):
+    SAMPLES = {PillowCanvasFactory: PillowCanvasFactory}
+
+    def test_every_canvas_factory_satisfies_the_contract(self):
+        """VK-47, PRB-9, EPIC-016G: each CanvasFactory creates an opaque Canvas of the requested size and fill."""
+        for cls, factory in check_samples(self, CanvasFactory, self.SAMPLES):
+            with self.subTest(cls.__name__):
+                c1 = factory.create((4, 4))
+                self.assertIsInstance(c1, Canvas)
+                self.assertEqual(c1.size, (4, 4))
+                c2 = factory.create((6, 4), (10, 20, 30))
+                self.assertEqual(c2.image.getpixel((0, 0)), (10, 20, 30, 255))

@@ -5,7 +5,7 @@ import dataclasses
 from typing import Any
 
 from vidkit.core import DictRegistry, MapSource, Registry, Theme, VidkitError
-from vidkit.fx import (CardPainter, DetailGrid, FootageLayer, GridCell, Timeline, ImageLayer, InfoCard, LabelCardPainter, Loupe, MapJourney, MapPlate, MicroPush, PanTiltReveal, QuestionCard, RidgeSnapper, RulerTimeline, ScaleBracket, SplitCompare, Spotlight, Track, TrackAnimation, TwoLayerCard)
+from vidkit.fx import (CardPainter, DetailGrid, FootageLayer, GridCell, Timeline, ImageLayer, InfoCard, LabelCardPainter, LabelCardStyle, Loupe, MapJourney, MapPlate, MicroPush, PanelCardPainter, PanelCardStyle, PanTiltReveal, QuestionCard, RidgeSnapper, RulerTimeline, ScaleBracket, SplitCompare, Spotlight, Track, TrackAnimation, TwoLayerCard)
 from vidkit.scene import Layer
 
 from ..contracts.video_builder import LayerFactory
@@ -325,10 +325,14 @@ def standard_layer_registry(theme: Theme | None = None, map_source: MapSource | 
     registry = DictRegistry()
     for fx_id, factory in (("FX-01", PushFactory), ("FX-02", PanFactory), ("FX-03", SpotlightFactory), ("FX-04", BracketFactory), ("FX-05", LoupeFactory),
                            ("FX-06", SplitFactory), ("FX-15", TimelineFactory), ("FX-16", GridFactory), ("FX-17", FootageFactory),
-                           ("FX-18", TrackFactory), ("FX-19", SourceTagFactory), ("FX-20", DatelineFactory), ("FX-21", EndCardFactory), ("FX-22", ObjectCaptionFactory), ("FX-23", MiniMapFactory)):
+                           ("FX-18", TrackFactory), ("FX-21", EndCardFactory), ("FX-22", ObjectCaptionFactory), ("FX-23", MiniMapFactory)):
         registry.register(fx_id, factory)
     registry.register("FX-08", lambda: JourneyFactory(map_source))
-    painter = LabelCardPainter() if theme and theme.card_style == "label" else None
+    is_label = theme is not None and theme.card_style == "label"
+    painter = LabelCardPainter() if is_label else PanelCardPainter()
+    card_style = LabelCardStyle() if is_label else PanelCardStyle()
+    registry.register("FX-19", lambda s=card_style: SourceTagFactory(style=s))
+    registry.register("FX-20", lambda s=card_style: DatelineFactory(style=s))
     for fx_id, card in CARDS:
         registry.register(fx_id, lambda card=card, painter=painter: CardFactory(card, painter=painter))
     return registry

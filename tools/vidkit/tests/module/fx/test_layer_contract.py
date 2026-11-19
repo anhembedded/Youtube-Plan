@@ -49,10 +49,13 @@ class TestEveryLayer(unittest.TestCase):
         ctx = make_ctx()
         for cls, layer in check_samples(self, Layer, SAMPLES):
             with self.subTest(cls.__name__):
-                self.assertIn(layer.kind, ("image", "text", "source_line", "legacy", "transition", "overlay"))
-                self.assertEqual(layer.known, layer.kind != "legacy")
-                self.assertLess(layer.span[0], layer.span[1])
-                if layer.kind == "image":
+                from vidkit.core import Span
+                from vidkit.scene import LayerKind
+                self.assertIsInstance(layer.kind, LayerKind)
+                self.assertIsInstance(layer.span, Span)
+                self.assertEqual(layer.known, layer.kind != LayerKind.LEGACY)
+                self.assertLess(layer.span.start, layer.span.end)
+                if layer.kind == LayerKind.IMAGE:
                     self.assertTrue(layer.source)
                 shots = []
                 for _ in range(2):

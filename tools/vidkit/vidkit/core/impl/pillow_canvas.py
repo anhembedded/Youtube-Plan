@@ -4,10 +4,11 @@ from __future__ import annotations
 from PIL import Image
 
 from ..contracts.canvas import Canvas
+from ..contracts.canvas_factory import CanvasFactory
 from ..models.patch import ImagePatch
 from ..models.types import Colour
 
-__all__ = ["PillowCanvas"]
+__all__ = ["PillowCanvas", "PillowCanvasFactory"]
 
 
 class PillowCanvas(Canvas):
@@ -93,3 +94,14 @@ class PillowCanvas(Canvas):
         if sub_w > 0 and sub_h > 0:
             sub = patch.image if (src_x == 0 and src_y == 0 and sub_w == patch.width and sub_h == patch.height) else patch.image.crop((src_x, src_y, src_x + sub_w, src_y + sub_h))
             self._image.paste(sub, (dest_x, dest_y))
+
+
+class PillowCanvasFactory(CanvasFactory):
+    """Creates `PillowCanvas` surfaces (PRB-9, EPIC-016G).
+
+    >>> PillowCanvasFactory().create((4, 4), (10, 20, 30)).image.getpixel((0, 0))
+    (10, 20, 30, 255)
+    """
+
+    def create(self, size: tuple[int, int], background: Colour | None = None) -> Canvas:
+        return PillowCanvas(size) if background is None else PillowCanvas(size, background)

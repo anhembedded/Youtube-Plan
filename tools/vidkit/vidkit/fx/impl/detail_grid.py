@@ -5,7 +5,8 @@ from collections.abc import Sequence
 
 from PIL import Image, ImageDraw
 
-from vidkit.core import Canvas, Crop, Ctx, ImageSampler, Picture, TextStyle, VidkitError
+from vidkit.core import Canvas, Crop, Ctx, ImageSampler, Picture, Span, TextStyle, VidkitError
+from vidkit.scene import LayerKind
 
 from ..contracts.overlay import Overlay
 from ..models.grid_cell import GridCell
@@ -24,25 +25,25 @@ class DetailGrid(Overlay):
     'FX-16'
     """
     fx_id, title = "FX-16", "Detail grid"
-    kind, text = "image", ""
+    kind, text = LayerKind.IMAGE, ""
 
     def __init__(self, picture_a: Picture, focus_a: tuple[float, float, float, float], picture_b: Picture, cells: Sequence[GridCell], sampler: ImageSampler, source: str,
-                 span: tuple[float, float], columns: int = 2, split: float = 0.5, slide: float = 0.4, push: float = 0.05, margin: float = 1.7, since: float | None = None) -> None:
+                 span: Span | tuple[float, float], columns: int = 2, split: float = 0.5, slide: float = 0.4, push: float = 0.05, margin: float = 1.7, since: float | None = None) -> None:
         check_box(focus_a, "FX-16")
         check_positive(slide, "slide", "FX-16")
         if not cells or columns < 1 or not 0.1 <= split <= 0.9:
             raise VidkitError(f"FX-16 needs at least one cell, a column count of 1 or more and a split between 0.1 and 0.9, got {len(cells)} cells, {columns} columns, split {split}",
                               fix="write at least one cell; `columns` 2 and `split` 0.5 are usual")
         self._pa, self._pb, self._fa, self._cells, self._sampler, self._source = picture_a, picture_b, focus_a, tuple(cells), sampler, source
-        self._span, self._columns, self._split, self._slide, self._push, self._margin = span, columns, split, slide, push, margin
-        self._since = span[0] if since is None else since
+        self._span, self._columns, self._split, self._slide, self._push, self._margin = Span.from_value(span), columns, split, slide, push, margin
+        self._since = self._span.start if since is None else since
 
     @property
     def moving(self) -> bool:
         return True
 
     @property
-    def span(self) -> tuple[float, float]:
+    def span(self) -> Span:
         return self._span
 
     @property

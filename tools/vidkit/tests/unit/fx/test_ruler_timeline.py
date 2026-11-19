@@ -31,7 +31,8 @@ class TestRulerTimelineUnit(unittest.TestCase):
             silences=sils, scale_break={"after": 1780, "resume": 1970},
             edge=0.5
         )
-        self.assertEqual(ruler.span, (1.0, 5.0))
+        from vidkit.core import Span
+        self.assertEqual(ruler.span, Span(1.0, 5.0))
         self.assertEqual(ruler.kind, "text")
         self.assertEqual(ruler.source, "")
         text = ruler.text

@@ -6,8 +6,8 @@ import math
 
 from PIL import Image, ImageDraw
 
-from vidkit.core import Canvas, Ctx, MapSource, Rect, VidkitError
-from vidkit.scene import Layer
+from vidkit.core import Canvas, Ctx, MapSource, Rect, Span, VidkitError
+from vidkit.scene import Layer, LayerKind
 
 from .drawing import draw_spaced, fade, measure_spaced, wrap_text
 
@@ -50,13 +50,13 @@ def _validate_window_and_policy(window: tuple[float, float, float, float], borde
 class MapPlate(Layer):
     """Museum map plate with vector coastlines, graticule ticks, neatline and route annotations.
 
-    >>> MapPlate((0.0, 4.0), (103.0, 128.0, 27.0, 42.0), title="Tuyến tuần").kind
+    >>> MapPlate((0.0, 4.0), (103.0, 128.0, 27.0, 42.0), title="Tuyến tuần").kind.value
     'image'
     """
-    kind = "image"
+    kind = LayerKind.IMAGE
 
     def __init__(self,
-                 span: tuple[float, float],
+                 span: Span | tuple[float, float],
                  window: tuple[float, float, float, float],
                  map_source: MapSource | None = None,
                  places: Sequence[dict | tuple] = (),
@@ -73,7 +73,7 @@ class MapPlate(Layer):
                  graticule: bool = True,
                  scale_bar: bool = True) -> None:
         _validate_window_and_policy(window, border_policy)
-        self._span = span
+        self._span = Span.from_value(span)
         self._window = window
         self._map_source = map_source
         self._places = tuple(_norm_place(p) for p in places)
@@ -91,7 +91,7 @@ class MapPlate(Layer):
         self._scale_bar = scale_bar
 
     @property
-    def span(self) -> tuple[float, float]:
+    def span(self) -> Span:
         return self._span
 
     @property

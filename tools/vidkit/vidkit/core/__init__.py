@@ -1,6 +1,7 @@
 """core: maths and drawing that know nothing about video (SAD section 4). Other modules import only from here (code rules 1c)."""
 from .contracts.camera import Camera, CameraFactory, CropPath, CropPlanner
 from .contracts.canvas import Canvas
+from .contracts.canvas_factory import CanvasFactory
 from .contracts.easing import Easing
 from .contracts.effect import Effect
 from .contracts.fonts import FONT_ROLES, FontSource, RoleFontSource
@@ -25,7 +26,7 @@ from .impl.focus_crop_planner import FocusCropPlanner
 from .impl.image_camera import ImageCamera
 from .impl.linear_interpolator import LinearInterpolator
 from .impl.padded_lanczos_sampler import PaddedLanczosSampler
-from .impl.pillow_canvas import PillowCanvas
+from .impl.pillow_canvas import PillowCanvas, PillowCanvasFactory
 from .impl.pillow_frame_blender import PillowFrameBlender
 from .impl.planned_camera_factory import PlannedCameraFactory
 from .impl.pillow_text import PillowTextRenderer
@@ -39,5 +40,5 @@ from .models.span import Span
 from .models.text import TextShadow, TextStyle
 from .models.types import Colour, Composition, Frame, MediaFacts, Picture, Theme
 
-__all__ = ["Affine", "CvFrameBlender", "CvLanczosSampler", "Effect", "FONT_ROLES", "PaddedLanczosSampler", "Camera", "CameraFactory", "CropPath", "CropPlanner", "FixedPointCropPath", "FocusCropPlanner", "HermiteCropPath", "ImageCamera", "ImagePatch", "ImageSampler", "PlannedCameraFactory", "DictRegistry", "Easing", "FootageClip", "FootageSource", "FrameBlender", "Interpolator", "LinearEasing", "LinearInterpolator", "PillowFrameBlender", "Registry", "RoleFontSource", "Loudness", "SoundCue", "SoundMixer", "SmoothStep", "SpringEasing", "CameraBox", "CameraKey", "Canvas", "Crop", "CropKey", "Rect", "Span", "TextShadow", "TextStyle", "Colour", "Composition", "Ctx", "FontSource", "Frame", "MediaFacts", "Picture", "PillowCanvas",
+__all__ = ["Affine", "CvFrameBlender", "CvLanczosSampler", "Effect", "FONT_ROLES", "PaddedLanczosSampler", "Camera", "CameraFactory", "CropPath", "CropPlanner", "FixedPointCropPath", "FocusCropPlanner", "HermiteCropPath", "ImageCamera", "ImagePatch", "ImageSampler", "PlannedCameraFactory", "DictRegistry", "Easing", "FootageClip", "FootageSource", "FrameBlender", "Interpolator", "LinearEasing", "LinearInterpolator", "PillowFrameBlender", "Registry", "RoleFontSource", "Loudness", "SoundCue", "SoundMixer", "SmoothStep", "SpringEasing", "CameraBox", "CameraKey", "Canvas", "CanvasFactory", "Crop", "CropKey", "Rect", "Span", "TextShadow", "TextStyle", "Colour", "Composition", "Ctx", "FontSource", "Frame", "MediaFacts", "Picture", "PillowCanvas", "PillowCanvasFactory",
            "PillowTextRenderer", "Reporter", "TextRenderer", "Theme", "Transform", "VidkitError", "MapSource"]

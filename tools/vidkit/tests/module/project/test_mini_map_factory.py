@@ -24,7 +24,8 @@ class TestMiniMapFactory(unittest.TestCase):
         """VK-75: `camera`, `picture`, `span`, `labels`, `width` and `top` of a scene entry reach the effect; `end` closes the span."""
         layer = MiniMapFactory().make({"fx": "FX-23", "camera": "main", "picture": "VA-01", "span": [1.0, "end"], "labels": ["THÁI SƠN", "TẾ NAM"], "width": 0.7, "top": 0.08}, scope())
         self.assertIsInstance(layer, MiniMap)
-        self.assertEqual(layer.span, (1.0, 6.0))
+        from vidkit.core import Span
+        self.assertEqual(layer.span, Span(1.0, 6.0))
         self.assertIn("TẾ NAM", layer.text)
 
     def test_vk_75_a_missing_camera_or_picture_names_the_scene(self):

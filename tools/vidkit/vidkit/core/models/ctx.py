@@ -7,6 +7,7 @@ from typing import TYPE_CHECKING
 from .types import Theme
 
 if TYPE_CHECKING:
+    from ..contracts.canvas_factory import CanvasFactory
     from ..contracts.fonts import FontSource
     from ..contracts.reporter import Reporter
     from ..contracts.text import TextRenderer
@@ -26,3 +27,4 @@ class Ctx:
     fonts: "FontSource"
     reporter: "Reporter"
     text: "TextRenderer"
+    canvas_factory: "CanvasFactory | None" = None

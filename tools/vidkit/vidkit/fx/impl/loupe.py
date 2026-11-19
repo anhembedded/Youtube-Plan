@@ -3,7 +3,8 @@ from __future__ import annotations
 
 from PIL import Image, ImageDraw
 
-from vidkit.core import Camera, Canvas, Crop, Ctx, ImageSampler, Picture
+from vidkit.core import Camera, Canvas, Crop, Ctx, ImageSampler, Picture, Span
+from vidkit.scene import LayerKind
 
 from ..contracts.overlay import Overlay
 from .drawing import check_box, check_positive, ease, fade
@@ -20,13 +21,13 @@ class Loupe(Overlay):
     'FX-05'
     """
     fx_id, title = "FX-05", "Loupe inset"
-    kind, source, text = "overlay", "", ""
+    kind, source, text = LayerKind.OVERLAY, "", ""
 
-    def __init__(self, picture: Picture, camera: Camera, sampler: ImageSampler, box: tuple[float, float, float, float], span: tuple[float, float],
+    def __init__(self, picture: Picture, camera: Camera, sampler: ImageSampler, box: tuple[float, float, float, float], span: Span | tuple[float, float],
                  size: float = 0.46, anchor: tuple[float, float] = (0.68, 0.76), zoom_in: float = 0.45, edge: float = 0.4, room: float = 1.1) -> None:
         check_box(box, "FX-05")
         check_positive(zoom_in, "zoom_in", "FX-05")
-        self._picture, self._camera, self._sampler, self._box, self._span = picture, camera, sampler, box, span
+        self._picture, self._camera, self._sampler, self._box, self._span = picture, camera, sampler, box, Span.from_value(span)
         self._size, self._anchor, self._zoom_in, self._edge, self._room = size, anchor, zoom_in, edge, room
 
     @property
@@ -34,7 +35,7 @@ class Loupe(Overlay):
         return True
 
     @property
-    def span(self) -> tuple[float, float]:
+    def span(self) -> Span:
         return self._span
 
     def amount(self, t: float) -> float:

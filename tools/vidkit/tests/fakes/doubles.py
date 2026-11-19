@@ -5,14 +5,14 @@ from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont
 
-from vidkit.core import Affine, Camera, Canvas, Composition, Crop, Ctx, FontSource, FootageClip, FootageSource, MapSource, MediaFacts, Picture, Reporter, RoleFontSource, Theme
+from vidkit.core import Affine, Camera, Canvas, Composition, Crop, Ctx, FontSource, FootageClip, FootageSource, MapSource, MediaFacts, Picture, Reporter, RoleFontSource, Span, Theme
 from vidkit.core import PillowTextRenderer
 from vidkit.niche import ImageSource
 from vidkit.project import Clock
 from vidkit.audio import AudioDecoder, Pause, PauseDetector, Pauses
 from vidkit.qa import FrameGrabber, Levels, MediaMeter, MediaProbe
 from vidkit.render import Encoder, Stopwatch
-from vidkit.scene import Layer
+from vidkit.scene import Layer, LayerKind
 
 
 class FakeFontSource(RoleFontSource):
@@ -82,15 +82,15 @@ class FakeStopwatch(Stopwatch):
 
 class FakeLayer(Layer):
     """Draws a red square whose x position depends only on t."""
-    kind = "text"
+    kind = LayerKind.TEXT
     source = ""
     text = "x"
 
     def __init__(self, span=(0.0, 2.0)):
-        self._span = span
+        self._span = Span.from_value(span) if span[0] < span[1] else span
 
     @property
-    def span(self):
+    def span(self) -> Span:
         return self._span
 
     def draw(self, canvas: Canvas, t, ctx):
@@ -102,15 +102,15 @@ class FakeLayer(Layer):
 
 class FlatLayer(Layer):
     """Fills the whole canvas with one colour, or with a grey that encodes the scene time when `colour` is None (grey = round(t x 100))."""
-    kind = "image"
+    kind = LayerKind.IMAGE
     source = "fake"
     text = ""
 
     def __init__(self, colour=None, span=(0.0, 100.0)):
-        self._colour, self._span = colour, span
+        self._colour, self._span = colour, Span.from_value(span)
 
     @property
-    def span(self):
+    def span(self) -> Span:
         return self._span
 
     def draw(self, canvas: Canvas, t, ctx):
@@ -125,7 +125,8 @@ def make_picture(w=400, h=300, backdrop=(143, 140, 142), rect=(100, 120, 300, 18
 
 
 def make_ctx(theme=None) -> Ctx:
-    return Ctx(theme or Theme(), FakeFontSource(), RecordingReporter(), PillowTextRenderer())
+    from vidkit.core import PillowCanvasFactory
+    return Ctx(theme or Theme(), FakeFontSource(), RecordingReporter(), PillowTextRenderer(), PillowCanvasFactory())
 
 
 SMALL = Composition(270, 480, 30, 2.0)

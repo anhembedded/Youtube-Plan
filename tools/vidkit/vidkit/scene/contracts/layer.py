@@ -5,13 +5,15 @@ from abc import ABC, abstractmethod
 
 from vidkit.core import Canvas, Ctx, Rect, Span
 
+from ..models.layer_kind import LayerKind
+
 __all__ = ["Layer"]
 
 
 class Layer(ABC):
     """One drawable thing with a time span and the metadata lint reads.
 
-    `kind` is `image`, `text` or `source_line`; `source` is the credit of an image layer (empty for other kinds); `text` is the string the layer shows (empty for image layers).
+    `kind` is a `LayerKind` (`IMAGE`, `TEXT`, `SOURCE_LINE`, `OVERLAY`, `TRANSITION`, `LEGACY`); `source` is the credit of an image layer (empty for other kinds); `text` is the string the layer shows (empty for image layers).
 
     >>> sorted(Layer.__abstractmethods__)
     ['draw', 'kind', 'source', 'span', 'text']
@@ -19,13 +21,13 @@ class Layer(ABC):
 
     @property
     @abstractmethod
-    def kind(self) -> str:
-        """`image`, `text` or `source_line`."""
+    def kind(self) -> LayerKind:
+        """Role in the scene (`LayerKind`: IMAGE, TEXT, SOURCE_LINE, OVERLAY, TRANSITION, or LEGACY)."""
 
     @property
     @abstractmethod
-    def span(self) -> tuple[float, float]:
-        """Start and end second; the layer is drawn for `start <= t < end`."""
+    def span(self) -> Span:
+        """Half-open interval `Span(start, end)` in scene seconds; the layer is drawn for `start <= t < end`."""
 
     @property
     @abstractmethod
@@ -75,8 +77,8 @@ class Layer(ABC):
         return ()
 
     def active(self, t: float) -> bool:
-        start, end = self.span
-        return start <= t < end
+        s = self.span
+        return s.contains(t) if isinstance(s, Span) else s[0] <= t < s[1]
 
     def clear_cache(self) -> None:
         """Clears transient render caches (PRB-5, EPIC-016F)."""

@@ -24,12 +24,12 @@ __all__ = ["StandardBenchmarkRunner"]
 class StandardBenchmarkRunner(BenchmarkRunner):
     """Executes profiling and render scaling benchmarks against a scene.
 
-    >>> from vidkit.core import Composition, Ctx, Theme
+    >>> from vidkit.core import Composition, Ctx, PillowCanvasFactory, Theme
     >>> from vidkit.scene import LayeredScene
     >>> from vidkit.render import MonotonicStopwatch, StandardSceneInstrumenter
     >>> s = LayeredScene("sc", Composition(4, 4, 30, 0.1), ())
     >>> runner = StandardBenchmarkRunner(MonotonicStopwatch(), StandardSceneInstrumenter())
-    >>> res = runner.profile_frames(s, Ctx(Theme(), None, None, None))
+    >>> res = runner.profile_frames(s, Ctx(Theme(), None, None, None, PillowCanvasFactory()))
     >>> res["frames_total"]
     3
     """

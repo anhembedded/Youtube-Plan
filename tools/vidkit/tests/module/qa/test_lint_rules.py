@@ -140,7 +140,9 @@ class TestReviewFindings(unittest.TestCase):
 
     def test_a_zero_length_moving_layer_does_not_split_a_still_stretch(self):
         """VK-15: a moving layer with an empty span (start = end) is not a moment of motion; the 8 s still stretch is one finding."""
-        s = scene([image((0.0, 1.0)), image((1.0, 9.0), push=0.0), image((5.0, 5.0)), image((9.0, 10.0))], Composition(270, 480, 10, 10.0))
+        from tests.fakes.doubles import FakeLayer
+        empty_moving = type("EmptyMoving", (FakeLayer,), {"moving": True})((5.0, 5.0))
+        s = scene([image((0.0, 1.0)), image((1.0, 9.0), push=0.0), empty_moving, image((9.0, 10.0))], Composition(270, 480, 10, 10.0))
         self.assertEqual(len(StillnessRule(5.0).check(s)), 1)
 
     def test_a_layer_that_hides_its_content_counts_as_moving_and_a_gap_is_clipped_to_the_video(self):

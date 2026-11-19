@@ -11,7 +11,8 @@ from .impl.schedulers import CumulativeBoundary, PerSceneRounding
 from .impl.scene_slice import SceneSlice
 from .impl.sequential_scene import SequentialScene
 from .models.errors import SceneError
+from .models.layer_kind import LayerKind
 from .models.slots import Join, PlacedLayer, Slot
 
-__all__ = ["Crossfade", "CumulativeBoundary", "DissolveLayer", "FnLayer", "Join", "Layer", "LayeredScene", "PerSceneRounding", "PlacedLayer",
+__all__ = ["Crossfade", "CumulativeBoundary", "DissolveLayer", "FnLayer", "Join", "Layer", "LayerKind", "LayeredScene", "PerSceneRounding", "PlacedLayer",
            "Scene", "SceneError", "SceneSlice", "Scheduler", "SequentialScene", "Slot", "Transition"]

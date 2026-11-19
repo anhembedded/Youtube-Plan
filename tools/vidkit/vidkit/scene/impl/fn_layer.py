@@ -3,9 +3,10 @@ from __future__ import annotations
 
 from collections.abc import Callable
 
-from vidkit.core import Canvas, Ctx, Frame
+from vidkit.core import Canvas, Ctx, Frame, Span
 
 from ..contracts.layer import Layer
+from ..models.layer_kind import LayerKind
 
 __all__ = ["FnLayer"]
 
@@ -15,19 +16,19 @@ class FnLayer(Layer):
     state between frames, so it is not pure (scene design 5.6).
 
     >>> layer = FnLayer(lambda t: None, (0.0, 1.0))
-    >>> (layer.kind, layer.known)
+    >>> (layer.kind.value, layer.known)
     ('legacy', False)
     """
 
-    def __init__(self, fn: Callable[[float], Frame], span: tuple[float, float]) -> None:
-        self._fn, self._span = fn, span
+    def __init__(self, fn: Callable[[float], Frame], span: Span | tuple[float, float]) -> None:
+        self._fn, self._span = fn, Span.from_value(span)
 
-    kind = "legacy"
+    kind = LayerKind.LEGACY
     source = ""
     text = ""
 
     @property
-    def span(self) -> tuple[float, float]:
+    def span(self) -> Span:
         return self._span
 
     @property

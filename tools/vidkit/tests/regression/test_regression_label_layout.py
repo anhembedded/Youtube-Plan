@@ -122,10 +122,10 @@ class TestSecondTrialRegressions(unittest.TestCase):
 
     def test_regression_a_long_dateline_stays_inside_a_vertical_frame(self):
         """EPIC-013G review, owner 2026-11-15: a long dateline ran past the right edge of a 1080 x 1920 frame; it now shrinks and shifts to stay inside (VK-70)."""
-        from vidkit.fx import Dateline
+        from vidkit.fx import Dateline, LabelCardStyle
         ctx = _ctx()
         canvas = PillowCanvas((1080, 1920), (171, 171, 171))
-        d = Dateline("VỊNH BẮC BỘ · ĐÊM 2 THÁNG 8, 1964 · HAI NGÀY SAU", (0.0, 3.0))
+        d = Dateline("VỊNH BẮC BỘ · ĐÊM 2 THÁNG 8, 1964 · HAI NGÀY SAU", (0.0, 3.0), style=LabelCardStyle())
         d.draw(canvas, 1.5, ctx)
         rect = d.bounds(1.5, ctx, (1080, 1920))
         self.assertGreaterEqual(rect.x0, 0)

@@ -6,7 +6,8 @@ from collections.abc import Sequence
 
 from PIL import Image
 
-from vidkit.core import Canvas, Ctx, Rect, TextShadow, TextStyle
+from vidkit.core import Canvas, Ctx, Rect, Span, TextShadow, TextStyle
+from vidkit.scene import LayerKind
 
 from ..contracts.overlay import Overlay
 from .drawing import fade
@@ -23,17 +24,17 @@ class SubtitleLayer(Overlay):
     'FX-14'
     """
     fx_id, title = "FX-14", "Subtitles"
-    kind, source = "text", ""
+    kind, source = LayerKind.TEXT, ""
 
     # Defaults of the old build (`render_lib.py`) for the 1080 x 1920 frame of the AMN-8 channel (CH-9 safe zone): text size 48 px at the reference frame, the last line
     # ending at 84 % of the height, fades of 0.12 s. With `highlight` the word being said is drawn again in the accent colour (VK-24). A video that needs other values passes them (D-076).
-    def __init__(self, cues: Sequence[tuple[float, float, str]], span: tuple[float, float], size: int = 48, bottom: float = 0.84, edge: float = 0.12,
+    def __init__(self, cues: Sequence[tuple[float, float, str]], span: Span | tuple[float, float], size: int = 48, bottom: float = 0.84, edge: float = 0.12,
                  highlight: bool = False) -> None:
         self._cache: OrderedDict = OrderedDict()
-        self._cues, self._span, self._size, self._bottom, self._edge, self._highlight = tuple(cues), span, size, bottom, edge, highlight
+        self._cues, self._span, self._size, self._bottom, self._edge, self._highlight = tuple(cues), Span.from_value(span), size, bottom, edge, highlight
 
     @property
-    def span(self) -> tuple[float, float]:
+    def span(self) -> Span:
         return self._span
 
     @property

@@ -55,7 +55,7 @@ Kiểu giá trị bất biến (dataclass đóng băng) khai báo ở `core/mode
 
 | Kiểu | Quyết định | Task |
 | :--- | :--- | :--- |
-| `Span(start, end)` | Kiểu giá trị ở `core/models`, `start < end` (vi phạm là `VidkitError` có cách sửa, vì mốc có thể từ phụ đề), đơn vị giây; có `duration`, `contains(t)` nửa mở; thay bộ đôi số thực `Layer.span` hiện nay | EPIC-009B (thiết kế: `modules/core.md`), 009N |
+| `Span(start, end)` | Kiểu giá trị ở `core/models`, `start < end` (vi phạm là `VidkitError` có cách sửa, vì mốc có thể từ phụ đề), đơn vị giây; có `duration`, `contains(t)` nửa mở; `Layer.span` trả về `Span` | EPIC-009B, 009N, 016G |
 | `Rect(x0, y0, x1, y1)` | Kiểu giá trị ở `core/models`, điểm ảnh số thực, `x1 >= x0`, `y1 >= y0`; có `intersects` chặt, `intersection`, `clip`; skeleton đã bỏ vì chưa dùng; `Layer.bounds(t, ctx, size)` trả `Rect` | EPIC-009B (thiết kế), 009N |
 | `Cue(start, end, text)` | Kiểu giá trị ở `audio/models/cue.py` (không phải `core`): một câu có thời gian (giây, thời gian video), `start < end`; `audio` tạo từ SRT, `niche` đọc (`scene` không dùng `Cue`: nó nhận biên cảnh là số thực) (đóng một phần điều còn mở ở mục 11) | EPIC-009C (thiết kế: `modules/scene.md`), 009N |
 | `Finding` | **Ở lại `qa`** (chỉ `qa` tạo, `project` đọc): `severity` ∈ {`error`, `warning`}, bước dựng dừng khi có `error`; `code` có tiền tố theo nguồn (`LINT-…`, `FACT-…`); `scene` là nhãn cảnh, `second` là thời gian cảnh; `file` cho lỗi về tệp | EPIC-009I |
@@ -69,6 +69,7 @@ Kiểu giá trị bất biến (dataclass đóng băng) khai báo ở `core/mode
 | `fonts` | `FontSource` / `RoleFontSource` | `assets.FileFontSource` | `fx` |
 | `reporter` | `Reporter` | `project.ConsoleReporter` | `render`; `project` giữ bản của riêng nó |
 | `text` | `TextRenderer` | `core.PillowTextRenderer` | `fx` |
+| `canvas_factory` | `CanvasFactory \| None` | `core.PillowCanvasFactory` | `scene` (EPIC-016G) |
 
 Quy tắc:
 1. `Ctx` nằm ở `core` và chỉ chứa kiểu và lớp trừu tượng khai báo ở `core`, để `core` tự dựng được. Cổng của mô-đun khác (`Encoder`, `ImageSource`, `MediaProbe`) đi qua hàm khởi tạo của bên dùng, không qua `Ctx`.
@@ -116,11 +117,12 @@ Quy tắc:
 | :--- | :--- | :--- | :--- | :--- |
 | `Transform` | `core` | `apply_point`, `inverse`, `warp`, `map_rect` (đã cài) | `Affine` | VK-04 |
 | `Canvas` | `core` | `image`, `size`, `fill`, `composite` | `PillowCanvas` | VK-05 |
+| `CanvasFactory` | `core` | `create` | `PillowCanvasFactory` | PRB-9, EPIC-016G |
 | `TextRenderer` | `core` | `render` | `PillowTextRenderer` | VK-05 |
 | `FontSource` / `RoleFontSource` | `core` | `load`, `load_role` | `assets.FileFontSource`; `FakeFontSource` | VK-18, VK-68 |
 | `Reporter` | `core` | `info`, `warn` | `project.ConsoleReporter`; `RecordingReporter` | VK-42 |
-| `Layer` | `scene` | `kind`, `span`, `source`, `text`, `draw`, `active` | `fx.ImageLayer`, `TextLayer`, `SourceLineLayer`; `FakeLayer` | VK-01, VK-47 |
-| `Scene` | `scene` | `name`, `composition`, `layers`, `frame`; đã cài: `placed_layers` | `LayeredScene`; đã cài: `SequentialScene` | VK-01, VK-10 |
+| `Layer` | `scene` | `kind` (`LayerKind`), `span` (`Span`), `source`, `text`, `draw`, `active` | `fx.ImageLayer`, `TextLayer`, `SourceLineLayer`; `FakeLayer` | VK-01, VK-47 |
+| `Scene` | `scene` | `name`, `composition`, `frame`, `placed_layers()` (chính), `layers` (dẫn xuất) | `LayeredScene`, `SequentialScene`, `SceneSlice` | VK-01, VK-10 |
 | `Transition`, `Scheduler` (đã cài) | `scene` | `blend`; `schedule` | `Crossfade`, `DissolveLayer` dùng nó; `PerSceneRounding`, `CumulativeBoundary` | VK-11, VK-10 |
 | `FrameBlender` (đã cài) | `core` | `blend` | `PillowFrameBlender` | VK-11 |
 | `Motion` | `fx` | `scale_at` | `MicroPush` | VK-13 |
@@ -160,11 +162,12 @@ Tiền điều kiện là điều bên gọi bảo đảm; hậu điều kiện 
 | `CameraFactory.build(keys, image_size, frame_size)` (đã cài) | `keys` sắp xếp; `image_size` đúng cỡ ảnh | một `Camera` | `VidkitError` khi khóa rỗng hay không sắp xếp |
 | `FontSource.load(size, bold)` | `size` điểm ảnh | cùng đối số cho cùng font | lớp con của `VidkitError` nêu tệp (`assets`: `FontNotFound` liệt kê mọi nơi đã tìm) |
 | `Reporter.info(msg)`, `warn(msg)` | — | không trả gì, không ném lỗi | — |
-| `Layer.kind`, `span`, `source`, `text` | — | `kind` ∈ {`image`, `text`, `source_line`, `legacy` (chỉ `FnLayer`), `transition` (chỉ `DissolveLayer`)}; `span.start < span.end`; `source` rỗng khi `kind` không phải `image` (với lớp ảnh, `source` rỗng là một phát hiện lint `LINT-SOURCE-LINE`, không phải vi phạm hợp đồng); `text` rỗng khi `kind` là `image` | — |
-| `Layer.active(t)` | — | `span.start <= t < span.end` | — |
+| `CanvasFactory.create(size, background)` (EPIC-016G) | `size` chẵn >= 2 | `Canvas` mới cỡ `size`, tô `background` nếu có | `ValueError` |
+| `Layer.kind`, `span`, `source`, `text` | — | `kind` ∈ `LayerKind` (`IMAGE`, `TEXT`, `SOURCE_LINE`, `OVERLAY`, `TRANSITION`, `LEGACY`); `span` là `Span(start, end)` với `start < end`; `source` rỗng khi `kind` không phải `IMAGE` (với lớp ảnh, `source` rỗng là một phát hiện lint `LINT-SOURCE-LINE`, không phải vi phạm hợp đồng); `text` rỗng khi `kind` là `IMAGE` | — |
+| `Layer.active(t)` | — | `span.contains(t)` (`span.start <= t < span.end`) | — |
 | `Layer.draw(canvas, t, ctx)` | `canvas` đục, `t` trong `span` | vẽ xác định (cùng đầu vào cùng điểm ảnh), không đổi trạng thái dùng chung | — |
 | `Scene.name`, `composition` | — | nhãn cảnh dùng trong lỗi; `Composition` của cảnh | — |
-| `Scene.placed_layers()` (đã cài) | — | mọi lớp kèm độ lệch (khung nguyên) trong video; **nơi `qa` đọc** (`layers` của cảnh nối tiếp rỗng) | — |
+| `Scene.placed_layers()` (đã cài) | — | mọi lớp kèm độ lệch (khung nguyên) trong video; **cách duy nhất hỏi các lớp cùng vị trí thời gian** (`Scene.layers` suy ra từ đây, đúng với mọi cài đặt kể cả cảnh nối tiếp, EPIC-016G) | — |
 | `Transition.blend(frame_a, frame_b, u)` (đã cài) | `u` trong 0..1 (bên gọi kẹp); hai khung đục cùng cỡ | `blend(a, b, 0) = a`, `blend(a, b, 1) = b`; khung đục cùng cỡ | `ValueError` khi khác cỡ |
 | `Scheduler.schedule(boundaries, fps)` (đã cài) | `boundaries[0] = 0,0`, tăng chặt, giây thực | các `Slot` liền nhau, `frames >= 1` | `SceneError` |
 | `Scene.frame(t, ctx)` | — | khung RGBA đục cỡ `composition`; kết quả không phụ thuộc thứ tự gọi | — |

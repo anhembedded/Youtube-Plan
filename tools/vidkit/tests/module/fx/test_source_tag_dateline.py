@@ -5,7 +5,7 @@ import unittest
 
 from tests.fakes.doubles import make_ctx
 from vidkit.core import PillowCanvas, Theme
-from vidkit.fx import Dateline, SourceTag
+from vidkit.fx import Dateline, LabelCardStyle, PanelCardStyle, SourceTag
 
 
 class TestSourceTagModule(unittest.TestCase):
@@ -22,7 +22,7 @@ class TestSourceTagModule(unittest.TestCase):
             theme2 = Theme(card_style="label", panel_opacity=1.0, **{key: col2})
             ctx1, ctx2 = make_ctx(theme1), make_ctx(theme2)
 
-            tag = SourceTag(cat, "NARA Record Group", (0.0, 3.0), country="HOA KỲ")
+            tag = SourceTag(cat, "NARA Record Group", (0.0, 3.0), country="HOA KỲ", style=LabelCardStyle())
             canvas1 = PillowCanvas((1080, 1920), (200, 200, 200))
             canvas2 = PillowCanvas((1080, 1920), (200, 200, 200))
 
@@ -36,7 +36,7 @@ class TestSourceTagModule(unittest.TestCase):
     def test_cr2_minimum_font_sizes(self):
         """CR-2, VK-70: Source tag text is >= 40 px in vertical (1080x1920) and >= 28 px in horizontal (1920x1080)."""
         ctx = make_ctx(Theme(card_style="label"))
-        tag = SourceTag("record", "Bản đồ tác chiến MACV · Tháng 8/1964", (0.0, 3.0), country="HOA KỲ", size=32)
+        tag = SourceTag("record", "Bản đồ tác chiến MACV · Tháng 8/1964", (0.0, 3.0), country="HOA KỲ", size=32, style=LabelCardStyle())
 
         # Vertical 1080x1920
         box_v, fonts_v, dims_v, lines_v = tag._layout((1080, 1920), ctx)
@@ -53,7 +53,7 @@ class TestSourceTagModule(unittest.TestCase):
     def test_source_tag_bounds_and_rendering(self):
         """VK-70: Bounds returns Rect inside span and canvas contains rendered content."""
         ctx = make_ctx(Theme(card_style="label", panel_opacity=1.0))
-        tag = SourceTag("testimony", "Lời kể cựu binh", (1.0, 4.0), country="VIỆT NAM")
+        tag = SourceTag("testimony", "Lời kể cựu binh", (1.0, 4.0), country="VIỆT NAM", style=LabelCardStyle())
 
         self.assertIsNone(tag.bounds(0.5, ctx, (1080, 1920)))
         bounds = tag.bounds(2.0, ctx, (1080, 1920))
@@ -73,7 +73,7 @@ class TestDatelineModule(unittest.TestCase):
     def test_cr2_dateline_minimum_font_sizes(self):
         """CR-2, VK-70: Dateline text is >= 40 px in vertical (1080x1920) and >= 28 px in horizontal (1920x1080)."""
         ctx = make_ctx(Theme(card_style="label"))
-        dl = Dateline("VỊNH BẮC BỘ · ĐÊM 2 THÁNG 8, 1964", (0.0, 3.0), size=36)
+        dl = Dateline("VỊNH BẮC BỘ · ĐÊM 2 THÁNG 8, 1964", (0.0, 3.0), size=36, style=LabelCardStyle())
 
         # Vertical 1080x1920
         box_v, font_v, text_v, stripe_v, pxh_v, pxv_v = dl._layout((1080, 1920), ctx)
@@ -99,18 +99,20 @@ class TestDatelineModule(unittest.TestCase):
         self.assertGreater(width_tracked, width_untracked)
 
     def test_dateline_alignments_and_card_styles(self):
-        """VK-70: Dateline supports center and left align, and label vs panel card styles."""
-        for style in ("label", "panel"):
-            ctx = make_ctx(Theme(card_style=style, panel_opacity=1.0))
+        """VK-70, PRB-9, EPIC-016G: Dateline supports center and left align, and injected LabelCardStyle vs PanelCardStyle."""
+        ctx = make_ctx(Theme(panel_opacity=1.0))
+        rendered = {}
+        for name, style in (("label", LabelCardStyle()), ("panel", PanelCardStyle())):
             for align in ("center", "left"):
-                dl = Dateline("HÀ NỘI · 1972", (0.0, 3.0), align=align)
+                dl = Dateline("HÀ NỘI · 1972", (0.0, 3.0), align=align, style=style)
                 canvas = PillowCanvas((1080, 1920), (50, 50, 50))
                 dl.draw(canvas, 1.5, ctx)
+                rendered[(name, align)] = canvas.image.tobytes()
                 bounds = dl.bounds(1.5, ctx, (1080, 1920))
                 self.assertIsNotNone(bounds)
                 if align == "center":
-                    # Center should be roughly in the middle of frame
                     card_center = bounds.x0 + bounds.width / 2
                     self.assertAlmostEqual(card_center, 540, delta=20)
                 else:
                     self.assertAlmostEqual(bounds.x0, ctx.theme.safe_left, delta=10)
+        self.assertNotEqual(rendered[("label", "center")], rendered[("panel", "center")])

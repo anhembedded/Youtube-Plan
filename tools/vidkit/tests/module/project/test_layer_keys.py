@@ -46,7 +46,8 @@ class TestLayerTuningKeys(unittest.TestCase):
         self.assertEqual(SpotlightFactory().make({"fx": "FX-03", "camera": "main", "box": [10, 10, 50, 50]}, s)._dim, 0.6)
         self.assertEqual(SpotlightFactory().make({"fx": "FX-03", "camera": "main", "box": [10, 10, 50, 50], "dim": 0.35}, s)._dim, 0.35)
         layer = PanFactory().make({"fx": "FX-02", "picture": "A", "camera": "main", "span": [1, 3]}, s)
-        self.assertEqual(layer.span, (1.0, 3.0))
+        from vidkit.core import Span
+        self.assertEqual(layer.span, Span(1.0, 3.0))
 
     def test_a_card_takes_y_and_size_as_numbers(self):
         """VK-58 (VK-56 cards): `y` (fraction of the height) and `size` (pixels) of a card entry reach the card; the text may be written for two languages at once."""

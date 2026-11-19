@@ -1,7 +1,7 @@
 """Small helpers the layer factories share: reading a value, a span, a box or a card line from a scene entry."""
 from __future__ import annotations
 
-from vidkit.core import VidkitError
+from vidkit.core import Span, VidkitError
 from vidkit.fx import CARD_STYLES, CardLine
 
 from ..models.video_build import SceneScope
@@ -35,12 +35,15 @@ def card_line(item, scope: SceneScope) -> str | CardLine:
     return CardLine(str(text), style)
 
 
-def span_of(spec, scope: SceneScope) -> tuple[float, float]:
+def span_of(spec, scope: SceneScope) -> Span:
     """`span` of an entry as scene seconds; the whole scene and the overlap with the next one when it is not given."""
     raw = getattr(spec, "span", None) if not isinstance(spec, dict) else spec.get("span")
-    if raw is None:
-        return (0.0, scope.seconds + 1.0)
-    return (scope.at(raw[0]), scope.at(raw[1]))
+    try:
+        if raw is None:
+            return Span(0.0, scope.seconds + 1.0)
+        return Span(scope.at(raw[0]), scope.at(raw[1]))
+    except VidkitError as exc:
+        raise VidkitError(exc.message, file=exc.file, scene=exc.scene or scope.name, second=exc.second, fix=exc.fix) from exc
 
 
 def two_of(spec, scope: SceneScope, key: str) -> tuple:
