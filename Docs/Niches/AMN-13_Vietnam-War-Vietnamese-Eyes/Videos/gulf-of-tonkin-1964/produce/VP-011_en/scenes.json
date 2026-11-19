@@ -3,10 +3,10 @@
   "tail": 1.0,
   "pictures": {
     "VA-05b": "VA-05b_hanyok-p208-comrades-or-boats.jpg",
-    "VA-67": "VA-67_hanyok-p207-nsa-translation-t10-64.jpg",
-    "VA-68": "VA-68_hanyok-p208-original-not-in-files-conjecture.jpg",
-    "VA-05c": "VA-05c_hanyok-p208-r38-block.jpg",
-    "VA-05d": "VA-05d_hanyok-p208-unknown-sentence.jpg",
+    "VA-67": "VA-67_hanyok-p207-nsa-translation-t10-64_paper.jpg",
+    "VA-68": "VA-68_hanyok-p208-original-not-in-files-conjecture_paper.jpg",
+    "VA-05c": "VA-05c_hanyok-p208-r38-block_paper.jpg",
+    "VA-05d": "VA-05d_hanyok-p208-unknown-sentence_paper.jpg",
     "VA-70a": "VA-70a_card-s01.jpg",
     "VA-70b": "VA-70b_card-s02.jpg",
     "VA-71": "VA-71_card-s08.jpg",
@@ -60,7 +60,8 @@
         }
       ],
       "subtitle": {
-        "bottom": 0.76
+        "bottom": 0.76,
+        "size": 85
       },
       "sfx": [
         {
@@ -212,10 +213,10 @@
             11.0
           ],
           "map_box": [
-            0.12,
-            0.28,
-            0.9,
-            0.86
+            0.03,
+            0.24,
+            0.97,
+            0.9
           ],
           "fig": "SCHEMATIC",
           "title": "",
@@ -252,7 +253,8 @@
         }
       ],
       "subtitle": {
-        "bottom": 0.76
+        "bottom": 0.76,
+        "size": 85
       },
       "sfx": [
         {
@@ -319,22 +321,16 @@
           "picture": "VA-67",
           "keys": [
             {
-              "t": 5.0,
+              "t": 0,
               "x": 481,
               "y": 696,
-              "w": 962
+              "w": 1010
             },
             {
-              "t": 6.2,
+              "t": 40,
               "x": 481,
-              "y": 740,
-              "w": 900
-            },
-            {
-              "t": 10.0,
-              "x": 481,
-              "y": 740,
-              "w": 900
+              "y": 696,
+              "w": 950
             }
           ]
         }
@@ -346,7 +342,10 @@
           "picture": "VA-05c",
           "span": [
             0,
-            3.0
+            {
+              "say": "The National",
+              "plus": -2.0
+            }
           ],
           "source": "San Miguel report, quoted in Hanyok's study, p. 208"
         },
@@ -355,7 +354,10 @@
           "camera": "p208",
           "span": [
             0,
-            3.0
+            {
+              "say": "The National",
+              "plus": -2.0
+            }
           ],
           "marks": [
             {
@@ -377,8 +379,12 @@
           "camera": "p207",
           "picture": "VA-67",
           "span": [
-            5.0,
-            10.0
+            {
+              "say": "The National"
+            },
+            {
+              "say": "Historian"
+            }
           ],
           "source": "NSA T10-64 · Hanyok, p. 207"
         },
@@ -386,16 +392,20 @@
           "fx": "FX-24",
           "camera": "p207",
           "span": [
-            5.0,
-            10.0
+            {
+              "say": "The National"
+            },
+            {
+              "say": "Historian"
+            }
           ],
           "marks": [
             {
               "box": [
                 330,
                 700,
-                470,
-                745
+                560,
+                750
               ],
               "start": {
                 "say": "two ships"
@@ -408,7 +418,9 @@
           "fx": "FX-01",
           "picture": "VA-71",
           "span": [
-            10.0,
+            {
+              "say": "Historian"
+            },
             "end"
           ],
           "dz": 0.05,
@@ -421,7 +433,8 @@
         }
       ],
       "subtitle": {
-        "bottom": 0.76
+        "bottom": 0.76,
+        "size": 85
       },
       "sfx": [
         {
@@ -477,7 +490,10 @@
           "picture": "VA-67",
           "span": [
             0,
-            5.0
+            {
+              "say": "officials",
+              "plus": -0.2
+            }
           ],
           "source": "NSA translation as reproduced in Hanyok's study, p. 207"
         },
@@ -486,7 +502,10 @@
           "camera": "title",
           "span": [
             0,
-            5.0
+            {
+              "say": "officials",
+              "plus": -0.2
+            }
           ],
           "marks": [
             {
@@ -496,7 +515,7 @@
                 760,
                 400
               ],
-              "start": 1.0,
+              "start": 0.5,
               "kind": "underline"
             }
           ]
@@ -504,8 +523,11 @@
         {
           "fx": "FX-20",
           "span": [
-            1.0,
-            5.0
+            0.5,
+            {
+              "say": "officials",
+              "plus": -0.2
+            }
           ],
           "text": "TITLE OF THE NSA TRANSLATION",
           "y": 0.12
@@ -514,8 +536,13 @@
           "fx": "FX-08",
           "style": "plate",
           "span": [
-            5.0,
-            9.0
+            {
+              "say": "officials",
+              "plus": -0.2
+            },
+            {
+              "say": "The next day"
+            }
           ],
           "window": [
             -82.0,
@@ -562,7 +589,9 @@
           "fx": "FX-08",
           "style": "plate",
           "span": [
-            9.0,
+            {
+              "say": "The next day"
+            },
             "end"
           ],
           "window": [
@@ -646,14 +675,17 @@
         {
           "fx": "FX-20",
           "span": [
-            9.0,
+            {
+              "say": "The next day"
+            },
             "end"
           ],
           "text": "AUGUST 5"
         }
       ],
       "subtitle": {
-        "bottom": 0.76
+        "bottom": 0.76,
+        "size": 85
       },
       "music": {
         "id": "BGM-10",
@@ -842,7 +874,8 @@
         }
       ],
       "subtitle": {
-        "bottom": 0.76
+        "bottom": 0.76,
+        "size": 85
       },
       "sfx": [
         {
@@ -888,7 +921,8 @@
         }
       ],
       "subtitle": {
-        "bottom": 0.76
+        "bottom": 0.76,
+        "size": 85
       },
       "sfx": [
         {
@@ -913,5 +947,9 @@
         }
       ]
     }
-  ]
+  ],
+  "loudness": {
+    "lufs": -14.0,
+    "true_peak_db": -2.2
+  }
 }

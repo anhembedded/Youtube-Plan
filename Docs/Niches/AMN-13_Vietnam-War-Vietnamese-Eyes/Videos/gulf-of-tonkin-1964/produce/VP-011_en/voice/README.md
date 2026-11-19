@@ -18,3 +18,5 @@
 **Tổng các tệp giọng: 81.0 giây** (chưa tính khoảng lặng giữa cảnh và 2 giây lặng ở SC-3); cửa sổ kịch bản 73 giây, tối đa 75 giây. Đây là số đo thật từ giọng; nếu vượt thì dùng thứ tự cắt ở `05_SCRIPT.md` §5 mục 4 hoặc tạo lại cảnh dài với tốc độ nhanh hơn.
 
 **Sau khi ghép:** các cảnh dài 6,6 / 12,2 / 17,7 / 14,1 / 19,4 / 6,9 giây (tổng 76,9 giây, theo `video-pacing`); với khoảng nghỉ giữa cảnh, tệp ghép dài 87,7 giây. Trần 75 giây đã bỏ (Owner: dưới 3 phút là được).
+
+**Bản thử 2 (2026-11-19, sau review độc lập):** `SC-3.mp3` được chèn thêm 1,06 giây lặng giữa câu 1 và câu 2 để khoảng lặng thật là 2,0 giây (B03); bản gốc giữ ở `original/SC-3.mp3`. Ghép lại với khoảng nghỉ giữa cảnh 0,5 giây (`--scene-gap 0.5 --before-last 0.5 --lead 0.3 --end 1.0`): `voice_en.wav` dài 85,8 giây.
