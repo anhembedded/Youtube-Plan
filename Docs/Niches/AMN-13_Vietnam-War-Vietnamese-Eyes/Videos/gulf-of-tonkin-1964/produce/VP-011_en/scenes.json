@@ -450,6 +450,17 @@
           ]
         },
         {
+          "id": "SFX-49",
+          "at": {
+            "say": "The National"
+          },
+          "seconds": 2,
+          "fade": [
+            0.02,
+            0.5
+          ]
+        },
+        {
           "id": "SFX-04",
           "at": {
             "say": "Historian"
