@@ -10,7 +10,9 @@
     "VA-70a": "VA-70a_card-s01.jpg",
     "VA-70b": "VA-70b_card-s02.jpg",
     "VA-71": "VA-71_card-s08.jpg",
-    "VA-72": "VA-72_card-s13.jpg"
+    "VA-72": "VA-72_card-s13.jpg",
+    "VA-27": "VA-27_track-chart-4-August_paper.jpg",
+    "VA-13": "VA-13_Herrick-Ogier-NH97898_web.jpg"
   },
   "sound_levels": {
     "SFX-17": -34,
@@ -22,8 +24,9 @@
     "SFX-49": -22,
     "SFX-04": -30,
     "SFX-26": -32,
-    "BGM-08": -26,
-    "BGM-11": -26
+    "BGM-08": -14,
+    "BGM-11": -14,
+    "SFX-14": -24
   },
   "scenes": [
     {
@@ -440,6 +443,21 @@
         {
           "id": "SFX-25",
           "at": 0,
+          "until": {
+            "say": "The National",
+            "plus": -2.0
+          },
+          "loop": true,
+          "fade": [
+            0.3,
+            0.3
+          ]
+        },
+        {
+          "id": "SFX-25",
+          "at": {
+            "say": "The National"
+          },
           "until": "end",
           "loop": true,
           "fade": [
@@ -485,105 +503,40 @@
       },
       "layers": [
         {
-          "fx": "FX-02",
-          "camera": "title",
-          "picture": "VA-67",
+          "fx": "FX-01",
+          "picture": "VA-13",
           "span": [
             0,
             {
-              "say": "officials",
-              "plus": -0.2
+              "say": "Hanyok wrote"
             }
           ],
-          "source": "NSA translation as reproduced in Hanyok's study, p. 207"
-        },
-        {
-          "fx": "FX-24",
-          "camera": "title",
-          "span": [
-            0,
-            {
-              "say": "officials",
-              "plus": -0.2
-            }
+          "dz": 0.05,
+          "backdrop": [
+            15,
+            18,
+            23
           ],
-          "marks": [
-            {
-              "box": [
-                20,
-                330,
-                760,
-                400
-              ],
-              "start": 0.5,
-              "kind": "underline"
-            }
-          ]
+          "source": "Herrick and Ogier aboard USS Maddox, August 1964 (U.S. Navy photo NH 97898)"
         },
         {
-          "fx": "FX-20",
-          "span": [
-            0.5,
-            {
-              "say": "officials",
-              "plus": -0.2
-            }
-          ],
-          "text": "TITLE OF THE NSA TRANSLATION",
-          "y": 0.12
-        },
-        {
-          "fx": "FX-08",
-          "style": "plate",
+          "fx": "FX-01",
+          "picture": "VA-27",
           "span": [
             {
-              "say": "officials",
-              "plus": -0.2
+              "say": "Hanyok wrote"
             },
             {
               "say": "The next day"
             }
           ],
-          "window": [
-            -82.0,
-            -72.0,
-            36.5,
-            41.5
+          "dz": 0.04,
+          "backdrop": [
+            15,
+            18,
+            23
           ],
-          "border_policy": "dashed",
-          "places": [
-            {
-              "name": "Washington",
-              "lon": -77.04,
-              "lat": 38.9,
-              "side": "right",
-              "tier": "major"
-            }
-          ],
-          "map_box": [
-            0.12,
-            0.28,
-            0.9,
-            0.86
-          ],
-          "fig": "SCHEMATIC",
-          "title": "Washington",
-          "subtitle": "Where the NSA version arrived",
-          "footer": "Schematic",
-          "source": "Schematic map, Natural Earth",
-          "map": {
-            "layers": [
-              "coastline",
-              "land"
-            ],
-            "names": []
-          },
-          "zoom_from": [
-            -78.3,
-            -75.8,
-            38.2,
-            39.6
-          ]
+          "source": "U.S. Navy track chart of the 4 August 1964 action"
         },
         {
           "fx": "FX-08",
@@ -670,7 +623,22 @@
             108.6,
             19.0,
             21.4
-          ]
+          ],
+          "points": [
+            [
+              111.2,
+              17.9
+            ],
+            [
+              106.1,
+              19.3
+            ]
+          ],
+          "route_span": [
+            10.9,
+            13.9
+          ],
+          "route_label": "air strike · schematic"
         },
         {
           "fx": "FX-20",
@@ -689,7 +657,7 @@
       },
       "music": {
         "id": "BGM-10",
-        "below_db": 26,
+        "below_db": 12,
         "fade": 1.0,
         "from": 0,
         "until": "end"
@@ -704,6 +672,17 @@
           "fade": [
             0.5,
             1.0
+          ]
+        },
+        {
+          "id": "SFX-14",
+          "at": {
+            "say": "American planes"
+          },
+          "seconds": 6,
+          "fade": [
+            0.5,
+            2.0
           ]
         }
       ]
@@ -893,10 +872,10 @@
           "at": {
             "say": "He believed"
           },
-          "seconds": 6,
+          "seconds": 16,
           "fade": [
-            0.5,
-            2.0
+            0.8,
+            3.0
           ]
         }
       ]
