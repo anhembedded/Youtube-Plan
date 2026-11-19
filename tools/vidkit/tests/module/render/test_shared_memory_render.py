@@ -1,3 +1,4 @@
+import copyreg
 import pickle
 import tempfile
 import unittest
@@ -8,18 +9,17 @@ from PIL import Image
 from tests.fakes.doubles import FakeLayer, FakeStopwatch, RecordingEncoder, make_ctx
 from vidkit.core import Composition, Picture
 from vidkit.fx import ImageLayer, SubtitleLayer
-from vidkit.render import FrameSceneRenderer, ParallelSceneRenderer, RenderError
-from vidkit.render.impl.parallel_scene_renderer import _shared_pictures, restore_picture
+from vidkit.render import FrameSceneRenderer, ParallelSceneRenderer, RenderError, SharedMemoryPictureSharer, restore_picture
 from vidkit.scene import FnLayer, LayeredScene
 
 
 class TestSharedMemoryRender(unittest.TestCase):
     def test_shared_memory_scope_serializes_picture_compactly_and_restores_identical_pixels(self):
-        """VK-01, VK-32, EPIC-014C: Picture in shared memory scope serializes as a compact reference and restores with identical pixels."""
-        import pickle
+        """VK-01, VK-32, EPIC-014C, EPIC-016F: Picture in shared memory scope serializes as a compact reference and restores with identical pixels."""
         raw_img = Image.new("RGBA", (100, 100), (120, 200, 50, 255))
         pic = Picture(raw_img, (10, 20, 30))
-        with _shared_pictures():
+        sharer = SharedMemoryPictureSharer()
+        with sharer.sharing():
             dumped = pickle.dumps(pic)
             self.assertLess(len(dumped), 300)
             restored = pickle.loads(dumped)
@@ -27,17 +27,19 @@ class TestSharedMemoryRender(unittest.TestCase):
             self.assertEqual(restored.image.size, (100, 100))
             self.assertEqual(restored.image.getpixel((50, 50)), (120, 200, 50, 255))
             del restored
+            import gc
+            gc.collect()
 
     def test_shared_memory_segments_are_cleaned_up_on_exit_and_error(self):
-        """VK-32, EPIC-014C: all created SharedMemory segments are unlinked on normal exit or on exception."""
+        """VK-32, EPIC-014C, EPIC-016F: all created SharedMemory segments are unlinked on normal exit or on exception."""
         from multiprocessing import shared_memory
-        import pickle
         pic = Picture(Image.new("RGBA", (20, 20), (1, 2, 3, 255)), (0, 0, 0))
         shm_name = None
-        with _shared_pictures():
+        sharer = SharedMemoryPictureSharer()
+        with sharer.sharing():
             dumped = pickle.dumps(pic)
-            # Find the shm name from pickled args
-            func, args = pickle.loads(pickle.dumps(pic.__reduce__()))
+            reducer = copyreg.dispatch_table[Picture]
+            func, args = reducer(pic)
             shm_name = args[0]
             # shm exists while scope is active
             shm = shared_memory.SharedMemory(name=shm_name)

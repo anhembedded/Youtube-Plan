@@ -4,7 +4,7 @@
 
 ## At a glance
 - **Việc của mô-đun:** biến một cảnh (`Scene`) thành khung hình và thành tệp: dựng một khung, một đoạn khung, cả cảnh; báo tiến độ và thời gian từng khung; dựng song song nhiều tiến trình vì khung là hàm thuần của `t` (VK-01).
-- **Không làm:** chạy ffmpeg (`media` cài `Encoder`), chọn hồ sơ chất lượng, kiểm trần tệp (quy tắc kiểm định, D-076), quyết định có dựng song song hay không và bao nhiêu tiến trình (`project`: mặc định số nhân trừ một).
+- **Không làm:** chạy ffmpeg (`media` cài `Encoder`), chọn hồ sơ chất lượng, kiểm trần tệp (quy tắc kiểm định, D-076), quyết định có dựng song song hay không và bao nhiêu tiến trình (`project`: `cores <= 2 -> 1`, `cores <= 8 -> cores - 1`, `cores > 8 -> cores - 2`).
 - **Phụ thuộc:** `core` và `scene` qua gói gốc, thư viện chuẩn. Không nhập `media`; `media` nhập `render` để cài `Encoder` (D-072). Chỉ `project` ghép.
 - **Yêu cầu phục vụ:** VK-01, VK-02, VK-32, VK-42; theo D-072, D-073, D-076.
 - **Giới hạn:** không bộ nhớ đệm giữa các lần dựng; không dựng lại chỉ khung đổi; chia việc theo khoảng khung liền nhau, không theo cảnh.
@@ -17,7 +17,7 @@
 | :--- | :--- |
 | `SceneRenderer`: `frame`, `frames`, `render` | Mã hóa ra tệp: `media` (`Encoder` do `render` khai báo) |
 | Tiến độ và thời gian từng khung qua `Reporter` và `Stopwatch` | In ra màn hình: `project` (`ConsoleReporter`) |
-| Dựng song song theo khoảng khung (`ParallelSceneRenderer`) | Số tiến trình: `project` quyết (`workers_for`); trên máy ít nhân dùng `cores - 1`, trên máy nhiều luồng SMT định cỡ theo nhân vật lý (`cores // 2`) để chừa tài nguyên cho bộ mã hóa, tối thiểu một; cờ `--workers` ghi đè (EPIC-014C, D-116) |
+| Dựng song song theo khoảng khung (`ParallelSceneRenderer`) | Số tiến trình: `project` quyết (`workers_for`): `cores <= 2 -> 1`, `cores <= 8 -> cores - 1`, `cores > 8 -> cores - 2` để tận dụng >= 85% CPU mà vẫn chừa nhân cho ffmpeg và hệ điều hành; cờ `--workers` ghi đè (EPIC-016F, D-076, D-116) |
 | `RenderError` | Lỗi khác: mô-đun đó |
 
 ## 2. Sơ đồ
@@ -52,8 +52,11 @@ flowchart LR
 | `SceneInstrumenter` (cổng, VK-79) | `instrument(scene, stopwatch, profiler)` | bọc các lớp của cảnh bằng `TimedLayer` để đo hiệu năng, giữ nguyên 100% điểm ảnh (CR-1) | — |
 | `BenchmarkRunner` (cổng, VK-79) | `profile_frames`, `render_benchmark`, `sweep_workers` | chạy đo đếm lặp lại được cho 1 tiến trình và dãy worker đa tiến trình; mốc đo ghi tại [2026-11_baseline](../benchmarks/2026-11_baseline.md) | — |
 | `Stopwatch` (cổng) | `seconds()` | số giây trên đồng hồ chỉ đi tới; chỉ hiệu hai lần đọc có nghĩa | — |
+| `PictureSharer` (cổng, VK-79, EPIC-016F) | `sharing(reporter=None)` | bộ quản lý ngữ cảnh serialize `Picture` qua shared memory hoặc copyreg không dùng biến toàn cục | — |
+| `SharedMemoryPictureSharer()` | `sharing(reporter=None)` | cài đặt shared memory cho `Picture`; báo warning qua `Reporter` khi cấp phát thất bại và lùi về copy (CR-5) | — |
+| `NullPictureSharer()` | `sharing(reporter=None)` | cài đặt no-op giữ nguyên serialization mặc định cho test hoặc đơn tiến trình | — |
 | `FrameSceneRenderer(stopwatch, report_every=30)` | như `SceneRenderer` | tuần tự; cứ `report_every` khung một dòng "đã dựng/tổng, khung/giây"; dòng cuối "N khung trong X s, Y ms mỗi khung" | `ValueError` khi `report_every < 1` |
-| `ParallelSceneRenderer(stopwatch, workers, chunk=8, report_every=30)` | `render` | `workers` tiến trình, mỗi việc `chunk` khung liên tiếp; kết quả trả **đúng thứ tự**, **không quá `2 × workers` khoảng đang chờ** nên bộ nhớ có giới hạn với video bao dài; cảnh và `ctx` gửi một lần cho mỗi tiến trình; **ảnh `Picture` được đưa vào `multiprocessing.shared_memory` một lần ở tiến trình cha**, các tiến trình con đọc trực tiếp không nhân bản bộ nhớ qua ống IPC (EPIC-014C) | `RenderError` khi cảnh không gửi được (đóng gói `pickle` lỗi, ví dụ hàm lambda trong lớp, `FnLayer`); `ValueError` khi `workers` hay `chunk` dưới 1 |
+| `ParallelSceneRenderer(stopwatch, workers, chunk=8, report_every=30, sharer=None)` | `render` | `workers` tiến trình, mỗi việc `chunk` khung liên tiếp; kết quả trả **đúng thứ tự**, **không quá `2 × workers` khoảng đang chờ** nên bộ nhớ có giới hạn với video bao dài; cảnh và `ctx` gửi một lần cho mỗi tiến trình; **ảnh `Picture` được chia sẻ qua `PictureSharer` tiêm vào**, xóa cache định kỳ qua hợp đồng `Scene.clear_cache()` không dùng reflection (PRB-5, EPIC-016F) | `RenderError` khi cảnh không gửi được (đóng gói `pickle` lỗi, ví dụ hàm lambda trong lớp, `FnLayer`); `ValueError` khi `workers` hay `chunk` dưới 1 |
 | `MonotonicStopwatch` | `seconds` | `time.perf_counter` | — |
 | `RenderError` | — | lớp con `VidkitError`, nêu cảnh và cách sửa | — |
 
@@ -122,3 +125,4 @@ Kết luận: Toàn bộ quy trình `video-make` từ đầu vào tới kiểm �
 | Ngày | Người rà soát | Phát hiện chặn / cần sửa / nhỏ | Kết luận |
 | :--- | :--- | :--- | :--- |
 | 2026-11-15 | Rà soát độc lập EPIC-014 (D-070): kiểm tra tăng tốc phần cứng, bộ nhớ dùng chung IPC và đường lùi CPU | 0 chặn, 2 cần sửa, 3 nhỏ: (1) giải phóng `shared_memory` trong tiến trình con bằng `Image.frombytes` và `close()` ngay để tránh lỗi `BufferError` khi thoát tiến trình; (2) bổ sung `--accel` và `--encoder` vào tài liệu `USAGE.md`, `SPEC.md`, `SAD.md`; (3) đo kiểm thực tế trên dự án thật ở cả hai chế độ GPU và CPU | Đã sửa toàn bộ; bốn tầng test (636 tests) và check_docs xanh hoàn toàn |
+| 2026-11-19 | Rà soát độc lập EPIC-016F (subagent `bb7113cd`, D-070, D-134): dựng song song nằm trong hợp đồng | 0 chặn, 3 cần sửa, 2 nhỏ: (1) cập nhật mô tả `workers_for` cũ trong `render.md`; (2) đo và ghi số đỉnh bộ nhớ worker trên `VP-001_en` (2.175 khung: RSS ổn định ~192 MB, đỉnh 389.1 MB từ epoch 3 không tăng); (3) thay nhật ký tự rà soát bằng kết quả rà soát độc lập thật; (4) bỏ `ForkingPickler._extra_reducers` ở `shared_memory_picture_sharer.py` (chỉ dùng `copyreg.dispatch_table`); (5) sửa link và số liệu `design_epic016f.md` | Đã sửa toàn bộ 5/5 phát hiện; test và `check_docs.py` xanh 100% |

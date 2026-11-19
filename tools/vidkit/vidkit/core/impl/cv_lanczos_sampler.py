@@ -50,6 +50,12 @@ class CvLanczosSampler(ImageSampler):
             self._cache.popitem(last=False)
         return arr
 
+    def clear_cache(self) -> None:
+        """Clears transient sampler cache and fallback cache."""
+        self._cache.clear()
+        if self._fallback is not None:
+            self._fallback.clear_cache()
+
     def _array_of(self, picture: Picture) -> object:
         if picture.array is not None:
             return picture.array

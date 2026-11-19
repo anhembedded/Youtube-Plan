@@ -107,3 +107,8 @@ class SequentialScene(Scene):
             u = min(1.0, max(0.0, self._easing.value((i - start) / join.frames)))
             return join.transition.blend(a, b, u)
         return self._scenes[k].frame((i - start) / fps, ctx)
+
+    def clear_cache(self) -> None:
+        """Clears transient render caches across all child scenes (PRB-5, EPIC-016F)."""
+        for sc in self._scenes:
+            sc.clear_cache()

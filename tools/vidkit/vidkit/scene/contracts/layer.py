@@ -77,3 +77,7 @@ class Layer(ABC):
     def active(self, t: float) -> bool:
         start, end = self.span
         return start <= t < end
+
+    def clear_cache(self) -> None:
+        """Clears transient render caches (PRB-5, EPIC-016F)."""
+        pass

@@ -62,7 +62,7 @@ flowchart TD
 - Map every acceptance criterion to evidence: a link, a quoted source with its date, a filled document, the owner's recorded answer.
 - A criterion without evidence stays unchecked; never mark it done from intent.
 - Think every number or data-driven claim the task relies on through `.agents/rules/data-quality.md` at its level (L0 to L3), silently; data that fails it cannot be the evidence for a criterion.
-- Run `python3 .github/scripts/status_page.py`, then `python3 .github/scripts/check_docs.py` and fix every finding; validate every Mermaid block you add or change per [the Mermaid validation workflow](references/mermaid-validation.md).
+- Run `python3 .github/scripts/status_page.py`, then `python3 .github/scripts/check_docs.py` (auto-skips vidkit tests locally when `tools/vidkit/` has no diff; use `--diff` for fast changed-docs-only check or `--skip-tests` to skip tests; use `--full` to force full tests) and fix every finding; validate every Mermaid block you add or change per [the Mermaid validation workflow](references/mermaid-validation.md).
 
 ## 7. Close & Hand Off
 - Move the task to `completed/` (epic child) or set its status in `Tasks/backlog/` (standalone), set `✅ Done (YYYY-MM-DD)`, and write the implementation notes.

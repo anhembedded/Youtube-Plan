@@ -53,3 +53,8 @@ class ImageLayer(Layer):
         to_frame = (Affine.translate(-iw / 2, -ih / 2).then(Affine.scale(s)).then(Affine.translate(w / 2, h / 2)))
         canvas.fill(self._picture.backdrop)
         canvas.composite(to_frame.warp(self._picture.image, (w, h)))
+
+    def clear_cache(self) -> None:
+        """Clears transient sampler cache if attached (PRB-5, EPIC-016F)."""
+        if self._sampler is not None:
+            self._sampler.clear_cache()

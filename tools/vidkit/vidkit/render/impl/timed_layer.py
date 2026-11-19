@@ -77,3 +77,7 @@ class TimedLayer(Layer):
         finally:
             elapsed = self._watch.seconds() - start
             self._profiler.record_layer(self._layer.__class__.__name__, elapsed)
+
+    def clear_cache(self) -> None:
+        """Delegates clear_cache to the wrapped layer (PRB-5, EPIC-016F)."""
+        self._layer.clear_cache()

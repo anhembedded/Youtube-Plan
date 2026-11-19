@@ -69,3 +69,8 @@ class DissolveLayer(Layer):
         twin = PillowCanvas(canvas.size)
         twin.paste(canvas.image, (0, 0))
         return twin
+
+    def clear_cache(self) -> None:
+        """Clears transient caches of both child layers (PRB-5, EPIC-016F)."""
+        self._a.clear_cache()
+        self._b.clear_cache()

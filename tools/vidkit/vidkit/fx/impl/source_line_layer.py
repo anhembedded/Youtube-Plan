@@ -53,3 +53,7 @@ class SourceLineLayer(Layer):
 
     def draw(self, canvas: Canvas, t: float, ctx: Ctx) -> None:
         canvas.composite(self._ink(canvas.size, ctx))
+
+    def clear_cache(self) -> None:
+        """Clears transient source line ink cache (PRB-5, EPIC-016F)."""
+        self._cache.clear()

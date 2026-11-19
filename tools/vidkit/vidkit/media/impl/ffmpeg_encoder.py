@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import shutil
 import subprocess
+import threading
 from pathlib import Path
 from typing import Iterator
 
@@ -44,6 +45,9 @@ class FfmpegEncoder(Encoder):
 
     def encode(self, frames: Iterator[bytes], composition: Composition, audio: Path | None, out: Path) -> None:
         proc = subprocess.Popen(self._command(composition, audio, Path(out)), stdin=subprocess.PIPE, stderr=subprocess.PIPE)
+        err_chunks: list[bytes] = []
+        reader = threading.Thread(target=lambda: err_chunks.append(proc.stderr.read()), daemon=True)
+        reader.start()
         written, cut = 0, False
         try:
             for raw in frames:
@@ -55,12 +59,14 @@ class FfmpegEncoder(Encoder):
             proc.kill()
             self._close(proc.stdin)
             proc.wait()
+            reader.join(timeout=1.0)
             self._close(proc.stderr)
             Path(out).unlink(missing_ok=True)       # no half-written video is left behind
             raise
         self._close(proc.stdin)
-        err = proc.stderr.read().decode(errors="replace")
+        reader.join()
         self._close(proc.stderr)
+        err = b"".join(err_chunks).decode(errors="replace")
         code = proc.wait()
         if code != 0:
             Path(out).unlink(missing_ok=True)       # a failed run never leaves a partial video

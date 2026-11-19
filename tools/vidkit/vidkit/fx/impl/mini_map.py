@@ -171,3 +171,8 @@ class MiniMap(Overlay):
             xy = b[:2]
         self._mark(sub, xy, canvas.size, t, ctx)
         canvas.composite(ImagePatch(sub, xy, False, None, canvas.size), a)
+
+    def clear_cache(self) -> None:
+        """Clears transient mini map ink and work caches (PRB-5, EPIC-016F)."""
+        self._cache.clear()
+        self._work.clear()

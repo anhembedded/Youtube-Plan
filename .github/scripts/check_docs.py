@@ -7,7 +7,7 @@ the document map and the board, project documents free of AI-process words, the 
 and no secrets. Exit code 1 lists every finding; 0 means all checks passed.
 Rules: .agents/rules/document-rules.md; checks: .agents/skills/Project-Manager/references/framework.md §5.
 
-Usage: python3 .github/scripts/check_docs.py [--extract-mermaid DIR]
+Usage: python3 .github/scripts/check_docs.py [--extract-mermaid DIR] [--diff] [--skip-tests] [--full]
 """
 import argparse
 import glob
@@ -537,9 +537,33 @@ def extract_mermaid(files, out_dir):
     print(f"extracted {count} Mermaid blocks to {out_dir}")
 
 
+def git_changed_files():
+    """Return relative paths (forward slashes) of uncommitted or unpushed files in the repo."""
+    changed = set()
+    st = subprocess.run(["git", "status", "--porcelain", "-uall"], capture_output=True, text=True, cwd=ROOT)
+    if st.returncode == 0:
+        for line in st.stdout.splitlines():
+            if len(line) > 3:
+                path = line[3:].strip()
+                if " -> " in path:
+                    path = path.split(" -> ")[-1].strip()
+                path = path.strip('"').replace("\\", "/")
+                changed.add(path)
+    df = subprocess.run(["git", "diff", "--name-only", "@{u}...HEAD"], capture_output=True, text=True, cwd=ROOT)
+    if df.returncode == 0:
+        for line in df.stdout.splitlines():
+            p = line.strip().strip('"').replace("\\", "/")
+            if p:
+                changed.add(p)
+    return changed
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--extract-mermaid", metavar="DIR", help="also write every Mermaid block to DIR for rendering")
+    parser.add_argument("--diff", action="store_true", help="only check Markdown files changed in git; skip vidkit tests unless tools/vidkit/ changed")
+    parser.add_argument("--skip-tests", action="store_true", help="skip running tools/vidkit/run_tests.py")
+    parser.add_argument("--full", action="store_true", help="force running tools/vidkit/run_tests.py even if tools/vidkit/ has no local diff")
     args = parser.parse_args()
 
     # .claude is a symlink to .agents; scan .agents only, so no file is checked twice.
@@ -547,12 +571,16 @@ def main():
     # Project documents: written for people; the method notes in Project-Process are generic reference.
     project = [f for f in md_files("Docs/**/*.md", "Tasks/**/*.md") if not f.startswith("Docs/Project-Process/")]
 
-    check_links(all_md)
-    check_project_ids([f for f in project if not f.startswith("Tasks/proposal/")])
+    changed = git_changed_files() if (args.diff or (not args.skip_tests and not args.full and not os.environ.get("CI"))) else None
+    target_md = [f for f in all_md if f in changed] if (args.diff and changed is not None) else all_md
+    target_project = [f for f in project if f in changed] if (args.diff and changed is not None) else project
+
+    check_links(target_md)
+    check_project_ids([f for f in target_project if not f.startswith("Tasks/proposal/")])
     check_assumption_log()
     check_maps()
-    check_two_layers(project)
-    check_secrets(all_md)
+    check_two_layers(target_project)
+    check_secrets(target_md)
     check_agent_paths()
     check_gemini_instructions()
     check_backbone()
@@ -561,16 +589,24 @@ def main():
     check_skill_sizes()
     check_resume()
     check_python()
-    check_vidkit_tests()
+    if not args.skip_tests:
+        vidkit_changed = args.full or bool(os.environ.get("CI")) or (changed is not None and any(f.startswith("tools/vidkit/") for f in changed))
+        if vidkit_changed:
+            check_vidkit_tests()
+        else:
+            print("vidkit tests: skipped (no changes in tools/vidkit/; pass --full to run)")
     if args.extract_mermaid:
-        extract_mermaid(all_md, args.extract_mermaid)
+        extract_mermaid(target_md, args.extract_mermaid)
 
     if findings:
         print(f"FAILED: {len(findings)} finding(s)")
         for line in findings:
             print("  " + line)
         return 1
-    print(f"OK: {len(all_md)} Markdown files checked")
+    if args.diff and changed is not None:
+        print(f"OK: {len(target_md)} changed Markdown file(s) checked (--diff)")
+    else:
+        print(f"OK: {len(all_md)} Markdown files checked")
     return 0
 
 

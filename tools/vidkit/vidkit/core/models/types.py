@@ -11,20 +11,10 @@ from PIL import Image
 
 from .errors import VidkitError
 
-__all__ = ["Frame", "Colour", "Composition", "Picture", "Theme", "MediaFacts", "set_picture_reducer"]
+__all__ = ["Frame", "Colour", "Composition", "Picture", "Theme", "MediaFacts"]
 
 Frame = Image.Image
 Colour = tuple[int, int, int]
-_picture_reducer = None
-
-
-def set_picture_reducer(reducer) -> None:
-    """Sets or clears the hook used to serialize Picture objects (EPIC-014C).
-
-    >>> set_picture_reducer(None)
-    """
-    global _picture_reducer
-    _picture_reducer = reducer
 
 
 @dataclass(frozen=True)
@@ -68,13 +58,6 @@ class Picture:
     image: Image.Image
     backdrop: Colour
     array: object | None = None
-
-    def __reduce__(self):
-        if _picture_reducer is not None:
-            custom = _picture_reducer(self)
-            if custom is not None:
-                return custom
-        return (Picture, (self.image, self.backdrop, self.array))
 
 
 @dataclass(frozen=True)

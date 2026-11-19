@@ -6,8 +6,8 @@ from vidkit.render import FrameSceneRenderer, ParallelSceneRenderer
 
 class TestWorkers(unittest.TestCase):
     def test_render_uses_every_core_but_one_by_default(self):
-        """VK-32, EPIC-014C: with no number asked for, workers are sized for physical cores and encoder headroom (at least one)."""
-        self.assertEqual([workers_for(n) for n in (1, 2, 3, 4, 8, 12, 16)], [1, 1, 2, 3, 4, 6, 8])
+        """VK-32, EPIC-014C, EPIC-016F: with no number asked for, workers are sized for physical cores and encoder headroom (at least one)."""
+        self.assertEqual([workers_for(n) for n in (1, 2, 3, 4, 8, 12, 16)], [1, 1, 2, 3, 7, 10, 14])
 
     def test_an_explicit_number_wins_and_is_at_least_one(self):
         """VK-32: `--workers 3` is 3 whatever the cores; 0 or a negative number becomes 1."""

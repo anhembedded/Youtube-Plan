@@ -21,3 +21,7 @@ class ImageSampler(ABC):
     def sample(self, picture: Picture, crop: Crop, frame_size: tuple[int, int]) -> ImagePatch:
         """An opaque ImagePatch of frame_size at (0, 0) with opaque=True. A picture with transparency is laid on its backdrop colour; what lies outside the picture is the
         backdrop colour. The result depends only on the arguments, never on earlier calls (VK-01)."""
+
+    def clear_cache(self) -> None:
+        """Clears transient cached intermediate representations (PRB-5, EPIC-016F)."""
+        pass

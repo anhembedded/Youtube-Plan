@@ -45,3 +45,8 @@ class Scene(ABC):
     def joins(self) -> tuple:
         """The joins between neighbouring scenes when the scene is a sequence, else none (a lint rule reads their transitions)."""
         return ()
+
+    def clear_cache(self) -> None:
+        """Clears transient render caches across layers in this scene (PRB-5, EPIC-016F)."""
+        for layer in self.layers:
+            layer.clear_cache()

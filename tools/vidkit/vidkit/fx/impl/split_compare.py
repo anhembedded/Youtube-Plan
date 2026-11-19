@@ -120,3 +120,7 @@ class SplitCompare(Overlay):
             patch = ctx.text.render(canvas.size, self._labels[i], font, ((left + right) / 2, y + (-48 if above else 48) * k), style)
             patch.composite_onto(layer)
         canvas.composite(layer)
+
+    def clear_cache(self) -> None:
+        """Clears transient sampler cache (PRB-5, EPIC-016F)."""
+        self._sampler.clear_cache()

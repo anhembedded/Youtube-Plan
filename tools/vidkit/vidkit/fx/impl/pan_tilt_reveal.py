@@ -38,3 +38,7 @@ class PanTiltReveal(Overlay):
 
     def draw(self, canvas: Canvas, t: float, ctx: Ctx) -> None:
         canvas.paste(self._sampler.sample(self._picture, self._camera.crop_at(t), canvas.size), (0, 0))
+
+    def clear_cache(self) -> None:
+        """Clears transient sampler cache (PRB-5, EPIC-016F)."""
+        self._sampler.clear_cache()

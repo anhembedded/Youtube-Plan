@@ -6,71 +6,17 @@ from collections import deque
 from collections.abc import Iterator
 from concurrent.futures import Future, ProcessPoolExecutor
 from concurrent.futures.process import BrokenProcessPool
-from contextlib import contextmanager
-from multiprocessing import shared_memory
 
-from PIL import Image
-
-from vidkit.core import Ctx, Picture, VidkitError, set_picture_reducer
+from vidkit.core import Ctx, VidkitError
 from vidkit.scene import Scene
 
+from ..contracts.picture_sharer import PictureSharer
 from ..contracts.stopwatch import Stopwatch
 from ..models.errors import RenderError
 from .frame_scene_renderer import FrameSceneRenderer
+from .shared_memory_picture_sharer import SharedMemoryPictureSharer, restore_picture
 
 __all__ = ["ParallelSceneRenderer", "restore_picture"]
-
-
-def restore_picture(shm_name: str, mode: str, size: tuple[int, int], backdrop: tuple[int, int, int], opaque: bool = False) -> Picture:
-    """Restores a picture in a worker process from shared memory without copying the pixel buffer (EPIC-014C)."""
-    shm = shared_memory.SharedMemory(name=shm_name)
-    shm.buf.release()
-    mm = shm._mmap
-    shm._mmap = None
-    img = Image.frombuffer(mode, size, mm, "raw", mode, 0, 1)
-    img.readonly = 1
-    arr = None
-    if opaque and mode == "RGBA":
-        try:
-            import numpy as np
-            arr = np.ndarray((size[1], size[0], 4), dtype=np.uint8, buffer=mm)
-        except ImportError:
-            pass
-    return Picture(img, backdrop, array=arr)
-
-
-@contextmanager
-def _shared_pictures():
-    """Places picture pixel buffers into shared memory during IPC serialization, freeing them on exit (EPIC-014C)."""
-    shms: dict[int, tuple[shared_memory.SharedMemory, bool]] = {}
-
-    def _reducer(pic: Picture):
-        if id(pic) in shms:
-            shm, opaque = shms[id(pic)]
-            return (restore_picture, (shm.name, pic.image.mode, pic.image.size, pic.backdrop, opaque))
-        try:
-            opaque = pic.image.mode == "RGBA" and pic.image.getchannel("A").getextrema()[0] == 255
-            raw = pic.image.tobytes()
-            shm = shared_memory.SharedMemory(create=True, size=len(raw))
-            shm.buf[:len(raw)] = raw
-            shm.buf.release()
-            del raw
-            shms[id(pic)] = (shm, opaque)
-            return (restore_picture, (shm.name, pic.image.mode, pic.image.size, pic.backdrop, opaque))
-        except (OSError, Exception):
-            return None
-
-    set_picture_reducer(_reducer)
-    try:
-        yield
-    finally:
-        set_picture_reducer(None)
-        for shm, _ in shms.values():
-            try:
-                shm.close()
-                shm.unlink()
-            except OSError:
-                pass
 
 
 def _start(scene: Scene, ctx: Ctx) -> None:
@@ -88,7 +34,7 @@ def _chunk(first: int, count: int) -> list[bytes]:
     scene, ctx = _chunk.scene, _chunk.ctx
     if first // 300 != getattr(_chunk, "epoch", -1):
         _chunk.epoch = first // 300
-        ParallelSceneRenderer._clear_caches(scene)
+        scene.clear_cache()
     return [scene.frame(scene.composition.time_of(i), ctx).convert("RGB").tobytes() for i in range(first, first + count)]
 
 
@@ -103,11 +49,12 @@ class ParallelSceneRenderer(FrameSceneRenderer):
     'frame'
     """
 
-    def __init__(self, stopwatch: Stopwatch, workers: int, chunk: int = 8, report_every: int = 30) -> None:
+    def __init__(self, stopwatch: Stopwatch, workers: int, chunk: int = 8, report_every: int = 30, sharer: PictureSharer | None = None) -> None:
         super().__init__(stopwatch, report_every)
         if workers < 1 or chunk < 1:
             raise ValueError("workers and chunk must be at least 1")
         self._workers, self._chunk = workers, chunk
+        self._sharer = sharer if sharer is not None else SharedMemoryPictureSharer()
 
     @staticmethod
     def _result(scene: Scene, future: Future, first: int, count: int) -> list[bytes]:
@@ -125,22 +72,8 @@ class ParallelSceneRenderer(FrameSceneRenderer):
 
     @staticmethod
     def _clear_caches(scene: Scene) -> None:
-        """Clears transient per-layer render caches populated by linting so worker IPC never serializes full-frame layer bitmaps."""
-        seen: set[int] = set()
-        stack: list[object] = [scene]
-        while stack:
-            obj = stack.pop()
-            if id(obj) in seen or isinstance(obj, Picture):
-                continue
-            seen.add(id(obj))
-            d = getattr(obj, "__dict__", None)
-            if d is not None:
-                for name in ("_cache", "_work"):
-                    if isinstance(d.get(name), dict):
-                        d[name].clear()
-                stack.extend(v for k, v in d.items() if k not in ("_cache", "_work"))
-            elif isinstance(obj, (tuple, list)):
-                stack.extend(obj)
+        """Clears transient per-layer render caches via contract so worker IPC never serializes full-frame layer bitmaps (PRB-5, EPIC-016F)."""
+        scene.clear_cache()
         import gc
         gc.collect()
 
@@ -156,7 +89,8 @@ class ParallelSceneRenderer(FrameSceneRenderer):
         total = scene.composition.frames
         pending: deque[tuple[Future, int, int]] = deque()
         self._clear_caches(scene)
-        with _shared_pictures():
+        reporter = getattr(ctx, "reporter", None)
+        with self._sharer.sharing(reporter):
             self._sendable(scene, ctx)
             with ProcessPoolExecutor(self._workers, initializer=_start, initargs=(scene, ctx)) as pool:
                 try:

@@ -125,3 +125,7 @@ class SubtitleLayer(Overlay):
                 return ctx.text.render(size, words[index - seen], font, (x, y), style)
             seen += len(words)
         return Image.new("RGBA", size, (0, 0, 0, 0))
+
+    def clear_cache(self) -> None:
+        """Clears transient rendered subtitle ink cache (PRB-5, EPIC-016F)."""
+        self._cache.clear()

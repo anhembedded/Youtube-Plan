@@ -47,6 +47,10 @@ class PaddedLanczosSampler(ImageSampler):
             self._cache.popitem(last=False)
         return image
 
+    def clear_cache(self) -> None:
+        """Clears transient sampler cached images."""
+        self._cache.clear()
+
     @staticmethod
     def _flat(picture: Picture) -> Image.Image:
         if picture.image.mode == "RGB":

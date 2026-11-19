@@ -75,3 +75,7 @@ class Loupe(Overlay):
         draw.ellipse((rx - rr, ry - rr, rx + rr, ry + rr), outline=ring, width=max(2, round(4 * k)))
         draw.line([(rx, ry), centre], fill=ctx.theme.accent + (round(120 * a),), width=max(1, round(3 * k)))
         canvas.composite(layer)
+
+    def clear_cache(self) -> None:
+        """Clears transient sampler cache (PRB-5, EPIC-016F)."""
+        self._sampler.clear_cache()

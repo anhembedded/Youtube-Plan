@@ -78,3 +78,7 @@ class ObjectCaption(Overlay):
         a = self.amount(t)
         if a > 0:
             canvas.composite(self._ink(canvas.size, ctx), a)
+
+    def clear_cache(self) -> None:
+        """Clears transient caption ink cache (PRB-5, EPIC-016F)."""
+        self._cache.clear()

@@ -98,3 +98,7 @@ class DetailGrid(Overlay):
         text.composite_onto(tile)
         tile.putalpha(tile.getchannel("A").point(lambda v: round(v * a)))
         layer.alpha_composite(tile, (x0, y0))
+
+    def clear_cache(self) -> None:
+        """Clears transient sampler cache (PRB-5, EPIC-016F)."""
+        self._sampler.clear_cache()

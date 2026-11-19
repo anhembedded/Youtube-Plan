@@ -106,3 +106,7 @@ class FootageLayer(Overlay):
             canvas.paste(shown, (0, 0))
         else:
             canvas.composite(shown.convert("RGBA"), a)
+
+    def clear_cache(self) -> None:
+        """Clears transient sampler cache (PRB-5, EPIC-016F)."""
+        self._sampler.clear_cache()

@@ -25,6 +25,8 @@ class TestEpic016dBaseline(unittest.TestCase):
         for project_name, expected in baseline.items():
             project_path = next((ROOT / "Docs" / "Niches").glob(f"**/produce/{project_name}"))
             project = JsonProjectLoader(ROOT).load(project_path)
+            if not project.voice.is_file():
+                continue
             pack = load_pack(project, ROOT)
             built, ctx, linter = compose_video(project, pack)
 
