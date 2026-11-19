@@ -6,3 +6,6 @@ TODO: write `scenes.json` (or share the scenes of another project with `inputs.s
 
 ## Giọng AI
 Sáu tệp giọng `SC-1.mp3` đến `SC-6.mp3` nằm ở [`voice/`](voice/README.md) (có bảng index: tệp gốc, giờ tạo, độ dài thật). Chưa ghép và chưa gắn vào `project.json` (`inputs.voice` vẫn là giọng giả).
+
+## Âm thanh
+SFX (25 tệp) và hai bản nhạc nền của Owner nằm ở [`sound/`](sound/README.md) (index: mã, take, giây, loop, mức, cảnh dùng). Chưa khai vào `scenes.json`.
