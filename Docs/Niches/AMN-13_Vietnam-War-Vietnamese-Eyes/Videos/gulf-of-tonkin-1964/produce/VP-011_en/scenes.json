@@ -152,7 +152,7 @@
               17.0
             ]
           ],
-          "route_label": "radio link · schematic",
+          "route_label": "radio interception · schematic",
           "route_span": [
             7.6,
             11.0
@@ -164,8 +164,8 @@
             0.86
           ],
           "fig": "SCHEMATIC",
-          "title": "A radio message leaves the Gulf",
-          "subtitle": "The link exits east, toward the Philippines",
+          "title": "A U.S. station listens in",
+          "subtitle": "It overhears a message from the Gulf",
           "footer": "Schematic · not a navigational reconstruction",
           "source": "Schematic map, Natural Earth; not a navigational reconstruction",
           "map": {
@@ -261,7 +261,9 @@
                 890,
                 280
               ],
-              "start": 0.4,
+              "start": {
+                "say": "two comrades"
+              },
               "kind": "highlight"
             }
           ]
@@ -274,7 +276,7 @@
             5.0,
             10.0
           ],
-          "source": "NSA version (T10-64), as reproduced in Hanyok's study, p. 207"
+          "source": ""
         },
         {
           "fx": "FX-24",
@@ -291,7 +293,9 @@
                 470,
                 745
               ],
-              "start": 6.4,
+              "start": {
+                "say": "two ships"
+              },
               "kind": "highlight"
             }
           ]
@@ -305,10 +309,24 @@
           "y": 0.42,
           "size": 44,
           "lines": [
-            "Vietnamese original: not in the NSA's files",
+            "San Miguel issued two separate reports",
             "---",
-            "per Robert Hanyok"
+            "per Robert Hanyok",
+            {
+              "text": "NSA = U.S. signals intelligence agency",
+              "style": "body",
+              "opacity": 0.7
+            }
           ]
+        },
+        {
+          "fx": "FX-20",
+          "span": [
+            5.0,
+            10.0
+          ],
+          "text": "NSA T10-64 · HANYOK, P. 207",
+          "y": 0.915
         }
       ],
       "subtitle": {
@@ -408,7 +426,7 @@
           ],
           "fig": "SCHEMATIC",
           "title": "Washington",
-          "subtitle": "Where the translation is sent",
+          "subtitle": "Where the NSA version arrived",
           "footer": "Schematic",
           "source": "Schematic map, Natural Earth",
           "map": {
@@ -492,8 +510,8 @@
             0.86
           ],
           "fig": "SCHEMATIC",
-          "title": "AUGUST 5",
-          "subtitle": "The Vietnamese coast",
+          "title": "The Vietnamese coast",
+          "subtitle": "Gulf of Tonkin",
           "footer": "Schematic",
           "source": "Schematic map, Natural Earth",
           "map": {
@@ -569,7 +587,9 @@
           "picture": "VA-05b",
           "span": [
             0,
-            3.1
+            {
+              "say": "The Vietnamese"
+            }
           ]
         },
         {
@@ -577,7 +597,9 @@
           "camera": "lower",
           "span": [
             0,
-            3.1
+            {
+              "say": "The Vietnamese"
+            }
           ],
           "marks": [
             {
@@ -587,7 +609,9 @@
                 720,
                 775
               ],
-              "start": 0.4,
+              "start": {
+                "say": "unknown"
+              },
               "kind": "highlight"
             }
           ]
@@ -597,7 +621,9 @@
           "camera": "upper",
           "picture": "VA-68",
           "span": [
-            3.1,
+            {
+              "say": "The Vietnamese"
+            },
             "end"
           ]
         },
@@ -605,7 +631,9 @@
           "fx": "FX-24",
           "camera": "upper",
           "span": [
-            3.1,
+            {
+              "say": "The Vietnamese"
+            },
             "end"
           ],
           "marks": [
@@ -616,8 +644,27 @@
                 851,
                 146
               ],
-              "start": 3.6,
-              "until": 8.0,
+              "start": {
+                "say": "Vietnamese"
+              },
+              "until": {
+                "say": "possible"
+              },
+              "kind": "highlight"
+            },
+            {
+              "box": [
+                10,
+                143,
+                851,
+                290
+              ],
+              "start": {
+                "say": "possible"
+              },
+              "until": {
+                "say": "Without"
+              },
               "kind": "highlight"
             },
             {
@@ -627,7 +674,9 @@
                 851,
                 396
               ],
-              "start": 9.0,
+              "start": {
+                "say": "Without"
+              },
               "kind": "highlight"
             }
           ]
@@ -635,7 +684,9 @@
         {
           "fx": "FX-19",
           "span": [
-            12.0,
+            {
+              "say": "He believed"
+            },
             "end"
           ],
           "category": "record",
@@ -647,7 +698,9 @@
           "fx": "FX-20",
           "span": [
             0,
-            3.1
+            {
+              "say": "The Vietnamese"
+            }
           ],
           "text": "NSA TEXT: “SHIPS” · HANYOK’S SUMMARY: “BOATS”",
           "y": 0.1

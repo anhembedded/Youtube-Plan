@@ -5,7 +5,7 @@
 - **Ngách:** AMN-13 (Where They Stood: Vietnam War)
 - **Ngày lập:** 2026-11-19
 - **Cổng chất lượng:** `QG-7` (thẩm tra gói tiền kỳ trước 🔴 **HUMAN GATE 2**)
-- **Kết luận:** 🟡 **REVISE** (vòng 3, phản biện độc lập: còn 1 lỗi gốc chưa sửa thật và 3 Major mới, xem §6; vòng 2: 4 Major đã sửa hoặc đã kiểm, nhưng người sửa và người kiểm lại là cùng một phiên và `ERR-03` chờ Owner xác nhận; chưa trình HG-2)
+- **Kết luận:** 🟡 **REVISE** (vòng 4: các Major của vòng 3 đã sửa theo quyết định Owner, chờ thẩm tra lại, xem §7; vòng 3, phản biện độc lập: còn 1 lỗi gốc chưa sửa thật và 3 Major mới, xem §6; vòng 2: 4 Major đã sửa hoặc đã kiểm, nhưng người sửa và người kiểm lại là cùng một phiên và `ERR-03` chờ Owner xác nhận; chưa trình HG-2)
 - **Phạm vi và giới hạn của phiên này:** đọc `03`, `04`, `05`, `05b`, `06`, `06b`, `Facts.md` (F-10, F-17, F-24, F-29, F-39 đến F-41), `Image-Rights-List.md`, `Sources.md` (SRC-421), `owner_review/level_6.md`; xem 4 khung xem trước (S01, S07, S09, S12). Chạy `storyboard_html.py --format short --lang en`: 13 shot, 0 tệp thiếu; `check_narration.py`: 2 dòng REVIEW (xem §1 vai 2); `strip_voice_tags.py --check`: 0 tag; `check_docs.py`: OK. **Chưa xem được** bản dựng có tiếng (chưa có giọng, chưa có `.mp4`), nên chuỗi *Voice → Timing* chưa kiểm được. **Chưa mở lại** tệp PDF Hanyok: các câu trích dựa vào bảng kiểm từng chữ của kịch bản §3, `Facts.md` và chữ đọc được trên khung S11/S12. Phiên này không viết kịch bản hay storyboard, nên đứng ngoài tác phẩm.
 
 ---
@@ -123,3 +123,25 @@ Một phiên mới, không đọc kết luận của báo cáo này, đối chi�
 | `ERR-23` | Minor | B06 | "Both readings remain" trung lập, trong khi Hanyok đặt trọng tâm vào việc của các nhà phân tích NSA: lựa chọn biên tập Owner cần biết | Owner biết |
 
 **Kết luận:** `ERR-01`, `15`, `16`, `17` chặn QG-7. Tiếp theo: Owner duyệt hướng sửa lời, rồi sửa Tầng 5 và 6, dựng lại khung, thẩm tra lại.
+
+---
+
+## 7. Vòng 4: sửa theo quyết định của Owner (2026-11-19)
+
+Owner quyết (chat): 1 sửa B05; 2 đổi thẻ S08 theo câu; 3 xác nhận D-148. Chưa thẩm tra lại độc lập (người sửa là phiên này).
+
+| Mã | Xử lý | Trạng thái |
+| :---: | :--- | :---: |
+| `ERR-01` | B05 câu 2: "The Vietnamese original and **another** possible station translation are not in the NSA’s files"; trang xem duyệt tô từng đoạn đúng nhịp: bản gốc (`cannot be located`), bản dịch T162-64 (`numbered T162-64…cannot be found`), rồi `conjecture`, theo lời đọc (`at: say`) | 🟢 Đã sửa, chờ thẩm tra lại |
+| `ERR-15` | Thẻ S08 theo câu thứ ba: `San Miguel issued two separate reports` / `per Robert Hanyok` / `NSA = U.S. signals intelligence agency`; thẻ "Vietnamese original" bỏ (việc đó chỉ nói ở B05) | 🟢 Đã sửa, chờ thẩm tra lại |
+| `ERR-16` | S04: tiêu đề `A U.S. station listens in`, phụ đề `It overhears a message from the Gulf`, chú giải `radio interception · schematic` | 🟢 Đã sửa, chờ thẩm tra lại |
+| `ERR-17` | [D-148](../../../../../Decisions/D-148_amn13-hanyok-pages-us-government-work.md) do Owner xác nhận; bỏ chữ "đã xác minh" thừa, nêu hai trích dẫn bên thứ ba ở tr. 208 (Moïse, Johnson) và việc D-113 đòi hai nguồn | 🟢 Đã xử lý (Owner nhận rủi ro) |
+| `ERR-04` | Nhãn S07 chuyển xuống dưới trang (`NSA T10-64 · Hanyok, p. 207`), không đè chữ; nhãn S08 cũ hết cùng thẻ mới | 🟢 Đã sửa |
+| `ERR-12` | `05b` đã cập nhật (149 từ; B05 ≈139 WPM, B03 ≈124 WPM) | 🟢 Đã sửa |
+| `ERR-13` | Khung S04, S05, S07, S08, S09, S10, S11a, S11b, S12 dựng lại | 🟢 Đã sửa |
+| `ERR-18`, `20` | Nhấn chữ và đổi khung ở S05, S07, S11, S12 theo lời đọc (`at: say`) | 🟢 Đã sửa |
+| `ERR-10` | Nghỉ 0,5 giây vẫn chỉ là chỉ dẫn giọng (kịch bản, `05b`); đặt ở bước giọng | ⚪ Chờ giọng |
+| `ERR-19`, `21` đến `23` | Đo thời lượng khi có giọng; Owner biết các lựa chọn biên tập (B03 "may", B04 "next day", B06 trung lập) | ⚪ Chờ giọng, Owner biết |
+| mới | S09: bỏ khẳng định "Where the translation is sent" (nay `Where the NSA version arrived`); S10: bỏ `AUGUST 5` hiện hai lần (tiêu đề bản đồ nay `The Vietnamese coast`) | 🟢 Đã sửa |
+
+Còn mở trước HG-2: thẩm tra lại độc lập `ERR-01`, `04`, `15`, `16` và các khung mới; đo nhịp với giọng AI.

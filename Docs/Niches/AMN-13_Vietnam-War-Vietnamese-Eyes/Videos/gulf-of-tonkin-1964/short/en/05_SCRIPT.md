@@ -6,7 +6,7 @@
 - **Niche:** AMN-13 (Where They Stood: Vietnam War)
 - **Date:** 2026-11-19; draft 0.3 after the independent review (QG-7, defects ERR-01, 02, 07, 08, 10, 12 in [`../07_REVIEW_REPORT.md`](../07_REVIEW_REPORT.md)); draft 0.2 followed the owner's Layer 5 review the same day
 - **Quality Gate:** `QG-5`
-- **Status:** 🟢 Draft 0.3 approved by the owner (*"ok duyệt"*, chat, 2026-11-19), including the five narration lines changed from draft 0.2 (B02 sentence 1, B03 sentences 1 and 2, B05 sentences 1 and 2) and the 0.5 s pause in B04. Draft 0.2 was approved at Layer 5 (*"Duyệt Tầng 5"*, chat, 2026-11-19). Still open: read aloud and voice test (148 words, estimate 66 to 71 seconds)
+- **Status:** 🟢 Draft 0.3 approved by the owner (*"ok duyệt"*, chat, 2026-11-19), including the five narration lines changed from draft 0.2 (B02 sentence 1, B03 sentences 1 and 2, B05 sentences 1 and 2) and the 0.5 s pause in B04. Draft 0.2 was approved at Layer 5 (*"Duyệt Tầng 5"*, chat, 2026-11-19). Still open: read aloud and voice test (149 words, estimate 66 to 71 seconds)
 - **Inputs:** [`03_DIRECTOR_BLUEPRINT.md`](../03_DIRECTOR_BLUEPRINT.md), [`04_STORY_ARCHITECTURE.md`](../04_STORY_ARCHITECTURE.md) (approved by the owner, 2026-11-19), facts [F-39 to F-41](../../Facts.md) (Hanyok, read in full 2026-11-19)
 - **Title:** working title changed from "Two Translations, One Message" to **"Two Readings, One Report"**. Reason (Hanyok): San Miguel issued two separate reports, and the NSA translation that reached Washington probably merged them into one; so there is not one message in two translations, but one report with two readings of one phrase. The owner chooses the final title at the publish step.
 
@@ -22,9 +22,9 @@ Draft 0.1 was reviewed by the owner on 2026-11-19; this draft 0.2 applies the re
 | B02 | 12 s | 19 | 95 | 9 |
 | B03 | 16 s | 29 | 109 (about 124 after the 2 s of planned silence set by the owner) | 12 |
 | B04 | 13 s | 29 | 134 | 11 |
-| B05 | 19 s | 43 | 136 | 15 |
+| B05 | 19 s | 44 | 139 | 15 |
 | B06 | 6 s | 13 | 130 | 13 |
-| **Total** | **73 s** | **148** | | **16** |
+| **Total** | **73 s** | **149** | | **16** |
 
 - **Windows are a trial schedule.** Layer 4 keeps 70 seconds as the target and 75 as the maximum; the trial windows add 2 seconds to B01 and B05 (draft 0.1 needed 150 WPM in B01). Check (2026-11-19): at 140 WPM with 0.3 s pauses the narration of B05 needs about 18.5 seconds, 0.5 seconds more than its window; decision (2026-11-19, the owner delegated it: "bạn tự quyết đi"): the window grows by 1 second, B05 is 19 seconds and the total 73 (the maximum stays 75), so no word of the narration is cut; the cut order in §5, item 4 stays for the voice test. The voice test decides.
 - **Estimated read time:** about 63 seconds at 140 WPM and about 68 seconds at 130 WPM, plus about 3 seconds of planned silence: 66 to 71 seconds, close to the 75-second maximum. **Estimate only; not timed with a voice.**
@@ -60,7 +60,7 @@ Draft 0.1 was reviewed by the owner on 2026-11-19; this draft 0.2 applies the re
 ### Twist
 
 #### Beat B03 (0:19 - 0:35) — Two Readings
-- **Visual Cue:** Two real pages, one after the other, each with its own source label. Page 1, `San Miguel report, quoted in Hanyok's study` (the block quote at the top of page 208, `VA-05b`, with "two comrades" highlighted). Page 2, `NSA version (T10-64), as reproduced in Hanyok's study, p. 207` (the NSA translation as reproduced in Hanyok's study, page 207, `VA-67`, with "two ships" highlighted; its declassification strike-throughs stay as they are). Then a blank card: `Vietnamese original: not in the NSA's files`.
+- **Visual Cue:** Two real pages, one after the other, each with its own source label. Page 1, `San Miguel report, quoted in Hanyok's study` (the block quote at the top of page 208, `VA-05b`, with "two comrades" highlighted). Page 2, `NSA T10-64 · Hanyok, p. 207` (on screen, below the page; in full: the NSA translation T10-64 as reproduced in Hanyok's study, p. 207) (the NSA translation as reproduced in Hanyok's study, page 207, `VA-67`, with "two ships" highlighted; its declassification strike-throughs stay as they are). Then a flat card for the third sentence: `San Miguel issued two separate reports` / `per Robert Hanyok` (QG-7 ERR-15; the missing original is now said only in B05).
 - **Audio Cue:** Teletype stops for one beat before card 2 (silence 2 seconds; the owner changed this from 1 to 1.5 seconds on 2026-11-19, after reviewing the storyboard), then a single metallic strike.
 - **Narration:**
   > The station’s report reads “two comrades.” [F-39]
@@ -84,7 +84,7 @@ Draft 0.1 was reviewed by the owner on 2026-11-19; this draft 0.2 applies the re
 - **Audio Cue:** Room tone only; one sustained cello note under the last sentence.
 - **Narration:**
   > How the word “comrades” changed is unknown. [F-41]
-  > The Vietnamese original and a possible station translation are not in the NSA’s files. [F-41]
+  > The Vietnamese original and another possible station translation are not in the NSA’s files. [F-41]
   > Without them, Hanyok wrote, we are left with conjecture. [F-41]
   > He believed the message likely referred to casualties from fighting two days earlier. [F-41]
 - **On-screen text:** the source card.
@@ -109,7 +109,7 @@ Draft 0.1 was reviewed by the owner on 2026-11-19; this draft 0.2 applies the re
 | B04 "weighing doubts"; "direct evidence" | Hanyok: the translation arrived "midway in the afternoon of 4 August just at the time that the administration was trying to resolve the doubts about the attack that Captain Herrick had reported", and was "leaped upon by administration officials, especially … McNamara, as direct evidence of the attack" | ✅ attributed to Hanyok |
 | B04 "The next day … strike" | F-17: Ticonderoga aircraft launched 1030G on 5 August and struck most North Vietnamese naval facilities | ✅ placed after the evidence sentence without "because" |
 | B05 "How the word comrades changed is unknown" | Hanyok: "How the translation changed from 'comrades' in the San Miguel version to 'boats' in the NSA version is unknown." | ✅ The narration avoids "ships" and "boats" on purpose: Hanyok's sentence (on screen, S11) says "boats", the NSA text (B03) says "ships"; S11 carries a small label with both (QG-7 ERR-02) |
-| B05 "The Vietnamese original and a possible station translation are not in the NSA's files" | Hanyok (p. 208, read on the real page): the "original, decrypted Vietnamese language version … cannot be located in the NSA Archives"; "a possible original translation of the entire message (or part of it), numbered T162-64 and issued by the Navy site at San Miguel, cannot be found" in that site's 1964 translations | ✅ "possible" kept; this is a different document from the report quoted in B01 and B03, which survives (ERR-01) |
+| B05 "The Vietnamese original and another possible station translation are not in the NSA's files" | Hanyok (p. 208, read on the real page): the "original, decrypted Vietnamese language version … cannot be located in the NSA Archives"; "a possible original translation of the entire message (or part of it), numbered T162-64 and issued by the Navy site at San Miguel, cannot be found" in that site's 1964 translations | ✅ "possible" kept; this is a different document from the report quoted in B01 and B03, which survives (ERR-01) |
 | B05 "conjecture" | Hanyok: "Without either document, we are left with the conjecture of what Vietnamese words were seen" | ✅ |
 | B05 "likely referred to casualties from fighting two days earlier" | Hanyok: the claims are "in line with their later claims from the action on 2 August" and "the loss of two comrades probably refers to the casualties suffered by T-336 from the same day's fighting"; the boat is not named in the script | ✅ "probably" kept as "likely" |
 | B06 | Follows from B05 | ✅ |
@@ -123,7 +123,7 @@ Draft 0.1 was reviewed by the owner on 2026-11-19; this draft 0.2 applies the re
 
 ### 4.2 Evidence (owner's review criteria, added 2026-11-19)
 - [x] Every factual sentence is coded [F-n] **and** was checked word by word against the source (§3). Coding alone is not treated as verification.
-- [x] Source Representation: every picture says what it is. B01 is the station's English text as quoted by Hanyok (not a Vietnamese original); B03 shows two real pages of Hanyok's study (207 and 208), not a graphic; B05 is the real page 208. Where the original does not exist, the video says so (B03 blank card, B05 narration).
+- [x] Source Representation: every picture says what it is. B01 is the station's English text as quoted by Hanyok (not a Vietnamese original); B03 shows two real pages of Hanyok's study (207 and 208), not a graphic; B05 is the real page 208. Where the original does not exist, the video says so (B05 narration).
 - [x] No sentence says "mistranslated", "one word changed history", or that the report caused the air strikes; B04 attributes the "direct evidence" reading to Hanyok.
 - [x] The three things are not merged: the Vietnamese original (missing), the San Miguel report (the quoted text), the NSA version that reached Washington.
 
