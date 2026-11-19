@@ -30,21 +30,21 @@
 ## 1. YouTube Shorts (`YouTube Studio > Create > Upload videos`)
 
 ### 1.1. Title (≤ 60 ký tự, căn cứ `AX-1` & `AX-7`, copy-paste)
-- **Phương án 1 (Nghịch lý & Chấn động — Story Gap đỉnh cao):**
+- **Phương án 1 (Nghịch lý dối trá + Từ khóa Chiến tranh VN):**
 ```text
-The Declassified Cable That Fabricated a War
+The Declassified Lie That Started the Vietnam War
 ```
-- **Phương án 2 (Cái sảy nảy cái ung — Chi tiết siêu nhỏ thành đại chiến):**
+- **Phương án 2 (Đòn tấn công ảo ảnh + Sự kiện Vịnh Bắc Bộ 1964):**
 ```text
-Two Words That Dragged America Into Vietnam
+The Attack That Never Happened: Gulf of Tonkin 1964
 ```
-- **Phương án 3 (Sự thật giải mật — Đối đầu cỗ máy chiến tranh):**
+- **Phương án 3 (Cái sảy nảy cái ung + Kéo nước Mỹ vào cuộc chiến):**
 ```text
-They Went to War Over an Attack That Never Happened
+Two Words That Dragged America Into Vietnam (Tonkin 1964)
 ```
-- **Phương án 4 (Bản dịch giấu kín 40 năm):**
+- **Phương án 4 (Bản dịch 9 chữ thêu dệt nên cuộc chiến):**
 ```text
-The 9-Word Translation America Tried to Hide
+The 9 Words That Fabricated the Vietnam War: Tonkin 1964
 ```
 
 ### 1.2. YouTube Description (Khối minh bạch `D-033` & nguồn `AX-8`, copy-paste)

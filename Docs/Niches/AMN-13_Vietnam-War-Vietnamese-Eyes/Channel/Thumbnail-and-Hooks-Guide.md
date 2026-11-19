@@ -9,6 +9,19 @@ Tài liệu chuẩn hóa hệ thống hình ảnh đại diện (Thumbnail / Cov
 > [!IMPORTANT]
 > **Quy luật "Story Gap" của YouTube:** Khán giả không nhấp vào video để đọc một dòng tóm tắt thông tin trung lập (như *"Sự kiện Vịnh Bắc Bộ 1964"* hay *"Hai bản đọc, một báo cáo"*). Họ nhấp vào vì có một **Khoảng trống nhận thức (Curiosity Gap)** hoặc một **Nghịch lý chấn động** giữa những gì họ từng biết và sự thật vừa được phơi bày.
 
+### 1.1. Quy tắc Vàng: Cân bằng giữa Hook Tò mò & Điểm neo Bối cảnh (Context Anchor)
+
+> [!IMPORTANT]
+> **Nếu Thumbnail hoặc Tiêu đề chỉ có chữ giật gân (như "IT NEVER HAPPENED" hay "THE FATAL LIE") mà thiếu mất Từ khóa Bối cảnh ("VIETNAM WAR", "GULF OF TONKIN 1964"):**
+> Khán giả lướt qua trang chủ sẽ không nhận diện được đề tài lịch sử, dễ tưởng là một sự kiện hư cấu hoặc chiến tranh Trung Đông/Thế chiến 2.
+> 
+> **Công thức chuẩn quốc tế (Context Anchor + Curiosity Gap):**
+> 1. **Trên Thumbnail:** Bắt buộc có **Huy hiệu Bối cảnh (Context Badge)** nhỏ, sắc sảo ở góc trên: `GULF OF TONKIN · 1964` hoặc `VIETNAM WAR ARCHIVES` (viền chỉ đồng cổ `Battlefield Bronze`), đi kèm văn bản công điện đánh máy rõ tiêu đề `REPORT: GULF OF TONKIN · AUGUST 1964`.
+> 2. **Trên Tiêu đề (Title):** Phải lồng ghép trực tiếp các từ khóa chủ lực `Vietnam War` hoặc `Gulf of Tonkin 1964` vào sau câu Hook:
+>    - `The Declassified Lie That Started the Vietnam War`
+>    - `The Attack That Never Happened: Gulf of Tonkin 1964`
+>    - `Two Words That Dragged America Into Vietnam (Tonkin 1964)`
+
 ### Ma trận 4 Công thức Hook Thực chiến cho Kênh Tài liệu Chiến tranh
 
 | Công thức | Tâm lý kích hoạt | Ví dụ Tiêu đề (Title) | Chữ trên Thumbnail (Text) |
