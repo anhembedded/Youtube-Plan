@@ -41,22 +41,22 @@
 
 ### 3b. Danh sách âm thanh cần tạo: prompt và thời lượng (để Owner tạo SFX và BGM)
 
-Thư viện `Docs/Resources/Audio/` **đã có** các tệp ở cột "Tệp có sẵn" (SFX và BGM), nên chỉ cần tạo mới nếu muốn thay bản có sẵn. Prompt viết bằng tiếng Anh, dùng được cho công cụ tạo hiệu ứng âm thanh hoặc nhạc (ví dụ ElevenLabs): không tiếng người, không nhạc có giai điệu, độ dài là độ dài cần tạo; mọi mức dB lấy ở §3.
+Cách làm giống bảng "Tiếng động mới cần tạo" của AMN-8 ([`Sound-Design.md`](../../../../../AMN-8_Museum-Object-Stories/Videos/southern-tour-scrolls-2026/Sound-Design.md) §2) và [D-100](../../../../../../Decisions/D-100_amn13-sound-self-made.md): dán nguyên prompt vào ElevenLabs (Sound Effects cho tiếng động, công cụ tạo nhạc cho BGM), đặt đúng số giây ở cột "Giây khi tạo", tạo 2 hoặc 3 bản, chọn bằng tai, đặt tên đúng mã vào `Docs/Resources/Audio/`. **Mọi tệp ở cột "Mã" đã có trong thư viện** ([SFX](../../../../../../Resources/Audio/SFX/README.md), [BGM](../../../../../../Resources/Audio/BGM/README.md), nơi cũng có bảng prompt gốc); chỉ tạo mới nếu muốn thay. Cột "Cần ở shot" là độ dài thực dùng trong Short (kit cắt từ bản dài hơn); mức dB lấy ở §3.
 
-| # | Âm thanh | Dùng ở | Tệp có sẵn | Thời lượng cần tạo | Prompt (EN) |
-| :---: | :--- | :--- | :--- | :---: | :--- |
-| 1 | Nhiễu vô tuyến | S01, S02, mờ ra ở S13 | `SFX-17_radio-static.mp3` | 8 s (lặp được) | Faint shortwave radio static, distant and thin, a steady low hiss with slight drift, 1960s receiver, no voices, no music |
-| 2 | Một nốt dây trầm | S01 | lấy từ `BGM-08_lonely-open.mp3` | 3 s | A single low double bass note, soft attack, slow decay, dark and lonely, no vibrato, no melody, no other instruments |
-| 3 | Máy điện báo | S01, S02, S04 | `SFX-27_teleprinter.mp3` | 5 s (ngắt quãng) | Old teleprinter typing in short irregular bursts of mechanical keys and a carriage return, close and dry, no voices |
-| 4 | Biển đêm | S03 | `SFX-09_night-sea.mp3` | 7 s (lặp được) | Open sea at night, a low slow swell and water movement, very distant, no ship engine, no voices, no music |
-| 5 | Gió xa | S03 | `SFX-24_wind-deck.mp3` | 7 s (lặp được) | Soft steady wind over an open sea deck at night, low and distant, no voices, no music |
-| 6 | Tiếng sonar | S04 | `SFX-16_sonar-ping.mp3` | 2 s (một lần) | One single clean submarine sonar ping with a long soft reverb tail, no other sound |
-| 7 | Nền phòng im lặng | S05, S06, S11 | `SFX-25_room-tone-quiet.mp3` | 10 s (lặp được) | A very quiet room tone, almost silence, faint air and distant building hum, no voices, no music |
-| 8 | Tiếng đánh kim loại | S07 (một lần) | **chưa chọn**; ứng viên `SFX-08_singing-bowl.mp3`, `SFX-02_chime-spotlight.mp3`, `SFX-12_hit-low.mp3` | 2 s | One single dark metallic strike like a struck steel plate with a short resonant tail, low and heavy, no music, no reverb wash |
-| 9 | Tiếng chạm thẻ | S08 | `SFX-04_tick-card.mp3` | 0,5 s | One soft light tap of a paper card on a desk, dry, very short |
-| 10 | Nền BGM "phòng làm việc đêm" | S09 đến S10 (dưới giọng) | `BGM-10_office-night.mp3` | 13 s | Sparse low strings drone for a night office, slow and uneasy, no drums, no melody, no vocals, slowly fading out at the end |
-| 11 | Động cơ xa | S10 (chỉ câu cuối) | `SFX-26_carrier-engines-far.mp3` | 4 s | Very distant aircraft carrier flight deck engines, a muffled low rumble that grows slightly, no voices |
-| 12 | Nốt cello giữ dài | S12 (câu cuối) | lấy từ `BGM-11_reflective-end.mp3` (có thêm take2, take3) | 6 s | One sustained low cello note, slow bow, soft, reflective, long fade out, no vibrato, no melody, no other instruments |
+| # | Âm thanh | Mã | Khóa | Giây khi tạo | Cần ở shot | Dùng ở | Prompt (dán nguyên) |
+| :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
+| 1 | Nhiễu vô tuyến | `SFX-17` | `radio_static` | 15, vòng | 8 s | S01 đến S02, mờ ra ở S13 | `Faint shortwave radio static with occasional soft electronic crackle and very quiet intermittent tone bleeps, no voices, no music, loopable` |
+| 2 | Máy điện báo | `SFX-27` | `teleprinter` | 4 | 4 s (ngắt quãng, dùng nhiều lần) | S01, S02, S04 | `Old teleprinter machine clattering for a few seconds then a quiet carriage return, office room tone, no voices` |
+| 3 | Biển đêm | `SFX-09` | `night_sea` | 20, vòng | 7 s | S03 | `Heavy dark ocean swell at night with small fast boats, low steady engine rumble and wind, water slapping a hull, tense but restrained, loopable, no voices, no music, no explosions` |
+| 4 | Gió xa | `SFX-24` | `wind_deck` | 15, vòng | 7 s | S03 | `Steady cold sea wind across an open ship deck at night, low and continuous, no voices, no music, loopable` |
+| 5 | Tiếng sonar | `SFX-16` | `sonar_ping` | 2 | 2 s (một lần) | S04 | `Single soft underwater sonar ping with gentle decay, distant, naval ship ambience, no voices` |
+| 6 | Nền phòng im lặng | `SFX-25` | `room_tone_quiet` | 15, vòng | 10 s | S05, S06, S11, S13 (1 s cuối) | `Very quiet neutral room tone, almost silence with faint air movement, no voices, no hum, loopable` |
+| 7 | Tiếng đánh kim loại | **chưa chọn** (ứng viên `SFX-12` `hit_low`, `SFX-08`, `SFX-02`) | `metal_strike` (mới) | 2 | 2 s (một lần) | S07 | Mới: `One single dark metallic strike like a struck steel plate with a short resonant tail, low and heavy, no music, no reverb wash, no voices` · hoặc ứng viên có sẵn `SFX-12`: `Single deep low sub-bass impact with short natural decay, cinematic documentary punctuation, not an explosion, no debris, no distortion` |
+| 8 | Tiếng chạm thẻ | `SFX-04` | `tick` | (có sẵn, prompt gốc chưa ghi) | 0,5 s | S08 | Mới nếu cần tạo lại: `One soft light tap of a paper card on a desk, dry, very short, no voices` |
+| 9 | Động cơ xa | `SFX-26` | `carrier_engines_far` | 8 | 4 s (câu cuối) | S10 | `Distant aircraft engines starting up one after another on an aircraft carrier deck, far away across water, no voices, no explosions` |
+| 10 | Nốt dây trầm mở đầu | `BGM-08` (lấy 3 s đầu) | `lonely_open` | 30, nối vòng | 3 s | S01 | `A quiet, lonely and restrained cinematic documentary score. Very sparse soft piano notes over a low warm string pad, slow tempo, lots of space between notes, melancholic but not sentimental, no drums, no brass, no choir, no vocals, no melody that dominates, loopable` |
+| 11 | Nền "phòng làm việc đêm" | `BGM-10` | `office_night` | 30, nối vòng | 13 s (phủ S09, S10, mờ ra) | S09 đến S10, dưới giọng | `A very quiet ambient underscore for a government office at night. Barely audible low pulse and soft sustained pad, no melody, no drums, no vocals, slow and neutral, loopable` |
+| 12 | Nốt cello kết | `BGM-11` (có thêm take2, take3) | `reflective_end` | 30, nối vòng | 6 s (câu cuối) | S12 | `A reflective, unresolved documentary ending score. Soft solo piano and warm cello, slow, gentle, open-ended, no final resolution, no drums, no brass, no vocals, subtle and neutral, not patriotic` |
 
 **BGM ở đâu?** Theo Audio Cue của kịch bản, Short này **không có nhạc nền liên tục**: nhạc chỉ xuất hiện ở ba chỗ ngắn (mục 2: một nốt dây ở S01; mục 10: nền dây dưới giọng ở S09 và S10, 13 giây; mục 12: một nốt cello ở S12). Ba tệp nguồn `BGM-08`, `BGM-10`, `BGM-11` đã có trong `Docs/Resources/Audio/BGM/`, mỗi tệp 30 giây. Muốn một lớp nhạc nền chạy suốt 73 giây thì nói, tôi bổ sung vào kịch bản trước rồi mới thêm prompt.
 
