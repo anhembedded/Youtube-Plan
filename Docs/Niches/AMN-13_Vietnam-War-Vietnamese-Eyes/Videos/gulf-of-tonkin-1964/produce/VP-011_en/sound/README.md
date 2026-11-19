@@ -42,3 +42,6 @@
 | [`BGM-16_quiet-bed_takeB.mp3`](bgm/BGM-16_quiet-bed_takeB.mp3) | `BGM-16` `quiet_bed` (chưa đăng ký thư viện) | B | 120.0 | có (prompt `loopable`) | 73 s | −28 dB dưới giọng | cả Short (phương án nền suốt, **chưa duyệt**, xem 06b §3b mục 13) | `Quiet_Files_2026-11-19T145022.mp3` | 2829 |
 
 **Ghi chú:** hai tệp nhạc đều 120 giây (dài hơn 73 giây cần: cắt và mờ ra ở cuối); tên gốc `Silent Inquiry` và `Quiet Files` là hai bản của cùng một prompt (gán take A, B theo thứ tự liệt kê, chưa nghe). Việc chưa làm: Owner nghe chọn take; đăng ký `SFX-49` và `BGM-16` vào README thư viện nếu giữ; khai `sfx` và `music` trong `scenes.json` theo mức ở 06b §3.
+
+## Nhạc nền mới để so sánh (BGM-17)
+[`bgm/BGM-17_unanswered-archive-to-wistful-lanterns.mp3`](bgm/BGM-17_unanswered-archive-to-wistful-lanterns.mp3) (88 giây): `BGM-13` (0 đến 23 giây, lặp ba lần, chuyển chéo 2 giây, làm đều âm lượng) nối chuyển chéo sang 18,7 giây cuối của `BGM-14` từ khoảng 69 giây, tự tắt dần ở cuối. Dùng làm nhạc nền duy nhất (`inputs.music`, `music_below_db` 14) ở bản B để so với bản A (nhạc cũ: `BGM-10` ở S09–S10, nốt `BGM-08`, `BGM-11` kết). Cấu hình bản B chưa commit vào `scenes.json`.
