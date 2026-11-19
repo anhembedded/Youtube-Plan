@@ -5,7 +5,7 @@
 - **Ngách:** AMN-13 (Where They Stood: Vietnam War)
 - **Ngày lập:** 2026-11-19
 - **Cổng chất lượng:** `QG-7` (thẩm tra gói tiền kỳ trước 🔴 **HUMAN GATE 2**)
-- **Kết luận:** 🟡 **REVISE** (vòng 6: N1, N2, N3, N6, N7 đã sửa, N4 và N5 chuyển "chờ giọng", xem §9; vòng 5, phản biện độc lập thứ ba: 0 Critical, 7 Major mới N1 đến N7, xem §8; vòng 4: các Major của vòng 3 đã sửa theo quyết định Owner, chờ thẩm tra lại, xem §7; vòng 3, phản biện độc lập: còn 1 lỗi gốc chưa sửa thật và 3 Major mới, xem §6; vòng 2: 4 Major đã sửa hoặc đã kiểm, nhưng người sửa và người kiểm lại là cùng một phiên và `ERR-03` chờ Owner xác nhận; chưa trình HG-2)
+- **Kết luận:** 🟢 **PASS có điều kiện, trình HG-2 theo lệnh Owner (2026-11-19, §10)**; trước đó 🟡 REVISE (vòng 6: N1, N2, N3, N6, N7 đã sửa, N4 và N5 chuyển "chờ giọng", xem §9; vòng 5, phản biện độc lập thứ ba: 0 Critical, 7 Major mới N1 đến N7, xem §8; vòng 4: các Major của vòng 3 đã sửa theo quyết định Owner, chờ thẩm tra lại, xem §7; vòng 3, phản biện độc lập: còn 1 lỗi gốc chưa sửa thật và 3 Major mới, xem §6; vòng 2: 4 Major đã sửa hoặc đã kiểm, nhưng người sửa và người kiểm lại là cùng một phiên và `ERR-03` chờ Owner xác nhận; chưa trình HG-2)
 - **Phạm vi và giới hạn của phiên này:** đọc `03`, `04`, `05`, `05b`, `06`, `06b`, `Facts.md` (F-10, F-17, F-24, F-29, F-39 đến F-41), `Image-Rights-List.md`, `Sources.md` (SRC-421), `owner_review/level_6.md`; xem 4 khung xem trước (S01, S07, S09, S12). Chạy `storyboard_html.py --format short --lang en`: 13 shot, 0 tệp thiếu; `check_narration.py`: 2 dòng REVIEW (xem §1 vai 2); `strip_voice_tags.py --check`: 0 tag; `check_docs.py`: OK. **Chưa xem được** bản dựng có tiếng (chưa có giọng, chưa có `.mp4`), nên chuỗi *Voice → Timing* chưa kiểm được. **Chưa mở lại** tệp PDF Hanyok: các câu trích dựa vào bảng kiểm từng chữ của kịch bản §3, `Facts.md` và chữ đọc được trên khung S11/S12. Phiên này không viết kịch bản hay storyboard, nên đứng ngoài tác phẩm.
 
 ---
@@ -187,3 +187,17 @@ Phiên mới đối chiếu PDF Hanyok (tr. 207 đến 211), `scenes.json`, 13 k
 Còn mở: thẩm tra lại độc lập các khung mới; N8 đến N13 (Minor, một số cần Owner); giọng AI và đo nhịp.
 
 **Quy tắc mới thứ hai (Owner, 2026-11-19):** storyboard để duyệt ý tưởng, hình có thể tạo lại toàn bộ khi dựng, nên Tầng 7 không ghi lỗi hay đòi sửa phần hoàn thiện kỹ thuật. Theo quy tắc này các mục sau của §6 đến §9 là **việc của lúc dựng (Tầng 8)**, không chặn QG-7: `ERR-05` (vị trí nhãn và phụ đề), `ERR-09`, `ERR-13` (khung cũ, mép cắt), `N2` (tọa độ ô tô sáng), `N3` (phụ đề đè chữ), `N7` (khung cũ trên trang xem duyệt), `N9` (vị trí chữ `SCHEMATIC`). Giữ ở mức ý tưởng: `ERR-01`, `15`, `16` (nói gì, hình ngụ ý gì), `ERR-17`, `N6` (quyền), `N8` (chú thích bản đồ), `N10` đến `N13`.
+
+---
+
+## 10. Quyết định của Owner và gói trình HG-2 (2026-11-19)
+
+**Owner quyết (chat):** giữ tên "Two Readings, One Report"; bản đồ được phép mô phỏng hết (địa hình và đường đồng mức minh họa, nhãn `Schematic`); câu đặt người Việt vào cảnh (PB-20) như hiện tại là đủ; xác nhận gói ElevenLabs và giọng Chuck Miller; trình HG-2.
+
+**Điều kiện của PASS (nói thẳng):** theo quy trình, QG-7 chỉ PASS khi mọi Major đã sửa **và được thẩm tra lại độc lập**. `ERR-01`, `15`, `16` đã sửa nhưng chưa có lượt thẩm tra độc lập sau bản sửa cuối; Owner chọn đi tiếp, tức chấp nhận rủi ro đó và các mục "chờ dựng" và "chờ giọng". Không có lỗi Critical.
+
+**Gói trình HG-2** (Owner ký trong `TRACKING.md`, không phải trong báo cáo này):
+- Kịch bản bản 0.3 (đã duyệt), kế hoạch giọng `05b`, storyboard 3.1 và trang xem duyệt `06_VISUAL_STORYBOARD_review.html`, thiết kế âm thanh `06b`, báo cáo này.
+- Quyết định: [D-148](../../../../../Decisions/D-148_amn13-hanyok-pages-us-government-work.md) (ba trang Hanyok; Owner đã xác nhận).
+- Việc để lúc dựng và có giọng: nhịp và thời lượng (B03 đến B06, tổng ≤ 75 giây), phụ đề và nhãn trong vùng an toàn, khung chốt dựng lại, tô chữ theo lời, nghỉ 0,5 giây ở B04, thử giọng B01 và B03 trước, nguồn thứ hai cho D-148 nếu có.
+- **Owner ký HG-2:** ⚪ chưa ký.
