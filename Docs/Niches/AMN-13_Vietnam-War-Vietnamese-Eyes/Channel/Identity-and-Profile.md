@@ -56,10 +56,13 @@ Kênh chuẩn bị sẵn 4 phương án thiết kế để Owner lựa chọn t�
   - *Chủ thể:* Chân dung nhân chứng lịch sử quan sát chiến trường với ánh mắt trầm tĩnh kiên định; viền vàng kim kép; đại diện hoàn hảo cho trục trải nghiệm con người.
 - **Phương án D (La bàn Hàng hải Tối giản — Phong cách Ấn phẩm Nghiên cứu):** [`Art/avatar-800x800-D-minimal-compass.jpg`](Art/avatar-800x800-D-minimal-compass.jpg)
   - *Chủ thể:* Biểu tượng la bàn 8 cánh tối giản thanh lịch, chữ lồng `WTS` trung tâm; không chi tiết bịa; mang cảm giác một viện nghiên cứu hoặc bảo tàng tài liệu lịch sử uy tín lâu dài (như IWM).
+- **Phương án E (Bóng người đứng nơi lịch sử — Silhouette "Where They Stood" — Độc đáo & Nghệ thuật):** [`Art/avatar-800x800-E-silhouette-where-they-stood.jpg`](Art/avatar-800x800-E-silhouette-where-they-stood.jpg)
+  - *Chủ thể:* Bóng đen (silhouette) một nhân chứng lịch sử đội mũ đứng trầm tĩnh trên boong tàu/cầu cảng nhìn ra chân trời xa xăm trên nền giấy ngà cổ kính (`#E2E1CF`), viền vàng đồng kép `Battlefield Bronze`.
+  - *Ý nghĩa biểu tượng:* Thể hiện chính xác 100% tinh thần tên kênh *"Where They Stood"* — Đứng tại nơi lịch sử đã diễn ra để chứng kiến và kể lại sự thật con người; tối giản, điện ảnh và độc nhất trên YouTube.
 
 ### 2.2. Ảnh bìa YouTube (Banner Image 2560×1440 px)
 
-Kênh lưu trữ 4 concept thiết kế độc lập, trong đó **Concept A** được chọn làm ảnh bìa chính thức:
+Kênh lưu trữ hệ thống 6 concept thiết kế độc lập, trong đó **Concept A** được chọn làm ảnh bìa chính thức:
 
 1. **Concept A (Khuyên dùng số 1 — The Human Record — Tệp chính thức):** [`Art/banner-2560x1440.jpg`](Art/banner-2560x1440.jpg) (bản sao lưu: [`Art/banner-concept-A-human-record.jpg`](Art/banner-concept-A-human-record.jpg))
    - *Phong cách:* Giấy ngà vi phim cổ kính (`#EBE7DE`) kết hợp mực than chì in biên tập (`#1C1917`), mang chất ấn phẩm tư liệu lâu đời của một viện bảo tàng lịch sử (tương tự Imperial War Museums).
@@ -70,11 +73,19 @@ Kênh lưu trữ 4 concept thiết kế độc lập, trong đó **Concept A** �
      - Tên kênh: **`Where They Stood`** (Source Serif 4 Semibold, trang trọng).
      - Khẩu hiệu: *"The Vietnam War, told through Vietnamese lives and perspectives."*
      - Dòng định danh: `HISTORICAL DOCUMENTARY · VIETNAM WAR`.
-2. **Concept B (The Historical Archive — Trang bìa hồ sơ giải mật):** [`Art/banner-concept-B-historical-archive.jpg`](Art/banner-concept-B-historical-archive.jpg)
+2. **Concept E (Nguyên mẫu Review Mockup — Người lính & Bản đồ Quân sự):** [`Art/banner-concept-E-review-mockup.jpg`](Art/banner-concept-E-review-mockup.jpg)
+   - *Phong cách:* Tái dựng chuẩn xác 100% theo bản phác thảo ý tưởng trong `Review.md`.
+   - *Bố cục:*
+     - Khung trái: Chân dung cận cảnh người lính Việt Nam với ánh mắt chiến trận bụi bặm.
+     - Khung phải: Tấm bản đồ quân sự nếp gấp cổ kẻ ô tọa độ tác chiến.
+     - Dải nhãn trung tâm: Nền giấy ngà viền chỉ mảnh, tên kênh *Where They Stood* và câu khẩu hiệu biên tập đầy đủ.
+3. **Concept F (Tactical Patrol & Secret Maps — Hành quân & Bản đồ mật):** [`Art/banner-concept-F-tactical-patrol-map.jpg`](Art/banner-concept-F-tactical-patrol-map.jpg)
+   - *Phong cách:* Hòa trộn điện ảnh giữa người lính tuần tra thực địa và bản đồ mật hành quân (`SECRET PATROL MAPS`), tạo chiều sâu không gian chiến trường rộng lớn.
+4. **Concept B (The Historical Archive — Trang bìa hồ sơ giải mật):** [`Art/banner-concept-B-historical-archive.jpg`](Art/banner-concept-B-historical-archive.jpg)
    - *Phong cách:* Bìa hồ sơ lưu trữ nghiên cứu học thuật trên nền xanh đen phiến đá, thẻ hồ sơ giấy ngà trung tâm, định vị phong cách bằng chứng lịch sử (evidence-based).
-3. **Concept C (The People and the Place — Con người & Không gian):** [`Art/banner-concept-C-people-and-place.jpg`](Art/banner-concept-C-people-and-place.jpg)
+5. **Concept C (The People and the Place — Con người & Không gian):** [`Art/banner-concept-C-people-and-place.jpg`](Art/banner-concept-C-people-and-place.jpg)
    - *Phong cách:* Đối chiếu trực quan giữa con người và bối cảnh chiến trường; khẩu hiệu: *"The Vietnam War, through Vietnamese eyes."*
-4. **Concept D (Weathered Military Brass — Đồng chiến trận nền tối vi phim):** [`Art/banner-military-brass.jpg`](Art/banner-military-brass.jpg)
+6. **Concept D (Weathered Military Brass — Đồng chiến trận nền tối vi phim):** [`Art/banner-military-brass.jpg`](Art/banner-military-brass.jpg)
    - *Phong cách:* Nền than vi phim đen sâu (`#0B0E13`), dập nổi vàng đồng, hai cánh là tàu phóng lôi lướt sóng và hải đồ tác chiến giải mật.
 - **Tệp xem trước vùng cắt đa thiết bị:** [`Art/preview-banner-safezone.jpg`](Art/preview-banner-safezone.jpg) (Mobile 1544 × 423 px, Desktop 2560 × 423 px, TV 2560 × 1440 px).
 
