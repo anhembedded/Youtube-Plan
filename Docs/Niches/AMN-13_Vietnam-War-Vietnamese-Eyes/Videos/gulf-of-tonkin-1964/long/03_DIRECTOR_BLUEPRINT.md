@@ -4,7 +4,7 @@
 - **Định dạng:** `long` (Bản dài 16:9, thời lượng 10–13 phút)
 - **Ngách:** `AMN-13` (Where They Stood: Vietnam War)
 - **Trục nội dung & Hệ thống kể chuyện ([D-142](../../../../../Decisions/D-142_amn13-two-content-axes-military-and-human-stories.md)):** **Trục 1 — Military History & Operations** · Áp dụng khung **A. Military Documentary Storytelling** ([`01_EDITORIAL_RULES.md` §2.A](../../../rules/01_EDITORIAL_RULES.md)) kết hợp góc nhìn con người thực địa
-- **Ngày lập:** 2026-11-19 (Chuẩn hóa theo [D-141](../../../../../Decisions/D-141_three-process-8-layer-documentary-system.md) và [D-142](../../../../../Decisions/D-142_amn13-two-content-axes-military-and-human-stories.md); bản thử nghiệm lời đọc thì hiện tại lưu tại [`../Alt_D099-moment-first.md`](../Alt_D099-moment-first.md))
+- **Ngày lập:** 2026-11-19 (Chuẩn hóa theo [D-141](../../../../../Decisions/D-141_three-process-8-layer-documentary-system.md) và [D-142](../../../../../Decisions/D-142_amn13-two-content-axes-military-and-human-stories.md); bản thử nghiệm lời đọc thì hiện tại lưu tại `../Alt_D099-moment-first.md` (tệp đã xóa 2026-11-19))
 - **Cổng chất lượng:** `QG-3` — 🔴 **HUMAN GATE 1 (Owner Review — Phim Tác chiến)**
 - **Trạng thái:** 🟢 Owner đã duyệt định hướng đạo diễn ([D-094](../../../../../Decisions/D-094_amn13-story-not-data-lecture.md), [D-095](../../../../../Decisions/D-095_amn13-story-begins-where-vietnamese-stood.md), [D-098](../../../../../Decisions/D-098_amn13-cinematic-historical-prose.md), [D-099](../../../../../Decisions/D-099_amn13-put-the-audience-in-the-moment.md))
 

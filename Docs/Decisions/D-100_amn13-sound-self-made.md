@@ -1,6 +1,6 @@
 # D-100 — AMN-13: âm thanh và nhạc nền do owner tự tạo (như D-039), không dùng Thư viện âm thanh YouTube
 
-**Scope:** AMN-13; video Vịnh Bắc Bộ 1964 và các video sau của ngách; [Storyboard-0.3.md](../Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/gulf-of-tonkin-1964/Storyboard-0.3.md)
+**Scope:** AMN-13; video Vịnh Bắc Bộ 1964 và các video sau của ngách; Storyboard-0.3.md (tệp đã xóa 2026-11-19)
 **Date:** 2026-11-15 (đổi lần một trong cùng ngày)
 **Status:** Accepted
 **Decided by:** The owner, chat 2026-11-15: lúc đầu *"bạn nên yêu cầu tui tạo thêm nhiều sound khác, bản có sẳn ko đủ đâu, ngoài ra con nhạc nền nữa, à, kênh này chỉ cho youtube, nên có thể dùng tài nguyên youtube"* (SRC-399); sau khi xem Storyboard 0.3 owner đổi: *"thui dùng sound tự tao, còn video thì phát triển đẻ vidkit có thể làm được đi."* (SRC-401). "Sound tự tạo" được hiểu là tiếng động và nhạc nền do owner tạo bằng công cụ tạo âm thanh như D-039 (ElevenLabs Sound Effects cho tiếng động, công cụ đã tạo `BGM-02` đến `BGM-07` cho nhạc).

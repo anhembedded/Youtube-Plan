@@ -18,7 +18,7 @@
   - Không có hiện tượng bịa đặt dữ kiện (Hallucination) hay gán ghép suy đoán chủ quan thành sự thật lịch sử.
   - Các mâu thuẫn giữa hai phía (số thương vong ngày 2/8, diễn biến đêm 4/8, số máy bay bị bắn hạ ngày 5/8) đều được trình bày minh bạch theo nguyên tắc đa lăng kính (Multi-perspective), trích dẫn cụ thể từng nguồn tài liệu: Báo *Nhân Dân*, Báo *Hải Quân Việt Nam*, hồi ức Đại tá Nguyễn Xuân Bột, cựu binh Đỗ Xuân Cát, đối chiếu với công trình giải mật của Robert Hanyok (NSA), Louis Giles (NSA), và Edwin Moïse.
 - **Điểm đã xử lý triệt để:**
-  - 40 điểm nghi vấn dữ kiện trong danh mục [Fix-List](../Fix-List_cho-sua-van.md) (V1 đến V40) và 15 điểm sai dữ kiện vòng 2 đã được viết lại chuẩn xác, gán nguồn trực tiếp thay vì cắt bỏ làm mất không khí lịch sử.
+  - 40 điểm nghi vấn dữ kiện trong danh mục Fix-List (tệp đã xóa 2026-11-19) (V1 đến V40) và 15 điểm sai dữ kiện vòng 2 đã được viết lại chuẩn xác, gán nguồn trực tiếp thay vì cắt bỏ làm mất không khí lịch sử.
 
 ### Vai 2: Nhà phê bình Tự sự & Cấu trúc (Narrative & Architecture Critic)
 - **Đánh giá tổng quan:**

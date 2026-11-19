@@ -30,5 +30,5 @@
 ## 4. Consequences
 - Pilot-Brief 0.6: thêm PB-22; PB-18 (nguồn lệch nói trong lời dẫn) đổi theo mục 3.5; PB-2 chỉ áp cho câu có trong lời dẫn.
 - [Niche.md](../Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Niche.md) 0.4: thêm dòng "Nguyên tắc viết kịch bản".
-- S-1 (Anh) 1.0 và bản Việt 0.6 viết thử theo nguyên tắc này (nay lưu ở [Alt_D099-moment-first.md](../Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/gulf-of-tonkin-1964/Alt_D099-moment-first.md)); **ngày 2026-11-15 owner chọn giữ bản của owner** (*"phục hồi lại đi, bản đó tốt rùi, tui chỉ k muốn bản sửa theo fact quá cứng thui"*): nguyên tắc vẫn là tiêu chí khi viết, bản hiện hành chưa theo hết; các chi tiết bị bỏ khỏi lời dẫn (Moïse, Pentagon nhắc ba phát cảnh cáo, số máy bay, Đà Nẵng...) vẫn ở bảng dữ kiện và dùng cho phần mô tả.
+- S-1 (Anh) 1.0 và bản Việt 0.6 viết thử theo nguyên tắc này (nay lưu ở Alt_D099-moment-first.md (tệp đã xóa 2026-11-19)); **ngày 2026-11-15 owner chọn giữ bản của owner** (*"phục hồi lại đi, bản đó tốt rùi, tui chỉ k muốn bản sửa theo fact quá cứng thui"*): nguyên tắc vẫn là tiêu chí khi viết, bản hiện hành chưa theo hết; các chi tiết bị bỏ khỏi lời dẫn (Moïse, Pentagon nhắc ba phát cảnh cáo, số máy bay, Đà Nẵng...) vẫn ở bảng dữ kiện và dùng cho phần mô tả.
 - Ảnh hưởng (mã): O4, AC5, R-28, R-34, A26.

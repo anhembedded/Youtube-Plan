@@ -2,7 +2,7 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 0.11 (2026-11-15): áp nhóm 2 đến 4 của rà soát vòng 2 (mục 8) · 0.10: nhóm 1, 15 chỗ sai dữ kiện · 0.9: viết lại các câu sai theo [Fix-List](../Fix-List_cho-sua-van.md) |
+| Version | 0.11 (2026-11-15): áp nhóm 2 đến 4 của rà soát vòng 2 (mục 8) · 0.10: nhóm 1, 15 chỗ sai dữ kiện · 0.9: viết lại các câu sai theo Fix-List (tệp đã xóa 2026-11-19) |
 | Status | **Owner duyệt** (2026-11-15, *"duyệt"*, sau khi đọc to cả hai bản); đã qua hai vòng rà soát bằng phiên riêng (vòng 2 áp đủ bốn nhóm); chưa nghe giọng thu; chưa phát hành |
 | Tests | A25, A26, A28 |
 | Brief | [Pilot-Brief](../Pilot-Brief.md) (bản 0.5); PB-12 (tên và dấu tiếng Việt), PB-20 (điểm nhìn Việt Nam), PB-21 (giọng văn) |
@@ -13,14 +13,14 @@
 | :--- | :--- |
 | Là gì | Bản làm lại bằng tiếng Việt của S-1 (không dịch từng câu): cùng sáu cảnh SC-1 đến SC-6, cùng dữ kiện F-nn, cùng mã hình VA-nn |
 | Người xem | Người Việt Nam; bản tiếng Anh cho khán giả Mỹ vẫn là bản chính (D-048); kênh riêng và nền tảng của bản này do owner quyết |
-| Độ dài | khoảng 3.900 âm tiết ≈ 14 phút 29 giây ở 4,5 âm tiết mỗi giây (đo 2026-11-15 trước khi viết lại các câu sai, chưa đo lại; chưa tính khoảng nghỉ), dài gấp 2,2 lần bản Anh; xem [Review-2026-11-15.md](../Review-2026-11-15.md) |
+| Độ dài | khoảng 3.900 âm tiết ≈ 14 phút 29 giây ở 4,5 âm tiết mỗi giây (đo 2026-11-15 trước khi viết lại các câu sai, chưa đo lại; chưa tính khoảng nghỉ), dài gấp 2,2 lần bản Anh; xem Review-2026-11-15.md (tệp đã xóa 2026-11-19) |
 | Giọng | Owner thu hoặc chọn; chưa chọn công cụ giọng AI (việc owner quyết) |
 
 ## 1. Dữ kiện
 Không thêm dữ kiện nào: mọi câu theo cùng mã F-nn của [Facts.md](../Facts.md) như bản tiếng Anh (F-01 đến F-38), cùng chỗ gán nguồn và chỗ hai phía lệch nhau. Nếu S-1 đổi thì làm lại cảnh tương ứng ở đây.
 
 ## 2. Cảnh
-Cùng sáu cảnh và cùng hình như [S-1](../S1_gulf-of-tonkin-script.md) và [Storyboard-0.2.jpg](../Storyboard-0.2.jpg): SC-1 ba tàu chạy suốt đêm và Sông Gianh; SC-2 ngày 2/8 theo lời Đại tá Bột rồi hồ sơ Mỹ; SC-3 đêm 4/8 ngoài khơi; SC-4 một quyết định ở Washington; SC-5 ngày 5/8 và Nghị quyết; SC-6 hai cách nhớ. Mã hình VA-nn giữ nguyên. Chữ trên hình dùng bản tiếng Việt ở mục 5.
+Cùng sáu cảnh và cùng hình như [S-1](../S1_gulf-of-tonkin-script.md) và Storyboard-0.2.jpg (tệp đã xóa 2026-11-19): SC-1 ba tàu chạy suốt đêm và Sông Gianh; SC-2 ngày 2/8 theo lời Đại tá Bột rồi hồ sơ Mỹ; SC-3 đêm 4/8 ngoài khơi; SC-4 một quyết định ở Washington; SC-5 ngày 5/8 và Nghị quyết; SC-6 hai cách nhớ. Mã hình VA-nn giữ nguyên. Chữ trên hình dùng bản tiếng Việt ở mục 5.
 
 ## 3a. Bảng tên riêng và thuật ngữ
 Quy tắc chọn: `adapt-video-vietnamese` (tên Việt giữ nguyên dấu; tên nước ngoài giữ chữ gốc trừ khi đã có dạng tiếng Việt quen dùng). Chưa tìm được quy định nhà nước về cách viết tên riêng nước ngoài (xem `vi-rules.md`); mọi lựa chọn dưới đây là quy ước kèm cơ sở, **chưa nghe giọng đọc**.
@@ -631,10 +631,10 @@ Vịnh Bắc Bộ là một trong những nơi mà khoảng cách giữa hai đi
 Thẻ nguồn: "Đại tá Nguyễn Xuân Bột, hồi tưởng năm 2024" (Báo Hải quân Việt Nam, theo QĐND), "Lời kể phía Việt Nam", "Hồ sơ Mỹ", "Nghiên cứu của NSA", "Các nguồn nói khác nhau", "Lời kể trên báo Việt Nam". Ngày trên hình: "2/8/1964", "4/8/1964", "5/8/1964". Chú thích ảnh: "Tàu Maddox, tháng 3/1964" (ảnh chụp trước trận); "Ảnh chụp từ tàu Maddox, 2/8/1964". Phim họp báo: "Họp báo ở Lầu Năm Góc, 5/8/1964". Mọi chữ trên hình dùng Be Vietnam Pro, đủ dấu, cỡ chữ không dưới 40 điểm.
 
 ## 7. Hình
-Giữ nguyên mã VA-nn và bảng gán hình của [S-1](../S1_gulf-of-tonkin-script.md) và [Storyboard-0.2.jpg](../Storyboard-0.2.jpg); nguồn và quyền ở [Image-Rights-List.md](../Image-Rights-List.md) (ảnh Việt có bản quyền, [D-097](../../../../../Decisions/D-097_amn13-vietnamese-images-risk-accepted.md)).
+Giữ nguyên mã VA-nn và bảng gán hình của [S-1](../S1_gulf-of-tonkin-script.md) và Storyboard-0.2.jpg (tệp đã xóa 2026-11-19); nguồn và quyền ở [Image-Rights-List.md](../Image-Rights-List.md) (ảnh Việt có bản quyền, [D-097](../../../../../Decisions/D-097_amn13-vietnamese-images-risk-accepted.md)).
 
 ## 8. Viết lại các câu sai theo Fix-List (2026-11-15)
-Owner: *"bạn sửa đi, viết lại câu văn đó cho đúng, chứ đừng xóa"*. Mỗi câu sai trong [Fix-List_cho-sua-van.md](../Fix-List_cho-sua-van.md) (V1 đến V40) được viết lại cho đúng nguồn, giữ nhịp và hình ảnh; không dòng nào bị cắt vì "không khí". Các hàng đã làm: V1 đến V12, V14 đến V16, V18 đến V30, V31 đến V40 (V13 và V17 chỉ để đối chiếu, giữ nguyên). Cách sửa chính:
+Owner: *"bạn sửa đi, viết lại câu văn đó cho đúng, chứ đừng xóa"*. Mỗi câu sai trong Fix-List_cho-sua-van.md (tệp đã xóa 2026-11-19) (V1 đến V40) được viết lại cho đúng nguồn, giữ nhịp và hình ảnh; không dòng nào bị cắt vì "không khí". Các hàng đã làm: V1 đến V12, V14 đến V16, V18 đến V30, V31 đến V40 (V13 và V17 chỉ để đối chiếu, giữ nguyên). Cách sửa chính:
 - **Gán nguồn thay vì xóa:** "theo lời kể của phía Việt Nam", "theo ông kể", "theo lời ông Bột", "theo Hanyok", "theo Louis Giles".
 - **Đổi chữ cho đúng nguồn, giữ hình ảnh:** "Đêm không trăng, có giông"; "Trên Maddox, không ai nhìn thấy đối phương"; radar chớp lên tách thành Maddox theo dõi từ xa và một chấm sáng của Turner Joy biến mất sau loạt đạn; điện của Herrick "để lại nhiều nghi ngờ, ngoại trừ vụ phục kích có vẻ có thật lúc đầu".
 - **Số và con số bịa:** "hàng triệu con người" thành "rất nhiều con người"; "hàng chục người lính" bỏ số; tốc độ máy bay bỏ số.
@@ -643,7 +643,7 @@ Owner: *"bạn sửa đi, viết lại câu văn đó cho đúng, chứ đừng 
 - **Hanyok, Giles (F-14, F-25):** theo đúng chữ của bản Anh.
 - **Moïse (F-21):** nêu điều ông sửa (có tàu phóng lôi ở Quảng Khê), bỏ "chuẩn mực".
 - **Cần nguồn thêm, đã viết tạm an toàn:** câu về niên biểu Lầu Năm Góc (V11) viết lại thành "ba phát cảnh cáo ấy không làm các tàu dừng lại" (đúng với Hanyok: các tàu vẫn đuổi theo); chữ "cố tình" của Giles (V27) đã bỏ cho tới khi đọc bản gốc.
-**Vòng 2 (2026-11-15), nhóm 1 của [Review-vong-2_2026-11-15.md](../Review-vong-2_2026-11-15.md):** owner nói *"Áp nhóm 1"*; 15 chỗ sai dữ kiện đã được viết lại, không xóa: câu mở có vế NSA nói đó là quan điểm của tác giả; Giles không phản bác kết luận của Hanyok; radar Maddox và Turner Joy tách theo tầm xa và cự ly gần; "không kể diễn biến một trận đánh nào"; thương vong tách theo từng nguồn; Herrick và thủy thủ gắn với Giles và năm 2005; ngư lôi bị ném xuống biển không kèm lý do; "lưỡi dao" tách khỏi lời ông Bột; Sharp, McNamara không còn "hài lòng"; dòng 442 nối với buồng lái; Moïse đăng đính chính; "những chiếc máy bay"; "Có những điều không còn tranh cãi". Câu "Các tàu Việt Nam vẫn tiếp tục áp sát" thay cho "ba phát cảnh cáo ấy không làm các tàu dừng lại" (niên biểu 3/8 chưa kiểm được). Chi tiết "vài vòng quét" đã bỏ vì chưa có nguồn đã lưu, thay bằng "một mục tiêu biến mất khỏi radar, kèm một cột khói đen" (SRC-389).
+**Vòng 2 (2026-11-15), nhóm 1 của Review-vong-2_2026-11-15.md (tệp đã xóa 2026-11-19):** owner nói *"Áp nhóm 1"*; 15 chỗ sai dữ kiện đã được viết lại, không xóa: câu mở có vế NSA nói đó là quan điểm của tác giả; Giles không phản bác kết luận của Hanyok; radar Maddox và Turner Joy tách theo tầm xa và cự ly gần; "không kể diễn biến một trận đánh nào"; thương vong tách theo từng nguồn; Herrick và thủy thủ gắn với Giles và năm 2005; ngư lôi bị ném xuống biển không kèm lý do; "lưỡi dao" tách khỏi lời ông Bột; Sharp, McNamara không còn "hài lòng"; dòng 442 nối với buồng lái; Moïse đăng đính chính; "những chiếc máy bay"; "Có những điều không còn tranh cãi". Câu "Các tàu Việt Nam vẫn tiếp tục áp sát" thay cho "ba phát cảnh cáo ấy không làm các tàu dừng lại" (niên biểu 3/8 chưa kiểm được). Chi tiết "vài vòng quét" đã bỏ vì chưa có nguồn đã lưu, thay bằng "một mục tiêu biến mất khỏi radar, kèm một cột khói đen" (SRC-389).
 **Vòng 2, nhóm 2 đến 4 (2026-11-15):** owner nói *"Áp nhóm 2-4"*. Đã viết lại, không xóa: (nhóm 2, mềm hóa) hồ sơ Mỹ ngày 2/8 gán "theo báo cáo của Maddox", "theo phi công"; "danh sách mục tiêu ngắn hơn"; "theo Hanyok" cho cuộc bàn của McNamara và Sharp; bản tin thứ hai tách khỏi bản ở Phú Bài; "hai con người" gắn với Johnson và Hanyok bác bỏ; bản niên biểu của NSA chỉ dùng một phần nhỏ các bản tin; McNamara "có lẽ phía Mỹ đã mắc"; "bỏ phiếu" thay cho "giơ tay"; "Chiến thắng trận đầu" trong bài báo chính thức; "trở thành một phần của lý do" thay cho "bước ngoặt mở đường". (Nhóm 3, nội tâm) bỏ "chưa thể biết", "không đủ thời gian bình tĩnh", "cảm giác của họ", "đám mây mùa hạ", "không phải điều họ quan tâm nhất", "sức ép"; "biển động" đêm 4/8 thành "có giông". (Nhóm 4, vấp tai) gộp các câu dài và các khuôn "Không phải... Không phải... Mà", thống nhất "trạm nghe tin" và "tàu tuần tra", bỏ trùng "hơn ba mươi năm".
 **Còn để nguyên (quyết định của owner, hoặc chưa kiểm được nguồn):** câu châm ngôn cuối (D-091 ghi rủi ro nhỏ); số lượng con số trong lời đọc (PB-17, giá trị thử 5); tên "Maddox" so với "Ma-đốc" (sửa khi thu giọng); dòng "Trong hồ sơ của Mỹ, không một con tàu nào được xác nhận vị trí" (chưa có nguồn riêng, cần kiểm); chữ số và dấu nháy thẳng.
 **Chưa đổi (không sai nguồn, owner giữ):** các dòng gợi hình (sóng đen đặc, nước tung trắng boong, "Tiếng báo động dồn dập", radar "xanh nhạt", câu châm ngôn cuối); chữ số trong lời đọc (đổi sang chữ khi thu giọng); dấu nháy thẳng.
@@ -654,6 +654,6 @@ Owner: *"bạn sửa đi, viết lại câu văn đó cho đúng, chứ đừng 
 ## 10. Rà soát
 | Vòng | Ống kính | Phiên | Bản | Kết quả |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | Dữ kiện và tên (A) | Phiên rà soát riêng (D-053), chạy 2026-11-15; không nghe được giọng | Việt 0.8, Anh 1.1 | 33 phát hiện, 1 chặn; sai hoặc không nguồn ở 25 mục (đã gom), xem [Review-2026-11-15.md](../Review-2026-11-15.md); chưa sửa |
+| 1 | Dữ kiện và tên (A) | Phiên rà soát riêng (D-053), chạy 2026-11-15; không nghe được giọng | Việt 0.8, Anh 1.1 | 33 phát hiện, 1 chặn; sai hoặc không nguồn ở 25 mục (đã gom), xem Review-2026-11-15.md (tệp đã xóa 2026-11-19); chưa sửa |
 | 1 | Người nghe và biên tập (B) | Phiên rà soát riêng (D-053), chạy 2026-11-15; không nghe được giọng | Việt 0.8, Anh 1.1 | 25 phát hiện, 2 chặn (SC-4 hai câu chuyện bản dịch; độ dài bản Việt 14 đến 17 phút); hai bản chưa đồng bộ (gấp 2,2 lần); chưa sửa |
 | Đọc to | Owner | Xong, duyệt 2026-11-15 (*"duyệt"*) | 0.11, Anh 1.4 | Owner đọc to cả hai bản (D-055) và duyệt không nêu thêm chỗ sửa; chưa có giờ đo thực tế |

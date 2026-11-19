@@ -40,7 +40,7 @@ Hai ảnh đã duyệt được lưu ở `images/`: `VA-01_NH-97908_Maddox-1964-
 Kịch bản 0.3 kể từ ba tàu và Đỗ Xuân Cát, nên hình phía Việt Nam là chỗ yếu nhất của video; phương án (a) là cách rẻ nhất để có hình thật mà không dính bản quyền.
 
 ## 2c. Hình đã dựng cho video khung ngang 1920×1080 (D-096)
-Tất cả nằm ở `images/`; bản đồ và màn hình tự vẽ, không dùng tư liệu bên thứ ba ngoài dữ liệu bờ biển và hai ảnh đã duyệt. Bảng phân cảnh: [Storyboard-0.1.jpg](Storyboard-0.1.jpg).
+Tất cả nằm ở `images/`; bản đồ và màn hình tự vẽ, không dùng tư liệu bên thứ ba ngoài dữ liệu bờ biển và hai ảnh đã duyệt. Bảng phân cảnh: Storyboard-0.1.jpg (tệp đã xóa 2026-11-19).
 | Mã | Tệp | Nội dung | Nguồn và ghi chú |
 | :--- | :--- | :--- | :--- |
 | VA-04a | `VA-04a_map-gulf-overview.jpg` | Bản đồ vịnh: Hòn Gai, Hòn Nẹ, Hòn Mê, Sông Gianh | Bờ biển Natural Earth (miền công cộng, D-022; không biên giới, không tên biển); tọa độ địa danh ở [SRC-393](../../Evidence/SRC-393.txt); Hòn Gai đặt ở trung tâm thành phố Hạ Long (xấp xỉ) |
@@ -80,7 +80,7 @@ VA-03 (Nghị quyết) nay là VA-22: không cần thẻ chữ thay thế. ### P
 Phim gốc 372 MB ở Internet Archive (mã 111-lc-48220), không đưa vào kho; tiếng và lời của buổi họp báo chưa nghe nên không dùng làm dữ kiện. Không có phim phạm vi công cộng nào của sự kiện trên biển ngày 2/8 và 4/8 trên Wikimedia Commons; phim phía Việt Nam (VTV, trên YouTube) chưa lấy: tải từ YouTube vi phạm điều khoản của YouTube (xem D-097).
 
 ## 2e. Gán vào cảnh
-Ảnh, tài liệu và phim nào dùng ở cảnh nào, lúc nào, cái nào chính và cái nào dự phòng: xem [Storyboard-0.2.jpg](Storyboard-0.2.jpg). Mặc định theo bảng; owner đổi bằng cách nói mã (ví dụ "SC-2 bỏ VA-32"). Hai điều mình chưa kiểm được: VA-32 và VA-33 ghi "ảnh tư liệu" ở trang gốc, mình chưa biết chính xác chúng chụp gì (có thể là tranh hay ảnh phục dựng), nên chỉ dùng chú thích theo trang gốc ("ảnh tư liệu, nguồn VOV"); VA-30 là sơ đồ của phía Việt có ghi giờ, chỉ hiện ngắn và không đọc giờ (F-03).
+Ảnh, tài liệu và phim nào dùng ở cảnh nào, lúc nào, cái nào chính và cái nào dự phòng: xem Storyboard-0.2.jpg (tệp đã xóa 2026-11-19). Mặc định theo bảng; owner đổi bằng cách nói mã (ví dụ "SC-2 bỏ VA-32"). Hai điều mình chưa kiểm được: VA-32 và VA-33 ghi "ảnh tư liệu" ở trang gốc, mình chưa biết chính xác chúng chụp gì (có thể là tranh hay ảnh phục dựng), nên chỉ dùng chú thích theo trang gốc ("ảnh tư liệu, nguồn VOV"); VA-30 là sơ đồ của phía Việt có ghi giờ, chỉ hiện ngắn và không đọc giờ (F-03).
 
 ## 3. Cách ghi kết quả
 Mỗi mục owner nói một trong: **duyệt** (kèm dòng điều kiện đọc được và ngày), **không dùng**, hoặc **dùng phương án mặc định**. Kết quả được ghi vào bảng 1, thêm dòng vào `Sources.md` (mã nguồn SRC-nn) rồi mới đưa mục vào kịch bản. Không dùng ảnh hay tài liệu nào cho tới khi có dòng "duyệt".

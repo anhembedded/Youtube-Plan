@@ -1,6 +1,6 @@
 # D-105 — vidkit: dấu nhịp trong kịch bản và lệnh `video-pacing` để đánh giá nhịp video dài
 
-**Scope:** `tools/vidkit/` (`audio`, `project`); [SPEC](../../tools/vidkit/docs/SPEC.md) VK-65; video Vịnh Bắc Bộ 1964 của AMN-13 ([Editing-Plan.md](../Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/gulf-of-tonkin-1964/Editing-Plan.md))
+**Scope:** `tools/vidkit/` (`audio`, `project`); [SPEC](../../tools/vidkit/docs/SPEC.md) VK-65; video Vịnh Bắc Bộ 1964 của AMN-13 (Editing-Plan.md (tệp đã xóa 2026-11-19))
 **Date:** 2026-11-15
 **Status:** Accepted
 **Decided by:** The owner, chat 2026-11-15: *"làm 1 và 2 đi, cái tui nói tới là về mặt biên tập đó, ví dụ mỗi chương sẽ có đoan nghỉ, rùi nhạc v.v... tui ko rành vụ này nhưng tui hiểu phải đánh giá cái này"* (SRC-409), trả lời đề xuất: (1) đánh dấu nhịp trong kịch bản, (2) báo cáo nhịp tự động.
