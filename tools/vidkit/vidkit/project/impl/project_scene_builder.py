@@ -57,7 +57,7 @@ class ProjectSceneBuilder(SceneGraphBuilder):
         for k, s in enumerate(spec.scenes):
             f_count = slots[k].frames + (join.frames if k < len(slots) - 1 else 0)
             with guarded(name, s.name):
-                scenes.append(self._scene(s, spans[s.name], f_count, size, fps, pictures, resolver, cues, project.lang, clips))
+                scenes.append(self._scene(s, spans[s.name], f_count, size, fps, pictures, resolver, cues, project.lang, clips, spec.source_size or 30))
 
         total = slots[-1].start + slots[-1].frames
         video = SequentialScene(project.name, Composition(*size, fps, total / fps), scenes, slots, [join] * (len(scenes) - 1), SmoothStep())
@@ -88,11 +88,11 @@ class ProjectSceneBuilder(SceneGraphBuilder):
 
     def _scene(self, spec: SceneSpec, span: SceneSpan, frames: int, size: tuple[int, int], fps: int,
                pictures: dict[str, Picture], resolver: MomentResolver, cues: list[Cue],
-               lang: str | None = None, clips: dict[str, Path] | None = None) -> Scene:
+               lang: str | None = None, clips: dict[str, Path] | None = None, source_size: int = 30) -> Scene:
         seconds = span.end - span.start
-        scope = SceneScope(span.name, spec.source, seconds, size, pictures, {}, self._sampler, self._blender, self._cameras, resolver, clips or {}, self._footage, fps)
+        scope = SceneScope(span.name, spec.source, seconds, size, pictures, {}, self._sampler, self._blender, self._cameras, resolver, clips or {}, self._footage, fps, source_size)
         cameras = {n: self._camera(n, c, scope) for n, c in spec.cameras.items()}
-        scope = SceneScope(span.name, scope.source, seconds, size, pictures, cameras, self._sampler, self._blender, self._cameras, resolver, clips or {}, self._footage, fps)
+        scope = SceneScope(span.name, scope.source, seconds, size, pictures, cameras, self._sampler, self._blender, self._cameras, resolver, clips or {}, self._footage, fps, source_size)
         self._check_maps(spec, span.name, lang)
         layers = self._entry_layers(spec, scope) + self._frame_layers(spec, scope, span, cues)
         return LayeredScene(span.name, Composition(*size, fps, max(frames, 1) / fps), tuple(layers))
@@ -104,7 +104,7 @@ class ProjectSceneBuilder(SceneGraphBuilder):
             layer = self._layers.get(e.fx)().make(e, dataclasses.replace(scope, source=own) if own else scope)
             out.append(layer)
             if own:
-                out.append(SourceLineLayer(own, layer.span))
+                out.append(SourceLineLayer(own, layer.span, scope.source_size))
         return out
 
     def _check_maps(self, spec: SceneSpec, scene: str, lang: str | None = None) -> None:
@@ -158,7 +158,7 @@ class ProjectSceneBuilder(SceneGraphBuilder):
 
     def _frame_layers(self, spec: SceneSpec, scope: SceneScope, span: SceneSpan, cues: list[Cue]) -> list[Layer]:
         whole = (0.0, scope.seconds + 1.0)
-        out: list[Layer] = [SourceLineLayer(scope.source, whole)] if scope.source else []
+        out: list[Layer] = [SourceLineLayer(scope.source, whole, scope.source_size)] if scope.source else []
         if spec.title is not None:
             t = spec.title
             out.append(TextLayer(t.text, (scope.at(t.at), scope.at(t.until or (scope.seconds + 1.0))), base_size=t.size))

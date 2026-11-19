@@ -50,6 +50,7 @@ class SceneScope:
     clips: Mapping[str, Path] = field(default_factory=dict)
     footage: FootageSource | None = None
     fps: int | None = None
+    source_size: int = 30
 
     def at(self, moment: object) -> float:
         """Scene seconds of a time written in the scene file."""

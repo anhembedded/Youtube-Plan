@@ -398,3 +398,4 @@ class SceneFileSpec:
     sound_levels: dict[str, SoundLevelSpec] = field(default_factory=dict)
     voice_mean_db: float | None = None
     music_below_db: float | None = None
+    source_size: int | None = None

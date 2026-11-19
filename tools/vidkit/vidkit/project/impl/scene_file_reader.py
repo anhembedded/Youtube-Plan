@@ -33,7 +33,7 @@ def parse_layer_spec(s: dict) -> BaseLayerSpec:
 
 TOP_KEYS = (
     "$schema_version", "version", "tail", "lang", "phrases", "pictures", "clips",
-    "scenes", "join", "loudness", "sound_levels", "voice_mean_db", "music_below_db",
+    "scenes", "join", "loudness", "sound_levels", "voice_mean_db", "music_below_db", "source_size",
 )
 
 COMMON_LAYER_FIELDS = ("fx", "source", "span")
@@ -100,8 +100,9 @@ class SceneFileReader(SceneReader):
         levels = self._parse_sound_levels(data.get("sound_levels", {}), file, diags)
         voice_db = float(data["voice_mean_db"]) if "voice_mean_db" in data else None
         music_db = float(data["music_below_db"]) if "music_below_db" in data else None
+        source_size = int(data["source_size"]) if "source_size" in data else None
 
-        return SceneFileSpec(version, tail, lang, phrases, pictures, clips, scenes, join, loudness, levels, voice_db, music_db)
+        return SceneFileSpec(version, tail, lang, phrases, pictures, clips, scenes, join, loudness, levels, voice_db, music_db, source_size)
 
     def _parse_scene(self, s: dict, idx: int, file: str, diags: list[Diagnostic]) -> SceneSpec:
         name = str(s.get("name", f"scene_{idx}"))

@@ -134,3 +134,37 @@ class TestSceneFileReader(unittest.TestCase):
             self.assertIn("key 'fx'", msg)
         finally:
             p.unlink()
+
+    def test_vk_15_source_size_is_read_and_reaches_the_source_line_of_a_layer(self):
+        """VK-15: `source_size` of the scene file (reference-frame units, default 30) sets the size of the source line; a vertical Short needs about 80 percent of the subtitle size (gulf-of-tonkin-1964, owner, 2026-11-19)."""
+        from dataclasses import dataclass
+        from vidkit.core import DictRegistry
+        from vidkit.fx import SourceLineLayer
+        from vidkit.project.contracts.video_builder import LayerFactory
+        from vidkit.project.impl.project_scene_builder import ProjectSceneBuilder
+        from vidkit.project.models.niche_pack import NichePack
+        from vidkit.project.models.scene_model import BaseLayerSpec, SceneSpec
+
+        with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False, encoding="utf-8") as f:
+            json.dump({"source_size": 68, "pictures": {}, "scenes": []}, f)
+            p = Path(f.name)
+        try:
+            self.assertEqual(self.reader.read(p, "en").source_size, 68)
+        finally:
+            p.unlink()
+
+        class Plain(LayerFactory):
+            def make(self, spec, scope):
+                return SourceLineLayer("x", (0.0, 1.0))
+
+        layers = DictRegistry()
+        layers.register("FX-PLAIN", Plain)
+        builder = ProjectSceneBuilder(images=None, layers=layers, transitions=DictRegistry(), sampler=None, blender=None, cameras=None, scheduler=None, pack=NichePack("default"))
+        scene = SceneSpec("SC-1", layers=(BaseLayerSpec("FX-PLAIN", source="Credit"),))
+        @dataclass(frozen=True)
+        class Scope:
+            source: str
+            source_size: int
+
+        out = builder._entry_layers(scene, Scope("", 68))
+        self.assertEqual(out[-1]._base, 68)
