@@ -5,7 +5,7 @@ from pathlib import Path
 
 from vidkit.assets import AssetError
 from vidkit.core import (CameraBox, CameraFactory, CameraKey, Composition, FocusCropPlanner, FrameBlender, ImageSampler, Picture, SmoothStep, SoundCue)
-from vidkit.fx import (ImageLayer, InfoCard, Loupe, MapJourney, MicroPush, PanTiltReveal, QuestionCard, ScaleBracket, SoftOpen, SourceLineLayer, SplitCompare,
+from vidkit.fx import (ArtilleryFlash, DetailGrid, DocumentHighlight, GridCell, HighlightMark, ImageLayer, InfoCard, Loupe, MapJourney, MicroPush, PanTiltReveal, QuestionCard, ScaleBracket, SoftOpen, SourceLineLayer, SplitCompare,
                        Spotlight, TextLayer, TwoLayerCard, Wipe)
 from vidkit.niche import ImageSource
 from vidkit.scene import Crossfade, Join, Layer, LayeredScene, Scene, SequentialScene, Slot, Transition
@@ -38,7 +38,7 @@ class AmnFxDemoSpecs(FxDemoSpecs):
     def demos(self, images: Path, sounds: Path) -> list[FxDemo]:
         art = DemoArt(*(self._images.load(Path(images) / n) for n in (SWORD, OTHER, MAP)), Path(sounds))
         makers = (self._push, self._pan, self._spot, self._bracket, self._loupe, self._split, self._info, self._journey, self._question, self._closing,
-                  self._crossfade, self._soft_open, self._wipe)
+                  self._crossfade, self._soft_open, self._wipe, self._doc_highlight, self._artillery_flash)
         return [make(art) for make in makers]
 
     # --- helpers -------------------------------------------------------------------------------------------------------------------------------
@@ -138,3 +138,13 @@ class AmnFxDemoSpecs(FxDemoSpecs):
 
     def _wipe(self, art: DemoArt) -> FxDemo:
         return self._joined(art, "FX-13", "Wipe", self._transition(Wipe(), 0.67), (self._cue(art, "SFX-01", 2.1),), "the next object is swept in from the left behind a soft edge")
+
+    def _doc_highlight(self, art: DemoArt) -> FxDemo:
+        cam = self._camera(art.sword, [(0.0, self._box(1900, 1440, 3600)), (5.0, self._box(1700, 1440, 3300))])
+        layers = [self._base(art.sword, cam), DocumentHighlight(cam, [HighlightMark(HANDLE, start=1.0, kind="underline")], (0.5, 4.5), dim=0.3)]
+        return FxDemo("FX-24", "Document highlight", self._scene("FX-24", "Document highlight", layers), (self._cue(art, "SFX-04", 1.0),), "timed underline and highlight marks on a document")
+
+    def _artillery_flash(self, art: DemoArt) -> FxDemo:
+        cam = self._camera(art.sword, [(0.0, self._box(1900, 1440, 3600)), (5.0, self._box(1900, 1440, 3400))])
+        layers = [self._base(art.sword, cam), ArtilleryFlash([1.2, 2.8], (0.0, 5.0), peak=0.65, decay=0.45)]
+        return FxDemo("FX-25", "Artillery flash", self._scene("FX-25", "Artillery flash", layers), (self._cue(art, "SFX-02", 1.2),), "radial muzzle flashes timed to gunfire")

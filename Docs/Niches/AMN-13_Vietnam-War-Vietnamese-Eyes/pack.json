@@ -154,6 +154,7 @@
       18
     ],
     "card_style": "label",
+    "map_style": "dark",
     "corner_radius": 0,
     "panel_opacity": 1.0,
     "pulse": false,

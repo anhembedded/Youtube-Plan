@@ -37,7 +37,7 @@ class TestFxDemos(unittest.TestCase):
         """D-078: the demo set has exactly the effects of the index (FX-01 to FX-13), once each and in order, each with a scene and sounds."""
         with tempfile.TemporaryDirectory() as tmp:
             demos = specs().demos(Path(tmp), sounds(Path(tmp)))
-        self.assertEqual([d.fx_id for d in demos], [f"FX-{n:02d}" for n in range(1, 14)])
+        self.assertEqual([d.fx_id for d in demos], [f"FX-{n:02d}" for n in range(1, 14)] + ["FX-24", "FX-25"])
         self.assertTrue(all(d.cues and d.scene.composition.size == SIZE for d in demos))
 
     def test_sound_gains_follow_the_channel_levels(self):
@@ -61,8 +61,8 @@ class TestFxDemos(unittest.TestCase):
             out = Path(tmp) / "out"
             clips = suite.build(Path(tmp), sounds(Path(tmp)), out)
             self.assertEqual([c.name for c in clips][:3], ["FX-01_micro-push.mp4", "FX-02_pan-and-tilt-reveal.mp4", "FX-03_spotlight.mp4"])
-            self.assertEqual(len(clips), 13)
-            self.assertEqual(sorted(p.suffix for p in out.iterdir()), [".mp4"] * 13)
+            self.assertEqual(len(clips), 15)
+            self.assertEqual(sorted(p.suffix for p in out.iterdir()), [".mp4"] * 15)
         self.assertEqual([s for _, s in mixer.calls][:2], [5.0, 5.0])
         self.assertEqual(mixer.calls[9][1], 6.0)
 

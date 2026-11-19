@@ -6,7 +6,7 @@ from tests.contracts import check_samples
 from tests.fakes.doubles import FakeCamera, FakeMapSource, flat_footage, make_ctx, make_picture
 from vidkit.core import PillowCanvas
 from vidkit.core import CameraBox, CameraKey, FocusCropPlanner, PaddedLanczosSampler, PlannedCameraFactory
-from vidkit.fx import (Dateline, EndCard, MiniMap, ObjectCaption, DetailGrid, FootageLayer, GridCell, ImageLayer, InfoCard, Loupe, MapJourney, MapPlate, PanTiltReveal, QuestionCard, RulerTimeline, ScaleBracket, SourceLineLayer, SourceTag, SplitCompare, Spotlight, SubtitleLayer,
+from vidkit.fx import (ArtilleryFlash, Dateline, DocumentHighlight, EndCard, MiniMap, ObjectCaption, DetailGrid, FootageLayer, GridCell, HighlightMark, ImageLayer, InfoCard, Loupe, MapJourney, MapPlate, PanTiltReveal, QuestionCard, RulerTimeline, ScaleBracket, SourceLineLayer, SourceTag, SplitCompare, Spotlight, SubtitleLayer,
                        TextLayer, Timeline, TwoLayerCard, Track, TrackAnimation)
 from vidkit.core import PillowFrameBlender, SmoothStep
 from vidkit.render import MemoryLayerProfiler, MonotonicStopwatch, TimedLayer
@@ -38,6 +38,8 @@ SAMPLES = {ImageLayer: lambda: ImageLayer(make_picture(), SPAN, "The Met"), Text
            RulerTimeline: lambda: RulerTimeline(SPAN, 1680, 1780, title="Timeline", events=[{"year": 1698, "label": "1698", "note": "Met"}]),
            MapPlate: lambda: MapPlate(SPAN, (105.0, 125.0, 25.0, 40.0), map_source=FakeMapSource()),
            SubtitleLayer: lambda: SubtitleLayer([(0.0, 3.0, "Look at the handle, not the blade.")], SPAN),
+           DocumentHighlight: lambda: DocumentHighlight(CAMERA, [HighlightMark(BOX, start=0.2, kind="underline")], SPAN),
+           ArtilleryFlash: lambda: ArtilleryFlash([0.9], SPAN),
            TimedLayer: lambda: TimedLayer(TextLayer("Timed", SPAN), MonotonicStopwatch(), MemoryLayerProfiler()),
            FnLayer: lambda: FnLayer(lambda t: Image.new("RGB", (270, 480), (30, 40, 50)), SPAN)}
 

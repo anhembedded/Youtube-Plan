@@ -4,9 +4,9 @@ from __future__ import annotations
 from collections import OrderedDict
 import random
 
-from PIL import Image, ImageChops
+from PIL import Image, ImageChops, ImageDraw
 
-from vidkit.core import Canvas, Crop, Ctx, FootageClip, ImageSampler, Picture, Span, VidkitError
+from vidkit.core import Canvas, Crop, Ctx, FootageClip, ImagePatch, ImageSampler, Picture, Rect, Span, VidkitError
 from vidkit.scene import LayerKind
 
 from ..contracts.overlay import Overlay
@@ -27,17 +27,27 @@ class FootageLayer(Overlay):
     'FX-17'
     """
     fx_id, title = "FX-17", "Footage clip"
-    kind, text = LayerKind.IMAGE, ""
+    text = ""
+
+    @property
+    def kind(self) -> LayerKind:
+        return LayerKind.OVERLAY if self._rect is not None and not self._source else LayerKind.IMAGE
 
     def __init__(self, clip: FootageClip, sampler: ImageSampler, source: str, span: Span | tuple[float, float], speed: float = 1.0, fit: str = "cover",
-                 focus: tuple[float, float] = (0.5, 0.5), push: float = 0.0, grain: float = 0.0, vignette: float = 0.0, fade: tuple[float, float] = (0.0, 0.0), seed: int = 0) -> None:
+                 focus: tuple[float, float] = (0.5, 0.5), push: float = 0.0, grain: float = 0.0, vignette: float = 0.0, fade: tuple[float, float] = (0.0, 0.0), seed: int = 0,
+                 rect: tuple[float, float, float, float] | None = None, border: bool = True) -> None:
         if span[1] <= span[0]:
             raise VidkitError(f"FX-17 needs a span that ends after it starts, got {span}", fix="write `span` as [from, to] with to after from")
         if speed <= 0 or fit not in FITS or not all(0.0 <= v <= 1.0 for v in (*focus, grain, vignette)) or min(fade) < 0 or sum(fade) > span[1] - span[0]:
             raise VidkitError(f"FX-17 needs a speed above 0, a fit of {' or '.join(FITS)}, a focus, grain and vignette between 0 and 1 and fades that fit the span, got speed {speed}, "
                               f"fit {fit!r}, focus {focus}, grain {grain}, vignette {vignette}, fade {fade}", fix="use `speed` 1, `fit` cover, `grain` 0.05, `vignette` 0.3, `fade` 0.5")
+        if rect is not None:
+            if len(rect) != 4 or not (0.0 <= rect[0] < rect[2] <= 1.0 and 0.0 <= rect[1] < rect[3] <= 1.0):
+                raise VidkitError(f"FX-17 `rect` is {rect}", fix="write rect as [x0, y0, x1, y1] between 0 and 1 with x1 > x0 and y1 > y0")
+            rect = tuple(float(v) for v in rect)
         self._clip, self._sampler, self._source, self._span, self._speed, self._fit = clip, sampler, source, Span.from_value(span), speed, fit
         self._focus, self._push, self._grain, self._vignette, self._fade = focus, push, grain, vignette, fade
+        self._rect, self._border = rect, border
         self._tile = self._grain_tile(grain, seed) if grain > 0 else None
         self._vignette_cache: OrderedDict = OrderedDict()
 
@@ -108,12 +118,34 @@ class FootageLayer(Overlay):
             image = Image.composite(black, image, mask)
         return image
 
+    def bounds(self, t: float, ctx: Ctx, size: tuple[int, int]) -> Rect | None:
+        if self.amount(t) <= 0:
+            return None
+        w, h = size
+        if self._rect is None:
+            return Rect(0, 0, w, h)
+        x0, y0, x1, y1 = self._rect
+        return Rect(round(x0 * w), round(y0 * h), round(x1 * w), round(y1 * h))
+
     def draw(self, canvas: Canvas, t: float, ctx: Ctx) -> None:
+        a = self.amount(t)
+        if a <= 0 and self._rect is not None:
+            return
         n = self.index(t)
         frame = self._clip.frame(n)
         picture = Picture(frame.convert("RGBA"), (0, 0, 0))
+        if self._rect is not None:
+            w, h = canvas.size
+            x0, y0, x1, y1 = self._rect
+            px0, py0, px1, py1 = round(x0 * w), round(y0 * h), round(x1 * w), round(y1 * h)
+            rw, rh = max(2, px1 - px0), max(2, py1 - py0)
+            shown = self._shade(self._sampler.sample(picture, self._crop((rw, rh), frame.size, t), (rw, rh)).convert("RGB"), n).convert("RGBA")
+            if self._border:
+                bw = max(1, round(2 * w / ctx.theme.reference_width))
+                ImageDraw.Draw(shown).rectangle((0, 0, rw - 1, rh - 1), outline=ctx.theme.accent + (255,), width=bw)
+            canvas.composite(ImagePatch(shown, (px0, py0), False, None, canvas.size), a)
+            return
         shown = self._shade(self._sampler.sample(picture, self._crop(canvas.size, frame.size, t), canvas.size).convert("RGB"), n)
-        a = self.amount(t)
         if a >= 1.0:
             canvas.paste(shown, (0, 0))
         else:

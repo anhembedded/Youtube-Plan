@@ -18,6 +18,7 @@ from ..models.scene_model import (
     SceneSpec, SfxSpec, SoundLevelSpec, SourceTagLayerSpec, SplitLayerSpec, SpotlightLayerSpec,
     SubtitleOverrideSpec, TimelineLayerSpec, TitleSpec, TrackLayerSpec,
 )
+from ..models.war_layer_specs import ArtilleryFlashLayerSpec, DocumentHighlightLayerSpec
 from .scene_file_guard import localize
 
 __all__ = ["SceneFileReader", "parse_layer_spec"]
@@ -50,13 +51,15 @@ FX_FIELDS = (
     ("FX-10", ("lines", "card", "camera", "box")),
     ("FX-15", ("entries", "figure", "style", "start_year", "end_year", "title", "fig", "subtitle", "footer", "events", "dimensions", "silences", "break", "scale_break", "major_step", "minor_step", "y", "ruler")),
     ("FX-16", ("pictures", "cells", "boxes", "labels", "camera")),
-    ("FX-17", ("clip", "mode", "speed", "fade", "focus", "seed", "crop", "box")),
+    ("FX-17", ("clip", "mode", "from", "speed", "fade", "push", "grain", "vignette", "fit", "focus", "seed", "crop", "box", "rect", "border")),
     ("FX-18", ("picture", "camera", "tracks")),
     ("FX-19", ("category", "text", "country", "badge", "y", "x", "size")),
     ("FX-20", ("text", "y", "x", "size", "align")),
     ("FX-21", ("title", "eyebrow", "subtitle", "fields", "museum", "credit", "promise", "follow", "bottom")),
     ("FX-22", ("name", "lines", "top")),
     ("FX-23", ("camera", "picture", "labels", "view", "width", "top")),
+    ("FX-24", ("camera", "marks", "dim", "edge")),
+    ("FX-25", ("bursts", "peak", "decay", "center", "colour", "edge")),
 )
 
 
@@ -203,11 +206,13 @@ class SceneFileReader(SceneReader):
         fc = (float(s["focus"][0]), float(s["focus"][1])) if "focus" in s else None
         cr = tuple(float(x) for x in s["crop"]) if "crop" in s else None
         bx = self._box(s["box"]) if "box" in s else None
+        rc = self._box(s["rect"]) if "rect" in s else None
+        bd = bool(s.get("border", True))
         ps = float(s["push"]) if "push" in s else None
         gr = float(s["grain"]) if "grain" in s else None
         vg = float(s["vignette"]) if "vignette" in s else None
         ft = str(s["fit"]) if "fit" in s else None
-        return FootageLayerSpec(fx, source, span, extra, s.get("clip", ""), s.get("mode", "fill"), float(s.get("from", 0.0)), float(s.get("speed", 1.0)), fd, ps, gr, vg, ft, fc, int(s.get("seed", 0)), cr, bx)
+        return FootageLayerSpec(fx, source, span, extra, s.get("clip", ""), s.get("mode", "fill"), float(s.get("from", 0.0)), float(s.get("speed", 1.0)), fd, ps, gr, vg, ft, fc, int(s.get("seed", 0)), cr, bx, rc, bd)
 
     def _build_hud_spec(self, fx: str, s: dict, source: str | None, span: tuple | None, extra: dict) -> BaseLayerSpec:
         if fx == "FX-19":
@@ -228,6 +233,12 @@ class SceneFileReader(SceneReader):
             w = float(s["width"]) if "width" in s else None
             tp = float(s["top"]) if "top" in s else None
             return MiniMapLayerSpec(fx, source, span, extra, s.get("camera"), str(s.get("picture", "")), tuple(s["labels"]) if "labels" in s else None, vw, w, tp)
+        if fx == "FX-24":
+            return DocumentHighlightLayerSpec(fx, source, span, extra, str(s.get("camera", "")), tuple(s.get("marks", ())), float(s.get("dim", 0.0)), float(s.get("edge", 0.3)))
+        if fx == "FX-25":
+            ctr = (float(s["center"][0]), float(s["center"][1])) if "center" in s else (0.5, 0.45)
+            col = tuple(int(v) for v in s["colour"]) if "colour" in s else None
+            return ArtilleryFlashLayerSpec(fx, source, span, extra, tuple(s.get("bursts", ())), float(s.get("peak", 0.55)), float(s.get("decay", 0.45)), ctr, col, float(s.get("edge", 0.1)))
         return BaseLayerSpec(fx, source, span, extra)
 
     def _check_unknown_keys(self, data: dict, allowed: set[str], file: str, scene: str | None, idx: int | None, diags: list[Diagnostic]) -> None:

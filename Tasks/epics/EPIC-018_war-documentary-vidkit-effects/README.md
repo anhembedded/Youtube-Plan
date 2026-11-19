@@ -1,6 +1,6 @@
 # EPIC-018 — Ba cải tiến vidkit cho phim tài liệu chiến tranh dài (bản đồ nền tối, clip nhỏ ở góc khung, gạch chân và làm nổi bật tài liệu, chớp sáng nhịp pháo)
 
-- **Status:** 🔵 Planned
+- **Status:** ✅ Done (2026-11-19)
 - **Origin:** [PRO-006](../../proposal/PRO-006.md) — Owner, chat 2026-11-19 khi duyệt storyboard `gulf-of-tonkin-1964`: *"Hình bản đồ đơn giản quá, ko có theme lịch sử chiến tranh, vừa vào video để cái bản đồ thật nhàm chán"* (S01); *"nên chiếu cảnh tàu chạy và cái rada hiện nhỏ ở 1 góc nào đó thôi"* (S07, S23); *"hiệu ứng gạch chân chữ. highlight chổ cần thiết"* (S08, S31); *"OK, mở task đi bạn"*.
 - **North star:** [PRO-006](../../proposal/PRO-006.md) và [`tools/vidkit/docs/modules/fx.md`](../../../tools/vidkit/docs/modules/fx.md)
 - **Phases:** Charter: skipped — [PRO-006](../../proposal/PRO-006.md) covers it · Discover: skipped — yêu cầu trực tiếp từ vòng duyệt storyboard `gulf-of-tonkin-1964` của owner · De-risk: skipped — mọi giả định kỹ thuật được kiểm bằng task con và khung thử `video-frame`
@@ -28,11 +28,11 @@
 ## 3. Child tasks, ordered by risk
 | Id | Task | Depends on | Risk | Status |
 | :--- | :--- | :--- | :-: | :--- |
-| [EPIC-018A](incomplete/EPIC-018A_dark-battlefield-map-style.md) | Bổ sung kiểu bản đồ nền tối (`DarkMapStyle`, `Theme.map_style`) cho `MapPlate` FX-08 | None | 🟡 | 🔵 Planned |
-| [EPIC-018B](incomplete/EPIC-018B_inset-corner-footage-clip.md) | Hỗ trợ hiển thị lớp clip thu nhỏ ở góc khung (`rect`, `border`) cho `FootageLayer` FX-17 | None | 🟡 | 🔵 Planned |
-| [EPIC-018C](incomplete/EPIC-018C_document-highlight-and-underline.md) | Cài đặt hiệu ứng gạch chân và tô sáng vùng chữ trên tài liệu (`DocumentHighlight` FX-24) | None | 🟡 | 🔵 Planned |
-| [EPIC-018D](incomplete/EPIC-018D_artillery-flash-and-shake-overlay.md) | Cài đặt hiệu ứng chớp sáng theo nhịp pháo đêm (`ArtilleryFlash` FX-25 cho S24) | None | 🟢 | 🔵 Planned |
-| [EPIC-018E](incomplete/EPIC-018E_catalog-docs-and-gulf-of-tonkin-trial-frames.md) | Cập nhật danh mục FX, tài liệu `USAGE.md`/`fx.md` và xuất khung thử S01, S07, S08, S23, S24, S31 | EPIC-018A, EPIC-018B, EPIC-018C, EPIC-018D | 🟢 | 🔵 Planned |
+| [EPIC-018A](completed/EPIC-018A_dark-battlefield-map-style.md) | Bổ sung kiểu bản đồ nền tối (`DarkMapStyle`, `Theme.map_style`) cho `MapPlate` FX-08 | None | 🟡 | ✅ Done (2026-11-19) |
+| [EPIC-018B](completed/EPIC-018B_inset-corner-footage-clip.md) | Hỗ trợ hiển thị lớp clip thu nhỏ ở góc khung (`rect`, `border`) cho `FootageLayer` FX-17 | None | 🟡 | ✅ Done (2026-11-19) |
+| [EPIC-018C](completed/EPIC-018C_document-highlight-and-underline.md) | Cài đặt hiệu ứng gạch chân và tô sáng vùng chữ trên tài liệu (`DocumentHighlight` FX-24) | None | 🟡 | ✅ Done (2026-11-19) |
+| [EPIC-018D](completed/EPIC-018D_artillery-flash-and-shake-overlay.md) | Cài đặt hiệu ứng chớp sáng theo nhịp pháo đêm (`ArtilleryFlash` FX-25 cho S24) | None | 🟢 | ✅ Done (2026-11-19) |
+| [EPIC-018E](completed/EPIC-018E_catalog-docs-and-gulf-of-tonkin-trial-frames.md) | Cập nhật danh mục FX, tài liệu `USAGE.md`/`fx.md` và xuất khung thử S01, S07, S08, S23, S24, S31 | EPIC-018A, EPIC-018B, EPIC-018C, EPIC-018D | 🟢 | ✅ Done (2026-11-19) |
 
 ## 4. Phase exit criteria
 | Phase | Required outcome | Evidence required to close |
@@ -44,4 +44,5 @@
 Các mục của [PRO-005](../../proposal/PRO-005.md); tìm kiếm và tải tệp video tư liệu MP4 từ kho lưu trữ (thuộc [EPIC-012E](../EPIC-012_derisk-vietnam-war-vietnamese-eyes/completed/EPIC-012E_clips-for-gulf-of-tonkin-storyboard.md)); thay đổi kiểu bản đồ giấy mặc định của ngách `AMN-8`.
 
 ## Notes (newest first)
+- **2026-11-19** — Hoàn thành toàn bộ 5 task con (`EPIC-018A` đến `EPIC-018E`): `Theme.map_style` & `DarkMapStyle`/`PaperMapStyle`, `FootageLayer` inset `rect`/`border`, `DocumentHighlight` (`FX-24`) + `HighlightMark`, `ArtilleryFlash` (`FX-25`), đồng bộ `fx/README.md`/`USAGE.md`/`modules/fx.md`/`Vocabulary §4`/`amn_fx_demo_specs.py`, bổ sung ảnh vàng `FX-24`/`FX-25`, xuất 7 khung thử thật `1920×1080` tại `theme-trial/PRO006_*.jpg`, và xử lý xong toàn bộ phát hiện từ rà soát độc lập D-070 (`design_epic018.md`).
 - **2026-11-19** — Khởi tạo epic từ [PRO-006](../../proposal/PRO-006.md) với 5 task con (`EPIC-018A` đến `EPIC-018E`) viết theo mẫu `TASK_TEMPLATE.md` cho executor thực thi độc lập.

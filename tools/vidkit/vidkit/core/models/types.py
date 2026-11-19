@@ -87,6 +87,7 @@ class Theme:
     subtitle_text: Colour = (255, 255, 255)
     subtitle_stroke: Colour = (20, 20, 20)
     card_style: str = "panel"
+    map_style: str = "paper"
     corner_radius: int = 28
     panel_opacity: float = 0.84
     pulse: bool = True
@@ -99,6 +100,8 @@ class Theme:
     def __post_init__(self) -> None:
         if self.card_style not in ("panel", "label"):
             raise VidkitError(f"card_style must be 'panel' or 'label', got '{self.card_style}'", fix="use 'panel' or 'label'")
+        if self.map_style not in ("paper", "dark"):
+            raise VidkitError(f"unknown map_style {self.map_style!r}", fix="use 'paper' or 'dark'")
         if self.corner_radius < 0:
             raise VidkitError(f"corner_radius must be at least 0, got {self.corner_radius}", fix="use corner_radius >= 0")
         if not 0.0 <= self.panel_opacity <= 1.0:

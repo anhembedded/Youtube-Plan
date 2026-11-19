@@ -10,8 +10,10 @@ from PIL import Image, ImageDraw
 from vidkit.core import Canvas, Ctx, MapSource, Rect, Span, VidkitError
 from vidkit.scene import Layer, LayerKind
 
+from ..contracts.map_style import MapStyle
 from .drawing import draw_spaced, fade, measure_spaced, wrap_text
 from .ink_cache import cached_layer
+from .map_styles import PaperMapStyle
 
 __all__ = ["MapPlate"]
 
@@ -73,7 +75,8 @@ class MapPlate(Layer):
                  map_box: tuple[float, float, float, float] | None = None,
                  edge: float = 0.4,
                  graticule: bool = True,
-                 scale_bar: bool = True) -> None:
+                 scale_bar: bool = True,
+                 style: MapStyle | None = None) -> None:
         _validate_window_and_policy(window, border_policy)
         self._span = Span.from_value(span)
         self._window = window
@@ -91,6 +94,7 @@ class MapPlate(Layer):
         self._edge = edge
         self._graticule = graticule
         self._scale_bar = scale_bar
+        self._style = style if style is not None else PaperMapStyle()
         self._cache: OrderedDict = OrderedDict()
 
     @property
@@ -174,8 +178,8 @@ class MapPlate(Layer):
         if self._map_source is None:
             return
         lon0, lon1, lat0, lat1 = self._window
-        land_fill = (round(ctx.theme.paper[0] * 0.94), round(ctx.theme.paper[1] * 0.94), round(ctx.theme.paper[2] * 0.94), round(255 * a))
-        coast_col = ctx.theme.rule + (round(220 * a),)
+        land_fill = self._style.land_fill(ctx.theme) + (round(255 * a),)
+        coast_col = self._style.coastline(ctx.theme) + (round(220 * a),)
         rw = max(1, round(ctx.theme.rule_weight * k))
         for feat in self._map_source.features("ne_50m_land.geojson"):
             geom = feat.get("geometry", {})
@@ -196,7 +200,7 @@ class MapPlate(Layer):
             return
         lon0, lon1, lat0, lat1 = self._window
         rw = max(1, round(ctx.theme.rule_weight * k))
-        b_col = ctx.theme.ink + (round(220 * a),)
+        b_col = self._style.ink(ctx.theme) + (round(220 * a),)
         for feat in self._map_source.features("ne_50m_admin_0_boundary_lines_land.geojson"):
             geom = feat.get("geometry", {})
             coords = geom.get("coordinates", [])
@@ -213,8 +217,8 @@ class MapPlate(Layer):
         lon0, lon1, lat0, lat1 = self._window
         kx, ky = (x1 - x0) / (lon1 - lon0), (y1 - y0) / (lat1 - lat0)
         sans_f = ctx.fonts.load_role("sans", max(12, round(16 * k)))
-        rule_c = ctx.theme.rule + (round(255 * a),)
-        ink_c = ctx.theme.ink + (round(255 * a),)
+        rule_c = self._style.coastline(ctx.theme) + (round(255 * a),)
+        ink_c = self._style.ink(ctx.theme) + (round(255 * a),)
         lon_step = 4 if (lon1 - lon0) > 15 else 2
         for lon in range(math.ceil(lon0), math.floor(lon1) + 1):
             if lon % lon_step == 0:
@@ -240,17 +244,19 @@ class MapPlate(Layer):
         seg_km = 100 if (lon1 - lon0) > 15 else 50
         for i in range(4):
             x_a, x_b = sx + i * seg_km * km_px, sx + (i + 1) * seg_km * km_px
-            fill = ctx.theme.ink + (round(255 * a),) if i % 2 == 0 else ctx.theme.paper + (round(255 * a),)
-            d.rectangle((x_a, sy, x_b, sy + max(6, round(8 * k))), fill=fill, outline=ctx.theme.ink + (round(255 * a),), width=1)
+            fill = self._style.ink(ctx.theme) + (round(255 * a),) if i % 2 == 0 else self._style.sea_fill(ctx.theme) + (round(255 * a),)
+            d.rectangle((x_a, sy, x_b, sy + max(6, round(8 * k))), fill=fill, outline=self._style.ink(ctx.theme) + (round(255 * a),), width=1)
         sans_f = ctx.fonts.load_role("sans", max(11, round(14 * k)))
-        draw_spaced(d, (sx - 4, sy + max(8, round(12 * k))), f"0", sans_f, ctx.theme.ink + (round(255 * a),), 0.0)
-        draw_spaced(d, (sx + 2 * seg_km * km_px - 8, sy + max(8, round(12 * k))), f"{2 * seg_km}", sans_f, ctx.theme.ink + (round(255 * a),), 0.0)
-        draw_spaced(d, (sx + 4 * seg_km * km_px - 14, sy + max(8, round(12 * k))), f"{4 * seg_km} km", sans_f, ctx.theme.ink + (round(255 * a),), 0.0)
+        ink_c = self._style.ink(ctx.theme) + (round(255 * a),)
+        draw_spaced(d, (sx - 4, sy + max(8, round(12 * k))), f"0", sans_f, ink_c, 0.0)
+        draw_spaced(d, (sx + 2 * seg_km * km_px - 8, sy + max(8, round(12 * k))), f"{2 * seg_km}", sans_f, ink_c, 0.0)
+        draw_spaced(d, (sx + 4 * seg_km * km_px - 14, sy + max(8, round(12 * k))), f"{4 * seg_km} km", sans_f, ink_c, 0.0)
 
     def _draw_route_and_places(self, d: ImageDraw.ImageDraw, ctx: Ctx, size: tuple[int, int], a: float, k: float) -> None:
         to_xy = self._to_xy(size)
         rw = max(1, round(ctx.theme.rule_weight * k))
-        ink_c = ctx.theme.ink + (round(255 * a),)
+        ink_c = self._style.ink(ctx.theme) + (round(255 * a),)
+        route_c = self._style.route(ctx.theme) + (round(255 * a),)
         if len(self._route) > 1:
             for i in range(len(self._route) - 1):
                 p1, p2 = to_xy(*self._route[i]), to_xy(*self._route[i + 1])
@@ -259,7 +265,7 @@ class MapPlate(Layer):
                 for step in range(0, n, 2):
                     u1, u2 = step / n, (step + 1) / n
                     d.line((p1[0] + (p2[0] - p1[0]) * u1, p1[1] + (p2[1] - p1[1]) * u1,
-                            p1[0] + (p2[0] - p1[0]) * u2, p1[1] + (p2[1] - p1[1]) * u2), fill=ink_c, width=max(2, rw + 1))
+                            p1[0] + (p2[0] - p1[0]) * u2, p1[1] + (p2[1] - p1[1]) * u2), fill=route_c, width=max(2, rw + 1))
         place_f = ctx.fonts.load_role("serif_semibold", max(14, round(18 * k)))
         for p, rect in zip(self._places, self.label_rects(size, ctx)):
             px, py = to_xy(p["lon"], p["lat"])
@@ -283,12 +289,12 @@ class MapPlate(Layer):
         plate_box = (round(w * 0.05), round(h * 0.12), round(w * 0.95), round(h * 0.92))
         rw = max(1, round(ctx.theme.rule_weight * k))
         d.rounded_rectangle(plate_box, radius=round(ctx.theme.corner_radius * k),
-                            fill=ctx.theme.paper + (round(255 * a * ctx.theme.panel_opacity),),
-                            outline=ctx.theme.rule + (round(220 * a),), width=rw)
+                            fill=self._style.plate_fill(ctx.theme) + (round(255 * a * ctx.theme.panel_opacity),),
+                            outline=self._style.coastline(ctx.theme) + (round(220 * a),), width=rw)
         box = self.fitted_box((w, h))
         to_xy = self._to_xy((w, h))
-        ink = ctx.theme.ink + (round(255 * a),)
-        d.rectangle(box, fill=ctx.theme.paper + (round(255 * a),), outline=ink, width=rw)
+        ink = self._style.ink(ctx.theme) + (round(255 * a),)
+        d.rectangle(box, fill=self._style.sea_fill(ctx.theme) + (round(255 * a),), outline=ink, width=rw)
         coast = Image.new("RGBA", (w, h), (0, 0, 0, 0))
         cd = ImageDraw.Draw(coast)
         self._draw_land(cd, ctx, to_xy, a, k)
@@ -308,7 +314,7 @@ class MapPlate(Layer):
         if a <= 0:
             return
         if a >= 1.0:
-            patch = cached_layer(self._cache, canvas.size, (ctx.theme, ctx.fonts, ctx.text, self._map_source),
+            patch = cached_layer(self._cache, canvas.size, (ctx.theme, ctx.fonts, ctx.text, self._map_source, type(self._style)),
                                  lambda: self._paint_layer(canvas.size, ctx, 1.0), limit=2)
             canvas.composite(patch)
             return
@@ -321,20 +327,20 @@ class MapPlate(Layer):
         room = max(round(w * 0.95) - pad - head_x, 1)
         if self._fig:
             fig_f = ctx.fonts.load_role("sans_bold", max(16, round(20 * k)))
-            draw_spaced(d, (head_x, head_y), self._fig.upper(), fig_f, ctx.theme.accent_deep + (round(255 * a),), ctx.theme.caps_tracking)
+            draw_spaced(d, (head_x, head_y), self._fig.upper(), fig_f, self._style.eyebrow(ctx.theme) + (round(255 * a),), ctx.theme.caps_tracking)
             head_y += max(20, round(26 * k))
         if self._title:
             min_f = 40 if h > w else 28
             title_f = ctx.fonts.load_role("serif_semibold", max(min_f, round(36 * k)))
             for line in wrap_text(self._title, title_f, room):
-                d.text((head_x, head_y), line, font=title_f, fill=ctx.theme.ink + (round(255 * a),), anchor="lt")
+                d.text((head_x, head_y), line, font=title_f, fill=self._style.ink(ctx.theme) + (round(255 * a),), anchor="lt")
                 head_y += round(title_f.size * 1.35)
         if self._subtitle:
             sub_f = ctx.fonts.load_role("serif", max(16, round(20 * k)))
             for line in wrap_text(self._subtitle, sub_f, room):
-                d.text((head_x, head_y), line, font=sub_f, fill=ctx.theme.rule + (round(255 * a),), anchor="lt")
+                d.text((head_x, head_y), line, font=sub_f, fill=self._style.coastline(ctx.theme) + (round(255 * a),), anchor="lt")
                 head_y += round(sub_f.size * 1.35)
         if self._footer:
             foot_f = ctx.fonts.load_role("sans_bold", max(12, round(16 * k)))
             draw_spaced(d, (round(w * 0.94) - measure_spaced(self._footer.upper(), foot_f, 0.15), round(h * 0.89)),
-                        self._footer.upper(), foot_f, ctx.theme.rule + (round(255 * a),), 0.15)
+                        self._footer.upper(), foot_f, self._style.coastline(ctx.theme) + (round(255 * a),), 0.15)

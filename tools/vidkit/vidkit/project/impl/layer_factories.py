@@ -5,7 +5,7 @@ import dataclasses
 from typing import Any
 
 from vidkit.core import DictRegistry, MapSource, Registry, Theme, VidkitError
-from vidkit.fx import (CardPainter, DetailGrid, FootageLayer, GridCell, Timeline, ImageLayer, InfoCard, LabelCardPainter, LabelCardStyle, Loupe, MapJourney, MapPlate, MicroPush, PanelCardPainter, PanelCardStyle, PanTiltReveal, QuestionCard, RidgeSnapper, RulerTimeline, ScaleBracket, SplitCompare, Spotlight, Track, TrackAnimation, TwoLayerCard)
+from vidkit.fx import (ArtilleryFlash, CardPainter, DarkMapStyle, DetailGrid, DocumentHighlight, FootageLayer, GridCell, HighlightMark, Timeline, ImageLayer, InfoCard, LabelCardPainter, LabelCardStyle, Loupe, MapJourney, MapPlate, MapStyle, MicroPush, PanelCardPainter, PanelCardStyle, PanTiltReveal, PaperMapStyle, QuestionCard, RidgeSnapper, RulerTimeline, ScaleBracket, SplitCompare, Spotlight, Track, TrackAnimation, TwoLayerCard)
 from vidkit.scene import Layer
 
 from ..contracts.video_builder import LayerFactory
@@ -14,12 +14,13 @@ from ..models.scene_model import (
     JourneyLayerSpec, LoupeLayerSpec, PanLayerSpec, PushLayerSpec, SplitLayerSpec,
     SpotlightLayerSpec, TimelineLayerSpec, TrackLayerSpec
 )
+from ..models.war_layer_specs import ArtilleryFlashLayerSpec, DocumentHighlightLayerSpec
 from ..models.video_build import SceneScope
 from .caption_factories import DatelineFactory, EndCardFactory, MiniMapFactory, ObjectCaptionFactory, SourceTagFactory
 from .factory_helpers import box_of, card_line, lookup, need, span_of, two_of
 from .scene_file_reader import parse_layer_spec
 
-__all__ = ["BracketFactory", "CardFactory", "DatelineFactory", "EndCardFactory", "FootageFactory", "GridFactory", "JourneyFactory", "LoupeFactory", "MiniMapFactory", "ObjectCaptionFactory", "PanFactory", "PushFactory", "SpotlightFactory", "SplitFactory", "SourceTagFactory", "TimelineFactory", "TrackFactory", "standard_layer_registry"]
+__all__ = ["ArtilleryFlashFactory", "BracketFactory", "CardFactory", "DatelineFactory", "DocumentHighlightFactory", "EndCardFactory", "FootageFactory", "GridFactory", "JourneyFactory", "LoupeFactory", "MiniMapFactory", "ObjectCaptionFactory", "PanFactory", "PushFactory", "SpotlightFactory", "SplitFactory", "SourceTagFactory", "TimelineFactory", "TrackFactory", "standard_layer_registry"]
 
 
 class PushFactory(LayerFactory):
@@ -149,8 +150,9 @@ class CardFactory(LayerFactory):
 class JourneyFactory(LayerFactory):
     """FX-08: map journey route animation."""
 
-    def __init__(self, map_source: MapSource | None = None) -> None:
+    def __init__(self, map_source: MapSource | None = None, style: MapStyle | None = None) -> None:
         self._map_source = map_source
+        self._style = style
 
     def make(self, spec: JourneyLayerSpec | dict, scope: SceneScope) -> Layer:
         if isinstance(spec, dict):
@@ -170,7 +172,7 @@ class JourneyFactory(LayerFactory):
         route = spec.routes if spec.routes else spec.points
         return MapPlate(span_of(spec, scope), spec.window, map_source=self._map_source, places=spec.places, route=route,
                         rivers=spec.rivers, border_policy=spec.border_policy, fig=spec.fig, title=spec.title,
-                        subtitle=spec.subtitle, footer=spec.footer, source=spec.source_name, map_box=spec.map_box)
+                        subtitle=spec.subtitle, footer=spec.footer, source=spec.source_name, map_box=spec.map_box, style=self._style)
 
 
 class GridFactory(LayerFactory):
@@ -247,6 +249,10 @@ class FootageFactory(LayerFactory):
             extra["fit"] = spec.fit
         if spec.focus is not None:
             extra["focus"] = spec.focus
+        rect = spec.rect if spec.rect is not None else (spec.box if spec.box is not None and all(0.0 <= v <= 1.0 for v in spec.box) else None)
+        if rect is not None:
+            extra["rect"] = rect
+            extra["border"] = spec.border
         return FootageLayer(clip, scope.sampler, scope.source, span, speed=speed, fade=spec.fade, seed=spec.seed, **extra)
 
 
@@ -317,17 +323,57 @@ class TimelineFactory(LayerFactory):
                              minor_step=spec.minor_step, y=spec.y)
 
 
+class DocumentHighlightFactory(LayerFactory):
+    """FX-24: timed underline, highlight, and box annotations on documents."""
+
+    def make(self, spec: DocumentHighlightLayerSpec | dict, scope: SceneScope) -> Layer:
+        if isinstance(spec, dict):
+            spec = parse_layer_spec(spec)
+        if not spec.camera:
+            raise VidkitError("the FX-24 entry has no `camera`", scene=scope.name, fix="add `camera` to the entry")
+        if not spec.marks:
+            raise VidkitError("the FX-24 entry has no `marks`", scene=scope.name, fix="add `marks` to the entry")
+        camera = lookup(scope.cameras, spec.camera, "camera", scope)
+        marks = [self._mark(m, scope) for m in spec.marks]
+        return DocumentHighlight(camera, marks, span_of(spec, scope), dim=spec.dim, edge=spec.edge)
+
+    @staticmethod
+    def _mark(entry: Any, scope: SceneScope) -> HighlightMark:
+        box = box_of(entry, scope)
+        start_raw = entry.get("start", 0.0) if isinstance(entry, dict) else getattr(entry, "start", 0.0)
+        until_raw = entry.get("until") if isinstance(entry, dict) else getattr(entry, "until", None)
+        kind = str(entry.get("kind", "underline") if isinstance(entry, dict) else getattr(entry, "kind", "underline"))
+        grow = float(entry.get("grow", 0.35) if isinstance(entry, dict) else getattr(entry, "grow", 0.35))
+        col_raw = entry.get("colour") if isinstance(entry, dict) else getattr(entry, "colour", None)
+        colour = tuple(int(v) for v in col_raw) if col_raw is not None else None
+        return HighlightMark(box, scope.at(start_raw), scope.at(until_raw) if until_raw is not None else None, kind, grow, colour)
+
+
+class ArtilleryFlashFactory(LayerFactory):
+    """FX-25: timed muzzle/horizon flash bursts."""
+
+    def make(self, spec: ArtilleryFlashLayerSpec | dict, scope: SceneScope) -> Layer:
+        if isinstance(spec, dict):
+            spec = parse_layer_spec(spec)
+        if not spec.bursts:
+            raise VidkitError("the FX-25 entry has no `bursts`", scene=scope.name, fix="add `bursts` to the entry")
+        bursts = [scope.at(b) for b in spec.bursts]
+        return ArtilleryFlash(bursts, span_of(spec, scope), peak=spec.peak, decay=spec.decay, center=spec.center, colour=spec.colour, edge=spec.edge)
+
+
 CARDS = (("FX-07", InfoCard), ("FX-09", QuestionCard), ("FX-10", TwoLayerCard))
 
 
 def standard_layer_registry(theme: Theme | None = None, map_source: MapSource | None = None) -> Registry:
-    """The layer factories of the catalogue by effect ID (FX-01 to FX-10, FX-15 to FX-23)."""
+    """The layer factories of the catalogue by effect ID (FX-01 to FX-10, FX-15 to FX-25)."""
     registry = DictRegistry()
     for fx_id, factory in (("FX-01", PushFactory), ("FX-02", PanFactory), ("FX-03", SpotlightFactory), ("FX-04", BracketFactory), ("FX-05", LoupeFactory),
                            ("FX-06", SplitFactory), ("FX-15", TimelineFactory), ("FX-16", GridFactory), ("FX-17", FootageFactory),
-                           ("FX-18", TrackFactory), ("FX-21", EndCardFactory), ("FX-22", ObjectCaptionFactory), ("FX-23", MiniMapFactory)):
+                           ("FX-18", TrackFactory), ("FX-21", EndCardFactory), ("FX-22", ObjectCaptionFactory), ("FX-23", MiniMapFactory),
+                           ("FX-24", DocumentHighlightFactory), ("FX-25", ArtilleryFlashFactory)):
         registry.register(fx_id, factory)
-    registry.register("FX-08", lambda: JourneyFactory(map_source))
+    map_style = DarkMapStyle() if theme is not None and theme.map_style == "dark" else PaperMapStyle()
+    registry.register("FX-08", lambda ms=map_style: JourneyFactory(map_source, style=ms))
     is_label = theme is not None and theme.card_style == "label"
     painter = LabelCardPainter() if is_label else PanelCardPainter()
     card_style = LabelCardStyle() if is_label else PanelCardStyle()

@@ -253,6 +253,8 @@ class FootageLayerSpec(BaseLayerSpec):
     seed: int = 0
     crop: tuple[float, float, float, float] | None = None
     box: tuple[float, float, float, float] | None = None
+    rect: tuple[float, float, float, float] | None = None
+    border: bool = True
 
 
 @dataclass(frozen=True)

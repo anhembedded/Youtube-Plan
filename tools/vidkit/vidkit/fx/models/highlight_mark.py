@@ -1,0 +1,35 @@
+"""Value object for timed document annotations (FX-24, EPIC-018C)."""
+from __future__ import annotations
+
+from dataclasses import dataclass
+
+from vidkit.core import Colour, VidkitError
+
+__all__ = ["HighlightMark", "MARK_KINDS"]
+
+MARK_KINDS = ("underline", "highlight", "box")
+
+
+@dataclass(frozen=True)
+class HighlightMark:
+    """One timed annotation on a document picture (in picture pixels and scene seconds).
+
+    >>> HighlightMark((10, 20, 110, 50), start=0.5, kind="underline").kind
+    'underline'
+    """
+    box: tuple[float, float, float, float]
+    start: float = 0.0
+    until: float | None = None
+    kind: str = "underline"
+    grow: float = 0.35
+    colour: Colour | None = None
+
+    def __post_init__(self) -> None:
+        if len(self.box) != 4 or not (self.box[2] > self.box[0] and self.box[3] > self.box[1]):
+            raise VidkitError(f"FX-24: mark box {self.box} has no size", fix="give a box [x0, y0, x1, y1] with x1 > x0 and y1 > y0")
+        if self.kind not in MARK_KINDS:
+            raise VidkitError(f"FX-24: unknown mark kind {self.kind!r}", fix=f"use one of: {', '.join(MARK_KINDS)}")
+        if self.grow < 0:
+            raise VidkitError(f"FX-24: mark grow must be >= 0, got {self.grow}", fix="use grow >= 0")
+        if self.until is not None and self.until <= self.start:
+            raise VidkitError(f"FX-24: mark until ({self.until}) must be after start ({self.start})", fix="set until > start")
