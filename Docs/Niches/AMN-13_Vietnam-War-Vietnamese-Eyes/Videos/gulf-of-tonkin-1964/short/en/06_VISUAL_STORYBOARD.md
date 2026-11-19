@@ -8,7 +8,7 @@
 - **Ngày lập:** 2026-11-19; bản 3 sửa theo review Tầng 6 của Owner ([`../owner_review/level_6.md`](../owner_review/level_6.md))
 - **Cổng chất lượng:** `QG-6` (sau đó phản biện độc lập `QG-7`, rồi 🔴 HUMAN GATE 2)
 - **Bản xem có ảnh:** [`06_VISUAL_STORYBOARD_review.html`](06_VISUAL_STORYBOARD_review.html) (sinh từ file này; sửa file này thì phải tạo lại)
-- **Trạng thái:** 🟡 Bản 3.1 sửa theo QG-7 ([`../07_REVIEW_REPORT.md`](../07_REVIEW_REPORT.md): nhãn S07, nhãn ships/boats ở S11, phụ đề dời lên y≈1460); Owner cần xem lại các shot S07, S09, S11. Bản 3 đã được duyệt: Owner đã duyệt Tầng 6 bản 3 (*"Duyệt Tầng 6"*, chat, 2026-11-19), sau khi sửa các điểm mức ưu tiên cao của review (mức 0 và mức 1). Chưa làm animatic; hai bản đồ mới (Luzon, Washington) vẫn là tư liệu cần dựng. Tầng 7 (phản biện độc lập) là bước kế
+- **Trạng thái:** 🟡 Bản 3.1 sửa theo QG-7 ([`../07_REVIEW_REPORT.md`](../07_REVIEW_REPORT.md): nhãn S07, nhãn ships/boats ở S11, phụ đề dời lên y≈1460); Owner đã duyệt bản 3.1 (*"ok duyệt"*, chat, 2026-11-19), gồm S07, S09, S11. Bản 3 đã được duyệt: Owner đã duyệt Tầng 6 bản 3 (*"Duyệt Tầng 6"*, chat, 2026-11-19), sau khi sửa các điểm mức ưu tiên cao của review (mức 0 và mức 1). Chưa làm animatic; hai bản đồ mới (Luzon, Washington) vẫn là tư liệu cần dựng. Tầng 7 (phản biện độc lập) là bước kế
 
 ---
 
@@ -115,8 +115,8 @@ Owner chọn các khung trong [`06_VISUAL_STORYBOARD_review.html`](06_VISUAL_STO
 | :---: | :--- | :--- |
 | S01, S02, S13 | Nền đen, chữ teletype | Thẻ giấy FX-07 sáng trên nền than; S01 chữ trích mờ (khoảng 0,3), S02 nhấn `TWO COMRADES`; S13 thẻ hai dòng `two comrades` / `two ships` và tên nghiên cứu |
 | S03, S04 | Một bản đồ nền tối, đường đứt nét | Một bản đồ liền 3K (địa hình, đường đồng mức, địa danh, lưới, thước, Hoàng Sa và Trường Sa theo D-147); đường nối là nét liền vẽ dần kèm chú giải `RADIO LINK · SCHEMATIC` (không đứt nét) |
-| S09 | Chấm ghim Washington trên nền khái niệm | Bản đồ sơ đồ bờ đông Hoa Kỳ có chấm `WASHINGTON`, lưới và thước tỷ lệ (Owner giữ bản này); trục kinh độ in `80°W…74°W` (bộ công cụ đã sửa nhãn bán cầu, QG-7 ERR-06) |
-| S10 | Dateline `AUGUST 5` | Bản đồ bờ biển Việt Nam, tiêu đề `AUGUST 5` trong khung bản đồ cùng dòng định vị |
+| S09 | Chấm ghim Washington trên nền khái niệm | Bản đồ 3K nền tối có địa hình, cùng kiểu S03 và S04: máy bắt đầu cận cảnh chấm `WASHINGTON` rồi kéo ra bờ đông Hoa Kỳ (Owner yêu cầu cùng kiểu với S04, 2026-11-19); trục kinh độ `W` (QG-7 ERR-06) |
+| S10 | Dateline `AUGUST 5` | Bản đồ 3K nền tối có địa hình, cùng kiểu S03 và S04: kéo ra từ bờ vịnh Bắc Bộ, tiêu đề `AUGUST 5` cùng dòng định vị |
 | S05, S07, S11, S12 | Trang tài liệu có nhãn | Các khung này đã dựng lại sau QG-7 (nhãn riêng từng trang, nhãn `SHIPS`/`BOATS` ở S11, `VA-68` cắt rộng, phụ đề y≈1460); khung cũ còn trong lịch sử git |
 | S03, S04, S08, S10, S13, S01, S02 | | Chưa dựng lại sau QG-7: S03 còn phụ đề B02 cũ ("…their crews take to be"), S08 còn nhãn nguồn `pp. 207 and 208`, mọi khung này còn phụ đề ở y≈1696 (bản dựng thật dùng y≈1460); dựng lại khi có giọng |
 

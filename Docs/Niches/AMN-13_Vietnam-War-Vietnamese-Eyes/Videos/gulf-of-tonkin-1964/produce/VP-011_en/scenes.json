@@ -406,7 +406,6 @@
             0.9,
             0.86
           ],
-          "push": 0.08,
           "fig": "SCHEMATIC",
           "title": "Washington",
           "subtitle": "Where the translation is sent",
@@ -418,7 +417,13 @@
               "land"
             ],
             "names": []
-          }
+          },
+          "zoom_from": [
+            -78.3,
+            -75.8,
+            38.2,
+            39.6
+          ]
         },
         {
           "fx": "FX-08",
@@ -497,7 +502,13 @@
               "land"
             ],
             "names": []
-          }
+          },
+          "zoom_from": [
+            105.4,
+            108.6,
+            19.0,
+            21.4
+          ]
         },
         {
           "fx": "FX-20",
