@@ -24,8 +24,10 @@
 | :--- | :--- | :--- |
 | **Tên kênh đề xuất (Khuyên dùng)** | **`Where They Stood: Vietnam War`**<br>*(Tên ngắn hiển thị: **`Where They Stood`**)* | Rút trực tiếp từ nguyên lý cốt lõi [D-095](../../../Decisions/D-095_amn13-story-begins-where-vietnamese-stood.md): *"Câu chuyện bắt đầu từ chỗ người Việt đứng"*. Tên gọi mang đậm tính điện ảnh và chiều sâu con người (*literary sensibility*, [D-098](../../../Decisions/D-098_amn13-cinematic-historical-prose.md)), gợi tò mò ngay lập tức cho khán giả Mỹ: *"Họ đã đứng ở đâu trong khoảnh khắc đó?"* |
 | **Handle định danh YouTube** | **`@WhereTheyStood`**<br>*(Dự phòng: `@WhereTheyStood.vietnam` hoặc `@WhereTheyStoodWar`)* | Ngắn gọn, dễ gõ, chuẩn xác thương hiệu |
-| **Khẩu hiệu chính (Tagline / Slogan)** | **`The Vietnam War, told from where they stood.`** | Định vị định danh một câu duy nhất: Khán giả sẽ được thấy cuộc chiến từ góc nhìn mặt đất mà sách giáo khoa hay Hollywood chưa từng kể |
-| **Khẩu hiệu phụ (Sub-tagline)** | `Primary Sources · Declassified Military Archives · The Human Ground Reality` | Dấu hiệu uy tín học thuật và tư liệu gốc |
+| **Khẩu hiệu chính (Tagline / Slogan — Đề xuất tối ưu theo Review.md)** | **`The Vietnam War, told through Vietnamese lives and perspectives.`** | Bao quát trọn vẹn cả hai trục nội dung [D-142](../../../Decisions/D-142_amn13-two-content-axes-military-and-human-stories.md) (hoạt động quân sự và số phận con người), diễn đạt tự nhiên và giàu tính biên tập trong tiếng Anh |
+| **Khẩu hiệu thương hiệu ngắn (Brand Hook)** | `The Vietnam War, through Vietnamese eyes.` | Ngắn gọn, đanh thép, tối ưu cho đoạn giới thiệu kênh hoặc teaser video ngắn |
+| **Khẩu hiệu gốc định vị (Editorial Origin)** | `The Vietnam War, told from where they stood.` | Định vị cội nguồn từ chỗ người lính/nhân chứng đứng trên mặt đất |
+| **Khẩu hiệu phụ (Sub-tagline)** | `Military Operations · Personal Histories · Archival Records` | Ba trụ cột phương pháp luận và nguồn sử liệu của kênh |
 
 ### 1.2. Các phương án tên kênh thay thế (Dự phòng cho owner lựa chọn)
 1. **Phương án 2: `The Other Wire: Vietnam War`** (Handle: `@TheOtherWire`)
@@ -39,29 +41,42 @@
 
 ## 2. `CH-2` — Hình ảnh Nhận diện Kênh (Avatar, Banner, Watermark)
 
-Toàn bộ các tệp đồ họa chuẩn đã được thiết kế và lưu trữ tại thư mục [`Art/`](Art/):
+Toàn bộ các tệp đồ họa chuẩn đa phương án đã được kết xuất và lưu trữ tại thư mục [`Art/`](Art/):
 
 ### 2.1. Ảnh đại diện (Profile Picture / Avatar 800×800 px)
-- **Phương án A (Khuyên dùng — Hành động lịch sử):** [`Art/avatar-800x800-A-torpedo-boat.jpg`](Art/avatar-800x800-A-torpedo-boat.jpg)
+
+Kênh chuẩn bị sẵn 4 phương án thiết kế để Owner lựa chọn tùy theo giai đoạn phát triển:
+
+- **Phương án A (Hành động lịch sử — Khuyên dùng cho giai đoạn đầu):** [`Art/avatar-800x800-A-torpedo-boat.jpg`](Art/avatar-800x800-A-torpedo-boat.jpg)
   - *Chủ thể:* Bức ảnh lịch sử xác thực từ Hải quân Hoa Kỳ (NHHC / NARA `USN-711523`) chụp ngày 2/8/1964 trong Sự kiện Vịnh Bắc Bộ: Tàu phóng lôi hải quân Việt Nam rẽ sóng tấn công dưới làn đạn pháo.
-  - *Xử lý mỹ thuật:* Độ tương phản cao, tông màu bạc chì ấm (*warm silver-charcoal*), viền vàng kim bảo vệ vùng an toàn tròn ($760\text{ px}$) giúp hiển thị sắc nét ở cả cỡ nhỏ $98\text{ px}$ (mobile) và $40\text{ px}$ (bình luận).
-- **Phương án B (Quân hiệu La bàn cổ điển):** [`Art/avatar-800x800-B-insignia.jpg`](Art/avatar-800x800-B-insignia.jpg)
+  - *Xử lý mỹ thuật:* Độ tương phản cao, tông màu than chì ấm, viền vàng kim bảo vệ vùng an toàn tròn ($760\text{ px}$) sắc nét ở cả cỡ nhỏ $98\text{ px}$ (mobile) và $40\text{ px}$ (bình luận).
+- **Phương án B (Quân hiệu La bàn cổ điển dập nổi):** [`Art/avatar-800x800-B-insignia.jpg`](Art/avatar-800x800-B-insignia.jpg)
   - *Chủ thể:* Quân hiệu la bàn lịch sử với chữ lồng `WTS` dập nổi vàng kim trên nền xanh hải quân tối (`#10141A`), trang nghiêm và chuẩn mực tài liệu quân sự.
+- **Phương án C (Chân dung Người lính / Nhân chứng thực địa — Trục Human Stories):** [`Art/avatar-800x800-C-human-eyewitness.jpg`](Art/avatar-800x800-C-human-eyewitness.jpg)
+  - *Chủ thể:* Chân dung nhân chứng lịch sử quan sát chiến trường với ánh mắt trầm tĩnh kiên định; viền vàng kim kép; đại diện hoàn hảo cho trục trải nghiệm con người.
+- **Phương án D (La bàn Hàng hải Tối giản — Phong cách Ấn phẩm Nghiên cứu):** [`Art/avatar-800x800-D-minimal-compass.jpg`](Art/avatar-800x800-D-minimal-compass.jpg)
+  - *Chủ thể:* Biểu tượng la bàn 8 cánh tối giản thanh lịch, chữ lồng `WTS` trung tâm; không chi tiết bịa; mang cảm giác một viện nghiên cứu hoặc bảo tàng tài liệu lịch sử uy tín lâu dài (như IWM).
 
 ### 2.2. Ảnh bìa YouTube (Banner Image 2560×1440 px)
-- **Tệp chính thức:** [`Art/banner-2560x1440.jpg`](Art/banner-2560x1440.jpg), thiết kế chuẩn hóa ngày 2026-11-19 theo hai trục nội dung ngang hàng ([D-142](../../../Decisions/D-142_amn13-two-content-axes-military-and-human-stories.md)) và bản sắc Đồng Chiến Trận (*Battlefield Bronze* / [D-110](../../../Decisions/D-110_amn13-visual-and-technical-pack-properties.md)).
-- **Bố cục hai cánh & trung tâm an toàn:**
-  - **Nền tổng thể:** Than vi phim hồ sơ sâu (`#0B0E13` đến `#14181F`) kết hợp chuyển sắc góc tối (cinematic vignette) và vạch tọa độ hải quân nhẹ.
-  - **Cánh trái (Trục 1 — Lịch sử tác chiến quân sự):** Ảnh tư liệu lịch sử xác thực về hải chiến Vịnh Bắc Bộ 1964 (Hải quân Mỹ / NHHC `USN-711523`, phạm vi công cộng), hòa sắc mềm vào nền than chì.
-  - **Cánh phải (Trục 2 — Hồ sơ giải mật & Tọa độ thực địa):** Hải đồ tác chiến và nhật ký điều động giải mật của Hải quân Mỹ (`NH 96349`, phạm vi công cộng), hòa sắc tinh tế.
-  - **Trung tâm (Vùng an toàn 1546 × 423 px cho Mobile & Desktop):**
-    - Tiêu đề phụ: `VIETNAM WAR DOCUMENTARY ARCHIVES` kèm vạch chỉ vàng đồng.
-    - Tên kênh chính thức: **`WHERE THEY STOOD`** (Source Serif 4 Semibold, dập nổi quyền uy).
-    - Khẩu hiệu chính thức: *"The Vietnam War, told from where they stood."* (Source Serif 4 Italic).
-    - Định vị 2 trục nội dung (D-142): `AXIS 1: MILITARY HISTORY & OPERATIONS` | `AXIS 2: HUMAN STORIES FROM THE GROUND`.
-    - Dấu hiệu tin cậy phương pháp luận: `DECLASSIFIED RECORDS · PRIMARY TESTIMONIES · HISTORICAL CLARITY`.
-- **Tương thích đa màn hình:** Đảm bảo 100% chữ và nhận diện thương hiệu nằm trọn vẹn trong vùng an toàn $1546 \times 423\text{ px}$; mở rộng sang $2560 \times 423\text{ px}$ trên Desktop và $2560 \times 1440\text{ px}$ trên Smart TV 4K.
-- **Tệp xem trước vùng cắt thiết bị:** [`Art/preview-banner-safezone.jpg`](Art/preview-banner-safezone.jpg).
+
+Kênh lưu trữ 4 concept thiết kế độc lập, trong đó **Concept A** được chọn làm ảnh bìa chính thức:
+
+1. **Concept A (Khuyên dùng số 1 — The Human Record — Tệp chính thức):** [`Art/banner-2560x1440.jpg`](Art/banner-2560x1440.jpg) (bản sao lưu: [`Art/banner-concept-A-human-record.jpg`](Art/banner-concept-A-human-record.jpg))
+   - *Phong cách:* Giấy ngà vi phim cổ kính (`#EBE7DE`) kết hợp mực than chì in biên tập (`#1C1917`), mang chất ấn phẩm tư liệu lâu đời của một viện bảo tàng lịch sử (tương tự Imperial War Museums).
+   - *Bố cục 2 khung tư liệu kể chuyện:*
+     - Khung trái: Tư liệu con người trong chiến tranh (sĩ quan / nhân chứng quan sát biển khơi, `VA-13`).
+     - Khung phải: Sa bàn bản đồ Vịnh Bắc Bộ có địa danh cụ thể (Hòn Mê, Sông Gianh, `VA-65`).
+   - *Khối chữ trung tâm (Vùng an toàn 1544 × 423 px):*
+     - Tên kênh: **`Where They Stood`** (Source Serif 4 Semibold, trang trọng).
+     - Khẩu hiệu: *"The Vietnam War, told through Vietnamese lives and perspectives."*
+     - Dòng định danh: `HISTORICAL DOCUMENTARY · VIETNAM WAR`.
+2. **Concept B (The Historical Archive — Trang bìa hồ sơ giải mật):** [`Art/banner-concept-B-historical-archive.jpg`](Art/banner-concept-B-historical-archive.jpg)
+   - *Phong cách:* Bìa hồ sơ lưu trữ nghiên cứu học thuật trên nền xanh đen phiến đá, thẻ hồ sơ giấy ngà trung tâm, định vị phong cách bằng chứng lịch sử (evidence-based).
+3. **Concept C (The People and the Place — Con người & Không gian):** [`Art/banner-concept-C-people-and-place.jpg`](Art/banner-concept-C-people-and-place.jpg)
+   - *Phong cách:* Đối chiếu trực quan giữa con người và bối cảnh chiến trường; khẩu hiệu: *"The Vietnam War, through Vietnamese eyes."*
+4. **Concept D (Weathered Military Brass — Đồng chiến trận nền tối vi phim):** [`Art/banner-military-brass.jpg`](Art/banner-military-brass.jpg)
+   - *Phong cách:* Nền than vi phim đen sâu (`#0B0E13`), dập nổi vàng đồng, hai cánh là tàu phóng lôi lướt sóng và hải đồ tác chiến giải mật.
+- **Tệp xem trước vùng cắt đa thiết bị:** [`Art/preview-banner-safezone.jpg`](Art/preview-banner-safezone.jpg) (Mobile 1544 × 423 px, Desktop 2560 × 423 px, TV 2560 × 1440 px).
 
 ### 2.3. Dấu mờ góc video (Video Watermark 150×150 px)
 - **Tệp chính thức:** [`Art/watermark-150x150.png`](Art/watermark-150x150.png)
