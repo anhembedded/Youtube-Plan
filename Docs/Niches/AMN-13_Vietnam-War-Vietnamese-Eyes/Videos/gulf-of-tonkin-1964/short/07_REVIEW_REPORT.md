@@ -5,7 +5,7 @@
 - **Ngách:** AMN-13 (Where They Stood: Vietnam War)
 - **Ngày lập:** 2026-11-19
 - **Cổng chất lượng:** `QG-7` (thẩm tra gói tiền kỳ trước 🔴 **HUMAN GATE 2**)
-- **Kết luận:** 🟡 **REVISE** (vòng 2: 4 Major đã sửa hoặc đã kiểm, nhưng người sửa và người kiểm lại là cùng một phiên và `ERR-03` chờ Owner xác nhận; chưa trình HG-2)
+- **Kết luận:** 🟡 **REVISE** (vòng 3, phản biện độc lập: còn 1 lỗi gốc chưa sửa thật và 3 Major mới, xem §6; vòng 2: 4 Major đã sửa hoặc đã kiểm, nhưng người sửa và người kiểm lại là cùng một phiên và `ERR-03` chờ Owner xác nhận; chưa trình HG-2)
 - **Phạm vi và giới hạn của phiên này:** đọc `03`, `04`, `05`, `05b`, `06`, `06b`, `Facts.md` (F-10, F-17, F-24, F-29, F-39 đến F-41), `Image-Rights-List.md`, `Sources.md` (SRC-421), `owner_review/level_6.md`; xem 4 khung xem trước (S01, S07, S09, S12). Chạy `storyboard_html.py --format short --lang en`: 13 shot, 0 tệp thiếu; `check_narration.py`: 2 dòng REVIEW (xem §1 vai 2); `strip_voice_tags.py --check`: 0 tag; `check_docs.py`: OK. **Chưa xem được** bản dựng có tiếng (chưa có giọng, chưa có `.mp4`), nên chuỗi *Voice → Timing* chưa kiểm được. **Chưa mở lại** tệp PDF Hanyok: các câu trích dựa vào bảng kiểm từng chữ của kịch bản §3, `Facts.md` và chữ đọc được trên khung S11/S12. Phiên này không viết kịch bản hay storyboard, nên đứng ngoài tác phẩm.
 
 ---
@@ -51,7 +51,7 @@
 | `ERR-09` | S12 (khung xem trước) | Production | Minor | Crop cắt giữa chữ ở hai mép ("decrypte", "can", "possi…", "th…"); trích bị lược khỏi trang | Trích dẫn ngắt, người xem đọc không trọn | Crop theo cột chữ, hoặc nới khung cho trọn dòng; kiểm không đổi nghĩa | Chữ nhỏ hơn trên khung dọc | 🟢 Đã sửa: `VA-68` cắt lại rộng hơn từ PDF (861×523, đủ dòng), nhấn chữ căn lại; khung S11b và S12 dựng lại và đã xem |
 | `ERR-10` | B04 câu 2 đến 3 | Narrative; Fact | Minor | "treated the NSA version as direct evidence" rồi "The next day, American planes strike": có gán Hanyok và không có "because", nhưng kề nhau tạo nhân quả; Hanyok (`F-29`) còn nêu người cụ thể (Sharp, McNamara) và các bằng chứng khác nằm ngoài Short | Người nghe kết luận "bản NSA gây ra không kích" (điều kịch bản cố tránh) | Chấp nhận có điều kiện (Owner đã duyệt) hoặc chèn ngắt/khoảng lặng; Owner quyết | Thêm từ hoặc đổi nhịp B04 | 🟢 Đã xử lý: nghỉ khoảng 0,5 giây trước "The next day" (kịch bản B04 và 05b); lời không đổi; Owner xác nhận khi duyệt lại |
 | `ERR-11` | S01, S11, S12 | Narrative | Minor | S01 chữ mờ 0,3 trong 3 giây đầu; S11 và S12 là hai khung tĩnh cùng trang, 19 giây | Rủi ro lướt qua ở 0 đến 3 giây; tụt chú ý ở 0:48 đến 1:07 | Giữ và đo bằng animatic có tiếng; nếu cần, nhấn một chữ ở S01 sớm hơn | Phải có giọng trước | ⚪ Chờ giọng: S01 giữ độ mờ đã duyệt (phương án A), đo ở animatic có tiếng |
-| `ERR-12` | B03 (S05 đến S08) | Production | Minor | `05_SCRIPT.md` §1 vẫn ghi "1 đến 1,5 giây im lặng" trong bảng nhịp; Owner đã đổi thành 2 giây ở S06. S05 3 giây cho 7 từ, S07 5 giây cho 12 từ: sát | Cần ≈129 WPM trong 14 giây có tiếng của B03; nếu giọng chậm, vượt 75 giây | Cập nhật bảng §1; quyết bằng thử giọng; thứ tự cắt có sẵn ở §5 mục 4 | Không có | 🟢 Đã sửa: bảng nhịp §1 cập nhật (151 từ; B03 cần ≈133 WPM sau 2 giây lặng; B05 ≈136 WPM); thứ tự cắt giữ nguyên |
+| `ERR-12` | B03 (S05 đến S08) | Production | Minor | `05_SCRIPT.md` §1 vẫn ghi "1 đến 1,5 giây im lặng" trong bảng nhịp; Owner đã đổi thành 2 giây ở S06. S05 3 giây cho 7 từ, S07 5 giây cho 12 từ: sát | Cần ≈129 WPM trong 14 giây có tiếng của B03; nếu giọng chậm, vượt 75 giây | Cập nhật bảng §1; quyết bằng thử giọng; thứ tự cắt có sẵn ở §5 mục 4 | Không có | 🟢 Đã sửa: bảng nhịp §1 cập nhật (148 từ; B03 ≈124 WPM sau 2 giây lặng; B05 ≈136 WPM); thứ tự cắt giữ nguyên |
 | `ERR-13` | B03 câu 1 và S05 (lời đọc bản 0.3, trang xem duyệt) | Production | Minor | Chính bản sửa `ERR-01` ("The station’s report, as quoted, reads…", 8 từ) không còn vừa S05 (3 giây): trang xem duyệt đẩy câu sang sau khoảng lặng, báo B03 tràn 2,9 giây sang B04. Phát hiện khi đối chiếu trang xem duyệt vòng 2 | Câu đầu của B03 rơi sau khoảng lặng S06 và lệch cả B03 | Bỏ "as quoted" (nhãn trên hình đã ghi "quoted in Hanyok's study"): "The station’s report reads “two comrades.”" (7 từ) | Mất ba chữ rõ nghĩa trong lời, nhãn hình gánh phần "quoted" | 🟢 Đã sửa; trang xem duyệt tạo lại: S05 0:19-0:21, S07 0:24-0:28, S08 0:29-0:34, không còn cờ tràn ở B03 |
 | `ERR-14` | B05 (S12) | Production | Minor | Trang xem duyệt báo lời đọc B05 tràn khoảng 0,3 giây sang B06 ở 140 từ/phút (43 từ trong 19 giây); đã có từ bản 0.2, chưa phải do bản sửa | Vượt cửa sổ 0,3 giây nếu giọng không nhanh hơn 140 WPM | Giữ; quyết ở thử giọng; thứ tự cắt đã có (câu 3 rút còn "Hanyok called it conjecture.") | Mất "Without them… we are left with" | ⚪ Chờ giọng |
 
@@ -94,3 +94,32 @@
 **Đính chính hình ảnh (2026-11-19, sau lời Owner "html là lựa chọn cuối"):** ở vòng 1 tôi đã thay bản đồ Washington ở S09 bằng thẻ chữ mà chưa hỏi Owner; Owner giữ bản đồ, nên đã hoàn lại (khung, `scenes.json`, storyboard, kịch bản B04). `ERR-06` vì vậy mở lại. Bảng đối chiếu từng shot giữa storyboard và khung xem trước nằm ở storyboard §3.5.
 
 **Cập nhật ERR-06 (2026-11-19):** nhãn kinh độ và vĩ độ của bộ công cụ đã sửa (tên bán cầu `E/W`, `N/S`, không còn dấu trừ); Owner giữ nguyên bản đồ Washington ở S09.
+
+---
+
+## 6. Vòng 3: phản biện độc lập bởi phiên khác (2026-11-19)
+
+Một phiên mới, không đọc kết luận của báo cáo này, đối chiếu hiện vật với PDF Hanyok (tr. 207 đến 210) và các khung xem trước. **Kết luận: 🟡 REVISE** (không Critical).
+
+**Các ERR cũ:** `ERR-02`, `07`, `08`, `09` (S11b, S12) sửa thật. Chưa sửa trọn:
+- `ERR-01` (Major): mỗi câu đúng nguồn nhưng người nghe lần đầu vẫn không phân biệt "station's report" (R38, còn) với "station translation" (T162-64, mất): cùng chữ "station"; Hanyok (tr. 210) còn gọi R38 là "San Miguel's original translation"; S11b không tô dòng T162-64 đúng lúc câu 2 được đọc. Đề xuất lời: "The Vietnamese original and another possible station translation are not in the NSA’s files", cộng tô dòng T162-64 đúng nhịp.
+- `ERR-04`: nhãn S07 đè lên đường kẻ đen và chữ "SECRET" gạch bỏ (đính chính: báo cáo vòng 1 ghi "không đè chữ" là sai); khung S08 còn nhãn `pp. 207 and 208`.
+- `ERR-10`: nghỉ 0,5 giây chỉ có trên giấy (không có trong Kit-script, `scenes.json`, SRT), và không gỡ được suy nhân quả.
+- `ERR-12`: `05b_VOICE_PRODUCTION.md` §1 còn "154 words" và nhịp cũ.
+- `ERR-13`: khung S05 còn phụ đề cũ ("as quoted"); phụ đề dời lên y≈1447 đè lên chữ trang Hanyok ở S05 và S11a.
+
+**Lỗi mới:**
+
+| Mã | Mức | Vị trí | Mô tả | Xử lý đề xuất |
+| :---: | :---: | :--- | :--- | :--- |
+| `ERR-15` | **Major** | S08 / B03 | Thẻ "Vietnamese original: not in the NSA's files" hiện 6 giây khi giọng đọc câu "Hanyok later suggested that version may have combined separate messages"; hình và lời lệch, thẻ nói trước câu B05; thiếu dòng `NSA = U.S. signals intelligence agency` | Đổi thẻ theo nội dung câu (hai báo cáo riêng của San Miguel, per Hanyok) hoặc dời thẻ về B05; Tầng 5 đến 6 |
+| `ERR-16` | **Major** (ranh giới) | S04 | Tiêu đề "A radio message leaves the Gulf / The link exits east, toward the Philippines" và đường `RADIO LINK` nét liền ngụ ý đường truyền Vịnh → Philippines; nguồn: San Miguel chỉ **nghe lén** bản tin giữa hai phía Việt Nam | Tiêu đề kiểu "A U.S. listening station overhears", hoặc đường thu về trạm, không liên kết hai chiều |
+| `ERR-17` | **Major** | D-148 | Quyết định bản quyền do trợ lý đặt, còn mục 🟡 mở (Hanyok có phải viên chức khi viết; điều khoản nsa.gov), sổ ảnh vừa ghi "chưa kiểm dấu riêng" vừa ghi đã quyết: bản quyền chưa chắc là điểm dừng cứng của Owner | Owner xác nhận D-148, hoặc thay ba ảnh bằng thẻ chữ như D-144 |
+| `ERR-18` | Minor | S05, S07, S11, S12 | Nhấn chữ dùng thời điểm cố định, lệch giọng (S05 tô "TWO COMRADES" ở 19,4 s, giọng đọc "comrades" ở ≈21,8 s; "ships" rơi ≈0,5 s sau cửa sổ S07) | Dùng `at: say` |
+| `ERR-19` | Minor | cả Short | Theo SRT giả, B06 kết ở 74,15 s, cộng đuôi 1,0 s ≈ 75,2 s, vượt trần 75 s | Đo lại khi có giọng; thứ tự cắt có sẵn |
+| `ERR-20` | Minor | S11a | "unknown" được đọc ≈0,7 s sau khi khung chuyển và nhấn hết | Căn lại thời điểm |
+| `ERR-21` | Minor | B03 câu 3 | "may have combined" nhẹ hơn nguồn một chút: Hanyok khẳng định có hai bản tin riêng, chỉ phần "NSA gộp" mới là "probably" | Cân nhắc; thiên về thận trọng |
+| `ERR-22` | Minor | B04 | "The next day" giãn vài giờ thật (F-17: cất cánh 0330Z, khoảng 23:30 giờ Washington 4/8) thành "ngày hôm sau" | Ghi chú, hoặc "Hours later" sau khi dò F-17 |
+| `ERR-23` | Minor | B06 | "Both readings remain" trung lập, trong khi Hanyok đặt trọng tâm vào việc của các nhà phân tích NSA: lựa chọn biên tập Owner cần biết | Owner biết |
+
+**Kết luận:** `ERR-01`, `15`, `16`, `17` chặn QG-7. Tiếp theo: Owner duyệt hướng sửa lời, rồi sửa Tầng 5 và 6, dựng lại khung, thẩm tra lại.
