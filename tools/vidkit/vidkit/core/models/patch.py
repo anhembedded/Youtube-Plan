@@ -83,7 +83,10 @@ class ImagePatch:
         px, py = self.position
         lx, ly = xy[0] - px, xy[1] - py
         if 0 <= lx < self.width and 0 <= ly < self.height:
-            return self.image.getpixel((lx, ly))
+            pixel = self.image.getpixel((lx, ly))
+            if (self.opaque or self.image.mode == "RGB") and isinstance(pixel, tuple) and len(pixel) == 3:
+                return pixel + (255,)
+            return pixel
         return (0, 0, 0, 0)
 
     def tobytes(self) -> bytes:

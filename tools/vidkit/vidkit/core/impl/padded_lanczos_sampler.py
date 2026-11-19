@@ -62,23 +62,29 @@ class PaddedLanczosSampler(ImageSampler):
         base.paste(rgba, (0, 0), rgba)
         return base
 
-    def sample(self, picture: Picture, crop: Crop, frame_size: tuple[int, int]) -> ImagePatch:
+    def _sample_with(self, picture: Picture, crop: Crop, frame_size: tuple[int, int], cache: bool) -> ImagePatch:
         w, h = frame_size
         k = 1
         while k < MAX_REDUCE and crop.width / w >= 3 * k:
             k *= 2
-        flat = self._cached(picture, ("flat",), lambda: self._flat(picture))
-        base = self._cached(picture, ("reduced", k), lambda: flat.reduce(k)) if k > 1 else flat
+        flat = self._cached(picture, ("flat",), lambda: self._flat(picture)) if cache else self._flat(picture)
+        base = (self._cached(picture, ("reduced", k), lambda: flat.reduce(k)) if cache else flat.reduce(k)) if k > 1 else flat
         left, top, cw = crop.left / k, crop.top / k, crop.width / k
         ch = cw * h / w
         bw, bh = base.size
         px, py = max(0.0, -left, left + cw - bw), max(0.0, -top, top + ch - bh)
         if px > 0 or py > 0:
             mx, my = int(px // MARGIN_STEP + 1) * MARGIN_STEP, int(py // MARGIN_STEP + 1) * MARGIN_STEP
-            base = self._cached(picture, ("padded", k, mx, my), lambda: self._pad(base, picture.backdrop, mx, my))
+            base = self._cached(picture, ("padded", k, mx, my), lambda: self._pad(base, picture.backdrop, mx, my)) if cache else self._pad(base, picture.backdrop, mx, my)
             left, top = left + mx, top + my
-        im = base.resize((w, h), Image.Resampling.LANCZOS, box=(left, top, left + cw, top + ch)).convert("RGBA")
+        im = base.resize((w, h), Image.Resampling.LANCZOS, box=(left, top, left + cw, top + ch))
         return ImagePatch(im, (0, 0), opaque=True, full_size=frame_size)
+
+    def sample(self, picture: Picture, crop: Crop, frame_size: tuple[int, int]) -> ImagePatch:
+        return self._sample_with(picture, crop, frame_size, cache=True)
+
+    def sample_uncached(self, picture: Picture, crop: Crop, frame_size: tuple[int, int]) -> ImagePatch:
+        return self._sample_with(picture, crop, frame_size, cache=False)
 
     @staticmethod
     def _pad(base: Image.Image, colour, mx: int, my: int) -> Image.Image:

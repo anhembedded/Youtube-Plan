@@ -56,7 +56,7 @@ class CvLanczosSampler(ImageSampler):
         if self._fallback is not None:
             self._fallback.clear_cache()
 
-    def _array_of(self, picture: Picture) -> object:
+    def _array_of(self, picture: Picture, cache: bool = True) -> object:
         if picture.array is not None:
             return picture.array
         def _make():
@@ -66,20 +66,21 @@ class CvLanczosSampler(ImageSampler):
             base = Image.new("RGBA", rgba.size, picture.backdrop + (255,))
             base.alpha_composite(rgba)
             return np.asarray(base)
-        return self._cached(picture, ("arr",), _make)
+        return self._cached(picture, ("arr",), _make) if cache else _make()
 
-    def sample(self, picture: Picture, crop: Crop, frame_size: tuple[int, int]) -> ImagePatch:
+    def _sample_with(self, picture: Picture, crop: Crop, frame_size: tuple[int, int], cache: bool) -> ImagePatch:
         if cv2 is None or np is None or self._fallback is not None:
             if self._fallback is None:
                 self._fallback = PaddedLanczosSampler(self._max)
-            return self._fallback.sample(picture, crop, frame_size)
+            return self._fallback.sample(picture, crop, frame_size) if cache else self._fallback.sample_uncached(picture, crop, frame_size)
         w, h = frame_size
         k = 1
         while k < MAX_REDUCE and crop.width / w >= 3 * k:
             k *= 2
-        arr = self._array_of(picture)
+        arr = self._array_of(picture, cache=cache)
         if k > 1 and min(arr.shape[1] // k, arr.shape[0] // k) >= 1:
-            arr = self._cached(picture, ("red", k), lambda: cv2.resize(arr, (arr.shape[1] // k, arr.shape[0] // k), interpolation=cv2.INTER_AREA))
+            make_red = lambda: cv2.resize(arr, (arr.shape[1] // k, arr.shape[0] // k), interpolation=cv2.INTER_AREA)
+            arr = self._cached(picture, ("red", k), make_red) if cache else make_red()
         else:
             k = 1
         cw = crop.width / k
@@ -92,3 +93,9 @@ class CvLanczosSampler(ImageSampler):
         res[:, :, 3] = 255
         im = Image.fromarray(res, "RGBA")
         return ImagePatch(im, (0, 0), opaque=True, full_size=frame_size)
+
+    def sample(self, picture: Picture, crop: Crop, frame_size: tuple[int, int]) -> ImagePatch:
+        return self._sample_with(picture, crop, frame_size, cache=True)
+
+    def sample_uncached(self, picture: Picture, crop: Crop, frame_size: tuple[int, int]) -> ImagePatch:
+        return self._sample_with(picture, crop, frame_size, cache=False)

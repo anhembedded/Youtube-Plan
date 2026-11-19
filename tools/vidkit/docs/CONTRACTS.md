@@ -157,7 +157,7 @@ Tiền điều kiện là điều bên gọi bảo đảm; hậu điều kiện 
 | `Interpolator.blend(a, b, t)` (đã cài) | `a`, `b` cùng kiểu (số thực hoặc bộ số cùng độ dài) | không kẹp `t`; `blend(a, b, 0) = a`, `blend(a, b, 1) = b` | `ValueError` khi khác kiểu |
 | `CropPlanner.plan(box, image_size, frame_size)`, `whole_image(...)` (đã cài) | `box` theo ảnh thật; kích thước dương | `Crop` đã kẹp (kẹp riêng từng trục; tiêu điểm theo chiều cao khung); `whole_image` trả hộp ôm cả ảnh | `ValueError` |
 | `CropPath.crop_at(t)` (đã cài) | `t` thời gian cảnh | giữ hộp đầu trước khóa đầu và hộp cuối sau khóa cuối; hai khóa cùng thời điểm thì lấy khóa sau | — |
-| `ImageSampler.sample(picture, crop, frame_size)` (đã cài) | — | trả `ImagePatch` RGBA đục (`opaque=True`) cỡ `frame_size` tại vị trí `(0, 0)`; ảnh có alpha được trải lên màu nền; kết quả không phụ thuộc lịch sử gọi (EPIC-016E) | — |
+| `ImageSampler.sample(picture, crop, frame_size)`, `sample_uncached(...)` (đã cài) | — | trả `ImagePatch` đục (`opaque=True`, RGB hoặc RGBA) cỡ `frame_size` tại vị trí `(0, 0)`; ảnh có alpha được trải lên màu nền; kết quả không phụ thuộc lịch sử gọi (EPIC-016E); `sample_uncached` bỏ qua ghi bộ đệm (EPIC-016I) | — |
 | `Camera.crop_at(t)`, `transform_at(t)` (đã cài) | — | cùng `Camera` và `t` cho cùng kết quả cho mọi lớp dùng chung; `transform_at` ánh xạ ảnh thật lên khung con mà sampler vẽ | — |
 | `CameraFactory.build(keys, image_size, frame_size)` (đã cài) | `keys` sắp xếp; `image_size` đúng cỡ ảnh | một `Camera` | `VidkitError` khi khóa rỗng hay không sắp xếp |
 | `FontSource.load(size, bold)` | `size` điểm ảnh | cùng đối số cho cùng font | lớp con của `VidkitError` nêu tệp (`assets`: `FontNotFound` liệt kê mọi nơi đã tìm) |

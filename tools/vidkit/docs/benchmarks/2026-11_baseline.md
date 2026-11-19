@@ -129,3 +129,17 @@ vidkit bench Docs/Niches/AMN-8_Museum-Object-Stories/Videos/dong-son-short-sword
 | `MapJourney` | 10.38 ms | **9.80 ms** |
 | `Loupe` | 18.22 ms | **8.57 ms** |
 | `Timeline` | 19.90 ms | **12.56 ms** |
+
+---
+
+## 6. Kết quả phần việc không chờ (Tiêu chí 4 & 5 của EPIC-016I, 2026-11-19)
+
+1. **Bỏ `.convert("RGBA")` thừa trong `PaddedLanczosSampler` (Tiêu chí 4):**
+   - Đo microbenchmark trên ảnh mẫu `S1_motion-canvas-editor.jpg` (`1600 × 1000` → `1080 × 1920`, `N = 50`): **40.97 ms/lần gọi** khi trả `ImagePatch` RGB đục (`opaque=True`), so với **62.10 ms/lần gọi** khi ép `.convert("RGBA")` (tiết kiệm **~21.14 ms/lần gọi**, **0 bytes sai khác** khi chuyển sang RGBA).
+   - Trên máy Windows này chưa cài `cv2`/`numpy` (`has_opencv() == False`), nên bảng so sánh OpenCV (Tiêu chí 1) và quyết định của owner (Tiêu chí 2) đang chờ chạy trên máy có `opencv-python`.
+2. **`FootageLayer` (FX-17) không làm bẩn `ImageSampler._cache` (Tiêu chí 5):**
+   - `FootageLayer` gọi `sampler.sample_uncached(...)` và truyền thẳng khung RGB (hoặc RGBA) vào `Picture` không qua `RGB -> RGBA -> RGB`.
+   - Kiểm chứng với 30 khung `1080p → 1080×1920`: `ImageSampler._cache` giữ nguyên kích thước trước đó (`cache_len = 2`, 0 mục mới chèn thêm).
+3. **Đo `vidkit bench --profile-only --every-k 6` ở `1080 × 1920` sau sửa (2026-11-19):**
+   - `VP-901_en`: `Total Frame Draw` **129.4 ms/khung** (`ImageLayer` 102.7 ms, `SplitCompare` 110.1 ms, `PanTiltReveal` 77.3 ms, `InfoCard` 4.7 ms).
+   - `VP-001_en`: `Total Frame Draw` **120.2 ms/khung** (`PanTiltReveal` 72.9 ms, `SplitCompare` 162.6 ms, `ImageLayer` 134.2 ms, `InfoCard` 2.8 ms). *(Lưu ý: độ trễ tổng phụ thuộc tải CPU nền trên máy Windows tại thời điểm đo; phần `ImageSampler` vẫn chiếm >75 % thời gian vẽ đơn tiến trình, xác nhận nhu cầu giải quyết Tiêu chí 1–3 và EPIC-016J).*

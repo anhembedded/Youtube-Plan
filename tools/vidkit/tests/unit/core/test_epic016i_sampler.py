@@ -1,0 +1,62 @@
+"""Tests for EPIC-016I: RGB ImagePatch from PaddedLanczosSampler and uncached FootageLayer sampling."""
+from __future__ import annotations
+
+import unittest
+
+from PIL import Image
+
+from tests.fakes.doubles import flat_footage, make_ctx, make_picture
+from vidkit.core import Crop, PaddedLanczosSampler, PillowCanvas, Picture
+from vidkit.fx import FootageLayer
+
+
+class TestEpic016iSampler(unittest.TestCase):
+    def test_padded_lanczos_sampler_returns_rgb_patch_with_opaque_getpixel(self):
+        pic = make_picture(200, 120, rect=(40, 20, 120, 80), colour=(210, 40, 30))
+        patch = PaddedLanczosSampler().sample(pic, Crop(0.0, 0.0, 200.0), (100, 60))
+        self.assertEqual(patch.image.mode, "RGB")
+        self.assertTrue(patch.opaque)
+        self.assertEqual(len(patch.getpixel((30, 20))), 4)
+        self.assertEqual(patch.getpixel((30, 20))[3], 255)
+        canvas = PillowCanvas((100, 60), (0, 0, 0))
+        canvas.paste(patch, (0, 0))
+        self.assertEqual(canvas.image.mode, "RGBA")
+        self.assertEqual(canvas.image.tobytes(), patch.to_image().tobytes())
+
+    def test_footage_layer_does_not_pollute_sampler_cache(self):
+        ctx = make_ctx()
+        sampler = PaddedLanczosSampler(max_cached=2)
+        still_pic = Picture(Image.new("RGB", (80, 60), (12, 34, 56)), (0, 0, 0))
+        sampler.sample(still_pic, Crop(0, 0, 80), (40, 30))
+        cached_keys_before = list(sampler._cache.keys())
+        self.assertEqual(len(cached_keys_before), 1)
+
+        clip = flat_footage([(100, 110, 120)] * 20)
+        fl = FootageLayer(clip, sampler, "NARA", (0.0, 2.0))
+        canvas = PillowCanvas((40, 30), (0, 0, 0))
+        for i in range(10):
+            fl.draw(canvas, i * 0.1, ctx)
+        self.assertEqual(list(sampler._cache.keys()), cached_keys_before)
+
+        inset = FootageLayer(clip, sampler, "NARA", (0.0, 2.0), rect=(0.1, 0.1, 0.5, 0.5), fade=(0.2, 0.2))
+        for i in range(5):
+            inset.draw(canvas, i * 0.2, ctx)
+        self.assertEqual(list(sampler._cache.keys()), cached_keys_before)
+
+    def test_padded_lanczos_zero_diff_edge_cases(self):
+        sampler = PaddedLanczosSampler()
+        # Translucent RGBA + wide crop (k > 1) + out-of-bounds padding
+        im = Image.new("RGBA", (320, 240), (180, 60, 40, 128))
+        pic = Picture(im, (10, 20, 30))
+        patch = sampler.sample(pic, Crop(-40.0, -20.0, 400.0), (40, 30))
+        self.assertEqual(patch.image.mode, "RGB")
+        self.assertTrue(patch.opaque)
+
+        # Composite with opacity < 1.0 matches RGBA equivalent byte-for-byte
+        c_rgb = PillowCanvas((40, 30), (50, 60, 70))
+        c_rgb.composite(patch, opacity=0.5)
+        rgba_patch = patch.to_image()
+        from vidkit.core.models.patch import ImagePatch
+        c_rgba = PillowCanvas((40, 30), (50, 60, 70))
+        c_rgba.composite(ImagePatch(rgba_patch, (0, 0), opaque=True, full_size=(40, 30)), opacity=0.5)
+        self.assertEqual(c_rgb.image.tobytes(), c_rgba.image.tobytes())

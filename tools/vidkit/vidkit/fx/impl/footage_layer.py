@@ -133,19 +133,23 @@ class FootageLayer(Overlay):
             return
         n = self.index(t)
         frame = self._clip.frame(n)
-        picture = Picture(frame.convert("RGBA"), (0, 0, 0))
+        picture = Picture(frame if frame.mode in ("RGB", "RGBA") else frame.convert("RGB"), (0, 0, 0))
         if self._rect is not None:
             w, h = canvas.size
             x0, y0, x1, y1 = self._rect
             px0, py0, px1, py1 = round(x0 * w), round(y0 * h), round(x1 * w), round(y1 * h)
             rw, rh = max(2, px1 - px0), max(2, py1 - py0)
-            shown = self._shade(self._sampler.sample(picture, self._crop((rw, rh), frame.size, t), (rw, rh)).convert("RGB"), n).convert("RGBA")
+            sampled = self._sampler.sample_uncached(picture, self._crop((rw, rh), frame.size, t), (rw, rh))
+            rgb = sampled.image if sampled.image.mode == "RGB" else sampled.convert("RGB")
+            shown = self._shade(rgb, n).convert("RGBA")
             if self._border:
                 bw = max(1, round(2 * w / ctx.theme.reference_width))
                 ImageDraw.Draw(shown).rectangle((0, 0, rw - 1, rh - 1), outline=ctx.theme.accent + (255,), width=bw)
             canvas.composite(ImagePatch(shown, (px0, py0), False, None, canvas.size), a)
             return
-        shown = self._shade(self._sampler.sample(picture, self._crop(canvas.size, frame.size, t), canvas.size).convert("RGB"), n)
+        sampled = self._sampler.sample_uncached(picture, self._crop(canvas.size, frame.size, t), canvas.size)
+        rgb = sampled.image if sampled.image.mode == "RGB" else sampled.convert("RGB")
+        shown = self._shade(rgb, n)
         if a >= 1.0:
             canvas.paste(shown, (0, 0))
         else:

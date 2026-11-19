@@ -62,7 +62,7 @@ class TestEveryImageSampler(unittest.TestCase):
                 frame1 = sampler.sample(pic, Crop(-20, -20, 80), (40, 40))
                 frame2 = sampler.sample(pic, Crop(-20, -20, 80), (40, 40))
                 self.assertEqual(frame1.size, (40, 40))
-                self.assertEqual(frame1.mode, "RGBA")
+                self.assertIn(frame1.mode, ("RGB", "RGBA"))
                 self.assertEqual(frame1.getpixel((0, 0)), (9, 8, 7, 255))
                 self.assertEqual(frame1.getpixel((20, 20)), (200, 0, 0, 255))
                 self.assertEqual(frame1.tobytes(), frame2.tobytes())
@@ -70,6 +70,8 @@ class TestEveryImageSampler(unittest.TestCase):
                 self.assertEqual(sampler.sample(rgb_pic, Crop(0, 0, 160), (20, 20)).getpixel((10, 10)), (40, 80, 120, 255))
                 semi = Picture(Image.new("RGBA", (40, 40), (200, 0, 0, 0)), (9, 8, 7))
                 self.assertEqual(sampler.sample(semi, Crop(0, 0, 40), (40, 40)).getpixel((20, 20)), (9, 8, 7, 255))
+                uncached = sampler.sample_uncached(pic, Crop(-20, -20, 80), (40, 40))
+                self.assertEqual(uncached.tobytes(), frame1.tobytes())
 
 
 class TestEveryCanvas(unittest.TestCase):

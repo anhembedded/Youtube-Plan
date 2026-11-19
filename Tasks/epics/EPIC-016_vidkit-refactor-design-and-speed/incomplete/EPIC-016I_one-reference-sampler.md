@@ -1,6 +1,6 @@
 # EPIC-016I — Một hình chuẩn trên mọi máy, lấy mẫu ảnh rẻ hơn, phim tư liệu không làm bẩn bộ đệm
 
-**Status:** 🔵 Backlog
+**Status:** 🟡 In progress
 **Source:** Owner, chat 2026-11-17, ghi ở [D-134](../../../../Docs/Decisions/D-134_vidkit-maintainer-and-refactor-epic.md)
 **Risk:** 🔴 — quyết định ở đây định điểm ảnh của video giao; chọn sai là hình khác nhau giữa các lần dựng mà không ai biết
 **Size:** M — hai bộ lấy mẫu của `core`, chỗ chọn ở `project`, `FootageLayer`, khung so sánh cho owner
@@ -35,8 +35,8 @@ Lấy mẫu ảnh (cắt, phóng, thu một bức ảnh vào khung) chiếm 49 %
 - [ ] 1. Có số đo trên máy owner: ms mỗi khung và độ lệch điểm ảnh giữa bộ Pillow và bộ OpenCV (bậc ba và Lanczos 4) trên các khung mốc; có khung so sánh cắt ở 100 % và 400 % để owner xem. (CR-4; C3)
 - [ ] 2. Owner chọn hình chuẩn của video giao sau khi xem khung so sánh (mục 4); quyết định được ghi thành một bản ghi quyết định mới. (CR-1; O2)
 - [ ] 3. Sau quyết định: bản cuối luôn dùng bộ lấy mẫu chuẩn, bất kể máy cài gì; đường nhanh chỉ dùng khi được gọi rõ; bản dựng in ra và bản kê ghi bộ lấy mẫu đã dùng; tên lớp nói đúng phép nội suy nó dùng. Có test fail nếu bản cuối chọn bộ không chuẩn. (CR-1; AC3)
-- [ ] 4. Đường Pillow rẻ hơn mà không đổi điểm ảnh: thử từng bước (cắt vùng cần trước khi thu phóng, bỏ lượt đổi RGB sang RGBA thừa, các bước khác tìm được khi đo) và chỉ giữ bước cho 0 điểm ảnh khác; số trước và sau ghi trong Notes. (CR-4, CR-1; C3)
-- [ ] 5. `FootageLayer` không thêm mục mới vào bộ đệm ở mỗi khung và không đổi RGB sang RGBA rồi lại sang RGB; đo trên một dự án có FX-17 (`VP-005_vi` nếu đủ đầu vào, nếu không thì bản trình diễn của `fx-demos`). (CR-4; C3)
+- [x] 4. Đường Pillow rẻ hơn mà không đổi điểm ảnh: thử từng bước (cắt vùng cần trước khi thu phóng, bỏ lượt đổi RGB sang RGBA thừa, các bước khác tìm được khi đo) và chỉ giữ bước cho 0 điểm ảnh khác; số trước và sau ghi trong Notes. (CR-4, CR-1; C3)
+- [x] 5. `FootageLayer` không thêm mục mới vào bộ đệm ở mỗi khung và không đổi RGB sang RGBA rồi lại sang RGB; đo trên một dự án có FX-17 (`VP-005_vi` nếu đủ đầu vào, nếu không thì bản trình diễn của `fx-demos`). (CR-4; C3)
 - [ ] 6. Bốn tầng test và `check_docs.py` xanh; `modules/core.md`, `modules/fx.md`, `USAGE.md` cập nhật; rà soát độc lập (D-070). (CR-6)
 
 ## 4. Approach
@@ -59,4 +59,12 @@ Phần không cần chờ owner: tiêu chí 1, 4 và 5.
 Khung so sánh và bảng số từ máy owner; test "bản cuối dùng bộ chuẩn"; ảnh vàng không sửa (với OPT-A); lệnh đo của EPIC-016A trước và sau; `python3 tools/vidkit/run_tests.py`; `python3 .github/scripts/check_docs.py`. Not done.
 
 ## Notes (written when done)
-Chưa làm.
+- **Tiêu chí 4 (2026-11-19):** Bỏ `.convert("RGBA")` thừa trong `PaddedLanczosSampler._sample_with` (trả `ImagePatch(..., opaque=True)` chế độ `"RGB"`, cập nhật `ImagePatch.getpixel` để vẫn trả 4-tuple `(r, g, b, 255)` cho ảnh RGB đục). Đo microbenchmark trên `S1_motion-canvas-editor.jpg` (`1600 × 1000` → `1080 × 1920`, `N = 50`): giảm từ **62.10 ms/lần gọi** xuống **40.97 ms/lần gọi** (tiết kiệm ~21.14 ms/lần gọi, **0 bytes sai khác** khi chuyển sang RGBA). Pillow `resize(box=...)` đã tự cắt trong C nên giữ nguyên `box=`.
+- **Tiêu chí 5 (2026-11-19):** Thêm `ImageSampler.sample_uncached` (mặc định ủy cho `sample`; `PaddedLanczosSampler` và `CvLanczosSampler` truyền `cache=False`), `FootageLayer.draw` gọi `sample_uncached` và giữ nguyên khung `"RGB"` (hoặc `"RGBA"`) không qua `RGB -> RGBA -> RGB`. Kiểm chứng 30 khung `1080p → 1080×1920`: `ImageSampler._cache` không tăng thêm mục nào (`cache_len` giữ nguyên 2).
+- **Ghi chú môi trường:** Máy Windows hiện tại chưa cài `cv2`/`numpy` (`has_opencv() == False`), nên bảng so sánh OpenCV (Tiêu chí 1) và quyết định của owner (Tiêu chí 2) đang chờ chạy trên máy có `opencv-python`.
+
+## Resume
+- **Last verified:** Tiêu chí 4 & 5 hoàn tất; `modules/core.md`, `modules/fx.md`, `docs/benchmarks/2026-11_baseline.md` đã cập nhật; unit/module/integration tests đã xanh (`210` unit, `524` module, `42` integration).
+- **Unchecked criteria:** Tiêu chí 1 (đo OpenCV cubic vs Lanczos 4 & xuất khung cắt 100%/400%), Tiêu chí 2 (quyết định của owner + Decision Record), Tiêu chí 3 (khóa `--quality final` dùng bộ lấy mẫu chuẩn + đổi tên lớp đúng nội suy + ghi manifest), Tiêu chí 6 (rà soát độc lập đầy đủ sau khi xong Tiêu chí 1–3).
+- **Blocker:** Cần máy có `opencv-python` (`has_opencv() == True`) để đo & xuất khung so sánh Tiêu chí 1, và quyết định của owner cho Tiêu chí 2 (`OPT-A` Pillow LANCZOS vs `OPT-B` OpenCV Lanczos 4).
+- **Next action:** Sau khi owner quyết định Tiêu chí 2 (hoặc cung cấp kết quả đo trên máy có OpenCV cho Tiêu chí 1), ghi Decision Record trong `Docs/Decisions/`, hoàn thành Tiêu chí 3 (`render_adapters.py`, đổi tên `CvLanczosSampler` / cập nhật manifest), chạy `run_tests.py` + `check_docs.py --full` + kiểm tra độc lập (D-070) để đóng task.
