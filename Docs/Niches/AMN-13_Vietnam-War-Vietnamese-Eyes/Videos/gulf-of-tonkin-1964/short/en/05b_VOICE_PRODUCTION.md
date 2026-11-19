@@ -1,53 +1,37 @@
-# 05b — Hồ sơ Sản xuất Giọng đọc (Voice Production Dossier)
+# 05b — Voice Production Dossier — Short "Two Readings, One Report" (English edition)
 
-- **Video:** Gulf of Tonkin Incident 1964 (`gulf-of-tonkin-1964`)
-- **Định dạng:** short (Bản dài 16:9 / Bản ngắn 9:16)
-- **Ngôn ngữ:** en (Tiếng Anh / Tiếng Việt)
-- **Ngách:** AMN-13 (Where They Stood: Vietnam War)
-- **Ngày lập:** 2026-11-18
-- **Trạng thái:** 🟡 Draft / 🟢 Pass
+- **Video:** The Gulf of Tonkin Incident 1964 (`gulf-of-tonkin-1964`)
+- **Format:** short (vertical 9:16, target 70 seconds)
+- **Language:** en
+- **Niche:** AMN-13 (Where They Stood: Vietnam War)
+- **Date:** 2026-11-19
+- **Status:** 🟡 Plan only. No voice chosen, nothing generated, nothing spent.
 
 ---
 
-## 1. Phương án & Cấu hình Giọng đọc (Voice Settings & Delivery)
+## 1. Voice settings and delivery
 
-### Phương án Giọng đọc:
-- [ ] Giọng đọc AI (Theo nhà cung cấp đã được duyệt trong danh mục công cụ của dự án).
-- [ ] Giọng đọc người thật / Owner tự thu (theo quyết định D-127).
+- **Persona, stability, loudness, raw processing:** the same as the long edition, [`../../long/en/05b_VOICE_PRODUCTION.md`](../../long/en/05b_VOICE_PRODUCTION.md) §1 (one source of truth); the only change for this Short is pace.
+- **Pace:** 135 to 140 WPM (the channel range is 130 to 145). At 154 words this gives about 66 to 71 seconds before silence. B01, B04 and B05 need 140 to 150 WPM in their windows (see `05_SCRIPT.md` §1); a slower voice means using the cut order in §3 of the script.
+- **Delivery:** calm and level; the quoted message in B01 is read plainly, not acted; a short pause after "dark" and two seconds of silence before "two ships" in B03 (Module 5 of the blueprint).
+- **Decision for the owner (not made here):** an AI voice (cost, provider; the Pilot-Brief says English AI voice) or the owner recording. Nothing is generated until the owner chooses and approves any spending.
 
-### Thông số Kỹ thuật:
-| Thông số | Giá trị cấu hình | Tác dụng cảm xúc & Phong cách |
+## 2. Pronunciation glossary
+
+| Script word | How to say it | Note |
 | :--- | :--- | :--- |
-| **Định danh giọng (Voice Name / ID)** | [Tên giọng đọc] | Giọng trầm ấm, điềm đạm, mang tính chiêm nghiệm |
-| **Tốc độ đọc (Speed)** | [Ví dụ: 0.95 - 1.0] | Vừa phải, giữ độ nặng tri thức, phù hợp WPM ngách |
-| **Sắc thái biểu cảm** | [Điềm đạm / Kịch tính nhẹ] | Giữ tính khách quan của phim tài liệu, không kịch nghệ hóa |
-| **Xử lý âm thanh thô** | Lọc ồn, De-ess, EQ cắt trầm <80Hz | Đảm bảo âm thanh sạch trước khi đưa vào bộ trộn |
+| NSA | "N-S-A" (letter by letter) | Introduced once as "National Security Agency" in B03 |
+| Hanyok | not verified | Ask the voice test or the owner; the stress is not confirmed |
+| comrades | normal | The source word of the message |
 
----
+## 3. Pause and breath markers
 
-## 2. Từ điển Phiên âm & Xử lý Phát âm (Pronunciation Glossary)
+- Comma: light pause. Full stop: firm pause.
+- B03: 2 seconds of silence before the second card ("two ships").
+- B06: 1 second of silence at the end, after the last word.
 
-Bảng chuẩn hóa các từ dễ bị đọc sai (tên riêng, địa danh, tên nước ngoài, từ viết tắt, thuật ngữ chuyên ngành):
-
-| Từ ngữ gốc trong kịch bản | Cách viết phiên âm cho AI/Người đọc | Chuẩn quốc tế / Ý nghĩa | Ghi chú & Ngữ cảnh |
-| :--- | :--- | :--- | :--- |
-| [Tên riêng nước ngoài 1] | [Phiên âm đọc chuẩn] | [Phiên âm IPA] | Nhân vật / Địa danh |
-| [Thuật ngữ chuyên ngành] | [Cách đọc tự nhiên] | [Khái niệm] | Thuật ngữ khoa học / Lịch sử |
-| [Từ viết tắt cơ quan] | [Đọc từng chữ / Đọc liền từ] | [Tên đầy đủ] | Cơ quan / Tổ chức |
-
----
-
-## 3. Quy ước Điểm dừng & Nhịp thở (Pause & Breath Markers)
-
-- Dấu phẩy `,` : Nghỉ nhẹ 0.2 - 0.3s giữa các vế câu.
-- Dấu chấm `.` : Nghỉ dứt khoát 0.5 - 0.7s giữa các câu trần thuật.
-- Dấu ba chấm `...` hoặc thẻ nghỉ `[pause 1.0s]`: Khoảng lặng kịch tính trước khi lật mở dữ kiện bất ngờ (khớp với Bản đồ khoảng lặng ở Tầng 3).
-- Xuống dòng đôi: Chuyển đoạn tư duy, nghỉ 1.0 - 1.5s để người nghe kịp thẩm thấu.
-
----
-
-## 4. Kiểm tra Bản thu Thử (Audio Dry Run Checklist)
-- [ ] Đã xuất tệp âm thanh đọc thử (`audio_dry_run.mp3`) để kiểm tra toàn bộ kịch bản.
-- [ ] Không bị nuốt âm hoặc phát âm sai bất kỳ danh từ riêng nào trong từ điển phiên âm.
-- [ ] Cao độ và âm lượng giọng đọc đồng đều, không bị rít (sibilance) hay nổ âm (plosives).
-- [ ] Tệp đọc thử sẵn sàng để phối âm nháp cùng BGM phục vụ thẩm tra tại Tầng 7 và trình duyệt `HG-2`.
+## 4. Audio dry-run checklist
+- [ ] A dry-run file has been made (not done: needs the voice choice).
+- [ ] The length with the real voice is inside 60 to 75 seconds, including the planned silences.
+- [ ] No mispronunciation of NSA or Hanyok.
+- [ ] Loudness and sibilance checked.

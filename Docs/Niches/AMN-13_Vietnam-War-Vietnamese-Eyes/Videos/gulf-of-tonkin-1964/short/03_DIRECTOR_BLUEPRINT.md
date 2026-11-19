@@ -1,10 +1,10 @@
-# 03 — Bản Thiết kế Đạo diễn (Director Blueprint) — Short "Hai bản dịch, một bản tin"
+# 03 — Bản Thiết kế Đạo diễn (Director Blueprint) — Short "Hai cách đọc, một báo cáo"
 
 - **Video:** Sự kiện Vịnh Bắc Bộ 1964 (`gulf-of-tonkin-1964`)
 - **Định dạng:** `short` (Shorts và Reels 9:16, 1080×1920, 60 đến 75 giây; [D-046](../../../../../Decisions/D-046_drop-tiktok-from-validation.md))
 - **Ngôn ngữ nguồn:** tiếng Anh (làm trước theo yêu cầu của Owner, 2026-11-19); bản tiếng Việt chuyển thể sau ([D-127](../../../../../Decisions/D-127_harmonize-video-production-process-rules.md))
 - **Ngách:** `AMN-13` (Where They Stood: Vietnam War)
-- **Đề tài của Short:** "Hai bản dịch, một bản tin" (hướng thứ ba của [PB-13](../Pilot-Brief.md), mạch trinh thám); Owner chọn làm trước (chat, 2026-11-19). Tên làm việc cũ "Một chữ bị hiểu sai" bỏ theo review của Owner (2026-11-19): đó là hai cụm từ, và Hanyok không xác định được lỗi dịch
+- **Đề tài của Short:** "Hai cách đọc, một báo cáo" (hướng thứ ba của [PB-13](../Pilot-Brief.md), mạch trinh thám); Owner chọn làm trước (chat, 2026-11-19). Tên làm việc cũ "Một chữ bị hiểu sai" bỏ theo review của Owner (2026-11-19): đó là hai cụm từ, và Hanyok không xác định được lỗi dịch; lần hai đổi từ "Hai bản dịch, một bản tin" theo review Tầng 5 (Hanyok: San Miguel ra hai báo cáo riêng và bản NSA gửi Washington có lẽ nối chúng thành một, nên không phải một bản tin có hai bản dịch)
 - **Trục nội dung ([D-142](../../../../../Decisions/D-142_amn13-two-content-axes-military-and-human-stories.md)):** Trục 1, Military History & Operations
 - **Ngày lập:** 2026-11-19
 - **Cổng chất lượng:** `QG-3` — 🔴 **HUMAN GATE 1 (Owner Review)**

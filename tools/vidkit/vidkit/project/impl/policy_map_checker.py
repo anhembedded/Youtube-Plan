@@ -13,7 +13,7 @@ __all__ = ["PolicyMapChecker"]
 
 class PolicyMapChecker(MapChecker):
     """A layer is forbidden when its name is in the policy's list (compared without regard to case); a name is forbidden when it contains a forbidden name. Both are
-    the niche's (AMN-8, D-022: no national borders and none of the islands Hoàng Sa and Trường Sa on its maps), never the tool's.
+    the niche's (AMN-8, D-022: no national borders and none of the islands Hoàng Sa and Trường Sa on its maps; AMN-13 has none of these since D-147), never the tool's.
 
     >>> PolicyMapChecker(MapPolicy(("country_borders",))).check({"layers": ["coast", "Country_Borders"]})[0].code
     'MAP-LAYER'

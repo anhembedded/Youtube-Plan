@@ -1,0 +1,658 @@
+{
+  "lang": "en",
+  "tail": 1.0,
+  "pictures": {
+    "VA-05b": "VA-05b_hanyok-p208-comrades-or-boats.jpg",
+    "VA-67": "VA-67_hanyok-p207-nsa-translation-t10-64.jpg",
+    "VA-68": "VA-68_hanyok-p208-original-not-in-files-conjecture.jpg"
+  },
+  "sound_levels": {},
+  "scenes": [
+    {
+      "name": "SC-1",
+      "source": "San Miguel report, as quoted by Robert Hanyok, study for the NSA (declassified)",
+      "layers": [
+        {
+          "fx": "FX-07",
+          "y": 0.42,
+          "size": 40,
+          "lines": [
+            "SAN MIGUEL REPORT, AS QUOTED BY ROBERT HANYOK",
+            "---",
+            {
+              "text": "WE SHOT AT TWO ENEMY AIRPLANES AND AT LEAST ONE WAS DAMAGED. WE SACRIFICED TWO COMRADES BUT ALL ARE BRAVE AND RECOGNIZE OUR OBLIGATION.",
+              "opacity": 0.4
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "TWO COMRADES",
+              "at": 3.0
+            },
+            {
+              "text": "WE SACRIFICED TWO COMRADES BUT ALL ARE BRAVE",
+              "at": 4.2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SC-2",
+      "source": "",
+      "layers": [
+        {
+          "fx": "FX-08",
+          "style": "plate",
+          "span": [
+            0,
+            7.0
+          ],
+          "window": [
+            105.0,
+            111.5,
+            17.8,
+            22.2
+          ],
+          "border_policy": "dashed",
+          "places": [
+            {
+              "name": "",
+              "lon": 108.4,
+              "lat": 19.6,
+              "side": "right",
+              "tier": "major"
+            },
+            {
+              "name": "",
+              "lon": 108.9,
+              "lat": 20.1,
+              "side": "right",
+              "tier": "major"
+            },
+            {
+              "name": "Hà Nội",
+              "lon": 105.85,
+              "lat": 21.03,
+              "side": "right",
+              "tier": "major"
+            },
+            {
+              "name": "Hải Phòng",
+              "lon": 106.68,
+              "lat": 20.86,
+              "side": "right",
+              "tier": "minor"
+            },
+            {
+              "name": "Vinh",
+              "lon": 105.69,
+              "lat": 18.68,
+              "side": "right",
+              "tier": "minor"
+            },
+            {
+              "name": "Hòn Mê",
+              "lon": 105.93,
+              "lat": 19.37,
+              "side": "right",
+              "tier": "minor"
+            },
+            {
+              "name": "Hainan",
+              "lon": 109.9,
+              "lat": 19.2,
+              "side": "below",
+              "tier": "minor"
+            },
+            {
+              "name": "Gulf of Tonkin",
+              "lon": 107.3,
+              "lat": 19.0,
+              "side": "right",
+              "tier": "sea"
+            }
+          ],
+          "map_box": [
+            0.12,
+            0.28,
+            0.9,
+            0.86
+          ],
+          "push": 0.12,
+          "graticule": true,
+          "scale_bar": true,
+          "fig": "SCHEMATIC",
+          "title": "Gulf of Tonkin, August 4, night",
+          "subtitle": "Two points far from the coast",
+          "footer": "Schematic · not a navigational reconstruction",
+          "source": "Schematic map, Natural Earth; not a navigational reconstruction",
+          "map": {
+            "layers": [
+              "coastline",
+              "land"
+            ],
+            "names": []
+          }
+        },
+        {
+          "fx": "FX-20",
+          "span": [
+            1.0,
+            7.0
+          ],
+          "text": "GULF OF TONKIN · AUGUST 4, NIGHT"
+        },
+        {
+          "fx": "FX-08",
+          "style": "plate",
+          "span": [
+            7.0,
+            "end"
+          ],
+          "window": [
+            104.5,
+            121.5,
+            9.5,
+            22.2
+          ],
+          "border_policy": "dashed",
+          "places": [
+            {
+              "name": "Hà Nội",
+              "lon": 105.85,
+              "lat": 21.03,
+              "side": "left",
+              "tier": "major"
+            },
+            {
+              "name": "Vinh",
+              "lon": 105.69,
+              "lat": 18.68,
+              "side": "left",
+              "tier": "minor"
+            },
+            {
+              "name": "Hainan",
+              "lon": 109.9,
+              "lat": 19.2,
+              "side": "below",
+              "tier": "minor"
+            },
+            {
+              "name": "Hoàng Sa",
+              "lon": 112.0,
+              "lat": 16.5,
+              "side": "right",
+              "tier": "minor"
+            },
+            {
+              "name": "Philippines",
+              "lon": 120.5,
+              "lat": 17.0,
+              "side": "right",
+              "tier": "minor"
+            },
+            {
+              "name": "South China Sea",
+              "lon": 114.5,
+              "lat": 13.6,
+              "side": "right",
+              "tier": "sea"
+            },
+            {
+              "name": "Gulf of Tonkin",
+              "lon": 108.5,
+              "lat": 20.25,
+              "side": "right",
+              "tier": "sea"
+            }
+          ],
+          "map_box": [
+            0.12,
+            0.28,
+            0.9,
+            0.86
+          ],
+          "graticule": true,
+          "scale_bar": true,
+          "points": [
+            [
+              108.0,
+              19.8
+            ],
+            [
+              120.5,
+              17.0
+            ]
+          ],
+          "route_label": "radio link · schematic",
+          "fig": "SCHEMATIC",
+          "title": "A radio message leaves the Gulf",
+          "subtitle": "The link exits east, toward the Philippines",
+          "footer": "Schematic · not a measured signal path",
+          "source": "Schematic map, Natural Earth; not a navigational reconstruction",
+          "map": {
+            "layers": [
+              "coastline",
+              "land"
+            ],
+            "names": []
+          }
+        }
+      ]
+    },
+    {
+      "name": "SC-3",
+      "source": "Robert Hanyok, Spartans in Darkness (NSA, 2002; declassified 2007), pp. 207 and 208",
+      "cameras": {
+        "p208": {
+          "picture": "VA-05b",
+          "keys": [
+            {
+              "t": 0,
+              "x": 729,
+              "y": 330,
+              "w": 1320
+            },
+            {
+              "t": 3.0,
+              "x": 729,
+              "y": 330,
+              "w": 1250
+            }
+          ]
+        },
+        "p207": {
+          "picture": "VA-67",
+          "keys": [
+            {
+              "t": 5.0,
+              "x": 481,
+              "y": 696,
+              "w": 962
+            },
+            {
+              "t": 6.2,
+              "x": 481,
+              "y": 740,
+              "w": 900
+            },
+            {
+              "t": 10.0,
+              "x": 481,
+              "y": 740,
+              "w": 900
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "p208",
+          "picture": "VA-05b",
+          "span": [
+            0,
+            3.0
+          ]
+        },
+        {
+          "fx": "FX-24",
+          "camera": "p208",
+          "span": [
+            0,
+            3.0
+          ],
+          "marks": [
+            {
+              "box": [
+                400,
+                195,
+                890,
+                280
+              ],
+              "start": 0.4,
+              "kind": "highlight"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "p207",
+          "picture": "VA-67",
+          "span": [
+            5.0,
+            10.0
+          ]
+        },
+        {
+          "fx": "FX-24",
+          "camera": "p207",
+          "span": [
+            5.0,
+            10.0
+          ],
+          "marks": [
+            {
+              "box": [
+                330,
+                700,
+                470,
+                745
+              ],
+              "start": 6.4,
+              "kind": "highlight"
+            }
+          ]
+        },
+        {
+          "fx": "FX-07",
+          "span": [
+            10.0,
+            "end"
+          ],
+          "y": 0.42,
+          "size": 44,
+          "lines": [
+            "Vietnamese original: not in the NSA's files",
+            "---",
+            "per Robert Hanyok"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SC-4",
+      "source": "",
+      "cameras": {
+        "title": {
+          "picture": "VA-67",
+          "keys": [
+            {
+              "t": 0,
+              "x": 481,
+              "y": 420,
+              "w": 962
+            },
+            {
+              "t": 8.0,
+              "x": 481,
+              "y": 420,
+              "w": 900
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "title",
+          "picture": "VA-67",
+          "span": [
+            0,
+            9.0
+          ],
+          "source": "NSA translation as reproduced in Hanyok's study, p. 207"
+        },
+        {
+          "fx": "FX-24",
+          "camera": "title",
+          "span": [
+            0,
+            9.0
+          ],
+          "marks": [
+            {
+              "box": [
+                20,
+                330,
+                760,
+                400
+              ],
+              "start": 1.0,
+              "kind": "underline"
+            }
+          ]
+        },
+        {
+          "fx": "FX-20",
+          "span": [
+            1.0,
+            9.0
+          ],
+          "text": "TITLE OF THE NSA TRANSLATION → WASHINGTON",
+          "y": 0.12
+        },
+        {
+          "fx": "FX-08",
+          "style": "plate",
+          "span": [
+            9.0,
+            "end"
+          ],
+          "window": [
+            105.0,
+            111.5,
+            17.8,
+            22.2
+          ],
+          "border_policy": "dashed",
+          "graticule": true,
+          "scale_bar": true,
+          "places": [
+            {
+              "name": "Hà Nội",
+              "lon": 105.85,
+              "lat": 21.03,
+              "side": "right",
+              "tier": "major"
+            },
+            {
+              "name": "Hải Phòng",
+              "lon": 106.68,
+              "lat": 20.86,
+              "side": "right",
+              "tier": "minor"
+            },
+            {
+              "name": "Vinh",
+              "lon": 105.69,
+              "lat": 18.68,
+              "side": "right",
+              "tier": "minor"
+            },
+            {
+              "name": "Hòn Mê",
+              "lon": 105.93,
+              "lat": 19.37,
+              "side": "right",
+              "tier": "minor"
+            },
+            {
+              "name": "Hainan",
+              "lon": 109.9,
+              "lat": 19.2,
+              "side": "below",
+              "tier": "minor"
+            },
+            {
+              "name": "Gulf of Tonkin",
+              "lon": 107.3,
+              "lat": 19.0,
+              "side": "right",
+              "tier": "sea"
+            }
+          ],
+          "map_box": [
+            0.12,
+            0.28,
+            0.9,
+            0.86
+          ],
+          "fig": "SCHEMATIC",
+          "title": "AUGUST 5",
+          "subtitle": "The Vietnamese coast",
+          "footer": "Schematic",
+          "source": "Schematic map, Natural Earth",
+          "map": {
+            "layers": [
+              "coastline",
+              "land"
+            ],
+            "names": []
+          }
+        },
+        {
+          "fx": "FX-20",
+          "span": [
+            9.0,
+            "end"
+          ],
+          "text": "AUGUST 5"
+        }
+      ]
+    },
+    {
+      "name": "SC-5",
+      "source": "Robert Hanyok, Spartans in Darkness (NSA, 2002; declassified 2007), p. 208",
+      "cameras": {
+        "lower": {
+          "picture": "VA-05b",
+          "keys": [
+            {
+              "t": 0,
+              "x": 729,
+              "y": 740,
+              "w": 1320
+            },
+            {
+              "t": 3.0,
+              "x": 729,
+              "y": 740,
+              "w": 1250
+            }
+          ]
+        },
+        "upper": {
+          "picture": "VA-68",
+          "keys": [
+            {
+              "t": 3.1,
+              "x": 501,
+              "y": 342,
+              "w": 1002
+            },
+            {
+              "t": 12.0,
+              "x": 501,
+              "y": 342,
+              "w": 900
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "lower",
+          "picture": "VA-05b",
+          "span": [
+            0,
+            3.1
+          ]
+        },
+        {
+          "fx": "FX-24",
+          "camera": "lower",
+          "span": [
+            0,
+            3.1
+          ],
+          "marks": [
+            {
+              "box": [
+                300,
+                700,
+                720,
+                775
+              ],
+              "start": 0.4,
+              "kind": "highlight"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "upper",
+          "picture": "VA-68",
+          "span": [
+            3.1,
+            "end"
+          ]
+        },
+        {
+          "fx": "FX-24",
+          "camera": "upper",
+          "span": [
+            3.1,
+            "end"
+          ],
+          "marks": [
+            {
+              "box": [
+                30,
+                120,
+                975,
+                220
+              ],
+              "start": 3.6,
+              "until": 8.0,
+              "kind": "highlight"
+            },
+            {
+              "box": [
+                30,
+                440,
+                975,
+                560
+              ],
+              "start": 9.0,
+              "kind": "highlight"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            12.0,
+            "end"
+          ],
+          "category": "record",
+          "text": "Robert Hanyok, NSA historian",
+          "country": "US",
+          "badge": "RECORD"
+        }
+      ]
+    },
+    {
+      "name": "SC-6",
+      "source": "Source: Robert Hanyok, study for the NSA (declassified)",
+      "layers": [
+        {
+          "fx": "FX-07",
+          "y": 0.42,
+          "size": 44,
+          "lines": [
+            "A radio message, caught in the dark.",
+            "---",
+            "two comrades",
+            "two ships",
+            "---",
+            "Spartans in Darkness (NSA, 2002; declassified 2007)"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "VP-011",
+  "name": "gulf-of-tonkin-1964",
+  "niche": "AMN-13",
+  "lang": "en",
+  "composition": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "inputs": {
+    "script": "../../Kit-script_short_en.md",
+    "voice": "preview/PLACEHOLDER_tones_en.mp3",
+    "subtitles": "preview/PLACEHOLDER_subtitles_en.srt",
+    "images": "../../images",
+    "sounds": "repo:Docs/Resources/Audio/SFX",
+    "music_dir": "repo:Docs/Resources/Audio/BGM"
+  },
+  "output": "build"
+}

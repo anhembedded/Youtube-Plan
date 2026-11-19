@@ -46,7 +46,7 @@ class TestCardStyles(unittest.TestCase):
 
     def test_a_scene_file_writes_card_lines_as_strings_dividers_or_objects(self):
         """VK-56: in `scenes.json` a card line is a string, `"---"` (a divider) or `{"text", "style"}`; a wrong style names the scene."""
-        from vidkit.project.impl.layer_factories import card_line
+        from vidkit.project.impl.factory_helpers import card_line
         from vidkit.project.models.video_build import SceneScope
         scope = SceneScope("SC-9", "", 4.0, SIZE, {}, {}, None, None, None, None)
         self.assertEqual(card_line("plain", scope), "plain")

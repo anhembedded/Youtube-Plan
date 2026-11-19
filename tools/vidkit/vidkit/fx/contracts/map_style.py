@@ -42,3 +42,15 @@ class MapStyle(ABC):
     @abstractmethod
     def eyebrow(self, theme: Theme) -> Colour:
         """Figure eyebrow ('FIG. 1') text colour."""
+
+    def sea_glow(self, theme: Theme) -> Colour | None:
+        """Lighter colour at the top of the water for a soft vertical glow; `None` (the default) keeps the water flat."""
+        return None
+
+    def grid_alpha(self) -> float:
+        """Opacity (0 to 1) of the faint coordinate grid drawn over the water; 0 (the default) draws only the ticks."""
+        return 0.0
+
+    def tidy_ticks(self) -> bool:
+        """Whether latitude numbers are right-aligned against their ticks so the plate edge never cuts them (default no)."""
+        return False

@@ -38,12 +38,12 @@ class TestLabelCardPainter(unittest.TestCase):
         ]
         # Vertical 1080x1920
         vert_rows = painter._rows((1080, 1920), ctx, lines, size=44)
-        for role, text, font, h, w in vert_rows:
+        for role, text, font, h, w, *_ in vert_rows:
             self.assertGreaterEqual(font.size, 40, f"vertical role {role} font size {font.size} < 40")
 
         # Horizontal 1920x1080
         horiz_rows = painter._rows((1920, 1080), ctx, lines, size=30)
-        for role, text, font, h, w in horiz_rows:
+        for role, text, font, h, w, *_ in horiz_rows:
             self.assertGreaterEqual(font.size, 28, f"horizontal role {role} font size {font.size} < 28")
 
     def test_label_card_appearance_features(self):

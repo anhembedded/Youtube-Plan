@@ -6,7 +6,7 @@ from vidkit.fx import CARD_STYLES, CardLine
 
 from ..models.video_build import SceneScope
 
-__all__ = ["box_of", "card_line", "lookup", "need", "span_of", "two_of"]
+__all__ = ["box_of", "card_emphasis", "card_line", "lookup", "need", "span_of", "two_of"]
 
 
 def need(spec, key: str, scope: SceneScope):
@@ -32,7 +32,19 @@ def card_line(item, scope: SceneScope) -> str | CardLine:
     if style not in CARD_STYLES:
         raise VidkitError(f"a card line must be a string or {{\"text\", \"style\"}} with a style of {', '.join(CARD_STYLES)}: {item!r}", scene=scope.name,
                           fix='write the line as "text" or {"text": "...", "style": "title"}')
-    return CardLine(str(text), style)
+    opacity = item.get("opacity", 1.0) if isinstance(item, dict) else getattr(item, "opacity", 1.0)
+    try:
+        return CardLine(str(text), style, float(opacity))
+    except (VidkitError, TypeError, ValueError) as exc:
+        raise VidkitError(f"a card line opacity must be a number from 0 to 1: {item!r}", scene=scope.name, fix='write {"text": "...", "opacity": 0.4}') from exc
+
+
+def card_emphasis(item, scope: SceneScope) -> tuple[str, float]:
+    """An emphasis of a card: `{"text": "phrase", "at": seconds}` or `{"text": "phrase", "at": {"say": "words"}}`; a missing key is a VidkitError naming the scene."""
+    text = item.get("text") if isinstance(item, dict) else None
+    if not text or not isinstance(item, dict) or "at" not in item:
+        raise VidkitError(f"a card emphasis needs `text` and `at`: {item!r}", scene=scope.name, fix='write {"text": "TWO COMRADES", "at": {"say": "two comrades"}}')
+    return str(text), scope.at(item["at"])
 
 
 def span_of(spec, scope: SceneScope) -> Span:

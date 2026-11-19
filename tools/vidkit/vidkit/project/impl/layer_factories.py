@@ -9,15 +9,13 @@ from vidkit.fx import (ArtilleryFlash, CardPainter, DarkMapStyle, DetailGrid, Do
 from vidkit.scene import Layer
 
 from ..contracts.video_builder import LayerFactory
-from ..models.scene_model import (
-    BaseLayerSpec, BracketLayerSpec, CardLayerSpec, FootageLayerSpec, GridLayerSpec,
-    JourneyLayerSpec, LoupeLayerSpec, PanLayerSpec, PushLayerSpec, SplitLayerSpec,
-    SpotlightLayerSpec, TimelineLayerSpec, TrackLayerSpec
-)
+from ..models.scene_model import (BaseLayerSpec, BracketLayerSpec, CardLayerSpec, FootageLayerSpec, GridLayerSpec, JourneyLayerSpec, LoupeLayerSpec,
+                                  PanLayerSpec, PushLayerSpec, SplitLayerSpec, SpotlightLayerSpec, TimelineLayerSpec, TrackLayerSpec)
 from ..models.war_layer_specs import ArtilleryFlashLayerSpec, DocumentHighlightLayerSpec
 from ..models.video_build import SceneScope
+from .card_factory import CardFactory
 from .caption_factories import DatelineFactory, EndCardFactory, MiniMapFactory, ObjectCaptionFactory, SourceTagFactory
-from .factory_helpers import box_of, card_line, lookup, need, span_of, two_of
+from .factory_helpers import box_of, lookup, need, span_of, two_of
 from .scene_file_reader import parse_layer_spec
 
 __all__ = ["ArtilleryFlashFactory", "BracketFactory", "CardFactory", "DatelineFactory", "DocumentHighlightFactory", "EndCardFactory", "FootageFactory", "GridFactory", "JourneyFactory", "LoupeFactory", "MiniMapFactory", "ObjectCaptionFactory", "PanFactory", "PushFactory", "SpotlightFactory", "SplitFactory", "SourceTagFactory", "TimelineFactory", "TrackFactory", "standard_layer_registry"]
@@ -126,27 +124,6 @@ class SplitFactory(LayerFactory):
         return SplitCompare(pic_a, pic_b, fa, fb, scope.sampler, scope.source, span_of(spec, scope), **extra)
 
 
-class CardFactory(LayerFactory):
-    """FX-07, FX-09, FX-10: graphical text cards."""
-
-    def __init__(self, card: type, painter: CardPainter | None = None) -> None:
-        self._card, self._painter = card, painter
-
-    def make(self, spec: CardLayerSpec | dict, scope: SceneScope) -> Layer:
-        if isinstance(spec, dict):
-            spec = parse_layer_spec(spec)
-        if not spec.lines:
-            raise VidkitError(f"the {spec.fx} entry has no `lines`", scene=scope.name, fix="add `lines` to the entry")
-        kwargs = {}
-        if spec.y is not None:
-            kwargs["y"] = spec.y
-        if spec.size is not None:
-            kwargs["size"] = spec.size
-        if self._painter is not None:
-            kwargs["painter"] = self._painter
-        return self._card([card_line(x, scope) for x in spec.lines], span_of(spec, scope), **kwargs)
-
-
 class JourneyFactory(LayerFactory):
     """FX-08: map journey route animation."""
 
@@ -172,7 +149,8 @@ class JourneyFactory(LayerFactory):
         route = spec.routes if spec.routes else spec.points
         return MapPlate(span_of(spec, scope), spec.window, map_source=self._map_source, places=spec.places, route=route,
                         rivers=spec.rivers, border_policy=spec.border_policy, fig=spec.fig, title=spec.title,
-                        subtitle=spec.subtitle, footer=spec.footer, source=spec.source_name, map_box=spec.map_box, style=self._style)
+                        subtitle=spec.subtitle, footer=spec.footer, source=spec.source_name, map_box=spec.map_box, route_label=spec.route_label,
+                        push=spec.push, zoom_from=spec.zoom_from, route_span=spec.route_span, relief=spec.relief, style=self._style)
 
 
 class GridFactory(LayerFactory):
@@ -325,7 +303,6 @@ class TimelineFactory(LayerFactory):
 
 class DocumentHighlightFactory(LayerFactory):
     """FX-24: timed underline, highlight, and box annotations on documents."""
-
     def make(self, spec: DocumentHighlightLayerSpec | dict, scope: SceneScope) -> Layer:
         if isinstance(spec, dict):
             spec = parse_layer_spec(spec)
@@ -333,32 +310,26 @@ class DocumentHighlightFactory(LayerFactory):
             raise VidkitError("the FX-24 entry has no `camera`", scene=scope.name, fix="add `camera` to the entry")
         if not spec.marks:
             raise VidkitError("the FX-24 entry has no `marks`", scene=scope.name, fix="add `marks` to the entry")
-        camera = lookup(scope.cameras, spec.camera, "camera", scope)
-        marks = [self._mark(m, scope) for m in spec.marks]
-        return DocumentHighlight(camera, marks, span_of(spec, scope), dim=spec.dim, edge=spec.edge)
+        return DocumentHighlight(lookup(scope.cameras, spec.camera, "camera", scope), [self._mark(m, scope) for m in spec.marks],
+                                 span_of(spec, scope), dim=spec.dim, edge=spec.edge)
 
     @staticmethod
     def _mark(entry: Any, scope: SceneScope) -> HighlightMark:
-        box = box_of(entry, scope)
-        start_raw = entry.get("start", 0.0) if isinstance(entry, dict) else getattr(entry, "start", 0.0)
-        until_raw = entry.get("until") if isinstance(entry, dict) else getattr(entry, "until", None)
-        kind = str(entry.get("kind", "underline") if isinstance(entry, dict) else getattr(entry, "kind", "underline"))
-        grow = float(entry.get("grow", 0.35) if isinstance(entry, dict) else getattr(entry, "grow", 0.35))
-        col_raw = entry.get("colour") if isinstance(entry, dict) else getattr(entry, "colour", None)
-        colour = tuple(int(v) for v in col_raw) if col_raw is not None else None
-        return HighlightMark(box, scope.at(start_raw), scope.at(until_raw) if until_raw is not None else None, kind, grow, colour)
+        g = (lambda k, d=None: entry.get(k, d)) if isinstance(entry, dict) else (lambda k, d=None: getattr(entry, k, d))
+        until_raw, col_raw = g("until"), g("colour")
+        return HighlightMark(box_of(entry, scope), scope.at(g("start", 0.0)), scope.at(until_raw) if until_raw is not None else None,
+                             str(g("kind", "underline")), float(g("grow", 0.35)), tuple(int(v) for v in col_raw) if col_raw is not None else None)
 
 
 class ArtilleryFlashFactory(LayerFactory):
     """FX-25: timed muzzle/horizon flash bursts."""
-
     def make(self, spec: ArtilleryFlashLayerSpec | dict, scope: SceneScope) -> Layer:
         if isinstance(spec, dict):
             spec = parse_layer_spec(spec)
         if not spec.bursts:
             raise VidkitError("the FX-25 entry has no `bursts`", scene=scope.name, fix="add `bursts` to the entry")
-        bursts = [scope.at(b) for b in spec.bursts]
-        return ArtilleryFlash(bursts, span_of(spec, scope), peak=spec.peak, decay=spec.decay, center=spec.center, colour=spec.colour, edge=spec.edge)
+        return ArtilleryFlash([scope.at(b) for b in spec.bursts], span_of(spec, scope), peak=spec.peak, decay=spec.decay,
+                              center=spec.center, colour=spec.colour, edge=spec.edge)
 
 
 CARDS = (("FX-07", InfoCard), ("FX-09", QuestionCard), ("FX-10", TwoLayerCard))

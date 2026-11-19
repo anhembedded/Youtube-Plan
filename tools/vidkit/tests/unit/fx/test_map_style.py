@@ -55,3 +55,14 @@ class TestMapStyle(unittest.TestCase):
         repo = Path(__file__).resolve().parents[5]
         pack = JsonNichePackLoader(repo).load("AMN-13")
         self.assertEqual(pack.theme.map_style, "dark")
+
+
+    def test_dark_style_opts_in_to_depth_and_tidy_ticks_paper_does_not(self):
+        """VK-72 (EPIC-018G): the dark style gives the water a glow and a faint grid and tidy latitude numbers; the paper style keeps all three off."""
+        theme = Theme()
+        self.assertIsNotNone(DarkMapStyle().sea_glow(theme))
+        self.assertGreater(DarkMapStyle().grid_alpha(), 0.0)
+        self.assertTrue(DarkMapStyle().tidy_ticks())
+        self.assertIsNone(PaperMapStyle().sea_glow(theme))
+        self.assertEqual(PaperMapStyle().grid_alpha(), 0.0)
+        self.assertFalse(PaperMapStyle().tidy_ticks())

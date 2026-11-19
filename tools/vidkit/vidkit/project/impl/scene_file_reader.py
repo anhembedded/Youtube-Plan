@@ -45,10 +45,10 @@ FX_FIELDS = (
     ("FX-04", ("camera", "box", "label", "horizontal")),
     ("FX-05", ("picture", "camera", "box")),
     ("FX-06", ("pictures", "boxes", "real_widths", "labels", "slide", "push", "margin")),
-    ("FX-07", ("lines", "card", "camera", "box", "backdrop")),
+    ("FX-07", ("lines", "card", "camera", "box", "backdrop", "opacity", "emphasis")),
     ("FX-08", ("map", "routes", "stops", "camera")),
-    ("FX-09", ("question", "options", "answer", "lines")),
-    ("FX-10", ("lines", "card", "camera", "box")),
+    ("FX-09", ("question", "options", "answer", "lines", "opacity", "emphasis")),
+    ("FX-10", ("lines", "card", "camera", "box", "opacity", "emphasis")),
     ("FX-15", ("entries", "figure", "style", "start_year", "end_year", "title", "fig", "subtitle", "footer", "events", "dimensions", "silences", "break", "scale_break", "major_step", "minor_step", "y", "ruler")),
     ("FX-16", ("pictures", "cells", "boxes", "labels", "camera")),
     ("FX-17", ("clip", "mode", "from", "speed", "fade", "push", "grain", "vignette", "fit", "focus", "seed", "crop", "box", "rect", "border")),
@@ -167,13 +167,16 @@ class SceneFileReader(SceneReader):
             opts = tuple(str(x) for x in s["options"]) if "options" in s else None
             y = float(s["y"]) if "y" in s else None
             sz = int(s["size"]) if "size" in s else None
-            return CardLayerSpec(fx, source, span, extra, tuple(s.get("lines", ())), s.get("card"), s.get("camera"), bx, bd, s.get("question"), opts, s.get("answer"), y, sz)
+            return CardLayerSpec(fx, source, span, extra, tuple(s.get("lines", ())), s.get("card"), s.get("camera"), bx, bd, s.get("question"), opts, s.get("answer"), y, sz,
+                                 float(s["opacity"]) if "opacity" in s else None, tuple(s.get("emphasis", ())))
         if fx == "FX-08":
             m = MapDeclarationSpec(tuple(s["map"].get("layers", ())), tuple(s["map"].get("names", ()))) if "map" in s else None
             pts = tuple((float(x), float(y)) for x, y in s.get("points", ()))
             win = tuple(float(v) for v in s["window"]) if "window" in s else None
             mb = tuple(float(v) for v in s["map_box"]) if "map_box" in s else None
-            return JourneyLayerSpec(fx, source, span, extra, m, tuple(s.get("routes", ())), tuple(s.get("stops", ())), pts, s.get("camera", ""), float(s.get("draw_seconds", 2.0)), s.get("style"), win, tuple(s.get("places", ())), tuple(s.get("rivers", ())), str(s.get("border_policy", "none")), str(s.get("fig", "FIG. 1")), str(s.get("title", "")), str(s.get("subtitle", "")), str(s.get("footer", "")), str(s.get("source", "Natural Earth")), mb)
+            zf = tuple(float(v) for v in s["zoom_from"]) if "zoom_from" in s else None
+            rs = (float(s["route_span"][0]), float(s["route_span"][1])) if "route_span" in s else None
+            return JourneyLayerSpec(fx, source, span, extra, m, tuple(s.get("routes", ())), tuple(s.get("stops", ())), pts, s.get("camera", ""), float(s.get("draw_seconds", 2.0)), s.get("style"), win, tuple(s.get("places", ())), tuple(s.get("rivers", ())), str(s.get("border_policy", "none")), str(s.get("fig", "FIG. 1")), str(s.get("title", "")), str(s.get("subtitle", "")), str(s.get("footer", "")), str(s.get("source", "Natural Earth")), mb, str(s.get("route_label", "")), float(s.get("push", 0.0)), zf, rs, bool(s.get("relief", True)))
         if fx == "FX-15":
             return self._build_timeline_spec(fx, s, source, span, extra)
         if fx == "FX-16":

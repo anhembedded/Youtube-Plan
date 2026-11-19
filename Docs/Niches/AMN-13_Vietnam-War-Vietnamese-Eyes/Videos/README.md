@@ -14,3 +14,4 @@
 | ID | Video | Bản | Thư mục dự án | Trạng thái |
 | :--- | :--- | :--- | :--- | :--- |
 | VP-005 | `gulf-of-tonkin-1964` | tiếng Việt | [`gulf-of-tonkin-1964/produce/VP-005_vi/`](gulf-of-tonkin-1964/produce/VP-005_vi/README.md) | đã khai; `scenes.json` nháp cho SC-4 và SC-5 dùng FX-17; chờ giọng và phụ đề |
+| VP-011 | `gulf-of-tonkin-1964` | en | [`gulf-of-tonkin-1964/produce/VP-011_en/`](gulf-of-tonkin-1964/produce/VP-011_en/README.md) | just made by `video-new`, not built |

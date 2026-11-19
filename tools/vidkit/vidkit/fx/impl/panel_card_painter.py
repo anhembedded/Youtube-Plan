@@ -11,6 +11,7 @@ from vidkit.core import Canvas, Ctx, ImagePatch, Rect, TextStyle
 
 from ..contracts.card_painter import CardPainter
 from ..models.card_line import CardLine
+from .card_runs import row_runs
 from .drawing import ease, panel
 
 __all__ = ["PanelCardPainter"]
@@ -49,18 +50,21 @@ class PanelCardPainter(CardPainter):
         return [x if isinstance(x, CardLine) else CardLine(str(x)) for x in lines]
 
     def _rows(self, frame_size: tuple[int, int], ctx: Ctx, lines: Sequence[str | CardLine], size: int) -> list[tuple]:
-        """Each row as (role, text, font, height, width): the lines wrapped inside 74 % of the frame width, a divider as one row with no text."""
+        """Each row as (role, text, font, height, width, opacity, runs): the lines wrapped inside 74 % of the frame width, a divider as one row with no text;
+        `runs` are the emphasised and plain character ranges of the row (empty when the line has no emphasis)."""
         w = frame_size[0]
         k = w / ctx.theme.reference_width
         rows = []
         for line in self._as_lines(lines):
             if line.style == "rule":
-                rows.append(("rule", "", None, size * k * RULE_GAP * 2, 0.0))
+                rows.append(("rule", "", None, size * k * RULE_GAP * 2, 0.0, 1.0, ()))
                 continue
             scale, bold, _ = self.ROLES[line.style]
             font = ctx.fonts.load(max(8, round(size * scale * k)), bold=bold)
-            for text in ctx.text.wrap(line.text, font, w * 0.74, balance=False):
-                rows.append((line.style, text, font, font.size * 1.25, ctx.text.measure([text], font)[0]))
+            wrapped = ctx.text.wrap(line.text, font, w * 0.74, balance=False)
+            runs = row_runs(line.text, wrapped, line.marks)
+            for text, run in zip(wrapped, runs):
+                rows.append((line.style, text, font, font.size * 1.25, ctx.text.measure([text], font)[0], line.opacity, run))
         return rows
 
     def _layout(self, frame_size: tuple[int, int], ctx: Ctx, lines: Sequence[str | CardLine], progress: float, y: float, size: int):
@@ -109,19 +113,39 @@ class PanelCardPainter(CardPainter):
                                    fill=ctx.theme.accent + (round(150 * amount),), width=stroke_w)
         return ImagePatch(layer, (px0, py0), False, None, frame_size)
 
+    def _row_patches(self, ctx: Ctx, frame_size: tuple[int, int], row: tuple, cy: float, amount: float, k: float) -> list[ImagePatch]:
+        """The text of one row: a single patch, or one patch per run when the row has an emphasised phrase (that run in the accent colour at full opacity)."""
+        role, text, font, _, width, opacity, runs = row
+        w = frame_size[0]
+        base = ctx.theme.accent if self.ROLES[role][2] else ctx.theme.text
+        stroke = max(1, round(2 * k))
+
+        def style(colour, op):
+            return TextStyle(colour, round(255 * amount * op), ctx.theme.stroke, stroke)
+        if not runs:
+            return [ctx.text.render_lines(frame_size, [text], font, (w / 2, cy), style(base, opacity), 1.25)]
+        left, out = w / 2 - width / 2, []
+        for s, e, hot in runs:
+            seg = text[s:e]
+            s += len(seg) - len(seg.lstrip())
+            e -= len(seg) - len(seg.rstrip())
+            if e > s:
+                cx = left + (font.getlength(text[:s]) + font.getlength(text[:e])) / 2
+                out.append(ctx.text.render_lines(frame_size, [text[s:e]], font, (cx, cy), style(ctx.theme.accent if hot else base, 1.0 if hot else opacity), 1.25))
+        return out
+
     def _build_static(self, frame_size: tuple[int, int], ctx: Ctx, lines: Sequence[str | CardLine], y: float, size: int):
         w, _ = frame_size
         k = w / ctx.theme.reference_width
         rows, box, top = self._layout(frame_size, ctx, lines, self._slide, y, size)
         panel_patch = panel(frame_size, box, ctx.theme.background, ctx.theme.accent, 1.0, 28 * k, max(2, 4 * k), glow=10 * k)
         items = []
-        for role, text, font, height, _ in rows:
-            if role == "rule":
+        for row in rows:
+            height = row[3]
+            if row[0] == "rule":
                 items.append(self._rule_patch(frame_size, ctx, box, top + height / 2, 1.0, k))
             else:
-                colour = ctx.theme.accent if self.ROLES[role][2] else ctx.theme.text
-                style = TextStyle(colour, 255, ctx.theme.stroke, max(1, round(2 * k)))
-                items.append(ctx.text.render_lines(frame_size, [text], font, (w / 2, top + height / 2), style, 1.25))
+                items.extend(self._row_patches(ctx, frame_size, row, top + height / 2, 1.0, k))
             top += height
         return panel_patch, tuple(items), box
 
@@ -140,7 +164,7 @@ class PanelCardPainter(CardPainter):
         w, _ = canvas.size
         k = w / ctx.theme.reference_width
         if progress >= self._slide and amount >= 1.0:
-            key = (canvas.size, tuple((x.text, x.style) if isinstance(x, CardLine) else (str(x), "strong") for x in lines), y, size)
+            key = (canvas.size, tuple(self._as_lines(lines)), y, size)
             panel_patch, items, box = self._cached_static(key, (ctx.theme, ctx.fonts, ctx.text),
                                                           lambda: self._build_static(canvas.size, ctx, lines, y, size))
             canvas.composite(panel_patch)
@@ -153,11 +177,11 @@ class PanelCardPainter(CardPainter):
         canvas.composite(panel(canvas.size, box, ctx.theme.background, ctx.theme.accent, amount, 28 * k, max(2, 4 * k), glow=10 * k))
         if pulse:
             self._ring(canvas, ctx, box, progress, amount, pulse, k)
-        for role, text, font, height, _ in rows:
-            if role == "rule":
+        for row in rows:
+            height = row[3]
+            if row[0] == "rule":
                 canvas.composite(self._rule_patch(canvas.size, ctx, box, top + height / 2, amount, k))
             else:
-                colour = ctx.theme.accent if self.ROLES[role][2] else ctx.theme.text
-                style = TextStyle(colour, round(255 * amount), ctx.theme.stroke, max(1, round(2 * k)))
-                canvas.composite(ctx.text.render_lines(canvas.size, [text], font, (w / 2, top + height / 2), style, 1.25))
+                for patch in self._row_patches(ctx, canvas.size, row, top + height / 2, amount, k):
+                    canvas.composite(patch)
             top += height

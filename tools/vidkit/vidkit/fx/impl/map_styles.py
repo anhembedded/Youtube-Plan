@@ -64,3 +64,12 @@ class DarkMapStyle(MapStyle):
 
     def eyebrow(self, theme: Theme) -> Colour:
         return theme.accent
+
+    def sea_glow(self, theme: Theme) -> Colour:
+        return (24, 36, 48)
+
+    def grid_alpha(self) -> float:
+        return 0.16
+
+    def tidy_ticks(self) -> bool:
+        return True

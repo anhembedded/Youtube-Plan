@@ -6,7 +6,7 @@
 - **Hệ thống kể chuyện:** **A. Military Documentary Storytelling** ([`01_EDITORIAL_RULES.md` §2.A](../../rules/01_EDITORIAL_RULES.md))
 - **Ngày khởi tạo:** 2026-11-13 (Cập nhật cấu trúc 8 tầng: 2026-11-19)
 - **Bản chuẩn của video:** bản tiếng Việt (`long/vi`, [D-143](../../../../Decisions/D-143_amn13-vietnamese-is-the-baseline-variant.md)); bản EN dẫn xuất từ bản VI
-- **Trạng thái tổng thể:** 🟡 In progress (Đã hoàn tất trọn vẹn Tầng 1 đến Tầng 7 của Hệ thống 8 tầng D-141; QG-7 đạt 🟢 PASS; sẵn sàng trình Owner duyệt 🔴 HUMAN GATE 2 trước khi thu âm và xuất bản cuối)
+- **Trạng thái tổng thể:** 🟡 In progress (2026-11-19). Bản dài (VI là chuẩn, D-143): Owner đã xem 42 shot trên trang xem duyệt (34 duyệt, 7 cần sửa, 1 hỏi lại); QG-6, QG-7 và HG-2 chờ chạy lại; chưa có giọng đọc nên chưa dựng. Bản ngắn EN: Owner đưa lên làm trước (2026-11-19), chưa bắt đầu; thư mục `short/` mới có mẫu trống. Chờ: PRO-006 và EPIC-018 (hiệu ứng vidkit cho S01, S07, S08, S16, S23, S24, S31, S35)
 
 ---
 
@@ -28,7 +28,7 @@
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Bản dài EN (`long/en`)** | 🟢 PASS | 🟢 PASS | 🟢 PASS (1.979 từ, 27 beat) | 🟡 Cần duyệt lại (đổi 2026-11-19) | 🟡 Cần duyệt lại | ⚪ Chờ QG-6 và QG-7 duyệt lại | ⚪ Chờ duyệt HG-2 | ⚪ Pending |
 | **Bản dài VI (`long/vi`)** | 🟢 PASS | 🟢 PASS | 🟢 PASS (4.098 từ, khớp 100% S2) | 🟡 Cần duyệt lại (đổi 2026-11-19) | 🟡 Cần duyệt lại | ⚪ Chờ QG-6 và QG-7 duyệt lại | ⚪ Chưa dựng: `video-check` (2026-11-19) báo thiếu `voice_vi.mp3` và `subtitles_vi.srt`; không có file `.mp4` trên máy. 18:27 là ước tính của kịch bản | ⚪ Pending |
-| **Bản ngắn EN (`short/en`)** | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
+| **Bản ngắn EN (`short/en`)** — ⏩ làm trước (Owner, 2026-11-19) | 🟢 PASS (Owner duyệt HG-1, 2026-11-19) | 🟢 PASS (Owner duyệt Tầng 4, 2026-11-19) | 🟢 PASS (Owner duyệt Tầng 5, 2026-11-19; thử giọng còn mở) | 🟢 PASS (Owner duyệt Tầng 6, 2026-11-19; chưa làm animatic) | ⚪ Chờ phản biện độc lập 5 vai (Tầng 7) | ⚪ Pending | ⚪ Pending | ⚪ Pending |
 | **Bản ngắn VI (`short/vi`)** | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
 
 ---
@@ -46,3 +46,12 @@
 | :---: | :---: | :---: | :---: | :--- | :--- | :---: |
 | 2026-11-15 | `long/en`, `long/vi` | `QG-7` | `QG-5`, `QG-6` | Rà soát độc lập phát hiện `VA-05b`, `VA-05c` tự thiết kế nhìn giống hình tạo sinh và bản đồ thiếu đường biên giới đất liền | Thay bằng ảnh cắt trang 208 thật của báo cáo NSA (`VA-05b`), ảnh thủy thủ USS Buck (`VA-05c`), thẻ `FX-07` và bản đồ 4 cấp của bộ công cụ (`VA-63`..`VA-66`, [D-108](../../../../Decisions/D-108_amn13-maps-borders-and-zoom-in.md), [D-120](../../../../Decisions/D-120_amn13-use-kit-graphics-replace-designed-ones.md)) | 🟢 Đã khắc phục |
 | 2026-11-19 | `long/en`, `long/vi` | `HG-2` (chuẩn bị) | `QG-6` | Owner chốt bản VI là chuẩn ([D-143](../../../../Decisions/D-143_amn13-vietnamese-is-the-baseline-variant.md)) và duyệt 4 sửa đổi storyboard: shot S10, S37, S40 đổi nội dung; nguyên tắc nhịp đổi thành 6 đến 10 giây; mốc 42 shot tính lại theo kịch bản VI (18:27) | Sửa storyboard (`06_VISUAL_STORYBOARD.md` §4.3 và §5); QG-6 và QG-7 cần chạy lại; đã sửa mã VA sai trong dòng cue của `vi/05_SCRIPT.md` (lời dẫn không đổi) và 5 shot sai mô tả (storyboard §4.4); còn mở: 31 shot dài hơn 15 giây (đề xuất tách ở §6, chưa duyệt), các tư liệu chưa có (§6) và ảnh Morse, Gruening chưa xác minh | 🟡 Cần duyệt lại |
+
+---
+
+## 5. Bản ngắn (`short/`): luật riêng và hiện trạng (2026-11-19)
+
+- **Hiện trạng:** `short/` mới có các mẫu trống (`03`, `04`, `05`, `06`, `06b`, `07`, `08`, `05b`, `Publish-Pack`), còn nguyên chỗ trống và dòng "Bản dài 16:9 / Bản ngắn 9:16" chép từ mẫu; chưa có nội dung nào. Cả ma trận ở §2 áp cùng luồng cổng QG-3 đến QG-8 cho bản ngắn như bản dài, chưa có bước nào riêng cho Shorts.
+- **Luật riêng của Shorts đã có** (Pilot-Brief, Owner đã duyệt): ba Shorts mỗi cái 60 đến 75 giây, mỗi cái mở bằng cảnh hoặc câu hỏi riêng và có F-nn riêng (PB-13); ít nhất một câu đặt người Việt vào cảnh (PB-20); tối đa hai con số mỗi Shorts (PB-17); khung 9:16 trong vùng an toàn (`rules/03_STYLE_GUIDE.md` §2); nền tảng YouTube Shorts và Facebook Reels (D-046).
+- **Luật cũ cần cập nhật khi làm Shorts trước:** Pilot-Brief và `01_EDITORIAL_DIRECTION.md` ghi Shorts "cắt từ video dài" (D-088, D-092); khi Shorts làm trước thì kịch bản ngắn phải tự viết, không cắt từ bản dài chưa có.
+

@@ -80,12 +80,7 @@
   "sheet_step": 1.0,
   "map": {
     "forbidden_layers": [],
-    "forbidden_names": [
-      "Hoàng Sa",
-      "Trường Sa",
-      "Paracel Islands",
-      "Spratly Islands"
-    ],
+    "forbidden_names": [],
     "declare_for": [
       "FX-08"
     ]

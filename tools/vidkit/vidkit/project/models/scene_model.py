@@ -168,6 +168,8 @@ class CardLayerSpec(BaseLayerSpec):
     answer: int | None = None
     y: float | None = None
     size: int | None = None
+    opacity: float | None = None
+    emphasis: tuple[Any, ...] = ()
 
 
 @dataclass(frozen=True)
@@ -197,6 +199,11 @@ class JourneyLayerSpec(BaseLayerSpec):
     footer: str = ""
     source_name: str = "Natural Earth"
     map_box: tuple[float, float, float, float] | None = None
+    route_label: str = ""
+    push: float = 0.0
+    zoom_from: tuple[float, float, float, float] | None = None
+    route_span: tuple[float, float] | None = None
+    relief: bool = True
 
 
 @dataclass(frozen=True)

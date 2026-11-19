@@ -3,10 +3,10 @@
 
 Usage: python3 storyboard_html.py <video folder> [--format long] [--lang vi] [--out <file.html>]
 
-Reads  <video>/<format>/06_VISUAL_STORYBOARD.md   (the shot table, section 2; optional timeline table "| Sxx | Bnn | window | seconds | need | note |")
+Reads  <video>/<format>/<lang>/06_VISUAL_STORYBOARD.md (else <video>/<format>/)   (the shot table, section 2; optional timeline table "| Sxx | Bnn | window | seconds | need | note |")
        <video>/<format>/<lang>/05_SCRIPT.md       (beat headings "#### Beat Bnn (m:ss - m:ss) — title", narration lines "  > text", chapters "### SC-n")
        <video>/images/ and <video>/clips/         (the files named in the "Tư liệu nguồn" column)
-Writes <video>/<format>/06_VISUAL_STORYBOARD_review.html  (relative links to ../images and ../clips; opens from disk)
+Writes 06_VISUAL_STORYBOARD_review.html beside the storyboard  (relative links to the video's images/ and clips/; opens from disk)
 
 One card per shot: the real pictures and clips, the beat's narration, the shot fields, flags (long shot, missing asset,
 silence) and a Duyệt / Cần sửa / Hỏi lại box with a note (kept in the browser, "Sao chép ghi chú" copies them).
@@ -82,17 +82,62 @@ def main():
     ap.add_argument("--format", default="long")
     ap.add_argument("--lang", default="vi")
     ap.add_argument("--out")
+    ap.add_argument("--wpm", type=float, default=None,
+                    help="words per minute for the estimated narration per shot (default 140 for lang en, off otherwise; 0 = off)")
     a = ap.parse_args()
+    wpm = a.wpm if a.wpm is not None else (140.0 if a.lang == "en" else 0.0)
     v = os.path.abspath(a.video)
-    sb_path = os.path.join(v, a.format, "06_VISUAL_STORYBOARD.md")
+    # the storyboard sits in <format>/<lang>/ when its on-screen text and timing belong to one language, else in <format>/
+    sb_dir = os.path.join(v, a.format, a.lang)
+    if not os.path.exists(os.path.join(sb_dir, "06_VISUAL_STORYBOARD.md")):
+        sb_dir = os.path.join(v, a.format)
+    sb_path = os.path.join(sb_dir, "06_VISUAL_STORYBOARD.md")
     sc_path = os.path.join(v, a.format, a.lang, "05_SCRIPT.md")
-    out = a.out or os.path.join(v, a.format, "06_VISUAL_STORYBOARD_review.html")
+    out = a.out or os.path.join(sb_dir, "06_VISUAL_STORYBOARD_review.html")
     sb = open(sb_path, encoding='utf-8').read()
     shots = parse_shots(sb)
     if not shots:
         sys.exit("no shot rows in " + sb_path)
     plan = parse_plan(sb, shots)
     beats, chap_at = parse_script(open(sc_path, encoding='utf-8').read().split('\n'))
+    # estimated narration per shot: the beat's lines run one after another from the beat start at <wpm>,
+    # skipping shots marked "Khoảng lặng"; a line is shown in the shot where it starts; overflow past the beat end is flagged
+    def secs(t):
+        m, sec = t.split(':')
+        return int(m) * 60 + int(sec)
+
+    def window(n):
+        x, y = plan[n]['win'].split(' - ')
+        return secs(x.strip()), secs(y.strip())
+
+    vo = {n: [] for n in shots}
+    spill = {}
+    if wpm:
+        silences = [window(n) for n, sh in shots.items() if "Khoảng lặng" in (sh['size'] + sh['desc'] + sh['trans'] + sh['motion'])]
+        for b, bt in beats.items():
+            bs = sorted(n for n in plan if plan[n]['beat'] == b)
+            if not bs:
+                continue
+            start, end = window(bs[0])[0], window(bs[-1])[1]
+            t = float(start)
+            for line in bt['text']:
+                moved = True
+                while moved:
+                    moved = False
+                    for sa, se in silences:
+                        if sa <= t < se:
+                            t, moved = float(se), True
+                d = len(re.findall(r"[A-Za-z0-9’']+", line)) / wpm * 60
+                for sa, se in silences:      # a line may not straddle a silence: it waits for the silence to end
+                    if t < se and t + d > sa:
+                        t = float(se)
+                where = [n for n in bs if window(n)[0] <= t < window(n)[1]]
+                if where:
+                    vo[where[0]].append((t, t + d, line))
+                t += d + 0.3
+            over = (t - 0.3) - end
+            if over > 0.2:
+                spill[bs[-1]] = over
     imgs = {os.path.basename(p): p for p in glob.glob(os.path.join(v, "images", "*"))}
     clips = {os.path.basename(p): p for p in glob.glob(os.path.join(v, "clips", "*"))}
     rel = os.path.relpath(v, os.path.dirname(out)).replace("\\", "/")
@@ -133,15 +178,28 @@ def main():
             flags.append(("miss", "Chưa có tư liệu thật")); nmiss_spec += 1
         if re.search(r"minh họa", s['desc'] + s['asset'], re.I):
             flags.append(("ill", "Ảnh minh họa, phải dán nhãn"))
-        if "Khoảng lặng" in (s['desc'] + s['trans'] + s['motion']):
+        if "Khoảng lặng" in (s['size'] + s['desc'] + s['trans'] + s['motion']):
             flags.append(("sil", "Khoảng lặng"))
-        ms = "".join(media(x) for x in names if not x.startswith("!"))
+        if n in spill:
+            flags.append(("long", "Lời đọc tràn khoảng %.1f giây sang beat sau (ước tính %d từ/phút)" % (spill[n], wpm)))
+        def mm(t):
+            return "%d:%02d" % (int(t) // 60, int(t) % 60)
+        vo_html = ""
+        if wpm:
+            if vo[n]:
+                vo_html = '<div class="vo"><b>Lời đọc ước tính trong shot này (%d từ/phút):</b>%s</div>' % (wpm, "".join(
+                    "<p>%s-%s · %s</p>" % (mm(x), mm(y), esc(z)) for x, y, z in vo[n]))
+            else:
+                vo_html = '<div class="vo none">Không có lời đọc bắt đầu trong shot này (ước tính %d từ/phút).</div>' % wpm
+        prev = sorted(glob.glob(os.path.join(sb_dir, "preview", "S%02d*_preview.jpg" % n)))   # frames rendered by the kit for this shot
+        pv = "".join('<figure class="pv"><a href="preview/%s" target="_blank"><img src="preview/%s" alt=""></a><figcaption>Khung xem trước dựng bằng bộ công cụ (%s)</figcaption></figure>' % (esc(os.path.basename(x)), esc(os.path.basename(x)), esc(os.path.basename(x))) for x in prev)
+        ms = pv + "".join(media(x) for x in names if not x.startswith("!"))
         ms += "".join('<figure class="miss"><div class="ph">Tư liệu không tìm thấy: %s</div></figure>' % esc(x[1:]) for x in names if x.startswith("!"))
         ms += "".join('<figure class="extra"><span class="tag">nhắc trong mô tả</span>%s</figure>' % media(x)[8:-9] for x in extra)
         ms += "".join('<figure class="spec"><div class="ph">CHƯA CÓ TƯ LIỆU<br><small>%s</small></div></figure>' % esc(x) for x in specs)
         fl = "".join('<span class="fl %s">%s</span>' % (k, esc(t)) for k, t in flags)
         cards.setdefault(p['beat'], []).append(CARD.format(
-            n=n, win=p['win'], dur=p['dur'], need=p['need'], fl=fl, ms=ms, desc=esc(s['desc']), size=esc(s['size']),
+            n=n, win=p['win'], dur=p['dur'], need=p['need'], fl=fl, ms=ms, vo=vo_html, desc=esc(s['desc']), size=esc(s['size']),
             motion=esc(s['motion']), meta=esc(s['meta']), mood=esc(s['mood']), trans=esc(s['trans'])))
     body = []
     for b in sorted(cards):
@@ -164,6 +222,7 @@ CARD = '''
 <article class="shot" id="S{n:02d}" data-shot="S{n:02d}">
   <header><h3>S{n:02d}</h3><span class="win">{win}</span><span class="dur">{dur} giây · cần ≥ {need} thay đổi thông tin</span>{fl}</header>
   <div class="media">{ms}</div>
+  {vo}
   <div class="info"><p class="desc">{desc}</p>
     <dl><dt>Cỡ cảnh</dt><dd>{size}</dd><dt>Chuyển động</dt><dd>{motion}</dd><dt>Ẩn dụ</dt><dd>{meta}</dd><dt>Ánh sáng, màu</dt><dd>{mood}</dd><dt>Chuyển cảnh</dt><dd>{trans}</dd></dl></div>
   <div class="review"><label><input type="radio" name="v{n}" value="ok"> Duyệt</label>
@@ -192,7 +251,7 @@ button{background:var(--acc);color:#fff;border:0;border-radius:6px;padding:6px 1
 .fl{font-size:12px;padding:2px 8px;border-radius:10px;border:1px solid var(--line)}
 .fl.miss{color:var(--miss);border-color:var(--miss)} .fl.long,.fl.chk,.fl.ill{color:var(--acc);border-color:var(--acc)} .fl.sil{color:var(--ok);border-color:var(--ok)}
 .media{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
-figure{margin:0;max-width:300px} figure img,figure video{width:300px;max-height:220px;object-fit:contain;background:#000;border-radius:4px}
+figure{margin:0;max-width:300px} figure.pv img{border:2px solid var(--acc)} figure img,figure video{width:300px;max-height:220px;object-fit:contain;background:#000;border-radius:4px}
 figcaption{font-size:11px;color:var(--mut);word-break:break-all}
 .ph{width:300px;min-height:120px;border:2px dashed var(--miss);color:var(--miss);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:8px;box-sizing:border-box}
 .spec .ph small{color:var(--fg)} .tag{font-size:11px;color:var(--mut);display:block}
@@ -200,6 +259,7 @@ figcaption{font-size:11px;color:var(--mut);word-break:break-all}
 .desc{font-weight:600;margin:4px 0} dl{display:grid;grid-template-columns:110px 1fr;gap:2px 10px;margin:6px 0;font-size:13px} dt{color:var(--mut)} dd{margin:0}
 .review{display:flex;gap:12px;flex-wrap:wrap;align-items:flex-start;border-top:1px dashed var(--line);padding-top:8px}
 textarea{flex:1;min-width:220px;min-height:36px;background:var(--bg);color:var(--fg);border:1px solid var(--line);border-radius:4px;padding:6px}
+.vo{background:var(--bg);border-left:3px solid var(--ok);padding:4px 10px;margin:6px 0;font-size:13px}.vo p{margin:2px 0}.vo.none{border-left-color:var(--line);color:var(--mut)}
 .narr{background:var(--card);border-left:3px solid var(--acc);padding:6px 12px;margin:6px 0;font-size:14px} .narr p{margin:4px 0}
 @media(max-width:640px){figure,figure img,figure video,.ph{max-width:100%;width:100%} dl{grid-template-columns:1fr}}
 </style></head><body><div class="wrap">

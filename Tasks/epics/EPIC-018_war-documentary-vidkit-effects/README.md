@@ -33,6 +33,9 @@
 | [EPIC-018C](completed/EPIC-018C_document-highlight-and-underline.md) | Cài đặt hiệu ứng gạch chân và tô sáng vùng chữ trên tài liệu (`DocumentHighlight` FX-24) | None | 🟡 | ✅ Done (2026-11-19) |
 | [EPIC-018D](completed/EPIC-018D_artillery-flash-and-shake-overlay.md) | Cài đặt hiệu ứng chớp sáng theo nhịp pháo đêm (`ArtilleryFlash` FX-25 cho S24) | None | 🟢 | ✅ Done (2026-11-19) |
 | [EPIC-018E](completed/EPIC-018E_catalog-docs-and-gulf-of-tonkin-trial-frames.md) | Cập nhật danh mục FX, tài liệu `USAGE.md`/`fx.md` và xuất khung thử S01, S07, S08, S23, S24, S31 | EPIC-018A, EPIC-018B, EPIC-018C, EPIC-018D | 🟢 | ✅ Done (2026-11-19) |
+| [EPIC-018F](incomplete/EPIC-018F_province-boundaries-on-map-plate.md) | Bản đồ nền tối vẽ được ranh giới tỉnh (Owner yêu cầu khi xem khung bản đồ Short) | EPIC-018A | 🟡 | ⚪ Dropped |
+| [EPIC-018G](incomplete/EPIC-018G_map-plate-art-direction.md) | Bản đồ nền tối có phân cấp thị giác (nhãn ba cấp, nền biển, chú giải đường, tick không bị cắt) | EPIC-018A, EPIC-018F | 🟡 | 🟡 In progress |
+| [EPIC-018H](incomplete/EPIC-018H_text-card-opacity-and-emphasis.md) | Thẻ chữ FX-07 có độ mờ và nhấn cụm chữ (khung S01, S02 của Short) | EPIC-018A | 🟡 | 🟡 In progress |
 
 ## 4. Phase exit criteria
 | Phase | Required outcome | Evidence required to close |
