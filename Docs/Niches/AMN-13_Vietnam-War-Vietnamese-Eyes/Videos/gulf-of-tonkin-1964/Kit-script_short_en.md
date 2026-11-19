@@ -6,10 +6,10 @@ The scene table of the approved script [`short/en/05_SCRIPT.md`](short/en/05_SCR
 | SC | Time | Voice-over | Picture and on-screen text |
 | :--- | :--- | :--- | :--- |
 | SC-1 | 0–7 s | A radio message, caught in the dark. “We sacrificed two comrades but all are brave…” | Storyboard S01 and S02: teletype card of the San Miguel report, "two comrades" brought up |
-| SC-2 | 7–19 s | Night, August 4. American destroyers react to radar contacts their crews take to be enemy boats. A U.S. listening station intercepts a Vietnamese radio message. | S03 and S04: dark schematic map, dateline, dashed signal link |
-| SC-3 | 19–35 s | The station’s English report reads “two comrades.” The National Security Agency’s version, sent to Washington, reads “two ships.” Historian Robert Hanyok later suggested that version may have combined separate messages. | S05 to S08: page 208 `VA-05b`, black 2 s, page 207 `VA-67`, card for the missing original |
+| SC-2 | 7–19 s | Night, August 4. American destroyers are firing at radar contacts. A U.S. listening station intercepts a Vietnamese radio message. | S03 and S04: dark schematic map, dateline, dashed signal link |
+| SC-3 | 19–35 s | The station’s report reads “two comrades.” The National Security Agency’s version, which reached Washington, reads “two ships.” Historian Robert Hanyok later suggested that version may have combined separate messages. | S05 to S08: page 208 `VA-05b`, black 2 s, page 207 `VA-67`, card for the missing original |
 | SC-4 | 35–48 s | In Washington, officials are weighing doubts about the attack. Hanyok wrote that they treated the NSA version as direct evidence. The next day, American planes strike the Vietnamese coast. | S09 and S10: title line into a Washington pin, dark map of the coast with `AUGUST 5` |
-| SC-5 | 48–67 s | How “comrades” became “ships” is unknown. Neither the Vietnamese original nor the station’s translation is in the NSA’s files. Without them, Hanyok wrote, we are left with conjecture. He believed the message likely referred to casualties from fighting two days earlier. | S11 and S12: page 208 `VA-05b` and `VA-68`, source card |
+| SC-5 | 48–67 s | How the word “comrades” changed is unknown. The Vietnamese original and a possible station translation are not in the NSA’s files. Without them, Hanyok wrote, we are left with conjecture. He believed the message likely referred to casualties from fighting two days earlier. | S11 and S12: page 208 `VA-05b` and `VA-68`, source card |
 | SC-6 | 67–73 s | Both readings remain. The surviving records cannot tell us exactly how they diverged. | S13: the opening line with both wordings, source line |
 
 ## 7. Asset register and rights

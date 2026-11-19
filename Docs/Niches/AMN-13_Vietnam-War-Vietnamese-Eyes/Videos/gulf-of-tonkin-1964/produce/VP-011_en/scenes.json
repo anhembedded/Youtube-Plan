@@ -34,7 +34,10 @@
             }
           ]
         }
-      ]
+      ],
+      "subtitle": {
+        "bottom": 0.76
+      }
     },
     {
       "name": "SC-2",
@@ -182,11 +185,14 @@
           "text": "GULF OF TONKIN · AUGUST 4, NIGHT",
           "y": 0.2
         }
-      ]
+      ],
+      "subtitle": {
+        "bottom": 0.76
+      }
     },
     {
       "name": "SC-3",
-      "source": "Robert Hanyok, Spartans in Darkness (NSA, 2002; declassified 2007), pp. 207 and 208",
+      "source": "",
       "cameras": {
         "p208": {
           "picture": "VA-05b",
@@ -237,7 +243,8 @@
           "span": [
             0,
             3.0
-          ]
+          ],
+          "source": "San Miguel report, quoted in Hanyok's study, p. 208"
         },
         {
           "fx": "FX-24",
@@ -266,7 +273,8 @@
           "span": [
             5.0,
             10.0
-          ]
+          ],
+          "source": "NSA version (T10-64), as reproduced in Hanyok's study, p. 207"
         },
         {
           "fx": "FX-24",
@@ -302,7 +310,10 @@
             "per Robert Hanyok"
           ]
         }
-      ]
+      ],
+      "subtitle": {
+        "bottom": 0.76
+      }
     },
     {
       "name": "SC-4",
@@ -496,7 +507,10 @@
           ],
           "text": "AUGUST 5"
         }
-      ]
+      ],
+      "subtitle": {
+        "bottom": 0.76
+      }
     },
     {
       "name": "SC-5",
@@ -524,15 +538,15 @@
           "keys": [
             {
               "t": 3.1,
-              "x": 501,
-              "y": 342,
-              "w": 1002
+              "x": 430,
+              "y": 261,
+              "w": 861
             },
             {
               "t": 12.0,
-              "x": 501,
-              "y": 342,
-              "w": 900
+              "x": 430,
+              "y": 261,
+              "w": 780
             }
           ]
         }
@@ -586,10 +600,10 @@
           "marks": [
             {
               "box": [
-                30,
-                120,
-                975,
-                220
+                10,
+                58,
+                851,
+                146
               ],
               "start": 3.6,
               "until": 8.0,
@@ -597,10 +611,10 @@
             },
             {
               "box": [
-                30,
-                440,
-                975,
-                560
+                10,
+                312,
+                851,
+                396
               ],
               "start": 9.0,
               "kind": "highlight"
@@ -617,8 +631,20 @@
           "text": "Robert Hanyok, NSA historian",
           "country": "US",
           "badge": "RECORD"
+        },
+        {
+          "fx": "FX-20",
+          "span": [
+            0,
+            3.1
+          ],
+          "text": "NSA TEXT: “SHIPS” · HANYOK’S SUMMARY: “BOATS”",
+          "y": 0.1
         }
-      ]
+      ],
+      "subtitle": {
+        "bottom": 0.76
+      }
     },
     {
       "name": "SC-6",
@@ -637,7 +663,10 @@
             "Spartans in Darkness (NSA, 2002; declassified 2007)"
           ]
         }
-      ]
+      ],
+      "subtitle": {
+        "bottom": 0.76
+      }
     }
   ]
 }

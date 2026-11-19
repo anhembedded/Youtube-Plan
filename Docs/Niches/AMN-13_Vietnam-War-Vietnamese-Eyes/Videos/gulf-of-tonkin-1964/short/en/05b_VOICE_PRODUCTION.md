@@ -13,7 +13,7 @@
 
 - **Persona, stability, loudness, raw processing:** the same as the long edition, [`../../long/en/05b_VOICE_PRODUCTION.md`](../../long/en/05b_VOICE_PRODUCTION.md) §1 (one source of truth); the only change for this Short is pace.
 - **Pace:** 135 to 140 WPM (the channel range is 130 to 145). At 154 words this gives about 66 to 71 seconds before silence. B01, B04 and B05 need 140 to 150 WPM in their windows (see `05_SCRIPT.md` §1); a slower voice means using the cut order in §3 of the script.
-- **Delivery:** calm and level; the quoted message in B01 is read plainly, not acted; a short pause after "dark" and two seconds of silence before "two ships" in B03 (Module 5 of the blueprint).
+- **Delivery:** calm and level; the quoted message in B01 is read plainly, not acted; a short pause after "dark" and two seconds of silence before "two ships" in B03 (Module 5 of the blueprint); a pause of about 0.5 seconds before "The next day" in B04.
 - **Decision for the owner (not made here):** an AI voice (cost, provider; the Pilot-Brief says English AI voice) or the owner recording. Nothing is generated until the owner chooses and approves any spending.
 
 ## 2. Pronunciation glossary
