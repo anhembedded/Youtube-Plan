@@ -87,18 +87,18 @@ Theo lời Owner ("Dựng ngay"), mình tạo dự án vidkit cho Short ([`produ
 
 | Shot | Tư liệu | Tình trạng khung xem trước |
 | :---: | :--- | :--- |
-| S01, S02 | Thẻ FX-07 bản trích San Miguel | Đã dựng. **Chưa làm** được S01 mờ (độ tương phản thấp) và S02 nhấn riêng "TWO COMRADES": thẻ FX-07 chưa có lớp nhấn; cần FX-24 hỗ trợ thẻ chữ hoặc dựng bằng ảnh chữ |
+| S01, S02 | Thẻ FX-07 bản trích San Miguel | Đã dựng lại với FX-07 mới (EPIC-018H, VK-80): S01 chữ trích ở độ mờ 0,3, nhãn nguồn rõ; S02 cụm "TWO COMRADES" đổi màu nhấn khi giọng đọc tới cụm đó. Thẻ vẫn là thẻ giấy sáng của bộ công cụ, không phải nền đen có chữ teletype như storyboard mô tả. Chờ Owner xem |
 | S03 | Bản đồ nền tối (`map_style: dark`), hai chấm, dateline, nhãn `Schematic` | Đã dựng, chi tiết hơn theo lời Owner: thêm địa danh nổi tiếng (Hà Nội, Hải Phòng, Hạ Long, Thanh Hóa, Vinh, Hòn Mê, Bạch Long Vĩ, Haikou, Hainan), lưới tọa độ, thước tỷ lệ; **đường ranh giới tỉnh: Owner bỏ**; bản đồ làm lại theo nhận xét art direction (nhãn ba cấp, tên biển "Gulf of Tonkin" và "South China Sea", nền biển chuyển sắc, lưới mờ, chú giải "radio link · schematic" cho đường đứt nét; EPIC-018G): lớp bản đồ của bộ công cụ chưa vẽ ranh giới tỉnh (xem [EPIC-018F](../../../../../../../Tasks/epics/EPIC-018_war-documentary-vidkit-effects/incomplete/EPIC-018F_province-boundaries-on-map-plate.md)); tiêu đề tấm bản đồ đang trùng dateline, cần rút gọn |
 | S04 | Bản đồ nền tối, đường đứt nét, nhãn `Schematic` | Đã dựng **đúng kịch bản**: đường đứt nét tới một chấm ở Philippines. Owner gỡ luật không vẽ Hoàng Sa, Trường Sa ([D-147](../../../../../../Decisions/D-147_amn13-paracel-spratly-allowed-on-maps.md), 2026-11-19) nên khung rộng (kinh 104,5 đến 121,5; vĩ 9,5 đến 22,2) bao cả hai quần đảo, có nhãn "Hoàng Sa", "Trường Sa". Chấm ghi "Philippines" (tên nước), không ghi tên trạm San Miguel vì nguồn không cho tọa độ |
 | S05, S07 | Trang 208 và 207 thật, nhấn `TWO COMRADES` và `TWO SHIPS` bằng FX-24 | Đã dựng |
 | S06 | Khung đen 2 giây | Không cần khung |
 | S08 | Thẻ chữ phẳng `Vietnamese original…` và `per Robert Hanyok` | Đã dựng |
-| S09 | Dòng tiêu đề bản dịch NSA gạch chân (FX-24) | Đã dựng; **chưa có** nền khái niệm có chấm Washington |
+| S09 | Dòng tiêu đề bản dịch NSA gạch chân (FX-24), rồi bản đồ có chấm Washington | Đã dựng: 5 giây đầu là trang VA-67 có gạch chân, 4 giây sau là bản đồ tối với chấm "Washington" (khung bờ đông Hoa Kỳ, không tuyến). Chờ Owner xem |
 | S10 | Bản đồ nền tối với `AUGUST 5` | Đã dựng, cùng mức chi tiết như S03 (địa danh, lưới, thước tỷ lệ) |
 | S11, S12 | Trang 208: vùng "unknown", vùng "cannot be located", dòng "conjecture"; thẻ nguồn (badge `RECORD`) | Đã dựng |
 | S13 | Thẻ FX-07 hai cách ghi và dòng nguồn | Đã dựng |
 
-Việc còn mở sau lượt này: S01 và S02 (nhấn trên thẻ chữ), S09 (nền Washington), và dựng thử có tiếng khi có giọng thật.
+Bản đồ S03, S04, S10 dựng lại bằng FX-08 mới (S03 và S04 là một bản đồ liền: máy bắt đầu cận cảnh vịnh rồi kéo ra rộng, nền địa hình, đường nối vẽ dần và chú giải ở S04; có "Gulf of Tonkin", "South China Sea", Hoàng Sa theo D-147). Việc còn mở: Owner xem S01, S02, S03, S04, S09, S10, và dựng thử có tiếng khi có giọng thật.
 
 ### 3.4 Điều Owner nên biết
 1. **Chưa làm animatic.** Review khuyên dựng một animatic đơn giản để kiểm timing và khả năng đọc trên điện thoại trước QG-6; chưa có giọng đọc nên chỉ làm được bản không tiếng bằng khung xem trước của bộ công cụ. Để bước sau giọng.

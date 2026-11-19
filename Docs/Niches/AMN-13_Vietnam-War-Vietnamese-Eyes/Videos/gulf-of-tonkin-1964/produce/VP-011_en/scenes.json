@@ -21,17 +21,16 @@
             "---",
             {
               "text": "WE SHOT AT TWO ENEMY AIRPLANES AND AT LEAST ONE WAS DAMAGED. WE SACRIFICED TWO COMRADES BUT ALL ARE BRAVE AND RECOGNIZE OUR OBLIGATION.",
-              "opacity": 0.4
+              "style": "body",
+              "opacity": 0.3
             }
           ],
           "emphasis": [
             {
               "text": "TWO COMRADES",
-              "at": 3.0
-            },
-            {
-              "text": "WE SACRIFICED TWO COMRADES BUT ALL ARE BRAVE",
-              "at": 4.2
+              "at": {
+                "say": "two comrades"
+              }
             }
           ]
         }
@@ -46,13 +45,19 @@
           "style": "plate",
           "span": [
             0,
-            7.0
+            "end"
           ],
           "window": [
-            105.0,
-            111.5,
-            17.8,
+            104.5,
+            121.5,
+            9.5,
             22.2
+          ],
+          "zoom_from": [
+            105.3,
+            110.7,
+            18.2,
+            21.4
           ],
           "border_policy": "dashed",
           "places": [
@@ -107,77 +112,10 @@
             },
             {
               "name": "Gulf of Tonkin",
-              "lon": 107.3,
+              "lon": 107.4,
               "lat": 19.0,
               "side": "right",
               "tier": "sea"
-            }
-          ],
-          "map_box": [
-            0.12,
-            0.28,
-            0.9,
-            0.86
-          ],
-          "push": 0.12,
-          "graticule": true,
-          "scale_bar": true,
-          "fig": "SCHEMATIC",
-          "title": "Gulf of Tonkin, August 4, night",
-          "subtitle": "Two points far from the coast",
-          "footer": "Schematic · not a navigational reconstruction",
-          "source": "Schematic map, Natural Earth; not a navigational reconstruction",
-          "map": {
-            "layers": [
-              "coastline",
-              "land"
-            ],
-            "names": []
-          }
-        },
-        {
-          "fx": "FX-20",
-          "span": [
-            1.0,
-            7.0
-          ],
-          "text": "GULF OF TONKIN · AUGUST 4, NIGHT"
-        },
-        {
-          "fx": "FX-08",
-          "style": "plate",
-          "span": [
-            7.0,
-            "end"
-          ],
-          "window": [
-            104.5,
-            121.5,
-            9.5,
-            22.2
-          ],
-          "border_policy": "dashed",
-          "places": [
-            {
-              "name": "Hà Nội",
-              "lon": 105.85,
-              "lat": 21.03,
-              "side": "left",
-              "tier": "major"
-            },
-            {
-              "name": "Vinh",
-              "lon": 105.69,
-              "lat": 18.68,
-              "side": "left",
-              "tier": "minor"
-            },
-            {
-              "name": "Hainan",
-              "lon": 109.9,
-              "lat": 19.2,
-              "side": "below",
-              "tier": "minor"
             },
             {
               "name": "Hoàng Sa",
@@ -199,23 +137,8 @@
               "lat": 13.6,
               "side": "right",
               "tier": "sea"
-            },
-            {
-              "name": "Gulf of Tonkin",
-              "lon": 108.5,
-              "lat": 20.25,
-              "side": "right",
-              "tier": "sea"
             }
           ],
-          "map_box": [
-            0.12,
-            0.28,
-            0.9,
-            0.86
-          ],
-          "graticule": true,
-          "scale_bar": true,
           "points": [
             [
               108.0,
@@ -227,10 +150,20 @@
             ]
           ],
           "route_label": "radio link · schematic",
+          "route_span": [
+            7.6,
+            11.0
+          ],
+          "map_box": [
+            0.12,
+            0.28,
+            0.9,
+            0.86
+          ],
           "fig": "SCHEMATIC",
           "title": "A radio message leaves the Gulf",
           "subtitle": "The link exits east, toward the Philippines",
-          "footer": "Schematic · not a measured signal path",
+          "footer": "Schematic · not a navigational reconstruction",
           "source": "Schematic map, Natural Earth; not a navigational reconstruction",
           "map": {
             "layers": [
@@ -239,6 +172,15 @@
             ],
             "names": []
           }
+        },
+        {
+          "fx": "FX-20",
+          "span": [
+            1.0,
+            7.0
+          ],
+          "text": "GULF OF TONKIN · AUGUST 4, NIGHT",
+          "y": 0.2
         }
       ]
     },
@@ -391,7 +333,7 @@
           "picture": "VA-67",
           "span": [
             0,
-            9.0
+            5.0
           ],
           "source": "NSA translation as reproduced in Hanyok's study, p. 207"
         },
@@ -400,7 +342,7 @@
           "camera": "title",
           "span": [
             0,
-            9.0
+            5.0
           ],
           "marks": [
             {
@@ -419,10 +361,53 @@
           "fx": "FX-20",
           "span": [
             1.0,
+            5.0
+          ],
+          "text": "TITLE OF THE NSA TRANSLATION",
+          "y": 0.12
+        },
+        {
+          "fx": "FX-08",
+          "style": "plate",
+          "span": [
+            5.0,
             9.0
           ],
-          "text": "TITLE OF THE NSA TRANSLATION → WASHINGTON",
-          "y": 0.12
+          "window": [
+            -82.0,
+            -72.0,
+            36.5,
+            41.5
+          ],
+          "border_policy": "dashed",
+          "places": [
+            {
+              "name": "Washington",
+              "lon": -77.04,
+              "lat": 38.9,
+              "side": "right",
+              "tier": "major"
+            }
+          ],
+          "map_box": [
+            0.12,
+            0.28,
+            0.9,
+            0.86
+          ],
+          "push": 0.08,
+          "fig": "SCHEMATIC",
+          "title": "Washington",
+          "subtitle": "Where the translation is sent",
+          "footer": "Schematic",
+          "source": "Schematic map, Natural Earth",
+          "map": {
+            "layers": [
+              "coastline",
+              "land"
+            ],
+            "names": []
+          }
         },
         {
           "fx": "FX-08",
