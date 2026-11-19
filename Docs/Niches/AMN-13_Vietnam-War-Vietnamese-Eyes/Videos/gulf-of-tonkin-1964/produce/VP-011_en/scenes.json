@@ -6,40 +6,92 @@
     "VA-67": "VA-67_hanyok-p207-nsa-translation-t10-64.jpg",
     "VA-68": "VA-68_hanyok-p208-original-not-in-files-conjecture.jpg",
     "VA-05c": "VA-05c_hanyok-p208-r38-block.jpg",
-    "VA-05d": "VA-05d_hanyok-p208-unknown-sentence.jpg"
+    "VA-05d": "VA-05d_hanyok-p208-unknown-sentence.jpg",
+    "VA-70a": "VA-70a_card-s01.jpg",
+    "VA-70b": "VA-70b_card-s02.jpg",
+    "VA-71": "VA-71_card-s08.jpg",
+    "VA-72": "VA-72_card-s13.jpg"
   },
-  "sound_levels": {},
+  "sound_levels": {
+    "SFX-17": -34,
+    "SFX-27": -27,
+    "SFX-09": -27,
+    "SFX-24": -32,
+    "SFX-16": -22,
+    "SFX-25": -37,
+    "SFX-49": -22,
+    "SFX-04": -30,
+    "SFX-26": -32,
+    "BGM-08": -26,
+    "BGM-11": -26
+  },
   "scenes": [
     {
       "name": "SC-1",
       "source": "San Miguel report, as quoted by Robert Hanyok, study for the NSA (declassified)",
       "layers": [
         {
-          "fx": "FX-07",
-          "y": 0.42,
-          "size": 40,
-          "lines": [
-            "SAN MIGUEL REPORT, AS QUOTED BY ROBERT HANYOK",
-            "---",
-            {
-              "text": "WE SHOT AT TWO ENEMY AIRPLANES AND AT LEAST ONE WAS DAMAGED. WE SACRIFICED TWO COMRADES BUT ALL ARE BRAVE AND RECOGNIZE OUR OBLIGATION.",
-              "style": "body",
-              "opacity": 0.3
-            }
+          "fx": "FX-01",
+          "picture": "VA-70a",
+          "span": [
+            0,
+            4.4
           ],
-          "emphasis": [
-            {
-              "text": "TWO COMRADES",
-              "at": {
-                "say": "two comrades"
-              }
-            }
+          "dz": 0.03,
+          "backdrop": [
+            15,
+            18,
+            23
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-70b",
+          "span": [
+            4.4,
+            "end"
+          ],
+          "dz": 0.03,
+          "backdrop": [
+            15,
+            18,
+            23
           ]
         }
       ],
       "subtitle": {
         "bottom": 0.76
-      }
+      },
+      "sfx": [
+        {
+          "id": "SFX-17",
+          "at": 0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.5,
+            1.0
+          ]
+        },
+        {
+          "id": "BGM-08",
+          "at": 0,
+          "seconds": 3,
+          "fade": [
+            0.2,
+            1.2
+          ]
+        },
+        {
+          "id": "SFX-27",
+          "at": 0.3,
+          "seconds": 4,
+          "fade": [
+            0.1,
+            0.5
+          ]
+        }
+      ]
     },
     {
       "name": "SC-2",
@@ -201,7 +253,46 @@
       ],
       "subtitle": {
         "bottom": 0.76
-      }
+      },
+      "sfx": [
+        {
+          "id": "SFX-09",
+          "at": 0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.5,
+            0.8
+          ]
+        },
+        {
+          "id": "SFX-24",
+          "at": 0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.5,
+            0.8
+          ]
+        },
+        {
+          "id": "SFX-16",
+          "at": {
+            "say": "A U.S."
+          }
+        },
+        {
+          "id": "SFX-27",
+          "at": {
+            "say": "station"
+          },
+          "seconds": 4,
+          "fade": [
+            0.1,
+            0.5
+          ]
+        }
+      ]
     },
     {
       "name": "SC-3",
@@ -314,28 +405,48 @@
           ]
         },
         {
-          "fx": "FX-07",
+          "fx": "FX-01",
+          "picture": "VA-71",
           "span": [
             10.0,
             "end"
           ],
-          "y": 0.42,
-          "size": 44,
-          "lines": [
-            "San Miguel issued two separate reports",
-            "---",
-            "per Robert Hanyok",
-            {
-              "text": "NSA = U.S. signals intelligence agency",
-              "style": "body",
-              "opacity": 0.7
-            }
-          ]
+          "dz": 0.05,
+          "backdrop": [
+            15,
+            18,
+            23
+          ],
+          "source": "Robert Hanyok, Spartans in Darkness (NSA, 2002; declassified 2007)"
         }
       ],
       "subtitle": {
         "bottom": 0.76
-      }
+      },
+      "sfx": [
+        {
+          "id": "SFX-25",
+          "at": 0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.3,
+            0.5
+          ]
+        },
+        {
+          "id": "SFX-49",
+          "at": {
+            "say": "The National"
+          }
+        },
+        {
+          "id": "SFX-04",
+          "at": {
+            "say": "Historian"
+          }
+        }
+      ]
     },
     {
       "name": "SC-4",
@@ -543,7 +654,27 @@
       ],
       "subtitle": {
         "bottom": 0.76
-      }
+      },
+      "music": {
+        "id": "BGM-10",
+        "below_db": 26,
+        "fade": 1.0,
+        "from": 0,
+        "until": "end"
+      },
+      "sfx": [
+        {
+          "id": "SFX-26",
+          "at": {
+            "say": "The next day"
+          },
+          "seconds": 4,
+          "fade": [
+            0.5,
+            1.0
+          ]
+        }
+      ]
     },
     {
       "name": "SC-5",
@@ -576,7 +707,7 @@
               "w": 861
             },
             {
-              "t": 12.0,
+              "t": 40.0,
               "x": 430,
               "y": 261,
               "w": 780
@@ -712,29 +843,75 @@
       ],
       "subtitle": {
         "bottom": 0.76
-      }
+      },
+      "sfx": [
+        {
+          "id": "SFX-25",
+          "at": 0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.3,
+            0.5
+          ]
+        },
+        {
+          "id": "BGM-11",
+          "at": {
+            "say": "He believed"
+          },
+          "seconds": 6,
+          "fade": [
+            0.5,
+            2.0
+          ]
+        }
+      ]
     },
     {
       "name": "SC-6",
       "source": "Source: Robert Hanyok, study for the NSA (declassified)",
       "layers": [
         {
-          "fx": "FX-07",
-          "y": 0.42,
-          "size": 44,
-          "lines": [
-            "A radio message, caught in the dark.",
-            "---",
-            "two comrades",
-            "two ships",
-            "---",
-            "Spartans in Darkness (NSA, 2002; declassified 2007)"
+          "fx": "FX-01",
+          "picture": "VA-72",
+          "span": [
+            0,
+            "end"
+          ],
+          "dz": 0.04,
+          "backdrop": [
+            15,
+            18,
+            23
           ]
         }
       ],
       "subtitle": {
         "bottom": 0.76
-      }
+      },
+      "sfx": [
+        {
+          "id": "SFX-17",
+          "at": 0,
+          "seconds": 5,
+          "loop": true,
+          "fade": [
+            0.2,
+            2.5
+          ]
+        },
+        {
+          "id": "SFX-25",
+          "at": 0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.3,
+            0.3
+          ]
+        }
+      ]
     }
   ]
 }
