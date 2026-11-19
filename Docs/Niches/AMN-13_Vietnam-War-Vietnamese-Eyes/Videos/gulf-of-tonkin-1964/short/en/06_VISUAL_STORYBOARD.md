@@ -138,7 +138,7 @@ Owner chọn các khung trong [`06_VISUAL_STORYBOARD_review.html`](06_VISUAL_STO
 - [x] Các đoạn trích không bị cắt đổi nghĩa: S01 giữ trọn bản trích; S11 và S12 dùng nguyên đoạn của trang.
 - [ ] Mọi tài liệu đọc được ở kích thước điện thoại: chưa kiểm (cần animatic hoặc xem thử trên điện thoại).
 - [x] Không hiệu ứng âm thanh nào bị hiểu là âm thanh lịch sử (xem `06b_AUDIO_DESIGN.md`).
-- [x] Mọi nhãn nguồn truy được về tài liệu cụ thể (`Image-Rights-List.md`: `VA-05b`, `VA-67`, `VA-68`).
+- [x] Mọi nhãn nguồn truy được về tài liệu cụ thể (`02_SOURCE_DOSSIER.md (mục Kiểm kê bản quyền)`: `VA-05b`, `VA-67`, `VA-68`).
 
 ### 4.3 Visual Continuity
 - [x] Màu và chữ nhất quán (Battlefield Bronze).

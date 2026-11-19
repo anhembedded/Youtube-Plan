@@ -42,7 +42,7 @@ Cuối video là thẻ nguồn của kênh (tên, người viết, giọng AI, n
 ## 5. Cắt thành Shorts (60 đến 75 giây) từ cùng video
 1. "Đêm không có thật" (ngày 4/8 và phiếu bỏ phiếu). 2. "Ngày Hải quân Việt Nam nhớ" (ngày 2/8, giờ từng phút). 3. "Hai nguồn, hai con số" (thương vong ngày 2/8 lệch nhau). Mỗi Shorts có hook riêng, không phải cắt cơ học một đoạn; vẫn là nội dung gốc của video.
 
-> **Cập nhật:** bản yêu cầu chính thức là [Pilot-Brief](../Videos/gulf-of-tonkin-1964/Pilot-Brief.md) và bảng dữ kiện [Facts.md](../Videos/gulf-of-tonkin-1964/Facts.md); bản trình bày này chỉ còn là khảo sát.
+> **Cập nhật:** bản yêu cầu chính thức là [Pilot-Brief](../Videos/gulf-of-tonkin-1964/Pilot-Brief.md) và bảng dữ kiện [Facts.md](../Videos/gulf-of-tonkin-1964/02_SOURCE_DOSSIER.md); bản trình bày này chỉ còn là khảo sát.
 
 ## 6. Cần đọc hoặc kiểm trước khi viết (bảng F-nn ở EPIC-012B)
 Hồ sơ Mỹ về ngày 2/8 (Maddox bị hư thế nào, có máy bay Mỹ bị bắn rơi không) và về 4/8 (đọc bài Hanyok và bản phản bác); số liệu không kích 5/8 từ phía Mỹ; phiếu bỏ phiếu ngày 7/8 từ hồ sơ NARA; điều kiện quyền của từng ảnh và tài liệu; đối chiếu tên người, giờ và địa danh (Hòn Nẹ, Hòn Mê, Sông Gianh, Quảng Khê) trên bản đồ.

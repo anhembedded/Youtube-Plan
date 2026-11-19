@@ -99,7 +99,7 @@ Cột "Tư liệu nguồn" ghi tên file không có trong thư mục (đường 
 | 4 | Tám shot dùng "Asset Spec mới" chưa có bản thật: S04 (FX-06), S14 (FX-07), S18 (FX-06), S25 (FX-02), S29 (FX-10), S39 (chân dung Morse), S40 (ảnh McNamara và Giáp 1995 AP/TTXVN), S41 (FX-06) | 8 shot | Làm hoặc tìm bản thật; ảnh S40 và S39 chưa có xác minh giấy phép, là hạng mục cần Owner duyệt (ảnh có bản quyền thì dừng lại hỏi Owner) |
 | 5 | Một ảnh dùng lặp nhiều shot: `VA-02` (S10, S17), `VA-11` (S02, S16), `VA-15` (S20, S24), `VA-54` (S06, S36, S42), `VA-05b` (S08, S31, S32) | nhiều shot | Mỗi lần dùng lại phải đổi vùng cắt hoặc vai trò, kiểm ở nhóm B và C của QC |
 
-Các mục 1 đến 3 là câu hỏi mở chưa đăng ký mã Q-nnn trong `Docs/README.md` §5; mục 4 theo dõi bằng `Image-Rights-List.md`.
+Các mục 1 đến 3 là câu hỏi mở chưa đăng ký mã Q-nnn trong `Docs/README.md` §5; mục 4 theo dõi bằng `02_SOURCE_DOSSIER.md (mục Kiểm kê bản quyền)`.
 
 ### 4.3 Quyết định của Owner (2026-11-19, chat: *"ok hết, làm theo đề xuất"*)
 
@@ -108,7 +108,7 @@ Các mục 1 đến 3 là câu hỏi mở chưa đăng ký mã Q-nnn trong `Docs
 | 1 | S10: sửa mô tả cho đúng ảnh; S37: dùng thẻ chữ thay ảnh Alvarez | Đã sửa trong bảng §2 |
 | 2 | Nguyên tắc 3 đổi thành quy tắc 6 đến 10 giây có một thay đổi thông tin | Đã sửa; kiểm theo §5 |
 | 3 | Bản VI là chuẩn ([D-143](../../../../../Decisions/D-143_amn13-vietnamese-is-the-baseline-variant.md)) | Mốc thời gian mới ở §5 |
-| 4 | Sáu shot FX dựng bằng vidkit (S04, S14, S18, S25, S29, S41); S40 bỏ ảnh AP/TTXVN, dùng thẻ chữ; S39 cần xác minh ảnh chân dung Wayne Morse thuộc Public Domain trước khi dùng | S40 sửa xong; thông số sáu thẻ ở §7 (chỉ dựng được khi có giọng đọc); ảnh Morse và Gruening là ứng viên chưa xác minh ở trang gốc (`Image-Rights-List.md`) |
+| 4 | Sáu shot FX dựng bằng vidkit (S04, S14, S18, S25, S29, S41); S40 bỏ ảnh AP/TTXVN, dùng thẻ chữ; S39 cần xác minh ảnh chân dung Wayne Morse thuộc Public Domain trước khi dùng | S40 sửa xong; thông số sáu thẻ ở §7 (chỉ dựng được khi có giọng đọc); ảnh Morse và Gruening là ứng viên chưa xác minh ở trang gốc (`02_SOURCE_DOSSIER.md (mục Kiểm kê bản quyền)`) |
 | 5 | Ảnh dùng lặp: chấp nhận, lần dùng sau đổi vùng cắt hoặc vai trò | Ghi ở bước kiểm bản dựng (PX-4) |
 
 Hai điểm mới tìm thấy khi tính lại mốc, chưa quyết:
@@ -126,7 +126,7 @@ Hai điểm mới tìm thấy khi tính lại mốc, chưa quyết:
 | S32 | Sổ tư liệu không có ảnh bìa báo cáo Hanyok | Thẻ nguồn FX-19 |
 | S35 | Sổ tư liệu không có ảnh kho dầu Vinh | Dùng `VA-21`, `VA-17`, `VA-18` |
 
-Còn nghi, chưa sửa: S08 dùng trang 208 (`VA-05b`) cho dòng "never happened" (trang 208 là bản tin T-142; cần xác nhận câu đó có trên trang này); S04 ghi "19 tấn" và "3.300 tấn" nhưng `Facts.md` không có dữ kiện nào về trọng tải (kịch bản chỉ nói "dài hơn, nặng hơn"); S18 ghi "Nhân Dân ghi 4, cựu binh ghi 2" cần đối chiếu với mục F-nn khi dựng; S20, S22, S24 là ảnh minh họa (ảnh Turner Joy chụp tháng 5/1964, ảnh thủy thủ USS Buck 1963) và phải dán nhãn là minh họa.
+Còn nghi, chưa sửa: S08 dùng trang 208 (`VA-05b`) cho dòng "never happened" (trang 208 là bản tin T-142; cần xác nhận câu đó có trên trang này); S04 ghi "19 tấn" và "3.300 tấn" nhưng `02_SOURCE_DOSSIER.md (§1 đến §6)` không có dữ kiện nào về trọng tải (kịch bản chỉ nói "dài hơn, nặng hơn"); S18 ghi "Nhân Dân ghi 4, cựu binh ghi 2" cần đối chiếu với mục F-nn khi dựng; S20, S22, S24 là ảnh minh họa (ảnh Turner Joy chụp tháng 5/1964, ảnh thủy thủ USS Buck 1963) và phải dán nhãn là minh họa.
 
 ## 5. Mốc thời gian theo kịch bản VI (D-143)
 
@@ -200,7 +200,7 @@ Các thẻ FX là lớp cảnh trong `scenes.json`, không phải file ảnh ri�
 |---|---|---|---|
 | S04 | FX-06 | `VA-10` (tàu phóng lôi) cạnh `VA-01` (Maddox), kích thước tương đối; nhãn "Trứng chọi đá" | Không ghi trọng tải (19 tấn, 3.300 tấn) cho đến khi có mục F-nn |
 | S14 | FX-07 | "Thuyền trưởng tàu 336 hy sinh tại đài chỉ huy", không ghi tên | Tên thuyền trưởng có hai bản (Nguyễn Văn Tự, Phạm Văn Tự) và chưa có nguồn thứ ba (F-06) |
-| S18 | FX-06 | Hai cột "Lời kể Việt Nam" và "Hồ sơ Hải quân Mỹ"; số liệu thương vong theo từng nguồn | Số liệu lấy từ `Facts.md`, không từ trí nhớ |
+| S18 | FX-06 | Hai cột "Lời kể Việt Nam" và "Hồ sơ Hải quân Mỹ"; số liệu thương vong theo từng nguồn | Số liệu lấy từ `02_SOURCE_DOSSIER.md (§1 đến §6)`, không từ trí nhớ |
 | S25 | FX-02 | Nền đen, thẻ trích: phi công từ Ticonderoga không thấy tàu nào (F-11) | Không dựng cảnh buồng lái giả vì không có tư liệu thật |
 | S29 | FX-10 | Dải chữ "Hồ sơ NSA đã giải mật", kèm trích dẫn thật | Không vẽ dấu `TOP SECRET / UMBRA` giả |
 | S41 | FX-06 | Thẻ hai cột; ảnh hai công trình khi có | Cần tư liệu Public Domain, xem §6 |

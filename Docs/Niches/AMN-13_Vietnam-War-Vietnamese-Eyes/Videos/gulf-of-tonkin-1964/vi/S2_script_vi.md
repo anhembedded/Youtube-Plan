@@ -17,7 +17,7 @@
 | Giọng | Owner thu hoặc chọn; chưa chọn công cụ giọng AI (việc owner quyết) |
 
 ## 1. Dữ kiện
-Không thêm dữ kiện nào: mọi câu theo cùng mã F-nn của [Facts.md](../Facts.md) như bản tiếng Anh (F-01 đến F-38), cùng chỗ gán nguồn và chỗ hai phía lệch nhau. Nếu S-1 đổi thì làm lại cảnh tương ứng ở đây.
+Không thêm dữ kiện nào: mọi câu theo cùng mã F-nn của [02_SOURCE_DOSSIER.md (§1 đến §6)](../02_SOURCE_DOSSIER.md) như bản tiếng Anh (F-01 đến F-38), cùng chỗ gán nguồn và chỗ hai phía lệch nhau. Nếu S-1 đổi thì làm lại cảnh tương ứng ở đây.
 
 ## 2. Cảnh
 Cùng sáu cảnh và cùng hình như [S-1](../S1_gulf-of-tonkin-script.md) và Storyboard-0.2.jpg (tệp đã xóa 2026-11-19): SC-1 ba tàu chạy suốt đêm và Sông Gianh; SC-2 ngày 2/8 theo lời Đại tá Bột rồi hồ sơ Mỹ; SC-3 đêm 4/8 ngoài khơi; SC-4 một quyết định ở Washington; SC-5 ngày 5/8 và Nghị quyết; SC-6 hai cách nhớ. Mã hình VA-nn giữ nguyên. Chữ trên hình dùng bản tiếng Việt ở mục 5.
@@ -631,7 +631,7 @@ Vịnh Bắc Bộ là một trong những nơi mà khoảng cách giữa hai đi
 Thẻ nguồn: "Đại tá Nguyễn Xuân Bột, hồi tưởng năm 2024" (Báo Hải quân Việt Nam, theo QĐND), "Lời kể phía Việt Nam", "Hồ sơ Mỹ", "Nghiên cứu của NSA", "Các nguồn nói khác nhau", "Lời kể trên báo Việt Nam". Ngày trên hình: "2/8/1964", "4/8/1964", "5/8/1964". Chú thích ảnh: "Tàu Maddox, tháng 3/1964" (ảnh chụp trước trận); "Ảnh chụp từ tàu Maddox, 2/8/1964". Phim họp báo: "Họp báo ở Lầu Năm Góc, 5/8/1964". Mọi chữ trên hình dùng Be Vietnam Pro, đủ dấu, cỡ chữ không dưới 40 điểm.
 
 ## 7. Hình
-Giữ nguyên mã VA-nn và bảng gán hình của [S-1](../S1_gulf-of-tonkin-script.md) và Storyboard-0.2.jpg (tệp đã xóa 2026-11-19); nguồn và quyền ở [Image-Rights-List.md](../Image-Rights-List.md) (ảnh Việt có bản quyền, [D-097](../../../../../Decisions/D-097_amn13-vietnamese-images-risk-accepted.md)).
+Giữ nguyên mã VA-nn và bảng gán hình của [S-1](../S1_gulf-of-tonkin-script.md) và Storyboard-0.2.jpg (tệp đã xóa 2026-11-19); nguồn và quyền ở [02_SOURCE_DOSSIER.md (mục Kiểm kê bản quyền)](../02_SOURCE_DOSSIER.md) (ảnh Việt có bản quyền, [D-097](../../../../../Decisions/D-097_amn13-vietnamese-images-risk-accepted.md)).
 
 ## 8. Viết lại các câu sai theo Fix-List (2026-11-15)
 Owner: *"bạn sửa đi, viết lại câu văn đó cho đúng, chứ đừng xóa"*. Mỗi câu sai trong Fix-List_cho-sua-van.md (tệp đã xóa 2026-11-19) (V1 đến V40) được viết lại cho đúng nguồn, giữ nhịp và hình ảnh; không dòng nào bị cắt vì "không khí". Các hàng đã làm: V1 đến V12, V14 đến V16, V18 đến V30, V31 đến V40 (V13 và V17 chỉ để đối chiếu, giữ nguyên). Cách sửa chính:

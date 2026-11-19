@@ -20,35 +20,35 @@
 
 | ID | Tài sản và tệp | Nguồn | Giấy phép |
 |---|---|---|---|
-| VA-40 | `clips/VA-40_McNamara-press-conference-room.mp4` | xem Image-Rights-List.md | xem Image-Rights-List.md |
-| VA-41 | `clips/VA-41_McNamara-map-pointer.mp4` | xem Image-Rights-List.md | xem Image-Rights-List.md |
-| VA-42 | `clips/VA-42_map-targets-torpedo-boats-Vinh.mp4` | xem Image-Rights-List.md | xem Image-Rights-List.md |
-| VA-43 | `clips/VA-43_McNamara-map-late.mp4` | xem Image-Rights-List.md | xem Image-Rights-List.md |
-| VA-01 | `images/VA-01_NH-97908_Maddox-1964-03-21.jpg` | xem Image-Rights-List.md | xem Image-Rights-List.md |
-| VA-02 | `images/VA-02_USN-711524_from-Maddox-1964-08-02.jpg` | xem Image-Rights-List.md | xem Image-Rights-List.md |
-| VA-09 | `images/VA-09_background-plain.jpg` | xem Image-Rights-List.md | xem Image-Rights-List.md |
-| VA-10 | `images/VA-10_torpedo-boat-under-fire-USN711523.jpg` | xem Image-Rights-List.md | xem Image-Rights-List.md |
-| VA-11 | `images/VA-11_torpedo-boat-USN711525.jpg` | xem Image-Rights-List.md | xem Image-Rights-List.md |
-| VA-12 | `images/VA-12_torpedo-boat-approaching-NARA594298.gif` | xem Image-Rights-List.md | xem Image-Rights-List.md |
-| VA-13 | `images/VA-13_Herrick-Ogier-NH97898.jpg` | xem Image-Rights-List.md | xem Image-Rights-List.md |
-| VA-14 | `images/VA-14_F-8E-VF-51-Ticonderoga.jpg` | xem Image-Rights-List.md | xem Image-Rights-List.md |
-| VA-15 | `images/VA-15_Turner-Joy-NH98257.jpg` | xem Image-Rights-List.md | xem Image-Rights-List.md |
-| VA-16 | `images/VA-16_LBJ-midnight-address.jpg` | xem Image-Rights-List.md | xem Image-Rights-List.md |
-| VA-17 | `images/VA-17_torpedo-boats-attacked-NH95612.jpg` | xem Image-Rights-List.md | xem Image-Rights-List.md |
-| VA-18 | `images/VA-18_gunboat-burning-NH95613.jpg` | xem Image-Rights-List.md | xem Image-Rights-List.md |
-| VA-19 | `images/VA-19_A-1H-Skyraider-Constellation.jpg` | xem Image-Rights-List.md | xem Image-Rights-List.md |
-| VA-20 | `images/VA-20_track-chart-2-August-NH96349.png` | xem Image-Rights-List.md | xem Image-Rights-List.md |
-| VA-21 | `images/VA-21_map-Pierce-Arrow.png` | xem Image-Rights-List.md | xem Image-Rights-List.md |
-| VA-22 | `images/VA-22_Joint-Resolution-Southeast-Asia.jpg` | xem Image-Rights-List.md | xem Image-Rights-List.md |
-| VA-23 | `images/VA-23_Senate-roll-call-tally-sheet.jpg` | xem Image-Rights-List.md | xem Image-Rights-List.md |
-| VA-24 | `images/VA-24_LBJ-signs-resolution-NARA192484.jpg` | xem Image-Rights-List.md | xem Image-Rights-List.md |
-| VA-25 | `images/VA-25_Message-to-Congress-Tonkin-incidents.pdf` | xem Image-Rights-List.md | xem Image-Rights-List.md |
-| VA-26 | `images/VA-26_Remarks-signing-resolution.pdf` | xem Image-Rights-List.md | xem Image-Rights-List.md |
-| VA-27 | `images/VA-27_track-chart-4-August.png` | xem Image-Rights-List.md | xem Image-Rights-List.md |
-| VA-28 | `images/VA-28_tracks-3-5-August-NH96350.png` | xem Image-Rights-List.md | xem Image-Rights-List.md |
-| VA-30 | `images/VA-30_VNA-Madoc-1.jpg` | xem Image-Rights-List.md | xem Image-Rights-List.md |
-| VA-31 | `images/VA-31_VNA-Madoc-2.jpg` | xem Image-Rights-List.md | xem Image-Rights-List.md |
-| VA-32 | `images/VA-32_VOV-torpedo-boats-Maddox.jpg` | xem Image-Rights-List.md | xem Image-Rights-List.md |
-| VA-33 | `images/VA-33_VOV-torpedo-boat.jpg` | xem Image-Rights-List.md | xem Image-Rights-List.md |
-| VA-34 | `images/VA-34_QDND-Bot-portrait.png` | xem Image-Rights-List.md | xem Image-Rights-List.md |
-| VA-05d | `clips/VA-05d_radar-sweep.mp4` | Màn hình radar quét (phim 60 giây, vẽ lại) | xem Image-Rights-List.md | xem Image-Rights-List.md |
+| VA-40 | `clips/VA-40_McNamara-press-conference-room.mp4` | xem 02_SOURCE_DOSSIER.md (mục Kiểm kê bản quyền) | xem 02_SOURCE_DOSSIER.md (mục Kiểm kê bản quyền) |
+| VA-41 | `clips/VA-41_McNamara-map-pointer.mp4` | xem 02_SOURCE_DOSSIER.md (mục Kiểm kê bản quyền) | xem 02_SOURCE_DOSSIER.md (mục Kiểm kê bản quyền) |
+| VA-42 | `clips/VA-42_map-targets-torpedo-boats-Vinh.mp4` | xem 02_SOURCE_DOSSIER.md (mục Kiểm kê bản quyền) | xem 02_SOURCE_DOSSIER.md (mục Kiểm kê bản quyền) |
+| VA-43 | `clips/VA-43_McNamara-map-late.mp4` | xem 02_SOURCE_DOSSIER.md (mục Kiểm kê bản quyền) | xem 02_SOURCE_DOSSIER.md (mục Kiểm kê bản quyền) |
+| VA-01 | `images/VA-01_NH-97908_Maddox-1964-03-21.jpg` | xem 02_SOURCE_DOSSIER.md (mục Kiểm kê bản quyền) | xem 02_SOURCE_DOSSIER.md (mục Kiểm kê bản quyền) |
+| VA-02 | `images/VA-02_USN-711524_from-Maddox-1964-08-02.jpg` | xem 02_SOURCE_DOSSIER.md (mục Kiểm kê bản quyền) | xem 02_SOURCE_DOSSIER.md (mục Kiểm kê bản quyền) |
+| VA-09 | `images/VA-09_background-plain.jpg` | xem 02_SOURCE_DOSSIER.md (mục Kiểm kê bản quyền) | xem 02_SOURCE_DOSSIER.md (mục Kiểm kê bản quyền) |
+| VA-10 | `images/VA-10_torpedo-boat-under-fire-USN711523.jpg` | xem 02_SOURCE_DOSSIER.md (mục Kiểm kê bản quyền) | xem 02_SOURCE_DOSSIER.md (mục Kiểm kê bản quyền) |
+| VA-11 | `images/VA-11_torpedo-boat-USN711525.jpg` | xem 02_SOURCE_DOSSIER.md (mục Kiểm kê bản quyền) | xem 02_SOURCE_DOSSIER.md (mục Kiểm kê bản quyền) |
+| VA-12 | `images/VA-12_torpedo-boat-approaching-NARA594298.gif` | xem 02_SOURCE_DOSSIER.md (mục Kiểm kê bản quyền) | xem 02_SOURCE_DOSSIER.md (mục Kiểm kê bản quyền) |
+| VA-13 | `images/VA-13_Herrick-Ogier-NH97898.jpg` | xem 02_SOURCE_DOSSIER.md (mục Kiểm kê bản quyền) | xem 02_SOURCE_DOSSIER.md (mục Kiểm kê bản quyền) |
+| VA-14 | `images/VA-14_F-8E-VF-51-Ticonderoga.jpg` | xem 02_SOURCE_DOSSIER.md (mục Kiểm kê bản quyền) | xem 02_SOURCE_DOSSIER.md (mục Kiểm kê bản quyền) |
+| VA-15 | `images/VA-15_Turner-Joy-NH98257.jpg` | xem 02_SOURCE_DOSSIER.md (mục Kiểm kê bản quyền) | xem 02_SOURCE_DOSSIER.md (mục Kiểm kê bản quyền) |
+| VA-16 | `images/VA-16_LBJ-midnight-address.jpg` | xem 02_SOURCE_DOSSIER.md (mục Kiểm kê bản quyền) | xem 02_SOURCE_DOSSIER.md (mục Kiểm kê bản quyền) |
+| VA-17 | `images/VA-17_torpedo-boats-attacked-NH95612.jpg` | xem 02_SOURCE_DOSSIER.md (mục Kiểm kê bản quyền) | xem 02_SOURCE_DOSSIER.md (mục Kiểm kê bản quyền) |
+| VA-18 | `images/VA-18_gunboat-burning-NH95613.jpg` | xem 02_SOURCE_DOSSIER.md (mục Kiểm kê bản quyền) | xem 02_SOURCE_DOSSIER.md (mục Kiểm kê bản quyền) |
+| VA-19 | `images/VA-19_A-1H-Skyraider-Constellation.jpg` | xem 02_SOURCE_DOSSIER.md (mục Kiểm kê bản quyền) | xem 02_SOURCE_DOSSIER.md (mục Kiểm kê bản quyền) |
+| VA-20 | `images/VA-20_track-chart-2-August-NH96349.png` | xem 02_SOURCE_DOSSIER.md (mục Kiểm kê bản quyền) | xem 02_SOURCE_DOSSIER.md (mục Kiểm kê bản quyền) |
+| VA-21 | `images/VA-21_map-Pierce-Arrow.png` | xem 02_SOURCE_DOSSIER.md (mục Kiểm kê bản quyền) | xem 02_SOURCE_DOSSIER.md (mục Kiểm kê bản quyền) |
+| VA-22 | `images/VA-22_Joint-Resolution-Southeast-Asia.jpg` | xem 02_SOURCE_DOSSIER.md (mục Kiểm kê bản quyền) | xem 02_SOURCE_DOSSIER.md (mục Kiểm kê bản quyền) |
+| VA-23 | `images/VA-23_Senate-roll-call-tally-sheet.jpg` | xem 02_SOURCE_DOSSIER.md (mục Kiểm kê bản quyền) | xem 02_SOURCE_DOSSIER.md (mục Kiểm kê bản quyền) |
+| VA-24 | `images/VA-24_LBJ-signs-resolution-NARA192484.jpg` | xem 02_SOURCE_DOSSIER.md (mục Kiểm kê bản quyền) | xem 02_SOURCE_DOSSIER.md (mục Kiểm kê bản quyền) |
+| VA-25 | `images/VA-25_Message-to-Congress-Tonkin-incidents.pdf` | xem 02_SOURCE_DOSSIER.md (mục Kiểm kê bản quyền) | xem 02_SOURCE_DOSSIER.md (mục Kiểm kê bản quyền) |
+| VA-26 | `images/VA-26_Remarks-signing-resolution.pdf` | xem 02_SOURCE_DOSSIER.md (mục Kiểm kê bản quyền) | xem 02_SOURCE_DOSSIER.md (mục Kiểm kê bản quyền) |
+| VA-27 | `images/VA-27_track-chart-4-August.png` | xem 02_SOURCE_DOSSIER.md (mục Kiểm kê bản quyền) | xem 02_SOURCE_DOSSIER.md (mục Kiểm kê bản quyền) |
+| VA-28 | `images/VA-28_tracks-3-5-August-NH96350.png` | xem 02_SOURCE_DOSSIER.md (mục Kiểm kê bản quyền) | xem 02_SOURCE_DOSSIER.md (mục Kiểm kê bản quyền) |
+| VA-30 | `images/VA-30_VNA-Madoc-1.jpg` | xem 02_SOURCE_DOSSIER.md (mục Kiểm kê bản quyền) | xem 02_SOURCE_DOSSIER.md (mục Kiểm kê bản quyền) |
+| VA-31 | `images/VA-31_VNA-Madoc-2.jpg` | xem 02_SOURCE_DOSSIER.md (mục Kiểm kê bản quyền) | xem 02_SOURCE_DOSSIER.md (mục Kiểm kê bản quyền) |
+| VA-32 | `images/VA-32_VOV-torpedo-boats-Maddox.jpg` | xem 02_SOURCE_DOSSIER.md (mục Kiểm kê bản quyền) | xem 02_SOURCE_DOSSIER.md (mục Kiểm kê bản quyền) |
+| VA-33 | `images/VA-33_VOV-torpedo-boat.jpg` | xem 02_SOURCE_DOSSIER.md (mục Kiểm kê bản quyền) | xem 02_SOURCE_DOSSIER.md (mục Kiểm kê bản quyền) |
+| VA-34 | `images/VA-34_QDND-Bot-portrait.png` | xem 02_SOURCE_DOSSIER.md (mục Kiểm kê bản quyền) | xem 02_SOURCE_DOSSIER.md (mục Kiểm kê bản quyền) |
+| VA-05d | `clips/VA-05d_radar-sweep.mp4` | Màn hình radar quét (phim 60 giây, vẽ lại) | xem 02_SOURCE_DOSSIER.md (mục Kiểm kê bản quyền) | xem 02_SOURCE_DOSSIER.md (mục Kiểm kê bản quyền) |

@@ -6,7 +6,7 @@
 - **Ngày lập:** 2026-11-19; bản 2 sửa theo review của Owner ngày 2026-11-19 (bản 1 bị yêu cầu chỉnh, chưa Pass)
 - **Cổng chất lượng:** `QG-4`
 - **Trạng thái:** 🟢 Owner đã duyệt Tầng 4 (*"Duyệt Tầng 4"*, chat, 2026-11-19), gồm các chỗ Tầng 3 sửa theo review (tên Short, ý niệm trung tâm, bỏ gắn T-142); Owner duyệt từng tầng, Tầng 5 đang chờ xem
-- **Bản thiết kế:** [`03_DIRECTOR_BLUEPRINT.md`](03_DIRECTOR_BLUEPRINT.md); sổ dữ kiện [`../Facts.md`](../Facts.md) (F-39 đến F-41, đọc nguyên văn bài Hanyok ngày 2026-11-19)
+- **Bản thiết kế:** [`03_DIRECTOR_BLUEPRINT.md`](03_DIRECTOR_BLUEPRINT.md); sổ dữ kiện [`../Facts.md`](../02_SOURCE_DOSSIER.md) (F-39 đến F-41, đọc nguyên văn bài Hanyok ngày 2026-11-19)
 
 ---
 

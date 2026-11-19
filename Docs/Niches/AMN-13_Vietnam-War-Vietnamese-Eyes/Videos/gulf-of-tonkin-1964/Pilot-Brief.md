@@ -3,10 +3,10 @@
 | Field | Value |
 | :--- | :--- |
 | Version | 0.6 (2026-11-15: theo D-099 thêm PB-22, sửa PB-18) · 0.5 (2026-11-14: theo D-098 thêm PB-21, mở rộng PB-19) · 0.4 (2026-11-14: theo D-095 thêm PB-20, nối PB-13 và PB-16 với PB-20) · 0.3 (2026-11-14: owner xác nhận chỗ nguồn lệch được nói trong video, sửa PB-18) · 0.2 (2026-11-14: theo D-094 thêm PB-16 đến PB-19, đổi PB-13) · 0.1 (2026-11-13; làm rõ PB-5 2026-11-14) |
-| Status | **Owner duyệt bản yêu cầu** (*"duyệt bản yêu cầu, chốt các dòng Chờ sau"*, chat, 2026-11-13); các dòng "Chờ" của Facts.md được chốt sau, trước khi viết kịch bản |
+| Status | **Owner duyệt bản yêu cầu** (*"duyệt bản yêu cầu, chốt các dòng Chờ sau"*, chat, 2026-11-13); các dòng "Chờ" của 02_SOURCE_DOSSIER.md (§1 đến §6) được chốt sau, trước khi viết kịch bản |
 | Task | [EPIC-012B](../../../../../Tasks/epics/EPIC-012_derisk-vietnam-war-vietnamese-eyes/README.md) |
-| Subject | Các sự kiện 2, 4 và 5/8/1964 ở Vịnh Bắc Bộ nhìn từ hai phía; chủ đề đầu theo [D-093](../../../../Decisions/D-093_amn13-first-topic-gulf-of-tonkin.md); nguồn ở [Sources](../../Sources.md) và bảng dữ kiện [Facts.md](Facts.md) |
-| Next step | Kịch bản nháp [S1](S1_gulf-of-tonkin-script.md) đã viết (2026-11-14): owner nghe thử (PB-19); chốt các dòng "Chờ" của Facts.md (SRC-377); owner duyệt kịch bản và từng tư liệu bên thứ ba |
+| Subject | Các sự kiện 2, 4 và 5/8/1964 ở Vịnh Bắc Bộ nhìn từ hai phía; chủ đề đầu theo [D-093](../../../../Decisions/D-093_amn13-first-topic-gulf-of-tonkin.md); nguồn ở [Sources](../../Sources.md) và bảng dữ kiện [02_SOURCE_DOSSIER.md (§1 đến §6)](02_SOURCE_DOSSIER.md) |
+| Next step | Kịch bản nháp [S1](S1_gulf-of-tonkin-script.md) đã viết (2026-11-14): owner nghe thử (PB-19); chốt các dòng "Chờ" của 02_SOURCE_DOSSIER.md (§1 đến §6) (SRC-377); owner duyệt kịch bản và từng tư liệu bên thứ ba |
 
 ## At a glance
 | | |
@@ -25,7 +25,7 @@ Kênh AMN-13 chưa có hồ sơ chính thức (`Channel/`); các yêu cầu chun
 | :--- | :--- | :--- | :--- | :--- |
 | PB-1 | Giọng sử học trung lập: không phán xét hệ thống chính trị hay bên nào đúng sai; chỉ phân biệt điều có hồ sơ, điều là lời kể, điều còn tranh luận | R-33, C5, Q-025 | Đọc kịch bản từng câu; không có tính từ phán xét về một bên | Chưa |
 | PB-2 | Mỗi câu khẳng định lớn trong kịch bản có mã F-nn (ở bảng dữ kiện, không đọc ra) và mang mức bằng lời tự nhiên (D-094): "Records show" (hồ sơ), "X says / recalled" (lời kể, nêu ai), "This suggests" (diễn giải) | R-33, A26 | Bảng F-nn khớp từng câu | Chưa |
-| PB-3 | Dữ kiện lớn có hai nguồn độc lập; chỗ nguồn lệch nhau thì nêu cả hai, không chọn một | R-33, DS-10 | Mọi dòng "Lệch" trong Facts.md hiện trong kịch bản như hai con số | Chưa |
+| PB-3 | Dữ kiện lớn có hai nguồn độc lập; chỗ nguồn lệch nhau thì nêu cả hai, không chọn một | R-33, DS-10 | Mọi dòng "Lệch" trong 02_SOURCE_DOSSIER.md (§1 đến §6) hiện trong kịch bản như hai con số | Chưa |
 | PB-4 | Không cảnh đồ họa trong hình, hình thu nhỏ và tiêu đề; kể không đồ họa (thương vong chỉ nêu số, không tả cảnh) | R-32, A27, C5 | Xem từng khung hình; kiểm hình thu nhỏ | Chưa |
 | PB-5 | Mọi ảnh, tài liệu, trích dẫn của bên thứ ba cần owner duyệt từng cái; ảnh và tài liệu Mỹ chỉ dùng sau khi đọc điều kiện quyền của bản ghi; không dùng tư liệu UCI; **thông tin từ nguồn Việt được viết lại bằng lời mình, gán nguồn trên màn hình (owner xác nhận 2026-11-14: "có thể viết lại các thông tin")**; không chép nguyên văn dài, ảnh, video hay âm thanh của các trang báo Việt; ảnh phía Việt Nam chỉ dùng khi có quyền rõ hoặc do chính mình làm, trừ ảnh Việt có bản quyền do owner duyệt chịu rủi ro ([D-097](../../../../Decisions/D-097_amn13-vietnamese-images-risk-accepted.md)) | R-29, A25, C7, C1 | Sổ tài sản có dòng quyền cho mỗi VA | Chưa |
 | PB-6 | Lời kể có bình luận và giá trị riêng, không chỉ đọc lại tin hay chuỗi nguồn; mỗi video dài và mỗi Shorts có góc riêng | R-28, A23, SRC-341 | Kịch bản có phần diễn giải ghi rõ; không dùng mẫu giống hệt | Chưa |

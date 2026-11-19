@@ -7,7 +7,7 @@
 - **Date:** 2026-11-19; draft 0.3 after the independent review (QG-7, defects ERR-01, 02, 07, 08, 10, 12 in [`../07_REVIEW_REPORT.md`](../07_REVIEW_REPORT.md)); draft 0.2 followed the owner's Layer 5 review the same day
 - **Quality Gate:** `QG-5`
 - **Status:** 🟢 Draft 0.3 approved by the owner (*"ok duyệt"*, chat, 2026-11-19), including the five narration lines changed from draft 0.2 (B02 sentence 1, B03 sentences 1 and 2, B05 sentences 1 and 2) and the 0.5 s pause in B04. Draft 0.2 was approved at Layer 5 (*"Duyệt Tầng 5"*, chat, 2026-11-19). Still open: read aloud and voice test (149 words, estimate 66 to 71 seconds)
-- **Inputs:** [`03_DIRECTOR_BLUEPRINT.md`](../03_DIRECTOR_BLUEPRINT.md), [`04_STORY_ARCHITECTURE.md`](../04_STORY_ARCHITECTURE.md) (approved by the owner, 2026-11-19), facts [F-39 to F-41](../../Facts.md) (Hanyok, read in full 2026-11-19)
+- **Inputs:** [`03_DIRECTOR_BLUEPRINT.md`](../03_DIRECTOR_BLUEPRINT.md), [`04_STORY_ARCHITECTURE.md`](../04_STORY_ARCHITECTURE.md) (approved by the owner, 2026-11-19), facts [F-39 to F-41](../../02_SOURCE_DOSSIER.md) (Hanyok, read in full 2026-11-19)
 - **Title:** working title changed from "Two Translations, One Message" to **"Two Readings, One Report"**. Reason (Hanyok): San Miguel issued two separate reports, and the NSA translation that reached Washington probably merged them into one; so there is not one message in two translations, but one report with two readings of one phrase. **Owner decision (2026-11-19, chat: *"giữ tên"*): the title stays "Two Readings, One Report".**
 
 ---

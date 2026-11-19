@@ -6,20 +6,20 @@
 | Status | **Owner duyệt** (2026-11-15, *"duyệt"*, sau khi đọc to) cùng bản Việt 0.11; chưa phát hành |
 | Tests | A25, A26, A27, A28 |
 | Brief | [Pilot-Brief](Pilot-Brief.md) (bản 0.6, D-094, D-095, D-098, D-099) |
-| Next step | Owner thu giọng theo Voice-Text.md (tệp đã xóa 2026-11-19); các dòng "Chờ" của [Facts.md](Facts.md) và nguồn còn treo (niên biểu NHHC 3/8) xử lý song song |
+| Next step | Owner thu giọng theo Voice-Text.md (tệp đã xóa 2026-11-19); các dòng "Chờ" của [02_SOURCE_DOSSIER.md (§1 đến §6)](02_SOURCE_DOSSIER.md) và nguồn còn treo (niên biểu NHHC 3/8) xử lý song song |
 
 ## At a glance
 | | |
 | :--- | :--- |
 | Logline | Sáng 2/8/1964 ba tàu phóng lôi Việt Nam rời Vạn Hoa; ba ngày sau một thuyền viên ở Sông Gianh bị thương trong cuộc không kích; ở giữa là một đêm 4/8 mà hồ sơ Mỹ cũng không chắc có xảy ra |
 | Story form | Sáu cảnh: ba tàu rời Vạn Hoa và một thuyền viên ở Sông Gianh (SC-1), trận chiều 2/8 từ phía ba tàu (SC-2), đêm 4/8 ngoài khơi (SC-3), một quyết định ở Washington (SC-4), ngày 5/8 ở bờ biển (SC-5), hai cách nhớ (SC-6); không bảng số liệu trong lời dẫn (D-094) |
-| Sources | SRC-366 đến SRC-392; bảng dữ kiện [Facts.md](Facts.md) |
+| Sources | SRC-366 đến SRC-392; bảng dữ kiện [02_SOURCE_DOSSIER.md (§1 đến §6)](02_SOURCE_DOSSIER.md) |
 | Length | 1979 chữ ≈ 13:11 lời dẫn ở 150 chữ mỗi phút (ước tính, chưa đo giọng) |
 | Điểm nhìn (PB-20) | Hai cảnh phía Mỹ (SC-3, SC-4) chiếm 558 chữ, 31% lời dẫn (giá trị thử: không quá một phần ba); cảnh mở, cảnh trận 2/8 (kể theo ông Bột), cảnh ngày 5/8 và cảnh kết đều ở phía Việt; Nguyễn Xuân Bột ở SC-1 và SC-2, Đỗ Xuân Cát ở SC-1 và SC-5 |
 | Brief status | PB-16 đến PB-20 chờ nghe thử |
 
 ## 1. Quy tắc đã dùng khi viết
-Chỉ dùng dữ kiện ở trạng thái Đủ hoặc Lệch của Facts.md; chỗ Lệch nêu bằng lời, không đọc số; không bịa lời thoại, suy nghĩ hay cảm xúc của ai (người Việt hay người Mỹ); gán nguồn một lần mỗi cảnh, bằng tên báo, tên người, năm hoặc tên nghiên cứu (PB-20); giọng trung lập (D-091): không câu nào kết luận thay người xem. Số liệu trong lời dẫn: ba tàu, hơn ba trăm quả đạn, khoảng mười máy bay (lời Cát), hai Thượng nghị sĩ: bốn số (PB-17: tối đa năm).
+Chỉ dùng dữ kiện ở trạng thái Đủ hoặc Lệch của 02_SOURCE_DOSSIER.md (§1 đến §6); chỗ Lệch nêu bằng lời, không đọc số; không bịa lời thoại, suy nghĩ hay cảm xúc của ai (người Việt hay người Mỹ); gán nguồn một lần mỗi cảnh, bằng tên báo, tên người, năm hoặc tên nghiên cứu (PB-20); giọng trung lập (D-091): không câu nào kết luận thay người xem. Số liệu trong lời dẫn: ba tàu, hơn ba trăm quả đạn, khoảng mười máy bay (lời Cát), hai Thượng nghị sĩ: bốn số (PB-17: tối đa năm).
 
 ## 2. Kịch bản (lời dẫn tiếng Anh)
 

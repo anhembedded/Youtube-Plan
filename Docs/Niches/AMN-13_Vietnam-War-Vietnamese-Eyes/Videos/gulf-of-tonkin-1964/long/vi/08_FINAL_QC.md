@@ -42,7 +42,7 @@
 | :--- | :--- | :--- | :---: | :---: |
 | SB-1 | Đủ 42 shot, đúng thứ tự, đúng beat B01 đến B27 | Điền bảng §2.1; thiếu hoặc đảo shot là lỗi | Chặn | ⚪ |
 | SB-2 | Đúng tư liệu từng shot (ảnh, clip, bản đồ, thẻ FX); không thay âm thầm | So từng khung với cột "Tư liệu nguồn" và `VA-nn`; ghi mọi thay thế | Chặn | ⚪ |
-| SB-3 | Mọi "Asset Spec mới" (S04, S14, S18, S25, S29, S39, S40, S41) đã có bản thật và có dòng trong `Image-Rights-List.md` | Ảnh có bản quyền hoặc chưa rõ giấy phép: dừng, hỏi Owner | Chặn | ⚪ |
+| SB-3 | Mọi "Asset Spec mới" (S04, S14, S18, S25, S29, S39, S40, S41) đã có bản thật và có dòng trong `02_SOURCE_DOSSIER.md (mục Kiểm kê bản quyền)` | Ảnh có bản quyền hoặc chưa rõ giấy phép: dừng, hỏi Owner | Chặn | ⚪ |
 | SB-4 | Thời lượng | Đề xuất: mỗi shot lệch ≤ ±1 giây, mỗi beat ≤ ±10%, cả video ≤ ±5% so với bảng §5 của storyboard | Nặng | ⚪ |
 | SB-5 | Cỡ cảnh, cú máy, kiểu chuyển cảnh đúng như ghi (cut, dissolve 0,5 giây, fade 1,5 giây) | Xem khung đầu, giữa, cuối mỗi shot | Nhẹ | ⚪ |
 | SB-6 | Bốn khoảng lặng (S08, S12, S27, S42) có thật, đúng độ dài, không bị nhạc hay hiệu ứng lấp | Đo mức âm trong khoảng; xem timecode | Nặng | ⚪ |
@@ -130,7 +130,7 @@ Rubric MO-7 yêu cầu "có điều mới mỗi 15 đến 20 giây" (mốc của
 | EX-3 | Không chồng lấn, không che | Phụ đề, thẻ nguồn, thẻ đồ họa không chồng nhau; không che mặt người và chi tiết tài liệu then chốt (S27, S31) (IM-5) | Nặng | ⚪ |
 | EX-4 | Làm nổi bật đúng chỗ | Highlight và kính lúp (FX-05) rơi đúng chữ cần đọc, đúng lúc lời nhắc tới (S27, S31) | Nặng | ⚪ |
 | EX-5 | Bản đồ nhất quán | Phía bắc ở trên; màu Việt Nam (vàng đất) và Hoa Kỳ (xanh thép) cố định; biên giới đất liền có đủ; địa danh nói trong lời đều có trên bản đồ, đúng chính tả (IM-8) | Chặn | ⚪ |
-| EX-6 | Số và đơn vị | Số, ngày, tên không bị tách thành mảnh gây hiểu sai giữa các cue phụ đề (TX-10); khớp `Facts.md` | Chặn | ⚪ |
+| EX-6 | Số và đơn vị | Số, ngày, tên không bị tách thành mảnh gây hiểu sai giữa các cue phụ đề (TX-10); khớp `02_SOURCE_DOSSIER.md (§1 đến §6)` | Chặn | ⚪ |
 
 ## 6. Nhóm E — Liên tục và thống nhất thị giác (rubric CO-4, MO-1 đến MO-6, RE-9)
 
@@ -159,7 +159,7 @@ Rubric MO-7 yêu cầu "có điều mới mỗi 15 đến 20 giây" (mốc của
 | GH-5 | Trang trọng ở cảnh tưởng niệm | S14, S40, S41: nhạc, nhịp, chữ không giật gân | Nặng | ⚪ |
 | GH-6 | Hình thương vong và tù binh | Không câu view; ảnh S37 đúng nguồn, đúng danh tính | Chặn | ⚪ |
 | GH-7 | Cân bằng hai phía | Thời lượng, hình và giọng điệu dành cho Việt Nam và Hoa Kỳ tương xứng, theo D-091; đếm giây mỗi phía | Nặng | ⚪ |
-| GH-8 | Bản quyền và chính sách | Mọi tư liệu có dòng trong `Image-Rights-List.md`, đúng giấy phép; không dùng tư liệu UCI (D-090); giọng AI có ghi nhãn theo chính sách YouTube (PO-1 đến PO-5) | Chặn | ⚪ |
+| GH-8 | Bản quyền và chính sách | Mọi tư liệu có dòng trong `02_SOURCE_DOSSIER.md (mục Kiểm kê bản quyền)`, đúng giấy phép; không dùng tư liệu UCI (D-090); giọng AI có ghi nhãn theo chính sách YouTube (PO-1 đến PO-5) | Chặn | ⚪ |
 
 ## 9. Nhóm H — Bài test với người xem (không thay bằng đoán)
 

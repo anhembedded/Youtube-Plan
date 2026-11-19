@@ -28,4 +28,4 @@ Ba ảnh là trang cắt từ R. J. Hanyok, *Spartans in Darkness* (Center for C
 - D-113 đòi tối thiểu hai nguồn đối chiếu độc lập cho hiện vật chính; ở đây chỉ có chính tệp PDF và văn bản luật. Owner nhận rủi ro khi xác nhận; thêm nguồn thứ hai (trang ấn phẩm chính thức của NSA mở bằng trình duyệt thường, nêu tác giả là nhân viên) khi có.
 - 🟡 Chưa kiểm: Hanyok có phải viên chức NSA khi viết (chỉ suy từ ấn phẩm của Center for Cryptologic History); điều khoản của trang nsa.gov. Nếu một trong hai bị bác thì gỡ ba ảnh và thay bằng thẻ chữ (như D-144).
 - Không dùng trang nào khác của PDF chưa qua bước kiểm này; trang có "Courtesy of" cần kiểm riêng.
-- Ảnh hưởng: [Image-Rights-List](../Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/gulf-of-tonkin-1964/Image-Rights-List.md), QG-7 ERR-03.
+- Ảnh hưởng: [Image-Rights-List](../Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/gulf-of-tonkin-1964/02_SOURCE_DOSSIER.md), QG-7 ERR-03.

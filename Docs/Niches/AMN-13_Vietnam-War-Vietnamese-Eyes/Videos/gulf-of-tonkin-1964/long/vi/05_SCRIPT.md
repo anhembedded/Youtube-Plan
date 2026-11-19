@@ -18,7 +18,7 @@
 
 | Lượt viết (Pass) | Mục tiêu trọng tâm | Số từ thực tế | Tốc độ WPM ước tính | Ngày hoàn thành | Ghi chú & Đánh giá |
 | :--- | :--- | :---: | :---: | :---: | :--- |
-| **Pass A: Structural Pass** | Dựng khung sườn 6 phân đoạn, gán mã bằng chứng `[F-01]`..`[F-38]` theo hồ sơ sự thật Facts.md | 2.180 từ | — | 2026-11-15 | Khung sườn đã khớp đủ 6 phân đoạn và dữ kiện lịch sử |
+| **Pass A: Structural Pass** | Dựng khung sườn 6 phân đoạn, gán mã bằng chứng `[F-01]`..`[F-38]` theo hồ sơ sự thật 02_SOURCE_DOSSIER.md (§1 đến §6) | 2.180 từ | — | 2026-11-15 | Khung sườn đã khớp đủ 6 phân đoạn và dữ kiện lịch sử |
 | **Pass B: Narrative Pass** | Thổi hồn điện ảnh, ngôn ngữ tự sự đa tầng, góc nhìn người lính theo [D-098](../../../../../../Decisions/D-098_amn13-cinematic-historical-prose.md) | 2.290 từ | — | 2026-11-15 | Bổ sung chi tiết biển động, sóng đen đặc, tiếng gầm pháo hải quân |
 | **Pass C: Authentic Master Pass** | Khôi phục nguyên văn 100% bản kịch bản `S2` v0.11 sau 2 vòng rà soát độc lập và được Owner đọc to duyệt; đồng bộ hoàn hảo với 2.380 dòng cấu hình `scenes.json` (chưa có file bản dựng nào để đối chiếu, 2026-11-19) | 4.098 từ | ~145 WPM (~18:27) | 2026-11-19 | Đã qua duyệt đọc to của Owner; không cắt bớt câu chữ; gán trọn vẹn 27 Beat và mã chứng cứ D-141 |
 

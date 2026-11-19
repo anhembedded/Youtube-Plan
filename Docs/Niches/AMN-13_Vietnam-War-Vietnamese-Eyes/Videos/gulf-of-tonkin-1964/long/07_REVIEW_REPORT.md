@@ -14,7 +14,7 @@
 
 ### Vai 1: Thẩm tra viên Dữ kiện & Sự thật (Fact & Evidence Auditor)
 - **Đánh giá tổng quan:**
-  - 100% các câu khẳng định dữ kiện lịch sử trong Kịch bản chi tiết (`05_SCRIPT.md` cả bản Tiếng Việt và Tiếng Anh) đều được gắn mã chứng cứ xác thực từ `[F-01]` đến `[F-38]` theo đúng Hồ sơ sự thật [Facts.md](../Facts.md).
+  - 100% các câu khẳng định dữ kiện lịch sử trong Kịch bản chi tiết (`05_SCRIPT.md` cả bản Tiếng Việt và Tiếng Anh) đều được gắn mã chứng cứ xác thực từ `[F-01]` đến `[F-38]` theo đúng Hồ sơ sự thật [02_SOURCE_DOSSIER.md (§1 đến §6)](../02_SOURCE_DOSSIER.md).
   - Không có hiện tượng bịa đặt dữ kiện (Hallucination) hay gán ghép suy đoán chủ quan thành sự thật lịch sử.
   - Các mâu thuẫn giữa hai phía (số thương vong ngày 2/8, diễn biến đêm 4/8, số máy bay bị bắn hạ ngày 5/8) đều được trình bày minh bạch theo nguyên tắc đa lăng kính (Multi-perspective), trích dẫn cụ thể từng nguồn tài liệu: Báo *Nhân Dân*, Báo *Hải Quân Việt Nam*, hồi ức Đại tá Nguyễn Xuân Bột, cựu binh Đỗ Xuân Cát, đối chiếu với công trình giải mật của Robert Hanyok (NSA), Louis Giles (NSA), và Edwin Moïse.
 - **Điểm đã xử lý triệt để:**
