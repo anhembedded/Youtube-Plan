@@ -6,7 +6,8 @@
 | **Kịch bản** | [Kit-script_short_en.md](produce/VP-011_en/Kit-script_short_en.md) / [05_SCRIPT.md](short/en/05_SCRIPT.md) | Dữ kiện đối chiếu hồ sơ giải mật [02_SOURCE_DOSSIER.md](02_SOURCE_DOSSIER.md) |
 | **File video (`.mp4`)** | `produce/VP-011_en/build/gulf-of-tonkin-1964.mp4` | 1080×1920 dọc 9:16, 87.47 giây, -14.7 LUFS, đỉnh -1.6 dBTP (`D-056`); sha256 `41db41a2e835` |
 | **File phụ đề (`.srt`)** | `produce/VP-011_en/build/gulf-of-tonkin-1964.srt` | Phụ đề tiếng Anh chính xác từng từ phục vụ người xem tắt tiếng (`AX-10`) |
-| **Ảnh bìa 9:16** | Khung hình mở đầu SC-1 (`0:00 - 0:02`) | Kích thích tò mò về bức điện chặn thu bí ẩn (`AX-1`, `SRC-204`) |
+| **Ảnh bìa 9:16 (Cover)** | `photo-set/cover_9x16.jpg` (Phương án 1 đã duyệt: *THE LIE THAT STARTED A 10-YEAR WAR*) | Chuẩn vùng an toàn di động 9:16 (`AX-1`, `SRC-204`) |
+| **Thumbnail 16:9** | `photo-set/thumbnail_16x9.jpg` (Phương án 1 đã duyệt: *THE LIE THAT STARTED VIETNAM*) | Chuẩn thị trường Mỹ phong cách Johnny Harris / Vox (`AX-1`, `SRC-204`) |
 | **Quy tắc an toàn AX** | Tránh che giao diện điện thoại | Title ≤ 60 ký tự (`AX-1`, `AX-7`); Caption Reels dòng 1 ≤ 90 ký tự (`AX-1`, `AX-8`, `D-029`); Pinned comment 2 đoạn (`AX-9`, `AX-8`) |
 | Trạng thái đăng | Chờ nghiệm thu trên điện thoại (Human Gate 3) | Chỉ owner tải lên Private, xem xét trên điện thoại trước khi đổi sang Public |
 
@@ -73,7 +74,7 @@ Gulf of Tonkin, Gulf of Tonkin 1964, USS Maddox, Robert Hanyok, NSA declassified
 ### 1.4. Các ô chọn nhanh trong YouTube Studio (`CH-5`)
 | Ô cài đặt | Giá trị chọn |
 | :--- | :--- |
-| **Ảnh thu nhỏ (Thumbnail)** | Khung hình mở đầu SC-1 (`0:00 - 0:02`) (`SRC-204`) |
+| **Ảnh thu nhỏ (Thumbnail)** | Tải `photo-set/cover_9x16.jpg` (Shorts) hoặc `photo-set/thumbnail_16x9.jpg` (Video ngang) (`SRC-204`) |
 | **Danh sách phát (Playlists)** | Vietnam War Documentary Archives |
 | **Đối tượng người xem (Audience)** | **No, it's not made for kids** |
 | **Paid promotion** | **Không tích** |
@@ -106,7 +107,7 @@ Image: declassified archival records and photographs (Public Domain), NARA and L
 ### 2.2. Các ô chọn trên Facebook Reels (`CH-5`, `D-031`)
 | Mục cài đặt | Giá trị chọn |
 | :--- | :--- |
-| **Cover / Thumbnail** | Khung hình mở đầu SC-1 (`AX-1`, `SRC-204`) |
+| **Cover / Thumbnail** | Tải `photo-set/cover_9x16.jpg` (`AX-1`, `SRC-204`) |
 | **AI Info / Label (Meta)** | **Bật (On)**: theo `D-031` cho nội dung có giọng đọc AI |
 | **Audience / Visibility** | **Public**, sau khi owner nghiệm thu trên điện thoại |
 
