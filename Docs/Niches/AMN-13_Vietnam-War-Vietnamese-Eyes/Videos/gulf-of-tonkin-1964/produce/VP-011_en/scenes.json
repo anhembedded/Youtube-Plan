@@ -13,6 +13,7 @@
     "VA-72": "VA-72_card-s13.jpg",
     "VA-27": "VA-27_track-chart-4-August_paper.jpg",
     "VA-13": "VA-13_Herrick-Ogier-NH97898_web.jpg",
+    "VA-16": "VA-16_LBJ-midnight-address.jpg",
     "VA-73": "VA-73_black.jpg"
   },
   "sound_levels": {
@@ -493,20 +494,20 @@
       "layers": [
         {
           "fx": "FX-01",
-          "picture": "VA-13",
+          "picture": "VA-16",
           "span": [
             0,
             {
               "say": "Hanyok wrote"
             }
           ],
-          "dz": 0.05,
+          "dz": 0.02,
           "backdrop": [
             15,
             18,
             23
           ],
-          "source": "Herrick and Ogier, USS Maddox (U.S. Navy)"
+          "source": "President Johnson, White House (LBJ Library)"
         },
         {
           "fx": "FX-01",
