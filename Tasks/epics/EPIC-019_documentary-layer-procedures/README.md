@@ -32,9 +32,9 @@
 | [EPIC-019D](completed/EPIC-019D_architect-story.md) | Kỹ năng tầng 4 `architect-story` viết xong và Owner duyệt | EPIC-019C | 🟢 | ✅ Done |
 | [EPIC-019E](completed/EPIC-019E_write-script.md) | Kỹ năng tầng 5 `write-script` viết xong và Owner duyệt | EPIC-019D | 🟡 | ✅ Done |
 | [EPIC-019F](completed/EPIC-019F_review-write-storyboard.md) | Rà soát kỹ năng tầng 6 `write-storyboard` và Owner duyệt | EPIC-019E | 🟡 | ✅ Done |
-| [EPIC-019G](incomplete/EPIC-019G_review-layer-7.md) | Rà soát kỹ năng tầng 7 `review-preproduction` và Owner duyệt | EPIC-019F | 🟡 | 🟡 In progress |
-| [EPIC-019H](incomplete/EPIC-019H_validate-production.md) | Kỹ năng tầng 8 `validate-production` viết xong và Owner duyệt | EPIC-019G | 🟡 | 🔵 Planned |
-| [EPIC-019I](incomplete/EPIC-019I_retire-produce-video.md) | Bỏ kỹ năng `produce-video`: dời script còn lại, giữ phần cũ AMN-8 còn được gọi, sửa mọi tham chiếu, xóa thư mục | EPIC-019H | 🔴 | 🔵 Planned |
+| [EPIC-019G](completed/EPIC-019G_review-layer-7.md) | Rà soát kỹ năng tầng 7 `review-preproduction` và Owner duyệt | EPIC-019F | 🟡 | ✅ Done |
+| [EPIC-019H](completed/EPIC-019H_validate-production.md) | Kỹ năng tầng 8 `validate-production` viết xong và Owner duyệt | EPIC-019G | 🟡 | ✅ Done |
+| [EPIC-019I](incomplete/EPIC-019I_retire-produce-video.md) | Bỏ kỹ năng `produce-video`: dời script còn lại, giữ phần cũ AMN-8 còn được gọi, sửa mọi tham chiếu, xóa thư mục | EPIC-019H | 🔴 | 🟡 In progress |
 
 ## 4. Phase exit criteria
 | Phase | Required outcome | Evidence required to close |
@@ -47,6 +47,8 @@
 - Thay đổi mã vidkit.
 
 ## Notes (newest first)
+- **2026-11-20** — EPIC-019H xong, Owner duyệt; EPIC-019I bắt đầu (bảng đối chiếu trước, chưa xóa gì).
+- **2026-11-20** — EPIC-019G xong, Owner duyệt; EPIC-019H bắt đầu.
 - **2026-11-20** — EPIC-019F xong, Owner duyệt; EPIC-019G bắt đầu.
 - **2026-11-20** — EPIC-019E xong, Owner duyệt; EPIC-019F bắt đầu.
 - **2026-11-20** — EPIC-019D xong, Owner duyệt; EPIC-019E bắt đầu. D-152 đổi cách viết luật nghề của các tầng 3 đến 6.

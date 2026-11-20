@@ -1,12 +1,12 @@
 # EPIC-019H — Kỹ năng tầng 8 `validate-production` viết xong và Owner duyệt
 
-**Status:** 🔵 Backlog
+**Status:** ✅ Done (2026-11-20)
 **Source:** Owner, chat 2026-11-20: *"Mình có 8 tầng đúng ko, tui muốn mỗi tầng có 1 kỹ năng"* (dịch: có 8 tầng đúng không, tôi muốn mỗi tầng một kỹ năng), *"produce-video sẽ ko còn nữa"* (dịch: `produce-video` sẽ không còn), *"tui sẽ review từ kỹ năng rồi mới qua kỹ năng khác"* (dịch: tôi xem từng kỹ năng, xong mới qua kỹ năng khác).
 **Risk:** 🟡 — kỹ năng mới có thể chép lại workflow thay vì trỏ tới nó, hoặc trỏ sai đường dẫn
 **Size:** S — một kỹ năng, một lượt duyệt
 **Epic:** [EPIC-019](../README.md)
 **Gate:** Implement
-**Depends on:** [EPIC-019G](EPIC-019G_review-layer-7.md) đã xong và Owner đã duyệt kỹ năng của nó
+**Depends on:** [EPIC-019G](../completed/EPIC-019G_review-layer-7.md) đã xong và Owner đã duyệt kỹ năng của nó
 
 ---
 
@@ -46,5 +46,5 @@ Làm theo `create-skill` §3 đến §6 (khuôn `.agents/templates/skill.md`): n
 ## 6. Verification
 Tiêu chí 1 đến 4: Not done.
 
-## Resume
-Chưa bắt đầu. Chờ EPIC-019G xong và Owner duyệt.
+## Notes (written when done)
+Kỹ năng `.agents/skills/validate-production/SKILL.md` (58 dòng) viết 2026-11-20; Mermaid hợp lệ; `check_docs` xanh; ghi vào bảng thuật ngữ và `create-skill`. Nối `use-vidkit`, `review-video`, `publish-video`, không chép lại; giọng đọc và phần nghe, xem trên điện thoại thật là việc của Owner, ghi là hàng mở. Các lệnh vidkit dẫn theo tài liệu, chưa chạy thử trong phiên. Owner duyệt: *"OK"* (chat, 2026-11-20).

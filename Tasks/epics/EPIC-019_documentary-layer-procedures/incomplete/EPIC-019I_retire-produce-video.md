@@ -1,12 +1,12 @@
 # EPIC-019I — Bỏ kỹ năng `produce-video` sau khi tám kỹ năng tầng đã được duyệt
 
-**Status:** 🔵 Backlog
+**Status:** 🟡 In progress
 **Source:** Owner, chat 2026-11-20: *"Mình có 8 tầng đúng ko, tui muốn mỗi tầng có 1 kỹ năng"* (dịch: có 8 tầng đúng không, tôi muốn mỗi tầng một kỹ năng), *"produce-video sẽ ko còn nữa"* (dịch: `produce-video` sẽ không còn), *"tui sẽ review từ kỹ năng rồi mới qua kỹ năng khác"* (dịch: tôi xem từng kỹ năng, xong mới qua kỹ năng khác).
 **Risk:** 🔴 — khoảng 61 file trong kho nhắc tới `produce-video`; hai dự án AMN-8 (`dong-son-short-sword-2026`, VP-001_en và VP-002_vi) còn gọi `examples/amn8-07/segments.py` qua `legacy_segments`; mã bảo vệ `check_docs.py` nhắc đường dẫn `build.py`
 **Size:** L — nhiều file, nhưng việc cơ học
 **Epic:** [EPIC-019](../README.md)
 **Gate:** Implement
-**Depends on:** [EPIC-019H](EPIC-019H_validate-production.md) đã xong và Owner đã duyệt
+**Depends on:** [EPIC-019H](../completed/EPIC-019H_validate-production.md) đã xong và Owner đã duyệt
 
 ---
 
@@ -49,4 +49,4 @@ Làm theo thứ tự: lập bảng đối chiếu, trình Owner, rồi dời, s�
 Tiêu chí 1 đến 5: Not done.
 
 ## Resume
-Chưa bắt đầu. Chờ EPIC-019H xong và Owner duyệt.
+Bắt đầu (2026-11-20): lập bảng đối chiếu bước và script của `produce-video` với nơi mới (tiêu chí 1), trình Owner duyệt trước khi dời và xóa. Chưa dời, chưa xóa gì.

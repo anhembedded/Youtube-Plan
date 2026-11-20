@@ -26,9 +26,9 @@ gantt
     EPIC-019D architect-story :done, d, after c, 1d
     EPIC-019E write-script :done, e, after d, 1d
     EPIC-019F rà soát write-storyboard :done, f, after e, 1d
-    EPIC-019G rà soát review-preproduction :active, g, after f, 1d
-    EPIC-019H validate-production :h, after g, 1d
-    EPIC-019I bỏ produce-video :i, after h, 1d
+    EPIC-019G rà soát review-preproduction :done, g, after f, 1d
+    EPIC-019H validate-production :done, h, after g, 1d
+    EPIC-019I bỏ produce-video :active, i, after h, 1d
 ```
 
 ---
@@ -43,9 +43,9 @@ gantt
 | [EPIC-019D](completed/EPIC-019D_architect-story.md) | Kỹ năng tầng 4 `architect-story` viết xong và Owner duyệt | — | 🟢 | ✅ Merged | 2026-11-20 |
 | [EPIC-019E](completed/EPIC-019E_write-script.md) | Kỹ năng tầng 5 `write-script` viết xong và Owner duyệt | — | 🟡 | ✅ Merged | 2026-11-20 |
 | [EPIC-019F](completed/EPIC-019F_review-write-storyboard.md) | Rà soát kỹ năng tầng 6 `write-storyboard` và Owner duyệt | — | 🟡 | ✅ Merged | 2026-11-20 |
-| [EPIC-019G](incomplete/EPIC-019G_review-layer-7.md) | Rà soát kỹ năng tầng 7 `review-preproduction` và Owner duyệt | — | 🟡 | 🟡 Active | — |
-| [EPIC-019H](incomplete/EPIC-019H_validate-production.md) | Kỹ năng tầng 8 `validate-production` viết xong và Owner duyệt | — | 🟡 | 🔵 Planned | — |
-| [EPIC-019I](incomplete/EPIC-019I_retire-produce-video.md) | Bỏ kỹ năng `produce-video` | — | 🔴 | 🔵 Planned | — |
+| [EPIC-019G](completed/EPIC-019G_review-layer-7.md) | Rà soát kỹ năng tầng 7 `review-preproduction` và Owner duyệt | — | 🟡 | ✅ Merged | 2026-11-20 |
+| [EPIC-019H](completed/EPIC-019H_validate-production.md) | Kỹ năng tầng 8 `validate-production` viết xong và Owner duyệt | — | 🟡 | ✅ Merged | 2026-11-20 |
+| [EPIC-019I](incomplete/EPIC-019I_retire-produce-video.md) | Bỏ kỹ năng `produce-video` | — | 🔴 | 🟡 Active | — |
 
 ---
 
@@ -53,6 +53,8 @@ gantt
 
 | Date | Item | Event and outcome |
 | :--- | :--- | :--- |
+| 2026-11-20 | EPIC-019H | Tầng 8 xong, Owner duyệt; EPIC-019I bắt đầu. |
+| 2026-11-20 | EPIC-019G | Tầng 7 xong (đổi tên review-preproduction), Owner duyệt; EPIC-019H bắt đầu. |
 | 2026-11-20 | EPIC-019F | Rà soát tầng 6 xong, Owner duyệt; EPIC-019G bắt đầu. |
 | 2026-11-20 | EPIC-019E | Kỹ năng tầng 5 viết xong, Owner duyệt; EPIC-019F bắt đầu. |
 | 2026-11-20 | EPIC-019D | Kỹ năng tầng 4 viết xong, Owner duyệt; EPIC-019E bắt đầu. |

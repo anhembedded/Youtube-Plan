@@ -1,6 +1,6 @@
 # EPIC-019G — Rà soát kỹ năng tầng 7 `review-preproduction` và Owner duyệt
 
-**Status:** 🟡 In progress
+**Status:** ✅ Done (2026-11-20)
 **Source:** Owner, chat 2026-11-20: *"Mình có 8 tầng đúng ko, tui muốn mỗi tầng có 1 kỹ năng"* (dịch: có 8 tầng đúng không, tôi muốn mỗi tầng một kỹ năng), *"produce-video sẽ ko còn nữa"* (dịch: `produce-video` sẽ không còn), *"tui sẽ review từ kỹ năng rồi mới qua kỹ năng khác"* (dịch: tôi xem từng kỹ năng, xong mới qua kỹ năng khác).
 **Risk:** 🟡 — kỹ năng đã dùng thật; sửa có thể làm hỏng đường dẫn mà tài liệu khác đang gọi
 **Size:** M — một kỹ năng, một lượt duyệt
@@ -46,5 +46,5 @@ Làm theo `create-skill` §3 đến §6 (khuôn `.agents/templates/skill.md`): n
 ## 6. Verification
 Tiêu chí 1 đến 4: Not done.
 
-## Resume
-Đã viết lại `SKILL.md` theo tầng 7 (5 vai, nhật ký lỗi 6 trường, QG-7 rồi HG-2, giai đoạn ý tưởng và dựng); phần kiểm S2 cũ (AMN-8) chuyển nguyên vào `references/legacy-s2-package-audit.md`; đổi tên thành `review-preproduction` theo yêu cầu của Owner (*"đổi tên cho tôi"*, chat, 2026-11-20; tên cũ `documentary-script-review`). Việc kế: validate Mermaid, `check_docs`, trình Owner duyệt.
+## Notes (written when done)
+Kỹ năng `.agents/skills/review-preproduction/SKILL.md` (68 dòng; tên cũ `documentary-script-review`, đổi theo yêu cầu của Owner) viết lại theo tầng 7: năm vai, nhật ký lỗi 6 trường, QG-7 rồi HG-2, giai đoạn ý tưởng và dựng; phần kiểm S2 cũ chuyển nguyên vào `references/legacy-s2-package-audit.md`. Theo các câu hỏi của Owner thêm: bước đối chiếu storyboard với tầng 3, 4, 5, 6; lăng kính điện ảnh (`craft_signals.py`, 12 tín hiệu đo được và 6 kiểm thủ công M-1 đến M-6, báo cáo PROBLEM hoặc JUSTIFIED, `references/cinematic-craft-lens.md`); bước nhìn từng ảnh xem trước (F-1 đến F-4). Owner duyệt: *"aproved"* (chat, 2026-11-20).
