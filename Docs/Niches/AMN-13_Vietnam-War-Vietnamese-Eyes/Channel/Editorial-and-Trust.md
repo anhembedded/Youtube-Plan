@@ -3,7 +3,7 @@
 
 | Trường | Giá trị |
 | :--- | :--- |
-| **Phiên bản** | 1.1 (2026-11-19: Cập nhật định hướng hai trục nội dung ngang hàng, hai hệ thống kể chuyện và phân loại AX theo [D-142](../../../Decisions/D-142_amn13-two-content-axes-military-and-human-stories.md)) · 1.0 (2026-11-15: Chuẩn hóa theo [D-110](../../../Decisions/D-110_amn13-visual-and-technical-pack-properties.md)) |
+| **Phiên bản** | 1.2 (2026-11-20: giọng kể được kịch tính hơn tư liệu, thêm lời hứa với người xem và số đo `AX-1` theo [D-151](../../../Decisions/D-151_amn13-editorial-philosophy-option-a-and-dramatic-voice.md)) · 1.1 (2026-11-19: Cập nhật định hướng hai trục nội dung ngang hàng, hai hệ thống kể chuyện và phân loại AX theo [D-142](../../../Decisions/D-142_amn13-two-content-axes-military-and-human-stories.md)) · 1.0 (2026-11-15: Chuẩn hóa theo [D-110](../../../Decisions/D-110_amn13-visual-and-technical-pack-properties.md)) |
 | **Trạng thái** | **Chính thức (Official)** — Tiêu chuẩn bắt buộc cho mọi kịch bản và bản dựng video của kênh |
 | **Ngách** | [AMN-13 — Vietnam War, Vietnamese Eyes](../Niche.md) |
 | **Luật Tầng 0 chi tiết** | [`00_PROJECT_CONSTITUTION.md`](../rules/00_PROJECT_CONSTITUTION.md), [`01_EDITORIAL_RULES.md`](../rules/01_EDITORIAL_RULES.md), [`02_EVIDENCE_RULES.md`](../rules/02_EVIDENCE_RULES.md), [`03_STYLE_GUIDE.md`](../rules/03_STYLE_GUIDE.md) |
@@ -21,14 +21,15 @@
   1. **Military History & Operations:** Trận đánh, chiến dịch, hoạt động quân sự, tình báo, chiến thuật, quyết định chỉ huy, hậu cần và diễn biến chiến trường (đồng thời làm rõ con người, quyết định và cái giá phải trả).
   2. **People & Human Experiences:** Tiểu sử nhân vật, người lính, dân thường, tù nhân, gia đình, lựa chọn, mất mát, số phận cá nhân và ký ức chiến tranh (đồng thời giải thích bối cảnh quân sự, chính trị và xã hội đã tạo nên cuộc đời nhân vật).
 - **Hệ thống nguồn đa phương & Truy nguyên gốc:** Phân loại mọi dữ kiện theo 4 mã `F / I / H / U` kèm đánh giá loại nguồn và xuất xứ nguồn ([`02_EVIDENCE_RULES.md`](../rules/02_EVIDENCE_RULES.md)). Khai thác và đối chiếu chéo từ nhiều hệ thống nguồn tùy đề tài (Việt Nam, Hoa Kỳ, Pháp, các quốc gia liên quan, cơ quan lưu trữ dân sự/nhà tù, lời chứng cựu binh/tù nhân/gia đình, nghiên cứu học thuật độc lập); đánh giá theo chất lượng và khả năng kiểm chứng chứ không cào bằng số lượng nguồn cơ học.
-- **Tính trung lập nghiêm ngặt ([D-091](../../../Decisions/D-091_amn13-topics-open-neutral-sourcing.md)):** Không tuyên truyền một chiều, không phán xét đạo đức thay cho khán giả, không suy diễn tâm lý nhân vật khi tư liệu không ghi chép.
+- **Tính trung lập nghiêm ngặt ([D-091](../../../Decisions/D-091_amn13-topics-open-neutral-sourcing.md)):** Không tuyên truyền một chiều, không phán xét đạo đức thay cho khán giả, không suy diễn tâm lý nhân vật khi tư liệu không ghi chép.
+- **Lời hứa với người xem ([D-151](../../../Decisions/D-151_amn13-editorial-philosophy-option-a-and-dramatic-voice.md)):** mỗi video trả lời một câu hỏi cụ thể bằng hồ sơ, kể sao cho người xem muốn xem tiếp, và nói rõ điều gì đã biết, điều gì còn tranh cãi.
 
 ### 1.2. CH-7 — Lưỡi dao Biên tập & Hai Hệ thống Kể chuyện
 - **Năm nguyên tắc biên tập phục vụ cả hai trục ([`01_EDITORIAL_RULES.md`](../rules/01_EDITORIAL_RULES.md), [D-142](../../../Decisions/D-142_amn13-two-content-axes-military-and-human-stories.md)):**
   1. *Begin Where They Stood ([D-095](../../../Decisions/D-095_amn13-story-begins-where-vietnamese-stood.md)):* Phim chiến dịch bắt đầu từ thực địa và những gì người trong cuộc biết; phim tiểu sử bắt đầu từ môi trường sống và hoàn cảnh thực tế của nhân vật.
   2. *Historical Perspective, Not Hindsight ([D-099](../../../Decisions/D-099_amn13-put-the-audience-in-the-moment.md)):* Đặt người xem vào hoàn cảnh lịch sử đương thời. Phim trận đánh tận dụng *real-time tension*; phim tiểu sử đi theo các bước ngoặt cuộc đời mà không ép cả cuộc đời thành chuỗi thời khắc nghẹt thở.
   3. *Human Consequences ([D-094](../../../Decisions/D-094_amn13-story-not-data-lecture.md)):* Cầu nối giữa hai trục — trận đánh gắn với sinh mạng và hệ quả con người; tiểu sử gắn với bối cảnh lịch sử tạo ra lựa chọn.
-  4. *Cinematic Historical Prose ([D-098](../../../Decisions/D-098_amn13-cinematic-historical-prose.md)):* Nhịp văn linh hoạt — nhanh và sắc gọn khi giao tranh, hoặc chậm, trầm và giàu suy ngẫm khi kể về một người tù hay một phận người. Giọng đọc chung: *"Calm, authoritative, reflective, and emotionally grounded."*
+  4. *Cinematic Historical Prose ([D-098](../../../Decisions/D-098_amn13-cinematic-historical-prose.md)):* Nhịp văn linh hoạt — nhanh và sắc gọn khi giao tranh, hoặc chậm, trầm và giàu suy ngẫm khi kể về một người tù hay một phận người. Giọng đọc chung: *"Authoritative, gripping, cinematic, and grounded in the record."* Được kể kịch tính hơn văn phong khô của tư liệu, không bịa dữ kiện hay nội tâm ([D-151](../../../Decisions/D-151_amn13-editorial-philosophy-option-a-and-dramatic-voice.md)).
   5. *Evidence-Based Multi-perspective ([D-091](../../../Decisions/D-091_amn13-topics-open-neutral-sourcing.md)):* Đối chiếu đa chiều dựa trên trọng lượng và khả năng kiểm chứng của nguồn.
 - **Hai hệ thống kỹ thuật kể chuyện:** **Military Documentary Storytelling** và **Human Storytelling** (chi tiết tại [`01_EDITORIAL_RULES.md` §2](../rules/01_EDITORIAL_RULES.md)).
 
@@ -50,7 +51,7 @@
 
 ### 1.5. CH-10 — Bộ 10 Nguyên tắc Trải nghiệm Khán giả Video dài (`AX-1` đến `AX-10`, D-142)
 Được phân loại thành **Universal Standards**, **Military Storytelling Techniques** và **Human Storytelling Techniques** ([`01_EDITORIAL_RULES.md` §3](../rules/01_EDITORIAL_RULES.md)):
-- **AX-1 (Hook 30s đầu):** Tình huống chiến trường/quyết định quân sự (*Military*) hoặc khoảnh khắc đời người/biến cố/câu hỏi số phận (*Human*).
+- **AX-1 (Hook 30s đầu):** Tình huống chiến trường/quyết định quân sự (*Military*) hoặc khoảnh khắc đời người/biến cố/câu hỏi số phận (*Human*). Ghi Intro (30 giây đầu) và so với ba video gần nhất; chưa đặt ngưỡng số.
 - **AX-2 (Đổi góc nhìn):** Luân chuyển giữa các lực lượng tham chiến (*Military*) hoặc giữa nhân vật, nhân chứng, hồ sơ và cộng đồng (*Human*) khi mạch chuyện cần. *(Lưu ý: Mốc 90–120 giây là hướng dẫn tham khảo, không phải luật đếm giây cứng nhắc).*
 - **AX-3 (Bản đồ 3 cấp & Câu hỏi trung tâm):** Giữ câu hỏi trung tâm xuyên suốt; dùng bản đồ 3 cấp khi định vị chiến dịch (*Military*) hoặc khi địa lý là yếu tố quan trọng của cuộc đời (*Human*).
 - **AX-4 & AX-5 (Khoảng lặng có sức nặng):** Đặt nhịp nghỉ (`sentence_gap: 0.55s`, `scene_gap: 1.15s` hoặc khoảng lặng tự nhiên) sau giao tranh/biến cố (*Military*) hoặc sau lời chứng/mất mát/phát hiện tư liệu (*Human*).

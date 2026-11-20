@@ -64,12 +64,12 @@ Kênh giữ nguyên triết lý âm thanh tiết chế, có kiểm soát, không
 ## 4. Chỉ dẫn Giọng đọc (Voice Direction)
 
 ### 4.1. Bản sắc Giọng đọc Chung Toàn Kênh
-> *"Calm, authoritative, reflective, and emotionally grounded."*
-> *(Điềm tĩnh, đĩnh đạc, giàu suy ngẫm và có điểm tựa cảm xúc chân thực).*
+> *"Authoritative, gripping, cinematic, and grounded in the record."*
+> *(Đĩnh đạc, cuốn hút, điện ảnh và dựa trên hồ sơ).*
 
 - **Nguyên tắc thể hiện ([D-142](../../../Decisions/D-142_amn13-two-content-axes-military-and-human-stories.md)):**
   - Tuyệt đối **không biến người dẫn chuyện thành một nhân chứng giả**.
-  - **Không cố làm giọng kể xúc động hay kịch tính hơn mức mà tư liệu và câu chuyện thực tế cho phép**. Sức nặng cảm xúc phải tự toát ra từ sự thật lịch sử và hoàn cảnh của con người.
+  - **Giọng kể được phép kịch tính hơn văn phong khô của tư liệu gốc** ([D-151](../../../Decisions/D-151_amn13-editorial-philosophy-option-a-and-dramatic-voice.md)): dùng nhịp, tương phản, khoảng ngắt, ngữ điệu và cách dựng căng thẳng để thu hút người xem. **Giới hạn không đổi:** kịch tính chỉ được lấy từ điều có trong hồ sơ; không thêm dữ kiện, không bịa cảm xúc hay suy nghĩ nhân vật (`[RED-03]`), không vượt bằng chứng (`[RED-01]`), không bi kịch hóa rẻ tiền hay dùng thương vong làm công cụ giật gân.
 
 ### 4.2. Tốc độ & Nhịp độ Linh hoạt theo Loại Dự án
 - **Tốc độ chuẩn tham chiếu:** Tiếng Anh `130–140 từ/phút (WPM)` · Tiếng Việt `140–150 từ/phút (WPM)`.

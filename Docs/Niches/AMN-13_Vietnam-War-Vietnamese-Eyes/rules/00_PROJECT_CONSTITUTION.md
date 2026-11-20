@@ -37,6 +37,10 @@
 > 
 > *(Chúng ta không giản lược chiến tranh để việc phán xét trở nên dễ dàng hơn. Chúng ta xem xét những hoàn cảnh, quyết định, trải nghiệm và hệ quả đã định hình cuộc chiến — đồng thời trung thực về những gì tư liệu có thể và không thể cho chúng ta biết.)*
 
+### 2.2b. Lời hứa với Người xem `[INV-02]` ([D-151](../../../Decisions/D-151_amn13-editorial-philosophy-option-a-and-dramatic-voice.md))
+> *"Mỗi video trả lời một câu hỏi cụ thể bằng hồ sơ, kể sao cho người xem muốn xem tiếp, và nói rõ điều gì đã biết, điều gì còn tranh cãi."*
+- Lời hứa hướng ra người xem; không thay `[INV-01]`. Kịch tính được phép khi lấy từ hồ sơ (`[ED-PRIN-04]`).
+
 ### 2.3. Ma trận Phân định Chủ thể và Phương pháp Tiếp cận
 | Thành tố | Bản chất | Ràng buộc biên tập | Hành vi bị cấm |
 | :--- | :--- | :--- | :--- |
@@ -159,7 +163,7 @@ Mọi kịch bản trục Con người / Tiểu sử bắt buộc phải trả l
 | `[PLAT-SHORTS]` | **YouTube Shorts** | Định dạng dọc 9:16. Phục vụ phễu khám phá khán giả và dẫn dắt người xem về tác phẩm dài. | Cấm đưa thông tin giật gân, thiếu kiểm chứng trên Shorts. |
 | `[PLAT-REELS]` | **Facebook Reels** | Nền tảng phân phối bổ trợ. | Không dùng định dạng Reels để chi phối cấu trúc biên tập của bản phim gốc. |
 | `[PLAT-ETHICS]` | **Chính sách Bạo lực & Nhạy cảm** | Tuân thủ chính sách YouTube: không quay cận cảnh thi thể, không máu me kinh dị, làm mờ đúng chuẩn các vết thương chiến tranh. | Cấm vi phạm chính sách cộng đồng và an toàn nội dung của nền tảng. |
-| `[PLAT-RETENTION]` | **Nguyên tắc Giữ chân Khán giả** | Tỷ lệ giữ chân (*retention*) là chỉ số tối ưu kỹ thuật, không phải giá trị tối cao. | **[NGHIÊM CẤM] Hy sinh tính chính xác lịch sử, ngữ cảnh hoặc sự thật để tối ưu retention.** |
+| `[PLAT-RETENTION]` | **Nguyên tắc Giữ chân & Hài lòng của Khán giả** | Giữ chân là chỉ số cần đo (Intro, đường cong giữ chân), nhưng mục tiêu là sự hài lòng của người xem, không phải mọi giây xem ([S-2](../Research/S2_editorial-philosophy-review.md)). | **[NGHIÊM CẤM] Hy sinh tính chính xác lịch sử, ngữ cảnh hoặc sự thật để tối ưu retention hay CTR.** |
 
 ---
 
@@ -175,4 +179,4 @@ Trước khi trình duyệt bất kỳ sản phẩm nào, người phụ trách 
 - [ ] 7. Có sử dụng hình ảnh do AI tạo sinh giả mạo tư liệu lịch sử không? (Nếu có: FAIL ngay lập tức).
 - [ ] 8. Các điểm tư liệu mâu thuẫn hoặc chưa rõ đã được thể hiện mức độ bất định minh bạch theo `[RED-01]` chưa?
 - [ ] 9. Đã phân định rõ nội dung tiền đề nếu đề tài thuộc giai đoạn 1945–1954 theo `[SCOPE-PRE]` chưa?
-- [ ] 10. Tác phẩm có giữ vững sự thật lịch sử, không hy sinh tính chính xác để câu kéo retention theo `[PLAT-RETENTION]` không?
+- [ ] 10. Tác phẩm có giữ vững sự thật lịch sử, không hy sinh tính chính xác để câu kéo retention hay CTR theo `[PLAT-RETENTION]` không?

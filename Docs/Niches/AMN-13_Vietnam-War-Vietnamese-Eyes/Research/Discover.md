@@ -105,6 +105,10 @@ Mỗi ô là nhận định của trợ lý (một người chấm, chưa kiểm
 | A26 | Khán giả Mỹ xem video ngắn góc nhìn người Việt đủ nhiều | KPI lượt xem trung vị của loạt thử |
 | A27 | Kể không đồ họa vẫn giữ quảng cáo đầy đủ | Nhãn quảng cáo của YouTube Studio |
 | A28 | Làm được một video dài 8 đến 20 phút đạt chuẩn trong số giờ chấp nhận được của C3, cộng các Shorts cắt từ nó | Đo giờ thật của video thử dài đầu tiên |
+| A29 | Mở bằng câu hỏi hay tình huống cụ thể và khoảng lặng 3 đến 5 giây không làm Intro hay giữ chân kém hơn mở bằng bối cảnh (S-2) | Intro và vùng trũng của các video thử đầu |
+| A30 | Lời hứa "một câu hỏi, hồ sơ, điều biết và điều tranh cãi" hấp dẫn hơn tuyên ngôn trung lập chung và là tín hiệu hiểu biết riêng cho xét duyệt kiếm tiền (S-2) | CTR, Intro, kết quả xét duyệt Chương trình đối tác |
+| A31 | Tiêu đề khoảng 7 từ trở xuống hiệu quả hơn tiêu đề 10 từ (S-2) | So sánh CTR giữa các video |
+| A32 | Dùng cùng cấu trúc 5 bước cho mọi video có thể bị coi là rập khuôn, R-17 (S-2) | Kết quả xét duyệt kiếm tiền; đa dạng cấu trúc |
 
 ## 6a2. Rủi ro (ghi ở Approach §7)
 R-32 (quảng cáo bị hạn chế vì cảnh đồ họa), R-33 (một chiều hay sai sự kiện), R-34 (kênh lớn đã phủ), R-35 (giờ làm video dài vượt C3), R-36 (rủi ro cá nhân của owner với chủ đề nhạy cảm), và R-31 (ngưỡng 2027, chung cho dự án), R-9 (người thật).
