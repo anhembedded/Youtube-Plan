@@ -90,7 +90,7 @@ Scores are **qualitative editorial judgements (`L3` in `data-quality.md`)**, nev
 ### 3.1. Seven Review Modes
 1. **`comprehensive`** (default): Full Steps 1–12 and sections `A–K`.
 2. **`fast`**: `A` (Executive verdict), Top 3 strengths, Top 3 risks, `I` (`P0/P1` actions), `J` (Final decision).
-3. **`two-lens`** (`produce-video` Step 4, `D-035`):
+3. **`two-lens`** (the legacy S2 layout, `D-035`):
    - *Lens A (Facts & Policy):* `F` (Claim ledger vs. `F-n` & `Docs/Evidence/`, YouTube inauthentic/reused policy `SRC-228`, cultural respect `PB-8`, AI disclosure `D-031`/`D-033`, comparison with prior video `PB-21`).
    - *Lens B (Audience & Editor):* `D`, `E`, `G` (0–2 s hook, false endings, >1 idea or >40 words per scene, unfulfilled visual promises, specialist jargon, the three listener layers of Step 8 on both language versions with every `check_narration.py` REVIEW row answered, title & packaging against `AX-1`..`AX-12` and `D-036`).
 4. **`retention`**: `B`, `D`, `E` focused on hook, curiosity gaps, cognitive load, visual resets, false endings, payoff.

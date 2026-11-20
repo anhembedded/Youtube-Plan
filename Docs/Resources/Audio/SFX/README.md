@@ -5,7 +5,7 @@
 | Phiên bản | 1.8 (2026-11-16): `SFX-48` (hơi thở tiêu điểm) thay `SFX-02` cho hiệu ứng làm tối nền ở AMN-8; hai take owner tạo bằng ElevenLabs · 1.7 (2026-11-15): `SFX-34` đến `SFX-46` đã có file (owner thêm, 37 file gồm các take; đổi tên theo chuẩn; `SFX-47` thêm sau cùng ngày, 3 take) · 1.6 (2026-11-15): đăng ký `SFX-47` (bước chân trên đường đất) cho video cuộn Nam tuần · 1.5 (2026-11-15): đăng ký `SFX-34` đến `SFX-46` cho video cuộn Nam tuần của AMN-8 (chưa tạo; D-107) · 1.4 (2026-11-15): thêm `SFX-09` đến `SFX-33` cho AMN-13 (chiến tranh trên biển, radar, phòng họp, văn phòng; do owner tạo bằng ElevenLabs theo prompt ở Storyboard-0.3 mục 5.3, D-100) · 1.3 (2026-11-11): Bổ sung `SFX-08` (`'bowl'`, chuông xoay Mật tông / chuông đồng thiền trầm ngân sâu cho hiện vật Phật giáo) · 1.2 (2026-11-11): `SFX-07` · 1.1 (2026-11-11): `SFX-06` · 1.0 (2026-11-07) |
 | Trạng thái | **Chính thức (Official)** — Dùng chung cho mọi ngách (AMN-8, AMN-4, AMN-5, AMN-6, AMN-9,...) |
 | Thư mục lưu file | `Docs/Resources/Audio/SFX/` |
-| Công cụ sử dụng | `.agents/skills/produce-video/scripts/render_lib.py` (`R.sound(kind, t, dur, db)`) |
+| Công cụ sử dụng | `vidkit` (khóa `sounds` của `project.json`; cue theo mã `SFX-nn` trong `scenes.json`) |
 | Quyết định phê duyệt | [D-039](../../../Decisions/D-039_sound-effects-synthesised.md), [D-006](../../../Decisions/D-006_use-elevenlabs-starter-for-pilot.md) |
 
 ## At a glance
@@ -91,15 +91,9 @@ Khi cần bổ sung hoặc tạo lại âm thanh, truy cập **ElevenLabs $\righ
 
 ---
 
-## 3. Hướng dẫn Kỹ thuật cho Script Dựng (`render_lib.py`)
+## 3. Công cụ dựng đọc thư mục này
 
-1. **Vị trí tìm kiếm mặc định:** `render_lib.py` kiểm tra theo thứ tự:
-   - Thư mục dùng chung toàn dự án: `Docs/Resources/Audio/SFX/`
-   - Thư mục riêng của kênh (nếu có): `Docs/Niches/<niche>/Channel/SFX/`
-2. **Cơ chế tải và hòa trộn (`mix_sfx`):**
-   - Tự động nạp file `.mp3` hoặc `.wav`, chuyển đổi về 48 kHz mono.
-   - Đo lường RMS của giọng dẫn chuyện để căn chỉnh tỉ lệ âm thanh chuẩn xác theo bảng `SFX_DB`.
-   - Nếu thiếu file, tự động kích hoạt hàm tạo âm tổng hợp (`_synth`) dự phòng và in cảnh báo nhắc nhở.
+`vidkit` đọc tiếng động theo mã `SFX-nn` từ `Docs/Resources/Audio/SFX/` (khóa `sounds` của `project.json`); mức âm theo `pack.json` của ngách. Chi tiết lệnh: `tools/vidkit/docs/USAGE.md`.
 
 ## Prompt tạo SFX-09 đến SFX-33 (AMN-13)
 **Cách tạo (theo [D-100](../../../Decisions/D-100_amn13-sound-self-made.md)):** dán nguyên prompt vào công cụ (ElevenLabs Sound Effects cho tiếng động, công cụ tạo nhạc cho BGM), đặt đúng số giây, tạo 2 hoặc 3 bản, chọn bằng tai bản sạch, không cường điệu, không có tiếng người; đặt tên đúng mã, bỏ vào thư mục này; tạo một lần, dùng lại cho mọi video của ngách. Prompt dưới đây chuyển từ Storyboard 0.3 của video Vịnh Bắc Bộ (đã xóa 2026-11-19, còn trong git).

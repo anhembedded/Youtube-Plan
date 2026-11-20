@@ -5,7 +5,7 @@
 | Mã chuẩn kênh | **`CH-11`** ([`../README.md`](../README.md)) |
 | Trạng thái | **Chính thức (Official)** — Tạo 1 lần trên ElevenLabs Sound Effects (gói Starter, bản quyền thương mại), dùng lại cho mọi video của kênh |
 | Thư mục lưu file | `Docs/Resources/Audio/SFX/` (kho chính dùng chung dự án); thư mục `Channel/SFX/` là bản sao lưu vết lịch sử |
-| Công cụ ghép âm | `.agents/skills/produce-video/scripts/render_lib.py` (`R.sound(kind, t, dur, db)`), `vidkit` |
+| Công cụ ghép âm | `vidkit` (khóa `sounds` của `project.json`) |
 | Quyết định liên quan | [D-039](../../../../Decisions/D-039_sound-effects-synthesised.md), [D-006](../../../../Decisions/D-006_use-elevenlabs-starter-for-pilot.md), [D-028](../../../../Decisions/D-028_store-videos-and-assistant-final-edit.md), [D-033](../../../../Decisions/D-033_trust-signals-and-c2pa.md) |
 
 > [!NOTE]
@@ -17,7 +17,7 @@
 | Mục đích | Thay thế tiếng động tổng hợp bằng toán học (`numpy`) bằng một bộ file tiếng động thật, ấm, chuẩn phim tài liệu bảo tàng, tạo sẵn từ ElevenLabs Sound Effects và dùng chung xuyên suốt các video để tiết kiệm credit và thời gian của owner |
 | Quy tắc âm lượng | Mọi tiếng động được chuẩn hóa theo độ lớn thực tế (RMS) của giọng đọc trong từng video để không bao giờ lấn át lời kể: `whoosh` (`-19 dB`), `chime` (`-20 dB`), `sea` (`-27 dB`), `tick` (`-22 dB`), `card` (`-16 dB`), `ceramic` (`-18 dB`), `linger` (`-16 dB`), `bowl` (`-22 dB`) |
 | Quy tắc kết video (owner, 2026-11-11) | Cuối mọi video `AMN-8` dùng chung **`SFX-07` (`'linger'`)** — âm mong lung, hồi tưởng, tiếc nuối quá khứ và dang dở, trải vào đoạn thẻ kết 4 giây cuối |
-| Quy tắc C2PA (`CH-9`) | File tải từ ElevenLabs có thể mang siêu dữ liệu C2PA; khi ghép qua `render_lib.py` (`ffmpeg` sang `.wav` PCM rồi nén AAC vào `.mp4`), toàn bộ siêu dữ liệu C2PA bị loại bỏ tự động (`grep -c -a c2pa` trên bản `.mp4` cuối = `0`) |
+| Quy tắc C2PA (`CH-9`) | File tải từ ElevenLabs có thể mang siêu dữ liệu C2PA; toàn bộ siêu dữ liệu C2PA phải bị loại bỏ khi dựng (`grep -c -a c2pa` trên bản `.mp4` cuối = `0`) |
 
 ---
 
@@ -57,13 +57,6 @@
 
 ---
 
-## 3. Cách công cụ dựng (`render_lib.py`) sử dụng thư mục này
+## 3. Cách công cụ dựng sử dụng thư mục này
 
-1. Khi kịch bản dựng (`segments.py`) gọi `R.sound('whoosh', t, dur)`, hàm `mix_sfx()` trong `.agents/skills/produce-video/scripts/render_lib.py` sẽ tự động tìm file tương ứng (`SFX-01_whoosh-soft.mp3` hoặc `.wav`) trong `Docs/Niches/AMN-8_Museum-Object-Stories/Channel/SFX/`.
-2. Nếu tìm thấy file trong `Channel/SFX/`:
-   - Công cụ tự động giải mã về chuẩn `48 kHz mono`, cắt hoặc lặp mượt (với hiệu ứng nền dài như `'sea'`) kèm fade-in/fade-out theo đúng `dur`, và cân chỉnh biên độ RMS theo bảng `SFX_DB` (`-17 dB`, `-15 dB`, `-27 dB` dưới giọng đọc).
-3. Nếu chưa có file trong `Channel/SFX/`:
-   - Công cụ in dòng nhắc `[SFX] Missing SFX-01_whoosh-soft in Channel/SFX/, using fallback synth` và tạm dùng âm tổng hợp dự phòng để không làm gãy quy trình kiểm thử.
-4. Khi cần thêm một hiệu ứng âm thanh mới cho các video sau:
-   - Đăng ký mã `SFX-nn` mới vào bảng §1 và §2 của tệp này trước, sau đó tải file vào `Channel/SFX/` và khai báo khóa trong `SFX_FILES` của `render_lib.py`. Không lưu lẻ tẻ file tiếng động dùng chung vào thư mục `clips/` của từng video.
-
+`vidkit` đọc tiếng động theo mã `SFX-nn` từ thư mục dùng chung `Docs/Resources/Audio/SFX/` (khóa `sounds` của `project.json`). Thêm một hiệu ứng mới: đăng ký mã `SFX-nn` vào bảng §1 và §2 của tệp này, rồi tải file vào thư mục dùng chung; không lưu lẻ file tiếng động dùng chung trong thư mục của từng video. Chi tiết lệnh: `tools/vidkit/docs/USAGE.md`.

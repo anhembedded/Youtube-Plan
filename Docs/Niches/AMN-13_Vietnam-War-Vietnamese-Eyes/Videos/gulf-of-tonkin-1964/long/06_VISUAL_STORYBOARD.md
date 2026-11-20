@@ -76,7 +76,7 @@
 - [ ] Nhịp: nguyên tắc 3 đã đổi sang quy tắc 6 đến 10 giây (2026-11-19); cần kiểm lại từng shot theo bảng §5 (nhiều shot đang dài hơn nhiều so với quy tắc)
 - [x] Đã tích hợp đầy đủ 4 đoạn clip tư liệu họp báo Lầu Năm Góc (`VA-40`..`VA-43`) xử lý qua hiệu ứng `FX-17` của vidkit.
 - [x] Bốn vị trí Khoảng lặng chủ đích (`Negative Space 1`..`4`) nay khớp kịch bản VI: S08 (B04), S12 (B06), S27 (B14), S42 (B27); trước 2026-11-19 bảng gán nhãn 3 và 4 nhầm ở S18 và S39.
-- [x] Trang xem duyệt `06_VISUAL_STORYBOARD_review.html` đã tạo lại sau lần sửa cuối, 0 tệp thiếu (`produce-video` §5a).
+- [x] Trang xem duyệt `06_VISUAL_STORYBOARD_review.html` đã tạo lại sau lần sửa cuối, 0 tệp thiếu (`write-storyboard`).
 - [x] Sẵn sàng chuyển giao sang Tầng 7 để Hội đồng 5 vai thẩm tra phản biện trước khi trình Owner duyệt **🔴 HUMAN GATE 2**.
 
 ---

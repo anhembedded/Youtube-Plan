@@ -1,7 +1,7 @@
 # EPIC-019 — Tracking
 
 - **Epic:** [EPIC-019](README.md)
-- **Status:** 🟡 In progress
+- **Status:** ✅ Done (2026-11-20)
 - **Target completion:** None — không có hạn; mỗi kỹ năng chờ Owner duyệt trước khi kỹ năng kế tiếp bắt đầu
 - **Renders:** GitHub Markdown, VS Code Mermaid preview, or mermaid.live.
 
@@ -28,7 +28,7 @@ gantt
     EPIC-019F rà soát write-storyboard :done, f, after e, 1d
     EPIC-019G rà soát review-preproduction :done, g, after f, 1d
     EPIC-019H validate-production :done, h, after g, 1d
-    EPIC-019I bỏ produce-video :active, i, after h, 1d
+    EPIC-019I bỏ produce-video :done, i, after h, 1d
 ```
 
 ---
@@ -45,7 +45,7 @@ gantt
 | [EPIC-019F](completed/EPIC-019F_review-write-storyboard.md) | Rà soát kỹ năng tầng 6 `write-storyboard` và Owner duyệt | — | 🟡 | ✅ Merged | 2026-11-20 |
 | [EPIC-019G](completed/EPIC-019G_review-layer-7.md) | Rà soát kỹ năng tầng 7 `review-preproduction` và Owner duyệt | — | 🟡 | ✅ Merged | 2026-11-20 |
 | [EPIC-019H](completed/EPIC-019H_validate-production.md) | Kỹ năng tầng 8 `validate-production` viết xong và Owner duyệt | — | 🟡 | ✅ Merged | 2026-11-20 |
-| [EPIC-019I](incomplete/EPIC-019I_retire-produce-video.md) | Bỏ kỹ năng `produce-video` | — | 🔴 | 🟡 Active | — |
+| [EPIC-019I](completed/EPIC-019I_retire-produce-video.md) | Bỏ kỹ năng `produce-video` | — | 🔴 | ✅ Merged | 2026-11-20 |
 
 ---
 
@@ -53,6 +53,7 @@ gantt
 
 | Date | Item | Event and outcome |
 | :--- | :--- | :--- |
+| 2026-11-20 | EPIC-019I | `produce-video` đã xóa theo chỉ đạo của Owner; epic xong. |
 | 2026-11-20 | EPIC-019H | Tầng 8 xong, Owner duyệt; EPIC-019I bắt đầu. |
 | 2026-11-20 | EPIC-019G | Tầng 7 xong (đổi tên review-preproduction), Owner duyệt; EPIC-019H bắt đầu. |
 | 2026-11-20 | EPIC-019F | Rà soát tầng 6 xong, Owner duyệt; EPIC-019G bắt đầu. |

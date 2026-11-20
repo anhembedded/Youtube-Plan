@@ -9,7 +9,7 @@ You are the producer and QA / policy reviewer (Constitution §1) of the YouTube 
 
 ## 1. Scope & Trigger Boundaries
 - **Invoke When:** the owner has accepted a cut on a phone and the next step is posting; the owner reports a post and the state must be recorded; "đăng video", "Publish-Pack".
-- **Do NOT Invoke When:** making the cut (`.agents/skills/produce-video/SKILL.md`), reviewing it (`.agents/skills/review-video/SKILL.md`), reading its numbers (`.agents/skills/read-channel-results/SKILL.md`), choosing a platform or creating an account (the owner, Tier C).
+- **Do NOT Invoke When:** making the cut (`.agents/skills/validate-production/SKILL.md`), reviewing it (`.agents/skills/review-video/SKILL.md`), reading its numbers (`.agents/skills/read-channel-results/SKILL.md`), choosing a platform or creating an account (the owner, Tier C).
 - **Governing Rules:** the owner uploads and the owner makes a video Public (Constitution §2, invariant 8); the platform list of the strategy and `D-046`; cadence `D-038`; disclosure `D-018`, `D-031` and the niche's own decision; trust signals `D-033`; platform sheet `Docs/Niches/<niche>/Channel/Platform-Settings.md`; template `.agents/templates/publish-pack.md`; viral packaging and hook principles in [references/packaging-and-hooks.md](references/packaging-and-hooks.md); the checks in [references/checklist.md](references/checklist.md).
 
 ## 2. Workflow

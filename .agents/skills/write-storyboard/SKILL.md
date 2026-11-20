@@ -9,7 +9,7 @@ You are the visual director of one video of the YouTube Plan project (Constituti
 
 ## 1. Scope & Trigger Boundaries
 - **Invoke When:** a video has an approved script (`QG-5`) and needs `06_VISUAL_STORYBOARD.md` and `06b_AUDIO_DESIGN.md`; or a shot, the script or the baseline language changes and the storyboard must follow; or the owner asks to regenerate or review the storyboard page.
-- **Do NOT Invoke When:** writing the script (`produce-video` step 3, `edit-narration`); the independent review (`review-preproduction`, Layer 7); building or rendering (`use-vidkit`); coding a new effect (`develop-vidkit`); licensing a picture (`produce-video` step 5).
+- **Do NOT Invoke When:** writing the script (`write-script`, `edit-narration`); the independent review (`review-preproduction`, Layer 7); building or rendering (`use-vidkit`); coding a new effect (`develop-vidkit`); licensing a picture (`build-evidence-ledger`).
 - **Governing Rules:** [WORKFLOW_06](../../../Docs/Documentary-System/common/workflows/P2_directing-and-creation/WORKFLOW_06_VISUAL_AND_SOUND.md) (the 10 fields, 4 sound layers, gate) and its [template](../../../Docs/Documentary-System/common/artifact-templates/06_VISUAL_STORYBOARD.template.md); niche `Docs/Niches/<niche>/rules/03_STYLE_GUIDE.md` and `pack.json`; `.agents/rules/document-rules.md`, `.agents/rules/data-quality.md`.
 
 ## 2. Paths (V = `Docs/Niches/<niche>/Videos/<video>/`, F = `<format>/<lang>/`)

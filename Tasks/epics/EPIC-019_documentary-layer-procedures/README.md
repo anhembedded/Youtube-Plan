@@ -1,6 +1,6 @@
 # EPIC-019 — Mỗi tầng của hệ thống phim tài liệu có một kỹ năng riêng
 
-- **Status:** 🔵 Planned
+- **Status:** ✅ Done (2026-11-20)
 - **Origin:** Owner, chat 2026-11-20: *"Mình có 8 tầng đúng ko, tui muốn mỗi tầng có 1 kỹ năng"* (dịch: có 8 tầng đúng không, tôi muốn mỗi tầng một kỹ năng), *"produce-video sẽ ko còn nữa"* (dịch: `produce-video` sẽ không còn), *"tui sẽ review từ kỹ năng rồi mới qua kỹ năng khác"* (dịch: tôi xem từng kỹ năng, xong mới qua kỹ năng khác).
 - **North star:** [Hệ thống phim tài liệu 3 quy trình × 8 tầng](../../../Docs/Documentary-System/README.md) ([D-141](../../../Docs/Decisions/D-141_three-process-8-layer-documentary-system.md)); epic cha [EPIC-017](../EPIC-017_8-layer-documentary-directing-system/README.md)
 - **Phases:** Charter: skipped — Owner yêu cầu trực tiếp, nguồn ghi ở `Origin:` · Discover: skipped — đã kiểm 2026-11-20 (xem `D-150`) · De-risk: skipped — không có giả định tốn kém; rủi ro xóa `produce-video` xử lý bằng bước Owner duyệt ở EPIC-019I
@@ -18,7 +18,7 @@
 ## 2. Goals — measurable
 | Metric | Today (measured 2026-11-20) | When the epic is done |
 | :--- | :-: | :-: |
-| Số tầng có kỹ năng riêng | 2 trên 8 (tầng 6 và 7) | 8 trên 8 |
+| Số tầng có kỹ năng riêng | 2 trên 8 (tầng 6 và 7) | 8 trên 8 (đạt 2026-11-20) |
 | Kỹ năng dùng chung cho cả quy trình làm video | 1 (`produce-video`, 116 dòng) | 0 |
 | Kỹ năng được Owner duyệt từng cái | 0 | 8 |
 | Tham chiếu sống tới `produce-video` | khoảng 61 file nhắc tên | 0 trong file hướng dẫn đang dùng |
@@ -34,7 +34,7 @@
 | [EPIC-019F](completed/EPIC-019F_review-write-storyboard.md) | Rà soát kỹ năng tầng 6 `write-storyboard` và Owner duyệt | EPIC-019E | 🟡 | ✅ Done |
 | [EPIC-019G](completed/EPIC-019G_review-layer-7.md) | Rà soát kỹ năng tầng 7 `review-preproduction` và Owner duyệt | EPIC-019F | 🟡 | ✅ Done |
 | [EPIC-019H](completed/EPIC-019H_validate-production.md) | Kỹ năng tầng 8 `validate-production` viết xong và Owner duyệt | EPIC-019G | 🟡 | ✅ Done |
-| [EPIC-019I](incomplete/EPIC-019I_retire-produce-video.md) | Bỏ kỹ năng `produce-video`: dời script còn lại, giữ phần cũ AMN-8 còn được gọi, sửa mọi tham chiếu, xóa thư mục | EPIC-019H | 🔴 | 🟡 In progress |
+| [EPIC-019I](completed/EPIC-019I_retire-produce-video.md) | Bỏ kỹ năng `produce-video`: dời script còn lại, giữ phần cũ AMN-8 còn được gọi, sửa mọi tham chiếu, xóa thư mục | EPIC-019H | 🔴 | ✅ Done |
 
 ## 4. Phase exit criteria
 | Phase | Required outcome | Evidence required to close |
@@ -47,6 +47,7 @@
 - Thay đổi mã vidkit.
 
 ## Notes (newest first)
+- **2026-11-20** — EPIC-019I xong: `produce-video` đã xóa (Owner: xóa hết legacy). Epic xong, tám tầng có tám kỹ năng.
 - **2026-11-20** — EPIC-019H xong, Owner duyệt; EPIC-019I bắt đầu (bảng đối chiếu trước, chưa xóa gì).
 - **2026-11-20** — EPIC-019G xong, Owner duyệt; EPIC-019H bắt đầu.
 - **2026-11-20** — EPIC-019F xong, Owner duyệt; EPIC-019G bắt đầu.

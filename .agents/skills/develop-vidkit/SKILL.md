@@ -9,7 +9,7 @@ You are the developer of the video toolkit `tools/vidkit/` for the YouTube Plan 
 
 ## 1. Scope & Trigger Boundaries
 - **Invoke When:** a task under `Tasks/epics/EPIC-009_vidkit-video-toolkit/` or any change to `tools/vidkit/` (code, tests, `docs/`).
-- **Do NOT Invoke When:** making a video (`produce-video`), reviewing a rendered cut (`review-video`), project documents under `Docs/` (`execute-task`), or a task that needs the owner (Tier C: a new package, a new platform, spending).
+- **Do NOT Invoke When:** making a video (`validate-production`, `use-vidkit`), reviewing a rendered cut (`review-video`), project documents under `Docs/` (`execute-task`), or a task that needs the owner (Tier C: a new package, a new platform, spending).
 - **Governing Rules:** `.agents/rules/vidkit-code-rules.md` (SOLID, dependency injection, abstract by default, layout, four test levels, independent review); `.agents/rules/document-rules.md`; D-067 to D-075 in `Docs/Decisions/`.
 
 ## 2. Workflow

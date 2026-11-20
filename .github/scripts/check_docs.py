@@ -37,7 +37,7 @@ MANIFEST_KEYS = ("schema", "lang", "script_file", "script_version", "voice_text_
 
 
 def voice_text_sha12(script_rel):
-    """Same algorithm as .agents/skills/produce-video/scripts/build.py: the voice-over text of section 2, tags removed."""
+    """The voice-over text of section 2 of a script, tags removed (the algorithm of the old build.py)."""
     t = read(script_rel)
     m = re.search(r"\n## 2\. [^\n]*\n", t)
     body = t[m.end():].split("\n## ", 1)[0] if m else ""

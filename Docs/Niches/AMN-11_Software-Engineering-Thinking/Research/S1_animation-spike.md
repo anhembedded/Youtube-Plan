@@ -54,7 +54,7 @@ Còn phải làm ở video thật: chữ trong khối code còn nhỏ (khoảng 
 | Motion Canvas | Đã thử, xem §5a |
 
 ## 5a. Demo Motion Canvas (thêm 2026-11-10, theo yêu cầu owner)
-Cùng câu chuyện, dựng để phô điểm khác biệt (mã nguồn: `.agents/skills/produce-video/examples/amn11-copy-mc/`). Motion Canvas 3.17.2 (TypeScript, giấy phép MIT); dựng qua trình chỉnh sửa trong trình duyệt, tự động hóa bằng Playwright.
+Cùng câu chuyện, dựng để phô điểm khác biệt (mã nguồn: `.agents/skills/produce-video/examples/amn11-copy-mc/` (đã gỡ khỏi kho ngày 2026-11-20, xem lịch sử Git)). Motion Canvas 3.17.2 (TypeScript, giấy phép MIT); dựng qua trình chỉnh sửa trong trình duyệt, tự động hóa bằng Playwright.
 
 | Điểm khác biệt (số trên nhãn của demo) | Trong demo | Manim |
 | :--- | :--- | :--- |

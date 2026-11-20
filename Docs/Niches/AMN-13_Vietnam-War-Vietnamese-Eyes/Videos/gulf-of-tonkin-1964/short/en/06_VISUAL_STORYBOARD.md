@@ -127,7 +127,7 @@ Owner chọn các khung trong [`06_VISUAL_STORYBOARD_review.html`](06_VISUAL_STO
 - [x] Mọi shot thực hiện dòng Visual Cue đã duyệt (§2.1); chỉ thêm quyết định sản xuất, không thêm khẳng định lịch sử mới.
 - [x] Mọi `[Asset có sẵn]` trỏ tới tệp có thật (kiểm bằng `storyboard_html.py`).
 - [x] Lời đọc rơi đúng shot, không tràn (trang xem duyệt, ước tính 140 từ/phút).
-- [x] Trang xem duyệt tạo lại sau lần sửa cuối, 0 tệp thiếu (`produce-video` §5a; tạo lại 2026-11-19 sau bản 3.1 và sau khi sửa B03 câu 1; 13 shot, 0 tệp thiếu).
+- [x] Trang xem duyệt tạo lại sau lần sửa cuối, 0 tệp thiếu (`write-storyboard`; tạo lại 2026-11-19 sau bản 3.1 và sau khi sửa B03 câu 1; 13 shot, 0 tệp thiếu).
 - [x] Owner xem Tầng 6: duyệt ngày 2026-11-19.
 
 ### 4.2 Source Representation QC (theo review)

@@ -5,7 +5,7 @@
 | Phiên bản | 1.3 (2026-11-11): Lưu và lập chỉ mục thêm 2 bản Ancient Kingdom Soundtrack `BGM-06`, `BGM-07` (tứ tấu dây & sáo gỗ) · 1.2: `BGM-02..05` · 1.1: `BGM-01` |
 | Trạng thái | **Thử nghiệm (Trial / Experimental)** — Đánh giá trên Video 06 trước khi mở rộng kênh (`D-065`) |
 | Thư mục lưu file | `Docs/Resources/Audio/BGM/` |
-| Tích hợp dựng | `.agents/skills/produce-video/scripts/render_lib.py` (`R.music(path, db=-28)`) |
+| Tích hợp dựng | `vidkit` (khóa `music` của `project.json`) |
 | Chuẩn kỹ thuật | 48 kHz stereo MP3 · Âm lượng mix: `-18 dB` đến `-26 dB`, mặc định `-22 dB` ([D-132](../../../../Decisions/D-132_amn8-background-music-louder.md)) (dưới giọng đọc `-14 LUFS`) |
 
 ## 1. Bảng Đăng ký Nhạc nền Chính thức

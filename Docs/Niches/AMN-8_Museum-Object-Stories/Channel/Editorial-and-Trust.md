@@ -114,7 +114,7 @@
   - **`SFX-06`** (`'ceramic'`, `-18 dB`): Tiếng gõ tay thật khẽ lên gốm sành men (`SFX-06_ceramic-resonance.mp3`).
   - **`SFX-07`** (`'linger'`, `-16 dB`): **Tiêu chí tổng cuối mọi video AMN-8 (owner, 2026-11-11):** âm vang **mong lung, hồi tưởng, tiếc nuối quá khứ và dang dở** trải ở `4 giây` cuối cùng thẻ hiện vật (`SFX-07_wistful-linger.mp3`), giữ dư âm mở thay cho tiếng kết khép tròn.
   - **`SFX-08`** (`'bowl'`, `-22 dB`): Tiếng chuông xoay Mật tông / chuông đồng thiền trầm ngân sâu, tĩnh tại (`SFX-08_singing-bowl.mp3`) cho các hiện vật Phật giáo, tâm linh và thiền định.
-- Công cụ dựng (`render_lib.py`) tự động đọc file theo khóa `R.sound(kind, t, dur, db)` và chỉ dùng âm tổng hợp toán học (`_synth`) làm phương án dự phòng khi file chưa được tải về.
+- Công cụ dựng (`vidkit`) đọc file theo mã `SFX-nn` từ thư mục dùng chung.
 
 ---
 

@@ -9,7 +9,7 @@ You operate the video toolkit `tools/vidkit/` for the YouTube Plan project: you 
 
 ## 1. Scope & Trigger Boundaries
 - **Invoke When:** a video is to be built, rebuilt, checked or localised with the kit; a second language of a built video; "dựng video", "build the video", "make the Vietnamese cut", a question of which `video-*` command to run; the owner brings a new voice or a changed script for a video with a vidkit project; the owner reviews a scene or asks to change how it looks ("sửa cảnh này", "thẻ che hình": proposals first, step 7).
-- **Do NOT Invoke When:** changing the kit's code, tests or design (`develop-vidkit`); writing the brief, facts, script or sourcing assets (`produce-video` steps 1 to 5); reviewing a rendered cut by eye (`review-video`); posting (`publish-video`); a video not yet ported (`produce-video` steps 6 to 9a still use the old scripts, D-083).
+- **Do NOT Invoke When:** changing the kit's code, tests or design (`develop-vidkit`); writing the brief, facts, script or storyboard (the layer skills 1 to 6, `.agents/skills/write-storyboard/SKILL.md`); reviewing a rendered cut by eye (`review-video`); posting (`publish-video`).
 - **Governing Rules:** `tools/vidkit/docs/USAGE.md` (commands and keys), `tools/vidkit/docs/TUTORIAL.md` (the sample project), the niche's `pack.json`, `.agents/rules/document-rules.md`; Tier C items stop and ask: publishing, spending, a new tool, a third-party asset.
 
 ## 2. Workflow

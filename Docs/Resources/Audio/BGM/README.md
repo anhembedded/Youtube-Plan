@@ -5,7 +5,7 @@
 | Phiên bản | 1.6 (2026-11-18): thêm `BGM-14` (đã chọn cho phần chiêm ngưỡng của video dài cuộn Nam tuần) và `BGM-15`, nhạc 4 phút do owner tạo · 1.5 (2026-11-16): thêm `BGM-12`, `BGM-13` (nhạc kết thúc vấn vương, kết không trọn, do owner tạo, D-100) · 1.4 (2026-11-15): thêm `BGM-08` đến `BGM-11` cho AMN-13 (owner tạo theo prompt ở Storyboard-0.3 mục 5.2, D-100) · 1.3 (2026-11-11): Lưu và lập chỉ mục thêm 2 bản Ancient Kingdom Soundtrack `BGM-06`, `BGM-07` (tứ tấu dây & sáo gỗ) · 1.2: `BGM-02..05` · 1.1: `BGM-01` |
 | Trạng thái | **Thử nghiệm (Trial / Experimental)** — Đánh giá trên Video 06 trước khi mở rộng kênh (`D-065`); AMN-8 dùng nhạc nền ở mọi video từ [D-117](../../../Decisions/D-117_amn8-southern-tour-background-music-required.md) |
 | Thư mục lưu file | `Docs/Resources/Audio/BGM/` |
-| Tích hợp dựng | `.agents/skills/produce-video/scripts/render_lib.py` (`R.music(path, db=-28)`) |
+| Tích hợp dựng | `vidkit` (khóa `music` của `project.json`, mức nhạc theo `pack.json`) |
 | Chuẩn kỹ thuật | 48 kHz stereo MP3 · Âm lượng mix: `-18 dB` đến `-26 dB`, mặc định `-18 dB` cho mọi kênh ([D-135](../../../Decisions/D-135_all-channels-music-and-sfx-standard-levels.md); trước đó `-22 dB`, [D-132](../../../Decisions/D-132_amn8-background-music-louder.md)) (dưới giọng đọc `-14 LUFS`) |
 
 ## 1. Bảng Đăng ký Nhạc nền Chính thức

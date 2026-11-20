@@ -10,8 +10,7 @@
     "voice": "../../clips/VA-10_voice.mp3",
     "subtitles": "../../clips/VA-10_subtitles.srt",
     "images": "../../images",
-    "sounds": "repo:Docs/Resources/Audio/SFX",
-    "legacy_segments": "repo:.agents/skills/produce-video/examples/amn8-07/segments.py"
+    "sounds": "repo:Docs/Resources/Audio/SFX"
   },
   "output": "build"
 }

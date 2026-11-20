@@ -1,6 +1,6 @@
 # EPIC-019I — Bỏ kỹ năng `produce-video` sau khi tám kỹ năng tầng đã được duyệt
 
-**Status:** 🟡 In progress
+**Status:** ✅ Done (2026-11-20)
 **Source:** Owner, chat 2026-11-20: *"Mình có 8 tầng đúng ko, tui muốn mỗi tầng có 1 kỹ năng"* (dịch: có 8 tầng đúng không, tôi muốn mỗi tầng một kỹ năng), *"produce-video sẽ ko còn nữa"* (dịch: `produce-video` sẽ không còn), *"tui sẽ review từ kỹ năng rồi mới qua kỹ năng khác"* (dịch: tôi xem từng kỹ năng, xong mới qua kỹ năng khác).
 **Risk:** 🔴 — khoảng 61 file trong kho nhắc tới `produce-video`; hai dự án AMN-8 (`dong-son-short-sword-2026`, VP-001_en và VP-002_vi) còn gọi `examples/amn8-07/segments.py` qua `legacy_segments`; mã bảo vệ `check_docs.py` nhắc đường dẫn `build.py`
 **Size:** L — nhiều file, nhưng việc cơ học
@@ -48,5 +48,5 @@ Làm theo thứ tự: lập bảng đối chiếu, trình Owner, rồi dời, s�
 ## 6. Verification
 Tiêu chí 1 đến 5: Not done.
 
-## Resume
-Bắt đầu (2026-11-20): lập bảng đối chiếu bước và script của `produce-video` với nơi mới (tiêu chí 1), trình Owner duyệt trước khi dời và xóa. Chưa dời, chưa xóa gì.
+## Notes (written when done)
+Owner duyệt bảng đối chiếu kèm chỉ đạo: *"ok, ma legacy thì xoá hết đi"* (chat, 2026-11-20; dịch: được, còn legacy thì xóa hết). Vì vậy không tạo thư mục legacy: đã xóa toàn bộ `.agents/skills/produce-video/` (tệp hướng dẫn chính, 11 script render cũ, mọi ví dụ, tài liệu `references/`; Git giữ lịch sử). Phần S2 cũ của reviewer vẫn nằm ở `.agents/skills/review-preproduction/references/legacy-s2-package-audit.md` (chưa xóa, chờ Owner quyết). `storyboard_html.py` đã ở `write-storyboard`, `pdf_crop.py` ở `build-evidence-ledger`. Đã sửa các tham chiếu sống: `CLAUDE.md`, `GEMINI.md`, `create-epic`, các kỹ năng khác, mẫu `editor-brief`, README kho âm thanh và của AMN-8 (mô tả `render_lib.py` thay bằng vidkit), `check_docs.py`, hai storyboard AMN-13, ghi chú AMN-11. Tham chiếu trong quyết định và epic cũ giữ nguyên (lịch sử). Hai dự án AMN-8 `dong-son-short-sword-2026` (VP-001_en, VP-002_vi) bỏ khóa `legacy_segments`; vì thế manifest cũ báo `MANIFEST-STALE`, Owner chọn xóa hai file `build-manifest.json` (hai dự án về trạng thái chưa dựng; `video-check` báo complete). Muốn dựng lại thì phải nghe 6 ghi chú phụ đề rồi `video-make --accept`. Tiêu chí 5 (Owner duyệt trước khi xóa): đã duyệt ở lời trên.

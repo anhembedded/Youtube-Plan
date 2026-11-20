@@ -52,7 +52,7 @@ Severity (in a project document write "chặn", "cao", "thấp"; the guard reads
 | IM-2 | No distortion | aspect kept; a circle stays a circle; no stretch to fill |
 | IM-3 | Sharpness | output pixels per source pixel: crop height in the source against 1920; above about 2.5× (e.g.) look at a 100% frame for softness or blocks |
 | IM-4 | Subject framing | the key detail sits at the focus line (y 860, D-029); no face or key detail cut; no cut into a close-up (`AX-12`) |
-| IM-5 | Text on faces & objects | none, on any frame (`render_lib` `check`, `CH-8`, `CS-007`); badges and labels must maintain clear margins from the subject; redundant notes must not cover pedestals or bodies |
+| IM-5 | Text on faces & objects | none, on any frame (`CH-8`, `CS-007`); badges and labels must maintain clear margins from the subject; redundant notes must not cover pedestals or bodies |
 | IM-6 | Credit line | present when its picture shows (`CH-9`, D-020) |
 | IM-7 | Provenance | every picture is a `VA-nn` of the register with a licence; no stock, no AI-made picture, no logo of a third party |
 | IM-8 | Maps and graphics | approved sources (D-022); national borders and country labels present on cross-border maps; all spoken locations (e.g. TP. Hồ Chí Minh, Angkor) shown with markers; map duration strictly matches geographic narration and transitions when provenance begins |
@@ -64,7 +64,7 @@ Severity (in a project document write "chặn", "cao", "thấp"; the guard reads
 | ID | Check | Pass |
 | :--- | :--- | :--- |
 | MO-1 | Zoom path | straight, one fixed point (`move()`); no repeated zoom-out, no drift (`AX-12`) |
-| MO-2 | Speed | per-frame zoom step and pan inside `STEP_MAX` and `STEP_MAX_PAN` of `render_lib.py`; `check` enforces it |
+| MO-2 | Speed | per-frame zoom step and pan inside the limits of the niche pack; `video-review` reports it |
 | MO-3 | Hold | ≥ 2.5 s on a key detail (`AX-12`) |
 | MO-4 | Orientation | a close-up is reached from the whole, never by a jump (owner feedback, SRC-242, SRC-243) |
 | MO-5 | Comfort | no continuous large swings; total camera travel per scene is explainable by what the voice says |
