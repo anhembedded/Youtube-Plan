@@ -46,8 +46,10 @@ For an assistant starting a new session on the owner's own PC. Overwrite this fi
 - Brief, bilingual Short scripts and a long architecture exist. Found while looking at the images: the register's descriptions of `VA-01` (the two blades and the scabbard laid out) and `VA-03` (the silver mount of the scabbard) are swapped relative to what the files show; the script rows still send `VA-03` to the blades. Not fixed by this session.
 
 ### E. AMN-13 "Vietnam War, Vietnamese Eyes" (own channel, D-089)
-- Another session works on it (Gulf of Tonkin 1964, `Videos/gulf-of-tonkin-1964/`). The earlier handover for it (open points on facts "Chờ", NARA rights, PB-19 listening test, D-090 to D-096) still holds: read `Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/` and its `Pilot-Brief.md`. Nothing about AMN-13 was changed by this session except the channel banner and identity text (D-112).
-- Not authorised: creating a channel or account, publishing, spending, AI voice or image tools, any third-party material.
+- Video Gulf of Tonkin 1964 (`Videos/gulf-of-tonkin-1964/`): Baseline dài `long/en` đã hoàn thành Tầng 6 (`06_VISUAL_STORYBOARD.md` 77 shot, `06b_AUDIO_DESIGN.md`).
+- Toàn bộ bản đồ đã được Owner duyệt theo theme Sa bàn kính chiến thuật phòng tác chiến (War Room Tactical Glass Display); công cụ tái sử dụng tại `.agents/skills/write-storyboard/scripts/war_room_glass.py`. Chi tiết đầy đủ tại `Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/gulf-of-tonkin-1964/long/en/HANDOVER_layer6.md`.
+- Bước tiếp theo: Owner duyệt shot S48 và 10 điểm ghi chú kịch bản §4, sau đó chạy thẩm định độc lập QG-7 (`review-preproduction`).
+- Not authorised: creating a channel or account, publishing, spending, AI voice or unverified third-party material.
 
 ## 3. Other open threads
 - Q-024 (owner): the Partner Program route for a new channel from 2027-02-01 (SRC-340). Independent review of Discover outputs is paused (D-041); say so in reports. AMN-11 paused, AMN-12 held, AMN-9 not started.

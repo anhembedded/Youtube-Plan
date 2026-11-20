@@ -271,7 +271,7 @@ h2.chap{font-size:20px;border-top:3px solid var(--acc);padding-top:12px;color:va
 .bar{position:sticky;top:0;background:var(--bg);padding:8px 0;border-bottom:1px solid var(--line);z-index:5;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 button{background:var(--acc);color:#fff;border:0;border-radius:6px;padding:6px 12px;cursor:pointer}
 .shot{background:var(--card);border:1px solid var(--line);border-radius:8px;margin:12px 0;padding:12px}
-.fl.cls{background:#e8eef7;color:#1d3557}.alts{margin:8px 0;padding:8px 12px;border:1px solid #c9b037;background:#fffbe6;border-radius:6px}.alts li.rec{font-weight:600}.shot header{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.fl.cls{background:#e8eef7;color:#1d3557}.alts{margin:8px 0;padding:8px 12px;border:1px solid #c9b037;background:#fffbe6;color:#1d1d1d;border-radius:6px}.alts li.rec{font-weight:600}.shot header{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 .shot h3{margin:0;font-size:18px} .win{color:var(--acc);font-weight:600} .dur{color:var(--mut)}
 .fl{font-size:12px;padding:2px 8px;border-radius:10px;border:1px solid var(--line)}
 .fl.miss{color:var(--miss);border-color:var(--miss)} .fl.long,.fl.chk,.fl.ill{color:var(--acc);border-color:var(--acc)} .fl.sil{color:var(--ok);border-color:var(--ok)}

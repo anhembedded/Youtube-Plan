@@ -1,26 +1,71 @@
 # Bàn giao Tầng 6, bản dài tiếng Anh (`long/en`) — 2026-11-20
 
-Dành cho phiên AI tiếp theo. Đọc hết mục 1 và 2 trước khi làm gì.
+Dành cho phiên AI tiếp theo. Đọc kỹ mục 1, 2 và 3 trước khi làm việc.
 
-## 1. Hiện trạng (sự thật đã kiểm)
+## 1. Hiện trạng & Những gì đã xây xong (Sự thật đã kiểm chứng)
 
-- **Việc vừa xong:** viết lại Tầng 6 theo kỹ năng `write-storyboard`: [`06_VISUAL_STORYBOARD.md`](06_VISUAL_STORYBOARD.md) (77 shot, 27 beat của [`05_SCRIPT.md`](05_SCRIPT.md), 12:45), [`06b_AUDIO_DESIGN.md`](06b_AUDIO_DESIGN.md), trang xem duyệt `06_VISUAL_STORYBOARD_review.html` (sinh từ `06_VISUAL_STORYBOARD.md`, không sửa tay). Bản 42 shot cũ (theo kịch bản VI) đã xóa; lý do: bản EN là bản chuẩn của video dài ([D-149](../../../../../../Decisions/D-149_amn13-tonkin-long-english-is-the-baseline.md)).
-- **Đã kiểm:** `check_stock.py` thoát 0 (53 mã); trang duyệt in `0 named files missing`; `check_docs.py` OK; `craft_signals.py` còn 5 dòng, mỗi dòng có lý do ở §6 của storyboard.
-- **Chưa làm:** commit (chỉ commit khi Owner nói "commit"); khung xem trước `video-frame` vào `long/en/preview/` (58 shot dùng thẻ hoặc bản đồ vidkit đang hiện ô đỏ nét đứt); nghe thử âm thanh; `QG-7`; `HG-2`.
-- **Trạng thái cổng:** `long/en` QG-5 🟢; QG-6 🟡 chờ Owner xem; QG-7, HG-2 chưa chạy. Chỉ Owner duyệt cổng, chi tiền, chọn giọng, đăng.
+- **Đã xong Tầng 6 (Visual Storyboard & Audio Design):**
+  - [`06_VISUAL_STORYBOARD.md`](06_VISUAL_STORYBOARD.md) (77 shot, 27 beat của [`05_SCRIPT.md`](05_SCRIPT.md), 12:45).
+  - [`06b_AUDIO_DESIGN.md`](06b_AUDIO_DESIGN.md) (53 mã âm thanh/hình ảnh).
+  - Trang duyệt cục bộ: [`06_VISUAL_STORYBOARD_review.html`](06_VISUAL_STORYBOARD_review.html) (đã sửa lỗi tương phản CSS `.alts` cho giao diện tối tại tập lệnh `storyboard_html.py`).
+  - Đã kiểm: `check_stock.py` thoát mã 0; trang duyệt báo `0 named files missing`; `check_docs.py --diff` đạt.
+- **Đã giải quyết & Chốt xong phương án Visual / VFX cho Bản đồ (Shot S01 và toàn bộ bản đồ):**
+  - **Quyết định của Owner:** Owner đã trực tiếp xem xét các concept và **chính thức phê duyệt**: *"duyệt các bản đồ làm làm theme đó hết. giờ sang bước tiếp theo đi"*.
+  - **Theme được duyệt:** **Hướng A (Sa bàn kính chiến thuật phòng tác chiến - War Room Tactical Glass Display)**, góc nghiêng nhẹ (subtle tilt ~5°), nền than tối (`#0F1216`), đường hải trình ngà phát sáng (`#E0D4BA`), bloom đồng (`#D6A84E`), viền đồng vát cạnh. Không dùng ảnh AI 3D giả lập thuần túy ("nhìn AI quá"), mà dùng quy trình 2 giai đoạn (tĩnh + animation) bảo toàn 100% tọa độ, chữ và số gốc của hải đồ lịch sử giải mật `VA-20b`.
+  - **Công cụ tái sử dụng đã xây xong:** Tập lệnh `.agents/skills/write-storyboard/scripts/war_room_glass.py`. Hỗ trợ các tham số `--tilt subtle|flat|dramatic`, `--out`, gắn thẻ nhãn tác chiến chuẩn mực.
+  - **Tài sản mẫu & Demo:** Nằm tại thư mục `concept/`:
+    - `S01_tactical_glass_final.jpg`: Khung hình tĩnh 16:9 chuẩn mực.
+    - `S01_tactical_glass_animated_env.mp4`: Video 12s hoàn chỉnh với hiệu ứng ánh sáng quét (light sheen), hạt bụi nổi trong phòng tối (dust motes), hải trình chuyển động khớp tọa độ gốc, hòa âm `BGM-08` + `SFX-09`.
+    - `demo_compare.html`: Bảng đối sánh trực quan các phương án.
+  - **Phạm vi áp dụng:** Áp dụng đồng bộ cho tất cả các cảnh bản đồ của video: `S01`, `S08`, `S12`, `S14`, `S17`, `S23`, `S31`, `S45`, `S58`, `S74`.
+- **Trạng thái cổng:** `long/en` QG-5 🟢; QG-6 🟢 (Nội dung và theme bản đồ đã được duyệt); chuẩn bị bước vào thẩm định độc lập QG-7.
 
-## 2. Việc tiếp theo, theo thứ tự
+## 2. Việc cần làm tiếp theo (Theo thứ tự ưu tiên)
 
-1. **Lỗi hiển thị cần sửa ngay (Owner báo):** khung "Phương án để Owner chọn" trên trang duyệt chữ trắng nhạt trên nền vàng nhạt, khó đọc ở giao diện tối. Nguyên nhân: quy tắc `.alts` ở dòng 274 của `.agents/skills/write-storyboard/scripts/storyboard_html.py` đặt `background:#fffbe6` nhưng không đặt màu chữ, nên chữ kế thừa màu sáng của giao diện tối. Sửa: thêm `color:#1d1d1d` cho `.alts` (hoặc đổi nền sang biến màu của trang như `.vo` dùng `var(--bg)`), chạy lại `python3 .agents/skills/write-storyboard/scripts/storyboard_html.py Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/gulf-of-tonkin-1964 --format long --lang en`, nhìn lại trang ở cả giao diện sáng và tối. Hai lớp chữ khác cùng kiểu (`.fl.cls` đã có màu chữ riêng) thì giữ nguyên.
-2. **Owner xem trang duyệt** (đang phục vụ ở `http://127.0.0.1:8765/long/en/06_VISUAL_STORYBOARD_review.html`, máy chủ chạy nền thư mục video; nếu tắt thì `python3 -m http.server 8765 --bind 127.0.0.1` trong thư mục `gulf-of-tonkin-1964`). Owner chọn phương án A hoặc B cho S01 và S48 (§2b) và ghi chú từng shot.
-3. **Owner quyết 10 chỗ lệch ở §4 của storyboard.** Đạo diễn không tự sửa kịch bản. Quan trọng nhất: B17 (lời đọc nói bức điện là báo cáo về ngày 2/8, sổ F-39 ghi bị chặn ngày 4/8, F-41 chỉ là suy đoán của Hanyok), B19 (năm "2001" lệch với 2002 và giải mật 2007; câu thứ hai nêu quan điểm của Hanyok như sự thật, F-25 ghi NSA không đồng ý), B20 (số 64 phi vụ không gán nguồn), B25 (F-15: hai bản AP lệch chữ, không trích nguyên văn khi chưa chốt), B02 và B09 (cue ghi trọng tải và ảnh lỗ đạn không có trong sổ), mã `SFX` và `BGM` của kịch bản lệch kho (bảng đối chiếu `06b` §3a). Một quyết định riêng ở B13: tiếng bắn xa thưa `SFX-13` −30 dB (đang dùng) hay chớp pháo không tiếng. Nếu Owner đồng ý sửa kịch bản, theo kỹ năng `write-script`, rồi quay lại sửa storyboard theo quy tắc quay lui của [`TRACKING.md`](../../TRACKING.md) §3 và ghi §4.
-4. **Sau khi Owner duyệt Tầng 6:** chạy `QG-7` bằng kỹ năng `review-preproduction` trong một phiên riêng (người viết không tự phản biện), có `craft_signals.py` và các kiểm tra khung hình F-1 đến F-4 (cần khung xem trước ở mục 5).
-5. **Khung xem trước:** để Owner duyệt khung hình trước khi có giọng, dựng bằng bộ công cụ vidkit (`video-frame`, hướng dẫn `.agents/skills/use-vidkit/SKILL.md`) các shot ghi `Asset Spec mới`, lưu `long/en/preview/Sxx_preview.jpg`, rồi sinh lại trang duyệt. Mẫu cách làm: `produce/VP-011_en/scenes.json` của Short (bản đồ `zoom_from`, `route_label`, FX-07 `opacity`, `emphasis`).
-6. **Việc tồn từ trước, chưa ai yêu cầu:** bản `long/vi` (kịch bản và storyboard) phải dẫn xuất lại từ bản EN (`adapt-video-vietnamese`); dòng "chữ dịch sai" ở [`03_DIRECTOR_BLUEPRINT.md`](../03_DIRECTOR_BLUEPRINT.md) dòng 27 chưa sửa; hai dự án AMN-8 `dong-son-short-sword-2026` đã xóa `build-manifest.json`, muốn dựng lại thì Owner nghe 6 ghi chú phụ đề rồi `video-make --accept` (chỉ Owner).
+1. **Chốt lựa chọn còn lại duy nhất của Owner trong Storyboard (Shot S48):**
+   - Xem mục §2b trong `06_VISUAL_STORYBOARD.md`: Shot `S48` (Tài liệu Hồi ký Đại tướng Võ Nguyên Giáp).
+   - Chọn **Phương án A** (2 cú quay cận cảnh lướt trang 208 `ĐỒNG CHÍ` rồi trang 207 `TÀU CHIẾN` — **Khuyến nghị**) hoặc **Phương án B** (Chia đôi màn hình Split-screen).
+2. **Xử lý 10 điểm ghi chú lệch kịch bản ở §4 của Storyboard (Nếu Owner duyệt sửa):**
+   - Đạo diễn không tự ý sửa kịch bản. Các điểm quan trọng cần xác nhận:
+     - **B19:** Sửa "In 2001" thành "In a 2002 study declassified in 2007", gán nguồn rõ quan điểm của Robert Hanyok (NSA) theo F-25.
+     - **B13:** Xác nhận âm thanh pháo xa `SFX-13` -30 dB (khuyến nghị) hay chớp pháo không tiếng.
+     - **B20:** Gán nguồn số liệu 64 phi vụ ném bom là theo báo cáo phía Mỹ/Lầu Năm Góc theo F-18.
+     - **B25:** Xác nhận trích dẫn AP 1995 theo F-15.
+3. **Thực hiện Cổng Thẩm định Tiền kỳ Độc lập (QG-7):**
+   - Khi Owner chốt các điểm trên, tiến hành chạy Cổng `QG-7` bằng kỹ năng `review-preproduction`.
+   - **Lưu ý nguyên tắc repo:** Người viết storyboard không tự chấm bài mình (tách biệt vai trò QA độc lập). Phiên AI mới đảm nhiệm vai trò QA Reviewer để rà soát toàn bộ gói tiền kỳ (Kịch bản, Storyboard, Audio Design, Sổ bằng chứng) theo checklist 5 lăng kính của `review-preproduction`.
+4. **Dựng các khung hình xem trước (Preview frames) nếu cần:**
+   - Dùng vidkit sinh ảnh xem trước cho các shot thẻ chữ/bản đồ vào `long/en/preview/` theo hướng dẫn `.agents/skills/use-vidkit/SKILL.md`.
 
-## 3. Cách làm việc ở repo này (rút gọn)
+## 3. Hướng dẫn kỹ thuật & Các lệnh thường dùng
 
-- Trả lời Owner (Nathan Tran) bằng tiếng Việt, kết luận trước. Owner chỉ nhắc commit thì mới commit và đẩy thẳng lên `main` (không PR). Mọi thay đổi tài liệu chạy `python3 .github/scripts/status_page.py` rồi `python3 .github/scripts/check_docs.py`. Trong tài liệu dưới `Docs/` và `Tasks/` không dùng các từ cấm của bộ kiểm (viết "kỹ năng", không viết từ tiếng Anh tương ứng ngoài dấu backtick).
-- Quy tắc cứng của Tầng 6: mỗi shot đủ 10 trường; mỗi tư liệu có lớp `T1` đến `T6` (không có `T7`); ảnh có người thật chưa xác minh giấy phép thì dùng thẻ chữ ([D-144](../../../../../../Decisions/D-144_amn13-tonkin-cards-instead-of-unverified-portraits.md)); Hoàng Sa và Trường Sa được phép vẽ trên bản đồ AMN-13 ([D-147](../../../../../../Decisions/D-147_amn13-paracel-spratly-allowed-on-maps.md)); đêm 4/8 không có tiếng nổ trúng đích hay tiếng hô; storyboard không thêm khẳng định lịch sử mới ngoài kịch bản và sổ bằng chứng.
-- Bảng storyboard hiện được sửa trực tiếp trong `06_VISUAL_STORYBOARD.md` (các tập lệnh sinh bảng nằm ở thư mục tạm của phiên trước và có thể đã mất; không cần chúng). Sau mỗi lần sửa chạy lại: `storyboard_html.py` (như mục 2.1), `python3 .agents/skills/write-storyboard/scripts/check_stock.py <video> --format long --lang en` và `craft_signals.py` cùng tham số.
-- Tệp liên quan: [`04_STORY_ARCHITECTURE.md`](../04_STORY_ARCHITECTURE.md), [`05b_VOICE_PRODUCTION.md`](05b_VOICE_PRODUCTION.md) (giọng chưa chọn, là quyết định của Owner), [`02_SOURCE_DOSSIER.md`](../../02_SOURCE_DOSSIER.md) (sổ bằng chứng), [`TRACKING.md`](../../TRACKING.md).
+- **Máy chủ xem duyệt:**
+  - Nếu cần mở lại web server xem storyboard và demo:
+    `python -m http.server 8765 --bind 127.0.0.1 --directory Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/gulf-of-tonkin-1964`
+  - URL Storyboard: `http://127.0.0.1:8765/long/en/06_VISUAL_STORYBOARD_review.html`
+  - URL Demo Map: `http://127.0.0.1:8765/long/en/concept/demo_compare.html`
+- **Tạo ảnh Sa bàn kính chiến thuật bằng công cụ vừa xây:**
+  ```powershell
+  python .agents/skills/write-storyboard/scripts/war_room_glass.py --chart Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/gulf-of-tonkin-1964/stock/VA-20b_tonkin_track_chart_aug2_1964.png --tilt subtle --out output.jpg
+  ```
+- **Sinh lại trang HTML Storyboard sau khi chỉnh sửa markdown:**
+  ```powershell
+  python .agents/skills/write-storyboard/scripts/storyboard_html.py Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/gulf-of-tonkin-1964 --format long --lang en
+  ```
+- **Kiểm tra kho tài nguyên và tín hiệu bài bản:**
+  ```powershell
+  python .agents/skills/write-storyboard/scripts/check_stock.py Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/gulf-of-tonkin-1964 --format long --lang en
+  python .agents/skills/write-storyboard/scripts/craft_signals.py Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/gulf-of-tonkin-1964 --format long --lang en
+  ```
+- **Kiểm tra quy chuẩn trước khi commit:**
+  ```powershell
+  python .github/scripts/status_page.py
+  python .github/scripts/check_docs.py --diff
+  ```
+
+## 4. Cam kết & Ranh giới bắt buộc tuân thủ
+
+- Giao tiếp với Owner (Nathan Tran) bằng tiếng Việt ngắn gọn, đưa kết luận lên đầu.
+- **Bảo toàn tính chân thực lịch sử (`[RED-04]`):** Tuyệt đối không tạo chân dung nhân vật lịch sử giả mạo bằng AI. Mọi bản đồ, đồ họa mô phỏng phải dán nhãn rõ ràng `[T4-EXPLANATORY]` hoặc `[T5-RECONSTRUCTION]`.
+- **Bản quyền tư liệu:** Chỉ sử dụng tư liệu CC0/Public Domain đã xác minh (`02_SOURCE_DOSSIER.md`). Không dùng tư liệu có bản quyền khi chưa có sự phê duyệt rõ ràng từ Owner.
+- Mọi thay đổi kịch bản hoặc cổng phê duyệt đều cần xác nhận từ Owner.

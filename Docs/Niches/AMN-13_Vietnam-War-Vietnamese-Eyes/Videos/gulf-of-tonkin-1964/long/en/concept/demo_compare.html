@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Demo 2 Giai Đoạn: Nền Tĩnh Chuẩn + Animation Ánh Sáng & Môi Trường</title>
+<style>
+:root {
+  --bg: #0F1216;
+  --card: #181C23;
+  --card-border: #2B323D;
+  --accent: #D6A84E;
+  --text-main: #F2EFE6;
+  --text-mut: #969BA3;
+  --cyan-glow: #7BA4D0;
+}
+body {
+  margin: 0;
+  padding: 24px;
+  background: var(--bg);
+  color: var(--text-main);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.6;
+}
+.wrap {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+header {
+  border-bottom: 1px solid var(--card-border);
+  padding-bottom: 16px;
+  margin-bottom: 24px;
+}
+h1 {
+  margin: 0 0 8px;
+  color: var(--accent);
+  font-size: 24px;
+  letter-spacing: 0.5px;
+}
+.sub {
+  color: var(--text-mut);
+  font-size: 14px;
+}
+.badge-highlight {
+  display: inline-block;
+  background: rgba(214, 168, 78, 0.2);
+  color: var(--accent);
+  border: 1px solid var(--accent);
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: 600;
+}
+.box-featured {
+  background: var(--card);
+  border: 2px solid var(--accent);
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 32px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.8);
+}
+.box-header {
+  padding: 14px 20px;
+  background: linear-gradient(90deg, rgba(214, 168, 78, 0.15) 0%, rgba(24, 28, 35, 0.8) 100%);
+  border-bottom: 1px solid var(--card-border);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.box-header h2 {
+  margin: 0;
+  font-size: 19px;
+  color: var(--accent);
+}
+.video-large {
+  width: 100%;
+  aspect-ratio: 16/9;
+  background: #000;
+}
+video {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+.box-desc {
+  padding: 20px;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+}
+@media (max-width: 768px) {
+  .box-desc { grid-template-columns: 1fr; }
+}
+.prop-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 13px;
+}
+.prop-list li {
+  margin-bottom: 8px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+.prop-list strong {
+  color: var(--accent);
+}
+.still-preview {
+  margin-top: 10px;
+  border: 1px solid var(--card-border);
+  border-radius: 6px;
+  overflow: hidden;
+}
+.still-preview img {
+  width: 100%;
+  display: block;
+}
+.pipeline-steps {
+  background: #111419;
+  border: 1px solid var(--card-border);
+  border-radius: 8px;
+  padding: 16px;
+  margin-top: 20px;
+}
+.step-item {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 12px;
+  font-size: 13px;
+}
+.step-num {
+  background: var(--accent);
+  color: #000;
+  font-weight: bold;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  font-size: 12px;
+}
+.btn-bar {
+  display: flex;
+  gap: 12px;
+  background: var(--card);
+  padding: 16px;
+  border-radius: 8px;
+  border: 1px solid var(--card-border);
+  align-items: center;
+}
+.btn-bar a {
+  color: var(--accent);
+  text-decoration: underline;
+  font-size: 14px;
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Quy Trình 2 Giai Đoạn: Nền Tĩnh Chuẩn + Animation Môi Trường & Ánh Sáng</h1>
+    <div class="sub">Tư liệu gốc: <code>VA-20b</code> · 100% dữ kiện lịch sử · Hiệu ứng vệt quét kính, hạt bụi lơ lửng, tàu di chuyển & chớp hỏa lực</div>
+  </header>
+
+  <!-- Featured: Animated Video with Environmental Lighting -->
+  <div class="box-featured">
+    <div class="box-header">
+      <h2>🔥 KẾT QUẢ: Animation Ánh Sáng & Môi Trường Chạy Trên Nền Tĩnh</h2>
+      <span class="badge-highlight">ĐÚNG ĐỊNH HƯỚNG CỦA OWNER</span>
+    </div>
+    <div class="video-large">
+      <video controls loop autoplay playsinline preload="auto">
+        <source src="S01_tactical_glass_animated_env.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div class="box-desc">
+      <div>
+        <h3 style="margin: 0 0 10px; color: var(--accent); font-size: 16px;">Các Lớp Hiệu Ứng Được Dựng Trên Nền Tĩnh:</h3>
+        <ul class="prop-list">
+          <li><strong>1. Vệt quét ánh sáng kính (Volumetric Sheen):</strong> Một luồng ánh sáng môi trường quét chậm qua mặt kính từ trái sang phải, tạo chiều sâu và độ trong suốt của mặt kính quang học.</li>
+          <li><strong>2. Hạt bụi ánh sáng lơ lửng (Dust Motes):</strong> Hạt bụi li ti trôi lơ lửng ngẫu nhiên trong luồng sáng đèn bàn, tạo không khí thực tế của căn phòng tác chiến kín thời chiến.</li>
+          <li><strong>3. Tàu Maddox cơ động (Xanh thép #7BA4D0):</strong> Điểm sáng Maddox lướt dọc theo đường kẻ thật từ mốc 1558H xuống 1608H và né ngư lôi ở 1617H.</li>
+          <li><strong>4. Ba tàu phóng lôi tiếp cận (Vàng đồng #D6A84E):</strong> Ba tàu T-333, T-336, T-339 lao vào công kích từ phía tây bắc, để lại vệt sáng vàng đồng phát quang.</li>
+          <li><strong>5. Chớp hỏa lực tại điểm chạm trán (1608H & 1616H):</strong> Quầng sáng đỏ/cam chớp nháy tại thời khắc Maddox khai hỏa và tàu 339 bị trúng đạn.</li>
+        </ul>
+
+        <div class="pipeline-steps">
+          <div style="font-weight: 600; color: var(--accent); margin-bottom: 8px;">Quy trình 2 bước chuẩn để tái sử dụng:</div>
+          <div class="step-item">
+            <span class="step-num">1</span>
+            <div><b>Tạo ảnh nền tĩnh chất lượng cao:</b> Sinh khung hình phẳng hoặc nghiêng nhẹ từ ảnh tài liệu gốc bằng <code>war_room_glass.py</code> (chữ số, vệt vẽ sắc nét 100%).</div>
+          </div>
+          <div class="step-item">
+            <span class="step-num">2</span>
+            <div><b>Phủ lớp Animation & Môi trường:</b> Chạy script tạo hạt bụi, vệt quét kính, đốm sáng chuyển động và chớp hỏa lực trên tọa độ thật rồi xuất video MP4.</div>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <h3 style="margin: 0 0 10px; color: var(--accent); font-size: 16px;">Ảnh nền tĩnh gốc:</h3>
+        <div class="still-preview">
+          <a href="S01_tactical_glass_final.jpg" target="_blank">
+            <img src="S01_tactical_glass_final.jpg" alt="Final Subtle Glass Chart">
+          </a>
+        </div>
+        <p style="font-size: 11px; color: var(--text-mut); margin: 6px 0 0;">Nền tĩnh giữ nguyên 100% tọa độ và chữ số gốc.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="btn-bar">
+    <span>✅ <b>Quy trình 2 giai đoạn này vừa giữ trọn tính chính xác học thuật, vừa đạt hiệu ứng điện ảnh đỉnh cao.</b></span>
+    <a href="../06_VISUAL_STORYBOARD_review.html" style="margin-left: auto;">← Quay lại Trang Duyệt Storyboard</a>
+  </div>
+</div>
+</body>
+</html>
