@@ -72,6 +72,26 @@ def copy_tree_with_render(src_dir: Path, dst_dir: Path, replacements: dict):
             copy_and_render_file(src_file, dest_file, replacements)
 
 
+ARTIFACT_LEVELS = {
+    "root": ["01_EDITORIAL_DIRECTION", "02_SOURCE_DOSSIER", "DECISIONS", "Results", "TRACKING"],
+    "format": ["03_DIRECTOR_BLUEPRINT", "04_STORY_ARCHITECTURE", "06_VISUAL_STORYBOARD", "06b_AUDIO_DESIGN", "07_REVIEW_REPORT"],
+    "lang": ["05_SCRIPT", "05b_VOICE_PRODUCTION", "08_FINAL_QC"],
+}
+
+
+def overlay_artifacts(artifact_dir: Path, level: str, dst_dir: Path, replacements: dict):
+    """Write the document templates of one level from common/artifact-templates, the single source of those templates."""
+    for name in ARTIFACT_LEVELS[level]:
+        src = artifact_dir / f"{name}.template.md"
+        if not src.exists():
+            raise FileNotFoundError(f"Mẫu hồ sơ không tồn tại: {src}")
+        copy_and_render_file(src, dst_dir / f"{name}.md", replacements)
+    if level == "lang":
+        pub = artifact_dir / "Publish-Pack.template.md"
+        if pub.exists():
+            copy_and_render_file(pub, dst_dir / "publish" / "Publish-Pack.md", replacements)
+
+
 def check_unresolved_placeholders(target_dir: Path) -> list:
     placeholder_pattern = re.compile(r"\{\{[A-Z0-9_]+\}\}")
     unresolved = []
@@ -111,8 +131,10 @@ def init_video(
         "VIDEO_TITLE": title,
         "NICHE_NAME": niche_name,
         "DATE": today,
+        "STATUS": "🟡 Draft",
     }
 
+    artifact_dir = template_dir.parent.parent.parent / "common" / "artifact-templates"
     root_template = template_dir / "_root-files"
     format_template = template_dir / "_format-template"
     lang_template = template_dir / "_lang-template"
@@ -132,6 +154,7 @@ def init_video(
     # 1. Tạo cấp gốc đề tài (Root files & dirs)
     video_dir.mkdir(parents=True, exist_ok=True)
     copy_tree_with_render(root_template, video_dir, base_replacements)
+    overlay_artifacts(artifact_dir, "root", video_dir, base_replacements)
 
     # 2. Tạo cấp định dạng (long, short)
     format_names = {
@@ -148,9 +171,11 @@ def init_video(
         fmt_dir.mkdir(parents=True, exist_ok=True)
         fmt_replacements = dict(base_replacements)
         fmt_replacements["FORMAT"] = format_names.get(fmt, fmt)
+        fmt_replacements["LANG_ROLE"] = "Ngôn ngữ chuẩn của video (xem TRACKING.md)"
 
         # Sao chép các tệp cấp định dạng (03, 04, 06, 06b, 07, storyboard/)
         copy_tree_with_render(format_template, fmt_dir, fmt_replacements)
+        overlay_artifacts(artifact_dir, "format", fmt_dir, fmt_replacements)
 
         # 3. Tạo cấp ngôn ngữ bên trong mỗi định dạng (en, vi)
         for lng in langs:
@@ -158,9 +183,11 @@ def init_video(
             lng_dir.mkdir(parents=True, exist_ok=True)
             lng_replacements = dict(fmt_replacements)
             lng_replacements["LANG"] = lang_names.get(lng, lng)
+            lng_replacements["LANG_ROLE"] = "Ngôn ngữ nguồn (Source Language)" if lng == langs[0] else "Ngôn ngữ chuyển thể theo D-127"
 
             # Sao chép các tệp cấp ngôn ngữ (05, 05b, 08, clips/, produce/, publish/)
             copy_tree_with_render(lang_template, lng_dir, lng_replacements)
+            overlay_artifacts(artifact_dir, "lang", lng_dir, lng_replacements)
 
     # Kiểm tra placeholder sót lại
     unresolved = check_unresolved_placeholders(video_dir)

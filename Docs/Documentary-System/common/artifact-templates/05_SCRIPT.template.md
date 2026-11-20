@@ -13,20 +13,20 @@
 
 ---
 
-## 1. Nhật ký 3 Lượt Viết (Three-Pass Scriptwriting Log)
+## 1. Nhật ký các Lượt Viết (Pass Log; mặc định ba lượt A, B, C)
 
 <!-- REQUIRED: THREE_PASS_LOG_TABLE -->
 <!-- RULES: Pass A (Structure & Evidence) -> Pass B (Cinematic Voice) -> Pass C (Compression & Spoken Rhythm). -->
 
 | Lượt viết (Pass) | Mục tiêu trọng tâm | Số từ thực tế | Tốc độ WPM ước tính | Ngày hoàn thành | Ghi chú & Đánh giá chất lượng |
 | :--- | :--- | :---: | :---: | :---: | :--- |
-| **Pass A: Structural Pass** | Dựng khung sườn lời kể, khớp 100% Beat Sheet (`04`) và gán mã bằng chứng | 1.420 từ | — | {{DATE}} | Khung sườn đã khớp đủ 10 beat; 100% dữ kiện có mã tham chiếu |
-| **Pass B: Narrative Pass** | Thổi hồn điện ảnh, ngôn ngữ tự sự đa tầng, giàu chất liệu thị giác | 1.350 từ | — | {{DATE}} | Đã bổ sung chất văn điện ảnh và sắc thái cảm xúc theo Blueprint |
-| **Pass C: Compression Pass** | Nén câu chữ, gọt từ thừa, tối ưu tai nghe và kiểm chuẩn WPM | 1.250 từ | 147 WPM | {{DATE}} | Đã gọt từ thừa, chuẩn hóa nhịp thở đọc to, câu dài nhất 22 từ |
+| **Pass A: Structural Pass** | Dựng khung sườn lời kể khớp Beat Sheet (`04`) và gán mã bằng chứng | [số từ] | — | {{DATE}} | [ghi chú] |
+| **Pass B: Narrative Pass** | Thổi hồn điện ảnh, giọng kể theo định hướng kênh | [số từ] | — | {{DATE}} | [ghi chú] |
+| **Pass C: Compression Pass** | Nén câu chữ, tối ưu tai nghe, kiểm thời lượng | [số từ] | [WPM] | {{DATE}} | [ghi chú] |
 
-- **Tổng số từ bản hoàn thiện:** [Ví dụ: 1.250 từ]
-- **Thời lượng đọc dự kiến:** [Ví dụ: 8 phút 30 giây]
-- **Tốc độ đọc trung bình (WPM):** [Ví dụ: 147 WPM — Dải chuẩn: 140–155 WPM cho Tiếng Việt; 130–145 WPM cho Tiếng Anh]
+- **Tổng số từ bản hoàn thiện:** [số từ]
+- **Thời lượng đọc dự kiến:** [phút giây] (so với thời lượng mục tiêu của `04`)
+- **Tốc độ đọc trung bình (WPM):** [WPM] (mặc định tham khảo: Tiếng Việt 140 đến 155, Tiếng Anh 130 đến 145; dùng để kiểm thời lượng, không phải luật văn phong)
 
 ---
 
@@ -62,8 +62,9 @@
 ## 3. Rà soát Tiêu chuẩn Cổng QG-5 (Evaluation Matrix)
 
 <!-- REQUIRED: SCRIPT_EVALUATION_CHECKLIST -->
-- [ ] `[QG5-CRIT-1]` Nhật ký 3 lượt viết (Three-Pass Log) ghi nhận đầy đủ Pass A, Pass B, Pass C kèm ngày tháng và số từ.
-- [ ] `[QG5-CRIT-2]` Tốc độ WPM nằm trong dải chuẩn (Tiếng Việt: 140–155 WPM; Tiếng Anh: 130–145 WPM).
-- [ ] `[QG5-CRIT-3]` 100% các câu văn chứa dữ kiện lịch sử đều mang mã tham chiếu `[F-n]`, `[I-n]`, `[H-n]`, `[U-n]`.
-- [ ] `[QG5-CRIT-4]` Tuyệt đối không bịa đặt tâm lý `[RED-03]`: Không gán ghép suy nghĩ nội tâm hay bịa thoại nhân vật lịch sử.
-- [ ] `[QG5-CRIT-5]` Bản hướng dẫn thu âm `05b_VOICE_PRODUCTION.md` đi kèm có bảng phiên âm cho 100% tên riêng và thuật ngữ.
+- [ ] `[QG5-CRIT-1]` Pass Log records the passes actually run, with timestamps and word counts.
+- [ ] `[QG5-CRIT-2]` Estimated runtime (words ÷ pace) fits the target runtime within the niche's tolerance.
+- [ ] `[QG5-CRIT-3]` 100% of factual statements carry explicit `[F-n]`, `[I-n]`, `[H-n]`, `[U-n]` tags matching the dossier.
+- [ ] `[QG5-CRIT-4]` Zero psychological fabrication `[RED-03]`: no invented inner thoughts or unrecorded dialogues.
+- [ ] `[QG5-CRIT-5]` `05b_VOICE_PRODUCTION.md` provides phonetic respelling for all proper names, places, and terms.
+- [ ] `[QG5-CRIT-6]` At least two genuinely different openings shown with the recommended one marked.

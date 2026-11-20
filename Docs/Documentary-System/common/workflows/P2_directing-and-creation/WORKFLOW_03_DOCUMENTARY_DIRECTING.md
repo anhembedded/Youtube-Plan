@@ -24,6 +24,7 @@ Turn the audited evidence of `02_SOURCE_DOSSIER.md` and the direction of `01_EDI
 3. Niche Layer 0 rules: `00_PROJECT_CONSTITUTION.md` (mission, dual-axis mandate, red lines `[RED-01]`..`[RED-07]`) and `01_EDITORIAL_RULES.md` (`[ED-PRIN-01]`..`[ED-PRIN-05]`).
 
 ## HARD RULES
+Rule types: every rule below is a MUST, meaning integrity or process that can be checked by yes or no. Craft guidance is listed under DEFAULTS and is never an acceptance test; to depart from a default, offer the alternative at the gate and let the Owner choose.
 1. **[RULE-03-UNCONSTRAINED]** NEVER CONSTRAIN THE DIRECTOR. Design the most resonant experience for the viewer; NEVER compromise or dilute artistic intention because an editing tool currently lacks an automated feature. Engineering owns solving technical hurdles.
 2. **[RULE-03-DUAL-AXIS]** DUAL-AXIS INTERLOCKING.
    - If the film focuses on a Military Operation, it MUST reveal the human stakes, tactical decisions, and cost borne by soldiers and civilians.
@@ -37,6 +38,8 @@ Turn the audited evidence of `02_SOURCE_DOSSIER.md` and the direction of `01_EDI
 4. **[RULE-03-FACT-BASED]** NEVER FABRICATE DRAMA. Every dramatic intention must derive from an audited claim (`F-n`, `I-n`, `H-n`) in the dossier. Never invent dramatic incidents or false emotional turning points.
 5. **[RULE-03-SEPARATION]** NO SCRIPT AT THIS LAYER. Never write narration, voice-over dialogue, or shot lists. Blueprint design only.
 6. **[RULE-03-HUMAN-GATE]** HUMAN GATE 1 IS MANDATORY. After completing `03_DIRECTOR_BLUEPRINT.md`, STOP the pipeline. Do NOT proceed to Layer 4 without recorded approval from the Owner (`HG-1`).
+7. **[RULE-03-ALTERNATIVES]** OFFER REAL ALTERNATIVES. For Module 1 (idea and question), Module 3 (reveal plan) and Module 4 (visual grammar) write at least two genuinely different options (a different idea, not a rewording), state the trade-off of each and recommend one. The Owner chooses at `HG-1`.
+8. **[RULE-03-NOVELTY]** DIFFER FROM THE LAST TWO VIDEOS. Name at least one choice (reveal structure, opening, visual motif or sound grammar) that differs from the channel's last two videos, unless the Owner says to keep it.
 
 ## PROCEDURE (The 6 Director Modules)
 1. **Module 1: Core Idea and Dramatic Question.** State the Central Proposition; write the Core Dramatic Question that sustains engagement; pinpoint the Cognitive Epiphany (where the revelatory answer lands).
@@ -48,7 +51,7 @@ Turn the audited evidence of `02_SOURCE_DOSSIER.md` and the direction of `01_EDI
    - *Phase 5 (Resolution & Historical Resonance)*: Deep historical after-echo.
 3. **Module 3: Information Architecture & Planting.** Determine early informational plants and the Delayed Reveal mechanism.
 4. **Module 4: Visual Grammar and Palette.** Define the tonal color palette, aspect ratio rules, shot ratio (Macro/CU vs MS vs WS), recurring Visual Motifs, and compliance with Visual Integrity classes (`T1`–`T6`).
-5. **Module 5: Sound Grammar and Silence Mapping.** Define the sonic character per phase. Map strategic Negative Space (silence): pause voice and BGM while retaining faint room tone (−36 dB) for 1.0 to 2.5 seconds to eliminate Dead Air while concentrating viewer attention.
+5. **Module 5: Sound Grammar and Silence Mapping.** Define the sonic character per phase. Map strategic Negative Space (silence): where and why voice and BGM pause. Default technique: keep a faint room tone (about −36 dB) for 1.0 to 2.5 seconds to avoid Dead Air; true silence is allowed when it is a deliberate choice.
 6. **Module 6: Authorial Stance & Sensory Anchors.** Establish a disciplined, objective, empathetic lens without moral posturing or simple binary good/evil labels (`[ED-PRIN-04]`). Select 2–3 tangible sensory anchors (the sound of a field radio, paper texture of an order, rain in the jungle).
 7. **Submit for HG-1:** Finalize `03_DIRECTOR_BLUEPRINT.md`; update `TRACKING.md` to `🟡 Chờ Owner duyệt (HG-1)`; halt pipeline until approval is recorded.
 
@@ -60,8 +63,13 @@ Every test ID must evaluate to PASS:
 - [ ] `[QG3-CRIT-1]` All 6 director modules fully articulated without placeholders or generic descriptions.
 - [ ] `[QG3-CRIT-2]` Dramatic question directly addresses and resolves the Layer 1 paradox.
 - [ ] `[QG3-CRIT-3]` Dual-axis balance verified: military operations linked to human stakes; human profiles follow `[HUM-SCHEMA]`.
-- [ ] `[QG3-CRIT-4]` Silence map designed with room tone specifications (−36 dB) to prevent dead air.
+- [ ] `[QG3-CRIT-4]` Silence map names where and why silence falls; a faint bed is kept unless true silence is a deliberate, stated choice.
 - [ ] `[QG3-CRIT-5]` Owner formal approval recorded (`PASS 🔴 HG-1`) in the blueprint document.
+- [ ] `[QG3-CRIT-6]` At least two genuinely different options shown for Modules 1, 3 and 4 with the recommended one marked, and the difference from the last two videos stated.
+
+## DEFAULTS (craft guidance; never an acceptance test)
+- The five phases of the emotional arc in Module 2 are a starting shape, not a requirement.
+- Silence technique of Module 5: room tone about −36 dB for 1.0 to 2.5 s.
 
 ## SELF-CHECK
 1. Does the Blueprint evoke a distinct cinematic identity, or does it merely summarize factual events?

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Machine screening of a narration for the ear (edit-narration, D-055), English or Vietnamese.
 
-Reads the first ```text block under the '## 4' heading of a script file (the voice text) and prints
+Reads the voice text of a script file (the quoted narration lines of every beat in the 05_SCRIPT layout, or the first ```text block under a '## 4' heading in the older layout) and prints
 a Markdown table of PASS / REVIEW rows: parallel runs, fragment runs, dates per sentence, long
 sentences, formula transitions, question count, repeated openers, passive and noun-stack signals.
 It screens patterns only: it cannot hear and does not judge taste; every REVIEW is answered by a
@@ -29,8 +29,16 @@ FORMULA = {
 SHORT = {'en': 5, 'vi': 7}      # words or syllables: a fragment-like sentence (e.g.)
 LONG = {'en': 25, 'vi': 35}     # e.g.: a sentence a listener may not hold in one hearing
 
+NARRATION = re.compile(r'^[ \t]*-[ \t]*\*\*(?:Lời dẫn|Narration)[^\n]*\n((?:[ \t]*>[^\n]*(?:\n|$))+)', re.M)
+
 def voice_text(path):
+    """The voice text of a script file: the quoted lines under every `- **Narration:**` or `- **Lời dẫn (Narration):**` of a beat (the 05_SCRIPT layout);
+    else the first ```text block under a '## 4' heading (the older layout); else the whole file."""
     text = open(path, encoding='utf-8').read()
+    beats = NARRATION.findall(text)
+    if beats:
+        lines = [re.sub(r'^[ \t]*>[ \t]?', '', l).strip().strip('"\u201c\u201d') for b in beats for l in b.split('\n')]
+        return '\n'.join(l for l in lines if l).strip()
     m = re.search(r'^## 4[^\n]*\n(.*?)(?=^## )', text, re.S | re.M)
     block = m.group(1) if m else text
     b = re.search(r'```text\n(.*?)```', block, re.S)
@@ -48,7 +56,8 @@ def words(s):
 
 def check(path, lang):
     text = voice_text(path)
-    lang = lang or ('vi' if len(VI_MARKS.findall(text)) > 20 else 'en')
+    parts = re.split(r'[\/]', str(path))
+    lang = lang or next((x for x in reversed(parts) if x in ('en', 'vi')), None) or ('vi' if len(VI_MARKS.findall(text)) > 20 else 'en')
     S = sentences(text); W = [words(s) for s in S]; n = len(S) or 1
     R = []
     def row(i, c, hits, ok=None):

@@ -39,14 +39,15 @@ flowchart TD
 ## 4. Steps
 1. **Take the director from the niche.** Write in the Director Statement who tells this story and how (read the voice, subject and method from those files as they stand today; they change by owner decision, for example D-151 for AMN-13, so never quote them from memory); every module must fit the channel orientation files and never contradict a red line there.
 2. **Design freely, then check against facts.** Design the best experience for the viewer; never cut an artistic intention because a tool lacks a feature (production upgrades the tool). Every dramatic intention must come from a ledger row (`F-n`, `I-n`, …); never invent an event for drama, and never lift a level the ledger froze.
-3. **No lines:** the blueprint holds no narration, quote or detailed script. Sound grammar names families and levels, not tracks; which stock file serves it is checked at Layer 6.
-4. **Format:** one blueprint per format; the short is designed as its own film, not a cut of the long.
-5. **Stop:** after writing, set the variant's row of `V/TRACKING.md` to `🟡 Chờ Owner duyệt (HG-1)` and stop all narration work. Never start Layer 4 without the owner's recorded approval.
-6. **Approval:** record the owner's words in the blueprint's sign-off block and `V/TRACKING.md`, with the date (document rules: quote, then translate). Only the owner approves `HG-1`.
-7. **Owner hours:** record the owner's minutes in `V/Results.md`.
+3. **Alternatives and novelty (workflow rules `RULE-03-ALTERNATIVES`, `RULE-03-NOVELTY`).** For Modules 1, 3 and 4 write at least two genuinely different options (a different idea, not a rewording), with the trade-off of each and one recommended; the owner chooses at `HG-1`. Name one choice that differs from the channel's last two videos (open their `03_DIRECTOR_BLUEPRINT.md` to compare) unless the owner says keep. Numbers and phase shapes in the workflow's DEFAULTS are guidance, never a reason to fail a blueprint.
+4. **No lines:** the blueprint holds no narration, quote or detailed script. Sound grammar names families and levels, not tracks; which stock file serves it is checked at Layer 6.
+5. **Format:** one blueprint per format; the short is designed as its own film, not a cut of the long.
+6. **Stop:** after writing, set the variant's row of `V/TRACKING.md` to `🟡 Chờ Owner duyệt (HG-1)` and stop all narration work. Never start Layer 4 without the owner's recorded approval.
+7. **Approval:** record the owner's words in the blueprint's sign-off block and `V/TRACKING.md`, with the date (document rules: quote, then translate). Only the owner approves `HG-1`.
+8. **Owner hours:** record the owner's minutes in `V/Results.md`.
 
 ## 5. Verification
-- Every item of WORKFLOW_03 ACCEPTANCE is true except the owner signature, which is the gate; its self-check has no "no"; no sentence of narration appears in the file (`grep` for quotation marks and first-person lines).
+- Every item of WORKFLOW_03 ACCEPTANCE is true (alternatives shown and a difference from the last two videos stated) except the owner signature, which is the gate; its self-check has no "no"; no sentence of narration appears in the file (`grep` for quotation marks and first-person lines).
 - Run `python3 .github/scripts/status_page.py`, then `python3 .github/scripts/check_docs.py`, and fix every finding.
 
 ## 6. Reporting & Handoff

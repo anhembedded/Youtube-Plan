@@ -37,13 +37,14 @@ flowchart TD
 ## 4. Steps
 1. **Structure from the format.** Use the sequence map of WORKFLOW_04 for the format (long: 5 sequences; short: hook, context, twist, resolution) and the runtime the format and the niche allow; shares of runtime are planned numbers, not measured ones. The short is structured as its own film, not a cut of the long.
 2. **Beats:** one row per beat with code (`B01`…), time window, what happens, one psychological function and the evidence codes. The window total must equal the target runtime; a beat that holds a fact without a code is a defect.
-3. **Follow the blueprint:** the arc, the reveal plan and every silence in the approved blueprint appear as beats; the structure never contradicts what the owner approved. A change the structure needs asks the owner and returns to `design-director-blueprint`.
-4. **No lines:** a beat holds a summary of content, never narration or a quotation; style and wording belong to `write-script`.
-5. **Owner hours:** record the owner's minutes in `V/Results.md` when the owner reviews.
+3. **Alternatives and novelty (`RULE-04-ALTERNATIVES`, `RULE-04-NOVELTY`).** Write at least two genuinely different structures (a different order of reveal or weight of sequences), with trade-offs and one recommended; the owner chooses at review. Name one structural choice that differs from the channel's last two videos (open their `04_STORY_ARCHITECTURE.md`) unless the owner says keep. The default shapes, beat lengths and one-function-per-beat are guidance (WORKFLOW_04 DEFAULTS), never an acceptance test.
+4. **Follow the blueprint:** the arc, the reveal plan and every silence in the approved blueprint appear as beats; the structure never contradicts what the owner approved. A change the structure needs asks the owner and returns to `design-director-blueprint`.
+5. **No lines:** a beat holds a summary of content, never narration or a quotation; style and wording belong to `write-script`.
+6. **Owner hours:** record the owner's minutes in `V/Results.md` when the owner reviews.
 
 ## 5. Verification
 - Every item of WORKFLOW_04 ACCEPTANCE is true and its self-check has no "no"; the `QG-4` criteria of the gates file hold (sequence map or 4-step short structure, evidence per beat, sensible time split, no full sentences of script).
-- Add the beat windows and compare with the runtime. Run `python3 .github/scripts/status_page.py`, then `python3 .github/scripts/check_docs.py`, and fix every finding. Set the QG-4 cell of `V/TRACKING.md` to 🟢 only with the file in place.
+- Two structures shown with a recommendation, and the difference from the last two videos stated. Add the beat windows and compare with the runtime. Run `python3 .github/scripts/status_page.py`, then `python3 .github/scripts/check_docs.py`, and fix every finding. Set the QG-4 cell of `V/TRACKING.md` to 🟢 only with the file in place.
 
 ## 6. Reporting & Handoff
 - Report the verdict first: sequences and runtime split, beat count, where the climax and the silences fall.

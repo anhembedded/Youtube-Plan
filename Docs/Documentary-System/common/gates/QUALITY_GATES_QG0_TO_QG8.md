@@ -54,13 +54,7 @@ Nhằm bảo vệ thời gian của Owner và bảo đảm chất lượng tác 
 - **Hồ sơ đầu vào:** Đề tài đã qua `QG-0` + Tài liệu khảo sát sơ bộ.
 - **Hồ sơ đầu ra:** `01_EDITORIAL_DIRECTION.md` (theo mẫu chuẩn).
 
-| Mã kiểm tra | Nội dung kiểm định | Bằng chứng xác minh bắt buộc | Pass/Fail | Hành động khi Fail |
-| :--- | :--- | :--- | :---: | :--- |
-| `[QG1-CRIT-1]` | Trả lời đầy đủ và thuyết phục 7 câu hỏi sàng lọc biên tập (Screening Questions). | Mục 1 trong file `01_EDITORIAL_DIRECTION.md`. | [ ] | Yêu cầu làm rõ từng câu hỏi còn bỏ ngỏ. |
-| `[QG1-CRIT-2]` | Xác định rõ Câu hỏi Trọng tâm (Central Question) và Nghịch lý Dẫn chuyện (Paradox). | Tuyên ngôn nghịch lý tạo được sự tò mò tri thức mạnh mẽ. | [ ] | Viết lại câu hỏi trọng tâm, cấm đi theo lối mòn. |
-| `[QG1-CRIT-3]` | So sánh tối thiểu 2 góc nhìn biên tập (Angle A vs Angle B) bằng bảng Trade-off. | Bảng ma trận so sánh ưu/nhược điểm và lý do chọn. | [ ] | Bổ sung phương án so sánh, cấm chọn góc nhìn đầu tiên. |
-| `[QG1-CRIT-4]` | Phân định ranh giới In-Scope và Out-of-Scope dứt khoát bằng Editorial Razor. | Danh sách 3–5 điểm In-Scope và các điểm Out-of-Scope bị cắt bỏ. | [ ] | Cắt bỏ các chi tiết lan man không phục vụ câu hỏi chính. |
-| `[QG1-CRIT-5]` | Phù hợp 100% Tôn chỉ Tầng 0A (`[INV-01]`, `[AXIS-MIL]` hoặc `[AXIS-HUM]`). | Đối chiếu với sứ mệnh và nguyên tắc không phán xét đạo đức. | [ ] | Chỉnh sửa định hướng nếu mang tính tuyên truyền. |
+- **Tiêu chí kiểm:** bảng ACCEPTANCE của [WORKFLOW_01](../workflows/P1_editorial-and-evidence/WORKFLOW_01_EDITORIAL_DIRECTION.md), mã `[QG1-CRIT-k]`. Đó là nguồn duy nhất; file này không lặp lại các tiêu chí để hai nơi không thể mâu thuẫn nhau.
 
 ---
 
@@ -69,13 +63,7 @@ Nhằm bảo vệ thời gian của Owner và bảo đảm chất lượng tác 
 - **Hồ sơ đầu vào:** `01_EDITORIAL_DIRECTION.md` đã PASS `QG-1`.
 - **Hồ sơ đầu ra:** `02_SOURCE_DOSSIER.md` và thư mục `Evidence/` của ngách.
 
-| Mã kiểm tra | Nội dung kiểm định | Bằng chứng xác minh bắt buộc | Pass/Fail | Hành động khi Fail |
-| :--- | :--- | :--- | :---: | :--- |
-| `[QG2-CRIT-1]` | Phân loại 100% tuyên bố thành 4 mã chứng cứ: `F-n` (Fact), `I-n` (Interpretation), `H-n` (Hypothesis), `U-n` (Unverified). | Bảng phân loại chứng cứ đầy đủ mã định danh. | [ ] | Gán mã lại, cấm đánh tráo giai thoại thành Fact. |
-| `[QG2-CRIT-2]` | Mỗi tuyên bố `F-n` có nguồn dẫn cụ thể (tác giả, tên tài liệu, cơ quan lưu trữ, số trang hoặc mã văn bản). | Cột nguồn chứng cứ trong sổ `02_SOURCE_DOSSIER.md`. | [ ] | Hạ cấp xuống `U-n` nếu không có xuất xứ cụ thể. |
-| `[QG2-CRIT-3]` | Tài liệu nguồn dạng PDF/hình ảnh đã được lưu vào thư mục `Evidence/` của ngách. | Kiểm tra đường dẫn tệp thực tế trong thư mục `Evidence/`. | [ ] | Tải và lưu trữ tệp nguồn trước khi thông qua cổng. |
-| `[QG2-CRIT-4]` | **Visual Integrity:** Phân loại rõ tư liệu hình ảnh thành nhóm Chứng minh (T1) vs Minh họa bối cảnh (T2). | Cột phân loại nhóm tư liệu T1–T7 trong danh mục hình. | [ ] | Ghi rõ nhãn "Minh họa" cho tư liệu nhóm T2. |
-| `[QG2-CRIT-5]` | Mức độ bất định được ghi nhận minh bạch khi các nguồn độc lập mâu thuẫn nhau (`[RED-01]`). | Trình bày các luồng giả thuyết đối lập trong hồ sơ. | [ ] | Bổ sung các luồng dữ liệu mâu thuẫn, cấm kết luận áp đặt. |
+- **Tiêu chí kiểm:** bảng ACCEPTANCE của [WORKFLOW_02](../workflows/P1_editorial-and-evidence/WORKFLOW_02_RESEARCH_AND_EVIDENCE.md), mã `[QG2-CRIT-k]`. Đó là nguồn duy nhất; file này không lặp lại các tiêu chí để hai nơi không thể mâu thuẫn nhau.
 
 ---
 
@@ -84,14 +72,7 @@ Nhằm bảo vệ thời gian của Owner và bảo đảm chất lượng tác 
 - **Hồ sơ đầu vào:** `01_EDITORIAL_DIRECTION.md` (QG-1) + `02_SOURCE_DOSSIER.md` (QG-2).
 - **Hồ sơ đầu ra:** `03_DIRECTOR_BLUEPRINT.md`.
 
-| Mã kiểm tra | Nội dung kiểm định | Bằng chứng xác minh bắt buộc | Pass/Fail | Hành động khi Fail |
-| :--- | :--- | :--- | :---: | :--- |
-| `[QG3-CRIT-1]` | Có đủ 6 module đạo diễn chuyên sâu: Core Idea, Emotional Arc, Info Reveal, Visual Grammar, Sound & Silence, Sensory Anchors. | Toàn bộ 6 module có nội dung đầy đủ, không bỏ trống. | [ ] | Bổ sung module còn thiếu. |
-| `[QG3-CRIT-2]` | Xác định rõ Nhận thức bừng sáng (Cognitive Epiphany) giải mã nghịch lý Tầng 1. | Module 1 và Module 2 mô tả rõ bước chuyển nhận thức. | [ ] | Làm sắc nét bước ngoặt tư tưởng của bộ phim. |
-| `[QG3-CRIT-3]` | Có Bản đồ khoảng lặng (Silence Mapping) duy trì Room Tone (-36 dB), tránh Dead Air. | Module 5 chỉ rõ các thời điểm cắt âm thanh chiến lược. | [ ] | Thiết kế lại nhịp thở âm thanh cho các trường đoạn nặng. |
-| `[QG3-CRIT-4]` | Tự do sáng tạo điện ảnh ("không bóp cổ đạo diễn"), không bị trói buộc bởi công cụ dựng. | Ý đồ nghệ thuật hướng tới trải nghiệm tối ưu của khán giả. | [ ] | Xóa bỏ các thỏa hiệp kỹ thuật non nớt khỏi Blueprint. |
-| `[QG3-CRIT-5]` | Tuyệt đối không chứa kịch bản lời thoại chi tiết hoặc câu dẫn MC. | Kiểm tra văn bản: chỉ chứa ý đồ đạo diễn và cấu trúc. | [ ] | Cắt toàn bộ lời thoại sang Tầng 5. |
-| `[QG3-CRIT-6]` | **🔴 HUMAN GATE 1:** Được Owner trực tiếp xem xét và ký phê duyệt PASS trên file. | Chữ ký phê duyệt của Owner trong khối Approval Block. | [ ] | **DỪNG TOÀN BỘ QUY TRÌNH; CHỜ OWNER DUYỆT.** |
+- **Tiêu chí kiểm:** bảng ACCEPTANCE của [WORKFLOW_03](../workflows/P2_directing-and-creation/WORKFLOW_03_DOCUMENTARY_DIRECTING.md), mã `[QG3-CRIT-k]`. Đó là nguồn duy nhất; file này không lặp lại các tiêu chí để hai nơi không thể mâu thuẫn nhau.
 
 ---
 
@@ -100,12 +81,7 @@ Nhằm bảo vệ thời gian của Owner và bảo đảm chất lượng tác 
 - **Hồ sơ đầu vào:** `03_DIRECTOR_BLUEPRINT.md` đã PASS `HG-1`.
 - **Hồ sơ đầu ra:** `04_STORY_ARCHITECTURE.md`.
 
-| Mã kiểm tra | Nội dung kiểm định | Bằng chứng xác minh bắt buộc | Pass/Fail | Hành động khi Fail |
-| :--- | :--- | :--- | :---: | :--- |
-| `[QG4-CRIT-1]` | Phim dài (`long`): Có Sequence Map (3 hồi / 5 phân đoạn); có Beat Sheet chi tiết. | Bảng Beat Sheet có cột Chức năng tâm lý và Mã chứng cứ. | [ ] | Bổ sung cấu trúc Sequence và chức năng từng beat. |
-| `[QG4-CRIT-2]` | Phim ngắn (`short`): Có cấu trúc 4 nhịp chuẩn (Hook 0-3s, Context 3-15s, Twist 15-45s, Outro 45-60s). | Khung thời gian và điểm rơi kịch tính phân bổ hợp lý. | [ ] | Tái cấu trúc lại nhịp ngắn cho sắc bén. |
-| `[QG4-CRIT-3]` | Phim Trục Con người: Triển khai tối thiểu 3 trong 5 câu hỏi `[HUM-SCHEMA]`. | Bảng đối chiếu Circumstance, Choice, Agency, Consequence, Memory. | [ ] | Bổ sung chiều sâu hoàn cảnh và số phận nhân vật. |
-| `[QG4-CRIT-4]` | Tuyệt đối không chứa câu thoại hoàn chỉnh hoặc trích dẫn thoại đầy đủ. | Kiểm tra văn bản: chỉ chứa hành động và chức năng thông tin. | [ ] | Cắt bỏ câu thoại, chỉ giữ mô tả mục tiêu của beat. |
+- **Tiêu chí kiểm:** bảng ACCEPTANCE của [WORKFLOW_04](../workflows/P2_directing-and-creation/WORKFLOW_04_STORY_ARCHITECTURE.md), mã `[QG4-CRIT-k]`. Đó là nguồn duy nhất; file này không lặp lại các tiêu chí để hai nơi không thể mâu thuẫn nhau.
 
 ---
 
@@ -114,13 +90,7 @@ Nhằm bảo vệ thời gian của Owner và bảo đảm chất lượng tác 
 - **Hồ sơ đầu vào:** `04_STORY_ARCHITECTURE.md` đã PASS `QG-4`.
 - **Hồ sơ đầu ra:** `05_SCRIPT.md` và `05b_VOICE_PRODUCTION.md`.
 
-| Mã kiểm tra | Nội dung kiểm định | Bằng chứng xác minh bắt buộc | Pass/Fail | Hành động khi Fail |
-| :--- | :--- | :--- | :---: | :--- |
-| `[QG5-CRIT-1]` | Trải qua đủ 3 lượt viết: Pass A (Khung cấu trúc), Pass B (Thổi hồn điện ảnh), Pass C (Nén từ ngữ cho tai nghe). | Nhật ký 3 lượt viết trong file kịch bản. | [ ] | Viết lại lượt còn thiếu (đặc biệt là Pass C nén chữ). |
-| `[QG5-CRIT-2]` | 100% dữ kiện lịch sử trong kịch bản đều có mã liên kết về Sổ bằng chứng (`[F-n]`, `[I-n]`...). | Cột mã chứng cứ đi kèm từng đoạn thoại. | [ ] | Bổ sung mã nguồn; nếu thiếu chứng cứ phải Backtrack về Tầng 2. |
-| `[QG5-CRIT-3]` | **Cấm suy diễn tâm lý nhân vật (`[RED-03]`):** Không có câu thoại tự bịa nội tâm khi thiếu nhật ký/lời chứng. | Rà soát toàn bộ từ ngữ miêu tả cảm xúc nhân vật. | [ ] | Xóa bỏ suy diễn; để cảm xúc toát ra từ hành động thực tế. |
-| `[QG5-CRIT-4]` | Tốc độ đọc (WPM) nằm trong ngưỡng chuẩn: Tiếng Anh 130–150 WPM, Tiếng Việt 180–210 WPM. | Bảng tính thời lượng ước tính khớp thời gian giọng đọc. | [ ] | Cắt tỉa từ ngữ thừa nếu vượt trần thời lượng. |
-| `[QG5-CRIT-5]` | Tệp `05b_VOICE_PRODUCTION.md` có đủ bảng phiên âm danh từ riêng và xuất tệp đọc thử (`audio_dry_run`). | Kiểm tra file âm thanh đọc thử nháp trong thư mục dự án. | [ ] | Bổ sung từ điển phiên âm và chạy sinh file đọc thử. |
+- **Tiêu chí kiểm:** bảng ACCEPTANCE của [WORKFLOW_05](../workflows/P2_directing-and-creation/WORKFLOW_05_SCRIPTWRITING.md), mã `[QG5-CRIT-k]`. Đó là nguồn duy nhất; file này không lặp lại các tiêu chí để hai nơi không thể mâu thuẫn nhau.
 
 ---
 
@@ -129,12 +99,7 @@ Nhằm bảo vệ thời gian của Owner và bảo đảm chất lượng tác 
 - **Hồ sơ đầu vào:** `05_SCRIPT.md` đã PASS `QG-5`.
 - **Hồ sơ đầu ra:** `06_VISUAL_STORYBOARD.md` và `06b_AUDIO_DESIGN.md`.
 
-| Mã kiểm tra | Nội dung kiểm định | Bằng chứng xác minh bắt buộc | Pass/Fail | Hành động khi Fail |
-| :--- | :--- | :--- | :---: | :--- |
-| `[QG6-CRIT-1]` | Bảng phân cảnh điền đủ 10 trường thông tin cho từng shot (cú máy, chuyển động, ẩn dụ, nguồn/Spec, ánh sáng, chuyển cảnh, Safe Zone...). | Bảng phân cảnh chi tiết không có ô trống. | [ ] | Bổ sung các trường thông tin kỹ thuật còn thiếu. |
-| `[QG6-CRIT-2]` | **Visual Integrity (`[RED-04]`):** 100% hình ảnh được phân loại T1–T7. Ảnh minh họa (T2) có nhãn ghi rõ; tuyệt đối không dùng AI tạo sinh giả mạo ảnh thời chiến. | Rà soát nguồn gốc toàn bộ tư liệu hình ảnh sử dụng. | [ ] | Thay thế ảnh vi phạm; dán nhãn minh họa cho ảnh T2. |
-| `[QG6-CRIT-3]` | Thiết kế âm thanh 4 lớp (VO, BGM, Ambience/Room Tone, SFX) duy trì không gian nghe liên tục. | Bảng kế hoạch âm thanh chi tiết từng shot trong `06b`. | [ ] | Bổ sung lớp Room Tone (-36 dB) vào các khoảng lặng. |
-| `[QG6-CRIT-4]` | Hình ảnh và âm thanh bổ trợ nghĩa độc lập, không minh họa từ ngữ hời hợt (*Mickey Mousing*). | Đánh giá tính đối thoại giữa lời kể và hình ảnh. | [ ] | Thiết kế lại shot hình mang tính ẩn dụ hoặc cung cấp dữ kiện mới. |
+- **Tiêu chí kiểm:** bảng ACCEPTANCE của [WORKFLOW_06](../workflows/P2_directing-and-creation/WORKFLOW_06_VISUAL_AND_SOUND.md), mã `[QG6-CRIT-k]`. Đó là nguồn duy nhất; file này không lặp lại các tiêu chí để hai nơi không thể mâu thuẫn nhau.
 
 ---
 
@@ -143,13 +108,7 @@ Nhằm bảo vệ thời gian của Owner và bảo đảm chất lượng tác 
 - **Hồ sơ đầu vào:** Toàn bộ Gói Tiền kỳ (Kịch bản Tầng 5, Storyboard Tầng 6, File đọc thử nháp `05b`).
 - **Hồ sơ đầu ra:** `07_REVIEW_REPORT.md`.
 
-| Mã kiểm tra | Nội dung kiểm định | Bằng chứng xác minh bắt buộc | Pass/Fail | Hành động khi Fail |
-| :--- | :--- | :--- | :---: | :--- |
-| `[QG7-CRIT-1]` | Đủ 5 vai phản biện độc lập: Fact Auditor, Narrative Critic, Director Guardian, Assembly Engineer, Policy & Copyright Specialist. | 5 phần nhận xét và ký duyệt độc lập trong báo cáo. | [ ] | Bổ sung vai phản biện còn thiếu. |
-| `[QG7-CRIT-2]` | Mọi khuyết tật được ghi đủ 6 trường: Vị trí, Cơ chế gốc, Hệ quả, Đề xuất xử lý, Đánh đổi (Trade-off), Trạng thái. | Bảng nhật ký khuyết tật chuẩn hóa trong `07_REVIEW_REPORT.md`. | [ ] | Điền đầy đủ cơ chế gốc và trade-off cho từng lỗi. |
-| `[QG7-CRIT-3]` | Không còn bất kỳ khuyết tật mức `Critical` hoặc `Major` nào chưa được giải quyết. | Toàn bộ lỗi Critical/Major được xác nhận `RESOLVED`. | [ ] | Backtrack về đúng tầng gây lỗi để xử lý triệt để. |
-| `[QG7-CRIT-4]` | 100% tư liệu hình ảnh và âm thanh đã được xác minh bản quyền hoặc giấy phép hợp lệ. | Bảng kiểm tra bản quyền chi tiết kèm chứng từ/nguồn mở. | [ ] | Loại bỏ tư liệu rủi ro bản quyền, thay bằng ảnh PD/CC0. |
-| `[QG7-CRIT-5]` | **🔴 HUMAN GATE 2 (D-053):** Sau khi QG-7 đạt PASS, Owner trực tiếp xem xét Gói Tiền kỳ và ký duyệt. | Khối chữ ký phê duyệt `HG-2` của Owner trong báo cáo. | [ ] | **DỪNG QUY TRÌNH; CHỜ OWNER DUYỆT TRƯỚC KHI THU ÂM/DỰNG.** |
+- **Tiêu chí kiểm:** bảng ACCEPTANCE của [WORKFLOW_07](../workflows/P3_production-and-qc/WORKFLOW_07_EDITORIAL_REVIEW.md), mã `[QG7-CRIT-k]`. Đó là nguồn duy nhất; file này không lặp lại các tiêu chí để hai nơi không thể mâu thuẫn nhau.
 
 ---
 
@@ -158,13 +117,7 @@ Nhằm bảo vệ thời gian của Owner và bảo đảm chất lượng tác 
 - **Hồ sơ đầu vào:** Video hoàn chỉnh (`produce/final_render.mp4`) + `Publish-Pack.md`.
 - **Hồ sơ đầu ra:** `08_FINAL_QC.md` và gói phát hành sẵn sàng công chiếu.
 
-| Mã kiểm tra | Nội dung kiểm định | Bằng chứng xác minh bắt buộc | Pass/Fail | Hành động khi Fail |
-| :--- | :--- | :--- | :---: | :--- |
-| `[QG8-CRIT-1]` | Video render chuẩn xác, không drop frame, không lỗi chuyển cảnh, đúng tỷ lệ khung hình chuẩn. | Báo cáo kiểm định kỹ thuật render từ công cụ dựng. | [ ] | Dựng lại bản sửa lỗi kỹ thuật hình ảnh. |
-| `[QG8-CRIT-2]` | Phụ đề chính xác từng từ, không che lấp chi tiết quan trọng, nằm 100% trong Vùng an toàn (Safe Zone). | Kiểm tra hiển thị phụ đề trên khung hình tham chiếu. | [ ] | Căn chỉnh lại vị trí và ngắt dòng phụ đề. |
-| `[QG8-CRIT-3]` | Âm thanh đạt chuẩn mastering: Master -14 LUFS (±1.0), True Peak $\le$ -1.0 dBFS, cân bằng 4 lớp âm thanh. | Báo cáo đo kiểm loudness từ công cụ phân tích âm thanh. | [ ] | Master lại bản âm thanh đạt chuẩn phát hành. |
-| `[QG8-CRIT-4]` | Gói xuất bản đầy đủ: Tiêu đề, mô tả có nguồn tham khảo, bình luận ghim minh bạch nguồn, thumbnail chuẩn. | Tệp `Publish-Pack.md` hoàn chỉnh theo quy chuẩn ngách. | [ ] | Hoàn thiện các thành tố siêu dữ liệu xuất bản. |
-| `[QG8-CRIT-5]` | **🔴 HUMAN GATE 3:** Owner nghiệm thu bản dựng cuối trên điện thoại thật và ký lệnh phát hành công khai. | Lệnh phê duyệt xuất bản chính thức của Owner. | [ ] | **DỪNG XUẤT BẢN; CHỈ ĐĂNG KHI CÓ PHÊ DUYỆT CỦA OWNER.** |
+- **Tiêu chí kiểm:** bảng ACCEPTANCE của [WORKFLOW_08](../workflows/P3_production-and-qc/WORKFLOW_08_PRODUCTION_VALIDATION.md), mã `[QG8-CRIT-k]`. Đó là nguồn duy nhất; file này không lặp lại các tiêu chí để hai nơi không thể mâu thuẫn nhau.
 
 ---
 

@@ -22,27 +22,29 @@ Convert the modules and emotional arc of `03_DIRECTOR_BLUEPRINT.md` into:
 3. `01_EDITORIAL_DIRECTION.md` (passed `QG-1`): scope boundaries `[SCOPE-MAIN]`, `[SCOPE-PRE]`.
 
 ## HARD RULES
+Rule types: every rule below is a MUST, meaning integrity or process that can be checked by yes or no. Craft guidance is listed under DEFAULTS and is never an acceptance test; to depart from a default, offer the alternative at the gate and let the Owner choose.
 1. **[RULE-04-SEPARATION]** NO PROSE SCRIPT AT THIS LAYER. State only sequence structure, beat actions, and informational nodes. Narration prose belongs strictly to Layer 5.
 2. **[RULE-04-BLUEPRINT-FIDELITY]** COMPLIANCE WITH APPROVED BLUEPRINT. Sequences must directly implement the emotional arc, dramatic question, dual-axis balance, and silence map approved at `HG-1`.
 3. **[RULE-04-EVIDENCE-TRACE]** 100% EVIDENCE TRACING. Every beat carrying historical facts must cite explicit tags (`F-n`, `I-n`, `H-n`, `U-n`) from `02_SOURCE_DOSSIER.md`. NEVER introduce untraceable historical claims.
-4. **[RULE-04-SINGLE-FUNCTION]** ONE DOMINANT PSYCHOLOGICAL FUNCTION PER BEAT. Do not conflate conflicting emotional functions in a single beat window.
+4. **[RULE-04-ALTERNATIVES]** OFFER TWO STRUCTURES. Write at least two genuinely different sequence structures for the film (a different order of reveal or a different weight of sequences, not a rewording), state the trade-off of each and recommend one. The Owner chooses at review.
 5. **[RULE-04-HUMAN-INTEGRATION]** HUMAN SCHEMA INTEGRATION. Whenever a beat features a character or witness, reflect their position according to `[HUM-SCHEMA]`.
+6. **[RULE-04-NOVELTY]** DIFFER FROM THE LAST TWO VIDEOS. Name at least one structural choice (opening, reveal order, where the climax falls) that differs from the channel's last two videos, unless the Owner says to keep it.
 
 ## PROCEDURE
 1. **Build the Sequence Map.**
-   - *Long-form (16:9)* — 5 standard sequences:
+   - *Long-form (16:9)* — default shape, 5 sequences (a starting point; another shape is allowed when the blueprint and the alternatives call for it):
      - `SEQ-01` Hook, Context & Paradox (0–15% runtime): Introduce the concrete anchor, expose the paradox, hook cognitive tension.
      - `SEQ-02` Immersion & Traces (15–40%): Operational/historical background, uncovering primary facts.
      - `SEQ-03` Conflict & Cost (40–70%): Tension escalates, human dilemma, systemic deadlock, the price paid.
      - `SEQ-04` Climax & Epiphany (70–85%): The cognitive explosion answering the central dramatic question.
      - `SEQ-05` Resolution & Afterglow (85–100%): Settling, philosophical resonance, lasting historical impact.
-   - *Short-form (9:16)* — 4 compressed phases:
+   - *Short-form (9:16)* — default shape, 4 phases (seconds are indicative; a short's own length and limits come from the niche rules):
      - `PHASE-1` Visual & Paradox Hook (0–3 s): Anomalous historical visual + cognitive paradox in the opening line.
      - `PHASE-2` Retention & Stakes (3–15 s): Surprising contextual detail, why this matters.
      - `PHASE-3` Reversal & Twist (15–45 s): Flip assumptions, decode the core truth.
      - `PHASE-4` Resolution & Seamless Loop (45–60 s): Philosophical close looping cleanly into the opening.
 2. **Establish Sequence Transitions.** Define the sensory pivot between sequences (sound drop, visual contrast, tempo shift).
-3. **Construct the Beat Sheet.** Deconstruct each sequence into beats of 10 to 45 seconds:
+3. **Construct the Beat Sheet.** Deconstruct each sequence into beats (typically 10 to 45 seconds):
    - Beat Code: `B01`, `B02`, `B03`...
    - Sequence: Sequence ID.
    - Planned Duration: Time window (e.g. `0:00 - 0:25`).
@@ -56,11 +58,16 @@ Convert the modules and emotional arc of `03_DIRECTOR_BLUEPRINT.md` into:
 
 ## ACCEPTANCE (QG-4 Evaluation Matrix)
 Every test ID must evaluate to PASS:
-- [ ] `[QG4-CRIT-1]` Sequence Map partitions total target runtime into balanced narrative blocks.
+- [ ] `[QG4-CRIT-1]` Sequence Map partitions the total target runtime into narrative blocks; a shape other than the default is justified in the file.
 - [ ] `[QG4-CRIT-2]` Beat Sheet defines: Beat ID, Sequence, Duration, Core Action, Psychological Function, Evidence Codes.
 - [ ] `[QG4-CRIT-3]` 100% of historical facts in beats trace back to valid codes in `02_SOURCE_DOSSIER.md`.
-- [ ] `[QG4-CRIT-4]` No consecutive beats share identical, repetitive psychological functions without progression.
 - [ ] `[QG4-CRIT-5]` File contains zero full voice-over prose lines; structural separation preserved.
+- [ ] `[QG4-CRIT-6]` At least two genuinely different structures shown with the recommended one marked, and the difference from the last two videos stated.
+
+## DEFAULTS (craft guidance; never an acceptance test)
+- One dominant psychological function per beat; no two consecutive beats repeat a function without progression.
+- Beat length 10 to 45 s.
+- Sequence shares of runtime and the phase seconds of a short.
 
 ## SELF-CHECK
 1. Scanning only the Psychological Function column, does the story exhibit continuous escalation toward the climax?

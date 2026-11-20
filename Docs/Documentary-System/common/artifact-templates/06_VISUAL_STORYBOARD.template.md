@@ -55,8 +55,9 @@ Các khung hình mẫu, sơ đồ đồ họa dữ liệu hoặc bố cục th�
 ## 4. Kiểm tra Trước cổng QG-6 (Evaluation Matrix)
 
 <!-- REQUIRED: STORYBOARD_EVALUATION_CHECKLIST -->
-- [ ] `[QG6-CRIT-1]` Bảng phân cảnh điền đủ 10 trường thông tin cho 100% các shot mà không có trường trống.
-- [ ] `[QG6-CRIT-2]` 100% tư liệu hình ảnh được phân loại vào các nhóm T1–T6; tuyệt đối không vi phạm `[RED-04]` (`T7`).
-- [ ] `[QG6-CRIT-3]` Không có hình ảnh nào đứng yên quá 4.0 giây mà không có chuyển động máy hoặc biến đổi ánh sáng.
-- [ ] `[QG6-CRIT-4]` Với bản ngắn 9:16: Đã kiểm tra điểm nhìn thị giác và chữ không bị nút Like, Comment che khuất.
-- [ ] `[QG6-CRIT-5]` Sẵn sàng chuyển giao sang Tầng 7 để Hội đồng 5 vai thẩm tra phản biện trước khi trình Owner duyệt `HG-2`.
+- [ ] `[QG6-CRIT-1]` Storyboard defines all 10 fields for 100% of shots without generic placeholders.
+- [ ] `[QG6-CRIT-2]` Every visual asset categorized into T1–T6 classes; zero violations of `[RED-04]` (`T7-AI-SYNTH-PROHIBITED`).
+- [ ] `[QG6-CRIT-3]` Any hold longer than 4.0 seconds has a stated purpose (camera move, light change, or a deliberate reading hold).
+- [ ] `[QG6-CRIT-4]` Sound design specifies 4 distinct acoustic layers and targets −14 LUFS mastering.
+- [ ] `[QG6-CRIT-5]` Strategic silences are specified and placed per Blueprint Module 5; a silence without a room tone is marked deliberate.
+- [ ] `[QG6-CRIT-6]` Two genuinely different treatments shown for the opening and the climax shots with the recommended one marked, and the difference from the last two videos stated.

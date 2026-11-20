@@ -67,8 +67,8 @@
 ## 6. Rà soát Khớp nối Cổng QG-1 (Evaluation Matrix)
 
 <!-- REQUIRED: QG1_EVALUATION_CHECKLIST -->
-- [ ] `[QG1-CRIT-1]` Trả lời thuyết phục đủ 7 câu hỏi sàng lọc chủ đề; không có trường trống.
-- [ ] `[QG1-CRIT-2]` Câu hỏi cốt lõi và Nghịch lý trung tâm sắc bén, tạo mâu thuẫn nhận thức mạnh mẽ.
-- [ ] `[QG1-CRIT-3]` Bảng so sánh phương án đánh giá ít nhất 2 lăng kính với lý do lựa chọn rõ ràng.
-- [ ] `[QG1-CRIT-4]` Phân định rõ In-Scope và Out-of-Scope bằng Lưỡi dao Biên tập (Editorial Razor).
-- [ ] `[QG1-CRIT-5]` Tuân thủ sứ mệnh ngách, các lằn ranh đỏ `[RED-01]`..`[RED-07]` và ranh giới `[SCOPE-MAIN]`, `[SCOPE-PRE]`.
+- [ ] `[QG1-CRIT-1]` All 7 screening questions answered convincingly without empty fields.
+- [ ] `[QG1-CRIT-2]` Central Question and Central Paradox create sharp cognitive contradiction.
+- [ ] `[QG1-CRIT-3]` Trade-off table evaluates at least 2 distinct angles with clear rationale for selection.
+- [ ] `[QG1-CRIT-4]` In-Scope and Out-of-Scope boundaries separated decisively using the Editorial Razor.
+- [ ] `[QG1-CRIT-5]` Full compliance with niche rules, red lines `[RED-01]`..`[RED-07]`, and scope boundaries `[SCOPE-MAIN]`, `[SCOPE-PRE]`.

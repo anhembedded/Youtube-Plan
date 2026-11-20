@@ -59,8 +59,8 @@
 ## 3. Rà soát Khớp nối Cổng QG-4 (Evaluation Matrix)
 
 <!-- REQUIRED: EVALUATION_CHECKLIST -->
-- [ ] `[QG4-CRIT-1]` Bản đồ phân đoạn (Sequence Map) phân bổ thời lượng logic, khớp thời lượng mục tiêu.
-- [ ] `[QG4-CRIT-2]` Bảng phân tích nhịp (Beat Sheet) có đủ: Mã beat, Phân đoạn, Thời lượng, Diễn tiến, Chức năng tâm lý, Mã bằng chứng.
-- [ ] `[QG4-CRIT-3]` 100% dữ kiện sử dụng trong các beat đều truy vết được về mã `F-n`, `I-n`, `H-n` trong Sổ bằng chứng (`02_SOURCE_DOSSIER.md`).
-- [ ] `[QG4-CRIT-4]` Không có hai beat liên tiếp nào lặp lại chức năng tâm lý một cách đơn điệu mà không có sự tiến triển kịch tính.
-- [ ] `[QG4-CRIT-5]` Hồ sơ nhân vật liên quan tuân thủ `[HUM-SCHEMA]`; tài liệu tuyệt đối không chứa câu văn thoại kịch bản hoàn chỉnh.
+- [ ] `[QG4-CRIT-1]` Sequence Map partitions the total target runtime into narrative blocks; a shape other than the default is justified in the file.
+- [ ] `[QG4-CRIT-2]` Beat Sheet defines: Beat ID, Sequence, Duration, Core Action, Psychological Function, Evidence Codes.
+- [ ] `[QG4-CRIT-3]` 100% of historical facts in beats trace back to valid codes in `02_SOURCE_DOSSIER.md`.
+- [ ] `[QG4-CRIT-5]` File contains zero full voice-over prose lines; structural separation preserved.
+- [ ] `[QG4-CRIT-6]` At least two genuinely different structures shown with the recommended one marked, and the difference from the last two videos stated.

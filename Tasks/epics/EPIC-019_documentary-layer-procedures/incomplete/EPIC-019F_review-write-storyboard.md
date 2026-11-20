@@ -1,12 +1,12 @@
 # EPIC-019F — Rà soát kỹ năng tầng 6 `write-storyboard` và Owner duyệt
 
-**Status:** 🔵 Backlog
+**Status:** 🟡 In progress
 **Source:** Owner, chat 2026-11-20: *"Mình có 8 tầng đúng ko, tui muốn mỗi tầng có 1 kỹ năng"* (dịch: có 8 tầng đúng không, tôi muốn mỗi tầng một kỹ năng), *"produce-video sẽ ko còn nữa"* (dịch: `produce-video` sẽ không còn), *"tui sẽ review từ kỹ năng rồi mới qua kỹ năng khác"* (dịch: tôi xem từng kỹ năng, xong mới qua kỹ năng khác).
 **Risk:** 🟡 — kỹ năng đã dùng thật; sửa có thể làm hỏng đường dẫn mà tài liệu khác đang gọi
 **Size:** M — một kỹ năng, một lượt duyệt
 **Epic:** [EPIC-019](../README.md)
 **Gate:** Implement
-**Depends on:** [EPIC-019E](EPIC-019E_write-script.md) đã xong và Owner đã duyệt kỹ năng của nó
+**Depends on:** [EPIC-019E](../completed/EPIC-019E_write-script.md) đã xong và Owner đã duyệt kỹ năng của nó
 
 ---
 
@@ -47,4 +47,4 @@ Làm theo `create-skill` §3 đến §6 (khuôn `.agents/templates/skill.md`): n
 Tiêu chí 1 đến 4: Not done.
 
 ## Resume
-Chưa bắt đầu. Chờ EPIC-019E xong và Owner duyệt.
+Mới bắt đầu (2026-11-20). Việc: dời `storyboard_html.py`, kiểm bước Inventory và các đường dẫn, thêm script đối chiếu mã `SFX-nn`, `BGM-nn`, `FX-nn`, ghi vào Notes, trình Owner duyệt.

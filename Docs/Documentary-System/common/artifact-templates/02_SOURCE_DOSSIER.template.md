@@ -58,8 +58,8 @@
 ## 4. Rà soát Khớp nối Cổng QG-2 (Evaluation Matrix)
 
 <!-- REQUIRED: QG2_EVALUATION_CHECKLIST -->
-- [ ] `[QG2-CRIT-1]` 100% các tuyên bố dữ kiện được phân loại chuẩn xác vào `F-n`, `I-n`, `H-n`, `U-n`.
-- [ ] `[QG2-CRIT-2]` Mọi `F-n` đều trích dẫn cụ thể `SRC-xx` kèm số trang, số hồ sơ hoặc tài liệu đối chiếu.
-- [ ] `[QG2-CRIT-3]` Nguyên tắc Đóng băng Phân loại (Level Freezing) được thiết lập vững chắc; không có giả thuyết nào mạo danh sự thật.
-- [ ] `[QG2-CRIT-4]` Xử lý mâu thuẫn nguồn và tính bất định `[RED-01]` được ghi rõ, không ép buộc một kết luận duy nhất.
-- [ ] `[QG2-CRIT-5]` Tư liệu hình ảnh được phân loại T1–T6; loại trừ hoàn toàn `T7` `[RED-04]`; bảng quyền pháp lý minh bạch.
+- [ ] `[QG2-CRIT-1]` 100% of core factual claims classified into exactly one of `F-n`, `I-n`, `H-n`, `U-n`.
+- [ ] `[QG2-CRIT-2]` Every `F-n` cites a specific `SRC-xx` with page number, document identifier, or checkable excerpt.
+- [ ] `[QG2-CRIT-3]` No `I-n`, `H-n` or `U-n` is inflated into an `F-n` fact (Level Freezing enforced).
+- [ ] `[QG2-CRIT-4]` Source conflicts and historical uncertainties are recorded without arbitrary selection `[RED-01]`.
+- [ ] `[QG2-CRIT-5]` Visual assets mapped to T1–T6 classes; rights table transparently flags items requiring Owner approval `[RED-04]`.

@@ -2,6 +2,8 @@
 
 Thư mục mẫu dùng để khởi tạo một thư mục video mới theo chuẩn 3 quy trình × 8 tầng ([D-141](../../../../../Docs/Decisions/D-141_three-process-8-layer-documentary-system.md)).
 
+Các mẫu hồ sơ `01` đến `08`, `DECISIONS`, `Results`, `TRACKING` và `Publish-Pack` KHÔNG nằm ở đây: `init_video.py` lấy chúng từ `Docs/Documentary-System/common/artifact-templates/` (nguồn duy nhất, tránh hai bản lệch nhau). Thư mục này chỉ giữ khung thư mục rỗng (`assets/`, `clips/`, `produce/`, `storyboard/`...).
+
 ## 1. Ba khối mẫu thành phần:
 - `_root-files/`: Các tệp và thư mục dùng chung ở cấp đề tài (`01_EDITORIAL_DIRECTION`, `02_SOURCE_DOSSIER`, `TRACKING.md`, `DECISIONS.md`, `Results.md`, `assets/`, `owner-review/`, `proposals/`).
 - `_format-template/`: Các tệp mẫu ở cấp định dạng (được nhân bản thành `long/` và `short/`), bao gồm `03_DIRECTOR_BLUEPRINT`, `04_STORY_ARCHITECTURE`, `06_VISUAL_STORYBOARD`, `06b_AUDIO_DESIGN`, `07_REVIEW_REPORT`, `08_FINAL_QC` và thư mục `storyboard/`.
