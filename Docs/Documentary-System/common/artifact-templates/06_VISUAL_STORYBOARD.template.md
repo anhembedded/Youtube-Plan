@@ -1,45 +1,62 @@
 # 06 — Bảng Phân cảnh Thị giác (Visual Storyboard)
 
+<!-- SCHEMA: VISUAL_STORYBOARD_V2 -->
+<!-- REQUIRED: VIDEO_TITLE, VIDEO_SLUG, FORMAT, LANG_ROLE, NICHE_NAME, DATE, STATUS -->
 - **Video:** {{VIDEO_TITLE}} (`{{VIDEO_SLUG}}`)
-- **Định dạng:** {{FORMAT}} (Bản dài 16:9 / Bản ngắn 9:16)
-- **Ngôn ngữ nguồn (Source Language):** [Tiếng Anh / Tiếng Việt theo D-127]
+- **Định dạng:** {{FORMAT}} <!-- ENUM: "Bản dài 16:9", "Bản ngắn 9:16" -->
+- **Ngôn ngữ nguồn (Source Language):** {{LANG_ROLE}} <!-- ENUM: "Tiếng Anh", "Tiếng Việt" theo D-127 -->
 - **Ngách:** {{NICHE_NAME}}
-- **Ngày lập:** {{DATE}}
-- **Cổng chất lượng:** `QG-6` (sau khi hoàn thành sẽ chuyển sang Hội đồng 5 vai `QG-7` trước khi trình 🔴 **HUMAN GATE 2**)
-- **Trạng thái:** 🟡 Draft / 🟢 Pass (QG-6)
+- **Ngày lập:** {{DATE}} <!-- FORMAT: YYYY-MM-DD -->
+- **Cổng chất lượng:** `QG-6` (sau khi đạt sẽ chuyển sang Hội đồng 5 vai `QG-7` trước khi trình 🔴 **HUMAN GATE 2**)
+- **Trạng thái:** {{STATUS}} <!-- ENUM: "🟡 Draft", "🟢 Pass (QG-6)" -->
 
 ---
 
 ## 1. Nguyên tắc Thị giác Đạo diễn (Visual Directing Principles)
 
-1. **Không bóp cổ đạo diễn:** Đạo diễn toàn quyền thiết kế cú máy, ẩn dụ và bố cục tối ưu nhất; cột tư liệu nguồn cho phép ghi rõ là tư liệu có sẵn (`[Asset có sẵn: ...]`) hoặc yêu cầu quy chuẩn tư liệu cần săn lùng/sản xuất mới (`[Asset Spec mới: ...]`). Khâu sản xuất kỹ thuật chịu trách nhiệm hiện thực hóa.
+1. **Không hạn chế tư duy đạo diễn:** Đạo diễn toàn quyền thiết kế cú máy, ẩn dụ và bố cục tối ưu nhất; cột tư liệu nguồn cho phép ghi rõ là tư liệu có sẵn (`[Asset có sẵn: ...]`) hoặc yêu cầu quy chuẩn tư liệu cần săn lùng/sản xuất mới (`[Asset Spec mới: ...]`). Khâu sản xuất kỹ thuật chịu trách nhiệm hiện thực hóa.
 2. **Hình ảnh không đơn thuần minh họa lời kể:** Tuyệt đối tránh việc lời đọc nhắc đến chi tiết nào thì chỉ chiếu cứng chi tiết đó; hình ảnh phải mang tầng nghĩa bổ trợ độc lập (Contextual Counterpoint hoặc Visual Metaphor).
-3. **Cú máy & Nhịp dựng:** Không để một hình ảnh đứng yên quá 3-4 giây mà không có chuyển động máy (Pan, Tilt, Push-in) hoặc biến chuyển ánh sáng.
-4. **Vùng an toàn giao diện (Vertical Safe Zone):** Với định dạng 9:16 (Shorts / Reels), mọi điểm tập trung thị giác (Focal Point) và chữ đồ họa phải nằm trong vùng an toàn, cách mép trên 15% và cách mép dưới 20% (tránh vùng hiển thị tiêu đề và nút tương tác của nền tảng).
+3. **Cú máy & Nhịp dựng:** Không để một hình ảnh đứng yên quá 3–4 giây mà không có chuyển động máy (Pan, Tilt, Push-in) hoặc biến chuyển ánh sáng.
+4. **Phân loại Tính toàn vẹn Tư liệu (T1–T7) `[RED-04]`:**
+   - `[T1-ARCHIVE]`: Tư liệu lưu trữ gốc của đúng sự kiện/nhân vật.
+   - `[T2-ILLUSTRATIVE]`: Tư liệu lưu trữ cùng thời kỳ minh họa bối cảnh (phải có chú thích).
+   - `[T3-RESTORED]`: Tư liệu phục chế/tô màu/AI upscale (phải giữ tính chân thực, ghi rõ "Phục chế").
+   - `[T4-EXPLANATORY]`: Đồ họa, bản đồ, diễn giải dữ liệu lịch sử.
+   - `[T5-RECONSTRUCTION]`: Hoạt họa 2D/3D tái dựng cơ chế/đường đi tàu/máy bay.
+   - `[T6-CONTEMPORARY]`: Cảnh quay hiện trường ngày nay (phải chú thích "Hiện trường ngày nay").
+   - `[T7-AI-SYNTH-PROHIBITED]`: CẤM TUYỆT ĐỐI dùng AI tạo ảnh giả dạng ảnh tư liệu lịch sử.
+5. **Vùng an toàn giao diện (Vertical Safe Zone):** Với định dạng 9:16 (Shorts / Reels), mọi điểm tập trung thị giác (Focal Point) và chữ đồ họa phải nằm trong vùng an toàn, cách mép trên 15% và cách mép dưới 20% (tránh vùng hiển thị tiêu đề và nút tương tác của nền tảng).
 
 ---
 
 ## 2. Bảng Phân cảnh Chi tiết 10 Trường (Shot-by-Shot Table)
 
-| Shot # | Khớp Beat | Thời lượng | Cỡ cảnh & Cú máy | Mô tả Hình ảnh | Ẩn dụ Thị giác | Chuyển động (Camera Motion) | Tư liệu nguồn (`assets/images/` hoặc Spec mới) | Không khí Ánh sáng / Màu sắc | Chuyển cảnh & Safe Zone 9:16 |
+<!-- REQUIRED: SHOT_TABLE_10_FIELDS -->
+<!-- FIELD_SCHEMA: Shot_ID, Beat_Match, Duration_Window, Framing, Visual_Description, Visual_Metaphor, Camera_Motion, Asset_Source_And_Class, Lighting_Palette, Transition_And_SafeZone -->
+
+| Shot # | Khớp Beat | Thời lượng | Cỡ cảnh & Cú máy | Mô tả Hình ảnh | Ẩn dụ Thị giác | Chuyển động (Camera Motion) | Tư liệu nguồn & Phân loại (`T1`–`T6`) | Không khí Ánh sáng / Màu sắc | Chuyển cảnh & Safe Zone 9:16 |
 | :---: | :---: | :---: | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **S01** | B01 | 0:00 - 0:06 | Extreme Close-Up (ECU) | Đặc tả chi tiết tài liệu / nét mặt / hiện vật | Bí mật chôn giấu được đánh thức | Slow Push-in vào chi tiết cốt lõi | `../assets/images/IMG_01_detail.jpg` | Tương phản cao, ánh sáng hắt nghiêng | Cut trực diện (Safe Zone tâm giữa) |
-| **S02** | B01 | 0:06 - 0:15 | Medium Close-Up (MCU) | Toàn thể nhân vật hoặc chủ thể nổi bật | Sự cô độc giữa dòng biến cố | Slow Tilt góc nghiêng nhẹ | `[Asset Spec mới: Chân dung nhân vật 1964]` | Gam màu lạnh, bóng đổ sâu | Dissolve nhẹ 0.5s |
-| **S03** | B02 | 0:15 - 0:30 | Wide Shot (WS) | Bản đồ thực địa hoặc không gian đô thị/chiến trường | Quy mô toàn cục của sự kiện | Slow Pan ngang theo địa bàn | `../assets/images/IMG_03_map.jpg` | Màu xám tro hoài niệm | Cut theo nhịp trống |
-| **S04** | B02 | 0:30 - 0:45 | Close-Up (CU) | Văn bản giải mật hoặc trích lục hồ sơ gốc | Manh mối sự thật | Subtle Zoom out hé lộ con dấu | `../assets/images/IMG_04_archive.jpg` | Ánh sáng vàng tài liệu cũ | Giữ điểm nhìn 9:16 ở 1/3 trên |
+| **`S01`** | B01 | 0:00 - 0:06 | Extreme Close-Up (ECU) | Đặc tả góc bản đồ chiến dịch 1965 đã ố vàng, nét bút chì khoanh thung lũng | Bí mật lịch sử được đánh thức | Slow Push-in vào tọa độ trung tâm | `../assets/images/IMG_01_map_1965.jpg` `[T1-ARCHIVE]` | Ánh sáng vàng ấm, bụi giấy bay khẽ | Cut trực diện (Safe Zone tâm giữa) |
+| **`S02`** | B01 | 0:06 - 0:15 | Medium Close-Up (MCU) | Trực thăng UH-1 Huey bay sát ngọn cây nhiệt đới | Cỗ máy chiến tranh hiện đại thâm nhập tự nhiên | Slow Tilt theo hướng trực thăng lướt qua | `../assets/images/IMG_02_huey_flight.jpg` `[T1-ARCHIVE]` | Gam màu xanh rêu - đất bazan gắt | Dissolve nhẹ 0.5s |
+| **`S03`** | B02 | 0:15 - 0:30 | Wide Shot (WS) | Bản đồ đồ họa 3D thung lũng Ia Drang và dãy Chu Pông sừng sững | Cái bẫy địa hình cô lập | Slow Pan ngang theo hướng bãi đáp X-Ray | `[Asset Spec mới: Bản đồ địa hình 3D Ia Drang]` `[T4-EXPLANATORY]` | Gam màu xám tro lạnh, tương phản cao | Cut theo nhịp trống |
+| **`S04`** | B02 | 0:30 - 0:45 | Close-Up (CU) | Chân dung đối chiếu hai vị chỉ huy thời điểm năm 1965 | Cuộc đấu trí chiến lược | Subtle Zoom out mở rộng khung nhìn | `../assets/images/IMG_04_commanders.jpg` `[T1-ARCHIVE]` | Đen trắng nguyên bản, ánh sáng phân cực | Giữ điểm nhìn 9:16 ở 1/3 trên |
 
 ---
 
 ## 3. Bản vẽ Phác thảo Phân cảnh (Storyboard Sketches / Mockups)
 
+<!-- REQUIRED: SKETCH_FILES_LIST -->
 Các khung hình mẫu, sơ đồ đồ họa dữ liệu hoặc bố cục thị giác quan trọng được lưu tại thư mục: `storyboard/`
-- `storyboard/shot_01_composition.png`
-- `storyboard/shot_03_map_graphic.png`
+- `storyboard/shot_01_map_composition.png`
+- `storyboard/shot_03_3d_terrain_map.png`
 
 ---
 
-## 4. Kiểm tra Trước cổng QG-6 (Pre-Gate Checklist)
-- [ ] Bảng phân cảnh điền đủ 10 trường thông tin cho 100% các shot.
-- [ ] Mọi shot đều có chuyển động hoặc biến đổi ánh sáng; không có shot nào đứng yên quá 4 giây.
-- [ ] Với bản ngắn 9:16: Đã kiểm tra điểm nhìn thị giác không bị nút Like, Comment che khuất.
-- [ ] Sẵn sàng chuyển giao sang Tầng 7 để Hội đồng 5 vai thẩm tra phản biện trước khi trình Owner duyệt `HG-2`.
+## 4. Kiểm tra Trước cổng QG-6 (Evaluation Matrix)
+
+<!-- REQUIRED: STORYBOARD_EVALUATION_CHECKLIST -->
+- [ ] `[QG6-CRIT-1]` Bảng phân cảnh điền đủ 10 trường thông tin cho 100% các shot mà không có trường trống.
+- [ ] `[QG6-CRIT-2]` 100% tư liệu hình ảnh được phân loại vào các nhóm T1–T6; tuyệt đối không vi phạm `[RED-04]` (`T7`).
+- [ ] `[QG6-CRIT-3]` Không có hình ảnh nào đứng yên quá 4.0 giây mà không có chuyển động máy hoặc biến đổi ánh sáng.
+- [ ] `[QG6-CRIT-4]` Với bản ngắn 9:16: Đã kiểm tra điểm nhìn thị giác và chữ không bị nút Like, Comment che khuất.
+- [ ] `[QG6-CRIT-5]` Sẵn sàng chuyển giao sang Tầng 7 để Hội đồng 5 vai thẩm tra phản biện trước khi trình Owner duyệt `HG-2`.

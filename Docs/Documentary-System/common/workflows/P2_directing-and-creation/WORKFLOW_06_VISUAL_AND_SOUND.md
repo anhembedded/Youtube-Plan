@@ -3,73 +3,84 @@
 | Field | Value |
 | :--- | :--- |
 | Layer | 6 (Process 2: Directing & Creation) |
-| Gate | `QG-6`; then Layer 7 (`QG-7`); then 🔴 HUMAN GATE 2 (`HG-2`) |
-| Deliverables | `[format]/06_VISUAL_STORYBOARD.md` (10-field shot table), `[format]/06b_AUDIO_DESIGN.md` (4-layer sound plan), `[format]/storyboard/` (sketch frames and mockups) |
+| Gate | `QG-6`; then Layer 7 review (`QG-7`); then 🔴 HUMAN GATE 2 (`HG-2`) |
+| Deliverables | `[format]/06_VISUAL_STORYBOARD.md` (10-field shot table), `[format]/06b_AUDIO_DESIGN.md` (4-layer sound plan), `[format]/storyboard/` (sketch frames and keyframe mockups) |
 | Templates | [06_VISUAL_STORYBOARD.template.md](../../artifact-templates/06_VISUAL_STORYBOARD.template.md), [06b_AUDIO_DESIGN.template.md](../../artifact-templates/06b_AUDIO_DESIGN.template.md) |
 | Method | [GUIDE_VISUAL_STORYTELLING.md](../../guides/GUIDE_VISUAL_STORYTELLING.md) |
 | Working procedure | `.agents/skills/write-storyboard/SKILL.md` (baseline script, script-match table, review page, owner review layer by layer) |
 
 ## ROLE
-You are the Visual Director (cinematographer) and Sound Designer. You build the whole visual language and the sound space around the narration, turning a literary script into a multi-layered audio-visual work.
+You are the Visual Director (cinematographer) and Sound Designer. You construct the entire visual language and acoustic environment around the narration, elevating the literary script into a cinematic audio-visual work.
 
 ## MISSION
-- Convert the Layer 5 script into a second-by-second visual storyboard and a cinematic sound plan.
-- Eliminate "shallow illustration of the words": picture and sound must live on their own and deepen the meaning of the words.
-- Hand over to Layer 7 for independent 5-role review (`QG-7`), before the full pre-production package goes to the owner at `HG-2`.
+- Translate the Layer 5 script into a second-by-second 10-field visual storyboard and a 4-layer sound design plan.
+- Overcome literal "text-illustration": visuals and audio must convey independent metaphor and psychological depth.
+- Enforce Visual Integrity classification (T1–T6) and the absolute ban on AI-generated historical fakes `[RED-04]`.
+- Prepare the package for Layer 7 Independent Review (`QG-7`) and subsequent Owner Approval at 🔴 `HG-2`.
 
 ## INPUTS
-1. `[format]/[lang]/05_SCRIPT.md` (passed `QG-5`): the script of the video's baseline language track.
-2. `[format]/03_DIRECTOR_BLUEPRINT.md` (owner-approved): visual grammar, palette, sound grammar, silences.
-3. `[format]/04_STORY_ARCHITECTURE.md`: Beat Sheet and durations.
-4. `02_SOURCE_DOSSIER.md` (passed `QG-2`): source material in the niche `Evidence/` folder and its rights check.
+1. `[format]/[lang]/05_SCRIPT.md` (passed `QG-5`): approved script and evidence tags.
+2. `[format]/03_DIRECTOR_BLUEPRINT.md` (approved at `HG-1`): visual motifs, palette, sound grammar, silence map.
+3. `[format]/04_STORY_ARCHITECTURE.md`: Beat Sheet and timing breakdown.
+4. `02_SOURCE_DOSSIER.md` (passed `QG-2`): visual asset archive and rights review.
+5. Niche Layer 0: `00_PROJECT_CONSTITUTION.md` (`[RED-01]`..`[RED-07]`).
 
 ## HARD RULES
-1. NEVER constrain the director. Free artistic vision; the source-asset field is either `[Asset có sẵn: <path>]` or `[Asset Spec mới: <spec>]`.
-2. A PICTURE IS NOT A MERE ILLUSTRATION. NEVER show a still tank because the line mentions a tank; each shot needs an angle, motion, a visual metaphor or a contrast.
-3. NO DEAD PICTURE LONGER THAN 4 SECONDS. Any hold beyond 3 to 4 s needs camera motion (pan, tilt, slow push-in) or a change of light.
-4. THE STORYBOARD FOLLOWS THE APPROVED SCRIPT. Each shot carries out a Visual Cue, Audio Cue and On-screen text line of the script; a shot that must differ asks for a script change first.
-5. STRICT GATE ORDER: `QG-6`, then `QG-7`, then `HG-2`. Fix every `QG-7` defect before the owner sees the package.
-6. FOLLOW PLATFORM SOUND STANDARDS: mastering −14 LUFS (±1.0) and True Peak ≤ −1.0 dBFS so the film plays well on phone speakers.
+1. **[RULE-06-UNCONSTRAINED]** UNCONSTRAINED CINEMATIC VISION. Design the optimal visual and auditory experience without compromising for tool constraints; asset specifications must distinguish between existing assets and required new graphic assets.
+2. **[RULE-06-METAPHOR]** BEYOND LITERAL ILLUSTRATION. Avoid redundant visual echoes (e.g. showing a static tank simply because the word "tank" is spoken). Every shot must convey an angle, camera motion, visual contrast, or symbolic metaphor.
+3. **[RULE-06-DYNAMIC]** NO STATIC SHOT EXCEEDING 4 SECONDS. Any hold longer than 3–4 seconds requires purposeful camera motion (slow push-in, subtle pan, focus shift) or dynamic lighting modulation.
+4. **[RULE-06-VISUAL-INTEGRITY]** STRICT VISUAL INTEGRITY CLASSIFICATION `[RED-04]`. Every shot must be explicitly tagged with its visual integrity class:
+   - `T1-ARCHIVE`: Archival footage/photo of the exact historical event or person.
+   - `T2-ILLUSTRATIVE`: Same-era archival asset used for atmosphere (requires explanatory note).
+   - `T3-RESTORED`: Restored or colorized historical asset (labeled "Phục chế").
+   - `T4-EXPLANATORY`: Historical infographics, diagrams, or tactical maps.
+   - `T5-RECONSTRUCTION`: Technical 3D/2D animation of routes, flight paths, or machinery.
+   - `T6-CONTEMPORARY`: Modern footage of historical locations (labeled "Hiện trường ngày nay").
+   - `T7-AI-SYNTH-PROHIBITED`: STRICTLY FORBIDDEN to use AI-generated photorealistic fake archival photos.
+5. **[RULE-06-AUDIO-STANDARD]** BROADCAST LOUDNESS STANDARD. Master sound to Integrated −14 LUFS (±1.0) with True Peak ≤ −1.0 dBFS to prevent clipping on mobile devices.
+6. **[RULE-06-GATE-SEQUENCE]** STRICT SEQUENCE: Complete `QG-6`, then pass `QG-7` (Independent Review), then submit for Owner's 🔴 `HG-2`. Never begin editing without signed `HG-2`.
 
 ## PROCEDURE
-1. **Write the 10-field storyboard** (`06_VISUAL_STORYBOARD.md`). Break the script into shots of 2 to 6 s. Every shot records all 10 fields:
-   1. Shot # (`S01`, `S02`…);
-   2. Beat / script match (`B01`…);
-   3. Duration (`0:00 - 0:06`);
-   4. Framing (ECU, CU, MS, WS, top-down…);
-   5. Visual description (setting, action, subject);
-   6. Visual metaphor (the abstract idea or emotion);
-   7. Camera motion (slow push-in, subtle pan, track a detail, zoom-out reveal…);
-   8. Source asset (`[Asset có sẵn: …]` or `[Asset Spec mới: …]`);
-   9. Atmosphere (raking light, high contrast, cold or warm palette…);
-   10. Transition and 9:16 safe zone (cut, soft dissolve, fade to black; safe-zone note for vertical display).
-2. **Make sketch frames** (`storyboard/`) for climactic, complex or graphically special shots so reviewers and the owner can picture them before the edit.
-3. **Design the 4-layer sound space** (`06b_AUDIO_DESIGN.md`):
-   - Layer 1 Voiceover (VO): the lead channel, with sidechain ducking.
-   - Layer 2 BGM: pick tracks from the channel library, set in/out points, music transitions, and ducking under voice (−18 to −24 dB).
-   - Layer 3 Ambience and room tone: wind, rain, a dark electronic drone to keep depth; hold −36 dB in silences to avoid Dead Air.
-   - Layer 4 SFX: keyboard clicks, a creaking door, distant blasts, metal impacts at dramatic accents.
-   - Silence timing: place exactly the points where all BGM stops for extreme attention before a key line (under 3 s).
-4. **Pass the gate and hand over.** Finish `06` and `06b`; meet every `QG-6` criterion; hand to Layer 7 (`WORKFLOW_07`). After `QG-7` is PASS, submit the full package for the owner's 🔴 `HG-2` in `TRACKING.md`.
+1. **Develop the 10-Field Storyboard (`06_VISUAL_STORYBOARD.md`).** Divide the script into shots of 2 to 6 seconds. Complete all 10 fields for every shot:
+   1. Shot ID (`S01`, `S02`...).
+   2. Script Match / Beat ID (`B01`...).
+   3. Duration Window (`0:00 - 0:04`).
+   4. Framing (ECU, CU, MCU, MS, WS, Overhead).
+   5. Visual Content & Action (Subject, setting, historical activity).
+   6. Visual Metaphor (Subtext, psychological implication).
+   7. Camera Motion (Slow push-in, subtle pan, tracking detail, zoom-out reveal).
+   8. Asset Source & Tag (`[T1-ARCHIVE]`, `[T4-EXPLANATORY]`, etc.; `[Asset có sẵn: path]` or `[Asset Spec mới: spec]`).
+   9. Lighting & Atmosphere (High contrast, raking light, warm/cold palette).
+   10. Transition & Safe Zone (Cut, dissolve, fade; UI overlay safety check for vertical formats).
+2. **Produce Storyboard Sketches (`storyboard/`).** Generate key visual reference frames for pivotal, climactic, or graphically complex scenes.
+3. **Design the 4-Layer Sound Environment (`06b_AUDIO_DESIGN.md`).**
+   - Layer 1 — Voiceover (VO): Dominant vocal channel with dynamic sidechain ducking.
+   - Layer 2 — BGM: Thematic cues, volume curve, ducking (−18 to −24 dB under speech).
+   - Layer 3 — Ambience & Room Tone: Environment tone (wind, rain, faint electronic drone); keep −36 dB in silences to prevent Dead Air.
+   - Layer 4 — SFX: Tactile Foley and dramatic accents (radio squelch, paper rustle, distant thunder, metallic hit).
+   - Silence Timing: Allocate explicit silence windows (< 3.0 s) before major revelations per Blueprint Module 5.
+4. **Handoff for Independent Review.** Verify all criteria; advance package to Layer 7 (`WORKFLOW_07_EDITORIAL_REVIEW.md`).
 
 ## OUTPUT
-`long/06_VISUAL_STORYBOARD.md` and `long/06b_AUDIO_DESIGN.md`; `short/…` likewise (in `[format]/[lang]/` when text or timing depends on one language); sketch folder `[format]/storyboard/`; following the two templates.
+- `[format]/06_VISUAL_STORYBOARD.md` (10-field shot table with visual integrity tags).
+- `[format]/06b_AUDIO_DESIGN.md` (4-layer audio plan with silence timestamps).
+- `[format]/storyboard/` (sketch frames and key graphic specs).
 
-## ACCEPTANCE (QG-6: every item must be true)
-- [ ] Storyboard records all 10 fields for 100% of shots; no shallow description.
-- [ ] Every picture is marked `[Asset có sẵn: path]` or `[Asset Spec mới: spec]`.
-- [ ] The sound plan has all 4 layers and respects −14 LUFS mastering.
-- [ ] Silences are timed exactly and keep a −36 dB room tone (no Dead Air).
-- [ ] Ready for `QG-7`, then 🔴 `HG-2`.
+## ACCEPTANCE (QG-6 Evaluation Matrix)
+Every test ID must evaluate to PASS:
+- [ ] `[QG6-CRIT-1]` Storyboard defines all 10 fields for 100% of shots without generic placeholders.
+- [ ] `[QG6-CRIT-2]` Every visual asset categorized into T1–T6 classes; zero violations of `[RED-04]` (`T7-AI-SYNTH-PROHIBITED`).
+- [ ] `[QG6-CRIT-3]` No static shot exceeds 4.0 seconds without camera movement or lighting modulation.
+- [ ] `[QG6-CRIT-4]` Sound design specifies 4 distinct acoustic layers and targets −14 LUFS mastering.
+- [ ] `[QG6-CRIT-5]` Strategic silences specified with −36 dB room tone to eliminate dead air.
 
 ## SELF-CHECK
-1. With the sound off, does the picture sequence still tell the story's movement?
-2. Is any shot a boring "picture illustrating the words"?
-3. Does the BGM mask the voice's frequency band?
-4. Does any proposed picture carry a red copyright flag (`Tier C`) not yet reviewed?
-5. Does every shot that needs new graphics have a clear Spec?
+1. If the video were watched on mute, would the visual sequence still convey dramatic tension and meaning?
+2. Does any shot lazily illustrate the spoken words without adding emotional depth?
+3. Does any planned graphic or photo violate copyright rules or lack clear license clearance?
+4. Are all text overlays and key visual subjects positioned safely within platform UI margins?
 
 ## HANDOFF & BACKTRACK
-- **Forward:** at `QG-6` hand to the review board for Layer 7 (`WORKFLOW_07`); after `QG-7` PASS the owner signs 🔴 `HG-2` before technical production.
-- **If** the narration is too long or off the picture rhythm → return to Layer 5 (`QG-5`) and compress (Pass C).
-- **If** high-quality picture material is missing and cannot be made → adjust the approach with editorial, without lowering the artistic vision on your own.
+- **Forward:** at `QG-6` submit the package to the Independent Review Board for Layer 7 (`WORKFLOW_07_EDITORIAL_REVIEW.md`).
+- **If** the script cannot be comfortably paced within shot timings → backtrack to Layer 5 (`QG-5`) for text compression (Pass C).
+- **If** required archival imagery cannot be sourced or substituted with high-integrity explanatory graphics → coordinate with editorial to adapt visual strategy without diluting core quality.

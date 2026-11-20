@@ -1,18 +1,39 @@
 # 01 — Định hướng Biên tập (Editorial Direction)
 
+<!-- SCHEMA: EDITORIAL_DIRECTION_V2 -->
+<!-- REQUIRED: VIDEO_TITLE, VIDEO_SLUG, NICHE_NAME, DATE, STATUS -->
 - **Video:** {{VIDEO_TITLE}} (`{{VIDEO_SLUG}}`)
 - **Ngách:** {{NICHE_NAME}}
-- **Ngày lập:** {{DATE}}
+- **Ngày lập:** {{DATE}} <!-- FORMAT: YYYY-MM-DD -->
 - **Cổng chất lượng:** `QG-1`
-- **Trạng thái:** 🟡 Draft / 🟢 Pass (QG-1)
+- **Trạng thái:** {{STATUS}} <!-- ENUM: "🟡 Draft", "🟢 Pass (QG-1)" -->
 
 ---
 
-## 1. Câu hỏi Trọng tâm & Nghịch lý Dẫn chuyện (Central Thesis & Paradox)
+## 1. Bảy Câu hỏi Sàng lọc Chủ đề (Screening Questions)
+
+<!-- REQUIRED: SEVEN_SCREENING_QUESTIONS -->
+1. **Điểm neo cụ thể (Concrete Anchor):** [Hiện vật, nhân vật, tài liệu hay thời khắc lịch sử cụ thể nào neo giữ chủ đề?]
+2. **Nghịch lý trung tâm (Central Paradox):** [Điều gì thoạt nhìn có vẻ vô lý, mâu thuẫn hoặc thách thức định kiến của người xem?]
+3. **Câu hỏi cốt lõi (Central Question):** [Câu hỏi duy nhất mà cả tập phim kiên trì theo đuổi và tìm kiếm lời giải?]
+4. **Khả thi về chứng cứ (Evidence Feasibility):** [Đã xác định đủ nguồn sơ cấp/thứ cấp đáng tin cậy và nguồn ảnh lưu trữ hợp lệ chưa?]
+5. **Tính liên đới khán giả (Audience Relevance & Stakes):** [Tại sao khán giả hôm nay phải quan tâm; điều gì ngăn họ vuốt qua?]
+6. **Thông điệp đọng lại (Takeaway Insight):** [Nhận thức mới nào về con người và thời đại còn lại sau khi giải mã nghịch lý?]
+7. **Ranh giới phân kỳ (Scope Boundaries):** [Xác định rõ phạm vi theo `[SCOPE-MAIN]` 1955–1975 hay tiền đề `[SCOPE-PRE]`?]
+
+---
+
+## 2. Câu hỏi Trọng tâm & Nghịch lý Dẫn chuyện (Central Thesis & Paradox)
+
+<!-- REQUIRED: CENTRAL_THESIS -->
 - **Câu hỏi cốt lõi (Central Question):** [Câu hỏi mà cả tập phim đi tìm câu trả lời là gì?]
 - **Nghịch lý hoặc Mâu thuẫn trung tâm (Central Paradox):** [Điều gì thoạt nhìn có vẻ vô lý hoặc gây tò mò mãnh liệt cho người xem?]
 
-## 2. Góc nhìn Biên tập & So sánh Phương án Tiếp cận (Editorial Angles & Trade-offs)
+---
+
+## 3. Góc nhìn Biên tập & So sánh Phương án Tiếp cận (Editorial Angles & Trade-offs)
+
+<!-- REQUIRED: ANGLE_COMPARISON_TABLE -->
 - **Góc tiếp cận độc đáo:** [Chúng ta kể câu chuyện này qua lăng kính nào? Khác gì với các tài liệu hoặc video phổ thông trên mạng?]
 - **Thông điệp đọng lại (Takeaway Insight):** [Sau khi xem xong, khán giả vỡ òa nhận ra điều gì về con người, lịch sử hoặc thời đại?]
 
@@ -21,13 +42,33 @@
 | Phương án tiếp cận | Lăng kính khai thác chính | Ưu điểm (Pros) | Nhược điểm & Rủi ro (Cons / Risks) | Quyết định & Lý do lựa chọn |
 | :--- | :--- | :--- | :--- | :--- |
 | **Phương án A** | [Mô tả lăng kính A, ví dụ: Biên niên sử toàn cảnh] | [Ưu điểm về độ bao quát...] | [Rủi ro lan man, thiếu điểm nhấn...] | ⚪ Loại bỏ |
-| **Phương án B** (Chọn) | [Mô tả lăng kính B, ví dụ: Mổ xẻ vi mô một hiện vật] | [Tập trung cao, giàu cảm xúc, tạo nghịch lý sắc bén...] | [Đòi hỏi tư liệu gốc độ phân giải cao...] | 🟢 **Được chọn:** [Lý do chọn vượt trội] |
+| **Phương án B** (Chọn) | [Mô tả lăng kính B, ví dụ: Mổ xẻ vi mô một hiện vật/quyết định] | [Tập trung cao, giàu cảm xúc, tạo nghịch lý sắc bén...] | [Đòi hỏi tư liệu gốc độ phân giải cao...] | 🟢 **Được chọn:** [Lý do chọn vượt trội] |
 | **Phương án C** (Dự phòng) | [Mô tả lăng kính C, ví dụ: Lăng kính tâm lý nhân chứng] | [Kịch tính hóa cao...] | [Thiếu bằng chứng thứ cấp kiểm chứng chéo...] | ⚪ Dự phòng |
 
-## 3. Khán giả Mục tiêu & Kỳ vọng (Target Audience & Stakes)
+---
+
+## 4. Khán giả Mục tiêu & Kỳ vọng (Target Audience & Stakes)
+
+<!-- REQUIRED: TARGET_AUDIENCE -->
 - **Đối tượng khán giả:** [Nhóm người xem nào sẽ quan tâm nhất?]
 - **Điều gì giữ chân họ (Stakes):** [Tại sao khán giả phải quan tâm đến chủ đề này ngay hôm nay?]
 
-## 4. Biên giới Nội dung (Scope Boundaries)
-- **Tập trung vào:** [Những khía cạnh trọng tâm bắt buộc phải đào sâu]
-- **Loại trừ (Out of Scope):** [Những chi tiết lan man, vụn vặt không đưa vào để giữ sự tập trung]
+---
+
+## 5. Biên giới Nội dung (Scope Boundaries & Editorial Razor)
+
+<!-- REQUIRED: SCOPE_BOUNDARIES -->
+<!-- RULE: Tuân thủ nghiêm ngặt [SCOPE-MAIN] (1955-1975). Tiền đề lịch sử [SCOPE-PRE] chỉ khai thác khi là cội nguồn trực tiếp. -->
+- **Tập trung vào (In-Scope):** [3 đến 5 khía cạnh trọng tâm bắt buộc phải đào sâu để trả lời câu hỏi cốt lõi]
+- **Loại trừ (Out of Scope):** [Những chi tiết lan man, tuyến nhân vật phụ cắt gọt bằng Lưỡi dao Biên tập]
+
+---
+
+## 6. Rà soát Khớp nối Cổng QG-1 (Evaluation Matrix)
+
+<!-- REQUIRED: QG1_EVALUATION_CHECKLIST -->
+- [ ] `[QG1-CRIT-1]` Trả lời thuyết phục đủ 7 câu hỏi sàng lọc chủ đề; không có trường trống.
+- [ ] `[QG1-CRIT-2]` Câu hỏi cốt lõi và Nghịch lý trung tâm sắc bén, tạo mâu thuẫn nhận thức mạnh mẽ.
+- [ ] `[QG1-CRIT-3]` Bảng so sánh phương án đánh giá ít nhất 2 lăng kính với lý do lựa chọn rõ ràng.
+- [ ] `[QG1-CRIT-4]` Phân định rõ In-Scope và Out-of-Scope bằng Lưỡi dao Biên tập (Editorial Razor).
+- [ ] `[QG1-CRIT-5]` Tuân thủ sứ mệnh ngách, các lằn ranh đỏ `[RED-01]`..`[RED-07]` và ranh giới `[SCOPE-MAIN]`, `[SCOPE-PRE]`.

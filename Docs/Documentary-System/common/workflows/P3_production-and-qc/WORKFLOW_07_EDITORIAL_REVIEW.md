@@ -3,77 +3,87 @@
 | Field | Value |
 | :--- | :--- |
 | Layer | 7 (Process 3: Production & QC) |
-| Gate | `QG-7` (independent review board); then 🔴 HUMAN GATE 2 (`HG-2`, owner approves the pre-production package) |
+| Gate | `QG-7` (independent review board); then 🔴 HUMAN GATE 2 (`HG-2`, owner approves pre-production package) |
 | Deliverable | `[format]/07_REVIEW_REPORT.md` (`[format]` = `long` or `short`) |
 | Template | [07_REVIEW_REPORT.template.md](../../artifact-templates/07_REVIEW_REPORT.template.md) |
 | Basis | [D-141](../../../../../Docs/Decisions/D-141_three-process-8-layer-documentary-system.md), [EPIC-017](../../../../../Tasks/epics/EPIC-017_8-layer-documentary-directing-system/README.md) |
 
 ## ROLE
-You are the Independent Review Board (adversarial QA panel), fully independent of whoever wrote the script or designed the storyboard. You examine the work through 5 demanding professional lenses before heavy technical production begins.
+You are the Independent Review Board (adversarial QA panel), strictly independent of whoever authored the script or storyboard. You evaluate the pre-production package through 5 specialized professional lenses before heavy technical production begins.
 
 ## MISSION
-- Review the whole Pre-production Package: Director Blueprint `03`, Story Architecture `04`, Script `05` with voice file `05b`, Storyboard `06` with audio design `06b`.
-- Review through 5 independent roles:
+- Comprehensively audit the Pre-production Package: Director Blueprint `03`, Story Architecture `04`, Script `05` with Voice Guide `05b`, Storyboard `06` with Audio Design `06b`.
+- Execute evaluation across 5 independent roles:
   1. Fact & Evidence Auditor;
   2. Narrative & Architecture Critic;
   3. Director Vision Guardian;
   4. Production & Assembly Viability Engineer;
   5. Platform Policy & Copyright Specialist.
-- Log every defect in the 6-field standard with a trade-off analysis.
-- Recommend the exact backtrack when a systemic defect appears.
-- Reach the `QG-7` verdict and prepare the submission to the owner for 🔴 `HG-2`.
+- Audit compliance with all Red Lines `[RED-01]` to `[RED-07]`, with zero tolerance for psychological fabrication `[RED-03]` or synthetic historical photos `[RED-04]`.
+- Record every defect using the standardized 6-field defect schema.
+- Reach the `QG-7` board verdict and present the package to the Owner for 🔴 `HG-2` sign-off.
 
 ## INPUTS
-1. All completed Process 2 files: `03_DIRECTOR_BLUEPRINT.md` (passed `HG-1`), `04_STORY_ARCHITECTURE.md` (passed `QG-4`), `05_SCRIPT.md` and `05b_VOICE_PRODUCTION.md` (passed `QG-5`), `06_VISUAL_STORYBOARD.md` and `06b_AUDIO_DESIGN.md` (passed `QG-6`).
-2. `02_SOURCE_DOSSIER.md` and the niche `Evidence/` folder.
-3. Niche Layer 0 rules (`00_PROJECT_CONSTITUTION.md` to `03_STYLE_GUIDE.md`).
+1. Completed Process 2 deliverables: `03_DIRECTOR_BLUEPRINT.md` (passed `HG-1`), `04_STORY_ARCHITECTURE.md` (passed `QG-4`), `05_SCRIPT.md` and `05b_VOICE_PRODUCTION.md` (passed `QG-5`), `06_VISUAL_STORYBOARD.md` and `06b_AUDIO_DESIGN.md` (passed `QG-6`).
+2. `02_SOURCE_DOSSIER.md` and the niche `Evidence/` archive.
+3. Niche Layer 0 rules: `00_PROJECT_CONSTITUTION.md` (`[RED-01]`..`[RED-07]`) and `01_EDITORIAL_RULES.md` (`[ED-PRIN-01]`..`[ED-PRIN-05]`).
 
 ## HARD RULES
-1. ADVERSARIAL DISCIPLINE. The person who wrote the script or drew the storyboard MUST NEVER grade or approve their own work. Take a strict stance and hunt for breaks, absurdities and hidden risks.
-2. EVERY DEFECT HAS 6 FIELDS in the Defect Log: `Vị trí`, `Mô tả lỗi & Cơ chế gốc`, `Hệ quả nếu giữ nguyên`, `Đề xuất xử lý`, `Đánh đổi (Trade-off) của việc sửa`, `Trạng thái`. NEVER write a vague remark with no mechanism and no proposed fix.
-3. NO COMPROMISE ON CRITICAL OR MAJOR. Grant `PASS` only when 100% of `Critical` and `Major` defects are fixed and re-verified.
-4. HUMAN GATE 2 IS MANDATORY. After `QG-7` PASS, stop and submit the package for the owner's 🔴 `HG-2`. NEVER let technical production record the final voice or build the video before the owner agrees.
-5. REVIEW AT IDEA LEVEL, BEFORE THE BUILD AND THE VOICE (owner, 2026-11-19). The owner approves the storyboard as an idea; preview frames may be rebuilt entirely during the edit. Layer 7 examines only: what each shot says and shows; claims against sources; how sources are represented; usage rights; on-screen text against the narration; the listener layer (written, spoken, narrator voice). Points that belong to a later stage are logged as `chờ giọng` or `chờ dựng`, not as Major or Minor, and do not block `QG-7`. They are checked at Layer 8 (`review-video`) on the real voice and real build. Later-stage points: pacing and duration (words per minute, beat window overflow, total time, pauses); finishing of the picture (bright-spot coordinates, subtitle and label position, safe zone, crop edge, stale preview frame, map and effect settings). Detail: `documentary-script-review/SKILL.md` §1a.
+1. **[RULE-07-INDEPENDENCE]** ADVERSARIAL DISCIPLINE. The author of the script or storyboard must NEVER review or approve their own work. Reviewers must maintain rigorous skepticism and expose hidden flaws, logical gaps, and risks.
+2. **[RULE-07-DEFECT-SCHEMA]** SIX-FIELD DEFECT LOGGING. Every finding must record all 6 fields:
+   1. `Vị trí` (Shot, Beat, or Line reference);
+   2. `Mô tả lỗi & Cơ chế gốc` (Root failure mechanism);
+   3. `Hệ quả nếu giữ nguyên` (Impact on credibility or engagement);
+   4. `Đề xuất xử lý` (Actionable resolution);
+   5. `Đánh đổi / Trade-off của việc sửa` (Costs, ripple effects);
+   6. `Trạng thái` (Open, Fixed, Verified).
+3. **[RULE-07-ZERO-TOLERANCE]** ZERO TOLERANCE ON CRITICAL OR MAJOR DEFECTS. The board grants `PASS` only when 100% of Critical and Major defects are corrected and verified.
+4. **[RULE-07-RED-LINES]** STRICT RED LINE AUDIT. Any violation of `[RED-01]` through `[RED-07]` triggers an immediate `BLOCKED` verdict.
+5. **[RULE-07-IDEA-LEVEL]** AUDIT AT IDEA LEVEL PRIOR TO PRODUCTION BUILD (per owner decision 2026-11-19). Layer 7 focuses on: conceptual soundness, narrative logic, claim-source alignment, asset rights, and text-voice harmony. Finishing details dependent on actual voice recordings or edit builds (e.g. slight timing adjustments, precise crop margins) are logged as `chờ giọng` or `chờ dựng` and verified at Layer 8.
+6. **[RULE-07-HUMAN-GATE-2]** HUMAN GATE 2 IS MANDATORY. After achieving `QG-7 PASS`, the package must be submitted for the Owner's formal signature (`🔴 HG-2`). No voice synthesis, animation rendering, or editing assembly may commence without `HG-2` approval.
 
 ## PROCEDURE
-1. **Review in 5 roles** (in parallel):
-   1. Fact & Evidence Auditor: check every fact line of `05_SCRIPT` against `02_SOURCE_DOSSIER`. Any "truth inflation" (hypothesis turned into assertion)? Are all numbers, dates and place names 100% exact?
-   2. Narrative & Architecture Critic: check pace. Does the Epiphany truly land? Is any sequence long, repeating a psychological function, or deflating emotion?
-   3. Director Vision Guardian: compare script and storyboard with Blueprint `03`. Is the central dramatic question and the authorial lens kept? Does it sink into shallow illustration? Is the silence map respected?
-   4. Production Viability Engineer: assess technical feasibility. Can the close-ups, pan and zoom moves and map graphics be done smoothly in `vidkit`? If hard, is there a substitute that does not thin the director's intent?
-   5. Platform Policy & Copyright Specialist: scan every picture and sound in the storyboard. Any `Tier C` rights problem without clearance? Any risk against the reused-content policy of YouTube or TikTok?
-2. **Write the Defect Log** in `07_REVIEW_REPORT.md`. Severity: `Critical` (blocking: core factual error or copyright breach), `Major` (broken rhythm, style contradiction), `Minor` (typo, unsmooth wording). State the root mechanism and the trade-off (time to fix, effect on neighbouring scenes).
-3. **Issue backtrack recommendations.** For a systemic defect (a wrong foundational fact, a broken 3-act structure): trigger the formal backtrack to the layer that caused it (`QG-2`, `QG-3`, `QG-4` or `QG-5`) and set the affected layers to `🟡 Chờ sửa đổi`.
-4. **Fix and re-verify.** The creation team fixes as agreed; the reviewers re-check each defect and set it to `🟢 Đã sửa`.
-5. **Give the `QG-7` verdict:** `🟢 PASS`, `🟡 REVISE` (more fixes needed) or `🔴 BLOCKED` (serious violation). On PASS, pass the full package to the owner's gate.
-6. **Submit for 🔴 `HG-2`.** Present the review report and package; the owner comments and signs `HG-2` in `07_REVIEW_REPORT.md`.
+1. **Execute 5-Role Independent Audit:**
+   - *Role 1: Fact & Evidence Auditor*: Verify every factual sentence in `05_SCRIPT.md` against `02_SOURCE_DOSSIER.md`. Check for truth inflation (`H-n` or `U-n` framed as `F-n`). Verify attribution of interpretations (`I-n`). Check names, dates, figures, and historical terminology.
+   - *Role 2: Narrative & Architecture Critic*: Verify dramatic pacing, sequence balance, emotional buildup, and climax resolution. Confirm that beat functions advance the story without redundancy.
+   - *Role 3: Director Vision Guardian*: Compare script and storyboard against `03_DIRECTOR_BLUEPRINT.md`. Check adherence to the dramatic question, authorial stance, visual motifs, and silence map.
+   - *Role 4: Production Viability Engineer*: Assess asset feasibility in `vidkit`. Review shot motions, graphics complexity, and format adaptability (16:9 vs 9:16).
+   - *Role 5: Platform Policy & Copyright Specialist*: Audit rights on all planned imagery and sound. Enforce Visual Integrity classes (T1–T6). Confirm absence of commercial copyright infringements or uncredited proprietary assets.
+2. **Compile Defect Log in `07_REVIEW_REPORT.md`.** Classify severity:
+   - `Critical`: Factual falsehood, Red Line breach, or copyright infringement (Blocks gate).
+   - `Major`: Structural incoherence, pacing defect, unfulfilled blueprint promise (Blocks gate).
+   - `Minor`: Minor phrasing awkwardness, formatting issue (Must be addressed before final render).
+3. **Issue Backtrack Directives.** When systemic errors occur, issue formal backtrack instructions to the originating layer (`QG-2`, `QG-3`, `QG-4`, or `QG-5`).
+4. **Verify Corrections.** The creative team implements fixes; reviewers re-test and mark items as verified.
+5. **Issue `QG-7` Board Decision.** Assign verdict: `🟢 PASS`, `🟡 REVISE`, or `🔴 BLOCKED`.
+6. **Submit Package for Owner Approval (`HG-2`).** Record the owner's assessment and formal signature.
 
 ## OUTPUT
-`long/07_REVIEW_REPORT.md` or `short/07_REVIEW_REPORT.md`, following the template:
-- Part 1: detailed review by the 5 independent roles.
-- Part 2: Defect Log (6 fields plus trade-off).
-- Part 3: Backtrack recommendations.
-- Part 4: `QG-7` decision and the owner's 🔴 `HG-2` signature.
+`[format]/07_REVIEW_REPORT.md` following the template:
+- Part 1: Sectional reports from the 5 independent roles.
+- Part 2: 6-field Defect Log with trade-off analysis.
+- Part 3: Backtrack routing and resolution record.
+- Part 4: Official `QG-7` Board Verdict and Owner `HG-2` Signature Block.
 
-## ACCEPTANCE (QG-7 and HG-2: every item must be true)
-- [ ] All 5 roles reported; none skipped.
-- [ ] 100% of defects documented with 6 fields and a clear trade-off.
-- [ ] No `Critical` or `Major` defect remains open.
-- [ ] 100% of planned pictures and audio-visual material are rights-checked and valid (`Tier B`: CC0, public domain or licensed).
-- [ ] The board signed the `QG-7` result.
-- [ ] **The owner formally signed 🔴 `HG-2`.**
+## ACCEPTANCE (QG-7 and HG-2 Evaluation Matrix)
+Every test ID must evaluate to PASS:
+- [ ] `[QG7-CRIT-1]` All 5 specialized review roles submitted thorough evaluations.
+- [ ] `[QG7-CRIT-2]` 100% of identified defects documented using the 6-field defect schema.
+- [ ] `[QG7-CRIT-3]` Zero unresolved Critical or Major defects; zero Red Line violations `[RED-01]`..`[RED-07]`.
+- [ ] `[QG7-CRIT-4]` 100% of visual assets verified compliant with T1–T6 classes; rights cleared.
+- [ ] `[QG7-CRIT-5]` Owner formal approval recorded (`PASS 🔴 HG-2`) in the review report.
 
 ## SELF-CHECK
-1. Was this review genuinely harsh and independent, or a token tick to finish the process?
-2. Did any fact slip through without cross-checking in the ledger?
-3. Do the proposed fixes break the director's vision approved at `HG-1`?
-4. Are the trade-off analyses realistic within the time limit?
+1. Was this review truly adversarial and rigorous, or did it passively accept assumptions?
+2. Were all historical claims verified against original archival citations in the dossier?
+3. Does any proposed edit compromise the director's core vision approved at `HG-1`?
+4. Are all recommended fixes practical and within project constraints?
 
 ## HANDOFF & BACKTRACK
-- **Forward:** when the owner signs `HG-2`, Process 2 closes. Hand over to Layer 8 (`WORKFLOW_08_PRODUCTION_VALIDATION.md`) to produce the video.
-- **Backtrack by defect type:**
-  - factual defect → Layer 2 (`QG-2`);
-  - cinematic-vision defect → Layer 3 (`QG-3`);
-  - rhythm or structure defect → Layer 4 (`QG-4`);
-  - wording defect → Layer 5 (`QG-5`);
-  - picture or sound defect → Layer 6 (`QG-6`).
+- **Forward:** upon Owner signature at 🔴 `HG-2`, hand off the approved package to Layer 8 (`WORKFLOW_08_PRODUCTION_VALIDATION.md`).
+- **Backtrack by defect origin:**
+  - Fact / Evidence defect → Backtrack to Layer 2 (`QG-2`).
+  - Core dramatic vision defect → Backtrack to Layer 3 (`QG-3`).
+  - Narrative pacing / Structure defect → Backtrack to Layer 4 (`QG-4`).
+  - Wording / Oral phrasing defect → Backtrack to Layer 5 (`QG-5`).
+  - Visual / Sound design defect → Backtrack to Layer 6 (`QG-6`).

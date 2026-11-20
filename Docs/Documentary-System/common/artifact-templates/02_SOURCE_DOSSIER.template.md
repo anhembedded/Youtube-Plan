@@ -1,42 +1,65 @@
 # 02 — Sổ Bằng chứng & Hồ sơ Nguồn (Source Dossier & Evidence Ledger)
 
+<!-- SCHEMA: SOURCE_DOSSIER_V2 -->
+<!-- REQUIRED: VIDEO_TITLE, VIDEO_SLUG, NICHE_NAME, DATE, STATUS -->
 - **Video:** {{VIDEO_TITLE}} (`{{VIDEO_SLUG}}`)
 - **Ngách:** {{NICHE_NAME}}
-- **Ngày lập:** {{DATE}}
+- **Ngày lập:** {{DATE}} <!-- FORMAT: YYYY-MM-DD -->
 - **Cổng chất lượng:** `QG-2`
-- **Trạng thái:** 🟡 Draft / 🟢 Pass (QG-2)
+- **Trạng thái:** {{STATUS}} <!-- ENUM: "🟡 Draft", "🟢 Pass (QG-2)" -->
 
 ---
 
 ## 1. Danh mục Nguồn Tài liệu Tham khảo (Source Bibliography)
 
+<!-- REQUIRED: SOURCE_BIBLIOGRAPHY_TABLE -->
+<!-- FIELD_SCHEMA: Source_ID (SRC-nn), Source_Type, Author_Title, Year_Era, Local_Path, Reliability -->
+
 | Mã nguồn | Loại nguồn (Sơ cấp / Thứ cấp / Lưu trữ / Học thuật) | Tác giả & Tên tài liệu / Hồ sơ / Nhân chứng | Năm / Thời kỳ | Lưu trữ cục bộ trong `Evidence/` của ngách | Ghi chú & Độ tin cậy |
 | :---: | :--- | :--- | :---: | :--- | :--- |
-| `SRC-nn1` | [Sơ cấp / Thứ cấp] | [Tên tài liệu / Văn bản lưu trữ / Báo cáo / Hồi ký / Nghiên cứu] | [Năm] | `Evidence/[ten-tep-nguon]` | [Độ tin cậy: Cao / Trung bình] |
-| `SRC-nn2` | [Sơ cấp / Thứ cấp] | [Tên tài liệu / Văn bản lưu trữ / Báo cáo / Hồi ký / Nghiên cứu] | [Năm] | `Evidence/[ten-tep-nguon]` | [Độ tin cậy: Cao / Trung bình] |
+| `SRC-nn1` | Sơ cấp (Báo cáo giải mật) | National Security Agency (NSA), *Spartan Shadows: Gulf of Tonkin Report* | 1964 | `Evidence/SRC-nn1_NSA_Tonkin_1964.pdf` | Cao (Hồ sơ chính phủ Mỹ đã giải mật) |
+| `SRC-nn2` | Sơ cấp (Nhật ký/Hồi ký) | Hồi ký Đại tướng Văn Tiến Dũng, *Đại thắng Mùa Xuân* | 1976 | `Evidence/SRC-nn2_VanTienDung_Memoir.pdf` | Cao (Chứng nhân lịch sử trực tiếp) |
+| `SRC-nn3` | Thứ cấp (Học thuật) | Stanley Karnow, *Vietnam: A History*, Penguin Books | 1983 | `Evidence/SRC-nn3_Karnow_Vietnam_History.pdf` | Cao (Công trình nghiên cứu độc lập) |
 
 ---
 
-## 2. Sổ Bằng chứng (Evidence Ledger)
+## 2. Sổ Bằng chứng & Đóng băng Phân loại (Evidence Ledger)
 
-Mọi tuyên bố trong kịch bản phải được đối chiếu và gắn mã định danh theo bảng dưới đây:
-- `F-n` (Fact): Dữ kiện xác thực, có ít nhất một nguồn uy tín chứng thực rõ ràng (hồ sơ lưu trữ, dữ liệu lịch sử, báo cáo thực địa).
-- `I-n` (Interpretation): Nhận định, góc nhìn, suy luận chuyên gia (phải nêu rõ ai nhận định).
-- `H-n` (Hypothesis): Giả thuyết lịch sử/khoa học còn tranh cãi (bắt buộc nêu tính chất đa chiều).
-- `U-n` (Unverified / Myth): Truyền thuyết, giai thoại dân gian, thông tin truyền miệng (tuyệt đối không trình bày như sự thật).
+<!-- REQUIRED: EVIDENCE_LEDGER_TABLE -->
+<!-- RULES: Level Freezing enforced; no later layer may inflate certainty. Source conflict calibration per [RED-01]. -->
+- `F-n` (Fact): Dữ kiện xác thực, có nguồn sơ cấp/thứ cấp độc lập chứng thực rõ ràng.
+- `I-n` (Interpretation): Nhận định, suy luận chuyên gia (bắt buộc nêu rõ chủ thể quy gán).
+- `H-n` (Hypothesis): Giả thuyết lịch sử còn tranh cãi (bắt buộc nêu các góc nhìn đối lập).
+- `U-n` (Unverified / Myth): Giai thoại truyền miệng, đồn đoán (tuyệt đối không trình bày như sự thật).
 
-| Mã ID | Phân loại | Tuyên bố / Dữ kiện / Chi tiết cốt lõi | Nguồn chứng thực (`SRC-xx`) | Trích dẫn / Vị trí trang / Tài liệu | Mức độ kiểm chứng |
-| :---: | :---: | :--- | :---: | :--- | :---: |
-| `F-01` | Fact | [Dữ kiện đã được kiểm chứng bằng nguồn sơ cấp/thứ cấp] | `SRC-nn1` | Trang / Hồ sơ ... | ✅ Xác thực |
-| `F-02` | Fact | [Dữ kiện đã được kiểm chứng bằng nguồn sơ cấp/thứ cấp] | `SRC-nn2` | Trang / Hồ sơ ... | ✅ Xác thực |
-| `I-01` | Interpretation | [Nhận định, góc nhìn của chuyên gia / sử gia / nhân chứng] | `SRC-nn1` | Đoạn ... | 💬 Suy luận chuyên gia |
-| `H-01` | Hypothesis | [Giả thuyết còn đang tranh luận] | `SRC-nn2` | Trang ... | ⚖️ Giả thuyết mở |
-| `U-01` | Myth | [Giai thoại truyền miệng, đồn đoán dân gian] | `SRC-nn1` | Trang ... | 📖 Giai thoại |
+| Mã ID | Phân loại | Tuyên bố / Dữ kiện cốt lõi | Nguồn chứng thực (`SRC-xx`) | Trích dẫn / Vị trí trang / Tài liệu | Xử lý Bất định & Mâu thuẫn nguồn `[RED-01]` |
+| :---: | :---: | :--- | :---: | :--- | :--- |
+| `F-01` | Fact | Đêm 4/8/1964, hai tàu khu trục USS Maddox và Turner Joy phát tín hiệu radar báo động bị tấn công | `SRC-nn1` | Trang 42-45 | ✅ Dữ kiện điện đàm đã xác thực |
+| `I-01` | Interpretation | Các sử gia nhận định sự kiện đêm 4/8 phần lớn là do tín hiệu radar ảo và căng thẳng tâm lý | `SRC-nn3` | Chương 10, trang 368 | 💬 Nhận định quy gán cho Stanley Karnow |
+| `H-01` | Hypothesis | Tranh cãi liệu chính quyền Johnson cố tình dàn dựng hay chỉ lợi dụng hiểu lầm kỹ thuật | `SRC-nn1`, `SRC-nn3` | Đối chiếu tài liệu Lầu Năm Góc | ⚖️ Giữ nguyên tính chất mở của hai giả thuyết |
+| `U-01` | Myth | Lời đồn về việc tàu ngầm lạ xuất hiện hỗ trợ trong đêm | Không có nguồn tin cậy | — | 📖 Ghi rõ là giai thoại chưa được kiểm chứng |
 
 ---
 
-## 3. Rà soát Bản quyền Tư liệu & Hình ảnh (Rights & Licensing Review)
+## 3. Rà soát Bản quyền & Phân loại Thị giác 7 Nhóm (T1–T7) `[RED-04]`
 
-| Tư liệu / Hình ảnh / Bản đồ / Đoạn phim | Nguồn cung cấp / Đơn vị lưu trữ | Giấy phép bản quyền | Trạng thái sử dụng | Ghi chú pháp lý |
-| :--- | :--- | :---: | :---: | :--- |
-| [Tên hình ảnh/clip/tài liệu] | [Cơ quan lưu trữ / Thư viện số / Kho mở / Wikimedia Commons] | Public Domain / CC0 / Fair Use / Giấy phép riêng | 🟢 Được phép dùng | [Ghi chú kiểm tra] |
+<!-- REQUIRED: VISUAL_RIGHTS_TABLE -->
+<!-- CLASSIFICATION: T1-ARCHIVE, T2-ILLUSTRATIVE, T3-RESTORED, T4-EXPLANATORY, T5-RECONSTRUCTION, T6-CONTEMPORARY, T7-AI-SYNTH-PROHIBITED -->
+
+| Tên tư liệu / Hình ảnh / Bản đồ / Đoạn phim | Phân loại thị giác | Nguồn cung cấp / Đơn vị lưu trữ | Giấy phép bản quyền | Trạng thái sử dụng | Ghi chú thẩm quyền |
+| :--- | :---: | :--- | :---: | :---: | :--- |
+| Ảnh tàu khu trục USS Maddox năm 1964 | `[T1-ARCHIVE]` | U.S. National Archives (NARA) | Public Domain (Chính phủ Hoa Kỳ) | 🟢 Tự do sử dụng | Đã xác minh bản quyền công cộng |
+| Bản đồ diễn biến hải trình Vịnh Bắc Bộ | `[T4-EXPLANATORY]` | Đồ họa tự xây dựng từ dữ liệu NARA | Bản quyền nội bộ kênh | 🟢 Tự do sử dụng | Đồ họa diễn giải thông tin |
+| Ảnh phóng viên chiến trường (tác giả còn sống) | `[T1-ARCHIVE]` | AP / Getty Images | All Rights Reserved | 🔴 Dừng lại xin phê duyệt | Bắt buộc trình Owner phê duyệt hoặc thay ảnh mở |
+| Ảnh chân dung nhân vật tạo bằng Midjourney | `[T7-PROHIBITED]` | AI generated | — | ❌ VI PHẠM `[RED-04]` | CẤM TUYỆT ĐỐI dùng ảnh giả tư liệu |
+
+---
+
+## 4. Rà soát Khớp nối Cổng QG-2 (Evaluation Matrix)
+
+<!-- REQUIRED: QG2_EVALUATION_CHECKLIST -->
+- [ ] `[QG2-CRIT-1]` 100% các tuyên bố dữ kiện được phân loại chuẩn xác vào `F-n`, `I-n`, `H-n`, `U-n`.
+- [ ] `[QG2-CRIT-2]` Mọi `F-n` đều trích dẫn cụ thể `SRC-xx` kèm số trang, số hồ sơ hoặc tài liệu đối chiếu.
+- [ ] `[QG2-CRIT-3]` Nguyên tắc Đóng băng Phân loại (Level Freezing) được thiết lập vững chắc; không có giả thuyết nào mạo danh sự thật.
+- [ ] `[QG2-CRIT-4]` Xử lý mâu thuẫn nguồn và tính bất định `[RED-01]` được ghi rõ, không ép buộc một kết luận duy nhất.
+- [ ] `[QG2-CRIT-5]` Tư liệu hình ảnh được phân loại T1–T6; loại trừ hoàn toàn `T7` `[RED-04]`; bảng quyền pháp lý minh bạch.
