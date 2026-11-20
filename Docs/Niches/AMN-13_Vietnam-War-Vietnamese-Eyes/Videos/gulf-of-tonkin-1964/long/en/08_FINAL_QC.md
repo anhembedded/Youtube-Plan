@@ -15,7 +15,7 @@
 
 - Phép đo kỹ thuật và rubric chung nằm ở `rubric.md` của bước `review-video` (TE, VI, AU, CO, IM, MO, TX, ST, RE, PO). Chạy trọn bộ rubric trên bản dựng; file này **không chép lại** rubric, chỉ thêm các hàng riêng cho bản dài 16:9 của AMN-13 (mã `SB`, `PC`, `PX`, `EX`, `GH`) và ghi kết quả. Rubric hiện viết cho video ngắn 9:16 (ví dụ TE-1 là 1080×1920, TX-6 là vùng an toàn 9:16): với bản dài này, dùng 1920×1080 và các ngưỡng ở dưới thay cho các hàng đó.
 - Người kiểm không phải người dựng. Trợ lý không nghe được âm thanh: độ to và đỉnh âm đo bằng máy; tên riêng, giọng điệu và loa điện thoại là việc của Owner hoặc người nghe thử (AU-7, AU-8).
-- Bản chuẩn là bản **tiếng Anh** ([D-149](../../../../../../Decisions/D-149_amn13-tonkin-long-english-is-the-baseline.md), thay D-143 ngày 2026-11-20); khi hai bản khác nhau thì bản EN đúng, và bản VI dẫn xuất từ nó. Mốc đối chiếu: [`06_VISUAL_STORYBOARD.md`](../06_VISUAL_STORYBOARD.md) (42 shot) và [`05_SCRIPT.md`](../vi/05_SCRIPT.md) (VI). **Trước khi đo, đọc [§4 của storyboard](../06_VISUAL_STORYBOARD.md)**: có năm điểm lệch còn mở (tư liệu sai nghĩa ở S10 và S37, nhịp dài, tổng thời lượng 12:45 so với 18:27, tám shot chưa có tư liệu thật, ảnh dùng lặp). SB-4 và PC-1 không đo được cho đến khi mốc thời gian 42 shot được tính lại theo kịch bản VI.
+- Bản chuẩn là bản **tiếng Anh** ([D-149](../../../../../../Decisions/D-149_amn13-tonkin-long-english-is-the-baseline.md), thay D-143 ngày 2026-11-20); khi hai bản khác nhau thì bản EN đúng, và bản VI dẫn xuất từ nó. Mốc đối chiếu: [`06_VISUAL_STORYBOARD.md`](06_VISUAL_STORYBOARD.md) (42 shot) và [`05_SCRIPT.md`](../vi/05_SCRIPT.md) (VI). **Trước khi đo, đọc [§4 của storyboard](06_VISUAL_STORYBOARD.md)**: có năm điểm lệch còn mở (tư liệu sai nghĩa ở S10 và S37, nhịp dài, tổng thời lượng 12:45 so với 18:27, tám shot chưa có tư liệu thật, ảnh dùng lặp). SB-4 và PC-1 không đo được cho đến khi mốc thời gian 42 shot được tính lại theo kịch bản VI.
 - Các ngưỡng ghi "đề xuất" là giả định (chưa có số đo của kênh), cần Owner chốt hoặc hiệu chỉnh sau khi có dữ liệu giữ chân thật; không viết như sự thật.
 - Lỗi tìm thấy sửa ở tầng gây ra nó (kịch bản, storyboard, tư liệu, giọng, dựng), rồi quay lui theo quy tắc reset ở `TRACKING.md` §3; không vá riêng trong clip. Ghi một dòng vào `Results.md` mục "Kiểm bản dựng": phiên bản, sha256, ngày, kết luận, số lỗi.
 
@@ -143,7 +143,7 @@ Rubric MO-7 yêu cầu "có điều mới mỗi 15 đến 20 giây" (mốc của
 | EX-11 | Từ tổng thể vào chi tiết | Cận cảnh luôn đến từ cảnh rộng, không nhảy thẳng (MO-4) | Nhẹ | ⚪ |
 | EX-12 | Một thiết bị, một nghĩa | Màu, highlight, thẻ có cùng ý nghĩa xuyên suốt (RE-9) | Nhẹ | ⚪ |
 
-## 7. Nhóm F — Âm thanh gắn với hình (đối chiếu [`06b_AUDIO_DESIGN.md`](../06b_AUDIO_DESIGN.md); rubric AU)
+## 7. Nhóm F — Âm thanh gắn với hình (đối chiếu [`06b_AUDIO_DESIGN.md`](06b_AUDIO_DESIGN.md); rubric AU)
 
 | ID | Kiểm cái gì | Cách đo / ngưỡng | Mức | Trạng thái |
 | :--- | :--- | :--- | :---: | :---: |

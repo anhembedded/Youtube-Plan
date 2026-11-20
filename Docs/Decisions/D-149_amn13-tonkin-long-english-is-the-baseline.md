@@ -19,7 +19,7 @@
 ## 2. Decision
 🟢 Với video `gulf-of-tonkin-1964`, bản dài:
 1. `long/en/05_SCRIPT.md` là bản chuẩn; khi hai bản khác nhau thì bản EN đúng, bản VI dẫn xuất từ nó.
-2. Storyboard dài (`long/06_VISUAL_STORYBOARD.md`) phải theo kịch bản EN: viết lại theo 27 beat và mốc khoảng 13:55; kịch bản đổi trước, Owner duyệt, rồi mới đổi storyboard.
+2. Storyboard dài phải theo kịch bản EN: viết lại theo 27 beat; kịch bản đổi trước, Owner duyệt, rồi mới đổi storyboard. Đã viết lại ngày 2026-11-20 tại `long/en/06_VISUAL_STORYBOARD.md` (77 shot, cửa sổ beat 12:45 của kịch bản).
 3. 🤖 Kịch bản VI cần đồng bộ lại với bản EN trước khi dựng bản VI; chưa làm.
 4. Không áp dụng cho video khác.
 

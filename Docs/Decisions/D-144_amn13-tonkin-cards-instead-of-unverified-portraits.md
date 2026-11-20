@@ -27,7 +27,7 @@
 ## 3. Decision
 Chọn **Phương án B** (🤖 Assistant decision):
 1. S39 và S41 dùng thẻ chữ; ảnh Morse, Gruening và hai công trình tưởng niệm thay vào khi có xác minh ở trang gốc (Owner hoặc trợ lý khi mạng cho phép) và Owner đồng ý tải.
-2. Storyboard là nguồn của `scenes.json`: khi có giọng đọc, `scenes.json` làm lại theo `06_VISUAL_STORYBOARD.md` §5 đến §7.
+2. Storyboard là nguồn của `scenes.json`: khi có giọng đọc, `scenes.json` làm lại theo `long/en/06_VISUAL_STORYBOARD.md` (bản viết lại 2026-11-20 theo kịch bản EN).
 3. Khoảng lặng 3 và 4 ở S27 và S42, khớp kịch bản VI.
 
 ## 4. Consequences

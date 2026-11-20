@@ -13,7 +13,7 @@
 ## 1. Context and problem
 
 ### 1.1 Context
-Storyboard [`06_VISUAL_STORYBOARD.md`](../../../../Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/gulf-of-tonkin-1964/long/06_VISUAL_STORYBOARD.md) §4.6 và §4.7 ghi ba shot chờ clip: S06 (cửa sông Gianh hoặc biển ven bờ ngày nay), S07 (tàu hải quân Mỹ rẽ sóng ban đêm), S24 (pháo hạm khai hỏa ban đêm). Thư mục `clips/` chỉ có hai nhóm clip khác (radar `VA-05d`, họp báo McNamara `VA-40` đến `VA-43`). Ngày 2026-11-19, Wikimedia Commons và senate.gov không kết nối được từ máy này, loc.gov chặn truy cập tự động bằng thử thách chống bot (không vượt qua), nên chưa thể đọc trang giấy phép gốc của nhiều nguồn ([D-144](../../../../Docs/Decisions/D-144_amn13-tonkin-cards-instead-of-unverified-portraits.md)).
+Storyboard [`06_VISUAL_STORYBOARD.md`](../../../../Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/gulf-of-tonkin-1964/long/en/06_VISUAL_STORYBOARD.md) §4.6 và §4.7 ghi ba shot chờ clip: S06 (cửa sông Gianh hoặc biển ven bờ ngày nay), S07 (tàu hải quân Mỹ rẽ sóng ban đêm), S24 (pháo hạm khai hỏa ban đêm). Thư mục `clips/` chỉ có hai nhóm clip khác (radar `VA-05d`, họp báo McNamara `VA-40` đến `VA-43`). Ngày 2026-11-19, Wikimedia Commons và senate.gov không kết nối được từ máy này, loc.gov chặn truy cập tự động bằng thử thách chống bot (không vượt qua), nên chưa thể đọc trang giấy phép gốc của nhiều nguồn ([D-144](../../../../Docs/Decisions/D-144_amn13-tonkin-cards-instead-of-unverified-portraits.md)).
 
 ### 1.2 Core problems (PRB-1, PRB-2...)
 | ID | Problem statement | Root cause / Failure mode | Affects |
