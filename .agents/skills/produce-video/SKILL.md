@@ -73,7 +73,7 @@ flowchart TD
 - **Tier 2 (Direct Comparative, D-047):** Same-era objects, CC0/PD, labelled comparative.
 - **Tier 3 (Contextual B-Roll, D-113):** Open museum collections (CC0/PD). Autonomously sourced under Tier B. Labelled on-screen: `"Minh họa: [Tên] · [Nguồn]"` (`AX-8`).
 - 🔴 **Copyright Red-Flag Rail (Tier C Stop):** Any image with All Rights Reserved, NC/ND, or unverified copyright MUST STOP AT TIER C with options.
-- **Document pictures from a PDF (2026-11-19):** crop a page of a declassified study to an image with `python3 .agents/skills/produce-video/scripts/pdf_crop.py <pdf> <pdf page> <out.jpg> --box x0 y0 x1 y1` (needs `pypdfium2`; the PDF page number is not the book page number); look at the result, then add a row to `Image-Rights-List.md` before use.
+- **Document pictures from a PDF (2026-11-19):** crop a page of a declassified study to an image with `python3 .agents/skills/build-evidence-ledger/scripts/pdf_crop.py <pdf> <pdf page> <out.jpg> --box x0 y0 x1 y1` (needs `pypdfium2`; the PDF page number is not the book page number); look at the result, then add a row to `Image-Rights-List.md` before use.
 - **Maps (D-022, D-126):** Assistant generates maps using internal tools (`scripts/maps.py`, vidkit `MapPlate`) obeying the niche pack map policy (AMN-8: D-022, no borders, sea names, Hoàng Sa or Trường Sa; AMN-13: D-108 and D-147, borders drawn, and Hoàng Sa and Trường Sa may appear and be named as Vietnam's). Owner reviews maps on Storyboard before rendering.
 
 ### 5a. Storyboard (Layer 6, QG-6)

@@ -10,10 +10,10 @@
 
 ## 1. Danh mục Nguồn Tài liệu Tham khảo (Source Bibliography)
 
-| Mã nguồn | Loại nguồn (Sơ cấp / Thứ cấp / Lưu trữ / Học thuật) | Tác giả & Tên tài liệu / Hồ sơ / Nhân chứng | Năm / Thời kỳ | Lưu trữ cục bộ trong `evidence/` | Ghi chú & Độ tin cậy |
+| Mã nguồn | Loại nguồn (Sơ cấp / Thứ cấp / Lưu trữ / Học thuật) | Tác giả & Tên tài liệu / Hồ sơ / Nhân chứng | Năm / Thời kỳ | Lưu trữ cục bộ trong `Evidence/` của ngách | Ghi chú & Độ tin cậy |
 | :---: | :--- | :--- | :---: | :--- | :--- |
-| `SRC-nn1` | [Sơ cấp / Thứ cấp] | [Tên tài liệu / Văn bản lưu trữ / Báo cáo / Hồi ký / Nghiên cứu] | [Năm] | `evidence/[ten-tep-nguon]` | [Độ tin cậy: Cao / Trung bình] |
-| `SRC-nn2` | [Sơ cấp / Thứ cấp] | [Tên tài liệu / Văn bản lưu trữ / Báo cáo / Hồi ký / Nghiên cứu] | [Năm] | `evidence/[ten-tep-nguon]` | [Độ tin cậy: Cao / Trung bình] |
+| `SRC-nn1` | [Sơ cấp / Thứ cấp] | [Tên tài liệu / Văn bản lưu trữ / Báo cáo / Hồi ký / Nghiên cứu] | [Năm] | `Evidence/[ten-tep-nguon]` | [Độ tin cậy: Cao / Trung bình] |
+| `SRC-nn2` | [Sơ cấp / Thứ cấp] | [Tên tài liệu / Văn bản lưu trữ / Báo cáo / Hồi ký / Nghiên cứu] | [Năm] | `Evidence/[ten-tep-nguon]` | [Độ tin cậy: Cao / Trung bình] |
 
 ---
 

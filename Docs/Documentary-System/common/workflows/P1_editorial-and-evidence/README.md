@@ -5,4 +5,4 @@ Each file is a self-contained system prompt for one layer of the documentary sys
 | Layer | Gate | Prompt | Deliverable |
 | :---: | :---: | :--- | :--- |
 | 1 | `QG-1` | [WORKFLOW_01_EDITORIAL_DIRECTION.md](WORKFLOW_01_EDITORIAL_DIRECTION.md) | `01_EDITORIAL_DIRECTION.md` |
-| 2 | `QG-2` | [WORKFLOW_02_RESEARCH_AND_EVIDENCE.md](WORKFLOW_02_RESEARCH_AND_EVIDENCE.md) | `02_SOURCE_DOSSIER.md`, `evidence/` |
+| 2 | `QG-2` | [WORKFLOW_02_RESEARCH_AND_EVIDENCE.md](WORKFLOW_02_RESEARCH_AND_EVIDENCE.md) | `02_SOURCE_DOSSIER.md`, niche `Evidence/` |

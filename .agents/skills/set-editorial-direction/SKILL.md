@@ -36,7 +36,7 @@ flowchart TD
 
 ## 4. Steps
 1. **Folder:** if `V` is missing, run the `init_video.py` command of §2; do not build the folder by hand. A topic taken from an object pool is marked used in that pool as the project begins.
-2. **Direction:** follow the procedure of WORKFLOW_01 and do not restate it. Cite every claim with its source ID (`SRC-n` of the niche or video `Sources.md`) and label each statement Fact, Assumption or Open question; a source not yet read is an Open question.
+2. **Direction:** follow the procedure of WORKFLOW_01 and do not restate it. Cite every claim with its source ID (`SRC-n` of the niche `Sources.md`, or of `V/02_SOURCE_DOSSIER.md` once Layer 2 exists) and label each statement Fact, Assumption or Open question; a source not yet read is an Open question.
 3. **Drop rule:** a topic with no paradox or no feasible evidence is dropped, not rescued; log the drop and its reason in `V/DECISIONS.md`.
 4. **Angle choice:** choosing among alternatives is a decision (Constitution §2, Tier B inside an approved niche); record the options and the reason in `V/DECISIONS.md` and tell the owner. A topic outside the approved niche is Tier C: stop and ask with options.
 5. **Owner hours:** record the owner's minutes in `V/Results.md` after the step (KPI-7, D-032).

@@ -22,7 +22,7 @@ Realise the director's full intent without degrading quality:
 
 ## INPUTS
 1. The pre-production package that passed 🔴 `HG-2` (owner signed in `07_REVIEW_REPORT.md`): `03_DIRECTOR_BLUEPRINT.md`, `04_STORY_ARCHITECTURE.md`, `05_SCRIPT.md` and `05b_VOICE_PRODUCTION.md`, `06_VISUAL_STORYBOARD.md` and `06b_AUDIO_DESIGN.md`.
-2. `02_SOURCE_DOSSIER.md` and `evidence/`.
+2. `02_SOURCE_DOSSIER.md` and the niche `Evidence/` folder.
 3. The `vidkit` tool and the shared resource library (BGM, SFX).
 
 ## HARD RULES

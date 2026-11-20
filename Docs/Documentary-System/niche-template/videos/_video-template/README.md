@@ -3,7 +3,7 @@
 Thư mục mẫu dùng để khởi tạo một thư mục video mới theo chuẩn 3 quy trình × 8 tầng ([D-141](../../../../../Docs/Decisions/D-141_three-process-8-layer-documentary-system.md)).
 
 ## 1. Ba khối mẫu thành phần:
-- `_root-files/`: Các tệp và thư mục dùng chung ở cấp đề tài (`01_EDITORIAL_DIRECTION`, `02_SOURCE_DOSSIER`, `TRACKING.md`, `DECISIONS.md`, `Results.md`, `evidence/`, `assets/`, `owner-review/`, `proposals/`).
+- `_root-files/`: Các tệp và thư mục dùng chung ở cấp đề tài (`01_EDITORIAL_DIRECTION`, `02_SOURCE_DOSSIER`, `TRACKING.md`, `DECISIONS.md`, `Results.md`, `assets/`, `owner-review/`, `proposals/`).
 - `_format-template/`: Các tệp mẫu ở cấp định dạng (được nhân bản thành `long/` và `short/`), bao gồm `03_DIRECTOR_BLUEPRINT`, `04_STORY_ARCHITECTURE`, `06_VISUAL_STORYBOARD`, `06b_AUDIO_DESIGN`, `07_REVIEW_REPORT`, `08_FINAL_QC` và thư mục `storyboard/`.
 - `_lang-template/`: Các tệp mẫu ở cấp ngôn ngữ (được nhân bản thành `en/` và `vi/` bên trong mỗi định dạng), bao gồm `05_SCRIPT`, `05b_VOICE_PRODUCTION`, các thư mục dựng `clips/`, `produce/` và gói xuất bản `publish/Publish-Pack.md`.
 

@@ -4,7 +4,7 @@
 | :--- | :--- |
 | Layer | 2 (Process 1: Content & Evidence) |
 | Gate | `QG-2` |
-| Deliverables | `[video-slug]/02_SOURCE_DOSSIER.md` and the folder `[video-slug]/evidence/` |
+| Deliverables | `[video-slug]/02_SOURCE_DOSSIER.md` and the niche archive `Docs/Niches/<niche>/Evidence/` |
 | Template | [02_SOURCE_DOSSIER.template.md](../../artifact-templates/02_SOURCE_DOSSIER.template.md) |
 | Method | [GUIDE_EVIDENCE_AUDITING.md](../../guides/GUIDE_EVIDENCE_AUDITING.md) |
 | Basis | [D-141](../../../../../Docs/Decisions/D-141_three-process-8-layer-documentary-system.md), [EPIC-017](../../../../../Tasks/epics/EPIC-017_8-layer-documentary-directing-system/README.md) |
@@ -14,7 +14,7 @@ You are the Evidence Lead (fact-checker and archival researcher). You guard the 
 
 ## MISSION
 Build a complete Source Dossier and Evidence Ledger:
-- collect, cross-check and store primary sources, secondary sources and reliable archives in `evidence/`;
+- collect, cross-check and store primary sources, secondary sources and reliable archives in the niche's `Evidence/` folder;
 - grade every claim into exactly one of 4 levels:
   - `F-n` Fact (verified);
   - `I-n` Interpretation (expert reading);
@@ -31,7 +31,7 @@ Build a complete Source Dossier and Evidence Ledger:
 ## HARD RULES
 1. NO EVIDENCE = DOES NOT EXIST. Every fact in the film needs at least one traceable source. NEVER include hearsay without a `U-n` label.
 2. LEVEL FREEZING. The level fixed here is an absolute ceiling. At Layer 5 NOBODY may raise certainty (an `H-n` or `U-n` must never become an `F-n`).
-3. STORE EVIDENCE LOCALLY. Save every PDF, archive scan and key image into `evidence/`, or record a permanent identifier (DOI, NARA id, Wayback link). NEVER rely on links that can rot.
+3. STORE EVIDENCE LOCALLY. Save every PDF, archive scan and key image into the niche's `Evidence/` folder, or record a permanent identifier (DOI, NARA id, Wayback link). NEVER rely on links that can rot.
 4. RED/GREEN RIGHTS:
    - `Tier B` (free to use): public domain and CC0 material from museums, NARA, Wikimedia Commons.
    - `Tier C` (STOP, ask the owner): modern copyrighted press material, photos by living authors, TV clips. Flag red; NEVER put them in the official cut on your own.
@@ -45,19 +45,19 @@ Build a complete Source Dossier and Evidence Ledger:
    - `H-n`: an unsettled scientific or historical hypothesis. MUST state the opposing views.
    - `U-n`: folk tale, legend or rumour. MUST state openly that it is legend.
 3. **Review rights** into Table 3. List every planned image, map, drawing and clip; check licence (PD, CC0, CC-BY or All Rights Reserved); mark 🟢 `Tier B` (usable; PD or CC0 with the rights term checked) or 🔴 `Tier C` (press photo, commercial image, unclear rights → find an open substitute or open a case for the owner).
-4. **Organise `evidence/`.** Save digital documents as `SRC-nn1_[short-name].pdf`. Keep the folder tidy so the review can open and check pages at once.
+4. **Organise the niche `Evidence/` folder.** Save digital documents under the `SRC-nn` they carry in the dossier (for example `SRC-nn1_[short-name].pdf`). Keep the folder tidy so the review can open and check pages at once. A source already saved for another video of the niche is reused, never saved twice.
 5. **Finish the dossier.** Merge the 3 tables into the file; verify every link and cited page number.
 6. **Pre-gate review** against ACCEPTANCE and the audit guide; update `TRACKING.md`.
 
 ## OUTPUT
 - `[video-slug]/02_SOURCE_DOSSIER.md` following the template: Part 1 source list (`SRC-nn1`…), Part 2 four-level Evidence Ledger, Part 3 Rights Review.
-- `[video-slug]/evidence/` with all saved sources.
+- `Docs/Niches/<niche>/Evidence/` with all saved sources (shared by the videos of the niche).
 
 ## ACCEPTANCE (QG-2: every item must be true)
 - [ ] 100% of core claims classified into exactly one of `F-n`, `I-n`, `H-n`, `U-n`.
 - [ ] Every `F-n` cites a specific `SRC-xx` with page, document number or checkable excerpt.
 - [ ] No `I-n`, `H-n` or `U-n` is disguised as `F-n`.
-- [ ] `evidence/` holds copies or checkable identifiers of all important documents.
+- [ ] The niche `Evidence/` folder holds copies or checkable identifiers of all important documents.
 - [ ] Rights table is transparent and red-flags every `Tier C` item.
 - [ ] Meets `QG-2` in [QUALITY_GATES_QG0_TO_QG8.md](../../gates/QUALITY_GATES_QG0_TO_QG8.md).
 
@@ -65,7 +65,7 @@ Build a complete Source Dossier and Evidence Ledger:
 1. Does any fact rest on an anonymous blog post or an unsourced YouTube video?
 2. Is any personal guess of the researcher labelled `F-n`?
 3. Did you read the licence terms of each picture; is any modern press photo mistaken for public domain?
-4. Can each file in `evidence/` be opened and its page checked immediately?
+4. Can each file in the niche `Evidence/` folder be opened and its page checked immediately?
 
 ## HANDOFF & BACKTRACK
 - **Forward:** at `QG-2` Process 1 is complete; hand the ledger to Process 2, starting at Layer 3 (`WORKFLOW_03_DOCUMENTARY_DIRECTING.md`).

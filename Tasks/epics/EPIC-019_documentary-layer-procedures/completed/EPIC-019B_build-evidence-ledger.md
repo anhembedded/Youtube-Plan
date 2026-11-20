@@ -1,12 +1,12 @@
 # EPIC-019B — Kỹ năng tầng 2 `build-evidence-ledger` viết xong và Owner duyệt
 
-**Status:** 🔵 Backlog
+**Status:** ✅ Done (2026-11-20)
 **Source:** Owner, chat 2026-11-20: *"Mình có 8 tầng đúng ko, tui muốn mỗi tầng có 1 kỹ năng"* (dịch: có 8 tầng đúng không, tôi muốn mỗi tầng một kỹ năng), *"produce-video sẽ ko còn nữa"* (dịch: `produce-video` sẽ không còn), *"tui sẽ review từ kỹ năng rồi mới qua kỹ năng khác"* (dịch: tôi xem từng kỹ năng, xong mới qua kỹ năng khác).
 **Risk:** 🟡 — kỹ năng mới có thể chép lại workflow thay vì trỏ tới nó, hoặc trỏ sai đường dẫn
 **Size:** S — một kỹ năng, một lượt duyệt
 **Epic:** [EPIC-019](../README.md)
 **Gate:** Implement
-**Depends on:** [EPIC-019A](EPIC-019A_set-editorial-direction.md) đã xong và Owner đã duyệt kỹ năng của nó
+**Depends on:** [EPIC-019A](../completed/EPIC-019A_set-editorial-direction.md) đã xong và Owner đã duyệt kỹ năng của nó (2026-11-20)
 
 ---
 
@@ -46,5 +46,5 @@ Làm theo `create-skill` §3 đến §6 (khuôn `.agents/templates/skill.md`): n
 ## 6. Verification
 Tiêu chí 1 đến 4: Not done.
 
-## Resume
-Chưa bắt đầu. Chờ EPIC-019A xong và Owner duyệt.
+## Notes (written when done)
+Kỹ năng `.agents/skills/build-evidence-ledger/SKILL.md` (64 dòng) viết 2026-11-20; Mermaid hợp lệ; `check_docs` xanh; ghi vào bảng thuật ngữ và `create-skill`. Quyết định: tài liệu nguồn gốc nằm ở `Evidence/` của ngách (Owner chọn); sửa WORKFLOW_02, 03, 06, 07, 08, file cổng QG-2, hai mẫu dossier, README hệ thống, mẫu video và mẫu ngách; `pdf_crop.py` dời về `.agents/skills/build-evidence-ledger/scripts/`. Theo lo ngại của Owner (kỹ năng có thể chỉ thu hình), thêm bảng 7 loại tư liệu và lượt kiểm độ phủ. Owner duyệt: *"approved"* (chat, 2026-11-20).

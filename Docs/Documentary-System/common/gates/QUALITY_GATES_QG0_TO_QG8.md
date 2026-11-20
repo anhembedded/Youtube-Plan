@@ -54,7 +54,7 @@ Căn cứ kiến trúc sản xuất phim tài liệu 3 quy trình × 8 tầng ([
 
 ### Cổng QG-2: Cổng Sổ Bằng chứng & Hồ sơ Nguồn (Evidence Ledger & Source Dossier)
 - **Tầng sở hữu:** Tầng 2 (Quy trình 1).
-- **Hồ sơ đầu ra:** `02_SOURCE_DOSSIER.md` và thư mục `evidence/`.
+- **Hồ sơ đầu ra:** `02_SOURCE_DOSSIER.md` và thư mục `Evidence/` của ngách (`Docs/Niches/<niche>/Evidence/`).
 - **Tiêu chuẩn kiểm tra:**
   1. Phân loại minh bạch 100% tuyên bố thành 4 nhóm:
      - `F-n` (Fact): Dữ kiện có nguồn sơ cấp/thứ cấp uy tín xác nhận (tài liệu lưu trữ, nhân chứng, hồ sơ học thuật...).
@@ -62,7 +62,7 @@ Căn cứ kiến trúc sản xuất phim tài liệu 3 quy trình × 8 tầng ([
      - `H-n` (Hypothesis): Giả thuyết lịch sử/khoa học còn tranh cãi (nêu đủ 2 chiều).
      - `U-n` (Unverified/Myth): Giai thoại truyền miệng, đồn đoán (bắt buộc nêu rõ, không đánh tráo thành dữ kiện).
   2. Mỗi mục `F-n` có trích dẫn nguồn cụ thể (tác giả, tài liệu lưu trữ, cơ quan phát hành, link hoặc vị trí trang).
-  3. Đã tải hoặc lưu tài liệu gốc trong thư mục `evidence/`.
+  3. Đã tải hoặc lưu tài liệu gốc trong thư mục `Evidence/` của ngách.
 - **Điều kiện PASS:** Không còn dữ kiện cốt lõi nào bị thả nổi hoặc gán nhầm Fact trong khi chỉ là giai thoại.
 
 ---

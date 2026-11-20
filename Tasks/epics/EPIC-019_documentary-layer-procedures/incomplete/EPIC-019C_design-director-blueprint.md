@@ -1,12 +1,12 @@
 # EPIC-019C — Kỹ năng tầng 3 `design-director-blueprint` viết xong và Owner duyệt
 
-**Status:** 🔵 Backlog
+**Status:** 🟡 In progress
 **Source:** Owner, chat 2026-11-20: *"Mình có 8 tầng đúng ko, tui muốn mỗi tầng có 1 kỹ năng"* (dịch: có 8 tầng đúng không, tôi muốn mỗi tầng một kỹ năng), *"produce-video sẽ ko còn nữa"* (dịch: `produce-video` sẽ không còn), *"tui sẽ review từ kỹ năng rồi mới qua kỹ năng khác"* (dịch: tôi xem từng kỹ năng, xong mới qua kỹ năng khác).
 **Risk:** 🟢 — kỹ năng mới có thể chép lại workflow thay vì trỏ tới nó, hoặc trỏ sai đường dẫn
 **Size:** S — một kỹ năng, một lượt duyệt
 **Epic:** [EPIC-019](../README.md)
 **Gate:** Implement
-**Depends on:** [EPIC-019B](EPIC-019B_build-evidence-ledger.md) đã xong và Owner đã duyệt kỹ năng của nó
+**Depends on:** [EPIC-019B](../completed/EPIC-019B_build-evidence-ledger.md) đã xong và Owner đã duyệt kỹ năng của nó
 
 ---
 
@@ -47,4 +47,4 @@ Làm theo `create-skill` §3 đến §6 (khuôn `.agents/templates/skill.md`): n
 Tiêu chí 1 đến 4: Not done.
 
 ## Resume
-Chưa bắt đầu. Chờ EPIC-019B xong và Owner duyệt.
+Kỹ năng `.agents/skills/design-director-blueprint/SKILL.md` đã viết (2026-11-20). Việc kế: ghi bảng thuật ngữ và `create-skill`, validate Mermaid, `check_docs`, trình Owner duyệt (không mở task D khi chưa duyệt).

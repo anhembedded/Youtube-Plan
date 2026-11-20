@@ -123,6 +123,7 @@ Docs/Documentary-System/
 │   ├── topic-pool/                            # Bể đề tài & ý tưởng tiềm năng
 │   │   └── Topic-Pool.template.md
 │   ├── research/                              # Hồ sơ khảo sát & nghiên cứu ngách
+│   ├── Evidence/                              # Tài liệu gốc, trích đoạn PDF, trang nguồn đã lưu (dùng chung các video của ngách)
 │   │   └── Discover.template.md
 │   ├── videos/                                # Nơi chứa các thư mục video
 │   │   └── _video-template/                   # Cây mẫu thư mục cho một video mới
@@ -153,7 +154,6 @@ Một thư mục video được tổ chức chặt chẽ theo 3 cấp độ:
 ├── TRACKING.md                                # Tiến độ các cổng QG-0..QG-8 & giờ làm
 ├── DECISIONS.md                               # Nhật ký quyết định sáng tạo nội bộ của video
 ├── Results.md                                 # Số đo hiệu quả sau xuất bản
-├── evidence/                                  # Tài liệu gốc, trích đoạn PDF, link nguồn
 ├── assets/
 │   ├── images/                                # Ảnh tư liệu gốc phân giải cao
 │   └── audio/                                 # Âm thanh đặc thù của đề tài (nếu có)

@@ -1,7 +1,7 @@
 # EPIC-019 — Tracking
 
 - **Epic:** [EPIC-019](README.md)
-- **Status:** 🔵 Planned
+- **Status:** 🟡 In progress
 - **Target completion:** None — không có hạn; mỗi kỹ năng chờ Owner duyệt trước khi kỹ năng kế tiếp bắt đầu
 - **Renders:** GitHub Markdown, VS Code Mermaid preview, or mermaid.live.
 
@@ -20,9 +20,9 @@ gantt
     Lập epic và task :done, s1, 2026-11-20, 1d
 
     section Work
-    EPIC-019A set-editorial-direction :a, after s1, 1d
-    EPIC-019B build-evidence-ledger :b, after a, 1d
-    EPIC-019C design-director-blueprint :c, after b, 1d
+    EPIC-019A set-editorial-direction :done, a, after s1, 1d
+    EPIC-019B build-evidence-ledger :done, b, after a, 1d
+    EPIC-019C design-director-blueprint :active, c, after b, 1d
     EPIC-019D architect-story :d, after c, 1d
     EPIC-019E write-script :e, after d, 1d
     EPIC-019F rà soát write-storyboard :f, after e, 1d
@@ -37,9 +37,9 @@ gantt
 
 | Id | Task | Branch / PR | Risk | Status | Target / Merged |
 | :--- | :--- | :--- | :-: | :--- | :--- |
-| [EPIC-019A](incomplete/EPIC-019A_set-editorial-direction.md) | Kỹ năng tầng 1 `set-editorial-direction` viết xong và Owner duyệt | — | 🟢 | 🔵 Planned | — |
-| [EPIC-019B](incomplete/EPIC-019B_build-evidence-ledger.md) | Kỹ năng tầng 2 `build-evidence-ledger` viết xong và Owner duyệt | — | 🟡 | 🔵 Planned | — |
-| [EPIC-019C](incomplete/EPIC-019C_design-director-blueprint.md) | Kỹ năng tầng 3 `design-director-blueprint` viết xong và Owner duyệt | — | 🟢 | 🔵 Planned | — |
+| [EPIC-019A](completed/EPIC-019A_set-editorial-direction.md) | Kỹ năng tầng 1 `set-editorial-direction` viết xong và Owner duyệt | — | 🟢 | ✅ Merged | 2026-11-20 |
+| [EPIC-019B](completed/EPIC-019B_build-evidence-ledger.md) | Kỹ năng tầng 2 `build-evidence-ledger` viết xong và Owner duyệt | — | 🟡 | ✅ Merged | 2026-11-20 |
+| [EPIC-019C](incomplete/EPIC-019C_design-director-blueprint.md) | Kỹ năng tầng 3 `design-director-blueprint` viết xong và Owner duyệt | — | 🟢 | 🟡 Active | — |
 | [EPIC-019D](incomplete/EPIC-019D_architect-story.md) | Kỹ năng tầng 4 `architect-story` viết xong và Owner duyệt | — | 🟢 | 🔵 Planned | — |
 | [EPIC-019E](incomplete/EPIC-019E_write-script.md) | Kỹ năng tầng 5 `write-script` viết xong và Owner duyệt | — | 🟡 | 🔵 Planned | — |
 | [EPIC-019F](incomplete/EPIC-019F_review-write-storyboard.md) | Rà soát kỹ năng tầng 6 `write-storyboard` và Owner duyệt | — | 🟡 | 🔵 Planned | — |
@@ -53,6 +53,9 @@ gantt
 
 | Date | Item | Event and outcome |
 | :--- | :--- | :--- |
+| 2026-11-20 | EPIC-019B | Kỹ năng tầng 2 viết xong, Owner duyệt; EPIC-019C bắt đầu. |
+| 2026-11-20 | EPIC-019A | Kỹ năng tầng 1 viết xong, Owner duyệt. |
+| 2026-11-20 | EPIC-019B | Bắt đầu; Owner chốt `Evidence/` của ngách; sửa 11 file hệ thống. |
 | 2026-11-20 | Scaffold | Tạo epic và 9 task con từ yêu cầu của Owner; chưa làm task nào. |
 
 ---

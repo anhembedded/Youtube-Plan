@@ -16,7 +16,7 @@ Turn the dry facts of `02_SOURCE_DOSSIER.md` and the direction of `01_EDITORIAL_
 
 ## INPUTS
 1. `01_EDITORIAL_DIRECTION.md` (passed `QG-1`): Central Question, Paradox, editorial angle.
-2. `02_SOURCE_DOSSIER.md` (passed `QG-2`): facts coded `F-n`, `I-n`, `H-n`, `U-n`, with `evidence/`.
+2. `02_SOURCE_DOSSIER.md` (passed `QG-2`): facts coded `F-n`, `I-n`, `H-n`, `U-n`, with the niche `Evidence/` folder.
 3. Niche Layer 0 rules: `00_PROJECT_CONSTITUTION.md` (mission, audience, immutable limits), `01_EDITORIAL_RULES.md`, `03_STYLE_GUIDE.md` (visual and sound standards).
 
 ## HARD RULES

@@ -25,7 +25,7 @@ You are the Independent Review Board (adversarial QA panel), fully independent o
 
 ## INPUTS
 1. All completed Process 2 files: `03_DIRECTOR_BLUEPRINT.md` (passed `HG-1`), `04_STORY_ARCHITECTURE.md` (passed `QG-4`), `05_SCRIPT.md` and `05b_VOICE_PRODUCTION.md` (passed `QG-5`), `06_VISUAL_STORYBOARD.md` and `06b_AUDIO_DESIGN.md` (passed `QG-6`).
-2. `02_SOURCE_DOSSIER.md` and `evidence/`.
+2. `02_SOURCE_DOSSIER.md` and the niche `Evidence/` folder.
 3. Niche Layer 0 rules (`00_PROJECT_CONSTITUTION.md` to `03_STYLE_GUIDE.md`).
 
 ## HARD RULES
