@@ -11,7 +11,7 @@ Writes 06_VISUAL_STORYBOARD_review.html beside the storyboard  (relative links t
 One card per shot: the real pictures and clips, the beat's narration, the shot fields, flags (long shot, missing asset,
 silence) and a Duyệt / Cần sửa / Hỏi lại box with a note (kept in the browser, "Sao chép ghi chú" copies them).
 It fails when the table has no shots or a named file is missing from images/ or clips/ (shown as a red box and counted).
-The page is derived: regenerate it after every edit of the storyboard (the skill's QG-6 checklist).
+The page is derived: regenerate it after every edit of the storyboard (QG-6 checklist of `.agents/skills/write-storyboard/SKILL.md`).
 Standard library only.
 """
 import argparse, glob, html, os, re, sys
@@ -22,13 +22,29 @@ esc = html.escape
 def parse_shots(md):
     shots = {}
     for line in md.split('\n'):
-        if line.startswith("| **S") and "**" in line:
+        if re.match(r"^\| \*\*`?S\d+", line):
             c = [x.strip() for x in line.split('|')]
             m = re.search(r"S(\d+)", c[1])
             if m and len(c) >= 11:
                 shots[int(m.group(1))] = dict(beat_old=c[2], time_old=c[3], size=c[4], desc=c[5], meta=c[6], motion=c[7],
                                               asset=c[8], mood=c[9], trans=c[10])
     return shots
+
+
+def parse_alts(md):
+    """Rows `| S01 | option | description | trade-off | recommended |` of a section whose heading contains "Phương án" (RULE-06-ALTERNATIVES)."""
+    alts, on = {}, False
+    for line in md.split('\n'):
+        if line.startswith("## "):
+            on = "Phương án" in line
+            continue
+        if on:
+            m = re.match(r"^\|\s*\**`?S(\d+)`?\**\s*\|(.*)", line)
+            if m:
+                c = [x.strip() for x in m.group(2).split('|')]
+                if len(c) >= 4:
+                    alts.setdefault(int(m.group(1)), []).append(dict(opt=c[0], desc=c[1], trade=c[2], rec=bool(re.search(r"khuyến nghị|recommend|✓|✅", c[3], re.I))))
+    return alts
 
 
 def to_sec(t):
@@ -61,7 +77,7 @@ def parse_script(lines):
         m = re.match(r"### (SC-\d+)", l)
         if m:
             chap = m.group(1)
-        m = re.match(r"#### Beat B(\d\d) \(([\d:]+ - [\d:]+)\) — (.*)", l)
+        m = re.match(r"#### Beat `?B(\d\d)`? \(([\d:]+ - [\d:]+)\) — (.*)", l)
         if m:
             cur = int(m.group(1))
             beats[cur] = dict(win=m.group(2), title=m.group(3).strip(), text=[])
@@ -96,6 +112,7 @@ def main():
     out = a.out or os.path.join(sb_dir, "06_VISUAL_STORYBOARD_review.html")
     sb = open(sb_path, encoding='utf-8').read()
     shots = parse_shots(sb)
+    alts = parse_alts(sb)
     if not shots:
         sys.exit("no shot rows in " + sb_path)
     plan = parse_plan(sb, shots)
@@ -197,9 +214,16 @@ def main():
         ms += "".join('<figure class="miss"><div class="ph">Tư liệu không tìm thấy: %s</div></figure>' % esc(x[1:]) for x in names if x.startswith("!"))
         ms += "".join('<figure class="extra"><span class="tag">nhắc trong mô tả</span>%s</figure>' % media(x)[8:-9] for x in extra)
         ms += "".join('<figure class="spec"><div class="ph">CHƯA CÓ TƯ LIỆU<br><small>%s</small></div></figure>' % esc(x) for x in specs)
+        for tc in re.findall(r"T[1-7]-[A-Z-]+", s['asset']):
+            flags.append(("miss" if tc.startswith("T7") else "cls", tc))
         fl = "".join('<span class="fl %s">%s</span>' % (k, esc(t)) for k, t in flags)
+        alt_html = ""
+        if alts.get(n):
+            alt_html = '<div class="alts"><b>Phương án để Owner chọn (ghi lựa chọn vào ô ghi chú):</b><ol>' + "".join(
+                '<li class="%s"><b>%s</b>%s<br>%s<br><i>Đánh đổi:</i> %s</li>' % ("rec" if a_['rec'] else "", esc(a_['opt']), " (khuyến nghị)" if a_['rec'] else "", esc(a_['desc']), esc(a_['trade']))
+                for a_ in alts[n]) + "</ol></div>"
         cards.setdefault(p['beat'], []).append(CARD.format(
-            n=n, win=p['win'], dur=p['dur'], need=p['need'], fl=fl, ms=ms, vo=vo_html, desc=esc(s['desc']), size=esc(s['size']),
+            n=n, win=p['win'], dur=p['dur'], need=p['need'], fl=fl, ms=ms, vo=vo_html, alts=alt_html, desc=esc(s['desc']), size=esc(s['size']),
             motion=esc(s['motion']), meta=esc(s['meta']), mood=esc(s['mood']), trans=esc(s['trans'])))
     body = []
     for b in sorted(cards):
@@ -223,6 +247,7 @@ CARD = '''
   <header><h3>S{n:02d}</h3><span class="win">{win}</span><span class="dur">{dur} giây · cần ≥ {need} thay đổi thông tin</span>{fl}</header>
   <div class="media">{ms}</div>
   {vo}
+  {alts}
   <div class="info"><p class="desc">{desc}</p>
     <dl><dt>Cỡ cảnh</dt><dd>{size}</dd><dt>Chuyển động</dt><dd>{motion}</dd><dt>Ẩn dụ</dt><dd>{meta}</dd><dt>Ánh sáng, màu</dt><dd>{mood}</dd><dt>Chuyển cảnh</dt><dd>{trans}</dd></dl></div>
   <div class="review"><label><input type="radio" name="v{n}" value="ok"> Duyệt</label>
@@ -246,7 +271,7 @@ h2.chap{font-size:20px;border-top:3px solid var(--acc);padding-top:12px;color:va
 .bar{position:sticky;top:0;background:var(--bg);padding:8px 0;border-bottom:1px solid var(--line);z-index:5;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 button{background:var(--acc);color:#fff;border:0;border-radius:6px;padding:6px 12px;cursor:pointer}
 .shot{background:var(--card);border:1px solid var(--line);border-radius:8px;margin:12px 0;padding:12px}
-.shot header{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.fl.cls{background:#e8eef7;color:#1d3557}.alts{margin:8px 0;padding:8px 12px;border:1px solid #c9b037;background:#fffbe6;border-radius:6px}.alts li.rec{font-weight:600}.shot header{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 .shot h3{margin:0;font-size:18px} .win{color:var(--acc);font-weight:600} .dur{color:var(--mut)}
 .fl{font-size:12px;padding:2px 8px;border-radius:10px;border:1px solid var(--line)}
 .fl.miss{color:var(--miss);border-color:var(--miss)} .fl.long,.fl.chk,.fl.ill{color:var(--acc);border-color:var(--acc)} .fl.sil{color:var(--ok);border-color:var(--ok)}

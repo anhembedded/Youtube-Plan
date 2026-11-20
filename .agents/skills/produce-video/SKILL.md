@@ -65,7 +65,7 @@ flowchart TD
 
 ### 4. Reviews & Owner Read-Aloud (D-053, D-055, D-127)
 - Run `check_narration.py`, then edit narration for spoken ear.
-- **Independent Review (D-053, D-127):** Spawn a separate session with `documentary-script-review` (`two-lens` mode: facts/policy and audience/editor). Fix blocking findings. Tracing rule: any rewritten line must re-trace to `F-n` and saved evidence (CS-008). Max 2 rounds.
+- **Independent Review (D-053, D-127):** Spawn a separate session with `review-preproduction` (`two-lens` mode: facts/policy and audience/editor). Fix blocking findings. Tracing rule: any rewritten line must re-trace to `F-n` and saved evidence (CS-008). Max 2 rounds.
 - **Owner read-aloud (D-055):** Owner reads both versions aloud to identify stumbling points. Fixes logged in §10 before owner approves.
 
 ### 5. Assets & Script-Matched Sourcing (D-047, D-113, D-126)
@@ -77,7 +77,7 @@ flowchart TD
 - **Maps (D-022, D-126):** Assistant generates maps using internal tools (`scripts/maps.py`, vidkit `MapPlate`) obeying the niche pack map policy (AMN-8: D-022, no borders, sea names, Hoàng Sa or Trường Sa; AMN-13: D-108 and D-147, borders drawn, and Hoàng Sa and Trường Sa may appear and be named as Vietnam's). Owner reviews maps on Storyboard before rendering.
 
 ### 5a. Storyboard (Layer 6, QG-6)
-- Written with `.agents/skills/write-storyboard/SKILL.md` (shot table, script-match table, review page `06_VISUAL_STORYBOARD_review.html`, QG-6 checklist). The page generator stays at `.agents/skills/produce-video/scripts/storyboard_html.py`.
+- Written with `.agents/skills/write-storyboard/SKILL.md` (shot table, script-match table, review page `06_VISUAL_STORYBOARD_review.html`, QG-6 checklist). The page generator now lives at `.agents/skills/write-storyboard/scripts/storyboard_html.py`.
 
 ### 6. Vidkit Project & Storyboard Preview Gate (D-119)
 - Initialize project under `produce/VP-nnn_<name>/` (`project.json` + `scenes.json`, D-080).

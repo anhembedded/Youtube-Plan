@@ -1,6 +1,6 @@
 # Documentary Script Review — Diagnostic Questions, Rubric, Modes & Output Format
 
-Reference companion to [`.agents/skills/documentary-script-review/SKILL.md`](../SKILL.md). Canonical channel philosophy, editorial razor (`D-036`), audience experience principles (`AX-1`..`AX-12`) and trust signals (`D-033`) live in [`Docs/Niches/AMN-8_Museum-Object-Stories/Channel/Editorial-and-Trust.md`](../../../../Docs/Niches/AMN-8_Museum-Object-Stories/Channel/Editorial-and-Trust.md) and [`Channel/README.md`](../../../../Docs/Niches/AMN-8_Museum-Object-Stories/Channel/README.md); data-quality levels (`L0`–`L3`) live in [`.agents/rules/data-quality.md`](../../../rules/data-quality.md).
+Reference companion to [`.agents/skills/review-preproduction/SKILL.md`](../SKILL.md). Canonical channel philosophy, editorial razor (`D-036`), audience experience principles (`AX-1`..`AX-12`) and trust signals (`D-033`) live in [`Docs/Niches/AMN-8_Museum-Object-Stories/Channel/Editorial-and-Trust.md`](../../../../Docs/Niches/AMN-8_Museum-Object-Stories/Channel/Editorial-and-Trust.md) and [`Channel/README.md`](../../../../Docs/Niches/AMN-8_Museum-Object-Stories/Channel/README.md); data-quality levels (`L0`–`L3`) live in [`.agents/rules/data-quality.md`](../../../rules/data-quality.md).
 
 ---
 

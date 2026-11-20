@@ -6,7 +6,7 @@
 **Size:** S — một kỹ năng, một lượt duyệt
 **Epic:** [EPIC-019](../README.md)
 **Gate:** Implement
-**Depends on:** [EPIC-019G](EPIC-019G_review-documentary-script-review.md) đã xong và Owner đã duyệt kỹ năng của nó
+**Depends on:** [EPIC-019G](EPIC-019G_review-layer-7.md) đã xong và Owner đã duyệt kỹ năng của nó
 
 ---
 

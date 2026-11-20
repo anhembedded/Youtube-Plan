@@ -89,7 +89,7 @@ Severity (in a project document write "chặn", "cao", "thấp"; the guard reads
 | TX-12 | Historical timeline graphic | when reigns and dating paradoxes are discussed across centuries, a clear timeline graphic (`FX-07`) must visualize the periods |
 
 ## 7. Story as seen and heard (ST)
-Script depth belongs to `documentary-script-review`. This skill checks what a viewer actually sees and hears in the cut. Definitions: `Channel/README.md` §2 (`AX-1`..`AX-12`).
+Script depth belongs to `review-preproduction`. This skill checks what a viewer actually sees and hears in the cut. Definitions: `Channel/README.md` §2 (`AX-1`..`AX-12`).
 | ID | Look at | Observation to record |
 | :--- | :--- | :--- |
 | ST-1 | frames at 0, 1, 2 s | a visible subject and a question or oddity (`AX-1`) |

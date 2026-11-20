@@ -43,6 +43,17 @@
 
 ---
 
+## 2b. Phương án cho shot mở đầu và shot cao trào (`RULE-06-ALTERNATIVES`)
+
+<!-- REQUIRED: ALTERNATIVES_TABLE. Mỗi shot mở đầu và shot cao trào có ít nhất hai cách xử lý hình thật sự khác nhau (khác ý hình, không chỉ đổi khung); đánh dấu "Khuyến nghị" ở đúng một phương án mỗi shot. Trang xem duyệt HTML hiển thị bảng này trong thẻ của shot để Owner chọn. -->
+
+| Shot | Phương án | Mô tả | Đánh đổi | Khuyến nghị |
+| :--- | :--- | :--- | :--- | :--- |
+| `S01` | A | [ý hình thứ nhất] | [ưu và nhược] | [Khuyến nghị] |
+| `S01` | B | [ý hình thứ hai, khác thật sự] | [ưu và nhược] | |
+
+---
+
 ## 3. Bản vẽ Phác thảo Phân cảnh (Storyboard Sketches / Mockups)
 
 <!-- REQUIRED: SKETCH_FILES_LIST -->

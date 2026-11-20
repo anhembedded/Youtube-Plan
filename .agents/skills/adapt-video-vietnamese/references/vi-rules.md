@@ -35,5 +35,5 @@ The owner decides AI or own voice (D-048, D-045). The assistant cannot hear: nam
 
 ## 8. Review (two lenses, self-check while D-041 stands)
 - **Facts and names:** every sentence against its English SC and `F-n`; every name against §3a and its basis; no added claim; the disclosure line of the niche (D-018) in Vietnamese only if the voice is AI.
-- **Listener:** `check_narration.py` output answered; the three listener layers of `documentary-script-review` (written, spoken, narrative voice); read aloud; natural spoken Vietnamese, neutral across northern and southern vocabulary, no calque, no homophone trap, pace, Hán-Việt density, the same tone as the English cut.
+- **Listener:** `check_narration.py` output answered; the three listener layers of `review-preproduction` (written, spoken, narrative voice); read aloud; natural spoken Vietnamese, neutral across northern and southern vocabulary, no calque, no homophone trap, pace, Hán-Việt density, the same tone as the English cut.
 Log each lens in §10 with the version; the owner approves the version last reviewed.

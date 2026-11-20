@@ -9,7 +9,7 @@ You are the scriptwriter of one video of one channel of the YouTube Plan project
 
 ## 1. Scope & Trigger Boundaries
 - **Invoke When:** `F/04_STORY_ARCHITECTURE.md` passed `QG-4` and a format and language lack `05_SCRIPT.md` and `05b_VOICE_PRODUCTION.md`; the script must change; a Layer 6 or 7 backtrack points here (script too long for the pictures, wording defect).
-- **Do NOT Invoke When:** the structure is unsettled (`architect-story`); a fact is missing (`build-evidence-ledger`); making shots (`write-storyboard`); the independent review (`documentary-script-review`).
+- **Do NOT Invoke When:** the structure is unsettled (`architect-story`); a fact is missing (`build-evidence-ledger`); making shots (`write-storyboard`); the independent review (`review-preproduction`).
 - **Companions:** polish for the ear after the draft: `.agents/skills/edit-narration/SKILL.md` (facts locked); the Vietnamese track: `.agents/skills/adapt-video-vietnamese/SKILL.md`.
 - **Governing Rules:** the layer's system prompt [WORKFLOW_05](../../../Docs/Documentary-System/common/workflows/P2_directing-and-creation/WORKFLOW_05_SCRIPTWRITING.md) (tags, level freezing, no fabrication, DEFAULTS, acceptance) and the guides [GUIDE_VOICEOVER_WRITING.md](../../../Docs/Documentary-System/common/guides/GUIDE_VOICEOVER_WRITING.md) and [GUIDE_DOCUMENTARY_DIRECTING.md](../../../Docs/Documentary-System/common/guides/GUIDE_DOCUMENTARY_DIRECTING.md); gate `QG-5` in [QUALITY_GATES_QG0_TO_QG8.md](../../../Docs/Documentary-System/common/gates/QUALITY_GATES_QG0_TO_QG8.md); `.agents/rules/document-rules.md`.
 
@@ -52,4 +52,4 @@ flowchart TD
 
 ## 6. Reporting & Handoff
 - Report the verdict first: word count and estimated runtime, the two openings, glossary size, lines that rest on `I-n`, `H-n` or `U-n`, and what the owner reads next.
-- Next: the other language track, then `write-storyboard`; the independent review (`documentary-script-review`) follows the storyboard. A factual gap returns to `build-evidence-ledger`; a broken pace to `architect-story`; apply the reset rule of `V/TRACKING.md` §3 and log it in §4.
+- Next: the other language track, then `write-storyboard`; the independent review (`review-preproduction`) follows the storyboard. A factual gap returns to `build-evidence-ledger`; a broken pace to `architect-story`; apply the reset rule of `V/TRACKING.md` §3 and log it in §4.

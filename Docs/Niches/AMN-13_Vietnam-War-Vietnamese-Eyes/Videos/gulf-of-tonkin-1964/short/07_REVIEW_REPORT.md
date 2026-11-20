@@ -174,7 +174,7 @@ Phiên mới đối chiếu PDF Hanyok (tr. 207 đến 211), `scenes.json`, 13 k
 
 ## 9. Vòng 6: sửa theo Owner và quy tắc nhịp (2026-11-19)
 
-**Quy tắc mới (Owner):** khi chưa có âm thanh, Tầng 7 không ghi lỗi về nhịp và thời lượng; ghi `chờ giọng`. Đã ghi vào `documentary-script-review/SKILL.md` và `WORKFLOW_07_EDITORIAL_REVIEW.md` (§4 mục 5); trang xem duyệt nhắc "chờ giọng" ở cờ tràn. Vì vậy `N4` (giây cố định lệch giọng), `N5` (B04, B05 vượt cửa sổ), `ERR-10`, `11`, `12`, `14`, `18` (phần giây), `19`, `20` đều là **chờ giọng**, không chặn QG-7; các số WPM, "tràn 0,3 giây", "75,2 giây" ở §2 đến §8 là ước tính, không phải đo.
+**Quy tắc mới (Owner):** khi chưa có âm thanh, Tầng 7 không ghi lỗi về nhịp và thời lượng; ghi `chờ giọng`. Đã ghi vào `review-preproduction/SKILL.md` và `WORKFLOW_07_EDITORIAL_REVIEW.md` (§4 mục 5); trang xem duyệt nhắc "chờ giọng" ở cờ tràn. Vì vậy `N4` (giây cố định lệch giọng), `N5` (B04, B05 vượt cửa sổ), `ERR-10`, `11`, `12`, `14`, `18` (phần giây), `19`, `20` đều là **chờ giọng**, không chặn QG-7; các số WPM, "tràn 0,3 giây", "75,2 giây" ở §2 đến §8 là ước tính, không phải đo.
 
 | Mã | Xử lý | Trạng thái |
 | :---: | :--- | :---: |

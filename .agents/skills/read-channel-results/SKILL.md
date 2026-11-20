@@ -9,7 +9,7 @@ You are the results analyst (Constitution §1 hats: Channel Strategist and QA re
 
 ## 1. Scope & Trigger Boundaries
 - **Invoke When:** the owner sends analytics screenshots or numbers ("phân tích số liệu", "đọc kênh", the day-7 read of a video), or a read is due.
-- **Do NOT Invoke When:** posting a video (`.agents/skills/publish-video/SKILL.md`), setting official KPI thresholds (Plan gate), reviewing a script (`.agents/skills/documentary-script-review/SKILL.md`) or a cut (`.agents/skills/review-video/SKILL.md`).
+- **Do NOT Invoke When:** posting a video (`.agents/skills/publish-video/SKILL.md`), setting official KPI thresholds (Plan gate), reviewing a script (`.agents/skills/review-preproduction/SKILL.md`) or a cut (`.agents/skills/review-video/SKILL.md`).
 - **Governing Rules:** KPI-1 to KPI-8 and the keep, change, drop rules in `Docs/Project-Management/Initiation-phase/Discover/Frameworks/Validation-Strategy.md`; [Data quality](../../rules/data-quality.md) at level L2 (every measurement) and L3 (every verdict); [Document rules](../../rules/document-rules.md) 8 and 19a; screens and Studio meanings in [references/studio-screens.md](references/studio-screens.md).
 
 ## 2. Workflow

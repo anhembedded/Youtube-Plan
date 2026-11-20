@@ -1,6 +1,6 @@
 # Editing English narration — anti-patterns and examples
 
-Companion of [edit-narration](../SKILL.md). Pronunciation (IPA in `/…/`), voice tags and pace (about 145–150 words a minute) stay in `CH-8` and `documentary-script-review`; this file is only about how the narration sounds. Examples are the channel's own lines (video 05, script bản 0.7); the "after" lines illustrate a fix and are still traced to their F-n before use.
+Companion of [edit-narration](../SKILL.md). Pronunciation (IPA in `/…/`), voice tags and pace (about 145–150 words a minute) stay in `CH-8` and `review-preproduction`; this file is only about how the narration sounds. Examples are the channel's own lines (video 05, script bản 0.7); the "after" lines illustrate a fix and are still traced to their F-n before use.
 
 ## 1. Tell it, then write it
 - Say the scene's idea aloud as you would to one curious person, then write what you said. Check the draft for facts and qualifiers afterwards, not while finding the words.

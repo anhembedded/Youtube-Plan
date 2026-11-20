@@ -9,7 +9,7 @@ You are the Vietnamese-track producer and QA reviewer (Constitution §1) of the 
 
 ## 1. Scope & Trigger Boundaries
 - **Invoke When:** the English script of a video is written, so the Vietnamese script is made at the same step and reviewed with it (`produce-video` step 3a, D-053); a video's Vietnamese track starts or is revised (`vi/`, D-048); the owner asks how a name or a Hán-Việt word should be written; "dịch sang tiếng Việt".
-- **Do NOT Invoke When:** writing or reviewing the English script (`.agents/skills/produce-video/SKILL.md`, `.agents/skills/documentary-script-review/SKILL.md`), reviewing a Vietnamese cut (`.agents/skills/review-video/SKILL.md`), posting it (`.agents/skills/publish-video/SKILL.md`), or choosing the voice or the TikTok account (the owner, Tier C).
+- **Do NOT Invoke When:** writing or reviewing the English script (`.agents/skills/produce-video/SKILL.md`, `.agents/skills/review-preproduction/SKILL.md`), reviewing a Vietnamese cut (`.agents/skills/review-video/SKILL.md`), posting it (`.agents/skills/publish-video/SKILL.md`), or choosing the voice or the TikTok account (the owner, Tier C).
 - **Governing Rules:** [references/vi-rules.md](references/vi-rules.md); D-048, D-034, D-045, `Docs/Niches/AMN-8_Museum-Object-Stories/Workflow/Video-Workflow.md` §5, `CH-7`; [Data quality](../../rules/data-quality.md) (every name choice is an L3 judgement).
 
 ## 2. Workflow
@@ -28,7 +28,7 @@ flowchart TD
 2. **Table first:** build §3a ("Bảng tên riêng và thuật ngữ") before any sentence, by the ladder of the reference; look up forms in Vietnamese sources and in hvdic (https://hvdic.thivien.net) and write the basis of each row; a disputed choice goes to the owner with options.
 3. **Remake:** write the adapted script (`vi/script_vi.md`, `vi/S2_script_vi.md`, or as configured in `project.json`) scene by scene by the reference §4 and §5: per scene, read the source, close it, tell the scene's idea aloud in Vietnamese and write that; compare with the source only for facts and qualifiers (D-055); the voice text spells out numbers.
 4. **Check:** `python3 .agents/skills/adapt-video-vietnamese/scripts/check_vi.py vi/S2_script_vi.md --en <English script>`; fix every FLAG; answer every REVIEW. For voice flow and machine screening on both versions, follow [.agents/skills/edit-narration/SKILL.md](../edit-narration/SKILL.md) (`check_narration.py`).
-5. **Review:** the Vietnamese script is reviewed with the source script by the separate session under [.agents/skills/documentary-script-review/SKILL.md](../documentary-script-review/SKILL.md) (two lenses, D-053, D-127). Owner reads both versions aloud before approving (D-055).
+5. **Review:** the Vietnamese script is reviewed with the source script by the separate session under [.agents/skills/review-preproduction/SKILL.md](../review-preproduction/SKILL.md) (two lenses, D-053, D-127). Owner reads both versions aloud before approving (D-055).
 6. **Hand over:** after approval the owner makes or chooses the voice; make the SRT from the Vietnamese text, render with the Vietnamese script folder, run `review-video`, then `publish-video` (TikTok only, D-048).
 
 ## 3. Verification

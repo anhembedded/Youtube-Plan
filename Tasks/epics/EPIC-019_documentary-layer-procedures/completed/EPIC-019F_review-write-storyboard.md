@@ -1,6 +1,6 @@
 # EPIC-019F — Rà soát kỹ năng tầng 6 `write-storyboard` và Owner duyệt
 
-**Status:** 🟡 In progress
+**Status:** ✅ Done (2026-11-20)
 **Source:** Owner, chat 2026-11-20: *"Mình có 8 tầng đúng ko, tui muốn mỗi tầng có 1 kỹ năng"* (dịch: có 8 tầng đúng không, tôi muốn mỗi tầng một kỹ năng), *"produce-video sẽ ko còn nữa"* (dịch: `produce-video` sẽ không còn), *"tui sẽ review từ kỹ năng rồi mới qua kỹ năng khác"* (dịch: tôi xem từng kỹ năng, xong mới qua kỹ năng khác).
 **Risk:** 🟡 — kỹ năng đã dùng thật; sửa có thể làm hỏng đường dẫn mà tài liệu khác đang gọi
 **Size:** M — một kỹ năng, một lượt duyệt
@@ -46,5 +46,5 @@ Làm theo `create-skill` §3 đến §6 (khuôn `.agents/templates/skill.md`): n
 ## 6. Verification
 Tiêu chí 1 đến 4: Not done.
 
-## Resume
-Mới bắt đầu (2026-11-20). Việc: dời `storyboard_html.py`, kiểm bước Inventory và các đường dẫn, thêm script đối chiếu mã `SFX-nn`, `BGM-nn`, `FX-nn`, ghi vào Notes, trình Owner duyệt.
+## Notes (written when done)
+Rà soát `write-storyboard` (69 dòng): dời `storyboard_html.py` về `.agents/skills/write-storyboard/scripts/`; script nhận dòng shot và tiêu đề beat có dấu backtick, hiện nhãn `T1` đến `T7` và mục phương án (mục 2b mới của mẫu storyboard); thêm `check_stock.py` đối chiếu `SFX`, `BGM`, `OUTRO`, `FX` với kho (thử: `short/en` 24 mã, `long` 42 mã, 0 mã thiếu chưa khai báo; `BGM-16` là nhạc cần tạo, đã khai báo). Owner duyệt: *"OK"* (chat, 2026-11-20).

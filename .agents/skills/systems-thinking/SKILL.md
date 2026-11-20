@@ -9,7 +9,7 @@ You are the systems analyst and structural diagnostician (Senior PM & Channel St
 
 ## 1. Scope & Trigger Boundaries
 - **Invoke When:** Diagnosing a recurring operational or editorial problem, evaluating a strategic pivot or workflow change across supply (`S0`), production (`S1–S3`), audience retention (`S7`), distribution (`S4`), monetization (`S5`) and governance (`S6`), red-teaming a niche or tool decision (`TR-1`..`TR-5`), or finding Meadows leverage points (`Levels 1–12`).
-- **Do NOT Invoke When:** Executing a simple, isolated task (`execute-task`), auditing a single script's line-level facts (`documentary-script-review`), or authoring a skill (`create-skill`).
+- **Do NOT Invoke When:** Executing a simple, isolated task (`execute-task`), auditing a single script's line-level facts (`review-preproduction`), or authoring a skill (`create-skill`).
 - **Governing Rules & Canonical Sources (Do Not Duplicate — Invariant 2):**
   - Canonical 8-subsystem channel model (`S0`–`S7`), stakeholder motivations (`MV-1`..`MV-8`), stocks/flows and feedback loops: [`Docs/Project-Management/Initiation-phase/Discover/Frameworks/System-Thinking.md`](../../../Docs/Project-Management/Initiation-phase/Discover/Frameworks/System-Thinking.md).
   - Red-team refutation questions and system traps (`TR-1`..`TR-5`): [`Docs/Project-Management/Initiation-phase/Discover/Frameworks/Niche-Criteria.md`](../../../Docs/Project-Management/Initiation-phase/Discover/Frameworks/Niche-Criteria.md).
