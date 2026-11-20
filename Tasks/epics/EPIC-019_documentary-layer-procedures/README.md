@@ -26,7 +26,7 @@
 ## 3. Child tasks, ordered by risk
 | Id | Task | Depends on | Risk | Status |
 | :--- | :--- | :--- | :-: | :--- |
-| [EPIC-019A](incomplete/EPIC-019A_set-editorial-direction.md) | Kỹ năng tầng 1 `set-editorial-direction` viết xong và Owner duyệt | None | 🟢 | 🔵 Planned |
+| [EPIC-019A](incomplete/EPIC-019A_set-editorial-direction.md) | Kỹ năng tầng 1 `set-editorial-direction` viết xong và Owner duyệt | None | 🟢 | 🟡 In progress |
 | [EPIC-019B](incomplete/EPIC-019B_build-evidence-ledger.md) | Kỹ năng tầng 2 `build-evidence-ledger` viết xong và Owner duyệt | EPIC-019A | 🟡 | 🔵 Planned |
 | [EPIC-019C](incomplete/EPIC-019C_design-director-blueprint.md) | Kỹ năng tầng 3 `design-director-blueprint` viết xong và Owner duyệt | EPIC-019B | 🟢 | 🔵 Planned |
 | [EPIC-019D](incomplete/EPIC-019D_architect-story.md) | Kỹ năng tầng 4 `architect-story` viết xong và Owner duyệt | EPIC-019C | 🟢 | 🔵 Planned |

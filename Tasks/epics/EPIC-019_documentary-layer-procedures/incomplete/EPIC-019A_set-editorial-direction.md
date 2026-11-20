@@ -1,6 +1,6 @@
 # EPIC-019A — Kỹ năng tầng 1 `set-editorial-direction` viết xong và Owner duyệt
 
-**Status:** 🔵 Backlog
+**Status:** 🟡 In progress
 **Source:** Owner, chat 2026-11-20: *"Mình có 8 tầng đúng ko, tui muốn mỗi tầng có 1 kỹ năng"* (dịch: có 8 tầng đúng không, tôi muốn mỗi tầng một kỹ năng), *"produce-video sẽ ko còn nữa"* (dịch: `produce-video` sẽ không còn), *"tui sẽ review từ kỹ năng rồi mới qua kỹ năng khác"* (dịch: tôi xem từng kỹ năng, xong mới qua kỹ năng khác).
 **Risk:** 🟢 — kỹ năng mới có thể chép lại workflow thay vì trỏ tới nó, hoặc trỏ sai đường dẫn
 **Size:** S — một kỹ năng, một lượt duyệt
@@ -47,4 +47,4 @@ Làm theo `create-skill` §3 đến §6 (khuôn `.agents/templates/skill.md`): n
 Tiêu chí 1 đến 4: Not done.
 
 ## Resume
-Chưa bắt đầu. Bắt đầu đầu tiên.
+Kỹ năng đã viết (2026-11-20, `.agents/skills/set-editorial-direction/SKILL.md`, 50 dòng), chờ Owner xem. Đã ghi vào bảng thuật ngữ và `create-skill`, Mermaid hợp lệ, `check_docs` xanh. Việc kế: Owner xem và duyệt; chưa duyệt thì không mở task B.
