@@ -1,6 +1,6 @@
 # EPIC-019C — Kỹ năng tầng 3 `design-director-blueprint` viết xong và Owner duyệt
 
-**Status:** 🟡 In progress
+**Status:** ✅ Done (2026-11-20)
 **Source:** Owner, chat 2026-11-20: *"Mình có 8 tầng đúng ko, tui muốn mỗi tầng có 1 kỹ năng"* (dịch: có 8 tầng đúng không, tôi muốn mỗi tầng một kỹ năng), *"produce-video sẽ ko còn nữa"* (dịch: `produce-video` sẽ không còn), *"tui sẽ review từ kỹ năng rồi mới qua kỹ năng khác"* (dịch: tôi xem từng kỹ năng, xong mới qua kỹ năng khác).
 **Risk:** 🟢 — kỹ năng mới có thể chép lại workflow thay vì trỏ tới nó, hoặc trỏ sai đường dẫn
 **Size:** S — một kỹ năng, một lượt duyệt
@@ -46,5 +46,5 @@ Làm theo `create-skill` §3 đến §6 (khuôn `.agents/templates/skill.md`): n
 ## 6. Verification
 Tiêu chí 1 đến 4: Not done.
 
-## Resume
-Kỹ năng `.agents/skills/design-director-blueprint/SKILL.md` đã viết (2026-11-20). Việc kế: ghi bảng thuật ngữ và `create-skill`, validate Mermaid, `check_docs`, trình Owner duyệt (không mở task D khi chưa duyệt).
+## Notes (written when done)
+Kỹ năng `.agents/skills/design-director-blueprint/SKILL.md` (54 dòng) viết 2026-11-20; Mermaid hợp lệ; `check_docs` xanh; ghi vào bảng thuật ngữ và `create-skill`. Theo nhận xét của Owner (vai đạo diễn phải lấy từ ngách, không viết cứng), đổi câu vai trò và thêm hàng "Channel orientation" (`Niche.md`, `rules/00`, `01`, `03`, `Channel/Editorial-and-Trust.md`); bỏ ví dụ giọng kể vì D-151 đã đổi giọng của AMN-13. Owner duyệt: *"i approve task C, plase move to next task"* (chat, 2026-11-20; dịch: tôi duyệt task C, làm task kế).

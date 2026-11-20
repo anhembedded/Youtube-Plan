@@ -28,8 +28,8 @@
 | :--- | :--- | :--- | :-: | :--- |
 | [EPIC-019A](completed/EPIC-019A_set-editorial-direction.md) | Kỹ năng tầng 1 `set-editorial-direction` viết xong và Owner duyệt | None | 🟢 | ✅ Done |
 | [EPIC-019B](completed/EPIC-019B_build-evidence-ledger.md) | Kỹ năng tầng 2 `build-evidence-ledger` viết xong và Owner duyệt | EPIC-019A | 🟡 | ✅ Done |
-| [EPIC-019C](incomplete/EPIC-019C_design-director-blueprint.md) | Kỹ năng tầng 3 `design-director-blueprint` viết xong và Owner duyệt | EPIC-019B | 🟢 | 🟡 In progress |
-| [EPIC-019D](incomplete/EPIC-019D_architect-story.md) | Kỹ năng tầng 4 `architect-story` viết xong và Owner duyệt | EPIC-019C | 🟢 | 🔵 Planned |
+| [EPIC-019C](completed/EPIC-019C_design-director-blueprint.md) | Kỹ năng tầng 3 `design-director-blueprint` viết xong và Owner duyệt | EPIC-019B | 🟢 | ✅ Done |
+| [EPIC-019D](incomplete/EPIC-019D_architect-story.md) | Kỹ năng tầng 4 `architect-story` viết xong và Owner duyệt | EPIC-019C | 🟢 | 🟡 In progress |
 | [EPIC-019E](incomplete/EPIC-019E_write-script.md) | Kỹ năng tầng 5 `write-script` viết xong và Owner duyệt | EPIC-019D | 🟡 | 🔵 Planned |
 | [EPIC-019F](incomplete/EPIC-019F_review-write-storyboard.md) | Rà soát kỹ năng tầng 6 `write-storyboard` và Owner duyệt | EPIC-019E | 🟡 | 🔵 Planned |
 | [EPIC-019G](incomplete/EPIC-019G_review-documentary-script-review.md) | Rà soát kỹ năng tầng 7 `documentary-script-review` và Owner duyệt | EPIC-019F | 🟡 | 🔵 Planned |
@@ -47,6 +47,7 @@
 - Thay đổi mã vidkit.
 
 ## Notes (newest first)
+- **2026-11-20** — EPIC-019C xong, Owner duyệt; EPIC-019D bắt đầu.
 - **2026-11-20** — EPIC-019B xong, Owner duyệt; EPIC-019C bắt đầu.
 - **2026-11-20** — EPIC-019A xong, Owner duyệt; EPIC-019B bắt đầu, kèm quyết định chuyển `evidence/` về `Evidence/` của ngách.
 - **2026-11-20** — Tạo epic từ yêu cầu của Owner; chưa task nào bắt đầu.
