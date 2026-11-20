@@ -61,7 +61,6 @@ flowchart TD
 ## 6. Verification
 - Every item of WORKFLOW_07 ACCEPTANCE is true except the owner signature, which is the gate; its self-check has no "no"; every flagged craft row and every manual check M-1 to M-6 has an answer.
 - Run `python3 .github/scripts/status_page.py`, then `python3 .github/scripts/check_docs.py`, and fix every finding in your own report. Acceptance criteria, checklists and human gates only tighten (invariants 7 and 8).
-- An old S2-layout package (AMN-8 era) is audited with [references/legacy-s2-package-audit.md](references/legacy-s2-package-audit.md).
 
 ## 7. Reporting & Handoff
 - Lead with the conclusion (`Section A` of the rubric: verdict, qualitative score labelled `L3`, stage boundary), then `B` to `K` from [references/review-rubric-and-modes.md](references/review-rubric-and-modes.md) or the subset of the selected mode. Default response language: Vietnamese (keep English script quotes in English).
