@@ -1,7 +1,7 @@
 # 05 — Kịch bản Hoàn chỉnh (Full Script) — Bản Tiếng Việt
 
 - **Video:** Sự kiện Vịnh Bắc Bộ 1964 — Ba tàu Việt Nam, một đêm còn tranh cãi, hai cách nhớ (`gulf-of-tonkin-1964`)
-- **Định dạng:** long (Bản dài 16:9, thời lượng ước tính của kịch bản: 18:27; chưa có bản dựng để đo (D-143))
+- **Định dạng:** long (Bản dài 16:9, thời lượng ước tính của kịch bản: 18:27; chưa có bản dựng để đo; bản EN là bản chuẩn từ 2026-11-20 (D-149), bản VI cần đồng bộ lại)
 - **Ngôn ngữ:** vi (Tiếng Việt)
 - **Vai trò ngôn ngữ:** Ngôn ngữ phát hành song song (theo [D-127](../../../../../../Decisions/D-127_harmonize-video-production-process-rules.md))
 - **Ngách:** AMN-13 (Where They Stood: Vietnam War)

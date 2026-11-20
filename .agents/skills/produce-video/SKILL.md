@@ -76,18 +76,12 @@ flowchart TD
 - **Document pictures from a PDF (2026-11-19):** crop a page of a declassified study to an image with `python3 .agents/skills/produce-video/scripts/pdf_crop.py <pdf> <pdf page> <out.jpg> --box x0 y0 x1 y1` (needs `pypdfium2`; the PDF page number is not the book page number); look at the result, then add a row to `Image-Rights-List.md` before use.
 - **Maps (D-022, D-126):** Assistant generates maps using internal tools (`scripts/maps.py`, vidkit `MapPlate`) obeying the niche pack map policy (AMN-8: D-022, no borders, sea names, Hoàng Sa or Trường Sa; AMN-13: D-108 and D-147, borders drawn, and Hoàng Sa and Trường Sa may appear and be named as Vietnam's). Owner reviews maps on Storyboard before rendering.
 
-### 5a. Storyboard review page (Layer 6, QG-6, owner review)
-- Every `06_VISUAL_STORYBOARD.md` (one per format, `long/` or `short/`; put it in `<format>/<lang>/` when its on-screen text and timing depend on one language) ships with `06_VISUAL_STORYBOARD_review.html` in the same folder. The owner cannot review a shot table of file names and codes; the page shows each shot with its real pictures and clips, the narration of its beat, the shot fields and a Duyệt / Cần sửa / Hỏi lại box with a note.
-- Make it with `python3 .agents/skills/produce-video/scripts/storyboard_html.py <video folder> [--format long] [--lang vi]`. Never edit the HTML by hand: it is derived. Regenerate it after every edit of the storyboard or of the script's beat headings and narration.
-- The command exits 1 and prints `MISSING` lines when a file named in the "Tư liệu nguồn" column is not in `images/` or `clips/`: fix the path or the register before the gate. Shots whose asset is "Asset Spec mới" show a red dashed box ("CHƯA CÓ TƯ LIỆU"); they stay listed in the storyboard's open items.
-- The page also estimates which narration line falls in which shot (140 words per minute for English, `--wpm` to change, off for other languages) and flags a beat whose narration overflows its window; a line never straddles a shot marked "Khoảng lặng". The storyboard follows the approved script, not the other way round: each shot carries out a Visual Cue, Audio Cue and On-screen text line of `05_SCRIPT.md` and the beat windows stay as approved; the storyboard adds a "Khớp kịch bản" table saying which line each shot carries out. A storyboard that needs to differ asks for a script change first (owner approves). QG-6 passes only with no overflow flag.
-- QG-6 pre-gate checklist (in the storyboard) must include: the page exists, was regenerated after the last edit, and prints 0 missing files. Process 3 (`documentary-script-review`) fails a storyboard without a current page.
-- HG-2 asks the owner to review through this page and to hand the notes back (the page's "Sao chép ghi chú"). The page holds third-party pictures: keep it in the repository next to `images/` and `clips/` (it links `../images`, `../clips`) and never publish it.
+### 5a. Storyboard (Layer 6, QG-6)
+- Written with `.agents/skills/write-storyboard/SKILL.md` (shot table, script-match table, review page `06_VISUAL_STORYBOARD_review.html`, QG-6 checklist). The page generator stays at `.agents/skills/produce-video/scripts/storyboard_html.py`.
 
 ### 6. Vidkit Project & Storyboard Preview Gate (D-119)
 - Initialize project under `produce/VP-nnn_<name>/` (`project.json` + `scenes.json`, D-080).
-- Generate static storyboard sheets via `python3 -m vidkit video-frame <project> --all` (1080×1920 preview per scene).
-- **Storyboard Human Gate:** Owner approves camera framings, focal positions (`FOCUS_Y = 860`, D-029), text safe areas, and HUD layouts before voice generation and full rendering.
+- Storyboard preview frames and the owner's framing approval before voice: see `.agents/skills/write-storyboard/SKILL.md` step 9.
 
 ### 7. Voice & Subtitles (D-025, D-045, D-127)
 - Voice generated per channel profile (ElevenLabs Nichalia Schwartz D-025, or owner recorded D-045).

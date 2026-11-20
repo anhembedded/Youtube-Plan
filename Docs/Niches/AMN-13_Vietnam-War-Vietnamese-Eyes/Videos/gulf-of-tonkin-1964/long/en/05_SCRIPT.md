@@ -19,9 +19,9 @@
 | :--- | :--- | :---: | :---: | :---: | :--- |
 | **Pass A: Structural Pass** | Establish narrative backbone, map 100% of the 27 Beats from [04_STORY_ARCHITECTURE.md](../04_STORY_ARCHITECTURE.md), attach evidence codes `[F-n]`, `[I-n]`, `[H-n]` | 1,940 words | — | 2026-11-15 | Structural framework aligned across all 6 sequences and 27 beats |
 | **Pass B: Narrative Pass** | Cinematic voice, atmospheric weight, vivid sensory counterpoints per [D-098](../../../../../../Decisions/D-098_amn13-cinematic-historical-prose.md) | 2,050 words | — | 2026-11-15 | Enhanced visual rhythm, tension on the water, radar ambiguity |
-| **Pass C: Compression Pass** | Streamline syntax, remove rhetorical clutter, break sentences >25 words, verify spoken audio delivery and WPM | 1,979 words | ~142 WPM (~13:55) | 2026-11-19 | Read aloud, cadence refined, silence markers locked |
+| **Pass C: Compression Pass** | Streamline syntax, remove rhetorical clutter, break sentences >25 words, verify spoken audio delivery and WPM | 1,978 words | ~142 WPM (~13:55) | 2026-11-19 | Read aloud, cadence refined, silence markers locked |
 
-- **Total Finished Word Count:** 1,979 words.
+- **Total Finished Word Count:** 1,978 words.
 - **Estimated Reading Time:** ~13 minutes 55 seconds (at ~142 WPM).
 - **Average Reading Speed (WPM):** 142 WPM (within the prescribed range of 130 – 145 WPM for English in [`03_STYLE_GUIDE.md` §2](../../../../rules/03_STYLE_GUIDE.md)).
 
@@ -177,12 +177,13 @@
   > That transmission was an after-action report detailing the sacrifice of two comrades during the battle on the afternoon of August 2. [F-13, F-29]
 
 #### Beat B18 (8:05 - 8:30) — Comrades vs. Boats (The Twist)
-- **Visual Cue:** Extreme close-up zoom (`FX-05`) into page 208 of Robert Hanyok's NSA study (`VA-05b`): Side-by-side comparison of the words `COMRADES` and `BOATS`; bright yellow highlight bar revealing the translation error.
+- **Visual Cue:** Extreme close-up zoom (`FX-05`) into page 208 of Robert Hanyok's NSA study (`VA-05b`), then page 207 (`VA-67`): the words `COMRADES` and `SHIPS` each highlighted on its own page, with its own source label; no claim of error on screen.
 - **Audio Cue:** Teletype **freezes abruptly**; sharp metallic strike chime resonates, marking the moment of cognitive revelation.
 - **Narration:**
-  > But in the NSA translation forwarded to the Pentagon, the phrase 'two comrades' was mistranslated as 'two boats'. [F-29]
-  > A casualty report from August 2 was transformed into fresh proof that North Vietnam had just lost two vessels in combat on the night of August 4. [F-29]
-  > That single document convinced Washington that a battle had indeed taken place. [F-25, F-29, I-02]
+  > The station's English report reads 'two comrades.' [F-39]
+  > The NSA version, sent to Washington, reads 'two ships.' [F-40]
+  > Hanyok says how the wording changed is unknown; he suggests the report may have concerned August 2. [F-41]
+  > That version reached Washington as officials were weighing Captain Herrick's doubts, and Hanyok writes that it was taken as direct evidence. [F-40, F-29]
 
 #### Beat B19 (8:30 - 8:45) — Robert Hanyok's Verdict
 - **Visual Cue:** Cover of Robert Hanyok's declassified study *Spartans in Darkness*; highlighted sentence: `NO ATTACK HAPPENED THAT NIGHT`.

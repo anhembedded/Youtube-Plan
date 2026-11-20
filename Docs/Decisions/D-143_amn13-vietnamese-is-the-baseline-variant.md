@@ -4,7 +4,7 @@
 **Date:** 2026-11-19
 **Status:** Accepted
 **Decided by:** The owner: *"Vậy lấy bản tiếng Việt làm chuẩn đi ní"* (chat, 2026-11-19) — "take the Vietnamese version as the standard".
-**Supersedes / superseded by (optional):** none
+**Supersedes / superseded by (optional):** Bị [D-149](D-149_amn13-tonkin-long-english-is-the-baseline.md) thay (2026-11-20): bản EN là bản chuẩn
 
 | Label | Meaning |
 | :--- | :--- |

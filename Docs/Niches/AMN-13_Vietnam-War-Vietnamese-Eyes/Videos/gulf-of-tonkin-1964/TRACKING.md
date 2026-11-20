@@ -5,8 +5,8 @@
 - **Trục nội dung ([D-142](../../../../Decisions/D-142_amn13-two-content-axes-military-and-human-stories.md)):** **Trục 1 — Military History & Operations** (kết hợp góc nhìn con người thực địa)
 - **Hệ thống kể chuyện:** **A. Military Documentary Storytelling** ([`01_EDITORIAL_RULES.md` §2.A](../../rules/01_EDITORIAL_RULES.md))
 - **Ngày khởi tạo:** 2026-11-13 (Cập nhật cấu trúc 8 tầng: 2026-11-19)
-- **Bản chuẩn của video:** bản tiếng Việt (`long/vi`, [D-143](../../../../Decisions/D-143_amn13-vietnamese-is-the-baseline-variant.md)); bản EN dẫn xuất từ bản VI
-- **Trạng thái tổng thể:** 🟡 In progress (2026-11-19). Bản dài (VI là chuẩn, D-143): Owner đã xem 42 shot trên trang xem duyệt (34 duyệt, 7 cần sửa, 1 hỏi lại); QG-6, QG-7 và HG-2 chờ chạy lại; chưa có giọng đọc nên chưa dựng. Bản ngắn EN: Owner đưa lên làm trước (2026-11-19), chưa bắt đầu; thư mục `short/` mới có mẫu trống. Chờ: PRO-006 và EPIC-018 (hiệu ứng vidkit cho S01, S07, S08, S16, S23, S24, S31, S35)
+- **Bản chuẩn của video:** bản dài tiếng Anh (`long/en`, [D-149](../../../../Decisions/D-149_amn13-tonkin-long-english-is-the-baseline.md), thay D-143 ngày 2026-11-20); bản VI dẫn xuất từ bản EN
+- **Trạng thái tổng thể:** 🟡 In progress (2026-11-19). Bản dài (EN là chuẩn, D-149; storyboard 42 shot còn theo kịch bản VI, phải viết lại theo 27 beat của bản EN): Owner đã xem 42 shot trên trang xem duyệt (34 duyệt, 7 cần sửa, 1 hỏi lại); QG-6, QG-7 và HG-2 chờ chạy lại; chưa có giọng đọc nên chưa dựng. Bản ngắn EN: Owner đưa lên làm trước (2026-11-19), chưa bắt đầu; thư mục `short/` mới có mẫu trống. Chờ: PRO-006 và EPIC-018 (hiệu ứng vidkit cho S01, S07, S08, S16, S23, S24, S31, S35)
 
 ---
 
@@ -46,6 +46,7 @@
 | :---: | :---: | :---: | :---: | :--- | :--- | :---: |
 | 2026-11-15 | `long/en`, `long/vi` | `QG-7` | `QG-5`, `QG-6` | Rà soát độc lập phát hiện `VA-05b`, `VA-05c` tự thiết kế nhìn giống hình tạo sinh và bản đồ thiếu đường biên giới đất liền | Thay bằng ảnh cắt trang 208 thật của báo cáo NSA (`VA-05b`), ảnh thủy thủ USS Buck (`VA-05c`), thẻ `FX-07` và bản đồ 4 cấp của bộ công cụ (`VA-63`..`VA-66`, [D-108](../../../../Decisions/D-108_amn13-maps-borders-and-zoom-in.md), [D-120](../../../../Decisions/D-120_amn13-use-kit-graphics-replace-designed-ones.md)) | 🟢 Đã khắc phục |
 | 2026-11-19 | `long/en`, `long/vi` | `HG-2` (chuẩn bị) | `QG-6` | Owner chốt bản VI là chuẩn ([D-143](../../../../Decisions/D-143_amn13-vietnamese-is-the-baseline-variant.md)) và duyệt 4 sửa đổi storyboard: shot S10, S37, S40 đổi nội dung; nguyên tắc nhịp đổi thành 6 đến 10 giây; mốc 42 shot tính lại theo kịch bản VI (18:27) | Sửa storyboard (`06_VISUAL_STORYBOARD.md` §4.3 và §5); QG-6 và QG-7 cần chạy lại; đã sửa mã VA sai trong dòng cue của `vi/05_SCRIPT.md` (lời dẫn không đổi) và 5 shot sai mô tả (storyboard §4.4); còn mở: 31 shot dài hơn 15 giây (đề xuất tách ở §6, chưa duyệt), các tư liệu chưa có (§6) và ảnh Morse, Gruening chưa xác minh | 🟡 Cần duyệt lại |
+| 2026-11-20 | `long/en` | `QG-5` | `QG-5` | Beat B18 viết "mistranslated" và "convinced Washington", vượt nguồn (Hanyok nói không rõ bản dịch đổi thế nào, chỉ suy đoán) | Viết lại B18 theo F-39 đến F-41 (hai bản đọc, cách chữ đổi chưa rõ, bản NSA được dùng như bằng chứng trực tiếp); sửa shot S31 theo kịch bản; bản VI và bản thiết kế đạo diễn còn câu "chữ dịch sai" chưa kiểm | Owner duyệt lại QG-5 bản EN |
 
 ---
 
