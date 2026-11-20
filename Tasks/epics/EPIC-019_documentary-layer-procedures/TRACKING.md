@@ -1,0 +1,64 @@
+# EPIC-019 — Tracking
+
+- **Epic:** [EPIC-019](README.md)
+- **Status:** 🔵 Planned
+- **Target completion:** None — không có hạn; mỗi kỹ năng chờ Owner duyệt trước khi kỹ năng kế tiếp bắt đầu
+- **Renders:** GitHub Markdown, VS Code Mermaid preview, or mermaid.live.
+
+---
+
+## 1. Schedule (Gantt)
+
+```mermaid
+gantt
+    title EPIC-019 - Mỗi tầng một kỹ năng
+    dateFormat  YYYY-MM-DD
+    axisFormat  %d/%m
+    todayMarker stroke-width:2px,stroke:#d33,opacity:0.6
+
+    section Phases
+    Lập epic và task :done, s1, 2026-11-20, 1d
+
+    section Work
+    EPIC-019A set-editorial-direction :a, after s1, 1d
+    EPIC-019B build-evidence-ledger :b, after a, 1d
+    EPIC-019C design-director-blueprint :c, after b, 1d
+    EPIC-019D architect-story :d, after c, 1d
+    EPIC-019E write-script :e, after d, 1d
+    EPIC-019F rà soát write-storyboard :f, after e, 1d
+    EPIC-019G rà soát documentary-script-review :g, after f, 1d
+    EPIC-019H validate-production :h, after g, 1d
+    EPIC-019I bỏ produce-video :i, after h, 1d
+```
+
+---
+
+## 2. Task matrix
+
+| Id | Task | Branch / PR | Risk | Status | Target / Merged |
+| :--- | :--- | :--- | :-: | :--- | :--- |
+| [EPIC-019A](incomplete/EPIC-019A_set-editorial-direction.md) | Kỹ năng tầng 1 `set-editorial-direction` viết xong và Owner duyệt | — | 🟢 | 🔵 Planned | — |
+| [EPIC-019B](incomplete/EPIC-019B_build-evidence-ledger.md) | Kỹ năng tầng 2 `build-evidence-ledger` viết xong và Owner duyệt | — | 🟡 | 🔵 Planned | — |
+| [EPIC-019C](incomplete/EPIC-019C_design-director-blueprint.md) | Kỹ năng tầng 3 `design-director-blueprint` viết xong và Owner duyệt | — | 🟢 | 🔵 Planned | — |
+| [EPIC-019D](incomplete/EPIC-019D_architect-story.md) | Kỹ năng tầng 4 `architect-story` viết xong và Owner duyệt | — | 🟢 | 🔵 Planned | — |
+| [EPIC-019E](incomplete/EPIC-019E_write-script.md) | Kỹ năng tầng 5 `write-script` viết xong và Owner duyệt | — | 🟡 | 🔵 Planned | — |
+| [EPIC-019F](incomplete/EPIC-019F_review-write-storyboard.md) | Rà soát kỹ năng tầng 6 `write-storyboard` và Owner duyệt | — | 🟡 | 🔵 Planned | — |
+| [EPIC-019G](incomplete/EPIC-019G_review-documentary-script-review.md) | Rà soát kỹ năng tầng 7 `documentary-script-review` và Owner duyệt | — | 🟡 | 🔵 Planned | — |
+| [EPIC-019H](incomplete/EPIC-019H_validate-production.md) | Kỹ năng tầng 8 `validate-production` viết xong và Owner duyệt | — | 🟡 | 🔵 Planned | — |
+| [EPIC-019I](incomplete/EPIC-019I_retire-produce-video.md) | Bỏ kỹ năng `produce-video` | — | 🔴 | 🔵 Planned | — |
+
+---
+
+## 3. Log
+
+| Date | Item | Event and outcome |
+| :--- | :--- | :--- |
+| 2026-11-20 | Scaffold | Tạo epic và 9 task con từ yêu cầu của Owner; chưa làm task nào. |
+
+---
+
+## 4. Blockers and dependencies
+
+| Blocker or dependency | Tasks affected | Resolution / owner | Status |
+| :--- | :--- | :--- | :--- |
+| Owner duyệt từng kỹ năng trước khi bắt đầu kỹ năng kế tiếp | EPIC-019B đến EPIC-019I | Owner | 🟡 Open |
