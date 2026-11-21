@@ -138,19 +138,18 @@ All archival images, combat charts, and declassified dispatches are in the Publi
 
 ---
 
-## 5. Hình ảnh Đại diện Chính thức (Official 16:9 Landscape Thumbnail)
+## 5. Ba Cặp Tiêu Đề và Thumbnail A/B Testing (YouTube Studio)
 
-- **Phương án chính thức đã chọn:** [photo-set/thumbnail_16x9.jpg](../../../photo-set/thumbnail_16x9.jpg) — Phong cách điều tra giải mật (Johnny Harris / Vox Style).
-  - **Kích thước:** `1920 × 1080` (chuẩn Full HD 16:9 màn hình ngang).
-  - **Dung lượng:** 549 KB (đạt chuẩn tải lên YouTube dưới 2MB).
-  - **Huy hiệu ngữ cảnh:** `DECLASSIFIED ARCHIVE` (đỏ) & `GULF OF TONKIN · 1964` (vàng kim) neo chắc bối cảnh lịch sử.
-  - **Chữ chính trên Thumbnail:** **`THE LIE THAT STARTED VIETNAM.`** (Trắng viền đen kết hợp vàng kim tương phản cao, dễ đọc trên di động).
-  - **Chi tiết tài liệu mật:** `NSA DECLASSIFIED CABLE #T10-64` kèm trích đoạn *"Sacrificed Two Comrades" became "Two Ships"*.
-  - **Chân dung trung tâm:** Tổng thống Lyndon B. Johnson phát biểu trong không gian chiaroscuro.
+Toàn bộ 3 mẫu đều thiết kế chuẩn 16:9 (1920 × 1080), dưới 5 từ, tương phản cao theo nguyên lý vidIQ 2026:
 
-- **Phương án dự phòng A/B testing (Màn hình radar & Bí ẩn trận đánh ma):**
-  - Tệp: `Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Channel/Art/thumbnail-US-style-B-lemmino-radar.jpg` (1920×1080)
-  - Chữ trên ảnh: **`IT NEVER HAPPENED.`** (Đỏ viền trắng) / *Gulf of Tonkin: The Phantom Radar*.
+| Thứ tự thử (Slot) | Tiêu đề (Title) | Thumbnail JPG (1920 × 1080) | Ý tưởng chủ đạo |
+| :---: | :--- | :--- | :--- |
+| **Slot 1 (A — Ưu tiên)** | `The Attack That Never Happened: Gulf of Tonkin 1964` | [2 MEN ➔ BECAME ➔ 2 SHIPS](../../../photo-set/thumbnail_A_two-men-two-ships.jpg) | Bức điện mật mờ + Chân dung LBJ ánh sáng chiaroscuro |
+| **Slot 2 (B — Chiến thuật)** | `Declassified NSA Files: The Gulf of Tonkin 1964 Mystery` | [NO ATTACK? / AUGUST 4, 1964](../../../photo-set/thumbnail_B_no-attack.jpg) | Pháo hạm nổ súng rực lửa trong đêm bão đối diện biển trống |
+| **Slot 3 (C — Chính trị)** | `Gulf of Tonkin 1964: What Both Sides Actually Saw` | [THE TONKIN LIE?](../../../photo-set/thumbnail_C_the-tonkin-lie.jpg) | LBJ chiếm 40% khung hình + Hồ sơ mật Nhà Trắng |
+
+- **Bản mặc định của repository:** [photo-set/thumbnail_16x9.jpg](../../../photo-set/thumbnail_16x9.jpg) (đồng bộ với Phương án A).
+- Nguồn và điều kiện sử dụng ảnh tại [hồ sơ tư liệu](../../../02_SOURCE_DOSSIER.md).
 
 ---
 
