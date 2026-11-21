@@ -144,11 +144,12 @@ Toàn bộ 3 mẫu đều thiết kế chuẩn 16:9 (1920 × 1080), dưới 5 t�
 
 | Thứ tự thử (Slot) | Tiêu đề (Title) | Thumbnail JPG (1920 × 1080) | Ý tưởng chủ đạo |
 | :---: | :--- | :--- | :--- |
-| **Slot 1 (A — Ưu tiên)** | `The Attack That Never Happened: Gulf of Tonkin 1964` | [2 MEN BECAME 2 SHIPS](../../../photo-set/thumbnail_1_2-men-became-2-ships.jpg) | Bản dịch mật NSA ("Two Comrades" ➔ "Two Ships") + Chân dung Tổng thống Lyndon B. Johnson + USS Maddox |
-| **Slot 2 (B — Chiến thuật)** | `Declassified NSA Files: The Gulf of Tonkin 1964 Mystery` | [300 SHELLS NO ENEMY?](../../../photo-set/thumbnail_2_300-shells-no-enemy.jpg) | Tháp pháo tuần dương hạm nổ lửa rực trong đêm 4/8 đối diện biển trống không bóng địch |
-| **Slot 3 (C — Đối lập 2 đêm)** | `Gulf of Tonkin 1964: What Both Sides Actually Saw` | [ONE REAL. ONE PHANTOM.](../../../photo-set/thumbnail_3_one-real-one-phantom.jpg) | Đường xé giấy chia đôi: 2/8 Tàu phóng lôi 333 chạm trán thực tế vs 4/8 Đêm bão bóng ma radar |
+| **Slot 1 (A — Ưu tiên)** | `The Attack That Never Happened: Gulf of Tonkin 1964` | [2 MEN BECAME 2 SHIPS](./thumbnail_1_2-men-became-2-ships.jpg) | Bản dịch mật NSA ("Two Comrades" ➔ "Two Ships") + Chân dung Tổng thống Lyndon B. Johnson + USS Maddox |
+| **Slot 2 (B — Chiến thuật)** | `Declassified NSA Files: The Gulf of Tonkin 1964 Mystery` | [300 SHELLS NO ENEMY?](./thumbnail_2_300-shells-no-enemy.jpg) | Tháp pháo tuần dương hạm nổ lửa rực trong đêm 4/8 đối diện biển trống không bóng địch |
+| **Slot 3 (C — Đối lập 2 đêm)** | `Gulf of Tonkin 1964: What Both Sides Actually Saw` | [ONE REAL. ONE PHANTOM.](./thumbnail_3_one-real-one-phantom.jpg) | Đường xé giấy chia đôi: 2/8 Tàu phóng lôi 333 chạm trán thực tế vs 4/8 Đêm bão bóng ma radar |
 
-- **Bản mặc định của repository:** [photo-set/thumbnail_16x9.jpg](../../../photo-set/thumbnail_16x9.jpg) (đồng bộ với Slot 1).
+- **Bản mặc định của thư mục publish:** [thumbnail_16x9.jpg](./thumbnail_16x9.jpg) (đồng bộ với Slot 1).
+- **Lưu trữ gốc photo-set:** [photo-set/thumbnail_16x9.jpg](../../../photo-set/thumbnail_16x9.jpg).
 - Nguồn và điều kiện sử dụng ảnh tại [hồ sơ tư liệu](../../../02_SOURCE_DOSSIER.md).
 
 ---
