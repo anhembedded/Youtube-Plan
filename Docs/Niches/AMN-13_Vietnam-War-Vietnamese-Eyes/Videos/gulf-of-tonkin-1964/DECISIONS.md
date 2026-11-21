@@ -14,3 +14,4 @@ Tập hợp các quyết định sáng tạo, lựa chọn kỹ thuật và th�
 | :---: | :---: | :--- | :--- | :--- | :--- | :---: |
 | `VD-01` | 2026-11-18 | Tầng 1: Biên tập | Lựa chọn giữa góc nhìn diễn biến sự kiện hay góc nhìn số phận nhân chứng | Chọn góc nhìn số phận nhân chứng | Tạo sự gắn kết cảm xúc mạnh hơn; đánh đổi: cần thêm nguồn hồi ký sơ cấp | Biên tập viên |
 | `VD-02` | 2026-11-18 | Tầng 3: Đạo diễn | Tốc độ nhịp phim: chọn nhịp chậm suy tư hay dồn dập | Chọn nhịp chậm suy tư kết hợp khoảng lặng | Giữ độ sâu chiêm nghiệm; đánh đổi: cần hook thị giác cực mạnh ở 5s đầu | Đạo diễn |
+| `VD-03` | 2026-11-21 | Tầng 6: Storyboard bản dài | Shot S48, tiếng bắn xa B13 và 10 chỗ lệch kịch bản ở storyboard §4 | S48 phương án A (hai trang lần lượt); B13 `SFX-13` thưa −30 dB; sửa kịch bản `long/en/05_SCRIPT.md` theo đề nghị §4 | Giữ đúng cue đã duyệt của B18; lời đọc chỉ nói điều sổ bằng chứng đỡ được; đánh đổi: S48 giống cách mở trang của Short | Owner |

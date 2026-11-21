@@ -121,7 +121,7 @@
 | B10 | sóng ban ngày `SFX-03`; âm trầm báo điềm | `SFX-03`; `BGM-10`, `SFX-15` | |
 | B11 | sấm xa `SFX-17`; gió `SFX-10` | `SFX-15` night-storm; `SFX-24` wind-deck | `SFX-17` kho là nhiễu vô tuyến |
 | B12 | sonar `SFX-15`; nhiễu VHF `SFX-13` | `SFX-16` sonar-ping; `SFX-17` radio-static; `SFX-11` | |
-| B13 | pháo liên tục `SFX-24`; vỏ đạn rơi; không tiếng trúng đích | `SFX-13` thưa −30 dB; bỏ vỏ đạn | chờ Owner chọn (storyboard §4 mục 3) |
+| B13 | pháo liên tục `SFX-24`; vỏ đạn rơi; không tiếng trúng đích | `SFX-13` thưa −30 dB; bỏ vỏ đạn | Owner chọn 2026-11-21: `SFX-13` thưa |
 | B14 | teletype `SFX-08`; dây hạ | `SFX-27` teleprinter; `SFX-28` | `SFX-08` kho là bát hát |
 | B15 | xì xào phòng họp `SFX-18`; đồng hồ | `SFX-18`; `SFX-32` clock-tick-slow | |
 | B16 | Morse `SFX-07`; dây điều tra `BGM-03` | `SFX-17`, `SFX-27`; `BGM-10` | |
