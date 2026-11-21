@@ -138,33 +138,19 @@ All archival images, combat charts, and declassified dispatches are in the Publi
 
 ---
 
-## 5. Ý tưởng Hình ảnh Đại diện (Thumbnail Concepts — 16:9 1920×1080)
+## 5. Hình ảnh Đại diện Chính thức (Official 16:9 Landscape Thumbnail)
 
-- **Quy chuẩn kỹ thuật:** Kích thước 1920×1080 hoặc 1280×720, tỷ lệ 16:9, dung lượng dưới 2MB, tương phản cao, chữ tối đa 3-4 từ ngữ kích thích tò mò theo nguyên lý Story Gap (`references/packaging-and-hooks.md`).
+- **Phương án chính thức đã chọn:** [photo-set/thumbnail_16x9.jpg](../../../photo-set/thumbnail_16x9.jpg) — Phong cách điều tra giải mật (Johnny Harris / Vox Style).
+  - **Kích thước:** `1920 × 1080` (chuẩn Full HD 16:9 màn hình ngang).
+  - **Dung lượng:** 549 KB (đạt chuẩn tải lên YouTube dưới 2MB).
+  - **Huy hiệu ngữ cảnh:** `DECLASSIFIED ARCHIVE` (đỏ) & `GULF OF TONKIN · 1964` (vàng kim) neo chắc bối cảnh lịch sử.
+  - **Chữ chính trên Thumbnail:** **`THE LIE THAT STARTED VIETNAM.`** (Trắng viền đen kết hợp vàng kim tương phản cao, dễ đọc trên di động).
+  - **Chi tiết tài liệu mật:** `NSA DECLASSIFIED CABLE #T10-64` kèm trích đoạn *"Sacrificed Two Comrades" became "Two Ships"*.
+  - **Chân dung trung tâm:** Tổng thống Lyndon B. Johnson phát biểu trong không gian chiaroscuro.
 
-### Phương án A (Hành động & Pháo hạm — Khuyến nghị thử nghiệm chính):
-- **Hình ảnh nền:** Bức ảnh tư liệu giải mật chụp từ tàu USS Maddox (`VA-02` / `VA-10` - NARA/NHHC), cận cảnh chiếc tàu phóng lôi Việt Nam đang lao đi giữa làn cột nước đạn pháo 5-inch nổ tung tóe. Tông màu làm sắc nét (vintage contrast), tăng sắc ấm nhẹ của khói pháo.
-- **Chữ trên Thumbnail (Text):** 
-```text
-DID IT HAPPEN?
-```
-*(Font chữ: Barlow Condensed hoặc Montserrat Extra Bold, màu vàng kim `#D6A84E` hoặc trắng sáng viền đen, đặt ở 1/3 góc trái, kích thước lớn dễ đọc trên màn hình điện thoại).*
-
-### Phương án B (Bí ẩn Màn hình Radar & Cơn bão đêm):
-- **Hình ảnh nền:** Màn hình quét radar xanh thẫm trong phòng chỉ huy CIC tối đen (`VA-05c`/`VA-05d`), những đốm tín hiệu mờ ảo giữa biển động sấm chớp rực sáng.
-- **Chữ trên Thumbnail (Text):**
-```text
-THE GHOST AMBUSH
-```
-*(Tương phản xanh phosphor radar và chữ vàng nổi bật, kích thích trí tò mò về trận đánh ma).*
-
-### Phương án C (Bản dịch giải mật & Nghịch lý):
-- **Hình ảnh nền:** Phóng to tài liệu giải mật NSA (`VA-05b`) với hai cụm từ tương phản được đánh dấu: `"TWO COMRADES"` (đỏ) đối chiếu với `"TWO SHIPS"` (vàng).
-- **Chữ trên Thumbnail (Text):**
-```text
-THE FATAL TRANSLATION
-```
-*(Nhắm tới đối tượng khán giả mê nghiên cứu lịch sử và các tài liệu mật quân sự).*
+- **Phương án dự phòng A/B testing (Màn hình radar & Bí ẩn trận đánh ma):**
+  - Tệp: `Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Channel/Art/thumbnail-US-style-B-lemmino-radar.jpg` (1920×1080)
+  - Chữ trên ảnh: **`IT NEVER HAPPENED.`** (Đỏ viền trắng) / *Gulf of Tonkin: The Phantom Radar*.
 
 ---
 
