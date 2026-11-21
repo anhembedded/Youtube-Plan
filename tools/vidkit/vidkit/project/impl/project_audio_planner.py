@@ -33,9 +33,9 @@ class ProjectAudioPlanner(AudioPlanner):
             with guarded(file, s.name):
                 fx_list = [getattr(l, "fx", "") for l in s.layers]
                 sfx_ids = {sfx.id for sfx in s.sfx}
-                if "FX-25" in fx_list and not any(sid in sfx_ids for sid in ("SFX-12", "SFX-13", "SFX-02", "SFX-19")):
-                    raise VidkitError("scene has FX-25 artillery flash without synchronized artillery SFX cue (LINT-SFX-SYNC)",
-                                      file=file, scene=s.name, fix="add an SFX-12, SFX-13 or SFX-19 cue to `sfx`")
+                if "FX-25" in fx_list and not any(sid in sfx_ids for sid in ("SFX-12", "SFX-13", "SFX-02", "SFX-19", "SFX-50")):
+                    raise VidkitError("scene has FX-25 flash without synchronized audio SFX cue (LINT-SFX-SYNC)",
+                                      file=file, scene=s.name, fix="add an SFX-12, SFX-13, SFX-19 or SFX-50 cue to `sfx`")
                 if "FX-27" in fx_list and "SFX-16" not in sfx_ids:
                     raise VidkitError("scene has FX-27 sonar rings without synchronized sonar SFX cue (LINT-SFX-SYNC)",
                                       file=file, scene=s.name, fix="add an SFX-16 cue to `sfx`")

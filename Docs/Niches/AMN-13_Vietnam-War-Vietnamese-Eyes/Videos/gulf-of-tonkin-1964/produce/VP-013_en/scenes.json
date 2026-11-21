@@ -15,7 +15,7 @@
     "SFX-12": -18.5,
     "SFX-13": -19.5,
     "SFX-14": -19.5,
-    "SFX-15": -21.5,
+    "SFX-15": -8.0,
     "SFX-16": -18.0,
     "SFX-17": -25.5,
     "SFX-18": -25.5,
@@ -34,7 +34,8 @@
     "SFX-32": -23.5,
     "SFX-33": -22.0,
     "SFX-45": -24.5,
-    "SFX-46": -22.5
+    "SFX-46": -22.5,
+    "SFX-50": -14.0
   },
   "pictures": {
     "VA-01": "VA-01_NH-97908_Maddox-1964-03-21.jpg",
@@ -1075,21 +1076,39 @@
           ]
         },
         {
-          "id": "SFX-19",
+          "id": "SFX-50",
           "at": 18.0,
-          "seconds": 2.8,
+          "seconds": 5.0,
           "fade": [
             0.05,
             0.8
           ]
         },
         {
-          "id": "SFX-12",
-          "at": 24.5,
-          "seconds": 1.9,
+          "id": "SFX-50",
+          "at": 21.2,
+          "seconds": 5.0,
           "fade": [
             0.05,
-            0.6
+            0.8
+          ]
+        },
+        {
+          "id": "SFX-50",
+          "at": 24.5,
+          "seconds": 4.5,
+          "fade": [
+            0.05,
+            0.8
+          ]
+        },
+        {
+          "id": "SFX-50",
+          "at": 26.8,
+          "seconds": 4.0,
+          "fade": [
+            0.05,
+            0.8
           ]
         }
       ]
@@ -1245,55 +1264,10 @@
             16.031
           ],
           "category": "photo",
-          "text": "NHHC · photo taken from USS Maddox, Aug 2 · 3 warning shots · U.S. record (F-23)",
+          "text": "NHHC · Photo from USS Maddox · Three 5-inch warning shots fired (F-23)",
           "badge": "PHOTO",
           "country": "US",
           "y": 0.06
-        },
-        {
-          "fx": "FX-07",
-          "lines": [
-            {
-              "text": "Warning shot 1",
-              "style": "strong"
-            }
-          ],
-          "span": [
-            8.015,
-            16.031
-          ],
-          "y": 0.28,
-          "size": 32
-        },
-        {
-          "fx": "FX-07",
-          "lines": [
-            {
-              "text": "Warning shot 2",
-              "style": "strong"
-            }
-          ],
-          "span": [
-            9.618,
-            16.031
-          ],
-          "y": 0.37,
-          "size": 32
-        },
-        {
-          "fx": "FX-07",
-          "lines": [
-            {
-              "text": "Warning shot 3",
-              "style": "strong"
-            }
-          ],
-          "span": [
-            11.221,
-            16.031
-          ],
-          "y": 0.46,
-          "size": 32
         },
         {
           "fx": "FX-02",
