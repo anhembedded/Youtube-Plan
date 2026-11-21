@@ -122,17 +122,22 @@ class Dateline(Overlay):
         fill_col = self._style.fill(ctx.theme)
         out_col = self._style.outline(ctx.theme)
         sbox = (x0 - px0, y0 - py0, x1 - px0, y1 - py0)
-        d.rounded_rectangle(sbox, radius=radius, fill=fill_col + (round(255 * amount * ctx.theme.panel_opacity),),
-                            outline=out_col + (round(220 * amount),), width=rule_w)
+        if ctx.theme.panel_opacity > 0.0:
+            d.rounded_rectangle(sbox, radius=radius, fill=fill_col + (round(255 * amount * ctx.theme.panel_opacity),),
+                                outline=out_col + (round(220 * amount),), width=rule_w)
+            if stripe_w > 0:
+                d.rectangle((x0 - px0, y0 - py0, x0 + stripe_w - px0, y1 - py0), fill=ctx.theme.accent + (round(255 * amount),))
 
-        if stripe_w > 0:
-            d.rectangle((x0 - px0, y0 - py0, x0 + stripe_w - px0, y1 - py0), fill=ctx.theme.accent + (round(255 * amount),))
-
-        tx = x0 + stripe_w + pad_h - px0
+        tx = x0 + (stripe_w + pad_h if ctx.theme.panel_opacity > 0.0 else pad_h) - px0
         ty = y0 + pad_v - py0
-        text_col = self._style.ink(ctx.theme)
+        text_col = self._style.ink(ctx.theme) if ctx.theme.panel_opacity > 0.0 else ctx.theme.text
         for i, line in enumerate(lines):
-            draw_spaced(d, (tx, ty + i * round(font.size * 1.30)), line, font, text_col + (round(255 * amount),), ctx.theme.caps_tracking)
+            ly = ty + i * round(font.size * 1.30)
+            if ctx.theme.panel_opacity == 0.0:
+                sw = max(1, round(2 * k))
+                for dx, dy in ((-sw, 0), (sw, 0), (0, -sw), (0, sw), (-sw, -sw), (sw, -sw), (-sw, sw), (sw, sw)):
+                    draw_spaced(d, (tx + dx, ly + dy), line, font, ctx.theme.stroke + (round(255 * amount),), ctx.theme.caps_tracking)
+            draw_spaced(d, (tx, ly), line, font, text_col + (round(255 * amount),), ctx.theme.caps_tracking)
 
         return ImagePatch(card_layer, (px0, py0), False, None, frame_size)
 
