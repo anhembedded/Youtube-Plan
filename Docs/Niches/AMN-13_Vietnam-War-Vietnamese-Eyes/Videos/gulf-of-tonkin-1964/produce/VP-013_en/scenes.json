@@ -2865,7 +2865,7 @@
             7.915,
             15.83
           ],
-          "source": "S?m S?n today"
+          "source": "Sầm Sơn today"
         }
       ],
       "cameras": {
@@ -5021,13 +5021,16 @@
           ]
         },
         {
-          "fx": "FX-20",
+          "fx": "FX-07",
           "span": [
             19.335,
             24.789
           ],
-          "text": "Reached Washington mid-afternoon, Aug 4",
-          "y": 0.17
+          "lines": ["Reached Washington mid-afternoon, Aug 4"],
+          "size": 44,
+          "panel": false,
+          "column": "left",
+          "y": 0.19
         }
       ],
       "cameras": {
@@ -6866,7 +6869,7 @@
             ]
           ],
           "labels": [
-            "A Vietnamese commander's account",
+            "Colonel Nguyễn Xuân Bột",
             "An American captain's doubt"
           ],
           "span": [
@@ -7064,7 +7067,7 @@
             13.404,
             19.547
           ],
-          "source": "S?m S?n today"
+          "source": "Sầm Sơn today"
         }
       ],
       "cameras": {

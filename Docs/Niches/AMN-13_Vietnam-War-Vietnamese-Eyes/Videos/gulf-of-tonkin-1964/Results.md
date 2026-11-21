@@ -22,6 +22,17 @@
 ## 2. Số đo Hiệu quả theo Từng Biến thể (Variant Analytics Snapshots)
 
 ### 2.0 Kiểm bản dựng kỹ thuật trước khi đăng (Pre-publish Technical Verification)
+- **Bản Dài 16:9 tiếng Anh (`VP-013_en`):**
+  - File: `produce/VP-013_en/build/gulf-of-tonkin-1964_CTA-hoan-chinh.mp4` (bản dựng chất lượng cuối `--quality final` tích hợp flotilla mở đầu và CTA kết thúc)
+  - Độ dài: 555.03 giây (09:15, 1920×1080 ngang 16:9, 30 fps)
+  - Dung lượng: 413.3 MiB (thư mục `build/` ngoại lệ dung lượng theo D-141)
+  - SHA-256 (12 ký tự): `01be7ce9eab6`
+  - Full SHA-256: `01be7ce9eab6baf9a997632e929e0e74c14510e35bc335449d3a06fc29055d73`
+  - Âm thanh: AU-1 (-14.8 LUFS, PASS), AU-2 (-1.5 dBTP, PASS), tích hợp âm thanh sấm sét SFX-50 tại SC-4, pháo hạm SFX-12 tại SC-5 và SC-14
+  - Phụ đề: `produce/VP-013_en/build/gulf-of-tonkin-1964.srt` đồng bộ 27 beats
+  - Gói xuất bản: [long/en/publish/Publish-Pack.md](long/en/publish/Publish-Pack.md) đã hoàn tất 3 tiêu đề, mô tả kèm mốc thời gian chi tiết, bình luận ghim D-053 và ý tưởng ảnh bìa
+  - Trạng thái kiểm duyệt: Sẵn sàng cho owner kiểm tra trên điện thoại (Human Gate HG-3)
+
 - **Bản Short tiếng Anh (`VP-011_en`):**
   - File: `produce/VP-011_en/build/gulf-of-tonkin-1964.mp4` (bản dựng chất lượng cuối `--quality final`)
   - Độ dài: 87.47 giây (1080×1920 dọc 9:16, 30 fps, 2624 frames)
