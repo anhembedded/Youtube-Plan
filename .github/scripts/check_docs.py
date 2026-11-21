@@ -464,14 +464,14 @@ def check_agent_paths():
         for n, line in enumerate(read(f).splitlines(), 1):
             for path in AGENT_PATH.findall(line):
                 path = path.rstrip(".,;:")
-                if any(c in path for c in "<>{}*"):
+                if path == ".agents/HANDOVER.md" or any(c in path for c in "<>{}*"):
                     continue
                 if not os.path.exists(os.path.join(ROOT, path)):
                     fail(f, f"line {n}: path does not exist: {path}")
 
 
 def check_gemini_instructions():
-    """EPIC-015A: GEMINI.md must load core rules and include handover starting instructions."""
+    """EPIC-015A: GEMINI.md loads core rules and describes optional handovers."""
     if not os.path.exists(os.path.join(ROOT, "GEMINI.md")):
         fail("GEMINI.md", "missing file")
         return
@@ -488,7 +488,7 @@ def check_gemini_instructions():
 
     # Check handover and session start instructions
     if ".agents/HANDOVER.md" not in text:
-        fail("GEMINI.md", "starting a session must instruct reading .agents/HANDOVER.md first")
+        fail("GEMINI.md", "starting a session must explain the optional .agents/HANDOVER.md")
     if "Docs/README.md" not in text or "Resume" not in text:
         fail("GEMINI.md", "starting a session must instruct reading Docs/README.md §1 and ## Resume sections")
 

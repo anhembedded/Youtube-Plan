@@ -1,7 +1,7 @@
 # 05 — Full Script — English Edition
 
 - **Video:** The Gulf of Tonkin Incident 1964 — Two Days, One Phantom Night, Two Ways of Remembering (`gulf-of-tonkin-1964`)
-- **Format:** long (16:9 Long-form Documentary, Estimated runtime: 13:15, Target: 12:00 – 14:00)
+- **Format:** long (16:9 documentary; target: 12:00 – 14:00; actual runtime awaits the voice recording)
 - **Language:** en (English)
 - **Language Role:** Official International Release (per [D-088](../../../../../../Decisions/D-088_amn13-start-shorts-long-form-main.md) and [D-127](../../../../../../Decisions/D-127_harmonize-video-production-process-rules.md))
 - **Niche:** AMN-13 (Where They Stood: Vietnam War)
@@ -21,9 +21,7 @@
 | **Pass B: Narrative Pass** | Cinematic voice, atmospheric weight, vivid sensory counterpoints per [D-098](../../../../../../Decisions/D-098_amn13-cinematic-historical-prose.md) | 2,050 words | — | 2026-11-15 | Enhanced visual rhythm, tension on the water, radar ambiguity |
 | **Pass C: Compression Pass** | Streamline syntax, remove rhetorical clutter, break sentences >25 words, verify spoken audio delivery and WPM | 1,978 words | ~142 WPM (~13:55) | 2026-11-19 | Read aloud, cadence refined, silence markers locked |
 
-- **Total Finished Word Count:** 1,978 words.
-- **Estimated Reading Time:** ~13 minutes 55 seconds (at ~142 WPM).
-- **Average Reading Speed (WPM):** 142 WPM (within the prescribed range of 130 – 145 WPM for English in [`03_STYLE_GUIDE.md` §2](../../../../rules/03_STYLE_GUIDE.md)).
+- The pass counts above are historical draft notes, not a measurement of the current narration. The actual reading speed and runtime await the recorded voice; the beat windows below are planning estimates.
 
 ---
 
@@ -170,7 +168,7 @@
   > According to NSA historian Robert Hanyok, part of the answer lay inside the cryptologic intercept rooms of the National Security Agency. [F-12, F-14, I-02]
 
 #### Beat B17 (7:30 - 8:05) — The Intercepted Transmission
-- **Visual Cue:** Map of intercept stations at Phú Bài and San Miguel (`VA-21`); radio wave graphics; card `intercepted Aug 4, 1550Z`.
+- **Visual Cue:** Schematic map of intercept stations at Phú Bài and San Miguel (`FX-08`); radio wave graphics; card `intercepted Aug 4, 1550Z`.
 - **Audio Cue:** Shortwave radio static (`SFX-17`); slow intermittent teleprinter (`SFX-27`).
 - **Narration:**
   > That evening, a listening post at Phú Bài had flagged an ambiguous intercept as a possible threat to the American ships. [F-12]
@@ -265,7 +263,7 @@
 
 ## 3. Spoken Word Audio Check
 
-- [x] **Full Verbal Read-Through:** Tested aloud from start to finish; speech cadence is natural, rhythmic, and clear.
-- [x] **Sentence Length Control:** Sentences kept under 25 words with distinct punctuation pauses for natural breathing.
+- [ ] **Full Verbal Read-Through:** Listen to the complete generated voice and check cadence and clarity.
+- [ ] **Sentence Length Control:** Check longer sentences by ear when the generated voice is available.
 - [x] **Vietnamese Name Pronunciation:** Retained exact diacritics and phonetics for English voiceover narration.
 - [x] **100% Evidence Citation:** Every factual statement references its respective verified ID from `02_SOURCE_DOSSIER.md`.

@@ -21,7 +21,8 @@
   1. **Military History & Operations:** Trận đánh, chiến dịch, hoạt động quân sự, tình báo, chiến thuật, quyết định chỉ huy, hậu cần và diễn biến chiến trường (đồng thời làm rõ con người, quyết định và cái giá phải trả).
   2. **People & Human Experiences:** Tiểu sử nhân vật, người lính, dân thường, tù nhân, gia đình, lựa chọn, mất mát, số phận cá nhân và ký ức chiến tranh (đồng thời giải thích bối cảnh quân sự, chính trị và xã hội đã tạo nên cuộc đời nhân vật).
 - **Hệ thống nguồn đa phương & Truy nguyên gốc:** Phân loại mọi dữ kiện theo 4 mã `F / I / H / U` kèm đánh giá loại nguồn và xuất xứ nguồn ([`02_EVIDENCE_RULES.md`](../rules/02_EVIDENCE_RULES.md)). Khai thác và đối chiếu chéo từ nhiều hệ thống nguồn tùy đề tài (Việt Nam, Hoa Kỳ, Pháp, các quốc gia liên quan, cơ quan lưu trữ dân sự/nhà tù, lời chứng cựu binh/tù nhân/gia đình, nghiên cứu học thuật độc lập); đánh giá theo chất lượng và khả năng kiểm chứng chứ không cào bằng số lượng nguồn cơ học.
-- **Tính trung lập nghiêm ngặt ([D-091](../../../Decisions/D-091_amn13-topics-open-neutral-sourcing.md)):** Không tuyên truyền một chiều, không phán xét đạo đức thay cho khán giả, không suy diễn tâm lý nhân vật khi tư liệu không ghi chép.
+- **Tính trung lập nghiêm ngặt ([D-091](../../../Decisions/D-091_amn13-topics-open-neutral-sourcing.md)):** Không tuyên truyền một chiều, không phán xét đạo đức thay cho khán giả, không suy diễn tâm lý nhân vật khi tư liệu không ghi chép.
+
 - **Lời hứa với người xem ([D-151](../../../Decisions/D-151_amn13-editorial-philosophy-option-a-and-dramatic-voice.md)):** mỗi video trả lời một câu hỏi cụ thể bằng hồ sơ, kể sao cho người xem muốn xem tiếp, và nói rõ điều gì đã biết, điều gì còn tranh cãi.
 
 ### 1.2. CH-7 — Lưỡi dao Biên tập & Hai Hệ thống Kể chuyện
@@ -70,7 +71,7 @@
 ### 1.7. CH-12 — Bản đồ Lịch sử & Tác chiến Chuẩn hóa (D-022, D-108)
 - Vẽ rõ đường biên giới đất liền giữa các quốc gia (`admin_0_boundary_lines_land`, Natural Earth).
 - Hỗ trợ zoom 3 cấp từ khu vực châu Á xuống bình đồ và tọa độ thực địa khi dự án cần làm rõ yếu tố địa lý.
-- Giữ nguyên giới hạn an toàn [D-022](../../../Decisions/D-022_map-from-natural-earth.md): Không ghi tên biển, không vẽ hay chú thích Hoàng Sa, Trường Sa.
+- Theo [D-147](../../../Decisions/D-147_amn13-paracel-spratly-allowed-on-maps.md), thể hiện Hoàng Sa và Trường Sa khi nằm trong phạm vi bản đồ, và được ghi tên biển; D-147 thay các giới hạn tương ứng của D-022 và D-108 đối với AMN-13. Bản đồ cận cảnh chỉ thể hiện khu vực nằm trong khung.
 
 ---
 

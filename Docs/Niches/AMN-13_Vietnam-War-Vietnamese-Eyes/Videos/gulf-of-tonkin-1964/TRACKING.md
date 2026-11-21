@@ -6,7 +6,7 @@
 - **Hệ thống kể chuyện:** **A. Military Documentary Storytelling** ([`01_EDITORIAL_RULES.md` §2.A](../../rules/01_EDITORIAL_RULES.md))
 - **Ngày khởi tạo:** 2026-11-13 (Cập nhật cấu trúc 8 tầng: 2026-11-19)
 - **Bản chuẩn của video:** bản dài tiếng Anh (`long/en`, [D-149](../../../../Decisions/D-149_amn13-tonkin-long-english-is-the-baseline.md), thay D-143 ngày 2026-11-20); bản VI dẫn xuất từ bản EN
-- **Trạng thái tổng thể:** 🟡 In progress (2026-11-19). Bản dài (EN là chuẩn, D-149; storyboard viết lại ngày 2026-11-20 theo 27 beat của bản EN, 77 shot, tại `long/en/`, chờ Owner xem trang xem duyệt; 10 chỗ kịch bản lệch sổ bằng chứng hoặc kho âm thanh chờ Owner quyết, ở mục 4 của storyboard); QG-6, QG-7 và HG-2 chờ chạy lại; chưa có giọng đọc nên chưa dựng. Bản ngắn EN: Owner đưa lên làm trước (2026-11-19), chưa bắt đầu; thư mục `short/` mới có mẫu trống. Chờ: PRO-006 và EPIC-018 (hiệu ứng vidkit cho S01, S07, S08, S16, S23, S24, S31, S35)
+- **Trạng thái tổng thể:** 🟡 In progress. Bản dài EN là bản chuẩn (D-149); Owner đã ký HG-2 ngày 2026-11-21, chọn không tái thẩm định QG-7. Đã tạo khung xem trước cho 77 shot và cập nhật trang duyệt; chờ Owner tạo giọng để căn cảnh, phụ đề, âm thanh và dựng thử. QG-7 giữ kết luận REVISE của vòng cũ: các sửa chưa được kiểm lại độc lập. Bản ngắn EN đã có các bản dựng thử trong `produce/VP-011_en/`; không suy ra đã qua HG-3.
 
 ---
 
@@ -26,7 +26,7 @@
 
 | Biến thể | Cổng QG-3 / 🔴 HG-1 (Đạo diễn) | Cổng QG-4 (Cấu trúc) | Cổng QG-5 (Kịch bản) | Cổng QG-6 (Storyboard/Âm thanh) | Cổng QG-7 (Phản biện 5 vai) | 🔴 Cổng HG-2 (Owner duyệt Gói Tiền kỳ) | Dựng vidkit / Thu âm | 🔴 Cổng HG-3 / QG-8 (QC & Duyệt xuất bản) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Bản dài EN (`long/en`)** | 🟢 PASS | 🟢 PASS | 🟢 PASS (1.979 từ, 27 beat) | 🟡 Bản 4 viết lại 2026-11-20 (77 shot), chờ Owner xem Tầng 6 | 🟡 REVISE (2026-11-21): 0 Critical, 11 Major, 15 Minor; xem [`long/07_REVIEW_REPORT.md`](long/07_REVIEW_REPORT.md) | 🟢 Owner ký HG-2 (Nathan Tran, 2026-11-21), bỏ qua tái thẩm định QG-7 theo ý Owner; 11 Major và phần lớn Minor đã sửa, chưa kiểm lại (VD-04) | ⚪ Chờ khung xem trước và giọng đọc | ⚪ Pending |
+| **Bản dài EN (`long/en`)** | 🟢 PASS | 🟢 PASS | 🟢 PASS (27 beat; thời lượng chờ giọng) | 🟡 Đã có storyboard và 77 khung xem trước; thay đổi hình mới nằm trên trang duyệt | 🟡 REVISE của vòng 2026-11-21: 0 Critical, 11 Major, 15 Minor; các sửa chưa tái thẩm định độc lập, xem [`long/07_REVIEW_REPORT.md`](long/07_REVIEW_REPORT.md) | 🟢 Owner ký HG-2 (Nathan Tran, 2026-11-21), không yêu cầu tái thẩm định QG-7 (VD-04) | ⚪ Chờ giọng đọc để dựng thử | ⚪ Pending |
 | **Bản dài VI (`long/vi`)** | 🟢 PASS | 🟢 PASS | 🟢 PASS (4.098 từ, khớp 100% S2) | 🟡 Cần duyệt lại (đổi 2026-11-19) | 🟡 Cần duyệt lại | ⚪ Chờ QG-6 và QG-7 duyệt lại | ⚪ Chưa dựng: `video-check` (2026-11-19) báo thiếu `voice_vi.mp3` và `subtitles_vi.srt`; không có file `.mp4` trên máy. 18:27 là ước tính của kịch bản | ⚪ Pending |
 | **Bản ngắn EN (`short/en`)** — ⏩ làm trước (Owner, 2026-11-19) | 🟢 PASS (Owner duyệt HG-1, 2026-11-19) | 🟢 PASS (Owner duyệt Tầng 4, 2026-11-19) | 🟢 PASS (Owner duyệt Tầng 5, 2026-11-19; thử giọng còn mở) | 🟢 PASS (Owner duyệt Tầng 6, 2026-11-19; chưa làm animatic) | 🟢 PASS có điều kiện, Owner trình HG-2 (trần 75 giây bỏ, dưới 3 phút là được; giọng thật khoảng 81 giây) 2026-11-19 (xem 07_REVIEW_REPORT §10; trước đó 🟡 REVISE, vòng 4 đã sửa ERR-01, 15, 16, 17 theo Owner (2026-11-19), chờ thẩm tra lại; Owner duyệt kịch bản 0.3 và storyboard 3.1 ngày 2026-11-19; giọng AI: Chuck Miller (Deep, Raspy, American), chờ xác nhận gói; Tầng 7 chạy 2026-11-19: 4 Major, 8 Minor; vòng sửa 1 xong, chờ thẩm tra lại và Owner xác nhận bản quyền ERR-03; xem [`short/07_REVIEW_REPORT.md`](short/07_REVIEW_REPORT.md)) | 🟢 PASS: Owner Nathan Tran ký HG-2 (chat, 2026-11-19: *"ký HG-2, Nathan Tran"*) | ⚪ Pending | ⚪ Pending |
 | **Bản ngắn VI (`short/vi`)** | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
@@ -51,9 +51,9 @@
 
 ---
 
-## 5. Bản ngắn (`short/`): luật riêng và hiện trạng (2026-11-19)
+## 5. Bản ngắn (`short/`): luật riêng và hiện trạng
 
-- **Hiện trạng:** `short/` mới có các mẫu trống (`03`, `04`, `05`, `06`, `06b`, `07`, `08`, `05b`, `Publish-Pack`), còn nguyên chỗ trống và dòng "Bản dài 16:9 / Bản ngắn 9:16" chép từ mẫu; chưa có nội dung nào. Cả ma trận ở §2 áp cùng luồng cổng QG-3 đến QG-8 cho bản ngắn như bản dài, chưa có bước nào riêng cho Shorts.
-- **Luật riêng của Shorts đã có** (Pilot-Brief, Owner đã duyệt): ba Shorts mỗi cái 60 đến 75 giây, mỗi cái mở bằng cảnh hoặc câu hỏi riêng và có F-nn riêng (PB-13); ít nhất một câu đặt người Việt vào cảnh (PB-20); tối đa hai con số mỗi Shorts (PB-17); khung 9:16 trong vùng an toàn (`rules/03_STYLE_GUIDE.md` §2); nền tảng YouTube Shorts và Facebook Reels (D-046).
+- **Hiện trạng:** Bản ngắn EN đã có kịch bản, storyboard, giọng và các bản dựng thử tại `produce/VP-011_en/`; xem hồ sơ `short/en/` và `short/07_REVIEW_REPORT.md`. Chưa ghi nhận HG-3 cho bản ngắn.
+- **Luật riêng của Shorts:** ít nhất một câu đặt người Việt vào cảnh (PB-20); tối đa hai con số mỗi Shorts (PB-17); khung 9:16 trong vùng an toàn (`rules/03_STYLE_GUIDE.md` §2); nền tảng YouTube Shorts và Facebook Reels (D-046). Owner đã bỏ trần 75 giây cho bản ngắn EN và cho phép dưới ba phút.
 - **Luật cũ cần cập nhật khi làm Shorts trước:** Pilot-Brief và `01_EDITORIAL_DIRECTION.md` ghi Shorts "cắt từ video dài" (D-088, D-092); khi Shorts làm trước thì kịch bản ngắn phải tự viết, không cắt từ bản dài chưa có.
 

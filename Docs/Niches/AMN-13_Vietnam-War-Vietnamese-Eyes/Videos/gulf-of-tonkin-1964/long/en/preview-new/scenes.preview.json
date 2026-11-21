@@ -1,0 +1,4367 @@
+{
+  "lang": "en",
+  "tail": 14.0,
+  "pictures": {
+    "VA-01": "VA-01_NH-97908_Maddox-1964-03-21.jpg",
+    "VA-02": "VA-02_USN-711524_from-Maddox-1964-08-02.jpg",
+    "VA-05b": "VA-05b_hanyok-p208-comrades-or-boats.jpg",
+    "VA-05c": "VA-05c_USN-CIC-USS-Buck-1963.jpg",
+    "VA-r38": "VA-05c_hanyok-p208-r38-block.jpg",
+    "VA-rt": "VA-05c_radio-timeline.jpg",
+    "VA-unk": "VA-05d_hanyok-p208-unknown-sentence.jpg",
+    "VA-09": "VA-09_background-plain.jpg",
+    "VA-10": "VA-10_torpedo-boat-under-fire-USN711523.jpg",
+    "VA-11": "VA-11_torpedo-boat-USN711525.jpg",
+    "VA-12": "VA-12_torpedo-boat-approaching-NARA594298.gif",
+    "VA-13": "VA-13_Herrick-Ogier-NH97898_web.jpg",
+    "VA-14": "VA-14_F-8E-VF-51-Ticonderoga.jpg",
+    "VA-15": "VA-15_Turner-Joy-NH98257.jpg",
+    "VA-16": "VA-16_LBJ-midnight-address.jpg",
+    "VA-17": "VA-17_torpedo-boats-attacked-NH95612.jpg",
+    "VA-19": "VA-19_A-1H-Skyraider-Constellation.jpg",
+    "VA-20b": "VA-20b_track-chart-2-August-padded.png",
+    "VA-22": "VA-22_Joint-Resolution-Southeast-Asia.jpg",
+    "VA-23": "VA-23_Senate-roll-call-tally-sheet.jpg",
+    "VA-24": "VA-24_LBJ-signs-resolution-NARA192484.jpg",
+    "VA-27": "VA-27_track-chart-4-August.png",
+    "VA-32": "VA-32_VOV-torpedo-boats-Maddox.jpg",
+    "VA-35": "VA-35_DDK-Bot-pointing-at-boat-333.jpg",
+    "VA-50": "VA-50_hon-ne-island.jpg",
+    "VA-52": "VA-52_sam-son-sea-2016.jpg",
+    "VA-54": "VA-54_gianh-river.jpg",
+    "VA-55": "VA-55_ha-long-sea-titov.jpg",
+    "VA-57": "VA-57_cua-lo-beach.jpg",
+    "VA-58": "VA-58_ha-long-bay-panorama.jpg",
+    "VA-59": "VA-59_sam-son-beach-2.jpg",
+    "VA-67": "VA-67_hanyok-p207-nsa-translation-t10-64.jpg",
+    "VA-73": "VA-73_black.jpg",
+    "VA-20c": "VA-20c_track-chart-schematic-masked.png"
+  },
+  "clips": {
+    "VA-05d": "../clips/VA-05d_radar-sweep.mp4",
+    "VA-40": "../clips/VA-40_McNamara-press-conference-room.mp4",
+    "VA-41": "../clips/VA-41_McNamara-map-pointer.mp4"
+  },
+  "scenes": [
+    {
+      "name": "SC-1",
+      "source": "",
+      "layers": [
+        {
+          "fx": "FX-08",
+          "style": "plate",
+          "span": [
+            0,
+            3.0
+          ],
+          "window": [
+            100.0,
+            126.0,
+            6.0,
+            23.0
+          ],
+          "border_policy": "dashed",
+          "places": [
+            {
+              "name": "Hoàng Sa (Paracel)",
+              "lon": 112.0,
+              "lat": 16.5,
+              "side": "left",
+              "tier": "minor"
+            },
+            {
+              "name": "Trường Sa (Spratly)",
+              "lon": 114.5,
+              "lat": 10.2,
+              "side": "right",
+              "tier": "minor"
+            }
+          ],
+          "fig": "SCHEMATIC",
+          "title": "",
+          "subtitle": "",
+          "footer": "Schematic · not a navigational reconstruction",
+          "source": "Schematic map, Natural Earth",
+          "map": {
+            "layers": [
+              "coastline",
+              "land"
+            ],
+            "names": []
+          },
+          "map_box": [
+            0.04,
+            0.23,
+            0.8,
+            0.78
+          ],
+          "look": "glass",
+          "fill": true,
+          "label_scale": 1.5,
+          "subtitle_top": 0.76
+        },
+        {
+          "fx": "FX-08",
+          "style": "plate",
+          "span": [
+            3.0,
+            "end"
+          ],
+          "window": [
+            103.6,
+            111.4,
+            17.4,
+            21.6
+          ],
+          "border_policy": "dashed",
+          "places": [
+            {
+              "name": "Hòn Mê",
+              "lon": 105.93,
+              "lat": 19.37,
+              "side": "right",
+              "tier": "minor"
+            },
+            {
+              "name": "Quảng Ninh",
+              "lon": 107.3,
+              "lat": 21.0,
+              "side": "right",
+              "tier": "minor"
+            },
+            {
+              "name": "Hainan",
+              "lon": 109.7,
+              "lat": 19.3,
+              "side": "below",
+              "tier": "minor"
+            },
+            {
+              "name": "Gulf of Tonkin",
+              "lon": 108.2,
+              "lat": 19.2,
+              "side": "right",
+              "tier": "sea"
+            },
+            {
+              "name": "",
+              "lon": 106.9,
+              "lat": 20.15,
+              "side": "right",
+              "tier": "minor"
+            },
+            {
+              "name": "",
+              "lon": 107.15,
+              "lat": 20.3,
+              "side": "right",
+              "tier": "minor"
+            },
+            {
+              "name": "",
+              "lon": 107.4,
+              "lat": 20.45,
+              "side": "right",
+              "tier": "minor"
+            },
+            {
+              "name": "Hoàng Sa (Paracel)",
+              "lon": 112.0,
+              "lat": 16.5,
+              "side": "left",
+              "tier": "minor"
+            },
+            {
+              "name": "Trường Sa (Spratly)",
+              "lon": 114.5,
+              "lat": 10.2,
+              "side": "right",
+              "tier": "minor"
+            }
+          ],
+          "fig": "SCHEMATIC",
+          "title": "",
+          "subtitle": "",
+          "footer": "Schematic · not a navigational reconstruction",
+          "source": "Schematic map, Natural Earth",
+          "map": {
+            "layers": [
+              "coastline",
+              "land"
+            ],
+            "names": []
+          },
+          "points": [
+            [
+              107.5,
+              20.5
+            ],
+            [
+              106.0,
+              19.45
+            ]
+          ],
+          "route_label": "approach · schematic",
+          "route_span": [
+            2.0,
+            10.0
+          ],
+          "map_box": [
+            0.04,
+            0.23,
+            0.8,
+            0.78
+          ],
+          "look": "glass",
+          "fill": true,
+          "label_scale": 1.5,
+          "subtitle_top": 0.76,
+          "descend_from": [
+            100.0,
+            126.0,
+            6.0,
+            23.0
+          ]
+        },
+        {
+          "fx": "FX-20",
+          "span": [
+            1.0,
+            "end"
+          ],
+          "text": "AUGUST 2, 1964 · MORNING",
+          "y": 0.12
+        }
+      ]
+    },
+    {
+      "name": "SC-2",
+      "source": "",
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "main",
+          "picture": "VA-11"
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            0.3,
+            "end"
+          ],
+          "category": "photo",
+          "text": "NHHC · photographed from USS Maddox, Aug 2",
+          "badge": "PHOTO",
+          "country": "US",
+          "y": 0.06
+        },
+        {
+          "fx": "FX-22",
+          "span": [
+            2.0,
+            "end"
+          ],
+          "name": "2 torpedoes",
+          "top": 0.3,
+          "at": [
+            0.08,
+            0.3
+          ],
+          "size": 64
+        },
+        {
+          "fx": "FX-22",
+          "span": [
+            4.5,
+            "end"
+          ],
+          "name": "1 gun",
+          "top": 0.38,
+          "at": [
+            0.08,
+            0.38
+          ],
+          "size": 64
+        },
+        {
+          "fx": "FX-22",
+          "span": [
+            7.0,
+            "end"
+          ],
+          "name": "submachine guns",
+          "top": 0.46,
+          "at": [
+            0.08,
+            0.46
+          ],
+          "size": 64
+        }
+      ],
+      "cameras": {
+        "main": {
+          "picture": "VA-11",
+          "keys": [
+            {
+              "t": 0,
+              "x": 1870,
+              "y": 1280,
+              "w": 2500
+            },
+            {
+              "t": "end",
+              "x": 1870,
+              "y": 1290,
+              "w": 1500
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "SC-3",
+      "source": "USS Maddox, March 1964 · photo taken before these events",
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "main",
+          "picture": "VA-01"
+        }
+      ],
+      "cameras": {
+        "main": {
+          "picture": "VA-01",
+          "keys": [
+            {
+              "t": 0,
+              "x": 520,
+              "y": 410,
+              "w": 1000
+            },
+            {
+              "t": "end",
+              "x": 760,
+              "y": 410,
+              "w": 1000
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "SC-4",
+      "source": "Not to scale · photos from different dates",
+      "layers": [
+        {
+          "fx": "FX-06",
+          "pictures": [
+            "VA-11",
+            "VA-01"
+          ],
+          "boxes": [
+            [
+              1000,
+              950,
+              2800,
+              1460
+            ],
+            [
+              0,
+              240,
+              1280,
+              600
+            ]
+          ],
+          "labels": [
+            "Torpedo boat",
+            "Destroyer USS Maddox"
+          ],
+          "span": [
+            0,
+            "end"
+          ],
+          "slide": 0.6,
+          "push": 0.0,
+          "margin": 1.0,
+          "layout": "columns"
+        }
+      ]
+    },
+    {
+      "name": "SC-5",
+      "source": "",
+      "layers": [
+        {
+          "fx": "FX-01",
+          "picture": "VA-09",
+          "dz": 0.0,
+          "backdrop": [
+            15,
+            18,
+            22
+          ]
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "AN EGG AGAINST A ROCK",
+              "style": "title"
+            },
+            {
+              "text": "how the Vietnamese accounts describe it",
+              "style": "body"
+            }
+          ],
+          "span": [
+            0.5,
+            "end"
+          ],
+          "y": 0.5,
+          "size": 64,
+          "emphasis": [
+            {
+              "text": "EGG",
+              "at": 3.0
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            0.5,
+            "end"
+          ],
+          "category": "testimony",
+          "text": "Vietnamese accounts (I-01)",
+          "badge": "ACCOUNT",
+          "country": "VN"
+        }
+      ],
+      "subtitles": false
+    },
+    {
+      "name": "SC-6",
+      "source": "Colonel Nguyễn Xuân Bột, 2024 · photo: Đại Đoàn Kết newspaper · lieutenant in command of boat 333 in 1964",
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "main",
+          "picture": "VA-35"
+        }
+      ],
+      "cameras": {
+        "main": {
+          "picture": "VA-35",
+          "keys": [
+            {
+              "t": 0,
+              "x": 700,
+              "y": 330,
+              "w": 760
+            },
+            {
+              "t": "end",
+              "x": 680,
+              "y": 340,
+              "w": 640
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "SC-7",
+      "source": "Sông Gianh port today · where boat 326 was stationed in 1964",
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "main",
+          "picture": "VA-54"
+        }
+      ],
+      "cameras": {
+        "main": {
+          "picture": "VA-54",
+          "keys": [
+            {
+              "t": 0,
+              "x": 700,
+              "y": 800,
+              "w": 1500
+            },
+            {
+              "t": "end",
+              "x": 1100,
+              "y": 800,
+              "w": 1500
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "SC-8",
+      "source": "",
+      "layers": [
+        {
+          "fx": "FX-08",
+          "style": "plate",
+          "span": [
+            0,
+            "end"
+          ],
+          "window": [
+            103.0,
+            109.8,
+            17.0,
+            21.0
+          ],
+          "border_policy": "dashed",
+          "places": [
+            {
+              "name": "Boat 333 · Bột",
+              "lon": 105.93,
+              "lat": 19.37,
+              "side": "right",
+              "tier": "minor"
+            },
+            {
+              "name": "Boat 326 · Đỗ Xuân Cát",
+              "lon": 106.48,
+              "lat": 17.74,
+              "side": "right",
+              "tier": "minor"
+            },
+            {
+              "name": "Gulf of Tonkin",
+              "lon": 108.2,
+              "lat": 19.2,
+              "side": "right",
+              "tier": "sea"
+            }
+          ],
+          "fig": "SCHEMATIC",
+          "title": "",
+          "subtitle": "",
+          "footer": "Schematic · not a navigational reconstruction",
+          "source": "Schematic map, Natural Earth",
+          "map": {
+            "layers": [
+              "coastline",
+              "land"
+            ],
+            "names": []
+          },
+          "points": [
+            [
+              105.93,
+              19.37
+            ],
+            [
+              106.48,
+              17.74
+            ]
+          ],
+          "route_span": [
+            2.0,
+            6.5
+          ],
+          "map_box": [
+            0.04,
+            0.23,
+            0.8,
+            0.78
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SC-9",
+      "source": "",
+      "layers": [
+        {
+          "fx": "FX-01",
+          "picture": "VA-09",
+          "dz": 0.0,
+          "backdrop": [
+            15,
+            18,
+            22
+          ]
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "In Vietnam: August 2 · “Victory of the First Battle”",
+              "style": "strong"
+            }
+          ],
+          "span": [
+            0.5,
+            "end"
+          ],
+          "y": 0.4,
+          "size": 46
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "In the United States: that week · the case for widening a war",
+              "style": "strong"
+            }
+          ],
+          "span": [
+            4.0,
+            "end"
+          ],
+          "y": 0.58,
+          "size": 46
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            0.5,
+            "end"
+          ],
+          "category": "record",
+          "text": "Vietnamese official accounts",
+          "badge": "RECORD",
+          "country": "VN"
+        }
+      ]
+    },
+    {
+      "name": "SC-10",
+      "source": "Radar graphic · illustration, not footage",
+      "layers": [
+        {
+          "fx": "FX-17",
+          "clip": "VA-05d",
+          "from": 0,
+          "span": [
+            0,
+            "end"
+          ],
+          "fit": "cover",
+          "vignette": 0.6,
+          "grain": 0.2,
+          "border": false
+        },
+        {
+          "fx": "FX-20",
+          "span": [
+            0.3,
+            "end"
+          ],
+          "text": "AUGUST 4, 1964",
+          "y": 0.12
+        }
+      ]
+    },
+    {
+      "name": "SC-11",
+      "source": "",
+      "layers": [
+        {
+          "fx": "FX-01",
+          "picture": "VA-73",
+          "dz": 0.0,
+          "backdrop": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            1.0,
+            "end"
+          ],
+          "category": "record",
+          "text": "Robert Hanyok, NSA historian",
+          "badge": "RECORD",
+          "country": "US",
+          "y": 0.45
+        }
+      ]
+    },
+    {
+      "name": "SC-12",
+      "source": "U.S. Navy track chart + schematic overlay of the Vietnamese account",
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "c",
+          "picture": "VA-20b"
+        },
+        {
+          "fx": "FX-26",
+          "span": [
+            0,
+            "end"
+          ],
+          "darken": 0.58,
+          "desaturate": 0.85,
+          "tint": [
+            150,
+            175,
+            190
+          ],
+          "tint_strength": 0.12,
+          "edge": 0
+        },
+        {
+          "fx": "FX-18",
+          "camera": "c",
+          "picture": "VA-20b",
+          "tracks": [
+            {
+              "points": [
+                [
+                  150,
+                  1700
+                ],
+                [
+                  700,
+                  2060
+                ],
+                [
+                  1300,
+                  2500
+                ],
+                [
+                  1800,
+                  2800
+                ]
+              ],
+              "start": 0.5,
+              "until": 7.0,
+              "colour": [
+                214,
+                168,
+                78
+              ],
+              "width": 9
+            },
+            {
+              "points": [
+                [
+                  60,
+                  1760
+                ],
+                [
+                  620,
+                  2110
+                ],
+                [
+                  1220,
+                  2560
+                ],
+                [
+                  1720,
+                  2860
+                ]
+              ],
+              "start": 0.5,
+              "until": 7.0,
+              "colour": [
+                214,
+                168,
+                78
+              ],
+              "width": 9
+            },
+            {
+              "points": [
+                [
+                  1000,
+                  480
+                ],
+                [
+                  1500,
+                  1250
+                ],
+                [
+                  2050,
+                  2150
+                ],
+                [
+                  2600,
+                  3000
+                ]
+              ],
+              "start": 1.5,
+              "until": 8.0,
+              "colour": [
+                90,
+                150,
+                200
+              ],
+              "width": 9
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            0.5,
+            "end"
+          ],
+          "category": "testimony",
+          "text": "Vietnamese account · Colonel Bột",
+          "badge": "ACCOUNT",
+          "country": "VN"
+        }
+      ],
+      "cameras": {
+        "c": {
+          "picture": "VA-20b",
+          "keys": [
+            {
+              "t": 0,
+              "x": 1500,
+              "y": 1700,
+              "w": 2900
+            },
+            {
+              "t": "end",
+              "x": 2100,
+              "y": 2300,
+              "w": 2500
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "SC-13",
+      "source": "",
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "main",
+          "picture": "VA-02"
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            0.3,
+            "end"
+          ],
+          "category": "photo",
+          "text": "NHHC · photo taken from USS Maddox, Aug 2 · 3 warning shots · U.S. record (F-23)",
+          "badge": "PHOTO",
+          "country": "US",
+          "y": 0.06
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "Warning shot 1",
+              "style": "strong"
+            }
+          ],
+          "span": [
+            1.0,
+            "end"
+          ],
+          "y": 0.28,
+          "size": 32
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "Warning shot 2",
+              "style": "strong"
+            }
+          ],
+          "span": [
+            3.0,
+            "end"
+          ],
+          "y": 0.37,
+          "size": 32
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "Warning shot 3",
+              "style": "strong"
+            }
+          ],
+          "span": [
+            5.0,
+            "end"
+          ],
+          "y": 0.46,
+          "size": 32
+        }
+      ],
+      "cameras": {
+        "main": {
+          "picture": "VA-02",
+          "keys": [
+            {
+              "t": 0,
+              "x": 470,
+              "y": 420,
+              "w": 900
+            },
+            {
+              "t": "end",
+              "x": 430,
+              "y": 380,
+              "w": 600
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "SC-14",
+      "source": "Colonel Bột's account · schematic · U.S. Navy track chart",
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "c",
+          "picture": "VA-20b"
+        },
+        {
+          "fx": "FX-26",
+          "span": [
+            0,
+            "end"
+          ],
+          "darken": 0.58,
+          "desaturate": 0.85,
+          "tint": [
+            150,
+            175,
+            190
+          ],
+          "tint_strength": 0.12,
+          "edge": 0
+        },
+        {
+          "fx": "FX-18",
+          "camera": "c",
+          "picture": "VA-20b",
+          "tracks": [
+            {
+              "points": [
+                [
+                  400,
+                  1850
+                ],
+                [
+                  800,
+                  2100
+                ],
+                [
+                  1300,
+                  2500
+                ],
+                [
+                  1800,
+                  2800
+                ]
+              ],
+              "start": 0.5,
+              "until": 4.0,
+              "colour": [
+                214,
+                168,
+                78
+              ],
+              "width": 9
+            },
+            {
+              "points": [
+                [
+                  500,
+                  1980
+                ],
+                [
+                  900,
+                  2230
+                ],
+                [
+                  1400,
+                  2640
+                ],
+                [
+                  1950,
+                  2950
+                ]
+              ],
+              "start": 1.5,
+              "until": 6.0,
+              "colour": [
+                214,
+                168,
+                78
+              ],
+              "width": 9
+            },
+            {
+              "points": [
+                [
+                  1900,
+                  3000
+                ],
+                [
+                  2300,
+                  3250
+                ],
+                [
+                  2700,
+                  3450
+                ]
+              ],
+              "start": 4.0,
+              "until": 8.0,
+              "kind": "shot",
+              "colour": [
+                240,
+                200,
+                60
+              ]
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            0.5,
+            "end"
+          ],
+          "category": "testimony",
+          "text": "Staircase formation · Colonel Bột's account",
+          "badge": "ACCOUNT",
+          "country": "VN"
+        }
+      ],
+      "cameras": {
+        "c": {
+          "picture": "VA-20b",
+          "keys": [
+            {
+              "t": 0,
+              "x": 1300,
+              "y": 2300,
+              "w": 2600
+            },
+            {
+              "t": "end",
+              "x": 1900,
+              "y": 2900,
+              "w": 2200
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "SC-15",
+      "source": "",
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "main",
+          "picture": "VA-10"
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            0.3,
+            "end"
+          ],
+          "category": "photo",
+          "text": "NHHC · photo taken from USS Maddox, Aug 2",
+          "badge": "PHOTO",
+          "country": "US",
+          "y": 0.06
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "Boat 339 fired first; torpedoes missed · Colonel Bột (F-38)",
+              "style": "strong"
+            }
+          ],
+          "span": [
+            1.0,
+            "end"
+          ],
+          "y": 0.24,
+          "size": 38
+        }
+      ],
+      "cameras": {
+        "main": {
+          "picture": "VA-10",
+          "keys": [
+            {
+              "t": 0,
+              "x": 3260,
+              "y": 1330,
+              "w": 1900
+            },
+            {
+              "t": "end",
+              "x": 3260,
+              "y": 1330,
+              "w": 1100
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "SC-16",
+      "source": "F-8E, USS Ticonderoga · file photo",
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "main",
+          "picture": "VA-14"
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "Colonel Bột: aircraft struck the engine room",
+              "style": "strong"
+            }
+          ],
+          "span": [
+            1.0,
+            "end"
+          ],
+          "y": 0.3,
+          "size": 40
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "U.S. Navy records: four F-8E attacked the withdrawing boats",
+              "style": "strong"
+            }
+          ],
+          "span": [
+            5.0,
+            "end"
+          ],
+          "y": 0.46,
+          "size": 40
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            5.0,
+            "end"
+          ],
+          "category": "record",
+          "text": "U.S. Navy records (F-07)",
+          "badge": "RECORD",
+          "country": "US"
+        }
+      ],
+      "cameras": {
+        "main": {
+          "picture": "VA-14",
+          "keys": [
+            {
+              "t": 0,
+              "x": 340,
+              "y": 215,
+              "w": 679
+            },
+            {
+              "t": "end",
+              "x": 360,
+              "y": 205,
+              "w": 600
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "SC-17",
+      "source": "",
+      "layers": [
+        {
+          "fx": "FX-08",
+          "style": "plate",
+          "span": [
+            0,
+            "end"
+          ],
+          "window": [
+            103.0,
+            109.8,
+            17.0,
+            21.0
+          ],
+          "border_policy": "dashed",
+          "places": [
+            {
+              "name": "Boat 339 · adrift · Vietnamese account · schematic",
+              "lon": 106.7,
+              "lat": 19.8,
+              "side": "right",
+              "tier": "minor"
+            },
+            {
+              "name": "Gulf of Tonkin",
+              "lon": 108.2,
+              "lat": 19.2,
+              "side": "right",
+              "tier": "sea"
+            }
+          ],
+          "fig": "SCHEMATIC",
+          "title": "",
+          "subtitle": "",
+          "footer": "Schematic · not a navigational reconstruction",
+          "source": "Schematic map, Natural Earth",
+          "map": {
+            "layers": [
+              "coastline",
+              "land"
+            ],
+            "names": []
+          },
+          "map_box": [
+            0.04,
+            0.23,
+            0.8,
+            0.78
+          ]
+        }
+      ],
+      "subtitles": false
+    },
+    {
+      "name": "SC-18",
+      "source": "U.S. Navy film · torpedo boat under fire, Aug 2",
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "main",
+          "picture": "VA-12"
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "Boat 336 fired next, and missed · Colonel Bột (F-38)",
+              "style": "strong"
+            }
+          ],
+          "span": [
+            1.0,
+            "end"
+          ],
+          "y": 0.24,
+          "size": 38
+        }
+      ],
+      "cameras": {
+        "main": {
+          "picture": "VA-12",
+          "keys": [
+            {
+              "t": 0,
+              "x": 340,
+              "y": 250,
+              "w": 480
+            },
+            {
+              "t": "end",
+              "x": 330,
+              "y": 250,
+              "w": 440
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "SC-19",
+      "source": "Photo from a VOV article · type unconfirmed · illustrative",
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "main",
+          "picture": "VA-32"
+        }
+      ],
+      "cameras": {
+        "main": {
+          "picture": "VA-32",
+          "keys": [
+            {
+              "t": 0,
+              "x": 585,
+              "y": 391,
+              "w": 1170
+            },
+            {
+              "t": "end",
+              "x": 520,
+              "y": 380,
+              "w": 900
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "SC-20",
+      "source": "",
+      "layers": [
+        {
+          "fx": "FX-01",
+          "picture": "VA-09",
+          "dz": 0.0,
+          "backdrop": [
+            15,
+            18,
+            22
+          ]
+        },
+        {
+          "fx": "FX-24",
+          "span": [
+            0,
+            "end"
+          ],
+          "edge": 0,
+          "marks": [
+            {
+              "box": [
+                0.17,
+                0.28,
+                0.83,
+                0.7
+              ],
+              "start": 0,
+              "kind": "box",
+              "colour": [
+                128,
+                45,
+                45
+              ],
+              "grow": 0
+            }
+          ]
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "The captain of boat 336 was killed, in Bột's account",
+              "style": "strong"
+            }
+          ],
+          "span": [
+            0.5,
+            "end"
+          ],
+          "y": 0.42,
+          "size": 50
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "The wounded deputy kept command",
+              "style": "body"
+            }
+          ],
+          "span": [
+            4.5,
+            "end"
+          ],
+          "y": 0.58,
+          "size": 44
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            0.5,
+            "end"
+          ],
+          "category": "testimony",
+          "text": "Colonel Bột (F-06, F-38)",
+          "badge": "ACCOUNT",
+          "country": "VN"
+        }
+      ],
+      "subtitles": false
+    },
+    {
+      "name": "SC-21",
+      "source": "NHHC · photo taken from USS Maddox, Aug 2",
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "main",
+          "picture": "VA-10"
+        },
+        {
+          "fx": "FX-22",
+          "span": [
+            1.0,
+            "end"
+          ],
+          "name": "Boat 333",
+          "lines": [
+            "antenna shot away",
+            "contact lost"
+          ],
+          "at": [
+            0.08,
+            0.35
+          ],
+          "size": 64
+        }
+      ],
+      "cameras": {
+        "main": {
+          "picture": "VA-10",
+          "keys": [
+            {
+              "t": 0,
+              "x": 3250,
+              "y": 1330,
+              "w": 1000
+            },
+            {
+              "t": "end",
+              "x": 3250,
+              "y": 1330,
+              "w": 800
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "SC-22",
+      "source": "",
+      "layers": [
+        {
+          "fx": "FX-01",
+          "picture": "VA-09",
+          "dz": 0.0,
+          "backdrop": [
+            15,
+            18,
+            22
+          ]
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "Antenna lost",
+              "style": "strong"
+            }
+          ],
+          "span": [
+            0.5,
+            "end"
+          ],
+          "y": 0.34,
+          "size": 56
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "One torpedo discarded",
+              "style": "strong"
+            }
+          ],
+          "span": [
+            3.0,
+            "end"
+          ],
+          "y": 0.5,
+          "size": 56
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "Full speed · 52 knots",
+              "style": "strong"
+            }
+          ],
+          "span": [
+            5.5,
+            "end"
+          ],
+          "y": 0.66,
+          "size": 56
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            0.5,
+            "end"
+          ],
+          "category": "testimony",
+          "text": "Colonel Bột (F-38)",
+          "badge": "ACCOUNT",
+          "country": "VN"
+        }
+      ]
+    },
+    {
+      "name": "SC-23",
+      "source": "Colonel Bot's account - schematic overlay on U.S. chart, labels masked",
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "c",
+          "picture": "VA-20c"
+        },
+        {
+          "fx": "FX-26",
+          "span": [
+            0,
+            "end"
+          ],
+          "darken": 0.58,
+          "desaturate": 0.85,
+          "tint": [
+            150,
+            175,
+            190
+          ],
+          "tint_strength": 0.12,
+          "edge": 0
+        },
+        {
+          "fx": "FX-18",
+          "camera": "c",
+          "picture": "VA-20c",
+          "tracks": [
+            {
+              "points": [
+                [
+                  1300,
+                  2800
+                ],
+                [
+                  1900,
+                  3150
+                ],
+                [
+                  2500,
+                  3400
+                ],
+                [
+                  3000,
+                  3600
+                ]
+              ],
+              "start": 0.5,
+              "until": 6.0,
+              "colour": [
+                214,
+                168,
+                78
+              ],
+              "width": 9
+            },
+            {
+              "points": [
+                [
+                  2900,
+                  3500
+                ],
+                [
+                  3200,
+                  3580
+                ],
+                [
+                  3500,
+                  3700
+                ]
+              ],
+              "start": 6.0,
+              "until": 9.0,
+              "kind": "shot",
+              "colour": [
+                240,
+                200,
+                60
+              ]
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            0.3,
+            "end"
+          ],
+          "category": "testimony",
+          "text": "Colonel Bot's account - schematic, not a U.S. record",
+          "badge": "ACCOUNT",
+          "country": "VN"
+        }
+      ],
+      "cameras": {
+        "c": {
+          "picture": "VA-20c",
+          "keys": [
+            {
+              "t": 0,
+              "x": 2000,
+              "y": 2800,
+              "w": 2800
+            },
+            {
+              "t": "end",
+              "x": 2600,
+              "y": 3300,
+              "w": 2200
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "SC-24",
+      "source": "",
+      "layers": [
+        {
+          "fx": "FX-01",
+          "picture": "VA-09",
+          "dz": 0.0,
+          "backdrop": [
+            15,
+            18,
+            22
+          ]
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "One machine-gun bullet hole",
+              "style": "title"
+            },
+            {
+              "text": "no American casualties",
+              "style": "strong"
+            }
+          ],
+          "span": [
+            0.5,
+            "end"
+          ],
+          "y": 0.45,
+          "size": 58
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            0.5,
+            "end"
+          ],
+          "category": "record",
+          "text": "U.S. records (F-04) · Hanyok, NSA study",
+          "badge": "RECORD",
+          "country": "US"
+        }
+      ]
+    },
+    {
+      "name": "SC-25",
+      "source": "",
+      "layers": [
+        {
+          "fx": "FX-01",
+          "picture": "VA-09",
+          "dz": 0.0,
+          "backdrop": [
+            15,
+            18,
+            22
+          ]
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "Nhan Dan 2004 · Hanyok: 4 dead",
+              "style": "strong"
+            }
+          ],
+          "span": [
+            0.5,
+            "end"
+          ],
+          "y": 0.36,
+          "size": 50,
+          "column": "left"
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "Veteran, Quảng Ninh newspaper 2026: 2 dead",
+              "style": "strong"
+            }
+          ],
+          "span": [
+            3.0,
+            "end"
+          ],
+          "y": 0.52,
+          "size": 50,
+          "column": "right"
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "Accounts differ",
+              "style": "accent"
+            }
+          ],
+          "span": [
+            5.0,
+            "end"
+          ],
+          "y": 0.66,
+          "size": 44
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            0.5,
+            "end"
+          ],
+          "category": "record",
+          "text": "Nhan Dan 2004 · Hanyok · Quảng Ninh newspaper 2026 (F-05)",
+          "badge": "RECORD"
+        }
+      ]
+    },
+    {
+      "name": "SC-26",
+      "source": "",
+      "layers": [
+        {
+          "fx": "FX-01",
+          "picture": "VA-73",
+          "dz": 0.0,
+          "backdrop": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "4",
+              "style": "title"
+            }
+          ],
+          "span": [
+            0.3,
+            "end"
+          ],
+          "y": 0.46,
+          "size": 160,
+          "opacity": 0.35,
+          "panel": false
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "2",
+              "style": "title"
+            }
+          ],
+          "span": [
+            0.3,
+            "end"
+          ],
+          "y": 0.7,
+          "size": 160,
+          "opacity": 0.35,
+          "panel": false
+        }
+      ]
+    },
+    {
+      "name": "SC-27",
+      "source": "Gulf of Tonkin coast today",
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "main",
+          "picture": "VA-52"
+        },
+        {
+          "fx": "FX-20",
+          "span": [
+            0.5,
+            "end"
+          ],
+          "text": "AUGUST 3, 1964",
+          "y": 0.12
+        }
+      ],
+      "cameras": {
+        "main": {
+          "picture": "VA-52",
+          "keys": [
+            {
+              "t": 0,
+              "x": 700,
+              "y": 800,
+              "w": 1200
+            },
+            {
+              "t": "end",
+              "x": 1200,
+              "y": 800,
+              "w": 1200
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "SC-28",
+      "source": "S?m S?n today",
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "main",
+          "picture": "VA-52"
+        }
+      ],
+      "cameras": {
+        "main": {
+          "picture": "VA-52",
+          "keys": [
+            {
+              "t": 0,
+              "x": 960,
+              "y": 617,
+              "w": 1632
+            },
+            {
+              "t": "end",
+              "x": 960,
+              "y": 567,
+              "w": 1440
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "SC-29",
+      "source": "USS Turner Joy, May 1964 · file photo",
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "main",
+          "picture": "VA-15"
+        },
+        {
+          "fx": "FX-26"
+        },
+        {
+          "fx": "FX-20",
+          "span": [
+            0.5,
+            "end"
+          ],
+          "text": "AUGUST 4, 1964 · NIGHT",
+          "y": 0.12
+        }
+      ],
+      "cameras": {
+        "main": {
+          "picture": "VA-15",
+          "keys": [
+            {
+              "t": 0,
+              "x": 370,
+              "y": 250,
+              "w": 700
+            },
+            {
+              "t": "end",
+              "x": 370,
+              "y": 240,
+              "w": 600
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "SC-30",
+      "source": "U.S. Navy track chart · far from the coast",
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "c",
+          "picture": "VA-27"
+        },
+        {
+          "fx": "FX-26",
+          "span": [
+            0,
+            "end"
+          ],
+          "darken": 0.58,
+          "desaturate": 0.85,
+          "tint": [
+            150,
+            175,
+            190
+          ],
+          "tint_strength": 0.12,
+          "edge": 0
+        },
+        {
+          "fx": "FX-18",
+          "camera": "c",
+          "picture": "VA-27",
+          "tracks": [
+            {
+              "points": [
+                [
+                  1150,
+                  600
+                ],
+                [
+                  1300,
+                  1400
+                ],
+                [
+                  1500,
+                  2000
+                ],
+                [
+                  1700,
+                  3000
+                ]
+              ],
+              "start": 0.5,
+              "until": 8.0,
+              "colour": [
+                214,
+                168,
+                78
+              ],
+              "width": 9
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            0.3,
+            "end"
+          ],
+          "category": "record",
+          "text": "U.S. Navy track chart, Aug 4 (F-24)",
+          "badge": "RECORD",
+          "country": "US"
+        }
+      ],
+      "cameras": {
+        "c": {
+          "picture": "VA-27",
+          "keys": [
+            {
+              "t": 0,
+              "x": 1800,
+              "y": 1100,
+              "w": 3000
+            },
+            {
+              "t": "end",
+              "x": 1800,
+              "y": 3300,
+              "w": 3000
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "SC-31",
+      "source": "",
+      "layers": [
+        {
+          "fx": "FX-08",
+          "style": "plate",
+          "span": [
+            0,
+            "end"
+          ],
+          "window": [
+            103.0,
+            109.8,
+            17.0,
+            21.0
+          ],
+          "border_policy": "dashed",
+          "places": [
+            {
+              "name": "Gulf of Tonkin",
+              "lon": 108.2,
+              "lat": 19.2,
+              "side": "right",
+              "tier": "sea"
+            },
+            {
+              "name": "Quảng Ninh",
+              "lon": 107.3,
+              "lat": 21.0,
+              "side": "right",
+              "tier": "minor"
+            },
+            {
+              "name": "Quảng Bình",
+              "lon": 106.5,
+              "lat": 17.6,
+              "side": "right",
+              "tier": "minor"
+            }
+          ],
+          "fig": "SCHEMATIC",
+          "title": "",
+          "subtitle": "",
+          "footer": "Schematic · not a navigational reconstruction",
+          "source": "Schematic map, Natural Earth",
+          "map": {
+            "layers": [
+              "coastline",
+              "land"
+            ],
+            "names": []
+          },
+          "map_box": [
+            0.04,
+            0.23,
+            0.8,
+            0.78
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            0.5,
+            "end"
+          ],
+          "category": "record",
+          "text": "Vietnamese official accounts · this night (F-16)",
+          "badge": "RECORD",
+          "country": "VN",
+          "y": 0.1
+        }
+      ],
+      "subtitles": false
+    },
+    {
+      "name": "SC-32",
+      "source": "A destroyer's combat information center · USS Buck, 1963 · illustration",
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "main",
+          "picture": "VA-05c"
+        }
+      ],
+      "cameras": {
+        "main": {
+          "picture": "VA-05c",
+          "keys": [
+            {
+              "t": 0,
+              "x": 363,
+              "y": 420,
+              "w": 727
+            },
+            {
+              "t": "end",
+              "x": 363,
+              "y": 240,
+              "w": 727
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "SC-33",
+      "source": "Radar graphic · illustration, not footage",
+      "layers": [
+        {
+          "fx": "FX-17",
+          "clip": "VA-05d",
+          "from": 10,
+          "span": [
+            0,
+            "end"
+          ],
+          "fit": "cover",
+          "vignette": 0.5,
+          "grain": 0.2,
+          "border": false
+        },
+        {
+          "fx": "FX-24",
+          "span": [
+            0,
+            "end"
+          ],
+          "edge": 0,
+          "marks": [
+            {
+              "box": [
+                0.54,
+                0.19,
+                0.6,
+                0.29
+              ],
+              "start": 0.3,
+              "until": 3.9,
+              "kind": "ring",
+              "colour": [
+                216,
+                168,
+                78
+              ],
+              "grow": 0.3
+            }
+          ]
+        }
+      ],
+      "cameras": {
+        "fr": {
+          "picture": "VA-09",
+          "keys": [
+            {
+              "t": 0,
+              "x": 960,
+              "y": 540,
+              "w": 1920
+            },
+            {
+              "t": "end",
+              "x": 960,
+              "y": 540,
+              "w": 1920
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "SC-34",
+      "source": "",
+      "layers": [
+        {
+          "fx": "FX-01",
+          "picture": "VA-09",
+          "dz": 0.0,
+          "backdrop": [
+            15,
+            18,
+            22
+          ]
+        },
+        {
+          "fx": "FX-27",
+          "span": [
+            0,
+            "end"
+          ]
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "SONAR: “TORPEDOES”",
+              "style": "title"
+            },
+            {
+              "text": "A hypothesis of the crew at that time (H-01)",
+              "style": "body"
+            }
+          ],
+          "span": [
+            0.5,
+            "end"
+          ],
+          "y": 0.5,
+          "size": 64
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            0.5,
+            "end"
+          ],
+          "category": "testimony",
+          "text": "Crew hypothesis (H-01)",
+          "badge": "ACCOUNT",
+          "country": "US"
+        }
+      ]
+    },
+    {
+      "name": "SC-35",
+      "source": "Illustration of gunfire flashes, not footage",
+      "layers": [
+        {
+          "fx": "FX-01",
+          "picture": "VA-73",
+          "dz": 0.0,
+          "backdrop": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "fx": "FX-25",
+          "span": [
+            0,
+            "end"
+          ],
+          "bursts": [
+            1.0,
+            3.0,
+            4.6,
+            6.8,
+            8.4
+          ],
+          "peak": 0.7,
+          "decay": 0.9,
+          "horizon": 0.55
+        }
+      ]
+    },
+    {
+      "name": "SC-36",
+      "source": "",
+      "layers": [
+        {
+          "fx": "FX-01",
+          "picture": "VA-73",
+          "dz": 0.0,
+          "backdrop": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "fx": "FX-25",
+          "span": [
+            0,
+            "end"
+          ],
+          "bursts": [
+            1.0,
+            3.5,
+            6.0,
+            8.5
+          ],
+          "peak": 0.25,
+          "decay": 0.9,
+          "horizon": 0.55
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "300+",
+              "style": "title"
+            }
+          ],
+          "span": [
+            0.5,
+            "end"
+          ],
+          "y": 0.42,
+          "size": 150
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "heavy shells fired by the two ships (U.S. ship reports)",
+              "style": "body"
+            }
+          ],
+          "span": [
+            2.5,
+            "end"
+          ],
+          "y": 0.64,
+          "size": 40
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            0.5,
+            "end"
+          ],
+          "category": "record",
+          "text": "U.S. ship reports (F-10)",
+          "badge": "RECORD",
+          "country": "US"
+        }
+      ]
+    },
+    {
+      "name": "SC-37",
+      "source": "",
+      "layers": [
+        {
+          "fx": "FX-01",
+          "picture": "VA-73",
+          "dz": 0.0,
+          "backdrop": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "Pilots overhead reported no torpedo boats",
+              "style": "strong"
+            }
+          ],
+          "span": [
+            1.0,
+            "end"
+          ],
+          "y": 0.5,
+          "size": 56
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            1.0,
+            "end"
+          ],
+          "category": "record",
+          "text": "per Hanyok (F-29)",
+          "badge": "RECORD",
+          "country": "US"
+        }
+      ],
+      "subtitles": false
+    },
+    {
+      "name": "SC-38",
+      "source": "Captain John Herrick, Aug 1964",
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "main",
+          "picture": "VA-13"
+        }
+      ],
+      "cameras": {
+        "main": {
+          "picture": "VA-13",
+          "keys": [
+            {
+              "t": 0,
+              "x": 930,
+              "y": 800,
+              "w": 1100
+            },
+            {
+              "t": "end",
+              "x": 900,
+              "y": 760,
+              "w": 800
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "SC-39",
+      "source": "",
+      "layers": [
+        {
+          "fx": "FX-01",
+          "picture": "VA-09",
+          "dz": 0.0,
+          "backdrop": [
+            15,
+            18,
+            22
+          ]
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "ENTIRE ACTION LEAVES MANY DOUBTS EXCEPT FOR APPARENT ATTEMPTED AMBUSH AT BEGINNING",
+              "style": "strong"
+            }
+          ],
+          "span": [
+            0.5,
+            "end"
+          ],
+          "y": 0.45,
+          "size": 46
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "Typeset from Hanyok's study · not an image of the cable",
+              "style": "body"
+            }
+          ],
+          "span": [
+            1.0,
+            "end"
+          ],
+          "y": 0.7,
+          "size": 34
+        },
+        {
+          "fx": "FX-05",
+          "span": [
+            1,
+            "end"
+          ],
+          "box": [
+            0.28,
+            0.39,
+            0.48,
+            0.51
+          ],
+          "to_box": [
+            0.48,
+            0.39,
+            0.69,
+            0.51
+          ],
+          "size": 0.25,
+          "anchor": [
+            0.7,
+            0.35
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SC-40",
+      "source": "",
+      "layers": [
+        {
+          "fx": "FX-01",
+          "picture": "VA-09",
+          "dz": 0.0,
+          "backdrop": [
+            15,
+            18,
+            22
+          ]
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "Herrick asks for a daylight search of the area",
+              "style": "strong"
+            }
+          ],
+          "span": [
+            0.5,
+            "end"
+          ],
+          "y": 0.5,
+          "size": 56
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            0.5,
+            "end"
+          ],
+          "category": "record",
+          "text": "per Hanyok (F-29)",
+          "badge": "RECORD",
+          "country": "US"
+        }
+      ]
+    },
+    {
+      "name": "SC-41",
+      "source": "President Johnson, midnight address, August 1964 · file photo",
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "main",
+          "picture": "VA-16"
+        }
+      ],
+      "cameras": {
+        "main": {
+          "picture": "VA-16",
+          "keys": [
+            {
+              "t": 0,
+              "x": 1750,
+              "y": 2250,
+              "w": 2000
+            },
+            {
+              "t": "end",
+              "x": 1750,
+              "y": 1500,
+              "w": 2000
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "SC-42",
+      "source": "",
+      "layers": [
+        {
+          "fx": "FX-01",
+          "picture": "VA-09",
+          "dz": 0.0,
+          "backdrop": [
+            15,
+            18,
+            22
+          ]
+        },
+        {
+          "fx": "FX-15",
+          "span": [
+            0.5,
+            "end"
+          ],
+          "entries": [
+            [
+              "Aug 4 night",
+              "ships fire into the dark"
+            ],
+            [
+              "Aug 4",
+              "Herrick's cable of doubts"
+            ],
+            [
+              "Aug 5 midday",
+              "Operation Pierce Arrow"
+            ]
+          ],
+          "orientation": "horizontal",
+          "cursor": [
+            1,
+            10
+          ]
+        }
+      ],
+      "subtitles": false
+    },
+    {
+      "name": "SC-43",
+      "source": "",
+      "layers": [
+        {
+          "fx": "FX-01",
+          "picture": "VA-09",
+          "dz": 0.0,
+          "backdrop": [
+            15,
+            18,
+            22
+          ]
+        },
+        {
+          "fx": "FX-09",
+          "lines": [
+            {
+              "text": "What led Washington to set the field commander's doubts aside?",
+              "style": "title"
+            }
+          ],
+          "span": [
+            0.5,
+            "end"
+          ],
+          "y": 0.45,
+          "size": 64,
+          "emphasis": [
+            {
+              "text": "doubts",
+              "at": 6.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SC-44",
+      "source": "",
+      "layers": [
+        {
+          "fx": "FX-01",
+          "picture": "VA-09",
+          "dz": 0.0,
+          "backdrop": [
+            15,
+            18,
+            22
+          ]
+        },
+        {
+          "fx": "FX-10",
+          "lines": [
+            {
+              "text": "NSA · U.S. signals intelligence agency",
+              "style": "title"
+            }
+          ],
+          "span": [
+            0.5,
+            "end"
+          ],
+          "y": 0.38,
+          "size": 60
+        },
+        {
+          "fx": "FX-10",
+          "lines": [
+            {
+              "text": "Study by NSA historian Robert Hanyok",
+              "style": "strong"
+            }
+          ],
+          "span": [
+            4.0,
+            "end"
+          ],
+          "y": 0.64,
+          "size": 50
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            0.5,
+            "end"
+          ],
+          "category": "record",
+          "text": "NSA · Hanyok study (F-12, F-14)",
+          "badge": "RECORD",
+          "country": "US"
+        }
+      ],
+      "subtitles": false
+    },
+    {
+      "name": "SC-45",
+      "source": "",
+      "layers": [
+        {
+          "fx": "FX-08",
+          "style": "plate",
+          "span": [
+            0,
+            "end"
+          ],
+          "window": [
+            100.0,
+            126.0,
+            6.0,
+            23.0
+          ],
+          "border_policy": "dashed",
+          "places": [
+            {
+              "name": "Phu Bai",
+              "lon": 107.7,
+              "lat": 16.4,
+              "side": "right",
+              "tier": "minor"
+            },
+            {
+              "name": "San Miguel",
+              "lon": 120.0,
+              "lat": 14.9,
+              "side": "right",
+              "tier": "minor"
+            },
+            {
+              "name": "Gulf of Tonkin",
+              "lon": 107.4,
+              "lat": 19.5,
+              "side": "right",
+              "tier": "sea"
+            },
+            {
+              "name": "Philippines",
+              "lon": 121.5,
+              "lat": 17.5,
+              "side": "right",
+              "tier": "minor"
+            },
+            {
+              "name": "Hoàng Sa (Paracel)",
+              "lon": 112.0,
+              "lat": 16.5,
+              "side": "left",
+              "tier": "minor"
+            },
+            {
+              "name": "Trường Sa (Spratly)",
+              "lon": 114.5,
+              "lat": 10.2,
+              "side": "right",
+              "tier": "minor"
+            }
+          ],
+          "fig": "SCHEMATIC",
+          "title": "",
+          "subtitle": "",
+          "footer": "Schematic · not a navigational reconstruction",
+          "source": "Schematic map, Natural Earth",
+          "map": {
+            "layers": [
+              "coastline",
+              "land"
+            ],
+            "names": []
+          },
+          "route_label": "radio interception · schematic",
+          "route_span": [
+            2.0,
+            9.0
+          ],
+          "map_box": [
+            0.04,
+            0.23,
+            0.8,
+            0.78
+          ],
+          "look": "glass",
+          "fill": true,
+          "label_scale": 1.5,
+          "subtitle_top": 0.76,
+          "tracks": [
+            {
+              "points": [
+                [
+                  107.7,
+                  16.4
+                ],
+                [
+                  107.3,
+                  19.2
+                ]
+              ],
+              "kind": "arc",
+              "bend": 0.2
+            },
+            {
+              "points": [
+                [
+                  120.0,
+                  14.9
+                ],
+                [
+                  107.3,
+                  19.2
+                ]
+              ],
+              "kind": "arc",
+              "bend": -0.2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SC-46",
+      "source": "Schematic, not a count",
+      "layers": [
+        {
+          "fx": "FX-01",
+          "picture": "VA-09",
+          "dz": 0.0,
+          "backdrop": [
+            15,
+            18,
+            22
+          ]
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "August 2: heavy radio traffic",
+              "style": "strong"
+            },
+            {
+              "text": "August 4, night: no reliable contact",
+              "style": "body"
+            }
+          ],
+          "span": [
+            0.5,
+            "end"
+          ],
+          "y": 0.46,
+          "size": 48
+        }
+      ]
+    },
+    {
+      "name": "SC-47",
+      "source": "San Miguel report R38 · intercepted Aug 4, 2250 local · quoted in Hanyok's study",
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "main",
+          "picture": "VA-r38"
+        },
+        {
+          "fx": "FX-24",
+          "camera": "main",
+          "marks": [
+            {
+              "box": [
+                225,
+                160,
+                560,
+                215
+              ],
+              "start": 3.0,
+              "kind": "highlight"
+            }
+          ]
+        }
+      ],
+      "cameras": {
+        "main": {
+          "picture": "VA-r38",
+          "keys": [
+            {
+              "t": 0,
+              "x": 452,
+              "y": 163,
+              "w": 904
+            },
+            {
+              "t": "end",
+              "x": 452,
+              "y": 163,
+              "w": 800
+            }
+          ]
+        }
+      },
+      "subtitles": false
+    },
+    {
+      "name": "SC-48",
+      "source": "San Miguel report · Hanyok, p. 208",
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "main",
+          "picture": "VA-05b"
+        },
+        {
+          "fx": "FX-24",
+          "camera": "main",
+          "marks": [
+            {
+              "box": [
+                565,
+                205,
+                885,
+                268
+              ],
+              "start": 1.5,
+              "kind": "highlight"
+            }
+          ]
+        }
+      ],
+      "cameras": {
+        "main": {
+          "picture": "VA-05b",
+          "keys": [
+            {
+              "t": 0,
+              "x": 729,
+              "y": 400,
+              "w": 1458
+            },
+            {
+              "t": "end",
+              "x": 729,
+              "y": 410,
+              "w": 1000
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "SC-49",
+      "source": "NSA T10-64 · Hanyok, p. 207",
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "main",
+          "picture": "VA-67"
+        },
+        {
+          "fx": "FX-24",
+          "camera": "main",
+          "marks": [
+            {
+              "box": [
+                392,
+                698,
+                462,
+                752
+              ],
+              "start": 1.5,
+              "kind": "highlight"
+            }
+          ]
+        }
+      ],
+      "cameras": {
+        "main": {
+          "picture": "VA-67",
+          "keys": [
+            {
+              "t": 0,
+              "x": 481,
+              "y": 640,
+              "w": 1000
+            },
+            {
+              "t": "end",
+              "x": 481,
+              "y": 690,
+              "w": 760
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "SC-50",
+      "source": "Robert Hanyok, NSA historian · p. 208",
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "main",
+          "picture": "VA-unk"
+        },
+        {
+          "fx": "FX-24",
+          "camera": "main",
+          "marks": [
+            {
+              "box": [
+                395,
+                126,
+                545,
+                178
+              ],
+              "start": 1.5,
+              "kind": "highlight"
+            }
+          ]
+        }
+      ],
+      "cameras": {
+        "main": {
+          "picture": "VA-unk",
+          "keys": [
+            {
+              "t": 0,
+              "x": 519,
+              "y": 95,
+              "w": 1038
+            },
+            {
+              "t": "end",
+              "x": 519,
+              "y": 95,
+              "w": 900
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "SC-51",
+      "source": "",
+      "layers": [
+        {
+          "fx": "FX-06",
+          "pictures": [
+            "VA-05b",
+            "VA-67"
+          ],
+          "boxes": [
+            [
+              420,
+              120,
+              1050,
+              360
+            ],
+            [
+              250,
+              610,
+              720,
+              820
+            ]
+          ],
+          "span": [
+            0,
+            "end"
+          ],
+          "slide": 0.6,
+          "push": 0.0,
+          "margin": 3.7,
+          "layout": "columns",
+          "sources": [
+            "San Miguel report - Hanyok p. 208",
+            "NSA T10-64 - Hanyok p. 207"
+          ],
+          "source_y": 0.975,
+          "marks": [
+            {
+              "on": 0,
+              "box": [
+                560,
+                190,
+                900,
+                285
+              ],
+              "start": 1,
+              "kind": "highlight"
+            },
+            {
+              "on": 1,
+              "box": [
+                330,
+                700,
+                470,
+                745
+              ],
+              "start": 2,
+              "kind": "highlight"
+            }
+          ]
+        },
+        {
+          "fx": "FX-20",
+          "span": [
+            0.5,
+            "end"
+          ],
+          "text": "Reached Washington mid-afternoon, Aug 4",
+          "y": 0.17
+        }
+      ]
+    },
+    {
+      "name": "SC-52",
+      "source": "",
+      "layers": [
+        {
+          "fx": "FX-01",
+          "picture": "VA-09",
+          "dz": 0.0,
+          "backdrop": [
+            15,
+            18,
+            22
+          ]
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "NO ATTACK HAPPENED THAT NIGHT",
+              "style": "title"
+            }
+          ],
+          "span": [
+            0.3,
+            "end"
+          ],
+          "y": 0.45,
+          "size": 72,
+          "emphasis": [
+            {
+              "text": "NO ATTACK",
+              "at": 2.0
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            0.5,
+            "end"
+          ],
+          "category": "record",
+          "text": "Robert Hanyok, NSA historian",
+          "badge": "RECORD",
+          "country": "US",
+          "size": 44
+        }
+      ]
+    },
+    {
+      "name": "SC-53",
+      "source": "",
+      "layers": [
+        {
+          "fx": "FX-01",
+          "picture": "VA-09",
+          "dz": 0.0,
+          "backdrop": [
+            15,
+            18,
+            22
+          ]
+        },
+        {
+          "fx": "FX-28",
+          "total": 59,
+          "lit": 6,
+          "first": 0.4,
+          "step": 0.5,
+          "box": [
+            0.12,
+            0.18,
+            0.88,
+            0.57
+          ]
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "Hanyok: of 59 related reports, the official chronology used 6",
+              "style": "strong"
+            }
+          ],
+          "span": [
+            1.0,
+            "end"
+          ],
+          "y": 0.62,
+          "size": 46
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            0.5,
+            "end"
+          ],
+          "category": "record",
+          "text": "Hanyok (F-14)",
+          "badge": "RECORD",
+          "country": "US"
+        }
+      ]
+    },
+    {
+      "name": "SC-54",
+      "source": "Pentagon press conference, Aug 5, 1964",
+      "layers": [
+        {
+          "fx": "FX-17",
+          "clip": "VA-40",
+          "from": 2,
+          "span": [
+            0,
+            "end"
+          ],
+          "fit": "cover",
+          "vignette": 0.5,
+          "grain": 0.3,
+          "border": false
+        }
+      ]
+    },
+    {
+      "name": "SC-55",
+      "source": "Aug 5, 1964",
+      "layers": [
+        {
+          "fx": "FX-17",
+          "clip": "VA-41",
+          "from": 8,
+          "span": [
+            0,
+            "end"
+          ],
+          "fit": "cover",
+          "vignette": 0.5,
+          "grain": 0.3,
+          "border": false
+        }
+      ]
+    },
+    {
+      "name": "SC-56",
+      "source": "U.S. Navy photo · attacked boats, Aug 5",
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "main",
+          "picture": "VA-17"
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "U.S. figures: 64 sorties · five targets",
+              "style": "strong"
+            }
+          ],
+          "span": [
+            1.0,
+            "end"
+          ],
+          "y": 0.36,
+          "size": 44
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            1.0,
+            "end"
+          ],
+          "category": "record",
+          "text": "U.S. Department of Defense (F-18)",
+          "badge": "RECORD",
+          "country": "US"
+        }
+      ],
+      "cameras": {
+        "main": {
+          "picture": "VA-17",
+          "keys": [
+            {
+              "t": 0,
+              "x": 2100,
+              "y": 3000,
+              "w": 2100
+            },
+            {
+              "t": "end",
+              "x": 2150,
+              "y": 3600,
+              "w": 2100
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "SC-57",
+      "source": "Carrier aircraft · file photo",
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "main",
+          "picture": "VA-19"
+        }
+      ],
+      "cameras": {
+        "main": {
+          "picture": "VA-19",
+          "keys": [
+            {
+              "t": 0,
+              "x": 610,
+              "y": 600,
+              "w": 1219
+            },
+            {
+              "t": "end",
+              "x": 610,
+              "y": 360,
+              "w": 1000
+            }
+          ]
+        }
+      },
+      "subtitles": false
+    },
+    {
+      "name": "SC-58",
+      "source": "",
+      "layers": [
+        {
+          "fx": "FX-08",
+          "style": "plate",
+          "span": [
+            0,
+            "end"
+          ],
+          "window": [
+            104.8,
+            108.4,
+            16.6,
+            18.8
+          ],
+          "border_policy": "dashed",
+          "places": [
+            {
+              "name": "Sông Gianh",
+              "lon": 106.48,
+              "lat": 17.74,
+              "side": "right",
+              "tier": "major"
+            },
+            {
+              "name": "About ten planes · Đỗ Xuân Cát's account",
+              "lon": 107.3,
+              "lat": 18.2,
+              "side": "right",
+              "tier": "minor"
+            }
+          ],
+          "fig": "SCHEMATIC",
+          "title": "",
+          "subtitle": "",
+          "footer": "Schematic · not a navigational reconstruction",
+          "source": "Schematic map, Natural Earth",
+          "map": {
+            "layers": [
+              "coastline",
+              "land"
+            ],
+            "names": []
+          },
+          "route_label": "air strike · schematic",
+          "route_span": [
+            2.0,
+            7.0
+          ],
+          "map_box": [
+            0.04,
+            0.23,
+            0.8,
+            0.78
+          ],
+          "look": "glass",
+          "fill": true,
+          "label_scale": 1.5,
+          "subtitle_top": 0.76,
+          "tracks": [
+            {
+              "points": [
+                [
+                  107.8,
+                  18.4
+                ],
+                [
+                  106.55,
+                  17.78
+                ]
+              ],
+              "kind": "line",
+              "label": "schematic"
+            },
+            {
+              "points": [
+                [
+                  107.9,
+                  18.2
+                ],
+                [
+                  106.65,
+                  17.7
+                ]
+              ],
+              "kind": "line"
+            },
+            {
+              "points": [
+                [
+                  107.8,
+                  18.0
+                ],
+                [
+                  106.68,
+                  17.63
+                ]
+              ],
+              "kind": "line"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SC-59",
+      "source": "Sông Gianh today",
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "main",
+          "picture": "VA-54"
+        },
+        {
+          "fx": "FX-22",
+          "span": [
+            1.0,
+            "end"
+          ],
+          "name": "Boat 326 · Đỗ Xuân Cát, 2026",
+          "lines": [
+            "a rocket exploded near the hull",
+            "knee wound"
+          ],
+          "at": [
+            0.08,
+            0.35
+          ],
+          "size": 64
+        }
+      ],
+      "cameras": {
+        "main": {
+          "picture": "VA-54",
+          "keys": [
+            {
+              "t": 0,
+              "x": 900,
+              "y": 800,
+              "w": 1500
+            },
+            {
+              "t": "end",
+              "x": 800,
+              "y": 850,
+              "w": 1000
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "SC-60",
+      "source": "",
+      "layers": [
+        {
+          "fx": "FX-01",
+          "picture": "VA-09",
+          "dz": 0.0,
+          "backdrop": [
+            15,
+            18,
+            22
+          ]
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "Historian Edwin Moïse published a correction in 2026, citing a veteran's account",
+              "style": "strong"
+            }
+          ],
+          "span": [
+            0.5,
+            "end"
+          ],
+          "y": 0.48,
+          "size": 48
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            0.5,
+            "end"
+          ],
+          "category": "record",
+          "text": "Moïse, Aug 10, 2026 (F-21)",
+          "badge": "RECORD"
+        }
+      ]
+    },
+    {
+      "name": "SC-61",
+      "source": "Hạ Long Bay today",
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "main",
+          "picture": "VA-58"
+        }
+      ],
+      "cameras": {
+        "main": {
+          "picture": "VA-58",
+          "keys": [
+            {
+              "t": 0,
+              "x": 700,
+              "y": 432,
+              "w": 1400
+            },
+            {
+              "t": "end",
+              "x": 1200,
+              "y": 432,
+              "w": 1400
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "SC-62",
+      "source": "",
+      "layers": [
+        {
+          "fx": "FX-01",
+          "picture": "VA-09",
+          "dz": 0.0,
+          "backdrop": [
+            15,
+            18,
+            22
+          ]
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "Lt. (jg) Everett Alvarez Jr. · A-4 · Aug 5, 1964",
+              "style": "title"
+            }
+          ],
+          "span": [
+            0.5,
+            "end"
+          ],
+          "y": 0.42,
+          "size": 52
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "U.S. record: missing · Vietnamese accounts: captured",
+              "style": "strong"
+            }
+          ],
+          "span": [
+            4.5,
+            "end"
+          ],
+          "y": 0.6,
+          "size": 44
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            0.5,
+            "end"
+          ],
+          "category": "record",
+          "text": "U.S. record · Vietnamese accounts (F-18, F-33)",
+          "badge": "RECORD"
+        }
+      ]
+    },
+    {
+      "name": "SC-63",
+      "source": "",
+      "layers": [
+        {
+          "fx": "FX-01",
+          "picture": "VA-09",
+          "dz": 0.0,
+          "backdrop": [
+            15,
+            18,
+            22
+          ]
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "Vietnamese accounts: 8 U.S. aircraft shot down",
+              "style": "strong"
+            }
+          ],
+          "span": [
+            0.5,
+            "end"
+          ],
+          "y": 0.38,
+          "size": 50,
+          "column": "left"
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "U.S. figures: 2 aircraft lost",
+              "style": "strong"
+            }
+          ],
+          "span": [
+            3.0,
+            "end"
+          ],
+          "y": 0.55,
+          "size": 50,
+          "column": "right"
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "The two claims differ",
+              "style": "accent"
+            }
+          ],
+          "span": [
+            5.0,
+            "end"
+          ],
+          "y": 0.7,
+          "size": 44
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            0.5,
+            "end"
+          ],
+          "category": "record",
+          "text": "Vietnamese accounts (F-19) · U.S. figures (F-18)",
+          "badge": "RECORD"
+        }
+      ],
+      "subtitles": false
+    },
+    {
+      "name": "SC-64",
+      "source": "Joint Resolution · Aug 1964 · H.J. Res. 1145, Public Law 88-408",
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "main",
+          "picture": "VA-22"
+        }
+      ],
+      "cameras": {
+        "main": {
+          "picture": "VA-22",
+          "keys": [
+            {
+              "t": 0,
+              "x": 1900,
+              "y": 1000,
+              "w": 2800
+            },
+            {
+              "t": "end",
+              "x": 1900,
+              "y": 3900,
+              "w": 2400
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "SC-65",
+      "source": "Senate roll-call tally sheet, Aug 7, 1964",
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "main",
+          "picture": "VA-23"
+        },
+        {
+          "fx": "FX-24",
+          "camera": "main",
+          "marks": [
+            {
+              "box": [
+                50,
+                7640,
+                360,
+                7820
+              ],
+              "start": 1.0,
+              "kind": "highlight"
+            },
+            {
+              "box": [
+                1130,
+                7510,
+                1450,
+                7700
+              ],
+              "start": 2.0,
+              "kind": "highlight"
+            }
+          ]
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "House 416–0 · Senate 88–2",
+              "style": "strong"
+            }
+          ],
+          "span": [
+            1.0,
+            "end"
+          ],
+          "y": 0.2,
+          "size": 50
+        }
+      ],
+      "cameras": {
+        "main": {
+          "picture": "VA-23",
+          "keys": [
+            {
+              "t": 0,
+              "x": 700,
+              "y": 7800,
+              "w": 1500
+            },
+            {
+              "t": "end",
+              "x": 700,
+              "y": 7800,
+              "w": 1300
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "SC-66",
+      "source": "NARA · Johnson signs the resolution · Signed Aug 10, 1964",
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "main",
+          "picture": "VA-24"
+        }
+      ],
+      "cameras": {
+        "main": {
+          "picture": "VA-24",
+          "keys": [
+            {
+              "t": 0,
+              "x": 1450,
+              "y": 2000,
+              "w": 1900
+            },
+            {
+              "t": "end",
+              "x": 1450,
+              "y": 2100,
+              "w": 1200
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "SC-67",
+      "source": "",
+      "layers": [
+        {
+          "fx": "FX-01",
+          "picture": "VA-09",
+          "dz": 0.0,
+          "backdrop": [
+            15,
+            18,
+            22
+          ]
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "Wayne Morse · Ernest Gruening",
+              "style": "title"
+            }
+          ],
+          "span": [
+            0.5,
+            "end"
+          ],
+          "y": 0.42,
+          "size": 64
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "The only two votes against, Senate, Aug 7, 1964",
+              "style": "strong"
+            }
+          ],
+          "span": [
+            4.0,
+            "end"
+          ],
+          "y": 0.6,
+          "size": 44
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            0.5,
+            "end"
+          ],
+          "category": "record",
+          "text": "Senate vote (F-22)",
+          "badge": "RECORD",
+          "country": "US"
+        }
+      ]
+    },
+    {
+      "name": "SC-68",
+      "source": "Joint Resolution · Aug 1964",
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "main",
+          "picture": "VA-22"
+        }
+      ],
+      "cameras": {
+        "main": {
+          "picture": "VA-22",
+          "keys": [
+            {
+              "t": 0,
+              "x": 1900,
+              "y": 3900,
+              "w": 2400
+            },
+            {
+              "t": "end",
+              "x": 1900,
+              "y": 4300,
+              "w": 2800
+            }
+          ]
+        }
+      },
+      "subtitles": false
+    },
+    {
+      "name": "SC-69",
+      "source": "",
+      "layers": [
+        {
+          "fx": "FX-01",
+          "picture": "VA-09",
+          "dz": 0.0,
+          "backdrop": [
+            15,
+            18,
+            22
+          ]
+        },
+        {
+          "fx": "FX-20",
+          "span": [
+            0.5,
+            "end"
+          ],
+          "text": "HANOI · NOVEMBER 9, 1995",
+          "y": 0.32
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "Robert McNamara meets General Võ Nguyên Giáp",
+              "style": "strong"
+            }
+          ],
+          "span": [
+            4.0,
+            "end"
+          ],
+          "y": 0.52,
+          "size": 52
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            0.5,
+            "end"
+          ],
+          "category": "record",
+          "text": "Meeting of Nov 1995 (F-15)",
+          "badge": "RECORD"
+        }
+      ]
+    },
+    {
+      "name": "SC-70",
+      "source": "McNamara, 1964 (Pentagon press conference) | Hanoi, 1995",
+      "layers": [
+        {
+          "fx": "FX-01",
+          "picture": "VA-09",
+          "dz": 0.0,
+          "backdrop": [
+            15,
+            18,
+            22
+          ]
+        },
+        {
+          "fx": "FX-17",
+          "clip": "VA-41",
+          "from": 14,
+          "span": [
+            0,
+            "end"
+          ],
+          "fit": "cover",
+          "rect": [
+            0.04,
+            0.2,
+            0.46,
+            0.8
+          ],
+          "grain": 0.2,
+          "vignette": 0.4
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "Hanoi, 1995",
+              "style": "title"
+            },
+            {
+              "text": "31 years later",
+              "style": "body"
+            }
+          ],
+          "span": [
+            0.5,
+            "end"
+          ],
+          "y": 0.5,
+          "size": 56
+        }
+      ]
+    },
+    {
+      "name": "SC-71",
+      "source": "",
+      "layers": [
+        {
+          "fx": "FX-01",
+          "picture": "VA-09",
+          "dz": 0.0,
+          "backdrop": [
+            15,
+            18,
+            22
+          ]
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "General Giáp: nothing happened on the night of August 4",
+              "style": "strong"
+            }
+          ],
+          "span": [
+            0.8,
+            "end"
+          ],
+          "y": 0.45,
+          "size": 52
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "as AP reported it, 1995",
+              "style": "body"
+            }
+          ],
+          "span": [
+            3.0,
+            "end"
+          ],
+          "y": 0.62,
+          "size": 40
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            0.5,
+            "end"
+          ],
+          "category": "record",
+          "text": "AP, 1995 (F-15)",
+          "badge": "RECORD"
+        }
+      ],
+      "subtitles": false
+    },
+    {
+      "name": "SC-72",
+      "source": "",
+      "layers": [
+        {
+          "fx": "FX-01",
+          "picture": "VA-09",
+          "dz": 0.0,
+          "backdrop": [
+            15,
+            18,
+            22
+          ]
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "VIETNAM · Aug 2 and 5 · “Victory of the First Battle”",
+              "style": "strong"
+            }
+          ],
+          "span": [
+            0.5,
+            "end"
+          ],
+          "y": 0.38,
+          "size": 48,
+          "column": "left"
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "UNITED STATES · “Gulf of Tonkin Incident”",
+              "style": "strong"
+            }
+          ],
+          "span": [
+            4.0,
+            "end"
+          ],
+          "y": 0.58,
+          "size": 48,
+          "column": "right"
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            0.5,
+            "end"
+          ],
+          "category": "record",
+          "text": "Names of the event (F-16, I-03)",
+          "badge": "RECORD"
+        }
+      ]
+    },
+    {
+      "name": "SC-73",
+      "source": "A Vietnamese commander's account | An American captain's doubt",
+      "layers": [
+        {
+          "fx": "FX-06",
+          "pictures": [
+            "VA-35",
+            "VA-13"
+          ],
+          "boxes": [
+            [
+              20,
+              150,
+              1180,
+              477
+            ],
+            [
+              400,
+              430,
+              1400,
+              712
+            ]
+          ],
+          "labels": [
+            "A Vietnamese commander's account",
+            "An American captain's doubt"
+          ],
+          "span": [
+            0,
+            "end"
+          ],
+          "slide": 0.6,
+          "push": 0.0,
+          "margin": 1.0,
+          "layout": "columns"
+        }
+      ]
+    },
+    {
+      "name": "SC-74",
+      "source": "",
+      "layers": [
+        {
+          "fx": "FX-08",
+          "style": "plate",
+          "span": [
+            0,
+            "end"
+          ],
+          "window": [
+            103.0,
+            111.0,
+            16.5,
+            22.0
+          ],
+          "border_policy": "dashed",
+          "places": [
+            {
+              "name": "Aug 2 · near the coast",
+              "lon": 106.3,
+              "lat": 20.1,
+              "side": "right",
+              "tier": "major"
+            },
+            {
+              "name": "Aug 4 · far out",
+              "lon": 108.9,
+              "lat": 18.6,
+              "side": "right",
+              "tier": "major"
+            },
+            {
+              "name": "Gulf of Tonkin",
+              "lon": 109.4,
+              "lat": 21.0,
+              "side": "right",
+              "tier": "sea"
+            }
+          ],
+          "fig": "SCHEMATIC",
+          "title": "",
+          "subtitle": "",
+          "footer": "Schematic · not a navigational reconstruction",
+          "source": "Schematic map, Natural Earth",
+          "map": {
+            "layers": [
+              "coastline",
+              "land"
+            ],
+            "names": []
+          },
+          "route_span": [
+            3.0,
+            8.0
+          ],
+          "map_box": [
+            0.04,
+            0.23,
+            0.8,
+            0.78
+          ],
+          "look": "glass",
+          "fill": true,
+          "label_scale": 1.5,
+          "subtitle_top": 0.76,
+          "zones": [
+            {
+              "lon": 106.4,
+              "lat": 19.9,
+              "radius_km": 55,
+              "label": "Aug 2 ? near the coast",
+              "colour": [
+                214,
+                168,
+                78
+              ],
+              "start": 1
+            },
+            {
+              "lon": 108.8,
+              "lat": 18.8,
+              "radius_km": 55,
+              "label": "Aug 4 ? far out",
+              "colour": [
+                110,
+                151,
+                205
+              ],
+              "start": 3
+            }
+          ],
+          "push": -0.08
+        }
+      ],
+      "subtitles": false
+    },
+    {
+      "name": "SC-75",
+      "source": "Hòn Nẹ island today",
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "main",
+          "picture": "VA-50"
+        }
+      ],
+      "cameras": {
+        "main": {
+          "picture": "VA-50",
+          "keys": [
+            {
+              "t": 0,
+              "x": 960,
+              "y": 640,
+              "w": 1600
+            },
+            {
+              "t": "end",
+              "x": 1100,
+              "y": 640,
+              "w": 1400
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "SC-76",
+      "source": "Hạ Long sea today",
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "main",
+          "picture": "VA-55"
+        }
+      ],
+      "cameras": {
+        "main": {
+          "picture": "VA-55",
+          "keys": [
+            {
+              "t": 0,
+              "x": 960,
+              "y": 640,
+              "w": 1500
+            },
+            {
+              "t": "end",
+              "x": 900,
+              "y": 600,
+              "w": 1200
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "SC-77",
+      "source": "S?m S?n today",
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "main",
+          "picture": "VA-52"
+        }
+      ],
+      "cameras": {
+        "main": {
+          "picture": "VA-52",
+          "keys": [
+            {
+              "t": 0,
+              "x": 960,
+              "y": 617,
+              "w": 1632
+            },
+            {
+              "t": "end",
+              "x": 960,
+              "y": 567,
+              "w": 1843
+            }
+          ]
+        }
+      },
+      "subtitles": false
+    }
+  ]
+}

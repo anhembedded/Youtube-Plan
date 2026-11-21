@@ -50,3 +50,19 @@ Còn thiếu một phần: S33 (clip radar không có chấm lạ, nên không c
 - Thẻ nguồn FX-19 (mọi shot có thẻ): nhãn mặc định bằng tiếng Việt (`ẢNH`, `LỜI KỂ`, `HỒ SƠ`); khung này đã đặt `badge` tiếng Anh, `scenes.json` thật phải làm tương tự.
 
 Các khung còn lại không có lỗi bố cục hay chữ đáng ghi thêm ở bốn câu hỏi, ngoài các điểm ở mục 2 và 3.
+
+## 5. Cập nhật khung ngày 2026-11-21
+
+Đã thay các khung S01a, S01b, S02, S04, S21, S25, S26, S28, S29, S34, S35, S36, S38, S39, S42, S45, S46, S51, S53, S58, S59, S63, S72, S73, S74 và S77. S45 dùng hai cung sơ đồ; S58 dùng nhiều vệt minh họa, không phải tọa độ hành trình lịch sử. S46 là thẻ tiếng Anh; S28 và S77 dùng VA-52. Chú thích NHHC xác nhận Herrick ở bên trái VA-13 ([SRC-396](../../../../../Evidence/SRC-396.txt)).
+
+Các khung khác vẫn là bản xem trước cũ, không mặc định đã sửa theo các hiệu ứng mới. Chuyển động, phụ đề, vùng an toàn và nguồn phải kiểm lại trên video có giọng thật. Thời điểm và phụ đề ở đây là ước tính.
+
+## 6. Xử lý các shot còn mở ngày 2026-11-21
+
+- S12, S14, S23, S30: giảm sáng hải đồ trước khi vẽ tuyến minh họa. S23 dùng bản sao VA-20c đã che nhãn và giờ; giữ VA-20b gốc, có thẻ phân biệt lời kể Bột với hải đồ Mỹ. Đã xem sáu thời điểm từ 215,1 đến 224,8 giây của bản nháp.
+- S20: thêm viền đỏ trầm quanh thẻ. S33: khoanh chấm sáng có trong clip minh họa ở đầu shot; không coi là hình radar lịch sử.
+- S51: nới vùng hai trang, tô nhấn hai cụm và đặt hai dòng nguồn ngoài phần chữ chính; đã xem khung 1920 × 1080. Cần kiểm mức đọc được và giao thoa phụ đề sau khi có giọng thật.
+
+## 7. Hoàng Sa và Trường Sa
+
+S01a mở bằng bản đồ rộng có nhãn Hoàng Sa (Paracel) và Trường Sa (Spratly), sau đó hạ xuống vịnh Bắc Bộ ở S01b. S45 cũng bao gồm hai quần đảo. Vị trí nhãn là điểm đại diện sơ đồ, không phải hình dạng đầy đủ từng đảo; các bản đồ cận vịnh không mở rộng ra ngoài khung. Kiểm lại chuyển động và phụ đề khi dựng với giọng thật.

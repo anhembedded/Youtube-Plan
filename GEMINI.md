@@ -22,6 +22,6 @@ Detailed project rules and guidelines are maintained in [.agents/rules/](.agents
 Workspace skills are available in [.agents/skills/](.agents/skills).
 
 ## 3. Starting a session
-A handover of the current state (what is done, what waits, how to run things on a new machine) is in `.agents/HANDOVER.md`: read it first.
+The owner creates `.agents/HANDOVER.md` when transferring work between AI assistants. If it exists, read it first; its absence is normal.
 
 Before acting on a request, find where the work stands: read `Docs/README.md` §1 (Next, Waiting for the owner) and the `## Resume` section of every task marked 🟡 In progress under `Tasks/`. When the owner asks what to do next or to continue, continue from the next action of those Resume sections, using the skill that covers it (a video step: the skill of its layer, see the layer table in `.agents/skills/create-epic/SKILL.md` §3). Before ending a turn that leaves a task unfinished, update its Resume section (last verified result, unchecked criteria, blocker, next action); the guard fails an in-progress task that has none.

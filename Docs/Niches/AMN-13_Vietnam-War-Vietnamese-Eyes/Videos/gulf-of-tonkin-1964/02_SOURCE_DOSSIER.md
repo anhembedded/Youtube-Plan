@@ -173,7 +173,8 @@ Tất cả ở `images/`, mỗi tệp dưới 50 MiB. Owner nói lấy luôn ả
 | Mã | Nội dung | Nguồn và quyền |
 | :--- | :--- | :--- |
 | VA-10, VA-11, VA-12 | Tàu phóng lôi Bắc Việt ngày 2/8/1964, chụp từ Maddox (VA-12 là bản nhỏ 600x480) | Hải quân Mỹ, Lưu trữ Quốc gia; phạm vi công cộng ([SRC-396](../../Evidence/SRC-396.txt), [SRC-391](../../Evidence/SRC-391.txt)) |
-| VA-13 | Đại tá Herrick và Thiếu tá Ogier trên Maddox, 8/1964 | như trên |
+| VA-20c | Bản che chữ từ VA-20b để minh họa S23; các nhãn và giờ được che trên bản sao, không thay đổi bản gốc | Phái sinh từ hải đồ Hải quân Mỹ VA-20 ([SRC-396](../../Evidence/SRC-396.txt)); dùng kèm nhãn sơ đồ lời kể, không trình bày là tài liệu gốc |
+| VA-13 | Đại tá Herrick bên trái, Thiếu tá Ogier bên phải trên Maddox ngày 13/8/1964 | NHHC, chú thích ảnh NH 97898 ([SRC-396](../../Evidence/SRC-396.txt)); quyền như trên |
 | VA-14, VA-19 | F-8E Crusader (VF-51) từ Ticonderoga; A-1H Skyraider từ Constellation | như trên |
 | VA-15 | USS Turner Joy ngày 9/5/1964 (chụp trước sự kiện) | như trên |
 | VA-16, VA-24 | Tổng thống Johnson phát biểu nửa đêm; ký Nghị quyết | Thư viện LBJ, Lưu trữ Quốc gia; phạm vi công cộng |

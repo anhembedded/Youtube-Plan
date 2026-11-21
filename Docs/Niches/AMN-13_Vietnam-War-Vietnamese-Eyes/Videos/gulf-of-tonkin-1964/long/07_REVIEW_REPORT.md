@@ -138,7 +138,7 @@ Tôi nhìn qua công cụ đọc ảnh, không phải người xem; cảm nhận
 
 ## 2. Bảng Tổng hợp Khuyết tật & Phương án Xử lý (Defect Log)
 
-Vai: FA = Fact Auditor, NC = Narrative Critic, VG = Vision Guardian, PV = Production Viability, PC = Platform & Copyright. Mọi mục `🔴 Mở`; chưa ai sửa vì phản biện không sửa gói.
+Vai: FA = Fact Auditor, NC = Narrative Critic, VG = Vision Guardian, PV = Production Viability, PC = Platform & Copyright. Các trạng thái `🔴 Mở` trong bảng là ảnh chụp tại lúc phản biện ban đầu; các sửa sau đó được ghi ở mục 5a, chưa được kiểm lại độc lập.
 
 | Mã lỗi | Vị trí | Vai | Mức độ | Mô tả lỗi & Cơ chế gốc | Hệ quả nếu giữ nguyên | Đề xuất xử lý | Đánh đổi (Trade-off) | Trạng thái |
 | :---: | :--- | :---: | :---: | :--- | :--- | :--- | :--- | :---: |
@@ -213,6 +213,13 @@ Tự kiểm của WORKFLOW_07: (1) Phản biện này đối kháng, không ch�
 - **Ý kiến chỉ đạo của Owner:** duyệt sau khi 11 lỗi Major và phần lớn 15 lỗi Minor được sửa (trừ độ dài, khung xem trước, thẻ ghi công cuối phim và ba việc nhỏ ở `ERR-26`); Owner không yêu cầu tái thẩm định. Verdict của phiên phản biện vẫn là REVISE vì các sửa chưa được kiểm lại độc lập; Owner nhận rủi ro đó.
 - **Ngày duyệt:** 2026-11-21
 - **Chữ ký Owner:** HG-2 Approved — Nathan Tran (chat, 2026-11-21)
+
+### 5a. Trạng thái sau sửa, trước giọng đọc (2026-11-21)
+
+- Người thực hiện đã sửa nội dung theo ERR-01 đến ERR-11 và phần lớn Minor; dấu kiểm tại mục 3 ghi việc đã sửa, không phải xác nhận độc lập từng lỗi. Owner đã chọn không chạy lại QG-7. Vì vậy kết luận REVISE của vòng cũ vẫn giữ nguyên, không ghi thành PASS.
+- Đã có khung xem trước cho 77 shot; S01 và S45 có nhãn Hoàng Sa, Trường Sa ở khung rộng. Các khung chỉ chứng minh bố cục ý tưởng, không thay thế video chuyển động.
+- Chờ giọng thật: nghe phát âm và câu dài; xác định thời lượng, nhịp, phụ đề và phối âm; kiểm lại nguồn, ghi công cuối phim và vùng an toàn trên bản dựng. Các nội dung này không được coi là đã qua QC.
+- Hồ sơ giọng và kịch bản là đầu vào sản xuất; không thay lời dẫn chỉ để ép khớp thời gian ước tính.
 
 ---
 
