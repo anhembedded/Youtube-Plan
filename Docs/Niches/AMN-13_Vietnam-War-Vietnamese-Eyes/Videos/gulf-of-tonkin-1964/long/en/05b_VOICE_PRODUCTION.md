@@ -73,7 +73,7 @@
 3. **Silence 3 (Beat B09 — End of Seq 2):** Following *"Nhan Dan reported four dead... while a surviving veteran recalled two."*
    - Marker: `[pause 1.0s]`
    - Audio Execution: Lingering solo cello note drops to silence; lets the audience weigh the historical divergence.
-4. **Silence 4 (Beat B24 — End of Seq 5):** Following *"...Congress was signing a blank check for war."*
+4. **Silence 4 (Beat B24 — End of Seq 5):** Following *"The gateway to a catastrophic conflict was officially open."*
    - Marker: `[pause 1.0s]`
    - Audio Execution: Capitol gavel echo fades into dead silence before the 1995 Hanoi reflection begins.
 

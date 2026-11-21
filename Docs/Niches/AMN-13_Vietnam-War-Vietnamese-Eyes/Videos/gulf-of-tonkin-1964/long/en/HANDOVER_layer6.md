@@ -12,7 +12,7 @@ Dành cho phiên AI tiếp theo. Đọc kỹ mục 1, 2 và 3 trước khi làm 
 - **Đã giải quyết & Chốt xong phương án Visual / VFX cho Bản đồ (Shot S01 và toàn bộ bản đồ):**
   - **Quyết định của Owner:** Owner đã trực tiếp xem xét các concept và **chính thức phê duyệt**: *"duyệt các bản đồ làm làm theme đó hết. giờ sang bước tiếp theo đi"*.
   - **Theme được duyệt:** **Hướng A (Sa bàn kính chiến thuật phòng tác chiến - War Room Tactical Glass Display)**, góc nghiêng nhẹ (subtle tilt ~5°), nền than tối (`#0F1216`), đường hải trình ngà phát sáng (`#E0D4BA`), bloom đồng (`#D6A84E`), viền đồng vát cạnh. Không dùng ảnh AI 3D giả lập thuần túy ("nhìn AI quá"), mà dùng quy trình 2 giai đoạn (tĩnh + animation) bảo toàn 100% tọa độ, chữ và số gốc của hải đồ lịch sử giải mật `VA-20b`.
-  - **Công cụ tái sử dụng đã xây xong:** Tập lệnh `.agents/skills/write-storyboard/scripts/war_room_glass.py`. Hỗ trợ các tham số `--tilt subtle|flat|dramatic`, `--out`, gắn thẻ nhãn tác chiến chuẩn mực.
+  - **Công cụ tái sử dụng đã xây xong:** Tập lệnh `.agents/skills/write-storyboard/scripts/war_room_glass.py`. **Sửa 2026-11-21 (QG-7 `ERR-10`): shot S01 dùng theme này trên bản đồ vịnh không nhãn trận; ảnh concept `S01_tactical_glass_final.jpg` (hải đồ trận chiều 2/8 có nhãn Mỹ) chỉ còn là mẫu theme và phải dựng lại cho S01.** Hỗ trợ các tham số `--tilt subtle|flat|dramatic`, `--out`, gắn thẻ nhãn tác chiến chuẩn mực.
   - **Tài sản mẫu & Demo:** Nằm tại thư mục `concept/`:
     - `S01_tactical_glass_final.jpg`: Khung hình tĩnh 16:9 chuẩn mực.
     - `S01_tactical_glass_animated_env.mp4`: Video 12s hoàn chỉnh với hiệu ứng ánh sáng quét (light sheen), hạt bụi nổi trong phòng tối (dust motes), hải trình chuyển động khớp tọa độ gốc, hòa âm `BGM-08` + `SFX-09`.

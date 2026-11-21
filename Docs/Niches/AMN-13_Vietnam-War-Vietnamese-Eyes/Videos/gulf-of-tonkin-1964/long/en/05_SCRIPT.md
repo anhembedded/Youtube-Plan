@@ -46,8 +46,8 @@
 - **Visual Cue:** Archival photograph of USS Maddox in March 1964 (`VA-01`, `NHHC`); scale comparison graphic (`FX-06`): a small wooden patrol craft beside a modern destroyer, labelled `Not to scale`, no tonnage figures; `Battlefield Bronze` palette.
 - **Audio Cue:** Fast boat engine passing (`SFX-22`) over sea swells (`SFX-09`); low string chord sustains tension.
 - **Narration:**
-  > Their orders took them toward the waters off Hòn Mê, where the USS Maddox was operating — an American destroyer that the Vietnamese accounts call one of the most modern in the U.S. Navy. [F-01]
-  > It was a staggering mismatch, and the Vietnamese accounts say so themselves. [I-01]
+  > Their orders took them toward the waters off Hòn Mê, where the USS Maddox, an American destroyer, was operating. [F-01]
+  > It was a staggering mismatch, and the Vietnamese accounts say so themselves. [I-01, F-36]
   > An egg thrown at a rock. [I-01]
 
 #### Beat B03 (0:50 - 1:15) — Two Soldiers Across the Coastline
@@ -56,7 +56,7 @@
 - **Narration:**
   > The man in command, riding aboard 333, was Lieutenant Nguyễn Xuân Bột, who a decade earlier had fought as an infantryman at Điện Biên Phủ. [F-36]
   > Far to the south, at the port of Sông Gianh, another unit was stationed with three new Soviet-supplied torpedo boats; aboard boat 326 was a crewman named Đỗ Xuân Cát. [F-20]
-  > Two men at opposite ends of the coast, unknown to each other, whose lives were about to be pulled into the same historical vortex. [I-03]
+  > Two men at opposite ends of the coast, whose lives were about to be pulled into the same history. [I-03]
 
 #### Beat B04 (1:15 - 1:45) — The Paradox of August 4 & Negative Space 1
 - **Visual Cue:** Abrupt cut to a pitch-black radar display sweeping in circles (`VA-05d`), onscreen text graphic: `AUGUST 4, 1964`; visuals dissolve into ocean darkness.
@@ -110,13 +110,13 @@
   > Vietnamese losses were heavy: Nhan Dan reported four dead; Hanyok's NSA study also recorded four; while a surviving veteran recalled two. [F-05]
   > [pause 1.0s]
 
-#### Beat B10 (4:10 - 4:30) — August 3: The Deceptive Calm
+#### Beat B10 (4:10 - 4:30) — August 3: A Distant Watchfulness
 - **Visual Cue:** Modern panoramic view of calm waters off Sầm Sơn beach (`VA-52`, CC0); gentle sunlight reflecting on peaceful waves; date card: `AUGUST 3, 1964`.
 - **Audio Cue:** Daytime gentle shoreline waves (`SFX-03`, −28 dB); deep sustained low tone (`BGM-10`, `SFX-15`).
 - **Narration:**
-  > August 3 passed in strange stillness across the gulf. [F-01]
-  > Both sides pulled back to separate waters.
-  > But far out to sea, another crisis was gathering in the dark. [F-10]
+  > August 3 brought no new fighting at sea. [F-42]
+  > Hanyok writes that both sides kept a distant watchfulness, though tensions stayed high. [F-42]
+  > But the next night, far out in the gulf, another crisis was gathering in the dark. [F-10]
 
 ---
 
@@ -133,7 +133,7 @@
 - **Visual Cue:** Animated radar sweep footage (`VA-05d`); archival photograph of destroyer Combat Information Center (`VA-05c`); eerie green glow illuminating tense crewmen.
 - **Audio Cue:** Sonar ping echoing in a steel compartment (`SFX-16`, −24 dB); radio static (`SFX-17`); radar hum (`SFX-11`).
 - **Narration:**
-  > No one had visual contact with an enemy vessel. [F-10]
+  > The Maddox never positively identified a single boat by sight. [F-10]
   > Yet on the glowing radar screens of the Maddox, strange blips began appearing at long range — contacts that the Turner Joy initially could not see. [F-10]
   > Beneath the surface, the sonar operator aboard the Maddox began reporting incoming torpedoes. [F-10, H-01]
 
@@ -145,11 +145,11 @@
   > The sonar reported more than twenty torpedoes in the water, yet American pilots flying directly overhead reported seeing no boats, no wakes, and no burning wreckage. [F-10, F-29, F-31]
 
 #### Beat B14 (6:05 - 6:35) — Captain Herrick's Doubt Cable
-- **Visual Cue:** Close-up archival portrait of Captain John Herrick (`VA-13`, `NHHC`); declassified cable displaying the typed words: `ENTIRE ACTION LEAVES MANY DOUBTS...`.
+- **Visual Cue:** Close-up archival portrait of Captain John Herrick (`VA-13`, `NHHC`); declassified cable displaying the typed words: `ENTIRE ACTION LEAVES MANY DOUBTS EXCEPT FOR APPARENT ATTEMPTED AMBUSH AT BEGINNING`.
 - **Audio Cue:** Teleprinter clatter typing an urgent dispatch (`SFX-27`); somber strings descend (`SFX-28`).
 - **Narration:**
   > When the guns fell silent, Captain John Herrick, in tactical command aboard the Maddox, sent an urgent cable to his superiors. [F-11]
-  > He warned that the entire action left many doubts due to freak weather effects and inexperienced sonar operators, strongly urging a thorough daylight aerial reconnaissance. [F-11, F-28]
+  > He cabled that the whole action left many doubts, except for an apparent ambush at the start, and he blamed freak weather and over-eager sonar operators. He suggested a daylight air search. [F-11]
 
 #### Beat B15 (6:35 - 7:00) — Washington's Clock Ticking
 - **Visual Cue:** Archival photograph of President Lyndon B. Johnson's midnight address (`VA-16`, `NARA`); label `midnight address`; harsh overhead lighting.
@@ -167,14 +167,14 @@
 - **Audio Cue:** Radio static (`SFX-17`) and teleprinter (`SFX-27`); suspenseful investigative strings enter (`BGM-10`).
 - **Narration:**
   > What led Washington to dismiss the field commander's warnings? [F-29]
-  > The answer lay inside the cryptologic intercept rooms of the National Security Agency. [F-12, F-14, I-02]
+  > According to NSA historian Robert Hanyok, part of the answer lay inside the cryptologic intercept rooms of the National Security Agency. [F-12, F-14, I-02]
 
 #### Beat B17 (7:30 - 8:05) — The Intercepted Transmission
 - **Visual Cue:** Map of intercept stations at Phú Bài and San Miguel (`VA-21`); radio wave graphics; card `intercepted Aug 4, 1550Z`.
 - **Audio Cue:** Shortwave radio static (`SFX-17`); slow intermittent teleprinter (`SFX-27`).
 - **Narration:**
-  > Listening posts at Phú Bài and San Miguel had intercepted an internal North Vietnamese naval message. [F-12]
-  > On the afternoon of August 4, San Miguel picked up one message that spoke of aircraft shot at and losses taken. [F-39]
+  > That evening, a listening post at Phú Bài had flagged an ambiguous intercept as a possible threat to the American ships. [F-12]
+  > Later that night, while the destroyers were firing at their radar contacts, San Miguel picked up a different message, one that spoke of aircraft shot at and losses taken. [F-39]
 
 #### Beat B18 (8:05 - 8:30) — Comrades vs. Boats (The Twist)
 - **Visual Cue:** Extreme close-up zoom (`FX-05`) into page 208 of Robert Hanyok's NSA study (`VA-05b`), then page 207 (`VA-67`): the words `COMRADES` and `SHIPS` each highlighted on its own page, with its own source label; no claim of error on screen.
@@ -190,11 +190,12 @@
 - **Audio Cue:** Sustained deep cello (`BGM-10`, lowered); lingering room tone (`SFX-25`).
 - **Narration:**
   > In a study written in 2002 and declassified in 2007, NSA historian Robert Hanyok concluded that no attack happened on the night of August 4. [F-14]
-  > Hanyok wrote that the signals intelligence had been selectively packaged to fit a conclusion already reached. The NSA says the views in the study are the author's own. [F-14, F-25, F-26]
+  > He found no plan to deceive anyone, but he wrote that a conscious effort followed to make the signals fit an attack. [F-14]
+  > Louis Giles, an NSA official, replied in 2005 that the agency had passed on everything it had, though he did not dispute that no attack happened. [F-25]
 
 ---
 
-### Sequence 5: Consequences & Motives — Retaliation & The Blank Check (8:45 - 11:00)
+### Sequence 5: Consequences & Motives — Retaliation & The Resolution (8:45 - 11:00)
 
 #### Beat B20 (8:45 - 9:15) — Operation Pierce Arrow
 - **Visual Cue:** Archival newsreel of Robert McNamara at the Pentagon briefing room (`VA-40` / `VA-41`, `FX-17`); cutting to A-1H Skyraider aircraft catapulting from carrier deck (`VA-19`, `NHHC`).
@@ -226,11 +227,11 @@
   > Two days later, on August 7, 1964, the United States Congress overwhelmingly passed the Gulf of Tonkin Resolution: 416 to 0 in the House, and 88 to 2 in the Senate. [F-22]
   > It handed the President sweeping authority to wage war across Southeast Asia without a formal declaration. [F-22, I-04]
 
-#### Beat B24 (10:40 - 11:00) — Wayne Morse's Warning & Negative Space 4
+#### Beat B24 (10:40 - 11:00) — Two Votes Against & Negative Space 4
 - **Visual Cue:** Archival portraits of the two dissenting Senators: Wayne Morse and Ernest Gruening; scene slowly dissolves into pure black.
 - **Audio Cue:** Near silence (`SFX-25`, `SFX-24` very faint) — **[Negative Space 4: Silence 1.0s]**.
 - **Narration:**
-  > Only two senators voted against it, with Wayne Morse warning that Congress was signing a blank check for war. [F-22]
+  > Only two senators voted against it: Wayne Morse and Ernest Gruening. [F-22]
   > The gateway to a catastrophic conflict was officially open. [I-04]
   > [pause 1.0s]
 
@@ -250,7 +251,7 @@
 - **Audio Cue:** Quiet room tone; no church bell (none documented).
 - **Narration:**
   > In Vietnam, August 2 and 5 are honored as the Navy's 'Victory of the First Battle' against overwhelming firepower. [F-16]
-  > In the United States, the 'Gulf of Tonkin Incident' remains a sobering symbol of military misperception and eroded public trust. [I-03]
+  > In the United States, the 'Gulf of Tonkin Incident' is remembered as a night whose truth stayed disputed; in 1995 even McNamara said he still did not know what had happened. [F-15, I-03]
 
 #### Beat B27 (12:10 - 12:45) — Philosophical Epilogue
 - **Visual Cue:** Contemporary ocean waves rolling peacefully against the rocky shores of Hòn Nẹ island and Sông Gianh (`VA-50`, `VA-54`); warm sunset light fading over the horizon; screen gently dissolves into vi-film dark `#0F1216`.

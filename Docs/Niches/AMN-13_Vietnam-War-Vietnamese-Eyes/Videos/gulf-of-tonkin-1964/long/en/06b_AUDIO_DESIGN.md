@@ -152,7 +152,7 @@ Mọi mã khác ở §3 đã có trong `Docs/Resources/Audio/`; chỉ tạo mớ
 | 1 | S11 | 1:44 - 1:45 | `...concluded had never happened.` | tắt hẳn | `SFX-09` −32 dB, `SFX-25` −38 dB | 1.0 s |
 | 2 | S17 | 2:44 - 2:45 | `Two men died, and the vessel was left drifting.` | tắt hẳn | `SFX-25` −38 dB | 1.0 s |
 | 3 | S26 | 4:09 - 4:10 | `...while a surviving veteran recalled two.` | tắt hẳn | `SFX-25` −38 dB | 1.0 s |
-| 4 | S68 | 10:58 - 11:00 | `...a blank check for war` (B24) | tắt hẳn | `SFX-24` −34 dB, `SFX-25` −38 dB | 1.5 s |
+| 4 | S68 | 10:58 - 11:00 | `...officially open.` (B24) | tắt hẳn | `SFX-24` −34 dB, `SFX-25` −38 dB | 1.5 s |
 
 Lặng nào cũng có nền phòng nên không phải dead air; không có chỗ nào lặng hoàn toàn mà không có nền.
 

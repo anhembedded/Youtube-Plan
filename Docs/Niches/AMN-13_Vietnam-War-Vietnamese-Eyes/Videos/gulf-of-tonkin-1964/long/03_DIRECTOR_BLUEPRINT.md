@@ -24,9 +24,9 @@
 ## 2. Sáu Module Thiết kế Trải nghiệm Đạo diễn
 
 ### Module 1: Ý niệm Cốt lõi & Câu hỏi Kịch tính (Core Dramatic Question & Central Idea)
-- **Ý niệm trung tâm (Central Idea):** Một cuộc chiến tranh lớn có thể bùng phát không chỉ từ tiếng súng có thật trên mặt biển (ngày 2/8), mà từ sự đứt gãy thông tin, áp lực tâm lý trong bóng tối và một chữ dịch sai giữa hai chữ *"đồng chí"* (*comrades*) và *"con tàu"* (*boats*) vào đêm 4/8. Hai quốc gia bước vào cuộc chiến từ hai thực tại và hai ký ức hoàn toàn khác nhau.
+- **Ý niệm trung tâm (Central Idea):** Một cuộc chiến tranh lớn có thể bùng phát không chỉ từ tiếng súng có thật trên mặt biển (ngày 2/8), mà từ sự đứt gãy thông tin, áp lực tâm lý trong bóng tối và một chữ đổi giữa hai bản đọc, *"đồng chí"* (*comrades*) và *"tàu"* (*ships*), trong đêm 4/8. Hai quốc gia bước vào cuộc chiến từ hai thực tại và hai ký ức hoàn toàn khác nhau.
 - **Câu hỏi kịch tính xuyên suốt (Dramatic Question):** Chuyện gì đã thực sự xảy ra trên mặt biển Vịnh Bắc Bộ trong hai ngày 2/8 và 4/8/1964, và vì sao một đêm không có bóng tàu đối phương lại trở thành văn kiện pháp lý mở đường cho cả một cuộc chiến?
-- **Điểm bùng nổ nhận thức (Cognitive Epiphany):** Ở Cảnh 4 (SC-4), khi trang tài liệu giải mật thật của sử gia NSA Robert Hanyok (`VA-05b`, tr. 208) hiện lên màn hình: bức điện của phía Việt Nam báo cáo *"hy sinh hai đồng chí"* của trận chiều 2/8 đã bị trạm dịch thuật chuyển thành *"mất hai chiếc tàu"* và ghép nhầm vào đêm 4/8.
+- **Điểm bùng nổ nhận thức (Cognitive Epiphany):** Ở Cảnh 4 (SC-4), khi trang tài liệu giải mật thật của sử gia NSA Robert Hanyok (`VA-05b`, tr. 208) hiện lên màn hình: bức điện của phía Việt Nam báo cáo *"hy sinh hai đồng chí"* của trận chiều 2/8 xuất hiện trong bản NSA gửi Washington thành *"mất hai chiếc tàu"*; Hanyok nói không rõ chữ đổi thế nào và cho rằng bản tin có thể nói về ngày 2/8, nhưng bản ấy được dùng như bằng chứng trực tiếp trong đêm 4/8 (`F-39` đến `F-41`).
 
 ### Module 2: Chuyển hóa Khán giả & Cung bậc Cảm xúc (Audience Transformation & Emotional Arc)
 - **Sự chuyển hóa của người xem (Transformation):**
