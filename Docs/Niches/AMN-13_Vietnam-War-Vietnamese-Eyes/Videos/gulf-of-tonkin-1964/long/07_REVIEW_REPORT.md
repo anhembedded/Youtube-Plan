@@ -207,12 +207,12 @@ Tự kiểm của WORKFLOW_07: (1) Phản biện này đối kháng, không ch�
 
 ## 5. Phê duyệt Cổng Cứng của Người phụ trách (Owner Sign-off — 🔴 HG-2)
 
-*Phần này để trống cho Owner; báo cáo này không ký và không thay Owner ký.*
+*Báo cáo này không ký thay Owner; phần dưới do Owner xác nhận bằng lời trong chat.*
 
-- [ ] Phê duyệt Gói Tiền kỳ hoàn chỉnh (Kịch bản, Storyboard, Kế hoạch Âm thanh) để chuyển sang Quy trình 3 (Sản xuất Kỹ thuật & Thu âm).
-- **Ý kiến chỉ đạo của Owner:**
-- **Ngày duyệt:**
-- **Chữ ký Owner:**
+- [x] Phê duyệt Gói Tiền kỳ hoàn chỉnh (Kịch bản, Storyboard, Kế hoạch Âm thanh) để chuyển sang Quy trình 3 (Sản xuất Kỹ thuật & Thu âm).
+- **Ý kiến chỉ đạo của Owner:** duyệt sau khi 11 lỗi Major và phần lớn 15 lỗi Minor được sửa (trừ độ dài, khung xem trước, thẻ ghi công cuối phim và ba việc nhỏ ở `ERR-26`); Owner không yêu cầu tái thẩm định. Verdict của phiên phản biện vẫn là REVISE vì các sửa chưa được kiểm lại độc lập; Owner nhận rủi ro đó.
+- **Ngày duyệt:** 2026-11-21
+- **Chữ ký Owner:** HG-2 Approved — Nathan Tran (chat, 2026-11-21)
 
 ---
 
