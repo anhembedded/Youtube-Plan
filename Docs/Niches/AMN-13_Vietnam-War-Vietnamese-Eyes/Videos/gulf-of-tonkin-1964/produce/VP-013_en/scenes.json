@@ -1,0 +1,7103 @@
+{
+  "lang": "en",
+  "tail": 4.0,
+  "loudness": {
+    "lufs": -14.0,
+    "true_peak_db": -2.5
+  },
+  "sound_levels": {
+    "SFX-01": -22.5,
+    "SFX-03": -24.5,
+    "SFX-04": -20.5,
+    "SFX-09": -23.5,
+    "SFX-10": -24.5,
+    "SFX-11": -24.5,
+    "SFX-12": -18.5,
+    "SFX-13": -19.5,
+    "SFX-14": -19.5,
+    "SFX-15": -21.5,
+    "SFX-16": -18.0,
+    "SFX-17": -25.5,
+    "SFX-18": -25.5,
+    "SFX-19": -18.5,
+    "SFX-20": -21.0,
+    "SFX-21": -23.0,
+    "SFX-22": -21.5,
+    "SFX-23": -18.0,
+    "SFX-24": -25.0,
+    "SFX-25": -28.0,
+    "SFX-26": -23.0,
+    "SFX-27": -21.0,
+    "SFX-28": -21.0,
+    "SFX-29": -21.0,
+    "SFX-30": -20.5,
+    "SFX-32": -23.5,
+    "SFX-33": -22.0,
+    "SFX-45": -24.5,
+    "SFX-46": -22.5
+  },
+  "pictures": {
+    "VA-01": "VA-01_NH-97908_Maddox-1964-03-21.jpg",
+    "VA-02": "VA-02_USN-711524_from-Maddox-1964-08-02.jpg",
+    "VA-05b": "VA-05b_hanyok-p208-comrades-or-boats.jpg",
+    "VA-05c": "VA-05c_USN-CIC-USS-Buck-1963.jpg",
+    "VA-r38": "VA-05c_hanyok-p208-r38-block.jpg",
+    "VA-rt": "VA-05c_radio-timeline.jpg",
+    "VA-unk": "VA-05d_hanyok-p208-unknown-sentence.jpg",
+    "VA-09": "VA-09_background-plain.jpg",
+    "VA-10": "VA-10_torpedo-boat-under-fire-USN711523.jpg",
+    "VA-11": "VA-11_torpedo-boat-USN711525.jpg",
+    "VA-12": "VA-12_torpedo-boat-approaching-NARA594298.gif",
+    "VA-13": "VA-13_Herrick-Ogier-NH97898_web.jpg",
+    "VA-14": "VA-14_F-8E-VF-51-Ticonderoga.jpg",
+    "VA-15": "VA-15_Turner-Joy-NH98257.jpg",
+    "VA-16": "VA-16_LBJ-midnight-address.jpg",
+    "VA-17": "VA-17_torpedo-boats-attacked-NH95612.jpg",
+    "VA-19": "VA-19_A-1H-Skyraider-Constellation.jpg",
+    "VA-20b": "VA-20b_track-chart-2-August-padded.png",
+    "VA-22": "VA-22_Joint-Resolution-Southeast-Asia.jpg",
+    "VA-23": "VA-23_Senate-roll-call-tally-sheet.jpg",
+    "VA-24": "VA-24_LBJ-signs-resolution-NARA192484.jpg",
+    "VA-27": "VA-27_track-chart-4-August.png",
+    "VA-32": "VA-32_VOV-torpedo-boats-Maddox.jpg",
+    "VA-35": "VA-35_DDK-Bot-pointing-at-boat-333.jpg",
+    "VA-50": "VA-50_hon-ne-island.jpg",
+    "VA-52": "VA-52_sam-son-sea-2016.jpg",
+    "VA-54": "VA-54_gianh-river.jpg",
+    "VA-55": "VA-55_ha-long-sea-titov.jpg",
+    "VA-57": "VA-57_cua-lo-beach.jpg",
+    "VA-58": "VA-58_ha-long-bay-panorama.jpg",
+    "VA-59": "VA-59_sam-son-beach-2.jpg",
+    "VA-67": "VA-67_hanyok-p207-nsa-translation-t10-64.jpg",
+    "VA-73": "VA-73_black.jpg",
+    "VA-20c": "VA-20c_track-chart-schematic-masked.png",
+    "VA-81": "VA-81_ai-egg-against-rock-scale.jpg",
+    "VA-82": "VA-82_ai-august-4-empty-storm-sea.jpg",
+    "VA-83": "VA-83_ai-boat-336-helm-under-fire.jpg",
+    "VA-84": "VA-84_ai-boat-333-full-speed-charge.jpg",
+    "VA-85": "VA-85_ai-maddox-single-bullet-hole.jpg",
+    "VA-86": "VA-86_ai-tonkin-dusk-aftermath-water.jpg",
+    "VA-87": "VA-87_ai-destroyer-sonar-station-1964.jpg",
+    "VA-88": "VA-88_ai-destroyers-firing-into-dark.jpg",
+    "VA-89": "VA-89_ai-pilot-cockpit-dark-sea-below.jpg",
+    "VA-90": "VA-90_ai-naval-teletype-urgent-cable.jpg",
+    "VA-91": "VA-91_ai-nsa-cryptologic-intercept-room.jpg",
+    "VA-92": "VA-92_ai-declassified-nsa-archives-desk.jpg",
+    "VA-93": "VA-93_ai-a4-skyhawk-over-halong-1964.jpg",
+    "VA-94": "VA-94_ai-hanoi-1995-diplomatic-meeting.jpg"
+  },
+  "clips": {
+    "VA-05d": "../clips/VA-05d_radar-sweep.mp4",
+    "VA-40": "../clips/VA-40_McNamara-press-conference-room.mp4",
+    "VA-41": "../clips/VA-41_McNamara-map-pointer.mp4"
+  },
+  "scenes": [
+    {
+      "name": "SC-1",
+      "layers": [
+        {
+          "fx": "FX-08",
+          "style": "plate",
+          "span": [
+            0.0,
+            3.291
+          ],
+          "window": [
+            100.0,
+            126.0,
+            6.0,
+            23.0
+          ],
+          "border_policy": "dashed",
+          "places": [
+            {
+              "name": "Hoàng Sa (Paracel)",
+              "lon": 112.0,
+              "lat": 16.5,
+              "side": "left",
+              "tier": "minor"
+            },
+            {
+              "name": "Trường Sa (Spratly)",
+              "lon": 114.5,
+              "lat": 10.2,
+              "side": "right",
+              "tier": "minor"
+            }
+          ],
+          "fig": "SCHEMATIC",
+          "title": "",
+          "subtitle": "",
+          "footer": "Schematic · not a navigational reconstruction",
+          "map": {
+            "layers": [
+              "coastline",
+              "land"
+            ],
+            "names": []
+          },
+          "map_box": [
+            0.04,
+            0.23,
+            0.8,
+            0.78
+          ],
+          "look": "glass",
+          "fill": true,
+          "label_scale": 1.5,
+          "subtitle_top": 0.76
+        },
+        {
+          "fx": "FX-08",
+          "style": "plate",
+          "span": [
+            3.291,
+            13.165
+          ],
+          "window": [
+            103.6,
+            111.4,
+            17.4,
+            21.6
+          ],
+          "border_policy": "dashed",
+          "places": [
+            {
+              "name": "Hòn Mê",
+              "lon": 105.93,
+              "lat": 19.37,
+              "side": "right",
+              "tier": "minor"
+            },
+            {
+              "name": "Quảng Ninh",
+              "lon": 107.3,
+              "lat": 21.0,
+              "side": "right",
+              "tier": "minor"
+            },
+            {
+              "name": "Hainan",
+              "lon": 109.7,
+              "lat": 19.3,
+              "side": "below",
+              "tier": "minor"
+            },
+            {
+              "name": "Gulf of Tonkin",
+              "lon": 108.2,
+              "lat": 19.2,
+              "side": "right",
+              "tier": "sea"
+            },
+            {
+              "name": "",
+              "lon": 106.9,
+              "lat": 20.15,
+              "side": "right",
+              "tier": "minor"
+            },
+            {
+              "name": "",
+              "lon": 107.15,
+              "lat": 20.3,
+              "side": "right",
+              "tier": "minor"
+            },
+            {
+              "name": "",
+              "lon": 107.4,
+              "lat": 20.45,
+              "side": "right",
+              "tier": "minor"
+            },
+            {
+              "name": "Hoàng Sa (Paracel)",
+              "lon": 112.0,
+              "lat": 16.5,
+              "side": "left",
+              "tier": "minor"
+            },
+            {
+              "name": "Trường Sa (Spratly)",
+              "lon": 114.5,
+              "lat": 10.2,
+              "side": "right",
+              "tier": "minor"
+            }
+          ],
+          "fig": "SCHEMATIC",
+          "title": "",
+          "subtitle": "",
+          "footer": "Schematic · not a navigational reconstruction",
+          "map": {
+            "layers": [
+              "coastline",
+              "land"
+            ],
+            "names": []
+          },
+          "points": [
+            [
+              107.5,
+              20.5
+            ],
+            [
+              106.0,
+              19.45
+            ]
+          ],
+          "route_label": "approach · schematic",
+          "route_span": [
+            2.194,
+            10.971
+          ],
+          "map_box": [
+            0.04,
+            0.23,
+            0.8,
+            0.78
+          ],
+          "look": "glass",
+          "fill": true,
+          "label_scale": 1.5,
+          "subtitle_top": 0.76,
+          "descend_from": [
+            100.0,
+            126.0,
+            6.0,
+            23.0
+          ]
+        },
+        {
+          "fx": "FX-20",
+          "span": [
+            1.097,
+            13.165
+          ],
+          "text": "AUGUST 2, 1964 · MORNING",
+          "y": 0.16,
+          "x": 0.68
+        },
+        {
+          "fx": "FX-02",
+          "camera": "s2_main",
+          "picture": "VA-11",
+          "span": [
+            13.165,
+            27.428
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            13.495,
+            27.428
+          ],
+          "category": "photo",
+          "text": "NHHC · photographed from USS Maddox, Aug 2",
+          "badge": "PHOTO",
+          "country": "US",
+          "y": 0.06
+        },
+        {
+          "fx": "FX-22",
+          "span": [
+            15.36,
+            27.428
+          ],
+          "name": "2 torpedoes",
+          "top": 0.3,
+          "at": [
+            0.08,
+            0.3
+          ],
+          "size": 64
+        },
+        {
+          "fx": "FX-22",
+          "span": [
+            18.102,
+            27.428
+          ],
+          "name": "1 gun",
+          "top": 0.4,
+          "at": [
+            0.08,
+            0.4
+          ],
+          "size": 64
+        },
+        {
+          "fx": "FX-22",
+          "span": [
+            20.845,
+            27.428
+          ],
+          "name": "submachine guns",
+          "top": 0.48,
+          "at": [
+            0.08,
+            0.48
+          ],
+          "size": 64
+        }
+      ],
+      "cameras": {
+        "s2_main": {
+          "picture": "VA-11",
+          "keys": [
+            {
+              "t": 13.165,
+              "x": 1870,
+              "y": 1280,
+              "w": 2500
+            },
+            {
+              "t": 27.428,
+              "x": 1870,
+              "y": 1290,
+              "w": 1500
+            }
+          ]
+        }
+      },
+      "music": [
+        {
+          "id": "BGM-08",
+          "below_db": 8.0,
+          "from": 0.0,
+          "until": "end",
+          "fade": [
+            0.8,
+            0.5
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-09",
+          "at": 0.0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "id": "SFX-24",
+          "at": 0.0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "id": "SFX-46",
+          "at": 3.3,
+          "seconds": 4.0,
+          "fade": [
+            0.2,
+            0.5
+          ]
+        },
+        {
+          "id": "SFX-22",
+          "at": 13.2,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.4,
+            0.6
+          ]
+        },
+        {
+          "id": "SFX-20",
+          "at": 13.5,
+          "seconds": 3.0,
+          "fade": [
+            0.1,
+            0.5
+          ]
+        },
+        {
+          "id": "SFX-04",
+          "at": 15.35,
+          "seconds": 0.65,
+          "fade": [
+            0.02,
+            0.1
+          ]
+        },
+        {
+          "id": "SFX-04",
+          "at": 18.1,
+          "seconds": 0.65,
+          "fade": [
+            0.02,
+            0.1
+          ]
+        },
+        {
+          "id": "SFX-04",
+          "at": 20.84,
+          "seconds": 0.65,
+          "fade": [
+            0.02,
+            0.1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SC-2",
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "s3_main",
+          "picture": "VA-01",
+          "span": [
+            0.0,
+            5.091
+          ],
+          "source": "USS Maddox, March 1964 · photo taken before these events"
+        },
+        {
+          "fx": "FX-06",
+          "pictures": [
+            "VA-11",
+            "VA-01"
+          ],
+          "boxes": [
+            [
+              1000,
+              950,
+              2800,
+              1460
+            ],
+            [
+              0,
+              240,
+              1280,
+              600
+            ]
+          ],
+          "labels": [
+            "Torpedo boat",
+            "Destroyer USS Maddox"
+          ],
+          "span": [
+            5.091,
+            10.817
+          ],
+          "slide": 0.6,
+          "push": 0.02,
+          "margin": 1.0,
+          "layout": "columns",
+          "source": "Not to scale · photos from different dates"
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-81",
+          "dz": 0.065,
+          "span": [
+            10.817,
+            15.908
+          ],
+          "source": "backdrop",
+          "focus": [
+            0.32,
+            0.58
+          ]
+        },
+        {
+          "fx": "FX-27",
+          "span": [
+            10.817,
+            15.908
+          ],
+          "center": [
+            0.09,
+            0.72
+          ],
+          "rings": 2,
+          "period": 2.4,
+          "max_radius": 0.11,
+          "peak": 0.6,
+          "width": 3.0,
+          "edge": 0.4
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "AN EGG AGAINST A ROCK",
+              "style": "title"
+            },
+            {
+              "text": "how the Vietnamese accounts describe it",
+              "style": "body"
+            }
+          ],
+          "span": [
+            11.136,
+            15.908
+          ],
+          "y": 0.72,
+          "size": 44,
+          "emphasis": [
+            {
+              "text": "EGG",
+              "at": 3.0
+            }
+          ],
+          "opacity": 0.88
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            11.136,
+            15.908
+          ],
+          "category": "testimony",
+          "text": "Vietnamese accounts (I-01) · Illustrative, not archival photo",
+          "badge": "ACCOUNT",
+          "country": "VN"
+        }
+      ],
+      "cameras": {
+        "s3_main": {
+          "picture": "VA-01",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 520,
+              "y": 410,
+              "w": 1000
+            },
+            {
+              "t": 5.091,
+              "x": 760,
+              "y": 410,
+              "w": 1000
+            }
+          ]
+        }
+      },
+      "music": [
+        {
+          "id": "BGM-08",
+          "below_db": 8.0,
+          "from": 0.0,
+          "until": "end",
+          "fade": [
+            0.3,
+            0.5
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-09",
+          "at": 0.0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.3,
+            0.5
+          ]
+        },
+        {
+          "id": "SFX-21",
+          "at": 0.3,
+          "seconds": 3.8,
+          "fade": [
+            0.2,
+            0.6
+          ]
+        },
+        {
+          "id": "SFX-01",
+          "at": 5.05,
+          "seconds": 1.8,
+          "fade": [
+            0.1,
+            0.4
+          ]
+        },
+        {
+          "id": "SFX-22",
+          "at": 5.2,
+          "seconds": 4.8,
+          "fade": [
+            0.3,
+            0.7
+          ]
+        },
+        {
+          "id": "SFX-12",
+          "at": 10.85,
+          "seconds": 1.9,
+          "fade": [
+            0.05,
+            0.5
+          ]
+        },
+        {
+          "id": "SFX-04",
+          "at": 11.13,
+          "seconds": 0.65,
+          "fade": [
+            0.02,
+            0.1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SC-3",
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "s6_main",
+          "picture": "VA-35",
+          "span": [
+            0.0,
+            10.168
+          ],
+          "source": "Colonel Nguyễn Xuân Bột, 2024 · photo: Đại Đoàn Kết newspaper · lieutenant in command of boat 333 in 1964"
+        },
+        {
+          "fx": "FX-02",
+          "camera": "s7_main",
+          "picture": "VA-54",
+          "span": [
+            10.168,
+            19.207
+          ],
+          "source": "Sông Gianh port today · where boat 326 was stationed in 1964"
+        },
+        {
+          "fx": "FX-08",
+          "style": "plate",
+          "span": [
+            19.207,
+            28.245
+          ],
+          "window": [
+            103.0,
+            109.8,
+            17.0,
+            21.0
+          ],
+          "border_policy": "dashed",
+          "places": [
+            {
+              "name": "Boat 333 · Bột",
+              "lon": 105.93,
+              "lat": 19.37,
+              "side": "right",
+              "tier": "minor"
+            },
+            {
+              "name": "Boat 326 · Đỗ Xuân Cát",
+              "lon": 106.48,
+              "lat": 17.74,
+              "side": "right",
+              "tier": "minor"
+            },
+            {
+              "name": "Gulf of Tonkin",
+              "lon": 108.2,
+              "lat": 19.2,
+              "side": "right",
+              "tier": "sea"
+            }
+          ],
+          "fig": "SCHEMATIC",
+          "title": "",
+          "subtitle": "",
+          "footer": "Schematic · not a navigational reconstruction",
+          "map": {
+            "layers": [
+              "coastline",
+              "land"
+            ],
+            "names": []
+          },
+          "points": [
+            [
+              105.93,
+              19.37
+            ],
+            [
+              106.48,
+              17.74
+            ]
+          ],
+          "route_span": [
+            21.466,
+            26.55
+          ],
+          "map_box": [
+            0.04,
+            0.23,
+            0.8,
+            0.78
+          ]
+        }
+      ],
+      "cameras": {
+        "s6_main": {
+          "picture": "VA-35",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 700,
+              "y": 330,
+              "w": 760
+            },
+            {
+              "t": 10.168,
+              "x": 680,
+              "y": 340,
+              "w": 640
+            }
+          ]
+        },
+        "s7_main": {
+          "picture": "VA-54",
+          "keys": [
+            {
+              "t": 10.168,
+              "x": 700,
+              "y": 800,
+              "w": 1500
+            },
+            {
+              "t": 19.207,
+              "x": 1100,
+              "y": 800,
+              "w": 1500
+            }
+          ]
+        }
+      },
+      "music": [
+        {
+          "id": "BGM-08",
+          "below_db": 8.0,
+          "from": 0.0,
+          "until": "end",
+          "fade": [
+            0.3,
+            1.0
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-10",
+          "at": 0.0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.5,
+            0.8
+          ]
+        },
+        {
+          "id": "SFX-28",
+          "at": 0.2,
+          "seconds": 2.0,
+          "fade": [
+            0.1,
+            0.4
+          ]
+        },
+        {
+          "id": "SFX-20",
+          "at": 10.3,
+          "seconds": 3.0,
+          "fade": [
+            0.2,
+            0.6
+          ]
+        },
+        {
+          "id": "SFX-46",
+          "at": 19.3,
+          "seconds": 4.2,
+          "fade": [
+            0.2,
+            0.6
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SC-4",
+      "layers": [
+        {
+          "fx": "FX-01",
+          "picture": "VA-09",
+          "dz": 0.02,
+          "backdrop": [
+            15,
+            18,
+            22
+          ],
+          "span": [
+            0.0,
+            8.424
+          ],
+          "source": "backdrop"
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "In Vietnam: August 2 · “Victory of the First Battle”",
+              "style": "strong"
+            }
+          ],
+          "span": [
+            0.468,
+            8.424
+          ],
+          "y": 0.4,
+          "size": 46
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "In the United States: that week · the case for widening a war",
+              "style": "strong"
+            }
+          ],
+          "span": [
+            3.744,
+            8.424
+          ],
+          "y": 0.58,
+          "size": 46
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            0.468,
+            8.424
+          ],
+          "category": "record",
+          "text": "Vietnamese official accounts",
+          "badge": "RECORD",
+          "country": "VN"
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-15",
+          "dz": 0.05,
+          "focus": [
+            0.52,
+            0.48
+          ],
+          "span": [
+            8.424,
+            16.848
+          ],
+          "source": "backdrop"
+        },
+        {
+          "fx": "FX-26",
+          "span": [
+            8.424,
+            16.848
+          ],
+          "darken": 0.42,
+          "desaturate": 0.72,
+          "tint": [
+            135,
+            165,
+            215
+          ],
+          "tint_strength": 0.22,
+          "edge": 0.3
+        },
+        {
+          "fx": "FX-20",
+          "span": [
+            8.674,
+            16.848
+          ],
+          "text": "AUGUST 4, 1964 · NIGHT",
+          "x": 0.72,
+          "y": 0.14
+        },
+        {
+          "fx": "FX-07",
+          "span": [
+            9.224,
+            16.848
+          ],
+          "lines": [
+            {
+              "text": "Night of August 4 · Gulf of Tonkin",
+              "style": "title"
+            },
+            {
+              "text": "U.S. destroyers report an attack in stormy seas",
+              "style": "body"
+            }
+          ],
+          "y": 0.7,
+          "size": 40,
+          "opacity": 0.88
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            8.624,
+            16.848
+          ],
+          "category": "photo",
+          "badge": "PHOTO",
+          "country": "US",
+          "text": "USS Turner Joy (DD-951), May 1964 · file photo",
+          "y": 0.06
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-82",
+          "dz": 0.065,
+          "span": [
+            16.848,
+            28.08
+          ],
+          "source": "backdrop",
+          "focus": [
+            0.61,
+            0.44
+          ]
+        },
+        {
+          "fx": "FX-25",
+          "span": [
+            16.848,
+            28.08
+          ],
+          "center": [
+            0.61,
+            0.44
+          ],
+          "colour": [
+            235,
+            195,
+            140
+          ],
+          "peak": 0.42,
+          "decay": 0.55,
+          "bursts": [
+            18.0,
+            21.2,
+            24.5,
+            26.8
+          ],
+          "edge": 0.2
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            17.784,
+            28.08
+          ],
+          "category": "record",
+          "text": "Robert Hanyok, NSA historian · Illustrative, not archival photo",
+          "badge": "RECORD",
+          "country": "US",
+          "y": 0.06
+        }
+      ],
+      "cameras": {},
+      "music": [
+        {
+          "id": "BGM-08",
+          "below_db": 8.0,
+          "from": 0.0,
+          "until": 22.0,
+          "fade": [
+            0.3,
+            1.5
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-09",
+          "at": 0.0,
+          "until": 10.0,
+          "loop": true,
+          "fade": [
+            0.5,
+            0.8
+          ]
+        },
+        {
+          "id": "SFX-04",
+          "at": 0.46,
+          "seconds": 0.65,
+          "fade": [
+            0.02,
+            0.1
+          ]
+        },
+        {
+          "id": "SFX-04",
+          "at": 3.74,
+          "seconds": 0.65,
+          "fade": [
+            0.02,
+            0.1
+          ]
+        },
+        {
+          "id": "SFX-30",
+          "at": 8.7,
+          "seconds": 0.6,
+          "fade": [
+            0.02,
+            0.1
+          ]
+        },
+        {
+          "id": "SFX-15",
+          "at": 8.4,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.4,
+            0.8
+          ]
+        },
+        {
+          "id": "SFX-24",
+          "at": 8.4,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.4,
+            0.8
+          ]
+        },
+        {
+          "id": "SFX-19",
+          "at": 18.0,
+          "seconds": 2.8,
+          "fade": [
+            0.05,
+            0.8
+          ]
+        },
+        {
+          "id": "SFX-12",
+          "at": 24.5,
+          "seconds": 1.9,
+          "fade": [
+            0.05,
+            0.6
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SC-5",
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "s12_c",
+          "picture": "VA-20b",
+          "span": [
+            0.0,
+            7.214
+          ],
+          "source": "U.S. Navy track chart + schematic overlay of the Vietnamese account"
+        },
+        {
+          "fx": "FX-26",
+          "span": [
+            0.0,
+            7.214
+          ],
+          "darken": 0.58,
+          "desaturate": 0.85,
+          "tint": [
+            150,
+            175,
+            190
+          ],
+          "tint_strength": 0.12,
+          "edge": 0
+        },
+        {
+          "fx": "FX-18",
+          "camera": "s12_c",
+          "picture": "VA-20b",
+          "tracks": [
+            {
+              "points": [
+                [
+                  150,
+                  1700
+                ],
+                [
+                  700,
+                  2060
+                ],
+                [
+                  1300,
+                  2500
+                ],
+                [
+                  1800,
+                  2800
+                ]
+              ],
+              "start": 0.401,
+              "until": 5.611,
+              "colour": [
+                214,
+                168,
+                78
+              ],
+              "width": 9
+            },
+            {
+              "points": [
+                [
+                  60,
+                  1760
+                ],
+                [
+                  620,
+                  2110
+                ],
+                [
+                  1220,
+                  2560
+                ],
+                [
+                  1720,
+                  2860
+                ]
+              ],
+              "start": 0.401,
+              "until": 5.611,
+              "colour": [
+                214,
+                168,
+                78
+              ],
+              "width": 9
+            },
+            {
+              "points": [
+                [
+                  1000,
+                  480
+                ],
+                [
+                  1500,
+                  1250
+                ],
+                [
+                  2050,
+                  2150
+                ],
+                [
+                  2600,
+                  3000
+                ]
+              ],
+              "start": 1.202,
+              "until": 6.412,
+              "colour": [
+                90,
+                150,
+                200
+              ],
+              "width": 9
+            }
+          ],
+          "span": [
+            0.0,
+            7.214
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            0.401,
+            7.214
+          ],
+          "category": "testimony",
+          "text": "Vietnamese account · Colonel Bột",
+          "badge": "ACCOUNT",
+          "country": "VN"
+        },
+        {
+          "fx": "FX-02",
+          "camera": "s13_main",
+          "picture": "VA-02",
+          "span": [
+            7.214,
+            16.031
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            7.454,
+            16.031
+          ],
+          "category": "photo",
+          "text": "NHHC · photo taken from USS Maddox, Aug 2 · 3 warning shots · U.S. record (F-23)",
+          "badge": "PHOTO",
+          "country": "US",
+          "y": 0.06
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "Warning shot 1",
+              "style": "strong"
+            }
+          ],
+          "span": [
+            8.015,
+            16.031
+          ],
+          "y": 0.28,
+          "size": 32
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "Warning shot 2",
+              "style": "strong"
+            }
+          ],
+          "span": [
+            9.618,
+            16.031
+          ],
+          "y": 0.37,
+          "size": 32
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "Warning shot 3",
+              "style": "strong"
+            }
+          ],
+          "span": [
+            11.221,
+            16.031
+          ],
+          "y": 0.46,
+          "size": 32
+        },
+        {
+          "fx": "FX-02",
+          "camera": "s14_c",
+          "picture": "VA-20b",
+          "span": [
+            16.031,
+            24.046
+          ],
+          "source": "Colonel Bột's account · schematic · U.S. Navy track chart"
+        },
+        {
+          "fx": "FX-26",
+          "span": [
+            16.031,
+            24.046
+          ],
+          "darken": 0.58,
+          "desaturate": 0.85,
+          "tint": [
+            150,
+            175,
+            190
+          ],
+          "tint_strength": 0.12,
+          "edge": 0
+        },
+        {
+          "fx": "FX-18",
+          "camera": "s14_c",
+          "picture": "VA-20b",
+          "tracks": [
+            {
+              "points": [
+                [
+                  400,
+                  1850
+                ],
+                [
+                  800,
+                  2100
+                ],
+                [
+                  1300,
+                  2500
+                ],
+                [
+                  1800,
+                  2800
+                ]
+              ],
+              "start": 16.431,
+              "until": 19.237,
+              "colour": [
+                214,
+                168,
+                78
+              ],
+              "width": 9
+            },
+            {
+              "points": [
+                [
+                  500,
+                  1980
+                ],
+                [
+                  900,
+                  2230
+                ],
+                [
+                  1400,
+                  2640
+                ],
+                [
+                  1950,
+                  2950
+                ]
+              ],
+              "start": 17.233,
+              "until": 20.84,
+              "colour": [
+                214,
+                168,
+                78
+              ],
+              "width": 9
+            },
+            {
+              "points": [
+                [
+                  1900,
+                  3000
+                ],
+                [
+                  2300,
+                  3250
+                ],
+                [
+                  2700,
+                  3450
+                ]
+              ],
+              "start": 19.237,
+              "until": 22.443,
+              "kind": "shot",
+              "colour": [
+                240,
+                200,
+                60
+              ]
+            }
+          ],
+          "span": [
+            16.031,
+            24.046
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            16.431,
+            24.046
+          ],
+          "category": "testimony",
+          "text": "Staircase formation · Colonel Bột's account",
+          "badge": "ACCOUNT",
+          "country": "VN"
+        }
+      ],
+      "cameras": {
+        "s12_c": {
+          "picture": "VA-20b",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 1500,
+              "y": 1700,
+              "w": 2900
+            },
+            {
+              "t": 7.214,
+              "x": 2100,
+              "y": 2300,
+              "w": 2500
+            }
+          ]
+        },
+        "s13_main": {
+          "picture": "VA-02",
+          "keys": [
+            {
+              "t": 7.214,
+              "x": 470,
+              "y": 420,
+              "w": 900
+            },
+            {
+              "t": 16.031,
+              "x": 430,
+              "y": 380,
+              "w": 600
+            }
+          ]
+        },
+        "s14_c": {
+          "picture": "VA-20b",
+          "keys": [
+            {
+              "t": 16.031,
+              "x": 1300,
+              "y": 2300,
+              "w": 2600
+            },
+            {
+              "t": 24.046,
+              "x": 1900,
+              "y": 2900,
+              "w": 2200
+            }
+          ]
+        }
+      },
+      "music": [
+        {
+          "id": "BGM-09",
+          "below_db": 8.0,
+          "from": 0.0,
+          "until": "end",
+          "fade": [
+            0.5,
+            0.5
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-22",
+          "at": 0.0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.4,
+            0.5
+          ]
+        },
+        {
+          "id": "SFX-46",
+          "at": 0.4,
+          "seconds": 4.0,
+          "fade": [
+            0.2,
+            0.5
+          ]
+        },
+        {
+          "id": "SFX-20",
+          "at": 1.0,
+          "seconds": 3.0,
+          "fade": [
+            0.1,
+            0.5
+          ]
+        },
+        {
+          "id": "SFX-13",
+          "at": 7.4,
+          "seconds": 8.2,
+          "fade": [
+            0.1,
+            0.6
+          ]
+        },
+        {
+          "id": "SFX-04",
+          "at": 8.0,
+          "seconds": 0.65,
+          "fade": [
+            0.02,
+            0.1
+          ]
+        },
+        {
+          "id": "SFX-12",
+          "at": 8.05,
+          "seconds": 1.8,
+          "fade": [
+            0.03,
+            0.5
+          ]
+        },
+        {
+          "id": "SFX-04",
+          "at": 9.6,
+          "seconds": 0.65,
+          "fade": [
+            0.02,
+            0.1
+          ]
+        },
+        {
+          "id": "SFX-12",
+          "at": 9.65,
+          "seconds": 1.8,
+          "fade": [
+            0.03,
+            0.5
+          ]
+        },
+        {
+          "id": "SFX-04",
+          "at": 11.2,
+          "seconds": 0.65,
+          "fade": [
+            0.02,
+            0.1
+          ]
+        },
+        {
+          "id": "SFX-12",
+          "at": 11.25,
+          "seconds": 1.8,
+          "fade": [
+            0.03,
+            0.5
+          ]
+        },
+        {
+          "id": "SFX-46",
+          "at": 16.4,
+          "seconds": 4.0,
+          "fade": [
+            0.2,
+            0.5
+          ]
+        },
+        {
+          "id": "SFX-19",
+          "at": 19.2,
+          "seconds": 2.9,
+          "fade": [
+            0.05,
+            0.7
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SC-6",
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "s15_main",
+          "picture": "VA-10",
+          "span": [
+            0.0,
+            5.416
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            0.162,
+            5.416
+          ],
+          "category": "photo",
+          "text": "NHHC · photo taken from USS Maddox, Aug 2",
+          "badge": "PHOTO",
+          "country": "US",
+          "y": 0.06
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "Boat 339 fired first; torpedoes missed · Colonel Bột (F-38)",
+              "style": "strong"
+            }
+          ],
+          "span": [
+            0.542,
+            5.416
+          ],
+          "y": 0.27,
+          "size": 38
+        },
+        {
+          "fx": "FX-02",
+          "camera": "s16_main",
+          "picture": "VA-14",
+          "span": [
+            5.416,
+            11.914
+          ],
+          "source": "F-8E, USS Ticonderoga · file photo"
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "Colonel Bột: aircraft struck the engine room",
+              "style": "strong"
+            }
+          ],
+          "span": [
+            5.957,
+            11.914
+          ],
+          "y": 0.3,
+          "size": 40
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "U.S. Navy records: four F-8E attacked the withdrawing boats",
+              "style": "strong"
+            }
+          ],
+          "span": [
+            8.124,
+            11.914
+          ],
+          "y": 0.46,
+          "size": 40
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            8.124,
+            11.914
+          ],
+          "category": "record",
+          "text": "U.S. Navy records (F-07)",
+          "badge": "RECORD",
+          "country": "US"
+        },
+        {
+          "fx": "FX-08",
+          "style": "plate",
+          "span": [
+            11.914,
+            16.247
+          ],
+          "window": [
+            103.0,
+            109.8,
+            17.0,
+            21.0
+          ],
+          "border_policy": "dashed",
+          "places": [
+            {
+              "name": "Boat 339 · adrift · Vietnamese account · schematic",
+              "lon": 106.7,
+              "lat": 19.8,
+              "side": "right",
+              "tier": "minor"
+            },
+            {
+              "name": "Gulf of Tonkin",
+              "lon": 108.2,
+              "lat": 19.2,
+              "side": "right",
+              "tier": "sea"
+            }
+          ],
+          "fig": "SCHEMATIC",
+          "title": "",
+          "subtitle": "",
+          "footer": "Schematic · not a navigational reconstruction",
+          "map": {
+            "layers": [
+              "coastline",
+              "land"
+            ],
+            "names": []
+          },
+          "map_box": [
+            0.04,
+            0.23,
+            0.8,
+            0.78
+          ]
+        }
+      ],
+      "cameras": {
+        "s15_main": {
+          "picture": "VA-10",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 3260,
+              "y": 1330,
+              "w": 1900
+            },
+            {
+              "t": 5.416,
+              "x": 3260,
+              "y": 1330,
+              "w": 1100
+            }
+          ]
+        },
+        "s16_main": {
+          "picture": "VA-14",
+          "keys": [
+            {
+              "t": 5.416,
+              "x": 340,
+              "y": 215,
+              "w": 679
+            },
+            {
+              "t": 11.914,
+              "x": 360,
+              "y": 205,
+              "w": 600
+            }
+          ]
+        }
+      },
+      "music": [
+        {
+          "id": "BGM-09",
+          "below_db": 8.0,
+          "from": 0.0,
+          "until": 14.5,
+          "fade": [
+            0.3,
+            0.8
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-22",
+          "at": 0.0,
+          "until": 12.0,
+          "loop": true,
+          "fade": [
+            0.3,
+            0.4
+          ]
+        },
+        {
+          "id": "SFX-04",
+          "at": 0.54,
+          "seconds": 0.65,
+          "fade": [
+            0.02,
+            0.1
+          ]
+        },
+        {
+          "id": "SFX-23",
+          "at": 0.8,
+          "seconds": 2.5,
+          "fade": [
+            0.05,
+            0.4
+          ]
+        },
+        {
+          "id": "SFX-14",
+          "at": 5.4,
+          "seconds": 5.8,
+          "fade": [
+            0.15,
+            0.6
+          ]
+        },
+        {
+          "id": "SFX-04",
+          "at": 5.95,
+          "seconds": 0.65,
+          "fade": [
+            0.02,
+            0.1
+          ]
+        },
+        {
+          "id": "SFX-19",
+          "at": 7.2,
+          "seconds": 3.0,
+          "fade": [
+            0.05,
+            0.7
+          ]
+        },
+        {
+          "id": "SFX-04",
+          "at": 8.12,
+          "seconds": 0.65,
+          "fade": [
+            0.02,
+            0.1
+          ]
+        },
+        {
+          "id": "SFX-46",
+          "at": 12.0,
+          "seconds": 3.8,
+          "fade": [
+            0.2,
+            0.5
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SC-7",
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "s18_main",
+          "picture": "VA-12",
+          "span": [
+            0.0,
+            4.391
+          ],
+          "source": "U.S. Navy film · torpedo boat under fire, Aug 2"
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "Boat 336 fired next, and missed · Colonel Bột (F-38)",
+              "style": "strong"
+            }
+          ],
+          "span": [
+            0.439,
+            4.391
+          ],
+          "y": 0.24,
+          "size": 38
+        },
+        {
+          "fx": "FX-02",
+          "camera": "s19_main",
+          "picture": "VA-32",
+          "span": [
+            4.391,
+            9.222
+          ],
+          "source": "Photo from a VOV article · type unconfirmed · illustrative"
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-83",
+          "dz": 0.065,
+          "span": [
+            9.222,
+            13.174
+          ],
+          "source": "backdrop",
+          "focus": [
+            0.64,
+            0.38
+          ]
+        },
+        {
+          "fx": "FX-25",
+          "span": [
+            9.222,
+            13.174
+          ],
+          "center": [
+            0.65,
+            0.36
+          ],
+          "colour": [
+            255,
+            185,
+            110
+          ],
+          "peak": 0.45,
+          "decay": 0.45,
+          "bursts": [
+            9.5,
+            10.8,
+            12.1
+          ],
+          "edge": 0.15
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "The captain of boat 336 was killed, in Bột's account",
+              "style": "strong"
+            }
+          ],
+          "span": [
+            9.441,
+            13.174
+          ],
+          "y": 0.6,
+          "size": 38,
+          "column": "right",
+          "opacity": 0.88
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "The wounded deputy kept command",
+              "style": "body"
+            }
+          ],
+          "span": [
+            11.198,
+            13.174
+          ],
+          "y": 0.74,
+          "size": 34,
+          "column": "right",
+          "opacity": 0.88
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            9.441,
+            13.174
+          ],
+          "category": "testimony",
+          "text": "Colonel Bột (F-06, F-38) · Illustrative, not archival photo",
+          "badge": "ACCOUNT",
+          "country": "VN"
+        }
+      ],
+      "cameras": {
+        "s18_main": {
+          "picture": "VA-12",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 340,
+              "y": 250,
+              "w": 480
+            },
+            {
+              "t": 4.391,
+              "x": 330,
+              "y": 250,
+              "w": 440
+            }
+          ]
+        },
+        "s19_main": {
+          "picture": "VA-32",
+          "keys": [
+            {
+              "t": 4.391,
+              "x": 585,
+              "y": 391,
+              "w": 1170
+            },
+            {
+              "t": 9.222,
+              "x": 520,
+              "y": 380,
+              "w": 900
+            }
+          ]
+        }
+      },
+      "music": [
+        {
+          "id": "BGM-09",
+          "below_db": 8.0,
+          "from": 0.0,
+          "until": "end",
+          "fade": [
+            0.4,
+            0.5
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-22",
+          "at": 0.0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.3,
+            0.4
+          ]
+        },
+        {
+          "id": "SFX-04",
+          "at": 0.44,
+          "seconds": 0.65,
+          "fade": [
+            0.02,
+            0.1
+          ]
+        },
+        {
+          "id": "SFX-23",
+          "at": 0.6,
+          "seconds": 2.5,
+          "fade": [
+            0.05,
+            0.4
+          ]
+        },
+        {
+          "id": "SFX-13",
+          "at": 4.4,
+          "seconds": 8.5,
+          "fade": [
+            0.1,
+            0.5
+          ]
+        },
+        {
+          "id": "SFX-20",
+          "at": 4.6,
+          "seconds": 3.0,
+          "fade": [
+            0.1,
+            0.5
+          ]
+        },
+        {
+          "id": "SFX-19",
+          "at": 9.2,
+          "seconds": 3.0,
+          "fade": [
+            0.05,
+            0.7
+          ]
+        },
+        {
+          "id": "SFX-04",
+          "at": 9.44,
+          "seconds": 0.65,
+          "fade": [
+            0.02,
+            0.1
+          ]
+        },
+        {
+          "id": "SFX-12",
+          "at": 10.8,
+          "seconds": 1.9,
+          "fade": [
+            0.05,
+            0.5
+          ]
+        },
+        {
+          "id": "SFX-04",
+          "at": 11.2,
+          "seconds": 0.65,
+          "fade": [
+            0.02,
+            0.1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SC-8",
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "s21_main",
+          "picture": "VA-10",
+          "span": [
+            0.0,
+            6.932
+          ],
+          "source": "NHHC · photo taken from USS Maddox, Aug 2"
+        },
+        {
+          "fx": "FX-22",
+          "span": [
+            0.77,
+            6.932
+          ],
+          "name": "Boat 333",
+          "lines": [
+            "antenna shot away",
+            "contact lost"
+          ],
+          "at": [
+            0.08,
+            0.35
+          ],
+          "size": 64
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-84",
+          "dz": 0.07,
+          "span": [
+            6.932,
+            15.405
+          ],
+          "source": "backdrop",
+          "focus": [
+            0.62,
+            0.48
+          ]
+        },
+        {
+          "fx": "FX-25",
+          "span": [
+            6.932,
+            15.405
+          ],
+          "center": [
+            0.93,
+            0.45
+          ],
+          "colour": [
+            255,
+            195,
+            130
+          ],
+          "peak": 0.35,
+          "decay": 0.45,
+          "bursts": [
+            8.0,
+            10.8,
+            13.5
+          ],
+          "edge": 0.2
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "Antenna lost",
+              "style": "strong"
+            }
+          ],
+          "span": [
+            7.318,
+            15.405
+          ],
+          "y": 0.26,
+          "size": 34,
+          "column": "right",
+          "opacity": 0.86
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "One torpedo discarded",
+              "style": "strong"
+            }
+          ],
+          "span": [
+            9.243,
+            15.405
+          ],
+          "y": 0.36,
+          "size": 34,
+          "column": "right",
+          "opacity": 0.86
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "Full speed · 52 knots",
+              "style": "strong"
+            }
+          ],
+          "span": [
+            11.169,
+            15.405
+          ],
+          "y": 0.46,
+          "size": 34,
+          "column": "right",
+          "opacity": 0.86
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            7.318,
+            15.405
+          ],
+          "category": "testimony",
+          "text": "Colonel Bột (F-38) · Illustrative, not archival photo",
+          "badge": "ACCOUNT",
+          "country": "VN"
+        },
+        {
+          "fx": "FX-02",
+          "camera": "s23_c",
+          "picture": "VA-20c",
+          "span": [
+            15.405,
+            23.108
+          ],
+          "source": "Colonel Bot's account - schematic overlay on U.S. chart, labels masked"
+        },
+        {
+          "fx": "FX-26",
+          "span": [
+            15.405,
+            23.108
+          ],
+          "darken": 0.58,
+          "desaturate": 0.85,
+          "tint": [
+            150,
+            175,
+            190
+          ],
+          "tint_strength": 0.12,
+          "edge": 0
+        },
+        {
+          "fx": "FX-18",
+          "camera": "s23_c",
+          "picture": "VA-20c",
+          "tracks": [
+            {
+              "points": [
+                [
+                  1300,
+                  2800
+                ],
+                [
+                  1900,
+                  3150
+                ],
+                [
+                  2500,
+                  3400
+                ],
+                [
+                  3000,
+                  3600
+                ]
+              ],
+              "start": 15.79,
+              "until": 20.027,
+              "colour": [
+                214,
+                168,
+                78
+              ],
+              "width": 9
+            },
+            {
+              "points": [
+                [
+                  2900,
+                  3500
+                ],
+                [
+                  3200,
+                  3580
+                ],
+                [
+                  3500,
+                  3700
+                ]
+              ],
+              "start": 20.027,
+              "until": 22.338,
+              "kind": "shot",
+              "colour": [
+                240,
+                200,
+                60
+              ]
+            }
+          ],
+          "span": [
+            15.405,
+            23.108
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            15.636,
+            23.108
+          ],
+          "category": "testimony",
+          "text": "Colonel Bot's account - schematic, not a U.S. record",
+          "badge": "ACCOUNT",
+          "country": "VN"
+        }
+      ],
+      "cameras": {
+        "s21_main": {
+          "picture": "VA-10",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 3250,
+              "y": 1330,
+              "w": 1000
+            },
+            {
+              "t": 6.932,
+              "x": 3250,
+              "y": 1330,
+              "w": 800
+            }
+          ]
+        },
+        "s23_c": {
+          "picture": "VA-20c",
+          "keys": [
+            {
+              "t": 15.405,
+              "x": 2000,
+              "y": 2800,
+              "w": 2800
+            },
+            {
+              "t": 23.108,
+              "x": 2600,
+              "y": 3300,
+              "w": 2200
+            }
+          ]
+        }
+      },
+      "music": [
+        {
+          "id": "BGM-09",
+          "below_db": 8.0,
+          "from": 0.0,
+          "until": "end",
+          "fade": [
+            0.3,
+            0.5
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-22",
+          "at": 0.0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.3,
+            0.5
+          ]
+        },
+        {
+          "id": "SFX-13",
+          "at": 0.2,
+          "seconds": 6.5,
+          "fade": [
+            0.1,
+            0.5
+          ]
+        },
+        {
+          "id": "SFX-12",
+          "at": 0.77,
+          "seconds": 1.8,
+          "fade": [
+            0.05,
+            0.5
+          ]
+        },
+        {
+          "id": "SFX-20",
+          "at": 6.9,
+          "seconds": 3.0,
+          "fade": [
+            0.1,
+            0.5
+          ]
+        },
+        {
+          "id": "SFX-04",
+          "at": 7.31,
+          "seconds": 0.65,
+          "fade": [
+            0.02,
+            0.1
+          ]
+        },
+        {
+          "id": "SFX-12",
+          "at": 8.0,
+          "seconds": 1.8,
+          "fade": [
+            0.05,
+            0.5
+          ]
+        },
+        {
+          "id": "SFX-04",
+          "at": 9.24,
+          "seconds": 0.65,
+          "fade": [
+            0.02,
+            0.1
+          ]
+        },
+        {
+          "id": "SFX-20",
+          "at": 9.4,
+          "seconds": 2.5,
+          "fade": [
+            0.1,
+            0.5
+          ]
+        },
+        {
+          "id": "SFX-04",
+          "at": 11.17,
+          "seconds": 0.65,
+          "fade": [
+            0.02,
+            0.1
+          ]
+        },
+        {
+          "id": "SFX-19",
+          "at": 13.5,
+          "seconds": 2.9,
+          "fade": [
+            0.05,
+            0.6
+          ]
+        },
+        {
+          "id": "SFX-46",
+          "at": 15.5,
+          "seconds": 4.0,
+          "fade": [
+            0.2,
+            0.5
+          ]
+        },
+        {
+          "id": "SFX-23",
+          "at": 16.5,
+          "seconds": 2.5,
+          "fade": [
+            0.05,
+            0.4
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SC-9",
+      "layers": [
+        {
+          "fx": "FX-01",
+          "picture": "VA-85",
+          "dz": 0.07,
+          "span": [
+            0.0,
+            9.646
+          ],
+          "source": "backdrop",
+          "focus": [
+            0.6,
+            0.46
+          ]
+        },
+        {
+          "fx": "FX-27",
+          "span": [
+            0.0,
+            9.646
+          ],
+          "center": [
+            0.635,
+            0.455
+          ],
+          "rings": 2,
+          "period": 2.6,
+          "max_radius": 0.11,
+          "peak": 0.65,
+          "width": 3.5,
+          "edge": 0.5
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "One machine-gun bullet hole",
+              "style": "title"
+            },
+            {
+              "text": "no American casualties",
+              "style": "strong"
+            }
+          ],
+          "span": [
+            0.603,
+            9.646
+          ],
+          "y": 0.72,
+          "size": 40,
+          "column": "left",
+          "opacity": 0.88
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            0.603,
+            9.646
+          ],
+          "category": "record",
+          "text": "U.S. records (F-04) · Hanyok, NSA study · Illustrative, not archival photo",
+          "badge": "RECORD",
+          "country": "US"
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-86",
+          "dz": 0.055,
+          "span": [
+            9.646,
+            20.497
+          ],
+          "source": "backdrop",
+          "focus": [
+            0.39,
+            0.44
+          ]
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "Nhan Dan 2004 · Hanyok: 4 dead",
+              "style": "strong"
+            }
+          ],
+          "span": [
+            10.249,
+            20.497
+          ],
+          "y": 0.36,
+          "size": 50,
+          "column": "left"
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "Veteran, Quảng Ninh newspaper 2026: 2 dead",
+              "style": "strong"
+            }
+          ],
+          "span": [
+            13.263,
+            20.497
+          ],
+          "y": 0.52,
+          "size": 50,
+          "column": "right"
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "Accounts differ",
+              "style": "accent"
+            }
+          ],
+          "span": [
+            15.674,
+            20.497
+          ],
+          "y": 0.66,
+          "size": 44
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            10.249,
+            20.497
+          ],
+          "category": "record",
+          "text": "Nhan Dan 2004 · Hanyok · Quảng Ninh newspaper 2026 (F-05) · Illustrative, not archival photo",
+          "badge": "RECORD"
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-86",
+          "dz": 0.05,
+          "span": [
+            20.497,
+            30.143
+          ],
+          "source": "backdrop",
+          "focus": [
+            0.55,
+            0.48
+          ]
+        },
+        {
+          "fx": "FX-26",
+          "span": [
+            20.497,
+            30.143
+          ],
+          "darken": 0.22,
+          "desaturate": 0.3,
+          "tint": [
+            140,
+            165,
+            215
+          ],
+          "tint_strength": 0.25,
+          "edge": 1.2
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "4",
+              "style": "title"
+            }
+          ],
+          "span": [
+            20.859,
+            30.143
+          ],
+          "y": 0.45,
+          "size": 140,
+          "opacity": 0.75,
+          "panel": false,
+          "column": "left"
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "2",
+              "style": "title"
+            }
+          ],
+          "span": [
+            20.859,
+            30.143
+          ],
+          "y": 0.45,
+          "size": 140,
+          "opacity": 0.75,
+          "panel": false,
+          "column": "right"
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            20.497,
+            30.143
+          ],
+          "category": "photo",
+          "badge": "ILLUSTRATION",
+          "text": "Illustrative reconstruction · not archival photo",
+          "y": 0.06
+        }
+      ],
+      "cameras": {},
+      "music": [
+        {
+          "id": "BGM-09",
+          "below_db": 8.0,
+          "from": 0.0,
+          "until": 22.0,
+          "fade": [
+            0.3,
+            1.8
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-03",
+          "at": 0.0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.4,
+            0.8
+          ]
+        },
+        {
+          "id": "SFX-12",
+          "at": 0.55,
+          "seconds": 1.8,
+          "fade": [
+            0.05,
+            0.5
+          ]
+        },
+        {
+          "id": "SFX-04",
+          "at": 0.6,
+          "seconds": 0.65,
+          "fade": [
+            0.02,
+            0.1
+          ]
+        },
+        {
+          "id": "SFX-04",
+          "at": 10.25,
+          "seconds": 0.65,
+          "fade": [
+            0.02,
+            0.1
+          ]
+        },
+        {
+          "id": "SFX-04",
+          "at": 13.26,
+          "seconds": 0.65,
+          "fade": [
+            0.02,
+            0.1
+          ]
+        },
+        {
+          "id": "SFX-04",
+          "at": 15.67,
+          "seconds": 0.65,
+          "fade": [
+            0.02,
+            0.1
+          ]
+        },
+        {
+          "id": "SFX-04",
+          "at": 20.86,
+          "seconds": 0.65,
+          "fade": [
+            0.02,
+            0.1
+          ]
+        },
+        {
+          "id": "SFX-25",
+          "at": 20.5,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.3,
+            0.5
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SC-10",
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "s27_main",
+          "picture": "VA-52",
+          "span": [
+            0.0,
+            7.915
+          ],
+          "source": "Gulf of Tonkin coast today"
+        },
+        {
+          "fx": "FX-20",
+          "span": [
+            0.396,
+            7.915
+          ],
+          "text": "AUGUST 3, 1964",
+          "y": 0.12
+        },
+        {
+          "fx": "FX-02",
+          "camera": "s28_main",
+          "picture": "VA-52",
+          "span": [
+            7.915,
+            15.83
+          ],
+          "source": "S?m S?n today"
+        }
+      ],
+      "cameras": {
+        "s27_main": {
+          "picture": "VA-52",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 700,
+              "y": 800,
+              "w": 1200
+            },
+            {
+              "t": 7.915,
+              "x": 1200,
+              "y": 800,
+              "w": 1200
+            }
+          ]
+        },
+        "s28_main": {
+          "picture": "VA-52",
+          "keys": [
+            {
+              "t": 7.915,
+              "x": 960,
+              "y": 617,
+              "w": 1632
+            },
+            {
+              "t": 15.83,
+              "x": 960,
+              "y": 567,
+              "w": 1440
+            }
+          ]
+        }
+      },
+      "music": [
+        {
+          "id": "BGM-10",
+          "below_db": 8.0,
+          "from": 0.0,
+          "until": "end",
+          "fade": [
+            0.8,
+            0.5
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-03",
+          "at": 0.0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.5,
+            0.8
+          ]
+        },
+        {
+          "id": "SFX-24",
+          "at": 0.0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.5,
+            0.8
+          ]
+        },
+        {
+          "id": "SFX-30",
+          "at": 0.4,
+          "seconds": 0.6,
+          "fade": [
+            0.02,
+            0.1
+          ]
+        },
+        {
+          "id": "SFX-45",
+          "at": 7.8,
+          "seconds": 7.8,
+          "fade": [
+            0.5,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SC-11",
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "s29_main",
+          "picture": "VA-15",
+          "span": [
+            0.0,
+            6.16
+          ],
+          "source": "USS Turner Joy, May 1964 · file photo"
+        },
+        {
+          "fx": "FX-26",
+          "span": [
+            0.0,
+            6.16
+          ]
+        },
+        {
+          "fx": "FX-20",
+          "span": [
+            0.308,
+            6.16
+          ],
+          "text": "AUGUST 4, 1964 · NIGHT",
+          "y": 0.12
+        },
+        {
+          "fx": "FX-02",
+          "camera": "s30_c",
+          "picture": "VA-27",
+          "span": [
+            6.16,
+            11.705
+          ],
+          "source": "U.S. Navy track chart · far from the coast"
+        },
+        {
+          "fx": "FX-26",
+          "span": [
+            6.16,
+            11.705
+          ],
+          "darken": 0.58,
+          "desaturate": 0.85,
+          "tint": [
+            150,
+            175,
+            190
+          ],
+          "tint_strength": 0.12,
+          "edge": 0
+        },
+        {
+          "fx": "FX-18",
+          "camera": "s30_c",
+          "picture": "VA-27",
+          "tracks": [
+            {
+              "points": [
+                [
+                  1150,
+                  600
+                ],
+                [
+                  1300,
+                  1400
+                ],
+                [
+                  1500,
+                  2000
+                ],
+                [
+                  1700,
+                  3000
+                ]
+              ],
+              "start": 6.468,
+              "until": 11.089,
+              "colour": [
+                214,
+                168,
+                78
+              ],
+              "width": 9
+            }
+          ],
+          "span": [
+            6.16,
+            11.705
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            6.345,
+            11.705
+          ],
+          "category": "record",
+          "text": "U.S. Navy track chart, Aug 4 (F-24)",
+          "badge": "RECORD",
+          "country": "US"
+        },
+        {
+          "fx": "FX-08",
+          "style": "plate",
+          "span": [
+            11.705,
+            18.481
+          ],
+          "window": [
+            103.8,
+            111.2,
+            17.2,
+            21.6
+          ],
+          "border_policy": "dashed",
+          "places": [
+            {
+              "name": "Quảng Ninh (boats in port)",
+              "lon": 107.55,
+              "lat": 20.85,
+              "side": "right",
+              "tier": "minor"
+            },
+            {
+              "name": "Hòn Mê",
+              "lon": 105.93,
+              "lat": 19.37,
+              "side": "left",
+              "tier": "minor"
+            }
+          ],
+          "points": [
+            [
+              106.75,
+              18.45
+            ],
+            [
+              107.05,
+              19.55
+            ]
+          ],
+          "route_label": "U.S. DESTROYERS",
+          "route_span": [
+            12.005,
+            17.981
+          ],
+          "fig": "SCHEMATIC",
+          "title": "",
+          "subtitle": "",
+          "footer": "Schematic · not a navigational reconstruction",
+          "map": {
+            "layers": [
+              "coastline",
+              "land"
+            ],
+            "names": []
+          },
+          "map_box": [
+            0.04,
+            0.22,
+            0.52,
+            0.8
+          ],
+          "look": "glass",
+          "fill": true,
+          "label_scale": 1.35
+        },
+        {
+          "fx": "FX-07",
+          "span": [
+            12.005,
+            18.481
+          ],
+          "lines": [
+            {
+              "text": "VIETNAMESE RECORD (F-16)",
+              "style": "title"
+            },
+            {
+              "text": "No naval boats sent out · no clash that night",
+              "style": "body"
+            }
+          ],
+          "column": "right",
+          "y": 0.36,
+          "size": 36,
+          "opacity": 0.88
+        },
+        {
+          "fx": "FX-07",
+          "span": [
+            13.505,
+            18.481
+          ],
+          "lines": [
+            {
+              "text": "U.S. DESTROYERS AT SEA",
+              "style": "title"
+            },
+            {
+              "text": "Maddox & Turner Joy · 60+ miles offshore in storm",
+              "style": "body"
+            }
+          ],
+          "column": "right",
+          "y": 0.62,
+          "size": 36,
+          "opacity": 0.88
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            11.905,
+            18.481
+          ],
+          "category": "record",
+          "badge": "RECORD",
+          "country": "VN",
+          "text": "Vietnamese official accounts · this night (F-16)",
+          "y": 0.06
+        }
+      ],
+      "cameras": {
+        "s29_main": {
+          "picture": "VA-15",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 370,
+              "y": 250,
+              "w": 700
+            },
+            {
+              "t": 6.16,
+              "x": 370,
+              "y": 240,
+              "w": 600
+            }
+          ]
+        },
+        "s30_c": {
+          "picture": "VA-27",
+          "keys": [
+            {
+              "t": 6.16,
+              "x": 1800,
+              "y": 1100,
+              "w": 3000
+            },
+            {
+              "t": 11.705,
+              "x": 1800,
+              "y": 3300,
+              "w": 3000
+            }
+          ]
+        }
+      },
+      "music": [
+        {
+          "id": "BGM-10",
+          "below_db": 8.0,
+          "from": 0.0,
+          "until": "end",
+          "fade": [
+            0.3,
+            0.5
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-15",
+          "at": 0.0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "id": "SFX-24",
+          "at": 0.0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "id": "SFX-30",
+          "at": 0.31,
+          "seconds": 0.6,
+          "fade": [
+            0.02,
+            0.1
+          ]
+        },
+        {
+          "id": "SFX-21",
+          "at": 1.0,
+          "seconds": 3.8,
+          "fade": [
+            0.2,
+            0.6
+          ]
+        },
+        {
+          "id": "SFX-46",
+          "at": 6.4,
+          "seconds": 4.0,
+          "fade": [
+            0.2,
+            0.5
+          ]
+        },
+        {
+          "id": "SFX-04",
+          "at": 12.0,
+          "seconds": 0.65,
+          "fade": [
+            0.02,
+            0.1
+          ]
+        },
+        {
+          "id": "SFX-04",
+          "at": 13.5,
+          "seconds": 0.65,
+          "fade": [
+            0.02,
+            0.1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SC-12",
+      "layers": [
+        {
+          "fx": "FX-01",
+          "picture": "VA-01",
+          "dz": 0.05,
+          "focus": [
+            0.5,
+            0.48
+          ],
+          "span": [
+            0.0,
+            7.981
+          ],
+          "source": "backdrop"
+        },
+        {
+          "fx": "FX-26",
+          "span": [
+            0.0,
+            7.981
+          ],
+          "darken": 0.45,
+          "desaturate": 0.75,
+          "tint": [
+            135,
+            165,
+            215
+          ],
+          "tint_strength": 0.25,
+          "edge": 0.3
+        },
+        {
+          "fx": "FX-07",
+          "span": [
+            0.4,
+            7.981
+          ],
+          "lines": [
+            {
+              "text": "USS Maddox (DD-731) · Night of August 4",
+              "style": "title"
+            },
+            {
+              "text": "No enemy boat ever identified by sight",
+              "style": "body"
+            }
+          ],
+          "column": "left",
+          "y": 0.72,
+          "size": 36,
+          "opacity": 0.88
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            0.2,
+            7.981
+          ],
+          "category": "photo",
+          "badge": "PHOTO",
+          "country": "US",
+          "text": "USS Maddox (DD-731), 1964 · file photo (NHHC)",
+          "y": 0.06
+        },
+        {
+          "fx": "FX-02",
+          "camera": "s33_cic",
+          "picture": "VA-05c",
+          "span": [
+            7.981,
+            14.511
+          ],
+          "source": "backdrop"
+        },
+        {
+          "fx": "FX-26",
+          "span": [
+            7.981,
+            14.511
+          ],
+          "darken": 0.2,
+          "desaturate": 0.35,
+          "tint": [
+            140,
+            180,
+            160
+          ],
+          "tint_strength": 0.15,
+          "edge": 0.3
+        },
+        {
+          "fx": "FX-07",
+          "span": [
+            8.231,
+            14.511
+          ],
+          "lines": [
+            {
+              "text": "RADAR: LONG-RANGE CONTACTS",
+              "style": "title"
+            },
+            {
+              "text": "Maddox tracks distant blips · Turner Joy sees none",
+              "style": "body"
+            }
+          ],
+          "column": "left",
+          "y": 0.72,
+          "size": 36,
+          "opacity": 0.88
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            8.181,
+            14.511
+          ],
+          "category": "photo",
+          "badge": "PHOTO",
+          "country": "US",
+          "text": "Destroyer Combat Information Center · USS Buck, 1963 (NHHC)",
+          "y": 0.06
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-87",
+          "dz": 0.065,
+          "span": [
+            14.511,
+            21.766
+          ],
+          "source": "backdrop",
+          "focus": [
+            0.665,
+            0.585
+          ]
+        },
+        {
+          "fx": "FX-27",
+          "span": [
+            14.511,
+            21.766
+          ],
+          "center": [
+            0.71,
+            0.62
+          ],
+          "rings": 3,
+          "period": 2.0,
+          "max_radius": 0.145,
+          "colour": [
+            120,
+            235,
+            135
+          ],
+          "peak": 0.7,
+          "width": 3.5,
+          "edge": 0.4
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "SONAR: “TORPEDOES”",
+              "style": "title"
+            },
+            {
+              "text": "A hypothesis of the crew at that time (H-01)",
+              "style": "body"
+            }
+          ],
+          "span": [
+            14.873,
+            21.766
+          ],
+          "y": 0.74,
+          "size": 38,
+          "column": "left",
+          "opacity": 0.88
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            14.873,
+            21.766
+          ],
+          "category": "testimony",
+          "text": "Crew hypothesis (H-01) · Illustrative, not archival photo",
+          "badge": "ACCOUNT",
+          "country": "US"
+        }
+      ],
+      "cameras": {
+        "s32_main": {
+          "picture": "VA-05c",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 363,
+              "y": 420,
+              "w": 727
+            },
+            {
+              "t": 7.981,
+              "x": 363,
+              "y": 240,
+              "w": 727
+            }
+          ]
+        },
+        "s33_fr": {
+          "picture": "VA-09",
+          "keys": [
+            {
+              "t": 7.981,
+              "x": 960,
+              "y": 540,
+              "w": 1920
+            },
+            {
+              "t": 14.511,
+              "x": 960,
+              "y": 540,
+              "w": 1920
+            }
+          ]
+        },
+        "s33_cic": {
+          "picture": "VA-05c",
+          "keys": [
+            {
+              "t": 7.981,
+              "x": 363,
+              "y": 235,
+              "w": 727
+            },
+            {
+              "t": 14.511,
+              "x": 363,
+              "y": 275,
+              "w": 680
+            }
+          ]
+        }
+      },
+      "music": [
+        {
+          "id": "BGM-10",
+          "below_db": 8.0,
+          "from": 0.0,
+          "until": "end",
+          "fade": [
+            0.3,
+            0.5
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-11",
+          "at": 0.0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.4,
+            0.5
+          ]
+        },
+        {
+          "id": "SFX-17",
+          "at": 0.0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.4,
+            0.5
+          ]
+        },
+        {
+          "id": "SFX-15",
+          "at": 0.0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "id": "SFX-16",
+          "at": 8.1,
+          "seconds": 2.0,
+          "fade": [
+            0.05,
+            0.3
+          ]
+        },
+        {
+          "id": "SFX-04",
+          "at": 8.2,
+          "seconds": 0.65,
+          "fade": [
+            0.02,
+            0.1
+          ]
+        },
+        {
+          "id": "SFX-16",
+          "at": 11.2,
+          "seconds": 2.0,
+          "fade": [
+            0.05,
+            0.3
+          ]
+        },
+        {
+          "id": "SFX-16",
+          "at": 14.6,
+          "seconds": 2.0,
+          "fade": [
+            0.05,
+            0.3
+          ]
+        },
+        {
+          "id": "SFX-04",
+          "at": 14.87,
+          "seconds": 0.65,
+          "fade": [
+            0.02,
+            0.1
+          ]
+        },
+        {
+          "id": "SFX-16",
+          "at": 16.8,
+          "seconds": 2.0,
+          "fade": [
+            0.05,
+            0.3
+          ]
+        },
+        {
+          "id": "SFX-16",
+          "at": 19.0,
+          "seconds": 2.0,
+          "fade": [
+            0.05,
+            0.3
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SC-13",
+      "layers": [
+        {
+          "fx": "FX-01",
+          "picture": "VA-15",
+          "dz": 0.03,
+          "span": [
+            0.0,
+            5.655
+          ]
+        },
+        {
+          "fx": "FX-26",
+          "span": [
+            0.0,
+            5.655
+          ],
+          "darken": 0.58,
+          "desaturate": 0.85,
+          "tint": [
+            150,
+            175,
+            190
+          ],
+          "tint_strength": 0.12,
+          "edge": 0
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            0.2,
+            5.655
+          ],
+          "category": "photo",
+          "badge": "PHOTO",
+          "country": "US",
+          "text": "USS Turner Joy, May 1964 · file photo",
+          "y": 0.06
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-88",
+          "dz": 0.065,
+          "span": [
+            5.655,
+            11.824
+          ],
+          "source": "backdrop",
+          "focus": [
+            0.45,
+            0.44
+          ]
+        },
+        {
+          "fx": "FX-25",
+          "span": [
+            5.655,
+            11.824
+          ],
+          "center": [
+            0.45,
+            0.44
+          ],
+          "colour": [
+            255,
+            180,
+            95
+          ],
+          "peak": 0.5,
+          "decay": 0.45,
+          "bursts": [
+            6.0,
+            7.3,
+            8.7,
+            10.1,
+            11.2
+          ],
+          "edge": 0.15
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "300+",
+              "style": "title"
+            }
+          ],
+          "span": [
+            5.912,
+            11.824
+          ],
+          "y": 0.36,
+          "size": 110,
+          "column": "right",
+          "opacity": 0.88
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "heavy shells fired by the two ships (U.S. ship reports)",
+              "style": "body"
+            }
+          ],
+          "span": [
+            6.94,
+            11.824
+          ],
+          "y": 0.62,
+          "size": 34,
+          "column": "right",
+          "opacity": 0.88
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            5.912,
+            11.824
+          ],
+          "category": "record",
+          "text": "U.S. ship reports (F-10) · Illustrative, not archival photo",
+          "badge": "RECORD",
+          "country": "US"
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-89",
+          "dz": 0.065,
+          "span": [
+            11.824,
+            17.993
+          ],
+          "source": "backdrop",
+          "focus": [
+            0.35,
+            0.45
+          ]
+        },
+        {
+          "fx": "FX-26",
+          "span": [
+            11.824,
+            17.993
+          ],
+          "darken": 0.12,
+          "desaturate": 0.2,
+          "tint": [
+            155,
+            185,
+            240
+          ],
+          "tint_strength": 0.2,
+          "edge": 0.5
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "Pilots overhead reported no torpedo boats",
+              "style": "strong"
+            }
+          ],
+          "span": [
+            12.338,
+            17.993
+          ],
+          "y": 0.72,
+          "size": 42,
+          "opacity": 0.88
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            12.338,
+            17.993
+          ],
+          "category": "record",
+          "text": "per Hanyok (F-29) · Illustrative, not archival photo",
+          "badge": "RECORD",
+          "country": "US"
+        }
+      ],
+      "cameras": {},
+      "music": [
+        {
+          "id": "BGM-10",
+          "below_db": 8.0,
+          "from": 0.0,
+          "until": "end",
+          "fade": [
+            0.3,
+            0.5
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-15",
+          "at": 0.0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.4,
+            0.5
+          ]
+        },
+        {
+          "id": "SFX-13",
+          "at": 0.2,
+          "seconds": 11.5,
+          "fade": [
+            0.1,
+            0.6
+          ]
+        },
+        {
+          "id": "SFX-19",
+          "at": 1.2,
+          "seconds": 2.8,
+          "fade": [
+            0.05,
+            0.6
+          ]
+        },
+        {
+          "id": "SFX-04",
+          "at": 5.91,
+          "seconds": 0.65,
+          "fade": [
+            0.02,
+            0.1
+          ]
+        },
+        {
+          "id": "SFX-19",
+          "at": 6.0,
+          "seconds": 2.8,
+          "fade": [
+            0.05,
+            0.6
+          ]
+        },
+        {
+          "id": "SFX-04",
+          "at": 6.94,
+          "seconds": 0.65,
+          "fade": [
+            0.02,
+            0.1
+          ]
+        },
+        {
+          "id": "SFX-12",
+          "at": 7.3,
+          "seconds": 1.8,
+          "fade": [
+            0.05,
+            0.4
+          ]
+        },
+        {
+          "id": "SFX-16",
+          "at": 8.4,
+          "seconds": 2.0,
+          "fade": [
+            0.05,
+            0.3
+          ]
+        },
+        {
+          "id": "SFX-19",
+          "at": 8.7,
+          "seconds": 2.8,
+          "fade": [
+            0.05,
+            0.6
+          ]
+        },
+        {
+          "id": "SFX-23",
+          "at": 9.2,
+          "seconds": 2.4,
+          "fade": [
+            0.05,
+            0.4
+          ]
+        },
+        {
+          "id": "SFX-12",
+          "at": 10.1,
+          "seconds": 1.8,
+          "fade": [
+            0.05,
+            0.4
+          ]
+        },
+        {
+          "id": "SFX-16",
+          "at": 10.5,
+          "seconds": 2.0,
+          "fade": [
+            0.05,
+            0.3
+          ]
+        },
+        {
+          "id": "SFX-14",
+          "at": 11.8,
+          "seconds": 6.0,
+          "fade": [
+            0.2,
+            0.7
+          ]
+        },
+        {
+          "id": "SFX-04",
+          "at": 12.34,
+          "seconds": 0.65,
+          "fade": [
+            0.02,
+            0.1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SC-14",
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "s38_main",
+          "picture": "VA-13",
+          "span": [
+            0.0,
+            7.049
+          ],
+          "source": "Captain John Herrick, Aug 1964"
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-90",
+          "dz": 0.06,
+          "span": [
+            7.049,
+            14.803
+          ],
+          "source": "backdrop",
+          "focus": [
+            0.62,
+            0.54
+          ]
+        },
+        {
+          "fx": "FX-25",
+          "span": [
+            7.049,
+            21.147
+          ],
+          "center": [
+            0.35,
+            0.2
+          ],
+          "colour": [
+            255,
+            210,
+            145
+          ],
+          "peak": 0.22,
+          "decay": 0.6,
+          "bursts": [
+            7.5,
+            10.5,
+            13.2,
+            15.5,
+            18.5
+          ],
+          "edge": 0.2
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "ENTIRE ACTION LEAVES MANY DOUBTS EXCEPT FOR APPARENT ATTEMPTED AMBUSH AT BEGINNING",
+              "style": "strong"
+            }
+          ],
+          "span": [
+            7.401,
+            14.803
+          ],
+          "y": 0.42,
+          "size": 42,
+          "emphasis": [
+            {
+              "text": "MANY DOUBTS",
+              "at": 8.549
+            }
+          ],
+          "opacity": 0.9
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "Typeset from Hanyok's study · not an image of the cable",
+              "style": "body"
+            }
+          ],
+          "span": [
+            7.754,
+            14.803
+          ],
+          "y": 0.72,
+          "size": 32,
+          "opacity": 0.88
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-90",
+          "dz": 0.055,
+          "span": [
+            14.803,
+            21.147
+          ],
+          "source": "backdrop",
+          "focus": [
+            0.55,
+            0.48
+          ]
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "Herrick asks for a daylight search of the area",
+              "style": "strong"
+            }
+          ],
+          "span": [
+            15.155,
+            21.147
+          ],
+          "y": 0.7,
+          "size": 44,
+          "opacity": 0.88
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            15.155,
+            21.147
+          ],
+          "category": "record",
+          "text": "per Hanyok (F-29) · Illustrative, not archival photo",
+          "badge": "RECORD",
+          "country": "US"
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            7.049,
+            14.803
+          ],
+          "category": "photo",
+          "badge": "ILLUSTRATION",
+          "text": "Illustrative reconstruction · not archival photo",
+          "y": 0.06
+        }
+      ],
+      "cameras": {
+        "s38_main": {
+          "picture": "VA-13",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 930,
+              "y": 800,
+              "w": 1100
+            },
+            {
+              "t": 7.049,
+              "x": 900,
+              "y": 760,
+              "w": 800
+            }
+          ]
+        }
+      },
+      "music": [
+        {
+          "id": "BGM-10",
+          "below_db": 8.0,
+          "from": 0.0,
+          "until": "end",
+          "fade": [
+            0.3,
+            0.5
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-25",
+          "at": 0.0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.3,
+            0.5
+          ]
+        },
+        {
+          "id": "SFX-17",
+          "at": 0.0,
+          "until": 7.0,
+          "loop": true,
+          "fade": [
+            0.3,
+            0.5
+          ]
+        },
+        {
+          "id": "SFX-27",
+          "at": 7.05,
+          "until": 20.5,
+          "loop": true,
+          "fade": [
+            0.2,
+            0.5
+          ]
+        },
+        {
+          "id": "SFX-04",
+          "at": 7.4,
+          "seconds": 0.65,
+          "fade": [
+            0.02,
+            0.1
+          ]
+        },
+        {
+          "id": "SFX-30",
+          "at": 8.55,
+          "seconds": 0.6,
+          "fade": [
+            0.02,
+            0.1
+          ]
+        },
+        {
+          "id": "SFX-04",
+          "at": 15.15,
+          "seconds": 0.65,
+          "fade": [
+            0.02,
+            0.1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SC-15",
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "s41_main",
+          "picture": "VA-16",
+          "span": [
+            0.0,
+            6.358
+          ],
+          "source": "President Johnson, midnight address, August 1964 · file photo"
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-09",
+          "dz": 0.02,
+          "backdrop": [
+            15,
+            18,
+            22
+          ],
+          "span": [
+            6.358,
+            13.245
+          ],
+          "source": "backdrop"
+        },
+        {
+          "fx": "FX-15",
+          "span": [
+            6.623,
+            13.245
+          ],
+          "entries": [
+            [
+              "Aug 4 night",
+              "ships fire into the dark"
+            ],
+            [
+              "Aug 4",
+              "Herrick's cable of doubts"
+            ],
+            [
+              "Aug 5 midday",
+              "Operation Pierce Arrow"
+            ]
+          ],
+          "orientation": "horizontal",
+          "cursor": [
+            1,
+            10
+          ]
+        }
+      ],
+      "cameras": {
+        "s41_main": {
+          "picture": "VA-16",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 1750,
+              "y": 2250,
+              "w": 2000
+            },
+            {
+              "t": 6.358,
+              "x": 1750,
+              "y": 1500,
+              "w": 2000
+            }
+          ]
+        }
+      },
+      "music": [
+        {
+          "id": "BGM-10",
+          "below_db": 8.0,
+          "from": 0.0,
+          "until": "end",
+          "fade": [
+            0.3,
+            0.5
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-18",
+          "at": 0.0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "id": "SFX-32",
+          "at": 0.0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "id": "SFX-28",
+          "at": 0.8,
+          "seconds": 2.0,
+          "fade": [
+            0.1,
+            0.4
+          ]
+        },
+        {
+          "id": "SFX-04",
+          "at": 6.62,
+          "seconds": 0.65,
+          "fade": [
+            0.02,
+            0.1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SC-16",
+      "layers": [
+        {
+          "fx": "FX-01",
+          "picture": "VA-91",
+          "dz": 0.06,
+          "span": [
+            0.0,
+            6.386
+          ],
+          "source": "backdrop",
+          "focus": [
+            0.8,
+            0.28
+          ]
+        },
+        {
+          "fx": "FX-27",
+          "span": [
+            0.0,
+            13.685
+          ],
+          "center": [
+            0.85,
+            0.52
+          ],
+          "rings": 2,
+          "period": 2.4,
+          "max_radius": 0.1,
+          "peak": 0.5,
+          "width": 3.0,
+          "edge": 0.5
+        },
+        {
+          "fx": "FX-09",
+          "lines": [
+            {
+              "text": "What led Washington to set the field commander's doubts aside?",
+              "style": "title"
+            }
+          ],
+          "span": [
+            0.228,
+            6.386
+          ],
+          "y": 0.64,
+          "size": 44,
+          "emphasis": [
+            {
+              "text": "doubts",
+              "at": 6.0
+            }
+          ],
+          "column": "left",
+          "opacity": 0.88
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-91",
+          "dz": 0.06,
+          "span": [
+            6.386,
+            13.685
+          ],
+          "source": "backdrop",
+          "focus": [
+            0.65,
+            0.55
+          ]
+        },
+        {
+          "fx": "FX-10",
+          "lines": [
+            {
+              "text": "NSA · U.S. signals intelligence agency",
+              "style": "title"
+            }
+          ],
+          "span": [
+            6.614,
+            13.685
+          ],
+          "y": 0.38,
+          "size": 60
+        },
+        {
+          "fx": "FX-10",
+          "lines": [
+            {
+              "text": "Study by NSA historian Robert Hanyok",
+              "style": "strong"
+            }
+          ],
+          "span": [
+            8.211,
+            13.685
+          ],
+          "y": 0.64,
+          "size": 50
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            6.614,
+            13.685
+          ],
+          "category": "record",
+          "text": "NSA · Hanyok study (F-12, F-14) · Illustrative, not archival photo",
+          "badge": "RECORD",
+          "country": "US"
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            0.0,
+            6.386
+          ],
+          "category": "photo",
+          "badge": "ILLUSTRATION",
+          "text": "Illustrative reconstruction · not archival photo",
+          "y": 0.06
+        }
+      ],
+      "cameras": {},
+      "music": [
+        {
+          "id": "BGM-10",
+          "below_db": 8.0,
+          "from": 0.0,
+          "until": "end",
+          "fade": [
+            0.5,
+            0.5
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-17",
+          "at": 0.0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.3,
+            0.5
+          ]
+        },
+        {
+          "id": "SFX-11",
+          "at": 0.0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.4,
+            0.5
+          ]
+        },
+        {
+          "id": "SFX-04",
+          "at": 0.23,
+          "seconds": 0.65,
+          "fade": [
+            0.02,
+            0.1
+          ]
+        },
+        {
+          "id": "SFX-27",
+          "at": 6.4,
+          "until": 13.2,
+          "loop": true,
+          "fade": [
+            0.2,
+            0.5
+          ]
+        },
+        {
+          "id": "SFX-04",
+          "at": 6.61,
+          "seconds": 0.65,
+          "fade": [
+            0.02,
+            0.1
+          ]
+        },
+        {
+          "id": "SFX-04",
+          "at": 8.21,
+          "seconds": 0.65,
+          "fade": [
+            0.02,
+            0.1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SC-17",
+      "layers": [
+        {
+          "fx": "FX-08",
+          "style": "plate",
+          "span": [
+            0.0,
+            6.621
+          ],
+          "window": [
+            100.0,
+            126.0,
+            6.0,
+            23.0
+          ],
+          "border_policy": "dashed",
+          "places": [
+            {
+              "name": "Phu Bai",
+              "lon": 107.7,
+              "lat": 16.4,
+              "side": "right",
+              "tier": "minor"
+            },
+            {
+              "name": "San Miguel",
+              "lon": 120.0,
+              "lat": 14.9,
+              "side": "right",
+              "tier": "minor"
+            },
+            {
+              "name": "Gulf of Tonkin",
+              "lon": 107.4,
+              "lat": 19.5,
+              "side": "right",
+              "tier": "sea"
+            },
+            {
+              "name": "Philippines",
+              "lon": 121.5,
+              "lat": 17.5,
+              "side": "right",
+              "tier": "minor"
+            },
+            {
+              "name": "Hoàng Sa (Paracel)",
+              "lon": 112.0,
+              "lat": 16.5,
+              "side": "left",
+              "tier": "minor"
+            },
+            {
+              "name": "Trường Sa (Spratly)",
+              "lon": 114.5,
+              "lat": 10.2,
+              "side": "right",
+              "tier": "minor"
+            }
+          ],
+          "fig": "SCHEMATIC",
+          "title": "",
+          "subtitle": "",
+          "footer": "Schematic · not a navigational reconstruction",
+          "map": {
+            "layers": [
+              "coastline",
+              "land"
+            ],
+            "names": []
+          },
+          "route_label": "radio interception · schematic",
+          "route_span": [
+            1.103,
+            4.965
+          ],
+          "map_box": [
+            0.04,
+            0.23,
+            0.8,
+            0.78
+          ],
+          "look": "glass",
+          "fill": true,
+          "label_scale": 1.5,
+          "subtitle_top": 0.76,
+          "tracks": [
+            {
+              "points": [
+                [
+                  107.7,
+                  16.4
+                ],
+                [
+                  107.3,
+                  19.2
+                ]
+              ],
+              "kind": "arc",
+              "bend": 0.2
+            },
+            {
+              "points": [
+                [
+                  120.0,
+                  14.9
+                ],
+                [
+                  107.3,
+                  19.2
+                ]
+              ],
+              "kind": "arc",
+              "bend": -0.2
+            }
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-09",
+          "dz": 0.02,
+          "backdrop": [
+            15,
+            18,
+            22
+          ],
+          "span": [
+            6.621,
+            12.689
+          ],
+          "source": "backdrop"
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "August 2: heavy radio traffic",
+              "style": "strong"
+            },
+            {
+              "text": "August 4, night: no reliable contact",
+              "style": "body"
+            }
+          ],
+          "span": [
+            6.896,
+            12.689
+          ],
+          "y": 0.46,
+          "size": 48
+        },
+        {
+          "fx": "FX-02",
+          "camera": "s47_main",
+          "picture": "VA-r38",
+          "span": [
+            12.689,
+            19.31
+          ],
+          "source": "San Miguel report R38 · intercepted Aug 4, 2250 local · quoted in Hanyok's study",
+          "source_y": 0.035
+        },
+        {
+          "fx": "FX-24",
+          "camera": "s47_main",
+          "marks": [
+            {
+              "box": [
+                225,
+                160,
+                560,
+                215
+              ],
+              "start": 14.345,
+              "kind": "highlight"
+            }
+          ],
+          "span": [
+            12.689,
+            19.31
+          ]
+        }
+      ],
+      "cameras": {
+        "s47_main": {
+          "picture": "VA-r38",
+          "keys": [
+            {
+              "t": 12.689,
+              "x": 452,
+              "y": 163,
+              "w": 904
+            },
+            {
+              "t": 19.31,
+              "x": 452,
+              "y": 163,
+              "w": 800
+            }
+          ]
+        }
+      },
+      "music": [
+        {
+          "id": "BGM-10",
+          "below_db": 8.0,
+          "from": 0.0,
+          "until": "end",
+          "fade": [
+            0.3,
+            0.5
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-17",
+          "at": 0.0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.3,
+            0.5
+          ]
+        },
+        {
+          "id": "SFX-46",
+          "at": 1.1,
+          "seconds": 4.0,
+          "fade": [
+            0.2,
+            0.5
+          ]
+        },
+        {
+          "id": "SFX-27",
+          "at": 6.6,
+          "seconds": 4.0,
+          "fade": [
+            0.2,
+            0.5
+          ]
+        },
+        {
+          "id": "SFX-04",
+          "at": 6.9,
+          "seconds": 0.65,
+          "fade": [
+            0.02,
+            0.1
+          ]
+        },
+        {
+          "id": "SFX-28",
+          "at": 12.7,
+          "seconds": 2.0,
+          "fade": [
+            0.1,
+            0.4
+          ]
+        },
+        {
+          "id": "SFX-29",
+          "at": 14.0,
+          "seconds": 2.8,
+          "fade": [
+            0.1,
+            0.4
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SC-18",
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "s48_main",
+          "picture": "VA-05b",
+          "span": [
+            0.0,
+            5.949
+          ],
+          "source": "San Miguel report · Hanyok, p. 208",
+          "source_y": 0.035
+        },
+        {
+          "fx": "FX-24",
+          "camera": "s48_main",
+          "marks": [
+            {
+              "box": [
+                565,
+                205,
+                885,
+                268
+              ],
+              "start": 1.487,
+              "kind": "highlight"
+            }
+          ],
+          "span": [
+            0.0,
+            5.949
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "s49_main",
+          "picture": "VA-67",
+          "span": [
+            5.949,
+            11.899
+          ],
+          "source": "NSA T10-64 · Hanyok, p. 207",
+          "source_y": 0.035
+        },
+        {
+          "fx": "FX-24",
+          "camera": "s49_main",
+          "marks": [
+            {
+              "box": [
+                392,
+                698,
+                462,
+                752
+              ],
+              "start": 7.437,
+              "kind": "highlight"
+            }
+          ],
+          "span": [
+            5.949,
+            11.899
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "s50_main",
+          "picture": "VA-unk",
+          "span": [
+            11.899,
+            18.84
+          ],
+          "source": "Robert Hanyok, NSA historian · p. 208",
+          "source_y": 0.035
+        },
+        {
+          "fx": "FX-24",
+          "camera": "s50_main",
+          "marks": [
+            {
+              "box": [
+                395,
+                126,
+                545,
+                178
+              ],
+              "start": 13.386,
+              "kind": "highlight"
+            }
+          ],
+          "span": [
+            11.899,
+            18.84
+          ]
+        },
+        {
+          "fx": "FX-06",
+          "pictures": [
+            "VA-05b",
+            "VA-67"
+          ],
+          "boxes": [
+            [
+              420,
+              120,
+              1050,
+              360
+            ],
+            [
+              250,
+              610,
+              720,
+              820
+            ]
+          ],
+          "span": [
+            18.84,
+            24.789
+          ],
+          "slide": 0.6,
+          "push": 0.02,
+          "margin": 3.7,
+          "layout": "columns",
+          "sources": [
+            "San Miguel report - Hanyok p. 208",
+            "NSA T10-64 - Hanyok p. 207"
+          ],
+          "source_y": 0.045,
+          "marks": [
+            {
+              "on": 0,
+              "box": [
+                560,
+                190,
+                900,
+                285
+              ],
+              "start": 19.831,
+              "kind": "highlight"
+            },
+            {
+              "on": 1,
+              "box": [
+                330,
+                700,
+                470,
+                745
+              ],
+              "start": 20.823,
+              "kind": "highlight"
+            }
+          ]
+        },
+        {
+          "fx": "FX-20",
+          "span": [
+            19.335,
+            24.789
+          ],
+          "text": "Reached Washington mid-afternoon, Aug 4",
+          "y": 0.17
+        }
+      ],
+      "cameras": {
+        "s48_main": {
+          "picture": "VA-05b",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 729,
+              "y": 400,
+              "w": 1458
+            },
+            {
+              "t": 5.949,
+              "x": 729,
+              "y": 410,
+              "w": 1000
+            }
+          ]
+        },
+        "s49_main": {
+          "picture": "VA-67",
+          "keys": [
+            {
+              "t": 5.949,
+              "x": 481,
+              "y": 640,
+              "w": 1000
+            },
+            {
+              "t": 11.899,
+              "x": 481,
+              "y": 690,
+              "w": 760
+            }
+          ]
+        },
+        "s50_main": {
+          "picture": "VA-unk",
+          "keys": [
+            {
+              "t": 11.899,
+              "x": 519,
+              "y": 95,
+              "w": 1038
+            },
+            {
+              "t": 18.84,
+              "x": 519,
+              "y": 95,
+              "w": 900
+            }
+          ]
+        }
+      },
+      "music": [
+        {
+          "id": "BGM-10",
+          "below_db": 8.0,
+          "from": 0.0,
+          "until": 22.0,
+          "fade": [
+            0.3,
+            0.8
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-25",
+          "at": 0.0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.3,
+            0.5
+          ]
+        },
+        {
+          "id": "SFX-27",
+          "at": 0.3,
+          "seconds": 4.0,
+          "fade": [
+            0.1,
+            0.3
+          ]
+        },
+        {
+          "id": "SFX-29",
+          "at": 1.5,
+          "seconds": 2.5,
+          "fade": [
+            0.1,
+            0.3
+          ]
+        },
+        {
+          "id": "SFX-28",
+          "at": 5.95,
+          "seconds": 2.0,
+          "fade": [
+            0.1,
+            0.3
+          ]
+        },
+        {
+          "id": "SFX-29",
+          "at": 7.2,
+          "seconds": 2.5,
+          "fade": [
+            0.1,
+            0.3
+          ]
+        },
+        {
+          "id": "SFX-28",
+          "at": 11.9,
+          "seconds": 2.0,
+          "fade": [
+            0.1,
+            0.3
+          ]
+        },
+        {
+          "id": "SFX-12",
+          "at": 18.84,
+          "seconds": 1.9,
+          "fade": [
+            0.05,
+            0.6
+          ]
+        },
+        {
+          "id": "SFX-30",
+          "at": 19.33,
+          "seconds": 0.6,
+          "fade": [
+            0.02,
+            0.1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SC-19",
+      "layers": [
+        {
+          "fx": "FX-01",
+          "picture": "VA-92",
+          "dz": 0.065,
+          "span": [
+            0.0,
+            13.354
+          ],
+          "source": "backdrop",
+          "focus": [
+            0.5,
+            0.62
+          ]
+        },
+        {
+          "fx": "FX-25",
+          "span": [
+            0.0,
+            13.354
+          ],
+          "center": [
+            0.34,
+            0.16
+          ],
+          "colour": [
+            255,
+            215,
+            155
+          ],
+          "peak": 0.2,
+          "decay": 0.8,
+          "bursts": [
+            1.5,
+            5.5,
+            9.5
+          ],
+          "edge": 0.3
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "NO ATTACK HAPPENED THAT NIGHT",
+              "style": "title"
+            }
+          ],
+          "span": [
+            0.572,
+            13.354
+          ],
+          "y": 0.34,
+          "size": 44,
+          "emphasis": [
+            {
+              "text": "NO ATTACK",
+              "at": 2.0
+            }
+          ],
+          "column": "right",
+          "opacity": 0.88
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            0.954,
+            13.354
+          ],
+          "category": "record",
+          "text": "Robert Hanyok, NSA historian · Illustrative, not archival photo",
+          "badge": "RECORD",
+          "country": "US",
+          "size": 44
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-09",
+          "dz": 0.02,
+          "backdrop": [
+            15,
+            18,
+            22
+          ],
+          "span": [
+            13.354,
+            28.616
+          ],
+          "source": "backdrop"
+        },
+        {
+          "fx": "FX-28",
+          "total": 59,
+          "lit": 6,
+          "first": 0.4,
+          "step": 0.5,
+          "box": [
+            0.12,
+            0.18,
+            0.88,
+            0.57
+          ],
+          "span": [
+            13.354,
+            28.616
+          ]
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "Hanyok: of 59 related reports, the official chronology used 6",
+              "style": "strong"
+            }
+          ],
+          "span": [
+            15.262,
+            28.616
+          ],
+          "y": 0.62,
+          "size": 46
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            14.308,
+            28.616
+          ],
+          "category": "record",
+          "text": "Hanyok (F-14)",
+          "badge": "RECORD",
+          "country": "US"
+        }
+      ],
+      "cameras": {},
+      "music": [
+        {
+          "id": "BGM-10",
+          "below_db": 8.0,
+          "from": 0.0,
+          "until": "end",
+          "fade": [
+            0.5,
+            0.5
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-25",
+          "at": 0.0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.3,
+            0.5
+          ]
+        },
+        {
+          "id": "SFX-28",
+          "at": 0.2,
+          "seconds": 2.0,
+          "fade": [
+            0.1,
+            0.4
+          ]
+        },
+        {
+          "id": "SFX-04",
+          "at": 0.57,
+          "seconds": 0.65,
+          "fade": [
+            0.02,
+            0.1
+          ]
+        },
+        {
+          "id": "SFX-12",
+          "at": 0.6,
+          "seconds": 1.9,
+          "fade": [
+            0.05,
+            0.6
+          ]
+        },
+        {
+          "id": "SFX-32",
+          "at": 13.4,
+          "until": 28.0,
+          "loop": true,
+          "fade": [
+            0.3,
+            0.5
+          ]
+        },
+        {
+          "id": "SFX-04",
+          "at": 15.26,
+          "seconds": 0.65,
+          "fade": [
+            0.02,
+            0.1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SC-20",
+      "layers": [
+        {
+          "fx": "FX-17",
+          "clip": "VA-40",
+          "from": 2,
+          "span": [
+            0.0,
+            5.429
+          ],
+          "fit": "cover",
+          "vignette": 0.5,
+          "grain": 0.3,
+          "border": false,
+          "source": "Pentagon press conference, Aug 5, 1964"
+        },
+        {
+          "fx": "FX-17",
+          "clip": "VA-41",
+          "from": 8,
+          "span": [
+            5.429,
+            10.859
+          ],
+          "fit": "cover",
+          "vignette": 0.5,
+          "grain": 0.3,
+          "border": false,
+          "source": "Aug 5, 1964"
+        },
+        {
+          "fx": "FX-02",
+          "camera": "s56_main",
+          "picture": "VA-17",
+          "span": [
+            10.859,
+            15.609
+          ],
+          "source": "U.S. Navy photo · attacked boats, Aug 5"
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "U.S. figures: 64 sorties · five targets",
+              "style": "strong"
+            }
+          ],
+          "span": [
+            11.537,
+            15.609
+          ],
+          "y": 0.36,
+          "size": 44
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            11.537,
+            15.609
+          ],
+          "category": "record",
+          "text": "U.S. Department of Defense (F-18)",
+          "badge": "RECORD",
+          "country": "US"
+        },
+        {
+          "fx": "FX-02",
+          "camera": "s57_main",
+          "picture": "VA-19",
+          "span": [
+            15.609,
+            20.36
+          ],
+          "source": "Carrier aircraft · file photo"
+        }
+      ],
+      "cameras": {
+        "s56_main": {
+          "picture": "VA-17",
+          "keys": [
+            {
+              "t": 10.859,
+              "x": 2100,
+              "y": 3000,
+              "w": 2100
+            },
+            {
+              "t": 15.609,
+              "x": 2150,
+              "y": 3600,
+              "w": 2100
+            }
+          ]
+        },
+        "s57_main": {
+          "picture": "VA-19",
+          "keys": [
+            {
+              "t": 15.609,
+              "x": 610,
+              "y": 600,
+              "w": 1219
+            },
+            {
+              "t": 20.36,
+              "x": 610,
+              "y": 360,
+              "w": 1000
+            }
+          ]
+        }
+      },
+      "music": [
+        {
+          "id": "BGM-09",
+          "below_db": 8.0,
+          "from": 0.0,
+          "until": "end",
+          "fade": [
+            0.5,
+            0.5
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-18",
+          "at": 0.0,
+          "until": 10.8,
+          "loop": true,
+          "fade": [
+            0.4,
+            0.5
+          ]
+        },
+        {
+          "id": "SFX-26",
+          "at": 10.8,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.4,
+            0.5
+          ]
+        },
+        {
+          "id": "SFX-14",
+          "at": 11.0,
+          "seconds": 5.5,
+          "fade": [
+            0.2,
+            0.6
+          ]
+        },
+        {
+          "id": "SFX-04",
+          "at": 11.54,
+          "seconds": 0.65,
+          "fade": [
+            0.02,
+            0.1
+          ]
+        },
+        {
+          "id": "SFX-19",
+          "at": 12.5,
+          "seconds": 3.0,
+          "fade": [
+            0.05,
+            0.7
+          ]
+        },
+        {
+          "id": "SFX-14",
+          "at": 15.6,
+          "seconds": 4.5,
+          "fade": [
+            0.2,
+            0.6
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SC-21",
+      "layers": [
+        {
+          "fx": "FX-08",
+          "style": "plate",
+          "span": [
+            0.0,
+            7.069
+          ],
+          "window": [
+            104.8,
+            108.4,
+            16.6,
+            18.8
+          ],
+          "border_policy": "dashed",
+          "places": [
+            {
+              "name": "Sông Gianh",
+              "lon": 106.48,
+              "lat": 17.74,
+              "side": "right",
+              "tier": "major"
+            },
+            {
+              "name": "About ten planes · Đỗ Xuân Cát's account",
+              "lon": 107.3,
+              "lat": 18.2,
+              "side": "right",
+              "tier": "minor"
+            }
+          ],
+          "fig": "SCHEMATIC",
+          "title": "",
+          "subtitle": "",
+          "footer": "Schematic · not a navigational reconstruction",
+          "map": {
+            "layers": [
+              "coastline",
+              "land"
+            ],
+            "names": []
+          },
+          "route_label": "air strike · schematic",
+          "route_span": [
+            1.571,
+            5.498
+          ],
+          "map_box": [
+            0.04,
+            0.23,
+            0.8,
+            0.78
+          ],
+          "look": "glass",
+          "fill": true,
+          "label_scale": 1.5,
+          "subtitle_top": 0.76,
+          "tracks": [
+            {
+              "points": [
+                [
+                  107.8,
+                  18.4
+                ],
+                [
+                  106.55,
+                  17.78
+                ]
+              ],
+              "kind": "line",
+              "label": "schematic"
+            },
+            {
+              "points": [
+                [
+                  107.9,
+                  18.2
+                ],
+                [
+                  106.65,
+                  17.7
+                ]
+              ],
+              "kind": "line"
+            },
+            {
+              "points": [
+                [
+                  107.8,
+                  18.0
+                ],
+                [
+                  106.68,
+                  17.63
+                ]
+              ],
+              "kind": "line"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "s59_main",
+          "picture": "VA-54",
+          "span": [
+            7.069,
+            15.71
+          ],
+          "source": "Sông Gianh today"
+        },
+        {
+          "fx": "FX-22",
+          "span": [
+            7.855,
+            15.71
+          ],
+          "name": "Boat 326 · Đỗ Xuân Cát, 2026",
+          "lines": [
+            "a rocket exploded near the hull",
+            "knee wound"
+          ],
+          "at": [
+            0.08,
+            0.35
+          ],
+          "size": 64
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-09",
+          "dz": 0.02,
+          "backdrop": [
+            15,
+            18,
+            22
+          ],
+          "span": [
+            15.71,
+            23.565
+          ],
+          "source": "backdrop"
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "Historian Edwin Moïse published a correction in 2026, citing a veteran's account",
+              "style": "strong"
+            }
+          ],
+          "span": [
+            16.103,
+            23.565
+          ],
+          "y": 0.48,
+          "size": 48
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            16.103,
+            23.565
+          ],
+          "category": "record",
+          "text": "Moïse, Aug 10, 2026 (F-21)",
+          "badge": "RECORD"
+        }
+      ],
+      "cameras": {
+        "s59_main": {
+          "picture": "VA-54",
+          "keys": [
+            {
+              "t": 7.069,
+              "x": 900,
+              "y": 800,
+              "w": 1500
+            },
+            {
+              "t": 15.71,
+              "x": 800,
+              "y": 850,
+              "w": 1000
+            }
+          ]
+        }
+      },
+      "music": [
+        {
+          "id": "BGM-09",
+          "below_db": 8.0,
+          "from": 0.0,
+          "until": "end",
+          "fade": [
+            0.3,
+            0.5
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-10",
+          "at": 0.0,
+          "until": 15.7,
+          "loop": true,
+          "fade": [
+            0.4,
+            0.5
+          ]
+        },
+        {
+          "id": "SFX-46",
+          "at": 0.4,
+          "seconds": 4.0,
+          "fade": [
+            0.2,
+            0.5
+          ]
+        },
+        {
+          "id": "SFX-14",
+          "at": 7.1,
+          "seconds": 5.2,
+          "fade": [
+            0.2,
+            0.6
+          ]
+        },
+        {
+          "id": "SFX-04",
+          "at": 7.85,
+          "seconds": 0.65,
+          "fade": [
+            0.02,
+            0.1
+          ]
+        },
+        {
+          "id": "SFX-19",
+          "at": 7.9,
+          "seconds": 3.0,
+          "fade": [
+            0.05,
+            0.8
+          ]
+        },
+        {
+          "id": "SFX-12",
+          "at": 9.8,
+          "seconds": 1.9,
+          "fade": [
+            0.05,
+            0.6
+          ]
+        },
+        {
+          "id": "SFX-28",
+          "at": 15.8,
+          "seconds": 2.0,
+          "fade": [
+            0.1,
+            0.4
+          ]
+        },
+        {
+          "id": "SFX-04",
+          "at": 16.1,
+          "seconds": 0.65,
+          "fade": [
+            0.02,
+            0.1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SC-22",
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "s61_main",
+          "picture": "VA-58",
+          "span": [
+            0.0,
+            5.932
+          ],
+          "source": "Hạ Long Bay today"
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-93",
+          "dz": 0.065,
+          "span": [
+            5.932,
+            10.786
+          ],
+          "source": "backdrop",
+          "focus": [
+            0.39,
+            0.32
+          ]
+        },
+        {
+          "fx": "FX-25",
+          "span": [
+            5.932,
+            16.179
+          ],
+          "center": [
+            0.68,
+            0.19
+          ],
+          "colour": [
+            255,
+            190,
+            115
+          ],
+          "peak": 0.38,
+          "decay": 0.4,
+          "bursts": [
+            6.2,
+            7.8,
+            9.4,
+            11.2,
+            13.5
+          ],
+          "edge": 0.2
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "Lt. (jg) Everett Alvarez Jr. · A-4 · Aug 5, 1964",
+              "style": "title"
+            }
+          ],
+          "span": [
+            6.202,
+            10.786
+          ],
+          "y": 0.62,
+          "size": 42,
+          "opacity": 0.88
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "U.S. record: missing · Vietnamese accounts: captured",
+              "style": "strong"
+            }
+          ],
+          "span": [
+            8.359,
+            10.786
+          ],
+          "y": 0.76,
+          "size": 34,
+          "opacity": 0.88
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            6.202,
+            10.786
+          ],
+          "category": "record",
+          "text": "U.S. record · Vietnamese accounts (F-18, F-33) · Illustrative, not archival photo",
+          "badge": "RECORD"
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-93",
+          "dz": 0.06,
+          "span": [
+            10.786,
+            16.179
+          ],
+          "source": "backdrop",
+          "focus": [
+            0.48,
+            0.45
+          ]
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "Vietnamese accounts: 8 U.S. aircraft shot down",
+              "style": "strong"
+            }
+          ],
+          "span": [
+            11.056,
+            16.179
+          ],
+          "y": 0.38,
+          "size": 50,
+          "column": "left"
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "U.S. figures: 2 aircraft lost",
+              "style": "strong"
+            }
+          ],
+          "span": [
+            12.404,
+            16.179
+          ],
+          "y": 0.55,
+          "size": 50,
+          "column": "right"
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "The two claims differ",
+              "style": "accent"
+            }
+          ],
+          "span": [
+            13.483,
+            16.179
+          ],
+          "y": 0.7,
+          "size": 44
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            11.056,
+            16.179
+          ],
+          "category": "record",
+          "text": "Vietnamese accounts (F-19) · U.S. figures (F-18) · Illustrative, not archival photo",
+          "badge": "RECORD"
+        }
+      ],
+      "cameras": {
+        "s61_main": {
+          "picture": "VA-58",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 700,
+              "y": 432,
+              "w": 1400
+            },
+            {
+              "t": 5.932,
+              "x": 1200,
+              "y": 432,
+              "w": 1400
+            }
+          ]
+        }
+      },
+      "music": [
+        {
+          "id": "BGM-09",
+          "below_db": 8.0,
+          "from": 0.0,
+          "until": "end",
+          "fade": [
+            0.3,
+            1.0
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-13",
+          "at": 0.2,
+          "seconds": 12.0,
+          "fade": [
+            0.2,
+            0.6
+          ]
+        },
+        {
+          "id": "SFX-14",
+          "at": 5.9,
+          "seconds": 6.0,
+          "fade": [
+            0.2,
+            0.6
+          ]
+        },
+        {
+          "id": "SFX-04",
+          "at": 6.2,
+          "seconds": 0.65,
+          "fade": [
+            0.02,
+            0.1
+          ]
+        },
+        {
+          "id": "SFX-19",
+          "at": 6.25,
+          "seconds": 2.8,
+          "fade": [
+            0.05,
+            0.6
+          ]
+        },
+        {
+          "id": "SFX-12",
+          "at": 7.8,
+          "seconds": 1.8,
+          "fade": [
+            0.05,
+            0.5
+          ]
+        },
+        {
+          "id": "SFX-04",
+          "at": 8.36,
+          "seconds": 0.65,
+          "fade": [
+            0.02,
+            0.1
+          ]
+        },
+        {
+          "id": "SFX-19",
+          "at": 9.4,
+          "seconds": 2.8,
+          "fade": [
+            0.05,
+            0.6
+          ]
+        },
+        {
+          "id": "SFX-04",
+          "at": 11.06,
+          "seconds": 0.65,
+          "fade": [
+            0.02,
+            0.1
+          ]
+        },
+        {
+          "id": "SFX-04",
+          "at": 12.4,
+          "seconds": 0.65,
+          "fade": [
+            0.02,
+            0.1
+          ]
+        },
+        {
+          "id": "SFX-04",
+          "at": 13.48,
+          "seconds": 0.65,
+          "fade": [
+            0.02,
+            0.1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SC-23",
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "s64_main",
+          "picture": "VA-22",
+          "span": [
+            0.0,
+            6.764
+          ],
+          "source": "Joint Resolution · Aug 1964 · H.J. Res. 1145, Public Law 88-408",
+          "source_y": 0.035
+        },
+        {
+          "fx": "FX-02",
+          "camera": "s65_main",
+          "picture": "VA-23",
+          "span": [
+            6.764,
+            14.374
+          ],
+          "source": "Senate roll-call tally sheet, Aug 7, 1964",
+          "source_y": 0.035
+        },
+        {
+          "fx": "FX-24",
+          "camera": "s65_main",
+          "marks": [
+            {
+              "box": [
+                50,
+                7640,
+                360,
+                7820
+              ],
+              "start": 7.61,
+              "kind": "highlight"
+            },
+            {
+              "box": [
+                1130,
+                7510,
+                1450,
+                7700
+              ],
+              "start": 8.455,
+              "kind": "highlight"
+            }
+          ],
+          "span": [
+            6.764,
+            14.374
+          ]
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "House 416–0 · Senate 88–2",
+              "style": "strong"
+            }
+          ],
+          "span": [
+            7.61,
+            14.374
+          ],
+          "y": 0.25,
+          "size": 50
+        },
+        {
+          "fx": "FX-02",
+          "camera": "s66_main",
+          "picture": "VA-24",
+          "span": [
+            14.374,
+            21.138
+          ],
+          "source": "NARA · Johnson signs the resolution · Signed Aug 10, 1964"
+        }
+      ],
+      "cameras": {
+        "s64_main": {
+          "picture": "VA-22",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 1900,
+              "y": 1000,
+              "w": 2800
+            },
+            {
+              "t": 6.764,
+              "x": 1900,
+              "y": 3900,
+              "w": 2400
+            }
+          ]
+        },
+        "s65_main": {
+          "picture": "VA-23",
+          "keys": [
+            {
+              "t": 6.764,
+              "x": 700,
+              "y": 7800,
+              "w": 1500
+            },
+            {
+              "t": 14.374,
+              "x": 700,
+              "y": 7800,
+              "w": 1300
+            }
+          ]
+        },
+        "s66_main": {
+          "picture": "VA-24",
+          "keys": [
+            {
+              "t": 14.374,
+              "x": 1450,
+              "y": 2000,
+              "w": 1900
+            },
+            {
+              "t": 21.138,
+              "x": 1450,
+              "y": 2100,
+              "w": 1200
+            }
+          ]
+        }
+      },
+      "music": [
+        {
+          "id": "BGM-10",
+          "below_db": 8.0,
+          "from": 0.0,
+          "until": "end",
+          "fade": [
+            0.3,
+            1.0
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-18",
+          "at": 0.0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.4,
+            0.5
+          ]
+        },
+        {
+          "id": "SFX-28",
+          "at": 0.4,
+          "seconds": 2.0,
+          "fade": [
+            0.1,
+            0.4
+          ]
+        },
+        {
+          "id": "SFX-28",
+          "at": 6.8,
+          "seconds": 2.0,
+          "fade": [
+            0.1,
+            0.4
+          ]
+        },
+        {
+          "id": "SFX-04",
+          "at": 7.61,
+          "seconds": 0.65,
+          "fade": [
+            0.02,
+            0.1
+          ]
+        },
+        {
+          "id": "SFX-12",
+          "at": 7.65,
+          "seconds": 1.8,
+          "fade": [
+            0.05,
+            0.5
+          ]
+        },
+        {
+          "id": "SFX-29",
+          "at": 14.5,
+          "seconds": 3.0,
+          "fade": [
+            0.1,
+            0.4
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SC-24",
+      "layers": [
+        {
+          "fx": "FX-01",
+          "picture": "VA-09",
+          "dz": 0.02,
+          "backdrop": [
+            15,
+            18,
+            22
+          ],
+          "span": [
+            0.0,
+            5.558
+          ],
+          "source": "backdrop"
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "Wayne Morse · Ernest Gruening",
+              "style": "title"
+            }
+          ],
+          "span": [
+            0.278,
+            5.558
+          ],
+          "y": 0.42,
+          "size": 64
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "The only two votes against, Senate, Aug 7, 1964",
+              "style": "strong"
+            }
+          ],
+          "span": [
+            2.223,
+            5.558
+          ],
+          "y": 0.6,
+          "size": 44
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            0.278,
+            5.558
+          ],
+          "category": "record",
+          "text": "Senate vote (F-22)",
+          "badge": "RECORD",
+          "country": "US"
+        },
+        {
+          "fx": "FX-02",
+          "camera": "s68_main",
+          "picture": "VA-22",
+          "span": [
+            5.558,
+            11.115
+          ],
+          "source": "Joint Resolution · Aug 1964",
+          "source_y": 0.035
+        }
+      ],
+      "cameras": {
+        "s68_main": {
+          "picture": "VA-22",
+          "keys": [
+            {
+              "t": 5.558,
+              "x": 1900,
+              "y": 3900,
+              "w": 2400
+            },
+            {
+              "t": 11.115,
+              "x": 1900,
+              "y": 4300,
+              "w": 2800
+            }
+          ]
+        }
+      },
+      "music": [
+        {
+          "id": "BGM-10",
+          "below_db": 8.0,
+          "from": 0.0,
+          "until": "end",
+          "fade": [
+            0.3,
+            0.8
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-25",
+          "at": 0.0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.3,
+            0.5
+          ]
+        },
+        {
+          "id": "SFX-32",
+          "at": 0.0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.3,
+            0.5
+          ]
+        },
+        {
+          "id": "SFX-04",
+          "at": 0.28,
+          "seconds": 0.65,
+          "fade": [
+            0.02,
+            0.1
+          ]
+        },
+        {
+          "id": "SFX-04",
+          "at": 2.22,
+          "seconds": 0.65,
+          "fade": [
+            0.02,
+            0.1
+          ]
+        },
+        {
+          "id": "SFX-12",
+          "at": 5.56,
+          "seconds": 1.9,
+          "fade": [
+            0.05,
+            0.6
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SC-25",
+      "layers": [
+        {
+          "fx": "FX-01",
+          "picture": "VA-94",
+          "dz": 0.055,
+          "span": [
+            0.0,
+            6.155
+          ],
+          "source": "backdrop",
+          "focus": [
+            0.32,
+            0.45
+          ]
+        },
+        {
+          "fx": "FX-25",
+          "span": [
+            0.0,
+            6.155
+          ],
+          "center": [
+            0.31,
+            0.14
+          ],
+          "colour": [
+            255,
+            220,
+            160
+          ],
+          "peak": 0.18,
+          "decay": 0.9,
+          "bursts": [
+            1.5,
+            4.2
+          ],
+          "edge": 0.3
+        },
+        {
+          "fx": "FX-20",
+          "span": [
+            0.256,
+            6.155
+          ],
+          "text": "HANOI · NOVEMBER 9, 1995",
+          "y": 0.32
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "Robert McNamara meets General Võ Nguyên Giáp",
+              "style": "strong"
+            }
+          ],
+          "span": [
+            2.052,
+            6.155
+          ],
+          "y": 0.72,
+          "size": 40,
+          "opacity": 0.88
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            0.256,
+            6.155
+          ],
+          "category": "record",
+          "text": "Meeting of Nov 1995 (F-15) · Illustrative, not archival photo",
+          "badge": "RECORD"
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-09",
+          "dz": 0.02,
+          "backdrop": [
+            15,
+            18,
+            22
+          ],
+          "span": [
+            6.155,
+            11.798
+          ],
+          "source": "backdrop"
+        },
+        {
+          "fx": "FX-17",
+          "clip": "VA-41",
+          "from": 14,
+          "span": [
+            6.155,
+            11.798
+          ],
+          "fit": "cover",
+          "rect": [
+            0.04,
+            0.2,
+            0.46,
+            0.8
+          ],
+          "grain": 0.2,
+          "vignette": 0.4,
+          "source": "McNamara, 1964 (Pentagon press conference) | Hanoi, 1995"
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "Hanoi, 1995",
+              "style": "title"
+            },
+            {
+              "text": "31 years later",
+              "style": "body"
+            }
+          ],
+          "span": [
+            6.412,
+            11.798
+          ],
+          "y": 0.5,
+          "size": 56
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-94",
+          "dz": 0.055,
+          "span": [
+            11.798,
+            17.953
+          ],
+          "source": "backdrop",
+          "focus": [
+            0.74,
+            0.45
+          ]
+        },
+        {
+          "fx": "FX-25",
+          "span": [
+            11.798,
+            17.953
+          ],
+          "center": [
+            0.31,
+            0.14
+          ],
+          "colour": [
+            255,
+            220,
+            160
+          ],
+          "peak": 0.18,
+          "decay": 0.9,
+          "bursts": [
+            13.0,
+            16.0
+          ],
+          "edge": 0.3
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "General Giáp: nothing happened on the night of August 4",
+              "style": "strong"
+            }
+          ],
+          "span": [
+            12.208,
+            17.953
+          ],
+          "y": 0.64,
+          "size": 40,
+          "opacity": 0.88
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "as AP reported it, 1995",
+              "style": "body"
+            }
+          ],
+          "span": [
+            13.337,
+            17.953
+          ],
+          "y": 0.77,
+          "size": 32,
+          "opacity": 0.88
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            12.054,
+            17.953
+          ],
+          "category": "record",
+          "text": "AP, 1995 (F-15) · Illustrative, not archival photo",
+          "badge": "RECORD"
+        }
+      ],
+      "cameras": {},
+      "music": [
+        {
+          "id": "BGM-11",
+          "below_db": 8.0,
+          "from": 0.0,
+          "until": "end",
+          "fade": [
+            0.8,
+            0.5
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-25",
+          "at": 0.0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.4,
+            0.5
+          ]
+        },
+        {
+          "id": "SFX-32",
+          "at": 0.0,
+          "until": 11.8,
+          "loop": true,
+          "fade": [
+            0.4,
+            0.5
+          ]
+        },
+        {
+          "id": "SFX-30",
+          "at": 0.26,
+          "seconds": 0.6,
+          "fade": [
+            0.02,
+            0.1
+          ]
+        },
+        {
+          "id": "SFX-04",
+          "at": 2.05,
+          "seconds": 0.65,
+          "fade": [
+            0.02,
+            0.1
+          ]
+        },
+        {
+          "id": "SFX-04",
+          "at": 6.41,
+          "seconds": 0.65,
+          "fade": [
+            0.02,
+            0.1
+          ]
+        },
+        {
+          "id": "SFX-04",
+          "at": 12.21,
+          "seconds": 0.65,
+          "fade": [
+            0.02,
+            0.1
+          ]
+        },
+        {
+          "id": "SFX-12",
+          "at": 12.25,
+          "seconds": 1.8,
+          "fade": [
+            0.05,
+            0.6
+          ]
+        },
+        {
+          "id": "SFX-04",
+          "at": 13.34,
+          "seconds": 0.65,
+          "fade": [
+            0.02,
+            0.1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SC-26",
+      "layers": [
+        {
+          "fx": "FX-01",
+          "picture": "VA-09",
+          "dz": 0.02,
+          "backdrop": [
+            15,
+            18,
+            22
+          ],
+          "span": [
+            0.0,
+            6.673
+          ],
+          "source": "backdrop"
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "VIETNAM · Aug 2 and 5 · “Victory of the First Battle”",
+              "style": "strong"
+            }
+          ],
+          "span": [
+            0.278,
+            6.673
+          ],
+          "y": 0.38,
+          "size": 48,
+          "column": "left"
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "UNITED STATES · “Gulf of Tonkin Incident”",
+              "style": "strong"
+            }
+          ],
+          "span": [
+            2.224,
+            6.673
+          ],
+          "y": 0.58,
+          "size": 48,
+          "column": "right"
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            0.278,
+            6.673
+          ],
+          "category": "record",
+          "text": "Names of the event (F-16, I-03)",
+          "badge": "RECORD"
+        },
+        {
+          "fx": "FX-06",
+          "pictures": [
+            "VA-35",
+            "VA-13"
+          ],
+          "boxes": [
+            [
+              20,
+              150,
+              1180,
+              477
+            ],
+            [
+              400,
+              430,
+              1400,
+              712
+            ]
+          ],
+          "labels": [
+            "A Vietnamese commander's account",
+            "An American captain's doubt"
+          ],
+          "span": [
+            6.673,
+            12.79
+          ],
+          "slide": 0.6,
+          "push": 0.02,
+          "margin": 1.0,
+          "layout": "columns",
+          "source": "A Vietnamese commander's account | An American captain's doubt"
+        },
+        {
+          "fx": "FX-08",
+          "style": "plate",
+          "span": [
+            12.79,
+            19.463
+          ],
+          "window": [
+            103.0,
+            111.0,
+            16.5,
+            22.0
+          ],
+          "border_policy": "dashed",
+          "places": [
+            {
+              "name": "Aug 2 · near the coast",
+              "lon": 106.3,
+              "lat": 20.1,
+              "side": "right",
+              "tier": "major"
+            },
+            {
+              "name": "Aug 4 · far out",
+              "lon": 108.9,
+              "lat": 18.6,
+              "side": "right",
+              "tier": "major"
+            },
+            {
+              "name": "Gulf of Tonkin",
+              "lon": 109.4,
+              "lat": 21.0,
+              "side": "right",
+              "tier": "sea"
+            }
+          ],
+          "fig": "SCHEMATIC",
+          "title": "",
+          "subtitle": "",
+          "footer": "Schematic · not a navigational reconstruction",
+          "map": {
+            "layers": [
+              "coastline",
+              "land"
+            ],
+            "names": []
+          },
+          "route_span": [
+            14.458,
+            17.239
+          ],
+          "map_box": [
+            0.04,
+            0.23,
+            0.8,
+            0.78
+          ],
+          "look": "glass",
+          "fill": true,
+          "label_scale": 1.5,
+          "subtitle_top": 0.76,
+          "zones": [
+            {
+              "lon": 106.4,
+              "lat": 19.9,
+              "radius_km": 55,
+              "label": "Aug 2 ? near the coast",
+              "colour": [
+                214,
+                168,
+                78
+              ],
+              "start": 13.346
+            },
+            {
+              "lon": 108.8,
+              "lat": 18.8,
+              "radius_km": 55,
+              "label": "Aug 4 ? far out",
+              "colour": [
+                110,
+                151,
+                205
+              ],
+              "start": 14.458
+            }
+          ],
+          "push": -0.08
+        }
+      ],
+      "cameras": {},
+      "music": [
+        {
+          "id": "BGM-11",
+          "below_db": 8.0,
+          "from": 0.0,
+          "until": "end",
+          "fade": [
+            0.3,
+            0.5
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-25",
+          "at": 0.0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.3,
+            0.5
+          ]
+        },
+        {
+          "id": "SFX-04",
+          "at": 0.28,
+          "seconds": 0.65,
+          "fade": [
+            0.02,
+            0.1
+          ]
+        },
+        {
+          "id": "SFX-04",
+          "at": 2.22,
+          "seconds": 0.65,
+          "fade": [
+            0.02,
+            0.1
+          ]
+        },
+        {
+          "id": "SFX-03",
+          "at": 6.7,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.4,
+            0.6
+          ]
+        },
+        {
+          "id": "SFX-46",
+          "at": 12.8,
+          "seconds": 4.0,
+          "fade": [
+            0.2,
+            0.5
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SC-27",
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "s75_main",
+          "picture": "VA-50",
+          "span": [
+            0.0,
+            6.702
+          ],
+          "source": "Hòn Nẹ island today"
+        },
+        {
+          "fx": "FX-02",
+          "camera": "s76_main",
+          "picture": "VA-55",
+          "span": [
+            6.702,
+            13.404
+          ],
+          "source": "Hạ Long sea today"
+        },
+        {
+          "fx": "FX-02",
+          "camera": "s77_main",
+          "picture": "VA-52",
+          "span": [
+            13.404,
+            19.547
+          ],
+          "source": "S?m S?n today"
+        }
+      ],
+      "cameras": {
+        "s75_main": {
+          "picture": "VA-50",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 960,
+              "y": 640,
+              "w": 1600
+            },
+            {
+              "t": 6.702,
+              "x": 1100,
+              "y": 640,
+              "w": 1400
+            }
+          ]
+        },
+        "s76_main": {
+          "picture": "VA-55",
+          "keys": [
+            {
+              "t": 6.702,
+              "x": 960,
+              "y": 640,
+              "w": 1500
+            },
+            {
+              "t": 13.404,
+              "x": 900,
+              "y": 600,
+              "w": 1200
+            }
+          ]
+        },
+        "s77_main": {
+          "picture": "VA-52",
+          "keys": [
+            {
+              "t": 13.404,
+              "x": 960,
+              "y": 617,
+              "w": 1632
+            },
+            {
+              "t": 19.547,
+              "x": 960,
+              "y": 567,
+              "w": 1843
+            }
+          ]
+        }
+      },
+      "music": [
+        {
+          "id": "BGM-11",
+          "below_db": 8.0,
+          "from": 0.0,
+          "until": "end",
+          "fade": [
+            0.3,
+            3.5
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-03",
+          "at": 0.0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.5,
+            3.0
+          ]
+        },
+        {
+          "id": "SFX-24",
+          "at": 0.0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.5,
+            3.0
+          ]
+        }
+      ]
+    }
+  ]
+}

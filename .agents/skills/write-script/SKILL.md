@@ -43,6 +43,7 @@ flowchart TD
 3. **For the ear:** read the text aloud before the gate; edit it with `edit-narration` (claims unchanged). Screen the draft with `python3 .agents/skills/edit-narration/scripts/check_narration.py F/05_SCRIPT.md` (it reads the quoted narration lines of every beat; the language comes from the `en` or `vi` folder); every REVIEW row is answered or accepted by a person, and the aloud reading stays the final check.
 4. **Runtime:** estimate words divided by the reference pace of the language against the target runtime of `04`; a mismatch returns to this layer (compress) or to `architect-story` (rebalance beats). The pace figures are a fit check, not a rule of style.
 5. **Voice file:** `05b` plans the voice settings, pause markers matching the silence map, and a pronunciation respelling for every proper name, place, military code and ambiguous Sino-Vietnamese word. Choosing a voice provider, paying, or recording is the owner's decision (Constitution §2, Tier C): write the plan and stop.
+5a. **Viewer action:** follow the director's CTA choice: put any spoken line into `05` and `05b` for owner review; pass a text-only CTA or deliberate omission to the storyboard.
 6. **Other language:** the second track is derived from the baseline with `adapt-video-vietnamese` (same beats and tags, native phrasing), not translated word by word.
 7. **Owner read-aloud:** the owner reads the script aloud and marks stumbles; fix them here. Record the owner's minutes in `V/Results.md`.
 

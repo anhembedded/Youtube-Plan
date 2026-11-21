@@ -37,4 +37,6 @@ def entry_source_lines(entry, layer: Layer, scope: SceneScope) -> list[Layer]:
     sources = paired_sources(entry, scope)
     if sources:
         return [SourceLineLayer(text, layer.span, scope.source_size, y, column) for text, column in zip(sources, COLUMNS)]
-    return [SourceLineLayer(entry.source, layer.span, scope.source_size, y, extra.get("source_column"))] if entry.source else []
+    if entry.source and entry.source.lower() not in ("backdrop", "none", "background"):
+        return [SourceLineLayer(entry.source, layer.span, scope.source_size, y, extra.get("source_column"))]
+    return []

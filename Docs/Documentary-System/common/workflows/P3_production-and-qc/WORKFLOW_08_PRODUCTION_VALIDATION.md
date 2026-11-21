@@ -53,7 +53,7 @@ You are the Production Supervisor, `vidkit` Engineer, and Final QA Reviewer. You
    7. Voice clear and articulate on mobile phone speakers?
    8. Silence windows maintain faint room tone (−36 dB) without abrupt dropouts?
    9. 100% of visual and audio assets carry verified rights records?
-7. **Document `08_FINAL_QC.md` and Present for 🔴 `HG-3`.** Record all acoustic and visual measurements. Provide video file and Publish Pack to the Owner for mobile review and final sign-off.
+7. **Document `08_FINAL_QC.md` and Present for 🔴 `HG-3`.** Record all acoustic and visual measurements. Provide video file and Publish Pack to the Owner for mobile review and final sign-off. Check that the chosen CTA or deliberate omission matches the approved visual and sound plan; when a platform end screen is planned, preserve its placement and duration and hand the interactive elements to publishing.
 
 ## OUTPUT
 - `produce/final_render.mp4`: Broadcast-grade master video.

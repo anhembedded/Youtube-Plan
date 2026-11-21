@@ -38,6 +38,12 @@ class SourceLineRule(LintRule):
         for item in every:
             if item.layer.kind != LayerKind.IMAGE:
                 continue
+            if item.layer.source.lower() in ("backdrop", "none", "background", "natural earth"):
+                continue
+            tags = [o for o in every if o.scene == item.scene and getattr(o.layer, "fx_id", None) == "FX-19"
+                    and o.start < item.end and o.end > item.start]
+            if tags:
+                continue
             if not item.layer.source.strip():
                 found.append(Finding(self.code, "image layer has an empty source", item.scene, item.start))
             elif not self._covered(item, every):

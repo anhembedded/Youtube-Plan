@@ -63,6 +63,8 @@ Rule types: every rule below is a MUST, meaning integrity or process that can be
    - Layer 4 — SFX: Tactile Foley and dramatic accents (radio squelch, paper rustle, distant thunder, metallic hit).
    - Silence Timing: Allocate explicit silence windows (< 3.0 s) before major revelations per Blueprint Module 5.
 4. **Handoff for Independent Review.** Verify all criteria; advance package to Layer 7 (`WORKFLOW_07_EDITORIAL_REVIEW.md`).
+5. **Plan the viewer action.** Carry the director's CTA choice into the storyboard and sound plan, or record the deliberate choice of no CTA. Specify whether it is on-screen text, narration, a platform element, or a combination; its placement after or within the story, approximate duration, safe space, music and handoff to publishing. For YouTube long-form, leave room for selectable end-screen elements; an image rendered into the film is not a clickable button. Do not add spoken words to an approved script without the appropriate script change and owner review.
+6. **Design text by role.** Read the channel's visual rules. Separate subtitles, source/asset labels, location and date, emphasis, quotation, map labels and CTA. Choose a treatment for each against its actual background and a hierarchy that keeps the subject visible; do not default to one box style. Retain source and asset-type disclosures; omit redundant emphasis when image and narration already convey it. Show representative bright and dark images, documents and maps in the preview; mark readability and overlap as unverified until checked on the cut and phone. If using automatic background analysis, constrain its choices to the approved channel palette, keep the result stable throughout the shot and check busy or moving backgrounds; use a backing where contrast is uncertain.
 
 ## OUTPUT
 - `[format]/06_VISUAL_STORYBOARD.md` (10-field shot table with visual integrity tags).
@@ -78,6 +80,7 @@ Every test ID must evaluate to PASS:
 - [ ] `[QG6-CRIT-5]` Strategic silences are specified and placed per Blueprint Module 5; a silence without a room tone is marked deliberate.
 - [ ] `[QG6-CRIT-7]` Every shot has a rendered preview frame and the review page shows it; each frame was checked for first look, phone-size legibility, overlap with edges, and match to the shot row.
 - [ ] `[QG6-CRIT-6]` Two genuinely different treatments shown for the opening and the climax shots with the recommended one marked, and the difference from the last two videos stated.
+- [ ] `[QG6-CRIT-8]` The director's CTA choice, or deliberate omission, is carried into the visual and sound plan with placement and publishing handoff.
 
 ## DEFAULTS (craft guidance; never an acceptance test)
 - No static shot over 4 seconds without motion.

@@ -54,11 +54,22 @@ class FfmpegSoundMixer(SoundMixer):
         out += f"afade=t=in:st=0:d={t(cue.fade_in)}," if cue.fade_in > 0 else ""
         return out + (f"afade=t=out:st={t(cue.seconds - cue.fade_out)}:d={t(cue.fade_out)}," if cue.fade_out > 0 else "")
 
+    @staticmethod
+    def _run_cmd(cmd: list[str], out: Path) -> subprocess.CompletedProcess[str]:
+        if sum(len(a) + 1 for a in cmd) <= 24000 or "-filter_complex" not in cmd:
+            return subprocess.run(cmd, capture_output=True, text=True)
+        idx, script = cmd.index("-filter_complex"), out.with_suffix(".fc")
+        script.write_text(cmd[idx + 1], encoding="utf-8")
+        try:
+            return subprocess.run(cmd[:idx] + ["-/filter_complex", script.as_posix()] + cmd[idx + 2:], capture_output=True, text=True)
+        finally:
+            script.unlink(missing_ok=True)
+
     def mix(self, cues: Sequence[SoundCue], seconds: float, out: Path, loudness: Loudness | None = None) -> Path:
         exe = shutil.which(self.executable)
         if exe is None:
             raise ToolNotFound("ffmpeg was not found on PATH", fix="install ffmpeg and make sure `ffmpeg` runs in a terminal")
-        run = subprocess.run(self.command(exe, cues, seconds, Path(out), self._rate, loudness), capture_output=True, text=True)
+        run = self._run_cmd(self.command(exe, cues, seconds, Path(out), self._rate, loudness), Path(out))
         if run.returncode != 0:
             Path(out).unlink(missing_ok=True)
             raise MediaError("ffmpeg could not mix the sounds: " + run.stderr.strip(), file=str(out), fix="check that every sound file exists and opens")

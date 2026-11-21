@@ -66,3 +66,10 @@
   - Chữ trên ảnh bìa (Text on Thumbnail - tối đa 3-4 từ): [CÂU CHỐT TÒ MÒ]
 - **Đối với bản ngắn (9:16 Shorts / Reels):** `photo-set/cover_9x16.jpg`
   - Khung hình mở đầu bắt mắt, nằm trọn trong vùng an toàn (Vertical Safe Zone)
+
+## 6. CTA và màn hình kết
+
+- **Hành động / lý do:** [Theo blueprint và storyboard; hoặc ghi chủ ý không CTA].
+- **Trong video:** [Chữ, lời đọc nếu có, vị trí sau câu kết, thời lượng thực và nhạc].
+- **Khi đăng:** [Nền tảng, phần tử tương tác, vị trí và thời gian; ghi không áp dụng nếu không dùng]. Chữ trong video không tự trở thành nút có thể nhấp.
+- **Kiểm tra:** [Không che lời kết, ghi công hay phụ đề; xem màn hình cuối trên thiết bị; sau đăng đọc chỉ số phù hợp nếu có].

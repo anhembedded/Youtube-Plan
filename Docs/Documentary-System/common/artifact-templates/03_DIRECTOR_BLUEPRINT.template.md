@@ -55,6 +55,7 @@
 - **Sự chuyển hóa của người xem (Transformation):**
   - *Trước khi xem:* Khán giả nhìn nhận sự kiện như một chiến tích quân sự cơ động trực thăng đơn thuần được ca ngợi trên truyền thông phương Tây.
   - *Sau khi xem:* Khán giả nhận ra sự bế tắc chiến lược không thể cứu vãn và nỗi đau dai dẳng của những người lính trẻ hai bên chiến tuyến.
+- **Hành động sau câu chuyện (CTA):** [Chọn hành động mong muốn hoặc ghi chủ ý không dùng CTA; vị trí, hình thức và lý do phù hợp dư âm phim. Chưa viết lời thoại ở tầng này.]
 - **Đồ thị cảm xúc (Emotional Arc):**
   - Khởi đầu (0 - 15% thời lượng): Tò mò, bất an trước tiếng ồn động cơ trực thăng và sự im lặng rợn người của cánh rừng già.
   - Thâm nhập (15 - 50% thời lượng): Kỳ bí, căng thẳng khi hai lực lượng áp sát vùng lòng chảo không có lối thoát.

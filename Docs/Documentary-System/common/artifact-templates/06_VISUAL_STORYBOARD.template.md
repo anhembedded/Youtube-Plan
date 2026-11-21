@@ -26,6 +26,7 @@
    - `[T6-CONTEMPORARY]`: Cảnh quay hiện trường ngày nay (phải chú thích "Hiện trường ngày nay").
    - `[T7-AI-SYNTH-PROHIBITED]`: CẤM TUYỆT ĐỐI dùng AI tạo ảnh giả dạng ảnh tư liệu lịch sử.
 5. **Vùng an toàn giao diện (Vertical Safe Zone):** Với định dạng 9:16 (Shorts / Reels), mọi điểm tập trung thị giác (Focal Point) và chữ đồ họa phải nằm trong vùng an toàn, cách mép trên 15% và cách mép dưới 20% (tránh vùng hiển thị tiêu đề và nút tương tác của nền tảng).
+6. **Hành động sau câu chuyện:** [Theo lựa chọn của đạo diễn: CTA hoặc chủ ý không CTA; chữ/giọng, vị trí, độ dài dự kiến, âm thanh, vùng an toàn và phần tử tương tác cần thêm khi đăng.]
 
 ---
 

@@ -66,3 +66,12 @@
   - Chữ trên ảnh bìa (Text on Thumbnail - tối đa 3-4 từ): [CÂU CHỐT TÒ MÒ]
 - **Đối với bản ngắn (9:16 Shorts / Reels):** `photo-set/cover_9x16.jpg`
   - Khung hình mở đầu bắt mắt, nằm trọn trong vùng an toàn (Vertical Safe Zone)
+
+## 6. CTA và màn hình kết — bản đề xuất cho bản dài EN
+
+- **Hành động:** Mời người xem đăng ký theo dõi để xem thêm phim tài liệu về Chiến tranh Việt Nam, phù hợp câu giới thiệu kênh trong [Platform Settings](../../../../../Channel/Platform-Settings.md).
+- **Trình tự đề xuất:** Giữ nguyên câu kết và giọng đã tạo; để hình S77 và nhạc kết lắng xuống, nghỉ ngắn, rồi chuyển sang thẻ kết nền than `#0F1216`, chữ ngà và điểm nhấn đồng. Không chèn CTA lên câu chiêm nghiệm.
+- **Chữ trên thẻ:** `Subscribe for more Vietnam War documentaries.` Không yêu cầu tạo lại giọng; thẻ dự kiến 8–12 giây, có thể điều chỉnh sau khi xem bản dựng và kết thúc nhạc tự nhiên.
+- **Mẫu thẻ:** [cta-end-card.svg](cta-end-card.svg) (1920 × 1080, nền than ánh đồng, hạt phim và vết xước nhẹ gợi phim tài liệu chiến tranh cũ; chữ bên trái, khoảng trống bên phải cho phần tử tương tác). SVG có nhịp thay đổi độ mờ hạt; nếu bộ dựng chỉ đọc khung tĩnh, thêm hạt phim chuyển động nhẹ khi xuất video. Chữ và vùng trống không tự nhấp được.
+- **Khi đăng YouTube:** Chừa khoảng trống cho phần tử Subscribe và một video hoặc playlist liên quan nếu có. Phần tử có thể nhấp được thêm trong YouTube Studio, không phải chữ hoặc nút vẽ sẵn trong video. YouTube cho phép end screen trong 5–20 giây cuối ([YouTube Help](https://support.google.com/youtube/answer/6388789)).
+- **Bàn giao dựng:** Đây là phương án nội dung và bố cục, chưa được chèn vào bản dựng đang thực hiện. Kiểm khoảng trống cho ghi công tư liệu, phụ đề, end screen và nghe nhạc kết trên bản thử; không đánh dấu HG-3 trước khi Owner duyệt.

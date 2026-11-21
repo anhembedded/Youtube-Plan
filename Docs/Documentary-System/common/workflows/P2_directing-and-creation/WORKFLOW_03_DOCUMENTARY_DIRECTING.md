@@ -43,7 +43,7 @@ Rule types: every rule below is a MUST, meaning integrity or process that can be
 
 ## PROCEDURE (The 6 Director Modules)
 1. **Module 1: Core Idea and Dramatic Question.** State the Central Proposition; write the Core Dramatic Question that sustains engagement; pinpoint the Cognitive Epiphany (where the revelatory answer lands).
-2. **Module 2: Audience Transformation & Emotional Arc.** Define the viewer's cognitive shift before and after. Plot the curve across runtime:
+2. **Module 2: Audience Transformation & Emotional Arc.** Define the viewer's cognitive shift before and after. Decide the intended viewer action after the story (for example subscribe, continue to a related film, discuss, or deliberately no CTA), its reason, placement and delivery; keep it consistent with the channel and the film's emotional ending. Pass this intent forward without writing narration at this layer. Plot the curve across runtime:
    - *Phase 1 (Opening / Tension)*: Curiosity and unsettled perception.
    - *Phase 2 (Immersion & Discovery)*: Investigation and uncovering reality.
    - *Phase 3 (Conflict & Human Dilemma)*: Tactical deadlock or severe moral/human cost.
@@ -66,6 +66,7 @@ Every test ID must evaluate to PASS:
 - [ ] `[QG3-CRIT-4]` Silence map names where and why silence falls; a faint bed is kept unless true silence is a deliberate, stated choice.
 - [ ] `[QG3-CRIT-5]` Owner formal approval recorded (`PASS 🔴 HG-1`) in the blueprint document.
 - [ ] `[QG3-CRIT-6]` At least two genuinely different options shown for Modules 1, 3 and 4 with the recommended one marked, and the difference from the last two videos stated.
+- [ ] `[QG3-CRIT-7]` The intended post-story viewer action, or the deliberate choice of no CTA, is recorded with its placement and rationale for downstream handoff.
 
 ## DEFAULTS (craft guidance; never an acceptance test)
 - The five phases of the emotional arc in Module 2 are a starting shape, not a requirement.

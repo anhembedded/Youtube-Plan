@@ -4,7 +4,7 @@ from PIL import Image
 
 from tests.fakes.doubles import make_ctx, make_picture
 from vidkit.core import Composition, PillowFrameBlender, Rect, SmoothStep
-from vidkit.fx import ImageLayer, MicroPush, SoftOpen, SourceLineLayer, TextLayer
+from vidkit.fx import ImageLayer, MicroPush, SoftOpen, SourceLineLayer, SourceTag, TextLayer
 from vidkit.qa import RuleLinter, SourceLineRule, StillnessRule, TextOverlapRule, TransitionFloorRule, UnknownLayerRule
 from vidkit.scene import Crossfade, FnLayer, Join, LayeredScene, SequentialScene, Slot
 
@@ -67,6 +67,11 @@ class TestSourceLine(unittest.TestCase):
         b = scene([SourceLineLayer("The Met", (0.0, 3.0))], Composition(270, 480, 10, 3.0), "B")
         seq = SequentialScene("Q", Composition(270, 480, 10, 6.0), [a, b], [Slot(0, 30), Slot(30, 30)], [Join(0)], None)
         self.assertEqual(len(SourceLineRule().check(seq)), 1)
+
+    def test_a_source_tag_covering_the_picture_satisfies_the_rule(self):
+        """VK-16, VK-70: an FX-19 source tag card covering the picture satisfies the source requirement."""
+        s = scene([image((0.0, 3.0)), SourceTag("photo", "NHHC", (0.0, 3.0))], Composition(270, 480, 10, 3.0))
+        self.assertEqual(SourceLineRule().check(s), [])
 
 
 class TestOverlap(unittest.TestCase):

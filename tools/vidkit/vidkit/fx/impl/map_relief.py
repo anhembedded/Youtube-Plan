@@ -57,19 +57,13 @@ def _land_polygons(map_source: MapSource, window: tuple[float, float, float, flo
 
 
 def _hatch_land(sea: Image.Image, polys: list, mw: int, mh: int, k: float, rw: int) -> None:
-    coast_glow, land_mask, land_layer = Image.new("RGBA", (mw, mh), (0, 0, 0, 0)), Image.new("L", (mw, mh), 0), Image.new("RGBA", (mw, mh), (0, 0, 0, 0))
-    cgd, lmd, lld = ImageDraw.Draw(coast_glow), ImageDraw.Draw(land_mask), ImageDraw.Draw(land_layer)
+    coast_glow, land_layer = Image.new("RGBA", (mw, mh), (0, 0, 0, 0)), Image.new("RGBA", (mw, mh), (0, 0, 0, 0))
+    cgd, lld = ImageDraw.Draw(coast_glow), ImageDraw.Draw(land_layer)
     for pts in polys:
         cgd.polygon(pts, outline=(196, 154, 70, 78), width=max(3, round(6 * k)))
-        lmd.polygon(pts, fill=255)
         lld.polygon(pts, fill=(34, 39, 46, 255))
     sea.alpha_composite(coast_glow.filter(ImageFilter.GaussianBlur(radius=max(2, round(5 * k)))))
     sea.alpha_composite(land_layer)
-    hatch = Image.new("RGBA", (mw, mh), (0, 0, 0, 0))
-    hd = ImageDraw.Draw(hatch)
-    for off in range(-mh, mw + mh, max(6, round(9 * k))):
-        hd.line((off, 0, off - mh, mh), fill=(196, 154, 70, 14), width=1)
-    sea.paste(hatch, (0, 0), mask=land_mask)
     sd = ImageDraw.Draw(sea)
     for pts in polys:
         sd.line(pts + [pts[0]], fill=(218, 174, 88, 225), width=rw)
