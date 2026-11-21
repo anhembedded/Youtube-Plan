@@ -40,6 +40,7 @@ Rule types: every rule below is a MUST, meaning integrity or process that can be
    - `T7-AI-SYNTH-PROHIBITED`: STRICTLY FORBIDDEN to use AI-generated photorealistic fake archival photos.
 5. **[RULE-06-AUDIO-STANDARD]** BROADCAST LOUDNESS STANDARD. Master sound to Integrated −14 LUFS (±1.0) with True Peak ≤ −1.0 dBFS to prevent clipping on mobile devices.
 7. **[RULE-06-NOVELTY]** DIFFER FROM THE LAST TWO VIDEOS in at least one named visual or sound choice (opening image idea, motif, transition style), unless the Owner says to keep it.
+8. **[RULE-06-PREVIEW-BEFORE-GATE]** FRAMES BEFORE REVIEW. Render one preview frame for every shot (`preview/Sxx_preview.jpg`) and build the review page from them before `QG-6` closes. A shot that needs something that does not exist yet gets the nearest honest frame and an open item; no shot is left as an empty box.
 6. **[RULE-06-GATE-SEQUENCE]** STRICT SEQUENCE: Complete `QG-6`, then pass `QG-7` (Independent Review), then submit for Owner's 🔴 `HG-2`. Never begin editing without signed `HG-2`.
 
 ## PROCEDURE
@@ -75,6 +76,7 @@ Every test ID must evaluate to PASS:
 - [ ] `[QG6-CRIT-3]` Any hold longer than 4.0 seconds has a stated purpose (camera move, light change, or a deliberate reading hold).
 - [ ] `[QG6-CRIT-4]` Sound design specifies 4 distinct acoustic layers and targets −14 LUFS mastering.
 - [ ] `[QG6-CRIT-5]` Strategic silences are specified and placed per Blueprint Module 5; a silence without a room tone is marked deliberate.
+- [ ] `[QG6-CRIT-7]` Every shot has a rendered preview frame and the review page shows it; each frame was checked for first look, phone-size legibility, overlap with edges, and match to the shot row.
 - [ ] `[QG6-CRIT-6]` Two genuinely different treatments shown for the opening and the climax shots with the recommended one marked, and the difference from the last two videos stated.
 
 ## DEFAULTS (craft guidance; never an acceptance test)
