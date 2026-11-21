@@ -7,7 +7,7 @@
     "still_seconds": 7.5,
     "luma_floor": 18.0,
     "source_line": true,
-    "text_overlap": true
+    "text_overlap": false
   },
   "subtitles": {
     "size": 34,
@@ -71,7 +71,7 @@
     "true_peak_db": -1.5
   },
   "bed_below_db": [
-    5.0,
+    2.0,
     26.0
   ],
   "bed_default_db": 18.0,
@@ -151,7 +151,7 @@
     "card_style": "label",
     "map_style": "dark",
     "corner_radius": 0,
-    "panel_opacity": 1.0,
+    "panel_opacity": 0.0,
     "pulse": false,
     "caps_tracking": 0.12,
     "source_testimony": [

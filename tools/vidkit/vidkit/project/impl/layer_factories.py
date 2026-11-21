@@ -5,7 +5,7 @@ import dataclasses
 from typing import Any
 
 from vidkit.core import DictRegistry, MapSource, Registry, Theme, VidkitError
-from vidkit.fx import (ArtilleryFlash, CardPainter, DarkMapStyle, DetailGrid, DocumentHighlight, FootageLayer, GridCell, HighlightMark, Timeline, ImageLayer, InfoCard, LabelCardPainter, LabelCardStyle, Loupe, MapJourney, MapPlate, MapStyle, MicroPush, PanelCardPainter, PanelCardStyle, PanTiltReveal, PaperMapStyle, QuestionCard, RidgeSnapper, RulerTimeline, ScaleBracket, SplitCompare, Spotlight, Track, TrackAnimation, TwoLayerCard)
+from vidkit.fx import (ArtilleryFlash, BareCardPainter, CardPainter, DarkMapStyle, DetailGrid, DocumentHighlight, FootageLayer, GridCell, HighlightMark, Timeline, ImageLayer, InfoCard, LabelCardPainter, LabelCardStyle, Loupe, MapJourney, MapPlate, MapStyle, MicroPush, PanelCardPainter, PanelCardStyle, PanTiltReveal, PaperMapStyle, QuestionCard, RidgeSnapper, RulerTimeline, ScaleBracket, SplitCompare, Spotlight, Track, TrackAnimation, TwoLayerCard)
 from vidkit.scene import Layer
 
 from ..contracts.video_builder import LayerFactory

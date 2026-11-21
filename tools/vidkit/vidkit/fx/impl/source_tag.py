@@ -163,8 +163,9 @@ class SourceTag(Overlay):
         fill_col = self._style.fill(ctx.theme)
         out_col = self._style.outline(ctx.theme)
         sbox = (x0 - px0, y0 - py0, x1 - px0, y1 - py0)
-        d.rounded_rectangle(sbox, radius=round(ctx.theme.corner_radius * k), fill=fill_col + (round(255 * amount * ctx.theme.panel_opacity),),
-                            outline=out_col + (round(220 * amount),), width=rule_w)
+        if ctx.theme.panel_opacity > 0.0:
+            d.rounded_rectangle(sbox, radius=round(ctx.theme.corner_radius * k), fill=fill_col + (round(255 * amount * ctx.theme.panel_opacity),),
+                                outline=out_col + (round(220 * amount),), width=rule_w)
 
         pill_box = (x0 + pad_h - px0, y0 + pad_v - py0, x0 + pad_h + pill_w - px0, y0 + pad_v + pill_h - py0)
         d.rounded_rectangle(pill_box, radius=max(2, round(4 * k)), fill=self._category_colour(ctx.theme) + (round(255 * amount),))
@@ -175,9 +176,11 @@ class SourceTag(Overlay):
             country_col = self._style.accent(ctx.theme)
             draw_spaced(d, (cx, cy), self._country.upper(), country_font, country_col + (round(255 * amount),), ctx.theme.caps_tracking)
 
-        cur_y, text_col = y0 + pad_v + pill_h + gap_v - py0, self._style.ink(ctx.theme)
+        cur_y = y0 + pad_v + pill_h + gap_v - py0
+        text_col = self._style.ink(ctx.theme) if ctx.theme.panel_opacity > 0.0 else ctx.theme.text
+        stroke_kwargs = {} if ctx.theme.panel_opacity > 0.0 else {"stroke_width": max(1, round(2 * k)), "stroke_fill": ctx.theme.stroke + (round(255 * amount),)}
         for line in lines:
-            d.text((x0 + pad_h - px0, cur_y), line, font=detail_font, fill=text_col + (round(255 * amount),), anchor="lt")
+            d.text((x0 + pad_h - px0, cur_y), line, font=detail_font, fill=text_col + (round(255 * amount),), anchor="lt", **stroke_kwargs)
             cur_y += line_h
         return ImagePatch(card_layer, (px0, py0), False, None, frame_size)
 

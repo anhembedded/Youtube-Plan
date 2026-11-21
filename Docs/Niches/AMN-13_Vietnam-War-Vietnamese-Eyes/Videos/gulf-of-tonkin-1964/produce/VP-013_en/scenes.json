@@ -339,7 +339,7 @@
       "music": [
         {
           "id": "BGM-08",
-          "below_db": 8.0,
+          "below_db": 3.5,
           "from": 0.0,
           "until": "end",
           "fade": [
@@ -528,7 +528,8 @@
               "at": 3.0
             }
           ],
-          "opacity": 0.88
+          "opacity": 0.88,
+          "panel": false
         },
         {
           "fx": "FX-19",
@@ -564,7 +565,7 @@
       "music": [
         {
           "id": "BGM-08",
-          "below_db": 8.0,
+          "below_db": 3.5,
           "from": 0.0,
           "until": "end",
           "fade": [
@@ -739,15 +740,15 @@
           "keys": [
             {
               "t": 0.0,
-              "x": 700,
-              "y": 330,
-              "w": 760
+              "x": 380,
+              "y": 480,
+              "w": 750
             },
             {
               "t": 10.168,
-              "x": 680,
-              "y": 340,
-              "w": 640
+              "x": 650,
+              "y": 320,
+              "w": 600
             }
           ]
         },
@@ -772,7 +773,7 @@
       "music": [
         {
           "id": "BGM-08",
-          "below_db": 8.0,
+          "below_db": 3.5,
           "from": 0.0,
           "until": "end",
           "fade": [
@@ -852,7 +853,8 @@
             8.424
           ],
           "y": 0.4,
-          "size": 46
+          "size": 46,
+          "panel": false
         },
         {
           "fx": "FX-07",
@@ -867,7 +869,8 @@
             8.424
           ],
           "y": 0.58,
-          "size": 46
+          "size": 46,
+          "panel": false
         },
         {
           "fx": "FX-19",
@@ -938,7 +941,8 @@
           ],
           "y": 0.7,
           "size": 40,
-          "opacity": 0.88
+          "opacity": 0.88,
+          "panel": false
         },
         {
           "fx": "FX-19",
@@ -1008,7 +1012,7 @@
       "music": [
         {
           "id": "BGM-08",
-          "below_db": 8.0,
+          "below_db": 3.5,
           "from": 0.0,
           "until": 22.0,
           "fade": [
@@ -1454,7 +1458,7 @@
       "music": [
         {
           "id": "BGM-09",
-          "below_db": 8.0,
+          "below_db": 3.5,
           "from": 0.0,
           "until": "end",
           "fade": [
@@ -1612,7 +1616,8 @@
             5.416
           ],
           "y": 0.27,
-          "size": 38
+          "size": 38,
+          "panel": false
         },
         {
           "fx": "FX-02",
@@ -1637,7 +1642,8 @@
             11.914
           ],
           "y": 0.3,
-          "size": 40
+          "size": 40,
+          "panel": false
         },
         {
           "fx": "FX-07",
@@ -1652,7 +1658,8 @@
             11.914
           ],
           "y": 0.46,
-          "size": 40
+          "size": 40,
+          "panel": false
         },
         {
           "fx": "FX-19",
@@ -1699,10 +1706,20 @@
             {
               "label": "Boat 339 drifting",
               "points": [
-                [106.6, 19.85],
-                [106.85, 19.75]
+                [
+                  106.6,
+                  19.85
+                ],
+                [
+                  106.85,
+                  19.75
+                ]
               ],
-              "colour": [215, 80, 70],
+              "colour": [
+                215,
+                80,
+                70
+              ],
               "width": 8
             }
           ],
@@ -1737,7 +1754,8 @@
             16.247
           ],
           "y": 0.32,
-          "size": 42
+          "size": 42,
+          "panel": false
         },
         {
           "fx": "FX-19",
@@ -1790,7 +1808,7 @@
       "music": [
         {
           "id": "BGM-09",
-          "below_db": 8.0,
+          "below_db": 3.5,
           "from": 0.0,
           "until": 14.5,
           "fade": [
@@ -1901,7 +1919,8 @@
             4.391
           ],
           "y": 0.24,
-          "size": 38
+          "size": 38,
+          "panel": false
         },
         {
           "fx": "FX-02",
@@ -1966,7 +1985,8 @@
           "y": 0.6,
           "size": 38,
           "column": "right",
-          "opacity": 0.88
+          "opacity": 0.88,
+          "panel": false
         },
         {
           "fx": "FX-07",
@@ -1983,7 +2003,8 @@
           "y": 0.74,
           "size": 34,
           "column": "right",
-          "opacity": 0.88
+          "opacity": 0.88,
+          "panel": false
         },
         {
           "fx": "FX-19",
@@ -2036,7 +2057,7 @@
       "music": [
         {
           "id": "BGM-09",
-          "below_db": 8.0,
+          "below_db": 3.5,
           "from": 0.0,
           "until": "end",
           "fade": [
@@ -2213,7 +2234,8 @@
           "y": 0.26,
           "size": 34,
           "column": "right",
-          "opacity": 0.86
+          "opacity": 0.86,
+          "panel": false
         },
         {
           "fx": "FX-07",
@@ -2230,7 +2252,8 @@
           "y": 0.36,
           "size": 34,
           "column": "right",
-          "opacity": 0.86
+          "opacity": 0.86,
+          "panel": false
         },
         {
           "fx": "FX-07",
@@ -2247,7 +2270,8 @@
           "y": 0.46,
           "size": 34,
           "column": "right",
-          "opacity": 0.86
+          "opacity": 0.86,
+          "panel": false
         },
         {
           "fx": "FX-19",
@@ -2400,7 +2424,7 @@
       "music": [
         {
           "id": "BGM-09",
-          "below_db": 8.0,
+          "below_db": 3.5,
           "from": 0.0,
           "until": "end",
           "fade": [
@@ -2574,7 +2598,8 @@
           "y": 0.72,
           "size": 40,
           "column": "left",
-          "opacity": 0.88
+          "opacity": 0.88,
+          "panel": false
         },
         {
           "fx": "FX-19",
@@ -2615,7 +2640,8 @@
           ],
           "y": 0.36,
           "size": 50,
-          "column": "left"
+          "column": "left",
+          "panel": false
         },
         {
           "fx": "FX-07",
@@ -2631,7 +2657,8 @@
           ],
           "y": 0.52,
           "size": 50,
-          "column": "right"
+          "column": "right",
+          "panel": false
         },
         {
           "fx": "FX-07",
@@ -2646,7 +2673,8 @@
             20.497
           ],
           "y": 0.66,
-          "size": 44
+          "size": 44,
+          "panel": false
         },
         {
           "fx": "FX-19",
@@ -2740,7 +2768,7 @@
       "music": [
         {
           "id": "BGM-09",
-          "below_db": 8.0,
+          "below_db": 3.5,
           "from": 0.0,
           "until": 22.0,
           "fade": [
@@ -2907,7 +2935,7 @@
       "music": [
         {
           "id": "BGM-10",
-          "below_db": 8.0,
+          "below_db": 3.5,
           "from": 0.0,
           "until": "end",
           "fade": [
@@ -3147,7 +3175,8 @@
           "column": "right",
           "y": 0.36,
           "size": 36,
-          "opacity": 0.88
+          "opacity": 0.88,
+          "panel": false
         },
         {
           "fx": "FX-07",
@@ -3168,7 +3197,8 @@
           "column": "right",
           "y": 0.62,
           "size": 36,
-          "opacity": 0.88
+          "opacity": 0.88,
+          "panel": false
         },
         {
           "fx": "FX-19",
@@ -3222,7 +3252,7 @@
       "music": [
         {
           "id": "BGM-10",
-          "below_db": 8.0,
+          "below_db": 3.5,
           "from": 0.0,
           "until": "end",
           "fade": [
@@ -3351,7 +3381,8 @@
           "column": "left",
           "y": 0.72,
           "size": 36,
-          "opacity": 0.88
+          "opacity": 0.88,
+          "panel": false
         },
         {
           "fx": "FX-19",
@@ -3410,7 +3441,8 @@
           "column": "left",
           "y": 0.72,
           "size": 36,
-          "opacity": 0.88
+          "opacity": 0.88,
+          "panel": false
         },
         {
           "fx": "FX-19",
@@ -3479,7 +3511,8 @@
           "y": 0.74,
           "size": 38,
           "column": "left",
-          "opacity": 0.88
+          "opacity": 0.88,
+          "panel": false
         },
         {
           "fx": "FX-19",
@@ -3549,7 +3582,7 @@
       "music": [
         {
           "id": "BGM-10",
-          "below_db": 8.0,
+          "below_db": 3.5,
           "from": 0.0,
           "until": "end",
           "fade": [
@@ -3749,7 +3782,8 @@
           "y": 0.36,
           "size": 110,
           "column": "right",
-          "opacity": 0.88
+          "opacity": 0.88,
+          "panel": false
         },
         {
           "fx": "FX-07",
@@ -3766,7 +3800,8 @@
           "y": 0.62,
           "size": 34,
           "column": "right",
-          "opacity": 0.88
+          "opacity": 0.88,
+          "panel": false
         },
         {
           "fx": "FX-19",
@@ -3823,7 +3858,8 @@
           ],
           "y": 0.72,
           "size": 42,
-          "opacity": 0.88
+          "opacity": 0.88,
+          "panel": false
         },
         {
           "fx": "FX-19",
@@ -3841,7 +3877,7 @@
       "music": [
         {
           "id": "BGM-10",
-          "below_db": 8.0,
+          "below_db": 3.5,
           "from": 0.0,
           "until": "end",
           "fade": [
@@ -4053,7 +4089,8 @@
               "at": 8.549
             }
           ],
-          "opacity": 0.9
+          "opacity": 0.9,
+          "panel": false
         },
         {
           "fx": "FX-07",
@@ -4069,7 +4106,8 @@
           ],
           "y": 0.72,
           "size": 32,
-          "opacity": 0.88
+          "opacity": 0.88,
+          "panel": false
         },
         {
           "fx": "FX-01",
@@ -4099,7 +4137,8 @@
           ],
           "y": 0.7,
           "size": 44,
-          "opacity": 0.88
+          "opacity": 0.88,
+          "panel": false
         },
         {
           "fx": "FX-19",
@@ -4146,7 +4185,7 @@
       "music": [
         {
           "id": "BGM-10",
-          "below_db": 8.0,
+          "below_db": 3.5,
           "from": 0.0,
           "until": "end",
           "fade": [
@@ -4337,7 +4376,7 @@
       "music": [
         {
           "id": "BGM-10",
-          "below_db": 8.0,
+          "below_db": 3.5,
           "from": 0.0,
           "until": "end",
           "fade": [
@@ -4515,7 +4554,7 @@
       "music": [
         {
           "id": "BGM-10",
-          "below_db": 8.0,
+          "below_db": 3.5,
           "from": 0.0,
           "until": "end",
           "fade": [
@@ -4743,7 +4782,8 @@
             12.689
           ],
           "y": 0.46,
-          "size": 48
+          "size": 48,
+          "panel": false
         },
         {
           "fx": "FX-02",
@@ -4799,7 +4839,7 @@
       "music": [
         {
           "id": "BGM-10",
-          "below_db": 8.0,
+          "below_db": 3.5,
           "from": 0.0,
           "until": "end",
           "fade": [
@@ -5026,7 +5066,9 @@
             19.335,
             24.789
           ],
-          "lines": ["Reached Washington mid-afternoon, Aug 4"],
+          "lines": [
+            "Reached Washington mid-afternoon, Aug 4"
+          ],
           "size": 44,
           "panel": false,
           "column": "left",
@@ -5089,7 +5131,7 @@
       "music": [
         {
           "id": "BGM-10",
-          "below_db": 8.0,
+          "below_db": 3.5,
           "from": 0.0,
           "until": 22.0,
           "fade": [
@@ -5236,7 +5278,8 @@
             }
           ],
           "column": "right",
-          "opacity": 0.88
+          "opacity": 0.88,
+          "panel": false
         },
         {
           "fx": "FX-19",
@@ -5295,7 +5338,8 @@
             28.616
           ],
           "y": 0.62,
-          "size": 46
+          "size": 46,
+          "panel": false
         },
         {
           "fx": "FX-19",
@@ -5313,7 +5357,7 @@
       "music": [
         {
           "id": "BGM-10",
-          "below_db": 8.0,
+          "below_db": 3.5,
           "from": 0.0,
           "until": "end",
           "fade": [
@@ -5435,7 +5479,8 @@
             15.609
           ],
           "y": 0.36,
-          "size": 44
+          "size": 44,
+          "panel": false
         },
         {
           "fx": "FX-19",
@@ -5498,7 +5543,7 @@
       "music": [
         {
           "id": "BGM-09",
-          "below_db": 8.0,
+          "below_db": 3.5,
           "from": 0.0,
           "until": "end",
           "fade": [
@@ -5723,7 +5768,8 @@
             23.565
           ],
           "y": 0.48,
-          "size": 48
+          "size": 48,
+          "panel": false
         },
         {
           "fx": "FX-19",
@@ -5758,7 +5804,7 @@
       "music": [
         {
           "id": "BGM-09",
-          "below_db": 8.0,
+          "below_db": 3.5,
           "from": 0.0,
           "until": "end",
           "fade": [
@@ -5910,7 +5956,8 @@
           ],
           "y": 0.62,
           "size": 42,
-          "opacity": 0.88
+          "opacity": 0.88,
+          "panel": false
         },
         {
           "fx": "FX-07",
@@ -5926,7 +5973,8 @@
           ],
           "y": 0.76,
           "size": 34,
-          "opacity": 0.88
+          "opacity": 0.88,
+          "panel": false
         },
         {
           "fx": "FX-19",
@@ -5966,7 +6014,8 @@
           ],
           "y": 0.38,
           "size": 50,
-          "column": "left"
+          "column": "left",
+          "panel": false
         },
         {
           "fx": "FX-07",
@@ -5982,7 +6031,8 @@
           ],
           "y": 0.55,
           "size": 50,
-          "column": "right"
+          "column": "right",
+          "panel": false
         },
         {
           "fx": "FX-07",
@@ -5997,7 +6047,8 @@
             16.179
           ],
           "y": 0.7,
-          "size": 44
+          "size": 44,
+          "panel": false
         },
         {
           "fx": "FX-19",
@@ -6032,7 +6083,7 @@
       "music": [
         {
           "id": "BGM-09",
-          "below_db": 8.0,
+          "below_db": 3.5,
           "from": 0.0,
           "until": "end",
           "fade": [
@@ -6202,7 +6253,8 @@
             14.374
           ],
           "y": 0.25,
-          "size": 50
+          "size": 50,
+          "panel": false
         },
         {
           "fx": "FX-02",
@@ -6271,7 +6323,7 @@
       "music": [
         {
           "id": "BGM-10",
-          "below_db": 8.0,
+          "below_db": 3.5,
           "from": 0.0,
           "until": "end",
           "fade": [
@@ -6369,7 +6421,8 @@
             5.558
           ],
           "y": 0.42,
-          "size": 64
+          "size": 64,
+          "panel": false
         },
         {
           "fx": "FX-07",
@@ -6384,7 +6437,8 @@
             5.558
           ],
           "y": 0.6,
-          "size": 44
+          "size": 44,
+          "panel": false
         },
         {
           "fx": "FX-19",
@@ -6431,7 +6485,7 @@
       "music": [
         {
           "id": "BGM-10",
-          "below_db": 8.0,
+          "below_db": 3.5,
           "from": 0.0,
           "until": "end",
           "fade": [
@@ -6553,7 +6607,8 @@
           ],
           "y": 0.72,
           "size": 40,
-          "opacity": 0.88
+          "opacity": 0.88,
+          "panel": false
         },
         {
           "fx": "FX-19",
@@ -6616,7 +6671,8 @@
             11.798
           ],
           "y": 0.5,
-          "size": 56
+          "size": 56,
+          "panel": false
         },
         {
           "fx": "FX-01",
@@ -6669,7 +6725,8 @@
           ],
           "y": 0.64,
           "size": 40,
-          "opacity": 0.88
+          "opacity": 0.88,
+          "panel": false
         },
         {
           "fx": "FX-07",
@@ -6685,7 +6742,8 @@
           ],
           "y": 0.77,
           "size": 32,
-          "opacity": 0.88
+          "opacity": 0.88,
+          "panel": false
         },
         {
           "fx": "FX-19",
@@ -6702,7 +6760,7 @@
       "music": [
         {
           "id": "BGM-11",
-          "below_db": 8.0,
+          "below_db": 3.5,
           "from": 0.0,
           "until": "end",
           "fade": [
@@ -6820,7 +6878,8 @@
           ],
           "y": 0.38,
           "size": 48,
-          "column": "left"
+          "column": "left",
+          "panel": false
         },
         {
           "fx": "FX-07",
@@ -6836,7 +6895,8 @@
           ],
           "y": 0.58,
           "size": 48,
-          "column": "right"
+          "column": "right",
+          "panel": false
         },
         {
           "fx": "FX-19",
@@ -6977,7 +7037,7 @@
       "music": [
         {
           "id": "BGM-11",
-          "below_db": 8.0,
+          "below_db": 3.5,
           "from": 0.0,
           "until": "end",
           "fade": [
@@ -7126,7 +7186,7 @@
       "music": [
         {
           "id": "BGM-11",
-          "below_db": 8.0,
+          "below_db": 3.5,
           "from": 0.0,
           "until": "end",
           "fade": [

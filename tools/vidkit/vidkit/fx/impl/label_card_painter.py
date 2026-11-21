@@ -116,22 +116,27 @@ class LabelCardPainter(CardPainter):
         d = ImageDraw.Draw(card_layer)
         radius = round(ctx.theme.corner_radius * k)
         sbox = (x0 - px0, y0 - py0, x1 - px0, y1 - py0)
-        d.rounded_rectangle(sbox, radius=radius, fill=ctx.theme.paper + (alpha,), outline=ctx.theme.rule + (round(220 * amount),), width=rule_w)
-        d.rectangle((x0 - px0, y0 - py0, x0 + stripe_w - px0, y1 - py0), fill=ctx.theme.accent + (round(255 * amount),))
+        if ctx.theme.panel_opacity > 0.0:
+            d.rounded_rectangle(sbox, radius=radius, fill=ctx.theme.paper + (alpha,), outline=ctx.theme.rule + (round(220 * amount),), width=rule_w)
+            d.rectangle((x0 - px0, y0 - py0, x0 + stripe_w - px0, y1 - py0), fill=ctx.theme.accent + (round(255 * amount),))
         cur_y = top - py0
         tx = x0 + stripe_w + pad_h - px0
+        stroke_kw = {} if ctx.theme.panel_opacity > 0.0 else {"stroke_width": max(1, round(2 * k)), "stroke_fill": ctx.theme.stroke + (round(255 * amount),)}
+        base_ink = ctx.theme.text if ctx.theme.panel_opacity == 0.0 else ctx.theme.ink
         for role, text, font, row_h, _, opacity, runs in rows:
             if role == "rule":
-                ry = round(cur_y + row_h / 2)
-                d.line((tx, ry, x1 - pad_h - px0, ry), fill=ctx.theme.rule + (round(180 * amount),), width=rule_w)
+                if ctx.theme.panel_opacity > 0.0:
+                    ry = round(cur_y + row_h / 2)
+                    d.line((tx, ry, x1 - pad_h - px0, ry), fill=ctx.theme.rule + (round(180 * amount),), width=rule_w)
             elif role == "accent":
-                self._draw_spaced(d, (tx, cur_y), text, font, self._dim(ctx.theme.accent_deep, ctx, opacity) + (round(255 * amount),), ctx.theme.caps_tracking)
+                accent_col = ctx.theme.accent if ctx.theme.panel_opacity == 0.0 else ctx.theme.accent_deep
+                self._draw_spaced(d, (tx, cur_y), text, font, self._dim(accent_col, ctx, opacity) + (round(255 * amount),), ctx.theme.caps_tracking)
             elif runs:
                 for s, e, hot in runs:
-                    colour = ctx.theme.accent_deep if hot else self._dim(ctx.theme.ink, ctx, opacity)
-                    d.text((tx + font.getlength(text[:s]), cur_y), text[s:e], font=font, fill=colour + (round(255 * amount),), anchor="lt")
+                    colour = (ctx.theme.accent if ctx.theme.panel_opacity == 0.0 else ctx.theme.accent_deep) if hot else self._dim(base_ink, ctx, opacity)
+                    d.text((tx + font.getlength(text[:s]), cur_y), text[s:e], font=font, fill=colour + (round(255 * amount),), anchor="lt", **stroke_kw)
             else:
-                d.text((tx, cur_y), text, font=font, fill=self._dim(ctx.theme.ink, ctx, opacity) + (round(255 * amount),), anchor="lt")
+                d.text((tx, cur_y), text, font=font, fill=self._dim(base_ink, ctx, opacity) + (round(255 * amount),), anchor="lt", **stroke_kw)
             cur_y += row_h
         return ImagePatch(card_layer, (px0, py0), False, None, frame_size)
 
