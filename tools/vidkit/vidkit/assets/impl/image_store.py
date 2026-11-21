@@ -36,4 +36,4 @@ class ImageStore(ImageSource):
             raise AssetError(f"cannot read the image: {e}", file=str(path), fix="use a PNG or JPEG that opens in an image viewer") from e
         w, h = img.size
         corners = [img.getpixel(p)[:3] for p in ((0, 0), (w - 1, 0), (0, h - 1), (w - 1, h - 1))]
-        return Picture(img, tuple(round(sum(c[i] for c in corners) / 4) for i in range(3)))
+        return Picture(img, tuple(round(sum(c[i] for c in corners) / 4) for i in range(3)), path=str(path.name))

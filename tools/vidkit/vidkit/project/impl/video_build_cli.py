@@ -9,7 +9,10 @@ from vidkit.assets import CachedNaturalEarthSource, FileFontSource, ImageStore
 from vidkit.audio import MarkdownScriptVoiceReader, SrtReader, SrtWriter, WordSceneAligner
 from vidkit.core import Ctx, FocusCropPlanner, PaddedLanczosSampler, PillowCanvasFactory, PillowFrameBlender, PillowTextRenderer, PlannedCameraFactory, SmoothStep, VidkitError
 from vidkit.media import EncodeProfile, FfmpegEncoder, FfmpegFootageSource, FfmpegInfoProbe, FfmpegLevelMeter, FfmpegSoundMixer, FfprobeProbe, FallbackProbe
-from vidkit.qa import ProbeFactsChecker, RuleLinter, SourceLineRule, StillnessRule, TextOverlapRule, TransitionFloorRule, UnknownLayerRule
+from vidkit.qa import (
+    AiDisclosureRule, AspectRatioRule, MapContentRule, ProbeFactsChecker, RuleLinter,
+    SourceLineRule, StillnessRule, TextOverlapRule, TransitionFloorRule, UnknownLayerRule
+)
 from vidkit.render import MonotonicStopwatch
 from vidkit.scene import CumulativeBoundary
 
@@ -68,12 +71,17 @@ def lint_rules(pack, ctx) -> tuple:
     lint, rules = pack.lint, []
     if lint.source_line:
         rules.append(SourceLineRule())
+        rules.append(AiDisclosureRule())
     if lint.still_seconds is not None:
         rules.append(StillnessRule(lint.still_seconds))
     if lint.text_overlap:
         rules.append(TextOverlapRule(ctx))
     if lint.luma_floor is not None:
         rules.append(TransitionFloorRule(lint.luma_floor))
+    if getattr(lint, "aspect_ratio", False):
+        rules.append(AspectRatioRule())
+    if getattr(lint, "map_content", True):
+        rules.append(MapContentRule())
     return tuple(rules) + (UnknownLayerRule(),)
 
 

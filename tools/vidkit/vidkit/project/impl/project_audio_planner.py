@@ -31,8 +31,16 @@ class ProjectAudioPlanner(AudioPlanner):
         cues = [SoundCue(project.voice, 0.0, 0.0), *self._bed(project, spec, voice_db, file)]
         for s in spec.scenes:
             with guarded(file, s.name):
+                fx_list = [getattr(l, "fx", "") for l in s.layers]
+                sfx_ids = {sfx.id for sfx in s.sfx}
+                if "FX-25" in fx_list and not any(sid in sfx_ids for sid in ("SFX-12", "SFX-13", "SFX-02", "SFX-19")):
+                    raise VidkitError("scene has FX-25 artillery flash without synchronized artillery SFX cue (LINT-SFX-SYNC)",
+                                      file=file, scene=s.name, fix="add an SFX-12, SFX-13 or SFX-19 cue to `sfx`")
+                if "FX-27" in fx_list and "SFX-16" not in sfx_ids:
+                    raise VidkitError("scene has FX-27 sonar rings without synchronized sonar SFX cue (LINT-SFX-SYNC)",
+                                      file=file, scene=s.name, fix="add an SFX-16 cue to `sfx`")
                 cues.extend(self._scene_music(project, spec, s, spans[s.name], resolver, voice_db, file, s is spec.scenes[-1]))
-                cues.extend(self._sfx_cue(project, levels, s, sfx, spans[s.name], resolver, voice_db, file) for sfx in s.sfx)
+                cues.extend(self._sfx_cue(project, levels, s, sfx, spans[s.name], resolver, voice_db, file, spec) for sfx in s.sfx)
         return tuple(cues)
 
     def plan_loudness(self, spec: SceneFileSpec) -> Loudness | None:
@@ -55,7 +63,8 @@ class ProjectAudioPlanner(AudioPlanner):
         return [planner.cue(project.music, voice_db, self._mean(project.music, None, file), below)]
 
     def _sfx_cue(self, project: VideoProject, levels: dict, scene: SceneSpec, sfx: SfxSpec,
-                 span: SceneSpan, resolver: MomentResolver, voice_db: float, file: str) -> SoundCue:
+                 span: SceneSpan, resolver: MomentResolver, voice_db: float, file: str,
+                 spec: SceneFileSpec | None = None) -> SoundCue:
         if sfx.id not in levels:
             raise VidkitError(f"sound effect {sfx.id} has no entry in sound_levels", file=file, scene=scene.name,
                               fix=f"add {sfx.id} to `sound_levels` in the scene file")
@@ -65,6 +74,15 @@ class ProjectAudioPlanner(AudioPlanner):
             raise VidkitError(f"sound file {sfx.id} not found", scene=scene.name, file=str(project.sounds),
                               fix="point `sounds` at the folder of the SFX files")
         offset, mean = (lvl.offset_db, lvl.file_mean_db or self._mean(files[0], scene.name, file))
+        target_db = voice_db + offset - mean + self._pack.sfx_gain_db
+        if project.music is not None and spec is not None:
+            below = spec.music_below_db if spec.music_below_db is not None else self._pack.bed_default_db
+            bed_db = voice_db - below
+            if target_db < bed_db - 18.0:
+                raise VidkitError(
+                    f"sound effect {sfx.id} ({target_db:.1f} dB) is {bed_db - target_db:.1f} dB below music bed ({bed_db:.1f} dB), outside 18 dB audible limit (LINT-SFX-LEVEL)",
+                    file=file, scene=scene.name, fix="raise offset in sound_levels or pack sfx_gain_db"
+                )
         at = span.start + resolver.at(scene.name, sfx.at)
         if at < 0:
             raise VidkitError(f"sound {sfx.id} would start before the video", file=file, scene=scene.name, second=at, fix="move its `at` later")
@@ -72,7 +90,7 @@ class ProjectAudioPlanner(AudioPlanner):
         if seconds is not None and seconds <= 0:
             raise VidkitError(f"sound {sfx.id} would play for {seconds:g} s", file=file, scene=scene.name, fix="make `until` later than `at`, or `seconds` above 0")
         try:
-            return SoundCue(files[0], at, voice_db + offset - mean + self._pack.sfx_gain_db, sfx.loop, seconds=seconds, fade_in=sfx.fade[0], fade_out=sfx.fade[1])
+            return SoundCue(files[0], at, target_db, sfx.loop, seconds=seconds, fade_in=sfx.fade[0], fade_out=sfx.fade[1])
         except ValueError as e:
             raise VidkitError(f"sound {sfx.id}: {e}", file=file, scene=scene.name, fix="give the sound `until` or `seconds` when it fades, and keep the fades shorter than it") from e
 

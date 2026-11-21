@@ -22,6 +22,8 @@ class LintSettings:
     luma_floor: float | None = None           # the darkest a soft opening may go, of 255 (VK-11)
     source_line: bool = False                 # every picture needs a source line over it (VK-16)
     text_overlap: bool = False                # texts may not cover each other (VK-08)
+    aspect_ratio: bool = False                # pictures must match composition aspect (no pillarbox)
+    map_content: bool = True                  # maps must have routes, tracks, zones, or cards
 
 
 @dataclass(frozen=True)

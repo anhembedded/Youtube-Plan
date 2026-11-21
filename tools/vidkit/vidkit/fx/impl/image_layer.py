@@ -42,6 +42,10 @@ class ImageLayer(Layer):
     def source(self) -> str:
         return self._source
 
+    @property
+    def picture(self) -> Picture:
+        return self._picture
+
     def draw(self, canvas: Canvas, t: float, ctx: Ctx) -> None:
         w, h = canvas.size
         iw, ih = self._picture.image.size

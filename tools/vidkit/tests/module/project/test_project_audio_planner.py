@@ -8,11 +8,11 @@ from pathlib import Path
 
 from vidkit.audio import LevelMeter, SceneSpan
 from vidkit.project.contracts.video_builder import MomentResolver
-from vidkit.core import SoundCue
+from vidkit.core import SoundCue, VidkitError
 from vidkit.project.impl.project_audio_planner import ProjectAudioPlanner
 from vidkit.project.models.niche_pack import NichePack
 from vidkit.project.models.scene_model import (
-    LoudnessSpec, SceneFileSpec, SceneMusicSpec, SceneSpec, SfxSpec, SoundLevelSpec,
+    BaseLayerSpec, LoudnessSpec, SceneFileSpec, SceneMusicSpec, SceneSpec, SfxSpec, SoundLevelSpec,
 )
 from vidkit.project.models.video_project import VideoProject
 
@@ -102,3 +102,54 @@ class TestProjectAudioPlanner(unittest.TestCase):
             music_file.unlink(missing_ok=True)
             sfx_file.unlink(missing_ok=True)
             tmp_dir.rmdir()
+
+    def test_drowned_sfx_below_music_bed_raises_error(self):
+        tmp_dir = Path("build/tmp_audio_test2")
+        tmp_dir.mkdir(parents=True, exist_ok=True)
+        bed_file = tmp_dir / "bed.mp3"
+        bed_file.write_bytes(b"dummy_bed")
+        sfx_file = tmp_dir / "SFX-01_whoosh.mp3"
+        sfx_file.write_bytes(b"dummy_sfx")
+        try:
+            folder = Path("demo")
+            project = VideoProject(
+                id="VP-DEMO", name="demo", niche="AMN-8", lang="en",
+                width=720, height=1280, fps=30,
+                folder=folder, script=folder / "s.md", voice=folder / "v.mp3",
+                subtitles=folder / "s.srt", images=folder / "images",
+                sounds=tmp_dir, legacy_segments=None, output=folder / "out.mp4",
+                music=bed_file
+            )
+            scene = SceneSpec(name="SC-1", sfx=(SfxSpec("SFX-01", at=1.0, seconds=2.0),))
+            spec = SceneFileSpec(
+                sound_levels={"SFX-01": SoundLevelSpec(-65.0, -14.0)},
+                voice_mean_db=-18.0,
+                music_below_db=28.0,
+                scenes=(scene,)
+            )
+            spans = {"SC-1": SceneSpan("SC-1", 0.0, 5.0)}
+            with self.assertRaises(VidkitError) as ctx:
+                self.planner.plan_sounds(spec, project, spans, MockMomentResolver(), "scenes.json")
+            self.assertIn("LINT-SFX-LEVEL", str(ctx.exception))
+        finally:
+            bed_file.unlink(missing_ok=True)
+            sfx_file.unlink(missing_ok=True)
+            tmp_dir.rmdir()
+
+    def test_fx25_without_artillery_sfx_raises_sync_error(self):
+        project = self._dummy_project()
+        scene = SceneSpec(name="SC-1", layers=(BaseLayerSpec(fx="FX-25"),), sfx=())
+        spec = SceneFileSpec(voice_mean_db=-18.0, scenes=(scene,))
+        spans = {"SC-1": SceneSpan("SC-1", 0.0, 5.0)}
+        with self.assertRaises(VidkitError) as ctx:
+            self.planner.plan_sounds(spec, project, spans, MockMomentResolver(), "scenes.json")
+        self.assertIn("LINT-SFX-SYNC", str(ctx.exception))
+
+    def test_fx27_without_sonar_sfx_raises_sync_error(self):
+        project = self._dummy_project()
+        scene = SceneSpec(name="SC-1", layers=(BaseLayerSpec(fx="FX-27"),), sfx=())
+        spec = SceneFileSpec(voice_mean_db=-18.0, scenes=(scene,))
+        spans = {"SC-1": SceneSpan("SC-1", 0.0, 5.0)}
+        with self.assertRaises(VidkitError) as ctx:
+            self.planner.plan_sounds(spec, project, spans, MockMomentResolver(), "scenes.json")
+        self.assertIn("LINT-SFX-SYNC", str(ctx.exception))

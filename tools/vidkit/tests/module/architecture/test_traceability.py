@@ -56,6 +56,7 @@ class TestTraceability(unittest.TestCase):
 
 # VK-48: the known defects of video 07 (code rules section 4). A defect maps to its regression test, or to the epic that will add it (None as test).
 KNOWN_DEFECTS = {
+    "the land fill covered FX-08 coordinate lines": ("test_regression_vk_72_grid_crosses_land_and_sea", None),
     "split credits containing separators lost one source": ("test_regression_split_source_separator_vk16", None),
     "night grade extinguished automatic picture credits": ("test_regression_night_grade_source_vk81", None),
     "flash disclaimer and invalid cell grid passed validation": ("test_regression_invalid_flash_and_grid_vk81", None),

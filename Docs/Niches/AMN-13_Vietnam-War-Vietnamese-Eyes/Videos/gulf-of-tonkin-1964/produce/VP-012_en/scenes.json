@@ -1684,7 +1684,18 @@
               "tier": "sea"
             }
           ],
-          "fig": "SCHEMATIC",
+          "tracks": [
+            {
+              "label": "Boat 339 drifting",
+              "points": [
+                [106.6, 19.85],
+                [106.85, 19.75]
+              ],
+              "colour": [215, 80, 70],
+              "width": 8
+            }
+          ],
+          "fig": "",
           "title": "",
           "subtitle": "",
           "footer": "Schematic · not a navigational reconstruction",
@@ -2977,7 +2988,7 @@
             12.005,
             17.981
           ],
-          "fig": "SCHEMATIC",
+          "fig": "",
           "title": "",
           "subtitle": "",
           "footer": "Schematic · not a navigational reconstruction",

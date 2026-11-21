@@ -15,9 +15,9 @@ from ..contracts.map_style import MapStyle
 from .drawing import fade, measure_spaced
 from .map_axes import draw_graticules, draw_scale_bar, km_per_pixel_x
 from .map_glass import finish_glass
-from .map_heading import draw_heading
+from .map_heading import draw_heading, heading_rects, places_rects
 from .ink_cache import cached_layer
-from .map_marks import TIER_NAMES, draw_place, draw_route_label, label_font, paint_sea, tier_spec
+from .map_marks import TIER_NAMES, draw_place, draw_route_label, label_font, paint_grid, paint_sea, tier_spec
 from .map_relief import draw_animated_curved_route, draw_theater_frame, paint_clean_dark_chart
 from .map_styles import PaperMapStyle
 from .map_tracks import draw_track, draw_zone, norm_tracks, norm_zones
@@ -181,39 +181,26 @@ class MapPlate(Layer):
         kx, ky = (x1 - x0) / (lon1 - lon0), (y1 - y0) / (lat1 - lat0)
         return lambda lon, lat: (x0 + (lon - lon0) * kx, y0 + (lat1 - lat) * ky)
 
-    def label_rects(self, size: tuple[int, int], ctx: Ctx) -> list[tuple[float, float, float, float]]:
-        """The boxes of the place names as they are drawn, moved down where two would lie on one another, in the order of `places`.
+    def label_rects(self, size: tuple[int, int], ctx: Ctx | None) -> list[tuple[float, float, float, float]]:
+        """The boxes of the place names as they are drawn, in the order of `places`.
 
         >>> MapPlate((0.0, 4.0), (103.0, 128.0, 27.0, 42.0)).label_rects((1920, 1080), None)
         []
         """
-        if not self._places:
+        if not self._places or ctx is None:
             return []
-        k = size[0] / ctx.theme.reference_width * self._label_scale
-        to_xy, gap, rects = self._to_xy(size), max(8, round(12 * k)), []
-        for p in self._places:
-            font = label_font(ctx, p["tier"], k)
-            px, py = to_xy(p["lon"], p["lat"])
-            tw = measure_spaced(p["name"].upper(), font, tier_spec(p["tier"])[1])
-            side = p["side"]
-            if self._style.tidy_ticks() and side in ("above", "below", "right"):
-                if side == "right":
-                    x, y = px + gap, py - max(6, round(8 * k))
-                elif side == "above":
-                    x, y = px - tw / 2, py - gap - font.size
-                else:
-                    x, y = px - tw / 2, py + gap
-            else:
-                x = px + gap if side in ("l", "left") else px - gap - tw
-                y = py - max(6, round(8 * k))
-            if p["tier"] == "sea":
-                x, y = px - tw / 2, py - font.size / 2
-            for _ in range(8):
-                if not any(x < r[2] and r[0] < x + tw and y < r[3] and r[1] < y + font.size for r in rects):
-                    break
-                y += font.size + 2
-            rects.append((x, y, x + tw, y + font.size))
-        return rects
+        k = size[0] / ctx.theme.reference_width
+        return [(r.x0, r.y0, r.x1, r.y1) for _, r in places_rects(self._places, self._to_xy(size), ctx, self._style, k, self._label_scale)]
+
+    def text_rects(self, ctx: Ctx, size: tuple[int, int]) -> list[tuple[str, Rect]]:
+        """Bounding rects of vector text labels on the map plate: places, heading, footer watermark."""
+        w, h = size
+        k = w / ctx.theme.reference_width
+        pad = max(20, round(30 * k))
+        side = w > h and not self._fill
+        head = (round(w * 0.58 + pad) if side else round(w * 0.08), round(h * 0.18) if side else round(h * (0.07 if self._fill else 0.15)))
+        items = places_rects(self._places, self._to_xy(size), ctx, self._style, k, self._label_scale)
+        return items + heading_rects(ctx, (self._fig, self._title, self._subtitle, self._footer), size, head, round(h * (0.05 if self._fill else 0.89)), k)
 
     def _draw_land(self, d: ImageDraw.ImageDraw, ctx: Ctx, to_xy, a: float, k: float) -> None:
         if self._map_source is None:
@@ -329,15 +316,10 @@ class MapPlate(Layer):
         ink = self._style.ink(ctx.theme) + (round(255 * a),)
         d.rectangle(box, fill=self._style.sea_fill(ctx.theme) + (round(255 * a),), outline=ink, width=rw)
         has_clean = self._relief and paint_clean_dark_chart(layer, box, self._window, self._map_source, self._style, ctx, a, k, next(iter(self._route), None))
-        paint_sea(layer, box, self._window, self._style, ctx, a, k, grid_only=has_clean)
-        coast = Image.new("RGBA", (w, h), (0, 0, 0, 0))
-        cd = ImageDraw.Draw(coast)
         if not has_clean:
-            self._draw_land(cd, ctx, to_xy, a, k)
-        self._draw_borders(cd, ctx, to_xy, a, k)
-        inner = (math.ceil(box[0]) + rw, math.ceil(box[1]) + rw, math.floor(box[2]) - rw + 1, math.floor(box[3]) - rw + 1)
-        if inner[2] > inner[0] and inner[3] > inner[1]:
-            layer.alpha_composite(coast.crop(inner), dest=inner[:2])
+            paint_sea(layer, box, self._style, ctx, a)
+        self._paint_coast(layer, box, ctx, a, k, rw, has_clean)
+        paint_grid(layer, box, self._window, self._style, ctx, a)
         if self._style.tidy_ticks():
             d.rectangle(box, outline=self._style.coastline(ctx.theme) + (round(195 * a),), width=rw)
             d.rectangle((box[0] + 5, box[1] + 5, box[2] - 5, box[3] - 5), outline=self._style.coastline(ctx.theme) + (round(60 * a),), width=1)
@@ -353,6 +335,17 @@ class MapPlate(Layer):
         self._draw_labels(ImageDraw.Draw(layer), ctx, w, h, self._box_coords(w, h)[2], a, k)
         progress = None if self._descend_from is None else min(1.0, max(0.0, (self._zone_time - self._span.start) / self._span.duration))
         return finish_glass(layer, self._style, plate_box, k, self._tilt, self._fill, progress, a)
+
+    def _paint_coast(self, layer: Image.Image, box, ctx: Ctx, a: float, k: float, rw: int, has_clean: bool) -> None:
+        coast = Image.new("RGBA", layer.size)
+        draw = ImageDraw.Draw(coast)
+        to_xy = self._to_xy(layer.size)
+        if not has_clean:
+            self._draw_land(draw, ctx, to_xy, a, k)
+        self._draw_borders(draw, ctx, to_xy, a, k)
+        inner = (math.ceil(box[0]) + rw, math.ceil(box[1]) + rw, math.floor(box[2]) - rw + 1, math.floor(box[3]) - rw + 1)
+        if inner[2] > inner[0] and inner[3] > inner[1]:
+            layer.alpha_composite(coast.crop(inner), dest=inner[:2])
 
     def _draw_zones(self, layer: Image.Image, ctx: Ctx, a: float, k: float, box, to_xy) -> None:
         t = self._zone_time

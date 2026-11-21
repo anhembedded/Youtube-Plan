@@ -5,7 +5,7 @@ from collections import OrderedDict
 
 from PIL import Image, ImageDraw
 
-from vidkit.core import Camera, Canvas, Crop, Ctx, ImageSampler, Picture, Span, VidkitError
+from vidkit.core import Camera, Canvas, Crop, Ctx, ImageSampler, Picture, Rect, Span, VidkitError
 from vidkit.scene import LayerKind
 
 from ..contracts.overlay import Overlay
@@ -51,6 +51,17 @@ class Loupe(Overlay):
 
     def amount(self, t: float) -> float:
         return fade(t, self._span[0], self._span[1], self._edge)
+
+    def bounds(self, t: float, ctx: Ctx, size: tuple[int, int]) -> Rect | None:
+        """The bounding rectangle of the magnified inset circle at `t`."""
+        if self.amount(t) <= 0:
+            return None
+        w, h = size
+        grow = ease((t - self._span[0]) / self._zoom_in)
+        d = max(8, round(w * self._size * grow))
+        cx, cy = round(w * self._anchor[0]), round(h * self._anchor[1])
+        r = d / 2
+        return Rect(cx - r, cy - r, cx + r, cy + r)
 
     def region(self) -> tuple[float, float, float]:
         """The round region the inset shows, `(cx, cy, radius)` in picture pixels: centred on the box, just large enough to hold all of it."""

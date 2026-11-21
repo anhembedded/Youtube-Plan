@@ -3,9 +3,12 @@ import unittest
 from PIL import Image
 
 from tests.fakes.doubles import make_ctx, make_picture
-from vidkit.core import Composition, PillowFrameBlender, Rect, SmoothStep
-from vidkit.fx import ImageLayer, MicroPush, SoftOpen, SourceLineLayer, SourceTag, TextLayer
-from vidkit.qa import RuleLinter, SourceLineRule, StillnessRule, TextOverlapRule, TransitionFloorRule, UnknownLayerRule
+from vidkit.core import Composition, Picture, PillowFrameBlender, Rect, SmoothStep
+from vidkit.fx import ImageLayer, Loupe, MapPlate, MicroPush, SoftOpen, SourceLineLayer, SourceTag, TextLayer
+from vidkit.qa import (
+    AiDisclosureRule, AspectRatioRule, MapContentRule, RuleLinter,
+    SourceLineRule, StillnessRule, TextOverlapRule, TransitionFloorRule, UnknownLayerRule
+)
 from vidkit.scene import Crossfade, FnLayer, Join, LayeredScene, SequentialScene, Slot
 
 COMP = Composition(270, 480, 10, 8.0)
@@ -234,3 +237,82 @@ class TestStillnessWithSubtitles(unittest.TestCase):
         from vidkit.fx import SubtitleLayer
         s = scene([image((0.0, 6.0), push=0.0), SubtitleLayer([(0.0, 6.0, "talking all the time")], (0.0, 7.0))], Composition(270, 480, 10, 6.0))
         self.assertEqual([f.code for f in StillnessRule(2.5).check(s)], ["LINT-STILL"])
+
+
+class TestAspectRatioRule(unittest.TestCase):
+    def test_portrait_picture_in_landscape_comp_is_reported(self):
+        portrait_pic = Picture(Image.new("RGBA", (200, 400)), (0, 0, 0))
+        s = scene([ImageLayer(portrait_pic, (0.0, 4.0), "test")], Composition(480, 270, 10, 4.0))
+        found = AspectRatioRule().check(s)
+        self.assertEqual(len(found), 1)
+        self.assertEqual(found[0].code, "LINT-ASPECT")
+        self.assertIn("pillarbox", found[0].message)
+
+    def test_landscape_picture_in_landscape_comp_is_clean(self):
+        land_pic = Picture(Image.new("RGBA", (400, 200)), (0, 0, 0))
+        s = scene([ImageLayer(land_pic, (0.0, 4.0), "test")], Composition(480, 270, 10, 4.0))
+        self.assertEqual(AspectRatioRule().check(s), [])
+
+    def test_portrait_comp_allows_portrait_picture(self):
+        portrait_pic = Picture(Image.new("RGBA", (200, 400)), (0, 0, 0))
+        s = scene([ImageLayer(portrait_pic, (0.0, 4.0), "test")], Composition(270, 480, 10, 4.0))
+        self.assertEqual(AspectRatioRule().check(s), [])
+
+
+class TestMapContentRule(unittest.TestCase):
+    def test_empty_map_longer_than_three_seconds_is_reported(self):
+        plate = MapPlate((0.0, 4.0), (103.0, 108.0, 17.0, 21.0), title="Empty")
+        s = scene([plate], Composition(480, 270, 10, 4.0))
+        found = MapContentRule().check(s)
+        self.assertEqual(len(found), 1)
+        self.assertEqual(found[0].code, "LINT-MAP-EMPTY")
+
+    def test_map_with_route_or_cards_is_clean(self):
+        with_route = MapPlate((0.0, 4.0), (103.0, 108.0, 17.0, 21.0), route=[(104.0, 18.0), (106.0, 19.0)])
+        self.assertEqual(MapContentRule().check(scene([with_route], Composition(480, 270, 10, 4.0))), [])
+
+        empty_plate = MapPlate((0.0, 4.0), (103.0, 108.0, 17.0, 21.0))
+        with_card = scene([empty_plate, SourceTag("photo", "Test card", (0.0, 4.0))], Composition(480, 270, 10, 4.0))
+        self.assertEqual(MapContentRule().check(with_card), [])
+
+    def test_short_map_is_clean(self):
+        short_plate = MapPlate((0.0, 2.5), (103.0, 108.0, 17.0, 21.0))
+        self.assertEqual(MapContentRule().check(scene([short_plate], Composition(480, 270, 10, 2.5))), [])
+
+
+class TestAiDisclosureRule(unittest.TestCase):
+    def test_ai_picture_without_disclosure_tag_is_reported(self):
+        ai_pic = Picture(Image.new("RGBA", (400, 200)), (0, 0, 0), path="VA-81_ai-patrol.jpg")
+        s = scene([ImageLayer(ai_pic, (0.0, 4.0), "AI art")], Composition(480, 270, 10, 4.0))
+        found = AiDisclosureRule().check(s)
+        self.assertEqual(len(found), 1)
+        self.assertEqual(found[0].code, "LINT-AI-DISCLOSURE")
+
+    def test_ai_picture_with_invalid_tag_is_reported(self):
+        ai_pic = Picture(Image.new("RGBA", (400, 200)), (0, 0, 0), path="VA-81_ai-patrol.jpg")
+        tag = SourceTag("photo", "Historical archive NARA", (0.0, 4.0))
+        s = scene([ImageLayer(ai_pic, (0.0, 4.0), "AI art"), tag], Composition(480, 270, 10, 4.0))
+        found = AiDisclosureRule().check(s)
+        self.assertEqual(len(found), 1)
+        self.assertEqual(found[0].code, "LINT-AI-DISCLOSURE")
+
+    def test_ai_picture_with_valid_tag_is_clean(self):
+        ai_pic = Picture(Image.new("RGBA", (400, 200)), (0, 0, 0), path="VA-81_ai-patrol.jpg")
+        tag = SourceTag("photo", "Illustrative, not archival photo", (0.0, 4.0))
+        s = scene([ImageLayer(ai_pic, (0.0, 4.0), "AI art"), tag], Composition(480, 270, 10, 4.0))
+        self.assertEqual(AiDisclosureRule().check(s), [])
+
+
+class TestExtendedOverlapRule(unittest.TestCase):
+    def test_loupe_inset_overlapping_text_is_reported(self):
+        ctx = make_ctx()
+        loupe = Loupe(None, None, None, (0.1, 0.1, 0.2, 0.2), (0.0, 4.0), anchor=(0.5, 0.5), size=0.4)
+        # Text layer at center of frame
+        class CenterText(TextLayer):
+            def bounds(self, t, ctx, size):
+                w, h = size
+                return Rect(w * 0.45, h * 0.45, w * 0.55, h * 0.55)
+        s = scene([loupe, CenterText("Center text", (0.0, 4.0))])
+        found = TextOverlapRule(ctx).check(s)
+        self.assertTrue(any("loupe inset" in f.message for f in found))
+

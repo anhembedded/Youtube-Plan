@@ -1,7 +1,10 @@
 """qa: lint rules and file checks (SAD section 4); every channel rule is switchable (D-076)."""
 from .contracts.checks import FactsChecker, Linter, LintRule, MediaProbe
 from .contracts.review import FrameGrabber, MediaMeter, SheetMaker, VideoChecks
+from .impl.ai_disclosure_rule import AiDisclosureRule
+from .impl.aspect_ratio_rule import AspectRatioRule
 from .impl.grid_sheet_maker import GridSheetMaker
+from .impl.map_content_rule import MapContentRule
 from .impl.meter_video_checks import MeterVideoChecks
 from .impl.probe_facts_checker import ProbeFactsChecker
 from .impl.rule_linter import RuleLinter
@@ -13,5 +16,5 @@ from .impl.unknown_layer_rule import UnknownLayerRule
 from .models.finding import CheckFailed, Finding, LintFailed, QaError
 from .models.review import CheckRow, Levels, ReviewProfile, Sheets, SubtitleLine
 
-__all__ = ["CheckFailed", "CheckRow", "FactsChecker", "Finding", "FrameGrabber", "GridSheetMaker", "Levels", "LintFailed", "LintRule", "Linter", "MediaMeter", "MediaProbe", "MeterVideoChecks", "ReviewProfile", "SheetMaker", "Sheets", "SubtitleLine", "VideoChecks", "ProbeFactsChecker", "QaError", "RuleLinter",
+__all__ = ["AiDisclosureRule", "AspectRatioRule", "CheckFailed", "CheckRow", "FactsChecker", "Finding", "FrameGrabber", "GridSheetMaker", "Levels", "LintFailed", "LintRule", "Linter", "MapContentRule", "MediaMeter", "MediaProbe", "MeterVideoChecks", "ReviewProfile", "SheetMaker", "Sheets", "SubtitleLine", "VideoChecks", "ProbeFactsChecker", "QaError", "RuleLinter",
            "SourceLineRule", "StillnessRule", "TextOverlapRule", "TransitionFloorRule", "UnknownLayerRule"]

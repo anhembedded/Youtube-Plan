@@ -63,4 +63,4 @@ class ChartTone(PictureTone):
         for x0, y0, x1, y1 in self._cover:
             d.rectangle((round(x0 * w), round(y0 * h), round(x1 * w) - 1, round(y1 * h) - 1), fill=self._glass + (255,))
         corners = [img.getpixel(p)[:3] for p in ((0, 0), (w - 1, 0), (0, h - 1), (w - 1, h - 1))]
-        return Picture(img, tuple(round(sum(c[i] for c in corners) / 4) for i in range(3)))
+        return Picture(img, tuple(round(sum(c[i] for c in corners) / 4) for i in range(3)), path=picture.path)

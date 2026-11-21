@@ -10,7 +10,7 @@ from vidkit.core import Ctx
 from ..contracts.map_style import MapStyle
 from .drawing import draw_spaced, measure_spaced
 
-__all__ = ["TIER_NAMES", "draw_curved_route", "draw_place", "format_latitude", "format_longitude", "tier_spec", "draw_route_label", "label_font", "paint_sea", "tidy_lat_label"]
+__all__ = ["TIER_NAMES", "draw_curved_route", "draw_place", "format_latitude", "format_longitude", "tier_spec", "draw_route_label", "label_font", "paint_grid", "paint_sea", "tidy_lat_label"]
 
 # (tier, font size at the reference width, letter tracking, marker radius at the reference width; 0 = no marker)
 _ROWS = (("major", 18, 0.12, 6), ("minor", 15, 0.10, 3), ("sea", 18, 0.34, 0))
@@ -35,15 +35,14 @@ def label_font(ctx: Ctx, tier: str, k: float):
     return ctx.fonts.load_role("serif_semibold" if tier == "major" else "serif", max(13, round(tier_spec(tier)[0] * k)))
 
 
-def paint_sea(layer: Image.Image, box: tuple[float, float, float, float], window: tuple[float, float, float, float],
-              style: MapStyle, ctx: Ctx, a: float, k: float, grid_only: bool = False) -> None:
-    """Depth for the water: a soft vertical glow and, when the style asks, a very faint coordinate grid (both only for styles that opt in).
+def paint_sea(layer: Image.Image, box: tuple[float, float, float, float], style: MapStyle, ctx: Ctx, a: float) -> None:
+    """Add a soft vertical glow to the sea for styles that opt in.
 
     >>> paint_sea.__name__
     'paint_sea'
     """
     x0, y0, x1, y1 = (round(v) for v in box)
-    glow = None if grid_only else style.sea_glow(ctx.theme)
+    glow = style.sea_glow(ctx.theme)
     if glow is not None and x1 - x0 > 8 and y1 - y0 > 8:
         gx0, gy0, gx1, gy1 = x0 + 2, y0 + 2, x1 - 1, y1 - 1
         base = Image.new("RGB", (gx1 - gx0, gy1 - gy0), style.sea_fill(ctx.theme))
@@ -52,9 +51,16 @@ def paint_sea(layer: Image.Image, box: tuple[float, float, float, float], window
         grad = Image.composite(top, base, mask).convert("RGBA")
         grad.putalpha(round(255 * a))
         layer.paste(grad, (gx0, gy0))
+
+
+def paint_grid(layer: Image.Image, box: tuple[float, float, float, float], window: tuple[float, float, float, float],
+               style: MapStyle, ctx: Ctx, a: float) -> None:
+    """Composite the coordinate lines over land and sea without changing the map's opacity."""
     if style.grid_alpha() <= 0:
         return
-    d = ImageDraw.Draw(layer)
+    x0, y0, x1, y1 = (round(v) for v in box)
+    grid = Image.new("RGBA", layer.size)
+    d = ImageDraw.Draw(grid)
     lon0, lon1, lat0, lat1 = window
     col = style.coastline(ctx.theme) + (round(255 * a * style.grid_alpha()),)
     kx, ky = (x1 - x0) / (lon1 - lon0), (y1 - y0) / (lat1 - lat0)
@@ -65,6 +71,9 @@ def paint_sea(layer: Image.Image, box: tuple[float, float, float, float], window
     for lat in range(math.ceil(lat0), math.floor(lat1) + 1):
         if lat % lat_step == 0:
             d.line((x0, y0 + (lat1 - lat) * ky, x1, y0 + (lat1 - lat) * ky), fill=col, width=1)
+    opacity = layer.getchannel("A")
+    layer.alpha_composite(grid)
+    layer.putalpha(opacity)
 
 
 def format_longitude(lon: float) -> str:

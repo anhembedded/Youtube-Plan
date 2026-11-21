@@ -1,0 +1,20 @@
+[Script Info]
+Title: Tonkin opening flotilla (schematic)
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Label,Arial,43,&H00E6EFF2,&H00E6EFF2,&H00120E0C,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,7,0,0,0,1
+Style: IDs,Arial,36,&H004EA8D6,&H004EA8D6,&H00120E0C,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,7,0,0,0,1
+Style: Boat,Arial,40,&H007AD7FF,&H007AD7FF,&H00120E0C,&H00000000,0,0,0,0,100,100,0,0,1,3,0,7,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:06.80,0:00:20.35,Boat,,0,0,0,,{\an7\move(935,295,652,497,0,10750)\p1}m 49 18 l 29 34 l 10 36 l 18 19 l 39 4{\p0}
+Dialogue: 1,0:00:06.80,0:00:20.35,Boat,,0,0,0,,{\an7\move(976,272,693,474,0,10750)\p1}m 49 18 l 29 34 l 10 36 l 18 19 l 39 4{\p0}
+Dialogue: 1,0:00:06.80,0:00:20.35,Boat,,0,0,0,,{\an7\move(1017,249,734,451,0,10750)\p1}m 49 18 l 29 34 l 10 36 l 18 19 l 39 4{\p0}
+Dialogue: 2,0:00:06.80,0:00:20.35,Label,,0,0,0,,{\an7\pos(1160,280)}3 Vietnamese torpedo boats
+Dialogue: 2,0:00:17.54,0:00:20.35,IDs,,0,0,0,,{\an7\pos(1160,345)}333 · 336 · 339

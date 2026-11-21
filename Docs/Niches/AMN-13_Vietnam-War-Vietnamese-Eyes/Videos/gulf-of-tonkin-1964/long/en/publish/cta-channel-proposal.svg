@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1920" height="1080" viewBox="0 0 1920 1080" role="img" aria-labelledby="title desc">
+  <title id="title">Where They Stood: proposed end screen</title>
+  <desc id="desc">Present-day Sầm Sơn photograph with a channel promise and subscribe invitation; the right side is left clear for YouTube end-screen elements.</desc>
+  <image href="../../../images/VA-52_sam-son-sea-2016.jpg" xlink:href="../../../images/VA-52_sam-son-sea-2016.jpg" width="1920" height="1080" preserveAspectRatio="xMidYMid slice"/>
+  <g font-family="Arial, sans-serif" font-weight="700" fill="#F2EFE6" stroke="#0C0E12" stroke-width="5" stroke-linejoin="round" paint-order="stroke">
+    <text x="110" y="180" font-size="35" letter-spacing="3">WHERE THEY STOOD</text>
+    <text x="110" y="305" font-size="55">The Vietnam War,</text>
+    <text x="110" y="380" font-size="55">told from where they stood.</text>
+    <text x="110" y="477" font-size="34">Subscribe for more stories.</text>
+    <text x="110" y="1015" font-size="25">Sầm Sơn today · Chồn / Wikimedia Commons</text>
+  </g>
+</svg>

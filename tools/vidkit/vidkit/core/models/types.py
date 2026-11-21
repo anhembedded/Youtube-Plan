@@ -58,6 +58,7 @@ class Picture:
     image: Image.Image
     backdrop: Colour
     array: object | None = None
+    path: str = ""
 
 
 @dataclass(frozen=True)

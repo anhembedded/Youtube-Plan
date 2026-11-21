@@ -1,0 +1,54 @@
+"""VK-83: map plates longer than 3s must carry narrative content (routes, tracks, zones, or cards)."""
+from __future__ import annotations
+
+from vidkit.scene import Scene
+
+from ..contracts.checks import LintRule
+from ..models.finding import Finding
+from .timeline import items
+
+__all__ = ["MapContentRule"]
+
+
+class MapContentRule(LintRule):
+    """Reports empty map plates longer than min_seconds that lack routes, tracks, zones, descend motion or explanatory cards.
+
+    >>> MapContentRule().code
+    'LINT-MAP-EMPTY'
+    """
+
+    def __init__(self, min_seconds: float = 3.0) -> None:
+        self._min_seconds = min_seconds
+
+    @property
+    def code(self) -> str:
+        return "LINT-MAP-EMPTY"
+
+    def check(self, scene: Scene) -> list[Finding]:
+        every = items(scene)
+        found = []
+        for item in every:
+            fx_id = getattr(item.layer, "fx_id", None)
+            if fx_id != "FX-08" and not hasattr(item.layer, "text_rects"):
+                continue
+            dur = item.end - item.start
+            if dur <= self._min_seconds:
+                continue
+            has_route = bool(getattr(item.layer, "_route", ()))
+            has_tracks = bool(getattr(item.layer, "_tracks", ()))
+            has_zones = bool(getattr(item.layer, "_zones", ()))
+            has_motion = bool(getattr(item.layer, "_descend_from", None) or getattr(item.layer, "_zoom_from", None))
+            has_cards = any(
+                o.scene == item.scene
+                and getattr(o.layer, "fx_id", None) in ("FX-07", "FX-19", "FX-20", "FX-03", "FX-05")
+                and o.start < item.end and o.end > item.start
+                for o in every
+            )
+            if not (has_route or has_tracks or has_zones or has_motion or has_cards):
+                found.append(Finding(
+                    self.code,
+                    f"map plate ({dur:.1f} s) has no routes, tracks, zones, motion, or text cards",
+                    item.scene,
+                    item.start
+                ))
+        return found

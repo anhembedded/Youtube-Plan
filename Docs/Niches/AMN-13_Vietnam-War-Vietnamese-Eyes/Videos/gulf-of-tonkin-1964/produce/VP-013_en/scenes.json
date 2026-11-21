@@ -152,7 +152,7 @@
           "style": "plate",
           "span": [
             3.291,
-            13.165
+            20.35
           ],
           "window": [
             103.6,
@@ -163,18 +163,18 @@
           "border_policy": "dashed",
           "places": [
             {
-              "name": "Hòn Mê",
+              "name": "Toward Hòn Mê",
               "lon": 105.93,
               "lat": 19.37,
               "side": "right",
-              "tier": "minor"
+              "tier": "major"
             },
             {
-              "name": "Quảng Ninh",
+              "name": "Off Quảng Ninh",
               "lon": 107.3,
               "lat": 21.0,
               "side": "right",
-              "tier": "minor"
+              "tier": "major"
             },
             {
               "name": "Hainan",
@@ -189,27 +189,6 @@
               "lat": 19.2,
               "side": "right",
               "tier": "sea"
-            },
-            {
-              "name": "",
-              "lon": 106.9,
-              "lat": 20.15,
-              "side": "right",
-              "tier": "minor"
-            },
-            {
-              "name": "",
-              "lon": 107.15,
-              "lat": 20.3,
-              "side": "right",
-              "tier": "minor"
-            },
-            {
-              "name": "",
-              "lon": 107.4,
-              "lat": 20.45,
-              "side": "right",
-              "tier": "minor"
             },
             {
               "name": "Hoàng Sa (Paracel)",
@@ -247,10 +226,9 @@
               19.45
             ]
           ],
-          "route_label": "approach · schematic",
           "route_span": [
-            2.194,
-            10.971
+            6.8,
+            17.55
           ],
           "map_box": [
             0.04,
@@ -259,21 +237,16 @@
             0.78
           ],
           "look": "glass",
+          "tilt": false,
           "fill": true,
           "label_scale": 1.5,
-          "subtitle_top": 0.76,
-          "descend_from": [
-            100.0,
-            126.0,
-            6.0,
-            23.0
-          ]
+          "subtitle_top": 0.76
         },
         {
           "fx": "FX-20",
           "span": [
             1.097,
-            13.165
+            6.0
           ],
           "text": "AUGUST 2, 1964 · MORNING",
           "y": 0.16,
@@ -284,14 +257,14 @@
           "camera": "s2_main",
           "picture": "VA-11",
           "span": [
-            13.165,
+            20.35,
             27.428
           ]
         },
         {
           "fx": "FX-19",
           "span": [
-            13.495,
+            20.35,
             27.428
           ],
           "category": "photo",
@@ -303,7 +276,7 @@
         {
           "fx": "FX-22",
           "span": [
-            15.36,
+            20.9,
             27.428
           ],
           "name": "2 torpedoes",
@@ -317,7 +290,7 @@
         {
           "fx": "FX-22",
           "span": [
-            18.102,
+            22.9,
             27.428
           ],
           "name": "1 gun",
@@ -331,7 +304,7 @@
         {
           "fx": "FX-22",
           "span": [
-            20.845,
+            24.35,
             27.428
           ],
           "name": "submachine guns",
@@ -348,7 +321,7 @@
           "picture": "VA-11",
           "keys": [
             {
-              "t": 13.165,
+              "t": 20.35,
               "x": 1870,
               "y": 1280,
               "w": 2500
@@ -406,7 +379,7 @@
         },
         {
           "id": "SFX-22",
-          "at": 13.2,
+          "at": 20.35,
           "until": "end",
           "loop": true,
           "fade": [
@@ -416,7 +389,7 @@
         },
         {
           "id": "SFX-20",
-          "at": 13.5,
+          "at": 20.4,
           "seconds": 3.0,
           "fade": [
             0.1,
@@ -425,7 +398,7 @@
         },
         {
           "id": "SFX-04",
-          "at": 15.35,
+          "at": 20.9,
           "seconds": 0.65,
           "fade": [
             0.02,
@@ -434,7 +407,7 @@
         },
         {
           "id": "SFX-04",
-          "at": 18.1,
+          "at": 22.9,
           "seconds": 0.65,
           "fade": [
             0.02,
@@ -443,7 +416,7 @@
         },
         {
           "id": "SFX-04",
-          "at": 20.84,
+          "at": 24.35,
           "seconds": 0.65,
           "fade": [
             0.02,
@@ -644,6 +617,15 @@
           "fade": [
             0.05,
             0.5
+          ]
+        },
+        {
+          "id": "SFX-16",
+          "at": 10.9,
+          "seconds": 2.2,
+          "fade": [
+            0.02,
+            0.3
           ]
         },
         {
@@ -1739,7 +1721,18 @@
               "tier": "sea"
             }
           ],
-          "fig": "SCHEMATIC",
+          "tracks": [
+            {
+              "label": "Boat 339 drifting",
+              "points": [
+                [106.6, 19.85],
+                [106.85, 19.75]
+              ],
+              "colour": [215, 80, 70],
+              "width": 8
+            }
+          ],
+          "fig": "",
           "title": "",
           "subtitle": "",
           "footer": "Schematic · not a navigational reconstruction",
@@ -1756,6 +1749,32 @@
             0.8,
             0.78
           ]
+        },
+        {
+          "fx": "FX-07",
+          "lines": [
+            {
+              "text": "Boat 339 drifting · engine room disabled (F-38)",
+              "style": "strong"
+            }
+          ],
+          "span": [
+            12.2,
+            16.247
+          ],
+          "y": 0.32,
+          "size": 42
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            12.2,
+            16.247
+          ],
+          "category": "record",
+          "text": "Colonel Bột memoir · Vietnamese Navy records (F-38)",
+          "badge": "RECORD",
+          "country": "VN"
         }
       ],
       "cameras": {
@@ -2768,6 +2787,15 @@
           ]
         },
         {
+          "id": "SFX-16",
+          "at": 0.8,
+          "seconds": 2.2,
+          "fade": [
+            0.02,
+            0.3
+          ]
+        },
+        {
           "id": "SFX-12",
           "at": 0.55,
           "seconds": 1.8,
@@ -3105,7 +3133,7 @@
             12.005,
             17.981
           ],
-          "fig": "SCHEMATIC",
+          "fig": "",
           "title": "",
           "subtitle": "",
           "footer": "Schematic · not a navigational reconstruction",
@@ -4203,6 +4231,51 @@
           ]
         },
         {
+          "id": "SFX-12",
+          "at": 7.5,
+          "seconds": 1.6,
+          "fade": [
+            0.05,
+            0.4
+          ]
+        },
+        {
+          "id": "SFX-12",
+          "at": 10.5,
+          "seconds": 1.6,
+          "fade": [
+            0.05,
+            0.4
+          ]
+        },
+        {
+          "id": "SFX-12",
+          "at": 13.2,
+          "seconds": 1.6,
+          "fade": [
+            0.05,
+            0.4
+          ]
+        },
+        {
+          "id": "SFX-12",
+          "at": 15.5,
+          "seconds": 1.6,
+          "fade": [
+            0.05,
+            0.4
+          ]
+        },
+        {
+          "id": "SFX-12",
+          "at": 18.5,
+          "seconds": 1.6,
+          "fade": [
+            0.05,
+            0.4
+          ]
+        },
+        {
           "id": "SFX-04",
           "at": 15.15,
           "seconds": 0.65,
@@ -4496,6 +4569,15 @@
           "fade": [
             0.4,
             0.5
+          ]
+        },
+        {
+          "id": "SFX-16",
+          "at": 0.6,
+          "seconds": 2.2,
+          "fade": [
+            0.02,
+            0.3
           ]
         },
         {
