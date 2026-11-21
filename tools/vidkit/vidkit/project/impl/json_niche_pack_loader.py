@@ -164,7 +164,7 @@ class JsonNichePackLoader(NichePackLoader):
                   (pack.lint.still_seconds is None or pack.lint.still_seconds > 0, "lint.still_seconds", "above 0"),
                   (pack.lint.luma_floor is None or 0 <= pack.lint.luma_floor <= 255, "lint.luma_floor", "from 0 to 255"),
                   (pack.assets.max_image_bytes is None or pack.assets.max_image_bytes > 0, "assets.max_image_bytes", "above 0"),
-                  (pack.join.seconds >= 0, "join.seconds", "0 or more"), (0 < pack.bed_below_db[0] <= pack.bed_below_db[1], "bed_below_db", "two numbers from lowest to highest, above 0"),
+                  (pack.join.seconds >= 0, "join.seconds", "0 or more"), (pack.bed_below_db[0] <= pack.bed_below_db[1], "bed_below_db", "two numbers from lowest to highest"),
                   (pack.bed_below_db[0] <= pack.bed_default_db <= pack.bed_below_db[1], "bed_default_db", f"between {pack.bed_below_db[0]:g} and {pack.bed_below_db[1]:g} dB"),
                   (pack.script.column >= 0, "script.column", "0 or more"), (pack.pacing.longest_speech > 0 and pack.pacing.run_break > 0, "pacing.longest_speech and pacing.run_break", "above 0"), (pack.voice.min_pause > 0, "voice.min_pause", "above 0"))
         for ok, key, wanted in checks:

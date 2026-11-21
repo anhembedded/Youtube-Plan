@@ -25,10 +25,10 @@
 - **Bản Dài 16:9 tiếng Anh (`VP-013_en`):**
   - File: `produce/VP-013_en/build/gulf-of-tonkin-1964_CTA-hoan-chinh.mp4` (bản dựng chất lượng cuối `--quality final` tích hợp flotilla mở đầu và CTA kết thúc)
   - Độ dài: 555.03 giây (09:15, 1920×1080 ngang 16:9, 30 fps)
-  - Dung lượng: 424.6 MiB (thư mục `build/` ngoại lệ dung lượng theo D-141)
-  - SHA-256 (12 ký tự): `da05f2876028`
-  - Full SHA-256: `da05f28760287f3ad9d49697ef4aa6a8a65c6d36e9f8cfd57a73b8de8f727a56`
-  - Cải tiến kiểm duyệt điện thoại: Tăng âm lượng nhạc nền (+4.5 dB), xóa sạch toàn bộ các hộp thẻ (`FX-07`/`FX-09`/`FX-10`, thẻ nguồn `FX-19` và thẻ ngày tháng `FX-20 Dateline`) trên toàn bộ 27 cảnh sang chữ trắng viền tối điện ảnh không viền hộp, bổ sung chuyển động camera cận cảnh nhìn rõ mặt và mắt Đại tá Nguyễn Xuân Bột (0:52).
+  - Dung lượng: 424.4 MiB (thư mục `build/` ngoại lệ dung lượng theo D-141)
+  - SHA-256 (12 ký tự): `1403909b5238`
+  - Full SHA-256: `1403909b52380027ddb35cc87ec000a961cda07c8fa93c3722bc9068d4a3037f`
+  - Cải tiến kiểm duyệt điện thoại: Tinh chỉnh nhạc nền theo 2 nhóm cảm xúc (`BGM-09` chiến đấu `below_db = -2.5` / `+6 dB`, các track còn lại `below_db = -5.5` / `+9 dB`, chuẩn `-14.0 LUFS`), xóa sạch toàn bộ các hộp thẻ (`FX-07`/`FX-09`/`FX-10`, thẻ nguồn `FX-19` và thẻ ngày tháng `FX-20 Dateline`) trên toàn bộ 27 cảnh sang chữ trắng viền tối điện ảnh không viền hộp, bổ sung chuyển động camera cận cảnh nhìn rõ mặt và mắt Đại tá Nguyễn Xuân Bột (0:52).
   - Âm thanh: AU-1 (-14.0 LUFS, PASS), AU-2 (-1.5 dBTP, PASS), tích hợp âm thanh sấm sét SFX-50 tại SC-4, pháo hạm SFX-12 tại SC-5 và SC-14
   - Phụ đề: `produce/VP-013_en/build/gulf-of-tonkin-1964.srt` đồng bộ 27 beats
   - Gói xuất bản: [long/en/publish/Publish-Pack.md](long/en/publish/Publish-Pack.md) đã hoàn tất 3 tiêu đề, mô tả kèm mốc thời gian chi tiết, bình luận ghim D-053 và ý tưởng ảnh bìa

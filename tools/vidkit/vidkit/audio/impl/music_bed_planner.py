@@ -22,8 +22,8 @@ class BelowVoiceBedPlanner(BedPlanner):
     """
 
     def __init__(self, lowest: float = 26.0, highest: float = 30.0) -> None:
-        if not 0 < lowest <= highest:
-            raise ValueError("a bed needs 0 < lowest <= highest dB below the voice")
+        if not lowest <= highest:
+            raise ValueError("a bed needs lowest <= highest dB below the voice")
         self._lowest, self._highest = lowest, highest
 
     def cue(self, path: Path, voice_mean_db: float, file_mean_db: float, below_db: float = 28.0) -> SoundCue:

@@ -339,7 +339,7 @@
       "music": [
         {
           "id": "BGM-08",
-          "below_db": 3.5,
+          "below_db": -5.5,
           "from": 0.0,
           "until": "end",
           "fade": [
@@ -565,7 +565,7 @@
       "music": [
         {
           "id": "BGM-08",
-          "below_db": 3.5,
+          "below_db": -5.5,
           "from": 0.0,
           "until": "end",
           "fade": [
@@ -773,7 +773,7 @@
       "music": [
         {
           "id": "BGM-08",
-          "below_db": 3.5,
+          "below_db": -5.5,
           "from": 0.0,
           "until": "end",
           "fade": [
@@ -1012,7 +1012,7 @@
       "music": [
         {
           "id": "BGM-08",
-          "below_db": 3.5,
+          "below_db": -5.5,
           "from": 0.0,
           "until": 22.0,
           "fade": [
@@ -1458,7 +1458,7 @@
       "music": [
         {
           "id": "BGM-09",
-          "below_db": 3.5,
+          "below_db": -2.5,
           "from": 0.0,
           "until": "end",
           "fade": [
@@ -1808,7 +1808,7 @@
       "music": [
         {
           "id": "BGM-09",
-          "below_db": 3.5,
+          "below_db": -2.5,
           "from": 0.0,
           "until": 14.5,
           "fade": [
@@ -2057,7 +2057,7 @@
       "music": [
         {
           "id": "BGM-09",
-          "below_db": 3.5,
+          "below_db": -2.5,
           "from": 0.0,
           "until": "end",
           "fade": [
@@ -2424,7 +2424,7 @@
       "music": [
         {
           "id": "BGM-09",
-          "below_db": 3.5,
+          "below_db": -2.5,
           "from": 0.0,
           "until": "end",
           "fade": [
@@ -2768,7 +2768,7 @@
       "music": [
         {
           "id": "BGM-09",
-          "below_db": 3.5,
+          "below_db": -2.5,
           "from": 0.0,
           "until": 22.0,
           "fade": [
@@ -2935,7 +2935,7 @@
       "music": [
         {
           "id": "BGM-10",
-          "below_db": 3.5,
+          "below_db": -5.5,
           "from": 0.0,
           "until": "end",
           "fade": [
@@ -3252,7 +3252,7 @@
       "music": [
         {
           "id": "BGM-10",
-          "below_db": 3.5,
+          "below_db": -5.5,
           "from": 0.0,
           "until": "end",
           "fade": [
@@ -3582,7 +3582,7 @@
       "music": [
         {
           "id": "BGM-10",
-          "below_db": 3.5,
+          "below_db": -5.5,
           "from": 0.0,
           "until": "end",
           "fade": [
@@ -3877,7 +3877,7 @@
       "music": [
         {
           "id": "BGM-10",
-          "below_db": 3.5,
+          "below_db": -5.5,
           "from": 0.0,
           "until": "end",
           "fade": [
@@ -4185,7 +4185,7 @@
       "music": [
         {
           "id": "BGM-10",
-          "below_db": 3.5,
+          "below_db": -5.5,
           "from": 0.0,
           "until": "end",
           "fade": [
@@ -4376,7 +4376,7 @@
       "music": [
         {
           "id": "BGM-10",
-          "below_db": 3.5,
+          "below_db": -5.5,
           "from": 0.0,
           "until": "end",
           "fade": [
@@ -4554,7 +4554,7 @@
       "music": [
         {
           "id": "BGM-10",
-          "below_db": 3.5,
+          "below_db": -5.5,
           "from": 0.0,
           "until": "end",
           "fade": [
@@ -4839,7 +4839,7 @@
       "music": [
         {
           "id": "BGM-10",
-          "below_db": 3.5,
+          "below_db": -5.5,
           "from": 0.0,
           "until": "end",
           "fade": [
@@ -5131,7 +5131,7 @@
       "music": [
         {
           "id": "BGM-10",
-          "below_db": 3.5,
+          "below_db": -5.5,
           "from": 0.0,
           "until": 22.0,
           "fade": [
@@ -5357,7 +5357,7 @@
       "music": [
         {
           "id": "BGM-10",
-          "below_db": 3.5,
+          "below_db": -5.5,
           "from": 0.0,
           "until": "end",
           "fade": [
@@ -5543,7 +5543,7 @@
       "music": [
         {
           "id": "BGM-09",
-          "below_db": 3.5,
+          "below_db": -2.5,
           "from": 0.0,
           "until": "end",
           "fade": [
@@ -5804,7 +5804,7 @@
       "music": [
         {
           "id": "BGM-09",
-          "below_db": 3.5,
+          "below_db": -2.5,
           "from": 0.0,
           "until": "end",
           "fade": [
@@ -6083,7 +6083,7 @@
       "music": [
         {
           "id": "BGM-09",
-          "below_db": 3.5,
+          "below_db": -2.5,
           "from": 0.0,
           "until": "end",
           "fade": [
@@ -6323,7 +6323,7 @@
       "music": [
         {
           "id": "BGM-10",
-          "below_db": 3.5,
+          "below_db": -5.5,
           "from": 0.0,
           "until": "end",
           "fade": [
@@ -6485,7 +6485,7 @@
       "music": [
         {
           "id": "BGM-10",
-          "below_db": 3.5,
+          "below_db": -5.5,
           "from": 0.0,
           "until": "end",
           "fade": [
@@ -6760,7 +6760,7 @@
       "music": [
         {
           "id": "BGM-11",
-          "below_db": 3.5,
+          "below_db": -5.5,
           "from": 0.0,
           "until": "end",
           "fade": [
@@ -7037,7 +7037,7 @@
       "music": [
         {
           "id": "BGM-11",
-          "below_db": 3.5,
+          "below_db": -5.5,
           "from": 0.0,
           "until": "end",
           "fade": [
@@ -7186,7 +7186,7 @@
       "music": [
         {
           "id": "BGM-11",
-          "below_db": 3.5,
+          "below_db": -5.5,
           "from": 0.0,
           "until": "end",
           "fade": [
